@@ -1,0 +1,54 @@
+---
+slug: cingiz-huseynov-feteli-fethi-gozmuncugu
+sourceId: anl-175520-t1-30
+titleAz: Gözmuncuğu
+authorSlug: cingiz-huseynov
+collectionSlug: cingiz-huseynov-feteli-fethi
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: PROSE
+order: 31
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+status: DRAFT
+---
+Tubu çoxdan oyanmışdı, oğlu olandan sonra demək olar heç yatmır, yuxusu dağınıqdır; adını Rəşid qoydular. «Rəşid yaxşı addır», Fətəli deyir; oğluna ad axtaranda Lermontovu yada saldı, onun «Aşıq Qəribi»ni. O zaman söyləyəndə, hey xahiş edirdi: «Bir də təkrar edin, mən bunu sizin dediyiniz kimi yazmalıyam»: — «Adın nədir? — Rəşid. Birini de, birini eşit» və qafiyəni hey tə’rifləyirdi: «Aydın səslənən qafiyədir! Düz, sərrast, dolğun, gur, elə bil axar çay daşları şatqıldadır».
+Çoxdan olmuşdu bu, iyirmi il bundan qabaq, onda subay idi. Onda Xasay xan Usmiyev ona kitab bağışlamışdı: «Rəşid bəy və Səadət xanım». Sonra isə faciəli günlər, arası kəsilməyən yaslar, ağlaşmalar başlandı, dünyaya gələn övladları dil açmamış qara torpağa qismət olurdular.
+Sonra isə Odoyevskinin sözləri qulaqlarında səsləndi: «Oğlum olsaydı əgər...» — onda da Fətəli qət etdi: oğlumun adını Rəşid qoyacağam, — amma indi qoydu, nə biləydi ki, Tubuya evlənəcəkdir və ilk övladına atasının adını verəcəkdir (sağ qalmadı), ikincisini Tubunun atasının və özünün atalığının şərəfinə Ələsgər adlandıracaqdır (o da sağ qalmadı), — Rəşid adı üçüncüsünə qismət oldu və bu üçüncüsü yaşayacaqdır.
+O ki qaldı Odoyevskiyə... Söhbətini yarımçıq qoyub, Odoyevski astaca mahnı oxumağa başladı və Fətəli diqqətlə onu dinləyərək eşitdiyi ada təəccüb elədi: «Mənim oğlum Atiy...» — deyə Odoyevski oxuyurdu, — belə bir adı Fətəli eşitməmişdi; Lermontov da bu adı eşidib sualedici nəzərlərini Odoyevskiyə dikdi.
+Rəşid doğulanda həmkarı Aleksandr təbrikə gəldi, ondan əvvəl isə — Xasay xan: onun da Fətəliylə bir zamanda oğlu olmuşdu, Xasayınkı ilkidir, Fətəlinki isə— üçüncüsü; və Fətəli həm «Aşıq Qərib»dən danışdı, həm də Lermontovla Odoyevskidən söz açdı.
+Aleksandr təəccübünü gizlətməyib: «Axı, belə ad yoxdur, «Atiy», sən, nəyisə çaşdırırsan», — dedi.
+«Mən özüm öz qulaqlarımla eşitmişəm!» — Fətəli tə’kid etdi.
+Çox-çox sonra, uzaq Londondan gələn yazılardan bəlli oldu ki, bu Atiy sözü şifr imiş, rəmz imiş, «Kondratiy» sözündən əmələ gəlibmiş, — demə, Odoyevski öz dostu Rıleyevi nəzərdə tuturmuş!.. «Yox, — demişdi, — Odoyevski, — silsilə kəsilməməlidir! Onların adı və əməli itməyəcəkdir!.. Amma heyif ki, oğlum yoxdur, adını hökmən Atiy qoyardım!» İndi bu sözün mə’nası aydın oldu.
+Tubu e’tiraz etmək istədi: «Bu nə addır, ay Fətəli? Hamı onu lağa qoyacaq: «Adın nədir — Rəşid!..»
+
+«Qoy sən deyən olsun, Tubu! Sataşarlar — daha yaxşı!..»
+Və mə’nalı-mə’nalı Tubuya baxdı; yə’ni fələk də dəyməz oğlumuza! «Təki yaşasın!» dedi və bunu elə bil Tubu qəlbən eşitdi və bir daha e’tiraz etmədi.
+Bir qızları var, göz dəyməsin, dörd yaşındadır! Qızın qoluna və boynuna gözmuncuğu bağlamışdı, istədi ki, Rəşidin də qoluna bağlasın, Fətəli qoymadı, Tubu isə ərindən gizlin Rəşidin balışına beşikdəcə bir gözmuncuğu tikdi: ağ nöqtəcikləri olan qara muncuqdur, — bu nöqtəciklər nə qədər çox olsa, yaxşıdır, göz dəyməsin — deyə, hər dəfə muncuqda bir ağ nöqtə yaranır və onların sayı, göydəki ulduzlar tək, gündən-günə artmaqdadır, bu da Tubunun sevincinə səbəb olur.
+Fətəliylə bir yastığa baş qoyduqları on iki il ərzində beş qəbir qazılıb!..
+– Fətəli, — Tubu ərini məzəmmət edir, — bu qədər də işləmək olarmı? Bir az dincəl.. — Daha demir ki: «Onsuz da kasıbıq!..» Əslində də belədir: kasıbdırlar. Maaşı azca artıb — hələ canişin. Vorontsov zamanında əmr verilmişdi ki, uzunmüddətli stajına və çoxailəli olduğuna görə maaşı bir qədər artırılsın və hər ilin başında Fətəli rəisinə ərizə verib bu göstərişi yadına salır, «keçmiş canişinin icazəsi ilə» və beləliklə maaşını artırırlar. Fətəli Tubunun sözləri arxasında ikinci mə’nanı duyur: «Çox işləyirsən, Fətəli, amma nə fayda? Biz onsuz da kasıbıq!..»
+Bir kərə Tubu zarafatla: «Heyif ki, mən gürcü qızı deyiləm!» — dedi. — «Mənə görə yaxşı cehiz alardın!» Və təzəbəy olan məşhur tacir Babalaşvilinin (e’dam edilmiş Fərman Qulunun qaynı, arvadının qardaşıdır) evinə gətirilən cehizdən danışmağa başladı; Babalaşvilikil qonşuluqda olurdular, Tubunu də’vət etdilər ki, plov bişirməkdə onlara kömək etsin. Borçalıdan adlı-sanlı müsəlman tacirlər toya də’vət olunmuşdular.
+– Hə, bir qulaq as gör təzəbəyin evinə nə gətirmişdilər: qızıl cam, gümüş piyalə, məxmər xəz, beş sap mirvari, bahalı muncuğu olan qızıl sancaq, mirvari daşlı qızıl sırğa, üç qızıl üzük. Amma bu üzük zümrüd daşlı, yaqut qaşlı və üstü inci ilə bəzədilmiş, deyəsən brilyant qaşlı üzük idi.
+– Yadında bütün bunları necə saxladın, Tubu? — soruşdu.
+Tubu isə sualı cavabsız qoyub hədiyyələri sadalamağa başladı: — Daha sonra, deyim sənə, mürəbbə bişirmək üçün müxtəlif teştlər, çəkisi azı on girvənkə olan gümüş məcməyi, hətta yarım düjün Kutais süpürgəsi (?!) və neçəneçə xalça, və yaraşıqlı tozalan ağac ki, üstündə min bir naxışı vardı (?!), və— güləcəksən, Fətəli! — beş şüşə keçi piyi, həna və qurudulmuş nar qabığı ilə qarışıq basma ki, baş ağrısına dərmandır. Bir də mə’də xəstəliklərini müalicə edən qurudulmuş çır armud, hələ pal-paltarı demirəm!..
+Tubu sadalamaqdan yorulub ah çəkdi, Fətəli isə fürsətdən istifadə edib: – Afərin, Tubu! — dedi. — Mən heç bilməzdim ki, səndə belə güclü müşahidə qabiliyyəti vardır! Bəlkə sən də yazıçılığa keçəsən?.. — zarafat etdi.
+Tubu birdən elə zənn etdi ki, Fətəli inciyər, fikirləşər ki, Tubu şikayətlənir, ona görə də əlavə edib dedi:
+– Mən səni şənləndirmək istədim, istədim ki, könlün açılsın, Fətəli... Mən səninlə özümü elə yaxşı... necə deyim? — Azca qızartı çökdü yanaqlarına. — Elə yaxşı hiss edirəm ki!.. Kitabını görəndə, «Komedii Mirzı Fetali Axundova», və cildin aşağı hissəsində: «Tiflis. Napeçatano v tipoqrafii kantselyarii namestnika Kavkazskoqo». Mən səninlə fəxr edirəm, Fətəli! Amma təəssüf ki, öz doğma dilimizdə deyil! Qardaşım Mustafa, bir görəydin ki, necə sevinir. Deyir, hamını komediyalarda görürəm, qohumlarımızı da, dost-tanışı da, sənin həmkarlarını da, hətta deyir, canişinin özünü də! İnqilab barədə də, düzdürmü?! Necə qorxmursan, Fətəli!.. Bunu necə yaza bilmisən?
+– Özün oxu, görərsən.
+– Mən ki, rusca oxuya bilmirəm.
+– Nə çətindir ki, öyrən!
+Rəşid oyanıb ağladı. Tubu cəld uşağın yatdığı otağa gedib qayıtdı. Fətəli Tubunun təzə paltar geydiyini gördü. O, sanki bununla demək istəyirdi ki, biz də kasıb deyilik. Əynində Tubuya çox yaraşan tünd-bənövşəyi qanovuz qofta var idi, boynundan üç sap iri mirvari asmışdı; bu, Axund Ələsgərin hədiyyəsi idi və qoluna da çervon qızıldan, həlqələri yaşıl olan qolbaq bağlamışdı.
+– Çox istidir otağın, Fətəli, hava da yoxdur, pəncərəni bir açasan!
+– Tubu, bu kitabı masama kim qoyub?
+– Özün qoymusan, necə məgər? Nə kitabdır?
+
+– Qədim tarixdəndir. Amma mənim yaxşı yadımdadır ki, kitabı şkafa qoydum ki, heç kim götürməsin.
+– Fətəli, sən bilirsən ki, sənin otağına məndən başqa heç kim ayaq basmır.
+Fətəli gülümsünüb: — Bəlkə bu bizim tanıdığımız Cadugərin işləridir? — deyir.
+Ərinin zarafatlarına öyrəşən Tubu e’tiraz eləmir, söylədiyinə uyğun tərzdə: — Ola bilər, — deyir, — axı, komediyandakı Cadugər artıq ailəmizin üzvünə çevrilmişdir. – Və azca susub əlavə edir: — Bu gün yaman bürküdür, Fətəli, gedim pəncərəni açım.
+Pəncərənin arxasında elə bil çovğun gizlənib pusquda durmuşdu: Tubu pəncərəni azacıq aralamışdı ki, lapdan qopan külək otağa elə cəld soxuldu ki, masanın üstündəki qalın cildli kitab çırpınıb tappıltı ilə masaya dəydi, vərəqlər kəskin bir əsəbiliklə tez-tələsik açılıb örtüldü, təlaş içində o yan-bu yana dəyib yarpaqlar təki xışıldadı.
+Fətəli:
+Tez ol, — qışqırdı, — pəncərəni ört! Görmürsən küləyi?! — Əlini o andaca açılmış vərəqlərin üstünə basdı, gözü barmaqları arasındakı sətirlərə sataşdı, baxışını heç cür ayıra bilmir, oxuyur, artıq oxumuşdur, bir daha oxudu və birdən beynində elə bil nəsə alışıb yandı: budur axtardığı! Məhz bunu arzulayırdı! Bu ki, nadir tapıntıdır!.. Hə, axtardığını tapmışdır, artıq! Oxuduğu cümlədən gözünü çəkə bilmir, hey oxuyur, tapdığına inana bilmirdi, hə, möcüzədir! Axı, əvvəllər oxumuşdu bunu, nədənsə o zaman fikir verməmişdi, indi isə bu cümlə fikir və düşüncələrini alt-üst eləmişdi, — məhz budur narahat edən!..
+Yox, lapdan yox! Təsadüfən qopan küləyin də işi deyil bu! Ağrılar yığılıb çıxış yolu axtarırdı: öz zəmanəsindən yazmaq! zorakılıq üsuli-idarəsini damğalamaq! dağılıb didilən dövləti idarə edə bilməyən çarı sözün qüdrəti ilə divara mıxlamaq!.. O, bu kitabı çoxdan axtarırdı, tapıb sevinmişdi, evinə gətirib vərəqləmişdi, amma o zaman nəsə Fətəliyə mane olmuşdu, görünür, fikri hələ bişməmişdi, dövran da dumanlıydı... Bu, Şah Abbas dövrünün tarixidir və bu tarix elə bil bu gündən danışır!.. Artıq zülmkar gorbagor olmuş, təzə çar taxta çıxmışdır, amma dövran dəyişəcəkmi?! Fətəliylə Aleksandr hər görüşəndə dərdləşib təzə arzularla çırpınır, gələcəyə ümid bəsləyirdilər, möcüzə baş verə biləcəyinə inanırdılar (Xasay bu söz-söhbətlərdən çoxdan uzaqlaşmışdır: hey canişinin ətrafında fırlanır, onun şəxsi müşayiətçilər dəstəsinə daxildir).
+Ümidlər həqiqətə çevrilə bilməzmi? Dünyada azmı möcüzə baş vermişdir? «Budur hakimiyyət —alın, idarə edin!» Fətəli, küləyin — bəlkə fələyin?? — açdığı kitabı oxuyur və oxuduğuna, gözü ilə gördüyünə inana bilmirdi, bu yazı möcüzə kimi görünürdü ona, halbuki bu hadisədən xəbərdar idi, oxumuşdu, bilirdi: Şah öz xoşluğu ilə, könüllü olaraq taxt-tacını xalqın içindən çıxan sadə bir adama təhvil vermiş, dövləti idarə etməyi ona tapşırıb kənara çəkilmişdir! Bəli, qoy bu möcüzə olsun, əfsanə olsun, qoy bəlkə nağıl olsun, — amma Fətəli tarixdə baş verən bu hadisədən istifadə edib öz zəmanəsindən yazacaqdır! Uzaq keçmişdən zülmkar şahı qələmə alıb qəddar çarı— təkcə onumu?! — nəzərdə tutacaqdır! Və özünü şahın simasında görən çar diksinəcəkdir!..
+Budur, Aleksandrla — təkcə həmkarı Aleksandrlamı?!— həm yuxuda, həm də ayıqlıqda olan söz-söhbətlərin, ümidlərin — arzuların davamı: necə idarə etmək ki, dövlət xalqın səadətinə səbəb olsun? Adil və aqil hökmdar nə kimi işlər görməlidir ki, millət qarşısında ucalıb başqa hökmdarlara nümunə ola bilsin?.. Xeyli vaxtdır ki, şkafın bir gözündə qalaq-qalaq kağızlara yaxın durmurdu. Siyirməni açıb bir yığın kağız götürdü. Bakirə bəyaz kağızlar... Qələmi götürdü. Onun sadiq sirdaşı, işgüzar yoldaşı olan qələm... doğrudanmı qarşıda ümid məş’əli yanmışdır? Və sevinc gəmisi hiyləgər və fitnəkar dalğaları yara-yara ədalət sahilinə yaxınlaşmaqdadır?..
+Əlli altıncı ilin yazıdır, qızmar cənub günəşi qanı qaynadır, ətrafı işıqlandırıb hərarət yayır, qulaqlar səslərlə doludur, — bu həyətdə oynayan uşaqların şən səsidir, quşların bihuşedici cəh-cəhidir, gözləri qamaşdıran Kürün ürəkaçan, mülayim pıçıltısıdır. Dövran dəyişməkdə, sular durulmaqdadır.
