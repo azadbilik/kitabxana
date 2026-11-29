@@ -177,6 +177,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'rafiq-tagi': { era: 'independence', branch: 'prose' },
   'cingiz-huseynov': { era: 'thaw', branch: 'russian' },
   'sabir-ehmedli': { era: 'thaw', branch: 'prose' },
+  'tagi-sahbazi-simurq': { era: 'mollanasreddin', branch: 'prose' },
   'semed-behrengi': { era: 'south', branch: 'children' },
   'eli-razi-semcizade': { era: 'mollanasreddin', branch: 'satire' },
   fezli: { branch: 'masnavi' },
@@ -255,7 +256,6 @@ export const MISSING: Missing[] = [
   { name: 'Eynəli bəy Sultanov', years: '1866–1935', era: 'enlightenment', branch: 'prose' },
   // mollanasreddin
   { name: 'Seyid Hüseyn', years: '1887–1938', era: 'mollanasreddin', branch: 'prose' },
-  { name: 'Tağı Şahbazi Simurq', years: '1892–1938', era: 'mollanasreddin', branch: 'prose' },
   { name: 'Əbdülxaliq Cənnəti', years: '1855–1931', era: 'mollanasreddin', branch: 'poetry' },
   // soviet
   { name: 'Mikayıl Rəfili', years: '1905–1958', era: 'soviet', branch: 'poetry' },
