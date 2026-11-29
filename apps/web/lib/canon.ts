@@ -180,6 +180,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'tagi-sahbazi-simurq': { era: 'mollanasreddin', branch: 'prose' },
   'mehcur-sirvani': { era: 'khanates', branch: 'poetry' },
   'eli-tude': { era: 'south', branch: 'poetry' },
+  'ceyhun-hacibeyli': { era: 'emigration', branch: 'prose' },
   'semed-behrengi': { era: 'south', branch: 'children' },
   'eli-razi-semcizade': { era: 'mollanasreddin', branch: 'satire' },
   fezli: { branch: 'masnavi' },
@@ -262,7 +263,6 @@ export const MISSING: Missing[] = [
   { name: 'Mikayıl Rəfili', years: '1905–1958', era: 'soviet', branch: 'poetry' },
   { name: 'Əbülhəsən', years: '1906–1986', era: 'soviet', branch: 'prose' },
   // emigration
-  { name: 'Ceyhun Hacıbəyli', years: '1891–1962', era: 'emigration', branch: 'prose' },
   { name: 'Banin (Ümmülbanu)', years: '1905–1992', era: 'emigration', branch: 'prose', note: '«Jours caucasiens»' },
   // south
   { name: 'Rza Bərahəni', years: '1935–2022', era: 'south', branch: 'persian' },
