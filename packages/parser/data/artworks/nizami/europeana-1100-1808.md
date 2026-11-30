@@ -7,6 +7,7 @@ objectDate: 1481-1482 (886H)
 yearStart: 1481
 yearEnd: 1482
 imageUrl: 'https://viewer.cbl.ie/viewer/content/Per_162_224/800/0/D0000321.jpg'
+imageSmallUrl: 'https://azadbilik.org/qalereya/thumbs/europeana-1100-1808.jpg'
 additionalImages: []
 sourceUrl: 'https://viewer.cbl.ie/viewer/ppnresolver?id=Per_162_224'
 creditLine: 'http://data.europeana.eu/organization/4595'

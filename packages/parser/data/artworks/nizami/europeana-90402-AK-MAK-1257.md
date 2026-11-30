@@ -7,7 +7,7 @@ yearStart: 1500
 yearEnd: 1600
 imageUrl: >-
   https://lh6.ggpht.com/r3F_8c_R6wrf8RfnOj1zKZHmoTuRL1G0vizPempX_Gmtf5USyzhfQyvK_xzyZXVYnQR5FX_yNelnYPkhUZzC_hkiogs=s0
-imageSmallUrl: >-
+imageSmallUrl: 'https://azadbilik.org/qalereya/thumbs/europeana-90402-AK-MAK-1257.jpg'
   https://lh6.ggpht.com/r3F_8c_R6wrf8RfnOj1zKZHmoTuRL1G0vizPempX_Gmtf5USyzhfQyvK_xzyZXVYnQR5FX_yNelnYPkhUZzC_hkiogs=s900
 additionalImages: []
 sourceUrl: 'http://hdl.handle.net/10934/RM0001.COLLECT.320754'

@@ -9,6 +9,7 @@ objectDate: 1671 (1081H)
 yearStart: 1671
 yearEnd: 1671
 imageUrl: 'https://viewer.cbl.ie/viewer/content/Per_276_205/800/0/D0008940.jpg'
+imageSmallUrl: 'https://azadbilik.org/qalereya/thumbs/europeana-1100-1871.jpg'
 additionalImages: []
 sourceUrl: 'https://viewer.cbl.ie/viewer/ppnresolver?id=Per_276_205'
 creditLine: 'http://data.europeana.eu/organization/4595'
