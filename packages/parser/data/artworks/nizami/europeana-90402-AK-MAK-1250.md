@@ -9,7 +9,6 @@ yearEnd: 1700
 imageUrl: >-
   https://lh4.ggpht.com/6XtT170Agtzq6CKOOltYfA55M2_BaxswLL8pJyPNKBuK1wZPQc_Y4lOqhRnwJ4Ejtn5rJtRJYNdTRxXF0J0lJZNEJ3M=s0
 imageSmallUrl: 'https://azadbilik.org/qalereya/thumbs/europeana-90402-AK-MAK-1250.jpg'
-  https://lh4.ggpht.com/6XtT170Agtzq6CKOOltYfA55M2_BaxswLL8pJyPNKBuK1wZPQc_Y4lOqhRnwJ4Ejtn5rJtRJYNdTRxXF0J0lJZNEJ3M=s900
 additionalImages: []
 sourceUrl: 'http://hdl.handle.net/10934/RM0001.COLLECT.320749'
 creditLine: 'http://data.europeana.eu/organization/4579'
