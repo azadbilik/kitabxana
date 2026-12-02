@@ -1,6 +1,5 @@
 ---
 slug: mikayil-rzaquluzade
-wikidataId: Q12841911
 nameAz: Mikayıl Rzaquluzadə
 nameRu: Микаил Рзакулизаде
 bornYear: 1905
@@ -9,8 +8,14 @@ type: POET
 period: XX əsr
 writingLangs:
   - AZ_LATIN
+wikidataId: Q12841911
 status: DRAFT
 bioRu: "**Микаил Рзакулизаде** (настоящее имя **Микаил Манаф оглы Рзакулиев**; 1905, Баку — 1984, там же)\_— азербайджанский советский писатель, критик и переводчик.\n\nСвой творческий путь Рзакулизаде начал как критик и переводчик. Его перу принадлежат переводы на азербайджанский язык трагедий Еврипида, эстетических трудов Аристотеля, поэм и драм Александра Пушкина, стихов Тараса Шевченко и Генриха Гейне в Баку."
+portraitUrl: >-
+  https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Maral_Rahmanzade%2C_Mikayil_Rzaquliyev%2C_Sattar_Bahlulzade.jpg/330px-Maral_Rahmanzade%2C_Mikayil_Rzaquliyev%2C_Sattar_Bahlulzade.jpg
+portraitSource: >-
+  https://commons.wikimedia.org/wiki/File:Maral_Rahmanzade,_Mikayil_Rzaquliyev,_Sattar_Bahlulzade.jpg
+portraitCredit: 'Leila1717, 1960 · CC BY-SA 4.0'
 bioEn: >-
   **Mikayıl Manaf oğlu Rzaquluzadə** — prose writer, poet and translator, member
   of the Azerbaijan Writers' Union from 1934, advanced educator of Azerbaijan
@@ -74,6 +79,7 @@ bioSources:
   en:
     wiki: az
     title: Mikayıl Rzaquluzadə
+
 ---
 **Mikayıl Manaf oğlu Rzaquluzadə** — nasir, şair, tərcüməçi, 1934-cü ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycanın qabaqcıl maarif xadimi (1968), əmək veteranı (1976). Ədəbi təxəllüsü otuzuncu illərdə "Mim-Re", "M.R.", "R. Mikayıl", sonralar "M. Rzaquluzadə" olmuşdur.
 
