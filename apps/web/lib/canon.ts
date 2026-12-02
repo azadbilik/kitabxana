@@ -340,7 +340,6 @@ export const MISSING: Missing[] = [
   { name: 'Süleyman Vəliyev', years: '1916–1996', era: 'soviet', branch: 'prose' },
   { name: 'Səttar Axundov', years: '1914–1994', era: 'soviet', branch: 'prose' },
   { name: 'Seyfəddin Dağlı', years: '1921–1983', era: 'soviet', branch: 'prose' },
-  { name: 'Cəmşid Əmirov', years: '1918–1982', era: 'soviet', branch: 'prose' },
   { name: 'Aşıq Savad', years: '1885–1970', era: 'soviet', branch: 'asiq' },
   { name: 'Aşıq Bəylər Qədirov', years: 'd. 1914', era: 'soviet', branch: 'asiq' },
   { name: 'Alazan Baycan', years: '1913–1989', era: 'emigration', branch: 'poetry' },
