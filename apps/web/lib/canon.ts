@@ -325,7 +325,6 @@ export const MISSING: Missing[] = [
   { name: 'Həsənəli bəy Əsgərxanov', years: '1855–1920', era: 'enlightenment', branch: 'poetry' },
   { name: 'Cəlal Ünsizadə', years: '1854–1933', era: 'enlightenment', branch: 'prose', note: '«Kəşkül» redaktoru' },
   { name: 'Həşim bəy Vəzirov', years: '1867–1916', era: 'mollanasreddin', branch: 'prose' },
-  { name: 'Səkinə Axundzadə', years: '1865–1927', era: 'mollanasreddin', branch: 'prose' },
   { name: 'Aşıq Əhməd Qarabaldırlı', years: 'd. 1870', era: 'enlightenment', branch: 'asiq' },
   { name: 'Əlipaşa Səbur Hüseynzadə', years: '1885–1934', era: 'mollanasreddin', branch: 'poetry', note: '«Yeni füyuzat» redaktoru' },
   { name: 'Abdulla Sur', years: '1883–1912', era: 'mollanasreddin', branch: 'prose', note: '«Füyuzat» müəllifi' },
