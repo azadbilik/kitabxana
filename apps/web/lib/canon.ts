@@ -390,7 +390,6 @@ export const MISSING: Missing[] = [
   { name: 'Aqşin Babayev', years: '1936–2020', era: 'thaw', branch: 'prose' },
   { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
-  { name: 'Şəfiqə Əfəndizadə', years: '1883–1959', era: 'mollanasreddin', branch: 'prose', note: 'İlk qadın publisistlərdən' },
   { name: 'Kərim Məşrutəçi Sönməz', years: 'd. 1928', era: 'south', branch: 'poetry' },
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
   { name: 'Şıxəli Qurbanov', years: '1925–1967', era: 'thaw', branch: 'prose', note: '«Sənsiz», «Əkizlər»' },
