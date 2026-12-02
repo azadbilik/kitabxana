@@ -258,7 +258,6 @@ export const MISSING: Missing[] = [
   { name: 'Mirzə Cəfər Topçubaşov', years: '1790–1869', era: 'enlightenment', branch: 'prose' },
   { name: 'Mirzə Ağa Təbrizi', years: 'XIX əsr', era: 'enlightenment', branch: 'prose', note: 'İlk pyeslər fars dilində' },
   // mollanasreddin
-  { name: 'Əbdülxaliq Cənnəti', years: '1855–1931', era: 'mollanasreddin', branch: 'poetry' },
   // soviet
   { name: 'Mikayıl Rəfili', years: '1905–1958', era: 'soviet', branch: 'poetry' },
   { name: 'Əbülhəsən', years: '1906–1986', era: 'soviet', branch: 'prose' },
@@ -363,7 +362,6 @@ export const MISSING: Missing[] = [
   { name: 'Hüseyn Kürdoğlu', years: '1934–2003', era: 'thaw', branch: 'poetry' },
   { name: 'Famil Mehdi', years: '1934–2003', era: 'thaw', branch: 'poetry' },
   { name: 'Tofiq Mütəllibov', years: '1929–1992', era: 'thaw', branch: 'poetry' },
-  { name: 'Ələkbər Salahzadə', years: '1941–2013', era: 'thaw', branch: 'poetry' },
   { name: 'Məmmədağa Sultanov', years: '1910–1991', era: 'thaw', branch: 'poetry' },
   { name: 'Cəfər Xəndan', years: '1910–1961', era: 'soviet', branch: 'poetry' },
   { name: 'Seyran Səxavət', years: 'd. 1946', era: 'thaw', branch: 'poetry' },
