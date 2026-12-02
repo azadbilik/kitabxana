@@ -365,7 +365,6 @@ export const MISSING: Missing[] = [
   { name: 'Famil Mehdi', years: '1934–2003', era: 'thaw', branch: 'poetry' },
   { name: 'Tofiq Mütəllibov', years: '1929–1992', era: 'thaw', branch: 'poetry' },
   { name: 'Ələkbər Salahzadə', years: '1941–2013', era: 'thaw', branch: 'poetry' },
-  { name: 'Şahmar Əkbərzadə', years: '1941–2000', era: 'thaw', branch: 'poetry' },
   { name: 'Məmmədağa Sultanov', years: '1910–1991', era: 'thaw', branch: 'poetry' },
   { name: 'Cəfər Xəndan', years: '1910–1961', era: 'soviet', branch: 'poetry' },
   { name: 'Eldar Baxış', years: '', era: 'thaw', branch: 'poetry' },
@@ -384,7 +383,6 @@ export const MISSING: Missing[] = [
   { name: 'Əli Əmirli', years: 'd. 1948', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
   { name: 'Sevinc Nuruqızı', years: 'd. 1964', era: 'independence', branch: 'children' },
-  { name: 'Çərkəz Məcid', years: '1937–1989', era: 'thaw', branch: 'poetry' },
   { name: 'Cəmil Əlibəyov', years: '1927–2014', era: 'thaw', branch: 'prose', note: '«Sınaq»' },
   { name: 'Aqşin Babayev', years: '1936–2020', era: 'thaw', branch: 'prose' },
   { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
@@ -393,7 +391,6 @@ export const MISSING: Missing[] = [
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
   { name: 'Şıxəli Qurbanov', years: '1925–1967', era: 'thaw', branch: 'prose', note: '«Sənsiz», «Əkizlər»' },
   { name: 'Tofiq Mahmud', years: '1931–1997', era: 'thaw', branch: 'children' },
-  { name: 'Nurəngiz Gün', years: '1938–2014', era: 'thaw', branch: 'poetry' },
 ];
 
 // ── placement ───────────────────────────────────────────────────────────────
