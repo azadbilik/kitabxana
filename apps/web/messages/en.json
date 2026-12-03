@@ -300,7 +300,9 @@
         "TR": "Turkish",
         "RU": "Russian",
         "EN": "English",
-        "DE": "German"
+        "DE": "German",
+        "XCL": "Old Armenian",
+        "OTK": "Old Turkic"
       },
       "genre": {
         "POEM": "Poetry",
@@ -475,7 +477,9 @@
       "RU": "Russian original",
       "EN": "Original",
       "TR": "Turkish original",
-      "DE": "German original"
+      "DE": "German original",
+      "XCL": "Old Armenian original",
+      "OTK": "Old Turkic original"
     },
     "appearance_more": "Accessibility settings",
     "gloss_lookup": "Look up a word",
@@ -700,7 +704,9 @@
       "RU": "Russian",
       "TR": "Turkish",
       "EN": "English",
-      "DE": "German"
+      "DE": "German",
+      "XCL": "Old Armenian",
+      "OTK": "Old Turkic"
     },
     "lang_in": {
       "AZ_LATIN": "In Azerbaijani",
@@ -711,7 +717,9 @@
       "RU": "In Russian",
       "TR": "In Turkish",
       "EN": "In English",
-      "DE": "In German"
+      "DE": "In German",
+      "XCL": "In Old Armenian",
+      "OTK": "In Old Turkic"
     },
     "no_results": "No results found"
   },

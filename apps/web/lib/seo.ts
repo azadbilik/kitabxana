@@ -146,6 +146,8 @@ export const LANGUAGE_TAGS: Record<string, string> = {
   EN: 'en',
   TR: 'tr',
   DE: 'de',
+  XCL: 'xcl',
+  OTK: 'otk',
 };
 
 /** A BreadcrumbList; the last crumb is the page itself and needs no URL */

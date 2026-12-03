@@ -87,6 +87,11 @@ export const BRANCH_ORDER: BranchKey[] = [
 /** Placement by slug where years or defaults would put an author in the wrong place */
 export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   xalq: { era: 'early', branch: 'folk' },
+  'orxon-yenisey': { era: 'early', branch: 'monuments' },
+  'musa-kalankatli': { era: 'early', branch: 'monuments' },
+  'essar-tebrizi': { branch: 'masnavi' },
+  'qesem-isabeyli': { branch: 'children' },
+  'sevinc-nuruqizi': { branch: 'children' },
   koroglu: { era: 'safavid', branch: 'folk' },
   'el-sairleri-adsiz': { era: 'khanates', branch: 'elsairleri' },
   'izzeddin-hasanoglu': { era: 'sufi' },
@@ -227,8 +232,6 @@ export interface Missing {
 export const MISSING: Missing[] = [
   // early
   { name: 'Orxon-Yenisey abidələri', years: 'VIII əsr', era: 'early', branch: 'monuments' },
-  { name: 'Davtak, «Cavanşirin ölümünə ağı»', years: 'VII əsr', era: 'early', branch: 'monuments', note: 'Musa Kalankatlının «Alban tarixi»ndə' },
-  { name: 'Musa Kalankatlı, «Alban tarixi»', years: 'X əsr', era: 'early', branch: 'monuments' },
   { name: 'Musa Şəhəvat', years: 'ö. ~790', era: 'early', branch: 'arabic' },
   { name: 'İsmail ibn Yasar', years: 'ö. ~750', era: 'early', branch: 'arabic' },
   // golden
@@ -242,9 +245,7 @@ export const MISSING: Missing[] = [
   { name: 'Şəms Təbrizi', years: '1185–1248', era: 'golden', branch: 'persian', note: '«Məqalat»' },
   // sufi
   { name: 'Arif Ərdəbili', years: 'XIV əsr', era: 'sufi', branch: 'masnavi', note: '«Fərhadnamə»' },
-  { name: 'Əssar Təbrizi', years: 'ö. 1390', era: 'sufi', branch: 'masnavi', note: '«Mehr və Müştəri»' },
   { name: 'Yusif Məddah', years: 'XIV əsr', era: 'sufi', branch: 'masnavi', note: '«Vərqa və Gülşa»' },
-  { name: 'Şeyx Səfiəddin Ərdəbili', years: '1252–1334', era: 'sufi', branch: 'persian', note: 'Dübeytilər' },
   { name: 'Fəzlullah Nəimi', years: '1340–1394', era: 'sufi', branch: 'persian', note: '«Cavidannamə»' },
   { name: 'Seyid Yəhya Bakuvi', years: 'ö. 1464', era: 'sufi', branch: 'persian' },
   // safavid
@@ -262,7 +263,6 @@ export const MISSING: Missing[] = [
   // south
   { name: 'Rza Bərahəni', years: '1935–2022', era: 'south', branch: 'persian' },
   // thaw
-  { name: 'Qəşəm Nəcəfzadə', years: '', era: 'thaw', branch: 'children' },
   // independence
   { name: 'Seymur Baycan', years: 'd. 1977', era: 'independence', branch: 'prose' },
   { name: 'Səlim Babullaoğlu', years: 'd. 1972', era: 'independence', branch: 'poetry' },
@@ -357,8 +357,6 @@ export const MISSING: Missing[] = [
   { name: 'Eldar İsgəndərzadə', years: 'd. 1964', era: 'independence', branch: 'poetry' },
   { name: 'Kənan Hacı', years: 'd. 1975', era: 'independence', branch: 'poetry' },
   { name: 'Faiq Balabəyli', years: 'd. 1964', era: 'independence', branch: 'poetry' },
-  { name: 'Əli Rza Xələfli', years: 'd. 1953', era: 'independence', branch: 'poetry' },
-  { name: 'Qəşəm İsabəyli', years: 'd. 1948', era: 'independence', branch: 'poetry' },
   { name: 'Mübariz Örən', years: 'd. 1967', era: 'independence', branch: 'prose' },
   { name: 'Rəşad Məcid', years: 'd. 1964', era: 'independence', branch: 'prose' },
   { name: 'Əli Əmirli', years: 'd. 1948', era: 'independence', branch: 'prose' },

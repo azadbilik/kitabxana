@@ -300,7 +300,9 @@
         "TR": "Türkcə",
         "RU": "Rusca",
         "EN": "İngiliscə",
-        "DE": "Almanca"
+        "DE": "Almanca",
+        "XCL": "Qədim ermənicə",
+        "OTK": "Qədim türkcə"
       },
       "genre": {
         "POEM": "Şeir",
@@ -475,7 +477,9 @@
       "RU": "Rusca əsli",
       "EN": "İngiliscə əsli",
       "TR": "Türkcə əsli",
-      "DE": "Almanca əsli"
+      "DE": "Almanca əsli",
+      "XCL": "Qədim ermənicə əsli",
+      "OTK": "Qədim türkcə əsli"
     },
     "appearance_more": "Əlçatanlıq ayarları",
     "gloss_lookup": "Lüğətdə söz axtar",
@@ -700,7 +704,9 @@
       "RU": "Rusca",
       "TR": "Türkcə",
       "EN": "İngiliscə",
-      "DE": "Almanca"
+      "DE": "Almanca",
+      "XCL": "Qədim ermənicə",
+      "OTK": "Qədim türkcə"
     },
     "lang_in": {
       "AZ_LATIN": "Azərbaycanca",
@@ -711,7 +717,9 @@
       "RU": "Rusca",
       "TR": "Türkcə",
       "EN": "İngiliscə",
-      "DE": "Almanca"
+      "DE": "Almanca",
+      "XCL": "Qədim ermənicə",
+      "OTK": "Qədim türkcə"
     },
     "no_results": "Heç nə tapılmadı"
   },

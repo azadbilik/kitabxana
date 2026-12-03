@@ -1,0 +1,18 @@
+---
+workSlug: musa-kalankatli-ii-kitab-32-ci-fesil-allahin-bu-boyuk-mocuzeleri-nece
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Z. Bünyadov
+year: 2006
+sourceNote: 'https://www.kitabxana.net/files/books/file/1281430513.pdf#page=233'
+isDefault: true
+status: DRAFT
+---
+“Sənə, ey Şərqin səmavi və ruhani məhəbbətilə dolğun və müqəddəs Ruhun bərəkətilə mükafatlanmış müqəddəs katolikosu Uxtanesa, sənə, alicənab, qayğıçəkən, həmişə şöhrətli olan Cavanşirə və sizinlə həmişə həmfikir olan əyanlarınıza, biz, ləyaqətsiz yepiskoplar Davud və İovel, sizi Allah adı ilə salamlayırıq!”
+
+Sizə bu məktubda gizlənmiş hissəciklərin möcüzəli zühurundan, Müqəddəs xaçın əldə edilməsindən xəbər vermək istəyirik, çünki bu əhvalat bizim təəccübümüzü artırıb, bizə imkan verib ki, biz indi əvvəl ona inanmadığımız üçün heç danışmaq istəmədiyimizin şahidi olduq. Biz indi öz gözümüzlə Müqəddəs Xaçın zühurunu gördük və bunun həqiqi və doğru olduğunu şəhadət veririk, çünki bu şöhrətin şöhrətidir. Bu barədə necə susmaq olar və günəş kimi işıq saçan çırağı necə gizlətmək olar? Və aydındır ki, bu çırağı parıldayan çıraqdana qoymaq lazımdır. İndi bizim üçün, bizi xilas etmək üçün üzərində birinci dəfə Xilaskarımızı daşıyan, həmişə gözəl dördqanadlı Xaçın, yəni bizim xilaskarımızın zühur etməsini elan etmək vacibdir. Həqiqətən, bu Xaç xaçpərəstlərin ümidi ölənlərin dirilməsi və korların bələdçisidir. Və əgər qabaqlar Xaç məzəmməti izah edirsə, indi o, möminləri xilas edən əlamətdir. Axı biz məhz onun vasitəsilə müqəddəs kilsəsinə daxil olmuşuq və öz üzərimizdə Səmalar hakiminin nişanəsini gəzdiririk. Buna görə sözlərimizə diqqət verin!
+
+Biz bu işə könüllsüz girişdik, çünki öz şübhələnən ağlımızla fikirləşdik ki, bu yalandır. Lakin biz sizin əmrlərinizin ziddinə çıxa bilməzdik. Və biz bu işi hərtərəfli və düzünə öyrənərək, allahın mərhəmətiylə həqiqətə nail olduq. Biz, Arsaxın bir düzənliyində olan çayın sahilinə, sovməə olan Çlax adlı yerə gələndə, bizim gəlməyimiz barədə xəbər çox tez yayıldı və ətraf yerlərin sakinləri yığışıb böyük dəstələrlə keşişlər və əyanlarla birlikdə buraya toplaşdılar. Onların arasında bu məsələyə zidd baxanlar da var idi.Bu halda biz əmr etdik ki, hamı üçgünlük pəhriz saxlasın və bu müddətdən sonra, hamımızın dualarıyla ibadətgahın altını qazdıq. Birdən – birə oradan bizi valeh edən ətir saçdı. Bir qədər sonra Tanrının bərəkətilə və müqəddəs ata İovelin duasıyla biz istədiyimizə nail olduq: iki gümüş sandıqça çıxdı, üstündə qurşun möhür və yunan qıfılı. Sandıqçanın birinin üstündə suryani və erməni dilində yazısı olan qalın qızıl lövhə var idi. Yazılana görə biz sandıqçaları keşişlərin yanında açıb, orada həyatverici Xaçın və çoxlu başqa tutyaların hissəciklərini tapdıq. Yazıda deyilirdi ki, bu, Qüds şəhərində olan Allah tutyalarının hissəcikləridir. Bütün orada olanlarla birlikdə mən, nifrətə layiq olan İovel də, həm şeyi bəxş edəndə şükür etdi, ağlımdan bütün şəkki – şübhəmi çıxardım və zahidin röyasını inamla qəbul etdi. Həmin hissəciklər mənim xidmət etdiyim yerdə tapıldığı üçün mən böyük həvəslə sandıqçanın birini götürüb öz kilsəmə apardım. Başqa tutyaları isüə biz, yepiskoplar Davud və İovel, başqayepiskop, keşiş və xadimlər vasitəsilə Allahın köməyilə böyük sevinc və dini mahnılarla yepiskopun kilsəsinə apardıq.
+
+Qoy Allah – təala Allah Oğlunu qəbul edən Xaçın mərhəmətiylə sizi şöhrətdə və qüvvədə saxlasın və imkan versin ki, sən, dini çiçəkləri görən Uxtanes və sən, taxt – taclı knyazımız Cavanşir və sənin vəliəhdlərin uzun ömür və əmin – amanlıq içində yaşayıb, ölkəmizin Səmavi şehlə bərəkətləşən torpağından həmişə nemət görərsiniz. Allahın adı ilə salamat qalınız!”

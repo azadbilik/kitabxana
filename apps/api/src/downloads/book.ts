@@ -39,6 +39,8 @@ const BCP47: Record<Language, string> = {
   EN: 'en',
   TR: 'tr',
   DE: 'de',
+  XCL: 'xcl',
+  OTK: 'otk',
 };
 const RTL: Language[] = RTL_LANGUAGES;
 

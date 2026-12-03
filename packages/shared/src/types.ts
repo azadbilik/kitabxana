@@ -9,7 +9,9 @@ export type Language =
   | 'RU'
   | 'EN'
   | 'TR'
-  | 'DE';
+  | 'DE'
+  | 'XCL'
+  | 'OTK';
 
 export type Genre =
   | 'POEM'

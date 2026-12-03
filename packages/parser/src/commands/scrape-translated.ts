@@ -21,6 +21,8 @@ export interface TranslatedBook {
   preslib?: string;
   /** Or a scan on turuz.com: its path under /storage/; "@@ NNN" is then the PDF page. Give `stem` (turuz-<name>), the scan's name in ~/kitabxana-scans */
   turuz?: string;
+  /** Or a book of kitabxana.net: its book id and the PDF it serves (files/books/file/<n>.pdf); "@@ NNN" is then the PDF page. Give `stem` */
+  kitabxana?: { id: number; pdf: string };
   /** The sourceIds' stem when a book is imported in more than one config (default "preslib-<id>") */
   stem?: string;
   /** The language the pieces were written in */
@@ -78,11 +80,13 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
   .option('--dry-run', 'Print the plan without writing files')
   .action((opts: { config: string; dryRun?: boolean }) => {
     const book = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/translated', `${opts.config}.json`), 'utf-8')) as TranslatedBook;
-    if (!book.preslib && !(book.turuz && book.stem)) throw new Error('Give "preslib", or "turuz" with "stem"');
+    if (!book.preslib && !((book.turuz || book.kitabxana) && book.stem)) throw new Error('Give "preslib", or "turuz" or "kitabxana" with "stem"');
     const stem = book.stem ?? `preslib-${book.preslib}`;
     const source = (page: number) => book.turuz
       ? `https://turuz.com/storage/${book.turuz}#page=${page}`
-      : `https://www.preslib.az/az/elibrary/ebook/${book.preslib}`;
+      : book.kitabxana
+        ? `https://www.kitabxana.net/files/books/file/${book.kitabxana.pdf}#page=${page}`
+        : `https://www.preslib.az/az/elibrary/ebook/${book.preslib}`;
     const works = readTranslated(fs.readFileSync(path.join(DATA_DIR, 'proofread', book.file), 'utf-8'));
 
     // Files an earlier run wrote are rewritten from scratch

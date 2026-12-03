@@ -9,6 +9,8 @@ export const langTag: Record<string, string> = {
   EN: 'en',
   TR: 'tr',
   DE: 'de',
+  XCL: 'xcl',
+  OTK: 'otk',
 };
 
 /** Translation language a reader of each UI locale should see first */

@@ -10,6 +10,8 @@ export const LANGUAGE_LABELS: Record<Language, string> = {
   EN: 'English',
   TR: 'Türkcə',
   DE: 'Almanca',
+  XCL: 'Qədim ermənicə',
+  OTK: 'Qədim türkcə',
 };
 
 export const LANGUAGE_LABELS_RU: Record<Language, string> = {
@@ -22,6 +24,8 @@ export const LANGUAGE_LABELS_RU: Record<Language, string> = {
   EN: 'Английский',
   TR: 'Турецкий',
   DE: 'Немецкий',
+  XCL: 'Древнеармянский',
+  OTK: 'Древнетюркский',
 };
 
 export const RTL_LANGUAGES: Language[] = ['FA', 'AR', 'AZ_ARABIC'];
