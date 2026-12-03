@@ -259,8 +259,6 @@ export const MISSING: Missing[] = [
   { name: 'Mirzə Ağa Təbrizi', years: 'XIX əsr', era: 'enlightenment', branch: 'prose', note: 'İlk pyeslər fars dilində' },
   // mollanasreddin
   // soviet
-  { name: 'Mikayıl Rəfili', years: '1905–1958', era: 'soviet', branch: 'poetry' },
-  { name: 'Əbülhəsən', years: '1906–1986', era: 'soviet', branch: 'prose' },
   // emigration
   // south
   { name: 'Rza Bərahəni', years: '1935–2022', era: 'south', branch: 'persian' },
