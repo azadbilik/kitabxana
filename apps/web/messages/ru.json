@@ -29,7 +29,11 @@
     "see_all": "Все",
     "browse_label": "Темы, века и формы",
     "work_count": "{count, plural, one {# произведение} few {# произведения} many {# произведений} other {# произведения}}",
-    "chapter_count": "{count, plural, one {# глава} few {# главы} many {# глав} other {# главы}}"
+    "chapter_count": "{count, plural, one {# глава} few {# главы} many {# глав} other {# главы}}",
+    "play_act": "{count, plural, one {# действие} few {# действия} many {# действий} other {# действия}}",
+    "play_majlis": "{count, plural, one {# действие} few {# действия} many {# действий} other {# действия}}",
+    "play_scene": "{count, plural, one {# картина} few {# картины} many {# картин} other {# картины}}",
+    "play_part": "{count, plural, one {# часть} few {# части} many {# частей} other {# части}}"
   },
   "nav": {
     "home": "Главная",

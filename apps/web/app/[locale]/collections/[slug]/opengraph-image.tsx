@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { bookCount } from '@/lib/books';
 import { api } from '@/lib/api';
 import { localized } from '@/lib/locale';
 import { plainLines } from '@/lib/seo';
@@ -19,7 +20,7 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
 
   return ogCard({
     eyebrow: collection.isWhole
-      ? home('chapter_count', { count: collection.works.length })
+      ? bookCount(home, collection, collection.works.length)
       : t('works_count', { count: collection.works.length }),
     title: localized(collection, 'title', locale) ?? collection.titleAz,
     subtitle: [localized(collection.author, 'name', locale), year].filter(Boolean).join(' · '),

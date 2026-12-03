@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { bookCount } from '@/lib/books';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { api, notFoundOn404, type AuthorPage as AuthorData } from '@/lib/api';
@@ -68,7 +69,7 @@ export default async function AuthorPage({ params }: Props) {
     seed: c.id,
     originalLang: c.originalLang,
     kind: labels.genre(c.genre) ?? undefined,
-    note: home(c.isWhole ? 'chapter_count' : 'work_count', { count: c.workCount }),
+    note: bookCount(home, c),
   }));
   const allWorksHref = worksPath(locale, { author: slug });
 

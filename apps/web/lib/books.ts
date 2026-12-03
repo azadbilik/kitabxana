@@ -24,3 +24,16 @@ export function shelfBook(
     note: note?.(book),
   };
 }
+
+/**
+ * The count under a book: its works; a novel's or a masnavi's chapters (isWhole); a play's acts,
+ * scenes or parts (`parts`). `t` is the 'home' translator
+ */
+export function bookCount(
+  t: (key: any, values: { count: number }) => string,
+  b: Pick<BookSummary, 'workCount' | 'isWhole' | 'parts'>,
+  workCount = b.workCount,
+): string {
+  if (b.parts) return t(`play_${b.parts.unit}`, { count: b.parts.count });
+  return t(b.isWhole ? 'chapter_count' : 'work_count', { count: workCount });
+}

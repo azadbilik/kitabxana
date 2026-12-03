@@ -7,6 +7,7 @@ import { paginatedResult, paginationArgs } from '../common/utils/pagination';
 import { slugify, uniqueSlug } from '../common/utils/slug';
 import { publishedArtworks } from '../common/utils/artwork';
 import { ScansService } from '../downloads/scans.service';
+import { withPlayParts, playParts } from './parts';
 
 /**
  * A book's opening, from its first work's markdown: up to four lines of verse, or the first
@@ -117,7 +118,7 @@ export class CollectionsService {
     ]);
 
     return paginatedResult(
-      data.map(({ _count, ...c }) => ({ ...c, workCount: _count.works })),
+      await withPlayParts(this.prisma, data.map(({ _count, ...c }) => ({ ...c, workCount: _count.works }))),
       total,
       page,
       limit,
@@ -206,6 +207,8 @@ export class CollectionsService {
       language && collection.works.length <= INCIPIT_MAX_WORKS ? await this.incipits(collection.id, language) : null;
     return {
       ...collection,
+      // A play in parts: its acts or scenes, counted by the parts' titles
+      ...(collection.isWhole && collection.genre === 'PLAY' && { parts: playParts(collection.works.map((w) => w.titleAz)) }),
       works: collection.works.map(({ sourceId: _, ...w }) => (incipits ? { ...w, incipit: incipits.get(w.id) ?? null } : w)),
       scans,
       opening,

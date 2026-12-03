@@ -279,6 +279,8 @@ export interface BookSummary {
   genre: string;
   /** One work in parts (a novel by chapter): its count is of chapters */
   isWhole: boolean;
+  /** A play in parts: its acts or scenes, counted by the parts' titles */
+  parts?: { unit: 'act' | 'majlis' | 'scene' | 'part'; count: number };
   year: number | null;
   yearApprox: boolean;
   originalLang: string;

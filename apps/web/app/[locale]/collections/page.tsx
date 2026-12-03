@@ -4,7 +4,7 @@ import { getTranslations } from 'next-intl/server';
 import { api } from '@/lib/api';
 import { listingLabel, pageMetadata } from '@/lib/seo';
 import { localePath } from '@/lib/i18n';
-import { shelfBook, titledIn } from '@/lib/books';
+import { bookCount, shelfBook, titledIn } from '@/lib/books';
 import { ShelfItem } from '@/components/works/Shelf';
 import { clothSequence } from '@/components/works/BookCover';
 import { Pagination } from '@/components/ui/Pagination';
@@ -120,7 +120,7 @@ export default async function BooksPage({ params, searchParams }: Props) {
                 cloth={cloths[i]}
                 book={shelfBook(b, locale, {
                   kind: (g) => options(`genre.${g}` as any),
-                  note: (b) => home(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount }),
+                  note: (b) => bookCount(home, b),
                 })}
               />
             </li>

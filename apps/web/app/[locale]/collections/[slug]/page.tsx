@@ -15,7 +15,7 @@ import { BookCover } from '@/components/works/BookCover';
 import { Shelf } from '@/components/works/Shelf';
 import { BookActions } from '@/components/library/BookActions';
 import { BookContents } from '@/components/library/BookContents';
-import { shelfBook, titledIn } from '@/lib/books';
+import { bookCount, shelfBook, titledIn } from '@/lib/books';
 import { defaultLocale, localePath, locales } from '@/lib/i18n';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 import { getLabels, partTitle } from '@/lib/labels';
@@ -207,7 +207,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             {!['AZ_LATIN', 'AZ_CYRILLIC'].includes(collection.originalLang) && labels.langIn(collection.originalLang) && (
               <li>{labels.langIn(collection.originalLang)}</li>
             )}
-            <li>{collection.isWhole ? home('chapter_count', { count: works.length }) : t('parts', { count: works.length })}</li>
+            <li>{collection.isWhole ? bookCount(home, collection, works.length) : t('parts', { count: works.length })}</li>
             {bookTime && <li>{reading('book_time', { time: bookTime })}</li>}
           </ul>
 
@@ -301,7 +301,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             more={{ href: localePath(locale, `/authors/${collection.author.slug}`), label: home('see_all') }}
             books={others.map((b) => shelfBook(b, locale, {
               kind: (g) => labels.genre(g) ?? '',
-              note: (b) => home(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount }),
+              note: (b) => bookCount(home, b),
             }))}
           />
         </div>

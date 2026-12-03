@@ -6,7 +6,7 @@ import { getTranslations } from 'next-intl/server';
 import { api, type BookSummary, type PoemOfTheDay } from '../../lib/api';
 import { Shelf } from '@/components/works/Shelf';
 import { HomeMine } from '@/components/library/HomeMine';
-import { shelfBook, titledIn } from '@/lib/books';
+import { bookCount, shelfBook, titledIn } from '@/lib/books';
 import { localized, ownField, periodLabel } from '@/lib/locale';
 import { TagPills } from '@/components/works/TagPills';
 import { CatalogTiles } from '@/components/home/CatalogTiles';
@@ -75,7 +75,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const t = await getTranslations('home');
   const labels = await getLabels(locale);
   const kind = (genre: string) => labels.genre(genre) ?? '';
-  const note = (b: BookSummary) => t(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount });
+  const note = (b: BookSummary) => bookCount(t, b);
 
   // Shelves of books; on Russian and English pages only books titled in that language
   const books = (q: Record<string, string | number | boolean>) =>

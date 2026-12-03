@@ -9,6 +9,7 @@ import type { AuthorPayload } from '../submissions/dto/public-submission.dto';
 import { safeAuthorBase, slugify, uniqueSlug } from '../common/utils/slug';
 import { renderMarkdown } from '../common/utils/markdown';
 import { publishedArtworks } from '../common/utils/artwork';
+import { withPlayParts } from '../collections/parts';
 import {
   paginationArgs,
   paginatedResult,
@@ -279,7 +280,7 @@ export class AuthorsService {
       bioAz: author.bioAz ? renderMarkdown(author.bioAz) : null,
       bioRu: author.bioRu ? renderMarkdown(author.bioRu) : null,
       bioEn: author.bioEn ? renderMarkdown(author.bioEn) : null,
-      collections: collections.map(({ _count: n, ...c }) => ({ ...c, workCount: n.works })),
+      collections: await withPlayParts(this.prisma, collections.map(({ _count: n, ...c }) => ({ ...c, workCount: n.works }))),
       worksCount: _count.works,
       standaloneCount,
     };

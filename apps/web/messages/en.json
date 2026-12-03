@@ -29,7 +29,11 @@
     "see_all": "See all",
     "browse_label": "Browse the catalogue",
     "work_count": "{count, plural, one {# work} other {# works}}",
-    "chapter_count": "{count, plural, one {# chapter} other {# chapters}}"
+    "chapter_count": "{count, plural, one {# chapter} other {# chapters}}",
+    "play_act": "{count, plural, one {# act} other {# acts}}",
+    "play_majlis": "{count, plural, one {# act} other {# acts}}",
+    "play_scene": "{count, plural, one {# scene} other {# scenes}}",
+    "play_part": "{count, plural, one {# part} other {# parts}}"
   },
   "nav": {
     "home": "Home",
