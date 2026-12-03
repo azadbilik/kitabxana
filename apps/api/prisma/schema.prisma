@@ -195,6 +195,9 @@ model Collection {
   yearApprox   Boolean  @default(false)
   originalLang Language @default(AZ_LATIN)
   genre        Genre    @default(POEM)
+  // One work split into parts (a novel by chapter): shelves say "N fəsil", and an author's
+  // count of works takes the book as one
+  isWhole      Boolean  @default(false)
 
   descriptionAz String? @db.Text
   descriptionRu String? @db.Text

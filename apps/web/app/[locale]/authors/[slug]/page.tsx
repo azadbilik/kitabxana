@@ -68,7 +68,7 @@ export default async function AuthorPage({ params }: Props) {
     seed: c.id,
     originalLang: c.originalLang,
     kind: labels.genre(c.genre) ?? undefined,
-    note: home('work_count', { count: c.workCount }),
+    note: home(c.isWhole ? 'chapter_count' : 'work_count', { count: c.workCount }),
   }));
   const allWorksHref = worksPath(locale, { author: slug });
 

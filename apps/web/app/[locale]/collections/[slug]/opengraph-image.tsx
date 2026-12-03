@@ -12,12 +12,15 @@ export const alt = 'Kitabxana.az';
 export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
   const t = await getTranslations({ locale, namespace: 'tags' });
+  const home = await getTranslations({ locale, namespace: 'home' });
   const collection = (await api.getCollection(slug)) as any;
   const description = plainLines(localized(collection, 'description', locale)).join(' ').split(/(?<=\.)\s/)[0];
   const year = collection.year ? `${collection.yearApprox ? '~' : ''}${collection.year}` : null;
 
   return ogCard({
-    eyebrow: t('works_count', { count: collection.works.length }),
+    eyebrow: collection.isWhole
+      ? home('chapter_count', { count: collection.works.length })
+      : t('works_count', { count: collection.works.length }),
     title: localized(collection, 'title', locale) ?? collection.titleAz,
     subtitle: [localized(collection.author, 'name', locale), year].filter(Boolean).join(' · '),
     lines: description

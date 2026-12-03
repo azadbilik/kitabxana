@@ -28,7 +28,8 @@
     "shelf_drama": "Dram əsərləri",
     "see_all": "Hamısı",
     "browse_label": "Kataloqa baxın",
-    "work_count": "{count, plural, one {# əsər} other {# əsər}}"
+    "work_count": "{count, plural, one {# əsər} other {# əsər}}",
+    "chapter_count": "{count, plural, one {# fəsil} other {# fəsil}}"
   },
   "nav": {
     "home": "Ana səhifə",

@@ -102,6 +102,7 @@ export class CollectionsService {
           titleEn: true,
           titleFa: true,
           genre: true,
+          isWhole: true,
           year: true,
           yearApprox: true,
           originalLang: true,

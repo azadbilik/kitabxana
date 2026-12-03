@@ -28,7 +28,8 @@
     "shelf_drama": "Драматургия",
     "see_all": "Все",
     "browse_label": "Темы, века и формы",
-    "work_count": "{count, plural, one {# произведение} few {# произведения} many {# произведений} other {# произведения}}"
+    "work_count": "{count, plural, one {# произведение} few {# произведения} many {# произведений} other {# произведения}}",
+    "chapter_count": "{count, plural, one {# глава} few {# главы} many {# глав} other {# главы}}"
   },
   "nav": {
     "home": "Главная",

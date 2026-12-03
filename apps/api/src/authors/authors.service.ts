@@ -14,6 +14,18 @@ import {
   paginatedResult,
 } from '../common/utils/pagination';
 
+/**
+ * An author's published works as readers count them: a book that is one work in parts
+ * (Collection.isWhole, a novel by chapter) is one work, not one per chapter
+ */
+const countedWorks = {
+  works: {
+    where: { status: 'PUBLISHED' as const, OR: [{ collectionId: null }, { collection: { isWhole: false } }] },
+  },
+  collections: { where: { isWhole: true, works: { some: { status: 'PUBLISHED' as const } } } },
+} satisfies Prisma.AuthorCountOutputTypeSelect;
+const worksOf = (n: { works: number; collections: number }) => n.works + n.collections;
+
 /** Names in the order of the Azerbaijani alphabet (ICU's "az" collation) */
 const AZ_COLLATOR = new Intl.Collator('az', { sensitivity: 'base' });
 
@@ -32,10 +44,10 @@ export class AuthorsService {
         id: true, slug: true, nameAz: true, nameRu: true, nameEn: true,
         bornYear: true, bornYearApprox: true, diedYear: true, diedYearApprox: true,
         type: true, period: true, writingLangs: true,
-        _count: { select: { works: { where: { status: 'PUBLISHED' } } } },
+        _count: { select: countedWorks },
       },
     });
-    return authors.map(({ _count, ...a }) => ({ ...a, works: _count.works }));
+    return authors.map(({ _count, ...a }) => ({ ...a, works: worksOf(_count) }));
   }
 
   async findAll(query: QueryAuthorsDto) {
@@ -87,33 +99,37 @@ export class AuthorsService {
       portraitUrl: true,
       writingLangs: true,
       status: true,
-      // Readers are shown what they can open; the admin list (all=true) counts drafts too
-      _count: { select: { works: query.all === 'true' ? true : { where: { status: 'PUBLISHED' as const } } } },
+      // Readers are shown what they can open; the admin list (all=true) counts drafts too, part by part
+      _count: { select: query.all === 'true' ? { works: true } : countedWorks },
     } satisfies Prisma.AuthorSelect;
+    // One number of works per author, as the list shows it
+    const count = <T extends { _count: { works: number; collections?: number } }>(a: T) =>
+      query.all === 'true' ? a : { ...a, _count: { works: worksOf({ collections: 0, ...a._count }) } };
 
     if (query.sort === 'recent') {
       const [data, total] = await this.prisma.$transaction([
         this.prisma.author.findMany({ where: listWhere, skip, take, orderBy: { createdAt: 'desc' }, select }),
         this.prisma.author.count({ where: listWhere }),
       ]);
-      return paginatedResult(data, total, page, limit);
+      return paginatedResult(data.map(count), total, page, limit);
     }
 
     // By name in the Azerbaijani alphabet (… g ğ h x ı i … k q …): the database's collation
     // sorts by code point and puts "Ağa" after "Aslan", so order the names here, then page
     const all = await this.prisma.author.findMany({
       where: listWhere,
-      select: { id: true, nameAz: true, _count: { select: { works: { where: { status: 'PUBLISHED' } } } } },
+      select: { id: true, nameAz: true, _count: { select: countedWorks } },
     });
-    const names = query.minWorks ? all.filter((a) => a._count.works >= query.minWorks!) : all;
+    const works = new Map(all.map((a) => [a.id, worksOf(a._count)]));
+    const names = query.minWorks ? all.filter((a) => works.get(a.id)! >= query.minWorks!) : all;
     names.sort(
       (a, b) =>
-        (query.sort === 'works' ? b._count.works - a._count.works : 0) || AZ_COLLATOR.compare(a.nameAz, b.nameAz),
+        (query.sort === 'works' ? works.get(b.id)! - works.get(a.id)! : 0) || AZ_COLLATOR.compare(a.nameAz, b.nameAz),
     );
     const ids = names.slice(skip, skip + take).map((a) => a.id);
     const rows = await this.prisma.author.findMany({ where: { id: { in: ids } }, select });
     const byId = new Map(rows.map((r) => [r.id, r]));
-    const data = ids.map((id) => byId.get(id)!).filter(Boolean);
+    const data = ids.map((id) => byId.get(id)!).filter(Boolean).map(count);
 
     return paginatedResult(data, names.length, page, limit);
   }
@@ -220,6 +236,7 @@ export class AuthorsService {
             titleEn: true,
             titleFa: true,
             genre: true,
+            isWhole: true,
             year: true,
             yearApprox: true,
             originalLang: true,

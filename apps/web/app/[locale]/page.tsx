@@ -75,7 +75,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const t = await getTranslations('home');
   const labels = await getLabels(locale);
   const kind = (genre: string) => labels.genre(genre) ?? '';
-  const note = (b: BookSummary) => t('work_count', { count: b.workCount });
+  const note = (b: BookSummary) => t(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount });
 
   // Shelves of books; on Russian and English pages only books titled in that language
   const books = (q: Record<string, string | number | boolean>) =>

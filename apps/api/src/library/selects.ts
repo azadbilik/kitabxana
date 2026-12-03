@@ -9,6 +9,7 @@ export const bookSelect = {
   titleEn: true,
   titleFa: true,
   genre: true,
+  isWhole: true,
   year: true,
   yearApprox: true,
   author: { select: { slug: true, nameAz: true, nameRu: true, nameEn: true } },

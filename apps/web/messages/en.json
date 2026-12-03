@@ -28,7 +28,8 @@
     "shelf_drama": "Plays",
     "see_all": "See all",
     "browse_label": "Browse the catalogue",
-    "work_count": "{count, plural, one {# work} other {# works}}"
+    "work_count": "{count, plural, one {# work} other {# works}}",
+    "chapter_count": "{count, plural, one {# chapter} other {# chapters}}"
   },
   "nav": {
     "home": "Home",

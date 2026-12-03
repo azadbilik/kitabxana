@@ -207,7 +207,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             {!['AZ_LATIN', 'AZ_CYRILLIC'].includes(collection.originalLang) && labels.langIn(collection.originalLang) && (
               <li>{labels.langIn(collection.originalLang)}</li>
             )}
-            <li>{t('parts', { count: works.length })}</li>
+            <li>{collection.isWhole ? home('chapter_count', { count: works.length }) : t('parts', { count: works.length })}</li>
             {bookTime && <li>{reading('book_time', { time: bookTime })}</li>}
           </ul>
 
@@ -301,7 +301,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             more={{ href: localePath(locale, `/authors/${collection.author.slug}`), label: home('see_all') }}
             books={others.map((b) => shelfBook(b, locale, {
               kind: (g) => labels.genre(g) ?? '',
-              note: (b) => home('work_count', { count: b.workCount }),
+              note: (b) => home(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount }),
             }))}
           />
         </div>

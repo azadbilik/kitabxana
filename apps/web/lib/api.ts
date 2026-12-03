@@ -277,6 +277,8 @@ export interface BookSummary {
   titleEn: string | null;
   titleFa: string | null;
   genre: string;
+  /** One work in parts (a novel by chapter): its count is of chapters */
+  isWhole: boolean;
   year: number | null;
   yearApprox: boolean;
   originalLang: string;

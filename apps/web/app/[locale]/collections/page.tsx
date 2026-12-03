@@ -120,7 +120,7 @@ export default async function BooksPage({ params, searchParams }: Props) {
                 cloth={cloths[i]}
                 book={shelfBook(b, locale, {
                   kind: (g) => options(`genre.${g}` as any),
-                  note: (b) => home('work_count', { count: b.workCount }),
+                  note: (b) => home(b.isWhole ? 'chapter_count' : 'work_count', { count: b.workCount }),
                 })}
               />
             </li>
