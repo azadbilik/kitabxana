@@ -1,0 +1,15 @@
+---
+slug: sadiq-rahil
+nameAz: "Sadıq Rahil"
+nameRu: "Садыг Рагил"
+nameEn: "Sadyg Rahil"
+type: POET
+period: "XIX–XX əsr"
+writingLangs:
+  - AZ_LATIN
+status: DRAFT
+bioEn: "Born in Baku, he lived in the second half of the 19th century and first quarter of the 20th, knew Persian and Arabic well, and translated a large part of Sa’di’s “Gülüstan”, publishing it as a book in Baku. Poems in Jafar Ramzi’s anthology of Baku–Absheron poets «Deyilən söz yadigardır» (2019)."
+---
+Sadiq Rahil Bakıda anadan olmuş, XIX əsrin II yarısı, XX əsrin I rübündə yaşamışdır. Harada təhsil aldığı bəlli deyildir. Farsca və ərəbcəni mükəmməl bildiyi tərcümələrindən aydındır. Sə’di Şirazinin “Gülüstan”ının xeyli hissəsini tərcümə edib Bakıda kitab şəklində çap etdirmişdir.
+
+*Cəfər Rəmzi, «Deyilən söz yadigardır» (Bakı, 2019).*
