@@ -382,7 +382,6 @@ export const MISSING: Missing[] = [
   { name: 'Kərim Məşrutəçi Sönməz', years: 'd. 1928', era: 'south', branch: 'poetry' },
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
   { name: 'Şıxəli Qurbanov', years: '1925–1967', era: 'thaw', branch: 'prose', note: '«Sənsiz», «Əkizlər»' },
-  { name: 'Tofiq Mahmud', years: '1931–1997', era: 'thaw', branch: 'children' },
 ];
 
 // ── placement ───────────────────────────────────────────────────────────────
