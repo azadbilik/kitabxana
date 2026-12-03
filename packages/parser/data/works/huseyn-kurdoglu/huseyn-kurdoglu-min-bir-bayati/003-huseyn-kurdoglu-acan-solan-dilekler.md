@@ -6,7 +6,7 @@ authorSlug: huseyn-kurdoglu
 collectionSlug: huseyn-kurdoglu-min-bir-bayati
 originalLang: AZ_LATIN
 scriptDirection: LTR
-genre: POETRY
+genre: POEM
 order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=44264&pno=26'
 status: DRAFT
