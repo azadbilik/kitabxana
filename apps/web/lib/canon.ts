@@ -231,7 +231,6 @@ export interface Missing {
 /** Authors and texts not on the site at all. Merged from an editorial pass over the standard histories. */
 export const MISSING: Missing[] = [
   // early
-  { name: 'Orxon-Yenisey abidələri', years: 'VIII əsr', era: 'early', branch: 'monuments' },
   { name: 'Musa Şəhəvat', years: 'ö. ~790', era: 'early', branch: 'arabic' },
   { name: 'İsmail ibn Yasar', years: 'ö. ~750', era: 'early', branch: 'arabic' },
   // golden
@@ -361,7 +360,6 @@ export const MISSING: Missing[] = [
   { name: 'Rəşad Məcid', years: 'd. 1964', era: 'independence', branch: 'prose' },
   { name: 'Əli Əmirli', years: 'd. 1948', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
-  { name: 'Sevinc Nuruqızı', years: 'd. 1964', era: 'independence', branch: 'children' },
   { name: 'Cəmil Əlibəyov', years: '1927–2014', era: 'thaw', branch: 'prose', note: '«Sınaq»' },
   { name: 'Aqşin Babayev', years: '1936–2020', era: 'thaw', branch: 'prose' },
   { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
