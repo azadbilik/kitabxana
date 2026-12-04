@@ -1,0 +1,20 @@
+---
+slug: kerim-mesrutechi-sonmez-varligim
+sourceId: turuz-0577-t8
+titleAz: Varlığım
+authorSlug: kerim-mesrutechi-sonmez
+collectionSlug: kerim-mesrutechi-sonmez-seh-muncugu
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: POEM
+order: 8
+sourceNote: >-
+  https://turuz.com/storage/Poem-Literature/Poem/2013/0577-Sheh_Muncughu_Kerim_Meshrutechi_Sonmez_Ebced_Urmu_Turuz_2013.pdf#page=12
+status: DRAFT
+---
+Dilim-dilim doğra qızıl almanı,
+Ver hər gələn yesin ondan bir dilim.
+Üç kəlmədir varlığımı bildirən:
+Bir vətənim,
+bir mənliyim,
+bir dilim!
