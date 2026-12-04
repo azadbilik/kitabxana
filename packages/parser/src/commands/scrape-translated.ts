@@ -22,7 +22,11 @@ export interface TranslatedBook {
   /** Or a scan on turuz.com: its path under /storage/; "@@ NNN" is then the PDF page. Give `stem` (turuz-<name>), the scan's name in ~/kitabxana-scans */
   turuz?: string;
   /** Or a book of kitabxana.net: its book id and the PDF it serves (files/books/file/<n>.pdf); "@@ NNN" is then the PDF page. Give `stem` */
-  kitabxana?: { id: number; pdf: string };
+  kitabxana?: { id: number; pdf?: string };
+  /** Or a web page holding the text (az.wikisource): its URL. Give `stem` */
+  web?: string;
+  /** The translations' language (default AZ_LATIN): a Turkish version while the Azerbaijani one is still to come */
+  translationLang?: Language;
   /** The sourceIds' stem when a book is imported in more than one config (default "preslib-<id>") */
   stem?: string;
   /** The language the pieces were written in */
@@ -80,13 +84,14 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
   .option('--dry-run', 'Print the plan without writing files')
   .action((opts: { config: string; dryRun?: boolean }) => {
     const book = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/translated', `${opts.config}.json`), 'utf-8')) as TranslatedBook;
-    if (!book.preslib && !((book.turuz || book.kitabxana) && book.stem)) throw new Error('Give "preslib", or "turuz" or "kitabxana" with "stem"');
+    if (!book.preslib && !((book.turuz || book.kitabxana || book.web) && book.stem)) throw new Error('Give "preslib", or "turuz", "kitabxana" or "web" with "stem"');
+    const tlang = book.translationLang ?? 'AZ_LATIN';
     const stem = book.stem ?? `preslib-${book.preslib}`;
     const source = (page: number) => book.turuz
       ? `https://turuz.com/storage/${book.turuz}#page=${page}`
       : book.kitabxana
-        ? `https://www.kitabxana.net/files/books/file/${book.kitabxana.pdf}#page=${page}`
-        : `https://www.preslib.az/az/elibrary/ebook/${book.preslib}`;
+        ? (book.kitabxana.pdf ? `https://www.kitabxana.net/files/books/file/${book.kitabxana.pdf}#page=${page}` : `https://www.kitabxana.net/book.php?id=${book.kitabxana.id}`)
+        : book.web ?? `https://www.preslib.az/az/elibrary/ebook/${book.preslib}`;
     const works = readTranslated(fs.readFileSync(path.join(DATA_DIR, 'proofread', book.file), 'utf-8'));
 
     // Files an earlier run wrote are rewritten from scratch
@@ -102,7 +107,7 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
           if (!opts.dryRun) {
             fs.unlinkSync(path.join(authorDir, f));
             if (slug && fs.existsSync(transDir)) {
-              for (const t of fs.readdirSync(transDir)) if (t.startsWith(`${slug}.AZ_LATIN.TRANSLATION.`)) fs.unlinkSync(path.join(transDir, t));
+              for (const t of fs.readdirSync(transDir)) if (t.startsWith(`${slug}.${tlang}.TRANSLATION.`)) fs.unlinkSync(path.join(transDir, t));
             }
           }
         } else if (slug) used.add(slug);
@@ -148,7 +153,7 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
         order, sourceNote: source(w.page), status: 'DRAFT',
       }, '');
       writeTranslationMd({
-        workSlug: slug, language: 'AZ_LATIN', type: 'TRANSLATION', scriptDirection: 'LTR',
+        workSlug: slug, language: tlang, type: 'TRANSLATION', scriptDirection: 'LTR',
         translator: w.meta.translator, year: book.year, sourceNote: source(w.page), isDefault: true, status: 'DRAFT',
       }, w.body);
     });
