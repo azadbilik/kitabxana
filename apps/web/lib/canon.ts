@@ -100,6 +100,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'yusif-ziya-talibzade': { era: 'mollanasreddin', branch: 'prose' },
   'elisa-nicat': { era: 'thaw', branch: 'prose' },
   'kerim-mesrutechi-sonmez': { era: 'south', branch: 'poetry' },
+  'yusif-meddah': { era: 'sufi', branch: 'masnavi' },
   koroglu: { era: 'safavid', branch: 'folk' },
   'el-sairleri-adsiz': { era: 'khanates', branch: 'elsairleri' },
   'izzeddin-hasanoglu': { era: 'sufi' },
@@ -251,7 +252,6 @@ export const MISSING: Missing[] = [
   { name: 'Əbubəkr ibn Xosrov əl-Ustad', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Munisnamə»' },
   // sufi
   { name: 'Arif Ərdəbili', years: 'XIV əsr', era: 'sufi', branch: 'masnavi', note: '«Fərhadnamə»' },
-  { name: 'Yusif Məddah', years: 'XIV əsr', era: 'sufi', branch: 'masnavi', note: '«Vərqa və Gülşa»' },
   // safavid
   { name: 'Tərzi Əfşar', years: 'XVII əsr', era: 'safavid', branch: 'poetry' },
   { name: 'Sultan Məhəmməd', years: 'XVI əsr', era: 'safavid', branch: 'poetry' },
