@@ -48,10 +48,9 @@ Copy the live database in full (users and reader data included) before the tunne
 ```bash
 docker exec irs-az-tunnel-postgres-1 pg_dump -U postgres --clean --if-exists irs_az | gzip | \
   ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'gunzip | docker exec -i irs-az-postgres-1 psql -q -U postgres -d irs_az'
-ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec -w /app irs-az-api-1 node -e "…SearchService.reindexAll()…"'
 ```
 
-Reindexing runs in the background; `GET /api/search/reindex` shows progress. The API refuses to start in production without `DATABASE_URL`, `JWT_SECRET`, `JWT_REFRESH_SECRET` (random, 32+ characters), `SITE_URL` and `CORS_ORIGIN`; Compose sets them from `.env`. `GET /api/health` answers 200 while the API reaches the database.
+then rebuild the search index as under [Content updates](#content-updates). The API refuses to start in production without `DATABASE_URL`, `JWT_SECRET`, `JWT_REFRESH_SECRET` (random, 32+ characters), `SITE_URL` and `CORS_ORIGIN`; Compose sets them from `.env`. `GET /api/health` answers 200 while the API reaches the database.
 
 Then stop `cloudflared` on the laptop; Cloudflare sends everything to the server's connector. The origin has no open web port, so `CF-Connecting-IP` (used for rate limits) can only come from Cloudflare.
 
@@ -71,6 +70,36 @@ Imports still run against the local database; then copy the content to the serve
 ```bash
 scripts/sync-tunnel-db.sh        # targets the server whenever deploy/vps.env exists
 ```
+
+Then rebuild the search index inside the API container (it waits until Meilisearch has every batch, about a minute), and purge the edge cache:
+
+```bash
+ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec -w /app irs-az-api-1 node -e "
+const { NestFactory } = require(\"@nestjs/core\");
+const { AppModule } = require(\"./dist/app.module\");
+const { SearchService } = require(\"./dist/search/search.service\");
+(async () => {
+  const app = await NestFactory.createApplicationContext(AppModule, { logger: [\"error\"] });
+  await app.get(SearchService).reindexAll();
+  await app.close();
+  process.exit(0);
+})().catch((e) => { console.error(e); process.exit(1); });
+"'
+deploy/tunnel/purge-cache.sh
+```
+
+To check it, compare the index's document count with the published works in the database; the two numbers should match:
+
+```bash
+ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec irs-az-api-1 node -e "
+fetch(process.env.MEILISEARCH_HOST + \"/indexes/works/stats\", { headers: { Authorization: \"Bearer \" + process.env.MEILISEARCH_KEY } })
+  .then((r) => r.json()).then((s) => console.log(s.numberOfDocuments, s.isIndexing ? \"(still indexing)\" : \"\"))"'
+ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec -i irs-az-postgres-1 psql -U postgres -d irs_az -At' <<'SQL'
+select count(*) from "Work" w join "Author" a on a.id = w."authorId" where w.status = 'PUBLISHED' and a.status = 'PUBLISHED';
+SQL
+```
+
+`POST /api/search/reindex` as the admin does the same from outside (202 at once, `GET /api/search/reindex` shows progress), but needs an admin token.
 
 ## Operations
 
