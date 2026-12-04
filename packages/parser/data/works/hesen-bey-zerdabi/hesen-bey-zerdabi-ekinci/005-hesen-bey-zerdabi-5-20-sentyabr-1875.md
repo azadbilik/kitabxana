@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-5-20-sentyabr-1875
 sourceId: kxn-1608-t5
-titleAz: '№ 5, 20 sentyabr 1875'
+titleAz: "Əkinçi, № 5 (20 sentyabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

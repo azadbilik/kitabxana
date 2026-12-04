@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-10-2-dekabr-1875
 sourceId: kxn-1608-t10
-titleAz: '№ 10, 2 dekabr 1875'
+titleAz: "Əkinçi, № 10 (2 dekabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

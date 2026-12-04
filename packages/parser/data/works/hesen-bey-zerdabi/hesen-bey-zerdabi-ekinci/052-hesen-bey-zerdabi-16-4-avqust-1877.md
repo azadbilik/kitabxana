@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-16-4-avqust-1877
 sourceId: kxn-1608-t52
-titleAz: '№ 16, 4 avqust 1877'
+titleAz: "Əkinçi, № 16 (4 avqust 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-8-4-noyabr-1875
 sourceId: kxn-1608-t8
-titleAz: '№ 8, 4 noyabr 1875'
+titleAz: "Əkinçi, № 8 (4 noyabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

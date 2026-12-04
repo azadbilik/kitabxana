@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-6-29-mart-1876
 sourceId: kxn-1608-t18
-titleAz: '№ 6, 29 mart 1876'
+titleAz: "Əkinçi, № 6 (29 mart 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

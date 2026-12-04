@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-20-22-oktyabr-1876
 sourceId: kxn-1608-t32
-titleAz: '№ 20, 22 oktyabr 1876'
+titleAz: "Əkinçi, № 20 (22 oktyabr 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-2-18-yanvar-1877
 sourceId: kxn-1608-t38
-titleAz: '№ 2, 18 yanvar 1877'
+titleAz: "Əkinçi, № 2 (18 yanvar 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

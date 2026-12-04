@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-13-23-iyun-1877
 sourceId: kxn-1608-t49
-titleAz: '№ 13, 23 iyun 1877'
+titleAz: "Əkinçi, № 13 (23 iyun 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

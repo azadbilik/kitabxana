@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-4-5-sentyabr-1875
 sourceId: kxn-1608-t4
-titleAz: '№ 4, 5 sentyabr 1875'
+titleAz: "Əkinçi, № 4 (5 sentyabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

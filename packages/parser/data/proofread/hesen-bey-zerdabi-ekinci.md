@@ -1,6 +1,6 @@
 @@ 023
 
-# № 1, 22 iyul 1875
+# Əkinçi, № 1 (22 iyul 1875)
 
 *Fi 1 rəcəbülmürəccəb, sənə 1292 — fi 22 iyul, sənə 1875*
 
@@ -168,7 +168,7 @@ Birun şəhərdə bulağın müqabilində Krasilnikovun karvansarasında İtaliy
 
 @@ 037
 
-# № 2, 5 avqust 1875
+# Əkinçi, № 2 (5 avqust 1875)
 
 *Fi 15 rəcəbülmürəccəb, sənə 1292 — fi 5 avqust, sənə 1875*
 
@@ -252,7 +252,7 @@ Osmanlı dövlətinin Qerdseqovinya adlı vilayətində sakin olan xaçpərəstl
 
 @@ 044
 
-# № 3, 21 avqust 1875
+# Əkinçi, № 3 (21 avqust 1875)
 
 *Fi 1 şaban, sənə 1292 — fi 21 avqust, sənə 1875*
 
@@ -322,7 +322,7 @@ Parij şəhərində 1867-ci sənənin sentyabr ayından dekabr ayının axırın
 
 @@ 051
 
-# № 4, 5 sentyabr 1875
+# Əkinçi, № 4 (5 sentyabr 1875)
 
 *Fi 15 şaban, sənə 1292 — fi 5 sentyabr, sənə 1875*
 
@@ -425,7 +425,7 @@ Peterburqda rəcəbin 29-da piyin boçkası 50 manat, ə’la inək yağı 8 man
 
 @@ 058
 
-# № 5, 20 sentyabr 1875
+# Əkinçi, № 5 (20 sentyabr 1875)
 
 *Fi 1 rəməzanülmübarək, sənə 1292 — fi 20 sentyabr, sənə 1875*
 
@@ -521,7 +521,7 @@ Krımdan “Birja” qəzetinə oranın müsəlmanları Osmanlıya köçməklik 
 
 @@ 065
 
-# № 6, 5 oktyabr 1875
+# Əkinçi, № 6 (5 oktyabr 1875)
 
 *Fi 15 rəməzanülmübarək, sənə 1292 — fi 5 oktyabr, sənə 1875*
 
@@ -684,7 +684,7 @@ Biz eşidirik ki, Badkubə uyezdinin Sabunçu kəndinin camaatı istəyir öz k�
 
 @@ 073
 
-# № 7, 20 oktyabr 1875
+# Əkinçi, № 7 (20 oktyabr 1875)
 
 *Fi 1 şövvalülmükərrəm, sənə 1292 — fi 20 oktyabr, sənə 1875*
 
@@ -838,7 +838,7 @@ Badkubə şəhərinin Malakan bağının yanında cənab Vixman sakin olduğu ev
 
 @@ 081
 
-# № 8, 4 noyabr 1875
+# Əkinçi, № 8 (4 noyabr 1875)
 
 *Fi 15 şövvalülmükərrəm, sənə 1292 — fi 4 noyabr, sənə 1875*
 
@@ -1010,7 +1010,7 @@ Qerdseqovinədə 100000 Osmanlı əsgəri var. İndi sərəsgər Rza paşa hökm
 
 @@ 089
 
-# № 9, 18 noyabr 1875
+# Əkinçi, № 9 (18 noyabr 1875)
 
 *Fi 1 ziq’ədə, sənə 1292 — fi 18 noyabr, sənə 1875*
 
@@ -1126,7 +1126,7 @@ Oktyabrın 17-də Peterburqda polisə ərz elədiyinə Mirovoy sudya Kiselyov ad
 
 @@ 097
 
-# № 10, 2 dekabr 1875
+# Əkinçi, № 10 (2 dekabr 1875)
 
 *Fi 15 ziq’ədə, sənə 1292 — fi 2 dekabr, sənə 1875*
 
@@ -1258,7 +1258,7 @@ Moskvadan noyabrın 1-dən yazırlar:
 
 @@ 105
 
-# № 11, 18 dekabr 1875
+# Əkinçi, № 11 (18 dekabr 1875)
 
 *Fi 1 zilhiccə, sənə 1292 — fi 18 dekabr, sənə 1875*
 
@@ -1396,7 +1396,7 @@ Gələn il yayda Amerikanın Filadelfi şəhərində hər bir vilayətdə qərib
 
 @@ 113
 
-# № 12, 1 yanvar 1876
+# Əkinçi, № 12 (1 yanvar 1876)
 
 *Fi 15 zilhiccə, sənə 1292 — fi 1 yanvar, sənə 1876*
 
@@ -1517,7 +1517,7 @@ Badkubə şəhərinin Mixaylovski azarlıxanasında bu yanvarın ibtidasında m�
 <sup>4</sup> Nə olaydı ki, mən torpaq olaydım.
 @@ 121
 
-# № 1, 16 yanvar 1876
+# Əkinçi, № 1 (16 yanvar 1876)
 
 *Fi 1 məhərrəm, sənə 1293 — fi 16 yanvar, sənə 1876*
 
@@ -1641,7 +1641,7 @@ Qəzetlərdə yazırlar ki, bizim Rusiya dövləti kağız pulun saxta qayıran 
 
 @@ 129
 
-# № 2, 30 yanvar 1876
+# Əkinçi, № 2 (30 yanvar 1876)
 
 *Fi 15 məhərrəm, sənə 1293 — fi 30 yanvar, sənə 1876*
 
@@ -1774,7 +1774,7 @@ Dünyada 1034434000 insan var, o cümlədən 17300000 müsəlman, 300000000 xaç
 
 @@ 137
 
-# № 3, 15 fevral 1876
+# Əkinçi, № 3 (15 fevral 1876)
 
 *Fi 1 səfər, sənə 1293 — fi 15 fevral, sənə 1876*
 
@@ -1917,7 +1917,7 @@ Avropa dövlətlərinin hər bir vilayətində icmalar bina olunub ki, heyvanatl
 
 @@ 145
 
-# № 4, 29 fevral 1876
+# Əkinçi, № 4 (29 fevral 1876)
 
 *Fi 15 səfər, sənə 1293 — fi 29 fevral, sənə 1876*
 
@@ -2065,7 +2065,7 @@ Firəngistanın İvrar şəhərində bir naxoş olub ki, 128 gün yuxuda qalıb.
 
 @@ 153
 
-# № 5, 15 mart 1876
+# Əkinçi, № 5 (15 mart 1876)
 
 *Fi 1 rəbiüləvvəl, sənə 1293 — fi 15 mart, sənə 1876*
 
@@ -2219,7 +2219,7 @@ Peterburqdan tel var ki, Rusiyanın Hacıtərxan, Samar və Tambov quberniyalar�
 
 @@ 161
 
-# № 6, 29 mart 1876
+# Əkinçi, № 6 (29 mart 1876)
 
 *Fi 15 rəbiüləvvəl, sənə 1293 — fi 29 mart, sənə 1876*
 
@@ -2367,7 +2367,7 @@ Dünyada dərya içində, yə’ni su altında olan teleqraf məftillərinin 750
 
 @@ 169
 
-# № 7, 14 aprel 1876
+# Əkinçi, № 7 (14 aprel 1876)
 
 *Fi 1 rəbiülsani, sənə 1293 — fi 14 aprel, sənə 1876*
 
@@ -2566,7 +2566,7 @@ Hindistan qəzetləri yazır ki, Əfğanıstanın hakimi Şirəli xan ilə İngi
 
 @@ 178
 
-# № 8, 28 aprel 1876
+# Əkinçi, № 8 (28 aprel 1876)
 
 *Fi 1 rəbiülsani, sənə 1293 — fi 28 aprel, sənə 1876*
 
@@ -2788,7 +2788,7 @@ Bizim rus dövləti bir komis[siya] tə’yin edib ki, Türküstana gedən yolla
 
 @@ 188
 
-# № 9, 13 may 1876
+# Əkinçi, № 9 (13 may 1876)
 
 *Fi 1 cəmadiələvvəl, sənə 1293 — fi 13 may, sənə 1876*
 
@@ -2964,7 +2964,7 @@ Peterburqun şəhər icmaı hökm edib ki, şəhərdə olan bisahib itləri təl
 
 @@ 197
 
-# № 10, 27 may 1876
+# Əkinçi, № 10 (27 may 1876)
 
 *Fi 15 cəmadiələvvəl, sənə 1293 — fi 27 may, sənə 1876*
 
@@ -3076,7 +3076,7 @@ Rusların baharda da bir bayramları olur ki, evlərini söyüd və qeyri ağacl
 
 @@ 205
 
-# № 11, 11 iyun 1876
+# Əkinçi, № 11 (11 iyun 1876)
 
 *Fi 1 cəmadiəlaxir, sənə 1293 — fi 11 iyun, sənə 1876*
 
@@ -3360,7 +3360,7 @@ Tələbələr mayın 11-də Soltan Əbdüləzizə ərz edən zaman demişdilər 
 <sup>16</sup> Dava-dalaş etsəniz, müvəffəqiyyətsizliyə uğrayıb hörmətsiz olarsınız.
 @@ 215
 
-# № 12, 25 iyun 1876
+# Əkinçi, № 12 (25 iyun 1876)
 
 *Fi 15 cəmadiəlaxir, sənə 1293 — fi 25 iyun, sənə 1876*
 
@@ -3512,7 +3512,7 @@ Osmanlıda qoyulan təzə qayda bu məzmunda olacaq: hər bir millət və hər m
 
 @@ 224
 
-# № 13, 11 iyul 1876
+# Əkinçi, № 13 (11 iyul 1876)
 
 *Fi 1 rəcəbülmürəccəb, sənə 1293 — fi 11 iyul, sənə 1876*
 
@@ -3632,7 +3632,7 @@ Xədivi-Misrin oğlanları İbrahim paşa və Fuad paşa Firəngistana səyahət
 
 @@ 232
 
-# № 14, 25 iyul 1876
+# Əkinçi, № 14 (25 iyul 1876)
 
 *Fi 15 rəcəbülmürəccəb, sənə 1293 — fi 25 iyul, sənə 1876*
 
@@ -3770,7 +3770,7 @@ Cənab sərdarın dəftərxanası bəyan edir ki, bu iyulun əvvəlində Qafqazd
 
 @@ 240
 
-# № 15, 9 avqust 1876
+# Əkinçi, № 15 (9 avqust 1876)
 
 *Fi 1 şə’banülmüəzzəm, sənə 1293 — fi 9 avqust, sənə 1876*
 
@@ -3912,7 +3912,7 @@ Osmanlı qəzetlərində yazırlar ki, guya bizim Qafqaz müsəlmanları Osmanl�
 
 @@ 248
 
-# № 16, 23 avqust 1876
+# Əkinçi, № 16 (23 avqust 1876)
 
 *Fi 15 şə’banülmüəzzəm, sənə 1293 — fi 23 avqust, sənə 1876*
 
@@ -4052,7 +4052,7 @@ Avqustun 20-dən tel gəlib ki, əsakiri-şahanə hər bir tərəfdə basılıb,
 
 @@ 256
 
-# № 17, 8 sentyabr 1876
+# Əkinçi, № 17 (8 sentyabr 1876)
 
 *Fi 1 rəməzanülmübarək, sənə 1293 — fi 8 sentyabr, sənə 1876*
 
@@ -4170,7 +4170,7 @@ Hacıtərxandan avqustun 7-dən yazırlar ki, kalmıkların yetim uşaqlarından
 
 @@ 264
 
-# № 18, 22 sentyabr 1876
+# Əkinçi, № 18 (22 sentyabr 1876)
 
 *Fi 15 rəməzanülmübarək, sənə 1293 — fi 22 sentyabr, sənə 1876*
 
@@ -4292,7 +4292,7 @@ Avqustun 27-də həzrət Soltan Əbdülhəmidi-düvvüm həzrət Osmanın qılı
 
 @@ 272
 
-# № 19, 8 oktyabr 1876
+# Əkinçi, № 19 (8 oktyabr 1876)
 
 *Fi 1 şəvvalülmükərrəm, sənə 1293 — fi 8 oktyabr, sənə 1876*
 
@@ -4466,7 +4466,7 @@ Bu oktyabr ayının 2-də Badkubənin məhbusxanasından dustaqlar qaçıblar. 5
 
 @@ 281
 
-# № 20, 22 oktyabr 1876
+# Əkinçi, № 20 (22 oktyabr 1876)
 
 *Fi 15 şəvvalülmükərrəm, sənə 1293 — fi 22 oktyabr, sənə 1876*
 
@@ -4622,7 +4622,7 @@ Qaradağ vilayətinin Çeteniya şəhərindən yazırlar ki, Osmanlı paşa ki, 
 
 @@ 289
 
-# № 21, 6 noyabr 1876
+# Əkinçi, № 21 (6 noyabr 1876)
 
 *Fi 1 ziqə’dətülhəram, sənə 1293 — fi 6 noyabr, sənə 1876*
 
@@ -4764,7 +4764,7 @@ Yunan və Rumeli əyalətləri Osmanlıdan narazı olub, bu halda əsgər cəm e
 
 @@ 297
 
-# № 22, 20 noyabr 1876
+# Əkinçi, № 22 (20 noyabr 1876)
 
 *Fi 15 ziqə’dətülhəram, sənə 1293 — fi 20 noyabr, sənə 1876*
 
@@ -4914,7 +4914,7 @@ Berlin şəhərindən yazırlar ki, sülh barəsində danışıq İstanbul şəh
 
 @@ 305
 
-# № 23, 6 dekabr 1876
+# Əkinçi, № 23 (6 dekabr 1876)
 
 *Fi 1 zilhiccə, sənə 1293 — fi 6 dekabr, sənə 1876*
 
@@ -5070,7 +5070,7 @@ və yenə bol ibarə yazığandır: Limənil-mülk əl yövmə lillahil-vahidilq
 
 @@ 314
 
-# № 24, 22 dekabr 1876
+# Əkinçi, № 24 (22 dekabr 1876)
 
 *Fi 15 zilhiccə, sənə 1293 — fi 22 dekabr, sənə 1876*
 
@@ -5226,7 +5226,7 @@ Bu dekabr ayının 8-də Rusiyanın vəziri-muxtarı general Zinovyev Badkubəy�
 <sup>1</sup> Qurbanın olum.
 @@ 323
 
-# № 1, 4 yanvar 1877
+# Əkinçi, № 1 (4 yanvar 1877)
 
 *Fi 1 məhərrəmülhəram, sənə 1294 — fi 4 yanvar Rusiya, sənə 1877*
 
@@ -5360,7 +5360,7 @@ Badkubəyə dekabrın 30-da tel gəlib ki, konfransın calisləri razı olublar 
 
 @@ 331
 
-# № 2, 18 yanvar 1877
+# Əkinçi, № 2 (18 yanvar 1877)
 
 *Fi 15 məhərrəmülhəram, sənə 1294 — fi 18 yanvar Rusiya, sənə 1877*
 
@@ -5539,7 +5539,7 @@ Osmanlı dövləti keçən il 7 milyon liralıq kağız pulu kəsdirmişdir. İn
 
 @@ 340
 
-# № 3, 2 fevral 1877
+# Əkinçi, № 3 (2 fevral 1877)
 
 *Fi 1 səfərülmüzəffər, sənə 1294 — fi 2 fevral Rusiya, sənə 1877*
 
@@ -5687,7 +5687,7 @@ Osmanlı dövləti konfrans yazan şərtləri qəbul eləməməyinin səbəbini 
 
 @@ 349
 
-# № 4, 17 fevral 1877
+# Əkinçi, № 4 (17 fevral 1877)
 
 *Fi 15 səfərülmüzəffər, sənə 1294 — fi 17 fevral Rusiya, sənə 1877*
 
@@ -5873,7 +5873,7 @@ Badkubəyə gələn tel. Fevralın 13-də İstanbuldan. Serblər ilə sülh olub
 
 @@ 358
 
-# № 5, 3 mart 1877
+# Əkinçi, № 5 (3 mart 1877)
 
 *Fi 29 səfərülmüzəffər, sənə 1294 — fi 3 mart Rusiya, sənə 1877*
 
@@ -6015,7 +6015,7 @@ Quba şəhərindən yazırlar ki, boyaq sınandan sonra Quba şəhrində oğurlu
 
 @@ 367
 
-# № 6, 17 mart 1877
+# Əkinçi, № 6 (17 mart 1877)
 
 *Fi 13 rəbiülləvvəl, sənə 1294 — fi 17 mart Rusiya, sənə 1877*
 
@@ -6226,7 +6226,7 @@ Badkubədə çox bahalıqdır və bə’zi şey, məsələn, mal əti heç tapı
 
 @@ 376
 
-# № 7, 31 mart 1877
+# Əkinçi, № 7 (31 mart 1877)
 
 *Fi 27 rəbiülləvvəl, sənə 1294 — fi 31 mart Rusiya, sənə 1877*
 
@@ -6386,7 +6386,7 @@ Yazırlar ki, İran dövlətinin Tiflisdə olan generalni-konsulu Mirzə Əsədu
 
 @@ 385
 
-# № 8, 14 aprel 1877
+# Əkinçi, № 8 (14 aprel 1877)
 
 *Fi 12 rəbiüssani, sənə 1294 — fi 14 aprel Rusiya, sənə 1877*
 
@@ -6549,7 +6549,7 @@ Moskvadan ticarət barəsində “Kavkaz” qəzetinə yazırlar ki, çox kasadl
 
 @@ 393
 
-# № 9, 28 aprel 1877
+# Əkinçi, № 9 (28 aprel 1877)
 
 *Fi 26 rəbiüssani, sənə 1294 — fi 28 aprel Rusiya, sənə 1877*
 
@@ -6728,7 +6728,7 @@ Keçmişdə Osmanlı Macarıstanı (Avstriya dövlətinin bir hissəsidir) qarə
 
 @@ 401
 
-# № 10, 12 may 1877
+# Əkinçi, № 10 (12 may 1877)
 
 *Fi 10 cəmadiyüləvvəl, sənə 1294 — fi 12 may Rusiya, sənə 1877*
 
@@ -6954,7 +6954,7 @@ Badkubədə puli-imperial 7 manat bir abbası, qəndin putu 7 manat 7 şahı, ne
 Bizə kağız yazıb kinayə vuran kəslərə – ki, qəzeti onlara vaxtında göndərmirdik, – mə’lum olunur ki, biz qəzeti həmişə öz vaxtında göndəririk. Ona binaən onun vaxtında vüsul olmamağının taxsırı bizdə deyil.
 @@ 410
 
-# № 11, 26 may 1877
+# Əkinçi, № 11 (26 may 1877)
 
 *Fi 24 cəmadiyüləvvəl, sənə 1294 — fi 26 may, sənə 1877*
 
@@ -7124,7 +7124,7 @@ Badkubə gimnaziyasına uşaqlarını vermək istəyənlərə mə’lum olunur k
 
 @@ 418
 
-# № 12, 9 iyun 1877
+# Əkinçi, № 12 (9 iyun 1877)
 
 *Fi 9 cəmadiyülaxir, sənə 1294 — fi 9 iyun, sənə 1877*
 
@@ -7314,7 +7314,7 @@ Bir cavan rus ki, Badkubəyə təzə gəlib və özü türk dilini danışmağı
 
 @@ 427
 
-# № 13, 23 iyun 1877
+# Əkinçi, № 13 (23 iyun 1877)
 
 *Fi 23 cəmadiyülaxir, sənə 1294 — fi 23 iyun, sənə 1877*
 
@@ -7556,7 +7556,7 @@ Hələ bir müddət Şamaxıda olacaqdır. Ona binaən cəvanib və ətrafdan h�
 
 @@ 436
 
-# № 14, 7 iyul 1877
+# Əkinçi, № 14 (7 iyul 1877)
 
 *Fi 8 rəcəbülmürəccəb, sənə 1294 — fi 7 iyul, sənə 1877*
 
@@ -7678,7 +7678,7 @@ Qəzetlərdən mə’lum olur ki, tamam Rusiya bizim əsgər Tuna çayını keç
 
 @@ 444
 
-# № 15, 21 iyul 1877
+# Əkinçi, № 15 (21 iyul 1877)
 
 *Fi 22 rəcəbülmürəccəb, sənə 1294 — fi 21 iyul, sənə 1877*
 
@@ -7804,7 +7804,7 @@ Pavel Yeqoroviç Zaparojçenko – ki, tamojnaxanada ambarçılıq edirdi, – m
 
 @@ 452
 
-# № 16, 4 avqust 1877
+# Əkinçi, № 16 (4 avqust 1877)
 
 *Fi 6 şə’banülmüəzzəm, sənə 1294 — fi 4 avqust, sənə 1877*
 
@@ -8034,7 +8034,7 @@ Bu 2 həftənin müddətində biz çap elətdirdiyimiz tel yoxdur. Ona binaən b
 
 @@ 461
 
-# № 17, 18 avqust 1877
+# Əkinçi, № 17 (18 avqust 1877)
 
 *Fi 20 şə’banülmüəzzəm, sənə 1294 — fi 18 avqust, sənə 1877*
 
@@ -8210,7 +8210,7 @@ Bu gün sübhdən düşmən Şipka üstə getmişdi, biz onu geri oturtduq. Amma
 
 @@ 470
 
-# № 18, 1 sentyabr 1877
+# Əkinçi, № 18 (1 sentyabr 1877)
 
 *Fi 4 rəməzanülmübarək, sənə 1294 — fi 1 sentyabr, sənə 1877*
 
@@ -8405,7 +8405,7 @@ Kutais quberniyasından və Telav şəhərindən “Tiflisski vestnik”ə yazı
 
 @@ 478
 
-# № 19, 15 sentyabr 1877
+# Əkinçi, № 19 (15 sentyabr 1877)
 
 *Fi 17 rəməzanülmübarək, sənə 1294 — fi 15 sentyabr, sənə 1877*
 
@@ -8560,7 +8560,7 @@ Zakona müvafiq böyük şəhərlərdə hər ev sahibi gərək bir və ya bir ne
 
 @@ 486
 
-# № 20, 29 sentyabr 1877
+# Əkinçi, № 20 (29 sentyabr 1877)
 
 *Fi 3 şəvvalülmükərrəm, sənə 1294 — fi 29 sentyabr, sənə 1877*
 

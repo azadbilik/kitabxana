@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-11-18-dekabr-1875
 sourceId: kxn-1608-t11
-titleAz: '№ 11, 18 dekabr 1875'
+titleAz: "Əkinçi, № 11 (18 dekabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

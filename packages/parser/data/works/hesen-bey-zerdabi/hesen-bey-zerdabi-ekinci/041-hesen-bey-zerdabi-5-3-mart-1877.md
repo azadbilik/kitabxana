@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-5-3-mart-1877
 sourceId: kxn-1608-t41
-titleAz: '№ 5, 3 mart 1877'
+titleAz: "Əkinçi, № 5 (3 mart 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

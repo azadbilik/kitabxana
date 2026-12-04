@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-18-22-sentyabr-1876
 sourceId: kxn-1608-t30
-titleAz: '№ 18, 22 sentyabr 1876'
+titleAz: "Əkinçi, № 18 (22 sentyabr 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

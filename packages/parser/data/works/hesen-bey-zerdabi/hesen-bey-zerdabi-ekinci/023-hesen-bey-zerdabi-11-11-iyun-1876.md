@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-11-11-iyun-1876
 sourceId: kxn-1608-t23
-titleAz: '№ 11, 11 iyun 1876'
+titleAz: "Əkinçi, № 11 (11 iyun 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

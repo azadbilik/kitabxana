@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-11-26-may-1877
 sourceId: kxn-1608-t47
-titleAz: '№ 11, 26 may 1877'
+titleAz: "Əkinçi, № 11 (26 may 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

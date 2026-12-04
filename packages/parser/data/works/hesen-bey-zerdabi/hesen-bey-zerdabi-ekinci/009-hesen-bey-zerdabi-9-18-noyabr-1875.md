@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-9-18-noyabr-1875
 sourceId: kxn-1608-t9
-titleAz: '№ 9, 18 noyabr 1875'
+titleAz: "Əkinçi, № 9 (18 noyabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

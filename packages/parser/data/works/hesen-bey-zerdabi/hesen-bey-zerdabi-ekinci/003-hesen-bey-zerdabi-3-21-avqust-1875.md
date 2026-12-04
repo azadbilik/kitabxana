@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-3-21-avqust-1875
 sourceId: kxn-1608-t3
-titleAz: '№ 3, 21 avqust 1875'
+titleAz: "Əkinçi, № 3 (21 avqust 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

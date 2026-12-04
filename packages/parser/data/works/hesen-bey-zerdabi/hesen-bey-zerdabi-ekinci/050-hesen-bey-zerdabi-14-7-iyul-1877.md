@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-14-7-iyul-1877
 sourceId: kxn-1608-t50
-titleAz: '№ 14, 7 iyul 1877'
+titleAz: "Əkinçi, № 14 (7 iyul 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

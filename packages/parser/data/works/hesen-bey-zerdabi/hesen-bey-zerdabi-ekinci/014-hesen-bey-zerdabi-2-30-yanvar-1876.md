@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-2-30-yanvar-1876
 sourceId: kxn-1608-t14
-titleAz: '№ 2, 30 yanvar 1876'
+titleAz: "Əkinçi, № 2 (30 yanvar 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-7-31-mart-1877
 sourceId: kxn-1608-t43
-titleAz: '№ 7, 31 mart 1877'
+titleAz: "Əkinçi, № 7 (31 mart 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

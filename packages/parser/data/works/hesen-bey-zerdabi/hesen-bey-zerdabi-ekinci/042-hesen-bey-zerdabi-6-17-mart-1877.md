@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-6-17-mart-1877
 sourceId: kxn-1608-t42
-titleAz: '№ 6, 17 mart 1877'
+titleAz: "Əkinçi, № 6 (17 mart 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

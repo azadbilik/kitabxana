@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-9-28-aprel-1877
 sourceId: kxn-1608-t45
-titleAz: '№ 9, 28 aprel 1877'
+titleAz: "Əkinçi, № 9 (28 aprel 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

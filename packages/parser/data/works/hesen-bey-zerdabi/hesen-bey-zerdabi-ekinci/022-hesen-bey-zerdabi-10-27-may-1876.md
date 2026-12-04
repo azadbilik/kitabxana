@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-10-27-may-1876
 sourceId: kxn-1608-t22
-titleAz: '№ 10, 27 may 1876'
+titleAz: "Əkinçi, № 10 (27 may 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

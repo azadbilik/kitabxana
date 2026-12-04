@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-24-22-dekabr-1876
 sourceId: kxn-1608-t36
-titleAz: '№ 24, 22 dekabr 1876'
+titleAz: "Əkinçi, № 24 (22 dekabr 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

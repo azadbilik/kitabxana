@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-1-4-yanvar-1877
 sourceId: kxn-1608-t37
-titleAz: '№ 1, 4 yanvar 1877'
+titleAz: "Əkinçi, № 1 (4 yanvar 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

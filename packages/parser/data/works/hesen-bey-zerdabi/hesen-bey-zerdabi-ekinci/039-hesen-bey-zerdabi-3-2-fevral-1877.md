@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-3-2-fevral-1877
 sourceId: kxn-1608-t39
-titleAz: '№ 3, 2 fevral 1877'
+titleAz: "Əkinçi, № 3 (2 fevral 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-8-14-aprel-1877
 sourceId: kxn-1608-t44
-titleAz: '№ 8, 14 aprel 1877'
+titleAz: "Əkinçi, № 8 (14 aprel 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

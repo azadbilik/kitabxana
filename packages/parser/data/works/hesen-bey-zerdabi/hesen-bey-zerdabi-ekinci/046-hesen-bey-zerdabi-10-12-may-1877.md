@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-10-12-may-1877
 sourceId: kxn-1608-t46
-titleAz: '№ 10, 12 may 1877'
+titleAz: "Əkinçi, № 10 (12 may 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

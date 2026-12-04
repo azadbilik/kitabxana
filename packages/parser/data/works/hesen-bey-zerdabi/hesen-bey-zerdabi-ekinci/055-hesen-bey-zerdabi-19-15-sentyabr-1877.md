@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-19-15-sentyabr-1877
 sourceId: kxn-1608-t55
-titleAz: '№ 19, 15 sentyabr 1877'
+titleAz: "Əkinçi, № 19 (15 sentyabr 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

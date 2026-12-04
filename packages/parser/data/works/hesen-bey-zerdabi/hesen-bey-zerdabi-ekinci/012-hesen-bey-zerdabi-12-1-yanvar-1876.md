@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-12-1-yanvar-1876
 sourceId: kxn-1608-t12
-titleAz: '№ 12, 1 yanvar 1876'
+titleAz: "Əkinçi, № 12 (1 yanvar 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

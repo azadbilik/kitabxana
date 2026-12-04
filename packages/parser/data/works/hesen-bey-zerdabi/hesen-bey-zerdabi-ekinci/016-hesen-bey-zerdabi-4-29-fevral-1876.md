@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-4-29-fevral-1876
 sourceId: kxn-1608-t16
-titleAz: '№ 4, 29 fevral 1876'
+titleAz: "Əkinçi, № 4 (29 fevral 1876)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

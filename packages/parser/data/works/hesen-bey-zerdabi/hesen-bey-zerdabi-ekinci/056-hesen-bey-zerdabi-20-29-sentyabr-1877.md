@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-20-29-sentyabr-1877
 sourceId: kxn-1608-t56
-titleAz: '№ 20, 29 sentyabr 1877'
+titleAz: "Əkinçi, № 20 (29 sentyabr 1877)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN

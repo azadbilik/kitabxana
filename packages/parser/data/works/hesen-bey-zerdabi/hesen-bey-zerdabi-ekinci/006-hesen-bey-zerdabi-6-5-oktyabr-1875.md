@@ -1,7 +1,7 @@
 ---
 slug: hesen-bey-zerdabi-6-5-oktyabr-1875
 sourceId: kxn-1608-t6
-titleAz: '№ 6, 5 oktyabr 1875'
+titleAz: "Əkinçi, № 6 (5 oktyabr 1875)"
 authorSlug: hesen-bey-zerdabi
 collectionSlug: hesen-bey-zerdabi-ekinci
 originalLang: AZ_LATIN
