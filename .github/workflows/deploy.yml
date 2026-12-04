@@ -133,6 +133,7 @@ jobs:
             cd /opt/irs-az
             # The job's own token pulls the private images; nothing long-lived on the server
             echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+            prev=$(grep '^IMAGE_TAG=' .env | cut -d= -f2)
             sed -i "s/^IMAGE_TAG=.*/IMAGE_TAG=${{ github.sha }}/" .env
             docker compose pull --quiet
             docker compose up -d --remove-orphans --wait
@@ -144,4 +145,8 @@ jobs:
                 --data '{"purge_everything":true}' > /dev/null && echo "cache purged"
             fi
             docker logout ghcr.io
+            # Every build is tagged by its commit, so prune -f alone never frees them (~1.3 GB a deploy filled the
+            # 38 GB disk on 2026-12-04): keep this build and the previous one (rollback), remove the rest
+            docker images --format '{{.Repository}}:{{.Tag}}' | grep -E '/kitabxana-(api|web):' \
+              | grep -v -e ":${{ github.sha }}$" -e ":${prev:-none}$" | xargs -r docker rmi || true
             docker image prune -f
