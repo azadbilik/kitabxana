@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 year: 1918
-order: 4
+order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=139'
 status: DRAFT
 ---

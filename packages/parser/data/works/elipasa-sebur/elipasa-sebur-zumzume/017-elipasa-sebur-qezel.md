@@ -1,5 +1,7 @@
 ---
 slug: elipasa-sebur-qezel
+previousSlugs:
+  - elipasa-sebur-le-li-dildari-goren-dem-bagri-qan-eyler-meni
 sourceId: anl-130569-t17
 titleAz: Qəzəl
 authorSlug: elipasa-sebur

@@ -1,5 +1,5 @@
 ---
-slug: elipasa-sebur-sukufeyi-xeyal-2
+slug: elipasa-sebur-sukufeyi-xeyal
 sourceId: anl-131308-t1
 titleAz: Şükufeyi-xəyal
 authorSlug: elipasa-sebur

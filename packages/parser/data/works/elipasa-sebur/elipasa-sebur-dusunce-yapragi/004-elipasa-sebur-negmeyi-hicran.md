@@ -1,5 +1,5 @@
 ---
-slug: elipasa-sebur-negmeyi-hicran-2
+slug: elipasa-sebur-negmeyi-hicran
 sourceId: anl-131308-t4
 titleAz: Nəğmeyi-hicran
 authorSlug: elipasa-sebur
