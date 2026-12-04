@@ -1,0 +1,73 @@
+---
+slug: cefer-xendan-bedii-edebiyyatin-esas-predmeti
+sourceId: anl-229714-t20
+titleAz: Bədii ədəbiyyatın əsas predmeti
+authorSlug: cefer-xendan
+collectionSlug: cefer-xendan-secilmis-eserleri
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: ESSAY
+year: 1955
+order: 20
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=229714&pno=69'
+status: DRAFT
+---
+Oxuduğumuz roman, hekayə, dram, şe’r və başqa əsərlərdə həyat həqiqəti öz bədii ifadəsini obrazlı bir şəkildə tapır. Biz bunlarda insan, təbiət aləmindən alınmış müxtəlif hadisələrə rast gəlirik. İlk baxışda adama elə gəlir ki, ədəbiyyatın predmeti onun əhatə etdiyi həyat həqiqəti qədər zəngin və çoxdur. Lakin məsələyə diqqətlə yanaşdıqda görürük ki, ədəbiyyatın əsas mövzusu insandır. M. Qorki ədəbiyyatı insanşunaslıq adlandırarkən, onun bu xüsusiyyətini nəzərə almışdır.
+
+Bədii əsərdə öz ifadəsini tapan həyat həqiqətini öyrənərkən biz, birinci növbədə, tiplərə—insan obrazlarına müraciət edirik. Obrazların xarakteri, psixologiyası, mübarizəsi, ümumiyyətlə həyata münasibəti bizdə həyat həqiqəti haqqında tam real təsəvvür doğurur. Məsələn, C. Cabbarlının «Almas» pyesi kollektivləşmənin ilk dövründə kənddəki sinfi mübarizəni yalnız Almas, Hacı Əhməd və onların ətrafına toplaşan adamlar vasitəsilə təsvir edir. «Od gəlini»ndə ərəb işğalçılarının Azərbaycana basqını zamanı xalqın vəziyyəti, dövrün xüsusiyyətləri, bu işğalın mahiyyəti haqqında öz oxucu və tamaşaçılarına dolğun mə’lumat vermək üçün C. Cabbarlı qüvvətli insan obrazları yaratmışdır. Müxtəlif xarakterli bu insanlar, onların toqquşmaları, öz məqsədləri uğrundakı mübarizəsi yazıçının qələmə aldığı dövrü tam reallığı ilə canlandırır. Yüksək bədii qiymətə malik olan başqa əsərlərdə də vəziyyət belədir. Həyatı bilməmək üzündən obrazları cansız, sxematik, birtərəfli və s. nöqsanları ilə verən, sənətkarlığa yiyələnməyən, obrazlı təfəkkür əvəzinə quru nəsihətçiliyə uyan yazıçılar həmişə müvəffəqiyyətsizliyə uğrayırlar. Dünyanın ən qabaqcıl ideyalı ədəbiyyatını yaradan yazıçılarımızın sənətkarlıqda daha böyük qələbələr əldə etmələri üçün partiyamız onları klassiklərin zəngin yaradıcılıq təcrübələrindən öyrənməyə, sosializm realizminin tələblərinə yiyələnməyə, insanların hiss, fikir, duyğu və həyatlarını dərindən bilməyə çağırır.
+
+Sovet yazıçılarının İkinci Ümumittifaq qurultayına Sov.İKP MK-nın məktubunda deyilir: «Sosializm realizmi sənətkardan tələb edir ki, o, həyatı düzgün, tarixən konkret bir şəkildə və inqilabi inkişaf halında təsvir etsin. Sosializm realizmi vəzifələri səviyyəsində durmaq—insanların əsil həyatını, onların fikir və duyğularını dərindən bilmək deməkdir, onların hisslərinə böyük bir həssaslıqla yanaşmaq və bunu realist ədəbiyyatın əsil nümunələrinə layiq maraqlı və anlaşıqlı bədii formada təsvir etməyi bacarmaq deməkdir, bütün bunları ölkəmizdə yaradılmış sosializm cəmiyyətinin daha da möhkəmlənməsi və kommunizmin qələbə çalması uğrunda fəhlə sinfinin və bütün sovet xalqının böyük mübarizəsini lazımınca başa düşməklə təsvir etmək deməkdir».
+
+Ədəbiyyatın əsas predmetinin insan olduğunu bəşər tarixində yaranan ən gözəl sənət əsərləri də təsdiq etməkdədir. Tarixin hər bir dövründə ən görkəmli yazıçının ən böyük idealı insan və onun taleyi ilə bağlı olduğu kimi, onun arzusu da insanlar—oxucular tərəfindən sevilmək olmuşdur.
+
+Həqiqi incəsənət həyatın fotoşəkli və yaxud eyni deyildir. Böyük sənətkarlar hadisə və tipləri ümumiləşdirmə qabiliyyətinə malikdirlər. Bədii əsərdəki obrazlar ayrı-ayrı fərdlərin deyil, onların təmsil etdikləri sinfin, təbəqənin, qrupun xarakter, tipik cəhətlərini ümumiləşdirdikləri üçün qiymətlidirlər. Əlbəttə, belə qiymətli obrazların yaranmasında yazıçı xəyalı çox mühüm rol oynayır. Həyatdakı insanlar öz-özlüyündə bədii əsər üçün məzmun deyildirlər. Ədəbiyyatın əsas predmeti olan insan yazıçı xəyalından keçdikdən sonra bədii əsərin ideya-məzmununda həlledici rol oynayır, böyük tərbiyəvi əhəmiyyət kəsb edir ki, burada da sənətkarcasına ümumiləşdirmə əsasdır. M. Qorki öyrədir ki, xarakterlər, tiplər yaratmaq üçün şairanə təsəvvür, xəyal, hətta «uydurma» lazımdır. Ədəbiyyatçı ona tanış olan tək bir dükançını, çinovniki, fəhləni təsvir edərsə, o, sadəcə olaraq məhz bir adamın az-çox müvəffəqiyyətli fotoşəklini verə bilər. Lakin bu, ictimai-tərbiyəvi əhəmiyyətdən məhrum olan insan və həyat haqqında bizim təsəvvürümüzü genişləndirməyən fotoqrafiyadır.
+
+Yazıçı yüzlərlə adamın xarakter nişanları, zövqü, hərəkəti, e’tiqadı, danışıq tərzi və s. cəhətlərini bir şəxsiyyətdə birləşdirdiyi zaman tipik obraz yarada bilər.
+
+Bədii əsərin qayəsi, yazıçının onda tərənnüm etdiyi məqsəd də insan obrazları ilə əlaqədardır. Ən gözəl duyğular, ən kəskin nifrət hissləri, sevinc, kədər, həyəcan və s. yalnız obrazlar vasitəsilə verilir. Məhz buna görə də bədii əsərlərin təhlilində insan obrazlarını düzgün şərh etmənin böyük əhəmiyyəti vardır. Məsələn, Cəlil Məmmədquluzadənin «Ölülər» əsərindəki İskəndər obrazını (onun kefliliyinə görə) mənfi obraz kimi şərh edənlər əsərin ideya istiqamətinə düzgün qiymət verə bilməzlər. C. Cabbarlının «Yaşar» pyesindəki İmamyar bir neçə yerdə sovet quruluşunu alqışlayan kolxozçu kimi nəzərə çarpır. Lakin əsərin bütün süjet xəttində onun sovet quruluşunun və xalqın maskalanmış qəddar düşməni olduğu aydın nəzərə çarpır. Başqa bir misal. S. Vurğunun «Vaqif» pyesində Vidadi bir yerdə «tfu sənin üzünə, ey çərxi-fələk»—deyə, allaha qarşı üsyan edir. Buna görə onu allahsız adlandırmaq olmaz. Vidadi obrazını düzgün qiymətləndirmək üçün onun, əsərin süjet xəttindəki bütün roluna nəzər salmaq lazımdır.
+
+Bədii əsərlərdə mürəkkəb, ziddiyyətli, mütərəddid və s. xarakterli obrazlar çox olur. Bunlar əsərin mövzusu, əhatə etdiyi həyat həqiqəti və yazıçının öz dünyakörüşü ilə əlaqədardır.
+
+Yuxarıda dedik ki, ədəbiyyatın əsas predmeti insandır. Lakin elə əsərlər də vardır ki, onlarda insan əvəzinə, təbiət və heyvanlar aləmindən alınmış obrazlar iştirak edirlər. Məsələn:
+
+Dedi: əhsən sənə, a qarğa ağa!
+
+Nə nəzakətlə qonmusan budağa.
+
+(Ə. Sabir, «Qarğa və tülkü»).
+
+Göl söylədi bir gün qonşusu çaya:
+
+Nə axırsan, tökülürsən dəryaya?
+
+(A. Səhhət, «Göl və çay»)
+
+Leyk mənim qışda dəxi yaz kimi,
+
+Yaşıl olur paltarım atlas kimi.
+
+(Ə. Sabir, «Ağacların bəhsi»).
+
+Bu misallardan görünür ki, tülkü, göl və ağac əsərdə yazıçı tərəfindən şəxsləndirilir, nitqləndirilir. Əlbəttə, yazıçı bu təsvirlərdə cəmiyyətdəki ayrı-ayrı insanlara münasibətini, vətənə, xalqa məhəbbətini, yaxud inkişafa mane olan mənfi qüvvələrə nifrətini bildirir. M. Qorkinin «Şahin nəğməsi», «Fırtına quşu» kimi əsərlərində ədibin sinifli cəmiyyətdəki insan və onun mübarizəsi haqqında düşündüyünü anlamaq çətin deyildir. Lakin bə’zi əsərlər də vardır ki, onlardakı obrazların bilavasitə insanı təmsil etdiklərini demək mümkün olmur. Yağış, külək, qar kimi təbii hadisələr, fəsillərin dəyişməsindən bəhs edən şe’rlər və s. bu kimi bədii parçalarda, habelə heyvanlar aləmilə uşaqları tanış etmək üçün yazılan əsərlərdə mütləq bu və ya başqa bir sinfin nümayəndələrini axtarmaq, yaxud insanın xarakter xüsusiyyətlərini izləmək düzgün deyildir. Belə əsərlərdə yazıçı ya öz oxucularına bilik öyrətməyi və yaxud tə’lim—didaktik fikir yürütməyi qarşısına məqsəd qoyur ki, bu özü də insanla əlaqədardır. Qafqazın təbii gözəlliklərini tərənnüm edən Puşkin və Lermontovun şe’rlərinə, Azərbaycanın təbii mənzərələrindən bəhs edən S. Vurğun, Süleyman Rəhimov və başqa yazıçılarımızın əsərlərinə, habelə gülə, çiçəyə, aya, ulduza və s. aid yazılan lirik şe’rlərə gəlincə, burada da insan, yə’ni təsvir olunan obyektə yazıçının münasibəti əsasdır. Demək, bədii ədəbiyyatın hər hansı sahəsini götürsək, orada insanın özü və ya onun həyat həqiqətinə münasibəti nəzərə çarpır.
+
+Əsərdəki hər bir obrazın canlı çıxması üçün yazıçı müxtəlif vasitələrdən istifadə edir, onun daxili aləmi, hissi, həyəcanı, arzu və istəkləri ilə bir sırada, geyimini, hərəkətini, mimikasını və s. təsvir edir. Bə’zi yazıçılar bu obrazlarla əlaqədar olaraq təbiət təsvirlərinə, riç’ətlərə, vasitəli, vasitəsiz nitqlərə, hətta əşya təsvirinə də öz əsərlərində yer verirlər. Məsələn, M. F. Axundov «Puşkinin ölümünə Şərq poeması»nda böyük şairin ölümündən doğan şəxsi kədərinin dərəcəsini bildirmək üçün təbiətlə özü arasında kontrast yaratmış, təbiətdəki şənliyi—hər tərəfin gəlin kimi bəzənməsini, bülbüllərin nəğməsini, çiçəklərin parlamasını və s. göstərdikdən sonra «tək mənim qəlbim uzaq, nəş’əli yerlərdən uzaq» demişdir. C. Cabbarlı, Süleyman Rəhimov, Mir Cəlal kimi yazıçılarımız isə təbiət təsvirilə öz obrazları arasında kontrasta deyil, yaxınlığa daha çox fikir verirlər. Onlar kədər hissini qabarıq göstərmək üçün təbiəti qarlı-boranlı, əksinə, sevinc hissi doğurmaq üçün şən təsvir edirlər. «Bir gəncin manifesti» povestində Baharın faciəli ölümü ilə boranlı-şaxtalı bir qışın təsviri arasında nə qədər uyğunluq vardır! Hər iki halda (kontrast və uyğunluqda) yazıçı öz insan obrazları haqqında daha tə’sirli, daha canlı təsəvvür doğurmağa çalışır. Əşya təsviri də belədir. Məsələn, C. Məmmədquluzadə «Danabaş kəndinin əhvalatları» povestində öz qəhrəmanı Xudayar bəyin portretini daha canlı vermək üçün onun evini, bu evdəki şeylərin təsvirini verir və bu, mənfi tip haqqında oxucuda daha aydın təsəvvür yaradır:
+
+«Xudayar bəy girən xırda bir otaqdı. Yuxarıda başda kürsü qoyulubdu. Kürsünün üstə salınıbdı rəğbətli yekə yorğan, yorğanın üstdən rəğbətli cecim. Otağın işıq gələn yeri iki xırda akoşkadır. Akoşkalar təzə akoşkaya oxşayırlar. Qalan üç divarın hərəsində iki taxta, taxçalarda düzülüb: mücrü, mis və çini qab, bohça. Bir taxçada var bir gəlyan. Sol səmtdən divara iki-üç məcməyi dayanıbdır. Fərşə salınıb üç-dörd tikə palaz və kobud kənd xəlçəsi. Kürsünün üstə nimçə və üstə qoyulub samavar. Samavar təzə dama qoyulubdur. Xülasəyikələm bu ev kəndə görə çox səliqəli evdir».
+
+Göründüyü kimi, bu əşya təsvirləri Xudayar bəyin zövqü, səliqəsi, hətta varı-dövləti haqqında müəyyən təsəvvür oyadır.
+
+Bədii ədəbiyyat həyatı sadəcə olaraq dərk etməklə qalmır, onun məfkurəvi—əxlaqi əhəmiyyəti də böyükdür. Bu isə ədəbiyyatdakı insan obrazları ilə əlaqədardır. Həyatı idrak məsələsi ilə yazıçının sinfi dünyagörüşü, ideologiyası arasında bir vəhdət vardır. M. Qorkinin «Ana», A. Şaiqin «Məktub yetişmədi», A. Səhhətin «Əhmədin qeyrəti» əsərlərində 1905-ci il rus inqilabından sonrakı fəhlələrin obrazlarına rast gəlirik. Lakin bunlar eyni səviyyədə deyildirlər. Bədii obrazlar təmsil etdikləri ictimai həyatın ən tipik, ən xarakter cəhətlərini əks etdirməlidirlər. Bu mə’nada yazıçılar sənətkarlıq cəhətdən fərqlənirlər. Böyük yazıçı bu tələblərə cavab verə bildiyi halda, bə’zi yazıçılar onları seçə bilmirlər. Beləliklə də təhlil zamanı birinin müvəffəqiyyətindən, o birinin isə nöqsanından danışmaq lazımdır.
+
+N. G. Çernışevski bədii ədəbiyyatı «həyatın dərsliyi» adlandırmışdır. Dərslik bütün məsələləri tam təfərrüatı ilə verməyi qarşısına məqsəd qoymadığı kimi, ədəbiyyat da bunu qarşısında məqsəd qoymur. «Həyat dərsliyinə» həyatın hansı məsələlərinin salınması işində yazıçı əməyi, onun idrak və müşahidə qabiliyyəti mühüm rol oynayır. Məsələn, C. Cabbarlı həm «Aydın», həm də «1905-ci ildə» əsərlərində Bakı proletariatının burjuaziyaya qarşı mübarizəsindən bəhs etmişdir. Birinci əsərində o, tipik obrazlar yarada bilmədiyi halda, ikincidə buna çox müvəffəq olmuşdur. Məhz buna görə də birinci əsər fəhlələrin qüdrəti, tarixi mübarizəsi, əsas xarakterləri haqqında dolğun və düzgün mə’lumat verə bilmədiyindən, onun əxlaqi-tərbiyəvi və məfkurəvi tə’siri də ikinci əsərdəki kimi qiymətləndirilə bilməz.
+
+Bədii ədəbiyyatda məfkurəvi-əxlaqi tə’sir həm müsbət, həm də mənfi tiplər vasitəsilə aşılanır. O, müsbət tiplərə hüsn-rəğbət doğurduğu halda, mənfi tiplərə qarşı nifrət hissi oyadır, beləliklə də əsərin məfkurəvi-əxlaqi tə’siri öz rolunu oynayır.
+
+Ədəbiyyatın tərbiyəvi-əxlaqi və məfkurəvi əhəmiyyəti yazıçının estetik zövqü ilə də bağlıdır. Çernışevski «İncəsənətin varlığa estetik münasibəti» əsərində əsil gözəlliyi həyatda görür. Həyata münasibətlə müxtəlif dünyagörüşünə malik olan adamlarda gözəllik anlayışının da müxtəlif olduğunu qeyd edir. Bu, doğrudan da belədir. Məsələn, C. Cabbarlıya görə, «Sevil» əsərində Dilbər xanıma nisbətən Sevil gözəldir. Balaşın estetik zövqü isə tamamilə əksinədir. Yazıçı öz estetik zövqünü oxucularına da aşılamaq istəyir, beləliklə də, əsərin əxlaqi tə’sirini qüvvətləndirməyə çalışır. M. Qorkinin dediyi kimi, bədii əsərdə gözəllik məfhumu etika ilə—əxlaqla üzvi surətdə bağlıdır.
+
+Bədii ədəbiyyatda gənclərin təqlid etdikləri obrazlar çoxdur. Bunlar illər, əsrlər boyu insanlara xoş arzular, xoş əməllər aşılamış, xoşbəxt, azad bir dünya uğrunda mübarizəyə ruhlandırmış, böyük tərbiyəvi əhəmiyyətə malik olmuşlar.
+
+Klassik ədəbi irsin həqiqi varisləri olan sovet yazıçıları dünyada ən qiymətli kapital olan insana öz əsərlərində daha geniş yer verirlər. Bizim ədəbiyyatımızın qəhrəmanı əmək cəbhəsində xariqələr yaradan sadə sovet adamları—fəhlələr, kolxozçular, ziyalılar, habelə sülh, demokratiya uğrunda mübarizə aparan yüksək keyfiyyətli insanlardır. Tarixin heç bir dövründə yüksək keyfiyyətli bu sadə adamlar bədii ədəbiyyatda bu qədər geniş yer tutmamışlar. Demək, cəmiyyətin inkişafı ilə əlaqədar olaraq yüksələn, inkişaf edən, sosializm realizmi əsasında yaranan ən qabaqcıl ədəbiyyatda onun əsas predmeti olan insan daha geniş vüs’ət alır, daha mühüm yer tutur, beləliklə də, ədəbiyyatın tərbiyəvi və məfkurəvi tə’siri daha da artır. Ədəbiyyatımızın bu xüsusiyyətinə partiya yüksək qiymət verir. Sov.İKP MK-nın sovet yazıçılarının İkinci Ümumittifaq qurultayına məktubunda deyilir:
+
+«Sovet xalqı öz yazıçılarını həyata fəal bir surətdə nüfuz edən, bütün ictimai sərvət mənbələrinin coşub-daşacağı və psixologiyası kapitalizm qalıqlarından azad olan yeni insan yetişəcəyi yeni bir cəmiyyət qurmaqda xalqa kömək edən ehtiraslı mübarizlər kimi görmək istəyir. Yazıçılarımız sovet adamlarını kommunizm ideyaları və kommunist əxlaqı ruhunda tərbiyə etməli, şəxsiyyətin hərtərəfli və ahəngdar inkişafına, zəhmətkeşlərin bütün yaradıcılıq qabiliyyəti və bacarığının tamamilə tərəqqi etməsinə kömək etməlidirlər. Həqiqəti ifadə edən bir sənət, sovet adamlarının zəngin daxili aləmini dərindən açıb göstərən böyük fikir və duyğular sənəti yaratmaq, öz qəhrəmanlarının obrazlarında onların əmək fəaliyyətini, ictimai və şəxsi həyatını bütün müxtəlifliyi ilə və qırılmaz vəhdət şəklində təcəssüm etdirmək sovet yazıçılarının borcudur. Bizim ədəbiyyatımız yenilikləri nəinki əks etdirməli, həmçinin bunların qələbəsinə hər vasitə ilə kömək etməlidir».
+
+Dövrümüzün tələblərinə cavab verən yüksək keyfiyyətli sənət əsərləri yaratmaq üçün partiyanın ədəbiyyatdan tələbi belədir.

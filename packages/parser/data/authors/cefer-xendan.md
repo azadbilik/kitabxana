@@ -21,3 +21,5 @@ bioEn: "Jafar Khandan (Hajiyev; 1911–1961), Azerbaijani literary scholar, crit
 **Hacıyev Cəfər Zeynal oğlu (Cəfər Xəndan)** — azərbaycanlı şair, tənqidçi, ədəbiyyatşünas, 1938-ci ildən Azərbaycan Yazıçılar Birliyinin üzvü, filologiya elmləri doktoru (1948), professor (1949).
 
 Gəncə Pedaqoji Texnikumunu bitirmişdir. Azərbaycan Dövlət Pedaqoji İnstitutuna daxil olmuş, həm də fəhlə fakültəsində müəllimlik (1925–1929) etmişdir. İnstitutun Dil və ədəbiyyat fakültəsini bitirdikdən sonra aspiranturaya daxil olmuş, eyni zamanda institutun ədəbiyyat kafedrasının assistenti, sonra dosenti kimi fəaliyyət göstərmişdir (1932–1941).
+
+Saytda onun Sabir haqqında bioqrafik povesti «Şairin həyatı» (Gənclik, 1977) və «Seçilmiş əsərləri»ndən (Azərnəşr, 1972) 33 məqaləsi — Mirzə Fətəli, Nizami, Mirzə Cəlil, Səhhət, Şaiq, Səməd Vurğun haqqında yazıları və ədəbiyyat nəzəriyyəsinə dair əsərləri verilir.
