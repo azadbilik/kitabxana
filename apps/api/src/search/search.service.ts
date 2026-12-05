@@ -14,7 +14,7 @@ const quoted = (value: string) => `"${value.replace(/\\/g, '\\\\').replace(/"/g,
 
 const INDEXED = {
   author: { select: { nameAz: true, nameRu: true, slug: true, status: true } },
-  collection: { select: { titleAz: true } },
+  collection: { select: { id: true, titleAz: true, isWhole: true } },
   translations: {
     where: { status: 'PUBLISHED' },
     select: { language: true, body: true, isDefault: true },
@@ -29,8 +29,17 @@ type IndexedWork = Prisma.WorkGetPayload<{ include: typeof INDEXED }>;
  */
 const PART_WORD = /(^|\s)(məclis|pərdə|hissə|fəsil|şəkil|epiloq|proloq|müqəddimə)(?=$|[\s,.])/iu;
 const PART = (title: string) => /^(\d+|[IVXLC]+)\.?$/.test(title) || (title.length <= 40 && PART_WORD.test(title));
-export const partOf = (work: { titleAz: string; collection: { titleAz: string } | null }) =>
-  work.collection && work.collection.titleAz !== work.titleAz && PART(work.titleAz.trim()) ? work.collection.titleAz : null;
+export const partOf = (work: { titleAz: string; collection: { titleAz: string; isWhole?: boolean } | null }) =>
+  work.collection && work.collection.titleAz !== work.titleAz && (work.collection.isWhole || PART(work.titleAz.trim()))
+    ? work.collection.titleAz
+    : null;
+
+/**
+ * What a search result stands for: a book that is one work in parts (Collection.isWhole) is
+ * one result, its best-matching part, so a novel doesn't fill the page chapter by chapter
+ */
+export const entryOf = (work: { id: string; collection: { id: string; isWhole: boolean } | null }) =>
+  work.collection?.isWhole ? `book:${work.collection.id}` : work.id;
 
 /** Only published works of published authors are searchable */
 const searchable = (work: IndexedWork) => work.status === 'PUBLISHED' && work.author.status === 'PUBLISHED';
@@ -74,13 +83,17 @@ function document(work: IndexedWork) {
     lang: work.originalLang,
     // For the "has a translation" filter
     translated: work.translations.length > 0,
+    entry: entryOf(work),
   };
 }
 
 const FILTERABLE = ['authorSlug', 'genre', 'form', 'lang', 'year'];
-// Filterable only once a full reindex has turned it on (see reindexAll): adding a filterable
-// attribute makes Meilisearch reprocess every document, which must not happen on a mere restart
+// Filterable only once a full reindex has turned them on (see reindexAll): adding a filterable
+// attribute makes Meilisearch reprocess every document, which must not happen on a mere restart.
+// `entry` is the distinct key of a result (entryOf), which Meilisearch wants filterable
 const TRANSLATED = 'translated';
+const ENTRY = 'entry';
+const LATE = [TRANSLATED, ENTRY];
 const FACETS = ['authorSlug', 'genre', 'lang'] as const;
 type Facet = (typeof FACETS)[number];
 const FACET_AUTHORS = 12;
@@ -106,6 +119,12 @@ export class SearchService implements OnModuleInit {
   private status: ReindexStatus = { state: 'idle', indexed: 0, total: 0, removed: 0, startedAt: null, finishedAt: null, error: null };
   /** Whether the index can filter on `translated` yet */
   private translatedFilter = false;
+  /** Whether results can be made distinct by `entry` yet */
+  private entryFilter = false;
+  /** The late attributes (LATE) the index already filters on */
+  private get lateFilters() {
+    return [...(this.translatedFilter ? [TRANSLATED] : []), ...(this.entryFilter ? [ENTRY] : [])];
+  }
 
   constructor(
     private config: ConfigService,
@@ -120,7 +139,9 @@ export class SearchService implements OnModuleInit {
   async onModuleInit() {
     try {
       const index = this.client.index('works');
-      this.translatedFilter = (await index.getFilterableAttributes()).includes(TRANSLATED);
+      const filterable = await index.getFilterableAttributes();
+      this.translatedFilter = filterable.includes(TRANSLATED);
+      this.entryFilter = filterable.includes(ENTRY);
       await index.updateSettings({
         // Meilisearch stops counting at 1,000 by default, which undercounts any big author
         // (Saib alone has 7,743 works); keep the count exact for the whole library
@@ -145,7 +166,7 @@ export class SearchService implements OnModuleInit {
           'bodyRu',
           'bodyEn',
         ],
-        filterableAttributes: [...FILTERABLE, ...(this.translatedFilter ? [TRANSLATED] : [])],
+        filterableAttributes: [...FILTERABLE, ...this.lateFilters],
         sortableAttributes: ['year', 'titleAz'],
         displayedAttributes: [
           'id',
@@ -232,14 +253,16 @@ export class SearchService implements OnModuleInit {
     const filters = Object.values(active);
 
     const limit = Math.min(Math.max(dto.limit ?? 20, 1), 100);
-    const offset = ((dto.page ?? 1) - 1) * limit;
 
     try {
       const result = await this.client.index('works').search(dto.q, {
         filter: filters.length ? filters : undefined,
-        limit,
-        offset,
+        // Pages rather than an offset: then Meilisearch counts exactly, and counts the facets
+        // by distinct entry too (with offset/limit they count every part of a book)
+        hitsPerPage: limit,
+        page: dto.page ?? 1,
         showMatchesPosition: true,
+        ...(this.entryFilter && { distinct: ENTRY }),
         ...(dto.facets && { facets: [...FACETS, ...(this.translatedFilter ? [TRANSLATED] : [])] }),
       });
 
@@ -258,6 +281,7 @@ export class SearchService implements OnModuleInit {
           bodyAzPlain,
           authorNamePlain,
           partOfPlain,
+          entry: _entry,
           _matchesPosition: mp = {},
           ...hit
         }) => {
@@ -298,6 +322,7 @@ export class SearchService implements OnModuleInit {
         },
       );
       const { facetDistribution, facetStats, ...rest } = result;
+      const total = result.totalHits ?? 0;
       const slugOf = (hit: object) => (hit as { authorSlug?: string }).authorSlug ?? '';
       // The index has no English author names; the page shows them in English
       const english = await this.prisma.author.findMany({
@@ -315,8 +340,10 @@ export class SearchService implements OnModuleInit {
       const wordCount = new Map(counted.map((w) => [w.id, w.wordCount]));
       return {
         ...rest,
+        // The name the site has always read the count by
+        estimatedTotalHits: total,
         hits: hits.map((h) => ({ ...h, authorNameEn: nameEn.get(slugOf(h)) ?? null, wordCount: wordCount.get(idOf(h)) ?? null })),
-        ...(dto.facets && { facets: await this.facetCounts(dto, active, facetDistribution ?? {}, result.estimatedTotalHits ?? 0) }),
+        ...(dto.facets && { facets: await this.facetCounts(dto, active, facetDistribution ?? {}, total) }),
       };
     } catch (err) {
       // An empty 200 would say "nothing found" and be cached as such
@@ -352,7 +379,12 @@ export class SearchService implements OnModuleInit {
     const counts = async (facet: Facet) => {
       if (!active[facet]) return own[facet] ?? {};
       const others = Object.entries(active).filter(([key]) => key !== facet).map(([, filter]) => filter);
-      const result = await index.search(dto.q, { filter: others.length ? others : undefined, limit: 0, facets: [facet] });
+      const result = await index.search(dto.q, {
+        filter: others.length ? others : undefined,
+        hitsPerPage: 0,
+        facets: [facet],
+        ...(this.entryFilter && { distinct: ENTRY }),
+      });
       return result.facetDistribution?.[facet] ?? {};
     };
     const [bySlug, genre, lang] = await Promise.all(FACETS.map(counts));
@@ -443,14 +475,20 @@ export class SearchService implements OnModuleInit {
     const status = this.status;
     try {
       status.total = await this.prisma.work.count({ where });
-      // A full reindex is the one place the "has a translation" filter is switched on
+      // A full reindex is the one place the late filters are switched on: `translated` before
+      // the documents go in (they all carry it already), `entry` after (it is new to them)
       if (!this.translatedFilter) {
-        const task = await this.client.index('works').updateFilterableAttributes([...FILTERABLE, TRANSLATED]);
+        const task = await this.client.index('works').updateFilterableAttributes([...FILTERABLE, ...this.lateFilters, TRANSLATED]);
         // Searches ask for the facet as soon as the flag is set, so the setting must be in place first
         await this.client.waitForTask(task.taskUid, { timeOutMs: 15 * 60_000 });
         this.translatedFilter = true;
       }
       await this.indexWhere(where, (n) => (status.indexed += n));
+      if (!this.entryFilter) {
+        const task = await this.client.index('works').updateFilterableAttributes([...FILTERABLE, ...LATE]);
+        await this.client.waitForTask(task.taskUid, { timeOutMs: 15 * 60_000 });
+        this.entryFilter = true;
+      }
 
       // Adding never removes, so drop documents for works that were unpublished or deleted
       const ids = await this.prisma.work.findMany({ where, select: { id: true } });

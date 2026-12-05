@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { partOf } from './search.service';
+import { entryOf, partOf } from './search.service';
 
 const work = (titleAz: string, collection = 'Dəli Kür') => ({ titleAz, collection: { titleAz: collection } });
 
@@ -13,5 +13,16 @@ describe('partOf', () => {
       expect(partOf(work(t, 'Şeirlər'))).toBeNull();
     expect(partOf({ titleAz: '1', collection: null })).toBeNull();
     expect(partOf(work('Dəli Kür'))).toBeNull();
+  });
+  it('names the book for any part of a book that is one work, whatever its title', () => {
+    expect(partOf({ titleAz: 'Qaçış', collection: { titleAz: 'Əclafların qanunu', isWhole: true } })).toBe('Əclafların qanunu');
+  });
+});
+
+describe('entryOf', () => {
+  it('makes the parts of a book that is one work one result, other works their own', () => {
+    expect(entryOf({ id: 'w1', collection: { id: 'c1', isWhole: true } })).toBe('book:c1');
+    expect(entryOf({ id: 'w2', collection: { id: 'c2', isWhole: false } })).toBe('w2');
+    expect(entryOf({ id: 'w3', collection: null })).toBe('w3');
   });
 });
