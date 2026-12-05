@@ -262,7 +262,7 @@ export class AuthorsService {
           },
         },
         artworks: publishedArtworks,
-        _count: { select: { works: { where: published } } },
+        _count: { select: countedWorks },
       },
     });
     if (!author) throw new NotFoundException('Author not found');
@@ -281,7 +281,7 @@ export class AuthorsService {
       bioRu: author.bioRu ? renderMarkdown(author.bioRu) : null,
       bioEn: author.bioEn ? renderMarkdown(author.bioEn) : null,
       collections: await withPlayParts(this.prisma, collections.map(({ _count: n, ...c }) => ({ ...c, workCount: n.works }))),
-      worksCount: _count.works,
+      worksCount: worksOf(_count),
       standaloneCount,
     };
   }

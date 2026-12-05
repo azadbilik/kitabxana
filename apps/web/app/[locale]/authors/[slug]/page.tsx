@@ -72,6 +72,9 @@ export default async function AuthorPage({ params }: Props) {
     note: bookCount(home, c),
   }));
   const allWorksHref = worksPath(locale, { author: slug });
+  // Books that are one work in parts count once (worksCount); when they are all there is, the shelf already shows every work
+  const wholeBooks = author.collections.filter((c) => c.isWhole).length;
+  const hasMoreWorks = author.worksCount > wholeBooks;
 
   return (
     <div className="container page-content author-page">
@@ -192,7 +195,7 @@ export default async function AuthorPage({ params }: Props) {
             id="author-books"
             sameAuthor
             title={book('books')}
-            more={author.worksCount > 0 ? { href: allWorksHref, label: t('all_works', { count: author.worksCount }) } : undefined}
+            more={hasMoreWorks ? { href: allWorksHref, label: t('all_works', { count: author.worksCount }) } : undefined}
             books={books}
           />
         </div>
