@@ -34,3 +34,14 @@ export function inReadingBand(band: ReadingBand): Prisma.WorkWhereInput {
     ],
   };
 }
+
+/** The band a text of this many words falls in, by the same edges as inReadingBand; none for 0 words */
+export function readingBandOf(wordCount: number, genre: string): ReadingBand | null {
+  if (wordCount <= 0) return null;
+  const wpm = genre === 'POEM' ? VERSE_WPM : PROSE_WPM;
+  for (const [band, range] of Object.entries(READING_BANDS) as [ReadingBand, readonly [number, number]][]) {
+    const w = words(range, wpm) as { gte: number; lt?: number };
+    if (wordCount >= w.gte && (w.lt === undefined || wordCount < w.lt)) return band;
+  }
+  return null;
+}

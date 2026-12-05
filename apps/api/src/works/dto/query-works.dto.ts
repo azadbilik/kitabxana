@@ -87,6 +87,14 @@ export class QueryWorksDto {
   @IsIn(['az', 'ru', 'en'])
   readableIn?: 'az' | 'ru' | 'en';
 
+  @ApiPropertyOptional({
+    description: 'whole: a book that is one work in parts (a novel by chapter, a play by act) is one entry, its first part carrying `book`',
+    enum: ['whole'],
+  })
+  @IsOptional()
+  @IsIn(['whole'])
+  books?: 'whole';
+
   @ApiPropertyOptional({ description: 'Include all statuses (for admin)' })
   @IsOptional()
   all?: string;

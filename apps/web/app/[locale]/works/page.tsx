@@ -12,6 +12,8 @@ import { Pagination } from '@/components/ui/Pagination';
 import { parseWorkFacets, worksPath, type WorkFilters } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
+import { bookCount } from '@/lib/books';
+import type { BookSummary } from '@/lib/api';
 
 export const dynamic = 'force-dynamic';
 
@@ -37,6 +39,8 @@ interface WorkItem {
   collection: { slug: string; titleAz: string } | null;
   incipit?: Incipit;
   wordCount?: number;
+  /** A book that is one work in parts, this being its first part: the list shows the book */
+  book?: Pick<BookSummary, 'slug' | 'titleAz' | 'titleRu' | 'titleEn' | 'workCount' | 'isWhole' | 'parts'> & { wordCount: number };
 }
 
 interface WorksResponse {
@@ -87,6 +91,7 @@ function worksQuery(locale: string, filters: WorkFilters, view: View) {
   query.set('sort', view.sort ?? 'popular');
   if (view.sort === 'title') query.set('titleLang', uiLang);
   query.set('incipit', uiLang);
+  query.set('books', 'whole');
   return query;
 }
 
@@ -142,11 +147,12 @@ export default async function WorksPage({ params, searchParams }: Props) {
   /** The list under other filters or another order, from page one */
   const href = (f: WorkFilters, change: Partial<View> = {}) => worksPath(locale, f, { ...view, page: undefined, ...change });
 
-  const [result, tags, t, tt] = await Promise.all([
+  const [result, tags, t, tt, home] = await Promise.all([
     api.getWorks(worksQuery(locale, filters, view)) as Promise<WorksResponse>,
     api.getTags().catch(() => []),
     getTranslations({ locale, namespace: 'works' }),
     getTranslations({ locale, namespace: 'tags' }),
+    getTranslations({ locale, namespace: 'home' }),
   ]);
   const themes = tags.filter((tag) => tag.kind === 'THEME' && tag.works > 0);
   const sortLabel: Record<Sort, string> = { popular: t('sort_popular'), year: t('sort_year'), title: t('sort_title') };
@@ -218,20 +224,21 @@ export default async function WorksPage({ params, searchParams }: Props) {
       <div className="card-grid card-grid--3 work-card-grid">
         {result.data.map((work) => {
           const form = work.form && work.form !== 'OTHER' ? labels.form(work.form) : null;
+          const { book } = work;
           return (
             <WorkCard
               key={work.id}
-              href={localePath(locale, `/works/${work.slug}`)}
-              title={localized(work, 'title', locale) ?? work.titleAz}
+              href={localePath(locale, book ? `/collections/${book.slug}` : `/works/${work.slug}`)}
+              title={(book ? localized(book, 'title', locale) ?? book.titleAz : null) ?? localized(work, 'title', locale) ?? work.titleAz}
               originalLang={work.originalLang}
               incipit={work.incipit}
               meta={
                 <>
                   <span>{localized(work.author, 'name', locale) ?? work.author.nameAz}</span>
-                  {form && (
+                  {(book || form) && (
                     <>
                       <span className="dot" aria-hidden="true" />
-                      <span>{form}</span>
+                      <span>{book ? bookCount(home, book) : form}</span>
                     </>
                   )}
                   {work.year && (
@@ -240,7 +247,7 @@ export default async function WorksPage({ params, searchParams }: Props) {
                       <span>{work.yearApprox && '~'}{work.year}</span>
                     </>
                   )}
-                  <ReadingTimeMeta words={work.wordCount} genre={work.genre} locale={locale} />
+                  <ReadingTimeMeta words={book?.wordCount ?? work.wordCount} genre={work.genre} locale={locale} />
                 </>
               }
             />

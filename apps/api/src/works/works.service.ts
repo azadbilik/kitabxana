@@ -8,7 +8,9 @@ import { CreateWorkDto, UpdateWorkDto } from './dto/create-work.dto';
 import { QueryWorksDto } from './dto/query-works.dto';
 import { safeWorkBase, slugify, uniqueSlug } from '../common/utils/slug';
 import { renderMarkdown } from '../common/utils/markdown';
-import { inReadingBand } from './reading-time';
+import { inReadingBand, readingBandOf } from './reading-time';
+import { wholeBooks, type WholeBook } from './whole-books';
+import { withPlayParts } from '../collections/parts';
 import { SimilarIndex, pickSimilar } from './similar';
 import { paginationArgs, paginatedResult } from '../common/utils/pagination';
 import { RTL_LANGUAGES } from '@irs-az/shared';
@@ -158,17 +160,23 @@ export class WorksService implements OnApplicationShutdown {
    *   turns, each giving its most-read work not yet listed, in book order where reads tie —
    *   so the first page is thirty authors' best-read works, not thirty works of one author.
    */
-  private async orderedIds(where: Prisma.WorkWhereInput, sort: 'title' | 'popular', titleLang: UiLang = 'az') {
-    const key = `${sort}|${titleLang}|${JSON.stringify(where)}`;
+  private async orderedIds(where: Prisma.WorkWhereInput, sort: 'title' | 'popular', titleLang: UiLang = 'az', grouped = false) {
+    const key = `${sort}|${titleLang}|${grouped}|${JSON.stringify(where)}`;
     const hit = this.orders.get(key);
     if (hit && hit.expires > Date.now()) return hit.ids;
 
     let ids: string[];
     if (sort === 'title') {
       const field = ({ az: 'titleAz', ru: 'titleRu', en: 'titleEn' } as const)[titleLang];
-      const rows = await this.prisma.work.findMany({ where, select: { id: true, titleAz: true, titleRu: true, titleEn: true } });
+      const titles = { titleAz: true, titleRu: true, titleEn: true } as const;
+      const rows = await this.prisma.work.findMany({
+        where,
+        select: { id: true, ...titles, collection: { select: { isWhole: true, ...titles } } },
+      });
       const collator = new Intl.Collator(titleLang, { sensitivity: 'base', ignorePunctuation: true, numeric: true });
       ids = rows
+        // A book's first part stands for the book (books=whole): sorted by the book's title
+        .map((r) => (grouped && r.collection?.isWhole ? { ...r.collection, id: r.id } : r))
         .map((r) => ({ id: r.id, title: r[field] || r.titleAz }))
         .sort((a, b) => collator.compare(a.title, b.title) || (a.id < b.id ? -1 : 1))
         .map((r) => r.id);
@@ -209,10 +217,40 @@ export class WorksService implements OnApplicationShutdown {
     return ids;
   }
 
+  private wholeIndex: { books: WholeBook[]; expires: number } | null = null;
+
+  /** Every visible book that is one work in parts, with its first part and totals (cached like the orders) */
+  private async wholeBookIndex() {
+    if (this.wholeIndex && this.wholeIndex.expires > Date.now()) return this.wholeIndex.books;
+    const parts = await this.prisma.work.findMany({
+      where: { ...VISIBLE_WORK, collection: { isWhole: true } },
+      select: { id: true, collectionId: true, order: true, wordCount: true, genre: true },
+    });
+    const books = wholeBooks(parts.map((p) => ({ ...p, collectionId: p.collectionId! })));
+    this.wholeIndex = { books, expires: Date.now() + ORDER_TTL_MS };
+    return books;
+  }
+
   private daily = new Map<UiLang, Awaited<ReturnType<WorksService['loadDaily']>>>();
 
   async findAll(query: QueryWorksDto) {
     const { skip, take, page, limit } = paginationArgs(query);
+
+    // books=whole: a book in parts is its first part, kept when the whole book's reading time is in the band
+    const grouped = query.books === 'whole';
+    const books = grouped ? await this.wholeBookIndex() : [];
+    const firstIds = books.filter((b) => !query.time || readingBandOf(b.wordCount, b.genre) === query.time).map((b) => b.firstId);
+    const timeClause: Prisma.WorkWhereInput[] = query.time ? [inReadingBand(query.time)] : [];
+    const partsClause: Prisma.WorkWhereInput[] = grouped
+      ? [
+          {
+            OR: [
+              { AND: [{ OR: [{ collectionId: null }, { collection: { isWhole: false } }] }, ...timeClause] },
+              { id: { in: firstIds } },
+            ],
+          },
+        ]
+      : timeClause;
 
     const where: Prisma.WorkWhereInput = {
       ...(query.all !== 'true' && VISIBLE_WORK),
@@ -226,8 +264,8 @@ export class WorksService implements OnApplicationShutdown {
       }),
       ...(query.tag && { tags: { some: { tag: { slug: query.tag }, source: { not: 'REJECTED' } } } }),
       // Each brings its own OR, so they go side by side under AND
-      ...((query.readableIn || query.time) && {
-        AND: [...(query.readableIn ? [readableIn(query.readableIn)] : []), ...(query.time ? [inReadingBand(query.time)] : [])],
+      ...((query.readableIn || partsClause.length > 0) && {
+        AND: [...(query.readableIn ? [readableIn(query.readableIn)] : []), ...partsClause],
       }),
       ...(query.q && {
         OR: (['titleAz', 'titleRu', 'titleEn'] as const).map((field) => ({
@@ -255,19 +293,33 @@ export class WorksService implements OnApplicationShutdown {
         select: { slug: true, nameAz: true, nameRu: true, nameEn: true },
       },
       collection: {
-        select: { slug: true, titleAz: true, titleRu: true, titleEn: true },
+        select: { id: true, slug: true, titleAz: true, titleRu: true, titleEn: true, genre: true, isWhole: true },
       },
     } satisfies Prisma.WorkSelect;
-    const withIncipits = (data: object[]): object[] =>
-      incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0])) : data;
+    const bookOf = new Map(books.map((b) => [b.collectionId, b]));
+    /** The book a first part stands for (books=whole): its titles, parts and whole reading length */
+    const withBooks = async (data: object[]): Promise<object[]> => {
+      if (!grouped) return data;
+      type Row = { collection: { id: string; slug: string; titleAz: string; titleRu: string | null; titleEn: string | null; genre: string; isWhole: boolean } | null };
+      const whole = (data as Row[]).filter((w) => w.collection?.isWhole && bookOf.has(w.collection.id)).map((w) => w.collection!);
+      const counted = new Map((await withPlayParts(this.prisma, whole)).map((c) => [c.id, c]));
+      return (data as Row[]).map((w) => {
+        const c = w.collection && counted.get(w.collection.id);
+        if (!c) return w;
+        const b = bookOf.get(c.id)!;
+        return { ...w, book: { ...c, workCount: b.parts, wordCount: b.wordCount } };
+      });
+    };
+    const withIncipits = (data: object[]): Promise<object[]> =>
+      withBooks(incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0])) : data);
 
     if (query.sort === 'title' || query.sort === 'popular') {
-      const ids = await this.orderedIds(where, query.sort, query.titleLang);
+      const ids = await this.orderedIds(where, query.sort, query.titleLang, grouped);
       const pageIds = ids.slice(skip, skip + take);
       const found = await this.prisma.work.findMany({ where: { id: { in: pageIds } }, select });
       const byId = new Map(found.map((w) => [w.id, w]));
       const data = pageIds.map((id) => byId.get(id)).filter((w): w is (typeof found)[number] => !!w);
-      return paginatedResult(withIncipits(data), ids.length, page, limit);
+      return paginatedResult(await withIncipits(data), ids.length, page, limit);
     }
 
     const [data, total] = await this.prisma.$transaction([
@@ -285,7 +337,7 @@ export class WorksService implements OnApplicationShutdown {
       this.prisma.work.count({ where }),
     ]);
 
-    return paginatedResult(withIncipits(data), total, page, limit);
+    return paginatedResult(await withIncipits(data), total, page, limit);
   }
 
   async findById(id: string) {
