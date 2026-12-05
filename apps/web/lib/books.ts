@@ -37,3 +37,29 @@ export function bookCount(
   if (b.parts) return t(`play_${b.parts.unit}`, { count: b.parts.count });
   return t(b.isWhole ? 'chapter_count' : 'work_count', { count: workCount });
 }
+
+/** A book that is one work in parts, as GET /works?books=whole hands it with its first part */
+export type ListedBook = Pick<BookSummary, 'slug' | 'titleAz' | 'titleRu' | 'titleEn' | 'workCount' | 'isWhole' | 'parts'> & {
+  wordCount: number;
+};
+
+/**
+ * A row of a works list as its card shows it: the work, or the book its first part stands for
+ * (link, title, parts in place of the verse form, the whole book's reading length)
+ */
+export function listedEntry(
+  work: { slug: string; titleAz: string; titleRu: string | null; titleEn: string | null; wordCount?: number; book?: ListedBook },
+  locale: string,
+  t: (key: any, values: { count: number }) => string,
+) {
+  const { book } = work;
+  if (!book) {
+    return { href: localePath(locale, `/works/${work.slug}`), title: localized(work, 'title', locale) ?? work.titleAz, parts: null, words: work.wordCount };
+  }
+  return {
+    href: localePath(locale, `/collections/${book.slug}`),
+    title: localized(book, 'title', locale) ?? book.titleAz,
+    parts: bookCount(t, book),
+    words: book.wordCount,
+  };
+}

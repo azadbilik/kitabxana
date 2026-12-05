@@ -11,24 +11,36 @@ const VISIBLE: Prisma.WorkTagWhereInput = {
 const SOURCES = ['RULE', 'EDITOR', 'REJECTED'] as const;
 const ASSIGNMENTS_PAGE = 50;
 
+/**
+ * Works under a tag as readers count them, per tag or per author: a book that is one work in
+ * parts (Collection.isWhole) counts once when any of its parts carries the tag
+ */
+const countedUnderTag = (by: 'tag' | 'author', tagId?: string) => Prisma.sql`
+  SELECT ${by === 'tag' ? Prisma.sql`wt."tagId"` : Prisma.sql`w."authorId"`} AS key,
+         COUNT(DISTINCT CASE WHEN c."isWhole" THEN 'book:' || c.id ELSE w.id END)::int AS n
+  FROM "WorkTag" wt
+  JOIN "Work" w ON w.id = wt."workId"
+  JOIN "Author" a ON a.id = w."authorId"
+  LEFT JOIN "Collection" c ON c.id = w."collectionId"
+  WHERE wt.source <> 'REJECTED' AND w.status = 'PUBLISHED' AND a.status = 'PUBLISHED'
+    ${tagId ? Prisma.sql`AND wt."tagId" = ${tagId}` : Prisma.empty}
+  GROUP BY 1`;
+
 @Injectable()
 export class TagsService {
   constructor(private prisma: PrismaService) {}
 
   /** Every tag with its count of published works, in display order */
   async findAll() {
-    const tags = await this.prisma.tag.findMany({
-      orderBy: [{ kind: 'asc' }, { order: 'asc' }],
-      select: {
-        slug: true,
-        kind: true,
-        nameAz: true,
-        nameRu: true,
-        nameEn: true,
-        _count: { select: { works: { where: VISIBLE } } },
-      },
-    });
-    return tags.map(({ _count, ...tag }) => ({ ...tag, works: _count.works }));
+    const [tags, counts] = await Promise.all([
+      this.prisma.tag.findMany({
+        orderBy: [{ kind: 'asc' }, { order: 'asc' }],
+        select: { id: true, slug: true, kind: true, nameAz: true, nameRu: true, nameEn: true },
+      }),
+      this.prisma.$queryRaw<{ key: string; n: number }[]>(countedUnderTag('tag')),
+    ]);
+    const count = new Map(counts.map((c) => [c.key, c.n]));
+    return tags.map(({ id, ...tag }) => ({ ...tag, works: count.get(id) ?? 0 }));
   }
 
   /** One tag, plus the authors who have works under it (for author × tag filters) */
@@ -39,21 +51,17 @@ export class TagsService {
     });
     if (!tag) throw new NotFoundException('Tag not found');
 
-    const byAuthor = await this.prisma.work.groupBy({
-      by: ['authorId'],
-      where: { status: 'PUBLISHED', author: { status: 'PUBLISHED' }, tags: { some: { tagId: tag.id, source: { not: 'REJECTED' } } } },
-      _count: { _all: true },
-    });
+    const byAuthor = await this.prisma.$queryRaw<{ key: string; n: number }[]>(countedUnderTag('author', tag.id));
     const authors = await this.prisma.author.findMany({
-      where: { id: { in: byAuthor.map((a) => a.authorId) } },
+      where: { id: { in: byAuthor.map((a) => a.key) } },
       select: { id: true, slug: true, nameAz: true, nameRu: true, nameEn: true },
     });
-    const count = new Map(byAuthor.map((a) => [a.authorId, a._count._all]));
+    const count = new Map(byAuthor.map((a) => [a.key, a.n]));
 
     const { id, ...rest } = tag;
     return {
       ...rest,
-      works: byAuthor.reduce((sum, a) => sum + a._count._all, 0),
+      works: byAuthor.reduce((sum, a) => sum + a.n, 0),
       authors: authors
         .map(({ id: authorId, ...a }) => ({ ...a, works: count.get(authorId) ?? 0 }))
         .sort((a, b) => b.works - a.works),

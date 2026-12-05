@@ -12,8 +12,7 @@ import { Pagination } from '@/components/ui/Pagination';
 import { parseWorkFacets, worksPath, type WorkFilters } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
-import { bookCount } from '@/lib/books';
-import type { BookSummary } from '@/lib/api';
+import { listedEntry, type ListedBook } from '@/lib/books';
 
 export const dynamic = 'force-dynamic';
 
@@ -40,7 +39,7 @@ interface WorkItem {
   incipit?: Incipit;
   wordCount?: number;
   /** A book that is one work in parts, this being its first part: the list shows the book */
-  book?: Pick<BookSummary, 'slug' | 'titleAz' | 'titleRu' | 'titleEn' | 'workCount' | 'isWhole' | 'parts'> & { wordCount: number };
+  book?: ListedBook;
 }
 
 interface WorksResponse {
@@ -224,21 +223,21 @@ export default async function WorksPage({ params, searchParams }: Props) {
       <div className="card-grid card-grid--3 work-card-grid">
         {result.data.map((work) => {
           const form = work.form && work.form !== 'OTHER' ? labels.form(work.form) : null;
-          const { book } = work;
+          const entry = listedEntry(work, locale, home);
           return (
             <WorkCard
               key={work.id}
-              href={localePath(locale, book ? `/collections/${book.slug}` : `/works/${work.slug}`)}
-              title={(book ? localized(book, 'title', locale) ?? book.titleAz : null) ?? localized(work, 'title', locale) ?? work.titleAz}
+              href={entry.href}
+              title={entry.title}
               originalLang={work.originalLang}
               incipit={work.incipit}
               meta={
                 <>
                   <span>{localized(work.author, 'name', locale) ?? work.author.nameAz}</span>
-                  {(book || form) && (
+                  {(entry.parts ?? form) && (
                     <>
                       <span className="dot" aria-hidden="true" />
-                      <span>{book ? bookCount(home, book) : form}</span>
+                      <span>{entry.parts ?? form}</span>
                     </>
                   )}
                   {work.year && (
@@ -247,7 +246,7 @@ export default async function WorksPage({ params, searchParams }: Props) {
                       <span>{work.yearApprox && '~'}{work.year}</span>
                     </>
                   )}
-                  <ReadingTimeMeta words={book?.wordCount ?? work.wordCount} genre={work.genre} locale={locale} />
+                  <ReadingTimeMeta words={entry.words} genre={work.genre} locale={locale} />
                 </>
               }
             />

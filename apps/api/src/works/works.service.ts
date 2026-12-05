@@ -239,18 +239,35 @@ export class WorksService implements OnApplicationShutdown {
     // books=whole: a book in parts is its first part, kept when the whole book's reading time is in the band
     const grouped = query.books === 'whole';
     const books = grouped ? await this.wholeBookIndex() : [];
-    const firstIds = books.filter((b) => !query.time || readingBandOf(b.wordCount, b.genre) === query.time).map((b) => b.firstId);
-    const timeClause: Prisma.WorkWhereInput[] = query.time ? [inReadingBand(query.time)] : [];
+    // and under a tag when any of its parts carries it (tags are put on parts, not books)
+    const tagged = query.tag && { tags: { some: { tag: { slug: query.tag }, source: { not: 'REJECTED' as const } } } };
+    const taggedBooks =
+      grouped && tagged
+        ? new Set(
+            (
+              await this.prisma.work.findMany({
+                where: { ...VISIBLE_WORK, ...tagged, collection: { isWhole: true } },
+                select: { collectionId: true },
+                distinct: ['collectionId'],
+              })
+            ).map((w) => w.collectionId),
+          )
+        : null;
+    const firstIds = books
+      .filter((b) => !query.time || readingBandOf(b.wordCount, b.genre) === query.time)
+      .filter((b) => !taggedBooks || taggedBooks.has(b.collectionId))
+      .map((b) => b.firstId);
+    const partFilters: Prisma.WorkWhereInput[] = [...(query.time ? [inReadingBand(query.time)] : []), ...(tagged ? [tagged] : [])];
     const partsClause: Prisma.WorkWhereInput[] = grouped
       ? [
           {
             OR: [
-              { AND: [{ OR: [{ collectionId: null }, { collection: { isWhole: false } }] }, ...timeClause] },
+              { AND: [{ OR: [{ collectionId: null }, { collection: { isWhole: false } }] }, ...partFilters] },
               { id: { in: firstIds } },
             ],
           },
         ]
-      : timeClause;
+      : partFilters;
 
     const where: Prisma.WorkWhereInput = {
       ...(query.all !== 'true' && VISIBLE_WORK),
@@ -262,7 +279,6 @@ export class WorksService implements OnApplicationShutdown {
       ...(query.authorSlug && {
         author: { slug: query.authorSlug, ...(query.all !== 'true' && { status: 'PUBLISHED' as const }) },
       }),
-      ...(query.tag && { tags: { some: { tag: { slug: query.tag }, source: { not: 'REJECTED' } } } }),
       // Each brings its own OR, so they go side by side under AND
       ...((query.readableIn || partsClause.length > 0) && {
         AND: [...(query.readableIn ? [readableIn(query.readableIn)] : []), ...partsClause],

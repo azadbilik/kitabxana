@@ -11,6 +11,7 @@ import { notFound } from 'next/navigation';
 import { parseTagFacet, tagPath } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
+import { listedEntry, type ListedBook } from '@/lib/books';
 
 export const dynamic = 'force-dynamic';
 
@@ -46,6 +47,8 @@ interface WorkItem {
   author: { slug: string; nameAz: string; nameRu: string | null; nameEn: string | null };
   incipit?: Incipit;
   wordCount?: number;
+  /** A book that is one work in parts, this being its first part: the list shows the book */
+  book?: ListedBook;
 }
 
 /** Page heading: the tag alone, or "Author: tag" when narrowed to one author */
@@ -75,12 +78,13 @@ export default async function TagPage({ params, searchParams }: Props) {
   const { locale, slug } = await params;
   const sp = await searchParams;
   const t = await getTranslations({ locale, namespace: 'tags' });
+  const home = await getTranslations({ locale, namespace: 'home' });
   const labels = await getLabels(locale);
 
   const tag = await api.getTag(slug).catch(notFoundOn404);
   const { title, author } = heading(tag, authorFacet(tag, sp.f), locale, (v) => t('by_author', v as any));
 
-  const query = new URLSearchParams({ tag: slug, limit: '24', incipit: ['az', 'ru', 'en'].includes(locale) ? locale : 'az' });
+  const query = new URLSearchParams({ tag: slug, limit: '24', incipit: ['az', 'ru', 'en'].includes(locale) ? locale : 'az', books: 'whole' });
   if (author) query.set('authorSlug', author.slug);
   if (one(sp.page)) query.set('page', one(sp.page)!);
   const result = (await api.getWorks(query)) as {
@@ -143,20 +147,21 @@ export default async function TagPage({ params, searchParams }: Props) {
         <div className="card-grid card-grid--3 work-card-grid">
           {result.data.map((work) => {
             const form = work.form && work.form !== 'OTHER' ? labels.form(work.form) : null;
+            const entry = listedEntry(work, locale, home);
             return (
               <WorkCard
                 key={work.id}
-                href={localePath(locale, `/works/${work.slug}`)}
-                title={localized(work, 'title', locale) ?? work.titleAz}
+                href={entry.href}
+                title={entry.title}
                 originalLang={work.originalLang}
                 incipit={work.incipit}
                 meta={
                   <>
                     <span>{localized(work.author, 'name', locale)}</span>
-                    {form && (
+                    {(entry.parts ?? form) && (
                       <>
                         <span className="dot" aria-hidden="true" />
-                        <span>{form}</span>
+                        <span>{entry.parts ?? form}</span>
                       </>
                     )}
                     {work.year && (
@@ -165,7 +170,7 @@ export default async function TagPage({ params, searchParams }: Props) {
                         <span>{work.yearApprox && '~'}{work.year}</span>
                       </>
                     )}
-                    <ReadingTimeMeta words={work.wordCount} genre={work.genre} locale={locale} />
+                    <ReadingTimeMeta words={entry.words} genre={work.genre} locale={locale} />
                   </>
                 }
               />
