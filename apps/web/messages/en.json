@@ -162,7 +162,7 @@
     "ghazals": "Ghazals",
     "ghazals_unit": "{count, plural, one {ghazal} other {ghazals}}",
     "masnavis": "Masnavis",
-    "masnavis_unit": "masnavi {count, plural, one {chapter} other {chapters}}",
+    "masnavis_unit": "{count, plural, one {masnavi} other {masnavis}}",
     "rubais": "Rubais",
     "rubais_unit": "{count, plural, one {rubai} other {rubais}}",
     "qasidas": "Qasidas",

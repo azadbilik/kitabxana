@@ -671,25 +671,42 @@ export class WorksService implements OnApplicationShutdown {
       .map(({ id: _id, ...w }) => withIncipit(w));
   }
 
-  /** Published counts for the homepage catalog: works by form and genre, authors by type */
+  /**
+   * Published counts for the homepage catalog: works by form and genre, authors by type. A book
+   * that is one work in parts (Collection.isWhole) counts once, as the works list it links to shows it
+   */
   async catalog() {
     const pub = { status: 'PUBLISHED' as const };
-    const [works, forms, genres, authors] = await Promise.all([
-      this.prisma.work.count({ where: pub }),
-      this.prisma.work.groupBy({ by: ['form'], where: pub, _count: { _all: true } }),
-      this.prisma.work.groupBy({ by: ['genre'], where: pub, _count: { _all: true } }),
+    const [counts, authors] = await Promise.all([
+      // One row per form, one per genre and the total; GROUPING() says which kind a row is
+      this.prisma.$queryRaw<{ form: string | null; genre: string | null; byForm: boolean; byGenre: boolean; n: number }[]>`
+        SELECT w.form::text AS form, w.genre::text AS genre,
+               GROUPING(w.form) = 0 AS "byForm", GROUPING(w.genre) = 0 AS "byGenre",
+               COUNT(DISTINCT CASE WHEN c."isWhole" THEN 'book:' || c.id ELSE w.id END)::int AS n
+        FROM "Work" w
+        LEFT JOIN "Collection" c ON c.id = w."collectionId"
+        WHERE w.status = 'PUBLISHED'
+        GROUP BY GROUPING SETS ((w.form), (w.genre), ())`,
       // Only authors with published works: empty duplicate records don't count
       this.prisma.author.findMany({
         where: { ...pub, works: { some: pub } },
         select: { type: true },
       }),
     ]);
-    const tally = <K extends string>(rows: { key: K | null; n: number }[]) =>
-      Object.fromEntries(rows.filter((r) => r.key).map((r) => [r.key, r.n])) as Record<K, number>;
+    const forms: Record<string, number> = {};
+    const genres: Record<string, number> = {};
+    let works = 0;
+    for (const r of counts) {
+      if (r.byForm) {
+        if (r.form) forms[r.form] = r.n;
+      } else if (r.byGenre) {
+        if (r.genre) genres[r.genre] = r.n;
+      } else works = r.n;
+    }
     return {
       works,
-      forms: tally(forms.map((r) => ({ key: r.form, n: r._count._all }))),
-      genres: tally(genres.map((r) => ({ key: r.genre, n: r._count._all }))),
+      forms,
+      genres,
       authors: authors.reduce<Record<string, number>>((acc, a) => ({ ...acc, [a.type]: (acc[a.type] ?? 0) + 1 }), {}),
     };
   }

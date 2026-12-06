@@ -162,7 +162,7 @@
     "ghazals": "Газели",
     "ghazals_unit": "{count, plural, one {газель} few {газели} many {газелей} other {газели}}",
     "masnavis": "Маснави",
-    "masnavis_unit": "{count, plural, one {глава} few {главы} many {глав} other {главы}} маснави",
+    "masnavis_unit": "маснави",
     "rubais": "Рубаи",
     "rubais_unit": "рубаи",
     "qasidas": "Касыды",

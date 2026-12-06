@@ -11,8 +11,8 @@ interface Props {
 }
 
 /**
- * Homepage catalogue, culture.ru-style: a tile per section with its real count.
- * Units say what is counted: masnavis are stored as chapters, drama as acts and parts.
+ * Homepage catalogue, culture.ru-style: a tile per section with its real count. A book that
+ * is one work in parts (a masnavi, a play) counts once, as the list each tile opens shows it.
  */
 export async function CatalogTiles({ catalog, themes, locale }: Props) {
   const t = await getTranslations({ locale, namespace: 'catalog' });
