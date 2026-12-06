@@ -192,6 +192,8 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'ilyas-tapdiq': { era: 'thaw', branch: 'poetry' },
   'abay-dagli': { era: 'emigration', branch: 'poetry' },
   'seyfeddin-dagli': { era: 'soviet', branch: 'prose' },
+  'suleyman-veliyev': { era: 'soviet', branch: 'prose' },
+  'sixeli-qurbanov': { era: 'thaw', branch: 'prose' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
   'ehmed-cemil': { era: 'soviet', branch: 'poetry' },
@@ -338,7 +340,6 @@ export const MISSING: Missing[] = [
   { name: 'Əyyub Abbasov', years: '1905–1957', era: 'soviet', branch: 'children' },
   { name: 'Ənvər Ələkbərli', years: '1916–1968', era: 'soviet', branch: 'poetry' },
   { name: 'Cabbar Məcnunbəyov', years: '1912–1967', era: 'soviet', branch: 'prose' },
-  { name: 'Süleyman Vəliyev', years: '1916–1996', era: 'soviet', branch: 'prose' },
   { name: 'Səttar Axundov', years: '1914–1994', era: 'soviet', branch: 'prose' },
   { name: 'Aşıq Savad', years: '1885–1970', era: 'soviet', branch: 'asiq' },
   { name: 'Aşıq Bəylər Qədirov', years: 'd. 1914', era: 'soviet', branch: 'asiq' },
@@ -366,7 +367,6 @@ export const MISSING: Missing[] = [
   { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
-  { name: 'Şıxəli Qurbanov', years: '1925–1967', era: 'thaw', branch: 'prose', note: '«Sənsiz», «Əkizlər»' },
 ];
 
 // ── placement ───────────────────────────────────────────────────────────────
