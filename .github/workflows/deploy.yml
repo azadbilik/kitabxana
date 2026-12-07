@@ -120,7 +120,7 @@ jobs:
           host: ${{ vars.DEPLOY_HOST }}
           username: deploy
           key: ${{ secrets.DEPLOY_SSH_KEY }}
-          source: deploy/docker-compose.yml,deploy/Caddyfile,deploy/backup.sh
+          source: deploy/docker-compose.yml,deploy/Caddyfile,deploy/backup.sh,deploy/rollout.sh
           target: /opt/irs-az
           strip_components: 1
       - name: Pull and restart
@@ -130,13 +130,29 @@ jobs:
           username: deploy
           key: ${{ secrets.DEPLOY_SSH_KEY }}
           script: |
+            # Any failed step fails the job (a deploy that didn't happen must not look green)
+            set -e
             cd /opt/irs-az
             # The job's own token pulls the private images; nothing long-lived on the server
             echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
             prev=$(grep '^IMAGE_TAG=' .env | cut -d= -f2)
             sed -i "s/^IMAGE_TAG=.*/IMAGE_TAG=${{ github.sha }}/" .env
             docker compose pull --quiet
-            docker compose up -d --remove-orphans --wait
+            # Database and search: started if missing, recreated only when their compose config changed
+            docker compose up -d --no-deps --remove-orphans --wait postgres meilisearch
+            # The apps without a gap: each new container starts next to the old one, which is
+            # stopped once the new one is healthy (rollout.sh). Recreating them in place left the
+            # site answering 502 for about a minute per deploy (Search Console's 5xx, 2026-12-04/06)
+            sh rollout.sh api
+            sh rollout.sh web
+            # Caddy: a changed Caddyfile is loaded gracefully. The file is bind-mounted, and a copy
+            # that replaced it on disk is invisible inside the container: only then recreate Caddy
+            if docker compose exec -T caddy cat /etc/caddy/Caddyfile 2>/dev/null | cmp -s - Caddyfile; then
+              docker compose exec -T caddy caddy reload --config /etc/caddy/Caddyfile
+            else
+              docker compose up -d --no-deps --force-recreate --wait caddy
+            fi
+            docker compose up -d --no-deps --wait caddy cloudflared
             # Cached pages name the old build's /_next chunks; purge with the purge-only token in .env
             set -a; . ./.env; set +a
             if [ -n "${CF_ZONE_ID:-}" ] && [ -n "${CF_PURGE_TOKEN:-}" ]; then

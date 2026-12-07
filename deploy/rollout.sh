@@ -1,0 +1,57 @@
+#!/bin/sh
+# Swap one stateless service (api or web) for its new image without a gap:
+#   1. start a second container from the current compose config next to the old one;
+#   2. wait until Docker reports it healthy (its healthcheck in docker-compose.yml);
+#   3. stop the old one (SIGTERM: both apps finish their open requests first) and remove it.
+# While both run, Docker's DNS answers the service name with both, and Caddy retries a request
+# whose connection fails (lb_try_duration in the Caddyfile), so no request meets an empty name.
+# If the new container never gets healthy it is removed and the old one keeps serving; exit 1.
+#
+# Usage (in /opt/irs-az, after `docker compose pull`): sh rollout.sh api
+set -eu
+cd "$(dirname "$0")"
+svc=$1
+timeout=${ROLLOUT_TIMEOUT:-240}   # seconds; the API runs its migrations before it answers
+
+old=$(docker compose ps -q "$svc")
+if [ -z "$old" ]; then
+  echo "$svc: not running, starting it"
+  docker compose up -d --no-deps --wait "$svc"
+  exit 0
+fi
+if [ "$(echo "$old" | wc -l)" -ne 1 ]; then
+  echo "$svc: expected one running container, found: $old" >&2
+  exit 1
+fi
+
+# --no-recreate leaves the old container as it is; the added one gets the new image and config
+docker compose up -d --no-deps --no-recreate --scale "$svc=2" "$svc"
+new=$(docker compose ps -q "$svc" | grep -v "^$old$" || true)
+if [ -z "$new" ]; then
+  echo "$svc: the new container did not start" >&2
+  exit 1
+fi
+echo "$svc: $(docker inspect -f '{{.Name}}' "$new") started next to $(docker inspect -f '{{.Name}}' "$old")"
+
+waited=0
+while :; do
+  state=$(docker inspect -f '{{.State.Status}} {{if .State.Health}}{{.State.Health.Status}}{{end}}' "$new")
+  case "$state" in
+    "running healthy") break ;;
+    running*) ;;
+    *) waited=$timeout ;;   # exited or restarting: give up now
+  esac
+  if [ "$waited" -ge "$timeout" ]; then
+    echo "$svc: new container not healthy ($state) after ${waited}s; keeping the old one" >&2
+    docker logs --tail 50 "$new" >&2 || true
+    docker rm -f "$new" > /dev/null
+    exit 1
+  fi
+  sleep 2
+  waited=$((waited + 2))
+done
+echo "$svc: healthy after ${waited}s, stopping the old container"
+
+docker stop -t 30 "$old" > /dev/null
+docker rm "$old" > /dev/null
+echo "$svc: done"

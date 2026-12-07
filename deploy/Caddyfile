@@ -5,10 +5,20 @@
 	@www header_regexp www Host ^www\.(.+)$
 	redir @www https://{re.www.1}{uri} 308
 
+	# A deploy swaps the app containers (rollout.sh). A request whose connection fails
+	# (container stopping, name briefly unresolvable) is tried again for up to 30s instead of
+	# answering 502; each try resolves the name afresh. Only failed connections and failed
+	# GETs are retried, so nothing is sent twice.
 	handle /api/* {
-		reverse_proxy api:4000
+		reverse_proxy api:4000 {
+			lb_try_duration 30s
+			lb_try_interval 500ms
+		}
 	}
 	handle {
-		reverse_proxy web:3000
+		reverse_proxy web:3000 {
+			lb_try_duration 30s
+			lb_try_interval 500ms
+		}
 	}
 }

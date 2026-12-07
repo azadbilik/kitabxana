@@ -36,6 +36,8 @@ services:
       timeout: 5s
       retries: 3
       start_period: 30s
+      # Checked every 2s while starting, so a deploy (rollout.sh) swaps as soon as it answers
+      start_interval: 2s
 
   api:
     image: ghcr.io/azadbilik/kitabxana-api:${IMAGE_TAG:-latest}
@@ -75,6 +77,7 @@ services:
       retries: 3
       # Migrations run before the server starts
       start_period: 90s
+      start_interval: 2s
 
   postgres:
     image: postgres:17-alpine

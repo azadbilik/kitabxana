@@ -41,7 +41,9 @@ On the server, in `/opt/irs-az`:
 
 ### 4. First deploy
 
-Run the **CI / Deploy** workflow (Actions tab, or `gh workflow run deploy.yml`). It copies the compose file, Caddyfile and backup.sh, pulls the images and starts everything; migrations run on API start.
+Run the **CI / Deploy** workflow (Actions tab, or `gh workflow run deploy.yml`). It copies the compose file, Caddyfile, backup.sh and rollout.sh, pulls the images and starts everything; migrations run on API start.
+
+Later deploys have no downtime: `rollout.sh` starts each app's new container next to the old one and stops the old one once the new one is healthy, and Caddy retries a request whose connection fails for up to 30 s. A new image that never gets healthy is removed, the old container keeps serving and the job fails. The app containers' numbers therefore change on every deploy (`irs-az-api-2`, `-3`, …): reach them with `docker compose exec api`, never by container name.
 
 Copy the live database in full (users and reader data included) before the tunnel connects, then reindex search:
 
@@ -74,7 +76,7 @@ scripts/sync-tunnel-db.sh        # targets the server whenever deploy/vps.env ex
 Then rebuild the search index inside the API container (it waits until Meilisearch has every batch, about a minute), and purge the edge cache:
 
 ```bash
-ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec -w /app irs-az-api-1 node -e "
+ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'cd /opt/irs-az && docker compose exec -T -w /app api node -e "
 const { NestFactory } = require(\"@nestjs/core\");
 const { AppModule } = require(\"./dist/app.module\");
 const { SearchService } = require(\"./dist/search/search.service\");
@@ -91,7 +93,7 @@ deploy/tunnel/purge-cache.sh
 To check it, compare the index's document count with the published works in the database; the two numbers should match:
 
 ```bash
-ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec irs-az-api-1 node -e "
+ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'cd /opt/irs-az && docker compose exec -T api node -e "
 fetch(process.env.MEILISEARCH_HOST + \"/indexes/works/stats\", { headers: { Authorization: \"Bearer \" + process.env.MEILISEARCH_KEY } })
   .then((r) => r.json()).then((s) => console.log(s.numberOfDocuments, s.isIndexing ? \"(still indexing)\" : \"\"))"'
 ssh -i ~/.ssh/kitabxana_vps deploy@<host> 'docker exec -i irs-az-postgres-1 psql -U postgres -d irs_az -At' <<'SQL'
@@ -110,7 +112,7 @@ docker compose logs -f api            # logs
 docker compose exec postgres psql -U postgres irs_az
 
 # Roll back: set IMAGE_TAG in .env to an earlier commit SHA, then
-docker compose up -d
+sh rollout.sh api && sh rollout.sh web
 
 # Restore a backup
 gunzip -c backups/<file>.sql.gz | docker compose exec -T postgres psql -U postgres -d irs_az
