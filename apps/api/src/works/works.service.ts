@@ -13,7 +13,7 @@ import { wholeBooks, type WholeBook } from './whole-books';
 import { withPlayParts } from '../collections/parts';
 import { SimilarIndex, pickSimilar } from './similar';
 import { paginationArgs, paginatedResult } from '../common/utils/pagination';
-import { RTL_LANGUAGES } from '@irs-az/shared';
+import { RTL_LANGUAGES, groupVolumes } from '@irs-az/shared';
 import type { WorkPayload } from '../submissions/dto/public-submission.dto';
 
 /**
@@ -538,22 +538,64 @@ export class WorksService implements OnApplicationShutdown {
   /**
    * A handful of other works by the same author, with their opening lines.
    * The pick is stable per work (so the page caches well) but differs between works.
+   * A book that is one work in parts (Collection.isWhole) is one pick, shown by its first part
+   * and named as the book; such books that are volumes of a numbered edition are one pick, the
+   * set, as the shelves show them. This work's own book or set is left out.
    */
   async moreByAuthor(slug: string, locale = 'az', take = 4) {
     const work = await this.prisma.work.findFirst({
       where: { slug, ...VISIBLE_WORK },
-      select: { id: true, authorId: true },
+      select: { id: true, authorId: true, collectionId: true },
     });
     if (!work) throw new NotFoundException('Work not found');
 
-    const where: Prisma.WorkWhereInput = { authorId: work.authorId, status: 'PUBLISHED', id: { not: work.id } };
-    const count = await this.prisma.work.count({ where });
-    const works = await this.prisma.work.findMany({
-      where,
-      orderBy: { id: 'asc' },
-      skip: count > take ? hash(slug) % (count - take + 1) : 0,
-      take,
+    const [books, works] = await Promise.all([
+      this.prisma.collection.findMany({
+        where: { authorId: work.authorId, status: 'PUBLISHED' },
+        orderBy: { order: 'asc' },
+        select: { id: true, slug: true, titleAz: true, titleRu: true, titleEn: true, isWhole: true, order: true },
+      }),
+      this.prisma.work.findMany({
+        where: { authorId: work.authorId, status: 'PUBLISHED' },
+        orderBy: { id: 'asc' },
+        select: { id: true, collectionId: true, order: true },
+      }),
+    ]);
+    const bookOf = new Map(books.map((b) => [b.id, b]));
+    const setOf = new Map<string, { key: string; base: string }>();
+    for (const entry of groupVolumes(books)) {
+      if ('set' in entry) for (const v of entry.set.volumes) setOf.set(v.book.id, { key: entry.set.key, base: entry.set.base });
+    }
+    const entryOf = (w: { id: string; collectionId: string | null }) => {
+      const book = w.collectionId ? bookOf.get(w.collectionId) : undefined;
+      if (!book?.isWhole) return w.id;
+      const set = setOf.get(book.id);
+      return set ? `set:${set.key}` : `book:${book.id}`;
+    };
+    // Where a part stands in its book, and its book in the author's shelf: the first part stands for the book
+    const place = (w: { collectionId: string | null; order: number | null }) => {
+      const book = w.collectionId ? bookOf.get(w.collectionId) : undefined;
+      return [book?.order ?? 0, w.order ?? 0] as const;
+    };
+
+    const own = entryOf(work);
+    const firsts = new Map<string, (typeof works)[number]>();
+    for (const w of works) {
+      const entry = entryOf(w);
+      if (entry === own) continue;
+      const seen = firsts.get(entry);
+      const [a, b] = place(w);
+      const [c, d] = seen ? place(seen) : [Infinity, Infinity];
+      if (!seen || a < c || (a === c && b < d)) firsts.set(entry, w);
+    }
+    const entries = [...firsts.values()].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    const start = entries.length > take ? hash(slug) % (entries.length - take + 1) : 0;
+    const picked = entries.slice(start, start + take);
+
+    const rows = await this.prisma.work.findMany({
+      where: { id: { in: picked.map((w) => w.id) } },
       select: {
+        id: true,
         slug: true,
         titleAz: true,
         titleRu: true,
@@ -562,10 +604,20 @@ export class WorksService implements OnApplicationShutdown {
         form: true,
         year: true,
         wordCount: true,
+        collectionId: true,
         ...INCIPIT_SOURCE(UI_LANGUAGE[locale] ?? 'AZ_LATIN'),
       },
     });
-    return works.map(withIncipit);
+    const byId = new Map(rows.map((r) => [r.id, r]));
+    return picked.flatMap((p) => {
+      const row = byId.get(p.id);
+      if (!row) return [];
+      const { id, collectionId, ...card } = withIncipit(row);
+      const book = collectionId ? bookOf.get(collectionId) : undefined;
+      if (!book?.isWhole) return [card];
+      const set = setOf.get(book.id);
+      return [{ ...card, book: { slug: book.slug, titleAz: book.titleAz, titleRu: book.titleRu, titleEn: book.titleEn, set: set ?? null } }];
+    });
   }
 
   /**

@@ -381,6 +381,8 @@ export interface MoreWork {
   year: number | null;
   wordCount?: number;
   incipit: { lines: string[]; lang: string };
+  /** On the more-by-author shelf: this part stands for its whole book, or for the numbered edition that book is a volume of */
+  book?: { slug: string; titleAz: string; titleRu: string | null; titleEn: string | null; set: { key: string; base: string } | null };
 }
 
 export interface OtherWork extends MoreWork {
