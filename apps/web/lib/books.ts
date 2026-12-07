@@ -2,23 +2,43 @@ import type { BookSummary } from './api';
 import type { ShelfBook } from '@/components/works/Shelf';
 import { localized } from './locale';
 import { localePath } from './i18n';
-import { setTitle, type VolumeSet } from './volume-sets';
+import { setTitle, volumeOf, type VolumeSet } from './volume-sets';
 
 /** Books on Russian and English pages are only those with a title in that language */
 export function titledIn(locale: string): 'ru' | 'en' | undefined {
   return locale === 'ru' || locale === 'en' ? locale : undefined;
 }
 
-/** A collection from GET /collections as a shelf item */
+/**
+ * A collection from GET /collections as a shelf item; one that stands for a numbered edition
+ * (`set`, asked for with `sets`) opens the page of its volumes and is counted by `setNote`
+ */
 export function shelfBook(
   book: BookSummary,
   locale: string,
-  { kind, note }: { kind?: (genre: string) => string; note?: (book: BookSummary) => string } = {},
+  { kind, note, setNote }: {
+    kind?: (genre: string) => string;
+    note?: (book: BookSummary) => string;
+    setNote?: (set: NonNullable<BookSummary['set']>) => string;
+  } = {},
 ): ShelfBook {
+  const author = localized(book.author, 'name', locale) ?? book.author.nameAz;
+  if (book.set) {
+    const own = locale === 'ru' ? book.titleRu : locale === 'en' ? book.titleEn : null;
+    return {
+      href: localePath(locale, `/authors/${book.author.slug}/sets/${book.set.key}`),
+      title: (own && volumeOf(own)?.base) || book.set.base,
+      author,
+      seed: book.id,
+      originalLang: book.originalLang,
+      kind: book.set.genre ? kind?.(book.set.genre) : undefined,
+      note: setNote?.(book.set),
+    };
+  }
   return {
     href: localePath(locale, `/collections/${book.slug}`),
     title: localized(book, 'title', locale) ?? book.titleAz,
-    author: localized(book.author, 'name', locale) ?? book.author.nameAz,
+    author,
     seed: book.id,
     originalLang: book.originalLang,
     kind: kind?.(book.genre),

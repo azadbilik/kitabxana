@@ -1,3 +1,4 @@
+import { groupVolumes, type VolumeSet } from '@irs-az/shared';
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
 import { Language, Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
@@ -54,6 +55,24 @@ export function firstLine(head: string): string | null {
   return null;
 }
 
+/** A book as the books list gives it */
+const LISTED = {
+  id: true,
+  slug: true,
+  titleAz: true,
+  titleRu: true,
+  titleEn: true,
+  titleFa: true,
+  genre: true,
+  isWhole: true,
+  year: true,
+  yearApprox: true,
+  originalLang: true,
+  createdAt: true,
+  author: { select: { slug: true, nameAz: true, nameRu: true, nameEn: true } },
+  _count: { select: { works: { where: { status: 'PUBLISHED' } } } },
+} satisfies Prisma.CollectionSelect;
+
 @Injectable()
 export class CollectionsService {
   constructor(
@@ -88,6 +107,8 @@ export class CollectionsService {
       : query.sort === 'size' ? [{ works: { _count: 'desc' } }, { titleAz: 'asc' }]
       : [{ createdAt: 'desc' }, { order: 'asc' }];
 
+    if (query.sets && !query.onePerAuthor) return this.findAllInSets(where, orderBy, page, limit, skip, take);
+
     const [data, total] = await Promise.all([
       this.prisma.collection.findMany({
         where,
@@ -95,22 +116,7 @@ export class CollectionsService {
         skip,
         take,
         ...(query.onePerAuthor && { distinct: ['authorId'] as Prisma.CollectionScalarFieldEnum[] }),
-        select: {
-          id: true,
-          slug: true,
-          titleAz: true,
-          titleRu: true,
-          titleEn: true,
-          titleFa: true,
-          genre: true,
-          isWhole: true,
-          year: true,
-          yearApprox: true,
-          originalLang: true,
-          createdAt: true,
-          author: { select: { slug: true, nameAz: true, nameRu: true, nameEn: true } },
-          _count: { select: { works: { where: { status: 'PUBLISHED' } } } },
-        },
+        select: LISTED,
       }),
       query.onePerAuthor
         ? this.prisma.collection.groupBy({ by: ['authorId'], where }).then((g) => g.length)
@@ -140,6 +146,66 @@ export class CollectionsService {
    * the default translation into that language where there is one, else from the original; and
    * the book's opening comes with `openingTranslated` when its first work is translated.
    */
+  /**
+   * The books list with each author's numbered edition folded into one entry, where its first
+   * volume falls in the order; the entry is that volume, with `set` naming the edition. The
+   * folding needs every matching book, so the page is cut after it
+   */
+  private async findAllInSets(
+    where: Prisma.CollectionWhereInput,
+    orderBy: Prisma.CollectionOrderByWithRelationInput[],
+    page: number,
+    limit: number,
+    skip: number,
+    take: number,
+  ) {
+    // A set is read from all its author's books, so a filter that matches some of its volumes
+    // still shows the whole edition, as the page it opens does
+    const book = { id: true, titleAz: true, authorId: true, genre: true } as const;
+    const [all, shelf] = await Promise.all([
+      this.prisma.collection.findMany({ where, orderBy, select: { id: true } }),
+      this.prisma.collection.findMany({
+        where: { status: 'PUBLISHED', works: { some: { status: 'PUBLISHED' } }, author: { status: 'PUBLISHED' } },
+        orderBy: { order: 'asc' },
+        select: book,
+      }),
+    ]);
+    type Book = (typeof shelf)[number];
+    const byAuthor = new Map<string, Book[]>();
+    for (const c of shelf) byAuthor.set(c.authorId, [...(byAuthor.get(c.authorId) ?? []), c]);
+    const setOf = new Map<string, VolumeSet<Book>>();
+    for (const books of byAuthor.values()) {
+      for (const entry of groupVolumes(books)) if ('set' in entry) for (const v of entry.set.volumes) setOf.set(v.book.id, entry.set);
+    }
+    const entries: { id: string; set?: VolumeSet<Book> }[] = [];
+    const placed = new Set<VolumeSet<Book>>();
+    for (const c of all) {
+      const set = setOf.get(c.id);
+      if (!set) entries.push({ id: c.id });
+      else if (!placed.has(set)) {
+        placed.add(set);
+        // The set is shown by its first volume, wherever the order put the set
+        entries.push({ id: set.volumes[0].book.id, set });
+      }
+    }
+
+    const shown = entries.slice(skip, skip + take);
+    const rows = await this.prisma.collection.findMany({ where: { id: { in: shown.map((e) => e.id) } }, select: LISTED });
+    const byId = new Map(rows.map((r) => [r.id, r]));
+    const data = shown.flatMap(({ id, set }) => {
+      const row = byId.get(id);
+      if (!row) return [];
+      const { _count, ...c } = row;
+      const genres = set && new Set(set.volumes.map((v) => v.book.genre));
+      return [{
+        ...c,
+        workCount: _count.works,
+        ...(set && { set: { key: set.key, base: set.base, unit: set.unit, count: set.count, genre: genres!.size === 1 ? c.genre : null } }),
+      }];
+    });
+    return paginatedResult(await withPlayParts(this.prisma, data), entries.length, page, limit);
+  }
+
   async findBySlug(slug: string, lang?: keyof typeof UI_LANGUAGE) {
     const collection = await this.prisma.collection.findUnique({
       where: { slug, status: 'PUBLISHED', author: { status: 'PUBLISHED' } },

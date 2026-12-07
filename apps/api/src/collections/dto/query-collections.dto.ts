@@ -49,6 +49,12 @@ export class QueryCollectionsDto {
   @IsIn(['recent', 'title', 'year', 'size'])
   sort?: 'recent' | 'title' | 'year' | 'size';
 
+  @ApiPropertyOptional({ description: "An author's numbered edition (\"Əsərləri, I–XIII cild\") as one entry: its first volume, with `set`" })
+  @IsOptional()
+  @Transform(({ value }) => value === true || value === 'true' || value === '1')
+  @IsBoolean()
+  sets?: boolean;
+
   @ApiPropertyOptional({ description: 'At most one collection per author, for varied shelves' })
   @IsOptional()
   @Transform(({ value }) => value === true || value === 'true' || value === '1')

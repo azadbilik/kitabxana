@@ -287,6 +287,8 @@ export interface BookSummary {
   createdAt: string;
   workCount: number;
   author: { slug: string; nameAz: string; nameRu: string | null; nameEn: string | null };
+  /** With `sets`: this is the first volume of a numbered edition, which stands for the whole set */
+  set?: { key: string; base: string; unit: 'volume' | 'part'; count: number; genre: string | null };
 }
 
 export interface AuthorBrief {

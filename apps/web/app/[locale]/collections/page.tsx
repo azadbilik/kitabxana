@@ -44,7 +44,7 @@ function booksHref(locale: string, f: Partial<Filters>) {
 }
 
 const fetchBooks = (locale: string, f: Filters) =>
-  api.getCollections({ genre: f.genre, century: f.century, sort: f.sort, page: f.page, limit: 36, titledIn: titledIn(locale) });
+  api.getCollections({ genre: f.genre, century: f.century, sort: f.sort, page: f.page, limit: 36, titledIn: titledIn(locale), sets: true });
 
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -121,6 +121,7 @@ export default async function BooksPage({ params, searchParams }: Props) {
                 book={shelfBook(b, locale, {
                   kind: (g) => options(`genre.${g}` as any),
                   note: (b) => bookCount(home, b),
+                  setNote: (set) => home(set.unit === 'volume' ? 'set_volume' : 'set_part', { count: set.count }),
                 })}
               />
             </li>
