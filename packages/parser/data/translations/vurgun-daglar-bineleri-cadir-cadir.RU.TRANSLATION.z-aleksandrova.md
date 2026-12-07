@@ -3,9 +3,9 @@ workSlug: vurgun-daglar-bineleri-cadir-cadir
 language: RU
 type: TRANSLATION
 scriptDirection: LTR
-translator: Э. Александрова
+translator: З. Александрова
 translatorNote: >-
-  Перевод Э. Александрова, по изданию: Самед Вургун. Избранное в двух томах. Москва: Госиздательство художественной литературы, 1958; перевод на русский язык — Азернешр, 1976. Текст с сайта azeribooks.narod.ru (https://azeribooks.narod.ru/poezia/vurgun/gori.htm), набран с печатного издания и не вычитан.
+  Перевод З. Александровой (в источнике сайта — «Э. Александрова»; исправлено по оглавлению «Избранных произведений», Библиотека поэта, 1977), по изданию: Самед Вургун. Избранное в двух томах. Москва: Госиздательство художественной литературы, 1958; перевод на русский язык — Азернешр, 1976. Текст с сайта azeribooks.narod.ru (https://azeribooks.narod.ru/poezia/vurgun/gori.htm), набран с печатного издания и не вычитан.
 year: 1976
 sourceNote: 'https://azeribooks.narod.ru/poezia/vurgun/gori.htm'
 isDefault: true

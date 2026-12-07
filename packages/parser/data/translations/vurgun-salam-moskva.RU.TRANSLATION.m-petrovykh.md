@@ -3,9 +3,9 @@ workSlug: vurgun-salam-moskva
 language: RU
 type: TRANSLATION
 scriptDirection: LTR
-translator: М. Светлов
+translator: М. Петровых
 translatorNote: >-
-  Перевод М. Светлов, по изданию: Самед Вургун. Избранное в двух томах. Москва: Госиздательство художественной литературы, 1958; перевод на русский язык — Азернешр, 1976. Текст с сайта azeribooks.narod.ru (https://azeribooks.narod.ru/poezia/vurgun/vstrecha_s_moskvoy.htm), набран с печатного издания и не вычитан.
+  Перевод М. Петровых (в источнике сайта назван М. Светлов; переводчик по оглавлению «Избранных произведений», Библиотека поэта, 1977), по изданию: Самед Вургун. Избранное в двух томах. Москва: Госиздательство художественной литературы, 1958; перевод на русский язык — Азернешр, 1976. Текст с сайта azeribooks.narod.ru (https://azeribooks.narod.ru/poezia/vurgun/vstrecha_s_moskvoy.htm), набран с печатного издания и не вычитан.
 year: 1976
 sourceNote: 'https://azeribooks.narod.ru/poezia/vurgun/vstrecha_s_moskvoy.htm'
 isDefault: true
