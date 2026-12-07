@@ -15,12 +15,12 @@ import { BookCover } from '@/components/works/BookCover';
 import { Shelf } from '@/components/works/Shelf';
 import { BookActions } from '@/components/library/BookActions';
 import { BookContents } from '@/components/library/BookContents';
-import { bookCount, shelfBook, titledIn } from '@/lib/books';
+import { bookCount, setShelfBook, shelfBook, titledIn } from '@/lib/books';
 import { defaultLocale, localePath, locales } from '@/lib/i18n';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 import { getLabels, partTitle } from '@/lib/labels';
 import { scriptAttrs, textAttrs } from '@/lib/script';
-import { findSet, setKey, setTitle, volumeOf } from '@/lib/volume-sets';
+import { findSet, groupVolumes, setKey, setTitle, volumeOf } from '@/lib/volume-sets';
 
 export const dynamic = 'force-dynamic';
 
@@ -153,10 +153,20 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     : undefined;
   const setHref = set && localePath(locale, `/authors/${collection.author.slug}/sets/${set.key}`);
 
-  // The author's other books, for a shelf under the contents
+  // The author's other books, for a shelf under the contents: the largest first, a numbered
+  // edition as one cover (this volume's own set too, which leads on to its other volumes)
   const others = await api
-    .getCollections({ authorSlug: collection.author.slug, sort: 'size', limit: 13, titledIn: titledIn(locale) })
-    .then((r) => r.data.filter((b) => b.slug !== slug).slice(0, 12))
+    .getCollections({ authorSlug: collection.author.slug, sort: 'size', limit: 100, titledIn: titledIn(locale) })
+    .then((r) =>
+      groupVolumes(r.data)
+        .filter((e) => !('book' in e) || e.book.slug !== slug)
+        .slice(0, 12)
+        .map((e) =>
+          'book' in e
+            ? shelfBook(e.book, locale, { kind: (g) => labels.genre(g) ?? '', note: (b) => bookCount(home, b) })
+            : setShelfBook(e.set, { locale, authorSlug: collection.author.slug, authorName, genre: (g) => labels.genre(g) ?? undefined, t: home }),
+        ),
+    )
     .catch(() => []);
 
   return (
@@ -314,10 +324,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             sameAuthor
             title={t('more_by_author')}
             more={{ href: localePath(locale, `/authors/${collection.author.slug}`), label: home('see_all') }}
-            books={others.map((b) => shelfBook(b, locale, {
-              kind: (g) => labels.genre(g) ?? '',
-              note: (b) => bookCount(home, b),
-            }))}
+            books={others}
           />
         </div>
       )}

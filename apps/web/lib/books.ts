@@ -2,6 +2,7 @@ import type { BookSummary } from './api';
 import type { ShelfBook } from '@/components/works/Shelf';
 import { localized } from './locale';
 import { localePath } from './i18n';
+import { setTitle, type VolumeSet } from './volume-sets';
 
 /** Books on Russian and English pages are only those with a title in that language */
 export function titledIn(locale: string): 'ru' | 'en' | undefined {
@@ -61,5 +62,30 @@ export function listedEntry(
     title: localized(book, 'title', locale) ?? book.titleAz,
     parts: bookCount(t, book),
     words: book.wordCount,
+  };
+}
+
+/** A numbered edition as one shelf item, opening the page of its volumes */
+export function setShelfBook<B extends { id: string; titleAz: string; titleRu?: string | null; titleEn?: string | null; genre: string; originalLang: string | null }>(
+  set: VolumeSet<B>,
+  { locale, authorSlug, authorName, genre, t }: {
+    locale: string;
+    authorSlug: string;
+    authorName: string;
+    genre: (genre: string) => string | undefined;
+    /** The 'home' translator */
+    t: (key: any, values: { count: number }) => string;
+  },
+): ShelfBook {
+  const first = set.volumes[0].book;
+  const genres = new Set(set.volumes.map((v) => v.book.genre));
+  return {
+    href: localePath(locale, `/authors/${authorSlug}/sets/${set.key}`),
+    title: setTitle(set, locale),
+    author: authorName,
+    seed: first.id,
+    originalLang: first.originalLang,
+    kind: genres.size === 1 ? genre(first.genre) : undefined,
+    note: t(set.unit === 'volume' ? 'set_volume' : 'set_part', { count: set.count }),
   };
 }

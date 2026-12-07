@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { bookCount } from '@/lib/books';
+import { bookCount, setShelfBook } from '@/lib/books';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { api, notFoundOn404, type AuthorPage as AuthorData } from '@/lib/api';
@@ -17,7 +17,7 @@ import { localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
 import { scriptAttrs } from '@/lib/script';
 import { literaryMapPlace } from '@/lib/literary-map';
-import { groupVolumes, setTitle } from '@/lib/volume-sets';
+import { groupVolumes } from '@/lib/volume-sets';
 
 export const dynamic = 'force-dynamic';
 
@@ -77,18 +77,7 @@ export default async function AuthorPage({ params }: Props) {
         note: bookCount(home, c),
       };
     }
-    const { set } = entry;
-    const first = set.volumes[0].book;
-    const genres = new Set(set.volumes.map((v) => v.book.genre));
-    return {
-      href: localePath(locale, `/authors/${slug}/sets/${set.key}`),
-      title: setTitle(set, locale),
-      author: name,
-      seed: first.id,
-      originalLang: first.originalLang,
-      kind: genres.size === 1 ? (labels.genre(first.genre) ?? undefined) : undefined,
-      note: home(set.unit === 'volume' ? 'set_volume' : 'set_part', { count: set.count }),
-    };
+    return setShelfBook(entry.set, { locale, authorSlug: slug, authorName: name, genre: (g) => labels.genre(g) ?? undefined, t: home });
   });
   const allWorksHref = worksPath(locale, { author: slug });
   // Books that are one work in parts count once (worksCount); when they are all there is, the shelf already shows every work
