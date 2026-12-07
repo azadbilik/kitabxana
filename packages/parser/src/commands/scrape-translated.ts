@@ -25,14 +25,16 @@ export interface TranslatedBook {
   kitabxana?: { id: number; pdf?: string };
   /** Or a web page holding the text (az.wikisource): its URL. Give `stem` */
   web?: string;
+  /** Or no known source (a translation found without its book): the works carry no source note. Give `stem` */
+  unknownSource?: boolean;
   /** The translations' language (default AZ_LATIN): a Turkish version while the Azerbaijani one is still to come */
   translationLang?: Language;
   /** The sourceIds' stem when a book is imported in more than one config (default "preslib-<id>") */
   stem?: string;
   /** The language the pieces were written in */
   originalLang: Language;
-  /** The edition's year, the translations' year */
-  year: number;
+  /** The edition's year, the translations' year (left out when unknown) */
+  year?: number;
   genre: Genre;
   collection: {
     slug: string;
@@ -84,10 +86,12 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
   .option('--dry-run', 'Print the plan without writing files')
   .action((opts: { config: string; dryRun?: boolean }) => {
     const book = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/translated', `${opts.config}.json`), 'utf-8')) as TranslatedBook;
-    if (!book.preslib && !((book.turuz || book.kitabxana || book.web) && book.stem)) throw new Error('Give "preslib", or "turuz", "kitabxana" or "web" with "stem"');
+    if (!book.preslib && !((book.turuz || book.kitabxana || book.web || book.unknownSource) && book.stem)) throw new Error('Give "preslib", or "turuz", "kitabxana", "web" or "unknownSource" with "stem"');
     const tlang = book.translationLang ?? 'AZ_LATIN';
     const stem = book.stem ?? `preslib-${book.preslib}`;
-    const source = (page: number) => book.turuz
+    const source = (page: number): string | undefined => book.unknownSource
+      ? undefined
+      : book.turuz
       ? `https://turuz.com/storage/${book.turuz}#page=${page}`
       : book.kitabxana
         ? (book.kitabxana.pdf ? `https://www.kitabxana.net/files/books/file/${book.kitabxana.pdf}#page=${page}` : `https://www.kitabxana.net/book.php?id=${book.kitabxana.id}`)
