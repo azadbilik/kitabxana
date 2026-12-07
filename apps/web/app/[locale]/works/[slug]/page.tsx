@@ -36,6 +36,7 @@ import {
 } from '@/lib/verse';
 import { localePath } from '@/lib/i18n';
 import { bookSet } from '@/lib/book-set';
+import { volumeOf } from '@/lib/volume-sets';
 import { galaxyWorkHref } from '@/lib/hub';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 
@@ -227,6 +228,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const { titleFor } = await titleHelpers(locale);
   const { heading, number } = headingFor(work, titleFor(localized(work, 'title', locale) ?? work.titleAz, work.form));
   const authorName = localized(work.author, 'name', locale);
+  const listed = workLocales(work.originalLang, (work.translations ?? []).map((t: any) => t.language));
 
   return pageMetadata({
     locale,
@@ -236,7 +238,11 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
     description: await workDescription(work, locale, authorName),
     type: 'article',
     images: false,
-    hreflang: workLocales(work.originalLang, (work.translations ?? []).map((t: any) => t.language)),
+    hreflang: listed,
+    // A Russian or English page without text in its language repeats the original under
+    // translated chrome: kept out of the index like such a book's page (Search Console
+    // left ~110k of them "crawled, not indexed"), its links still followed
+    noindex: !listed.includes(locale as (typeof listed)[number]),
   });
 }
 
@@ -561,11 +567,17 @@ export default async function WorkPage({ params, searchParams }: Props) {
           <div className="card-grid more-works-grid">
             {more.map((item) => {
               const card = cardFor(item);
+              // A part of a whole book is shown as the book, a volume of a numbered edition as the set
+              const book = item.book;
+              const bookTitle = book && (book.set ? volumeOf(localized(book, 'title', locale) ?? '')?.base || book.set.base : localized(book, 'title', locale));
+              const href = book
+                ? localePath(locale, book.set ? `/authors/${work.author.slug}/sets/${book.set.key}` : `/collections/${book.slug}`)
+                : navHref(item)!;
               return (
                 <WorkCard
                   key={item.slug}
-                  href={navHref(item)!}
-                  title={card.title}
+                  href={href}
+                  title={bookTitle || card.title}
                   incipit={card.incipit}
                   meta={
                     <>

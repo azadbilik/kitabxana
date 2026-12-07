@@ -22,6 +22,8 @@ function send(res: Response, file: DownloadFile) {
     'Content-Type': file.contentType,
     'Content-Disposition': `attachment; filename="${file.filename}"`,
     'Content-Length': String(file.body.length),
+    // A file, not a page: search engines that follow the link should not list it
+    'X-Robots-Tag': 'noindex',
   });
   res.send(file.body);
 }
