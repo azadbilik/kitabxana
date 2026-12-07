@@ -17,6 +17,7 @@ import { localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
 import { scriptAttrs } from '@/lib/script';
 import { literaryMapPlace } from '@/lib/literary-map';
+import { groupVolumes, setTitle } from '@/lib/volume-sets';
 
 export const dynamic = 'force-dynamic';
 
@@ -62,15 +63,33 @@ export default async function AuthorPage({ params }: Props) {
   const typeLabel = labels.authorType(author.type);
   const facts = [labels.lifeYears(author), typeLabel, periodLabel(author.period, locale)].filter(Boolean);
 
-  const books: ShelfBook[] = author.collections.map((c) => ({
-    href: localePath(locale, `/collections/${c.slug}`),
-    title: localized(c, 'title', locale) ?? c.titleAz,
-    author: name,
-    seed: c.id,
-    originalLang: c.originalLang,
-    kind: labels.genre(c.genre) ?? undefined,
-    note: bookCount(home, c),
-  }));
+  // A numbered edition ("Əsərləri, I–XIII cild") is one cover that opens the page of its volumes
+  const books: ShelfBook[] = groupVolumes(author.collections).map((entry) => {
+    if ('book' in entry) {
+      const c = entry.book;
+      return {
+        href: localePath(locale, `/collections/${c.slug}`),
+        title: localized(c, 'title', locale) ?? c.titleAz,
+        author: name,
+        seed: c.id,
+        originalLang: c.originalLang,
+        kind: labels.genre(c.genre) ?? undefined,
+        note: bookCount(home, c),
+      };
+    }
+    const { set } = entry;
+    const first = set.volumes[0].book;
+    const genres = new Set(set.volumes.map((v) => v.book.genre));
+    return {
+      href: localePath(locale, `/authors/${slug}/sets/${set.key}`),
+      title: setTitle(set, locale),
+      author: name,
+      seed: first.id,
+      originalLang: first.originalLang,
+      kind: genres.size === 1 ? (labels.genre(first.genre) ?? undefined) : undefined,
+      note: home(set.unit === 'volume' ? 'set_volume' : 'set_part', { count: set.count }),
+    };
+  });
   const allWorksHref = worksPath(locale, { author: slug });
   // Books that are one work in parts count once (worksCount); when they are all there is, the shelf already shows every work
   const wholeBooks = author.collections.filter((c) => c.isWhole).length;

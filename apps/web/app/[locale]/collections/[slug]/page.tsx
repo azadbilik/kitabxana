@@ -20,6 +20,7 @@ import { defaultLocale, localePath, locales } from '@/lib/i18n';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 import { getLabels, partTitle } from '@/lib/labels';
 import { scriptAttrs, textAttrs } from '@/lib/script';
+import { findSet, setKey, setTitle, volumeOf } from '@/lib/volume-sets';
 
 export const dynamic = 'force-dynamic';
 
@@ -145,6 +146,13 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     };
   });
 
+  // A volume of a numbered edition sits under its set: Authors › author › set › volume
+  const volume = volumeOf(collection.titleAz);
+  const set = volume
+    ? await api.getAuthorPage(collection.author.slug).then((a) => findSet(a.collections, setKey(volume.base))).catch(() => undefined)
+    : undefined;
+  const setHref = set && localePath(locale, `/authors/${collection.author.slug}/sets/${set.key}`);
+
   // The author's other books, for a shelf under the contents
   const others = await api
     .getCollections({ authorSlug: collection.author.slug, sort: 'size', limit: 13, titledIn: titledIn(locale) })
@@ -178,6 +186,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
       <JsonLd
         data={breadcrumbLd([
           { name: authorName, path: localePath(locale, `/authors/${collection.author.slug}`) },
+          ...(set && setHref ? [{ name: setTitle(set, locale), path: setHref }] : []),
           { name: title },
         ])}
       />
@@ -187,6 +196,12 @@ export default async function CollectionPage({ params, searchParams }: Props) {
         <span className="breadcrumb-sep" aria-hidden="true">›</span>
         <Link prefetch={false} href={localePath(locale, `/authors/${collection.author.slug}`)}>{authorName}</Link>
         <span className="breadcrumb-sep" aria-hidden="true">›</span>
+        {set && setHref && (
+          <>
+            <Link prefetch={false} href={setHref}>{setTitle(set, locale)}</Link>
+            <span className="breadcrumb-sep" aria-hidden="true">›</span>
+          </>
+        )}
         <span className="breadcrumb-current" aria-current="page"><bdi {...scriptAttrs(title, collection.originalLang)}>{title}</bdi></span>
       </nav>
 

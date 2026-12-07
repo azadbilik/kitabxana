@@ -33,7 +33,9 @@
     "play_act": "{count, plural, one {# pərdə} other {# pərdə}}",
     "play_majlis": "{count, plural, one {# məclis} other {# məclis}}",
     "play_scene": "{count, plural, one {# şəkil} other {# şəkil}}",
-    "play_part": "{count, plural, one {# hissə} other {# hissə}}"
+    "play_part": "{count, plural, one {# hissə} other {# hissə}}",
+    "set_volume": "{count, plural, one {# cild} other {# cild}}",
+    "set_part": "{count, plural, one {# hissə} other {# hissə}}"
   },
   "nav": {
     "home": "Ana səhifə",
