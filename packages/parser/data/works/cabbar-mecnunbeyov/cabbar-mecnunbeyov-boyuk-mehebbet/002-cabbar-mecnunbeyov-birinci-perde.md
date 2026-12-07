@@ -135,7 +135,7 @@ Ayna. Deyir; ürəkdə qalan söz qubar eylər. İndiyədək mən bunu səndən 
 
 Sevda. Ayna xala, mən Yanarı heç görməmişəm axı?
 
-Ayna. Elədir, sən onu görməmisən. Ancaq o bu dağlarda böyüyüb, bu torpağın çörəyini eyib. Yoxsa heç mən səni ona rəva görərdimmi?
+Ayna. Elədir, sən onu görməmisən. Ancaq o bu dağlarda böyüyüb, bu torpağın çörəyini yeyib. Yoxsa heç mən səni ona rəva görərdimmi?
 
 Sevda. Bəlkə o məni heç bəyənməyəcəkdir, bəlkə onun istəklisi var?
 
@@ -167,17 +167,17 @@ Qurban. Haraya?
 
 Ayna. Bilmirəm... deyirdim Yanar gələr, gözəl-göyçək, ağıllı qızdır... Toylarını edərdim... Neyləyəsən ki...
 
-Qurban. Yaxşı həkim idi, əlimizdən çıxdı. Camaat onun xatirini er-göy qədər istəyirdi. Kolxoz işində deyirsən — kolxoz işində, məktəb işində deyirsən — məktəb işində, həkimxana işində deyirsən — həkimxana işində, hər dərdimizə yarayırdı. Bizim uşaq xəstələnəndə gündə iki dəfə dəyməsəydi, olmazdı. Heyif ki, gedir.
+Qurban. Yaxşı həkim idi, əlimizdən çıxdı. Camaat onun xatirini yer-göy qədər istəyirdi. Kolxoz işində deyirsən — kolxoz işində, məktəb işində deyirsən — məktəb işində, həkimxana işində deyirsən — həkimxana işində, hər dərdimizə yarayırdı. Bizim uşaq xəstələnəndə gündə iki dəfə dəyməsəydi, olmazdı. Heyif ki, gedir.
 
 *Gurultu səsləri.*
 
-Ayna. Enə də partladırlar.
+Ayna. Yenə də partladırlar.
 
 Qurban. Səhərdən axşama, axşamdan səhərə səsi kəsilmir. Quşçuya dəmir yol çəkirlər. Barıt qoyub dağları yerindən uçururlar.
 
 İsmayıl. (tövşüyə-tövşüyə daxil olur) Ayna xala, muşduluğumu ver!
 
-Qurban. Enə nə var? Atıla-atıla nə xəbər gətirmisən?
+Qurban. Yenə nə var? Atıla-atıla nə xəbər gətirmisən?
 
 Ayna. Nə olub, a bala?
 
@@ -191,7 +191,7 @@ Ayna. Qurban, qoy görək nə xəbər gətirib. Nə var bala?
 
 Ayna. Kim gəldi?
 
-İsmayıl. Daha rayonda adam qalmayıb. Pəpə deyəndən, məmə eyənə hamısı düşüb onun dalına. Azı bir beş yüz maşın olar.
+İsmayıl. Daha rayonda adam qalmayıb. Pəpə deyəndən, məmə yeyənə hamısı düşüb onun dalına. Azı bir beş yüz maşın olar.
 
 Qurban. Əyə, heç rayonu bir-birinə vursan bu qədər maşın tapılmaz.
 
@@ -433,7 +433,7 @@ Yanar. Daşkəsəndə.
 
 Ayna. Daşkəsəndə?... Oranın hər bir çığırı qorxuludur. Çəndən, dumandan bir addım irəlini görmək olmur. Hər tərəf uçurumdur, qayadır. O dağ-daşda neyləyəcəksiniz?
 
-Yanar. Neyləyəcəyik? Eh, ana, bundan sonra Daşkəsən insan həyatına bir ziynət olacaqdır. Oranın uçurumlarında, sıldırımlarında, dəli Qoşqarın axdığı yerlərdə eni həyat qurulacaqdır. İşıqlar, gözəl evlər, zəhmət mahnıları, eni duyğular, eni ömür!.. Bax, bizi bunun üçün Daşkəsənə göndərirlər.
+Yanar. Neyləyəcəyik? Eh, ana, bundan sonra Daşkəsən insan həyatına bir ziynət olacaqdır. Oranın uçurumlarında, sıldırımlarında, dəli Qoşqarın axdığı yerlərdə yeni həyat qurulacaqdır. İşıqlar, gözəl evlər, zəhmət mahnıları, yeni duyğular, yeni ömür!.. Bax, bizi bunun üçün Daşkəsənə göndərirlər.
 
 Ayna. Kim göndərir, ay oğul?
 

@@ -441,7 +441,7 @@ Yanar. Niyə yerinə yetirə bilmirsiniz?
 
 Karay. Nə qədər gücümüz var veririk, amma ayın axırında iki yüzdən o yana getmir ki, getmir.
 
-Yanar. Heç yanında ehqiyat üçün burmaşın saxlayırsanmı?
+Yanar. Heç yanında ehtiyat üçün burmaşın saxlayırsanmı?
 
 Karay. Burmaşın hardadır ki, saxlayım! Bir növbəyə nə qoyurlar, onunla da işləyirəm. Xarab oldu, gərək Makarı gözləyək, gəlib düzəltsin, sonra işə başlayaq.
 

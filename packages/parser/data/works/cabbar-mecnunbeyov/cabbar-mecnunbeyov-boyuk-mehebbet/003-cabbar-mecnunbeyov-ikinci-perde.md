@@ -13,7 +13,7 @@ status: DRAFT
 ---
 ### İkinci şəkil
 
-*Aşağı Daşkəsəndə kiçik bir otaq. Buraya bir-iki çarpayı və masa quyulmuşdur. Otaq çox bəzəksiz və yoxsuldur. Daşkəsən mə'dəninin rəisi Cəlilzadə çiynində palto otaqda gəzinir. Hərdənbir sobaya yaxınlaşıb bir neçə odun atır, enə də qalxıb gəzinir.*
+*Aşağı Daşkəsəndə kiçik bir otaq. Buraya bir-iki çarpayı və masa quyulmuşdur. Otaq çox bəzəksiz və yoxsuldur. Daşkəsən mə'dəninin rəisi Cəlilzadə çiynində palto otaqda gəzinir. Hərdənbir sobaya yaxınlaşıb bir neçə odun atır, yenə də qalxıb gəzinir.*
 
 Cəlilzadə. Çətindir, çətindir. Çox çətindir. (Yanar daxil olur.) Neylədin?
 
@@ -23,11 +23,11 @@ Cəlilzadə. Bunları bilirəm. Bizim vəzifəmiz bunların hamısını əldə e
 
 Yanar. Daşkəsəni quracağımıza mən şübhə etmirəm.
 
-Cəlilzadə. Bax, hər şeyin əsası budur. Şübhə olmamalıdır. Heç kəsdə! Ən balaca işçidə belə. Bizi gələcəyə olan böyük inam ruhlandırmalıdır. Bu inam olmasa, bizə nə material, nə nəqliyyat, heç bir şey, heç bir şey  kömək etməz. Bizim işimizin əsası inam və fədakarlıq olmalıdır. Bunu bizə partiya öyrədir... Aclığın yoxdur ki? Bilirəm səhərdən bir şey eməmisən.
+Cəlilzadə. Bax, hər şeyin əsası budur. Şübhə olmamalıdır. Heç kəsdə! Ən balaca işçidə belə. Bizi gələcəyə olan böyük inam ruhlandırmalıdır. Bu inam olmasa, bizə nə material, nə nəqliyyat, heç bir şey, heç bir şey  kömək etməz. Bizim işimizin əsası inam və fədakarlıq olmalıdır. Bunu bizə partiya öyrədir... Aclığın yoxdur ki? Bilirəm səhərdən bir şey yeməmisən.
 
 Yanar. İştahım yoxdur. İşçilərin məişət məsələsi ilə də ciddi məşğul olmaq lazımdır. Yuxarı Daşkəsən bizi çörəklə vaxtında tə'min edə bilmir.
 
-Cəlilzadə. Odur ki, öz çörəkxanamızı və eməkxanamızı tikməliyik.
+Cəlilzadə. Odur ki, öz çörəkxanamızı və yeməkxanamızı tikməliyik.
 
 Yanar. Sonra mənzil məsələsi... Soyuqlar gündən günə şiddətlənir. Artıq baraklarda yaşamaq mümkün deyildir.
 
@@ -113,7 +113,7 @@ Makar. İndi nə eləyək?
 
 Cəlilzadə. Siz mexanik vəzifəsində işləyərsiniz. Sən isə, Karay... savadın varmı?
 
-Karay. Kənddə eddiilliyi bitirmişəm.
+Karay. Kənddə yeddiilliyi bitirmişəm.
 
 Cəlilzadə. Çox yaxşı, onda səni də göndərərik Krivoy Roga, qazmaçılar kursuna. Bu gün-sabah qırx yoldaş oraya gedəcəkdir. Sən də onlarla gedərsən. Razısanmı?
 

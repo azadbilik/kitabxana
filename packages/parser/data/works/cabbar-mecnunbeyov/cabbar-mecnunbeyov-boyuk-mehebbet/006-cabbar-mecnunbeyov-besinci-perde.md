@@ -67,7 +67,7 @@ Tərlan. İndi yox?
 
 Tərlan. Bıy başıma xeyir! Şəklin nə yaxşı düşüb, ay Caydaq. Heç özünə oxşamır.
 
-İsmayıl. Enə Caydaq?
+İsmayıl. Yenə Caydaq?
 
 Tərlan. Neyləyim, dilim öyrəşib.
 
@@ -285,7 +285,7 @@ Cəlilzadə. Sizi təbrik edirəm yoldaşlar!
 
 Sevda. (Yanara yaxınlaşıb onun əlini sıxır) Sizi bütün qəlbimlə təbrik edirəm.
 
-Mənzər. Mənsə sizin haqqınızda eni-eni mahnılar yazacağam, onları sizə həsr edəcəyəm.
+Mənzər. Mənsə sizin haqqınızda yeni-yeni mahnılar yazacağam, onları sizə həsr edəcəyəm.
 
 Yanar. Siz öz mahnılarınızı Daşkəsənin bax bu qəhrəmanlarına həsr edin. Daşkəsəni onlar, onların fədakar əməyi yaratmışdır.
 

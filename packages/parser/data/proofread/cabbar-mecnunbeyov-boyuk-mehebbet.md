@@ -174,7 +174,7 @@ Ayna. Deyir; ürəkdə qalan söz qubar eylər. İndiyədək mən bunu səndən 
 
 Sevda. Ayna xala, mən Yanarı heç görməmişəm axı?
 
-Ayna. Elədir, sən onu görməmisən. Ancaq o bu dağlarda böyüyüb, bu torpağın çörəyini eyib. Yoxsa heç mən səni ona rəva görərdimmi?
+Ayna. Elədir, sən onu görməmisən. Ancaq o bu dağlarda böyüyüb, bu torpağın çörəyini yeyib. Yoxsa heç mən səni ona rəva görərdimmi?
 
 Sevda. Bəlkə o məni heç bəyənməyəcəkdir, bəlkə onun istəklisi var?
 
@@ -210,17 +210,17 @@ Qurban. Haraya?
 
 Ayna. Bilmirəm... deyirdim Yanar gələr, gözəl-göyçək, ağıllı qızdır... Toylarını edərdim... Neyləyəsən ki...
 
-Qurban. Yaxşı həkim idi, əlimizdən çıxdı. Camaat onun xatirini er-göy qədər istəyirdi. Kolxoz işində deyirsən — kolxoz işində, məktəb işində deyirsən — məktəb işində, həkimxana işində deyirsən — həkimxana işində, hər dərdimizə yarayırdı. Bizim uşaq xəstələnəndə gündə iki dəfə dəyməsəydi, olmazdı. Heyif ki, gedir.
+Qurban. Yaxşı həkim idi, əlimizdən çıxdı. Camaat onun xatirini yer-göy qədər istəyirdi. Kolxoz işində deyirsən — kolxoz işində, məktəb işində deyirsən — məktəb işində, həkimxana işində deyirsən — həkimxana işində, hər dərdimizə yarayırdı. Bizim uşaq xəstələnəndə gündə iki dəfə dəyməsəydi, olmazdı. Heyif ki, gedir.
 
 *Gurultu səsləri.*
 
-Ayna. Enə də partladırlar.
+Ayna. Yenə də partladırlar.
 
 Qurban. Səhərdən axşama, axşamdan səhərə səsi kəsilmir. Quşçuya dəmir yol çəkirlər. Barıt qoyub dağları yerindən uçururlar.
 
 İsmayıl. (tövşüyə-tövşüyə daxil olur) Ayna xala, muşduluğumu ver!
 
-Qurban. Enə nə var? Atıla-atıla nə xəbər gətirmisən?
+Qurban. Yenə nə var? Atıla-atıla nə xəbər gətirmisən?
 
 Ayna. Nə olub, a bala?
 
@@ -236,7 +236,7 @@ Ayna. Kim gəldi?
 
 @@ 007
 
-İsmayıl. Daha rayonda adam qalmayıb. Pəpə deyəndən, məmə eyənə hamısı düşüb onun dalına. Azı bir beş yüz maşın olar.
+İsmayıl. Daha rayonda adam qalmayıb. Pəpə deyəndən, məmə yeyənə hamısı düşüb onun dalına. Azı bir beş yüz maşın olar.
 
 Qurban. Əyə, heç rayonu bir-birinə vursan bu qədər maşın tapılmaz.
 
@@ -484,7 +484,7 @@ Yanar. Daşkəsəndə.
 
 Ayna. Daşkəsəndə?... Oranın hər bir çığırı qorxuludur. Çəndən, dumandan bir addım irəlini görmək olmur. Hər tərəf uçurumdur, qayadır. O dağ-daşda neyləyəcəksiniz?
 
-Yanar. Neyləyəcəyik? Eh, ana, bundan sonra Daşkəsən insan həyatına bir ziynət olacaqdır. Oranın uçurumlarında, sıldırımlarında, dəli Qoşqarın axdığı yerlərdə eni həyat qurulacaqdır. İşıqlar, gözəl evlər, zəhmət mahnıları, eni duyğular, eni ömür!.. Bax, bizi bunun üçün Daşkəsənə göndərirlər.
+Yanar. Neyləyəcəyik? Eh, ana, bundan sonra Daşkəsən insan həyatına bir ziynət olacaqdır. Oranın uçurumlarında, sıldırımlarında, dəli Qoşqarın axdığı yerlərdə yeni həyat qurulacaqdır. İşıqlar, gözəl evlər, zəhmət mahnıları, yeni duyğular, yeni ömür!.. Bax, bizi bunun üçün Daşkəsənə göndərirlər.
 
 Ayna. Kim göndərir, ay oğul?
 
@@ -498,7 +498,7 @@ Yanar. Partiya. (Danışa-danışa içəri keçirlər.)
 
 ### İkinci şəkil
 
-*Aşağı Daşkəsəndə kiçik bir otaq. Buraya bir-iki çarpayı və masa quyulmuşdur. Otaq çox bəzəksiz və yoxsuldur. Daşkəsən mə'dəninin rəisi Cəlilzadə çiynində palto otaqda gəzinir. Hərdənbir sobaya yaxınlaşıb bir neçə odun atır, enə də qalxıb gəzinir.*
+*Aşağı Daşkəsəndə kiçik bir otaq. Buraya bir-iki çarpayı və masa quyulmuşdur. Otaq çox bəzəksiz və yoxsuldur. Daşkəsən mə'dəninin rəisi Cəlilzadə çiynində palto otaqda gəzinir. Hərdənbir sobaya yaxınlaşıb bir neçə odun atır, yenə də qalxıb gəzinir.*
 
 Cəlilzadə. Çətindir, çətindir. Çox çətindir. (Yanar daxil olur.) Neylədin?
 
@@ -510,11 +510,11 @@ Yanar. Daşkəsəni quracağımıza mən şübhə etmirəm.
 
 Cəlilzadə. Bax, hər şeyin əsası budur. Şübhə olmamalıdır. Heç kəsdə! Ən balaca işçidə belə. Bizi gələcəyə olan böyük inam ruhlandırmalıdır. Bu inam olmasa, bizə nə material, nə nəqliyyat, heç bir şey, heç bir şey
 
->> kömək etməz. Bizim işimizin əsası inam və fədakarlıq olmalıdır. Bunu bizə partiya öyrədir... Aclığın yoxdur ki? Bilirəm səhərdən bir şey eməmisən.
+>> kömək etməz. Bizim işimizin əsası inam və fədakarlıq olmalıdır. Bunu bizə partiya öyrədir... Aclığın yoxdur ki? Bilirəm səhərdən bir şey yeməmisən.
 
 Yanar. İştahım yoxdur. İşçilərin məişət məsələsi ilə də ciddi məşğul olmaq lazımdır. Yuxarı Daşkəsən bizi çörəklə vaxtında tə'min edə bilmir.
 
-Cəlilzadə. Odur ki, öz çörəkxanamızı və eməkxanamızı tikməliyik.
+Cəlilzadə. Odur ki, öz çörəkxanamızı və yeməkxanamızı tikməliyik.
 
 Yanar. Sonra mənzil məsələsi... Soyuqlar gündən günə şiddətlənir. Artıq baraklarda yaşamaq mümkün deyildir.
 
@@ -606,7 +606,7 @@ Makar. İndi nə eləyək?
 
 Cəlilzadə. Siz mexanik vəzifəsində işləyərsiniz. Sən isə, Karay... savadın varmı?
 
-Karay. Kənddə eddiilliyi bitirmişəm.
+Karay. Kənddə yeddiilliyi bitirmişəm.
 
 Cəlilzadə. Çox yaxşı, onda səni də göndərərik Krivoy Roga, qazmaçılar kursuna. Bu gün-sabah qırx yoldaş oraya gedəcəkdir. Sən də onlarla gedərsən. Razısanmı?
 
@@ -1500,7 +1500,7 @@ Yanar. Niyə yerinə yetirə bilmirsiniz?
 
 Karay. Nə qədər gücümüz var veririk, amma ayın axırında iki yüzdən o yana getmir ki, getmir.
 
-Yanar. Heç yanında ehqiyat üçün burmaşın saxlayırsanmı?
+Yanar. Heç yanında ehtiyat üçün burmaşın saxlayırsanmı?
 
 Karay. Burmaşın hardadır ki, saxlayım! Bir növbəyə nə qoyurlar, onunla da işləyirəm. Xarab oldu, gərək Makarı gözləyək, gəlib düzəltsin, sonra işə başlayaq.
 
@@ -1862,15 +1862,15 @@ Yanar. Bu dəqiqə! (Dəstəyi alır.) Nəqliyyat şö’bəsini verin. Yanardı
 
 Makar. Sağ olun! (Getmək istəyir.)
 
-Cəlilzadə. Makar, Rəşid enə də mexanik olmaq istəyir. Necə bilirsən, onu yenidən öz işinə götürmək olarmı?
+Cəlilzadə. Makar, Rəşid yenə də mexanik olmaq istəyir. Necə bilirsən, onu yenidən öz işinə götürmək olarmı?
 
 Makar. Bilirsiniz yoldaş Cəlilzadə, mən işçi o adama deyirəm ki, intizamlı olsun, planını ödəsin, işinin qeydinə qalsın. Bunların hansı Rəşiddə var?
 
 Cəlilzadə. Söz verir ki, canla-başla işləyəcəkdir.
 
-Makar. Nə olar? Qoy işləsin. Yaxşı işlər, özünü göstərər, gözümüz üstə eri var. Yox, enə də bizi aldadar, onda daha özündən küssün.
+Makar. Nə olar? Qoy işləsin. Yaxşı işlər, özünü göstərər, gözümüz üstə yeri var. Yox, yenə də bizi aldadar, onda daha özündən küssün.
 
-Cəlilzadə. (Rəşidə) Cavansan, özünə heyfin gəlsin. Çıxart köhnə fikirləri başından. Qaynayıb adamlara qarış. Get işlə, Rəşid, söz verirəm ki, yoldaşların e’timadını doğrultsan, onda enə də səni mexanik vəzifəsinə keçirərik. Gedək, Yanar.
+Cəlilzadə. (Rəşidə) Cavansan, özünə heyfin gəlsin. Çıxart köhnə fikirləri başından. Qaynayıb adamlara qarış. Get işlə, Rəşid, söz verirəm ki, yoldaşların e’timadını doğrultsan, onda yenə də səni mexanik vəzifəsinə keçirərik. Gedək, Yanar.
 
 Makar. Gəl, gəl!..
 
@@ -1906,13 +1906,13 @@ Humay. Onda bəs klubu neyləyirsiniz?
 
 Mənzər. Mən konservatoriyanı bu il bitirirəm. Daşkəsən haqqında bir simfoniya yazmaq istəyirəm. Yolda gəlirkən ürəyimdə elə hisslər doğdu ki...
 
-Humay. Belə deyin! Buraya hər yerdən gəlirlər. O gün olmur ki, Bakıdan, Moskvadan, Uraldan, Tbilisidən bir iki adam gəlməsin. Biri kitab yazır, biri mə’ruzə edir, biri eni mə’dən axtarır.
+Humay. Belə deyin! Buraya hər yerdən gəlirlər. O gün olmur ki, Bakıdan, Moskvadan, Uraldan, Tbilisidən bir iki adam gəlməsin. Biri kitab yazır, biri mə’ruzə edir, biri yeni mə’dən axtarır.
 
-Mənzər. Bu təəccüblü deyil. Biz şəhərdə olsaq da, ürəyimiz buradadır. Daşkəsən eni beşilliyin incilərindən biridir. Onun haqqında biz həmişə düşünürük. Siz burada nə vəzifəsində işləyirsiniz?
+Mənzər. Bu təəccüblü deyil. Biz şəhərdə olsaq da, ürəyimiz buradadır. Daşkəsən yeni beşilliyin incilərindən biridir. Onun haqqında biz həmişə düşünürük. Siz burada nə vəzifəsində işləyirsiniz?
 
 Humay. Katibə. Ən çətin işlərdən biri mənim öhdəmə düşüb.
 
-Mənzər. Mən sizin erinizdə olsa idim, bütün bildiklərimi, bütün gördüklərimi qələmə alardım.
+Mənzər. Mən sizin yerinizdə olsa idim, bütün bildiklərimi, bütün gördüklərimi qələmə alardım.
 
 Humay. Vaxt olur ki, mənəm bu işin öhdəsindən gəlirəm. Gündə yüz adam gəlir. Gərək hamısına qulaq asasan, hamısını razı salasan.
 
@@ -1952,7 +1952,7 @@ Mənzər. Deyəsən mən daha gözləyə bilməyəcəyəm. Xahiş edirəm yolu m
 
 Humay. Yoxsa piyada getmək istəyirsiniz?
 
-Mənzər. Bəli, dağ cığırları ilə, gəzə-gəzə. Mən hər eri gəzmək, hər eri görmək istəyirəm.
+Mənzər. Bəli, dağ cığırları ilə, gəzə-gəzə. Mən hər yeri gəzmək, hər yeri görmək istəyirəm.
 
 Humay. İndi ki, qulaq asmaq istəmirsiniz, gedək sizi qapıya qədər yola salım. (Onlar gedirlər. Telefonlar səslənir. Humay qaça-qaça gəlib gah bu dəstəyi, gah o biri dəstəyi götürür.) Bəli? Yoxdur... Bir azdan gələcəkdir. Bakıdandır? Gecə zəng vurun. Kimdir? Xeyr, soruşan olmayıb. Şəhərdən qızınız gəlib, gözləriniz aydın!.. Deyir: simfoniya yazacağam. Piano axtarır. Nə qədər dedim, dayanmadı. Baş üstə, (Dəstəyi asır. Sevda daxil olur.)
 
@@ -2020,7 +2020,7 @@ Sevda. Ayaz! Mən həmişə, hər zaman sizi düşünmüşəm.
 
 Ayaz. (bir anlığa sevinərək) Sevda... (Nə isə fikirləşir.) Yox, bu mümkün deyil... O sizi qızğın bir məhəbbətlə sevir...
 
-Sevda. Eh, Ayaz, siz enə də məni duymadınız... Sizin ürəyiniz daş kimi soyuq və bərkdir.
+Sevda. Eh, Ayaz, siz yenə də məni duymadınız... Sizin ürəyiniz daş kimi soyuq və bərkdir.
 
 Cəlilzadə. (gəlir) Stansiyanın işıqları artıq yanır. Bundan sonra Daşkəsənin hər yerində İliç lampaları yanacaqdır. Biz bura təzə gələndə isə elə bil Daşkəsən dərin bir yuxuya getmişdi. Elə deyilmi, Sevda?
 
@@ -2176,7 +2176,7 @@ Tərlan. İndi yox?
 
 Tərlan. Bıy başıma xeyir! Şəklin nə yaxşı düşüb, ay Caydaq. Heç özünə oxşamır.
 
-İsmayıl. Enə Caydaq?
+İsmayıl. Yenə Caydaq?
 
 @@ 044
 
@@ -2408,7 +2408,7 @@ Cəlilzadə. Sizi təbrik edirəm yoldaşlar!
 
 Sevda. (Yanara yaxınlaşıb onun əlini sıxır) Sizi bütün qəlbimlə təbrik edirəm.
 
-Mənzər. Mənsə sizin haqqınızda eni-eni mahnılar yazacağam, onları sizə həsr edəcəyəm.
+Mənzər. Mənsə sizin haqqınızda yeni-yeni mahnılar yazacağam, onları sizə həsr edəcəyəm.
 
 Yanar. Siz öz mahnılarınızı Daşkəsənin bax bu qəhrəmanlarına həsr edin. Daşkəsəni onlar, onların fədakar əməyi yaratmışdır.
 

@@ -135,15 +135,15 @@ Yanar. Bu dəqiqə! (Dəstəyi alır.) Nəqliyyat şö’bəsini verin. Yanardı
 
 Makar. Sağ olun! (Getmək istəyir.)
 
-Cəlilzadə. Makar, Rəşid enə də mexanik olmaq istəyir. Necə bilirsən, onu yenidən öz işinə götürmək olarmı?
+Cəlilzadə. Makar, Rəşid yenə də mexanik olmaq istəyir. Necə bilirsən, onu yenidən öz işinə götürmək olarmı?
 
 Makar. Bilirsiniz yoldaş Cəlilzadə, mən işçi o adama deyirəm ki, intizamlı olsun, planını ödəsin, işinin qeydinə qalsın. Bunların hansı Rəşiddə var?
 
 Cəlilzadə. Söz verir ki, canla-başla işləyəcəkdir.
 
-Makar. Nə olar? Qoy işləsin. Yaxşı işlər, özünü göstərər, gözümüz üstə eri var. Yox, enə də bizi aldadar, onda daha özündən küssün.
+Makar. Nə olar? Qoy işləsin. Yaxşı işlər, özünü göstərər, gözümüz üstə yeri var. Yox, yenə də bizi aldadar, onda daha özündən küssün.
 
-Cəlilzadə. (Rəşidə) Cavansan, özünə heyfin gəlsin. Çıxart köhnə fikirləri başından. Qaynayıb adamlara qarış. Get işlə, Rəşid, söz verirəm ki, yoldaşların e’timadını doğrultsan, onda enə də səni mexanik vəzifəsinə keçirərik. Gedək, Yanar.
+Cəlilzadə. (Rəşidə) Cavansan, özünə heyfin gəlsin. Çıxart köhnə fikirləri başından. Qaynayıb adamlara qarış. Get işlə, Rəşid, söz verirəm ki, yoldaşların e’timadını doğrultsan, onda yenə də səni mexanik vəzifəsinə keçirərik. Gedək, Yanar.
 
 Makar. Gəl, gəl!..
 
@@ -175,13 +175,13 @@ Humay. Onda bəs klubu neyləyirsiniz?
 
 Mənzər. Mən konservatoriyanı bu il bitirirəm. Daşkəsən haqqında bir simfoniya yazmaq istəyirəm. Yolda gəlirkən ürəyimdə elə hisslər doğdu ki...
 
-Humay. Belə deyin! Buraya hər yerdən gəlirlər. O gün olmur ki, Bakıdan, Moskvadan, Uraldan, Tbilisidən bir iki adam gəlməsin. Biri kitab yazır, biri mə’ruzə edir, biri eni mə’dən axtarır.
+Humay. Belə deyin! Buraya hər yerdən gəlirlər. O gün olmur ki, Bakıdan, Moskvadan, Uraldan, Tbilisidən bir iki adam gəlməsin. Biri kitab yazır, biri mə’ruzə edir, biri yeni mə’dən axtarır.
 
-Mənzər. Bu təəccüblü deyil. Biz şəhərdə olsaq da, ürəyimiz buradadır. Daşkəsən eni beşilliyin incilərindən biridir. Onun haqqında biz həmişə düşünürük. Siz burada nə vəzifəsində işləyirsiniz?
+Mənzər. Bu təəccüblü deyil. Biz şəhərdə olsaq da, ürəyimiz buradadır. Daşkəsən yeni beşilliyin incilərindən biridir. Onun haqqında biz həmişə düşünürük. Siz burada nə vəzifəsində işləyirsiniz?
 
 Humay. Katibə. Ən çətin işlərdən biri mənim öhdəmə düşüb.
 
-Mənzər. Mən sizin erinizdə olsa idim, bütün bildiklərimi, bütün gördüklərimi qələmə alardım.
+Mənzər. Mən sizin yerinizdə olsa idim, bütün bildiklərimi, bütün gördüklərimi qələmə alardım.
 
 Humay. Vaxt olur ki, mənəm bu işin öhdəsindən gəlirəm. Gündə yüz adam gəlir. Gərək hamısına qulaq asasan, hamısını razı salasan.
 
@@ -217,7 +217,7 @@ Mənzər. Deyəsən mən daha gözləyə bilməyəcəyəm. Xahiş edirəm yolu m
 
 Humay. Yoxsa piyada getmək istəyirsiniz?
 
-Mənzər. Bəli, dağ cığırları ilə, gəzə-gəzə. Mən hər eri gəzmək, hər eri görmək istəyirəm.
+Mənzər. Bəli, dağ cığırları ilə, gəzə-gəzə. Mən hər yeri gəzmək, hər yeri görmək istəyirəm.
 
 Humay. İndi ki, qulaq asmaq istəmirsiniz, gedək sizi qapıya qədər yola salım. (Onlar gedirlər. Telefonlar səslənir. Humay qaça-qaça gəlib gah bu dəstəyi, gah o biri dəstəyi götürür.) Bəli? Yoxdur... Bir azdan gələcəkdir. Bakıdandır? Gecə zəng vurun. Kimdir? Xeyr, soruşan olmayıb. Şəhərdən qızınız gəlib, gözləriniz aydın!.. Deyir: simfoniya yazacağam. Piano axtarır. Nə qədər dedim, dayanmadı. Baş üstə, (Dəstəyi asır. Sevda daxil olur.)
 
@@ -281,7 +281,7 @@ Sevda. Ayaz! Mən həmişə, hər zaman sizi düşünmüşəm.
 
 Ayaz. (bir anlığa sevinərək) Sevda... (Nə isə fikirləşir.) Yox, bu mümkün deyil... O sizi qızğın bir məhəbbətlə sevir...
 
-Sevda. Eh, Ayaz, siz enə də məni duymadınız... Sizin ürəyiniz daş kimi soyuq və bərkdir.
+Sevda. Eh, Ayaz, siz yenə də məni duymadınız... Sizin ürəyiniz daş kimi soyuq və bərkdir.
 
 Cəlilzadə. (gəlir) Stansiyanın işıqları artıq yanır. Bundan sonra Daşkəsənin hər yerində İliç lampaları yanacaqdır. Biz bura təzə gələndə isə elə bil Daşkəsən dərin bir yuxuya getmişdi. Elə deyilmi, Sevda?
 
