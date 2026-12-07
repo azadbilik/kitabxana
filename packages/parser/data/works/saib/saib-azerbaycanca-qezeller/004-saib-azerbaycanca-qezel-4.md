@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 4
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-4
 status: PUBLISHED
 ---
 Olmadı xürşididən dağlarda rəngin qaşlar,

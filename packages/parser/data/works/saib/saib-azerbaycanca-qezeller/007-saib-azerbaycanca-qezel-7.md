@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 7
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-5
 status: PUBLISHED
 ---
 Məni məhrum edən rüxsaridən zülfi-pərişandır,

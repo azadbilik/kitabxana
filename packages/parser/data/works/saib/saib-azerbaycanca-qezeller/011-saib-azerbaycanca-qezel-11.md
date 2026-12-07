@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 11
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-12
 status: PUBLISHED
 ---
 Xəti-ğübarın, arizin ayati-quran eyləmiş,

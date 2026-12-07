@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 2
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-2
 status: PUBLISHED
 ---
 Aşiqin göz yaşına rəhm eyləməz ol afitab,

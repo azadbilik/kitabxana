@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 8
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-8
 status: PUBLISHED
 ---
 Çıxardi xət, mənəm zülf mübtəlası hənuz,

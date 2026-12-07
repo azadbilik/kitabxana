@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 16
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-17
 status: PUBLISHED
 ---
 Biz nə imdi zərrə tək cövlana gəlmişlərdənüz,

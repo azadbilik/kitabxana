@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 3
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-3
 status: PUBLISHED
 ---
 Eldən çıxaram zülfi-pərişanını görgəc,

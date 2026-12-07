@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 12
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-13
 status: PUBLISHED
 ---
 Ömr keçdi, səfər əsbabını amadə qılın,

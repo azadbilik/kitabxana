@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 1
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-1
 status: PUBLISHED
 ---
 Nə ehtiyac ki, saqi verə şərab sənə,

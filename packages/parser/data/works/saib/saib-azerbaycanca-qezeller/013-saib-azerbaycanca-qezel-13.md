@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 13
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-14
 status: PUBLISHED
 ---
 Tutma ol gül damənin məhşər günündə can üçün,

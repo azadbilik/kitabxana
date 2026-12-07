@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 10
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-11
 status: PUBLISHED
 ---
 Meydən ol çöhreyi-ziba ərəq əfşan olmuş,

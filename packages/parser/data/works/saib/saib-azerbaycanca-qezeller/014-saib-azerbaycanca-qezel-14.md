@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 14
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-15
 status: PUBLISHED
 ---
 Məhi-şəbgərd əgər görsün onun xürşid rüxsarın,

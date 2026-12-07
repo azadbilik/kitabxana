@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 9
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-10
 status: PUBLISHED
 ---
 Tutulmuş könlümü cam ilə şadan eyləmək olmaz,

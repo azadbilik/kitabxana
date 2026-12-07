@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 6
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-7
 status: PUBLISHED
 ---
 Gül kimi hər kim ki, gülzar içrə nəqd canı var,

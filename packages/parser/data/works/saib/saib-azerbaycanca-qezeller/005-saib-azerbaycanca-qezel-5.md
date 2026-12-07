@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 5
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-6
 status: PUBLISHED
 ---
 Aşiq qanını vəsməli qaşın nihan içər,

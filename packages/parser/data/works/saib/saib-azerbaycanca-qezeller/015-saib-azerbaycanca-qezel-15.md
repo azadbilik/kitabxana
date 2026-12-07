@@ -12,6 +12,8 @@ genre: POEM
 form: GHAZAL
 order: 15
 sourceNote: 'https://kitablar.com/book/details/1139/1139'
+previousSlugs:
+  - saib-turki-qezel-16
 status: PUBLISHED
 ---
 Saqiya, meydən rüfu qıl çaq bulmuş könlümü,
