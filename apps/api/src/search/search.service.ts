@@ -1,5 +1,6 @@
 import { Injectable, Logger, OnModuleInit, ServiceUnavailableException } from '@nestjs/common';
 import { Prisma } from '@prisma/client';
+import { groupVolumes } from '@irs-az/shared';
 import { ConfigService } from '@nestjs/config';
 import { MeiliSearch } from 'meilisearch';
 import { PrismaService } from '../prisma/prisma.service';
@@ -36,15 +37,39 @@ export const partOf = (work: { titleAz: string; collection: { titleAz: string; i
 
 /**
  * What a search result stands for: a book that is one work in parts (Collection.isWhole) is
- * one result, its best-matching part, so a novel doesn't fill the page chapter by chapter
+ * one result, its best-matching part, so a novel doesn't fill the page chapter by chapter; and
+ * such a book that is a volume of a numbered edition («İbrahim bəyin səyahətnaməsi. Birinci
+ * cild») is one result with its other volumes. `sets` maps a collection to its set (setsOf)
  */
-export const entryOf = (work: { id: string; collection: { id: string; isWhole: boolean } | null }) =>
-  work.collection?.isWhole ? `book:${work.collection.id}` : work.id;
+export const entryOf = (
+  work: { id: string; authorId: string; collection: { id: string; isWhole: boolean } | null },
+  sets: ReadonlyMap<string, string> = new Map(),
+) => {
+  if (!work.collection?.isWhole) return work.id;
+  const set = sets.get(work.collection.id);
+  return set ? `set:${work.authorId}:${set}` : `book:${work.collection.id}`;
+};
+
+/** Collection id → the key of the numbered edition it is a volume of, for these authors' books */
+async function setsOf(prisma: PrismaService, authorIds: string[]): Promise<Map<string, string>> {
+  const books = await prisma.collection.findMany({
+    where: { authorId: { in: [...new Set(authorIds)] }, status: 'PUBLISHED' },
+    orderBy: { order: 'asc' },
+    select: { id: true, titleAz: true, authorId: true },
+  });
+  const byAuthor = new Map<string, typeof books>();
+  for (const b of books) byAuthor.set(b.authorId, [...(byAuthor.get(b.authorId) ?? []), b]);
+  const sets = new Map<string, string>();
+  for (const shelf of byAuthor.values()) {
+    for (const entry of groupVolumes(shelf)) if ('set' in entry) for (const v of entry.set.volumes) sets.set(v.book.id, entry.set.key);
+  }
+  return sets;
+}
 
 /** Only published works of published authors are searchable */
 const searchable = (work: IndexedWork) => work.status === 'PUBLISHED' && work.author.status === 'PUBLISHED';
 
-function document(work: IndexedWork) {
+function document(work: IndexedWork, sets?: ReadonlyMap<string, string>) {
   // Texts go in whole, so a line deep inside a long one is found. Every published
   // translation in the language counts, the default first, so another translator's
   // wording is found too
@@ -83,7 +108,7 @@ function document(work: IndexedWork) {
     lang: work.originalLang,
     // For the "has a translation" filter
     translated: work.translations.length > 0,
-    entry: entryOf(work),
+    entry: entryOf(work, sets),
   };
 }
 
@@ -208,7 +233,7 @@ export class SearchService implements OnModuleInit {
       await this.client.index('works').deleteDocument(workId);
       return;
     }
-    await this.client.index('works').addDocuments([document(work)]);
+    await this.client.index('works').addDocuments([document(work, await setsOf(this.prisma, [work.authorId]))]);
   }
 
   /** Search is secondary: an unreachable Meilisearch must not fail a save that already happened */
@@ -242,7 +267,8 @@ export class SearchService implements OnModuleInit {
       cursor = works[works.length - 1].id;
       const live = works.filter(searchable);
       const gone = works.filter((w) => !searchable(w)).map((w) => w.id);
-      if (live.length) await index.addDocuments(live.map(document));
+      const sets = live.length ? await setsOf(this.prisma, live.map((w) => w.authorId)) : undefined;
+      if (live.length) await index.addDocuments(live.map((w) => document(w, sets)));
       if (gone.length) await index.deleteDocuments(gone);
       progress?.(works.length);
     }
