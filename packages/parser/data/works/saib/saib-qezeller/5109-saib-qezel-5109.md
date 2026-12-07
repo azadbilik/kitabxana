@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5109
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5109'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-384
 ---
 ز اضطراب دل کند آن زلف عنبرفام رقص
 می‌کند آری به بال مرغ وحشی دام رقص

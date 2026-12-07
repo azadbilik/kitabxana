@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4799
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4799'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-359
 ---
 بیا و تازه کن ایمان به نوبهار امروز
 که شد قیامت موعود آشکار امروز

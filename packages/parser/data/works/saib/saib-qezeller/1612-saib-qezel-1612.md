@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1612
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1612'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-159
 ---
 چشم مخمور ترا حاجت می نوشی نیست
 سرمه در چشم کم از داروی بیهوشی نیست

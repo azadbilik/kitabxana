@@ -14,6 +14,8 @@ form: GHAZAL
 order: 657
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh657'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-89
 ---
 ز خون شکفته شود چون شراب شیشه ما
 شکسته دل نشود ز انقلاب شیشه ما

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4350
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4350'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-314
 ---
 دل بردن ما اینهمه تدبیر ندارد
 این راه سبک حاجت شبگیر ندارد

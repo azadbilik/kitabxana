@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3616
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3616'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-321
 ---
 بس که در سینه من تیر پی تیر آید
 نفس از دل چو کشم ناله زنجیر آید

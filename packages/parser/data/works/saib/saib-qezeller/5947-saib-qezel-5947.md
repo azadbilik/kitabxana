@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5947
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5947'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-407
 ---
 از جام بیخودی کرد ساقی خداپرستم
 بودم ز بت پرستان تا از خودی نرستم

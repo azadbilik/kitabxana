@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3321
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3321'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-316
 ---
 نرگس از دور به آن چشم نگاهی دارد
 وقت گل خوش که عجب طرف کلاهی دارد

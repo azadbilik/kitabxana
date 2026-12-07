@@ -14,6 +14,8 @@ form: GHAZAL
 order: 613
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh613'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-86
 ---
 به اعتبار جهان هیچ کار نیست مرا
 دماغ دشمنی روزگار نیست مرا

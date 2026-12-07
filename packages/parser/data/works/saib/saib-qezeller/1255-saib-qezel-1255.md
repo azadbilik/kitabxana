@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1255
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1255'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-156
 ---
 روز وصل است و دل غم دیده ما شاد نیست
 طفل ما در صبح نوروزی چنین آزاد نیست

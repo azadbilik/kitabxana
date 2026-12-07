@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3013
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3013'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-276
 ---
 فرنگی‌طلعتی کز دین مرا بیگانه می‌سازد
 اگر در کعبه رو می‌آورد بتخانه می‌سازد

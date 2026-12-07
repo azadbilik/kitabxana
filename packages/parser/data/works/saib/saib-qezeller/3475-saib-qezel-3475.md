@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3475
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3475'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-258
 ---
 از قضا چشم سیاه تو به یادم آمد
 قدر انداز نگاه تو به یادم آمد

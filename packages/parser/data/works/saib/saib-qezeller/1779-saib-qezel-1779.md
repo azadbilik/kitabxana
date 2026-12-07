@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1779
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1779'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-181
 ---
 همان زمانکه فلک تیغ بر میان تو بست
 گرفت صبح سر آفتاب را به دو دست

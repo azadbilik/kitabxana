@@ -14,6 +14,8 @@ form: GHAZAL
 order: 730
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh730'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-49
 ---
 گر قابل ملال نیم، شاد کن مرا
 ویران اگر نمی کنی، آباد کن مرا

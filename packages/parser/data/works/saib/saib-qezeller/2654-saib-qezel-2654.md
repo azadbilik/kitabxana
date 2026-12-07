@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2654
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2654'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-218
 ---
 چون اثر نگذاشت ازمن غم ز غمخواری چه سود؟
 چون نماند از دل بجا چیزی ز دلداری چه سود؟

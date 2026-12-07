@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4092
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4092'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-297
 ---
 عمری گذشت و نامهٔ جانان نمی‌رسد
 دیری است پیک مصر به کنعان نمی‌رسد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 595
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh595'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-31
 ---
 به صید شیر نر ای بی جگر چه کار ترا؟
 شکار او نشدن بس بود شکار ترا

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3708
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3708'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-243
 ---
 زبان شِکوهٔ ما لعل یار می‌بندد
 لب پیاله دهان خمار می‌بندد

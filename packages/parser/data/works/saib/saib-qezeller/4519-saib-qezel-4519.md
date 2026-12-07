@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4519
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4519'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-284
 ---
 بخل ممسک از می افزونتر شود
 سخت تر گردد گره چون تر شود

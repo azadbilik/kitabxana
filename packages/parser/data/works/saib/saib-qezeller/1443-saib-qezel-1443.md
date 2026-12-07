@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1443
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1443'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-127
 ---
 شب هجران دلم از ناله حسرت شادست
 چه توان کرد که فریاد رسم فریادست

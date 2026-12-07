@@ -14,6 +14,8 @@ form: GHAZAL
 order: 541
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh541'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-62
 ---
 وصل و هجرست یکی چشم و دل حیران را
 که زر و سنگ تفاوت نکند میزان را

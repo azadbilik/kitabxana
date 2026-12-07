@@ -14,6 +14,9 @@ form: GHAZAL
 order: 4269
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4269'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-216
+  - saib-azerbaycanca-qezel-231
 ---
 آن آفتاب رو چو خریدار من شود
 گوهر سپند گرمی بازار من شود

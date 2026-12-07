@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1080
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1080'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-180
 ---
 کاسه سر را خطر از مغز پر جوش من است
 عالمی زین باده سر جوش مدهوش من است

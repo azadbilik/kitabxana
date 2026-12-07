@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1669
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1669'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-114
 ---
 ز سادگی است به فرزند هر که خرسندست
 که مادر و پدر غم، وجود فرزندست

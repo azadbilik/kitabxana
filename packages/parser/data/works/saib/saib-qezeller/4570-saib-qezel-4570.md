@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4570
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4570'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-357
 ---
 دل چو شبنم آب کن رو در گلستانش گذار
 روی اشک آلود بر رخسار خندانش گذار

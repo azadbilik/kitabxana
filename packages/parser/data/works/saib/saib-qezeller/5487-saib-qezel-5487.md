@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5487
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5487'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-397
 ---
 نه آن جنسم که در قحط خریدار از بها افتم
 همان خورشید تابانم اگر در زیر پا افتم

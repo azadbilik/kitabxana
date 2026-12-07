@@ -14,6 +14,8 @@ form: GHAZAL
 order: 214
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh214'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-104
 ---
 می کنم از سینه بیرون این دل غمخواره را
 چند بتوان در گریبان داشت آتشپاره را؟

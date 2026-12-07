@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4020
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4020'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-272
 ---
 شکسته‌حالی من پیش یار باید دید
 خزانِ رنگ مرا در بهار باید دید

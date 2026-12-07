@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4160
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4160'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-328
 ---
 زیر سپهر دست دعا موج می زند
 در خانه کریم گدا موج می زند

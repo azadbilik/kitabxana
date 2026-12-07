@@ -14,6 +14,8 @@ form: GHAZAL
 order: 747
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh747'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-34
 ---
 افتادگی برآورد از خاک دانه را
 گردنکشی به خاک نشاند نشانه را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6165
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6165'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-412
 ---
 جلوه مستانه آن سرو قامت را ببین
 چشم بگشا موجه دریای رحمت را ببین

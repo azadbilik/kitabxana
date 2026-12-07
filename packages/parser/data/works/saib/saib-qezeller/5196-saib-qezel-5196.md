@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5196
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5196'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-388
 ---
 عاشق سرگشته را از گردش دوران چه باک ؟
 موج دریا دیده را از شورش طوفان چه باک ؟

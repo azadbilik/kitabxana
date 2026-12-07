@@ -14,6 +14,8 @@ form: GHAZAL
 order: 243
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh243'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-38
 ---
 داغ برگ عیش گردد در دل ناشاد ما
 جغد می گردد همایون در خراب آباد ما

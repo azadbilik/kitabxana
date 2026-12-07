@@ -14,6 +14,8 @@ form: GHAZAL
 order: 259
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh259'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-43
 ---
 از نصیحت خامتر گردد دل خودکام ما
 از نمک سنگین شود خواب کباب خام ما

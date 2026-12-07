@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2477
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2477'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-250
 ---
 ساده لوحانی که درد خود به درمان داده اند
 دامن یوسف زدست از مکر اخوان داده اند

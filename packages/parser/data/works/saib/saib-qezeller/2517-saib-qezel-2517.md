@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2517
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2517'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-333
 ---
 زلف مشکینت دهان شانه پر عنبر کند
 سرمه خاموش را چشمت زبان آور کند

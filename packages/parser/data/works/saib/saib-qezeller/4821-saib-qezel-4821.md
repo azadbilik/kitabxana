@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4821
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4821'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-362
 ---
 به مژگان اشک پاشیدن میاموز
 به ابر تیره باریدن میاموز

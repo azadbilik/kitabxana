@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1886
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1886'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-151
 ---
 مردن به درد عشق به دنیا برابرست
 با زندگی خضر و مسیحا برابرست

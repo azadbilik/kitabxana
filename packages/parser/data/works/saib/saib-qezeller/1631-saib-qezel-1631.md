@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1631
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1631'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-168
 ---
 خط به گرد لب میگون تو چون ساغر گشت
 خال شبرنگ ترا اختر دولت برگشت

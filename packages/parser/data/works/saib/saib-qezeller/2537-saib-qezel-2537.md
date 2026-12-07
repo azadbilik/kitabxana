@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2537
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2537'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-311
 ---
 ترک یاران کرده ای ای بیوفا، یار این کند؟
 دل زپیمان برگرفتی، هیچ دلدار این کند؟

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2604
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2604'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-264
 ---
 در گذر از گفتگو تا ساغر هوشت دهند
 جنت در بسته از لبهای خاموشت دهند

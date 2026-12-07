@@ -14,6 +14,8 @@ form: GHAZAL
 order: 670
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh670'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-36
 ---
 شکوفه شور فکنده است در گلستان‌ها
 شده است خوان زمین گم درین نمکدان‌ها

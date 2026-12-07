@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4823
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4823'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-366
 ---
 خضر راه حقیقت است مجاز
 مکن این در به روی خویش فراز

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1872
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1872'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-169
 ---
 هشیار زیستن نه ز قانون حکمت است
 در کارخانه ای که نظامش به غفلت است

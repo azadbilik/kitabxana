@@ -14,6 +14,8 @@ form: GHAZAL
 order: 21
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh21'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-73
 ---
 یک نظر‌بازست نرگس چشمِ بیمارِ ترا
 گل یکی از سینه‌چاکان است دستارِ ترا

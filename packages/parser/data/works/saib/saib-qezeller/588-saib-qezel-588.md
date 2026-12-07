@@ -14,6 +14,8 @@ form: GHAZAL
 order: 588
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh588'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-45
 ---
 نداد عشق گریبان به دست کس ما را
 گرفت این می پر زور، چون عسس ما را

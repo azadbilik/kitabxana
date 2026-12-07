@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2480
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2480'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-293
 ---
 خنده‌ات را چاشنی از شیر و شکّر کرده‌اند
 پسته‌ات را خوش‌نمک از شور محشر کرده‌اند

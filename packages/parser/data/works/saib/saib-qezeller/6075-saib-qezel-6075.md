@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6075
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6075'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-415
 ---
 ای دل از پست و بلند روزگار اندیشه کن
 در برومندی ز قحط برگ و بار اندیشه کن

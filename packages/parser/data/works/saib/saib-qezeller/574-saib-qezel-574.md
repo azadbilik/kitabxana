@@ -14,6 +14,8 @@ form: GHAZAL
 order: 574
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh574'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-90
 ---
 کمال حسن کجا، دیده پر آب کجا؟
 شکوه بحر کجا، خیمه حباب کجا؟

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 911
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh911'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-112
 ---
 درون گنبد گردون فتنه بار مخسب
 به زیر سایه پل، موسم بهار مخسب

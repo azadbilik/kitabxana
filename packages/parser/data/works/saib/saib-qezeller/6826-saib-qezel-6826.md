@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6826
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6826'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-435
 ---
 سوختی در عرق شرم و حیا ای ساقی
 دو سه جامی بکش از شرم برآ ای ساقی

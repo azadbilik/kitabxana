@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1727
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1727'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-119
 ---
 چراغ خلوت جان روشنایی سخن است
 بهار زنده دلان آشنایی سخن است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1981
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1981'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-133
 ---
 امروز قدر نکته موزون نمانده است
 انصاف در قلمرو گردون نمانده است

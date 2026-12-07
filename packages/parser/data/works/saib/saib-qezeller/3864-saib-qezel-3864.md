@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3864
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3864'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-342
 ---
 حیات من سخنهای دلنشین باشد
 غذای من چو صدف گوهر ثمین باشد

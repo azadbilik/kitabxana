@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1656
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1656'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-128
 ---
 عتاب و لطف ز ابروی گلرخان پیداست
 صفای هر چمن از روی باغبان پیداست

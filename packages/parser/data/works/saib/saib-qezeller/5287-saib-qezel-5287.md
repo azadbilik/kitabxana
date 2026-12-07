@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5287
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5287'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-404
 ---
 در ته یک پیرهن از یار دور افتاده ام
 آه کز نزدیکی بسیار دورافتاده ام

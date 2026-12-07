@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2042
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2042'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-186
 ---
 امید دلگشاییم از ماه عید نیست
 این قفل بست گوش به زنگ کلید نیست

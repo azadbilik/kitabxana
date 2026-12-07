@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1771
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1771'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-118
 ---
 ازان مرا شب و روز سیاه هر دو یکی است
 که با غرور تو، آه و نگاه هر دو یکی است

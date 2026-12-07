@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1066
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1066'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-152
 ---
 خنده دزدیدن به دل گل در گریبان کردن است
 لب گشودن رخنه در دیوار بستان کردن است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1875
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1875'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-157
 ---
 روی ترا به زلف معنبر چه حاجت است؟
 این شعله را به بال سمندر چه حاجت است؟

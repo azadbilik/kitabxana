@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2377
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2377'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-332
 ---
 ناله نی بند بندم را زهم بیگانه کرد
 این صفیر آتشین جان مرا پروانه کرد

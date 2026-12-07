@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1062
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1062'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-113
 ---
 حق‌پرستی، قطره را در کار دریا کردن است
 خودشناسی، بحر را در قطره پیدا کردن است

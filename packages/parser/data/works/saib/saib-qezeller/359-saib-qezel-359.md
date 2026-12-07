@@ -14,6 +14,8 @@ form: GHAZAL
 order: 359
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh359'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-85
 ---
 مزن بر سنگ پیش سخت رویان گوهر خود را
 به هر آیینه تاریک منما جوهر خود را

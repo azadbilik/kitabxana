@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3058
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3058'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-237
 ---
 غمی هر دم به دل از سینه صد چاک می ریزد
 زسقف خانه درویش دایم خاک می ریزد

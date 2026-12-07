@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3930
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3930'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-245
 ---
 چو عشق دشمن جان شد حذر چه کار کند
 قضا چو تیغ برآرد سپر چه کار کند

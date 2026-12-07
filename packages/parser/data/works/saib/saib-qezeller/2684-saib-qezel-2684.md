@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2684
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2684'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-236
 ---
 دل به دشمن چون ملایم شد مصفا می‌شود
 سنگ با آتش چو نرمی کرد مینا می‌شود

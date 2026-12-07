@@ -14,6 +14,8 @@ form: QASIDA
 order: 40
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghasayed-sa/sh40'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qeside-4
 ---
 مردم به زرق طره دستار می روند
 خرمهره اند و در پی افسار می روند

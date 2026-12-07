@@ -14,6 +14,8 @@ form: GHAZAL
 order: 823
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh823'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-40
 ---
 خوابیده تر از راه بود راحله ما
 در سینه صحراست گره قافله ما

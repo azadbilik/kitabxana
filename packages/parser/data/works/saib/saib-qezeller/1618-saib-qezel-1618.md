@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1618
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1618'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-143
 ---
 جوش می خشتی اگر از خم صهبا برداشت
 سقف این میکده را جوش من از جا برداشت

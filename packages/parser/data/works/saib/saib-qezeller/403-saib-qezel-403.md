@@ -14,6 +14,8 @@ form: GHAZAL
 order: 403
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh403'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-18
 ---
 ز روی لاله گون متراش خط عنبرافشان را
 مکن زنهار بی شیرازه دلهای پریشان را

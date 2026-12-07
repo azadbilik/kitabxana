@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3945
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3945'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-317
 ---
 سخن طراز چرا مهر برزبان نکند
 نمی شودکه قلم از سخن زیان نکند

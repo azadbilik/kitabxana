@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4103
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4103'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-354
 ---
 از شب نشین هند دل من سیاه شد
 عمرم چو شمع در قدم اشک وآه شد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3892
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3892'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-310
 ---
 به زلف سنبل وخط بنفشه کی پیچم
 مرا که ذوق پریشانی دماغ نماند

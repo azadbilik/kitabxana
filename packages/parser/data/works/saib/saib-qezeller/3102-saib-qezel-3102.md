@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3102
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3102'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-294
 ---
 خوشا رندی که در میخانه اش آن آبرو باشد
 که چون از پا فتد بالینش از دست سبو باشد

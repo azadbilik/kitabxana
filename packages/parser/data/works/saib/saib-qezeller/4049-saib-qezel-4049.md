@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4049
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4049'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-278
 ---
 مکتوب من به خدمت جانان که می‌برد
 برگ خزان رسیده به بستان که می‌برد

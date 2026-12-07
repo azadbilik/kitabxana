@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1004
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1004'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-177
 ---
 گر نباشد در نظر لیلی مرا هامون بس است
 نقش پای ناقه برگ عیش این مجنون بس است

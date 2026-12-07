@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1604
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1604'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-125
 ---
 یک نکوروی ندیدم که گرفتار تو نیست
 نیست در مصر عزیزی که خریدار تو نیست

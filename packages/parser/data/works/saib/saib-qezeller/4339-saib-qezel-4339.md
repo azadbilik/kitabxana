@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4339
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4339'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-226
 ---
 از گرمی اشکم صف مژگان گله دارد
 زین آبله‌پا خار مغیلان گله دارد

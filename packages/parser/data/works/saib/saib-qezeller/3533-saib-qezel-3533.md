@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3533
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3533'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-257
 ---
 داغ با سینه ارباب محبت چه کند؟
 لاله با دامن صحرای قیامت چه کند؟

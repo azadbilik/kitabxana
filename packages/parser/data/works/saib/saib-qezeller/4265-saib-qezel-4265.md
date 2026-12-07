@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4265
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4265'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-265
 ---
 از آه دل سرآمد ارباب غم شود
 میدان از آن کس است که صاحب علم شود

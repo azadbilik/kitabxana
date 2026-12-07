@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2129
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2129'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-124
 ---
 گردون صدف گوهر یکدانه عشق است
 خورشید جهانتاب، نگین خانه عشق است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6605
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6605'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-426
 ---
 رخی به شبنم می همچو برگ لاله بده
 دگر به هر که دلت می کشد پیاله بده

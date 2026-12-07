@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1247
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1247'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-193
 ---
 زلف شب عنبر فشان از نکهت گیسوی کیست؟
 چهره روز آفتابی از فروغ روی کیست؟

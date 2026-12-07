@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1496
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1496'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-167
 ---
 لب خاموش نمودار دل پر سخن است
 جبهه بی گره آیینه خلق حسن است

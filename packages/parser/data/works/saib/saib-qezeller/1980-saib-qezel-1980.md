@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1980
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1980'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-144
 ---
 با داغ عشق، شعله غیرت نمانده است
 گرمی در آفتاب قیامت نمانده است

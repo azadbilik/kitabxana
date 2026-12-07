@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4899
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4899'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-379
 ---
 گه درون خرقه گاهی درکفن می‌جویمش
 او درون جان و من در پیرهن می‌جویمش

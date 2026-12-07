@@ -14,6 +14,8 @@ form: GHAZAL
 order: 65
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh65'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-97
 ---
 سر به گردون می‌دهم این آهِ پُر تأثیر را
 می‌زنم آتش به سقف این خانهٔ دلگیر را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3893
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3893'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-269
 ---
 نه گل نه لاله درین خارزار می ماند
 دویدنی به نسیم بهار می ماند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1874
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1874'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-196
 ---
 خاطر چو خرم است به صهبا چه حاجت است؟
 دل چون گشاده است به صحرا چه حاجت است؟

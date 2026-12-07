@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6553
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6553'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-424
 ---
 ای دل ز اوضاع جهان بیگانه شو بیگانه شو
 با آن نگار خانگی همخانه شو همخانه شو

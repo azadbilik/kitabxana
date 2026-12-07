@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3372
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3372'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-318
 ---
 جان ما تاب زهر زلف پریشان نخورد
 دل ما آب ز هر چاه زنخدان نخورد

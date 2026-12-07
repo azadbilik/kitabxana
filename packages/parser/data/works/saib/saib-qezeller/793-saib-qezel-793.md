@@ -14,6 +14,8 @@ form: GHAZAL
 order: 793
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh793'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-59
 ---
 دستی که شد به گردش پیمانه آشنا
 دیگر نشد به سبحه صد دانه آشنا

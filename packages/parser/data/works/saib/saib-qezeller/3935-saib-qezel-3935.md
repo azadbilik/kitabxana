@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3935
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3935'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-346
 ---
 نقاب چهره چو آن زلف مشکفام کند
 صباح آینه را تیره تر ز شام کند

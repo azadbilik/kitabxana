@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4006
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4006'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-334
 ---
 خرد به زور می ناب برنمی آید
 کتان ز عهده مهتاب برنمی آید

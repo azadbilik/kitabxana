@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2777
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2777'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-249
 ---
 نیست از خورشید و ماه این گنبد گردان سفید
 ز استخوان بیگناهان است این زندان سفید

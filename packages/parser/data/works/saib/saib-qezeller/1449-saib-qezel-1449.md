@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1449
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1449'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-115
 ---
 تا ترا چون دگران دیدن ظاهر کارست
 چشم بر روی تو چون آینه بر دیوارست

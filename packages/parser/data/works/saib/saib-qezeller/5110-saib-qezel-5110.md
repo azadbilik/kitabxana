@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5110
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5110'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-385
 ---
 محبت تو ز دل داد پیچ و تاب عوض
 گرفت خاک سیه،داد مشک ناب عوض

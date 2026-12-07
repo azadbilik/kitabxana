@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1157
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1157'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-187
 ---
 آن که ما سرگشته اوییم در دل بوده است
 دوری ما غافلان از قرب منزل بوده است

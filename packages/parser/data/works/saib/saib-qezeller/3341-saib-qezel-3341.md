@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3341
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3341'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-322
 ---
 روزگار طرب و نوبت غم می گذرد
 ماتم و سور جهان زود ز هم می گذرد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2229
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2229'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-158
 ---
 هم بلبل است خندان، هم باغبان شکفته است
 دیگر چه گل ندانم در گلستان شکفته است

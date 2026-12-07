@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5895
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5895'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-406
 ---
 ما داغ خود به تاج فریدون نمی دهیم
 عریان تنی به اطلس گردون نمی دهیم

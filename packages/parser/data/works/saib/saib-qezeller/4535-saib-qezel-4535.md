@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4535
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4535'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-327
 ---
 چه خوش است ناله من به نوا رسیده باشد
 دل پا شکسته من به دوا رسیده باشد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3764
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3764'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-338
 ---
 صباح مستی و شام خمار می‌گذرد
 خوشی و ناخوشی روزگار می‌گذرد

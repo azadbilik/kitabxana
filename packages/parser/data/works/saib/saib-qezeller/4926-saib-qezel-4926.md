@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4926
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4926'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-370
 ---
 چه سازد صنعت مشاطه با حسن خدادادش ؟
 ز طوق قمریان خلخال دارد سرو آزادش

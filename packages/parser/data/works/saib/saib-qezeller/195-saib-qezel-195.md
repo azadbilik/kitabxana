@@ -14,6 +14,8 @@ form: GHAZAL
 order: 195
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh195'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-56
 ---
 دلفریبی چون به جولان آورد آن ماه را
 مرد می باید نگه دارد عنان آه را!

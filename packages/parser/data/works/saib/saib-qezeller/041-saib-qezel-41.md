@@ -14,6 +14,8 @@ form: GHAZAL
 order: 41
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh41'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-29
 ---
 نیستی طفل، اینقدر بر خاک غلتیدن چرا؟
 گِل به روی آفتابِ روح مالیدن چرا

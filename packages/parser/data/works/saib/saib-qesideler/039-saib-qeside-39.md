@@ -14,6 +14,8 @@ form: QASIDA
 order: 39
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghasayed-sa/sh39'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qeside-3
 ---
 بحر طبعم در سخن چون گوهر افشانی کند
 در صدف گوهر ز خجلت چهره مرجانی کند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 236
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh236'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-68
 ---
 چهره ات بال سمندر می کند آیینه را
 خنده ات دامان گوهر می کند آیینه را

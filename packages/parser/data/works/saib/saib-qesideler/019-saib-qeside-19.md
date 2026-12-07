@@ -14,6 +14,8 @@ form: QASIDA
 order: 19
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghasayed-sa/sh19'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qeside-1
 ---
 هوا را کند پر ز اختر شکوفه
 زمین را کند بحر گوهر شکوفه

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2631
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2631'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-270
 ---
 دوش بر من سایه آن سرو روان افکنده بود
 شاخ گل دستی به دوش باغبان افکنده بود

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4478
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4478'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-209
 ---
 آن چشم اگرچه خود را بیمار می‌نماید
 غافل مشو ز مکرش عیّار می‌نماید

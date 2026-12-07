@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4796
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4796'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-364
 ---
 حدیث عشق نگیرد به زاهدان هرگز
 ز بوی گل نشود جغد شادمان هرگز

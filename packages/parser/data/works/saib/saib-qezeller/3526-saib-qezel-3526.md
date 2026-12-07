@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3526
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3526'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-261
 ---
 ساقی از جامی اگر خاطر ما شاد کند
 به ازان است که صد میکده آباد کند

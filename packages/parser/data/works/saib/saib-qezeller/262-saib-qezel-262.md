@@ -14,6 +14,8 @@ form: GHAZAL
 order: 262
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh262'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-69
 ---
 با طلب مطلوب را همخانه می یابیم ما
 نور شمع از جبهه پروانه می یابیم ما

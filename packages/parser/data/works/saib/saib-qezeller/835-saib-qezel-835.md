@@ -14,6 +14,8 @@ form: GHAZAL
 order: 835
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh835'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-83
 ---
 از بیخودی نمانده است پروای جسم، جان را
 مستی ز یاد بلبل برده است آشیان را

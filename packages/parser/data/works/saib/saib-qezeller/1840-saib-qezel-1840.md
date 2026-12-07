@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1840
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1840'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-203
 ---
 غبار خط تو از دل به هیچ باب نرفت
 خط غبار به افشاندن از کتاب نرفت

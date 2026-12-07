@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1763
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1763'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-178
 ---
 ز یار لطف نهان خواستن فزون طلبی است
 که دل زیاده برد خنده ای که زیر لبی است

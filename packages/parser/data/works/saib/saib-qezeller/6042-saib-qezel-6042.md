@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6042
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6042'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-420
 ---
 ای که چون گل خنده بر اوضاع عالم می زنی
 مستعد گوشمال خار می باید شدن

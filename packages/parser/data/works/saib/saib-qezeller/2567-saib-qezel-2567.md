@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2567
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2567'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-298
 ---
 غارت صبر از دلم آن آتشین‌رو می‌کند
 گرمی خورشید گل را مفلس بو می‌کند

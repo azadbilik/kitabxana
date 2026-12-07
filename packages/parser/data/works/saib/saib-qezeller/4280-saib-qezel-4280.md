@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4280
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4280'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-244
 ---
 در شوره زار دانه اگر سبز می شود
 از چرخ بخت اهل هنر سبز می شود

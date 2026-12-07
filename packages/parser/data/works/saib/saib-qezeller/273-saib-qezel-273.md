@@ -14,6 +14,8 @@ form: GHAZAL
 order: 273
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh273'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-22
 ---
 یاد رخسار ترا در دل نهان داریم ما
 در دل دوزخ بهشت جاودان داریم ما

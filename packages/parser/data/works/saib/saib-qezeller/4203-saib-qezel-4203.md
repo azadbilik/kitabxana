@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4203
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4203'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-234
 ---
 دل را نگاه گرم تو دیوانه می کند
 آیینه را رخ تو پریخانه می کند

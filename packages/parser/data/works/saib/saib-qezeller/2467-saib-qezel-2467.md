@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2467
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2467'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-343
 ---
 از دیار مردمی دیار در عالم نماند
 آشنارویی به جز دیوار در عالم نماند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3975
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3975'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-285
 ---
 سری که خالی از اندیشه محال شود
 ز فیض عشق پریخانه خیال شود

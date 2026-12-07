@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3477
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3477'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-341
 ---
 شوق من قاصد بیدرد کجا می داند؟
 آنقدر شوق تو دارم که خدا می داند!

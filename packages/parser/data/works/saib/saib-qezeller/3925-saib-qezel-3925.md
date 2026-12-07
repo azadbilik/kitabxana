@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3925
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3925'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-279
 ---
 بتان که خون شهیدان چو آب می نوشند
 کجا ز ساغرومینا شراب می نوشند

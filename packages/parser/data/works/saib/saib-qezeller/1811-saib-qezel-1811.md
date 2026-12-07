@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1811
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1811'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-175
 ---
 به آسمان نرسد هر که خاک پای تو نیست
 فرو رود به زمین هر که در هوای تو نیست

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 537
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh537'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-71
 ---
 هوش نگذاشت به سر آن لب می نوش مرا
 با چنان هوش ربایی چه کند هوش مرا؟

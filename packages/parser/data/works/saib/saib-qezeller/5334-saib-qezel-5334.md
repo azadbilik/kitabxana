@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5334
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5334'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-394
 ---
 تا ز اهل حیرتم خاطر پریشان نیستم
 شمع بی فانوسم آن روزی که حیران نیستم

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1000
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1000'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-190
 ---
 شاهد مستوری گل قطره شبنم بس است
 چهره مریم دلیل عصمت مریم بس است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3501
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3501'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-275
 ---
 بی سخن غنچه لبان مست مدامم کردند
 باده از شیشه سربسته به جامم کردند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 491
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh491'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-60
 ---
 ای که از عالم معنی خبری نیست ترا
 بهتر از مهر خموشی سپری نیست ترا

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2540
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2540'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-223
 ---
 زلف دلها را به دور خط نگهبانی کند
 چون شود معزول عامل سبحه گردانی کند

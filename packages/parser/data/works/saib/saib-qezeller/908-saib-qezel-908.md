@@ -14,6 +14,8 @@ form: GHAZAL
 order: 908
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh908'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-111
 ---
 ندیده چشم چنین آهوی ختا در خواب
 که سر زند ز لبش حرف آشنا در خواب

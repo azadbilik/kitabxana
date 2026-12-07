@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3762
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3762'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-233
 ---
 فروغ روی تو چون از نقاب می گذرد
 عرق ز پیرهن آفتا می گذرد

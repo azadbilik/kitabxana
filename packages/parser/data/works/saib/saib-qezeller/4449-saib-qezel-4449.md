@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4449
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4449'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-229
 ---
 صحبت به حریفان سیه کار مدارید
 بر روی سخن آینه تار مدارید

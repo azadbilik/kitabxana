@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4046
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4046'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-256
 ---
 عُشّاق را خُرامِ تو از خویش می‌بِرَد
 سیل بهار هرچه کِنَد پیش می‌بِرَد

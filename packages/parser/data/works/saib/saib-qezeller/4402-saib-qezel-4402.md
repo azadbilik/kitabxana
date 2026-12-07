@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4402
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4402'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-287
 ---
 فیض دم صبح از لب خندان تو یابند
 شهدی است شکرخند که در شان تو یابند

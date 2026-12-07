@@ -14,6 +14,8 @@ form: GHAZAL
 order: 184
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh184'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-76
 ---
 نیست بر خاطر غباری از پریشانی مرا
 جامه فتح است چون شمشیر عریانی مرا

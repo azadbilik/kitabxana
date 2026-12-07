@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3584
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3584'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-240
 ---
 گل رخسار تو هرجا که نمودار شود
 باغ بر شبنم گل بستر بیمار شود

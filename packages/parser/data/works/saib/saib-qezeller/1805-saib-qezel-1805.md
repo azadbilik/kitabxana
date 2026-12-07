@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1805
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1805'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-204
 ---
 سزای خواب بود دیده ای که گریان نیست
 نفس و بال بود بر دلی که نالان نیست

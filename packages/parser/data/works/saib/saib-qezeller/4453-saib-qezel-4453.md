@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4453
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4453'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-313
 ---
 خشت از سرخم پنبه ز مینا بربایید
 برچهره خود روزن جنت بگشایید

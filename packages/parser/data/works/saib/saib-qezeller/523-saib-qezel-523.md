@@ -14,6 +14,8 @@ form: GHAZAL
 order: 523
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh523'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-23
 ---
 در بیابان طلب، راهبری نیست مرا
 سر پرواز به باد دگری نیست مرا

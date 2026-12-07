@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3500
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3500'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-303
 ---
 قدرت حرف گرفتند و زبانم دادند
 پای رفتار شکستند و عنانم دادند

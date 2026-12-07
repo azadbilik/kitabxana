@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2669
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2669'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-331
 ---
 ساغر می دور از آن لبها اگر یک دم شود
 خط به گرد ساغر می حلقه ماتم شود

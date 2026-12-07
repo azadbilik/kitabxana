@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3311
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3311'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-248
 ---
 رهرو عشق چه پروای مغیلان دارد؟
 بیخودی در ته پا تخت سلیمان دارد

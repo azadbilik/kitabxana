@@ -14,6 +14,8 @@ form: GHAZAL
 order: 9
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh9'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-35
 ---
 می‌شوند از سردمهری دوستان از هم جدا
 برگ‌ها را می‌کند باد خزان از هم جدا

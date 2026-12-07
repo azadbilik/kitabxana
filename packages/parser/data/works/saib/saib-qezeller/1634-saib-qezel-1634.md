@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1634
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1634'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-184
 ---
 هر که باریک شد از فکر، توانایی یافت
 هر که افتاد ز پا، پنجه گیرایی یافت

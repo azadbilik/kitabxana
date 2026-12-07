@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3496
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3496'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-274
 ---
 گر به شاهان جهان مسند عزت دادند
 گوشه ای هم به من از ملک قناعت دادند

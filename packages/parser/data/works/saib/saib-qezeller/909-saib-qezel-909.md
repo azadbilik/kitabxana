@@ -14,6 +14,8 @@ form: GHAZAL
 order: 909
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh909'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-110
 ---
 غضب ستیزه گر و عقل قهرمان در خواب
 شتر گسسته مهارست و ساربان در خواب

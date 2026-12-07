@@ -14,6 +14,8 @@ form: GHAZAL
 order: 914
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh914'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-109
 ---
 ای خوشه چین سنبل زلف تو مشک ناب
 شبنم گدای گلشن حسن تو آفتاب

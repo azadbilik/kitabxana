@@ -14,6 +14,8 @@ form: GHAZAL
 order: 72
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh72'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-70
 ---
 هر خسی قیمت نداند نالهٔ شبخیز را
 خسروی باید که داند قدر این شبدیز را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1827
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1827'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-139
 ---
 مرا که داغ و کبابم چه دوزخ و چه بهشت
 مرا که مست و خرابم چه کعبه و چه کنشت

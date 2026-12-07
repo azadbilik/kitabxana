@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4112
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4112'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-221
 ---
 از هیچ کس سپهر خجالت نمی کشد
 آیینه گرفته کدورت نمی کشد

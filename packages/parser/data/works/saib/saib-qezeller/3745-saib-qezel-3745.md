@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3745
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3745'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-296
 ---
 صراحیی که دم صبح قلقلی دارد
 چو بلبلی است که مد نظر گلی دارد

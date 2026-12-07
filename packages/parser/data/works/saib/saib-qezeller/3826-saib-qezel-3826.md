@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3826
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3826'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-306
 ---
 عرق نه از رخ آن گلعذار می ریزد
 ستاره از فلک فتنه بار می ریزد

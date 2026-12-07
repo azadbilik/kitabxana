@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3568
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3568'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-255
 ---
 دل دیوانه من قابل زنجیر نبود
 ورنه کوتاهی ازان زلف گرهگیر نبود

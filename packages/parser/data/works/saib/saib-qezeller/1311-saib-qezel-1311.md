@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1311
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1311'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-134
 ---
 طاعت ظاهر طریق مردم آزاده نیست
 پرده بیگانگی اینجا به جز سجاده نیست

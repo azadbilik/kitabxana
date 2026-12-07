@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1270
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1270'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-182
 ---
 شسته ام از چشمه مه رو به آبم کار نیست
 شیر مست ماهتابم با شرابم کار نیست

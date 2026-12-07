@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1807
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1807'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-165
 ---
 فضای چرخ مقام نفس کشیدن نیست
 مسوز شمع در آن خانه ای که روزن نیست

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1760
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1760'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-163
 ---
 به دوست نامه نوشتن، شعار بیگانه است
 به شمع، نامه پروانه بال پروانه است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1490
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1490'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-189
 ---
 گرچه رویش ز لطافت ز نظر پنهان است
 هر که را می نگرم در رخ او حیران است

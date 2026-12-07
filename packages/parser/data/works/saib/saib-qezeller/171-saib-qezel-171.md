@@ -14,6 +14,8 @@ form: GHAZAL
 order: 171
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh171'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-99
 ---
 یارب از دل مشرق نور هدایت کن مرا
 از فروغ چشم خورشید قیامت کن مرا

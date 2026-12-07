@@ -14,6 +14,8 @@ form: GHAZAL
 order: 558
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh558'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-58
 ---
 خوش کن از لاله رخان زلف پریشانی را
 از دل گرم برافروز شبستانی را

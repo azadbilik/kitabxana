@@ -14,6 +14,8 @@ form: GHAZAL
 order: 582
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh582'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-80
 ---
 عجب که یک دلِ خوش در جهان شود پیدا
 ز شوره‌زار کجا گلسِتان شود پیدا؟

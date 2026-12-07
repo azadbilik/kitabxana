@@ -14,6 +14,8 @@ form: GHAZAL
 order: 95
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh95'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-25
 ---
 ساقیِ محجوب می‌باید شرابِ عشق را
 آتشِ هموار می‌باید کبابِ عشق را

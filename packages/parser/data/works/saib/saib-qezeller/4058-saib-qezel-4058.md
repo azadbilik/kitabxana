@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4058
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4058'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-217
 ---
 آن راکه چشم مست تو بی اختیارکرد
 آسوده اش ز پرسش روز شمار کرد

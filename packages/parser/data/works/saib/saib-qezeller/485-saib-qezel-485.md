@@ -14,6 +14,8 @@ form: GHAZAL
 order: 485
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh485'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-24
 ---
 آرزو چند به هر سوی کشاند ما را؟
 این سگ هرزه مرس چند دواند ما را؟

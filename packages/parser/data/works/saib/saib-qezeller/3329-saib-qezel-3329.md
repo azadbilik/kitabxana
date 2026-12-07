@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3329
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3329'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-254
 ---
 دل محال است ز ما عشوه دنیا ببرد
 یوسف آن نیست که فرمان زلیخا ببرد

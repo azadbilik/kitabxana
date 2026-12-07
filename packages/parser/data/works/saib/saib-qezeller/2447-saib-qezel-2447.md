@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2447
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2447'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-344
 ---
 بر زمین از ناز زلف او چو دامان می‌کشد
 بوی پیراهن سر خود در گریبان می‌کشد

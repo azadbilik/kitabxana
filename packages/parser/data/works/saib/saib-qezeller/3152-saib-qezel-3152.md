@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3152
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3152'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-330
 ---
 کجا داغ جنون را قدر هر فرزانه می‌داند؟
 سمندر نشئهٔ این آتشین پیمانه می‌داند

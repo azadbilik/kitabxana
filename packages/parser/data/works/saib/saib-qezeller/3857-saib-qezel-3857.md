@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3857
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3857'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-319
 ---
 مرا که سایه خم سایه کمر باشد
 چه احتیاج به سرسایه دگر باشد

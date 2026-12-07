@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1375
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1375'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-135
 ---
 دوش آن نامهربان احوال ما پرسید و رفت
 صد سخن سر کرد، اما یک سخن نشنید و رفت

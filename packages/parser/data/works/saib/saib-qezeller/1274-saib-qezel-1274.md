@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1274
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1274'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-122
 ---
 وصل زلف او به دست کوشش تدبیر نیست
 دوری این راه از کوتاهی شبگیر نیست

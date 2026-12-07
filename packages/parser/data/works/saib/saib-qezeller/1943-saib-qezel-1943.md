@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1943
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1943'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-176
 ---
 دامن به دست هر که دهی دستگیر توست
 از هر دلی که گرد فشانی عبیر توست

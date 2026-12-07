@@ -14,6 +14,8 @@ form: GHAZAL
 order: 462
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh462'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-74
 ---
 ندارد خواب چشم عاشق دیوانه در شب‌ها
 نمی‌افتد ز جوش خویشتن میخانه در شب‌ها

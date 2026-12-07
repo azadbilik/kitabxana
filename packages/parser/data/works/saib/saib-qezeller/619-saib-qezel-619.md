@@ -14,6 +14,8 @@ form: GHAZAL
 order: 619
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh619'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-93
 ---
 ز درد و داغ محبت سرشته اند مرا
 در آفتاب قیامت برشته اند مرا

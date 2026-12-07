@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4254
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4254'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-228
 ---
 حکم خرد به مردم مجنون نمی‌رود
 دیوانه است هرکه به هامون نمی‌رود

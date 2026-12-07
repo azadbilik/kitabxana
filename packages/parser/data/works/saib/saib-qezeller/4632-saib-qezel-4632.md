@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4632
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4632'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-363
 ---
 سبزه خط می دمد از لعل جانان غم مخور
 می شود سیراب خضر از آب حیوان غم مخور

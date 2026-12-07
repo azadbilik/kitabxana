@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4386
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4386'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-263
 ---
 از حسن غریب تو جهان صبح وطن شد
 این شوره زمین از گل روی تو چمن شد

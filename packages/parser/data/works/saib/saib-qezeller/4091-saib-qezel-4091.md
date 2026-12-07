@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4091
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4091'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-348
 ---
 هر ساغری به آن لب خندان نمی‌رسد
 هر تشنه‌لب به چشمه حیوان نمی‌رسد

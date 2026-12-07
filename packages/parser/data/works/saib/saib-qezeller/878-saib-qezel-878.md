@@ -14,6 +14,8 @@ form: GHAZAL
 order: 878
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh878'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-108
 ---
 از شفق هر صبح سازد چهره خونین آفتاب
 تا مگر آید به چشم خلق رنگین آفتاب

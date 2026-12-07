@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3544
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3544'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-350
 ---
 درد را سوختگان تو به درمان ندهند
 جگر تشنه به سرچشمه حیوان ندهند

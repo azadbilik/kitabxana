@@ -14,6 +14,8 @@ form: QASIDA
 order: 23
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghasayed-sa/sh23'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qeside-2
 ---
 زهی عذار تو آیینه دار حیرانی
 عرق به روی تو واله چو چشم قربانی

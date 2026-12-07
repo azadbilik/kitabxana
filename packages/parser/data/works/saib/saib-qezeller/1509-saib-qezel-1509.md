@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1509
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1509'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-198
 ---
 عقل نخلی است خزان دیده که ماتم با اوست
 عشق سروی است که سرسبزی عالم با اوست

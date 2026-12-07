@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2130
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2130'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-202
 ---
 دل در نظر مردم فرزانه بزرگ است
 طفلان چه شناسند که دیوانه بزرگ است

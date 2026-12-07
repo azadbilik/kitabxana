@@ -14,6 +14,8 @@ form: GHAZAL
 order: 527
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh527'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-30
 ---
 نخل قد تو هم آغوش بلا کرد مرا
 هوس زلف تو همدست صبا کرد مرا

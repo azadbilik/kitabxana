@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2636
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2636'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-352
 ---
 چند دستم شانه زلف پریشانی بود؟
 آرزو در سینه من چند زندانی بود؟

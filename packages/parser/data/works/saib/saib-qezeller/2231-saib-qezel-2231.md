@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2231
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2231'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-123
 ---
 هر خار این گلستان مفتاح دلگشایی است
 هر شبنمی درین باغ جام جهان نمایی است

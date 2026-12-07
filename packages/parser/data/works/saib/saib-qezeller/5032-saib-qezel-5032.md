@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5032
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5032'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-375
 ---
 به هر سیاه درون مشنوان ترانه خویش
 زمین پاک طلب کن برای دانه خویش

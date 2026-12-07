@@ -14,6 +14,8 @@ form: GHAZAL
 order: 559
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh559'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-52
 ---
 تا به کی در ته زنگار بود خنجر ما؟
 چند باشد چو زره زیر قبا جوهر ما؟

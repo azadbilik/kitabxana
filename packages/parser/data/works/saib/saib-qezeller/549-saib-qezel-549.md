@@ -14,6 +14,8 @@ form: GHAZAL
 order: 549
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh549'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-26
 ---
 غم مردن نبود جان غم اندوخته را
 نیست از برق خطر مزرعه سوخته را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 965
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh965'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-166
 ---
 هر که را دیدیم در عالم گرفتار خودست
 کار حق بر طاق نسیان مانده، در کار خودست

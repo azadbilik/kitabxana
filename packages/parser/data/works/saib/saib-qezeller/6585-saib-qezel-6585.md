@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6585
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6585'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-430
 ---
 به من شد نرم آن نامهربان آهسته آهسته
 بلی کم زور می گردد کمان آهسته آهسته

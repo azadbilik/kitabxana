@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1552
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1552'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-130
 ---
 خارخاری که ز رفتار تو در دل مانده است
 خس و خاری است که از موج به ساحل مانده است

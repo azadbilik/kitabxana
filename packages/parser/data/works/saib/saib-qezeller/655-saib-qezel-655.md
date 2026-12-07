@@ -14,6 +14,8 @@ form: GHAZAL
 order: 655
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh655'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-94
 ---
 شدیم پیر و نشد تر دو چشم بی نم ما
 پلی است آن طرف آب، قامت خم ما

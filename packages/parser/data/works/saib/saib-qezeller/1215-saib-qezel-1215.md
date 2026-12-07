@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1215
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1215'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-136
 ---
 وقت آن کس خوش که لب را بر لب پیمانه بست
 جبهه را چون خشت بر خاک در میخانه بست

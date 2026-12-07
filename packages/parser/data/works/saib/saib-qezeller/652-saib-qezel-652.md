@@ -14,6 +14,8 @@ form: GHAZAL
 order: 652
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh652'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-51
 ---
 چو دیگران نه به ظاهر بود عبادت ما
 حضور قلب نمازست در شریعت ما

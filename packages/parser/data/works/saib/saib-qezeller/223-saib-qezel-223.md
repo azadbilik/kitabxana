@@ -14,6 +14,8 @@ form: GHAZAL
 order: 223
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh223'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-81
 ---
 سنگ طفلان مومیایی شد دل دیوانه را
 شد شکستن باعث آبادی این ویرانه را

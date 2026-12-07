@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1731
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1731'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-150
 ---
 شراب کهنه که روشنگر روان من است
 مصاحب من و پیر من و جوان من است

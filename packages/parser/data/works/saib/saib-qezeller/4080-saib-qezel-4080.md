@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4080
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4080'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-302
 ---
 عیسی دمی کجاست به درد سخن رسد
 پیش از دم هلاک به بالین من رسد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 633
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh633'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-63
 ---
 بهار شد که ببندند در گلستان را
 شکوفه پنبه شود گوش باغبانان را

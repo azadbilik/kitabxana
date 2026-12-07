@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4022
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4022'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-259
 ---
 چه شد که دامن یار از کفم رها گردید
 که بوی گل نتواند ز گل جدا گردید

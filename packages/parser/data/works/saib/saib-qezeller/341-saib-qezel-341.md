@@ -14,6 +14,8 @@ form: GHAZAL
 order: 341
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh341'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-65
 ---
 ندارد بحر و کان سرمایه دست و دل ما را
 گهر چون ابر می ریزد ز دامن سایل ما را

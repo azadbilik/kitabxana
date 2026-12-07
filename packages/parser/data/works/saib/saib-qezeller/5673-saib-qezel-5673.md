@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5673
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5673'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-396
 ---
 صبح در خواب عدم بود که بیدار شدیم
 شب سیه‌مست فنا بود که هشیار شدیم

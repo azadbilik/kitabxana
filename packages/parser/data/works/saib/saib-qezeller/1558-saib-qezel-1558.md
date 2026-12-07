@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1558
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1558'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-131
 ---
 مستیِ چشم تو در مرتبه هشیاری است
 خوابِ آهونگهان شوختر از بیداری است

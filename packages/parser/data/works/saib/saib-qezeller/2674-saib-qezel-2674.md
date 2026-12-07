@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2674
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2674'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-281
 ---
 حسن چو بی پرده شد دلها به خون غلطان شود
 خاک اطلس پوش گردد تیغ چون عریان شود

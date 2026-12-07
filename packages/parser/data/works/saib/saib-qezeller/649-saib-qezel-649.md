@@ -14,6 +14,8 @@ form: GHAZAL
 order: 649
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh649'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-102
 ---
 به کوی عشق مبر زاهد ریایی را
 مکن به شهر بدآموز، روستایی را

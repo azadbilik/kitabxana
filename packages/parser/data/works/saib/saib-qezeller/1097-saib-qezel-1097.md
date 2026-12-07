@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1097
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1097'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-194
 ---
 زلف شب عنبر فشان از نکهت گیسوی اوست
 عطسه بی اختیار صبحدم از بوی اوست

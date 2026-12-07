@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3913
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3913'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-300
 ---
 خوش آن گروه که مست بیان یکدیگرند
 ز جوش فکر می ارغوان یکدگرند

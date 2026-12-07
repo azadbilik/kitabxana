@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1465
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1465'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-201
 ---
 عشق هر چند که در پرده بود مشهورست
 حسن هر چند که بی پرده بود مستورست

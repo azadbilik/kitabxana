@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3406
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3406'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-295
 ---
 نه ز می خوردن ما شور و شری برخیزد
 نه ز همصحبتی ما ضرری برخیزد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1907
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1907'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-170
 ---
 از پیر گوشه گیری وسیر از جوان خوش است
 از تیر راستی و کجی از کمان خوش است

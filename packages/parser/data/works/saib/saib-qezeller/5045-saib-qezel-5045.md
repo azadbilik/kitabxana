@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5045
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5045'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-376
 ---
 غافل ز حال عاشق خونین جگر مباش
 مغرور حسن پا به رکاب اینقدر مباش

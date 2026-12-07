@@ -14,6 +14,8 @@ form: GHAZAL
 order: 125
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh125'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-41
 ---
 شورِ عشقی کو، که رسوای جهان سازد مرا؟
 بی‌نیاز از نام و فارغ از نشان سازد مرا

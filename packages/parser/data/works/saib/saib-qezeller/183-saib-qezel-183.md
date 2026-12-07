@@ -14,6 +14,8 @@ form: GHAZAL
 order: 183
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh183'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-27
 ---
 تر نسازد گریه های ابر نیسانی مرا
 جوهر دیگر بود در گوهرافشانی مرا

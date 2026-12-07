@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4105
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4105'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-353
 ---
 شوق می از بهار گل اندام تازه شد
 پیوند بوسه ها به لب جام تازه شد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4232
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4232'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-345
 ---
 چشم طمع ندوخته حرصم به مال هند
 پایم به گل فرو شده از برشکال هند

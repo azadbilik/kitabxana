@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3801
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3801'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-222
 ---
 به دور حسن تو با گلستان که پردازد؟
 به لاله و سمن و ارغون که پردازد؟

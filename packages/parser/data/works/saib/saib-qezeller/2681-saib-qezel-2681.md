@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2681
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2681'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-289
 ---
 تا نگردد محو انجم مهر تابان کی شود؟
 تا نریزد اشک گردون صبح خندان کی شود؟

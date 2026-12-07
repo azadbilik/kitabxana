@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1444
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1444'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-142
 ---
 شبنم غنچۀ بیداردلان چشم بدست
 صیقل سینۀ روشن‌گهران دست ردست

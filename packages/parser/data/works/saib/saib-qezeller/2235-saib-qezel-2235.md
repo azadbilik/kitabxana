@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2235
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2235'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-147
 ---
 به چشمم بی تو گلشن خارزارست
 لب پیمانه تیغ آبدارست

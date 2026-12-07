@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3480
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3480'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-351
 ---
 نه زر و سیم و نه لعل و نه گهر خواهد ماند
 در بساط تو همین گرد سفر خواهد ماند

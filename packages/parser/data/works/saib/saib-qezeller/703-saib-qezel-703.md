@@ -14,6 +14,8 @@ form: GHAZAL
 order: 703
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh703'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-20
 ---
 در آتش است نعل، نسیم بهار را
 رنگ ثبات نیست گل اعتبار را

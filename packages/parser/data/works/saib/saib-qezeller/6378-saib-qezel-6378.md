@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6378
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6378'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-418
 ---
 یا حلقه ارادت ساغر به گوش کن
 یا عاقلانه ترک در می فروش کن

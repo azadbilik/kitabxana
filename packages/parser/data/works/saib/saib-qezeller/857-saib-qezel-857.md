@@ -14,6 +14,8 @@ form: GHAZAL
 order: 857
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh857'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-92
 ---
 هر که با ما می کند بیگانگی
 معنی بیگانه می دانیم ما

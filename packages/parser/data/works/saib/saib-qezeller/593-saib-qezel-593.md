@@ -14,6 +14,8 @@ form: GHAZAL
 order: 593
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh593'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-105
 ---
 چنین که عقل کشیده است زیر بند ترا
 عجب که عشق رهاند ازین کمند ترا

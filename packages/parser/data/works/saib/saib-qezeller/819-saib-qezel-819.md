@@ -14,6 +14,8 @@ form: GHAZAL
 order: 819
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh819'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-95
 ---
 در قلزم می همچو حباب است دل ما
 از خانه به دوشان شراب است دل ما

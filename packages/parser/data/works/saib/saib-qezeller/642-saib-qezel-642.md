@@ -14,6 +14,8 @@ form: GHAZAL
 order: 642
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh642'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-96
 ---
 ز هوش برد چنان حیرت تو گلشن را
 که سبز کرد خموشی زبان سوسن را

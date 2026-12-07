@@ -14,6 +14,8 @@ form: GHAZAL
 order: 778
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh778'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-66
 ---
 عمری است حلقه در میخانه ایم ما
 در حلقه تصرف پیمانه ایم ما

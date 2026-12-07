@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2208
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2208'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-172
 ---
 دولت روزگار درگذرست
 پرتو آفتاب دربدرست

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1582
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1582'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-195
 ---
 می حرام است در آن بزم که هشیاری هست
 خواب تلخ است در آن خانه که بیماری هست

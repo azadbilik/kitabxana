@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2137
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2137'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-160
 ---
 پیراهن گل چاک ز بیداد نسیم است
 از خنده بی وقت دل پسته دو نیم است

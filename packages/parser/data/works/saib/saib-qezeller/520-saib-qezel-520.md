@@ -14,6 +14,8 @@ form: GHAZAL
 order: 520
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh520'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-61
 ---
 چون خم از کوی مغان پای سفر نیست مرا
 گر شوم آب، ازین خاک گذر نیست مرا

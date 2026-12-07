@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4547
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4547'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-374
 ---
 ای زیاد لعل میگون تو کام جان لذیذ
 در فراقت در دل شبهای تار افغان لذیذ

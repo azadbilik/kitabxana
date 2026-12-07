@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2345
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2345'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-271
 ---
 چاره دل عقل پر تدبیر نتوانست کرد
 خضر این ویرانه را تعمیر نتوانست کرد

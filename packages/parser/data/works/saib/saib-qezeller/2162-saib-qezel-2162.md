@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2162
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2162'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-188
 ---
 از مرگ به ما نیم نفس بیش نمانده است
 یک گام ز سیلاب به خس بیش نمانده است

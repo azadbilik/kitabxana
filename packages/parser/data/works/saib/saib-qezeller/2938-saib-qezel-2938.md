@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2938
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2938'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-268
 ---
 چسان مژگان خونین گریهٔ ما را نگه دارد؟
 کجا مرجان به زور پنجه دریا را نگه دارد؟

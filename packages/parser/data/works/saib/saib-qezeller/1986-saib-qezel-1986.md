@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1986
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1986'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-126
 ---
 لعلت به خنده پرده گل را دریده است
 آیینه از رخت گل خورشید چیده است

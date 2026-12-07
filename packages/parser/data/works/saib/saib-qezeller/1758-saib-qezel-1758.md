@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1758
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1758'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-185
 ---
 هنوز خنده ازان لب بدر نیامده است
 نمک به پرسش داغ جگر نیامده است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4003
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4003'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-337
 ---
 ز ماه نو سفرم تا خبر نمی آید
 حضور خاطر من از سفر نمی آید

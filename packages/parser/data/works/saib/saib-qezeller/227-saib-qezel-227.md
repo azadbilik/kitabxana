@@ -14,6 +14,8 @@ form: GHAZAL
 order: 227
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh227'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-33
 ---
 از سر و سامان چه می پرسی من دیوانه را؟
 جوش می برداشت از جا سقف این میخانه را

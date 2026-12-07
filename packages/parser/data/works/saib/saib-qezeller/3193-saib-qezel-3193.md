@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3193
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3193'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-260
 ---
 مرا از غفلت خود بر سر این بیداد می‌آید
 نباشد صید اگر غافل چه از صیاد می‌آید؟

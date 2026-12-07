@@ -14,6 +14,8 @@ form: GHAZAL
 order: 265
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh265'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-87
 ---
 یاد ایامی که با هم آشنا بودیم ما
 هم‌خیال و هم‌صفیر و هم‌نوا بودیم ما

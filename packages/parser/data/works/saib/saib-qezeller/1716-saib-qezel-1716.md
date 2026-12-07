@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1716
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1716'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-148
 ---
 قماش چهره یار از بهار معلوم است
 که روی کار، هم از پشت کار معلوم است

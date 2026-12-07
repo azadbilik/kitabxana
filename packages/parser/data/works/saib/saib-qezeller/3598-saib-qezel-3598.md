@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3598
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3598'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-273
 ---
 اگر از همسفران پیشتر افتم چه شود؟
 پیش ازین قافله همچون خبر افتم چه شود؟

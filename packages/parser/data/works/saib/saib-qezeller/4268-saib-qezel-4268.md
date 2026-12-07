@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4268
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4268'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-266
 ---
 خلوت ز گفتگوی دو تن انجمن شود
 از خامشی هزار زبان یک سخن شود

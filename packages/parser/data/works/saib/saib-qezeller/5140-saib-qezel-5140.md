@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5140
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5140'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-386
 ---
 این سرشک آتشین کز دیده می بارد چراغ
 تخم مهری در دل پروانه می کارد چراغ

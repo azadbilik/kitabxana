@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3954
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3954'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-242
 ---
 مکن ملاحظه ازآهم ای بهشت وجود
 که عود مجمر آزادگان ندارد دود

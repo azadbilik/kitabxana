@@ -14,6 +14,8 @@ form: GHAZAL
 order: 324
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh324'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-32
 ---
 در آن زلف سیه دل‌های خونین می‌شود پیدا
 درین سنبلستان آهوی مشکین می‌شود پیدا

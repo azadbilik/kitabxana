@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5234
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5234'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-390
 ---
 خنده کردی درگلستان تازه شد ایمان گل
 آتش بیطاقتی بالا گرفت از جان گل

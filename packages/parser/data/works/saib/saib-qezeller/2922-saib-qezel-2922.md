@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2922
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2922'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-239
 ---
 به ذوقی تکیه بر شمشیر جسم لاغرم دارد
 که شبنم در کنار گل حسد بر بسترم دارد

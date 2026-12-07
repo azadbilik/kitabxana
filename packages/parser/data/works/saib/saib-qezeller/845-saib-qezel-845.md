@@ -14,6 +14,8 @@ form: GHAZAL
 order: 845
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh845'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-37
 ---
 منه بر دل زار بار جهان را
 سبک ساز بر شاخ گل آشیان را

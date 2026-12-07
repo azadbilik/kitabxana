@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4999
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4999'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-380
 ---
 ز خارزار تعلق کشیده دامان باش
 به هر چه می کشدت دل ،ازان گریزان باش

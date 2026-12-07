@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1829
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1829'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-141
 ---
 ز من مپرس که چون بر تو ماه و سال گذشت
 که روز من به شتاب شب وصال گذشت

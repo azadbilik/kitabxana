@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1289
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1289'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-145
 ---
 آب کن در شیشه ساقی گر شراب صاف نیست
 کشتی ما را به خشکی بستن از انصاف نیست

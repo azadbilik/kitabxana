@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1597
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1597'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-207
 ---
 شادی هر که زیادست ز غم، کامل نیست
 هر که را خرج ز دخل است فزون، عاقل نیست

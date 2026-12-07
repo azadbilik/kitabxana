@@ -14,6 +14,8 @@ form: GHAZAL
 order: 780
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh780'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-50
 ---
 دل را ز قید جسم رها می کنیم ما
 این دانه را ز کاه جدا می کنیم ما

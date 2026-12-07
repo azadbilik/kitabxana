@@ -14,6 +14,8 @@ form: GHAZAL
 order: 961
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh961'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-120
 ---
 خال یا در گوشه چشم است یا کنج لب است
 از مکان ها دزد را دایم کمینگه مطلب است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1648
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1648'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-117
 ---
 عبیر زلف به جیب صبا نباید ریخت
 به چشم بی بصران توتیا نباید ریخت

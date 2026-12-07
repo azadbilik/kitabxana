@@ -14,6 +14,8 @@ form: GHAZAL
 order: 372
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh372'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-103
 ---
 گل‌اندامی که می‌دادم به خون دیده آبش را
 چسان بینم که گیرد دیگری آخر گلابش را؟

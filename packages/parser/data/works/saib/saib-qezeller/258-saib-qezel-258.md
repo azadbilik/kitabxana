@@ -14,6 +14,8 @@ form: GHAZAL
 order: 258
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh258'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-44
 ---
 قرعه و تسبیح را محرم نداند حال ما
 هست بر سی پاره دل ها مدار فال ما

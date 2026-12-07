@@ -14,6 +14,8 @@ form: GHAZAL
 order: 97
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh97'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-55
 ---
 مرکزِ خاک است گردون آسمانِ عشق را
 لامکان یک پله باشد آستانِ عشق را

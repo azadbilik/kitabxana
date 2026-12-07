@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2207
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2207'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-183
 ---
 سبزه جوی شهد، نیشترست
 حقه سبز زهر، پرشکرست

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 281
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh281'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-21
 ---
 جان به لب داریم و همچون صبح خندانیم ما
 دست و تیغ عشق را زخم نمایانیم ما

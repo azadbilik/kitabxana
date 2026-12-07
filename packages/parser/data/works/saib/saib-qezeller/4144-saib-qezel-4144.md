@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4144
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4144'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-219
 ---
 خال ترا ز دیده تر سبز کرده اند
 این دانه را به خون جگر سبز کرده اند

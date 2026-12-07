@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4218
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4218'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-304
 ---
 حاشا که خلق کار برای خدا کنند
 تعظیم مصحف از پی مهر طلا کنند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1828
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1828'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-164
 ---
 هزار حیف که دوران خط یار گذشت
 شکست رنگ گل و حسن نوبهار گذشت

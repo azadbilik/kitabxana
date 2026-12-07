@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4085
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4085'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-308
 ---
 دل می‌تپد مگر خبر یار می‌رسد
 جان در تردد است که دلدار می‌رسد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6800
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6800'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-429
 ---
 شوخ و میخواره و شبگرد و غزلخوان شده ای
 چشم بد دور که سرفتنه دوران شده ای؟

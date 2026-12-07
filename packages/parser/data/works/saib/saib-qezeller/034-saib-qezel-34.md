@@ -14,6 +14,8 @@ form: GHAZAL
 order: 34
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh34'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-77
 ---
 حسنِ بی‌پروا به فرمانِ هوس باشد چرا؟
 برقِ عالمسوز در زنجیرِ خس باشد چرا

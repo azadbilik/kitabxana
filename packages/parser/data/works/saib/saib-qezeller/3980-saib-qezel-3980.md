@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3980
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3980'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-290
 ---
 شکوه بحر ز امواج آشکاره شود
 یکی هزار شود دل چو پاره پاره شود

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 590
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh590'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-75
 ---
 مبر به جای اطاعت به کار طاعت را
 گران به خاطر مردم مکن عبادت را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5019
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5019'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-377
 ---
 گرفت ازسرخم خشت پیر باده فروش
 چراغ عیش برون آمد از ته سرپوش

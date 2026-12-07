@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6527
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6527'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-423
 ---
 ز جلوه های صنوبرقدان ز راه مرو
 نگاهداری دل کن، پی نگاه مرو

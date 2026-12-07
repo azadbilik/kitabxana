@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1036
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1036'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-154
 ---
 دیدن روی تو ظلم است و ندیدن مشکل است
 چیدن این گل گناه است و نچیدن مشکل است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3619
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3619'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-340
 ---
 چشم دارم که مه نو سفرم باز آید
 روشنی بخش چراغ نظرم باز آید

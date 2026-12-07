@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4523
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4523'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-214
 ---
 نمی گردد به خاموشی نهان درد
 ز رنگ چهره دارد ترجمان درد

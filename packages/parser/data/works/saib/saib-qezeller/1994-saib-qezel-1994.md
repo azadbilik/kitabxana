@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1994
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1994'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-174
 ---
 ما را ز عشق درد و غم بیکرانه است
 دریای بیکنار سراسر میانه است

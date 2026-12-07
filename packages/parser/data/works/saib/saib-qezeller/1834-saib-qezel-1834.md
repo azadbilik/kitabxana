@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1834
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1834'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-132
 ---
 ره سخن به رخش خط عنبرافشان یافت
 فغان که طوطی از آیینه باز میدان یافت

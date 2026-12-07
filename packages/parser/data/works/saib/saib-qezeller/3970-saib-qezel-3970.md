@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3970
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3970'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-277
 ---
 ز اتحاد کجا عشق کامیاب شود
 کدام ذره شنیدی که آفتاب شود

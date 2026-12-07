@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1912
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1912'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-197
 ---
 آب حیات شبنم آن روی چون گل است
 عنبر خمیر مایه آن زلف و کاکل است

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1950
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1950'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-162
 ---
 نه تخت جم، نه ملک سلیمانم آرزوست
 راهی به خلوت دل جانانم آرزوست

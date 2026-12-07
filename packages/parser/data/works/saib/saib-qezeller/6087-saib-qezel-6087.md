@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6087
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6087'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-416
 ---
 مجلس اغیار را از خنده گلریزان مکن
 چشم خونبار مرا همکاسه طوفان مکن

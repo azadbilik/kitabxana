@@ -14,6 +14,8 @@ form: GHAZAL
 order: 443
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh443'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-64
 ---
 مده از دست در پیری شراب ارغوانی را
 شراب کهنه از دل می برد یاد جوانی را

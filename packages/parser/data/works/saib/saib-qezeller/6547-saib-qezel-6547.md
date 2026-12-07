@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6547
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6547'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-422
 ---
 یک صافدل در انجمن روزگار کو؟
 عالم گرفت تیرگی آیینه دار کو؟

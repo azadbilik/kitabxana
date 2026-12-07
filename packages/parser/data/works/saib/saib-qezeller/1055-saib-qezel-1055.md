@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1055
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1055'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-199
 ---
 اتفاق دوستان با هم دعای جوشن است
 سختی از دوران نبیند دانه تا در خرمن است

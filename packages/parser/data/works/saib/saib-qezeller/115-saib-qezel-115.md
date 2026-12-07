@@ -14,6 +14,8 @@ form: GHAZAL
 order: 115
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh115'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-67
 ---
 کرده‌ام بر خود گوارا تلخیِ دشنام را
 دیده‌ام در عینِ ناکامی جمالِ کام را

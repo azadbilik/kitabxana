@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2265
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2265'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-208
 ---
 چون گذارد خشت اول بر زمین معمار کج
 گر رساند بر فلک، باشد همان دیوار کج

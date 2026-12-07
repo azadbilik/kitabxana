@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3793
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3793'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-283
 ---
 عنان آه چسان جسم ناتوان گیرد؟
 چگونه مشت خسی برق را عنان گیرد؟

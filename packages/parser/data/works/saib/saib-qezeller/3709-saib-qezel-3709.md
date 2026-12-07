@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3709
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3709'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-230
 ---
 کسی که عیب ترا پیش چشم بنگارد
 ببوس دیده او را که بر تو حق دارد

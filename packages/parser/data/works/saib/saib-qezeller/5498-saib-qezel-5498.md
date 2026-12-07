@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5498
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5498'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-392
 ---
 نه از خامی در آتش ناله و فریاد می کردم
 ازین دولت جدا افتادگان را یاد می کردم

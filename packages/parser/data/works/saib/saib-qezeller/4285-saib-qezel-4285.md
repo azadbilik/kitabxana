@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4285
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4285'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-232
 ---
 دستی ز روی لطف برآری چه می‌شود؟
 ما را اگر به ما نگذاری چه می‌شود؟

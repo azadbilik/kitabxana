@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3401
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3401'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-235
 ---
 هر که زشت است همان زشت به عقبی خیزد
 کور از خواب محال است که بینا خیزد

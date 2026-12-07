@@ -14,6 +14,8 @@ form: GHAZAL
 order: 920
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh920'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-107
 ---
 آیینه شو وصال پری طلعتان طلب
 اول بروب خانه دگر میهمان طلب

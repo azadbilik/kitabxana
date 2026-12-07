@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2173
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2173'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-161
 ---
 در عالم بالاست تماشایی اگر هست
 بیرون ز مکان است و زمان جایی اگر هست

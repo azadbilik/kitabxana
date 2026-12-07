@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1904
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1904'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-200
 ---
 زلف کج تو سلسله جنبان آتش است
 هندو همیشه در پی سامان آتش است

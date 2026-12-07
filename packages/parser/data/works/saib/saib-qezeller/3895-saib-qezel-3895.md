@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3895
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3895'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-335
 ---
 سخن غریب چو شد در وطن نمی ماند
 عزیز مصر به بیت الحزن نمی ماند

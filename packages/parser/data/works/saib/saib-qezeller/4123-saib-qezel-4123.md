@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4123
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4123'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-305
 ---
 از همت بلند اثر در جهان نماند
 یک سرو در سراسر این بوستان نماند

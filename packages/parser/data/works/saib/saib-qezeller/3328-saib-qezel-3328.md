@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3328
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3328'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-323
 ---
 سرو را شیوه رفتار تو از جا ببرد
 کبک را با همه شوخی روش از پا ببرد

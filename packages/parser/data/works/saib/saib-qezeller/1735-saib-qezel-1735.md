@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1735
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1735'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-173
 ---
 کجا ز دایره عشق، حسن بیرون است؟
 سیاه خیمه لیلی ز آه مجنون است

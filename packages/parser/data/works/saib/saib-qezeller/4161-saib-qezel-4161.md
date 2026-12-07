@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4161
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4161'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-238
 ---
 داغ از حرارت جگرم داد می‌زند
 آتش به سوز سینه من باد می‌زند

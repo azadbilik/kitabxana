@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4797
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4797'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-361
 ---
 که را به گوشه گلخن کشیده اند امروز؟
 که شعله ها همه گردن کشیده اند امروز

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2206
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2206'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-192
 ---
 تا سپهر کبود سیارست
 سینه آیینه دار زنگارست

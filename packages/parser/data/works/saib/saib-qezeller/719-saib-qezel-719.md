@@ -14,6 +14,8 @@ form: GHAZAL
 order: 719
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh719'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-19
 ---
 شد استخوان ز دورِ فلک توتیا مرا
 باری دگر نماند درین آسیا مرا

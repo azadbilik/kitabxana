@@ -14,6 +14,8 @@ form: GHAZAL
 order: 679
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh679'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-54
 ---
 می می کند خیال تنک ظرف آب را
 ویرانه سیل می شمرد ماهتاب را

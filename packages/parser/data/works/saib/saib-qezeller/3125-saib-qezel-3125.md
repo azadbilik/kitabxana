@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3125
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3125'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-224
 ---
 اثر آه و فغان را در دل خرم نمی باشد
 نپیچد ناله در هر دل که کوه غم نمی باشد

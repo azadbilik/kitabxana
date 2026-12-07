@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3461
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3461'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-211
 ---
 دیده زنده دلان اشک فشان می باشد
 آب از قوت سرچشمه روان می باشد

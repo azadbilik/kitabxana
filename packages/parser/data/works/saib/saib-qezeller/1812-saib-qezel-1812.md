@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1812
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1812'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-137
 ---
 به غیر خشم که در خوردنش وبالی نیست
 درین بساط دگر روزی حلالی نیست

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4247
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4247'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-325
 ---
 زاهد به کعبه با سر و دستار می‌رود
 این مست بین که روی به دیوار می‌رود

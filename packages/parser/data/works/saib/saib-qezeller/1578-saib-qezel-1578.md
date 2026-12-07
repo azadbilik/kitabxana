@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1578
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1578'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-205
 ---
 ما نه آنیم که ما را به زبان باید جست
 یا ز هر بی سروپا نام و نشان باید جست

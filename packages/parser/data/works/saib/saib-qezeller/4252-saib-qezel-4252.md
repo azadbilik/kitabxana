@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4252
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4252'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-312
 ---
 یک شب نمی رود که دل از جا نمی رود
 آهم به سیر عالم بالا نمی رود

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3747
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3747'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-326
 ---
 خوش آن که از دو جهان گوشه غمی دارد
 همیشه سر به گریبان ماتمی دارد

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2101
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2101'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-179
 ---
 دل رفته رفته رنگ لب لعل او گرفت
 زین باده، رنگ کوه بدخشان سبو گرفت

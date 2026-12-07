@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2606
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2606'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-246
 ---
 گر چنین خوبان صلای جام الفت می دهند
 بلبل محجوب ما را بال جرأت می دهند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4401
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4401'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-301
 ---
 کیفیت می زاهد فرزانه نداند
 تا سرنکند در سرپیمانه نداند

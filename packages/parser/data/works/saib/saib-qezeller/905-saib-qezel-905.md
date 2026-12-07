@@ -14,6 +14,8 @@ form: GHAZAL
 order: 905
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh905'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-106
 ---
 مریز آب رخ خود مگر برای شراب
 که در دو نشأه بود سرخ رو گدای شراب

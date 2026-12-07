@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4703
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4703'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-358
 ---
 بهار می گذرد ساغر چو لاله بگیر
 هزار بوسه ز کنج لب پیاله بگیر

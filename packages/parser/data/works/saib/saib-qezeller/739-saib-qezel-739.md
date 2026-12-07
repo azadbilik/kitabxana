@@ -14,6 +14,8 @@ form: GHAZAL
 order: 739
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh739'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-39
 ---
 طاقت کجاست روی عرقناک دیده را؟
 آرام نیست کشتی طوفان رسیده را

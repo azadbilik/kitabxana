@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4815
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4815'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-365
 ---
 از خود برون نیامده دیوانه ام هنوز
 مشغول خاکبازی طفلانه ام هنوز

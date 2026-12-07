@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1746
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1746'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-129
 ---
 نمک به دیده ام از غیرت حنا خفته است
 که زیر پای تو چون عاشقان چرا خفته است

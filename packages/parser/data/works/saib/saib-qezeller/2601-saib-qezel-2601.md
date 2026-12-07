@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2601
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2601'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-225
 ---
 گوشه گیران کامیاب از عالم بالا شوند
 فکرها در گوشه گیری آسمان پیما شوند

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5553
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5553'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-409
 ---
 خوشا روزی که منزل در سواد اصفهان سازم
 ز وصف زنده‌رودش خامه را رَطب‌اللّسان سازم

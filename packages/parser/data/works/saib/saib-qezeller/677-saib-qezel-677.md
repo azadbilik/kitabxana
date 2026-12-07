@@ -14,6 +14,8 @@ form: GHAZAL
 order: 677
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh677'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-46
 ---
 بلبل نمی شود به قفس از چمن جدا
 فانوس، شمع را نکند ز انجمن جدا

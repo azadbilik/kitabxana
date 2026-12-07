@@ -14,6 +14,8 @@ form: GHAZAL
 order: 822
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh822'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-42
 ---
 از خون جگر رنگ پذیرد سخن ما
 برگی است خزان دیده سهیل از یمن ما

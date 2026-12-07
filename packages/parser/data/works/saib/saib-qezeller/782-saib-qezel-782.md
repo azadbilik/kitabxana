@@ -14,6 +14,8 @@ form: GHAZAL
 order: 782
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh782'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-48
 ---
 از گریه خاک دام چمن می کنیم ما
 در غربتیم و سیر وطن می کنیم ما

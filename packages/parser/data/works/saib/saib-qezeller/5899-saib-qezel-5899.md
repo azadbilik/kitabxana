@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5899
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5899'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-405
 ---
 تلخی ز لب لعل تو نشنفتم و رفتم
 خوش باش که ناکام دعا گفتم و رفتم

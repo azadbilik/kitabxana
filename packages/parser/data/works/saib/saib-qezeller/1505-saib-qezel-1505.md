@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1505
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1505'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-149
 ---
 شور دریای سخن از دل پر جوش من است
 قفل گنجینه معنی لب خاموش من است

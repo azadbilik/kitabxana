@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4421
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4421'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-292
 ---
 تامنزل من بادیه بیخبری بود
 هر موج سرابم به نظر بال پری بود

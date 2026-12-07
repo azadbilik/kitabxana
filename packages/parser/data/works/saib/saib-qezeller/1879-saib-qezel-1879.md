@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1879
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1879'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-155
 ---
 آن بلبلم که باغ و بهارم دل خودست
 آن طوطیم که آینه دارم دل خودست

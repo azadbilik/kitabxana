@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3246
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3246'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-212
 ---
 قطره بیجگری کز نظر ما افتد
 شور حشری شود و در دل دریا افتد

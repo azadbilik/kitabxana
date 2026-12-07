@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3447
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3447'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-210
 ---
 نمک صبح در آن است که خندان باشد
 بخیه ظلم است به زخمی که نمایان باشد

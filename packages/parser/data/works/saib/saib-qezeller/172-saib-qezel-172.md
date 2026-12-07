@@ -14,6 +14,8 @@ form: GHAZAL
 order: 172
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh172'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-47
 ---
 ساقی از رطل گرانسنگی سبکدل کن مرا
 حلقه بیرون این دنیای باطل کن مرا

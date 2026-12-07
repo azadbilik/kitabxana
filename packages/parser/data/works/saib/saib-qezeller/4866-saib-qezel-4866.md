@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4866
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4866'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-378
 ---
 در گلستان بلبل و در انجمن پروانه باش
 هرکجا دامِ تماشایی که بینی دانه باش

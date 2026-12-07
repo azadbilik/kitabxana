@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1414
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1414'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-121
 ---
 هیچ جوینده ندانست که جای تو کجاست
 آخر ای خانه برانداز سرای تو کجاست؟

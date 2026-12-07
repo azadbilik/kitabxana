@@ -13,6 +13,8 @@ genre: POEM
 order: 28
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh28'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-28
 ---
 رنگ بر روی گل آید ز وفاداری ما
 سرو بر خویش ببالد ز هواداری ما

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2751
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2751'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-336
 ---
 وقت مجنون خوش که پا در دامن صحرا کشید
 خط باطل بر سواد شهر از سودا کشید

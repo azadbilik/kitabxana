@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1391
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1391'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-116
 ---
 وقت رندی خوش که کام از موسم گل برگرفت
 دامن سجاده را داد از کف و ساغر گرفت

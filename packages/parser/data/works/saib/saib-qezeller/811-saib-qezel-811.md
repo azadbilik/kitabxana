@@ -14,6 +14,8 @@ form: GHAZAL
 order: 811
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh811'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-57
 ---
 ما نبض شناس رگ جانیم جهان را
 آیینه اسرار نهانیم جهان را

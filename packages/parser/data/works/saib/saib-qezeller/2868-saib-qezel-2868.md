@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2868
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2868'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-267
 ---
 نگاه آشنا در چشم او بیگانه می گردد
 مسلمان کافر حربی درین بتخانه می گردد

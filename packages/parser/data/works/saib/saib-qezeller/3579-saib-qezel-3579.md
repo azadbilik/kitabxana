@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3579
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3579'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-291
 ---
 پند ناصح به جنون من افگار افزود
 شربت تلخ به بدخویی بیمار افزود

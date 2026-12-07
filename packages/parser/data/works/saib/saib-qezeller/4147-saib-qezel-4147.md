@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4147
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4147'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-241
 ---
 این آهوان که گردن دعوی کشیده‌اند
 خال بیاض گردن او را ندیده‌اند

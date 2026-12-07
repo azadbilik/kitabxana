@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4272
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4272'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-220
 ---
 از روی آتشین تو دل آب می شود
 کوه شکیب چشمه سیماب می شود

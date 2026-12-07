@@ -14,6 +14,8 @@ form: GHAZAL
 order: 671
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh671'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-72
 ---
 اگر چه خوش نبود سیر بوستان تنها
 گرفته ایم اجازت ز باغبان تنها

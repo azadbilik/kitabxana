@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4300
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4300'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-355
 ---
 سیر از رخ تو دیده به دیدن نمی شود
 گل زین چمن تمام به چیدن نمی شود

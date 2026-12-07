@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2005
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2005'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-153
 ---
 موج شراب و موجه آب بقا یکی است
 هر چند پرده هاست مخالف، نوا یکی است

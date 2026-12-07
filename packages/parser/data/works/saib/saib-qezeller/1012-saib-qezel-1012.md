@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1012
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1012'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-171
 ---
 با کمال احتیاج، از خلق استغنا خوش است
 با دهان خشک مردن، بر لب دریا خوش است

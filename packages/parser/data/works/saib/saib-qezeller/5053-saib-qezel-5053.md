@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5053
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5053'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-372
 ---
 صبح است ساقیا قدح خوشگوار بخش
 جامی چوآفتاب به این خاکسار بخش

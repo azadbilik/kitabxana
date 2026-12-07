@@ -14,6 +14,8 @@ form: GHAZAL
 order: 773
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh773'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-91
 ---
 هرگز تهی ز خون جگر نیست جام ما
 داغ است آفتاب ز ماه تمام ما

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4032
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4032'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-227
 ---
 حذر ز فتنه آن چشم نیم باز کنید
 زمیزبان سیه کاسه احتراز کنید

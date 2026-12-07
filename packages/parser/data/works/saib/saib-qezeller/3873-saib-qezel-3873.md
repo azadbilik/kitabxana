@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3873
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3873'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-213
 ---
 به زیر چرخ دل شادمان نمی‌باشد
 گل شکفته درین بوستان نمی‌باشد

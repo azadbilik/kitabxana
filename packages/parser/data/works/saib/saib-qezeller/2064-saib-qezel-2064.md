@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2064
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2064'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-140
 ---
 تخمی است دوستی که در آب و گل تو نیست
 شمعی است روی گرم که در محفل تو نیست

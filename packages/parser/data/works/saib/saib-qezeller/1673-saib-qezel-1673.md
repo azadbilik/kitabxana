@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1673
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1673'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-206
 ---
 ز بس که واله و حیران و بیقرار خودست
 گرفته آینه بر کف در انتظار خودست
