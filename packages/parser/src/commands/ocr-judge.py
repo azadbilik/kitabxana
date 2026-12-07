@@ -17,6 +17,7 @@ import sys
 import time
 import unicodedata
 
+import mlx.core as mx
 from PIL import Image
 from mlx_vlm import generate, load
 from mlx_vlm.prompt_utils import apply_chat_template
@@ -120,6 +121,9 @@ text = open(merged, encoding="utf-8").read()
 blocks = re.split(r"(?m)^(@@ \S+)$", text)
 model, processor = load(model_id)
 config = load_config(model_id)
+# MLX keeps freed GPU buffers for reuse, and over hundreds of differently sized crops that cache grew past 30 GB
+# and starved the machine (a run hung on an out-of-memory Metal error): cap it, and empty it after each page
+mx.set_cache_limit(2 * 1024**3)
 settled = kept = left = 0
 result = [blocks[0]]
 pages = [(blocks[i], blocks[i + 1]) for i in range(1, len(blocks), 2)]
@@ -140,6 +144,11 @@ for head, body in pages:
                 pair = ("yes", "no")
             questions.append((li, mi, o, gap, pair))
     image = page_image(head[3:]) if questions else None
+    # A page with this many open readings is a garbled one (the model looping on a phrase): asking about it
+    # all at once ran the machine out of memory, and its answers would be worthless anyway — the proofread retypes it
+    if len(questions) > 60:
+        print(f"    left page {head[3:]}: {len(questions)} questions, garbled", file=sys.stderr, flush=True)
+        image = None
     if not questions or not image:
         left += len(questions)
         result += [head, body]
@@ -251,6 +260,7 @@ for head, body in pages:
         settled += 1
         lines[li] = re.sub(r" {2,}", " ", lines[li][: m.start()] + rep + lines[li][m.end():])
     result += [head, "\n".join(lines)]
+    mx.clear_cache()
     print(f"  page {done}/{todo} {len(questions)} questions, {len(answers)} answered, {time.time() - t0:.0f}s", file=sys.stderr, flush=True)
 
 # re.split kept each "@@ NNN" with its body after it, so joining rebuilds the file
