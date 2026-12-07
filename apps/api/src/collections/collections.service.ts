@@ -73,6 +73,15 @@ const LISTED = {
   _count: { select: { works: { where: { status: 'PUBLISHED' } } } },
 } satisfies Prisma.CollectionSelect;
 
+/** A book as a numbered edition is read from */
+type SetBook = { id: string; titleAz: string; authorId: string; genre: string };
+
+/** A set as a list entry carries it: its genre only where every volume has the same */
+const setSummary = (set: VolumeSet<SetBook>) => {
+  const genres = new Set(set.volumes.map((v) => v.book.genre));
+  return { key: set.key, base: set.base, unit: set.unit, count: set.count, genre: genres.size === 1 ? set.volumes[0].book.genre : null };
+};
+
 @Injectable()
 export class CollectionsService {
   constructor(
@@ -123,8 +132,16 @@ export class CollectionsService {
         : this.prisma.collection.count({ where }),
     ]);
 
+    // One book per author can't fold a set, but a volume still stands for its edition
+    const setOf = query.sets ? await this.volumeSets([...new Set(data.map((c) => c.author.slug))]) : undefined;
     return paginatedResult(
-      await withPlayParts(this.prisma, data.map(({ _count, ...c }) => ({ ...c, workCount: _count.works }))),
+      await withPlayParts(
+        this.prisma,
+        data.map(({ _count, ...c }) => {
+          const set = setOf?.get(c.id);
+          return { ...c, workCount: _count.works, ...(set && { set: setSummary(set) }) };
+        }),
+      ),
       total,
       page,
       limit,
@@ -161,24 +178,12 @@ export class CollectionsService {
   ) {
     // A set is read from all its author's books, so a filter that matches some of its volumes
     // still shows the whole edition, as the page it opens does
-    const book = { id: true, titleAz: true, authorId: true, genre: true } as const;
-    const [all, shelf] = await Promise.all([
+    const [all, setOf] = await Promise.all([
       this.prisma.collection.findMany({ where, orderBy, select: { id: true } }),
-      this.prisma.collection.findMany({
-        where: { status: 'PUBLISHED', works: { some: { status: 'PUBLISHED' } }, author: { status: 'PUBLISHED' } },
-        orderBy: { order: 'asc' },
-        select: book,
-      }),
+      this.volumeSets(),
     ]);
-    type Book = (typeof shelf)[number];
-    const byAuthor = new Map<string, Book[]>();
-    for (const c of shelf) byAuthor.set(c.authorId, [...(byAuthor.get(c.authorId) ?? []), c]);
-    const setOf = new Map<string, VolumeSet<Book>>();
-    for (const books of byAuthor.values()) {
-      for (const entry of groupVolumes(books)) if ('set' in entry) for (const v of entry.set.volumes) setOf.set(v.book.id, entry.set);
-    }
-    const entries: { id: string; set?: VolumeSet<Book> }[] = [];
-    const placed = new Set<VolumeSet<Book>>();
+    const entries: { id: string; set?: VolumeSet<SetBook> }[] = [];
+    const placed = new Set<VolumeSet<SetBook>>();
     for (const c of all) {
       const set = setOf.get(c.id);
       if (!set) entries.push({ id: c.id });
@@ -196,14 +201,29 @@ export class CollectionsService {
       const row = byId.get(id);
       if (!row) return [];
       const { _count, ...c } = row;
-      const genres = set && new Set(set.volumes.map((v) => v.book.genre));
-      return [{
-        ...c,
-        workCount: _count.works,
-        ...(set && { set: { key: set.key, base: set.base, unit: set.unit, count: set.count, genre: genres!.size === 1 ? c.genre : null } }),
-      }];
+      return [{ ...c, workCount: _count.works, ...(set && { set: setSummary(set) }) }];
     });
     return paginatedResult(await withPlayParts(this.prisma, data), entries.length, page, limit);
+  }
+
+  /** Collection id → the numbered edition it is a volume of, read from the books of these authors (all, by default) */
+  private async volumeSets(authorSlugs?: string[]) {
+    const shelf = await this.prisma.collection.findMany({
+      where: {
+        status: 'PUBLISHED',
+        works: { some: { status: 'PUBLISHED' } },
+        author: { status: 'PUBLISHED', ...(authorSlugs && { slug: { in: authorSlugs } }) },
+      },
+      orderBy: { order: 'asc' },
+      select: { id: true, titleAz: true, authorId: true, genre: true },
+    });
+    const byAuthor = new Map<string, SetBook[]>();
+    for (const c of shelf) byAuthor.set(c.authorId, [...(byAuthor.get(c.authorId) ?? []), c]);
+    const setOf = new Map<string, VolumeSet<SetBook>>();
+    for (const books of byAuthor.values()) {
+      for (const entry of groupVolumes(books)) if ('set' in entry) for (const v of entry.set.volumes) setOf.set(v.book.id, entry.set);
+    }
+    return setOf;
   }
 
   async findBySlug(slug: string, lang?: keyof typeof UI_LANGUAGE) {

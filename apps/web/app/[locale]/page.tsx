@@ -80,7 +80,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   // Shelves of books; on Russian and English pages only books titled in that language
   const books = (q: Record<string, string | number | boolean>) =>
     api
-      .getCollections({ limit: 24, onePerAuthor: true, titledIn: titledIn(locale), ...q })
+      .getCollections({ limit: 24, onePerAuthor: true, sets: true, titledIn: titledIn(locale), ...q })
       .then((r) => r.data)
       .catch(() => [] as BookSummary[]);
 
@@ -97,12 +97,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const themes = tags.filter((tag) => tag.kind === 'THEME' && tag.works > 0).slice(0, 8);
   const booksPath = (q: Record<string, string> = {}) =>
     `${localePath(locale, '/collections')}${Object.keys(q).length ? `?${new URLSearchParams(q)}` : ''}`;
-  // Each book on one shelf only: a later shelf skips what an earlier one already shows
+  // Each book on one shelf only: a later shelf skips what an earlier one already shows. A volume
+  // of a numbered edition stands for the set, which is shown once whichever volume comes up
   const shown = new Set<string>();
+  const shownAs = (b: BookSummary) => (b.set ? `set:${b.author.slug}:${b.set.key}` : b.slug);
+  const setNote = (set: NonNullable<BookSummary['set']>) => t(set.unit === 'volume' ? 'set_volume' : 'set_part', { count: set.count });
   const shelf = (list: BookSummary[]) => {
-    const fresh = list.filter((b) => !shown.has(b.slug)).slice(0, 12);
-    fresh.forEach((b) => shown.add(b.slug));
-    return fresh.map((b) => shelfBook(b, locale, { kind, note }));
+    const fresh = list.filter((b) => !shown.has(shownAs(b))).slice(0, 12);
+    fresh.forEach((b) => shown.add(shownAs(b)));
+    return fresh.map((b) => shelfBook(b, locale, { kind, note, setNote }));
   };
 
   // Truncate bio to first 2 sentences for the featured box
