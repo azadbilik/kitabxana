@@ -35,6 +35,7 @@ import {
   sourceInfo,
 } from '@/lib/verse';
 import { localePath } from '@/lib/i18n';
+import { bookSet } from '@/lib/book-set';
 import { galaxyWorkHref } from '@/lib/hub';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 
@@ -260,6 +261,8 @@ export default async function WorkPage({ params, searchParams }: Props) {
   const { heading, number } = headingFor(work, title);
   const authorName = localized(work.author, 'name', locale);
   const rawCollectionTitle = work.collection ? localized(work.collection, 'title', locale) : null;
+  // A part of a volume of a numbered edition: Authors › author › set › volume › work
+  const set = work.collection ? await bookSet(work.collection, work.author.slug, locale) : undefined;
   const collectionTitle = work.collection
     ? isPlaceholderTitle(rawCollectionTitle, work.collection.slug)
       ? t(`form_plural.${FORM_PLURALS.includes(work.form) ? work.form : 'OTHER'}` as any)
@@ -371,6 +374,7 @@ export default async function WorkPage({ params, searchParams }: Props) {
       <JsonLd
         data={breadcrumbLd([
           { name: authorName ?? '', path: localePath(locale, `/authors/${work.author.slug}`) },
+          ...(set ? [set] : []),
           ...(collectionTitle ? [{ name: collectionTitle, path: localePath(locale, `/collections/${work.collection.slug}`) }] : []),
           { name: number ? `${heading} (${number})` : heading },
         ])}
@@ -378,6 +382,12 @@ export default async function WorkPage({ params, searchParams }: Props) {
 
       <nav className="breadcrumb" aria-label={t('breadcrumb')}>
         <Link prefetch={false} href={localePath(locale, `/authors/${work.author.slug}`)}>{authorName}</Link>
+        {set && (
+          <>
+            <span className="breadcrumb-sep" aria-hidden="true">›</span>
+            <Link prefetch={false} href={set.path}>{set.name}</Link>
+          </>
+        )}
         {collectionTitle && (
           <>
             <span className="breadcrumb-sep" aria-hidden="true">›</span>

@@ -20,7 +20,8 @@ import { defaultLocale, localePath, locales } from '@/lib/i18n';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 import { getLabels, partTitle } from '@/lib/labels';
 import { scriptAttrs, textAttrs } from '@/lib/script';
-import { findSet, groupVolumes, setKey, setTitle, volumeOf } from '@/lib/volume-sets';
+import { groupVolumes } from '@/lib/volume-sets';
+import { bookSet } from '@/lib/book-set';
 
 export const dynamic = 'force-dynamic';
 
@@ -147,11 +148,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   });
 
   // A volume of a numbered edition sits under its set: Authors › author › set › volume
-  const volume = volumeOf(collection.titleAz);
-  const set = volume
-    ? await api.getAuthorPage(collection.author.slug).then((a) => findSet(a.collections, setKey(volume.base))).catch(() => undefined)
-    : undefined;
-  const setHref = set && localePath(locale, `/authors/${collection.author.slug}/sets/${set.key}`);
+  const set = await bookSet(collection, collection.author.slug, locale);
 
   // The author's other books, for a shelf under the contents: the largest first, a numbered
   // edition as one cover (this volume's own set too, which leads on to its other volumes)
@@ -196,7 +193,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
       <JsonLd
         data={breadcrumbLd([
           { name: authorName, path: localePath(locale, `/authors/${collection.author.slug}`) },
-          ...(set && setHref ? [{ name: setTitle(set, locale), path: setHref }] : []),
+          ...(set ? [set] : []),
           { name: title },
         ])}
       />
@@ -206,9 +203,9 @@ export default async function CollectionPage({ params, searchParams }: Props) {
         <span className="breadcrumb-sep" aria-hidden="true">›</span>
         <Link prefetch={false} href={localePath(locale, `/authors/${collection.author.slug}`)}>{authorName}</Link>
         <span className="breadcrumb-sep" aria-hidden="true">›</span>
-        {set && setHref && (
+        {set && (
           <>
-            <Link prefetch={false} href={setHref}>{setTitle(set, locale)}</Link>
+            <Link prefetch={false} href={set.path}>{set.name}</Link>
             <span className="breadcrumb-sep" aria-hidden="true">›</span>
           </>
         )}
