@@ -1,27 +1,7 @@
 // Balaş Azəroğlu's Azerbaijani translations from Saib's Persian divan («Seçilmiş əsərləri», 2004, as typed by ocaq.net / kitablar.com 1139, 1140)
 // still NOT matched (after the 2026-12-08 pass and a second one by Persian back-translation) to a Ganjoor original after the 2026-12-08 pass (bge-m3 couplet shortlist + helpers); numbering as in the withdrawn saib-azerbaycanca-* collections
+// saib-azerbaycanca-qezel-286 («Saçının kölgəsi…») is saib-qezel-4518, imported 2026-12-08 (third pass, by its images: the translator's radif «düşüb» renders «ریختند»); the three ghazals left had no match in three passes
 // qezel-88 and qezel-215 are two ghazals run together: the second half of 88 is saib-qezel-451, the first half of 215 is saib-qezel-4250 (both already translated)
-
-# Saçının kölgəsi çöhrəndə neçə yana düşüb
-// was saib-azerbaycanca-qezel-286
-
-Saçının kölgəsi çöhrəndə neçə yana düşüb,
-Köynəyin altda tikanmı sürüşüb cana düşüb.
-
-Hüsnünü görməyə ariflər hamı səfdə durub,
-Sanki səf – səf o yarın kirpiyi meydana düşüb.
-
-O şəkər ləblərinin hər gülüşü bal kimidir,
-Hər qarışqa bu balın şəhdinə məstanə düşüb.
-
-Ayağın altda düşənlər, demə, acizdi tamam,
-Zülfünün ətri damıbdır, hamı dərmana düşüb.
-
-Eşq can gövhəridir, bilməz onu nadanlar,
-Zənn edərlər bu da şəbnəmdi, gülüstana düşüb.
-
-Telləri ləlinin üstə elə düşmüş, Saib,
-Tutilər sanki uçubdur, şəkəristana düşüb.
 
 # Yarımın eşqi ilə sinəmi qan eyləmişəm
 // was saib-azerbaycanca-qezel-399
