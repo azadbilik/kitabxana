@@ -293,7 +293,7 @@ export class CollectionsService {
       language && collection.works.length <= INCIPIT_MAX_WORKS ? await this.incipits(collection.id, language) : null;
     return {
       ...collection,
-      // A play in parts: its acts or scenes, counted by the parts' titles
+      // A play in parts: its acts or tableaux, counted by the parts' titles
       ...(collection.isWhole && collection.genre === 'PLAY' && { parts: playParts(collection.works.map((w) => w.titleAz)) }),
       works: collection.works.map(({ sourceId: _, ...w }) => (incipits ? { ...w, incipit: incipits.get(w.id) ?? null } : w)),
       scans,

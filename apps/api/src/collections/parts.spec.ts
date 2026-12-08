@@ -7,7 +7,7 @@ describe('playParts', () => {
   });
   it('reads məclis, şəkil and hissə', () => {
     expect(playParts(['Ölülər', 'Birinci məclis', 'İkinci məclis'])).toEqual({ unit: 'majlis', count: 2 });
-    expect(playParts(['Şairin yuxusu', 'I şəkil', 'Iı şəkil', 'Iıı şəkil'])).toEqual({ unit: 'scene', count: 3 });
+    expect(playParts(['Şairin yuxusu', 'I şəkil', 'Iı şəkil', 'Iıı şəkil'])).toEqual({ unit: 'tableau', count: 3 });
     expect(playParts(['O, məni sevir…', 'Proloq', 'Birinci hissə', 'İkinci hissə', 'Epiloq'])).toEqual({ unit: 'part', count: 2 });
   });
   it('counts a split act once, by the word that heads the title', () => {
