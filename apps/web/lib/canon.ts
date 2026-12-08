@@ -198,6 +198,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'eyyub-abbasov': { era: 'soviet', branch: 'children' },
   'ali-emirli': { era: 'independence', branch: 'prose' },
   'cabbar-mecnunbeyov': { era: 'soviet', branch: 'prose' },
+  'cemil-elibeyov': { era: 'thaw', branch: 'prose' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
   'ehmed-cemil': { era: 'soviet', branch: 'poetry' },
@@ -363,7 +364,6 @@ export const MISSING: Missing[] = [
   { name: 'Mübariz Örən', years: 'd. 1967', era: 'independence', branch: 'prose' },
   { name: 'Rəşad Məcid', years: 'd. 1964', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
-  { name: 'Cəmil Əlibəyov', years: '1927–2014', era: 'thaw', branch: 'prose', note: '«Sınaq»' },
   { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
