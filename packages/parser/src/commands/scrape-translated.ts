@@ -25,6 +25,8 @@ export interface TranslatedBook {
   kitabxana?: { id: number; pdf?: string };
   /** Or a web page holding the text (az.wikisource): its URL. Give `stem` */
   web?: string;
+  /** Or a National Library scan: its bibid (web2.anl.az:81 reader); "@@ NNN" is then the reader's page */
+  anl?: number;
   /** Or no known source (a translation found without its book): the works carry no source note. Give `stem` */
   unknownSource?: boolean;
   /** The translations' language (default AZ_LATIN): a Turkish version while the Azerbaijani one is still to come */
@@ -86,11 +88,13 @@ export const scrapeTranslatedCommand = new Command('scrape-translated')
   .option('--dry-run', 'Print the plan without writing files')
   .action((opts: { config: string; dryRun?: boolean }) => {
     const book = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/translated', `${opts.config}.json`), 'utf-8')) as TranslatedBook;
-    if (!book.preslib && !((book.turuz || book.kitabxana || book.web || book.unknownSource) && book.stem)) throw new Error('Give "preslib", or "turuz", "kitabxana", "web" or "unknownSource" with "stem"');
+    if (!book.preslib && !book.anl && !((book.turuz || book.kitabxana || book.web || book.unknownSource) && book.stem)) throw new Error('Give "preslib" or "anl", or "turuz", "kitabxana", "web" or "unknownSource" with "stem"');
     const tlang = book.translationLang ?? 'AZ_LATIN';
-    const stem = book.stem ?? `preslib-${book.preslib}`;
+    const stem = book.stem ?? (book.anl ? `anl-${book.anl}` : `preslib-${book.preslib}`);
     const source = (page: number): string | undefined => book.unknownSource
       ? undefined
+      : book.anl
+      ? `http://web2.anl.az:81/read/page.php?bibid=${book.anl}&pno=${page}`
       : book.turuz
       ? `https://turuz.com/storage/${book.turuz}#page=${page}`
       : book.kitabxana
