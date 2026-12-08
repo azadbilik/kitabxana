@@ -48,7 +48,7 @@ export function shelfBook(
 
 /**
  * The count under a book: its works; a novel's or a masnavi's chapters (isWhole); a play's acts,
- * tableaux or parts (`parts`). `t` is the 'home' translator
+ * scenes or parts (`parts`). `t` is the 'home' translator
  */
 export function bookCount(
   t: (key: any, values: { count: number }) => string,

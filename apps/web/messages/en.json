@@ -32,7 +32,7 @@
     "chapter_count": "{count, plural, one {# chapter} other {# chapters}}",
     "play_act": "{count, plural, one {# act} other {# acts}}",
     "play_majlis": "{count, plural, one {# act} other {# acts}}",
-    "play_tableau": "{count, plural, one {# tableau} other {# tableaux}}",
+    "play_scene": "{count, plural, one {# scene} other {# scenes}}",
     "play_part": "{count, plural, one {# part} other {# parts}}",
     "set_volume": "{count, plural, one {# volume} other {# volumes}}",
     "set_part": "{count, plural, one {# part} other {# parts}}"

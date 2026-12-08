@@ -32,7 +32,7 @@
     "chapter_count": "{count, plural, one {# глава} few {# главы} many {# глав} other {# главы}}",
     "play_act": "{count, plural, one {# действие} few {# действия} many {# действий} other {# действия}}",
     "play_majlis": "{count, plural, one {# действие} few {# действия} many {# действий} other {# действия}}",
-    "play_tableau": "{count, plural, one {# картина} few {# картины} many {# картин} other {# картины}}",
+    "play_scene": "{count, plural, one {# картина} few {# картины} many {# картин} other {# картины}}",
     "play_part": "{count, plural, one {# часть} few {# части} many {# частей} other {# части}}",
     "set_volume": "{count, plural, one {# том} few {# тома} many {# томов} other {# тома}}",
     "set_part": "{count, plural, one {# часть} few {# части} many {# частей} other {# части}}"

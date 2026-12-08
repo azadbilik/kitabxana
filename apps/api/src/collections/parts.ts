@@ -1,12 +1,12 @@
 import type { PrismaService } from '../prisma/prisma.service';
 
-/** What a play's parts are: acts (pərdə, or məclis in the older plays), tableaux (şəkil, картина; not scenes) or parts (hissə) */
-export type PartUnit = 'act' | 'majlis' | 'tableau' | 'part';
+/** What a play's parts are: acts (pərdə, or məclis in the older plays), scenes (şəkil) or parts (hissə) */
+export type PartUnit = 'act' | 'majlis' | 'scene' | 'part';
 
 const UNITS: [PartUnit, RegExp][] = [
   ['act', /pərdə/i],
   ['majlis', /məclis/i],
-  ['tableau', /şəkil/i],
+  ['scene', /şəkil/i],
   ['part', /hissə/i],
 ];
 
