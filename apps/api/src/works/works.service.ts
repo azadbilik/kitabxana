@@ -81,19 +81,26 @@ const INCIPIT_SOURCE = (language: Language) =>
     body: true,
     originalLang: true,
     translations: {
-      where: { language, status: 'PUBLISHED' as const },
+      // The reader's language, else Azerbaijani: a Persian rubai read on /ru with only an
+      // Azerbaijani translation opens with the Azerbaijani line
+      where: { language: { in: [...new Set([language, 'AZ_LATIN' as Language])] }, status: 'PUBLISHED' as const },
       orderBy: [{ isDefault: 'desc' as const }, { createdAt: 'asc' as const }],
-      take: 1,
       select: { body: true, language: true },
     },
   }) satisfies Prisma.WorkSelect;
 
-/** First two lines in the reader's language when a translation exists, else in the original */
+/** First two lines in the reader's language, else in Azerbaijani, else in the original */
 function withIncipit<T extends { body: string; originalLang: Language; translations: { body: string; language: Language }[] }>(
   work: T,
+  language: Language,
 ) {
   const { body, translations, ...rest } = work;
-  const tr = translations[0];
+  let tr: { body: string; language: Language } | undefined;
+  for (const lang of [language, 'AZ_LATIN' as Language]) {
+    if (work.originalLang === lang && body.trim()) break;
+    tr = translations.find((t) => t.language === lang);
+    if (tr) break;
+  }
   return {
     ...rest,
     incipit: { lines: excerpt(tr?.body ?? body, 2), lang: tr?.language ?? work.originalLang },
@@ -327,7 +334,7 @@ export class WorksService implements OnApplicationShutdown {
       });
     };
     const withIncipits = (data: object[]): Promise<object[]> =>
-      withBooks(incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0])) : data);
+      withBooks(incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0], incipitLanguage)) : data);
 
     if (query.sort === 'title' || query.sort === 'popular') {
       const ids = await this.orderedIds(where, query.sort, query.titleLang, grouped);
@@ -612,7 +619,7 @@ export class WorksService implements OnApplicationShutdown {
     return picked.flatMap((p) => {
       const row = byId.get(p.id);
       if (!row) return [];
-      const { id, collectionId, ...card } = withIncipit(row);
+      const { id, collectionId, ...card } = withIncipit(row, UI_LANGUAGE[locale] ?? 'AZ_LATIN');
       const book = collectionId ? bookOf.get(collectionId) : undefined;
       if (!book?.isWhole) return [card];
       const set = setOf.get(book.id);
@@ -720,7 +727,7 @@ export class WorksService implements OnApplicationShutdown {
     const order = new Map(ids.map((id, i) => [id, i]));
     return works
       .sort((a, b) => order.get(a.id)! - order.get(b.id)!)
-      .map(({ id: _id, ...w }) => withIncipit(w));
+      .map(({ id: _id, ...w }) => withIncipit(w, UI_LANGUAGE[locale] ?? 'AZ_LATIN'));
   }
 
   /**

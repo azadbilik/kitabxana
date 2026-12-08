@@ -164,13 +164,28 @@ const GLOSSED_FORMS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA', 'MURABBA'];
 const FORM_PLURALS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA'];
 
 /**
+ * The text a numbered poem's first line is taken from: in the page's language, else in
+ * Azerbaijani, else the original (a Persian rubai read on /ru with only an Azerbaijani
+ * translation is headed by the Azerbaijani line, not the Persian one).
+ */
+function incipitSource(work: any, locale: string): string {
+  const original = work.bodyHtml || work.body || '';
+  for (const lang of [LOCALE_LANG[locale], 'AZ_LATIN']) {
+    if (work.originalLang === lang && original.trim()) return original;
+    const tr = (work.translations ?? []).find((t: any) => t.language === lang && (t.bodyHtml || t.body));
+    if (tr) return tr.bodyHtml || tr.body;
+  }
+  return original;
+}
+
+/**
  * Poems titled only by form and number ("Qəzəl 195", "Rübai 90", "شمارهٔ ۷") are known by
  * their first line: the first hemistich becomes the heading (and the page title readers
  * search by), and the number moves to the meta strip.
  */
-function headingFor(work: any, title: { text: string; original: string | null }) {
+function headingFor(work: any, title: { text: string; original: string | null }, locale: string) {
   const numbered = work.genre === 'POEM' && (title.original || isNumberedTitle(title.text));
-  const first = numbered ? incipit(work.bodyHtml || work.body) : null;
+  const first = numbered ? incipit(incipitSource(work, locale)) : null;
   return first ? { heading: first, number: title.text } : { heading: title.text, number: null };
 }
 
@@ -226,7 +241,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const work = (await getWorkOrRedirect(slug, locale)) as any;
   const page = resolvePage((await searchParams).p, pagesOf(work)?.count ?? 1, locale, slug);
   const { titleFor } = await titleHelpers(locale);
-  const { heading, number } = headingFor(work, titleFor(localized(work, 'title', locale) ?? work.titleAz, work.form));
+  const { heading, number } = headingFor(work, titleFor(localized(work, 'title', locale) ?? work.titleAz, work.form), locale);
   const authorName = localized(work.author, 'name', locale);
   const listed = workLocales(work.originalLang, (work.translations ?? []).map((t: any) => t.language));
 
@@ -264,7 +279,7 @@ export default async function WorkPage({ params, searchParams }: Props) {
   // This chapter's stop on an Azad Bilik story map (Iskandar's journeys, Khusraw and Shirin)
   const onMap = await storyMapStop(slug, locale);
   const title = titleFor(localized(work, 'title', locale), work.form);
-  const { heading, number } = headingFor(work, title);
+  const { heading, number } = headingFor(work, title, locale);
   const authorName = localized(work.author, 'name', locale);
   const rawCollectionTitle = work.collection ? localized(work.collection, 'title', locale) : null;
   // A part of a volume of a numbered edition: Authors › author › set › volume › work
