@@ -21,7 +21,7 @@ Niyə baxışların üşüdür məni,
 Qəlbin ki, qəlbimdə qızınmaq istər.
 Nə sevgi yenidir,
 Nə nifrət yeni,
-Elə təruddüd də köhnədir, yetər!..
+Elə tərəddüd də köhnədir, yetər!..
 
 Bəlkə də adıma çox söz deyirlər,
 İstəsən inanma, istəsən inan...

@@ -22,7 +22,7 @@ Sönmüş çıraqları yandırammıram,
 Alın bu kədərin əlindən məni.
 Bir vida nəğməsi yazıb qalmışam,
 Adımı bir qəlbdən pozub qalmışam,
-Kədərin içində azıb qalmışaın,
+Kədərin içində azıb qalmışam,
 Alın bu kədərin əlindən məni.
 Hara gedirəmsə qaranlıq baxır,
 Bu qara buludlar, axır, hey axır...

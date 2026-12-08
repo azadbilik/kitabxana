@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Uçan sonalara harayı çatmaz,
 Ağ günü geyinib getdilər onlar.
-Yarpalar tökülür,
+Yarpaqlar tökülür,
 Başlayır ayaz,
 Gümüş xəncər kimi ağarır yollar,
 Ölümə bənzəyir qaralan kollar.

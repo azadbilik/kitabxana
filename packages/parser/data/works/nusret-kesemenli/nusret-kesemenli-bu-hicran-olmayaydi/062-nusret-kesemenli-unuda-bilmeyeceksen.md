@@ -28,7 +28,7 @@ Sən elə bilmə ki, qəmdən uzaqsan,
 Sən məni unuda bilməyəcəksən.
 
 Məni unutmağa inadın kimi,
-İlk sevgi ağrısı, fəryadm kimi,
+İlk sevgi ağrısı, fəryadım kimi,
 Lap öz adın kımi, soyadın kimi.
 Sən məni unuda bilməyəcəksən.
 

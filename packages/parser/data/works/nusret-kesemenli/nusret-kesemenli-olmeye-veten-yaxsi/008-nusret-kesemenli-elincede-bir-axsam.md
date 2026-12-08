@@ -18,7 +18,7 @@ Daşlar yumruq kimi düyünlənibdir,
 Bu qədər yumruğun sahibi hanı?
 Zirvələr buludlu,
 döşlər dumanlı,
-Sirli əsriərin marağı yatıb
+Sirli əsrlərin marağı yatıb
 Sandım hər qayada bır dəliqanlı
 Marığa yatıb...
 Bu yerdə kimlərin harayı qalıb?

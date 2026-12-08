@@ -23,7 +23,7 @@ Ayrılıq deyilən səndən böyükmü?
 Nə olar, Allahım, ayırma bizi.
 
 Sonradan qovuşan iki yoluq biz,
-Sevgiylə başlayan iki sonuq biz,
+Sevgiylə başlayan iki sönük biz,
 Haqqına tapınan iki quluq biz,
 Nə olar, Allahım, ayırma bizi.
 

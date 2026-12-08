@@ -15,7 +15,7 @@ status: DRAFT
 Toylarda "Yanıq Kərəmi "ni oyun
 havası kimi çalıb rəqs edirlər.
 
-Oynayın, unndun kədəri, qəmi,
+Oynayın, unudun kədəri, qəmi,
 Qönçə əlləriniz gül açır, qızlar.
 İçindən qovrulur "Yanıq Kərəmi",
 Alışıb Əslinin gileyi sızlar...

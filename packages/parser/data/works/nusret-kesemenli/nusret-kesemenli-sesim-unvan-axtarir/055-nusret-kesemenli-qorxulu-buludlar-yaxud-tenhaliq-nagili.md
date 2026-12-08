@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=206
 status: DRAFT
 ---
-Axşaının tunc üzü -
+Axşamın tunc üzü -
 heykəl sükutu,
 Göylərdə parça-parça
 qorxu buludu.
@@ -67,13 +67,13 @@ Düzəm həsrətimin
 torpağına, daşına;
 Bir çiçək də aparam
 Təbrizə,
-- Azərbaycan məktəbinin açılışma...
+- Azərbaycan məktəbinin açılışına...
 
 ***
 Bu səhər nəm düşmüşdü günəşə,
 Şehli şəfəqlər axırdı
 göy üzündən. Nəmliydi dünya
-suyu təzəcə kəsilınış arx kimi,
+suyu təzəcə kəsilmiş arx kimi,
 Kimsə nəğmə oxuyurdu
 nəmli dodaqlarıyla
 Səs də nəmliydi, nəğmə də.

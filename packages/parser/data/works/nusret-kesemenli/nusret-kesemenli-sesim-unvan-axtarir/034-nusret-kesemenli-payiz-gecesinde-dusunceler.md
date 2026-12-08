@@ -16,7 +16,7 @@ Pəncərəm önündə ağlayır külək,
 Sinəmdə uçunur, ağrıyır ürək.
 Nə yaman dolubdur göylər bu gecə,
 Subaylar, tənhalar neylər bu gecə?..
-Aldanıb atılımş bir gözəl kimi
+Aldanıb atılmış bir gözəl kimi
 Necə için-için hıçqırır külək.
 Budaqda titrəyən son xəzəl kimi
 Elə bil ümiddən asılıb ürək...
@@ -47,7 +47,7 @@ Göz yaşı tökəcək sanki indicə...
 Küləyə qoşulub gedən payızın
 Qəlbimdə isti bir yuvası qalır.
 Qoşulub payıza uçan bir qızın
-Başımda bir sevda lıavası qalır.
+Başımda bir sevda havası qalır.
 Pəncərəm önündə payız qəmlidir,
 Hardasa boylanıb ötən payıza
 Pəncərə dalında bir qız qəmlidir,

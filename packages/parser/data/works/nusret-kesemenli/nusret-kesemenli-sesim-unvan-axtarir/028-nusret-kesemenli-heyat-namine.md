@@ -25,7 +25,7 @@ qaraltmaq istəyirəm.
 
 Bir gün yatırda bilsəydim bəşəri,
 Yetişmiş və yetişməmiş bombaları
-Dərərdım.
+Dərərdim.
 Səhər Körpə satlığıyla
 oyanan cahana
 Bir səbət

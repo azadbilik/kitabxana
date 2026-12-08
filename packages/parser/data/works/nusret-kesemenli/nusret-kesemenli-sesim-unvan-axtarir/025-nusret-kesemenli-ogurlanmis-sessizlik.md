@@ -51,7 +51,7 @@ külünglərin üstünə.
 Qoşulub Çarliyə gülürdülər
 Dirilərin acizliyinə,
 Qoşulmuşdular Çarlinin
-Usyankar sessızliyınə...
+Üsyankar səssizliyinə...
 Soyuq daşlardan
 Heyrət boylanırdı,
 Çuxuru qalmış gözlərdə

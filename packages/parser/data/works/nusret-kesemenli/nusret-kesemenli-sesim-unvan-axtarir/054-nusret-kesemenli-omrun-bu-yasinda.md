@@ -16,7 +16,7 @@ status: DRAFT
 Bir daşla çilikləmək istəyirəm
 Pəncərə şüşələrinə
 tül kimi çəkilmiş
-tənbəl yuxuları. Gecədon qorxan uşaq
+tənbəl yuxuları. Gecədən qorxan uşaq
 gözünün heyrəti kimi
 açılmaq istəyirəm
 bu dünyaya.
@@ -37,7 +37,7 @@ Olmasın bir qutu...
 Ömrün bu yaşında
 Nə cavan,
 Nə qoca kimi qocasan.
-Elə bıl yol ayrıcındasan,
+Elə bil yol ayrıcındasan,
 Bilmirsən hansı tərəfə qaçasan...
 
 Dekabr, 95.

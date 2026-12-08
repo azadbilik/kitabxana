@@ -37,7 +37,7 @@ Qanıyla rəngləyib bayrağını o.
 Qəzəbi, nifrəti qurğuşun olub
 Dağıdıb əsarət dayağını o...
 
-Bəli, gönməmişəm o sərt illəri,
+Bəli, görməmişəm o sərt illəri,
 Qəlbimdə yaşayır adsız itənlər.
 Alqış tək götürsün bu sətirləri
 Canını xalq üçün qurban edənlər.

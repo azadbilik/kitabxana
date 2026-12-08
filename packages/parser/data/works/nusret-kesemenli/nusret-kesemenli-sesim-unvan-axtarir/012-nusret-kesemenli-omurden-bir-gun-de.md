@@ -35,8 +35,8 @@ Bir xəstə bildi ki, mütləq öləcək,
 Deməli, möcüzə uman azaldı.
 
 Ömürdən bir gün də keçdi beləcə;
-Qəbristan youna təzə iz düşdü.
-Bir ana bətninin qaranliğından
+Qəbristan yoluna təzə iz düşdü.
+Bir ana bətninin qaranlığından
 Çarpayı üstunə bir gündüz düşdü.
 
 Ömürdən bir gün de keçdi beləcə;

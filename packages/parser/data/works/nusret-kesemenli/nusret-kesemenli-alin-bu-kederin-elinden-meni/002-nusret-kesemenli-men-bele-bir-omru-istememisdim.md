@@ -27,7 +27,7 @@ Yaxşıdan çox pisi gördüm.
 Suya düşmüş pambıq kimi
 Su çəkib ağırlaşdı dərdim. Bəlkə də dünyaya
 bir anlıq baxmağa gəlmişdim,
-Kimnisə tələsinə ilişdim.
+Kiminsə tələsinə ilişdim.
 Allahım, axı, mən
 Belə bir həyatı
 İstəməmişdim.

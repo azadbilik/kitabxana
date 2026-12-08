@@ -37,7 +37,7 @@ Körpələr də çəkər qeyrəti burda!
 Yaralı köksündən qızıl qan deyə,
 Yəhərə tökülər "Heyratı" burda!..
 
-Qılnclar, nizələr yazar daşını,
+Qılınclar, nizələr yazar daşını,
 Yarımçıq ömürlər isidər yeri.
 Cəngi çalındımı,
 cəngi dindimi

@@ -30,7 +30,7 @@ Fikirli adamlar ovuna çıxar...
 Dağların ürəyi sözlə dolanda
 Zirvələr görünmür
 
-Burunur çənə.
+Bürünür çənə.
 Nədənsə
 Gün batıb, axşam olanda
 Bu dünya fikirli görünür mənə.
@@ -49,7 +49,7 @@ Sısqa bulağına ümman deyənlər
 Çəkir firavanlıq,
 Şahlıq fikrini. Bilmir ki,
 cığırda iməkləyənlər
-Yıxılır naşı bir kəndırbaz kimi. Ayıb...
+Yıxılır naşı bir kəndirbaz kimi. Ayıb...
 Axa-axa durulub sular,
 Ətəklər sellərin,
 Zirvə qarındır.

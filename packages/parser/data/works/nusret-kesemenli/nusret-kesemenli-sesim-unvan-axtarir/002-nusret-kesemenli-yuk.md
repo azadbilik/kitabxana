@@ -19,7 +19,7 @@ Adam torpağa yükdür.
 
 Sevinci kürünübsə,
 Sirləri görünübsə,
-Kədorə bürünübsə
+Kədərə bürünübsə
 Hər şey otağa yükdür.
 
 Nura dönər daş, divar,

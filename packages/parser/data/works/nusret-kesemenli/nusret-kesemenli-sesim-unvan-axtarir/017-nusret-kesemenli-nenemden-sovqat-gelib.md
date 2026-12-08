@@ -29,7 +29,7 @@ Gözündən yayınıb bir şey qaldımı?
 Sənə qurban olum, nənə, ay nənə!..
 
 Hələ nar kolları çiçək açmayıb
-Keçən payızındi bilirəm, bu nar.
+Keçən payızındı bilirəm, bu nar.
 Bir büküm xatirə kövrəkliyidi
 Götürsəm əlimə, ovcumda sınar.
 
@@ -37,8 +37,8 @@ Naxışlı corabın ilmələrində
 Tanış dağlar gəlib, dərə-düz gəlib,
 Ətri necə xoşdur meyvələrin də
 Sandım bir bağlama sovqat deyil bu
-Heyrətdə saxlayıb əfsanələrı,
--Gorusə nənəmlə kəndimiz gəlib.
+Heyrətdə saxlayıb əfsanələri,
+-Görüşə nənəmlə kəndimiz gəlib.
 
 Çinarlar ucalıq gətirib mənə,
 Yarpaq yaşılına yollar açıqdır.

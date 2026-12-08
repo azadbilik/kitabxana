@@ -188,7 +188,7 @@ Cöngə gözüm bəyənməzsən,
 Gözü göyçək qızların
 Canını çox almışam...
 Ağsaqqal, qarasaqqal
-İgidlərnı dizlərin
+İgidlərin dizlərin
 yerə vurub
 Canını çox almışam...
 Nə öyünərdin, Dəli Domrul,
@@ -202,7 +202,7 @@ Canını verərmisən?
 Göy gurlayır, şimşək çaxır,
 
 Əzrail gah yox olur,
-Sağaan batıb, soldan çıxır,
+Sağdan batıb, soldan çıxır,
 Yerdən səs gəlir,
 Özü göylərdən baxır.
 Dəli Domrul qılıncını
@@ -252,7 +252,7 @@ Sabah bir can gətirrəm.
 Can olmasa, Əzrail,
 Mən öz canımı verrəm...
 Əzrail Sabah gecdir,
-möhlətın
+möhlətin
 Bu axşama qədərdir.
 Kimsə can verməyəcək
 Bu ümidin hədərdir.
@@ -331,7 +331,7 @@ Verə bümərəm, oğul...
 Dünya şirin, can əziz,
 Kim verər öz canını?
 
-Dəll Domrul
+Dəli Domrul
 
 Eşit sözüm, Əzrail,
 Yad qızdan halalım var, iki körpə balam var.

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Əgər sağ qalsaq,
 20 il sonra rastlaşsaq,
-Sənin üzündə ülərin lal xəritəsi,
+Sənin üzündə illərin lal xəritəsi,
 Mənim üzümdə buna bənzər bir şey olacaq.
 İki beli bükük qoca
 Söykənib ağaca
@@ -53,7 +53,7 @@ Hərdən ekranda
 Öpüşəcək baxışlarımız,
 Gözlərimizdə göllənəcək
 xatirə yağışlarımız.
-Heç büməyəcəyik yuxu
+Heç bilməyəcəyik yuxu
 nə vaxt bizi aparıb, Xidmətçinin səsinə oyanacağıq: -
 Durun, kino çoxdan qurtarıb...
 

@@ -44,7 +44,7 @@ Ucalt haqqın səsini,
 De sozünu, saxlama,
 Ağlama, Təbrizim, ağlama.
 
-Bəlkə bonövşəmizi
+Bəlkə bənövşəmizi
 Bu nisgil, həsrət əyir?
 Araza körpü üçün
 Torpaq oğul istəyir,

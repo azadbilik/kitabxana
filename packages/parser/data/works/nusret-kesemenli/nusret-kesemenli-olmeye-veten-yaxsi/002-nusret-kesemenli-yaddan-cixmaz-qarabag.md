@@ -91,7 +91,7 @@ Son dəfə qanıyla isidə bildi...
 Geriyə qayıdır,
 qoşun geriyə.
 Yorğun əsgərlərin öz dərdi-səri.
-Onlar gəlmişdilər diz çokdürməyə,
+Onlar gəlmişdilər diz çökdürməyə,
 Sürünə-sürünə dönürlər geri.
 Götürən də yoxdur yaralıları,
 Yollar insan-insan yarpaqlayırlar.
@@ -100,7 +100,7 @@ Atlar dırnağıyla torpaqlayırlar.
 
 Yanır,
 Tüstülənir Şuşa qalası,
-Yumruqtək stxılıb yaralı daşlar.
+Yumruqtək sıxılıb yaralı daşlar.
 Dərədə quzğuna, quşa qalası
 Daşlardan çox olar kəsilən başlar...
 
@@ -176,7 +176,7 @@ Sellərin qabağında
 Nə durar, nə tab edər?
 Döyüşkəndir xalqımız,
 Gücü var, qüdrəti var,
-Dosta məbəbbəti var,
+Dosta məhəbbəti var,
 Düşmənə nifrəti var.
 Lazım gəlsə sabah da
 Döyüşəcəklər onlar
@@ -200,7 +200,7 @@ Birliyin qüdrətinə
 İnandırmaq gərəkdir
 Qonşu xanlıqları da.
 
-Belu getsə arada
+Belə getsə arada
 Xalqın qanı axacaq.
 Bir gün o qamçı şimşək
 Bakıda da çaxacaq,
@@ -368,7 +368,7 @@ Bu sehrdi, ya nədi?
 Uzaqlaşdıqca qala
 Həsrəti böyüyürdü:
 
-Əzızınəm, qara bağ,
+Əzizinəm, qara bağ,
 Qara tale, qara baxt.
 Cənnətə getsəm, yenə
 Yaddan çıxmaz, Qarabağ!
@@ -455,7 +455,7 @@ Küləyin sirdaşım olacaq.
 Qərib eldə quru daşın
 Bacım, qardaşım olacaq.
 
-Urəyımı verim sənə,
+Ürəyimi verim sənə,
 Bir daşını qoy sinəmə.
 Sına sədaqətdə məni,
 Qəriblikdə gol sınama.
@@ -531,7 +531,7 @@ Mən, sabah öləcək bir qız,
 Açılma, sabah, açılma.
 
 Kim deyir bu qəm uyudu.
-Hicran bir dərin quyndu,
+Hicran bir dərin quyudu,
 Sabah mənim qəm toyumdu,
 Açılma, sabah, açılma...
 
@@ -552,7 +552,7 @@ Ləngər vurur,
 elə hey fırlanır ev.
 Göylərin ağırlığı
 sanki üstünə düşür.
-Uzaq üfuqlərdəki
+Uzaq üfüqlərdəki
 Günəş kimi batır o.
 Coşqun bir dənizdədir,
 Sahilə çıxmaq üçün
@@ -647,7 +647,7 @@ Mən də gözəl qız idim.
 
 Əsir gətirilmişəm.
 Yuvasından ayrılmış,
-Qəfəsə düşmüş quşara.
+Qəfəsə düşmüş quşlara.
 Ömrümü bu saraylar,
 Çürüdüb mənim, qızım.
 Neçə zülmə dözmüşəm,
@@ -751,7 +751,7 @@ Bir günahım var isə
 Bir də ki, mən xanımam,
 nə qulam, nə də nökər,
 Mənim libasxanaya
-ərkinı çatmırmı məgər?!
+ərkini çatmırmı məgər?!
 İki od arasında
 qalmışdı Fətəli şah,
 Anasının donunda
@@ -888,7 +888,7 @@ Uç get burdan barı, bülbül,
 Bir dürr idim, düşüb itdim,
 Ağlayıb nəğmələr ötdüm.
 Bu torpaqda nə mən bitdim,
-Nəvəfab "Xarı bülbül"!..
+Nəvvab "Xarı bülbül"!..
 
 ***
 

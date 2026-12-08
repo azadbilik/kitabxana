@@ -25,7 +25,7 @@ Hökmlər zamanın,
 Arzular mənim,
 Hələ bu dünyayla işim var mənim...
 Görən hansı fürsət çıxdı əlimdən,
-Taleyim bəs hansı qısmətə tuşdu?!
+Taleyim bəs hansı qismətə tuşdu?!
 Tarixin saralmış vərəqlərindən
 Kimlər ad qazandı,
 Hansı ad uçdu?!

@@ -63,6 +63,6 @@ Boylanma fağır-fağır.
 İndi nəmli balışa
 Söykəyibsən üzünü,
 -Görürsənmi, hələ də
-İsti yağışlaryağır...
+İsti yağışlar yağır...
 
 May, 1977

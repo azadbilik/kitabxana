@@ -27,7 +27,7 @@ Mənim qəlbim, sənin qəlbin deyil ki.
 Sən gülüşçün yaranıbsan, inləmə,
 Mənim qəlbim, sənin qəlbin deyil ki.
 
-Sən qaraltdın, mən ağartdım saçlraı,
+Sən qaraltdın, mən ağartdım saçları,
 Mənim saçım, sənin saçın deyil ki.
 Eşidənlər bağışlayar suçumu,
 Mənim suçum, sənin suçun deyil ki.

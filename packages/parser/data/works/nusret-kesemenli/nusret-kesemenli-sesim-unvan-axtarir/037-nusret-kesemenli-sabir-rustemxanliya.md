@@ -18,7 +18,7 @@ Axır pərişan-pərişan.
 "Vətən" deyib bundan çoxu
 Baxır pərişan-pərişan.
 
-O küləynı dadı yoxdu,
+O küləyin dadı yoxdu,
 O buludun adı yoxdu,
 Şimşəyinin odu yoxdu,
 Çaxır pərişan-pərişan.
@@ -36,4 +36,4 @@ Sıxır pərişan-pərişan.
 Qoyur çəmənə izini,
 Bulud alır dost üzünü,
 O taydan qəmli gözünü
-Yığır pyrişan-pərişan...
+Yığır pərişan-pərişan...

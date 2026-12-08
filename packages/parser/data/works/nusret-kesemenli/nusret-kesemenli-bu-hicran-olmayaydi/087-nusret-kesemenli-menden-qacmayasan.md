@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=132
 status: DRAFT
 ---
-Umıdımsən sən mənim,
+Ümidimsən sən mənim,
 Buludunam mən sənin,
 Elə örtmüşəm səni
 Şəfəqini özgəyə

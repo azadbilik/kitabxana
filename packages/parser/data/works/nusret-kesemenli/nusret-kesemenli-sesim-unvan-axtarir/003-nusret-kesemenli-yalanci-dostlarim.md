@@ -24,7 +24,7 @@ Yalançı dostlarım, nə deyim sizə?
 
 Güdaza nə qədər mərdi verdiniz,
 Sevinc istəyirdim, dərdi verdiniz.
-Mənə dərd çəkilıniş sərgi verdiniz,
+Mənə dərd çəkilmiş sərgi verdiniz,
 Yalançı dostlarım, nə deyim sizə?
 
 Mələk görkəmində nadan oldunuz,
@@ -34,7 +34,7 @@ Yalançı dostlarım, nə deyim sizə?
 
 Bir meyvə vermədi bar ağacınız,
 Yağdırdı üstümə qar ağacınız.
-Mənimçün hazırmış dar ağacnnz,
+Mənimçün hazırmış dar ağacınız,
 Yalançı dostlarım, nə deyim sizə?
 
 İyun, 1997

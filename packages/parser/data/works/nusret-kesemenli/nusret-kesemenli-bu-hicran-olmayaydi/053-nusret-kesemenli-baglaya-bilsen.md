@@ -30,7 +30,7 @@ Bağla güllərimi, bağlaya bilsən.
 Gün gələr, inadım hey yorar səni,
 Həsrət mənim kimi soldurar səni,
 Kor olsam əllərim axtarar səni
-Bağla əllərimi, bağlaya bilson.
+Bağla əllərimi, bağlaya bilsən.
 
 Sevgisiz bir ürək, evsiz yetimdi.
 Sənsiz yaşamağım, mənə çətindi,

@@ -25,7 +25,7 @@ Hələ də sevirəm, sevirəm səni.
 Gedişin nə yaman ağırmış, ağır,
 Qulağım səsdədir, adımı çağır,
 Üstümə qəm dolu yağışlar yağır,
-Hələ də sevirəm, sevirərn səni.
+Hələ də sevirəm, sevirəm səni.
 
 Gözlərim yoldadır, qulağım səsdə,
 Ümidim çırpınır bir daş qəfəsdə,

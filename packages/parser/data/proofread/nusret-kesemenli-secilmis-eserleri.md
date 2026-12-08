@@ -114,7 +114,7 @@ Son dəfə qanıyla isidə bildi...
 Geriyə qayıdır,
 qoşun geriyə.
 Yorğun əsgərlərin öz dərdi-səri.
-Onlar gəlmişdilər diz çokdürməyə,
+Onlar gəlmişdilər diz çökdürməyə,
 Sürünə-sürünə dönürlər geri.
 Götürən də yoxdur yaralıları,
 Yollar insan-insan yarpaqlayırlar.
@@ -123,7 +123,7 @@ Atlar dırnağıyla torpaqlayırlar.
 
 Yanır,
 Tüstülənir Şuşa qalası,
-Yumruqtək stxılıb yaralı daşlar.
+Yumruqtək sıxılıb yaralı daşlar.
 Dərədə quzğuna, quşa qalası
 Daşlardan çox olar kəsilən başlar...
 
@@ -203,7 +203,7 @@ Sellərin qabağında
 Nə durar, nə tab edər?
 Döyüşkəndir xalqımız,
 Gücü var, qüdrəti var,
-Dosta məbəbbəti var,
+Dosta məhəbbəti var,
 Düşmənə nifrəti var.
 Lazım gəlsə sabah da
 Döyüşəcəklər onlar
@@ -229,7 +229,7 @@ Qonşu xanlıqları da.
 
 @@ 017
 
-Belu getsə arada
+Belə getsə arada
 Xalqın qanı axacaq.
 Bir gün o qamçı şimşək
 Bakıda da çaxacaq,
@@ -405,7 +405,7 @@ Bu sehrdi, ya nədi?
 Uzaqlaşdıqca qala
 Həsrəti böyüyürdü:
 
-Əzızınəm, qara bağ,
+Əzizinəm, qara bağ,
 Qara tale, qara baxt.
 Cənnətə getsəm, yenə
 Yaddan çıxmaz, Qarabağ!
@@ -496,7 +496,7 @@ Küləyin sirdaşım olacaq.
 Qərib eldə quru daşın
 Bacım, qardaşım olacaq.
 
-Urəyımı verim sənə,
+Ürəyimi verim sənə,
 Bir daşını qoy sinəmə.
 Sına sədaqətdə məni,
 Qəriblikdə gol sınama.
@@ -576,7 +576,7 @@ Mən, sabah öləcək bir qız,
 Açılma, sabah, açılma.
 
 Kim deyir bu qəm uyudu.
-Hicran bir dərin quyndu,
+Hicran bir dərin quyudu,
 Sabah mənim qəm toyumdu,
 Açılma, sabah, açılma...
 
@@ -599,7 +599,7 @@ Ləngər vurur,
 elə hey fırlanır ev.
 Göylərin ağırlığı
 sanki üstünə düşür.
-Uzaq üfuqlərdəki
+Uzaq üfüqlərdəki
 Günəş kimi batır o.
 Coşqun bir dənizdədir,
 Sahilə çıxmaq üçün
@@ -700,7 +700,7 @@ Mən də gözəl qız idim.
 
 Əsir gətirilmişəm.
 Yuvasından ayrılmış,
-Qəfəsə düşmüş quşara.
+Qəfəsə düşmüş quşlara.
 Ömrümü bu saraylar,
 Çürüdüb mənim, qızım.
 Neçə zülmə dözmüşəm,
@@ -808,7 +808,7 @@ Bir günahım var isə
 Bir də ki, mən xanımam,
 nə qulam, nə də nökər,
 Mənim libasxanaya
-ərkinı çatmırmı məgər?!
+ərkini çatmırmı məgər?!
 İki od arasında
 qalmışdı Fətəli şah,
 Anasının donunda
@@ -953,7 +953,7 @@ Uç get burdan barı, bülbül,
 Bir dürr idim, düşüb itdim,
 Ağlayıb nəğmələr ötdüm.
 Bu torpaqda nə mən bitdim,
-Nəvəfab "Xarı bülbül"!..
+Nəvvab "Xarı bülbül"!..
 
 ***
 
@@ -1092,7 +1092,7 @@ Ağlama, ağlama, İsa bulağı.
 Bu dərdi qəlbimdə mən saxlayaram,
 Qara saçlarımda dən saxlayaram,
 Sənin əvəzinə mən ağlayaram,
-Ağlaına, ağlama, İsa bulağı.
+Ağlama, ağlama, İsa bulağı.
 
 Sən könül nəğməmsən, Şuşam baş tacım,
 Səndə yuyulacaq hər ağrım, acım.
@@ -1127,7 +1127,7 @@ Cəbhəyə yazmışdı öz adını o.
 
 Bakı neçə-neçə cəbhə yarırdı;
 Yolu irəliydi,
-yalnız irəü.
+yalnız irəli.
 Bir əli torpaqdan neft çıxarırdı,
 Bir əli cəbhədə yanırdı, bəli!
 
@@ -1210,7 +1210,7 @@ Oktyabr, 1978
 
 # Sərsəng lövhələri
 
-Bu yerdə könüllər bir ilk bäharlı,
+Bu yerdə könüllər bir ilk baharlı,
 Günəş təbəssümlə duman dağılar.
 Bu yerdə insanlar dağdan vüqarlı,
 Tilsimi qırılmış qaladı dağlar.
@@ -1225,7 +1225,7 @@ Donmuşam yerimdə, dilim bağlıdır.
 Elə nəğməlidir, elə sözlüdür,
 Bildim ki, Tərtər də qarabağlıdır.
 
-Qaışımdan bir igid keçdi vüqarla,
+Qarşımdan bir igid keçdi vüqarla,
 Dağlardan ayrılmış qayadı, sanki.
 Dayandı zirvədə o iftixarla
 Əlini göylorə dayadı, sanki.
@@ -1271,7 +1271,7 @@ Daşlar yumruq kimi düyünlənibdir,
 Bu qədər yumruğun sahibi hanı?
 Zirvələr buludlu,
 döşlər dumanlı,
-Sirli əsriərin marağı yatıb
+Sirli əsrlərin marağı yatıb
 Sandım hər qayada bır dəliqanlı
 Marığa yatıb...
 Bu yerdə kimlərin harayı qalıb?
@@ -1347,7 +1347,7 @@ Ucalt haqqın səsini,
 De sozünu, saxlama,
 Ağlama, Təbrizim, ağlama.
 
-Bəlkə bonövşəmizi
+Bəlkə bənövşəmizi
 Bu nisgil, həsrət əyir?
 Araza körpü üçün
 Torpaq oğul istəyir,
@@ -1501,7 +1501,7 @@ Heyf o qanadlara,
 Gərək bu böyüklüklə
 dözəydilər şaxtaya,
 girəydilər odlara.
-Vətəndə öloydilər,
+Vətəndə öləydilər,
 Vətəndə qalaydılar.
 Bir bahar ömrü üçün
 nə ağlayıb, sızlayıb,
@@ -1599,7 +1599,7 @@ Sən dəniz qoynuna tullanmış çiçək,
 Saxta məhəbbətin, saxta sənədtək
 Nə vaxtsa üstündə tutulacaqdır...
 
-Yollarlək döşənib ayaqlarına
+Yollartək döşənib ayaqlarına
 Sənə yalvarımmı?..
 Bu mümkün deyil.
 Qoymaram qəlbimtək vüqarım sına
@@ -1687,7 +1687,7 @@ Niyə baxışların üşüdür məni,
 Qəlbin ki, qəlbimdə qızınmaq istər.
 Nə sevgi yenidir,
 Nə nifrət yeni,
-Elə təruddüd də köhnədir, yetər!..
+Elə tərəddüd də köhnədir, yetər!..
 
 Bəlkə də adıma çox söz deyirlər,
 İstəsən inanma, istəsən inan...
@@ -2017,7 +2017,7 @@ getdi aradan,
 Baxıram üzünə
 hirsli anadan
 Təbəssüm gözləyən uşaqlar kimi...
-Hələ paslamnayıb xatirələr də,
+Hələ paslanmayıb xatirələr də,
 Hələ qəlbimizdə isti var bir az.
 Bir nəğmə səslənir hey pərdə-pərdə:
 "Getdi... o günlərə daha gün çatmaz!"
@@ -2095,7 +2095,7 @@ Hərəmiz bu yolun birinə düşdük!..
 
 # İnana bilmirsən
 
-Bayaq nüğmə idi suların səsi,
+Bayaq nəğmə idi suların səsi,
 İndi hər dalğadan bir qorxu baxır.
 Dənizin elə bil donub nəfəsi,
 Dənizə soyumuş ulduzlar axır...
@@ -2117,12 +2117,12 @@ Yenə də demirəm ümid üzülüb.
 Titrək dodaqların gömgöy kəsilib,
 Bir bax,
 sahilədək doludur dəniz,
-Göz yaşın dənizi dasıra bilər.
+Göz yaşın dənizi daşıra bilər.
 Deyirsən dalğadan ümid gözləmə,
 Dalğalar qayığı aşıra bilər...
 Yamanca oynadıq bu odla, suyla,
 Bu gizli oyuna adətimiz yox.
-Sahilə uzanan Ay cığirıyla
+Sahilə uzanan Ay cığırıyla
 Piyada getməyə taqətimiz yox...
 
 @@ 068
@@ -2168,7 +2168,7 @@ Sənindir,
 
 Mənimdir,
 səadətindir,
-İnana bümirsən bu səadətə
+İnana bilmirsən bu səadətə
 Deyirsən:
 sahilə çıxmaq çətindir...
 
@@ -2229,7 +2229,7 @@ Boylanma fağır-fağır.
 İndi nəmli balışa
 Söykəyibsən üzünü,
 -Görürsənmi, hələ də
-İsti yağışlaryağır...
+İsti yağışlar yağır...
 
 May, 1977
 
@@ -2489,7 +2489,7 @@ Birində vüsaldır,
 Birində həsrət...
 Sən ver əllərini bir dəstə gültək
 Götürüb dünyanı gəzəcəyəm mən,
-Vədə ver, vədə ver sabalı görüşək.
+Vədə ver, vədə ver sabahı görüşək.
 İşıqlar söndümü,
 Gecə keçdimi
 Çıxıb qaranlıqdan bir günəş kimi
@@ -2531,7 +2531,7 @@ Yox, yox!
 Varlı olmaq eyib deyil ki,
 Bilirəm, pulunuz hesaba gəlməz.
 Səni istəyimcə sevməsəm, bil ki,
-Atan əmr verib sevdırə bilməz.
+Atan əmr verib sevdirə bilməz.
 
 Ayrılaq,
 unudaq kədəri, yası,
@@ -2597,7 +2597,7 @@ Demək, bulud kimi təzədən dolur,
 Sonuncu şöləsi titrəyən şamdan
 Ayrı bir şamı da yandırmaq olur.
 
-Sən demə, tozədən sevmək olarmış,
+Sən demə, təzədən sevmək olarmış,
 Köhnə yaraları vaxt, zaman silir,
 
 @@ 080
@@ -2665,7 +2665,7 @@ Biz axşamı gözləmişik həmişə...
 
 Yuxu gördük...
 gah qorxulu, gah da şən,
-Boğdu bizi tərədüdlər axarı.
+Boğdu bizi tərəddüdlər axarı.
 Yuxularda əllər gördük birləşən,
 Ha yozduqsa hicran oldu axırı...
 
@@ -2695,7 +2695,7 @@ Mənim qəlbim, sənin qəlbin deyil ki.
 Sən gülüşçün yaranıbsan, inləmə,
 Mənim qəlbim, sənin qəlbin deyil ki.
 
-Sən qaraltdın, mən ağartdım saçlraı,
+Sən qaraltdın, mən ağartdım saçları,
 Mənim saçım, sənin saçın deyil ki.
 Eşidənlər bağışlayar suçumu,
 Mənim suçum, sənin suçun deyil ki.
@@ -2952,7 +2952,7 @@ Bəlkə bu dünyaya gəlmişik, gülüm,
 Artıraq dünyaya həsrətini biz.
 
 Tənə də, giley də daha əbəsdir,
-Bu sirli royadan ayılaq gərək.
+Bu sirli röyadan ayılaq gərək.
 Ya sən gecikmisən, ya mən
 tələsdim,
 İndi sevə-sevə ayrılaq gərək.
@@ -3093,7 +3093,7 @@ Bu dərdi sən böləmməzsən,
 İstəsən də siləmməzsən
 Mənim bu göz yaşlarımı.
 
-Könül yorğun, yollar çəttin,
+Könül yorğun, yollar çətin,
 Nələr etdi qəbahətin?
 Dəyməz sənin məhəbbətin
 Mənim bu goz yaşlarıma...
@@ -3165,7 +3165,7 @@ Nə olar, Allahım, ayırma bizi.
 @@ 094
 
 Sonradan qovuşan iki yoluq biz,
-Sevgiylə başlayan iki sonuq biz,
+Sevgiylə başlayan iki sönük biz,
 Haqqına tapınan iki quluq biz,
 Nə olar, Allahım, ayırma bizi.
 
@@ -3258,7 +3258,7 @@ May, 1996
 
 Nə yazsam sevgidən yazır
 Qələm, sənin xatirinə.
-Hicrandan boynu bukulu
+Hicrandan boynu bükülü
 Mənəm, sənin xatirinə.
 
 Yolumu duman bağlasa,
@@ -3304,7 +3304,7 @@ Sənə istəyimi böldü bu sevda.
 
 Yanvar, 1997
 
-# Oldurmə məni
+# Öldürmə məni
 
 Canı sən vermədin, sən də alasan,
 Ümid ver yaşayım, öldürmə məni.
@@ -3499,7 +3499,7 @@ Noyabr, 1997
 
 # Sağ əliniz sevənlərin başına
 
-Cilçıraqla bəzənibdi toyunuz,
+Çilçıraqla bəzənibdi toyunuz,
 Nur çilənib torpağına, daşına.
 Bir quyudan alınıbdı suyunuz,
 Sağ əliniz sevənlərin başına,
@@ -3608,7 +3608,7 @@ Bağla güllərimi, bağlaya bilsən.
 Gün gələr, inadım hey yorar səni,
 Həsrət mənim kimi soldurar səni,
 Kor olsam əllərim axtarar səni
-Bağla əllərimi, bağlaya bilson.
+Bağla əllərimi, bağlaya bilsən.
 
 Sevgisiz bir ürək, evsiz yetimdi.
 Sənsiz yaşamağım, mənə çətindi,
@@ -3758,8 +3758,8 @@ Göz yaşına mən məhəbbət demirəm.
 
 Məhəbbəti ömür kimi itirdik,
 Gül yerində tikan kolu bitirdik.
-Bir fürsəti ikimiz də otürdük,
-Dönüşüne mən məhəbbət demirəm.
+Bir fürsəti ikimiz də ötürdük,
+Dönüşünə mən məhəbbət demirəm.
 
 @@ 109
 
@@ -3828,7 +3828,7 @@ Gözümə bir eynək taxıb ağlasam.
 Üzümü ovcuma sıxıb ağlasam
 Mənim göz yaşımı görməyəcəksən.
 
-Sən elə bilimə ki, qəmdən uzaqsan,
+Sən elə bilmə ki, qəmdən uzaqsan,
 Bir yağış altında sönən ocaqsan,
 Üzümə baxmağa utanacaqsan,
 Mənim göz yaşımı görməyəcəksən.
@@ -3861,7 +3861,7 @@ Bəlkə bu təsadüf məhəbbət oldu.
 
 Ötəri tanışlıq bir adət deyil,
 Elə hər sevgi də səadət deyil,
-Bilirəm hər görüş məbəbbət deyil,
+Bilirəm hər görüş məhəbbət deyil,
 Bəlkə bu təsadüf məhəbbət oldu.
 
 İyun, 1998
@@ -3886,7 +3886,7 @@ Sən məni unuda bilməyəcəksən.
 @@ 112
 
 Məni unutmağa inadın kimi,
-İlk sevgi ağrısı, fəryadm kimi,
+İlk sevgi ağrısı, fəryadım kimi,
 Lap öz adın kımi, soyadın kimi.
 Sən məni unuda bilməyəcəksən.
 
@@ -3988,7 +3988,7 @@ Noyabr, 1995
 
 Daşı, divarı soyuq,
 Bir həsrət qalasısan.
-Sən sevglim deyilsən,
+Sən sevgilim deyilsən,
 Başımın bəlasısan...
 
 Sən məhəbbət oğrusu,
@@ -4069,7 +4069,7 @@ Sənə də qar yağarmış.
 
 Günlərin rəngi solub,
 Axı, nələr solmayıb?
-Kimə güvənım indi,
+Kimə güvənim indi,
 Güvənc yerim qalmayıb.
 Məni gözdən qoymayan,
 İndi gendən baxarmış.
@@ -4125,7 +4125,7 @@ Gah aşkar ağladım, gah da ki gizli,
 Yerini boş görüb, bir mələküzlü
 Sevgiylə üzümə baxanda qayıt!
 
-Uyma, hər nadannın sözünə, uyma,
+Uyma, hər nadanın sözünə, uyma,
 Apar ürəyimi kəs qıyma-qıyma.
 
 @@ 118
@@ -4178,7 +4178,7 @@ Dəniztək kükrəyib, çay kimi axdım,
 Mənimlə qalacaq bu qara bəxtim,
 Bəxtimi apara bilməyəcəksən.
 
-Günahın qarşma çıxacaq sənin,
+Günahın qarşına çıxacaq sənin,
 Tənhalıq qəlbini sıxacaq sənin,
 Ahım yandıracaq yaxacaq səni,
 Ahımı apara bilməyəcəksən.
@@ -4203,7 +4203,7 @@ yuva tikməyindən,
 Yetim bir uşağın
 bir parça çörək üçün gəlib-gedənə
 boyun bükməyindən,
-Hind fılmlərinə baxıb
+Hind filmlərinə baxıb
 ağlayan cavanlardan,
 Soyuq qış gecəsində tənhalıqdan
 aya üz tutub ulayan yalquzaqdan.
@@ -4405,7 +4405,7 @@ Uçulub gözəllik dediyin o taxt,
 Səni gör bir hara aparır illər,
 Geriyə qayıtmaq ümidsiz yoldu,
 Yaxın sirdaşların uçub getdilər,
-Kiçik bacıların rəfıqən oldu...
+Kiçik bacıların rəfiqən oldu...
 
 @@ 125
 
@@ -4461,7 +4461,7 @@ Uralanmış tağlar düşsə neyləyim?
 # Görürdüm bu günü
 
 ...Bu da sonuncu gün, sonuncu vida,
-Bu da ayrılığm sonuncu tini.
+Bu da ayrılığın sonuncu tini.
 Quzum, hər görüşün son ucu vida,
 Görürdüm bu günü,
 Səninlə görüşün birinci günü...
@@ -4516,7 +4516,7 @@ Daşa dəymədin ki, daşı söyəsən,
 De, kimlər tərpətdi səni yerindən,
 Bundan sonrasını düşün dərindən,
 Qəlbimin əlçatmaz zirvələrindən
-Özün yıxılıbsan, dur, alagozlüm...
+Özün yıxılıbsan, dur, alagözlüm...
 
 Taleyin qədərlə görüşdü sənin,
 Gördüyün yuxular qarışdı sənin.
@@ -4537,13 +4537,13 @@ Taleyin çürümüş yelləncəyindən
 
 --------------------------------------
 Gözlədiyin sevinc gələcək hardan,
-San bir sim kimi qirıldın tardan,
+San bir sim kimi qırıldın tardan,
 Səadətə tərəf gedən qatardan
 
 Özün yıxılıbsan, dur, alagözlüm...
 Külək sovuran kül gözü örtmür ki,
 Yanından saymazca yüzü ötür ki,
-Özün yıxılıbsan, dur, alagozlüm.
+Özün yıxılıbsan, dur, alagözlüm.
 
 Quruyan bulaqlar çağlamaz, axı.
 Buludlar yağışı saxlamaz, axı,
@@ -4690,7 +4690,7 @@ Hələ də sevirəm, sevirəm səni.
 Gedişin nə yaman ağırmış, ağır,
 Qulağım səsdədir, adımı çağır,
 Üstümə qəm dolu yağışlar yağır,
-Hələ də sevirəm, sevirərn səni.
+Hələ də sevirəm, sevirəm səni.
 
 @@ 132
 
@@ -4703,7 +4703,7 @@ Dekabr, 1997
 
 # Məndən qaçmayasan
 
-Umıdımsən sən mənim,
+Ümidimsən sən mənim,
 Buludunam mən sənin,
 Elə örtmüşəm səni
 Şəfəqini özgəyə
@@ -4779,7 +4779,7 @@ Adam torpağa yükdür.
 
 Sevinci kürünübsə,
 Sirləri görünübsə,
-Kədorə bürünübsə
+Kədərə bürünübsə
 Hər şey otağa yükdür.
 
 Nura dönər daş, divar,
@@ -4825,7 +4825,7 @@ Yalançı dostlarım, nə deyim sizə?
 
 Güdaza nə qədər mərdi verdiniz,
 Sevinc istəyirdim, dərdi verdiniz.
-Mənə dərd çəkilıniş sərgi verdiniz,
+Mənə dərd çəkilmiş sərgi verdiniz,
 Yalançı dostlarım, nə deyim sizə?
 
 Mələk görkəmində nadan oldunuz,
@@ -4835,7 +4835,7 @@ Yalançı dostlarım, nə deyim sizə?
 
 Bir meyvə vermədi bar ağacınız,
 Yağdırdı üstümə qar ağacınız.
-Mənimçün hazırmış dar ağacnnz,
+Mənimçün hazırmış dar ağacınız,
 Yalançı dostlarım, nə deyim sizə?
 
 İyun, 1997
@@ -4872,7 +4872,7 @@ O gözlərdə nə qəribə sevinc var?!
 Sınacaqdır buz sükutun aynası.
 Yağış kimi səpiləcək bu saçlar
 Səpiləcək,
-küləklerlə oynasın.
+küləklərlə oynasın.
 
 Bircə anlıq dayandırsan bu yerdə,
 Bircə kəlmə danışdırsan, nə deyər?
@@ -4906,7 +4906,7 @@ Sentyabr, 1976
 
 Uçan sonalara harayı çatmaz,
 Ağ günü geyinib getdilər onlar.
-Yarpalar tökülür,
+Yarpaqlar tökülür,
 Başlayır ayaz,
 Gümüş xəncər kimi ağarır yollar,
 Ölümə bənzəyir qaralan kollar.
@@ -5017,7 +5017,7 @@ Yəhərə tökülər "Heyratı" burda!..
 
 @@ 142
 
-Qılnclar, nizələr yazar daşını,
+Qılınclar, nizələr yazar daşını,
 Yarımçıq ömürlər isidər yeri.
 Cəngi çalındımı,
 cəngi dindimi
@@ -5164,7 +5164,7 @@ Deyəsən təzədən qayıdır bu qış...
 Toylarda "Yanıq Kərəmi "ni oyun
 havası kimi çalıb rəqs edirlər.
 
-Oynayın, unndun kədəri, qəmi,
+Oynayın, unudun kədəri, qəmi,
 Qönçə əlləriniz gül açır, qızlar.
 İçindən qovrulur "Yanıq Kərəmi",
 Alışıb Əslinin gileyi sızlar...
@@ -5238,8 +5238,8 @@ Bir xəstə bildi ki, mütləq öləcək,
 Deməli, möcüzə uman azaldı.
 
 Ömürdən bir gün də keçdi beləcə;
-Qəbristan youna təzə iz düşdü.
-Bir ana bətninin qaranliğından
+Qəbristan yoluna təzə iz düşdü.
+Bir ana bətninin qaranlığından
 Çarpayı üstunə bir gündüz düşdü.
 
 Ömürdən bir gün de keçdi beləcə;
@@ -5323,7 +5323,7 @@ May, 1979
 
 # Anama
 
-Bunədir...
+Bu nədir...
 vaqona sükut endimi
 Təkərlər susubdur, niyə dinməyir?
 Ay ana, əllərin göyərçindimi
@@ -5378,7 +5378,7 @@ Yumaq açıldıqca nənəm bükülür.
 
 O imiş gözəli obanın, elin,
 İndi gəncliyinin günəşi sönüb.
-Yüz sözdün birinə dinməyən gəlin
+Yüz sözdən birinə dinməyən gəlin
 Necə də deyingən qarıya dönüb...
 
 Baxıram nənəmə, yanıram dinməz;
@@ -5405,7 +5405,7 @@ Gözündən yayınıb bir şey qaldımı?
 Sənə qurban olum, nənə, ay nənə!..
 
 Hələ nar kolları çiçək açmayıb
-Keçən payızındi bilirəm, bu nar.
+Keçən payızındı bilirəm, bu nar.
 Bir büküm xatirə kövrəkliyidi
 Götürsəm əlimə, ovcumda sınar.
 
@@ -5415,8 +5415,8 @@ Naxışlı corabın ilmələrində
 Tanış dağlar gəlib, dərə-düz gəlib,
 Ətri necə xoşdur meyvələrin də
 Sandım bir bağlama sovqat deyil bu
-Heyrətdə saxlayıb əfsanələrı,
--Gorusə nənəmlə kəndimiz gəlib.
+Heyrətdə saxlayıb əfsanələri,
+-Görüşə nənəmlə kəndimiz gəlib.
 
 Çinarlar ucalıq gətirib mənə,
 Yarpaq yaşılına yollar açıqdır.
@@ -5641,7 +5641,7 @@ Gümüş yuxumuza qaçar bir gözəl...
 Ovcumun içindədir ürəyim;
 Sıxmışam ilk qazancım kimi,
 Açılanda əllərim
-Qollu-budaqlı ağaca bənzər ürəym.
+Qollu-budaqlı ağaca bənzər ürəyim.
 Bir dost süfrəsinə çevirər,
 Qırmızı alma kimi
 oxşanar, sevilər...
@@ -5670,7 +5670,7 @@ Hörük-hörük budaqlar
 Sular üstə tökülüb
 Fikirlidir necə də;
 Səhər yadıma düşməz
-Bu aydnılıq gecə də...
+Bu aydınlıq gecə də...
 
 @@ 159
 
@@ -5717,7 +5717,7 @@ külünglərin üstünə.
 Qoşulub Çarliyə gülürdülər
 Dirilərin acizliyinə,
 Qoşulmuşdular Çarlinin
-Usyankar sessızliyınə...
+Üsyankar səssizliyinə...
 Soyuq daşlardan
 Heyrət boylanırdı,
 Çuxuru qalmış gözlərdə
@@ -5802,7 +5802,7 @@ Nə səbrə yer qalıb,
 Nə də niyyətə,
 Kədərli-kədərli çatılıb qaşlar.
 Bir ana gəlibdir əbədiyyətə
-Hörmətlə ayağa durubdnr daşlar.
+Hörmətlə ayağa durubdur daşlar.
 Gedirik...
 Nisgildir yolları yoran,
 O təzə daşa da qəriblik endi.
@@ -5829,7 +5829,7 @@ qaraltmaq istəyirəm.
 
 Bir gün yatırda bilsəydim bəşəri,
 Yetişmiş və yetişməmiş bombaları
-Dərərdım.
+Dərərdim.
 Səhər Körpə satlığıyla
 oyanan cahana
 Bir səbət
@@ -5887,7 +5887,7 @@ Muzeyə qoyardıq səni...
 
 Yüyürüb, yüyürüb dərə boyunca
 Düşüm çəmən üstə qoy üzüqoylu.
-Öpüm bu lorpağı, Öpüm doyunca,
+Öpüm bu torpağı, Öpüm doyunca,
 Üzümə üz qoysım hər soyuq daşı,
 Qoy şehə qarışsın gözümün yaşı,
 Qurumuş budaqlar içir könlümdən,
@@ -6004,7 +6004,7 @@ adi qığılcım
 Soyumuş qəlbləri bəzən isidir.
 İşıqlar kölgəni kəsən qılıncın
 Bəlkə də ən sərti,
-Ən istsidir...
+Ən istisidir...
 Bir ömür istərəm şimşək tək çaxa
 Əridə yerində hey sayanları.
 Bir günəş istərəm
@@ -6062,7 +6062,7 @@ Sinəmin üstə qoyub
 sıxıram ovcumu.
 Uduram qəzəbimi, səsimi,
 Susuram Qırmızı almaya aldanan
-uşaqkimi...
+uşaq kimi...
 
 Mart, 1973
 
@@ -6072,7 +6072,7 @@ Pəncərəm önündə ağlayır külək,
 Sinəmdə uçunur, ağrıyır ürək.
 Nə yaman dolubdur göylər bu gecə,
 Subaylar, tənhalar neylər bu gecə?..
-Aldanıb atılımş bir gözəl kimi
+Aldanıb atılmış bir gözəl kimi
 Necə için-için hıçqırır külək.
 Budaqda titrəyən son xəzəl kimi
 Elə bil ümiddən asılıb ürək...
@@ -6105,7 +6105,7 @@ Göz yaşı tökəcək sanki indicə...
 Küləyə qoşulub gedən payızın
 Qəlbimdə isti bir yuvası qalır.
 Qoşulub payıza uçan bir qızın
-Başımda bir sevda lıavası qalır.
+Başımda bir sevda havası qalır.
 Pəncərəm önündə payız qəmlidir,
 Hardasa boylanıb ötən payıza
 Pəncərə dalında bir qız qəmlidir,
@@ -6130,7 +6130,7 @@ Hökmlər zamanın,
 Arzular mənim,
 Hələ bu dünyayla işim var mənim...
 Görən hansı fürsət çıxdı əlimdən,
-Taleyim bəs hansı qısmətə tuşdu?!
+Taleyim bəs hansı qismətə tuşdu?!
 Tarixin saralmış vərəqlərindən
 Kimlər ad qazandı,
 Hansı ad uçdu?!
@@ -6189,7 +6189,7 @@ Qələbənin yaşını bildik;
 Ana bətnində ölən körpələrin necə?
 Qələbənin yaşını bildik;
 Yol üstə durub boynunu bükən
-sonalarin necə?
+sonaların necə?
 Qələbənin yaşını bildik;
 Bir anda yüz il qocalan
 anaların necə?..
@@ -6205,7 +6205,7 @@ Baxır pərişan-pərişan.
 
 @@ 173
 
-O küləynı dadı yoxdu,
+O küləyin dadı yoxdu,
 O buludun adı yoxdu,
 Şimşəyinin odu yoxdu,
 Çaxır pərişan-pərişan.
@@ -6223,7 +6223,7 @@ Sıxır pərişan-pərişan.
 Qoyur çəmənə izini,
 Bulud alır dost üzünü,
 O taydan qəmli gözünü
-Yığır pyrişan-pərişan...
+Yığır pərişan-pərişan...
 
 *1980*
 
@@ -6323,7 +6323,7 @@ Olan olub, keçən keçib bəlkə də,
 @@ 176
 
 Uzaqdaydı mən istəyən ocaqlar,
-Ürəyimdən gəilb keçdi sazaqlar.
+Ürəyimdən gəlib keçdi sazaqlar.
 Atalıydı, analıydı uşaqlar,
 Bizim evdə biri vardı, biri yox.
 
@@ -6401,7 +6401,7 @@ Daha nağıllara inanmıram mən!..
 # Analar
 
 Dünyanın bu karvan köçündən gəlib,
-Dözünıün bitməyən gücündən gəlib,
+Dözümün bitməyən gücündən gəlib,
 Yoxsa nağılların içindən gəlib, -
 Özü nağıllara dönən analar.
 
@@ -6416,8 +6416,8 @@ Dünyanı görməyə göz verdi bizə,
 Özünə bənzəyən qız verdi bizə,
 Ömrünü min yerə bölən analar...
 Özü şərik oldu ürək sirrinə,
-Gün oldn işlədi kişi yernıə,
-Bizinıçün od aldı kipriklərinə,
+Gün oldu işlədi kişi yerinə,
+Bizimçün od aldı kipriklərinə,
 Özü soyuqlarda donan analar.
 Oğulu sevinib,
 qızı güləndə, Sanki günəş gülür
@@ -6445,7 +6445,7 @@ anam, analar!..
 
 Əgər sağ qalsaq,
 20 il sonra rastlaşsaq,
-Sənin üzündə ülərin lal xəritəsi,
+Sənin üzündə illərin lal xəritəsi,
 Mənim üzümdə buna bənzər bir şey olacaq.
 İki beli bükük qoca
 Söykənib ağaca
@@ -6486,7 +6486,7 @@ Hərdən ekranda
 Öpüşəcək baxışlarımız,
 Gözlərimizdə göllənəcək
 xatirə yağışlarımız.
-Heç büməyəcəyik yuxu
+Heç bilməyəcəyik yuxu
 nə vaxt bizi aparıb, Xidmətçinin səsinə oyanacağıq: -
 Durun, kino çoxdan qurtarıb...
 
@@ -6494,12 +6494,12 @@ Noyabr, 1995
 
 # İki sərçə
 
-Təkqraf telində iki sərçə,
+Teleqraf telində iki sərçə,
 Biri sən, biri mən.
 Yuvamızda iki körpə. -
 ikimizin,
 Yaşayırıq beləcə...
-Zalım kcşikçisi olan
+Zalım keşikçisi olan
 Bir zəmi buğdamız,
 Bir tarla danmız,
 Fikir eləmə, ömrüm-günüm,
@@ -6511,12 +6511,12 @@ Bir budaqda iki sərçə,
 Biri sən, biri mən.
 Ağacın kökündə balta səsi,
 Budaqlarında yarpaqların
-qorxulu ütrəməsi,
+qorxulu titrəməsi,
 Yuvamızda meşə zəlzələsi.
 Bizi axtaran ovçu gülləsi
 hələ ki, yan keçir,
 Güllələr göyərçinləri,
-turacları, kəkliklərı seçir.
+turacları, kəklikləri seçir.
 Bizə də dəyə bilərdi
 onlar olmasa...
 Növbə bizə çatacaq
@@ -6549,7 +6549,7 @@ Dən gətirən yoxdur bizə.
 Sən xırmana, Mən dəyirmana.
 Dəyirman daşları ovulub,
 Dən gətirənlər çoxdan qovulub.
-Təkco suyu deyil,
+Təkcə suyu deyil,
 Dəni də sovulub dəyirmanların.
 Gedəcək başqa yerimiz yoxdur,
 Görürəm hava soyuqdur,
@@ -6627,7 +6627,7 @@ Bağlayan yoxdu yaranı.
 Yerə, göyə qarğış etmə,
 Apardı sellər Saranı...
 Nəyin vardısa, varını -yoxunu apardı ölüm.
-Sevinc paym az olacaq,
+Sevinc payım az olacaq,
 Çoxunu apardı ölüm.
 Nahaq yerə mürgüləmə
 Yuxunu apardı ölüm,
@@ -6844,7 +6844,7 @@ Cöngə gözüm bəyənməzsən,
 Gözü göyçək qızların
 Canını çox almışam...
 Ağsaqqal, qarasaqqal
-İgidlərnı dizlərin
+İgidlərin dizlərin
 yerə vurub
 Canını çox almışam...
 Nə öyünərdin, Dəli Domrul,
@@ -6860,7 +6860,7 @@ Göy gurlayır, şimşək çaxır,
 @@ 190
 
 Əzrail gah yox olur,
-Sağaan batıb, soldan çıxır,
+Sağdan batıb, soldan çıxır,
 Yerdən səs gəlir,
 Özü göylərdən baxır.
 Dəli Domrul qılıncını
@@ -6912,7 +6912,7 @@ Sabah bir can gətirrəm.
 Can olmasa, Əzrail,
 Mən öz canımı verrəm...
 Əzrail Sabah gecdir,
-möhlətın
+möhlətin
 Bu axşama qədərdir.
 Kimsə can verməyəcək
 Bu ümidin hədərdir.
@@ -6995,7 +6995,7 @@ Verə bümərəm, oğul...
 Dünya şirin, can əziz,
 Kim verər öz canını?
 
-Dəll Domrul
+Dəli Domrul
 
 Eşit sözüm, Əzrail,
 Yad qızdan halalım var, iki körpə balam var.
@@ -7156,7 +7156,7 @@ Fikirli adamlar ovuna çıxar...
 Dağların ürəyi sözlə dolanda
 Zirvələr görünmür
 
-Burunur çənə.
+Bürünür çənə.
 Nədənsə
 Gün batıb, axşam olanda
 Bu dünya fikirli görünür mənə.
@@ -7177,7 +7177,7 @@ Sısqa bulağına ümman deyənlər
 Çəkir firavanlıq,
 Şahlıq fikrini. Bilmir ki,
 cığırda iməkləyənlər
-Yıxılır naşı bir kəndırbaz kimi. Ayıb...
+Yıxılır naşı bir kəndirbaz kimi. Ayıb...
 Axa-axa durulub sular,
 Ətəklər sellərin,
 Zirvə qarındır.
@@ -7242,7 +7242,7 @@ Dağlar çəni soraqlar,
 Simbül dəni soraqlar.
 Sən layla həsrətində,
 Laylam səni soraqlar...
-Boş beşiyın üstündən
+Boş beşiyin üstündən
 sürüşüb düşdü layla,
 Göz yaşına qovuşub
 qəmlə görüşdü layla.
@@ -7279,7 +7279,7 @@ laylası ağlayırdı,
 Laylası gecə-gündüz
 bala soraqlayırdı,
 İçində bir təlatüm
-hayqırıb çağlayirdı.
+hayqırıb çağlayırdı.
 Beşik boş idi yenə....
 Günlər ötüb keçirdi,
 illəri gətirirdi,
@@ -7396,7 +7396,7 @@ Hər gecə gündüzün nəqaratıdır.
 Bəlkə bir nəğmə də bəs idi bizə,
 Son səda olardı "Qu" ömrümüzə.
 Bu qədər həsrətli nəğmələr ötüb
-Sükutla ölməyin nə ınənası var?
+Sükutla ölməyin nə mənası var?
 Köhnə qəbirlərdən təzə ot bitib,
 Otun da yaşamaq təmənnası var!
 İçib buludların göz yaşlarını
@@ -7434,7 +7434,7 @@ Borcluyam dərdiyim çiçəyə, gülə.
 Ağaca borcluyam,
 daşa borcluyam,
 Bir könül nəğməsi eşitmək üçün
-Oəfəsə saldıaım quşa borcluyam
+Qəfəsə saldığım quşa borcluyam
 Pislərə nifrəti öyrədən dünya.
 Zamanı şam kimi əridən dunya,
 Daha nə verəcək,
@@ -7450,7 +7450,7 @@ Zirvəyə çıxmağa möhlət ver mənə!..
 Bir daşla çilikləmək istəyirəm
 Pəncərə şüşələrinə
 tül kimi çəkilmiş
-tənbəl yuxuları. Gecədon qorxan uşaq
+tənbəl yuxuları. Gecədən qorxan uşaq
 gözünün heyrəti kimi
 açılmaq istəyirəm
 bu dünyaya.
@@ -7473,14 +7473,14 @@ Olmasın bir qutu...
 Ömrün bu yaşında
 Nə cavan,
 Nə qoca kimi qocasan.
-Elə bıl yol ayrıcındasan,
+Elə bil yol ayrıcındasan,
 Bilmirsən hansı tərəfə qaçasan...
 
 Dekabr, 95.
 
 # Qorxulu buludlar, yaxud tənhalıq nağılı
 
-Axşaının tunc üzü -
+Axşamın tunc üzü -
 heykəl sükutu,
 Göylərdə parça-parça
 qorxu buludu.
@@ -7539,13 +7539,13 @@ Düzəm həsrətimin
 torpağına, daşına;
 Bir çiçək də aparam
 Təbrizə,
-- Azərbaycan məktəbinin açılışma...
+- Azərbaycan məktəbinin açılışına...
 
 ***
 Bu səhər nəm düşmüşdü günəşə,
 Şehli şəfəqlər axırdı
 göy üzündən. Nəmliydi dünya
-suyu təzəcə kəsilınış arx kimi,
+suyu təzəcə kəsilmiş arx kimi,
 Kimsə nəğmə oxuyurdu
 nəmli dodaqlarıyla
 Səs də nəmliydi, nəğmə də.
@@ -7584,7 +7584,7 @@ Sevincdən qönçəsini çatladan
 Dağdan enən bulağın
 büdrəyib üzüqoylu
 yıxıldığını görürəm. Ağlayanda
-göz yaşıma baxmaym, Kədərimə
+göz yaşıma baxmayın, Kədərimə
 qəh-qəh çəkib gülürəm...
 Kəsilmiş ağacların
 hıçqırıqları
@@ -7649,7 +7649,7 @@ Sönmüş çıraqları yandırammıram,
 Alın bu kədərin əlindən məni.
 Bir vida nəğməsi yazıb qalmışam,
 Adımı bir qəlbdən pozub qalmışam,
-Kədərin içində azıb qalmışaın,
+Kədərin içində azıb qalmışam,
 Alın bu kədərin əlindən məni.
 Hara gedirəmsə qaranlıq baxır,
 Bu qara buludlar, axır, hey axır...
@@ -7690,7 +7690,7 @@ Yaxşıdan çox pisi gördüm.
 Suya düşmüş pambıq kimi
 Su çəkib ağırlaşdı dərdim. Bəlkə də dünyaya
 bir anlıq baxmağa gəlmişdim,
-Kimnisə tələsinə ilişdim.
+Kiminsə tələsinə ilişdim.
 Allahım, axı, mən
 Belə bir həyatı
 İstəməmişdim.
@@ -7768,7 +7768,7 @@ Sevgi vermədin, Allahım.
 Hər kəs qoruyur başını,
 Axıtdılar göz yaşını,
 Sən də silmədin, Allahım.
-Mən tutdum lıaqqın yolunu,
+Mən tutdum haqqın yolunu,
 Haqsızlar qırdı qolumu,
 Səni sevən bir qulunu,
 Niyə sevmədin, Allahım?
@@ -7793,7 +7793,7 @@ Buluddan ayrılan yağış kimi.
 Ana döşündən ayrılan körpə kimi
 Ayrılacaq ayaqlarımdan.
 Ürəyimdə sızlayacaq
-Kölgəsiz gəzməyin tənhalıği;
+Kölgəsiz gəzməyin tənhalığı;
 Kölgəmin kor gözü,
 kar qulağı
 Bu gün mənim qədər duyacaq
@@ -8052,7 +8052,7 @@ hər axşam
 qaynar baxışlarıyla
 mavi-mavi, yaşıl-yaşıl,
 qapqara rənglər çəkir
-qurbanlıq qəibimizə...
+qurbanlıq qəlbimizə...
 Ömrün ixtiyar yaşında başlayır
 ölümün yoxuşu
 Həmin vaxta düşür
@@ -8101,7 +8101,7 @@ Sinirəm Allaha tərəf.
 Zaman bir dəli burulğan,
 Millətdən gedir qınları,
 Hələ ki, susub dururam,
-Dinirəm Ailaha tərəf.
+Dinirəm Allaha tərəf.
 
 Yolunan diri yolunur,
 Yolmağa səbəb bulunur,
@@ -8188,7 +8188,7 @@ Qanıyla rəngləyib bayrağını o.
 Qəzəbi, nifrəti qurğuşun olub
 Dağıdıb əsarət dayağını o...
 
-Bəli, gönməmişəm o sərt illəri,
+Bəli, görməmişəm o sərt illəri,
 Qəlbimdə yaşayır adsız itənlər.
 Alqış tək götürsün bu sətirləri
 Canını xalq üçün qurban edənlər.
@@ -8294,7 +8294,7 @@ boydan ucaydı, Getdilər.
 analar günləri saydı.
 Od kimi oğullar oda düşdülər,
 Qanlı çaydan keçib dağlar aşdılar,
-Vuraşa-vuruşa Gəraylaşdılar,
+Vuruşa-vuruşa Gəraylaşdılar,
 Vuruşa-vuruşa Mehdiləşdilər,
 Vuruşa-vuruşa mətinləşdilər...
 Qələbə çalaraq döndülər geri,
@@ -8337,7 +8337,7 @@ Boylanıb dünənə köks ötürməz o,
 Ətalət adında söz götürməz o!
 Əzizdir dünəni, xatirə kimi,
 Bu yollar heç zaman yerində saymaz,
-İrəli nzanar, yalnız irəli
+İrəli uzanar, yalnız irəli
 Baxıb dünəninə pərişan olmaz!
 
 # İstək
@@ -8597,7 +8597,7 @@ Sərhəd dirəkləri soxulur gəzə,
 Ümidin kələfi toxunub bizə,
 Hələ nişanını verən tapılmır.
 Sulara deyirik əhvalımızı,
-Cavabsız göruruk sualımın.
+Cavabsız görürük sualımın.
 
 @@ 241
 
@@ -8793,8 +8793,8 @@ Divarlarda qalmış
 qanlı əllərin izləri də
 "Azadlıq" deyirdi.
 Bakı qanlı paltarını
-geyırdı...
-Qanlı köynəyinə bürunənlər
+geyirdi...
+Qanlı köynəyinə bürünənlər
 şəhidlik zirvəsinə gedirdi.
 Orda onların ikinci
 həyatı vardı,
@@ -8820,7 +8820,7 @@ Qar yağır Şəhidlər xiyabanına.
 Burda ağlayan kim, burda susan kim?
 Bizlərdən məhəbbət umub, küsən kim?
 Dən düşür torpağın saçına sanki,
-Qar yağır Şəbidlər xiyabanına.
+Qar yağır Şəhidlər xiyabanına.
 
 Dekabr, 1995
 

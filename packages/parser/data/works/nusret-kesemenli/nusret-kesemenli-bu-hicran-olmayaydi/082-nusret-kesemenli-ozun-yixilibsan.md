@@ -26,7 +26,7 @@ Daşa dəymədin ki, daşı söyəsən,
 De, kimlər tərpətdi səni yerindən,
 Bundan sonrasını düşün dərindən,
 Qəlbimin əlçatmaz zirvələrindən
-Özün yıxılıbsan, dur, alagozlüm...
+Özün yıxılıbsan, dur, alagözlüm...
 
 Taleyin qədərlə görüşdü sənin,
 Gördüyün yuxular qarışdı sənin.
@@ -45,13 +45,13 @@ Taleyin çürümüş yelləncəyindən
 
 --------------------------------------
 Gözlədiyin sevinc gələcək hardan,
-San bir sim kimi qirıldın tardan,
+San bir sim kimi qırıldın tardan,
 Səadətə tərəf gedən qatardan
 
 Özün yıxılıbsan, dur, alagözlüm...
 Külək sovuran kül gözü örtmür ki,
 Yanından saymazca yüzü ötür ki,
-Özün yıxılıbsan, dur, alagozlüm.
+Özün yıxılıbsan, dur, alagözlüm.
 
 Quruyan bulaqlar çağlamaz, axı.
 Buludlar yağışı saxlamaz, axı,

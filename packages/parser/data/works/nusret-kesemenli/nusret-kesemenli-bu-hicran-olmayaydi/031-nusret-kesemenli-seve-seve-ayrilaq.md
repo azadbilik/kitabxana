@@ -18,7 +18,7 @@ Bəlkə bu dünyaya gəlmişik, gülüm,
 Artıraq dünyaya həsrətini biz.
 
 Tənə də, giley də daha əbəsdir,
-Bu sirli royadan ayılaq gərək.
+Bu sirli röyadan ayılaq gərək.
 Ya sən gecikmisən, ya mən
 tələsdim,
 İndi sevə-sevə ayrılaq gərək.

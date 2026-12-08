@@ -31,7 +31,7 @@ Yumaq açıldıqca nənəm bükülür.
 
 O imiş gözəli obanın, elin,
 İndi gəncliyinin günəşi sönüb.
-Yüz sözdün birinə dinməyən gəlin
+Yüz sözdən birinə dinməyən gəlin
 Necə də deyingən qarıya dönüb...
 
 Baxıram nənəmə, yanıram dinməz;

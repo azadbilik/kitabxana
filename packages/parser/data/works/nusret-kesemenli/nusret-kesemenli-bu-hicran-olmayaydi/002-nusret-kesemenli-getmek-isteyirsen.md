@@ -23,7 +23,7 @@ Sən dəniz qoynuna tullanmış çiçək,
 Saxta məhəbbətin, saxta sənədtək
 Nə vaxtsa üstündə tutulacaqdır...
 
-Yollarlək döşənib ayaqlarına
+Yollartək döşənib ayaqlarına
 Sənə yalvarımmı?..
 Bu mümkün deyil.
 Qoymaram qəlbimtək vüqarım sına

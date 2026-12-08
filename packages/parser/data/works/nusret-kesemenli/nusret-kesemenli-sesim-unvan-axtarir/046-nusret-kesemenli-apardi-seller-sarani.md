@@ -21,7 +21,7 @@ Bağlayan yoxdu yaranı.
 Yerə, göyə qarğış etmə,
 Apardı sellər Saranı...
 Nəyin vardısa, varını -yoxunu apardı ölüm.
-Sevinc paym az olacaq,
+Sevinc payım az olacaq,
 Çoxunu apardı ölüm.
 Nahaq yerə mürgüləmə
 Yuxunu apardı ölüm,

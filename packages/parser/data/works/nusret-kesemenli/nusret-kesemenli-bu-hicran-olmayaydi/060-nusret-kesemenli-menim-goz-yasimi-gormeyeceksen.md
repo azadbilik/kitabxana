@@ -27,7 +27,7 @@ Gözümə bir eynək taxıb ağlasam.
 Üzümü ovcuma sıxıb ağlasam
 Mənim göz yaşımı görməyəcəksən.
 
-Sən elə bilimə ki, qəmdən uzaqsan,
+Sən elə bilmə ki, qəmdən uzaqsan,
 Bir yağış altında sönən ocaqsan,
 Üzümə baxmağa utanacaqsan,
 Mənim göz yaşımı görməyəcəksən.

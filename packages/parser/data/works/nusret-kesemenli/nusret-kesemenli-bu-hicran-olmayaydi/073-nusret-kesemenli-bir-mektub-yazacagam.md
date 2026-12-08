@@ -25,7 +25,7 @@ yuva tikməyindən,
 Yetim bir uşağın
 bir parça çörək üçün gəlib-gedənə
 boyun bükməyindən,
-Hind fılmlərinə baxıb
+Hind filmlərinə baxıb
 ağlayan cavanlardan,
 Soyuq qış gecəsində tənhalıqdan
 aya üz tutub ulayan yalquzaqdan.

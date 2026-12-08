@@ -43,7 +43,7 @@ Yox, yox!
 Varlı olmaq eyib deyil ki,
 Bilirəm, pulunuz hesaba gəlməz.
 Səni istəyimcə sevməsəm, bil ki,
-Atan əmr verib sevdırə bilməz.
+Atan əmr verib sevdirə bilməz.
 
 Ayrılaq,
 unudaq kədəri, yası,

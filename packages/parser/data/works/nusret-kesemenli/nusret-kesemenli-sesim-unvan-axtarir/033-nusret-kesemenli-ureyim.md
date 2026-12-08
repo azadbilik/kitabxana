@@ -40,6 +40,6 @@ Sinəmin üstə qoyub
 sıxıram ovcumu.
 Uduram qəzəbimi, səsimi,
 Susuram Qırmızı almaya aldanan
-uşaqkimi...
+uşaq kimi...
 
 Mart, 1973

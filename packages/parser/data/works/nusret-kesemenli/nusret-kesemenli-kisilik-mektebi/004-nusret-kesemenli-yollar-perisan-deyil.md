@@ -21,7 +21,7 @@ boydan ucaydı, Getdilər.
 analar günləri saydı.
 Od kimi oğullar oda düşdülər,
 Qanlı çaydan keçib dağlar aşdılar,
-Vuraşa-vuruşa Gəraylaşdılar,
+Vuruşa-vuruşa Gəraylaşdılar,
 Vuruşa-vuruşa Mehdiləşdilər,
 Vuruşa-vuruşa mətinləşdilər...
 Qələbə çalaraq döndülər geri,
@@ -62,5 +62,5 @@ Boylanıb dünənə köks ötürməz o,
 Ətalət adında söz götürməz o!
 Əzizdir dünəni, xatirə kimi,
 Bu yollar heç zaman yerində saymaz,
-İrəli nzanar, yalnız irəli
+İrəli uzanar, yalnız irəli
 Baxıb dünəninə pərişan olmaz!

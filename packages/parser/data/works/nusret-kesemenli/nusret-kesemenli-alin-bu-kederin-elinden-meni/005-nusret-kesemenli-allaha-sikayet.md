@@ -24,7 +24,7 @@ Sevgi vermədin, Allahım.
 Hər kəs qoruyur başını,
 Axıtdılar göz yaşını,
 Sən də silmədin, Allahım.
-Mən tutdum lıaqqın yolunu,
+Mən tutdum haqqın yolunu,
 Haqsızlar qırdı qolumu,
 Səni sevən bir qulunu,
 Niyə sevmədin, Allahım?

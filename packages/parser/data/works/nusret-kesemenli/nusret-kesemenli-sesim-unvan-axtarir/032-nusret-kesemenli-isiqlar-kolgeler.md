@@ -21,7 +21,7 @@ adi qığılcım
 Soyumuş qəlbləri bəzən isidir.
 İşıqlar kölgəni kəsən qılıncın
 Bəlkə də ən sərti,
-Ən istsidir...
+Ən istisidir...
 Bir ömür istərəm şimşək tək çaxa
 Əridə yerində hey sayanları.
 Bir günəş istərəm

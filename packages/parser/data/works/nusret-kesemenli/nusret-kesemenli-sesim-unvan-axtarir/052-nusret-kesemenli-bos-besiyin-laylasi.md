@@ -60,7 +60,7 @@ Dağlar çəni soraqlar,
 Simbül dəni soraqlar.
 Sən layla həsrətində,
 Laylam səni soraqlar...
-Boş beşiyın üstündən
+Boş beşiyin üstündən
 sürüşüb düşdü layla,
 Göz yaşına qovuşub
 qəmlə görüşdü layla.
@@ -95,7 +95,7 @@ laylası ağlayırdı,
 Laylası gecə-gündüz
 bala soraqlayırdı,
 İçində bir təlatüm
-hayqırıb çağlayirdı.
+hayqırıb çağlayırdı.
 Beşik boş idi yenə....
 Günlər ötüb keçirdi,
 illəri gətirirdi,

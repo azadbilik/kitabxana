@@ -31,7 +31,7 @@ getdi aradan,
 Baxıram üzünə
 hirsli anadan
 Təbəssüm gözləyən uşaqlar kimi...
-Hələ paslamnayıb xatirələr də,
+Hələ paslanmayıb xatirələr də,
 Hələ qəlbimizdə isti var bir az.
 Bir nəğmə səslənir hey pərdə-pərdə:
 "Getdi... o günlərə daha gün çatmaz!"

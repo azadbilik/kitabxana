@@ -34,7 +34,7 @@ Bəlkə bu təsadüf məhəbbət oldu.
 
 Ötəri tanışlıq bir adət deyil,
 Elə hər sevgi də səadət deyil,
-Bilirəm hər görüş məbəbbət deyil,
+Bilirəm hər görüş məhəbbət deyil,
 Bəlkə bu təsadüf məhəbbət oldu.
 
 İyun, 1998

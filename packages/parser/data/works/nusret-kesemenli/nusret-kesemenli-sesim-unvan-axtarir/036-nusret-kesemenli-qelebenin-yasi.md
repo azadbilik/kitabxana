@@ -19,7 +19,7 @@ Qələbənin yaşını bildik;
 Ana bətnində ölən körpələrin necə?
 Qələbənin yaşını bildik;
 Yol üstə durub boynunu bükən
-sonalarin necə?
+sonaların necə?
 Qələbənin yaşını bildik;
 Bir anda yüz il qocalan
 anaların necə?..

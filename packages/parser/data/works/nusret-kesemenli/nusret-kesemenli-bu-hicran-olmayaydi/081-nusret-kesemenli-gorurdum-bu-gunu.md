@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 ...Bu da sonuncu gün, sonuncu vida,
-Bu da ayrılığm sonuncu tini.
+Bu da ayrılığın sonuncu tini.
 Quzum, hər görüşün son ucu vida,
 Görürdüm bu günü,
 Səninlə görüşün birinci günü...

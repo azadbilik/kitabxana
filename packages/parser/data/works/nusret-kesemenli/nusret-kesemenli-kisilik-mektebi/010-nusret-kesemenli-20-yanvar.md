@@ -83,8 +83,8 @@ Divarlarda qalmış
 qanlı əllərin izləri də
 "Azadlıq" deyirdi.
 Bakı qanlı paltarını
-geyırdı...
-Qanlı köynəyinə bürunənlər
+geyirdi...
+Qanlı köynəyinə bürünənlər
 şəhidlik zirvəsinə gedirdi.
 Orda onların ikinci
 həyatı vardı,

@@ -15,7 +15,7 @@ status: DRAFT
 Ovcumun içindədir ürəyim;
 Sıxmışam ilk qazancım kimi,
 Açılanda əllərim
-Qollu-budaqlı ağaca bənzər ürəym.
+Qollu-budaqlı ağaca bənzər ürəyim.
 Bir dost süfrəsinə çevirər,
 Qırmızı alma kimi
 oxşanar, sevilər...

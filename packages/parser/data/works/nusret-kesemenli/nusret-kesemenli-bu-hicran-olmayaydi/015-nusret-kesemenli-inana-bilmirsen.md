@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=67
 status: DRAFT
 ---
-Bayaq nüğmə idi suların səsi,
+Bayaq nəğmə idi suların səsi,
 İndi hər dalğadan bir qorxu baxır.
 Dənizin elə bil donub nəfəsi,
 Dənizə soyumuş ulduzlar axır...
@@ -34,12 +34,12 @@ Yenə də demirəm ümid üzülüb.
 Titrək dodaqların gömgöy kəsilib,
 Bir bax,
 sahilədək doludur dəniz,
-Göz yaşın dənizi dasıra bilər.
+Göz yaşın dənizi daşıra bilər.
 Deyirsən dalğadan ümid gözləmə,
 Dalğalar qayığı aşıra bilər...
 Yamanca oynadıq bu odla, suyla,
 Bu gizli oyuna adətimiz yox.
-Sahilə uzanan Ay cığirıyla
+Sahilə uzanan Ay cığırıyla
 Piyada getməyə taqətimiz yox...
 
 Ümidə inanıb yaşamaq asan,
@@ -81,7 +81,7 @@ Sənindir,
 
 Mənimdir,
 səadətindir,
-İnana bümirsən bu səadətə
+İnana bilmirsən bu səadətə
 Deyirsən:
 sahilə çıxmaq çətindir...
 

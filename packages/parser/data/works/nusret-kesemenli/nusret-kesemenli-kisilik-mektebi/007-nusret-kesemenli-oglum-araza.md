@@ -31,7 +31,7 @@ Sərhəd dirəkləri soxulur gəzə,
 Ümidin kələfi toxunub bizə,
 Hələ nişanını verən tapılmır.
 Sulara deyirik əhvalımızı,
-Cavabsız göruruk sualımın.
+Cavabsız görürük sualımın.
 
 Göz yaşıyla yuduq dəsmalımızı,
 Gəlib bu dəsmalı sərən tapılmır.

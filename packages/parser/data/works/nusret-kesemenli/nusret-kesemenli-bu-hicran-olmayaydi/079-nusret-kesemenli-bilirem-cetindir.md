@@ -31,7 +31,7 @@ Uçulub gözəllik dediyin o taxt,
 Səni gör bir hara aparır illər,
 Geriyə qayıtmaq ümidsiz yoldu,
 Yaxın sirdaşların uçub getdilər,
-Kiçik bacıların rəfıqən oldu...
+Kiçik bacıların rəfiqən oldu...
 
 Anan baxa bilmir evə-eşiyə,
 Yığılı qalıbdır cehizin sənin.

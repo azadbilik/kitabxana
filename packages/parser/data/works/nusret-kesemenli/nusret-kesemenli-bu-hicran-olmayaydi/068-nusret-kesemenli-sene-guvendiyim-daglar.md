@@ -32,7 +32,7 @@ Sənə də qar yağarmış.
 
 Günlərin rəngi solub,
 Axı, nələr solmayıb?
-Kimə güvənım indi,
+Kimə güvənim indi,
 Güvənc yerim qalmayıb.
 Məni gözdən qoymayan,
 İndi gendən baxarmış.

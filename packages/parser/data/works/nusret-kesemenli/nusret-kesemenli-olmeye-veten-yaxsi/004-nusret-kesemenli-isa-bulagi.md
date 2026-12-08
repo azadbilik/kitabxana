@@ -41,7 +41,7 @@ Ağlama, ağlama, İsa bulağı.
 Bu dərdi qəlbimdə mən saxlayaram,
 Qara saçlarımda dən saxlayaram,
 Sənin əvəzinə mən ağlayaram,
-Ağlaına, ağlama, İsa bulağı.
+Ağlama, ağlama, İsa bulağı.
 
 Sən könül nəğməmsən, Şuşam baş tacım,
 Səndə yuyulacaq hər ağrım, acım.

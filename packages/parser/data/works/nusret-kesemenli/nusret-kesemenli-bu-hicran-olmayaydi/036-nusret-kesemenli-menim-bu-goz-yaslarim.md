@@ -27,7 +27,7 @@ Bu dərdi sən böləmməzsən,
 İstəsən də siləmməzsən
 Mənim bu göz yaşlarımı.
 
-Könül yorğun, yollar çəttin,
+Könül yorğun, yollar çətin,
 Nələr etdi qəbahətin?
 Dəyməz sənin məhəbbətin
 Mənim bu goz yaşlarıma...

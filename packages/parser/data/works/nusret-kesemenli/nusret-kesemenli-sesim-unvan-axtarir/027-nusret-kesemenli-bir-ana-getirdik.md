@@ -41,7 +41,7 @@ Nə səbrə yer qalıb,
 Nə də niyyətə,
 Kədərli-kədərli çatılıb qaşlar.
 Bir ana gəlibdir əbədiyyətə
-Hörmətlə ayağa durubdnr daşlar.
+Hörmətlə ayağa durubdur daşlar.
 Gedirik...
 Nisgildir yolları yoran,
 O təzə daşa da qəriblik endi.

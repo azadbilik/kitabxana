@@ -24,7 +24,7 @@ Olan olub, keçən keçib bəlkə də,
 Əvvəlindən biri vardi, biri yox.
 
 Uzaqdaydı mən istəyən ocaqlar,
-Ürəyimdən gəilb keçdi sazaqlar.
+Ürəyimdən gəlib keçdi sazaqlar.
 Atalıydı, analıydı uşaqlar,
 Bizim evdə biri vardı, biri yox.
 

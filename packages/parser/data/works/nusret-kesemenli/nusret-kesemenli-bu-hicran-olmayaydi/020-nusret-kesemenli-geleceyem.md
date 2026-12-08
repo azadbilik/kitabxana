@@ -57,7 +57,7 @@ Birində vüsaldır,
 Birində həsrət...
 Sən ver əllərini bir dəstə gültək
 Götürüb dünyanı gəzəcəyəm mən,
-Vədə ver, vədə ver sabalı görüşək.
+Vədə ver, vədə ver sabahı görüşək.
 İşıqlar söndümü,
 Gecə keçdimi
 Çıxıb qaranlıqdan bir günəş kimi

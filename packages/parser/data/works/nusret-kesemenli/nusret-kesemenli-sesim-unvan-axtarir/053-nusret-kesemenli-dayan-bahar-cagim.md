@@ -39,7 +39,7 @@ Hər gecə gündüzün nəqaratıdır.
 Bəlkə bir nəğmə də bəs idi bizə,
 Son səda olardı "Qu" ömrümüzə.
 Bu qədər həsrətli nəğmələr ötüb
-Sükutla ölməyin nə ınənası var?
+Sükutla ölməyin nə mənası var?
 Köhnə qəbirlərdən təzə ot bitib,
 Otun da yaşamaq təmənnası var!
 İçib buludların göz yaşlarını
@@ -75,7 +75,7 @@ Borcluyam dərdiyim çiçəyə, gülə.
 Ağaca borcluyam,
 daşa borcluyam,
 Bir könül nəğməsi eşitmək üçün
-Oəfəsə saldıaım quşa borcluyam
+Qəfəsə saldığım quşa borcluyam
 Pislərə nifrəti öyrədən dünya.
 Zamanı şam kimi əridən dunya,
 Daha nə verəcək,

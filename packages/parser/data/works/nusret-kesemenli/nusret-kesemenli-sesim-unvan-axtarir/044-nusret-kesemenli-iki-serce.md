@@ -12,12 +12,12 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=180
 status: DRAFT
 ---
-Təkqraf telində iki sərçə,
+Teleqraf telində iki sərçə,
 Biri sən, biri mən.
 Yuvamızda iki körpə. -
 ikimizin,
 Yaşayırıq beləcə...
-Zalım kcşikçisi olan
+Zalım keşikçisi olan
 Bir zəmi buğdamız,
 Bir tarla danmız,
 Fikir eləmə, ömrüm-günüm,
@@ -27,12 +27,12 @@ Bir budaqda iki sərçə,
 Biri sən, biri mən.
 Ağacın kökündə balta səsi,
 Budaqlarında yarpaqların
-qorxulu ütrəməsi,
+qorxulu titrəməsi,
 Yuvamızda meşə zəlzələsi.
 Bizi axtaran ovçu gülləsi
 hələ ki, yan keçir,
 Güllələr göyərçinləri,
-turacları, kəkliklərı seçir.
+turacları, kəklikləri seçir.
 Bizə də dəyə bilərdi
 onlar olmasa...
 Növbə bizə çatacaq
@@ -63,7 +63,7 @@ Dən gətirən yoxdur bizə.
 Sən xırmana, Mən dəyirmana.
 Dəyirman daşları ovulub,
 Dən gətirənlər çoxdan qovulub.
-Təkco suyu deyil,
+Təkcə suyu deyil,
 Dəni də sovulub dəyirmanların.
 Gedəcək başqa yerimiz yoxdur,
 Görürəm hava soyuqdur,

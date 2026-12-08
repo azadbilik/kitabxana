@@ -40,7 +40,7 @@ O gözlərdə nə qəribə sevinc var?!
 Sınacaqdır buz sükutun aynası.
 Yağış kimi səpiləcək bu saçlar
 Səpiləcək,
-küləklerlə oynasın.
+küləklərlə oynasın.
 
 Bircə anlıq dayandırsan bu yerdə,
 Bircə kəlmə danışdırsan, nə deyər?

@@ -49,7 +49,7 @@ Heyf o qanadlara,
 Gərək bu böyüklüklə
 dözəydilər şaxtaya,
 girəydilər odlara.
-Vətəndə öloydilər,
+Vətəndə öləydilər,
 Vətəndə qalaydılar.
 Bir bahar ömrü üçün
 nə ağlayıb, sızlayıb,

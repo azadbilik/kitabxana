@@ -37,7 +37,7 @@ hər axşam
 qaynar baxışlarıyla
 mavi-mavi, yaşıl-yaşıl,
 qapqara rənglər çəkir
-qurbanlıq qəibimizə...
+qurbanlıq qəlbimizə...
 Ömrün ixtiyar yaşında başlayır
 ölümün yoxuşu
 Həmin vaxta düşür

@@ -19,7 +19,7 @@ Sevincdən qönçəsini çatladan
 Dağdan enən bulağın
 büdrəyib üzüqoylu
 yıxıldığını görürəm. Ağlayanda
-göz yaşıma baxmaym, Kədərimə
+göz yaşıma baxmayın, Kədərimə
 qəh-qəh çəkib gülürəm...
 Kəsilmiş ağacların
 hıçqırıqları

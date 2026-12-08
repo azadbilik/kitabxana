@@ -34,7 +34,7 @@ Cəbhəyə yazmışdı öz adını o.
 
 Bakı neçə-neçə cəbhə yarırdı;
 Yolu irəliydi,
-yalnız irəü.
+yalnız irəli.
 Bir əli torpaqdan neft çıxarırdı,
 Bir əli cəbhədə yanırdı, bəli!
 

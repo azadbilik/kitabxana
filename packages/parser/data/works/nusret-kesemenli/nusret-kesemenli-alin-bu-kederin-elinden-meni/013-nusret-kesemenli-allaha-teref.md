@@ -40,7 +40,7 @@ Sinirəm Allaha tərəf.
 Zaman bir dəli burulğan,
 Millətdən gedir qınları,
 Hələ ki, susub dururam,
-Dinirəm Ailaha tərəf.
+Dinirəm Allaha tərəf.
 
 Yolunan diri yolunur,
 Yolmağa səbəb bulunur,

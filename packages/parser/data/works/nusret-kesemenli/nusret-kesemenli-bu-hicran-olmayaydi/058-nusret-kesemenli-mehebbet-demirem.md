@@ -19,8 +19,8 @@ Göz yaşına mən məhəbbət demirəm.
 
 Məhəbbəti ömür kimi itirdik,
 Gül yerində tikan kolu bitirdik.
-Bir fürsəti ikimiz də otürdük,
-Dönüşüne mən məhəbbət demirəm.
+Bir fürsəti ikimiz də ötürdük,
+Dönüşünə mən məhəbbət demirəm.
 
 O baharın çiçəkləri xəzəldi,
 Küskün qəlbin qəm yoluna düzəldi,

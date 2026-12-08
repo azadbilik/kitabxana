@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Yüyürüb, yüyürüb dərə boyunca
 Düşüm çəmən üstə qoy üzüqoylu.
-Öpüm bu lorpağı, Öpüm doyunca,
+Öpüm bu torpağı, Öpüm doyunca,
 Üzümə üz qoysım hər soyuq daşı,
 Qoy şehə qarışsın gözümün yaşı,
 Qurumuş budaqlar içir könlümdən,

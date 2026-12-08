@@ -23,7 +23,7 @@ Demək, bulud kimi təzədən dolur,
 Sonuncu şöləsi titrəyən şamdan
 Ayrı bir şamı da yandırmaq olur.
 
-Sən demə, tozədən sevmək olarmış,
+Sən demə, təzədən sevmək olarmış,
 Köhnə yaraları vaxt, zaman silir,
 
 Kəsilən budaqla ölən ağaclar

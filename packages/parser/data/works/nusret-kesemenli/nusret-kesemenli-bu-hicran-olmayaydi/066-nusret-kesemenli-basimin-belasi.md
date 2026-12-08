@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Daşı, divarı soyuq,
 Bir həsrət qalasısan.
-Sən sevglim deyilsən,
+Sən sevgilim deyilsən,
 Başımın bəlasısan...
 
 Sən məhəbbət oğrusu,

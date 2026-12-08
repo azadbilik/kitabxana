@@ -1,7 +1,7 @@
 ---
 slug: nusret-kesemenli-oldurme-meni
 sourceId: turuz-nusret-kesemenli-secilmis-eserleri-t57
-titleAz: Oldurmə məni
+titleAz: Öldürmə məni
 authorSlug: nusret-kesemenli
 collectionSlug: nusret-kesemenli-bu-hicran-olmayaydi
 originalLang: AZ_LATIN

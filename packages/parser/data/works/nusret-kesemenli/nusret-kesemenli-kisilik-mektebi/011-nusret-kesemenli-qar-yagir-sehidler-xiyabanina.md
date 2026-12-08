@@ -25,6 +25,6 @@ Qar yağır Şəhidlər xiyabanına.
 Burda ağlayan kim, burda susan kim?
 Bizlərdən məhəbbət umub, küsən kim?
 Dən düşür torpağın saçına sanki,
-Qar yağır Şəbidlər xiyabanına.
+Qar yağır Şəhidlər xiyabanına.
 
 Dekabr, 1995

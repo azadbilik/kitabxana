@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Dünyanın bu karvan köçündən gəlib,
-Dözünıün bitməyən gücündən gəlib,
+Dözümün bitməyən gücündən gəlib,
 Yoxsa nağılların içindən gəlib, -
 Özü nağıllara dönən analar.
 
@@ -28,8 +28,8 @@ Dünyanı görməyə göz verdi bizə,
 Özünə bənzəyən qız verdi bizə,
 Ömrünü min yerə bölən analar...
 Özü şərik oldu ürək sirrinə,
-Gün oldn işlədi kişi yernıə,
-Bizinıçün od aldı kipriklərinə,
+Gün oldu işlədi kişi yerinə,
+Bizimçün od aldı kipriklərinə,
 Özü soyuqlarda donan analar.
 Oğulu sevinib,
 qızı güləndə, Sanki günəş gülür

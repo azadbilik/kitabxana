@@ -27,7 +27,7 @@ Gah aşkar ağladım, gah da ki gizli,
 Yerini boş görüb, bir mələküzlü
 Sevgiylə üzümə baxanda qayıt!
 
-Uyma, hər nadannın sözünə, uyma,
+Uyma, hər nadanın sözünə, uyma,
 Apar ürəyimi kəs qıyma-qıyma.
 
 Məni yurdsuz qoyma, yuvasız qoyma,

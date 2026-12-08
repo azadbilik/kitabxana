@@ -18,7 +18,7 @@ Buluddan ayrılan yağış kimi.
 Ana döşündən ayrılan körpə kimi
 Ayrılacaq ayaqlarımdan.
 Ürəyimdə sızlayacaq
-Kölgəsiz gəzməyin tənhalıği;
+Kölgəsiz gəzməyin tənhalığı;
 Kölgəmin kor gözü,
 kar qulağı
 Bu gün mənim qədər duyacaq

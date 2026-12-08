@@ -22,7 +22,7 @@ Dəniztək kükrəyib, çay kimi axdım,
 Mənimlə qalacaq bu qara bəxtim,
 Bəxtimi apara bilməyəcəksən.
 
-Günahın qarşma çıxacaq sənin,
+Günahın qarşına çıxacaq sənin,
 Tənhalıq qəlbini sıxacaq sənin,
 Ahım yandıracaq yaxacaq səni,
 Ahımı apara bilməyəcəksən.

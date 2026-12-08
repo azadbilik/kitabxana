@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=42
 status: DRAFT
 ---
-Bu yerdə könüllər bir ilk bäharlı,
+Bu yerdə könüllər bir ilk baharlı,
 Günəş təbəssümlə duman dağılar.
 Bu yerdə insanlar dağdan vüqarlı,
 Tilsimi qırılmış qaladı dağlar.
@@ -27,7 +27,7 @@ Donmuşam yerimdə, dilim bağlıdır.
 Elə nəğməlidir, elə sözlüdür,
 Bildim ki, Tərtər də qarabağlıdır.
 
-Qaışımdan bir igid keçdi vüqarla,
+Qarşımdan bir igid keçdi vüqarla,
 Dağlardan ayrılmış qayadı, sanki.
 Dayandı zirvədə o iftixarla
 Əlini göylorə dayadı, sanki.
