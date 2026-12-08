@@ -78,19 +78,11 @@ Mənlə yarın davası çox uzun olmaz, Saib,
 Çox uzatma sözü sən aya, ilə vurmagınan.
 
 # Təkbeytlər (unmatched)
-// matched ones imported: tekbeyt-3, 4, 5, 8, 9, 13, 15, 27, 28, 32, 34, 38, 39, 43, 44, 51; tekbeyt-10, 11 (saib-qezel-4570), 17, 19, 20, 25 (saib-qezel-4203), 53 belong to ghazals that already have a full translation
+// matched ones imported: tekbeyt-2, 3, 4, 5, 6, 8, 9, 13, 15, 27, 28, 32, 34, 36, 38, 39, 43, 44, 51; tekbeyt-10, 11 (saib-qezel-4570), 17, 19, 20, 25 (saib-qezel-4203), 53 belong to ghazals that already have a full translation
 
 // tekbeyt-1
 Nə qədər naz edəcəksən, a kaman kaşlı yarım,
 O kamanın oxuna dözməyə yoxdur qərarım.
-
-// tekbeyt-2
-Elə möhkəm qurulub qaşlarının hər kamanı
-Onları çəkməyə mən xəstədə o qüvvət hanı?
-
-// tekbeyt-6
-Ehtiyatla bax o yatmış gözəlin gözlərinə,
-Vay o dəmdən oyanıb baxsın o gözlər də sənə.
 
 // tekbeyt-7
 Yoxsulluğun əlindən təzə xilas olan kəs,
@@ -175,10 +167,6 @@ Sözün mənasındadır söz deyənin qüdrəti,
 // tekbeyt-35
 Kağız üstə hər kəsin inildəsə qələmi
 Bil ki, qələm tutanın başından aşıb qəmi.
-
-// tekbeyt-36
-Hövsələsiz adamla səfər etmə heç zaman,
-Şar kimi partlayacaq adicə bir təmasdan.
 
 // tekbeyt-37
 Gəlişinlə gedişin öz əlində olmayıb,
