@@ -193,6 +193,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'huseyn-abbaszade': { era: 'thaw', branch: 'prose' },
   'hemid-arzulu': { era: 'thaw', branch: 'prose' },
   'salam-sarvan': { era: 'independence', branch: 'poetry' },
+  'selim-babullaoglu': { era: 'independence', branch: 'poetry' },
   'isa-ismayilzade': { era: 'thaw', branch: 'poetry' },
   'ilyas-tapdiq': { era: 'thaw', branch: 'poetry' },
   'abay-dagli': { era: 'emigration', branch: 'poetry' },
@@ -286,7 +287,6 @@ export const MISSING: Missing[] = [
   // thaw
   // independence
   { name: 'Seymur Baycan', years: 'd. 1977', era: 'independence', branch: 'prose' },
-  { name: 'Səlim Babullaoğlu', years: 'd. 1972', era: 'independence', branch: 'poetry' },
   { name: 'Aqşin Yeniseyli', years: '', era: 'independence', branch: 'poetry' },
   // Second pass (2026-11-18): each name checked on its own az.wikipedia page
   { name: 'Məhəmməd ibn Bəis', years: 'IX əsr', era: 'early', branch: 'arabic', note: '«Mütəvəkkilə qəsidə»' },
