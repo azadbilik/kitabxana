@@ -8,7 +8,7 @@ originalLang: TR
 scriptDirection: LTR
 genre: PLAY
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=156986&pno=15'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=156986&pno=8'
 status: DRAFT
 ---
 *Piyes, 3 perde, 9 tablo*

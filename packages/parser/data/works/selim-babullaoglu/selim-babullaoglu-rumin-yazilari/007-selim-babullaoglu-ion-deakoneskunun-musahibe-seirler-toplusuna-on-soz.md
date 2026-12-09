@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=151'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=76'
 status: DRAFT
 ---
 Onun şeirlərinin ilk oxusu elə təəssürat yaradır ki, sanki adi, gündəlik şeylərdən danışır şair. Bir qadının dükan vitrinlərinə baxa-baxa hərgünkü gəzintisindən, bir başqa qadınla qatarda təsadüfi görüşdən, gözün qəfil bir ağaca və quşa sataşmasından, duadan, bir heykələ diqqətli baxışdan, divar saatının yerə düşüb sınmasından, səmaya dirənən nəzərlərdən... Bu sadalananların hamısı doğrudur, amma Deakoneskunun şeirlərinin həqiqi mahiyyəti bu təsvir pərdələrinin arxasında gizlənib. Deyirlər ki, sevirsənsə, hər şeyin var; sevmirsənsə, əlində olan heç bir şeyin mənası yoxdur. Eyni ifadəni “şair və reallıq” münasibətlərinə proyeksiya eləsən, yəqin, belə demək olar: şairin ideyası/inancı varsa, demək, hər şeyi var; ideyası yoxdursa, demək, heç nəyi yoxdur. İon Deakoneskunun inamı, ideyası bizi əhatə eləyən nəsnələri, hadisələri ekzistensial, soyuq varoluşdan, diri, demək ki, ən əhəmiyyətli və isti gerçəkliyə keçirir, onlara dərin məna və vaciblik qazandırır; və bu söylədiklərimi yozumla, sıradan şərhlə qarışdırmaq olmaz.

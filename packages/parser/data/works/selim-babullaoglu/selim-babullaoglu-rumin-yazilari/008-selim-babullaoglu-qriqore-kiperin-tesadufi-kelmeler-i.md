@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=167'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=84'
 status: DRAFT
 ---
 Qriqore Kiper Kişineunun çağdaş ədəbi coğrafiyasında, bəlkə, relyefində və ya landşaftında demək daha doğru olardı, vacib ərazi, nöqtədir, ötən yüzilliyin sonu və yeni minilliyin yaşadığımız hissəsində ciddi imzadır (illərlə bağlı qeydlər elə illər sonra daha aydın hiss olunacaq). Onun poeziyası gündəlik həyatın, gerçəkliyin zərif lirizmindən doğur, meditativ, pessimist, melanxolik, amma çox dəqiq, bir qədər asketik cizgilərlə təzahür edir. Robert Frost yadıma düşür. O deyirdi ki, mən yüngül çəkili optimizmdənsə, ağırçəkili pessimizmə üstünlük verirəm.

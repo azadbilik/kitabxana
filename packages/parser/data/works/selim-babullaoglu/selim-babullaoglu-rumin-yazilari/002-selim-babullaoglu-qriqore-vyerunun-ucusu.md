@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=55'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=28'
 status: DRAFT
 ---
 Şərq şairlərinin, şeirşünaslarının bir təyini var, böyük şairlər, həqiqi şeirlər haqqında danışanda bəzən “səhli-mümtənə” ifadəsini işlədirlər, yəni asan görünən, ancaq az qala, mümkünsüz...

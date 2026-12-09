@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=179'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=90'
 status: DRAFT
 ---
 Nikolae Spetarunu şair kimi, şeirləri ilə tanımışam. Şəxsi ünsiyyətimiz bir xeyli yazışmalardan sonra baş tutub. Sonralar Kişineuda, Bakıda, Yaşda, İstanbulda xeyli söhbətlər eləmişik. Məktublarımızdan, yəqin, 150-160 səhifəlik bir kitab “düzəltmək” olar. Telefon-whatsapp danışıqlarımızı da üstünə gəlsəniz, daha bir cild mümkündür.

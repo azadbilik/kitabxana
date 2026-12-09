@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=100'
 status: DRAFT
 ---
 2017-ci ilin martı, ya apreli idi. Xalq yazıçısı Çingiz Abdullayevdən zəng gəldi. Dedi ki, Moldovanın Bakıdakı səfiri cənab George Leuka sənə zəng eləmək istəyir, “nömrənizi verə bilərəmmi?” deyə soruşdu.“Ola bilsin, Kişineuya, festivala gedəsiz. Anar müəllimlə məsləhətləşdik, siz bizim Bədii Tərcümə Mərkəzinin rəhbərisiz, əlaqə də yaradarsız...” – dedi.

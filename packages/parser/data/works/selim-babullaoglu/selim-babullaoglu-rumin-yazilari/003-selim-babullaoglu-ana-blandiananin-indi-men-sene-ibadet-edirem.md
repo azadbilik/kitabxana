@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=67'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=34'
 status: DRAFT
 ---
 Atası George Koman/Gheorghe Coman pravoslav keşişiydi. Sovetlərlə yanaşı, bütün Şərqi Avropanı da pəncəsi altında əzən Stalin rejimi və kommunist ideologiyasının tüğyan etdiyi dövrdə gizlin-aşkar moizələr oxuyur, isti pal-paltar qoyulmuş çantası həmişə yanında hazır vəziyyətdə olurdu; hər an – gündüz, ya gecənin istənilən vaxtı onu da başqaları kimi apara bilərdilər. 37-ci ilin ağır sınaqlarını yaşamış azərbaycanlılar üçün bu, tanış hadisəydi. “Xalq düşməni” damğasıyla dəfələrlə tutulan keşiş Koman sonuncu həbsdən azad ediləndən bir neçə gün sonra, 1964-cü ildə təsadüf və qəza nəticəsində həlak olmuşdu...

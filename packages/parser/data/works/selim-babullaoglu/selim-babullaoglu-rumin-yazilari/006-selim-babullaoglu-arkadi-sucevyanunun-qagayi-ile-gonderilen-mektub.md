@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=65'
 status: DRAFT
 ---
 Həmişə yenilik axtarışında olan insan ədəbiyyatdan, amma xüsusən hisslərin və düşüncələrin sıxılmış, qatı təzahürü olan poeziyadan yenilik gözləyirsə də, oxu, mütaliə prosesində daha çox ona tanış olan məqamlara, yaşantılara, “mən də bu cür fikirləşmişdim”, “mən də bunu və bu cür hiss etmişəm” pıçıltısıyla sevinir. Litva şairi Antanas Yoninasın təxminən sitat etdiyim, çoxları kimi mənim də bölüşdüyüm bu fikrinin xeyli səbəbləri var, biri, bəlkə də, ən əsası budur ki, insan həmişə özünü başqa biri ilə tutuşdurmaq, öz nüsxəsini tapmaq, görmək istəyir; bu, tənhalıqdan, yadlaşmaqdan özünü qorumaq instinktidir.

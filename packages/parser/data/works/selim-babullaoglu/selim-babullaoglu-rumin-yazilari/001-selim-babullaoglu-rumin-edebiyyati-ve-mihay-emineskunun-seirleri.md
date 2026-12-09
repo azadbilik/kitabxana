@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=15'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=8'
 status: DRAFT
 ---
 Rumındilli (Rumıniya və Moldova) ədəbiyyatının klassiki, görkəmli şair, “Avropanın sonuncu böyük romantiki” adlandırılan Mihay Emineskunun seçmə şeirlərinin toplandığı və məşhur “Dan ulduzu” poemasının da daxil edildiyi eyniadlı kitaba “soz söz”ün lap əvvəlində Emineskunun aid olduğu dövrdən bu yana rumın ədəbiyyatının tarixinə qısa nəzər salmağı və bu ədəbiyyatın dilimizə tərcüməsi ilə bağlı bəzi məlumatları verməyi bir əsas səbəbdən doğru hesab edirik. Şeiri, poeziyanı təmsil etmək hüququ olan şairlər çoxdur və dünya xalqlarının ədəbiyyat tarixi belə şair adları ilə zəngindir. Amma dili və xalqı təmsil etmək hüququ olan şairlər azdır. Çünki bütün böyük şairlər özündən əvvəlki ənənələrin, mənsub olduğu xalqın folklorunun kamil qəbuledicisi olmaqla yanaşı, həm də özündən keçirdiyi, yenilədiyi irsin sonrakı ədəbi nəsillərə ən ötürücüləridirlər. Elə Eminesku kimi. Ona görə düşünürük ki, Mihay Emineskunun seçmə şeirlərinin toplandığı bu kitabda bir az da onun bayraqdarı olduğu ədəbiyyatın tarixi və dilimizə tərcüməsi ilə bağlı bəzi tədqiqatlara əsaslanaraq ümumiləşdirdiyimiz məlumatları oxuculara təqdim edək.

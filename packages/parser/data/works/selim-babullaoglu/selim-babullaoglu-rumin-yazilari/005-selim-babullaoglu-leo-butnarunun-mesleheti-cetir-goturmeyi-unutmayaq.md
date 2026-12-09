@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=56'
 status: DRAFT
 ---
 Həmdərdlik şəxsin əsas səciyyəvi xassəsinə çevriləndə, bu isə ancaq qəlbin tərbiyəsi ilə mümkün olur, şəxs(iyyət)in miqyası böyüyür, üstəgəl həmin şəxs sənətlə məşğul olursa, onda sənətin, sənətkarın reflektivliyi ictimai məzmun və güc qazanmış olur.

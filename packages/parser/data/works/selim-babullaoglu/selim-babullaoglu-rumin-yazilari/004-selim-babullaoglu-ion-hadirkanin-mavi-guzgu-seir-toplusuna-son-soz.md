@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=99'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=988590&pno=50'
 status: DRAFT
 ---
 Biz poeziyanın getdikcə marginallaşdığı, süni intellektin şairlik, bəstəkarlıq, rəssamlıq iddiasında olduğu dövrə qədəm basmışıq. İndi rəqəmsal, sosial platformalar tənha adamın yolu üstündəki lampaları taqətsiz, xəstəhal işıq dirəklərini çoxa!- dan palçıqlı nohur kimidir, onları çoxaldır, göz qamaşdırır və bizi aldadır. Yox, bu, qətiyyən gedişatı inkar eləmək, yaxud nəyinsə qabağını almaq istəyən adamın sözləri deyil...
