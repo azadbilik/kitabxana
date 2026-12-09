@@ -23,32 +23,17 @@ Qoçəli cəld qaçıb kəpənəyi tutdu, tor səbətin içinə saldı, başın�
 @@ 005
 
 – Şahzadə xanım, mən sizə vurulmuşam, yalvarıram, ikimiz də böyüyəndən sonra mənim arvadım olun.
-Qoçəlinin sözü qurtarmamışdı ki, padşahın qızı onun
-üzünə bərk bir sillə çəkib qışqırdı:
+Qoçəlinin sözü qurtarmamışdı ki, padşahın qızı onun üzünə bərk bir sillə çəkib qışqırdı:
 – Ay miskin nökər, sənin nə haqqın var mənə aşiq olasan?
-Məgər unutmusan ki, mən şahzadə xanımam, sən mənim
-nökərimsən? Sənin heç mənim itimin də qapısında dayanmağa ləyaqətin yoxdur, küçüyün biri küçük, rədd ol, gözümdən itil! Get kəniz-qaravaşlarıma de, gəlsinlər məni aparsınlar,
-səni də çıxarıb bayıra atsınlar. İstəmirəm murdar gözlərin bir
-daha mənim üzümə sataşsın!
-Qoçəli, kor-peşman gedib kəniz-qaravaşları çağırdı. Kəniz-qaravaşlar gəlib gördülər padşahın qızı huşsuz düşüb qalıbdır. Qoçəlinin üstünə cumub dedilər: şahın qızının başına nə
-oyun açmısan?
+Məgər unutmusan ki, mən şahzadə xanımam, sən mənim nökərimsən? Sənin heç mənim itimin də qapısında dayanmağa ləyaqətin yoxdur, küçüyün biri küçük, rədd ol, gözümdən itil! Get kəniz-qaravaşlarıma de, gəlsinlər məni aparsınlar, səni də çıxarıb bayıra atsınlar. İstəmirəm murdar gözlərin bir daha mənim üzümə sataşsın!
+Qoçəli, kor-peşman gedib kəniz-qaravaşları çağırdı. Kəniz-qaravaşlar gəlib gördülər padşahın qızı huşsuz düşüb qalıbdır. Qoçəlinin üstünə cumub dedilər: şahın qızının başına nə oyun açmısan?
 Qoçəli dedi:
-– Mən ona heç nə eləməmişəm. Özü əsəbiləşdi, məni döydü,
-dü, huşunu itirdi. Nəyə deyirsiniz, and içim.
-Amma heç kəs inanmadı. Şərbət, gülab gətirdilər, qızı ayıltdılar, təxtin üstündə qəsrə apardılar. Şahın qızı onlara buyurdu
-du ki, gedin atama deyin, bu naməhrəm, murdar nökəri it kimi
-qovsun. İstəmirəm murdar gözləri mənim üzümə sataşsın.
-Padşah buyurdu, elə o dəqiqə Qoçəlini, doğrudan da, it
-kimi qəsrdən bayıra atdılar. Şahın qızı bir neçə gün xəstələndi.
-Gündə bir neçə həkim başı üstündə növbə çəkirdi. Nəhayət,
-özü dedi ki, daha sağalmışam. Həkimləri yola saldılar.
+– Mən ona heç nə eləməmişəm. Özü əsəbiləşdi, məni döydü, huşunu itirdi. Nəyə deyirsiniz, and içim.
+Amma heç kəs inanmadı. Şərbət, gülab gətirdilər, qızı ayıltdılar, təxtin üstündə qəsrə apardılar. Şahın qızı onlara buyurdu ki, gedin atama deyin, bu naməhrəm, murdar nökəri it kimi qovsun. İstəmirəm murdar gözləri mənim üzümə sataşsın.
+Padşah buyurdu, elə o dəqiqə Qoçəlini, doğrudan da, it kimi qəsrdən bayıra atdılar. Şahın qızı bir neçə gün xəstələndi.
+Gündə bir neçə həkim başı üstündə növbə çəkirdi. Nəhayət, özü dedi ki, daha sağalmışam. Həkimləri yola saldılar.
 
-İllər ötdükcə şah qızının təkəbbürü artırdı. Adamları it
-yerinə belə qoymurdu. Belə ki, on yeddi-on səkkiz yaşına
-nə çatanda buyurdu: heç kəsin ona baxmağa, pak bədənini
-öz baxışı ilə murdarlamağa haqqı yoxdur. Əgər nökər və ya
-kənizlərdən biri ona baxsaydı, əməlli-başlı kötək yeyəcək,
-cınqırını çıxarsaydı, şahın qızının əyləncə üçün bağda saxladığı ac canavarların diri-diri qabağına atılacaqdı. Şah elə məhz bu işlərin xətri üçün qızını çox sevirdi, həmişə qızına deyirdi:
+İllər ötdükcə şah qızının təkəbbürü artırdı. Adamları it yerinə belə qoymurdu. Belə ki, on yeddi-on səkkiz yaşına nə çatanda buyurdu: heç kəsin ona baxmağa, pak bədənini öz baxışı ilə murdarlamağa haqqı yoxdur. Əgər nökər və ya kənizlərdən biri ona baxsaydı, əməlli-başlı kötək yeyəcək, cınqırını çıxarsaydı, şahın qızının əyləncə üçün bağda saxladığı ac canavarların diri-diri qabağına atılacaqdı. Şah elə məhz bu işlərin xətri üçün qızını çox sevirdi, həmişə qızına deyirdi:
 
 @@ 006
 
@@ -583,39 +568,18 @@ Padşah şam yeyib yatdı. Səhər tezdən durub yola düşdü, gün batan vaxt 
 
 @@ 022
 
-Kişi dedi: Gözüm üstə yerin var. Şam süfrəsinin başında
-padşah dedi: Öz sirrini mənə söyləməyincə süfrəyə əl uzadan
-deyiləm.
+Kişi dedi: Gözüm üstə yerin var. Şam süfrəsinin başında padşah dedi: Öz sirrini mənə söyləməyincə süfrəyə əl uzadan deyiləm.
 
-Azançı dedi: Mən indiyəcən sirrimi bir adama açıb
-deməmişəm. Amma filan şəhərdə bir kişi yaşayır, arvadını
-qəfəsdə dustaq eləyib, iti də qəfəsin yanına bağlayıb. Yemək
-vaxtı kişi xörək qabını itin qabağına qoyur, itdən artıq qalanı aparıb arvada verir. Arvad yeməyə əl vurmur. Kişi durub
-bir quru kəllə gətirir. Arvadın gözü qabağında onu ağacla
-döyəcləyir. Arvad deyir: "Dəymə, yeyərəm!". Baba dərviş,
-əgər sən bu işlərin sirrini mənə desən, mən öz sirrimi sənə
-söylərəm. Onu da bil ki, bu işin dalınca çoxları gediblər, amma
-salamat qayıtmayıblar.
+Azançı dedi: Mən indiyəcən sirrimi bir adama açıb deməmişəm. Amma filan şəhərdə bir kişi yaşayır, arvadını qəfəsdə dustaq eləyib, iti də qəfəsin yanına bağlayıb. Yemək vaxtı kişi xörək qabını itin qabağına qoyur, itdən artıq qalanı aparıb arvada verir. Arvad yeməyə əl vurmur. Kişi durub bir quru kəllə gətirir. Arvadın gözü qabağında onu ağacla döyəcləyir. Arvad deyir: "Dəymə, yeyərəm!". Baba dərviş, əgər sən bu işlərin sirrini mənə desən, mən öz sirrimi sənə söylərəm. Onu da bil ki, bu işin dalınca çoxları gediblər, amma salamat qayıtmayıblar.
 
 Padşah yenə də sübh tezdən yola düşdü. Nahar çağı bir çinar ağacının yanına çatdı. Hava çox isti idi. Öz-özünə dedi:
-Yaxşısı budur, çinar ağacının altında bir az uzanıb dincəlim,
-sonra yola düşüm. Bir az huşlanan kimi, səs-küyə yuxudan
-ayıldı. Gördü bir əjdaha ağaca dırmaşır, simurqun balaları ağacın başında çığırışırlar. Padşah qalxıb qılıncını çəkdi,
-əjdahanı şaqqaladı, bir şaqqasını simurğun balalarına verdi,
-o biri şaqqasını da bir yana atdı ki, anaları gəlib yesin. Sonra
-yenə də başını atıb yatdı.
+Yaxşısı budur, çinar ağacının altında bir az uzanıb dincəlim, sonra yola düşüm. Bir az huşlanan kimi, səs-küyə yuxudan ayıldı. Gördü bir əjdaha ağaca dırmaşır, simurqun balaları ağacın başında çığırışırlar. Padşah qalxıb qılıncını çəkdi, əjdahanı şaqqaladı, bir şaqqasını simurğun balalarına verdi, o biri şaqqasını da bir yana atdı ki, anaları gəlib yesin. Sonra yenə də başını atıb yatdı.
 
-Bir az keçdi, simurq balalarının yanına qayıdıb, padşahı
-gördü, öz-özünə dedi: yaxşı girə salmışam, hər il gəlib mənim
-balalarımı yeyib aradan çıxırsan, elə bilirsən əlimdən sağ qurtaracaqsan?
+Bir az keçdi, simurq balalarının yanına qayıdıb, padşahı gördü, öz-özünə dedi: yaxşı girə salmışam, hər il gəlib mənim balalarımı yeyib aradan çıxırsan, elə bilirsən əlimdən sağ qurtaracaqsan?
 
-Simurq gedib böyük bir daş götürüb gətirdi, istədi padşahın başına salsın. Bu vaxt balaları çığırıb dedilər: Anacan,
-nə edirsən, əl saxla, onu öldürmə! O bizi qorudu. Əjdaha bizi
-yemək istəyirdi, o qoymadı.
+Simurq gedib böyük bir daş götürüb gətirdi, istədi padşahın başına salsın. Bu vaxt balaları çığırıb dedilər: Anacan, nə edirsən, əl saxla, onu öldürmə! O bizi qorudu. Əjdaha bizi yemək istəyirdi, o qoymadı.
 
-Simurq daşı aparıb yerinə qoydu, bir qanadını suya batı-rib, şahın üzünə çəkdi. Padşah oyandı, gördü simurq başı üstə
-oturubdur, qorxub yerindən dik atıldı. Simurq dedi: Ay insan,
-haraya gedirsən, bu tərəflərə nə üçün gəlmisən?
+Simurq daşı aparıb yerinə qoydu, bir qanadını suya batı-rib, şahın üzünə çəkdi. Padşah oyandı, gördü simurq başı üstə oturubdur, qorxub yerindən dik atıldı. Simurq dedi: Ay insan, haraya gedirsən, bu tərəflərə nə üçün gəlmisən?
 
 @@ 023
 
@@ -1483,31 +1447,18 @@ Hatəmin qırxqapılı qəsri vardı. Hər gün camaat evinə gəlib yeyər-iç�
 Bir gün bir dərviş gəlib süfrə başında əyləşdi. Xörəyini yeyib, durub getdi, bir nimçə də qızıl aldı. Sonra ikinci qapıdan gəldi, yenə də yeyib getdi. İstədi üçüncü qapıdan keçsin, qarşısını kəsib dedilər: Tamahkarsan? İki dəfə gəlib yedin, iki nimçə aldın. Daha nə istəyirsən?
 
 Dərviş qızılları yerə atıb dedi: Ay-hay, əcəb Hatəm imiş bu! Bizim padşahın qızının bir qəsri var, qırx qapılı. Hər qırx qapıdan girib, çörək yeyib, qızıl ala bilirsən. Sayıb eləyən də yoxdur.
-Hatəm bu sözləri eşidib təəccübləndi, öz-özünə dedi: Gərək
-gedib qızı görüb alam.
+Hatəm bu sözləri eşidib təəccübləndi, öz-özünə dedi: Gərək gedib qızı görüb alam.
 Bir gün dərvişin dediyi şəhərə gəldi, padşahın evini tapdı.
-Bir neçə qapıdan içəri girdi, çörəyini yeyib, bayıra çıxanda ona
-bir nimçə dolu qızıl verdilər. İkinci qapıdan içəri girdi, yenə
-də əvvəlki kimi elədilər. Sözün qisası, qırx qapıdan girdi, qırx
-nimçə də qızıl aldı. Bir adam soruşmadı ki, neçə dəfə gəlib-gedibdi. Axırda gəldi qızın yanına, dedi: Sən gərək mənim ar-vadim olasan!
+Bir neçə qapıdan içəri girdi, çörəyini yeyib, bayıra çıxanda ona bir nimçə dolu qızıl verdilər. İkinci qapıdan içəri girdi, yenə də əvvəlki kimi elədilər. Sözün qisası, qırx qapıdan girdi, qırx nimçə də qızıl aldı. Bir adam soruşmadı ki, neçə dəfə gəlib-gedibdi. Axırda gəldi qızın yanına, dedi: Sən gərək mənim ar-vadim olasan!
 Qız dedi: Mənim süd pulum çox bahadı, sən onun öhdəsindən gələ bilməzsən.
 Hatəm dedi: Sənin işin olmasın, nə qədərdi de.
-Qız dedi: Filan şəhərdə bir azançı var, axşamlar, gülə-gülə,
-sevinə-sevinə dama çıxıb azanını verir, azanı qurtaran kimi
-baş-gözünə döyüb huşunu itirir, sən əgər bunun səbəbini
-bilsən, mətləbin nə olduğunu öyrənsən, mən sənin arvadın
-olaram.
+Qız dedi: Filan şəhərdə bir azançı var, axşamlar, gülə-gülə, sevinə-sevinə dama çıxıb azanını verir, azanı qurtaran kimi baş-gözünə döyüb huşunu itirir, sən əgər bunun səbəbini bilsən, mətləbin nə olduğunu öyrənsən, mən sənin arvadın olaram.
 Hatəm durub azançı kişinin şəhərinə sarı üz qoydu. Soruşa-soruşa gəlib onun evini tapdı. Gördü kişi gülə-gülə, sevinə-sevinə çıxdı dama, başladı azan verməyə, azanı deyib qurtaran kimi, üz-gözünə döyüb, huşunu itirdi, elə ki, özünə gəldi,
 Hatəm ona yaxınlaşıb dedi: Bu gecə mən sənin qonağınam.
 Azançı dedi: Neynək, gəl gedək.
-Süfrə açılanda Hatəm kənara çəkilib dedi: Bu sirri açıb
-mənə söyləməyincə, çörəyə əl vuran deyiləm.
-Azançı dedi: Qardaş, gəl şamını ye. Mən öz sirrimi heç
-kəsə açmaram. Hatəm əl çəkmədi. Azançı dedi: İndi ki, sən
-bu qədər üz vurursan, bil ki, filan şəhərdə bir kor dilənçi var,
-nə qədər ona pul versən, deyər: «İnsaflı ol!» Nə eləsən deyər:
-«İnsaflı ol!» Əgər sən bu mətləbi aça bilsən və mənə söyləsən,
-mən öz sirrimi sənə söylərəm.
+Süfrə açılanda Hatəm kənara çəkilib dedi: Bu sirri açıb mənə söyləməyincə, çörəyə əl vuran deyiləm.
+Azançı dedi: Qardaş, gəl şamını ye. Mən öz sirrimi heç kəsə açmaram. Hatəm əl çəkmədi. Azançı dedi: İndi ki, sən bu qədər üz vurursan, bil ki, filan şəhərdə bir kor dilənçi var, nə qədər ona pul versən, deyər: «İnsaflı ol!» Nə eləsən deyər:
+«İnsaflı ol!» Əgər sən bu mətləbi aça bilsən və mənə söyləsən, mən öz sirrimi sənə söylərəm.
 
 @@ 050
 
@@ -1524,34 +1475,18 @@ Hatəm dedi: Bu kör-köhnəni atın yerə, mənə qulaq asın görün nə deyir
 Divlər çox sevindilər, dedilər: Əlbəttə Adəm övladı ağıllı olur, bilir irsi necə bölüşdürsün.
 
 Hatəm üç dənə ox çıxartdı, var gücü ilə yayı çəkib oxları bir-bir atdı. Divlər oxların dalınca qaçdılar. Hatəm tez üzüyü götürüb barmağına taxdı, xalçanın üstündə oturdu, süfrəni də qoltuğuna vurub dedi: Həzrət Süleymanın eşqinə məni Gül ilə Sinavərin evinə apar!
-Bircə göz qırpımında gedib bir şəhərə çatdı. Bir böyük
-imarət gördü. Qapını döyüb dedi: Allah qonağıyam, qoyun
-bu gecə burada yatım.
+Bircə göz qırpımında gedib bir şəhərə çatdı. Bir böyük imarət gördü. Qapını döyüb dedi: Allah qonağıyam, qoyun bu gecə burada yatım.
 Dedilər: Gəl içəri.
-Hatəm içəri girdi, gördü otağın bir küncündə iri bir qəfəs
-var, qəfəsin də içində yekə bir qatır. Otağın bir tərəfində isə
-bir it bağlanmışdır.
-Hatəm heç bir söz demədi, keçib oturdu. Şam başında kişi
-sinini doldurdu, qoydu itin qabağına, it yeyib doyandan sonra
-artığını apardı qoydu qatırın qabağına. Qatır xörəyə dodağını
-vurmadı. Kişi getdi bir qurumuş kəllə gətirdi, qatırın gözü qabağında ona bir neçə ağac vurdu. Qatır yeməyə başladı. Sonra
-kişi Hatəmə dedi: Qardaş, bismillah...
-Hatəm dedi: Bu qatırla itin əhvalatını mənə söyləməyincə,
-mən çörəyə əl vuran deyiləm.
-Kişi dedi: İndiyəcən heç kəs mənim sirrimdən xəbərdar
-olmayıb, hər kəsə başımın qəzasın söyləsəm, onu öldürərəm.
-Sən də əgər istəyirsən başın salamat qalsın, çörəyini ye. Neçə
-gün istəyirsən, qal mənim yanımda. Sonra da yolunu tut, get
-işinin-gücünün dalınca.
+Hatəm içəri girdi, gördü otağın bir küncündə iri bir qəfəs var, qəfəsin də içində yekə bir qatır. Otağın bir tərəfində isə bir it bağlanmışdır.
+Hatəm heç bir söz demədi, keçib oturdu. Şam başında kişi sinini doldurdu, qoydu itin qabağına, it yeyib doyandan sonra artığını apardı qoydu qatırın qabağına. Qatır xörəyə dodağını vurmadı. Kişi getdi bir qurumuş kəllə gətirdi, qatırın gözü qabağında ona bir neçə ağac vurdu. Qatır yeməyə başladı. Sonra kişi Hatəmə dedi: Qardaş, bismillah...
+Hatəm dedi: Bu qatırla itin əhvalatını mənə söyləməyincə, mən çörəyə əl vuran deyiləm.
+Kişi dedi: İndiyəcən heç kəs mənim sirrimdən xəbərdar olmayıb, hər kəsə başımın qəzasın söyləsəm, onu öldürərəm.
+Sən də əgər istəyirsən başın salamat qalsın, çörəyini ye. Neçə gün istəyirsən, qal mənim yanımda. Sonra da yolunu tut, get işinin-gücünün dalınca.
 Hatəm dedi: Yox, deməyincə yeyən deyiləm.
-Kişi Hatəmin əlindən tutub apardı qəbiristana, dedi: Bax,
-bunları ki, görürsən, hamısı sənin kimi əl çəkməyib, əhvalatı
-bilmək istəyiblər, mən onlara danışıb, sonra da başlarını
-kəsmişəm.
+Kişi Hatəmin əlindən tutub apardı qəbiristana, dedi: Bax, bunları ki, görürsən, hamısı sənin kimi əl çəkməyib, əhvalatı bilmək istəyiblər, mən onlara danışıb, sonra da başlarını kəsmişəm.
 Hatəm dedi: Mənim qanım onların qanından qırmızı deyil.
 Mənə də söylə, sonra ürəyin necə istəyir, elə də elə.
-Kişi dedi: Çox gözəl. İndi gəl şamını ye. Başıma gələnlərə
-qulaq as!
+Kişi dedi: Çox gözəl. İndi gəl şamını ye. Başıma gələnlərə qulaq as!
 Şamdan sonra kişi dedi: Yaxşı qulaq ver! Mənim adım
 Sinavərdi. Bir əmiqızım vardı. Onu mənə aldılar. Bu əmiqızı gecəyarısı hardansa gəlib yorğanın altına girirdi. Durub baxırdım, görürdüm bədəni buz kimi soyuqdur.
 
@@ -1577,35 +1512,19 @@ Bir gün həyətdə oturmuşdum. Ürəyim ağrıyırdı. Tərpənməyə heyim yo
 
 @@ 052
 
-Qəzadan ev sahibi oyaq idi. Bu yarpaqları götürüb həvəngdə
-döydü, suya qatdı, su qızandan sonra tökdü başıma.
+Qəzadan ev sahibi oyaq idi. Bu yarpaqları götürüb həvəngdə döydü, suya qatdı, su qızandan sonra tökdü başıma.
 
-Mən təzədən adam oldum. Durub gəldim öz evimə, elə
-ayağımı içəri qoyan kimi əmiqızım yenə də bir ovsun oxuyub üzümə püflədi, dedi: «Get, it küçüyü!» Oldum bir küçük.
-Məni döyüb bayıra atdılar. Qəssab dükanına getdim, mənə
-bir sümük atdı, yemədim. Bir tikə ət atdı, onu da yemədim.
-Yediyi kababdan bir tikə götürüb mənə verdi, mən götürüb
-ağzıma qoydum. Qəssab dostuna dedi: Bax, heç özgə itlərə
-oxşamır, elə bil adamdır.
+Mən təzədən adam oldum. Durub gəldim öz evimə, elə ayağımı içəri qoyan kimi əmiqızım yenə də bir ovsun oxuyub üzümə püflədi, dedi: «Get, it küçüyü!» Oldum bir küçük.
+Məni döyüb bayıra atdılar. Qəssab dükanına getdim, mənə bir sümük atdı, yemədim. Bir tikə ət atdı, onu da yemədim.
+Yediyi kababdan bir tikə götürüb mənə verdi, mən götürüb ağzıma qoydum. Qəssab dostuna dedi: Bax, heç özgə itlərə oxşamır, elə bil adamdır.
 
-Neçə gün orada qaldım. Yenə də bir gün iki quş gəlib
-ağaca qondu. Biri dedi: Bacı!.. O birisi dedi: Can bacı!..
+Neçə gün orada qaldım. Yenə də bir gün iki quş gəlib ağaca qondu. Biri dedi: Bacı!.. O birisi dedi: Can bacı!..
 Dedi: Bilirsən bu kimdi? Dedi: Yox. Dedi: Bu haman
 Sinavərdi ki, əmiqızısı onu ulaq eləmişdi, indi də it eləyibdir.
-Kaş ki, bu qəssab oyaq olub bizim sözlərimizi eşidəydi. İti hamama aparsa, bu duanı ona oxusa, xəzinəyə batırsa, it cildini
-atıb, adam olar. Sonra özü də duanı əzbərləsə, oxusa, əmisi
-qızının yanına çatan kimi ona püfləsə, əmiqızısının ovsunu
-kar kəsməz.
+Kaş ki, bu qəssab oyaq olub bizim sözlərimizi eşidəydi. İti hamama aparsa, bu duanı ona oxusa, xəzinəyə batırsa, it cildini atıb, adam olar. Sonra özü də duanı əzbərləsə, oxusa, əmisi qızının yanına çatan kimi ona püfləsə, əmiqızısının ovsunu kar kəsməz.
 
-Qəzadan qəssab oyaq idi. Məni hamama apardı, duanı oxudu,
-du, məni xəzinəyə saldı, yenə adam oldum. Quşların duasını
-neçə dəfə təkrar elədim, əzbərlədim. Sonra gəldim evə. Yolda
-duanı bir üzdən oxuyurdum ki, qapı açıldı, Gül çıxdı eşiyə.
-Tez duanı ona üfürdüm, dedim: «Get qatır!» Əmiqızım qatır
-oldu. Onu tutdum, otağın bir bucağında bağladım. O vaxtdan
-bəri itimin artığını tökürəm qabağına, onu yemir, quldurbaşının
-nın kəlləsini gətirirəm, gözünün qabağında ona bir neçə ağac
-çəkirəm, başlayır yeməyə.
+Qəzadan qəssab oyaq idi. Məni hamama apardı, duanı oxudu, məni xəzinəyə saldı, yenə adam oldum. Quşların duasını neçə dəfə təkrar elədim, əzbərlədim. Sonra gəldim evə. Yolda duanı bir üzdən oxuyurdum ki, qapı açıldı, Gül çıxdı eşiyə.
+Tez duanı ona üfürdüm, dedim: «Get qatır!» Əmiqızım qatır oldu. Onu tutdum, otağın bir bucağında bağladım. O vaxtdan bəri itimin artığını tökürəm qabağına, onu yemir, quldurbaşının kəlləsini gətirirəm, gözünün qabağında ona bir neçə ağac çəkirəm, başlayır yeməyə.
 
 Mənim başımın qəzası bu idi. İndi ki, sirrimdən agah oldun, gərək sənin başını kəsəm.
 
@@ -1613,40 +1532,24 @@ Hatəm dedi: Olsun, izin ver iki rükət namaz qılım sonra.
 
 @@ 053
 
-Xalçanı yerə döşədi, oturdu üstündə, sonra üzüyü taxdı
-barmağına, dedi: Həzrət Süleymanın eşqinə, məni apar – «İnsaflı ol!» dilənçinin evinə.
+Xalçanı yerə döşədi, oturdu üstündə, sonra üzüyü taxdı barmağına, dedi: Həzrət Süleymanın eşqinə, məni apar – «İnsaflı ol!» dilənçinin evinə.
 
 Sinavər xəbər tutunca, Hatəm dilənçinin evində idi. Kor
 Hatəmin qayıtmasını anlayan kimi dedi: Qayıtdın?!
 
-Hatəm dedi: Əlbəttə ki, qayıtdım. Sonra bütün əhvalatı
-kora danışdı. Kor dedi: Onda mənim əhvalatıma qulaq as!
+Hatəm dedi: Əlbəttə ki, qayıtdım. Sonra bütün əhvalatı kora danışdı. Kor dedi: Onda mənim əhvalatıma qulaq as!
 
 Biz qardaşdan da yaxın iki yoldaş idik. İkimiz də çoban.
 Camaatın qoyunlarını otarırdıq.
 
-Bir gün süd sağıb badyaya doldurmuşduq, qoymuşduq soyusun, qaşığı da badyanın üstünə qoymuşduq. Dostum uzandı,
-dı, dedi: «Süd soyuyan kimi məni oyat, içək». Başını qoyub
-yatdı. Mən başı üstündə oturmuşdum, ona baxırdım. Gördüm kiçik bir milçək burnundan çıxıb, qaşığın üstünə qondu.
-Yavaş-yavaş yeriyib, qaşığın o biri ucundan gəldi aşağı, gedib
-bir daş qalağına çatdı. Süd soyuyan kimi yoldaşımı səslədim,
-gördüm milçək tələm-tələsik yenə də qaşığın üstündən keçdi,
-di, gedib yoldaşımın burnuna girdi. Dostum durub oturdu.
+Bir gün süd sağıb badyaya doldurmuşduq, qoymuşduq soyusun, qaşığı da badyanın üstünə qoymuşduq. Dostum uzandı, dedi: «Süd soyuyan kimi məni oyat, içək». Başını qoyub yatdı. Mən başı üstündə oturmuşdum, ona baxırdım. Gördüm kiçik bir milçək burnundan çıxıb, qaşığın üstünə qondu.
+Yavaş-yavaş yeriyib, qaşığın o biri ucundan gəldi aşağı, gedib bir daş qalağına çatdı. Süd soyuyan kimi yoldaşımı səslədim, gördüm milçək tələm-tələsik yenə də qaşığın üstündən keçdi, gedib yoldaşımın burnuna girdi. Dostum durub oturdu.
 Dedi: Nə üçün məni oyatdın, qardaş! Gözəl bir yuxu görürdüm.
-düm. Yuxuda gördüm, süd dəryasından keçib, bir qalaya çatdım, qalanın içinə girdim, orada nə görsəm yaxşıdı, gördüm
-qızıl-cavahiratla dolu min küp bir-birinin yanına düzülüb.
+düm. Yuxuda gördüm, süd dəryasından keçib, bir qalaya çatdım, qalanın içinə girdim, orada nə görsəm yaxşıdı, gördüm qızıl-cavahiratla dolu min küp bir-birinin yanına düzülüb.
 Ciblərimi doldurmaq istəyirdim ki, məni oyatdın. Dedim:
-Qardaş, bu yuxu deyil. Dur ayağa gedək, mən sənə elə şeylər
-göstərim ki, sən ömründə görməmisən.
+Qardaş, bu yuxu deyil. Dur ayağa gedək, mən sənə elə şeylər göstərim ki, sən ömründə görməmisən.
 
-Gəldik daş qalağının yanına, daşları götürdük, yeri qazdıq,
-küplərin qapağı torpaqdan çıxdı. Təzədən daşları düzdük
-yerinə, kəndə gəldik. Camaatın qoyunlarını özlərinə tapşırıb,
-dedik: Daha çobanlıq eləmək istəmirik. Bir neçə çuval, bir az
-da kəndir götürüb, xəzinənin yanına gəldik. Yoldaşım içəri
-girdi, mən yuxarıda dayanıb, ipi salladım. Yoldaşım küplərin
-başına kəndiri bağlayıb bir-bir yuxarı verirdi. Axırıncı küpün
-ipini sallayanda, şeytan məni tovlayıb dedi: Başına bir daş sə-salim ölsün, bütün qızıllar özümünkü olsun.
+Gəldik daş qalağının yanına, daşları götürdük, yeri qazdıq, küplərin qapağı torpaqdan çıxdı. Təzədən daşları düzdük yerinə, kəndə gəldik. Camaatın qoyunlarını özlərinə tapşırıb, dedik: Daha çobanlıq eləmək istəmirik. Bir neçə çuval, bir az da kəndir götürüb, xəzinənin yanına gəldik. Yoldaşım içəri girdi, mən yuxarıda dayanıb, ipi salladım. Yoldaşım küplərin başına kəndiri bağlayıb bir-bir yuxarı verirdi. Axırıncı küpün ipini sallayanda, şeytan məni tovlayıb dedi: Başına bir daş sə-salim ölsün, bütün qızıllar özümünkü olsun.
 
 @@ 053
 
@@ -1691,45 +1594,28 @@ Padşah fikrə getdi, gördü ağlabatandı, arvadını şəhərdən qovdu. Arva
 
 @@ 055
 
-Oğlan anasının yanına gəlib dedi: Gərək deyəsən mənim
-atam kimdir?
+Oğlan anasının yanına gəlib dedi: Gərək deyəsən mənim atam kimdir?
 
-Anası dedi: Oğlum, sənin atan neçə illərdi ki, ölübdü, sən
-elə körpə vaxtından yetim qalmısan.
+Anası dedi: Oğlum, sənin atan neçə illərdi ki, ölübdü, sən elə körpə vaxtından yetim qalmısan.
 
 Oğlan dedi: Yox, bu olmadı, gərək deyəsən atam kimdir?
-Anası nə qədər istədi ört-basdır eləsin, olmadı.. Axırda
-bezib dedi: Atan filan padşahdı. Sonra bütün başına gələn
-əhvalatı danışdı. Oğlan durub paltarını geyindi, atasının
-şəhərinə tərəf yola düşdü. O biri tərəfdən anası da durub kişi
-paltarı geyindi, ata minib, oğlunun yolu üstə dayandı. Elə ki,
-oğlu gəlib çatdı, ona dedi: Əgər canından doymamısan, qayıt!
+Anası nə qədər istədi ört-basdır eləsin, olmadı.. Axırda bezib dedi: Atan filan padşahdı. Sonra bütün başına gələn əhvalatı danışdı. Oğlan durub paltarını geyindi, atasının şəhərinə tərəf yola düşdü. O biri tərəfdən anası da durub kişi paltarı geyindi, ata minib, oğlunun yolu üstə dayandı. Elə ki, oğlu gəlib çatdı, ona dedi: Əgər canından doymamısan, qayıt!
 Bu yol mənimkidir.
 
-Oğlan qorxub geri döndü. Anası da atı qovub, oğlundan
-tez evə çatdı.
+Oğlan qorxub geri döndü. Anası da atı qovub, oğlundan tez evə çatdı.
 
-Sabahısı gün oğlan yenə də durub yola düşdü. Anası yenə
-də kişi paltarı geyib ata mindi, gedib oğlunun yolunu kəsib,
-qaytardı.
+Sabahısı gün oğlan yenə də durub yola düşdü. Anası yenə də kişi paltarı geyib ata mindi, gedib oğlunun yolunu kəsib, qaytardı.
 
-Üçüncü gün oğlan daha qayıtmadı. Dedi: Qoy nə olacaq,
-olsun. Anasının üstünə cumdu. Atdan çəkib aşağı saldı, qaldırıb, yerə vurdu, istədi öldürsün, anası qışqırdı: Əl saxla, nə
-eləyirsən, mən sənin ananam! Oğlan dedi: Ana, bu nə işdi sən
-görürsən?
+Üçüncü gün oğlan daha qayıtmadı. Dedi: Qoy nə olacaq, olsun. Anasının üstünə cumdu. Atdan çəkib aşağı saldı, qaldırıb, yerə vurdu, istədi öldürsün, anası qışqırdı: Əl saxla, nə eləyirsən, mən sənin ananam! Oğlan dedi: Ana, bu nə işdi sən görürsən?
 
-Ana dedi: Oğlum, qorxuram, gedəsən, qayıtmayasan,
-istəyirdim səni bu yolla qorxuzam, bəlkə şeytanın atından
-düşəsən, getməyəsən.
+Ana dedi: Oğlum, qorxuram, gedəsən, qayıtmayasan, istəyirdim səni bu yolla qorxuzam, bəlkə şeytanın atından düşəsən, getməyəsən.
 
-Oğlan dedi: Ola bilməz, nəyin bahasına olur-olsun, gərək
-gedəm.
+Oğlan dedi: Ola bilməz, nəyin bahasına olur-olsun, gərək gedəm.
 
 Ana dedi: İndi ki, getmək istəyirsən, al, bu atanın qolbağı-dır, bağla qoluna, bəlkə karına gəldi.
 
 Oğlan qolbağını alıb, bağladı qoluna, halallaşıb yola düşdü.
-dü. Getdi, getdi, gəlib atasının şəhərinə çatdı. Gördü bir çoban sürüsünün yanında oturub. Dedi: O keçilərindən birini
-sat mənə.
+dü. Getdi, getdi, gəlib atasının şəhərinə çatdı. Gördü bir çoban sürüsünün yanında oturub. Dedi: O keçilərindən birini sat mənə.
 
 @@ 055
 
@@ -1767,8 +1653,7 @@ Durub gəldilər dükana. Oğlan dedi: Baba dərviş, kömək elə, halvanı dö
 
 @@ 056
 
-Padşah dedi: Allah xatirinə, bir yer ver yataq, heç bir yerimiz
-miz yoxdur. Bir bucaqda büzüşüb yatarıq.
+Padşah dedi: Allah xatirinə, bir yer ver yataq, heç bir yerimiz yoxdur. Bir bucaqda büzüşüb yatarıq.
 Oğlan dedi: Yaxşı, gəlin içəri!
 Gecədən bir az keçmiş kənizlər tar-qavalla idilər:
 

@@ -39,39 +39,18 @@ Kişi dedi: Baba dərviş, şamını ye. Mən indiyəcən öz sirrimi heç kəs�
 
 Padşah şam yeyib yatdı. Səhər tezdən durub yola düşdü, gün batan vaxt gəlib çatdı azançının olduğu şəhərə. Gördü azançı minarənin başına çıxır. Azançı minarənin başına çıxdı, azanını dedi, sonra da başladı ağlamağa. Ağladı, ağladı, huşunu itirdi. Camaat yığılıb onu minarədən aşağı düşürtdü. Azançı bir müddət uzanıb huşsuz qaldı, gözlərini açan kimi durub işinin dalınca getmək istədi. Padşah irəli keçib dedi: Dərviş babayam, məni bu gecə qonaq saxla.
 
-Kişi dedi: Gözüm üstə yerin var. Şam süfrəsinin başında
-padşah dedi: Öz sirrini mənə söyləməyincə süfrəyə əl uzadan
-deyiləm.
+Kişi dedi: Gözüm üstə yerin var. Şam süfrəsinin başında padşah dedi: Öz sirrini mənə söyləməyincə süfrəyə əl uzadan deyiləm.
 
-Azançı dedi: Mən indiyəcən sirrimi bir adama açıb
-deməmişəm. Amma filan şəhərdə bir kişi yaşayır, arvadını
-qəfəsdə dustaq eləyib, iti də qəfəsin yanına bağlayıb. Yemək
-vaxtı kişi xörək qabını itin qabağına qoyur, itdən artıq qalanı aparıb arvada verir. Arvad yeməyə əl vurmur. Kişi durub
-bir quru kəllə gətirir. Arvadın gözü qabağında onu ağacla
-döyəcləyir. Arvad deyir: "Dəymə, yeyərəm!". Baba dərviş,
-əgər sən bu işlərin sirrini mənə desən, mən öz sirrimi sənə
-söylərəm. Onu da bil ki, bu işin dalınca çoxları gediblər, amma
-salamat qayıtmayıblar.
+Azançı dedi: Mən indiyəcən sirrimi bir adama açıb deməmişəm. Amma filan şəhərdə bir kişi yaşayır, arvadını qəfəsdə dustaq eləyib, iti də qəfəsin yanına bağlayıb. Yemək vaxtı kişi xörək qabını itin qabağına qoyur, itdən artıq qalanı aparıb arvada verir. Arvad yeməyə əl vurmur. Kişi durub bir quru kəllə gətirir. Arvadın gözü qabağında onu ağacla döyəcləyir. Arvad deyir: "Dəymə, yeyərəm!". Baba dərviş, əgər sən bu işlərin sirrini mənə desən, mən öz sirrimi sənə söylərəm. Onu da bil ki, bu işin dalınca çoxları gediblər, amma salamat qayıtmayıblar.
 
 Padşah yenə də sübh tezdən yola düşdü. Nahar çağı bir çinar ağacının yanına çatdı. Hava çox isti idi. Öz-özünə dedi:
-Yaxşısı budur, çinar ağacının altında bir az uzanıb dincəlim,
-sonra yola düşüm. Bir az huşlanan kimi, səs-küyə yuxudan
-ayıldı. Gördü bir əjdaha ağaca dırmaşır, simurqun balaları ağacın başında çığırışırlar. Padşah qalxıb qılıncını çəkdi,
-əjdahanı şaqqaladı, bir şaqqasını simurğun balalarına verdi,
-o biri şaqqasını da bir yana atdı ki, anaları gəlib yesin. Sonra
-yenə də başını atıb yatdı.
+Yaxşısı budur, çinar ağacının altında bir az uzanıb dincəlim, sonra yola düşüm. Bir az huşlanan kimi, səs-küyə yuxudan ayıldı. Gördü bir əjdaha ağaca dırmaşır, simurqun balaları ağacın başında çığırışırlar. Padşah qalxıb qılıncını çəkdi, əjdahanı şaqqaladı, bir şaqqasını simurğun balalarına verdi, o biri şaqqasını da bir yana atdı ki, anaları gəlib yesin. Sonra yenə də başını atıb yatdı.
 
-Bir az keçdi, simurq balalarının yanına qayıdıb, padşahı
-gördü, öz-özünə dedi: yaxşı girə salmışam, hər il gəlib mənim
-balalarımı yeyib aradan çıxırsan, elə bilirsən əlimdən sağ qurtaracaqsan?
+Bir az keçdi, simurq balalarının yanına qayıdıb, padşahı gördü, öz-özünə dedi: yaxşı girə salmışam, hər il gəlib mənim balalarımı yeyib aradan çıxırsan, elə bilirsən əlimdən sağ qurtaracaqsan?
 
-Simurq gedib böyük bir daş götürüb gətirdi, istədi padşahın başına salsın. Bu vaxt balaları çığırıb dedilər: Anacan,
-nə edirsən, əl saxla, onu öldürmə! O bizi qorudu. Əjdaha bizi
-yemək istəyirdi, o qoymadı.
+Simurq gedib böyük bir daş götürüb gətirdi, istədi padşahın başına salsın. Bu vaxt balaları çığırıb dedilər: Anacan, nə edirsən, əl saxla, onu öldürmə! O bizi qorudu. Əjdaha bizi yemək istəyirdi, o qoymadı.
 
-Simurq daşı aparıb yerinə qoydu, bir qanadını suya batı-rib, şahın üzünə çəkdi. Padşah oyandı, gördü simurq başı üstə
-oturubdur, qorxub yerindən dik atıldı. Simurq dedi: Ay insan,
-haraya gedirsən, bu tərəflərə nə üçün gəlmisən?
+Simurq daşı aparıb yerinə qoydu, bir qanadını suya batı-rib, şahın üzünə çəkdi. Padşah oyandı, gördü simurq başı üstə oturubdur, qorxub yerindən dik atıldı. Simurq dedi: Ay insan, haraya gedirsən, bu tərəflərə nə üçün gəlmisən?
 
 Padşah dedi: Gedirəm filankəsi axtarıb tapam, sirrindən xəbərdar olam.
 Simurq dedi: Hər kəs onun evinə ayaq bassa, daha oradan geri dönməz. O, sirrini heç kimə deməz, əgər desə, onu öldürər.

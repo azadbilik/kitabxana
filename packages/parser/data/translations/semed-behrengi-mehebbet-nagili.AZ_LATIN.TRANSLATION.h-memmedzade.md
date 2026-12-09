@@ -25,32 +25,17 @@ O gün qız bağda kəpənək tuturdu. Qoçəli də bir ağacın yanında dayan�
 Qoçəli cəld qaçıb kəpənəyi tutdu, tor səbətin içinə saldı, başını qaldıranda qızın onunla üz-üzə dayandığını gördü. Elə bu vaxt Qoçəli açıq-açığına qızın gözlərinin içinə dedi:
 
 – Şahzadə xanım, mən sizə vurulmuşam, yalvarıram, ikimiz də böyüyəndən sonra mənim arvadım olun.
-Qoçəlinin sözü qurtarmamışdı ki, padşahın qızı onun
-üzünə bərk bir sillə çəkib qışqırdı:
+Qoçəlinin sözü qurtarmamışdı ki, padşahın qızı onun üzünə bərk bir sillə çəkib qışqırdı:
 – Ay miskin nökər, sənin nə haqqın var mənə aşiq olasan?
-Məgər unutmusan ki, mən şahzadə xanımam, sən mənim
-nökərimsən? Sənin heç mənim itimin də qapısında dayanmağa ləyaqətin yoxdur, küçüyün biri küçük, rədd ol, gözümdən itil! Get kəniz-qaravaşlarıma de, gəlsinlər məni aparsınlar,
-səni də çıxarıb bayıra atsınlar. İstəmirəm murdar gözlərin bir
-daha mənim üzümə sataşsın!
-Qoçəli, kor-peşman gedib kəniz-qaravaşları çağırdı. Kəniz-qaravaşlar gəlib gördülər padşahın qızı huşsuz düşüb qalıbdır. Qoçəlinin üstünə cumub dedilər: şahın qızının başına nə
-oyun açmısan?
+Məgər unutmusan ki, mən şahzadə xanımam, sən mənim nökərimsən? Sənin heç mənim itimin də qapısında dayanmağa ləyaqətin yoxdur, küçüyün biri küçük, rədd ol, gözümdən itil! Get kəniz-qaravaşlarıma de, gəlsinlər məni aparsınlar, səni də çıxarıb bayıra atsınlar. İstəmirəm murdar gözlərin bir daha mənim üzümə sataşsın!
+Qoçəli, kor-peşman gedib kəniz-qaravaşları çağırdı. Kəniz-qaravaşlar gəlib gördülər padşahın qızı huşsuz düşüb qalıbdır. Qoçəlinin üstünə cumub dedilər: şahın qızının başına nə oyun açmısan?
 Qoçəli dedi:
-– Mən ona heç nə eləməmişəm. Özü əsəbiləşdi, məni döydü,
-dü, huşunu itirdi. Nəyə deyirsiniz, and içim.
-Amma heç kəs inanmadı. Şərbət, gülab gətirdilər, qızı ayıltdılar, təxtin üstündə qəsrə apardılar. Şahın qızı onlara buyurdu
-du ki, gedin atama deyin, bu naməhrəm, murdar nökəri it kimi
-qovsun. İstəmirəm murdar gözləri mənim üzümə sataşsın.
-Padşah buyurdu, elə o dəqiqə Qoçəlini, doğrudan da, it
-kimi qəsrdən bayıra atdılar. Şahın qızı bir neçə gün xəstələndi.
-Gündə bir neçə həkim başı üstündə növbə çəkirdi. Nəhayət,
-özü dedi ki, daha sağalmışam. Həkimləri yola saldılar.
+– Mən ona heç nə eləməmişəm. Özü əsəbiləşdi, məni döydü, huşunu itirdi. Nəyə deyirsiniz, and içim.
+Amma heç kəs inanmadı. Şərbət, gülab gətirdilər, qızı ayıltdılar, təxtin üstündə qəsrə apardılar. Şahın qızı onlara buyurdu ki, gedin atama deyin, bu naməhrəm, murdar nökəri it kimi qovsun. İstəmirəm murdar gözləri mənim üzümə sataşsın.
+Padşah buyurdu, elə o dəqiqə Qoçəlini, doğrudan da, it kimi qəsrdən bayıra atdılar. Şahın qızı bir neçə gün xəstələndi.
+Gündə bir neçə həkim başı üstündə növbə çəkirdi. Nəhayət, özü dedi ki, daha sağalmışam. Həkimləri yola saldılar.
 
-İllər ötdükcə şah qızının təkəbbürü artırdı. Adamları it
-yerinə belə qoymurdu. Belə ki, on yeddi-on səkkiz yaşına
-nə çatanda buyurdu: heç kəsin ona baxmağa, pak bədənini
-öz baxışı ilə murdarlamağa haqqı yoxdur. Əgər nökər və ya
-kənizlərdən biri ona baxsaydı, əməlli-başlı kötək yeyəcək,
-cınqırını çıxarsaydı, şahın qızının əyləncə üçün bağda saxladığı ac canavarların diri-diri qabağına atılacaqdı. Şah elə məhz bu işlərin xətri üçün qızını çox sevirdi, həmişə qızına deyirdi:
+İllər ötdükcə şah qızının təkəbbürü artırdı. Adamları it yerinə belə qoymurdu. Belə ki, on yeddi-on səkkiz yaşına nə çatanda buyurdu: heç kəsin ona baxmağa, pak bədənini öz baxışı ilə murdarlamağa haqqı yoxdur. Əgər nökər və ya kənizlərdən biri ona baxsaydı, əməlli-başlı kötək yeyəcək, cınqırını çıxarsaydı, şahın qızının əyləncə üçün bağda saxladığı ac canavarların diri-diri qabağına atılacaqdı. Şah elə məhz bu işlərin xətri üçün qızını çox sevirdi, həmişə qızına deyirdi:
 
 – Qızım, sən mənə oxşamasan, səndən xoşum gəlir.
 

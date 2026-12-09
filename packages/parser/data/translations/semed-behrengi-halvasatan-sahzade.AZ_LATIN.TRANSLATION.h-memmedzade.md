@@ -13,45 +13,28 @@ Biri vardı, biri yoxdu. Bir padşah vardı, amma ocağı kor idi. Gedib başqa 
 
 Padşah fikrə getdi, gördü ağlabatandı, arvadını şəhərdən qovdu. Arvad az getdi, çox getdi. Gəlib bir qarağacın yanına çatdı. Ağacın gövdəsi oyulmuşdu. Arvad ağacın oyuğuna girib oturdu. Neçə gündən sonra orada bir oğlan doğdu. Oğlan böyüyüb on beş yaşına çatdı. Bir gün oğlan küçədən keçərkən, ayağı uşaqların aşığına dəydi. Uşaqlar hirslənib dedilər: Atası naməlum, bic!..
 
-Oğlan anasının yanına gəlib dedi: Gərək deyəsən mənim
-atam kimdir?
+Oğlan anasının yanına gəlib dedi: Gərək deyəsən mənim atam kimdir?
 
-Anası dedi: Oğlum, sənin atan neçə illərdi ki, ölübdü, sən
-elə körpə vaxtından yetim qalmısan.
+Anası dedi: Oğlum, sənin atan neçə illərdi ki, ölübdü, sən elə körpə vaxtından yetim qalmısan.
 
 Oğlan dedi: Yox, bu olmadı, gərək deyəsən atam kimdir?
-Anası nə qədər istədi ört-basdır eləsin, olmadı.. Axırda
-bezib dedi: Atan filan padşahdı. Sonra bütün başına gələn
-əhvalatı danışdı. Oğlan durub paltarını geyindi, atasının
-şəhərinə tərəf yola düşdü. O biri tərəfdən anası da durub kişi
-paltarı geyindi, ata minib, oğlunun yolu üstə dayandı. Elə ki,
-oğlu gəlib çatdı, ona dedi: Əgər canından doymamısan, qayıt!
+Anası nə qədər istədi ört-basdır eləsin, olmadı.. Axırda bezib dedi: Atan filan padşahdı. Sonra bütün başına gələn əhvalatı danışdı. Oğlan durub paltarını geyindi, atasının şəhərinə tərəf yola düşdü. O biri tərəfdən anası da durub kişi paltarı geyindi, ata minib, oğlunun yolu üstə dayandı. Elə ki, oğlu gəlib çatdı, ona dedi: Əgər canından doymamısan, qayıt!
 Bu yol mənimkidir.
 
-Oğlan qorxub geri döndü. Anası da atı qovub, oğlundan
-tez evə çatdı.
+Oğlan qorxub geri döndü. Anası da atı qovub, oğlundan tez evə çatdı.
 
-Sabahısı gün oğlan yenə də durub yola düşdü. Anası yenə
-də kişi paltarı geyib ata mindi, gedib oğlunun yolunu kəsib,
-qaytardı.
+Sabahısı gün oğlan yenə də durub yola düşdü. Anası yenə də kişi paltarı geyib ata mindi, gedib oğlunun yolunu kəsib, qaytardı.
 
-Üçüncü gün oğlan daha qayıtmadı. Dedi: Qoy nə olacaq,
-olsun. Anasının üstünə cumdu. Atdan çəkib aşağı saldı, qaldırıb, yerə vurdu, istədi öldürsün, anası qışqırdı: Əl saxla, nə
-eləyirsən, mən sənin ananam! Oğlan dedi: Ana, bu nə işdi sən
-görürsən?
+Üçüncü gün oğlan daha qayıtmadı. Dedi: Qoy nə olacaq, olsun. Anasının üstünə cumdu. Atdan çəkib aşağı saldı, qaldırıb, yerə vurdu, istədi öldürsün, anası qışqırdı: Əl saxla, nə eləyirsən, mən sənin ananam! Oğlan dedi: Ana, bu nə işdi sən görürsən?
 
-Ana dedi: Oğlum, qorxuram, gedəsən, qayıtmayasan,
-istəyirdim səni bu yolla qorxuzam, bəlkə şeytanın atından
-düşəsən, getməyəsən.
+Ana dedi: Oğlum, qorxuram, gedəsən, qayıtmayasan, istəyirdim səni bu yolla qorxuzam, bəlkə şeytanın atından düşəsən, getməyəsən.
 
-Oğlan dedi: Ola bilməz, nəyin bahasına olur-olsun, gərək
-gedəm.
+Oğlan dedi: Ola bilməz, nəyin bahasına olur-olsun, gərək gedəm.
 
 Ana dedi: İndi ki, getmək istəyirsən, al, bu atanın qolbağı-dır, bağla qoluna, bəlkə karına gəldi.
 
 Oğlan qolbağını alıb, bağladı qoluna, halallaşıb yola düşdü.
-dü. Getdi, getdi, gəlib atasının şəhərinə çatdı. Gördü bir çoban sürüsünün yanında oturub. Dedi: O keçilərindən birini
-sat mənə.
+dü. Getdi, getdi, gəlib atasının şəhərinə çatdı. Gördü bir çoban sürüsünün yanında oturub. Dedi: O keçilərindən birini sat mənə.
 
 Keçini alıb, başını kəsdi, qarnını başına çəkib, oldu düzəməlli bir keçəl. Şəhərə girib, halvaçı yanında şagird oldu.
 Padşahın iki qardaşı vardı. Günlərin birində qardaşlarından birinin qızı kənizləri ilə hamama gedirdi. Gözü bu oğlana düşüb aşiq oldu. Kənizlərinə dedi: Gəlin qayıdaq, mən hamama gedəsi olmadım.
@@ -83,8 +66,7 @@ Sonra kənizlərini çağırıb dedi: Ay qızlar, bir az sümükdən, zaddan ver
 Padşaha bıçaq vursaydın, qanı çıxmazdı. Kənizlərlə nökərlərin yanına gedib, yatmaq istədi. Amma yuxu harda idi? Səhərəcən gah o yana çöndü, gah bu yana. Səhər tez tezdən oğlan onu silkələdi ki, dur, baba dərviş, nə yatmısan, gecikirik! İndi ustam gəlib dava eləyəcək, mən hələ halvanı bişirməmişəm.
 Durub gəldilər dükana. Oğlan dedi: Baba dərviş, kömək elə, halvanı döyüm, sonra gedərsən. Padşah üstünü vurma-dı, halvanı döydü. Sonra da çıxıb getdi. Qardaşını çağırıb, əhvalatı ona danışdı. Gecə ikisi də durub gəldilər halvaçı dükanına. Oğlan gördü bu gecə baba dərviş birini də yanına sə-lib gətirib. Dedi: Bir nəfərə güclə yer eləmişdim, iki nəfərə yer çatmaz. Gedin başqa yerə.
 
-Padşah dedi: Allah xatirinə, bir yer ver yataq, heç bir yerimiz
-miz yoxdur. Bir bucaqda büzüşüb yatarıq.
+Padşah dedi: Allah xatirinə, bir yer ver yataq, heç bir yerimiz yoxdur. Bir bucaqda büzüşüb yatarıq.
 Oğlan dedi: Yaxşı, gəlin içəri!
 Gecədən bir az keçmiş kənizlər tar-qavalla idilər:
 
