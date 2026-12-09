@@ -1,0 +1,15 @@
+---
+workSlug: mahsati-bu-vusal-gecesi-amandir-yatma
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translatorNote: >-
+  Tərcüməçinin adı mənbədə göstərilməyib. Mətn «Azərbaycan klassik ədəbiyyatından seçmələr» I cildindəndir (Şərq-Qərb, 2005; 1989-cu il «Azərbaycan klassik ədəbiyyatı kitabxanası»nın təkrar nəşri; mənzum tərcümələrin redaktoru Xəlil Rza). Farsca orijinalı kitabxanada yoxdur.
+sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+isDefault: true
+status: DRAFT
+---
+Bu vüsal gecəsi, amandır, yatma!
+Murada yetməyə zamandır, yatma!
+Xumar gözlərini qapama, ey yar!
+Bu, ələ düşməyən bir andır, yatma!
