@@ -3476,7 +3476,8 @@
     "wikisource": {
       "az": "Rəşid bəy Əfəndiyev"
     },
-    "collections": []
+    "collections": [],
+    "transcribed": [{"file": "resid-efendiyev-secilmis-eserleri.md", "bibid": 29120, "sections": [{"first": "Vətən məhəbbəti", "collection": "resid-efendiyev-seirler", "titleAz": "Şeirlər", "genre": "POEM", "layout": "verse"}, {"first": "Xəyal", "collection": "resid-efendiyev-temsiller", "titleAz": "Təmsillər", "genre": "POEM", "layout": "verse"}, {"first": "Yüz yaşında bağban", "collection": "resid-efendiyev-hekayeler", "titleAz": "Hekayələr", "genre": "PROSE", "layout": "prose"}, {"first": "Saqqalın kəraməti", "collection": "resid-efendiyev-saqqalin-kerameti", "titleAz": "Saqqalın kəraməti", "genre": "PLAY", "layout": "play"}, {"first": "Bir saç telinin qiyməti", "collection": "resid-efendiyev-bir-sac-telinin-qiymeti", "titleAz": "Bir saç telinin qiyməti", "genre": "PLAY", "layout": "play"}]}]
   },
   {
     "slug": "izzeddin-hasanoglu",
