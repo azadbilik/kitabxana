@@ -95,10 +95,16 @@ export async function importTranslations(opts: {
       isDefault: fm.isDefault ?? false,
     };
 
-    // A work can have several translations per language; the translator tells them apart
-    const existing = await db.translation.findFirst({
+    // A work can have several translations per language; the translator tells them apart,
+    // and where one translator has two versions (two editions), the source does
+    const sameTranslator = await db.translation.findMany({
       where: { workId: work.id, language: fm.language, type: fm.type, translator: fm.translator ?? null },
+      orderBy: { createdAt: 'asc' },
     });
+    const existing =
+      sameTranslator.length > 1
+        ? sameTranslator.find((t) => t.sourceNote === (fm.sourceNote ?? null)) ?? sameTranslator[0]
+        : sameTranslator[0];
     if (existing) {
       await db.translation.update({ where: { id: existing.id }, data: { ...data, ...statusUpdate(opts, fm.hold) } });
     } else {
