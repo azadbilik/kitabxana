@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 112
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+ابری است، که جز بلا نبارد غم تو
+شاخی است، که بار محنت آرد غم تو
 
+گردون جفاپیشهٔ گردنکش را
+از خیره‌کشی، به‌کس ندارد غم تو!

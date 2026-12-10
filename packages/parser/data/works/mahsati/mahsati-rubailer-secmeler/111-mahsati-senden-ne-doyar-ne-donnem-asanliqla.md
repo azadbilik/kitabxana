@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 111
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+من دل ز تو برنگیرم، آسان آسان
+ور خود ز غمت بمیرم، آسان آسان
 
+نه یارِ دگر کنم، به‌بازی بازی
+نه مهرِ دگر پذیرم، آسان آسان!

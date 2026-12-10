@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 113
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+سوزت، همه گِردِ جگرم می‌گردد
+غمهای تو، برگردِ درم می‌گردد
 
+می‌گردد در سرم سپردن به‌تو جان
+وز هر چه جز این است، سرم می‌گردد!

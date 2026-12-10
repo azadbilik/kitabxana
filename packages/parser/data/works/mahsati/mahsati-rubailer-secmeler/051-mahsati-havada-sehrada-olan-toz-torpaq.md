@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 51
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+هر ذرّه، که در هوا و در هامون است
+مغزِ سرِ کیقباد و افریدون است
 
+از خیره‌کشی، که گردشِ گردون است
+این عالمِ خاک نیست، طشتی خون است

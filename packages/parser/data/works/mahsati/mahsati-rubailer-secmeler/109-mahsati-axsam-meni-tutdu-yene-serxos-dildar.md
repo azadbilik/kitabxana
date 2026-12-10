@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 109
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+دوشم بگرفت، آن نگارِ سرمست
+کز دستِ منِ دلشده، نتوانی جست!
 
+گفتم که: شب‌است، دستم از دست بدار
+تا، با تو نگیردم کسی دست به‌دست!

@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 74
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
+امشب منم و، ماهرخِ یغمایی
+با او به‌حکایتِ شبِ تنهایی
 
+ای شب، اگر انده منی، تا نروی
+وی صبح، اگر کام منی، بر نایی!
