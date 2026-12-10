@@ -1,0 +1,17 @@
+---
+workSlug: qatran-rubai-36
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Qulamhüseyn Beqdeli
+translatorNote: >-
+  Qulamhüseyn Beqdelinin sətri tərcüməsi; Qətran Təbrizi, «Divan», Bakı, Azərbaycan
+  SSR Elmlər Akademiyası nəşriyyatı, 1967, s. 422–423.
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=17518&pno=212'
+isDefault: true
+status: PUBLISHED
+---
+Mənim ürəyim ancaq səninlə sevinər.
+Sənin üzün bütün dünyaya çırağ ola bilər.
+Çətinliklər əlindən ürəyim kədərlə dolu olan zaman
+Səni görməklə qəlbimdəki qəmlər azalar.
