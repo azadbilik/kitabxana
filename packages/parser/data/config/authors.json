@@ -2664,7 +2664,8 @@
     "wikisource": {
       "az": "Əli bəy Hüseynzadə"
     },
-    "collections": []
+    "collections": [],
+    "transcribed": [{"file": "huseynzade-secilmis-eserleri.md", "bibid": 45206, "sections": [{"first": "Ey Ulu Tanrı...", "collection": "huseynzade-seirler-ve-menzumeler", "titleAz": "Şeirlər və mənzumələr", "genre": "POEM", "layout": "verse"}, {"first": "Əbdi-qılaf və məhfəzə", "collection": "huseynzade-hekayeler", "titleAz": "Hekayələr", "genre": "PROSE", "layout": "prose"}, {"first": "Ömər Xəyyam", "collection": "huseynzade-meqaleler", "titleAz": "Məqalələr", "genre": "ESSAY", "layout": "prose"}, {"first": "Siyasəti-fürusət", "collection": "huseynzade-siyaseti-furuset", "titleAz": "Siyasəti-fürusət", "genre": "PROSE", "layout": "prose", "chapters": true}]}]
   },
   {
     "slug": "heyran",
