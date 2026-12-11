@@ -1,6 +1,7 @@
 @@ 001
 
 # Qardaş
+% translator: İlqar Fəhmi
 
 Gecə halı birdən-birə dəyişdi, hətta bir anlıq ona elə gəldi ki, ölüm ayağındadı, səhərə sağ çıxa bilməyəcək. Başı dəhşətli dərəcədə ağrıyırdı, dözülməz ağrı elə bil hardasa gicgahının altında asılıb kəllə sümüyünü deşirdi. Onunçün də ürəyi bulananda özünü ayaqyoluna çatdıra bilmədi, elə xalçanın üstünə qusdu. Arvadı tez əl-ayağa düşdü, təcili yardıma zəng vurdu, amma səhər saat dörddə birdən, birə sakitləşdi. Halı qəfildən korlandığı kimi qəfildən də düzəldi. Elə bil heç nə olmamışdı.
 
