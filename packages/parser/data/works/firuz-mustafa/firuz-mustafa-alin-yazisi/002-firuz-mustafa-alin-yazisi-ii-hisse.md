@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=84'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=42'
 status: DRAFT
 ---
 (Kişinin mənzili. Səliqəsizlik hiss olunur. Divanın üstünə qadın pal-paltarları atılıb. Otaqda diqqəti ən çox çəkən küncdən - divar boyu yüksələn heykəllərdir. Otağın sağ və sol küncündə lepka (yapma) yolu ilə hazırlanmış kişi və qadın heykəlləri sanki mənzilin tavanını öz əlləri, çiyinləri üstündə saxlayıblar. Həmin heykəllərin görünüşündə bir tarixilik duyulur; bu, daha çox qədim yunan heykəltəraşlıq məktəbinin nümunələrini xatırladır. Heykəllər həm də canlı insana bənzəyir. Kişi otaqda əsəbi halda var-gəl edir, siqaret çəkir. Telefon zəngi. Kişi dəstəyi qaldırır).

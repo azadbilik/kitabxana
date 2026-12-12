@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=180'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=90'
 status: DRAFT
 ---
 Qadının mənzili. İndi evdə bir səliqə-sahman hiss. Pəncərə küçəyə açılır: arabir küçədə - səkidə stolun üstünə qoyulmuş köhnə patefonda musiqi çalınır.

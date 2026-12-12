@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=222'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=111'
 status: DRAFT
 ---
 *(Bir gün sonra yenə həmin məkan. Kabinələrin qarşısı. Hacı Serkey hövlnak gəlir. Murğuz onu qarşılayır)*.

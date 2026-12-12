@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=266'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=133'
 status: DRAFT
 ---
 (Yenə həmin məkan. Musiqi. KİŞİ və QADIN görünür. Onlar uşaq kimi bir-birlərini qovur, sanki gizlən-qaç oynayırlar. Onlar gedəndən sonra LEYLA və İLAHƏ əks tərəfdən çıxıb üz-üzə gəlir, nifrətlə bir-birlərini süzüb ayrı-ayrı istiqamətlərə üz tuturlar.

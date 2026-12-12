@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=117'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=59'
 status: DRAFT
 ---
 *(Həmin həyət. Sona və Qonşu)*

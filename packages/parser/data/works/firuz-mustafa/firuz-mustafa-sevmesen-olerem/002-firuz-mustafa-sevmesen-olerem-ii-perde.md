@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=411'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=206'
 status: DRAFT
 ---
 *(Həmin məkan. Hadisələr əsasən qoşa e’malat-xanaların qənşərindəki ümumi dəhlizdə cərəyan edir. “Şved stolu” açılıb - hamı ayaqüstədir. Arabir qadınlar - Afina ho Bikə qib-qaçaq üçün emalatxanaya gedib-gəlirlər. Yenə musiqi səslənir. Yenə Hindus oxuyur, rəqs edir. İştirakçılar yenə əl çalırlar. Az sonra ALTAY gəlir; əlində bağlama var)*.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=320'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=160'
 status: DRAFT
 ---
 *(Yenə həmin məkan. Bəylə Gəlinin əyləşəcəyi stullar yenə də boşdur. Tamada başı sarıqlıdır. Bəyin Atası və Gəlinin Atası bikefdir. Qadınla Kişi foyedə şən halda nə barədəsə söhbət edirlər)*.

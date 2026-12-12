@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=361'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=181'
 status: DRAFT
 ---
 *(Həmin e’malatxana. Musiqi. İndi hər tərəfdə bir səliqə-səhman hiss olunur. Çaparla Maya təzə kostyumda. Onların üz-gözündən fərəh, sevinc tökülür. Musiqinin ritminə uyğun rəqs edirlər. Gülübşənləntsirlər)*.

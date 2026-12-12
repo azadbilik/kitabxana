@@ -1,9 +1,9 @@
-@@ 006
+@@ 003
 # Müqəvva
 
 *(İki pərdəli monodram)*
 
-@@ 007
+@@ 004
 #### İştirak edir
 
 *Qadın*
@@ -22,7 +22,6 @@ Televizorda solo çalınır. Qadının zümzüməsi sanki ifa edilən melodiyan�
 
 **Qadın** — Hə, necədir? Sənə isti deyil ki? İstidir? Elə ona görə soyundurmuşam da səni? İstəyirsən lap şortikini də soyundurum. Utanırsan? Utanma, azı-əzizim... Ta utanmaq zamanası ötüb keçdi. Bir də ki, kimdən utanmalısan axı? İkimizik burada... *(Qadın əlini uzadıb şortikin belindən tutub rezini dartır ho buraxır: şap»... şap»... Sonra əli ilə müqəvvanın arxasına, yanlarına şappıldadır)*. Hə, bax belə! Əsl kişisən... Yox, hələ kişi qırığısan... Tezliklə mənə alışacaqsan... Yə’qin ki, elə mən də sənə... Görürəm, üz-gözündən mərdlik tökülür. İndi sənin kimiləri əylənmə yoxdur. Bəyəm indi əsl kişi var? Bəlkə də var, amma mən bəlasını tanımıram... Mən bir az qəribə qadınam, elə deyilmi? Yox, mən cəngavərlər dövründən yaddan qalmamışam. yum də istəmirəm ki, kimsə eyvanımın altında serenada oxusun... Yox, yox, qətiyyən... Sadəcə olaraq, indi adi, normal bir kişi tapmaq müşkül məsələdir. *(Mobil telefon zəng çalır. Qadın dolabın üstündən telefonu götürüb kresloda əyləşir)*. Hə, eşidirəm... Kim? *(İngilis dilində bildiyi beş-on kəlmədən istifadə edərək müsahibinə anlatmaq istəyir ki, bu gün görüşmək imkanı yoxdur, sabah zənkləşərlər)*. Helə! Hau ar yu, mister? Hi kant mit tudə. Tumorro. Okey... Si yu tumorrro. Okey, mister. *(Mobil telefonu söndürüb müqəvva ilə üzüzə dayanır)* .
 
-@@ 008
 Sənin sahibin idi məne zəng vuran. Yə’ni səni mənə satan adam. Deyəsən ingilisdir. Satan deyəndə ki... Hələ sənin həqt-hesabını ödəməmişəm. Heç sənin keçmiş sahibinin ingilis olub-olmadığını da düz-əməlli bilirəm... Əşi, qoy rədd olub getsin!.. Ta mən kişilərlə qurtarmışam. Elə sən bəsimsən *(Qadın əlini müqəvvanın böyür-başına gəzdirir)*. Fikir eləmə.
 
 *(Zəng. Qadın əvvəlcə jurnal stolunun üstünə qoyulmuş telefona yaxınlaşır, dəstəyi götürür. Zəng bir də çalınanda, səhv etdiyini anlayır. Çalınan qapı zəngi imiş. Qapını açır)*.
@@ -35,7 +34,7 @@ Sənin sahibin idi məne zəng vuran. Yə’ni səni mənə satan adam. Deyəsə
 
 *(Yenə zəng. Qadın yenə qapıya yaxınlaşır. Sonra hiss edir ki, bu, telefon zəngidir. Jurnal stoluna yaxınlaşıb dəstəyi götürür.)*: Hə, salam! Necəsən? Səsini eşidək. Mən ə’la! (Pauza) Ha-ha-ha! (Gülür). Ərə getmişəm. Hə, doğru sözümdür. İnanmırsan? (Gülür). Niyə? Bəyəm subay qalmaq elə mənim alnıma yazılıb?! HAMI SƏNİN KİMİ OLA BİLMƏZ Kİ! MAŞALLAH.
 
-@@ 009
+@@ 005
 NƏ VAXT ÜRƏYİҢƏ DÜŞÜR, ÖZÜNƏ Ə'LA KAVALER TAPIRSAN.
 
 VALLAH, SƏNİN TİLSİMİN VAR. MƏNƏ RAST GƏLƏNLƏRİN
@@ -84,7 +83,6 @@ BİLİM, BƏLKƏ DƏ MƏZƏLƏNİR? AMMA ÇOX MƏLAHƏTLİ SƏSİ
 
 VAR. XIRILTILI, QABA SƏSLƏ DANIŞIR. AMMA MƏNİ ovsunlayıb köpəkoğlunun səsi! Nə bilim, bəlkə də özü əbləhin biridir. Amma o gur, o xırıltılı səs məni ram eləyib... Biz qadınlar axmaqıq. Bəs eşitməmisən ki, qadınlar qulağı ilə, kişilərsə gözü ilə sevir. Sən lal-karsan. Bəs gözünə nə olub sənin? Görürsən? Qoy bir maç edim səni. *(Müqəvvanı ölür)*. Sən də məni öp də... Eybi yox, öyrənərsən... Çox dilsiz-ağızsızları sonra bülbül kimi ötən görmüşəm... Qısqanc deyilsən ki? Rəfiqəm əməlli-başlı inandı mən deyənlərə... O, hər il ərini deyişir, mən cəmi bircə dəfə ərli olmuşam. Əlbəttə, rəsmi nikahı deyirəm. And içirəm ki, sənə heç vaxt yalan deməyəcəyəm. Sənə xəyanət etməyəcəyəm. Sənə sadiq qalacağam. Mən sənə həmişə həqiqəti deyəcəyəm. Təkcə sənə... Başqalarına demədiyim, heç vaxt deməyəcəyim həqiqəti... *(Telefon zəngi. Qadın jurnal stoluna yaxınlaşır, dəstəyi götürür)*. Bəli, eşidirəm... Bilirsinizmi, mən boş-bekar adam deyiləm...
 
-@@ 010
 **Səs** — *(Sanki reproduktorla danışır)* Bütün günü evdə olmusan?..
 
 **Qadın** — Mən heç kəsə hesabat vermirəm...
@@ -105,7 +103,7 @@ VAR. XIRILTILI, QABA SƏSLƏ DANIŞIR. AMMA MƏNİ ovsunlayıb köpəkoğlunun s
 
 *(Qapı zəngi)*
 
-@@ 011
+@@ 006
 **Qadın** — Dayan, qapının zəngini vururlar.
 
 **Səs** — Gözləyirəm...
@@ -156,7 +154,6 @@ Keçək içəri, danışaq... Bir sayğaca baxın...
 
 Sizin prezidentin...
 
-@@ 012
 **Səs** — Bizim prezidentin qatili hələ tapılmayıb.
 
 İstintaq gedir...
@@ -197,11 +194,10 @@ Məni tanıyanlar tanıyır...
 
 **Qadın** — Mənim heç nəyim yoxdur. Bildiniz?!. *(Qapını çırpır)*. Biri gedir, biri gəlir. *(Qadın di-vardan asılmış şəhla yaxınlaşır, diqqətlə şəkil-dəki kişiyə baxıb, onun üzünə tüpürür)*. Tfu sənin sifətinə!.. *(Müqəvvaya yaxınlaşır)*. Qorxma... O. sən-dən əvvəlki ərimdir. Yəqin ki, O, öz evində olsaydı, indi sən də öz əvvəlki vəzifənin icrası ilə məşğuldun. Bəlkə də lap ömrünün sonunacan subay, ya da ki, dul qalacaqdın. Heç əvvəllər evlənmisən? Yox? Amma iş yerindəki qızlar yaman fırlanırdılar başına. Hər gün əyin-başının tozunu alır, saçını darayırdılar... Deyəsən, bir az ərköyünsən, hə? Xeyr, burada belə nəmrələr keçən deyil. *(Mobil telefonun zəngi eşidilir. Qadın telefonu götürür)*. Salam, salam... Nasılsın, efendim? Erimisin? Yarın mühəqqəq görüşelim. Evet, evet. Yarın, yarın. Anladınmı, efendim? İyi günlər... Mutluluq diliyorum, efendim. *(Telefonu dolabın üstünə qoyub müqəvvaya yaxınlaşır)*. Qısqanırsan, hə? Türk tanışımdır. Məni dönər yeməyə cə-qırır *(Əlini kiminsə arxasınca qulaclayır)*. Ala e), ələsən səni! Guya bu səfehin dönərindən ötrü burnumun ucu göynəyirmiş. Dönərin qoxusu burnuma döyəndə bir həftə iştaham olmur. Ala e), axmaq adam. Ağlını verib o birilərinə. Yə’ni doğrudan mən belə ucuz ölmüşam?! Dönər yeməyə... *(Yamsılayır)*. Yarın gələrsin... Nasıl gəlmədin? Mühetteq gelerim... Ay gəldim ha! Hərif tapıb özüyçün. Mən açam, amma içalat acı deyilem, quyruq acıyam, axmaq, səfeh, danabaş... *(Müqəvvaya)*. Görürsən də... Hamı məni bəxtəvər hesab edir. Amma üzdən tanıyırlar məni, astarıma bələd deyillər. Əslində, əsl xoşbəxt elə sənsən, çünki təkcə üzün var, astarın yoxdur. İndi sənin kimiləri o qədərdir ki, saymaqla qurtarmaz... Əsas zahiri görünüşdür, daxilə baş vuran kimdir? Kimə gərəkdir sənin için, daxilin, ürəyin, qəlbin? Düz demirəm? Görünən |ərin gözə xoş gəldi, vəssalam... İndi adamın ürəyinə tüpürürlər. İndi ürək lazım deyil. İndi o neçə deyirlər ey, forma lazımdır, məzmun yox! Forma da maşallah, səndə. Göz dəyməsin, üz-gözündən də ki, ləyaqət tökülür. Elə deyilmi?
 
-@@ 013
+@@ 007
 *(Telefon zəngi. Qadın jurnal stoluna yaxınlaşıb şib dəstəyi qaldırır. Ayaqlarını bir-birinin üstünə aşırır)*. Hə, eşidirəm... Kişiçiyin getdi? Hara? İclasa? İclaslar yenə qüvvədə qalır. (Pauza). İndi nəyi həll edirlər? Amma sənin rast gəldiklərin də düz-əməlli adam çıxmır ha... Düz deyirsən, elə onların hamısı bir bezin qırağıdır... Mənimki? Dilsiz-ağızsızın biridir... Ha-ha-ha (Gülür). Yoxsa, doğrudan inanmısan ərə getdiyimə?! Yox, əşi!.. Mənim nəyimə gərəkdir ər?.. Müqəvva almışam ey!.. İnanmırsan? Doğru sözümdür. (Pauza). Belə, əsl müqəvva. O vitrinlərdə gördüyün müqəvvalardan... Hə, çuçela, çuçela, maneken... Kişi müqəvvası. Əla bir manekendir. (Pauza). Nə bilim ey?.. Mağazanın vitrinində görmüşdüm... Xoşuma gəldi... İçəri keçib bir xeyli ora-burasına tamaşa elədim. Gördüm bir kişi yaxınlaşdı. Yəqin səfeh elə bildi ki, müqəvvaya geyindirilmiş kostyumdan xoşum gəlib. Axı, özün bilirsən, mən bir az ingiliscə qırıldada bilirəm. Mənə dedi ki, bəs, pliz, missis... Di yu lak və höt? Pliz tök it. Di yu vont... Dedim, bəli, xoşum gəlir, amma kostyumdan yox, kostyumu geyən adamdan. Yəni manekendən. Bir az ordan-burdan mırt vurduq. Hal əhli imiş. Dedi ki, tezliklə həmin müqəvva başqası ilə əvəz olunacaq, mən onu sənə bağışlaya bilərəm. (Pauza). Nə isə, bağışladı bu qəşəng kişini mənə. Mən indi buna ərə getməyə hazırlaşıram. Gətirmişəm evə. Həmin ingilis onu mənə elə kostyumlu-zadlı mənə. bağışlayıb zəng edir. Amma Deyəsən özü də vurulub mənə. Tez-tez zəng edir. Amma isti olduğu üçün onu soyundurmuşam. Hə, gözlüyü də var. Üryan deyil. Şortik geydirmişəm. Hə, gözlüyü də var. Ziyalı görkəmlidir. Ha-ha-ha. (Pauza). Neçə yə’ni nəimə lazımdır? Elə ərim ölmüş də müqəvva kimi bir şeydi də! Bəyəm mən ondan bir kişilik gördüm ki?! Üstü bəzək-altı təzək idi... Lap canlı maneken... Əşi, özün bilmirsən niyə ayrıldım? Həm arvadsifət idi... Həm də ki, çox yaltaq adamdı... Mənim rəisimin qaba-qında elə əriyirdi ki... Elə rəisin özü ölürdü mənimçün. Fikirləşdim ki, elə bu cür qanuni ərdən o cür qeyri-qanuni ər daha yaxşıdır. yun bilirsən də, mən mərd adamları xoşlayıram. yun baxma, mən ürək adamıyam. Hə, elə ona görə dalından dedim, tərkini verdim. (Pauza). Nə? İt? Eee... İtdən iyrənirəm. Elə it saxlayan adamlardan da zəhləm gedir. Gül kimi kişidir ey... Ucaboy, qəşəng, yaraşıqlı! Mənə o
 
-@@ 014
-@@ 015
+@@ 008
 Cür ƏRDƏN BELƏSİ daya SƏRFƏLİDİR. EŞİDİB-BİLƏN NƏ DEYƏR? NƏ DEYİRLƏR DESİNLƏR! LAP EQOİSTƏM, SONRA? LAN ELƏ O CÜR DESİNLƏR! NƏYİ? Eh, SƏN DƏ!.. MƏNİM NƏR şeyim YİM YERİNDƏDİR. BAŞIM DA. HA-HA-HA. *(GÜLÜR)*. BİR ŞE-FİKİRLƏŞİB TAPARIQ. BU, PROBLEM DEYİL. BƏYƏM KİŞİLİK ELƏ ONUNLA ÖLÇÜLÜR?! A)-Na... Qətiyyən... *(PAUZA)*. CAMAAT KİMDİR EY... CAMMAT. MƏN təkəm CAMAAT DEYİLƏM... HANSI OĞLAN? HƏ, BİLDİM... O OĞLAN DA ELƏ hər GÜN ZƏNG EDİR. Gah MƏNƏ HƏDƏ-QORXU GƏLİR, GAH DA DEYİR Kİ, İNTİHAR EDƏCƏK... DÜZÜ, SƏSİ XOŞUMA GƏLİR, MƏRD ADAMA OXŞAYIR. HƏ DƏ, SƏSİNDƏN... ƏŞİ, NƏ BİLİM EY... Televizorda? YOX. NƏ VAR Kİ? HƏ, DEYƏSƏN, OXUYAN ODUR... ÖZÜDÜR ki, var. *(Televizora baxır. Televizorda kişi müğənni OXUYUR)*. HƏ, BİR AZ SINIXIB, QOCALIB... O DA BİR KİŞİ ÇIXMADI... NƏ OLSUN Kİ?.. DEYƏRDİ Kİ, SƏNSİZ BİR GÜN DƏ YaŞAYA BİLMƏRƏM. AXIRI NƏ OLDU? Çərhəyanın BİRİNƏ ÜRCAH OLDU... İNDİ EŞİTMİŞƏM BAŞINDA QOZ SINDIRIR... QOY CANI ÇIXSIN... ƏLBƏTTƏ, EVİMDƏKİ ONDAN GÖZƏLDİR. ƏSL KİŞİDİR... YAXŞI, QOY BİR QULAQ ASIM, YARAMA GÖZ BƏS-MƏ!.. AMMA ZALIM OQLU YAMAN NALƏ ÇƏKİR HA... HƏ, O VAXT BİRGƏ OXUYARDIQ O MAHNINI... *(PAUZA)* OLDU, OLDU... GÜLÜRSƏN? SƏN DƏ QƏRİBƏ ADAMSAN HA!.. QOY GÖRÜM BİR NƏ DEYİR? EVDƏKİNİ DEYİRSƏN?.. QOY 0 DA EŞİTSİN. BİR AZDAN ZƏNKLƏŞƏRİK. OLDU. MAÇ EDİRƏM. Ay QIZ, NİYƏ GÜLÜRSƏN? - YAXŞI, YAXŞI...
 
 *(Televizorda müğənni oxuyur. Qadın müqəvvaya yaxınlaşır, əlini onun çiyninə qoyur. Sonra qollarını-rini kəpənək qanadları kimi açıb müğənniyə qoşulur, onunla səssəsə verib duet oxuyur)*.
@@ -216,7 +212,6 @@ Bəlkə də kar olmuşam.
 
 Bəlkə də kor olmuşam.
 
-@@ 016
 **Qadın** — 
 
 Dözdüm kədərə, qəmə,
@@ -249,7 +244,7 @@ Yoxsa tüstünü xoşlamırsan? Arabir çəkirəm. Mən ömrüm boyu məclislər
 
 Sən neçə, çəkən deyilsən? (Ayağa qalxıb müqəvvaya
 
-@@ 017
+@@ 009
 14 yaxınlaşır, "kişiyə" siqaret təklif edir. Qadın qutudan bir siqaret götürüb, onun qulağının üstünə keçirir.) Hə, bax belə. Nə vaxt könlün istəsə, götürüb çəkərsən. *(Qadın gəzişir. Dibçəkdəki gülün dibinə su tökür. Siqaretinə qullab vura-vura dolaba yaxınlaşır; dolabın gözündən konyak şüşəsi və şokalad çıxarır. Konyakdan piyaləyə süzüb müqəvvaya baxır. Gülümsəyir)*. İcazə verirsən, içim bunu? Elə içməyi də kişilərdən öyrənmişəm. Ümumiyətlə, mənə bütün pis vərdişləri sənin həmcinslərin öyrədib. Susursan? Susmaq razılıq əlamətidir. Deməli, içmək olar, hə? *(Qadın piyaləni başına çəkir. Şokoladdan bir parça qoparıb yeyir. Siqaret tüstülədir)*. Bəs sən özün neçə, içən deyilsən ki? Bəyəm kişi deyilsən? İndi yıxıb ağzına tökəcəyəm bu konyakı. Yoxsa ideal olmusan mənimçün? Hə? Ola bilər. Yalnız müqəvvalar ideal ola bilər. *(Qapı döyülür.)* Dayan, qapı döyülür. Niyə zəngi çalmırlar? Əşi, qoy rədd olsun! Allah bilir, yenə hansı yumurtasatan, xlorsatandır?
 
 *(Bayırda səs-küyü. Televizorda müğənni oxuyur. Bayırın səs-küyü otaqda eşidilir. Hiss olunur ki, iğtişaş, canlanma var. Müxtəlif şüarlar eşidilir: "Çörək!" "Azadlıq!" və s. Qadın pəncərədən bayıra baxıb geri qayıdır. Otaqda var-gəl edir. Qapı yenə döyülür. Qadın gedib qapını açır. Bayırdan qonşunun nun səsi eşidilir)*.
@@ -262,10 +257,9 @@ Sən neçə, çəkən deyilsən? (Ayağa qalxıb müqəvvaya
 
 **Qadın** *(əsəbi)* — Yox, mən tək deyiləm, qonağım var, eyəe gedə bilmərəm. *(Qapını çəkir)*. Paho, camaat yığışıb. Gözümüz aydın! *(Müqəvvaya)* Sən neçə, çıxmaq istəyirsən? Yox! Bəlkə bir az konyak vurasan?! Heç səsin gəlmir. Susursan? Eləsə, vurmaq istəyirsən! İç! Unut dünyanı! *(Qadın konyak dolu qədəhi müqəvvaya sarı uzadır. "Kişi"dən bir tərpəniş görməyən Qadın əlini onun boynuna dolayıb qədəhi müqəvvanın ağzına uzadır. Sonra hirslənib konyakı onun sifətinə çırpır)*. Hə, bax belə! Yoxsa özünü çox ləyaqətli hesab edirsən?! *(Bayırda səs-kuy... Müxtəlif şüarlar səslənir. Qadın pəncərəyə yaxınlaşır.)* Baho, izdihamın quyruğu lap bizim eyvana dirənib ki?! *(Müqəvvaya)*. Səs-küyü, hay-harayı eşidirsənmi? Ax, qışqıran, yüyürən, gövşəyən müqəvvalar! Ah, bir-birini ozan, didən, parça-ləyən manekenlər! Neçə bilirsən, bəlkə birlikdə enək həyətdə? Yox, nəyimizə gərəkdir? Bəs onların başçısı hanı? Bəlkə özüm düşüb bu kütləyə rəhbərlik eləyim? Onların səsini sən də eşidirsənmi? Bərə bir şey istəyir. Çörək, iş, pul, azadlıq, həqiqət, düzlük, qanun-qada... Sənə onların heç biri gərək deyil, çünki... Çünki səndə bunların hamısı var. *(Piyaləni konyakla doldurub başına çəkir. Eyvana yaxınlaşır. Kimlərəsə əl eləyir. Bayırdan səsküy eşidilir: "Aşağı düş!" "Kimi gözləyirsiz?!" ha s. Qadın eyvana çıxıb əl eləyir. İzdihamın səsküyü otaqda aydın eşidilir.)* Bəlkə aşağı düşüb camaatı sakitləşdirir? Axı onlar başsızdır? Budur, pəncərədən baxıram, onların hamısı müqəvvaya, manekenə, yə’ni sənə oxşayır. Yox, sən onların çoxuna baxanda daha canlı, daha yaşarı görünürsən. Sən canlısan, onlarsa müqəvva... Müqəvvalar da cana gəlməli, dil açmalı, nəfəs almalıdırlar. Mən indi onları bayırdakı o müqəvvalardan daha yaxşı cana gətirərəm! Mən indi onların dilini açaram! Bir dayan! Bax, indi, bu dəqiqə! Mən hər şeyi yoluna qoyaram!
 
-@@ 018
 (Qadın xalatını düymələyir, üst-başını seli-qayə salır, saçını darayır, konyak dolu qabı başına
 
-@@ 019
+@@ 010
 Çəkir, siqareti külqabıya basır. Güzgü qabağında fırlanıb eyvana yaxınlaşır. Üzünü bayıra – səsi, şüarı, tələbi eşidilən izdihama sarı tutub, əvvəlcə sakit, təmkinli, sonra isə çılğın bir tərzdə danışmağa başlayır.) Sakit olun, qışqırmayın! Axı, siz nə istəyirsiniz? Mən kiməm?! Mən də sizin biriniz... Adi, sıravi bir vətəndaşam... Nədir sizin tələbiniz? Məqsədiniz nədir? Yox, mən aşağı düşməyəcəyəm. Elə bura - bu eyvan mənimçün ən yüksək tribunadır. Əgər səsimi eşitmirsinizsə, səsuçaldanları yaxına gətirin. Qoy hamı eşitsin məni! Hamıya, hamıya, hamıya! Hə, indi neçə, aydın eşidilirmi?!
 
 *(Səsinin tonunu yüksəldir.)* Siz azadlıq tələb edirsiniz?! Siz pul tələb edirsiniz?! Elə deyilmi? Axı, azadlıqla pul bir yerdə, bir arada ola bilməz! Azadlıq! Bəyəm yer üzündə azadlıq var ki, siz də onu qazanasız? Mənə bir azad adam göstərin. Göstərin də! Niyə susursunuz? Siz həm heyvan kimi işləmək istəyir, həm də azadlıq arzulayırsınız! Siz həm pul qazanmaq niyyətindəsiniz, həm də azadlıq... Bu neçə ola bilər? Pulun köləsinə çevrilən azad ola bilərmi? Azadlıq adamın öz içindən başlayır. Əvvəlcə öz daxilinizi kin-kidurətdən təmizləyin, sonra azadlıq istəyin! (İzdihamlı səs-küy eşidilir). Sakit olun! Qulaq asın!
@@ -274,26 +268,23 @@ Yer üzündə azad olan bir kimsə yoxdur. O ağac da, o quş da, o ot da, o it 
 
 Bəs nədən, haradan başlayır bizim azadlığımız? Öz nəfsimizdən, öz xislətimizdən, öz daxilimizdən, öz xaricimizdən... başlayır. Əvvəlcə ürəyinizi azad edin. sonra ruhunuzu. Sonra da bütün bədəninizi. *(Qadın get-gedə daha çılğın şəkildə danışmağa başlayır)*. Qışqırmayın! Sakit olun!
 
-@@ 020
 Sizin hamınız məhbussunuz! Sizin hamınız məhkumsunuz! Siz özünüz özünüzü məhkum edibsiniz, özünüz özünüzü həbsxanaya salıbsınız! zünuz özünüzü azadlıqdan məhrum edibsiniz! Siz azad olmaq istəyirsiniz, eləmi? Mən artıq birini azad etmişəm. O, burada mənim canımdadır. Siz əvvəlcə öz murdar nəfsinizdən, qul xislətinizdən, kölə xasiyyətinizdən azad olun. Daxilən azad olduqdan sonra çölünüzə də əl gəzdirin... Lazım gələrsə, hər şeydən ev-eşikdən, var-dövlətdən, mal-mülkdən, lap elə pal-paltardan bəla imtina etməlisiz! Bax, onda siz azad olacaqsız! *(İzdihamın səsi. Səs-küy. Haray-həşir. Musiqi)*.
 
 Siz azad olanda Allah da sizin kirovunuz olma-Xa, o da azad olacaq! Bax, mən də azad olmaq istəyirəm. Mən özümdən başlamaq istəyirəm bu azadlığı! *(Qadın danışa-danışa əvvəlcə xalatını, sonra ayaqqabısını, corabını soyunub, pəncərədən küçəyə doğru atır)*. Mən öz azadlığıma qovuşmaqdayam! Görürsünüzmü, mən çox şeydən imtina edirəm. Lazım gələrsə hər şeydən imtina edəcəyəm öz azadlığım naminə! Hər şeydən. Sizsə, eyni vaxtda həm pul qazanmaq, həm də azad olmaq istəyirsiniz! Axı, bu neçə ola bitər?! *(Qadın az qala isterika vəziyyətində evdəki qab-qaşığı götürüb pəncərədən bayıra izdihama sarı tullayır. Hiss olunur ki, o, sərxoşdu. O, qışqıra-qışqıra danışır)*. Hə, bax bela, bax belə! İndi görürsünüzmü məhbəsdən, məhkumluqdan neçə xilas olmaq olar?! Əgər görmürsünüzsə, onda korsunuz. Əgər eşitmirsinizsə, onda karsınız!
 
 *(Qadın geri dönüb müqəvvaya yaxınlaşır. Onu qucağına alıb yataq otağına sarı yönəlir)*. Gəl, ayaq üstə durmaqdan yoruldun. Yatmaq vaxtıdır. Yataq səni gözləyir. Sabah səni özümlə gəzintiyə aparacağam. Hə, gəl, gəl... Əgər istəmirsənsə, kəlmə, axı mən sənə azadlıq bəxş etmişəm. Sən tam azadsan. Elə mən özüm də azadam. Biz indi çox xoşbəxtik, elə deyilmi? (Televizorda musiqi. Qadın həmin musiqi ritminə uyğun olaraq oynaya-oynaya müqəvvanı qucağında fırlayıb yataq otağına keçir. İşıq azalır). Pərdə
 
-@@ 021
-@@ 022
+@@ 011
 ### II pərdə
 
 *(Yataq otağı. Qadın ciddi üslubda tikilmiş kostyum geyib. Pəncərənin qarşısındakı müqəvva da kostyumdadır. Müqəvvaya ağ köynək geydirilib, boynuna qalstuk bağlanılıb, gözlüklüdür. Qadın zövqlə keyini». Saç düzümü müasirdir. Yerişi inamlıdır, qətiyyətlidir. Otaqda vargəl etdikcə ayaqqabısının dəbə-nı taqqıldayır. Yamaq otağında da telefon və televizor var. Televizorda qısa fasilələrlə verilişlər göstərilir. Arabir musiqi parçaları səsləndirilir)*.
 
 **Qadın** *(Müqəvvaya)* — Hə, yatıb dincəldin? Üz-gözündən hiss olunur ki, keçən yaxşı keçib. Niyə də keçməsin ki? Kim keçəni belə bir qadınla, onun qolları üstündə başa vurmaq istəməz? Amma sənin əzəlki sahibin lap bezdirib məni. O sırtıq ingilisi deyirəm *(Kiminsə ağzını yamsılayır)*. Missis, yu ar verə büt fu!... Ay vont tu mit viz yu tumurro. Pliz, pliz... *(Yamsılayır)*. Xanım, gəlin görüşək! Padumaeşməyeş! Ay görüşdük ha! Öləsən səni! Elə mənə rast gələnin çoxu belədir. Kəlmələrin hamısı bir-bi- bir-birindən betərdir... Elə özümüzünkülər də onların bir tayı. O günləri də İrandan gələn tanışım var, o zəng edib. Bir-iki dəfə oturub-durmuşuq deyə bərədə-rim elə bilir ki, ta burada əyləşib hər gün onların yolunu gözləyirik. Deyirəm, halət çeture? Deyir, bəd əst... Bir az bilirəm dillərini. O da bizim dili anlayır. Deyirəm: kar çeture? Deyir, bəd əst... Deyirəm, ay bədəst, onda bu qədər yolu basa-basa niyə gəlmisən bura? Deyir, az səmimi qəlb təşəkkor mikonəm. Deyıram, befərməin, ağa, onda xudahafiz. Sonra eşidirəm ki, pədərsüxtənin qızıl dükanı varmış. *(Müqəvvaya üz tutur)*. Görüsən də, insanların xislətini, sifətini. Hamısı bu cürdür. Ələlxüsus da kişilər. *(Telefon zəngi. Qadın dəstəyi götürür. Gəzişə-gəzişə danışır)*.
 
-@@ 023
+@@ 012
 Hə, salam, ciyər, nə olub ki? *(Pauza)*. Yox bir... Düz deyirsən, sən mənim canım? Ay qız, tamam unutmuşam ey! Elə bilirəm ki, bütün bunları gecə yuxuda görmüşəm. Gər bir, sən allah. Lap biabır oldum ki! Yə’ni televiziyada da göstərdilər? Paho!.. Lap çılpaq idim, hə? Yox! İndi-indi xatırlayıram. Qonşu gəldi ki, aşağıda izdiham var. Heç bilmirəm camaat küçəyə nəyə kərə çıxmışdı. Eşitdim ki, "azadlıq!" "azadlıq!" deyə qışqırırlar. Mən də doğrusu, həm bir az içmişdim. Həm də əsəbi idim. Heç əsəbi də demək olmaz. Belə də... gedib nəsə danışdım. Nə danışdığımı unutmuşam. Yanımda kim var? *(Pauza)*. Kiminlə? Tək. Ərimlə birlikdə. Nə olsun ki, dilsiz-ağızsızdır? Onu sən deyənlərin heç birinə dəyişmərəm. O, sakitcə dayanıb baxır. Hə, di yaxşı... Bir qulaq as, deyirəm də, həm də bir az qəzəbli, hirsli-hikkəli idim. Qəzəbimi tökdüm camaatın üstünə! Səhər yuxudan duranda elə bildim ki, bütün bunlar neçə gördüyüm yuxudur. Yə’ni deyirsən, lüt-üryan idim Və? Yəqin camaat elə bilib ki, dəlixanadan qaçmışam?! Yox?! Teleşərhçi dedi ki, mən kiməm? Qiyamçı?! İnqilabçı? Xalqın səsi? Sən ərinlə birlikdə baxırdın televizora? Hə, o, nə dedi? *(Pauza)*. Dedi ki, rəfiqinin başına hava gəlib? Qoy desin. Mən o vaxt öz ərimlə qucaqlaşıb yatırdım. Nə olsun ki, müqəvvadır?! Bəs səninki nədir, müqəvva deyilmi? Mənim ölmüş ərimdən bu daha canlıdır. O, hər gün işdən gəlib divana uzanır, ayağını ayağının üstünə aşırıb qəzet oxuyurdu. Sonra çay gətir, çörək ver, kürəyimi ovxala. Özü də arvad kimi bəzənib-düzənməyi sevirdi... Zəhləm gedir üst-başına ətir səpən kişilərdən... Kişidən siqaret qoxusu gələr... Eh, nə isə... Amma bu... Sakitcə durub... Hə, ayaq üstə. Yazıq əmrə müntəzirdir. Dili-ağzı da yox. Nə çay istəyir, nə çörək. Kefim istəyəndə söyüb-döyürəm də! *(Pauza)*. Hə, arabir o da olur. Bəyəm kişi deyil? Hər şeyi yerindədir. Ha-ha-ha... *(Gülür)*. Ərimin şəklini asmışam divardan, özün görmüsən də. Hə, elədir! Hər gün bir dəfə tüpürürəm onun arvad sifətinə. Niyə? Əcəb eləyirəm. Ona o da azdır. Mənim ağzı-çənəsi boş kişilərdən zəhləm gedir. Kişini kişi kimi görmək istəmişəm həmişə: mərd, qoçaq, səxavətli. qeyrətli. Mənimki ölmüş bir az xoşqeyrət idi. Bilirdi ki, rəysimlə aramızdan su keçmir. Əlbəttə, hər şeyi anlayırdı. Amma yenə gəlib kişinin qarşısında boyun əyirdi. *(Yamsılayır)*. "Bizim xanım evdə həmişə sizdən danışır, sizi tə’rifləyir. Mənim həyat yoldaşım hər adamı bəyənmir, amma sizin xətrinizi çox istəyir!" Əbləh! Əlbəttə, hamısını özündən uydururdu. Mən evdə o kişinin söhbətini heç vaxt etməmişəm. O, özü quraşdırardı bunları. Və də, ərim. Ne üçün? Ne bilim, o da bu cür manyak idi. İstəyirdi ki, rəysimin nüfuzundan istifadə edib fikir vəzifəyə keçsin. *(Pauza)*. Eh, sən belə şeylərə fikir verən deyilsən. Amma mən çox vasvasıyam. Mən hissiyyatlı, duyğulu adamam. Ne bilim ey, mən də bu cürəm də! Hər bir cür dəlidir. İndi də peşiman deyiləm. Düz Bərəkət etmişəm. Yaxşı eləyib qovmuşam, dalından dəymişəm. Bəla parazitlərin axırına çıxmaq lazımdır. Yəqin ki, elə dünənki qəzəbim də o çıxışı deyirəm, bununla bağlı imiş. Televizorda? Yox, baxmıram. *(Pauza)*. Yenə məni göstərirlər? Bəs kimi? *(Televizora baxır)*. Hə, Və, o ortadakını deyir-sən? Tostunu? O ki fırıldaqçının biridir! Əlbəttə, tanıyıram. Tez-tez mənim rəysimin yanına gəlirdi. Yaman pulkirdir. Ondan-bundan pul alıb, işə adam düzəltməklə məşğul idi. Həmişə qəbul otağına girəndə əlimdən öpərdi. Deyərdi ki, rəisinə tə’riflə məni. Mən isə əksinə, həmişə pisləyərdim onu. Çoxlu adamlara "atmışdı". Barəsində cinayət işi açılmışdı. Ora haradı elə? Məhkəmə zaldır? Yox! Nə, na?!. O indi deputat olub? Bəs onda haradır ora? Hə bəla de... Paho! Onda mən... mən gərək... *(Pauza)*. Yanındakını deyirsən? O hündürü? Ucaboyu? Uzundrazı? Hə də. cavan adamdı. Mənim ərimin yaltaqlıq üzrə partnyoru
 
-@@ 024
-@@ 025
+@@ 013
 22 idi. Amma hiyləgərdir, o yanındakına baxanda səxavətlidir. Əlbəttə, bizdə də olub. *(Pauza)*. Ha-ha-ha! Ta orasını deməzlər... Ay qız, onların çoxu tanışdır. Hə də. Bizim idarə elə yer idi ki, oraya çoxlarının işi düşürdü. Rəisim də, özün bilirsən də, xeyirxah adam idi. Çalışırdı ki, hamıya hörmət eləsin. Hə, bax, o qadın da tez-tez gələrdi. O yumurtasifəti deyi-rəm. Deyəsən, aralarında nəsə vardı. Düzü, men qısqansam da, üzə vurmazdım. Axı zabitəli, ciddi adam idi bizim rəis... Ay qız, deyəsən bütün fırıldaqçılar elə oraya toplaşıb. *(Pauza)*. Paho, o agent də oradadır ki! Hə də, onu deyirəm. Hamı onu xəbərçi – "stukaç" adlandırırdı. İşverən idi... Xəbərçilik etdiyinə görə bir dəfə bizim rəis onu elə kabinetdəcə şapalaqlamışdı... Özü də qorxağın biridir. Hamının zəhləsi gedirdi ondan. Vallah, bunları görəndən sonra bir də eşidəcəksən ki, elə o məclisə gedib çıxdım! Dünənki çıxışdan birini də orada edəcəyəm. Özü də möhkəmcə vurub gedəcəyəm! İçəndən sonra dilim yaman açılır. Amma bu dəfə təkcə çıxış etməklə iş bitməyəcək. Onların hamısının üzünə tüpürəcəyəm. Neçə ki, ərimin hər gün üzünə tüpürürdüm. Hə də, şəklini deyirəm. Amma onlara şəkildə yox, televizorda yox, elə orada, o iclasda... *(Pauza)*. Mən heç nədən, heç kimdən qorxmuram. *(Qapı zəngi)*. Hə, bir dayan, qapı döyülür. Görüm yenə kimdir gələn? *(Qapıya yaxınlaşır. Gözcükdən baxıb qapını açır)*. Sizə kim lazımdır?
 
 **Səs** *(bayırdan)* — Salam, a bacı!..
@@ -310,7 +301,6 @@ Hə, salam, ciyər, nə olub ki? *(Pauza)*. Yox bir... Düz deyirsən, sən mən
 
 **Səs** *(bayırdan)* — Pajarnıyam, a bacı. Yanğına nəzarət edənəm. Hamamda kalonkan var?
 
-@@ 026
 **Qadın** — Bu istidə nə yanğın, nə hamam, nə kalonka? Mən indi yalnız soyuq çilək, ilıq duş qəbul edirəm. Axı, hava istidir.
 
 **Səs** *(bayırdan)* — Nə olsun ki? Bunun qışı var, soyuğu var... Sir-sifətin yaman tanış gəlir! Anamba-çim olasan, elə bil yüz ilin tanışısan. Bıy, hə, dünən televizorda görmüşəm səni. Deyəsən deputatsan, hə? Bir seçici kimi mənim də 3 umu-küsülərim var. Möh-taram... mim...
@@ -321,12 +311,11 @@ Hə, salam, ciyər, nə olub ki? *(Pauza)*. Yox bir... Düz deyirsən, sən mən
 
 **Qadın** — Əşi, dedim qəbula gələrsən... Xoş getdin! Özünü içəri təpmək istəyir... *(Qapını çəkir)*. Həyasızın biri həyasız. Mənə qaş-göz oynatmağına bax... Ağlını verib o bə’zi-bə’zi deputatlara... Axmaq, onların içində nə qədər ləyaqətli adam var... Yanğını söndürmək istəyənə bir bax! *(Qadın dəstəyi götürür)*. Hə, televiziyadan idi. Müsahibə almaq istəyirdilər. Yox, qovdum. Razı olmadım. Xalq məni deputat görmək istəyir. Çıxışım hamının ürəyindən olub. *(Mobil telefonu zəng çalır)*. Sən gözlə *(dəstəkdəki adama)*, əl telefonu zəng çalır. *(Mobil telefonu götürür)*. Hə, xanım qız, eşidirəm. Mən? Bəli, bəli! Mən siyasi fəaliyyətlə məşğul deyiləm. Mən bu xalqın adi bir övladıyam. *(Pauza)*. Yox, müsahibə-zad vermək istəmirəm. Səbəblər çoxdur. *(Pauza)*. Oldu! Sağ olun. Gülə-gülə, xanım qız. *(Mobil telefonu söndürür. Dəstəyi götürür)*. Hə, köhnə tanışlardan idi. Görüşmək istəyir... Yox! *(Pauza)*. Axı mən sənə dedim, bütün kişilərlə əlaqəni üzmüşəm. Qoy rədd olsunlar. İndi mənim öz kişim var. *(Televizoru göstərir)*. Odu e), görürsən, hə-hə-hə, onu deyirəm. O çox təmiz adamdır, bilmirəm o, haradan düşüb o məclisə? Neçə haradan tanıyıram?
 
-@@ 027
+@@ 014
 Mənə dərs keçib, müəllimim olub. Bir dəfə uşaqlardan biri ona sual verdi ki, rüşvətə neçə baxırsan? Yox, özü rüşvət alan deyildi, amma gözəl! qızları çox sevirdi. Di, yaxşı də. *(Pauza)*. Ha-ha-ha... Hə, elədir. Onu deyirəm, soruşdular ki, müəllimlərin rüşvət almasına münasibətiniz necədir? Dedi ki, bu vicdansızlıqdır. Vicdanını pula satmaqdır. Mən tənəffüsdə ona yaxınlaşıb dedim ki, müəllim, elələri də var ki, bədənini pula satır, buna neçə baxırsız? Qayıdıb dedi ki, səncə, hansı daha qiymətlidir: bədən, yoxsa vicdan? Dedim, əlbəttə, vicdan. Dedi, düz deyirsən. Bu cür adamların hər iki sortu fahişədir, amma bədənini satan vicdanını satandan bir az əxlaqlı olar. İndi onu televizorda gördüm, bu əhvalat yadıma düşdü. *(Pauza)*. Ha-ha-ha! Əlbəttə, sən daha əxlaqlısan!.. Axı, sən heç vaxt vicdanını satmamısan. *(Pauza)*. Mənim kişini deyirsən? Heç, elə sakitcə dinləyir, susur. Mən ona dil öyrədəcəyəm, O, danışacaq... Yox, bəlkə də elə lal olsa daha yaxşıdır. Hə, elə bu cür... *(Pauza)*. Yaxşı, çox əngə verdik. Bir azdan hamama girəcəyəm. İstəyirdim mağazaya düşüb yeməyə bir şey alım. Amma ərinirəm enməyə. Siqaretim də azalıb... Hə, yenə çəkirəm. Çəkəcəyəm də, içəcəyəm də... Bir az yorğunam. *(Pauza)*. Nə bilim ey? Yaxşı, oldu... Kişiçiyin necədir? Hə də, sənin danışan müqəvvanı deyirəm. *(Pauza)*. Hə, elədir, nə adamı var, nə də adamlığı. Sənin bəxtin onda gətirib ki, ərlərinin hamısı əfəl çıxıb. İndiki də o birilərinin bir tayı. Özünü sevdirə bilirsən... Mənsə özümü zorla sevməyə məhkum etmək istəmirəm. Müqəvvam mənim məhəbbətimdir. O, əsl insan etalonudur. Hər bir qadının belə bir ideal əri olmalıdır. Bəzən maneken adamdan həssas olur. *(Pauza)*. Hə, oldu... Biş-düşünlə məşqul ol.
 
 *(Qadın dəstəyi qoyub, siqaret yandırır. Tüstünü acgözlüklə sinəsinə çəkir. Televizorda kiminsə şəklini göstərirlər. O, iriçüssəli, gözlükƏxmət Əliev lü, uzun saçlı oğlandır. Barəsində nəsə mə’lumat verirlər. Şəkli belə bir titr əvəz edir: "Axtarışdadır". "Axtarışda" olan adamın bir suyu müqəvvaya bənzəyir. Qadın müqəvvaya yaxınlaşıb onun üstünə tüstü püfləyir)*. Hə, deyəsən səni axtarırlar. O səfe ingilis birdən məni məhkəməyə-zada verər. (Mobil telefon zəng vurur. Qadın telefonu götürür). Salam, efendim. Nasılsın? Eyimisin? (Pauza). Yarın, yarın... Mühetteq. Ben e’tibarlı bir xanımım. Evet, evet... Olur, olur. Olur. Yapalım. (Telefonu söndürür). Ay yapdım ha! Öləsən səni. Elə bilir yapmaq asan məsələdir. Elə öyrəniblər müftyamüsəllah yapmağa. (Televizorda türk müğənnisi oxuyur. Qadın musiqinin ritminə uyğun elastik hərəkətlər edir. Yenə telefon zəngi. Televizorda kadr dəyişir. Qadın dəstəyi götürür).
 
-@@ 028
 **Səs** — Salam...
 
 **Qadın** — Eşidirəm sizi.
@@ -345,7 +334,7 @@ Mənə dərs keçib, müəllimim olub. Bir dəfə uşaqlardan biri ona sual verd
 
 **Səs** — Niyə gülürsən? Mən axtarışdayam. O çinə-yat işini mənim boynuma qoymaq istəyirlər. Sənə demişdim də... Şirkətin prezidenti öldürülmüşdü.
 
-@@ 029
+@@ 015
 Çoxlu adam tutublar. Hiss etdim ki, məni də dama basmaq istəyirlər, çıxdım aradan. İndi gizli bir ünvanda yaşayıram.
 
 **Qadın** — Əgər təqsiriniz yoxdursa, niyə gizlənirsiniz? Deyir, od olmayan yerdən tüstü çıxmaz.
@@ -368,7 +357,6 @@ Mənə dərs keçib, müəllimim olub. Bir dəfə uşaqlardan biri ona sual verd
 
 **Səs** — Axı, mən öyrənmişəm, sən indi heç kəslə görüşmürsən? Sən subaysan, ərsizsən, gözəlsən, cazibədarsan... Mən bə’zən sənin arxanca düşüb yerişinə uzun-uzadı baxmışam. Sənin addım səslərin indi də ürəyimdə əks-səda verir... İnan buna... QADIN *(gülür)*:
 
-@@ 030
 Siz neçənci əsrdən baş götürüb qaçmısınız? Nə əriş, nə duruş? Mən adi bir qadınam... Lap adi... Özü də bilmek istəsən kişilərə nifrət edirəm...
 
 **Səs** — Amma ərə getməyə hazırlaşırsan?
@@ -387,7 +375,7 @@ Siz neçənci əsrdən baş götürüb qaçmısınız? Nə əriş, nə duruş? M
 
 **Qadın** — Aaa... Bu gic deyəsən güllə atdı. Birdən özünü öldürüb eləyər... Nə desən olar. Heyif ki, telefon nömrəsini bilmirəm. Yoxsa zəng çalıb yoxla-yardım. görəsən doğrudan vurdu özünü. Bəlkə zarafat edir? Axı, atəş səsi eşitdim... Amma çox cazibəli, ürəyəyatan səsi vardı. Yazıq... *(Müqəvvaya)*. Sənin üz-gözünə alışdığım kimi, onun da səsinə öyrəşmişdim. Nahaq dəydim xətrinə. Bəlkə də tanış olmaq mümkündü. Bir az fırlanıb nə yuvanın quşu olduğunu da öyrənmək olardı. Axtarışdadır. Nə olsun ki? Lap elə ərə getmək məsələsini də... Yox, ta mən ərə getməyəcəyəm. Mən tüpürdüyümə yalayanlardan deyiləm. Elə ərimin 49 arxasından tək bircə dəfə dəydim, rədd olub getdi...
 
-@@ 031
+@@ 016
 Nə qədər xahiş-minnətçi göndərsə da, "yox!" dedim, vəssalam... Nə ər? Əlavə qayğılar, artıq yük... Mənə o canlı müqəvvalardansa, belə cansız müqəvva daha əlverişlidir. O da azaddır, mən də. O da iddiasızdır, mən də... *(Müqəvvaya)*. Belə deyil, kişi? Ay sağ ol. Biz ikilikdə xoşbəxtik, üçüncü artıqdır. Mənimçün kişilər adadovşanıdır mən onların üzərində nə qədər təcrübə keçməliyəm? Hər cürünü gördüm onların ağıllısını da, kiçini də, əyrisini də, düzünü də... Cəsurunu da, qorxağını da... Hamısı bir bezin qırağıdır. *(Müqəvvaya)*. Təkcə sən onların heç birinə bənzəmirsən... Sən ayrı cürsən. Öz-özümə fikirləşirəm ki, birdən sən də onlar kimi ağlını itirərsən... E-e-e... Başına ağıl gələr, sən də çıxarsan cızığından... Nə desən olar... *(Qadın gəzişərək dolaba yaxınlaşır. Konyak şüşəsini çıxarıb piyalədə içki süzür... Şokoladla konyak içir. Sönmüş siqaretini təzədən alışdırır)*. Hə, görürsən bu şüşəni? Bax, ömür də beləcədir vaxt ömrümüzü sümürüb içir, axırda tükənirik... Görürsən bu siqareti? Bax, ömür də bu siqaret kimidir zaman bizi damağına alıb sümürür, bizsə tüstüyə dönüb uçuruq, uçuruq... Axırda, lap sonda qalan bu zəhərli kötüyümüzü torpağa kömürlər. Üstümüzü betonlayıb... Hərdən başdaşı da qoyurlar. Bax, əbədi olan o başdaşıdır. Elə sən də əbədisən. Mən özüm də sənin kimi olmaq istəyirəm... Mən də müqəvva olmaq arzusundayam. Əgər mən maneken olmaq arzusunda olsaydım...
 
 *(Qapı döyülür. Qadın gedib qapını açır)*
@@ -398,7 +386,6 @@ Nə qədər xahiş-minnətçi göndərsə da, "yox!" dedim, vəssalam... Nə ər
 
 **Səs** *(bayırdan)* — Səhərdən yoxdur uşaq. Bir az xəstətəhər idi. Evdən çıxıb, qayıtmayıb...
 
-@@ 032
 **Qadın** — Mən evdən çıxmamışam. Bəlkə evdən çıxsam, mən də bir daha qayıdası olmadım...
 
 **Səs** *(bayırdan)* — Nə? Hə... Anladım səni, qonşu, anladım... Sağ ol...
@@ -425,7 +412,7 @@ Bir eşqin atəşində
 
 Alışaq gəl, yanaq gəl.
 
-@@ 033
+@@ 017
 KİŞİ *(televizorda)* və QADIN:
 
 Sən mənsiz güləmmirsən,
@@ -440,7 +427,6 @@ Nəsrətimə qonaq gəl...
 
 *(Qadın mənki bitəndən sonra müqəvvaya yaxınlaşır)*. Sənin nə vecinə! Baxıb Bəzz alırsan. Xoşuna gəldi səsim? Susursansa, deməli, razılıq edirsən. Görürsən, nə istidir? Bəlkə gedib soyuq duş qəbul edək? Yaman bəzənmisən ha! İstəyirdim bu gün çimərliyə gedim, amma fikrimdən vaz keçdim. Sənsiz nə çimərlik? Elə deyilmi? Onda belə edək, əvvəlcə mən gedib yuyunum, sonra isə sən. Yuyuna bilməsən? Eybi yoxdur. Səni vannaya uzadaram. Lap suyun içinə... Yenə sərinləyərsən də... Tərləmisən ki? Qalstuk sıxmır ki, boynunu? Yox? Təki elə olsun... Aaa... Mənə niyə elə baxırsan? Yox, mən sənin gözünün qabağında soyuna bilmərəm. Mən nəsə səndən utanıram. Qəribədir, kişilərdən heç vaxt belə utanmamışam... Amma səndən... Qoy sənin üzünü divara sarı çevirim... Bax, belə... (Qadın müqəvvanın yönünü divara sarı çevirib soyunmağa başlayır.) Yox, birdən çevrilib baxarsan mənə sarı, biabır olaram. Sənin çox zəhmli baxışların var... Belə getsə... Mən səni də qovacağam. Yox, zarafat edirəm. Qovmaram səni. Sən mənim idealımsan... Sən mənim ruhumsan. Əclaf, sənin özünün neçə, ruhun var?.. Eh-h... (Qadının azacıq sərxoş olduğu hiss edilir). Bəlkə belə edək: sən keçəsən pəncərə pərdəsinin arxasına, mən də rahatca soyunum. Olar? İnçimirsən ki? İncimə! Axı, mən ev qadınıyam. Mən küçə qadını-zad deyiləm ki... Yəqin ki, sən də məni ləyaqətli bir qadın hesab edirsən. Neçə ki, mən səni dünyanın ən ləyaqətli kişisi hesab edirəm... Gəl, gəl görüm. (Qadın "kişinin" - müqəvvanın qolundan tutub sürüyə-sürüyə pəncərənin tül pərdəsinin arxasına keçirir, pərdəni çəkir.
 
-@@ 034
 Müqəvva pərdənin arxasında qalır. Qadın soyunur.
 
 Sonra zümzümə edə-edə hamama keçir... Su şırıltısı...
@@ -465,15 +451,14 @@ Elə geyimi də müqəvvanınkı kimidir son dəbdə kostyum geyib.)
 
 Allah! E... Mənə kömək edin! Bəlkə mən ağlımı itirirəm? Elədirmi? Bir cavab ver? *(Dalı-dalı yeriyir)*. Mən ağlımı itirməmişəm ki? Yox? Niyə susursan, hə? Cavab ver! Deyəsən, mən yuxu görürəm, hə? Sən müqəvvasan, yoxsa adam?!
 
-@@ 035
+@@ 018
 *(Kişi - "müqəvva", qadına yaxınlaşıb başını bulayır, yə’ni "yox", yə’ni "dəli olmamısan". Qollarını irəli uzadıb Qadını qucağına alır. Bu anlarda qadın daha çox müqəvvaya bənzəyir. Sanki indi rollar dəyişib - kişi "canlanıb", Qadınsa "müqəvva"ya çevrilib. Kişi Qadını qolları üstünə alıb o baş-bu başa gedir.)* Musiqi Pərdə
 
-@@ 036
 # Adsız
 
 *(2 pərdəli, 6 şəkildə dram)*
 
-@@ 037
+@@ 019
 #### İştirak edirlər
 
 *Adsız (lal)*
@@ -510,7 +495,6 @@ Niye qaçır adamlardan?
 
 (Pərdə tədricən açılır. Uzaqdan həzin, üzüntülü musiqi eşidilir. İşıqların çarpazlaşdığı nöqtədə qaraltı görünür. Sonra bu qaraltı tərpənir; bu adam Adsızdır. O, qərə çöküb... Yavaş-yavaş, büdrəyə-büdrəyə ayaqa durur, ətrafa boylanır. Az sonra Qızın silueti görünür. O, canlı adamdan daha çox xəyali bənzəyir. Oğlan yuxuda uçan adamsayağı asta yerişlə, qıza sarı addımlayır. Qız tədricən görünməz olur - daha doğrusu, ağacın arxasında gizlənir. Qıza doğru addımlayan Oğlan (Adsız) səhnədəki ağacı qucaqlayır, diz çöküb hınqırır. Musiqi sədası get-gedə uzaqlaşır. Oğlan ayaqa durub əllərini görə açır. Sanki O, səssizcə dua edir, göylərdən imdad diləyir. İşıq sönür. Pərdə tam qapanır).
 
-@@ 038
 ### Birinci pərdə
 
 #### Birinci şəkil
@@ -539,7 +523,7 @@ Niye qaçır adamlardan?
 
 **Qız** — Bizimki onlarla tutan deyildi? Bəs bunu niyə indi deyirsən?..
 
-@@ 039
+@@ 020
 **Qadın** — Zərərin yarısından qayıtmaq da xeyirdir... Bir də ki, belə boş-boş şeylər üçün qanını niyə qaraldırsan?..
 
 **Qız** — Sən bunu boş şey hesab edirsən?..
@@ -570,7 +554,6 @@ Niye qaçır adamlardan?
 
 **Qadın** — Atan yazıq ömrü boyu hökumət işində çalışıb; o, haradan bilsin ki, onun bağ qonşusu nə işlə məşğuldur? Biz bu ailəni cadan-yaya görmüşük.
 
-@@ 040
 Elə sən özün də...
 
 **Qız** — Ona qalmış mən sizin təklifinizə heç əvvəldən razı deyildim. Bəyəm siz onlara söz verəndə nec mənim razılığımı soruşmuşdunuz?.. Mən də məcbur olub sizin təklifinizə...
@@ -601,7 +584,7 @@ Elə sən özün də...
 
 **Qadın** — Mən ayrı, sən ayrı... 10... Yə’ni... dövr ayrıdır. Bu gün zamana dəyişib. Onda vəfa vardı. e’tibar vardı. İndi tanımadığın adamla neçə qohum olasan?.. Fırıldaqçılar aləmi başına götürüb... Atan fağır, mədəni bir adam idi. İndi elə oğlanları yalnız yuxuda görmək olar, qızım.
 
-@@ 041
+@@ 021
 **Qız** — Hamıya eyni gözlə baxmaq olmaz...
 
 **Qadın** — Yaxşı, görürəm əsəbisən... Çıx bir az bağda hərlən, havanı dəyiş. İki gündür gəlmisən, hələ bir dəfə bayıra çıxmamısan.
@@ -642,7 +625,6 @@ Elə sən özün də...
 
 **Qız** — Tarxan kimdir?..
 
-@@ 042
 **Qadın** — Tarxanı tanımırsan?.. Qonşuların bağbanını deyirəm. Sənin o narkoman... Hə, o narkobaronun bağında işləyir neçə illərdir. Əvvəllər sürücü idi. Uşaq vaxtı maşınına çox minmisən... Atan xahiş etmişdi ki, bizim bağımızdakı ağaclara da əl gəzdirsin. O da dedi ki, özünün işi çoxdur, əvəzində bu oğlanı göndərib...
 
 **Qız** — Neçə vaxtdır fikir verirəm, nec səsi də çıxmır... Başını aşağı salıb ağacların dibini bələyir, çır-çırpını yığıb yandırır.
@@ -671,7 +653,7 @@ Elə sən özün də...
 
 **Qız** — Çox sadə... Oradan mənə qaşıqdan-çəngəldən bir şey ver, atım... Ya da bilyard topu...
 
-@@ 043
+@@ 022
 **Qadın** — A-a-a!.. Sən nə deyirsən?!.. Nəsə atarsan, sən, gedib baş-gözünə dəyər, biabır olarıq... Özü heç, Tarxanın əlində qalarıq...
 
 **Qız** *(pəncərədən baxır)* — Odu e), ağacın altından evə sarı boylanır... İstəyirsən, sən əl elə çağır...
@@ -682,7 +664,6 @@ Elə sən özün də...
 
 **Qadın** — Yaxşı, kiçləmə! “İbil”, “zibil”... Soruş, gör su-zad istəmir ki?.. QIZ *(pəncərədən qışqırır)*: - Ey, lal su istəmirsən ki? *(Qadına)*. Başını aşağı salıb susur... QADIN: - Xoşbəxt adamdır ki, dili-ağzı yoxdur. Nə bir pis söz eşidir, nə də yaman söz danışır. *(Pəncərədən əl edir)*. Ay Allahın lal-karı, yuxarı qalx! *(Qıza)*. Bıy o, niyə qayıtdı? Bəyəm pis söz dedik bu axmağa?.. Hə, gedib özünü səliqəyə salır... Odur r ey, əl-üzünü yuyur, əyin-başının toz-torpağını çırpır. Halal olsun sənə, ay lal! Çoxlarından mərifətli-qanacaqlısan!.. O narkoman içəri keçəndə heç ayaqqabısını da soyunmurdu... Narkobaronun oğlunu deyirəm... Ona bax, buna bax... Görürsən yalın səliqə-sahmanını?!.. Lal olanda nə olar ki? Gərək adamın mədəniyyəti olsun... Hə, əl-üzünü yudu. Yenə dayandı pilləkənin ayağında. *(Əl edir)*. Yuxarı qalx! Hə.
 
-@@ 044
 YUXARI, EVƏ!.. SƏN NƏ DİLBİLMƏZSƏN! DOĞRUDAN DA, LAL Kİ, LAL!.. GƏL! GƏL!.. HƏ, BAX BELƏ... NƏ Bəli ALƏMDİR BU!.. ONA BAX, GƏR BİR neçə QIZARIB... QIZ: - YƏQİN GÜN VURUB... ÜZ-GÖZÜ ONA KƏRƏ QIZARIB... QADIN: YOX, FİKİR VERMİŞƏM, təkçə SÖHBƏT EDƏNDƏ QIZARIR...
 
 #### II məclis
@@ -707,7 +688,7 @@ YUXARI, EVƏ!.. SƏN NƏ DİLBİLMƏZSƏN! DOĞRUDAN DA, LAL Kİ, LAL!.. GƏL! G
 
 **Qadın** — ADSIZ? QOY OLSUN ADSIZ. *(ƏLİ İLƏ İŞARƏ EDİR)*. AY ADSIZ, BİR ŞEY YEMİRSƏN? BƏLKƏ ÇAYDAN-SUDAN İÇMƏK İSTƏYİRSƏN? BİRDƏN AÇ QALARSAN, BİZ QAN--qarğış yiyəsi olarıq... Sonra sənin sahibinin əlində qalarıq...
 
-@@ 045
+@@ 023
 **Qız** — Sahibinin?.. Bu heyvan - zaddır ki, sahibi olsun? Kimdir sahibi?..
 
 **Qadın** — Tarxanı deyirəm də... Sənə demədim ki, bunu o gətirib çıxarıb buralara?.. Amma çox həyalı oğlana oxşayır. Lal olanda nə olar? Gör nə incə sifəti, ağıllı gözləri var?..
@@ -742,7 +723,6 @@ YUXARI, EVƏ!.. SƏN NƏ DİLBİLMƏZSƏN! DOĞRUDAN DA, LAL Kİ, LAL!.. GƏL! G
 
 **Qız** *(Adsıza)* — Ay Adsız, əyləş də! Ağac kimi bitmisən qapının ağzında...
 
-@@ 046
 *(Adsız çiynini çəkir. Əlini sinəsinə qoyur - deyəsən, diqqətə görə onlara təşəkkür edir)*.
 
 **Qadın** — Əyləşmək istəmir. Bizə təşəkkür edir. Görürsən, nə mədəni oğlandır!.. Yoxsa, o narkoman...
@@ -775,7 +755,7 @@ YUXARI, EVƏ!.. SƏN NƏ DİLBİLMƏZSƏN! DOĞRUDAN DA, LAL Kİ, LAL!.. GƏL! G
 
 **Qadın** — Yox... Vallah, İbil yaxşı oğlandır... Sənin sözündən bəla çıxır ki, İbil danışmasın... Bu bədbəxt kimi lal-kar olsun?..
 
-@@ 047
+@@ 024
 **Qız** — Elə öttökən, mə’nasız söhbətlər edən adamdan bu cür lal daha yaxşıdır...
 
 **Qadın** — Boy, iraq olsun, qızım... *(Maşın siqnalı eşidilir)*. Deyəsən, gələn var... Yəqin atanın şoferidir. İbil onunla gəlməlidir... Bax, onun anında özünü yaxşı apar ha!..
@@ -810,7 +790,6 @@ YUXARI, EVƏ!.. SƏN NƏ DİLBİLMƏZSƏN! DOĞRUDAN DA, LAL Kİ, LAL!.. GƏL! G
 
 **İbil** — Əlbəttə...
 
-@@ 048
 **Qadın** — Əyləş... Heç otur...
 
 **İbil** — Əyləşərəm. *(Adsıza baxır)*. Bəs bu niyə heykəl kimi ayaq üstə donub qalıb?..
@@ -857,7 +836,7 @@ Bunun adı nədir?..
 
 *(Çıxırlar)*.
 
-@@ 049
+@@ 025
 #### II şəkil
 
 *(Bağ. Yaşıl ağaclar. Yelləncək-kreslo. Yüngül stullar.)*.
@@ -888,7 +867,6 @@ Bunun adı nədir?..
 
 **Qız** — Nə üçün?..
 
-@@ 050
 **İbil** — Guya lal-kardır, amma ola bilsin ki, eşidir... *(Gülür)*. Ha-ha-ha... Yox... Zarafat edirəm. Adam üzünə baxan kimi, onun küt olduğunu bilir...
 
 **Qız** — Əksinə, hiss olunur ki, O, çox həssas adamdır... Hər şeyi ürəyinə salır. Siz bir onun gözlərinə baxın... Əllərinə fikir verin...
@@ -917,7 +895,7 @@ Bunun adı nədir?..
 
 **İbil** — Nə olsun ki?.. Hərə bir yerdə işləməlidir də... Hələ sevinsin ki, belə bir ailə onu qapıdan içəri buraxıb... Xanım-xatın bir qadın onu nəyəsə buyurur... Belə bir közə! qız onun əlindən su içir. Elə deyilmi?..
 
-@@ 051
+@@ 026
 **Qız** *(kinayəli)* — Belə bir gözəl! oqlan onunla üzbəüz söhbət edir...
 
 **İbil** — Siz nədənsə mənimlə həmişə bir təhər danışırsınız...
@@ -964,7 +942,6 @@ Bunun adı nədir?..
 
 *(Adsız yaxınlaşır)*.
 
-@@ 052
 **Qız** — Axı, siz ona nə demək istəyirsiniz?..
 
 **İbil** *(Adsıza)* — Ey, bura bax!.. Qayçını götür, o ağacların quru budaqlarını buda! Qandın?.. Hə, di gedə bilərsən...
@@ -995,7 +972,7 @@ Bunun adı nədir?..
 
 **Qız** — Onun eşidib-eşitməməyinin fərqi yoxdur. Mən ki, eşidirəm.... Hətta, ola bilsin ki, mən 48 lalam. Özünüz ki, özünüzü eşidirsiniz... Hər kəs özü öz qarşısında qəbahətə yol verməməlidir...
 
-@@ 053
+@@ 027
 **İbil** — Bəyəm kiminsə lal olmağında mənim bir günahım var?.. Mən neyləyim ki, Allah buna o boyda qulaq verib, amma eşitmək qabiliyyəti verməyib?... *(Adsıza əli ilə işarə edir)*. Bura bax, gedib siqaret ala bilərsən? Hə?.. Anladın? Yaxşı, götür bu pulu, bağın o biri üzündə dükan var, oradan bir-iki qutu siqaret al. yu də yaxşısından al, ha.... Qandın?.. *(Pulu uzadır)*. Gedə bilərsən. Ə, nə dik-dik baxırsan üzümə?..
 
 *(Adsız iti nəzərlərlə onu süzüb pulu götürmür. geri çevrilir, asta addımlarla uzaqlaşır. İbil əlində pul Adsızın arxasınca getmək istəyir. Qız ayaqa durub İbilin qarşısında dayanır)*...
@@ -1012,7 +989,6 @@ Bunun adı nədir?..
 
 **Qız** — Mənə elə gəlir ki, o sizin ağzınızın tərpənişindən, əl-qolunuzun hərəkətindən hər şeyi anlayır. Axı, lallar çox həssas olur. Deyilənə görə, onlar hətta adamların gözlərindən ürəklərini oxuya bilirlər.
 
-@@ 054
 **İbil** — Axı, mən nə dedim ona?.. Sadəcə olaraq, siqaret almağa göndərirəm. *(Adsıza)*. Yaxşı, get rədd ol burdan! Sonra danışaram səninlə!..
 
 **Qız** — Aman Allah! Bir onun gözlərinə baxın, neçə də pələng kimi vurnuxur!..
@@ -1047,7 +1023,7 @@ Bunun adı nədir?..
 
 **İbil** — Xətrinizə dəyməsin, elə mən də sizdə bu cür hallar müşahidə edirəm...
 
-@@ 055
+@@ 028
 **Qız** — Doğrudan?..
 
 **İbil** — Bəli, doğrudan. Məsələn, siz məni başqalarının yanında təhqir etməkdən Bəzz alırsınız... Mənə “dibi!”, “zibil” deyirsiniz... *(Pauza)*. Amma, təbii ki, mən bəla şeylərdən inciyən deyiləm...
@@ -1066,7 +1042,6 @@ Bunun adı nədir?..
 
 **Qadın** *(kənardan səsi gəlir)* — Gəlin, çay-çörək hazırdır... (İbillə Qız gedirlər. Musiqi. Adsız görünür. Hadisələrin sonrakı gedişi bir növ yuxuda baş verir. Qız sanki uça-uça gəlir. O, şəffaf paltardadır. Bəlkə bu da reallıq deyil, bir yuxudur - Adsızın yuxusu. Qız yelləncək-kresloya əyləşir, asta-asta yellənir. Musiqi sədası altında tərpənən yelləncək birdən dayanır. Adsız ağacların arasından çıxıb Qıza yaxınlaşır. Əlini uzadıb yelləncəyi astaca yırğalayır. Qızın üzünə işıq düşür; bu, bəlkə də Ay işığıdır. Sonra Qız gözlərini yumur; sanki yuxuya gedir. Bir qədər sonra Qız gözlərini açıb ətrafa boylanır. Arxa tərəfdə hənirti duyub qanrılır.
 
-@@ 056
 Adsızı başının üstündə görüb gülümsəyir. Oğlan ona baxıb ürəklənir; onun da üzündə təbəssüm şınrtıları görünür. Qız ayaqa durub Adsızla üz-üzə, göz-gözə dayanır. Qız əlini oğlanın çiyninə qoyur. Adsız
 
 Qızın əllərini öpüşlərə qərq edir. İşıq azalır və yenidən güclənir. İndi yelləncək-kresloda Adsız təkdir. Qız yoxdur. Bəlkə də nec Qız yerli-dibli olmayıb, sadəcə olaraq oqlan yuxu görmüş. Oğlan gözlərini geniş açıb ətrafa baxır. Kreslonun önündə diz çökür, başını qoltuqluğa söykəyib nə barədəsə fikirləşir; O, nəyisə xatırlayıbmış kimi yerə sarı əyilir və qızın ayaqqabısını götürür, ayaqqabının qoxulayır, sığallayır, öpür. Ayaqqabını yerə qoyur.
@@ -1081,7 +1056,7 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 İbil görünür...)
 
-@@ 057
+@@ 029
 #### II məclis
 
 *(İbil və Qız)*
@@ -1124,7 +1099,6 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 **İbil** — Mən sizin hər bir sözünüzü ən qiymətli ərməğan kimi qəbul edirəm... Mənə elə gəlir ki, bizim bu cür mübahisələrimizin gələcək həyatımızda yalnız əhəmiyyətli rolu ola bilər...
 
-@@ 058
 #### III məclis
 
 *(Qadın öə Qız)*
@@ -1157,7 +1131,7 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 *(İbil gedir, Qadın gəlir)*.
 
-@@ 059
+@@ 030
 **Qız** — Yox... O ki, sakit oğlana oxşayır...
 
 **Qadın** — Sakit? Əlbəttə, sakit olmalıdır. Dili yox, ağzı yox... Məni onun hərəkətləri şübhələndirir... *(Pauza)*. İbil də buradan nəsə qanıqara getdi. Nə olmuşdu görən?.. Yenə sançmamışdın ki, onu?..
@@ -1188,7 +1162,6 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 *(Qız çıxır Tarxan gəlir)*.
 
-@@ 060
 #### IV məclis
 
 *(Qadın və Tarxan)*
@@ -1231,7 +1204,7 @@ Mənim qızım haqqında...
 
 **Qadın** — Bu, sənin uydurmandır!.. Kinləmə!..
 
-@@ 061
+@@ 031
 **Tarxan** — Mənimlə bir yerdə keçirdiyin o gecələr də uydurmadır?! Mənə məndən uşağa qaldığını dediyin o gün, o an da uydurmadır?..
 
 **Qadın** — Mən ərli qadın olmuşam...
@@ -1266,14 +1239,13 @@ Mənim qızım haqqında...
 
 **Tarxan** — Tərs?.. Yox, o, tərs deyil. Amma ürəyinə yatmayan adama qarşı kinini gizlətmir. Xoşuna
 
-@@ 062
 PƏRDƏ gələn adama isə ürəyini çıxarıb verər. Xasiyyəti bu cürdür. Neyləmək olar?.. İndi vəziyyət çətindir. Qapılarda işləyib birtəhər öz çörəkpulunu qazanır... Ağacları, otları çox sevir. Hərdən mənə elə gəlir ki, o, təbiətin dilini bilir: quşlarla, qarışqalarla, çiçəklərlə danışır... Olduqca həssasdır. Neyləyim, Allah onu belə yaradıb. Oğlum olduğu üçün demirəm: çox ağıllı, dərrakəli uşaqdır...
 
 *(Ayaq səsləri. Qadın pəncərədən bayıra boylanır)*.
 
 **Qadın** — Deyəsən, gələn var... Hə, sonra gələrsən, bu barədə danışarıq... Get, get, tez ol... Tez ol!.. Tez ol - dedim sənə... Arxa qapıdan çıx...
 
-@@ 063
+@@ 032
 ### II pərdə
 
 #### I şəkil
@@ -1302,7 +1274,6 @@ PƏRDƏ gələn adama isə ürəyini çıxarıb verər. Xasiyyəti bu cürdür. 
 
 **Qız** — Mən onun ilk iş günlərini yaxşı xatırlayıram. Qapılarda boyun bükdüyü vaxtları deyirəm. Hamının da üzünə irişərdi. O vaxt mən atamın kabinetində əyləşib gəlib-gedənləri müşahidə edərdim. İbil atamın yanına gələndə qəddi əyilər, sifəti rəngdən-rəngə düşərdi. Ağzı qulağının dibinə gedər, dişlərinin üstü həmişə açıq olardı.
 
-@@ 064
 **Qadın** — Nə olsun ki? İndi İbilin qəbuluna düşmək üçün çoxları onun qapısında boyun bükür...
 
 **Qız** — O da xatırımdadır ki, idarədə onu nədənsə “aftafa” adlandırırdılar.
@@ -1331,7 +1302,7 @@ Deyəsən İbildir. Maşın səsi gəlir...
 
 *(Bayıra)*. Hə, salam! Xoş gəlmisən! Keçin bağda bir az sərinləyin. Mən də gəlirəm. Ev yaman bürküdür...
 
-@@ 065
+@@ 033
 #### II şəkil
 
 #### I məclis
@@ -1376,7 +1347,6 @@ Deyəsən İbildir. Maşın səsi gəlir...
 
 **İbil** — Mən sizinlə ailə qurmaq istəyirəm...
 
-@@ 066
 **Qız** — Elə bu ... *(Gülür)*. Amma mən sizdən nəsə daha mühüm bir xəbər eşidəcəyimi düşünürdüm...
 
 **İbil** — Bundan daha mühüm xəbər nə ola bilər?..
@@ -1415,7 +1385,7 @@ Deyəsən İbildir. Maşın səsi gəlir...
 
 **Qız** — Xeyir... Ümumiyyətlə, siz mənim nəzərimdə nec bir çalara malik deyilsiniz...
 
-@@ 067
+@@ 034
 **İbil** — Olsun... Çalışaram ki, bundan sonra ürəyinizin hansı bir guşəsindəsə özümə yer tutum...
 
 **Qız** — Buna ehtiyac yoxdur... Siz çalışın ki, başqa ürəklərdə yeriniz olsun...
@@ -1446,7 +1416,6 @@ Deyəsən İbildir. Maşın səsi gəlir...
 
 **İbil** — Nəzərə alın ki, mən hər bir istəyimə öz gücümlə çatmışam. Mən möhkəm iradəli adamam...
 
-@@ 068
 **Qız** — Özünüzü mənə tanıtmaq istəyirsiniz?..
 
 Şükür Allaha, mən sizə az da olsa bələdəm...
@@ -1469,7 +1438,7 @@ Mənim ayaqqabımı geymək olar, amma yerişimi ərimək olmaz...
 
 Mən bu mərtəbəyə öz gücümlə gəlib çıxmışam... 3 dişimlə-dırnağımla... E’tiraf edirəm, kiminsə qarşısında əyilmişəm, boyun bükmüşəm, amma sonda öz məqsədimə çatmışam... İndi çoxları mənim qarşımda baş əyir, mənə quyruq bulayır, mənə yalmanır, yaltaq. Mən neyləyim ki, dünya belədir... Bəli, düz buyurursunuz, indi mənim çox şeyim var: vəzifəm, pulum. maşınım, mülküm... Bu gün gördüyün o üçmərtəbəli bağ evini də alacağam... *(Pauza)*. İndi söz sənindir. Mənə
 
-@@ 069
+@@ 035
 #### II məclis
 
 *(Qız öə İbil)* elə gəlir ki, biz artıq hər şeyi müzakirə etdik. Elə deyilmi, mənim əzizim?..
@@ -1502,7 +1471,6 @@ Mən bu mərtəbəyə öz gücümlə gəlib çıxmışam... 3 dişimlə-dırnağ
 
 **Qız** — Sizdə adamlara qarşı bu cür nifrətin səbəbi nədir?..
 
-@@ 070
 **İbil** — Adamlara?.. Bəyəm o, adamdır?..
 
 **Qız** — O çoxlarından təmiz, xeyirxah adamdır.
@@ -1539,7 +1507,7 @@ Mən bu mərtəbəyə öz gücümlə gəlib çıxmışam... 3 dişimlə-dırnağ
 
 **Qadın** — Bəs o bağ satılandan sonra sən nə etmək fikrindəsən?
 
-@@ 071
+@@ 036
 **Tarxan** — Bağı başqasına, ad adama satmırlar ki?..
 
 **Qadın** — Sən hardan bilirsən bunu?..
@@ -1566,7 +1534,6 @@ Mən bu mərtəbəyə öz gücümlə gəlib çıxmışam... 3 dişimlə-dırnağ
 
 **Tarxan** — Dəxli çoxdur. Siz uzun illər qonşu olmusuz, ailəvi dostluq etmisiz, get-gəliniz olub. Belə bir hadisə hər kəsin başına gələ bilər...
 
-@@ 072
 **Qadın** — Əgər o bağı İbil alsa, tapşıram ev-eşiyə yenə sən göz-qulaq olarsan...
 
 **Tarxan** — Doğrudan?..
@@ -1607,7 +1574,7 @@ Mən bu mərtəbəyə öz gücümlə gəlib çıxmışam... 3 dişimlə-dırnağ
 
 **Tarxan** — Mən sözümü dedim sənə...
 
-@@ 073
+@@ 037
 **Qadın** — Vallah, sənin sözlərinə bişmiş toyuğun da gülməyi gələr... Bəs elə isə de görüm, cənab
 
 Tarxan, qız kiminlə ailə qurmalıdır?..
@@ -1640,7 +1607,6 @@ Tarxan, qız kiminlə ailə qurmalıdır?..
 
 **Tarxan** — Oğlumu... Deyəsən, ona nəsə tapşırıblar... Hə, gəlir...
 
-@@ 074
 II O, səni eşitdi?.. TARXAN: - O, çox həssas uşaqdır... Hər şeyi anlayır, dərk edir... MƏCLİS
 
 *(Adsız gəlib qapı ağzında dayanır. Tarxan, Qadın, Adsız)*.
@@ -1663,14 +1629,13 @@ II O, səni eşitdi?.. TARXAN: - O, çox həssas uşaqdır... Hər şeyi anlayı
 
 **Qadın** — Niyə ki? Yenə qalarsız bağda, göz-qulaq olarsız... İbilə də deyərəm... Onsuz da kimsə baxmalı-dır bu bağ evlərinə... Sahibsiz evləri çapıb-talayarlar, dağıdarlar... Maşallah, oğlunun çox ağıllı gözlə ri var... Neçə gündür fikir verirəm, səliqə-sahmanı xoşlayır... Tərbiyəlidir... Heyif bu uşaqdan... TƏRXAN: - Nə olub bəyəm?..
 
-@@ 075
+@@ 038
 **Qadın** — Laldır də... Eşitmir...
 
 **Tarxan** — Allah günaha yazmasın, hərdən fikirləşirəm ki, elə bir yandan lal olmağı yaxşıdır. Heç olmasa bu iyrənc dünyada söylənilən «alanları eşitmir. Adamların bir-birinin ünvanına yağdırdığı söyüşləri, qarğışları, nifrətləri dinləmir. O, hər yerdə gözəllik axtarır, səliqə-sahman yaradır... Çiçək əkir, gül becərir, bağ-bacça salır... Otlarla, qarışqalarla, quşlarla danışır. 3 sözünü suya deyir, aya deyir, ulduza deyir. O, nə yaxşı ki, bu mindilli, min sifətli insanların səsini eşitmir. Bəlkə də mənim bu bədbəxt oğlum dünyanın ən xoşbəxt insanıdır... Hərdən mən qibtə edirəm ona: özüm də lal-kar olmaq istəyirəm... Bəlkə də dünyadakı adamların hamısı lal olsaydı daha yaxşı olardı. İftiradan, yalandan, şərdən, böhtandan canımız qurtarardı. Başımıza gələn bəlaların çoxu dilimizdən gəlir. Dilsizin nə vecinə?.. *(Adsızqa)*. Get, işinlə məşqul ol... Mən də gəlirəm...
 
 *(Adsız çıxır. Adsız ağacların, kolların arasında bağda. Uzaqdan, lap uzaqdan melodiya eşidilir: sanki kimsə musiqi dilində pıçıltı ile danışır. Qadın və Tarxan görünür. Onlar qolqola gəzişərək nə barədəsə danışırlar. Az sonra onlar gedir. Qız və İbil görünür. Onlar əl-ələ tutublar. Yenə musiqi. Adsız onları nəzərləri ila müşaiyət edir)*.
 
-@@ 076
 #### IV şəkil
 
 #### I məclis
@@ -1711,7 +1676,7 @@ Bar
 
 **İbil** — Bəyəm o zəifdir?.. Bir Peysərinə, əzələlərinə bax...
 
-@@ 077
+@@ 039
 **Qız** — Hər halda təbiət ondan müəyyən şeyləri əsirgəyib...
 
 **İbil** — Təbiət özü kiminlə nə cür rəftar etməyi bizdən yaxşı bilir...
@@ -1746,7 +1711,6 @@ Bar
 
 **Qız** — Nə pul?.. Hansı pul?..
 
-@@ 078
 **İbil** — Bu özü yaxşı bilir hansı pulu deyirəm...
 
 **Qız** — Mən heç nə anlamıram...
@@ -1773,7 +1737,7 @@ Bar
 
 *(İbil Adsızın boğazından yapışıb boğur. Adsız onun əlindən qopub dəli kimi var-gəl edir, xilas yolu. kömək axtarırmış kimi vurnuxur. Onun gözləri hədəqədən çıxıb. Sonra o diz çökür, dizin-dizin sürünə-sürünə Yaxınlıqdakı ağaca yaxınlaşır, ağacın qucaqlayır, nəsə pıçıldayır, sanki ağaca nəsə deyir, ağacdan kömək umur... Göyə əl açır, sanki göydən imdad diləyir)*.
 
-@@ 079
+@@ 040
 **Qız** — Yox! Mən inanmıram! O, elə adama oxşamır!
 
 **İbil** — Oğrunun, fırıldağının buynuzu olur bəyəm?!. Mənim pullarımı bu əkib, bu! *(Adsızə)*. Sən nə hoqqa çıxarırsan?.. Nə oyunbazlıq edirsən?!. Qaytar mənim pulumu!.. Alçaq!..
@@ -1784,7 +1748,6 @@ Bar
 
 *(İbil yenə Adsızın üstünə əriyir. Musiqi. Adsız sür’ətli addımlarla ondan aralanıb bağın dərinliџinə gedir, az sonra qayıdır; onun əlində oraq parıldayır. Qızla İbil heyrət və qorxu ilə onu süzür. İbil geriyə doğru addımlayır. Qız onların arasında dayanır. Adsızın ilk dəfə səsi eşidilir. O, dəlicəsinə qəhqəhə çəkir, gülür, qaşi edir: sanki göy guruldayır. Adsız sanki dağların-dərələrin qoynunda haray qoparır, onun səsi dalğalanır, əks-səda verir. Elə bil təbiət də onun harayını eşidir: uzaqdan göylərin qəhqəhəsi eşidilir, şimşək çaxır, göy quruldayır. Qız da, İbil də yerlərində donub qalıblar. Adsız əlindəki orağı bir neçə dəfə qılınc kimi oynadıb öz sinəsinə sancır. Musiqi artır. Adsız səntirləyir, müvazinətini itirib yerə sərilir. Səs-küy... Haray-həşir. Qız orağı dartıb Adsızın sinəsindən çıxarır)*.
 
-@@ 080
 #### II məclis
 
 *(Qadın iti addımlarla gəlir. Qız, İbil və Qadın)*.
@@ -1807,7 +1770,7 @@ Bar
 
 **Qadın** — Tez ol, qızım... Zəng vur...
 
-@@ 081
+@@ 041
 #### III məclis
 
 *(Qız gedir. Tarxan gəlir. Qadın, İbil, Tarxan)*.
@@ -1846,7 +1809,6 @@ Bəlkə o götürüb, nə?..
 
 **Qız** *(İbilə)* — Çantanı evdə qoymusuz... Deyəsən pul buradadır... Sizin pulunuz... *(Çantanı açıb baxır)*. Hə, puldur... Çanta evdə idi-pəncərənin önündə... *(Çantanı İbilə verir)*.
 
-@@ 082
 **Qadın** — Həkim çağırdın, qızım?..
 
 **Qız** — Zəng vurdum...
@@ -1879,7 +1841,7 @@ Bəlkə o götürüb, nə?..
 
 **Qadın** — Bizim nə günahımız var, İlahi?!.
 
-@@ 083
+@@ 042
 EPİLOQ
 
 *(Qadın və Qız bağçada gəzişirlər. Musiqi sədası eşidilir. Sonra bu sədanı göy gurultusu əvəz edir. Üç qaraltı görünür: bunlar uzun əba geymiş kişilərdir. Yerişlərindən Adsıza, Tarxana və İbilə bənzəyirlər. Kişilər əl-ələ verib qadınlara sarı yeriyirlər; qadınlar onların əhatəsində qalır. Pərdə enir)*.
@@ -1904,12 +1866,11 @@ Mələklər baxır göylərdən -
 
 *Son*
 
-@@ 084
 # Alın yazısı
 
 *(2 hissəli dram)*
 
-@@ 085
+@@ 043
 #### İştirak edirlər
 
 *Kişi*
@@ -1926,7 +1887,6 @@ Stolun üstündə akvarium.
 
 Otağın bir küncündə bilyard stolu. Hiss olunur ki, bura sauna, daha doğrusu, saunanın əyləncə otağıdır. Kişi bir qədər əsəbi və həyəcanlıdır. Ortadakı dolabın üstünə qoyulmuş televizorda simfonik musiqi eşidilir. Otağın qapılarından biri *(soldakı qapı)* açıqdır. KİŞİ arabir qapıya yaxınlaşıb *(bayıra)* boylanır. Həmin qapının arxasından kiminsə işlədiyi hiss olunur - o tərəfdən taqqıltı səsi eşidilir. Elə bil kimsə təmir işləri ilə məşğuldur. Bağlı qapı saunaya açılır. Kişi saunadan gələn gülüş, qəhqəhə səslərini dinləyib yenə açıq qapıya yaxınlaşır) KİŞİ *(bayıra)*:
 
-@@ 086
 – Zəhmət olmasa yenə bax, gör niyə gəlib çıxmadı? Görəsən nə baş verib?.. Gərək ki, sən onu tanıyırsan?
 
 *(Taqqıltı səsi kəsillər)*.
@@ -1945,7 +1905,7 @@ Yox, deyəsən evdən çıxıb... Məncə o dəqiq adamdır. Elə qadın deyil..
 
 **Kişi səsi** *(bayırdan)* — Sən həmişə kişi dostlarınla gələrdin... Deyəsən, son vaxtlar menyunu dəyişmisən...
 
-@@ 087
+@@ 044
 KİŞİ - Kişi dostlarım satqın çıxdılar... Ta onlarla qurtarmışam... Ərizə verib çıxdım işdən...
 
 **Kişi səsi** *(bayırdan)* — Bıy, doğrudan? Gərək çıxmayaydın... İndi iş tapmaq çətin məsələdir. Bax, mən ali təhsilli adamam, gör gəlib harada işləyirəm? Saunada! Kalonkanı qala, termometrə bax, sabun ver, kisə gətir... Lap nərdən çamadarlıq da edirəm. Hansı dəyyusunsa belinə kisə çəkirəm. Düzdür, arada bir qadın müştərilər də olur... Qadın demiş, səninlə gələn o xanım mə’rifətli adama oxşayırdı...
@@ -1964,7 +1924,6 @@ KİŞİ - Naho, ta denən lap psixoloq olmusan ki...
 
 (Kişi söhbət etdikcə divarlardan asılmış şəkilləri ötəri nəzərdən keçirir, arabir bilyard stoluna yaxınlaşaraq ki ilə (bilyard ağacı ilə) daşları vurub tora salmaq istəyir).
 
-@@ 088
 **Kişi** *(ucadan)* — 
 
 – Bura bax, sənin bu müştərilərin nə vaxt çıxacaq?..
@@ -2005,7 +1964,7 @@ KİŞİ - Naho, ta denən lap psixoloq olmusan ki...
 
 **Kişi** — Sirr deyəndə ki... *(Duruxur)* gördüm ta işləmək mümkün deyil... Hər ay müdirə haqq vermək lazımdı. Mənsə lazım olan məbləği vaxtlı-vaxtında ödəyə bilmirdim...
 
-@@ 089
+@@ 045
 **Qadın** — Haqq?.. Nə üçün?
 
 **Kişi** — Qayda belədir. Biz müdirə, müdir də öz müdirinə haqq-hesab ödəməli idi... Eh, nə isə, qoy hamısı rədd olub getsin. İndi özümü daha sərbəst hiss edirəm. Bir iş tapıb dolanaram. Mən iş-gücdən qorxan adam deyiləm. Yeri gəlsə lap yük daşıyaram, hamballıq edərəm...
@@ -2036,7 +1995,6 @@ Arvadın...
 
 **Kişi** — Qayınanamgildədir. Bir də ki, sözdü deyirik də... Keçəni burada qalası deyilik ki...
 
-@@ 090
 **Qadın** — Yox, düz sözümdür, həqiqətən, qala bilərik... Əgər istəsən... Mən burada özümü suda balıq ki-mi hiss edirəm...
 
 **Kişi** — Hələ buna baxarıq...
@@ -2067,7 +2025,7 @@ Arvadın...
 
 **Qadın** — Baş üstə!.. *(Oxuyur)* “Biz bə’zi səbəblərə görə həmin adamların-zərərçəkənlərin ad-familiyasını YAZMIRIQ. OĞLANLAR QIZA ONUN SORUŞDUĞU Ünvan BARƏDƏ izahat VERƏRKƏN YAXINLIQDA DAYANMIŞ, İDMANÇI GÖRKƏMLİ, SƏRXOŞ OLDUĞU AYDIN hiss OLUNAN BİR ADAM ONLARA hücum ÇƏKİR. OĞLANLAR QƏFİL hücumdan ÖZLƏRİNİ İTİRİRLƏR. SƏRXOŞ İDMANÇI yüngül ƏXLAQLI QADININ FİTVASI İLƏ İKİ VƏTƏNDAŞA CİDDİ BƏDƏN XƏSARƏTİ YETİRİB. HƏMİN BAŞABƏLA QADINLA KİŞİ CAMAATIN YIĞIŞDIĞINI Görüb TAKSİYƏ ƏYLƏŞƏRƏK ARADAN ÇIXIBLAR. ARTIQ HƏMİN TAKSİNİN DÖVLƏT YOL NİŞANI MÜƏYYƏNLƏŞDİRİLİB, TAKSİ sürücüsü MƏS'ULİYƏTƏ CƏLB OLUNUB". *(Gişiye)* BU BOYDA YALAN OLAR?
 
-@@ 091
+@@ 046
 **Kişi** — YALAN NİYƏ? MƏN O gün HƏQİQƏTƏN İÇMİŞDİM...
 
 **Qadın** — MƏN BUNU hiss ELƏMƏDİM... AMMA ONLAR AĞIZLARINI AÇAN KİMİ BİLDİM Kİ, AĞILLARI Üstlərində DEYİL. BƏLKƏ DƏ İYNƏ VURMUŞDULAR. ƏVVƏLCƏ NIRILDAYIB MƏNƏ SATAŞMAĞA BAŞLADILAR, SONRA ƏL-QOL ATDILAR. MƏN ONLARI SÖYMƏYƏ BAŞLADIM. ONLAR QOLUMU BURUB MƏNİ YAXINLIQDAKI köşkə doğru sürüməyə BAŞLADILAR. ELƏ BU VAXT SƏN HARADANSA zühur ELƏDİN...
@@ -2086,7 +2044,6 @@ Arvadın...
 
 **Kişi** — 3 EVİMƏ?.. NƏ ÜÇÜN?...
 
-@@ 092
 **Qadın** *(gülür)* — 
 
 – Nə bilim?.. O gün ürəyimə gələni deyirəm sənə... Hə, sən taksinin pulunu verib düşdün. Əlini irəli uzatdın. Mən sənin əlindən tu-təndə hiss etdim ki, barmağım qana bulaşıb. Dəsmalımla sənin əlini sarıdım... Sonra mən telefonumun nömrəsini dedim. Sənsə öz mobil telefonunun nömrəsini yazıb verdin. gözlədim ki, elə həmin axşam zəng edəcəksən. Amma səndən heç o birisi gün də səs-sorağ çıxmadı. Axırda özüm zəng vurası oldum... Deyəsən, arvadından yaman qorxursan, hə?..
@@ -2117,7 +2074,7 @@ Arvadın...
 
 **Qadın** — Bəs tək gəlirsiz? Qadınsız?..
 
-@@ 093
+@@ 047
 **Kişi** — Mən buraya heç vaxt qadınla gəlməmişəm...
 
 **Qadın** *(gülür)* — Bəs mən qadın deyiləm?
@@ -2150,7 +2107,6 @@ Arvadın...
 
 **Kişi** — Mən ikinci dəfə ailə qurmuşam. Birincini sevib evlənmişdim. Bu isə özü məni sevib...
 
-@@ 094
 **Qadın** — Əgər inciməsən, sənə bir sual verər-dim...
 
 **Kişi** — Buyur.
@@ -2183,7 +2139,7 @@ Mən sənə qadın duyğusundan danışıram. Pul, var-döv-lət taktikadır, va
 
 Hər bir qadının ürəyində ideal kişi modeli olur. O modeli qadın özü yaradır, özü qurur. Öz idealını tapan qadın bə’zən elə gözlənilməz addımlar ata bilər ki, bunu yalnız patoloji dəlilik müqayisə etmək olar...
 
-@@ 095
+@@ 048
 Qadınlar bu cəhətdən daha ötkəm, daha güclü olurlar.
 
 Kişilər isə mühafizəkardır... Onlar üçün həyat tərzini dəyişmək çətindir... Hətta faciəlidir...
@@ -2210,7 +2166,6 @@ Qoy çimsinlər? Bəyəm vaxtın dəyişməsində onlar günahkardır? Yəqin ca
 
 Şirin, məlahətli səsi var... Amma başqasını xəlvəti dinləmək yaxşı əlamət deyil... Niyə dilxorsan? Axı, sənə nə olub ey?.. Sənin təşəbbüsünlə gəlmişik bura... vaxtımız da kifayət qədərdir... Saunanın xidmətçiləri də ki, öz dostun-tanışın... Bəlkə çimməyə tələsirsən?.. *(gülür)*. İstəyirsən yavaş-yavaş hazırlaş, soyun... Elə mən də soyunum. Yaman istidir...
 
-@@ 096
 Elə bil od yağır havadan...
 
 *(Qadın pencəyini soyunur, saçını darayır, divardakı şəkillərə baxır)*.
@@ -2253,7 +2208,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Qadın** — Axı, heç davakar adama oxşamırsan...
 
-@@ 097
+@@ 049
 **Kişi** — Yox... Davakar deyiləm... Amma çox sınamışam, içəndə dava-şəvə işlərinə rast gəlirəm. Dağa doğrusu, dava-dalaş özü məni tapır...
 
 **Qadın** — Onda mən tək içim? Elə təklik mənim alnıma yazılıb?..
@@ -2290,7 +2245,6 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 *(Qadın soyunmağa başlayır)*.
 
-@@ 098
 **Kişi** *(ona yaxınlaşır)* — Dayan, dadan... Sonra... Hələ tezdir...
 
 **Qadın** — görürəm ki, gözləməyə səbrin çatmır...
@@ -2321,7 +2275,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Kişi səsi** *(bayırdan)* — Vaxtlarına lap az qalıb. Qoy çıxsınlar gedib təmizləyəcəm oranı... İndi məni şef çağırır...
 
-@@ 099
+@@ 050
 *(Kişi əsəbi halda var-gəl edib divardan asılmış şəkillərdən birinin önündə ayaq saxlayır, içəridən gələn səs-küyü dinləyir. Televizorda çalınan yüngül havanın ritminə uyğun rəqs edən Qadın əllərini havada yelləyə-yelləyə Kişiyə yaxınlaşır. Kişi onunla könülsüz rəqs edir. Musiqi başa çatır. Kişi örtülü qapının dəstəyindən yapışır. Qadın onun qarşısında dayanıb qəzəblə Kişinin üzünə baxır)*.
 
 **Qadın** — Sən nə edirsən? Deyəsən, ağlını itirmisən...
@@ -2346,7 +2300,6 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 *(Kişi örtülü qapının dəstəyini dartışdırır. Sonra qapını yumruqla döyəcləyir)*.
 
-@@ 100
 **Qadın** *(onun qolundan yapışır)* — Deyəsən, sən doğrudan da gicsən! Nə edirsən?! Burax dəstəyi! Eşidirsən?! Bu saat aləmi bura yığacağam...
 
 **Kişi** *(onu itələyir)* — Rədd ol!.. Mane olma mənə...
@@ -2375,7 +2328,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Kişi** — Rədd ol!.. Mən o ləçəri boğub öldürəcəyəm! İt kimi gəbərdəcəyəm onu!
 
-@@ 101
+@@ 051
 **Qadın** — Niyə?.. Sən başqasının qadını ilə görüşə bilərsən, amma başqası sənin arvadınla yux?! Bəyəm qadın kişinin xüsusi mülkiyyətidir?..
 
 **Kişi** — Mən indi göstərərəm ona... Ax, qancıq!.. Murdar!
@@ -2390,8 +2343,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 (Kişi indi də Qadının üstünə hücüm çəkir... Musiqi. Qadın qışqıra-qışqıra sol qapıya sarı qaçır. Cəftəni arxa tərəfdən bağlayır. Kişi yenə saunaya cumur. Onu içəridən zərblə vurub təzədən geri oturdurlar. Musiqi artır. Kişinin üst-başı sabuna bulaşıb. O, suyu süzülə-süzülə bilyard stoluna yaxınlaşır. Kiyi (bilyard ağacının) götürüb ox kimi əvvəlcə birinci qapıya tuşlayır. Sanki yaydan çıxan ox kimi Qadının örtdüyü qapıya sancılır və içəri keçir. Sonra Kişi ikinci kiyi ikinci qapıya atır. Ki qapını deşib saunaya keçir. Qəfildən hər tərəfə sükut çökür. Musiqi susur. Kişi duruxur, çaşıb qalır. Sanki qəfil sükut onu təşvişə, qorxuya salıb... Nəhayət, sol qapı açılır, sinəsinə ox, daha doğrusu, ki sancılmış qadın görünür. Qadın səndələyə-səndələyə Kişiyə yaxınlaşır. Kişi heyrətdən yerindəcə quruyub qalıb. O, əlini atıb “oxu” - kiyi qadının köksündən çıxarır... Bayaqdan can verən, səndələyən Qadın sanki birdən-birə dirçəlir... Həzin musiqi sədası eşidilir və elə həmin musiqi sədası altında qadın Kişiyə yaxınlaşır. Qadın Kişinin köksünə sığınır. Kişi çaş-baş qalıb. Kişi geri çəkilib əlindəki kiyə dirsəklənərək Qadına baxır... baxır və qəti addımlarla saunaya açılan qapıya yaxınlaşır. Qadın da onun arxasınca gedir. Musiqi... İşıq azalır. Pərdə
 
-@@ 102
-@@ 103
+@@ 052
 ### II hissə
 
 (Kişinin mənzili. Səliqəsizlik hiss olunur. Divanın üstünə qadın pal-paltarları atılıb. Otaqda diqqəti ən çox çəkən küncdən - divar boyu yüksələn heykəllərdir. Otağın sağ və sol küncündə lepka (yapma) yolu ilə hazırlanmış kişi və qadın heykəlləri sanki mənzilin tavanını öz əlləri, çiyinləri üstündə saxlayıblar. Həmin heykəllərin görünüşündə bir tarixilik duyulur; bu, daha çox qədim yunan heykəltəraşlıq məktəbinin nümunələrini xatırladır. Heykəllər həm də canlı insana bənzəyir. Kişi otaqda əsəbi halda var-gəl edir, siqaret çəkir. Telefon zəngi. Kişi dəstəyi qaldırır).
@@ -2410,7 +2362,6 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Qadın** — Heç olmasa içəri də’vət et...
 
-@@ 104
 **Kişi** — Dedim ki, eşidirəm... Sözünü de. Nə üçün gəlmisən?..
 
 **Qadın** *(gülür)* — Ha-ha-ha... Nə olub sənə? Özünü nə haman dartmısan!.
@@ -2439,7 +2390,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Qadın** — Cəhənnəmə ki... Onlar özləri günəh-kardı. Tanımadıqları qadına sataşırlar, igid bir oğlansa qəfildən çıxıb onların cavabını verir...
 
-@@ 105
+@@ 053
 **Kişi** — Hələ mən sənin onlarla tanış olub-olmadığını deyə bilmərəm.
 
 **Qadın** — Paho! Belə çıxır ki, mən böhtan-çıyam!..
@@ -2472,7 +2423,6 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 *(Kişi yenə diqqətlə qadını süzür, siqaretinə dərin qullab vurub ayağa qalxır, telefona yaxınlaşır)*.
 
-@@ 106
 **Kişi** *(dəstəyə)* — Alo!.. Alo!..
 
 *(Qadın ona yaxınlaşıb dəstəyi əlindən alır, qərinə qoyur)*.
@@ -2505,7 +2455,7 @@ Onsuz da mən əsəbiyəm... Biz sonra görüşüb söhbətləşərik...
 
 **Qadın** — Fırıldaqçı sən özünsən! Sən özünü aldatmaqla məşğulsan... Özünü sədaqətli ər kimi sırımaq istəyirsən mənə, başqalarına... Lap elə öz arvadına da... Axı, sən sevmirsən öz arvadını! Sən ona nifrət edirsən. Elə o da sənə... Siz siçan-pişik oyunu oynayırsınız... Sizin həyatınız başdan-ayağa saxtadır, butaforadır... Sizi daxilən bağlayan heç nə yoxdur! Bütün bunları mən yaxşı bilirəm... Axı, mən özüm DƏ BELƏ BİR SAXTA, QURAMA HƏYATIN OYUNÇUSUYAM. MƏN DƏ SƏNİN KİMİ ÖZÜMÜ SADİQ, CƏFAKEŞ ADAM KİMİ TANITMAQ İSTƏMİŞƏM. AMMA İNDİ DƏRK edirəm Kİ, ARTIQ QAYIQ SAHİLƏ YAN alıb - BURADAN O YANA YOL YOXDUR. MƏN HƏYATIMI təzədən QURMALIYAM.. BU SAXTA SƏDAQƏT OYUNLARI, YALANÇI GÖZ YAŞLARI, İMİTASİYALARI, NƏHAYƏT, ÖZ ÖMRÜNƏ BAŞA VURMALIDIR...
 
-@@ 107
+@@ 054
 MƏN SƏNİ İLK DƏFƏ GÖRƏNDƏ DÜŞÜNDÜM Kİ, ÖZ XİLASKARIMI, ÖZ İDEALIMI TAPMIŞAM... SƏNİNLƏ TANIŞ OLDUQ, OTURDUQ-DURDUQ.. MƏN SƏNƏ VURULDUM, SƏNƏ BAĞLANDIM... MƏN ANLADIM Kİ, SƏN ÖZ ARVADINA NİFRƏT EDİRSƏN. MƏN DƏ ÖZ ərimə bəslədiyim NİSGİLLƏRİ SƏNDƏN GİZLƏTMƏDİM... Fikirləşdim Kİ, NƏHAYƏT İLLƏR UZUNU AXTARDIĞIM ADAMI TAPMIŞAM...
 
 **Kişi** *(dəlicəsinə GÜLÜR)* — HA-HA-HA! HA-HA-HA!..
@@ -2526,7 +2476,6 @@ MƏN SƏNİ İLK DƏFƏ GÖRƏNDƏ DÜŞÜNDÜM Kİ, ÖZ XİLASKARIMI, ÖZ İDEA
 
 **Kişi** — Hamı KİMİ OLMAQ İSTƏMİRSƏN?.. BUNUN MƏNƏ NƏ dəxli? BİR DƏ Kİ, BAŞA DÜŞMÜRƏM - “hamı” DEYƏNDƏ SƏN KİMİ, neyi NƏZƏRDƏ TUTURSAN?
 
-@@ 108
 **Qadın** — Meymun kimi bir-birini yamsılayan ikiayaqlıları. Mənim belələrinə nec “ikiayaqlı” deməyə də dilim gəlmir...
 
 **Kişi** — Heç nə anlamıram...
@@ -2547,7 +2496,7 @@ MƏN SƏNİ İLK DƏFƏ GÖRƏNDƏ DÜŞÜNDÜM Kİ, ÖZ XİLASKARIMI, ÖZ İDEA
 
 **Kişi** *(qışqırır)* — Axı, sən mənim yataq otağında nə axtarırsan?! Sən kimsən, axı?.. Sən doğrudan gicsən, yoxsa özünü gicliyə qoyubsan?! Deyəsən, dünyanın bütün kişiləri axtarıb məni tapır... Aç qapını, aç! Eşidirsən?.. Karsan?.. Mən getməliyəm.
 
-@@ 109
+@@ 055
 Məni çağırıblar... Aç! Aç! *(Qapının dəstəyini dartışdırır)*.
 
 **Qadın** *(içəridən)* — Qışqırma! İndi gəlirəm...
@@ -2564,7 +2513,6 @@ Məni çağırıblar... Aç! Aç! *(Qapının dəstəyini dartışdırır)*.
 
 **Qadın** — Sakit ol! Cəsurlar sadə və təmkinli olur... *(Pauza)* Mən xəbərçiliyi xoşlamasam da sənə bir şey deyim. Qulaq as. Biz saunada olanda mən qəribə bir şeyin şahidi oldum... Sən üstümə hücum çəkəndə mən qapıdan bayıra qaçmaq istədim. Amma ora kiçik bir otaq imiş. Sənin tanışın - o saunada işləyən kişini deyirəm - orada yox idi. Amma stolun üstündə televizor vardı. Və o televizorda lüt bədənlər görsənirdi... Mənçə, saunanın içinde kameralar quraşdırılıb, oraya kələn adamları lentə alırlar...
 
-@@ 110
 **Kişi** *(sarsılır)* — Neçə?.. Saunaya gələnləri lentə çəkirlər. Deməli, mənim arvadımı da... Bu, nə biabırçılıqdır?.. Bu, nə rüsvayçılıqdır?!
 
 **Qadın** — Sakit ol, ə-sə-bi-loş-mə...
@@ -2597,7 +2545,7 @@ O, mərd, cəsur adamdır... Mən elə buna görə sevib-seçmişəm onu. Sən d
 
 **Qadın səsi** *(bayırdan)* — Ah, alçaq, vicdansız, şərəfsiz, biqeyrət...
 
-@@ 111
+@@ 056
 **Qadın** — Sən gəl təhqirə keçmə. Mən öz xoşbəxtliyimi başqasının bədbəxtliyi üstündə qurmaq istəməzdim. Amma neyləyim? Bu da bir qismətdi, taledi... Mən indi çox xoşbəxtəm... Hə, istəyirsən, sənin pal-paltarını eyvandan üzüaşağı atım! Eşidirsən?! Aşağı düş, eyvanın altında gözlə! İndi aşağı tullaya-cam... Eşidirsənmi məni?..
 
 *(Bayırdan addım səsləri eşidilir. Qadın divə-nın üstündəki pal-paltarları özünün sumkasına yıqıb eyvana yaxınlaşır. Sumkanı eyvandan aşağı atıb, geri qayıdır. Musiqi sədası altında mənzilin yir-yığış edir. Qapı açılır. Kişi əlində çanta içəri daxil olur)*.
@@ -2624,7 +2572,6 @@ KİŞİ - Mənim arvadım... arvadım saunaya öz rəfiqəsi ilə gedibmiş. Mə
 
 **Qadın** — Bəyəm sən saunaya girəndə görməmişdin ki, arvadın kişi ilə çimir, yoxsa qadınla?..
 
-@@ 112
 **Kişi** — Orada göz-gözü görürdü ki?.. Mən heç öz arvadımın sir-sifətini düz-əməlli seçə bilmiş-dim ki? Hər tərəf tüstü-duman idi. Buğ aləmi bürümüşdü... Mən onu səsindən tanıdım...
 
 **Qadın** — Bəs oradan səni niyə təpikləyib çıxartdılar? Bəyəm arvadının yanındakı o kişi, cə’ni sənin sözünlə desək, o qadın, belə güclü imiş?!
@@ -2647,7 +2594,7 @@ KİŞİ - Mənim arvadım... arvadım saunaya öz rəfiqəsi ilə gedibmiş. Mə
 
 **Kişi** — Bəs haraya getdi?.. Hanı, o?.. QADIN: - Mən nə bilim? Dedim ki, ərimin işi oldu, getdi... Qapı bağlı idi... Nə əcəb onun açarı yoxdu?.. KİŞİ: - İfritə!.. QADIN: - Sən keçmiş arvadını bu cür çağırırsan? KİŞİ: - Yox, sənsən ifritə!... Onda həmişə cə-mi bir açar olur. Mən isə bayaq qıfılların hamısını bağlamışdım. O, haraya getdi? Bilmədin ki?.. QADIN: - Yox. Nəyimə lazımdır? Hə, paltarlarını eyvandan atdım bayıra, rədd! olub getdi.
 
-@@ 113
+@@ 057
 AXI, O, SƏNİ SEVMİRDİ... SİZ NƏ VAXTACAN YALANÇI “sevgi-sevgi" OYUNU OYNAYACAQDINIZ?.. DOĞRUDANMI İNSAN BÜTÜN ÖMRÜ BOYU ROLA GİRMƏLİDİR?.. AXI, BU YALANIN, BU SAXTAKARLIĞIN BİR SONU olmalıdır, YA YOX?!.
 
 **Kişi** — SƏN MƏNİ, MƏNİM AİLƏMİ LƏKƏLƏMƏK İSTƏYİRSƏN...
@@ -2666,7 +2613,6 @@ AXI, O, SƏNİ SEVMİRDİ... SİZ NƏ VAXTACAN YALANÇI “sevgi-sevgi" OYUNU OY
 
 **Qadın** — SİZ HƏR İKİNİZ əzab ÇƏKİRSİZ... BU, DOĞRUDUR... AMMA BU əzab BAŞQA ŞEYƏ GÖRƏDİR. SİZ BİR-BİRİNİZƏ NİFRƏT EDİRSİNİZ... SİZ BİR-BİRİNİZİ DİDMƏYƏ, PARÇALAMAĞA hazırsınız... BAX, O əzabın KÖKÜNDƏ DƏ ELƏ BU DAYANIR...
 
-@@ 114
 **Kişi** — Cəfəng şeylər uydurursan... Yaxşısı budur çıx get... Əlim-ayağım dəyməmiş... Yoxsa sənin üçün pis olar...
 
 **Qadın** — Ha-ha-ha!.. Mənə hədə-qorxu gəlir-sən?! Nə sən buradan çıxıb kedəsisən, nə də mən...
@@ -2679,7 +2625,7 @@ AXI, O, SƏNİ SEVMİRDİ... SİZ NƏ VAXTACAN YALANÇI “sevgi-sevgi" OYUNU OY
 
 (Kişi hiddətlə Qadını süzür. Musiqi. Vals çalınır. Qadın bayaq əyinə geydiyi xalatı soyunur, bal paltarında qalır və təmkinli, asta addımlarla ona yaxınlaşır, ona sığınır, onu qucaqlayır. Kişi duruxur. Elə bil o nədənsə əzab çəkir. Kişi Qadının nəvazişindən mütəəssir olsa da, özünü ələ alır. geri çəkilir. Qadın Əliyçəsinə qəhqəhə çəkib yenidən ona doğru addımlayır. Kişi qışqırır: “Rədd ol!”. Qadın gülür. Kişi hiddətlənir. Ətrafa boylanır. Əlini uzadıb sanki onu boğmaq istəyir. Qadın qəzəb dolu gülüşlə onu tə’qib edir... Və Kişi qəfildən Qadının şillə ilə vurur. Qadın müvazinətini itirir. yenə
 
-@@ 115
+@@ 058
 **Qadın səsi** *(bayırdan)* — Aç qapını, aç!
 
 Eşitmirsən?!.
@@ -2708,19 +2654,17 @@ Eşitmirsən?!.
 
 Qapını öz arxasınca örtür. Az sonra ağır, küt tappıltı səsi gəlir... Deyəsən, Kişi eyvandan özünü yerə atır. Qadın heyrətlə qapını açıb eyvana çıxır.
 
-@@ 116
 *Pərdə*
 
 *Son*
 
 Kişi orada yoxdur. Musiqi. Qadın eyvana açılan qapını öz arxasınca örtür. Yenə tappıltı eşidilir. İşıqlar öləziyir. Az sonra işıqlar təzədən yanır... Kişinin mənzilinin sütunları. Amma bu mənzildə nəyinsə dəyişdiyi hiss: Kişi və Qadın heykəlləri sanki canlanır. O heykəllər Kişi və Qadını xatırladır. Evin tavanı həmin heykəllərin çiyni üstündə dayanıb. Musiqi səsi get-gedə azalır).
 
-@@ 117
+@@ 059
 # Su pərisi
 
 *(İki hissəli dram)*
 
-@@ 118
 #### İştirak edirlər
 
 *Su pərisi (Pəri)*
@@ -2763,7 +2707,7 @@ Kişi orada yoxdur. Musiqi. Qadın eyvana açılan qapını öz arxasınca ört�
 
 **Aslan** — Nə quyruq?! O, əski parçasıdır...
 
-@@ 119
+@@ 060
 **Çərkəz** — Mən ölüm ağ balıqdır!.. Görmürsən çabalayır...
 
 **Aslan** — O... Bu nədir?!.
@@ -2804,7 +2748,6 @@ Kişi orada yoxdur. Musiqi. Qadın eyvana açılan qapını öz arxasınca ört�
 
 **Aslan** — Sən də zarafat etməyə vaxt tapdın!.. Bəyəm su pərisi olur?..
 
-@@ 120
 **Çərkəz** — Niyə olmur ki?! Mən hər dəfə dənizə gələndə anam dəyir ki, Çərkəz, axırda sənin tilovuna su pərisi düşəcək!.. İndi budu ha, su pərisi...
 
 **Aslan** — Bu sənin yox, mənim tilovuma düşüb!.. Çərənləmə, çək görüm...
@@ -2843,7 +2786,7 @@ Kişi orada yoxdur. Musiqi. Qadın eyvana açılan qapını öz arxasınca ört�
 
 **Çərkəz** — Aslan, mən ölüm, sən gicləyirsən! Balam, bizim gün-güzəranımızın ona nə dəxli?..
 
-@@ 121
+@@ 061
 **Aslan** — Qayıdıb özününkülərə mə’lumat verər...
 
 Çərkəz: - Kimə mə’lumat verər? Sən nə danışırsan?..
@@ -2882,7 +2825,6 @@ Sona bacı məhv edər məni...
 
 **Çərkəz** — Deyəsən bu bacı suda-quruda yaşayanlardandır... Elədir, bacı?..
 
-@@ 122
 *(Qız başını silkələyir, su çıttıları səpələ-nır. Aslanla Çərkəz qorxa-qorxa üzlərinə çilənən damcıları silirlər)*.
 
 **Aslan** — Dadan, hirsləndirmə...
@@ -2919,7 +2861,7 @@ Sona bacı məhv edər məni...
 
 **Aslan** — Hə, onun bədənindən yosun ətri gəlir...
 
-@@ 123
+@@ 062
 *(Aslan qıza sün’i nəfəs verir)*.
 
 **Çərkəz** — Hə, bax elə... Ağzını düz onun ağzına söykə, dərindən nəfəs al... Nəfəs ver...
@@ -2964,7 +2906,6 @@ Sona bacı məhv edər məni...
 
 **Aslan** — Adam yeyənə də oxşamır... Bir dişlərinə bax... İnci kimidir: dümağ, yaraşıqlı...
 
-@@ 124
 **Çərkəz** — Dənizin suyundandır... Arabir mən də dişimi duzlu su ilə yuyuram...
 
 **Aslan** — Aha... Gözlərini açır. Dodaqları da tərpənir.
@@ -3007,7 +2948,7 @@ Sona bacı məhv edər məni...
 
 **Çərkəz** — Deyərik dənizdən tutmuşuq, balinadır...
 
-@@ 125
+@@ 063
 **Aslan** — Sona kordur bəyəm? Görmür ki, bu əsil balina deyil.
 
 **Çərkəz** — Deyərik ki, bu da balinanın bu cür növüdür.
@@ -3040,7 +2981,6 @@ Sona bacı məhv edər məni...
 
 **Çərkəz** — Yox, dişləyənə oxşamır...
 
-@@ 126
 **Aslan** — Hə, onda, ha Allah, tərpəndik. Görəsən maşına yerləşəcəkmi?..
 
 Çərkəz: - Yerləşər... Əgər yerləşməsə quyruğunu qatlayıb yük yerinə qoyarıq - baqajnikə...
@@ -3083,7 +3023,7 @@ Sona bacı məhv edər məni...
 
 **Aslan** — Bəlkə şirin suda yaşamaq istəmir...
 
-@@ 127
+@@ 064
 **Çərkəz** — Ola bilər... Bacı, sən mütləq dəniz suyunu arzu edirsən?..
 
 **Su pərisi** — Buraxın məni dənizə!..
@@ -3128,7 +3068,6 @@ Sona bacı məhv edər məni...
 
 **Aslan** — Biz adam öldürən deyilik...
 
-@@ 128
 **Çərkəz** — Bizim ölkəmiz insan hüquqlarını qoruyan paktlara qol çəkib...
 
 **Aslan** — Ay axmaq, bu, insandır bəyəm?..
@@ -3171,7 +3110,7 @@ Bu-ra-xin qolumu!..
 
 Mənim ilansaxlama təsərrüfatında tanışım var, gedib zəhər də alaram sizinçün...
 
-@@ 129
+@@ 065
 **Çərkəz** — Aslan, alan və’d vermə!.. Heç bilir-sən ilan zəhərinin qramı neçəyədir?.. İndi o işlər-nən mafiya məşqul olur. Nə ilan, nə zəhər?! Bacı, biz səni yalnız balıqla qidalandıra bilərik. Kilkə - nə qədər kefin istəsə...
 
 **Aslan** — Lap qızıl balıq, nərə, xəşəm...Bəyəm mən ölmüşəm?..
@@ -3200,7 +3139,6 @@ Musiqi. Məkan dəyişir. Aslanın həyəti. Yaşıllıq. Skamya. Hovuz. SONA h�
 
 **Aslan** — Ay arvad, belə bilmək istəyirsənsə, dənizdən su pərisi tutub gətirmişik...
 
-@@ 130
 **Sona** — Əcəb eləmisiniz... Əyləşin, indi sizə çay gətirəcəm... Bıy, doğrudan o nədir elə?..
 
 *(Çərkəz yağmurluğun arasını açır, SU PƏRİSİ görünür. Onun ağzını parça tıxacla yumublar)*.
@@ -3233,7 +3171,7 @@ Musiqi. Məkan dəyişir. Aslanın həyəti. Yaşıllıq. Skamya. Hovuz. SONA h�
 
 **Çərkəz** — Bilirəm ey, Sona bacı, sən bundan diksinirsən... Sən pal-paltarı ver mən keçib içəridə özüm geydirərəm...
 
-@@ 131
+@@ 066
 **Aslan** — Çərkəz, içəridə nə işin var sənin?
 
 Su pərisi soyunmur, ey, geyinir. Qoy elə burada geyinsin. Arvad, get paltar gətir.
@@ -3280,7 +3218,6 @@ Su pərisi soyunmur, ey, geyinir. Qoy elə burada geyinsin. Arvad, get paltar g�
 
 **Sona** — Mənim evim sirkdi, zooparkdı nədir?..
 
-@@ 132
 Çərkəz: - Su pərisinə baxmaq elə-belə, müftə-müsəlləh olmayacaq ki, ay Sona bacı!..
 
 **Sona** — Bəs neçə olacaq?..
@@ -3315,7 +3252,7 @@ Su pərisi soyunmur, ey, geyinir. Qoy elə burada geyinsin. Arvad, get paltar g�
 
 **Sona** — Qan-qarğış yiyəsi olarıq. Aparıb dənizə atın dənizə...
 
-@@ 133
+@@ 067
 **Aslan** — Dənizə?.. Yox!..
 
 **Sona** — Yəqin o dəniz adamıdır... Susuz yaşaya bilməz...
@@ -3352,7 +3289,6 @@ Su pərisi soyunmur, ey, geyinir. Qoy elə burada geyinsin. Arvad, get paltar g�
 
 **Çərkəz** — Su maşını ilə danışarıq, gətirərlər.
 
-@@ 134
 **Aslan** — Bəlkə belə edək: Hovuzdakı suya duz qataq, olsun dəniz suyu...
 
 **Çərkəz** — Ağıllı fikirdir.
@@ -3393,7 +3329,7 @@ Birdən qorxub-eləyər...
 
 **Sona** — A kişi, sən yataqansan. Birdən gözünə çimir gedər. Qoy Çərkəz qardaş nəzarət eləsin.
 
-@@ 135
+@@ 068
 **Aslan** — Çərkəz kimdir ey?.. Nə Çərkəz?.. Niyə yatıram ki? Bəlkə elə hovuzun içinə kirəsi oldum.
 
 **Sona** — Hovuzda nə işin var sənin?.. Bəlkə sən də su pərisi olmusan, xəbərimiz yoxmuş?!.
@@ -3430,7 +3366,6 @@ Birdən qorxub-eləyər...
 
 **Sona** — Qağayını neyləyir ey?..
 
-@@ 136
 **Aslan** — Qağayırlar nəğmə oxuyur. Suda yaşayan heyvanlar çox həssas olurlar.
 
 **Sona** — Həssas olsaydı qarmağa keçməzdi.
@@ -3471,7 +3406,7 @@ Birdən qorxub-eləyər...
 
 **Çərkəz** — Necəsiz, müəllim?..
 
-@@ 137
+@@ 069
 **Sona** — Qonşu, həmişə siz gələsiz... Görünmür-süz...
 
 **Qonşu** — Deyəsən, qonağınız var... *(Qıza)*. Xoş gəlmisən, qızım... Nə közə! saçları var!.. Yamyaşıl...
@@ -3508,7 +3443,6 @@ Birdən qorxub-eləyər...
 
 **Çərkəz** — Allah atana rəhmət eləsin, müəllim... Düz sözə nə deyəsən ki?..
 
-@@ 138
 **Sona** — Qonşu, bu pərini Aslanla Çərkəz bu gün dənizdən tutub gətiriblər. *(Qıza)*. Əgər qışqırmayacaqsansa əlimi götürüm. *(Əlini qızın ağzından götürür)*. Hə, bax belə... İndi dincəl... Deyirəm, bəlkə bunun ayağına ip bağlayıb hovuza salaq...
 
 **Sona** — Birdən qaçar...
@@ -3549,7 +3483,7 @@ Birdən qorxub-eləyər...
 
 **Qonşu** — Sona bacı, məsələn, materialist nöqtəyi-nəzərdən təbiətdə və cəmiyyətdə izah olunmayan hadisə yoxdur. Bundan başqa, nə şeytanın, nə çinin mövcudluğu qəbul oluna bilər...
 
-@@ 139
+@@ 070
 **Sona** — Qonşu, yer üzü cin-şeytanla doludur...
 
 **Qonşu** — Mən də elə bu məsələyə aydınlıq gətirirəm də... Məsələn. Su pərisinin olduğunu heç bir materialist alim qəbul etmir. Əvvəllər bunu mən də təkzib edirdim. Amma indi... Həyat öz hökmünü verir. Bəli, mən sizi əmin edirəm: qulyabanı da var, qar adamı da, su pərisi də... *(Qıza)* Xanım, oralarda özsiz-yat necədir. Sular səltənətində?..
@@ -3576,7 +3510,6 @@ Birdən qorxub-eləyər...
 
 **Qonşu** — Bu, həm də mənim vəsiyyətimdir. İnə-İnanın mənə, siz bu heyvanı mənə etibar etməklə, çox şey qazanacaqsınız...
 
-@@ 140
 **Sona** — Nə, nə qazanmaq olar, müəllim?..
 
 **Çərkəz** — Qazanan elə müəllimin özü ola bi-lər...
@@ -3621,7 +3554,7 @@ Birdən qorxub-eləyər...
 
 **Qonşu** — Fərq çoxdur! Biri uçanlar, digəri üzənlər fasiləsinə müncər edilir...
 
-@@ 141
+@@ 071
 **Çərkəz** — Müəllim, xətrinə dəyməsin, Daşlı adamsan, birdən o laboratoriyada bu su pərisi əlindən çıxıb dənizə qaçar... Qoca kişisən...
 
 **Qonşu** — Əvvəla, qocalıq nisbi anlayışdır. Mənim sadəcə olaraq yaşım çoxdur, amma özümü çox cavan hiss edirəm. Nə rəqs etməkdə mənə çata bilərsiz, nə də yeyib-içməkdə... İkincisi də, bu məsələ ilə elmi təfəkkürə malik olan şəxslər məşqul olmalıdır...
@@ -3656,7 +3589,6 @@ Birdən qorxub-eləyər...
 
 **Su pərisi** — Kömək edin!..
 
-@@ 142
 **Qonşu** — Sakit olun. Məsələni sülh ölü ilə həll etmək lazımdır...
 
 **Sona** — Deyəsən, evlər idarəsindədir...
@@ -3703,7 +3635,7 @@ Evlər idarəsindənəm...
 
 **Sona** — Yox ey, dənizi arzulayır.
 
-@@ 143
+@@ 072
 **Kişi** — Elə mən də dəniz arzusundayam. Bir imkan olur ki, baş götürüb gedəm...
 
 **Aslan** — Hara?..
@@ -3752,7 +3684,6 @@ Evlər idarəsindənəm...
 
 **Kişi** — Müəllim, məni bağışla, siz əvvəllər heç Allaha da inanmırdınız...
 
-@@ 144
 **Qonşu** — Sən nə bilirsən?..
 
 **Sona** — Bıy, əstəfurullah - deyin...
@@ -3803,7 +3734,7 @@ Evlər idarəsindənəm...
 
 **Kişi** — Müəllim, deyirdiniz ki, su pərisi yoxdur, bəs bu su pərisi deyil - nədir?..
 
-@@ 145
+@@ 073
 **Qonşu** — Bəli, elədir. Bu, su heyvanıdır...
 
 **Kişi** — Məni bağışlayın, bu gözələ heyvan deyənin nəsil-nəcabəti heyvandır...
@@ -3852,7 +3783,6 @@ Bu adamın şəxsiyəti müəyyənləşməlidir, ya yox?..
 
 **Qonşu** — Su heyvanıdır...
 
-@@ 146
 **Kişi** — Xahiş edirəm, heç kəsin şəxsiyyətini təhqir etməyin. Lap olsun su pərisi. O da bizim vətəndaşdır. Hər halda öz milli suyumuzda yaşayır. Biz idarəyə getməliyik...
 
 **Aslan** — Xeyir, o, heç yerə gedə bilməz...
@@ -3891,7 +3821,7 @@ Bu adamın şəxsiyəti müəyyənləşməlidir, ya yox?..
 
 **Aslan** — Əlini çək!.. O heç yerə gedəsi deyil! Əliuzunluq etmə!
 
-@@ 147
+@@ 074
 **Çərkəz** — Biz zəhmət çəkib dənizdən balıq... e, su pərisi tutmuşuq, sən hazıra nazir olmaq istəyirsən?..
 
 **Kişi** — Mən sizinlə qanunun dili ilə danı şirəm!..
@@ -3916,7 +3846,6 @@ Bu adamın şəxsiyəti müəyyənləşməlidir, ya yox?..
 
 **Çərkəz** — Sən kimsən? Nə istəyirsən? POLİS: - Mən su polisiyəm... SU PƏRİSİ: - Kömək edin?.. POLİS: - Bu nə səs-güdür? Bu qız kimdir?.. SONA: - Bu Su pərisidir! POLİS: - Məni dolayırsınız?!..
 
-@@ 148
 **Aslan** — Əşi, yekə kişisən, kimdir səni dolayan?
 
 Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
@@ -3935,7 +3864,7 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 *Pərdə*
 
-@@ 149
+@@ 075
 ### II hissə
 
 *(Həmin həyət. Sona və Qonşu)*
@@ -3972,7 +3901,6 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Qonşu** — Mənim dalğıc geyimim var... Lap qışı da dənizdə keçirə bilərəm...
 
-@@ 150
 **Sona** — Elə Aslanın da ürəyindən dənizdə yaşamaq keçirdi.
 
 **Qonşu** — Polisi ona görə çağırdın?..
@@ -4003,7 +3931,7 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Sona** — Rədd ol!.. *(Sona qonşunun yaxasından tutub qapıya doğru çəkir, onlar əlbəyaxa olurlar. Səs-küy. Aslan, Çərkəz və Polis gəlir)*.
 
-@@ 151
+@@ 076
 **Aslan** — Sizə nə olub?! Arvad, niyə əzirsən bu yazığı?..
 
 **Qonşu** — Ay əzdi ha! Onun gücü çatar mənə?..
@@ -4054,7 +3982,6 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Sona** — Doğrudan?! Nə əcəb qaçmadı?..
 
-@@ 152
 **Polis** — Hara qaçasıdır ki? Ayağına kəndir bağlamışıq, kəndirin də ucu əlimizdə... Nə qədər dartınsa da buraxmadıq.
 
 **Aslan** — Zalım balası yaman güclü imiş...
@@ -4089,7 +4016,7 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Qonşu** — Ağsaqqal deyəndə ki... Mən özümü hələ cavan, gümrah hiss edirəm. Amma məsləhət verə bilərəm. Gəlin, belə edək: mən o heyvanı aparıb öz laboratoriyamda ətraflı yoxlayım. Nəticəni sonra e’lan edərəm...
 
-@@ 153
+@@ 077
 **Polis** — Ona qalmış, mən özüm də apara bilərəm o su pərisini... Bizim də öz laboratoriyamız var. Amma istəyirəm ki, sizinlə məsləhətləşəm...
 
 **Qonşu** — Əlbəttə, məsələyə praqmatik nöqteyi-nəzərdən yanaşsaq, biz o heyvan vasitəsi ilə böyük gəlir əldə edə bilərik...
@@ -4124,7 +4051,6 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Polis** — Yox, belə şeyin qiymətini amerikalılar daha yaxşı bilir...
 
-@@ 154
 **Qonşu** — Deyəsən, heyvanı gətirirlər... Sonra qayıdarıq bu mövzuya...
 
 *(Aslan, Çərkəz, Kişi, Sona Su pərisini gətirirlər: qızın əl-ayağı kəndirlə sarınıb)*.
@@ -4177,7 +4103,7 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Polis** — Sakit olun görək...
 
-@@ 155
+@@ 078
 **Oğlan** — 
 
 – Pəri, sənə nə olub?.. Əzizim, tanımadın məni?..
@@ -4224,7 +4150,6 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Oğlan** — Yox... Nə su?..
 
-@@ 156
 **Qonşu** — Ümumiyyətlə, bizim hamımızın kökü su ilə bağlıdır. Hətta, bədənimizin doxsan faizini su təşkil edir. Burada nə qəbahət var ki?..
 
 **Polis** — Axı, bu şəxs, bu adam... belə deyək də, evdən nə səbəbə çıxıb gedib?..
@@ -4269,7 +4194,7 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Polis** — Məndən brakonyerlərin siyahısı var...
 
-@@ 157
+@@ 079
 **Kişi** — Bəs su adamlarının neçə?..
 
 **Polis** — Mənə mə’lumat çatdırmışdılar ki, son günlər hər gecə dəniz sahilində namə’lum bir qadın görünür...
@@ -4322,7 +4247,6 @@ Su polisi ola bilər, su pərisi ola bilməz bəyəm?!
 
 **Sona** — Onu hovuza atmaq lazımdır...
 
-@@ 158
 **Polis** — Oğlan, indi sən nə etmək istəyirsən?..
 
 **Oğlan** — Mən onu evə aparmaq istəyirəm...
@@ -4365,7 +4289,7 @@ Amma sən balıq yox, balinaya yem ola bilərsən. Yəqin ki, sən özün orada 
 
 **Aslan** — Arvad, arada bir sən də dəniz arzulayırdın...
 
-@@ 159
+@@ 080
 **Sona** — Gərək gedəydim...
 
 **Qonşu** — Mənim arvadım da...
@@ -4412,7 +4336,6 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Kişi** — Ölü?.. Ölü niyə?..
 
-@@ 160
 **Rejissor** — Onları ya balinalar parçalayıb, a da insanlar...
 
 **Qonşu** — Vəhşi heyvanlar da ola bilər...
@@ -4453,7 +4376,7 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Rejissor** — Xahiş edirəm, bir qədər sakit olun. Diqqət, çəkiliş gedir. Birinci kadr, birinci dubl! *(Su pərisinə)*. Dəniz sizin üçün nədir?..
 
-@@ 161
+@@ 081
 **Oğlan** — Dayan!.. Sən nə edirsən? O, mənim arvadımdır!..
 
 **Rejissor** — Siz də su adamısınız?..
@@ -4492,7 +4415,6 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Çərkəz** — Mən o dəqiqə bildim ki, qarmaqdakı su pərisidir.
 
-@@ 162
 **Polis** — Mənim ağlıma başqa şeylər də gəlir... Dəyirəm, bəlkə son vaxtlar partlayan sualtı qayıplarda, batan gəmilərdə, lap elə zəlzələlərdə elə bunların əli var?..
 
 **Qonşu** — Bu suallara ən doğru-dürüst cavabı alimlər tapa bilər...
@@ -4533,7 +4455,7 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Rejissor** — Ay bacı, su pərisi odur, sən deyilsən...
 
-@@ 163
+@@ 082
 **Oğlan** — O, mənim halalca arvadımdır!..
 
 **Rejissor** — Ay qardaş, mane olma. Çəkiliş aparmalıyam. Sonra sənə də söz verilər...
@@ -4578,7 +4500,6 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Sona** — Bax, görürsən dənizdə yaşayıb...
 
-@@ 164
 **Aslan** — Yaman dəniz, dəniz deyirsən, arvad. Görürəm sənin ürəyindən də hovuzda yaşamaq keçir.
 
 **Qonşu** — Açın onun əl-qolunu! Açın!..
@@ -4617,7 +4538,7 @@ Kimi dənizi seçir, kimi də sahili...
 
 **Aslan** — O kəndiri ver görüm bura!..
 
-@@ 165
+@@ 083
 **Sona** — Nədir, özünü asacaqsan bu kəndirlə?..
 
 Yoxsa xatirə üçün saxlayırsan?..
@@ -4668,7 +4589,6 @@ Di tez ol. Ləngimə...
 
 **Aslan** — Qurban kəsərdim...
 
-@@ 166
 **Çərkəz** — Tez ol... Getdik...
 
 *(Musiqi. Gedirlər. Məkan dəyişər. Dəniz kənarı. Qayalıqlar. Aslan və Çərkəz)*.
@@ -4709,7 +4629,7 @@ Di tez ol. Ləngimə...
 
 **Çərkəz** — Bəri gəl, qayaların arxasında gizlənək...
 
-@@ 167
+@@ 084
 **Aslan** — Birdən bizə hücum çəkər!..
 
 **Çərkəz** — Nə olsun ki?..
@@ -4754,7 +4674,6 @@ Di tez ol. Ləngimə...
 
 **Aslan** — Yoxsa, sən arvadı əzişdirirdin?..
 
-@@ 168
 **Oğlan** — Mən?.. Hə... Yox... Dayanın!.. Bir ora baxın!.. Dənizdə kimsə var... Adamdır. Bəlkə də su pəripərisidir!..
 
 **Aslan** — O, bu səhərdən dənizdədir.
@@ -4803,10 +4722,9 @@ Boş-boşuna vaxt itirməyə dəyməz... Mən üşüyürəm...
 
 (Aslan və Çərkəz gedirlər. Oğlan tilovu qurdalayır. Su şappıltısı eşidilir. Oğlan qorxaqorxa ətrafa boylanır. Bəyaz libasda (bu, bal geyiminə bənzəyir) qadın görünür. Bu qadın Su pərisini xatırladır. Onun hərəkətlərində, yerişində bir plastiklik var - sanki o. yerimir, rəqs edir. Oğlan yuxulu adamlarsayaq gözlərini döyür, heyrətlə qadını süzür. O, udqunur, qorxa-qorxa qadına sarı irəliləyir).
 
-@@ 169
+@@ 085
 **Oğlan** — Pəri?! Su pərisi? Bu, sənsən, əzizim? Bir dayan, ayaq saxla!.. Hara gedirsən?.. Niyə məni üzürsən?.. Yalvarıram sənə, məni bağışla. Bilirəm ki, mənim günahım çoxdur. Səni təhqir etmişəm, alçalt-mışam, döymüşəm... Sənsə həmişə susmusan, sən həmişə dözmüsən. Sənin qançır olmuş sir-sifətinə, köyərmiş üz-gözünə baxan rəfiqələrin təəccüblənərdilər: "Səni kim bu kökə salıb, ay qız?" Heç kəsin ağ-lina gəlmirdi ki, mən bu cür vəhşilik törədə bilərəm. Axı, məni - sənin ərini hamı sakit, başıaşağı bir adam kimi tanıyırdı. Amma mən... Son zamanlar mən içkiyə qurşanmışdım. Məni tez-tez qarabasmalar tuturdu: səni başqalarına qısqanırdım. Özümü başqa adam qiyafəsində görürdüm və bu “başqa”, “yad” adamın sənin həndəvərində vurnuxduğunu zənn edib dəli olurdum. Elə bil ikiləşmişdim. yum özümü izləyirdim. Elə səni də izləyirdim. Axırda səni öldürmək qərarına gəldim - çünki özümə, daha doğrusu, özümün izlədiyim adama gücüm çatmırdı. Bir gecə sənin sinənə çöküb boğazından yapışdım. Sən yuxulu idin. Gözlərini açıb xırıldamağa başladın. Mən özümü itirdim. Elə bil kimsə çiynimdən yapışıb məni geri çəkməyə başladı. Mən qışqırıb arxaya döndüm. Ətrafda gecənin zülmətindən başqa heç nə, heç kim yox idi. Sən mənim pəncəmdən qolu» elə alt paltarındaca qapıya sarı qaçdın. Oradan da bayıra cumub gecənin ağuşunda əridin... Neçə aydır səni axtarıram, səni... Sən son vaxtlar özünü dənizdə boğacağınla hədələyirdin məni... Amma, şükür, deyəsən sağ qalmısan... Sən həmişə saf, közə!, ilahi dərəcədə namuslu olmusan... Mən inanıram ki, sən Su pərisi də ola bilərsən... Çünki sən Addan arı, sudan durusan, əzizim... Hara gedirsən?.. Dadan, sən Allah, ayaq saxla... Mən diz çökürəm sənin qarşında... Su pərisi...
 
-@@ 170
 (Musiqi. Qadın yüngül, asta addımlarla, sanki rəqs edə-edə bəyaz, əlçatmaz bir xəyal kimi uzaqlaşıb yox olur. Oğlan öz başını əlləri arasında sıxaraq hönkürür, nalə qoparır. Musiqi tədricən azalır. Oqlan ağzı üstə yerə uzanıb sanki torpaqdan, yaxınlıqdakı dənizdən, sulardan imdad, kömək diləyir...
 
 Mənzərə dəyişir. Aslanın həyəti. Həyətdə bir səliqəsizlik nəzərə çarpır. Aslan bir tərəfdə kötüyün üstündə əyləşib. Qapı döyülür).
@@ -4839,7 +4757,7 @@ Mənzərə dəyişir. Aslanın həyəti. Həyətdə bir səliqəsizlik nəzərə
 
 **Aslan** — Nəyin?.. Kimin... izinə?..
 
-@@ 171
+@@ 086
 **Qonşu** — Su pərisinin...
 
 **Aslan** — Bəlkə sənin gözünə elə görünür?..
@@ -4882,7 +4800,6 @@ Mənzərə dəyişir. Aslanın həyəti. Həyətdə bir səliqəsizlik nəzərə
 
 **Qonşu** — Yalançının atasına lə’nət!.. Sizin mə’lumat mənbəyiniz dezinformasiya ilə məşqul olur! Siz namuslu vətəndaşın üstünə çirkab atırsınız!..
 
-@@ 172
 Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Kişi** — İstəyirsən lap konstitusiya məkkə-məsinə şikayət elə...
@@ -4913,7 +4830,7 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Qonşu** — Mahiyyət e’tibarı ilə hər bir şəxsi məsələ ictimai mahiyyət kəsb edir...
 
-@@ 173
+@@ 087
 **Polis** — Hə, müəllim, bax bunu düz dediniz. Nə şəxsi işbazlıqdır?! Bəlkə elə arvadını öldürmüsən?!!
 
 **Kişi** — Bəlkə o, bezib özünü dənizə atıb?!..
@@ -4956,7 +4873,6 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Kişi** — ... Ələlxüsus qadınlar...
 
-@@ 174
 **Polis** — Lap elə mən özüm də suda yaşamağı xoşlayıram...
 
 **Qonşu** — Səni suya cəlb edən su pəriləri yox, dənizdəki balıqlardır!..
@@ -5001,7 +4917,7 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Aslan** — Birdən Sona olar...
 
-@@ 175
+@@ 088
 *(Aslan qapıya sarı gedir. Qadın, daha doğrusu, Su pərisi gəlir. O, ciddi geyimdə, kostyumdadır. Kişilər qorxu və təəccüblə qadını süzürlər; onlar deyəsən qonağın həqiqətən Su pərisi olub - dığını kəsdirə bilmir, tərəddüdlə, gözlərini deyədeyə qadına baxırlar. Qadın iri və iti addımlarla həyətdə gərdiş edib Aslana yaxınlaşır)*.
 
 **Su pərisi** — Salam...
@@ -5036,7 +4952,6 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Polis** — Biz düz dənizin sahilində böyük bir transporant asmışıq, orada yazılıb: “Dənizi sevin!” O ki, qaldı su pərilərinə, biz onların nazı ilə oynayırıq. Kimin nə həddi var ki...
 
-@@ 176
 **Su pərisi** — Bizim hamımızın keçmişi ho gələcəyi su ilə, dənizlə bağlıdır...
 
 **Kişi** — İnsanlar öz mənbələrini sudan götürürlər.
@@ -5079,7 +4994,7 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Su pərisi** — Hara?..
 
-@@ 177
+@@ 089
 **Aslan** — Dənizə... O, son günlər yaman tez-tez "dəniz-dəniz" dəyirdi...
 
 **Polis** — Ümumiyətlə, son vaxtlar adamların çoxu dənizə çumur...
@@ -5124,7 +5039,6 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 *(Qonşu və Çərkəz gəlirlər)*. SU PƏRİSİ: - Bunlar da mənə tanış gəlir... Elə bil mən bu kişinin bağında olmuşam...
 
-@@ 178
 **Qonşu** — İftiradır!.. Mənim bağımda nec kəs olmayıb...
 
 **Su pərisi** — Mən bu oğlanı da naradansa tanıyıram...
@@ -5165,7 +5079,7 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 **Rejissor** — Dubl bir!..
 
-@@ 179
+@@ 090
 *Pərdə*
 
 *Son*
@@ -5180,12 +5094,11 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 *(Uğultu. Dənizin, dalğalarının səsini xatırladan xışıltı eşidilir. Musiqi. Hamı əl-ələ verib üzü dənizə doğru hərəkət edir)*.
 
-@@ 180
 # Əqrəb bürcü
 
 *(İki hissəli dram)*
 
-@@ 181
+@@ 091
 #### İştirak edirlər
 
 *Qadın*
@@ -5204,14 +5117,13 @@ Mən bu məsələ ilə baqlı ali məhkəməyə müraciət edəcəm!..
 
 Kiçik, alaqaranlıq mənzil. Pəncərələrdən biri həyətə, digəri küçəyə açılır. Küçədə səs-kuy; alverçi və dilənçilərin çağırışı eşidilir: “Ucuz qiymətə qab-qaçaq”, “Təzə dəbdə qadın corabı”, “Allah eşqinə kömək edin”, “Təzə kasetlərdən alın” hə s. Küçədə, daha doğrusu, səkidə stolun üstünə köhnə patefon qoyulub». Bu patefon, maqnitafon rolunu ifa edir: orada kaseta yazılmış mahnılar, musiqi nömrələri səsləndirilir. Amma patefonu işlədən Oğlan indi gözə dəymir: ola bilsin ki, o haradasa yaxınlıqdadır: bəlkə də arabir görünüb sonra yenə yoxa çıxan POLİSİN gözünə görünmək istəmir. Polis nəfərinin enli kəmərinin altından tapança qoburu və telefon *(ratsiya)* görünür, əlində dəyənək var: o, kepkasını gözünün üstünə basıb, çəkməsinin boğazına şallaqlı qamçı keçirib. Polis patefona yaxınlaşıb musiqiyə qulaq asır, ritmə uyğun çəkməsini astaca qərə döyəcləyir. Hiss olunur ki, səslənən klassik melodiya polisi qane etmir. O, deyəsən ayrı cür, daha şıdırğı bir mahnıya qulaq asmaq istəyir, elə qulaq asmaq istədiyi mahnıya uyğun olaraq get-gedə ayaqlarını qərə daha möhkəm hə sür’ətlə döyəcləyir; əyilib diqqətlə patefona baxır, deyəsən ağlı bir şey kəsmir bu cihazdan; kepkasını başından götürüb kiminsə arxasınca çumur. Yenə səs-küy, kərək-həşir eşidilir. Yenə klassik mahnı səslənir. Bütün bunlar küçədə baş verir. Qayıdaq mənzilə.
 
-@@ 182
 Kiçik, alaqaranlıq mənzilin işığı gurlaşır. Deyəsən, yuyulan pal-paltar elə evin içində qurudulur: çünki otaqda zivə, zivədənsə *(kəndirdən)* qadın geyimləri asılıb. Paltarın aşağısından qadın ayələri görünür. Hələlik qadının sifəti seçilmir: çünki qadın pal-paltarların arxasındadır. Deyəsən, qadın ayini dəyişir: onun donu aşağı düşür; bir cüt ayaq işıqda aydın görünür. Sonra daha bir cüt ayaq görünür: bu, şalvarlı, ayaqqabılı kişi ayaqlarıdır. Kişi və qadın ayaqları bir-birinə yaxınlaşır. Sonra qadın ayaqları yerdən üzülür: deyəsən qadın kişiyə sığınır, kişinin boynundan tutub yuxarı dartınır. Çöldə səslənən musiqinin ritminə uyğun olaraq ayaqlar tərpənir. Yerə düşmüş donu götürürlər. Hiss olunur ki, Qadın paltarını geyinir. Daha sonra Qadın zivədəki pal-paltarı bir tərəfə çəkir. Səhnədə QADIN və OĞLAN görünür. Oğlan üst-başını səliqəyə salır.
 
 **Qadın** — Gedə bilərsən... Razı qaldın? Heç gözləmirdim səni. Qəfildən gəldin. Hər gün pəncərədən görürəm səni. Əgər ürəyinə düşsəm əvvəlcədən de, sonra gəl. Bə’zən evdə olmuram... Görürsən də, hələ yır-yığış etməmişəm. Vaxtım haradadır ki? Di sağ ol... Hələlik...
 
 Oğlan cibindən pul çıxarıb Qadının ovcuna basır. Qadın pulu sayıb çantasına qoyur. Oğlan qadını süzüb gülümsəyir, tə’zim edib çıxır. Küçədə Polislə Oqlan üz-üzə gəlir. Polis tərs-tərs Oğlanı süzür. Oğlan sakitcə aralanıb patefona yaxınlaşır. Patefon oxuyur. Polis yenə kiminsə üstünə çumur.
 
-@@ 183
+@@ 092
 Qadın evdə səliqə-sahman yaradır: zivəni açır, pal-paltarı stolun üstünə yığır. Keçib divanda əyləşir. Qapı döyülür. POLİS görünür. Qadın ayaqa durub Polisə yaxınlaşır. Polis diqqətlə ətrafa nəzər salır.
 
 **Polis** — Salam!
@@ -5242,7 +5154,6 @@ Polis əyilib stolun, stulun, divanın altına baxır, aşağıdan-yuxarıya Qad
 
 **Qadın** *(diqqətlə onu süzür)* — Yad adamlar? Siz yaxın və yaxud yad adamları necə ayırd edirsiniz?..
 
-@@ 184
 **Polis** — Yad adamlar - bu həyətdə daimi yaşamayanlardır.
 
 **Qadın** — Hımm-m... Aydındır. Bölgə siz mənim qəbuluma gələnləri nəzərdə tutursunuz?..
@@ -5271,7 +5182,7 @@ Polis əyilib stolun, stulun, divanın altına baxır, aşağıdan-yuxarıya Qad
 
 **Qadın** — Buyurun, buyurun... Allah bağışlasın...
 
-@@ 185
+@@ 093
 Polis çıxır... Qadın güzgü qarşısında özünü səliqəcə salır... Qapı döyülür. Qadın gedib qapını açır. Kişi çəkinə-çəkinə daxil olur: onun qoltuğunda qəzet var.
 
 **Kişi** — Salam... Olar?..
@@ -5314,7 +5225,6 @@ Kişi utana-utana keçib ayaq üstə dayanır. Qadın ona işarə ilə oturmağ�
 
 **Kişi** — Hə... Yox... Üzr istəyirəm... Bağışlayın...
 
-@@ 186
 **Qadın** — Adjındır... Hə, eşidirəm. *(Pauza)*. Sənə nə olub?.. Çəkinmə, de... *(Pauza)*. Niyə susursan?.. *(gülür)* ha-ha-ha...
 
 **Kişi** — Bağışlayın... Mən elə-belə...
@@ -5347,7 +5257,7 @@ Kişi utana-utana keçib ayaq üstə dayanır. Qadın ona işarə ilə oturmağ�
 
 **Kişi** *(cibindən pul çıxarıb stolun üstünə qoyur)* — Xahiş edirəm, imkanınız varsa özünüzdən danışın.
 
-@@ 187
+@@ 094
 **Qadın** — *(pulu götürüb sayır, çantasına qoyur, çarpayıya yaxınlaşıb əyləşir, ayağını-ayağının üstunə aşırır)*: - Hə, indi yaxın gəl, suallarını ver görüm. Mən hazır... Gəl, gəl... Ağlım səndən bir şey kəsmir.
 
 **Kişi** *(stulunu yaxın çəkir)* — Bağışlayın... Siz bu sənəti... bu peşəni neçə oldu ki, seçdiniz?.. zünuz barədə bir neçə kəlmə danışın... Zəhmət olmasa... Xahiş edirəm...
@@ -5366,7 +5276,6 @@ Kişi utana-utana keçib ayaq üstə dayanır. Qadın ona işarə ilə oturmağ�
 
 **Qadın** — Deyəsən, sən mənə əxlaq dərsi keçmək istəyirsən?!.. Sən leksiya demək niyyətindəsən, hə?.. Müəllim deyilsən ki?.. Mən çox görmüşəm bu cür müəllimləri. Mən özüm ali təhsilliyəm. O əxlaq dərsi deyən müəllimlərin də iç üzünə bələdəm. O müəllimlərin ki, öz tələbəsindən zəli kimi yapışıb bir şey qoparmayınça əl çəkmirlər... Mən çox görmüşəm bizim hüququmuzu qoruyan o qanun keşikçilərini də... *(Pauza)* Bölgə sən də mənim hüququmu qorumaq istəyirsən?..
 
-@@ 188
 **Kişi** *(bloknota nəsə yaza-yaza)* — Hə, danışın... Mənim üçün maraqlıdır...
 
 **Qadın** — Nə maraqlıdır, nə?! Qadının bir tikə çörək üçün öz namusunu satması? Üzünə tüpürmək belə istəmədiyi adama pişik kimi yalmanmağı?.. Öz həyatını, öz taleyini min bir təhlükə altına qoymağı?.. Əzilməyi, təhqir olunmağı, alınıb-satılması, əşyaya-oyuncağa çevrilməsi?.. Rədd olun hamınız!..
@@ -5381,7 +5290,7 @@ Kişi utana-utana keçib ayaq üstə dayanır. Qadın ona işarə ilə oturmağ�
 
 **Kişi** — Xoşbəxtlik yolunu... Təmizlik yolunu...
 
-@@ 189
+@@ 095
 **Qadın** — Elə bir yol varmı?.. Axı, sən özün deyirsən ki, bütün cəmiyət pozulub...
 
 **Kişi** — Mənə elə gəlir ki, biz qayıda bilərik o yola... Əgər qayıtmasaq... onda hamımızı fəlakət gözləyir. Biz hamımız bir gəminin sərnişinləriyik. Cuma gələndə, vəba yayılanda, epidemiya qasırğası qopanda, bəla gəmidəki sərnişinlərin heç birindən yan gecə bilməz. Biz hamımız o fırtınanın qurbanı ola bilərik, hamımız! Başa düşürsünüz?..
@@ -5402,7 +5311,6 @@ Kişi Qadının üzünə baxır. Kövrəlir. Hönkürüb, dizi üstə yerə çö
 
 Kişi çıxır. Qadın Kişinin yaddan çıxarıb evdə qoyduğu qəzetləri ötəri nəzərdən keçirir.
 
-@@ 190
 **Qadın** *(öz-özünə)* — Nə qəribə adamdır?.. Bəlkə də hiçdir? Dünyanın bütün axmaqları həmişə axtarıb məni tapır... *(Başlıqları ucadan oxuyur)* “Qız özünü eyvandan atdı”, “Ər arvadını boğub öldürdü”, “Tufan gözlənilir”... *(kənara)*. Cəhənnəmə ki! *(oxuyur)* “Ulduz falı”. *(Kənara)* hə, mənimki əqrəb bürcüdür. Görüm nə yazır *(oxuyur)*: “Azacıq fəallıq göstərsəniz pul qazana bilərsiniz. Qonşularla ehtiyatlı davranın. Axşam gəzintiyə çıxın. Gərginlik tələb edən işlərdən qaçın, əsəblərinizi qoruyun”. *(Kənara)*. Vəssalam. *(Bayaq Oğlanın və Kişinin ona verdiyi pulu bir də sayır)*. Deyəsən, düz yazıblar. Pul məsələsini deyirəm... Qalır qonşularla ehtiyatlı davranış. Mənim qonşularla nə işim?.. Hərə öz başının hayındadır. *(Qapı döyülür. Qadın qapıya yaxınlaşır)*. Hə, deyəsən, qonşudur... Qonşularla ehtiyatlı davranmalıyam. Gəlirəm, gəlirəm!..
 
 *(Qadın qapını açır. Qonşu Qadın daxil olur)*.
@@ -5423,7 +5331,7 @@ Kişi çıxır. Qadın Kişinin yaddan çıxarıb evdə qoyduğu qəzetləri öt
 
 **Qadın** *(qəzeti götürür)* — Bürc də... Ulduz falına baxmaq istəyirəm...
 
-@@ 191
+@@ 096
 **Qonşu qadın** *(gülür)* — Eh, sən də... Yə’ni elə şeylərə inanırsan?..
 
 **Qadın** — İnanıram... Sən öz bürcünü de... Görüm ne yazılıb?.. Yazıya pozu yoxdur, qonşu...
@@ -5454,7 +5362,6 @@ Kişi çıxır. Qadın Kişinin yaddan çıxarıb evdə qoyduğu qəzetləri öt
 
 **Qonşu qadın** — Təzə qonşular bütün həyəti almaq istəyirlər... Deyəsən, pullu adamlardır. Aptek müdirinə deyiblər ki, soruş, maraqlan, satmaq istəsələr bu mənzillərin hamısını ala bilərlər... Yaxşı da pul təklif edirlər.
 
-@@ 192
 **Qadın** — Bu məsələyə sonra baxarıq. Kimdir, nəçidir bu təzə qonşu?..
 
 **Qonşu qadın** — Nəsə imkanlı, vəzifəli adamdır. Bir-iki dəfə ötəri görmüşəm... Hə, qonşu, borc məsələsi... İmkanın varsa...
@@ -5479,7 +5386,7 @@ Qonşu Qadın tərəddüdlə pulu götürür.
 
 **Qadın** — Yuxarıdakıları? Eh... Məni siyasətə qatma. Mən indi öz peşəmi təkmilləşdirməklə məşğulam...
 
-@@ 193
+@@ 097
 **Qonşu qadın** *(gülür)* — Nəyi? Peşəni? *(Yenə gülür)*. Təzə peşə seçmisən? Nədir elə o peşə?..
 
 **Qadın** *(ciddi tərzdə)* — Niyə gülürsən? Elə bilirsən asandır bu sahədə işləmək? İndi elə bir rəqabət var ki, gəl görəsən! Qıraqdan baxana döyüş asan gəlir...
@@ -5498,7 +5405,6 @@ Qonşu Qadın tərəddüdlə pulu götürür.
 
 **Qonşu qadın** — Qazancım elə o güllər olub. Özgə heç nə... *(Pauza)* Düzdür, dərdimdən ölən kişilər də az olmayıb.
 
-@@ 194
 **Qadın** — Ta başqa nə istəyirsən? Rəqs edə-edə dünyanı gəzib-dolaşmısan. Həmişə hallarda, ziyafətlərdə, qonaqlıqlarda, böyüklərin məclisində olmusan. Allaha şükür, yene qıvraqsan, yaxşısan...
 
 **Qonşu qadın** *(qəddini düzəldir, qürurla)* — O gündəri köhnə tanışlarımdan biri rast gəlmişdi...
@@ -5521,7 +5427,7 @@ Qonşu Qadın tərəddüdlə pulu götürür.
 
 **Qadın** — Rəqs olanda - çörək də olar... Qadın pəncərəyə yaxınlaşıb küçədə patefon oxudan OĞLANA əli ilə nəsə işarə edir... Oğlan klassik rəqslərdən birini oxudur. Bayaqdan əlindəki pulu saymaqla məşğul olan QONŞU QADIN: başını qaldırıb Qadına baxır, səslənən musiqiyə diqqət kəsilir, musiqinin ahənginə qulaq asa-asa çiyinlərini oynadır, ləngərlənir. QONŞU QADIN:
 
-@@ 195
+@@ 098
 – Klassik valsdır... Vaxtilə çox sevirdim bu havanı. Hərdən rəhmətlik ərim bikef olanda patefonu qurub deyərdi ki, közə!, gəl məni çıxart bu zülmətdən. Mən onun məcazını bilirdim. Qollarımı qaldırıb ortaya düşəndə elə bil rəhmətliyin üzünə nur çilənərdi...
 
 **Qadın** — Gəlsən, indi də məni çəkib çıxarasan bu zülmətdən?.. Hə, nə olar, qonşu?..
@@ -5544,7 +5450,6 @@ Qonşu Qadın valsını ritminə uyğun rəqs edir. Bir azdan Qadın da ona qoş
 
 **Qonşu qadın** *(qapıya yaxınlaşır)* — Di sağ olun, mən getdim. *(Qadına)*. Ömrün uzun olsun, qonşu... Yaman yerdə əl tutdun mənə...
 
-@@ 196
 **Qadın** — Otur, əyləş... Haraya tələsirsən belə?..
 
 **Qonşu qadın** — Dükan-bazara baş çəkim...
@@ -5585,7 +5490,7 @@ Qonşu Qadın çıxır. Qadın Polisin qənşərində dayanır.
 
 **Polis** — Mənə tapşırıq verilib ki, görüm bu həyətdə yenə mənzil satan varmı? Mən bunu dəqiqləşdirməliyəm. Məsələ sivil qaydada həll olunmalıdır.
 
-@@ 197
+@@ 099
 **Qadın** — Mənim bele bir niyyətim yoxdur. Sənə isə tövsiyəm budur: get öz işinlə məşqul ol, özü də sivil qaydada...
 
 **Polis** — Xanım, hal arqumentli danışaq. Sənin ikiotaqlı mənzilin var, eləmi? Şəhərin istənilən yerində üçotaqlı mənzilə sahib» olunursan. Necədir? Məncə ə’la təklifdir... Başqa variant da var.
@@ -5612,7 +5517,6 @@ Qonşu Qadın çıxır. Qadın Polisin qənşərində dayanır.
 
 **Qadın** *(geri çəkilir)* — Rədd ol!.. Əliuzunluq eləmə!.. Səninçün pis olar ha!..
 
-@@ 198
 **Polis** — Mən uşaq-zadam səninçün? Bəyəm bilmirəm sən burada nə işlə məşqul olursan?.. Mən olmasam kim qoruyar sənin ictimai təhlükəsizliyini?.. Sən niyə razı olmursan ki, mən məsələni sivil qaydada yoluna qoyum...
 
 **Qadın** *(qışqırır)* — Çəkil dedim sənə! Qanmaz!
@@ -5639,7 +5543,7 @@ Polis tapançanı götürüb tə’zim edərək otaqdan çıxır. Qonşu Kişi i
 
 Çoxdan burada yaşayırsan?..
 
-@@ 199
+@@ 100
 **Qadın** — Çoxdan... Lap çoxdan...
 
 **Qonşu kişi** — Heç gözləmirdim bu görüşü...
@@ -5660,7 +5564,6 @@ Bəlkə səhv edirəm?..
 
 *Pərdə*
 
-@@ 200
 ### II hissə
 
 Qadının mənzili. İndi evdə bir səliqə-sahman hiss. Pəncərə küçəyə açılır: arabir küçədə - səkidə stolun üstünə qoyulmuş köhnə patefonda musiqi çalınır.
@@ -5693,7 +5596,7 @@ QADIN QONŞU QADINla söhbətləşir.
 
 **Qadın** — Sən təsadüfən bir yazıçı ilə sözləşməmisən ki?..
 
-@@ 201
+@@ 101
 **Qonşu qadın** *(təəccüblə)* — Nə yazıçı?.. Sən nə danışırsan?..
 
 **Qadın** — Heç... o günləri bir yazıçı ilə tanış olmuşam. O da sənin kimi danışırdı...
@@ -5722,7 +5625,6 @@ QADIN QONŞU QADINla söhbətləşir.
 
 **Qadın** — Paho! Sən lap adam sərrafısan ki?..
 
-@@ 202
 **Qonşu qadın** — Bəs nə bilmişdin? Mən az qala bütün dünyanı gəzib-dolaşmışam. Gər kimlərlə oturub-durmuşam... Belələrini mən yüz kilometrlikdən tanıyıram...
 
 **Qadın** *(gülür)* — Nə olub ey?.. Yaman kinli, hikkəli danışırsan təzə qonşumuz barədə...
@@ -5757,7 +5659,7 @@ Qapı döyülür. Qadın qapıya yaxınlaşır. KİŞİ görünür. Onun əlind�
 
 **Qadın** — Özün bilən məsləhətdi...
 
-@@ 203
+@@ 102
 **Kişi** — Xahiş edirəm, narahat olmayın... Bil-səm mane oluram, gəlməzdim...
 
 **Qadın** *(Qonşu Qadına)* — Bayaq sənə dediyim yazıçı budur... Mənim barəmdə kitab yazmaq istəyir...
@@ -5784,7 +5686,6 @@ Qapı döyülür. Qadın qapıya yaxınlaşır. KİŞİ görünür. Onun əlind�
 
 **Qadın** — Bax də... Boş olanda baş çəkirsən mənə...
 
-@@ 204
 **Qonşu qadın** — Oldu... Sağ olun...
 
 Qonşu Qadın çıxır.
@@ -5817,7 +5718,7 @@ Qonşu Qadın çıxır.
 
 **Kişi** — Mən gəlişimin məqsədini dedim... Üzr istəyirəm... Mən qadınlarımızın hamısını xoşbəxt görmək istəyirəm... Bəlkə də mənim dediklərim kiminsə gülüşünə, istehzasına səbəb ola bilər... Amma nahaq yerə... Bəli, əslində siz düz deyirsiniz. Mən qadınlar haqqında kitab yazıram. Kiminsə ehtirasının
 
-@@ 205
+@@ 103
 QIŞQIRIR qurbanına çevrilən, təhqir və təhdidlərə mə’ruz qalan, əzilən, döyülən, söyülən qadınlarımızın, ana və bacılarımızın, gəlin və qızlarımızın taleyi, həyatı o kitabın əsasını təşkil edəcək. Mən o kitabın bəyük bir fəslini cəmiyətin ikinci növə çevirdiyi adamlara - namusunu, bədənini satmaqla yaşayan qadınlara həsr etmək niyyətindəyəm. Mən diqqəti, bu böyük faciəyə cəlb etmək, çıxış yolu aramaq arzusundayam... Bağışlayın... Üzr istəyirəm...
 
 **Qadın** — Elə bunları deməyə gəlmisən?.. Pulun var?..
@@ -5840,7 +5741,6 @@ Rədd ol! Rədd ol! Əxlaqsız!.. Tərbiyəsiz!..
 
 **Kişi** — Bağışlayın... Üzr istəyirəm... Kişi döyükə-döyükə qapıdan çıxır. Bayırda OĞLAN patefon oxudur. Qadın pəncərədən Oğlana əl edir: yə’ni necəsən, işlərin necədir?.. Oğlan Qadının yanından çıxan Kişini tərs-tərs süzür. Qadın Oğlana baxıb gülümsəyir. Musiqi davam edir. Az sonra QONŞU KİŞİ gəlir. Qadın onu soyuq nəzərlərlə süzür. Qonşu Kişi Qadına yaxınlaşır.
 
-@@ 206
 **Qonşu kişi** — Doğrudan da dunya çox balacadır...
 
 **Qadın** — Yəqin nec vaxt ağlına gəlməzdi ki, günlərin bir günü mənimlə qonşu olacaqsan, elə deyilmi?..
@@ -5873,7 +5773,7 @@ Rədd ol! Rədd ol! Əxlaqsız!.. Tərbiyəsiz!..
 
 **Qadın** — Sən mənə elə sənət öyrətmisən ki, bütün həyatım boyu pul qazanacam...
 
-@@ 207
+@@ 104
 **Qonşu kişi** — 
 
 – Nə sənət?.. Nə pul?.. Yox, elə deyil... Biz onda cavan idik... Ağlımız o qədər də kəsmirdi... cavanlıqda belə şeylər olur...
@@ -5914,7 +5814,6 @@ Rədd ol! Rədd ol! Əxlaqsız!.. Tərbiyəsiz!..
 
 – Əlbəttə, sən mənim bütün şərtlərimə razı olacaqsan...
 
-@@ 208
 **Qonşu kişi** *(gülür)* — Hər halda biz köhnə tanışlarıq...
 
 **Qadın** — Sən öz köhnə tanışına hörmət etmək istəyirsən... Aydındır...
@@ -5935,7 +5834,7 @@ Rədd ol! Rədd ol! Əxlaqsız!.. Tərbiyəsiz!..
 
 **Qadın** — Sənə nə sözüm ola bilər ki? *(Pauza)*. Hə, bayırda haray-həşir qoparan işçinizə - o polis nəfərinə de ki, burnunu hər yerə soxmasın...
 
-@@ 209
+@@ 105
 **Qonşu kişi** — Deyərəm... Arxayın ol... *(Qapıya yaxınlaşır)*. Yaxşı, hələlik... Görüşərik...
 
 Qonşu Kişi çıxır. Qadın qəzeti götürüb divana uzanır. Səhifələri gözdən keçirir.
@@ -5968,7 +5867,6 @@ Qapı döyülür. Qadın ayaqa durub qapıya yaxınlaşır. POLİS kandarda gör
 
 **Qadın** — Yaxşı, oldu... Nəzərə alarıq...
 
-@@ 210
 **Polis** — Mənə dair qulluğunuz...
 
 **Qadın** — Sağ olun...
@@ -6015,7 +5913,7 @@ Zaddır... Şeydir... *(Pauza)*. Yəqin ki, sirr saxlayan adamsınız...
 
 **Qadın** — Yəqin ki...
 
-@@ 211
+@@ 106
 **Polis** — Elə isə bir söz deyim, amma öz aramızda qalsın. O qadın rəisin özünə rəislik eləyir. Ona ot yoldurur... Sivil qaydada... Neçə lazımdırsa... Yazıq kişinin yeyib-içdiyini qana-irina döndərib. Elə bu əraziyə köçüb gələndən sonra mənim də günüm qara olub... Amma bu dediklərim öz aramızda qalsın, ha...
 
 **Qadın** — Əlbəttə...
@@ -6042,7 +5940,6 @@ Zaddır... Şeydir... *(Pauza)*. Yəqin ki, sirr saxlayan adamsınız...
 
 **Polis** — Doğrusu, əvvəlcə mənə sizin haqqınızda başqa informasiyalar vermişdilər... Amma sonra dəqiqləşdirib gördüm ki, çox nüfuzlu adamsınız...
 
-@@ 212
 Kasıb-kusuba əl tutursunuz, yazıçılar haqqınızda kitab yazır... Rəisin sizə xüsusi hörməti var...
 
 **Qadın** — Bunu o özü deyir?..
@@ -6075,7 +5972,7 @@ Rəhbərliklə münaqişeniz yarana bilər. İmkanınız varsa bu gün evdən ba
 
 **Polis** — Qandım... Sizin ayağınız biləni mənim başım bilməz... Qapı döyülür.
 
-@@ 213
+@@ 107
 **Qadın** *(qapıya yaxınlaşır)* — Gəl, gəl!..
 
 QONŞU QADIN gəlir.
@@ -6108,7 +6005,6 @@ QONŞU QADIN gəlir.
 
 Polis çıxır. Pəncərədən patefon oxudan OĞLAN görünür. Polis ona yaxınlaşıb nəsə deyir. Oğlan musiqi səsləndirir. Qadınla Qonşu Qadın stolun üstünə stəkan-boşqab, çəngəl-bıçaq düzür: onlar musiqinin ritminə uyğun hərəkət edirlər...
 
-@@ 214
 POLİS dolu zənbillə qayıdır. Gətirdiyi meyvələri vaza *(boşqaba)* yığır. Musiqi tədricən azalır.
 
 **Qonşu qadın** *(Polisə)* — Zəhmət çəkdiniz...
@@ -6141,7 +6037,7 @@ POLİS dolu zənbillə qayıdır. Gətirdiyi meyvələri vaza *(boşqaba)* yığ
 
 **Polis** — Yuxarıların tapşırığına əməl etmək lazımdır.
 
-@@ 215
+@@ 108
 **Qadın** — Elədir... Orada yazıblar ki, rəhbərliklə münaqişə yaratmayın...
 
 **Polis** — Mən içməyi xoşlamıram... Amma sivil adamlarla stəkan-stəkana vurmağı özümə borc bilirəm... Sizin kimi qadınlar bizim fəxrimizdir.
@@ -6174,7 +6070,6 @@ Polis stəkanlara şərab süzür.
 
 **Qonşu qadın** *(nazlanır)* — Doğrudan?.. Yox. mən artıq qocalmışam... Yaşım keçib... *(Qadına işarə ilə)*. İndi cavanların meydanıdır... Bizim zamanımız ötüb getdi...
 
-@@ 216
 **Qadın** *(sanki öz-özünə)* — Bu gün məni ağır sınaq gözləyir... Mən bu gün özümü təmkinli aparmalıyam...
 
 **Polis** — Yenə şərab süzüm?..
@@ -6215,7 +6110,7 @@ Sivil qaydada...
 
 **Qonşu qadın** — Mümkündür... Musiqi!..
 
-@@ 217
+@@ 109
 Polis pəncərədən küçəyə boylanır, Oğlan onun işarəsini başa düşüb patefonu qürur. Musiqi. Qadınla Polis rəqs edir. Qadın düşüncəli halda onları süzür. Musiqi azalır. Həyətdən səs-küs eşilir. Kimsə fasiləsiz qışqırır: "Kömək edin!".
 
 **Qadın** *(pəncərədən boylanır)* — Görəsən nə olub?
@@ -6242,7 +6137,6 @@ POLİS gəlir... Əlindəki telefonla kiməsə zəng vurur.
 
 **Polis** — Bəli, çənə» rəis... Yanğın olub... Bəli! Bəli! *(Pauza)*. Arvadınız bayırdadır... Uşaq içəridə qalıb. *(Pauza)*. Mən?.. Mən nə edə bilərəm ki?.. *(Pauza)*. Xeyir, mən sərxoş-zad deyiləm... Men. Axı, mən neyləyim?.. Mən yanğınsöndürən deyiləm ki? Oldu.
 
-@@ 218
 CƏNAB RƏİS OLDU! *(Yene harasa zəng edir)*. Yanğınsöndürmə idarəsidir? Yanğın baş verib. Ünvan? Şimal küçəsi, dedi. Rəisin evidir. Bəli, bəli, rəisin!
 
 **Qadın** — Nə olub?
@@ -6281,7 +6175,7 @@ Uşaq boğular, yanar, məhv ola bilər... Axı o, yazıqdır...
 
 **Qadın** — Çəkilin! Mane olmayın!.
 
-@@ 219
+@@ 110
 Qadın onların arasından keçib qapıya yaxınlaşır. İti addımlarla bayıra çıxır.
 
 **Qonşu qadın** — O, özünü tüstünün içinə təpdi.
@@ -6322,7 +6216,6 @@ Tez! Tez!..
 
 POLİS daxil olur. Sonra QONŞU KİŞİ görünür. O alovdan çıxıb pal-paltarı cırılıb yanmış yarımçılpaq Qadını qollarının üstünə alıb. Qadın inildəyir. Polis və Qonşu Qadın hıçqırır. Qonşu
 
-@@ 220
 Kişi Qadını çarpayının üstünə uzadıb telefonla zəng vurur.
 
 **Qonşu kişi** *(dəstəkdə)* — Xəstəxanadır?.. Baş həkimlə calaşdırın! *(Pauza)*. Salam, doktor! Bəli, mənəm. Evdə Yanğın olub... Təcili surətdə tibbi yardım göstərmək lazımdır. *(Pauza)*. Bir qadın, bir uşaq... Ünvan?.. Şimal küçəsi, yeddi. Oldu!..
@@ -6345,7 +6238,7 @@ Kişi Qadını çarpayının üstünə uzadıb telefonla zəng vurur.
 
 **Qonşu qadın** *(bayıra)* — Sən özünsən əxlaqsız. Bildin?.. O, sənin övladını xilas edib! Utanmaz! Bir bax gör kimdir əxlaqsız? Kimdir pozğun? Öz doğma övladını odun-alovun içində qoyub öz canını götürüb qaçan, yoxsa başqasının övladı üçün öz həyatından keçən?.. Kimdir əxlaqsız?.. İçi çirkabla dolu ikən özünü mələk donunda göstərən, yoxsa... yoxsa mələk
 
-@@ 221
+@@ 111
 *Pərdə*
 
 SON kimi doğulub şeytanların fitvasına qurban gedən?.. Kimdir əxlaqsız?.. *(Qadına işarə ilə)*. Onun yeganə güvənc yeri öz gözəlliyi idi. O, indi öz gözəlliyini də itirdi... Aman Allah, özün kömək ol!.. Onun ürəyinə nəsə dammışdı. *(Pauza)*. Özü deyirdi ki, bu gün onu ağır sınaq gözləyir. Axı, o, əqrəb bürcündəndir...
@@ -6364,12 +6257,11 @@ Onu kim bu kökə salıb?..
 
 *(Bayırdakı Oğlan patefonu qurur. Musiqi. Qonşu Kişi başını əlləri arasına alıb sıxır. Polis farağat vəziyyətində dayanır. Kişi təəccüblə otaqdakı adamları süzür. Qonşu Qadın çarpayıya yaxınlaşır. Qadın ağır-ağır çarpayıdan qalxır, ayaqlarını döşəməyə qoyur... Müvazinətini itirir, az qalır yıxılsın... Qonşu Kişi Qadının əl-qolundan möhkəm-möhkəm yapışır)*.
 
-@@ 222
 # Dəhliz
 
 *(İki hissəli dram)*
 
-@@ 223
+@@ 112
 #### İştirakçılar
 
 *Ramil*
@@ -6408,7 +6300,6 @@ Onu kim bu kökə salıb?..
 
 **Murğuz** — Hacı Serkey... Neyləyim, ay hacı Serkey, özümdən asılı deyil ki?... Hacı adıynan Serkeyi bir yerdə deyəndə qıdığım gəlir elə bil.
 
-@@ 224
 **Hacı Serkey** — 
 
 – Yekə kişisən, ağzına yiyəlik elə, gülməyin niyə gəlir ki?
@@ -6441,7 +6332,7 @@ Onu kim bu kökə salıb?..
 
 **Rö’ya** — Biz hacının mübarək adını çox eşitmişik... Xalq onu qonaqpərvər, xeyriyyəçi, əliaçıq bir insan kimi tanıyır. Biz bu adın işığına gəlmişik. Həm də eşitmişik ki, o bizim tərəflərin adamıdır.
 
-@@ 225
+@@ 113
 **Ziya** — Hacını elə bizim tərəflərdə də cahın tanıyırlar. ümumiyətlə, hacı kimi adamlar bütün xalqın fəxridir; o, ümummilli sərvətdir...
 
 **Murğuz** — Düz buyurursunuz. Hacı Serkey vüqarla dağdı, səxavətdə bağ, el yanında üzüağ, kefi çağ bir insandır. Allah-təala bu eli bircə gün də hacı Serkeysiz eləməsin. yetim-yesirə, əlsiz-ayaqsıza, fəqir-füqəraya pənahdır hacı Serkey...
@@ -6484,7 +6375,6 @@ Murğuz *(qonaqlara yaxınlaşır)*: - Nə buyuracaqsınız?
 
 **Hacı Serkey** — Siz nə yeyəcəksiniz?
 
-@@ 226
 **Rö’ya** — Elə bayaq adını çəkdiyiniz təamlardan hansını təklif eləsəniz...
 
 **Murğuz** — Mənim sənətim nədir?... Qeyri-təvəzəkarlıq olsa da, mən özümü millətin düşünən beyni, vuran qəlbi hesab edirəm... Mən mütəfəkkir aşıq, şair-diplomat, tarixçi-filosof, tribun-inqilabçı, beynəlmiləl-millətçi, rəqqas-sənətçiyəm. Məndə dünyanın bütün rəngləri mövcuddur. Mən - göyqurşağı, qövsiqüzehəm...
@@ -6521,7 +6411,7 @@ Murğuz təpədən-dırnağacan milli adamdır. Mənə elə gəlir ki, o, millə
 
 **Murğuz** — Lap yaxşı. Qoy olsun... Deyirəm, əgər məcazınız çəkirsə, bizdə gözəl-göyçək qızlar var, də’vət edim. Elə-bele... Məclisi bəzəmək üçün... əgər istəsəniz...
 
-@@ 227
+@@ 114
 **Rö’ya** — Əgər məsləhət görürsünüzsə... Bizim, intellektə həmişə ehtiyacımız var... Düşüncəli, zəkalı, ağıllı qadınlar bizim siyasi arenanın bəzəyi olub...
 
 **Ziya** — Bizim təşkilat yalnız milli qadınlara üz tutub...
@@ -6550,7 +6440,6 @@ Rö’ya *(Murğuza)*: - Xanımın siyasi mənsubiyət necədir?...
 
 **Ziya** — Bu öz yerində. Bu gün birləşirik, bəlkə sabah, birisigün ayrıldıq. İndidən bilməliyik ki, kimin nə qədər üzvü var... Bir də ki, sədrlik məsələsi var axı...
 
-@@ 228
 **Qız** — Bəs mətbuat konfransına nə vaxt başlayırsınız?
 
 **Rö’ya** *(ciddiliklə)* — Xahiş edirəm, diktafon-ları işə salın. Murğuz müəllim, hacı Serkey cənabları, *(xidmətçi qadına)* xanım qız. *(Kamala)* cavan oğlan, elə siz də, hamınız Yaxın gəlin, mətbuat konfransını açaq e’lan edirəm. Bir azdan bizim digər hörmətli üzvlərimiz, mətbuat və teleşirkət nümayəndələri də gələcək. Bu gün məmləkətin iki böyük si-yəsi təşkilatı tarixi anlarını yaşayır. İki cəbhə, iki qütb bir müstəvidə birləşəcək... öhö-öhö-öhö *(öskürür)*.
@@ -6579,7 +6468,7 @@ Murğuz *(Rö’yaya)*: - Deyəsən, soyuqlamısız?
 
 **Hacı Serkey** — Gözümə birtəhər dəyirsən. Nə olub sənə?
 
-@@ 229
+@@ 115
 **Kamal** — Serkey bəy, sənə bir söz demək istəyirəm.
 
 **Hacı Serkey** *(Hirsli)* — Əşi, nə bəy, nə müəllim, nə ağa? Sənə də, Murğuza da min dəfə demişəm ki, mənim adımı düzgün deyin...
@@ -6608,7 +6497,6 @@ Bəlkə xətrinə deyən var? Murğuzun sözü olmasın, indi bir işləyən ida
 
 Düzü, bircə onu bilmirəm ki, bu “sağ-sol” nə olan şeydi?.. O günləri iki cavandan eşitdim bu sözü: biri
 
-@@ 230
 DEYİRDİ MEN SAĞAM, O BİRİSİ DEYİRDİ MEN SOLAM... Mən
 
 ELƏ BİLDİM SOLAXAYDI. SONRA BAXIB GÖRDÜM Kİ, YOX, KABABIN TİKƏSİNİ sağ ƏLİNDƏ TUTUB... NƏ İSƏ... GƏRƏK BUNU DA MURĞUZDAN SORUŞAM. MURĞUZ ÇƏNƏ OLSA DA, DƏRYADIR... HƏ, DE Görüm SƏBƏB NƏDİR EY?..
@@ -6661,7 +6549,7 @@ Hacı Serkey onları qarşılayır. Kamal kababı manqala düzməklə məşğuld
 
 **Ramil** — HARADA ƏYLƏŞƏK?
 
-@@ 231
+@@ 116
 **Murğuz** — gözümüzün üstündə...
 
 **Ziya** — Rö’ya müəllim, gələnlər bizimkilər deyil ki?
@@ -6700,7 +6588,6 @@ Ramil *(Murğuza)* - Qonşu kabinetdə yaman səs-küy-dür. Nə olub?
 
 **Murğuz** — Yəqin özləri eşidir.
 
-@@ 232
 **Ramil** — 
 
 – Yaxşı, yaxşı, çıx get, öz işinlə məşqul ol.
@@ -6737,10 +6624,9 @@ Murğuz *(onlara yaxınlaşır)*: - Şərqə də qurban olum, Qərbə də. İkis
 
 Adam nə ordakı xanımdan gecə bilir, nə burdakından.
 
-@@ 233
+@@ 117
 *(Xidmətçi qız və hacı Serkey birinci «kabı-nə»də yaxınlaşır. Xidmətçi qızın əlində araq, şampan şüşəsi, koc-kəcərti və s.)*. HACI SERKEY: - İndi kabab da hazır olacaq. ZİYA: - Axı, düz-əməlli soruşmadız nə yeyəcəyik? HACI SERKEY: - Bizdə hər şey var. RÖ’YA: - Eləsə bizə çoşqa kababı. ZİYA: - Yox, canım! Zarafat edirsən? Nə çoşqa? Biz milli adamıq, qoyun kababı çəkin. QIZ: - Əşi, elə assorti yaxşıdır, bayaq deyildi də. Nu i vsyo... Rö’ya və ZİYA: - Olsun, olsun! MURĞUZ: - Bax, budur milliliklə beynəlmiləlçi-liyin monolit birliyi. Bax, budur xəlqiliklə qosmopolitizmin vəhdəti. RÖ’YA: - Mən ölüm, hazırca siyasi xadimdir Murğuz Murğuz müəllim. MURĞUZ: - hə, yadıma düşdü. Hacı Serkey: - Nəyi deyirsən, Murğuz? MURĞUZ: - heç (qonşu «kabinə»də işarə edir), onları deyirəm... HACI SERKEY: - Ə, keçmə o tərəfə, ayıbdır. cavan oğlanla qızdır, bəlkə ayrı söhbətləri, ayrı işləri var. MURĞUZ: - 9, elə mənim də onlarla işim var. (Murğuz qonşu kabinəyə keçib Ramilə yaxınlaşır). Pərvanə (Ramilə): - Axı, gör bir o nə istəyir? RAMİL: - Yəqin döyülmək, əzişdirilmək keçir ürəyindən... MURĞUZ: - Mən heç nə istəmirəm. Bircə söz soruşmaq istəyirəm. RAMİL: - Yekə kişisən, imkan ver çörəyimizi yeyək. MURĞUZ: - De görüm, sən Zurnaçılardan deyilsənmi? RAMİL (duruxur): - Nə bilirsən?
 
-@@ 234
 **Murğuz** — Mən də Zurnaçılardanam, a sağolmuş!
 
 **Ramil** — Bəs haradan tanıyırsan məni?
@@ -6781,7 +6667,7 @@ Ramildir.
 
 **Hacı Serkey** — O, nədi elə?
 
-@@ 235
+@@ 118
 **Ziya** — «Sor» yə’ni soruş, «key» yə’ni kənd.
 
 **Qız** — İnteresno... Mən bunu bilmirdim.
@@ -6810,7 +6696,6 @@ Ramildir.
 
 **Ramil** — O qonşulara de ki, sakit danışsınlar. Axı qadınlardan ayıbdır. *(Pərvanəyə)*. Bəlkə başqa qa kabinəyə gedək?
 
-@@ 236
 **Pərvanə** — 
 
 – Yox, gedək buradan birdəfəlik...
@@ -6847,7 +6732,7 @@ Ramin: - Axı, nə olub Zurnaçılara?
 
 **Murğuz** — Deyirəm səninlə üz-üzə, göz-gözə, baş-başa, döş-döşə, ürək-ürəyə, kürək-kürəyə, çiyin-çiyinə, ağız-ağıza, boğaz-boğaza əyləşib dərdləşək, məsələhətləşək, bir xalqın iki qəhrəman oğlu kimi birləşək... Bəsdir, parçaladıq bu milləti zərrələrə, qəlpələrə. Hissələrə. Kənd-kənd, şəhər-şəhər, oba-oba, məhəl-məhəl, parçaladıq bu məmləkəti. Sənin kimi, mənim kimi oğullar ehtiyacı var bu xalqın, bu millətin, bu elin, bu ulusun!
 
-@@ 237
+@@ 119
 Ziya *(əlində badə)*: - hacı Serkey, sən heç vurursanmı?
 
 **Qız** — Boy, o neçə içə bilər, axı?
@@ -6882,7 +6767,6 @@ Ziya *(əlində badə)*: - hacı Serkey, sən heç vurursanmı?
 
 **Ziya** — Murğuz Murğuz!
 
-@@ 238
 **Rö’ya** — Murğuz Murğuz qonşu kabinetdə məşğul-dur.
 
 **Ziya** — Deyirəm bəlkə elə o qonşuluqdakı oğlan-la qızı da məclisə də’vət edək, qoy gəlib iclasda iş-tirak etsinlər.
@@ -6917,7 +6801,7 @@ Ziya *(əlində badə)*: - hacı Serkey, sən heç vurursanmı?
 
 **Kamal** — Nə “elə deyil”?! Sən öz gününü kef-damaqda, eyş-işrətdə keçirmək istəyirsən, elə deyil-mi? Sən düz yol tutmusan! Heyət insana bir dəfə verilir - elə deyilmi? Sinəsində, köksü altında mərmi qəlpəsi gəzdirən, cibi boş, ehtiyac içində qovrulan bir adama sənin kimi canlar alan bir nazəninin nə ehtiyacı - elə deyilmi? Sənə pul, pullu oğlanlar GƏRƏKDİR - elə deyilmi? Sən artıq öz arzuna qovuşmusan - elə deyilmi? Bəlkə səhv edirəm?..
 
-@@ 239
+@@ 120
 **Pərvanə** — Yox, elə deyil, Kamal *(əli ilə üzünü tutub hıçqırır)*.
 
 **Kamal** — Bəs o yanındakı nəyindir sənin? Qardaşındır?
@@ -6954,7 +6838,6 @@ Ziya *(əlində badə)*: - hacı Serkey, sən heç vurursanmı?
 
 **Rö’ya** — İndi qız-gəlinlər qul bazarına çıxarılır.
 
-@@ 240
 ZİYa:
 
 – Hər halda o cür haradansa bu cür hal daha sərfəlidir...
@@ -6989,7 +6872,7 @@ ZİYa: - Nəyi? Pozğunluğu?! Bizim adət-ən’ənəmiz, qayda-qanunlarımız.
 
 **Pərvanə** — Bəs sən özün?..
 
-@@ 241
+@@ 121
 **Kamal** — Mən? Mən?.. Elə mən də... Sadəcə olaraq, kişi qiyafəsindəyəm. Bildin? Razılaşdın? Ürəyin soyudu?..
 
 **Pərvanə** — Kamal!
@@ -7028,7 +6911,6 @@ Düzdür, buradakı soğan da milli tərvəzdir... Amma bizim xalqın soğanına
 
 **Murğuz** *(qışqırır)* — Əşi, bir dayanın görüm! *(Ramilə)*. Biz yerliyik, elə deyilmi? Bax, o qonşu qəbinetdə eyni mahalın adamları partiya düzəldir. Biz düşmənlərə, rəqiblərə, qara qüvvələrə qarşı bir cəbhədə yumruq kimi birləşməliyik! Hamı birləşir, bəs bizimkilər nəyi gözləyir, biz niyə birləşmirik? Atomlardan tutmuş nəhəng planetlərə qədər, külli aləmdə nə varsa, hamısı birliyə görə mövcuddur.
 
-@@ 242
 Təkcə Allah təkdir, bir də ki, bizim tərəfin adamları. Hamımız yalquzaq kimi tək-tək dolanırıq. Birləşmək zamanı getib!
 
 «Birlik-dirilikdir» dedi atalar,
@@ -7079,7 +6961,7 @@ Murğuz *(qışqırır)*: Yox ey, hansı qadınlar haqda?
 
 Qadın da yemək-içmək kimi leyün-leyün olur...
 
-@@ 243
+@@ 122
 **Hacı Serkey** — 
 
 – Bəlkə də həzrəti Musa deyib, nə bilim?.. közə! qadınlar haqda.
@@ -7120,7 +7002,6 @@ Qadın da yemək-içmək kimi leyün-leyün olur...
 
 **Qız** — Gah eto?..
 
-@@ 244
 **Murğuz** — Balam, indi siz bu siyasi təşkilatın həmsədri olacaqsız, eləmi?..
 
 Ziya və Rö’ya: - Bəli, məqsəd budur...
@@ -7161,7 +7042,7 @@ Ziya və Rö’ya: - Bəli, məqsəd budur...
 
 **Qız** — A zaçem?.. Ni nada.
 
-@@ 245
+@@ 123
 Rö’ya: - Onlar, hiss olunur ki, çox ziyalı insanlardır.
 
 **Murğuz** — Hacı Serkey, bunlar haqq-hesab ödəməyəcək?..
@@ -7194,7 +7075,6 @@ Rö’ya: - Onlar, hiss olunur ki, çox ziyalı insanlardır.
 
 **Ziya** — Aydındır... Qeyd-şərhə ehtiyac yoxdur...
 
-@@ 246
 RÖYa: - Siz zəhmət çəkməyin, özümüz keçərik qonşu salona... Murğuz, sən qonşulara de ki, hazırlıq görsünlər...
 
 **Murğuz** — Nə hazırlıq?! Ta onlar əmir... Həmsədrlik məsələsi...
@@ -7233,7 +7113,7 @@ Rö’ya: - Bu, Qərbdən gələn şeydi. Paritet əsaslara söykənir.
 
 (Kamal hikkəli-hikkəli kabinəni ətrafında dolanır. Ziya ilə Rö’ya hürkək nəzərlərlə, qorxa-qorxa Kamala sarı baxırlar. Sərxoş olsalar da, Kamalın
 
-@@ 247
+@@ 124
 PƏRDƏ qəzəbli, çılğın hərəkətindən çəkindikləri hiss. Onlar ağa durub qonşu kabinədə sarı irəliləyirlər).
 
 **Pərvanə** — Ramil, dur gedək...
@@ -7262,7 +7142,6 @@ PƏRDƏ qəzəbli, çılğın hərəkətindən çəkindikləri hiss. Onlar ağa 
 
 Musiqi. İçəridəkilər stolu çevirirlər. Aləm bir-birinə qarışır. Kimin kimi döydüyü mə’lum olmur. Kamal şişləri bir-birinə vurur. jurnalist qız səs-küyü diktafona yazır).
 
-@@ 248
 ### II hissə
 
 *(Bir gün sonra yenə həmin məkan. Kabinələrin qarşısı. Hacı Serkey hövlnak gəlir. Murğuz onu qarşılayır)*.
@@ -7289,7 +7168,7 @@ Musiqi. İçəridəkilər stolu çevirirlər. Aləm bir-birinə qarışır. Kimi
 
 **Hacı Serkey** — Bir qulaq asırsan ki, deyim? Sənin o həmyerlin, zurnaçılardan olan oğlan, nədi adı, Ramil Rəsulov və yanındakı xanım Pərvanə
 
-@@ 249
+@@ 125
 Pərvizova buradan - bu dəhlizdəki yeməkxanadan çıxandan sonra qətlə gətiriliblər.
 
 **Murğuz** — Bizə nə dəxli? Bal alan da belə-belə olsun, bəhməz satan da...
@@ -7314,7 +7193,6 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 
 **Murğuz** — Hacı Serkey, xahiş edirəm, yolunla-yolağınla düz get. Sən bu xalqın düşünən beynini, vuran qəlbini şübhə kölgəsinə çəkmə! Mən hara, ədavət hara? Mən heç o adamı tanımıram. Adını da bilmirəm. Nə idi onun adı? Ramil? Ətövbə, mənə min lə’nət onu tanıyıramsa! Getdiyin o həcc haqqı birinci dəfə idi ki, görürdüm onu. Elə danışıqındandança bildim ki, Zurnaçılar tərəfdədir. Bəlkə heç oralı da deyil... RÖ'YA: - Əşi, prokuror mənə deyir ki, siyasi ədavətin olub onunla. Nə siyasi ədavət, balam? Biz demokratik əsaslarla mübarizə aparırıq. Nə ədavətimiz ola bilər, axı? Biz Qərbyönlü partiyayıq. Bu qətl, ölüm, xəyanət Şərqə məxsus anlayışlardır.
 
-@@ 250
 **Ziya** — Xeyr! Bəy! Biz milli dəyərlərə söykənirik. Bizim əsrlərdən-əsrlərə keçən adət-ən’ənələrimiz var. Bu qətldə Qərbə meyl edənlərin əli ola bilər. Qərb özünü demokratiyanın, humanizmin, plüralizmin beşiyi kimi qələmə versə də, başdan-ayağa məkr və halə üzərində qərarlaşıb. Qətl, qarət, fahişəlik, vəhşilik - bütün bunların hamısı Qərbə məxsusdur. Nəyin nəmənəsi nə olar - deyiblər...
 
 **Rö’ya** — Qərbə iftira atma! Dediklərinin hamısı sı Şərqə aid aiddir. Prokuror məni də siyasi terrorda günahlandırmaq istəyirdi. Amma mən ona həqiqətən başa saldım, Ziya müəllim!
@@ -7329,7 +7207,7 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 
 **Murğuz** — Aha, belə de! Bəs onda camaatın ağzını onda niyə dağa dirəyiblər, axı? Sənin tanışın olub...
 
-@@ 251
+@@ 126
 **Qız** — 
 
 – Mən bir yazımda iş adamı kimi onu tənqid etmişəm. Bunu hamı bilir. Prokuror iddia edir ki, guya mənim onunla köhnə ədavətim olub. Bunlar hamısı çuş i fiksiya... yalan və böhtandır. Mən diktafona Rəsulovun dünən burada həngamə çıxarıb söyüş söydüyünü, adamları təhqir etdiyini lentə almışam. O, hamını söyürdü. Bizi də, hakimiyyəti də, müxalifəti də. Məncə bu çox yuxarı dairələrdə hazırlanmış bir cinayət planıdır. Onun ölümündə həm müxalifətin əli var, həm də iqtidarın.
@@ -7384,7 +7262,6 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 
 – Alibiləri olmasa bunu deməzlər yəqin.
 
-@@ 252
 **Kamal** — 
 
 – Əsasları budur ki, mən vaxtilə Pərvanəni istəmişəm.
@@ -7419,7 +7296,7 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 
 **Kamal** — Nə olsun ki?
 
-@@ 253
+@@ 127
 **Qız** — Onların hər ikisi canlıdır, axı, qoyun da, insan da...
 
 **Kamal** — Bəs sən adam əti yeyirsən?
@@ -7460,7 +7337,6 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Hacı Serkey** — yox, balam, siz nə danışırsınız? Nə məclis, nə məşvərət? Deyir, keçi can hayında, çoban piy axtarır. Mən bilən, indilərdə prokurorluqdan gəlib buraların şəklini-zadı çəkəcəklər. Hadisə neçə baş verib, məclisdə kimlər iştirak edib? Bunları aydınlaşdıracaqlar.
 
-@@ 254
 **Murğuz** — Məncə, ən çox şübhə doğuran şəxs Kamaldır. Axı, o qızı, o göyərçini, o pərvanəni, o bülbülü əvvəldən tanıyırmış. Onunla xoş ülfəti, ünsiyyəti, məhəbbəti olub. Əlbəttə, mən Kamalın canı olduğuna inanmıram. Çünki, Kamal nəhəngdir, ağıl dəryasıdır, müdriklik rəmzidir. Heyf, heyf o gözəldən, o nur parçasından, o işıq tufanından, o günəş zərrəsindən.
 
 **Kamal** — Yenə bayquş kimi başladın ha, Murğuz.
@@ -7479,7 +7355,7 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Hacı Serkey** — Gecə qonşu yeməkxananın qarovulçusu görüb ki, yoldan xeyli aralıda, bu «Dəhliz» dediyimiz yerin o yanındakı gölün sahilində nəsə yanır, gedib görür ki, xarici maşındır. Hay-küy salıb polis çağırır. Maşının içindən iki meyit çıxır. Daha doğrusu, bunlar artıq gülə dönmüş adamlardı. İndi nə maşını tanımaq olur, nə də meyitləri. Maşının nömrəsindən mə’lum olub ki, onun sahibi Ramil Rəsulovdur. Maraqlanıblar ki, onlar hadisədən qabaq harada, kiminlə imişlər? Qonşu yeməkxanada bildiriblər ki, dünən bizim qonaqlarımız olublar. Filan görkəmdə kişi, yanında da gənc qadın. Məni sübh tezdən prokurorluğa apardılar. And-aman etdim ki, mənim qətl hadisəsindən xəbərim yoxdur. Oradan
 
-@@ 255
+@@ 128
 ÇIXANDA GÖRDÜM Kİ, ARTIQ BURADAKILARIN hamısı İSTİNTAQA ÇAĞIRILIB.
 
 **Kamal** — NƏDƏNSƏ, TƏKÇƏ MURĞUZU ÇAĞIRMAMIŞ-DILAR.
@@ -7504,7 +7380,6 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Murğuz** — Pəy, pə\, DİLİMİZƏ Qurban OLDUM EY! QUZU KƏSİM DİLİMİZƏ! ŞƏRBƏTDİ, QƏLƏTDİ-QƏNFETDİ, şaqalatdı, MARMALATDI, YERƏTDİ DİLİMİZ! NƏ YAXŞI DİLİ-MİZƏ RÖVNƏQ VERƏN BİLE OĞULLARIMIZ, belə NOĞULLARI-MIZ, BELE nağıllarımız, BELE ağıllarımız VAR, AY TANRI?!
 
-@@ 256
 **Qız** — 
 
 – Niçevo ne ponyala. Mırqız Mırqız, niyə qışqırırsan axı? Çto sluçilos?
@@ -7561,7 +7436,7 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 – Yox ey, nə incimək? Dodağından bal tökülür, dodağına qurban olum, ayağına bir toz qonsa ayağına qurban olum! Hacı Serkey, mənim hesabıma bir məclis...
 
-@@ 257
+@@ 129
 **Hacı Serkey** — Murğuz, indilərdə silist, prokuror-zad gəlməlidir. Biabır olarıq.
 
 **Murğuz** — Zurnaçılar tərəfin adamı olsa, ar-xayın olun, məni qabağa verin. A kişi, bu millətin bütün başbilənləri bura cəm olub. Bu elin ən gözəl! xanımı, alıb canımı, yanıma gəlib. Dedim, qonaqlığı mən verirəm.
@@ -7596,7 +7471,6 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Murğuz** — Deyir, yetimdən soruşurlar: kimdir sənin düşmənin, cavab verir ki, mənə çörək verən... Hacı Serkey, o saz kimi, o sazın eimi kimi, o simin altındakı...
 
-@@ 258
 *(Birdən hamı diksinir.)* hamı: Parə... Bıy...
 
 *(Birdən Ramil və Pərvanə görünür. Hamı heyrətlə onlara baxır)*.
@@ -7633,7 +7507,7 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Ziya** — Axı bu neçə ola bilər, Rö’ya müəllim?
 
-@@ 259
+@@ 130
 **Rö’ya** — Təbiətdə o qədər hallyusinasiyalar olur ki, Ziya bəy... Cəmiyyət və təbiət anomalik hadisələrlə doludur.
 
 **Qız** — Bir yandan sevinir, bir yandan da kədərlənirəm. On ni polojitelnıy tip.
@@ -7666,7 +7540,6 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Ramil** — Dünən buradan çıxıb Pərvanə ilə menim bağ evimə getdik. Bağ buradan o qədər də uzaqda deyil. Maşını bayırda - qapının ağzında saxladım. Yəqin dünən görmüsüz, təptəzə xarici maşındı, sud rəngli. Səhər yuxudan durub görürem, maşın yoxdur. Hələ heç deyə bildirib şikayət etməmişəm. Bir-iki şübhəli adam vardı, onlara baş çəkib gəldim bura.
 
-@@ 260
 **Hacı Serkey** — 
 
 – Artıq bu 'işdən polisin də xəbəri var, prokurorun da.
@@ -7699,7 +7572,7 @@ Rö’ya:- Varam beynəlmiləlçiliklə, yoxsa dar tayfa düşüncəsi ilə nər
 
 *(Ramilin mobil telefonu zəng çalır. O, qulaq asır.)*
 
-@@ 261
+@@ 131
 **Ramil** — Polisdən tanışımdır. Deyir maşını oğurlayıblar. Nə bilim, maşın da yanıb, içindəkilər də... Elə biliblər ki, yanan bizik - Pərvanə ilə mən...
 
 **Pərvanə** — Aman Allah!..
@@ -7740,7 +7613,6 @@ Rö’ya: - Əşi, onu qov getsin... Ondan sizə işçi çıxmaz. görmürsən, 
 
 **Hacı Serkey** — Mən bu gün qovacağam onu... Qoy rədd olub getsin... Sonra gəlib yalvarar...
 
-@@ 262
 **Pərvanə** — Aman Allah!.. O çox əsəbi adamdır.
 
 Əgər bu deyilənləri eşitsə...
@@ -7785,7 +7657,7 @@ Rö’ya: - Əksinə, Şərq yetişdirir belələrini.
 
 **Hacı Serkey** — Nə içmək? O da mənim kimi şərabdan uzaq dolanandır.
 
-@@ 263
+@@ 132
 **Pərvanə** — Kamal, yalvarıram!
 
 **Qız** — O, ujas! O bizim hamımızı öldürəcək.
@@ -7824,7 +7696,6 @@ Rö’ya: - Əksinə, Şərq yetişdirir belələrini.
 
 **Pərvanə** — Onda elə birinci məni öldür, Kamal... Mən ölməliyəm, Kamal!.. Mən özüm özümdən, öz həyatımdan bezmişəm. Mən iyrənirəm özümdən... Bəlkə də sən düz hərəkət edirsən... Bəlkə də bu dünyaya bir həzz kimi baxanların aqibəti elə bu cür olmalıdır... Mən səni anlayıram, Kamal. Bizim öz ömrümüz, öz həyatımız, öz həqiqətimiz, öz haqqımız var. Bu da sənin tapındığın həqiqətdir. Bu da sənin haqqındır.
 
-@@ 264
 **Murğuz** — Sən xalqın vuran əli, düşünən beyni, danışan dili, çarpan ürəyi, yüyürən ayağı, eşqi, amalı, kamalı...
 
 **Hacı Serkey** *(Murğuza)* — Əşi, mumla! *(Kamala)* Kamal, onsuz da burada nə varsa, hamısına sən sahibsən. Axı, sənə nə olub? Balam, bu «Dəhliz» sənin deyil? Axı, nə olub sənə, de, biz də bilək...
@@ -7843,19 +7714,18 @@ Rö’ya: - Əksinə, Şərq yetişdirir belələrini.
 
 **Kamal** — Siz hamınız ölməli, gəbərməlisiniz! Sizin hamınızın alnının paslı gülləsi çatmır. İndi siz sahib» olacaqsız o güllələrə! Bax, onda sakitləşəcək, dincələcəksiniz. Elə mən də sakitləşəcəyəm. Buraya - bu «Dəhliz»ə, bu pozğunluq, bu fəlakət dəhlizinə sizi gətirən, cəlb edən nədir? Siz öz ömrünüzü eyş-işrətdə, kef-damaqda keçirmək istəyirsiniz eləmi? Olsun! Qoy olsun! Bəs hər gün buraya, bu lə’nətə gəlmiş «Dəhliz»ə gətirilən o qızlar, o gəlinlər. Bizim ana-bacılar... Nədir onların günahı? Siz onların bir tikə çörəyə olan ehtiyacından sui-istifadə edib öz cibinizi doldurmaqla məşğulsuz. Mən baxıb görürəm ki, indi hərə bir cür əxlaqsızlıq edir. Bəli, mən döyüşdə güllə yarası almışam, kontuziyalıyam. Bəs siz? Siz hamınız bu vətəni, bu məmləkəti burada parçalamaq-o qoyunlar kimi soyub didmək
 
-@@ 265
+@@ 133
 *Pərdə*
 
 SON istəyirsiniz? Sizinçün elə o dilsiz-ağızsız adamlar da dilsiz-ağızsız qoyunlardır. Siz burada yeyir-içir, oxuyur, oynayır, əylənir, atılıb-düşür, vətən haqqında, vətəndaşlıq haqqında bayağı sözlər deyir, vətənin çörəyini yeyib onun namusuna toxunursunuz! Burada bu dəhlizdə bizim çox qeyrətli kişilərimiz ələ salınıb, çox qızların namusuna toxunulub, çox gəlinlər təhqir olunub. Vaxtilə mənim yolunda ölümə getməyə hazır olduğum Pərvanə indi bu dəhlizin qurbanına çevrilib. Mənim döyüş dostlarım az qala küçələrdə dilənir, dərman pulu tapa bilmir, amma siz... siz... bu «Dəhliz»-də tox pişiklər kimi xumarlanırsınız. ölüm saatınız çatıb, əcəl yetişib! İndi hamınız gəbərəcək-siniz. Hamınız! Mən neçə vaxtdır dözürdüm, daha səbrim tükənib, dözə bilmirəm. Xainlər! Əllər yuxarı!
 
 *(Hamı ayağa durur)*
 
-@@ 266
 # Ayı təbəssümü
 
 *(İki hissəli dram)*
 
-@@ 267
+@@ 134
 #### İştirak edirlər
 
 *Zamanov*
@@ -7894,7 +7764,6 @@ SON istəyirsiniz? Sizinçün elə o dilsiz-ağızsız adamlar da dilsiz-ağızs
 
 **Leyla** — Biz buraya nə üçün gəlmişik? İstirahətə! Elə deyilmi?..
 
-@@ 268
 **Zamanov** — Elədir...
 
 **Leyla** — Biz indi təbiətin qoynundayıq. Cəmiy-yat-filan... Bir neçə günlüyə iş-gücü unut... Görürəm ki, fikrin yenə öz qəhrəmanlarının yanındadır.
@@ -7927,7 +7796,7 @@ SON istəyirsiniz? Sizinçün elə o dilsiz-ağızsız adamlar da dilsiz-ağızs
 
 **Leyla** — Kimi? Kimi deyəsiyəm ki?.. O filosofu deyirəm də... Qonşumuzu. O günləri küçədə üz-üzə gəlmişik. Gözlərini deyə-deyə soruşur ki, xanım, deyə-sən, biz haradansa tanışıq. Uğunub getdim. Deyirəm ki, biz bir binada yaşayırıq, özü də iyirmi ilin qonşusuyuq, bəyəm tanımırsınız məni?.. Ağzını büzüb getdi. Yəqin elə bildi ki, onu ələ salıb dolayıram.
 
-@@ 269
+@@ 135
 **Zamanov** *(gülür)* — Hə, bir az qəribəlikləri var onun. Nə olsun ki, o da elə adamdır...
 
 **Leyla** — Nə olsun ki?.. O günləri televizorda çıxış edir, deyir ki, mən öz ideyalar aləminin ağuşunda yaşayıram... İndi sən də... Deyəsən, öz “qəhrəmanlarının” arasında yaşayırsan...
@@ -7954,7 +7823,6 @@ SON istəyirsiniz? Sizinçün elə o dilsiz-ağızsız adamlar da dilsiz-ağızs
 
 **Zamanov** — Yaman hücuma keçmisən, arvad! Xeyir ola? Bəlkə nəsə təzə söz-söhbət eşitmisən?..
 
-@@ 270
 **Leyla** — 
 
 – Xeyr... Heç bir söz-söhbət yoxdur... Sadəcə olaraq, mən istəyirəm ki, sən heç olmasa burada işdən ayrılasan, dincələsən, istirahət edəsən... Barı həkimlərin məsləhətinə qulaq as... Sağlamlığın əldən gedir. Əsəblərin tamam pozulub...
@@ -8001,7 +7869,7 @@ SON istəyirsiniz? Sizinçün elə o dilsiz-ağızsız adamlar da dilsiz-ağızs
 
 **Leyla** — Bilmirəm sən hansı intuisiyadan danışırsan... Təkcə onu bilirəm ki, fikrin başqa yerdəDİR...
 
-@@ 271
+@@ 136
 Dalğınsan... Bayaqdan göz qoyuram, niss edirəm ki, dağı arana, aranı dağa köçürürsən... Nədir, dəryada gəmilərin batıb?.. Kiməsə borcun var? Ya bəlkə kimdənsə borcunu ala bilmirsən?.. Sən istirahət etməlisən! Bildin?..
 
 **Zamanov** — Möhtərəm Leyla xanım, dediklərinin nin hamısını səmimiyyətlə qəbul edirəm... Amma mən neyləyim ki, sənin dediyin o “qəhrəmanlarımın” hamısı məni qarabaqara izləyirlər...
@@ -8032,7 +7900,6 @@ Bu əclaf haradan gəlib çıxdı mənim qarşıma?.. Düzdür, biz onu çox axt
 
 **Leyla** — Sən Allah, bu meşədə, bu dağın başında oğru-quldur axtarışını boşla getsin. Qoy istirahətimizi edək... Hara gedirsənsə özün özünə problem yaradırsan.
 
-@@ 272
 **Zamanov** — Leyla, axı, mən neyləməliyəm? İşləməyim?
 
 **Leyla** — Bura sənə iş yeridir bəyəm?
@@ -8065,7 +7932,7 @@ Bu əclaf haradan gəlib çıxdı mənim qarşıma?.. Düzdür, biz onu çox axt
 
 **Leyla** — Sonra?.. Hə de... Bəs sonra nə edim?..
 
-@@ 273
+@@ 137
 **Zamanov** — Deyilənlərə qulaq as... Eşidirsən, ceyran?..
 
 **Leyla** — Ceyran təhlükə qarşısındadır. Bu meşədə çoxlu yırtıcılar var...
@@ -8094,7 +7961,6 @@ Bu əclaf haradan gəlib çıxdı mənim qarşıma?.. Düzdür, biz onu çox axt
 
 **Leyla** — Ya istirahətimizi edək, ya da çıxıb gedək. Bu meşədə sənə kim arxa duracaq?.. Allah bilir. bəlkə də o, yenə silahlıdır. Sən necə? Bilirəm ki, əliyalınsan... ZAMANOV: - Eybi yoxdur, silahsız da ötüşərik... Yaxşı, gəl ötürüm səni...
 
-@@ 274
 **Leyla** — Məni ötürmək lazım deyil. İkimiz də gedəcəyik...
 
 **Zamanov** — Gedək... E’tirazım yoxdur. Amma mən onu gözdən qoya bilmərəm... Aradan çıxa bilər.
@@ -8125,7 +7991,7 @@ Bu əclaf haradan gəlib çıxdı mənim qarşıma?.. Düzdür, biz onu çox axt
 
 **İlahə** — Eləsə sən çıx get. Mən hələ qalıb istirahət edəcəyəm. Buralar çox xoşuma gəlir mənim. Yaşıllıq, sakitlik, gözəllik... Şəhərin səs-küyü bezdirib məni. Qınayan olmasa ömrümün sonunacan burada yaşayaram... Doğru sözümdür, Yılmaz... Sən çıx get, mənim hələ getmək fikrim yoxdur.
 
-@@ 275
+@@ 138
 **Yılmaz** — İkimiz də tələdəyk, İlahə... İlişmişik...
 
 **İlahə** — Nə tələ? Mənimlə kimin nə işi?..
@@ -8156,7 +8022,6 @@ Yılmaz: - Yaxşı ki, bu dərələrin arasında mobil telefon heç yeri tutmur.
 
 Yılmaz : - Yox, məsələ sənlik deyil... Mən öz şəxsi düşmənimlə üz-üzə gəlmişəm. İndi nə etməliyəm?.. Əllərimi qaldırıb təslim olmalıyam?
 
-@@ 276
 **İlahə** — 
 
 – Kim sənə deyir ki, əllərini qaldırasan?... “Şəxsi düşmən”... O, nə düşmənçilikdi, o nə ədavətdi elə?.. Bəlkə elə dava-dalaşsız o polkovnik üzbəüz oturub məsələni aydınlaşdırasan?...
@@ -8201,7 +8066,7 @@ Yılmaz:
 
 – Nə ölüm? Nə qan?.. Sən məni hara gətirmisən?.. Sən nə danışırsan?.. Sən nə işlə məşğulsan?.. Ümumiyətlə, sən kimsən, nəçisən, Yılmaz?.. Başa sal məni?.. Aman Allah, mən kiminlə oturub-dururam?.. İlahə, gör bir nə günlərə qalmısan?.. Gör
 
-@@ 277
+@@ 139
 274 sən kiminlə tanış olmusan?.. *(Ağlamsınır)*. Cavab ver: sən kimsən?..
 
 **Yılmaz** — Mən?.. Mən kiməm?.. Mən - Yılmaz... Mən axtarışda olan... Mən şərə-böhtana düşmüş adamam. Mən nə oğruyam, nə də quldur. Məni qovaqova namərd ediblər...
@@ -8238,7 +8103,6 @@ Yılmaz:
 
 **İlahə** — Yılmaz... Mən səni çadırda gözləyirəm. Sənsə özünü təmkinli apar.
 
-@@ 278
 *(İlahə hirslə çıxıb gedir)*.
 
 Yılmaz: - Get, deyirəm sənə! Eşidirsənmi?.. *(Öz-özünə)*. Axmaq qız!.. Sən indi mənim üçün buxova çevrilmisən.
@@ -8273,7 +8137,7 @@ Yılmaz *(gülür)*: - hımm-m. Adımı unutmamısan. Sənin sözündən belə �
 
 Yılmaz: - Səhv etmirəmsə, sən burada tək deyilsən. Qadınların burada olması bizə artıq-əskik hərəkət etməyə imkan verməz. Söhbətimiz qalsın sonraya... ZAMANOV: - Sən hansı hərəkətləri nəzərdə tutursan?..
 
-@@ 279
+@@ 140
 **Yılmaz** — Elə sənin nəzərdə tutduğunu, Zamanov ZAMANOV: - Mən Ezop dilində danışmağı sevmirəm... Konkretliyi xoşlayıram.
 
 **Yılmaz** — Elə mən də sən deyənləri başa düşmürəm.
@@ -8316,7 +8180,6 @@ Yılmaz: - Mənimlə işin olmasın... Başa düşürsən?..
 
 **Zamanov** *(Yılmazla üz-üzə dayanır)* — Bura bax, yaxşısı budur, ağlını başına yığ.
 
-@@ 280
 Yılmaz: - Ağlım başımdadır, polkovnik! Sənin sözündən belə çıxır ki, özüm qolumu qandallayıb toy toğlusu kimi sənin qabağına düşməliyəm, hə?.. Öz boynumu özüm kəndirə salmalıyam, eləmi? Nə üçün?..
 
 **Zamanov** — Bilirsən nə üçün? Sən narkotika alveri ilə məşğulsan. Bilirsən bu nə deməkdir?.. Bəlkə bunun da nə olduğunu bilmirsən? Bəlkə adamları ölümə, cinayətə təhrik etdiyindən də xəbərin yoxdur? Sənin kimilərin ucbatından insanlar şikəst olur, beyinlər dumanlanır, mə’nəviyət pozulur, ailələr dağılır, əxlaqsızlıq tüğyan edir...
@@ -8341,7 +8204,7 @@ Yılmaz: - Biz ümumi dil tapıb, siyasətçilər demiş, konsensusa gələ bil�
 
 **Zamanov** — Nə mə’nada?..
 
-@@ 281
+@@ 141
 **Yılmaz** — Elə hər mə’nada... İmkanları götür-qoy edib müəyyən bir qənaət...
 
 **Zamanov** — Bu, sonranın söhbətdir, Yılmaz.
@@ -8376,7 +8239,6 @@ Yılmaz: - Mən öz təklifimi qısaca deyirəm: elə bu dəqiqə hər ikimiz ş
 
 **Yılmaz** — Sənin dediklərindən belə çıxır ki, təklifim rədd olunur.
 
-@@ 282
 **Zamanov** — Mən başa düşmürəm: sən qarşındakı adamı nə hesab edirsən?.. Həm də düz-əməlli tanımadığın bir adamı...
 
 **Yılmaz** — Zamanov, deyəcəyim söz üçün əvvəl-cədən üzr istəyirəm: yəqin ki, bizim heç birimiz bakirə deyilik.
@@ -8391,7 +8253,7 @@ Yılmaz: - Mən öz təklifimi qısaca deyirəm: elə bu dəqiqə hər ikimiz ş
 
 **Zamanov** — Sənə hesabat vermək mənim borcum deyil. Amma hər nəyə desən and içə bilərəm ki, mən hə-yatım boyu heç kəsdən bir qəpik də olsun rüşvət almamışam. Bəli, mən həmişə maaşa qol çəkmişəm. Yaxşı bilirəm ki, işlədiyim idarənin özündə belə, bə’ziləri mənə əcaib adam kimi yanaşır. Amma mən belə şeyləri əynimə almıram. Görünür, elə buna görədir ki, mənimlə eyni vaxtda xidmətə başlayanların bə’zisi çoxdan öz paqonlarından məhrum olub, bir çoxu isə həbsxanalara atılıb. Mən heç vaxt öz nəfsimin qulu olmamışam. Mən özümün sadə həyatımdan həzz alı-ram. Rüşvət insanı gözükölgəli edir. Mənsə adamların gözünə həmişə dik baxmaq arzusunda olmuşam. Mənim əbədi şüarım belədir: insanın nəfsi var - dövlətindən az olmalıdır.
 
-@@ 283
+@@ 142
 **Yılmaz** — Zamanov, onda neçə edək? Pul almırsan, ürəyində də rəhm hissi yoxdur...
 
 **Zamanov** — Günahsız adamları öz qanımla-canımla qorumağa hazıram. Amma günahkarlar öz cəza-sını çəkməlidir!.. Axı, bir də kiməsə verilən cəza təkcə həmin adamın özü üçün deyil...
@@ -8424,7 +8286,6 @@ Yılmaz: - Mən öz təklifimi qısaca deyirəm: elə bu dəqiqə hər ikimiz ş
 
 **Zamanov** *(gülür)* — Qələbə sonda gülənindir...
 
-@@ 284
 **Yılmaz** — Sən hansı qələbədən danışırsan, Zamanov? Hələ tezdir qələbədən-məğlubiyyətdən danışmaq. Hələ sənin sevinməyin tezdir, polkovnik!..
 
 **Zamanov** — Sən haradan bilirsən ki, mən sevinirəm?..
@@ -8457,7 +8318,7 @@ Yılmaz: - Kimin istirahəti?
 
 **Zamanov** — Həm sənin, həm də mənim...
 
-@@ 285
+@@ 143
 Yılmaz: - Mən həyatımda bəlkə də ilk dəfədir ki, istirahət etməyə hazırlaşıram.
 
 **Zamanov** — Elə mən də...
@@ -8494,7 +8355,6 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 **Zamanov** — “Həyatın qanunları”... Xeyr, həyatın heç bir qanunu-filanı yoxdur. O qanunları biz özümüz yazırıq! Ele özümüz də pozuruq, Yılmaz!.. Amma nədənsə həmişə günahlarımızın səbəbkarını kənarda, özü də mücərrəd şeylərdə axtarırıq. “Həyatın qanunları”...
 
-@@ 286
 **Yılmaz** — Yaxşı, həyatın qanunları olmasın, olsun dövlətin qanunları. Lap elə sən deyən kimi, adamların yazıb-pozduğu qanunlar olsun. Nə fərqi var ki?
 
 **Zamanov** — Mən söz güləşdirmək istəməzdim...
@@ -8529,7 +8389,7 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 **Kişi** — Necə yəni haranın? Camaat ekrandan səsimə qulaq asıb, üzümü görüb...
 
-@@ 287
+@@ 144
 **Qadın** — İki -üç dəfə televizorda görünmüsən, elə bilirsən bütün dünya səni tanıyır... Deyirəm axı, son vaxtlar yerişin-duruşun da dəyişib.
 
 **Kişi** — Xalq sənətə həmişə yüksək qiymət verir.
@@ -8554,7 +8414,6 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 **Qadın** — Çünki o çadırlar bu gün quraşdırılıb.
 
-@@ 288
 **Kişi** — Ola bilər... Sifətlər yadımda düz-əməlli qalır ki?.. Camaat gözünü zilləyib üzümə tamaşa edir. Gərək qara eynək taxam...
 
 **Qadın** — Nə üçün?..
@@ -8593,7 +8452,7 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 *(ZAMANOV və YILMAZ gəlir. Kişi onlara yaxınlaşaraq tə’zim edir)*.
 
-@@ 289
+@@ 145
 **Kişi** — Salam-əleyküm... Necəsiz?.. İşləriniz necədir?.. Xoşunuza gəlir bizim bu dağlar, dərələr, bulaqlar?.. İstirahətiniz necə keçir?.. Ev -eşik üçün darıxmırsız ki?.. Balalar necədir?.. Səhhətiniz, durumunuz yerindəmi?..
 
 **Zamanov** *(diqqətlə kişini süzüb gülümsəyir)* — Salam. Suallarınızın hamısına birdəfəlik cavab verim, yoxsa her suala ayrı-ayrılıqda cavablandırım?..
@@ -8624,7 +8483,6 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 **Yılmaz** — Eləsə xahiş edirəm, mənə mane olma! Mən ağır bir heyət yolu keçmişəm, yetimliklə böyümüşəm, dəfələrlə ölümlə üz-üzə, göz-gözə gəlmişəm... Ölüb dirilmişəm. İnnən sonra sakit bir ömür yaşamağa hazırlaşıram. İstəyirəm ki, keçmişdən, öz keçmişimdən uzaqlaşım, adam həyatına qayıdım. İstəyirəm ki, ailə quram, övlad böyüdüm, qulağı dinc yaşayım. Mənim planlarımı pozmaq istəyirsən, ZAMANOV Məni cinayətə sövq edirsən... ZAMANOV *(gülür)*: -Cinayətə?!.
 
-@@ 290
 **Yılmaz** — Bəli, cinayətə... Vaxtilə mənim gənclik səhvlərim olub... E’tiraf edirəm...
 
 **Zamanov** — Səhvlərin olub?.. Sən cinayəti səhvlə qarışdırırsan?.. Sən narkotika alveri ilə məşqul olmağı adi bir səhv adlandırırsan? Ailə qurmaq istəyirsən, eləmi? Heç fikirləşmirsən ki, sənin əməlinə görə nə qədər ailə dağılıb?.. Övlad-uşaq sahibi olmaq istəyirsən, hə?.. Heç bilirsən ki, sənin biznesin neçə adamın həyatına son qoyub? Sən düz yola qayıtmaq istəyirsən?.. İndiyəcən düşünmüsən ki, neçə adamı öz yolundan çıxarmısan? Sən gətirdiyin fəlakətlər, ölümlər barədə fikirləşmisənmi?..
@@ -8639,7 +8497,7 @@ Yılmaz: - Bilirəm, polkovnik. Yəqin ki, sən artıq mənim barəmdə lazımi 
 
 **Yılmaz** — Maşın yolu da ki, nəzarətdə... Hə, bəs bunu niyə demirsən?..
 
-@@ 291
+@@ 146
 **Zamanov** — Yılmaz, mən artıq sənə özümün bütün təkliflərimi demişəm...
 
 **Yılmaz** *(geri çəkilir)* — Mən isə sənə hələ öz təkliflərimin hamısını deməmişəm.
@@ -8668,7 +8526,6 @@ Yılmaz: - Bilirəm, polkovnik. Yəqin ki, sən artıq mənim barəmdə lazımi 
 
 **İlahə** — Siz nə edirsiniz?!.
 
-@@ 292
 **Leyla** — Aman Allah!.. Axı, nə olub sizə?!.
 
 **Yılmaz** — İlahə, tapançanı götür ərdən!..
@@ -8699,7 +8556,7 @@ Yılmaz: - Bilirəm, polkovnik. Yəqin ki, sən artıq mənim barəmdə lazımi 
 
 **Leyla** — Dayanın!..
 
-@@ 293
+@@ 147
 **İlahə** — Yılmaz, atma!..
 
 **Zamanov** — Leyla, sən nə edirsən?!.
@@ -8724,7 +8581,6 @@ Yılmaz: - Zamanov, qan tökmədən çıxıb getmək istəyirəm. Mane olma mən
 
 *(Səs-kuy. Hamı ətrafa boylanır. Yılmaz addım səslərini eşidib tez-tələsik tapançanı kəmərin altına keçirib gizlədir. Leyla və İlahə bir-birlərinə sığınırlar. Zamanov təəccüblə Yılmaza baxır. KİŞİ öz QADIN yüyürə-yüyürə gəlirlər: hövlank və həyəcanlıdırlar. Onlar daha çox sadəlövh uşaqları xatırladırlar)*.
 
-@@ 294
 **Zamanov** — Nə olub? Bu, nə səs-küydür?.. Bir hadisə-zad baş verməyib ki?
 
 **Kişi** — Meşədə ayı var!..
@@ -8753,7 +8609,7 @@ Yılmaz *(Kişiyə)*: - Elə sən də ayıya oxşayırsan. Rədd olun buradan!..
 
 *Pərdə*
 
-@@ 295
+@@ 148
 ### İkinci hissə
 
 (Yenə həmin məkan. Musiqi. KİŞİ və QADIN görünür. Onlar uşaq kimi bir-birlərini qovur, sanki gizlən-qaç oynayırlar. Onlar gedəndən sonra LEYLA və İLAHƏ əks tərəfdən çıxıb üz-üzə gəlir, nifrətlə bir-birlərini süzüb ayrı-ayrı istiqamətlərə üz tuturlar.
@@ -8782,7 +8638,6 @@ ZAMANOVLA YILMAZ gəlir. Onlar ətrafa boylanır, sanki kimisə gözləyirlər. 
 
 **Yılmaz** — Bəs nədir, nədədir xilas yolu?...
 
-@@ 296
 **Zamanov** — Kimin üçün?
 
 **Yılmaz** — Elə hər ikimizi nəzərdə tuturam.
@@ -8821,7 +8676,7 @@ Bəyəm sən bilmirsən bunları?.. Əgər bilmirsənsə o idarədə nə üçün
 
 Bildin! Yox?!.. Elə isə cavab ver mənim sualıma: şəhərin mərkəzində ucalan o qəsrlərin, təzə göydələnlərin sahibləri kimdir? Bəlkə o xanimanlar halal pulla, maaşla tikilib? Bəlkə qiyməti ilə bir kəndi, bir qəsəbəni satın almaq mümkün olan o zirehli maşınlar halal zəhmətlə alınıb?.. Bəlkə günü eyş-işrətdə, kef-damaqda keçən əyyaşların alın təri ilə yığılıb o milyonlar? ZAMANOV: deyirsən ki, cinayət cəzasız qala bilməz. Qoy olsun! Bəs niyə əsl cinayətkarlar cəzasız gəzir?.. Niyə susursan? ZAMANOV: - Mən diqtətlə səni dinləyirəm.
 
-@@ 297
+@@ 149
 Bəlkə də dediklərində həqiqət var. Amma mən sənə bir daha tam səmimiyətlə deyirəm: vicdanım qarşısında alnım açıqdır. Heç kəs məni nəyə görəsə suçlandıra bilməz. Əgər söhbət məndən gedirsə bir daha eşit və bil: mənə həyatım boyu heç kəs qəyyumluq etməyib. Mən ağır, çətin bir həyat yolu keçmişəm.
 
 **Yılmaz** — Elə mən də...
@@ -8856,7 +8711,6 @@ Bəlkə də dediklərində həqiqət var. Amma mən sənə bir daha tam səmimiy
 
 **Zamanov** *(gülür)* — Axı, biz həqiqətən görüşmüşük. Amma o vaxt sən aradan çıxdın... Güllə ilə vurdun bizim əməkdaşı... Yoxsa unutmusan?
 
-@@ 298
 **Yılmaz** — Yox, sanki çoxdan, lap çoxdan olub bu görüş...
 
 **Zamanov** — Ola bilər... Ola bilər... Bəlkə də elə uşaq vaxtı görüşmüşük. Axı, o zamanlar xüsusi məktəblərdə, yetimxanalarda təhsil alan uşaqları bir yerə toplayıb tədbir keçirmək dəb idi. Mənim yaxşı əl qabiliyyətim vardı. İdman uğurlarım da az deyildi.
@@ -8883,7 +8737,7 @@ Bəlkə də dediklərində həqiqət var. Amma mən sənə bir daha tam səmimiy
 
 **Yılmaz** — Allah bilir... Mən öz keçmişim bərədə çox az şey bilirəm. Ata-anamı xatırlamıram. Mənə hərdən elə gəlir ki, ümumiyyətlə ata-anam olmayıb, o kol kimi, o ağac kimi torpaqdan öz-özünə çıxmışam. Bəs sən neçə, Zamanov, valideynlərini xatırlayırsanmı?..
 
-@@ 299
+@@ 150
 **Zamanov** — Onlar yadımda yuxu kimi qalıb... Hə, bəs ailənizin ikinci uşağı kim olub - oğlan, yoxsa qız?..
 
 **Yılmaz** — Mənim böyük qardaşım olub... Mən ondan iki yaş kiçik olmuşam... Eh, yaralarımı qoparma, Zamanov... *(Pauza)*. Üzümə niyə elə baxırsan?.. İkimiz də yetimxanada böyümüşük... Yetimi yetim anlayar. Mən öz çəkdiyim müsibətləri nec düşmənimə də arzulamıram.
@@ -8916,7 +8770,6 @@ Bəlkə də dediklərində həqiqət var. Amma mən sənə bir daha tam səmimiy
 
 *(Zamanov Yılmazı qucaqlayır. Görünür, Yılmaz onun “fənd” işlətmək arzusuna düşdüyünü zənn edib əli ilə belindəki tapançanı bərk-bərk sıxır. Zamanov onu uşaq kimi atıb-tutur, hönkürüb ağlayır. Sonra Yılmaz geri-geri addımlayıb» Zamanova baxır, qollarını açıb irəli çumur. Onlar qucaqlaşıb uşaq kimi ağlayırlar)*.
 
-@@ 300
 Yılmaz:
 
 – Doğrudanmı bu, sənsən?.. Bu, yuxu dedi ki?.. Ax-x-x!.. Mənim qardaşım!.. Of, əclaf tə-le!.. Bu nə oyundur belə!.. Mən dəli olmamışam ki?..
@@ -8949,7 +8802,7 @@ Yılmaz:
 
 – Elə ona baxmaq istəyirdim... Sən məndən iki yaş kiçiksən. Yadımdadır, ki, sən lap görpa olanda beşikdən yerə yıxılmışdın. Sinən yerdəki ütüyə dəyib parçalanmışdı. MƏN DUMANLI ŞƏKİLDƏ xatırlayıram Kİ, ATA-ANAM NƏKİM ÇAĞIRDI, SƏNİN SİNƏNƏ TİKİŞ qoydular. O VAXT MƏN QIŞQIR-BAĞIR SALIB hara QOPARMIŞDIM. ELƏ BİLİRDİM Kİ, SƏN ÖLMÜSƏN...
 
-@@ 301
+@@ 151
 **Yılmaz** — ELƏ GƏRƏK O VAXT ƏLƏDİM...
 
 **Zamanov** — NƏ ÜÇÜN?..
@@ -8974,7 +8827,6 @@ Yılmaz:
 
 **Zamanov** — MƏNİM ÜÇÜN?.. NİYƏ MƏHZ MƏN?.. CİNAYƏTKARI QANUN MÜƏYYƏNLƏŞDİRİR. SƏN İSƏ UZUN MÜDƏTDİR Kİ, AXTARIŞDASAN.
 
-@@ 302
 Yılmaz: - Eh-h-h... Zamanov, Zamanov... *(Gülür)*. Sən istəyirsən ki, mən yenidən aradan çıxım? Bir də belə hadisə baş versə, sən məni heç vaxt tapa bilməyəcəksən!
 
 **Zamanov** *(gülür)* — Yox, ta belə şey ola bilməz! Mən buna imkan verməyəcəyəm... Səni heç yere buraxan deyiləm.
@@ -9007,7 +8859,7 @@ Yılmaz: - Küçədən götürmüsən?..
 
 **Zamanov** — Bəli, küçədən... Axı, onun tərbiyəsi ilə məşqul olan olmasa o küçə uşaqı ola bilər... Gələcəyin cinayətkarları çox vaxt küçədə yetişir...
 
-@@ 303
+@@ 152
 **Yılmaz** — Mənim kimi... Bölgə də səhv edirəm... Ayrı cür də ola bilərdi. Biz qardaşıq. Amma sən qətiyən mənə oxşamırsan. Təmkinli, ağıllı, iradəli... Sən heç öz paqon yoldaşlarına da bənzəmirsən. Onların çoxu cinayətkardan da betərdir.
 
 **Zamanov** — Səhv edirsən... Onların arasında ölümün gözünə dik baxan uşaqlar var. Elə sənin yaraladığın o polis nəfəri... O canlara dəyən oğlandır... Yılmaz: - O, sağ qaldı?..
@@ -9032,7 +8884,6 @@ Yılmaz: - Elə sənin nəzərdə tutduğun şeyi...
 
 **Yılmaz** — Mən heç də iradəsiz adam deyiləm. Elə buraya da xilas olmaq üçün gəlmişəm. İstəyirəm ki, bu dağların qoynunda, bu saf təbiətin qucağında özüm də təmizlənim. Təvbə edim, günahlarımı ZAMANOV: - Bu qədər işlərdən sonra?..
 
-@@ 304
 Yılmaz: - Bəli, bu qədər həngamələrdən sonra.
 
 Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir günü dərk etdim ki, bu ömrü mə’nasız yerə xərcləyib qurtarıram. Sən demə, mənə nə pul lazım imiş, nə sərvət, nə də o cür "dostlar"...
@@ -9065,7 +8916,7 @@ Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir gü
 
 **Kişi** — Qoy televiziyadan gəlib məni burada - bu meşədə, təbiətin qoynunda çəksinlər. Qoy milyonlarla azarkeş görsün ki, onların kumiri meşəyə çəkilib.
 
-@@ 305
+@@ 153
 **Qadın** — Boy, mən beş-on gündən artıq qala bilmərəm bu meşədə. Gecələr adamı vahimə basır burada.
 
 **Kişi** — Sən nə danışırsan?.. Hələ ən azı bir ay buradayıq.
@@ -9108,7 +8959,6 @@ Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir gü
 
 **Qadın** — Yox, yox...
 
-@@ 306
 **Kişi** — Təbiətin qoynu, saf hava... Bulaq suyu...
 
 İki sevən ürək... İnanmıram ki, bundan sonra sən ana olmayasan.
@@ -9149,7 +8999,7 @@ Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir gü
 
 **İlahə** — Heç.. Ər-arvadın bir-birinə mehribanlıq göstərməsi nadir şeydir.
 
-@@ 307
+@@ 154
 **Leyla** — Bəs bayaqkı kişi sizin əriniz deyil?..
 
 **İlahə** — Eh... Nə sorğu-suala tutmusan məni?..
@@ -9198,7 +9048,6 @@ Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir gü
 
 **Leyla** — Adamın inanmağı gəlmir...
 
-@@ 308
 **Zamanov** — Nəyə?
 
 **Leyla** — Bütün bunlara... Senin dediklərinə...
@@ -9229,7 +9078,7 @@ Mən ömür boyu vuruşdum, döyüşdüm, aldım, satdım və günlərin bir gü
 
 **Yılmaz** — Onsuz da bu dünya özü boyda bir bazardır. Elə bizim söhbətimiz də o bazarda gedir.
 
-@@ 309
+@@ 155
 **İlahə** — Yılmaz, yaxşı də. Biz sevindik ki, siz uzun ayrılıqdan sonra bir-birinizi tapıb...
 
 **Yılmaz** — Bunun məsələyə dəxli yoxdur. Mənim qardaşım bu gün cinayətkar yaxalayıb. Elə deyilmi, Zamanov?..
@@ -9266,7 +9115,6 @@ Yılmaz *(gülür)*: - Arxayın olun... Gedin gəzişin.
 
 **Zamanov** — Qəribədir. Çox qəribədir...
 
-@@ 310
 Yılmaz: - Əlbəttə. Ən qəribə olanı isə budur ki, iki doğma qardaş bir-biri ilə dil tapa bilmir.
 
 **Zamanov** — Yox, mən başqa şey haqqında düşünürəm...
@@ -9293,7 +9141,7 @@ Yılmaz: - Razıyam. Sənin qardaşının özü pri-mitivdir. Axı, mən oxumuş
 
 **Yılmaz** — Sən qanun keşikçisi, mən hər cür qa-nun-qaydaya tüpürən bir canı. Sən cəmiyyətin nüfuzlu bir adamı, mən cəmiyyətin qəbul etmədiyi həşarat. Sən yaşayan: cinayətkar. Əlbəttə, haqq da - Sənin tərəfindədir, qanun da, konstitusiya da. ZAMANOV: - Sənin monoloquna heç bir ehtiyac yoxdur.
 
-@@ 311
+@@ 156
 **Yılmaz** — Elə isə, əziz qardaş. gəl sonacan səmimi olaq.
 
 **Zamanov** — Mən kifayət qədər səmimi adamam.
@@ -9316,7 +9164,6 @@ Yılmaz: - Razıyam. Sənin qardaşının özü pri-mitivdir. Axı, mən oxumuş
 
 **Yılmaz** — Edirdim, bəli!.. Mən ki, sənə dedim: əlimdəki milyonların bir qismini öz həris “dostlarıma”, qalanını da sənin həmkarlarına - paqon dostlarına paylayıb bu dağlara çəkilmişəm. Mən bilirəm ki, əl açsam yenə də sözümü tutan adamlar tapılar. Sənə qəribə gəlir eləmi?.. Fikirləşirsən ki, tövbə etməyə gəlmiş, var-yoxundan imtina etmiş bu gic nə danışır belə?.. Düşünürsən ki, tövbə hara, ayaqa çəkilmiş silah hara, eləmi?.. Düz fikirləşirsən, Zamanov!.. Mən öz keçmişimdən hələ tam ayrılmamışam. Elə bu son günlərdə həmişə fikirləşmişəm ki, mənə yenə kimsə ilişəcək. Məni yenə kimlərsə qaçaq salacaq. Vallah, mən qalan ömrümü sakit, Hürküsüz yaşamaq istəyirəm. İnan mənə!.. Sən and-aman edirsən ki, ömründə haram tikə yeməmisən. İnanıram sənə! Sən də mənə inan! Bilmirəm sən buraya nə məqsədlə gəlmisən, amma inan ki, mən tövbəyə gəlmişəm bura, bu müqəddəs dağın qoynuna. Bu cür həyata-təmizliyə meyl bəlkə elə bizim genimizdən gəlir. Axı, biz namuslu, vicdanlı insanların övladıyıq. Kökümüzdəki, genimizdəki təmizlik nə vaxtsa vurub üzə çıxmalı idi - birimizdə tez, birimizdə heç... *(Pauza)*. Gəl sən mənə qanun dərsi-zad keçmə!.. Mənim ürəyimin öz qanunları var. O qanunlar sizin yazıb-pozduğunuz məcəllələrdən daha düzgün, daha ədalətlidir.
 
-@@ 312
 **Zamanov** — Mən sənin ürəyinə də inanıram, oradakı “qanunların” ədalətli olmağına da. Amma gəl sən də mənə inan: hər kəs öz əməli üçün Allah və qanun qarşısında cavab verməlidir...
 
 **Yılmaz** — Səndən bir daha xahiş edirəm: mənimlə kitab dilində danışma, adam dilində danış...
@@ -9325,7 +9172,7 @@ Yılmaz: - Razıyam. Sənin qardaşının özü pri-mitivdir. Axı, mən oxumuş
 
 **Yılmaz** — Yox ey, dəqiqədəbir mənim gözümə soxma o qondarma qanunları! Bildin?.. Mən bu yaşımacan bu iyrənc dünyada “qanun-qayda” libasında o qədər yalanlarla üzləşmişəm ki, ta bu barədə söhbət eşidəndə allergiyam tutur. Mən indi sən dediyin o şeylərə bir zireh, bir şirma kimi yanaşıram. Yə’ni qanun bu gün çoxlarının əlində bir qamçı, bir qırmancdır. Ona görə sənə deyirəm ki, gəl adam dilində danışaq. Axı, biz dost-doğma qardaşıq. Qardaş!
 
-@@ 313
+@@ 157
 **Zamanov** — Elə isə sən öz təklifini de...
 
 **Yılmaz** — Nə təklif? Hansı təklifdən söhbət gedir. Bəlkə sən doğrudan istəyirsən ki, mən sənə təslim olum, öz ayağımla zindana gedim?
@@ -9362,7 +9209,6 @@ Yılmaz: - Elə isə sən qardaşını məhv etmək istəyirsən?..
 
 **Yılmaz** — Mən heç kəsi öldürməmişəm. Doğrudur, kimisə qorxutmuşam... Hətta, yaraladığım adam da olub. Şükür ki, o da sağ qalıb. Amma ölüm hadisəsi... Bu, olmayıb. Halbuki bu dünyada çoxlu öldürülməli adamlar var. Kökü, nəsli kəsilməyə layiq ilanlar, əqrəblər var! ZAMANOV: - Sakit ol! Hələ düşünmək üçün sənin xeyli vaxtın var.
 
-@@ 314
 Yılmaz: - Sağ ol ki, mənə belə bir imkan verirsən... Düşünüb-daşınmaq imkanı...
 
 **Zamanov** — Sən qəti qərar qəbul etməlisən...
@@ -9389,7 +9235,7 @@ Yılmaz: - İcazə ver, sənin dediklərinin hamı-sını zarafat kimi qəbul ed
 
 **Yılmaz** — İndi bu suala cavab axtarmağın yeri deyil. Daha doğrusu, sən özün təklikdə cavab taparsan. *(Pauza)*. Deyəsən, bu, bizim bir qardaş kimi ilk və sonuncu görüşümüz olacaq.
 
-@@ 315
+@@ 158
 **Zamanov** — Mən öz qardaşımdan imtina etmək niyyətində deyiləm. Eləcə də öz qardaşlıq borcumdan...
 
 Yılmaz: - O, nə borcdur elə?.. Məni həbs etmək? Yaxamı mentlərin əlinə vermək? Öldürtmək?..
@@ -9428,7 +9274,6 @@ Yılmaz: - Mənə xox kəlmə, Zamanov! Səndən xahiş edirəm: əl çək mənd
 
 **Zamanov** — Səsini qaldırma! Sakit ol!
 
-@@ 316
 Yılmaz: - Mən hər şeyə tüpürə bilərəm! Səni də məhv edərəm, özümü də!
 
 **Zamanov** — Kəs səsini! Nə haray-həşir qoparmısan?!.
@@ -9455,7 +9300,7 @@ Yılmaz: - Gəl mənim əsəblərimlə oynama, Zamanov! Sən mənim qardaşım y
 
 **Yılmaz** — Mən qorxaq deyiləm!..
 
-@@ 317
+@@ 159
 **Zamanov** — Dayan! Əl saxla! Yalvarıram sənə!.. Yalvarıram! Qardaş!
 
 *(Zamanov Yılmazın üstünə atılır, silahı ondan almaq istəyir. Hay-küy. Qışqırıq. Leyla və İlahə qaça-qaça gəlirlər. Yılmaz tapançanı cibində gizlədir. Zamanov özünü səliqəyə salır, üst-başını çırpır, soyuqqanlılıq göstərir)*.
@@ -9498,7 +9343,6 @@ Yılmaz: - Bəlkə qorxudan ağlını itirib, başına hava gəlib?!
 
 **Leyla** — Ayıdır, böyürür...
 
-@@ 318
 **Zamanov** — Bu ayı səsinə oxşamır...
 
 Yılmaz: - Ayı gəbərdi deyəsən...
@@ -9549,7 +9393,7 @@ Of-f-f!.. O, sadəcə olaraq ayı dərisini geymişdi. Bir ovçu dostu bağışl
 
 **Yılmaz** — Bu nə iş idi düşdüm?..
 
-@@ 319
+@@ 160
 **İlahə** — Səbrli ol, Yılmaz... Deyəsən, O, ölməyib...
 
 Yılmaz: - Bu bəxt ki, məndə var...
@@ -9570,12 +9414,11 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 *Son*
 
-@@ 320
 # Tıxac
 
 *(İki hissəli dram)*
 
-@@ 321
+@@ 161
 #### İştirakçılar
 
 *Bəyin atası*
@@ -9602,7 +9445,6 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 *(Fonoqrama yazılmış gurultulu alqış səsləri eşidilir)*.
 
-@@ 322
 **Bəyin atası** *(Tamadaya)* — Hələ bir az gözləyək... Gecikirlər... Sən tələsmə.
 
 **Tamada** — Görəsən, nə olub?.. Allah eləməmiş, bir hadisə-zad baş verməyib» ki?..
@@ -9633,7 +9475,7 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 **Tamada** *(mikrafonla)* — İndi sizinçün bir tuş...
 
-@@ 323
+@@ 162
 *(Kiçik musiqi parçası səsləntsir)*.
 
 **Qadın** *(əlini qulağına tutub qarşısında əyləşmiş Kişiyə sarı əyilir)* — Nə olub?.. Niyə gecikirlər?.. Bəylə gəlini deyirəm...
@@ -9676,7 +9518,6 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 **Tamada** — Söhbət pulda da deyil!..
 
-@@ 324
 **Gəlinin atası** — Bəs nədədir?.. Sən niyə narahat olursan?.. Qoy uşaqlar gəlsinlər, sonra sənə söz verilər...
 
 **Tamada** — Mənə söz vermək lazım deyil. Mən özüm başqalarına söz verirəm... Xahiş edirəm, məni təhqir etməyin...
@@ -9709,7 +9550,7 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 **Tamada** — Var. *(Mobil telefonu ona verir)*. Buyurun... Nömrəni bilirsiniz?.. Kiminlə danışacaqsınız?..
 
-@@ 325
+@@ 163
 **Bəyin atası** — Oğlumun telefonu yoxdur... Qoy kürəkənimə zəng vurum. *(Telefonda nömrəni yığıb danışır)*. Salam. Hə, mənəm.. Nə olub, niyə gecikir-siniz?.. *(Pauza)*. Düzünü deyin, bir nədisə-zad baş verməyib ki?.. Bəlkə kiməsə ilişmisiniz? *(Pauza)*. Yol nə vaxt açıla bilər? Bilmirsiniz?.. Bəs biz nə edək?.. Sizi gözləyək?.. *(Pauza)*. Yaxşı, yaxşı, oldu... *(Telefonu qaytarır)*.
 
 **Gəlinin atası** — Nə deyir?.. Bəlkə nəyisə gizlədirlər?..
@@ -9734,7 +9575,6 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 **Gəlinin atası** — Sənə dedim, get öz işinlə məşqul ol... Sənə nə dəxli var ki, kim gəlir, kim gedir?.. Sən tamadasan, yoxsa siyasi xadim?..
 
-@@ 326
 **Tamada** — Mən tamadayam...
 
 **Gəlinin atası** — Tamadasan, lap yaxşı. Elə isə öz vəzifəni içrə et!..
@@ -9761,7 +9601,7 @@ Yılmaz: - Bu bəxt ki, məndə var...
 
 **Tamada** — Sağ olun, əziz qudalar! Sizi bir daha təbrik edirəm, əziz məclis iştirakçıları!..
 
-@@ 327
+@@ 164
 **Qadın** *(Kişiyə)* — Bəla gəlin hələ gəlib çıxmayıb?..
 
 **Kişi** — Yox... Hələ bir soraq yoxdur. Deyirlər, yolda tıxac yaranıb...
@@ -9804,7 +9644,6 @@ KİŞİ-Piyada?.. Axı, onlar uzaqdadırlar... Ora-dan maşınla bəlkə də bir
 
 **Qadın** — Yox. tez-tez öz nişanlısının yanına gəlir... Hə, əvvəllər o, bir-iki dəfə zökəm olub gəl-mişdi. İynə-dərman yazdıq. Sonra eşq-məhəbbət məsələsi ortaya çıxdı... Hər gün nişanlısına baş çəkir. Üz-gözümüz öyrəşib ona. Çox yaxşı oğlandır. Sizin kollektivə xüsusi təşəkkür düşür.
 
-@@ 328
 **Kişi** — Nə üçün?..
 
 **Qadın** — Belə ağıllı, tərbiyəli kənc yetişdir-diyinizə görə...
@@ -9837,7 +9676,7 @@ KİŞİ-Piyada?.. Axı, onlar uzaqdadırlar... Ora-dan maşınla bəlkə də bir
 
 **Kişi** — Qatarda... Deyəsən qatarda...
 
-@@ 329
+@@ 165
 **Qadın** — Harada?..
 
 **Kişi** — İki sutka bir kupedə yol getmişik...
@@ -9874,7 +9713,6 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 *(Tamada Bəyin atasına və Gəlinin atasına yaxınlaşır. Kişi ilə Qadın əl-qollarını ölçə-ölçə nə barədəsə söhbət edirlər)*.
 
-@@ 330
 **Tamada** — Mən özüm danışım, yoxsa siz...
 
 **Gəlinin atası** — Mən sizin səsinizi eşit-mək istəmirəm...
@@ -9901,7 +9739,7 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Tamada** — Xırda kilkələri böyük akulalar yeyir...
 
-@@ 331
+@@ 166
 **Gəlinin atası** — Okeanların aysberqləri var... Suyun altında görünməyən buz dağları olur...
 
 **Bəyin atası** — Deyəsən, siz böyük siyasətlə ciddi məşqul olursunuz?..
@@ -9928,7 +9766,6 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Bəyin atası** — Nə mənzil?.. Hə, uşaqların mənzil məsələsini deyirsiniz?.. Hələlik, kirayədə yaşayarlar... Sonra yavaş-yavaş pul toplayıb özlərinə yuva qurarlar!.. Tələsmək lazım deyil... Allaha şükür, hər ikisi təhsilli, ağıllı uşaqlardır...
 
-@@ 332
 **Gəlinin atası** — 
 
 – Bütün günahlar məndədir...
@@ -9949,7 +9786,7 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Tamada** *(mikrofonla)* — Bu gün bizim kamımı-zın, ələlxüsus qudaların - bəylə gəlin atasının ən xoşbəxt günüdür. Bu gün gözəl! bir ailənin bünövrəsi
 
-@@ 333
+@@ 167
 330 qoyulur. İki nəsil qohum olur. İki könül birləşir. İki əl uzanır bir-birinə sarı. Bu gündən e’tibarən iki ürək bir canda çırpınacaq. Mən bir daha valideynlərin sevincinə şərik olmaq istəyirəm. Sizə mə’lum olduğu kimi, musiqiçilər də gəlini gətirən dəstəyə qoşulub gedib. Onlar obyektiv, bəlkə də subyektiv səbəblərə görə gecikirlər. Yolda tıxac yaranıb. Maşınların hərəkəti dayanıb. İnşallah, tezliklə yol açılar, bəyimizlə gəlinimiz gələr, biz onları alqışlarıq... İndilikdə isə, qaldırın badələri! Biz bu səmimiyyətin, bu qohumluğun şərəfinə içək!..
 
 **Qadın** — Mən ömründə bu cür toy görməmişəm: gəlin hanı, hə hanı?..
@@ -9976,7 +9813,6 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Kişi** — İndi təksiniz?..
 
-@@ 334
 **Qadın** *(gülür)* — Tək niyə?.. Dedim ki, nəvələrim var... Nənəyəm...
 
 **Kişi** — Bəlkə növbəti badələri nəvələrin, balaların sağlığına içək?.. Axı, mənim də nəvələrim var...
@@ -10013,7 +9849,7 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Qadın** — Kasıb ailənin söz-söhbətlərini elə söz-söhbətlə də yoluna qoymaq olur... Amma varlıların münaqişəsini top-tüfənglə də sənkitmək olmur. Böyük faciələrin hamısı böyük sərvətdən, böyük pullardan törəyir... KİŞİ: - Qəribədir... Elə bil ki, sizdə var-dövlətə qarşı bir allergiya var...
 
-@@ 335
+@@ 168
 **Qadın** — Allergiya yox, nifrət... Mən həkiməm... Müşahidə edib görürəm ki, indi az qala bütün ölüm, qətl-qarət hadisələrinin kökündə pul, var-döv-lət, sərvət dayanır. Padşahların da, dilənçilərin də həyatının mə’nası puldur, pul...
 
 **Kişi** — Birdən siz elə fikirləşərsiniz ki, mən özüm dövlətli adamam... Yox, elə deyil. Sadəcə olaraq, mən də sizin kimi öz muşahidələrimi söyləyirəm. Axı, indi pul az qala hər şeyi üstələyib...
@@ -10034,7 +9870,6 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Qadın** — O, sonra qəzada düşüb öldü... Hə, onda qardaşım kupedə yad oğlan görüb mənə dedi ki, gəl sənin yerini deyişək... Amma qonşu kupelərdə boş yer tapa bilmədik.
 
-@@ 336
 **Kişi** — 
 
 – Sonra o ad oğlana - cə’ni mənə yaxınlaşıb dedi ki, serjant, bu uşaq yolda, filan şəhərdə düşəcək, ondan muğayat ol. Mən əskəri qaydada tə’zim edib dedim ki, baş üstə, arxayın olun... Amma sonra baxıb gördüm ki, yol yoldaşım heç də uşaq deyilmiş.
@@ -10083,7 +9918,7 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 *(Pauza)*. Hə, o vaxt mən sizi vağzaldan yola salandan sonra kupeyə qayıtdım... Dəsmalınızı unudub orada qoymuşdunuz...
 
-@@ 337
+@@ 169
 **Qadın** *(gülür)* — Aman Allah, siz hər şeyi xatırlayırsınız. Sonra bu barədə məktubda da yazmış...
 
 **Kişi** — Hə, yazmışdım... Ətirli bir dəsmaldı... Mən o dəsmalı uzun müddət qoruyub özümdə saxladım. Sonra hərbi xidməti başa çatdırıb elə qulluq elədiyim şəhərdə universitetə girdim... Bir neçə il buralarda olmadım... Bax, elə o vaxtdan əlaqələrimiz kəsildi...
@@ -10112,7 +9947,6 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Kişi** *(gülür)* — Əlbəttə!.. Bəyəm bizə olmaz?!
 
-@@ 338
 **Gəlinin atası** *(Tamadaya)* — Sən tamada yox, ənksən, əng! Zəvzək, çənə, naqqal, boşboğaz!..
 
 **Tamada** *(təmkinlə)* — Sizi anladım. Bəlkə nəsə bir sifarişiniz var? *(Bəyin atasına yaxınlaşır)*. Sizin qudanız xəstə deyil ki?..
@@ -10137,7 +9971,7 @@ Səhv etmirəmsə - o, Şimal şəhərlərinin hansındasa xəstələnmişdi... 
 
 **Kişi** *(mikrofonla)* — Bir daha toyunuz mübarək olsun! Alqışlar! *(Alqış səsləri eşidilir)*. Alqışlar! İndi isə icazə verin, sizə öz musiqi salamımı yetirim!.. *(Kişi mikrofonda şe’rin mətnini bənd-bənd deklomasiya kimi ifa edərək oxumağa başlayır və sonra oxuya-oxuya Qadınla rəqs edir)*. KİŞİ *(mikrofonla oxuyur)*:
 
-@@ 339
+@@ 170
 – Burada yel əsməz, yengələr oynar,
 
 Küçələr qol açar, döngələr oynar.
@@ -10186,7 +10020,6 @@ Ey cənab tamada, cənab tamada!..
 
 *(P Ə R D Ə)*
 
-@@ 340
 ### II hissə
 
 *(Yenə həmin məkan. Bəylə Gəlinin əyləşəcəyi stullar yenə də boşdur. Tamada başı sarıqlıdır. Bəyin Atası və Gəlinin Atası bikefdir. Qadınla Kişi foyedə şən halda nə barədəsə söhbət edirlər)*.
@@ -10205,7 +10038,7 @@ Ey cənab tamada, cənab tamada!..
 
 **Tamada** *(mikrafona)* — Bu günkü məclisimizin əsas məziyyətlərindən biri də onun belə közə!, yeni
 
-@@ 341
+@@ 171
 **Gəlinin atası** *(Tamadaya cəhınlaşır)* — Nə məzincət, nə şadlıq evi?.. Yenə nə çərənləyirsən?..
 
 **Tamada** *(mikrafonla)* — Bizim gəlinimizin atası, əziz quda, közə! insan, böyük ürək sahibi, ləyaqətli ağsaqqal, nəsillərə örnək, qəlbi kövrək...
@@ -10236,7 +10069,6 @@ Ey cənab tamada, cənab tamada!..
 
 **Kişi** — Aradabir dünyanın hamı tərəfindən qə-bul olunmuş əbədi qanunlarını vurub alt-üst etmək lazımdır...
 
-@@ 342
 **Qadın** — Nəyə görə?..
 
 **Kişi** — Həmişə ağıllı görünmək olmaz; hərdən dəlilik etmək lazımdır!..
@@ -10281,7 +10113,7 @@ Ağ və qara?..
 
 **Qadın** — Sizin dediyiniz o bayramlar indi mənim üçün əlçatmaz, ünyetməzdir...
 
-@@ 343
+@@ 172
 **Kişi** — Biz yaşamalıyıq, yaşatmalıyıq o bayramları...
 
 **Qadın** — Siz çox nikbin adamsınız. Elə oxuyub-oynamağınızdan da görünür...
@@ -10298,7 +10130,6 @@ Ağ və qara?..
 
 Ürəksə elə həmin ürəkdir...
 
-@@ 344
 **Qadın** — Siz elə şeylərdən danışırsınız ki...
 
 Axı, ayıbdır...
@@ -10347,7 +10178,7 @@ yaxınlaşır. Zaldan alqış səsləri eşidilir).
 
 KİŞİ *(Qadına)* - Görürsünüz, tamada nə deyir?..
 
-@@ 345
+@@ 173
 **Qadın** — Məhəbbət həmişə vaxtında gəlir?..
 
 **Kişi** — Mən bunu öz ruhumla, öz ürəyimlə hiss edirəm...
@@ -10380,7 +10211,6 @@ KİŞİ *(Qadına)* - Görürsünüz, tamada nə deyir?..
 
 **Gəlinin atası** — Mən içən deyiləm. Bildin?.. İçsəydim mən də bə’ziləri kimi bu yaşımda ortaya düşüb dingildəyər, ya da mahnı oxuyardım.
 
-@@ 346
 *(Kişiyə işarə ilə)*. Mən öz məclisimə heç vaxt yüngül, qeyri-ciddi adamları də’vət etmirəm. Kişi gərək öz çəkisini, öz yerini bilsin!.. Bildin?..
 
 **Tamada** — Ermənilərin bir sözü var, deyir: “Hinki hink dasnı hink”.
@@ -10413,7 +10243,7 @@ KİŞİ *(Qadına)* - Görürsünüz, tamada nə deyir?..
 
 **Gəlinin atası** — Hətta, təhqir də?..
 
-@@ 347
+@@ 174
 **Bəyin atası** — Təhqir?.. Kim kimi təhqir edir?..
 
 **Gəlinin atası** — Burada nə böyük var, nə kiçik!.. Biri icazəsiz durub yaşinə yaraşmayan hərə-Bərəkət edir. *(Kişiə işarə edir)*. Biri ağlına gələni uydurub tökür. *(Tamadaya işarə ilə)*. Biri məclisi siyasi diskussiya klubuna çevirmək istəyir... Hərənin öz səviyyəsi var... Hərə 3 səviyyəsində adamla oturub-durmalıdır!.
@@ -10436,7 +10266,6 @@ TAMADA *(mikrafonla)* - Rusların bir sözü var, deyir, net dobro bez xuda... H
 
 **Kişi** — Əlbəttə!.. İnsan iradəli olmalıdır: həm cavanlıqda, həm də qocalıqda... Mən özüm vaxtilə çox əfəl, utancaq, qorxaq olmuşam... İndi söyürəm öz-özümü!..
 
-@@ 348
 **Qadın** — Nə üçün?..
 
 **Kişi** — Elə özümün o vaxtı cəsarətsizliyim üçün...
@@ -10467,7 +10296,7 @@ TAMADA *(mikrafonla)* - Rusların bir sözü var, deyir, net dobro bez xuda... H
 
 **Kişi** — Qətiyyən elə deyil. Mən bütün ömrüm boyu ehtiyac, qayğı içində yaşamışam. Elə indi də...
 
-@@ 349
+@@ 175
 **Qadın** — Doğrudan?..
 
 **Kişi** — Bu, həqiqətən belədir. Ehtiyac - mənim gündəlik məşqimdir. O, məni bir idmançı kimi daim formada saxlayır...
@@ -10494,7 +10323,6 @@ TAMADA *(mikrafonla)* - Rusların bir sözü var, deyir, net dobro bez xuda... H
 
 **Tamada** *(mikrofonla)* — Müdriklərdən biri deyib ki, məhəbbətdə sağ və sol, qalib və məğlub olmur. Məhəbbət ürəklə bağlı məsələdir. Sevən adam
 
-@@ 350
 **Gəlinin atası** *(Tamadaya)* — Yenə kiçləyir-sən. Bəsdir! *(Bəyin atasına)*. Bu nə çərənləyir yenə?.. Böyük adam demişkən... Siz hansı partiyanın üzvüsünüz?..
 
 **Bəyin atası** — Heç bu söhbətin yeri yeridir?..
@@ -10531,7 +10359,7 @@ Dediyim odur ki, mövqeyinizi bildirin...
 
 **Gəlinin atası** — Mənim öz ailəmin... öz qızımın öhdəsindən gəlməyə gücüm çatar... Mən bir ata kimi... Əgər o, mənim sözümdən boyun qaçırsa...
 
-@@ 351
+@@ 176
 Mən onu da məhv edərəm, onun seçdiyi o oğlanı da...
 
 Mənim gücüm, iradəm çatar buna!..
@@ -10562,7 +10390,6 @@ Niyəsini sonra deyərəm. Ə, ən boyük tıxac elə buradadır! *(Pauza)*. Bil
 
 **Kişi** — Bəyin atası da tərs adamdır. Dediyindən dönən deyil... Mən bunu Piss edirəm...
 
-@@ 352
 **Qadın** — 
 
 – Mənim çoxdan ürəyimə dammışdı ki, bu işi pozmağa çalışacaqdır... Qız hər gün ağlayıb dəyirdi ki, atam məni bu fikirdən daşındırmağa çalışır. Onun atası varlı-hallı bir adamla qohum olmaq istəyirdi.
@@ -10631,7 +10458,7 @@ Niyəsini sonra deyərəm. Ə, ən boyük tıxac elə buradadır! *(Pauza)*. Bil
 
 – Yenə alqışlar!.. Mikrafonu gəlinin atasına təqdim edirik!..
 
-@@ 353
+@@ 177
 *(Gəlinin Atası çəni» mikrafonu götürür)*.
 
 **Gəlinin atası** *(mikrafonla)* — Alo! Alo!.. Kimdir danışan?.. *(Hiss olunur ki, o mikrafonu telefonla dəyişik salıb)*. Ə, kimdir danışan?.. Niyə cavab vermirsiniz?!.. *(Tamadaya hücum çəkir, yenə mikrafonla danışır)*. Məni axmaq yerinə qoyursan?.. Mən sizin hamınızın dərsini verərəm!.. Yaxşı, olsun!.. Dəyyus! Yaramaz!..
@@ -10660,7 +10487,6 @@ Niyəsini sonra deyərəm. Ə, ən boyük tıxac elə buradadır! *(Pauza)*. Bil
 
 **Tamada** *(Bəyin atasına)* — Bağışlayın ey... Xətrinizə dəyməsin... Siz belə heyvərə qudanı haradan tapmısınız?..
 
-@@ 354
 **Bəyin atası** — 
 
 – Yavaş danışın... Eşidər... Onsuz da o, özünü bizimlə qanlı-bıçaq hesab edir... Eh, günah oğlumdadır. Sonulayıb-sonulayıb özüne elə qərdən qız seçdi ki... Bunlar başqa tərbiyə iyiyesidirlər...
@@ -10705,12 +10531,11 @@ Niyəsini sonra deyərəm. Ə, ən boyük tıxac elə buradadır! *(Pauza)*. Bil
 
 Çe miyan nəqi divar və miyane adəmiyət?
 
-@@ 355
+@@ 178
 Yə’ni ağız-burun-qulaq, adamı adam eləsəydi, onda naxışlı divarla adam arasında nə fərq olardı? Mən tam qətiyyətlə deyə bilərəm ki, bizim gəlinimizin atası, hörmətli qudamız məhz bu cür insanlardandır...
 
 Yə’ni bu cür adam deyil... O qulağı-burnu, dili-ağzı yerində olan bir şəxsdir. Közə! xasiyyəti, incə rəftarı, şirin dili var bizim qudamızın. Şəxsən mən özüm onunla qısa bir vaxtdır tanış olmuşam. Amma okeandakı suyun tamını bilmək üçün ondan bir damcı içmək kifayətdir. Bir okeandır bizim gəlinimizin atası, bizim möhtərəm qudamız... Mən bəla hesab edirəm ki, bu gözəl! insanın sağlığına nə qədər xoş sözlər desək, nə qədər badələr boşaltsaq yenə azdır. Biz növbəti badələri yenə qudaların, ələlxüsus gəlinin atasının sağlığına içirik. *(İçir)*. İndi isə bir rəqs havası!.. (Oyun havası çalınır. Tamada oynaya-oynaya, daha doğrusu, səntirləyə-səntirləyə Gəlinin atasına yaxınlaşır. Gəlinin atası özünü dartıb qırağa çəkir, mobil telefonla kiminləsə danışır, əl-qolunu ölçür - onun ağzı köpüklənib. Hiss olunur ki, bərk qəzəblənib. Toy - tamaşa iştirakçılarından bə’zisi tamadaya qoşulub rəqs edir. Rəqs başa çatır. Qadınla Kişi foyedə gəzişir). KİŞİ *(Qadına)*: - Sizə bir təklif etsəm qəribə görünməz ki?.. QADIN: - Nə təklif?.. KİŞİ: - Deyirəm, birdən xətrinizə dəyər... QADIN: - Elə təklif irəli sürün ki, xətrə dəyən olmasın... KİŞİ: - Bəlkə bu toydan sonra bizə gedək?.. QADIN: - Sizə?.. Nə üçün?.. KİŞİ: - Lap elə sizə də getmək olar... QADIN: - Bizə?.. Niyə məhz bu gün?.. KİŞİ: - Mən istəyirəm ki... İstəyirəm ki...
 
-@@ 356
 **Qadın** — Axı, nə istəyirsiniz?..
 
 **Kişi** — Məncə bu toyun axarı, istiqaməti dəyişir.
@@ -10753,7 +10578,7 @@ Doğrudan da!.. Axı, onlar niyə dalaşqan xoruz kimi bir-birlərinin üstünə
 
 **Kişi** — Mən indi dediyim hər söz üçün bütün həyatımla məs’uliyyət daşıyıram. Mən uşaq deyiləm...
 
-@@ 357
+@@ 179
 Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm...
 
 **Qadın** — Unutmayın ki, hər dövrün, hər yaşın öz ahəngi olur.
@@ -10780,7 +10605,6 @@ Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm..
 
 **Gəlinin atası** — Mən artıq öz komandamı vermişəm: qızım evə qayıtmalıdır. Biz qohum ola bilmərik. Hərə gedib öz tayını tapsın. Mənim qızım bu ocaqda qala bilməz...
 
-@@ 358
 **Bəyin atası** — 
 
 – Əziz quda, mənə hərbə-zorba kəlmə! Yadında saxla ki, o qız mənim ocağıma qismət olacaq. Bu, bizdən asılı deyil. Cavanlar sevişib ailə qururlar. Bizdənsə onlara xeyir-dua vermək qalır.
@@ -10819,7 +10643,7 @@ Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm..
 
 **Gəlinin atası** *(kiminləsə mobil telefonla danışır)* — Alo! Alo! Eşidirəm! Kim?.. Hə, nə olub?! Nə, tıxac?! Bəs qız hanı?.. Sənə demədimmi qızı evə apar? Getmədi?.. Hara qaçdılar?!. Maşınla?!. Maşını oğlan özü sürürdü? Mən ona göstərərəm kimliyimi!.. İkisini də güllələyəcəyəm!..
 
-@@ 359
+@@ 180
 *(Gəlinin atası sür’ətli addımlarla çıxıb gedir. Bəyin atası Tamadadan mobil telefonu alıb danışır)*.
 
 **Bəyin atası** *(mobil telefonla danışır)* — 
@@ -10848,7 +10672,6 @@ Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm..
 
 *(Bəyin atası çıxır. Çaşbaş qalmış Tamada mikrafonu götürür)*.
 
-@@ 360
 **Tamada** *(mikrofonla)* — Əziz dostlar, soydaşlar, qohumlar, qonşular!.. Bu gün biz iki gözəl! ailənin... e-e- e... iki gəncin... e-e-e... iki qudanın... məclisinə toplaşmışıq... mışığ... Deyirəm, əvvəlcə bir tuş çalınsın, sonrasına baxarıq. İndi isə badələri qaldırın!
 
 *(Musiqi. Kişi ilə Qadın nə barədə isə mübahisə edir. Deyəsən, nəhayət, Qadın Kişi ilə ümumi fikrə gəlir. Onlar gülümsəyib əl-ələ tuturlar. Sonra Kişi Tamadaya yaxınlaşır, ona nəyisə izah edir: əvvəlcə təəccüblənən Tamada sonra qəh-qəhə çəkib gülür. Tamada qol götürüb əynəyər, Kişi ilə Qadını rəqsə də’vət edir)*.
@@ -10869,12 +10692,11 @@ Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm..
 
 *Son*
 
-@@ 361
+@@ 181
 # İlğım
 
 *(İki hissəli dram-fantaziya)*
 
-@@ 362
 #### İştirak edirlər
 
 *Çapar*
@@ -10905,7 +10727,7 @@ Saç-saqqalımın ağ vədəsində məs’uliyyətsiz söz danışa bilmərəm..
 
 **Çapar** — Əcəb eləmisən... Əyləş... İndi səni çala qonaq edərəm...
 
-@@ 363
+@@ 182
 **Alpay** *(gülür)* — Çayı əzizlərin içsin... Mən bir əsrdən çoxdur ki, çay içmirəm.
 
 **Çapar** — Çay içmirsən?.. Nə olar, onda kofe dəmləyərəm səninçün...
@@ -10942,7 +10764,6 @@ Yüz-yüz vuraq...
 
 **Alpay** — Bu nədir?.. Yenə Afrika konyakı?..
 
-@@ 364
 **Çapar** — Elədir... Yenə gözəl! Afrika nəş’əsi...
 
 **Alpay** — Çapar, Afrika nə vaxtdan közə! olub?..
@@ -10991,7 +10812,7 @@ Alpay?..
 
 **Alpay** — Bir də afrikalılar...
 
-@@ 365
+@@ 183
 **Çapar** — Nə üçün məhz afrikalılar?..
 
 **Alpay** — Axı, qaradan o yana rəng yoxdur...
@@ -11036,7 +10857,6 @@ Alpay?..
 
 **Çapar** — Yox... Çox nadir hallarda gəlir bura.
 
-@@ 366
 **Alpay** — Gəlib bu şəkli görsə qiyamət qopacaq...
 
 **Çapar** — Nə üçün?.. Nə qəbahət etmişəm?..
@@ -11077,7 +10897,7 @@ Mayanın sağlığına içək...
 
 **Alpay** — O iblisanə gözəllik ki, onda var, çətin qocalar...
 
-@@ 367
+@@ 184
 **Çapar** — İblisanə?.. Yox. o mələk kimi, ilahə kimi közə!, munis. təravətlidir... O vaxt elə idi, indisini deyə bilmərəm...
 
 **Alpay** *(diqqətlə şəklə baxır)* — Daha nə üzərində işləyirsən, Çapar?..
@@ -11118,7 +10938,6 @@ Mayanın sağlığına içək...
 
 **Çapar** — Yaxşı, oldu, Əlinə... Yolunu tez-tez sal bu tərəflərdən... Mən sənin də portretini işləyəcəyəm...
 
-@@ 368
 **Alpay** — Bunu elə ötən əsrdən deyirsən, amma ortada bir şey yoxdur...
 
 **Çapar** — İnşallah, bu əsrdə bütün arzular çin olar...
@@ -11139,7 +10958,7 @@ Mayanın sağlığına içək...
 
 *(Çapar qapıya yaxınlaşır. Qorxu içində ətrafa boylanır)*.
 
-@@ 369
+@@ 185
 **Maya** — Sənə nə olub. Çapar?..
 
 **Çapar** — Sən haradan bilirsən mənim adımı?..
@@ -11178,7 +10997,6 @@ Yə’ni yaddaşın belə xarab olub sənin?..
 
 **Çapar** — Bu, ola bilməz... Ola bilməz...
 
-@@ 370
 **Maya** — Nə üçün?..
 
 **Çapar** — Gör bir aradan neçə il keçib...
@@ -11211,7 +11029,7 @@ Yə’ni yaddaşın belə xarab olub sənin?..
 
 ÇAPAR *(Diqqətlə kağızı baxır)*. Bu məktub haradan keçib sənin əlinə?..
 
-@@ 371
+@@ 186
 **Maya** — Paçtalyon gətirib... Belə məktublar çoxdur: qəribədir, əksəriyyəti ya cırılıb, ya da əzilib...
 
 Tanıdın öz xəttini?..
@@ -11246,7 +11064,6 @@ Tanıdın öz xəttini?..
 
 Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırdım özümü. Ürəyimdən keçənləri yazırdım o məktublarda. Və, qəribədir ki, ürəyimdə gizli bir inam hissi vardı: mənə elə gəlirdi ki, o məktubları mütləq Mayaya çatdıracaqlar. Əslində o yazılar mənim özümün özümə məktublarım idi. Bir növ mən o məktublarda öz günahlarımı e’tiraf edirdim... O yazılar mənim tövbələrim idi... Yox, bu qətiyyən ola bilməz. Nə çoxdur dünyada Mayalar. *(Qıza)*. Xanım qız,
 
-@@ 372
 **Maya** — Sən məktublarında ilan dili çıxarırsan, az qala özünü e’dam edirsən. çarmıxa çəkirsən... Guya məni ömrün boyu sevmisən, son ana qədər də bu sevgiyə sadiq qalacaqsan... Gözlərin hər gün məni axtarır, fikir-xəyalın mənim yanımdadır. Məni bircə dəfə görsən özünü ölüm ayağında da xoşbəxt hesab edəcəksən... Əgər mənim hənirimi eşitsən qurd kimi ulayacaqsan. Sən yazırsan ki, qarşımda diz çöküb ilan kimi sürünəcəksən... Ta nə bilim nələr, nələr... Elə şeylər yazmısan ki, çoxunu dillə ifadə etməyə çətin-lik çəkirəm... Hə, bu da mən... Gəlmişəm... Niyə yaxanı qırağa çəkirsən? Arvadından, onun hay-küyündən, göz yaşından qorxursan?! Qorxma! Arvadların göz yaşı - baxar yağışına bənzəyir. Buludlar çəkilib gedəndən sonra göyün üzü açılır...
 
 **Çapar** — Mən o məktublarda çox şeylər yazmışam. Amma sadəcə olaraq onların öz ünvanına çatacağına inanmamışam... Bir də ki, ünvan yazılmayıb o məktubların üstündə. “Mayaya çatacaq”... Vəssalam. Axı, mənimçün indi də sirdir: görəsən Maya hansı ölkədə yaşayır?.. *(Gülür)*. Afrikada?.. Məncə sən Afrikada yaşayırdın. Bəs hansı şəhərdə, hansı küçədə, hansı evdə, hansı mənzildə? Mənə heç nə mə’lum deyil... *(Qıza)*. Hə, xanım qız, deyəsən, mən yavaş-yavaş bu dünyada mö’cüzələrin olduğuna inanmağa başlayıram...
@@ -11255,7 +11072,7 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 *(Çapar əsəbi halda gəzişir)*.
 
-@@ 373
+@@ 187
 **Çapar** — Bu, mümkün olan iş deyil! *(Pauza)*. İndi mən sənə neçə müraciət edim?..
 
 **Maya** — Yenə başladın, Çapar?!.
@@ -11280,7 +11097,6 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Maya** — Məni dolayırsan?.. Göndərdiyin məktublarda məni əbədi solmayan çiçəklərə, sönməyən ulduzyara bənzədirsən... Amma indi... Sənin səmimiyətin bu qədər imiş hə?.. Mən səni heç cürə başa düşə bilmirəm. Çapar. Sənin o ah-nalən hara. mənə indiki münasibətin hara?..
 
-@@ 374
 **Çapar** — Elə mən də səni başa düşə bilmirəm! Mənim yaddaşımda yaşayan o Mada hara, sən hara?..
 
 **Maya** — Nə olub ki, mənə?..
@@ -11301,7 +11117,7 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Maya** — Elə isə həm ağla, həm də gül...
 
-@@ 375
+@@ 188
 **Çapar** — Sən hər şeyi zaraFata salırsan... Mənim vəziyyətimi başa düş: saç-saqqalı ağarmış, başı kora titrəyən qoca və üz-gözündən bahar təravəti tökülən QIZ: onlar qol-qola tutub küçəyə çıxırlar. Və bu səfeh qoca rastlaşdığı dost-tanışlarına öz gənclik rəfiqəsini təqdim edir: "tanış olun, bir vaxtlar bu xanımla birlikdə oxumuşam". Yəqin ki. mənə gülərlər. Fikirləşərlər ki, ya ağlım çaşıb, ya da qocalıqda yorqalamağa başlamışam. Elə deyilmi?..
 
 **Maya** — Sən nə yaman vasvası olmusan, Çapar!..
@@ -11320,7 +11136,6 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Maya** — Sən çağırmısan, mən də gəlmişəm. İstəyirsən qayışı» gedim gəldiyim yerə...
 
-@@ 376
 **Çapar** — Yox, məsələ onda deyil... Sadəcə olaraq, mən bütün bunların doğrudan da həqiqət olduğunu özümçün dəqiqləşdirmək istəyirəm. Həqiqətən sən Mayasan? yeni bu, sənsən?..
 
 **Maya** — Həqiqətin buynuzu olmur ki?.. Bəyəm mənim gəlişimdə mə'cüzəyə bənzər bir şey var?
@@ -11343,7 +11158,7 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Maya** — Bəs mənə yaraşar? *(Pauza)*. Mənçə, yaraşar...
 
-@@ 377
+@@ 189
 *(Qanı döyülür)*.
 
 **Maya** — Deyəsən, gələn var. Mən keçim qonşu otağa...
@@ -11384,7 +11199,6 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Ulduza** — Çapar, bəlkə elə fikirləşirsən ki, ta qocalmışam - yaddaşım korşalıb, başım xarab olub. Bu qız nə gəzir buraya?.. 'Anası ilə qurtarıb indi də balası ilə oynaqlaşırsan hə?..
 
-@@ 378
 **Çapar** — Nə ana, nə bala?.. Sən nə danışırsan?..
 
 **Ulduza** — Bəyəm mən Mayanı tanımırdım?.. Məni kor hesab edirsən?.. Bu, onun qızıdır, Çapar!
@@ -11415,7 +11229,7 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Çapar** — Məktub deyən də ki... Bu, elə-bəla cızma-qaralar olurdu... Yox, ünvan-zad yazmırdım...
 
-@@ 379
+@@ 190
 **Ulduza** — Yəqin ki. zərfin üstünə sadəcə olaraq
 
 "Çatacaq Mayaya"- düzmüsən...
@@ -11458,7 +11272,6 @@ Bəyəm burada bir qəbahət var?..
 
 **Ulduza** — Bəlkə o məktubları birlikdə oxuyaq?..
 
-@@ 380
 **Maya** — Xeyr! Elə şey yoxdur. O məktublar mənə ünvanlanıb... Elə deyil: Çapar?..
 
 **Ulduza** — Deyəsən, ikiniz də birləşib məni dolayırsınız!.. Yoxsa məni dəli yerinə qoymusunuz?.. Yə’ni məni bu qədər sadəlövh, axmaq, gic hesab edirsiniz?!.. A]-Ha!.. Öləsiniz sizi!..
@@ -11495,7 +11308,7 @@ Bəyəm burada bir qəbahət var?..
 
 **Maya** — Bu ki, əməlli-başlı dəlidir. O vaxt belə deyildi... Yoxsa belə idi?
 
-@@ 381
+@@ 191
 **Çapar** — Hirsli-hikkəlidir... Əsəbləri pozulub...
 
 **Maya** — O, əzəldən də elə bu cür idi. Nə tez unutmusan?.. O, eqoistin biridir. Yalnız özünü düşünən qadındır. Gör bir ömrünü-gününü kiminlə çürütmüsən. Çapar?..
@@ -11530,7 +11343,6 @@ Bəyəm burada bir qəbahət var?..
 
 **Maya** — Bu, oğlundur?..
 
-@@ 382
 **Çapar** — Hə, oğlumdur...
 
 **Maya** — Mən təsəvvür etməzdim ki, sənin bu boyda övladın olar...
@@ -11579,7 +11391,7 @@ Deyəsən, suyumuz qurtarmaq üzrədir...
 
 *(Maya və Nurən rəqs edir)*.
 
-@@ 383
+@@ 192
 **Maya** — Sən çox közə! rəqs edirsən, Nurən...
 
 **Nurən** — Mən rəqs etmirəm... Mən uçuram... Mən göyün yeddinci qatındayam...
@@ -11626,7 +11438,6 @@ Deyəsən, suyumuz qurtarmaq üzrədir...
 
 **Maya** — Atan yenə cavandır... Əslində elə mən də cavanam...
 
-@@ 384
 **Nurən** — Sənə kim qoca deyir ki?..
 
 **Maya** — Sən mənim oğlum yerindəsən...
@@ -11673,7 +11484,7 @@ Bu nə söhbətdir edirsən mənimlə?!.
 
 **Çapar** — Poçta?.. Teleqram vurursan?..
 
-@@ 385
+@@ 193
 **Maya** — Hə... Teleqram vuracağam...
 
 **Nurən** — Gedək... Mən poçtu sənə göstərərəm...
@@ -11718,7 +11529,6 @@ Zənci: - Vaxt hər yerdə eyni cürdür...
 
 Görürsən ki, burada Maya-zad yoxdur...
 
-@@ 386
 **Zənci** — Bəli, indi yoxdur... Amma yəqin ki. bir azdan olacaq. Mən oturub gözləyərəm...
 
 **Çapar** — O, axtarışda deyil ki?..
@@ -11753,7 +11563,7 @@ Görürsən ki, burada Maya-zad yoxdur...
 
 *(Çapar divardan asılmış dekorativ qılıncı götürür, zəncinin üstünə hücüm çəkir. Zənci qınqıra-qışqıra qaçır. Musiqi... Çapar qayıdıb qılıncı divardan asır. Kresloya çöküb fikrə gedir. Çərçivəyə baxır. Şəkil daha doğrusu Mayanın portreti 03 "yerindədir". Çapar heyrətə gəlir. Musiqi artır)*.
 
-@@ 387
+@@ 194
 ### II hissə
 
 *(Həmin e’malatxana. Musiqi. İndi hər tərəfdə bir səliqə-səhman hiss olunur. Çaparla Maya təzə kostyumda. Onların üz-gözündən fərəh, sevinc tökülür. Musiqinin ritminə uyğun rəqs edirlər. Gülübşənləntsirlər)*.
@@ -11788,7 +11598,6 @@ Görürsən ki, burada Maya-zad yoxdur...
 
 **Çapar** — Gəlmişdi, qovdum getdi... Deyəsən, axırda o mənim əlimdə öləcək... Hər dəfə sən çıxıb teleqram vurmağa gedən kimi o haradansa peyda olur. Düzü, mən şübhələnməyə başlamışam...
 
-@@ 388
 **Maya** — Nədən? Kimdən?..
 
 **Çapar** — O zəncidən. Səndən... Özümdən...
@@ -11817,7 +11626,7 @@ Görürsən ki, burada Maya-zad yoxdur...
 
 **Çapar** — Düz deyirsən, Maa... Sənin gəlişin ürəyimin bayramına çevrilib. Mən neçə illər idi ki, bu cür sevinməmişdim. Elə bil sən uzaq Afrikadan günəş, hərarət, işıq gətirmisən. Mən indi afrikalıları da ayrı cür təsəvvür edirəm. Bilirsən neçə?..
 
-@@ 389
+@@ 195
 Mənə elə gəlir ki, artıq onlar da sənə görə zərif olublar, gözəlləşiblər...
 
 **Maya** — Zəncilərin də öz gözəlləri olur...
@@ -11846,7 +11655,6 @@ Mənə elə gəlir ki, artıq onlar da sənə görə zərif olublar, gözəllə�
 
 **Maya** — Mə’lumat deyəndə ki... Çapar, sən onda da sadəlövh idin, indi də... Ulduza gecə-gündüz mənim qulağımı doldurmaqla məşğuldu. O, həmişə səni ələ salırdı. Sənin haqqında çoxlu iftiralar düzəllirdi: guya sən eqoistin, əclafın birisən. Qızları aldadıb yoldan çıxarırsan... Daha nə bilim nələr, nələr edirsən... Xülasə, senin simanda dinozavr obrazı yaradırdı. Seni gözdən salırdı.
 
-@@ 390
 **Çapar** — Kim?.. Bunları edən kimdi? Ulduza?..
 
 Mənim arvadım?..
@@ -11877,7 +11685,7 @@ Maya!..
 
 Nə vaxtacan riyakarlığa meydan vermək olar?.. Mən özüm öz əlimlə qismətimi boğub, xoşbəxtliyimi şikəst etmişəm. Daha bəsdir! Dözə bilmirəm! Mən tək bir gün, lap elə bir saat, bircə anlığa da olsa belə xoşbəxt olmaq istəyirəm.
 
-@@ 391
+@@ 196
 **Maya** — Sənin dediyin o xoşbəxtlik heç yerdə yoxdur... Yer üzü tamarzıdır əsil xoşbəxtliyə!.. Bəlkə göydə ola sənin aradığın o səadət, o xoşbəxtlik!..
 
 **Çapar** — Mən o səadətə səninlə qovuşacam, Maya!.. Bunu ki, sən özün deyirsən... Mənim axtardığım o xoşbəxtlik səninlə, sənin adınla bağlıdır. Daha doğrusu, sən özünsən mənim xoşbəxtliyim... Mən indi, məhz yaşımın bu çağında hiss edirəm ki, nə qeder bədbəxtəm. Mən xoşbəxt olmalıyam, Maya! *(Mayanın əlindən tutur)*. Əslində bu anlarda mən dunyanın ən xoşbəxt insanıyam.
@@ -11916,7 +11724,6 @@ Qismətimiz yazılıb.
 
 Özümə inanmıram.
 
-@@ 392
 **Çapar** — Gəl keçək o biri otağa...
 
 **Maya** — Nə üçün?..
@@ -11955,7 +11762,7 @@ Eşidirsənmi?..
 
 *(Ulduza qonşu otağa keçmək istəyir. Çapar onun qarşısını kəsir)*.
 
-@@ 393
+@@ 197
 **Ulduza** — Çəkil qabağımdan! Mən onun başına bir oyun açım ki!..
 
 **Çapar** — Dayan! Hara soxulursan!
@@ -11996,7 +11803,6 @@ Eşidirsənmi?..
 
 **Maya** — Bundan sonra Çaparla məni bir-biri-mizdən heç kəs ayıra bilməyəcək...
 
-@@ 394
 **Nurən** — Mənim sənə bir-iki kəlmə sözüm var, Maa...
 
 **Maya** — Artıq mən öz sözümü dedim...
@@ -12031,7 +11837,7 @@ Eşidirsənmi?..
 
 **Ulduza** — Başqa vaxtlar dilin çıxmır, ah-uf edirsən... Evə-eşiyə yaxın gəlmirsən... Dillənəndə deyirsən ki, hay-hayım gedib, vay-vayım qalıb. İllərlə yadına arvad düşmür. *(Onu yamsılayır)*. “Ulduza, oram ağrayır. Ulduza, buramı ovxala. Gözəlim, ta əldən duymuşam, məndən nə umacağın?” *(Ucadan)*. Hə , deyə-sən, ta ağrıyan yerin yoxdur?! Yaman qıvraqlaşmısan!.. Maşallah, üz-gözündən təravət tökülür. Kişi, gözünü aç, ətrafına tamaşa elə, güzgünün qabağında dayanıb özünə bax...
 
-@@ 395
+@@ 198
 **Çapar** — Yox bir, bəlkə sənə baxım?.. Mən nəinki sənin üzünə baxmaq, heç sənin səsini bele eşitmək istəmirəm. Sən mənə həmişə yad olmusan, yad!..
 
 **Ulduza** — Yad olmuşam eləmi? Qoy yenə yad olum, eybi yoxdur... Amma bu gün hamı bizə gülür, bizi ələ salır, Çapar!..
@@ -12058,7 +11864,6 @@ Eşidirsənmi?..
 
 **Çapar** — Bəli, günəh içindəyəm... Gör mən onun barəsində nələr düşünmüşəm, nələr?! Halbuki o aydan arı, sudan duruymuş... Bütün bunların hamısı üçün sən cavabdehsən... Əslində sənsən günahkar, sən...
 
-@@ 396
 **Ulduza** — Ay Tanrı, bu, nə oyundur gətirirsən mənim başıma?! Bu, nə müsibətdir mən çəkirəm?! Niyə mənim canımı almırsan, ilahi?! Niyə düşmən-ləri mənə güldürürsən, ya rəb?..
 
 **Çapar** — Yaxşı, yaxşı... Haray-həşir qoparıb aləmi yığma bura!.. Nə istəyirsən məndən?.. Mən burada yaradıcılıqla məşğulam: şəkil çəkirəm, heykəl yapı-ram.. Mane olma mənə...
@@ -12091,7 +11896,7 @@ Eşidirsənmi?..
 
 **Ulduza** — Nə qocalmaq, Alpay qardaş?! Elə bil üstündən yel! keçməyib. Elə məni də qorxuya salan budur: neçə ola bilər ki, aradan bu qədər vaxt keçsin, amma bu şeytan qızı qocalmasın...
 
-@@ 397
+@@ 199
 *(Alpay boş çərçivədə baxır-təəccüblənir)*.
 
 **Alpay** — Qəribədir... Bəs şəkil hanı? Çərçivə niyə boşdur...
@@ -12128,7 +11933,6 @@ Eşidirsənmi?..
 
 **Alpay** — Sən haradan bilirsən ki, Nurən vurulub... Mayaya?.. Kim deyir bunu?..
 
-@@ 398
 **Ulduza** — Uşağın özü deyir... Özü də elə bil ağzında dədəsinin dili bitib: “Mən Maya ilə ailə quracam, vəssalam... Ölsəm torpağınam, qalsam Mayanın”. El içində xar olacağam, Alpay qardaş. *(Ağlamsınır)*. Kömək et mənə...
 
 **Alpay** — Mən özüm də heç nə anlamıram... *(Pauza)*. Yaxşı qoy gəlsin, söhbətləşim. Görək bu işin axırı nə olur. Nəsə inanmağım gəlmir? Ata-oğul bunlara nə olub birdən-birə?.. Maya haradan peyda oldu qəfildən?.. Çapar niyə belə iş tutur?..
@@ -12159,7 +11963,7 @@ Eşidirsənmi?..
 
 **Ulduza** — Onu görüm xoş gəlməsin... Gör bir onun başına nə oyun açacağam... Hanı, o?.. Harada itib qaldı?..
 
-@@ 399
+@@ 200
 **Çapar** — Deyəsən. Ulduza bütün ölkəni bu e’ma-latxanaya toplayacaq...
 
 **Alpay** — Ölkə niyə?.. Buraya sənin ən yaxın, doğma adamların gəlir.
@@ -12196,7 +12000,6 @@ Eşidirsənmi?..
 
 **Alpay** — Təmas ayrı şeydir, görüş ayrı... Düzünü de, Maya indiyəcən harada imiş?..
 
-@@ 400
 **Çapar** — Düzünü bilmək istəyirsən? O, Afrikada yaşayırmış...
 
 **Alpay** — Afrikada?..
@@ -12245,7 +12048,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Alpay** — Bildim, Çapar, bildim...
 
-@@ 401
+@@ 201
 **Çapar** — 
 
 – Elə mən özüm də əvvələr bunun fərqinə varmırdım... Gözümə sataşan xəritələrdə nədənsə həmişə Afrika qitəsini axtarırdım.
@@ -12298,7 +12101,6 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 – Yox... Kim deyir ki?..
 
-@@ 402
 **Ulduza** — Ağlı çaşmaq nədir?.. Lap əməlli-başlı kiçləmisən, ay bədbəxtin oğlu...
 
 **Çapar** — Ha-ha-ha... İlahi, bütün bəndələrini hifz elə... Hamıya ağıl və kamal ver!
@@ -12329,7 +12131,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Ulduza** — O, bizi biabır etmək istəyir. 3 övladının sabahını görə bilməyən, öz ailəsinin adını batıran adamdan nə gözləmək olar?.. Kişi, bir öz yaşına, ağarmış başına bax - utan!.. Bu sinnində eşqə düşmüsən?!
 
-@@ 403
+@@ 202
 **Çapar** — Kəs səsini!.. Sən hansı Yaşdan danışırsan?! Xoşbəxtliyin aşı olmur... Yaşın buna nə dəxli var ki?..
 
 **Ulduza** — Bəlkə sevginin nə dəxli var - demək istəyirsən?..
@@ -12374,7 +12176,6 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Maya** — Biz xoşbəxtliyimiz üçün vuruşmuşuq...
 
-@@ 404
 **Çapar** — Biz ömrümüz boyu bir-birimiz axtarmışıq...
 
 **Maya** — Biz neçə illərdir ki, bir-birimizi doğru yol gəlməkdəyik.
@@ -12405,7 +12206,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Çapar** — Alpay, nə sözün var, de, utanıb çəkinmə... Maya özümüzünküdür...
 
-@@ 405
+@@ 203
 **Alpay** — Çapar, bu gün sən özünü olduqca qəribə aparırsan. Elə bil başqa adam olmusan.
 
 **Çapar** — Nə üçün qəribə?.. Əksinə, mən indi özümə həmişəkindən daha çox oxşayıram.
@@ -12442,7 +12243,6 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Alpay** — Doğrusu, mən sənin Maya olduğuna inanmaq istəmirəm...
 
-@@ 406
 **Çapar** — Alpay, o, Madadır...
 
 **Maya** — Mən özümün kim olduğumu sübut etmək iddiasından çox uzağam.
@@ -12483,7 +12283,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Çapar** — Mən həmişə səni arzulamışam, səni, mənim madjakım, Maya... Amma indi sənin bu gəlişin qəfil oldu. Deyəsən mən hazır deyildim bu görüşə... Ürəyim ağrayır... İçimdə bir təlatüm var.
 
-@@ 407
+@@ 204
 **Maya** — Sənin daxilində işıqlı, sirli-sehrli bir dünya var. Həmin dünyanı sən özün yaratmısan... O dünyanın qulu da sən özünsən, ağası da... Sən azad adamsan, Çapar...
 
 **Çapar** — Sənə elə gəlir.
@@ -12518,7 +12318,6 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Çapar** — Mən sənə dedim ki, burada Maya yoxdur. ay adamyeyən!
 
-@@ 408
 **Zənci** — Mən adamyeyən deyiləm... Biz mədəni xalqıq... Mən sadəcə olaraq, xəyanəti bağışlaya bilmirəm...
 
 **Çapar** — Kim sənə xəyanət edib?..
@@ -12549,7 +12348,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Zənci** — Qışqırmayın!.. Özü də hədə-qorxu gəlməyin mənə! Mən Mayanı gözləyəcəyəm! Mən mütləq onu görməliyəm!..
 
-@@ 409
+@@ 205
 **Alpay** — Sürük, redd ol buradan!..
 
 **Zənci** — Dedim ki, mən Mayanı gözləyəcəm!..
@@ -12586,15 +12385,13 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Çapar** — Axı... O, özü belə deyirdi...
 
-@@ 410
 **Alpay** — Deyəsən, gecələr işləyirsən... Yuxusuz qalmısan, Çapar... Yaxşı, mən getdim, sən yat dincəl... Sağ ol! *(Alpay sakitcə çıxıb gedir. Musiqi. Maya asta addımlarla gəlir. Əlini Çaparın çiyninə qoyur. Onlar xoşbəxtcəsinə gülümsəyirlər. Maya əvvəlcə öz şəklinin qarşısında, sonra Çaparın önündə tə’zim edir. Onlar əl-ələ tuturlar)*. Pərdə Son
 
-@@ 411
+@@ 206
 # Sevməsən ölərəm
 
 *(İki hissəli komediya)*
 
-@@ 412
 #### İştirak edirlər
 
 *Xalidə*
@@ -12621,7 +12418,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Bikə** — Ay qız, Afina, vallah, üçaddımlıq yolu gələnəcən üç saat vaxtım gedib.
 
-@@ 413
+@@ 207
 **Afina** — Nədi, yollar bağlı idi?
 
 **Bikə** — Yox ey... Tanışların birindən zorla yaxamı qurtarmamış o biri rast gəlir.
@@ -12658,7 +12455,6 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Bikə** — Salam. Sizə kim lazımdır?..
 
-@@ 414
 **Oğlan** — Mənə?.. İşıqlı küçə, mənzil beş...
 
 **Afina** — Ünvanı düz deyirsiz. Amma bura mənzil deyil. Bir də ki, həmin ünvanda iki otaq var, sizə hansı otaq və ya konkret kim lazımdır?..
@@ -12701,7 +12497,7 @@ Sənin arvadın, uşağın... Oğlunun evlənmək vaxtı çatıb ...
 
 **Bikə** — Amma gözü-qaşı aman oynayırdı ha?.. Yə’ni deyirsən gəlib-gedən çoxdur, hə?..
 
-@@ 415
+@@ 208
 **Afina** — “Çoxdur” dedin qoydun? Ay qız, nə yaxşı bu e’lan məsələsi ağlına gəldi. Yoxsa lap ayaq altda itib batmışdım...
 
 Bikə: - Niyə ki?..
@@ -12740,7 +12536,6 @@ Bikə: - Lap yığıb məni boğaza-onu geymə, belə oturma, elə danışma... 
 
 **Afina** — Qısqancdır də... Sənə möhkəmcə vurulu»... Ay qız, bəlkə psix-zaddır? *(Gülür)*. Bəlkə qəzetdə bir e’lan da özünçün verəsən...
 
-@@ 416
 **Bikə** — Vallah, bayaqdan elə onu fikirləşirəm. Deyəsən, Xalidənin bəxti açılacaq...
 
 **Afina** — Haradan bilirsən?..
@@ -12783,7 +12578,7 @@ Bikə: - Lap yığıb məni boğaza-onu geymə, belə oturma, elə danışma... 
 
 **Kişi** — Bəlkə siz məni ələ salırsınız?.. Birdən hansınızsa Xalidə olar...
 
-@@ 417
+@@ 209
 **Bikə** — Lap tutaq ki, mənəm Xalidə... Çəkin-mayın, sözünüzü deyin...
 
 **Kişi** *(sanki utanır)* — Bəlkə ayrılıqda söhbət edək...
@@ -12834,7 +12629,6 @@ Sağ olun.
 
 **Bikə** — Sağ olun...
 
-@@ 418
 (Kişi getməyə hazırlaşır. Xalidə görünür.
 
 Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina ilə Bikə göz-qaş edib dəhlizdən e’malatxanaya keçirlər)...
@@ -12863,7 +12657,7 @@ Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina il�
 
 **Xalidə** — Niyə ki?..
 
-@@ 419
+@@ 210
 **Bikə** — İndi dizayn kimə gərəkdir? Amma mən-nim işim... Allah bərəkət versin... Gündə bir-iki adamın saçını qayçılayıram, çörək pulum çıxır. Yoxsa sizin kimi oturub sifariş gözləsəm acından ölərəm. *(Diqqətlə Xalidəni süzür)*. Xalidə, saçın yaman uzanıb ey. İstəyirsən bir əl gəzdirim...
 
 **Xalidə** — Yox, Bikə, istəmirəm... Həvəsim yoxdur.
@@ -12896,7 +12690,6 @@ Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina il�
 
 **Bikə** — Yəqin kimdənsə incimisən...
 
-@@ 420
 **Xalidə** — 
 
 – Yox, mən özümdən başqa nec kəsdən inciməmişəm... Amma getməliyəm... Bilirsən, mən diplomatiyanı xoşlamıram.
@@ -12957,7 +12750,7 @@ Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina il�
 
 – Bu, kişilərin öz hüquqdur. Məsələ burasındadır ki, e’lanı mənim adımdan veriblər, özü də iş yerimin ünvanını göstəriblər. Mən bunu özümə qarşı provakasiya, şantaj hesab edirəm. İndi həmin e’lanı çap edən qəzetin redaksiyasından gəlirəm...
 
-@@ 421
+@@ 211
 **Bikə** *(çəkinə-çəkinə)* — Hə?.. Qəzetə getmiş-din?.. Nə üçün?..
 
 **Xalidə** — Mən onları məhkəməyə verəcəyəm. Nə üçün vətəndaşın sənədinə baxmadan e’lan dərc ediblər?
@@ -12990,7 +12783,6 @@ Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina il�
 
 **Xalidə** *(gülür)* — Lap qorxutdun ki, yazığı...
 
-@@ 422
 **Bikə** — Yazıq ilan vursun bu kişilərin hamısını... Bax, onların hamısı ilə bu cür danışmaq lazımdır.
 
 **Xalidə** — Görürsən də, mən nə çəkirəm.
@@ -13023,7 +12815,7 @@ Kişi ilə Xalidə üz-üzə gəlirlər. Kişi diqqətlə onu süzür. Afina il�
 
 **Xalidə** — Mən?!.. Hımm-m... Ola bilər. Mən ki, onun barəsində nec nə demədim.
 
-@@ 423
+@@ 212
 **Bikə** — Yox ey, o da sənin barəndə heç nə demir.
 
 **Xalidə** — Mən tezliklə çıxıb gedəcəyəm...
@@ -13076,7 +12868,6 @@ Xalidə yır-yığın edib çamadanını və əl çantasını götürərək dəh
 
 **Bikə** — Muştuluğumu verin...
 
-@@ 424
 **Afina** — Nə muştuluq, ay qız?
 
 **Bikə** — Qonşun köçüb gedir.
@@ -13119,7 +12910,7 @@ Xalidə yır-yığın edib çamadanını və əl çantasını götürərək dəh
 
 **Afina** — Mən hindusla görüşməliyəm... O, məni gözləyir...
 
-@@ 425
+@@ 213
 **Altay** — Afina, mən ölüm, bu hindusu boşla getsin...
 
 **Bikə** — Niyə ki?.. Hindus yaxşı qızdır. *(Altaya)*. Dünən özün mırt vururdun ki, onunla...
@@ -13140,7 +12931,6 @@ Xalidə yır-yığın edib çamadanını və əl çantasını götürərək dəh
 
 **Afina** *(əlini irəli uzadır)* — Tanış olaq... Mən qonşu e’malatxananın sahibiyəm... Afina xanım...
 
-@@ 426
 **Xalidə** *(onun əlini möhkəm-möhkəm sıxır)* — Tanışlığa şadam. Əfsun bəy...
 
 **Afina** — Əfsun bəy?.. Nə qəribə addır. Amma gözəl!, musiqili səslənir.
@@ -13185,7 +12975,7 @@ Xalidə yır-yığın edib çamadanını və əl çantasını götürərək dəh
 
 **Afina** — Əfsun bəy, bəribaşdan deyim ki, mən bu qonşuluqdan, bu tanışlıqdan çox məmnunam. Bilmirəm Xalidə mənim barəmdə sizə nə deyib? Amma mən... Özümü tə’rifləmək olmasın, mən dostluqda, qonşuluqda çox sədaqətli adamam. Üzünüzə demək olmasın, elə ilk baxışdan görünür ki, siz də çox ziyalı, aliCənab oğlansınız. Mən adamı elə ilk baxışdan tanıyıram...
 
-@@ 427
+@@ 214
 **Xalidə** — Elə mən də...
 
 **Afina** — Əfsun bəy, yəqin ki, yorğunsunuz...
@@ -13224,7 +13014,6 @@ Gedib dondurma yedik...
 
 **Xalidə** — Hiss olunur. *(Çay içə-içə)*.Çaya görə sağ olun...
 
-@@ 428
 **Afina** — Mən ə’la xörəklər bişirirəm. İnşallah, bir dəfə sizi də də’vət edərəm evə...
 
 **Xalidə** — Tək yaşayırsınız?..
@@ -13261,7 +13050,7 @@ Gedib dondurma yedik...
 
 **Xalidə** — Mümkündür.
 
-@@ 429
+@@ 215
 **Afina** — Nə yaxşı! Əfsun bəy, bəlkə bir kofe dəmləyim sizin üçün?..
 
 **Xalidə** — Sağ olun. Zəhmət çəkməyin. Mən gedirəm. Bir azdan qayıdıb gələcəyəm.
@@ -13298,7 +13087,6 @@ Gedib dondurma yedik...
 
 **Afina** — Yenə əl çəkmək istəmirsən ondan? E’landan sonra da...
 
-@@ 430
 **Bikə** — 
 
 – Niyə də əl çəkim ki? yunun adaxlısı ola-ola bizimkilərə girişir. Atəş bir-iki dəfə buraya baş çəkib, elə “Xalidə” deyib - Xalidə eşidir. Bu ifritə onu neçə bişirib-düşürübsə yuxusunda da Xalidə görür. Mən elə buna görə son vaxtlar Atəşə dirsək göstərirəm. Qoy canı çıxsın, sürünsün arxamca ilan kimi.
@@ -13343,7 +13131,7 @@ Gedib dondurma yedik...
 
 – Görəsən, əlindən ayrı nə gəlir? *(Hind-dusa)*. Hinduska, oxuya bilirsən?.. *(Oxuyur)*. Avarəyəm, avarə... Hindü ha, hindu nə...
 
-@@ 431
+@@ 216
 **Hindus** — Ya, ya...
 
 **Bikə** — Hə, deyəsən, oxuya bilir... Hindus olsun, oxumasın? Bu, ola bilməz...
@@ -13400,7 +13188,6 @@ Gedib dondurma yedik...
 
 **Sirac** — Bilmirəm sən hansı e’lanı deyirsən?..
 
-@@ 432
 *(KİŞİ gəlir)*.
 
 **Kişi** — Salam...
@@ -13449,7 +13236,7 @@ Get özündən soruş!
 
 **Sirac** — E’malatxananı dəyişməyə? Məncə onun əvvəllər belə bir fikri yox idi...
 
-@@ 433
+@@ 217
 **Bikə** — Yəqin sonralar belə fikrə düşüb...
 
 Gərək sənə deyəydi də...
@@ -13490,7 +13277,6 @@ Gərək sənə deyəydi də...
 
 **Sirac** — Sağ olun, qızlar. Təşəkkür edirəm. Deməli, adı Əfsun bəy oldu...
 
-@@ 434
 **Bikə** *(ucadan, sanki kiməsə eşitdirmək üçün)* — 
 
 – Bəli, Əfsun bəydir! Bilirsən nə közə! insandır!..
@@ -13537,7 +13323,7 @@ Gərək sənə deyəydi də...
 
 **Xalidə** — Xalidə tapşırıb...
 
-@@ 435
+@@ 218
 **Sirac** — Hımm-m... Deməli, o özü istəmir. Yəqin ünvanını da deməyəcəksiniz...
 
 **Xalidə** — Xeyr...
@@ -13570,7 +13356,6 @@ Gərək sənə deyəydi də...
 
 **Sirac** — Mən xeyli vaxt idi ki, şəhərdə deyildim... Bu gün gəlmişəm...
 
-@@ 436
 **Altay** — Mənim bildiyimə görə, Xalidə e’malat-xanasını Əfsun bəylə dəyişib. Elə dəyilmi, Əfsun bəy?..
 
 **Xalidə** — Bəli, elədir...
@@ -13601,7 +13386,7 @@ Gərək sənə deyəydi də...
 
 **Afina** — Altay?.. Hə, Altay!.. Görəsən o nə üçün axtarır məni?..
 
-@@ 437
+@@ 219
 **Xalidə** — Nişanlınız deyil?..
 
 **Afina** — Kim? Altay? Yox, siz nə danışırsınız? Nə nişanlı?.. O, evli adamdır... Bunu Bikə deyib sizə?..
@@ -13622,7 +13407,6 @@ Beləsinə bel bağlamaq olarmı? Beləsindən bir yaxşı ad qalarmı? Onun ü�
 
 **Afina** — Mən Altayı yalançı, üzr istəyirəm, yüngül əxlaqlı adam kimi tanıyıram. Daha dəqiqi, onu tanıyanlar belə deyirlər...
 
-@@ 438
 **Xalidə** — 
 
 – Doğrusu, mənə elə ‘gəldi ki, siz Altayın nişanlısı, ya da arvadısınız?..
@@ -13649,7 +13433,7 @@ Beləsinə bel bağlamaq olarmı? Beləsindən bir yaxşı ad qalarmı? Onun ü�
 
 **Afina** — Qız ha! Bəyəm görmürsünüz onu? Qız nədir, Əfsun bəy?! O, özünü cavan göstərmək üçün min cür hoqqadan çıxır. Parikmaxerdi. Arabir saçıma əl
 
-@@ 439
+@@ 220
 436 gəzdirir... Yoxsa menim onunla ne işim? Bilirsiz, men sırtıq qadınları xoşlamıram...
 
 **Xalidə** — Bikə sırtıqdır?..
@@ -13688,7 +13472,6 @@ Beləsinə bel bağlamaq olarmı? Beləsindən bir yaxşı ad qalarmı? Onun ü�
 
 **Afina** — Hə... yəqin nekime işi düşüb...
 
-@@ 440
 **Xalidə** — 
 
 – Mən onu düz-əməlli bir qız bilir-dim. Heyif zənnimə...
@@ -13731,7 +13514,7 @@ Beləsinə bel bağlamaq olarmı? Beləsindən bir yaxşı ad qalarmı? Onun ü�
 
 **Bikə** — Bikə... Bikə xanım...
 
-@@ 441
+@@ 221
 **Sirac** — Közə! adınız var. Elə özünüz də gözəlsiniz.
 
 **Bikə** — Doğrudan?
@@ -13772,7 +13555,6 @@ Beləsinə bel bağlamaq olarmı? Beləsindən bir yaxşı ad qalarmı? Onun ü�
 
 **Bikə** — Nə olsun ki?.. Məhəbbət günə-aya baxmır ki... Bə’zən adam bir anda aşiq olur, ağlını itirir...
 
-@@ 442
 **Sirac** — Görək ağıl itməsin, Bikə xanım...
 
 **Bikə** — Elədir...
@@ -13817,7 +13599,7 @@ Sən fikir vermə...
 
 **Sirac** — Burada təəccüblü nə var ki?.. Onlar tanışdırlar. Hələ Xalidəni görməmişəm; bəlkə də onlar elə tələbə yoldaşı-zad olublar... E’malatxanalarini dəyişiblər. Mən belə şeylərə soyuqqanlı yanaşan adamam.
 
-@@ 443
+@@ 222
 **Bikə** — Mən nə deyirəm ki?.. Təki sən deyən olsun.
 
 **Sirac** — Nə çox mə’nalı tərzdə danışırsan... Bəlkə nəsə bir şey görüb hiss etmisən?.. Düzünü de!..
@@ -13844,7 +13626,6 @@ Sən fikir vermə...
 
 **Bikə** — Doğrudan?.. Həqiqi sözündür?.. Nəsə inanmağım gəlmir.
 
-@@ 444
 **Sirac** — Nə üçün?..
 
 **Bikə** — İndiki kişilərə inanmaq - dəryada balıq sövdasıdır...
@@ -13885,7 +13666,7 @@ Sən fikir vermə...
 
 **Bikə** — Bəs hindus?.. Afina onsuz bir addım da atmır...
 
-@@ 445
+@@ 223
 **Sirac** — Deyəsən, sizin o hindusa da Alta vurulub... Mənə belə gəlir...
 
 **Bikə** — Allah vurmuşdu Altayı... O, niyə kişi olur?..
@@ -13926,7 +13707,6 @@ Sən fikir vermə...
 
 **Xalidə** — İkimiz?..
 
-@@ 446
 **Sirac** — Yox, ikimiz niye? Dördümüz, lap elə beşimiz - siz, mən. Afina. Bikə. bir də hindus. Lap Altayı da götürə bilərik... Olarıq altı...
 
 **Xalidə** — Siz subaysız, Sirac bəy?..
@@ -13957,7 +13737,7 @@ Sən fikir vermə...
 
 **Sirac** — Ay sağ ol! Vur gəlsin bura. *(Əlini irəli uzadır. Xalidə onun ovcuna vurur)*. Ay sağ ol!
 
-@@ 447
+@@ 224
 Amma Əfsun bəy, əllərin kiçik, zərif olsa da çox güclüdür... Yaxşı, onda qızlara deyim hazırlaşsınlar.
 
 **Xalidə** — Qızlar hanı?..
@@ -13998,7 +13778,6 @@ Amma Əfsun bəy, əllərin kiçik, zərif olsa da çox güclüdür... Yaxşı, 
 
 **Afina** — Guya özün bilmirsən nə olub? Sən nə vaxtdan subay olmusan?
 
-@@ 448
 **Altay** *(pauza)* — Subay deyəndə ki? Sevginin subaylığa-evliliyə nə dəxli?..
 
 **Afina** — Əl çək yaxamdan! Az danış!..
@@ -14029,7 +13808,7 @@ Amma Əfsun bəy, əllərin kiçik, zərif olsa da çox güclüdür... Yaxşı, 
 
 **Bikə** — Hindusdur, Afinanın rəfiqəsidir.
 
-@@ 449
+@@ 225
 **Afina** — Ay qız, rəfiqə nədir? Sirac, Bikə zarafat edir... O, sadəcə mənim tanışımdır...
 
 **Bikə** — O, hindistan gözəlidir.
@@ -14066,7 +13845,6 @@ Məhəbbətin yaşı yoxdur.
 
 *(Musiqi. Hind mahnısı səsləndirilir. Hindus ortaya düşüb rəqs edə-edə oxuyur. O, oxuduqca çiyinlərini, əndamını oynadır. Ona tamaşa edənlər əl vurur, alqışlayırlar)*.
 
-@@ 450
 ### II pərdə
 
 *(Həmin məkan. Hadisələr əsasən qoşa e’malat-xanaların qənşərindəki ümumi dəhlizdə cərəyan edir. “Şved stolu” açılıb - hamı ayaqüstədir. Arabir qadınlar - Afina ho Bikə qib-qaçaq üçün emalatxanaya gedib-gəlirlər. Yenə musiqi səslənir. Yenə Hindus oxuyur, rəqs edir. İştirakçılar yenə əl çalırlar. Az sonra ALTAY gəlir; əlində bağlama var)*.
@@ -14097,7 +13875,7 @@ Məhəbbətin yaşı yoxdur.
 
 **Xalidə** — Bəli, elədir...
 
-@@ 451
+@@ 226
 **Sirac** — Hə, Alta, yəqin ki, səni bu məclisə bağlayan tellər var...
 
 **Altay** — Tel deyəndə ki... Buradakıların hamısı dostlar-tanışlardır... Afina xanım, Bikə xanım... Əfsun bəylə təzəlikcə tanış olmuşuq... Hinduska da ki, can-çiyərimizdir...
@@ -14132,7 +13910,6 @@ Məhəbbətin yaşı yoxdur.
 
 **Sirac** — Əfsun bəy, belə bir təklif var ki, hindus emalatxanaya keçib öz paltarını geysin... Biz də bala-bala nuş edək... İndi onu kim başa salsın?..
 
-@@ 452
 Hindçə anlayan-bilən var ki?.. Bikə, sən bilmirsən onun dilini?..
 
 **Bikə** — Atəş olsaydı... O, bir az bilir...
@@ -14159,7 +13936,7 @@ Hindçə anlayan-bilən var ki?.. Bikə, sən bilmirsən onun dilini?..
 
 **Bikə** — Doğrudan, yaman həyalı qızdır bu Hindus ölmüş...
 
-@@ 453
+@@ 227
 **Afina** — Bikə, sənə bir söz deyim, amma aramızda qalsın...
 
 **Bikə** — Nə olub ki?..
@@ -14194,7 +13971,6 @@ Hindçə anlayan-bilən var ki?.. Bikə, sən bilmirsən onun dilini?..
 
 **Afina** — Demişəm ki. sevməsən ölərəm... O, görürsən necə ağayana, ləyaqətli adamdır...
 
-@@ 454
 **Bikə** — Amma həm də incə-minçədir o - lap qız kimi...
 
 **Afina** — Yaxşı ki, qız olmayıb... Yoxsa bu Altay kimisi onu da yoldan çıxarardı.
@@ -14237,7 +14013,7 @@ Gözlərimdə dolarsanmı?
 
 Mən “öl” - desəm ölərsənmi?
 
-@@ 455
+@@ 228
 **Hindus** — No-no-no!..
 
 **Altay** — İndi yallı gedərsənmi?
@@ -14276,7 +14052,6 @@ Mənimlə rəqs edərsənmi?
 
 **Sirac** — Gedək, baxaq, tanış olaq...
 
-@@ 456
 *(Sirac, Altay, Bikə, Hindus e’malatxanaya gedirlər)*.
 
 **Afina** — Mən sənə bir söz demək istəyərəm, Əfsun bəy...
@@ -14303,7 +14078,7 @@ Mənimlə rəqs edərsənmi?
 
 **Xalidə** — Qalxın, xanım. Sizə nə olub? Xəstə deyilsiniz ki?..
 
-@@ 457
+@@ 229
 **Afina** — Mən eşq xəstəsiyəm. Əfsun bəy. Ürəyinə ayrı şey gəlməsin. Mən tamamilə sap-sağlam bir qızam.
 
 **Xalidə** — Şükür. dedim birdən xəstə olarsız...
@@ -14324,7 +14099,6 @@ Mənimlə rəqs edərsənmi?
 
 **Xalidə** — Eşqin badəsini içmişəm, ay qız, hicran körpüsündən keçmişəm, ay qız, Məhəbbətdən kəfən biçmişəm, ay qız, Ölsəm torpağınam, qalsam səninəm.
 
-@@ 458
 **Afina** — E’tiraf edim ki, mən indiyəcən həqiqi eşqin olduğuna inanmamışam. Əfsun bəy. Vaxt olub ki, sevgidən söz açanlara gülmüşəm, sevənləri ələ salmışam. Amma indi dərk edirəm ki, özüm öz tə-taleyimə, öz gələcəyimə gülürəmmiş. Bu günümü ələ salırammış, Əfsun bəy!.. Amandır, Əfsun bəy, qınama məni. Məndən inçimirsiz ki, Əfsun bəy?..
 
 **Xalidə** — Qətiyyən!..
@@ -14343,7 +14117,7 @@ Mənimlə rəqs edərsənmi?
 
 **Altay** — Dayan bir görüm! Nə “no-no”, ay zalım qızı! Sən ayrı söz bilmirsən? “No-no!” Özün də sakit ol! Bildin? Yoxsa çin kimi elə qışqırırsan ki, elə bil tutub səni yeyən var. Deyəsən hindistanda öpüşmək qadağandır, hə? Bəs onla nə edək, nelyayək?.. Bəlkə buradan çıxıb gedək bizə? Qəm eləmə, yer-yurd var. Bəs sən tək qalırsan? *(Barmağı ilə tək işarəsini göstərir)*. Yoxsa əhl-əyalın var? Ərin də, ərin?
 
-@@ 459
+@@ 230
 *(Əllərini birləşdirir)*. Var?.. Ay qız, hindus, gözlərini niyə döyürsən?.. Bir cavab ver görüm! (hindusu özünə sarı çəkir). Sakit ol ha!..
 
 **Hindus** — No - no!.. Tfu-tfu!..
@@ -14354,7 +14128,6 @@ Mənimlə rəqs edərsənmi?
 
 **Altay** — Bura bax. mən səni qanun-qayda ilə ala-cam. Qulaq as. bir sən mənə de görüm, hindlilər müsəlmandır, yoxsa xristian?.. Yox, deyəsən sizin dininiz ayrıdır. Rac Qapur sağdır, yoxsa ölüb? Rac Qapur! Eşitmisən? Gözünü niyə döyürsən?.. Gəl bir maç eləyim səni. *(Oxuyur)*. Hindustani, hindustani, hi-i-i, hi-hi-hi!.. Hə, necədir? Oxu də! Sən öl, oxumasan səni...
 
-@@ 460
 **Hindus** *(geri çəkilib qışqırır)* — No! No!.. An moment...
 
 *(Musiqi. Altay Hindusun qarşısında oxuyur. Hindus ritmə uyğun hərəkət edir)*.
@@ -14379,7 +14152,7 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 **Bikə** — Bəs nədədir?.. Millətimizin adını niyə batırırsan, biabır edirsən?
 
-@@ 461
+@@ 231
 **Altay** — 
 
 – Əksinə. Mən həmişə millətimə başucalığı gətirmişəm. Mən pis bir iş görmürəm ki! Hindlilər həssas, duyğulu adamlardır. Onlar təmiz eşqin, odlu məhəbbətin nə olduğunu bütün millət-lərdən yaxşı başa düşürlər. Mən də bu xanıma öz eşqimi bəyan edirəm. Burada pis nə var ki?..
@@ -14424,7 +14197,6 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 – Alta, özünü ələ al!.. Bizim barəmizdə pis rə’y yaratma...
 
-@@ 462
 **Bikə** — Özü də emiqrant yanında...
 
 **Altay** *(Hindusun qoluna girir)* — Gəl bu yana, sən bunlara fikir vermə. Provakasiyalara uyma! Separat danışqlara getmə! Ekstremistlərə inanma! İnan-mə!.. Axı, hindlilər qədim. müdrik xalqdır. Qədim mədəniyətin beşiyidir Hindistan! Bunlar mənə tarixdən dərs keçmək istəyirlər. Qoy keçsinlər! Amma bilmirlər ki, mən səninlə birlikdə yeni bir tarix yaradıram. Yeni tarixin banisi biz olacağıq. İnşallah!
@@ -14443,7 +14215,7 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 **Sirac** — Eh... Sağolmuş, bir milyard adamdan bir nəfəri kimin yadına düşəsidir ki?..
 
-@@ 463
+@@ 232
 **Bikə** — Yox elə demə. Hindlilər prinsipial millətdir. *(Pauza)*. Ataşı haradan alım?..
 
 **Sirac** — Atəş kimdir e]? Hindşünasıdır?..
@@ -14478,7 +14250,6 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 **Bikə** — Gələcək nədir ey?! Gələcək!.. Boş şeydir!.. Sən bu gündən danış! Özünə bab adamla otur-dur!.. Məsələn, şəxsən mən sadə oğlanları sevirəm... O qədər istəyənim var ki... Hamısına dirsək göstərmişəm. *(Nazlanır, əzilib-büzülür)*. İndi hər adama bel bağlamaq, ürək qızdırmaq olur ki'?.. Düz demirəm, Sirac'..
 
-@@ 464
 **Sirac** — Elədir...
 
 *(OQLAN gəlir)*.
@@ -14519,7 +14290,7 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 **Oğlan** — Yaxşı, sonra danışarıq... *(Gedir)*.
 
-@@ 465
+@@ 233
 **Sirac** — Deyəsən, bütün şəhər Xalidəni axtarır...
 
 **Bikə** — Lap sadəlövh adamsan, Sirac. Sənin Xalidəni tanımağına hələ min il lazımdır.
@@ -14546,7 +14317,6 @@ Sən gözümün üstəsən, Gəl, könlümü istə, sən. Gözəlim, sən istəs
 
 **Xalidə** — Elədir...
 
-@@ 466
 **Sirac** — Yox, mən sadəcə olaraq hindistanın adını çəkdim, hind qızlarının yox...
 
 **Altay** — Siz öz gözəllərinizin sağlığına için, mən də öz gözəlimin.
@@ -14591,7 +14361,7 @@ Qorxuram əlindən üzülsün əlim.
 
 Sevməsən ölərəm, ölərəm, gülüm.
 
-@@ 467
+@@ 234
 **Sirac** *(Bikəyə)* — 
 
 Şimşəyəm, sinəndə çaxa bilmirəm,
@@ -14632,7 +14402,6 @@ Sevməsən ölərəm, ölərəm, gülüm.
 
 **Altay** — Sirac, özün bilirsən, mənim işim elədir ki, tez-tez xarici ölkələrə getməli oluram. Səmimi sözümdür, həm Qərb, həm də Şərq ölkələrinin çoxunda mən Əfsun bəyin adını eşitmişəm. Bə’zən elə yerlər olub ki, heç orada bizim məmləkətin adını eşitməyiblər, amma Əfsun bəyin adını çəkən kimi çoxlarının üzünə təbəssüm qonur: “A-a-a... Mister
 
-@@ 468
 Əfsun bek!"
 
 Mən Əfsun bəylə eyni əsrdə, eyni şəhərdə yaşadığım üçün fəxr edirəm. O, sözün həqiqi mə’nasında bizim dünya şöhrətli dizaynerimizdir.
@@ -14677,7 +14446,7 @@ Xalidənin də adını əlavə etmək istərdim.
 
 **Altay** — Yaxşı, üçlüyün sağlığına içək...
 
-@@ 469
+@@ 235
 Bikə: - Üçlük nədir?..
 
 **Altay** — Ana, oğul. bir də müqəddəs ruh...
@@ -14722,7 +14491,6 @@ Bikə: - O, dünya şöhrətli sənətkardır...
 
 *(İçirlər)*
 
-@@ 470
 **Afina** — Közə! gündür, elə deyilmi, Əfsun bəy?..
 
 **Xalidə** — Bəli, elədir...
@@ -14757,7 +14525,7 @@ Bikə: - O, dünya şöhrətli sənətkardır...
 
 **Səslər** — Hə, bu başqa məsələ!.. Rəqs edək!.. Hindistanı!.. Avarəyəm-avarə!..
 
-@@ 471
+@@ 236
 (Hind rəqsi ifa olunur. Əvvəlcə Hindus qollarının qaldırıb meydana atılır. Sonra Altay, Sirac, Bikə ona qoşulur. Afina guya utanır. Amma Xalidə (Əfsun bəy) onu də’vət edərkən qol götürüb şıdırğı rəqs edir... Mahnın ritmi get-gedə sür’ətlənir. Hindus mahnı ifa edir, oynayanlar ona qoşulub oxuyurlar. Nəhayət, musiqi və mahnı başa çatır).
 
 **Sirac** — Altay, vallah, xoşbəxt adamsan. Əşi, bu Hindus doğrudan da qiyamət qız imiş!..
@@ -14788,7 +14556,6 @@ Bikə: - O, dünya şöhrətli sənətkardır...
 
 **Sirac** — Görmürsən şəvə kimidir saçı?!.
 
-@@ 472
 **Bikə** — Əşi, o saçını boyayır!.. Eh, beləsi də adını kişi qoyub!.. Heç olmasa Əfsun bəydən nümunə götürsün!
 
 **Afina** — Əfsun bəydən çoxları nümunə götür-malıdır!.. Əfsun bəy, deyəsən darıxırsınız!..
@@ -14825,7 +14592,7 @@ Bikə: - O, dünya şöhrətli sənətkardır...
 
 *(Əfsun bəy Afinanın qolundan tutur, onlar e’malatxanaya keçirlər)*.
 
-@@ 473
+@@ 237
 **Sirac** — Mən başa düşə bilmirəm, Xalidəni niyə istəmirlər burada?..
 
 **Bikə** — Xalidə təkəbbürlüdür...
@@ -14864,7 +14631,6 @@ Mərddir... Mənə elə gəlir ki, insanlar, həm də cılız insanlar, mərdlə
 
 **Sirac** — Əlbəttə!.. Sevmək lazımdır insanları!.. Mən bütün insanları sevirəm, o cümlədən səni. Sevməsəm ölərəm!..
 
-@@ 474
 **Bikə** — Of-f-f... Aman Allah, hamı sevir, hamı ölür... Almə, amandır!..
 
 **Sirac** — Yoxsa, inanmırsan?.. *(Bikənin əlindən tutur)*. Sevməsən ölərəm!..
@@ -14895,7 +14661,7 @@ Mərddir... Mənə elə gəlir ki, insanlar, həm də cılız insanlar, mərdlə
 
 **Altay** — Mən özümü öldürə bilərəm, hindus. Mənə indiyəcən «yox» deyən olmayıb! Hindusum, hindusum, gözəl! Hindusum!.. YALAN DEYİRƏMSƏ, İNDİ QAN QUSUM.
 
-@@ 475
+@@ 238
 SEVİRƏM ey. SEVMƏSƏN ÖLƏRƏM!..
 
 **Sirac** — MƏN İNDİYƏNƏCƏN ÜRƏYİMLƏ SEVMİŞƏM.
@@ -14936,7 +14702,6 @@ SEVMƏSƏN ÖLƏRƏM. *(DİZ ÇÖKÜR)*. BİKƏ...
 
 **Bikə** *(Hindus)* — Hindus? ATƏŞ, BU SƏNSƏN?.. AY GİC, ÖZÜNÜ NƏ KÖKƏ SALMISAN?!.
 
-@@ 476
 **Sirac** — Xalidə, bağışla məni... Mən elə-belə... Burada səni axtarırdım...
 
 **Altay** — Pəh, atonnan!.. Hindus, mən ölüm, sən kimsən - Hindus yoxsa... iblis?..
@@ -14973,7 +14738,7 @@ SEVMƏSƏN ÖLƏRƏM. *(DİZ ÇÖKÜR)*. BİKƏ...
 
 *(Xalidə bir əlini Kişiyə, digərini Oğlana sarı uzadır. Onlar əl-ələ tuturlar. Sonra hamı bir-birinin əlindən yapışır. Musiqi. Xorla oxuyurlar)*.
 
-@@ 477
+@@ 239
 **Xor** — Gəlin çıraq maskamızı,
 
 Qoy görünsün üzümüz.

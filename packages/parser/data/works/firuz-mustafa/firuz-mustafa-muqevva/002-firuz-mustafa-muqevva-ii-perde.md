@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9862&pno=3'
 status: DRAFT
 ---
 *(Yataq otağı. Qadın ciddi üslubda tikilmiş kostyum geyib. Pəncərənin qarşısındakı müqəvva da kostyumdadır. Müqəvvaya ağ köynək geydirilib, boynuna qalstuk bağlanılıb, gözlüklüdür. Qadın zövqlə keyini». Saç düzümü müasirdir. Yerişi inamlıdır, qətiyyətlidir. Otaqda vargəl etdikcə ayaqqabısının dəbə-nı taqqıldayır. Yamaq otağında da telefon və televizor var. Televizorda qısa fasilələrlə verilişlər göstərilir. Arabir musiqi parçaları səsləndirilir)*.
