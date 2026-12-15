@@ -9,7 +9,7 @@
    they outrank the base rule for the same selector.
    ───────────────────────────────────────────────────────────── */
 
-/* Inter, Literata and Noto Naskh Arabic are self-hosted through next/font (app/layout.tsx) */
+/* Inter, Literata and Noto Naskh Arabic are in the repository (fonts.css, fonts-full.css) */
 
 /* ── Tokens — light ─────────────────────────────────────────── */
 :root {

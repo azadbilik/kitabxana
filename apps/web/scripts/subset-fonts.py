@@ -1,8 +1,8 @@
-"""Cuts the small font files every page loads (public/fonts) out of the full ones next/font ships.
+"""Cuts the small font files every page loads (public/fonts) out of the full ones (public/fonts/full).
 
 The full Latin-extended files hold hundreds of letters; the library uses seven of them (ə ğ ş and
 their capitals, İ), and transliterations a few long vowels. Weights are cut to 400-700, all the
-design uses. Needs a build first (.next), then:
+design uses. After scripts/fetch-fonts.mjs brought a new Inter or Literata:
 
   uv run --with fonttools --with brotli python apps/web/scripts/subset-fonts.py
 
@@ -19,7 +19,7 @@ V = 1
 WEB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AZ = 'əƏğĞşŞİāĀīĪūŪ'
 
-for path in sorted(glob.glob(f'{WEB}/.next/static/media/*.woff2')):
+for path in sorted(glob.glob(f'{WEB}/public/fonts/full/*.woff2')):
     font = TTFont(path)
     family = font['name'].getBestFamilyName() or ''
     name = next((n for n in ('Inter', 'Literata') if family.startswith(n)), None)

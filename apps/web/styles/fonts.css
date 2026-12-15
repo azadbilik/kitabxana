@@ -2,7 +2,7 @@
  * The small font files every page loads: basic Latin, and the Azerbaijani letters on their own
  * (ə ğ ş İ and the long vowels of transliterations), weights 400-700. Cut from the full files by
  * scripts/subset-fonts.py. Anything else (Cyrillic, a rare accent) comes from the full families
- * of next/font, next in --font-serif and --font-ui, and loads only where a page has it.
+ * (fonts-full.css), next in --font-serif and --font-ui, and loads only where a page has it.
  * The upright ones are preloaded in app/layout.tsx.
  */
 @font-face {
