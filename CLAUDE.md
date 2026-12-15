@@ -67,6 +67,7 @@ pnpm --dir apps/api similar [--galaxy <dir>] [--dry-run]   # after rebuilding th
 - Three UI languages: az (default), ru, en
 - next-intl for frontend routing: Azerbaijani has no prefix (`/works/...`), then `/ru/...`, `/en/...`. Build links with `localePath(locale, path)` from `apps/web/lib/i18n.ts`; old `/az/...` URLs 308 to the unprefixed path (middleware)
 - Message files in `apps/web/messages/`
+- The browser gets only the namespaces listed in `apps/web/lib/client-messages.ts`: the common ones from the layout, others by wrapping the component in `<PageMessages of="…">`. A client component that uses a new namespace needs it added there (a test checks)
 
 ## Design
 One design, **Nar**, in light and dark; readers may switch to the **Gazette** look (header button, `localStorage.skin`, `<html data-skin="gazette">`, `styles/gazette.css` re-skins Nar: tokens, type, edges, ornaments, never layout). Full system in `apps/web/DESIGN.md`.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { contentsPage, contentsSummary } from './collections.service';
+import { aboutAuthor, contentsPage, contentsSummary } from './collections.service';
 
 describe("a long book's contents, a page at a time", () => {
   it('gives a book of up to 600 parts whole, and any book when no page is asked for', () => {
@@ -18,5 +18,18 @@ describe("a long book's contents, a page at a time", () => {
       words: { POEM: 15, PROSE: 7 },
       kinds: [{ genre: 'POEM', form: null, year: null }, { genre: 'PROSE', form: null, year: 1900 }],
     });
+  });
+});
+
+describe("the start of an author's biography", () => {
+  it('is plain text ending with a whole sentence, not at an initial', () => {
+    const bio = `## Həyatı\n\n**M. F. Axundov** [Şəkidə](https://x) doğulub. ${'Uzun cümlə burada davam edir. '.repeat(18)}Sonra M. F. ${'a'.repeat(200)}`;
+    const about = aboutAuthor(bio)!;
+    expect(about.startsWith('M. F. Axundov Şəkidə doğulub.')).toBe(true);
+    expect(about.endsWith('davam edir.')).toBe(true);
+    expect(about.length).toBeLessThanOrEqual(600);
+  });
+  it('is nothing without a biography', () => {
+    expect(aboutAuthor(null)).toBeNull();
   });
 });

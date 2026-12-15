@@ -396,6 +396,19 @@ function roman(s: string): number {
   return n;
 }
 
+/** The literature tree's eras a century runs through; emigration and the south, which have no years of their own, left out */
+export function erasOfCentury(century: number): Era[] {
+  const from = (century - 1) * 100;
+  let start = -Infinity;
+  return ERAS.filter((era) => {
+    if (era.until === undefined && era.key !== 'independence') return false;
+    const end = era.until ?? Infinity;
+    const overlaps = start < from + 100 && end > from;
+    start = end;
+    return overlaps;
+  });
+}
+
 /** The year an author was most active: born + 35 (not past death), else death − 15, else mid-century of `period` */
 export function floruit(a: Pick<TreeAuthor, 'bornYear' | 'diedYear' | 'period'>): number | null {
   if (a.bornYear) return a.diedYear ? Math.min(a.bornYear + 35, a.diedYear) : a.bornYear + 35;

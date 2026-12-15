@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { AccessibilitySettings } from '@/components/a11y/AccessibilitySettings';
 import { loadPage } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
@@ -24,7 +25,9 @@ export default async function AccessibilityPage({ params }: Props) {
         <h1>{page.title}</h1>
       </header>
       <div className="ornament" />
-      <AccessibilitySettings />
+      <PageMessages of="a11y">
+        <AccessibilitySettings />
+      </PageMessages>
       <article className="page-prose" dangerouslySetInnerHTML={{ __html: page.html }} />
     </div>
   );

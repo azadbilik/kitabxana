@@ -11,6 +11,7 @@ import { AuthorPortrait } from '@/components/authors/AuthorPortrait';
 import { Pagination } from '@/components/ui/Pagination';
 import { authorsPath, parseAuthorFacets, type AuthorFilters as Filters } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
+import { erasOfCentury, type L } from '@/lib/canon';
 import { centuryLabel, getLabels } from '@/lib/labels';
 
 export const dynamic = 'force-dynamic';
@@ -114,6 +115,8 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
     getTranslations({ locale, namespace: 'home' }),
     getLabels(locale),
   ]);
+  const lang = (locale in { ru: 1, en: 1 } ? locale : 'az') as keyof L;
+  const eras = filters.century && !view.letter && result.meta.page === 1 ? erasOfCentury(filters.century) : [];
   /** The same list with one choice changed; any change starts again from page one */
   const href = (change: Partial<View>) => authorsPath(locale, filters, { ...view, page: undefined, ...change });
   const pill = (active: boolean) => ({ className: `pill ${active ? 'active' : ''}`, 'aria-current': active ? ('true' as const) : undefined });
@@ -122,6 +125,11 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
     <div className="container page-content authors-page">
       <header className="page-header page-header--start">
         <h1>{heading}</h1>
+        {eras.map((era) => (
+          <p key={era.key} className="page-lead">
+            <Link href={localePath(locale, '/agac')} prefetch={false}>{era.title[lang]}</Link> ({era.when}). {era.gist[lang]}
+          </p>
+        ))}
       </header>
 
       <AuthorFilters locale={locale} current={filters} keep={{ show: view.show, sort: view.sort }} />

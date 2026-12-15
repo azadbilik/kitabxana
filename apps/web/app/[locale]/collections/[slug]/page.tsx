@@ -105,6 +105,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   const t = await getTranslations({ locale, namespace: 'book' });
   const reading = await getTranslations({ locale, namespace: 'reading' });
   const home = await getTranslations({ locale, namespace: 'home' });
+  const tAuthors = await getTranslations({ locale, namespace: 'authors' });
   const labels = await getLabels(locale);
   const collection = (await api.getCollection(slug, locale, contentsNo(c)).catch(notFoundOn404)) as any;
 
@@ -309,6 +310,22 @@ export default async function CollectionPage({ params, searchParams }: Props) {
               href={(n) => localePath(locale, `/collections/${slug}`) + (n > 1 ? `?c=${n}` : '') + '#book-contents-title'}
             />
           )}
+        </section>
+      )}
+
+      {collection.author.about && (
+        <section className="book-about" aria-labelledby="book-about-title">
+          <h2 className="shelf-title" id="book-about-title">{t('about_author')}</h2>
+          <p className="book-description">
+            {collection.author.about}{' '}
+            <Link
+              prefetch={false}
+              href={localePath(locale, `/authors/${collection.author.slug}`)}
+              aria-label={`${tAuthors('bio_more')}: ${authorName}`}
+            >
+              {tAuthors('bio_more')}
+            </Link>
+          </p>
         </section>
       )}
 

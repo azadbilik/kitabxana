@@ -74,6 +74,7 @@
     "bio_only_az": "Bioqrafiya hələ yalnız azərbaycancadır.",
     "bio_read_az": "Azərbaycanca oxu",
     "no_results": "Heç nə tapılmadı",
+    "meta_description": "{name}: {count} əsəri Kitabxana.az-da. Pulsuz oxuyun.",
     "list_description": "{heading}: {count} müəllif — bioqrafiyaları və əsərləri.",
     "bio_from_wikipedia": "Mənbə: Vikipediya — «{title}»",
     "bio_translated_from": "{wiki} Vikipediyadakı «{title}» məqaləsinin tərcüməsi",
@@ -557,6 +558,7 @@
     "sort_label": "Sıralama"
   },
   "book": {
+    "about_author": "Müəllif haqqında",
     "start": "Oxumağa başla",
     "opening": "Kitabın başlanğıcı",
     "contents": "Məzmun",

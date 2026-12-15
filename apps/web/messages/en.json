@@ -74,6 +74,7 @@
     "bio_only_az": "The biography is only in Azerbaijani so far.",
     "bio_read_az": "Read it in Azerbaijani",
     "no_results": "No results found",
+    "meta_description": "{name}: {count, plural, one {# work} other {# works}} on Kitabxana.az. Free to read.",
     "list_description": "{heading}: {count, plural, one {# author} other {# authors}} — biographies and works.",
     "bio_from_wikipedia": "Source: Wikipedia — “{title}”",
     "bio_translated_from": "Translated from “{title}” in the {wiki} Wikipedia",
@@ -557,6 +558,7 @@
     "sort_label": "Order"
   },
   "book": {
+    "about_author": "About the author",
     "start": "Start reading",
     "opening": "How it begins",
     "contents": "Contents",

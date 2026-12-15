@@ -6,6 +6,7 @@ import { Footer } from '@/components/layout/Footer';
 import { SkipLink } from '@/components/layout/SkipLink';
 import { NotFoundContent } from '@/components/layout/NotFoundContent';
 import { AccountProvider } from '@/components/account/AccountProvider';
+import { COMMON_MESSAGES, pickMessages } from '@/lib/client-messages';
 
 /** The tab title in the reader's language; not-found pages are noindex either way */
 export async function generateMetadata(): Promise<Metadata> {
@@ -20,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
  */
 export default async function RootNotFound() {
   const locale = await getLocale();
-  const messages = await getMessages();
+  const messages = pickMessages(await getMessages(), COMMON_MESSAGES);
   const nav = await getTranslations('nav');
 
   return (

@@ -77,12 +77,13 @@ const BR = /<br\s*\/?>/;
 /**
  * The address of one couplet (`#b7`) or line (`#l12`), and its number for the margin. The
  * number is drawn by CSS from `data-n`, so it is never part of copied or read-out text;
- * every fifth one is marked, which is all the margin shows.
+ * every fifth one is marked, which is all the margin shows. ReadingView makes a click on it
+ * put the line's address in the address bar.
  */
 function anchor(prefix: 'b' | 'l', n: number): { id: string; mark: string } {
   return {
     id: ` id="${prefix}${n}"`,
-    mark: `<a class="verse-no${n % 5 === 0 ? ' verse-no--fifth' : ''}" href="#${prefix}${n}" data-n="${n}" aria-hidden="true" tabindex="-1"></a>`,
+    mark: `<span class="verse-no${n % 5 === 0 ? ' verse-no--fifth' : ''}" data-n="${n}" aria-hidden="true"></span>`,
   };
 }
 

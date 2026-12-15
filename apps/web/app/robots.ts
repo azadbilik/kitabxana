@@ -6,7 +6,8 @@ export const dynamic = 'force-dynamic';
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: '*', allow: '/', disallow: ['/admin', '/search', '/*/search'] },
+    // The files: large scans, and EPUBs made on request; their pages are what should be found
+    rules: { userAgent: '*', allow: '/', disallow: ['/admin', '/search', '/*/search', '/api/scans/', '/api/*/download'] },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

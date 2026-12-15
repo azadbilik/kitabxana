@@ -4,6 +4,7 @@ import { pageMetadata } from '@/lib/seo';
 import { api } from '@/lib/api';
 import { BRANCH_ORDER, ERAS, GAPS, MISSING, floruit, placeAuthor, type TreeAuthor } from '@/lib/canon';
 import { THREADS } from '@/lib/threads';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { LiteratureTree, type TreeEra, type Leaf } from '@/components/tree/LiteratureTree';
 import type { TreeThread } from '@/components/tree/Threads';
 import '@/styles/tree.css';
@@ -118,7 +119,9 @@ export default async function TreePage({ params }: { params: Promise<{ locale: s
 
   return (
     <div className="container page-content tree-page">
-      <LiteratureTree eras={eras} threads={threads} />
+      <PageMessages of="tree">
+        <LiteratureTree eras={eras} threads={threads} />
+      </PageMessages>
       <p className="tree-foot">{t('footnote')}</p>
     </div>
   );

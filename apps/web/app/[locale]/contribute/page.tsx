@@ -4,6 +4,7 @@ import { api } from '@/lib/api';
 import { loadPage } from '@/lib/content';
 import { localized } from '@/lib/locale';
 import { pageMetadata } from '@/lib/seo';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { ContributeForm, type AuthorOption, type WorkOption } from '@/components/contribute/ContributeForm';
 
 export const dynamic = 'force-dynamic';
@@ -54,11 +55,13 @@ export default async function ContributePage({ params, searchParams }: Props) {
           <summary>{guide.title}</summary>
           <div className="page-prose" dangerouslySetInnerHTML={{ __html: guide.html }} />
         </details>
-        <ContributeForm
-          authors={authors}
-          initialKind={type === 'translation' || initialWork ? 'TRANSLATION' : type === 'author' ? 'AUTHOR' : 'WORK'}
-          initialWork={initialWork}
-        />
+        <PageMessages of="contribute">
+          <ContributeForm
+            authors={authors}
+            initialKind={type === 'translation' || initialWork ? 'TRANSLATION' : type === 'author' ? 'AUTHOR' : 'WORK'}
+            initialWork={initialWork}
+          />
+        </PageMessages>
       </div>
     </div>
   );

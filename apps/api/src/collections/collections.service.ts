@@ -35,6 +35,23 @@ export function openingLines(body: string, verse: boolean): { text: string; vers
   return { text: end > 120 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(' '))}…`, verse: false };
 }
 
+/** The start of an author's biography for a book's page: plain text of up to some 600 characters, whole sentences */
+export function aboutAuthor(bio: string | null | undefined): string | null {
+  const text = (bio ?? '')
+    .replace(/^#+\s.*$/gm, '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/!?\[(.*?)\]\(.*?\)/g, '$1')
+    .replace(/[*_`>]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (text.length <= 600) return text || null;
+  const cut = text.slice(0, 600);
+  // Not after an initial or a short abbreviation ("M. F. Axundov", "təx. 1141")
+  const last = [...cut.matchAll(/[\p{L}\p{N})»"]{4,}[.!?]\s(?=[\p{Lu}«])/gu)].pop();
+  const end = last ? last.index + last[0].length : 0;
+  return end > 200 ? cut.slice(0, end).trim() : `${cut.slice(0, cut.lastIndexOf(' '))}…`;
+}
+
 const INCIPIT_MAX_WORKS = 1000;
 
 /**
@@ -260,7 +277,7 @@ export class CollectionsService {
       where: { slug, status: 'PUBLISHED', author: { status: 'PUBLISHED' } },
       include: {
         author: {
-          select: { slug: true, nameAz: true, nameRu: true, nameEn: true, bornYear: true, diedYear: true, period: true, wikidataId: true, portraitUrl: true },
+          select: { slug: true, nameAz: true, nameRu: true, nameEn: true, bornYear: true, diedYear: true, period: true, wikidataId: true, portraitUrl: true, bioAz: lang === 'az', bioRu: lang === 'ru', bioEn: lang === 'en' },
         },
         works: {
           where: { status: 'PUBLISHED' },
@@ -322,8 +339,10 @@ export class CollectionsService {
       language && collection.works.length <= INCIPIT_MAX_WORKS ? await this.incipits(collection.id, language) : null;
     const paged = contentsPage(collection.works.length, contents);
     const shown = paged ? collection.works.slice(paged.start, paged.end) : collection.works;
+    const { bioAz, bioRu, bioEn, ...author } = collection.author;
     return {
       ...collection,
+      author: { ...author, ...(lang && { about: aboutAuthor(lang === 'ru' ? bioRu : lang === 'en' ? bioEn : bioAz) }) },
       ...(paged && { contents: { page: paged.page, pages: paged.pages, start: paged.start, ...contentsSummary(collection.works) } }),
       // A play in parts: its acts or scenes, counted by the parts' titles
       ...(collection.isWhole && collection.genre === 'PLAY' && { parts: playParts(collection.works.map((w) => w.titleAz)) }),

@@ -218,8 +218,18 @@ export function ReadingView({
       });
     };
     read();
+    // A click on a margin number makes the address bar point at its line
+    const mark = (e: MouseEvent) => {
+      const line = (e.target as Element).closest?.('.verse-no')?.parentElement;
+      if (line?.id) location.hash = line.id;
+    };
+    const text = textRef.current;
     window.addEventListener('hashchange', read);
-    return () => window.removeEventListener('hashchange', read);
+    text?.addEventListener('click', mark);
+    return () => {
+      window.removeEventListener('hashchange', read);
+      text?.removeEventListener('click', mark);
+    };
   }, []);
 
   function unfold() {

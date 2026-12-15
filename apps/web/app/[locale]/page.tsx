@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { api, type BookSummary, type PoemOfTheDay } from '../../lib/api';
 import { Shelf } from '@/components/works/Shelf';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { HomeMine } from '@/components/library/HomeMine';
 import { bookCount, shelfBook, titledIn } from '@/lib/books';
 import { localized, ownField, periodLabel } from '@/lib/locale';
@@ -198,7 +199,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </div>
 
       {/* ── The signed-in reader's own row: continue reading, their shelf ── */}
-      <HomeMine />
+      <PageMessages of="options">
+        <HomeMine />
+      </PageMessages>
 
       {/* ── Shelves ─────────────────────────────────────────── */}
       <div className="home-shelves">

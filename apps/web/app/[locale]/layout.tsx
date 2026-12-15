@@ -7,6 +7,7 @@ import { SkipLink } from '@/components/layout/SkipLink';
 import { OfflineReading } from '@/components/layout/OfflineReading';
 import { A11yBoot } from '@/components/a11y/A11yBoot';
 import { AccountProvider } from '@/components/account/AccountProvider';
+import { COMMON_MESSAGES, pickMessages } from '@/lib/client-messages';
 import { api } from '@/lib/api';
 
 export async function generateMetadata({
@@ -31,7 +32,7 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const messages = await getMessages();
+  const messages = pickMessages(await getMessages(), COMMON_MESSAGES);
   const t = await getTranslations({ locale, namespace: 'nav' });
   // Whether sign-in can complete at all: without a mail key or Google, the entry is hidden
   const providers = await api.getAuthProviders().catch(() => null);

@@ -43,7 +43,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       works: author.worksCount === 0 ? 'none' : author.type === 'POET' ? 'poems' : 'works',
       bio: bio ? 'yes' : 'no',
     }),
-    description: excerpt(bio),
+    description:
+      excerpt(bio) ??
+      (author.worksCount
+        ? t('meta_description', { name: localized(author, 'name', locale) ?? author.nameAz, count: author.worksCount })
+        : undefined),
     type: 'profile',
     images: false,
   });

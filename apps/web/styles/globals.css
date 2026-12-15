@@ -491,6 +491,8 @@ blockquote {
 }
 
 .page-header--start { text-align: left; padding-top: 1.5rem; }
+.page-lead { max-width: 44rem; margin: 0.6rem 0 0; font-family: var(--font-body); line-height: 1.6; color: var(--muted); }
+.page-lead a { color: var(--ink); text-decoration: underline; text-underline-offset: 0.15em; }
 .filter-bar { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .filter-clear { margin-top: 0.35rem; font-family: var(--font-ui); font-size: 0.85rem; }
 .filter-clear a { color: var(--pomeg); }
@@ -639,7 +641,7 @@ blockquote {
   inset-inline-end:   100%;
   padding-inline-end: 0.45rem;
   text-indent:        0;
-  text-decoration:    none;
+  cursor:             pointer;
   color:              var(--muted);
   user-select:        none;
   -webkit-user-select: none;
@@ -2792,7 +2794,9 @@ a.gallery-hub:hover { text-decoration: underline; }
 .btn-lg { min-height: 3rem; padding: 0 1.6rem; display: inline-flex; align-items: center; font-size: 1rem; }
 .book-head-info .download-bar--start .download-bar { margin: 0.25rem 0 0; }
 
-.book-contents { margin-top: 3rem; }
+.book-contents, .book-about { margin-top: 3rem; }
+.book-about .shelf-title { margin-bottom: 0.75rem; }
+.book-about a { color: var(--pomeg); text-decoration: underline; text-underline-offset: 0.15em; }
 .book-contents .shelf-title { margin-bottom: 1rem; }
 .book-parts {
   list-style:            none;

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { alternates } from '@/lib/seo';
 
 // The search page is a client component, so its metadata lives here.
@@ -15,5 +16,5 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default function SearchLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return <PageMessages of="search">{children}</PageMessages>;
 }

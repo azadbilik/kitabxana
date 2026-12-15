@@ -14,7 +14,7 @@ describe('formatVerse', () => {
   it('gives every couplet of the original its own address', () => {
     const { html } = formatVerse(ghazal, { form: 'GHAZAL', anchors: true });
     expect(html.match(/<p class="beyt[^"]*" id="b\d+">/g)).toHaveLength(3);
-    expect(html).toContain('href="#b2" data-n="2"');
+    expect(html).toContain('id="b2"><span class="verse-no" data-n="2"');
   });
 
   it('numbers verse that is not in couplets by line, across stanzas', () => {
@@ -27,10 +27,10 @@ describe('formatVerse', () => {
     const six = Array.from({ length: 6 }, (_, i) => `<p>x${i}<br>y${i}</p>`).join('');
     const { html } = formatVerse(six, { anchors: true });
     expect(html.match(/verse-no--fifth/g)).toHaveLength(1);
-    expect(html).toContain('class="verse-no verse-no--fifth" href="#b5"');
+    expect(html).toContain('class="verse-no verse-no--fifth" data-n="5"');
   });
 
-  it('keeps the number out of the text: the mark is an empty link', () => {
+  it('keeps the number out of the text: the mark is empty', () => {
     const { html } = formatVerse(ghazal, { anchors: true });
     expect(html.replace(/<[^>]+>/g, '')).toBe('a1a2b1b2c1c2');
   });

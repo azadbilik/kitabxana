@@ -48,7 +48,6 @@ export async function DownloadBar({ path, author, locale, kind, scans }: Props) 
             className="download-btn"
             href={downloadUrl(path, format)}
             download
-            rel="nofollow"
             title={t(format)}
             aria-label={`${t(kind)}: ${t(format)}`}
           >
@@ -70,7 +69,6 @@ export async function DownloadBar({ path, author, locale, kind, scans }: Props) 
               key={`${scan.key}-pdf`}
               className="download-btn"
               href={scanUrl(scan.key, { download: true, range })}
-              rel="nofollow"
               title={`${t('pdf')}${pages ? `, ${pages}` : ''} (${size})`}
               aria-label={`${t('pdf')}${n}${pages ? `, ${pages}` : ''}, ${size}`}
             >
@@ -83,7 +81,7 @@ export async function DownloadBar({ path, author, locale, kind, scans }: Props) 
             className="download-btn"
             href={scanUrl(scan.key, { page: range?.from ?? scan.page })}
             target="_blank"
-            rel="nofollow noopener"
+            rel="noopener"
             title={t('read_scan_title')}
           >
             {BOOK_ICON}
@@ -121,7 +119,7 @@ export async function DownloadMenu({
     <ActionPopover label={t('label')} icon={ICON}>
       {publicDomain &&
         DOWNLOAD_FORMATS.map((format) => (
-          <a key={format} className="action-menu-item" href={downloadUrl(path, format)} download rel="nofollow">
+          <a key={format} className="action-menu-item" href={downloadUrl(path, format)} download>
             {ICON}
             <span>{t(format)}</span>
           </a>
@@ -133,7 +131,7 @@ export async function DownloadMenu({
         const size = t('mb', { n: Math.max(1, Math.round((range?.bytes ?? scan.bytes) / 1e6)) });
         return [
           range && (
-            <a key={`${scan.key}-pdf`} className="action-menu-item" href={scanUrl(scan.key, { download: true, range })} rel="nofollow">
+            <a key={`${scan.key}-pdf`} className="action-menu-item" href={scanUrl(scan.key, { download: true, range })}>
               {ICON}
               <span>
                 {t('pdf')}
@@ -149,7 +147,7 @@ export async function DownloadMenu({
             className="action-menu-item"
             href={scanUrl(scan.key, { page: range?.from ?? scan.page })}
             target="_blank"
-            rel="nofollow noopener"
+            rel="noopener"
             title={t('read_scan_title')}
           >
             {BOOK_ICON}

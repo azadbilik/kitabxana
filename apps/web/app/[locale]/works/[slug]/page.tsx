@@ -12,6 +12,7 @@ import {
   type ShownTranslation,
   type VersionChoice,
 } from '@/components/reading/ReadingView';
+import { PageMessages } from '@/components/i18n/PageMessages';
 import { prosePages } from '@/components/reading/pages';
 import { WorkNavKeys } from '@/components/reading/WorkNavKeys';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -466,26 +467,28 @@ export default async function WorkPage({ params, searchParams }: Props) {
 
       <div className="ornament" aria-hidden="true" />
 
-      <ReadingView
-        body={original.html}
-        translation={translation}
-        view={chosen.view}
-        hasOriginal={chosen.withOriginal}
-        choices={chosen.choices}
-        parallelHref={chosen.parallelHref}
-        versions={chosen.versions}
-        translated={chosen.translated}
-        originalLang={work.originalLang}
-        scriptDirection={work.scriptDirection}
-        genre={work.genre}
-        source={sourceInfo(work.sourceNote)}
-        suggestHref={localePath(locale, `/contribute?type=translation&work=${encodeURIComponent(slug)}`)}
-        slug={slug}
-        workId={work.id}
-        sections={pagedHere ? sections : []}
-        pagination={pageCount > 1 && pagedHere ? { page, pages: pageCount } : null}
-        minutes={minutes}
-      />
+      <PageMessages of="reading">
+        <ReadingView
+          body={original.html}
+          translation={translation}
+          view={chosen.view}
+          hasOriginal={chosen.withOriginal}
+          choices={chosen.choices}
+          parallelHref={chosen.parallelHref}
+          versions={chosen.versions}
+          translated={chosen.translated}
+          originalLang={work.originalLang}
+          scriptDirection={work.scriptDirection}
+          genre={work.genre}
+          source={sourceInfo(work.sourceNote)}
+          suggestHref={localePath(locale, `/contribute?type=translation&work=${encodeURIComponent(slug)}`)}
+          slug={slug}
+          workId={work.id}
+          sections={pagedHere ? sections : []}
+          pagination={pageCount > 1 && pagedHere ? { page, pages: pageCount } : null}
+          minutes={minutes}
+        />
+      </PageMessages>
 
       {onMap && (
         <p className="work-map">
