@@ -31,6 +31,8 @@ export const LANGUAGE_LABELS_RU: Record<Language, string> = {
 export const RTL_LANGUAGES: Language[] = ['FA', 'AR', 'AZ_ARABIC'];
 
 export const CENTURIES = [
+  { value: 10, labelAz: 'X əsr', labelRu: 'X век', labelEn: '10th c.' },
+  { value: 11, labelAz: 'XI əsr', labelRu: 'XI век', labelEn: '11th c.' },
   { value: 12, labelAz: 'XII əsr', labelRu: 'XII век', labelEn: '12th c.' },
   { value: 13, labelAz: 'XIII əsr', labelRu: 'XIII век', labelEn: '13th c.' },
   { value: 14, labelAz: 'XIV əsr', labelRu: 'XIV век', labelEn: '14th c.' },

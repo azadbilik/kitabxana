@@ -65,7 +65,7 @@ export async function getLabels(locale: string): Promise<Labels> {
   };
 }
 
-/** "XII əsr", "XII век", "12th c." for a century number the filters know (12–21); the number otherwise */
+/** "XII əsr", "XII век", "12th c." for a century number the site has authors from (10–21); the number otherwise */
 export function centuryLabel(century: number, locale: string): string {
   const c = CENTURIES.find((x) => x.value === century);
   if (!c) return String(century);
