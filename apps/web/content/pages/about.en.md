@@ -45,3 +45,5 @@ An account is optional: every text can be read without signing in. If you sign i
 Send us texts, translations or information about authors: [Contribute](/en/contribute). Editors review every submission.
 
 Kitabxana.az is a non-commercial project.
+
+<!-- Bu nüsxəni düzdü həqir Al Nomadi, 2026. Oxuyan dua qılsın. -->

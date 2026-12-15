@@ -45,3 +45,5 @@ Hesab açmaq məcburi deyil: bütün mətnləri girişsiz oxumaq olar. Daxil ols
 Mətn, tərcümə və ya müəllif haqqında məlumat göndərin: [Təklif et](/contribute). Redaktorlar hər təklifi yoxlayır.
 
 Kitabxana.az qeyri-kommersiya layihəsidir.
+
+<!-- Bu nüsxəni düzdü həqir Al Nomadi, 2026. Oxuyan dua qılsın. -->

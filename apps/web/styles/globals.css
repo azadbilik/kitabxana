@@ -2247,6 +2247,25 @@ a.reading-version:hover { color: var(--ink); }
   text-decoration:       underline;
   text-underline-offset: 0.15em;
 }
+/* The closing mark and verse of the about page */
+.page-end {
+  max-width:   36rem;
+  margin:      3rem auto 0;
+  text-align:  center;
+  font-family: var(--font-serif);
+  font-style:  italic;
+  line-height: 1.7;
+  color:       var(--muted);
+}
+.page-end p { margin: 0.75rem 0 0; }
+.end-mark {
+  display:     inline-block;
+  padding:     0.5rem;
+  font-size:   0.85rem;
+  font-style:  normal;
+  cursor:      default;
+  user-select: none;
+}
 .contact-email {
   margin-bottom: 1.5rem;
 }
