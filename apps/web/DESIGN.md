@@ -123,7 +123,7 @@ typography:
     fontWeight: 700
     lineHeight: 1.2
   arabic:
-    fontFamily: "Noto Naskh Arabic, Amiri, Geeza Pro, serif"
+    fontFamily: "Naskh Core, Noto Naskh Arabic, Geeza Pro, serif"
     fontSize: "1.26rem"
     fontWeight: 400
     lineHeight: 2.1
@@ -242,7 +242,7 @@ Six cover colours, picked from a hash of the book's id, so one author's books di
 - Reader-chosen reading faces stay: Book (Literata), Literary (Alegreya), Sans (Inter), System (`system-ui`).
 - Line spacing is the reader's too (Aa › Spacing): tight, normal, loose, a 0.3 step either side of the size's own leading; Arabic script moves by the same step from its taller base.
 
-Every reading face carries Ə/ə (U+018F/U+0259). All fonts are in the repository and served from `/fonts/`: the full families in `public/fonts/full` with their rules in `styles/fonts-full.css`, both written by `scripts/fetch-fonts.mjs` (run it only to add or update a family; the build never asks Google). Literata is loaded by weight only, without its optical-size axis (about 100 KB a page for a difference found only by overlaying screenshots). What every page preloads is 78 KB: basic Latin and the Azerbaijani letters of Inter and Literata, upright, weights 400–700, cut from the full files (`styles/fonts.css`, `public/fonts`, `scripts/subset-fonts.py`) and named first in `--font-ui` and `--font-serif`. Literata's italic, the Cyrillic files, Naskh and the full Latin Extended files load when a page has text that needs them.
+Every reading face carries Ə/ə (U+018F/U+0259). All fonts are in the repository and served from `/fonts/`: the full families in `public/fonts/full` with their rules in `styles/fonts-full.css`, both written by `scripts/fetch-fonts.mjs` (run it only to add or update a family; the build never asks Google). Literata is loaded by weight only, without its optical-size axis (about 100 KB a page for a difference found only by overlaying screenshots). What every page preloads is 78 KB: basic Latin and the Azerbaijani letters of Inter and Literata, upright, weights 400–700, cut from the full files (`styles/fonts.css`, `public/fonts`, `scripts/subset-fonts.py`) and named first in `--font-ui` and `--font-serif`. Literata's italic, the Cyrillic files, Naskh and the full Latin Extended files load when a page has text that needs them. Naskh comes first as **Naskh Core**, Noto Naskh Arabic cut to the letters the library uses (31 KB instead of 114; named first in `--font-arabic`); a rarer letter brings the full family. Hidden labels (`.sr-only`) use the system's font, so that none loads a file.
 
 ### Hierarchy
 - **Display** (Literata 700, 2.75rem; 2.1rem under 768px): book, work and author titles.
