@@ -42,7 +42,14 @@ export class CollectionsController {
   @PublicCache()
   @Get(':slug')
   findOne(@Param('slug') slug: string, @Query() query: CollectionViewDto) {
-    return this.collections.findBySlug(slug, query.incipit);
+    return this.collections.findBySlug(slug, query.incipit, query.contents);
+  }
+
+  @Public()
+  @PublicCache()
+  @Get(':slug/parts')
+  parts(@Param('slug') slug: string, @Query() query: CollectionViewDto) {
+    return this.collections.partsOf(slug, query.incipit);
   }
 
   @ApiBearerAuth()

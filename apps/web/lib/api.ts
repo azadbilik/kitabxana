@@ -186,8 +186,11 @@ export const api = {
 
   // Collections (the site's "books")
   /** With a locale, each work carries its first line and the opening comes translated where it can */
-  getCollection: (slug: string, locale?: string) =>
-    fetcher(`/collections/${slug}${locale && ['az', 'ru', 'en'].includes(locale) ? `?incipit=${locale}` : ''}`),
+  getCollection: (slug: string, locale?: string, contents = 1) =>
+    fetcher(`/collections/${slug}?contents=${contents}${locale && ['az', 'ru', 'en'].includes(locale) ? `&incipit=${locale}` : ''}`),
+  /** Every part of a long book, whose page holds only the contents it shows; asked for by a signed-in reader's browser */
+  getBookParts: (slug: string, locale: string) =>
+    fetcher<{ id: string; slug: string; title: string }[]>(`/collections/${slug}/parts?incipit=${locale}`),
   getCollections: (params: Record<string, string | number | boolean | undefined> = {}) => {
     const qs = new URLSearchParams();
     for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== '') qs.set(k, String(v));

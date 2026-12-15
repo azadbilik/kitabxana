@@ -30,19 +30,8 @@ interface Props {
   searchParams: Promise<{ c?: string }>;
 }
 
-/**
- * A few divans run to thousands of poems. Past this many parts the contents are shown a
- * page at a time (?c=2), so the book's page stays a page and not a four-megabyte list.
- */
-const CONTENTS_PAGED_OVER = 600;
-const CONTENTS_PER_PAGE = 300;
-
-function contentsPage(total: number, c: string | undefined) {
-  if (total <= CONTENTS_PAGED_OVER) return null;
-  const pages = Math.ceil(total / CONTENTS_PER_PAGE);
-  const page = Math.min(Math.max(Number.parseInt(c ?? '1', 10) || 1, 1), pages);
-  return { page, pages, start: (page - 1) * CONTENTS_PER_PAGE };
-}
+/** The page of a long book's contents (?c=2): the API gives books of over 600 parts 300 at a time */
+const contentsNo = (c: string | undefined) => Math.min(Math.max(Number.parseInt(c ?? '1', 10) || 1, 1), 1000);
 
 /**
  * Locales whose shelves list this book: Azerbaijani always, Russian and English only with a
@@ -56,7 +45,7 @@ function titledLocales(collection: { titleRu?: string | null; titleEn?: string |
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const { c } = await searchParams;
-  const collection = (await api.getCollection(slug, locale).catch(notFoundOn404)) as any;
+  const collection = (await api.getCollection(slug, locale, contentsNo(c)).catch(notFoundOn404)) as any;
   const title = localized(collection, 'title', locale) ?? collection.titleAz;
   const authorName = localized(collection.author, 'name', locale);
   const firstWorks = collection.works.slice(0, 5).map((w: any) => localized(w, 'title', locale)).join(', ');
@@ -66,12 +55,22 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
     locale,
     path: `/collections/${slug}`,
     title: `${title} — ${authorName}`,
-    description: `${authorName}, ${title}: ${firstWorks}${collection.works.length > 5 ? '…' : ''}`,
+    description: `${authorName}, ${title}: ${firstWorks}${(collection.contents?.total ?? collection.works.length) > 5 ? '…' : ''}`,
     images: false,
     hreflang: listed,
     // Later pages of a long book's contents are the same book: only the first is indexed
-    noindex: !listed.includes(locale) || (contentsPage(collection.works.length, c)?.page ?? 1) > 1,
+    noindex: !listed.includes(locale) || (collection.contents?.page ?? 1) > 1,
   });
+}
+
+interface LongContents {
+  page: number;
+  pages: number;
+  start: number;
+  total: number;
+  first: { id: string; slug: string };
+  words: Record<string, number>;
+  kinds: { genre: string; form: string | null; year: number | null }[];
 }
 
 interface Opening {
@@ -107,7 +106,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   const reading = await getTranslations({ locale, namespace: 'reading' });
   const home = await getTranslations({ locale, namespace: 'home' });
   const labels = await getLabels(locale);
-  const collection = (await api.getCollection(slug, locale).catch(notFoundOn404)) as any;
+  const collection = (await api.getCollection(slug, locale, contentsNo(c)).catch(notFoundOn404)) as any;
 
   const title: string = localized(collection, 'title', locale) ?? collection.titleAz;
   const authorName: string = localized(collection.author, 'name', locale) ?? collection.author.nameAz;
@@ -119,16 +118,18 @@ export default async function CollectionPage({ params, searchParams }: Props) {
 
   // Contents rows. A title that repeats the book's is shortened, and a poem — or any part
   // whose title was shortened — is told apart by its first line
-  const kinds = works.map((w) => `${labels.kind(w) ?? ''}${w.year ? ` · ${w.year}` : ''}`);
-  const sameKind = kinds.every((k) => k === kinds[0]);
+  const kindOf = (w: any) => `${labels.kind(w) ?? ''}${w.year ? ` · ${w.year}` : ''}`;
+  // A long book comes with the page of its contents shown here, and what sums up the rest
+  const paged: LongContents | undefined = collection.contents;
+  const total = paged?.total ?? works.length;
+  const sameKind = new Set((paged?.kinds ?? works).map(kindOf)).size <= 1;
   const bookTime = formatReadingTime(
     reading,
-    works.reduce((sum: number, w: any) => sum + readingMinutes(w.wordCount, w.genre), 0),
+    paged
+      ? Object.entries(paged.words).reduce((sum, [g, words]) => sum + readingMinutes(words, g), 0)
+      : works.reduce((sum: number, w: any) => sum + readingMinutes(w.wordCount, w.genre), 0),
   );
-  const paged = contentsPage(works.length, c);
-  const shown = paged ? works.slice(paged.start, paged.start + CONTENTS_PER_PAGE) : works;
-  const rows = shown.map((work: any, k: number) => {
-    const i = (paged?.start ?? 0) + k;
+  const rows = works.map((work: any) => {
     const fullTitle: string = localized(work, 'title', locale) ?? work.titleAz;
     const short = partTitle(fullTitle, title, locale, (n) => t('part_no', { n }));
     const line: string | undefined = work.incipit?.line;
@@ -142,7 +143,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
       titleScript: scriptAttrs(fullTitle, work.originalLang ?? collection.originalLang),
       incipit: telling ? { text: line!, ...textAttrs(line!, work.incipit.lang) } : null,
       // Where every part is the same kind and has a first line to show, the kind adds nothing
-      kind: sameKind && telling ? null : kinds[i] || null,
+      kind: sameKind && telling ? null : kindOf(work) || null,
       time: formatReadingTime(reading, readingMinutes(work.wordCount, work.genre)),
     };
   });
@@ -229,7 +230,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             {!['AZ_LATIN', 'AZ_CYRILLIC'].includes(collection.originalLang) && labels.langIn(collection.originalLang) && (
               <li>{labels.langIn(collection.originalLang)}</li>
             )}
-            <li>{collection.isWhole ? bookCount(home, collection, works.length) : t('parts', { count: works.length })}</li>
+            <li>{collection.isWhole ? bookCount(home, collection, total) : t('parts', { count: total })}</li>
             {bookTime && <li>{reading('book_time', { time: bookTime })}</li>}
           </ul>
 
@@ -259,15 +260,13 @@ export default async function CollectionPage({ params, searchParams }: Props) {
           {works.length > 0 && (
             <BookActions
               collectionId={collection.id}
-              // A paged book names only the parts on this page; the rest go by number
-              parts={works.map((w: any, i: number) => ({
-                id: w.id,
-                slug: w.slug,
-                title:
-                  paged && (i < paged.start || i >= paged.start + CONTENTS_PER_PAGE)
-                    ? t('part_no', { n: i + 1 })
-                    : (localized(w, 'title', locale) ?? w.titleAz),
-              }))}
+              // A long book's page leaves the rest of its parts to a signed-in reader's browser
+              parts={
+                paged
+                  ? [{ ...paged.first, title: t('part_no', { n: 1 }) }]
+                  : works.map((w: any) => ({ id: w.id, slug: w.slug, title: localized(w, 'title', locale) ?? w.titleAz }))
+              }
+              allPartsOf={paged ? slug : undefined}
             >
               <ShareMenu
                 url={`${SITE_URL}${localePath(locale, `/collections/${slug}`)}`}

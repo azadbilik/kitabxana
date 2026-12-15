@@ -70,4 +70,12 @@ export class CollectionViewDto {
   @IsOptional()
   @IsIn(['az', 'ru', 'en'])
   incipit?: 'az' | 'ru' | 'en';
+
+  @ApiPropertyOptional({
+    description: 'A page of the contents of a book of more than 600 parts (300 a page): `works` holds only those, `contents` says which and sums up the rest',
+  })
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  contents?: number;
 }

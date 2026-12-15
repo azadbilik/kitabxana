@@ -1,10 +1,11 @@
 'use client';
 
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { useAccount } from '@/components/account/AccountProvider';
 import { setBookStatus, useLoadMarks, useMarks, type BookStatus } from '@/lib/library';
+import { api } from '@/lib/api';
 import { localePath } from '@/lib/i18n';
 import { SaveButton } from './SaveButton';
 import { ListPopover } from './ListPopover';
@@ -20,11 +21,14 @@ const STATUSES: BookStatus[] = ['WANT', 'READING', 'DONE'];
  */
 export function BookActions({
   collectionId,
-  parts,
+  parts: given,
+  allPartsOf,
   children,
 }: {
   collectionId: string;
   parts: BookPart[];
+  /** A book of thousands of parts comes with its first alone: its slug, to load the rest for a signed-in reader */
+  allPartsOf?: string;
   /** More buttons for the row, after save and list (the share menu) */
   children?: ReactNode;
 }) {
@@ -32,6 +36,16 @@ export function BookActions({
   const locale = useLocale();
   const { status: account, requireSignIn } = useAccount();
   const marks = useMarks();
+  const [all, setAll] = useState<BookPart[] | null>(null);
+  useEffect(() => {
+    if (!allPartsOf || account !== 'signed-in') return;
+    let current = true;
+    api.getBookParts(allPartsOf, locale).then((p) => current && setAll(p), () => {});
+    return () => {
+      current = false;
+    };
+  }, [allPartsOf, account, locale]);
+  const parts = all ?? given;
   useLoadMarks(account === 'signed-in', { collectionIds: [collectionId], workIds: parts.map((p) => p.id) });
 
   const { book, next, started } = bookPlace(parts, marks, collectionId);
@@ -76,7 +90,7 @@ export function BookActions({
       {children}
 
       {/* The button above already names the part to continue with */}
-      <BookProgress collectionId={collectionId} parts={parts} link={false} />
+      {(!allPartsOf || all) && <BookProgress collectionId={collectionId} parts={parts} link={false} />}
     </div>
   );
 }

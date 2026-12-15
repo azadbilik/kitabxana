@@ -16,12 +16,13 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
   const home = await getTranslations({ locale, namespace: 'home' });
   const collection = (await api.getCollection(slug)) as any;
   const description = plainLines(localized(collection, 'description', locale)).join(' ').split(/(?<=\.)\s/)[0];
+  const count = collection.contents?.total ?? collection.works.length;
   const year = collection.year ? `${collection.yearApprox ? '~' : ''}${collection.year}` : null;
 
   return ogCard({
     eyebrow: collection.isWhole
-      ? bookCount(home, collection, collection.works.length)
-      : t('works_count', { count: collection.works.length }),
+      ? bookCount(home, collection, count)
+      : t('works_count', { count }),
     title: localized(collection, 'title', locale) ?? collection.titleAz,
     subtitle: [localized(collection.author, 'name', locale), year].filter(Boolean).join(' · '),
     lines: description

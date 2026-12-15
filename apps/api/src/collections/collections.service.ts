@@ -37,6 +37,35 @@ export function openingLines(body: string, verse: boolean): { text: string; vers
 
 const INCIPIT_MAX_WORKS = 1000;
 
+/**
+ * A few divans run to thousands of poems. Past this many parts a book's contents are given a
+ * page at a time, when asked for by page
+ */
+const CONTENTS_PAGED_OVER = 600;
+const CONTENTS_PER_PAGE = 300;
+
+/** The page of a long book's contents, kept within what there is; null for a book shown whole */
+export function contentsPage(total: number, page: number | undefined) {
+  if (page === undefined || total <= CONTENTS_PAGED_OVER) return null;
+  const pages = Math.ceil(total / CONTENTS_PER_PAGE);
+  const at = Math.min(Math.max(page, 1), pages);
+  const start = (at - 1) * CONTENTS_PER_PAGE;
+  return { page: at, pages, start, end: Math.min(start + CONTENTS_PER_PAGE, total) };
+}
+
+/** What a page of contents can't tell about the whole book: its first part, its words by genre, its kinds of part */
+export function contentsSummary(
+  works: { id: string; slug: string; genre: string; form: string | null; year: number | null; wordCount: number }[],
+) {
+  const words: Record<string, number> = {};
+  const kinds = new Map<string, { genre: string; form: string | null; year: number | null }>();
+  for (const { genre, form, year, wordCount } of works) {
+    words[genre] = (words[genre] ?? 0) + wordCount;
+    kinds.set(`${genre}|${form}|${year}`, { genre, form, year });
+  }
+  return { total: works.length, first: { id: works[0].id, slug: works[0].slug }, words, kinds: [...kinds.values()] };
+}
+
 const UI_LANGUAGE = { az: 'AZ_LATIN', ru: 'RU', en: 'EN' } as const satisfies Record<string, Language>;
 
 /** A work's first readable line from the start of its markdown; headings, bracketed stage directions and marks are skipped */
@@ -226,7 +255,7 @@ export class CollectionsService {
     return setOf;
   }
 
-  async findBySlug(slug: string, lang?: keyof typeof UI_LANGUAGE) {
+  async findBySlug(slug: string, lang?: keyof typeof UI_LANGUAGE, contents?: number) {
     const collection = await this.prisma.collection.findUnique({
       where: { slug, status: 'PUBLISHED', author: { status: 'PUBLISHED' } },
       include: {
@@ -291,11 +320,14 @@ export class CollectionsService {
     // A few divans run to thousands of poems; their contents stay titles only
     const incipits =
       language && collection.works.length <= INCIPIT_MAX_WORKS ? await this.incipits(collection.id, language) : null;
+    const paged = contentsPage(collection.works.length, contents);
+    const shown = paged ? collection.works.slice(paged.start, paged.end) : collection.works;
     return {
       ...collection,
+      ...(paged && { contents: { page: paged.page, pages: paged.pages, start: paged.start, ...contentsSummary(collection.works) } }),
       // A play in parts: its acts or scenes, counted by the parts' titles
       ...(collection.isWhole && collection.genre === 'PLAY' && { parts: playParts(collection.works.map((w) => w.titleAz)) }),
-      works: collection.works.map(({ sourceId: _, ...w }) => (incipits ? { ...w, incipit: incipits.get(w.id) ?? null } : w)),
+      works: shown.map(({ sourceId: _, ...w }) => (incipits ? { ...w, incipit: incipits.get(w.id) ?? null } : w)),
       scans,
       opening,
       openingTranslated,
@@ -326,6 +358,26 @@ export class CollectionsService {
       if (line) out.set(row.id, { line, lang: row.lang });
     }
     return out;
+  }
+
+  /** Every part of a book, by id, address and title: what a signed-in reader's place in a long one is found by */
+  async partsOf(slug: string, lang: keyof typeof UI_LANGUAGE = 'az') {
+    const collection = await this.prisma.collection.findUnique({
+      where: { slug, status: 'PUBLISHED', author: { status: 'PUBLISHED' } },
+      select: {
+        works: {
+          where: { status: 'PUBLISHED' },
+          orderBy: { order: 'asc' },
+          select: { id: true, slug: true, titleAz: true, titleRu: lang === 'ru', titleEn: lang === 'en' },
+        },
+      },
+    });
+    if (!collection) throw new NotFoundException('Collection not found');
+    return collection.works.map((w) => ({
+      id: w.id,
+      slug: w.slug,
+      title: (lang === 'ru' ? w.titleRu : lang === 'en' ? w.titleEn : null) ?? w.titleAz,
+    }));
   }
 
   async create(dto: CreateCollectionDto) {
