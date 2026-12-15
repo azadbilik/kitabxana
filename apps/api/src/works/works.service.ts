@@ -224,11 +224,41 @@ export class WorksService implements OnApplicationShutdown {
     return ids;
   }
 
-  private wholeIndex: { books: WholeBook[]; expires: number } | null = null;
+  /** Ids of the works any of the filters lets in, by year (none last), then id; cached like the orders */
+  private async idsByYear(wheres: Prisma.WorkWhereInput[]) {
+    const key = `year|${JSON.stringify(wheres)}`;
+    const hit = this.orders.get(key);
+    if (hit && hit.expires > Date.now()) return hit.ids;
+    const found = await Promise.all(wheres.map((where) => this.prisma.work.findMany({ where, select: { id: true, year: true } })));
+    const years = new Map(found.flat().map((w) => [w.id, w.year ?? Infinity]));
+    const ids = [...years.keys()].sort((a, b) => {
+      const [x, y] = [years.get(a)!, years.get(b)!];
+      return x === y ? (a < b ? -1 : 1) : x - y;
+    });
+    if (this.orders.size >= ORDER_CACHE_MAX) this.orders.delete(this.orders.keys().next().value!);
+    this.orders.set(key, { ids, expires: Date.now() + ORDER_TTL_MS });
+    return ids;
+  }
 
-  /** Every visible book that is one work in parts, with its first part and totals (cached like the orders) */
+  private wholeIndex: { books: WholeBook[]; expires: number } | null = null;
+  private wholeLoading: Promise<WholeBook[]> | null = null;
+
+  /**
+   * Every visible book that is one work in parts, with its first part and totals. It takes the
+   * server a couple of seconds to read, so once its time is up the old list is given while a new
+   * one is read, once for everyone asking
+   */
   private async wholeBookIndex() {
     if (this.wholeIndex && this.wholeIndex.expires > Date.now()) return this.wholeIndex.books;
+    this.wholeLoading ??= this.loadWholeBooks().finally(() => {
+      this.wholeLoading = null;
+    });
+    if (!this.wholeIndex) return this.wholeLoading;
+    this.wholeLoading.catch(() => undefined); // the old list stays; the next request tries again
+    return this.wholeIndex.books;
+  }
+
+  private async loadWholeBooks() {
     const parts = await this.prisma.work.findMany({
       where: { ...VISIBLE_WORK, collection: { isWhole: true } },
       select: { id: true, collectionId: true, order: true, wordCount: true, genre: true },
@@ -279,7 +309,7 @@ export class WorksService implements OnApplicationShutdown {
         ]
       : partFilters;
 
-    const where: Prisma.WorkWhereInput = {
+    const whereParts = (clause: Prisma.WorkWhereInput[]): Prisma.WorkWhereInput => ({
       ...(query.all !== 'true' && VISIBLE_WORK),
       ...(query.genre && { genre: query.genre }),
       ...(query.form && { form: query.form }),
@@ -290,15 +320,16 @@ export class WorksService implements OnApplicationShutdown {
         author: { slug: query.authorSlug, ...(query.all !== 'true' && { status: 'PUBLISHED' as const }) },
       }),
       // Each brings its own OR, so they go side by side under AND
-      ...((query.readableIn || partsClause.length > 0) && {
-        AND: [...(query.readableIn ? [readableIn(query.readableIn)] : []), ...partsClause],
+      ...((query.readableIn || clause.length > 0) && {
+        AND: [...(query.readableIn ? [readableIn(query.readableIn)] : []), ...clause],
       }),
       ...(query.q && {
         OR: (['titleAz', 'titleRu', 'titleEn'] as const).map((field) => ({
           [field]: { contains: query.q, mode: 'insensitive' as const },
         })),
       }),
-    };
+    });
+    const where = whereParts(partsClause);
 
     const incipitLanguage = query.incipit ? UI_LANGUAGE[query.incipit] : undefined;
     const select = {
@@ -339,8 +370,17 @@ export class WorksService implements OnApplicationShutdown {
     const withIncipits = (data: object[]): Promise<object[]> =>
       withBooks(incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0], incipitLanguage)) : data);
 
-    if (query.sort === 'title' || query.sort === 'popular') {
-      const ids = await this.orderedIds(where, query.sort, query.titleLang, grouped);
+    // Works under a tag and books with a tagged part, by year: asked for apart and merged here. As
+    // one query, "these works or those books", Postgres walks the whole library in order of year
+    const byYearUnderTag = grouped && tagged && query.sort !== 'recent';
+    if (query.sort === 'title' || query.sort === 'popular' || byYearUnderTag) {
+      const ids =
+        query.sort === 'title' || query.sort === 'popular'
+          ? await this.orderedIds(where, query.sort, query.titleLang, grouped)
+          : await this.idsByYear([
+              whereParts([{ OR: [{ collectionId: null }, { collection: { isWhole: false } }] }, ...partFilters]),
+              whereParts([{ id: { in: firstIds } }]),
+            ]);
       const pageIds = ids.slice(skip, skip + take);
       const found = await this.prisma.work.findMany({ where: { id: { in: pageIds } }, select });
       const byId = new Map(found.map((w) => [w.id, w]));
