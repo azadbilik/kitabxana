@@ -940,6 +940,18 @@ a.pager-step:hover { background: var(--surf); color: var(--pomeg); }
   margin-inline-end: 0.5rem;
 }
 .provenance-meta::before { content: '·'; margin: 0 0.45rem; }
+/* A remark on the translation: running text, so a card read from the start edge, not a centred line */
+.provenance-note {
+  margin:        1.25rem 0;
+  padding:       0.9rem 1.15rem 1rem;
+  border-radius: var(--radius, 0);
+  background:    var(--surf);
+  text-align:    start;
+  font-size:     0.875rem;
+  line-height:   1.55;
+}
+.provenance .provenance-note p { margin: 0; }
+.provenance .provenance-note-label { margin-bottom: 0.2rem; font-weight: 600; color: var(--ink); }
 .provenance-cta { margin-top: 0.75rem !important; }
 .provenance-missing { font-style: italic; }
 
@@ -2509,6 +2521,7 @@ a.gallery-hub:hover { text-decoration: underline; }
   .tailpiece { break-after: avoid; }
   .provenance { margin-bottom: 0.5rem; break-inside: avoid; break-after: avoid; }
   .provenance a { color: #000; text-decoration: none; }
+  .provenance-note { padding: 0; background: none; }
   .provenance-cta { display: none; }
   .print-source {
     display:     block;

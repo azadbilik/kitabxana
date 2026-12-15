@@ -565,10 +565,10 @@ export function ReadingView({
           </p>
         )}
         {translation?.translatorNote && (
-          <p>
-            <span className="provenance-key">{t('translator_note')}</span>
-            <span dir="auto">{translation.translatorNote}</span>
-          </p>
+          <div className="provenance-note" role="note">
+            <p className="provenance-note-label">{t('translator_note')}</p>
+            <p dir="auto">{translation.translatorNote}</p>
+          </div>
         )}
         <p className="provenance-cta">
           {!translated && <span>{t('no_translation')} </span>}
