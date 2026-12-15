@@ -1,0 +1,55 @@
+/*
+ * The small font files every page loads: basic Latin, and the Azerbaijani letters on their own
+ * (ə ğ ş İ and the long vowels of transliterations), weights 400-700. Cut from the full files by
+ * scripts/subset-fonts.py. Anything else (Cyrillic, a rare accent) comes from the full families
+ * of next/font, next in --font-serif and --font-ui, and loads only where a page has it.
+ * The upright ones are preloaded in app/layout.tsx.
+ */
+@font-face {
+  font-family: 'Inter Core';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/inter-latin.v1.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter Core';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/inter-az.v1.woff2') format('woff2');
+  unicode-range: U+0100-0101, U+011E-011F, U+012A-012B, U+0130, U+015E-015F, U+016A-016B, U+018F, U+0259;
+}
+@font-face {
+  font-family: 'Literata Core';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/literata-latin.v1.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Literata Core';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/literata-az.v1.woff2') format('woff2');
+  unicode-range: U+0100-0101, U+011E-011F, U+012A-012B, U+0130, U+015E-015F, U+016A-016B, U+018F, U+0259;
+}
+@font-face {
+  font-family: 'Literata Core';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/literata-italic-latin.v1.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Literata Core';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/literata-italic-az.v1.woff2') format('woff2');
+  unicode-range: U+0100-0101, U+011E-011F, U+012A-012B, U+0130, U+015E-015F, U+016A-016B, U+018F, U+0259;
+}

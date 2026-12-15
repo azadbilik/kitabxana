@@ -242,7 +242,7 @@ Six cover colours, picked from a hash of the book's id, so one author's books di
 - Reader-chosen reading faces stay: Book (Literata), Literary (Alegreya), Sans (Inter), System (`system-ui`).
 - Line spacing is the reader's too (Aa › Spacing): tight, normal, loose, a 0.3 step either side of the size's own leading; Arabic script moves by the same step from its taller base.
 
-Every reading face carries Ə/ə (U+018F/U+0259). Inter, Literata and Naskh are self-hosted through `next/font` (`app/layout.tsx`). Literata is loaded by weight only, without its optical-size axis (about 100 KB a page for a difference found only by overlaying screenshots). Only the upright Latin and Latin Extended files of Inter and Literata are preloaded; Literata's italic, the Cyrillic files and Naskh load when a page has text that needs them.
+Every reading face carries Ə/ə (U+018F/U+0259). Inter, Literata and Naskh are self-hosted through `next/font` (`app/layout.tsx`). Literata is loaded by weight only, without its optical-size axis (about 100 KB a page for a difference found only by overlaying screenshots). What every page preloads is 78 KB: basic Latin and the Azerbaijani letters of Inter and Literata, upright, weights 400–700, cut from the full files (`styles/fonts.css`, `public/fonts`, `scripts/subset-fonts.py`) and named first in `--font-ui` and `--font-serif`. Literata's italic, the Cyrillic files, Naskh and the full Latin Extended files load when a page has text that needs them.
 
 ### Hierarchy
 - **Display** (Literata 700, 2.75rem; 2.1rem under 768px): book, work and author titles.

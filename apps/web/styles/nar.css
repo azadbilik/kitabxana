@@ -37,9 +37,9 @@
   --header-hover:  var(--surf);
   --header-accent: var(--pomeg);
 
-  --font-serif:  var(--f-literata), Georgia, serif;
-  --font-body:   var(--f-literata), Georgia, serif;
-  --font-ui:     var(--f-inter), 'Helvetica Neue', Arial, sans-serif;
+  --font-serif:  'Literata Core', var(--f-literata), Georgia, serif;
+  --font-body:   'Literata Core', var(--f-literata), Georgia, serif;
+  --font-ui:     'Inter Core', var(--f-inter), 'Helvetica Neue', Arial, sans-serif;
   --font-arabic: var(--f-naskh), 'Geeza Pro', 'Noto Naskh Arabic', serif;
 
   --radius:      12px;

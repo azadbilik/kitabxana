@@ -1,3 +1,4 @@
+import '@/styles/fonts.css';
 import '@/styles/globals.css';
 import '@/styles/nar.css';
 import '@/styles/gazette.css';
@@ -9,25 +10,19 @@ import { getLocale } from 'next-intl/server';
 import { A11Y_BOOT } from '@/lib/a11y';
 import { SITE_NAME, SITE_URL } from '@/lib/seo';
 
-// Self-hosted at build time: no request to Google from the reader's browser, and the
-// two faces every page uses are preloaded. `subsets` only picks what is preloaded: the
-// Cyrillic files still ship and load when a page has Cyrillic text (unicode-range)
-// Literata comes without its optical-size axis: the axis added about 100 KB to every page
-// (326 → 224 KB of fonts) for titles a hair narrower, a difference found only by overlaying
-// screenshots
-const inter = Inter({ subsets: ['latin', 'latin-ext'], variable: '--f-inter', display: 'swap' });
+// What every page reads in, 78 KB in all, preloaded: basic Latin and the Azerbaijani letters, cut
+// from the families below (styles/fonts.css, scripts/subset-fonts.py)
+const CORE_FONTS = ['inter-latin', 'inter-az', 'literata-latin', 'literata-az'].map((f) => `/fonts/${f}.v1.woff2`);
+
+// The full families, self-hosted at build time (no request to Google from the reader's browser).
+// None is preloaded: a file loads when a page has a letter the core files lack, Cyrillic above all
+// (unicode-range). Literata comes without its optical-size axis: about 100 KB more for titles a
+// hair narrower, a difference found only by overlaying screenshots
+const inter = Inter({ subsets: ['latin', 'latin-ext'], variable: '--f-inter', display: 'swap', preload: false });
 const literata = Literata({
   subsets: ['latin', 'latin-ext'],
-  style: ['normal'],
+  style: ['normal', 'italic'],
   variable: '--f-literata',
-  display: 'swap',
-});
-// The italic is the same family, declared apart so that it is not preloaded: few pages
-// open on italic text, and it loads when one does
-const literataItalic = Literata({
-  subsets: ['latin', 'latin-ext'],
-  style: ['italic'],
-  variable: '--f-literata-italic',
   display: 'swap',
   preload: false,
 });
@@ -101,8 +96,11 @@ export default async function RootLayout({
   const locale = await getLocale();
 
   return (
-    <html lang={locale} className={`${inter.variable} ${literata.variable} ${literataItalic.variable} ${naskh.variable} ${andika.variable} ${gazetteDisplay.variable} ${gazetteBody.variable} ${gazetteUi.variable} ${gazetteArabic.variable}`} suppressHydrationWarning>
+    <html lang={locale} className={`${inter.variable} ${literata.variable} ${naskh.variable} ${andika.variable} ${gazetteDisplay.variable} ${gazetteBody.variable} ${gazetteUi.variable} ${gazetteArabic.variable}`} suppressHydrationWarning>
       <body suppressHydrationWarning>
+        {CORE_FONTS.map((href) => (
+          <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="anonymous" />
+        ))}
         <script
           dangerouslySetInnerHTML={{
             // Theme, the Gazette look, signed-in mark, then the accessibility choices (lib/a11y.ts), all before paint
