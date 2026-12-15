@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatVerse, lineCount, verseBlocks } from './verse';
+import { formatVerse, lineCount, markLine, verseBlocks } from './verse';
 
 const ghazal = '<p>a1<br>a2</p><p>b1<br>b2</p><p>c1<br>c2</p>';
 const stanzas = '<p>one<br>two<br>three</p><p>four<br>five</p>';
@@ -33,6 +33,20 @@ describe('formatVerse', () => {
   it('keeps the number out of the text: the mark is empty', () => {
     const { html } = formatVerse(ghazal, { anchors: true });
     expect(html.replace(/<[^>]+>/g, '')).toBe('a1a2b1b2c1c2');
+  });
+});
+
+describe('markLine', () => {
+  it('marks the couplet a link points at, and only that one', () => {
+    const html = markLine(formatVerse(ghazal, { form: 'GHAZAL', anchors: true }).html, 'b2');
+    expect(html.match(/data-linked/g)).toHaveLength(1);
+    expect(html).toContain('id="b2" data-linked>');
+  });
+
+  it('leaves the text alone without a link, or with one to a line it lacks', () => {
+    const { html } = formatVerse(ghazal, { form: 'GHAZAL', anchors: true });
+    expect(markLine(html, null)).toBe(html);
+    expect(markLine(html, 'b99')).toBe(html);
   });
 });
 

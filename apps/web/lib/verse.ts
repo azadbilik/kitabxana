@@ -87,6 +87,11 @@ function anchor(prefix: 'b' | 'l', n: number): { id: string; mark: string } {
   };
 }
 
+/** The text with the couplet or line a link points at (`b7`, `l12`) marked; as it was when it has none */
+export function markLine(html: string, id: string | null): string {
+  return id ? html.replace(` id="${id}">`, ` id="${id}" data-linked>`) : html;
+}
+
 function beyt(a: string, b: string, maqtaLabel: string | null, n: number | null, labelLang?: string): string {
   // The note is in the page's language: inside a Persian poem it must not be read as Persian
   const lang = labelLang ? ` lang="${labelLang}" dir="ltr"` : '';

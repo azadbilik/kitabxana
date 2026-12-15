@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { useReadingPrefs, type ReadingFont } from '@/lib/useReadingPrefs';
-import { isArabicScript, langTag, lineCount, sourceInfo, verseBlocks, type SourceInfo } from '@/lib/verse';
+import { isArabicScript, langTag, lineCount, markLine, sourceInfo, verseBlocks, type SourceInfo } from '@/lib/verse';
 import { AppearancePopover } from './AppearancePopover';
 import { ReadingProgress } from './ReadingProgress';
 import { PoemTimeLeft } from './TimeLeft';
@@ -122,7 +122,7 @@ export function ReadingView({
 
   // The couplet or line a link points at (#b7), marked in the text as it is written out
   const [linked, setLinked] = useState<string | null>(null);
-  const body = linked ? text.replace(` id="${linked}">`, ` id="${linked}" data-linked>`) : text;
+  const body = markLine(text, linked);
 
   // Folding of long texts: open once expanded, across language switches
   const [expanded, setExpanded] = useState(false);
@@ -182,7 +182,7 @@ export function ReadingView({
   const parallel = view === 'parallel' && translation && translationAttrs;
   // The one text read on its own: the original, or the translation in its place
   const solo = view === 'translation' && translation && translationAttrs
-    ? { html: translationHtml, attrs: translationAttrs }
+    ? { html: markLine(translationHtml, linked), attrs: translationAttrs }
     : { html: body, attrs: originalAttrs };
   const soloDir = solo.attrs.dir;
   // The dictionary reads Azerbaijani in Latin script, of whichever text is on the page
