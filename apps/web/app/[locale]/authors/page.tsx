@@ -9,7 +9,7 @@ import { localized, periodLabel } from '@/lib/locale';
 import { AuthorFilters } from '@/components/authors/AuthorFilters';
 import { AuthorPortrait } from '@/components/authors/AuthorPortrait';
 import { Pagination } from '@/components/ui/Pagination';
-import { authorsPath, parseAuthorFacets, type AuthorFilters as Filters } from '@/lib/facets';
+import { authorsPath, worksPath, parseAuthorFacets, type AuthorFilters as Filters } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
 import { erasOfCentury, type L } from '@/lib/canon';
 import { centuryLabel, getLabels } from '@/lib/labels';
@@ -117,6 +117,10 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
   ]);
   const lang = (locale in { ru: 1, en: 1 } ? locale : 'az') as keyof L;
   const eras = filters.century && !view.letter && result.meta.page === 1 ? erasOfCentury(filters.century) : [];
+  // A list by kind opens with a few lines on it: the whole list's first page only
+  const intro = result.data.length > 0 && result.meta.page === 1 && !filters.century && !view.letter && !view.show && !view.sort && filters.type && t.has(`intro.${filters.type}` as any)
+    ? filters.type
+    : null;
   /** The same list with one choice changed; any change starts again from page one */
   const href = (change: Partial<View>) => authorsPath(locale, filters, { ...view, page: undefined, ...change });
   const pill = (active: boolean) => ({ className: `pill ${active ? 'active' : ''}`, 'aria-current': active ? ('true' as const) : undefined });
@@ -125,6 +129,13 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
     <div className="container page-content authors-page">
       <header className="page-header page-header--start">
         <h1>{heading}</h1>
+        {intro && (
+          <p className="page-lead">
+            {t.rich(`intro.${intro}` as any, {
+              drama: (text) => <Link href={worksPath(locale, { genre: 'PLAY' })} prefetch={false}>{text}</Link>,
+            })}
+          </p>
+        )}
         {eras.map((era) => (
           <p key={era.key} className="page-lead">
             <Link href={localePath(locale, '/agac')} prefetch={false}>{era.title[lang]}</Link> ({era.when}). {era.gist[lang]}

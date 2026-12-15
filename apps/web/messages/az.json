@@ -64,6 +64,11 @@
     "accessibility": "Əlçatanlıq"
   },
   "authors": {
+    "intro": {
+      "POET": "Azərbaycan şeirinin min illik yolu bir siyahıda. Kitabxanadakı ən qədim şair XI əsrdə yaşamış Qətran Təbrizidir. Xaqani, Məhsəti və Nizami farsca yazıblar, Nəsimi və Füzuli isə ana dilində şeiri zirvəyə qaldırıblar. Qəzəl, qəsidə, rübai və məsnəvi ilə yanaşı, burada aşıq şeirini, satiranı və müasir lirikanı da oxuya bilərsiniz. Farsca əsərlərin bir çoxu Azərbaycan dilinə tərcüməsi ilə verilir.",
+      "WRITER": "Azərbaycan nəsri XIX əsrdə Abbasqulu ağa Bakıxanov və onun müasirləri ilə yeni mərhələyə keçdi. XX əsrin əvvəlində Cəlil Məmmədquluzadə və Əbdürrəhim bəy Haqverdiyev hekayəni gündəlik həyatın güzgüsünə çevirdilər. Məmməd Səid Ordubadi və Yusif Vəzir Çəmənzəminli tarixi romanlar yazdılar. Mir Cəlal, İsmayıl Şıxlı və Elçindən bugünkü yazıçılara qədər hekayə, povest və romanları fəsil-fəsil oxuya bilərsiniz.",
+      "PLAYWRIGHT": "Azərbaycan dramaturgiyası Mirzə Fətəli Axundzadənin 1850-ci illərdə yazdığı komediyalarla başlayır. Nəcəf bəy Vəzirov bu yolu davam etdirdi, Üzeyir Hacıbəyov musiqili komediyanı səhnəyə gətirdi, Hüseyn Cavid mənzum faciələr, Cəfər Cabbarlı isə yeni dövrün dramlarını yazdı. Bu siyahıda əsasən dramaturq kimi tanınan müəlliflər var. Haqverdiyevin, Məmmədquluzadənin, Elçinin və başqa yazıçıların pyeslərini <drama>Dram</drama> bölməsində tapa bilərsiniz."
+    },
     "meta_title": "{works, select, poems {{name} — şeirləri{bio, select, yes { və həyatı} other {}}} works {{name} — əsərləri{bio, select, yes { və həyatı} other {}}} other {{name}}}",
     "title": "Müəlliflər",
     "featured": "Həftənin müəllifi",

@@ -64,6 +64,11 @@
     "accessibility": "Accessibility"
   },
   "authors": {
+    "intro": {
+      "POET": "A thousand years of Azerbaijani poetry in one list. The earliest poet in the library is Qatran Tabrizi, who lived in the 11th century. Khaqani, Mahsati and Nizami wrote in Persian; Nasimi and Fuzuli brought poetry in Azerbaijani to its height. Alongside ghazals, qasidas, rubais and masnavis you will find ashig poetry, satire and modern lyric verse. Many of the Persian works come with an Azerbaijani translation.",
+      "WRITER": "Azerbaijani prose entered a new age in the 19th century with Abbasgulu agha Bakikhanov and his contemporaries. In the early 20th century Jalil Mammadguluzadeh and Abdurrahim bey Hagverdiyev made the short story a mirror of everyday life. Mammed Said Ordubadi and Yusif Vazir Chamanzaminli wrote historical novels. From Mir Jalal, Ismayil Shykhly and Elchin to the writers of today, you can read stories, novellas and novels chapter by chapter.",
+      "PLAYWRIGHT": "Azerbaijani drama begins with the comedies Mirza Fatali Akhundov wrote in the 1850s. Najaf bey Vazirov followed his lead, Uzeyir Hajibeyov brought musical comedy to the stage, Huseyn Javid wrote tragedies in verse, and Jafar Jabbarly wrote the dramas of a new age. This list holds authors known mainly as playwrights. Plays by Hagverdiyev, Mammadguluzadeh, Elchin and other writers are under <drama>Drama</drama>."
+    },
     "meta_title": "{works, select, poems {{name} — poems{bio, select, yes { and biography} other {}}} works {{name} — works{bio, select, yes { and biography} other {}}} other {{name}}}",
     "title": "Authors",
     "featured": "Author of the Week",
