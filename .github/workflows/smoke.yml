@@ -1,0 +1,19 @@
+# Daily check that the live site works: pages, sitemap, search, a download (scripts/smoke.mjs).
+# A failed run emails whoever last changed the schedule, and anyone watching the repository's Actions.
+name: Smoke test
+on:
+  schedule:
+    - cron: '43 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/smoke.mjs
