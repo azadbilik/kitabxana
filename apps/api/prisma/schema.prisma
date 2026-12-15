@@ -281,6 +281,9 @@ model Work {
 
   @@index([authorId])
   @@index([previousSlugs], type: Gin)
+  // Counts per author, per book and over the list are answered from this index alone; without it
+  // each one reads the whole table, texts included
+  @@index([collectionId, authorId, status, id])
   @@index([collectionId, order])
   @@index([slug])
   @@index([originalLang])

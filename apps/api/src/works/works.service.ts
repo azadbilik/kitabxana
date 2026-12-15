@@ -247,7 +247,10 @@ export class WorksService implements OnApplicationShutdown {
     const grouped = query.books === 'whole';
     const books = grouped ? await this.wholeBookIndex() : [];
     // and under a tag when any of its parts carries it (tags are put on parts, not books)
-    const tagged = query.tag && { tags: { some: { tag: { slug: query.tag }, source: { not: 'REJECTED' as const } } } };
+    // The tag goes into the query by id: by slug, Postgres can't tell a tag of 25 works from one of
+    // 5,000 and walks every work in the library looking for it
+    const tag = query.tag ? await this.prisma.tag.findUnique({ where: { slug: query.tag }, select: { id: true } }) : null;
+    const tagged = query.tag && { tags: { some: { tagId: tag?.id ?? '', source: { not: 'REJECTED' as const } } } };
     const taggedBooks =
       grouped && tagged
         ? new Set(

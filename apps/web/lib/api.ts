@@ -82,31 +82,63 @@ async function fetcher<T>(path: string, options: FetchOptions = {}): Promise<T> 
 
 const MINUTE = 60_000;
 const SHARED_MAX = 300;
-const shared = new Map<string, { value: Promise<unknown>; expires: number; last?: unknown }>();
+/** How long past its time an answer may still be shown while a fresh one is fetched */
+const STALE_MS = 60 * MINUTE;
+interface SharedEntry {
+  value: Promise<unknown>;
+  expires: number;
+  /** The last good answer, and when it came */
+  last?: { value: unknown; at: number };
+  refreshing?: boolean;
+}
+const shared = new Map<string, SharedEntry>();
 
 /**
  * Answers that are the same for every reader (shelves, lists, counts) are kept in the
  * server's memory for a few minutes, so a page render doesn't ask the API for them again.
- * Pages are dynamic, which switches Next's own fetch cache off. If a refresh fails, the
- * last good answer is served. The browser always fetches.
+ * Pages are dynamic, which switches Next's own fetch cache off. Once an answer's time is up
+ * it is still given, for up to an hour, while a fresh one is fetched behind it: no reader
+ * waits for the refresh. If a refresh fails, the last good answer stays. The browser always
+ * fetches.
  */
 function sharedGet<T>(path: string, ttlMs: number): Promise<T> {
   if (typeof window !== 'undefined') return fetcher<T>(path);
   const now = Date.now();
   const hit = shared.get(path);
-  if (hit && hit.expires > now) return hit.value as Promise<T>;
+  if (hit && (hit.expires > now || hit.refreshing)) return hit.value as Promise<T>;
+
+  if (hit?.last && now - hit.last.at < ttlMs + STALE_MS) {
+    hit.refreshing = true;
+    fetcher<T>(path)
+      .then(
+        (v) => {
+          hit.value = Promise.resolve(v);
+          hit.last = { value: v, at: Date.now() };
+          hit.expires = Date.now() + ttlMs;
+        },
+        (err) => {
+          // Gone for good: the next reader gets the 404. Otherwise retry soon
+          if (err instanceof ApiError && err.status === 404) shared.delete(path);
+          else hit.expires = Date.now() + 15_000;
+        },
+      )
+      .finally(() => {
+        hit.refreshing = false;
+      });
+    return hit.value as Promise<T>;
+  }
 
   const last = hit?.last;
-  const entry: { value: Promise<unknown>; expires: number; last?: unknown } = { value: Promise.resolve(), expires: now + ttlMs, last };
+  const entry: SharedEntry = { value: Promise.resolve(), expires: now + ttlMs, last };
   entry.value = fetcher<T>(path).then(
     (v) => {
-      entry.last = v;
+      entry.last = { value: v, at: Date.now() };
       return v;
     },
     (err) => {
       // Retry soon, and meanwhile keep serving what we had
       entry.expires = Date.now() + 15_000;
-      if (last !== undefined && !(err instanceof ApiError && err.status === 404)) return last as T;
+      if (last !== undefined && !(err instanceof ApiError && err.status === 404)) return last.value as T;
       shared.delete(path);
       throw err;
     },
@@ -179,7 +211,7 @@ export const api = {
 
   // Tags
   getTags: () => sharedGet<TagSummary[]>('/tags', 10 * MINUTE),
-  getTag: (slug: string) => fetcher<TagDetail>(`/tags/${slug}`),
+  getTag: (slug: string) => sharedGet<TagDetail>(`/tags/${slug}`, 5 * MINUTE),
 
   // Translations
   getTranslations: (workId: string) => fetcher(`/translations/work/${workId}`),
