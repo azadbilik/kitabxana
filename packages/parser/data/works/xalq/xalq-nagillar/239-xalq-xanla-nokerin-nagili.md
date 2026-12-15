@@ -1,0 +1,41 @@
+---
+slug: xalq-xanla-nokerin-nagili
+sourceId: turuz-nagillar-5-t29
+titleAz: Xanla nökərin nağılı
+authorSlug: xalq
+collectionSlug: xalq-nagillar
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: PROSE
+order: 239
+sourceNote: >-
+  https://turuz.com/storage/Folklore/2017/0541-Azerbaycan_Folkloru_Kulliyyati-Naghillar-5-Baki-2007-400s.pdf#page=62
+status: DRAFT
+---
+Biri varmış, biri yoxmuş, bir xan varmış. Xan çox qəddar olur. Nökəri hər gün çox işlədir. Xan bir gün səfərə çıxan zaman nökərə deyir ki, mən səfərə gedirəm. Sənə bir tula verəcəyəm. Tula nə qədər yeri gəzsə, sən də həmin yeri şumlayarsan. Nökər razı olur, xan səfərə çıxır. Səhəri gün nökər öküzləri, xışı götürüb çölə gedir. Tulanı buraxır. Nökər görür ki, tula bütün yeri gəzir. Buraları şumlayıb qurtarmaq olmaz. Nökər tulanı yanına çağırır. Tulanı öldürür. Yeri şumlamağa başlayır. Axşam olanda tulanın hər qıçını bir küncə basdırır, evə qayıdır. Bir neçə gün keçdikdən sonra xan səfərdən qayıdır. Səfərdən qayıdandan sonra nökərdən soruşur: “Ay nökər yeri şumladınmı?” Nökər deyir, xan sağ olsun, tula gəzən yerləri şumlayıb qırağını da çəpərləmişəm. Nökərin bu hərəkəti xanın xoşuna gəlir.
+
+Xan nökərə deyir ki, səhər işdəməyəcəksən. Qonaqlarımız olacaq. Sən qoyunları kəsərsən. Nökər çox sevinir. Səhəri günü xanın qonaqları gəlir. Nökər fürsətdən istifadə edib xanın bütün qoyunlarının başını kəsir. Bu vaxt xan nökərə deyir: “Nökər, qoyunları kəsdinmi?” Nökər deyir, xan sağ olsun, qoyunların hamısını kəsmişəm. Qonaqlar gedəndən sonra xan nökərin etdiyi hərəkətdən xəbərdar olub, nökəri döyür. Nökərə deyir ki, buralardan çıx get, səndən mənə nökər olmaz.
+
+Nökər bir müddət gəzəndən sonra yenə xanın yanına gəlir. Xan nökəri tanımır. Onu yenidən özünə nökər götürür. Günlərin bir günü xan ailəsi ilə birlikdə gəzməyə çıxır. Bir az gedənnən sonra xanın oğlu ağlamağa başlayır. Xan nökərə deyir, apar bunun ağlamağını kəs. Nökər uşağı aparıb, qılıncını çıxarıb uşağı kəsib gətirir. Xan bunu görən kimi nökərə deyir: “Nökər, bu nədir, uşağı niyə kəsmisən?” Nökər deyir, xan sağ olsun, sən dedin apar bunu kəs gətir, mən də kəsib gətirdim. Mənim ki, taqsırım yoxdur. Xan nökərə heç bir şey etmir. Sonra oradan evə qayıdır. Xan öz-özünə deyir:
+
+– Nökər, səni öldürmək mənim boynuma.
+
+Bir gün nökər öküzləri tövlədən çıxardıb sulamağa aparır. Sulayıb gətirəndən sonra yadına düşür ki, xan demişdi qapını açmamış öküzləri içəri salsın. Keçəl tövlənin arxasından bir deşik açır. Sonra qılıncını çıxarıb öküzləri doğramağa başlayır. Doğrayıb qurtardıqdan sonra tövlənin deşiyindən öküzlərin şaqqalarını bir-bir içəri tullayır. Sonra yeddi-səkkiz canlı pişik tapıb tövlənin deşiyindən içəri salır. Sonra xanın yanına gəlir. Xan deyir: “Öküzləri suladınmı?” Nökər dedi: “Bəli xan, öküzləri sulayıb gətirdim. Tövlənin arxasından içəri saldım. Qabaqlarına ot qoydum. İndi ot yeyirlər. İnanmırsan, gedək baxaq”. Xan tövlənin qapısının yanına qədər gəlir, eşidir ki, içəridən səs gəlir. Qapının yanından qayıdır. Səhəri gün xan nökərə deyir, öküzləri aparıb sula gətir. Nökər tövlənin yanına gəlir. Tövlənin qapısını açıb içəridəki pişikləri çölə buraxır. Qapını bağlayıb xana deyir: “Xan, öküzlər, tövlədə deyil. Öküzləri oğurlayıblar”. Xan əmr verir ki, öküzləri axtarsınlar. Nə qədər gəzirlərsə, öküzləri tapa bilmirlər. Axşam hamı korpeşman evə qayıdır. Xan eşidir ki, öküzləri tapmayıblar. Xan axşam arvadına deyir ki, səhər tezdən ağaca çıxıb qu-qu eləsin. Arvad səhər ağaca çıxıb qu-qu eləməyə başlayır. Xan bunu eşidən kimi nökərə deyir, qu-qu gəlibdir. Gəl sənin haqqını verim çıx get. Heç demə axşam xanla arvadı danışan zaman nökər bunları eşidib. Nökər deyir: “Bu dəqiqə mən ağaca çıxıb onu öldürəcəyəm. Görüm qu-qu nə tez gəlibdir...”
+
+Bu vaxt xan görür ki, nökər qılıncını çıxarıb ağaca yaxınlaşır. Xan tez nökəri tutub saxlayır. Keçəli ağaca çıxmağa qoymur. Onu evə aparır. Bir azdan sonra xanın arvadı evə gəlir. Xan soruşur: “Sən indiyə qədər harada idin?” Arvad deyir ki, mən qonşunun yanına getmişdim. Xanın bu fikri də baş tutmur. Xan nə qədər fikirləşirsə, heç bir şey çıxmır. Belə qərara gəlir ki, bu vilayətdən çıxıb getsin. Axşam yatan zaman xan arvadına deyir ki, sən nökər yatan kimi ayağa dur. Sonra iki xurcun fəsəli bişir. Amma elə elə, nökər bilməsin. Nökər bilsə, iş düz gətirməyəcək. Bunlar deyəni nökər eşidirmiş. Nökər özünü yalandan yuxuluğa qoyur. Arvad görür ki, nökər yatıbdır. Ayağa durur, fəsəli bişirməyə başlayır. Fəsəlini bişirib qurtardıqdan sonra yatır. Nökər yerindən durub, xurcunun birin boşaldır. Özü xurcunun içinə girib fəsəliləri başının üstünə qoyur. Səhərə yaxın xan arvadını durquzur. İki eşşək gətirib xurcunları eşşəyə yükləyir. Sonra yavaş-yavaş yol getməyə başlayırlar. Yol getdikləri zaman xan arvadına deyir: “Nə yaxşı keçəli başımızdan elədik. İndi gedib başqa vilayətdə rahat dolanarıq”. Bunlar bir qədər gedənnən sonra yolda bunlara bir dəstə it rast gəlir. İtlər bunlara hücum etməyə başlayır. İtlər hücum edən zaman xan arvadına deyir: “Arvad nə edək? Heç olmasa nökər də burda yoxdur. Bu dəqiqə itlər bizi parçalayacaq”. Bu zaman nökər qışqırmağa başlayır: “Xan, qoyma, itlər məni yedi”. Xan öz-özünə deyir: “Nökər burda nə gəzir?” Xan deyir: – “Nökər haradasan?” Nökər deyir: “Boz eşşəyin qarnında”. Xan qılıncını çıxardıb boz eşşəyi öldürür. Bu vaxt xan görür ki, keçəl xurcunun içindən çıxır. Xan deyir: “Yaxşı əlimə düşmüsən. Səni bu gecə nə təhər olsa, öldürəcəm”. Boz eşşəyin yükünü o biri eşşəyə yükləyib yollarına davam etməyə başlayırlar. Axşam olur. Bunlar gecələməyi çayın yanında məsləhət görürlər. Axşam fəsəlidən yeyib qurtarandan sonra xan arvadına deyir: “Arvad, nökərin yerini çayın qırağında, özününkünü nökərin bu tərəfindən, mənimkini isə öz yerinin yanında sal”. Nökər bütün işləri başa düşür. Bilir ki, yatan kimi onu çaya atacaqlar. Bunlar yatmağa başlayırlar. Gecənin bir vaxtında nökər yerindən durub arvadın yerilə öz yerini dəyişdirir. Bir qədər keçəndən sonra xan durub nökəri dümsükləməyə başlayır. Elə bilir ki, öz arvadıdır. Keçəl tez ayağa durur. Xan arvadının ayağından, nökər arvadın başından tutub çaya atırlar. Səhər açılanda xan yerindən durur. Elə bilir ki, nökəri çaya atıblar. Arvadının yerində yatan nökəri durğuzur. Bu vaxt görür ki, arvad deyil, nökərdir.
+
+Xan nökərə deyir: “Hə olan oldu, keçən keçdi. İndi elə bil ki, mən sənin atan, sən də mənim oğlum”. Xanla nökər yollarını davam etdirirlər. Bir qədər getdikdən sonra xan nökərə deyir: “Keçəl, bir az istirahət eliyək. Həm də sən məni çimizdir, mən də səni”. Nökər iri qazan götürüb içini su ilə doldurub suyu qaynadır. Sonra sudan azca götürüb xanın başından aşağı tökür. Xan deyir, su yaman soyuqdur. Bir az isti elə. Nökər qazandakı qaynar suyu gətirib hamısını xanın başından tökür. Xanı öldürür. Sonra xanın paltarını geyindirib eşşəyin üstünə qoyur. Bir az gedənnən sonra xan eşşəyin üstündən yerə yıxılır. Nökər xanı yenə eşşəyin üstünə qoyub onu kəndirlə bağlayır. Sonra yolunu davam etdirir. Nökər görür ki, qabaqda bir xırman var. Nökər eşşəyi xırmana tərəf sürüb özü isə kolun dalında gizlənir. Xırmana araba ilə arpa, buğda gətirirlər. Bu zaman xırmandar görür ki, eşşəyin üstündə bir kişi eşşəyi arpanın üstünə sürür. Xırmandar deyir ki, ay kişi, görmürsən eşşək arpanı yeyir. Eşşək yenə yerindən tərpənmir. Yenə deyir: “Ay kişi, görmürsən eşşək arpanı yeyir”. Eşşək yenə yerindən tərpənmir. Bu zaman xırmandar bir ağacla eşşəyi vurur. Xan yerə yıxılır.
+
+Bu vaxt nökər kolun dalından çıxıb ağlaya-ağlaya xırmandara deyir: “Bu dəqiqə gedib şikayət eləyəcəyəm. Sən mənim atamı öldürmüsən”.
+
+Xırmandar nökərə yalvarmağa başlayır: “Heç kəsə demə, mən sənə nə istəsən verərəm”. Nökər deyir:
+
+– Mən heç bir şey istəmirəm. Mən atamı istəyirəm. Mənə heç bir şey lazım deyil.
+
+Xırmandar yenə yalvarmağa başlayır. Nökər deyir: “Mənə bir ev, sonra yeddi araba buğda, yeddi araba arpa, on dənə qızıl verəcəksənsə, heç kəsə deməyəcəyəm”.
+
+Xırmandar yalvarmağa başlayır:
+
+– Dediklərinin hamısını verirəm. Ancaq heç kimə demə.
+
+Nökərə əvvəl ev verir. Sonra deyir ki, səhər tezdən sənin dediklərini göndərəcəm. Nökər rahat evdə yatır, səhər tezdən yeddi araba buğda, yeddi araba arpa, qızıl, gümüş gətirirlər. Nökər bunların hamsını götürüb yavaş-yavaş yaşamağa başlayır. Sonra arabaçıları yola salır. Aldığı qızıllarla burada kefi kök, damağı çağ, ömrünün axırına qədər yaşamağa başlayır.

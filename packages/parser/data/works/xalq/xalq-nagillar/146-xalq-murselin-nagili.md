@@ -1,0 +1,35 @@
+---
+slug: xalq-murselin-nagili
+sourceId: turuz-nagillar-4-t29
+titleAz: Mürsəlin nağılı
+authorSlug: xalq
+collectionSlug: xalq-nagillar
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: PROSE
+order: 146
+sourceNote: >-
+  https://turuz.com/storage/Folklore/2017/0540-Azerbaycan_Folkloru_Kulliyyati-Naghillar-4-Baki-2007-400s.pdf#page=57
+status: DRAFT
+---
+Bir varmış, biri yox imiş. Bir kişi varmış. Bu kişinin övladı yoxmuş. Bir günləri bu kişi ağacın altında oturmuşdu. Bunun yanında bataqlıq var idi. Bu bataqlıqdan bir cırcırama çıxıb bu kişinin üstünə yeridi. Kişi nə qədər elədisə, cırcırama əl çəkmədi. Axırda cırcırama kişiyə dedi ki, mən cırcırama deyiləm. Mən bir qızam və dönüb gözəl bir qız oldu. Kişi qızı götürüb evlərinə gəldi.
+
+Kişi bir gün qıza dedi ki, ölürəm. Qız dedi ki, mən olan yerdə ölməzsən. Kişi dedi ki, axı hamı öləcək. Qız dedi, yox. Sübut etmək üçün onlar bir çayın kənarına gəldilər. Qız özünü suya tulladı. İki saatdan sonra çıxdı. Qız dedi:
+
+– İnanırsanmı?
+
+Kişi dedi, yox. İkinci dəfə bunlar ağac qırıb tonqal yandırdılar, qız özünü tonqala atdı. Özü də tonqal yanıb qurtarandan sonra çıxdı. Kişi yenə inanmadı. Kişi dedi ki, yəqin sənin istikeçməz paltarın var. Qız xəncəri kişiyə verib dedi ki, məni doğra. Kişi hirslənmişdi. Qızı tikə-tikə doğradı. On dəqiqədən sonra qızı diri gördü. Kişi qıza dedi ki, sən sehrlisən. Bir dəfə qız güzgünü verib kişiyə dedi ki, özünə bir bax. Kişi baxanda gördü ki, o, cavan bir oğlandır. Qız bir gün üzüyünü çıxarıb kişiyə göstərdi, orada o, gözəl bir qız gördü. Qız kişiyə dedi ki, həmin gördüyün qızı sənə alacam. Qız kişini alma edib cibinə qoydu. Onlar qızın sərhədinə qədər gəlib çatdılar. Qız kişiyə dedi ki, burdan o yana özün tək gedəcəksən. Üç yol var: sən orta yolla get, üç gündən sonra qabağına iki çay çıxacaq. Bu çayın biri od çayı, ikincisi qurğuşun çayı. Bu çaylardan sonra qabağına üç heyvan çıxacaq: aslan, pələng və qaplan. Bunlardan kənar qaçarsan. Ondan sonra qız olan yerə çatacaqsan, kişiynən qız halallaşıb yola düşür. Qız dediyi yolla gedir. Qənşərinə od çayı çıxır. Kişi baxıb görür ki, bu çaydan keçmək mümkün deyil. Oturub namaz qılır. Allaha yalvarır ki, çayı keçə bilsin. Birdən çayın ortasından yol açılır. Bir qədər gedəndən sonra ikinci çaya – qurğuşun çayına rast gəlir. Kişi yenə namaz qılır və dua edir. Bu çaydan da salamat keçir. Tez yerə oturub namaz qıldı, Allahı çağırdı. Yer aralandı, kişi yerə girdi. Aslan sovuşub keçdi. Kişi yenə yerdən üzə çıxdı. Qaplan rast gəldi. Kişi namazını bitirib Allaha dua etdi. Qəflətən kərtənkələyə dönüb kolun altına soxuldu. Qaplan keçib gedəndən sonra Allaha dua etdi. Kərtənkələ yenə kişi oldu. Kişi bir qədər gedəndən sonra pələngi gördü. Yerə oturub namazını qıldı, Allaha dua etdi. Quş olub pələngdən uzaq bir yerə uçub getdi. Sonra yenə insan şəklinə qayıdır. Kişi bir qədər yol gedəndən sonra bir körpüyə rast gəldi. Körpünün üstündə bu sözlər yazılmışdı: burdan keçən adamın ya başı, ya leşi, ya da döşün qoyub gedər. Kişi baxıb gördü ki, bir qalaça var. Qalaça adam başından və ya leşindən düzəldilib. Kişi ora getməyin mənasız olduğunu bildi. Kişi yenə körpünün yanına qayıtdı. O tayda görünən adamnan soruşdu:
+
+– Ay adam, kimsən, nəçisən?
+
+Oradakı adam dedi:
+
+– Bu vaxta qədər bu sözü xəbər alan yox idi. Sən xəbər alırsan deyəcəm:
+
+Məni atam dayım oğluna verirdi. Mən getmirdim, bir yoxsul oğluna vurulmuşdum. Oğlan gündə mənim yanıma gəlirdi. Atam bir bəhanə ilə həmin oğlanı rədd etmək istəyir. Oğlana çoxlu qızıl verir ki, get filankəsin qızı ilə evlən. Oğlan gedib həmin pulla varlı bir kişinin qızını almalı olur. Toy günü atam gəlib mənə dedi ki, qızım, səni dayın oğluna verirəm. Mən dedim ki, xeyr, mən o oğlana gedəcəm. Atam dedi ki, həmin oğlan başqa bir qızla evlənir, özü də bu gün toyudur. Mən inanmadım. Atam mənə kişi paltarı geyindirib həmin toya apardı. Gördüm ki, doğrudan da, bəy həmən mən istəyən oğlandır. Özümü saxlaya bilmədim. Bəyi qılıncla öldürdüm. Kim mane olurdusa, onu da qılıncla öldürməyə başladım. Qaçanlara aman verdim. O gündən bu körpüdən keçəni öldürürəm.
+
+Kişi bu sözləri eşidib, namaz qılmağa başladı. Allahı çağırdı. Birdən quş olub körpüdən o taya keçdi. Qız gördü ki, kişi körpünü keçə bilib. Ona görə də kişiyə yalvardı ki, qayıdanda məni də özünlə götür. Kişi söz verdi. Kişi yola davam etdi. Bir qədər gedəndən sonra gördü dərə-təpə oynayır. Kişi məətəl qaldı. O, namaz qılıb, Allaha dua etdi. Elə bil kişinin ayağının altına taxta döşədilər. Həmin yolla gedib bir saraya çatdı. Uzaqdan gördü ki, qırx incə belli qızlar ona sarı gəlir. Hərəsinin əlində dəyənək boyda bir oxlov. Qızlar kişini o ki var bu oxlovla döyəməyə başladılar. Kişi özünü bağçaya atdı. Padşahın qızı gəlib baxdı və qızlara dedi ki, mənim yuxuma girən oğlandır. Oğlanın üstünə su səpib durğuzdu. Oğlan qızı görən kimi qucaqlaşdılar. İkisinin də ürəyi gedib tirtap yerə yıxıldılar. Qızlar tez gedib padşaha xəbər elədilər ki, qızın bir oğlanla ölüb. Padşah həmin oğlanı qırx arşın quyuya atdırdı. Qızı ayıltdılar. Ayılan kimi qız, mənim sevgilim hanı – soruşdu?
+
+Heç kəs oğlanın harda olmasını boynuna almadı. Dedilər ki, biz oğlan, zad görməmişik. Padşah fikirləşdi ki, yəqin qızı dəli olub. Tez qızın əlini-ayağını bağlatdırdılar ki, bəlkə oğlan yadından çıxa. Qız heç nə yeyib-içmirdi. Qızın analığı bu xəbəri eşidib qızın yanına gəldi. Qızdan hal-əhval tutdu. Qız hər əhvalatı Pərrux xanıma danışdı. Pərrux xanımın qıza yazığı gəldi. Dedi ki, sən hamıya de ki, daha o oğlanı sevmirsən. Qız deyilənlərə əməl etdi. Padşah gəlib dedi ki, səni Həbəş padşahının oğluna verəcəm. Qız dedi razıyam. Qızın əl-ayağın açdılar. Pərrux xanım padşahdan izin istədi ki, qızla bağçanı gəzib seyr etsin. Bunlar burada qalmaqda olsun, sizə xəbər verim quyudakı oğlandan. Həmin oğlanın adı Mürsəl idi. Quyunun, suyun içində oturmaq onu zinhar etdi. Bir az quru yerə çəkildi. Birdən iki qurbağa peyda oldu. Bunlardan biri balaca, digəri isə iri idi. Birdən bu qurbağalar böyüyüb inək boyda oldular. Böyük qurbağa Mürsəli uddu. Kiçik qurbağa dedi ki, gedib cırcıramaya deyəcəm ki, Mürsəli udmusan. Bunu deyib sürətlə getməyə başladı. Böyük qurbağa da onun dalınca getdi. Nəhayət cırcırama olan yerə çatdılar, cırcırama qurbağanın qarnını cırıb Mürsəli azad etdi. Başına gələnləri cırcıramaya danışdı. O, Mürsəli evinə gətirdi və özü harasa getdi. Cırcırama əvvəlcə körpünün üstünə gəldi. Oradakı qızı – Qönçəni götürüb saraya getdilər. Saraya çatanda gördülər ki, qızı köçürürlər. Axşama qədər gözlədilər. Axşam düşəndən sonra gördülər ki, qız tərəfdən Cəvahir adlı bir qarı, əlində bir qab su gətirməyə gedir. Cırcırama yaxınlaşıb ona dedi ki, biz Mürsəlin adamlarıyıq. Arvad çox xoşhal oldu. Tez paltarını çıxarıb Qönçəyə verdi. Qönçə tez özünü qız olan yerə çatdırdı və dedi ki, mən Mürsəlin adamıyam. Qız çox sevindi. Onlar cırcıramanın yanına qayıtdılar. Pəhləvan paltarını geyib Həbəş padşahının başını kəsdi. Sonra isə qalanları öldürdülər.
+
+Qızı da götürüb, cırcıramanın sərhədinə gəlib çatdılar. Mürsəl üçün qırx gün, qırx gecə toy elədilər. Qönçəynən padşahın qızın Mürsələ verdilər. Mürsəllə cırcırama halallaşıb ayrıldalır. Onlar xoşbəxt yaşamağa başladılar.
