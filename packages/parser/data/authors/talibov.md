@@ -7,7 +7,7 @@ nameFa: عبدالرحیم طالبوف
 nameEn: Abdurrahim Talibov
 bornYear: 1834
 diedYear: 1911
-type: WRITER
+type: PHILOSOPHER
 period: XIX-XX əsr
 writingLangs:
   - FA

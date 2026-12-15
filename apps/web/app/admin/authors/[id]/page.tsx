@@ -17,6 +17,7 @@ export default function EditAuthorPage() {
     nameEn: '',
     nameFa: '',
     type: 'POET',
+    secondType: '',
     period: '',
     bornYear: '',
     bornYearApprox: false,
@@ -54,6 +55,7 @@ export default function EditAuthorPage() {
           nameEn: data.nameEn ?? '',
           nameFa: data.nameFa ?? '',
           type: data.type ?? 'POET',
+          secondType: data.secondType ?? '',
           period: data.period ?? '',
           bornYear: data.bornYear != null ? String(data.bornYear) : '',
           bornYearApprox: data.bornYearApprox ?? false,
@@ -92,6 +94,7 @@ export default function EditAuthorPage() {
       nameEn: form.nameEn || undefined,
       nameFa: form.nameFa || undefined,
       type: form.type,
+      secondType: form.secondType || null,
       period: form.period || undefined,
       bornYear: form.bornYear ? Number(form.bornYear) : undefined,
       bornYearApprox: form.bornYearApprox,
@@ -183,6 +186,15 @@ export default function EditAuthorPage() {
               <label className="adm-label" htmlFor="adm-authors-id-5">Növ</label>
               <select id="adm-authors-id-5" className="adm-select" value={form.type} onChange={(e) => update('type', e.target.value)}>
                 {['POET', 'WRITER', 'PLAYWRIGHT', 'PHILOSOPHER', 'FOLK'].map((t) => (
+                  <option key={t} value={t}>{t}</option>
+                ))}
+              </select>
+            </div>
+            <div className="adm-field">
+              <label className="adm-label" htmlFor="adm-authors-id-second-type">İkinci növ</label>
+              <select id="adm-authors-id-second-type" className="adm-select" value={form.secondType} onChange={(e) => update('secondType', e.target.value)}>
+                <option value="">—</option>
+                {['POET', 'WRITER', 'PLAYWRIGHT', 'PHILOSOPHER'].filter((t) => t !== form.type).map((t) => (
                   <option key={t} value={t}>{t}</option>
                 ))}
               </select>

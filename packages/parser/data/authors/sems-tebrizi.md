@@ -5,7 +5,7 @@ nameRu: Шамс Тебризи
 nameEn: Shams Tabrizi
 bornYear: 1185
 diedYear: 1248
-type: WRITER
+type: PHILOSOPHER
 period: XIII əsr
 writingLangs:
   - FA

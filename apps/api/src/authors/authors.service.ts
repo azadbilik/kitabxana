@@ -56,7 +56,8 @@ export class AuthorsService {
 
     const where: Prisma.AuthorWhereInput = {
       ...(query.all !== 'true' && { status: 'PUBLISHED' }),
-      ...(query.type && { type: query.type }),
+      // Under AND: the name search below has an OR of its own
+      ...(query.type && { AND: [{ OR: [{ type: query.type }, { secondType: query.type }] }] }),
       ...(query.period && { period: query.period }),
       ...(query.lang && { writingLangs: { has: query.lang } }),
       ...(query.century && {
@@ -96,6 +97,7 @@ export class AuthorsService {
       diedYear: true,
       diedYearApprox: true,
       type: true,
+      secondType: true,
       period: true,
       portraitUrl: true,
       writingLangs: true,
@@ -389,7 +391,7 @@ export class AuthorsService {
 
 const AUTHOR_FIELDS = [
   'nameAz', 'nameRu', 'nameFa', 'nameEn', 'bornYear', 'bornYearApprox', 'diedYear', 'diedYearApprox', 'bornPlace', 'diedPlace',
-  'type', 'period', 'writingLangs', 'bioAz', 'bioRu', 'bioEn', 'portraitUrl', 'status',
+  'type', 'secondType', 'period', 'writingLangs', 'bioAz', 'bioRu', 'bioEn', 'portraitUrl', 'status',
 ] as const satisfies readonly (keyof CreateAuthorDto)[];
 
 const INDEXED_FIELDS = ['nameAz', 'nameRu', 'status'] as const;

@@ -5,7 +5,7 @@ nameRu: Фазлуллах Наими
 nameEn: Fazlallah Astarabadi
 bornYear: 1340
 diedYear: 1394
-type: WRITER
+type: PHILOSOPHER
 period: XIV əsr
 writingLangs:
   - FA

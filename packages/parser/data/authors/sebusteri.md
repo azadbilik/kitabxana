@@ -7,7 +7,7 @@ nameFa: شیخ محمود شبستری
 nameEn: Mahmoud Shabestari
 bornYear: 1287
 diedYear: 1320
-type: POET
+type: PHILOSOPHER
 period: XIII-XIV əsr
 writingLangs:
   - FA

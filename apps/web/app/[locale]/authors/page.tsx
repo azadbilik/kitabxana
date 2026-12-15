@@ -70,7 +70,8 @@ function authorsQuery(filters: Filters, view: View, sp: SearchParams) {
   if (view.letter) query.set('letter', view.letter);
   if (view.page) query.set('page', view.page);
   query.set('sort', view.sort ?? 'works');
-  if (!view.show) query.set('minWorks', String(MIN_WORKS));
+  // Philosophers are few and often known by one book: all of them are shown
+  if (!view.show && filters.type !== 'PHILOSOPHER') query.set('minWorks', String(MIN_WORKS));
   return query;
 }
 
@@ -191,7 +192,7 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
                     <span className="author-card-head">
                       <span className="author-card-name">{name}</span>
                       {/* On a page already filtered to one kind of author the badge would repeat the heading */}
-                      {!filters.type && <span className="author-type">{labels.authorType(author.type)}</span>}
+                      {!filters.type && <span className="author-type">{[author.type, author.secondType].map((type) => type && labels.authorType(type)).filter(Boolean).join(' · ')}</span>}
                     </span>
                     {facts.length > 0 && (
                       <span className="meta-strip author-card-meta">

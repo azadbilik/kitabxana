@@ -64,6 +64,11 @@ export class CreateAuthorDto {
   @IsEnum(AuthorType)
   type?: AuthorType;
 
+  @ApiPropertyOptional({ enum: AuthorType, nullable: true, description: 'Second kind: the author is in both lists' })
+  @IsOptional()
+  @IsEnum(AuthorType)
+  secondType?: AuthorType | null;
+
   @ApiPropertyOptional()
   @IsOptional()
   @IsString()

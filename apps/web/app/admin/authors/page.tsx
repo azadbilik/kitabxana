@@ -36,7 +36,7 @@ export default function AdminAuthorsPage() {
         a.nameAz?.toLowerCase().includes(search.toLowerCase()) ||
         a.nameRu?.toLowerCase().includes(search.toLowerCase()) ||
         a.nameEn?.toLowerCase().includes(search.toLowerCase());
-      const matchesType = !typeFilter || a.type === typeFilter;
+      const matchesType = !typeFilter || a.type === typeFilter || a.secondType === typeFilter;
       return matchesSearch && matchesType;
     });
   }, [authors, search, typeFilter]);

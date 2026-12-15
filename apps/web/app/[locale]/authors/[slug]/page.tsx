@@ -71,8 +71,8 @@ export default async function AuthorPage({ params }: Props) {
   const bio = ownField(author, 'bio', locale);
   const bioElsewhere = !bio && locale !== 'az' && Boolean(author.bioAz);
   const bioFolds = plainLines(bio).join(' ').length > BIO_FOLD_CHARS;
-  const typeLabel = labels.authorType(author.type);
-  const facts = [labels.lifeYears(author), typeLabel, periodLabel(author.period, locale)].filter(Boolean);
+  const typeLabels = [author.type, author.secondType].map((type) => type && labels.authorType(type)).filter(Boolean) as string[];
+  const facts = [labels.lifeYears(author), ...typeLabels, periodLabel(author.period, locale)].filter(Boolean);
 
   // A numbered edition ("Əsərləri, I–XIII cild") is one cover that opens the page of its volumes
   const books: ShelfBook[] = groupVolumes(author.collections).map((entry) => {
@@ -103,7 +103,7 @@ export default async function AuthorPage({ params }: Props) {
           '@type': 'Person',
           name,
           url: `${SITE_URL}${localePath(locale, `/authors/${slug}`)}`,
-          ...(typeLabel && { jobTitle: typeLabel }),
+          ...(typeLabels.length > 0 && { jobTitle: typeLabels.length > 1 ? typeLabels : typeLabels[0] }),
           ...(author.bornYear && { birthDate: String(author.bornYear) }),
           ...(author.diedYear && { deathDate: String(author.diedYear) }),
           ...(author.portraitUrl && { image: author.portraitUrl }),

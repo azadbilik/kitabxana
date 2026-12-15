@@ -140,6 +140,8 @@ model Author {
   diedPlace      String?
 
   type         AuthorType @default(POET)
+  /// Second kind, for an author who belongs in two lists (playwright and philosopher)
+  secondType   AuthorType?
   period       String?
   writingLangs Language[]
 

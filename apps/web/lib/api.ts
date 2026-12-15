@@ -374,6 +374,7 @@ export interface WorkRef {
 
 /** GET /authors/:slug?view=page */
 export interface AuthorPage extends AuthorBrief {
+  secondType: AuthorBrief['type'] | null;
   id: string;
   bornYearApprox: boolean;
   diedYearApprox: boolean;
