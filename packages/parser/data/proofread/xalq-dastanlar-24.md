@@ -7329,9 +7329,9 @@ Axır sümüklərin sağ sənə qalmaz!
 
 @@ 243
 
-Sizə kimdən xəbər verim, nədən xəbər verim, ustad dediyindən. Əyyami-qədimdə Şəmşəddin mahalının Öysüzlüyü yurdunda Əskər ağa adlı varlı, dövlətli bir kişi var idi. Bu ağa çox səxavətli, adil bir adam idi. Bütün mahal ondan razılıq edirdi.
+Sizə kimdən xəbər verim, nədən xəbər verim, ustad dediyindən. Əyyami-qədimdə Şəmşəddin mahalının Öysüzlüyü yurdunda Əsgər ağa adlı varlı, dövlətli bir kişi var idi. Bu ağa çox səxavətli, adil bir adam idi. Bütün mahal ondan razılıq edirdi.
 
-Əsgər ağanın oğlu Səməd on altı yaşına çatmışdı. Boybuxunlu, bığ yeri yenicə tərləmiş cavan idi. Ancaq ağa oğlu olduğuna baxmayaraq çox utancaq idi. Qəti ağalığın işləri ilə maraqlanmazdı. əmi şə fikirli olur, tay-tuşundan uzaq gəzirdi. Ağalığın bəzi ağzı göyçəkləri, istəməyənləri bunu özünə dərd edirdi.
+Əsgər ağanın oğlu Səməd on altı yaşına çatmışdı. Boy-buxunlu, bığ yeri yenicə tərləmiş cavan idi. Ancaq ağa oğlu olduğuna baxmayaraq çox utancaq idi. Qəti ağalığın işləri ilə maraqlanmazdı. Həmişə fikirli olur, tay-tuşundan uzaq gəzirdi. Ağalığın bəzi ağzı göyçəkləri, istəməyənləri bunu özünə dərd edirdi.
 
 Bir gün Əsgər ağa uzaq səfərdən qayıtdı. Səməd dərhal atasının qabağına çıxıb üzəngini basdı. Onun düşməyinə kömək etdi. Kişi dedi:
 
@@ -7355,7 +7355,7 @@ Səməd başa düşdü ki, bu ağ paltarlı, ağsifətli kişi onun ağasıdır.
 
 Səməd yenə adəti üzrə dinməzcə camı alıb nuş elədi. Birdən qəfil bir atəş canını bürüdü. İstinin təsirindən dodağı çatladı, çənəsi aşağı al qan süzüldü. Atası dedi:
 
-– Oğul, bu cam eşq camıdır. Ancaq dodağının qanam ağı heç məni açmadı. Get, il şəhərindəki Hasan xanın qızı Savad xanımı sənə, səni də ona buta verdim.
+– Oğul, bu cam eşq camıdır. Ancaq dodağının qanamağı heç məni açmadı. Get, il şəhərindəki Hasan xanın qızı Savad xanımı sənə, səni də ona buta verdim.
 
 Kişi sözünü qurtaran kimi sarayla bərabər qeybə çəkildi. Səməd bərk diksinib yuxudan ayıldı. Gördü ki, nə saray var, nə də cam, huşunu itirib yıxıldı.
 
@@ -7365,7 +7365,7 @@ Axşam toran düşüb şər qarışanda Əsgər ağa Səmədi soruşdu. Nökər 
 
 Dünya elə bil kişinin başına hərləndi. Çığırdı:
 
-– Allah kökünüzü kəssin, bəs niyə durmusunuz? Orada vahimədən adam gündüz dura bilmir, oda ki, gecə ola!
+– Allah kökünüzü kəssin, bəs niyə durmusunuz? Orada vahimədən adam gündüz dura bilmir, o da ki, gecə ola!
 
 Kişi bütün ağalığa haray saldı. Atlı, piyada hamı özünü Qara qüzeyə yetirdi. Gördülər ki, Səməd huşsuz uzanıb. Ağzından gedən köpük dodağının qanına qarışıb. At da çidarlı-çidarlı qurdla, quşla əlləşir. Götürüb evə gətirdilər. Əsgər ağa hər tərəfə təbib-loğman dalınca adam yolladı, at saldırdı. Başı çıxan olmadı. Axırda axund Kərbəlayı İbrahim gəldi. Xəstəyə baxıb dedi:
 
@@ -7415,11 +7415,11 @@ Zibillikdə bitən lalə xarabalıqda gül olacaq.
 
 Qayalardan daman damcı mal izində göl olacaq,
 
-Bir yol tapıb axar tapsa, dəryayi-hmm anam deyər.
+Bir yol tapıb axar tapsa, dəryayi-ümmanam deyər.
 
 Axmaq adamın məclisdə gələr sözünə həvəsi,
 
-Həm işə hümbət üstədi peyğəmbərin əl kölgəsi.
+Həmişə hümbət üstədi peyğəmbərin əl kölgəsi.
 
 Peyğəmbər haqqın tərəfindən Əlini tutdu vəsi,
 
@@ -7442,7 +7442,7 @@ Sonra oldun yalan dünya!
 
 Dünya, sən ki, əzəlkisən:
 Hələ ananın ilkisən.
-Neçə Süleyman mülkü-sən,
+Neçə Süleyman mülküsən,
 Bərbad edib, qalan dünya!
 
 @@ 247
@@ -7452,7 +7452,7 @@ Hər dərdə giriftar idi.
 Sinəsi qəm dəftəridi,
 Dilindədi qələm, dünya!
 
-Söz tamama yetdi. Hər tərəfdən "Afərin, doğrudan da, haqq aşığıdır", -kəlmələri eşidildi. Əsgər ağa camaatı dağıdıb Səmədi sakitləşdirməyə başladılar. Onlar burda qalmaqda olsun, sizə kimdən xəbər verək, Savad xanımdan.
+Söz tamama yetdi. Hər tərəfdən "Afərin, doğrudan da, haqq aşığıdır" kəlmələri eşidildi. Əsgər ağa camaatı dağıdıb Səmədi sakitləşdirməyə başladılar. Onlar burda qalmaqda olsun, sizə kimdən xəbər verək, Savad xanımdan.
 
 Savad xanım gecə-gündüz yatmayıb, Səmədin yolunu gözləyirdi. Səmədi də ki, atası Əsgər ağa anası Pərzad xanım evdən çölə çıxmağa qoymurdular. Axırda Savad xanımın ürəyi bu ayrılığa tab gətirməyib görək Səmədi necə arzuladı:
 
@@ -7478,7 +7478,7 @@ Gizli sirlər bilənlər.
 Bu dərdi bizə verənlər,
 Bu kağızı Səmədə yetirin!
 
-Həm işə peyman üstəyəm,
+Həmişə peyman üstəyəm,
 Ciyəri al qan üstəyəm.
 Mən Savadam, can üstəyəm,
 Bu kağızı Səmədə yetirin!
@@ -7504,11 +7504,11 @@ Haqq özü yetişsin dada, imdada.
 Mövlam nicat versə iki saata,
 Səməd qulluğuna gəldi, yetişdi.
 
-Səməd sözlə dediyini kağıza da yazdı. Sümürğ quşunu buraxdı. Ata-anası gördü ki, daha Səmədi saxlamaq mümkün deyil, hər ikisi xeyir-dua verdi. Səməd sazını da götürüb yola çıxdı. "Ya mövlam, səndən mədəd"-deyib ağasını çağırdı. Gözünü açıb yumana kimi ağası onu il şəhərinə çatdırıb dedi:
+Səməd sözlə dediyini kağıza da yazdı. Sümürğ quşunu buraxdı. Ata-anası gördü ki, daha Səmədi saxlamaq mümkün deyil, hər ikisi xeyir-dua verdi. Səməd sazını da götürüb yola çıxdı. "Ya mövlam, səndən mədəd" – deyib ağasını çağırdı. Gözünü açıb yumana kimi ağası onu il şəhərinə çatdırıb dedi:
 
 – Səməd, bu şəhərdə bir Ağarza xan var. Yəhudi qızının sözü ilə dinindən dönüb. Onu dininə qaytarmağı da sənə tapşırıram. Savadı da onun toyunda görəcəksən.
 
-Səməd şəhəri gəzə-gəzə gəlib bir imarətin qabağına çıxdı. Sən demə bu da Səlim xanın imarəti imiş. Xan aynadan baxanda gördü ki, bir cavan oğlan çiynində də saz onun evinə tamaşa edir. Özü də heç buralar adamına oxşamır. Əmr verdi ki, Səmədi gətirsinlər içəri. Səməd bir də onu gördü ki, iki zırpı qul qollarından yapışdı. Nəfəsini dərməmiş onu itələyib saldılar içəri. Səməd baxdı ki, bir gözəl sarayın içərisindədir, Səlimxan soruşdu:
+Səməd şəhəri gəzə-gəzə gəlib bir imarətin qabağına çıxdı. Sən demə bu da Səlim xanın imarəti imiş. Xan aynadan baxanda gördü ki, bir cavan oğlan çiynində də saz onun evinə tamaşa edir. Özü də heç buralar adamına oxşamır. Əmr verdi ki, Səmədi gətirsinlər içəri. Səməd bir də onu gördü ki, iki zırpı qul qollarından yapışdı. Nəfəsini dərməmiş onu itələyib saldılar içəri. Səməd baxdı ki, bir gözəl sarayın içərisindədir, Səlim xan soruşdu:
 
 – Aşıq, adın nədir, özün haralısan?
 
@@ -7608,7 +7608,7 @@ Qarı gördü ki, yox bu nə deyirsə, Səməd cavabını iki qat qaytarır. Fik
 
 Aldı Aşıq Fatma:
 
-Elmim də dəryayam, adım Fatmadı,
+Elmimdə dəryayam, adım Fatmadı,
 Çox gəlinlər, qızlar mənə çatmadı.
 Yanağım almadı, qaşım çatmadı,
 Desin görək nənən sənə nə deyir!
@@ -7675,13 +7675,13 @@ Nəsihətli sözünü gəzərlər bir-bir!
 
 Söz tamama yetdi. Hamı Səmədi alqışladı. Bir azdan məclis dağıldı. Xan Səmədə rahatlanmağı tapşırdı. Bunlar burda qalmaqda olsun, sizə kimdən deyim, Ağarza xandan.
 
-Ağarza xan islam dinindən dönüb yəhudi olduğu üçün yəhudi qızı ona ərə getməyə razı olmuşdu. Bir həftəlik hazırlıqdan sonra toyu başladılar. Məclisin şirin yerində qonaqlar aşıq istədilər. Kimsə xəbər verdi ki, Səlim xanın evində bir yaxşı aşıq var. Çox məsləhətdən sonra Səlim xana qasidlə bir məktub göndərib xahiş elədilər ki, aşığı toya göndərsin. Səlimxan məktubu oxuyub dedi:
+Ağarza xan islam dinindən dönüb yəhudi olduğu üçün yəhudi qızı ona ərə getməyə razı olmuşdu. Bir həftəlik hazırlıqdan sonra toyu başladılar. Məclisin şirin yerində qonaqlar aşıq istədilər. Kimsə xəbər verdi ki, Səlim xanın evində bir yaxşı aşıq var. Çox məsləhətdən sonra Səlim xana qasidlə bir məktub göndərib xahiş elədilər ki, aşığı toya göndərsin. Səlim xan məktubu oxuyub dedi:
 
 – Qasid, aşıq mənim qonağımdır. Mən ona zor eləyə bilmərəm. Getsə də özü bilər, getməsə də.
 
-Xan Səmədi çağırdı. Məsələni ona danışdı. Gecə də ağası Səmədin yuxusuna girib demişdi ki, səni Ağarza xanın toyuna çağıracaqlar. Onu dininə qaytararsan. Savadı da orada görəcəksən. Xan da Səməddən toya getməyini xahiş eləyəndə Səməd "baş üstə" dedi. Səlimxan Səmədlə bərabər mübarəkabadlığa adamda göndərdi. Çünki, Ağarza xan yəhudiliyə dönsə də, qüvvətli xanlardan idi. Onunla pis olmaq istəmirdi.
+Xan Səmədi çağırdı. Məsələni ona danışdı. Gecə də ağası Səmədin yuxusuna girib demişdi ki, səni Ağarza xanın toyuna çağıracaqlar. Onu dininə qaytararsan. Savadı da orada görəcəksən. Xan da Səməddən toya getməyini xahiş eləyəndə Səməd "baş üstə" dedi. Səlim xan Səmədlə bərabər mübarəkabadlığa adam da göndərdi. Çünki, Ağarza xan yəhudiliyə dönsə də, qüvvətli xanlardan idi. Onunla pis olmaq istəmirdi.
 
-Səməd məclisə girdi. Ona yaxşı hörmət, ehtiram göstərdilər. Oda dövrana ustadnamə ilə başladı. Aldı görək nə dedi:
+Səməd məclisə girdi. Ona yaxşı hörmət, ehtiram göstərdilər. O da dövrana ustadnamə ilə başladı. Aldı görək nə dedi:
 
 Bu qoca dünyada yox əmrə vəfa,
 Görün olacaqdı nələr dünyada.
@@ -7854,7 +7854,7 @@ Söz tamama yetdi. Aşıq Vəlirza başını aşağı salıb dinmədi. Bunu gör
 
 Aldı görək Aşıq Səməd bu qıfılbəndi necə açdı, ərz eləyək qulluğunuza, kefiniz şad olsun:
 
-Sənə cavab verim, bikam il aşıq,
+Sənə cavab verim, bikamil aşıq,
 Yerlə göyün səksən il arası var.
 "Əlif"lə "bey" iyirmi doqquz urfatdı,
 Ayəti-əl-Quranın yüz on dörd surəsi var.
@@ -7866,7 +7866,6 @@ On dörd məscidin on minarəsi var.
 
 Səmədəm, dürüst bil, Aşıq Vəlirza,
 Cənab Əmir edər şəfaqət bizə.
-
 Məhəmməd haqq ilə durdu üz-üzə,
 Fatmadı, məhşərdə ol çarəsi var.
 
@@ -7880,7 +7879,7 @@ Yolüstü axşamlayanda Aşıq Xatunun əmisi qızı Bayqu xanımgilə qonaq dü
 
 – Xatun əmiqızı, bu oğlan kimdi?
 
-Savad xanım bu sualdan diksindi? Barmağını təzənə eləyib saza çəkən kimi sinəsinə çəkdi? Aşıq Xatun məsələni başa düşüb dedi:
+Savad xanım bu sualdan diksindi. Barmağını təzənə eləyib saza çəkən kimi sinəsinə çəkdi. Aşıq Xatun məsələni başa düşüb dedi:
 
 – Aşıqdı, Ağarza xanın məclisindəki Aşıq Səmədlə deyişməyə gedir.
 
@@ -7888,13 +7887,13 @@ Hamı bu sözə inandı. Çünki, aşıq Səmədin aşıqları necə bağlaması
 
 Qohumlar şirin-şirin söhbətdə olsun, sizə kimdən deyim, Bayqu xanımın qızı Xırda xanımdan.
 
-Xırdaxanım qapının deşiyindən Savadı oğlan paltarında görüb ona vuruldu. Aşıq Səmədlə deyişmə söhbəti ortalığa gələndə Xırdaxanım fikirləşdi ki, Aşıq Səməd o biri aşıqlar kimi bunu da dustaq eləyəcək, bir də üzünü görə bilməyəcəyəm. Anasını çağırtdırıb dedi ki, əgər bu gecə molla çağırıb məni bu oğlana verməsəniz, kəbin kəsdirməsəniz özümü öldürəcəyəm. Hamı qaldı mat-məətəl. Savad xanım gördü ki, Aşıq Xatun da başını itirib, bilmir neyləsin. Tez belə bir məsləhət elədi:
+Xırdaxanım qapının deşiyindən Savadı oğlan paltarında görüb ona vuruldu. Aşıq Səmədlə deyişmə söhbəti ortalığa gələndə Xırdaxanım fikirləşdi ki, Aşıq Səməd o biri aşıqlar kimi bunu da dustaq eləyəcək, bir də üzünü görə bilməyəcəyəm. Anasını çağırtdırıb dedi ki, əgər bu gecə molla çağırıb məni bu oğlana verməsəniz, kəbin kəsdirməsəniz özümü öldürəcəyəm. Hamı qaldı mat-məəttəl. Savad xanım gördü ki, Aşıq Xatun da başını itirib, bilmir neyləsin. Tez belə bir məsləhət elədi:
 
 @@ 263
 
 – İndi mən yol üstəyəm, tez-tələsik iş nəyə lazım? Qayıdanbaş qızınıza el qaydasında elçi göndərərəm.
 
-Hamı bu fikrə razı oldu. Razı olmayıb neyləyəcəkdilər? Qız az qalırdı ki, özünü öldürsün. Onu da birtəhər yola gətirdilər. Ara sakitləşən kimi durub gəldilər Ağarza xanın məclisinə. Aşıq Səmədə xəbər verdilər ki, bir cavan aşıq gəlib onunla deyişmək istəyir. Deyirlər, məhəbbət göz də olur. İlk baxışdan hər ikisi bir-birini tanıdı. Ürəkləri bərk-bərk döyündü. Hər ikisi deyişməyə hazırlaşdılar. Camaat iki cavan aşığın deyişməsini maraqla gözləyirdilər. Səməd başını aşağı salıb sazını kökləyəndə gördü ki, sevgilisinin telinin ucu papağın altından görünür. Özünü saxlaya bilmədi. Sazı alıb görək sevgilisinə necə xoşgəldin elədi:
+Hamı bu fikrə razı oldu. Razı olmayıb neyləyəcəkdilər? Qız az qalırdı ki, özünü öldürsün. Onu da birtəhər yola gətirdilər. Ara sakitləşən kimi durub gəldilər Ağarza xanın məclisinə. Aşıq Səmədə xəbər verdilər ki, bir cavan aşıq gəlib onunla deyişmək istəyir. Deyirlər, məhəbbət gözdə olur. İlk baxışdan hər ikisi bir-birini tanıdı. Ürəkləri bərk-bərk döyündü. Hər ikisi deyişməyə hazırlaşdılar. Camaat iki cavan aşığın deyişməsini maraqla gözləyirdilər. Səməd başını aşağı salıb sazını kökləyəndə gördü ki, sevgilisinin telinin ucu papağın altından görünür. Özünü saxlaya bilmədi. Sazı alıb görək sevgilisinə necə xoşgəldin elədi:
 
 De görüm hardan gəlirsən?
 Elinə qurban, qaragöz!
@@ -7951,19 +7950,19 @@ Həqiqət qanandan soruş!
 
 Aldı Savad xanım:
 
-Bir ayədə neçə cism idən,
+Bir ayədə neçə cisimdən,
 Salınıb behiştin bağı?
 Neçə saydan yapılıb,
 Cənnəti-rizvan otağı?
 
-Kimidi endi göydən?
+Kim idi endi göydən?
 Kim aldı yerdən torpağı?
 Neçə damar dəlil gəldi?
 Həzrət Adəmdən danış!
 
 Aldı Aşıq Səməd:
 
-Dörd yüz on dörd cisim dən,
+Dörd yüz on dörd cisimdən,
 Salınıb behiştin bağı!
 Dörd saydan yapılıb,
 Cənnəti-Rizvan otağı!
@@ -7981,7 +7980,7 @@ Nə günü çarxa çəkildi,
 Varmı dünyanın əzəli?
 
 Nə günü səf-səf olub?
-Ruülar deyib: bəli!
+Ruhlar deyib: bəli!
 Kim kimə baş endirib,
 Nuhi-qələmdən danış!
 
@@ -7995,7 +7994,7 @@ Adına günü çarxa çəkilib,
 Varı dünyanın əzəli!
 
 Cümə günü səf-səf olub,
-Ruülar deyib: bəli!
+Ruhlar deyib: bəli!
 Həsən Hüseynlə baş endirib,
 Nuhi-qələmdən soruş!
 
@@ -8115,9 +8114,9 @@ Səməd, ələ saz alarmı?
 
 Söz tamama yetdi. Ağarza xan acıqlandı:
 
-– Nə "qız da qız alarmı?" -deyib hədyan danışırsan? Mən səndən duvaqqapma istəmədim mi?
+– Nə "qız da qız alarmı?" – deyib hədyan danışırsan? Mən səndən duvaqqapma istəmədimmi?
 
-Aşıq Səmədxana cavab vermədi. Bəylərin birinə yaxınlaşıb qızın papağını götürdü. Qızın saçları kürəyinə töküldü. Ağarza xanın köpü yatdı:
+Aşıq Səməd xana cavab vermədi. Bəylərin birinə yaxınlaşıb qızın papağını götürdü. Qızın saçları kürəyinə töküldü. Ağarza xanın köpü yatdı:
 
 – Sağol, aşıq, doğrudan da haqq aşığısan. İndi məndən nə istəyirsən istə. Əmr eləyim, Ərəb atımı min get.
 
@@ -8135,9 +8134,9 @@ Aşıq Səməd dedi:
 
 Savad xanım tez dilləndi:
 
-– Xan sağ olsun, o ağa oğludur, xanlığın qədrini bilməz. Ancaq mən xan qızıyam. Üçgünlük lazım deyil. Sən mənə bircə günlük xanlıq ver, bu aşığın cavabını verim, çıxsın, getsin.
+– Xan sağ olsun, o ağa oğludur, xanlığın qədrini bilməz. Ancaq mən xan qızıyam. Üç günlük lazım deyil. Sən mənə bircə günlük xanlıq ver, bu aşığın cavabını verim, çıxsın, getsin.
 
-Səməd başa düşdü ki, ağası ona tapşırdığını Savada da tapşırıb. Odur ki, dillənmədi. Ağarza xan da Savad xanımın sözlərinə şadlıqla razılıq verdi. Savad xanım tacı başına qoyub taxta çıxdı. Əyan-əşrəf, vəzir-vəkil, kəsə sözü, saray camaatı bir gün ərzində Savad xana sadiq olacağına and içdi. Mərasim qurtaran kimi Savad xan cəllad çağırdı. Əmr elədi ki, köhnə xanın boynu vurulsun. Camaat matməəttəl qaldı. Qorxudan rəngi ağarmış Ağarza xan qışqırdı:
+Səməd başa düşdü ki, ağası ona tapşırdığını Savada da tapşırıb. Odur ki, dillənmədi. Ağarza xan da Savad xanımın sözlərinə şadlıqla razılıq verdi. Savad xanım tacı başına qoyub taxta çıxdı. Əyan-əşrəf, vəzir-vəkil, kəsə sözü, saray camaatı bir gün ərzində Savad xana sadiq olacağına and içdi. Mərasim qurtaran kimi Savad xan cəllad çağırdı. Əmr elədi ki, köhnə xanın boynu vurulsun. Camaat mat-məəttəl qaldı. Qorxudan rəngi ağarmış Ağarza xan qışqırdı:
 
 @@ 271
 
@@ -8149,7 +8148,7 @@ Savad xan dedi:
 
 Ağarza xan dedi:
 
-– Axı mən İslam dinindən dönməsəm qız toya razılıq vermirdi. Mən onu sevirəm. Allahınızın, peyğəmbəri nizin, dininizin xətrinə mənə aman verin. Cavanam, arzum, murazım var.
+– Axı mən İslam dinindən dönməsəm qız toya razılıq vermirdi. Mən onu sevirəm. Allahınızın, peyğəmbərinizin, dininizin xətrinə mənə aman verin. Cavanam, arzum, murazım var.
 
 Savad xan dedi:
 
@@ -8165,14 +8164,14 @@ Aşıq Səməd yerindən dik qalxıb dedi:
 
 Camaat yenə mat-məəttəl qaldı, soruşdular ki, bəs nədən bilək, dönüb ya dönməyib? Səməd dedi:
 
-– Xanın qabağına bir ağkağız qoyaq. Əgər mən oxuduğu m söz öz-özünə o kağıza yazılsa, deməli dönübdür.
+– Xanın qabağına bir ağ kağız qoyaq. Əgər mən oxuduğum söz öz-özünə o kağıza yazılsa, deməli dönübdür.
 
 Kağız qoyuldu Ağarza xanın qabağına. Aldı görək aşıq Səməd nə dedi:
 
 @@ 272
 
 Bu məlul könlümün heç getmir pası,
-Saydır savabım ı o barata yaz!
+Saydır savabımı o barata yaz!
 Əgər dönübdürsə, fəda olduğum,
 Götür cavabımı o barata yaz!
 
@@ -8232,11 +8231,11 @@ Neylim, hərə bir saz alıb meydana yalqız deyər.
 
 Söz tamama yetdi. Ağarza xan cəhənnəm əzabına düşmədən sevgilisinə qovuşduğu üçün Savad xanıma, aşıq Səmədə o qədər xələt verdi ki, saymaqla saya-hesaba gəlməzdi. Onlar da bu xələtləri toy qulluqçularına, kəbin kəsənlərə verdilər. Savad xanım fürsət tapıb Səmədin qulağına pıçıldadı ki, atamın əhdinə görə, onun saray pəhləvanı Saddahla güləşsin. Özünə gümanın gəlmirsə, getmə, pəhlivan səni öldürər. Özü də günortadan sonra saray bağında səni gözləyəcəyəm.
 
-Nə başınızı ağrıdım, toy qurtardı. Məclis dağıldı. Aşıq Səməd qaldı. Savad xanımla Aşıq Xatun isə getdi. Oğlan paltarını dəyişib özünə bəzək vurdu, əmisi qızı Sayat xanımla iki qızı götürüb bağa getdi. Qızlar yenicə gülə-bülbülə tamaşa etməkdə idilər ki, Aşıq Səməd özünü yetirdi. Söhbətin şirin yerində bağban gəlib çıxdı. Qış qıraqışqıra Səmədin yaxasından yapışdı ki, sən burada neyləyirsən? Olmaya xanın qızlarına söz atmaq istəyirsən? Aşıq Səməd istədi ki, canını xoşluqla qurtarsın, dedi:
+Nə başınızı ağrıdım, toy qurtardı. Məclis dağıldı. Aşıq Səməd qaldı. Savad xanımla Aşıq Xatun isə getdi. Oğlan paltarını dəyişib özünə bəzək vurdu, əmisi qızı Sayat xanımla iki qızı götürüb bağa getdi. Qızlar yenicə gülə-bülbülə tamaşa etməkdə idilər ki, Aşıq Səməd özünü yetirdi. Söhbətin şirin yerində bağban gəlib çıxdı. Qışqıra-qışqıra Səmədin yaxasından yapışdı ki, sən burada neyləyirsən? Olmaya xanın qızlarına söz atmaq istəyirsən? Aşıq Səməd istədi ki, canını xoşluqla qurtarsın, dedi:
 
 @@ 274
 
-– Ay kişi, mən qərib adamam. Tanımamışam, bilməmişəm ki, buraxan bağıdır. Burax məni çıxım gedim işimə, azarıma.
+– Ay kişi, mən qərib adamam. Tanımamışam, bilməmişəm ki, bura xan bağıdır. Burax məni çıxım gedim işimə, azarıma.
 
 Bağban tərslik etdi:
 
@@ -8247,7 +8246,7 @@ Məcnun tək səhrada gəzərəm, bağban!
 Mövlam məni bu sevdaya tuş edib,
 Görürsən, canımdan bezaram, bağban!
 
-Kamil bağban bağ bəsləyər, gülaçar,
+Kamil bağban bağ bəsləyər, gül açar,
 Gəc danışma, tor kələfin dolaşar,
 Ac pələnglə əcəli çatan dalaşar,
 Çəkib pərənini pozaram, bağban!
@@ -8276,13 +8275,13 @@ Qoy əmim ləbindən mən gəlim cana.
 Məni gördü, üz çevirdi pünhana,
 Dörd qızın içində biri ağlamış!
 
-Söz tama yetdi. Bağban insafa gəlmədi ki, gəlmədi. Nökərlər aşıq Səmədi dartıb Hasan xanın yanına gətirdilər. Dedilər ki, xan sağ olsun bağa girmişdi. Zorla çıxartmışıq, özü də bir az gec getsəydik, bağbanı öldürmüşdü. Xan Səmədi başdan ayağa süzüb gördü ki, bunda oğurluq-əyrilik nişanı yoxdu. Soruşdu:
+Söz tamama yetdi. Bağban insafa gəlmədi ki, gəlmədi. Nökərlər aşıq Səmədi dartıb Hasan xanın yanına gətirdilər. Dedilər ki, xan sağ olsun bağa girmişdi. Zorla çıxartmışıq, özü də bir az gec getsəydik, bağbanı öldürmüşdü. Xan Səmədi başdan ayağa süzüb gördü ki, bunda oğurluq-əyrilik nişanı yoxdu. Soruşdu:
 
 – Ay bala, kimsən, nəçisən, haradan gəlib hara gedirsən?
 
 Səməd dedi:
 
-– Xan sağ olsun, Şəmşəddin mahalındanam. Adımda aşıq Səməddir.
+– Xan sağ olsun, Şəmşəddin mahalındanam. Adım da aşıq Səməddir.
 
 Hasan xanın yanında başqa xanlar da var idi. Onlar Aşıq Səməd adlı qərib bir aşığın Ağarza xanı necə öz dininə qaytardığını, aşıqları necə bağladığını eşitmişdilər, dedilər:
 
@@ -8302,7 +8301,7 @@ Hər kəs qansa, olur onun imanı.
 Böyük dərddi bir də qohum yamanı,
 İlqarlı yad ilə barışmaq olar!
 
-Ustad oğulu ndan heç olmaz naşı,
+Ustad oğulundan heç olmaz naşı,
 Namərd olar namərdlərin sirdaşı.
 Kişidən gədə olmaz, gədədən kişi,
 Mərd oxundan qana bulaşmaq olar!
@@ -8338,7 +8337,7 @@ Aldı Aşıq Səməd:
 
 Qan töküb bulaq kimi,
 Daşıb axtarram səni!
-Dəryalartək bulanıb,
+Dəryalar tək bulanıb,
 Coşub axtarram səni!
 
 Aldı Savad xanım:
@@ -8361,14 +8360,14 @@ Aldı Savad xanım:
 
 İgid hər işdən hal olar,
 Qorxuram qeylü-qal olar.
-Qoç olsan Səddahkal olar,
+Qoç olsan Səddah kal olar,
 Güləşməsən, axtarma məni!
 
 Aldı Aşıq Səməd:
 
-Mən ki, mövlam la birəm,
+Mən ki, mövlamla birəm,
 Mərd olam, meydanda duram.
-Səddahkalsa, mən də şirəm,
+Səddah kalsa, mən də şirəm,
 Güləşib axtarram səni!
 
 Savad xanım fikirləşdi ki, bu qərib adamdı. Bunu aldadıb tora-zada salarlar. Gəl qabaqcadan xəbərdar elə.
@@ -8377,7 +8376,7 @@ Aldı Savad xanım:
 
 Qorxuram qırx dil olar,
 Arada fitnə-fel olar.
-Sən şir olsan, Səddahfil olar,
+Sən şir olsan, Səddah fil olar,
 Güləşməsən, axtarma məni!
 
 Aşıq Səməd fikirləşdi ki, deyəsən Savadın mənə gümanı yoxdur. Gəl de ki, gümanım olmasaydı Şəmşəddin mahalından bura gəlməzdim. Odur ki, yağmasa da guruldadı:
@@ -8386,14 +8385,14 @@ Aşıq Səməd fikirləşdi ki, deyəsən Savadın mənə gümanı yoxdur. Gəl 
 
 Sən onu qaldırdın haracan,
 Mövlam dərsim verib oracan,
-Səddahfilsə, ollam kərgədan,
+Səddah filsə, ollam kərgədan,
 Güləşib axtarram səni!
 
 Hər ikisi başını qaldıranda gördülər ki, deyişmə səsinə xanlar tökülüb gəliblər. Əlacsız qalan Savad sözünün bu xanasını möhürbənd elədi:
 
 Səni bu məclisdə qoyub gedərəm,
 Bağrımın başını oyub gedərəm.
-Savadam, sözüm h deyib gedərəm,
+Savadam, sözümü deyib gedərəm,
 Güləşməsən, axtarma məni!
 
 Aldı Aşıq Səməd:
@@ -8405,7 +8404,7 @@ Bulaşıb axtarram səni!
 
 Söz tamama yetdi. Səmədin məqsədi hamıya aydın oldu. Qayıdıb gəldilər Hasan xanın yanına. Orada Camal xan adlı bir igid adam var idi. O, ayağa qalxıb dedi:
 
-– Aşıq Səməd, Savad xanımı almaq istəyən kəs Hasan xanın pəhləvanı Səddahla güləşm əlidir. Əhd eləyib ki, kim pəhlivanı yıxsa, qızını ona verəcək. O pəhlivan da qızın üstündə çox adamları həlak edib. İndi sən, mənə de görüm, sabah o pəhlivanın meydanına çıxmağa hünərin var, yoxsa yox?
+– Aşıq Səməd, Savad xanımı almaq istəyən kəs Hasan xanın pəhləvanı Səddahla güləşməlidir. Əhd eləyib ki, kim pəhlivanı yıxsa, qızını ona verəcək. O pəhlivan da qızın üstündə çox adamları həlak edib. İndi sən, mənə de görüm, sabah o pəhlivanın meydanına çıxmağa hünərin var, yoxsa yox?
 
 @@ 280
 
@@ -8503,19 +8502,19 @@ Qərib adam, qürbət el, nə pis yerdə düşdüm dara,
 
 Heç kimdən nicat yoxdur, ya Əli, səndən mədət!
 
-Söz tamama yetdi. Onda gördü ki, ağasından səda gəldi ki, qorxma sənə yeddi böyük kəlin gücünü verdim, güləş. Aşıq Səməd ürəkləndi. Üz-gözünə zəhm verib meydana girdi, əlini yetirən kimi Səd dah pəhləvanı qaldırıb yerə vurdu. Sanki, yüzillik bir palıd ağacı kökündən qopub yerə dəydi. Aşıq Səməd qürrəsindən bir nərə çəkib aldı görək nə dedi:
+Söz tamama yetdi. Onda gördü ki, ağasından səda gəldi ki, qorxma sənə yeddi böyük kəlin gücünü verdim, güləş. Aşıq Səməd ürəkləndi. Üz-gözünə zəhm verib meydana girdi, əlini yetirən kimi Səddah pəhləvanı qaldırıb yerə vurdu. Sanki, yüzillik bir palıd ağacı kökündən qopub yerə dəydi. Aşıq Səməd qürrəsindən bir nərə çəkib aldı görək nə dedi:
 
 Mən nə deyim o canana,
-Varım mı, varmıyımmı?
+Varımmı, varmıyımmı?
 Üzüqara qanlı meydan,
-Girim mi, girmiyimmi?
+Girimmi, girmiyimmi?
 
 @@ 283
 
 Çatıbdır haqqın nəzəri,
 Olubdur qəssab bazarı.
 Ortasından mən tən yarı,
-Bölüm mü, bölmüyümmü?
+Bölümmü, bölmüyümmü?
 
 Səni sovurram saman kimi,
 Ömrün oldu tamam kimi.
@@ -8525,26 +8524,26 @@ Yandırımmı, yandırmayımmı?
 Belə dərdi kimlər çəkə?
 Göz yaşını tökə-tökə.
 Meydanda qızıldan təpə,
-Qurum mu, qurmuyummu?
+Qurummu, qurmuyummu?
 
 Meydanda bənzərəm nərə,
-Gum anım gəlir hünərə.
+Gumanım gəlir hünərə.
 Səmədəm, Səddahı yerə,
-Vurummu, vurmayım mı?
+Vurummu, vurmayımmı?
 
-Söz tamama yetdi. "Sağol", "əhsən" səsləri göyə dirək oldu. Xanlar Səmədin başına o qədər qızıl, pul, xələt tökdülər ki, doğrudan da təpə əmələ gəldi Səməd də bunların hamısını meydan süpürgəçilərinə, Səddaha verdi. Camaat Səddaha dedi ki, sən özündə çox anaları ağlar qoymusan, indi get, qabırğalarını sınıqçıya sarıtdır.
+Söz tamama yetdi. "Sağol", "əhsən" səsləri göyə dirək oldu. Xanlar Səmədin başına o qədər qızıl, pul, xələt tökdülər ki, doğrudan da təpə əmələ gəldi. Səməd də bunların hamısını meydan süpürgəçilərinə, Səddaha verdi. Camaat Səddaha dedi ki, sən özündə çox anaları ağlar qoymusan, indi get, qabırğalarını sınıqçıya sarıtdır.
 
 Xannar işin gedişindən çox razı idilər. Bir-birlərinə deyirdilər ki, qırx gün, qırx gecə Hasan xanın hesabına yeyib içəcəyik.
 
 @@ 284
 
-Lakin Hasan xan hiylə niqabını üzünə çəkib nalamıxa vurmağa başladı. Hamı gördü ki, Hasan xan qızı vermək istəmir. Camal xan dedi:
+Lakin Hasan xan hiylə niqabını üzünə çəkib nala-mıxa vurmağa başladı. Hamı gördü ki, Hasan xan qızı vermək istəmir. Camal xan dedi:
 
 – Aşıq Səməd, deyəsən Hasan xan qızı vermək istəmir. Gəl sən haqqını sazla istə. Verməsə başqa tədbir tökərik.
 
 Aldı görək aşıq Səməd nə dedi:
 
-Mərdlərin pirindən, o bir Xudam dan,
+Mərdlərin pirindən, o bir Xudamdan,
 Müşkülə düşmüşəm, imdad istərəm!
 Məcnun necə ayrılsın öz yarından?
 Mən səndən ayrılsam, fəryad istərəm!
@@ -8563,7 +8562,7 @@ Aldı aşıq Səməd:
 Oxunur dastanda Səmədin sözü,
 Onun qələmində pozulmaz yazı.
 Gözəllər sultanı Hasan xan qızı,
-Düz ilqarlı ismi-Səm ad istərəm!
+Düz ilqarlı ismi-Səməd istərəm!
 
 Söz tamama yetdi. Xanlar Hasan xana dedilər:
 
@@ -8589,7 +8588,7 @@ Aşıq Səmədin əlacı kəsildi. Qayıdıb Savadın yanına gəldi. Atasının
 
 Aşıq Səməd gəldi evlərinə. Bütün mahal göz aydınlığı verməyə gəldi. Qurban qurban üstündən kəsildi. Yetim-yesirin, əlsiz-ayaqsızın qarnı doydu.
 
-Camaat dağılandan sonra Səməd başına gələnləri ataanasına danışdı. Özü də dedi ki, bir həftədən sonra il şəhərinə qayıdacaq.
+Camaat dağılandan sonra Səməd başına gələnləri ata-anasına danışdı. Özü də dedi ki, bir həftədən sonra il şəhərinə qayıdacaq.
 
 @@ 286
 
@@ -8603,13 +8602,13 @@ Səməd evdə olmayan vaxt Əsgər ağa ilə Pərzad xanım axund Kərbəlayı �
 
 Qərəz, Əsgər ağa ilə Pərzad xanım axund Kərbəlayı İbrahimə o qədər qızıl verdilər ki, axund Allahın yolundan çıxdı. Dedi:
 
-– Bunun bircə əlacı var. Gərək sümüyünə murdarlıq salasınız. Axşam yeməyini duzlu edin. Yatanda da yanına murdar su qoyun. Qalxıb yuxu lu-yuxulu içəcək.
+– Bunun bircə əlacı var. Gərək sümüyünə murdarlıq salasınız. Axşam yeməyini duzlu edin. Yatanda da yanına murdar su qoyun. Qalxıb yuxulu-yuxulu içəcək.
 
-Allah şeytana lənət eləsin. Eləcə də elədilər. Axşam Səmədin xörəyini anası özü gətirdi. Dedi ki, oğul, bunu özüm bişirmişəm. Gərək tərtəmiz yeyəsən. Səməd gördü ki, xörək çox duzludur. Lakin yol üstə olduğu üçün anasının xətrinə dəymədi. Xörəyi təmiz yeyib yatdı. Gecə bərk susadı. Duranda gördü ki, yanında sərin suvar. Götürüb içdi.
+Allah şeytana lənət eləsin. Eləcə də elədilər. Axşam Səmədin xörəyini anası özü gətirdi. Dedi ki, oğul, bunu özüm bişirmişəm. Gərək tərtəmiz yeyəsən. Səməd gördü ki, xörək çox duzludur. Lakin yol üstə olduğu üçün anasının xətrinə dəymədi. Xörəyi təmiz yeyib yatdı. Gecə bərk susadı. Duranda gördü ki, yanında sərin su var. Götürüb içdi.
 
 Sabah yuxudan qalxandan sonra Səməd özünü yaman narahat hiss elədi. Nigaran olub tez yola hazırlaşmağa başladı. Mahaldan bir az aralanıb ağasını çağırdı. Onda gördü ki, qeybdən səs gəldi.
 
-– Səməd, sən mənim sözümə yaxşı qulaq asmadın. Sümüyünə murlardıq saldırdın. Sən bir də Savadın üzünü görə bilməzsən. Mən də daha sənin ağan deyiləm. Bir də məni çağırma.
+– Səməd, sən mənim sözümə yaxşı qulaq asmadın. Sümüyünə murdarlıq saldırdın. Sən bir də Savadın üzünü görə bilməzsən. Mən də daha sənin ağan deyiləm. Bir də məni çağırma.
 
 @@ 287
 
@@ -8655,7 +8654,7 @@ Söz tamama yetdi. Aşıq Səməd gözlərini həmişəlik yumdu. Əzizlərim, d
 
 # Şirvanlı Qəhrəman şah
 
-Sizə haradan xəbər verim: Pirani Şirvandan. Kimdən? Ziyad xandan. Ziyadxanın var-dövləti həddindən aşmışdı. Amma övlad üzünə həsrət kəsilmişdi. Aqil kişilərin məsləhəti ilə o, bir çox ehsanlar verdi, yal-yalavaclara əl tutdu. Neçə-neçə yoxsula kömək elədi. Mal-dövlətinin bir hissəsini kasıblara payladı. Günlər keçdi, aylar dolandı, ən nəhayət, Ziyadxanın bir oğlu oldu. Dayələr tutuldu. Uşağa ad qoydu lar- Qəhrəman. Uşağa xüsusi mollalar dərs verdi. İgidlərdən güləş tutmaq, qılınc çalmaq öyrəndi. Aqillərlə oturub durdu. Günlərin birində Qəhrəman dərsdən gəlib yatmışdı. Yuxuda gördü ki, bir nurani dərviş əlində badə durub başının üstündə deyir:
+Sizə haradan xəbər verim: Pirani Şirvandan. Kimdən? Ziyad xandan. Ziyadxanın var-dövləti həddindən aşmışdı. Amma övlad üzünə həsrət kəsilmişdi. Aqil kişilərin məsləhəti ilə o, bir çox ehsanlar verdi, yal-yalavaclara əl tutdu. Neçə-neçə yoxsula kömək elədi. Mal-dövlətinin bir hissəsini kasıblara payladı. Günlər keçdi, aylar dolandı, ən nəhayət, Ziyadxanın bir oğlu oldu. Dayələr tutuldu. Uşağa ad qoydular – Qəhrəman. Uşağa xüsusi mollalar dərs verdi. İgidlərdən güləş tutmaq, qılınc çalmaq öyrəndi. Aqillərlə oturub durdu. Günlərin birində Qəhrəman dərsdən gəlib yatmışdı. Yuxuda gördü ki, bir nurani dərviş əlində badə durub başının üstündə deyir:
 
 @@ 289
 
@@ -8665,7 +8664,7 @@ Oğul, al bu badəni iç. Qəhrəman dedi:
 
 Dərviş dedi:
 
-– Bala, bu badə o badələrdən deyil, bu Leylinin-Məcnuna, Vərqanı-Güllüyə, Abbası-Gülgəzə yetirən badədir Al, iç, sən də mətləbinə çatarsan. Qəhrəman badəni içdi, sonra dedi:
+– Bala, bu badə o badələrdən deyil, bu Leylinin-Məcnuna, Vərqanı-Güllüyə, Abbası-Gülgəzə yetirən badədir. Al, iç, sən də mətləbinə çatarsan. Qəhrəman badəni içdi, sonra dedi:
 
 – Ağa, yandım, mənə bir təsəlli.
 
@@ -8687,9 +8686,9 @@ Qəhrəman:
 
 Dərviş dedi:
 
-– Oğul, bu şəhər Şam şəhəridir. O qız, da Şam padşahının qızı Mələk xanımdır. Onu sənə buta, səni ona tuta verdim. Bir çox əziyyət dən sonra, öz mətləb-muradına yetərsən. Özündə üç gündən sonra ayılarsan. Bunu deyib dərviş qeyb oldu.
+– Oğul, bu şəhər Şam şəhəridir. O qız da Şam padşahının qızı Mələk xanımdır. Onu sənə buta, səni ona buta verdim. Bir çox əziyyətdən sonra, öz mətləb-muradına yetərsən. Özündə üç gündən sonra ayılarsan. Bunu deyib dərviş qeyb oldu.
 
-Səhər açıldı. Gözlədilər Qəhrəman otaqdan çıxmadı. Qəhrəmanın anası onun otağına gəlib, gördü ki, Qəhrəman ağır vəziyyətdədir. Qohumqonşu yığıldı. Nə qədər həkim gəldi. Qəhrəmanı yuxudan ayılda bilmədilər.
+Səhər açıldı. Gözlədilər Qəhrəman otaqdan çıxmadı. Qəhrəmanın anası onun otağına gəlib, gördü ki, Qəhrəman ağır vəziyyətdədir. Qohum-qonşu yığıldı. Nə qədər həkim gəldi. Qəhrəmanı yuxudan ayılda bilmədilər.
 
 Ziyadxan əl-ayağı düşdü. Dünya yola salmış bir təbib gətirdilər. O, Qəhrəmanın vəziyyəti ilə tanış olub dedi:
 
@@ -8719,7 +8718,7 @@ Anası bir söz demədən, oğluna iki qızıl onluq verdi.
 
 Qəhrəman bir az fikrə getdi. Gördü ki, fikirləri şerə çevrilib, oxumağa hazırlaşır. Odur ki, sazbəndə dedi:
 
-Usta, səndənir gözəl saz istərəm,
+Usta, səndən bir gözəl saz istərəm,
 Sazların içində, gözəl saz ola.
 Dindirəndə imran dili söyləyə,
 Şeyda bülbül kimi, xoşavaz ola.
@@ -8728,7 +8727,7 @@ Usta əlini atıb sazlardan birini Qəhrəmana verdi. Saz Qəhrəmanın xoşuna 
 
 Yamanı namərdə, yaxşını mərdə,
 Tərifin eylərəm hər çatan yerdə,
-Nə iri vurmaya, nədə ki, pərdə,
+Nə iri vurmaya, nə də ki, pərdə,
 O, alçaq xərəkli xoşavaz ola.
 
 Bu sözdən sonra usta özü üçün düzəltdiyi sazını Qəhrəmana verdi. Qəhrəman sazı bəyənir və görək ustaya nə deyir:
@@ -8750,7 +8749,7 @@ Qəhrəman:
 
 – Ay bala, sən saz çalmaq bilmirsən. Eşitdiyimə görə aşıq onlar əvvəlcə ustad yanında durmalısan ki, sənə saz çalmağı öyrətsin.
 
-– Ana mənə badə verən ağam, hər şeyi də qıyıb. Saz da çala bilirəm, söz də oxuya bilirəm. Sarayın həyətin dəkilər, Qəhrəmanın əlində saz görüb hamısı onun başına yığıldı. Qəhrəman dedi:
+– Ana mənə badə verən ağam, hər şeyi də qıyıb. Saz da çala bilirəm, söz də oxuya bilirəm. Sarayın həyətindəkilər, Qəhrəmanın əlində saz görüb hamısı onun başına yığıldı. Qəhrəman dedi:
 
 – Ana, indi qulaq as, gör ağam mənə necə badə verib:
 
@@ -8771,7 +8770,7 @@ Qəhrəmanın dərdin bir Mələk anlar,
 
 @@ 292
 
-Söz tamama yetişdi. Adamlar başa düşdülər ki, loğmanın buyurduğu düz imiş. Qəhrəmana badə verilib, və o butanın dalınca mütləq getməli olacaq. Səsə xan da gəlib çıxdı. İşdən hali oldu. anası yalvarmağa başladı ki, oğlu getməsin. Atasını gözü dolmuş, anasını ağlar görən Qəhrəman aldı görək nə dedi:
+Söz tamama yetişdi. Adamlar başa düşdülər ki, loğmanın buyurduğu düz imiş. Qəhrəmana badə verilib, və o butanın dalınca mütləq getməli olacaq. Səsə xan da gəlib çıxdı. İşdən hali oldu. Anası yalvarmağa başladı ki, oğlu getməsin. Atasını gözü dolmuş, anasını ağlar görən Qəhrəman aldı görək nə dedi:
 
 Başına döndüyüm gülüzlü, ana,
 Ana! Xələl qatma işimə mənim.
@@ -8793,9 +8792,9 @@ Söz tamama yetdi. Pərixanım oğlunu bu yoldan qaytarmaq üçün, ağlaya-ağl
 Gəl getmə, ay oğul, gözümdən iraq,
 Sənsən mənim din-imanım, ay oğul.
 Sən gedərsən, canım çıxar özümdən,
-Yandırarsan x ati-xanım, ay oğul.
+Yandırarsan xati-xanım, ay oğul.
 
-Oğul, mənim işmi yaman eylədin,
+Oğul, mənim işimi yaman eylədin,
 Əydin əlif qəddim, kaman eylədin,
 Axır seyraquba güman eylədin,
 Hər ötgün axşam da şamım, ay oğul.
@@ -8809,14 +8808,14 @@ Həsrətində qalar Pəri, ay oğul.
 
 Söz tamama yetdi. Pərixanım ərinin boynuna sarılıb yalvardı ki, sən, qoyma getsin. Xan özündə deyildi. Aman-zaman, güclə tapdığı oğluna bilmədi, nə desin, necə desin. Bu ara xanın adamlarının arasından dünyagörmüş vəzir qabağa yeridi.
 
-– Xan sağ olsun. Oğlunun taleyini ötən dəfə həkim bəyan etmişdi. Ona heç nə etmək olmaz. Bir də ki, ona badəni verən, ağalar ağası, Qənbər ağası özüdür. Saxlamaq olmaz. Qəhrəmanı bu yoldan.
+– Xan sağ olsun. Oğlunun taleyini ötən dəfə həkim bəyan etmişdi. Ona heç nə etmək olmaz. Bir də ki, ona badəni verən, ağalar ağası, Qənbər ağası özüdür. Saxlamaq olmaz Qəhrəmanı bu yoldan.
 
 Qəhrəman hamı ilə halal hümbət etdi. Puldan-paradan götürüb atına mindi və yola düşdü. Gəlib Ləngəbizi keçib. Küdrünün düzündə qalın dumana düşdü, yolu azdı. Əlacsız qalıb, bilmədi nə eləsin, könlü qubarlandı. Aldı görək nə deyir:
 
 Bu yerlərdə aciz müssər qalmışam,
 İraq deyil hələ bura-Vətəndir.
-Mən bir ah çəkərəm du hi-dilimdən,
-Ahinaləmşəri üzündən ötəndir.
+Mən bir ah çəkərəm duhi-dilimdən,
+Ahi-naləm şəri üzündən ötəndir.
 
 Şahi-mərdan mən yetimin piridi,
 Qanlı yaşdan didələrim çürüdü,
@@ -8830,7 +8829,7 @@ Elə sandım qəm evindən ötəndi.
 
 @@ 294
 
-Söz tamam yetişdi. Bu anda duman çəkildi. Qəh-rəman yoluna davam etdi. Bir qədər gedəndən sonra gəlib Kürlə-Arazın qovuşduğu yerə yetişdi. Atı suya vurdu. Bir az çaya daxil oldu. Gördü ki, çay yavaş-yavaş güclənir. Su, deyəsən, atı yıxacaq. At burulğana düşəcək. Geri də qayıda bilməyəcək. Odur ki, ağalar ağasını imdada çağırdı.
+Söz tamam yetişdi. Bu anda duman çəkildi. Qəhrəman yoluna davam etdi. Bir qədər gedəndən sonra gəlib Kürlə-Arazın qovuşduğu yerə yetişdi. Atı suya vurdu. Bir az çaya daxil oldu. Gördü ki, çay yavaş-yavaş güclənir. Su, deyəsən, atı yıxacaq. At burulğana düşəcək. Geri də qayıda bilməyəcək. Odur ki, ağalar ağasını imdada çağırdı.
 
 Yetişmişəm Kür-Arazın üstünə,
 Xıdır İlyas, Xıdır Zində, mədəd hey,
@@ -8852,7 +8851,7 @@ Artıq su onu atı ilə birlikdə bükməyə başladı. Əcəlinin çatdığın�
 Mənim ağam Şahi-mərdan Əlidi,
 Qəriblər dadına çatandan mədəd.
 Şəhadət barmağıyla Babi-Xeybəri,
-Götürüb xışmnan atandan mədəd.
+Götürüb xışmınan atandan mədəd.
 
 Badi gəldi zarıdı batil donunda,
 Qüdrətin qələmi onun qolunda,
@@ -8866,7 +8865,7 @@ Yeddi min, ləşgərin idi sərvəri.
 Vuruşub tez ələ aldı Xeybəri,
 Qanını qanlara qatandan, mədəd.
 
-Artıq su işini görrürdü. Qəhrəmanın sonu yetişmişdi. Odur ki, son anda fürsəti verməyib əlini göylərə uzadıb görək nə dedi:
+Artıq su işini görürdü. Qəhrəmanın sonu yetişmişdi. Odur ki, son anda fürsəti verməyib əlini göylərə uzadıb görək nə dedi:
 
 Canım qurban olsun mərdə,
 Hax bəla versin namərdə.
@@ -8874,7 +8873,7 @@ Hax bəla versin namərdə.
 Satandan imdad istərəm.
 
 Heç bilmədin yar fəndini,
-Əmməmişəmləb qəndini,
+Əmməmişəm ləb qəndini,
 Dağıdıb düşmən səddini,
 Çapandan imdad istərəm.
 
@@ -8895,11 +8894,11 @@ Qəhrəman o, yana baxanda ağası qeyb oldu. Qəhrəman oradan gəlir bir bulaq
 
 İndi sizə xəbər verim Şam şəhərinin şahından. Neçə vaxt idi ki, şahın xəzinəsini yarıblarmış. Odur ki, padşah qəzəblənib, qarovulçulara əmr vermiş ki, oğru mütləq tapılmalıdır.
 
-Qarovulçular gəzə-gəzə gəlib Qəhrəman yatan yerə çatırlar. Qəhrəmanın yad adam olduğunu görüb, onu oyadırlar. Heç bir şey soruşmadan əlayağını bağladılar. Qəhrəman soruşdu:
+Qarovulçular gəzə-gəzə gəlib Qəhrəman yatan yerə çatırlar. Qəhrəmanın yad adam olduğunu görüb, onu oyadırlar. Heç bir şey soruşmadan əl-ayağını bağladılar. Qəhrəman soruşdu:
 
 – Məni niyə tutursunuz? Hara aparırsınız? Qarovulçular dedi:
 
-– Şəhərə, Şahın qulluğuna. Sən yad adamsan. Özündə oğru. Neçə vaxtdır padşahın xəzinəsini çapıb-talayan elə sənsənmiş.
+– Şəhərə, Şahın qulluğuna. Sən yad adamsan. Özün də oğru. Neçə vaxtdır padşahın xəzinəsini çapıb-talayan elə sənsənmiş.
 
 Qəhrəman bunu eşidib, and-aman etdi. Gördü ki, ona inanmırlar. Belə qərara gəldi ki, özünün xan oğlu olduğunu bildirsin:
 
@@ -8912,7 +8911,7 @@ Qarovulçular hirsləndilər:
 
 – Çox danışma, düş qabağa. Özü də ağlını yığ başına. Oğru olduğunu boynuna al. Qəhrəman dedi:
 
-Atam Şirvanşahı qızıl quşlu dur,
+Atam Şirvanşahı qızıl quşludur,
 Anam Pərixanım, xoş baxışlıdı,
 Bacım Gözəl xanım, gözü yaşlıdı,
 Şirvan kimi bir diyarım var mənim.
@@ -8942,15 +8941,15 @@ Təbriz kimi xaracdarım var mənim.
 
 Qarovulçular gördülər ki, Qəhrəman heç oğruya oxşamır. Üstündə də heç nə yoxdur. Odur ki, qolunu açıb, buraxdılar.
 
-Qhrəman oradan gəlib, Şam şəhərinə çatır. O, bir qoca qarının evində gecələyir. Qonşuda yaşayan bir Mirzə ilə tanış olur. Ürəyindəkiləri ona açır. Dünyagörmüş kişi deyir:
+Qəhrəman oradan gəlib, Şam şəhərinə çatır. O, bir qoca qarının evində gecələyir. Qonşuda yaşayan bir Mirzə ilə tanış olur. Ürəyindəkiləri ona açır. Dünyagörmüş kişi deyir:
 
-– Bala, sənin ki haqq eşqdir. Haqq aşıqları haqq elçisidir. Qorxma, get otur, şahın elçi daşının üstündə. İşin uğurlu o ar. Mirzənin dedikləri Qəhrəmanın ağlına batdı. Səhər gedib oturur elçi daşının üstündə. Bunu görən şah qulluqçuları Qəhrəmanı şahın yanına aparırlar. Şah onu dinləyib, gülür. Əmr edir ki, atsınlar zindana. Bu zaman vəzir-vəkil şaha təzim deyirlər:
+– Bala, sənin ki haqq eşqdir. Haqq aşıqları haqq elçisidir. Qorxma, get otur, şahın elçi daşının üstündə. İşin uğurlu olar. Mirzənin dedikləri Qəhrəmanın ağlına batdı. Səhər gedib oturur elçi daşının üstündə. Bunu görən şah qulluqçuları Qəhrəmanı şahın yanına aparırlar. Şah onu dinləyib, gülür. Əmr edir ki, atsınlar zindana. Bu zaman vəzir-vəkil şaha təzim deyirlər:
 
 @@ 298
 
 – Şah sağ olsun, bəlkə düz deyir. Bu cavanın haqq aşığı olmasını yoxlayaq.
 
-Bu vaxt Qəhrəman pəncərədən gördü ki, bir dəstə durna səf ilə uçur. Bu an ətrafı duman bürüdü. Durnalar yolu tapa bilmədilər. Çaşbaş qaldlar. Şah dedi:
+Bu vaxt Qəhrəman pəncərədən gördü ki, bir dəstə durna səf ilə uçur. Bu an ətrafı duman bürüdü. Durnalar yolu tapa bilmədilər. Çaşbaş qaldılar. Şah dedi:
 
 – Haqq aşiqisənsə, durnalara bir yol aç. Qəhrəmanın əlinə fürsət düşdüyü üçün sevindi.
 
@@ -8961,7 +8960,7 @@ Yoldan ötrü nə daməndə qalmısız?
 Mənim yaxam dərdli zalım əlində,
 Siz kimin uğrunda bəndə qalmısız?
 
-Bu vaxt haqq tərəfindən durnalar döndülər və ayrı səmtə-düz yolla uçmağa başladılar. Şah bunu görüb dedi:
+Bu vaxt haqq tərəfindən durnalar döndülər və ayrı səmtə – düz yolla uçmağa başladılar. Şah bunu görüb dedi:
 
 – Haqq aşiqdirsə, indi durnalardan tel alsın.
 
@@ -8988,19 +8987,19 @@ Deyər dərdin, pünhan-pünhan sızlayar.
 
 Qəriblik eylədi canıma əsər,
 Ağır zəncirləri boynumu kəsər?
-Qarğasamahular dərbədər düşər,
+Qarğasam ahular dərbədər düşər,
 Yanar dağlar, çənlə-dumana sızlayar.
 
 Məcnun kimi ayrı düşdüm yarımdan,
-Bülbül kimi gileyliyəm xarım dan.
-Ərşdə məlaklər yatmaz ahımdan,
+Bülbül kimi gileyliyəm xarımdan.
+Ərşdə mələklər yatmaz ahımdan,
 Mələk ağlar, rəfi-yanə, sızlayar.
 
 Söz tamama yetişdi. Durnalara agah oldu ki, Qəhrəman onlardan tel istəyir. Durnaların başçısı dedi, hərə bir tel çəkib atsın. Durnalar, hərəsi bir tel çəkib yerə atdılar...
 
 Şəhərin üstünə tökülən durna tellərini görən saray əyanları heyrətləndilər.
 
-Əhvalatı xidmətçilər Mələk xanıma çatdırmışdılar. Mələk xanım öz rəfiqələri ilə gəlib durdu otağın kiçik pəncərəsinin qabağında. Pəncərənin açıq yerindən Qəhrəmanı gördü. Yəqin etdi ki, yuxuda bu taverilənin özüdü. Bilmədi nə etsin. Atasının son sözünü gözləyirdi. Qəhrəmanın haqq aşiqi olduğuna, saray əhli inandı. Şah yenə qəzəblənib dedi:
+Əhvalatı xidmətçilər Mələk xanıma çatdırmışdılar. Mələk xanım öz rəfiqələri ilə gəlib durdu otağın kiçik pəncərəsinin qabağında. Pəncərənin açıq yerindən Qəhrəmanı gördü. Yəqin etdi ki, yuxuda buta verilənin özüdü. Bilmədi nə etsin. Atasının son sözünü gözləyirdi. Qəhrəmanın haqq aşiqi olduğuna, saray əhli inandı. Şah yenə qəzəblənib dedi:
 
 – Haqq aşığıdı, nədi bilmirəm. Mənim bu oğlana veriləsi qızım yoxdur. Qəhrəmana əyan oldu ki, Mələk xanım pəncərədə onu dinləyir. Odur ki, şəhərdən aralıda görünən dağlara üz tutub görək nə dedi:
 
@@ -9029,9 +9028,9 @@ Son qoyalar ayrılığa,
 Haqq özü nizama salır.
 
 Sevmişəm ala gözünü,
-Dəhanda- şirin sözünü,
+Dəhanda şirin sözünü,
 Deyirəm, sözün düzünü,
-Haqq özü nazama salar.
+Haqq özü nizama salar.
 
 Qəhrəman ellər aşığı,
 Könüllərin yaraşığı,
@@ -9057,14 +9056,14 @@ Sona olum uçum qonum gölünə.
 Nə müddətdir göz dikmişəm yoluna,
 Mələk kimi baxtı qaralar indi.
 
-Atası qızını yanına çağrtdırdı. Məsələni soruşdu. Qız dedi:
+Atası qızını yanına çağırtdırdı. Məsələni soruşdu. Qız dedi:
 
-– Ata, bizə ərənlər ərəni buta verib. Biz bir-biri mizinik. Bizim qabağımızı kəsən xeyir tapmaz. Sən gəl qarğış yiyəsi olma. Hönkürhönkür ağlayan Mələk xanım zarıya-zarıya dedi:
+– Ata, bizə ərənlər ərəni buta verib. Biz bir-birimizinik. Bizim qabağımızı kəsən xeyir tapmaz. Sən gəl qarğış yiyəsi olma. Hönkür-hönkür ağlayan Mələk xanım zarıya-zarıya dedi:
 
 Əzəl gündən bizə yağı olanın,
 Görüm onun xanımanı dağılsın,
 Əyyub kimi şan-şan olsun əndamı,
-Qurd düşübən cismi qanı dağılsın
+Qurd düşübən cismi qanı dağılsın.
 
 İnsafdımı hər nə desən baş üstə,
 Axıtdın didədən yaşı-yaş üstə,
@@ -9074,7 +9073,7 @@ Heç durmasın onun daşı-daş üstə,
 @@ 302
 
 Mələk xanım xanımların başıdır,
-Tökdüyü- yaş ayrılığın yaşıdır.
+Tökdüyü yaş ayrılığın yaşıdır.
 Atam mənim naşılardan naşıdır,
 Heç çörək tapmasın nanı dağılsın.
 
@@ -9082,7 +9081,7 @@ Söz tamama yetdi. Şah dedi:
 
 – Qəhrəmanı da qaytarın.
 
-Qəhrəmanı içəri gətirdilər. İki sevgili üz-üzə dayandılar. İlk dəfə birbirini seyr edirdilər. Saray əyanları onlara tamaşa edirdilər. Şah dedi:
+Qəhrəmanı içəri gətirdilər. İki sevgili üz-üzə dayandılar. İlk dəfə bir-birini seyr edirdilər. Saray əyanları onlara tamaşa edirdilər. Şah dedi:
 
 – Qızım da deyir ki, siz haqq aşiqisiniz. Məni qarğıdı heç bir şey olmadı. İndi Qəhrəman bu vəziri qarğısın, görək ona bir şey olacaqmı? Vəzir haqq aşıqlarına çoxdan inanmışdı. Şah belə deyəndə, ürəyi düşdü. Qorxusundan sapsarı oldu. Bilmədi nə desin. O, bilirdi ki, Qəhrəman nə desə, o olacaq. Aldı görək Qəhrəman necə dedi:
 
@@ -9128,7 +9127,7 @@ Xəncər alıb bağrım başı teylərəm.
 Nalələrim sənə bir-bir söylərəm,
 Qurd düşübən cism-canın dağılsın.
 
-Söz tamama yetdi. Qəhrəman qarğıyıb şahı daşa döndərdi. Şəhər əhli Qəhrəmanın haqq aşiqi olduğunu görərək qırx gün, qırx gecə toy edib Mələk xanımı Qəhrəmana verdilər. Qəhrəman bir az Şam şəhərində qaldıqdan sonra Mələk xanımı da götürüb Şirvana gəldi və ata-anası ilə görüşdü. Onlar üçün Şirvan adəti üzrə toy etdilər. Toy vaxtdan haqq aşığı Şirvanda ədalətli şah oldu. Ömür gün yoldaşı Mələk xanımla ölkəni ədalətlə idarə etdilər. Qəhrəman şahın vaxtında Şirvan daha da qüdrətli dövlət oldu. Şahın sarayında aşıq-şairlər məclisi yaradıldı.
+Söz tamama yetdi. Qəhrəman qarğıyıb şahı daşa döndərdi. Şəhər əhli Qəhrəmanın haqq aşiqi olduğunu görərək qırx gün, qırx gecə toy edib Mələk xanımı Qəhrəmana verdilər. Qəhrəman bir az Şam şəhərində qaldıqdan sonra Mələk xanımı da götürüb Şirvana gəldi və ata-anası ilə görüşdü. Onlar üçün Şirvan adəti üzrə toy etdilər. Toy vaxtdan haqq aşığı Şirvanda ədalətli şah oldu. Ömür-gün yoldaşı Mələk xanımla ölkəni ədalətlə idarə etdilər. Qəhrəman şahın vaxtında Şirvan daha da qüdrətli dövlət oldu. Şahın sarayında aşıq-şairlər məclisi yaradıldı.
 
 @@ 304
 
@@ -9141,7 +9140,7 @@ Danış şirin-şirin söz, vədəsində.
 Ağıla, kamala sığın, bel bağla,
 Qoru mərifətin, öz vədəsində.
 
-Tədbirli ol, qeyli- qala qarışma,
+Tədbirli ol, qeyli-qala qarışma,
 Darılıb hər şeydən coşma, savaşma.
 Şeytana bac verib, həddini aşma,
 Yeri də gələndə döz, vədəsində.
@@ -9180,11 +9179,11 @@ Qan ağlaram, durnam səfdən üzülsə,
 Yarın əli əllərimdən üzülsə,
 Gündoğandan, günbatana gedərəm.
 
-Ustadlar ustadnaməni üç deməz, üç deyər, biz də deyək üç olsun, düşmənin ömrü puç olsun.
+Ustadlar ustadnaməni iki deməz, üç deyər, biz də deyək üç olsun, düşmənin ömrü puç olsun.
 
 Dəli könül, heç ahu-zareyimə,
 Hər iş qaydasında keçib gedəcək.
-Dünyanı dərdini dördəlli qamorlanyanlar-,
+Dünyanın dərdini dördəlli qamarlayanlar,
 Əcəl şərbətini içib gedəcək.
 
 Qapında var olsa, süfrəndə aşın,
@@ -9195,7 +9194,7 @@ Hərəsi bir yana qaçıb gedəcək.
 Sirrini söyləmə vəfasızlara,
 Xəyanət eyləyər əhdə, ilqara,
 Yalançı dostunu çəksələr dara,
-Sirrini aləm ə- açıb gedəcək.
+Sirrini aləmə açıb gedəcək.
 
 İstər nökər olsun, istər hökmdar,
 Dünyada hər kəsin ömür payı var,
@@ -9208,17 +9207,17 @@ Ustadlar belə ərz edirdilər ki, Misir vilayətində Əhməd adlı bir şah va
 
 Oğlanlarını nəzir-niyazla tapmışdı. Allah təala onlara hər qabiliyyətlə yanaşı bənzərsiz boy-buxun və Yusif misallı gözəllik vermişdi. Hər iki oğlanları biri-birindən qəşəng və tərbiyəli idi.
 
-Vaxt o vaxt oldu ki, Əhməd şahın gözlərinə tor gəldi və başladı ahamana. O həkim, o cərrah qalmadı ki, ona baxmasın. Əlac olmadı ki, olmadı. Əhməd şah, çoxlu nəzir-niyaz etdi, çoxlu ac qarınlar doydurdu və hey Allaha dua elədi, «ilahi, mənim gözlərim açılsın, yolunda qurbanlar kəsərəm». Günlərin bir günü Əhməd Şahın evinə bir dərviş gəlir. Salam-kəlamdan sonra dərviş deyir:
+Vaxt o vaxt oldu ki, Əhməd şahın gözlərinə tor gəldi və başladı ah-amana. O həkim, o cərrah qalmadı ki, ona baxmasın. Əlac olmadı ki, olmadı. Əhməd şah, çoxlu nəzir-niyaz etdi, çoxlu ac qarınlar doydurdu və hey Allaha dua elədi, «ilahi, mənim gözlərim açılsın, yolunda qurbanlar kəsərəm». Günlərin bir günü Əhməd Şahın evinə bir dərviş gəlir. Salam-kəlamdan sonra dərviş deyir:
 
 – Ey Əhməd şah, mən gəlmişəm sənin gözlərinin əlacını deyim. Bil və agah ol, sənin gözlərinin dərmanı qızıl balıqdı. Sən bir qızıl balıq tutdur, onun əti sənin gözünün dərmanıdır. Dərviş sözünü deyərək birdənbirə Əhməd şahdan ayrılıb, yoluna davam etdi. Səhəri günü camaata səs saldılar ki, kim dəryadan qızıl balıq tutub şaha versə, onu dünya malından qəni edəcəyik.
 
-Bu sorağı eşidən camaat özlərini verib dəniz sahilinə balıq ovuna getməkdə olsun, bir qoca torçu ömrünü-gününü balıqçılıqla keçirmişdi, oda öz torunu götürüb bir sahilə yo landı. Adıgözəllə Aslanda dəryaya toratdılar. Bəli, qoca balıqçı torunu dəryaya atıb, bir neçə saat gözlədikdən sonra qızıl balıq gəlib onun toruna düşür. Bu ndan çox sevinən qoca balıqçı camaata car çəkir ki, bəs qızılbalığı mən tutmuşam, daha heç kim narahat olmasın. Qoca balıqçı qızıl balığı götürüb gəldi Aslanla Adıgözəlin yanına. Hamı şad olub, qocaya əhsən dedilər. Aslan dedi:
+Bu sorağı eşidən camaat özlərini verib dəniz sahilinə balıq ovuna getməkdə olsun, bir qoca torçu ömrünü-gününü balıqçılıqla keçirmişdi, o da öz torunu götürüb bir sahilə yollandı. Adıgözəllə Aslan da dəryaya tor atdılar. Bəli, qoca balıqçı torunu dəryaya atıb, bir neçə saat gözlədikdən sonra qızıl balıq gəlib onun toruna düşür. Bundan çox sevinən qoca balıqçı camaata car çəkir ki, bəs qızılbalığı mən tutmuşam, daha heç kim narahat olmasın. Qoca balıqçı qızıl balığı götürüb gəldi Aslanla Adıgözəlin yanına. Hamı şad olub, qocaya əhsən dedilər. Aslan dedi:
 
 @@ 307
 
-– Ey camaat, atam bir xəzinə açıb, hamınıza müãdə verəcək, kim şad xəbər aparsa ona muştuluq verəcək.
+– Ey camaat, atam bir xəzinə açıb, hamınıza müjdə verəcək, kim şad xəbər aparsa ona muştuluq verəcək.
 
-Camaat hamı Əhməd şaha gözaydınlığına getmək də, iki qardaş sahil boyu gəlirdilər. Adıgözəl qızıl balığa baxdı, gördü ki, bu bala qızılbalıqdır. Qorxusundan ürəyi elə vurur ki, az qalır çartlasın. Anasından ayrı düşən balığa onun yazığı gəldi. Adıgözəlin gözləri doldu və dedi:
+Camaat hamı Əhməd şaha gözaydınlığına getməkdə, iki qardaş sahil boyu gəlirdilər. Adıgözəl qızıl balığa baxdı, gördü ki, bu bala qızılbalıqdır. Qorxusundan ürəyi elə vurur ki, az qalır çartlasın. Anasından ayrı düşən balığa onun yazığı gəldi. Adıgözəlin gözləri doldu və dedi:
 
 – Bunu anasından ayırıb candan eləmək özü də bir cinayətdir, bu da yaşamaq istəyir. Bir də ona diqqətlə baxıb dedi:
 
@@ -9259,11 +9258,11 @@ Ana Adıgözəlin cibinə bir qızıl alma, Aslanın isə cibinə bir qiymətli 
 
 – Oğlanlarım, dara düşəndə bunlar köməyinizə gələr, gedin, Allah işinizi avand eləsin. Bunu deyib ana onların hər ikisinin gözündən öpüb yola saldı.
 
-Ata oğlanları haqqında hökm verəndən sonra yana-yana, ağlayaağlaya dedi:
+Ata oğlanları haqqında hökm verəndən sonra yana-yana, ağlaya-ağlaya dedi:
 
 – Onların hərəsinə bir at bir az da yemək-içmək qoyun ki, bir yana gedib çıxınca acından ölməsinlər.
 
-Bəli, Aslan ilə Adıgözəlin hərəsinə bir at verdilər, bir az da yeməkiçmək verib, iki cəllada onları öz torpağından çıxartmağı tapşırdı. Cəllad qardaşları sərhədə qədər ötürdülər.
+Bəli, Aslan ilə Adıgözəlin hərəsinə bir at verdilər, bir az da yemək-içmək verib, iki cəllada onları öz torpağından çıxartmağı tapşırdı. Cəllad qardaşları sərhədə qədər ötürdülər.
 
 Aslan ilə Adıgözəl uzun müddət yol getdilər. Vətəndən çıxdılar, qeyri-bir məmləkətin torpağına qədəm qoydular.
 
@@ -9285,11 +9284,11 @@ Bu söhbət əsnasında qabaqda bir qəbiristanlıq göründü.
 
 Aslan dedi:
 
-– Qardaş, qəbiristanın yəqin ki, bir şəhəri, ya bir kəndi olmalıdır. Gəl belə eyləyək, sən heydən düşmüsən, məni bu qəbiristanda gözlə, mən gedim bir qədər dilənim, dolanım bir qədər yemək-içmək alım, axşama özümü sənə yetirərəm. Sonra yolumuza davam edərik. Adı gözəl qəbiristanda gözləməkdə olsun, eşit Aslandan. Aslan bir qədər getmişdi, gördü ki, bir böyük şəhər görünür. Özünü şəhərə yetirə-yetirməyə, gördü böyük bir yığıncaqdı, oda özünü verdi bu yığıncağa. Onu gördü ki, bir bəzəkli quş gəldi qondu onun başına. Məclis əhli onu tanımadı. Gəlib quşu ondan alıb bir də buraxdılar. Quş yenə havada bir neçə dövrə vurub yenə Aslanın başına qondu. Aslanı aparıb bir dama salıb, damında ağzın bağladılar. Quş yenə uçub damın üstünə düşdü. Elin başbilənləri onu damdan çıxarırlar. Onunla tanış oldular. Aslan qərib diyardan olduğunu söylədi.
+– Qardaş, qəbiristanın yəqin ki, bir şəhəri, ya bir kəndi olmalıdır. Gəl belə eyləyək, sən heydən düşmüsən, məni bu qəbiristanda gözlə, mən gedim bir qədər dilənim, dolanım bir qədər yemək-içmək alım, axşama özümü sənə yetirərəm. Sonra yolumuza davam edərik. Adıgözəl qəbiristanda gözləməkdə olsun, eşit Aslandan. Aslan bir qədər getmişdi, gördü ki, bir böyük şəhər görünür. Özünü şəhərə yetirə-yetirməyə, gördü böyük bir yığıncaqdı, o da özünü verdi bu yığıncağa. Onu gördü ki, bir bəzəkli quş gəldi qondu onun başına. Məclis əhli onu tanımadı. Gəlib quşu ondan alıb bir də buraxdılar. Quş yenə havada bir neçə dövrə vurub yenə Aslanın başına qondu. Aslanı aparıb bir dama salıb, damında ağzın bağladılar. Quş yenə uçub damın üstünə düşdü. Elin başbilənləri onu damdan çıxarırlar. Onunla tanış oldular. Aslan qərib diyardan olduğunu söylədi.
 
 El ağsaqqalı dedi:
 
-– Ey Aslan bizim dədə-baba adətimiz belədi, şəhərimizin şahı öləndən sonra, biz şah qoymaq üçün bu dövlət quşunu uçurdarıq, quş kimin başına qonsa, onu şah seçib, hamımız on ehtiram edərik. İndi sən qərib də olsan bizim tacı-taxtın sahibi, biz də, sənin vəzir, vəkilin olmalıyıq. Aslan heç bir söz demədi. Aslan, şah olmaq o qədər başı qarışdı ki, Adıgözəl yadından çıxdı.
+– Ey Aslan bizim dədə-baba adətimiz belədi, şəhərimizin şahı öləndən sonra, biz şah qoymaq üçün bu dövlət quşunu uçurdarıq, quş kimin başına qonsa, onu şah seçib, hamımız ona ehtiram edərik. İndi sən qərib də olsan bizim tacı-taxtın sahibi, biz də, sənin vəzir, vəkilin olmalıyıq. Aslan heç bir söz demədi. Aslan, şah olmaq o qədər başı qarışdı ki, Adıgözəl yadından çıxdı.
 
 Al xəbəri Adıgözəldən. Adıgözəl gözlədi, axşam oldu, qaş qaraldı, qardaşı gəlmədi. Adıgözəlin ürəyinə min bir xəyal, fikir gəldi. Öz-özünə fikirləşdi, bəlkə, qardaşım məni atıb getdi. Sinəsinə üç bənd söz gəldi, aldı görək «Şeşəngi» havası üstündə nə dedi:
 
@@ -9310,11 +9309,11 @@ Qələm alıb sər xəttimi yazarlar,
 Allah xətrəsinə saxla, məzarlar,
 Gözlərəm yolların, gəlmədi qardaş.
 
-Aslan gedəndə cibindəki dəryanurı Adıgözələ vermişdi ki, onu saxlasın və demişdi ki, qardaş, birdən gecəyə düşərəm, yolu azaram, bu dəryanuru qoy bir qəbir daşının üstünə qoymuş. Onun işığı hər yana düşər, azmış olsam, gəlib səni onun işığı ilə taparam. Adıgözəl də həmin dəryanuru bir gəbir daşının üstünə özünün də gözünə yuxu getmişdi.
+Aslan gedəndə cibindəki dəryanurı Adıgözələ vermişdi ki, onu saxlasın və demişdi ki, qardaş, birdən gecəyə düşərəm, yolu azaram, bu dəryanuru qoy bir qəbir daşının üstünə qoymuş. Onun işığı hər yana düşər, azmış olsam, gəlib səni onun işığı ilə taparam. Adıgözəl də həmin dəryanuru bir qəbir daşının üstünə özünün də gözünə yuxu getmişdi.
 
 Al xəbəri qırx haramdan. Qırx haramının başçısı Tülütayır atın başını çəkib dedi:
 
-– O, qəbiristandan gələn işıq nə ola bilər? Dedilər, bəlkə bəzirgandı, gedəyin, onları qarət edək. Atları işıq gələn tərəfə döndərdilər. Nə gördülər, bir oğlandı döş daşına söykənib yatıb, dəryanurin şəfəqi onun üzünə düşüb, oğlanın işığı dəryanura. Oğlan o qədər gözəldi, heç kəs qorxudan cəsarət edib yaxına gələ bilmədi. Biri dedi, xortdandı, biri dedi cindi, biri dedi aldı. Axırda Tülütayır qılıncın siyirib düz endirdi, oğlanın boğazında saxladı. Adıgözəl hövlak yuxudan ayıldı, elə bildi ki, qardaşı gəlib. Əvəzindəsə nə gördü: nə qardaş, qılınc boğazına söykənib. Tülütayır deyir:
+– O, qəbiristandan gələn işıq nə ola bilər? Dedilər, bəlkə bəzirgandı, gedəyin, onları qarət edək. Atları işıq gələn tərəfə döndərdilər. Nə gördülər, bir oğlandı döş daşına söykənib yatıb, dəryanurun şəfəqi onun üzünə düşüb, oğlanın işığı dəryanura. Oğlan o qədər gözəldi, heç kəs qorxudan cəsarət edib yaxına gələ bilmədi. Biri dedi, xortdandı, biri dedi cindi, biri dedi aldı. Axırda Tülütayır qılıncın siyirib düz endirdi, oğlanın boğazında saxladı. Adıgözəl hövlak yuxudan ayıldı, elə bildi ki, qardaşı gəlib. Əvəzindəsə nə gördü: nə qardaş, qılınc boğazına söykənib. Tülütayır deyir:
 
 – Kimsən, nəsən tərpənmə, yoxsa boğazını üzərəm.
 
@@ -9325,21 +9324,21 @@ Adıgözəl dedi:
 @@ 311
 
 Gecənin yarısı gələn haramı,
-Mövlam a bağışla, öldürmə məni.
+Mövlama bağışla, öldürmə məni.
 Əl vuruban sızıldatma yaramı,
-Mövlam a bağışla, öldürmə məni.
+Mövlama bağışla, öldürmə məni.
 
 Mən də nə torpağam, nə də ki daşam,
 Məni kim qarğadı bu dərdə düşəm,
 Vətəndən ayrılmış bir qərib quşam,
-Mövlam a bağışla, öldürmə məni.
+Mövlama bağışla, öldürmə məni.
 
 Başına döndüyüm, qırx haram başı,
 Axıtma gözümdən bu qanlı yaşı,
 Adıgözələm, mən Aslanın qardaşı,
 Allaha bağışla, öldürmə məni.
 
-Söz tamama yetdi. Tülütayır baxdı ki, bu bir cavan oğandı, gəl görəsən, lap Yusif misallı. Fikirləşdi ki, özümün evladım yox, hələ bunu özümə oğulluğa götürərəm. Allah təala özü bunu mənə yetirib. O, bu fikrindən ayrılıb dedi:
+Söz tamama yetdi. Tülütayır baxdı ki, bu bir cavan oğlandı, gəl görəsən, lap Yusif misallı. Fikirləşdi ki, özümün evladım yox, hələ bunu özümə oğulluğa götürərəm. Allah təala özü bunu mənə yetirib. O, bu fikrindən ayrılıb dedi:
 
 – Oğlan, səni öldürmürəm, bu şərtlə ki, mənə oğul olasan. Çarəsiz qalan Adıgözəl razı oldu. Onu atın tərkinə alıb, yollarına davam etdilər. Sübhçağı həramilər hərə öz mənzilinə getməkdə, Tülütayır isə evə gəlib şad-xüraman öz yoldaşı səslədi:
 
@@ -9347,7 +9346,7 @@ Söz tamama yetdi. Tülütayır baxdı ki, bu bir cavan oğandı, gəl görəsə
 
 Al xəbəri Aslan şahdan. Aslan şah səhəri gün ayıldı ki, ay aman Adıgözəl qəbiristanda qalıb. Tez oraya adam göndərdi, nə qədər gəzdilər tapılmadı.
 
-Bu minvalla bir neçə vaxt aradan keçmişdi. Adı gözəl artıq cavanlıq taxtına çıxmışdı. Tanrı ona o qədər gözəllik, ədəb-ərkan vermişdi ki, görən deyirdi bir də görüm. Qonşu qızlar kimi Yetərin də Adıgözələ gözü düşmüşdü. Gözləyirdi ki, əri səfərə getsin. Günlərin birində yenə adəti üzrə Tülütayır özü qırx günün səfərinə getməkdə, al xəbəri Yetər xanımdan. Yetər xanım Adıgözəli yanına çağırıb dedi:
+Bu minvalla bir neçə vaxt aradan keçmişdi. Adıgözəl artıq cavanlıq taxtına çıxmışdı. Tanrı ona o qədər gözəllik, ədəb-ərkan vermişdi ki, görən deyirdi bir də görüm. Qonşu qızlar kimi Yetərin də Adıgözələ gözü düşmüşdü. Gözləyirdi ki, əri səfərə getsin. Günlərin birində yenə adəti üzrə Tülütayır özü qırx günün səfərinə getməkdə, al xəbəri Yetər xanımdan. Yetər xanım Adıgözəli yanına çağırıb dedi:
 
 @@ 312
 
@@ -9367,7 +9366,7 @@ Adıgözəl heç nə başa düşmədi, dedi:
 
 Yetər xanım dedi:
 
-– Bu yruğum belədir ki, mən Tülütayırın qızı yerindəyəm, o, məni zorla gətirib. İndi isə sən məni almalısan, vəssalam.
+– Buyruğum belədir ki, mən Tülütayırın qızı yerindəyəm, o, məni zorla gətirib. İndi isə sən məni almalısan, vəssalam.
 
 Adıgözəli dəhşət bürüdü və qulaqlarına inanmayıb dedi:
 
@@ -9423,7 +9422,7 @@ Adıgözəl dedi:
 
 Tülütayır da durub yataq otağına gəldi. O burada nə görsə yaxşıdı, Yetər xanım ağlayır. Özünü də elə bir hala salıb ki, nə onda olasan, nə onu görəsən. Qənşərində isə bir dolu stəkan zəhər. Tülütayırı heyrət bürüdü. Yetər xanımın bu halı az qala Tülütayırı onun ayaqlarına salsın. O, Yetər xanıma yaxınlaşıb dedi:
 
-– Ey mənim mələyim, bu hal nədi ki, sən edirsən? Sən mənim gəlibgedən nəfəsimsən, sənin bu halına dözmərəm, məni başa sal görüm nə olub? Yetər xanım cazibədar gözlərini Tülütayırın gözlərinə elə mehriban, elə cəzbedici baxışla zillədi ki, Tülütayır canından keçməyə belə hazır idi. Yetər xanım dedi:
+– Ey mənim mələyim, bu hal nədi ki, sən edirsən? Sən mənim gəlib-gedən nəfəsimsən, sənin bu halına dözmərəm, məni başa sal görüm nə olub? Yetər xanım cazibədar gözlərini Tülütayırın gözlərinə elə mehriban, elə cəzbedici baxışla zillədi ki, Tülütayır canından keçməyə belə hazır idi. Yetər xanım dedi:
 
 @@ 314
 
@@ -9437,7 +9436,7 @@ Yetər xanım dedi:
 
 Tülütayır onu sakit edib dedi:
 
-– Mənim gözəlim, sabah kecdi, bu gecə onu verərəm iki cəllada, aparıb meşədə öldürüb qayıdarlar.
+– Mənim gözəlim, sabah gecdi, bu gecə onu verərəm iki cəllada, aparıb meşədə öldürüb qayıdarlar.
 
 Yetər xanım dedi:
 
@@ -9463,7 +9462,7 @@ Tülütayır dedi:
 
 – Mənim yarım, dedim mənim qılıncımla öldürün ki, mənim də ürəyim sakit olsun. Yetər xanım işin tamam öz xeyrinə olmağını görüb çox şad oldu. Bundan sonra sakit yaşayacağına tam əmin oldu. Al xəbəri cəlladlardan. O biri cəllad bu birindən soruşdu.
 
-– Səni Tülütayır niyə çağırd və nə dedi?
+– Səni Tülütayır niyə çağırdı və nə dedi?
 
 Bu biri cəllad dedi:
 
@@ -9475,7 +9474,7 @@ O yerə gəldilər ki, bu biri cəllad dedi:
 
 Qılıncı Adıgözələ endirəndə, bu biri cəllad onun əlini tutdu və dedi:
 
-– Əyə, qulağını bəri tut, Tülütayır qılıncı mənə verəndə dedi ki, əgər Adıgözəlin bir tük əskik olsa, nəslinizi kəsərəm. Aparın Adıgözəli sağsalamat ötürün getsin. Onun üst paltarın alın, ovdan, quşdan vurun, qananı bu layın gətirin verin Yetər xanıma-hə indi bildin ki, Tülütayır mənə nə tapşırıb? Hə, indi hünərin var Adıgözələ bir çırtma vur.
+– Əyə, qulağını bəri tut, Tülütayır qılıncı mənə verəndə dedi ki, əgər Adıgözəlin bir tük əskik olsa, nəslinizi kəsərəm. Aparın Adıgözəli sağ-salamat ötürün getsin. Onun üst paltarın alın, ovdan, quşdan vurun, qanına bulayın gətirin verin Yetər xanıma – hə, indi bildin ki, Tülütayır mənə nə tapşırıb? Hə, indi hünərin var Adıgözələ bir çırtma vur.
 
 Bu biri cəllad dedi:
 
@@ -9483,25 +9482,25 @@ Bu biri cəllad dedi:
 
 Adıgözəl gördü ki, cəlladlar çox pıçı-pıçı danışırlar, dedi:
 
-– Ey cəlladlar, mübahisə etməyin, mənim qollarımı açın. Sizə əmr veriblər, siz də nə günah var, məni öldürəcəksiniz. Mənim sizdən bir xahişim var, məni öldürdüyünüz yerdə mənə qəbir qazın, «Yasin» oxuyun və məni müsəlman adətiylə kəfn-dəfn edib mənə bir başdaşı qoyub, üstünə Adıgözəl Əhməd oğlu, misirli bu sözləri yazın. Mənim bu məzarımı tapıb, elimə, ölkəmə xəbər yetər. Mənim burada dəfn olunduğumu bilən atam, anam, qardaşım gəlib məni ziyarət edərlər.
+– Ey cəlladlar, mübahisə etməyin, mənim qollarımı açın. Sizə əmr veriblər, sizdə nə günah var, məni öldürəcəksiniz. Mənim sizdən bir xahişim var, məni öldürdüyünüz yerdə mənə qəbir qazın, «Yasin» oxuyun və məni müsəlman adətiylə kəfn-dəfn edib mənə bir başdaşı qoyub, üstünə Adıgözəl Əhməd oğlu, misirli bu sözləri yazın. Mənim bu məzarımı tapıb, elimə, ölkəmə xəbər yetər. Mənim burada dəfn olunduğumu bilən atam, anam, qardaşım gəlib məni ziyarət edərlər.
 
-Mənim sözüm bu qədər deyib bir kəlmeyi-şəhadət gətirdi, Adı gözəl dönüb belə baxanda gördü ki, cəlladlar ikisi də dəsmal çəkib ağlayırlar. Cəlladbaşı dedi:
+Mənim sözüm bu qədər deyib bir kəlmeyi-şəhadət gətirdi, Adıgözəl dönüb belə baxanda gördü ki, cəlladlar ikisi də dəsmal çəkib ağlayırlar. Cəlladbaşı dedi:
 
 @@ 316
 
-– Adıgözəl, biz səni öldürməyəciyik, ondan fikir etmə, çünki Tülütayırın öz tapşırığıdı, mənə dedi ki, «mənim ağzımdan Adıgözəlin gözlərindən öpüb, deyərsiz ki, mən hər şeyi yaxşı bilirəm. O, hələ mənim oğlumdur ki, oğlumdur. Amma neyləyim, başqa çıxış yolum olm adı. Getsin, Allah işini avand eləsin, fırıldağı başa düşdüyüm üçün işin üstünü vurmadım», indi üst paltarını soyun ver bizə, al mənim paltarımı gey. Sənin üst paltarını qana-qxa bulayıb aparıb Yetər xanıma verməliyik. Adıgözəl razı olub üst paltarın soyunub cəlladlara verdi, əvəzində isə onlardan paltar alıb əyninə geydi. Cəlladlarla öpüşüb-görüşüb ayrılanda dedi:
+– Adıgözəl, biz səni öldürməyəciyik, ondan fikir etmə, çünki Tülütayırın öz tapşırığıdı, mənə dedi ki, «mənim ağzımdan Adıgözəlin gözlərindən öpüb, deyərsiz ki, mən hər şeyi yaxşı bilirəm. O, hələ mənim oğlumdur ki, oğlumdur. Amma neyləyim, başqa çıxış yolum olmadı. Getsin, Allah işini avand eləsin, fırıldağı başa düşdüyüm üçün işin üstünü vurmadım», indi üst paltarını soyun ver bizə, al mənim paltarımı gey. Sənin üst paltarını qana-qxa bulayıb aparıb Yetər xanıma verməliyik. Adıgözəl razı olub üst paltarın soyunub cəlladlara verdi, əvəzində isə onlardan paltar alıb əyninə geydi. Cəlladlarla öpüşüb-görüşüb ayrılanda dedi:
 
-– Siz də sağ olun, Tülütayır da. O, hələ mənim atamdır ki, atam, məndə onun oğluyam. Mən ona minnətdaram və qarşısında alnım açıq, üzüm ağdı. Sağlıq olsa, tezliklə qismət olarsa görüşərik.
+– Siz də sağ olun, Tülütayır da. O, hələ mənim atamdır ki, atam, mən də onun oğluyam. Mən ona minnətdaram və qarşısında alnım açıq, üzüm ağdı. Sağlıq olsa, tezliklə qismət olarsa görüşərik.
 
 Adıgözəl meşəboyu yol getməkdə, cəlladlar da meşədən qurddan-quşdan vurub, Adıgözəlin paltarını onun qanına bulayıb gətirib Yetər xanıma verdilər. Yetər xanım Adıgözəlin öldüyünü yəqin edib, o gündən belə arin-arxayın yaşayırdı. Daxilən isə Adıgözəlin dərdindən günbəgündən qüzey qarı kimi əriyirdi.
 
-Al xəbəri Adıgözəldən. Adıgözəl qaranlıq meşədə gecəni sabah elədi və üz tutub günə bir mənzil yol getdi, gəlib bir şəhərə çıxdı. Nabələd olduğundan, özünü bir dükanın qabağına verdi. Gördü burada çoxlu adam var, bura isə halvaçı dükanıdı. Özünü verib bir səkinin üstündə oturdu, ta axşam oldu, adamlar dağılmışdı. Hər kəsən öz evinə getdi. Amma Adıgözələ bir hardan gəlib, hara gedirsən deyən o m adı. Halvaçı dükanın ağzını bağlayıb evə getmək istəyəndə, gördü səkinin üstündə bir cavan oğlan oturub, diqqətlə baxdı ki, bu oğlan, halvaçı dedi:
+Al xəbəri Adıgözəldən. Adıgözəl qaranlıq meşədə gecəni sabah elədi və üz tutub günə bir mənzil yol getdi, gəlib bir şəhərə çıxdı. Nabələd olduğundan, özünü bir dükanın qabağına verdi. Gördü burada çoxlu adam var, bura isə halvaçı dükanıdı. Özünü verib bir səkinin üstündə oturdu, ta axşam oldu, adamlar dağılmışdı. Hər kəs öz evinə getdi. Amma Adıgözələ bir hardan gəlib, hara gedirsən deyən olmadı. Halvaçı dükanın ağzını bağlayıb evə getmək istəyəndə, gördü səkinin üstündə bir cavan oğlan oturub, diqqətlə baxdı ki, bu oğlan, halvaçı dedi:
 
-– Oğlan, xeyir olsun. Hamı çıxıb evinə-eşiyinə getdi, bəs sən hələ təktənha oturmusan. Nə gözləyirsən?
+– Oğlan, xeyir olsun. Hamı çıxıb evinə-eşiyinə getdi, bəs sən hələ tək-tənha oturmusan. Nə gözləyirsən?
 
 Oğlan dedi:
 
-– Mənim bu şəhərdə heç kimim yoxdu, özümdə nabələdəm.
+– Mənim bu şəhərdə heç kimim yoxdu, özüm də nabələdəm.
 
 Halvaçı Musa dedi:
 
@@ -9511,13 +9510,13 @@ Halvaçı Musa dedi:
 
 Adıgözəl razı olub halvaçı Musa ilə bir yerdə getdilər evə. Xeyli söhbətdən sonra halvaçı dedi:
 
-– Oğul, mənim də heç kimim yoxdu, gəl mənə şagird ol, bir yerdə halva sataq. Sənə də bir gün-güzəran yaradaram. Adıgözəl razı oldu. sabahdan Adıgözəl şalvaçıyla dükana gəlib, alverə başladılar. Bir neçə gün beləcə keçdi. Adıgözəlin gözəl camalı bütün məhəlləyə, sonra isə şəhərə yayıldı. Bu oğlanın adını eşidən, üzünü görən, başqa yerə yox, ancaq onun dükanına gəlirdilər. Çox çəkmədi, Adıgözəlin səs-sorağı şəhərə dağıldı. Ona görə halvaçının alveri birə-beş artmışdı. Al xəbəri bu şəhərin valisinin qızı Nazlı xanımdan. Bu səs-soraq onun da qulağına yetişdi. Bir gün kənizinin birinə bir nimçə verib dedi:
+– Oğul, mənim də heç kimim yoxdu, gəl mənə şagird ol, bir yerdə halva sataq. Sənə də bir gün-güzəran yaradaram. Adıgözəl razı oldu. Sabahdan Adıgözəl halvaçıyla dükana gəlib, alverə başladılar. Bir neçə gün beləcə keçdi. Adıgözəlin gözəl camalı bütün məhəlləyə, sonra isə şəhərə yayıldı. Bu oğlanın adını eşidən, üzünü görən, başqa yerə yox, ancaq onun dükanına gəlirdilər. Çox çəkmədi, Adıgözəlin səs-sorağı şəhərə dağıldı. Ona görə halvaçının alveri birə-beş artmışdı. Al xəbəri bu şəhərin valisinin qızı Nazlı xanımdan. Bu səs-soraq onun da qulağına yetişdi. Bir gün kənizinin birinə bir nimçə verib dedi:
 
 – Ay qız, get, o tərifi göylərə çıxan halvaçının dükanından halva al gətir, həm də orada bir oğlan var, ondan da bir xəbər gətir, o, kimdi. Onu bu qədər tərifləyirlər.
 
 Qız nimçəni qoltuğuna vurub gəldi ki, halva alsın. Keçib növbəyə dayandı. Növbə ona çatmışdı, o isə halva almağı unudub, iki gözü idi, bir də bu oğlan. Axırda gördü ki, halva qurtardı, dükançı da dükanı bağlamaq istəyir. Qız bir başına, bir dizinə vura-vura qayıtdı, onda ki, gün günortadan əyilmişdi. Bunu belə görən Nazlı xanım hirs başına vurub dedi:
 
-– Ay mürtəd qızı, səni haçandı göndərmişəm, indi gəlirsən, özündə halva almamısan?
+– Ay mürtəd qızı, səni haçandı göndərmişəm, indi gəlirsən, özün də halva almamısan?
 
 Nazlı xanım onu yoxlayanda qız dedi:
 
@@ -9529,21 +9528,21 @@ Nazlı xanım dedi:
 
 Qız dedi:
 
-– Gedib öz gözlərinlə görməsən, inanmazsan. Allahtaala belə gözəllikdə oğul tək-tək yaradar. İndi özün bil. Nazlı xanım xeyli fikirləşəndən sonra dedi:
+– Gedib öz gözlərinlə görməsən, inanmazsan. Allah-taala belə gözəllikdə oğul tək-tək yaradar. İndi özün bil. Nazlı xanım xeyli fikirləşəndən sonra dedi:
 
 @@ 318
 
-– Ay qız, mən sənə, yazılı vərəqələr verəcəyəm, onları gecəynən bütün tinlərə və dükan qapılarına yapışdır, amma o, halvaçının dükanına yapışdırma. Oydi ki, qız vərəqləri alıb bütün dükanlara və tinlərə vurdu, halva ç ının dükanından başqa. Vərəqələrə yazılıb, «valinin qızı hamama gedəcək, bu gün heç kəs alver etməsin». Səhər hər dükana gələn geri qayıtdı. Ancaq Adıgözəl dükanı açıb öz işində idi. Nazlı xanım qırx incəbel qızla hamama gedən gördü ki, bir dükan açıqdı. Kəniz işarə etdi. Yəni həmin dükandı. Nazlı xanım hirslənərək dedi:
+– Ay qız, mən sənə, yazılı vərəqələr verəcəyəm, onları gecəynən bütün tinlərə və dükan qapılarına yapışdır, amma o, halvaçının dükanına yapışdırma. Oydi ki, qız vərəqləri alıb bütün dükanlara və tinlərə vurdu, halvaçının dükanından başqa. Vərəqələrə yazılıb, «valinin qızı hamama gedəcək, bu gün heç kəs alver etməsin». Səhər hər dükana gələn geri qayıtdı. Ancaq Adıgözəl dükanı açıb öz işində idi. Nazlı xanım qırx incəbel qızla hamama gedən gördü ki, bir dükan açıqdı. Kəniz işarə etdi. Yəni həmin dükandı. Nazlı xanım hirslənərək dedi:
 
 – Qızlar, siz durun burda, mən gedim görüm o kimdir ki, mənim əmrimi rədd edib alver edir!
 
-Min bir nazilə özünü dükana yetirdi, görəcəyi oğlüna dedi:
+Min bir nazilə özünü dükana yetirdi, görəcəyi oğlana dedi:
 
-– Oğlan, bilmirsən qızlar hamam gedəcək, alver etmək, küçəyə çıxmaq olmaz?
+– Oğlan, bilmirsən qızlar hamama gedəcək, alver etmək, küçəyə çıxmaq olmaz?
 
 Adıgözəl başını qaldırdı. Qarşısındakı məleykəboylu, şux baxışlı, cənnət hurilərinə oxşar gözəli görüb diksindi. Qırıq səslə dedi:
 
-– Xanım, mən qəribəm, mənim dükanımın divarına heç nə vurmayıb lar və mənə də xəbərdarlıq edən olmayıb. Bağışla, bu saat bağlaram.
+– Xanım, mən qəribəm, mənim dükanımın divarına heç nə vurmayıblar və mənə də xəbərdarlıq edən olmayıb. Bağışla, bu saat bağlaram.
 
 Qız dedi:
 
@@ -9609,7 +9608,7 @@ Nazlı xanım dedi:
 
 – Qiyməti sən istəyəndən bir az da artıq, tut, indidən verim.
 
-Nazlı xanım onun cibinə bir neçə qızıl onluq qoydu. Kəpkançı dedi:
+Nazlı xanım onun cibinə bir neçə qızıl onluq qoydu. Kənkançı dedi:
 
 – Xanım, bir həftəyə lağım ataram.
 
@@ -9627,7 +9626,7 @@ Nazlı xanım dedi:
 
 – Torpağını bu qızla mən daşıyacağam, sən işində ol.
 
-Kənkançı üç günün tamamında halvaçının dükanına çatdı. Axşamüstü idi ki, Adıgözəl gördü yer tərpənir, həm də yerin altından gurhaguru p gəlir. Öz-özünə dedi: «bu nə ola bilər». Tez dükanı bağlayıb o künc bu küncünə nəzər yetirəndə bir də gördü ki, düz ayağının altından yer aralandı və bir nəfər adam əlində külüng peyda oldu. Adı gözəl öz-özünə dedi: «Allah, sən saxla, su adamı eşitmişdim, çöl adamı eşidib görməmişdim, deyib, istədi qapıdan çıxıb qaça, kənkan dedi:
+Kənkançı üç günün tamamında halvaçının dükanına çatdı. Axşamüstü idi ki, Adıgözəl gördü yer tərpənir, həm də yerin altından gurhagurup gəlir. Öz-özünə dedi: «bu nə ola bilər». Tez dükanı bağlayıb o künc bu küncünə nəzər yetirəndə bir də gördü ki, düz ayağının altından yer aralandı və bir nəfər adam əlində külüng peyda oldu. Adıgözəl öz-özünə dedi: «Allah, sən saxla, su adamı eşitmişdim, çöl adamı eşidib görməmişdim», deyib, istədi qapıdan çıxıb qaça, kənkan dedi:
 
 – Yerindən tərpənmə.
 
@@ -9641,29 +9640,29 @@ Nazlı xanım dedi:
 
 – Adıgözəl, sən darıxma, toyu da özüm edəcəyəm.
 
-Bu ndar beləcə görüşmələrində olsunlar, sizə kimdən deyim Şəmi cuhud deyilən bir böyük alverçidən. Şəmi cuhud Hindistanda Hüseyn bəyin Zanbağ adında bir qızına möhkəmcə vurulmuşdu. Özü yaşlı olduğundan bilirdi ki, qız ona getməz. Odur ki, fikirləşdi ki, halvaçı nın şəyirdini, nəyin bahasına olursa-olsun, alıb aparmalıyam. Xeyli söz-söhbətdən sonra halvaçıya dedi:
+Bundar beləcə görüşmələrində olsunlar, sizə kimdən deyim Şəmi cuhud deyilən bir böyük alverçidən. Şəmi cuhud Hindistanda Hüseyn bəyin Zanbağ adında bir qızına möhkəmcə vurulmuşdu. Özü yaşlı olduğundan bilirdi ki, qız ona getməz. Odur ki, fikirləşdi ki, halvaçının şəyirdini, nəyin bahasına olursa-olsun, alıb aparmalıyam. Xeyli söz-söhbətdən sonra halvaçıya dedi:
 
 – Halvaçı, Adıgözəli mənə sat.
 
 Halvaçı təəccüblə dedi:
 
-– Şəmi, səninlə dostam, amma belə zarafatımız yoxdu axı. Adı gözəl mənim balamdı.
+– Şəmi, səninlə dostam, amma belə zarafatımız yoxdu axı. Adıgözəl mənim balamdı.
 
 Bu söhbətləri qapının dalından eşidən Adıgözəl, ürəyində ağasına sağol dedi. Şəmini lənətlədi. İçəri girdi. Onlara salam verdi. Şəmi Adıgözəli görüb halvaçını kənara çəkdi.
 
-– Kişi, bunu etməlisən - cibindən bir kisə qızıl çıxarıb əlavə etdi, bax al, sabah filan tindəki pinəçinin yanına göndərərsən, dalısla da işin yoxdu. İşdi, sirr səndən oyana olsa, onda özünü bu dünyada hesab eləmə.
+– Kişi, bunu etməlisən, – cibindən bir kisə qızıl çıxarıb əlavə etdi, bax al, sabah filan tindəki pinəçinin yanına göndərərsən, dalısla da işin yoxdu. İşdi, sirr səndən oyana olsa, onda özünü bu dünyada hesab eləmə.
 
 @@ 321
 
 Şəmi Cuhud gəlib öz tədarükündə oldu. Səhər dəvələr yüklənib yola düşəndə karvanbaşına dedi:
 
-– O filan tində pinəçi sandıq verəcək, onu da yücün bir tayı kimi dəvəyə çatarsan.
+– O filan tində pinəçi sandıq verəcək, onu da yükün bir tayı kimi dəvəyə çatarsan.
 
 Oradan gəldi pinəçinin yanına, bir bədənləmə sandıq qoydurdu onun yanına və dedi:
 
-– Pinəçi, sənin yanına bir oğlan gələcək, onu bu sandığa salarsan, ağzını da qıfıllayarsan, sarvan gəlib götürəcək, al, bu da sənin haqqın-deyib Şəmi Cuhud onun cibinə bir ovuc qızıl tökdü. Pinəçi qızılı görən kimi gözləri buz üstünə çıxan dana gözünə oxşadı və durub Şəmi Cuhudun qarşısında baş əydi.
+– Pinəçi, sənin yanına bir oğlan gələcək, onu bu sandığa salarsan, ağzını da qıfıllayarsan, sarvan gəlib götürəcək, al, bu da sənin haqqın, – deyib Şəmi Cuhud onun cibinə bir ovuc qızıl tökdü. Pinəçi qızılı görən kimi gözləri buz üstünə çıxan dana gözünə oxşadı və durub Şəmi Cuhudun qarşısında baş əydi.
 
-Aradan xeyli keçmişdi, Adıgözəl təzəcə alverə başlamışdı ki, halvaçı onu səslədi?
+Aradan xeyli keçmişdi, Adıgözəl təzəcə alverə başlamışdı ki, halvaçı onu səslədi:
 
 – Adıgözəl, bazarın tinində pinəçi var, onda mənim başmaqlarım var, get onu al gətir.
 
@@ -9673,7 +9672,7 @@ Adıgözəl xəbərdən xəbərsiz birbaşa yollandı pinəçinin yanına, pinə
 
 Pinəçi dedi:
 
-– Oğul, düş o sandıqdadı götür. Sonra gözüm görmür o sandığın küncündə xırda gülmıxlar var, onları da yığ oradan ver mənə. Adıgözəl sandığa düşən kimi pinəçi sandığı elə vurdu ki, sandıq öz-özünə bağlandı və həmin dəqiqə də sarvan hazır oldu. Adıgözələ hər şey əyan oldu. Bildi ki, bu hiylə Şəmi cuhudundu. Amma artıq əlindən nə gələrdi. Sandığı dəvəyə çatdılar və yola rəvan oldular. Sandıqda nəfəs yeri, bir də göz yeri var idi. O, göz yerindən baxdı, gördü ki, Nazlı xanımgilin qapısından keçirlər, küləfirəngidə isə Nazlı xanımın gərdişin görən Adıgözəl ağzını o nəfəs yerindən tutub görək nə oxukyurdu:
+– Oğul, düş o sandıqdadı götür. Sonra gözüm görmür o sandığın küncündə xırda gülmıxlar var, onları da yığ oradan ver mənə. Adıgözəl sandığa düşən kimi pinəçi sandığı elə vurdu ki, sandıq öz-özünə bağlandı və həmin dəqiqə də sarvan hazır oldu. Adıgözələ hər şey əyan oldu. Bildi ki, bu hiylə Şəmi cuhudundu. Amma artıq əlindən nə gələrdi. Sandığı dəvəyə çatdılar və yola rəvan oldular. Sandıqda nəfəs yeri, bir də göz yeri var idi. O, göz yerindən baxdı, gördü ki, Nazlı xanımgilin qapısından keçirlər, küləfirəngidə isə Nazlı xanımın gərdişin görən Adıgözəl ağzını o nəfəs yerindən tutub görək nə oxuyurdu:
 
 @@ 322
 
@@ -9697,14 +9696,14 @@ Aldı Adıgözəl:
 
 Atım-atım atılmışam,
 Dəvələrə çatılmışam,
-Şəmi Cu huda satılmışam,
+Şəmi Cuhuda satılmışam,
 Halal eylə, Nazlı yarım.
 
 Aldı Nazlı xanım:
 
-Özüm dərdimi yo zaram,
+Özüm dərdimi yozaram,
 Gedirsən, qürbət gəzərəm,
-Sənsiz mən neçə dözərəm,
+Sənsiz mən necə dözərəm,
 Getmə, gözəl yarım, getmə.
 
 @@ 323
@@ -9736,8 +9735,8 @@ Sarvan dedi:
 Aldı Adıgözəl
 
 Məmələrin kündə-kündə,
-Qolların boynuma Kündə,
-Məni aparırlar Hində, -
+Qolların boynuma kündə,
+Məni aparırlar Hində,
 Halal eylə, Nazlı yarım.
 
 Nazlı xanım:
@@ -9749,7 +9748,7 @@ Gül-çiçəkdə, heyva, narda,
 Məni qoyub intizarda,
 Getmə, Adıgözəlim, getmə.
 
-Nazlı xanım belə baxdı səs, gedən karvandan gəlir. Bu karvan hara, Adı gözəl hara? Aldı görək sarvana nə dedi:
+Nazlı xanım belə baxdı səs, gedən karvandan gəlir. Bu karvan hara, Adıgözəl hara? Aldı görək sarvana nə dedi:
 
 Nazlı xanım:
 
@@ -9776,7 +9775,7 @@ Söz tamama yetdi. Nazlı xanım ağlaya-ağlaya qalmaqda, sarvan gözdən itdi,
 
 @@ 325
 
-– Oğul, niyə tilsim olur, mən səni oğulluğa götürmüşəm. Sənin ağlına, kamalına, əxlaq və əqidənə o qədər aşıq olmuşam ki, səni rəva bilm ədim halva satasan. Sənə Hind gözəli almışam və bütün var-dövlətimi də sənin adına keçirəcəyəm. Mənim ölüb gedən vaxtımdı, qoy bu var-dövlət sənin kimi bir oğlana qalsın.
+– Oğul, niyə tilsim olur, mən səni oğulluğa götürmüşəm. Sənin ağlına, kamalına, əxlaq və əqidənə o qədər aşıq olmuşam ki, səni rəva bilmədim halva satasan. Sənə Hind gözəli almışam və bütün var-dövlətimi də sənin adına keçirəcəyəm. Mənim ölüb gedən vaxtımdı, qoy bu var-dövlət sənin kimi bir oğlana qalsın.
 
 O, Şəmi Cuhudun hiyləsindən heç nə anlamadı. Ürəyində Nazlıya olan məhəbbətinə yansa da, qorxusundan heç nə demədi. Çarəsiz qalıb ona razılıq elədi və minnətdarlığını bildirdi.
 
@@ -9820,7 +9819,7 @@ Adıgözəl pillələrdən aşağı enib bir vedrə su gətirim deyəndə baxdı
 
 Adıgözəl:
 
-Başına döyündüyüm, ay bosman başı,
+Başına döndüyüm, ay bosman başı,
 Tut qolumdan qoyma düşüm dəryayə,
 Gözümdən axıtma sel kimi yaşı,
 Tut qolumdan, qoyma düşüm dəryayə.
@@ -9849,13 +9848,13 @@ Qardaş dərdi ürəyimi dağladı,
 Adıgözələm, əcəl məni haxladı,
 Tut əlimdən, qoyma düşüm dəryayə.
 
-Söz ağzından çıxmağıyla Adıgözəlin əli qulpdan üzülüb birbaş getdi suya. Bu dəmdə qızıl haqq tərəfindən hazır oldu. Adıgözəli alıb ağzına düz gətirib çıxartdı sahilə. (Balığı tutdun at dəryayə, balıq bilməsə də xaliq biləcək) Adıgözəl özündə deyildi, sahilin bir tərəfində uzanmışdı. Al xəbəri Alı çobandan. Alı çoban sürünü dəniz kənrında otarırdı. Baxdı ki, sürünün bir tərəfi balaca hürkdü. Tez itlərə «tut» elədi. İtlər getdi, özü də o tərəfə boylandı. Gördü sahildə bir nəfər uzanıb, öz-özünə dedi, yəqin bu məndən qoyun tutmaq istəyir, hay vurdu və dedi:
+Söz ağzından çıxmağıyla Adıgözəlin əli qulpdan üzülüb birbaş getdi suya. Bu dəmdə qızıl haqq tərəfindən hazır oldu. Adıgözəli alıb ağzına düz gətirib çıxartdı sahilə. (Balığı tutdun at dəryayə, balıq bilməsə də xaliq biləcək) Adıgözəl özündə deyildi, sahilin bir tərəfində uzanmışdı. Al xəbəri Alı çobandan. Alı çoban sürünü dəniz kənarında otarırdı. Baxdı ki, sürünün bir tərəfi balaca hürkdü. Tez itlərə «tut» elədi. İtlər getdi, özü də o tərəfə boylandı. Gördü sahildə bir nəfər uzanıb, öz-özünə dedi, yəqin bu məndən qoyun tutmaq istəyir, hay vurdu və dedi:
 
-– Ayə, hay-hoy, kimsən, o suyun qırağına uzanmısan. Mənim malım tutiyədi, sən öləsən gör səni əcəl tutub, yaxşı deyiblər, keçinin əcəli çatanda çobanın çomğına sürtünər. Dur oradan rədd ol əlim sənə dəyməmiş!
+– Ayə, hay-hoy, kimsən, o suyun qırağına uzanmısan. Mənim malım tutiyədi, sən öləsən gör səni əcəl tutub, yaxşı deyiblər, keçinin əcəli çatanda çobanın çomağına sürtünər. Dur oradan rədd ol əlim sənə dəyməmiş!
 
 Adıgözəl yuxudan dik ayıldı və başının üstündə çomağa söykənmiş bir çobanı gördü və əllərini göyə tutub dua elədi:
 
-– Şükür ilahi-mən sağam!
+– Şükür ilahi, mən sağam!
 
 Çoban dedi:
 
@@ -9875,7 +9874,7 @@ Adıgözəl dedi:
 
 – Heç bir diləyim yoxdu, ancaq məni qardaşlığa götür. Mən də səninlə qoyun otararam və sənə yoldaşlıq edərəm.
 
-Alı çoban razı oldu. Hər gün Adıgözəl qəmli mahnılar oxuyar, çoban qardaşını kövrəldərdi. Onun niyə qəmli oxuduğunu soruşanda Adıgözəl bir bəhanə ilə sözü dəyişdi. Bunlar bir neçə vaxt dostluq, qardaşlıq edib, bir yerdə qoyun otarmaqda olsunlar, sizə kimdən deyim, Şəmi Cuhuddan. Adıgözəl suya düşən kimi, Şəmi Cuhud bir vay-qışqırıq saldı, gəmini saxlatdı, o qədər çağır-bağır elədi ki, lap guya ürəyi dayandı, öldü, ölümdən qayıtdı. Zanbağ xanımı onun yanına gətirdilər. Zanbağ xanım əhvalatı gözüylə gördüyü üçün hər şeyi yəqin eylədi. Amma Adıgözəlin suya düşməyini o öz gözləri ilə görməmişdi. Odur ki, qaldı Şəmi Cuhudun ixtiyarında. Bu əhvalatdan bir həftə keçmiş Şəmi Cuhudun fikri tamam dəyişdi. Zanbağ xanımla evlənmək fikrinə düşdü. Zanbağ xanım işin nə yerdə olduğunu başa düşdü. Şəmi Cuhuddan qırx gün möhlət istədi ki, Adıgözəlin qırxı çıxsın. Sonra hə, yox deyərəm. Sizə kimdən deyim, Nazlı xanımdan. Əhvalatı öyrənmək üçün o əvvəl sandıq düzəldən pinəçdən başladı. Nazlı xanım pinəçini tutdurub evinə gətirdi. Onu o qədər döydü ki, axırda o məsələni boynuna aldı. Əhvalatı olduğu kimi ona açdı. Nazlı xanımın adamları öyrəndilər ki, Şəmi Cuhud bir aya qayıdacaq. Bir gün xəbər oldu ki, Şəmi Cuhud gəlib. Özünə də bir qız alıb. Bu xəbəri eşidən Nazlı xanım bir gün Zanbağ xanımın yanına gəlib onunla həmsöhbət oldu. Zanbağ xanım başına gələn qəzavü-qədəri olduğu kimi Nazlı xanıma söylədi. O, danışdıqca Adıgözəlin adını çəkirdi və hər dönüb Nazlı xanımın üzünə baxanda onun rənginin payız havası kimi dəyişdiyini görürdü. Zanbağ xanım ondan bunun səbəbini smoruşanda, Nazlı xanım özünü o yerə qoymadan ona diqqətlə qulaq asırdı. O yerə iş gəldi ki, Nazlı xanım tab gətirə bilməyib, Adıgözəlin onun yarı olduğunu bütün təfsilatı ilə Zanbağ xanıma danışdı. Oydu ki, o gündən hər ikisi bacı kimi olub, gündə gəl-getləri olurdu. Bunlar burda qalmaq da, al xəbəri Adıgözəldən. Adıgözəllə çoban bir gün uca bir dağın başında qoyun otarırdılar. Adıgözəl gördü ki, bir şəhər görünür. Üzünü çobana tutub dedi:
+Alı çoban razı oldu. Hər gün Adıgözəl qəmli mahnılar oxuyar, çoban qardaşını kövrəldərdi. Onun niyə qəmli oxuduğunu soruşanda Adıgözəl bir bəhanə ilə sözü dəyişdi. Bunlar bir neçə vaxt dostluq, qardaşlıq edib, bir yerdə qoyun otarmaqda olsunlar, sizə kimdən deyim, Şəmi Cuhuddan. Adıgözəl suya düşən kimi, Şəmi Cuhud bir vay-qışqırıq saldı, gəmini saxlatdı, o qədər çağır-bağır elədi ki, lap guya ürəyi dayandı, öldü, ölümdən qayıtdı. Zanbağ xanımı onun yanına gətirdilər. Zanbağ xanım əhvalatı gözüylə gördüyü üçün hər şeyi yəqin eylədi. Amma Adıgözəlin suya düşməyini o öz gözləri ilə görməmişdi. Odur ki, qaldı Şəmi Cuhudun ixtiyarında. Bu əhvalatdan bir həftə keçmiş Şəmi Cuhudun fikri tamam dəyişdi. Zanbağ xanımla evlənmək fikrinə düşdü. Zanbağ xanım işin nə yerdə olduğunu başa düşdü. Şəmi Cuhuddan qırx gün möhlət istədi ki, Adıgözəlin qırxı çıxsın. Sonra hə, yox deyərəm. Sizə kimdən deyim, Nazlı xanımdan. Əhvalatı öyrənmək üçün o əvvəl sandıq düzəldən pinəçidən başladı. Nazlı xanım pinəçini tutdurub evinə gətirdi. Onu o qədər döydü ki, axırda o məsələni boynuna aldı. Əhvalatı olduğu kimi ona açdı. Nazlı xanımın adamları öyrəndilər ki, Şəmi Cuhud bir aya qayıdacaq. Bir gün xəbər oldu ki, Şəmi Cuhud gəlib. Özünə də bir qız alıb. Bu xəbəri eşidən Nazlı xanım bir gün Zanbağ xanımın yanına gəlib onunla həmsöhbət oldu. Zanbağ xanım başına gələn qəzavü-qədəri olduğu kimi Nazlı xanıma söylədi. O, danışdıqca Adıgözəlin adını çəkirdi və hər dönüb Nazlı xanımın üzünə baxanda onun rənginin payız havası kimi dəyişdiyini görürdü. Zanbağ xanım ondan bunun səbəbini soruşanda, Nazlı xanım özünü o yerə qoymadan ona diqqətlə qulaq asırdı. O yerə iş gəldi ki, Nazlı xanım tab gətirə bilməyib, Adıgözəlin onun yarı olduğunu bütün təfsilatı ilə Zanbağ xanıma danışdı. Oydu ki, o gündən hər ikisi bacı kimi olub, gündə gəl-getləri olurdu. Bunlar burda qalmaqda, al xəbəri Adıgözəldən. Adıgözəllə çoban bir gün uca bir dağın başında qoyun otarırdılar. Adıgözəl gördü ki, bir şəhər görünür. Üzünü çobana tutub dedi:
 
 – Qardaş, sinəmə üç bənd söz gəlib, gərək mənə cavab verəsən.
 
@@ -9903,7 +9902,6 @@ Adıgözəl:
 
 Cəsəddən çıxar canımız,
 Damarda vurmaz qanımız,
-
 Kimdi sizin soltanınız?
 O görünən nə şəhərdi?
 
@@ -9911,7 +9909,7 @@ Aldı Çoban:
 
 Cəsəddən çıxmıb canımız,
 Damardan vurur qanımız,
-Aslan şahdı soltanım ız,
+Aslan şahdı soltanımız,
 O görünən Yəmən şəhəri.
 
 @@ 330
@@ -9940,13 +9938,13 @@ Adıgözəl bir söz demədən, xahiş elədi ki, onu şəhərə gəzməyə gön
 
 Adıgözəl alıb qoyunları şəhərə yollandı. Sorağa-soraq gəlib sallaqxananı tapdı. Qəssab Nəsirlə görüşüb qoyunları ona verdi və dedi:
 
-Alı çoban dedi ki, haqq-hesabı özü bilir. Qəssab qoyunların haqqını verib onu yola salanda Şəmi Cuhud qəflətən bunları gördü və Adıgözəl ayrılıb gedən kimi özünü verdi qəssabın yanına və dedi:
+– Alı çoban dedi ki, haqq-hesabı özü bilir. Qəssab qoyunların haqqını verib onu yola salanda Şəmi Cuhud qəflətən bunları gördü və Adıgözəl ayrılıb gedən kimi özünü verdi qəssabın yanına və dedi:
 
 @@ 331
 
-– Qəssab, sənə istədiyin qədər qızıl verəcəyəm, hə mən oğlanı doğrayıb, ətin qoyun ətinə qatıb satarsan, yoxsa özündən küs.
+– Qəssab, sənə istədiyin qədər qızıl verəcəyəm, həmən oğlanı doğrayıb, ətin qoyun ətinə qatıb satarsan, yoxsa özündən küs.
 
-Qəssab qızıl adını eşidəndə, dabaq dəymiş öküz kimi başladı ağzından su axmağa və Şəmi Cu hudu arxayın etdi. Şəmi Cuhud aralanan kimi şagirdini tez oğlanın dalınca göndərdi və dedi ki, deynən ağam deyir bir məni görsün ona sözüm var. Çox keçmədi ki, şagird Adıgözəli tapıb qəssabın yanına qaytardı. Qəssab dedi:
+Qəssab qızıl adını eşidəndə, dabaq dəymiş öküz kimi başladı ağzından su axmağa və Şəmi Cuhudu arxayın etdi. Şəmi Cuhud aralanan kimi şagirdini tez oğlanın dalınca göndərdi və dedi ki, deynən ağam deyir bir məni görsün ona sözüm var. Çox keçmədi ki, şagird Adıgözəli tapıb qəssabın yanına qaytardı. Qəssab dedi:
 
 – Ay oğlan, yadımdan çıxmışdı, səhər saat birə-ikiyə mənə on beş kök heyvan gətir. Mənə vacib lazımdı, gözləyəcəyəm.
 
@@ -9956,7 +9954,7 @@ Qəssab bunu dedi və onlar ayrıldılar. Adıgözəl oradan ayrılan kimi özü
 
 – Dərviş baba, mənim evimdən çoxlu pulum oğurlanıb. Bir mənimçün o kitaba bax.
 
-Adıgözəl kitadını bir az varaqlayıb deyirdi:
+Adıgözəl kitabını bir az varaqlayıb deyirdi:
 
 – Uzaqbaşı on günə pulun yeri çıxar. Biri deyirdi, «Ağa dərviş, mənim malımı tövlədən aparıblar, bir mənimçün də bax». Bu minvalla Şəmi Cuhudun lap qapısının ağzında yenə bir ağız səsləndi:
 
@@ -9964,13 +9962,13 @@ Adıgözəl kitadını bir az varaqlayıb deyirdi:
 
 Ağzın qapıdan içəri tutub yenə də səsləndi:
 
-– Ay adamı tiən, ay adamı suya düşən, mən dərvişəm, baxıcıyam, buyurun, bax dırın.
+– Ay adamı itən, ay adamı suya düşən, mən dərvişəm, baxıcıyam, buyurun, baxdırın.
 
 Bu səs Zanbağ xanımın qulağına yetişdi. Bu dəmdə Nazlı xanım da onunla həmsöhbət idi. Zanbağ xanım dedi:
 
 @@ 332
 
-– Nazlı xanım, o kimdi, görək, nə deyir, bir obaxıcını bura səslə görək nə deyir.
+– Nazlı xanım, o kimdi, görək, nə deyir, bir o baxıcını bura səslə görək nə deyir.
 
 Nazlı xanım qapıya çıxıb dərvişi səslədi:
 
@@ -10023,7 +10021,7 @@ Bir xəbər ver Adıgözəldən.
 Adıgözəl bir az da özünü məğrur saxlayıb dedi:
 
 Şəhərinizin adı Yəmən,
-Şeyda bülbüllər,yasəmən,
+Şeyda bülbüllər, yasəmən,
 Əgər versəz də yüz tümən,
 Yox xəbərim Adıgözəldən.
 
@@ -10033,7 +10031,9 @@ Zanbaq xanım dedi:
 
 Adıgözəl dedi:
 
-– Xanımlar, xəbər verməyinə verərəm, ancaq onun xərci ağırdı. Aldı Zanbaq xanım ağlaya-ağlaya. Zanbaq xanım:
+– Xanımlar, xəbər verməyinə verərəm, ancaq onun xərci ağırdı. Aldı Zanbaq xanım ağlaya-ağlaya.
+
+Zanbaq xanım:
 
 Mən ağlaram zarı-zarı,
 Rəhmin gəlsin mənə barı,
@@ -10063,7 +10063,9 @@ Elə də oldu, ətlik heyvanları gətirib qəssaba verdi. Qəssab dedi:
 
 – Oğlan, bu gün köməyimiz yoxdu, keç o şagirdə kömək elə.
 
-– Adıgözəl qoyunları sallaqxanaya Qəssab şagirdini çağırıb dedi: salanda onun əl-qolunun bağla yıx yerə. Onu kəsib ətini ətlərə qatmaq lazımdır. Adıgözəlin xəbərdən xəbəri yox, bir də onu gördü ki, iki tərəfdən onu necə götürdülər və haçan əl-qolu bağlandığını özü də bilmədi. Qəssab tez-tez bıçağı sovlamağa başladı. Bu məqamda qapı döyüldü. Qəssab özünü qapıya verdi. gördü ki, şahdan əmr gəldi ki, əlində suda içirsənsə onu yerə qoy tez gəl. Qəssab dönüb şagirdə dedi:
+Qəssab şagirdini çağırıb dedi:
+
+– Adıgözəl qoyunları sallaqxanaya salanda onun əl-qolunun bağla yıx yerə. Onu kəsib ətini ətlərə qatmaq lazımdır. Adıgözəlin xəbərdən xəbəri yox, bir də onu gördü ki, iki tərəfdən onu necə götürdülər və haçan əl-qolu bağlandığını özü də bilmədi. Qəssab tez-tez bıçağı sovlamağa başladı. Bu məqamda qapı döyüldü. Qəssab özünü qapıya verdi. Gördü ki, şahdan əmr gəldi ki, əlində su da içirsənsə onu yerə qoy tez gəl. Qəssab dönüb şagirdə dedi:
 
 – Mən getdim, sən işində ol, başın kəs, ətin qat ətlərə. Hər tərəziyə bircə tikə atsan kifayətdi.
 
@@ -10077,7 +10079,7 @@ Qəssab getməkdə, şagird bıçağını götürüb, Adıgözələ tərəf gəl
 
 Adıgözəl dedi:
 
-– Oğlan, düz deyirsən, amma sən mənim dərdimi bilsən, sən də ağlarsan. Gəl sən məni kəsmə, anam dən mənə yadigar qalan bir qızıl alma var, əlini salcibindən, götür, sonra da məni öldürmə, xeyir taparsan.
+– Oğlan, düz deyirsən, amma sən mənim dərdimi bilsən, sən də ağlarsan. Gəl sən məni kəsmə, anamdan mənə yadigar qalan bir qızıl alma var, əlini sal cibimdən, götür, sonra da məni öldürmə, xeyir taparsan.
 
 Şagird dedi:
 
@@ -10085,7 +10087,7 @@ Adıgözəl dedi:
 
 Adıgözəl dedi:
 
-– Sən uzaqbaşı beş gün orda-burda gizlən, ələ düşmə, ondan sonra böyük dövlət səhibi olarsan.
+– Sən uzaqbaşı beş gün orda-burda gizlən, ələ düşmə, ondan sonra böyük dövlət sahibi olarsan.
 
 Şagird belə baxdı gördü belə oğul ölməkdənsə, özüm ölsəm yaxşıdır – deyib oğlanın əl-qolunu açdı və dedi:
 
@@ -10113,9 +10115,7 @@ Səhəri Alı çoban sürünü başqa çobana tapşırıb, Adıgözəllə bərab
 
 Adıgözəl dedi:
 
-– Qardaş, sən bu qapıda məni gözləyərsən, ta mən gəlincə.
-
-Amma içəri kimi olur-olsun buraxmırsan. Səndən xahişim ancaq budur, vəssalam.
+– Qardaş, sən bu qapıda məni gözləyərsən, ta mən gəlincə. Amma içəri kimi olur-olsun buraxmırsan. Səndən xahişim ancaq budur, vəssalam.
 
 Alı çoban dedi:
 
@@ -10127,9 +10127,7 @@ Adıgözəl dedi:
 
 Adıgözəl Şəmi Cuhudun evinə gəlib Zanbağ xanımla görüşüb, Nazlı xanımı bura gəlməyini xahiş etdi. Nazlı xanım çoxdan burada idi. Adıgözəl başına gələn qəzavü qədəri danışdı. Zanbağ xanım dedi:
 
-– Adıgözəl, Şəminin gələn vaxıdı, dur get. Gəlib səni burda görsə, necə olur olsun səni öldürtdürər. Mən ondan qırx gün vaxt almışam ki, ona getməyə. O vaxta hələ beş gün var.
-
-Onacan da ya dəvə ölər, ya dəvəçi, mən ona gedən deyiləm.
+– Adıgözəl, Şəminin gələn vaxıdı, dur get. Gəlib səni burda görsə, necə olur olsun səni öldürtdürər. Mən ondan qırx gün vaxt almışam ki, ona getməyə. O vaxta hələ beş gün var. Onacan da ya dəvə ölər, ya dəvəçi, mən ona gedən deyiləm.
 
 Adıgözəl dedi:
 
@@ -10143,7 +10141,7 @@ Onlar yenə söz-söhbətdə olsunlar, al xəbəri Şəmi Cuhuddan.
 
 Çoban əhəmiyyət vermədi. Şəmi bir az da həyəcanla:
 
-– Əyə, kimsən, dur bu qapının ağzından
+– Əyə, kimsən, dur bu qapının ağzından.
 
 Alı çoban ona tərs-tərs baxıb, dedi:
 
@@ -10153,11 +10151,11 @@ Alı çoban ona tərs-tərs baxıb, dedi:
 
 Şəmi Cuhud lap hirslənib dedi:
 
-– A kişi, bura mənim evim-eşiyim di, məni öz evimə qoymayacaqsan?
+– A kişi, bura mənim evim-eşiyimdi, məni öz evimə qoymayacaqsan?
 
 Alı çoban dedi:
 
-– Niyə qoymuram, evini əlindən alan yoxdur ki, orada adam var, qoy o adam çıxsın gəlsin, sonra get, o evin, oda sən.
+– Niyə qoymuram, evini əlindən alan yoxdur ki, orada adam var, qoy o adam çıxsın gəlsin, sonra get, o evin, o da sən.
 
 Şəmi Cuhud dedi:
 
@@ -10171,7 +10169,7 @@ Alı çoban dedi:
 
 Çoban dedi:
 
-– Bilmirəm, gələr,özündən xəbər alarsan.
+– Bilmirəm, gələr, özündən xəbər alarsan.
 
 Bunu eşidən Şəmi Cuhud hay vurub, birbaşa şahın taxtı-tacına üz qoydu. Onu hami tanıyırdı. Şaha xəbər verdilər ki, Şəmi Cuhud sənin yanına gəlmək istəyir. Şah dedi:
 
@@ -10181,13 +10179,13 @@ Bunu eşidən Şəmi Cuhud hay vurub, birbaşa şahın taxtı-tacına üz qoydu.
 
 – Şah sağ olsun, günün günortaçağı qapıda bir nəfər durub məni öz evinə buraxmır, səbəbini soruşuram, deyir, «qardaşım evdən çıxmamış səni içəri buraxan deyiləm». Şah sağ olsun, gündüzün günorta çağı da talan olar? Amanın günüdür, şah, mənə bir çarə.
 
-Şah vəziri çağırıb əmr etdı ki, bir neçə yasovul göndərsin, Şəmi Cuhudun evinə girənləri onun hüzuruna gətirsinlər. Vəzir bir neçə yasovul göndərdi ki, gendin Şəmi Cuhudun evinə girənləri qolları bağlı götürüb gətirin.
+Şah vəziri çağırıb əmr etdi ki, bir neçə yasovul göndərsin, Şəmi Cuhudun evinə girənləri onun hüzuruna gətirsinlər. Vəzir bir neçə yasovul göndərdi ki, gendin Şəmi Cuhudun evinə girənləri qolları bağlı götürüb gətirin.
 
 Yasovullar Şəmi Cuhudla bərabər gələndə, Alı çoban gördü ki, bunlar yaraq-yasaqlıdır, tez özün ələ aldı. Sapandının bağlarını açıb, verib özünü bir topa daşlığa və durub səsləndi:
 
 – Ey gələnlər, gəlməyin, hələ qardaşım çıxmayıb!
 
-Bunlar istədilər ki, hücum etsinlər. Alı çoban əl atıb, sapandına bir-iki daş qoyub bunların başının üstündən elə vıyıldatdı ki, yasovullar bilmədilər başlarını hara soxsun və qaçıb şaha xəbər verdilər ki, şah sağ olsun, bu xına, o xınadan deyil. Kişi özünü verib bir topa daşlığa, bir orduda getsə xeyri yoxdu, -»qardaşım evdən çıxmayınca, bu evə heç kəsi qoymaram!»
+Bunlar istədilər ki, hücum etsinlər. Alı çoban əl atıb, sapandına bir-iki daş qoyub bunların başının üstündən elə vıyıldatdı ki, yasovullar bilmədilər başlarını hara soxsun və qaçıb şaha xəbər verdilər ki, şah sağ olsun, bu xına, o xınadan deyil. Kişi özünü verib bir topa daşlığa, bir ordu da getsə xeyri yoxdu, – «qardaşım evdən çıxmayınca, bu evə heç kəsi qoymaram!»
 
 @@ 338
 
@@ -10199,11 +10197,11 @@ Aslan şah dedi:
 
 Vəzir dedi:
 
-– Şah sağ olsun, səbrdən salamat çıxar. Gəl bu səfər başqa cür yol ilə onlara müraciət edən, görək nə olar.
+– Şah sağ olsun, səbrdən salamat çıxar. Gəl bu səfər başqa cür yol ilə onlara müraciət edək, görək nə olar.
 
 Şah razı oldu və bir namə yazdı: «Alı çoban qardaşını götürüb mənim huzuruma gəlməyini xahiş edirəm».
 
-Qasid çağırıb məktubu verdilər ki, apar Alı ço hana ver.
+Qasid çağırıb məktubu verdilər ki, apar Alı çobana ver.
 
 Qasid məktubu götürüb yola düşdü. Amma Şəmi Cuhud bu səfər özü getmədi. Qasid çobana yaxınlaşanda o, dedi:
 
@@ -10225,7 +10223,7 @@ Adıgözəl dedi:
 
 Çoban dedi:
 
-– Qardaş, bu çomaqla, bu sapadı boş-boşuna gəzdirmirəm. Mənim şahdan-zaddan qorxum yoxdu. İndi nə deyirsən?
+– Qardaş, bu çomaqla, bu sapandı boş-boşuna gəzdirmirəm. Mənim şahdan-zaddan qorxum yoxdu. İndi nə deyirsən?
 
 Adıgözəl dedi:
 
@@ -10241,7 +10239,7 @@ Adıgözəl dedi:
 
 Alı çoban razı oldu və dedi:
 
-– Qardaş, orada səni incitsələr, ayağını bircə dəfə döşəməyə vur, bir taqqıltı eşidim, o saat yanındayam. Nə badə ürəyinə qorxu salasan. Boş yerə bu sapandla bu çomağı saxlamıram ki. Bu taxtatuxtanın haman sındırıb tökərəm.
+– Qardaş, orada səni incitsələr, ayağını bircə dəfə döşəməyə vur, bir taqqıltı eşidim, o saat yanındayam. Nə badə ürəyinə qorxu salasan. Boş yerə bu sapandla bu çomağı saxlamıram ki. Bu taxta-tuxtanın haman sındırıb tökərəm.
 
 Adıgözəl çobana baxıb bir köks ötürdü və ürəyindən keçdi, «Bütün insanlar kaş sənin kimi etibarlı olaydı». Adıgözəli şahın qulluğuna apardılar.
 
@@ -10253,7 +10251,7 @@ Aslan şah oğlanın ağlamağını görüb dedi:
 
 Aslan şah danışdıqca elə bil Adıgözəlin yarasını soyurdular və nəhayət, Aslan şah dedi:
 
-– Oğlan, sənin gözlərin mənim itkin qardaşımın gözlərinə oxşayır. And olsun onun itgin canına ki,sənə rəhm eylərəm, düzünü de.
+– Oğlan, sənin gözlərin mənim itkin qardaşımın gözlərinə oxşayır. And olsun onun itgin canına ki, sənə rəhm eylərəm, düzünü de.
 
 Adıgözəl baxdı ki, Aslan şah onu tamamilə tanımayır. Adıgözəl dedi:
 
@@ -10272,7 +10270,7 @@ Aldı Adıgözəl görək nə dedi:
 Atamız yoruldu qaldıq piyadə,
 Ədalətli şahım, eşit ərzimi.
 
-Gözlədim, gəlmədim gün gəldi batdı,
+Gözlədim, gəlmədin gün gəldi batdı,
 Tamam inni-cinni çəkildi, yatdı,
 Tülütayır mənə atalıq etdi
 Ədalətli şahım, eşit ərzimi.
@@ -10283,34 +10281,34 @@ Adıgözəl belə baxdı ki, şah ondan betər ağlayır. Sual etdi:
 
 Aslan dedi:
 
-– Yarımın qaysağını soydun. Biz də iki qardaş idik.
+– Yaramın qaysağını soydun. Biz də iki qardaş idik.
 
-Vətəndən sürgün olunanda atamız bizə bir at vermişdir, oda yoruldu piyada qaldıq. Sonra mən qardaşımı itirdim. O gündən gözüm yolda, qulağım səsdədi ki; kaş onun bir sorağın, alaydım.
+Vətəndən sürgün olunanda atamız bizə bir at vermişdir, o da yoruldu piyada qaldıq. Sonra mən qardaşımı itirdim. O gündən gözüm yolda, qulağım səsdədi ki; kaş onun bir sorağın, alaydım.
 
 Adıgözəl dəsmalıyla gözünü silə-silə dedi:
 
 – Şah, gerisinə qulaq as.
 
-Bir halaçı ilə halva satdım,
-Bir Qul oluban Şəmi Cu huda satıldım,
-Sandıqlarda dəvələrə ç atıldım,
-Ədalətli şahım eşit ərzimi.
+Bir halvaçı ilə halva satdım,
+Bir Qul oluban Şəmi Cuhuda satıldım,
+Sandıqlarda dəvələrə çatıldım,
+Ədalətli şahım, eşit ərzimi.
 
-Bizim nən gəlirdi qırx nəfər atlı,
+Bizimnən gəlirdi qırx nəfər atlı,
 Rüşvət verdiribən geri qaytartdı.
-Bosman başı məni dərya atdı,
+Bosman başı məni dəryaya atdı,
 Ədalətli şahım, eşit ərzimi.
 
 @@ 341
 
 Mahi balıq məni çəkdi dahana,
-Götürib ən qusdu çöl- biyabana.
+Götürübən qusdu çöl-biyabana.
 Rast gəldim bir insaflı çobana,
-Ədalətli şahım eşit, ərzimi.
+Ədalətli şahım, eşit ərzimi.
 
 Adıgözəl burada deyib danışmaqda al Alı çobandan.
 
-Alı çoban çox darıxdı, çöl– bayır havası hara, bu bürkülü, cansıxıcı otaq hara. Çoban torbasını açıb bir popiros eşdi və çaxmaq - qovunu işə salıb papirosunu odladı. Xidmətçi gəlib dedi:
+Alı çoban çox darıxdı, çöl-bayır havası hara, bu bürkülü, cansıxıcı otaq hara. Çoban torbasını açıb bir popiros eşdi və çaxmaq-qovunu işə salıb papirosunu odladı. Xidmətçi gəlib dedi:
 
 – Ay kişi, bu necə papirosdur, axı bu şah otağıdı, tüstü aləmi götürdü, belə olmaz.
 
@@ -10326,9 +10324,9 @@ Keşikçi dedi:
 
 Çoban gülə-gülə dedi:
 
-– Hə, eşitməmisən ki, belə zılx ın belə də qazanı olar?
+– Hə, eşitməmisən ki, belə zılxın belə də qazanı olar?
 
-Çoban gözləməkdə, gürək Adıgözəl sözünə necə davam edirdi.
+Çoban gözləməkdə, görək Adıgözəl sözünə necə davam edirdi.
 
 Aldı Adıgözəl:
 
@@ -10337,7 +10335,7 @@ Gələndən, gedəndən xəbər tutardım,
 Qızıl alma verib başım qutardım,
 Ədalətli şahım, eşit ərzimi.
 
-Qəssab Həsir əl-ayağım bağladı,
+Qəssab Nəsir əl-ayağım bağladı,
 Şagird gəlib bıçağını sovladı,
 Şahdan fərman gəldi, əlin saxladı,
 Ədalətli şahım, eşit ərzimi.
@@ -10349,9 +10347,9 @@ Payız olcaq bağlar tökər xəzəli,
 Günahkarsa gəl öldür Adıgözəli,
 Ədalətli şahım, eşit ərzimi.
 
-Adıgözəl adını eşidən Aslan şah ürəyi qəşş edib tacı-taxtından tappıltıyla dəydi yerə. Tappıltını eşidən Alı çoban yəqin etdi ki, qardaşı ona işarə etdi, ta bayaq keşikçini bir yana eləyib, qalxdı yuxarı mərtəbəyə, şahın uzandığını gürüb, Adıgözələ dedi:
+Adıgözəl adını eşidən Aslan şah ürəyi qəşş edib tacı-taxtından tappıltıyla dəydi yerə. Tappıltını eşidən Alı çoban yəqin etdi ki, qardaşı ona işarə etdi, ta bayaq keşikçini bir yana eləyib, qalxdı yuxarı mərtəbəyə, şahın uzandığını görüb, Adıgözələ dedi:
 
-– Qardaş, qorxma, yaxşı eləmisən. Qoy qolan canını da mən alım, soyaq paltarını sən geyin, ol taxtı-tacın yiyəsi.
+– Qardaş, qorxma, yaxşı eləmisən. Qoy qalan canını da mən alım, soyaq paltarını sən geyin, ol taxtı-tacın yiyəsi.
 
 Bunu deyib çoban şaha şığıyanda Adıgözəl dedi:
 
@@ -10363,7 +10361,7 @@ Alı çoban dedi:
 
 Adıgözəl ani təbəssümlə Alı çobana baxıb, köks ötürdü.
 
-Birdən Aslan şah yerindən durdu və hər ikisi bir-biriylə elə sarm aşdı ki, gəl görəsən. Alı çoban bunların bir-biriylə bu qədər görüşüb, öpüşüb, ağlamalarından xəbəri yox idi. Adıgözəl Alı çobanı başa saldı ki, bu mənim qardaşım Aslan şahdı. Alı çoban məsələnin nə yerdə olduğunu görüb, sakit oldu və bir papiros çəkməsinə ıcazə istədi. Aslan şah ona minnətdarlıqla icazə verdi. Çoban isə elə papiros bükdü ki, tüstüsündən göz-gözü görmədi və dönüb şaha dedi:
+Birdən Aslan şah yerindən durdu və hər ikisi bir-biriylə elə sarmaşdı ki, gəl görəsən. Alı çoban bunların bir-biriylə bu qədər görüşüb, öpüşüb, ağlamalarından xəbəri yox idi. Adıgözəl Alı çobanı başa saldı ki, bu mənim qardaşım Aslan şahdı. Alı çoban məsələnin nə yerdə olduğunu görüb, sakit oldu və bir papiros çəkməsinə icazə istədi. Aslan şah ona minnətdarlıqla icazə verdi. Çoban isə elə papiros bükdü ki, tüstüsündən göz-gözü görmədi və dönüb şaha dedi:
 
 – Şah, ağrın alım, o papirosu çəkməyə nə var, oğul istəyirəm bu papirosu çəkə. Bir qədər gülüşmə getdi və Adıgözəl dedi:
 
@@ -10371,11 +10369,11 @@ Birdən Aslan şah yerindən durdu və hər ikisi bir-biriylə elə sarm aşdı 
 
 – Qardaş, gecikmək olmaz, bizi çox işlər gözləyir. Sən əmr ver, hələ ki, heç kəs məsələdən xəbər tutmayıb, birinci Tülütayır arvadıyla, sora halvaçı, sora bosmanbaşı, Şəmi Cuhud, qəssab Nəsir, bir də şagirdi bu meydana yığılsın. Burada mənim başıma gələn əhvalatı xalqa ərz edim. Xalq onlar barədə nə qərara gəlsə, o qərarı yerinə yetirməyi xahiş edirəm.
 
-Elə də oldu. Bir neçə saat ərzində bütün o, Adıgözəl deyən şəxslər hamı burda hazır oldu. Şah meydan açdı, məclis qurdu və Adıgözələ söz verdi. Adıgözəl sözə başlayanda Alı çoban tutun torbasına əl atdı ki, birin eşsin, Adıgözəl gülə-gülə dedi:
+Elə də oldu. Bir neçə saat ərzində bütün o, Adıgözəl deyən şəxslər hamı burda hazır oldu. Şah meydan açdı, məclis qurdu və Adıgözələ söz verdi. Adıgözəl sözə başlayanda Alı çoban tütün torbasına əl atdı ki, birin eşsin, Adıgözəl gülə-gülə dedi:
 
 – Qardaş, sən işində ol, həm də fikirin məndə olsun.
 
-Adıgözəl başını gələn əhvalatı yığışan xalqa yerbəyer danışdı və sonra dedi:
+Adıgözəl başına gələn əhvalatı yığışan xalqa yerbəyer danışdı və sonra dedi:
 
 – İndi Tülütayır bir yana, arvadı bir yana çıxsın. Elə də oldu. Bosman, qəssab Nəsir, Şəmi Cuhud bir tərəfə çəkilsin!
 
@@ -10385,6 +10383,10 @@ Adıgözəl olduğu kimi ərz edib, xalqa müraciət etdi və dedi:
 
 – Mənim qardaşım yox, xalq bunlar haqqında nə qərara gəlir, qoy desinlər.
 
-El, camaat Yetər xanımın, halvaçının, bosmanın, Şəmi Cuhudun və qəssabın ağır cinayətə cəlb olunmasını xahiş etdilər. Tülütayıra, çobana, şagirdə öz minnətdar lıqların bildirdilər. Alı çoban söz alıb bir xahiş etdi ki, o şəxslərin taleyin mənə tapşırsınlar. Elə də oldu. Alıçoban o beş nəfəri salıb çomağın döşünə şəhərdən çıxarıb, bir dağın başına, onları bircə-bircə sapanda qoyub sıldırımlı qayalardan dərələrdə atdı. Bu dünyanın eyşi-işrətindən, kefi-ləzzətindən birdəfəlik məhrum edib göndərdi cəhənnəmə.
+El, camaat Yetər xanımın, halvaçının, bosmanın, Şəmi Cuhudun və qəssabın ağır cinayətə cəlb olunmasını xahiş etdilər. Tülütayıra, çobana, şagirdə öz minnətdarlıqların bildirdilər. Alı çoban söz alıb bir xahiş etdi ki, o şəxslərin taleyin mənə tapşırsınlar. Elə də oldu. Alı çoban o beş nəfəri salıb çomağın döşünə şəhərdən çıxarıb, bir dağın başına, onları bircə-bircə sapanda qoyub sıldırımlı qayalardan dərələrə atdı. Bu dünyanın eyşi-işrətindən, kefi-ləzzətindən birdəfəlik məhrum edib göndərdi cəhənnəmə.
 
-Aslan şah məsələni tamam aydın biləndən sonra, Nazlı xanımı Adı gözələ, Zanbağ xanımı da özü üçün el adəti ilə alıb, hərəsi üçün yeddi gün, yeddi gecə toy çaldırıb, şənlik elədilər. Sonra xalqın razı lığı ilə Tülütayırı öz yerində şah tikdi, şagirdi ona xəzinədar verdi. Alı çoban isə ona sərkərdə verib, özləri isə Yəməndən çıxıb min təm taraq ilə
+Aslan şah məsələni tamam aydın biləndən sonra, Nazlı xanımı Adıgözələ, Zanbağ xanımı da özü üçün el adəti ilə alıb, hərəsi üçün yeddi gün, yeddi gecə toy çaldırıb, şənlik elədilər. Sonra xalqın razılığı ilə Tülütayırı öz yerində şah tikdi, şagirdi ona xəzinədar verdi. Alı çoban isə ona sərkərdə verib, özləri isə Yəməndən çıxıb min təmtaraq ilə atalarının vilayətinə – öz vətənlərinə qayıtdılar.
+
+Oğlanlarının sağ-salamat gəlməsini eşidən ata hər iki övladını qucaqlayıb, üzlərindən, gözlərindən öpdü. Kişinin sevincindən və Allah-taalanın rəhmindən gözləri işığa gəldi. Burada da bir neçə gün, neçə gecə toy şənliyi başlandı. El, camaat elə bir şənlik etdi ki, elə bil, yer də, göy də bu günlərdə sevinc içində idi.
+
+Onlar mətləb-muradlarına yetişdilər. Allah-taala sizi də xoşbəxt eləsin, hər arzu-muradınıza yetirsin və gələn qadadan-bəladan uzaq etsin, hifz eləsin.
