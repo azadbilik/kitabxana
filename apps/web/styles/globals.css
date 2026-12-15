@@ -133,6 +133,7 @@ main:focus { outline: none; }
   overflow: hidden;
   clip:     rect(0 0 0 0);
   white-space: nowrap;
+  font-family: sans-serif; /* never seen: no font file should load for it ("Язык" brought the Cyrillic one to every page) */
 }
 
 /* Programmatic focus targets: the title after navigating, the text after skipping */

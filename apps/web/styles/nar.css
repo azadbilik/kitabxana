@@ -40,7 +40,7 @@
   --font-serif:  'Literata Core', var(--f-literata), Georgia, serif;
   --font-body:   'Literata Core', var(--f-literata), Georgia, serif;
   --font-ui:     'Inter Core', var(--f-inter), 'Helvetica Neue', Arial, sans-serif;
-  --font-arabic: var(--f-naskh), 'Geeza Pro', 'Noto Naskh Arabic', serif;
+  --font-arabic: 'Naskh Core', var(--f-naskh), 'Geeza Pro', 'Noto Naskh Arabic', serif;
 
   --radius:      12px;
   --radius-lg:   16px;
