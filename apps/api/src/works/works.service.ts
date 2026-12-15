@@ -153,7 +153,9 @@ export class WorksService implements OnApplicationShutdown {
         FROM (VALUES ${Prisma.join(batch.map(([id, n]) => Prisma.sql`(${id}, ${n}::int)`))}) AS v(id, n)
         WHERE w.id = v.id`;
     } catch (err) {
-      console.warn(`View counts not saved: ${(err as Error).message}`);
+      // Counted again with the next batch (the works may be locked by a content sync)
+      for (const [id, n] of batch) this.views.set(id, (this.views.get(id) ?? 0) + n);
+      console.warn(`View counts not saved yet: ${(err as Error).message}`);
     }
   }
 

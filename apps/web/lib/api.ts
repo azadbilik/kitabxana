@@ -61,6 +61,26 @@ interface FetchOptions extends RequestInit {
   token?: string;
 }
 
+const RETRY_AFTER_MS = [100, 400, 1500];
+
+/**
+ * A page's read from the API, tried again when the connection fails: a deploy swaps the
+ * API's container, and a kept connection may be closed just as a request goes down it. An
+ * answer, whatever its status, is final. Only on the server, and only reads.
+ */
+async function fetchAgain(url: string, init: RequestInit): Promise<Response> {
+  const retry = typeof window === 'undefined' && (init.method ?? 'GET') === 'GET';
+  for (let i = 0; ; i++) {
+    try {
+      // A signal makes React ask again: without one it hands back the render's first, failed, answer
+      return await fetch(url, i ? { ...init, signal: init.signal ?? new AbortController().signal } : init);
+    } catch (err) {
+      if (!retry || init.signal?.aborted || i >= RETRY_AFTER_MS.length) throw err;
+      await new Promise((r) => setTimeout(r, RETRY_AFTER_MS[i]));
+    }
+  }
+}
+
 async function fetcher<T>(path: string, options: FetchOptions = {}): Promise<T> {
   const { token, ...init } = options;
 
@@ -70,7 +90,7 @@ async function fetcher<T>(path: string, options: FetchOptions = {}): Promise<T> 
     ...init.headers,
   };
 
-  const res = await fetch(`${API_URL}${path}`, { ...init, headers });
+  const res = await fetchAgain(`${API_URL}${path}`, { ...init, headers });
 
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));

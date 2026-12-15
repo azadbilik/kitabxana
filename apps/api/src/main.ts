@@ -58,6 +58,13 @@ async function bootstrap() {
 
   const port = config.get('PORT', 4000);
   await app.listen(port);
+  // Longer than Caddy (2 min) and the web app keep an idle connection: with Node's 5 s they
+  // would now and then send a request down one this side had just closed
+  const server = app.getHttpServer();
+  server.keepAliveTimeout = 130_000;
+  // Stopping closes the connections idle at that moment; the ones busy then are closed here as
+  // they finish, or they would hold the old container open until Docker kills it
+  process.once('SIGTERM', () => setInterval(() => server.closeIdleConnections(), 200).unref());
   console.log(`Kitabxana.az API running on http://localhost:${port}`);
 }
 bootstrap();

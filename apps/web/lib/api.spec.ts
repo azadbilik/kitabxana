@@ -62,3 +62,41 @@ describe('answers shared between readers', () => {
     await expect(api.getTag('ana')).rejects.toMatchObject({ status: 404 });
   });
 });
+
+describe('a read whose connection fails', () => {
+  let fetched: ReturnType<typeof vi.fn>;
+  let api: typeof import('./api').api;
+
+  beforeEach(async () => {
+    vi.useFakeTimers();
+    vi.resetModules();
+    fetched = vi.fn();
+    vi.stubGlobal('fetch', fetched);
+    api = (await import('./api')).api;
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  it('is tried again, and the page never knows', async () => {
+    fetched.mockRejectedValueOnce(new TypeError('fetch failed')).mockRejectedValueOnce(new TypeError('fetch failed'));
+    fetched.mockResolvedValueOnce(answer({ slug: 'vurgun' }));
+    const got = api.getAuthor('vurgun');
+    await vi.advanceTimersByTimeAsync(600);
+    expect(await got).toEqual({ slug: 'vurgun' });
+    expect(fetched).toHaveBeenCalledTimes(3);
+  });
+
+  it('fails after the last try, and an error answer is not tried again', async () => {
+    fetched.mockRejectedValue(new TypeError('fetch failed'));
+    const failed = expect(api.getAuthor('vurgun')).rejects.toThrow('fetch failed');
+    await vi.advanceTimersByTimeAsync(3000);
+    await failed;
+    expect(fetched).toHaveBeenCalledTimes(4);
+
+    fetched.mockReset().mockResolvedValue(answer({ message: 'no' }, 500));
+    await expect(api.getAuthor('vurgun')).rejects.toThrow('no');
+    expect(fetched).toHaveBeenCalledTimes(1);
+  });
+});

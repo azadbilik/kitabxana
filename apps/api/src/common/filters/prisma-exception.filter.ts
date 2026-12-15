@@ -2,12 +2,18 @@ import { ArgumentsHost, Catch, ExceptionFilter, HttpStatus, Logger } from '@nest
 import { Prisma } from '@prisma/client';
 import type { Response } from 'express';
 
-type PrismaError = Prisma.PrismaClientKnownRequestError | Prisma.PrismaClientValidationError;
+type PrismaError =
+  | Prisma.PrismaClientKnownRequestError
+  | Prisma.PrismaClientValidationError
+  | Prisma.PrismaClientUnknownRequestError;
 
 /** HTTP status and message for a Prisma error; null for ones that are a real server fault */
 export function prismaErrorResponse(e: PrismaError): { status: number; message: string } | null {
   // Input Prisma refuses before it reaches the database: an unknown enum value, a wrong type
   if (e instanceof Prisma.PrismaClientValidationError) return { status: HttpStatus.BAD_REQUEST, message: 'Invalid value' };
+  // The row is locked by a content sync (see PrismaService): worth another try in a moment
+  if (e.message.includes('lock timeout')) return { status: HttpStatus.SERVICE_UNAVAILABLE, message: 'Busy, try again shortly' };
+  if (e instanceof Prisma.PrismaClientUnknownRequestError) return null;
   switch (e.code) {
     case 'P2002':
       return { status: HttpStatus.CONFLICT, message: 'Already exists' };
@@ -27,7 +33,7 @@ export function prismaErrorResponse(e: PrismaError): { status: number; message: 
 }
 
 /** Prisma errors as HTTP answers instead of a blanket 500; database detail stays in the log */
-@Catch(Prisma.PrismaClientKnownRequestError, Prisma.PrismaClientValidationError)
+@Catch(Prisma.PrismaClientKnownRequestError, Prisma.PrismaClientValidationError, Prisma.PrismaClientUnknownRequestError)
 export class PrismaExceptionFilter implements ExceptionFilter {
   private readonly log = new Logger('Prisma');
 
