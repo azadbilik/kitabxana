@@ -1,9 +1,9 @@
 {
   "site": {
     "name": "Kitabxana.az",
-    "title": "Kitabxana.az — Azərbaycan mədəniyyəti",
+    "title": "Kitabxana.az — Azərbaycan ədəbiyyatı: şeirlər, romanlar, hekayələr",
     "tagline": "◆  Şairlər  ·  Yazıçılar  ·  Filosoflar  ·  Əsərlər  ·  Tərcümələr  ◆",
-    "description": "Azərbaycan ədəbiyyatı, fəlsəfəsi və mədəniyyəti",
+    "description": "Azərbaycan ədəbiyyatının onlayn kitabxanası: klassik və müasir müəlliflərin şeirləri, hekayələri, romanları və pyesləri, tərcümələri ilə. Pulsuz oxuyun.",
     "partOf": "<link>Azad Bilik</link> layihəsi"
   },
   "home": {
@@ -64,6 +64,7 @@
     "accessibility": "Əlçatanlıq"
   },
   "authors": {
+    "meta_title": "{works, select, poems {{name} — şeirləri{bio, select, yes { və həyatı} other {}}} works {{name} — əsərləri{bio, select, yes { və həyatı} other {}}} other {{name}}}",
     "title": "Müəlliflər",
     "featured": "Həftənin müəllifi",
     "works_count": "{count} əsər",
@@ -211,6 +212,28 @@
     "mb": "{n} MB"
   },
   "tags": {
+    "meta_title": {
+      "eshq": "Sevgi və eşq şeirləri",
+      "ilahi-eshq": "İlahi eşq şeirləri",
+      "hicran": "Ayrılıq və hicran şeirləri",
+      "tebiet": "Təbiət və bahar şeirləri",
+      "olum": "Ölüm haqqında şeirlər",
+      "hikmet": "Hikmətli və nəsihət şeirləri",
+      "veten": "Vətən haqqında şeirlər",
+      "satira": "Satirik şeirlər və hekayələr",
+      "kederli": "Qəmli və kədərli şeirlər",
+      "usaqlar-ucun": "Uşaq şeirləri",
+      "qisa": "Qısa şeirlər",
+      "asiq-poeziyasi": "Aşıq şeirləri",
+      "20-yanvar": "20 Yanvar haqqında şeirlər",
+      "xocali": "Xocalı haqqında şeirlər",
+      "sehidler": "Şəhidlər haqqında şeirlər",
+      "ana": "Ana haqqında şeirlər",
+      "ata": "Ata haqqında şeirlər",
+      "novruz": "Novruz bayramı haqqında şeirlər",
+      "yeni-il": "Yeni il şeirləri"
+    },
+    "meta_description": "{title}: Azərbaycan şairlərindən {count} əsər — {authors} və başqaları.",
     "title": "Mövzular",
     "index_description": "Kitabxana.az-dakı əsərlər mövzuya, əhvala, həcmə və dövrə görə.",
     "kind_THEME": "Nə haqqında",

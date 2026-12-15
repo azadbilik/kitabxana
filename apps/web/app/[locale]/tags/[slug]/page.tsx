@@ -63,13 +63,19 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const sp = await searchParams;
   const t = await getTranslations({ locale, namespace: 'tags' });
   const tag = await api.getTag(slug).catch(notFoundOn404);
-  const { title, author } = heading(tag, authorFacet(tag, sp.f), locale, (v) => t('by_author', v as any));
+  const { title: shown, author } = heading(tag, authorFacet(tag, sp.f), locale, (v) => t('by_author', v as any));
+  // "Vətən" alone is not what people search for: a whole theme is titled "Vətən haqqında şeirlər"
+  const title = !author && t.has(`meta_title.${slug}`) ? t(`meta_title.${slug}`) : shown;
+  const label = listingLabel(title, locale, { page: one(sp.page) });
+  const names = tag.authors.slice(0, 4).map((a) => localized(a, 'name', locale)).join(', ');
 
   return pageMetadata({
     locale,
     path: tagPath(defaultLocale, slug, author?.slug, { page: one(sp.page) }),
-    title: listingLabel(title, locale, { page: one(sp.page) }),
-    description: `${listingLabel(title, locale, { page: one(sp.page) })} — ${t('works_count', { count: author?.works ?? tag.works })}`,
+    title: label,
+    description: !author && tag.authors.length > 4
+      ? t('meta_description', { title: label, count: tag.works, authors: names })
+      : `${label} — ${t('works_count', { count: author?.works ?? tag.works })}`,
     images: false,
   });
 }
@@ -119,7 +125,7 @@ export default async function TagPage({ params, searchParams }: Props) {
       </nav>
 
       <header className="page-header page-header--start tag-header">
-        <h1>{title}</h1>
+        <h1>{author || !t.has(`meta_title.${slug}`) ? title : t(`meta_title.${slug}`)}</h1>
         <p className="meta-strip">{t('works_count', { count: result.meta.total })}</p>
       </header>
 

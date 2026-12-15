@@ -26,6 +26,14 @@ export const TAGS: TagDef[] = [
   { slug: 'medh',       kind: 'THEME', az: 'Mədhiyyə',         ru: 'Хвалебные',             en: 'Praise' },
   { slug: 'satira',     kind: 'THEME', az: 'Satira',           ru: 'Сатира',                en: 'Satire' },
   { slug: 'mersiye',    kind: 'THEME', az: 'Mərsiyə',          ru: 'Плачи',                 en: 'Lament' },
+  // Occasions and people poems are looked up for
+  { slug: '20-yanvar',  kind: 'THEME', az: '20 Yanvar',        ru: 'О 20 Января',           en: 'Black January' },
+  { slug: 'xocali',     kind: 'THEME', az: 'Xocalı',           ru: 'О Ходжалы',             en: 'Khojaly' },
+  { slug: 'sehidler',   kind: 'THEME', az: 'Şəhidlər',         ru: 'О шехидах',             en: 'Martyrs' },
+  { slug: 'ana',        kind: 'THEME', az: 'Ana',              ru: 'О матери',              en: 'Mother' },
+  { slug: 'ata',        kind: 'THEME', az: 'Ata',              ru: 'Об отце',               en: 'Father' },
+  { slug: 'novruz',     kind: 'THEME', az: 'Novruz',           ru: 'О Новрузе',             en: 'Novruz' },
+  { slug: 'yeni-il',    kind: 'THEME', az: 'Yeni il',          ru: 'О Новом годе',          en: 'New Year' },
   // Moods
   { slug: 'kederli',    kind: 'MOOD', az: 'Kədərli',    ru: 'Грустные',     en: 'Sad' },
   { slug: 'sevincli',   kind: 'MOOD', az: 'Sevincli',   ru: 'Радостные',    en: 'Joyful' },

@@ -1,9 +1,9 @@
 {
   "site": {
     "name": "Kitabxana.az",
-    "title": "Kitabxana.az — Azerbaijani culture",
+    "title": "Kitabxana.az — Azerbaijani literature: poems, novels, stories",
     "tagline": "◆  Poets  ·  Writers  ·  Philosophers  ·  Works  ·  Translations  ◆",
-    "description": "Azerbaijani literature, philosophy, and culture",
+    "description": "An online library of Azerbaijani literature: poems, stories, novels and plays by classic and modern authors, with translations. Free to read.",
     "partOf": "An <link>Azad Bilik</link> project"
   },
   "home": {
@@ -64,6 +64,7 @@
     "accessibility": "Accessibility"
   },
   "authors": {
+    "meta_title": "{works, select, poems {{name} — poems{bio, select, yes { and biography} other {}}} works {{name} — works{bio, select, yes { and biography} other {}}} other {{name}}}",
     "title": "Authors",
     "featured": "Author of the Week",
     "works_count": "{count} works",
@@ -211,6 +212,28 @@
     "mb": "{n} MB"
   },
   "tags": {
+    "meta_title": {
+      "eshq": "Love poems",
+      "ilahi-eshq": "Poems of divine love",
+      "hicran": "Poems of separation",
+      "tebiet": "Poems about nature and spring",
+      "olum": "Poems about death",
+      "hikmet": "Poems of wisdom",
+      "veten": "Poems about the homeland",
+      "satira": "Satirical poems and stories",
+      "kederli": "Sad poems",
+      "usaqlar-ucun": "Poems for children",
+      "qisa": "Short poems",
+      "asiq-poeziyasi": "Ashiq poetry",
+      "20-yanvar": "Poems about Black January",
+      "xocali": "Poems about Khojaly",
+      "sehidler": "Poems about martyrs",
+      "ana": "Poems about mothers",
+      "ata": "Poems about fathers",
+      "novruz": "Novruz poems",
+      "yeni-il": "New Year poems"
+    },
+    "meta_description": "{title} by Azerbaijani authors: {count} works — {authors} and others.",
     "title": "Themes",
     "index_description": "Works on Kitabxana.az by theme, mood, length and era.",
     "kind_THEME": "Subject",

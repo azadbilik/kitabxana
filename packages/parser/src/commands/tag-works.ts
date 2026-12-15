@@ -49,7 +49,7 @@ export const tagWorksCommand = new Command('tag-works')
             year: true,
             body: true,
             originalLang: true,
-            author: { select: { slug: true } },
+            author: { select: { slug: true, diedYear: true } },
             collection: { select: { titleAz: true } },
             translations: { where: { status: 'PUBLISHED' }, select: { language: true, body: true } },
           },
@@ -70,6 +70,7 @@ export const tagWorksCommand = new Command('tag-works')
           form: w.form,
           year: w.year,
           authorSlug: w.author.slug,
+          authorDied: w.author.diedYear,
           collectionTitle: w.collection?.titleAz ?? null,
           titleAz: w.titleAz,
           texts: [

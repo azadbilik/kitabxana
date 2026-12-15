@@ -6,6 +6,8 @@ export interface WorkFacts {
   form: string | null;
   year: number | null;
   authorSlug: string;
+  /** Year of death; null for the living and the unknown */
+  authorDied?: number | null;
   collectionTitle: string | null;
   titleAz: string;
   /** Original and every translation, each with its Language enum */
@@ -143,6 +145,29 @@ const SATIRE = /satir|dəyənək|felyeton/i;
 const CHILDREN_TITLE = /(^|\s)(uşaq|bala|balalar|körpə|məktəb|şagird)/i;
 const MODERN_AUTHORS = new Set(['sabir', 'vurgun', 'cavid', 'cabbarli', 'axundzade']);
 
+/**
+ * Poems on an occasion or a person readers look up by name ("20 yanvar şeirləri", "ana haqqında
+ * şeir"). Keyword density says nothing here, so only the title counts, or for the two tragedies
+ * their name in the text. Older poets are left out: their «ana» is mostly "to him", their
+ * «şəhid» a lover. Patterns run on lower-cased text.
+ */
+const word = (stem: string) => new RegExp(`(?<!\\p{L})(?:${stem})(?!\\p{L})`, 'u');
+// "20 yanvar 1957" under a poem is the day it was written
+const JANUARY = /(?<![\p{L}\d])(?:20|iyirmi|qara|qanlı) yanvar(?!\p{L}*[,.]?\s*(?:19(?!90)|20)\d\d)/u;
+const OCCASIONS: { slug: string; title: RegExp; not?: RegExp; text?: RegExp }[] = [
+  { slug: '20-yanvar', title: JANUARY, text: JANUARY },
+  { slug: 'xocali', title: /xocalı/u, text: /xocalı[\s\S]*xocalı/u },
+  { slug: 'sehidler', title: /(?<!\p{L})şəhid/u, not: /kərbəla|imam|hüseyn|əli(?!\p{L})/u },
+  {
+    slug: 'ana',
+    title: word('ana(?:m|ma|mın|mı|mdan|mız|mıza|mızın|lar|lara|ların|ları|ya|nın|can|dır)?'),
+    not: /ana[- ](?:dil|vətən|torpa|yurd|kür|təbiət|maral|ceyran|arı|xətt|kitab|su(?!\p{L}))|anam (?:dilli|torpaq|laçın|bulud)|ana, mövlam/u,
+  },
+  { slug: 'ata', title: word('ata(?:m|ma|mın|mı|mdan|mız|mıza|mızın|nın)'), not: /ata[- ]?baba|köhlən/u },
+  { slug: 'novruz', title: /(?<!\p{L})(?:novruz(?:a|un|u|um|da)?(?!\p{L})|səməni|yaz bayramı|bahar bayramı)/u, not: /murtuz/u },
+  { slug: 'yeni-il', title: /(?<!\p{L})(?:yeni il(?:in|ə|i|iniz)?(?!\p{L})|təzə il(?:in|ə|i|iniz)?(?!\p{L})|şaxta baba)/u },
+];
+
 /** Fallback when a work has no year: authors whose whole output sits in one era */
 const AUTHOR_ERA: Record<string, string> = {
   xaqani: 'selcuq-dovru',
@@ -213,6 +238,14 @@ export function tagsFor(work: WorkFacts): TagResult {
     const lines = original ? verseLines(original.body).length : 0;
     if (lines > 0 && lines <= SHORT_LINES) tags.add('qisa');
     if (lines >= LONG_LINES) tags.add('uzun');
+
+    const title = work.titleAz.toLocaleLowerCase('az');
+    const text = work.texts.filter((t) => t.lang === 'AZ_LATIN').map((t) => t.body.toLocaleLowerCase('az')).join('\n');
+    for (const o of OCCASIONS) {
+      if (work.authorDied && work.authorDied < 1900) break;
+      if (o.not?.test(title)) continue;
+      if (o.title.test(title) || o.text?.test(text)) tags.add(o.slug);
+    }
 
     // Themes: the strongest few above the threshold. A qasida is a praise form by default.
     const themes = score(work.texts, THEMES, matched);

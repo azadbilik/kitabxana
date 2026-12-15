@@ -31,12 +31,19 @@ const BIO_FOLD_CHARS = 600;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const author = await api.getAuthorPage(slug).catch(notFoundOn404);
+  const t = await getTranslations({ locale, namespace: 'authors' });
+  const bio = ownField(author, 'bio', locale);
 
   return pageMetadata({
     locale,
     path: `/authors/${slug}`,
-    title: localized(author, 'name', locale) ?? author.nameAz,
-    description: excerpt(ownField(author, 'bio', locale)),
+    // People search for "<poet> şeirləri": the title says what the page has, and only that
+    title: t('meta_title', {
+      name: localized(author, 'name', locale) ?? author.nameAz,
+      works: author.worksCount === 0 ? 'none' : author.type === 'POET' ? 'poems' : 'works',
+      bio: bio ? 'yes' : 'no',
+    }),
+    description: excerpt(bio),
     type: 'profile',
     images: false,
   });
