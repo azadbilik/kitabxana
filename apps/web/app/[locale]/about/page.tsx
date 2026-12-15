@@ -26,13 +26,6 @@ export default async function AboutPage({ params }: Props) {
       <article className="page-prose" dangerouslySetInnerHTML={{ __html: page.html }} />
       <div className="page-end">
         <EndMark />
-        <p lang="az">
-          Açıldı hər kitab, hər köhnə dəftər,<br />
-          Lal qalan vərəqlər dilləndi yeksər,<br />
-          Eldən-elə gəzdi sözlər, nəğmələr,<br />
-          Köçəri karvantək keçdi əsrlər,<br />
-          Söz qaldı yazandan nişanə, əsər.
-        </p>
       </div>
     </div>
   );
