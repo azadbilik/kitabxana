@@ -39,8 +39,8 @@ Mübərriqə — Göyərçin
 Pəncgah — Pələng
 Əşiran — Hümay
 Səba — Novruz yeli
-Novruzi-ərəb — — Ərəbin səsi
-Novruzi-əcəm — — Atın çapması
+Novruzi-ərəb — Ərəbin səsi
+Novruzi-əcəm — Atın çapması
 Mahur — Suyun səsi
 Novruzxara — Ərəbin nohəsi
 Hümayun — Dəvə quşu
@@ -55,7 +55,7 @@ Segah — Pələng
 Hisar — Siçan
 Rəkəb — Qatır
 Bayatı...
-Novruzi-əsl — — Ağacın səsi
+Novruzi-əsl — Ağacın səsi
 Güvəşt — Quzu
 Səlmək — Ceyran
 Gərdaniyyə — Tovuz quşu
@@ -64,8 +64,8 @@ Mağə — Dəvə
 Hüzzan — Dənizin səsi
 İkiyat — Çarxın səsi
 Bəstənigar — Qu quşu
-Neyrizi-kəbir — — Şahin
-Neyrizi-səğir — — Balıq
+Neyrizi-kəbir — Şahin
+Neyrizi-səğir — Balıq
 
 Bundan başqa, nitq və bəlağət sahiblərinə günəş kimi aydındır ki, söz ustadı Həkim Ərzəqi buyurmuşdur. Şeir: Qəlbdəki məhəbbətə ruh sevindi,
 
