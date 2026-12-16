@@ -6,6 +6,7 @@ import { Footer } from '@/components/layout/Footer';
 import { SkipLink } from '@/components/layout/SkipLink';
 import { OfflineReading } from '@/components/layout/OfflineReading';
 import { A11yBoot } from '@/components/a11y/A11yBoot';
+import { PageChange } from '@/components/a11y/PageChange';
 import { AccountProvider } from '@/components/account/AccountProvider';
 import { COMMON_MESSAGES, pickMessages } from '@/lib/client-messages';
 import { api } from '@/lib/api';
@@ -46,6 +47,7 @@ export default async function LocaleLayout({
         <Footer />
         <OfflineReading />
         <A11yBoot />
+        <PageChange locale={locale} />
       </AccountProvider>
     </NextIntlClientProvider>
   );

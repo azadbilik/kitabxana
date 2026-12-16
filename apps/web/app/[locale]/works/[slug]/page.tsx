@@ -30,12 +30,12 @@ import {
   displayTitle,
   formatVerse,
   incipit,
-  isArabicScript,
   isNumberedTitle,
   isPlaceholderTitle,
   sourceInfo,
 } from '@/lib/verse';
 import { localePath } from '@/lib/i18n';
+import { scriptAttrs } from '@/lib/script';
 import { bookSet } from '@/lib/book-set';
 import { volumeOf } from '@/lib/volume-sets';
 import { galaxyWorkHref } from '@/lib/hub';
@@ -337,7 +337,7 @@ export default async function WorkPage({ params, searchParams }: Props) {
 
   const navHref = (item: { slug: string } | null) => (item ? workPath(locale, item.slug) : null);
   const navTitle = (item: any) => titleFor(localized(item, 'title', locale), work.form).text;
-  const titleLang = (text: string) => (isArabicScript(text) ? { lang: 'fa', dir: 'rtl' as const } : {});
+  const titleLang = (text: string) => scriptAttrs(text);
   // At the end of a text the way on is the main thing: the next part of the book
   const nextUp = page === pageCount ? nav.next : null;
   const shareUrl = `${SITE_URL}${localePath(locale, `/works/${slug}`)}`;
@@ -415,7 +415,7 @@ export default async function WorkPage({ params, searchParams }: Props) {
           <>
             <span className="breadcrumb-sep" aria-hidden="true">›</span>
             <Link prefetch={false} href={localePath(locale, `/collections/${work.collection.slug}`)}>
-              <bdi>{collectionTitle}</bdi>
+              <bdi {...titleLang(collectionTitle)}>{collectionTitle}</bdi>
             </Link>
           </>
         )}

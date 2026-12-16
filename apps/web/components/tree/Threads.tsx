@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { localePath } from '@/lib/i18n';
+import { scriptAttrs } from '@/lib/script';
 import { useMarks } from '@/lib/library';
 
 export interface TreeThreadStop {
@@ -148,7 +149,7 @@ function River({ thread, state, locale }: { thread: TreeThread; state: (s: TreeT
                   className={`rv-card rv-card--${p.up ? 'up' : 'down'}${st ? ` rv-card--${st}` : ''}`}
                   style={{ left: p.left, width: card, maxHeight: CARD_H, ...(p.up ? { bottom: height - CARD_H } : { top: height - CARD_H }), animationDelay: `${i * 60}ms` }}>
                   <span className="rv-when">{p.stop.when}</span>
-                  <Link prefetch={false} href={localePath(locale, p.stop.href)} className="rv-title">{p.stop.title}</Link>
+                  <Link prefetch={false} href={localePath(locale, p.stop.href)} className="rv-title" {...scriptAttrs(p.stop.title)}>{p.stop.title}</Link>
                   <span className="rv-author">{p.stop.author}</span>
                   {st && <span className="sr-only">{t(st === 'done' ? 'stop_done' : 'stop_reading')}</span>}
                   {p.stop.note && <span className="rv-note">{p.stop.note}</span>}
@@ -216,7 +217,7 @@ export function Threads({
                   <span className="thread-stop-when">{s.when}</span>
                   <span className="thread-stop-mark" aria-hidden="true" />
                   <div className="thread-stop-body">
-                    <Link prefetch={false} href={localePath(locale, s.href)} className="thread-stop-title">{s.title}</Link>
+                    <Link prefetch={false} href={localePath(locale, s.href)} className="thread-stop-title" {...scriptAttrs(s.title)}>{s.title}</Link>
                     <span className="thread-stop-author">{s.author}</span>
                     {st && <span className="sr-only">{t(st === 'done' ? 'stop_done' : 'stop_reading')}</span>}
                     {s.note && <p className="thread-stop-note">{s.note}</p>}

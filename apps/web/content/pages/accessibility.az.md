@@ -19,6 +19,7 @@ Kitabxana.az hər kəsin oxuya bilməsi üçündür. Saytı ölçdüyümüz meya
 - **Skan edilmiş kitablar.** Yükləmək üçün təklif olunan mənbə kitabın PDF-i onun səhifələrinin şəklidir; çoxunda ekran oxuyucusunun oxuya biləcəyi mətn yoxdur. Həmin əsərin saytdakı mətni əlçatan variantdır.
 - **Skandan yığılmış mətnlər.** Bəzilərini maşın oxuyub, insanlar yoxlayıb; səhv oxunmuş hərf qala bilər və ekran oxuyucusu onu yazıldığı kimi deyəcək.
 - **Aralı yazılmış sözlər.** Bəzi köhnə nəşrlərdə vurğu hərfləri a r a l ı yazmaqla verilib və mətn bunu saxlayır; ekran oxuyucusu belə sözü hərf-hərf deyir.
+- **Rus və ingilis səhifələrindəki Azərbaycan adları.** Onlar hərflərinə görə (ə, ğ, ı, ş) Azərbaycan dilində kimi işarələnir. Bu hərflərdən heç biri olmayan ad, təxminən onda biri, səhifənin dilinin qaydaları ilə oxunur.
 - **Qalereyalardakı şəkillər.** Muzey əşyalarının adları yalnız ingiliscədir və şəkillərin adından başqa təsviri yoxdur.
 - **Əski əlifbadakı mətnlər.** Ərəb əlifbasındakı əsərin yanında həmişə müasir latın əlifbasında variantı olmur.
 

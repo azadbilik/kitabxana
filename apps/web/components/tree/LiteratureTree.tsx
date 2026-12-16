@@ -6,6 +6,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useAccount } from '@/components/account/AccountProvider';
 import { accountFetch } from '@/lib/account';
 import { localePath } from '@/lib/i18n';
+import { azAttrs } from '@/lib/script';
 import { BRANCHES, type BranchKey } from '@/lib/canon';
 import { useLoadMarks } from '@/lib/library';
 import { Threads, threadIds, type TreeThread } from './Threads';
@@ -246,7 +247,7 @@ export function LiteratureTree({ eras, threads }: { eras: TreeEra[]; threads: Tr
                               {l.works ? <Ring part={share(Math.min(progress?.[l.id]?.done ?? 0, l.works), l.works)} /> : <span className="leaf-ghost" aria-hidden="true" />}
                               <span className="leaf-name">{l.name}</span>
                               {onThread.has(l.slug) && <span className="sr-only">{t('leaf_on_thread')}</span>}
-                              {l.years && <span className="leaf-years">{l.years}</span>}
+                              {l.years && <span className="leaf-years" {...azAttrs(l.years)}>{l.years}</span>}
                               <span className="leaf-count">
                                 {!l.works ? t('no_texts') : me && progress?.[l.id]?.done ? `${fmt(Math.min(progress[l.id].done, l.works))}/${fmt(l.works)}` : (
                                   // Seen as a number, heard with its unit («111 əsər»)
@@ -257,7 +258,7 @@ export function LiteratureTree({ eras, threads }: { eras: TreeEra[]; threads: Tr
                                 )}
                               </span>
                             </Link>
-                            {l.gap && <p className="leaf-gap"><span>{t('gap_label')}</span> {l.gap}</p>}
+                            {l.gap && <p className="leaf-gap"><span>{t('gap_label')}</span> <bdi {...azAttrs(l.gap)}>{l.gap}</bdi></p>}
                             {(l.gap || !l.works) && <Offer href={offerHref(locale, l)} name={l.name} />}
                           </li>
                         ) : (
@@ -265,9 +266,9 @@ export function LiteratureTree({ eras, threads }: { eras: TreeEra[]; threads: Tr
                             <span className="leaf-link">
                               <span className="leaf-ghost" aria-hidden="true" />
                               <span className="leaf-name">{l.name}</span>
-                              {l.years && <span className="leaf-years">{l.years}</span>}
+                              {l.years && <span className="leaf-years" {...azAttrs(l.years)}>{l.years}</span>}
                             </span>
-                            {l.note && <p className="leaf-gap">{l.note}</p>}
+                            {l.note && <p className="leaf-gap" {...azAttrs(l.note)}>{l.note}</p>}
                             <span className="sr-only">{t('legend_missing')}</span>
                             <Offer href={offerHref(locale, l)} name={l.name} />
                           </li>

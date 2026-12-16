@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { useReadingPrefs, type ReadingFont } from '@/lib/useReadingPrefs';
 import { isArabicScript, langTag, lineCount, markLine, sourceInfo, verseBlocks, type SourceInfo } from '@/lib/verse';
+import { azAttrs } from '@/lib/script';
 import { AppearancePopover } from './AppearancePopover';
 import { ReadingProgress } from './ReadingProgress';
 import { PoemTimeLeft } from './TimeLeft';
@@ -267,6 +268,21 @@ export function ReadingView({
       </button>
     );
 
+  // Choosing a language or a translator changes the text while focus stays on the choice: say
+  // what is read now. Not on arrival, nor when another work opens
+  const reading = [
+    active && choiceName(active.key),
+    translation && shownVersion >= 0 && versions.length > 1 && versionLabel(versions[shownVersion], shownVersion),
+  ].filter(Boolean).join(', ');
+  const [said, setSaid] = useState('');
+  const was = useRef({ slug, reading });
+  useEffect(() => {
+    const before = was.current;
+    was.current = { slug, reading };
+    if (before.slug !== slug) setSaid('');
+    else if (before.reading !== reading) setSaid(`${t('read_as')}: ${reading}`);
+  }, [slug, reading, t]);
+
   // The phone's sheet: a native <dialog>, so focus stays inside it and Esc closes it.
   // It stays open while choices are made (each one a navigation that keeps this component)
   const [sheetOpen, setSheetOpen] = useState(false);
@@ -280,6 +296,7 @@ export function ReadingView({
 
   return (
     <div className="reading" id="text" tabIndex={-1}>
+      <p className="sr-only" role="status">{said}</p>
       <div
         className={`reading-toolbar${
           parallel
@@ -397,6 +414,8 @@ export function ReadingView({
             {sheetOpen && (
               <div className="reading-sheet-panel">
                 <span className="reading-sheet-handle" aria-hidden="true" />
+                {/* The page behind an open sheet is silent, its status line too */}
+                <p className="sr-only" role="status">{said}</p>
                 <div role="group" aria-labelledby="reading-sheet-lang">
                   <p className="reading-sheet-key" id="reading-sheet-lang">{t('sheet_language')}</p>
                   <div className="reading-sheet-langs">
@@ -577,7 +596,7 @@ export function ReadingView({
         {translation?.translatorNote && (
           <div className="provenance-note" role="note">
             <p className="provenance-note-label">{t('translator_note')}</p>
-            <p dir="auto">{translation.translatorNote}</p>
+            <p dir="auto" {...azAttrs(translation.translatorNote)}>{translation.translatorNote}</p>
           </div>
         )}
         <p className="provenance-cta">

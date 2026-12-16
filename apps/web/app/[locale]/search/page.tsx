@@ -8,6 +8,7 @@ import { api, type SearchFacets, type SearchGroups, type SearchHit, type SearchR
 import { localized } from '@/lib/locale';
 import { displayTitle, isArabicScript, isPlaceholderTitle, langTag } from '@/lib/verse';
 import { localePath } from '@/lib/i18n';
+import { azAttrs, scriptAttrs } from '@/lib/script';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 
 const GENRES = ['POEM', 'PROSE', 'PLAY', 'ESSAY', 'PHILOSOPHY', 'LETTER', 'MEMOIR'];
@@ -207,7 +208,8 @@ function Search() {
           ? t('search.loading')
           : state === 'done' && total > 0
             ? t('search.results_for', { q, count: total })
-            : ''}
+            : // Said here as well: the note below is only seen, and the search would end in silence
+              state === 'done' && <span className="sr-only">{t('search.no_results_for', { q })}</span>}
       </p>
 
       {state === 'idle' && <p className="search-hint">{t('search.hint')}</p>}
@@ -245,7 +247,7 @@ function Search() {
               return (
                 <li key={b.id}>
                   <Link href={localePath(locale, `/collections/${b.slug}`)} className="search-book" prefetch={false}>
-                    <span className="search-book-title" {...(isArabicScript(title) && { lang: 'fa', dir: 'rtl' })}>{title}</span>
+                    <span className="search-book-title" {...scriptAttrs(title)}>{title}</span>
                     <span className="search-book-meta">
                       {authorName(b.author)} · {genres(b.genre as any)}
                     </span>
@@ -394,7 +396,6 @@ function Hit({ hit, locale, kind, time, title }: HitProps) {
   const ownAuthor = locale === 'ru' ? hit.authorNameRu : locale === 'en' ? hit.authorNameEn : null;
   const marked = !ownTitle && !title.original ? hit._formatted?.titleAz : null;
   const plainTitle = ownTitle ?? title.text;
-  const arabic = isArabicScript(plainTitle);
 
   return (
     <Link href={localePath(locale, `/works/${hit.slug}`)} className="search-hit" prefetch={false}>
@@ -408,9 +409,9 @@ function Hit({ hit, locale, kind, time, title }: HitProps) {
             </span>
           )}
           {marked ? (
-            <span {...(arabic && { lang: 'fa', dir: 'rtl' })} dangerouslySetInnerHTML={{ __html: marked }} />
+            <span {...scriptAttrs(plainTitle)} dangerouslySetInnerHTML={{ __html: marked }} />
           ) : (
-            <span {...(arabic && { lang: 'fa', dir: 'rtl' })}>{plainTitle}</span>
+            <span {...scriptAttrs(plainTitle)}>{plainTitle}</span>
           )}
         </span>
         <span className="search-hit-kind">{[kind, hit.year, time].filter(Boolean).join(' · ')}</span>
@@ -431,8 +432,9 @@ function Hit({ hit, locale, kind, time, title }: HitProps) {
  * right to left in the Naskh face, never in a slanted Latin italic.
  */
 function Snippet({ html, lang }: { html: string; lang?: string }) {
-  const rtl = isArabicScript(html.replace(/<[^>]+>/g, ''));
-  const tag = rtl ? (['FA', 'AR', 'AZ_ARABIC'].includes(lang ?? '') ? langTag[lang!] : 'fa') : undefined;
+  const text = html.replace(/<[^>]+>/g, '');
+  const rtl = isArabicScript(text);
+  const tag = rtl ? (['FA', 'AR', 'AZ_ARABIC'].includes(lang ?? '') ? langTag[lang!] : 'fa') : azAttrs(text, lang).lang;
   return (
     <span
       className="search-snippet"

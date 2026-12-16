@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { localized } from '@/lib/locale';
 import { localePath } from '@/lib/i18n';
+import { azAttrs, scriptAttrs } from '@/lib/script';
 import { ARTWORK_THUMBS } from '@/lib/artwork-thumbs';
 
 export interface Artwork {
@@ -72,6 +73,9 @@ const commonsThumb = (url: string, width: number): string | null => {
 /** Strip the catalogue's quotes: "Laila and Majnun at School", Folio … → Laila and Majnun at School, Folio … */
 const plainTitle = (title: string) => title.replace(/^"([^"]+)",?/, '$1,').replace(/,$/, '');
 
+/** Museums' titles are in English; the miniatures' own, from Azad Bilik's catalogues, in Azerbaijani */
+const titleLang = (title: string) => azAttrs(title).lang ?? 'en';
+
 export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showCollection = false, initial, heading, galleryHref }: Props) {
   const t = useTranslations('gallery');
   const [expanded, setExpanded] = useState(false);
@@ -98,6 +102,8 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
     setExpanded((e) => !e);
   };
   const [current, setCurrent] = useState<number | null>(null);
+  // The reader has moved on from the picture the viewer opened on
+  const [stepped, setStepped] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const triggers = useRef<(HTMLButtonElement | null)[]>([]);
@@ -119,11 +125,14 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
   const close = () => {
     const last = current;
     setCurrent(null);
+    setStepped(false);
     // Return focus to the thumbnail that opened the viewer
     if (last != null) triggers.current[last]?.focus();
   };
-  const step = (delta: number) =>
+  const step = (delta: number) => {
+    setStepped(true);
     setCurrent((i) => (i == null ? i : (i + delta + artworks.length) % artworks.length));
+  };
 
   if (artworks.length === 0) return null;
 
@@ -171,12 +180,12 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
                 </span>
               </button>
               <figcaption className="gallery-caption">
-                <span className="gallery-title" lang="en">
+                <span className="gallery-title" lang={titleLang(a.title)}>
                   {plainTitle(a.title)}
                 </span>
                 {a.objectDate && <span className="gallery-meta">{a.objectDate}</span>}
                 {showCollection && a.collection && (
-                  <Link prefetch={false} className="gallery-meta gallery-coll" href={localePath(locale, `/collections/${a.collection.slug}`)}>
+                  <Link prefetch={false} className="gallery-meta gallery-coll" href={localePath(locale, `/collections/${a.collection.slug}`)} {...scriptAttrs(localized(a.collection, 'title', locale))}>
                     {localized(a.collection, 'title', locale)}
                   </Link>
                 )}
@@ -224,6 +233,15 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
               />
             </div>
 
+            {/* Focus stays on its button while the picture changes: the new one is named here */}
+            <p className="sr-only" aria-live="polite">
+              {stepped && (
+                <>
+                  {t('counter', { n: current! + 1, total: artworks.length })}. <span lang={titleLang(active.title)}>{plainTitle(active.title)}</span>
+                </>
+              )}
+            </p>
+
             <div className="lightbox-info">
               <div className="lightbox-bar">
                 <span className="lightbox-counter">
@@ -236,7 +254,7 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
                 </span>
               </div>
 
-              <h3 id="lightbox-title" className="lightbox-title" lang="en">
+              <h3 id="lightbox-title" className="lightbox-title" lang={titleLang(active.title)}>
                 {plainTitle(active.title)}
               </h3>
               <ul className="lightbox-details" lang="en">
@@ -248,7 +266,7 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
 
               {active.collection && showCollection && (
                 <p>
-                  <Link prefetch={false} href={localePath(locale, `/collections/${active.collection.slug}`)} onClick={close}>
+                  <Link prefetch={false} href={localePath(locale, `/collections/${active.collection.slug}`)} onClick={close} {...scriptAttrs(localized(active.collection, 'title', locale))}>
                     {localized(active.collection, 'title', locale)}
                   </Link>
                 </p>

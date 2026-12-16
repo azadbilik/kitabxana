@@ -19,6 +19,7 @@ Kitabxana.az is meant to be read by everyone. The measure we hold the site to is
 - **Scanned books.** The PDF of a source book offered for download is a photograph of its pages; many have no text a screen reader can read. The text of the same work on the site is the accessible version.
 - **Texts typed from scans.** Some were read by machine and proofread by people; a misread letter may remain, and a screen reader will say it as written.
 - **Spaced-out words.** Some old editions set emphasis by s p a c i n g the letters, and the text keeps it; a screen reader spells such a word out letter by letter.
+- **Azerbaijani titles on the Russian and English pages.** They are marked as Azerbaijani by their letters (ə, ğ, ı, ş). A title without any of them, about one in ten, is read by the rules of the page's language.
 - **Pictures in the galleries.** Titles of museum pieces are given in English only, and the pictures have no fuller description than their title.
 - **Old-script texts.** A work in the Arabic alphabet is not always accompanied by a version in the modern Latin one.
 
