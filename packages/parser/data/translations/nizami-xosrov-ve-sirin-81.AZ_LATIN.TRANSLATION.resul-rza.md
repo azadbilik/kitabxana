@@ -12,119 +12,80 @@ sourceNote: 'https://archive.org/details/XosrovVirin-NizamiGncvi'
 isDefault: true
 status: PUBLISHED
 ---
-Bitdi Nikisanın cənglə nəğməsi,
-Barbədin setarı qaldırdı səsi.
+Nikisa dayandı, susdu avazı,
+O yandan səsləndi Barbədin sazı.
 
-Bir məst aşiq kimi saza vurdu əl,
-Üşşaq pərdəsində oxudu qəzəl:
+İraqlılar kimi yüksəldi səsi,
+Axıtdı tellərdən İraq nəğməsi:
 
-"Bir səhər mey içib durdum ayağa,
-Məst idim, rast gəldim gözəl bir bağa
+"Dostun nəsimini duyur dimağım,
+Xəznə xəyalını görür çirağım.
 
-O bağda bir çiçək ətirli, əlvan,
-Qarğa cəngindəydi, yarpaqları qan.
+Bizim arxa hardan gəlmişdir bu su?
+Hansı yelin xoşdur belə qoxusu?
 
-Yüz tikanı vardı yüz yarpağında,
-Yüz xəznə dustaqdı hər budağında.
+Sərv baş qaldırdı yoxsa göylərdən,
+Ondan oldum belə başı uca mən?
 
-Üzümə bağladı qapını gözəl,
-O bağ qıfılına dəyməmişdi əl.
+Yoxsa, tərk edəndə günəş gəlini,
+Cəmşid gülzarına səpmiş telini?
 
-O nadir gözəlin varlığı candı,
-Hər cürə meyvəsi gözə əyandı.
+Məgər pəncərəmdən ay düşdü yenə?
+Gecə qərq olmuşdur nur dənizinə?
 
-Vardısa o yerdə dürlü-dürlü bar.
-Başımda qalan şey oldu bir xumar.
+Yoxsa, behiştdəndir əsən bu yellər,
+Sevinc əsər etdi mənə bu qədər?
 
-Qapıda əyləşən o pərinişan
-Könlümü pəritək etdi pərişan.
+Görünür qonmuşdur qola ağ tərlan,
+Gecə can qurtardı qara qarğadan.
 
-Beynim xəstə olub oyaq qalmaqdan,
-Xəyalı gözümdən çəkilmir bir an.
+Bəlkə bizimlədir həyat verən su,
+Getdikcə canlanır həyat arzusu.
 
-Yatanda beynimi alovlandırır,
-Pəritək yuxuma girir, yandırır.
+Yoxsa bəxt yandırdı yenə təzə şəm,
+Pərvanətək yanıb külə döndü qəm.
 
-Pərini axtarar divanələr də,
-Abad yerdə deyil, viranələrdə.
+Yəqin dodağından səpdin bal, şəkər
+Ki, hər bir tərəfdən gəlir bu xəbər.
 
-Onunçün xəznətək pəri-füsunkar
-O viranəlikdə tutmuşdur qərar.
+Ey bəxt, o yara de: ey nazlı nigar,
+Bəsdir bu ayrılıq, bəxtimi qaytar!
 
-Çıxarsam xəznəni viranədən mən,
-Tacına dürr kimi sancaram həmən.
+Yaxşılıqdan başqa xislətin çoxdur,
+Sözüm mərd sözüdür, yalanı yoxdur.
 
-Yatmış gözlərdəki naza and olsun
-Ki, qəmzəylə edər caduya əfsun.
+Mən arpa əkərək, buğda dərmişəm,
+Buğdanı göstərib arpa vermişəm.
 
-Dumantək qıvrılan saçına qəsəm.
-Onun atəşilə yanmışdır sinəm.
+Baxma acıqlandım tərsliyimdən mən,
+Könlüm səninlədir, özün bilirsən.
 
-And olsun xal-xaldan ucalan səsə
-Ki, qoca zahid də düşər həvəsə.
+Əlini kəsməzlər hind oğrusunun.
+Çünki mərdliyi də yox deyil onun.
 
-And olsun ipəktək xoş gülüşünə,
-Yaqut dodağına, inci dişinə,
+Şahlıqdan qəlbimdə fərəhim yoxdur
+Ancaq bu dünyada dərd-qəmim çoxdur
 
-O ənbər ətirli zülfün tacına,
-Şirmayı sağrıda qıvrım saçına.
+Ürəyim sızlayır qəmdə, kədərdə
+O hansı zalımdır düşməsin dərdə?
 
-Onun o dözülməz qəmzə-nazına,
-Üzrünə, sözünə, xoş avazına.
+Ayrılıq qorxusu ürəyimdədir,
+Hicrandan qorxmayan, bir söylə, kimdir?
 
-Əyri qaşlarının tağına qəsəm
-Ki, tuğratək çəkib onları qələm.
+Qəmindən ruhumun ümidi soldu,
+Bəxtim ələmlərin tapdağı oldu.
 
-And olsun toxunub biri-birinə
-Harutu bənd edən kirpiklərinə.
+Qəlbim mənim deyil, zülfündən kənar,
+Odur bağlanmışam zülfünə, ey yar!
 
-And olsun o gözə, rədd eyləyərkən
-Yenə kənar qoymaz məni gözündən.
+Dodağınla xəlvət söhbətim çoxdur,
+Bundan vacib mənim bir işim yoxdur.
 
-And olsun o parlaq gül yanaqlara,
-Məhtab nuru hara, bax, onlar hara?
+Əgər öz yanına buraxacaqsan,
+Necə gül yerinə səpirsən tikan?
 
-Sərv qamətintək saçların uzun -
-Qala kəməndidir - ona and olsun!
+İçi məlhəm dolu o dodaqları
+Ver mənə, qurtarmaz onların barı.
 
-İlan ovsunlayan qara telinə,
-Uca gərdəninə, incə belinə,
-
-And olsun nərgizdən xumar gözünə,
-Sünbül saçlarına, bahar üzünə.
-
-Otuz iki dənə lələ and olsun,
-O yaqut qıfıla, ləbə and olsun.
-
-O aşiq öldürən badam gözlərin,
-O şirin gülüşlü innaba yəmin.
-
-O ağ çənəndəki quyuya qəsəm,
-Ondan kim su içsə bilməz kədər, qəm.
-
-Halqa buxağına and olsun, canan,
-Günəşdə sallanmış sudur sanasan.
-
-Qəsəm qoynundakı o bir cüt nara,
-Narınc girdəliyi vermiş onlara.
-
-Gümüş barmaqlara edirəm yəmin,
-Qaqum görsə yanar həsəddən yəqin.
-
-And olsun o zərif biləklərə ki,
-Durmuşdur civədə xam gümüş təki.
-
-O büllur təninə, incə belinə,
-Büllur ki, dəyməmiş insan əlinə.
-
-Gümüş baldırına qalmamış sözüm,
-Tərif etsəm, gecə yatmaram özüm.
-
-Gözdən də dəyərli ayaq tozuna,
-Nə yaxşı and içdim, qurban gözünə!
-
-Taleyim yar olsa, yetişəm ona,
-Canımda yer vardır öylə canana.
-
-Nə qədər ki, sağam, getməz könlümdən.
-Dünyaya şah olsam, ona qulam mən.
+O abi-həyatdan nə olar ki, sən
+Bu yazıq yoxsula bir pay verəsən?!"

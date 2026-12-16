@@ -12,101 +12,122 @@ sourceNote: 'https://archive.org/details/XosrovVirin-NizamiGncvi'
 isDefault: true
 status: PUBLISHED
 ---
-Barbəd beylə gözəl hava çaldısa
-Ondan yaxşısını çaldı Nikisa.
+Barbəd nəğməsini bitirdi, durdu,
+Nikisa mizrabı tellərə vurdu.
 
-Novruz gülü kimi açıldı əvvəl,
-Novruz pərdəsində oxudu qəzəl:
+Hasari adlanan incə pərdədən
+Belə bakirələr çıxdı pərdədən:
 
-"Səni görən gözüm nə bəxtiyardır,
-Astanan mənimçün bir laləzardır.
+"Qəlbim torpaq oldu, ey sərv, sənə,
+Sərvtək üstümə kölgə sərsənə!
 
-Xəyalın könlümə olub pasiban,
-Dərdimin gözünə tozundur dərman.
+Sən bu qara saçdan neçin qaçırsan?
+Məntək boynu bağlı tapmazsan, inan!
 
-Səndən əsir alır mənim dimağım,
-Səndən işıq alır səhər çırağım.
+Lovğalandımsa mən bir əmir kimi,
+Boynu bağlı gəldim bir əsir kimi.
 
-Sən mənim gözümsən, gözümə çıraq,
-Bu çıraq və şama sənsən gözəl bağ.
+Məni öz evinə qoymadın, demə,
+Asiman sığarmı bu viranəmə?
 
-İçdiyin nə meydir, dönmüsən yaza,
-Sənə düşür bu mey, iç, başla naza!
+Qarınca yuvası filə yararmı?
+Milçəkdə simürğün qüvvəti varmı?
 
-Hüsnün bir gənclikdir, görərsə hər kəs.
-Bu təzə gənclikdən can əsirgəməz.
+Quyuya sığarmı geniş kainat?
+Behişti qavrarmı kiçik ət, nəbat?
 
-Bir güzgü götürsən əlinə əgər,
-Öz eşqindən qəlbin yanıb ah çəkər.
+Qapıçıya layiq olmasa bir baş,
+Verilərmi ondan şahlara şabaş?
 
-O çin aynasından götür gözünü,
-Özünə çox baxan yeyər özünü.
+Baxma, dünən səni cana gətirdim.
+İndi bu canımı sənə yetirdim.
 
-Hər dəfə bir yeni naxış əks edən,
-Aynaya baxma gəl, ondan ayrıl sən.
+Xahiş eyləməyə yox məndə taqət,
+Kərəmindən umar könlüm şəfaət.
 
-Sənin aynan olsun mənim gözlərim.
-Onda ancaq səni, səni göstərim.
+Günahım böyükdür, lakin mən yenə
+Üzr üçün taparsam əgər bəhanə,
 
-And olsun tanrıya, uca göylərə,
-Sənsiz şirin ömrüm dönər zəhərə.
+Öpərəm torpağı qəlbim dolu ah,
+Əfv edərsən məni, əlbəttə, ey şah!
 
-Ləbim acı gəlir dodaqlarına
-Ki, udtək bu odu vurursan ona.
+Üzümü sürtərəm torpaqlara mən,
+Ta abır çıxınca üzümə yerdən.
 
-Bir miskini atdın, qoydun bu hala,
-Əcəb rəhmlisən, gəlmə zavala!
+Gəlib yalvararam sənə o qədər
+İqbalın əfvinə fərman göndərər
 
-Məndə bir zəhər var, səndə əlacı,
-Sənin günün xoşdur, mənimki acı.
+Şah talenaməsi belə göstərir:
+Peyklərin taleyi ay əlindədir,
 
-Güman edirdim ki, pis günə düşsəm,
-Olarsan köməyim, mən çəkmərəm qəm.
+Mənsə ay taleli peyk olduğumdan,
+Peyktək yoldayam, budur, hər zaman.
 
-İndi sərxoş olub belə düşürkən,
-Qıçımı bağladın, tutdun əlimdən.
+Sənə söyləməkçün sevimli dildar,
+Bu qaynar qəlbimdə gizli sözüm var.
 
-Kim yarın qəlbini xəncərlə dələr?
-Sevgili öldürmək mərdlikdir məgər?
+Sifariş gətirmiş bir qasidəm mən:
+Gətirdim borcunu gizli xəznəmdən.
 
-Hər saat sinəmə tikan vurursan,
-Vurma, oxşa barı vurduğun zaman.
+Ağzım xırdalıqdan naz etdi, ey yar!
+Gəlmiş hüzuruna indi günahkar.
 
-Bir dilsiz dərdini gətir dilinə,
-Bax bir göz ucuyla bu sevgilinə.
+Dilimdən alovlu bir dil yüksəldi,
+Budur, iki ləlim onunla gəldi.
 
-Qapına gəlmişəm, ehtiyacım var,
-Dar gündə insanın üzü bərk olar.
+Gözlərim türk kimi dar oldu əgər,
+İndi hindu kimi üzrə gəlmişlər.
 
-Yoxsa nə həddim var, polad hasardan
-Küləkdə çıxardam çırağı asan.
+Yay, kiriş gördünsə bu qaşlarımdan,
+Ox vur, səndə də var eylə bir kaman.
 
-Bir zaman yüksəkdən səcdə edərdim,
-İndi kənizinəm, qəlbimdə dərdim.
+Boyun qaçırmışdı saçım əmrindən,
+Getməyinlə ona cəza verdin sən.
 
-Gəl tökmə qanımı, bir tək bütpərəst,
-İnan ki, Kəbəyə nöqsan gətirməz.
+Qəmzəm sərxoş vaxtı bir ox atdı, bax,
+Ayıq vaxtı gəldi səcdənə ancaq.
 
-İndi ki, üzündən ayırdın məni,
-Uzaqdan seyr edim barı qoy səni.
+Səni görən saçım oldu pərişan,
+Vurmuşam zəncirə, bax, özün, inan.
 
-Fikrinlə yaşayır gəncliyim, bilsən,
-Sayaram günləri bu ümidlə mən.
+Başımı məşəltək qapından saldım.
+Şam kimi canımı məşələ aldım.
 
-Ah, bir gün qoynuma girəsən bitab,
-Çəngin naləsilə verəsən şərab.
+Xəttin qan tökməyi etsə ixtiyar,
+Xətdən nöqtə kimi çıxmaram kənar.
 
-Saçını gecə mən tutub öpərək,
-Öləydim qarşında səhər şamıtək!
+Etina etməsə xəyalın mənə,
+Göz yaşı tökərəm ətəklərinə.
 
-Ləbin şərabından məst olsam əgər,
-Ayılmaram bir də məşhərə qədər.
+Qanımı o əqiq ləblər içsələr,
+Mirvari dişlərim onları kəsər.
 
-Kənizin olmaqdır mənim niyyətim,
-Hicranına daha yoxdur taqətim.
+Barı dərilməmiş bir bağam, zəngin,
+Qapısı bəllidir, açarı gizlin.
 
-Verdim sənə bəxtin ixtiyarını,
-Ya öldür, ya dirilt bu dildarını.
+Əgər ki, narıma göstərib həvəs,
+Əl vurmaq istəsə səndən qeyri kəs,
 
-Sənin qabağında mən ölsəm, inan,
-Xoşdur ayrı qalıb tək yaşamaqdan."
+Məst edib işvəmin üzüm suyuyla,
+Ümidsiz, əliboş salaram yola.
+
+Sənin şəkər dolu dodaqlarından
+Qeyri, badamıma olmaz toxunan.
+
+Fındıqtək daş altda qalsam da bitab,
+Səndən başqasına çatmaz bu innab.
+
+Səndən başqa biri püstəmçün yana,
+Püstə ağzı kimi gülərəm ona.
+
+Görsəm turuncuma mail hər kimi,
+Tikan üstə qalar turunclar kimi.
+
+Dərmək istəyəndə mənim xurmamı,
+Ancaq tikan görər əlimdən hamı.
+
+Kim mənim almama meylini salsa,
+Uşaqtək tovlaram mum almalarla.
+
+Ay qalxsa göylərə, gün düşsə yerə,
+Bu bar qismət olmaz özgə əllərə."
