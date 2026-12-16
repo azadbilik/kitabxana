@@ -1,3 +1,4 @@
+import { withoutFootnoteMarks } from '../common/utils/footnotes';
 import { foldAz } from '../common/utils/slug';
 
 /**
@@ -29,9 +30,7 @@ const escapeHtml = (text: string) =>
   text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /** Escaped text with line breaks shown as " / ", for one-line snippets. */
-/** Footnote numbers are no part of the sentence, and their tags would be shown as text */
-const unmarked = (text: string) => text.replace(/<sup>[^<]*<\/sup>/g, '').replace(/<\/?sup>/g, '');
-const flatHtml = (text: string) => escapeHtml(unmarked(text).replace(/\s*\n\s*/g, ' / ').replace(/\s+/g, ' '));
+const flatHtml = (text: string) => escapeHtml(withoutFootnoteMarks(text).replace(/\s*\n\s*/g, ' / ').replace(/\s+/g, ' '));
 
 export interface Terms {
   whole: string[];

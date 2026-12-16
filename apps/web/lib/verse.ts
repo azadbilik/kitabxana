@@ -168,7 +168,7 @@ export function lineCount(html: string): number {
 export function incipit(html: string): string | null {
   const first = html.match(/<p[^>]*>([\s\S]*?)(?:<br\s*\/?>|<\/p>)/);
   if (!first) return null;
-  const text = first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const text = first[1].replace(/<sup>[^<]*<\/sup>/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
   return text || null;
 }
 

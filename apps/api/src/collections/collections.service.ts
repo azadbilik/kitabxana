@@ -6,6 +6,7 @@ import { CreateCollectionDto, UpdateCollectionDto } from './dto/create-collectio
 import { QueryCollectionsDto } from './dto/query-collections.dto';
 import { paginatedResult, paginationArgs } from '../common/utils/pagination';
 import { slugify, uniqueSlug } from '../common/utils/slug';
+import { withoutFootnoteMarks } from '../common/utils/footnotes';
 import { publishedArtworks } from '../common/utils/artwork';
 import { ScansService } from '../downloads/scans.service';
 import { withPlayParts, playParts } from './parts';
@@ -17,9 +18,8 @@ import { withPlayParts, playParts } from './parts';
  */
 export function openingLines(body: string, verse: boolean): { text: string; verse: boolean } | null {
   const clean = (s: string) =>
-    s
+    withoutFootnoteMarks(s)
       .replace(/^#+\s.*$/gm, '')
-      .replace(/<sup>.*?<\/sup>/g, '')
       .replace(/<[^>]+>/g, '')
       .replace(/[*_`>]/g, '')
       .replace(/\[(.*?)\]\(.*?\)/g, '$1')

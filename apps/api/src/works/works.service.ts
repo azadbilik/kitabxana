@@ -1,3 +1,4 @@
+import { withoutFootnoteMarks } from '../common/utils/footnotes';
 import { publishedArtworks } from '../common/utils/artwork';
 import { Injectable, NotFoundException, OnApplicationShutdown } from '@nestjs/common';
 import { Language, Prisma } from '@prisma/client';
@@ -66,7 +67,7 @@ function hash(text: string) {
 
 /** Opening lines of a poem. Some imports put a blank line after every verse, so blanks are skipped. */
 function excerpt(body: string, max = 4) {
-  return body
+  return withoutFootnoteMarks(body)
     .split('\n')
     .map((line) => line.replace(/^[#>*\s-]+/, '').trim())
     .filter(Boolean)
