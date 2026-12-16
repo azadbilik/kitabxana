@@ -238,14 +238,14 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
 
 /** What is still missing of an author the site has: titles, shown after "Not yet on the site" */
 export const GAPS: Record<string, string> = {
-  nizami: 'Lirik divan (qəzəllər, qəsidələr, rübailər)',
   fuzuli: '«Rind və Zahid» · «Səhhət və Mərəz» · ərəbcə divan · «Mətləül-etiqad»',
   'cahansah-heqiqi': 'Türkcə və farsca divanın çoxu',
   'sari-asiq': 'Bayatıların çoxu',
-  talibov: '«Kitabi-Əhməd» · «Məsalikül-möhsinin»',
+  talibov: '«Kitabi-Əhməd»',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin IV–V cildləri',
-  'resid-efendiyev': 'Hekayələr və pyeslər',
+  'resid-efendiyev': 'Pyeslərin bir qismi',
+  'seyyad-aran': '«Soyuq Günəş»',
   qenizade: 'Əsərlərin çoxu',
 };
 
@@ -350,18 +350,14 @@ export const MISSING: Missing[] = [
   { name: 'Mir Mehdi Etimad', years: '1900–1981', era: 'south', branch: 'poetry' },
   { name: 'Mirzə Tağıxan Rafət Təbrizi', years: '1885–1920', era: 'south', branch: 'poetry' },
   { name: 'Yadulla Məftun Amini', years: '1926–2022', era: 'south', branch: 'poetry' },
-  { name: 'Bayram Bayramov', years: '1918–1994', era: 'thaw', branch: 'prose' },
   { name: 'Nahid Hacızadə', years: '1936–2018', era: 'thaw', branch: 'prose' },
   { name: 'Əjdər Ağayev', years: '1937–2018', era: 'thaw', branch: 'poetry' },
   { name: 'Məmmədağa Sultanov', years: '1910–1991', era: 'thaw', branch: 'poetry' },
   { name: 'Həmid Herisçi', years: 'd. 1961', era: 'independence', branch: 'prose' },
   { name: 'Eldar İsgəndərzadə', years: 'd. 1964', era: 'independence', branch: 'poetry' },
-  { name: 'Kənan Hacı', years: 'd. 1975', era: 'independence', branch: 'poetry' },
   { name: 'Faiq Balabəyli', years: 'd. 1964', era: 'independence', branch: 'poetry' },
   { name: 'Mübariz Örən', years: 'd. 1967', era: 'independence', branch: 'prose' },
-  { name: 'Rəşad Məcid', years: 'd. 1964', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
-  { name: 'Səyyad Aran', years: 'd. 1952', era: 'independence', branch: 'prose', note: '«Soyuq Günəş»' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
   { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
 ];

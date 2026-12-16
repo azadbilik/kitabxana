@@ -74,6 +74,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations('home');
+  const tTags = await getTranslations('tags');
   const labels = await getLabels(locale);
   const kind = (genre: string) => labels.genre(genre) ?? '';
   const note = (b: BookSummary) => bookCount(t, b);
@@ -218,7 +219,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           {themes.length > 0 && (
             <div className="home-browse-group">
               <p className="home-browse-label">{t('themes_label')}</p>
-              <TagPills tags={themes} locale={locale} label={t('themes_label')} />
+              <div className="works-themes">
+                <TagPills tags={themes} locale={locale} label={t('themes_label')} />
+                <Link prefetch={false} href={localePath(locale, '/tags')} className="more works-themes-all">{tTags('all_tags')} →</Link>
+              </div>
             </div>
           )}
           <div className="home-browse-group">
