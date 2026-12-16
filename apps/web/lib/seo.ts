@@ -111,6 +111,7 @@ export function plainLines(text: string | null | undefined): string[] {
   if (!text) return [];
   return text
     .replace(/<\/(p|div|h\d|li)>|<br\s*\/?>/gi, '\n')
+    .replace(/<sup>\s*[\d–-]+\s*<\/sup>/gi, '') // footnote numbers
     .replace(/<[^>]+>/g, '')
     .replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, e) => entities[e])
     .replace(/[#*_>`]/g, '')

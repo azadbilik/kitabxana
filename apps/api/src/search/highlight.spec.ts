@@ -128,6 +128,10 @@ describe('excerpt and snippet', () => {
     expect(snippet(text, queryTerms('gül'))).toMatch(/^<mark>gül<\/mark> açdı\./);
   });
 
+  it('leaves footnote numbers out', () => {
+    expect(snippet('qızıl gül<sup>12</sup> və tikan', queryTerms('gül'))).toBe('qızıl <mark>gül</mark> və tikan');
+  });
+
   it('escapes HTML', () => {
     expect(snippet('<i>gül</i> & tikan', queryTerms('gül'))).toBe('&lt;i&gt;<mark>gül</mark>&lt;/i&gt; &amp; tikan');
   });

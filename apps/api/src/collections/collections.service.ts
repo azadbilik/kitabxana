@@ -13,12 +13,14 @@ import { withPlayParts, playParts } from './parts';
 /**
  * A book's opening, from its first work's markdown: up to four lines of verse, or the first
  * paragraph of prose cut at a sentence end near 320 characters. Headings, stage directions
- * in brackets and markdown marks are left out; null when nothing readable remains.
+ * in brackets, footnote numbers and markup are left out; null when nothing readable remains.
  */
 export function openingLines(body: string, verse: boolean): { text: string; verse: boolean } | null {
   const clean = (s: string) =>
     s
       .replace(/^#+\s.*$/gm, '')
+      .replace(/<sup>.*?<\/sup>/g, '')
+      .replace(/<[^>]+>/g, '')
       .replace(/[*_`>]/g, '')
       .replace(/\[(.*?)\]\(.*?\)/g, '$1')
       .trim();
