@@ -41,7 +41,7 @@ Sənin sahibin idi məne zəng vuran. Yə’ni səni mənə satan adam. Deyəsə
 
 *(Yenə zəng. Qadın yenə qapıya yaxınlaşır. Sonra hiss edir ki, bu, telefon zəngidir. Jurnal stoluna yaxınlaşıb dəstəyi götürür.)*: Hə, salam! Necəsən? Səsini eşidək. Mən ə’la! (Pauza) Ha-ha-ha! (Gülür). Ərə getmişəm. Hə, doğru sözümdür. İnanmırsan? (Gülür). Niyə? Bəyəm subay qalmaq elə mənim alnıma yazılıb?! HAMI SƏNİN KİMİ OLA BİLMƏZ Kİ! MAŞALLAH.
 
-NƏ VAXT ÜRƏYİҢƏ DÜŞÜR, ÖZÜNƏ Ə'LA KAVALER TAPIRSAN.
+NƏ VAXT ÜRƏYİNƏ DÜŞÜR, ÖZÜNƏ Ə'LA KAVALER TAPIRSAN.
 
 VALLAH, SƏNİN TİLSİMİN VAR. MƏNƏ RAST GƏLƏNLƏRİN
 
