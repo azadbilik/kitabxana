@@ -1,0 +1,33 @@
+---
+slug: xalq-hezret-eli
+sourceId: turuz-antologiya-agdas-t32
+titleAz: Həzrət Əli
+authorSlug: xalq
+collectionSlug: xalq-revayetler
+originalLang: AZ_LATIN
+scriptDirection: LTR
+genre: PROSE
+order: 525
+sourceNote: >-
+  https://turuz.com/storage/users/bey-2016-1/0040-(16)Aghdash_Folkloru.pdf#page=85
+status: DRAFT
+---
+### I mətn
+
+Bir gün də, deyir, Həzrət Əli dini bərpa eliyirdi. Bu dini bərpa eliyəndə, məsəlçün, Gəncədən çıxır İsmayıllıya gedir atdı, Düldülnən. İsmayıllıda, məsəlçün, dini təbliğ eliyir, camatı dinə dəvət eliyir, gəlmiyəni öldürür, neynir. Qayıdır gəlir Gəncəyə. Başdıyır bu Düldül Allah-talaya şikayət eliyir. Deyir: «Ya rəbbi, deyir, Gəncədən İsmayıllıya gəlirəm, yornux olanda gecə də qayıdıram Gəncəyə. Bu yorlarda yoruluram. Mən də canam. Sən bu Həzrət Əliyə deyə bilmirsənmi ki, bir yerdə axşamlıyax, genə başdıyax işimizə. Allah-tala Həzrət Cəbrayılı göndərir ki, get, Həzrət Əliyə deynən qayıdanda qənşərinə hardan qəbirstannıx düşsə, girsin qəbir əhlindən öy alsın rahatdıx istəyən kimi. Ona atına da, özünə də yer olajaxdı. Orda gejə dincəlsin, səhər öz işinə getsin, davam eləsin. Bu gəlir elə bir qəbirstannığa rast düşəndə gəlir girir qəbirstannığa. Gedir qəbir əhlinin birinin baş ağacının üstündə durur, deyir: «Ey qəbir əhli, beyjəlik məni Allah qonağı saxla». Rəvayətin deməyinə görə, görməmişəm, eləməmişəm, qəbir aralanır, deyir: «Özəə də yerim var, ataa da yerim var, buyur gəl içəri». Həzrət Əli atını salır, girir içəri, görür ki, qıraxda bir yer var atını saxlamağa. Pərdə çəkilib qabağına. Bir oğlan da oturub burda. Hə. Bunnan görüşür, eliyir. Həzrət Əli girəndə görür ki, bu oturduğu otağın içində bu küşdə də örtük çəkilib, o küşdə də örtük çəkilib. Deyir: «Bu örtük nədi?» Deyir: «Xəbər alma». Deyir: «Nətəər xəbər alma, mən sənin qonağınam, sənin dərdəə şərik olmalıyam. Örtüklər nədi? Bunun mənasını mənə deginən». – «Gəl, dedi, sən məni tərpətməginən, dərdimi artırmaginən». Deyir: «Yox, məə bunu diginən». Hə. Başdıyır bu, deyir: «Bunun biri mənim anamdı, biri atamdı». Deyir: «Bu nə deyən sözdü?» Bu başdıyır pərdəni çəkir. Deyir: «Mən dua eliyəjəm, sən də amin de». Deyib: «Onun biri anamdı, biri atamdı, xıncır olublar olar».
+
+– Xıncır nədi?
+
+– Demək, vəşi bir heyvan sifətində. Vəşi, məəçün, donuz kimi, ayı kimi, heylə şəkildədi bu. Başdıyır dua eliyir, bular insan olur, çöyrülüb Allah tərəfindən insan olub. Pərdəni çəkir. Pərdəni çəkən kimi başdıyır bu oğluna deyir ki, ay oğul, burda da qonax? Öydə sənin qonağının əlindən bezar olduq. Gündə qonaqnan gəldin öyümüzə, yedin-işdin, kef elədin. Biz daa qab-qaşıx yumaxdan bezar oldux. Atası dedi: «Mən qazanıb gətirirəm, sən ona-buna yedizdirirsən. Burda da qonax?» Deyəndə Həzrət Əli Allah-talaya deyir ki, ya rəbbi, səyf eləmişəm. Başa düşməmişəm, bilməmişəm bu sirri. Təzdən olar xıncır olur. Belə əhvalatdar olubdu Həzrət Əlinin dövründə, qardaş.
+
+### II mətn
+
+Bir gün də, deyir, qəbirstannıxdan keçirdi. Qəbirstannıxdan çox zığıltı səsi gəlir. Bu zığıltı səsi gələndə dedi ki, ay qəbir əhli, nolub, niyə zığıldayırsan, nədi sənin dərdin, nədi sənin əzabın? Dedi: «Mən o qədər u dünyada pis işdər işdəmişəm ki, Allah-tala onun əzabını alır məndən». Dedi: «Sənin öydə ayləndən kimin var?» Dedi: «Heş kəsim yoxdu, bir uşağım var». Deyir: «Bəs o harda olur?» Deyir: «Boyaxçının yanıda qab-qacax yuyur». Hə. Bu boyax boyayannarın qabınıqacağını yuyur. Həzrət Əli gəlir kəndə. Gələndə xəbər alır bunu, şəxsi. Xəbər alır, örgənir, görür ki, bunun oğlu var. Oğlu görür ki, arxın qırağında boyax yuyur. Deyir: «A bala, o atana niyə bir Quran oxutdurmursan, xeyrat vermirsən?» Diib: «Ə kişi, nəyim var, nə verim? Yiyirəm burda, çıxıb gedirəm. Mənə pul vermir, para vermir. Bunnan mən dolanıram. Nəyim var ki, sənə pul verəm, atama, anama hələ bir Quran da oxutduram. Heş nəyim yoxdu». Deyir: «A bala, versən verərsən». Diib: «A kişi, hardan verim?» Allah bunun nitqinə salır, deyir: «Bala, u qabda yuduğun u kirli sudan da olsa, verərsən». Deyəndə, deyir, bir balıx, u vaxtı sel gəlib, arxın yanına düşübdü. Suyu quruyub, balıx orda can verir, ölüm halındadı. Başdıyır bu sudan, deyir, alır, tulluyur, alır tulluyur. Həzrət Əli görür ki, balıx düşdü suya. Bu uşağın xəbəri yoxdu. Deyir: «A bala, bəsdi. Verdiyin xeyratı Allah qəbul eləsin. Bəsdi». Danakı gün gənə gedəndə burdan görür ki, qəbir əhlindən səs gəlir. Deyir: «Ey qəbir əhli, nətəərsən?» Deyir: «Allah, deyir, səbəbkardan da razı olsun, oğlumdan da razı olsun, məə ehsan verdi, deyir. Allah onun ehsanını qəbul elədi, məni əzabdan qutardı». Rəvayətin danışmağına görə, qojaların danışmağına görə, belə bir şey eşitmişəm. Bunu gözümnən görməmişəm, bir şey eləməmişəm.
+
+### III mətn
+
+Həzrət Əli öz-özünə fikirləşir, deyir ki, görəsən mənim kimi pəhlivan varmı? Ona deyirlər ki, filan qəbirstannığa get, orda Rüstəm adlı bir pəhlivan dəfn olunubdu. Onnan söhbət elə. Həzrət Əli gedib qəbirstannığa. Rüstəmi üç dəfə çağırıb. Rüstəm hay verib. – «Mən Həzrət Əliyəm, sənnən görüşməyə gəlmişəm». Rüstəm deyir ki, onda Zülfüqarı aşağı sal, mən tutum, qaldır. Əli Zülfüqarı qəbrə endirir. Rüstəm qılıncdan tutur. Əli nə qədər çalışır, dizləri torpağa girir, lakin Rüstəm yerindən tərpənmir. Rüstəm deyir ki, ayə, niyə qaldırmırsan? Həzrət Əli cavab verib ki, ay Rüstəm, yarıya qədər dizlərim torpağa girib, səni qaldıra bilmirəm. Rüstəm ona cavaf verir ki, ya Əli, sənə aslanım deyən adam mənə pişiyim desəydi, dağı dağ üstə qoyardım.
+
+### IV mətn
+
+Həzrət Əliyə deyir ki, Allahın məsəli, Məhəmməd peyğəmbər, bu kişiynən get sən. Gəlir deyir: «Sən məni oranın hökumətinə sat, sən dolan, görəh mən nağarajam». Demək, bu Tərtər çayının üstündə də bir əjdaha variymiş. Bura su işməyə gedə bilən yox idi. Kimə su lazım olsa, bir boşqab aş, bir də bir uşax apararmış nöybə çatanda, mal novatı kimi. Həzrət Əliyə də oranın hökuməti deyir ki, sən öküzləri güdəjəksən. Nə bilir bu Həzrət Əlidi. Nəsə, öküzün birinimi, ikisinimi canavar yiyir. İndi şəhərdəndi da gedəsi adam ora, u döyün qabağına. Döy oturub ha orda. U deyir ki, aparın Əlini. Həzrət Əlini aparırlar. Kasıb adamdı da. Əli balaca adam olub diyilənə görə. Aparanda görüb bir arvad da ağlıya-ağlıya bir uşağın qolundan tutub, bir sini də aş gedir. – «A bala, kətdən də məni göndərdilər da, mənim nobatımdı» – diyəndə deyib: «O aşı ver məə». Yiyib, deyib: «U uşağı da qaytar get geri, su gələjək». Nəsə, gedib ora, görüb ki, bir dənə adam gəlir. Nə yiməyi yox, nə işməyi yox. Ayə, bunun boynunu vurun, nağarın. Həzrət Əli Zülfüqarı sıyrıb düşür bunun üstünə. Okqədər ki, buları qırıbdı, bu Tərtər çayınnan görüblər ki, su qan axıb gəlir. Tərtər sözü ərəb sözüdü. Tərtəmiz deməkdi. U çayın adı qalıbdı Tərtər. Yanı tərtəmizdi, bu sudan işmək olar. Yanı undan sonra bu su gəlibdi.
