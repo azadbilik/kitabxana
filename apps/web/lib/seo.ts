@@ -104,6 +104,35 @@ export function fitTitle(main: string, tail = '', max = TITLE_BUDGET): string {
   return `${atWord.replace(/[\s,.;:—–-]+$/, '')}…${tail}`;
 }
 
+const sameTitle = (a: string, b: string) => {
+  const bare = (s: string) => s.toLocaleLowerCase('az').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  return bare(a) === bare(b);
+};
+
+/** A part's own name is kept whole up to this length, and its book's name cut no shorter than BOOK_MIN */
+const PART_MAX = 44;
+const BOOK_MIN = 18;
+
+/**
+ * The page title of a work that is a part of a book: "Birinci məclis · Ac həriflər — Nəcəf bəy Vəzirov"
+ * (one playwright may have a dozen first acts). When it runs long the book's name is cut before the
+ * part's: "Birinci hissə, on birinci fəsil" without its end is every chapter of the book. The book is
+ * left out when the part's own name has it.
+ */
+export function partTitle(part: string, bookTitle: string | null | undefined, tail: string): string {
+  if (!bookTitle || part.toLocaleLowerCase('az').includes(bookTitle.toLocaleLowerCase('az'))) return fitTitle(part, tail);
+  const name = fitTitle(part, '', PART_MAX);
+  const book = fitTitle(bookTitle, '', Math.max(TITLE_BUDGET - name.length - tail.length - 3, BOOK_MIN));
+  return `${name} · ${book}${tail}`;
+}
+
+const BOOK_WORD: Record<string, string> = { az: 'kitab', ru: 'книга', en: 'book' };
+
+/** A book's page title: "Böyük məhəbbət (kitab)" when a work in it has the book's own name, so the two pages differ */
+export function bookPageTitle(title: string, workTitles: (string | null | undefined)[], locale: string): string {
+  return workTitles.some((w) => w && sameTitle(w, title)) ? `${title} (${BOOK_WORD[locale] ?? BOOK_WORD.az})` : title;
+}
+
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
 
 /** Lines of plain text from markdown or HTML, with markup and blank lines dropped. */

@@ -1,6 +1,6 @@
 import { withoutFootnoteMarks } from '../common/utils/footnotes';
 import { publishedArtworks } from '../common/utils/artwork';
-import { Injectable, NotFoundException, OnApplicationShutdown } from '@nestjs/common';
+import { Injectable, NotFoundException, OnApplicationBootstrap, OnApplicationShutdown } from '@nestjs/common';
 import { Language, Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { SearchService } from '../search/search.service';
@@ -118,7 +118,7 @@ const RANDOM_TTL_MS = 5 * 60_000;
 const VIEW_FLUSH_MS = 5 * 60_000;
 
 @Injectable()
-export class WorksService implements OnApplicationShutdown {
+export class WorksService implements OnApplicationBootstrap, OnApplicationShutdown {
   constructor(
     private prisma: PrismaService,
     private search: SearchService,
@@ -133,6 +133,11 @@ export class WorksService implements OnApplicationShutdown {
   private similar = SimilarIndex.load();
   private views = new Map<string, number>();
   private viewTimer: NodeJS.Timeout;
+
+  /** The works list's default order takes two seconds to work out: ready before the first reader asks */
+  onApplicationBootstrap() {
+    void this.findAll({ sort: 'popular', books: 'whole', incipit: 'az', limit: 30 } as QueryWorksDto).catch(() => undefined);
+  }
 
   async onApplicationShutdown() {
     clearInterval(this.viewTimer);
@@ -161,6 +166,31 @@ export class WorksService implements OnApplicationShutdown {
   }
 
   private orders = new Map<string, { ids: string[]; expires: number }>();
+  private ordersLoading = new Map<string, Promise<string[]>>();
+
+  /**
+   * An order by its key, kept for ORDER_TTL_MS. Once its time is up the old one is given while a
+   * new one is worked out, once for everyone asking; only an order never asked for is waited for.
+   */
+  private async keptOrder(key: string, load: () => Promise<string[]>): Promise<string[]> {
+    const hit = this.orders.get(key);
+    if (hit && hit.expires > Date.now()) return hit.ids;
+    let loading = this.ordersLoading.get(key);
+    if (!loading) {
+      loading = load()
+        .then((ids) => {
+          this.orders.delete(key); // set again at the end: the least recently refreshed goes first
+          if (this.orders.size >= ORDER_CACHE_MAX) this.orders.delete(this.orders.keys().next().value!);
+          this.orders.set(key, { ids, expires: Date.now() + ORDER_TTL_MS });
+          return ids;
+        })
+        .finally(() => this.ordersLoading.delete(key));
+      this.ordersLoading.set(key, loading);
+    }
+    if (!hit) return loading;
+    loading.catch(() => undefined); // the old order stays; the next request tries again
+    return hit.ids;
+  }
 
   /**
    * Every matching work's id in an order the database cannot produce itself:
@@ -170,11 +200,12 @@ export class WorksService implements OnApplicationShutdown {
    *   turns, each giving its most-read work not yet listed, in book order where reads tie —
    *   so the first page is thirty authors' best-read works, not thirty works of one author.
    */
-  private async orderedIds(where: Prisma.WorkWhereInput, sort: 'title' | 'popular', titleLang: UiLang = 'az', grouped = false) {
+  private orderedIds(where: Prisma.WorkWhereInput, sort: 'title' | 'popular', titleLang: UiLang = 'az', grouped = false) {
     const key = `${sort}|${titleLang}|${grouped}|${JSON.stringify(where)}`;
-    const hit = this.orders.get(key);
-    if (hit && hit.expires > Date.now()) return hit.ids;
+    return this.keptOrder(key, () => this.loadOrder(where, sort, titleLang, grouped));
+  }
 
+  private async loadOrder(where: Prisma.WorkWhereInput, sort: 'title' | 'popular', titleLang: UiLang, grouped: boolean) {
     let ids: string[];
     if (sort === 'title') {
       const field = ({ az: 'titleAz', ru: 'titleRu', en: 'titleEn' } as const)[titleLang];
@@ -221,26 +252,19 @@ export class WorksService implements OnApplicationShutdown {
         for (const a of authors) if (a.works[round]) ids.push(a.works[round].id);
       }
     }
-
-    if (this.orders.size >= ORDER_CACHE_MAX) this.orders.delete(this.orders.keys().next().value!);
-    this.orders.set(key, { ids, expires: Date.now() + ORDER_TTL_MS });
     return ids;
   }
 
   /** Ids of the works any of the filters lets in, by year (none last), then id; cached like the orders */
-  private async idsByYear(wheres: Prisma.WorkWhereInput[]) {
-    const key = `year|${JSON.stringify(wheres)}`;
-    const hit = this.orders.get(key);
-    if (hit && hit.expires > Date.now()) return hit.ids;
-    const found = await Promise.all(wheres.map((where) => this.prisma.work.findMany({ where, select: { id: true, year: true } })));
-    const years = new Map(found.flat().map((w) => [w.id, w.year ?? Infinity]));
-    const ids = [...years.keys()].sort((a, b) => {
-      const [x, y] = [years.get(a)!, years.get(b)!];
-      return x === y ? (a < b ? -1 : 1) : x - y;
+  private idsByYear(wheres: Prisma.WorkWhereInput[]) {
+    return this.keptOrder(`year|${JSON.stringify(wheres)}`, async () => {
+      const found = await Promise.all(wheres.map((where) => this.prisma.work.findMany({ where, select: { id: true, year: true } })));
+      const years = new Map(found.flat().map((w) => [w.id, w.year ?? Infinity]));
+      return [...years.keys()].sort((a, b) => {
+        const [x, y] = [years.get(a)!, years.get(b)!];
+        return x === y ? (a < b ? -1 : 1) : x - y;
+      });
     });
-    if (this.orders.size >= ORDER_CACHE_MAX) this.orders.delete(this.orders.keys().next().value!);
-    this.orders.set(key, { ids, expires: Date.now() + ORDER_TTL_MS });
-    return ids;
   }
 
   private wholeIndex: { books: WholeBook[]; expires: number } | null = null;
@@ -385,7 +409,11 @@ export class WorksService implements OnApplicationShutdown {
               whereParts([{ id: { in: firstIds } }]),
             ]);
       const pageIds = ids.slice(skip, skip + take);
-      const found = await this.prisma.work.findMany({ where: { id: { in: pageIds } }, select });
+      // Visibility asked again: a kept order may still name a work unpublished since
+      const found = await this.prisma.work.findMany({
+        where: { id: { in: pageIds }, ...(query.all !== 'true' && VISIBLE_WORK) },
+        select,
+      });
       const byId = new Map(found.map((w) => [w.id, w]));
       const data = pageIds.map((id) => byId.get(id)).filter((w): w is (typeof found)[number] => !!w);
       return paginatedResult(await withIncipits(data), ids.length, page, limit);
@@ -504,7 +532,8 @@ export class WorksService implements OnApplicationShutdown {
         },
         collection: {
           // id: the reader's marks on the book follow the reading of this work
-          select: { id: true, slug: true, titleAz: true, titleRu: true },
+          // isWhole: a part's page title names its book
+          select: { id: true, slug: true, titleAz: true, titleRu: true, titleEn: true, isWhole: true },
         },
         translations: {
           where: { status: 'PUBLISHED' },

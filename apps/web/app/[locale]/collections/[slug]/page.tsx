@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { api, notFoundOn404 } from '@/lib/api';
 import { localized, periodLabel } from '@/lib/locale';
-import { breadcrumbLd, pageMetadata, publisherLd, sameAs, SITE_URL } from '@/lib/seo';
+import { bookPageTitle, breadcrumbLd, pageMetadata, publisherLd, sameAs, SITE_URL } from '@/lib/seo';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { ArtworkGallery } from '@/components/artworks/ArtworkGallery';
 import { GALLERY_FIRST } from '@/lib/gallery';
@@ -54,7 +54,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   return pageMetadata({
     locale,
     path: `/collections/${slug}`,
-    title: `${title} — ${authorName}`,
+    title: `${bookPageTitle(title, collection.works.map((w: any) => localized(w, 'title', locale)), locale)} — ${authorName}`,
     description: `${authorName}, ${title}: ${firstWorks}${(collection.contents?.total ?? collection.works.length) > 5 ? '…' : ''}`,
     images: false,
     hreflang: listed,

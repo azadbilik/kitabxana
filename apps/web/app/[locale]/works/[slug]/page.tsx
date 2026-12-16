@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { workLocales } from '@irs-az/shared';
 import { api, getWorkOrRedirect, type MoreWork, type OtherWork, type TagRef } from '@/lib/api';
 import { localized } from '@/lib/locale';
-import { breadcrumbLd, excerpt, LANGUAGE_TAGS, pageMetadata, publisherLd, sameAs, SITE_URL, fitTitle } from '@/lib/seo';
+import { breadcrumbLd, excerpt, LANGUAGE_TAGS, pageMetadata, partTitle, publisherLd, sameAs, SITE_URL } from '@/lib/seo';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import {
@@ -244,13 +244,14 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const { titleFor } = await titleHelpers(locale);
   const { heading, number } = headingFor(work, titleFor(localized(work, 'title', locale) ?? work.titleAz, work.form), locale);
   const authorName = localized(work.author, 'name', locale);
+  const book = work.collection?.isWhole ? localized(work.collection, 'title', locale) : null;
   const listed = workLocales(work.originalLang, (work.translations ?? []).map((t: any) => t.language));
 
   return pageMetadata({
     locale,
     // Each reading page of a long text is its own page for search engines
     path: `/works/${slug}${page > 1 ? `?p=${page}` : ''}`,
-    title: fitTitle(heading, `${number ? ` (${number})` : ''}${page > 1 ? ` · ${(await titleHelpers(locale)).t('page_n', { n: page })}` : ''} — ${authorName}`),
+    title: partTitle(heading, book, `${number ? ` (${number})` : ''}${page > 1 ? ` · ${(await titleHelpers(locale)).t('page_n', { n: page })}` : ''} — ${authorName}`),
     description: await workDescription(work, locale, authorName),
     type: 'article',
     images: false,
