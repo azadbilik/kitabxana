@@ -1,0 +1,38 @@
+---
+workSlug: tusi-ikinci-fesil-baslangic-ve-son-ilk-yaradilisdan-gelib-sona-catma
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Əmirşah Əmirəhmədov
+year: 2002
+sourceNote: 'https://www.kitabxana.net/files/books/file/1348236259.pdf#page=20'
+isDefault: true
+status: DRAFT
+---
+Başlanğıc, ilk yaradılışdır, son isə o yaradılışa qayıtmaqdır: «Öz üzünü Allahın ilk yaradılışdan insanları yaratdığı sırf təkallahlı (hənif) dinə tut. Allahın yaratdığı dəyişməz – doğru din budur» (ər-Rum, 30). Çünki əvvəl Allah vardı, heç nə yox idi: «Allah var idi. Onunla birlikdə heç bir şey yox idi» (Hədis)<sup>1</sup>. Sonra [Allah] yaradılmışları yoxdan var etdi: «Axı Mən səni, sən qabaq heç bir şey olmadığın halda yaratdım» (Məryəm, 9). Sonda da yaradılmışlar yox olacaq, Allah (var olaraq) qalacaq: «Onun (yerin) üstündəki hər kəs yox (puç) olacaq, yalnız sənin böyük və möhtərəm Tanrın Özü qalacaq» (ər-Rəhman, 27). Çünki yaradılmışların (varlıqların) yoxluqdan sonra var olmaları yaradılışın (varlığın) başlanğıcı olduğu kimi, varlıqdan sonra yox olma da onların sonudur. Necə ki, gəlmək və getmək bir-birinin qarşılığı (əksi) olduqları halda, hər biri o birinin eyni də ola bilirlər: «İlk yaradılmışı (insanı) yaratdığımız kimi, onu yenidən (təkrarən) də yarada bilərik» (əl-Ənbiya, 104). Buna görə də başlanğıc (yaradılış, yaradılışın başlanğıcı) haqqındakı hökmdə Allah deyir (sual verir), insanlar cavab verir: «–Mən sizin Tanrınız deyiləmmi? Dedilər: – Bəli» (əz-Zümər, 71)<sup>2</sup>. Son haqqındakı Hökmdə isə Allah deyir (sual verir), elə Allah Özü də cavab verir: «–Bu gün hökm (ixtiyar) kimindir? – Bir və hər şeyi Özünə tabe edən Allahın» (Ğafir, 16)<sup>3</sup>. İnsanlar əvvəldə Allahdan vücuda gəldikləri, [ondan əvvəl] olmadıqları, sonra var olduqları üçün, varlıqdan sonra Allaha qayıdır: «Tanrının yanınadır qayıdış, sözsüz [,inan]» (əl-Ələq, 8), daha sonra yox olurlar: «Onun Özündən başqa hər şey həlak olur» (əl-Qəsəs, 88); «Başlanğıc Ondandır, [son] qayıdış da Onadır»<sup>4</sup>. Yoxluğun birincisi (əvvəli) Cənnətdə olmuşdur ki, Adəm orada vücuda gəlmişdir: «Sən qadınınla (arvadınla) birlikdə Cənnətdə sakin ol (qal)» (əl-Bəqərə, 35). Varlıq isə yoxluqdan [bu] dünyaya gəlməkdir: «Hamılıqla oradan enin!» (əl-Bəqərə, 38). [Hər şeyin] birləşərək yoxa çıxmasından («tövhiddə fəna»dan) ibarət olan ikinci yoxluq da Cənnətdədir (Cənnət yoxluğudur) ki, birləşmiş (ümumi) qayıdış yeri (son) oradadır: «Öz Tanrının yanına qayıt sən razılıqla, razı ol özündən. Keç ol bəndələrimdən, Cənnətimə buyur sən!» (əl-Fəcr, 28-30). Cənnətdən [bu] dünyaya gəlmək kamillikdən nöqsana üz tutmaq (yönəlmək) və [ilk] yaradılışdan (fitrətdən, yaradılış yerindən) düşməkdir. Şübhəsiz, insanların (yaradılmışların) Yaradandan (Xaliqdən) çıxması bu üsuldan başqa bir üsulla mümkün deyil. [Bu] dünyadan Cənnətə getmək isə nöqsandan kamilliyə üz tutmaq və [ilk] yaradılışa çatmaqdır. Şübhəsiz, insanların Yaradana qayıdışı bu üsuldan başqa bir üsulla baş tutmaz: «Allah yaradılmışları (varlıqları, insanları) yoxdan yaradır (var edir), sonra onları [yenidən] qaytarır, sonra Onun yanına qayıdacaqsınız» (ər-Rum, 11). Buna görə də birinci (əvvəl) [yaradılışdan, fitrətdən] enmədir (gəlmədir), ikinci yüksəlmə, qalxma. Birinci (əvvəl) işığın (nurun) batması (üful), sonra işığın çıxmasıdır (tüludur): «Allah göylərin və yerin nurudur» (ən-Nur, 35). Bu səbəbdəndir ki, başlanğıc kimi gecəni götürmüşlər ki, o gecə Qədir gecəsidir, son kimi gündüzü götürmüşlər ki, o gündüz Qiyamət günüdür. Qədir gecəsində «… mələklərlə ruh Tanrısının iznilə göylərdən yerə enər, [olarlar] hər bir işdən» [əl-Qədr (Qədir gecəsi), 4]. Qiyamət günündə: «Dırmanır mələklərlə ruh Onun hüzuruna bir günə ki, əlli min ilə olar bərabər» [əl-Məaric (Pillələr), 4]. Gecə gündüzlə, gün ayla, ay illə bitib kamilləşdiyi kimi, başlanğıc da son ilə bitib kamilləşir. Əgər başlanğıc Qədir gecəsi, son Qiyamət günüdürsə, onda Qədir gecəsi aya bərabərdirsə («Min aydan xeyirlidir Qədir gecəsi [bilsən]. Onda mələklərlə ruh göylərdən yerə enər…» – əl-Qədir, 3), Qiyamət günü ilə bərabərdir («O göylərdən yerəcən bütün işləri idarə edir, sonra onlar uzunluğu sizin saydığınız illərin mininə bərabər olan bir gündə Onun yanına qalxar (yüksələr) – əs-Səcdə, 5). Bu qayda ilə əgər başlanğıc günlə hesablansa: «Mən Adəmin torpağını əlimlə qırx səhər yoğurdum» (hədis)<sup>5</sup>, son illə hesablanmalıdır: «Surun bir çalınması ilə o biri çalınması arasındakı vaxt qırx ilə bərabərdir» (hədis)<sup>6</sup>. Beləliklə, əgər Qədir gecəsi min il uzunluğundadırsa («Min aydan xeyirlidir Qədir gecəsi [, bilsən]» – əl-Qədr, 3), Qiyamət günü əlli min il uzunluğundadır: «… bir gündə ki, əlli min ilə olur bərabər. Beləsə, səbrli ol sən, gözəl bir səbr göstər» (əl-Məaric, 4-5). Başlanğıcın rəmzi (muradı, məqsədi) olan (hesab olunan) Allahın salamı olmuş Musa tənzil (vəhy) sahibi (Allahın vəhy göndərdiyi peyğəmbər) və nurun (işığın) batma (qürub, üful) yeri olan Qərbin sahibidir (hesab olunur, sayılır): «Biz Musaya əmr (peyğəmbərlik) verəndə sən qərb tərəfdə deyildin» (əl-Qəsəs, 44); «Uca Allahın yazdığı ilk şey Tövratdır» (hədis)<sup>7</sup>. Sonun rəmzi olan Allahın salamı olmuş İsa tə’vil (təfsir, izah, yozum) sahibi (Musaya göndərilənlərin izahı göndərilmiş peyğəmbər) və nurun çıxma (tülu) yeri olan Şərqin sahibidir (Şərqdə zühur etmiş, fəaliyyət göstərmişdir): «Kitabda (Qur’anda) Məryəmi də xatırlat: onda ki, o öz ailəsindən uzaqlaşıb şərq tərəfdəki bir yerə çəkilmişdi» (Məryəm, 16); «Doğrusu, o, Qiyamətin bir əlamətidir» (hədis)<sup>8</sup>. Bu iki əlamətin (xüsusiyyətin) hər ikisini özündə birləşdirmiş Allahın salavatı və salamı olmuş Məhəmməd hər bir cəhətdən (mə’nada) bunların ikisinin arasında orta yer tutur, başqa bir cəhətdən (mə’nada) hər ikisindən uzaqdır. O bunları özündə ona görə (bu hökm ilə) birləşdirir ki, başlanğıcda öz yeri var: «Adəm su ilə gil (torpaq) arasında olanda mən peyğəmbər idim» (hədis)<sup>9</sup>; «Hər şeyin bir cövhəri var, yaradılışın da cövhəri özünə və ailəsinə Allahın salavatı və salamı olmuş Məhəmməddir» (hədis)<sup>10</sup> və sonda da həşr (Qiyamət) gününün şəfaətçisi (vasitəçisi) olaraq öz yeri: «Mən öz şəfaətimi öz ümmətimdən böyük günahlara batanlar üçün qoruyub (toplayıb) saxlamışam» (hədis)<sup>11</sup>. O ona görə (o hökmlə) bunların ikisinin arasında orta yer tutur ki, əgər dünyanın ortasından Qərbə üz tutanda (çevirəndə) istiqamət Musanın qibləsinə olur, Şərqə üz tutanda İsanın qibləsinə, bunların ikisinin arasına üz tutanda istiqamət özünə və ailəsinə Allahın salavatı və salamı olmuş Məhəmməd əl-Mustafanın qibləsinə olur: «Şərqlə Qərbin arası mənim qibləmdir» (hədis)<sup>12</sup>. O bunların hər ikisindən ona görə (o hökmlə) uzaqdır ki: «Doğrusu, o nə şərqdədir, nə qərbdə» (ən-Nur, 35)<sup>13</sup>; «Şübhəsiz, bunda düşünən (anlayan) adamlar üçün dəlillər (mö’cüzələr, sübutlar) var» (ər-Rə’d, 3; əl-Casiyə, 13; ər-Rum, 21; əz-Zümər, 42).
+
+<sup>1</sup> Bu da 4-cü çıxarışda göstərilən kitablarda olmayan hədislərdəndir.
+
+<sup>2</sup> Əslində ayədə belə deyilir: «– Yoxsa sizə sizin özünüzdən olan… peyğəmbərlər gəlməmişdir? Onlar dedilər: – Bəli».
+
+<sup>3</sup> Bu surənin başqa adı «Mü’min»dir.
+
+<sup>4</sup> Qur’anda belə ayə və ya hədis toplularında belə hədis tapa bilmədim.
+
+<sup>5</sup> Bax: 4-cü və 6-cı çıxarışlara.
+
+<sup>6</sup> Yenə də.
+
+<sup>7</sup> Yenə də.
+
+<sup>8</sup> Yenə də.
+
+<sup>9</sup> Yenə də.
+
+<sup>10</sup> Yenə də.
+
+<sup>11</sup> Tirmizi, «Sifət əl-Qiyamə», 2359-cu hədis.
+
+<sup>12</sup> Tirmizi, «Kitab əs-səlat», 314-cü hədis.
+
+<sup>13</sup> Ayədə əslində belədir: «… o [çıraq] nə şərqdə, nə də qərbdə bitən mübarək (uğurlu) bir zeytun ağacından yandırılır…».
