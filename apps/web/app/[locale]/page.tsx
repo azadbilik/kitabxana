@@ -243,11 +243,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       {catalog && (
-        <CatalogTiles
-          catalog={catalog}
-          themes={tags.filter((tag) => tag.kind === 'THEME' && tag.works > 0).length}
-          locale={locale}
-        />
+        <CatalogTiles catalog={catalog} locale={locale} />
       )}
     </div>
   );

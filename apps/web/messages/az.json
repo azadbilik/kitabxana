@@ -174,14 +174,14 @@
     "masnavis_unit": "məsnəvi",
     "rubais": "Rübailər",
     "rubais_unit": "rübai",
-    "qasidas": "Qəsidələr",
-    "qasidas_unit": "qəsidə",
     "drama": "Dram",
     "drama_unit": "dram mətni",
     "poets": "Şairlər",
     "poets_unit": "şair",
-    "themes": "Mövzular",
-    "themes_unit": "mövzu"
+    "playwrights": "Dramaturqlar",
+    "playwrights_unit": "dramaturq",
+    "philosophers": "Filosoflar",
+    "philosophers_unit": "filosof"
   },
   "share": {
     "label": "Paylaş",

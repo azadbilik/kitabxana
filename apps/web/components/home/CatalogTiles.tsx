@@ -2,11 +2,9 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import type { Catalog } from '@/lib/api';
 import { authorsPath, worksPath } from '@/lib/facets';
-import { localePath } from '@/lib/i18n';
 
 interface Props {
   catalog: Catalog;
-  themes: number;
   locale: string;
 }
 
@@ -14,7 +12,7 @@ interface Props {
  * Homepage catalogue, culture.ru-style: a tile per section with its real count. A book that
  * is one work in parts (a masnavi, a play) counts once, as the list each tile opens shows it.
  */
-export async function CatalogTiles({ catalog, themes, locale }: Props) {
+export async function CatalogTiles({ catalog, locale }: Props) {
   const t = await getTranslations({ locale, namespace: 'catalog' });
   const number = new Intl.NumberFormat(locale);
 
@@ -23,10 +21,10 @@ export async function CatalogTiles({ catalog, themes, locale }: Props) {
     { key: 'ghazals', count: catalog.forms.GHAZAL, href: worksPath(locale, { form: 'GHAZAL' }) },
     { key: 'masnavis', count: catalog.forms.MASNAVI, href: worksPath(locale, { form: 'MASNAVI' }), caption: true },
     { key: 'rubais', count: catalog.forms.RUBAI, href: worksPath(locale, { form: 'RUBAI' }) },
-    { key: 'qasidas', count: catalog.forms.QASIDA, href: worksPath(locale, { form: 'QASIDA' }) },
     { key: 'drama', count: catalog.genres.PLAY, href: worksPath(locale, { genre: 'PLAY' }), caption: true },
     { key: 'poets', count: catalog.authors.POET, href: authorsPath(locale, { type: 'POET' }) },
-    { key: 'themes', count: themes, href: localePath(locale, `/tags`) },
+    { key: 'playwrights', count: catalog.authors.PLAYWRIGHT, href: authorsPath(locale, { type: 'PLAYWRIGHT' }) },
+    { key: 'philosophers', count: catalog.authors.PHILOSOPHER, href: authorsPath(locale, { type: 'PHILOSOPHER' }) },
   ].filter((tile): tile is typeof tile & { count: number } => !!tile.count);
 
   if (tiles.length < 2) return null;

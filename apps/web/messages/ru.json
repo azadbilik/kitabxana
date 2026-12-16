@@ -174,14 +174,14 @@
     "masnavis_unit": "маснави",
     "rubais": "Рубаи",
     "rubais_unit": "рубаи",
-    "qasidas": "Касыды",
-    "qasidas_unit": "{count, plural, one {касыда} few {касыды} many {касыд} other {касыды}}",
     "drama": "Драма",
     "drama_unit": "{count, plural, one {текст} few {текста} many {текстов} other {текста}} драмы",
     "poets": "Поэты",
     "poets_unit": "{count, plural, one {поэт} few {поэта} many {поэтов} other {поэта}}",
-    "themes": "Темы",
-    "themes_unit": "{count, plural, one {тема} few {темы} many {тем} other {темы}}"
+    "playwrights": "Драматурги",
+    "playwrights_unit": "{count, plural, one {драматург} few {драматурга} many {драматургов} other {драматурга}}",
+    "philosophers": "Философы",
+    "philosophers_unit": "{count, plural, one {философ} few {философа} many {философов} other {философа}}"
   },
   "share": {
     "label": "Поделиться",

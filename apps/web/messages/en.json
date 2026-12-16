@@ -174,14 +174,14 @@
     "masnavis_unit": "{count, plural, one {masnavi} other {masnavis}}",
     "rubais": "Rubais",
     "rubais_unit": "{count, plural, one {rubai} other {rubais}}",
-    "qasidas": "Qasidas",
-    "qasidas_unit": "{count, plural, one {qasida} other {qasidas}}",
     "drama": "Drama",
     "drama_unit": "drama {count, plural, one {text} other {texts}}",
     "poets": "Poets",
     "poets_unit": "{count, plural, one {poet} other {poets}}",
-    "themes": "Themes",
-    "themes_unit": "{count, plural, one {theme} other {themes}}"
+    "playwrights": "Playwrights",
+    "playwrights_unit": "{count, plural, one {playwright} other {playwrights}}",
+    "philosophers": "Philosophers",
+    "philosophers_unit": "{count, plural, one {philosopher} other {philosophers}}"
   },
   "share": {
     "label": "Share",
