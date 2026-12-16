@@ -14,6 +14,7 @@ import { PrismaClient } from '@prisma/client';
 import * as fs from 'fs';
 import * as os from 'os';
 import * as path from 'path';
+import { readNeighbours } from '../works/similar';
 
 const arg = (name: string) => {
   const i = process.argv.indexOf(name);
@@ -31,9 +32,7 @@ async function main() {
     works: { s: string[] };
   };
   const slugs = galaxy.works.s;
-  const buf = fs.readFileSync(path.join(dir, 'knnx.bin'));
-  const knn = new Uint16Array(buf.buffer, buf.byteOffset, buf.byteLength / 2);
-  if (knn.length !== slugs.length * K) throw new Error(`knnx.bin has ${knn.length} entries, expected ${slugs.length * K}`);
+  const knn = readNeighbours(fs.readFileSync(path.join(dir, 'knnx.bin')), slugs.length, K);
 
   // Galaxy slug → Work id; a renamed work is found through previousSlugs
   const prisma = new PrismaClient();

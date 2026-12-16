@@ -43,6 +43,17 @@ export class SimilarIndex {
 }
 
 /**
+ * The galaxy's neighbour file: `k` little-endian indexes for each of `n` works, 16-bit, or 32-bit
+ * once there are more than 65,536 works. The file's size tells which.
+ */
+export function readNeighbours(buf: Buffer, n: number, k: number): Uint16Array | Uint32Array {
+  const bytes = new Uint8Array(buf).buffer; // a copy, so it is aligned
+  if (bytes.byteLength === n * k * 2) return new Uint16Array(bytes);
+  if (bytes.byteLength === n * k * 4) return new Uint32Array(bytes);
+  throw new Error(`The neighbour file has ${bytes.byteLength} bytes, expected ${n * k * 2} or ${n * k * 4}`);
+}
+
+/**
  * Of the nearest works (nearest first), the first `take` by different authors.
  * `authorOf` holds only the works that may be shown.
  */
