@@ -1,4 +1,4 @@
-import { withoutFootnoteMarks } from '../common/utils/footnotes';
+import { HEAD_CHARS, excerpt, incipitLines } from './incipit';
 import { publishedArtworks } from '../common/utils/artwork';
 import { Injectable, NotFoundException, OnApplicationBootstrap, OnApplicationShutdown } from '@nestjs/common';
 import { Language, Prisma } from '@prisma/client';
@@ -65,48 +65,7 @@ function hash(text: string) {
   return h >>> 0;
 }
 
-/** Opening lines of a poem. Some imports put a blank line after every verse, so blanks are skipped. */
-function excerpt(body: string, max = 4) {
-  return withoutFootnoteMarks(body)
-    .split('\n')
-    .map((line) => line.replace(/^[#>*\s-]+/, '').trim())
-    .filter(Boolean)
-    .slice(0, max);
-}
-
 const UI_LANGUAGE: Record<string, Language> = { az: 'AZ_LATIN', ru: 'RU', en: 'EN' };
-
-/** Fields needed to pick a work's opening lines in a reader's language */
-const INCIPIT_SOURCE = (language: Language) =>
-  ({
-    body: true,
-    originalLang: true,
-    translations: {
-      // The reader's language, else Azerbaijani: a Persian rubai read on /ru with only an
-      // Azerbaijani translation opens with the Azerbaijani line
-      where: { language: { in: [...new Set([language, 'AZ_LATIN' as Language])] }, status: 'PUBLISHED' as const },
-      orderBy: [{ isDefault: 'desc' as const }, { createdAt: 'asc' as const }],
-      select: { body: true, language: true },
-    },
-  }) satisfies Prisma.WorkSelect;
-
-/** First two lines in the reader's language, else in Azerbaijani, else in the original */
-function withIncipit<T extends { body: string; originalLang: Language; translations: { body: string; language: Language }[] }>(
-  work: T,
-  language: Language,
-) {
-  const { body, translations, ...rest } = work;
-  let tr: { body: string; language: Language } | undefined;
-  for (const lang of [language, 'AZ_LATIN' as Language]) {
-    if (work.originalLang === lang && body.trim()) break;
-    tr = translations.find((t) => t.language === lang);
-    if (tr) break;
-  }
-  return {
-    ...rest,
-    incipit: { lines: excerpt(tr?.body ?? body, 2), lang: tr?.language ?? work.originalLang },
-  };
-}
 
 /** Orders computed in memory (sort=title, sort=popular) are kept this long per filter */
 const ORDER_TTL_MS = 5 * 60_000;
@@ -267,6 +226,45 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
     });
   }
 
+  /**
+   * First two lines of each work, in the reader's language, else in Azerbaijani (a Persian rubai
+   * read on /ru with only an Azerbaijani translation opens with the Azerbaijani line), else in the
+   * original. Only the head of each text is read; the whole of one only where the head can't tell.
+   */
+  private async incipits(ids: string[], language: Language) {
+    const out = new Map<string, { lines: string[]; lang: Language }>();
+    const languages = [...new Set([language, 'AZ_LATIN' as Language])];
+    const read = (from: string[], chars: number) =>
+      this.prisma.$queryRaw<{ id: string; lang: Language; head: string; cut: boolean }[]>`
+        SELECT w.id, t.lang, left(t.body, ${chars}::int) AS head, length(left(t.body, ${chars + 1}::int)) > ${chars} AS cut
+        FROM "Work" w
+        CROSS JOIN LATERAL (
+          SELECT x.body, x.lang FROM (
+            -- an original with no text (a translation-only work) comes last
+            SELECT w.body, w."originalLang" AS lang, 0 AS own, true AS "isDefault", w."createdAt",
+                   left(w.body, 2000) ~ '\\S' AS filled
+            UNION ALL
+            SELECT t.body, t.language, 1, t."isDefault", t."createdAt", true FROM "Translation" t
+            WHERE t."workId" = w.id AND t.status = 'PUBLISHED' AND t.language::text IN (${Prisma.join(languages)})
+          ) x
+          ORDER BY x.filled DESC, array_position(ARRAY[${Prisma.join(languages)}]::text[], x.lang::text) NULLS LAST,
+                   x.own, x."isDefault" DESC, x."createdAt"
+          LIMIT 1
+        ) t
+        WHERE w.id IN (${Prisma.join(from)})`;
+    if (!ids.length) return out;
+    const unsure: string[] = [];
+    for (const row of await read(ids, HEAD_CHARS)) {
+      const lines = incipitLines(row.head, row.cut);
+      if (lines) out.set(row.id, { lines, lang: row.lang });
+      else unsure.push(row.id);
+    }
+    if (unsure.length) {
+      for (const row of await read(unsure, 10_000_000)) out.set(row.id, { lines: incipitLines(row.head, false)!, lang: row.lang });
+    }
+    return out;
+  }
+
   private wholeIndex: { books: WholeBook[]; expires: number } | null = null;
   private wholeLoading: Promise<WholeBook[]> | null = null;
 
@@ -360,7 +358,6 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
 
     const incipitLanguage = query.incipit ? UI_LANGUAGE[query.incipit] : undefined;
     const select = {
-      ...(incipitLanguage && INCIPIT_SOURCE(incipitLanguage)),
       id: true,
       slug: true,
       titleAz: true,
@@ -394,8 +391,11 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
         return { ...w, book: { ...c, workCount: b.parts, wordCount: b.wordCount } };
       });
     };
-    const withIncipits = (data: object[]): Promise<object[]> =>
-      withBooks(incipitLanguage ? data.map((w) => withIncipit(w as Parameters<typeof withIncipit>[0], incipitLanguage)) : data);
+    const withIncipits = async (data: { id: string }[]): Promise<object[]> => {
+      if (!incipitLanguage) return withBooks(data);
+      const [rows, opening] = await Promise.all([withBooks(data), this.incipits(data.map((w) => w.id), incipitLanguage)]);
+      return rows.map((w) => ({ ...w, incipit: opening.get((w as { id: string }).id) }));
+    };
 
     // Works under a tag and books with a tagged part, by year: asked for apart and merged here. As
     // one query, "these works or those books", Postgres walks the whole library in order of year
@@ -685,16 +685,18 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
         genre: true,
         form: true,
         year: true,
+        originalLang: true,
         wordCount: true,
         collectionId: true,
-        ...INCIPIT_SOURCE(UI_LANGUAGE[locale] ?? 'AZ_LATIN'),
       },
     });
+    const opening = await this.incipits(rows.map((r) => r.id), UI_LANGUAGE[locale] ?? 'AZ_LATIN');
     const byId = new Map(rows.map((r) => [r.id, r]));
     return picked.flatMap((p) => {
       const row = byId.get(p.id);
       if (!row) return [];
-      const { id, collectionId, ...card } = withIncipit(row, UI_LANGUAGE[locale] ?? 'AZ_LATIN');
+      const { id, collectionId, ...rest } = row;
+      const card = { ...rest, incipit: opening.get(id) };
       const book = collectionId ? bookOf.get(collectionId) : undefined;
       if (!book?.isWhole) return [card];
       const set = setOf.get(book.id);
@@ -794,15 +796,16 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
         genre: true,
         form: true,
         year: true,
+        originalLang: true,
         wordCount: true,
         author: { select: { slug: true, nameAz: true, nameRu: true, nameEn: true } },
-        ...INCIPIT_SOURCE(UI_LANGUAGE[locale] ?? 'AZ_LATIN'),
       },
     });
+    const opening = await this.incipits(ids, UI_LANGUAGE[locale] ?? 'AZ_LATIN');
     const order = new Map(ids.map((id, i) => [id, i]));
     return works
       .sort((a, b) => order.get(a.id)! - order.get(b.id)!)
-      .map(({ id: _id, ...w }) => withIncipit(w, UI_LANGUAGE[locale] ?? 'AZ_LATIN'));
+      .map(({ id, ...w }) => ({ ...w, incipit: opening.get(id) }));
   }
 
   /**
@@ -816,7 +819,7 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
       this.prisma.$queryRaw<{ form: string | null; genre: string | null; byForm: boolean; byGenre: boolean; n: number }[]>`
         SELECT w.form::text AS form, w.genre::text AS genre,
                GROUPING(w.form) = 0 AS "byForm", GROUPING(w.genre) = 0 AS "byGenre",
-               COUNT(DISTINCT CASE WHEN c."isWhole" THEN 'book:' || c.id ELSE w.id END)::int AS n
+               (COUNT(*) FILTER (WHERE c."isWhole" IS NOT TRUE) + COUNT(DISTINCT c.id) FILTER (WHERE c."isWhole"))::int AS n
         FROM "Work" w
         LEFT JOIN "Collection" c ON c.id = w."collectionId"
         WHERE w.status = 'PUBLISHED'

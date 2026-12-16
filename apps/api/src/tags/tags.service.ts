@@ -13,17 +13,21 @@ const ASSIGNMENTS_PAGE = 50;
 
 /**
  * Works under a tag as readers count them, per tag or per author: a book that is one work in
- * parts (Collection.isWhole) counts once when any of its parts carries the tag
+ * parts (Collection.isWhole) counts once when any of its parts carries the tag. Grouped by book
+ * first: counting distinct works and books in one go sorted every tagged work on disk
  */
 const countedUnderTag = (by: 'tag' | 'author', tagId?: string) => Prisma.sql`
-  SELECT ${by === 'tag' ? Prisma.sql`wt."tagId"` : Prisma.sql`w."authorId"`} AS key,
-         COUNT(DISTINCT CASE WHEN c."isWhole" THEN 'book:' || c.id ELSE w.id END)::int AS n
-  FROM "WorkTag" wt
-  JOIN "Work" w ON w.id = wt."workId"
-  JOIN "Author" a ON a.id = w."authorId"
-  LEFT JOIN "Collection" c ON c.id = w."collectionId"
-  WHERE wt.source <> 'REJECTED' AND w.status = 'PUBLISHED' AND a.status = 'PUBLISHED'
-    ${tagId ? Prisma.sql`AND wt."tagId" = ${tagId}` : Prisma.empty}
+  SELECT b.key, SUM(CASE WHEN c."isWhole" THEN 1 ELSE b.n END)::int AS n
+  FROM (
+    SELECT ${by === 'tag' ? Prisma.sql`wt."tagId"` : Prisma.sql`w."authorId"`} AS key, w."collectionId" AS book, COUNT(*) AS n
+    FROM "WorkTag" wt
+    JOIN "Work" w ON w.id = wt."workId"
+    JOIN "Author" a ON a.id = w."authorId"
+    WHERE wt.source <> 'REJECTED' AND w.status = 'PUBLISHED' AND a.status = 'PUBLISHED'
+      ${tagId ? Prisma.sql`AND wt."tagId" = ${tagId}` : Prisma.empty}
+    GROUP BY 1, 2
+  ) b
+  LEFT JOIN "Collection" c ON c.id = b.book
   GROUP BY 1`;
 
 @Injectable()

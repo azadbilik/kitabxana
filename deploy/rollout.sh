@@ -2,7 +2,8 @@
 # Swap one stateless service (api or web) for its new image without a gap:
 #   1. start a second container from the current compose config next to the old one;
 #   2. wait until Docker reports it healthy (its healthcheck in docker-compose.yml);
-#   3. stop the old one (SIGTERM: both apps finish their open requests first) and remove it.
+#   3. ask it for the busiest pages, so its first readers don't wait while it fills its memory;
+#   4. stop the old one (SIGTERM: both apps finish their open requests first) and remove it.
 # While both run, Docker's DNS answers the service name with both, and Caddy retries a request
 # whose connection fails (lb_try_duration in the Caddyfile), so no request meets an empty name.
 # If the new container never gets healthy it is removed and the old one keeps serving; exit 1.
@@ -50,7 +51,29 @@ while :; do
   sleep 2
   waited=$((waited + 2))
 done
-echo "$svc: healthy after ${waited}s, stopping the old container"
+echo "$svc: healthy after ${waited}s"
+
+# A new container starts with nothing in memory, and the deploy empties the edge cache: the first
+# reader of each page would wait for all of it (2.9 s for /works). Ask for the busiest pages here,
+# while the old container still serves. A page that fails is only reported
+case "$svc" in
+  api) warm='http://localhost:4000/api/works?sort=popular&books=whole&incipit=az&limit=30 http://localhost:4000/api/tags http://localhost:4000/api/works/catalog' ;;
+  web) warm=$(for p in / /works /authors /collections /tags; do for l in "" /ru /en; do echo "http://localhost:3000$l${p%/}"; done; done | tr '\n' ' ') ;;
+  *) warm='' ;;
+esac
+if [ -n "$warm" ]; then
+  docker exec "$new" node -e '
+    (async () => {
+      const start = Date.now(); let ok = 0;
+      const urls = process.argv[1].trim().split(/\s+/);
+      for (const u of urls) {
+        const r = await fetch(u, { redirect: "manual", signal: AbortSignal.timeout(15000) }).catch((e) => ({ status: e.message }));
+        if (r.status === 200) { await r.text(); ok++; } else console.log("warm-up: " + u + " " + r.status);
+      }
+      console.log("warmed " + ok + " of " + urls.length + " in " + (Date.now() - start) + " ms");
+    })()' "$warm" || echo "$svc: warm-up failed, going on" >&2
+fi
+echo "$svc: stopping the old container"
 
 docker stop -t 30 "$old" > /dev/null
 docker rm "$old" > /dev/null
