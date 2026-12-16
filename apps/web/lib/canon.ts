@@ -266,8 +266,6 @@ export const MISSING: Missing[] = [
   // golden
   { name: 'Əbül-Üla Gəncəvi', years: '1098–1159', era: 'golden', branch: 'persian' },
   { name: 'Xətib Təbrizi', years: '1030–1109', era: 'golden', branch: 'arabic' },
-  { name: 'Bəhmənyar', years: 'ö. 1066', era: 'golden', branch: 'arabic', note: '«Ət-Təhsil»' },
-  { name: 'Şihabəddin Sührəvərdi', years: '1154–1191', era: 'golden', branch: 'arabic', note: 'İşraq fəlsəfəsi' },
   { name: 'Zülfüqar Şirvani', years: '1191–1290', era: 'golden', branch: 'persian' },
   { name: 'İzzəddin Şirvani', years: 'XII əsr', era: 'golden', branch: 'persian' },
   { name: 'Əbubəkr ibn Xosrov əl-Ustad', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Munisnamə»' },
