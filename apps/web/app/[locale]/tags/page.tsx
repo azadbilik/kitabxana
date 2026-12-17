@@ -23,6 +23,8 @@ export default async function TagsPage({ params }: { params: Promise<{ locale: s
     <div className="container page-content">
       <header className="page-header page-header--start">
         <h1>{t('title')}</h1>
+        <p className="page-lead">{t('index_lead')}</p>
+        <p className="page-lead">{t('index_lead_more')}</p>
       </header>
 
       {KINDS.map((kind) => {

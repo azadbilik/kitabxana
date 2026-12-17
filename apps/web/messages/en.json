@@ -105,7 +105,29 @@
     "show_all": "Everyone",
     "pages": "Pages",
     "empty_main": "No author here has more than one work.",
-    "empty_show_all": "Show all authors"
+    "empty_show_all": "Show all authors",
+    "century_intro": {
+      "11": "In the 11th century the Seljuks reached the Caucasus, and Persian became the language of poetry at the courts of Tabriz, Ganja and Shamakhi. Qatran Tabrizi served the rulers of Tabriz and Ganja; his qasidas record the events of his day, the Tabriz earthquake of 1042 among them. Mahsati Ganjavi, born late in the century, is known for her rubais on love, wine and the craftsmen of Ganja. Both wrote in Persian, and the library gives their poems with Azerbaijani translations.",
+      "12": "The 12th century is one of the high points of Azerbaijani poetry. In Shamakhi, at the court of the Shirvanshahs, Khaqani Shirvani wrote his intricate qasidas and «Tuhfat al-Iraqayn», a poem on his pilgrimage to Mecca; Falaki Shirvani and Mujir al-Din Baylaqani belong to the same Shirvan school. In Ganja, Nizami Ganjavi composed the «Khamsa», five poems: «The Treasury of Mysteries», «Khosrow and Shirin», «Layla and Majnun», «The Seven Beauties» and «Iskandarnama». These poets wrote in Persian, and their works come with translations.",
+      "13": "In the 13th century the Mongol campaigns laid the region waste, yet under the Ilkhanids Maragha and Tabriz became centres of learning. Nasir al-Din Tusi founded the Maragha observatory in 1259; his «Akhlaq-i Nasiri» is a classic of ethics. Sheikh Safi al-Din Ardabili led the Sufi order at Ardabil from which the Safavid state would later grow. Mahmud Shabustari's poem «Gulshan-i Raz» is a landmark of Sufi thought, and Awhadi Maraghai's «Jam-i Jam» of didactic verse.",
+      "14": "In the 14th century Turkic divan poetry gains strength. Qazi Burhan al-Din, ruler of Sivas, wrote his ghazals and tuyughs in his mother tongue. The greatest poet of Hurufism, the teaching of Fazlullah Naimi, was Imadaddin Nasimi, who was executed in Aleppo. The Sufi poet Qasim Anvar was born in Sarab, and the Qara Qoyunlu ruler Jahanshah wrote verse in Turkic and Persian under the name «Haqiqi». Abd al-Qadir Maraghi is known for his treatises on music theory.",
+      "15": "Two poets born late in the 15th century brought poetry in Azerbaijani to its height. Shah Ismail Khatai founded the Safavid state in 1501 and wrote a divan and the poem «Dahnama» in his mother tongue; Habibi lived at his court. Muhammad Fuzuli lived in Baghdad and wrote in three languages; his «Layla and Majnun» (1536–1537) is the most widely read poem of Azerbaijani literature. Ashiq Qurbani and Miskin Abdal, among the first known masters of saz poetry, belong to the same time.",
+      "16": "This list holds authors born in the 16th century. Saib Tabrizi lived in Isfahan, spent years in India and is counted among the great masters of the «Indian style»; he wrote mostly in Persian and partly in Azerbaijani. Masihi is the author of the masnavi «Varqa and Gulsha». Sadiq bey Afshar was a painter, a poet and the compiler of a tazkira of poets. Ashiq Abbas Tufarqanli lives on in popular memory as the hero of the dastan «Abbas and Gulgaz».",
+      "17": "The 17th century is the flowering of saz poetry: the qoshma, garayli, bayati and tajnis are perfected by the ashiqs. Sari Ashiq's bayatis and the legend of Yakhshi are still known by heart. Khasta Qasim is remembered as a master ashiq, while Qarajaoghlan and Ashiq Omer carried the same tradition in Anatolia. Poets such as Tasir Tabrizi and Nishat Shirvani kept to the path of the classical ghazal.",
+      "18": "The 18th century is the age of the khanates. Molla Panah Vagif, vizier of the khan of Karabakh, brought the ashiq's qoshma into written literature; his exchanges of verse with his friend Molla Vali Vidadi are famous. Ashiq Valeh and Agh Ashiq carried on saz poetry. Those born late in the century opened a new age: Abbasgulu agha Bakikhanov was a historian as well as a poet, Qasim bey Zakir became known for his satires, and Mirza Shafi Vazeh for verse that was read in Europe too."
+    },
+    "intro_more": {
+      "PLAYWRIGHT": "Among the others in the list, Suleyman Sani Akhundov is known for dramas such as «The Falcon's Nest» and for stories for children, Sabit Rahman for his comedies, and Ilyas Efendiyev for his lyrical dramas. Uzeyir Hajibeyov's works include the librettos of his operas and operettas. Plays are given here act by act and scene by scene: each act opens on its own, and you can come back to where you stopped."
+    },
+    "century_more": {
+      "11": "Most of what was written in Azerbaijan at the time is in Persian and Arabic; the Oghuz tales still passed from mouth to mouth and, like «The Book of Dede Korkut», were written down much later. Qatran's divan and Mahsati's rubais are among the oldest texts in the library. In the next century Ganja and Shamakhi would become the greatest centres of Persian poetry.",
+      "12": "Nizami's poems began the tradition of writing a «khamsa» in the centuries after him: Amir Khusrau, Jami, Navai and Fuzuli all followed. Khaqani's qasida «The Ruins of Ctesiphon» is among the best-known poems in Persian. In the library the poems of the «Khamsa» also come in literary translations into Azerbaijani, some with miniatures from manuscripts.",
+      "13": "Tusi was an astronomer, a mathematician and a philosopher; the «Zij-i Ilkhani», the tables drawn up at the Maragha observatory, were used for centuries. Shabustari's poem is written as questions and answers and reads as a key to Sufi terms. Sheikh Safi's tomb at Ardabil later became the burial place of the Safavid shahs.",
+      "14": "Nasimi's divan is among the first great divans in Azerbaijani; his line «Both worlds fit in me, but I do not fit in this world» is still known today. Qazi Burhan al-Din's tuyughs, quatrains rhymed on homonyms, are among the earliest Turkic poems of their kind. In this century Tabriz remained a great city under the Jalayirids and then the Qara Qoyunlu.",
+      "15": "Khatai's poems in the qoshma and garayli forms are close to ashiq poetry, and his «Nasihatnama» is a model of didactic verse. Fuzuli's «Complaint», «Opium and Wine» and his ghazals served poets as models for four centuries, and countless nazires were written on his ghazals. Habibi's ghazals give a sense of the poetry at Khatai's court.",
+      "16": "Saib's poetry is known for its subtle images and thoughts complete within a single couplet; many of his couplets live on as proverbs. Masihi's «Varqa and Gulsha» retells an Arabic love legend in Azerbaijani verse. In these years the Safavid capital moved from Tabriz to Qazvin, and then to Isfahan.",
+      "17": "Ashiqs played the saz and told dastans at weddings, in coffee houses and at village festivals; dastans such as «Asli and Karam» and «Ashiq Gharib» were widely known by then. Most saz poetry lived by word of mouth and reached books when it was collected in the 19th and 20th centuries; the library's texts come from such collections."
+    }
   },
   "works": {
     "title": "Works",
@@ -255,7 +277,9 @@
     "pages": "Pages",
     "work_tags": "Tags for this work",
     "authors_label": "By author",
-    "more_authors": "{count, plural, one {# more author} other {# more authors}}"
+    "more_authors": "{count, plural, one {# more author} other {# more authors}}",
+    "index_lead": "Read poems and stories by topic: love and separation, divine love, homeland, nature and spring, mothers and fathers; sad, wise and satirical works; poems for children, short poems and ashiq poetry; selections for Novruz, the New Year, 20 January and Khojaly. Pick a topic to open its works together with their authors.",
+    "index_lead_more": "The Eras section gathers works by when they were written: the divan poetry of the Seljuk and Safavid ages, ashiq poetry, the 19th-century enlighteners and the Soviet years. Under Audience and length you will find works for children, short poems that take a minute to read, and long poems."
   },
   "skin": {
     "gazette": "Gazette look",

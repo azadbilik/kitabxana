@@ -23,11 +23,11 @@ describe("a long book's contents, a page at a time", () => {
 
 describe("the start of an author's biography", () => {
   it('is plain text ending with a whole sentence, not at an initial', () => {
-    const bio = `## Həyatı\n\n**M. F. Axundov** [Şəkidə](https://x) doğulub. ${'Uzun cümlə burada davam edir. '.repeat(18)}Sonra M. F. ${'a'.repeat(200)}`;
+    const bio = `## Həyatı\n\n**M. F. Axundov** [Şəkidə](https://x) doğulub. ${'Uzun cümlə burada davam edir. '.repeat(28)}Sonra M. F. ${'a'.repeat(200)}`;
     const about = aboutAuthor(bio)!;
     expect(about.startsWith('M. F. Axundov Şəkidə doğulub.')).toBe(true);
     expect(about.endsWith('davam edir.')).toBe(true);
-    expect(about.length).toBeLessThanOrEqual(600);
+    expect(about.length).toBeLessThanOrEqual(900);
   });
   it('is nothing without a biography', () => {
     expect(aboutAuthor(null)).toBeNull();

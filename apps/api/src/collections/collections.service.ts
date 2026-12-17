@@ -11,12 +11,27 @@ import { publishedArtworks } from '../common/utils/artwork';
 import { ScansService } from '../downloads/scans.service';
 import { withPlayParts, playParts } from './parts';
 
+/** A play's cast list is headed so; its first real paragraph comes after it */
+const CAST_LIST = /^(iştirak ed|oyuncular|rollar|məclis əhli|əhvalatda iştirak|şəxslər|действующие лица)/i;
+/** Prose openings run on by whole paragraphs until about this long, and are cut at a sentence end before the second */
+const OPENING_ENOUGH = 650;
+const OPENING_MAX = 1000;
+
+/** A paragraph that reads as text, not a name, a heading or a list of characters */
+function readsAsText(block: string) {
+  const words = block.split(/\s+/).filter(Boolean).length;
+  const sentences = block.split(/[.!?…]+\s+|\n+/).filter((s) => s.trim()).length || 1;
+  return words >= 15 && words / sentences >= 4;
+}
+
 /**
  * A book's opening, from its first work's markdown: up to four lines of verse, or the first
- * paragraph of prose cut at a sentence end near 320 characters. Headings, stage directions
- * in brackets, footnote numbers and markup are left out; null when nothing readable remains.
+ * paragraphs of prose, whole where they fit and cut at a sentence end near 1000 characters. A
+ * play opens on its first paragraph that reads as text after the cast list, its lines kept. Headings, stage
+ * directions in brackets, footnote numbers and markup are left out; null when nothing readable
+ * remains.
  */
-export function openingLines(body: string, verse: boolean): { text: string; verse: boolean } | null {
+export function openingLines(body: string, verse: boolean, play = false): { text: string; verse: boolean } | null {
   const clean = (s: string) =>
     withoutFootnoteMarks(s)
       .replace(/^#+\s.*$/gm, '')
@@ -24,20 +39,40 @@ export function openingLines(body: string, verse: boolean): { text: string; vers
       .replace(/[*_`>]/g, '')
       .replace(/\[(.*?)\]\(.*?\)/g, '$1')
       .trim();
-  const blocks = body.split(/\n{2,}/).map(clean).filter((b) => b && !/^\[.*\]$/s.test(b));
+  let raw = body.split(/\n{2,}/);
+  if (play) {
+    const cast = raw.findIndex((b) => CAST_LIST.test(b.replace(/^#+\s*/, '').replace(/[*_]/g, '').trim()));
+    raw = raw.slice(cast + 1);
+    const first = raw.findIndex((b) => readsAsText(clean(b)));
+    if (first < 0) return null;
+    raw = raw.slice(first);
+  }
+  const blocks = raw.map(clean).filter((b) => b && !/^\[.*\]$/s.test(b));
   if (!blocks.length) return null;
   if (verse) {
     const lines = blocks.join('\n').split('\n').map((l) => l.trim()).filter(Boolean).slice(0, 4);
     return lines.length ? { text: lines.join('\n'), verse: true } : null;
   }
-  const para = blocks[0].replace(/\s+/g, ' ');
-  if (para.length <= 360) return { text: para, verse: false };
-  const cut = para.slice(0, 360);
-  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
-  return { text: end > 120 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(' '))}…`, verse: false };
+  const paras: string[] = [];
+  let length = 0;
+  for (const block of blocks) {
+    const para = play ? block.replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n') : block.replace(/\s+/g, ' ');
+    if (length + para.length <= OPENING_MAX) {
+      paras.push(para);
+      length += para.length;
+      if (length >= OPENING_ENOUGH) break;
+      continue;
+    }
+    const cut = para.slice(0, OPENING_MAX - length);
+    const end = Math.max(...['. ', '! ', '? ', '.\n', '!\n', '?\n'].map((mark) => cut.lastIndexOf(mark)));
+    if (end > 120) paras.push(cut.slice(0, end + 1));
+    else if (!paras.length) paras.push(`${cut.slice(0, cut.lastIndexOf(' '))}…`);
+    break;
+  }
+  return { text: paras.join('\n\n'), verse: false };
 }
 
-/** The start of an author's biography for a book's page: plain text of up to some 600 characters, whole sentences */
+/** The start of an author's biography for a book's page: plain text of up to some 900 characters, whole sentences */
 export function aboutAuthor(bio: string | null | undefined): string | null {
   const text = (bio ?? '')
     .replace(/^#+\s.*$/gm, '')
@@ -46,8 +81,8 @@ export function aboutAuthor(bio: string | null | undefined): string | null {
     .replace(/[*_`>]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
-  if (text.length <= 600) return text || null;
-  const cut = text.slice(0, 600);
+  if (text.length <= 900) return text || null;
+  const cut = text.slice(0, 900);
   // Not after an initial or a short abbreviation ("M. F. Axundov", "təx. 1141")
   const last = [...cut.matchAll(/[\p{L}\p{N})»"]{4,}[.!?]\s(?=[\p{Lu}«])/gu)].pop();
   const end = last ? last.index + last[0].length : 0;
@@ -308,32 +343,35 @@ export class CollectionsService {
     const scans = await this.scans.forWorks(collection.id, collection.works);
     // The book's first lines, shown on its page where it has no description
     const language = lang ? UI_LANGUAGE[lang] : undefined;
-    const first = collection.works[0]
-      ? await this.prisma.work.findUnique({
-          where: { id: collection.works[0].id },
-          select: {
-            body: true,
-            genre: true,
-            originalLang: true,
-            ...(language && {
-              translations: {
-                where: { language, status: 'PUBLISHED' as const },
-                orderBy: [{ isDefault: 'desc' as const }, { createdAt: 'asc' as const }],
-                take: 1,
-                select: { body: true, language: true },
-              },
-            }),
-          },
-        })
-      : null;
-    // Plays open on a cast list, which says little: they get no opening
-    const readable = first && first.genre !== 'PLAY' ? first : null;
+    const load = (id: string) =>
+      this.prisma.work.findUnique({
+        where: { id },
+        select: {
+          body: true,
+          genre: true,
+          originalLang: true,
+          ...(language && {
+            translations: {
+              where: { language, status: 'PUBLISHED' as const },
+              orderBy: [{ isDefault: 'desc' as const }, { createdAt: 'asc' as const }],
+              take: 1,
+              select: { body: true, language: true },
+            },
+          }),
+        },
+      });
+    let readable = collection.works[0] ? await load(collection.works[0].id) : null;
+    // A play whose first part is only its cast list opens on its second
+    if (readable?.genre === 'PLAY' && collection.works[1] && !openingLines(readable.body, false, true)) {
+      readable = (await load(collection.works[1].id)) ?? readable;
+    }
     const verse = readable?.genre === 'POEM';
-    const original = readable ? openingLines(readable.body, verse) : null;
+    const play = readable?.genre === 'PLAY';
+    const original = readable ? openingLines(readable.body, verse, play) : null;
     const opening = original && { ...original, lang: readable!.originalLang };
     const translations = (readable as { translations?: { body: string; language: Language }[] } | null)?.translations;
     const translation = readable?.originalLang !== language ? translations?.[0] : undefined;
-    const translated = translation ? openingLines(translation.body, verse) : null;
+    const translated = translation ? openingLines(translation.body, verse, play) : null;
     const openingTranslated = translated && { ...translated, lang: translation!.language };
 
     // A few divans run to thousands of poems; their contents stay titles only

@@ -82,13 +82,14 @@ interface Opening {
 /** Letters and digits only, lower-cased: to tell a first line that merely repeats the title */
 const bare = (s: string) => s.toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-function OpeningText({ opening }: { opening: Opening }) {
+/** `first`: only the first paragraph, for an original shown under its translation */
+function OpeningText({ opening, first = false }: { opening: Opening; first?: boolean }) {
   return (
     <blockquote
       className={opening.verse ? 'book-opening-text book-opening-text--verse' : 'book-opening-text'}
       {...textAttrs(opening.text, opening.lang)}
     >
-      {opening.text}
+      {opening.verse ? opening.text : opening.text.split('\n\n').slice(0, first ? 1 : undefined).map((para, i) => <p key={i}>{para}</p>)}
     </blockquote>
   );
 }
@@ -240,19 +241,24 @@ export default async function CollectionPage({ params, searchParams }: Props) {
               {paragraphs.map((p, i) => <p key={i}>{p}</p>)}
             </div>
           ) : (
-            opening && (
+            (opening || openingTranslated) && (
               // No description: the book's own first lines say what it is — in the reader's
-              // language where its first part is translated, with the original beneath
+              // language where its first part is translated, with the start of the original beneath
+              // (a book whose original isn't in the library has only the translation)
               <figure className="book-opening">
                 <figcaption className="book-opening-label">{t('opening')}</figcaption>
                 {openingTranslated ? (
                   <>
                     <OpeningText opening={openingTranslated} />
-                    <p className="book-opening-label book-opening-label--original">{t('opening_original')}</p>
-                    <OpeningText opening={opening} />
+                    {opening && (
+                      <>
+                        <p className="book-opening-label book-opening-label--original">{t('opening_original')}</p>
+                        <OpeningText opening={opening} first />
+                      </>
+                    )}
                   </>
                 ) : (
-                  <OpeningText opening={opening} />
+                  opening && <OpeningText opening={opening} />
                 )}
               </figure>
             )

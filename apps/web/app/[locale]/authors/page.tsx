@@ -142,6 +142,14 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
             <Link href={localePath(locale, '/agac')} prefetch={false}>{era.title[lang]}</Link> ({era.when}). {era.gist[lang]}
           </p>
         ))}
+        {intro && t.has(`intro_more.${intro}` as any) && <p className="page-lead">{t(`intro_more.${intro}` as any)}</p>}
+        {/* The early centuries' lists are short: a few lines on who wrote then */}
+        {eras.length > 0 && t.has(`century_intro.${filters.century}` as any) && (
+          <p className="page-lead">{t(`century_intro.${filters.century}` as any)}</p>
+        )}
+        {eras.length > 0 && t.has(`century_more.${filters.century}` as any) && (
+          <p className="page-lead">{t(`century_more.${filters.century}` as any)}</p>
+        )}
       </header>
 
       <AuthorFilters locale={locale} current={filters} keep={{ show: view.show, sort: view.sort }} />

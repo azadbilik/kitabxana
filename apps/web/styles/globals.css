@@ -2794,6 +2794,8 @@ a.gallery-hub:hover { text-decoration: underline; }
   color:       var(--ink);
 }
 .book-opening-text--verse { white-space: pre-line; }
+.book-opening-text p { margin: 0; white-space: pre-line; }
+.book-opening-text p + p { margin-top: 0.6em; }
 .book-opening-text:lang(fa) { font-family: var(--font-arabic); font-size: 1.2rem; line-height: 2; }
 .book-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
 .btn-lg { min-height: 3rem; padding: 0 1.6rem; display: inline-flex; align-items: center; font-size: 1rem; }
