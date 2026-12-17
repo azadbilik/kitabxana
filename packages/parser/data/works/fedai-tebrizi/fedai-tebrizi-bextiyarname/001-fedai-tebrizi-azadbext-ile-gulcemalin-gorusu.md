@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=9'
-status: DRAFT
+status: PUBLISHED
 ---
 Ərənlərdən eşitdim bir hekayət,
 Ki, ravi söyləmişdir bir rəvayət,

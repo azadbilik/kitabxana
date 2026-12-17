@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 23
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=95'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-sərvər!
 Yəqin hər kim cahanda xeyrin istər,

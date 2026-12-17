@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 8
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=31'
-status: DRAFT
+status: PUBLISHED
 ---
 – Qızım, söylə nədir bu macəralər?
 Sənin haqqında bəlkə iftiralər?

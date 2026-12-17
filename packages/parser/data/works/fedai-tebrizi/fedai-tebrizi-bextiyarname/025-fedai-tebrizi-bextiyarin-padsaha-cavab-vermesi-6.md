@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 25
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=109'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-sərvər!
 Cahan olsun sənin hökmündə yeksər!

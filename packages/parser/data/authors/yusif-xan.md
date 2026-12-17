@@ -9,7 +9,7 @@ period: XVII əsr
 writingLangs:
   - AZ_ARABIC
 wikidataId: Q27854143
-status: DRAFT
+status: PUBLISHED
 ---
 **Yusif xan** (?-1625) — Şirvan bəylərbəyi, şair.
 

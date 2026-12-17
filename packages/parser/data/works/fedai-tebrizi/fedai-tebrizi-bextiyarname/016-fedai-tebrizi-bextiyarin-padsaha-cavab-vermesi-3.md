@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 16
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=64'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-vala!
 Sənin olsun pənahın həqq-təala.

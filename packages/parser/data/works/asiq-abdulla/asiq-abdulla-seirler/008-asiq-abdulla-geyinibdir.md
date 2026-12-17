@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Aşıq_Abdulla'
-status: DRAFT
+status: PUBLISHED
 ---
 Bülbüllər qonub budağa,
 Gül qırmızı geyinibdir.

@@ -10,6 +10,6 @@ genre: POEM
 form: QASIDA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:İzzəddin_Şirvani'
-status: DRAFT
+status: PUBLISHED
 ---
 

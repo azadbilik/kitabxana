@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 7
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=29'
-status: DRAFT
+status: PUBLISHED
 ---
 Vəziri-əvvəl ol dəm, tapdı fürsət,
 Ki, vursun Bəxtiyarə bəlkə zərbət,

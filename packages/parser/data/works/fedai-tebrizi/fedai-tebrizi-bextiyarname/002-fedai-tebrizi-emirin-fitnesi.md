@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 2
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=15'
-status: DRAFT
+status: PUBLISHED
 ---
 Keçər günlər, ötər aylar, sərasər,
 Cahanda vəsli-yarə yox bərabər.

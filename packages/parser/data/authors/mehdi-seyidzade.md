@@ -10,6 +10,6 @@ period: XX əsr
 writingLangs:
   - AZ_LATIN
 wikidataId: Q8084517
-status: DRAFT
+status: PUBLISHED
 ---
 **Mehdi (Mirmehdi) Həsən oğlu Seyidzadə** — Azərbaycan şairi, dramaturq, Azərbaycan Yazıçılar İttifaqının üzvü (1936), Azərbaycan SSR əməkdar incəsənət xadimi (1960).

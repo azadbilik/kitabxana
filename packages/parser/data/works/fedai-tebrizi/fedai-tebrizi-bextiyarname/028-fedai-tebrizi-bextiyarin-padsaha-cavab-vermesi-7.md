@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 28
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=117'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-aləm!
 Başından sayeyi-həqq olmasın kəm.

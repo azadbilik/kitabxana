@@ -11,7 +11,7 @@ year: 1976
 order: 1
 sourceNote: >-
   https://turuz.com/storage/users/bey-1395/0168-Aghaclarin_Sohbeti_Mehdi_Seyidzade_Turuz_2014.pdf#page=2
-status: DRAFT
+status: PUBLISHED
 ---
 Bir dəfə səhər-səhər
 Gülbənizlə Sənubər

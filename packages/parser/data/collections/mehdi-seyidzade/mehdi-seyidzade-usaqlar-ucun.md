@@ -5,6 +5,6 @@ authorSlug: mehdi-seyidzade
 genre: POEM
 originalLang: AZ_LATIN
 order: 1
-status: DRAFT
+status: PUBLISHED
 ---
 

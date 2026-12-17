@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 30
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=126'
-status: DRAFT
+status: PUBLISHED
 ---
 Gecə keçdi, yenə çün oldu sabah,
 İlahi olmuya bədxah islah.

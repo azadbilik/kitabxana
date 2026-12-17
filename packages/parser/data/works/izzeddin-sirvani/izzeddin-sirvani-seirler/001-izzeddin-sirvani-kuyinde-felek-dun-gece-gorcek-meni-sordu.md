@@ -9,6 +9,6 @@ scriptDirection: RTL
 genre: POEM
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:İzzəddin_Şirvani'
-status: DRAFT
+status: PUBLISHED
 ---
 

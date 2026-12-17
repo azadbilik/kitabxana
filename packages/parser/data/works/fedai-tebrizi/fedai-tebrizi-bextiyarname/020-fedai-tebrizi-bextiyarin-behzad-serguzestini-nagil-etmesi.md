@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 20
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=84'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-bəxtlu!
 Nə kim vardır sənə bədxahü bədgu,

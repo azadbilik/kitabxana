@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Şirvandan_əgər_nifrət_edib_olsan_dur'
-status: DRAFT
+status: PUBLISHED
 ---
 Şirvandan əgər nifrət edib olsan dur,
 Məzuri-sənin ey mərdi-məanəd məzur.

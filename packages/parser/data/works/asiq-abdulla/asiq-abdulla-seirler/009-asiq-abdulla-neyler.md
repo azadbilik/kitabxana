@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Aşıq_Abdulla'
-status: DRAFT
+status: PUBLISHED
 ---
 Əzəl başdan məni dərdə salan yar,
 Nə doğrusun söylər, nə sağı neylər?

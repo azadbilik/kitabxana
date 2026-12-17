@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Aşıq_Abdulla'
-status: DRAFT
+status: PUBLISHED
 ---
 Dad fələk sənin əlindən
 Axır gətdin zara məni,

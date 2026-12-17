@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 12
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=42'
-status: DRAFT
+status: PUBLISHED
 ---
 Səhər çün sübh sadiq aşikarə,
 Görünməz oldu göylərdə sitarə,

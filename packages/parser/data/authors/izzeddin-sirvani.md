@@ -8,6 +8,6 @@ period: XII əsr
 writingLangs:
   - FA
 wikidataId: Q16377873
-status: DRAFT
+status: PUBLISHED
 ---
 **İzzəddin Şirvani** – XII əsr Azərbaycan şairi, alimi.

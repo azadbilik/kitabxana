@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 3
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=18'
-status: DRAFT
+status: PUBLISHED
 ---
 Qəzara Gülcəmalın vaxtı keçmiş,
 Analıq badəsin çoxdandı içmiş,

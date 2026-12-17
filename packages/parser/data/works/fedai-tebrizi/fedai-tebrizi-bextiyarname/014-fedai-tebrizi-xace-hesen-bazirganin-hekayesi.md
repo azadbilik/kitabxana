@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 14
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=44'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi sərvər!
 Həmişə dövlətin bada müyəssər!

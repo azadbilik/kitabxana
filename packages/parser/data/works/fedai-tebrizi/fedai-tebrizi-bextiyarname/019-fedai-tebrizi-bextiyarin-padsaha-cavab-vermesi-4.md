@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 19
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=83'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey bəxti azad!
 Həmişə sən olasan xürrəmü şad!

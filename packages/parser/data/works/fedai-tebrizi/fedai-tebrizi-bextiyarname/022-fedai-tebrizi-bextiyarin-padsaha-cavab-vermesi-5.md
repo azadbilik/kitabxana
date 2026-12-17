@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 22
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=94'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey şahi-aləm!
 Sənə tofiqi-həqq olsun dəmadəm!

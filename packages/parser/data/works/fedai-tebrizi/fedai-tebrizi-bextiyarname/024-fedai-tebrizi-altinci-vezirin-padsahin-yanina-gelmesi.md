@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 24
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=108'
-status: DRAFT
+status: PUBLISHED
 ---
 Səhərgəh çün görünməz oldu əxtər,
 Günəş doğdu, cahan oldu münəvvər,

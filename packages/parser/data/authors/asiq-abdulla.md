@@ -8,6 +8,6 @@ period: XVII əsr
 writingLangs:
   - AZ_ARABIC
 wikidataId: Q16365265
-status: DRAFT
+status: PUBLISHED
 ---
 **Aşıq Abdulla** — XVII əsr aşıqlarından biri.

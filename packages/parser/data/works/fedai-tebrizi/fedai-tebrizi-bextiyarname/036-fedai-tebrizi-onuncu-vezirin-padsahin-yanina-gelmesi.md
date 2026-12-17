@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 36
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=152'
-status: DRAFT
+status: PUBLISHED
 ---
 Cecə oldu, yenə gəlib səhərgah,
 Gəlib şah yanına ol qövmü bədxah.

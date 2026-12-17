@@ -9,6 +9,6 @@ scriptDirection: RTL
 genre: POEM
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Əbülüla_Gəncəvi'
-status: DRAFT
+status: PUBLISHED
 ---
 

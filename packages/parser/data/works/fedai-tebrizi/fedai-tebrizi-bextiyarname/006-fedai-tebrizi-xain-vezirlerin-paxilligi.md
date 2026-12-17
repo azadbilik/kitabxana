@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 6
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=27'
-status: DRAFT
+status: PUBLISHED
 ---
 Var idi padşahın on vəziri,
 Vəzirlik məsnədinin mərdi-piri.

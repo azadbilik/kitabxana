@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 31
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=127'
-status: DRAFT
+status: PUBLISHED
 ---
 Həmişə dövlətin payəndə olsun,
 Sənə xaqani aləm bəndə olsun!

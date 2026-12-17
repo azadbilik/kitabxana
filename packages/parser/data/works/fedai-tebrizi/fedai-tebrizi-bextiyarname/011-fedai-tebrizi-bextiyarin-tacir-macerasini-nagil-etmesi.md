@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 11
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=34'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar: ey xanü xaqan!
 Əlində daim olsun hökmü fərman,

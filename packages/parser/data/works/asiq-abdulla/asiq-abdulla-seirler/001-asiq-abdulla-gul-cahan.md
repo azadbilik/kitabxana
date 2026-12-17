@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Aşıq_Abdulla'
-status: DRAFT
+status: PUBLISHED
 ---
 Səhər-səhər qəfil çıxdın qarşıma,
 Sandım sənsən bağçalarda gül, Cahan,

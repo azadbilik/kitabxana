@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 9
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=32'
-status: DRAFT
+status: PUBLISHED
 ---
 “Sabah oldu yenə xurşidi-ənvər”.
 “Çıxıb, dünya üzü oldu münəvvər”.

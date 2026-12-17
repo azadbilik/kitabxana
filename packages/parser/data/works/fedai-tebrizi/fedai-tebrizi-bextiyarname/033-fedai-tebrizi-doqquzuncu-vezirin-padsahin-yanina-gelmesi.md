@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 33
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=138'
-status: DRAFT
+status: PUBLISHED
 ---
 Yenə ruzi-nöhün cümlə vəziran
 Gəlibən qıldılar fəryadü əfqan:

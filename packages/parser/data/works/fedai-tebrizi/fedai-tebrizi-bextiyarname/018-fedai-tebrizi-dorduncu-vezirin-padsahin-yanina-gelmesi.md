@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 18
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=83'
-status: DRAFT
+status: PUBLISHED
 ---
 Vəzirin biri gəldi çarimin ruz,
 İşi bədguluq idi, adı Şəhruz.

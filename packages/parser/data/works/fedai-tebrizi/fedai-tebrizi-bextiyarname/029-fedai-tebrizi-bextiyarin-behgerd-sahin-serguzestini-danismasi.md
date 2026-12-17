@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 29
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=118'
-status: DRAFT
+status: PUBLISHED
 ---
 Eşitdim, var idi bir padşahi,
 Nəhayətsiz onun xeyli süpahi.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Gah_bu_çərxi-fələk_aləmə_tufan_gətirər'
-status: DRAFT
+status: PUBLISHED
 ---
 Gah bu çərxi-fələk aləmə tufan gətirər,
 Gah iyman evinə seyli-firavan gətirər.

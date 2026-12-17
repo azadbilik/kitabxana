@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 38
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=153'
-status: DRAFT
+status: PUBLISHED
 ---
 Dedi pəs Bəxtiyar, ey şahi-xuban!
 Pənahında səni saxlaya yəzdan!
