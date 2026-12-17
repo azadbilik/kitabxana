@@ -31,10 +31,17 @@ export interface Scan {
 
 /**
  * Books the texts were transcribed from: National Library (bibid), Halle MENAdoc (handle),
- * kitabxana.net (book id), Presidential Library (e-book id) and turuz.com (a name per volume)
+ * kitabxana.net (book id), Presidential Library (e-book id), turuz.com (a name per volume) and the
+ * Heydar Aliyev Foundation's library (its PDF's number)
  */
-const KEY = /^(anl-\d+|halle-\d+|kxn-\d+|preslib-[A-Za-z0-9]+|turuz-[a-z0-9]+(?:-[a-z0-9]+)*)$/;
-const SOURCE_KEY = /^(anl-\d+|halle-\d+)(?:-|$)/;
+const KEY = /^(anl-\d+|halle-\d+|haf-\d+|kxn-\d+|preslib-[A-Za-z0-9]+|turuz-[a-z0-9]+(?:-[a-z0-9]+)*)$/;
+const SOURCE_KEY = /^(anl-\d+|halle-\d+|haf-\d+)(?:-|$)/;
+/**
+ * A book named by its link alone: a translation typed from one of the Foundation's PDFs
+ * (Rəhim Sultanov's «Qabusnamə», 310.pdf#page=101) belongs to a work whose own source is elsewhere
+ */
+const HAF_LINK = /heydar-aliyev-foundation\.org\/uploads\/pdf_library\/(\d+)\.pdf/;
+const hafLink = (n: string) => `%heydar-aliyev-foundation.org/uploads/pdf_library/${n}.pdf%`;
 // Their works carry a part number after the book's key: kxn-500-t12, turuz-nebi-xezri-1-t3-2
 const PART_KEY = /^(kxn-\d+|preslib-[A-Za-z0-9]+|turuz-[a-z0-9-]+?)(?:-q)?-t\d/;
 /** A work's page in its scan: the National Library reader's `pno`, or a PDF link's `#page` */
@@ -96,6 +103,20 @@ const KNOWN_STARTS: Record<string, number> = {
 };
 const STARTS: Record<string, number> = { ...SCAN_STARTS, ...KNOWN_STARTS };
 
+/**
+ * The last page of a book's text, read off the scan by hand: what follows is notes, contents or
+ * blank pages, which the last work's estimated end would otherwise take in
+ */
+const KNOWN_TEXT_END: Record<string, number> = {
+  'haf-140': 372, // Tusi, «Əxlaqi-Nasiri»: notes from p. 373
+  'haf-251': 117, // Nizami, «Sirlər xəzinəsi»: notes on the couplets from p. 118
+  'haf-252': 205, // Nizami, «Xosrov və Şirin»: notes from p. 206
+  'haf-310': 229, // «Qabusnamə»: notes from p. 230
+  'haf-311': 88, // «Bəhcətür-ruh»: blank pages after
+  'haf-312': 79, // the music treatises: blank pages after
+};
+const TEXT_END: Record<string, number> = { ...SCAN_TEXT_END, ...KNOWN_TEXT_END };
+
 const naturalCompare = (a: string, b: string) => a.localeCompare(b, 'en', { numeric: true });
 
 /**
@@ -134,6 +155,12 @@ export class ScansService {
     return sourceId?.match(SOURCE_KEY)?.[1] ?? sourceId?.match(PART_KEY)?.[1] ?? null;
   }
 
+  /** Book key of a source link, e.g. `haf-310` */
+  static keyOfNote(note: string | null | undefined) {
+    const m = note?.match(HAF_LINK);
+    return m ? `haf-${m[1]}` : null;
+  }
+
   /** Absolute path of a book's PDF, or null when the key is malformed or the file is missing */
   file(key: string) {
     if (!this.dir || !KEY.test(key)) return null;
@@ -169,12 +196,25 @@ export class ScansService {
     // Pages come from the source links: the National Library reader's, or a PDF's #page
     const file = this.file(key);
     if (!file) return null;
-    const rows = await this.prisma.$queryRaw<
+    // A work is known by its sourceId (or its id, without one): its own text, or a translation of
+    // it typed from this book
+    const own = await this.prisma.$queryRaw<
       { sourceId: string; collectionId: string | null; pno: number | null; chars: number }[]
     >`select "sourceId", "collectionId",
              nullif(coalesce(substring("sourceNote" from '[?&]pno=(\\d+)'), substring("sourceNote" from '#page=(\\d+)')), '')::int as pno,
              length(body)::int as chars
         from "Work" where "sourceId" like ${`${key}-%`}`;
+    const haf = key.match(/^haf-(\d+)$/)?.[1];
+    const translated = haf
+      ? await this.prisma.$queryRaw<{ sourceId: string; collectionId: string | null; pno: number | null; chars: number }[]>`
+          select distinct on (w.id) coalesce(w."sourceId", w.id) as "sourceId", w."collectionId",
+                 nullif(substring(t."sourceNote" from '#page=(\\d+)'), '')::int as pno,
+                 length(t.body)::int as chars
+            from "Translation" t join "Work" w on w.id = t."workId"
+           where t."sourceNote" like ${hafLink(haf)} and coalesce(w."sourceId", '') not like ${`${key}-%`}
+           order by w.id, t."isDefault" desc`
+      : [];
+    const rows = [...own, ...translated];
     const placed = rows.filter((r) => r.pno && r.pno > 0) as (typeof rows[number] & { pno: number })[];
     if (!placed.length) return null;
     const { stdout } = await run('qpdf', ['--show-npages', file]);
@@ -207,7 +247,9 @@ export class ScansService {
         pages,
         next
           ? next.start
-          : perChar
+          : TEXT_END[key]
+            ? Math.max(group.start, TEXT_END[key])
+            : perChar
             ? Math.max(group.start, group.start + Math.ceil(group.chars * perChar * 1.15) + 1)
             : pages,
       );
@@ -238,7 +280,7 @@ export class ScansService {
       for (const row of exact) {
         const from = Math.min(STARTS[row.sourceId], pages);
         const next = bounds.find((page) => page > from);
-        const to = next ?? SCAN_TEXT_END[key] ?? works.get(row.sourceId)?.to ?? pages;
+        const to = next ?? TEXT_END[key] ?? works.get(row.sourceId)?.to ?? pages;
         works.set(row.sourceId, { from, to: Math.min(Math.max(to, from), pages) });
       }
     }
@@ -262,13 +304,26 @@ export class ScansService {
     return { ...range, bytes: Math.round((layout.bytes * (range.to - range.from + 1)) / layout.pages) };
   }
 
-  /** The scan a work was transcribed from, opened at its page, with just its pages to save */
-  async forWork(work: { sourceId: string | null; sourceNote: string | null }): Promise<Scan | null> {
-    const key = ScansService.keyOf(work.sourceId);
-    if (!key || !this.file(key)) return null;
-    const pno = pageOf(work.sourceNote);
+  /**
+   * The scan a work was transcribed from, opened at its page, with just its pages to save: the
+   * book of its own text, else the book one of its translations was typed from
+   */
+  async forWork(work: {
+    id?: string;
+    sourceId: string | null;
+    sourceNote: string | null;
+    translations?: { sourceNote: string | null }[];
+  }): Promise<Scan | null> {
+    const found = [
+      { key: ScansService.keyOf(work.sourceId), note: work.sourceNote },
+      { key: ScansService.keyOfNote(work.sourceNote), note: work.sourceNote },
+      ...(work.translations ?? []).map((t) => ({ key: ScansService.keyOfNote(t.sourceNote), note: t.sourceNote })),
+    ].find((c): c is { key: string; note: string | null } => !!c.key && !!this.file(c.key));
+    if (!found) return null;
+    const { key } = found;
+    const pno = pageOf(found.note);
     const layout = await this.layout(key);
-    const own = layout?.works.get(work.sourceId!);
+    const own = layout?.works.get(work.sourceId ?? work.id ?? '');
     const range = own && layout ? this.withBytes(layout, own) : undefined;
     const page = range?.from ?? (pno > 0 ? pno : undefined);
     return { key, bytes: this.size(key)!, ...(page ? { page } : {}), ...(range ? { range } : {}) };
@@ -276,7 +331,18 @@ export class ScansService {
 
   /** The scans of a collection's works, in order of first appearance, each cut to the collection's pages */
   async forWorks(collectionId: string, works: { sourceId: string | null }[]): Promise<Scan[]> {
-    const keys = [...new Set(works.map((w) => ScansService.keyOf(w.sourceId)).filter((k): k is string => !!k))];
+    const own = works.map((w) => ScansService.keyOf(w.sourceId));
+    // A book read in a translation typed from one of the Foundation's PDFs: that PDF too
+    const translated = this.dir
+      ? (
+          await this.prisma.$queryRaw<{ n: string }[]>`
+            select distinct substring(t."sourceNote" from 'pdf_library/(\\d+)\\.pdf') as n
+              from "Translation" t join "Work" w on w.id = t."workId"
+             where w."collectionId" = ${collectionId} and w.status = 'PUBLISHED'
+               and t."sourceNote" like '%heydar-aliyev-foundation.org/uploads/pdf_library/%'`
+        ).map((r) => (r.n ? `haf-${r.n}` : null))
+      : [];
+    const keys = [...new Set([...own, ...translated].filter((k): k is string => !!k))];
     const scans = await Promise.all(
       keys
         .filter((k) => this.file(k))
