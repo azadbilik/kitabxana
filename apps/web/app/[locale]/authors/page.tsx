@@ -192,7 +192,7 @@ export default async function AuthorsPage({ params, searchParams }: Props) {
                     <span className="author-card-head">
                       <span className="author-card-name">{name}</span>
                       {/* On a page already filtered to one kind of author the badge would repeat the heading */}
-                      {!filters.type && <span className="author-type">{[author.type, author.secondType].map((type) => type && labels.authorType(type)).filter(Boolean).join(' · ')}</span>}
+                      {!filters.type && <span className="author-type">{[author.type, ...(author.otherTypes ?? [])].map((type) => type && labels.authorType(type)).filter(Boolean).join(' · ')}</span>}
                     </span>
                     {facts.length > 0 && (
                       <span className="meta-strip author-card-meta">

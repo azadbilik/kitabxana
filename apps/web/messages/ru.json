@@ -178,8 +178,8 @@
     "drama_unit": "{count, plural, one {текст} few {текста} many {текстов} other {текста}} драмы",
     "poets": "Поэты",
     "poets_unit": "{count, plural, one {поэт} few {поэта} many {поэтов} other {поэта}}",
-    "playwrights": "Драматурги",
-    "playwrights_unit": "{count, plural, one {драматург} few {драматурга} many {драматургов} other {драматурга}}",
+    "writers": "Писатели",
+    "writers_unit": "{count, plural, one {писатель} few {писателя} many {писателей} other {писателя}}",
     "philosophers": "Философы",
     "philosophers_unit": "{count, plural, one {философ} few {философа} many {философов} other {философа}}"
   },

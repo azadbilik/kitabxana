@@ -71,8 +71,8 @@ export interface AuthorSummary {
   diedYear: number | null;
   diedYearApprox: boolean;
   type: AuthorType;
-  /** Second kind: the author is in both lists */
-  secondType: AuthorType | null;
+  /** Other kinds: the author is in those lists too */
+  otherTypes: AuthorType[];
   period: string | null;
   portraitUrl: string | null;
   writingLangs: Language[];
@@ -91,8 +91,8 @@ export interface AuthorDetail {
   diedYear: number | null;
   diedYearApprox: boolean;
   type: AuthorType;
-  /** Second kind: the author is in both lists */
-  secondType: AuthorType | null;
+  /** Other kinds: the author is in those lists too */
+  otherTypes: AuthorType[];
   period: string | null;
   writingLangs: Language[];
   bioAz: string | null;

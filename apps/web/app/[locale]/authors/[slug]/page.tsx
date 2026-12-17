@@ -71,7 +71,7 @@ export default async function AuthorPage({ params }: Props) {
   const bio = ownField(author, 'bio', locale);
   const bioElsewhere = !bio && locale !== 'az' && Boolean(author.bioAz);
   const bioFolds = plainLines(bio).join(' ').length > BIO_FOLD_CHARS;
-  const typeLabels = [author.type, author.secondType].map((type) => type && labels.authorType(type)).filter(Boolean) as string[];
+  const typeLabels = [author.type, ...(author.otherTypes ?? [])].map((type) => type && labels.authorType(type)).filter(Boolean) as string[];
   const facts = [labels.lifeYears(author), ...typeLabels, periodLabel(author.period, locale)].filter(Boolean);
 
   // A numbered edition ("Əsərləri, I–XIII cild") is one cover that opens the page of its volumes

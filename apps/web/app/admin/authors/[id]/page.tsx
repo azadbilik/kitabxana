@@ -17,7 +17,7 @@ export default function EditAuthorPage() {
     nameEn: '',
     nameFa: '',
     type: 'POET',
-    secondType: '',
+    otherTypes: [] as string[],
     period: '',
     bornYear: '',
     bornYearApprox: false,
@@ -55,7 +55,7 @@ export default function EditAuthorPage() {
           nameEn: data.nameEn ?? '',
           nameFa: data.nameFa ?? '',
           type: data.type ?? 'POET',
-          secondType: data.secondType ?? '',
+          otherTypes: data.otherTypes ?? [],
           period: data.period ?? '',
           bornYear: data.bornYear != null ? String(data.bornYear) : '',
           bornYearApprox: data.bornYearApprox ?? false,
@@ -76,7 +76,7 @@ export default function EditAuthorPage() {
       });
   }, [id, router]);
 
-  const update = (field: string, value: string | boolean) =>
+  const update = (field: string, value: string | boolean | string[]) =>
     setForm((f) => ({ ...f, [field]: value }));
 
   const save = async (status?: string) => {
@@ -94,7 +94,7 @@ export default function EditAuthorPage() {
       nameEn: form.nameEn || undefined,
       nameFa: form.nameFa || undefined,
       type: form.type,
-      secondType: form.secondType || null,
+      otherTypes: form.otherTypes.filter((t) => t !== form.type),
       period: form.period || undefined,
       bornYear: form.bornYear ? Number(form.bornYear) : undefined,
       bornYearApprox: form.bornYearApprox,
@@ -191,13 +191,19 @@ export default function EditAuthorPage() {
               </select>
             </div>
             <div className="adm-field">
-              <label className="adm-label" htmlFor="adm-authors-id-second-type">İkinci növ</label>
-              <select id="adm-authors-id-second-type" className="adm-select" value={form.secondType} onChange={(e) => update('secondType', e.target.value)}>
-                <option value="">—</option>
+              <span className="adm-label" id="adm-authors-id-other-types">Digər növlər</span>
+              <div role="group" aria-labelledby="adm-authors-id-other-types">
                 {['POET', 'WRITER', 'PLAYWRIGHT', 'PHILOSOPHER'].filter((t) => t !== form.type).map((t) => (
-                  <option key={t} value={t}>{t}</option>
+                  <label key={t} style={{ marginInlineEnd: '1rem' }}>
+                    <input
+                      type="checkbox"
+                      checked={form.otherTypes.includes(t)}
+                      onChange={(e) => update('otherTypes', e.target.checked ? [...form.otherTypes, t] : form.otherTypes.filter((x) => x !== t))}
+                    />{' '}
+                    {t}
+                  </label>
                 ))}
-              </select>
+              </div>
             </div>
             <div className="adm-field">
               <label className="adm-label" htmlFor="adm-authors-id-6">Dövr</label>

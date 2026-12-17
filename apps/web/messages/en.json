@@ -178,8 +178,8 @@
     "drama_unit": "drama {count, plural, one {text} other {texts}}",
     "poets": "Poets",
     "poets_unit": "{count, plural, one {poet} other {poets}}",
-    "playwrights": "Playwrights",
-    "playwrights_unit": "{count, plural, one {playwright} other {playwrights}}",
+    "writers": "Writers",
+    "writers_unit": "{count, plural, one {writer} other {writers}}",
     "philosophers": "Philosophers",
     "philosophers_unit": "{count, plural, one {philosopher} other {philosophers}}"
   },

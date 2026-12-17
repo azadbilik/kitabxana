@@ -827,7 +827,7 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
       // Only authors with published works: empty duplicate records don't count
       this.prisma.author.findMany({
         where: { ...pub, works: { some: pub } },
-        select: { type: true, secondType: true },
+        select: { type: true, otherTypes: true },
       }),
     ]);
     const forms: Record<string, number> = {};
@@ -844,9 +844,9 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
       works,
       forms,
       genres,
-      // An author of two kinds counts in both, as in the lists
+      // An author of several kinds counts in each of their lists, as the lists show them (a playwright among the writers too)
       authors: authors
-        .flatMap((a) => (a.secondType && a.secondType !== a.type ? [a.type, a.secondType] : [a.type]))
+        .flatMap((a) => [...new Set([a.type, ...a.otherTypes].flatMap((t) => (t === 'PLAYWRIGHT' ? [t, 'WRITER' as const] : [t])))])
         .reduce<Record<string, number>>((acc, type) => ({ ...acc, [type]: (acc[type] ?? 0) + 1 }), {}),
     };
   }

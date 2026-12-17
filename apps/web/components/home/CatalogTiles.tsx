@@ -23,7 +23,8 @@ export async function CatalogTiles({ catalog, locale }: Props) {
     { key: 'rubais', count: catalog.forms.RUBAI, href: worksPath(locale, { form: 'RUBAI' }) },
     { key: 'drama', count: catalog.genres.PLAY, href: worksPath(locale, { genre: 'PLAY' }), caption: true },
     { key: 'poets', count: catalog.authors.POET, href: authorsPath(locale, { type: 'POET' }) },
-    { key: 'playwrights', count: catalog.authors.PLAYWRIGHT, href: authorsPath(locale, { type: 'PLAYWRIGHT' }) },
+    // Writers include playwrights, as the list it opens does
+    { key: 'writers', count: catalog.authors.WRITER, href: authorsPath(locale, { type: 'WRITER' }) },
     { key: 'philosophers', count: catalog.authors.PHILOSOPHER, href: authorsPath(locale, { type: 'PHILOSOPHER' }) },
   ].filter((tile): tile is typeof tile & { count: number } => !!tile.count);
 

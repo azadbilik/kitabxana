@@ -1,5 +1,5 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
-import { Prisma } from '@prisma/client';
+import { AuthorType, Prisma } from '@prisma/client';
 import { readableIn, type UiLang } from '../works/works.service';
 import { PrismaService } from '../prisma/prisma.service';
 import { QueryAuthorsDto } from './dto/query-authors.dto';
@@ -57,7 +57,8 @@ export class AuthorsService {
     const where: Prisma.AuthorWhereInput = {
       ...(query.all !== 'true' && { status: 'PUBLISHED' }),
       // Under AND: the name search below has an OR of its own
-      ...(query.type && { AND: [{ OR: [{ type: query.type }, { secondType: query.type }] }] }),
+      // Writers take in playwrights: the larger list holds the smaller
+      ...(query.type && { AND: [{ OR: [{ type: { in: kindsOf(query.type) } }, { otherTypes: { hasSome: kindsOf(query.type) } }] }] }),
       ...(query.period && { period: query.period }),
       ...(query.lang && { writingLangs: { has: query.lang } }),
       ...(query.century && {
@@ -97,7 +98,7 @@ export class AuthorsService {
       diedYear: true,
       diedYearApprox: true,
       type: true,
-      secondType: true,
+      otherTypes: true,
       period: true,
       portraitUrl: true,
       writingLangs: true,
@@ -389,9 +390,14 @@ export class AuthorsService {
   }
 }
 
+/** The kinds a list of one kind takes in: writers include playwrights */
+export function kindsOf(type: AuthorType): AuthorType[] {
+  return type === 'WRITER' ? ['WRITER', 'PLAYWRIGHT'] : [type];
+}
+
 const AUTHOR_FIELDS = [
   'nameAz', 'nameRu', 'nameFa', 'nameEn', 'bornYear', 'bornYearApprox', 'diedYear', 'diedYearApprox', 'bornPlace', 'diedPlace',
-  'type', 'secondType', 'period', 'writingLangs', 'bioAz', 'bioRu', 'bioEn', 'portraitUrl', 'status',
+  'type', 'otherTypes', 'period', 'writingLangs', 'bioAz', 'bioRu', 'bioEn', 'portraitUrl', 'status',
 ] as const satisfies readonly (keyof CreateAuthorDto)[];
 
 const INDEXED_FIELDS = ['nameAz', 'nameRu', 'status'] as const;
