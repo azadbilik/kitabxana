@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Bakının, Abşeron aqlomerasiyasının şəhərsalma problemlərilə maraqlanırdı qonaqlar-ilk amfibiya-şəhər Neft daşları, şəhər landşaftının təşkili, şəhər peyklərində çoxmərtəbəli problemləri, nəqliyyat qövşaqlarının prinsipləri, ərli şərait və iqlim baxımından layihələşdirmə istiqaməti, əhali artımıyla əlaqədar perspektiv planlaşdırma və proqnozlar — bütün bu məsələlər ətrafında suallar verirdilər. Bə’ziləri az-maz rusca danışırdı, amma hər halda əsas ağırlıq tərcüməçilərin üstünə düşürdü. Tərcüməçiləri cins şalvar geymiş Qalya adlı bir qız idi.

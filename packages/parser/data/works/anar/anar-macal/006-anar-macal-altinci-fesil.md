@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Fuad saata baxdı və Mir İsmayılın sözünü kəsdi.

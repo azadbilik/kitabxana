@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=143'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=72'
 status: DRAFT
 ---
 *(Nağıl)*

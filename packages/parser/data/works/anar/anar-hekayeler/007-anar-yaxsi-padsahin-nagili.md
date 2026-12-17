@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=88'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=44'
 status: DRAFT
 ---
 Sizə kimdən deyim, yaxşı padşahdan. Ravilər belə rəvayət edir ki, əyyami-qədimdə ya Çində, ya Maçində bir yaxşı padşah varmış. Bu padşah çox adil padşah imiş. Hamıdan, hamıdan adil. Yaxşı padşah heç və'dədə öz rəiyyətlərinə küldən ağır söz deməzmiş. Nə incidərmiş onları, nə boyunların vurdurarmış, nə də asarmış. Padşahın yaşı ötmüşdü, amma ömrü boyu o nəinki adam, heç taxtabiti, birə də öldürməmişdi.

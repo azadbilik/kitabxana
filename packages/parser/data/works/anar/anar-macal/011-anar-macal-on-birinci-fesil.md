@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Bunu bir həkim demişdi Fuada. Qatarda tanış olmuşdular. Moskvaya gedirdilər. Qış idi, təyyarələr vaxtlı-vaxtında uçmurdu, qatara bilet götürməli oldu. Beynəlxalq vaqonda həkimlə bir kupeyə düşmüşdülər. Biləcəridən keçən kimi hər ikisi tünd-göy rəngli, dar balaqlı çersi idman kostyumlarını geydilər. Həkim «Yerevan» konyakı çıxartdı, içdilər, nərd atdılar, ordan-burdan danışdılar, ümumi tanışları tapıldı. Elə onda söz düşmüşdü, həkim demişdi ki, çox yaşamaq istəyirsizsə özünüzü mənfi emosiyalardan qoruyun. Bu insanın əlindədir. İnsan istəsə ömrünü, gününü elə qura bilər ki, mum gün qədər az mənfi emosiyası olsun. Əlbəttə, tamam bunsuz mümkün deyil, istəsək də, istəməsək də hər gün müəyyən qədər ürəyimizi ağrıdan sözlər eşidir, bəd xəbərlər alır, bizə pis tə’sir edən hərəkətlərin, işlərin şahidi oluruq. Amma bunu da müəyyən qədər tənzim etmək gərəkdir. Məsələn, bilirsən ki, bir məclis, bir yığıncaq, bir söhbət sənə pis tə’sir bağışla — getmə ora. Bilirsən ki, filankəslə görüşsən mütləq sənə ürək bulandıran bir qeybət eləyəcək — görüşmə onunla. Axı hər adamın dalınca danışan olur. Ancaq arif adam bunları heç eşidib bilmək istəmir, nə danışırlar dalında, qoy danışsınlar. Birisi guya «xeyirxanlıq» edib «sənin barəndə filankəs filan sözü» dedi — deyə ağzını açan kimi, ağzından vurmaq lazımdır. «İstəmirəm biləm nə deyib filankəs mənim barəmdə, vəssalam». Mənfi emosiyalar qədər insan ömrünü qısaldan ikinci bir bəla yoxdur. Hər şeyi onlar törədir — xərçəngi də, hipertoniyanı da, diabeti də, ürək, əsəb xəstəliklərini də...

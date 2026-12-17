@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=117'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=59'
 status: DRAFT
 ---
 Əvəz Əvəzov adında bir kişi vardı. Yaxşı oğlanlardan biri idi. Başı aşağı, saçı yuxarı.

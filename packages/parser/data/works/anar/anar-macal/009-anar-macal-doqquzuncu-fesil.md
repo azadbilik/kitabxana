@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Tədjərə on beş dəqiqə gecikirdi. Fuad fikirləşdi ki, bal-kə cənazənin götürülməsinə çata bilmədi, amma dəfnə hər halda özünü yetirər. Əslində elə çıxışı da orada, qəbir üstündəydi... Axır vaxtlar tez-tez müxtəlif dəfn mərasimlərində nitq deməli olurdu. Şövqü zarafatla ona: «Molla Fuad» — deyirdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=146'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=73'
 status: DRAFT
 ---
 Bir gün kəndə şəhərdən böyüklər gəlmişdi. Camaatı ı» bir yaxşı iclas elədilər. Pambıqçı danışdı. Çoban danışdı. Meşəbəyi danışdı. Mexanizator danışdı. Zootexnik danışdı. Şəhərdən gələnlərdən biri dedi ki, bəs heç gözümə çuvarların nümayəndəsi dəymir. Yə’ni bu boyda kəndin bir qabaqcıl çuvarı yoxdur. Əl-ayağa düşdülər, dedilər neçə yoxdur, heç elə iş olar? Əlbəttə var, harda olsa bu saat tapıb gətirərik. Getdilər suyu qurumuş dəyirmanın yanına, gördülər su çıxmaz arxın çuvarı Cəfər saman altdan su-buraxır. Gətirdilər Çüvar Cəfəri birbaş iclasa. Böyüklər — Ay sağ

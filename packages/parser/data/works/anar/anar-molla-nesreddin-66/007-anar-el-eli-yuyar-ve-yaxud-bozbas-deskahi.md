@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=139'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=70'
 status: DRAFT
 ---
 Günəş öz iş gününü qurtarıb necə deyərlər qızıl saçaqlı örpəyini şəhərin üstündən çəkən dəmlər idi ki, təzə başlayan romançılardan yoldaş nasir Dərə Düzöv telefonun dəstəyini götürüb gənc tənqid həvəskarı yoldaş alim Qarın Quliyevə zəng elədi.

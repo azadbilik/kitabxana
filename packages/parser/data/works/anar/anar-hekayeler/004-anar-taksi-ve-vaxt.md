@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=35'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=18'
 status: DRAFT
 ---
 Küçənin tinində dayanmışdıq. İstiydi.

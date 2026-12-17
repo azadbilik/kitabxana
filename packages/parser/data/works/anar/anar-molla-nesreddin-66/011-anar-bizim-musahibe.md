@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=152'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=76'
 status: DRAFT
 ---
 Bu günlərdə müxbirimiz Çığır Bağırov planetimizin ən qoca sakini 299 yaşlı Kələmulla kişilə görüşüb müsahibə aparmışdır. Aşağıda müxbirin suallarını və Kələmullanın cavablarını veririk.

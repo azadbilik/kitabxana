@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1968
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=168'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=84'
 status: DRAFT
 ---
 *Yusif Səmədoğluya.*

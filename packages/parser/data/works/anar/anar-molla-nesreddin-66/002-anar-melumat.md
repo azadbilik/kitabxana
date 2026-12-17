@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=113'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=57'
 status: DRAFT
 ---
 *Xüsusi müxbirimiz Xəbərçi Xədimədən Danabaş, 30 fevral,*

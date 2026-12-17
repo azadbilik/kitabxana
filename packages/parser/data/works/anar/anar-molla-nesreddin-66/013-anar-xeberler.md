@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=154'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=77'
 status: DRAFT
 ---
 Mə’lum olduğu kimi mərhum şairimiz Gələn Qalanov bizə zəngin irs, qiymətli xəzinə qoyub getmişdir. Bunu nəzərə alaraq Yüz min nömrəli Əmanət kassasına şairin adı verilmişdir. Qalanovun əsas sərvətləri bu-kassada saxlanılırdı.

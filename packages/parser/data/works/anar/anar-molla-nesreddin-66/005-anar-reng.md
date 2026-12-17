@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=130'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=65'
 status: DRAFT
 ---
 Yanaqov dünyaya gələndə yanaqları alma kimi qıpqırmızı idi. Anası:

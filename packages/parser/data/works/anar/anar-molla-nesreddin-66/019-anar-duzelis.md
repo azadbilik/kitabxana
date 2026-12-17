@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=158'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=79'
 status: DRAFT
 ---
 Korrektorun xətası üzrə bir neçə səhv getmişdir: «Hər şey zəhləmketmişlərindir» əvəzinə «Hər şey zəhmətkeşlərin-dir» oxunmalıdır.

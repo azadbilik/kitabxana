@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1967
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=69'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=35'
 status: DRAFT
 ---
 Telefon nömrələri oxşamaz bir-birinə amma hamısında insan səsi...

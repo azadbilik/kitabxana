@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Rumiyyənin ad gününü bilirdi. Şövqünün divardan asdığı iri təqvimdə üç gün qırmızı flamasterlə dairələnmişdi — özünün, Bilqeyisin və Rumiyyənin ad günləri. Rumi institutdakı dərs cədvəlini də bilirdi. Həmin gün saat 11-də gedəcəkdi dərsə. Fuad bazara gedib çox iri bir dəstə bağlatdırdı — qırmızı qladioluslar. İndi də bunu yadına salanda qulağının dibinəcən qızarır — pulu Asyadan almışdı; əlbəttə, başqa bir bəhanəylə. Onun yarısında Şövqügilin evlərinin yanındakı avtomatdan zəng elədi, telefona Rumiyyə özü çıxdı.

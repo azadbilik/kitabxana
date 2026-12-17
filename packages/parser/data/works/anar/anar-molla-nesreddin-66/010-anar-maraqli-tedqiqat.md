@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=149'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=75'
 status: DRAFT
 ---
 Gənc tədqiqatçı Səf Səfəyev necə ildir ki, «Bir namə’lum şair haqda» adlı maraqlı mövzu üzərində ciddi tədqiqat işi aparır. Bu günlərdə o dissertasiyasını tamamlamışdır. Aşağıda həmin dissertasiyadan bir parçanı hörmətli oxucularımıza təqdim edirik:

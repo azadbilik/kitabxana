@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=154'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=77'
 status: DRAFT
 ---
 Müxbirimiz Yazı Pozuyev bu günlərdə görkəmli bəstəkar hara həşirovla görüşüb söhbət etmişdir. h. Həşirov qeyd etmişdir ki, hazırda o, yazıçı Tez-Tonun «Nə əkərsən, onu biçərsən» faciəsi əsasında «Nə tökərsən aşına, o çıxar qaşığına» musiqili komediyasını yazıb qurtarmaq üzrədir. Yeni ildə bəstəkar tanınmış şair hərbə Zorbayevin sözlərinə bir neçə balet və iste’dadlı nasir Mənəm Mənəmovun təmsilləri əsasında bir neçə simfoniya yazmaq fikrindədir.

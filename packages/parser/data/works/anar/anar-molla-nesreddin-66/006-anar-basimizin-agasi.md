@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=135'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=68'
 status: DRAFT
 ---
 *(Əməkdar dəllək Davudun anadan olmasının 76, yaradıcılıq fəaliyyətinin 69 illiyi münasibətilə)*

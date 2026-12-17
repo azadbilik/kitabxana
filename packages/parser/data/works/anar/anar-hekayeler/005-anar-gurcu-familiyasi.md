@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1967
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=49'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=25'
 status: DRAFT
 ---
 Bu nə qəribə teleqram idi: «Muradov Oqtaya 29 Bakıdayam Reys 203 Qarşıla» İmzasız. 203-cü reyslə uçan təyyarə Moskvadan gəlir. Amma axı kim ola? Moskvadan heç kəs gələsi deyil. Heç kimi gözləmirəm. Bu teleqramı kim vurub görəsən?.. Ağlıma heç kəs gəlmir.

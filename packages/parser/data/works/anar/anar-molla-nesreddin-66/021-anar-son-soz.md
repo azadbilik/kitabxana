@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1966
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=165'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=83'
 status: DRAFT
 ---
 Heç bu boyda da zarafat olar?

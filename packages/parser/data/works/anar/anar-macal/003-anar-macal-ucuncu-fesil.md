@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 — Siz bu gün müdirsiniz, sabah nec kim... adicə bir müəllimlim! — Qadının dili təpirdi, al qırmızı boyanmış dodaqları tir-tir titrəyirdi. Bərk həyəcanlanmışdı, əsəbdən, hikkədən bütün içi qaynayırdı. — Bəli, yerivizi bilin. Mənim yoldaşım isə Əhmədlidir. Siz bu gün varsız, sabah yox, Əhmədli isə həmişə Əhmədlidir!

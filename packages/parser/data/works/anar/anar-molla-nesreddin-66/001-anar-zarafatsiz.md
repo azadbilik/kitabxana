@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=108'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=54'
 status: DRAFT
 ---
 *Mirzə Cəlilə min rəhmət!*

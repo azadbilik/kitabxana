@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=29'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=15'
 status: DRAFT
 ---
 Fatma xala dovğa bulayırdı. Məstan pişik tənbəl-tənbəl döşəmənin üstünə sərələnmişdi. İri divar saatının kəfkiri sağdan-sola, soldan-sağa vargəl eləyirdi. Küçədən qutab satan arvadın çır səsi eşidilirdi:

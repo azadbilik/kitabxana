@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Doğrudan da Əhməd Nəzər iclası sən-gigiyena sənədlərindən başladı. Söhbət şəhərin yeni iri yaşayış massivinin perspektiv planlaşdırılmasından gedirdi. Planın işlənməsi neçə vaxtdı yubandırılırdı, çünki sanitar gigiyena komissiyası massivin sağlamlıq-səhiyyə cəhətdən yaşayışa yararlı olması haqqında rə’yi hələ sənədləşdirib verməmişdi. — Niyə indiyəcən almamısız bu sənədləri?

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=293'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=147'
 status: DRAFT
 ---
 Sərginin açıldığı yer atasıgilin evinə yaxın idi. Ora tərəf addımladıqca Fuad çıxışını bir də məşq edirdi. Mixail Monseeyeviçin yazdığı cibində idi, onu əzbər bilirdi, tezislərini özü vermişdi axı. Amma sinədən danışmaq istəyirdi — kağızsız çıxışın tə’siri daha artıq olur. Çıxışını məşq etdikcə hərdən fikri ora-bura yayınırdı, lakin nigaran olmurdu bundan. Təcrübəsi vardı, yaxşı bilirdi ki, tədbir başlayan kimi bütün içi sim kimi kəriləcək, tarımlanacaq, fikirləri də toplanıb sapa düzüləcək, nizama düşəçək...

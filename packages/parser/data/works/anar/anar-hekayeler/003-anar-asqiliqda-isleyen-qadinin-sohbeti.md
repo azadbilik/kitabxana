@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=33'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=17'
 status: DRAFT
 ---
 Bizim idarədə, ağrın alım, beş yüzə qədər işçi var. Hərənin də bir cür, bir fason paltosu var. Mod deyirsiniz, nə deyirsiniz. Amma, allaha and olsun, hamısını bircə-bircə tanıyıram. Nömrə-zad olmasa da, heç və’də birinin paltosunu başqasınınkiynən dəyişik salmaram. Da, ay bala, yeddi ildi burda işləyirəm, elə olacaq dana.

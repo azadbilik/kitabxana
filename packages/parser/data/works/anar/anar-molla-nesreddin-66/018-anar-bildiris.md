@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=158'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=79'
 status: DRAFT
 ---
 Şəhər su idarəsi xəbərdarlıq edir ki, bir neçə ay ərzində suyu üfürə-üfürə içmək lazımdır.

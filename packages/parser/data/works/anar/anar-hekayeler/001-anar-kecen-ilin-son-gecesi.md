@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1960
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=18'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=21977&pno=9'
 status: DRAFT
 ---
 Həmişə olduğu kimi indi də Həmidə xala yeni ili öz evlərində qarşılayırdı. Onun yaşı əllini çoxdan ötmüşdü. Yeni İli qarşılamaq dəb düşəndən bəri o, yalnız bircə dəfə, dekabrın otuz birində öz evlərində olmamışdı. O da təsadüfən; Həmidə xala əri Qəzənfərlə Moskvadan qayıdırdı. İş elə gətirdi ki, Mahaç-Qaladan bir az bəri qatarı saxladılar. Yolu qar basmışdı. Başqa sərnişinlər kimi Qəzənfərlə Həmidə də qırx yeddinci ili qatarda qarşılamalı oldular.
