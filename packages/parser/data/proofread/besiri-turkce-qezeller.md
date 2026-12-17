@@ -1739,3 +1739,328 @@ Ey dil, neçə Cəmşidü Firiduni sızıldı.
 
 Meydana çıxıb məktəbə varınca, Bəsiri,
 Xeylicə bu əbyat ilə məzmuni sıxıldı.
+
+@@ 279
+
+# Qəsidə: Ləşkərgəhindir fələk əncümi sənə sipah
+
+Ləşkərgəhindir fələk əncümi sənə sipah,
+Məh bir qulundur, geyər altınlı şəbkülah.
+
+Tağı-sarayın üzrə günəş cami-zərnigar,
+Orduyi qədrin içrə fələk kəhli bargah.
+
+Kərubilər çıxara kökün iki gözü,
+Gər mehr gözilə sana etməyə nigah.
+
+Çərx üzrə görünən gecələr kəhkəşan.
+Gərdun saranı seyr edəyin deyü qıldı rah.
+
+Mədhində inən oxudı bir dərdməndi-eşq
+Bu mətləi vu eylədi min dürlü ahu vah.
+
+@@ 280
+
+Ölsəm saçın havasila, ey üzər-mah.
+Şəmi-siyah olur başım ucunda dudi-ah.
+
+Mən padişahi-məmləkəti dərdu möhnətəm,
+Ahım ləvə vu təbl fəğanu yaşım sipah.
+
+Varsam xətin ğəmilə əyər səbzə seyrinə,
+Ağulu nəştər ola bana hər bitən giyah.
+
+Sevmək səni günah isə, ey sərvi-nazənin,
+Öldür məni ki, çox bulunur məndə bu günah.
+
+Rəhm eylə mən quluna inən zülm etmə kim,
+Nagah vaqif ola şəhənşahi din pənah.
+
+İskəndəri-zəmanə vu Keyxosrovi cahan,
+Şahi şipehr mərtəbə sultan Səlim şah.
+
+@@ 281
+
+Sadiq durur edərsə kərəm dəvisini kəm,
+Bu məniyə dosti-zərəfşanıdır güvah.
+
+Peykanını vurdu zəbani-tir mədhinə,
+Bir kəz göz ucilə ana eyləsə nigah.
+
+Qolaydı əşkinin günə təşbih eyladim,
+Felhal kərm olub, göyə atdı günəş külah.
+
+Bir padişahi-çərx məkandır ki, şahlar,
+Nəmin eşitsələr qamu qorlar yerə cəbah.
+
+Əlbürz dağına gozər eylərsə ləşkəri,
+Edərlər anı sumi sutur ilə xaki-rah.
+
+Ey aftabi-dövlətü ey sayeyi-xuday,
+Vey Xosrovi zəmanə, ey şahi-din,
+
+@@ 282
+
+Çeşmi inay ət ilə Bəsiri qulana bax,
+Kim, aləmi zülf kmi pərişandır u təbah.
+
+Çərxin ərusi ta bın altınlular geyə,
+Ta kim, önündə aynalar ola Mehru Mah.
+
+Ömrün libasın etməyə pusidə ruzigar,
+Dövlət məğər həmişə, səadət sana kulah.
+
+@@ 283
+
+# Qəsidə: Fəsli gül irib, dimağı bağı etdi ənbərin
+
+Fəsli gül irib, dimağı bağı etdi ənbərin,
+Oldı səhni gülüstan rəşki-nigaristani-çəmən.
+
+Cuyi kövsər sərv dol, lalə, ğılman, hürü gül,
+Bağbani rizvan çəmən olmuşdurur xüldi-bərin.
+
+Münhəniyi-qamə olduğu bənövşə tən dəgil.
+Kim, çəkibdir xaki-xəlnət xanəsində ərbəin.
+
+Xizr xətti-səbzilə abi-ravan ətrafına,
+Sureyi-Kövsər yazar ki, ayəti mai-müin.
+
+Sərv olmuşdur minar üstündə bülbüdür Bilal,
+Camei qəddi çəmən hafiz durur ruhuləmin.
+
+Şəhnişini neyləriz kim, turfi gülşəndə bu dəm,
+
+@@ 284
+
+Hər dirəxtin sayəsi olmuşdur bir şəhnişin.
+
+Bir ağız tək novcəvan göncə gül bağa kim,
+Pir olmuşdur havanilə nihalı-yasəmin.
+
+Lalələr olmuşdur gülgünə ruyi-çəmən.
+Hər bənövşə yaprağı ol üzdə xalı-ənbərin.
+
+Novərusi göncə gülən eyləmiş vala tutuq,
+Jalə taxmış guşə hər yanadan dürri-səmin.
+
+Qıl qələm oldu, bənövşə lacivərilə dolu,
+Yaprağın təhrir edəndir ğaliba gülzarıçın.
+
+Əşrəfi bərgi-güldən seyrəfi olub səba,
+Gəh sayır xəmsin çəmən lövhündə, gahi ərbəin.
+
+Rövzeyi-rizvan desəm sadiq durur gülzara kim,
+Lalə olmuş jalədən çilman bana sənsən müin.
+
+Jalədən təsbihı-bulur eyləmişdir əndəlib,
+
+@@ 285
+
+Şəh duasın etməyə təkrar ba sovti həzin.
+
+Zilli-həqq sultan Süleyman aftabi-mədilət,
+Öl ki, ədlindən çəmən olmuş qamu ruyi-zəmin.
+
+@@ 286
+
+# Qəsidə: Qəddi-qədrinə fələk bir cama altınlı nəbək
+
+Qəddi-qədrinə fələk bir cama altınlı nəbək,
+Yeni ay ana gəriban, kəhkəşandır astin
+
+Xaki-dərgahi-rəfii tutiya olduğuna,
+Buldular əhli-bəsirət cümləsi eynül-yaqin.
+
+Ey sipehri-səltənət, vey aftabi-mədələt,
+Sənsən ol kim, ləfzi-ədl itlaq olar sənə müin.
+
+Aləm içrə çıxdı çün nami-şərifin ədlilə,
+Tənmidir etsə Süleyman ismini nəqşi-negin
+
+Həqinüçün xəsmi-bədkiş ilə rəzm etşən şəha,
+Gəh rəzm, , gəh covşən eylər pərrini ruhul-əmin.
+
+Dəsti-zərbəxşin qomadı mədən içrə hiç sim,
+Der daxı ol xovfdan olmuşdurur dəryanışin
+
+@@ 287
+
+Kən yəsar ləl başına edər hərdəm qəsəm,
+Yəm yəmini-dürfişanlıma edər daim yəmin.
+
+Hiç alışır yeri yox tiğin musafi-xəsmində,
+Vəchi vardır xufdan sipər üzünə cəbin.
+
+Tir kibi düşməni-bədkiş edər hərdəm fərar,
+Dəstinə alsan kaman hər guşədən etsən kəmin.
+
+Əjdəri-rəmh qaçan jum, hər yandan ardı saça,
+Atəşin meyl oturur əda gözünə ruzi-kin.
+
+Dərgəhində bir ğulami-Hindidir Keyvani-pir,
+Məclisində bir münəqqəş səhndir çərxi-bərin.
+
+Pərçəmi-tuği cəlalın türrəyi-rüxsari-mələk,
+Sayəsi mehri-ləvanın aftabi-şəru din.
+
+Hamiyi-şəri-Məhəmməd olalı hər mömünə,
+Fərzdir həmd eyləmək lillah rəbələləmin.
+
+Afərinlə eşidib ədilli Novşiravan,
+
+@@ 288
+
+Afərin ey xosrovi-mülki-ədalət, afərin.
+
+Mədhin edərkən əda bir mütribi-nəğməsəra,
+Oxudı bu şeiri kim, etdi bu bən zari inən.
+
+Sənə heyran dideyi-aşiqdurur, ey məh cəbin,
+Hər tərəfdən həqeyi-zülf içrə xali-ənbərin.
+
+@@ 289
+
+Nöqteyi-nuni-qaşın altındaki xali-siyah,
+Mövci bəhri-hüsndür, ey məhcəbin alında çin.
+
+Bizə səhni-hərəmdir ol ənbərfişan,
+Laleyi-baği-İrəmdir ol üzari-ataşin.
+
+Əksi-ruxsarından olmuşdur gözüm ol ayına,
+Kim, görürnür müttəsil anda camalı - hurieyn.
+
+Sana bu hüsnü lətafət xud əzəldəndir nəsib,
+Kimdən öyrəndin bu nazü şivəyi, ey nazənin??
+
+Rəhm eylə naz inən daxı zülm eyləmə,
+Yoxa zülmündən olar vaqif şəhi-məsnənişin.
+
+Padişahi-bəhrü bər, sultan bin sultan gülər,
+Eşigində xosrovu xaqan, qulami-kəmtərin.
+
+Xosrov, billah eşit bu qisseyi-purqüssəmi,
+Kim, nələr çəkmiş ğəmu ənduhdan cani-ğəmin.
+
+@@ 290
+
+Bir yanadan fəqri-xanə, bir yana bari-əyal,
+Olmasın bir kimsənin könlü zəmin.
+
+Rəhmət gözilə baxsan gər Bəsiridən yana,
+Zər olar işi əgər u.xakdan olmuş.
+
+Xosrov.....taxtına.
+Möhnətdə dilruba olduqca.
+
+Növbahari-ömrümə irişməsin badi-xəzan,
+Fəthü nüsrət həmçinanu bəxtü dövlət həmnişin.
+
+@@ 293
+
+# Mürəbbe: Saqiya yoluna can nəğdini gəl xak edəlim
+
+Saqiya yoluna can nəğdini gəl xak edəlim,
+Ğəllu ğəşdən arıdıb, xatirmiz pak edəlim.
+Əqlimiz cəm edəlim, kəndimiz idrak edəlim.
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+Oxuyub səfheyi-gülzarda, işrət varaqın,
+Gəl könül tərki-güman ilə olub əhli-yəqin,
+Ki, çəməndir, dil alıb, fürsəti fövt etmə, saqın,
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+Keçdi bilməzlik ilə ömr, keçəndən keçəlüm,
+Şimdidən gərü gəlin rəmzi-rümuzdan içəlüm.
+Öpüşüb qucuşaraq əl ələ içün içəlüm,
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+@@ 294
+
+Kəlləmiz qızdı varuraq bizi mey ala kimi,
+Yar daxı varuraq qəsd qıla ala kimi.
+Sinədə güllər açıb, biz də o gözi ala kimi,
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+Öldürürsə bize nə vaizü şəmşiri xətib,
+Bada sunsun, bize tək yar, əlaraqmi-raqib.
+Nətə olursa ola, necəyədək böylə şəkib.
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+Necə bir cövr ilə bülbül kimi giryan olalım,
+Dəm bu dəmdir, içəlim, gül kimi xəndan olalım.
+Hatəmi-can ilə məclisdə Süleyman olalım.
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+Ey Bəsiri, dirübən, Edirnənin, xublərin,
+Tazə sözlərlə axudub kəndinə məhbublərin,
+Göylərə axduralım zövqu səfa tupların.
+Məsti-layəqəl olalım, yaxalar çak edəlim.
+
+@@ 297
+
+# Dördlük: Ey mühiti ulum kəm məxzə
+
+Ey mühiti ulum kəm məxzə,
+Qətrədir elminiz qatında dəniz.
+Dediniz verəlim sənə sədəqə,
+Vədədən qeyri nəsnə vermədiniz.
+
+# Dördlük: Zirəkoğluna şairin birisi
+
+Zirəkoğluna şairin birisi,
+Mədh ilətdi çün dövlətə irdi.
+Gər sorarsan nə verdi caizə,
+Lütflər etdi, vədələr verdi.
+
+# Dördlük: Kim ki, bimarxanəyə girdi
+
+Kim ki, bimarxanəyə girdi,
+Əcəli gəldi, qəbzi-ruh etdi.
+Çünki, içdi nəsufi şərbətini,
+Səhhətə tövbeyi-nəsuh etdi.
+
+# Müfrədlər
+
+Şol iki məxmur gözlər arizi-dildarda,
+
+@@ 298
+
+İki nərgisdir açılmış guşeyi-gülzarda.
+
+Aşiqlərini ahu məsihadəm öldürü,
+Bu adəm oldur ki, məsiha dəm oldurur.
+
+Zehi mərasimi-cudun mürəbbəi-fuzəla,
+Ləvayehi himənin oldı feyzi-əhli-huzur.
+
+Küftə kirpiyin dəhanında,
+Toplardır Boğaz hisarında.
+
+Bizə limonla tutuna gərək,
+Nə daşşağın durur ağac qavunı.
+
+Hicrdən gözlərim dənizin,
+Eynidir, leyk yaşı bənzəməz sənin.
+
+# Mətlələr
+
+Mənsəbi-hüsnün dəriğ eylər bu bən uftadədən,
+Dilbərin birəhmrək olmuş müəyidzadədən.
+
+Dərzioğlu göndərir can parəsi,
+Dönə-dönə olmuşam avarəsi.
+
+@@ 299
+
+Sinəmə bir tir vurdun eylədin zəxmin ziyad,
+Aciz iken ol xədəng zəxm eyləyibən namurad.
+
+Rövşən oldu gün kibi ey məh sənin kəramətin,
+Sana aq ukduz deyən bilməz sənin mahiyyətin.
+
+Xəncərinə qarşı varır bu dili-bibakımız,
+Bir ürək göstərsən axir sineyi-səd çakımız.
+
+Sun ləkin çün xətti-siyəhfam yetişdi,
+Açdır bəni ğəm ruzəsinin ehsanı yetişdi.
