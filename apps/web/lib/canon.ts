@@ -253,7 +253,7 @@ export const GAPS: Record<string, string> = {
   talibov: '«Kitabi-Əhməd»',
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
-  besiri: 'Farsca şeirləri; türkcə qəsidələr, mürəbbe və «Bəngnamə»',
+  besiri: 'Farsca şeirləri',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin IV–V cildləri',
   'resid-efendiyev': 'Pyeslərin bir qismi',
