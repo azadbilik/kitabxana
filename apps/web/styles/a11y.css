@@ -141,6 +141,9 @@
   :root:is([data-text], [data-spacing], [data-legible]) .header-tools { justify-self: start; flex-wrap: wrap; }
 }
 :root:is([data-text], [data-spacing], [data-legible]) :is(h1, h2, h3) { overflow-wrap: anywhere; }
+/* …but a shelf's heading beside its link breaks a word only when the word alone is wider than the line:
+   `anywhere` let «Книги» give its room to «Все произведения (1023)» a letter at a time */
+:root .shelf-head .shelf-title { overflow-wrap: break-word; }
 /* A leaf of the literature tree: name, years and count go onto a second line when they must */
 :root:is([data-text], [data-spacing], [data-legible]) .leaf-link { flex-wrap: wrap; border-radius: 1rem; }
 

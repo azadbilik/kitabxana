@@ -2675,6 +2675,8 @@ a.gallery-hub:hover { text-decoration: underline; }
   margin-bottom:   1rem;
 }
 .shelf-title { margin: 0; font-family: var(--font-ui); font-size: 1.5rem; font-weight: 700; letter-spacing: -0.015em; }
+/* The heading wraps first; the link keeps its line unless even the heading's longest word leaves no room */
+.shelf-head .shelf-title { flex: 1 1 0; }
 .shelf-more {
   display:     inline-flex;
   align-items: center;
@@ -2682,7 +2684,9 @@ a.gallery-hub:hover { text-decoration: underline; }
   font-family: var(--font-ui);
   font-weight: 600;
   color:       var(--pomeg);
-  white-space: nowrap;
+  /* Breaks only when it can't fit beside the heading: «Все произведения (1023)» next to «Книги»
+     on a 320px phone at the largest text */
+  text-align:  end;
 }
 .shelf-more:hover { color: var(--pomeg-dark); }
 .shelf-grid {
