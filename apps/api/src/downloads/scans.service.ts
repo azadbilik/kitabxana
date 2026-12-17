@@ -100,6 +100,8 @@ const KNOWN_STARTS: Record<string, number> = {
   'anl-8018-t7-1': 257,
   'anl-8018-t7-2': 259,
   'anl-8018-t7-3': 261,
+  // Rəşid Əfəndiyev, «Seçilmiş əsərləri» (29120): the National Library marks its first poem at page 0
+  'anl-29120-t1': 5,
 };
 const STARTS: Record<string, number> = { ...SCAN_STARTS, ...KNOWN_STARTS };
 
@@ -108,6 +110,7 @@ const STARTS: Record<string, number> = { ...SCAN_STARTS, ...KNOWN_STARTS };
  * blank pages, which the last work's estimated end would otherwise take in
  */
 const KNOWN_TEXT_END: Record<string, number> = {
+  'anl-29120': 58, // Rəşid Əfəndiyev: the glossary from the foot of p. 58
   'haf-140': 372, // Tusi, «Əxlaqi-Nasiri»: notes from p. 373
   'haf-251': 117, // Nizami, «Sirlər xəzinəsi»: notes on the couplets from p. 118
   'haf-252': 205, // Nizami, «Xosrov və Şirin»: notes from p. 206
@@ -215,7 +218,10 @@ export class ScansService {
            order by w.id, t."isDefault" desc`
       : [];
     const rows = [...own, ...translated];
-    const placed = rows.filter((r) => r.pno && r.pno > 0) as (typeof rows[number] & { pno: number })[];
+    // A work without a usable mark (pno=0) is placed at the start read off the scan by hand
+    const placed = rows
+      .map((r) => (r.pno && r.pno > 0 ? r : { ...r, pno: KNOWN_STARTS[r.sourceId] ?? null }))
+      .filter((r) => r.pno && r.pno > 0) as (typeof rows[number] & { pno: number })[];
     if (!placed.length) return null;
     const { stdout } = await run('qpdf', ['--show-npages', file]);
     const pages = Number(stdout.trim());
