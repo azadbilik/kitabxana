@@ -1,0 +1,31 @@
+---
+slug: baba-kuhi-qezel-210
+sourceId: ganjoor-130814
+titleAz: Qəzəl 210
+titleRu: Газель 210
+titleFa: شمارهٔ ۲۱۰
+titleEn: Ghazal 210
+authorSlug: baba-kuhi
+collectionSlug: baba-kuhi-divan
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 210
+sourceNote: 'https://ganjoor.net/koohi/divan/ghazal/sh210'
+status: PUBLISHED
+---
+دلم از درد تو فریاد برآورد که آه
+شده از حال دلم جمله ی ذرات گواه
+
+تا سگ کوی تو بر دیده ما پای نهد
+خاک گشتیم و فتادیم از این رو در راه
+
+گفتم ای جان جهان جز تو ندارم در دل
+گفت مائیم چوجان در دلت الله الله
+
+تا ز خورشید رخش دیده ما روشن شد
+روی او بود بهر ذره چو کردیم نگاه
+
+بر در غیر خدا کوهی دیوانه نرفت
+دارد از حضرت سلطان جهان شی الله

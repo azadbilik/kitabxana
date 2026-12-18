@@ -1,0 +1,37 @@
+---
+slug: baba-kuhi-qezel-53
+sourceId: ganjoor-130657
+titleAz: Qəzəl 53
+titleRu: Газель 53
+titleFa: شمارهٔ ۵۳
+titleEn: Ghazal 53
+authorSlug: baba-kuhi
+collectionSlug: baba-kuhi-divan
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 53
+sourceNote: 'https://ganjoor.net/koohi/divan/ghazal/sh53'
+status: PUBLISHED
+---
+آن مه ترک چون گل خنده زنان دی بدمست
+قدح باده چو لعل لب خونخوار بدست
+
+از دل سوخته پیشش چو کباب آوردیم
+کام او سوخت لبش گفت کبابی گرم است
+
+گفتم ای جان جهان سوختم از هجر تو من
+گفت بی ما منشین با توام از روز الست
+
+تاحدیث از لب آن ساقی جان بشنیدم
+روح من مست شد و شیشه دلدار شکست
+
+دید ساقی که شکستم قدح از شوق لبش
+گفت دیوانه شدی عاشق و معشوق پرست
+
+قصد کردم که بگیرم شکن طره او
+هم بزنجیر سر زلف مرا در هم بست
+
+دید کوهی که بزنجیر وفا در بند است
+در خم جعد سیه رفت بخلوت بنشست

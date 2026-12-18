@@ -217,6 +217,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'ehmedi-tebrizi': { era: 'sufi', branch: 'masnavi' },
   besiri: { era: 'safavid', branch: 'poetry' },
   'xetib-tebrizi': { era: 'golden', branch: 'arabic' },
+  'baba-kuhi': { era: 'golden', branch: 'persian' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
   'ehmed-cemil': { era: 'soviet', branch: 'poetry' },
@@ -256,6 +257,7 @@ export const GAPS: Record<string, string> = {
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
   besiri: 'Farsca şeirləri',
   'xetib-tebrizi': 'Ərəbcə «Kitab əl-kafi»; Əbu Təmmam və Mütənəbbi şərhləri',
+  'baba-kuhi': 'Ərəbcə sufi əsərləri («Əxbar əl-arifin», «Bidayət hal əl-Həllac»); farsca divanın müəllifliyi şübhəlidir',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin IV–V cildləri',
   'resid-efendiyev': 'Pyeslərin bir qismi',
@@ -300,7 +302,6 @@ export const MISSING: Missing[] = [
   // Second pass (2026-11-18): each name checked on its own az.wikipedia page
   { name: 'Məhəmməd ibn Bəis', years: 'IX əsr', era: 'early', branch: 'arabic', note: '«Mütəvəkkilə qəsidə»' },
   { name: 'Hüseyn Təbrizi', years: 'XI əsr', era: 'golden', branch: 'arabic' },
-  { name: 'Baba Kuhi Bakuvi', years: 'X–XI əsr', era: 'golden', branch: 'persian' },
   { name: 'Məsud ibn Namdar', years: 'XI–XII əsr', era: 'golden', branch: 'persian' },
   { name: 'Fərrux Şirvani', years: '1125–1176', era: 'golden', branch: 'persian' },
   { name: 'Qivami Mütərrizi', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Raiyyə» qəsidəsi' },

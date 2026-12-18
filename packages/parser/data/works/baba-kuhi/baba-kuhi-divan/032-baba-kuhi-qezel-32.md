@@ -1,0 +1,25 @@
+---
+slug: baba-kuhi-qezel-32
+sourceId: ganjoor-130636
+titleAz: Qəzəl 32
+titleRu: Газель 32
+titleFa: شمارهٔ ۳۲
+titleEn: Ghazal 32
+authorSlug: baba-kuhi
+collectionSlug: baba-kuhi-divan
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 32
+sourceNote: 'https://ganjoor.net/koohi/divan/ghazal/sh32'
+status: PUBLISHED
+---
+رندی و شب روی به دو عالم چکار ماست
+شکرخدا که دلبر عیار یار ماست
+
+در شام زلف یار چه احیا کنیم شب
+گوید بروز وصل که شب زنده دار ماست
+
+بر ما چو خضر شد صفت و ذات و اسم و فعل
+شد امن دل که ذات حقیقت حصار ماست

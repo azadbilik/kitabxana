@@ -1,0 +1,40 @@
+---
+slug: baba-kuhi-qezel-205
+sourceId: ganjoor-130809
+titleAz: Qəzəl 205
+titleRu: Газель 205
+titleFa: شمارهٔ ۲۰۵
+titleEn: Ghazal 205
+authorSlug: baba-kuhi
+collectionSlug: baba-kuhi-divan
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 205
+sourceNote: 'https://ganjoor.net/koohi/divan/ghazal/sh205'
+status: PUBLISHED
+---
+بگذر از فکر و ذکر و اندیشه
+همه شیران مست در بیشه
+
+عشق او آتشی است خرمن سوز
+هر دو عالم بر او است یکخوشه
+
+چشم عالم ز لمحه ی بصرت
+چشم او تا که زد بهم گوشه
+
+گر تفکر کنی تو در آیات
+نیست در ذات پاک اندیشه
+
+ماه شد پرده دار خورشیدش
+روی او را به زلف می پوشه
+
+بحر وحدت محیط حق باشد
+هست کونین اندر او خوشه
+
+عمر ما بس دراز خواهد بود
+جان چو دارد ز زلف او ریشه
+
+جان کوهی بیاد آن لب و لعل
+همه برکان دل زند تیشه

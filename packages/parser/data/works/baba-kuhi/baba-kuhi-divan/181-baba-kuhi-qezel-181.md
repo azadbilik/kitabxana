@@ -1,0 +1,34 @@
+---
+slug: baba-kuhi-qezel-181
+sourceId: ganjoor-130785
+titleAz: Qəzəl 181
+titleRu: Газель 181
+titleFa: شمارهٔ ۱۸۱
+titleEn: Ghazal 181
+authorSlug: baba-kuhi
+collectionSlug: baba-kuhi-divan
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 181
+sourceNote: 'https://ganjoor.net/koohi/divan/ghazal/sh181'
+status: PUBLISHED
+---
+روی آن ماه چو خورشید عیانست ای دل
+تا نگویی که ز ذرات نهانست ای دل
+
+معنی هست که گفتند علی صورته
+در جهان صورت حق جان جهانست ای دل
+
+کنت کنزا که بیان کرد چه معنی دارد
+یعنی انسان شد و خود گنج روانست ای دل
+
+کل یوم هو فی شأن بیانی است بدان
+گاه او پیر بود گاه جوانست ای دل
+
+گل رخسار وی از باغ دل ما بشکفت
+قد آن سرو روان راحت جانست ای دل
+
+کوهیا وصف دهان بت عیار مگوی
+زان که در وصف خود آن ماه زبانست ای دل
