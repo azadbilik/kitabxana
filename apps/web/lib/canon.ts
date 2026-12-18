@@ -218,6 +218,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   besiri: { era: 'safavid', branch: 'poetry' },
   'xetib-tebrizi': { era: 'golden', branch: 'arabic' },
   'baba-kuhi': { era: 'golden', branch: 'persian' },
+  'terzi-efsar': { era: 'safavid', branch: 'poetry' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
   'ehmed-cemil': { era: 'soviet', branch: 'poetry' },
@@ -284,7 +285,6 @@ export const MISSING: Missing[] = [
   { name: 'Əbubəkr ibn Xosrov əl-Ustad', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Munisnamə»' },
   // sufi
   // safavid
-  { name: 'Tərzi Əfşar', years: 'XVII əsr', era: 'safavid', branch: 'poetry' },
   { name: 'Sultan Məhəmməd', years: 'XVI əsr', era: 'safavid', branch: 'poetry' },
   // khanates
   // enlightenment
