@@ -216,6 +216,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'mehdi-seyidzade': { era: 'soviet', branch: 'children' },
   'ehmedi-tebrizi': { era: 'sufi', branch: 'masnavi' },
   besiri: { era: 'safavid', branch: 'poetry' },
+  'xetib-tebrizi': { era: 'golden', branch: 'arabic' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
   'ehmed-cemil': { era: 'soviet', branch: 'poetry' },
@@ -254,6 +255,7 @@ export const GAPS: Record<string, string> = {
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
   besiri: 'Farsca şeirləri',
+  'xetib-tebrizi': 'Ərəbcə əsli; Əbu Təmmam, Mütənəbbi və «Müəlləqat» şərhləri',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin IV–V cildləri',
   'resid-efendiyev': 'Pyeslərin bir qismi',
@@ -276,7 +278,6 @@ export const MISSING: Missing[] = [
   { name: 'Musa Şəhəvat', years: 'ö. ~790', era: 'early', branch: 'arabic' },
   { name: 'İsmail ibn Yasar', years: 'ö. ~750', era: 'early', branch: 'arabic' },
   // golden
-  { name: 'Xətib Təbrizi', years: '1030–1109', era: 'golden', branch: 'arabic' },
   { name: 'Zülfüqar Şirvani', years: '1191–1290', era: 'golden', branch: 'persian' },
   { name: 'Əbubəkr ibn Xosrov əl-Ustad', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Munisnamə»' },
   // sufi
