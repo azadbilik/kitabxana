@@ -255,7 +255,7 @@ export const GAPS: Record<string, string> = {
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
   besiri: 'Farsca şeirləri',
-  'xetib-tebrizi': 'Ərəbcə əsli; Əbu Təmmam, Mütənəbbi və «Müəlləqat» şərhləri',
+  'xetib-tebrizi': 'Ərəbcə «Kitab əl-kafi»; Əbu Təmmam və Mütənəbbi şərhləri',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin IV–V cildləri',
   'resid-efendiyev': 'Pyeslərin bir qismi',
