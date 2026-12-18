@@ -78,7 +78,7 @@ Duz dağılanda üstünə qənd atırlar ki, qada-balanın qabağını alsınlar
 
 Əli soyuq olanın ürəyi isti olar.
 
-Əli böyük olan xoşbəxt, əli uzun olan öğru olar - deyərlər.
+Əli böyük olan xoşbəxt, əli uzun olan oğru olar - deyərlər.
 
 Gəlinə ayran demədim mən Dədə Xor-xut.
 Ayrana doyran demədim mən Dədə Xor-xut.
@@ -117,7 +117,7 @@ Lal axan sudan keçməzlər.
 
 Mizin üstünü kağızla silməzlər, dava düşər.
 
-Mal-qara itəndə, axşam naxırdan qayıtmayıb çoldə-bayırda qalanda qurdun ağzını bağlayarlar. Yoxsa heyvan yırtıcılara rast düşər, salamat qurtarmaz. Bir bıçaq götürüb deyirlər:
+Mal-qara itəndə, axşam naxırdan qayıtmayıb çöldə-bayırda qalanda qurdun ağzını bağlayarlar. Yoxsa heyvan yırtıcılara rast düşər, salamat qurtarmaz. Bir bıçaq götürüb deyirlər:
 
 Hasarım hasar olsun,
 Bezarım bezar olsun,
@@ -162,7 +162,7 @@ Səfərə çıxan adamın arxasınca su atarlar.
 
 Səfərə çıxanın qabağına it çıxanda işinin uğurlu olacağına inanar. İt əgər onun əlini yalayıb hürürsə, yolunun uğursuzluğuna işarə edilir.
 
-Su axarında salınan el-oba barlı-bəhrəlı olar.
+Su axarında salınan el-oba barlı-bəhrəli olar.
 
 Süfrəyə su dağılması aydınlıqdır.
 
@@ -526,7 +526,7 @@ Ləyən - vəzifə sahibi olacaqsan.
 
 Maaş - xərcə düşəcəksən.
 
-Masa - üstündə ləziz xorəklər olsa, istədiyin ne’məti əldə edəcəksən, masanın üstünü boş görsən ehtiyatı əldən vermə.
+Masa - üstündə ləziz xörəklər olsa, istədiyin ne’məti əldə edəcəksən, masanın üstünü boş görsən ehtiyatı əldən vermə.
 
 Meyvəsiz ağac - ümidsizlikdir.
 

@@ -11,7 +11,7 @@ order: 253
 sourceNote: 'https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=60'
 status: DRAFT
 ---
-Diyillər, habı dağların ortasında bi ölkə varmış. Ho ölkənin pacçahının oğlu şahzadə Nohurun nə gözəllikdə, nə igiddikdə tayı-bərabəri yoxuymüş. At çapmaqda, ox atmaqda, qılınc oynatmaqda huna çatan tapılmazmış.
+Diyillər, habı dağların ortasında bi ölkə varmış. Ho ölkənin pacçahının oğlu şahzadə Nohurun nə gözəllikdə, nə igiddikdə tayı-bərabəri yoxuymuş. At çapmaqda, ox atmaqda, qılınc oynatmaqda huna çatan tapılmazmış.
 
 Nohurun şöhrəti tez bir zamanda eldən-elə, ölkədən-ölkəyə yayılır. Uzaq-uzaq şəhərlərdən habı dünya gözəlinin sorağını tutub gələnləri sayıf qurtarmaq olmur.
 

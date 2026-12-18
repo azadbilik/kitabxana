@@ -19,7 +19,7 @@ Pəhləvanın xərac yığması həm maddi və həm də mə’nəvi cəhətdən 
 
 Öldü Hacıməcid adlı birisi şəhərə yayılmış bu xəbəri qohumu pəhləvan Lətifə çatdırmaq üçün şəhərə yaxın yaşayış yeri olan qışlağa gəlir.
 
-Lətifin arvadı çay verdikdən sonra bir mecvayı xingal gətirib qoydu qonağın qabağına və bir mecvayı xingal da Lətifə verdi. Hacı xörəyin yarısını yeməmiş Lətif mecvayıdakı xin…alı yedi və arvadı bir də mecvayı dolusu xingal gətirdi. Lətif ikinci mecvayıdakı xin…alı da yeyib qurtardı. Arvad əlində bir dolu kasa yağ gətirib Lətifə verdi, Lətif kasa dolu yağı başına çəkib, bir-iki qaşıq da camış qatığından yeyib dedi:
+Lətifin arvadı çay verdikdən sonra bir mecvayı xingal gətirib qoydu qonağın qabağına və bir mecvayı xingal da Lətifə verdi. Hacı xörəyin yarısını yeməmiş Lətif mecvayıdakı xingalı yedi və arvadı bir də mecvayı dolusu xingal gətirdi. Lətif ikinci mecvayıdakı xingalı da yeyib qurtardı. Arvad əlində bir dolu kasa yağ gətirib Lətifə verdi, Lətif kasa dolu yağı başına çəkib, bir-iki qaşıq da camış qatığından yeyib dedi:
 
 – İndi ay Hacı, di görəx nə olutdu?
 
@@ -55,7 +55,7 @@ Cumay günü camaat Qırxbulağa doğru axışırdı, kimi atla, kimi eşşəkl�
 
 Uzaqdan bir dəstə atlı görünür. Qabaqda Lətif kişi, ardınca isə onun atlı dostları, o cümlədən dörd nəfər yetişdirmələri-novçaları gəlirdi. Onların ardınca isə Altıaylıq və bir neçə faytonda ikinci dəstə gəlirdi.
 
-Camaat güləş meydanının qırağında dövrə vurub gözləyirdi. Nağarazurna Koroğlunun qaytarmasını çalırdı. Lətif kişinin novçaları güləş meydanında zorxana oynayırdılar. Onlar bir neçə nömrə göstərdikdən sonra Lətif kişidən icazə istədilər ki, özləri cüt-cüt güləşsinlər. Novçalar tək-tək nömrələr göstərəndə güləş meydanının ortasında bir güyüm qoyulmuşdu. Novçalar güyümün boğazından tutaraq var gücləri ilə oturacağı üstündə yerə vururdular. Güyümün nə qədər yerə batması ilə pəhləvan novçaların gücü müqayisə olunurdu. Nəhayət, Lətif kişi meydana daxil olub güyümü yerə çaxır. Güyüm xaşalına qədər torpağa girir.
+Camaat güləş meydanının qırağında dövrə vurub gözləyirdi. Nağara-zurna Koroğlunun qaytarmasını çalırdı. Lətif kişinin novçaları güləş meydanında zorxana oynayırdılar. Onlar bir neçə nömrə göstərdikdən sonra Lətif kişidən icazə istədilər ki, özləri cüt-cüt güləşsinlər. Novçalar tək-tək nömrələr göstərəndə güləş meydanının ortasında bir güyüm qoyulmuşdu. Novçalar güyümün boğazından tutaraq var gücləri ilə oturacağı üstündə yerə vururdular. Güyümün nə qədər yerə batması ilə pəhləvan novçaların gücü müqayisə olunurdu. Nəhayət, Lətif kişi meydana daxil olub güyümü yerə çaxır. Güyüm xaşalına qədər torpağa girir.
 
 Nəhayət, hakimlər öz yerlərini tuturlar. Pəhləvanlar güləş şərtləri ilə tanış olaraq qol çəkirlər. Bu şərtlərə görə pəhləvanlar zədələnmə, hətta ölüm faktına da razılıq verir, şikayətçi olmayacaqlarını bildirirdilər.
 

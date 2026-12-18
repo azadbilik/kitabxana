@@ -15,7 +15,7 @@ Uşaqlı-böyüklü hamı bağlara, əkin sahələrinə yollanır, ağacların d
 
 Torpaq çərşənbəsi günü yeri murdarlamaq, bitkiləri qırmaq, suya, oda və torpağa tüpürmək günah sayılır. İmkansızlara əl tutmamaq, yardım gözləyəni sevindirməmək torpaq ruhunu narazı salmaq deməkdi. Həmin gün qan tökülsə, elin başı il boyu bəlalar çəkər, - deyərlər.
 
-Adamlar yığışıb küçə-meydanları, həyətləri zir-zibildən təmizləyər, ağacları budayar, quru otu, otən payızdan qalma xəzəli bir yerə yığar, qaş qaralanadək toplanan çör-çöpü, çırpını meydanlarda qalayarlar.
+Adamlar yığışıb küçə-meydanları, həyətləri zir-zibildən təmizləyər, ağacları budayar, quru otu, ötən payızdan qalma xəzəli bir yerə yığar, qaş qaralanadək toplanan çör-çöpü, çırpını meydanlarda qalayarlar.
 
 Bundan sonra başlanan şənlik səhərədək davam edər.
 

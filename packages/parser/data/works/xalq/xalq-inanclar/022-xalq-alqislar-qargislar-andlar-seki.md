@@ -461,7 +461,7 @@ Dirsəyimi yiyəsən!
 
 Didim-didim olasan!
 
-Dilin boğazaa çekilsin!
+Dilin boğazaa çəkilsin!
 
 Diri oluf dilənçi olasan!
 

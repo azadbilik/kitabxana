@@ -16,7 +16,7 @@ Böyük Vətən müharibəsinin qızğın vaxtlarında ön cəbhəyə göndəril
 
 – Ədə, köpəkoğu Hitler, habı qədər şeyi hardan tapıtdı?
 
-– Ə, eloğlu, bu top-tüfən… Hitlerinki döcül, bizimkidi.
+– Ə, eloğlu, bu top-tüfəng Hitlerinki döcül, bizimkidi.
 
 – Ədə, hayındı kimin olur-olsun, buna can dözər? Qaqaş, mən götürüldüm.
 

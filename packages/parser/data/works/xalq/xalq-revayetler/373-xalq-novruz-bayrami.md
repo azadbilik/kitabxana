@@ -20,4 +20,4 @@ Novruz dedi:
 
 – Bu bayram ən əziz bayramdı. Lap belə bir toyuğum da olsa, satıb bəzənəcəm.
 
-Novruzun sözü Allahtalaya xoş getdi. Ona nəsib bu bayramın adı Novruz bayramıdı.
+Novruzun sözü Allah-talaya xoş getdi. Ona nəsib bu bayramın adı Novruz bayramıdı.

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=135
 status: DRAFT
 ---
-Kasıb bir Dəhnəli olur. Onun da bir yetişmiş qızı olur. Yerbə-yerdən elçilər gəlir, ata bütün elçiləri əliboş qaytarır.
+Kasıb bir Dəhnəli olur. Onun da bir yetişmiş qızı olur. Yerbəyerdən elçilər gəlir, ata bütün elçiləri əliboş qaytarır.
 
 Bir gün gecədən xeyli keçmiş qızın yuxuladığını zənn eliyən anası deyir:
 

@@ -16,7 +16,7 @@ Saraşdıda varrı-karrı kişilərdən sayılan Astan öyünün Məhəmməd add
 
 – Aaz, a qarayığvallı, gə görək nağayrırıx. İri qulflu qazanı as, əti qoor, gözümüzün qurdunu öldürək.
 
-Qazan pıqqa-pıq qaynamağında olsun, Məhəmməd kişi də danasını axtarmaqda. Cefqa papağını başına qoyur, çarığını ayağına keçirif çıxır ki, görsün nə var nə yox. Elə yenicə eşiyə çıxıbbış Məhəmmədlə rastlaşır. Məhəmməd kişi qayıdır ki:
+Qazan pıqqapıq qaynamağında olsun, Məhəmməd kişi də danasını axtarmaqda. Cefqa papağını başına qoyur, çarığını ayağına keçirif çıxır ki, görsün nə var nə yox. Elə yenicə eşiyə çıxıbbış Məhəmmədlə rastlaşır. Məhəmməd kişi qayıdır ki:
 
 – Ə, a Musa, bəlkə mənim danamı görmüş olasan, çöl adamısan.
 

@@ -412,7 +412,7 @@ Sözün ötgün, qılıncın kəsgin olsun.
 
 Şərdən-xətadan uzaq olasan.
 
-Şanin-şöhrətin uca olsun.
+Şanın-şöhrətin uca olsun.
 
 ### T
 

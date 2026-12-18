@@ -23,9 +23,9 @@ Bəli, Şəki xanı ə’yanlarla söhbət zamanı çox kədərli və yazıq gö
 
 Fayton bu yolu çox qısa vaxtda qə’t edir. Qara Əhmədin arvadı deyir ki, Əhməd “Qalaça“ sahəsi deyilən sahədə çəltik əkir. Qara Əhməd isə kənddən 9 km. uzaqlıqda imiş. Fayton sahəyə çatır. Qara Əhməd isə dizdən palçığın içində işləyirmiş. Qonaqlar görür ki, Qara Əhməd beli bir əli ilə işlədir və hər götürəndə bir pud palçıq götürür. Çəltik çalasında şir kimi tərpənir.
 
-Əhvalatı ona danışırlar. Əhməd əyninin dəyişməsini söyləyəndə gələnləo deyir ki, eybi yoxdur tapşırıq var ki, ləngimək olmaz.
+Əhvalatı ona danışırlar. Əhməd əyninin dəyişməsini söyləyəndə gələnlərə deyir ki, eybi yoxdur tapşırıq var ki, ləngimək olmaz.
 
-Qara Əhməd şəhərə gəlir. Xan sarayı qarşısında böyük bir izdiham var idi. Meydanda nəhən… bir adam gərdiş edirdi. Faytonu görən xan həyəcan keçirməyə başladı. Əhməd faytondan düşüb kisvət bağlamadan meydana girdi. Qara Əhmədi belə kasıb formada görən əcnəbi pəhləvanın gözlərinə işıq gəldi ki, onu guya birinci həmlədə təslim edəcək.
+Qara Əhməd şəhərə gəlir. Xan sarayı qarşısında böyük bir izdiham var idi. Meydanda nəhəng bir adam gərdiş edirdi. Faytonu görən xan həyəcan keçirməyə başladı. Əhməd faytondan düşüb kisvət bağlamadan meydana girdi. Qara Əhmədi belə kasıb formada görən əcnəbi pəhləvanın gözlərinə işıq gəldi ki, onu guya birinci həmlədə təslim edəcək.
 
 Bəli, pəhləvanlar meydanda dolanmağa başladılar. Qara Əhməd fürsət tapıb əcnəbi pəhləvanı başı üzərinə qaldırdı və yavaşca yerə qoydu. Qonaq pəhləvan Qara Əhmədin alicənablığına heyran qalır və utanır. Tamaşaçılar arasında narahatlıq olur. Bə’ziləri deyir ki, Qara Əhməd nə üçün onun rəqibini yerə vurub layiqli cavabını vermədi. Bir qrup adam isə ayağa qalxıb meydana girir, yerli pəhləvan Qara Əhmədin boynuna sarılır. Onu öpür və xələt verirlər ki, sən əsl şəkili imişsən. Şəkili heç vaxt heç kəsi təhqir etməyib. Şəkili çox mülayimliyi ilə fərqləndiyi üçün rəğbət qazanmışdır.
 

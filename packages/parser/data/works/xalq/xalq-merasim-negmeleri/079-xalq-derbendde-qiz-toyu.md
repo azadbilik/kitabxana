@@ -88,7 +88,7 @@ Gəl gedək, onu biçək.
 Qardaşımın gəlini
 Uzunsaç, qarabirçək.
 
-...Hə, xınayaxdıdan sonra gəlir “qız yola saldı”nın sözsöhbəti. Elə ki oğlan evinin adamları dəstə tutub özlərini yetirlər qız evinin qapısına bəli, baxasan, nə dəm-dəstgah düzəlir. Üst-üstdən gələn ismarışlar zurnaçını pul kimi gözərdir bir hovurdaca. Hələ zarafata salıb yanıx verənləri, qız evindən ələ yetən dəmir-dümürü, qab-qacağı çırpışdırıb aranı qarışdıranları demirəm. Qız evinin adamları belədə gərəkdi ki, özlərini şax tutsunlar, cırnayb cızıxdan çıxmasınlar. Yox, işdi cırnadılar, tavanasız tərpənib haray-həşir saldılar, onda oğlan adamlarının şuxluğu day da artasıdı.
+...Hə, xınayaxdıdan sonra gəlir “qız yola saldı”nın söz-söhbəti. Elə ki oğlan evinin adamları dəstə tutub özlərini yetirlər qız evinin qapısına bəli, baxasan, nə dəm-dəstgah düzəlir. Üst-üstdən gələn ismarışlar zurnaçını pul kimi gözərdir bir hovurdaca. Hələ zarafata salıb yanıx verənləri, qız evindən ələ yetən dəmir-dümürü, qab-qacağı çırpışdırıb aranı qarışdıranları demirəm. Qız evinin adamları belədə gərəkdi ki, özlərini şax tutsunlar, cırnayb cızıxdan çıxmasınlar. Yox, işdi cırnadılar, tavanasız tərpənib haray-həşir saldılar, onda oğlan adamlarının şuxluğu day da artasıdı.
 
 Özü də bu şuxluğu oynaq-oynaq məzəli kəlmələrnən naxışlamağa məqam gəzərlər ki, əllərinə fürsət düşən kimi deyələr:
 
@@ -111,7 +111,7 @@ Uzadarıq, qız, səni.
 Güzgü qoyub güllərinən
 Bəzədirik, qız, səni.
 
-Gəlini taxtından durğuzub, xeyir-dua verərlər. Bu xeyirduaların bir parası ata-ana adından, bir parası bacı-qardaş, bir parası da yar-yoldaş adından söylənər. Qardaş dilindən gələn xeyir-duaların yeri ayrıcadı. Bu arzu-diləklərdəki qardaş mehri ipistidi, könül təpərrəndirən, göz nurrandırandı.
+Gəlini taxtından durğuzub, xeyir-dua verərlər. Bu xeyir-duaların bir parası ata-ana adından, bir parası bacı-qardaş, bir parası da yar-yoldaş adından söylənər. Qardaş dilindən gələn xeyir-duaların yeri ayrıcadı. Bu arzu-diləklərdəki qardaş mehri ipistidi, könül təpərrəndirən, göz nurrandırandı.
 
 ...Suya gedərsən, bacım,
 Quma batasan, bacım,

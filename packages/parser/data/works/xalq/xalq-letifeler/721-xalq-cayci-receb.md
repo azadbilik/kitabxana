@@ -20,7 +20,7 @@ Rəcəb dayı Kərimə pürrəngi çay verir.
 
 – Rəcəb dayı, daha nə hörmət eyləyə bilərsən?
 
-Bu dəfə Rəcəb dayı iki rən… çay verir.
+Bu dəfə Rəcəb dayı iki rəng çay verir.
 
 – Daha nə hörmət eyləyə bilərsən?
 

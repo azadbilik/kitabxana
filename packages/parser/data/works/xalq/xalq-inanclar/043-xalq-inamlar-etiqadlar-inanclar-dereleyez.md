@@ -142,9 +142,9 @@ Su ehsandır.
 
 Yolunnan qara pişik keçibsə, geri qayıtmalısan, yoxsa şərə düşərsən.
 
-Gəlin köçəndə tüfəng atar, mis qaşığı mis qaba döyərlər ki, şər rühlar gəlinə toxunmasın.
+Gəlin köçəndə tüfəng atar, mis qaşığı mis qaba döyərlər ki, şər ruhlar gəlinə toxunmasın.
 
-Toy günü gəlinin başına qırmızı rəngli şirni, alma atarlar ki, güngüzəranı xoş keçsin.
+Toy günü gəlinin başına qırmızı rəngli şirni, alma atarlar ki, gün-güzəranı xoş keçsin.
 
 Ana uşağına çox baxmaz. Deyərlər, çox baxsa nəzəri uşağa düşər.
 

@@ -166,7 +166,7 @@ Onun budaxları quruyanda onnarı atmırlar. Həmin ağacdan saz düzəldirlər.
 
 # Nuhun gəmisi (Dərələyəz)
 
-Nuh peyğəmbər baxır görürkü dünyanın üzünü su alcəyehdi. Bir gəmi qayırtdırır böyüh. Gəmiyə hər heyvanatdan göturür, dişili-erkəkli. Bı zaman şeytan da gəmiyə minir.
+Nuh peyğəmbər baxır görürkü dünyanın üzünü su alcəyehdi. Bir gəmi qayırtdırır böyüh. Gəmiyə hər heyvanatdan götürür, dişili-erkəkli. Bı zaman şeytan da gəmiyə minir.
 
 @@ 008
 
@@ -279,7 +279,7 @@ Bəhlülü Danəndə səfil-səfil gəzərdi.
 
 Qardaşı Harın əl Rəşid Bağdadda padişahlıx eliyirdi. Ancax bilirdi ki, Bəhlülü danəndənin heç bir zaman üzü gülməz..
 
-Günlərin bir günündə Bəhlül danəndə qamişi minif bazarda o başabı başa çapırdı. O gedif bir qasəbxananın qabağında duruf şaqqa çəkif gülür və qayıdıf uzaxlaşır. Qardəşina söz çatırki qardaşı qasəbxanada şaqqa çəkif gülüfdü.
+Günlərin bir günündə Bəhlül danəndə qamışı minif bazarda o başabı başa çapırdı. O gedif bir qasəbxananın qabağında duruf şaqqa çəkif gülür və qayıdıf uzaxlaşır. Qardəşina söz çatırki qardaşı qasəbxanada şaqqa çəkif gülüfdü.
 
 Tez Harın Rəşid əmir eləyir ki, Bəhlülü çağırın mənim yanıma. Bəhlülü Danəndəni gəlirlər padşahın yanına. Padşah deyir kin Bəhlül bı gün sən bazarda gülüfsən. Bəhlül danəndə deyir gülmüşəm. Onnan ötərikin sən o qədər zülümkarsankin, ta deyiləsi dəyil. Qorxdum ki sənin çün o, dünyada məni də yandıralar. Amma ki qasabxana da gördüm ki qoyunu-qoyun əyağınnan asiflar, keçini keçi əyağınnan. Onçun güldüm ta sənin yerinə məni yandırmazlar.
 
@@ -553,9 +553,9 @@ Su ehsandır.
 
 Yolunnan qara pişik keçibsə, geri qayıtmalısan, yoxsa şərə düşərsən.
 
-Gəlin köçəndə tüfəng atar, mis qaşığı mis qaba döyərlər ki, şər rühlar gəlinə toxunmasın.
+Gəlin köçəndə tüfəng atar, mis qaşığı mis qaba döyərlər ki, şər ruhlar gəlinə toxunmasın.
 
-Toy günü gəlinin başına qırmızı rəngli şirni, alma atarlar ki, güngüzəranı xoş keçsin.
+Toy günü gəlinin başına qırmızı rəngli şirni, alma atarlar ki, gün-güzəranı xoş keçsin.
 
 @@ 030
 
@@ -2829,7 +2829,7 @@ Kiçik Çillə deyir:
 
 Böyük Çillə deyir:
 
-– Bacarmassan…
+– Bacarmassang
 
 Qabağın yazdı,
 Ömrün azdı…
@@ -3746,7 +3746,7 @@ Bu vaxt qız başlayır gülməyə. Ay ana, bayırdan yox ey, içəridən baxmaq
 
 Bir gün də Kəblə Oruc kənd arasında olarkən söyləyir ki, cavan vaxtlarımıydı. Nobata getmişdim. Sürünü Tozduğun dərəsinə aparmışdım. Heç kəs ora sürünü aparmırdı, qorxurdular. Örüş üçün ora münasib olsa da qorxulu idi. Bir ayı dadanmışdı sürüyə. Hər dəfə sürü geri qayıdanda heyvandan biri əskik olurdu. Axtaranda baratasını ayının özünə məskən seçdiyi kahanın qabağında tapardıq.
 
-Sürünü yayılma verdim, özüm də yapıncımı altıma sərib çomağımı bir böyrümə, tüfəngimi də hazır vəziyyətdə o biri böyrümə qoyub uzandım ki, bir az rahatlanım. Nətərsə yuxu məni tutar. Bir vaxt hiss etdim ki, kimsə məni qucağına alıb aparır. Elə bildim yoldaşlarımdandı, zarafat eliyirlər. Əlimi atdım ki, tüfəng elə qucağımdadı. Yapıncının arasından əlimi çıxarıb məni aparanı yoxlayanda hiss elədim ki, tüklüdü. Adam tüklü olmaz axı. Bildim ki, ayıdır. Tərpənəndə ayı da hiss elədi ki, apardığı keçi zad deyil, mənəm. Məni yerə atdı və başdadı mənimlə güləşməyə. Bel-buxunumu sındırmaq istəyirdi o kafir. Xeyli əlbəyaxa güləşdiy. Tüfəngi yerdən gotürməyə macal tapmırdım. Bir əlim onun qulağına, o biri əlim isə gözünə ilişdi. Gücümü toplayıb o biri qulağından necə dişlədimsə, ayı bağırıb yerə yıxıldı. Tez tüfəngi qapıb qundağıyla ayının başına-başına döyəclədim, boğazından da tutub boğdum. Ayı gicəllənib yerə sərildi. Tez qayışımı belimdən açıb onun başına keçirdim, arxamca darta-darta kəndə tərəf üz qoydum. Ayı səyəllənə-səyəllənə arxamca gəlirdi. Ayını düz kəndin ortasına gətirib bir ağaca bağladım. Bütün arvad-uşaq onun tamaşasına yığılmışdı. O vaxtdan həm camaatın canı keçi-qoyun oğurlayan ayıdan qurtuldu, həm də mənə ayıboğan Oruc dedilər.
+Sürünü yayılma verdim, özüm də yapıncımı altıma sərib çomağımı bir böyrümə, tüfəngimi də hazır vəziyyətdə o biri böyrümə qoyub uzandım ki, bir az rahatlanım. Nətərsə yuxu məni tutar. Bir vaxt hiss etdim ki, kimsə məni qucağına alıb aparır. Elə bildim yoldaşlarımdandı, zarafat eliyirlər. Əlimi atdım ki, tüfəng elə qucağımdadı. Yapıncının arasından əlimi çıxarıb məni aparanı yoxlayanda hiss elədim ki, tüklüdü. Adam tüklü olmaz axı. Bildim ki, ayıdır. Tərpənəndə ayı da hiss elədi ki, apardığı keçi zad deyil, mənəm. Məni yerə atdı və başdadı mənimlə güləşməyə. Bel-buxunumu sındırmaq istəyirdi o kafir. Xeyli əlbəyaxa güləşdiy. Tüfəngi yerdən götürməyə macal tapmırdım. Bir əlim onun qulağına, o biri əlim isə gözünə ilişdi. Gücümü toplayıb o biri qulağından necə dişlədimsə, ayı bağırıb yerə yıxıldı. Tez tüfəngi qapıb qundağıyla ayının başına-başına döyəclədim, boğazından da tutub boğdum. Ayı gicəllənib yerə sərildi. Tez qayışımı belimdən açıb onun başına keçirdim, arxamca darta-darta kəndə tərəf üz qoydum. Ayı səyəllənə-səyəllənə arxamca gəlirdi. Ayını düz kəndin ortasına gətirib bir ağaca bağladım. Bütün arvad-uşaq onun tamaşasına yığılmışdı. O vaxtdan həm camaatın canı keçi-qoyun oğurlayan ayıdan qurtuldu, həm də mənə ayıboğan Oruc dedilər.
 
 @@ 110
 
@@ -3790,9 +3790,9 @@ Aşıq Behbud da deyildiyi kimi məktubu yazıb həmkəndlisinə verir. Məktubu
 
 # İman çayı keçsəydi
 
-İstisulu Ahızarın əri İman yazda çayın qiyhaqıy vaxtında Püsyan kəndinə iş dalıyca gedir. İman geri qayıdarkən görür ki, körpünü sel aparıb, oradan çayı keçmək mümkün deyil. Çay aşağı, çay yuxarı gedir, amma çayın o biri tayına yol tapıb keçə bilmir. Addamacdan keçərkən birdən ayağı düşür çaya. Daşqın çay onu üzüaşağı aparıb daşdan-daşa çırpır. İman həlak olur.
+İstisulu Ahı-zarın əri İman yazda çayın qiyhaqıy vaxtında Püsyan kəndinə iş dalıyca gedir. İman geri qayıdarkən görür ki, körpünü sel aparıb, oradan çayı keçmək mümkün deyil. Çay aşağı, çay yuxarı gedir, amma çayın o biri tayına yol tapıb keçə bilmir. Addamacdan keçərkən birdən ayağı düşür çaya. Daşqın çay onu üzüaşağı aparıb daşdan-daşa çırpır. İman həlak olur.
 
-Kəndə hay düşür. Səhəri qonşu kəndin naxırçıları çay yatanda İmanın meydini tapıb kəndə gətirirlər. Qohum-qonşu yığışır, hərə bir tərəfdən Ahizara ürək-dirək verir, səbrli olmağı arzulayırlar. Ahızar ağlaya-ağlaya deyir: “Məni yandıran odur ki, dünən İman çayı keçsəydi, evə gələrdi”.
+Kəndə hay düşür. Səhəri qonşu kəndin naxırçıları çay yatanda İmanın meydini tapıb kəndə gətirirlər. Qohum-qonşu yığışır, hərə bir tərəfdən Ahizara ürək-dirək verir, səbrli olmağı arzulayırlar. Ahı-zar ağlaya-ağlaya deyir: “Məni yandıran odur ki, dünən İman çayı keçsəydi, evə gələrdi”.
 
 İndi də hər hansı bir iş müəyyən səbəbdən baş tutmayanda atalar sözü kimi deyərlər: “İman çayı keçsəydi…”
 
@@ -3814,13 +3814,13 @@ Bir qatırçı qatırının əlindən cana doymuşdu. Hara aparırdı, bu qatır
 
 Solaxay deyir ki, narahat olma, mən onu nallıyaram. Qatırçı söyləyir ki, başına dönüm, ay nalbənd qardaş, birdən vurub səni səqqət eliyər, mən bayis olaram, çox nalbəndləri şil-küt eliyif bu qatır. Solaxay deyir ki, sən narahat olma, mən onu istəyirsən, lap tərsinə nallayım, elə sakit duracaq ki.
 
-Nalbənd qatırı çəkib iri bir mıxa bağlayır, keçib tövlədən bir zırpı erkək eşşəyi gətirib onun qənşərində digər mıxa bağlayıb, yaxınlaşır qatıra. Əyilib onun qulağına nəsə pıçıldayır. Qatırçıya qayıdır ki, a kişi, tut qatırın ayağını nallıyım. Qatırçı qorxa-qorxa qatıra yaxınlaşıb əvvəlcə onun qabaq ayaqlarını, sonra da dal ayaqlarını qaldırır, nalbənd rahatca qatırı nallıyıb qurtarır. Əl-ayağını yuyur, həcət-hücəti yığışdırır, eşsəyi aparıb yenə tövlədə bağlayıb gəlir və deyir: “Qatırçı qardaş, haqqımı ver, sənə yaxşı yol”.
+Nalbənd qatırı çəkib iri bir mıxa bağlayır, keçib tövlədən bir zırpı erkək eşşəyi gətirib onun qənşərində digər mıxa bağlayıb, yaxınlaşır qatıra. Əyilib onun qulağına nəsə pıçıldayır. Qatırçıya qayıdır ki, a kişi, tut qatırın ayağını nallıyım. Qatırçı qorxa-qorxa qatıra yaxınlaşıb əvvəlcə onun qabaq ayaqlarını, sonra da dal ayaqlarını qaldırır, nalbənd rahatca qatırı nallıyıb qurtarır. Əl-ayağını yuyur, həcət-hücəti yığışdırır, eşşəyi aparıb yenə tövlədə bağlayıb gəlir və deyir: “Qatırçı qardaş, haqqımı ver, sənə yaxşı yol”.
 
 @@ 112
 
 Qatırçı bu işə mat qalıb deyir ki, məni bu işdən agah eləməsən haqqını verən deyiləm. De görüm, sən qatırın qulağına nə dedin? Nalbənd deyir ki, a başına dönüm, sənin nə işinə mən ona nə dedim, qatırını nallamışam, ver haqqımı. Qatırçı deyir ki, Allaha and olsun, deməsən sənə bir qəpik də vermiyəcəm. Bu sirri mənə aç, sonra nə qədər desən pul verəcəm. Axı mən bu qatırı çox yerlərə, çox adlı-sanlı nalbəndlərin yanına aparmışam, nallıya bilməyiblər. Qatır göyə qalxırdı, sən nə dedin ki, o quzu kimi sakitcə dayandı?
 
-Nalbənd gördü ki, qatırçı əl çəkmir, dedi ki, elə bir söz demədim. Dedim ki, nə şıllaq-mıllaq atırsan, atana bax, sonra təpiy at, həmin eşsəyin balası deyilsənmi? Sən nə Qırat, nə də Düratın balasısan. O da sağ olsun, atasına baxıb, qəbahətini qandı, tərpənmədi.
+Nalbənd gördü ki, qatırçı əl çəkmir, dedi ki, elə bir söz demədim. Dedim ki, nə şıllaq-mıllaq atırsan, atana bax, sonra təpiy at, həmin eşşəyin balası deyilsənmi? Sən nə Qırat, nə də Düratın balasısan. O da sağ olsun, atasına baxıb, qəbahətini qandı, tərpənmədi.
 
 Qatırçı sus-pus nalbəndin haqqını verib, sevinə-sevinə geri döndü.
 

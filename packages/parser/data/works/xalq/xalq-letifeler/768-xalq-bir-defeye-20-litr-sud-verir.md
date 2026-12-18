@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(07)Qaraqoyunlu_Folkloru.pdf#page=127
 status: DRAFT
 ---
-Mustafa kişi malağannan bir cüt nəhən… inəy almışdı. Mustafa müəllimnən, bu arıx inəyin nəyinə pul verirdin, deyə soruşurlar.
+Mustafa kişi malağannan bir cüt nəhəng inəy almışdı. Mustafa müəllimnən, bu arıx inəyin nəyinə pul verirdin, deyə soruşurlar.
 
 Mustafa müəllim özünü o yerə qoymuyuf deer:
 

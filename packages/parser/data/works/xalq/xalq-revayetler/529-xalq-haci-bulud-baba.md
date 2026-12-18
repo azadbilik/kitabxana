@@ -150,7 +150,7 @@ Bir gün atamız gəldi ki, u uşaxlara deyin, baba deyir getsin məə bir maş�
 
 ### XXXII mətn
 
-Deyirlər bir başmağı qalıb. O vaxtı qoja bir qadın olub burda, u qadında qalıbdı. Onun mücrəsi olubdu. Bir dənə başmağı qalıbdı. U başmagı da körpə uşağın-zadın ağzına su gələndə belə çəkirlərmiş, çəkən kimi u su kəsilirmiş, da ağzınnan uşağın su gəlmirmiş.
+Deyirlər bir başmağı qalıb. O vaxtı qoja bir qadın olub burda, u qadında qalıbdı. Onun mücrəsi olubdu. Bir dənə başmağı qalıbdı. U başmağı da körpə uşağın-zadın ağzına su gələndə belə çəkirlərmiş, çəkən kimi u su kəsilirmiş, da ağzınnan uşağın su gəlmirmiş.
 
 ### XXXIII mətn
 

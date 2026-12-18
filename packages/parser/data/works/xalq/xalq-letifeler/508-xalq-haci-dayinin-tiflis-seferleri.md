@@ -14,7 +14,7 @@ status: DRAFT
 ---
 1-ci səfər
 
-Bir gün Hacı Feyzi oğlu İlyas Tiflisə alverə gedir. Bunu xəbərdar edirlər ki, orada fırıldaqçı çoxdur, çalışsın aldanmasın. Hacı Feyzi oğlu bir mahudçu dükanına girir ki, özünə çuxa tikdirmək üçün firən… mahudu alsın. Dükançı ona sevdiyi qarağac qabığı kimi gözəl gül kasası rəngində bir top açır. Hacı Feyzi oğlunun ağlı çaşır və qiymətini soruşur. Dükançı deyir ki, on bir manatdır. Hacı fikirləşdi ki, kişi onu aldadıb bahasına verir, birə-yüz qiymət deyir. Hacı özünü toplayıb diyir:
+Bir gün Hacı Feyzi oğlu İlyas Tiflisə alverə gedir. Bunu xəbərdar edirlər ki, orada fırıldaqçı çoxdur, çalışsın aldanmasın. Hacı Feyzi oğlu bir mahudçu dükanına girir ki, özünə çuxa tikdirmək üçün firəng mahudu alsın. Dükançı ona sevdiyi qarağac qabığı kimi gözəl gül kasası rəngində bir top açır. Hacı Feyzi oğlunun ağlı çaşır və qiymətini soruşur. Dükançı deyir ki, on bir manatdır. Hacı fikirləşdi ki, kişi onu aldadıb bahasına verir, birə-yüz qiymət deyir. Hacı özünü toplayıb diyir:
 
 – Bunun ərşinini üç abbasıya verərsənmi?
 

@@ -64,7 +64,7 @@ Xan deyir:
 
 – Sən bilirsən ki, mənim sürüm də, naxırım da, hamısı o görünən dağın başındadır. Onların südü kəndə çox çətinliklə gətirilir. Ona görə də mən, istəyirəm ki, sən dağın başından ta kəndə qədər bir süd arxı çəkəsən. Bunun üçün sənə bir il möhlət verirəm.
 
-Çoban xana baş əyib çıxır. Evə gəlib külün…, bel və s. lazım olan alətləri götürüb dağa qalxır. Bir il gecə-gündüz dincəlmədən çalışır. Nəhayət, arxı çəkib qurtarır. Xanın yanına gəlib deyir:
+Çoban xana baş əyib çıxır. Evə gəlib külüng, bel və s. lazım olan alətləri götürüb dağa qalxır. Bir il gecə-gündüz dincəlmədən çalışır. Nəhayət, arxı çəkib qurtarır. Xanın yanına gəlib deyir:
 
 – Xan! Mən sənin şərtini yerinə yetirdim. Sən də öz vədinə əməl et. İstəklimi mənə ver.
 

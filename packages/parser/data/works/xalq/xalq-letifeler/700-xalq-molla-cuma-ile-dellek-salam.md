@@ -34,7 +34,7 @@ Dəlləyin sözləri Molla Cumanı tutur. Dəlləyin korş ülgüclə baş qırx
 
 Gələn cümə günü Molla Cümə şəhərə gəlib dəllək Salamın dükanının qarşısındakı çayçıda sazı çıxardıb çalır və oxuyur:
 
-– Ay su gəldi din… işdədi,
+– Ay su gəldi ding işdədi,
 Bu suyun başı Kişdədi.
 Xəbər alın görək niyə
 Bu Salam məni dişdədi.

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(11)Shirvan_Folkloru.pdf#page=29
 status: DRAFT
 ---
-Deyilənə görə, qədimdə Şam adlı olduqca ağıllı, igid, vətənpərvər bir oğlan varmış. Bütün kənd ona arxalanarmış. Hamıya əl tutar, əkinbiçinə kömək edərdi. Gənc olmasına baxmayaraq, obada hamının hörmətini qazanıbmış. Lakin onun düşmənləri də az deyilmiş. Onlar Şama paxıllıq edərmişlər. Bunlardan biri də Çuğul adlı biri idi.
+Deyilənə görə, qədimdə Şam adlı olduqca ağıllı, igid, vətənpərvər bir oğlan varmış. Bütün kənd ona arxalanarmış. Hamıya əl tutar, əkin-biçinə kömək edərdi. Gənc olmasına baxmayaraq, obada hamının hörmətini qazanıbmış. Lakin onun düşmənləri də az deyilmiş. Onlar Şama paxıllıq edərmişlər. Bunlardan biri də Çuğul adlı biri idi.
 
 Bir gün Şam Düz Yamacda yer şumlayırmış. Atını da otlamaq üçün yamaca buraxıbmış. O, kəlləri sulamaq üçün çaya tərəf enir. Bu vaxt o, atının kişnərtisini eşidir. Baxıb görür ki, Çuğul öz adamları ilə onun atını baltalayırlar. Şam tez özünü ora yetirir. Çuğulun adamlarının hamısını öldürür. Çuğul isə qaçıb gizlənir. Şam atının başını qucaqlayıb ağlayır.
 

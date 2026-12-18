@@ -388,7 +388,7 @@ Kəndin elə yığnağı olmaz ki, orada Lotu İbrahimin, Hacıqaranın baməzə
 
 Nə isə, Arıxlının söz-söhbəti söylənməklə qurtaran deyil.
 
-Aran Arıxlısı Başkeçiddəki yaylaq yurdu ilə əkizdir. Bu yaylaqlara çıxanda məğrur qartallar uçuşundan, qoyun-quzu mələrtisindən, at kişnərtisindən doymaq olmur. Tanrı bu yerlərə gözəl bir şey də bəxş edib. Dişdonduran bulaqlar, Sona bulağı, Gur bulaq, Sayalı bulağı, Damcı bulaq, Şorşor bulaq, Koxalı bulağı, Qırxgöz bulaq, Qırmızı bulaq. Hər biri bir əfsanə, bir həqiqət. Hərgah Arıxlı yaylaqlarına çıxsan, bulaqların dişdonduran suyundan içsən, ürəkcoşduran həzin şırıltısına qulaq assan, elə bilərsən ki, cənnətdəsən. Hər dəyənin qabağından keçəndə sac çörəyinin, motal pendirinin, bir də çoban bozartmasının iyini çəksən, elə bilərsən ki, cənnətdəsən.
+Aran Arıxlısı Başkeçiddəki yaylaq yurdu ilə əkizdir. Bu yaylaqlara çıxanda məğrur qartallar uçuşundan, qoyun-quzu mələrtisindən, at kişnərtisindən doymaq olmur. Tanrı bu yerlərə gözəl bir şey də bəxş edib. Dişdonduran bulaqlar, Sona bulağı, Gur bulaq, Sayalı bulağı, Damcı bulaq, Şor-şor bulaq, Koxalı bulağı, Qırxgöz bulaq, Qırmızı bulaq. Hər biri bir əfsanə, bir həqiqət. Hərgah Arıxlı yaylaqlarına çıxsan, bulaqların dişdonduran suyundan içsən, ürəkcoşduran həzin şırıltısına qulaq assan, elə bilərsən ki, cənnətdəsən. Hər dəyənin qabağından keçəndə sac çörəyinin, motal pendirinin, bir də çoban bozartmasının iyini çəksən, elə bilərsən ki, cənnətdəsən.
 
 Yaxşısı budur, gəlin ağsaqqallarımızın, ağbirçəklərimizin söz yatırını birlikdə izləyək.
 
@@ -611,7 +611,7 @@ Arvada da elə bu lazımıymış. Qışqırır ki:
 
 # Yiyək deyək, yoxsa, deyək yiyək...
 
-Bir kişinin gözünün ağı-qarası əziz-xələf oğlu varıydı. Kişi ona dünyənin bütün naz-neymətini yidizdirmişdi. Fikir eliyirdiki, daa nə qalıf oğluna yidizdərməmiş. Bir də yadına çüşür (düşür) ki, filan meşədə bir çələm bitir. Oğlunu da yanına salıf həmən meşiyə sarı yollanır. Yol arxdan keçirmiş, axtarıf ağac körpünü tapıllar. Oğlan körpüdən birinci keçməli olur. Yarıya çatanda gözdəri qaralıf suya çüşür. Atası dura bilmir, özünü burulğana atır, güj-balaynan oğlunu tutur, sudan qırağa çıxardır. Odun-ojaxda paltarrarını qurudur, çələm dərif doyunca yiyillər. Bir az gəzənnən sonra geri qayıdanda gənə həmin körpüdən keçəsi olurlar. Oğlan keçir, kişi keçəndə bu dəfə onun gözdəri qaralıf suya yıxılır. Kişi böğula-boğula qışqırır ki, “Oğul, köməy elə!,,Oğlan heç tükün gedir. Kişi birtəri qırağa çıxıf əyin-başını qurudur. Surfanın qırağında oturanda üzünü oğluna tutuf soruşur:
+Bir kişinin gözünün ağı-qarası əziz-xələf oğlu varıydı. Kişi ona dünyənin bütün naz-neymətini yidizdirmişdi. Fikir eliyirdiki, daa nə qalıf oğluna yidizdərməmiş. Bir də yadına çüşür (düşür) ki, filan meşədə bir çələm bitir. Oğlunu da yanına salıf həmən meşiyə sarı yollanır. Yol arxdan keçirmiş, axtarıf ağac körpünü tapıllar. Oğlan körpüdən birinci keçməli olur. Yarıya çatanda gözdəri qaralıf suya çüşür. Atası dura bilmir, özünü burulğana atır, güj-balaynan oğlunu tutur, sudan qırağa çıxardır. Odun-ojaxda paltarrarını qurudur, çələm dərif doyunca yiyillər. Bir az gəzənnən sonra geri qayıdanda gənə həmin körpüdən keçəsi olurlar. Oğlan keçir, kişi keçəndə bu dəfə onun gözdəri qaralıf suya yıxılır. Kişi boğula-boğula qışqırır ki, “Oğul, köməy elə!,,Oğlan heç tükün gedir. Kişi birtəri qırağa çıxıf əyin-başını qurudur. Surfanın qırağında oturanda üzünü oğluna tutuf soruşur:
 
 @@ 088
 
@@ -655,7 +655,7 @@ Vaxt tamam olanda oğlan öylərinə qayıdası olur. Əmisi qırx nəfərin hə
 
 – Get, oğul, get, südünə...
 
-Söz oğlanı tutur. Bir söz demiyif atdanır. Öyə çatanda atası görür ki, oğluna pıçax vursan qanı cıxmaz. Oğlan atdan enən kimi özünü öyə salıf üzüstə taxtın üstünə uzanır. Atası soruşur:
+Söz oğlanı tutur. Bir söz demiyif atdanır. Öyə çatanda atası görür ki, oğluna pıçax vursan qanı çıxmaz. Oğlan atdan enən kimi özünü öyə salıf üzüstə taxtın üstünə uzanır. Atası soruşur:
 
 – Oğul, səfərin nətəri keçdi, niyə qanın belə qaradı?
 
@@ -807,7 +807,7 @@ Da arvadddarın bu şərtə sözü qalmır.
 
 # Çobanın qoltuğundakı
 
-Günnərin birində çovan bir bəyin beş-altı qoyunquzusunu itirir. İtən qoyun-quzunun əvəzində bəy çovannan yüz manat pul tələb eliyir. Çovan nə qədər yalvarırsa, bəyin ürəyinə rəhm gəlmir. Axır iş qazıya çüşəsi olur.
+Günnərin birində çovan bir bəyin beş-altı qoyun-quzusunu itirir. İtən qoyun-quzunun əvəzində bəy çovannan yüz manat pul tələb eliyir. Çovan nə qədər yalvarırsa, bəyin ürəyinə rəhm gəlmir. Axır iş qazıya çüşəsi olur.
 
 Bəy gizdincə qazıya on manat verif, işi onun xeyrinə həll eləməyi tafşırır. Divana gedən çovansa qoltuğuna iri bir çaylax daşı qoyur. And içir ki, bəy deyən olsa, daşı çırpajam qazının kəlləsinə.
 
@@ -823,7 +823,7 @@ Divan başdanır. Çovan görür ki, qazı da bəy deyəni deyir. Qazıynan göz
 
 # Hörməti qonax çağır...
 
-Bir kasıf qoja axıllı-mərifətdi qızıynanca ömr eliyirmiş. Bayram günü qapıları döyülür. Qoja gedir qapiya, görür eşikdə üç nəvələd adam duruf. Bunnarın biri qayıdır ki, biz üç qardaşıx, ayrı məmləkətdən gəlmişik, səfər üstəyik. Gejələməyə yerimiz yoxdu. Xəbər alsan, birimizin adı Hörmətdi, ikinci qardaşınki Döylət, lap kiçik qardaşımızınsa adı Şöhrətdi.
+Bir kasıf qoja axıllı-mərifətdi qızıynanca ömr eliyirmiş. Bayram günü qapıları döyülür. Qoja gedir qapıya, görür eşikdə üç nəvələd adam duruf. Bunnarın biri qayıdır ki, biz üç qardaşıx, ayrı məmləkətdən gəlmişik, səfər üstəyik. Gejələməyə yerimiz yoxdu. Xəbər alsan, birimizin adı Hörmətdi, ikinci qardaşınki Döylət, lap kiçik qardaşımızınsa adı Şöhrətdi.
 
 Görüllər öy yiyəsinnən səs çıxmadı. Hörmət deyir:
 
@@ -845,7 +845,7 @@ Qədim əyyamlarda bir paçcah varıymış. Bu paçcahın dünyədə dərdi dəl
 
 @@ 096
 
-– Dəllək, deyir, – həftədə bir kərəm gəlif mənim saçsaqqalımı düzəldərsən, qutarannan sonra da deyərsən: “Qıvleyialəm, ölüm var!,,. Əvəzində nə qədər ki, mən bu taxt-tacın sahibiyəm, dünyədə bir dərdin olmuyajax. Özü də əlin mənim üz-başımnan özgə bir kimsənin saç-saqqalına toxunmuyajax. Bu sirrə yetiklik eləsən, başın bədəninnən ayrılajax. Di get!
+– Dəllək, deyir, – həftədə bir kərəm gəlif mənim saçsaqqalımı düzəldərsən, qutarannan sonra da deyərsən: “Qıvleyi-aləm, ölüm var!,,. Əvəzində nə qədər ki, mən bu taxt-tacın sahibiyəm, dünyədə bir dərdin olmuyajax. Özü də əlin mənim üz-başımnan özgə bir kimsənin saç-saqqalına toxunmuyajax. Bu sirrə yetiklik eləsən, başın bədəninnən ayrılajax. Di get!
 
 Dəllək söyüncək özünü öyə salır, başdıyır çırtıx çalıf oynamağa. Bu minvannan hər həftənin başında dəm-dəsgahını yığışdırıf gedirmiş saraya. Paçcahın saç-saqqalını düzəldif qutarannan sonra deyirmiş:
 
@@ -911,7 +911,7 @@ Deyirlər o günnən qardaş olurlar.
 
 # Kimin ətəyindən yapışmışam
 
-Deyirlər bir gün qaranlıq gecəymiş. Şayır Söyünlə aşıq Hüseyn Saraclı toy məclisindən qayıdırmışlar. Şair Söyün dərənin o tayında olurdu. Aşıq Hüseyn Cırcır (yəqin ki, şır-şır çünki həmin yerdən nazik su arxı gedir) deyilən yerə çatanda qayıdır ki:
+Deyirlər bir gün qaranlıq gecəymiş. Şayır Söyünlə aşıq Hüseyn Saraclı toy məclisindən qayıdırmışlar. Şair Söyün dərənin o tayında olurdu. Aşıq Hüseyn Cır-cır (yəqin ki, şır-şır çünki həmin yerdən nazik su arxı gedir) deyilən yerə çatanda qayıdır ki:
 
 – Ustad yaman qaranlıqdı, köz-gözü görmür. Daş körpüən nejə keçəjəyik.
 
@@ -1836,11 +1836,11 @@ Oğlan qızın işarəsini başa düşür. Kötüyü üzdən-üzdən az-az qamqa
 
 # Qaraqaran çürük çıxdı
 
-Bir gün kəndə səs yayılır ki, bəs Alıöyünün dükançısı Məhəmməd Tiflisdən qaraqara (qədək) parça gətirib satır. Camaat tökülüb gəlir almağa. Hamı alır. Məhəmməd baxır ki, Kazım qıraqda fağır-fağır boynunu büküb durur. Məhəmməd insaflı adammış. Kazımı çağırıb deyir:
+Bir gün kəndə səs yayılır ki, bəs Alıöyünün dükançısı Məhəmməd Tiflisdən qara-qara (qədək) parça gətirib satır. Camaat tökülüb gəlir almağa. Hamı alır. Məhəmməd baxır ki, Kazım qıraqda fağır-fağır boynunu büküb durur. Məhəmməd insaflı adammış. Kazımı çağırıb deyir:
 
 – Ayə, a Kazım, bilirəm, pulun yoxdur. Gəl bir arxalıq götür, novruzda verərsən.
 
-Kazım razılaşıb bir arxalıq qaraqara götürür, tikdirib geyir. Novruz gəlir. Məhəmməd parçanın pulunu istəyəndə Kazım yazıq-yazıq deyir ki, bəs pulum yoxdur verəm.
+Kazım razılaşıb bir arxalıq qara-qara götürür, tikdirib geyir. Novruz gəlir. Məhəmməd parçanın pulunu istəyəndə Kazım yazıq-yazıq deyir ki, bəs pulum yoxdur verəm.
 
 @@ 136
 
@@ -2075,7 +2075,7 @@ Saraşdıda varrı-karrı kişilərdən sayılan Astan öyünün Məhəmməd add
 
 – Aaz, a qarayığvallı, gə görək nağayrırıx. İri qulflu qazanı as, əti qoor, gözümüzün qurdunu öldürək.
 
-Qazan pıqqa-pıq qaynamağında olsun, Məhəmməd kişi də danasını axtarmaqda. Cefqa papağını başına qoyur, çarığını ayağına keçirif çıxır ki, görsün nə var nə yox. Elə yenicə eşiyə çıxıbbış Məhəmmədlə rastlaşır. Məhəmməd kişi qayıdır ki:
+Qazan pıqqapıq qaynamağında olsun, Məhəmməd kişi də danasını axtarmaqda. Cefqa papağını başına qoyur, çarığını ayağına keçirif çıxır ki, görsün nə var nə yox. Elə yenicə eşiyə çıxıbbış Məhəmmədlə rastlaşır. Məhəmməd kişi qayıdır ki:
 
 – Ə, a Musa, bəlkə mənim danamı görmüş olasan, çöl adamısan.
 
@@ -2137,7 +2137,7 @@ Günnərin bir günü, Cefqa Musa çöldə danasını itirir. Ha axtarır tapamm
 
 Deyirlər kənddə toy varıymış. Hamı toy damına yığılıfmış. Bir arvad yosunlu kişi də toy damına gedibmi. Gecə yarı onun arvadı eşiyə çıxır ki, comuş həyətdə yoxdur. Çatını qırıf qaçıf. Kişinin yaxşı bir üzüm bağı varıiymış. Comuş ola, yiyəsiz bağ ola. Girir bağa, bağın vayına oturur.
 
-Arvad özünü yetirir toy damına. Nə qədər göz-qaşla, əlayaqla kişini başa salmaq istəyir ki, ay evi yıxılmış, bağ əldən getdi. Kişi heç vecinə də almır. Arvad axır əlacsız qalıb, zurnaçı İsmeyil kişiyə yaxınlaşır:
+Arvad özünü yetirir toy damına. Nə qədər göz-qaşla, əl-ayaqla kişini başa salmaq istəyir ki, ay evi yıxılmış, bağ əldən getdi. Kişi heç vecinə də almır. Arvad axır əlacsız qalıb, zurnaçı İsmeyil kişiyə yaxınlaşır:
 
 – Qadan alım, comuş bağa girdi, bağı dağıtdı. Bəlkə sən onu başa salasan. Bir “Comuş bağa girdi” çal. O da götürüf, bu sözdərin havasını çalır:
 

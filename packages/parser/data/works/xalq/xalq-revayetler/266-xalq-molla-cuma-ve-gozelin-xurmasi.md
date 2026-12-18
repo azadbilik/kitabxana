@@ -11,7 +11,7 @@ order: 266
 sourceNote: 'https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=68'
 status: DRAFT
 ---
-Bir gün Molla Cuma ikinci Biləcik kəndinə dostu İbrahim kişiyə qonaq gəlir. Axşamüstü İbrahim kişi çölə ot çalmağa getməli olur. Darıxmasın deyə Molla Cuma də ona yoldaşlıq edir. Kəndarası yolla gedərkən əlində səhən… suya gələn bir gözəl gəlinlə rastlaşırlar. Gəlinin əlində xurma var idi.
+Bir gün Molla Cuma ikinci Biləcik kəndinə dostu İbrahim kişiyə qonaq gəlir. Axşamüstü İbrahim kişi çölə ot çalmağa getməli olur. Darıxmasın deyə Molla Cuma də ona yoldaşlıq edir. Kəndarası yolla gedərkən əlində səhəng suya gələn bir gözəl gəlinlə rastlaşırlar. Gəlinin əlində xurma var idi.
 
 Molla Cuma bu gözəli dindirmək bəhanəsi ilə deyir:
 

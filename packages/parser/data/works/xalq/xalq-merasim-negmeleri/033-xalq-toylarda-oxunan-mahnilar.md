@@ -11,7 +11,7 @@ order: 33
 sourceNote: 'https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=38'
 status: DRAFT
 ---
-Üca dağlar başında
+Uca dağlar başında
 Topa-topa qar idim,
 Qar olsam da, var idim,
 Uca dağlar başında.

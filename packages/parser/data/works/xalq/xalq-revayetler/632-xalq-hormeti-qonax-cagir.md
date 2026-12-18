@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Folklore/2018/0533-Borchali_Folklor_Ornekleri-1-Toplayan-Valeh_Hacilar-Baki-2013-S.pdf#page=95
 status: DRAFT
 ---
-Bir kasıf qoja axıllı-mərifətdi qızıynanca ömr eliyirmiş. Bayram günü qapıları döyülür. Qoja gedir qapiya, görür eşikdə üç nəvələd adam duruf. Bunnarın biri qayıdır ki, biz üç qardaşıx, ayrı məmləkətdən gəlmişik, səfər üstəyik. Gejələməyə yerimiz yoxdu. Xəbər alsan, birimizin adı Hörmətdi, ikinci qardaşınki Döylət, lap kiçik qardaşımızınsa adı Şöhrətdi.
+Bir kasıf qoja axıllı-mərifətdi qızıynanca ömr eliyirmiş. Bayram günü qapıları döyülür. Qoja gedir qapıya, görür eşikdə üç nəvələd adam duruf. Bunnarın biri qayıdır ki, biz üç qardaşıx, ayrı məmləkətdən gəlmişik, səfər üstəyik. Gejələməyə yerimiz yoxdu. Xəbər alsan, birimizin adı Hörmətdi, ikinci qardaşınki Döylət, lap kiçik qardaşımızınsa adı Şöhrətdi.
 
 Görüllər öy yiyəsinnən səs çıxmadı. Hörmət deyir:
 

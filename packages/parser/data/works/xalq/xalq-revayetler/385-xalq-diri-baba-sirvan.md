@@ -46,7 +46,7 @@ Bir az vaxt keçəndən sonra Diri Baba yavaşca dillənir:
 
 Kişi payi-piyada Çarhan kəndinə gəlir. Camaat onu görəndə təəccüblənir. Çünki zəvvarların gəlməsinə hələ on-on iki gün qalırdı.
 
-Bu kişinin arvadı, qohumları nə qədər soruşurlarsa, kişi heç kimə heç nə demir. Kim nə soruşsa deyir ki, mən həccə getdim, Allahtəalanın köməyi ilə yoldaşlarımdan tez qayıtdım.
+Bu kişinin arvadı, qohumları nə qədər soruşurlarsa, kişi heç kimə heç nə demir. Kim nə soruşsa deyir ki, mən həccə getdim, Allah-təalanın köməyi ilə yoldaşlarımdan tez qayıtdım.
 
 Ən nəhayət, xəbər gəlir ki, zəvvarlar bu gün Şamaxıya gələcək. Başqaları ilə yanaşı bu kişinin də qardaşları ata minib Şamaxıya yollanırlar. Çarhanlıları da qarşılamağa kənddən çox adam gəlmişdi. Çarhanlı hacılar hamı ilə görüşdülər. Xəstə yoldaşlarının qardaşları ilə görüşəndə yavaşcadan dilləndilər:
 
@@ -88,6 +88,6 @@ Sən demə, Hacı Həsən günorta bütün qohum-əqrabanı başına yığıb de
 
 Bütün kainatın sahibi böyük yaradandır, Allah-təaladır. Şükürlər olsun onun böyüklüyünə. Məni Məkkədən vətənimə bir gündə gətirib çıxaran Allah-təalanın kəramət verdiyi Şeyx Məhəmməd olmuşdur. Camaat dağılıb getdi. İnanan inandı, inanmayan inanmadı.
 
-Amma səhəri gün məlum oldu ki, hacı öz arvadı ilə yatdığı yerdə dunyalarını dəyişiblər. Dünənki söhbətə inanlar, bu möcüzəyə ağladılar, inanmayanlarsa peşmançılıq keçirib Allahın böyüklüyünə şükürlər etdilər.
+Amma səhəri gün məlum oldu ki, hacı öz arvadı ilə yatdığı yerdə dünyalarını dəyişiblər. Dünənki söhbətə inanlar, bu möcüzəyə ağladılar, inanmayanlarsa peşmançılıq keçirib Allahın böyüklüyünə şükürlər etdilər.
 
 Düz altı yüz ildən artıqdır ki, Mərəzə (keçmiş Dəmdəməki) şəhərində Diri Babanın, Çarhan kəndində isə Hacı Həsənin qəbri insanlar tərəfindən ziyarət olunur.

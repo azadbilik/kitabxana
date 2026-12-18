@@ -6,7 +6,7 @@ Qazax-Dilican şose yolu İcevanı keçənnən sonra dərin dərə yuxarı hər 
 
 Keçmiş əyyamda bu yolun sağ və sol tərəfində olan talalara Qazax mahalının adamları Ermənistan aldanan Qərbi Azərbaycan dağlarınnan avqust - sentyabr aylarında arana köç gətirəndə burada payız binələri salarmışlar.
 
-Həmin talalarda dəyələr, alaçıxlar qurularmış, mal-qara naxırrarı, qoyun sürüləri bir-iki ay bu meşəlikdə məskunnaşarmış. Bu sıx meşələrdə, dərin dərələrdə, şiş qayalarda çoxlu vəhşi heyvannar yaşıyarmış. Buralarda ayı, canavarrar yuva salarmış. Deyilənə görə, obada olan bir nəfər Molla alaçıxdan aralı pünhan yerdə hər gün namaz qılarmış. Bir gün namazdan qalxanda qayadan ona tərəf gələn nəhən…, qıllı bir ayını görür. Tamam əlacsız qalan molla üzünü qıvlıya tutuf Allaha yalvarır:
+Həmin talalarda dəyələr, alaçıxlar qurularmış, mal-qara naxırrarı, qoyun sürüləri bir-iki ay bu meşəlikdə məskunnaşarmış. Bu sıx meşələrdə, dərin dərələrdə, şiş qayalarda çoxlu vəhşi heyvannar yaşıyarmış. Buralarda ayı, canavarrar yuva salarmış. Deyilənə görə, obada olan bir nəfər Molla alaçıxdan aralı pünhan yerdə hər gün namaz qılarmış. Bir gün namazdan qalxanda qayadan ona tərəf gələn nəhəng, qıllı bir ayını görür. Tamam əlacsız qalan molla üzünü qıvlıya tutuf Allaha yalvarır:
 
 – Ey ulu tanrı, məni daşa döndər, yaşımın bu vaxtında məni vəhşiyə yem eləmə! Sana yalvarıram, ay Allah.
 
@@ -166,7 +166,7 @@ AĞNAVAD (Ax navad)
 
 Ağnavad Qaraqoyunlu dərəsinin Güney səmtində yerrəşən ən dərin və uzun bir dərədi. Dərənin başında, qurtaracağında Murğuz sıra dağları yerrəşir. Qaraqoyunnu dərəsindəki Salah kəndinin əhalisi yay və payız vaxtı Murğuz dağlarında məskunlaşırdılar.
 
-Salah kəndindən bu dağa yol dərin dərədən sıx və qalın meşəlikdən keçir. Bu meşələrdə vəhşi heyvanlar çox olub. Burada ayı, canavar, çaqqal, tülkü, bəbir, pələn… varıydı. Payız vaxtı kənd adamları mal-qaranı bu qalın meşələrin içindəki talalarda yerləşdirirdilər. Buna payız binəsi deyirdilər. Payız binələrində kişilər qadınlara nisbətən az olardılar. Çünki onnar taxıl döyməknən, məhsul toplamaxnan məşğul olurdular. Binədə yerrəşən arvad-uşaxlar, naxırçılar heç şeydən qorxmurdular. Onnar elə bil ki, vəhşi heyvannara isnişmişdilər...
+Salah kəndindən bu dağa yol dərin dərədən sıx və qalın meşəlikdən keçir. Bu meşələrdə vəhşi heyvanlar çox olub. Burada ayı, canavar, çaqqal, tülkü, bəbir, pələng varıydı. Payız vaxtı kənd adamları mal-qaranı bu qalın meşələrin içindəki talalarda yerləşdirirdilər. Buna payız binəsi deyirdilər. Payız binələrində kişilər qadınlara nisbətən az olardılar. Çünki onnar taxıl döyməknən, məhsul toplamaxnan məşğul olurdular. Binədə yerrəşən arvad-uşaxlar, naxırçılar heç şeydən qorxmurdular. Onnar elə bil ki, vəhşi heyvannara isnişmişdilər...
 
 Bir axşam çağı binədən Navad addı bir gəlin kəndə gələsi olur. Binədəkilər nə qədər eliyillər ki, vaxtsızdı, getmə qorxu olar. Navad isə höcətlik edir, deyir ki, çoxdandı evdəkilərə ağartı, yavannıx getmir, qaçarax gedəcəm, heş nə olmaz.
 
@@ -522,7 +522,7 @@ Elə bu zaman Fərzalı yanında olan pişmiş əti-çörəyi çovanın qavağı
 
 Fərzalı isə işini görüf qurtarmışdı.
 
-Qoyunnarını yığdığı arxacın ortasında olan nəhən… palıd ağacının günüzdən başına çıxıf gizlənir. Çovannar qoyunnarı otarıf günorta vaxdında gətirif haman ağacın divinə yığıllar. Gedif ocağın yanında xörəklərini yeyif dincəlillər. Amma tez-tez deellər:
+Qoyunnarını yığdığı arxacın ortasında olan nəhəng palıd ağacının günüzdən başına çıxıf gizlənir. Çovannar qoyunnarı otarıf günorta vaxdında gətirif haman ağacın divinə yığıllar. Gedif ocağın yanında xörəklərini yeyif dincəlillər. Amma tez-tez deellər:
 
 – Görörəm, a Fərzalı, görörəm.
 
@@ -722,7 +722,7 @@ Hacı Mirzə Səmədin tellərini ovuclayaraq dedi:
 
 – A bala, bu dayalandı, qantarğa sənə qurbandı, ama, cavansınız, yalan danışmaqdan qıraq gəzin. Komsomol yalan danışmamalıdı...
 
-Səməd bir daha geri qayıtmadı. Hacı Mirzə kəndə gələndə Nəsifdən Səmədi soruşurdu. Nəsib Hacıya çatdırdı kın, ay bava, indi Səməd tanınmış şair oluf. Hacı Mirzə Nəsibə: – Olasıydı, a bala. O addısannı nəslə mənsub olub, həm də uşaq çox zirək idi. Görəndə məndən salam yetir.
+Səməd bir daha geri qayıtmadı. Hacı Mirzə kəndə gələndə Nəsifdən Səmədi soruşurdu. Nəsib Hacıya çatdırdı kın, ay bava, indi Səməd tanınmış şair oluf. Hacı Mirzə Nəsibə: – Olasıydı, a bala. O addı-sannı nəslə mənsub olub, həm də uşaq çox zirək idi. Görəndə məndən salam yetir.
 
 @@ 051
 
@@ -808,7 +808,7 @@ Haman ili gəlif Xınna dərəsində məskunlaşmışdıx. Burada Göyçədən, 
 
 @@ 054
 
-Əsgər ağanın oğlannarı mənə dedilər kin, a kişi, qaçqına tüfən… lazım döy, qaçqın hara, tüfən… hara?
+Əsgər ağanın oğlannarı mənə dedilər kin, a kişi, qaçqına tüfəng lazım döy, qaçqın hara, tüfəng hara?
 
 Naxartan yalvardım tüfəngi vermədilər, çıxıf getdilər. Müxdər İsmayıl oğlu tüfəngimin Əsgər aldığını eşidif məni janna çağırıf soruşurdu kin, deyilənnər düzdümü? Söylədim kin, düzdü.
 
@@ -1264,7 +1264,7 @@ Ağacın, otun, çiçəyin, hər şeyin murazı var. Onnarı yaşıl vaxdı qır
 
 Boş öyə salam verənnər Allaha salam verillər.
 
-Kəndimizin lap yaxınnığında iki palıd ağacı varıydı. Kənd adamları ona "qoşa qardaş" deyərdilər. Hamı bu ağaşdara səcdə edərdi, nəzir qoyardı. Deyərdilər kin, kim bu ağacı kəssə o adam bədbəxt hadisəyə düçar olajax. Kəndə elektrik xətti çəkiləndə xətt haman ağaşdara düşmüşdü. Ağaşdar kəsilməli idi, amba kənd adamlarınnan heş kəs cəsarət edif ağaca balta vurmadı. İş belə olanda xəttin rəhbəri erməni Apuşavan nəhən… palıd ağaşdarınnan xeyir götürəcəyini güman edərək ağacı özü kəsməli olur. Erməni ağaca bir neçə balta endirəndə birdən ağacın başınnan iri bir pudax qırılıf ermənnin başına düşür. Ermənini qan götürür, xətti oradan kənara dəyişillər. Ağacın kəsilən yerinnən qan axmağa başdıyır. Bu hadisədən sonra adamların "Qoşa qardaşlara" inamı daha da artır.
+Kəndimizin lap yaxınnığında iki palıd ağacı varıydı. Kənd adamları ona "qoşa qardaş" deyərdilər. Hamı bu ağaşdara səcdə edərdi, nəzir qoyardı. Deyərdilər kin, kim bu ağacı kəssə o adam bədbəxt hadisəyə düçar olajax. Kəndə elektrik xətti çəkiləndə xətt haman ağaşdara düşmüşdü. Ağaşdar kəsilməli idi, amba kənd adamlarınnan heş kəs cəsarət edif ağaca balta vurmadı. İş belə olanda xəttin rəhbəri erməni Apuşavan nəhəng palıd ağaşdarınnan xeyir götürəcəyini güman edərək ağacı özü kəsməli olur. Erməni ağaca bir neçə balta endirəndə birdən ağacın başınnan iri bir pudax qırılıf ermənnin başına düşür. Ermənini qan götürür, xətti oradan kənara dəyişillər. Ağacın kəsilən yerinnən qan axmağa başdıyır. Bu hadisədən sonra adamların "Qoşa qardaşlara" inamı daha da artır.
 
 @@ 009
 
@@ -1388,7 +1388,7 @@ Təzə doğulmuş uşağın dişi varsa, gərək ona qurvan kəsilə, dua yazıl
 
 Qulax cingildəyirsə onda kimsə sənin bədinə danışır, onda "bismillah" deyif onun nəfəsinin qarşısını almalısan.
 
-Əyər hamilə qadın qız doğarsa, onda qapının girəcəyinnən ələk asmalı, oğlan doğarsa ya tüfən…, ya xançal, ya da ox asmalı.
+Əyər hamilə qadın qız doğarsa, onda qapının girəcəyinnən ələk asmalı, oğlan doğarsa ya tüfəng, ya xançal, ya da ox asmalı.
 
 İlan qurvağanı udanda gərək ilanı öldürüf qurvağıyı ağzınnan alasan. Kim belə eliyif ılanın ölüsünnən qurbağanın arasınnan getsə əli tüşümlü olar. O,ələrinnən boğazı ağrıyan adamın boğazını sığasa, sağalar.
 
@@ -2072,7 +2072,7 @@ Sözün ötgün, qılıncın kəsgin olsun.
 
 Şərdən-xətadan uzaq olasan.
 
-Şanin-şöhrətin uca olsun.
+Şanın-şöhrətin uca olsun.
 
 ### T
 
@@ -3465,7 +3465,7 @@ Yorğan-döşək - xəstəlik, azar-bezardı.
 
 Zəmi görmək - bərəkətdi.
 
-Zən… görmək - ayrılıq, səfərə çıxmaxdı.
+Zəng görmək - ayrılıq, səfərə çıxmaxdı.
 
 Ziyarətə getmək - xeyirlidi. Belə yuxu görənnər nəzir-niyaz verməlidi.
 
@@ -3791,7 +3791,7 @@ Hə, Lenin, Lenin... kolxoz, kolxoz deyə-deyə Hambaloğlu korpeşiman Qaraqoyu
 
 # Bədxasiyyət olduğun üçün...
 
-Hambaloğlu aranda – biçində olanda bərk susuyır. Buralarda bulax yoxuydu. Hambaloğlu bilirdi ki, yaxınnıxdakı taxıl zəmilərinin adamları iri ağac boşkalarında su gətirillər. Odu ku, gəzif tapır. Nəhən… boçkanın o tərəf, bu tərəfinə hərrənir, ancax heş yerində deşik tapmır. Baxıf görür kü, boşkanın aşağı hissəsində bir paz var. Zor eliyif bir təhərnən pazı çıxarır. Elə bu zaman deşikdən fəvvarə ilə çıxan su Hambaloğlunu vuruf yıxır. Bir qədər su içənnən sonra pazı deşiyə çalıf deyir:
+Hambaloğlu aranda – biçində olanda bərk susuyır. Buralarda bulax yoxuydu. Hambaloğlu bilirdi ki, yaxınnıxdakı taxıl zəmilərinin adamları iri ağac boşkalarında su gətirillər. Odu ku, gəzif tapır. Nəhəng boçkanın o tərəf, bu tərəfinə hərrənir, ancax heş yerində deşik tapmır. Baxıf görür kü, boşkanın aşağı hissəsində bir paz var. Zor eliyif bir təhərnən pazı çıxarır. Elə bu zaman deşikdən fəvvarə ilə çıxan su Hambaloğlunu vuruf yıxır. Bir qədər su içənnən sonra pazı deşiyə çalıf deyir:
 
 – Elə bədxasiyyət olduğun üçün sana paz çalıflar.
 
@@ -4057,7 +4057,7 @@ Ramazan ürəyi yumşax adamıydı. Qələndərin nəfsini qırmır, ona yüz t�
 
 – Ə, a xaloğlu, niyə söörsən, pulun hazırdı, gəl apar.
 
-Ramazan sevincək evə keçir. Elə yenicə rahatlanmışdı kın Qələndər əlində nəhən… bir zopa ilə içəri girir.
+Ramazan sevincək evə keçir. Elə yenicə rahatlanmışdı kın Qələndər əlində nəhəng bir zopa ilə içəri girir.
 
 – Ə, a belə-belə oğlu, nə vaxta qədər avırımızı tökəcəksən, ə bilmirsən kin, məndə pul yoxdu, – deyib zopanı endirir. Başı, gözü əzilən Ramazan: – Ə, xınzır oğlu, xınzır, vermirsən, vermə, daha məni niyə öldürürsən?
 
@@ -4479,7 +4479,7 @@ Yığan gülə-gülə kişiyə belə deer:
 
 # Bir dəfəyə 20 litr süd verir
 
-Mustafa kişi malağannan bir cüt nəhən… inəy almışdı. Mustafa müəllimnən, bu arıx inəyin nəyinə pul verirdin, deyə soruşurlar.
+Mustafa kişi malağannan bir cüt nəhəng inəy almışdı. Mustafa müəllimnən, bu arıx inəyin nəyinə pul verirdin, deyə soruşurlar.
 
 Mustafa müəllim özünü o yerə qoymuyuf deer:
 
@@ -4742,9 +4742,9 @@ Yeni evlənən oğlannara deərmişlər:
 
 # O mənim boynuma
 
-Arazalı mal-qaranı saxlamax üçün bir mal damı tikmək isdiyir. Usda çağırıf ölçdürür. Arazalı ölçülmüş yerrərin torpağını çıxarır. Ona deerlər kin, ortanın torpağını damı dirəkləyib, pərdələyib döşəyənnən sonra çıxardarsan. Arazalı belə də edir. Damı dirəkləyib, milləri düzür, pərdələyib qurtarır. Bu işi qurtarannan sonra damın içindəki torpağı qazıb atmağa başdıyır. Xatalı kimi damın içinnən nəhən… bir qaya çıxır. Arazalı nə edəcəyini bilmir. Bu işi yaxın qonşusu Bilala danışır. Bilal iş yerinə gəlir. Nəhən… daşa baxıf, Arazalıya deer:
+Arazalı mal-qaranı saxlamax üçün bir mal damı tikmək isdiyir. Usda çağırıf ölçdürür. Arazalı ölçülmüş yerrərin torpağını çıxarır. Ona deerlər kin, ortanın torpağını damı dirəkləyib, pərdələyib döşəyənnən sonra çıxardarsan. Arazalı belə də edir. Damı dirəkləyib, milləri düzür, pərdələyib qurtarır. Bu işi qurtarannan sonra damın içindəki torpağı qazıb atmağa başdıyır. Xatalı kimi damın içinnən nəhəng bir qaya çıxır. Arazalı nə edəcəyini bilmir. Bu işi yaxın qonşusu Bilala danışır. Bilal iş yerinə gəlir. Nəhəng daşa baxıf, Arazalıya deer:
 
-– Kefini pozma, bu nəhən… daşı dağıdıb, puç eləmək mənim boynuma. Arazalı Bilala minnətdar olduğunu bildirir kin, elə indi başdasın. Bilal ammunal gətirir, şunur və katul gətirif daşın üsdündə yerləşdirir. Ammunal qurğusunun üsdünü palçıxla örtür, şunura od verir və hamıya damın arxasınnan qaçmağı tapşırır. Bir neçə dəqiqədən sonra güclü partlayış damın döşəmmiş pərdilərini göyə sovurur. Yaxındakı qonşular partlayış yerinə axışıf gəlirlər. Yeni tikilmiş damın pərdi və dirəklərinin yaxındakı gölün üzündə üzməsini görüf, gülüşüllər. Diksinmiş Arazalı Bilala deer:
+– Kefini pozma, bu nəhəng daşı dağıdıb, puç eləmək mənim boynuma. Arazalı Bilala minnətdar olduğunu bildirir kin, elə indi başdasın. Bilal ammunal gətirir, şunur və katul gətirif daşın üsdündə yerləşdirir. Ammunal qurğusunun üsdünü palçıxla örtür, şunura od verir və hamıya damın arxasınnan qaçmağı tapşırır. Bir neçə dəqiqədən sonra güclü partlayış damın döşəmmiş pərdilərini göyə sovurur. Yaxındakı qonşular partlayış yerinə axışıf gəlirlər. Yeni tikilmiş damın pərdi və dirəklərinin yaxındakı gölün üzündə üzməsini görüf, gülüşüllər. Diksinmiş Arazalı Bilala deer:
 
 – Ə, a Bilal, sən nə iş gördün, bə tikili pütün dağıldı.
 
@@ -4774,11 +4774,11 @@ Xülasə, Malağan qoyunnarı sayıf, başqa çovana verərkən on başı əysik
 
 # Tüfəng oğrusu
 
-Qara Əhməd Motvey Malağannan dostuydu. Onun evində olan mavzer tüfən… olduğunu, hətta onun yerini də bilir. Qara Əhməd Malağanın tüfəngini oğurrramax isdiyir, amma fırsat tapa bilmir. Qara Əhməd bir gecə Matvey Malağana qonaq olur. Yeyib-içillər, Qara Əhməd kürsünün üsdündə yatası olur. Qara Əhməd fırsatdan istifadə edib, Malağanı yuxuya verif, tüəngi oğurruyuf, aparıf Gözəldərədə gizlədib, gecə ikən yenə də yerinə girir. Səhər açılar-açılmaz Malağan tüfəngi yoxluyur. Onun yerində olmadığını görür. Bunu Qara Əhməd apardı deyə kürsüyə tərəf gəlir, Qara Əhmədin ağır yuxuda olduğunu görüf, təəccüflənir. Qara Əhmədi qaldırıf, soruşur:
+Qara Əhməd Motvey Malağannan dostuydu. Onun evində olan mavzer tüfəng olduğunu, hətta onun yerini də bilir. Qara Əhməd Malağanın tüfəngini oğurrramax isdiyir, amma fırsat tapa bilmir. Qara Əhməd bir gecə Matvey Malağana qonaq olur. Yeyib-içillər, Qara Əhməd kürsünün üsdündə yatası olur. Qara Əhməd fırsatdan istifadə edib, Malağanı yuxuya verif, tüəngi oğurruyuf, aparıf Gözəldərədə gizlədib, gecə ikən yenə də yerinə girir. Səhər açılar-açılmaz Malağan tüfəngi yoxluyur. Onun yerində olmadığını görür. Bunu Qara Əhməd apardı deyə kürsüyə tərəf gəlir, Qara Əhmədin ağır yuxuda olduğunu görüf, təəccüflənir. Qara Əhmədi qaldırıf, soruşur:
 
 – Ehey, qara pişik, tüfəngi neynədin?
 
-Qara Əhməd gözünü oxalaya-oxalaya Malağana əl-aman eliyir kin, ay znakom, tüfən… mənim nəyimə lazımdı, bə mən görürsən ki, yerimnən tərpənməmişəm. Bəli, Qara Əhməd belə qoçaq adam idi.
+Qara Əhməd gözünü oxalaya-oxalaya Malağana əl-aman eliyir kin, ay znakom, tüfəng mənim nəyimə lazımdı, bə mən görürsən ki, yerimnən tərpənməmişəm. Bəli, Qara Əhməd belə qoçaq adam idi.
 
 @@ 132
 

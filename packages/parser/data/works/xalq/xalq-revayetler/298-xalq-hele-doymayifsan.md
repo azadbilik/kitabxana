@@ -24,7 +24,7 @@ AĞNAVAD (Ax navad)
 
 Ağnavad Qaraqoyunlu dərəsinin Güney səmtində yerrəşən ən dərin və uzun bir dərədi. Dərənin başında, qurtaracağında Murğuz sıra dağları yerrəşir. Qaraqoyunnu dərəsindəki Salah kəndinin əhalisi yay və payız vaxtı Murğuz dağlarında məskunlaşırdılar.
 
-Salah kəndindən bu dağa yol dərin dərədən sıx və qalın meşəlikdən keçir. Bu meşələrdə vəhşi heyvanlar çox olub. Burada ayı, canavar, çaqqal, tülkü, bəbir, pələn… varıydı. Payız vaxtı kənd adamları mal-qaranı bu qalın meşələrin içindəki talalarda yerləşdirirdilər. Buna payız binəsi deyirdilər. Payız binələrində kişilər qadınlara nisbətən az olardılar. Çünki onnar taxıl döyməknən, məhsul toplamaxnan məşğul olurdular. Binədə yerrəşən arvad-uşaxlar, naxırçılar heç şeydən qorxmurdular. Onnar elə bil ki, vəhşi heyvannara isnişmişdilər...
+Salah kəndindən bu dağa yol dərin dərədən sıx və qalın meşəlikdən keçir. Bu meşələrdə vəhşi heyvanlar çox olub. Burada ayı, canavar, çaqqal, tülkü, bəbir, pələng varıydı. Payız vaxtı kənd adamları mal-qaranı bu qalın meşələrin içindəki talalarda yerləşdirirdilər. Buna payız binəsi deyirdilər. Payız binələrində kişilər qadınlara nisbətən az olardılar. Çünki onnar taxıl döyməknən, məhsul toplamaxnan məşğul olurdular. Binədə yerrəşən arvad-uşaxlar, naxırçılar heç şeydən qorxmurdular. Onnar elə bil ki, vəhşi heyvannara isnişmişdilər...
 
 Bir axşam çağı binədən Navad addı bir gəlin kəndə gələsi olur. Binədəkilər nə qədər eliyillər ki, vaxtsızdı, getmə qorxu olar. Navad isə höcətlik edir, deyir ki, çoxdandı evdəkilərə ağartı, yavannıx getmir, qaçarax gedəcəm, heş nə olmaz.
 

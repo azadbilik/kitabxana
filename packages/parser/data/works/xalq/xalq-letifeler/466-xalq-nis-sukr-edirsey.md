@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Bir dənə vardı. Bir şeyi yoxdı. Nə qondarası, nə əlbəsəsi. Deyillər özünə qondara al, əlbəsə al, bir şey alginən.
 
-Zavallı gəli bazara, bir cüt qondara alır. Bu vaxt yağış yağdı. Yerdə bir qariş su qalxdı. Qondaranı yeni alıpdı, girməz. Qondaraəkəni qoyar qoltuğuna, başdar ayaqyalıq getməğə, su içində. Su içində şüşə kəsər ayağını. Kəsməyiydən qan çıxar yazıya. Durar şükr edər. Ordan bir adam keçər, diyər:
+Zavallı gəli bazara, bir cüt qondara alır. Bu vaxt yağış yağdı. Yerdə bir qarış su qalxdı. Qondaranı yeni alıpdı, girməz. Qondaraəkəni qoyar qoltuğuna, başdar ayaqyalıq getməğə, su içində. Su içində şüşə kəsər ayağını. Kəsməyiydən qan çıxar yazıya. Durar şükr edər. Ordan bir adam keçər, diyər:
 
 Səniy ayağıydan qan gediri, niş şükr edirsəy?
 

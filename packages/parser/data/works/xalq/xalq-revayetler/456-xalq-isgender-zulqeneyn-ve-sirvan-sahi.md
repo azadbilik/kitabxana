@@ -16,7 +16,7 @@ status: DRAFT
 
 Bu xəbər Şirvan şahına yetişəndə o çox fikrə getdi. Vəzir-vəkilini yığıb məsləhətləşdi, hərə bir söz dedi. Axırda bir qoca vəzir var idi, o dedi:
 
-– Şah sağ olsun, xəzinədə bir boyda, bir çəkidə üç qızıl uşaq heykəli var. Amma hərəsinin qiyməti ayrı-ayrıdır. Gəl onları İsgəndərə göndərək. Əgər onların qiymətini dürüst müəyyənləşdirsələr - bacxəracı verək, yox, eləyə bilməsələr, onda sovuşub keçib-getsinlər.
+– Şah sağ olsun, xəzinədə bir boyda, bir çəkidə üç qızıl uşaq heykəli var. Amma hərəsinin qiyməti ayrı-ayrıdır. Gəl onları İsgəndərə göndərək. Əgər onların qiymətini dürüst müəyyənləşdirsələr - bac-xəracı verək, yox, eləyə bilməsələr, onda sovuşub keçib-getsinlər.
 
 Şah belə də etdi. Üç qızıl heykəli İsgəndərə göndərdi.
 
@@ -24,7 +24,7 @@ Bu xəbər Şirvan şahına yetişəndə o çox fikrə getdi. Vəzir-vəkilini y
 
 – Bunların üçü də xalis qızıldır. Nə çəkisində, nə də ölçüsündə, nə də zahiri görkəmində heç bir fərq yoxdur, üçü də eynidir.
 
-O vaxt İsgəndər Ərəstunu çağırdı və məsələni ona bildirdi. Ərəstun heykəlləri qabağına qoyub çox diqqətlə onları ovur-çövur eləyəndə gördü ki, üçün də qulağında güclə görünən xırdaca deşik var. Onda Ərəstun bir nazik məftil götürüb, heykəlin birinin qülağına soxdu, məftil heykəlin ağzından çıxdı. Həmin məftili ikinci heykəlin qulağına soxanda onun o biri qulağından çıxdı. Ərəstun məftili üçüncü heykəlin qulağına soxdu, lakin məftil heç yana çıxmayıb orda qaldı.
+O vaxt İsgəndər Ərəstunu çağırdı və məsələni ona bildirdi. Ərəstun heykəlləri qabağına qoyub çox diqqətlə onları ovur-çövur eləyəndə gördü ki, üçün də qulağında güclə görünən xırdaca deşik var. Onda Ərəstun bir nazik məftil götürüb, heykəlin birinin qulağına soxdu, məftil heykəlin ağzından çıxdı. Həmin məftili ikinci heykəlin qulağına soxanda onun o biri qulağından çıxdı. Ərəstun məftili üçüncü heykəlin qulağına soxdu, lakin məftil heç yana çıxmayıb orda qaldı.
 
 Ərəstun dedi:
 

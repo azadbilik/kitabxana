@@ -104,7 +104,7 @@ Məməsi bal qoyunu.
 Qadan-balan olmasın,
 Artıb, çoxal, qoyun.
 
-Nənəm, ay qəşən… qoyun,
+Nənəm, ay qəşəng qoyun,
 Yunu bir döşək qoyun.
 Dağdan evə dönəndə,
 Gətirir köşək qoyun.
@@ -169,7 +169,7 @@ Kefi çağdır çobanın,
 Qoyunları tərxandır,
 Üzü ağdır çobanın.
 
-Nənəm, bozala qoyun,
+Nənəm, boz-ala qoyun,
 Cumar kazala qoyun.
 Yeyən sənin ucundan,
 Gedə qız ala, qoyun.
@@ -213,7 +213,7 @@ Ana əmcəyin dişlər,
 Yayı yaylaqda oynar
 Qışı aranda qışlar.
 
-Nənəm, bozala qoyun,
+Nənəm, boz-ala qoyun,
 Yolda sozala qoyun,
 Çoban sənin sayəndə
 Bəlkə qız ala, qoyun.

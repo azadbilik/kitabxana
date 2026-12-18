@@ -16,7 +16,7 @@ Atamın söylədiklərinnən:
 
 Haman ili gəlif Xınna dərəsində məskunlaşmışdıx. Burada Göyçədən, Qaraqoyunnu dərəsinnən xeyli aylələr yerrəşmişdi. Bu Xınna dərəsində (Kovlara gedən dərədədir) Əsgər ağa addı bir ağa varıydı. Əsgər ağa qaçqınnara qarşı yaman əzazıl adamıydı. Əsgər ağanın üç oğlu varıydı, bu oğlannar əllərində berdança gəlif gedənnəri soyurdu. Bir gün mən mal otardığım yerdə haman Əsgər ağanın oğlannarı üsdümü kəsdilər. Xoş-beş etmədən çiynimnən tüfəngimi aldılar. Dedim kin, ay ağrınız alım, mən qaçqın adamam, gəlif sizə sığınmışam, mənim tüfəngimi niyə alırsınız?
 
-Əsgər ağanın oğlannarı mənə dedilər kin, a kişi, qaçqına tüfən… lazım döy, qaçqın hara, tüfən… hara?
+Əsgər ağanın oğlannarı mənə dedilər kin, a kişi, qaçqına tüfəng lazım döy, qaçqın hara, tüfəng hara?
 
 Naxartan yalvardım tüfəngi vermədilər, çıxıf getdilər. Müxdər İsmayıl oğlu tüfəngimin Əsgər aldığını eşidif məni janna çağırıf soruşurdu kin, deyilənnər düzdümü? Söylədim kin, düzdü.
 

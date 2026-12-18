@@ -18,6 +18,6 @@ Layısqılı ilk dəfə şəhərə gəlir. Bərk acır. Eşitmişdi ki, yeməkxa
 
 Oğlan cavab verir ki, kakao.
 
-Kişi belə xorək adı eşitməmişdi. Elə bilir şəhərlilərin dili belədi. Növbə ona çatanda deyir:
+Kişi belə xörək adı eşitməmişdi. Elə bilir şəhərlilərin dili belədi. Növbə ona çatanda deyir:
 
 – Bala, maa da xəngəlao ver.

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=113
 status: DRAFT
 ---
-Maşaq İsfəndiyar daşqaya bir gözü kor olan at qoşur. Daşqaçı dostu ona baxıb deyir:
+Maşaq İsfəndiyar daş-qaya bir gözü kor olan at qoşur. Daşqaçı dostu ona baxıb deyir:
 
 – Diyəsən atın bi gözü yoxdu?
 

@@ -24,4 +24,4 @@ Atam, əmim deyirdi ki, Hajı Abdullanın üstünə nə nəzir deyib getsən, u 
 
 Deer bir uşax gedirmiş. Bunun da ayağında çarıx var imiş, Hajı Abdullanın. Uşağın ürəyindən keçib ki, heylə bir çarığım olaydı. Ona əyan olub. Deyib: «A bala, bura gəl». Çağırıb. Çıxardıb ayağınnan çarığı geydirib uşağa. Deyib: «Ay baba». Deyib: «Yox, oğul, get». Bunun birinci möcüzəsiin belə eşitmişəm.
 
-Onun ikinci möcüzəsi. İndi durur u adam. Uçaskovu vardı. Onun üstünə nəzir qoyurdular. Uşaxlar yığışdırıllar da. Katib, raykom rast gəlib, deyib: «U məktəbin uşaxları orda nə gəzir? Unu ordan sökün, dağıdın, nağarın». Uçaskovuya deyib ki, gedərsən orda qəbrin üstünüzadını... Elə gedən kimi ağzı əyilib durub qulağının dibində. Baxşeyiş Hüseyn idi. Özü də durur. Unnan ikinci möcüzəsi bu olub.
+Onun ikinci möcüzəsi. İndi durur u adam. Uçaskovu vardı. Onun üstünə nəzir qoyurdular. Uşaxlar yığışdırıllar da. Katib, raykom rast gəlib, deyib: «U məktəbin uşaxları orda nə gəzir? Unu ordan sökün, dağıdın, nağarın». Uçaskovuya deyib ki, gedərsən orda qəbrin üstünü-zadını... Elə gedən kimi ağzı əyilib durub qulağının dibində. Baxşeyiş Hüseyn idi. Özü də durur. Unnan ikinci möcüzəsi bu olub.

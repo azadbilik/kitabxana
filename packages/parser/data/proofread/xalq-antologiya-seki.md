@@ -304,7 +304,7 @@ Gülandam başlayır ağlamağa. Deyir:
 
 Tacir buraya nifaq toxumu səpib çıxır, indi qalır Sadığı yoldan eyləyib qızdan ayırmaq. Yol boyu götür-qoy edir, neynəsin? Birdən yadına bir şey düşür: Sadıq ona demişdi ki, qız mənimlə kəmlə kəsmədi. Elə utancaqdı ki, bir söz ağzınnan qopara bilmədim. Tacir sanki qiymətli mal tapmışdı. Vəli, qızın dilindən bir söz çıxarmaması abır-həya nişanəsi deyilmiş... Kişi böyük sevinclə evə çatır. Atdan yerə enməmiş başlayır qardaşı oğlunu danlamağa:
 
-– Ə, sən nə qammaz uşaqsan. Meşədə dilsiz-ağızsız caqqala rast düşürsən, ağlını oğurladıb Məcnuna dönürsən. Nə yaxşı ki, məni ora göndərdin. Bil və agah ol, sənin Leylinin dilini uşaqlıqdan yerli-dibli kəsiblər, laldı. Ona görə meşədən kənara çıxmır.
+– Ə, sən nə qammaz uşaqsan. Meşədə dilsiz-ağızsız çaqqala rast düşürsən, ağlını oğurladıb Məcnuna dönürsən. Nə yaxşı ki, məni ora göndərdin. Bil və agah ol, sənin Leylinin dilini uşaqlıqdan yerli-dibli kəsiblər, laldı. Ona görə meşədən kənara çıxmır.
 
 Sadığın əvvəl inanmağı gəlmir, sonra yadına salanda ki, gün ərzində Güləndamın dilinnən bir kəlmə söz qopara bilmədi, əmisinin söylədikləri ağlına batır.
 
@@ -543,7 +543,7 @@ Elə o gündən paxlanın üstündə qara xət əmələ gəlir.
 
 # Nohur gölü
 
-Diyillər, habı dağların ortasında bi ölkə varmış. Ho ölkənin pacçahının oğlu şahzadə Nohurun nə gözəllikdə, nə igiddikdə tayı-bərabəri yoxuymüş. At çapmaqda, ox atmaqda, qılınc oynatmaqda huna çatan tapılmazmış.
+Diyillər, habı dağların ortasında bi ölkə varmış. Ho ölkənin pacçahının oğlu şahzadə Nohurun nə gözəllikdə, nə igiddikdə tayı-bərabəri yoxuymuş. At çapmaqda, ox atmaqda, qılınc oynatmaqda huna çatan tapılmazmış.
 
 Nohurun şöhrəti tez bir zamanda eldən-elə, ölkədən-ölkəyə yayılır. Uzaq-uzaq şəhərlərdən habı dünya gözəlinin sorağını tutub gələnləri sayıf qurtarmaq olmur.
 
@@ -926,7 +926,7 @@ Aşıq Molla Cumanı görməyə gəldiyi yolla da qayıdır Dağıstana tərəf.
 
 # Molla Cuma və gözəlin xurması
 
-Bir gün Molla Cuma ikinci Biləcik kəndinə dostu İbrahim kişiyə qonaq gəlir. Axşamüstü İbrahim kişi çölə ot çalmağa getməli olur. Darıxmasın deyə Molla Cuma də ona yoldaşlıq edir. Kəndarası yolla gedərkən əlində səhən… suya gələn bir gözəl gəlinlə rastlaşırlar. Gəlinin əlində xurma var idi.
+Bir gün Molla Cuma ikinci Biləcik kəndinə dostu İbrahim kişiyə qonaq gəlir. Axşamüstü İbrahim kişi çölə ot çalmağa getməli olur. Darıxmasın deyə Molla Cuma də ona yoldaşlıq edir. Kəndarası yolla gedərkən əlində səhəng suya gələn bir gözəl gəlinlə rastlaşırlar. Gəlinin əlində xurma var idi.
 
 Molla Cuma bu gözəli dindirmək bəhanəsi ilə deyir:
 
@@ -973,9 +973,9 @@ Bəli, Şəki xanı ə’yanlarla söhbət zamanı çox kədərli və yazıq gö
 
 Fayton bu yolu çox qısa vaxtda qə’t edir. Qara Əhmədin arvadı deyir ki, Əhməd “Qalaça“ sahəsi deyilən sahədə çəltik əkir. Qara Əhməd isə kənddən 9 km. uzaqlıqda imiş. Fayton sahəyə çatır. Qara Əhməd isə dizdən palçığın içində işləyirmiş. Qonaqlar görür ki, Qara Əhməd beli bir əli ilə işlədir və hər götürəndə bir pud palçıq götürür. Çəltik çalasında şir kimi tərpənir.
 
-Əhvalatı ona danışırlar. Əhməd əyninin dəyişməsini söyləyəndə gələnləo deyir ki, eybi yoxdur tapşırıq var ki, ləngimək olmaz.
+Əhvalatı ona danışırlar. Əhməd əyninin dəyişməsini söyləyəndə gələnlərə deyir ki, eybi yoxdur tapşırıq var ki, ləngimək olmaz.
 
-Qara Əhməd şəhərə gəlir. Xan sarayı qarşısında böyük bir izdiham var idi. Meydanda nəhən… bir adam gərdiş edirdi. Faytonu görən xan həyəcan keçirməyə başladı. Əhməd faytondan düşüb kisvət bağlamadan meydana girdi. Qara Əhmədi belə kasıb formada görən əcnəbi pəhləvanın gözlərinə işıq gəldi ki, onu guya birinci həmlədə təslim edəcək.
+Qara Əhməd şəhərə gəlir. Xan sarayı qarşısında böyük bir izdiham var idi. Meydanda nəhəng bir adam gərdiş edirdi. Faytonu görən xan həyəcan keçirməyə başladı. Əhməd faytondan düşüb kisvət bağlamadan meydana girdi. Qara Əhmədi belə kasıb formada görən əcnəbi pəhləvanın gözlərinə işıq gəldi ki, onu guya birinci həmlədə təslim edəcək.
 
 Bəli, pəhləvanlar meydanda dolanmağa başladılar. Qara Əhməd fürsət tapıb əcnəbi pəhləvanı başı üzərinə qaldırdı və yavaşca yerə qoydu. Qonaq pəhləvan Qara Əhmədin alicənablığına heyran qalır və utanır. Tamaşaçılar arasında narahatlıq olur. Bə’ziləri deyir ki, Qara Əhməd nə üçün onun rəqibini yerə vurub layiqli cavabını vermədi. Bir qrup adam isə ayağa qalxıb meydana girir, yerli pəhləvan Qara Əhmədin boynuna sarılır. Onu öpür və xələt verirlər ki, sən əsl şəkili imişsən. Şəkili heç vaxt heç kəsi təhqir etməyib. Şəkili çox mülayimliyi ilə fərqləndiyi üçün rəğbət qazanmışdır.
 
@@ -997,7 +997,7 @@ Pəhləvanın xərac yığması həm maddi və həm də mə’nəvi cəhətdən 
 
 Öldü Hacıməcid adlı birisi şəhərə yayılmış bu xəbəri qohumu pəhləvan Lətifə çatdırmaq üçün şəhərə yaxın yaşayış yeri olan qışlağa gəlir.
 
-Lətifin arvadı çay verdikdən sonra bir mecvayı xingal gətirib qoydu qonağın qabağına və bir mecvayı xingal da Lətifə verdi. Hacı xörəyin yarısını yeməmiş Lətif mecvayıdakı xin…alı yedi və arvadı bir də mecvayı dolusu xingal gətirdi. Lətif ikinci mecvayıdakı xin…alı da yeyib qurtardı. Arvad əlində bir dolu kasa yağ gətirib Lətifə verdi, Lətif kasa dolu yağı başına çəkib, bir-iki qaşıq da camış qatığından yeyib dedi:
+Lətifin arvadı çay verdikdən sonra bir mecvayı xingal gətirib qoydu qonağın qabağına və bir mecvayı xingal da Lətifə verdi. Hacı xörəyin yarısını yeməmiş Lətif mecvayıdakı xingalı yedi və arvadı bir də mecvayı dolusu xingal gətirdi. Lətif ikinci mecvayıdakı xingalı da yeyib qurtardı. Arvad əlində bir dolu kasa yağ gətirib Lətifə verdi, Lətif kasa dolu yağı başına çəkib, bir-iki qaşıq da camış qatığından yeyib dedi:
 
 – İndi ay Hacı, di görəx nə olutdu?
 
@@ -1035,7 +1035,7 @@ Cumay günü camaat Qırxbulağa doğru axışırdı, kimi atla, kimi eşşəkl�
 
 Uzaqdan bir dəstə atlı görünür. Qabaqda Lətif kişi, ardınca isə onun atlı dostları, o cümlədən dörd nəfər yetişdirmələri-novçaları gəlirdi. Onların ardınca isə Altıaylıq və bir neçə faytonda ikinci dəstə gəlirdi.
 
-Camaat güləş meydanının qırağında dövrə vurub gözləyirdi. Nağarazurna Koroğlunun qaytarmasını çalırdı. Lətif kişinin novçaları güləş meydanında zorxana oynayırdılar. Onlar bir neçə nömrə göstərdikdən sonra Lətif kişidən icazə istədilər ki, özləri cüt-cüt güləşsinlər. Novçalar tək-tək nömrələr göstərəndə güləş meydanının ortasında bir güyüm qoyulmuşdu. Novçalar güyümün boğazından tutaraq var gücləri ilə oturacağı üstündə yerə vururdular. Güyümün nə qədər yerə batması ilə pəhləvan novçaların gücü müqayisə olunurdu. Nəhayət, Lətif kişi meydana daxil olub güyümü yerə çaxır. Güyüm xaşalına qədər torpağa girir.
+Camaat güləş meydanının qırağında dövrə vurub gözləyirdi. Nağara-zurna Koroğlunun qaytarmasını çalırdı. Lətif kişinin novçaları güləş meydanında zorxana oynayırdılar. Onlar bir neçə nömrə göstərdikdən sonra Lətif kişidən icazə istədilər ki, özləri cüt-cüt güləşsinlər. Novçalar tək-tək nömrələr göstərəndə güləş meydanının ortasında bir güyüm qoyulmuşdu. Novçalar güyümün boğazından tutaraq var gücləri ilə oturacağı üstündə yerə vururdular. Güyümün nə qədər yerə batması ilə pəhləvan novçaların gücü müqayisə olunurdu. Nəhayət, Lətif kişi meydana daxil olub güyümü yerə çaxır. Güyüm xaşalına qədər torpağa girir.
 
 Nəhayət, hakimlər öz yerlərini tuturlar. Pəhləvanlar güləş şərtləri ilə tanış olaraq qol çəkirlər. Bu şərtlərə görə pəhləvanlar zədələnmə, hətta ölüm faktına da razılıq verir, şikayətçi olmayacaqlarını bildirirdilər.
 
@@ -1452,7 +1452,7 @@ Duz dağılanda üstünə qənd atırlar ki, qada-balanın qabağını alsınlar
 
 Əli soyuq olanın ürəyi isti olar.
 
-Əli böyük olan xoşbəxt, əli uzun olan öğru olar - deyərlər.
+Əli böyük olan xoşbəxt, əli uzun olan oğru olar - deyərlər.
 
 Gəlinə ayran demədim mən Dədə Xor-xut.
 Ayrana doyran demədim mən Dədə Xor-xut.
@@ -1491,7 +1491,7 @@ Lal axan sudan keçməzlər.
 
 Mizin üstünü kağızla silməzlər, dava düşər.
 
-Mal-qara itəndə, axşam naxırdan qayıtmayıb çoldə-bayırda qalanda qurdun ağzını bağlayarlar. Yoxsa heyvan yırtıcılara rast düşər, salamat qurtarmaz. Bir bıçaq götürüb deyirlər:
+Mal-qara itəndə, axşam naxırdan qayıtmayıb çöldə-bayırda qalanda qurdun ağzını bağlayarlar. Yoxsa heyvan yırtıcılara rast düşər, salamat qurtarmaz. Bir bıçaq götürüb deyirlər:
 
 Hasarım hasar olsun,
 Bezarım bezar olsun,
@@ -1538,7 +1538,7 @@ Səfərə çıxan adamın arxasınca su atarlar.
 
 Səfərə çıxanın qabağına it çıxanda işinin uğurlu olacağına inanar. İt əgər onun əlini yalayıb hürürsə, yolunun uğursuzluğuna işarə edilir.
 
-Su axarında salınan el-oba barlı-bəhrəlı olar.
+Su axarında salınan el-oba barlı-bəhrəli olar.
 
 Süfrəyə su dağılması aydınlıqdır.
 
@@ -1910,7 +1910,7 @@ Ləyən - vəzifə sahibi olacaqsan.
 
 Maaş - xərcə düşəcəksən.
 
-Masa - üstündə ləziz xorəklər olsa, istədiyin ne’məti əldə edəcəksən, masanın üstünü boş görsən ehtiyatı əldən vermə.
+Masa - üstündə ləziz xörəklər olsa, istədiyin ne’məti əldə edəcəksən, masanın üstünü boş görsən ehtiyatı əldən vermə.
 
 Meyvəsiz ağac - ümidsizlikdir.
 
@@ -2559,7 +2559,7 @@ Dirsəyimi yiyəsən!
 
 Didim-didim olasan!
 
-Dilin boğazaa çekilsin!
+Dilin boğazaa çəkilsin!
 
 Diri oluf dilənçi olasan!
 
@@ -3051,7 +3051,7 @@ Uşaqlı-böyüklü hamı bağlara, əkin sahələrinə yollanır, ağacların d
 
 Torpaq çərşənbəsi günü yeri murdarlamaq, bitkiləri qırmaq, suya, oda və torpağa tüpürmək günah sayılır. İmkansızlara əl tutmamaq, yardım gözləyəni sevindirməmək torpaq ruhunu narazı salmaq deməkdi. Həmin gün qan tökülsə, elin başı il boyu bəlalar çəkər, - deyərlər.
 
-Adamlar yığışıb küçə-meydanları, həyətləri zir-zibildən təmizləyər, ağacları budayar, quru otu, otən payızdan qalma xəzəli bir yerə yığar, qaş qaralanadək toplanan çör-çöpü, çırpını meydanlarda qalayarlar.
+Adamlar yığışıb küçə-meydanları, həyətləri zir-zibildən təmizləyər, ağacları budayar, quru otu, ötən payızdan qalma xəzəli bir yerə yığar, qaş qaralanadək toplanan çör-çöpü, çırpını meydanlarda qalayarlar.
 
 Bundan sonra başlanan şənlik səhərədək davam edər.
 
@@ -3644,7 +3644,7 @@ Gözüm, ay qız!
 
 # Toylarda oxunan mahnılar
 
-Üca dağlar başında
+Uca dağlar başında
 Topa-topa qar idim,
 Qar olsam da, var idim,
 Uca dağlar başında.
@@ -4355,7 +4355,7 @@ Günlərin bir günü kişi biçinə gedir. Fürsətdən istifadə edən arvad e
 
 1-ci səfər
 
-Bir gün Hacı Feyzi oğlu İlyas Tiflisə alverə gedir. Bunu xəbərdar edirlər ki, orada fırıldaqçı çoxdur, çalışsın aldanmasın. Hacı Feyzi oğlu bir mahudçu dükanına girir ki, özünə çuxa tikdirmək üçün firən… mahudu alsın. Dükançı ona sevdiyi qarağac qabığı kimi gözəl gül kasası rəngində bir top açır. Hacı Feyzi oğlunun ağlı çaşır və qiymətini soruşur. Dükançı deyir ki, on bir manatdır. Hacı fikirləşdi ki, kişi onu aldadıb bahasına verir, birə-yüz qiymət deyir. Hacı özünü toplayıb diyir:
+Bir gün Hacı Feyzi oğlu İlyas Tiflisə alverə gedir. Bunu xəbərdar edirlər ki, orada fırıldaqçı çoxdur, çalışsın aldanmasın. Hacı Feyzi oğlu bir mahudçu dükanına girir ki, özünə çuxa tikdirmək üçün firəng mahudu alsın. Dükançı ona sevdiyi qarağac qabığı kimi gözəl gül kasası rəngində bir top açır. Hacı Feyzi oğlunun ağlı çaşır və qiymətini soruşur. Dükançı deyir ki, on bir manatdır. Hacı fikirləşdi ki, kişi onu aldadıb bahasına verir, birə-yüz qiymət deyir. Hacı özünü toplayıb diyir:
 
 – Bunun ərşinini üç abbasıya verərsənmi?
 
@@ -4473,7 +4473,7 @@ Mirzə Abdulcabbar pinəçilik edirmiş. Bir dəhnəli gəlib onu sözə tutur k
 
 Ayağa durub gedəndə deyir:
 
-– Şirin dilo yiyim, ay Mirzə. Naqqallıx elədim, başo ağrıtdım. Ölümitim dünyasıdı. Bizi halal elə. Daa gedirəm.
+– Şirin dilo yiyim, ay Mirzə. Naqqallıx elədim, başo ağrıtdım. Ölüm-itim dünyasıdı. Bizi halal elə. Daa gedirəm.
 
 Mirzə də ayağa durur. Başlayır bazar aşağı qaçıb çığırmağa:
 
@@ -4790,7 +4790,7 @@ At satan qəzəblə:
 
 # Səən atın bir abbası tapıf?
 
-Maşaq İsfəndiyar daşqaya bir gözü kor olan at qoşur. Daşqaçı dostu ona baxıb deyir:
+Maşaq İsfəndiyar daş-qaya bir gözü kor olan at qoşur. Daşqaçı dostu ona baxıb deyir:
 
 – Diyəsən atın bi gözü yoxdu?
 
@@ -5086,7 +5086,7 @@ Layısqılı ilk dəfə şəhərə gəlir. Bərk acır. Eşitmişdi ki, yeməkxa
 
 Oğlan cavab verir ki, kakao.
 
-Kişi belə xorək adı eşitməmişdi. Elə bilir şəhərlilərin dili belədi. Növbə ona çatanda deyir:
+Kişi belə xörək adı eşitməmişdi. Elə bilir şəhərlilərin dili belədi. Növbə ona çatanda deyir:
 
 – Bala, maa da xəngəlao ver.
 
@@ -5440,7 +5440,7 @@ Böyük Vətən müharibəsinin qızğın vaxtlarında ön cəbhəyə göndəril
 
 – Ədə, köpəkoğu Hitler, habı qədər şeyi hardan tapıtdı?
 
-– Ə, eloğlu, bu top-tüfən… Hitlerinki döcül, bizimkidi.
+– Ə, eloğlu, bu top-tüfəng Hitlerinki döcül, bizimkidi.
 
 – Ədə, hayındı kimin olur-olsun, buna can dözər? Qaqaş, mən götürüldüm.
 
@@ -6054,7 +6054,7 @@ Bə’zilərini pıqqıldamaq tutdusa da, heş kəs cınqırığını çıxartma
 
 # Dələduz və balaca oğlan
 
-Bir gün Oğuzun Şəkiyə yaxın kəndlərindən birində yaşayan dələduzun biri kəndlilərdən ucuz qiymətə toyuq-cücə alıb eşşəyin üstünə yukləyib və baha qiymətə satmaq üçün Şəkiyə tərəf yan alır. Yayın istisində uzun-uzadı yol gedəndən sonra şəhərin ayağına çatır və bir ağacın altında oynayan bir uşağı yanına çağırıb soruşur:
+Bir gün Oğuzun Şəkiyə yaxın kəndlərindən birində yaşayan dələduzun biri kəndlilərdən ucuz qiymətə toyuq-cücə alıb eşşəyin üstünə yükləyib və baha qiymətə satmaq üçün Şəkiyə tərəf yan alır. Yayın istisində uzun-uzadı yol gedəndən sonra şəhərin ayağına çatır və bir ağacın altında oynayan bir uşağı yanına çağırıb soruşur:
 
 – Bala, bazar burdan çox uzaxdı?
 
@@ -6228,7 +6228,7 @@ Müdir başını qaldırıb çəp gözlərilə qəbula gələni ötəri süzüb 
 
 # Dörd mərdümazar
 
-Daşbaşla dolanan dörd dost və sirdaş yeyib içməyə toplaşmışdılar. Onlar növbə ilə sağlıq söyləyir, bir-birini bolluca tə’rifləyirdilər.
+Daş-başla dolanan dörd dost və sirdaş yeyib içməyə toplaşmışdılar. Onlar növbə ilə sağlıq söyləyir, bir-birini bolluca tə’rifləyirdilər.
 
 Növbə dumba Səfərə çatanda deyir:
 
@@ -6504,7 +6504,7 @@ Kənardan baxan İlməddin adlı birisi deyir:
 
 # Başabəla şair
 
-Cavan şəkililərdən biri şair olmaq fikrinə düşür. İlk cızmaqarasını çayxanada müdrik ağsaqqalara oxuyur. Onlar şe’rə səbrlə qulaq asdıqdan sonra gülməkdən özlərini zorla saxlayırlar. Qocalardan biri soruşur: – “Ay oğul, bu şe’ri evdə öz valideynlərinə oxumusanmı?” Gənc oğlan kədərlə cavab verir: “Dədəm ölütdü”. Soruşurlar: “Bəs anan varmı?” Oğlan başı ilə “hə,” cavabını verir.
+Cavan şəkililərdən biri şair olmaq fikrinə düşür. İlk cızma-qarasını çayxanada müdrik ağsaqqalara oxuyur. Onlar şe’rə səbrlə qulaq asdıqdan sonra gülməkdən özlərini zorla saxlayırlar. Qocalardan biri soruşur: – “Ay oğul, bu şe’ri evdə öz valideynlərinə oxumusanmı?” Gənc oğlan kədərlə cavab verir: “Dədəm ölütdü”. Soruşurlar: “Bəs anan varmı?” Oğlan başı ilə “hə,” cavabını verir.
 
 – Bu şe’ri ciyaa oxuyubsanmı?
 
@@ -6634,7 +6634,7 @@ Gəlmə öz heyrətini gizlədə bilməyib, bir də soruşur:
 
 # Sən fit çaldın
 
-Birisi öz evini bütün dəm-dəz…ahı ilə təmir etdirir. İki otağının ikisini də, divarları, tavanı gözaçan naxışlarla bəzətdirir.
+Birisi öz evini bütün dəm-dəzgahı ilə təmir etdirir. İki otağının ikisini də, divarları, tavanı gözaçan naxışlarla bəzətdirir.
 
 Bir gün dostlarından biri onlara qonaq gələrək otaqlarına heyranlıqla tamaşa edir. Hər otaqda bir çarpayı qoyulması onu daha çox maraqlandırır. Qonaq söhbətararası soruşur:
 
@@ -6714,7 +6714,7 @@ Cavab alır:
 
 # Badımcan dolması
 
-Bir gün şəkili işlədiyi yerdən evə tən…nəfəs gəlib deyir:
+Bir gün şəkili işlədiyi yerdən evə təngnəfəs gəlib deyir:
 
 – Ay arvad, öydə nə var, gətir bura, acmışam.
 
@@ -6764,7 +6764,7 @@ Birinci şəkili halını pozmadan cavab verir:
 
 # Arı pətəyinin Moskva səyahəti
 
-Arıçılıqla məşğul olan bir şəkilini Moskvaya sərgiyə də’vət edirlər. O, iş təcrubəsini nümayiş etdirmək üçün özü ilə bir arı pətəyi də aparır. Moskva vağzalında pətəyi vaqondan düşürən kimi, ətrafına çoxlu adam toplaşır, hərə bir tərəfdən xahiş edir ki, pətəyin nə olduğunu izah etsin. Şəkili ciddi görkəm alaraq tərini silə-silə belə izahat verir: - hayındı bilirsoz habı nədi? Balşoy yeşih, malenkiy deşiyh, arı burdan vız...z... eliyif içəri girir, vız...z eliyif çölə çıxır...
+Arıçılıqla məşğul olan bir şəkilini Moskvaya sərgiyə də’vət edirlər. O, iş təcrübəsini nümayiş etdirmək üçün özü ilə bir arı pətəyi də aparır. Moskva vağzalında pətəyi vaqondan düşürən kimi, ətrafına çoxlu adam toplaşır, hərə bir tərəfdən xahiş edir ki, pətəyin nə olduğunu izah etsin. Şəkili ciddi görkəm alaraq tərini silə-silə belə izahat verir: - hayındı bilirsoz habı nədi? Balşoy yeşih, malenkiy deşiyh, arı burdan vız...z... eliyif içəri girir, vız...z eliyif çölə çıxır...
 
 @@ 133
 
@@ -6966,7 +6966,7 @@ Dəhnəli qızın sözünə cavab tapa bilməyib ondan uzaqlaşır.
 
 # Yeznə də onnan dimaxdı
 
-Kasıb bir Dəhnəli olur. Onun da bir yetişmiş qızı olur. Yerbə-yerdən elçilər gəlir, ata bütün elçiləri əliboş qaytarır.
+Kasıb bir Dəhnəli olur. Onun da bir yetişmiş qızı olur. Yerbəyerdən elçilər gəlir, ata bütün elçiləri əliboş qaytarır.
 
 Bir gün gecədən xeyli keçmiş qızın yuxuladığını zənn eliyən anası deyir:
 
@@ -7164,7 +7164,7 @@ Nuru heç halını pozmadan şaqqanaq çəkərək deyir:
 
 Dərəcənnətli Cavad kişinin (Allah ona rəhmət eləsin) ikinci arvadı da ölür və ona Şəkidən Əzizə adlı (Allah ona da rəhmət eləsin) bir arvad alırlar.
 
-Ata evində qoyun-quzu, mal-qara görməyən Əzizə arvad üçün qaraqoyunlu kəndində əvvəllər çox çətin olur. Evi ona tapşırıb hərə bir işin dalınca gedir, bir də axşam evə yığışırlar. Qoyun-quzunu tanımayan Əzizə arvad hamıdan tez sürünün qabağına çıxır. Sayhesabı qoyundan qoyun, quzudan quzu ayırıb tövləyə doldurur. Bir azdan qonşular gəlib öz qoyun-quzularını seçib aparır və bunu görən Əzizə arvad:
+Ata evində qoyun-quzu, mal-qara görməyən Əzizə arvad üçün qaraqoyunlu kəndində əvvəllər çox çətin olur. Evi ona tapşırıb hərə bir işin dalınca gedir, bir də axşam evə yığışırlar. Qoyun-quzunu tanımayan Əzizə arvad hamıdan tez sürünün qabağına çıxır. Say-hesabı qoyundan qoyun, quzudan quzu ayırıb tövləyə doldurur. Bir azdan qonşular gəlib öz qoyun-quzularını seçib aparır və bunu görən Əzizə arvad:
 
 – Ağzınıza əppək doldurum (o rəhmətlik həmişə belə qarğış edərdi), ay Minurə, ay Hənifə, bir təhər sayımı bitirmişdim. Siz də gəlib olubqalanı apardız. Axşam mən Söyün oğluna nə cavab verəcəyəm:- deyir.
 
@@ -7254,7 +7254,7 @@ Dəlləyin sözləri Molla Cumanı tutur. Dəlləyin korş ülgüclə baş qırx
 
 Gələn cümə günü Molla Cümə şəhərə gəlib dəllək Salamın dükanının qarşısındakı çayçıda sazı çıxardıb çalır və oxuyur:
 
-– Ay su gəldi din… işdədi,
+– Ay su gəldi ding işdədi,
 Bu suyun başı Kişdədi.
 Xəbər alın görək niyə
 Bu Salam məni dişdədi.
@@ -7300,7 +7300,7 @@ Hüzr yerində idik. Buraya Ağdaşdan Göyüş adlı bir zay gəlmişdi. Yusif 
 
 # Hətəm müəllim öy tikir
 
-Hətəm müəllimin öy tikmək qabiliyyəti də var. Bir gün o, qaçqınlar üçün öy tikir. Sement olmadığından əhən… ilə öyü tikir. Qaçqının biri gəlib deyir sement əvvəl bərk olur sonra boşalır, əhən… isə əvvəl boş olur, sonra bərkiyir. İndi bu binanın divarları bərkiyincə uçsa kimə şikayət edək. Hətəm dedi:
+Hətəm müəllimin öy tikmək qabiliyyəti də var. Bir gün o, qaçqınlar üçün öy tikir. Sement olmadığından əhəng ilə öyü tikir. Qaçqının biri gəlib deyir sement əvvəl bərk olur sonra boşalır, əhəng isə əvvəl boş olur, sonra bərkiyir. İndi bu binanın divarları bərkiyincə uçsa kimə şikayət edək. Hətəm dedi:
 
 @@ 140
 
@@ -7348,7 +7348,7 @@ Anam da ağız-burnunun lil və xırda qumunu tüpürə-tüpürə deyir:
 
 # Hayla, Hasan, hayla
 
-Müharibədən sonrakı illərdə Hasan kişi oğlu Məhəmmədlə Yevlax rayonunun Tanrıqulular kəndinə yaxın qohumu Qoçunun yanına gedir. Onun baş çoban olduğu fermada işləyirlər. Qoçu qoyunçuluğun dilini çox gözəl bilən adam olub. Xüsusilik vaxtı o uzun müddət Şəkinin qaraqoyunlu kəndlərində öz xalası oğlanları Hasan, Hacıbaba, İbrahimxəlillə birlikdə qoyuna gediblər. Əllinci il iş elə gətirib ki, indi də xalaoğlanları ona pənah gətiriblər.
+Müharibədən sonrakı illərdə Hasan kişi oğlu Məhəmmədlə Yevlax rayonunun Tanrıqulular kəndinə yaxın qohumu Qoçunun yanına gedir. Onun baş çoban olduğu fermada işləyirlər. Qoçu qoyunçuluğun dilini çox gözəl bilən adam olub. Xüsusilik vaxtı o uzun müddət Şəkinin qaraqoyunlu kəndlərində öz xalası oğlanları Hasan, Hacıbaba, İbrahimxəlillə birlikdə qoyuna gediblər. Əllinci il iş elə gətirib ki, indi də xala-oğlanları ona pənah gətiriblər.
 
 Odur ki, Qoçu elə etməyə çalışırdı ki, xalaoğluna az-çox bir köməyi dəysin. Onları ata-oğul öz yatağına aparır. Həmin ilin yayında Hasan kişi birinci dəfə olaraq Kəlbəcər yaylaqlarına getməli olur və arvadı “Tamam xanımı”da özü ilə aparır. (Hasan baba bir qayda olaraq arvadına “a Tamam xanım” deyə müraciət edirdi)
 
@@ -7410,7 +7410,7 @@ Onnan sonra daha mən çay qırağında qoyunu haylamadım.
 
 # Üstünü vurma, altı xarafdı
 
-Müharibədən sonrakı illərdə başqaları kimi qaraqoyunluların da güzəranı ağır imiş. Onlar da birini tapanda beşini tapmırmış. Dərəcənnətli Dəkəm Orucun ala-babat bir uzun paltosu varmış. Alt paltarları köhnəkürüş olduğundan yazıq kişi çox vaxt onu əynindən çıxarmırmış. Yazın isti vaxtı bir toy məclisində o, nabələd bir adamla üzbəüz oturubmuş. Tez-tez əlinin dalı ilə boyun-boğazının tərini silən kişi qarşısındakının tez-tez xəlvəti ona baxdığını görüb daha da pörtür. Onun bu vəziyyətini görən qonaq heç cür davam gətirə bilmir və axırda deyir:
+Müharibədən sonrakı illərdə başqaları kimi qaraqoyunluların da güzəranı ağır imiş. Onlar da birini tapanda beşini tapmırmış. Dərəcənnətli Dəkəm Orucun ala-babat bir uzun paltosu varmış. Alt paltarları köhnə-kürüş olduğundan yazıq kişi çox vaxt onu əynindən çıxarmırmış. Yazın isti vaxtı bir toy məclisində o, nabələd bir adamla üzbəüz oturubmuş. Tez-tez əlinin dalı ilə boyun-boğazının tərini silən kişi qarşısındakının tez-tez xəlvəti ona baxdığını görüb daha da pörtür. Onun bu vəziyyətini görən qonaq heç cür davam gətirə bilmir və axırda deyir:
 
 – Ay dayı, bağışla məni, sən allah, bu nə zulumdu sən çəkirsən, günün bu carhacırında. O nə paltodu, sən çıxarmırsan əynindən. Suya döndün axı. Vallah, sizin yerinizə mən darıxıram.
 
@@ -7444,11 +7444,11 @@ Bi gün Ceyran oğlu Bakiyə geyirmiş. Gözü yolgöstərənə sataşır, qaç�
 
 # İçməli çay sərrafı
 
-Çayxanaya gələn müştərilərdən biri çox vaxt çayçının verdiyi çaya iradlar tutarmış. Bir dəfə çay içəndə həmin müştəri deyir ki, çayda arpa tamı var. Mübahisə düşür. Çayçı və mübahisəyə toplaşanlar müştəri ilə birlikdə çaynikə, su səhən…lərinə baxırlar. Heç bir şey tapılmır. Nəhayət, qaynayan samovarı boşaldıb, dibindən bir dənə arpa tapırlar.
+Çayxanaya gələn müştərilərdən biri çox vaxt çayçının verdiyi çaya iradlar tutarmış. Bir dəfə çay içəndə həmin müştəri deyir ki, çayda arpa tamı var. Mübahisə düşür. Çayçı və mübahisəyə toplaşanlar müştəri ilə birlikdə çaynikə, su səhənglərinə baxırlar. Heç bir şey tapılmır. Nəhayət, qaynayan samovarı boşaldıb, dibindən bir dənə arpa tapırlar.
 
 Həmin müştəri növbəti gəlişi zamanı çay içərkən, çaydan qoz qərzəyi tamı gəldiyini söyləyir. Axtarıb görürlər ki, çayçı suyu başqa bulaqdan gətirmiş, bu bulağın suyu isə bir qoz kökünün üstündən keçirmiş. Çayxanadakılar bu müştərinin həqiqətən çay tanımasının bir daha şahidi olurlar.
 
-Bu hadisələrə tamaşa edən bir nəfər də özünü çay tanıyan kimi qələmə vermək istəyir. O, “çay dəmdən düşüb”, “çayı qaynatmısan” və s. iradları ilə çayçının başını dən… eləmişdi. Çayçı bu müştərinin iradlarının tam əsassız olduğunu bilir, lakin dözürdü.
+Bu hadisələrə tamaşa edən bir nəfər də özünü çay tanıyan kimi qələmə vermək istəyir. O, “çay dəmdən düşüb”, “çayı qaynatmısan” və s. iradları ilə çayçının başını dəng eləmişdi. Çayçı bu müştərinin iradlarının tam əsassız olduğunu bilir, lakin dözürdü.
 
 Keçmişdə orucluq ayında yeməkxanalar və çayxanalar bağlanardı. Adəti üzrə bir səhər həmin çayçı çayxananı açır, samovarı qaynadır, çay dəmləyir. Çayxanaya hələ müştəri gəlməmiş çayçı xəbər tutur ki, bu gün orucluğun birinci günüdür. Ona görə də çayxananı bağlayaraq evinə qayıdır.
 
@@ -7514,7 +7514,7 @@ Bunu görən pristavı od götürür və and içir ki, əgər him-cim ilə bir-b
 
 Məcburiyyət qarşısında sonradan içəri daxil olan şəkili:
 
-– Cənab pristav, mən içəri girəndə yoldaşım göz vurub onu demək istəyirdi ki, pristavın qəşən… bığları var.
+– Cənab pristav, mən içəri girəndə yoldaşım göz vurub onu demək istəyirdi ki, pristavın qəşəng bığları var.
 
 Mən də təsdiq edib dedim ki, yaxşı çiban deşmək olar /ucları çox şiş olduğundan/
 
@@ -7584,7 +7584,7 @@ Rəcəb dayı Kərimə pürrəngi çay verir.
 
 – Rəcəb dayı, daha nə hörmət eyləyə bilərsən?
 
-Bu dəfə Rəcəb dayı iki rən… çay verir.
+Bu dəfə Rəcəb dayı iki rəng çay verir.
 
 – Daha nə hörmət eyləyə bilərsən?
 

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(02)iraq-turkmen_folkloru(2).pdf#page=245
 status: DRAFT
 ---
-Son vaxtlar arvadı Mollaya heç baxmırdı. Molla düşünübdaşındı. Mahnı deyə – deyə evə gəldi:
+Son vaxtlar arvadı Mollaya heç baxmırdı. Molla düşünüb-daşındı. Mahnı deyə – deyə evə gəldi:
 
 Kişi dövlətdən düşsün.
 

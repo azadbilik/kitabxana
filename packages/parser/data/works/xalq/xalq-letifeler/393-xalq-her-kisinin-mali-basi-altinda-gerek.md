@@ -36,4 +36,4 @@ Molla:
 
 Molla:
 
-– Evladlarım, bilin, agah olun, hər kəşin malı başı altında gərək.
+– Evladlarım, bilin, agah olun, hər kəsin malı başı altında gərək.

@@ -123,7 +123,7 @@ Gülandam başlayır ağlamağa. Deyir:
 
 Tacir buraya nifaq toxumu səpib çıxır, indi qalır Sadığı yoldan eyləyib qızdan ayırmaq. Yol boyu götür-qoy edir, neynəsin? Birdən yadına bir şey düşür: Sadıq ona demişdi ki, qız mənimlə kəmlə kəsmədi. Elə utancaqdı ki, bir söz ağzınnan qopara bilmədim. Tacir sanki qiymətli mal tapmışdı. Vəli, qızın dilindən bir söz çıxarmaması abır-həya nişanəsi deyilmiş... Kişi böyük sevinclə evə çatır. Atdan yerə enməmiş başlayır qardaşı oğlunu danlamağa:
 
-– Ə, sən nə qammaz uşaqsan. Meşədə dilsiz-ağızsız caqqala rast düşürsən, ağlını oğurladıb Məcnuna dönürsən. Nə yaxşı ki, məni ora göndərdin. Bil və agah ol, sənin Leylinin dilini uşaqlıqdan yerli-dibli kəsiblər, laldı. Ona görə meşədən kənara çıxmır.
+– Ə, sən nə qammaz uşaqsan. Meşədə dilsiz-ağızsız çaqqala rast düşürsən, ağlını oğurladıb Məcnuna dönürsən. Nə yaxşı ki, məni ora göndərdin. Bil və agah ol, sənin Leylinin dilini uşaqlıqdan yerli-dibli kəsiblər, laldı. Ona görə meşədən kənara çıxmır.
 
 Sadığın əvvəl inanmağı gəlmir, sonra yadına salanda ki, gün ərzində Güləndamın dilinnən bir kəlmə söz qopara bilmədi, əmisinin söylədikləri ağlına batır.
 

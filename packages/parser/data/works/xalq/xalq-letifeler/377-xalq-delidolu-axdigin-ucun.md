@@ -1,7 +1,7 @@
 ---
 slug: xalq-delidolu-axdigin-ucun
 sourceId: turuz-antologiya-iraq-t106
-titleAz: Dəlidolu axdığın üçün
+titleAz: Dəli-dolu axdığın üçün
 authorSlug: xalq
 collectionSlug: xalq-letifeler
 originalLang: AZ_LATIN
@@ -14,4 +14,4 @@ status: DRAFT
 ---
 Molla bir yaz günü yoldan keçirmiş. Hava sıcaq olduğundan fəna halda susmamış, ağzına ağac çalınmış su borusu görür. Ağacı çıxarınca üstü tamam ibinir.
 
-Ay səni – İştə belə dəlidolu axdığın üçün ağzına taxta soxmuşlar – deyir.
+Ay səni – İştə belə dəli-dolu axdığın üçün ağzına taxta soxmuşlar – deyir.

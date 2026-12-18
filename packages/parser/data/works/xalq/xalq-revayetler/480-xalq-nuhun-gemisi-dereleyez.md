@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(15)Dereleyez_Folkloru.pdf#page=7
 status: DRAFT
 ---
-Nuh peyğəmbər baxır görürkü dünyanın üzünü su alcəyehdi. Bir gəmi qayırtdırır böyüh. Gəmiyə hər heyvanatdan göturür, dişili-erkəkli. Bı zaman şeytan da gəmiyə minir.
+Nuh peyğəmbər baxır görürkü dünyanın üzünü su alcəyehdi. Bir gəmi qayırtdırır böyüh. Gəmiyə hər heyvanatdan götürür, dişili-erkəkli. Bı zaman şeytan da gəmiyə minir.
 
 Bir neçə vaxtdan sorğa Nuh peyğəmbər Ağ quzğunu göndərdi ki, get gör su çəkilib yoxsa-yox. Ağ quzğun yenir yerə gördükü insan-heyvan cəsətləri yerdədi. Quzğun cəsətdəri yemağa başdayır.
 

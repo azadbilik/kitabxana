@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=132
 status: DRAFT
 ---
-Birisi öz evini bütün dəm-dəz…ahı ilə təmir etdirir. İki otağının ikisini də, divarları, tavanı gözaçan naxışlarla bəzətdirir.
+Birisi öz evini bütün dəm-dəzgahı ilə təmir etdirir. İki otağının ikisini də, divarları, tavanı gözaçan naxışlarla bəzətdirir.
 
 Bir gün dostlarından biri onlara qonaq gələrək otaqlarına heyranlıqla tamaşa edir. Hər otaqda bir çarpayı qoyulması onu daha çox maraqlandırır. Qonaq söhbətararası soruşur:
 

@@ -24,6 +24,6 @@ Kəndin elə yığnağı olmaz ki, orada Lotu İbrahimin, Hacıqaranın baməzə
 
 Nə isə, Arıxlının söz-söhbəti söylənməklə qurtaran deyil.
 
-Aran Arıxlısı Başkeçiddəki yaylaq yurdu ilə əkizdir. Bu yaylaqlara çıxanda məğrur qartallar uçuşundan, qoyun-quzu mələrtisindən, at kişnərtisindən doymaq olmur. Tanrı bu yerlərə gözəl bir şey də bəxş edib. Dişdonduran bulaqlar, Sona bulağı, Gur bulaq, Sayalı bulağı, Damcı bulaq, Şorşor bulaq, Koxalı bulağı, Qırxgöz bulaq, Qırmızı bulaq. Hər biri bir əfsanə, bir həqiqət. Hərgah Arıxlı yaylaqlarına çıxsan, bulaqların dişdonduran suyundan içsən, ürəkcoşduran həzin şırıltısına qulaq assan, elə bilərsən ki, cənnətdəsən. Hər dəyənin qabağından keçəndə sac çörəyinin, motal pendirinin, bir də çoban bozartmasının iyini çəksən, elə bilərsən ki, cənnətdəsən.
+Aran Arıxlısı Başkeçiddəki yaylaq yurdu ilə əkizdir. Bu yaylaqlara çıxanda məğrur qartallar uçuşundan, qoyun-quzu mələrtisindən, at kişnərtisindən doymaq olmur. Tanrı bu yerlərə gözəl bir şey də bəxş edib. Dişdonduran bulaqlar, Sona bulağı, Gur bulaq, Sayalı bulağı, Damcı bulaq, Şor-şor bulaq, Koxalı bulağı, Qırxgöz bulaq, Qırmızı bulaq. Hər biri bir əfsanə, bir həqiqət. Hərgah Arıxlı yaylaqlarına çıxsan, bulaqların dişdonduran suyundan içsən, ürəkcoşduran həzin şırıltısına qulaq assan, elə bilərsən ki, cənnətdəsən. Hər dəyənin qabağından keçəndə sac çörəyinin, motal pendirinin, bir də çoban bozartmasının iyini çəksən, elə bilərsən ki, cənnətdəsən.
 
 Yaxşısı budur, gəlin ağsaqqallarımızın, ağbirçəklərimizin söz yatırını birlikdə izləyək.

@@ -22,7 +22,7 @@ Vaxt tamam olanda oğlan öylərinə qayıdası olur. Əmisi qırx nəfərin hə
 
 – Get, oğul, get, südünə...
 
-Söz oğlanı tutur. Bir söz demiyif atdanır. Öyə çatanda atası görür ki, oğluna pıçax vursan qanı cıxmaz. Oğlan atdan enən kimi özünü öyə salıf üzüstə taxtın üstünə uzanır. Atası soruşur:
+Söz oğlanı tutur. Bir söz demiyif atdanır. Öyə çatanda atası görür ki, oğluna pıçax vursan qanı çıxmaz. Oğlan atdan enən kimi özünü öyə salıf üzüstə taxtın üstünə uzanır. Atası soruşur:
 
 – Oğul, səfərin nətəri keçdi, niyə qanın belə qaradı?
 

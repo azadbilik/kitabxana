@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Belə söyləyirlər ki, keçmişdə Rükəl kəndində Gülsənəm adında gözəl, göyçək bir qız varmış. Gülsənəmin gözəllikdə bircə eybi karlığı imiş. Deyirlər ki, uşaqlıqda qızılcaya tutulubmuş.
 
-Bir gün Gülsənəm baxdı ki, tay-tuşları ərə gedib, oğuluşaq yiyəsi olublar. Amma ona yaxın düşən də yoxdur. Bu dərd qızı yaman sıxdı. Dərd əlindən baş götürüb evdən çıxdı. Gəlib bir dağa çatdı. Çıxdı dağın başına. Öz-özünə dedi: “Belə yaşamaqdansa, ölmək daha əfzəldi”. Özünü elə dağdan atmaq istəyirdi ki, bir səs eşitdi:
+Bir gün Gülsənəm baxdı ki, tay-tuşları ərə gedib, oğul-uşaq yiyəsi olublar. Amma ona yaxın düşən də yoxdur. Bu dərd qızı yaman sıxdı. Dərd əlindən baş götürüb evdən çıxdı. Gəlib bir dağa çatdı. Çıxdı dağın başına. Öz-özünə dedi: “Belə yaşamaqdansa, ölmək daha əfzəldi”. Özünü elə dağdan atmaq istəyirdi ki, bir səs eşitdi:
 
 – Qızım, əl saxla!
 

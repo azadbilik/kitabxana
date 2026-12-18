@@ -22,7 +22,7 @@ Qarı:
 
 # Şamaxı
 
-Deyilənə görə, qədimdə Şam adlı olduqca ağıllı, igid, vətənpərvər bir oğlan varmış. Bütün kənd ona arxalanarmış. Hamıya əl tutar, əkinbiçinə kömək edərdi. Gənc olmasına baxmayaraq, obada hamının hörmətini qazanıbmış. Lakin onun düşmənləri də az deyilmiş. Onlar Şama paxıllıq edərmişlər. Bunlardan biri də Çuğul adlı biri idi.
+Deyilənə görə, qədimdə Şam adlı olduqca ağıllı, igid, vətənpərvər bir oğlan varmış. Bütün kənd ona arxalanarmış. Hamıya əl tutar, əkin-biçinə kömək edərdi. Gənc olmasına baxmayaraq, obada hamının hörmətini qazanıbmış. Lakin onun düşmənləri də az deyilmiş. Onlar Şama paxıllıq edərmişlər. Bunlardan biri də Çuğul adlı biri idi.
 
 Bir gün Şam Düz Yamacda yer şumlayırmış. Atını da otlamaq üçün yamaca buraxıbmış. O, kəlləri sulamaq üçün çaya tərəf enir. Bu vaxt o, atının kişnərtisini eşidir. Baxıb görür ki, Çuğul öz adamları ilə onun atını baltalayırlar. Şam tez özünü ora yetirir. Çuğulun adamlarının hamısını öldürür. Çuğul isə qaçıb gizlənir. Şam atının başını qucaqlayıb ağlayır.
 
@@ -68,7 +68,7 @@ Bir az vaxt keçəndən sonra Diri Baba yavaşca dillənir:
 
 Kişi payi-piyada Çarhan kəndinə gəlir. Camaat onu görəndə təəccüblənir. Çünki zəvvarların gəlməsinə hələ on-on iki gün qalırdı.
 
-Bu kişinin arvadı, qohumları nə qədər soruşurlarsa, kişi heç kimə heç nə demir. Kim nə soruşsa deyir ki, mən həccə getdim, Allahtəalanın köməyi ilə yoldaşlarımdan tez qayıtdım.
+Bu kişinin arvadı, qohumları nə qədər soruşurlarsa, kişi heç kimə heç nə demir. Kim nə soruşsa deyir ki, mən həccə getdim, Allah-təalanın köməyi ilə yoldaşlarımdan tez qayıtdım.
 
 Ən nəhayət, xəbər gəlir ki, zəvvarlar bu gün Şamaxıya gələcək. Başqaları ilə yanaşı bu kişinin də qardaşları ata minib Şamaxıya yollanırlar. Çarhanlıları da qarşılamağa kənddən çox adam gəlmişdi. Çarhanlı hacılar hamı ilə görüşdülər. Xəstə yoldaşlarının qardaşları ilə görüşəndə yavaşcadan dilləndilər:
 
@@ -112,7 +112,7 @@ Sən demə, Hacı Həsən günorta bütün qohum-əqrabanı başına yığıb de
 
 Bütün kainatın sahibi böyük yaradandır, Allah-təaladır. Şükürlər olsun onun böyüklüyünə. Məni Məkkədən vətənimə bir gündə gətirib çıxaran Allah-təalanın kəramət verdiyi Şeyx Məhəmməd olmuşdur. Camaat dağılıb getdi. İnanan inandı, inanmayan inanmadı.
 
-Amma səhəri gün məlum oldu ki, hacı öz arvadı ilə yatdığı yerdə dunyalarını dəyişiblər. Dünənki söhbətə inanlar, bu möcüzəyə ağladılar, inanmayanlarsa peşmançılıq keçirib Allahın böyüklüyünə şükürlər etdilər.
+Amma səhəri gün məlum oldu ki, hacı öz arvadı ilə yatdığı yerdə dünyalarını dəyişiblər. Dünənki söhbətə inanlar, bu möcüzəyə ağladılar, inanmayanlarsa peşmançılıq keçirib Allahın böyüklüyünə şükürlər etdilər.
 
 Düz altı yüz ildən artıqdır ki, Mərəzə (keçmiş Dəmdəməki) şəhərində Diri Babanın, Çarhan kəndində isə Hacı Həsənin qəbri insanlar tərəfindən ziyarət olunur.
 
@@ -782,7 +782,7 @@ Xan deyir:
 
 – Sən bilirsən ki, mənim sürüm də, naxırım da, hamısı o görünən dağın başındadır. Onların südü kəndə çox çətinliklə gətirilir. Ona görə də mən, istəyirəm ki, sən dağın başından ta kəndə qədər bir süd arxı çəkəsən. Bunun üçün sənə bir il möhlət verirəm.
 
-Çoban xana baş əyib çıxır. Evə gəlib külün…, bel və s. lazım olan alətləri götürüb dağa qalxır. Bir il gecə-gündüz dincəlmədən çalışır. Nəhayət, arxı çəkib qurtarır. Xanın yanına gəlib deyir:
+Çoban xana baş əyib çıxır. Evə gəlib külüng, bel və s. lazım olan alətləri götürüb dağa qalxır. Bir il gecə-gündüz dincəlmədən çalışır. Nəhayət, arxı çəkib qurtarır. Xanın yanına gəlib deyir:
 
 – Xan! Mən sənin şərtini yerinə yetirdim. Sən də öz vədinə əməl et. İstəklimi mənə ver.
 
@@ -1100,7 +1100,7 @@ O vaxtdan bəri Sumun karvandan ayrıldığı yeri - “Sumqayıt“, gölü - �
 
 # Cəngi meşəsi
 
-Bakı Şamaxı yolunun 57 km-liyində hündür bir dağ vardır. Dağın zirvəsində köhnə bir qalanın izləri qalmışdır. Xalq arasında buraya “Cəngi dağı“, “Cəngi qalası“ deyilir. Rəvayətlərə görə Cəngi qalasında yalnız cəngavər qadınlar yaşayırdılar. Bu qadınlar, kişi əsgərlər kimi hərbi libas geyər, saçlarını qısa saxlayar, toppuz atar, əmud qaldırar və məharətlə qılınc oynadardılar. Cəngi qalasını əhatə edən dağların zirvələrində müşahidə qübbələri yerləşirdi. Düşmən bu yerlərdə görünəndə kəşfiyyat qübbələrindən, gündüz tüstü, gecə isə məşəl vasitəsilə qalaya xəbər verilərdi. Cəngavər qadınlar yaraqlanaraq hərbi cən… musiqisi altında yadelli işğalçılara gözlənilməyən yerlərdən hücuma keçər və ağır zərbə vurardılar. Adətən bu vuruşmalarda cəngavər qadınlar zəfər çalardılar.
+Bakı Şamaxı yolunun 57 km-liyində hündür bir dağ vardır. Dağın zirvəsində köhnə bir qalanın izləri qalmışdır. Xalq arasında buraya “Cəngi dağı“, “Cəngi qalası“ deyilir. Rəvayətlərə görə Cəngi qalasında yalnız cəngavər qadınlar yaşayırdılar. Bu qadınlar, kişi əsgərlər kimi hərbi libas geyər, saçlarını qısa saxlayar, toppuz atar, əmud qaldırar və məharətlə qılınc oynadardılar. Cəngi qalasını əhatə edən dağların zirvələrində müşahidə qübbələri yerləşirdi. Düşmən bu yerlərdə görünəndə kəşfiyyat qübbələrindən, gündüz tüstü, gecə isə məşəl vasitəsilə qalaya xəbər verilərdi. Cəngavər qadınlar yaraqlanaraq hərbi cəng musiqisi altında yadelli işğalçılara gözlənilməyən yerlərdən hücuma keçər və ağır zərbə vurardılar. Adətən bu vuruşmalarda cəngavər qadınlar zəfər çalardılar.
 
 Deyilənlərə görə, qədim vətənimizin cəngavər qadınları qələbədən sonra adətən təntənəli məclis qurar, çalıb-oynayırmışlar. Belə məclislər cəngi qalasında yox, ondan xeyli aralı - Şamaxı dağlarının ətəyindəki meşələrdə qurularmış.
 
@@ -1911,9 +1911,9 @@ Aclıq səfa yaxşıdır,
 Gözlü Mustafa xandan,
 Kor Mustafa yaxşıdır.
 
-Xan neçə adamdan soruşdu, hamı sözü bir yerə qoyduğu üçün yalandan and içib onu inandırdı. Xan qəzəblənib əmr etdi ki, Allahini zindana salsınlar.
+Xan neçə adamdan soruşdu, hamı sözü bir yerə qoyduğu üçün yalandan and içib onu inandırdı. Xan qəzəblənib əmr etdi ki, Allahını zindana salsınlar.
 
-Fərraşlar heç şeydən xəbəri olmayan Allahini tutub zindana saldılar. Zindanda bir qoca kişi də var idi. O, bütün günü ah-zar edirdi. Şair onun dərdini soruşanda dedi:
+Fərraşlar heç şeydən xəbəri olmayan Allahını tutub zindana saldılar. Zindanda bir qoca kişi də var idi. O, bütün günü ah-zar edirdi. Şair onun dərdini soruşanda dedi:
 
 – Ay qardaş, sənin dərdin mənimkinin yanında heç nədir. Mənim dərdim uzundur. Mən çobanam. Ağamirzə ağanın qoyununa gedirdim. Bir gün bikefləyib evdə qalmışdım. Sabahı gün qoyuna gələndə gördüm ki, qonşu çobanlar xamımı basdırıb, eşşəyimi minib, itimi də öldürüblər. Cin vurdu beynimə. Onlardan düz üç nəfərini öldürdüm. İndi fikir eləyirəm ki, görəsən mənsiz o qoyunlar necə otlayır, quzuları kim tanıyır, xamı basdıran olurmu?
 
@@ -1978,7 +1978,7 @@ Bunu deyib, qalanın qapılarını açdırıb təslim olur.
 
 Bu xəbər Şirvan şahına yetişəndə o çox fikrə getdi. Vəzir-vəkilini yığıb məsləhətləşdi, hərə bir söz dedi. Axırda bir qoca vəzir var idi, o dedi:
 
-– Şah sağ olsun, xəzinədə bir boyda, bir çəkidə üç qızıl uşaq heykəli var. Amma hərəsinin qiyməti ayrı-ayrıdır. Gəl onları İsgəndərə göndərək. Əgər onların qiymətini dürüst müəyyənləşdirsələr - bacxəracı verək, yox, eləyə bilməsələr, onda sovuşub keçib-getsinlər.
+– Şah sağ olsun, xəzinədə bir boyda, bir çəkidə üç qızıl uşaq heykəli var. Amma hərəsinin qiyməti ayrı-ayrıdır. Gəl onları İsgəndərə göndərək. Əgər onların qiymətini dürüst müəyyənləşdirsələr - bac-xəracı verək, yox, eləyə bilməsələr, onda sovuşub keçib-getsinlər.
 
 Şah belə də etdi. Üç qızıl heykəli İsgəndərə göndərdi.
 
@@ -1986,7 +1986,7 @@ Bu xəbər Şirvan şahına yetişəndə o çox fikrə getdi. Vəzir-vəkilini y
 
 – Bunların üçü də xalis qızıldır. Nə çəkisində, nə də ölçüsündə, nə də zahiri görkəmində heç bir fərq yoxdur, üçü də eynidir.
 
-O vaxt İsgəndər Ərəstunu çağırdı və məsələni ona bildirdi. Ərəstun heykəlləri qabağına qoyub çox diqqətlə onları ovur-çövur eləyəndə gördü ki, üçün də qulağında güclə görünən xırdaca deşik var. Onda Ərəstun bir nazik məftil götürüb, heykəlin birinin qülağına soxdu, məftil heykəlin ağzından çıxdı. Həmin məftili ikinci heykəlin qulağına soxanda onun o biri qulağından çıxdı. Ərəstun məftili üçüncü heykəlin qulağına soxdu, lakin məftil heç yana çıxmayıb orda qaldı.
+O vaxt İsgəndər Ərəstunu çağırdı və məsələni ona bildirdi. Ərəstun heykəlləri qabağına qoyub çox diqqətlə onları ovur-çövur eləyəndə gördü ki, üçün də qulağında güclə görünən xırdaca deşik var. Onda Ərəstun bir nazik məftil götürüb, heykəlin birinin qulağına soxdu, məftil heykəlin ağzından çıxdı. Həmin məftili ikinci heykəlin qulağına soxanda onun o biri qulağından çıxdı. Ərəstun məftili üçüncü heykəlin qulağına soxdu, lakin məftil heç yana çıxmayıb orda qaldı.
 
 Ərəstun dedi:
 
@@ -2214,7 +2214,7 @@ O vaxtdan bəri həmin qalaya “Qanlı qala“ deyirlər.
 
 # Cavanşir
 
-Cavanşir öz qoşunu ilə Şamaxıya gəlirdi. Qoşun Küdrü düzünü keçib dağa qablandılar. Birdən elə bir nəhən… dərəyə düşdülər ki, heç yana çıxa bilmədilər. Hər tərəf sıldırımlı qayalıq idi; nəinki atlı, heç piyada da dırmana bilmirdi. İki gün burda qaldılar. Cavanşir baxıb gördü ki, vəziyyət ağırdır, əgər tezliklə tədbir görülməsə qoşun məhv olacaq. Çox fikir elədi, axırı bu qərara gəldi ki, qayanı yarıb qoşunun çıxması üçün yol açılsın, lakin qoşun əhlində külün…, tişə və qeyri alətlər yox idi. Çarə bir qılınca qalırdı.
+Cavanşir öz qoşunu ilə Şamaxıya gəlirdi. Qoşun Küdrü düzünü keçib dağa qablandılar. Birdən elə bir nəhəng dərəyə düşdülər ki, heç yana çıxa bilmədilər. Hər tərəf sıldırımlı qayalıq idi; nəinki atlı, heç piyada da dırmana bilmirdi. İki gün burda qaldılar. Cavanşir baxıb gördü ki, vəziyyət ağırdır, əgər tezliklə tədbir görülməsə qoşun məhv olacaq. Çox fikir elədi, axırı bu qərara gəldi ki, qayanı yarıb qoşunun çıxması üçün yol açılsın, lakin qoşun əhlində külüng, tişə və qeyri alətlər yox idi. Çarə bir qılınca qalırdı.
 
 @@ 068
 
@@ -2981,7 +2981,7 @@ Bu mahalda tək istəyir,
 Gəlin beş tuman istəyir,
 Şaldan, kimxadan istəyir.
 Gəlin bir irpək istəyir,
-Tək güllü, xoşrən… istəyir.
+Tək güllü, xoşrəng istəyir.
 Gəlin bir başmaq istəyir,
 Tirmədən yaşmaq istəyir.
 Gəlin arxalıq istəyir,
@@ -3227,7 +3227,7 @@ Məməsi bal qoyunu.
 Qadan-balan olmasın,
 Artıb, çoxal, qoyun.
 
-Nənəm, ay qəşən… qoyun,
+Nənəm, ay qəşəng qoyun,
 Yunu bir döşək qoyun.
 Dağdan evə dönəndə,
 Gətirir köşək qoyun.
@@ -3294,7 +3294,7 @@ Kefi çağdır çobanın,
 Qoyunları tərxandır,
 Üzü ağdır çobanın.
 
-Nənəm, bozala qoyun,
+Nənəm, boz-ala qoyun,
 Cumar kazala qoyun.
 Yeyən sənin ucundan,
 Gedə qız ala, qoyun.
@@ -3338,7 +3338,7 @@ Ana əmcəyin dişlər,
 Yayı yaylaqda oynar
 Qışı aranda qışlar.
 
-Nənəm, bozala qoyun,
+Nənəm, boz-ala qoyun,
 Yolda sozala qoyun,
 Çoban sənin sayəndə
 Bəlkə qız ala, qoyun.
@@ -3802,12 +3802,12 @@ Boynuna sal, gəl.
 # Bəzənmisən
 
 Yenə tovuz kimisən,
-Nə qəşən… bəzənmisən,
+Nə qəşəng bəzənmisən,
 Geyinib ağ köynəyini,
 Örtüb al örpəyini,
 Laləsən, süsənmisən
-Nə qəşən… bəzənmisən,
-Ax, nə qəşən… bəzənmisən.
+Nə qəşəng bəzənmisən,
+Ax, nə qəşəng bəzənmisən.
 
 \* \* \*
 
@@ -4185,11 +4185,11 @@ Mahmud ağa deyir:
 
 \* \* \*
 
-Mahmud ağa musiqi ilə yatıb-durarmış, özü də bərk yatan imiş. Bir dəfə xahiş edir ki, mən yatanda əvvəlcə “Şüştər“, sonra da “Zən… şotor“ çalarsız. Sazəndələr çalmağa başlayır və sonra hiss dirlər ki, Mahmud ağa yatıb və “Şüştər“dən “Şura“, “Mahur“a və s. keçirlər.
+Mahmud ağa musiqi ilə yatıb-durarmış, özü də bərk yatan imiş. Bir dəfə xahiş edir ki, mən yatanda əvvəlcə “Şüştər“, sonra da “Zəng şotor“ çalarsız. Sazəndələr çalmağa başlayır və sonra hiss dirlər ki, Mahmud ağa yatıb və “Şüştər“dən “Şura“, “Mahur“a və s. keçirlər.
 
 Mahmud ağa yuxudan hövlank ayılıb deyir:
 
-– Adə, ay zalım uşağı, mən yatmışam ey, ölməmişəm axı, “Zən… şotor“ çətindi deyə, hər yerə əl atırsız, fikriniz nədir? Siz öləsüz, tabutda olsam, yenə razı olmaram ki, muğamata xələl qatasız. Evimi dağıdın, muğamatı yox.
+– Adə, ay zalım uşağı, mən yatmışam ey, ölməmişəm axı, “Zəng şotor“ çətindi deyə, hər yerə əl atırsız, fikriniz nədir? Siz öləsüz, tabutda olsam, yenə razı olmaram ki, muğamata xələl qatasız. Evimi dağıdın, muğamatı yox.
 
 \* \* \*
 

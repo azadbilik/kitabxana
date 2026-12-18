@@ -13,12 +13,12 @@ sourceNote: >-
 status: DRAFT
 ---
 Yenə tovuz kimisən,
-Nə qəşən… bəzənmisən,
+Nə qəşəng bəzənmisən,
 Geyinib ağ köynəyini,
 Örtüb al örpəyini,
 Laləsən, süsənmisən
-Nə qəşən… bəzənmisən,
-Ax, nə qəşən… bəzənmisən.
+Nə qəşəng bəzənmisən,
+Ax, nə qəşəng bəzənmisən.
 
 \* \* \*
 

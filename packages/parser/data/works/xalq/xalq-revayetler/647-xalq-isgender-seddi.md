@@ -50,7 +50,7 @@ Xaqan vəzirə qulaq asıb dedi:
 
 – Padşahına de ki, bir aydan sonra yenə gələcəm.
 
-Xaqan bunu deyib qoşununa işarə elədi ki, geri çəkilsin. Axır xəzərlər çıxıb getdilər. İsgəndər padşah xəzərlər gedən kimi əmr elədi ki, şəhər əhli çıxıb şəhərin yan-yörəsinə daşkəsəkdən bir sədd çəksinlər.
+Xaqan bunu deyib qoşununa işarə elədi ki, geri çəkilsin. Axır xəzərlər çıxıb getdilər. İsgəndər padşah xəzərlər gedən kimi əmr elədi ki, şəhər əhli çıxıb şəhərin yan-yörəsinə daş-kəsəkdən bir sədd çəksinlər.
 
 Dərbəndlilər böyükdən-kiçiyə gecəni gündüzə qatıb şəhərin yan-yörəsinə keçilməz bir sədd çəkdilər.
 

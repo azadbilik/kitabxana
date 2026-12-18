@@ -26,7 +26,7 @@ Kiçik Çillə deyir:
 
 Böyük Çillə deyir:
 
-– Bacarmassan…
+– Bacarmassang
 
 Qabağın yazdı,
 Ömrün azdı…

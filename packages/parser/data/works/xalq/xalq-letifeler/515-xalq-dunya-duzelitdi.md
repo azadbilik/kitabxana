@@ -16,7 +16,7 @@ Mirzə Abdulcabbar pinəçilik edirmiş. Bir dəhnəli gəlib onu sözə tutur k
 
 Ayağa durub gedəndə deyir:
 
-– Şirin dilo yiyim, ay Mirzə. Naqqallıx elədim, başo ağrıtdım. Ölümitim dünyasıdı. Bizi halal elə. Daa gedirəm.
+– Şirin dilo yiyim, ay Mirzə. Naqqallıx elədim, başo ağrıtdım. Ölüm-itim dünyasıdı. Bizi halal elə. Daa gedirəm.
 
 Mirzə də ayağa durur. Başlayır bazar aşağı qaçıb çığırmağa:
 

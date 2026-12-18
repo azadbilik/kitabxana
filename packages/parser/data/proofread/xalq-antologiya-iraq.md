@@ -169,7 +169,7 @@ Hamilə qadın gözəlləşirsə oğlan, çirkinləşirsə qız olacağına inan
 
 Həyətdə soğan və samırsaq əkmək fəna hesab olunurmuş. Evdən köçüləcəyinə və evin dağılacağına inanırlarmış.
 
-Hər kim gündüz matal /nağıl/ danışarsa parasının pul /qəpikquruş/ olacağına inanırlarmış. Inanırlarmış ki, həmin adam kasıblayacaq.
+Hər kim gündüz matal /nağıl/ danışarsa parasının pul /qəpik-quruş/ olacağına inanırlarmış. Inanırlarmış ki, həmin adam kasıblayacaq.
 
 @@ 092
 
@@ -2973,7 +2973,7 @@ Molla:
 
 # Qürbət belimi qırdı
 
-Son vaxtlar arvadı Mollaya heç baxmırdı. Molla düşünübdaşındı. Mahnı deyə – deyə evə gəldi:
+Son vaxtlar arvadı Mollaya heç baxmırdı. Molla düşünüb-daşındı. Mahnı deyə – deyə evə gəldi:
 
 Kişi dövlətdən düşsün.
 
@@ -3487,11 +3487,11 @@ Molla yuxusunda birinin ona doqquz ağca verdiyini görür. Molla yalvarır ki, 
 
 @@ 256
 
-# Dəlidolu axdığın üçün
+# Dəli-dolu axdığın üçün
 
 Molla bir yaz günü yoldan keçirmiş. Hava sıcaq olduğundan fəna halda susmamış, ağzına ağac çalınmış su borusu görür. Ağacı çıxarınca üstü tamam ibinir.
 
-Ay səni – İştə belə dəlidolu axdığın üçün ağzına taxta soxmuşlar – deyir.
+Ay səni – İştə belə dəli-dolu axdığın üçün ağzına taxta soxmuşlar – deyir.
 
 @@ 256
 
@@ -3561,7 +3561,7 @@ Molla gəncliyində bir şəhərə getmiş. Halvaçı dükanının önündən ke
 
 @@ 258
 
-Bu sözü eşidən Molla tez halva yeməyə başlamış. Bunu görən halvacı Mollanı dəyənəkləmiş. Molla köyünə dönəndə köylülərin sorğusuna:
+Bu sözü eşidən Molla tez halva yeməyə başlamış. Bunu görən halvaçı Mollanı dəyənəkləmiş. Molla köyünə dönəndə köylülərin sorğusuna:
 
 – Qadaşlarım, bu getdiyim yer xoş şəhərdi. Adama dəyənək ata-ata halva yedirdirlər.
 
@@ -3717,7 +3717,7 @@ Molla:
 
 Molla:
 
-– Evladlarım, bilin, agah olun, hər kəşin malı başı altında gərək.
+– Evladlarım, bilin, agah olun, hər kəsin malı başı altında gərək.
 
 @@ 261
 
@@ -4939,7 +4939,7 @@ Diyər:
 
 Bir dənə vardı. Bir şeyi yoxdı. Nə qondarası, nə əlbəsəsi. Deyillər özünə qondara al, əlbəsə al, bir şey alginən.
 
-Zavallı gəli bazara, bir cüt qondara alır. Bu vaxt yağış yağdı. Yerdə bir qariş su qalxdı. Qondaranı yeni alıpdı, girməz. Qondaraəkəni qoyar qoltuğuna, başdar ayaqyalıq getməğə, su içində. Su içində şüşə kəsər ayağını. Kəsməyiydən qan çıxar yazıya. Durar şükr edər. Ordan bir adam keçər, diyər:
+Zavallı gəli bazara, bir cüt qondara alır. Bu vaxt yağış yağdı. Yerdə bir qarış su qalxdı. Qondaranı yeni alıpdı, girməz. Qondaraəkəni qoyar qoltuğuna, başdar ayaqyalıq getməğə, su içində. Su içində şüşə kəsər ayağını. Kəsməyiydən qan çıxar yazıya. Durar şükr edər. Ordan bir adam keçər, diyər:
 
 Səniy ayağıydan qan gediri, niş şükr edirsəy?
 

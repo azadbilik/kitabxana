@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=127
 status: DRAFT
 ---
-Daşbaşla dolanan dörd dost və sirdaş yeyib içməyə toplaşmışdılar. Onlar növbə ilə sağlıq söyləyir, bir-birini bolluca tə’rifləyirdilər.
+Daş-başla dolanan dörd dost və sirdaş yeyib içməyə toplaşmışdılar. Onlar növbə ilə sağlıq söyləyir, bir-birini bolluca tə’rifləyirdilər.
 
 Növbə dumba Səfərə çatanda deyir:
 

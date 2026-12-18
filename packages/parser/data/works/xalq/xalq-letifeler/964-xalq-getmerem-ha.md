@@ -28,7 +28,7 @@ Dedilər:
 
 Qurd tez cavab verdi:
 
-– Vallah, mən öz xasiyyətimə bələdəm, yolda qoyundanquzudan bir şey görsəm, küzəni bir tərəfə atıb, onu parçalamağa cumacam.
+– Vallah, mən öz xasiyyətimə bələdəm, yolda qoyundan-quzudan bir şey görsəm, küzəni bir tərəfə atıb, onu parçalamağa cumacam.
 
 Qərəz, kimin adını çəkdilərsə, hərə bir şeyi tutalqa eləyib, yaxasını bir qırağa çəkdi. Axır-axırda tısbağanı üzüyola tapıb, su gətirməyi onun boynuna qoydular. Tısbağa çar-naçar kuzəni götürüb, otların arasına üz qoydu ki, padşah deyən bulaqdan su gətirsin. Bəli, bir saat, iki saat keçdi, tısbağadan bir xəbər çıxmadı. Gözləməkdən səbri tükənmiş heyvanlar başladılar onun qarasına söylənməyə. Elə bu heynidə tısbağa beş addım aralıdan başını qaldırıb donquldandı ki:
 

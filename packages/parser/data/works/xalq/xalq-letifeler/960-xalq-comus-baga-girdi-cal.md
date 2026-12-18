@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Deyirlər kənddə toy varıymış. Hamı toy damına yığılıfmış. Bir arvad yosunlu kişi də toy damına gedibmi. Gecə yarı onun arvadı eşiyə çıxır ki, comuş həyətdə yoxdur. Çatını qırıf qaçıf. Kişinin yaxşı bir üzüm bağı varıiymış. Comuş ola, yiyəsiz bağ ola. Girir bağa, bağın vayına oturur.
 
-Arvad özünü yetirir toy damına. Nə qədər göz-qaşla, əlayaqla kişini başa salmaq istəyir ki, ay evi yıxılmış, bağ əldən getdi. Kişi heç vecinə də almır. Arvad axır əlacsız qalıb, zurnaçı İsmeyil kişiyə yaxınlaşır:
+Arvad özünü yetirir toy damına. Nə qədər göz-qaşla, əl-ayaqla kişini başa salmaq istəyir ki, ay evi yıxılmış, bağ əldən getdi. Kişi heç vecinə də almır. Arvad axır əlacsız qalıb, zurnaçı İsmeyil kişiyə yaxınlaşır:
 
 – Qadan alım, comuş bağa girdi, bağı dağıtdı. Bəlkə sən onu başa salasan. Bir “Comuş bağa girdi” çal. O da götürüf, bu sözdərin havasını çalır:
 

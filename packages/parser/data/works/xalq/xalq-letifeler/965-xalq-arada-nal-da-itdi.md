@@ -46,4 +46,4 @@ Gəlin bu vaxtadək qaynatasının üzünə ağ olmamışdı. Bu dəfə özünü
 
 – Özümü öldürməkdisə, burada axur tikməyə qoymayacağam.
 
-Belə deyib də keçıb kəsir qaynatasının qabağını. Qaynatası da gəlinin cızıgından çıxdığını görüb, ona bir təpik vurur. Gəlin yıxılır. Bir hay-həşir düşür. Gəlinin qohum-əqrabası əhvalatı eşidib kişinin üstünə hücüm çəkillər. Bir mərəkə qopur ki, gəl görəsən. Elə bir vurçatdasın dava düşür ki, ara qarışıb məzhəb itəsi olur. Dava qurtarannan, ara səngiyənnən sonra baxıllar ki, nal da itibdi.
+Belə deyib də keçıb kəsir qaynatasının qabağını. Qaynatası da gəlinin cızığından çıxdığını görüb, ona bir təpik vurur. Gəlin yıxılır. Bir hay-həşir düşür. Gəlinin qohum-əqrabası əhvalatı eşidib kişinin üstünə hücüm çəkillər. Bir mərəkə qopur ki, gəl görəsən. Elə bir vurçatdasın dava düşür ki, ara qarışıb məzhəb itəsi olur. Dava qurtarannan, ara səngiyənnən sonra baxıllar ki, nal da itibdi.

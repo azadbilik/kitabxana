@@ -26,7 +26,7 @@ Bunu görən pristavı od götürür və and içir ki, əgər him-cim ilə bir-b
 
 Məcburiyyət qarşısında sonradan içəri daxil olan şəkili:
 
-– Cənab pristav, mən içəri girəndə yoldaşım göz vurub onu demək istəyirdi ki, pristavın qəşən… bığları var.
+– Cənab pristav, mən içəri girəndə yoldaşım göz vurub onu demək istəyirdi ki, pristavın qəşəng bığları var.
 
 Mən də təsdiq edib dedim ki, yaxşı çiban deşmək olar /ucları çox şiş olduğundan/
 

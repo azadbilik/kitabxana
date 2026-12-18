@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Qədim əyyamlarda bir paçcah varıymış. Bu paçcahın dünyədə dərdi dəllək sarıdanıymış. Saç-saqqalını hası dəllək düzəldirmişsə, onu qane eləmirmiş. Bir də eşidir ki, bə deməzsənmi, filan şəhərdə bir dəllək var, öz sənətində çox kamil adamdı. Paçcah buyurur, bir göz qırpımında həmən dəlləyi onun saç-saqqalını düzəltsin. Dəllək öz işini görüf qutranda onun usdalığı paççahın xoşuna gəlir. Üzünü ona tutur:
 
-– Dəllək, deyir, – həftədə bir kərəm gəlif mənim saçsaqqalımı düzəldərsən, qutarannan sonra da deyərsən: “Qıvleyialəm, ölüm var!,,. Əvəzində nə qədər ki, mən bu taxt-tacın sahibiyəm, dünyədə bir dərdin olmuyajax. Özü də əlin mənim üz-başımnan özgə bir kimsənin saç-saqqalına toxunmuyajax. Bu sirrə yetiklik eləsən, başın bədəninnən ayrılajax. Di get!
+– Dəllək, deyir, – həftədə bir kərəm gəlif mənim saçsaqqalımı düzəldərsən, qutarannan sonra da deyərsən: “Qıvleyi-aləm, ölüm var!,,. Əvəzində nə qədər ki, mən bu taxt-tacın sahibiyəm, dünyədə bir dərdin olmuyajax. Özü də əlin mənim üz-başımnan özgə bir kimsənin saç-saqqalına toxunmuyajax. Bu sirrə yetiklik eləsən, başın bədəninnən ayrılajax. Di get!
 
 Dəllək söyüncək özünü öyə salır, başdıyır çırtıx çalıf oynamağa. Bu minvannan hər həftənin başında dəm-dəsgahını yığışdırıf gedirmiş saraya. Paçcahın saç-saqqalını düzəldif qutarannan sonra deyirmiş:
 

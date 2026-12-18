@@ -1,5 +1,5 @@
 ---
-slug: xalq-demedin-qapiya-megeyet-ol
+slug: xalq-demedin-qapıya-megeyet-ol
 sourceId: turuz-antologiya-iraq-t153
 titleAz: Demədin qapıya məğəyət ol?
 authorSlug: xalq

@@ -14,6 +14,6 @@ status: DRAFT
 ---
 Molla gəncliyində bir şəhərə getmiş. Halvaçı dükanının önündən keçərkən halvaya baxmış, halvaçı da onu müştəri zənn edərək buyurun – demiş.
 
-Bu sözü eşidən Molla tez halva yeməyə başlamış. Bunu görən halvacı Mollanı dəyənəkləmiş. Molla köyünə dönəndə köylülərin sorğusuna:
+Bu sözü eşidən Molla tez halva yeməyə başlamış. Bunu görən halvaçı Mollanı dəyənəkləmiş. Molla köyünə dönəndə köylülərin sorğusuna:
 
 – Qadaşlarım, bu getdiyim yer xoş şəhərdi. Adama dəyənək ata-ata halva yedirdirlər.

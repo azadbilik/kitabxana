@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(16)Aghdash_Folkloru.pdf#page=461
 status: DRAFT
 ---
-Bir kişinin çoxlu qoyunu var idi. Oğrular bunu oğurlaya bilmırlər. Bir aşıq görəsi oldular. Aşığa dedilər ki, bir dərdimiz var, bir əncam. Dedi: «Nətəər?» Dedi: «Burda bir qoyun var, oğurlaya bilmirik». Dedi: «Bir pay da mən olummu, oğurlayaq?» Dedi: «Oğurlayaq, alarsan». Dedi: «Mən orda gedib çalıb oxuyajam. İşarə eliyəndə seçin yekələrindən». Getdi, deyir, mal gələn vaxtı sazı aldı, başdadı çalmağa. Aşıx, deyir, baxdı gördü çoban burdadı da. Dedi:
+Bir kişinin çoxlu qoyunu var idi. Oğrular bunu oğurlaya bilmirlər. Bir aşıq görəsi oldular. Aşığa dedilər ki, bir dərdimiz var, bir əncam. Dedi: «Nətəər?» Dedi: «Burda bir qoyun var, oğurlaya bilmirik». Dedi: «Bir pay da mən olummu, oğurlayaq?» Dedi: «Oğurlayaq, alarsan». Dedi: «Mən orda gedib çalıb oxuyajam. İşarə eliyəndə seçin yekələrindən». Getdi, deyir, mal gələn vaxtı sazı aldı, başdadı çalmağa. Aşıx, deyir, baxdı gördü çoban burdadı da. Dedi:
 
 İrisini-mirisini, seç irisini,
 

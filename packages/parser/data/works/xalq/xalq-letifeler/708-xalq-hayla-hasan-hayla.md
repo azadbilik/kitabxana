@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=140
 status: DRAFT
 ---
-Müharibədən sonrakı illərdə Hasan kişi oğlu Məhəmmədlə Yevlax rayonunun Tanrıqulular kəndinə yaxın qohumu Qoçunun yanına gedir. Onun baş çoban olduğu fermada işləyirlər. Qoçu qoyunçuluğun dilini çox gözəl bilən adam olub. Xüsusilik vaxtı o uzun müddət Şəkinin qaraqoyunlu kəndlərində öz xalası oğlanları Hasan, Hacıbaba, İbrahimxəlillə birlikdə qoyuna gediblər. Əllinci il iş elə gətirib ki, indi də xalaoğlanları ona pənah gətiriblər.
+Müharibədən sonrakı illərdə Hasan kişi oğlu Məhəmmədlə Yevlax rayonunun Tanrıqulular kəndinə yaxın qohumu Qoçunun yanına gedir. Onun baş çoban olduğu fermada işləyirlər. Qoçu qoyunçuluğun dilini çox gözəl bilən adam olub. Xüsusilik vaxtı o uzun müddət Şəkinin qaraqoyunlu kəndlərində öz xalası oğlanları Hasan, Hacıbaba, İbrahimxəlillə birlikdə qoyuna gediblər. Əllinci il iş elə gətirib ki, indi də xala-oğlanları ona pənah gətiriblər.
 
 Odur ki, Qoçu elə etməyə çalışırdı ki, xalaoğluna az-çox bir köməyi dəysin. Onları ata-oğul öz yatağına aparır. Həmin ilin yayında Hasan kişi birinci dəfə olaraq Kəlbəcər yaylaqlarına getməli olur və arvadı “Tamam xanımı”da özü ilə aparır. (Hasan baba bir qayda olaraq arvadına “a Tamam xanım” deyə müraciət edirdi)
 

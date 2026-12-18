@@ -98,7 +98,7 @@ Xeyir-bərəkət olması üçün birinci xırmanı evə gətirməzdilər, yetim-
 
 Ocaq pis yananda odun üstünə duz atarlar ki, yaxşı yansın.
 
-Xırman döyəndə axırıncı xırmanı yetimlərə, əlsizayaqsızlara, dullara verərlər ki, bərəkəti artıq olsun.
+Xırman döyəndə axırıncı xırmanı yetimlərə, əlsiz-ayaqsızlara, dullara verərlər ki, bərəkəti artıq olsun.
 
 “Uçaq düşərkən taxıllar baş-başa verib bir-birinə sarmaşanda qurban kəsmək gərək ki, xeyir-bərəkət görəsən. Kəsməsən, uçaq yiyəsi xeyir görməz”, – deyərlər.
 
@@ -160,7 +160,7 @@ Gecə qızdırmalısına yeddi evdən pay yığarlar ki, sağalsın.
 
 Uşağın qorxuluğunu tökmək üçün atın köhnə nalını suya salıb, ona içirərlər.
 
-Uşaq qızılca çıxaranda ağzına dəmir qoyarlar ki, azarbezardan qurtarsın.
+Uşaq qızılca çıxaranda ağzına dəmir qoyarlar ki, azar-bezardan qurtarsın.
 
 “Quyu özünün torpağınnan dolsa, bərəkətli, dolmasa, bərəkətsizdi”, – deyərlər.
 

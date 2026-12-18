@@ -76,7 +76,7 @@ Təzə doğulmuş uşağın dişi varsa, gərək ona qurvan kəsilə, dua yazıl
 
 Qulax cingildəyirsə onda kimsə sənin bədinə danışır, onda "bismillah" deyif onun nəfəsinin qarşısını almalısan.
 
-Əyər hamilə qadın qız doğarsa, onda qapının girəcəyinnən ələk asmalı, oğlan doğarsa ya tüfən…, ya xançal, ya da ox asmalı.
+Əyər hamilə qadın qız doğarsa, onda qapının girəcəyinnən ələk asmalı, oğlan doğarsa ya tüfəng, ya xançal, ya da ox asmalı.
 
 İlan qurvağanı udanda gərək ilanı öldürüf qurvağıyı ağzınnan alasan. Kim belə eliyif ılanın ölüsünnən qurbağanın arasınnan getsə əli tüşümlü olar. O,ələrinnən boğazı ağrıyan adamın boğazını sığasa, sağalar.
 

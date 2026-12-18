@@ -28,9 +28,9 @@ Aclıq səfa yaxşıdır,
 Gözlü Mustafa xandan,
 Kor Mustafa yaxşıdır.
 
-Xan neçə adamdan soruşdu, hamı sözü bir yerə qoyduğu üçün yalandan and içib onu inandırdı. Xan qəzəblənib əmr etdi ki, Allahini zindana salsınlar.
+Xan neçə adamdan soruşdu, hamı sözü bir yerə qoyduğu üçün yalandan and içib onu inandırdı. Xan qəzəblənib əmr etdi ki, Allahını zindana salsınlar.
 
-Fərraşlar heç şeydən xəbəri olmayan Allahini tutub zindana saldılar. Zindanda bir qoca kişi də var idi. O, bütün günü ah-zar edirdi. Şair onun dərdini soruşanda dedi:
+Fərraşlar heç şeydən xəbəri olmayan Allahını tutub zindana saldılar. Zindanda bir qoca kişi də var idi. O, bütün günü ah-zar edirdi. Şair onun dərdini soruşanda dedi:
 
 – Ay qardaş, sənin dərdin mənimkinin yanında heç nədir. Mənim dərdim uzundur. Mən çobanam. Ağamirzə ağanın qoyununa gedirdim. Bir gün bikefləyib evdə qalmışdım. Sabahı gün qoyuna gələndə gördüm ki, qonşu çobanlar xamımı basdırıb, eşşəyimi minib, itimi də öldürüblər. Cin vurdu beynimə. Onlardan düz üç nəfərini öldürdüm. İndi fikir eləyirəm ki, görəsən mənsiz o qoyunlar necə otlayır, quzuları kim tanıyır, xamı basdıran olurmu?
 

@@ -90,11 +90,11 @@ Mahmud ağa deyir:
 
 \* \* \*
 
-Mahmud ağa musiqi ilə yatıb-durarmış, özü də bərk yatan imiş. Bir dəfə xahiş edir ki, mən yatanda əvvəlcə “Şüştər“, sonra da “Zən… şotor“ çalarsız. Sazəndələr çalmağa başlayır və sonra hiss dirlər ki, Mahmud ağa yatıb və “Şüştər“dən “Şura“, “Mahur“a və s. keçirlər.
+Mahmud ağa musiqi ilə yatıb-durarmış, özü də bərk yatan imiş. Bir dəfə xahiş edir ki, mən yatanda əvvəlcə “Şüştər“, sonra da “Zəng şotor“ çalarsız. Sazəndələr çalmağa başlayır və sonra hiss dirlər ki, Mahmud ağa yatıb və “Şüştər“dən “Şura“, “Mahur“a və s. keçirlər.
 
 Mahmud ağa yuxudan hövlank ayılıb deyir:
 
-– Adə, ay zalım uşağı, mən yatmışam ey, ölməmişəm axı, “Zən… şotor“ çətindi deyə, hər yerə əl atırsız, fikriniz nədir? Siz öləsüz, tabutda olsam, yenə razı olmaram ki, muğamata xələl qatasız. Evimi dağıdın, muğamatı yox.
+– Adə, ay zalım uşağı, mən yatmışam ey, ölməmişəm axı, “Zəng şotor“ çətindi deyə, hər yerə əl atırsız, fikriniz nədir? Siz öləsüz, tabutda olsam, yenə razı olmaram ki, muğamata xələl qatasız. Evimi dağıdın, muğamatı yox.
 
 \* \* \*
 

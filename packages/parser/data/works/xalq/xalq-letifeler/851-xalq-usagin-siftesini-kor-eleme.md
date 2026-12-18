@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Vaxtilə oğurluqla məşğul olmuş bir kişinin şuluq bir oğlu varmış. Günlərin bir günü uşaq oğurluq eləmək fikrinə düşür. Bir axşam kəndin naxırını qabağına qatıf evlərinə gətirir. Atası da oğlunun bu hərəkətindən xəvər tutur, amma üstünü vurmur. Camaat əhvalatı eşidib gəlir kişinin qapısına. Ağsaqqallardan biri deyir:
 
-– Əşi, sənin oğlun mənim iki baş inəyimi oğurruyuf gətirib. Deynən gətirsin versin. Mənim o boyda külfətim gözünü o malheyvana tikif. Əgər verməsə, gedəcəm kolxoz sədrinin yanına şikayətə.
+– Əşi, sənin oğlun mənim iki baş inəyimi oğurruyuf gətirib. Deynən gətirsin versin. Mənim o boyda külfətim gözünü o mal-heyvana tikif. Əgər verməsə, gedəcəm kolxoz sədrinin yanına şikayətə.
 
 Oğlanın atası deyir:
 

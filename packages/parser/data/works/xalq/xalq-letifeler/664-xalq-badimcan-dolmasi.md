@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=132
 status: DRAFT
 ---
-Bir gün şəkili işlədiyi yerdən evə tən…nəfəs gəlib deyir:
+Bir gün şəkili işlədiyi yerdən evə təngnəfəs gəlib deyir:
 
 – Ay arvad, öydə nə var, gətir bura, acmışam.
 

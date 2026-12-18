@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(04)Sheki_Folkloru.Pdf#page=125
 status: DRAFT
 ---
-Bir gün Oğuzun Şəkiyə yaxın kəndlərindən birində yaşayan dələduzun biri kəndlilərdən ucuz qiymətə toyuq-cücə alıb eşşəyin üstünə yukləyib və baha qiymətə satmaq üçün Şəkiyə tərəf yan alır. Yayın istisində uzun-uzadı yol gedəndən sonra şəhərin ayağına çatır və bir ağacın altında oynayan bir uşağı yanına çağırıb soruşur:
+Bir gün Oğuzun Şəkiyə yaxın kəndlərindən birində yaşayan dələduzun biri kəndlilərdən ucuz qiymətə toyuq-cücə alıb eşşəyin üstünə yükləyib və baha qiymətə satmaq üçün Şəkiyə tərəf yan alır. Yayın istisində uzun-uzadı yol gedəndən sonra şəhərin ayağına çatır və bir ağacın altında oynayan bir uşağı yanına çağırıb soruşur:
 
 – Bala, bazar burdan çox uzaxdı?
 

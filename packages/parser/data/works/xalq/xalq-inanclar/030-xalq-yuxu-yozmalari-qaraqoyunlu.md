@@ -261,7 +261,7 @@ Yorğan-döşək - xəstəlik, azar-bezardı.
 
 Zəmi görmək - bərəkətdi.
 
-Zən… görmək - ayrılıq, səfərə çıxmaxdı.
+Zəng görmək - ayrılıq, səfərə çıxmaxdı.
 
 Ziyarətə getmək - xeyirlidi. Belə yuxu görənnər nəzir-niyaz verməlidi.
 

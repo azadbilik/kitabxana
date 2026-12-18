@@ -408,7 +408,7 @@ Məhəmməd peyğəmbər deyir ki, sənin bu hərəkətin Allaha xoş gedib, ona
 
 # Yaqub peyğəmbər
 
-Deyir Yaqub peyğəmbərin varı-döyləti başınnan aşırmış. Özünün də beş oğlu varıymış. Yaqub peyğəmbər qəti ası tüşməzmiş. Bir gün Allahtaaladan səda gəlir ki, bu heç ası tüşmür. Allahtaala Yaqub peyğəmbərin varını-döylətini əlinnən alır. Peyğəmbər genə ası tüşmür. Bu dəfə Allah onun beş öyladının beşini də əlinnən alır. Yaqub peyğəmbər muna da dözür, ası tüşmür. Özünü yorğandöşəyə salır, canına qurtdar daraşır. Amma ası tüşmür. Onun Fatma addı arvadı varıymış.
+Deyir Yaqub peyğəmbərin varı-döyləti başınnan aşırmış. Özünün də beş oğlu varıymış. Yaqub peyğəmbər qəti ası tüşməzmiş. Bir gün Allah-taaladan səda gəlir ki, bu heç ası tüşmür. Allahtaala Yaqub peyğəmbərin varını-döylətini əlinnən alır. Peyğəmbər genə ası tüşmür. Bu dəfə Allah onun beş öyladının beşini də əlinnən alır. Yaqub peyğəmbər muna da dözür, ası tüşmür. Özünü yorğandöşəyə salır, canına qurtdar daraşır. Amma ası tüşmür. Onun Fatma addı arvadı varıymış.
 
 Bir gün Fatma hər yeri gəzif dolanır. Çörək atdı olur, o piyada. Nə illah eliyirsə, bircə loxma çörək tapa bilmir. Fatmanın diləndiyi kəntdə bir Firon yaşıyırmış. Bunun varı-halı haşan-gaşanıymış. Fatma gəzə-gəzə gedif çıxır Fironun qapısına. Firon yaman kəmfirsatıymış. Fatmıya deyir ki, hörüyünün birini kəsif mana ver, nə qədər istiyirsən, çörək verim. Fatma muna razı olmur. Başıdaşdı arvad hansı qapıya gedirsə, əliboş qayıdır. Axırda Allah əlacını kəsif Fir’onun dediyinə razı olur. Hörüyünün bir tayını kəsif Firona verir. Çörək alıf qayıdır. Fatma bu yolnan gedəndə Firon da o biri yolnan özünü yetirir Yaqub peyğəmbərin yanına. Ona deyir ki, sənin arvadın çörək dilənməyə gedif, yoxsa pis yola qulluq eləməyə? Mana inanmırsansa, öz gözünnən bax! Bu da onun saçı. Hörüyünün birini kəsif gətirmişəm. Birdən Fatma içəri girir. Yaqub peyğəmbər onun üstünə qışqırır:
 
@@ -418,7 +418,7 @@ Fatma başına gələnnəri yervəyer Yaqub peyğəmbərə danışır. Yaqub pey
 
 – Ey Allahtaala, keç günahımnan! Başıma bu boyda müsüybətdər gətdin, ası tüşmədim. İndi bu şərə, böhtana dözə bilmərəm.
 
-Allahtaaladan səda gəlir:
+Allah-taaladan səda gəlir:
 
 – Ya peyğəmbər özüm sənə qəsd elədim ki, ası tüşəsən. Varını özünə qaytarıram. Ölü dirilməz, beş oğulun əvəzinə sana bir oğul verirəm. Elə oğul ki, beş oğulun əvəzi olajax.
 
@@ -692,7 +692,7 @@ Pinəçi gördü ki, Sədi yanında durub ona baxır. Odur ki, bir söz deyə bi
 
 İbrahim peyğəmbər hər səhər Məkkəni yarıbayarı gəzib görürmüşkü, Məkkə uçub. Bir belə, beş belə axırda Allah-talanın yanına gedib bu sirri ondan soruşur. Allahtala buyurur ki, əgər Məkkənin uçmağını istəmirsənsə, onda gərək imamların yolunda ən əzizinin boynunu vurasan.
 
-İbrahim peyğəmbərin bircə camışı var imiş. Gətirib bunun boynunu kəsir. Səhər Məkkəni gəzir onu yenə uçmuş görüb yenidən Allahtalanın yanına gedib deyir ki, ay Allah, qurban olum, dediyini elədim, amma, Məkkənin binəsi yenə uçdu -deyir.
+İbrahim peyğəmbərin bircə camışı var imiş. Gətirib bunun boynunu kəsir. Səhər Məkkəni gəzir onu yenə uçmuş görüb yenidən Allah-talanın yanına gedib deyir ki, ay Allah, qurban olum, dediyini elədim, amma, Məkkənin binəsi yenə uçdu -deyir.
 
 Allahtala camışın onun əzizi olmadığını söyləyir və ən əzizin oğlun İsmayıldır deyir.
 
@@ -702,7 +702,7 @@ Allahtala camışın onun əzizi olmadığını söyləyir və ən əzizin oğlu
 
 Yol boyu İbrahim peyğəmbər oğluna fikir verir, oğlu isə hər şeydən bixəbər olduğu üçün ətrafı seyr edirdi. Birdən hardansa bir şeytan peyda olub İsmayılın qabağında o tərəf-bu tərəfə atılmağa başlayır. O, astaca İsmayıla xəbər verir ki, bəs atan sənin boynunu vurmağa aparır. İsmayıl deyir: ay ata bu şeytana bax, mənə deyir ki, atan sənin boynunu vurmağa aparır. İbrahim peyğəmbərin oğlunu bu işdən halı edən şeytana acığı tutur. İsmayıla deyir ki, yerdən bir daş götürüb gözünü çıxart. İsmayılın atdığı daş şeytanan gözünü kor edir. O vaxtdan, «nəhlət sənə kor şeytan» kəlməsi işlənməkdədi.
 
-Yəmən dağına çatıb Yaqub peyğəmbər istəyir ki, oğlunun əlqolunu, gözünü bağlasın. İsmayıla hər şey agah olduğu üçün əlqolunun bağlanmasına razı olmur. İbrahim peyğəmbər xançalı oğlunun boynuna bir vurur, iki vurur, xançal kəsmir. Hirslənib xançalı böyük bir qayaya vurur. Qaya yarılır, oradan ağ, qara gözlü bir qoç çıxır. Allah taladan bir səda gəlir ki, bu, İsmayılın qurbanıdır. O vaxtdan, bu vaxtadək İsmayıl qurbanı hər il qeyd olunur.
+Yəmən dağına çatıb Yaqub peyğəmbər istəyir ki, oğlunun əlqolunu, gözünü bağlasın. İsmayıla hər şey agah olduğu üçün əl-qolunun bağlanmasına razı olmur. İbrahim peyğəmbər xançalı oğlunun boynuna bir vurur, iki vurur, xançal kəsmir. Hirslənib xançalı böyük bir qayaya vurur. Qaya yarılır, oradan ağ, qara gözlü bir qoç çıxır. Allah taladan bir səda gəlir ki, bu, İsmayılın qurbanıdır. O vaxtdan, bu vaxtadək İsmayıl qurbanı hər il qeyd olunur.
 
 @@ 048
 
@@ -746,7 +746,7 @@ Uşaqların gələcək qayğılarını düşünürdülər. Həm də, artıq ərl
 
 Zümrüd isə həddi-buluğa çatmışdı. O qədər gözəlləşmişdi ki, heç el-obada tayı, bərabəri yox idi. Bütün kənd camaatı Zümrüdün gözəlliyindən danışırdı. Onun bu gözəlliyinin səsi-sorağı hər yanı bürümüşdü.
 
-Artıq Hacı Abdalın oğlanları da böyüyüb gənc bir oğlan olmuşdu. Adillə Hafiz də Zümrüd kimi gözəl idilər. Hacı Abdal həm qızını ərə vermək, həm də oğlanlarını evləndirməyi düşünürdü. Pərişan isə həmişə Hacı Abdalı tələsdirirdi ki, ay kişi, tez ol uşaqları evləndirif, qızı ərə ver, qoy biz də bir nəvəmizi görək, nənə, baba olaq. Qızın elçiləri isə gün-gündən çoxalırdı. Lakin atası qıza gələn elçilərin bəzisinə “hə” vermək istəyəndə qız heç kəsə razılıq vermirdi. Ata naəlac qalıb elçilərin qabağında məğlub olurdu. Zümrudun anası çoban qızı olduğuna görə, Zümrüd də çobana ərə getmək fikirində idi.
+Artıq Hacı Abdalın oğlanları da böyüyüb gənc bir oğlan olmuşdu. Adillə Hafiz də Zümrüd kimi gözəl idilər. Hacı Abdal həm qızını ərə vermək, həm də oğlanlarını evləndirməyi düşünürdü. Pərişan isə həmişə Hacı Abdalı tələsdirirdi ki, ay kişi, tez ol uşaqları evləndirif, qızı ərə ver, qoy biz də bir nəvəmizi görək, nənə, baba olaq. Qızın elçiləri isə gün-gündən çoxalırdı. Lakin atası qıza gələn elçilərin bəzisinə “hə” vermək istəyəndə qız heç kəsə razılıq vermirdi. Ata naəlac qalıb elçilərin qabağında məğlub olurdu. Zümrüdün anası çoban qızı olduğuna görə, Zümrüd də çobana ərə getmək fikirində idi.
 
 Deyilənlərə görə, qonşu kəndlərin birində Sayad adlı bir varlı kişi yaşayırmış. Bunun da gözünün ağı-qarası Həsən adlı bircə oğlu var imiş. Bir gün Hacı Abdalın qızı Zümrüdün sədası gəlib Həsənə çatır. Həsən öz dostları ilə gəlib bulaq başında Zümrüdə baxır, bir könüldən min könülə qıza aşiq olur. Həsən atasına təkid edir ki, nə olursa olsun, Zümrüdü ona alsın. Həsənin atası əlacsız qalıb bir neçə ağsaqqal ilə Hacı Abdalın evinə elçi gəlir. Xoş-beş, on beşdən sonra Sayad kişi söz açır, fikrini Hacı Abdala bildirir. Lakin Hacı Abdal razılıq vermir. Sayad kişi çox bikef duruf ağsaqqallarla birlikdə evinə gəlir. Əhvalatı olduğu kimi oğlu Həsənə danışır. Həsən atasının boş qayıtdığını bilib çox pərt olur, qarşısına məqsəd qoyur ki, nə olur olsun, Zümrüdü alacam.
 
@@ -804,7 +804,7 @@ Dəvriş ertəsi gün lazım olacaq bir-iki alət tapır, axşam tərəfi qalaç
 
 – Ay oğlan, gətir! Götür!
 
-Otağın altındakı zirzəmidən yuxarıya doğru bir qapı açılır, oradan bir neçə cavan oğlan, gəlin kimi bəzədilmiş cavan qızlar otağa daxil olur. Gənc oğlanlardan biri cəld Şeyxin labbadəsini, süni saqqalını çıxardır. Əmaməsini götürür. Başqa bir gənc eyni surətlə Şeyxin əyninə qiymətli, yaraşıqlı paltar geyindirir. Otağın ortasına masalar düzülür, zəngin süfrə açılır. Ləzətli yeməklə, qiymətli içkilərlə süfrə bəzədilir, hamısı yemək-içməklə, eyşişrətlə məşğul olurlar.
+Otağın altındakı zirzəmidən yuxarıya doğru bir qapı açılır, oradan bir neçə cavan oğlan, gəlin kimi bəzədilmiş cavan qızlar otağa daxil olur. Gənc oğlanlardan biri cəld Şeyxin labbadəsini, süni saqqalını çıxardır. Əmaməsini götürür. Başqa bir gənc eyni surətlə Şeyxin əyninə qiymətli, yaraşıqlı paltar geyindirir. Otağın ortasına masalar düzülür, zəngin süfrə açılır. Ləzətli yeməklə, qiymətli içkilərlə süfrə bəzədilir, hamısı yemək-içməklə, eyş-işrətlə məşğul olurlar.
 
 Dərviş müşahidəni davam etdirməyi lazım bilməyib yerə düşür. Məlum su yolu vasitəsi ilə çölə çıxır. Paltarlarını geyinib yubanmadan şəhərə tərəf yüyürür. Şah sarayına yaxınlaşır, saray gözətçilərinə təşvişlə müraciət edir: «Ağalar, mən təcili olaraq şahın hüzurunda olmalıyam. Mən onu mütləq görməliyəm”. Gözətçilər cavab verirlər ki, gecə vaxtı şahı narahat edə bilmərik.
 
@@ -818,7 +818,7 @@ Dərviş deyir ki, mənə şah ilə görüşməyi icazə verməsəniz sonra sizi
 
 Səhəri gün məsciddə ruh yüksəkliyi hökm sürürdü. Camaat namazı başa çatdırmadı. Əlahəzrət şah öz mühafizə dəstəsi ilə şam namazına təşrif gətirmişdi. Namaz, dua mərasimini qurtarandan sonra mömünlər öz evlərinə getməyə başladılar. Şah bu gün Şeyxi iqamətgahına kimi müşayət etməyi lazım bildi. Şeyx təvazökarlıq edib bu müşayəti lazımsız sayaraq, şahı fikirindən döndərməyə çalışdı. Şah Şeyxə nəzakətlə başa saldı ki, ağır cinayətə görə bir müqəssiri bu gün mühakimə etməlidir. Onun cinayəti haqqında Şeyxlə danışmalıdır. Bu gecə saat 10-da saraya qayıdıb müqəssirin edamına, yaxud azadlığına hökm verməlidir.
 
-Şeyx şahın saat 10-da saraya qayıdacağını eşidib sakitləşdi. Şahla Şeyx söhbət edə-edə yanaşı, şahın dəstəsi də onların arxasınca gəlirdilər. İqamətgahın qapısına çatanda Şeyx cibindən açar çıxardıb qapını açdı. Şah öz adamlarına saat 10-na kimi burada dayanıb onun qayıtmasını gözləməyi əmr edir. Şeyx hörmətlə şahı içəri dəvət etdi. Özü isə onun arxasınca qalaçaya daxil oldu. Şahın geri qayıtmalı olduğunu düşünən Şeyx qapını möhkəm bağlamağı lazım bilmədi. Qonaqla ev sahibi şahın arzusu ilə həyətdə bir neçə dəqiqə gəzib hava almaqla vaxt keçirtdilər. Sonra gəlib pilləkənlə ikinci mərtəbəyə çıxıb Şeyxin otağına daxil oldular. Şah əyləşib Şeyxin danışmasına imkan vermədi. Şirin bir hekayə nağıl etməyə başladı. Söhbət o qədər çəkdi ki, nəzərdə tutulan şəriət məsələsini danışmağa vaxt qalmadı. Saat on oldu. Zəngli saat on dəfə zəng çaldı. Şah ucadan səs-ləndi:
+Şeyx şahın saat 10-da saraya qayıdacağını eşidib sakitləşdi. Şahla Şeyx söhbət edə-edə yanaşı, şahın dəstəsi də onların arxasınca gəlirdilər. İqamətgahın qapısına çatanda Şeyx cibindən açar çıxardıb qapını açdı. Şah öz adamlarına saat 10-na kimi burada dayanıb onun qayıtmasını gözləməyi əmr edir. Şeyx hörmətlə şahı içəri dəvət etdi. Özü isə onun arxasınca qalaçaya daxil oldu. Şahın geri qayıtmalı olduğunu düşünən Şeyx qapını möhkəm bağlamağı lazım bilmədi. Qonaqla ev sahibi şahın arzusu ilə həyətdə bir neçə dəqiqə gəzib hava almaqla vaxt keçirtdilər. Sonra gəlib pilləkənlə ikinci mərtəbəyə çıxıb Şeyxin otağına daxil oldular. Şah əyləşib Şeyxin danışmasına imkan vermədi. Şirin bir hekayə nağıl etməyə başladı. Söhbət o qədər çəkdi ki, nəzərdə tutulan şəriət məsələsini danışmağa vaxt qalmadı. Saat on oldu. Zəngli saat on dəfə zəng çaldı. Şah ucadan səsləndi:
 
 – Ay oğlan, gətir! Götür!
 
@@ -992,7 +992,7 @@ Novruz dedi:
 
 – Bu bayram ən əziz bayramdı. Lap belə bir toyuğum da olsa, satıb bəzənəcəm.
 
-Novruzun sözü Allahtalaya xoş getdi. Ona nəsib bu bayramın adı Novruz bayramıdı.
+Novruzun sözü Allah-talaya xoş getdi. Ona nəsib bu bayramın adı Novruz bayramıdı.
 
 @@ 058
 
@@ -4079,7 +4079,7 @@ Biri var imiş, biri yox imiş, bir şəhərdə bir keçəl var imiş. Bunun ad�
 
 Günlərin bir günündə bir tacir dəvə yükləyib başqa şəhərə gedirmiş. Yolda taciri yuxu aparır, dəvələr isə çıxıb gedirlər. Gün günortadan bir az əyilmişdi, keçəl naxırın arxasınca ağır-ağır addımlayırdı. Birdən keçəl başını yuxarı qaldırıb, yüklü dəvələri gördü. Sonra onları yatırıb yükünün nə olduğunu yoxladı. Dəvənin birinin yükü düyü, o birinin yükü isə qızıl, gümüş, kişmiş idi. Axşam keçəl dəvələri evlərinə gətirdi. Qardaşları məsləhətləşib dəvənin kəsilməsini keçələ söylədilər. Keçəl buna razı oldu, dəvəni kəsdilər. Səhər açılan kimi keçəl bazara gedib, aşıq dəstəsini öz qapılarına gətirib, deyir ki, axşama kimi qapıda çalsınlar. Keçəl isə naxıra gedir. Gün günortanın yerinə qalxanda keçəlin anası yuxudan ayılıb görür ki, qapıda çalğı çalınır. Durub aşıqlara deyir ki, bu nə deməkdir. Aşıqlar isə dinmədən çalğı çalmağa davam etdilər. Keçəl gedib bir qoca kişiyə deyir ki, anamı sənə verirəm. Qoca buna çox şad olur, axşam olanda keçəlin anasının kəbinini qocaya kəsirlər. Bir neçə gün ona toy edirlər.
 
-İndi sizə xəbər verim tacirdən. Tacir ayılıb görür ki, dəvələr yoxdu. Durub dəvələri axtarmağa başladı. Şəhərbə-şəhər, kəndbə-kənd axtarmağa başladı. Gəlib bir dəyirmana çıxdı. Burada Əlisgəndərə rast gəldi. O Əlisgəndərdən dəvə soruşdu. Bunun əvəzində isə Əlisgəndər dəyirmanın yaxşı işləmədiyini söylədi. Tacir belə hesab edir ki, Əlisgəndər bəlkə onu yaxşı eşitməyib, ona görə onu dəyirmandan çölə çıxarıb, ikinci dəfə ona deyir. Siz iki yüklü dəvə görməmisinizmi?
+İndi sizə xəbər verim tacirdən. Tacir ayılıb görür ki, dəvələr yoxdu. Durub dəvələri axtarmağa başladı. Şəhərbəşəhər, kəndbəkənd axtarmağa başladı. Gəlib bir dəyirmana çıxdı. Burada Əlisgəndərə rast gəldi. O Əlisgəndərdən dəvə soruşdu. Bunun əvəzində isə Əlisgəndər dəyirmanın yaxşı işləmədiyini söylədi. Tacir belə hesab edir ki, Əlisgəndər bəlkə onu yaxşı eşitməyib, ona görə onu dəyirmandan çölə çıxarıb, ikinci dəfə ona deyir. Siz iki yüklü dəvə görməmisinizmi?
 
 Əlisgəndər isə cavab verir:
 
@@ -4347,7 +4347,7 @@ Hüseyn dostunun bu təklifi ilə razılaşır. Onlar belə də edirlər, yemək
 
 # Qalanını da talan eliyəcəklər
 
-Tovuzda Şərif adında bir kişi varıymış. Deyir bu kişi öz məhləsində qarğıdalı əkibmiş. Qarğıdalı sütül olan vaxtı dirriyə zığzığ dadanır. Nə illah elyirlərsə, zığzığın ayağını qarğıdalılıqdan kəsə bilmirlər. Axırı bir gün Şərif kişinin oğlu zığzığın birini vurub qarğıdalıdan asır ki, o biri zığzığlara da dərs olsun. Bunu görən Şərif kişi tez oğlunu yanına çağırıb deyir:
+Tovuzda Şərif adında bir kişi varıymış. Deyir bu kişi öz məhləsində qarğıdalı əkibmiş. Qarğıdalı sütül olan vaxtı dirriyə zığ-zığ dadanır. Nə illah elyirlərsə, zığzığın ayağını qarğıdalılıqdan kəsə bilmirlər. Axırı bir gün Şərif kişinin oğlu zığzığın birini vurub qarğıdalıdan asır ki, o biri zığzığlara da dərs olsun. Bunu görən Şərif kişi tez oğlunu yanına çağırıb deyir:
 
 @@ 182
 
@@ -4811,7 +4811,7 @@ Kişi bir deyir-beş deyir, axırı arvad baxıb görür ki, cecənin üstündə
 
 # Adı Usufdu, işində ol
 
-Bir məclisdə iki nəfər yanaşı oturmuşdu. Bunlardan biri basıb-bağlayır, adamlar da sakitcə qulaq asırdılar. Birdən içəri geyimlikecimli biri girir. Keçib lap başda əyləşir. Bunu görən gopçu səsini xırp kəsir. Yanındakı da tez özünü yetirir həmən adamın yanına. Yavaşca soruşur:
+Bir məclisdə iki nəfər yanaşı oturmuşdu. Bunlardan biri basıb-bağlayır, adamlar da sakitcə qulaq asırdılar. Birdən içəri geyimli-kecimli biri girir. Keçib lap başda əyləşir. Bunu görən gopçu səsini xırp kəsir. Yanındakı da tez özünü yetirir həmən adamın yanına. Yavaşca soruşur:
 
 – Qardaş, ismin nədi?
 
@@ -4841,7 +4841,7 @@ Ayrım onun sözünü kəsir:
 
 Vaxtilə oğurluqla məşğul olmuş bir kişinin şuluq bir oğlu varmış. Günlərin bir günü uşaq oğurluq eləmək fikrinə düşür. Bir axşam kəndin naxırını qabağına qatıf evlərinə gətirir. Atası da oğlunun bu hərəkətindən xəvər tutur, amma üstünü vurmur. Camaat əhvalatı eşidib gəlir kişinin qapısına. Ağsaqqallardan biri deyir:
 
-– Əşi, sənin oğlun mənim iki baş inəyimi oğurruyuf gətirib. Deynən gətirsin versin. Mənim o boyda külfətim gözünü o malheyvana tikif. Əgər verməsə, gedəcəm kolxoz sədrinin yanına şikayətə.
+– Əşi, sənin oğlun mənim iki baş inəyimi oğurruyuf gətirib. Deynən gətirsin versin. Mənim o boyda külfətim gözünü o mal-heyvana tikif. Əgər verməsə, gedəcəm kolxoz sədrinin yanına şikayətə.
 
 Oğlanın atası deyir:
 

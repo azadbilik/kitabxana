@@ -126,7 +126,7 @@ Xaqan vəzirə qulaq asıb dedi:
 
 – Padşahına de ki, bir aydan sonra yenə gələcəm.
 
-Xaqan bunu deyib qoşununa işarə elədi ki, geri çəkilsin. Axır xəzərlər çıxıb getdilər. İsgəndər padşah xəzərlər gedən kimi əmr elədi ki, şəhər əhli çıxıb şəhərin yan-yörəsinə daşkəsəkdən bir sədd çəksinlər.
+Xaqan bunu deyib qoşununa işarə elədi ki, geri çəkilsin. Axır xəzərlər çıxıb getdilər. İsgəndər padşah xəzərlər gedən kimi əmr elədi ki, şəhər əhli çıxıb şəhərin yan-yörəsinə daş-kəsəkdən bir sədd çəksinlər.
 
 Dərbəndlilər böyükdən-kiçiyə gecəni gündüzə qatıb şəhərin yan-yörəsinə keçilməz bir sədd çəkdilər.
 
@@ -258,7 +258,7 @@ Demə, pirani qocalar şeyxlər imiş. Deyilənə görə, həmən gündən bura 
 
 Belə söyləyirlər ki, keçmişdə Rükəl kəndində Gülsənəm adında gözəl, göyçək bir qız varmış. Gülsənəmin gözəllikdə bircə eybi karlığı imiş. Deyirlər ki, uşaqlıqda qızılcaya tutulubmuş.
 
-Bir gün Gülsənəm baxdı ki, tay-tuşları ərə gedib, oğuluşaq yiyəsi olublar. Amma ona yaxın düşən də yoxdur. Bu dərd qızı yaman sıxdı. Dərd əlindən baş götürüb evdən çıxdı. Gəlib bir dağa çatdı. Çıxdı dağın başına. Öz-özünə dedi: “Belə yaşamaqdansa, ölmək daha əfzəldi”. Özünü elə dağdan atmaq istəyirdi ki, bir səs eşitdi:
+Bir gün Gülsənəm baxdı ki, tay-tuşları ərə gedib, oğul-uşaq yiyəsi olublar. Amma ona yaxın düşən də yoxdur. Bu dərd qızı yaman sıxdı. Dərd əlindən baş götürüb evdən çıxdı. Gəlib bir dağa çatdı. Çıxdı dağın başına. Öz-özünə dedi: “Belə yaşamaqdansa, ölmək daha əfzəldi”. Özünü elə dağdan atmaq istəyirdi ki, bir səs eşitdi:
 
 @@ 082
 
@@ -316,7 +316,7 @@ Hürnisə xatın da səhər sağılan südü bir tiyan qazana töküb, bişirmə
 
 Hürnisə xatın özünü itirməyib kürsüdən durdu, təkgöz xatına yer göstərdi, əlindəki çömçəni də tiyanın qırağına qoydu. Təkgöz xatın çömçəni alıb, kürsüdə oturdu, sonra başladı südü sovurmağa. Hürnisə də gözünü ondan çəkmir, canını qurtarmağı fikirləşirdi. Birdən Hürnisə baxıb gördü ki, təkgöz xatun oturduğu yerdə mürgiyə getdi, çömçə də əlindən düşdü. O, daha fürsəti əlindən buraxmayıb çömçəni götürüb, astaca qaynayan südü çömçəyə doldurdu. “Allah sən kömək ol!”, – deyib çömçəni var gücüylə xatının təkgözünə çırpdı. Təkgöz xatın kürsüdən yerə yıxılanda süd tiyanını da onun üstünə aşırdı. Qaçdı əriylə oğlanlarını axtarmağa. Hürnisə onları tapıb, başına gələn əhvalatı danışdı. Ramazan kişi hamıdan əvvəl özünü qazmasına çatdırdı. Baxıb gördü ki, doğrudan da, tək gözü olan çılpaq bir qadındır, özü də haçandı ölüb. Kənd camaatı da əhvalatı eşidib gəldi. Kəndin kənarında dərin quyu qazıyıb, təkgöz xatını orada basdırdılar. Camaat dağılışıb gedəndən sonra Hürnisə Ramazan kişiyə dedi:
 
-– Ay kişi, ömrümüzün çox payını çöllərdə, qoyun dalınca gəzməkdə keçirmişik. Bəsdir, daha çöldə qalmayaq, kəndə qayıdaq. Təkgöz bəni-insanlar bizdən əl çəkməyəcəklər, gözümüzün ağı-qarası iki oğlumuz var. Onların başına bir xəta gələr. Maldövlət əl çirkidir. Gəl mallarımızın çoxusunu satıb, azını saxlayaq, biz də gedib camaata qoşulaq.
+– Ay kişi, ömrümüzün çox payını çöllərdə, qoyun dalınca gəzməkdə keçirmişik. Bəsdir, daha çöldə qalmayaq, kəndə qayıdaq. Təkgöz bəni-insanlar bizdən əl çəkməyəcəklər, gözümüzün ağı-qarası iki oğlumuz var. Onların başına bir xəta gələr. Mal-dövlət əl çirkidir. Gəl mallarımızın çoxusunu satıb, azını saxlayaq, biz də gedib camaata qoşulaq.
 
 @@ 085
 
@@ -774,7 +774,7 @@ Xeyir-bərəkət olması üçün birinci xırmanı evə gətirməzdilər, yetim-
 
 Ocaq pis yananda odun üstünə duz atarlar ki, yaxşı yansın.
 
-Xırman döyəndə axırıncı xırmanı yetimlərə, əlsizayaqsızlara, dullara verərlər ki, bərəkəti artıq olsun.
+Xırman döyəndə axırıncı xırmanı yetimlərə, əlsiz-ayaqsızlara, dullara verərlər ki, bərəkəti artıq olsun.
 
 “Uçaq düşərkən taxıllar baş-başa verib bir-birinə sarmaşanda qurban kəsmək gərək ki, xeyir-bərəkət görəsən. Kəsməsən, uçaq yiyəsi xeyir görməz”, – deyərlər.
 
@@ -840,7 +840,7 @@ Gecə qızdırmalısına yeddi evdən pay yığarlar ki, sağalsın.
 
 Uşağın qorxuluğunu tökmək üçün atın köhnə nalını suya salıb, ona içirərlər.
 
-Uşaq qızılca çıxaranda ağzına dəmir qoyarlar ki, azarbezardan qurtarsın.
+Uşaq qızılca çıxaranda ağzına dəmir qoyarlar ki, azar-bezardan qurtarsın.
 
 “Quyu özünün torpağınnan dolsa, bərəkətli, dolmasa, bərəkətsizdi”, – deyərlər.
 
@@ -1125,7 +1125,7 @@ Gəl gedək, onu biçək.
 Qardaşımın gəlini
 Uzunsaç, qarabirçək.
 
-...Hə, xınayaxdıdan sonra gəlir “qız yola saldı”nın sözsöhbəti. Elə ki oğlan evinin adamları dəstə tutub özlərini yetirlər qız evinin qapısına bəli, baxasan, nə dəm-dəstgah düzəlir. Üst-üstdən gələn ismarışlar zurnaçını pul kimi gözərdir bir hovurdaca. Hələ zarafata salıb yanıx verənləri, qız evindən ələ yetən dəmir-dümürü, qab-qacağı çırpışdırıb aranı qarışdıranları demirəm. Qız evinin adamları belədə gərəkdi ki, özlərini şax tutsunlar, cırnayb cızıxdan çıxmasınlar. Yox, işdi cırnadılar, tavanasız tərpənib haray-həşir saldılar, onda oğlan adamlarının şuxluğu day da artasıdı.
+...Hə, xınayaxdıdan sonra gəlir “qız yola saldı”nın söz-söhbəti. Elə ki oğlan evinin adamları dəstə tutub özlərini yetirlər qız evinin qapısına bəli, baxasan, nə dəm-dəstgah düzəlir. Üst-üstdən gələn ismarışlar zurnaçını pul kimi gözərdir bir hovurdaca. Hələ zarafata salıb yanıx verənləri, qız evindən ələ yetən dəmir-dümürü, qab-qacağı çırpışdırıb aranı qarışdıranları demirəm. Qız evinin adamları belədə gərəkdi ki, özlərini şax tutsunlar, cırnayb cızıxdan çıxmasınlar. Yox, işdi cırnadılar, tavanasız tərpənib haray-həşir saldılar, onda oğlan adamlarının şuxluğu day da artasıdı.
 
 @@ 035
 
@@ -1150,7 +1150,7 @@ Uzadarıq, qız, səni.
 Güzgü qoyub güllərinən
 Bəzədirik, qız, səni.
 
-Gəlini taxtından durğuzub, xeyir-dua verərlər. Bu xeyirduaların bir parası ata-ana adından, bir parası bacı-qardaş, bir parası da yar-yoldaş adından söylənər. Qardaş dilindən gələn xeyir-duaların yeri ayrıcadı. Bu arzu-diləklərdəki qardaş mehri ipistidi, könül təpərrəndirən, göz nurrandırandı.
+Gəlini taxtından durğuzub, xeyir-dua verərlər. Bu xeyir-duaların bir parası ata-ana adından, bir parası bacı-qardaş, bir parası da yar-yoldaş adından söylənər. Qardaş dilindən gələn xeyir-duaların yeri ayrıcadı. Bu arzu-diləklərdəki qardaş mehri ipistidi, könül təpərrəndirən, göz nurrandırandı.
 
 ...Suya gedərsən, bacım,
 Quma batasan, bacım,
@@ -1453,7 +1453,7 @@ Dedilər:
 
 Qurd tez cavab verdi:
 
-– Vallah, mən öz xasiyyətimə bələdəm, yolda qoyundanquzudan bir şey görsəm, küzəni bir tərəfə atıb, onu parçalamağa cumacam.
+– Vallah, mən öz xasiyyətimə bələdəm, yolda qoyundan-quzudan bir şey görsəm, küzəni bir tərəfə atıb, onu parçalamağa cumacam.
 
 Qərəz, kimin adını çəkdilərsə, hərə bir şeyi tutalqa eləyib, yaxasını bir qırağa çəkdi. Axır-axırda tısbağanı üzüyola tapıb, su gətirməyi onun boynuna qoydular. Tısbağa çar-naçar kuzəni götürüb, otların arasına üz qoydu ki, padşah deyən bulaqdan su gətirsin. Bəli, bir saat, iki saat keçdi, tısbağadan bir xəbər çıxmadı. Gözləməkdən səbri tükənmiş heyvanlar başladılar onun qarasına söylənməyə. Elə bu heynidə tısbağa beş addım aralıdan başını qaldırıb donquldandı ki:
 
@@ -1497,7 +1497,7 @@ Gəlin bu vaxtadək qaynatasının üzünə ağ olmamışdı. Bu dəfə özünü
 
 – Özümü öldürməkdisə, burada axur tikməyə qoymayacağam.
 
-Belə deyib də keçıb kəsir qaynatasının qabağını. Qaynatası da gəlinin cızıgından çıxdığını görüb, ona bir təpik vurur. Gəlin yıxılır. Bir hay-həşir düşür. Gəlinin qohum-əqrabası əhvalatı eşidib kişinin üstünə hücüm çəkillər. Bir mərəkə qopur ki, gəl görəsən. Elə bir vurçatdasın dava düşür ki, ara qarışıb məzhəb itəsi olur. Dava qurtarannan, ara səngiyənnən sonra baxıllar ki, nal da itibdi.
+Belə deyib də keçıb kəsir qaynatasının qabağını. Qaynatası da gəlinin cızığından çıxdığını görüb, ona bir təpik vurur. Gəlin yıxılır. Bir hay-həşir düşür. Gəlinin qohum-əqrabası əhvalatı eşidib kişinin üstünə hücüm çəkillər. Bir mərəkə qopur ki, gəl görəsən. Elə bir vurçatdasın dava düşür ki, ara qarışıb məzhəb itəsi olur. Dava qurtarannan, ara səngiyənnən sonra baxıllar ki, nal da itibdi.
 
 @@ 238
 

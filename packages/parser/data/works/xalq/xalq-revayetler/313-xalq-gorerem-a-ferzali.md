@@ -40,7 +40,7 @@ Elə bu zaman Fərzalı yanında olan pişmiş əti-çörəyi çovanın qavağı
 
 Fərzalı isə işini görüf qurtarmışdı.
 
-Qoyunnarını yığdığı arxacın ortasında olan nəhən… palıd ağacının günüzdən başına çıxıf gizlənir. Çovannar qoyunnarı otarıf günorta vaxdında gətirif haman ağacın divinə yığıllar. Gedif ocağın yanında xörəklərini yeyif dincəlillər. Amma tez-tez deellər:
+Qoyunnarını yığdığı arxacın ortasında olan nəhəng palıd ağacının günüzdən başına çıxıf gizlənir. Çovannar qoyunnarı otarıf günorta vaxdında gətirif haman ağacın divinə yığıllar. Gedif ocağın yanında xörəklərini yeyif dincəlillər. Amma tez-tez deellər:
 
 – Görörəm, a Fərzalı, görörəm.
 

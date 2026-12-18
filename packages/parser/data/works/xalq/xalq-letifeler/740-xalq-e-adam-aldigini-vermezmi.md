@@ -20,7 +20,7 @@ Ramazan ürəyi yumşax adamıydı. Qələndərin nəfsini qırmır, ona yüz t�
 
 – Ə, a xaloğlu, niyə söörsən, pulun hazırdı, gəl apar.
 
-Ramazan sevincək evə keçir. Elə yenicə rahatlanmışdı kın Qələndər əlində nəhən… bir zopa ilə içəri girir.
+Ramazan sevincək evə keçir. Elə yenicə rahatlanmışdı kın Qələndər əlində nəhəng bir zopa ilə içəri girir.
 
 – Ə, a belə-belə oğlu, nə vaxta qədər avırımızı tökəcəksən, ə bilmirsən kin, məndə pul yoxdu, – deyib zopanı endirir. Başı, gözü əzilən Ramazan: – Ə, xınzır oğlu, xınzır, vermirsən, vermə, daha məni niyə öldürürsən?
 

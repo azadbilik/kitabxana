@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Folklore/2018/0533-Borchali_Folklor_Ornekleri-1-Toplayan-Valeh_Hacilar-Baki-2013-S.pdf#page=94
 status: DRAFT
 ---
-Günnərin birində çovan bir bəyin beş-altı qoyunquzusunu itirir. İtən qoyun-quzunun əvəzində bəy çovannan yüz manat pul tələb eliyir. Çovan nə qədər yalvarırsa, bəyin ürəyinə rəhm gəlmir. Axır iş qazıya çüşəsi olur.
+Günnərin birində çovan bir bəyin beş-altı qoyun-quzusunu itirir. İtən qoyun-quzunun əvəzində bəy çovannan yüz manat pul tələb eliyir. Çovan nə qədər yalvarırsa, bəyin ürəyinə rəhm gəlmir. Axır iş qazıya çüşəsi olur.
 
 Bəy gizdincə qazıya on manat verif, işi onun xeyrinə həll eləməyi tafşırır. Divana gedən çovansa qoltuğuna iri bir çaylax daşı qoyur. And içir ki, bəy deyən olsa, daşı çırpajam qazının kəlləsinə.
 

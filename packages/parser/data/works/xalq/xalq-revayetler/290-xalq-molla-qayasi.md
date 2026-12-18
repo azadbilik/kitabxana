@@ -16,7 +16,7 @@ Qazax-Dilican şose yolu İcevanı keçənnən sonra dərin dərə yuxarı hər 
 
 Keçmiş əyyamda bu yolun sağ və sol tərəfində olan talalara Qazax mahalının adamları Ermənistan aldanan Qərbi Azərbaycan dağlarınnan avqust - sentyabr aylarında arana köç gətirəndə burada payız binələri salarmışlar.
 
-Həmin talalarda dəyələr, alaçıxlar qurularmış, mal-qara naxırrarı, qoyun sürüləri bir-iki ay bu meşəlikdə məskunnaşarmış. Bu sıx meşələrdə, dərin dərələrdə, şiş qayalarda çoxlu vəhşi heyvannar yaşıyarmış. Buralarda ayı, canavarrar yuva salarmış. Deyilənə görə, obada olan bir nəfər Molla alaçıxdan aralı pünhan yerdə hər gün namaz qılarmış. Bir gün namazdan qalxanda qayadan ona tərəf gələn nəhən…, qıllı bir ayını görür. Tamam əlacsız qalan molla üzünü qıvlıya tutuf Allaha yalvarır:
+Həmin talalarda dəyələr, alaçıxlar qurularmış, mal-qara naxırrarı, qoyun sürüləri bir-iki ay bu meşəlikdə məskunnaşarmış. Bu sıx meşələrdə, dərin dərələrdə, şiş qayalarda çoxlu vəhşi heyvannar yaşıyarmış. Buralarda ayı, canavarrar yuva salarmış. Deyilənə görə, obada olan bir nəfər Molla alaçıxdan aralı pünhan yerdə hər gün namaz qılarmış. Bir gün namazdan qalxanda qayadan ona tərəf gələn nəhəng, qıllı bir ayını görür. Tamam əlacsız qalan molla üzünü qıvlıya tutuf Allaha yalvarır:
 
 – Ey ulu tanrı, məni daşa döndər, yaşımın bu vaxtında məni vəhşiyə yem eləmə! Sana yalvarıram, ay Allah.
 

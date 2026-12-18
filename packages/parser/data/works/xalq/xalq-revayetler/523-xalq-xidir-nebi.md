@@ -134,7 +134,7 @@ Dörd ayaxlı heyvan yoxdu. Onda u, deyir, ora qonax olmur. Niyə? Una görə, d
 
 ### XXVIII mətn
 
-Gözə görükən şeydi. Təzə körpü salarsansa, yol salarsansa, orda işdiyən adamlara görükür. Belə rəvayət var ki, deyirlər guya bir adam bir körpü salarmış, u körpünün yanında qarolda dururmuş ki, Xıdır Nəbi burdan gedəndə onnan bir dilək istəyəcəm. O da, deyir, gəlibdi körpünün qabağında dayanıb. Görüb bir nəfər ağsakqal kişi gəlir. Deyibdi ki, a kişi, burdan Xıdır Nəbi keşcəkdi, səni qoymuram keçməyə. Hə. Arı-bəri, bular höcətdəşiblər. Bunu körpudən keçməyə qoymuyub ki, birinci Xıdır Nəbi keşməlidi. Mən onnan dilək istəməliyəm. Belə çalmalaşanda bu adam yox olur. O saat kişi başa düşür ki, bu adam Xıdır Nəbi imiş. Xıdır Nəbi, demək, elə keçirmiş ordan ki, görünürmüş, amma bildirmirmiş ki, bu Xıdır Nəbidi.
+Gözə görükən şeydi. Təzə körpü salarsansa, yol salarsansa, orda işdiyən adamlara görükür. Belə rəvayət var ki, deyirlər guya bir adam bir körpü salarmış, u körpünün yanında qarolda dururmuş ki, Xıdır Nəbi burdan gedəndə onnan bir dilək istəyəcəm. O da, deyir, gəlibdi körpünün qabağında dayanıb. Görüb bir nəfər ağsakqal kişi gəlir. Deyibdi ki, a kişi, burdan Xıdır Nəbi keşcəkdi, səni qoymuram keçməyə. Hə. Arı-bəri, bular höcətdəşiblər. Bunu körpüdən keçməyə qoymuyub ki, birinci Xıdır Nəbi keşməlidi. Mən onnan dilək istəməliyəm. Belə çalmalaşanda bu adam yox olur. O saat kişi başa düşür ki, bu adam Xıdır Nəbi imiş. Xıdır Nəbi, demək, elə keçirmiş ordan ki, görünürmüş, amma bildirmirmiş ki, bu Xıdır Nəbidi.
 
 ### XXIX mətn
 

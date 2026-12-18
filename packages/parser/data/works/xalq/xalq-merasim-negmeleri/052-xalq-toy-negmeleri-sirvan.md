@@ -19,7 +19,7 @@ Bu mahalda tək istəyir,
 Gəlin beş tuman istəyir,
 Şaldan, kimxadan istəyir.
 Gəlin bir irpək istəyir,
-Tək güllü, xoşrən… istəyir.
+Tək güllü, xoşrəng istəyir.
 Gəlin bir başmaq istəyir,
 Tirmədən yaşmaq istəyir.
 Gəlin arxalıq istəyir,

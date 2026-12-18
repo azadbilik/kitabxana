@@ -58,4 +58,4 @@ Hacı Mirzə Səmədin tellərini ovuclayaraq dedi:
 
 – A bala, bu dayalandı, qantarğa sənə qurbandı, ama, cavansınız, yalan danışmaqdan qıraq gəzin. Komsomol yalan danışmamalıdı...
 
-Səməd bir daha geri qayıtmadı. Hacı Mirzə kəndə gələndə Nəsifdən Səmədi soruşurdu. Nəsib Hacıya çatdırdı kın, ay bava, indi Səməd tanınmış şair oluf. Hacı Mirzə Nəsibə: – Olasıydı, a bala. O addısannı nəslə mənsub olub, həm də uşaq çox zirək idi. Görəndə məndən salam yetir.
+Səməd bir daha geri qayıtmadı. Hacı Mirzə kəndə gələndə Nəsifdən Səmədi soruşurdu. Nəsib Hacıya çatdırdı kın, ay bava, indi Səməd tanınmış şair oluf. Hacı Mirzə Nəsibə: – Olasıydı, a bala. O addı-sannı nəslə mənsub olub, həm də uşaq çox zirək idi. Görəndə məndən salam yetir.
