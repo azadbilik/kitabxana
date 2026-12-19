@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-18
 sourceId: archive-tarzi-rubai-18
 titleAz: Rübai 18
-titleFa: 'این باغی تر کیست: غم مکش دلا حج راه احج آن در است'
+titleFa: 'هر چند در این دیر بلاها باشد'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -10,11 +10,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 18
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n232/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n233/mode/1up'
 status: PUBLISHED
 ---
-این باغی تر کیست: غم مکش دلا حج راه احج آن در است
-که خاک ره حجاز تاج سر من است
+هر چند در این دیر بلاها باشد
+آن به که بصبر پای برجا باشد
 
-از همت اعلای میر حا ج ما
-انشاء الله حج ماحج اکبر است
+می‌تخفیفد گر الم ایّوب است
+می‌صبحد اگر خود شب یلدا باشد

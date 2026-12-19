@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-8
 sourceId: archive-tarzi-rubai-8
 titleAz: Rübai 8
-titleFa: خالی ز تو مملکت همادا خانا
+titleFa: 'خالی ز تو مملکت مبادا خانا'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 8
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n231/mode/1up'
 status: PUBLISHED
 ---
-خالی ز تو مملکت همادا خانا
+خالی ز تو مملکت مبادا خانا
 وت عمر دراز باد عالیشانا
 
-نوروز محرّ میدی امروز اگر
-تشریف تو دیر یافته احیانا
+نوروز محرّمیدی امروز اگر
+تشریف تو دیر یافتی احیانا

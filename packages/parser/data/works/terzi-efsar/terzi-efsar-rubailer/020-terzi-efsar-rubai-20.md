@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-20
 sourceId: archive-tarzi-rubai-20
 titleAz: Rübai 20
-titleFa: جز اهل سفر کسی در این ده کده کو؟
+titleFa: 'ایجان دادن چو هجر تو مشکل نه'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 20
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n233/mode/1up'
 status: PUBLISHED
 ---
-جز اهل سفر کسی در این ده کده کو؟
-یک نفس که خیمهٔ افامت زده کو ؟
+ایجان دادن چو هجر تو مشکل نه
+در عشق تو غیر حسرتم حاصل نه
 
-در رفت ن این راه بلد بسیار است
-امابلدی که رفته و آمده کو؟
+بر کام رقیب لاعلاج و ناچار
+از کوی تو میروم ولی از دل نه

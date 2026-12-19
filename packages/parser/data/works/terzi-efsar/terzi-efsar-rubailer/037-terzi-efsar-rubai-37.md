@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-37
 sourceId: archive-tarzi-rubai-37
 titleAz: Rübai 37
-titleFa: میرزا ز تو غم کساری میخواهم یعنی که مسیح وارثی میخواهم
+titleFa: 'شهمار به پویه مست چون گنج روان'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,5 +13,8 @@ order: 37
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n236/mode/1up'
 status: PUBLISHED
 ---
-میرزا ز تو غم کساری میخواهم یعنی که مسیح وارثی میخواهم
-حرفت نشینده ام بچوب چینی از دست تو چوب کاری میخواهم
+شهمار به پویه مست چون گنج روان
+اصلان چو پلنگ جنگ اندر جولان
+
+لیلی شده مجنون خرامش میدان
+چشمیدن بد بدورد از صاحبشان

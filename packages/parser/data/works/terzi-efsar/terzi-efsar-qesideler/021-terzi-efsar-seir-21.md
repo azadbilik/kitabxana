@@ -2,7 +2,7 @@
 slug: terzi-efsar-seir-21
 sourceId: archive-tarzi-seir-21
 titleAz: Şeir 21
-titleFa: تِهشال
+titleFa: 'صاحبا مدتیست چون طرزی'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qesideler
 originalLang: FA
@@ -10,25 +10,32 @@ scriptDirection: RTL
 genre: POEM
 form: OTHER
 order: 21
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n283/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n280/mode/1up'
 status: PUBLISHED
 ---
-تِهشال
-اگر بار گیری بجای بدو
+صاحبا مدتیست چون طرزی
+سخن از خاکپات می‌گویم
 
-کنی قطّة نقره دوزش بسر
-به تیمار دش مهتر مهتران
+بقدومت مشرفیدم باز
+کردمی‌ام ثنات می‌گویم
 
-کشده چو بر کبوس نوع روس
-بسطل طلایش دهد شکر آب
+خویت را بربع مسکون در
+بلکه در شش جهات می‌گویم
 
-بآخر چو خر میگلد روز هو
-بیندی و در پوشیش جلّ نو
+صفت نیکذاتیت همه جا
+ای حمیده صفات ، می‌گویم
 
-جوش را به نقلی بمصری شکر
-دهد گاه کاهیدنش زعفران
+از روش‌های روح پرور تو
+باشدم تا حیات ، می‌گویم
 
-یمال و دمش شانه آبنوس
-نتقصیرد از هیچ در هیچ باب
+از تو بی منتها چو فیضیدم
+مدح بی منتهات می‌گویم
 
-همیضا بعد خدمت کاه و جو
+دجله ایده‌است یک کفت بمثل
+دیگری را فرات می‌گویم
+
+پیش طبعت به مختصر مدحم
+کی سخن از صلات می‌گویم
+
+داعیان صاحبان بجمعه که من
+روز شنبه دعات می‌گویم

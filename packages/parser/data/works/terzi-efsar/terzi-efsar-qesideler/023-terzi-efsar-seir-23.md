@@ -2,7 +2,7 @@
 slug: terzi-efsar-seir-23
 sourceId: archive-tarzi-seir-23
 titleAz: Şeir 23
-titleFa: بديما آدمى بنداشتم روز نخستينت
+titleFa: 'بحمدالله از فضل حق بحر فضلی'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qesideler
 originalLang: FA
@@ -10,23 +10,17 @@ scriptDirection: RTL
 genre: POEM
 form: OTHER
 order: 23
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n284/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n281/mode/1up'
 status: PUBLISHED
 ---
-بديما آدمى بنداشتم روز نخستينت
-توميكرگى خطايديم كه كفتم ابن بامينت
+بحمدالله از فضل حق بحر فضلی
+وزیر شهیم دل و کان در کفیده
 
-برای خاطر یوسف جمالی می عزیزمت
-و گرنه می شماریدیم از سکه‌های گرکینت
+مه مردم عصر نواب سلطان
+کز اخلاف آدم صفی اخلفیده
 
-نمي یاریم از بيم تو ديدن روى یوسف را
-ندیدی کاش پيش چشم خود چشم جهان بینت
+چو دیدم ک، عباس‌شاه این وزارت
+بسی در محلّ خودش مصرفیده
 
-همه این کز برای خاطر یوسف نمى حرفم
-و گرنه هر که غیر از من بود سوزد بسر کینت
-
-ز بس بد طینتی نفرین نیاید کار گر برتو
-و گرنه تیر آهم زندگی می هشت چندینت
-
-چه بد دیدستی ای بد بخت از طرزی مر نجاش
-که روزی میتواند خواند یاسینی بیالینت
+سؤالیدم از طرز تاریخ گفتا
+شهنشه سلیمان و او آصفیده

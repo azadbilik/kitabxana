@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-32
 sourceId: archive-tarzi-rubai-32
 titleAz: Rübai 32
-titleFa: يوم المولود روز نو روزیدم
+titleFa: 'ای صدر نشین بی‌عدیلیدنها'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -10,11 +10,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 32
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n234/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n235/mode/1up'
 status: PUBLISHED
 ---
-يوم المولود روز نو روزیدم
-از شیخ علی بندّه شاه عادل
+ای صدر نشین بی‌عدیلیدنها
+عالم ز تو در ذکر جمیلیدنها
 
-بر اسم شریف چو اضافی د چهل
-تاریخ شود همه جو مرادش حاصل
+از بزم تو روی رفتنم نیست ولی
+می‌سیلیدم دست معیلیدنها

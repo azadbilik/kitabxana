@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-1
 sourceId: archive-tarzi-rubai-1
 titleAz: Rübai 1
-titleFa: ای آنکه کسی بکنه ذات نرسد
+titleFa: 'ای آنکه کسی بکنه ذاتت نرسد'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 1
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n230/mode/1up'
 status: PUBLISHED
 ---
-ای آنکه کسی بکنه ذات نرسد
-غیر تو بخوبی صفات نرسد
+ای آنکه کسی بکنه ذاتت نرسد
+غیر تو بخوبی صفاتت نرسد
 
 وی داد رس جمله بداد طرزی
-در هر دو جهان جز التفات نرسد
+در هر دوجهان جز التفاتت نرسد

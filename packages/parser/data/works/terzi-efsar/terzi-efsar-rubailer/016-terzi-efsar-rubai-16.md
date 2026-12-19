@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-16
 sourceId: archive-tarzi-rubai-16
 titleAz: Rübai 16
-titleFa: ای کرد ه مدار خویشتن دود کشی نکت ناید ز دود بیسود کشی
+titleFa: 'ای کرده مدار خویشتن دود کشی'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,5 +13,8 @@ order: 16
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n232/mode/1up'
 status: PUBLISHED
 ---
-ای کرد ه مدار خویشتن دود کشی نکت ناید ز دود بیسود کشی
-نز دیک کسی که هوشیار است بسی می افضلد از دود کشی کود کشی
+ای کرده مدار خویشتن دود کشی
+ننگت ناید ز دود بیسود کشی
+
+نزدیک کسی که هوشیار است بسی
+می‌افضلد از دود کشی کود کشی

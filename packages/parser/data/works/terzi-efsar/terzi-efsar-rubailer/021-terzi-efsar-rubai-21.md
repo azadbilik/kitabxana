@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-21
 sourceId: archive-tarzi-rubai-21
 titleAz: Rübai 21
-titleFa: ایجان دادن چو هجر تو مُشکل نه
+titleFa: 'بر گل بنی خوار و زار و حیران ایتدی'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 21
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n233/mode/1up'
 status: PUBLISHED
 ---
-ایجان دادن چو هجر تو مُشکل نه
-در عشق تو غیر حسرتِ حاصل نه
+بر گل بنی خوار و زار و حیران ایتدی
+کوگلیمی حزین دیده‌می گریان ایتدی
 
-بر کام رقیب لاعلاج و ناچار
-از کوی تو میروم ولی از دل نه
+نرکسلری تک ایلدی بیمار بنی
+زلفی کبی حالمی پریشان ایتدی

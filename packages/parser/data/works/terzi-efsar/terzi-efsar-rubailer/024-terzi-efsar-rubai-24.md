@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-24
 sourceId: archive-tarzi-rubai-24
 titleAz: Rübai 24
-titleFa: لیلی وش من فلانه آن مست نکاه
+titleFa: 'اگننده قبای آبی آن سرو روان'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 24
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n234/mode/1up'
 status: PUBLISHED
 ---
-لیلی وش من فلانه آن مست نکاه
-زد تیرنگه برمن و وارست زراه
+اگننده قبای آبی آن سرو روان
+ظاهر زوئیده طرز طالب علمان
 
-اکنون اگر مرهم و رحم دخوبست
-ورصید صفت بسلمدم بسم الله
+اینک سخنیدنش حدیث و قرآن
+ایما و اشارتش معانی و بیان

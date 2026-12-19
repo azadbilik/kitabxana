@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-26
 sourceId: archive-tarzi-rubai-26
 titleAz: Rübai 26
-titleFa: خانانسنه سال و ماه یرام اولسون مشرق وش انده گون کبی جام اولسون
+titleFa: 'آن بازند که برده بود از دل غم من'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,5 +13,8 @@ order: 26
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n234/mode/1up'
 status: PUBLISHED
 ---
-خانانسنه سال و ماه یرام اولسون مشرق وش انده گون کبی جام اولسون
-دو رنده مدام بیله ای آم اولسون ممت چوق و دشمن بوق و معجو به مباح
+آن بازند که برده بود از دل غم من
+می‌سوزد ز زخم پنجه‌اش مرهم من
+
+بگرفت کبوتری و رفت از دستم
+یعنی که کبود پوش درماتم من

@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-2
 sourceId: archive-tarzi-rubai-2
 titleAz: Rübai 2
-titleFa: آن که ز فضل تو نمی معروفم
+titleFa: 'آنم که ز فضل تو نمی محرومم'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 2
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n230/mode/1up'
 status: PUBLISHED
 ---
-آن که ز فضل تو نمی معروفم
-هر چند که در حسابی معدومم
+آنم که ز فضل تو نمی محرومم
+هر چند که در حساب می‌معدومم
 
-نه از عجمیده ام نه هم از روم
+نه از عجمیده ام نه هم از رومم
 می خاک ره چهارده معصومم

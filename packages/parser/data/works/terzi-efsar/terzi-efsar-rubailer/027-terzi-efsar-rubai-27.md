@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-27
 sourceId: archive-tarzi-rubai-27
 titleAz: Rübai 27
-titleFa: آز بابه که برده بود از دل غم من
+titleFa: 'طرزی زبرای باشه دل تنگ مباش'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 27
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n234/mode/1up'
 status: PUBLISHED
 ---
-آز بابه که برده بود از دل غم من
-می سوزد زخم بنجه اشی مرهم من
+طرزی زبرای باشه دل تنگ مباش
+گو باشه و بند و جلغو و زنگ مباش
 
-بگرفت کبوتری و رفت از دستم
-بعنی که کبوذ پوش درهمات من
+چون سیمرغ صحبت زینلخان را
+چکانیدی در قدمش انگک مباش

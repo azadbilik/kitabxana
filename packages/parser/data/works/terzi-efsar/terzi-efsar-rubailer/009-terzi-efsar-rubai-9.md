@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-9
 sourceId: archive-tarzi-rubai-9
 titleAz: Rübai 9
-titleFa: شط العربی که روز و شب هی مدد
+titleFa: 'شط العربی که روز و شب می‌مدّد'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -13,8 +13,8 @@ order: 9
 sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n231/mode/1up'
 status: PUBLISHED
 ---
-شط العربی که روز و شب هی مدد
+شط العربی که روز و شب می‌مدّد
 ای بحر سخاوت این نه جز راست نه مد
 
 هر روز دو بار از ره صدق و صفا
-در کاه تو هی سجد د و هی مسعود
+درگاه تو می‌سجدد و می‌مسعودد

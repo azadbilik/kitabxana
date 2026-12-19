@@ -2,7 +2,7 @@
 slug: terzi-efsar-rubai-7
 sourceId: archive-tarzi-rubai-7
 titleAz: Rübai 7
-titleFa: طرزی بامید اینکه خواهد شاهید
+titleFa: 'طرزی بامید اینکه خواهد شاهید'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-rubailer
 originalLang: FA
@@ -14,7 +14,7 @@ sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n231/mode/1
 status: PUBLISHED
 ---
 طرزی بامید اینکه خواهد شاهید
-روزش همه هفته اید وهفته ماهید
+روزش همه هفته اید و هفته ماهید
 
 وزماهش را گمان سالیدن نیست
-بس کوشمه میّ که خواهد راهید
+بس گوشۀ همتّی که خواهد راهید
