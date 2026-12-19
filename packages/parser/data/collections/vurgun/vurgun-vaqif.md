@@ -2,10 +2,10 @@
 slug: vurgun-vaqif
 titleAz: Vaqif
 authorSlug: vurgun
-genre: POEM
+genre: PLAY
 originalLang: AZ_LATIN
 year: 1937
-order: 5
+order: 6
 status: DRAFT
 ---
 
