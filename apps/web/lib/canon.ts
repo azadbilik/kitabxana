@@ -261,7 +261,6 @@ export const GAPS: Record<string, string> = {
   'baba-kuhi': 'Ərəbcə sufi əsərləri («Əxbar əl-arifin», «Bidayət hal əl-Həllac»); farsca divanın müəllifliyi şübhəlidir',
   vazeh: 'Şeirlərin çoxu; Bodenştedtin «Mirzə Şəfinin nəğmələri»',
   vurgun: '«Seçilmiş əsərləri»nin V cildi (məqalə və çıxışlar)',
-  'resid-efendiyev': 'Pyeslərin bir qismi',
   'seyyad-aran': '«Soyuq Günəş»',
   qenizade: 'Əsərlərin çoxu',
 };
