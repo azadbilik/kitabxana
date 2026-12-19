@@ -3366,7 +3366,23 @@
     "wikisource": {
       "az": "Əli Nəzmi"
     },
-    "collections": []
+    "collections": [],
+    "transcribed": [
+      {
+        "file": "nezmi-seirler.md",
+        "bibid": 237181,
+        "skip": ["Kişilərimiz"],
+        "sections": [
+          {
+            "first": "Məsləhət",
+            "collection": "nezmi-seirler",
+            "titleAz": "Şe’rlər",
+            "genre": "POEM",
+            "layout": "verse"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "sahtaxtli",
@@ -6469,7 +6485,7 @@
   {"slug": "ebdulxaliq-raqi", "wikidata": false, "nameAz": "Əbdülxalıq Raqi", "nameRu": "Абдулхалыг Раги", "nameEn": "Abdulkhalyg Ragi", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "ebdulxaliq-raqi-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-ebdulxaliq-raqi", "sections": [{"first": "Ağ üzərində siyah zülf ki, vermişdü şikənc", "collection": "ebdulxaliq-raqi-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "ibrahim-zulali", "wikidata": false, "nameAz": "İbrahim Zülali", "nameRu": "Ибрагим Зулали", "nameEn": "Ibrahim Zulali", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "ibrahim-zulali-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-ibrahim-zulali", "sections": [{"first": "Düşübdü arizivə həlqə-həlqə zülf ari", "collection": "ibrahim-zulali-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "selim-seyyah", "wikidata": false, "nameAz": "Səlim Səyyah", "nameRu": "Салим Сайяг", "nameEn": "Salim Sayyah", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "selim-seyyah-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-selim-seyyah", "sections": [{"first": "Eşq", "collection": "selim-seyyah-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
-  {"slug": "azer-buzovnali", "wikidata": false, "nameAz": "Azər Buzovnalı", "nameRu": "Азар Бузовналы", "nameEn": "Azar Buzovnaly", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_LATIN"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "azer-buzovnali-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-azer-buzovnali", "sections": [{"first": "Əgərçi cazibi-ənzar e’tina degiləm", "collection": "azer-buzovnali-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "azer-buzovnali", "wikidata": false, "nameAz": "Azər Buzovnalı", "nameRu": "Азар Бузовналы", "nameEn": "Azar Buzovnaly", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_LATIN"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "azer-buzovnali-secilmis-eserleri.md", "bibid": 123275, "sections": [{"first": "Rüstəm və Bürzu", "collection": "azer-buzovnali-rustem-ve-burzu", "titleAz": "Rüstəm və Bürzu", "genre": "POEM", "layout": "verse", "chapters": true}, {"first": "Qəzəllər", "collection": "azer-buzovnali-qezeller", "titleAz": "Qəzəllər", "genre": "POEM", "layout": "verse", "stars": true}]}, {"file": "azer-buzovnali-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-azer-buzovnali", "sections": [{"first": "Əgərçi cazibi-ənzar e’tina degiləm", "collection": "azer-buzovnali-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "hasimbey-saqib", "wikidata": false, "nameAz": "Haşımbəy Saqib", "nameRu": "Гашымбай Сагиб", "nameEn": "Hashymbay Sagib", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_LATIN"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "hasimbey-saqib-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-hasimbey-saqib", "sections": [{"first": "Hicrində qalmadi dəxi səbrü qərarımız", "collection": "hasimbey-saqib-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "mirzaga-dilxun", "wikidata": false, "nameAz": "Mirzağa Dilxun", "nameRu": "Мирзага Дилхун", "nameEn": "Mirzagha Dilkhun", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "mirzaga-dilxun-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-mirzaga-dilxun", "sections": [{"first": "Bir leylivəş eşqində dil atəşlərə düşmüş", "collection": "mirzaga-dilxun-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "novruz-neyyir", "wikidata": false, "nameAz": "Novruz Neyyir", "nameRu": "Новруз Неййир", "nameEn": "Novruz Neyyir", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_LATIN"], "wikipedia": {}, "collections": [], "transcribed": [{"file": "novruz-neyyir-deyilen-soz.md", "bibid": 695016, "sourceKey": "anl-695016-novruz-neyyir", "sections": [{"first": "Ləbin fərəh gətirir könlümə şərab kimi", "collection": "novruz-neyyir-deyilen-soz", "titleAz": "Deyilən söz yadigardır", "genre": "POEM", "layout": "verse"}]}]},
