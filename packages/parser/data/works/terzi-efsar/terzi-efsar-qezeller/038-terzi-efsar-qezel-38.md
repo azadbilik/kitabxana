@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-38
 sourceId: archive-tarzi-qezel-38
 titleAz: Qəzəl 38
-titleFa: از خواب چو نرکس تو برخیزد
+titleFa: 'این چه طرز و طور مندیلیدنست'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,26 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 38
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n66/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n57/mode/1up'
 status: PUBLISHED
 ---
-از خواب چو نرکس تو برخیزد
-صد فَنّه و شور می بر انکیزد
+این چه طرز و طور مندیلیدنست
+این چه وضع و جلوهٔ تبدیلیدنست
 
-روی چومه تو نور میباشد
-زلف سیه تو مشک می بیزد
+می بسی از برگ گل نازکتر است
+کی رخت را تاب تقبیلیدنست
 
-شاید نکند باشک ما چشمت
-بیمار ز شور با نهرهیزد
+همنشینا بر طربناکی محمل
+سرخی سیمایم از سیلیدنست
 
-ساحر هر چند سامری ساند
-با غمزة یار به که نستیزد
+شرط اول در طریق عاشقی
+جامهٔ زهد وریا نیلیدنست
 
-باید که بهخویی ای رقیب از من
-کت خون حلال تیغ من ریزد
+مال بی اندازه جمعانیدنت
+محنت بسیار تحصیلیدنست
 
-بر دیش بزن بین چه هیتِزد
-بر کندی گرلکم منز طعنه
+بادهٔ انگور میلیدن دلا
+دیدهٔ هوش و خرد میلیدنست
 
-طرزی چومتاع دهر چیزی نیست
-آشفته اَو نیز نمی چیزد
+از بدان امید نیکی داشتن
+طرزیا شوره زمین بیلیدنست

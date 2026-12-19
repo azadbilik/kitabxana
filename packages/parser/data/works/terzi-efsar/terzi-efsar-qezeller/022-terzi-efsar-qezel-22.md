@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-22
 sourceId: archive-tarzi-qezel-22
 titleAz: Qəzəl 22
-titleFa: شام من برمن ترجم کرد نیست
+titleFa: 'پی فیض نوری ز خورشید رویت'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,26 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 22
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n50/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n45/mode/1up'
 status: PUBLISHED
 ---
-شام من برمن ترجم کرد نیست
-ماه من زاهم توه م کرد نیست
+پی فیض نوری ز خورشید رویت
+هلالیدم ای بدر در جستجویت
 
-ای ز ما نادیده الا هردمی
-مردمی درحق مردم کرد نیست
+دل مردمان چشم مست تو دارد
+معیب اربدورند بر گرد کویت
 
-از تکلم مرده احياییده
-ای مسیحا دم تکلم کرد نیست
+رخ ازما خدارا نگارا میوشان
+مهل تاکه میریم در آرزویت
 
-زود هیشودی ز شیر نیان شهر
-مرتر ای دیده قلز م کرد نیست
+گلیده رخت شکریده حدیثت
+جهان را بگلقند از گفتگویت
 
-یافی چون عشق بد نامید نیست
-نامهای نیک را کم کرد نیست
+بجان تو سوگند ای جان عاشق
+که دردل نداریم جز آرزویت
 
-نهمتی بهتر ز یاد دوست نیست
-اندر این نعمت تنعم کرد نیست
+پر از عرضحالیده بودم ولیکن
+سکوتیدم از نازکیهای خویت
 
-طرزی از جامی نخواهی سرخوشید
-آن خمارستی که در خم کرد نیست
+چو طرزی نمیچار چشمند اگرچه
+تماشائیانند از چار سویت

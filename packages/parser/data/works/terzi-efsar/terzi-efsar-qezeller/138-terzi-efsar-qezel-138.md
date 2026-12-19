@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-138
 sourceId: archive-tarzi-qezel-138
 titleAz: Qəzəl 138
-titleFa: عمرى از دو ر مى نگاهيدم آخر الامر شكر شاهيدم
+titleFa: 'خوشا مصاحبیدن بهمدمان ظریف'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,14 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 138
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n172/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n143/mode/1up'
 status: PUBLISHED
 ---
-عمرى از دو ر مى نگاهيدم آخر الامر شكر شاهيدم
-از حوادث كنون امينيدم كه بدرگاه شه پناهيدم
+خوشا مصاحبیدن بهمدمان ظریف
+لطیفه‌ها شنویدن زهمزبان ظریف
 
-ميتون لاف مردميد امروز كه بسگهاى شه شبهيدم
-خاكپايش براى عزّت و جاه بر سر خويشتن كلاهيدم
+قدح قدح می‌صافی زدست ساقیدن
+زمان زمان نگهیدن بدلبران ظریف
 
-طريبا كهر باى همت شاه
-ياقم كر دو روز كاهيدم
+زمن مپرس که از هیچ آگهیده نیم
+نه زان دهان خبر وهیچ نکته دان ظریف
+
+اگر سکندر وقتی که می‌پشیمانی
+زپند پیر مسر پیچ ای جوان ظریف
+
+زجا در آوردم گرچه کوه تمکینم
+ستم ظریفی بیجای همکنان ظریف
+
+چه طالع است ندانم که تلخمی کامم
+زشور دلبر شوخ شکردهان ظریف
+
+بتار مو تن زارش شباهتید هنوز
+نبسته طرزی طرفی از آن میان ظریف

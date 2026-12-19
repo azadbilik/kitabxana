@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-77
 sourceId: archive-tarzi-qezel-77
 titleAz: Qəzəl 77
-titleFa: ای لبت از چشمه کوثر الذّ
+titleFa: 'چو با غیری آن دلربا می‌شرابد'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,25 +10,29 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 77
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n108/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n88/mode/1up'
 status: PUBLISHED
 ---
-ای لبت از چشمه کوثر الذّ
-هست تماشای گل تر الذ
+چو با غیری آن دلربا می‌شرابد
+ز غیرت دل عاشقان می‌کبابد
 
-یاد دهان تو ز شکر الذّ
-از لب عناب وشت بوسه
+ز هجران سنگین دلی سیم ساقی
+دلم همچو سیماب می اضطرابد
 
-پیش من از باده احمر الذ
-گر بنگاهم برخینت مستر
+ترا زاهدا نشاء چشم مستش
+اگر شیخ صد سالهٔ می شبابد
 
-آتش لب بس مدهان دود را
-دشمنی آل پیمبر امر
+ترا چون حسابانم از خیل خاکی
+مهیده رخت سنبلت می‌سحابد
 
-نیست ز اشعار مکرّر الذ
-طرز من انصاف ده ایمدّی
+بهر سو که از مهر می‌التفاتی
+ز روی تو هر ذرّه می‌آفتابد
 
-دوسّتی حیدر صفر الذ
-یافت در این بافچه طرزی که چیست
+ز نادیدنت مردم چشم مردم
+سفیدید تا کی رخت می‌نقابد
 
-مایهٔ هر مرّ و سر هر الذّ
+نه آبی نه آبادئی در جهان است
+سما می سرابد زمین می‌خرابد
+
+نمی اختیاریم الّا اطاعت
+توابد اگر طرزیا یا عقابد

@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-120
 sourceId: archive-tarzi-qezel-120
 titleAz: Qəzəl 120
-titleFa: ای کشته از خد نک نگاهت فکار دل
+titleFa: 'هر آنکه نشئهٔ آن چشم می‌پرست استش'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,20 +10,23 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 120
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n154/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n126/mode/1up'
 status: PUBLISHED
 ---
-ای کشته از خد نک نگاهت فکار دل
-درهر نگاه صید تو می آد هزار دل
+هر آنکه نشئهٔ آن چشم می‌پرست استش
+مدام شیشهٔ دل در ره شکست استش
 
-با خیل خط هنوز نه بیوسته ولی
-دوزار دهان غنچه مثل تو عاشقان
+اسیر زلف نگاریستم که طایر دل
+شکار ناوک مژگان و چشم مست استش
 
-شمعی توهر کجا که شیب شعله ایده
-شمعا : بکلبه دلم اچهره بر فروز
+دلم زدست جفایت جلای می وطند
+چه چاره با سر زلفت که پای بست استش
 
-دل کیر بودم از دل دیوانه رستهام
-آبیده در مقابله روی دوست چشم
+ترا زجان و دل ایدوست دوستر دارم
+بجاندهی که دل وجان من بدست استش
 
-هر چند دل بای تو بر دارد از تو دل
-تا جانت هست طرزی ازاو بر مدار دل
+نه میوه ایدن زاهد زنخل قامت یار
+گناه همت کوتاه و رأی پست استش
+
+نمی‌ایچد می انکور طرزی از کف حور
+که مستی ابد از بادهٔ الست استش

@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-78
 sourceId: archive-tarzi-qezel-78
 titleAz: Qəzəl 78
-titleFa: هست ز دیدار تو طعم تماشا لذید
+titleFa: 'زاهد ار گلبن مرا بیند'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,26 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 78
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n108/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n89/mode/1up'
 status: PUBLISHED
 ---
-هست ز دیدار تو طعم تماشا لذید
-نیست ز لعل تو دور، ساغر صهبا لذید
+زاهد ار گلبن مرا بیند
+دامن از زهد خشک می‌چیند
 
-کر چه بهر مجلسی لاف حلالت زند
-کی چو لبانت بود شهد مصفا لذید
+دل که در کورهٔ محبت سوخت
+گر بود سنگ سخت میلیند
 
-بادهٔ لعل لب هوش زعشق بر د
-ورنه جهان میگرفت بانگ لذیذ الذین
+آه کان ماه جای مهر و وفا
+با من خسته گرد میکیند
 
-از نظر پاك من عشق نمى تاخدت
-راه نگاهى نماى اى بنظر ها لذیذ
+بعد سالی اگر بتشریفد
+سرو من ساعتی نمی‌شیند
 
-بيتو بهشت برين دوزخد اى حور عين
-دور ز ديدار تو توف بهرجا لذیذ
+دل و جان برد در پی دینست
+دلبر ما مگر نمی‌دیند
 
-تالخى قوتيدنش هست بسی بد مزه
-گرچه بود در مناق نعمت دنيا لذیذ
+سر عشاق کوی میداند
+آن جوان چون براسب میمیند
 
-لفظ مكرّر شده كپنه نمى تد
-گوشى كن ایگل كه هست طرز الذین
+طرزیا دست دهر قالب ما
+گاه می‌خشت و گاه میطیند

@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-143
 sourceId: archive-tarzi-qezel-143
 titleAz: Qəzəl 143
-titleFa: چرا تر میشوى
+titleFa: 'من می‌کیم که بوسم از آن روی لاله رنگ'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,20 +10,29 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 143
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n175/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n149/mode/1up'
 status: PUBLISHED
 ---
-چرا تر میشوى
-لب شیرین یار ماچیدم
+من می‌کیم که بوسم از آن روی لاله رنگ
+در بیستون شوق سری میزنم بسنگ
 
-کفت میقلمت به تیغ جفا
-بتواضع چو آنجوان باقیم
+غفلت نگر که یاد نمی از وطن کنم
+فارغ نشسته‌ایم در این کهنه دیر تنگ
 
-به تعبّس ره تبسّم بست
-از وطن تا بغرب افتادم
+تاکی بسوی ما نگهیدن به کبر و ناز
+ای ناوک نگاه تو کاری تر از خدنگ
 
-تا نهم سر بر آستانه تو
-وه که پیش تو ای پری پیکر
+جز من که دستم از رخ و زلف تو کوته است
+جمعیده در حدیقهٔ حسن تو روم و زنگ
 
-از رقیبان گریختم طرزی
-تا نکوتی زیار قاچیدم
+با ما نمی چو آینه یکرو شوی و ما
+یکسو نهاده‌ایم ز روی تو نام و ننگ
+
+الاّ تغافل تو که می زهر قاتلد
+یک نشئه میدهند مرا آشتی و جنگ
+
+طالب دلیده‌ایم نه جویای ملک و مال
+مست محبّتیم نه مست شراب و بنگ
+
+ناصح نصیحت تو نه درگیردش بگوش
+دیوانه‌ایده طرزی از آن طفل شوخ و شنگ

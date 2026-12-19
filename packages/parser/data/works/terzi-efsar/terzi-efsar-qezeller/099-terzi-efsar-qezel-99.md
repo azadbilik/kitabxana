@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-99
 sourceId: archive-tarzi-qezel-99
 titleAz: Qəzəl 99
-titleFa: بر شیفته دلشده جانا متعرّض
+titleFa: 'ای لبت از چشمهٔ کوثرالذّ'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,23 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 99
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n131/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n108/mode/1up'
 status: PUBLISHED
 ---
-بر شیفته دلشده جانا متعرّض
-کز دست تو شد بی سر و بی پا متعرّض
+ای لبت از چشمهٔ کوثرالذّ
+یاد دهان تو ز شکّرالذّ
 
-گر گرد چراغ تو چو پروانه بدرود
-بر سوخته خویش نگارا متعرّض
+گر بنگاهم برخینت مستر
+هست تماشای گل تر الذ
 
-گر حاشیه بر صفحهٔ روبت رقیمده است
-می اکملد اوراق محشاً متعرّض
+از لب عنّاب وشت بوسه
+پیش من از بادهٔ احمرالذ
 
-ای باد مبادا کسلد رشّةٔ جانم
-تندیده بر آن زلف مطرّا متعرّض
+آتش لب بس مدهان دود را
+پختهٔ حلوات باخگر الذ
 
-ای طایر کم حوصله با باز مدعوی
-صیاد جرادی بقلولا متعرّض
+طرز من انصاف ده ایمدّعی
+نیست ز اشعار مکرّر الذ
 
-حاسد بتو اردانی الفاظ مکرّر
-برطرز ترو تازةٔ طراز متعرّض
+دشمنی آل پیمبر امرّ
+دوستی حیدر صفدر الذ
+
+یافت دراین باغچه طرزی که چیست
+مایهٔ هر مرّ و سر هر الذّ

@@ -2,7 +2,7 @@
 slug: terzi-efsar-qezel-44
 sourceId: archive-tarzi-qezel-44
 titleAz: Qəzəl 44
-titleFa: دلم سیمین بری می آرزوید
+titleFa: 'خط تو سطر کتاب خجته فال فرح'
 authorSlug: terzi-efsar
 collectionSlug: terzi-efsar-qezeller
 originalLang: FA
@@ -10,23 +10,26 @@ scriptDirection: RTL
 genre: POEM
 form: GHAZAL
 order: 44
-sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n72/mode/1up'
+sourceNote: 'https://archive.org/details/DivanETarziAfsharFarsi/page/n61/mode/1up'
 status: PUBLISHED
 ---
-دلم سیمین بری می آرزوید
-که از حور و پری می ترن کوید
+خط تو سطر کتاب خجته فال فرح
+بذکر خیر تو عشاق را مقال فرح
 
-بده زان پیش کم قالب سبوید
-که گرد غم زلوح سینه شوید
+گل فرح ز تماشای چهرهات چیدم
+زجر بیار که آبیدی ای نهال فرح
 
-زهجِر هومیانان ای برادر
-تن عشاق می مانند موید
+چه مانع ازدم تیغت بشر بتی چون هست
+تو را ارادهٔ قتل و مرا خیال فرح
 
-زچشمت هر که بیمارد بنَّاچار
-هم ازلعل لبت می چاره جوید
+بروز کار فراق تو دل چنان حزنید
+که نیستش بوصالت هم احتمال فرح
 
-چو رخسار تو ماه چارده شب
-نمی درشش جهات و چار سوید
+توانگرا بتنبه ز قصهٔ قارون
+چو درزمانه زریدی همپر ببال فرح
 
-چو طرزی هر که می هجنون داز عشق
-نی لیلی وشی می کو بکوید
+مدام از قدح دور دور درد چشید
+لبی که یافت ز تیغ اجل زلال فرح
+
+مفرح لب لعلت بکام طرزی باد
+که یافتم ز کیفیتش کمال فرح
