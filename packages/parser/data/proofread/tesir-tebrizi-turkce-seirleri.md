@@ -680,7 +680,7 @@ Ki, hər həftə başındadır rücəti.
 Bu gün sahibül-əmr eylər zühur,
 Bu gündür ki, hər kimsə məğfurdur.
 
-Olub lazım onun hörməti
+Olub lazım ondan onun hörməti
 Ki, vardır Rəsulullaha nisbəti.
 
 ### Eydi-ramazan əl-mübarək

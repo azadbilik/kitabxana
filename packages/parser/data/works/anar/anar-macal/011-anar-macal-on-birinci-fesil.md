@@ -73,7 +73,7 @@ Fuad maşından düşdü. Saata baxdı, yeddiyə iyirmi dəqiqə işləmişdi. A
 
 Anaxanımgilin üç, Feyzullakilin və Qurbanın hərəsinin bir otaqları vardı.
 
-Həyətdə taxta skamyalar qoyulmuşdu, yay axşamlarında arvadlar həyəti sulayar, kişilər skamyalarda oturub nərd atar, ca içər, mırt vurardılar. Qurban da tez-tez düşərdi həyətə; gün dolanıb həyətə düşəndə Qurban kətilin küçəyə çıxarar, armudu stəkandan ca içib təsbex çevirər, küçədən gəlib-keçənlərə tamaşa edərdi... Bərk isti olanda Qurban parusin pencəyin soyunub tor maykada oturar, protezini açıb Fuada verərdi ki, evə aparsın, şalvarının sağ balağını boş qalmış yerinin üstündən salladardı, bardaş qurub oturanda kətilin altında məstlərini cütləyib yan-yana qoyardı...
+Həyətdə taxta skamyalar qoyulmuşdu, yay axşamlarında arvadlar həyəti sulayar, kişilər skamyalarda oturub nərd atar, ca içər, mırt vurardılar. Qurban da tez-tez düşərdi həyətə; gün dolanıb həyətə düşəndə Qurban kətilin küçəyə çıxarar, armudu stəkandan ca içib təsbex çevirər, küçədən gəlib-keçənlərə tamaşa edərdi... Bərk isti olanda Qurban parusin pencəyin soyunub tor maykada oturar, protezini açıb Fuada verərdi ki, evə aparsın, şalvarının sağ balağını boş qalmış ayaq yerinin üstündən salladardı, bardaş qurub oturanda kətilin altında məstlərini cütləyib yan-yana qoyardı...
 
 Qarşı şüşəbəndlərdən bir-birinə çalın-çarpaz kəndirlər çəkilmişdi, üstünə paltar asılmışdı.
 

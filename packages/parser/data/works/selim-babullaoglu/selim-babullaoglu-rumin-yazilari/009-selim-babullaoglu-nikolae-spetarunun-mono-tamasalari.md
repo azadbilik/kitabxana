@@ -59,7 +59,7 @@ Rezvan Vonku isə: “Spetaru həyat qarışısında faciəvi qorxu ilə tarazl�
 
 Vonkunun yazdığı bu fikirlər Nikolaenin həm poeziyası, həm də nəsri barədə indiyədək söylədiklərimin ən yaxşı rezümesidir.
 
-“Necə zəng etməli?” çağdaş dövrün sıxıntısını, çağdaş insanın ümidsizliyini və dəyişiklik sərindən gizli həsrətini özünəməxsus şəkildə ifadə edir. Şeir adıyla, sual qoymaqla başlayır. Amma dərhal sanki başqa bir mətləb faş olur: “Yağış haqqında bütün şeirlərdə kimi yağış yağır/ və neçə gündür darıxmağın/ bir özgə açmasını tapmaq istəyirsən, / təəccüblənirsən ki, saitlər samitlərlə/ mübahisə etmirlər / (hətta sözlərdə belə nifrət və düşmənçilik yoxdu indi)”.
+“Necə zəng etməli?” çağdaş dövrün sıxıntısını, çağdaş insanın ümidsizliyini və dəyişiklik sərindən gizli həsrətini özünəməxsus şəkildə ifadə edir. Şeir adıyla, sual qoymaqla başlayır. Amma dərhal sanki başqa bir mətləb faş olur: “Yağış haqqında bütün şeirlərdə olduğu kimi yağış yağır/ və neçə gündür darıxmağın/ bir özgə açmasını tapmaq istəyirsən, / təəccüblənirsən ki, saitlər samitlərlə/ mübahisə etmirlər / (hətta sözlərdə belə nifrət və düşmənçilik yoxdu indi)”.
 
 Zahiri təbiət hadisəsi – yağış (Allah bilir, bir insan ömründə neçənci dəfə), daxili təbiət hadisəsi (hadisəsizliyi) – sıxıntı (o da saysız-sonsuz), bütün bunların vərəqdə neçənci dəfə inikasına cəhd ki, burada da yenə yeknəsəqlik; hətta o qədər ki, saitlərlə samitlər mübahisə etmirlər (guya etməliydilər!). Axı nəsə dəyişməlidir. Sıxılan adam (kimsə; x; y; z) çıxış yolunu telefonun dəstəyini qaldırıb və məchul bir operatordan “inqilaba necə zəng etmək olar?” sualını verməkdə görür.
 

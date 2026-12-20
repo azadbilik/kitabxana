@@ -23,5 +23,5 @@ Ya ovsunsan, ya tilsimsən.
 
 Gəl oxşayım, əzizləyim,
 Səbrim yox daha gözləyim.
-Bəlkə, illər gəzdiyim
+Bəlkə yüz illər gəzdiyim
 İtik düşən qismətimsən.

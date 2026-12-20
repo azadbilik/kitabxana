@@ -511,7 +511,7 @@ dərd etmə özünə, suyu aç və dinlə səsini sən suyun...
 
 # Hilalın anlatdıqları
 
-Mən sizə, mən sizə, yox ey, mə-ən sizə
+Mən sizə, mən sizə, mən sizə, yox ey, mə-ən sizə
 anlada bilsəydim bircə hər şeyi,
 dərdim olardımı heç - siz deyin?!
 Bilirəm yorğunsunuz...ayaq üstə,

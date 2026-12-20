@@ -361,9 +361,7 @@ Bəyburanın oğluyla Qaraca Çoban ocaq başında oturub kabab yeyirdilər, şi
 
 Karvan dar bir dərəyə düşmüşdü, ağır-ağır irəliləyirdi. Bu dərə Qanlı Dərə adlanırdı. Qanlı Dərənin dibindən çay axırdı.
 
-Heybətli, nəhəng bir adam dağın yamacında otura-otura əyilib dərənin dibindən axan çaydan su içirdi. Vü heybətli azmanın sifəti eybəcər və qorxunc idi, özünün də yalnız bircə dənə gözü vardı — təpəsində. Təpəgöz böyük quldur idi, yol kəsib, karvan çapardı. Dağdan iri bir qaya yuvarlanıb gəldi, Təpəgöz çiynini qayanın qabağına verdi, itələyib onu kənara.
-
-Dərədən axan çayın üstündən kiçik bir körpü salınmışdı. Karvan həmin körpüyə tərəf irəliləyirdi.
+Heybətli, nəhəng bir adam dağın yamacında otura-otura əyilib dərənin dibindən axan çaydan su içirdi. Vü heybətli azmanın sifəti eybəcər və qorxunc idi, özünün də yalnız bircə dənə gözü vardı — təpəsində. Təpəgöz böyük quldur idi, yol kəsib, karvan çapardı. Dağdan iri bir qaya yuvarlanıb gəldi, Təpəgöz çiynini qayanın qabağına verdi, itələyib onu kənara atdı. Dərədən axan çayın üstündən kiçik bir körpü salınmışdı. Karvan həmin körpüyə tərəf irəliləyirdi.
 
 Çaydan su içən Təpəgöz zınqırovların səsini eşidib başını qaldırmadan karvanı gördü — kəlləsindəki bircə gözlə ağır yüklü dəvələrə baxdı. Karvan körpüyə çatar-çatmaz Təpəgöz dəhşətli bir nə’rə çəkdi, bu nə’rədən dağlar, daşlar lərzəyə gəldi.
 
@@ -558,7 +556,7 @@ Qaval daş çalındı. Uca dağın başında Bəkil iki tonqal qaladı. Dağdan 
 
 Bayandırın cənazəsini qaldırdılar, yerinə daş qoydular.
 
-Qəbrinin üstündə şam, Yandırdılar.
+Qəbrinin üstündə şam, çıraq Yandırdılar.
 
 Aslan yatağında, Ağça qayanın yanında igidlər cınğağ ololmuşdu. Qazan qonur atının belində atlı Oğuz igidlərinin qarşısında dayanmışdı. İgidlər ipək örkəni kəmənd kimə
 
@@ -1243,7 +1241,7 @@ Dəspinə Xatun başına döyməyə başladı:
 
 Dəspinə Xatun qaça-qaça birbaş xaqanın hüzüruna gəldi.
 
-— Kərəm elə, ulu xaqan, — dedi. — Oğuzu quyudan çıxart. Nənəçiyəzimin belini üzəcək. Yer altında pənəçiyəzimi minir-miş. Qalan ölülərimizi özüyçün işlədərmiş. Babaçığazıma verdiyim yeməkləri çəkib əlindən alıb yeyərmiş. Onun əlindən nə əlümüz, nə diri miz qurtarar. Din eşqinə, çıxar onu quyudan.
+— Kərəm elə, ulu xaqan, — dedi. — Oğuzu quyudan çıxart. Nənəçiyəzimin belini üzəcək. Yer altında pənəçiyəzimi minir-miş. Qalan ölülərimizi özüyçün işlədərmiş. Babaçığazıma verdiyim yeməkləri çəkib əlindən alıb yeyərmiş. Onun əlindən nə əlümüz, nə ölümüz, nə diri miz qurtarar. Din eşqinə, çıxar onu quyudan.
 
 Beyrək öz quyusunda oturmuşdu. Zindançı quyuya nərdivan salladı, Beyrəyi səslədi:
 
@@ -1864,7 +1862,7 @@ Qıpçaq Məlik rüsxət verdi, qopuzun gətirdilər. Tural qopuzu aldı, öpdü
 
 Yəhəri boş qalıb kişnəyəndə atıma yazıq!
 
-Oğul deyib sızlayanda, atama yazıq!
+Oğul deyib sızlayanda anama, atama yazıq!
 
 İtik qardaşıyla, itik yarına ağlayanda Künelimə yazıq!
 

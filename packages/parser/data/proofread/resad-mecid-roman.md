@@ -1131,7 +1131,7 @@ Vərəqlərdə nə günah?
 
 @@ 034
 
-Günah il əvvəl
+Günah neçə il əvvəl
 Aləmi qatandadır.
 İlk dəfə öz-özünü
 Aldadan adamdadır.
@@ -1882,7 +1882,7 @@ Ya ovsunsan, ya tilsimsən.
 
 Gəl oxşayım, əzizləyim,
 Səbrim yox daha gözləyim.
-Bəlkə, illər gəzdiyim
+Bəlkə yüz illər gəzdiyim
 İtik düşən qismətimsən.
 
 @@ 054

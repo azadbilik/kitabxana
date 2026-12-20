@@ -179,7 +179,7 @@ Rəsul Zamanın üstünə cumur. Mədinə ile Sona onun qolundan yapışır. Zam
 
 **Mədinə** — Mən öz ata evimizdə olanda hər yay bir ölkəyə gəzməyə gedərdik. Amma ailə qurandan bəri bu evdən bayıra çıxmamışam. Düzü, boğuluram, Sona xala... Axı, mən də insanam... *(Ağlayır)*.
 
-**Zaman** *(sanki öz-özünə)* — Duz... Şəkər... Dalısıyca da xarici ölkələrə səyahət. Bəs mən?.. Bəs mən nə istəyirəm? Mən... Mən isə döyüşmək arzusundayam. Mən özümə qarşı yönələn təxribatların qarşısını nı yalın əllə ala bilmirəm. Məni burada məhv etmək istəyirlər. Doğrudur, qarşı tərəfin də silahı yoxdur... Amma onlar çox usta məharətli döyüşçülərdir. Onlar məni elə-belə, silahsız-filansız öldürmək istəyirlər... Özü də yavaş-yavaş, tədricən.... Mən həmişə qəfil ölümə olmuşam... Amma bu cür ölümə alışa bilmirəm. Məni birdəfəlik öldürün... Güllə ilə vurun... Qumbara ilə partladın... Üstümdən tankla topla keçin... Amma bu cür öldürməyin məni!...
+**Zaman** *(sanki öz-özünə)* — Duz... Şəkər... Dalısıyca da xarici ölkələrə səyahət. Bəs mən?.. Bəs mən nə istəyirəm? Mən... Mən isə döyüşmək arzusundayam. Mən özümə qarşı yönələn təxribatların qarşısını nı yalın əllə ala bilmirəm. Məni burada məhv etmək istəyirlər. Doğrudur, qarşı tərəfin də silahı yoxdur... Amma onlar çox usta məharətli döyüşçülərdir. Onlar məni elə-belə, silahsız-filansız öldürmək istəyirlər... Özü də yavaş-yavaş, tədricən.... Mən həmişə qəfil ölümə hazır olmuşam... Amma bu cür ölümə alışa bilmirəm. Məni birdəfəlik öldürün... Güllə ilə vurun... Qumbara ilə partladın... Üstümdən tankla topla keçin... Amma bu cür öldürməyin məni!...
 
 Uzaqdan atəş səsləri, təyyarə uğultusu eşidilir. Zaman əli ilə qulağını tutur. Deyəsən, bu səsləri təkcə o, eşidir. Digər iştirakçılar təəccüblə ona baxır. Səslər get-gedə uzaqlaşır.
 
@@ -195,7 +195,7 @@ Uzaqdan atəş səsləri, təyyarə uğultusu eşidilir. Zaman əli ilə qulağ�
 
 **Rəsul** — İndi güllə atanların hamısı türmədədir...
 
-**Sona** — Gərək gülləni lazım yerə atasan.
+**Sona** — Gərək gülləni lazım olan yerə atasan.
 
 **Zaman** — Anam doğru deyir... Gərək güllə hədəfə atılsın... Yoxsa...
 
@@ -349,7 +349,7 @@ Zaman elə getdi.
 
 **Mədinə** — Qəribə mən yox, sənsən, Zaman... Gör bir sən hansı ölkədə, hansı cəmiyyətdə, hansı ailədə yaşayırsan? Mən bilən heç Parisdə belə, sənin kimi düşünmürlər.
 
-**Zaman** — Burada Parislik nə var ki? Mən həmişə sözün deməyə öyrənmişəm...
+**Zaman** — Burada Parislik nə var ki? Mən həmişə sözün düzünü deməyə öyrənmişəm...
 
 **Mədinə** — Sən pozğun qadınla görüşürsən, arvadına isə “sərbəstlik” *(!)* təklif edirsən. Budur sənin “düz sözün”?
 
@@ -661,7 +661,7 @@ Amma indi görürəm ki, əsil cəhənnəm orada yox, burada imiş.
 
 **Zaman** *(fikrə gedir)* — Sənin dediklərinin hamısı həqiqətdir... Amma hərənin öz həqiqəti olur bu dünyada.
 
-**Ramiz** — İndi bizə həqiqətin nə olduğunu aydınlaşdırmaq deyil. Bu saat söhbət sənin həqiqi yola qayıtmağından gedir. Bu yolun: həm əvvəli, həm də sonu sənin taleyindən keçir.
+**Ramiz** — İndi bizə həqiqətin nə olduğunu aydınlaşdırmaq lazım deyil. Bu saat söhbət sənin həqiqi yola qayıtmağından gedir. Bu yolun: həm əvvəli, həm də sonu sənin taleyindən keçir.
 
 **Zaman** — Hər halda mən öz taleyimi özüm həll etməyə qadirəm, Ramiz.
 

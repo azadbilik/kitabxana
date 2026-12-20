@@ -38,7 +38,7 @@ Tofiq:
 
 — Onlar heç vaxt yeni ili evdə qarşılamırlar.
 
-Tofiq böyük bir sirr açırmış kimi anasına xəbər verdi ki, siniflərinin qızları da öz valideynlərindən icazə alıblar, yeni ili Tofiqkildə qarşılayacaqlar. Tofiqin mərhum adlı-sanlı neft ustası Qəzənfəri hamı tanıyırdı.
+Tofiq böyük bir sirr açırmış kimi anasına xəbər verdi ki, siniflərinin qızları da öz valideynlərindən icazə alıblar, yeni ili Tofiqkildə qarşılayacaqlar. Tofiqin mərhum atasını — adlı-sanlı neft ustası Qəzənfəri hamı tanıyırdı.
 
 — Ana, bəlkə Vasifin bacısı da gəldi. O, bizim sinifdə oxumur, amma qardaşıyla o da gəlmək istəyir.
 
@@ -519,7 +519,7 @@ Demirəm ki, hamısına ali təhsil ver. Demirəm ki, hamısını doktor elə, i
 
 Sonra, həmidə, bir gün gələçək, hamısı böyüyəcək, Soyabaşa çatacaq və yuvasından qanadlanan quşlar kimi bir-bir uçub gedəcəklər. Bax, onda onlara vəfasız demə ha!
 
-Onu bil ki, hara getsələr, hansı ailəyə düşsələr, hansı mühitə düşsələr, səndən və məndən nə isə aparacaqlar, necə ki, biz də bir-birimizlə görüşəndə hərəmiz öz ata-babalarımızdan nə isə gətirmişdik. Deyəcəksən Qəzənfər yenə filosofluq eləyir. Amma bax, mən, vallah belə fikirləşirəm. Adamlar hamısı nəsil-nəsil bir-birlərinə şe verirlər. O işi ki, biri başlayır, amma qurtara bilmir, o iş itmir, batmır,
+Onu bil ki, hara getsələr, hansı ailəyə düşsələr, hansı mühitə düşsələr, səndən və məndən nə isə aparacaqlar, necə ki, biz də bir-birimizlə görüşəndə hərəmiz öz ata-babalarımızdan nə isə gətirmişdik. Deyəcəksən Qəzənfər yenə filosofluq eləyir. Amma bax, mən, vallah belə fikirləşirəm. Adamlar hamısı nəsil-nəsil bir-birlərinə bir şe verirlər. O işi ki, biri başlayır, amma qurtara bilmir, o iş itmir, batmır,
 
 @@ 015
 
@@ -953,7 +953,7 @@ Yerdə şəhər. Küçələr. Adamlar. Bu taksi. Bu taksidə dördümüz. Sürü
 
 Qəflətən maşınımız dayandı. Elə bil işıqfor yelləncək kimi üstümüzə axdı.
 
-Küçə qəndillərində — yol boyu düzülmüş işığforlarda sarı işıq qırmızıyla əvəz olurdu. Küçə qırmızı işıq dairələri. Gecənin lalələri. Soyuq, namehriban, isintisiz işıqlar.
+Küçə qəndillərində — yol boyu düzülmüş işığforlarda sarı işıq qırmızıyla əvəz olurdu. Küçə boyu — qırmızı işıq dairələri. Gecənin lalələri. Soyuq, namehriban, isintisiz işıqlar.
 
 — Demək eyib olmasın, bu vaxt o tərəflərdə sizin nə işiniz var?
 
@@ -1547,7 +1547,7 @@ O məni əsəbiləşdirməyə başlayırdı.
 
 — Yaxşı, — dedim, — çox gözəl!, bəs onda niyə əlivə fürsət düşən kimi bu əziz-xələf evi tərk etdin? — Bunu deməyimə peşman oldum. Gərək deməyəydim.
 
-O cavab vermədi. Bir neçə aydım atdı. Keçmiş evləri səmtə. Dayandı. Evləri bax bu yerdə idi. Otağı da bax burda. Pəncərəsiz otağı. Çarpayısının yanına anası köhnə xalça vurmuşdu — evdə olan ən qiymətli şey bu xalça idi. Xalça divarın rütubətindən qoruyurdu. Əsmər mənə sarı döndü.
+O cavab vermədi. Bir neçə aydım atdı. Keçmiş evləri səmtə. Dayandı. Evləri bax bu yerdə idi. Otağı da bax burda. Pəncərəsiz otağı. Çarpayısının yanına anası köhnə xalça vurmuşdu — evdə olan ən qiymətli şey bu xalça idi. Xalça Əsməri divarın rütubətindən qoruyurdu. Əsmər mənə sarı döndü.
 
 — Gedək, — dedi.
 
@@ -1657,7 +1657,7 @@ oxuya müdhiş maşınını bu yazıq, biçarə, sanki qorxusundan büzüşüb q
 
 — Bilirsən gəl nəyin sağlığına içək? Bax, sən Moskvadan uçub gəlmisən. Camalla dünyanın yarısını gəzmisiz. Amma ən yaxşı səyahət bilirsən hansıdır? Bilmirsən... Ən yaxşı Bət araq şüşəsinin boğazından dibinə səyahət etməkdir. Gəl bax bu səyahətin sağlığına içək.
 
-Bu mənim ən'ənəvi tostumdur. Kiminsə başını tovlamaq istəyəndə bu tostu deyirəm. Bəs Əsmərə niyə bunu dedim? Ancaq daha özümü saxlaya bilmirdim. Danışır, danışır, danışırdım. Deyirdim ki, heç vaxt bir adam başqasını başa düşə bilməyəcək. Deyirdim ki, allah yoxdur, amma mən bir dəfə onu eşitdim. Açarların zəngindən eşitdim. Bu açarlarla o insanları təklik kameralarında bağlayıb, indi də gəzir özüyçün, açarlarını cingildədir. Amma bu təklik kameralarında insanlar hamısı eyni şeyləri görür — ulduzları, ayı, buludları, çarmıxa çəkilmiş səmanın bir tikəsini, bir udumunu, yağışı — bizim ümumi ərazimizi. Hər adamın həqiqəti onun içində bağlıdır. Seyf kimi, şkaf kimi. Bu seyfi, bu şkafı başqası aça bilmir, çünki birinin açarı başqasına düşmür. Hər adam öləndə torpağa onun açarlarını da basdırırlar. Biz öləndə də torpağa bizi — Heç bir vaxt açılmamış şkafları basdıracaqlar.
+Bu mənim ən'ənəvi tostumdur. Kiminsə başını tovlamaq istəyəndə bu tostu deyirəm. Bəs Əsmərə niyə bunu dedim? Ancaq daha özümü saxlaya bilmirdim. Danışır, danışır, danışırdım. Deyirdim ki, heç vaxt bir adam başqasını başa düşə bilməyəcək. Deyirdim ki, allah yoxdur, amma mən bir dəfə onu eşitdim. Açarların zəngindən eşitdim. Bu açarlarla o bizi — insanları təklik kameralarında bağlayıb, indi də gəzir özüyçün, açarlarını cingildədir. Amma bu təklik kameralarında insanlar hamısı eyni şeyləri görür — ulduzları, ayı, buludları, çarmıxa çəkilmiş səmanın bir tikəsini, bir udumunu, yağışı — bizim ümumi ərazimizi. Hər adamın həqiqəti onun içində bağlıdır. Seyf kimi, şkaf kimi. Bu seyfi, bu şkafı başqası aça bilmir, çünki birinin açarı başqasına düşmür. Hər adam öləndə torpağa onun açarlarını da basdırırlar. Biz öləndə də torpağa bizi — Heç bir vaxt açılmamış şkafları basdıracaqlar.
 
 Aman allah, mən nə qədər boş-boş danışırdım. Dəm olsam da, birdən hiss elədim ki, o, mənə qulaq asmır və harasa baxır. — Hara baxırsan? — deyə mən kəskin soruşdum.
 
@@ -2649,7 +2649,7 @@ Bir qədərdən sonra padşahın hüzuruna saçı ağarmış, beli bükülmüş,
 
 Padşah mehribanlıqla:
 
-— Yaman dəyişmisən — dedi — dünyasında tanımazdım. Yə'- yə'qin çox işləyirsən. Bizim bu andıra qalmış peşəmiz adamı qocaldır — o yorğun-arğın bir ədayla əlavə etdi — mən də bu ili çox işləmişəm. Xeyli yazıb-yaratmışam. «Mənim sözüm» adlı kitab yazmışam. Bir qulaq ver.
+— Yaman dəyişmisən — dedi — dünyasında tanımazdım. Yə'- yə'qin çox işləyirsən. Bizim bu andıra qalmış peşəmiz adamı tez qocaldır — o yorğun-arğın bir ədayla əlavə etdi — mən də bu ili çox işləmişəm. Xeyli yazıb-yaratmışam. «Mənim sözüm» adlı kitab yazmışam. Bir qulaq ver.
 
 Padşah düz beş saat yarım yazdıqlarını oxudu. Şair su» durmuşdu.
 
@@ -3138,7 +3138,7 @@ Qaçdı əmisigilə.
 
 — Mül-mülkü nazad, mül-mülkü, — deyə bir ağız oxudu, sonra soruşdu: — Hə, indi bildim?
 
-Əvəz bilmədi.
+Əvəz yenə bilmədi.
 
 Əhməd:
 
@@ -3177,7 +3177,7 @@ Katibə:
 
 Katibə:
 
-— Mojet dedi.
+— Mojet bıt, dedi.
 
 — Nə?
 
@@ -4449,7 +4449,7 @@ Dostum dərindən bir ah çəkib:
 
 Gördüm dostumun sinəsi doludur. Çəkdim onu gözəl! bir bəqın xəlvət guşəsinə, iki pors morojna, bir şüşə limonad aldım, dedim, ye, iç, ürəyini boşalt.
 
-— Günlərin bir günündə, — deyə dostum sözə başladı—mən bəxtiqara da bir hekayə yazmaq fikrinə düşdüm. Gördüm hamı yazır, upravdom yazır, avtoinspektor yazır, zavmaq yazır, dedim, bala, mən kimdən əskiyəm. Götürdüm bir hekayə azdım, adını da qoydum «Birovuz». Hekayənin məzmunu bu idi ki, bir oğlan bir qızı sevir. Tərs kimi həmin qızı bir başqa oğlan da sevir. Qız da bilmir ki, könlünü bunlardan hansı birinə versin. Birinci oğlanın adını qoymuşdum Xəyal, ikinci oğlanın adını qoymuşdum Məlal. Qızın da adını qoymuşdum Macəra. Belə poetik adların bazıyam yaman. Hə, nə başını ağrıdım, əhvalat uzundur, çox mətləblərə əl atmışdım, çox mühüm məsələlər qaldırmışdım, çoxlu hadisələri əhatə etmişdim və bir xeyli ərdə təsvirləri vermişdim. Ancaq bunları daha sənə danışmıram. Hekayə bu cür qurtarırdı ki, bir gün Macəra, nəhayət insafa gəlirdi və Xəyala deyirdi ki, axşam saat düz 8-də mənə zəng vur. Xəyal düz saat 8-də telefon-avtomat budkasına girib Macəraya zəng vurur. Amma bədbəxtçilikdən telefon-avtomat xarabdır, işləmir, çıxır ikinci, üçüncü budkaya girir, tərs kimi telefonların hamısı ya çıxır, beləliklə məqamı ötürür və Macəra da belə e’tibarsız oğlandan üz döndərib o biri oğlana, yə’ni Məlala könül verir. Hekayəni çox bədii bir abzasla bitirirdim:
+— Günlərin bir günündə, — deyə dostum sözə başladı—mən bəxtiqara da bir hekayə yazmaq fikrinə düşdüm. Gördüm hamı yazır, upravdom yazır, avtoinspektor yazır, zavmaq yazır, dedim, bala, mən kimdən əskiyəm. Götürdüm bir hekayə azdım, adını da qoydum «Birovuz». Hekayənin məzmunu bu idi ki, bir oğlan bir qızı sevir. Tərs kimi həmin qızı bir başqa oğlan da sevir. Qız da bilmir ki, könlünü bunlardan hansı birinə versin. Birinci oğlanın adını qoymuşdum Xəyal, ikinci oğlanın adını qoymuşdum Məlal. Qızın da adını qoymuşdum Macəra. Belə poetik adların bazıyam yaman. Hə, nə başını ağrıdım, əhvalat uzundur, çox mətləblərə əl atmışdım, çox mühüm məsələlər qaldırmışdım, çoxlu hadisələri əhatə etmişdim və bir xeyli ərdə təbiət təsvirləri vermişdim. Ancaq bunları daha sənə danışmıram. Hekayə bu cür qurtarırdı ki, bir gün Macəra, nəhayət insafa gəlirdi və Xəyala deyirdi ki, axşam saat düz 8-də mənə zəng vur. Xəyal düz saat 8-də telefon-avtomat budkasına girib Macəraya zəng vurur. Amma bədbəxtçilikdən telefon-avtomat xarabdır, işləmir, çıxır ikinci, üçüncü budkaya girir, tərs kimi telefonların hamısı ya çıxır, beləliklə məqamı ötürür və Macəra da belə e’tibarsız oğlandan üz döndərib o biri oğlana, yə’ni Məlala könül verir. Hekayəni çox bədii bir abzasla bitirirdim:
 
 «Macərayla Məlal dənizkənarı parkın xiyabanında, salxım söyüdün altında oturmuşdular. Macəra baxışlarını yerə dikmişdi, dinib danışmırdı. Məlal da söz tapmırdı. Oğrunorrun qızın uzun saçlarına, zərif dodaqlarına, lalə kimi qızarmış yanaqlarına baxır və özünü xoşbəxt hiss edirdi. Elə bu vaxt Xəyal sahil! qayalarının üstündə heykəl kimi donu» durmuş, kükrəyən dalğalara baxır, romantik xəyalların qanadında nakam sevgisinin acı-şirin xatirələri aləminə doğru pərvaz edirdi. Ah! Macəranın qara gözlərini unutmaq olarmı?»
 
@@ -4772,7 +4772,7 @@ Feyzulla:
 
 — Bu gecə! Bu qoca! Bu ocaq! — dedi və rejissora baxdı.
 
-Rejissorun üzündə heç bir ifadə yox idi. O, maddım-mad-dım səhnəyə, məchul bir nöqtəyə baxır, sanki heç bir şey gör, heç bir şey eşitmirdi.
+Rejissorun üzündə heç bir ifadə yox idi. O, maddım-mad-dım səhnəyə, məchul bir nöqtəyə baxır, sanki heç bir şey görmür, heç bir şey eşitmirdi.
 
 Feyzulla qeyri-müəyyən bir ifadəylə:
 
@@ -6843,9 +6843,7 @@ Bəyburanın oğluyla Qaraca Çoban ocaq başında oturub kabab yeyirdilər, şi
 
 Karvan dar bir dərəyə düşmüşdü, ağır-ağır irəliləyirdi. Bu dərə Qanlı Dərə adlanırdı. Qanlı Dərənin dibindən çay axırdı.
 
-Heybətli, nəhəng bir adam dağın yamacında otura-otura əyilib dərənin dibindən axan çaydan su içirdi. Vü heybətli azmanın sifəti eybəcər və qorxunc idi, özünün də yalnız bircə dənə gözü vardı — təpəsində. Təpəgöz böyük quldur idi, yol kəsib, karvan çapardı. Dağdan iri bir qaya yuvarlanıb gəldi, Təpəgöz çiynini qayanın qabağına verdi, itələyib onu kənara.
-
-Dərədən axan çayın üstündən kiçik bir körpü salınmışdı. Karvan həmin körpüyə tərəf irəliləyirdi.
+Heybətli, nəhəng bir adam dağın yamacında otura-otura əyilib dərənin dibindən axan çaydan su içirdi. Vü heybətli azmanın sifəti eybəcər və qorxunc idi, özünün də yalnız bircə dənə gözü vardı — təpəsində. Təpəgöz böyük quldur idi, yol kəsib, karvan çapardı. Dağdan iri bir qaya yuvarlanıb gəldi, Təpəgöz çiynini qayanın qabağına verdi, itələyib onu kənara atdı. Dərədən axan çayın üstündən kiçik bir körpü salınmışdı. Karvan həmin körpüyə tərəf irəliləyirdi.
 
 Çaydan su içən Təpəgöz zınqırovların səsini eşidib başını qaldırmadan karvanı gördü — kəlləsindəki bircə gözlə ağır yüklü dəvələrə baxdı. Karvan körpüyə çatar-çatmaz Təpəgöz dəhşətli bir nə’rə çəkdi, bu nə’rədən dağlar, daşlar lərzəyə gəldi.
 
@@ -7049,7 +7047,7 @@ Qaval daş çalındı. Uca dağın başında Bəkil iki tonqal qaladı. Dağdan 
 
 Bayandırın cənazəsini qaldırdılar, yerinə daş qoydular.
 
-Qəbrinin üstündə şam, Yandırdılar.
+Qəbrinin üstündə şam, çıraq Yandırdılar.
 
 Aslan yatağında, Ağça qayanın yanında igidlər cınğağ ololmuşdu. Qazan qonur atının belində atlı Oğuz igidlərinin qarşısında dayanmışdı. İgidlər ipək örkəni kəmənd kimə
 
@@ -7759,7 +7757,7 @@ Dəspinə Xatun başına döyməyə başladı:
 
 Dəspinə Xatun qaça-qaça birbaş xaqanın hüzüruna gəldi.
 
-— Kərəm elə, ulu xaqan, — dedi. — Oğuzu quyudan çıxart. Nənəçiyəzimin belini üzəcək. Yer altında pənəçiyəzimi minir-miş. Qalan ölülərimizi özüyçün işlədərmiş. Babaçığazıma verdiyim yeməkləri çəkib əlindən alıb yeyərmiş. Onun əlindən nə əlümüz, nə diri miz qurtarar. Din eşqinə, çıxar onu quyudan.
+— Kərəm elə, ulu xaqan, — dedi. — Oğuzu quyudan çıxart. Nənəçiyəzimin belini üzəcək. Yer altında pənəçiyəzimi minir-miş. Qalan ölülərimizi özüyçün işlədərmiş. Babaçığazıma verdiyim yeməkləri çəkib əlindən alıb yeyərmiş. Onun əlindən nə əlümüz, nə ölümüz, nə diri miz qurtarar. Din eşqinə, çıxar onu quyudan.
 
 Beyrək öz quyusunda oturmuşdu. Zindançı quyuya nərdivan salladı, Beyrəyi səslədi:
 
@@ -8406,7 +8404,7 @@ Qıpçaq Məlik rüsxət verdi, qopuzun gətirdilər. Tural qopuzu aldı, öpdü
 
 Yəhəri boş qalıb kişnəyəndə atıma yazıq!
 
-Oğul deyib sızlayanda, atama yazıq!
+Oğul deyib sızlayanda anama, atama yazıq!
 
 İtik qardaşıyla, itik yarına ağlayanda Künelimə yazıq!
 
@@ -9355,7 +9353,7 @@ Küçələr bomboş idi — adamsız, maşınsız. Reklamlar sönmüş, pəncər
 
 Kəbin kağızı Fuadın pencək cibində idi... Pasport arasında... Mümkündürmü belə bir sadat, ilahi? Bu mənəmmi? Adamın da bəxti belə gətirərmi!.. Amma...
 
-Haradandı bu hiss, lap uşaq yaşlarından ona tanış idi bu qorxu, bu təlaş... Hər şey yaxşı olanda, işləri düz gələndə, necə deyərlər, bəxti gətirəndə, həmişə anlaşılmaz qorxu, təlaş, vahimə hissi altdan-altdan onun içini kəmirərdi... Nə isə baş verəcəyi, nə isə bir uğursuzluğa düçar olacağı, yaşadığı bu xoş anların, bəxtiyar saatların nə iləsə, dəhşətli bir peşmançılıqla, behranla, bədbəxtçiliklə olunacağı qorxusu... İndi də bu təlaş, anlaşılmaz, səbəbi və sirri-bilinməz nigarançılıq duyğuları Fuadın sevincinə qeyri-myan bir acı qatırdı, sədətin şirin dadına təlx bir tam verirdi... Nə üçün, nədən? Hardan idi bu qorxu, 9 əsaslanırdı bu gizli həyəcan? Birdən bir şey oldu? Nə ola bilər ax!? Səbəh toydur, toylarıdır. Dünyanın heç bir qüvvəsi bu toyun qarşısını ala bilməz, bu nikahı poza bilməz. Çox əcəb... Sonra, təyyarəylə Moskvada uçurlar... Aha, bəlkə o, təyyarədən ni-nigarandı? Qəza-filan... yux, bu daha lap ağ olar ki... Melodramə... Bərat melodrama deyil... Tay eləyəsən, yüz adamlıq tay, bütün dəm-dəstgahıyla, sonra da belə ucuz ölüm?! Amma, bir yana' baxanda, melodrama kimi, məntiq kasadlığı da var bu dünya... Bə'zən öçəlin elə qəribə, elə məntiqsiz və mə'nasız şil-tağları olur ki... Əcəl gözlə qaş arasındadır, düz deyiblər... Təsəvvür eləyirsən?! Tay, dəm-dəsgah, şadlıq, şadyanalıq... Klarnet səsi ərşə bülənd olur... Hədiyyələr, sağlıqlar, arzular, öyüdlər... «Xoşbəxt olun, qoşa qarıyın, oğullu-uşaqlı olun!» Sonra da... qaza?! «Neçə də yaraşırlar bir-birinə, kəlin, pis gözlərdən iraq, ay parçası kimidir, maşallah, bəy də deyirlər qabiliyyətli uşaqdır, allah onları bir-birinə çox görməsin... Sonra da taza? «Bəs harda yaşayacaqlar? Harda, cəqin ki, oğlangildə, yox ağəz, deyirlər oğlanın evi pisdir, heç Şövqü qoyar ki, əziz-xələf balası bir şeydən korluq çəksin... Həm də, aman-zaman bircə övladlarıdır, onu gözlərindən iraq qoymazlar, gətirərlər gədəni 3 evlərinə, maşallah, bir cəlallı ev-eşikləri var, kimə qalacaq? Beş otaqlarından ikisini verərlər cavanlara da... Yox, eşitməmisiz bəs, kooperativdə ev tikdirib qızına, bulvarın yanında təzə bina tikirlər e, bir aya hazırdır, ora köçəcəklər, qızım, sən məndən soruş». Sonra da qəza?
+Haradandı bu hiss, lap uşaq yaşlarından ona tanış idi bu qorxu, bu təlaş... Hər şey yaxşı olanda, işləri düz gələndə, necə deyərlər, bəxti gətirəndə, həmişə anlaşılmaz qorxu, təlaş, vahimə hissi altdan-altdan onun içini kəmirərdi... Nə isə baş verəcəyi, nə isə bir uğursuzluğa düçar olacağı, yaşadığı bu xoş anların, bəxtiyar saatların nə iləsə, dəhşətli bir peşmançılıqla, behranla, bədbəxtçiliklə əvəz olunacağı qorxusu... İndi də bu təlaş, anlaşılmaz, səbəbi və sirri-bilinməz nigarançılıq duyğuları Fuadın sevincinə qeyri-myan bir acı qatırdı, sədətin şirin dadına təlx bir tam verirdi... Nə üçün, nədən? Hardan idi bu qorxu, 9 əsaslanırdı bu gizli həyəcan? Birdən bir şey oldu? Nə ola bilər ax!? Səbəh toydur, toylarıdır. Dünyanın heç bir qüvvəsi bu toyun qarşısını ala bilməz, bu nikahı poza bilməz. Çox əcəb... Sonra, təyyarəylə Moskvada uçurlar... Aha, bəlkə o, təyyarədən ni-nigarandı? Qəza-filan... yux, bu daha lap ağ olar ki... Melodramə... Bərat melodrama deyil... Tay eləyəsən, yüz adamlıq tay, bütün dəm-dəstgahıyla, sonra da belə ucuz ölüm?! Amma, bir yana' baxanda, melodrama kimi, məntiq kasadlığı da var bu dünya... Bə'zən öçəlin elə qəribə, elə məntiqsiz və mə'nasız şil-tağları olur ki... Əcəl gözlə qaş arasındadır, düz deyiblər... Təsəvvür eləyirsən?! Tay, dəm-dəsgah, şadlıq, şadyanalıq... Klarnet səsi ərşə bülənd olur... Hədiyyələr, sağlıqlar, arzular, öyüdlər... «Xoşbəxt olun, qoşa qarıyın, oğullu-uşaqlı olun!» Sonra da... qaza?! «Neçə də yaraşırlar bir-birinə, kəlin, pis gözlərdən iraq, ay parçası kimidir, maşallah, bəy də deyirlər qabiliyyətli uşaqdır, allah onları bir-birinə çox görməsin... Sonra da taza? «Bəs harda yaşayacaqlar? Harda, cəqin ki, oğlangildə, yox ağəz, deyirlər oğlanın evi pisdir, heç Şövqü qoyar ki, əziz-xələf balası bir şeydən korluq çəksin... Həm də, aman-zaman bircə övladlarıdır, onu gözlərindən iraq qoymazlar, gətirərlər gədəni 3 evlərinə, maşallah, bir cəlallı ev-eşikləri var, kimə qalacaq? Beş otaqlarından ikisini verərlər cavanlara da... Yox, eşitməmisiz bəs, kooperativdə ev tikdirib qızına, bulvarın yanında təzə bina tikirlər e, bir aya hazırdır, ora köçəcəklər, qızım, sən məndən soruş». Sonra da qəza?
 
 @@ 150
 
@@ -10101,7 +10099,7 @@ amma hünərin var bir balaca Mürsəlin ayağını basdala, qıvrılıb ilan ki
 
 Yaxşı, bütün bu mülahizələrdən, mənfi-müsbətlərdən, götür-qoylardan sonra axırı hansını seçmək düz olardı: Sabiri? Mir İsmayılı? Mürsəli? Bir arxayın vaxtda macal tapıb qəti qərar vermək lazımdır.
 
-— Yaxşı, qurtardıq, — dedi. — Yarım saatdan sonra mən Nazirlər Sovetində olmalıyam. Fuad, sən yerindəsən?
+Əhməd Nəzər: — Yaxşı, qurtardıq, — dedi. — Yarım saatdan sonra mən Nazirlər Sovetində olmalıyam. Fuad, sən yerindəsən?
 
 — İndi yanımda letuçkadır. Sonra aerodroma gedəcəm. Raykomdan tapşırıblar. ADR-dən nümayəndə hey’əti gəlir. Dörddə də dəfnidir.
 
@@ -10117,7 +10115,7 @@ Hər ikisi diqqətlə bir-birinin gözlərinin içinə baxdılar. Əvvəl Əhmə
 
 @@ 170
 
-Fuad heç nə demədi, gülümsündü, amma bu tədbirin səviyyəsini, bu çıxışın əhəmiyyətini o özü də çox gözəl! dərk edirdi. İşçilər dağılışdılar, otaqda Fuadla Əhməd Nəzər qaldı. Fuad düşündü ki, məqamdır, bundan yaxşı fürsət ələ düşməyəcək. Sonraya saxlamaq lazım deyil, bu məsələni. Fuadın Əhməd Nəzərə işi düşmüşdü. Şəxsi işi. Daha doğrusu istəyirdi ki, Əhməd Nəzəroviç vəzifəsini tərk etməmişdən qabaq bu məsələni həll etsin, bu məsələ məhz onun, Əhməd Nəzəroviçin əliylə olsun. Fuad yaşadıqları evin yaxınlığında, böyür-bitişik qonşu binanın birinci mərtəbəsində özünə qaraj düzəltdirmək istəyirdi. Orada münasib bir rastvor idi, icazəsin almaq lazımdı. Amma rəis olandan sonra bu məsələni qaldırmaq yaxşı düşməzdi. İndi isə Əhməd Nəzər bu işi səssiz-küysüz həll edə bilərdi. «Heç olmasa bu fərsizdən də bir xeyir görək də»... Fuad məsələni neçə açmağı da fikirləşmişdi. Şövqün məsləhətləri kərə gəlmişdi. Şövqü: «Tutalım ki, vəzifəli bir adama şəxsi işin düşüb — deyə haçansa ona verdiyi faydalı öyüdlər sırasında belə bir situasiyanı da misal gətirmişdi — eyni zamanda həmin adamla həll eləməli ictimai bir məsələ də var. Tədbirsiz adam neçə hərəkət edər? Gələr, ümumi, ictimai işlərdən ağızdolusu danışar, sonra axıra yaxın utana-utana, çəkinə-çəkinə 3 kiçik şəxsi xahişini deyər. Bunu tədbirsiz adamlar edər. Niyə? Çünki o kiçicik şəxsi xahişini bildirən kimi, vəzifəli adamın dərhal ürəyinə gəlir: hə, aşna, elə əsl mətləbin bu imiş, ümumi, ictimai məsələlər də bəhanə imiş... Gör indi tədbirli adam neçə edir. Mərd-mərdanə açıq surətdə 83 şəxsi xahişindən başlayır. Nə olacaq, riyakarlıq nə lazım, həyatdır, hamımızın dərd-sərimiz, ehtiyacımız var: birinə ev lazımdır, birinə maşın, birinə bağ, birinə mən nə bilim telefon çəkdirmək, mebel, pianino, — nə bilim daha nə? Bəli, 6 şəxsi xahişini deyib qurtaran kimi macal vermədən: amma bu heç, bu xırda işdir, — deyir. — Düzələr düzələr, düzəlməz düzəlməz, əsas sizin yanınıza gəlməkdə məqsədim... Bəli, burda keçər ümumi, iri, ictimai məsələlərə odlu-odlu danışar. İndi gör təəssürat neçə oldu? Vəzifəli adam düşünür: insandır, həyatdır, şəxsi xahişi üçün gəlib, nə olar, amma ağlın 93 işi deyil, əsas fikri-zikri ümumi məsələlərdir bu adamın, içtimai işlərdir, xalqın mənafeyidir...»
+Fuad heç nə demədi, gülümsündü, amma bu tədbirin səviyyəsini, bu çıxışın əhəmiyyətini o özü də çox gözəl! dərk edirdi. İşçilər dağılışdılar, otaqda Fuadla Əhməd Nəzər qaldı. Fuad düşündü ki, məqamdır, bundan yaxşı fürsət ələ düşməyəcək. Sonraya saxlamaq lazım deyil, bu məsələni. Fuadın Əhməd Nəzərə işi düşmüşdü. Şəxsi işi. Daha doğrusu istəyirdi ki, Əhməd Nəzəroviç vəzifəsini tərk etməmişdən qabaq bu məsələni həll etsin, bu məsələ məhz onun, Əhməd Nəzəroviçin əliylə olsun. Fuad yaşadıqları evin yaxınlığında, böyür-bitişik qonşu binanın birinci mərtəbəsində özünə qaraj düzəltdirmək istəyirdi. Orada münasib bir rastvor idi, icazəsin almaq lazımdı. Amma rəis olandan sonra bu məsələni qaldırmaq yaxşı düşməzdi. İndi isə Əhməd Nəzər bu işi səssiz-küysüz həll edə bilərdi. «Heç olmasa bu fərsizdən də bir xeyir görək də»... Fuad məsələni neçə açmağı da fikirləşmişdi. Şövqün məsləhətləri kərə gəlmişdi. Şövqü: «Tutalım ki, vəzifəli bir adama şəxsi işin düşüb — deyə haçansa ona verdiyi faydalı öyüdlər sırasında belə bir situasiyanı da misal gətirmişdi — eyni zamanda həmin adamla həll eləməli ictimai bir məsələ də var. Tədbirsiz adam neçə hərəkət edər? Gələr, ümumi, ictimai işlərdən ağızdolusu danışar, sonra axıra yaxın utana-utana, çəkinə-çəkinə 3 kiçik şəxsi xahişini deyər. Bunu tədbirsiz adamlar belə edər. Niyə? Çünki o kiçicik şəxsi xahişini bildirən kimi, vəzifəli adamın dərhal ürəyinə gəlir: hə, aşna, elə əsl mətləbin bu imiş, ümumi, ictimai məsələlər də bəhanə imiş... Gör indi tədbirli adam neçə edir. Mərd-mərdanə açıq surətdə 83 şəxsi xahişindən başlayır. Nə olacaq, riyakarlıq nə lazım, həyatdır, hamımızın dərd-sərimiz, ehtiyacımız var: birinə ev lazımdır, birinə maşın, birinə bağ, birinə mən nə bilim telefon çəkdirmək, mebel, pianino, — nə bilim daha nə? Bəli, 6 şəxsi xahişini deyib qurtaran kimi macal vermədən: amma bu heç, bu xırda işdir, — deyir. — Düzələr düzələr, düzəlməz düzəlməz, əsas sizin yanınıza gəlməkdə məqsədim... Bəli, burda keçər ümumi, iri, ictimai məsələlərə odlu-odlu danışar. İndi gör təəssürat neçə oldu? Vəzifəli adam düşünür: insandır, həyatdır, şəxsi xahişi üçün gəlib, nə olar, amma ağlın 93 işi deyil, əsas fikri-zikri ümumi məsələlərdir bu adamın, içtimai işlərdir, xalqın mənafeyidir...»
 
 
 Bəlkə də Şövqünün reseptləri hər qapıya düşəcək açar deyildi, amma hər halda iki-üç dəfə Fuadın karına gəlmişdi. İndiysə Fuad sınaya bilmədi bu üsulu. Elə ağzını açmaq istəyirdi ki, Əhməd Nəzər qəfildən:
@@ -11094,7 +11092,7 @@ Vızbaş oqlan mikrofonu bir az da qurdaladı və deyəsən axır ki, sahmana sa
 
 @@ 196
 
-Və bütün bu illər arasında ötüb keçənlər də olmayıb heç bir vaxt. Fuad Salahlı institutda ilk gün gördüyü Fuad Sə-lahlıdır. Oqtayla onu — Balaca Fuadı mənzillərinə də’vət edən — dəhlizdə ağac kötüyü, xərəkdə gil, otaqda kips, yarımçıq büstlər, şifonerin altında boruşəkilli «Aleksandr» kağızları — layihələr, Motsart, Bax, çit paltarlı arıq Solmaz, konstruktivizm, Korbüzə, me’marlıqın estetik və funksio-nal mahiyyəti haqqında söhbətlər, konyak, limon qabıqları — Fuad Salahlı qırmızı darağını çıxarıb .başını darayır, «Kazbek» papirosunu əzib damağına qoyur. Solmaz, çit paltarlı arıq Solmaz biləyinin ardıyla şəvə kimi qara saçlarını gözünün üstündən atır, Fuad Mehdiyev Fuad — «Balaca Fuad», «adaşım» da o vaxtkı Fuaddır. Keçmişdə dayanıb, durub, donu» qalmış Fuad və bu ölüm də yalandır, onun son qətiliyinə inanılası deyil; bu nə isə müvəqqəti, ötəri, köçəri ölümdür — müvəqqəti, köçəri, ötəri nigarançılıq, azar-bezar, dərd-sər olan kimi, bu ölüm də aqibət deyil, dəyişiləsi bir haldır, davamı yenə də həyat olacaq bir aldanışdır... Əlbəttə Fuad, Mehdiyev Fuad axirət aləminə, o dünyaya-filan inanmırdı, amma adaşı Fuadla, Salahlı Fuadla bir daha görüşməyəcəyinə, nahaq olmuş bütün qəbahətləri təshih edə bilməyə-çayına, danışıb, dərdləşib, anlaşıb arada olan bütün bu hisi-pası birdəfəlik təmizləməyəcəyinə də heç cür inana bilmirdi. Həyatın irili-xırdalı bütün başqa, ağır, amma dəfi mümkün hadisələri kimi bu ölümün də təkzibini gözləyirdi elə bil... Gümanı vardı buna sanki. yumun əbədi və sonuncu nəticəliyini qavraya bilmirdi.
+Və bütün bu illər arasında ötüb keçənlər də olmayıb heç bir vaxt. Fuad Salahlı institutda ilk gün gördüyü Fuad Sə-lahlıdır. Oqtayla onu — Balaca Fuadı mənzillərinə də’vət edən — dəhlizdə ağac kötüyü, xərəkdə gil, otaqda kips, yarımçıq büstlər, şifonerin altında boruşəkilli «Aleksandr» kağızları — layihələr, Motsart, Bax, çit paltarlı arıq Solmaz, konstruktivizm, Korbüzə, me’marlıqın estetik və funksio-nal mahiyyəti haqqında söhbətlər, konyak, limon qabıqları — Fuad Salahlı qırmızı darağını çıxarıb .başını darayır, «Kazbek» papirosunu əzib damağına qoyur. Solmaz, çit paltarlı arıq Solmaz biləyinin ardıyla şəvə kimi qara saçlarını gözünün üstündən atır, Fuad Mehdiyev Fuad — «Balaca Fuad», «adaşım» da o vaxtkı Fuaddır. Keçmişdə dayanıb, durub, donu» qalmış Fuad və bu ölüm də yalandır, onun son qətiliyinə inanılası deyil; bu nə isə müvəqqəti, ötəri, köçəri ölümdür — müvəqqəti, köçəri, ötəri nigarançılıq, azar-bezar, dərd-sər olan kimi, bu ölüm də axır-aqibət deyil, dəyişiləsi bir haldır, davamı yenə də həyat olacaq bir aldanışdır... Əlbəttə Fuad, Mehdiyev Fuad axirət aləminə, o dünyaya-filan inanmırdı, amma adaşı Fuadla, Salahlı Fuadla bir daha görüşməyəcəyinə, nahaq olmuş bütün qəbahətləri təshih edə bilməyə-çayına, danışıb, dərdləşib, anlaşıb arada olan bütün bu hisi-pası birdəfəlik təmizləməyəcəyinə də heç cür inana bilmirdi. Həyatın irili-xırdalı bütün başqa, ağır, amma dəfi mümkün hadisələri kimi bu ölümün də təkzibini gözləyirdi elə bil... Gümanı vardı buna sanki. yumun əbədi və sonuncu nəticəliyini qavraya bilmirdi.
 
 Fuad bə’zi adamlar haqqında düşünəndə, öz içində onların yerini tə’yin etmək istəyəndə, onlara qiymət vermək, yaxşı-pis-liklərini ölçüb-biçmək istəyəndə qeyri-ixtiyari həmin adamların ölümünü gözləyirdi. Arzulamırdı, istəmirdi, əttövbə, allah göstərməsin, yox, sadəcə olaraq gözləyirdi. Bu, məsələn, pyesin, filmin sonunu bilmək intizarı kimi bir şey idi. lum adamları əbədiyyətə bir növ bitkin, tamamlanmış şəkildə, əməllərinin yaxşılığı-pisliyi, bədliyi-xoşluğu baxımından, qoyduğu irsin, izin, adın müəyyənliyi baxımından — yekunlaşdıraraq, nəticələyərək təqdim edir. Fuad Salahlı haqqındasa ölümüylə tamamlanmış, bitmiş bir fərd kimi düşünmək mümkün deyildi. Hər halda: Balaca Fuad belə düşünə bilmirdi. Fuad ağlında onu da qeyd etdi ki, özü haqqında Böyük Fuadla əlaqədar olaraq düşünərkən istər-istəməz özünü
 
@@ -11288,7 +11286,7 @@ Fuad maşından düşdü. Saata baxdı, yeddiyə iyirmi dəqiqə işləmişdi. A
 
 Anaxanımgilin üç, Feyzullakilin və Qurbanın hərəsinin bir otaqları vardı.
 
-Həyətdə taxta skamyalar qoyulmuşdu, yay axşamlarında arvadlar həyəti sulayar, kişilər skamyalarda oturub nərd atar, ca içər, mırt vurardılar. Qurban da tez-tez düşərdi həyətə; gün dolanıb həyətə düşəndə Qurban kətilin küçəyə çıxarar, armudu stəkandan ca içib təsbex çevirər, küçədən gəlib-keçənlərə tamaşa edərdi... Bərk isti olanda Qurban parusin pencəyin soyunub tor maykada oturar, protezini açıb Fuada verərdi ki, evə aparsın, şalvarının sağ balağını boş qalmış yerinin üstündən salladardı, bardaş qurub oturanda kətilin altında məstlərini cütləyib yan-yana qoyardı...
+Həyətdə taxta skamyalar qoyulmuşdu, yay axşamlarında arvadlar həyəti sulayar, kişilər skamyalarda oturub nərd atar, ca içər, mırt vurardılar. Qurban da tez-tez düşərdi həyətə; gün dolanıb həyətə düşəndə Qurban kətilin küçəyə çıxarar, armudu stəkandan ca içib təsbex çevirər, küçədən gəlib-keçənlərə tamaşa edərdi... Bərk isti olanda Qurban parusin pencəyin soyunub tor maykada oturar, protezini açıb Fuada verərdi ki, evə aparsın, şalvarının sağ balağını boş qalmış ayaq yerinin üstündən salladardı, bardaş qurub oturanda kətilin altında məstlərini cütləyib yan-yana qoyardı...
 
 
 Qarşı şüşəbəndlərdən bir-birinə çalın-çarpaz kəndirlər çəkilmişdi, üstünə paltar asılmışdı.
@@ -11639,7 +11637,7 @@ Fuad:
 
 — Nə bilim, vallah, yolum düşmür...
 
-— Yaxşı, de görüm oğuldan-uşaqdan var?
+— Yaxşı, de görüm oğuldan-uşaqdan nəyin var?
 
 — İki oğlum var.
 

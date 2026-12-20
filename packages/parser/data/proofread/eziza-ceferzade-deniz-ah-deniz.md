@@ -279,7 +279,7 @@ Zirək kəndindən gələn qoca seyid öz ailəsi ilə birlikdə meydanın kəna
 
 @@ 219
 
-«Bədbəxtçiliyə bax! Bilsəydim həmlidir, heç yola çıxardım?! Ya hamılıqnan xarabamızda ölərdik, ya nə olardı olardı. Qismətdən artıq yemək olmaz. Mən bu yad yerdə, ev yox, tanış yox, çölün düzündə neynəyəcəm. Birdən vaxtı-və’dəsi çatdı?!..» Dərd qocanı boğurdu. Səhərdən bəri qonşu obalara, kənd ətrafı evlərə, imarətə bir iş tapmaq, ya bir dolanacaq ümidi ilə gedən oğlu Mir Haşım da hələ gəlib çıxmamışdı. Bayaqdan bəri gözünü gedən yola zilləmiş Zivər qarı da gah dərindən köksünü ötürür, gah da olan-olmazını yığdığı düyünçədən bir tikə kiflənmiş çörək çıxarıb getdikcə rəngi daha da boğulan gəlinin əlinə dürtürdü:
+«Bədbəxtçiliyə bax! Bilsəydim həmlidir, heç yola çıxardım?! Ya hamılıqnan xarabamızda ölərdik, ya nə olardı olardı. Qismətdən artıq yemək olmaz. Mən bu yad yerdə, ev yox, tanış yox, çölün düzündə neynəyəcəm. Birdən vaxtı-və’dəsi çatdı?!..» Dərd qocanı boğurdu. Səhərdən bəri qonşu obalara, kənd ətrafı evlərə, imarətə bir iş tapmaq, ya bir dolanacaq ümidi ilə gedən oğlu Mir Haşım da hələ gəlib çıxmamışdı. Bayaqdan bəri gözünü oğlu gedən yola zilləmiş Zivər qarı da gah dərindən köksünü ötürür, gah da olan-olmazını yığdığı düyünçədən bir tikə kiflənmiş çörək çıxarıb getdikcə rəngi daha da boğulan gəlinin əlinə dürtürdü:
 
 — Ye, a baxtı qara, ye, ürəyin üzüldü. Bizim də alnımızda belə yazılıbmış.
 

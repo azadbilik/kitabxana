@@ -46,7 +46,7 @@ Tofiq:
 
 — Onlar heç vaxt yeni ili evdə qarşılamırlar.
 
-Tofiq böyük bir sirr açırmış kimi anasına xəbər verdi ki, siniflərinin qızları da öz valideynlərindən icazə alıblar, yeni ili Tofiqkildə qarşılayacaqlar. Tofiqin mərhum adlı-sanlı neft ustası Qəzənfəri hamı tanıyırdı.
+Tofiq böyük bir sirr açırmış kimi anasına xəbər verdi ki, siniflərinin qızları da öz valideynlərindən icazə alıblar, yeni ili Tofiqkildə qarşılayacaqlar. Tofiqin mərhum atasını — adlı-sanlı neft ustası Qəzənfəri hamı tanıyırdı.
 
 — Ana, bəlkə Vasifin bacısı da gəldi. O, bizim sinifdə oxumur, amma qardaşıyla o da gəlmək istəyir.
 
@@ -514,7 +514,7 @@ Demirəm ki, hamısına ali təhsil ver. Demirəm ki, hamısını doktor elə, i
 
 Sonra, həmidə, bir gün gələçək, hamısı böyüyəcək, Soyabaşa çatacaq və yuvasından qanadlanan quşlar kimi bir-bir uçub gedəcəklər. Bax, onda onlara vəfasız demə ha!
 
-Onu bil ki, hara getsələr, hansı ailəyə düşsələr, hansı mühitə düşsələr, səndən və məndən nə isə aparacaqlar, necə ki, biz də bir-birimizlə görüşəndə hərəmiz öz ata-babalarımızdan nə isə gətirmişdik. Deyəcəksən Qəzənfər yenə filosofluq eləyir. Amma bax, mən, vallah belə fikirləşirəm. Adamlar hamısı nəsil-nəsil bir-birlərinə şe verirlər. O işi ki, biri başlayır, amma qurtara bilmir, o iş itmir, batmır,
+Onu bil ki, hara getsələr, hansı ailəyə düşsələr, hansı mühitə düşsələr, səndən və məndən nə isə aparacaqlar, necə ki, biz də bir-birimizlə görüşəndə hərəmiz öz ata-babalarımızdan nə isə gətirmişdik. Deyəcəksən Qəzənfər yenə filosofluq eləyir. Amma bax, mən, vallah belə fikirləşirəm. Adamlar hamısı nəsil-nəsil bir-birlərinə bir şe verirlər. O işi ki, biri başlayır, amma qurtara bilmir, o iş itmir, batmır,
 
 Sonrakı nəslə qalır, o işi sonra gələnlər tamamlayırlar:
 

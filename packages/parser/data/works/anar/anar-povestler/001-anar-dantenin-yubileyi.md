@@ -76,7 +76,7 @@ Feyzulla:
 
 — Bu gecə! Bu qoca! Bu ocaq! — dedi və rejissora baxdı.
 
-Rejissorun üzündə heç bir ifadə yox idi. O, maddım-mad-dım səhnəyə, məchul bir nöqtəyə baxır, sanki heç bir şey gör, heç bir şey eşitmirdi.
+Rejissorun üzündə heç bir ifadə yox idi. O, maddım-mad-dım səhnəyə, məchul bir nöqtəyə baxır, sanki heç bir şey görmür, heç bir şey eşitmirdi.
 
 Feyzulla qeyri-müəyyən bir ifadəylə:
 

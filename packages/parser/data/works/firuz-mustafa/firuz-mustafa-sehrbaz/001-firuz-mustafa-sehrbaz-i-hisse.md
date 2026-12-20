@@ -31,7 +31,7 @@ Təntənəli simfonik musiqinin müşayiəti altında qalxır. Məkan abstrakt t
 
 Bunu da nəzərə almaq lazımdır ki, "dirijorluq" edən Kişi təkcə səhnədəki iştirakçıları yox, habelə zaldakıları da tamaşa boyu gipnozçü *(ekstrasens, maq və ya ya telepat)* tə’siri saxlamağa çalışır.
 
-Reproduktordan e’lan eşidilir: "Diqqət! Diqqət! Bugünkü seansda 512 öz keçmişinizə - uşaqlığınıza və gəncliyinizə qayıdacaq, o şirin, unudulmaz çağları bir daha yaşayacaqsınız. Biz sizin hamınıza istirahət arzulayırıq!".
+Reproduktordan e’lan eşidilir: "Diqqət! Diqqət! Bugünkü seansda 512 öz keçmişinizə - uşaqlığınıza və gəncliyinizə qayıdacaq, o şirin, unudulmaz çağları bir daha yaşayacaqsınız. Biz sizin hamınıza xoş istirahət arzulayırıq!".
 
 E’lan səsləndirilən zaman Kişi əl-qolunun hərəkətini müvəqqəti dərək sönmüş məş’əllərdən birinə *(soldakına)* yaxınlaşır, onu alışdırır və geri-geri addımlayıb şö’lələnən alova baxır.
 
@@ -323,7 +323,7 @@ Hər kəs xatırlasın öz keçmişini:
 
 Dünyanı nə vaxtdan dərk edirsiniz?
 
-*(Əlini əyləşən qadına sən uzadır).*
+*(Əlini zalda əyləşən qadına sən uzadır).*
 
 Məsələn, üzümü sənə tuturam:
 

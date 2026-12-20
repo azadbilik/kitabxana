@@ -36,7 +36,7 @@ O dəftərdə nə günah?
 Cırdığın, yandırdığın
 Vərəqlərdə nə günah?
 
-Günah il əvvəl
+Günah neçə il əvvəl
 Aləmi qatandadır.
 İlk dəfə öz-özünü
 Aldadan adamdadır.

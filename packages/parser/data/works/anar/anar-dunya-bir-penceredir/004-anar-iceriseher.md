@@ -88,7 +88,7 @@ Səhər erkən damların üstündə kəndirdən asılmış ağları dəniz məhi
 
 Birinci dəfə diş həkimi Qəməri ötürəndə məhləminin uşaqları yaman qeyrətə boğuldular. Qəməri yad oğlan niyə ötürür? Hamıdan çox Rəşid pərt olmuşdu.
 
-Sən demə işin içində iş varmış. Üç gündən sonra oğlan Qəmərkilə elçi göndərdi. Hərisini aldılar qızın. Allah xeyir dedilər, xoşbəxt olsunlar, qoşa qarısınlar— dedilər, oğullu-uşaqlı olsunlar — dedilər.
+Sən demə işin içində iş varmış. Üç gündən sonra oğlan Qəmərkilə elçi göndərdi. Hərisini aldılar qızın. Allah xeyir versin— dedilər, xoşbəxt olsunlar, qoşa qarısınlar— dedilər, oğullu-uşaqlı olsunlar — dedilər.
 
 Olacağa çarə yoxmuş, ay Rəşid. Qismət deyilmiş görünür. Eyvanda Qəmərin anası çubuqla yun çırpırdı. Cehizlik yorğanın yunuydu çırpırğı.
 

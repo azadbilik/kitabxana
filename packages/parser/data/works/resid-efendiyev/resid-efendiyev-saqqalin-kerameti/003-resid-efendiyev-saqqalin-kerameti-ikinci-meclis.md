@@ -86,7 +86,7 @@ Bu aralıqda Məşədi Rüstəm yerindən qalxıb, qapıdan çölə başını uz
 
 Eviniz yıxılsın, arvad gəl kimi bir qoçu yıxıbdır həyətdə kəsdirir. Ay məkşim, ay məkşim-məkşim, məkşim.
 
-Mihu-mihu, ala mihu, ala mihu, Mirzə Mihu, koko mihu evləridir dü mərtəbə. (*Hacı Söhraba sarı bir az belini əyib sağ əlini yumruğa yumub biləyini sinəsinə tərəf, sonra da Hacı Söhraba aparıb gətirir və bu sözləri lahıc dilində başını yırğalaya-yırğalaya oxuyur. Oxuyub qurtardıqdan sonra Hacı Söhrabın qabağında diz üstə çökür və əyilib saqqalından öpür.*) Belə, belə ha, bu saqqalın kəramətinə tinə qurban olum. Yoldaşlar, gəlin bir-bir bu saqqalın başına dolanın.
+Mihu-mihu, ala mihu, ala mihu, Mirzə Mihu, koko mihu evləridir dü mərtəbə. (*Hacı Söhraba sarı bir az belini əyib sağ əlini yumruğa yumub biləyini sinəsinə tərəf, sonra da Hacı Söhraba tərəf aparıb gətirir və bu sözləri lahıc dilində başını yırğalaya-yırğalaya oxuyur. Oxuyub qurtardıqdan sonra Hacı Söhrabın qabağında diz üstə çökür və əyilib saqqalından öpür.*) Belə, belə ha, bu saqqalın kəramətinə tinə qurban olum. Yoldaşlar, gəlin bir-bir bu saqqalın başına dolanın.
 
 Ziyarət edin. Sonra qismətinizi yeyin. Bu hörmət və izzət məhz bu bir şələ saqqaladır. Buna bax, buna! (*Deyib saqqalını sanballayır.*)
 

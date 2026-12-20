@@ -334,7 +334,7 @@ Bir dəfə atam mənə bir əfsanə danışdı. Yazmaq istəyirdi bu əfsanəni.
 
 Atamın danışdığı rəvayətlərdən birini yazıçı Rüstəm İbrahimbəyov «Sosialistiçeskaya industriya» qəzetinin xüsusi müxbirilə söhbətində xatırlayır:
 
-«Filmin («Bir cənub şəhərində» filmi nəzərdə tutulur— A.) ətrafında müəssisələrdə, institutlarda, idarələrdə müba-kisələr gedirdi. Və bir dəfə belə diskusiyalardan birində bizim gözəl! şairimiz Rəsul Rza pəncəsinə tikan batmış haqqında rəvayət danışdı. Təbii ki, şirin pəncəsi ağrayır-dı, irinləmişdi. Amma şirin imdada çağırdığı bütün heyvanlar həmin o yaralı yeri yalayır, tumarlayırdılar, ya dartıb çıxartmağa isə qorxurdular — axı kəskin ağrı heyvanlar padşahının qəzəbinə səbəb olardı. Nəhayət balaca bir heyvancığaz gəlir, tikanı dartıb çıxardır. Şir ağrıdan az qala öz xilaskarını öldürmək istəyir, amma yara sakit olan-dan sonra başa düşür ki, bu ağrı onun xilas olması üçün hacib imiş.
+«Filmin («Bir cənub şəhərində» filmi nəzərdə tutulur— A.) ətrafında müəssisələrdə, institutlarda, idarələrdə müba-kisələr gedirdi. Və bir dəfə belə diskusiyalardan birində bizim gözəl! şairimiz Rəsul Rza pəncəsinə tikan batmış şir haqqında rəvayət danışdı. Təbii ki, şirin pəncəsi ağrayır-dı, irinləmişdi. Amma şirin imdada çağırdığı bütün heyvanlar həmin o yaralı yeri yalayır, tumarlayırdılar, ya dartıb çıxartmağa isə qorxurdular — axı kəskin ağrı heyvanlar padşahının qəzəbinə səbəb olardı. Nəhayət balaca bir heyvancığaz gəlir, tikanı dartıb çıxardır. Şir ağrıdan az qala öz xilaskarını öldürmək istəyir, amma yara sakit olan-dan sonra başa düşür ki, bu ağrı onun xilas olması üçün hacib imiş.
 
 Bu rəvayətin çox dərin mə’nası var. Uzağı görə bilməyən adamlar bə’zən ifşaedici sənət əsərlərini qiymətləndirməyi bacarmırlar, müəllifi vətənpərvər olmamaqda təqsirləndi---1973-cü ilin sentyabrında atamla bir yerdə Moskvada Nəsimi yubileyində idik. Fikrət Əmirovun «Nəsimi dastanı» baleti Bakıda Nəsimi yubileyində bəyük uğuru qazandı. Bu baletin liberettosu mənim idi və odur ki, Moskvada Nəsimi gecəsinə gedənlər siyahısına məni də salmışdılar.
 
@@ -391,7 +391,7 @@ Dörd aydan artıq çəkən ağır azarı belə başlandı.
 
 Bu üzücü xəstəliyin bütün təfərrüatını yazmayacam. Əvvəl-əvvəl elə bil yaxşılığa doğru gedirdi — ayağında yaraya infeksiya düşmüşdü, diabet olduğu üçün əngəl açmışdı, qorxulu bir şey yox idi, amma çox heç sağalası idi.
 
-Amma noyabrın axırında halı birdən-birə kəskin şəkildə xarablaşdı, bütün göstəricilər — şəkər, azot qalığı, qan təzyiqi—təhlükəli həddə çatdı, az qala koma halına düşdü— vəziyyəti gün-gündən ağırlaşırdı, içmirdi, bir kəlmə söz deməyə taqəti yox idi.
+Amma noyabrın axırında halı birdən-birə kəskin şəkildə xarablaşdı, bütün göstəricilər — şəkər, azot qalığı, qan təzyiqi—təhlükəli həddə çatdı, az qala koma halına düşdü— vəziyyəti gün-gündən ağırlaşırdı —yemirdi, içmirdi, bir kəlmə söz deməyə taqəti yox idi.
 
 Bütün bədəni ağrıyırdı, dərmanların tə'siri nəticəsində keyişirdi, gecələr yata bilmirdi. İynə vurulan qolu abses eləmişdi, bu da ona çox əziyyət verirdi. Bir dəfə həkimlərin yanında çaşıb «abses» əvəzinə «sepsis» dedi. Həkimlər diksindilər: — nə danışırsız, allah göstərməsin, sepsis nədir, adicə absesdir — dedilər.
 
@@ -692,7 +692,7 @@ Bax, bu gün, bu cür əbədi ayrıldılar — nə biləydilər ki, son dəfə g
 
 Bu mart günündən əlli il qabaq tanış olmuş, 47 il qabaq nişanlanmış, 44 il qabaq evlənmişdilər, alınlarına yazılmış ömrün üçdə ikisini bir yerdə, bərabər r, şadlıqları da bir olmuşdu, dərdləri də...
 
-Üç övlad od, beş nəvə baba-nənəsi, yüz kitab müəllifi oldular.
+Üç övlad ata-anası od, beş nəvə baba-nənəsi, yüz kitab müəllifi oldular.
 
 Çox şəhərlər, ölkələr gəzdilər.
 
@@ -759,7 +759,7 @@ Buzovnaya bağımıza gəldik, 40 ildir ki, hər yayı bu bağda keçirirdik.
 
 ...dəniz, gömgöy dəniz, dənizin üstündə ağappaq paraşütlər, sahildə yayın axır günlərinin əlvan pioner toplantıları, uşaqlığımız, qayğısız, min bir ümidli, keçmişin yükündən azad, gələcəklə hamilə illər... qayalar, qumlar, qol-budaqlı, gen-bol kölgəli tutağacı, ən iri, ən şirin ağ tut uca, əlçatmaz budaqdadır, budaqları silkələyirik, altına süfrə tutu-rüq, tutlar, bir-bir ora tökülür, sonra hansı mərdüməzarsa dibinə əhəng töküb qurutdu bu şah tutu...
 
-...meynələr, elə bil üzlərini sığal üçün yumşaq, soyuq, nə-rın qumlara sürtən salxımlar, qoralar, bütün üzümlərdən qabaq dəyən pişraz, gilələri bütün üzümlərdən kiçik olan kişmiş üzüm, üzümlərin ən şirini ağ şanı, qara şanı, avqustun axırlarına bal kimi şipşirin şirinləşən sarıgilə, sübh obaşdandan şehli əncirlər, yaşıl qabığının içində qarpız rəngli qızartdaq əncirlər, bağımızın sərhəddindəki qamışlıq, atam qarğılardan irili-xırdalı səbətlər hörürdü, bu ustalıq ona uşaqlığından, səbət toxuyub sataraq aplələrinə əl tutduğu balaçalıq dövründən qalmışdı, səbətlərin dibinə tənək yarpaqları düzür, içinə üzüm yığıb qonum-qonşuya, ta-niş-bilişə pay göndərirdik... gecələr cırcırama səsləri, il-ildən ürüyub-artan ağcaqanadlar, yuxarı açıq eyvanda sırayla düzülmüş ağ milçətkənlər, atam gecə əl fənərini yandırıb hardansa deşik tapıb milçətkənin içinə soxulmuş hünüləri ovlayırdı... uzaq qonşuların qapılarından gələn— gözlərimizi deşən 200-lük, 300-lük elektrik lampaları, elektrik qatarının fit səsi, dənizin uğultusu, sanatori reproduktorundan eşidilən köhnə, nimdaş tanqolar, bazar günləri gündüz 2-dən 3-dək bütün ətrafı xəfif duman kimi bürüyən muğamlar, muğamların elə bil dəm alan məyeləri, oynaq tastəsnifləri, rəngləri, yenidən aramlı, uzandıqca uzanan avazları, zil zəngulələri, qəfilcə qopub qəfilcə də yatan dəli küləklər, atamın, anamın cavanlığı, nənələrimin sağ olduğu günlər, gecələrin nağılları, böyür səhbətləri, Ənvərkilin bəstəboylu, zərif qamətli anaları — İmmi xala, o biri bağ qonşumuz — Əvəz Sadığkilin ailəsi, onun oğlu və kürəkəni adaş Azərlərlə oynadığım futbol, voleybol, şahmat, nərd, Əvəz əminin məzəli zarafatları, arvadı Əfruz xalanın şirin Ordubad ləhcəsi, onların «gül adlı» qızları, Gülər, Gülnar, Gülyaz, qəflətən gecə gələn hay-küylü qonaqlarımız, kömürlü manqallar, soyuq qalmaqçün quyuya salladılmış qarpızlar, qovunlar, günü isti mətbəxdə keçən anamın arada qısaca bir vaxt tapıb istirahət etdiyi nimdaş, prujinləri cırıldayan, dəmiri paslı çarpayı, atamın əlində milçəkləri vurmaqçün bükdüyü qəzetlər... ulduzlu, aylı gecələr, kəndirdə quruyan dəniz geyimlərimiz, qumların gündüzlər yalın ayaqlarımızı yandıran hərarəti, çimərliyin duzlu gölməçələri, dənizin insanı məst edən genişliyi, gözəlliyi, ləngəri, çimməkdən sonrakı susuzluq və şor suyun çayı, ilk gənclik çağlarımda Buzovnadan Mərdəkana — Zemfiraқilin bağlarına piyada getdiyim boş, adamsız sahil yolu... Fikirlər, xəyallar, ümidlər... ömrümüzün yay çağı... hay-küylü günləri... Buzovna bağımız...
+...meynələr, elə bil üzlərini sığal üçün yumşaq, soyuq, nə-rın qumlara sürtən salxımlar, qoralar, bütün üzümlərdən qabaq dəyən pişraz, gilələri bütün üzümlərdən kiçik olan kişmiş üzüm, üzümlərin ən şirini ağ şanı, qara şanı, avqustun axırlarına bal kimi şipşirin şirinləşən sarıgilə, sübh obaşdandan şehli əncirlər, yaşıl qabığının içində qarpız rəngli qızartdaq əncirlər, bağımızın sərhəddindəki qamışlıq, atam qarğılardan irili-xırdalı səbətlər hörürdü, bu ustalıq ona uşaqlığından, səbət toxuyub sataraq aplələrinə əl tutduğu balaçalıq dövründən qalmışdı, səbətlərin dibinə tənək yarpaqları düzür, içinə üzüm yığıb qonum-qonşuya, ta-niş-bilişə pay göndərirdik... gecələr cırcırama səsləri, il-ildən ürüyub-artan ağcaqanadlar, yuxarı açıq eyvanda sırayla düzülmüş ağ milçətkənlər, atam gecə əl fənərini yandırıb hardansa deşik tapıb milçətkənin içinə soxulmuş hünüləri ovlayırdı... uzaq qonşuların qapılarından gələn— gözlərimizi deşən 200-lük, 300-lük elektrik lampaları, elektrik qatarının fit səsi, dənizin uğultusu, sanatori reproduktorundan eşidilən köhnə, nimdaş tanqolar, bazar günləri gündüz 2-dən 3-dək bütün ətrafı xəfif duman kimi bürüyən muğamlar, muğamların elə bil dəm alan məyeləri, oynaq tastəsnifləri, rəngləri, yenidən aramlı, uzandıqca uzanan avazları, zil zəngulələri, qəfilcə qopub qəfilcə də yatan dəli küləklər, atamın, anamın cavanlığı, nənələrimin sağ olduğu günlər, gecələrin nağılları, böyür səhbətləri, Ənvərkilin bəstəboylu, zərif qamətli anaları — İmmi xala, o biri bağ qonşumuz — Əvəz Sadığkilin ailəsi, onun oğlu və kürəkəni adaş Azərlərlə oynadığım futbol, voleybol, şahmat, nərd, Əvəz əminin məzəli zarafatları, arvadı Əfruz xalanın şirin Ordubad ləhcəsi, onların «gül adlı» qızları —Gülarə, Gülər, Gülnar, Gülyaz, qəflətən gecə gələn hay-küylü qonaqlarımız, kömürlü manqallar, soyuq qalmaqçün quyuya salladılmış qarpızlar, qovunlar, günü isti mətbəxdə keçən anamın arada qısaca bir vaxt tapıb istirahət etdiyi nimdaş, prujinləri cırıldayan, dəmiri paslı çarpayı, atamın əlində milçəkləri vurmaqçün bükdüyü qəzetlər... ulduzlu, aylı gecələr, kəndirdə quruyan dəniz geyimlərimiz, qumların gündüzlər yalın ayaqlarımızı yandıran hərarəti, çimərliyin duzlu gölməçələri, dənizin insanı məst edən genişliyi, gözəlliyi, ləngəri, çimməkdən sonrakı susuzluq və şor suyun çayı, ilk gənclik çağlarımda Buzovnadan Mərdəkana — Zemfiraқilin bağlarına piyada getdiyim boş, adamsız sahil yolu... Fikirlər, xəyallar, ümidlər... ömrümüzün yay çağı... hay-küylü günləri... Buzovna bağımız...
 
 81-ci ilin 27 mart günündə Buzovna bağımız bom-boş, kimsəsiz, unudulmuş, atılmış yurd yeri kimi həzin və qüssəli. Ya da bəlkə mənə elə gəlirdi.
 
@@ -1910,7 +1910,7 @@ Boris də, onun həmkarı da sözlərimi həssaslıqla qarşıladılar, amma mə
 
 Bunu duya-duya, bilə-bilə, hər halda, möcüzəyə bel bağlayırdım — ən çıxılmaz vəziyyətlərdə belə ümidlə yaşamaq insanın həm zəifliyi, həm gücüdür.
 
-Xəstənin yanına girməmişdən qabaq moskvalılar bizim həkimlərlə konsilium keçirmək üçün bir otağa çəkildilər. Abbas da onlarla getdi. Mən dəhlizdə qaldım, təkbaşıma anamın palatasına girməyə ürək eləmirdim dəfə onunla dörd gün bundan qabaq görüşmüşdüm — ayrı bir epoxada, ayrı bir həyatda, ömrün o biri tayında —o tayında ki, orda onun əri və mənim atam sağ idi...
+Xəstənin yanına girməmişdən qabaq moskvalılar bizim həkimlərlə konsilium keçirmək üçün bir otağa çəkildilər. Abbas da onlarla getdi. Mən dəhlizdə qaldım, təkbaşıma anamın palatasına girməyə ürək eləmirdim —sonuncu dəfə onunla dörd gün bundan qabaq görüşmüşdüm — ayrı bir epoxada, ayrı bir həyatda, ömrün o biri tayında —o tayında ki, orda onun əri və mənim atam sağ idi...
 
 Həkimlərin məşvərət keçirdikləri otağın qapısı dalında dayanmışdım — onlar orda indi yəqin ki, rentgen şəkillərinə baxır, analizlərlə, müxtəlif göstəricilərlə tanış olur, bir-birlərinə latın istilahları və sözləri deyir, müəyyən ümumi qənaətin qəti təsdiqinə yaxınlaşırdılar... Mən isə qapı dalında hökmü gözləyirdim, gözləyirdim və mənə elə gəlirdi ki, bu gözləməm heç bir vaxt bitib qurtarmayacaq.
 
@@ -2434,7 +2434,7 @@ O kağız nənəmdən anama qalmışdı. Anam onu qoruyub saxlamışdı. İndi h
 
 Anamın bircə xalası vardı — Cəvahir xanımın böyük bacısı Göyçək xala.. Göyçək xala əri Məşədi Süleymanla qırx il yaşamışdı,
 
-– Hərdən qəsdən sataşırdım ona, —ay deyirdim, bir kişiylə qırx il yaşamaq Kiri, az—deyirdi—ərə gedəndə, o evə ki, gəlin gedirsən, gərək ordan sənin tabutun çıxsın.
+– Hərdən qəsdən sataşırdım ona, —ay xala— deyirdim, bir kişiylə qırx il yaşamaq Kiri, az—deyirdi—ərə gedəndə, o evə ki, gəlin gedirsən, gərək ordan sənin tabutun çıxsın.
 
 Çox möhkəm prinsipləri vardı, deyirdi ki, ər arvada xəyanət edə bilər, öz işidir, amma arvad hökmən ərinə sadiq olmalıdır. «Bizim xoruz özgə damında banlasın, amma bizim damımızda özgə xoruz banlamasın».
 
@@ -2652,7 +2652,7 @@ Hara getsəydi bir həftədən, ən çoxu iki həftədən sonra öhö dönürdü
 
 Anam hamımızı — övladlarını da, nəvələrini də atamdan az istəmirdi, amma arabir də olsa tək qalmaq, öz daxili ələminə qapılmaq anamın əlçatmaz arzusuydu. O özü özüylə baş-başa qalanda heç vaxt darıxmırdı. Amma belə yalqızlıq mə-qəmləri — onunçün xülya idi. İnsanlar içində tənhalıq — tənhaliqların ən betəridir.
 
-Mənə elə gəlir ki, məsələn, tutalım Ənvər Məmmədxanlının tənhalığı—bütün ömrünü təklik içində, amma kitabları, yazılları, qeydləri arasında keçirmiş, zəngin, geniş mütaliəsinin və fenomenal yaddaşının məhsulu olan fikirlər, fikrin daxili təkamülündən doğan düşüncələr, dünya, həyat, hadisələr haqqında mülahizələr, keçmiş və müasir insanların təhlili və o sıradan özünü təhlil — ömrü bütün bunlarla dolmuş Ənvər Məmmədxanlının adamlardan təcrid olunmuş yaşayışı—hələ tənhalığın son həddi deyil. Tənhalığın son insanlar arasında keçən tənhalıqdır—gündəlik qayğılardan, min-bir məişət məsələsindən, insanın içini sümürüb sovuran adiliklərdən yoğrulmuş ömür—özünə çəkilməyə, qəlbinlə, fikrinlə, yaddaşınla, nəhayət, kitablarınla təkbətək qalmağa macal tapmayanda — bu tənhalığın, ümidsiz, işıqsız, bəhrəsiz şəklidir. Atam demişkən «kimə deyim dərdimi, dünya dolu adamdır».
+Mənə elə gəlir ki, məsələn, tutalım Ənvər Məmmədxanlının tənhalığı—bütün ömrünü təklik içində, amma kitabları, yazılları, qeydləri arasında keçirmiş, zəngin, geniş mütaliəsinin və fenomenal yaddaşının məhsulu olan fikirlər, fikrin daxili təkamülündən doğan düşüncələr, dünya, həyat, hadisələr haqqında mülahizələr, keçmiş və müasir insanların təhlili və o sıradan özünü təhlil — ömrü bütün bunlarla dolmuş Ənvər Məmmədxanlının adamlardan təcrid olunmuş yaşayışı—hələ tənhalığın son həddi deyil. Tənhalığın son həddi— insanlar arasında keçən tənhalıqdır—gündəlik qayğılardan, min-bir məişət məsələsindən, insanın içini sümürüb sovuran adiliklərdən yoğrulmuş ömür—özünə çəkilməyə, qəlbinlə, fikrinlə, yaddaşınla, nəhayət, kitablarınla təkbətək qalmağa macal tapmayanda — bu tənhalığın, ümidsiz, işıqsız, bəhrəsiz şəklidir. Atam demişkən «kimə deyim dərdimi, dünya dolu adamdır».
 
 Əksər hallarda özü-özüylə yalqız qalmaq imkanından məhrum olan anam, təbii ki, yaradıcılığın öz istəyincə vaxt ayıra bilmirdi. Nəticəsi isə yazdıqlarının yaza biləcəklərinə nisbətdə qat-qat azlığıdır. Yaradıcılıqla biz məşğul olurduq, bizim qayğılarımızı isə o çəkirdi.
 
@@ -2674,9 +2674,9 @@ Elə təxminən o günlərdə əvvəlcə «Literaturnaya qazeta»da, sonra da re
 
 Anam qədər şəhrət həvəsindən uzaq adam tapmaq çətindi, amma bu mə’lumat onu uşaq kimi sevindirirdi.
 
-– O bəstəkara mənim adımdan bir təşəkkür məktubu deyirdi.
+– O bəstəkara mənim adımdan bir təşəkkür məktubu yazın— deyirdi.
 
-Xəstəlik onu gün-gündən saralıb-soldururdu, boğazından bir tikə çörək getmirdi, əriyib çölə dönmüşdü. Ona bir qaşıq meyvə şirəsi qazancımız idi. Bir dəri qal-mışdı, bir sümük, ancaq hələ də zarafat edirdi:
+Xəstəlik onu gün-gündən saralıb-soldururdu, boğazından bir tikə çörək getmirdi, əriyib çölə dönmüşdü. Ona bir qaşıq meyvə şirəsi içirtmək— qazancımız idi. Bir dəri qal-mışdı, bir sümük, ancaq hələ də zarafat edirdi:
 
 O italyana mənim şəklimi göndərin, cavanlıq şəklimi... Amma yox, lazım deyil, italyanlar çılğın olur, bir də görərsən durdu gəldi bura, məni bu halda gördü, sözlərimə musiqi yazdığına peşman oldu.
 
@@ -2928,7 +2928,7 @@ Mayın 19-u atamın ad günüdür.
 
 Yadımdadır, bu günə açılan keçəni xəstəxanada anamın Yanında mən qalmışdım. Anam taqətdən düşdükcə, zəiflədikcə gündüz və keçənin çox hissəsini yuxuda keçirirdi, hərdən ayılıb bir-iki kəlmə söz deyir, sonra yenə mürgüləyirdi. Hor gün Rəsulu xəbər alırdı. «Qorxulu bir şey yoxdur—deyirdik— amma təzyiqi hələ də yüksəkdir, həkimlər durmağa icazə vermirlər».
 
-Yaya planlar qururdu, bir az yaxşılaşım, bağa köçərik — deyirdi kərimdir, Rəsul da o vaxta babatlaşar, Buzov-nəyə gələr, bağ həmişə düşür bizə. Tural da instituta girsin, inşallah, onun qonaqlığını özüm verəcəm.
+Yaya planlar qururdu, bir az yaxşılaşım, bağa köçərik — deyirdi —allah kərimdir, Rəsul da o vaxta babatlaşar, Buzov-nəyə gələr, bağ həmişə düşür bizə. Tural da instituta girsin, inşallah, onun qonaqlığını özüm verəcəm.
 
 Tural bu yay ali məktəbə imtahanlara hazırlaşırdı.
 
@@ -2999,7 +2999,7 @@ Xəstəxanadan çıxdım. Bazara getdim. İstəyirdim yasəmən alıb atamın m�
 
 Evlərinə gəldim, kitab rəfinin üstünə baxdım. Gördüm ki, atamın iri şəklinin yanında vaza bir dəstə yasəmən qoyu-lu». Fidan alıbmış. Özü də anamın xahişini bilmədən məhz yasəmən alıb.
 
-Saat 2-də Fəxri xiyabana yollandıq. Bir azdan sonra xeyli adam yazıçılar, alimlər, jurnalistlər.
+Saat 2-də Fəxri xiyabana yollandıq. Bir azdan sonra xeyli adam gəldi— yazıçılar, alimlər, jurnalistlər.
 
 Bu gün qəzetlərdə də atamın şe’ri çıxmışdı, axşam televiziyada onun haqqında çəkilmiş Moskva verilişini göstərəcəkdilər.
 
@@ -3262,7 +3262,7 @@ Mənim bir neçə yaxın dostum var, hamısı mənə əzizdir, on-ları heç və
 
 Ev yavaş-yavaş qohum-əqrabayla dolurdu.
 
-Yüz gün içində ev ikinci dəfə matəm libası güzgülərə qara örtük çəkilir, qonşulardan stol, stul daşınırdı.
+Yüz gün içində ev ikinci dəfə matəm libası geyinirdi— güzgülərə qara örtük çəkilir, qonşulardan stol, stul daşınırdı.
 
 Ölümü müşayət edən yüz cür iş başlanırdı...
 
@@ -3284,7 +3284,7 @@ Fikrət Qoca çıxışında:
 
 – Biz torpağınıq—dedi,—amma torpaq nec kimin deyil. Bu gün bütün Azərbaycan torpağı Rəsul Rzanın qollarıyla acı-lib Nigar xanımı qəbul edir.
 
-Yüz günün içində ikinci dəfə idi tabutun ağırlığını çiyinlərimdə niss edirdim. Cənazəni Xaqani küçəsiylə aparırdıq — bu küçəyə ömrümün min bir xatirəsi bağlıdır. Gənclik illərində bu küçəylə nişanlımı evlərinə ötürərdim, bu tində görüşünü gözləyərdim. Sonralar özümüz bu küçənin o başında ev evimizdən atamgilə, qayınanamkilə, Yazıçılar İttifaqına, iş yerimə—«Qobustan»a bu küçəylə gəlib-gedərdim.
+Yüz günün içində ikinci dəfə idi tabutun ağırlığını çiyinlərimdə niss edirdim. Cənazəni Xaqani küçəsiylə aparırdıq — bu küçəyə ömrümün min bir xatirəsi bağlıdır. Gənclik illərində bu küçəylə nişanlımı evlərinə ötürərdim, bu tində görüşünü gözləyərdim. Sonralar özümüz bu küçənin o başında ev aldıq— evimizdən atamgilə, qayınanamkilə, Yazıçılar İttifaqına, iş yerimə—«Qobustan»a bu küçəylə gəlib-gedərdim.
 
 Bu gün anamın son yolu həmin küçədən keçir.
 
@@ -3299,7 +3299,7 @@ Cənazəni qəbrə qoyanda bacılarım ora bir parça da atdılar—anam bu par�
 
 Təzə qəbrin başında, ayağında, beyründə ağaclar pıçıldaşırdılar. Bu ağacları anam özü əkdirib—anasının, nənəsinin məzarları canında.
 
-Heç nə, heç bir şey—nə otuzuncu illərin ədəbi döyüşləri, nə Moskvadakı təhsil illəri, nə müharibə, nə sonrakı dövrün ağlı-qaralı günləri nə, heç bir şey Rəsul Rzayla Nigar Rəfibəylini bir-birindən ayıra bilmədi.
+Heç nə, heç bir şey—nə otuzuncu illərin ədəbi döyüşləri, nə Moskvadakı təhsil illəri, nə müharibə, nə sonrakı dövrün ağlı-qaralı günləri —heç nə, heç bir şey Rəsul Rzayla Nigar Rəfibəylini bir-birindən ayıra bilmədi.
 
 Həyat da ayıra bilmədi onları, ölüm də—Rəsul Nigarın əlacsız-xəstəliyini, Nigar Rəsulun vəfatını bilmədi. Rəsul özü dünyada olmaya-olmaya Nigara ad günündə çiçəklər gön-dərdi, təltifatını təbrik etdi. Nigar artıq dünyadan köçmüş Rəsulun təzə şe’rlərini dinlədi, ona salam göndərdi, yasəmənlər göndərdi, onun «etinasızlığından» gileyləndi...
 
@@ -3446,7 +3446,7 @@ Xaqani küçəsindəki ZAQS idarəsinə getdim. Hər ikisinin pasportunu təhvil
 
 Həmin o pasportları ki, orda doğulma tarixləri haqda, evlənmə tarixləri haqda, mənzilləri haqda qeydlər var, Moskvanın, səfər etdikləri başqa şəhərlərin möhürləri var. Övladlarının adları var.
 
-Bütün ömürlərinin nişanələri toplanmış iki nazik kitabçanı təhvil əvəzində mənə ölümləri haqqında iki şəhadətnamə təqdim etdilər.
+Bütün ömürlərinin nişanələri toplanmış iki nazik kitabçanı təhvil verdim— əvəzində mənə ölümləri haqqında iki şəhadətnamə təqdim etdilər.
 
 Televiziyada rejissor Ramiz Mirzəyev anam haqqında çox tə’sirli bir veriliş hazırladı.
 
@@ -3480,9 +3480,9 @@ Lakin...
 
 xəfif bir təbəssüm, bir gilə göz yaşı, arzular, ümidlər qalıb.
 
-Anamın bu xırda mənşət kağızında nə təbəssüm var, nə göz yaşı, nə ümid. Hardansa gecə heç qayıdan atam üçün, adi bir mə’lumat yazıb: termos mətbəxdədir, qazanda.
+Anamın bu xırda mənşət kağızında nə təbəssüm var, nə göz yaşı, nə ümid. Hardansa gecə heç qayıdan atam üçün, adi bir mə’lumat yazıb: termos mətbəxdədir çörək—, qazanda.
 
-...bu bir əlcə kağız mənə ən qədim əlyazması qədər qiymətlidir. Atamın o gecə evə gəldiyini, қağızı gördüyünü, mətbəxə keçdiyini, termosdan çay süzdüyünü, bir parça çörək gözlərim qarşısında çanlandırıram.
+...bu bir əlcə kağız mənə ən qədim əlyazması qədər qiymətlidir. Atamın o gecə evə gəldiyini, қağızı gördüyünü, mətbəxə keçdiyini, termosdan çay süzdüyünü, bir parça çörək yediyini— gözlərim qarşısında çanlandırıram.
 
 Başımı ğırxdırmaqçün kitab pasajının yanındakı balama mə bərbərxanaya girirəm. Dəllək:
 
@@ -3686,11 +3686,11 @@ Darvazadan həyətə girib, ev qapılarını açıb otaqlara keçəndə keçirdi
 
 Həyətə düşdüm. Fidan ala-toranlıqda ağacların birinin altında tək-tənha oturmuşdu. İçəri dünyasına çəkilmişdi.
 
-Elə bil ev, həyət Onların danışıqlarıyla, nəfəsləri, addım səsləriylə, ruhlarıyla dolu idi. Yazda həyətdə ağaclar çiçək açardı, albalı dəyərdi. Payızda nar, xurma yetişərdi. Atamla-anam ildə iki-üç ay burda yaşayardılar.
+Elə bil ev, həyət Onların danışıqlarıyla, nəfəsləri, addım səsləriylə, ruhlarıyla dolu idi. Yazda həyətdə ağaclar çiçək açardı —gilas, albalı dəyərdi. Payızda nar, xurma yetişərdi. Atamla-anam ildə iki-üç ay burda yaşayardılar.
 
 Bazar günləri biz də gələrdik—ətraf nəvələrin səs-küyüylə, qışqırıqlarıyla, gülüşləriylə dolardı, balacalar ora-bura qaçışardılar.
 
-İndi buranın yeganə Onların yoxluğu idi.
+İndi buranın yeganə sakini— Onların yoxluğu idi.
 
 Bakıda, onların evlərinə toplaşarkən bə’zən bizdə belə bir qeyri-iradi illüziya oyanırdı ki, Onlar yalnız müvəqqəti yoxdurlar evdə, hardasa ayrı yerdədirlər, bəlkə elə Göyçaydadırlar.
 
@@ -3706,7 +3706,7 @@ Bakının ağır bürküsündən sonra Şuşanın saf, təmiz havasi—ciyərlə
 
 Qədim, yaraşıqlı evlərin «qaşqa suvağı», meşələrin səsərin bulağı — qeyri-ixtiyari şe’rə keçdim, çünki elə bu bulaqların adı da şe’r kimi səslənir — İsa bulağı, Saxsı bulaq,
 
-Səkili bulaq, Gəlin bulağı, Çarıq bulağı, Ayğır bulağı, Şirlan... O yanda Qırx qız dağları, bu yanda Topxana meşəsi, uzaqda Girsin zirvəsi, bu tərəfdə Bağrıqan dağı, Cıdır düzündən Daşaltı çayına enən Qırx pilləkən, İbrahim xanın sığnağı, Ağ qaya, Ərimgəldi yamacı, tayı-bərabəri olmayan xarıbülbül gülü, kəkotu, qantəpər, çobanyastığı, quzuqulağı, sarı çiçəyin ətirli çayı, gecələrin İsaq-musaq quşları, Natəvan bağında ətrafı bürüyən qızılgül rayinəsi, tez yağıb tez bitən çobanaldadan yağışlar, dərələr boyu dizin-dizin sürünüb qalxan, sonra eləcə də ehmalla çəkilən süd rəngli dümağ dumanlar, gündüzün hər vaxtında, hər yandan,
+Səkili bulaq, Gəlin bulağı, Çarıq bulağı, Ayğır bulağı, Şirlan... O yanda Qırx qız dağları, bu yanda Topxana meşəsi, uzaqda Girsin zirvəsi, bu tərəfdə Bağrıqan dağı, Cıdır düzündən Daşaltı çayına enən Qırx pilləkən, İbrahim xanın sığnağı, Ağ qaya, Ərimgəldi yamacı, tayı-bərabəri olmayan xarıbülbül gülü, kəkotu, qantəpər, çobanyastığı, quzuqulağı, sarı çiçəyin ətirli çayı, gecələrin İsaq-musaq quşları, Natəvan bağında ətrafı bürüyən qızılgül rayinəsi, tez yağıb tez bitən çobanaldadan yağışlar, dərələr boyu dizin-dizin sürünüb qalxan, sonra eləcə də ehmalla çəkilən süd rəngli dümağ dumanlar, gündüzün —gecənin hər vaxtında, hər yandan,
 
 Hər bucaqdan ucalan musiqi sədaları, radiolardan, televizorlardan, maqnitofonlardan axan, ya də məclislərdən, İsa bulağı meşəsindən, Cıdır düzündən yüksələn canlı avazlar—
 
@@ -3899,7 +3899,7 @@ Atamgilə gəlirəm. İçəri dünyam min bir anımla, xatirəylə dolur—ev di
 
 Həyat davam edir...
 
-Amma mən fotolara baxmağı da çox xoşlayıram. Heç vaxt zənn etməzdim ki, fotolar bu qədər söhbətçildir. Gecənin bir evimdə hamı yatanda, masamın siyirtməsini çəkirəm, bir qalaq foto çıxarıb ortalığa tökürəm. Tələsmədən, aramla müxtəlif illərin fotolarını nəzərdən keçirirəm.
+Amma mən fotolara baxmağı da çox xoşlayıram. Heç vaxt zənn etməzdim ki, fotolar bu qədər söhbətçildir. Gecənin bir yarısı— evimdə hamı yatanda, masamın siyirtməsini çəkirəm, bir qalaq foto çıxarıb ortalığa tökürəm. Tələsmədən, aramla müxtəlif illərin fotolarını nəzərdən keçirirəm.
 
 Bunu tez-tez etmirəm ki, duyumun təravəti itməsin, tə’siri korşalmasın. Üç ayda, dörd ayda bir...
 

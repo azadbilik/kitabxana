@@ -128,7 +128,7 @@ Ağa Məhəmməd xan:—Şiari-islamə bu iş yaxşırmı?!.. Kəndilərinə şa
 
 Kölgə:—Həşmətabal Sən nə söyləyirsən? Biz rus qadınlarını dəxi təhti-əsarətə almağa çalışıyoruz. Sənin isə dadü-fəryadına görə şərq nisvaninin naili-hürriyyət olması, binaənəleyh ortadan təəddüdi-zövcat ilə pərdəyi-istitarın qalxması içə edər?! Ağa Məhəmməd xan:—Burada rusdamı var?
 
-Kəyumərs: — Peterburq Dövlət dumasında “həqiqi rus” firqəsi ə’zasından birinin Kölgəsidir ki, İranımızda əxirən ayqır atların meydani-siyasətdə oynadıqları səyahət təriqilə tamaşaya gəlmişdir.
+Kəyumərs: — Peterburq Dövlət dumasında “həqiqi rus” firqəsi ə’zasından birinin Kölgəsidir ki, İranımızda əxirən ayqır atların meydani-siyasətdə oynadıqları oyun səyahət təriqilə tamaşaya gəlmişdir.
 
 Ağa Məhəmməd xan:—(Kölgəyə xitabən:) Əvət, “xadim” vücudinə dinə ehtiyac göstərən məsturiyyət ləğv edilməlidir!
 
@@ -186,7 +186,7 @@ Ağa Məhəmməd xan:—Şəhadətlərinə bais olduğunuz hürriyyətpərvəran
 
 Bu sözlərin üzərinə tərənnüm edən bülbül pərvaz edib gediyor. Çiçəklər soluyor, əşiyə zail oluyor. Ağa Məhəmməd xanın gözləri fərti-ziyadan xilas olub ifrat zülmətə mə”ruz qalıyor. Onun üçün bir həddi-vüsta, bir dərəcəyie’tidal yoxdur. Ya göz yaxıcı parlaq işıqlar, lar, ya göz ovucu kəsif qaranlıqlar? Zülmət içində Ağa Məhəmməd xan astar ilə ağır-ağır gözdən nihan oluyor. Əstərin ayaqları altındandan gələn ah və iniltilər gеtdіkçə uzaqlaşıb nəhayət kəsіlіyоr. Uzaqlarda dərya surətində bir sərab peyda oluyor. Eyni zamanda həzin bir səslə söylənərək rusların “Yedəkçilər nəğməsi” əşidilməyə başlıyor.
 
-Kölgə, bu bizim “ümmülvətən (Volqa) nəhrilə aşağı doğru…”—deyə başlanan milli şərqimiz Bunu söyləyən kimdir?..
+Kölgə —Aman, bu bizim “ümmülvətən (Volqa) nəhrilə aşağı doğru…”—deyə başlanan milli şərqimiz Bunu söyləyən kimdir?..
 
 Kəyumərs:—Silsileyi-Qacarın iKincisi Fətəli şah Fətəli şah yedəkçilər kibi bir gəmiyi iplə sürükləyib duruyordu. Volqa yedəkçilərіnіn alam və mұşаqqını bir tabloda göstərməyə çalışmış olan məşhur rəssam Repin bu mənzərəyi görsəydi yeni bir tablo daha yapardı: Fətəli şah ici ayağını şiddətlə geriyə dirəmiş, uzun saqqalı süpürər dərəcədə bütün vücudilə irəli doğru əgilmiş, iKi əlilə sıxı omuzundan Keçirdigi xalatın ucundakı іlməgə var qüvvətlə abanmış olduğu halda, qantər içində hərəkətіənіfе icra edərək min zəhmətlə ağır-ağır iləriləyordі. Üzündə kölgəsi məşhud idi, çəkdіgі mұşаqq və mеhәnі! Qərib şey! O іrəlіlеdіkçə dərya uzaqlaşayıordu!..
 
@@ -254,7 +254,7 @@ Leyk biədlo aman naqabeləst"
 
 Bunu düşünüb anlamalı idin!.. Bir də əzizim, üləmayi, üdəba və şüəranı himayə, hökmdarının tərəqqiyi-məmləkət yolunda bir dərəcəyə qədər düşündüklərini göstərsə də, qafiyəbazlıq edib şə’r söyləmək, bil’əks onların ümuri-səltənət üçün əql yorub çalışdıqlarına əsla dəlalət etməz!
 
-Fətəli Bən şüərayi himayə etmədimmi? Vüsal Şirazilər zamanımda yetişmədimi? Firdovsiyanə “Şahənşahnamə” yazan Fətəli xanları, Səbəi-Kaşanilər bəxş etdigim bir ləqəblə “Məliküş-şüəra” etmədimmi?
+Fətəli şah:— Bən şüərayi himayə etmədimmi? Vüsal Şirazilər zamanımda yetişmədimi? Firdovsiyanə “Şahənşahnamə” yazan Fətəli xanları, Səbəi-Kaşanilər bəxş etdigim bir ləqəblə “Məliküş-şüəra” etmədimmi?
 
 Kəyumərs:—Əgər Vüsal Şirazi sayəndə məs’ud olmuş olsa idi, “Şəbəm bemohnəto ruzəm besəd cəfa qozərəd” ** deməz idi. Bütün hünəri Firdovsiyə dadsız bir təqliddən ibarət Səba isə həqiqətən məliküş-şüəra olar idi. Şə’şəəyi-kuyi-mudahənən olmaz idi. Xeyr, xeyr, sən qətiyyən səadəti-mülk və vətən uğrunda düşünmüş adam degilә Fətəli şah:—Nədən belə kökəm ediyorsan?
 
@@ -286,7 +286,7 @@ Kəyumərs:—Gəminin homuləsi qacarların günahlarından ibarətdir. Anbarla
 
 Kölğə:—Həşmətmaəba! Göyərtənin ön qismində səf-səf düzülmüş şu qara çuvallar nədir?
 
-Kəyumərs:—Onlar çuval deyildir. Onlar nisvanı-İranın tərzi-təsəttürünə məxsus çarşaflara bürünmüş xanımlardır ki, cümləsi Fətəli şahın zövcələri idi. Sayınız! Ədədləri tam əlli səkkizdir. Dövri-cahiliyyətdəki müşrik hökmdarlar belə bu qədər nisapərəst, təəddüdi-zövcətə bu dərəcə mail və rağib deyildilər.
+Kəyumərs:—Onlar çuval deyildir. Onlar nisvanı-İranın tərzi-təsəttürünə məxsus çarşaflara bürünmüş xanımlardır ki, cümləsi Fətəli şahın zövcələri idi. Sayınız! Ədədləri tam yüz əlli səkkizdir. Dövri-cahiliyyətdəki müşrik hökmdarlar belə bu qədər nisapərəst, təəddüdi-zövcətə bu dərəcə mail və rağib deyildilər.
 
 Qur’ani-əzimüş-şanda Sureyi-Nisada buyurulur ki, “Fə’in xiftum əllə tə’ dilu fəvahidətən”, yə’ni “Ədalətsizlikdən qorxursunuzsa, bir zövcə alınız…”
 
@@ -300,7 +300,7 @@ Kölgə:—Səhih! Onları mütənəzzir saraylarda millətin parası ilə şaha
 
 Kəyumərs (Kölgəyə xitabən):—Sizin ədibi-şəhiriniz qraf Tolstoy cənabları “E'tirafat” nam əsərində “həzar zən” yə'ni “min zövcə” sahibi bulunan Süleymanın əfkarı və məsakinindən”” bəhs edərək deyir ki, “insanlar unudurlar ki, bir kişinin 1000 qadını təhti-təsərrüfünə alması, ata yanda min kişinin bir zövcədən dəxi məhrum qalması deməkdir”.
 
-Bu qövlə görə Fətəli şah 158 qadını təhti-izdivacına almaqla İran əhlindən 157 qədər kişiyə qədr edib, bunları səadəti-ailədən məhrum eləmişdir!.. Bizzat İranı dəxi qədr edilmişdir. Bu qadınlar ayrı-ayrı birər qocaya irmiş olsaydılar, dünyaya hesabi-vüsta üzrə hər biri beş-altı, ümumi isə min qədər övlad gətirmiş bulunacaq və bunların da təkəssürü sayəsində İranzəmin bir xeyli nüfus qazanmış olacaqdı. Halbuki, şu 158 qadından Fətəli şahın altmış zükür və qırx səkkizzi ünas olaraq ancaq 108 övladı olmuşdu ki, bu hesaba görə hər qadın başına yarımdan bir az ziyadə çocuq düşüyor. Bədihi bir əmrdir ki, şu yüz səkkiz xatunun özləri haqqında dəxi böyük bir zülm rəva görülmüşdür. Zira hər xatunun hisseyi-məhəbbətinə tinə tam bir qəlb, yaxud heç olmazsa qəlbin dörd bətnindən biri isabət edəcək yerdə, hər bir banu qəlbinin 158-də biri ilə ixtifayə məcbur olmuşdur.
+Bu qövlə görə Fətəli şah 158 qadını təhti-izdivacına almaqla İran əhlindən 157 qədər kişiyə qədr edib, bunları səadəti-ailədən məhrum eləmişdir!.. Bizzat İranı dəxi qədr edilmişdir. Bu qadınlar ayrı-ayrı birər qocaya irmiş olsaydılar, dünyaya hesabi-vüsta üzrə hər biri beş-altı, ümumi isə min qədər övlad gətirmiş bulunacaq və bunların da təkəssürü sayəsində İranzəmin bir xeyli nüfus qazanmış olacaqdı. Halbuki, şu 158 qadından Fətəli şahın altmış zükür və qırx səkkizzi ünas olaraq ancaq 108 övladı olmuşdu ki, bu hesaba görə hər qadın başına yarımdan bir az ziyadə çocuq düşüyor. Bədihi bir əmrdir ki, şu yüz əlli səkkiz xatunun özləri haqqında dəxi böyük bir zülm rəva görülmüşdür. Zira hər xatunun hisseyi-məhəbbətinə tinə tam bir qəlb, yaxud heç olmazsa qəlbin dörd bətnindən biri isabət edəcək yerdə, hər bir banu qəlbinin 158-də biri ilə ixtifayə məcbur olmuşdur.
 
 Şeyx Fəzlüllah (özünə):—Bu sözlər həp səfsətəyə bənziyor. (Uca səslə) Nə mə'lum! Bəlkə Fətəli şahın sineyi-məhəbbətində 158 qəlb var idi.
 
@@ -316,7 +316,7 @@ Kəyumərs:—Onun təşair edərək “eşq və sevdadan”, “dil və dildard
 
 Bir işarəyə müntəzir imişlər kibi 158 qadının cümləsi birdən ayağa qalxıb rubənd ilə çarşafı üzərlərindən atırlar. Eyni zamanda gəmiyi tonadan minlərcə qəndillərdən rəngarəng işıqlar bunların üzərinə əksəndaz olmaqla atlas və zibadan, zər və zərbaf və cəvahirdən ibarət əlbisə və təzyinatları, təzyinatları ilə bərabər hüsn və anları şə’şəəpaş olur. Şu məhruyanı-İran, gürcü, türk, kürd, fars gözəllərinin nümunələri idi.
 
-Tərəqqisinin iqtizası olaraq bə’ziləri haqqında demək olurdu ki, mə’bəd yıxılmış, mehrab yerindədir. Cümləsi həmavaz olub bir ağızdan dedilər ki, xürreyi-ərzdə ən geri qalan yer məmaliki-islamiyyadır. Məmaliki-islamiyyənin ən bədbəxt ölkəsi İrandır. İranın ən bədbəxt məxluqu tayifeyi-nisvandır. Nisvanın da ən bədbəxtləri bizlər idik. İslamda rahbaniyyət yox əksərimiz Fətəli şahın “hərəmxana” namə verdigi manastırda cəbrən rahibəligə, sovmiənişin olmağa məhkum idik. Fətəli şahın bığını, saqqalını sənədə bir kərə ya görər ya görməz idik. Hüquqi-nisvaniyyəmizin himayəsini məmləxətinin harisi-qanuni-ədalət olacaq hakimindən bəklərxan bizlərə bil’əks hakimin özü zülm edib sarayında əsir etmişdi. birimizə büğz və ədavət içində keçiyordu. Həyatımızı dəmbədəm kin və həsəd, qısqanclıq hissləri zəhərliyordi.
+Tərəqqisinin iqtizası olaraq bə’ziləri haqqında demək olurdu ki, mə’bəd yıxılmış, mehrab yerindədir. Cümləsi həmavaz olub bir ağızdan dedilər ki, xürreyi-ərzdə ən geri qalan yer məmaliki-islamiyyadır. Məmaliki-islamiyyənin ən bədbəxt ölkəsi İrandır. İranın ən bədbəxt məxluqu tayifeyi-nisvandır. Nisvanın da ən bədbəxtləri bizlər idik. İslamda rahbaniyyət yox ikən əksərimiz Fətəli şahın “hərəmxana” namə verdigi manastırda cəbrən rahibəligə, sovmiənişin olmağa məhkum idik. Fətəli şahın bığını, saqqalını sənədə bir kərə ya görər ya görməz idik. Hüquqi-nisvaniyyəmizin himayəsini məmləxətinin harisi-qanuni-ədalət olacaq hakimindən bəklərxan bizlərə bil’əks hakimin özü zülm edib sarayında əsir etmişdi. birimizə büğz və ədavət içində keçiyordu. Həyatımızı dəmbədəm kin və həsəd, qısqanclıq hissləri zəhərliyordi.
 
 Əhaliyi İranın nisfi demək olan millət analarını bu hallara düçar edən Qacar hökmdarlarından menafə’i-vətən naminə nə uma bilir?.. Eşitdigimizə görə Bakı İslam xanımları hüquqi-nisvaniyyə-islamiyyənin müdafiəsini tələb yollu Türkiyə məclisi-məb’usanna bir teleqraf kəşidə etmişlər. Mə”ruz olunmuş olduğumuz zülm və həqarətə qarşı kəmali-şiddətlə protesto edərək o tələbnaməni qəlb və ruhumuzun bütün qüvayimə’nəviyyəsi ilə imzalamağa hazırız.
 
@@ -452,7 +452,7 @@ Xosrov Mirzə:—Ah, kaş ki, şu “Ağıldan bəla”nı da farsi yazmış ola
 
 Kəyumərs:—Demək ki, Bakıda “Dürrətüttac” ünvanı ilə bir kitab nəşr edən Hacı Mirzə Tac Xorasani böylə bəlaların üzündən İranda bir kamilüləqlə rast gəlməmişdir. Zavallı: “Kamilüləqli ço əndər xət-teye-İran nədid, Zin səbəb dal əz təmame-xəlq dər İran borid”.*
 
-Xosrov Ancaq bilmiyorum ki, müsəmma binnəqiz bulunduğu hər ismə münasib o xalqı böyük ziyanlara, bəlalara uğradan bir baş haqqında:
+Xosrov Mirzə:— Ancaq bilmiyorum ki, müsəmma binnəqiz bulunduğu hər ismə münasib o xalqı böyük ziyanlara, bəlalara uğradan bir baş haqqında:
 
 “Pəs bər fəraze təxt şəhi tacdar baş,
 
@@ -504,7 +504,7 @@ Xosrov Mirzə:—Əvət! Lakin görüyormusunuz, səksən sənədən bəri İran
 
 Kölgə:—Şeytanın qulağına qurğuşun!... Bizim “həqiqi ruslar” İranın bu yoldakı tərəqqisini zatən inkar etmiyorlar ки
 
-Abbas Mirzə (hiddətlənib uca səslə inkar etsinlər ki, bu gün generalınız Paskeviç dirilib də İrana yenidən gəlsə, 529 dərbari-müstəbidləri ona dörd əl ilə sarılıb ən səmimi, ən əziz bir dost kibi qəbul edərlər və özlərinin səlaməti üçün ondan kəfalət tələb edərlər.
+Abbas Mirzə (hiddətlənib uca səslə ):—Nasıl inkar etsinlər ki, bu gün generalınız Paskeviç dirilib də İrana yenidən gəlsə, 529 dərbari-müstəbidləri ona dörd əl ilə sarılıb ən səmimi, ən əziz bir dost kibi qəbul edərlər və özlərinin səlaməti üçün ondan kəfalət tələb edərlər.
 
 Kölgə:—Buna şübhə etmiyoruz. Ancaq avropalılar ortalığı qarışdırmasalar, ya hürriyyət və məşrutiyyət tərəfdarları qarşıya çıxmasalar ... Fəqət nəsəniyyeyi Fətəli şah dövründə hal və keyfiyyət böylə olmayıb? İran Qriboyedovu qətl etdi Onun günahı nə idi? Bən həsəbülməslək Qriboyedovu çox da sevənlərdən deyiləm! Bənim sevdigim ancaq Paskeviçlərdir. Məəmafih bu işi anlamaq istərdim.
 

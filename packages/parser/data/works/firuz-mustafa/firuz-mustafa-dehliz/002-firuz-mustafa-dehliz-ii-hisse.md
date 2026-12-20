@@ -75,7 +75,7 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 
 **Qız** — 
 
-– Mən bir yazımda iş adamı kimi onu tənqid etmişəm. Bunu hamı bilir. Prokuror iddia edir ki, guya mənim onunla köhnə ədavətim olub. Bunlar hamısı çuş i fiksiya... yalan və böhtandır. Mən diktafona Rəsulovun dünən burada həngamə çıxarıb söyüş söydüyünü, adamları təhqir etdiyini lentə almışam. O, hamını söyürdü. Bizi də, hakimiyyəti də, müxalifəti də. Məncə bu çox yuxarı dairələrdə hazırlanmış bir cinayət planıdır. Onun ölümündə həm müxalifətin əli var, həm də iqtidarın.
+– Mən bir yazımda iş adamı kimi onu tənqid etmişəm. Bunu hamı bilir. Prokuror iddia edir ki, guya mənim onunla köhnə ədavətim olub. Bunlar hamısı çuş i fiksiya... yalan və böhtandır. Mən diktafona Ramil Rəsulovun dünən burada həngamə çıxarıb söyüş söydüyünü, adamları təhqir etdiyini lentə almışam. O, hamını söyürdü. Bizi də, hakimiyyəti də, müxalifəti də. Məncə bu çox yuxarı dairələrdə hazırlanmış bir cinayət planıdır. Onun ölümündə həm müxalifətin əli var, həm də iqtidarın.
 
 **Murğuz** — 
 

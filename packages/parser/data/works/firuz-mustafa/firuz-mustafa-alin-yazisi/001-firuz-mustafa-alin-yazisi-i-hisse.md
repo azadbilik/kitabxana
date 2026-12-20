@@ -19,7 +19,7 @@ status: DRAFT
 
 *Qadın*
 
-Proloq hesab edilə biləcək başlanğıc bir növ klipə bənzəyir. Bobsleyi xatırladan həmin "klip obrazların həyatından müxtəlif anlar, ayrı-ayrı epizodlar əks olunur. Bu epizodlar bədii filmlərdə bir-birini əvəz edən səssiz kadrları xatırladır. Musiqinin müşayiəti ilə Qadın və Kişi səhnənin önünə çıxır... onlar əl-ələ tutub rəqs edir... bir-birlərinə yaxınlaşır... bir-birlərindən uzaqlaşır... qucaqlaşır, öpüşür, sonra yenə əlbəyaxa olur... Hərəkətləri ilə bir-birlərini ittiham edir, söyür, təhqir edir, danlayır... Hə təzədən barışır, əl-ələ tutur, zarafatlaşır, deyib-gülür... lap sonda bir-birlərinə kamandan ox atır... Hə... atılan ox onların sinəsinə sancılır.
+Proloq hesab edilə biləcək başlanğıc bir növ klipə bənzəyir. Bobsleyi xatırladan həmin "klip ”də obrazların həyatından müxtəlif anlar, ayrı-ayrı epizodlar əks olunur. Bu epizodlar bədii filmlərdə bir-birini əvəz edən səssiz kadrları xatırladır. Musiqinin müşayiəti ilə Qadın və Kişi səhnənin önünə çıxır... onlar əl-ələ tutub rəqs edir... bir-birlərinə yaxınlaşır... bir-birlərindən uzaqlaşır... qucaqlaşır, öpüşür, sonra yenə əlbəyaxa olur... Hərəkətləri ilə bir-birlərini ittiham edir, söyür, təhqir edir, danlayır... Hə təzədən barışır, əl-ələ tutur, zarafatlaşır, deyib-gülür... lap sonda bir-birlərinə kamandan ox atır... Hə... atılan ox onların sinəsinə sancılır.
 
 (Geniş, şınqlı otaq. Divardan şəkillər asılıb. Şəkillərin erotik çalarları aydın nəzərə çarpır. Yaxınlıqdan - qonşu otaqdan səs-küy, gülüş, qəhqəhə eşidilir.
 
@@ -449,7 +449,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Qadın** — Ay aman, kömək edin!..
 
-*(Kişi qayıdıb təpiklə örtülü qapını vurub açır. Açıq qapıdan tüstü-dumanı xatırladan buğ dolur. Gözü alacalaşan kişi özünü saunaya təpir. İçəridən səs-küy gəlir. Kişi, deyəsən kiminləsə əlbəyaxa vuruşur. Qadın qapıya yaxınlaşıb içəri boylanır. Kəskin, qatı buğda heç nə seçilmir. Bir azdan Kişi üst-başı suya, sabuna bələnmiş halda görünür. Kimsə içəridən zərbə ilə vurub onu geri təpir. Qapı arxadan kilidlənir. Kişi əlləri ilə üz-gözünü qapayıb qışqırığı nəm də hönkürtüyə bənzəyir)*
+*(Kişi qayıdıb təpiklə örtülü qapını vurub açır. Açıq qapıdan tüstü-dumanı xatırladan buğ dolur. Gözü alacalaşan kişi özünü saunaya təpir. İçəridən səs-küy gəlir. Kişi, deyəsən kiminləsə əlbəyaxa vuruşur. Qadın qapıya yaxınlaşıb içəri boylanır. Kəskin, qatı buğda heç nə seçilmir. Bir azdan Kişi üst-başı suya, sabuna bələnmiş halda görünür. Kimsə içəridən zərbə ilə vurub onu geri təpir. Qapı arxadan kilidlənir. Kişi əlləri ilə üz-gözünü qapayıb qışqırır. Onun qışqırığı nəm də hönkürtüyə bənzəyir)*
 
 **Kişi** — Aman Allah! Yox, yox! İnanmıram mən buna!..
 

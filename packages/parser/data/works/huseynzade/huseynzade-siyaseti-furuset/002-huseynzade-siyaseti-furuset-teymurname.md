@@ -310,7 +310,7 @@ Göz-gözü görməz denəcək dərəcədə bir zülmət ortalığı qaplamış 
 
 Şeyx Fəzlüllah:—Nadirin o şəhab ilə nə əlaqəsi var?.. Yoxsa Nadir şimdi o yenə bir şəkildəmi bulunuyor?
 
-Kəyumərs, o şəhab Nadirin həyatına və İranın ruhuna aid bir rəmzdir. Nadir də İranın fəzayi-tarixçəsində belə bir şəhab kibi keçdi. Lakin macəranın əsl hikmətini anlamaq istərsən, bu şö'lə ilə qonuşa bilərsən.
+Kəyumərs —Xeyir, o şəhab Nadirin həyatına və İranın ruhuna aid bir rəmzdir. Nadir də İranın fəzayi-tarixçəsində belə bir şəhab kibi keçdi. Lakin macəranın əsl hikmətini anlamaq istərsən, bu şö'lə ilə qonuşa bilərsən.
 
 Şeyx:—Şö'lənin dili yox ki, onunla nasıl qonuşmaq olur?
 
@@ -388,7 +388,7 @@ Sui-qəsd vaqiəsindən sonra Nadir öz adamları və məiyyəti haqqında şüb
 
 Burada son fəslin pərdəsi endi. Üç fəslindən hər biri mütəəddid təsvir və məclislərdən ibarət olub, bunları bir-iki saniyə davam edən yekrəng və rəsmsiz pərdələr birindən ayırırdı. Lakin fəsillərə xatimə çəkən pərdə eyni, Əfşar qəbiləsinin yurdları mənazirini göstərən böyük pərdə idi. Nə oyunun icrası əsnasında, nə də pərdə aralarında alqışlamaq, əl çırpmaq adəti yox idi. Bu isə, hər kəs təəssüratının təhti-təsirində gördügünü kəmali-asudəgi ilə təfəkkür etməyə pək müsaid idi.
 
-Lakin son pərdəni şiddətli bir əl çırpıntısı tə’qib etdi. Hətta tamaşadan qəşy olan Şeyx Fəzlüllah belə yoldaşları ilə teatrın günah olduğunu unudaraq, bütün hüzzara qoşulub əl çırpiyordu. Və əlindəki məramnamə mövcibincə (ki, biz bunu yuxarıda söyləməyi unutduq), hər kəs kibi aktyorların adlarını bağıraraq, bunların pərdə önünə çıxmalarını tələb ediyordu. Tehrana mə’nən bir qastrol (artist səyahəti) yapmış olan “Nicat” aKtyorları önündə Ərəblinski və HacınsKi bulunduqları halda Bakıdakı qiyafəti-əsliyyətləri ilə əl-ələ verib səhnəyə çıxdılar və kəmalitə’zim və təşəkkür ilə hüzzara baş əkdilər. Üzərlərinə lojalardan dəstə-dəstə Tehran və Şiraz gülü yağdı. Əhsən və afərin sədası teatrın divarlarını titrədiyordu. Şeyx Fəzlüllah məmnuniyyətdən adəta dəli-divanə olmuşdu. Hökmdarlara məxsus orta lojadan bunun bu halını görən Kəyumərs bağırıb dedi ki:
+Lakin son pərdəni şiddətli bir əl çırpıntısı tə’qib etdi. Hətta tamaşadan qəşy olan Şeyx Fəzlüllah belə yoldaşları ilə teatrın günah olduğunu unudaraq, bütün hüzzara qoşulub əl çırpiyordu. Və əlindəki mətbu’ məramnamə mövcibincə (ki, biz bunu yuxarıda söyləməyi unutduq), hər kəs kibi aktyorların adlarını bağıraraq, bunların pərdə önünə çıxmalarını tələb ediyordu. Tehrana mə’nən bir qastrol (artist səyahəti) yapmış olan “Nicat” aKtyorları önündə Ərəblinski və HacınsKi bulunduqları halda Bakıdakı qiyafəti-əsliyyətləri ilə əl-ələ verib səhnəyə çıxdılar və kəmalitə’zim və təşəkkür ilə hüzzara baş əkdilər. Üzərlərinə lojalardan dəstə-dəstə Tehran və Şiraz gülü yağdı. Əhsən və afərin sədası teatrın divarlarını titrədiyordu. Şeyx Fəzlüllah məmnuniyyətdən adəta dəli-divanə olmuşdu. Hökmdarlara məxsus orta lojadan bunun bu halını görən Kəyumərs bağırıb dedi ki:
 
 —Ya şeyx, sən İskəndərin aynasına baxmaq istiyordun, iştə günah dedigin teatr, o da bir aynadır. Zatən İskəndər zamanında şu aynaya pək əhəmiyyət vermiş idi. Yunanıstanda dövründən qalma əzəmətli teatr binalarının xərabələri bu gün belə ağıllara heyrət veriyor. Sofokl, Esxil, Evripid, Aristofan kibi ədib və şairlərin tərcümani-əfkarı olan böylə aynalar sayəsində idi ki, İskəndər ümum yunanların gözünü açıb, hissiyyati-vətənpərvəranəsini oyandırıb Daranın Kişvərini hərc-mərc etdi
 

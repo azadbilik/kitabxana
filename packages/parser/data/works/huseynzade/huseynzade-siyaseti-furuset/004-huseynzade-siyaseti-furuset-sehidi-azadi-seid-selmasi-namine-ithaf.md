@@ -106,7 +106,7 @@ Onlar bulunmazsa, şu saydığım maddi şərtlərin vücudu hökmsüz qalır. H
 
 Abdallara, cahillərə, zalımlara, insafsızlara, hissizlərə, duyğusuzlara təəşşüq edilməz. Məgər ki, edənlər özləri axmaq, nadan və vicdansız olarlar...
 
-Bənim aşiq olub özümə mələkə namilə rəfiqeyi-həyat intixab etdigim zamanıma görə həm və zəka, helm və həya sahibəsi, həssas qəlbli bir dilbər idi. Məhəbbət, şəfəqqət, mərhəmət, insaniyyət, ədalət kibi hissiyyati-aliyyə simasında ləm'əpaş olurdu.
+Bənim aşiq olub özümə mələkə namilə rəfiqeyi-həyat intixab etdigim qız zamanıma görə həm və zəka, helm və həya sahibəsi, həssas qəlbli bir dilbər idi. Məhəbbət, şəfəqqət, mərhəmət, insaniyyət, ədalət kibi hissiyyati-aliyyə simasında ləm'əpaş olurdu.
 
 Mələkati-əqliyyə ülum və fünun ilə, fünun və maarifə şövq və rəğbət ilə nəşvü nüma bulur. Hissiyyati-qəlbiyyə və əxlaq isə tərbiyə ilə, ibrətamiz səlim bir ədəbiyyat ilə, mətin, sabit, qənaətbəxş e'tiqad ilə, ciddi bir mətbuat ilə rə'si-ümurda bulunanların nümuneyi-imtisal olmaları ilə təhzib olunur.
 
@@ -232,7 +232,7 @@ Məhəmməd şah Qacar (ayılır kibi ətrafına baxın» dərvişanə bir vəzi
 
 —Nə istiyorsiniz?
 
-Kəyumərs:—Bəh, hərif, madam ki, bu qədər dərviş sevən idin, təxti-İran üzərində inad edib nə oturuyordun, o taxtda cülus üçün əmucələrinlə, zillisultanlarla qovğa nəyə lazımdı idi? Mürşidlərinlə, kəşfi-kərametdən dəm vuran Hacı Mirzə Ağasilərinlə pəşminkülah və dəlqpuş olub bir sövmə, ya xanəgahda güşeyi-vəhdət və inzivayə çəkilsəydin daha yaxşı olmazmı 14121?! Dərvişbazlıq nədir? Tac və təxti-səltənət nədir? Madam ki, əsla layiq olmadığın tacü taxtın o qədər həvəskarı idin, dərvişlərə, Hacı Mirzə Ağasilərə uyub da Qaimməqam Fərahani kibi olduqca ümurasına adamları niyə qətl etdiriyordun? Bir də dərvişlik nədir? Adam öldürmək nədir?.. Şimdi etdigin işlərin aqibətini görüyormisin?
+Kəyumərs:—Bəh, hərif, madam ki, bu qədər dərviş sevən idin, təxti-İran üzərində inad edib nə oturuyordun, o taxtda cülus üçün əmucələrinlə, zillisultanlarla qovğa nəyə lazım idi? Mürşidlərinlə, kəşfi-kərametdən dəm vuran Hacı Mirzə Ağasilərinlə pəşminkülah və dəlqpuş olub bir sövmə, ya xanəgahda güşeyi-vəhdət və inzivayə çəkilsəydin daha yaxşı olmazmı 14121?! Dərvişbazlıq nədir? Tac və təxti-səltənət nədir? Madam ki, əsla layiq olmadığın tacü taxtın o qədər həvəskarı idin, dərvişlərə, Hacı Mirzə Ağasilərə uyub da Qaimməqam Fərahani kibi olduqca ümurasına adamları niyə qətl etdiriyordun? Bir də dərvişlik nədir? Adam öldürmək nədir?.. Şimdi etdigin işlərin aqibətini görüyormisin?
 
 Məhəmməd şah:—Nə etdim ki?
 
@@ -264,7 +264,7 @@ Səid Salmasının Məhəmməd şah Qacara atdığı təkmədən naşi az qalmı
 
 Kölgə:—Aman, qüsurumu əfv edin,—deyib bir məndillə Şeyxin qanlarını silməkdə və Şeyx:—Zərər yox, zərər yox,—deməkdə iken bir lokomotiv düdüyü cümlənin nəzəri-diqqətini cəlb edib, hər şeyi unutdurdu.
 
-Kəyumərs:—İştə şu vaqonlarla Nəsrəddin şah gəliyor. 598 1313 (1896)-də əllinci səneyi-dövriyyeyi-səltənəti şənliklərinə hazırlanan Nəsrəddin şah, “Əfqani” ləqəbli məşhur olub İstanbulda vəfat edən Seyid Cəmaləddin Həmədaninin fitvası ilə Mirzə Rza Kirmani tərəfindən Şah Əbdüləzim ziyarətgahında qətl olunduğu andan bəri bir qatarı-əcibə mindirilib zülmətabadə doğru uzun bir səyahətə məcbur olmuşdu. Onun qəlibdən ibarət cənazəsi Tehrana əsnayinəqlində damır yol səyahətindən bə’zi mülahizata məbna məhrum edilmiş iken “özü” əski bir taqım vaqonlarda müzlim bir yolun daimi sarsıntılarına, əzinti və üzüntülərinə, hər növ məşəqqət və zəhmətlə-rinə, qəbr əzabından əziyyətlərinə [mobidən] məhkum edilmişdi... Bu hal onun üçün cəzayi-səzadən başqa bir şey degil idi!.. Nasıl ki, Nəsrəddin şahın qatili olan Mirzə Rzayi yer üzündə istintaq ediyorlar idi, öylə də Əmir-Nizam Mirzə Tağı xanı qətl etdirən Nəsrəddin şah yer altında təhti-mühakiməyə alınmışdı. 601
+Kəyumərs:—İştə şu vaqonlarla Nəsrəddin şah gəliyor. 598 1313 (1896)-də əllinci səneyi-dövriyyeyi-səltənəti şənliklərinə hazırlanan Nəsrəddin şah, “Əfqani” ləqəbli məşhur olub İstanbulda vəfat edən Seyid Cəmaləddin Həmədaninin fitvası ilə Mirzə Rza Kirmani tərəfindən Şah Əbdüləzim ziyarətgahında qətl olunduğu andan bəri bir qatarı-əcibə mindirilib zülmətabadə doğru uzun bir səyahətə məcbur olmuşdu. Onun qəlibdən ibarət cənazəsi Tehrana əsnayinəqlində damır yol səyahətindən bə’zi mülahizata məbna məhrum edilmiş iken “özü” əski bir taqım vaqonlarda müzlim bir yolun daimi sarsıntılarına, əzinti və üzüntülərinə, hər növ məşəqqət və zəhmətlə-rinə, qəbr əzabından bədtər əziyyətlərinə [mobidən] məhkum edilmişdi... Bu hal onun üçün cəzayi-səzadən başqa bir şey degil idi!.. Nasıl ki, Nəsrəddin şahın qatili olan Mirzə Rzayi yer üzündə istintaq ediyorlar idi, öylə də Əmir-Nizam Mirzə Tağı xanı qətl etdirən Nəsrəddin şah yer altında təhti-mühakiməyə alınmışdı. 601
 
 Mirzə Rzanın surəti-istintaqı “Suri-İsrafil” cəridəsinin 9-cu və mütəaqib şümarələrində mündəricdir. İranın təhtül-ərz hüfreyi-tarixiyyəsinə girmədən əvvəl Şeyx Fəzlüllah əslən xoşlamadığı “Suri-İsrafil”in məzkur nömrələrini böyük bir diqqətlə mütaliə etmişdi. İstintaqın şayanie’tina bə’zi yerləri irtibatsız olaraq xatirindən keçdi:
 
@@ -488,7 +488,7 @@ Doxsan birinci və mütəaqib vaqonlar, vəqayeyi-xunrizanə! (bir pəncərədə
 
 Kəyumərs:—Vərasəti-səltənət nizamsızlığına görə Qacarlardan biri İranda hər bir şahın cülusu əsnasında şahzadələr beynində mö’tad və zəruri olan səltənət də’va və qovğaları və bu yolda nafilə tökülən qanlar!.. İranda hər əsrdə də bir məzhəb çıxmaq təbii olduğundan Bab və babilər vüquatı və bu yüzdən boşuna sel kibi axıdılan qanlar!.. Bu şah dövründə əsla hərb hazırlığı görünmədigi, səfərbərlik nədir bilinmədigi halda rəzm və nəbərd həvəsi davam etdigindən Xivəlilərlə Herat əmiri Yarməhəmməd ilə , Herat üçün əfqan və ingilislə mə’nasız müharibələrə sərf olunan qanlar! Nəsrəddinin əmucəsi Həmzə Mirzənin komandası təhtində otuz-qırx min nəfərlik bir ordunun Mərvdə türkmənlər tərəfindən məhv və tələf edilməsi və böyləcə hər iki tərəfdən hədər olunan qanlar!.. İmam Məsqətlərlə , Şeyx Übeydullalarla uğraşılaraq bunlardan xilasi-giriban etmək üçün tökülən qanlar və i. a.
 
-Səid Yüzüncü vaqon coğrafiya xəritələri!
+Səid Səlmasi:— Yüzüncü vaqon coğrafiya xəritələri!
 
 Kəyumərs:—Bunlar əlli sənəlik səltənət zərfində Nəsrəddinin tədbiri, ya tədbirsizliyilə mücavir dövlətlər tərəfindən bərrən və bəhrən mülki-İrandan qoparılan yüzlərcə ərazi parçalarının xəri-tələrindən ibarətdir!..
 
@@ -506,7 +506,7 @@ Kəyumərs:—Yüz kürur tüməndir ki, yüz milyon manat edər. Nəsrəddin ş
 
 Dəyməsə idi, ona bu qədər paranı verməzlər idi! Bir çox mö’təbər adamlara rast gəldim ki, şah səyahətnaməsini böyük bir şövq ilə oxuyurlar! (Kəyumərsə işarə edib, vaqonları durduruyor. Səid Nəsrəddin şahın səyahətnamələrindən birini vaqondan alıb gətiriyor).
 
-Kəyumərs mündəricatı səthi şeylərdən ibarətdir, dedim (Səidə) bu həriflərə kitabın ötəsindənbərisindən bir az oxu ki, nə olduğunu anlasınlar, hankı səyahətnamədir?
+Kəyumərs :—Bunun mündəricatı səthi şeylərdən ibarətdir, dedim (Səidə) bu həriflərə kitabın ötəsindənbərisindən bir az oxu ki, nə olduğunu anlasınlar, hankı səyahətnamədir?
 
 Səid Səlmasi:—Qaliba birincisidir!
 
@@ -554,7 +554,7 @@ Kəyümərs: —Aşkardır ki, Nəsrəddin şah Bethoven, Motsart, Rossini, Verd
 
 Şu bəstəkarların asari-musiqiyyəsi ki, nəfəhati-lahutiyyədən ibarət olub, ən rəqiq, ən mühəyyic əş’ar qədər əhval və bədayei-müxtəlifeyi-təbiiyyəni, təhəyyücat və ehsasati-aliyeyi-bəşəriyyəni təsvir ilə fikir və xəyalı balalara, ucalıqlara, aləmimə’nəviyyətə sövq edər zavallı Nəsrəddin şah üçün külliyyən məchul qalmışdır.
 
-Səid Səlmasi bir dostum var idi ki, Vaqnerin bəstələrini dinlədikcə zehn və xəyalında bilaixtiyar iki aləmi-mütəzad təqabül edər, onu ağladıyordu: Almaniyanın vəlvəleyi-tərəqqisi, İranın tədənniyi-xamuş!..654 Deyorlar ki, “Pabəndi-tərəqqi” ünvanlı mənzumə Cövdətə musiqi ilə ilham olmuşdur.
+Səid Səlmasi :—Bənim bir dostum var idi ki, Vaqnerin bəstələrini dinlədikcə zehn və xəyalında bilaixtiyar iki aləmi-mütəzad təqabül edər, onu ağladıyordu: Almaniyanın vəlvəleyi-tərəqqisi, İranın tədənniyi-xamuş!..654 Deyorlar ki, “Pabəndi-tərəqqi” ünvanlı mənzumə Cövdətə musiqi ilə ilham olmuşdur.
 
 Firənglərin “Marselyoz” nam məşhur nəğmeyi-hürriyyəti musiqi ilə həmahəng olaraq yazıldığı və katoliklər kibi bizim mövləvi dərvişlərinin ahəngi-musiqi ilə ibadət etdikləri dəxi mə’lum...
 
@@ -564,7 +564,7 @@ Səid Səlmasi:—164-cü səhifədə Avropa əğniyasından yəhudi Rotçild il
 
 Nəsrəddin şah yazıyor: “Rotçildemə’ruf yəhudi həm ke besyar badövlətəst behozur aməd sohbət şod. Hemayətə-yəhudihara ziyad mikərd və əz yəhudihaye-İran hərf mizəd və ested’aye-asayeşe-anhara minəmud. Bau qoftim: Şənideəm şoma bəradərha hezar görur pul darid, mən behtər an midanəm ke pəncah görur beyek dovlətə-bozorgi ki ya küçəki dade məmləkətira xəride və yəhudihaye-təmam donyara dəranca cəm’ konid və xodetan rəise-anha beşəvid və kəmərə asudə rah beberid ke in tövr motəfərreq və pərişan nəbəşid. Besyar xəndidəm və hiç cəvabi nədad və beu hali kərdəm mən əz cəmi’ məlele-xarece ke dər-İran həstənd hemayət mikonəm Müsyö Lessepsemə’ruf ke Dəryaye-Sefidra ta Bəhre-Əhmər behəmdigər vəsl kərde əst, bə pesərəş ke cəvanist behozur aməd, xəyale-tazeyi hələ dər sər darəd ke rahə-ahəni əz şəhre-Orenburqe-Rusiyye besazəd ilə şəhre-Səmərqənd ta PİŞavər xake-Hendustane-engelis. Əmma in xəyalist besyar duro deraz...”
 
-Kəyumərs:—Yetər! Bu söhbətdən anlaşılıyor ki, əsla uzağı görməyən Nəsrəddin şahın hüzuruna biri bankir, sərrafi-müdəbbir, digəri mahir bir mühəndisi-müabir, iki zəkayi-xariqül'adə gəlmiş, Nəsrəddin şah isə bunlarla nə yolda qonuşmaq lazım, öz məmləkətini mə'mur və abad eyləmək xüsusunda bunların vüs’ti-qərihələrindən nə surətlə istifadə mümkün olduğunu dərk edə bilməmiş və lüzumsuz, boş söhbətlərlə vaxt keçirib, gözəl bir fürsəti fövt etmişdir. Öz halı gülünc ikən Rotçildin sükuti-arifanəsinə gülmüş və Lessepsin çox keçmədən zatən qüvvədən fe”lə çıxmış bulunan fikri musibini “besyar duro deraz bir xəyal” zənn eyləyib durmuşdur. Şübhəsizdir ki, Rotçild ilə Lesseps Nəsrəddin şahın qara gözləri xatirəsi üçün yanına gəlməmişlərdi, bəlkə onların belə bir ziyarətdən muradları şayəd vətəninin xeyirxahı, talibi-tərəqqi və rifahı-kamil bir hökmdara rast gəlib, İran üçün əllərindən gələ biləcək xədəmatı ona təklif eyləmək idi... Orenburqdan Səmərqəndlərə qədər çoxdan çəkilib əlyövm kəmali-gərm ilə işləməkdə olan dəmiryol xətti Kur xəyalın əsla “duro deraz” olmadığını, bil’əks Nəsrəddin şahın fikri dar, beyni az olduğunu nə iraə edər!...
+Kəyumərs:—Yetər! Bu söhbətdən anlaşılıyor ki, əsla uzağı görməyən Nəsrəddin şahın hüzuruna biri bankir, sərrafi-müdəbbir, digəri mahir bir mühəndisi-müabir, iki zəkayi-xariqül'adə gəlmiş, Nəsrəddin şah isə bunlarla nə yolda qonuşmaq lazım gəldigini, öz məmləkətini mə'mur və abad eyləmək xüsusunda bunların vüs’ti-qərihələrindən nə surətlə istifadə mümkün olduğunu dərk edə bilməmiş və lüzumsuz, boş söhbətlərlə vaxt keçirib, gözəl bir fürsəti fövt etmişdir. Öz halı gülünc ikən Rotçildin sükuti-arifanəsinə gülmüş və Lessepsin çox keçmədən zatən qüvvədən fe”lə çıxmış bulunan fikri musibini “besyar duro deraz bir xəyal” zənn eyləyib durmuşdur. Şübhəsizdir ki, Rotçild ilə Lesseps Nəsrəddin şahın qara gözləri xatirəsi üçün yanına gəlməmişlərdi, bəlkə onların belə bir ziyarətdən muradları şayəd vətəninin xeyirxahı, talibi-tərəqqi və rifahı-kamil bir hökmdara rast gəlib, İran üçün əllərindən gələ biləcək xədəmatı ona təklif eyləmək idi... Orenburqdan Səmərqəndlərə qədər çoxdan çəkilib əlyövm kəmali-gərm ilə işləməkdə olan dəmiryol xətti Kur xəyalın əsla “duro deraz” olmadığını, bil’əks Nəsrəddin şahın fikri dar, beyni az olduğunu nə iraə edər!...
 
 Böylə bir adama Lesseps nə təklif edə bilərdi? Onun dar fikrinə Rəştdən Buşirə, ya Təbrizdən Tehrana qədər uzanan bir xətt sığarmı idi?! O, öylə bir xəttin lüzum və imkanını yəhudi sərmayədarlarının belə tədbiri ilə imkanını anlarmı idi? Halbuki, Rotçild qarşısında nə gördü? Rotçild gördü ki, İranı əcanibə satan bir hökmdar məmləkətin bir parçasını da yəhudilərə satmağa amadədir! “Pəncah görur, beyek dövləte-bozorgi ya kuçeki dade, məmləkəti rə bexərid”** kibi kinayə və məcazlarla “İrandan bir qit’ə də siz alın” deyən bir müstəbidə qarşı, səri”ülintiqal və zirək bir yəhudinin sükutdan başqa nə cavabı ola bilərdi!...
 
@@ -610,7 +610,7 @@ Səid Səlmasi:—Bu adamla görüşdüğünü Nəsrəddin şah 185-ci səhifəd
 
 Kəyumərs:—Oraları oxuyunuz!
 
-Səid Səlmasi (oxuyaraq rəftim be bağe-vəhş və nabətat... Rəise-anca kə esməş Müsyo Blanşar və həftado pənc sal əz omrəş rəfte bud esteqbal kərd... Bağe-heyvanat və nəbatat besyar vəsi’əst... bayəd həqiqətən ensan pənc mah beneşinəd, tamaşa konəd ta çizi befəhməd. Mən dər in rob’saət cə mitəvanəm befəhməm. Amədim paino bainke digər hiç vəqt becəhətə-təmaşa nədəştəm. Beqəfəse heyvanate-zende rəfte kəmərə didəm. Əz onca rəftəm mənzel. Əmma rəis kə sinnəş həftado pənc ya həştad sal bud, həme ca bamən həmrahi kərde, beqədreyek fərsəng rah rəft, hər ci miqoftəm bər gərdid baz miaməd və miqoft: moddətolomr moskirat t nə xorde və həmişə di-gəranra həm mən’ mikonəm. Dər Ferəngestan məclesi-məxsusist və əczaye-ziyad darəd ke həmişə dər tədbirə mətruk kərdəne-şərab həstənd...” *
+Səid Səlmasi (oxuyaraq ):—“Ruzi rəftim be bağe-vəhş və nabətat... Rəise-anca kə esməş Müsyo Blanşar və həftado pənc sal əz omrəş rəfte bud esteqbal kərd... Bağe-heyvanat və nəbatat besyar vəsi’əst... bayəd həqiqətən ensan pənc mah beneşinəd, tamaşa konəd ta çizi befəhməd. Mən dər in rob’saət cə mitəvanəm befəhməm. Amədim paino bainke digər hiç vəqt becəhətə-təmaşa nədəştəm. Beqəfəse heyvanate-zende rəfte kəmərə didəm. Əz onca rəftəm mənzel. Əmma rəis kə sinnəş həftado pənc ya həştad sal bud, həme ca bamən həmrahi kərde, beqədreyek fərsəng rah rəft, hər ci miqoftəm bər gərdid baz miaməd və miqoft: moddətolomr moskirat t nə xorde və həmişə di-gəranra həm mən’ mikonəm. Dər Ferəngestan məclesi-məxsusist və əczaye-ziyad darəd ke həmişə dər tədbirə mətruk kərdəne-şərab həstənd...” *
 
 Kəyumərs:—İştə, Nəsrəddin şah həzrətüləleyhissəlamın şərab içibiçmədigini bu zatdan sual etməli idi! Etmişmi?
 
@@ -624,7 +624,7 @@ Halbuki, işrət mübtəlalarının ancaq yüzdə biri, o da bə’zi şərəit 
 
 Kəyumərs:—Səyahətnamədə daha nə kibi söhbətlər var?..
 
-Səid Nəsrəddinin bunlardan başqa söhbətlərinə rast gəlmiyoram... Ancaq bol-bol gördüyü şeyləri tə’rif ediyor ki, heç ahaəhəmiyyəti yoxdur. O, mükəmməl, mütəntən məktəblərdən, darülfünunlardan, akademiyalardan, cəmiyyəti-elmiyyələrdən bixəbərdir!
+Səid Səlmasi:— Nəsrəddinin bunlardan başqa söhbətlərinə rast gəlmiyoram... Ancaq bol-bol gördüyü şeyləri tə’rif ediyor ki, heç ahaəhəmiyyəti yoxdur. O, mükəmməl, mütəntən məktəblərdən, darülfünunlardan, akademiyalardan, cəmiyyəti-elmiyyələrdən bixəbərdir!
 
 Kəyumərs:—Bəncə, onun gördüyü şeylərin üçü qayət mühümdür. Ancaq Nəsrəddin . . h bu üç şeyin əhəmiyyətini əsla və qət’ən anlamamış, ya anlamaq istəməmişdir! Lakin onun anlamadığını Ənzəli dənizinin əmvaci dərk etmiş idil
 
@@ -632,7 +632,7 @@ Səid Səlmasi:—Bu nasıl söz?! Cəmadatdan bulunan dənizin əmvacında da q
 
 Kəyumərs:—Hər halda dənizlərin fəhm və idrakı Nəsrəddinin-kin-dən ziyadədir. Bunu şimdi təsdiq edəcəksiniz. Hacı Tarxanda gördüyü şeylərin mühümmü nədir?
 
-Səid Şübhəsiz, Böyük Petronun asarıdır.
+Səid Səlmasi:— Şübhəsiz, Böyük Petronun asarıdır.
 
 Kəyumars:—Oxu!
 

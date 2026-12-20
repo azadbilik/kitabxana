@@ -29,7 +29,7 @@ status: DRAFT
 
 *Ağa*
 
-Meşə ətəyi. Arxada çadır, yaşıllıq. Kənarda Stullarla dövrələnmiş iri stol. Yerə - göy çəmənliyin üstünə xalça sərilib. Arabir quşların cəh-cəhi eşidilir.
+Meşə ətəyi. Arxada çadır, yaşıllıq. Kənarda yeməkxana. Stullarla dövrələnmiş iri stol. Yerə - göy çəmənliyin üstünə xalça sərilib. Arabir quşların cəh-cəhi eşidilir.
 
 ÇİNAR və AĞA gəlirlər. Çinar yol geyimin-də, Ağa kostyumdadır. Onlar əllərində kağız qutuları yerə qoyurlar.
 
@@ -329,7 +329,7 @@ Hamı gülür.
 
 Hamı gülür.
 
-**Çinar** — Yox... Heç bir qibtədən söhbət gedə bilməz... Mən də özümü çox xoşbəxt hiss edirəm ki, mənim əziz bacım Sevda xanım gözəl bir insanla hamının tanıyıb sevdiyi Tumaş Safoyeviçlə ailə həyatı qurub. Qoy yemək-içmək hazır olsun, mən xanımla Tumaş Safoyeviçin əbədi sevgisinin şərəfinə badə qaldıracağam. *(Ucadan)*. Ey-y-y... Ağa!.. Kösövü qurdala!.. Tez ol...
+**Çinar** — Yox... Heç bir qibtədən söhbət gedə bilməz... Mən də özümü çox xoşbəxt hiss edirəm ki, mənim əziz bacım Sevda xanım gözəl bir insanla hamının tanıyıb sevdiyi Tumaş Safoyeviçlə ailə həyatı qurub. Qoy yemək-içmək hazır olsun, mən Sevda xanımla Tumaş Safoyeviçin əbədi sevgisinin şərəfinə badə qaldıracağam. *(Ucadan)*. Ey-y-y... Ağa!.. Kösövü qurdala!.. Tez ol...
 
 **Türfə** — Çinar, kişini tələsdirmə... O, öz işini yəqin ki, hamıdan yaxşı bilir.
 
@@ -373,7 +373,7 @@ Hiss olunur ki, Nihad əsəbiləşir, ayağa durub kənarda gəzişir, qəlyanı
 
 **Türfə** — Niyə ki?.. Yaxşılarımız da az deyil.
 
-**Sevda** — Bizdə başqasının uğuruna sevinmək yoxdur, Türfə Tumaş Safoyeviç təzə vəzifəyə keçir o dəqiqə donos yazır. Tumaş Safoyeviç təzə maşın alır - yuxarılara imzasız məktublar gedir. Tumaş Safoyeviç bağ evi tikdirir, ucaldır - bu xalqın gözü götürmür. Belə də alçaq xalq olar? Niyə sən özünün irəli çıxan övladınla öyünmək əvəzinə, onun ayağından çəkirsən, ay xalq?.. Niyə?.. Ayıb olsun sənə, ay belə xalq!..
+**Sevda** — Bizdə başqasının uğuruna sevinmək yoxdur, Türfə Tumaş Safoyeviç təzə vəzifəyə keçir o dəqiqə donos yazır. Tumaş Safoyeviç təzə maşın alır - yuxarılara imzasız məktublar gedir. Tumaş Safoyeviç bağ evi tikdirir villa, ucaldır - bu xalqın gözü götürmür. Belə də alçaq xalq olar? Niyə sən özünün irəli çıxan övladınla öyünmək əvəzinə, onun ayağından çəkirsən, ay xalq?.. Niyə?.. Ayıb olsun sənə, ay belə xalq!..
 
 **Tumaş** — Hələ kompromat toplayanları, dosye yığanlar demirsən...
 
@@ -385,7 +385,7 @@ Nihad bir-iki kəlmə sözün ola?.. Qəlyanını sümürür.
 
 **Tumaş** — Hmmm... Xalq... Xalqa bir bax...
 
-**Çinar** — Hə, xalq dedim, yadıma bir əhvalat düşdü. Bir neçə il əvvəlin sözüdür. Doğrusu, o vaxt işlərim çox pis gedirdi. Türfə o günlərimin şahididir. Nə isə... Onda oğlum m hələ kiçik idi. Uşaq mənə tez-tez suallar verirdi; məsələn, soruşurdu ki, qonşumuz təzə maşın alıb, bəs bizim niyə yoxdur? Deyirdim ki, bala o, yarımazın biridir, alçaqdır. Oğlum deyirdi ki, filan dostu valideynləri ilə xaricdə dincəlib, amma biz heç yerə getmirik. Deyirdim ki, ay oğul, sənin dostunun valideynləri alçaqdır. Yazıq uşaq evdə bərkgedənlərin, pullu adamların hansı barədə söz salırdısa elə bircə kəlmə cavab eşidirdi: “alçaqdır”. Axırda bir gün uşaq dedi ki, ata mən böyüyəndə mütləq alçaq olacağam. Dedim, nə danışırsan, alçaq?.. Dedi, ata görmürsən alçaqların işi necə gedir?.
+**Çinar** — Hə, xalq dedim, yadıma bir əhvalat düşdü. Bir neçə il əvvəlin sözüdür. Doğrusu, o vaxt işlərim çox pis gedirdi. Türfə o günlərimin şahididir. Nə isə... Onda oğlum m hələ kiçik idi. Uşaq mənə tez-tez suallar verirdi; məsələn, soruşurdu ki ata, qonşumuz təzə maşın alıb, bəs bizim niyə yoxdur? Deyirdim ki, bala o, yarımazın biridir, alçaqdır. Oğlum deyirdi ki, filan dostu valideynləri ilə xaricdə dincəlib, amma biz heç yerə getmirik. Deyirdim ki, ay oğul, sənin dostunun valideynləri alçaqdır. Yazıq uşaq evdə bərkgedənlərin, pullu adamların hansı barədə söz salırdısa elə bircə kəlmə cavab eşidirdi: “alçaqdır”. Axırda bir gün uşaq dedi ki, ata mən böyüyəndə mütləq alçaq olacağam. Dedim, nə danışırsan, alçaq?.. Dedi, ata görmürsən alçaqların işi necə gedir?.
 
 Hamı gülür.
 
@@ -953,7 +953,7 @@ Gülüşmə.
 
 **Sevda** — Mənim pələngim hamıdan güclüdür.
 
-**Çinar** *(istehza və saxta təbəssümlə)* — Buna heç kəsin şübhəsi ola. O cümlədən pələngin.
+**Çinar** *(istehza və saxta təbəssümlə)* — Buna heç kəsin şübhəsi ola bilməz. O cümlədən pələngin.
 
 **Tumaş** — Mən işə qayıdan kimi aparata məsələ qaldıracağam. Düz bu meşənin ortasında mebel fabriki açılmalıdır. Bayaq dediyim kimi, ustalar xaricdən gətirilməlidir. Qoy bizim küt vətəndaşlar o xariclərin işinə baxıb özləri üçün nəticə çıxarsınlar. Heç bilmirsiz bu ağaclarından necə gözəl taxtlar, divanlar, kreslolar çıxar?.. Təsəvvürə gətirirsinizmi...
 

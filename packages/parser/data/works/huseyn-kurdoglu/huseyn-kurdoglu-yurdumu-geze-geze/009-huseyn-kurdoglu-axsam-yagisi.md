@@ -39,7 +39,7 @@ Odlarını yandırır,
 Xatirələr oyadır
 Həzin axşam yağışı.
 
-O qıvrım ayrı
+O qıvrım teldən ayrı
 Saçıma qar düşsə də,
 Yenə isidir məni
 İlk eşqimin ağuşu.

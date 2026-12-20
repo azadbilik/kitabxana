@@ -147,7 +147,7 @@ Rəhman nahaq yerə qaraqışqırıq salıb sərnişinlərin yanında pərt oldu
 
 Aradan bir saat keçmişdi. Rəhman nə fikirləşdisə, həmin sərnişinin yanına getdi.
 
-—Bacoğlu, zəhmət olmasa, bir dəqiqə bura gəl! —deyə yavaşcadan onu səslədi. Yerini təzəcə rahlayıb uzanmış oqlan, acıqlı bələdçiyə baxdı, sonra qalxıb dayına-dayına onun dalınca addımladı.
+—Bacoğlu, zəhmət olmasa, bir dəqiqə bura gəl! —deyə yavaşcadan onu səslədi. Yerini təzəcə rahlayıb uzanmış oqlan, acıqlı-acıqlı bələdçiyə baxdı, sonra qalxıb dayına-dayına onun dalınca addımladı.
 
 —Heç bu yana, bacoğlu, —deyə içəri gircək Rəhman ona kupesinin yuxarı başında, döşək üstündə yer göstərdi. Sərnişin keçib oturdu. Rəhman da onunla üzbəüz əyləşib dirsəyini balaca mizə söykədi.
 

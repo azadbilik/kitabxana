@@ -230,7 +230,7 @@ Bax ha, indicə başa düşmüsən. Mən sənə həm qız olacağam, həm gəlin
 
 Razıyam, olsun! Bax belə olmasa, işimiz baş tutmayacaq.
 
-Şahnaz z. Bəs mən gedim Məlikməmmədi çağırım gəlsin. (*Çıxır, Məlikməmməd gəlir.*)
+Şahnaz z. Bəs mən gedim Məlikməmmədi çağırım gəlsin. (*Çıxır çağırır, Məlikməmməd gəlir.*)
 
 **Məlikməmməd**
 
@@ -246,7 +246,7 @@ Məlikməmməd Şəfiqəyə baxır.
 
 **Şəfiqə**
 
-Özünə eləmədiyi üçün öz sözünü mənim üstümə atır. Anan ağamdan təvəqqə etmişdir ki, Şəfiqəni mən qızlığa götürüm, Məlikməmmədi də sən oğulluğa qəbul elə. Ağam da bu təklifi mənə həvalə edib çölə çıxmışdır. Mən də anan deyən şərtlərə razı olmamışam. Arvad başa düşmür ki, düşmür. Görünür ki, ona eləmir.
+Özünə sərf eləmədiyi üçün öz sözünü mənim üstümə atır. Anan ağamdan təvəqqə etmişdir ki, Şəfiqəni mən qızlığa götürüm, Məlikməmmədi də sən oğulluğa qəbul elə. Ağam da bu təklifi mənə həvalə edib çölə çıxmışdır. Mən də anan deyən şərtlərə razı olmamışam. Arvad başa düşmür ki, düşmür. Görünür ki, ona sərf eləmir.
 
 **Məlikməmməd**
 

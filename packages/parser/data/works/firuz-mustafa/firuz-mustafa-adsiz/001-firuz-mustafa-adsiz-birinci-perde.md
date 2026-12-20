@@ -681,7 +681,7 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 **Qadın** — Dostlaşıb?.. Əksinə, İbil mənə dedi ki, o kiçi burada rədd eləyin, getsin.
 
-**Qız** — Axı, kimdir İbil?.. O, nə vaxtdan bu evdə ağalıq etmək fikrinə düşüb?.. Vallah, atama deyərəm, onu iti qovan kimi işdən.
+**Qız** — Axı, kimdir İbil?.. O, nə vaxtdan bu evdə ağalıq etmək fikrinə düşüb?.. Vallah, atama deyərəm, onu iti qovan kimi qovar işdən.
 
 **Qadın** — Kiçləmə!.. Atan onun xətrini çox istəyir.
 

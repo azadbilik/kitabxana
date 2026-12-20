@@ -777,7 +777,7 @@ Hıçqırıq səsləri.
 
 **Ramiz** — O, heç kəsə artıq yük olmaq istəmirdi...
 
-**Sona** — Bəs haraya getdi balam?..
+**Sona** — Bəs haraya getdi mənim balam?..
 
 **Rəsul** — Yox, Ramiz, sən həqiqəti söyləmirsən...
 

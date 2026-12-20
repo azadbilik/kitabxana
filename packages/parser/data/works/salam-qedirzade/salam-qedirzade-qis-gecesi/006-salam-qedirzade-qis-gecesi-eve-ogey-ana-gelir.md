@@ -71,7 +71,7 @@ Ancaq arvad nə ərinin bu qazancı ilə, nə də ona gətirilən qiymətli həd
 
 Çox çəkmədi ki, Diləfruz işin çoxluğundan da şikayətləndi:
 
-—Xalqın arvadları əlini ağdan-qaraya vurmur, paltar yu-mur, kartof söymür, ev yığışdırmır ki. dırnaqlarının hürü tökülər, mən bəxti qara səhərdən axşamacan bütün işləri özüm görürəm. Yaxşı deyiblər, ağır gün zəhmətini qatır bilər. Sən insafsızın da dilindən bir dəfə eşitmədim ki, deyəsən: qulluqçu tutum, sənə kömək eləsin. Əvvəllər özünü peyğəmbər kimi göstərdin. Nə bilim, baq belə, bostan belə. Mən axmaq da inandım. Dedim. nə var, gedib bir vərəzən günə çıxaram. Daha onu bilmədim ki, axırı belə olacaq. Kabab iyinə gəldim, gör-düm eşşək dağlayırlar. —Diləfruz bu sözləri deyərkən gözü-nün yaşını tökməyə başladı. —Mənim əziz canım üçün srağa-gün özümü çəkdirmişəm. Nə qədər gəlmişəm — cəmi-cümlətanı doxsan səkkiz kilo. Düz iki kilo üç yüz qram arıqlamışam. Belə də zülm olar?..
+—Xalqın arvadları əlini ağdan-qaraya vurmur, paltar yu-mur, kartof söymür, ev yığışdırmır ki. dırnaqlarının manikürü tökülər, mən bəxti qara səhərdən axşamacan bütün işləri özüm görürəm. Yaxşı deyiblər, ağır gün zəhmətini qatır bilər. Sən insafsızın da dilindən bir dəfə eşitmədim ki, deyəsən: qulluqçu tutum, sənə kömək eləsin. Əvvəllər özünü peyğəmbər kimi göstərdin. Nə bilim, baq belə, bostan belə. Mən axmaq da inandım. Dedim. nə var, gedib bir vərəzən günə çıxaram. Daha onu bilmədim ki, axırı belə olacaq. Kabab iyinə gəldim, gör-düm eşşək dağlayırlar. —Diləfruz bu sözləri deyərkən gözü-nün yaşını tökməyə başladı. —Mənim əziz canım üçün srağa-gün özümü çəkdirmişəm. Nə qədər gəlmişəm — cəmi-cümlətanı doxsan səkkiz kilo. Düz iki kilo üç yüz qram arıqlamışam. Belə də zülm olar?..
 
 —Bəlkə, ac qarına çəkdirmisən? —deyə Rəhman ona təsəlli verməyə çalışdı.
 
@@ -93,7 +93,7 @@ Balaca Məmməd dünyaya gələndə özü ilə Rəhmanın evinə böyük bir dav
 
 Uşaq doğulandan. bir neçə gün sonra ona ad qoymaq üstündə ərlə arvad arasında möhkəm mübahisə düşdü.
 
-Rəhman çoxdankı arzusunu yerinə yetirmək mərhum atası Əzizin adını qoymaq istəyirdi. Təzə doğulan körpəni Rəhmana sevdirən də elə bu idi. Diləfruz iki ayağını bir başmağa soxub uşağı «Məmməd» adlandıracağını tə’kid edərək:
+Rəhman çoxdankı arzusunu yerinə yetirmək — uşağa mərhum atası Əzizin adını qoymaq istəyirdi. Təzə doğulan körpəni Rəhmana sevdirən də elə bu idi. Diləfruz iki ayağını bir başmağa soxub uşağı «Məmməd» adlandıracağını tə’kid edərək:
 
 —Balam, sözündən belə çıxır ki, mənim atam səninkindən əskik kişi imiş? —deyirdi. — Özü seyid-peyğəmbər övladı, niyə gərək oğluma öz atamın— Mirməmmədin adını qoymayım?! Yox bir: «Əziz!» Atan əzizdir, sənin üçün! Dünya dağılsa da, uşağın adını «Məmməd» qoyacağam, qurtardı getdi!
 

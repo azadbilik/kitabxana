@@ -75,7 +75,7 @@ Tağıyev xeyriyyə işlərinə çox pul xərcləyirdi. İste'dadlı gəncləri 
 
 @@ 006
 
-1883-cü ildə dram teatrı üçün bina tikdirir. İlk təbrik teleqramlarında məşhur ədəbiyat, incəsənət xadimləri, artistlər hacıya xalqı, milləti, doğma şəhəri üçün gördüyü nəcib, şərəfli, mütərəqqi işə görə bir vətəndaş kimi minnətdarlığını bildirirdi. Hacı çox sevinir. 1893-cü ildə təzədən böyük xərc qoyaraq teatr binasını genişləndirir. 1909-cu ildə teatr binasını yandırırlar, təzədən bərpa etdirir. 1910-cu ildə Bakıda teatr tamaşası verilməsinin 30 illiyi qeyd edilir, bu münasibətlə Üzeyir hacıbəyov xüsusi bəstələyir. Hacı təntənəli mərasimə gələndə artistlər və həvəskarlar ehtiramla kənara çəkilib ona yol verirlər, orkestr marşı ifa edir, Hacı ortadan keçir.
+1883-cü ildə dram teatrı üçün bina tikdirir. İlk təbrik teleqramlarında məşhur ədəbiyat, incəsənət xadimləri, artistlər hacıya xalqı, milləti, doğma şəhəri üçün gördüyü nəcib, şərəfli, mütərəqqi işə görə bir vətəndaş kimi minnətdarlığını bildirirdi. Hacı çox sevinir. 1893-cü ildə təzədən böyük xərc qoyaraq teatr binasını genişləndirir. 1909-cu ildə teatr binasını yandırırlar, təzədən bərpa etdirir. 1910-cu ildə Bakıda teatr tamaşası verilməsinin 30 illiyi qeyd edilir, bu münasibətlə Üzeyir hacıbəyov xüsusi marş bəstələyir. Hacı təntənəli mərasimə gələndə artistlər və həvəskarlar ehtiramla kənara çəkilib ona yol verirlər, orkestr marşı ifa edir, Hacı ortadan keçir.
 
 Nəriman Nərimanovun «Nadir şah Əfşar», Soltan Məcid Qənizadənin iki əsərini nəşr etdirir.
 
@@ -325,7 +325,7 @@ Sənaye, ticarət, nəqliyyat, gəmiçilik idarələri xeyli çoxalır.
 
 Həsənbəy Zərdabi «Əkinçi» qəzetində 1877-ci il 1 yanvar nömrəsində çəlləklə neft daşıyanlar barədə yazırdı: «Balaxanıdan zavodlara (7—8 verst yoldur) arabaçılar pudu bir şahıdan — beş qəpikdən neft daşıyıb bol pul qazanırlar. Deyirlər keçən il arabaçılar zavod sahiblərindən yarım milyon manat kirayə alıblar. İndi kompaniya düzəldiblər, birisi nefti mə’dənlərdən zavodlara dəmir novalçalarla axıtmaq istəyir, o birisi dəmir yol çəkmək istəyir. Yeraltı novalçalarda neft axıtmaq istəyən kompaniyaya dövlət izn verib və bu bahar onu başlayacaqlar. Yüz min manata qədər xərc olacaq. Dəmir yolu çəkmək üçün yüz min manat cəm edilib, yüz min manat da lazımdır.
 
-Neft cövhəri (ağ neft) satanlar il ziyada nəf’ ediblər. Əvvəllər cövhərin pudu Moskva və başqa şəhərlərdə manat yarım, iki manata satılırdı. Ötən il 3—4 manata satılıb. Amerikadan bu il cövhər gətirilmədiyindən Bakı neftinin pudu qalxıb 6 manat 50 qəpiyə».
+Neft cövhəri (ağ neft) satanlar keçən il ziyada nəf’ ediblər. Əvvəllər cövhərin pudu Moskva və başqa şəhərlərdə manat yarım, iki manata satılırdı. Ötən il 3—4 manata satılıb. Amerikadan bu il cövhər gətirilmədiyindən Bakı neftinin pudu qalxıb 6 manat 50 qəpiyə».
 
 Təzə kəşf edilmiş zəngin neft yataqlarındakı torpaqları muzayidəyə qoyub hasil olacaq gəliri xəzinəyə vermək əvəzinə tez çarın fərmanı ilə bu və ya digər yüksək rütbəli mə’murlara, taxt-taca yaxın qraf, knyaz və sair adamlara bağışlayırdılar. Onlar da bu torpaqları pullu neftxudalara, şirkətlərə ya satır, ya da şərikli istismar etdirirdilər. Suraxanıdakı neftli torpağın çoxusu belə talan edilmişdi.
 

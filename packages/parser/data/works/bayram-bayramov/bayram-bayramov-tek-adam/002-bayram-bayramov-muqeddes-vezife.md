@@ -139,7 +139,7 @@ Hər gördüyü zahiri parıltıya, hər bir şirəli-şirə-siz, ətirli-ətirs
 
 Bə’zən adam ani olaraq düşünüb çıxardığı bir qərarı heç cür poza bilmir. Ona elə gəlir ki, sevib seçdiyindən daha yaxşısı, daha gözəli ola bilməz. Yaxud ürəyinə yatan bir adamda olan nöqsanlar, bəlkə də yaramaz xasiyyətlər ona təbii, bə’zən də çox müsbət bir xüsusiyyət kimi görünür. Onun öz-özlüyündə çıxardığı qərar bir növ müqəddəs olur. Hər hansı bir adam, lap
 
-Ən istəkli dost, yaxud ata-ana belə, bu qərarı pozmaq istəyəndə onların özləri onun gözündən düşür. «Məni duymurlar, anlaya bilmirlər. Axı, burada pis cəhət nə ola bilər? Yox, ölərəm, ancaq bu yoldan dönmərəm. Lakin sənin tələsik çıxardığın qərar, birdən səni də, istədiyin adamı da çox pis və çıxılmaz vəziyyətə salır. Xoş dilək, gözəl! arzularla çiçəklənən gəncliyini, onun bütün təravətini, bütün incəlik və saflığını özün öz əlinlə məhv edirsən...
+Ən istəkli dost, yaxud ata-ana belə, bu qərarı pozmaq istəyəndə onların özləri onun gözündən düşür. «Məni duymurlar, anlaya bilmirlər. Axı, burada pis cəhət nə ola bilər? Yox, ölərəm, ancaq bu yoldan dönmərəm »,—deyir. Lakin sənin tələsik çıxardığın qərar, birdən səni də, istədiyin adamı da çox pis və çıxılmaz vəziyyətə salır. Xoş dilək, gözəl! arzularla çiçəklənən gəncliyini, onun bütün təravətini, bütün incəlik və saflığını özün öz əlinlə məhv edirsən...
 
 Narınc, hələ körpə ikən anası ölmüş, atası Binnət «o adam qeydə qalsın ki, arvadı öləndə qız baldızı olmasın» deyib baldızını almış və onun köməyi ilə qızını çox ərköyün böyütmüşdü. «Qoy deməsinlər, qızın anası ölüb, atası onu yaxşı saxlamır»,—deyən Binnət, hələ uşaqlıqdan Narıncın ayaqlarına cırıltısı bir köçlüyə gedən lak tuflilər, əyninə ən bahalı paltarlar geydirər, barmaqlarına brilyant qaşlı qızıl üzüklər taxardı. Qız məktəb forması geyən rəfiqələrindən özünü üstün tutar, onlardan uzaqlaşardı. Narınc on dörd-on beş yaşlarında əl və ayaq dırnaqlarını rənglətməkdən də çəkinməz, yaşca özündən böyük olan bə’zi modabaz qadınlarla bəhsə girərdi. O, səkkizinci sinfə çatıncaya qədər atasının qohumu, dost-aşnası yaşayan bir neçə rayon, bir neçə məktəb dəyişmiş, dörd il sinifdə qalmışdı. Ata yenə də qızının xətrinə dəyməmiş, «canım yolunda qurbandır» demişdi. Binnət öz qızı ilə ağıla sığışmaz dərəcədə açıq söhbətlər edərdi. «Hər kəsi istəsən, seç, qızım, lap kimə barmağını tuşlasan səni verəcəyəm ona. Elə bir toy eləyəcəyəm ki, indiyə kimi görünməmiş olsun».
 
@@ -157,7 +157,7 @@ Qardaşov, qızın xüsusi qəlibə tökülmüş kimi dolu və yaraşıqlı bəd
 
 – İndi ki, məktəbdə işi bu cürdür, qoy gəlsin bizim idarədə işləsin, öz gözümüzün qabağında olsun. Nə cür desən şərait yaradarıq, lazım gəlsə, oxudarıq da. Nə çoxdu müəllim.
 
-Narınc atası yaşda olan bu kişinin bəzəkli sözləri müqabilində əzilib-büzüldü. Gül yarpağı tək zərif dodaqlarını aralayıb, incidən düzülmüş kimi parıldayan dişlərini parıldadaraq razılıqla gülümsündü. Narınc, belə mehribanlıq və qayğı şirindil kişinin idarəsində işləməyi qərara aldı. Bu qərarı heç kəs poza bilmədi: nə onun üzərində min bir əziyyət çəkən müəllimlər, nə oxuyub yüksəlmək arzusu ilə qanadlanan təmiz niyyətli məktəb yoldaşları, nə də açıq ürəkli səmimi qonum-qonşular...
+Narınc atası yaşda olan bu kişinin bəzəkli sözləri müqabilində əzilib-büzüldü. Gül yarpağı tək zərif dodaqlarını aralayıb, incidən düzülmüş kimi parıldayan dişlərini parıldadaraq razılıqla gülümsündü. Narınc, belə mehribanlıq və qayğı göstərən— şirindil kişinin idarəsində işləməyi qərara aldı. Bu qərarı heç kəs poza bilmədi: nə onun üzərində min bir əziyyət çəkən müəllimlər, nə oxuyub yüksəlmək arzusu ilə qanadlanan təmiz niyyətli məktəb yoldaşları, nə də açıq ürəkli səmimi qonum-qonşular...
 
 Narınc işləməyə başladı. Atası Binnət, Qardaşovun himayəsilə çayı birə-iki qiymətə satdı. hər ay müdirin də, özünün də cibinə qat-qat pul yığdı. Lakin həmin pulların əksəriyyəti Narınca bər-bəzək, qaş-daş alınmağa sərf olundu. hər yeni bir şey aldıqca Qardaşov: «Götür, Narınc, öz atanın malı kimi key», deyirdi. Günlər ötdükcə Narınc Qardaşova daha çox yaxınlaşırdı. Qız sanki sehirlənmişdi. Yalnız üç ay bundan əvvəl, soyuq küləkli bir qış gecəsində, dan yeri sökülənə qədər Qardaşovla birgə kabinetdə qalandan sonra o, bütün bu bər-bəzəyin, daş-qaşın nə üçün axıb onun üst-başına düzüldüyünün səbəbini anladı.
 
@@ -237,11 +237,11 @@ Qardaşovun bu qədər yaxınlıq və qayğıkeşlik etməsi müqabilində Bəhr
 
 Bu uzun-uzadı söhbətdən yorulub təngə gələn Bəhram, Qardaşovdan can qurtarmaq üçün qısaca bildirdi:
 
-– Sağlıq olsun, yoldaş! Bunların hamısını iş göstərəcəkdir.
+– Sağlıq olsun, yoldaş müdir! Bunların hamısını iş göstərəcəkdir.
 
 Söhbətdən çox razı qalan Əmikişi Qardaşov nəhayat mətləbə keçdi.
 
-– Əlbəttə, əlbəttə yaxşı işləyəcəyik.—O, birdən nə isə xatırlamış kimi, şəhadət barmağını alnına dirəyib, nə yaxşı yadıma düşdü, qadan alım, Bəhram,—dedi,—işin çox olsa da zəhmət çək, şəhər bağına get, oraya bu il daş hasar çəkdirmişəm, hələ o işi Qəbul edib akt yazmamışıq. Bir özün qəbul aktını yaz gətir, ataq dokumentlərin arasına.
+– Əlbəttə, əlbəttə yaxşı işləyəcəyik.—O, birdən nə isə xatırlamış kimi, şəhadət barmağını alnına dirəyib —Aha, nə yaxşı yadıma düşdü, qadan alım, Bəhram,—dedi,—işin çox olsa da zəhmət çək, şəhər bağına get, oraya bu il daş hasar çəkdirmişəm, hələ o işi Qəbul edib akt yazmamışıq. Bir özün qəbul aktını yaz gətir, ataq dokumentlərin arasına.
 
 Bəhram:
 
@@ -381,7 +381,7 @@ Bəhram:
 
 – Ay səni sağ olasan, ağlın Bakıya getməsin. Biz ki, bu şəraitdə bu qədər can qoyuruq, iş görürük, bu özü elə çox böyük məsələdir.—O, əlini qaldırıb pəncərəyə sarı uzada-uzada:—o alaqapıları, o şəhərin girəcəyindəki-çıxacağındakı binaları tikdirincən kirpiklərimlə od götürmüşəm. İndi nə var ki, əməlli-başlı şərait yaratmışam, maşınlar gurhagur işləyir.—O, dərindən köksünü ötürdü.—Nə eləyim ki, əməyimə qiymət verən yoxdur.—Qardaşov durub bir qədər gəzindi, narazı bir görkəm alıb lap Bəhrama yaxınlaşdı:
 
-– Bilirsən, əzizim,—dedi,—gərək elə yerdə işləyəsən ki, bir qədər-qiymətin də olsun. Bu qədər vurhavurdan, dan, çanhçalaldan, böyük-böyük işlər görəndən sonra «xala xətrin qalmasın» eləyib rayon qəzetində xırda bir məqalə yazıblar. Bu rayondan kənara da çıxmır... Ə, axırı ki, vəzifəmiz bir vəzifə deyil,—o bir neçə dəfə gəzinəndən sonra əlavə İndininki odur ki, ya gərək aqranom, zootexnik, baytar həkimi, ya da MTS direktorundan-zaddan olasan ki, hörmətin qalxa ərşi ə'laya. Biz də tutmuşuq ki, mənzil tikirik, şəhər abad eləyirik. Mən heç, əlimdə elə bir ixtisasım yoxdur, yə'ni düzünü desək, yüz ixtisaslını suya susuz aparıb, susuz gətirirəm. Ancaq ki, əlimdə kağızım yoxdur, bir parça dokument! Sən, Bəhram, mühəndissən, əlində daşdan keçən diplomun var, özünü gərək elə bir sahəyə verəydin ki, həmişə işin gözdə olaydı.
+– Bilirsən, əzizim,—dedi,—gərək elə yerdə işləyəsən ki, bir qədər-qiymətin də olsun. Bu qədər vurhavurdan, dan, çanhçalaldan, böyük-böyük işlər görəndən sonra «xala xətrin qalmasın» eləyib rayon qəzetində xırda bir məqalə yazıblar. Bu rayondan kənara da çıxmır... Ə, axırı ki, vəzifəmiz bir vəzifə deyil,—o bir neçə dəfə gəzinəndən sonra əlavə etdi:— İndininki odur ki, ya gərək aqranom, zootexnik, baytar həkimi, ya da MTS direktorundan-zaddan olasan ki, hörmətin qalxa ərşi ə'laya. Biz də tutmuşuq ki, mənzil tikirik, şəhər abad eləyirik. Mən heç, əlimdə elə bir ixtisasım yoxdur, yə'ni düzünü desək, yüz ixtisaslını suya susuz aparıb, susuz gətirirəm. Ancaq ki, əlimdə kağızım yoxdur, bir parça dokument! Sən, Bəhram, mühəndissən, əlində daşdan keçən diplomun var, özünü gərək elə bir sahəyə verəydin ki, həmişə işin gözdə olaydı.
 
 Bəhram, Əmikişi.Qardaşovun mühakiməsi müqabilində mat-məəttəl qalmışdı. O, müdiri bu qədər geri qalmış, dünyagörüşü dar bir adam kimi tanımırdı.
 
@@ -435,7 +435,7 @@ Qardaşov e’tinasız nəzərlərlə onu süzərək güldü:
 
 – Başqa idarələrdən borc götürərik. Sonra alıb sahibinə qaytararıq.
 
-– İşin bu qızğın vaxtında on iki pokrışkanı bizə kim verər? Yoxsa, buralarda zavod-zad açıb, mənim xəbərim yoxdur? — deyə Qardaşov hırıldadı.
+– İşin bu qızğın vaxtında on iki pokrışkanı bizə kim verər? Yoxsa, buralarda zavod-zad açıblar, mənim xəbərim yoxdur? — deyə Qardaşov hırıldadı.
 
 Bəhram ciddiyyətini pozmayıb:
 
@@ -575,7 +575,7 @@ Bir dəfə Bəhram arvadı Mina ilə telefonla danışdıqda, Bakıya getməyi, 
 
 Bəhramın yolunu intizarla gözləyən Zəhra xala, onu görəndə öz nigarançılığını və pərtliyini küclə gizlədib:
 
-– Uşaqlarla danışa bildinmi, ay deyə soruşdu.
+– Uşaqlarla danışa bildinmi, ay bala?— deyə soruşdu.
 
 Minanın və istəkli oğlu Vaqifin səsi hələ də Bəhramın qulağından getməmişdi. O, dolmuş gözlərini yerə zilləyərək:
 
@@ -605,7 +605,7 @@ Bəhramın dodaqları qaçdı:
 
 – O da heç azca giley eləmədi, Zəhra xala!—Sonra o, keçmişləri xatırladı, gözlərini pəncərədən o yana zilləyib qaşlarını çatdı:
 
-– Mina mənim üçün həm yoldaş, həm də qardaş olub, Zəhra xala! Biz ali məktəbdə tələbə ikən evlənmişdik. Stipendiya ilə dolanırdıq. Ona lazım olan adi şeyləri də ala bilmirdim. Xəcalət çəkirdim, tay-tuşdan əskik geyinəndə, eyib-içəndə fikir eləyirdim. Ancaq o mənə həmişə ürək-dirək verirdi: «Belə şeyləri nahaq düşünürsən daşım-qaşım, bəzəyim, yaraşığım sənsən! Sənin saf ürəyini, təmiz məhəbbətini heç bir şeylə dəyişmərəm, hər kəs öz geyimi, bər-bəzəyi ilə fəxr edirsə-etsin, mən ancaq səninlə fəxr edirəm!»
+– Mina mənim üçün həm yoldaş, həm də qardaş olub, Zəhra xala! Biz ali məktəbdə tələbə ikən evlənmişdik. Stipendiya ilə dolanırdıq. Ona lazım olan adi şeyləri də ala bilmirdim. Xəcalət çəkirdim, tay-tuşdan əskik geyinəndə, eyib-içəndə fikir eləyirdim. Ancaq o mənə həmişə ürək-dirək verirdi: «Belə şeyləri nahaq düşünürsən ,—deyirdi.—Mənim daşım-qaşım, bəzəyim, yaraşığım sənsən! Sənin saf ürəyini, təmiz məhəbbətini heç bir şeylə dəyişmərəm, hər kəs öz geyimi, bər-bəzəyi ilə fəxr edirsə-etsin, mən ancaq səninlə fəxr edirəm!»
 
 Çox böyük maraq və ürək döyüntüsü ilə dinləyən Zəhra xala birdən onun sözünü kəsib soruşdu.
 
@@ -789,7 +789,7 @@ Qardaşov dodaqaltı mızıldayaraq:
 
 – Lap sənin əlindədir.
 
-– Mənim əlimdə isə, elə boğum ki, gözləri kəlləsinə çıxsın.—O, nazik quru barmaqlarını bərk umdu belə!
+– Mənim əlimdə isə, elə boğum ki, gözləri kəlləsinə çıxsın.—O, nazik quru barmaqlarını bərk umdu :—Bax belə!
 
 – Ay, dönüm gözünə, nər oğlu, nər, şappıldat bura... mən ölüm,—deyə Qardaşov əlini Binnətə tərəf uzatdı. Çayçı quru, nazik barmaqlarını Qardaşovun ətli əli ilə çırpdı ki, otaq içərisi səmentlənmiş dərin bir quyu kimi səsləndi. Qardaşov ürəklənib əsl mətləbə keçdi:
 
@@ -901,7 +901,7 @@ Qardaşov, bu işə təəssüf edirmiş kimi özünü daha qüssəli göstərmə
 
 Qızarıb pörtən Narınc daha dayana bilməyib, təbii halından çıxdı və çoxdan bəri qəlbini didən sözləri bir-bir Əmikişinin üzünə çırpmağa başladı.
 
-– Utan barı, Əmikişi, məni çürük bir qoz eləyib vurmusan divara! İndi məni arpaya qatsan at eməz, kəpəyə qatsan it.—Onun iri, ala gözləri yaşla doldu, tu— taş kirpikləri arasından bir cüt damcı yanaqları aşağı süzüldü.—Məni bədbəxt eləyib atmısan çölə. İndi də oradan keçdin, filankəslə danışdın, deyə, hər gün məni təngə gətirib, canımı boğazıma yığmısan. Dəha bəsdir, Əmikişi! Əlümdən başqa heç bir arzum yoxdür,—o, güllü krepdeşin yaylıqla gözünün yaşını silib, Əmikişidən soruşdu:—Bəs sən arvadı boşayırdın, nə oldu? Axı, mən dəha bayıra çıxa bilmirəm. Bax, budur deyirəm, əgər bir həftəyə qədər bu məsələ həll olunub qurtarmasa, ya özümü öldürüb qanımı üstünə tökəcəyəm, ya da yazıb bir tərəfə mə’lumat verəcəyəm. Qardaşov qorxuya düşsə də, üzdən halını pozmadı: — Mən də sənin üçün deyirəm, Narınc, məndən sənə bir şey çıxmayacaq. — Neçə? Utanmaz, məni tovlayıb rüsvay elədin, indi də belə deyirsən? — Axmaq olma, bir dayan görüm... — Axmaq olmasaydım,sənin kimi əclaf başıma bu oyunu gətirməzdi. — Dayan bir! Qoy sözümü qurtarım, sonra get özünü lap o böyük qayadan da at. Qız bir təhər özünü sakit ədib dedi: — hə, buyur indi görək nə deyəcəksən! — Bilirəm ki, üçüncü dəfə arvad boşadığım üçün indi arvadı başımdan rədd eləyə bilməyəcəm. Sənə də subay, cavan bir oğlan lazımdır. — Oğlanın nəyinə lazımam, axı? — Dayan. Hövsələn olsun, çox yaxşı eləyib Bəhrama yaxınlaşmısan. Özün də bilirsən ki, evlənməyibdir. —Heç bir yaxınlığımız yoxdur. Bu sənin uydurmandır, yalandır! — Yalandırsa qoy doğru olsun. Bax, atanın da boğazı onun əlindədir.—O əkə əlini göstərib bu boyda bir akt yazıb verib prokurora, bükün-sabah atanı basacaqlar dama. Əlin yerdən də, göydən də üzüləcəkdir. Yaxşısı şisi budur ki, biz onu qabaqlayaq! Lap bərkə düşsə biz də onun işini adladaq prokurora. Deyək ki, öz zir-zibilini örtmək üçün böhtan deyir. Yoxsa atana on ildən əskik iş olmayacaq. Bunun üçün gərək sən ondan qabağa düşəsən,—Əmikişi aktın məzmunundan da beş qat ar- --- tıq cinayət sayıb Narınca dedi:—Görürsənmi atayın işi nə ərdədir? Gözlərini deyə-deyə qoyun kimi baxan qız dili dolaşa-dolaşa dedi:
+– Utan barı, Əmikişi, məni çürük bir qoz eləyib vurmusan divara! İndi məni arpaya qatsan at eməz, kəpəyə qatsan it.—Onun iri, ala gözləri yaşla doldu, tu— taş kirpikləri arasından bir cüt damcı yanaqları aşağı süzüldü.—Məni bədbəxt eləyib atmısan çölə. İndi də oradan keçdin, filankəslə danışdın, deyə, hər gün məni təngə gətirib, canımı boğazıma yığmısan. Dəha bəsdir, Əmikişi! Əlümdən başqa heç bir arzum yoxdür,—o, güllü krepdeşin yaylıqla gözünün yaşını silib, Əmikişidən soruşdu:—Bəs sən arvadı boşayırdın, nə oldu? Axı, mən dəha bayıra çıxa bilmirəm. Bax, budur deyirəm, əgər bir həftəyə qədər bu məsələ həll olunub qurtarmasa, ya özümü öldürüb qanımı üstünə tökəcəyəm, ya da yazıb bir tərəfə mə’lumat verəcəyəm. Qardaşov qorxuya düşsə də, üzdən halını pozmadı: — Mən də sənin üçün deyirəm, Narınc, məndən sənə bir şey çıxmayacaq. — Neçə? Utanmaz, məni tovlayıb rüsvay elədin, indi də belə deyirsən? — Axmaq olma, bir dayan görüm... — Axmaq olmasaydım,sənin kimi əclaf başıma bu oyunu gətirməzdi. — Dayan bir! Qoy sözümü qurtarım, sonra get özünü lap o böyük qayadan da at. Qız bir təhər özünü sakit ədib dedi: — hə, buyur indi görək nə deyəcəksən! — Bilirəm ki, üçüncü dəfə arvad boşadığım üçün indi arvadı başımdan rədd eləyə bilməyəcəm. Sənə də subay, cavan bir oğlan lazımdır. — Oğlanın nəyinə lazımam, axı? — Dayan. Hövsələn olsun, çox yaxşı eləyib Bəhrama yaxınlaşmısan. Özün də bilirsən ki, evlənməyibdir. —Heç bir yaxınlığımız yoxdur. Bu sənin uydurmandır, yalandır! — Yalandırsa qoy doğru olsun. Bax, atanın da boğazı onun əlindədir.—O əkə əlini göstərib :—Bax bu boyda bir akt yazıb verib prokurora, bükün-sabah atanı basacaqlar dama. Əlin yerdən də, göydən də üzüləcəkdir. Yaxşısı şisi budur ki, biz onu qabaqlayaq! Lap bərkə düşsə biz də onun işini adladaq prokurora. Deyək ki, öz zir-zibilini örtmək üçün böhtan deyir. Yoxsa atana on ildən əskik iş olmayacaq. Bunun üçün gərək sən ondan qabağa düşəsən,—Əmikişi aktın məzmunundan da beş qat ar- --- tıq cinayət sayıb Narınca dedi:—Görürsənmi atayın işi nə ərdədir? Gözlərini deyə-deyə qoyun kimi baxan qız dili dolaşa-dolaşa dedi:
 
 – Yə'ni aktı verib, ya bu da bir oyundur çıxardırsan, Əmikişi?
 
@@ -1099,7 +1099,7 @@ O keçəni sübhədək Zəhra xala da çimir eləməmişdi. Gecədən xeyli keç
 
 – Mən deyirəm ki, elimizin-obamızın adına yaxşı deyil, Əmikişi, axı o qonaqdır. Axı onun bircə darı boyda günahı yoxdur. Özün bilmirsən ki, Binnət çayı birə-iki qiymətə satır, camaatı aldadır? Namərdlik eləmə, Əmikişi, sənin vəzifən böyük olsa da, mən bu dünyada saç-birçək ağartmışam. Dünyanın quyruğu uzun olar. Haqq-nahaq ərini tapacaq, onda «vay» ərini almayacaq.
 
-– Gözünü sil mənə əməlli deyə Əmikişi hirslənmişdi,—çəkil get öz işinə, bura sən girən kol deyil. Sənin belə şeylərə qarışmağa haqqın yoxdur. Bu böyük, çox böyük məsələdir...
+– Gözünü sil mənə əməlli bax,— deyə Əmikişi hirslənmişdi,—çəkil get öz işinə, bura sən girən kol deyil. Sənin belə şeylərə qarışmağa haqqın yoxdur. Bu böyük, çox böyük məsələdir...
 
 Zəhra arvad qəzəblənib onun sözünü kəsmişdi.
 
@@ -1329,7 +1329,7 @@ O, artıq yarım saatdan bəri gözləmə otağında oturan adamlardan birinci Z
 
 – Xoş gördük, Zəhra xala,—deyə ona əl verdi və yer göstərdi.—Əyləşin, xala, əyləşin! Necəsiniz, Xəlildən nə xəbər var?..
 
-– Yaxşıyam, başına dönüm! Xəlil də, sənin sağlığı-nə çox yaxşıdır. Böyüyüb briqadir olub,—deyə Zəhra xala həlim səslə cavab verdi.
+– Yaxşıyam, başına dönüm! Xəlil də, sənin sağlığına çox yaxşıdır. Böyüyüb briqadir olub,—deyə Zəhra xala həlim səslə cavab verdi.
 
 – Çox yaxşı, Xəlil böyüməli oğlandır, gözəl! əl qabiliyyəti var.
 
@@ -1445,7 +1445,7 @@ O, dəstəyi yerinə qoyub şö’bə müdirəsinə tapşırıq verdi:
 
 Əmikişinin arvadının adını eşidən Narıncın bədənindən üşütmə keçdi. O, qapıdan çıxarkən səndələdi. Qapının dəstəyindən tutub dayandı. Deyəsən kabinetdən çıxmağa tərəddüd edirdi. Bütün bədəni titrəyirdi. O, krepdeşin örpəyin ipək saçaqlarını qırıb tökür, dodağını çeynəyirdi. Bu hal katibin gözlərindən yayınmırdı.
 
-– Bəlkə yenə bir sözünüz də deyə Narıncdan soruşdu,—axı siz nədən çəkinirsiniz?
+– Bəlkə yenə bir sözünüz də var?— deyə Narıncdan soruşdu,—axı siz nədən çəkinirsiniz?
 
 Əmikişinin arvadının boşanması xəbəri onu sarsıtmışdı. «Bəlkə mənlə evlənəcək? Heç olmazsa rüsvayçılıqdan qurtarardım... Bu nə xəbər idi?»
 
@@ -1459,7 +1459,7 @@ Qız dönüb katibə baxdı. Nə isə demək istədi. Lakin yenə də qət’i h
 
 Zəhra xalanı isə Qardaşov gəh hədələyir, gah da dilə tuturdu: «Ay Zəhra, bir-birimizə qalan biz olacağıq, bir-birinin cənazəsini yerdən qaldıran da biz olacağıq! Günü sabah oğlun Xəlili gətirib bax, o böyük tikintinin mühəndisi eləyəcəyəm, qoy hər işin başında özümüzünkü olsun».
 
-Burada oxu daşa dəyən Qardaşov mehmanxana işçilərinə də hədə gəlir, bə’zilərini isə əyni ustalıqla əyrədirdi ki, onlar desinlər: «Narınc tez-tez Bəhrə-mın yanına gələrdi, araları da açıq idi».
+Burada oxu daşa dəyən Qardaşov mehmanxana işçilərinə də hədə gəlir, bə’zilərini isə əyni ustalıqla əyrədirdi ,—deyib ki, onlar desinlər: «Narınc tez-tez Bəhrə-mın yanına gələrdi, araları da açıq idi».
 
 Lakin Qardaşov ürəyini heç bir şeylə sakit ədə bilmirdi: «İş çox pis yerdə ilişdi. Mənim boynum sınsın, gərək raykoma ərizə yazmağa qoymayaydım. Bu zalım qızı arvad da vaxt tapdı ərizə verməyə. Heç çarə yoxdur. Nə varsa hamısı açılıb ortaya töküləcək. İndi bircə çarə var: Bəhramı bir təhər dilə tutub, ya buradan uzaqlaşdırmalıyam, ya da özümə tərəf çəkməliyəm, yoxsa boğazım əldədir».
 

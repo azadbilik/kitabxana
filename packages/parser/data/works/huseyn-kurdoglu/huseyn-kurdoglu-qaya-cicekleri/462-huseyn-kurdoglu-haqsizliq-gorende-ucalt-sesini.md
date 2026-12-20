@@ -13,5 +13,5 @@ status: DRAFT
 ---
 Haqsızlıq görəndə ucalt səsini,
 Öyrət azğınlara ibrət dərsini.
-Bütün yırtıcılar yer gəzər
+Bütün yırtıcılar dalda yer gəzər
 Uzaqdan eşitsə şir nərəsini.

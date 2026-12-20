@@ -53,7 +53,7 @@ Məəhaza dürlü-dürlü məcmuələr birinin nəvaqisini ixmal edə bilir. Alm
 
 Asarı-Xəyyam ən əvvəl 1836 sənəyi-miladiyəsində Hindistanda Kəlküttə şəhərində təb olunmuşdur.
 
-Bənim əlimdə olan Nikolanın Parisdə 1867 də basdırdığı rübaiyyatıdır. İbtida 50 rübainin tərcüməsini Vyana Şərq Akademiyası naziri, şərqşünas Barbin təşviqiylə Vyanada... qəzətəsində təb etdirdim, çox alqışlandı. Bundan sonra Xəyyamı təxmi tərcümə etdim. Deyə bilirəm ki, Şekspirin sonatlarından” maəda əcnəbi lisanlarından etdigim tərcümələrin bac biri bənə bu qədər ləzzət vermədi; tərcümə etdikcə həvəsim ziyadələşirdi.
+Bənim əlimdə olan Nikolanın Parisdə 1867 də basdırdığı rübaiyyatıdır. İbtida 50 rübainin tərcüməsini Vyana Şərq Akademiyası naziri, şərqşünas Barbin təşviqiylə Vyanada... qəzətəsində təb etdirdim, çox alqışlandı. Bundan sonra Xəyyamı təxmi nəzmən tərcümə etdim. Deyə bilirəm ki, Şekspirin sonatlarından” maəda əcnəbi lisanlarından etdigim tərcümələrin bac biri bənə bu qədər ləzzət vermədi; tərcümə etdikcə həvəsim ziyadələşirdi.
 
 Mazinin xəvariqindən olan bu dühanın mənəviyyatına vaqif olub, zamanımıza müvafiq bir surətdə söylədə bildim. Fəqət tərcümədə də hər yerdə şəxil və vəzn hifz ediləməmişdir. Çünki Alman lisanı farsı lisanı qədər bir fikri əlfazi ilə qəlilə ifadə etməyə müsaid degil. Bunun üçün sərbəsti-şairanəm ilə rübainin əsil mənasını hifz edib Xəyyamın farsı lisanında etdigi təsiri Almancada da ədə bilməsi cəhətinə ətfi-nəzəri-diqqət etdim.
 

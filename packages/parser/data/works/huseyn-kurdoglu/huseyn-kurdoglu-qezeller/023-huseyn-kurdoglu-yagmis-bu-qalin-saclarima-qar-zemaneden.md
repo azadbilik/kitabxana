@@ -14,7 +14,7 @@ status: DRAFT
 Yağmış bu qalın saçlarıma qar zəmanədən,
 Dağlar qalanıb çiynimə qəddar zəmanədən.
 
-Göz yaşım mən nə qədər tingi suvardım,
+Göz yaşım ilə mən nə qədər tingi suvardım,
 Bir gün barını» dərmədim heç bar zəmanədən.
 
 Aşkara desəm əyridi bu getdiyimiz yol,

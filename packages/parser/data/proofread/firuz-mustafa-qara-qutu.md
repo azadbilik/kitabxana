@@ -1412,7 +1412,7 @@ Götür silahı!.. Lazımın olar.
 
 **Məhbus** — Yox... Yox... Mən insan öldürə bilmərəm.
 
-**Qadın** — Yaxşı, onunla haqq-hesabı mən özüm çürüdərəm. Ay fərsiz, başa düş ki, indi silah sənə bir vasitə kimi lazımdır. Xilas olandan sonra onu atarsan zibilliyə tərzdə). Bildin?
+**Qadın** — Yaxşı, onunla haqq-hesabı mən özüm çürüdərəm. Ay fərsiz, başa düş ki, indi silah sənə bir vasitə kimi lazımdır. Xilas olandan sonra onu atarsan zibilliyə (Sakit tərzdə). Bildin?
 
 Məhbus nəsə fikirləşib əlini irəli uzadır, amma tərəddüd edir.
 
@@ -1732,7 +1732,7 @@ Təntənəli simfonik musiqinin müşayiəti altında qalxır. Məkan abstrakt t
 
 Bunu da nəzərə almaq lazımdır ki, "dirijorluq" edən Kişi təkcə səhnədəki iştirakçıları yox, habelə zaldakıları da tamaşa boyu gipnozçü *(ekstrasens, maq və ya ya telepat)* tə’siri saxlamağa çalışır.
 
-Reproduktordan e’lan eşidilir: "Diqqət! Diqqət! Bugünkü seansda 512 öz keçmişinizə - uşaqlığınıza və gəncliyinizə qayıdacaq, o şirin, unudulmaz çağları bir daha yaşayacaqsınız. Biz sizin hamınıza istirahət arzulayırıq!".
+Reproduktordan e’lan eşidilir: "Diqqət! Diqqət! Bugünkü seansda 512 öz keçmişinizə - uşaqlığınıza və gəncliyinizə qayıdacaq, o şirin, unudulmaz çağları bir daha yaşayacaqsınız. Biz sizin hamınıza xoş istirahət arzulayırıq!".
 
 E’lan səsləndirilən zaman Kişi əl-qolunun hərəkətini müvəqqəti dərək sönmüş məş’əllərdən birinə *(soldakına)* yaxınlaşır, onu alışdırır və geri-geri addımlayıb şö’lələnən alova baxır.
 
@@ -2027,7 +2027,7 @@ Hər kəs xatırlasın öz keçmişini:
 
 Dünyanı nə vaxtdan dərk edirsiniz?
 
-*(Əlini əyləşən qadına sən uzadır).*
+*(Əlini zalda əyləşən qadına sən uzadır).*
 
 Məsələn, üzümü sənə tuturam:
 
@@ -2922,7 +2922,7 @@ KİŞİ GERİ ÇƏKİLİR. Tül pərdə *(və ya tüstü)* arxasında ağ xalatl
 
 **Samit** — Sən indi tamamilə sap-sağlamsan, Aysu...
 
-**Aysu** — Siz məni ölümün pəncəsindən xilas etdiyiniz. Bu xəstəlikdən salamat ötüşəcəyimə qalmamışdı.
+**Aysu** — Siz məni ölümün pəncəsindən xilas etdiyiniz. Bu xəstəlikdən salamat ötüşəcəyimə inamım qalmamışdı.
 
 **Samit** — Amma indi inana bilərsən... Həm özünə, həm də mənə... Ta hər şey ötüb keçib. Sənin xoşbəxtliyin irəlidədir.
 
@@ -3315,7 +3315,7 @@ Rəsul Zamanın üstünə cumur. Mədinə ile Sona onun qolundan yapışır. Zam
 
 **Mədinə** — Mən öz ata evimizdə olanda hər yay bir ölkəyə gəzməyə gedərdik. Amma ailə qurandan bəri bu evdən bayıra çıxmamışam. Düzü, boğuluram, Sona xala... Axı, mən də insanam... *(Ağlayır)*.
 
-**Zaman** *(sanki öz-özünə)* — Duz... Şəkər... Dalısıyca da xarici ölkələrə səyahət. Bəs mən?.. Bəs mən nə istəyirəm? Mən... Mən isə döyüşmək arzusundayam. Mən özümə qarşı yönələn təxribatların qarşısını nı yalın əllə ala bilmirəm. Məni burada məhv etmək istəyirlər. Doğrudur, qarşı tərəfin də silahı yoxdur... Amma onlar çox usta məharətli döyüşçülərdir. Onlar məni elə-belə, silahsız-filansız öldürmək istəyirlər... Özü də yavaş-yavaş, tədricən.... Mən həmişə qəfil ölümə olmuşam... Amma bu cür ölümə alışa bilmirəm. Məni birdəfəlik öldürün... Güllə ilə vurun... Qumbara ilə partladın... Üstümdən tankla topla keçin... Amma bu cür öldürməyin məni!...
+**Zaman** *(sanki öz-özünə)* — Duz... Şəkər... Dalısıyca da xarici ölkələrə səyahət. Bəs mən?.. Bəs mən nə istəyirəm? Mən... Mən isə döyüşmək arzusundayam. Mən özümə qarşı yönələn təxribatların qarşısını nı yalın əllə ala bilmirəm. Məni burada məhv etmək istəyirlər. Doğrudur, qarşı tərəfin də silahı yoxdur... Amma onlar çox usta məharətli döyüşçülərdir. Onlar məni elə-belə, silahsız-filansız öldürmək istəyirlər... Özü də yavaş-yavaş, tədricən.... Mən həmişə qəfil ölümə hazır olmuşam... Amma bu cür ölümə alışa bilmirəm. Məni birdəfəlik öldürün... Güllə ilə vurun... Qumbara ilə partladın... Üstümdən tankla topla keçin... Amma bu cür öldürməyin məni!...
 
 Uzaqdan atəş səsləri, təyyarə uğultusu eşidilir. Zaman əli ilə qulağını tutur. Deyəsən, bu səsləri təkcə o, eşidir. Digər iştirakçılar təəccüblə ona baxır. Səslər get-gedə uzaqlaşır.
 
@@ -3331,7 +3331,7 @@ Uzaqdan atəş səsləri, təyyarə uğultusu eşidilir. Zaman əli ilə qulağ�
 
 **Rəsul** — İndi güllə atanların hamısı türmədədir...
 
-**Sona** — Gərək gülləni lazım yerə atasan.
+**Sona** — Gərək gülləni lazım olan yerə atasan.
 
 **Zaman** — Anam doğru deyir... Gərək güllə hədəfə atılsın... Yoxsa...
 
@@ -3487,7 +3487,7 @@ Zaman elə getdi.
 
 **Mədinə** — Qəribə mən yox, sənsən, Zaman... Gör bir sən hansı ölkədə, hansı cəmiyyətdə, hansı ailədə yaşayırsan? Mən bilən heç Parisdə belə, sənin kimi düşünmürlər.
 
-**Zaman** — Burada Parislik nə var ki? Mən həmişə sözün deməyə öyrənmişəm...
+**Zaman** — Burada Parislik nə var ki? Mən həmişə sözün düzünü deməyə öyrənmişəm...
 
 **Mədinə** — Sən pozğun qadınla görüşürsən, arvadına isə “sərbəstlik” *(!)* təklif edirsən. Budur sənin “düz sözün”?
 
@@ -3805,7 +3805,7 @@ Amma indi görürəm ki, əsil cəhənnəm orada yox, burada imiş.
 @@ 055
 **Zaman** *(fikrə gedir)* — Sənin dediklərinin hamısı həqiqətdir... Amma hərənin öz həqiqəti olur bu dünyada.
 
-**Ramiz** — İndi bizə həqiqətin nə olduğunu aydınlaşdırmaq deyil. Bu saat söhbət sənin həqiqi yola qayıtmağından gedir. Bu yolun: həm əvvəli, həm də sonu sənin taleyindən keçir.
+**Ramiz** — İndi bizə həqiqətin nə olduğunu aydınlaşdırmaq lazım deyil. Bu saat söhbət sənin həqiqi yola qayıtmağından gedir. Bu yolun: həm əvvəli, həm də sonu sənin taleyindən keçir.
 
 **Zaman** — Hər halda mən öz taleyimi özüm həll etməyə qadirəm, Ramiz.
 
@@ -4718,7 +4718,7 @@ Hıçqırıq səsləri.
 
 **Ramiz** — O, heç kəsə artıq yük olmaq istəmirdi...
 
-**Sona** — Bəs haraya getdi balam?..
+**Sona** — Bəs haraya getdi mənim balam?..
 
 **Rəsul** — Yox, Ramiz, sən həqiqəti söyləmirsən...
 
@@ -4776,7 +4776,7 @@ Həyəcanlı, gərgin musiqi sədaları. Hamı hıçqırır. Uzaqdan əvvəlcə 
 
 ### I hissə
 
-Meşə ətəyi. Arxada çadır, yaşıllıq. Kənarda Stullarla dövrələnmiş iri stol. Yerə - göy çəmənliyin üstünə xalça sərilib. Arabir quşların cəh-cəhi eşidilir.
+Meşə ətəyi. Arxada çadır, yaşıllıq. Kənarda yeməkxana. Stullarla dövrələnmiş iri stol. Yerə - göy çəmənliyin üstünə xalça sərilib. Arabir quşların cəh-cəhi eşidilir.
 
 ÇİNAR və AĞA gəlirlər. Çinar yol geyimin-də, Ağa kostyumdadır. Onlar əllərində kağız qutuları yerə qoyurlar.
 
@@ -5081,7 +5081,7 @@ Hamı gülür.
 
 Hamı gülür.
 
-**Çinar** — Yox... Heç bir qibtədən söhbət gedə bilməz... Mən də özümü çox xoşbəxt hiss edirəm ki, mənim əziz bacım Sevda xanım gözəl bir insanla hamının tanıyıb sevdiyi Tumaş Safoyeviçlə ailə həyatı qurub. Qoy yemək-içmək hazır olsun, mən xanımla Tumaş Safoyeviçin əbədi sevgisinin şərəfinə badə qaldıracağam. *(Ucadan)*. Ey-y-y... Ağa!.. Kösövü qurdala!.. Tez ol...
+**Çinar** — Yox... Heç bir qibtədən söhbət gedə bilməz... Mən də özümü çox xoşbəxt hiss edirəm ki, mənim əziz bacım Sevda xanım gözəl bir insanla hamının tanıyıb sevdiyi Tumaş Safoyeviçlə ailə həyatı qurub. Qoy yemək-içmək hazır olsun, mən Sevda xanımla Tumaş Safoyeviçin əbədi sevgisinin şərəfinə badə qaldıracağam. *(Ucadan)*. Ey-y-y... Ağa!.. Kösövü qurdala!.. Tez ol...
 
 **Türfə** — Çinar, kişini tələsdirmə... O, öz işini yəqin ki, hamıdan yaxşı bilir.
 
@@ -5126,7 +5126,7 @@ Hiss olunur ki, Nihad əsəbiləşir, ayağa durub kənarda gəzişir, qəlyanı
 
 **Türfə** — Niyə ki?.. Yaxşılarımız da az deyil.
 
-**Sevda** — Bizdə başqasının uğuruna sevinmək yoxdur, Türfə Tumaş Safoyeviç təzə vəzifəyə keçir o dəqiqə donos yazır. Tumaş Safoyeviç təzə maşın alır - yuxarılara imzasız məktublar gedir. Tumaş Safoyeviç bağ evi tikdirir, ucaldır - bu xalqın gözü götürmür. Belə də alçaq xalq olar? Niyə sən özünün irəli çıxan övladınla öyünmək əvəzinə, onun ayağından çəkirsən, ay xalq?.. Niyə?.. Ayıb olsun sənə, ay belə xalq!..
+**Sevda** — Bizdə başqasının uğuruna sevinmək yoxdur, Türfə Tumaş Safoyeviç təzə vəzifəyə keçir o dəqiqə donos yazır. Tumaş Safoyeviç təzə maşın alır - yuxarılara imzasız məktublar gedir. Tumaş Safoyeviç bağ evi tikdirir villa, ucaldır - bu xalqın gözü götürmür. Belə də alçaq xalq olar? Niyə sən özünün irəli çıxan övladınla öyünmək əvəzinə, onun ayağından çəkirsən, ay xalq?.. Niyə?.. Ayıb olsun sənə, ay belə xalq!..
 
 **Tumaş** — Hələ kompromat toplayanları, dosye yığanlar demirsən...
 
@@ -5138,7 +5138,7 @@ Nihad bir-iki kəlmə sözün ola?.. Qəlyanını sümürür.
 
 **Tumaş** — Hmmm... Xalq... Xalqa bir bax...
 
-**Çinar** — Hə, xalq dedim, yadıma bir əhvalat düşdü. Bir neçə il əvvəlin sözüdür. Doğrusu, o vaxt işlərim çox pis gedirdi. Türfə o günlərimin şahididir. Nə isə... Onda oğlum m hələ kiçik idi. Uşaq mənə tez-tez suallar verirdi; məsələn, soruşurdu ki, qonşumuz təzə maşın alıb, bəs bizim niyə yoxdur? Deyirdim ki, bala o, yarımazın biridir, alçaqdır. Oğlum deyirdi ki, filan dostu valideynləri ilə xaricdə dincəlib, amma biz heç yerə getmirik. Deyirdim ki, ay oğul, sənin dostunun valideynləri alçaqdır. Yazıq uşaq evdə bərkgedənlərin, pullu adamların hansı barədə söz salırdısa elə bircə kəlmə cavab eşidirdi: “alçaqdır”. Axırda bir gün uşaq dedi ki, ata mən böyüyəndə mütləq alçaq olacağam. Dedim, nə danışırsan, alçaq?.. Dedi, ata görmürsən alçaqların işi necə gedir?.
+**Çinar** — Hə, xalq dedim, yadıma bir əhvalat düşdü. Bir neçə il əvvəlin sözüdür. Doğrusu, o vaxt işlərim çox pis gedirdi. Türfə o günlərimin şahididir. Nə isə... Onda oğlum m hələ kiçik idi. Uşaq mənə tez-tez suallar verirdi; məsələn, soruşurdu ki ata, qonşumuz təzə maşın alıb, bəs bizim niyə yoxdur? Deyirdim ki, bala o, yarımazın biridir, alçaqdır. Oğlum deyirdi ki, filan dostu valideynləri ilə xaricdə dincəlib, amma biz heç yerə getmirik. Deyirdim ki, ay oğul, sənin dostunun valideynləri alçaqdır. Yazıq uşaq evdə bərkgedənlərin, pullu adamların hansı barədə söz salırdısa elə bircə kəlmə cavab eşidirdi: “alçaqdır”. Axırda bir gün uşaq dedi ki, ata mən böyüyəndə mütləq alçaq olacağam. Dedim, nə danışırsan, alçaq?.. Dedi, ata görmürsən alçaqların işi necə gedir?.
 
 Hamı gülür.
 
@@ -5715,7 +5715,7 @@ Gülüşmə.
 
 **Sevda** — Mənim pələngim hamıdan güclüdür.
 
-**Çinar** *(istehza və saxta təbəssümlə)* — Buna heç kəsin şübhəsi ola. O cümlədən pələngin.
+**Çinar** *(istehza və saxta təbəssümlə)* — Buna heç kəsin şübhəsi ola bilməz. O cümlədən pələngin.
 
 **Tumaş** — Mən işə qayıdan kimi aparata məsələ qaldıracağam. Düz bu meşənin ortasında mebel fabriki açılmalıdır. Bayaq dediyim kimi, ustalar xaricdən gətirilməlidir. Qoy bizim küt vətəndaşlar o xariclərin işinə baxıb özləri üçün nəticə çıxarsınlar. Heç bilmirsiz bu ağaclarından necə gözəl taxtlar, divanlar, kreslolar çıxar?.. Təsəvvürə gətirirsinizmi...
 
@@ -5997,7 +5997,7 @@ Pələng nərildəyir. Nihad gülür. Hamı qorxa-qorxa ona baxır...
 
 :
 
-Tumaş yuxulu, *(sərxoş)* adamlar kimi ləngər vura-vura baxışlarını pa- ləngin gözündən çəkmədən irəli-geri hərəkət edir: sanki pələng onu sehrləyib, tilsimə salıb. Sevda yaxınlaşıb ərinin çiynindən yapışır, onu kənara çəkmək, pələngin “aurasından” - “təsir dairəsindən” aralamaq is- --təyir, amma Tumaş gözlərini pələngin gözlərindən yayındıra bilmir ki, bilmir. Pələng sakitcə Tumaşın - “öz müttəfiqinin” hərəkətlərini müşahidə edir. Nəhayət, Tumaş və pələng bir müddət üz-üzə dayanırlar. Sevda xoflanıb geriyə doğru çəkilir. İçəridəkilər heyrət və qorxu ilə gah pələngə, gah da Tumaşa baxırlar. Tumaşın əcaib hərəkətləri, əyilən sifəti, döyükən gözləri, titrəyən əl-ayağı adamlarda ona qarşı mərhəmət hissi ilə yanaşı bir istehza da doğurur. O da hiss olunur ki, Tumaş bu cür hərəkəti təkcə qorxudan yox, həm də biclikdən edir. Tumaş əlini ürəyinin üstünə qoyub yavaş-yavaş dizi üstə çökür. Pələng geri çəkilir, amma onun nəriltisi eşidilir. Həyəcanlı, müdhiş musiqi səsi bu nəriltiyə qarışır. İçəridəkilər tez əl-ayağa düşür. Adamlar Tumaşın əl-ayağını ovxalayır, ona süni nəfəs verir, üz-gözünü şapalaqlayırlar. Sonra Ağa ilə Çinar köməkləşib Tumaşın ayağından yuxarı dartır, havada yelləyirlər. Sonra Tumaş yenə yerə : zədilir. Hamı geri çəkilir. Tumaş gözlərini açıb tərpənir, yerdən qalxır, sanki əsnəyir, birinci dəfə görürmüş kimi təəccüblə ətrafındakı adamları süzür. Qorxa-qorxa pələngin dayandığı səmtə boylanır. Artıq pələng görünmür. Tumaş gülümsə. Qalib kimi sinəsini irəli verir. İçəridəkilər qəhqəhə çəkib gülürlər.
+Tumaş yuxulu, *(sərxoş)* adamlar kimi ləngər vura-vura baxışlarını pa- ləngin gözündən çəkmədən irəli-geri hərəkət edir: sanki pələng onu sehrləyib, tilsimə salıb. Sevda yaxınlaşıb ərinin çiynindən yapışır, onu kənara çəkmək, pələngin “aurasından” - “təsir dairəsindən” aralamaq is- --təyir, amma Tumaş gözlərini pələngin gözlərindən yayındıra bilmir ki, bilmir. Pələng sakitcə Tumaşın - “öz müttəfiqinin” hərəkətlərini müşahidə edir. Nəhayət, Tumaş və pələng bir müddət üz-üzə dayanırlar. Sevda xoflanıb geriyə doğru çəkilir. İçəridəkilər heyrət və qorxu ilə gah pələngə, gah da Tumaşa baxırlar. Tumaşın əcaib hərəkətləri, əyilən sifəti, döyükən gözləri, titrəyən əl-ayağı adamlarda ona qarşı mərhəmət hissi ilə yanaşı bir istehza da doğurur. O da hiss olunur ki, Tumaş bu cür hərəkəti təkcə qorxudan yox, həm də biclikdən edir. Tumaş əlini ürəyinin üstünə qoyub yavaş-yavaş dizi üstə çökür. Pələng geri çəkilir, amma onun nəriltisi eşidilir. Həyəcanlı, müdhiş musiqi səsi bu nəriltiyə qarışır. İçəridəkilər tez əl-ayağa düşür. Adamlar Tumaşın əl-ayağını ovxalayır, ona süni nəfəs verir, üz-gözünü şapalaqlayırlar. Sonra Ağa ilə Çinar köməkləşib Tumaşın ayağından yuxarı dartır, havada yelləyirlər. Sonra Tumaş yenə yerə : zədilir. Hamı geri çəkilir. Tumaş gözlərini açıb tərpənir, yerdən qalxır, sanki əsnəyir, birinci dəfə görürmüş kimi təəccüblə ətrafındakı adamları süzür. Qorxa-qorxa pələngin dayandığı səmtə boylanır. Artıq pələng görünmür. Tumaş gülümsəyir. Qalib kimi sinəsini irəli verir. İçəridəkilər qəhqəhə çəkib gülürlər.
 
 **Səslər** — Deyəsən pələng getdi!.. Pələngin Tumaşa yazığı gəldi!.. Yox, pələng qorxdu Tumaşdan!...
 
@@ -6250,7 +6250,7 @@ Hə, necədir?! *(Tumaşa)*. “...əzizim eşşək”. Pələng və eşşək...
 
 **Sevda** — Türfə, niyə bunun zəncirini çəkib ayağına bağlamırsan?..
 
-**Çinar** — Vallah, ər-arvad hər ikinizi təpikləyib qol-qabırğanızı qıra. Axı, mən eşşəyəm!.. *(Pauza)*. Yox?.. Elə deyil?..Onda siz özünüz eşşəksiniz. Eşidin və bilin: camaat sizinçün eşşək deyil!..
+**Çinar** — Vallah, ər-arvad hər ikinizi təpikləyib qol-qabırğanızı qıraram. Axı, mən eşşəyəm!.. *(Pauza)*. Yox?.. Elə deyil?..Onda siz özünüz eşşəksiniz. Eşidin və bilin: camaat sizinçün eşşək deyil!..
 
 Çinar Tumaşla Sevdanın üstünə yeriyir: onlar dalı-dalı çəkilirlər. İçəridəkilər Çinarın qarşısını kəsirlər. Tumaşla Sevda kənara çəkilirlər.
 
@@ -11543,7 +11543,7 @@ Məryəm geri-geri çəkilib diqqətlə divardakı şəklə və Kişiyə baxır.
 
 Bilmirəm sənə necə izah edim bilmirəm...
 
-**Məryəm** — Lap tutaq ki, həqiqətən, özünüz dediyiniz kimi, siz Mikayılsınız... İndi kimdir beyinə-başa baxan?.. Hətta, bu gün mən sizi qəbul etsəm də, sabah hamı məni ələ salacaq... Elə lap birinci sizin öz qohumlarınız... Hamısı deyəcək ki, Məryəm hansısa kişiyə ərə gedib, özü də deyir ki, bunun içi Mikayıldır, çölü Mixail... Yox, əzizim... Mən sizin arvadınız deyiləm. Yaxşısı budur siz öz arvadınızın yanına gedəsiniz... Mənə bu cür maskarad, bu cür ər lazımdır deyil...
+**Məryəm** — Lap tutaq ki, həqiqətən, özünüz dediyiniz kimi, siz Mikayılsınız... İndi kimdir beyinə-başa baxan?.. Hətta, bu gün mən sizi qəbul etsəm də, sabah hamı məni ələ salacaq... Elə lap birinci sizin öz qohumlarınız... Hamısı deyəcək ki, Məryəm hansısa kişiyə ərə gedib, özü də deyir ki, bunun içi Mikayıldır, çölü Mixail... Yox, əzizim... Mən sizin arvadınız deyiləm. Yaxşısı budur siz öz arvadınızın yanına gedəsiniz... Mənə bu cür maskarad, bu cür ər lazım deyil...
 
 **Kişi** — Bəs mən neyləyim?..
 

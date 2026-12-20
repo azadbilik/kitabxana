@@ -208,7 +208,7 @@ Yerdə şəhər. Küçələr. Adamlar. Bu taksi. Bu taksidə dördümüz. Sürü
 
 Qəflətən maşınımız dayandı. Elə bil işıqfor yelləncək kimi üstümüzə axdı.
 
-Küçə qəndillərində — yol boyu düzülmüş işığforlarda sarı işıq qırmızıyla əvəz olurdu. Küçə qırmızı işıq dairələri. Gecənin lalələri. Soyuq, namehriban, isintisiz işıqlar.
+Küçə qəndillərində — yol boyu düzülmüş işığforlarda sarı işıq qırmızıyla əvəz olurdu. Küçə boyu — qırmızı işıq dairələri. Gecənin lalələri. Soyuq, namehriban, isintisiz işıqlar.
 
 — Demək eyib olmasın, bu vaxt o tərəflərdə sizin nə işiniz var?
 

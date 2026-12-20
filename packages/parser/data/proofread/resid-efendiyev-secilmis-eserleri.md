@@ -2610,7 +2610,7 @@ Bu aralıqda Məşədi Rüstəm yerindən qalxıb, qapıdan çölə başını uz
 
 Eviniz yıxılsın, arvad gəl kimi bir qoçu yıxıbdır həyətdə kəsdirir. Ay məkşim, ay məkşim-məkşim, məkşim.
 
-Mihu-mihu, ala mihu, ala mihu, Mirzə Mihu, koko mihu evləridir dü mərtəbə. (*Hacı Söhraba sarı bir az belini əyib sağ əlini yumruğa yumub biləyini sinəsinə tərəf, sonra da Hacı Söhraba aparıb gətirir və bu sözləri lahıc dilində başını yırğalaya-yırğalaya oxuyur. Oxuyub qurtardıqdan sonra Hacı Söhrabın qabağında diz üstə çökür və əyilib saqqalından öpür.*) Belə, belə ha, bu saqqalın kəramətinə tinə qurban olum. Yoldaşlar, gəlin bir-bir bu saqqalın başına dolanın.
+Mihu-mihu, ala mihu, ala mihu, Mirzə Mihu, koko mihu evləridir dü mərtəbə. (*Hacı Söhraba sarı bir az belini əyib sağ əlini yumruğa yumub biləyini sinəsinə tərəf, sonra da Hacı Söhraba tərəf aparıb gətirir və bu sözləri lahıc dilində başını yırğalaya-yırğalaya oxuyur. Oxuyub qurtardıqdan sonra Hacı Söhrabın qabağında diz üstə çökür və əyilib saqqalından öpür.*) Belə, belə ha, bu saqqalın kəramətinə tinə qurban olum. Yoldaşlar, gəlin bir-bir bu saqqalın başına dolanın.
 
 Ziyarət edin. Sonra qismətinizi yeyin. Bu hörmət və izzət məhz bu bir şələ saqqaladır. Buna bax, buna! (*Deyib saqqalını sanballayır.*)
 
@@ -2998,7 +2998,7 @@ Yox, bala, yox, su ver! (*Şəfiqə su verir, suyu içib yatır.*)
 
 **Şəfiqə** (*öz-özünə*)
 
-A kişi! Durduqca bu küpəgirən qarının sözləri mənə yer eləyir. O həyasız öz tərəfindən gəlməyib, bunu bir göndərən var. Mən fəqirəm, möhtacam deyə bu namussuz kişilər, bu vicdansız kişilər, mən kimsəsizi tora salmaq istəyirlər, biləyə dolamaq fikrindədirlər. Ax fəqirlik, ax yoxsulluq! Sən başımıza böyük bəlasan! Əsl namuslunu namussuza döndərən sənsən! Odsuz ocaqda atəşlərə yaxıb-yandıran sənsən! Amma mən sənin qəhrinə, sənin cəbrinə igid kimi dözəcəyəm! Qoy özgələr də qəsdən mənə paltar yudurtmayıb məni möhtac qoysunlar... Bir qoy baxım, görüm pul çıxardası evdə daha nə taparam. (*Evi gəzib dolanır, nəhayət, çöldən içəriyə bir saç, bir də sacayağı gətirib, camaata tərəf deyir.*) Anamın sağ vaxtında bu saça yuxa salıb yeyərdik... İndi isə unumuz yox, atam bir şey də yemir, bunları hələlik satmaq olar. Qoy bunları qonşumuz Məlikməmmədə satım... o pula həkim gətirim... dava-dərman alım!.. (*Əlində o şeylər qapıdan çıxır, bir beş dəqiqədən sonra apardıqlarını peşmanhal divara söykəyir və səhnənin ucunda fikirli gəlib deyir.*) Apardım, Məlikməmmədə dedim ki, bu saçı, bu sacayağını al, mənə pul lazımdır, pul ver! Dedi, bunlara beşcə şahı verərəm. Mən də qaytarıb gətirdim ki, beş şahını mən nəyə verim? O pula nə bitər? Qışdır, odun-ocaq lazımdır. Lampaya tökməyə neft lazımdır. Yeməyə heç bir şeyimiz yox, vah, vah! (*Fikirli gəzir, gah barmağını alnına qoyub gözü yol çəkir, atası tərəfə baxır, camaata tərəf baxır, fikirləşir.*) Görüm nəyə gümanım gəlir. Labadamı? Satmaram! Köynəyimi? Satmaram! Dizliyimi? Yox, satmaram! Örpəyimi? Yox, satmaram! Başmağımı? Yox, sata bilmərəm. (*Ağlamışdır.*) Görüm bir daha nə vardır ki, müştəriyə göstərəm, dəyərli qiymət versin. Gedib Məlikməmmədə desəm... yox, ah! (*Durxunur, udqunur.*) Bəs nə qayırım? Ay Allah! (*Ağlayır.*) On-on beş gün yaşamağa bir fürsət bula bilsəm, heç dərdim yoxdur. (*Bu halda əlini boynunun ardına uzadır, saçı əlinə keçir. Çəkib qabağına, gülümsəmiş deyir.*) Bildim, indi bildim! (*Başını açıb, camaata tərəf saçını uzadıb deyir.*) Bu saçımı parikməxər dükanına aparıb sataramsa, tamam 30 manat pul alaram. O pula aydan çox dolanaram. (*Öz-özünə*) Ay axmaq, hayıfdı? Hə? Hə? Hayıfdı? Yox, hayıf-zad deyil. (*Fikirləşib, dərhal qapıdan çıxır.*)
+A kişi! Durduqca bu küpəgirən qarının sözləri mənə yer eləyir. O həyasız öz tərəfindən gəlməyib, bunu bir göndərən var. Mən fəqirəm, möhtacam deyə bu namussuz kişilər, bu vicdansız kişilər, mən kimsəsizi tora salmaq istəyirlər, biləyə dolamaq fikrindədirlər. Ax fəqirlik, ax yoxsulluq! Sən başımıza böyük bəlasan! Əsl namuslunu namussuza döndərən sənsən! Odsuz ocaqda atəşlərə yaxıb-yandıran sənsən! Amma mən sənin qəhrinə, sənin cəbrinə igid kimi dözəcəyəm! Qoy özgələr də qəsdən mənə paltar yudurtmayıb məni möhtac qoysunlar... Bir qoy baxım, görüm pul çıxardası evdə daha nə taparam. (*Evi gəzib dolanır, nəhayət, çöldən içəriyə bir saç, bir də sacayağı gətirib, camaata tərəf deyir.*) Anamın sağ vaxtında bu saça yuxa salıb yeyərdik... İndi isə unumuz yox, atam bir şey də yemir, bunları hələlik satmaq olar. Qoy bunları aparım qonşumuz Məlikməmmədə satım... o pula həkim gətirim... dava-dərman alım!.. (*Əlində o şeylər qapıdan çıxır, bir beş dəqiqədən sonra apardıqlarını peşmanhal divara söykəyir və səhnənin ucunda fikirli gəlib deyir.*) Apardım, Məlikməmmədə dedim ki, bu saçı, bu sacayağını al, mənə pul lazımdır, pul ver! Dedi, bunlara beşcə şahı verərəm. Mən də qaytarıb gətirdim ki, beş şahını mən nəyə verim? O pula nə bitər? Qışdır, odun-ocaq lazımdır. Lampaya tökməyə neft lazımdır. Yeməyə heç bir şeyimiz yox, vah, vah! (*Fikirli gəzir, gah barmağını alnına qoyub gözü yol çəkir, atası tərəfə baxır, camaata tərəf baxır, fikirləşir.*) Görüm nəyə gümanım gəlir. Labadamı? Satmaram! Köynəyimi? Satmaram! Dizliyimi? Yox, satmaram! Örpəyimi? Yox, satmaram! Başmağımı? Yox, sata bilmərəm. (*Ağlamışdır.*) Görüm bir daha nə vardır ki, müştəriyə göstərəm, dəyərli qiymət versin. Gedib Məlikməmmədə desəm... yox, ah! (*Durxunur, udqunur.*) Bəs nə qayırım? Ay Allah! (*Ağlayır.*) On-on beş gün yaşamağa bir fürsət bula bilsəm, heç dərdim yoxdur. (*Bu halda əlini boynunun ardına uzadır, saçı əlinə keçir. Çəkib qabağına, gülümsəmiş deyir.*) Bildim, indi bildim! (*Başını açıb, camaata tərəf saçını uzadıb deyir.*) Bu saçımı parikməxər dükanına aparıb sataramsa, tamam 30 manat pul alaram. O pula aydan çox dolanaram. (*Öz-özünə*) Ay axmaq, hayıfdı? Hə? Hə? Hayıfdı? Yox, hayıf-zad deyil. (*Fikirləşib, dərhal qapıdan çıxır.*)
 
 *Pərdə salınır*
 
@@ -3336,7 +3336,7 @@ Bax ha, indicə başa düşmüsən. Mən sənə həm qız olacağam, həm gəlin
 
 Razıyam, olsun! Bax belə olmasa, işimiz baş tutmayacaq.
 
-Şahnaz z. Bəs mən gedim Məlikməmmədi çağırım gəlsin. (*Çıxır, Məlikməmməd gəlir.*)
+Şahnaz z. Bəs mən gedim Məlikməmmədi çağırım gəlsin. (*Çıxır çağırır, Məlikməmməd gəlir.*)
 
 @@ 058
 
@@ -3354,7 +3354,7 @@ Məlikməmməd Şəfiqəyə baxır.
 
 **Şəfiqə**
 
-Özünə eləmədiyi üçün öz sözünü mənim üstümə atır. Anan ağamdan təvəqqə etmişdir ki, Şəfiqəni mən qızlığa götürüm, Məlikməmmədi də sən oğulluğa qəbul elə. Ağam da bu təklifi mənə həvalə edib çölə çıxmışdır. Mən də anan deyən şərtlərə razı olmamışam. Arvad başa düşmür ki, düşmür. Görünür ki, ona eləmir.
+Özünə sərf eləmədiyi üçün öz sözünü mənim üstümə atır. Anan ağamdan təvəqqə etmişdir ki, Şəfiqəni mən qızlığa götürüm, Məlikməmmədi də sən oğulluğa qəbul elə. Ağam da bu təklifi mənə həvalə edib çölə çıxmışdır. Mən də anan deyən şərtlərə razı olmamışam. Arvad başa düşmür ki, düşmür. Görünür ki, ona sərf eləmir.
 
 **Məlikməmməd**
 

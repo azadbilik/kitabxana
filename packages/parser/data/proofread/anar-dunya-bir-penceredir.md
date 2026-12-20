@@ -214,7 +214,7 @@ Amma Azərbaycanın qaya rəsmləri yalnız tək bir Qobustan ərazisində deyil
 
 Abşeron təsvirləri müəyyən qədər Qobustan rəsmlərini xatırlatsa da, onlardan fərqlənirlər. Abşeron rəsmlərində də qədim insan öz həyatını, ovçuluq hünərini, artım, bolluq arzusunu, rəqslərini və yas mərasimlərini əks etdirmişdir.
 
-Alimlər bu şəkilləri müxtəlif cür izah edirlər. Kəmərli qadın təsvirlərini, nəslin artımı haqqında arzu, niyyət kimi mə'nalandırırlar. Axı qurşaq bu günə qədər el zehniyyətində doğumla bağlıdır. Rentgen şüasıyla öküzün qarnının içini, oradakı balanı göstərən şəkil də eyni artım, bolluq fikrini ifadə etmirmi?
+Alimlər bu şəkilləri müxtəlif cür izah edirlər. Kəmərli qadın təsvirlərini —analıq, nəslin artımı haqqında arzu, niyyət kimi mə'nalandırırlar. Axı qurşaq bu günə qədər el zehniyyətində doğumla bağlıdır. Rentgen şüasıyla öküzün qarnının içini, oradakı balanı göstərən şəkil də eyni artım, bolluq fikrini ifadə etmirmi?
 
 Abşeron təsvirləri: üzü niqablı qadınlar, beli kəmərli kişilər, vəfat etmiş insan, ona yas tutan, ağlayan dirilər.
 
@@ -258,7 +258,7 @@ Qobustanda axtarın.
 
 Təsviri sənəti mizini ulu nümunələri — qədim insanların görkəmi, məişəti, inamları, duyğuları Qobustanda hifz olunub.
 
-Daş üzərində əbədi donmuş yallını elimiz bu gün də yaşadır.
+Daş üzərində əbədi donmuş rəqsi— yallını elimiz bu gün də yaşadır.
 
 Qaval-daş bu gün də səslənir.
 
@@ -316,7 +316,7 @@ Urud kəndindəki abidə 1577-ci ildə yaradılmışdır. Urud abidələri sanki
 
 Alimlərimizin tədqiqatları və şəxsən öz səfərlərim nəticəsində dəqiqləşdirilən bu yer adlarını və abidələri təsadüfi sadalamıram. Xalqımızın yüz illər, min illər ərzində böyük sə’ylə, həvəslə, iste’dadla yaratdıqları və yurdumuzun müxtəlif guşələrinə səpələnmiş bu nədir sənət inciləri bu gün itib-batmaq, yerlə-yeksan olmaq təhlükəsinə mə’ruz qalıb. Bir qismi artıq bu təhlükənin qurbanı olub — onların yalnız adı qalıb. Daş heykəllərin bir qismi əlçatmaz uçqarlardadır (şükür!), odur ki, tək-tük yerli adamlardan başqa həmi onlardan bixəbərdir. Bir qismi isə üzdədir, gur yerdədir, yol üstündədir və olur ki, şüursuz adamların təcavüzünə qurban olurlar. Hansı yelbəyinlərinsə buraxdığı şə-nələrə əsasən qoç, at heykəlləri sındırılır, onların altını nı qazıb qızıl axtarırlar. Bə’zi heykəlləri oğurlayıb ayrı yerlərə, hətta respublikamızdan kənara aparırlar. Lerik meşəsindəki təkrarsız heykəl kolleksiyasının eksponatları xeyli azalıb.
 
-(Bu yazının yazıldığı vaxtdan (1970-ci il) bəri bu sahədə müəyyən gərəkli işlər görülüb. Kirovabadda, Naxçıvanda və başqa yerlərdə qədim daş heykəllər toplanılıb açıq havada nümayiş etdirilir. Bununla bərabər dağıdılmış, tar-mar edilmiş abidələrin də sayı az deyil. Bu barədə vaxtilə Mədəniyyət Nazirliyimizə məktubla müraciət etmişdim. Bundan başqa itib-batan daş heykəlləri heç olmasa lent üzərində əks etdirmək, gələcək nəsillərə ekranda da olsa yadikar saxlamaq məqsədilə sənədli ssenari azdım və onun əsasında iki hissəli «Daş saatın səs» film çəkildi. Rejissor N. Bəkirzadə və operator 3. Məhərrəmovun çəkdikləri bu filmdə bir çox əlçatmaz yerlərdə qal» unudulan heykəllər də göstərilirdi. Məşhur italyan kino rejissoru M. Antonionini Bakıda olarkən baxdığı filmlərimiz arasında kiçik sənədli lenti xüsusi qeyd etmiş və filmdə təsvir olunan daş heykəllərə maraq göstərmişdi. Qəribədir ki, filmin taleyi də, elə o daş abidələrin taleyi kimi oldu. Laqeydlik, biganəlik, maraqsızlıq üzündən filmin negativi itdi-batdı, o ekranlara çıxa bilmədi. Xoşbəxtlikdən yalnız mənim özümdə saxladığım bir kopiya əsasında televiziyada videoyazı şəklində film hərdənbir göstərilir. «Dədə Qorqud» filminin əvvəlində Şamaxıda tapılmış insan heykəllərinin lentə alınması bu sənət örnəkləri haqqında geniş ictimaiyyətə verilən ilk və hələlik əkənə mə’lumatdır — A. 1985-ci ilin qeydi).
+(Bu yazının yazıldığı vaxtdan (1970-ci il) bəri bu sahədə müəyyən gərəkli işlər görülüb. Kirovabadda, Naxçıvanda və başqa yerlərdə qədim daş heykəllər toplanılıb açıq havada nümayiş etdirilir. Bununla bərabər dağıdılmış, tar-mar edilmiş abidələrin də sayı az deyil. Bu barədə vaxtilə Mədəniyyət Nazirliyimizə məktubla müraciət etmişdim. Bundan başqa itib-batan daş heykəlləri heç olmasa lent üzərində əks etdirmək, gələcək nəsillərə ekranda da olsa yadikar saxlamaq məqsədilə sənədli ssenari azdım və onun əsasında iki hissəli «Daş saatın səs» film çəkildi. Rejissor N. Bəkirzadə və operator 3. Məhərrəmovun çəkdikləri bu filmdə bir çox əlçatmaz yerlərdə qal» unudulan heykəllər də göstərilirdi. Məşhur italyan kino rejissoru M. Antonionini Bakıda olarkən baxdığı filmlərimiz arasında kiçik sənədli lenti xüsusi qeyd etmiş və filmdə təsvir olunan daş heykəllərə maraq göstərmişdi. Qəribədir ki, filmin taleyi də, elə o daş abidələrin taleyi kimi oldu. Laqeydlik, biganəlik, maraqsızlıq üzündən filmin negativi itdi-batdı, o ekranlara çıxa bilmədi. Xoşbəxtlikdən yalnız mənim özümdə saxladığım bir kopiya əsasında televiziyada videoyazı şəklində film hərdənbir göstərilir. «Dədə Qorqud» filminin əvvəlində Şamaxıda tapılmış insan —büt heykəllərinin lentə alınması bu sənət örnəkləri haqqında geniş ictimaiyyətə verilən ilk və hələlik əkənə mə’lumatdır — A. 1985-ci ilin qeydi).
 
 Beləliklə xalq heykəltəraşlıq sənətimizin bu nadir nümunələri məhv olub gedir, yaxud da namə’lum qalırlar. Bütün bunları nəzərə alaraq həmin abidələri qısa bir müddətdə toplamaq, Şamaxı heykəlləri (onlar Şamaxıda Akademiyanın elmi mərkəzində yığılıb), Bəyyal Daşları, Abşeron qayaüstü təsvirləri və s. ilə birlikdə Bakıda vahid bir kollektsiya təşkil etmək olar. Xalq yaradıcılığını əks etdirən belə bir İlkin Sənət muzeyi — ölkəmizdə və dünyada qiymətli mədəniyyət ocağı kimi şəhrət qazana bilər. Belə muzeyi sahil! bulvarının, yaxud başqa bir parkın müəyyən guşəsində, havada, heykəllərin ilk və təbii məskənlərinə yaxın bir şəraitdə yaratmaq olar. Kölgəli ağacların əhatəsində, yaşıl çəmənin üstündə yerləşdirilmiş daş qoç, at, insan fiqurları — elmi əhəmiyyətdən başqa böyük estetik dəyərə də malik-dir. Onlar şəhərimizi daha da bəzəyər, gözəlləşdirər, baxanlara xalqın yaradıcı dühasından danışır.
 
@@ -440,7 +440,7 @@ Səhər erkən damların üstündə kəndirdən asılmış ağları dəniz məhi
 
 Birinci dəfə diş həkimi Qəməri ötürəndə məhləminin uşaqları yaman qeyrətə boğuldular. Qəməri yad oğlan niyə ötürür? Hamıdan çox Rəşid pərt olmuşdu.
 
-Sən demə işin içində iş varmış. Üç gündən sonra oğlan Qəmərkilə elçi göndərdi. Hərisini aldılar qızın. Allah xeyir dedilər, xoşbəxt olsunlar, qoşa qarısınlar— dedilər, oğullu-uşaqlı olsunlar — dedilər.
+Sən demə işin içində iş varmış. Üç gündən sonra oğlan Qəmərkilə elçi göndərdi. Hərisini aldılar qızın. Allah xeyir versin— dedilər, xoşbəxt olsunlar, qoşa qarısınlar— dedilər, oğullu-uşaqlı olsunlar — dedilər.
 
 Olacağa çarə yoxmuş, ay Rəşid. Qismət deyilmiş görünür. Eyvanda Qəmərin anası çubuqla yun çırpırdı. Cehizlik yorğanın yunuydu çırpırğı.
 
@@ -635,7 +635,7 @@ Niyyətlər bir-birindən cazibədardır. Gəncədəki opera teatrının öz spe
 
 1500 nəfərlik İdman və Mədəniyyət sarayının oyun meydançası bir neçə dəqiqə ərzində səhnəyə çevrilə bilir. Səhnənin arxası — iri gözlü pəncərələrdir, pəncərə şüşələrindən dağlar, dərələr, dolama yollar görünür. «Bu səhnədə «Leyli və Məcnun» oynajajayıx. Nofəl at üstündə dağlardan, dərələrdən keçif gələcək, tamaşaçılar onu bax bu pəncərədən görəcəklər. Dolama yolları çapıb saraya kirəjək, atını bağlayıf, səhnəyə qalxacaq». — Şirin Gəncə ləhməsiylə deyilən bu sözlərin dinlədikcə gələcək tamaşa gözlərimiz önündə canlanırdı .
 
-Qədim Gəncənin başqa bir me’marlıq abidəsi — Ozanlar məscidi. Dədə Qorqud dünyasıyla bağlı «ozan» sözü Gəncədə məhəllə adı idi, indi də küçə adı kimi saxlanır. Eyni zamanda aşıqlarımızın ulu babası Ozan bu gün öz adını da şairin muzeyinə verib, Ozan məscidində Nizami muzeyi təşkil olunub. Muzeyin qarşısında beşgözlü bulaq — Afaqın və Nizaminin qadın qəhrəmanlarının — Şirinin, Leylinin, Fitnənin, Nüşabənin adlarını daşıyır. Muzeyin ekspozisiyası Nizaminin həyat və yaradıcılığını, musirlərini, mühitini, ailəsini, şairin dünya şöhrətini göstərir. Son illər gözəl! ən’ənəyə çevrilmiş Nizami poeziya günlərini etdirən sənədlər, yazılar, fotolar, qonaqların töhfələri — kitablar, əlyazmaları, rəy’lər...
+Qədim Gəncənin başqa bir me’marlıq abidəsi — Ozanlar məscidi. Dədə Qorqud dünyasıyla bağlı «ozan» sözü Gəncədə məhəllə adı idi, indi də küçə adı kimi saxlanır. Eyni zamanda aşıqlarımızın ulu babası Ozan bu gün öz adını da dahi şairin muzeyinə verib, Ozan məscidində Nizami muzeyi təşkil olunub. Muzeyin qarşısında beşgözlü bulaq — Afaqın və Nizaminin qadın qəhrəmanlarının — Şirinin, Leylinin, Fitnənin, Nüşabənin adlarını daşıyır. Muzeyin ekspozisiyası Nizaminin həyat və yaradıcılığını, musirlərini, mühitini, ailəsini, şairin dünya şöhrətini göstərir. Son illər gözəl! ən’ənəyə çevrilmiş Nizami poeziya günlərini etdirən sənədlər, yazılar, fotolar, qonaqların töhfələri — kitablar, əlyazmaları, rəy’lər...
 
 İkinci mərtəbədə — Nizami otağı adıyla bəzədilmiş bir guşə — o dövrün interyerini, şairin, neçə deyərlər ev, iş şəraitini canlandırır. Muzeyin bir küncündə rəflərə Nizaminin çoxlu kitabı yığılmışdır, lakin bura həmin kitabların müvəqətli məskənidir. Yaxın zamanlarda başqa yerə köçürüləcəklər — şəhərin yeni kitab fonduna — Nizami və
 
@@ -852,7 +852,7 @@ Bir Nəsib bəy vardı, ədalətli adam idi, bele ədadillik eləyanlara deyərd
 
 Şahverən kişi danışır, nec nəyi artırmadan, heç nəyi əskiltmədən, düzü-düz, əyrini əyri. Ona görə də bu qoca şahidin sözləri bəsit qaliblərdən qat-qat inandırıcı, e’tibarlıdır. Mən insan ovlayıb, çapalamasından həzz alan «ədadil»
 
-bəyin vəhşiliyinə də inanıram, qurunun oduna yaşın yanmasına da... Siyasi çevriliş qum saatı kimdir. Vaxt yetişəndə saat çevrilir yuxarıya, yuxarı aşağıya çönür. Heç bir əzazillik nəticəsiz, qisassız, hayıfsız qalmır. İnsafsızlıq, ədalətsizlik, harınlıq edən bütöv bir zümrə, sinif, dəyişmə, devriliş vaxtı gələndə, saat çevriləndə — öz 3cəzasına çatır. Bu özəzillər, zülmkarlar arasında tək-tük rəhmdili varmışsa o da öz təbəqəsinin, öz silkinni ümumi günahına batıb, ümumi cinayətlərində müqəssirdir. Dəyişmiş qum saatdan isə vaxt hey axır, axır, dolanacan, son qum dənəsi düşənəcən...
+bəyin vəhşiliyinə də inanıram, qurunun oduna yaşın yanmasına da... Siyasi çevriliş qum saatı kimdir. Vaxt yetişəndə saat çevrilir —aşağı yuxarıya, yuxarı aşağıya çönür. Heç bir əzazillik nəticəsiz, qisassız, hayıfsız qalmır. İnsafsızlıq, ədalətsizlik, harınlıq edən bütöv bir zümrə, sinif, dəyişmə, devriliş vaxtı gələndə, saat çevriləndə — öz 3cəzasına çatır. Bu özəzillər, zülmkarlar arasında tək-tük rəhmdili varmışsa o da öz təbəqəsinin, öz silkinni ümumi günahına batıb, ümumi cinayətlərində müqəssirdir. Dəyişmiş qum saatdan isə vaxt hey axır, axır, dolanacan, son qum dənəsi düşənəcən...
 
 Xındıristan kəndi əlbəttə ən çox Qasım bəy Zakirin adıyla bağlıdır. Kəndi Zakirə Natəvanın atası Mehdiqulu xan bağışlayıb. Zakirin evində hazırda xəstəxana yerləşdirilmişdir. Mən gördüyüm vaxt — 1983-cü ilin yayında bu bipabinanın vəziyyəti olduqca acınacaqlı idi. İki mərtəbəli kərpic evin qoz ağacından düzəldilmiş bəzəkli qədimi qapıları bərbad hala düşmüşdü, evin döşəməsi didik-didikdi, ümumiyyətlə, binanın hər bir tərəfi baxımsızlıq ucbatından sökülü» tökülürdü, çürüyüb sovrulurdu. Bu evdə Zakirin yaşadıĞINI GÖSTƏRƏN heç BİR LƏVHƏ-FİLAN DA YOX İDİ. YERLİ RƏSSAM BİZƏ DEDİ Kİ, BELƏ BİR LƏVHƏ ÇƏKİB VURMUŞDUM, İTİRİBLƏR...
 
@@ -1098,7 +1098,7 @@ Bu alaçıq Məmmədəlininkindən bir az fərqlidir. Ulas (Vələs) ağacından
 
 Məmmədəliylə tez və asan ünsiyyət tapmaq olur. Adilin başı qarışıqdır, qonaq qəbul etməkçün tədarük görür, odur ki, onunla çox söhbət edə bilmədik.
 
-Ayğır bulağının göz yaşı kimi dupduru suyundan içib Ədilin alaçığına qayıdırıq. Uşaqlar alaçığın yan-yörəsindən zira yığıb kababa qatırlar. Bir az xaşxaş dadan bu xırdaca bitkini çörəyə də vururlar. Çomaqlı, iri motal-papaqlı, nurani bir qoca da gəlib, — Gülməmməd dayı. Bu dağların ağsaqqalıdır o.
+Ayğır bulağının göz yaşı kimi dupduru suyundan içib geri— Ədilin alaçığına qayıdırıq. Uşaqlar alaçığın yan-yörəsindən zira yığıb kababa qatırlar. Bir az xaşxaş dadan bu xırdaca bitkini çörəyə də vururlar. Çomaqlı, iri motal-papaqlı, nurani bir qoca da gəlib, — Gülməmməd dayı. Bu dağların ağsaqqalıdır o.
 
 Alaçığın içinə giririk. Adilin süfrəsinin başına yığışırıq. Yurd yiyələri təbii qonaqpərvərliklə bizə xoş sözlər deyirlər. Mən də cavab sözü deyəndə, Məmmədəli: — yox, siz başqa, biz başqa — deyir. — Siz xalq üçün işləyirsiniz.
 
@@ -1252,7 +1252,7 @@ Bu səfərdən on gün sonra Naxçıvana ikinci dəfə gəldim: «Dədə Qorqud�
 
 Oğuz igidləri ocaqlarını bu yerlərdə çatdılar, toyqal-larını bu dağlarda qaladılar, çadırlarını bu düzlərdə qurdular. Bu seyrənkahlarda at çapdılar, ox atdılar, qılınc oynatdılar. Bu torpağı yağılardan qorudular...
 
-Dünyamızın səması birdir, amma Naxçıvan gecələrinin ulduzları başqa yerin ulduzlarına bənzəməz... Bir gecə Naxçıvanlı dostlarımız—rəssam Yuran, jurnalist Mövsüm bi-zi dağlar arasındakı çalova apardılar. Yerdən buğlana-buğlana qaynayıb çıxan Xımrıd suyunu gördük, Xımrıd fəvvarə-sində çimdik. Göy üzü ulduzla dopdoluydu. Mənə elə gəlir ki, heç bir vaxt, heç yerdə, hətta tropiklərdə belə, ulduzları bu qədər iri, bu qədər yaxın görməmişdim. Bəlkə də tünd-abı göyün fonunda belə yaxın, iri, işıqlı ulduzları — səmanın naxışlarını görən qədim insan bu yeri dünyanın naxışı—Nəqşi-cahan bilib. Bəlkə abidələrini təkrarsız, zərif naxışlarla bəzəyən Əbubəkr Əcəmi də ilhamını bu ulduzlardan alıb, səma naxışlarıyla bəhsə girərək sənət naxışlarını Naxçıvan naxışlarını... Naxçıvanda rastlaşdığımız müxtəlif mənzərələr, abidələr, insanlar da həyatın, dünyanın naxışları deyilmi?.. Gördüklərimiz içində kəm-kəsirə, nöqsana, dolaşığa tuş gəliriksə, «yanlış özü də bir naxışdır» axı...
+Dünyamızın səması birdir, amma Naxçıvan gecələrinin ulduzları başqa yerin ulduzlarına bənzəməz... Bir gecə Naxçıvanlı dostlarımız—rəssam Yuran, jurnalist Mövsüm bi-zi dağlar arasındakı çalova apardılar. Yerdən buğlana-buğlana qaynayıb çıxan Xımrıd suyunu gördük, Xımrıd fəvvarə-sində çimdik. Göy üzü ulduzla dopdoluydu. Mənə elə gəlir ki, heç bir vaxt, heç yerdə, hətta tropiklərdə belə, ulduzları bu qədər iri, bu qədər yaxın görməmişdim. Bəlkə də tünd-abı göyün fonunda belə yaxın, iri, işıqlı ulduzları — səmanın naxışlarını görən qədim insan bu yeri dünyanın naxışı—Nəqşi-cahan bilib. Bəlkə abidələrini təkrarsız, zərif naxışlarla bəzəyən Əbubəkr Əcəmi də ilhamını bu ulduzlardan alıb, səma naxışlarıyla bəhsə girərək sənət naxışlarını yaradıb— Naxçıvan naxışlarını... Naxçıvanda rastlaşdığımız müxtəlif mənzərələr, abidələr, insanlar da həyatın, dünyanın naxışları deyilmi?.. Gördüklərimiz içində kəm-kəsirə, nöqsana, dolaşığa tuş gəliriksə, «yanlış özü də bir naxışdır» axı...
 
 Dağ sıralarının qəribə düzümü, yerin təkindən pırtlayıb çağlayan qaynar fəvvarə, gecə yarısının səssiz-səmirsiz, hənirtisiz, sehirli sakitliyi və bütün bu mübhəm, sirli aləmdin başı üstündən asılıb qalmış ulduzlar — qaranlıq dünyasının əbədi, soyuq müşahindəçilieri...
 
@@ -1670,7 +1670,7 @@ Qəbirlərin rəsmlərinə diqqət etsəniz burda üslubun, rəng zövqünün, c
 
 Bu tərəflərin xalçaçılıq üslubu, Qobustan xalılarını da yada salaq.
 
-Bütün bunları nəzərə alsaq maraqlı nəticələrə gəlib çıxa bilərik. Məsələn, tutalım Qarabağ tərəflər Azərbaycanda musiqi, ifaçılıq, xanəndəlik ən’ənələrinin vətəni hesab olunursa, Qobustan tərəflər də görünür, daş, qaya rəsmləri və bununla bağlı təsviri, tətbiqi sənət ən’ənələrimizin əsas qaynaqlarından hesab olunmalıdır. Qobustan qaya rəsmlərindən, Abşeronda tapılmış şəkillərdən, Səbayel yazılarından, heykəllərindən başlanan bu ən’ənə, Abşeron qalalarının, Bakı abidələrinin, müxtəlif karvansaraların daş bəzəklərində yaşamış, xalça ornamentlərində dəyişmiş, təzələşmişdir. Bu ən’ənənin axarında Sofi həmid qəbiris-tanlıqının məzar rəsmlərinin də öz yeri var.
+Bütün bunları nəzərə alsaq maraqlı nəticələrə gəlib çıxa bilərik. Məsələn, tutalım Qarabağ tərəflər Azərbaycanda musiqi, ifaçılıq, xanəndəlik ən’ənələrinin vətəni hesab olunursa, Qobustan —Abşeron tərəflər də görünür, daş, qaya rəsmləri və bununla bağlı təsviri, tətbiqi sənət ən’ənələrimizin əsas qaynaqlarından hesab olunmalıdır. Qobustan qaya rəsmlərindən, Abşeronda tapılmış şəkillərdən, Səbayel yazılarından, heykəllərindən başlanan bu ən’ənə, Abşeron qalalarının, Bakı abidələrinin, müxtəlif karvansaraların daş bəzəklərində yaşamış, xalça ornamentlərində dəyişmiş, təzələşmişdir. Bu ən’ənənin axarında Sofi həmid qəbiris-tanlıqının məzar rəsmlərinin də öz yeri var.
 
 Amma Sofi həmid qəbiristanlığının sənət əhəmiyyətindən başqa, xalqın psixologiyasını, milli təfəkkür xüsusiyyətlərini, fəlsəfi dünyaduyumunu anlamaqdan ötrü də əti böyükdür. Qəbiristanlıq pirin yanında salınıbsa da onun bütün mahiyyəti, varlığı islam dininə, həyatın faniliyi haqqında şəriət fəlsəfəsinə ziddir. Şəriətə görə müsəlman qəbri bir müddətdən sonra dağılıb batmalı, yerlə-yeksan olub itməlidir. Sofi həmid qəbiristanlığındakı hər bir başdaşı insanın son xatirəsini əbədiləşdirmək, daha çox
 
@@ -2037,7 +2037,7 @@ HƏMİN MƏNBƏ haqqında MƏ’LUMAT VERƏN X. KOROĞLU GÖYÇƏ DƏnizini Kəp
 
 Akademik Ziya Bünyadov və hüsaməddin Məmmədov 1728-ci ildə tərtib edilmiş bir vergi «Dəftərinə» isnad edərək XVIII əsrdə Qazax tərəflərdə Alpout, Bəysunqar, Qutkənd kimi yer adlarının, habelə Qorqud, Bəyandır, Öküz, Uğur, Turxan kimi şəxs adlarının mövcud olduğunu göstərirlər. («Ədəbiyat və incəsənət» qəzeti. 21 iyun 1985).
 
-«Koroğlu» kimi «Dədə Qorqud»da da «dəlilər» sözü igidlər, qoçaqlar, comərdlər mə'nasında işlənir. Deməli, Dallər, Dəliməmmədli kimi yer adlarının əsl mə'nası da aydınlaşır. «Dəli»nin bu «Koroğlu»dakı və «Kitabi Dədə Qorqud»- dakı müsbət mə'nası bugünkü dilimizdə «dəli-dolu» və «dəliqanlı» sözlərində qalıb. O da maraqlıdır ki, «Kitab»dakı «dəlilər» — Dəli Domrul, Dəli Qarçar, Oğuz bəylərini bir-bir atından yıxan Dəli doğrudan da ağına-bozuna baxmayan, ipə-sapa yatmayan dəli-dolu, dəliqanlı, çılğın igidlərdir.
+«Koroğlu» kimi «Dədə Qorqud»da da «dəlilər» sözü igidlər, qoçaqlar, comərdlər mə'nasında işlənir. Deməli, Dallər, Dəliməmmədli kimi yer adlarının əsl mə'nası da aydınlaşır. «Dəli»nin bu «Koroğlu»dakı və «Kitabi Dədə Qorqud»- dakı müsbət mə'nası bugünkü dilimizdə «dəli-dolu» və «dəliqanlı» sözlərində qalıb. O da maraqlıdır ki, «Kitab»dakı «dəlilər» — Dəli Domrul, Dəli Qarçar, Oğuz bəylərini bir-bir atından yıxan Dəli Dondar— doğrudan da ağına-bozuna baxmayan, ipə-sapa yatmayan dəli-dolu, dəliqanlı, çılğın igidlərdir.
 
 Otuziki (İmişli) və Otuzikilər (Bərdə) kənd adları qədim oğuz qəbilə quruluşuyla bağlıdır.
 
@@ -2071,7 +2071,7 @@ Hər dəfə yolum dağlara düşəndə (əfsuslar ki, tez-tez düşmür) elə bi
 
 @@ 072
 
-1983-cü ilin yayında Şuşalı dostlarımla birlikdə ilk dəfə Qırx qız yaylaqlarına qalxdım. Son çoban alaçıqlarına çatdıq, bundan yüksəkdə artıq heç bir insan məskəni yox idi. Uzaqda—Sarı baba dağının duman içində itən silueti, axında ayaqlarımızın altında—şehdərən yayın ən qızmar günündə də bu otun ləçəyində şeh qalır—adı da burdandır. Qədim Qarabağın ən közə! guşəsi olan Qırx qız yaylaqlarının addım-addım keçdiyimiz, ya uzaqdan-uzağa seyr elədiyimiz hər qarışı Dədə Qorqud dünyasının soraqlarıdır— Keçili dağı, 1 çınqılı, Ayğır qayası, Ayğır bulağı, Daşlı. Təlaşla buludlar toplaşan göyə baxıram. Qoca çoban, — asi olmayan, — deyir — yağış yağmayacaq, qısır buluddur. Alaçığına giririk. Ayran gətirirlər. İçməklə doymaq olmur. «Ayrana doyran demədi ol Dədə Qorqud».
+1983-cü ilin yayında Şuşalı dostlarımla birlikdə ilk dəfə Qırx qız yaylaqlarına qalxdım. Son çoban alaçıqlarına çatdıq, bundan yüksəkdə artıq heç bir insan məskəni yox idi. Uzaqda—Sarı baba dağının duman içində itən silueti, axında ayaqlarımızın altında—şehdərən otu— yayın ən qızmar günündə də bu otun ləçəyində şeh qalır—adı da burdandır. Qədim Qarabağın ən közə! guşəsi olan Qırx qız yaylaqlarının addım-addım keçdiyimiz, ya uzaqdan-uzağa seyr elədiyimiz hər qarışı Dədə Qorqud dünyasının soraqlarıdır— Keçili dağı, 1 çınqılı, Ayğır qayası, Ayğır bulağı, Daşlı yurd. Təlaşla buludlar toplaşan göyə baxıram. Qoca çoban, — asi olmayan, — deyir — yağış yağmayacaq, qısır buluddur. Alaçığına giririk. Ayran gətirirlər. İçməklə doymaq olmur. «Ayrana doyran demədi ol Dədə Qorqud».
 
 Həmin ilin payızında qələm dostlarım Əkrəm Əylisli və Mövlud Süleymanlıyla Mövludkilin uzaq dar kəndlərinə getdik, dik. Yolumuz Gürcüstan ərazisindən keçirdi. Yol boyu qarşımıza çıxan Azərbaycan kəndlərinin adı da Dədə Qorqud dünyasına mənsub idi: Kəpənəkçi (Kəpənək — «Kitabi Dədə ya-Qorqud»da yapıncıya deyilir), Qaçağan (qaçağan at), Təkəli, Yırqançı, Yavuqlu, İmir kəndləri. Mövludkülün kəndində eşitdiyim Azərbaycan dili qədim Dədə Qorqud dilini xatırladır. Kişilər hər sözlərini: atam-anam, qadınlar: ömrüm-günüm müraciətilə başlayır. Mövludun böyük qardaşı Ço-bən Kərəm danışdıqca mənə elə gəlirdi ki, Qaraca Çoban danışır. Bəlkə də bu həyata yaxşı bələd olanlarçün mənim gətirdiyim sözlər çox adi və tanış görünəcək, amma mən bu kəlmələri ilk dəfə burda eşitdim: «Top yer» — düz yer. «Xam tapır» — təzə, tər otlaq. Çöysəmək.
 
@@ -2181,7 +2181,7 @@ Azərbaycan oğuzlarının tarixi reputasiyasını həqiqətdə olduğu kimi bə
 
 Bilirəm ki, elmi mübahisə emosiyalar yox, tarixi faktlar, sənədlər, mə’xəzlər tələb edir. Çox əcəb.
 
-İslamdan qabaqkı oğuzlar haqqında təəssübkeş mə’lumatlar əsasən müsəlman mənbələrində, İslamı qəbul etmiş oğuzlar haqqında birtərəfli rə’ylər isə xristian salnaməçilərinin əsərlərindədir. Bunların heç biri obyektiv sayıla bilmaz. Oğuzlar haqqında daha obyektiv fikir, o sıradan qonşu xaçpərəst xalqlarla münasibətləri haqqında daha dürüst mə’- lumat ciddi elmi araşdırmaların nəticəsində meydana cıxır. Bu baxımdan görkəmli rus türkoloqu V. A. Qordlevskinin əsərlərində mühüm tarixi müşahidələr var: «Bizansın dini əsarəti altında inləyən ermənilər Kiçik Asiyada oğuzların kəlməsini sevinclə qarşıladılar; təbii ki, oğuzlar da onlara meyl edirdilər... Və ermənilərin oğuzlara meylləri, görünür, elə güclü şəkildə nəzərə çarpırmış ki, xristian tarixçiləri erməniləri xristianlığa xəyanətdə ittiham edirdilər. Beləliklə, Bizansın düşmənləri oğuzlara yol tapırdılar və diffuziya baş verirdi Asiyada köhnə müsəlman-xristian mədəniyyətlərinin zəminində ikidinlilik boy atır və qüvvətlənirdi. (Akademik V. A. Qordlevskiy İzbran-nıe soçineniya, t. I. 1960. səh. 198).
+İslamdan qabaqkı oğuzlar haqqında təəssübkeş mə’lumatlar əsasən müsəlman mənbələrində, İslamı qəbul etmiş oğuzlar haqqında birtərəfli rə’ylər isə xristian salnaməçilərinin əsərlərindədir. Bunların heç biri obyektiv sayıla bilmaz. Oğuzlar haqqında daha obyektiv fikir, o sıradan qonşu xaçpərəst xalqlarla münasibətləri haqqında daha dürüst mə’- lumat ciddi elmi araşdırmaların nəticəsində meydana cıxır. Bu baxımdan görkəmli rus türkoloqu V. A. Qordlevskinin əsərlərində mühüm tarixi müşahidələr var: «Bizansın dini əsarəti altında inləyən ermənilər Kiçik Asiyada oğuzların kəlməsini sevinclə qarşıladılar; təbii ki, oğuzlar da onlara meyl edirdilər... Və ermənilərin oğuzlara meylləri, görünür, elə güclü şəkildə nəzərə çarpırmış ki, xristian tarixçiləri erməniləri xristianlığa xəyanətdə ittiham edirdilər. Beləliklə, Bizansın düşmənləri oğuzlara yol tapırdılar və diffuziya baş verirdi —Kiçik Asiyada köhnə müsəlman-xristian mədəniyyətlərinin zəminində ikidinlilik boy atır və qüvvətlənirdi. (Akademik V. A. Qordlevskiy İzbran-nıe soçineniya, t. I. 1960. səh. 198).
 
 @@ 076
 
@@ -3275,7 +3275,7 @@ Dastanın yaradıcısı (ya yaradıcıları) çox iti müşahidə qabiliyyətin�
 
 @@ 106
 
-Dədə Qorqud«un ən böyük məziyyətlərindən biri, dəqiq, prozaik detalların bolluğudur. Dastan yaradıcısı üçün ən vacibi təsvir etdiyi hadisəni olduğu kimi, canlı təfərrüatıyla göstərməkdir, bu etik və estetik niyyətdən çıxış edərək o ən sərt, çılpaq, hətta qaba və kobud görünə biləcək detalların belə üstündən keçmir, onları təmtəraqlı qəhrəmanlıq vüs'əti naminə ört-basdır etmir. Müəllif detalları, ayrıntıları ustalıqla, sənətkarlıqla oynada bilir. Qardaşını şini qurtarmağa gələn və yıxılıb yatan Seyrək qopuzunu da özüylə gətirib. Əsirlikdə olan Əkrəyi düşmənlər Seyrəyə qarşı şı çıxardırlar ki, onu məğlub etsin. Əkrəy qardaşını tanımır, amma «ayın on dördünə bənzər məhru», ala gözlü ikidi» yatan görür və onu da görür ki, yanında qopuzu var. Bu müqəddəs Dədə Qorqud qopuzu naminə yatan igidi öldürmür, əksinə məzəmmət edir: Qəribliyə gələn yatırmı olur? — deyir. Seyrək sərmərib-oyanır, üzdən tanımadığı böyük qardaşını görür.
+Dədə Qorqud«un ən böyük məziyyətlərindən biri —adi, dəqiq, prozaik detalların bolluğudur. Dastan yaradıcısı üçün ən vacibi təsvir etdiyi hadisəni olduğu kimi, canlı təfərrüatıyla göstərməkdir, bu etik və estetik niyyətdən çıxış edərək o ən sərt, çılpaq, hətta qaba və kobud görünə biləcək detalların belə üstündən keçmir, onları təmtəraqlı qəhrəmanlıq vüs'əti naminə ört-basdır etmir. Müəllif detalları, ayrıntıları ustalıqla, sənətkarlıqla oynada bilir. Qardaşını şini qurtarmağa gələn və yıxılıb yatan Seyrək qopuzunu da özüylə gətirib. Əsirlikdə olan Əkrəyi düşmənlər Seyrəyə qarşı şı çıxardırlar ki, onu məğlub etsin. Əkrəy qardaşını tanımır, amma «ayın on dördünə bənzər məhru», ala gözlü ikidi» yatan görür və onu da görür ki, yanında qopuzu var. Bu müqəddəs Dədə Qorqud qopuzu naminə yatan igidi öldürmür, əksinə məzəmmət edir: Qəribliyə gələn yatırmı olur? — deyir. Seyrək sərmərib-oyanır, üzdən tanımadığı böyük qardaşını görür.
 
 «Qılıncının belçəğına yapışdı kim, bunu çırpa. Gördü kim, əlində qopuz var, aydır: — Mərə kafir, Dədə Qorqud hörmətinə çalmadım. Əgər əlində qopuz olmasaydı, ağam başı üçün səni iki para qılırdım — dedi».
 
@@ -3767,7 +3767,7 @@ Bə’zən «Ölülər»i Qoqolun məşhur «Müfəttiş» komediyasıyla müqay
 
 @@ 123
 
-Bütün bu adamların içində dərdli-dərdli bir şəxs də dolaşır; hacı həsən ağanın oğlu İskəndər həsən ağa özünə bağışlaya bilmir ki, onun-bunun sözüylə oğlunı Avropaya oxumağa göndərdi. İskəndər oxuyub qayıdıb, bu adamlar içində özünə bir həmdəm, bir söz anlayan dost tapa bilməyib möhnətini ancaq və ancaq içki şüşəsinə salır. Adına da Kefli İskəndər deyirlər və bu naxələf çıxmış kefliyə barmaqarası baxırlar. Belə aciz-avaranın kimə nə zərəri dəyə bilər? İskəndər obrazı dünyanın bütün ədəbiyyatlarında və bütün zamanlarda mövcud olan bir ən'ənənin axarında yaranıb. Cavan qiyamçı, mühitindən narazı gənc obrazı hamletdən Çatskiyə, Çayld harolda qədər dünya ədəbiyyatının bir çox şah əsərlərində əks olunub. Bizim ədəbiyyatımızda da bu obrazın sələfləri çoxdur — öz dövrünün anlayışlarına, adətlərinə üsyan etmiş Məcnundan Mirzə Fətəlinin, Nəcəf bəy Vəzirovun, Abdürrəhim bəy haqverdiyevin müsibətli bədbəxt cavanlarına qədər bu bədii tipaj müxtəlif təcəssümlərdə meydana çıxır.
+Bütün bu adamların içində dərdli-dərdli bir şəxs də dolaşır; hacı həsən ağanın oğlu İskəndər . Hacı həsən ağa özünə bağışlaya bilmir ki, onun-bunun sözüylə oğlunı Avropaya oxumağa göndərdi. İskəndər oxuyub qayıdıb, bu adamlar içində özünə bir həmdəm, bir söz anlayan dost tapa bilməyib möhnətini ancaq və ancaq içki şüşəsinə salır. Adına da Kefli İskəndər deyirlər və bu naxələf çıxmış kefliyə barmaqarası baxırlar. Belə aciz-avaranın kimə nə zərəri dəyə bilər? İskəndər obrazı dünyanın bütün ədəbiyyatlarında və bütün zamanlarda mövcud olan bir ən'ənənin axarında yaranıb. Cavan qiyamçı, mühitindən narazı gənc obrazı hamletdən Çatskiyə, Çayld harolda qədər dünya ədəbiyyatının bir çox şah əsərlərində əks olunub. Bizim ədəbiyyatımızda da bu obrazın sələfləri çoxdur — öz dövrünün anlayışlarına, adətlərinə üsyan etmiş Məcnundan Mirzə Fətəlinin, Nəcəf bəy Vəzirovun, Abdürrəhim bəy haqverdiyevin müsibətli bədbəxt cavanlarına qədər bu bədii tipaj müxtəlif təcəssümlərdə meydana çıxır.
 
 İskəndəri müsbət qəhrəman adlandırmaq çətindir. Onun bütün mayası inkardan yoğrulub. O, atasının mühitini qəbul etmir, Şeyx Nəsrullahın iç üzünü görür. O hər şeyi anlayır, hiddətlənir, ittiham edir, amma fəaliyət göstərmir, içir. Bütün ağıllı nitqlərinə baxmayaraq o gücsüzdür, ona görə də tənhadır, tənhadır, ona görə də gücsüzdür, ona görə də təsəllisini yalnız sərxoşluqda tapır. İskəndərin içkibazlığını taktiki vasitə hesab edənlər, yə'ni İskəndərin dediklərini deyə bilmək üçün özünü bir növ Hamletvari dəliliyə vurmuş adam kimi mə'nalandıranlar, zənnimcə yanılırlar. Yox, İskəndərin kefliliyi — ağrıdan, çıxılmazlıqdandır, gücsüzlükdən, dərddəndir. Ya, fəndən deyil.
 
@@ -3821,7 +3821,7 @@ Zəhra bəyimin üç oğlu var. Ana övladlarını oxumağa göndərib — birin
 
 Anamın kitabı lər. Tək bir-birlərilə yox, həm də analarıyla. Faciə müəllif tərəfindən həm ailə faciəsi kimi, həm milli faciə kimi, həm də sinfi faciə kimi yozulur. Çünki bir-birləriylə dil tapa bilməyən üç qardaş sadə xalqla, «qara camaatla» tamam-kamal ünsiyyətsizdirlər. Mirzə Cəlil dənə də ürək ağrısıyla bir qisim ziyalılarla xalq arasındakı uçurumu göstərir. Göstərir ki, nicat yolunu yalnız başqa xalqların mədəniyyətini kor-koranə təqliddə görən ziyalılar heç kəsə özümüzə, nə özgə-lərə gərək deyil. Ən qəribəsi odur ki, bu növ ziyalılar özlərini əsl vətənpərvər bilirlər. Amma bu cür vətənpərvərlik heç kimi, o cümlədən çar hökumətini də əsla təlaşa salmır... XX əsr Azərbaycan ictimai şüurunda şərti olaraq rusofillik, pantürkizm və panislamizm kimi üç cərəyanı təcəssüm etdirən üç qardaş arasında keçilməz sədlər, aşılmaz çəpər-lər, sal divarlar dayanıb.
 
-Divarlar, divarlar, divarlar... «Anamın kitabı»nda da, «Dəli yığıncağı»nda da, «Ölülər»də də, «Danabaş kəndinin əhvalatları»nda da divarlar insanlar arasında, fikirlər arasında, insanla xoşbəxtlik, həqiqət, azadlıq, işıq arasında. Gərək ki, Emerson deyib: hər bir divarın qapısı da olmalıdır. Cəlil Məmmədquluzadə də divarlarda qapı, heç olmasa balaca bir pəncərə, dar bir nəfəslik ara.
+Divarlar, divarlar, divarlar... «Anamın kitabı»nda da, «Dəli yığıncağı»nda da, «Ölülər»də də, «Danabaş kəndinin əhvalatları»nda da divarlar ucalır— insanlar arasında, fikirlər arasında, insanla xoşbəxtlik, həqiqət, azadlıq, işıq arasında. Gərək ki, Emerson deyib: hər bir divarın qapısı da olmalıdır. Cəlil Məmmədquluzadə də divarlarda qapı, heç olmasa balaca bir pəncərə, dar bir nəfəslik ara.
 
 Sabirin ayrı münasibətlə yazılmış bir misrasını mən həmişə Mirzə Cəlilə aid ifadə kimi qavrayıram: «...Baxmış bu müsəlmanlara qəm pəncərəsindən»...
 
@@ -4718,7 +4718,7 @@ Sabit Rəhmanın yaratdığı zəngin obrazlar qalereyasında—gülüşün, mə
 
 Canlı, bir-birinə bənzəməz Sabit Rəhman personajlarını səhnəmizin nadir komik qabiliyyətə malik aktyorları yaratmışlar və onların özlörinin bənzərsiz iste’dadları da məhz elə bu rollarda parlamışdır... Sabit Rəhman komediyalarında görkəmli rejissorlarımızın A. İsgəndərovun, M. Haşımovun, M. Məmmədovun, Ş. Bədəlbəylinin, T. Kazımovun — məzhəkə qurmaq məharəti meydana çıxmışdır.
 
-Yazıçının xatirələri də maraqlıdır. Bu xatirələri oxuyarkən Mirzə Cəlillə, Əzim Əzimzadəylə, hüseyn Cavidlə, Abdulla Şanğlə, Cəfər Çabbarlıyla, İ. Hidayətzadəylə şəxsən tanış olmuş, ünsiyyətdə bulunmuş Sabit Rəhmanın mədəniyyət tariximizdə yeri, mövqeyi haqda düşünərkən, mə’nəvi həyatın düzümü, qatarı haqqında, bu düzümün, qatarın qırılmaz həlqələri haqqında düşünməli olursan və onu da düşü-nursan ki, Sabit Rəhmansız bu dözümü təsəvvür etmək çətindir. Sabit Rəhman xatirələrində yerlisi, qohumu, müəllimi, görkəmli maarifçi və dramaturq R. Əfəndiyevlə görüşlərin-dən yazır. Rəşid bəy Sabitə Şəkidə ilk teatr tamaşası — «Hacı Qara»nın oynanılması haqda ho bu tamaşa zamanı baş vermiş bir hadisə haqda danışmışdır. Bina olmadı tamaşa qala qırağındakı at tövləsində oynanıbmış, heydər bəy qəlyanın yandıranda od yerə düşür və tövlənin samanlığı alışır. Hacı Qara rolunu ifa edən Rəşid bəy özünü itirmir! «Ay aman, dükanım yandı» deyə yerə atılıb odu söndürür və tamaşaçılardan heç biri bunun təsadüf, improvizə olduğunu başa düşmür. Bu hadisə öz-özlüyündə maraqlı-dır, ancaq daha maraqlı cəhət odur ki, həmin hadisəni vaxtilə Rəşid bəy şəxsən Mirzə Fətəlinin özünə danışıbdı və Mirzə bunu çox bəyənib. «Əgər sənanda əmələ gələn yanğını Hacı Qara yox, heydər bəy söndürsəydi və Hacı Qaranı oynayan şəxs bu əhvalata fikir verməsəydi təbii çıxmazdı. Ancaq Hacı Qaranın «aman, dükanım yandı» deyə çığırması təbii-dir və onun xislətindən doğur». — Bu sözləri qoca Mirzə Fətəli gənc Rəşid bəy Əfəndiyevə deyib. Çox illər sonra Rəşid bəy Əfəndiyev qoca yaşlarında bu əhvalatı gənc Sabit Rəh-mənə danışıb. İllər keçib və Sabit Rəhman sinli yaşlarında yazdığı xatirələrində bunları yeni nəsillərə edir. Bu rabitə yalnız ayrı-ayrı şəxsiyyətlərin deyil, ədəbi ən’ənənin, milli mədəni prosesin qırılmazlığını, aramsız-lığını, davamiyyətini göstərir. Həm də bu rabitə tök ədəbi əsərlər, kitablar, yazılı mənbələrlə deyil, eyni zamanda şax-si təmas iylə, ağızdan-ağıza, dildən-dilə keçən bir ardıcıllıq, mə’nəvi düzüm, qatar, safdır. Bu mə’nəvi aramsızlıq, səf, düzüm olmasaydı — mədəniyyət çırağının daima yanar şö’ləsi də keçərdi.. Həmin odu, işığı keçməyə, sönməyə qoymayan — məhəz ardıcıllığın qırılmazlığı, nəsillərin bir-birini təbii əvəzetmə qanunudur...
+Yazıçının xatirələri də maraqlıdır. Bu xatirələri oxuyarkən Mirzə Cəlillə, Əzim Əzimzadəylə, hüseyn Cavidlə, Abdulla Şanğlə, Cəfər Çabbarlıyla, İ. Hidayətzadəylə şəxsən tanış olmuş, ünsiyyətdə bulunmuş Sabit Rəhmanın mədəniyyət tariximizdə yeri, mövqeyi haqda düşünərkən, mə’nəvi həyatın düzümü, qatarı haqqında, bu düzümün, qatarın qırılmaz həlqələri haqqında düşünməli olursan və onu da düşü-nursan ki, Sabit Rəhmansız bu dözümü təsəvvür etmək çətindir. Sabit Rəhman xatirələrində yerlisi, qohumu, müəllimi, görkəmli maarifçi və dramaturq R. Əfəndiyevlə görüşlərin-dən yazır. Rəşid bəy Sabitə Şəkidə ilk teatr tamaşası — «Hacı Qara»nın oynanılması haqda ho bu tamaşa zamanı baş vermiş bir hadisə haqda danışmışdır. Bina olmadı tamaşa qala qırağındakı at tövləsində oynanıbmış, heydər bəy qəlyanın yandıranda od yerə düşür və tövlənin samanlığı alışır. Hacı Qara rolunu ifa edən Rəşid bəy özünü itirmir! «Ay aman, dükanım yandı» deyə yerə atılıb odu söndürür və tamaşaçılardan heç biri bunun təsadüf, improvizə olduğunu başa düşmür. Bu hadisə öz-özlüyündə maraqlı-dır, ancaq daha maraqlı cəhət odur ki, həmin hadisəni vaxtilə Rəşid bəy şəxsən Mirzə Fətəlinin özünə danışıbdı və Mirzə bunu çox bəyənib. «Əgər sənanda əmələ gələn yanğını Hacı Qara yox, heydər bəy söndürsəydi və Hacı Qaranı oynayan şəxs bu əhvalata fikir verməsəydi təbii çıxmazdı. Ancaq Hacı Qaranın «aman, dükanım yandı» deyə çığırması təbii-dir və onun xislətindən doğur». — Bu sözləri qoca Mirzə Fətəli gənc Rəşid bəy Əfəndiyevə deyib. Çox illər sonra Rəşid bəy Əfəndiyev qoca yaşlarında bu əhvalatı gənc Sabit Rəh-mənə danışıb. İllər keçib və Sabit Rəhman sinli yaşlarında yazdığı xatirələrində bunları yeni nəsillərə nəql edir. Bu rabitə yalnız ayrı-ayrı şəxsiyyətlərin deyil, ədəbi ən’ənənin, milli mədəni prosesin qırılmazlığını, aramsız-lığını, davamiyyətini göstərir. Həm də bu rabitə tök ədəbi əsərlər, kitablar, yazılı mənbələrlə deyil, eyni zamanda şax-si təmas iylə, ağızdan-ağıza, dildən-dilə keçən bir ardıcıllıq, mə’nəvi düzüm, qatar, safdır. Bu mə’nəvi aramsızlıq, səf, düzüm olmasaydı — mədəniyyət çırağının daima yanar şö’ləsi də keçərdi.. Həmin odu, işığı keçməyə, sönməyə qoymayan — məhəz ardıcıllığın qırılmazlığı, nəsillərin bir-birini təbii əvəzetmə qanunudur...
 
 Sabit Rəhmanın Cəlil Məmmədquluzadədən — yalnız onun əsərlərindən deyil, şəxsiyyətindən, davranışından aldığı və bizə yetirdiyi düz da eyni qəbildəndir.
 
@@ -4924,7 +4924,7 @@ Uçuq bir divar — qədim, möhtəşəm binanın me’marlıq cəlalından xəb
 
 Bu sözlərlə onun öz ömrü arasında tam bir uyğunluq var. Cəfər Cəfərovun bütün həyatı səhnə eşqiylə, sənət yanğısıyla keçmişdir.
 
-Ömrünün son günlərinəcən bu yanğıyla, bu həvəslə, bu əməlla yaşadı. Həyatının axır ayları amansız xəstəliklə çarpışmalarda keçdi. 1973-cü ildə onun ağır, ümidsiz xəstəliyə düçar olduğunu biləndən sonra gündəliyimə bə’zi söhbət- --- 1138—21 321 lərini qeyd etmişəm. Həmin gündəlikdən müəyyən parçaları burada gətirmək istəyirəm: 1973. 6 yanvar. Atamla, Qulam Məmməd və Kazım Kazımzadəylə Cəfər əminin yanına getmişdik. «Semaşko»da ayrı yaxşıdır. Çox zəifdir, amma evlərində gördüyümüzdən zahirən yaxşıdır. Atamgil ona ürək-dirək verirdilər, yara Qaranın. Cəfər əmi bir zarafata cavab olaraq hacı məni sını yada saldı: «Mən onları yox, onlar məni getdi». Özü də əvvəlki vaxtlardakı kimi uşaq tək uğunub getdi».
+Ömrünün son günlərinəcən bu yanğıyla, bu həvəslə, bu əməlla yaşadı. Həyatının axır ayları amansız xəstəliklə çarpışmalarda keçdi. 1973-cü ildə onun ağır, ümidsiz xəstəliyə düçar olduğunu biləndən sonra gündəliyimə bə’zi söhbət- --- 1138—21 321 lərini qeyd etmişəm. Həmin gündəlikdən müəyyən parçaları burada gətirmək istəyirəm: 1973. 6 yanvar. Atamla, Qulam Məmməd və Kazım Kazımzadəylə Cəfər əminin yanına getmişdik. «Semaşko»da ayrı yaxşıdır. Çox zəifdir, amma evlərində gördüyümüzdən zahirən yaxşıdır. Atamgil ona ürək-dirək verirdilər, yara Qaranın replikasını. Cəfər əmi bir zarafata cavab olaraq hacı məni sını yada saldı: «Mən onları yox, onlar məni getdi». Özü də əvvəlki vaxtlardakı kimi uşaq tək uğunub getdi».
 
 @@ 163
 
@@ -5073,7 +5073,7 @@ Saralmış səhifələr dil açıb danışmağa başlayır, beş xətli not vər
 
 @@ 170
 
-Fikrət Əmirov da qeyd etdi, mən özüm də qovluqlarla tanış olarkən aşkar-aydın gördüm ki, Ərtoğrulun sənət həvəsi qeyri-adi zəhmətsevərliyinə arxalanırmış. Əxz etdiyi musiqi biliklərini səliqəylə dəftərlərə köçürüb. Həll etdiyi bollu miqdarda harmoniya məsələləri — gecəsiz-gündüzsüz, yorulmaz sə’ylərin bəhrəsidir. Qəribə bir xasiyyəti də varmış Ərtoğrulun — gördüyü işləri səliqəylə qeydə alarmış, bu vərəq-vərəq siyahılarda — nəinki musiqi təhsiliylə əlaqədar oxuduğu kitabların, dərsliklərin adları var, eyni zamanda musiqiylə məşğul olduğu vaxtdan çaldığı əsərlər də — Kedikenin, Lemuanın, Şumanın, Bethovenin, Çaykovskinin, Baxın əsərlərinin adları da göstərilib. Mütaliə etdiyi romanlardan, hekayələrdən, şe’rlərdən aldığı təəssüratı, düşüncələrini müfəssəl qələmə alıb. Dostu Ətəullayla oynadığı saysız-hesabsız şahmat partiyalarını (yaman şahmat həvəskarı imiş) başdan axıracan şahmat işarələriylə yazıb. Rəssamlığı da varmış—karandaşla çəkdiyi bir neçə maraqlı portret hifz olunub. Qələmini ədəbi yaradıcılıq sahəsində də sınayıb. «Eqoistin taleyi» adlı bir pərdəli pyesilə tanış oldum. Əsərdə vətənə məhəbbətdən və sədaqətdən bəhs olunur, xalq yolunda çalışmaqla xudpəsəndlik, özümçülük, eqoizm qarşı-qarşıya qoyulur. Əsərə yazdığı kiçik müqəddimədə belə bir yer var: «həyatda birtərəfli, təkxarakterli, sxematik insanlar olmadığı üçün, obrazların duyğularını hərtərəfli əks etməyə çalışmışam. Çox vaxt düşmən obrazları elə verilir ki, onda olan insani duyğular seçilmir. Bəhrini ehtiraslı eqoist, itirdiyi sərvət üçün intiqama qoşan bir natura kimi verməklə bərabər, ondakı insani duyğuları da göstərməyə çalışmışam. Professor Nəjmud düşmən olan Bəkriyə nifrət edirsə də, qardaşı olduğu üçün acıyır». Ərtoğrul xidmətlərindən biri — Azərbaycan musiqi folklorunu toplayıb nota yazmaq fəaliyyətidir.
+Fikrət Əmirov da qeyd etdi, mən özüm də qovluqlarla tanış olarkən aşkar-aydın gördüm ki, Ərtoğrulun sənət həvəsi qeyri-adi zəhmətsevərliyinə arxalanırmış. Əxz etdiyi musiqi biliklərini səliqəylə dəftərlərə köçürüb. Həll etdiyi bollu miqdarda harmoniya məsələləri — gecəsiz-gündüzsüz, yorulmaz sə’ylərin bəhrəsidir. Qəribə bir xasiyyəti də varmış Ərtoğrulun — gördüyü işləri səliqəylə qeydə alarmış, bu vərəq-vərəq siyahılarda — nəinki musiqi təhsiliylə əlaqədar oxuduğu kitabların, dərsliklərin adları var, eyni zamanda musiqiylə məşğul olduğu vaxtdan çaldığı əsərlər də — Kedikenin, Lemuanın, Şumanın, Bethovenin, Çaykovskinin, Baxın əsərlərinin adları da göstərilib. Mütaliə etdiyi romanlardan, hekayələrdən, şe’rlərdən aldığı təəssüratı, düşüncələrini müfəssəl qələmə alıb. Dostu Ətəullayla oynadığı saysız-hesabsız şahmat partiyalarını (yaman şahmat həvəskarı imiş) başdan axıracan şahmat işarələriylə yazıb. Rəssamlığı da varmış—karandaşla çəkdiyi bir neçə maraqlı portret hifz olunub. Qələmini ədəbi yaradıcılıq sahəsində də sınayıb. «Eqoistin taleyi» adlı bir pərdəli pyesilə tanış oldum. Əsərdə vətənə məhəbbətdən və sədaqətdən bəhs olunur, xalq yolunda çalışmaqla xudpəsəndlik, özümçülük, eqoizm qarşı-qarşıya qoyulur. Əsərə yazdığı kiçik müqəddimədə belə bir yer var: «həyatda birtərəfli, təkxarakterli, sxematik insanlar olmadığı üçün, obrazların duyğularını hərtərəfli əks etməyə çalışmışam. Çox vaxt düşmən obrazları elə verilir ki, onda olan insani duyğular seçilmir. Bəhrini ehtiraslı eqoist, itirdiyi sərvət üçün intiqama qoşan bir natura kimi verməklə bərabər, ondakı insani duyğuları da göstərməyə çalışmışam. Professor Nəjmud düşmən olan Bəkriyə nifrət edirsə də, qardaşı olduğu üçün acıyır». Ərtoğrul Cavidin xidmətlərindən biri — Azərbaycan musiqi folklorunu toplayıb nota yazmaq fəaliyyətidir.
 
 Onlarla məşhur xalq mahnılarımızın variantlarını nota salmış Ərtoğrulun kağızları içində «Kürd qızı», «Dağlarda çiçək», «Uca dağlar», «Sona bülbüllər», «Ceyran bala» mahnılarının notları və mətni var. Həmin vərəqlərdə qeyd olunur: «Tarda çaldı Əmrulla Məmmədbəyli, oxudu Tükəzban İsmayılova, nota yazdı Ərtoğrul Ç. Redaksiyası — Üz. Hacıbəyovun».
 
@@ -5650,7 +5650,7 @@ Bir dəfə atam mənə bir əfsanə danışdı. Yazmaq istəyirdi bu əfsanəni.
 
 Atamın danışdığı rəvayətlərdən birini yazıçı Rüstəm İbrahimbəyov «Sosialistiçeskaya industriya» qəzetinin xüsusi müxbirilə söhbətində xatırlayır:
 
-«Filmin («Bir cənub şəhərində» filmi nəzərdə tutulur— A.) ətrafında müəssisələrdə, institutlarda, idarələrdə müba-kisələr gedirdi. Və bir dəfə belə diskusiyalardan birində bizim gözəl! şairimiz Rəsul Rza pəncəsinə tikan batmış haqqında rəvayət danışdı. Təbii ki, şirin pəncəsi ağrayır-dı, irinləmişdi. Amma şirin imdada çağırdığı bütün heyvanlar həmin o yaralı yeri yalayır, tumarlayırdılar, ya dartıb çıxartmağa isə qorxurdular — axı kəskin ağrı heyvanlar padşahının qəzəbinə səbəb olardı. Nəhayət balaca bir heyvancığaz gəlir, tikanı dartıb çıxardır. Şir ağrıdan az qala öz xilaskarını öldürmək istəyir, amma yara sakit olan-dan sonra başa düşür ki, bu ağrı onun xilas olması üçün hacib imiş.
+«Filmin («Bir cənub şəhərində» filmi nəzərdə tutulur— A.) ətrafında müəssisələrdə, institutlarda, idarələrdə müba-kisələr gedirdi. Və bir dəfə belə diskusiyalardan birində bizim gözəl! şairimiz Rəsul Rza pəncəsinə tikan batmış şir haqqında rəvayət danışdı. Təbii ki, şirin pəncəsi ağrayır-dı, irinləmişdi. Amma şirin imdada çağırdığı bütün heyvanlar həmin o yaralı yeri yalayır, tumarlayırdılar, ya dartıb çıxartmağa isə qorxurdular — axı kəskin ağrı heyvanlar padşahının qəzəbinə səbəb olardı. Nəhayət balaca bir heyvancığaz gəlir, tikanı dartıb çıxardır. Şir ağrıdan az qala öz xilaskarını öldürmək istəyir, amma yara sakit olan-dan sonra başa düşür ki, bu ağrı onun xilas olması üçün hacib imiş.
 
 Bu rəvayətin çox dərin mə’nası var. Uzağı görə bilməyən adamlar bə’zən ifşaedici sənət əsərlərini qiymətləndirməyi bacarmırlar, müəllifi vətənpərvər olmamaqda təqsirləndi---1973-cü ilin sentyabrında atamla bir yerdə Moskvada Nəsimi yubileyində idik. Fikrət Əmirovun «Nəsimi dastanı» baleti Bakıda Nəsimi yubileyində bəyük uğuru qazandı. Bu baletin liberettosu mənim idi və odur ki, Moskvada Nəsimi gecəsinə gedənlər siyahısına məni də salmışdılar.
 
@@ -5709,7 +5709,7 @@ Dörd aydan artıq çəkən ağır azarı belə başlandı.
 
 Bu üzücü xəstəliyin bütün təfərrüatını yazmayacam. Əvvəl-əvvəl elə bil yaxşılığa doğru gedirdi — ayağında yaraya infeksiya düşmüşdü, diabet olduğu üçün əngəl açmışdı, qorxulu bir şey yox idi, amma çox heç sağalası idi.
 
-Amma noyabrın axırında halı birdən-birə kəskin şəkildə xarablaşdı, bütün göstəricilər — şəkər, azot qalığı, qan təzyiqi—təhlükəli həddə çatdı, az qala koma halına düşdü— vəziyyəti gün-gündən ağırlaşırdı, içmirdi, bir kəlmə söz deməyə taqəti yox idi.
+Amma noyabrın axırında halı birdən-birə kəskin şəkildə xarablaşdı, bütün göstəricilər — şəkər, azot qalığı, qan təzyiqi—təhlükəli həddə çatdı, az qala koma halına düşdü— vəziyyəti gün-gündən ağırlaşırdı —yemirdi, içmirdi, bir kəlmə söz deməyə taqəti yox idi.
 
 Bütün bədəni ağrıyırdı, dərmanların tə'siri nəticəsində keyişirdi, gecələr yata bilmirdi. İynə vurulan qolu abses eləmişdi, bu da ona çox əziyyət verirdi. Bir dəfə həkimlərin yanında çaşıb «abses» əvəzinə «sepsis» dedi. Həkimlər diksindilər: — nə danışırsız, allah göstərməsin, sepsis nədir, adicə absesdir — dedilər.
 
@@ -6022,7 +6022,7 @@ Bax, bu gün, bu cür əbədi ayrıldılar — nə biləydilər ki, son dəfə g
 
 Bu mart günündən əlli il qabaq tanış olmuş, 47 il qabaq nişanlanmış, 44 il qabaq evlənmişdilər, alınlarına yazılmış ömrün üçdə ikisini bir yerdə, bərabər r, şadlıqları da bir olmuşdu, dərdləri də...
 
-Üç övlad od, beş nəvə baba-nənəsi, yüz kitab müəllifi oldular.
+Üç övlad ata-anası od, beş nəvə baba-nənəsi, yüz kitab müəllifi oldular.
 
 Çox şəhərlər, ölkələr gəzdilər.
 
@@ -6091,7 +6091,7 @@ Buzovnaya bağımıza gəldik, 40 ildir ki, hər yayı bu bağda keçirirdik.
 
 ...dəniz, gömgöy dəniz, dənizin üstündə ağappaq paraşütlər, sahildə yayın axır günlərinin əlvan pioner toplantıları, uşaqlığımız, qayğısız, min bir ümidli, keçmişin yükündən azad, gələcəklə hamilə illər... qayalar, qumlar, qol-budaqlı, gen-bol kölgəli tutağacı, ən iri, ən şirin ağ tut uca, əlçatmaz budaqdadır, budaqları silkələyirik, altına süfrə tutu-rüq, tutlar, bir-bir ora tökülür, sonra hansı mərdüməzarsa dibinə əhəng töküb qurutdu bu şah tutu...
 
-...meynələr, elə bil üzlərini sığal üçün yumşaq, soyuq, nə-rın qumlara sürtən salxımlar, qoralar, bütün üzümlərdən qabaq dəyən pişraz, gilələri bütün üzümlərdən kiçik olan kişmiş üzüm, üzümlərin ən şirini ağ şanı, qara şanı, avqustun axırlarına bal kimi şipşirin şirinləşən sarıgilə, sübh obaşdandan şehli əncirlər, yaşıl qabığının içində qarpız rəngli qızartdaq əncirlər, bağımızın sərhəddindəki qamışlıq, atam qarğılardan irili-xırdalı səbətlər hörürdü, bu ustalıq ona uşaqlığından, səbət toxuyub sataraq aplələrinə əl tutduğu balaçalıq dövründən qalmışdı, səbətlərin dibinə tənək yarpaqları düzür, içinə üzüm yığıb qonum-qonşuya, ta-niş-bilişə pay göndərirdik... gecələr cırcırama səsləri, il-ildən ürüyub-artan ağcaqanadlar, yuxarı açıq eyvanda sırayla düzülmüş ağ milçətkənlər, atam gecə əl fənərini yandırıb hardansa deşik tapıb milçətkənin içinə soxulmuş hünüləri ovlayırdı... uzaq qonşuların qapılarından gələn— gözlərimizi deşən 200-lük, 300-lük elektrik lampaları, elektrik qatarının fit səsi, dənizin uğultusu, sanatori reproduktorundan eşidilən köhnə, nimdaş tanqolar, bazar günləri gündüz 2-dən 3-dək bütün ətrafı xəfif duman kimi bürüyən muğamlar, muğamların elə bil dəm alan məyeləri, oynaq tastəsnifləri, rəngləri, yenidən aramlı, uzandıqca uzanan avazları, zil zəngulələri, qəfilcə qopub qəfilcə də yatan dəli küləklər, atamın, anamın cavanlığı, nənələrimin sağ olduğu günlər, gecələrin nağılları, böyür səhbətləri, Ənvərkilin bəstəboylu, zərif qamətli anaları — İmmi xala, o biri bağ qonşumuz — Əvəz Sadığkilin ailəsi, onun oğlu və kürəkəni adaş Azərlərlə oynadığım futbol, voleybol, şahmat, nərd, Əvəz əminin məzəli zarafatları, arvadı Əfruz xalanın şirin Ordubad ləhcəsi, onların «gül adlı» qızları, Gülər, Gülnar, Gülyaz, qəflətən gecə gələn hay-küylü qonaqlarımız, kömürlü manqallar, soyuq qalmaqçün quyuya salladılmış qarpızlar, qovunlar, günü isti mətbəxdə keçən anamın arada qısaca bir vaxt tapıb istirahət etdiyi nimdaş, prujinləri cırıldayan, dəmiri paslı çarpayı, atamın əlində milçəkləri vurmaqçün bükdüyü qəzetlər... ulduzlu, aylı gecələr, kəndirdə quruyan dəniz geyimlərimiz, qumların gündüzlər yalın ayaqlarımızı yandıran hərarəti, çimərliyin duzlu gölməçələri, dənizin insanı məst edən genişliyi, gözəlliyi, ləngəri, çimməkdən sonrakı susuzluq və şor suyun çayı, ilk gənclik çağlarımda Buzovnadan Mərdəkana — Zemfiraқilin bağlarına piyada getdiyim boş, adamsız sahil yolu... Fikirlər, xəyallar, ümidlər... ömrümüzün yay çağı... hay-küylü günləri... Buzovna bağımız...
+...meynələr, elə bil üzlərini sığal üçün yumşaq, soyuq, nə-rın qumlara sürtən salxımlar, qoralar, bütün üzümlərdən qabaq dəyən pişraz, gilələri bütün üzümlərdən kiçik olan kişmiş üzüm, üzümlərin ən şirini ağ şanı, qara şanı, avqustun axırlarına bal kimi şipşirin şirinləşən sarıgilə, sübh obaşdandan şehli əncirlər, yaşıl qabığının içində qarpız rəngli qızartdaq əncirlər, bağımızın sərhəddindəki qamışlıq, atam qarğılardan irili-xırdalı səbətlər hörürdü, bu ustalıq ona uşaqlığından, səbət toxuyub sataraq aplələrinə əl tutduğu balaçalıq dövründən qalmışdı, səbətlərin dibinə tənək yarpaqları düzür, içinə üzüm yığıb qonum-qonşuya, ta-niş-bilişə pay göndərirdik... gecələr cırcırama səsləri, il-ildən ürüyub-artan ağcaqanadlar, yuxarı açıq eyvanda sırayla düzülmüş ağ milçətkənlər, atam gecə əl fənərini yandırıb hardansa deşik tapıb milçətkənin içinə soxulmuş hünüləri ovlayırdı... uzaq qonşuların qapılarından gələn— gözlərimizi deşən 200-lük, 300-lük elektrik lampaları, elektrik qatarının fit səsi, dənizin uğultusu, sanatori reproduktorundan eşidilən köhnə, nimdaş tanqolar, bazar günləri gündüz 2-dən 3-dək bütün ətrafı xəfif duman kimi bürüyən muğamlar, muğamların elə bil dəm alan məyeləri, oynaq tastəsnifləri, rəngləri, yenidən aramlı, uzandıqca uzanan avazları, zil zəngulələri, qəfilcə qopub qəfilcə də yatan dəli küləklər, atamın, anamın cavanlığı, nənələrimin sağ olduğu günlər, gecələrin nağılları, böyür səhbətləri, Ənvərkilin bəstəboylu, zərif qamətli anaları — İmmi xala, o biri bağ qonşumuz — Əvəz Sadığkilin ailəsi, onun oğlu və kürəkəni adaş Azərlərlə oynadığım futbol, voleybol, şahmat, nərd, Əvəz əminin məzəli zarafatları, arvadı Əfruz xalanın şirin Ordubad ləhcəsi, onların «gül adlı» qızları —Gülarə, Gülər, Gülnar, Gülyaz, qəflətən gecə gələn hay-küylü qonaqlarımız, kömürlü manqallar, soyuq qalmaqçün quyuya salladılmış qarpızlar, qovunlar, günü isti mətbəxdə keçən anamın arada qısaca bir vaxt tapıb istirahət etdiyi nimdaş, prujinləri cırıldayan, dəmiri paslı çarpayı, atamın əlində milçəkləri vurmaqçün bükdüyü qəzetlər... ulduzlu, aylı gecələr, kəndirdə quruyan dəniz geyimlərimiz, qumların gündüzlər yalın ayaqlarımızı yandıran hərarəti, çimərliyin duzlu gölməçələri, dənizin insanı məst edən genişliyi, gözəlliyi, ləngəri, çimməkdən sonrakı susuzluq və şor suyun çayı, ilk gənclik çağlarımda Buzovnadan Mərdəkana — Zemfiraқilin bağlarına piyada getdiyim boş, adamsız sahil yolu... Fikirlər, xəyallar, ümidlər... ömrümüzün yay çağı... hay-küylü günləri... Buzovna bağımız...
 
 @@ 214
 
@@ -7278,7 +7278,7 @@ Boris də, onun həmkarı da sözlərimi həssaslıqla qarşıladılar, amma mə
 
 Bunu duya-duya, bilə-bilə, hər halda, möcüzəyə bel bağlayırdım — ən çıxılmaz vəziyyətlərdə belə ümidlə yaşamaq insanın həm zəifliyi, həm gücüdür.
 
-Xəstənin yanına girməmişdən qabaq moskvalılar bizim həkimlərlə konsilium keçirmək üçün bir otağa çəkildilər. Abbas da onlarla getdi. Mən dəhlizdə qaldım, təkbaşıma anamın palatasına girməyə ürək eləmirdim dəfə onunla dörd gün bundan qabaq görüşmüşdüm — ayrı bir epoxada, ayrı bir həyatda, ömrün o biri tayında —o tayında ki, orda onun əri və mənim atam sağ idi...
+Xəstənin yanına girməmişdən qabaq moskvalılar bizim həkimlərlə konsilium keçirmək üçün bir otağa çəkildilər. Abbas da onlarla getdi. Mən dəhlizdə qaldım, təkbaşıma anamın palatasına girməyə ürək eləmirdim —sonuncu dəfə onunla dörd gün bundan qabaq görüşmüşdüm — ayrı bir epoxada, ayrı bir həyatda, ömrün o biri tayında —o tayında ki, orda onun əri və mənim atam sağ idi...
 
 Həkimlərin məşvərət keçirdikləri otağın qapısı dalında dayanmışdım — onlar orda indi yəqin ki, rentgen şəkillərinə baxır, analizlərlə, müxtəlif göstəricilərlə tanış olur, bir-birlərinə latın istilahları və sözləri deyir, müəyyən ümumi qənaətin qəti təsdiqinə yaxınlaşırdılar... Mən isə qapı dalında hökmü gözləyirdim, gözləyirdim və mənə elə gəlirdi ki, bu gözləməm heç bir vaxt bitib qurtarmayacaq.
 
@@ -7820,7 +7820,7 @@ O kağız nənəmdən anama qalmışdı. Anam onu qoruyub saxlamışdı. İndi h
 
 Anamın bircə xalası vardı — Cəvahir xanımın böyük bacısı Göyçək xala.. Göyçək xala əri Məşədi Süleymanla qırx il yaşamışdı,
 
-– Hərdən qəsdən sataşırdım ona, —ay deyirdim, bir kişiylə qırx il yaşamaq Kiri, az—deyirdi—ərə gedəndə, o evə ki, gəlin gedirsən, gərək ordan sənin tabutun çıxsın.
+– Hərdən qəsdən sataşırdım ona, —ay xala— deyirdim, bir kişiylə qırx il yaşamaq Kiri, az—deyirdi—ərə gedəndə, o evə ki, gəlin gedirsən, gərək ordan sənin tabutun çıxsın.
 
 Çox möhkəm prinsipləri vardı, deyirdi ki, ər arvada xəyanət edə bilər, öz işidir, amma arvad hökmən ərinə sadiq olmalıdır. «Bizim xoruz özgə damında banlasın, amma bizim damımızda özgə xoruz banlamasın».
 
@@ -8048,7 +8048,7 @@ Hara getsəydi bir həftədən, ən çoxu iki həftədən sonra öhö dönürdü
 
 Anam hamımızı — övladlarını da, nəvələrini də atamdan az istəmirdi, amma arabir də olsa tək qalmaq, öz daxili ələminə qapılmaq anamın əlçatmaz arzusuydu. O özü özüylə baş-başa qalanda heç vaxt darıxmırdı. Amma belə yalqızlıq mə-qəmləri — onunçün xülya idi. İnsanlar içində tənhalıq — tənhaliqların ən betəridir.
 
-Mənə elə gəlir ki, məsələn, tutalım Ənvər Məmmədxanlının tənhalığı—bütün ömrünü təklik içində, amma kitabları, yazılları, qeydləri arasında keçirmiş, zəngin, geniş mütaliəsinin və fenomenal yaddaşının məhsulu olan fikirlər, fikrin daxili təkamülündən doğan düşüncələr, dünya, həyat, hadisələr haqqında mülahizələr, keçmiş və müasir insanların təhlili və o sıradan özünü təhlil — ömrü bütün bunlarla dolmuş Ənvər Məmmədxanlının adamlardan təcrid olunmuş yaşayışı—hələ tənhalığın son həddi deyil. Tənhalığın son insanlar arasında keçən tənhalıqdır—gündəlik qayğılardan, min-bir məişət məsələsindən, insanın içini sümürüb sovuran adiliklərdən yoğrulmuş ömür—özünə çəkilməyə, qəlbinlə, fikrinlə, yaddaşınla, nəhayət, kitablarınla təkbətək qalmağa macal tapmayanda — bu tənhalığın, ümidsiz, işıqsız, bəhrəsiz şəklidir. Atam demişkən «kimə deyim dərdimi, dünya dolu adamdır».
+Mənə elə gəlir ki, məsələn, tutalım Ənvər Məmmədxanlının tənhalığı—bütün ömrünü təklik içində, amma kitabları, yazılları, qeydləri arasında keçirmiş, zəngin, geniş mütaliəsinin və fenomenal yaddaşının məhsulu olan fikirlər, fikrin daxili təkamülündən doğan düşüncələr, dünya, həyat, hadisələr haqqında mülahizələr, keçmiş və müasir insanların təhlili və o sıradan özünü təhlil — ömrü bütün bunlarla dolmuş Ənvər Məmmədxanlının adamlardan təcrid olunmuş yaşayışı—hələ tənhalığın son həddi deyil. Tənhalığın son həddi— insanlar arasında keçən tənhalıqdır—gündəlik qayğılardan, min-bir məişət məsələsindən, insanın içini sümürüb sovuran adiliklərdən yoğrulmuş ömür—özünə çəkilməyə, qəlbinlə, fikrinlə, yaddaşınla, nəhayət, kitablarınla təkbətək qalmağa macal tapmayanda — bu tənhalığın, ümidsiz, işıqsız, bəhrəsiz şəklidir. Atam demişkən «kimə deyim dərdimi, dünya dolu adamdır».
 
 Əksər hallarda özü-özüylə yalqız qalmaq imkanından məhrum olan anam, təbii ki, yaradıcılığın öz istəyincə vaxt ayıra bilmirdi. Nəticəsi isə yazdıqlarının yaza biləcəklərinə nisbətdə qat-qat azlığıdır. Yaradıcılıqla biz məşğul olurduq, bizim qayğılarımızı isə o çəkirdi.
 
@@ -8070,9 +8070,9 @@ Elə təxminən o günlərdə əvvəlcə «Literaturnaya qazeta»da, sonra da re
 
 Anam qədər şəhrət həvəsindən uzaq adam tapmaq çətindi, amma bu mə’lumat onu uşaq kimi sevindirirdi.
 
-– O bəstəkara mənim adımdan bir təşəkkür məktubu deyirdi.
+– O bəstəkara mənim adımdan bir təşəkkür məktubu yazın— deyirdi.
 
-Xəstəlik onu gün-gündən saralıb-soldururdu, boğazından bir tikə çörək getmirdi, əriyib çölə dönmüşdü. Ona bir qaşıq meyvə şirəsi qazancımız idi. Bir dəri qal-mışdı, bir sümük, ancaq hələ də zarafat edirdi:
+Xəstəlik onu gün-gündən saralıb-soldururdu, boğazından bir tikə çörək getmirdi, əriyib çölə dönmüşdü. Ona bir qaşıq meyvə şirəsi içirtmək— qazancımız idi. Bir dəri qal-mışdı, bir sümük, ancaq hələ də zarafat edirdi:
 
 @@ 246
 
@@ -8332,7 +8332,7 @@ Mayın 19-u atamın ad günüdür.
 
 Yadımdadır, bu günə açılan keçəni xəstəxanada anamın Yanında mən qalmışdım. Anam taqətdən düşdükcə, zəiflədikcə gündüz və keçənin çox hissəsini yuxuda keçirirdi, hərdən ayılıb bir-iki kəlmə söz deyir, sonra yenə mürgüləyirdi. Hor gün Rəsulu xəbər alırdı. «Qorxulu bir şey yoxdur—deyirdik— amma təzyiqi hələ də yüksəkdir, həkimlər durmağa icazə vermirlər».
 
-Yaya planlar qururdu, bir az yaxşılaşım, bağa köçərik — deyirdi kərimdir, Rəsul da o vaxta babatlaşar, Buzov-nəyə gələr, bağ həmişə düşür bizə. Tural da instituta girsin, inşallah, onun qonaqlığını özüm verəcəm.
+Yaya planlar qururdu, bir az yaxşılaşım, bağa köçərik — deyirdi —allah kərimdir, Rəsul da o vaxta babatlaşar, Buzov-nəyə gələr, bağ həmişə düşür bizə. Tural da instituta girsin, inşallah, onun qonaqlığını özüm verəcəm.
 
 Tural bu yay ali məktəbə imtahanlara hazırlaşırdı.
 
@@ -8405,7 +8405,7 @@ Xəstəxanadan çıxdım. Bazara getdim. İstəyirdim yasəmən alıb atamın m�
 
 Evlərinə gəldim, kitab rəfinin üstünə baxdım. Gördüm ki, atamın iri şəklinin yanında vaza bir dəstə yasəmən qoyu-lu». Fidan alıbmış. Özü də anamın xahişini bilmədən məhz yasəmən alıb.
 
-Saat 2-də Fəxri xiyabana yollandıq. Bir azdan sonra xeyli adam yazıçılar, alimlər, jurnalistlər.
+Saat 2-də Fəxri xiyabana yollandıq. Bir azdan sonra xeyli adam gəldi— yazıçılar, alimlər, jurnalistlər.
 
 Bu gün qəzetlərdə də atamın şe’ri çıxmışdı, axşam televiziyada onun haqqında çəkilmiş Moskva verilişini göstərəcəkdilər.
 
@@ -8678,7 +8678,7 @@ Mənim bir neçə yaxın dostum var, hamısı mənə əzizdir, on-ları heç və
 
 Ev yavaş-yavaş qohum-əqrabayla dolurdu.
 
-Yüz gün içində ev ikinci dəfə matəm libası güzgülərə qara örtük çəkilir, qonşulardan stol, stul daşınırdı.
+Yüz gün içində ev ikinci dəfə matəm libası geyinirdi— güzgülərə qara örtük çəkilir, qonşulardan stol, stul daşınırdı.
 
 Ölümü müşayət edən yüz cür iş başlanırdı...
 
@@ -8700,7 +8700,7 @@ Fikrət Qoca çıxışında:
 
 – Biz torpağınıq—dedi,—amma torpaq nec kimin deyil. Bu gün bütün Azərbaycan torpağı Rəsul Rzanın qollarıyla acı-lib Nigar xanımı qəbul edir.
 
-Yüz günün içində ikinci dəfə idi tabutun ağırlığını çiyinlərimdə niss edirdim. Cənazəni Xaqani küçəsiylə aparırdıq — bu küçəyə ömrümün min bir xatirəsi bağlıdır. Gənclik illərində bu küçəylə nişanlımı evlərinə ötürərdim, bu tində görüşünü gözləyərdim. Sonralar özümüz bu küçənin o başında ev evimizdən atamgilə, qayınanamkilə, Yazıçılar İttifaqına, iş yerimə—«Qobustan»a bu küçəylə gəlib-gedərdim.
+Yüz günün içində ikinci dəfə idi tabutun ağırlığını çiyinlərimdə niss edirdim. Cənazəni Xaqani küçəsiylə aparırdıq — bu küçəyə ömrümün min bir xatirəsi bağlıdır. Gənclik illərində bu küçəylə nişanlımı evlərinə ötürərdim, bu tində görüşünü gözləyərdim. Sonralar özümüz bu küçənin o başında ev aldıq— evimizdən atamgilə, qayınanamkilə, Yazıçılar İttifaqına, iş yerimə—«Qobustan»a bu küçəylə gəlib-gedərdim.
 
 Bu gün anamın son yolu həmin küçədən keçir.
 
@@ -8717,7 +8717,7 @@ Cənazəni qəbrə qoyanda bacılarım ora bir parça da atdılar—anam bu par�
 
 Təzə qəbrin başında, ayağında, beyründə ağaclar pıçıldaşırdılar. Bu ağacları anam özü əkdirib—anasının, nənəsinin məzarları canında.
 
-Heç nə, heç bir şey—nə otuzuncu illərin ədəbi döyüşləri, nə Moskvadakı təhsil illəri, nə müharibə, nə sonrakı dövrün ağlı-qaralı günləri nə, heç bir şey Rəsul Rzayla Nigar Rəfibəylini bir-birindən ayıra bilmədi.
+Heç nə, heç bir şey—nə otuzuncu illərin ədəbi döyüşləri, nə Moskvadakı təhsil illəri, nə müharibə, nə sonrakı dövrün ağlı-qaralı günləri —heç nə, heç bir şey Rəsul Rzayla Nigar Rəfibəylini bir-birindən ayıra bilmədi.
 
 Həyat da ayıra bilmədi onları, ölüm də—Rəsul Nigarın əlacsız-xəstəliyini, Nigar Rəsulun vəfatını bilmədi. Rəsul özü dünyada olmaya-olmaya Nigara ad günündə çiçəklər gön-dərdi, təltifatını təbrik etdi. Nigar artıq dünyadan köçmüş Rəsulun təzə şe’rlərini dinlədi, ona salam göndərdi, yasəmənlər göndərdi, onun «etinasızlığından» gileyləndi...
 
@@ -8870,7 +8870,7 @@ Xaqani küçəsindəki ZAQS idarəsinə getdim. Hər ikisinin pasportunu təhvil
 
 Həmin o pasportları ki, orda doğulma tarixləri haqda, evlənmə tarixləri haqda, mənzilləri haqda qeydlər var, Moskvanın, səfər etdikləri başqa şəhərlərin möhürləri var. Övladlarının adları var.
 
-Bütün ömürlərinin nişanələri toplanmış iki nazik kitabçanı təhvil əvəzində mənə ölümləri haqqında iki şəhadətnamə təqdim etdilər.
+Bütün ömürlərinin nişanələri toplanmış iki nazik kitabçanı təhvil verdim— əvəzində mənə ölümləri haqqında iki şəhadətnamə təqdim etdilər.
 
 Televiziyada rejissor Ramiz Mirzəyev anam haqqında çox tə’sirli bir veriliş hazırladı.
 
@@ -8906,9 +8906,9 @@ Lakin...
 
 xəfif bir təbəssüm, bir gilə göz yaşı, arzular, ümidlər qalıb.
 
-Anamın bu xırda mənşət kağızında nə təbəssüm var, nə göz yaşı, nə ümid. Hardansa gecə heç qayıdan atam üçün, adi bir mə’lumat yazıb: termos mətbəxdədir, qazanda.
+Anamın bu xırda mənşət kağızında nə təbəssüm var, nə göz yaşı, nə ümid. Hardansa gecə heç qayıdan atam üçün, adi bir mə’lumat yazıb: termos mətbəxdədir çörək—, qazanda.
 
-...bu bir əlcə kağız mənə ən qədim əlyazması qədər qiymətlidir. Atamın o gecə evə gəldiyini, қağızı gördüyünü, mətbəxə keçdiyini, termosdan çay süzdüyünü, bir parça çörək gözlərim qarşısında çanlandırıram.
+...bu bir əlcə kağız mənə ən qədim əlyazması qədər qiymətlidir. Atamın o gecə evə gəldiyini, қağızı gördüyünü, mətbəxə keçdiyini, termosdan çay süzdüyünü, bir parça çörək yediyini— gözlərim qarşısında çanlandırıram.
 
 Başımı ğırxdırmaqçün kitab pasajının yanındakı balama mə bərbərxanaya girirəm. Dəllək:
 
@@ -9118,11 +9118,11 @@ Darvazadan həyətə girib, ev qapılarını açıb otaqlara keçəndə keçirdi
 
 Həyətə düşdüm. Fidan ala-toranlıqda ağacların birinin altında tək-tənha oturmuşdu. İçəri dünyasına çəkilmişdi.
 
-Elə bil ev, həyət Onların danışıqlarıyla, nəfəsləri, addım səsləriylə, ruhlarıyla dolu idi. Yazda həyətdə ağaclar çiçək açardı, albalı dəyərdi. Payızda nar, xurma yetişərdi. Atamla-anam ildə iki-üç ay burda yaşayardılar.
+Elə bil ev, həyət Onların danışıqlarıyla, nəfəsləri, addım səsləriylə, ruhlarıyla dolu idi. Yazda həyətdə ağaclar çiçək açardı —gilas, albalı dəyərdi. Payızda nar, xurma yetişərdi. Atamla-anam ildə iki-üç ay burda yaşayardılar.
 
 Bazar günləri biz də gələrdik—ətraf nəvələrin səs-küyüylə, qışqırıqlarıyla, gülüşləriylə dolardı, balacalar ora-bura qaçışardılar.
 
-İndi buranın yeganə Onların yoxluğu idi.
+İndi buranın yeganə sakini— Onların yoxluğu idi.
 
 Bakıda, onların evlərinə toplaşarkən bə’zən bizdə belə bir qeyri-iradi illüziya oyanırdı ki, Onlar yalnız müvəqqəti yoxdurlar evdə, hardasa ayrı yerdədirlər, bəlkə elə Göyçaydadırlar.
 
@@ -9140,7 +9140,7 @@ Bakının ağır bürküsündən sonra Şuşanın saf, təmiz havasi—ciyərlə
 
 Qədim, yaraşıqlı evlərin «qaşqa suvağı», meşələrin səsərin bulağı — qeyri-ixtiyari şe’rə keçdim, çünki elə bu bulaqların adı da şe’r kimi səslənir — İsa bulağı, Saxsı bulaq,
 
-Səkili bulaq, Gəlin bulağı, Çarıq bulağı, Ayğır bulağı, Şirlan... O yanda Qırx qız dağları, bu yanda Topxana meşəsi, uzaqda Girsin zirvəsi, bu tərəfdə Bağrıqan dağı, Cıdır düzündən Daşaltı çayına enən Qırx pilləkən, İbrahim xanın sığnağı, Ağ qaya, Ərimgəldi yamacı, tayı-bərabəri olmayan xarıbülbül gülü, kəkotu, qantəpər, çobanyastığı, quzuqulağı, sarı çiçəyin ətirli çayı, gecələrin İsaq-musaq quşları, Natəvan bağında ətrafı bürüyən qızılgül rayinəsi, tez yağıb tez bitən çobanaldadan yağışlar, dərələr boyu dizin-dizin sürünüb qalxan, sonra eləcə də ehmalla çəkilən süd rəngli dümağ dumanlar, gündüzün hər vaxtında, hər yandan,
+Səkili bulaq, Gəlin bulağı, Çarıq bulağı, Ayğır bulağı, Şirlan... O yanda Qırx qız dağları, bu yanda Topxana meşəsi, uzaqda Girsin zirvəsi, bu tərəfdə Bağrıqan dağı, Cıdır düzündən Daşaltı çayına enən Qırx pilləkən, İbrahim xanın sığnağı, Ağ qaya, Ərimgəldi yamacı, tayı-bərabəri olmayan xarıbülbül gülü, kəkotu, qantəpər, çobanyastığı, quzuqulağı, sarı çiçəyin ətirli çayı, gecələrin İsaq-musaq quşları, Natəvan bağında ətrafı bürüyən qızılgül rayinəsi, tez yağıb tez bitən çobanaldadan yağışlar, dərələr boyu dizin-dizin sürünüb qalxan, sonra eləcə də ehmalla çəkilən süd rəngli dümağ dumanlar, gündüzün —gecənin hər vaxtında, hər yandan,
 
 Hər bucaqdan ucalan musiqi sədaları, radiolardan, televizorlardan, maqnitofonlardan axan, ya də məclislərdən, İsa bulağı meşəsindən, Cıdır düzündən yüksələn canlı avazlar—
 
@@ -9339,7 +9339,7 @@ Atamgilə gəlirəm. İçəri dünyam min bir anımla, xatirəylə dolur—ev di
 
 Həyat davam edir...
 
-Amma mən fotolara baxmağı da çox xoşlayıram. Heç vaxt zənn etməzdim ki, fotolar bu qədər söhbətçildir. Gecənin bir evimdə hamı yatanda, masamın siyirtməsini çəkirəm, bir qalaq foto çıxarıb ortalığa tökürəm. Tələsmədən, aramla müxtəlif illərin fotolarını nəzərdən keçirirəm.
+Amma mən fotolara baxmağı da çox xoşlayıram. Heç vaxt zənn etməzdim ki, fotolar bu qədər söhbətçildir. Gecənin bir yarısı— evimdə hamı yatanda, masamın siyirtməsini çəkirəm, bir qalaq foto çıxarıb ortalığa tökürəm. Tələsmədən, aramla müxtəlif illərin fotolarını nəzərdən keçirirəm.
 
 Bunu tez-tez etmirəm ki, duyumun təravəti itməsin, tə’siri korşalmasın. Üç ayda, dörd ayda bir...
 

@@ -862,7 +862,7 @@ Ancaq arvad nə ərinin bu qazancı ilə, nə də ona gətirilən qiymətli həd
 
 Çox çəkmədi ki, Diləfruz işin çoxluğundan da şikayətləndi:
 
-—Xalqın arvadları əlini ağdan-qaraya vurmur, paltar yu-mur, kartof söymür, ev yığışdırmır ki. dırnaqlarının hürü tökülər, mən bəxti qara səhərdən axşamacan bütün işləri özüm görürəm. Yaxşı deyiblər, ağır gün zəhmətini qatır bilər. Sən insafsızın da dilindən bir dəfə eşitmədim ki, deyəsən: qulluqçu tutum, sənə kömək eləsin. Əvvəllər özünü peyğəmbər kimi göstərdin. Nə bilim, baq belə, bostan belə. Mən axmaq da inandım. Dedim. nə var, gedib bir vərəzən günə çıxaram. Daha onu bilmədim ki, axırı belə olacaq. Kabab iyinə gəldim, gör-düm eşşək dağlayırlar. —Diləfruz bu sözləri deyərkən gözü-nün yaşını tökməyə başladı. —Mənim əziz canım üçün srağa-gün özümü çəkdirmişəm. Nə qədər gəlmişəm — cəmi-cümlətanı doxsan səkkiz kilo. Düz iki kilo üç yüz qram arıqlamışam. Belə də zülm olar?..
+—Xalqın arvadları əlini ağdan-qaraya vurmur, paltar yu-mur, kartof söymür, ev yığışdırmır ki. dırnaqlarının manikürü tökülər, mən bəxti qara səhərdən axşamacan bütün işləri özüm görürəm. Yaxşı deyiblər, ağır gün zəhmətini qatır bilər. Sən insafsızın da dilindən bir dəfə eşitmədim ki, deyəsən: qulluqçu tutum, sənə kömək eləsin. Əvvəllər özünü peyğəmbər kimi göstərdin. Nə bilim, baq belə, bostan belə. Mən axmaq da inandım. Dedim. nə var, gedib bir vərəzən günə çıxaram. Daha onu bilmədim ki, axırı belə olacaq. Kabab iyinə gəldim, gör-düm eşşək dağlayırlar. —Diləfruz bu sözləri deyərkən gözü-nün yaşını tökməyə başladı. —Mənim əziz canım üçün srağa-gün özümü çəkdirmişəm. Nə qədər gəlmişəm — cəmi-cümlətanı doxsan səkkiz kilo. Düz iki kilo üç yüz qram arıqlamışam. Belə də zülm olar?..
 
 —Bəlkə, ac qarına çəkdirmisən? —deyə Rəhman ona təsəlli verməyə çalışdı.
 
@@ -884,7 +884,7 @@ Balaca Məmməd dünyaya gələndə özü ilə Rəhmanın evinə böyük bir dav
 
 Uşaq doğulandan. bir neçə gün sonra ona ad qoymaq üstündə ərlə arvad arasında möhkəm mübahisə düşdü.
 
-Rəhman çoxdankı arzusunu yerinə yetirmək mərhum atası Əzizin adını qoymaq istəyirdi. Təzə doğulan körpəni Rəhmana sevdirən də elə bu idi. Diləfruz iki ayağını bir başmağa soxub uşağı «Məmməd» adlandıracağını tə’kid edərək:
+Rəhman çoxdankı arzusunu yerinə yetirmək — uşağa mərhum atası Əzizin adını qoymaq istəyirdi. Təzə doğulan körpəni Rəhmana sevdirən də elə bu idi. Diləfruz iki ayağını bir başmağa soxub uşağı «Məmməd» adlandıracağını tə’kid edərək:
 
 —Balam, sözündən belə çıxır ki, mənim atam səninkindən əskik kişi imiş? —deyirdi. — Özü seyid-peyğəmbər övladı, niyə gərək oğluma öz atamın— Mirməmmədin adını qoymayım?! Yox bir: «Əziz!» Atan əzizdir, sənin üçün! Dünya dağılsa da, uşağın adını «Məmməd» qoyacağam, qurtardı getdi!
 
@@ -972,7 +972,7 @@ Həyətdə rəqs edənlərin başları üstündə saysız-hesabsız van kağız 
 
 Adil kassaya yaxınlaşdı, bir maska alıb gözünə bağladı.
 
-«Poçta» oyununda iştirak etmək üçün verilən «324» rəqəmini ağ. gödəkqol köynəyinin döşünə sancdı. Bir az qəribsəsə də oyna tərəf addımladı; hasarın yanında ağaca söykənib. da-yandı. Adilin üstünə fəvvarədən toz kimi su səpələnirdi. «Əcəb yerdir! Kaş adam elə bütün yayı bu ağaca söykənib dayanaydı, çarhovuz da fəvvarə vuraydı!»
+«Poçta» oyununda iştirak etmək üçün verilən «324» rəqəmini ağ. gödəkqol köynəyinin döşünə sancdı. Bir az qəribsəsə də oyna yanlara tərəf addımladı; hasarın yanında ağaca söykənib. da-yandı. Adilin üstünə fəvvarədən toz kimi su səpələnirdi. «Əcəb yerdir! Kaş adam elə bütün yayı bu ağaca söykənib dayanaydı, çarhovuz da fəvvarə vuraydı!»
 
 Orkestr çalır, cavanlar yorulmaq bilmədən rəqs edir,musiqi və şənlik səsləri bu geniş həyətə sığışmayıb, hündür hasarları aşaraq uzaqlara — Bakının izdihamlı küçələrinə yayılırdı.
 
@@ -1669,7 +1669,7 @@ Rəhman yenə susdu. Sanki soruşmağa heç bir söz tapmırdı.
 
 —Bəli! Getmişdim, yenə gedəcəyəm! Bunu mənə heç kim qadağan eləyə bilməz. Əgər sən buna e’tiraz edirsənsə, de görüm nə üçün?! Burda nə pis iş var? Ata, sənə onu deyim ki, mən Diləfruzla yola gedə bilmərəm.
 
-Kişinin çox yumşaldığını hiss edən Diləfruz, Soyumadığını bildirmək üçün bir daha yerində qurdalanıb çarpayını cırıldatdı.
+Kişinin çox yumşaldığını hiss edən Diləfruz kininin soyumadığını bildirmək üçün bir daha yerində qurdalanıb çarpayını cırıldatdı.
 
 —Yaxşı eləmirsən, oğul, o səni əvvəllər doğma anan kimi əzizləyirdi. Bilmirəm sizə nə oldu?
 
@@ -2336,7 +2336,7 @@ Saleh müəllim otaqda bir qədər əsəbi halda gəzişdikdən sonra gəlib onu
 
 Adil şadlığından qalxıb uşaq kimi müəllimin boynuna sarıldı, onun geniş alnından öpdü. Ancaq Ceyranı xatırlayanda qolları boşalıb yanına düşdü.
 
-Səhər günəşinin şüaları pəncərənin pərdələri arasından çarpayının üstünə düşəndə Ceyran gözlərini açdı. Divardan asılmış aynanın qıraqları işığı özündə əks etdirərək min rəngə çalırdı. Otağın havasında bir reyhan ətri duyulurdu.
+Səhər günəşinin şüaları pəncərənin pərdələri arasından çarpayının üstünə düşəndə Ceyran gözlərini açdı. Divardan asılmış aynanın qıraqları işığı özündə əks etdirərək min rəngə çalırdı. Otağın havasında xoş bir reyhan ətri duyulurdu.
 
 Yumşaq yorğan-döşəkdə arxası üstə uzanmış Ceyran bir müddət yerində xumarlandı. Qız, yuxudan doymuş olsa da, qalxmaq istəmirdi. Dünənki görüşlərini xatırladıqca, ürəyində gəh Adillə, gəh da rəfiqəsi Xalidə ilə danışırdı.
 
@@ -2575,7 +2575,7 @@ Boris də Adil kimi hündür. enlikürəkli, dolubədənli bir oğlan idi. Onun 
 
 —Məncə Boryaya ürək-dirək vermək nahaqdır, uşaq-zad deyil ki, — deyə başqa bir tələbə söhbətə qarışardı. —Özü mənə danışıb ki, anadangəlmə keçəldir.
 
-Boris inciməzdi. O, Adillə yaşıd idi. Ancaq dərin söhbətlərini, mübahisə etdiyi vaxtlarda isbat üçün gətirdiyi dəlilləri və bə'zən yoldaşlarına verdiyi ağıllı məsləhətləri eşidəndə adama elə gəlirdi ki, o, üzdən cavan görünsə də dünyagörmüş ahıldır. Boris elmi mübahisəni çox sevər və əksər hallarda qalib çıxardı. O, təkcə hüquqşünaslıq fakültəsinin tələbələrilə deyil, ədəbiyyat, tarix, hətta fizika-riyaziyyat sahəsində oxuyanlarla da mübahisəyə girişərdi. Yeri gələndə Şekspirin, Puşkinin, Çexovun əsərlərinə təhlil verər, Napoleon, Kutuzov kimi sərkərdələrdən söhbət açar, Arximed, Paskal, ton qanunlarından danışardı. Borisin dediklərinin çoxu kitablarda olmasa da, onun sözlərinə heç kim şübhə etməzdi.
+Boris inciməzdi. O, Adillə yaşıd idi. Ancaq dərin söhbətlərini, mübahisə etdiyi vaxtlarda isbat üçün gətirdiyi dəlilləri və bə'zən yoldaşlarına verdiyi ağıllı məsləhətləri eşidəndə adama elə gəlirdi ki, o, üzdən cavan görünsə də dünyagörmüş ahıldır. Boris elmi mübahisəni çox sevər və əksər hallarda qalib çıxardı. O, təkcə hüquqşünaslıq fakültəsinin tələbələrilə deyil, ədəbiyyat, tarix, hətta fizika-riyaziyyat sahəsində oxuyanlarla da mübahisəyə girişərdi. Yeri gələndə Şekspirin, Puşkinin, Çexovun əsərlərinə təhlil verər, Napoleon, Kutuzov kimi sərkərdələrdən söhbət açar, Arximed, Paskal, Nyuton qanunlarından danışardı. Borisin dediklərinin çoxu kitablarda olmasa da, onun sözlərinə heç kim şübhə etməzdi.
 
 «Boris bizim universitetin canlı ensiklopediyasıdır!» İlk tanışlıqdan sonra Adil ona belə ad vermişdi. Lakin yoldaşları Adildən qabaq onun adını «professor Boris Vasilyeviç» qoymuşdular.
 
@@ -3942,7 +3942,7 @@ Rəhman nahaq yerə qaraqışqırıq salıb sərnişinlərin yanında pərt oldu
 
 Aradan bir saat keçmişdi. Rəhman nə fikirləşdisə, həmin sərnişinin yanına getdi.
 
-—Bacoğlu, zəhmət olmasa, bir dəqiqə bura gəl! —deyə yavaşcadan onu səslədi. Yerini təzəcə rahlayıb uzanmış oqlan, acıqlı bələdçiyə baxdı, sonra qalxıb dayına-dayına onun dalınca addımladı.
+—Bacoğlu, zəhmət olmasa, bir dəqiqə bura gəl! —deyə yavaşcadan onu səslədi. Yerini təzəcə rahlayıb uzanmış oqlan, acıqlı-acıqlı bələdçiyə baxdı, sonra qalxıb dayına-dayına onun dalınca addımladı.
 
 —Heç bu yana, bacoğlu, —deyə içəri gircək Rəhman ona kupesinin yuxarı başında, döşək üstündə yer göstərdi. Sərnişin keçib oturdu. Rəhman da onunla üzbəüz əyləşib dirsəyini balaca mizə söykədi.
 
@@ -5952,7 +5952,7 @@ Rəhman stulu təpiklə vurub aşırdı. Üzünü Adilə tutub, çənəsini qaba
 
 —Bəli, ata, —Adil qəti bir səslə qışqırdı, —mən bir müstəntiq kimi ilk mühakiməmə öz evimizdən/ başlayacağam!
 
-Adil qan sızan barmaqlarının arasından atasına baxdı. Bu an o, qəriba hisslər keçirdi. İstər-istəməz atasının keçmiş günlərini, anasını xatırladı. Adil o vaxt Rəhmanı da Nərgiz qədər sevərdi. Urəyində ona qarşı nifrət hissi ilə birgə məhəbbət də artdı. Sanki o, atasını bu gün sonuncu dəfə görürdü. Yarasının sançmasına baxmayaraq. Adil atasının halına yanırdı. O öz-özünü məhv etmişdi! Bu yol keç-tez Rəhmanı nəhayətsiz bir uçuruma yuvarlayacaqdı. Adil atasını bu qorxulu yoldan geri qaytarmaq istəmişdi. Ancaq gecikmişdi...
+Adil qan sızan barmaqlarının arasından atasına baxdı. Bu an o çox qəribə hisslər keçirdi. İstər-istəməz atasının keçmiş günlərini, anasını xatırladı. Adil o vaxt Rəhmanı da Nərgiz qədər sevərdi. Urəyində ona qarşı nifrət hissi ilə birgə məhəbbət də artdı. Sanki o, atasını bu gün sonuncu dəfə görürdü. Yarasının sançmasına baxmayaraq. Adil atasının halına yanırdı. O öz-özünü məhv etmişdi! Bu yol keç-tez Rəhmanı nəhayətsiz bir uçuruma yuvarlayacaqdı. Adil atasını bu qorxulu yoldan geri qaytarmaq istəmişdi. Ancaq gecikmişdi...
 
 Deyəsən, Rəhman tutduğu işə peşman olmuşdu. Qan Adilin alnından sızdıqca kişi özünə yer tapa bilmirdi, gələcək təhlükəsindən çox oğlunun indiki vəziyyətinə acıyırdı. Əgər o, keçmişi, Diləfruza qədərki təmtəraqsız, sakit həyatını keri qaytara bilsəydi, bu vaxta kimi bütün qazandıqlarının hamısını verərdi. Rəhman hər şeyi ancaq indi-indi başa düşürdü...
 

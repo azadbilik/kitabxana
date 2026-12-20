@@ -165,7 +165,7 @@ Rəhman yenə susdu. Sanki soruşmağa heç bir söz tapmırdı.
 
 —Bəli! Getmişdim, yenə gedəcəyəm! Bunu mənə heç kim qadağan eləyə bilməz. Əgər sən buna e’tiraz edirsənsə, de görüm nə üçün?! Burda nə pis iş var? Ata, sənə onu deyim ki, mən Diləfruzla yola gedə bilmərəm.
 
-Kişinin çox yumşaldığını hiss edən Diləfruz, Soyumadığını bildirmək üçün bir daha yerində qurdalanıb çarpayını cırıldatdı.
+Kişinin çox yumşaldığını hiss edən Diləfruz kininin soyumadığını bildirmək üçün bir daha yerində qurdalanıb çarpayını cırıldatdı.
 
 —Yaxşı eləmirsən, oğul, o səni əvvəllər doğma anan kimi əzizləyirdi. Bilmirəm sizə nə oldu?
 

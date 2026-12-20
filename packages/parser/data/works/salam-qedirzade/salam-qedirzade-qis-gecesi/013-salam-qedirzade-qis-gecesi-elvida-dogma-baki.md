@@ -111,7 +111,7 @@ Saleh müəllim otaqda bir qədər əsəbi halda gəzişdikdən sonra gəlib onu
 
 Adil şadlığından qalxıb uşaq kimi müəllimin boynuna sarıldı, onun geniş alnından öpdü. Ancaq Ceyranı xatırlayanda qolları boşalıb yanına düşdü.
 
-Səhər günəşinin şüaları pəncərənin pərdələri arasından çarpayının üstünə düşəndə Ceyran gözlərini açdı. Divardan asılmış aynanın qıraqları işığı özündə əks etdirərək min rəngə çalırdı. Otağın havasında bir reyhan ətri duyulurdu.
+Səhər günəşinin şüaları pəncərənin pərdələri arasından çarpayının üstünə düşəndə Ceyran gözlərini açdı. Divardan asılmış aynanın qıraqları işığı özündə əks etdirərək min rəngə çalırdı. Otağın havasında xoş bir reyhan ətri duyulurdu.
 
 Yumşaq yorğan-döşəkdə arxası üstə uzanmış Ceyran bir müddət yerində xumarlandı. Qız, yuxudan doymuş olsa da, qalxmaq istəmirdi. Dünənki görüşlərini xatırladıqca, ürəyində gəh Adillə, gəh da rəfiqəsi Xalidə ilə danışırdı.
 

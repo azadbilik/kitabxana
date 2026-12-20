@@ -467,7 +467,7 @@ KİŞİ GERİ ÇƏKİLİR. Tül pərdə *(və ya tüstü)* arxasında ağ xalatl
 
 **Samit** — Sən indi tamamilə sap-sağlamsan, Aysu...
 
-**Aysu** — Siz məni ölümün pəncəsindən xilas etdiyiniz. Bu xəstəlikdən salamat ötüşəcəyimə qalmamışdı.
+**Aysu** — Siz məni ölümün pəncəsindən xilas etdiyiniz. Bu xəstəlikdən salamat ötüşəcəyimə inamım qalmamışdı.
 
 **Samit** — Amma indi inana bilərsən... Həm özünə, həm də mənə... Ta hər şey ötüb keçib. Sənin xoşbəxtliyin irəlidədir.
 

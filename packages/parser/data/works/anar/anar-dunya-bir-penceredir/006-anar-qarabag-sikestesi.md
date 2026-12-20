@@ -132,7 +132,7 @@ Bir Nəsib bəy vardı, ədalətli adam idi, bele ədadillik eləyanlara deyərd
 
 Şahverən kişi danışır, nec nəyi artırmadan, heç nəyi əskiltmədən, düzü-düz, əyrini əyri. Ona görə də bu qoca şahidin sözləri bəsit qaliblərdən qat-qat inandırıcı, e’tibarlıdır. Mən insan ovlayıb, çapalamasından həzz alan «ədadil»
 
-bəyin vəhşiliyinə də inanıram, qurunun oduna yaşın yanmasına da... Siyasi çevriliş qum saatı kimdir. Vaxt yetişəndə saat çevrilir yuxarıya, yuxarı aşağıya çönür. Heç bir əzazillik nəticəsiz, qisassız, hayıfsız qalmır. İnsafsızlıq, ədalətsizlik, harınlıq edən bütöv bir zümrə, sinif, dəyişmə, devriliş vaxtı gələndə, saat çevriləndə — öz 3cəzasına çatır. Bu özəzillər, zülmkarlar arasında tək-tük rəhmdili varmışsa o da öz təbəqəsinin, öz silkinni ümumi günahına batıb, ümumi cinayətlərində müqəssirdir. Dəyişmiş qum saatdan isə vaxt hey axır, axır, dolanacan, son qum dənəsi düşənəcən...
+bəyin vəhşiliyinə də inanıram, qurunun oduna yaşın yanmasına da... Siyasi çevriliş qum saatı kimdir. Vaxt yetişəndə saat çevrilir —aşağı yuxarıya, yuxarı aşağıya çönür. Heç bir əzazillik nəticəsiz, qisassız, hayıfsız qalmır. İnsafsızlıq, ədalətsizlik, harınlıq edən bütöv bir zümrə, sinif, dəyişmə, devriliş vaxtı gələndə, saat çevriləndə — öz 3cəzasına çatır. Bu özəzillər, zülmkarlar arasında tək-tük rəhmdili varmışsa o da öz təbəqəsinin, öz silkinni ümumi günahına batıb, ümumi cinayətlərində müqəssirdir. Dəyişmiş qum saatdan isə vaxt hey axır, axır, dolanacan, son qum dənəsi düşənəcən...
 
 Xındıristan kəndi əlbəttə ən çox Qasım bəy Zakirin adıyla bağlıdır. Kəndi Zakirə Natəvanın atası Mehdiqulu xan bağışlayıb. Zakirin evində hazırda xəstəxana yerləşdirilmişdir. Mən gördüyüm vaxt — 1983-cü ilin yayında bu bipabinanın vəziyyəti olduqca acınacaqlı idi. İki mərtəbəli kərpic evin qoz ağacından düzəldilmiş bəzəkli qədimi qapıları bərbad hala düşmüşdü, evin döşəməsi didik-didikdi, ümumiyyətlə, binanın hər bir tərəfi baxımsızlıq ucbatından sökülü» tökülürdü, çürüyüb sovrulurdu. Bu evdə Zakirin yaşadıĞINI GÖSTƏRƏN heç BİR LƏVHƏ-FİLAN DA YOX İDİ. YERLİ RƏSSAM BİZƏ DEDİ Kİ, BELƏ BİR LƏVHƏ ÇƏKİB VURMUŞDUM, İTİRİBLƏR...
 
@@ -364,7 +364,7 @@ Bu alaçıq Məmmədəlininkindən bir az fərqlidir. Ulas (Vələs) ağacından
 
 Məmmədəliylə tez və asan ünsiyyət tapmaq olur. Adilin başı qarışıqdır, qonaq qəbul etməkçün tədarük görür, odur ki, onunla çox söhbət edə bilmədik.
 
-Ayğır bulağının göz yaşı kimi dupduru suyundan içib Ədilin alaçığına qayıdırıq. Uşaqlar alaçığın yan-yörəsindən zira yığıb kababa qatırlar. Bir az xaşxaş dadan bu xırdaca bitkini çörəyə də vururlar. Çomaqlı, iri motal-papaqlı, nurani bir qoca da gəlib, — Gülməmməd dayı. Bu dağların ağsaqqalıdır o.
+Ayğır bulağının göz yaşı kimi dupduru suyundan içib geri— Ədilin alaçığına qayıdırıq. Uşaqlar alaçığın yan-yörəsindən zira yığıb kababa qatırlar. Bir az xaşxaş dadan bu xırdaca bitkini çörəyə də vururlar. Çomaqlı, iri motal-papaqlı, nurani bir qoca da gəlib, — Gülməmməd dayı. Bu dağların ağsaqqalıdır o.
 
 Alaçığın içinə giririk. Adilin süfrəsinin başına yığışırıq. Yurd yiyələri təbii qonaqpərvərliklə bizə xoş sözlər deyirlər. Mən də cavab sözü deyəndə, Məmmədəli: — yox, siz başqa, biz başqa — deyir. — Siz xalq üçün işləyirsiniz.
 

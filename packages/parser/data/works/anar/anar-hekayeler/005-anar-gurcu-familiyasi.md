@@ -352,7 +352,7 @@ O məni əsəbiləşdirməyə başlayırdı.
 
 — Yaxşı, — dedim, — çox gözəl!, bəs onda niyə əlivə fürsət düşən kimi bu əziz-xələf evi tərk etdin? — Bunu deməyimə peşman oldum. Gərək deməyəydim.
 
-O cavab vermədi. Bir neçə aydım atdı. Keçmiş evləri səmtə. Dayandı. Evləri bax bu yerdə idi. Otağı da bax burda. Pəncərəsiz otağı. Çarpayısının yanına anası köhnə xalça vurmuşdu — evdə olan ən qiymətli şey bu xalça idi. Xalça divarın rütubətindən qoruyurdu. Əsmər mənə sarı döndü.
+O cavab vermədi. Bir neçə aydım atdı. Keçmiş evləri səmtə. Dayandı. Evləri bax bu yerdə idi. Otağı da bax burda. Pəncərəsiz otağı. Çarpayısının yanına anası köhnə xalça vurmuşdu — evdə olan ən qiymətli şey bu xalça idi. Xalça Əsməri divarın rütubətindən qoruyurdu. Əsmər mənə sarı döndü.
 
 — Gedək, — dedi.
 
@@ -454,7 +454,7 @@ oxuya müdhiş maşınını bu yazıq, biçarə, sanki qorxusundan büzüşüb q
 
 — Bilirsən gəl nəyin sağlığına içək? Bax, sən Moskvadan uçub gəlmisən. Camalla dünyanın yarısını gəzmisiz. Amma ən yaxşı səyahət bilirsən hansıdır? Bilmirsən... Ən yaxşı Bət araq şüşəsinin boğazından dibinə səyahət etməkdir. Gəl bax bu səyahətin sağlığına içək.
 
-Bu mənim ən'ənəvi tostumdur. Kiminsə başını tovlamaq istəyəndə bu tostu deyirəm. Bəs Əsmərə niyə bunu dedim? Ancaq daha özümü saxlaya bilmirdim. Danışır, danışır, danışırdım. Deyirdim ki, heç vaxt bir adam başqasını başa düşə bilməyəcək. Deyirdim ki, allah yoxdur, amma mən bir dəfə onu eşitdim. Açarların zəngindən eşitdim. Bu açarlarla o insanları təklik kameralarında bağlayıb, indi də gəzir özüyçün, açarlarını cingildədir. Amma bu təklik kameralarında insanlar hamısı eyni şeyləri görür — ulduzları, ayı, buludları, çarmıxa çəkilmiş səmanın bir tikəsini, bir udumunu, yağışı — bizim ümumi ərazimizi. Hər adamın həqiqəti onun içində bağlıdır. Seyf kimi, şkaf kimi. Bu seyfi, bu şkafı başqası aça bilmir, çünki birinin açarı başqasına düşmür. Hər adam öləndə torpağa onun açarlarını da basdırırlar. Biz öləndə də torpağa bizi — Heç bir vaxt açılmamış şkafları basdıracaqlar.
+Bu mənim ən'ənəvi tostumdur. Kiminsə başını tovlamaq istəyəndə bu tostu deyirəm. Bəs Əsmərə niyə bunu dedim? Ancaq daha özümü saxlaya bilmirdim. Danışır, danışır, danışırdım. Deyirdim ki, heç vaxt bir adam başqasını başa düşə bilməyəcək. Deyirdim ki, allah yoxdur, amma mən bir dəfə onu eşitdim. Açarların zəngindən eşitdim. Bu açarlarla o bizi — insanları təklik kameralarında bağlayıb, indi də gəzir özüyçün, açarlarını cingildədir. Amma bu təklik kameralarında insanlar hamısı eyni şeyləri görür — ulduzları, ayı, buludları, çarmıxa çəkilmiş səmanın bir tikəsini, bir udumunu, yağışı — bizim ümumi ərazimizi. Hər adamın həqiqəti onun içində bağlıdır. Seyf kimi, şkaf kimi. Bu seyfi, bu şkafı başqası aça bilmir, çünki birinin açarı başqasına düşmür. Hər adam öləndə torpağa onun açarlarını da basdırırlar. Biz öləndə də torpağa bizi — Heç bir vaxt açılmamış şkafları basdıracaqlar.
 
 Aman allah, mən nə qədər boş-boş danışırdım. Dəm olsam da, birdən hiss elədim ki, o, mənə qulaq asmır və harasa baxır. — Hara baxırsan? — deyə mən kəskin soruşdum.
 

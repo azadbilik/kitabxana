@@ -67,7 +67,7 @@ Qaçdı əmisigilə.
 
 — Mül-mülkü nazad, mül-mülkü, — deyə bir ağız oxudu, sonra soruşdu: — Hə, indi bildim?
 
-Əvəz bilmədi.
+Əvəz yenə bilmədi.
 
 Əhməd:
 
@@ -105,7 +105,7 @@ Katibə:
 
 Katibə:
 
-— Mojet dedi.
+— Mojet bıt, dedi.
 
 — Nə?
 

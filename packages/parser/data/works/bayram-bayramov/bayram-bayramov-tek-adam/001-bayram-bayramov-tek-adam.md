@@ -75,7 +75,7 @@ Eyib içdikdən sonra Dadaş Sünbülə tapşırıq verməyə başladı:
 
 «Çıxacağıq» sözü Sünbülün ürəyindən oldu. Bir neçə gün idi ki, Sünbül ərindən onu müalicəyə aparmasını xahiş edirdi. Lakin Dadaş qaşqabağını töküb: «Keçi can hayındadır, qəssab piy axtarır, deyirdi.— İki aydır işsiz-gücsüz qalmışam, heç onun dərdini çəkmir, təzədən uşaq eşqinə düşüb».
 
-«Yəqin daha ona da tə’sir edir, necə olsa insandır, ürəyi deyə düşünən Sünbül sevinərək soruşdu:
+«Yəqin daha ona da tə’sir edir, necə olsa insandır, ürəyi var!»— deyə düşünən Sünbül sevinərək soruşdu:
 
 – Bəs niyə qabaqcadan demirdin, hazırlıq görəydik, mən də icazə alaydım, yerimdə adam qoyaydım?
 
@@ -361,7 +361,7 @@ Həkim, mütəxəssis, komissiya sözündən xoşu gəlməyən Dadaş, sir-sifə
 
 Dadaş, Bəhməni pərt eləməmək üçün könülsüz də olsa mə’lumat verdi:
 
-– Bəli, dünən rayon kənd təsərrüfat şö’bəsinin baytar həkimi gəlmişdi, o da baş zootexnik kimi başdan-sovma baxıb getdi, dedi ki, adam göndərin dərman var, rayondan gətirsin.
+– Bəli, dünən rayon kənd təsərrüfat şö’bəsinin baytar həkimi gəlmişdi, o da baş zootexnik kimi başdan-sovma baxıb getdi, dedi ki, adam göndərin dərmanlar var, rayondan gətirsin.
 
 Dadaş, kim olur-olsun, fermaya kənar adamın gəlməsinə razı deyildi. Ona görə həkimin qoyunları muayinə etməsi üçün heç bir şərait yaratmamış və yarımçıq getməsinə səbəb olmuşdu.
 
@@ -597,7 +597,7 @@ Maral deyirdi:
 
 Maral Dadaşın hərəkətlərini açıb söyləmək istəyirdisə də bacarmırdı: «xata çıxar», deyə düşünürdü.
 
-Heydər, Maralın birdən-birə belə toy tələb etməsinin səbəbi haqqında düşünə-düşünə atını sürüb kəndə tərəf yollandı. O, birdən başını qaldırdı, dağın ətəyinə yayılıb şirin-şirin otlayan sürüdən xeyli aralandığını gördü. Başını döndərib sürüyə həsrətlə baxdı. İndi sanki iki yol arasında qalmışdı. «Özü bilər, necə otartdırar, otartdırsın, axırda deyərəm. Belə adamın işinə qarışmaq lazım deyib yola düzəlmək istədisə də bacarmadı. Elə bil yağışdan sonra parıldayan zümrüd çəmən, o tərəfdə dəcəl uşaqlar kimi atılıb-düşən əmlik quzular, səpələnən xına quyruq qoyunlar onu geriyə çəkirdi. «Yox, qayıtmalıyam, sürü onun deyil, kolxozundur, bizimdir. Əgər qoyuna bir zərər toxunsa, arıqlasa, ziyan kolxoza dəyər». O, atın başını çevirib sürüyə tərəf yollandı. Qulamın yanına yetişib salamlaşdı və tez mətləb üstünə gəldi:
+Heydər, Maralın birdən-birə belə toy tələb etməsinin səbəbi haqqında düşünə-düşünə atını sürüb kəndə tərəf yollandı. O, birdən başını qaldırdı, dağın ətəyinə yayılıb şirin-şirin otlayan sürüdən xeyli aralandığını gördü. Başını döndərib sürüyə həsrətlə baxdı. İndi sanki iki yol arasında qalmışdı. «Özü bilər, necə otartdırar, otartdırsın, axırda deyərəm. Belə adamın işinə qarışmaq lazım deyil»,— deyib yola düzəlmək istədisə də bacarmadı. Elə bil yağışdan sonra parıldayan zümrüd çəmən, o tərəfdə dəcəl uşaqlar kimi atılıb-düşən əmlik quzular, səpələnən xına quyruq qoyunlar onu geriyə çəkirdi. «Yox, qayıtmalıyam, sürü onun deyil, kolxozundur, bizimdir. Əgər qoyuna bir zərər toxunsa, arıqlasa, ziyan kolxoza dəyər». O, atın başını çevirib sürüyə tərəf yollandı. Qulamın yanına yetişib salamlaşdı və tez mətləb üstünə gəldi:
 
 – Qulam,—dedi,—sənin də müdirin kimi xatirinə dəyməsin, qoruğu yaxşı otarmırsınız.
 
@@ -711,7 +711,7 @@ Qulamın ürəyi yarpaq kimi əsdi, gözünə qaranlıq çökdü.
 
 ### 4
 
-Qulam sürünü Heydərin göstərişi üzrə qoruğa yayıb, daşlardan yığıb düzəldilmiş yumru qalağın üstündə oturmuşdu. O, Dadaşın iki-üç gün qabaq alıb gətirdiyi ağ tüklü papağı sol dizinə keçirmiş, yaylıma götürdüyü, yenə də Dadaşın almış olduğu saçaqlı yapıncını hava boz olduğu üçün çiyninə salmışdı. O, düşdüyü vəziyətin ağırlığı altında fikrə getmişdi. Satılmış beş erkəyin pulu hesabına alınan saçaqlı yapıncı, onun çiyinlərindən elə bir qurğuşun kimi asılmış, onu çəkib ərin dibinə aparmaq istəyirdi. Ağ, qıvrım tüklü papağı başına qoyanda sanki qazanı götürüb təpəsinə çevirirdi.
+Qulam sürünü Heydərin göstərişi üzrə qoruğa yayıb, daşlardan yığıb düzəldilmiş yumru qalağın üstündə oturmuşdu. O, Dadaşın iki-üç gün qabaq alıb gətirdiyi ağ tüklü papağı sol dizinə keçirmiş, yaylıma götürdüyü, yenə də Dadaşın almış olduğu saçaqlı yapıncını hava boz olduğu üçün çiyninə salmışdı. O, düşdüyü vəziyətin ağırlığı altında fikrə getmişdi. Satılmış beş erkəyin pulu hesabına alınan saçaqlı qara yapıncı, onun çiyinlərindən elə bir qurğuşun kimi asılmış, onu çəkib ərin dibinə aparmaq istəyirdi. Ağ, qıvrım tüklü papağı başına qoyanda sanki qaynar qazanı götürüb təpəsinə çevirirdi.
 
 – Bu nə iş idi mən düşdüm, qəfildən gəlib yoxladılar, onda nə cavab verim? Barı, yerinə də almadı. Axı, mən nə qələt elədim? Bu nə rüsvayçılıq idi?!
 
@@ -869,7 +869,7 @@ Hamı bir-birinin üzünə baxdı. Dəstə başçısı Heydər çiyinlərini ç�
 
 – Xeyr, deyə Kəklik e’tiraz etdi.—Onda gedək, özündən icazə alın, hələ axşama da hazırlıq kormu-şük! Özfəaliyyət dərnəyinin konsertin olacaqdır.
 
-Cavad kişi ağ çadırın qabağında dayanıb qonaqları qarşıladı. O, baş-başa söykədiyi çatmalardan yağlı bir qoyun cəmdəyi asmışdı. Təkcə Cavad deyil, onun bütün ailəsi: arvadı Sənəm, qızı Dürdanə, oğlu Qorxmaz da əyni hörmət və məmnuniyyətlə qonaqları qarşıladılar. İki yaşı hələ tamam olmamış Dilşad da inci dişlərini göstərə-göstərə gülüb, «xoş gəlmişsiniz» əlaməti olaraq tumbul əllərini yellədirdi. Heydərin ürəyi xüsusi bir arzu tez getmək. Marala çatmaq arzusu ilə döyünsə də daha bir söz deyə bilmədi. Cavad kişi cəmdəyi ortadan tən vurub süd kimi ağ, qalaylı təştə qoydu. O, əti xüsusi bir zövq ilə doğramağa başladı. Əvvəlcə xına quyruqdan bir qədər qıymalayıb qazana tökdü, qara ciyərdən, ağ ciyərdən, ürək-böy-rəkdən iri-iri kəsib şartaşat qovrulan quyruğun içinə atdı, maçaları da dilim-dilim ora salmağı unutmadı. Təkə buynuzu kimi ağ, quru ulas odunu gurhagur yanır, qazanı dilə gətirirdi.
+Cavad kişi ağ çadırın qabağında dayanıb qonaqları qarşıladı. O, baş-başa söykədiyi çatmalardan yağlı bir qoyun cəmdəyi asmışdı. Təkcə Cavad deyil, onun bütün ailəsi: arvadı Sənəm, qızı Dürdanə, oğlu Qorxmaz da əyni hörmət və məmnuniyyətlə qonaqları qarşıladılar. İki yaşı hələ tamam olmamış Dilşad da inci dişlərini göstərə-göstərə gülüb, «xoş gəlmişsiniz» əlaməti olaraq tumbul əllərini yellədirdi. Heydərin ürəyi xüsusi bir arzu ilə— tez getmək. Marala çatmaq arzusu ilə döyünsə də daha bir söz deyə bilmədi. Cavad kişi cəmdəyi ortadan tən vurub süd kimi ağ, qalaylı təştə qoydu. O, əti xüsusi bir zövq ilə doğramağa başladı. Əvvəlcə xına quyruqdan bir qədər qıymalayıb qazana tökdü, qara ciyərdən, ağ ciyərdən, ürək-böy-rəkdən iri-iri kəsib şartaşat qovrulan quyruğun içinə atdı, maçaları da dilim-dilim ora salmağı unutmadı. Təkə buynuzu kimi ağ, quru ulas odunu gurhagur yanır, qazanı dilə gətirirdi.
 
 – Əlüstü bir şalampır olsun,—deyə Cavad bığının altından gülümsünürdü. O, qabırğaları qoz kötü-yunun üstündə səliqə ilə çin-çin kəsib kabablıq hazırlayır, Sənəm də şişlərə çəkirdi. Ətin qalanı isə Çoban bozartması olacaqdı.
 
@@ -1081,7 +1081,7 @@ Dadaş nə edəcəyini bilmir, hirsini boğmaq üçün dişlərini qıcayır, do
 
 – Axı bu sorğu-sualın nə mə'nası var, ay Sünbül?
 
-– Deyirəm, birdən tamahıdır da. Fermanın qoyunundan...—Sünbülün sözlərinin axırı nədən ibarət olacağını anlayan Dadaş, onun sözünü ağzında qoydu, ciddi bir vəziyyət alıb xoruzlanmağa başladı:
+– Deyirəm, birdən insan tamahıdır da. Fermanın qoyunundan...—Sünbülün sözlərinin axırı nədən ibarət olacağını anlayan Dadaş, onun sözünü ağzında qoydu, ciddi bir vəziyyət alıb xoruzlanmağa başladı:
 
 – Bir də belə sözləri səndən eşitsəm ayrı cür rəftar eləyəcəyəm. Arvadsan həddini bil, başa düşdünmü? Mən,—deyə Dadaş əlini döşünə deyə-deyə davam edirdi.—Mən bu altı ayda üç dəfə yoxlamadan çıxmışam.
 
@@ -1109,7 +1109,7 @@ Söz Heydərin üstünə gələndə Dadaş çox bərk tutu!-du. Ağır yük alt�
 
 «Onu nə ilə, neçə aradan çıxarasan, axı hansı Nənəni qoyasan?». O, yedəyində çəkdiyi kəhərin cilovunu qoluna keçirib əllərini düyünlədi, dişlərini qıcadı; fikrində sanki Heydərin üstünə atılmaq, onu parçalamaq və bu yolla ən güclü düşmənini aradan çıxarmaq istəyirdi ki, birdən ayağı yolun kənarında olan xəndəyə düşdü, üzü üstə yerə gəldi. Kəhər ürküb fınxırdı və qüvvətlə geriyə dartındı. Cilovu qoluna dolamış olan Dadaşı kəsəkli-daşlı yolla sürüməyə başladı. Dadaş nə qədər çalışdısa da dura bilmədi, ürkə-ürkə qaçan atın arxasınca vəl tayı kimi süründü.
 
-Kursdan qayıdandan sonra tez-tez Maralın yanına gələn Heydər, indi də orada sevgilisilə görüşü» geri dönürdü. O, «sarı aşacaq» deyilən bələndən aşıb kəndə doğru gəlirdi. Onun qulağına xırıltılı bir səs və at ayağının tappıltısı gəldi. Cəld atılıb bələndən aşdı, Dadaşı sürüyə-sürüyə ona tərəf qaçan ürgəni görüb qabaqladı. Şahə qalxan, gözləri çanağından çıxmaq istəyən ürkmüş atı fışqırıqla-yib dayandırdı. O, Dadaşın dolaşığını açdı. Onun üst-başında salamat yer qalmamışdı. Sarı meşin pencək, kabardin paltar, xrom çəkmə cırıq-cırıq olmuşdu. Üz-gözü sivrilib yaralanmış, ağız-burnu qanla dolmuşdu. Əllərinin içi, dizinin qapaqları dəridən çıxmışdı. Kəhərin onun alnına vurduğu təpiyin yerindən qan fəvvarə vurub gözlərinə dolurdu. Heydər onun başını dizinin üstünə alıb cəld soruşdu:
+Kursdan qayıdandan sonra tez-tez fermaya— Maralın yanına gələn Heydər, indi də orada sevgilisilə görüşü» geri dönürdü. O, «sarı aşacaq» deyilən bələndən aşıb kəndə doğru gəlirdi. Onun qulağına xırıltılı bir səs və at ayağının tappıltısı gəldi. Cəld atılıb bələndən aşdı, Dadaşı sürüyə-sürüyə ona tərəf qaçan ürgəni görüb qabaqladı. Şahə qalxan, gözləri çanağından çıxmaq istəyən ürkmüş atı fışqırıqla-yib dayandırdı. O, Dadaşın dolaşığını açdı. Onun üst-başında salamat yer qalmamışdı. Sarı meşin pencək, kabardin paltar, xrom çəkmə cırıq-cırıq olmuşdu. Üz-gözü sivrilib yaralanmış, ağız-burnu qanla dolmuşdu. Əllərinin içi, dizinin qapaqları dəridən çıxmışdı. Kəhərin onun alnına vurduğu təpiyin yerindən qan fəvvarə vurub gözlərinə dolurdu. Heydər onun başını dizinin üstünə alıb cəld soruşdu:
 
 – 9, bu nə işdir, Dadaş, sənə nə olub?
 
@@ -1121,7 +1121,7 @@ Heydər mat-məəttəl qalmışdı. «Bu nə sözdür, mən buna nə elədim? Bu
 
 – Kişiyə nə gəlib belə. Onu bu hələ kim saldı? Heydər özünü elə itirmişdi ki, nə edəcəyini bilmirdi. Dadaşın başından axan qan süzülərək, nəm torpaqlı yola tökülüb laxtalanırdı. Dadaş başı əzilmiş gürzə kimi qıvrılıb açılırdı. O, yenə də dili tutar-tutmaz:
 
-– Məni Heydər öldürdü yana-yana ufuldadı və susdu. Qulam da məəttəl qaldı. O, gəh qana batmış Dadaşa, gəh özünü itirib saralmış Heydərə, gah da ov kimi kənarda dayanıb qulaqlarını şəkləyən ürkək kəhərə baxa-baxa qalmışdı.
+– Məni Heydər öldürdü !—deyib yana-yana ufuldadı və susdu. Qulam da məəttəl qaldı. O, gəh qana batmış Dadaşa, gəh özünü itirib saralmış Heydərə, gah da ov kimi kənarda dayanıb qulaqlarını şəkləyən ürkək kəhərə baxa-baxa qalmışdı.
 
 Böhtan qarşısında özünü itirən Heydər, ancaq öz ürəyilə danışırdı: «Yaxşılıq elə, evinə salamat getmə. Bax, budur ha!».
 
@@ -1281,7 +1281,7 @@ Bəhmən mahir bir müstəntiq kimi öz soyuqqanlılığını saxlayıb:
 
 – Elə iyirmi yeddicə baş erkək satılıb?
 
-– İyirmi yeddi baş. Bir də...—deyə çoban aramla danışırdı də yaylaqda doğulmuş iyirmi dörd quzuya doğum aktı yazmadı, vəssalam.
+– İyirmi yeddi baş. Bir də...—deyə çoban aramla danışırdı .—Bir də yaylaqda doğulmuş iyirmi dörd quzuya doğum aktı yazmadı, vəssalam.
 
 – Elə buçuğaz?—deyə çox yüngül bir şeymiş kimi Bəhmən guya əhəmiyyət vermədən soruşdu:—Bəs quzular neçə oldu?
 
@@ -1499,7 +1499,7 @@ Dadaşın rəngi bir necə dəfə tutulub açıldıqdan sonra, suallara cavab ve
 
 Bu zaman başqa məsələlərdən o qədər də xəbəri olmayan qoca çoban Əmralı kişi irəli əriyib üzünü komissiya üzvlərinə tutdu, ağ tükləri mor gözlərinin üstunə tökülmüş qaşlarını çataraq, şiş ot tayasına bənzəyən qara saçaqlı papağını əlinin arxası ilə geriyə itələyib gur səslə dilləndi:
 
-– Ərkək satılıb, satılmayıb, o barədə bir söz deyə bilmərəm. zünuz bilən yaxşıdır. Ancaq ki, yoldaş Heydər, canavar əyən qoyuңlar barəsində,—o hər cümləni dedikcə nəfəsini dərir, dilini irəliyə verib, qabaq dişlərinin dibinə söykəyir, sürtünərək keçən hava bir fışıltı əmələ gətirirdi. Sanki sulu xörək içirdi də ildırım vuran ərkəc barəsində nahaq danışır...
+– Ərkək satılıb, satılmayıb, o barədə bir söz deyə bilmərəm. zünuz bilən yaxşıdır. Ancaq ki, yoldaş Heydər, canavar əyən qoyuңlar barəsində,—o hər cümləni dedikcə nəfəsini dərir, dilini irəliyə verib, qabaq dişlərinin dibinə söykəyir, sürtünərək keçən hava bir fışıltı əmələ gətirirdi. Sanki sulu xörək içirdi .—Bir də ildırım vuran ərkəc barəsində nahaq danışır...
 
 Dadaş, Əmralı kişidən belə cavab gözləmirdi. Çünki bir necə dəfə o da eyham vurub demişdi: «Ay uşaq, bu dağ günündə ərkəklər kökəlib yekəlmək əvəzinə lap toqluya dönüblər. Bu nə sirridir, başım çıxmır?». İndi isə Heydərin üzünə dururdu. Buna görə də Dadaşın qırışığı və qurumuş boğazı açıldı, gülümsünüb yaltaq bir görkəm aldı:
 
@@ -1523,7 +1523,7 @@ Bəs heyvanların tələf olması barədə nə deyirsiniz? Dadaş udqundu:
 
 – Xəbərim yoxdur, mənə heç bir söz deməyiblər. Müstəntiq kənarda dayanan Qulamı yaxına çağırıb:
 
-– Çovğun zamanı neçə heyvan tələf deyə soruşdu.
+– Çovğun zamanı neçə heyvan tələf olub?— deyə soruşdu.
 
 Qulam solmuş gözlərini Dadaşa zillədi. Sanki bu baxışlar Dadaşdan nicat istəyirdi.
 

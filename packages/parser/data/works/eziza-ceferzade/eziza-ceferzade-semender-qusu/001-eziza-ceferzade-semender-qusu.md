@@ -125,7 +125,7 @@ Axşamlar dalanın diqqət mərkəzi Seyfi əmi olurdu. Seyfi əmi ortayaşlı, 
 
 — Seyfi əmi, vallah, nağıl qurtaran kimi küçəni özüm süpürəcəm. Bax, süpürkəmi də indidən gətirib yanıma qoymuşam. Güldülər.
 
-— Ehtiyatlı gəlmisən. Amma gənə də küçəni zibilləməyin. Gecə yuxu gözünüzdən töküləndə necə var elə də qoyub əkilirsiz. Sonra da külək ora-bura, aləmi bulayır.
+— Ehtiyatlı gəlmisən. Amma gənə də küçəni zibilləməyin. Gecə yuxu gözünüzdən töküləndə necə var elə də qoyub əkilirsiz. Sonra da külək ora-bura vurur, aləmi bulayır.
 
 Bir stəkan içilir, ordan-burdan «son xəbərlər», «ticarət xəbərləri», «ara söhbətləri» başlanır.
 
@@ -262,9 +262,9 @@ Dünyanın ən mehriban qadınlarından biri Gülsüm xala!
 
 Küçədə dələduzlar söyməsin deyə, sərxoş olub dalanımızın ağzına düşmüş adamları sürütdürüb həyətə gətirdən, sonra da başına yaş dəsmal qoyan, ayıldanda bir stəkan çay və bir xəzinəyə dəyən nəsihətlərlə yola salan mehriban Gülsüm xala!..
 
-Müharibə başlanan günlərdə aylarla samovarı soyumadı. Dalanımızın qənşərindəki Qarnizon hamamına gələn əsgərlərə çay payladı. Təzəbəylikdən əsgərliyə yollananların bəylik paltarına yiyəlik elədi. Bunlar sonra oldu. Niyə tələsək?..
+Müharibə başlanan günlərdə aylarla samovarı soyumadı. Dalanımızın qənşərindəki Qarnizon hamamına gələn əsgərlərə çay payladı. Təzəbəylikdən əsgərliyə — döyüşə yollananların bəylik paltarına yiyəlik elədi. Bunlar sonra oldu. Niyə tələsək?..
 
-Bu gün isə dediyimiz kimi Seyfi əmi nağıl yox, «öz başına gələn» bir hadisə danışacaqdı. Dinləyicilərə nə var idi ki. Onlar Seyfi əminin bütün danışdıqlarına elə beləcə, ağzı ayrılı oturub qulaq asmağa hazır idilər... Lap sabahacan...
+Bu gün isə irəlidə dediyimiz kimi Seyfi əmi nağıl yox, «öz başına gələn» bir hadisə danışacaqdı. Dinləyicilərə nə var idi ki. Onlar Seyfi əminin bütün danışdıqlarına elə beləcə, ağzı ayrılı oturub qulaq asmağa hazır idilər... Lap sabahacan...
 
 Seyfi əmi sözə başladı:
 

@@ -1140,7 +1140,7 @@ Qız qaşi edib gülür. İşıq azalır... Sonra artır.
 
 **Qadın** — Dostlaşıb?.. Əksinə, İbil mənə dedi ki, o kiçi burada rədd eləyin, getsin.
 
-**Qız** — Axı, kimdir İbil?.. O, nə vaxtdan bu evdə ağalıq etmək fikrinə düşüb?.. Vallah, atama deyərəm, onu iti qovan kimi işdən.
+**Qız** — Axı, kimdir İbil?.. O, nə vaxtdan bu evdə ağalıq etmək fikrinə düşüb?.. Vallah, atama deyərəm, onu iti qovan kimi qovar işdən.
 
 **Qadın** — Kiçləmə!.. Atan onun xətrini çox istəyir.
 
@@ -1879,7 +1879,7 @@ Mələklər baxır göylərdən -
 
 ### I hissə
 
-Proloq hesab edilə biləcək başlanğıc bir növ klipə bənzəyir. Bobsleyi xatırladan həmin "klip obrazların həyatından müxtəlif anlar, ayrı-ayrı epizodlar əks olunur. Bu epizodlar bədii filmlərdə bir-birini əvəz edən səssiz kadrları xatırladır. Musiqinin müşayiəti ilə Qadın və Kişi səhnənin önünə çıxır... onlar əl-ələ tutub rəqs edir... bir-birlərinə yaxınlaşır... bir-birlərindən uzaqlaşır... qucaqlaşır, öpüşür, sonra yenə əlbəyaxa olur... Hərəkətləri ilə bir-birlərini ittiham edir, söyür, təhqir edir, danlayır... Hə təzədən barışır, əl-ələ tutur, zarafatlaşır, deyib-gülür... lap sonda bir-birlərinə kamandan ox atır... Hə... atılan ox onların sinəsinə sancılır.
+Proloq hesab edilə biləcək başlanğıc bir növ klipə bənzəyir. Bobsleyi xatırladan həmin "klip ”də obrazların həyatından müxtəlif anlar, ayrı-ayrı epizodlar əks olunur. Bu epizodlar bədii filmlərdə bir-birini əvəz edən səssiz kadrları xatırladır. Musiqinin müşayiəti ilə Qadın və Kişi səhnənin önünə çıxır... onlar əl-ələ tutub rəqs edir... bir-birlərinə yaxınlaşır... bir-birlərindən uzaqlaşır... qucaqlaşır, öpüşür, sonra yenə əlbəyaxa olur... Hərəkətləri ilə bir-birlərini ittiham edir, söyür, təhqir edir, danlayır... Hə təzədən barışır, əl-ələ tutur, zarafatlaşır, deyib-gülür... lap sonda bir-birlərinə kamandan ox atır... Hə... atılan ox onların sinəsinə sancılır.
 
 (Geniş, şınqlı otaq. Divardan şəkillər asılıb. Şəkillərin erotik çalarları aydın nəzərə çarpır. Yaxınlıqdan - qonşu otaqdan səs-küy, gülüş, qəhqəhə eşidilir.
 
@@ -2316,7 +2316,7 @@ Məcməyidə piyalələr, şokolad, viski şüşəsi).
 
 **Qadın** — Ay aman, kömək edin!..
 
-*(Kişi qayıdıb təpiklə örtülü qapını vurub açır. Açıq qapıdan tüstü-dumanı xatırladan buğ dolur. Gözü alacalaşan kişi özünü saunaya təpir. İçəridən səs-küy gəlir. Kişi, deyəsən kiminləsə əlbəyaxa vuruşur. Qadın qapıya yaxınlaşıb içəri boylanır. Kəskin, qatı buğda heç nə seçilmir. Bir azdan Kişi üst-başı suya, sabuna bələnmiş halda görünür. Kimsə içəridən zərbə ilə vurub onu geri təpir. Qapı arxadan kilidlənir. Kişi əlləri ilə üz-gözünü qapayıb qışqırığı nəm də hönkürtüyə bənzəyir)*
+*(Kişi qayıdıb təpiklə örtülü qapını vurub açır. Açıq qapıdan tüstü-dumanı xatırladan buğ dolur. Gözü alacalaşan kişi özünü saunaya təpir. İçəridən səs-küy gəlir. Kişi, deyəsən kiminləsə əlbəyaxa vuruşur. Qadın qapıya yaxınlaşıb içəri boylanır. Kəskin, qatı buğda heç nə seçilmir. Bir azdan Kişi üst-başı suya, sabuna bələnmiş halda görünür. Kimsə içəridən zərbə ilə vurub onu geri təpir. Qapı arxadan kilidlənir. Kişi əlləri ilə üz-gözünü qapayıb qışqırır. Onun qışqırığı nəm də hönkürtüyə bənzəyir)*
 
 **Kişi** — Aman Allah! Yox, yox! İnanmıram mən buna!..
 
@@ -2533,7 +2533,7 @@ Məni çağırıblar... Aç! Aç! *(Qapının dəstəyini dartışdırır)*.
 
 **Qadın səsi** — İfritə! Aç qapını deyirəm!
 
-Bəs o haradadır? Yoxsa qorxusundan gizlənib?..
+Bəs o alçaq haradadır? Yoxsa qorxusundan gizlənib?..
 
 **Qadın** — Xeyir, o alçaq deyil! O, qorxaq da deyil.
 
@@ -7210,7 +7210,7 @@ Vəssalam. Sən demə, özləri də Murğuzun həmyerliləri olub. Murğuz, bəl
 @@ 126
 **Qız** — 
 
-– Mən bir yazımda iş adamı kimi onu tənqid etmişəm. Bunu hamı bilir. Prokuror iddia edir ki, guya mənim onunla köhnə ədavətim olub. Bunlar hamısı çuş i fiksiya... yalan və böhtandır. Mən diktafona Rəsulovun dünən burada həngamə çıxarıb söyüş söydüyünü, adamları təhqir etdiyini lentə almışam. O, hamını söyürdü. Bizi də, hakimiyyəti də, müxalifəti də. Məncə bu çox yuxarı dairələrdə hazırlanmış bir cinayət planıdır. Onun ölümündə həm müxalifətin əli var, həm də iqtidarın.
+– Mən bir yazımda iş adamı kimi onu tənqid etmişəm. Bunu hamı bilir. Prokuror iddia edir ki, guya mənim onunla köhnə ədavətim olub. Bunlar hamısı çuş i fiksiya... yalan və böhtandır. Mən diktafona Ramil Rəsulovun dünən burada həngamə çıxarıb söyüş söydüyünü, adamları təhqir etdiyini lentə almışam. O, hamını söyürdü. Bizi də, hakimiyyəti də, müxalifəti də. Məncə bu çox yuxarı dairələrdə hazırlanmış bir cinayət planıdır. Onun ölümündə həm müxalifətin əli var, həm də iqtidarın.
 
 **Murğuz** — 
 

@@ -279,7 +279,7 @@ Bir qədərdən sonra padşahın hüzuruna saçı ağarmış, beli bükülmüş,
 
 Padşah mehribanlıqla:
 
-— Yaman dəyişmisən — dedi — dünyasında tanımazdım. Yə'- yə'qin çox işləyirsən. Bizim bu andıra qalmış peşəmiz adamı qocaldır — o yorğun-arğın bir ədayla əlavə etdi — mən də bu ili çox işləmişəm. Xeyli yazıb-yaratmışam. «Mənim sözüm» adlı kitab yazmışam. Bir qulaq ver.
+— Yaman dəyişmisən — dedi — dünyasında tanımazdım. Yə'- yə'qin çox işləyirsən. Bizim bu andıra qalmış peşəmiz adamı tez qocaldır — o yorğun-arğın bir ədayla əlavə etdi — mən də bu ili çox işləmişəm. Xeyli yazıb-yaratmışam. «Mənim sözüm» adlı kitab yazmışam. Bir qulaq ver.
 
 Padşah düz beş saat yarım yazdıqlarını oxudu. Şair su» durmuşdu.
 

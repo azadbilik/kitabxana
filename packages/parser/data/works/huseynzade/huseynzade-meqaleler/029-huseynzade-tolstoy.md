@@ -45,7 +45,7 @@ Zaviyeye-təngna ba to mərə laməkan,
 
 Bədiyyeə-laməkan bito mərə təngnə...
 
-Əfəndim, buna da deyəcək varmı?! Zənn edərsəm Tolstoya bundan bəliğ cavab olamaz. Lakin görünüyor ki, müşarileyhin bunlardan xəbəri yoxdur. Ortodoksluq Tolstoya yolunu qaib etdirdi. Tazədən dürüst bir yolu bulaq üçün onun islamiyyətə aşina olması lazımdır. Böyük müfəssirlərimizdən, allamələrimizdən, Fəxri Razilərdən, İmam Qəzalilərdən, Zəməxşərilərdən, Şüyutilərdən xəbəri yoxsa, heç olmazsa, ədəbiyyati-islamiyyəyə vüquf peyda etməli idi.
+Əfəndim, buna da deyəcək varmı?! Zənn edərsəm Tolstoya bundan bəliğ cavab olamaz. Lakin görünüyor ki, müşarileyhin bunlardan xəbəri yoxdur. Ortodoksluq Tolstoya yolunu qaib etdirdi. Tazədən dürüst bir yolu bulaq üçün onun islamiyyətə aşina olması lazım gəliyordu. Böyük müfəssirlərimizdən, allamələrimizdən, Fəxri Razilərdən, İmam Qəzalilərdən, Zəməxşərilərdən, Şüyutilərdən xəbəri yoxsa, heç olmazsa, ədəbiyyati-islamiyyəyə vüquf peyda etməli idi.
 
 Üdəbəyi-həqiqiyyeyi-İslamiyyənin sərfərazları isə Mövlana Cəlaləddin Rumi ilə onun:
 

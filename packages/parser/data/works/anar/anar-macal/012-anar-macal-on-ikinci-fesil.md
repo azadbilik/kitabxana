@@ -95,7 +95,7 @@ Fuad:
 
 — Nə bilim, vallah, yolum düşmür...
 
-— Yaxşı, de görüm oğuldan-uşaqdan var?
+— Yaxşı, de görüm oğuldan-uşaqdan nəyin var?
 
 — İki oğlum var.
 

@@ -11,7 +11,7 @@ order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=49'
 status: DRAFT
 ---
-Mən sizə, mən sizə, yox ey, mə-ən sizə
+Mən sizə, mən sizə, mən sizə, yox ey, mə-ən sizə
 anlada bilsəydim bircə hər şeyi,
 dərdim olardımı heç - siz deyin?!
 Bilirəm yorğunsunuz...ayaq üstə,

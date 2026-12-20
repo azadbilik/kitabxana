@@ -90,7 +90,7 @@ Bu zat dəxi hal və keyfiyyəti Tehranda Seyyid Əli Yəzdi 51 ilə Şeyx Fəzl
 
 Əsnayi-səfərdə Kölgə ilə müsəlləsi təşkil edən zəvat arasındakı mühavirə və müsahibə bu yolda idi:
 
-Hey’əti-müsəlləsə “Leyli və Məcnun” operasındakı trio üsuli-ahəngi ilə həmavaz Əfəndim, məmləkətimizi ziyarətdən məqsədiniz nədir?
+Hey’əti-müsəlləsə “Leyli və Məcnun” operasındakı trio üsuli-ahəngi ilə həmavaz olaraq:— Əfəndim, məmləkətimizi ziyarətdən məqsədiniz nədir?
 
 Kölgə:—Bir-iki aya qədər III Dumadakı at quyruğu mübahisatına iştirakdan mən’ edildim. 55 Bu müddət zərfində böylə bir zövqdən məhrum qalmamaq üçün Tehran “Məclisi-milli”sində bulunmaq istərəm.
 
@@ -124,7 +124,7 @@ Pruşkeviçin “Kölgə”si təlaşa düşərək: —Əzizlərim, bu nə vaxt 
 
 Hey’əti-müsaləsə: —1907-ci sənəsi noyabrın 11-də!
 
-Kölgə bir az təfəkkürdən sonra: —Demək ki, sizin İranda iş-işdəndən çoxdan keçmişdir. Qərib təsadüf! Biz də, həmən eyni zamanda 13 noyabrda vaqei-məşhur məhzər müzakiratında Duma qanuni-əsasinin rus və Avropaca olan ismini zeyldə zikr etməyəcəgine və cismini də fikrin bir guşəsində dəfn eyləyəcəginə qərar verdi. Höku-Нӧкиmətimiz isə daha əvvəl dekabr ayı ortalarında öylə bir ismi intisab ilə Vıborq küstaxlığında bulunmuş olan Duma “əşqiya”sını, “sər- “sərxərdə”ləri Morozov ilə bərabər təhti-mühakiməyə alıb o ismi unutdurmaq üçün cümləsinin üç ay qədər guşeyi-nisyani-mühibdə yatmalarına lüzum gördü. Əhali tərəfindən həriflərin üzərlərinə yağdırılan əzhari-fərəhnisar anları fərti-zindandan xilas edəməz.. Bu qədərlə iktifa edilməyib bir az sonra 22 noyabrda II Dumada qanuni-əsasinin ism və cismindən ziyadə rənginə, ruhuna, dərəceyi-hərarətinə, raratına, şiddəti-nəbəzatına əhəmiyyət verən sosialdemokrat ixtilalçılarının bəyaz qarlarla, qan donduran soyuqlarla həvəslərini təskin üçün məhkəmə tərəfindən Sibiryaya nəfy bir neçə sənə orada qalmalarına hökm olundu. Məzkur mühakimə münasibətilə bir çox şəhərlərdə vüqu’ bulan tə’tillərin rəngi-təhayişi və ötədə-bəridə partladan bombaların atəşi bunların dərdinə dərman olamaz!...
+Kölgə bir az təfəkkürdən sonra: —Demək ki, sizin İranda iş-işdəndən çoxdan keçmişdir. Qərib təsadüf! Biz də, həmən eyni zamanda 13 noyabrda vaqei-məşhur məhzər müzakiratında Duma qanuni-əsasinin rus və Avropaca olan ismini zeyldə zikr etməyəcəgine və cismini də fikrin bir guşəsində dəfn eyləyəcəginə qərar verdi. Höku-Нӧкиmətimiz isə daha əvvəl dekabr ayı ortalarında öylə bir ismi intisab ilə Vıborq küstaxlığında bulunmuş olan Duma “əşqiya”sını, “sər- “sərxərdə”ləri Morozov ilə bərabər təhti-mühakiməyə alıb o ismi unutdurmaq üçün cümləsinin üç ay qədər guşeyi-nisyani-mühibdə yatmalarına lüzum gördü. Əhali tərəfindən həriflərin üzərlərinə yağdırılan əzhari-fərəhnisar anları fərti-zindandan xilas edəməz.. Bu qədərlə iktifa edilməyib bir az sonra 22 noyabrda II Dumada qanuni-əsasinin ism və cismindən ziyadə rənginə, ruhuna, dərəceyi-hərarətinə, raratına, şiddəti-nəbəzatına əhəmiyyət verən sosialdemokrat ixtilalçılarının bəyaz qarlarla, qan donduran soyuqlarla həvəslərini təskin üçün məhkəmə tərəfindən Sibiryaya nəfy edilib bir neçə sənə orada qalmalarına hökm olundu. Məzkur mühakimə münasibətilə bir çox şəhərlərdə vüqu’ bulan tə’tillərin rəngi-təhayişi və ötədə-bəridə partladan bombaların atəşi bunların dərdinə dərman olamaz!...
 
 Şimdi anlayırmısınız, əzizlərim, bizdə irticapərvəranın, mazipəsəndanın müvəffəqiyyəti sizinkindən nə qədər ziyadədir.
 
@@ -172,7 +172,7 @@ Hey’əti-müsəlləsə:—Tilsim var. Buradan iləri keçməmizə mane oluyor.
 
 Kölgə (hiddətlə dairə Tehranın mavərasında, yə’ni daha cənubda degilmi?
 
-Hey’əti-müsəlləsə—Müqavilat və müahidata görə elə olmaq lazımdır. Fəqət həqiqət halda dairənin qüvvəyi-dafeyeyi-tilsimkaranəsi Tehrandan daha şimallara qədər nüfuz ediyor.
+Hey’əti-müsəlləsə—Müqavilat və müahidata görə elə olmaq lazım gəliyor. Fəqət həqiqət halda dairənin qüvvəyi-dafeyeyi-tilsimkaranəsi Tehrandan daha şimallara qədər nüfuz ediyor.
 
 Kölgə:—O halda dairəni dəlib keçmək üçün Ənzəlidən başlayan bir rus xətti bulunduğunu unutmayalım İranın yeganə şose yolu bulunan bu xətti tə’qib edə biliyoruz, zənn edirəm.
 
@@ -222,7 +222,7 @@ Kölgə “fələqqə” sözünü eşidincə buna dair izahat istədi və aldı
 
 Şimdi Firdovsinin, Sə”dinin vətəndaşlarına bir az da şu cənablardan ədəbiyyat dərsi almağı tövsiyə etsək xatəmi etmiş oluruz!..
 
-Hər nə isə, baxalım, Kölgə İran mətbuatında daha nəyə diqqət etdi. Kölgə diqqət eylədi ki, iranlılar təcəddüdün, tərəqqinin, mədəniyyətin, maarifin lüzumuna dair hər nəyi isbat etmək istəsələr, yayenə müraciətləri dəlayilişər’iyyə oluyor... Guya dəlaili-əqliyyə və elmiyyədən bunların heç xəbərləri yoxdur: hankı iranlının məqaləsini yoxlasaq, başdan-başa “klerikalizmə” qoxusu gəliyor... Demək olur ki, 72 məzhəbdən hankıları tərəqqi və mədəniyyəti-cədidəyə zidd isə, o məzhəb ərbabının bu ne’mətlərdən məhrum olması lazımdır. Çünki bir məzhəbə müvafiq delayilişər’iyyə digərləri üçün məqbul olamaz! Məsələn, bir məzhəbə görə “əl elmü elman elmüləbdan, elmül-ədyan” hədisi-şərifi bir hədisi-səhihdir, digərinə görə bu xüsus məşkukdur... Cümlə üçün ümumi olan dəlaili-əqliyyənin İran mətbuatı sütunlarında kəmalicür’ətlə ortaya çıxamamasından Kö!- gə xeyli məmnun qalaraq bununla hətta Hey’əti-müsəlləsəyə təsəlli vermək istiyordu.
+Hər nə isə, baxalım, Kölgə İran mətbuatında daha nəyə diqqət etdi. Kölgə diqqət eylədi ki, iranlılar təcəddüdün, tərəqqinin, mədəniyyətin, maarifin lüzumuna dair hər nəyi isbat etmək istəsələr, yayenə müraciətləri dəlayilişər’iyyə oluyor... Guya dəlaili-əqliyyə və elmiyyədən bunların heç xəbərləri yoxdur: hankı iranlının məqaləsini yoxlasaq, başdan-başa “klerikalizmə” qoxusu gəliyor... Demək olur ki, 72 məzhəbdən hankıları tərəqqi və mədəniyyəti-cədidəyə zidd isə, o məzhəb ərbabının bu ne’mətlərdən məhrum olması lazım gəliyor. Çünki bir məzhəbə müvafiq delayilişər’iyyə digərləri üçün məqbul olamaz! Məsələn, bir məzhəbə görə “əl elmü elman elmüləbdan, elmül-ədyan” hədisi-şərifi bir hədisi-səhihdir, digərinə görə bu xüsus məşkukdur... Cümlə üçün ümumi olan dəlaili-əqliyyənin İran mətbuatı sütunlarında kəmalicür’ətlə ortaya çıxamamasından Kö!- gə xeyli məmnun qalaraq bununla hətta Hey’əti-müsəlləsəyə təsəlli vermək istiyordu.
 
 Bu əsnada şəhərə göndərilən zat əlində bir qaç qəzetə övdət etdi. Bunların birisi “Nidayi-Vətən”in 179-cu nömrəsi idi. Hey’əti-müsəlləsə atidəki bəndi oxumağa başladı:
 

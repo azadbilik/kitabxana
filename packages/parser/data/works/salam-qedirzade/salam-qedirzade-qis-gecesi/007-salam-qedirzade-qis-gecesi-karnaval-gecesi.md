@@ -45,7 +45,7 @@ Həyətdə rəqs edənlərin başları üstündə saysız-hesabsız van kağız 
 
 Adil kassaya yaxınlaşdı, bir maska alıb gözünə bağladı.
 
-«Poçta» oyununda iştirak etmək üçün verilən «324» rəqəmini ağ. gödəkqol köynəyinin döşünə sancdı. Bir az qəribsəsə də oyna tərəf addımladı; hasarın yanında ağaca söykənib. da-yandı. Adilin üstünə fəvvarədən toz kimi su səpələnirdi. «Əcəb yerdir! Kaş adam elə bütün yayı bu ağaca söykənib dayanaydı, çarhovuz da fəvvarə vuraydı!»
+«Poçta» oyununda iştirak etmək üçün verilən «324» rəqəmini ağ. gödəkqol köynəyinin döşünə sancdı. Bir az qəribsəsə də oyna yanlara tərəf addımladı; hasarın yanında ağaca söykənib. da-yandı. Adilin üstünə fəvvarədən toz kimi su səpələnirdi. «Əcəb yerdir! Kaş adam elə bütün yayı bu ağaca söykənib dayanaydı, çarhovuz da fəvvarə vuraydı!»
 
 Orkestr çalır, cavanlar yorulmaq bilmədən rəqs edir,musiqi və şənlik səsləri bu geniş həyətə sığışmayıb, hündür hasarları aşaraq uzaqlara — Bakının izdihamlı küçələrinə yayılırdı.
 

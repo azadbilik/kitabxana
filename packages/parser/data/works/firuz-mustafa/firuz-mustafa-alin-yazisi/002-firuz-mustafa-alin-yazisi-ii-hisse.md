@@ -195,7 +195,7 @@ Məni çağırıblar... Aç! Aç! *(Qapının dəstəyini dartışdırır)*.
 
 **Qadın səsi** — İfritə! Aç qapını deyirəm!
 
-Bəs o haradadır? Yoxsa qorxusundan gizlənib?..
+Bəs o alçaq haradadır? Yoxsa qorxusundan gizlənib?..
 
 **Qadın** — Xeyir, o alçaq deyil! O, qorxaq da deyil.
 

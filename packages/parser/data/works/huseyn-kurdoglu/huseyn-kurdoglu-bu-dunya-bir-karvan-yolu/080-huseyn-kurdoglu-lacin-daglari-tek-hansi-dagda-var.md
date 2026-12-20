@@ -33,7 +33,7 @@ Bir beləsinə çək, bir beləsinə.
 
 Bir şəhid məzarı bu dağda təkdir,
 Obasız bu çeşmə, bu dağ da təkdir.
-Gül qalxıb, bülbül budaqda təkdir,
+Gül qalxıb, bülbül də budaqda təkdir,
 Mən həmsayə gəlim bir belə sinə.<sup>1</sup>
 
 ---

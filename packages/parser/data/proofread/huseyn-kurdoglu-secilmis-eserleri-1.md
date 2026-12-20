@@ -1354,7 +1354,7 @@ Bu dağlarda bir Kürdoğlu var idi,
 Cavan ikən saçı dümağ qar idi.
 Şair qəlbi daşa da simsar idi,
 Hərdən gələr, baş qoyardı sinəmə,
-Hansı yana yolu, bilmədim...
+Hansı yana yolu düşdü, bilmədim...
 
 *1983*
 
@@ -2944,7 +2944,7 @@ Bir beləsinə çək, bir beləsinə.
 
 Bir şəhid məzarı bu dağda təkdir,
 Obasız bu çeşmə, bu dağ da təkdir.
-Gül qalxıb, bülbül budaqda təkdir,
+Gül qalxıb, bülbül də budaqda təkdir,
 Mən həmsayə gəlim bir belə sinə.<sup>1</sup>
 
 ---
@@ -6705,7 +6705,7 @@ Odlarını yandırır,
 Xatirələr oyadır
 Həzin axşam yağışı.
 
-O qıvrım ayrı
+O qıvrım teldən ayrı
 Saçıma qar düşsə də,
 Yenə isidir məni
 İlk eşqimin ağuşu.

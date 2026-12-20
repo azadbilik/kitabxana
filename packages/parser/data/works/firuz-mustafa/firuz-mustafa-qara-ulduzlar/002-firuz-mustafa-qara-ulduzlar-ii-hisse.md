@@ -641,7 +641,7 @@ Götür silahı!.. Lazımın olar.
 
 **Məhbus** — Yox... Yox... Mən insan öldürə bilmərəm.
 
-**Qadın** — Yaxşı, onunla haqq-hesabı mən özüm çürüdərəm. Ay fərsiz, başa düş ki, indi silah sənə bir vasitə kimi lazımdır. Xilas olandan sonra onu atarsan zibilliyə tərzdə). Bildin?
+**Qadın** — Yaxşı, onunla haqq-hesabı mən özüm çürüdərəm. Ay fərsiz, başa düş ki, indi silah sənə bir vasitə kimi lazımdır. Xilas olandan sonra onu atarsan zibilliyə (Sakit tərzdə). Bildin?
 
 Məhbus nəsə fikirləşib əlini irəli uzadır, amma tərəddüd edir.
 
