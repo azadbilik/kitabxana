@@ -250,7 +250,6 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
 
 /** What is still missing of an author the site has: titles, shown after "Not yet on the site" */
 export const GAPS: Record<string, string> = {
-  fuzuli: 'Ərəbcə divan',
   'cahansah-heqiqi': 'Farsca divan (116 qəzəl)',
   talibov: '«Kitabi-Əhməd»in I cildi',
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
