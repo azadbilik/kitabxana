@@ -272,7 +272,8 @@ Deyəsən özüdür.
 
 *Bir nəfər kəndli tələsik içəri girir.*
 
-Kəndli
+**Kəndli**
+
 Vidadi! Vidadi! Gözlərin aydın!
 Vaqif qonaq gəlir...
 
@@ -661,15 +662,17 @@ Hamı deyir “mübarək!”
 Ancaq mənim boş başım
 Sizə deyir – Qardaşım,
 
-Gülüş
 Bir qumardan, bir atdan,
 Bir də gözəl arvaddan
 Ehtiyatlı dolanmaq,
 Ehtiyatlı dolanmaq!..
 
+*Gülüş*
+
 *Eşikdə tüfəng atılır və ura səsləri ucalır, gəlini gətirirlər.*
 
-Yengə
+**Yengə**
+
 Anam, bacım, qız gəlin,
 Əl-ayağı düz gəlin,
 Yeddi oğul istərəm,

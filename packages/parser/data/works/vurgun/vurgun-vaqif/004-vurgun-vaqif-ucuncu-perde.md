@@ -79,7 +79,7 @@ Yenə də göylərdən od, alov yağır.
 Bizə həyat verən günəş də qandır.
 Dünya qan üstündə bir xanimandır...
 Başıma ildırım töksə də fələk,
-Qanlı qılıncımla hökm gərək
+Qanlı qılıncımla hökm edəm gərək
 Sonsuz dənizlərə, sonsuz çöllərə!..
 Qoy qanla sulansın hər susuz dərə!
 Qoy qana boyansın güllər, çiçəklər,
@@ -113,13 +113,14 @@ Tutaq ki, İldırım, Teymur, Çingiz xan
 Hamısı mənəmmiş, nə olsun sonu?
 Duyuram dünyanın boş olduğunu...
 
-**Vəzir**
-
 Yoxdur vəliəhdim... Bir sonsuzam mən,
 Nə qədər küskünəm kor taleyimdən!
+
+**Vəzir**
+
 Şahim, bu düzlərə, çöllərə bir bax!
 Komadan-komaya qanad çalaraq
-Şərqi lər oxuyan xınalı kəklik,
+Şərqilər oxuyan xınalı kəklik,
 Sizi qarşılayan güllük, çiçəklik
 Deyir xoş buyurmuş böyük hökmdar...
 
@@ -191,12 +192,10 @@ Bu qılınc olmasa, yeyərlər məni!
 İndi nələr keçir ürəyinizdən?
 Tiflisi yandırdıq, oda qaladıq,
 
-**Qacar**
-
 Bütün ellərini soyub taladıq,
-Yenə də hirsiniz soyumadı mı?
+Yenə də hirsiniz soyumadımı?
 
-**Vəzir**
+**Qacar**
 
 Dünya tanımamış hələ adımı...
 Gərək qan altında qalsın bu dağlar,
@@ -204,10 +203,12 @@ Bağlansın qapılar, sönsün ocaqlar.
 Könüllər ayrılsın sirdaşlarından,
 Çaylar yaradılsın göz yaşlarından!
 
-**Qacar**
+**Vəzir**
 
 Şahim! Vicdanınız sonra ağrıyar...
-(*kinayəli*)
+
+**Qacar** (*kinayəli*)
+
 Vicdan!
 O nə məndə, nə də səndə var!..
 Gəlib çıxmadı mı bizim elçilər?
@@ -756,7 +757,8 @@ Tüfəng yaraşmayır namussuzlara!..
 Al, nənə! Özünə get bir inək al,
 İndidən adını qoyuram “Maral”.
 
-Qarı
+**Qarı**
+
 Sənə qurban olsun bu qoca nənən,
 Dünyada kasadlıq görməyəsən sən!
 
@@ -848,7 +850,8 @@ Gəl, ata, gəl, budur Qacar!
 
 *Qoca kəndli yaxınlaşır.*
 
-Qoca
+**Qoca**
+
 Sizə bir sözüm var, böyük hökmdar!
 Mən bu yanan kəndin ağsaqqalıyam,
 Ellərin dərdindən bir az halıyam.
@@ -868,7 +871,8 @@ Burda koroğlular at oynatmışdır...
 
 *Qacar gedir.*
 
-Qoca
+**Qoca**
+
 (*Qacarın arxasınca*)
 Ah, cəllad, bimürvət! İndi qulaq as,
 Süleyman dünyası sənə də qalmaz.

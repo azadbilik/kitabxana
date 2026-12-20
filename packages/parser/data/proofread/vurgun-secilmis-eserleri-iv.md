@@ -339,7 +339,8 @@ Deyəsən özüdür.
 
 *Bir nəfər kəndli tələsik içəri girir.*
 
-Kəndli
+**Kəndli**
+
 Vidadi! Vidadi! Gözlərin aydın!
 Vaqif qonaq gəlir...
 
@@ -750,15 +751,17 @@ Sizə deyir – Qardaşım,
 
 @@ 015
 
-Gülüş
 Bir qumardan, bir atdan,
 Bir də gözəl arvaddan
 Ehtiyatlı dolanmaq,
 Ehtiyatlı dolanmaq!..
 
+*Gülüş*
+
 *Eşikdə tüfəng atılır və ura səsləri ucalır, gəlini gətirirlər.*
 
-Yengə
+**Yengə**
+
 Anam, bacım, qız gəlin,
 Əl-ayağı düz gəlin,
 Yeddi oğul istərəm,
@@ -1171,9 +1174,9 @@ Neyləyim?..
 
 @@ 020
 
-**Şeyx**
-
 *Əyanlar ağalar, şeyxlər daxil olurlar.*
+
+**Şeyx**
 
 Ey böyük hökmdar, əhvali-şüma?..
 
@@ -1213,11 +1216,12 @@ Zəncirli bir kəmənd atdılar mana.
 
 @@ 021
 
-**Şeyx**
-
 Həmin kəmənd keçdi düz boğazıma,
 Məni çəkə-çəkə hey apardılar.
 Gördüm qayıqdadır o qaçaq Eldar...
+
+**Şeyx**
+
 Bəli, o dələduz?
 
 **İbrahim xan**
@@ -1955,8 +1959,11 @@ Gəlin, seyrə çıxaq dağları bir az.
 
 @@ 030
 
-*Vidadi, Vaqif və Əli bəy çıxırlar. Xuraman gəlir. Gecə fikir, gündüz fikir...*
+*Vidadi, Vaqif və Əli bəy çıxırlar. Xuraman gəlir.*
 
+**Xuraman**
+
+Gecə fikir, gündüz fikir...
 Nə yurd salır, nə ev tikir.
 Elə yazır, yazır yenə...
 Bir baxmayır mən deyənə.
@@ -1977,7 +1984,8 @@ Günüm, gecəm keçir ağlar.
 
 *Qarı daxil olur.*
 
-Qarı
+**Qarı**
+
 Nə şirinsən, nə göyçəksən,
 Dərilməmiş bir çiçəksən.
 Gözlər qalıb yanağında,
@@ -1993,7 +2001,8 @@ Belə, bir cür dil tökürsən?..
 
 @@ 031
 
-Qarı
+**Qarı**
+
 Qələm kimi qaşların var,
 Qulac-qulac saçların var.
 Ağzın kiçik bir püstədir,
@@ -2028,7 +2037,8 @@ Nədir, nədir, xanın sözü?
 
 @@ 031
 
-Qarı
+**Qarı**
+
 Bəli, budur sözün düzü:
 Bir gəlinsən gözəl-göyçək,
 Geyin xara, geyin ipək,
@@ -2091,13 +2101,17 @@ Alıb qanadına, gəzdirər səni.
 Yoxsa əzrayıllar durar gözünə,
 Zidd çıxmaq olarmı xanın sözünə?
 Razısan?
-Qarı
+
+**Qarı**
+
 Razısan?
 
 **Şeyx**
 
 Razısan?
-Qarı
+
+**Qarı**
+
 Di, din!
 Ötsün şirin-şirin tuti dillərin.
 
@@ -2129,13 +2143,16 @@ Of, yazıq Vaqifin nə günahı var?
 
 *Gülnar daxil olur. Xuramana baxır, özünü saxlaya bilməyərək.*
 
-GÜLNAR
+**Gülnar**
+
 Xanım, mübarək!
 
 **Xuraman**
 
 Nə var?
-GÜLNAR
+
+**Gülnar**
+
 Ay ləçər,
 Bu iş yaraşarmı heç nəslimizə,
 İndi nə deyəcək el-oba bizə?
@@ -2369,7 +2386,7 @@ Yenə də göylərdən od, alov yağır.
 Bizə həyat verən günəş də qandır.
 Dünya qan üstündə bir xanimandır...
 Başıma ildırım töksə də fələk,
-Qanlı qılıncımla hökm gərək
+Qanlı qılıncımla hökm edəm gərək
 Sonsuz dənizlərə, sonsuz çöllərə!..
 Qoy qanla sulansın hər susuz dərə!
 Qoy qana boyansın güllər, çiçəklər,
@@ -2405,13 +2422,14 @@ Duyuram dünyanın boş olduğunu...
 
 @@ 036
 
-**Vəzir**
-
 Yoxdur vəliəhdim... Bir sonsuzam mən,
 Nə qədər küskünəm kor taleyimdən!
+
+**Vəzir**
+
 Şahim, bu düzlərə, çöllərə bir bax!
 Komadan-komaya qanad çalaraq
-Şərqi lər oxuyan xınalı kəklik,
+Şərqilər oxuyan xınalı kəklik,
 Sizi qarşılayan güllük, çiçəklik
 Deyir xoş buyurmuş böyük hökmdar...
 
@@ -2487,12 +2505,10 @@ Tiflisi yandırdıq, oda qaladıq,
 
 @@ 037
 
-**Qacar**
-
 Bütün ellərini soyub taladıq,
-Yenə də hirsiniz soyumadı mı?
+Yenə də hirsiniz soyumadımı?
 
-**Vəzir**
+**Qacar**
 
 Dünya tanımamış hələ adımı...
 Gərək qan altında qalsın bu dağlar,
@@ -2500,10 +2516,12 @@ Bağlansın qapılar, sönsün ocaqlar.
 Könüllər ayrılsın sirdaşlarından,
 Çaylar yaradılsın göz yaşlarından!
 
-**Qacar**
+**Vəzir**
 
 Şahim! Vicdanınız sonra ağrıyar...
-(*kinayəli*)
+
+**Qacar** (*kinayəli*)
+
 Vicdan!
 O nə məndə, nə də səndə var!..
 Gəlib çıxmadı mı bizim elçilər?
@@ -3084,7 +3102,8 @@ Al, nənə! Özünə get bir inək al,
 
 @@ 045
 
-Qarı
+**Qarı**
+
 Sənə qurban olsun bu qoca nənən,
 Dünyada kasadlıq görməyəsən sən!
 
@@ -3180,7 +3199,8 @@ Gəl, ata, gəl, budur Qacar!
 
 *Qoca kəndli yaxınlaşır.*
 
-Qoca
+**Qoca**
+
 Sizə bir sözüm var, böyük hökmdar!
 Mən bu yanan kəndin ağsaqqalıyam,
 Ellərin dərdindən bir az halıyam.
@@ -3202,7 +3222,8 @@ Burda koroğlular at oynatmışdır...
 
 *Qacar gedir.*
 
-Qoca
+**Qoca**
+
 (*Qacarın arxasınca*)
 Ah, cəllad, bimürvət! İndi qulaq as,
 Süleyman dünyası sənə də qalmaz.
@@ -4483,7 +4504,8 @@ Baxın, layiqmidir Vaqifə zindan!
 
 @@ 064
 
-Qoca
+**Qoca**
+
 Eldar hansınızdır?
 
 **Eldar**
@@ -4702,7 +4724,7 @@ Daşdan yaranmamış, ətdəndir ürək!..
 
 **Şeyx**
 
-Kəlmeyi-şəhadət dilinizə!
+Kəlmeyi-şəhadət alın dilinizə!
 
 **Vaqif** (*oğlunu bağrına basaraq cəllada tərəf*)
 
@@ -4730,11 +4752,16 @@ Bu fani aləmi artıq unudun,
 
 *Cəllad Əli bəyi çəkir, Vaqif onu buraxmır.*
 
+**Vaqif**
+
 Of... Sənin gözlərin kor olsun, cəllad!
 Sənə demədimmi şirindir övlad!
 
-*Şeypur çalınır, Qacar gəlir, yüksək bir yerdə dayanaraq. Ha... ha... ha... böyük şair!*
+*Şeypur çalınır, Qacar gəlir, yüksək bir yerdə dayanaraq.*
 
+**Qacar**
+
+Ha... ha... ha... böyük şair!
 (*Öz adamlarına.*)
 İndi bərk durun!
 Burda kəllələrdən bir qala qurun!
@@ -4778,7 +4805,7 @@ Qoy mənim boynumu vursun cəlladlar!
 Şahim, vuruşmağa gəlir ki, Eldar,
 Gəl, qaçaq, gəl, qaçaq, xata toxunar!
 Yox bir, basacaqdır gədənin biri
-Göylərə hökm bir cahangiri!
+Göylərə hökm edən bir cahangiri!
 Cəllad Əli bəyi vurmaq istərkən)
 
 **Murad** (*öz yoldaşına*)
@@ -4849,7 +4876,8 @@ Nə?.. Nə?.. Misri qılınc? Nə? Nə? Koroğlu?
 
 *Eldar Qacarı yenə qılıncla vurur. Qacarın qılıncı düşür. Qapıçı əlində sıyırma xəncər gələrək, onu arxadan vurur.*
 
-Qoca kəndli
+**Qoca kəndli**
+
 (*Qacarın meyitinə rişxəndlə baxaraq*)
 Bu dağlar qoynunda aslan yatmışdır,
 Burda Koroğlular at oynatmışdır.
@@ -5023,6 +5051,8 @@ Fərhad, igid balam, mənə yaxın gəl,
 
 *Fərhad gəlir. Banu onun üzündən, Fərhad da Banunun əllərindən öpür*
 
+**Banu**
+
 Bu böyük sənətin qarşısında mən –
 Var ol! – söyləyirəm sənə ürəkdən;
 Qurduğun qalalar versin baş-başa,
@@ -5040,8 +5070,6 @@ Eşqimin yolunu kəsməsin hicran.
 **Banu**
 
 De, kimdir, de, kimdir sevdiyin sənin?
-
-**Fərhad**
 
 *Fərhad susur.*
 
@@ -5203,7 +5231,8 @@ Batmaz bu qalaya ordu qüvvəsi.
 
 *Şərqi səsi gəlir.*
 
-Qızlar
+**Qızlar**
+
 El bilir ki, sən mənimsən,
 Yurdum, yuvam məskənimsən,
 Anam – doğma vətənimsən,
@@ -5520,7 +5549,8 @@ Ona dərd yaraşmır.
 
 @@ 078
 
-İkinci qız
+**İkinci qız**
+
 Ay Fitnə bacı,
 Şirinin nə dərdi, nə ehtiyacı?
 
@@ -5607,7 +5637,8 @@ Səhər bülbülünün ilk zümzüməsi.
 
 *Qızlar piyalələri qaldırıb içirlər.*
 
-Birinci qız
+**Birinci qız**
+
 Sağ ol, Fitnə bacı... Günün ağ olsun!
 
 **Azər baba** (*arxa tərəfdən gələrək*)
@@ -5794,7 +5825,8 @@ Nələr öyrətmədi bizə bu qoca,
 
 *Birinci qız qaçaraq gəlir.*
 
-Birinci qız
+**Birinci qız**
+
 Ay qızlar, ay qızlar, gələn var, gələn!
 
 **Şirin** (*heyrətlə*)
@@ -5936,9 +5968,9 @@ Lakin unutmayın o keçən günü.
 
 @@ 083
 
-**Fitnə**
+*Qızlar heyrətlə arxaya baxıb, ayağa dururlar.*
 
-*Qızlar heyrətlə arxaya baxıb, ayağa dururlar*
+**Fitnə**
 
 Bu yenə gəldi ki, başıma xeyir...
 
@@ -8864,7 +8896,8 @@ Budur, bax, əllərim batmışdır qana,
 
 *Fərhad qılıncını çıxarır. Məryəm onun üzərinə hücum çəkir.*
 
-(*dayanaraq*)
+**Fərhad** (*dayanaraq*)
+
 Səni and verirəm ulu Hürmüzə,
 Mənimlə bir daha gəlmə üz-üzə!
 
@@ -8874,6 +8907,8 @@ Aha, qorxaq igid, nə oldu adın?
 Hünəri buydumu məşhur Fərhadın?
 
 *Məryəm onu qovur, Fərhad qılıncla özünü müdafiə edir.*
+
+**Məryəm**
 
 Qaçma qabağımdan, mən də Məryəməm,
 Ölümdən qorxmayır bu taleyi kəm.
@@ -10212,6 +10247,9 @@ Yoldaş olmuşuq ki... doğrudan, əfsus,
 O gənc filosofda dahiyə məxsus
 Bir kamal, bir idrak şəfəqi vardı,
 Lakin səhər kimi təzə parlardı.
+
+**Qoca hindli**
+
 Eşq olsun bu şəhid qəhrəmanlara!
 Mən alqış deyirəm bu gün onlara!
 
@@ -11174,7 +11212,8 @@ Xeyr... bambaşqa fikirdəyəm mən,
 
 *Zəng çalınır. Səhər qapını açır, poçtalyon ona çağırış vərəqəsi verir. Səhər vərəqəni diqqətlə oxuyur, başını iki əli ilə tutaraq divana əyləşir.*
 
-Pauza
+*Pauza*
+
 
 **Səhər**
 
@@ -11967,7 +12006,8 @@ Nə bilim... zəhrimar... heç bilirəm ki...
 
 *Tibb bacısı onun nəbzini tutur.*
 
-Tibb bacısı
+**Tibb bacısı**
+
 Ağzınızı açın.
 (*Güloğlan ağzını açır.*)
 Diliniz təmiz,
@@ -12267,11 +12307,12 @@ Sən yenə əvvəlki idealistsən.
 
 @@ 163
 
-**Eldar**
-
 Qılıncdır, qılıncdır haqqa yol açan,
 Qılıncdır ağzından şəfəqlər saçan,
 Qılınc öldürəcək hər cahangiri.
+
+**Eldar**
+
 Olmazmı qılıncda ağıl tədbiri,
 Ağılda bir qılınc kəsəri ola?
 
@@ -12469,7 +12510,6 @@ Unutmadıq, unutmayaq, içdiyimiz o andı!
 
 @@ 166
 
-Islam
 Toy duvağı açılmamış gəlinlərin naləsi,
 Dağ döşündə yaz çiçəyi, son baharın laləsi
 İntiqama dəvət edir hər qəhrəman ürəyi,
@@ -12478,6 +12518,8 @@ Haydı dostlar! Yerin qəlbi hiddət ilə bağırır,
 Vətən bizi şərəf deyə döyüşlərə çağırır!
 
 *Havanı düşmən təyyarələri bulud kimi alır, yerdə dəhşətli partlayışlar əmələ gəlir. Hamı səngərlərə dolur, topçular topların arxasına keçir.*
+
+**İslam**
 
 Dəhşət!
 Bizimkilər gecikdi demək!
@@ -14283,13 +14325,13 @@ Cildi toz-torpaqlı... rəngi saralmış.
 
 @@ 189
 
-**Cəlal** (*Oxuyur.*)
-
 Budur, bu, faşizmin rəzil varlığı,
 Məhv edir ağılla bəxtiyarlığı.
 Valentin, yaxın gəl, gör nə yazmışdır.
 
 *Hamı dəftərə göz dikir.*
+
+**Cəlal** (*Oxuyur.*)
 
 “Bu yarımçıq qalır, vaxtsız ölürəm,
 Ya oğlum tamamlar, ya da öz nəvəm”...
@@ -14560,10 +14602,11 @@ Bəzən duman gəlir gözlərinizə.
 
 @@ 193
 
+Sizsə bir dağ kimi dayanarsınız,
+Sonra al şəfəqə boylanırsınız...
+
 **Şahbaz**
 
-Sizə bir dağ kimi dayanarsınız,
-Sonra al şəfəqə boylanırsınız...
 Görünür, həssasdır sizdəki diqqət!
 
 **Tatyana**
@@ -15141,7 +15184,8 @@ Eh... məndə baxt hanı...
 
 *Gülüşürlər.*
 
-Qızlardan biri
+**Qızlardan biri**
+
 İslam baba, sən
 Bizim birimizi sevə bilməzsən?
 

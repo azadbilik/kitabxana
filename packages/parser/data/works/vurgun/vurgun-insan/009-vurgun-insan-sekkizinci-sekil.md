@@ -251,10 +251,11 @@ Başı yormağın da mənası heçdir.
 Lakin... çox yaraşır düşünmək sizə.
 Bəzən duman gəlir gözlərinizə.
 
+Sizsə bir dağ kimi dayanarsınız,
+Sonra al şəfəqə boylanırsınız...
+
 **Şahbaz**
 
-Sizə bir dağ kimi dayanarsınız,
-Sonra al şəfəqə boylanırsınız...
 Görünür, həssasdır sizdəki diqqət!
 
 **Tatyana**

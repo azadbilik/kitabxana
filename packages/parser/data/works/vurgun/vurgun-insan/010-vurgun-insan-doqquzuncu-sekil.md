@@ -492,7 +492,8 @@ Eh... məndə baxt hanı...
 
 *Gülüşürlər.*
 
-Qızlardan biri
+**Qızlardan biri**
+
 İslam baba, sən
 Bizim birimizi sevə bilməzsən?
 

@@ -44,9 +44,9 @@ Həddindən aşmışdır yenə qaçaqlar,
 Dağlarda yurd salır bütün qoçaqlar,
 Neyləyim?..
 
-**Şeyx**
-
 *Əyanlar ağalar, şeyxlər daxil olurlar.*
+
+**Şeyx**
 
 Ey böyük hökmdar, əhvali-şüma?..
 
@@ -84,11 +84,12 @@ Hə... Sonra?
 Bir qayıq yaxlaşdı birdən,
 Zəncirli bir kəmənd atdılar mana.
 
-**Şeyx**
-
 Həmin kəmənd keçdi düz boğazıma,
 Məni çəkə-çəkə hey apardılar.
 Gördüm qayıqdadır o qaçaq Eldar...
+
+**Şeyx**
+
 Bəli, o dələduz?
 
 **İbrahim xan**
@@ -788,8 +789,11 @@ Günəşli, gündüzlü bir sabahı var,
 Yenə inildədi qəlbindəki saz..
 Gəlin, seyrə çıxaq dağları bir az.
 
-*Vidadi, Vaqif və Əli bəy çıxırlar. Xuraman gəlir. Gecə fikir, gündüz fikir...*
+*Vidadi, Vaqif və Əli bəy çıxırlar. Xuraman gəlir.*
 
+**Xuraman**
+
+Gecə fikir, gündüz fikir...
 Nə yurd salır, nə ev tikir.
 Elə yazır, yazır yenə...
 Bir baxmayır mən deyənə.
@@ -810,7 +814,8 @@ Günüm, gecəm keçir ağlar.
 
 *Qarı daxil olur.*
 
-Qarı
+**Qarı**
+
 Nə şirinsən, nə göyçəksən,
 Dərilməmiş bir çiçəksən.
 Gözlər qalıb yanağında,
@@ -824,7 +829,8 @@ Nə xanlar xörəyisən...
 Qarı nənə, nə var ki, sən
 Belə, bir cür dil tökürsən?..
 
-Qarı
+**Qarı**
+
 Qələm kimi qaşların var,
 Qulac-qulac saçların var.
 Ağzın kiçik bir püstədir,
@@ -857,7 +863,8 @@ Mənə bir xələt alsana!
 
 Nədir, nədir, xanın sözü?
 
-Qarı
+**Qarı**
+
 Bəli, budur sözün düzü:
 Bir gəlinsən gözəl-göyçək,
 Geyin xara, geyin ipək,
@@ -918,13 +925,17 @@ Alıb qanadına, gəzdirər səni.
 Yoxsa əzrayıllar durar gözünə,
 Zidd çıxmaq olarmı xanın sözünə?
 Razısan?
-Qarı
+
+**Qarı**
+
 Razısan?
 
 **Şeyx**
 
 Razısan?
-Qarı
+
+**Qarı**
+
 Di, din!
 Ötsün şirin-şirin tuti dillərin.
 
@@ -954,13 +965,16 @@ Of, yazıq Vaqifin nə günahı var?
 
 *Gülnar daxil olur. Xuramana baxır, özünü saxlaya bilməyərək.*
 
-GÜLNAR
+**Gülnar**
+
 Xanım, mübarək!
 
 **Xuraman**
 
 Nə var?
-GÜLNAR
+
+**Gülnar**
+
 Ay ləçər,
 Bu iş yaraşarmı heç nəslimizə,
 İndi nə deyəcək el-oba bizə?

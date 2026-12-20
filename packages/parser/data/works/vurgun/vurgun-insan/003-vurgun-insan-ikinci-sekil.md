@@ -652,7 +652,7 @@ Xeyr... bambaşqa fikirdəyəm mən,
 
 *Zəng çalınır. Səhər qapını açır, poçtalyon ona çağırış vərəqəsi verir. Səhər vərəqəni diqqətlə oxuyur, başını iki əli ilə tutaraq divana əyləşir.*
 
-Pauza
+*Pauza*
 
 **Səhər**
 

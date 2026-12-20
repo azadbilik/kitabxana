@@ -336,7 +336,8 @@ Baxın, layiqmidir Vaqifə zindan!
 
 *Bu arada bir qoca kəndli bir dəstə kəndli ilə gəlir.*
 
-Qoca
+**Qoca**
+
 Eldar hansınızdır?
 
 **Eldar**
@@ -543,7 +544,7 @@ Daşdan yaranmamış, ətdəndir ürək!..
 
 **Şeyx**
 
-Kəlmeyi-şəhadət dilinizə!
+Kəlmeyi-şəhadət alın dilinizə!
 
 **Vaqif** (*oğlunu bağrına basaraq cəllada tərəf*)
 
@@ -569,11 +570,16 @@ Bu fani aləmi artıq unudun,
 
 *Cəllad Əli bəyi çəkir, Vaqif onu buraxmır.*
 
+**Vaqif**
+
 Of... Sənin gözlərin kor olsun, cəllad!
 Sənə demədimmi şirindir övlad!
 
-*Şeypur çalınır, Qacar gəlir, yüksək bir yerdə dayanaraq. Ha... ha... ha... böyük şair!*
+*Şeypur çalınır, Qacar gəlir, yüksək bir yerdə dayanaraq.*
 
+**Qacar**
+
+Ha... ha... ha... böyük şair!
 (*Öz adamlarına.*)
 İndi bərk durun!
 Burda kəllələrdən bir qala qurun!
@@ -615,7 +621,7 @@ Qoy mənim boynumu vursun cəlladlar!
 Şahim, vuruşmağa gəlir ki, Eldar,
 Gəl, qaçaq, gəl, qaçaq, xata toxunar!
 Yox bir, basacaqdır gədənin biri
-Göylərə hökm bir cahangiri!
+Göylərə hökm edən bir cahangiri!
 Cəllad Əli bəyi vurmaq istərkən)
 
 **Murad** (*öz yoldaşına*)
@@ -682,7 +688,8 @@ Nə?.. Nə?.. Misri qılınc? Nə? Nə? Koroğlu?
 
 *Eldar Qacarı yenə qılıncla vurur. Qacarın qılıncı düşür. Qapıçı əlində sıyırma xəncər gələrək, onu arxadan vurur.*
 
-Qoca kəndli
+**Qoca kəndli**
+
 (*Qacarın meyitinə rişxəndlə baxaraq*)
 Bu dağlar qoynunda aslan yatmışdır,
 Burda Koroğlular at oynatmışdır.

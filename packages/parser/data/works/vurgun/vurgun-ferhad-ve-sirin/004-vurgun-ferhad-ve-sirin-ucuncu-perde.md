@@ -1001,7 +1001,8 @@ Budur, bax, əllərim batmışdır qana,
 
 *Fərhad qılıncını çıxarır. Məryəm onun üzərinə hücum çəkir.*
 
-(*dayanaraq*)
+**Fərhad** (*dayanaraq*)
+
 Səni and verirəm ulu Hürmüzə,
 Mənimlə bir daha gəlmə üz-üzə!
 
@@ -1011,6 +1012,8 @@ Aha, qorxaq igid, nə oldu adın?
 Hünəri buydumu məşhur Fərhadın?
 
 *Məryəm onu qovur, Fərhad qılıncla özünü müdafiə edir.*
+
+**Məryəm**
 
 Qaçma qabağımdan, mən də Məryəməm,
 Ölümdən qorxmayır bu taleyi kəm.

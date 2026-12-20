@@ -112,7 +112,8 @@ Nə bilim... zəhrimar... heç bilirəm ki...
 
 *Tibb bacısı onun nəbzini tutur.*
 
-Tibb bacısı
+**Tibb bacısı**
+
 Ağzınızı açın.
 (*Güloğlan ağzını açır.*)
 Diliniz təmiz,
@@ -396,11 +397,12 @@ Bir də ürəklərin saf məhəbbəti.
 Odur da... nə qədər əlləşsəm də mən,
 Sən yenə əvvəlki idealistsən.
 
-**Eldar**
-
 Qılıncdır, qılıncdır haqqa yol açan,
 Qılıncdır ağzından şəfəqlər saçan,
 Qılınc öldürəcək hər cahangiri.
+
+**Eldar**
+
 Olmazmı qılıncda ağıl tədbiri,
 Ağılda bir qılınc kəsəri ola?
 
@@ -588,7 +590,6 @@ Yar deyirdi şimşək kimi üfüqdəki zülməti...
 Yaz da keçdi, yay da yetdi, ay da , il də dolandı,
 Unutmadıq, unutmayaq, içdiyimiz o andı!
 
-Islam
 Toy duvağı açılmamış gəlinlərin naləsi,
 Dağ döşündə yaz çiçəyi, son baharın laləsi
 İntiqama dəvət edir hər qəhrəman ürəyi,
@@ -597,6 +598,8 @@ Haydı dostlar! Yerin qəlbi hiddət ilə bağırır,
 Vətən bizi şərəf deyə döyüşlərə çağırır!
 
 *Havanı düşmən təyyarələri bulud kimi alır, yerdə dəhşətli partlayışlar əmələ gəlir. Hamı səngərlərə dolur, topçular topların arxasına keçir.*
+
+**İslam**
 
 Dəhşət!
 Bizimkilər gecikdi demək!

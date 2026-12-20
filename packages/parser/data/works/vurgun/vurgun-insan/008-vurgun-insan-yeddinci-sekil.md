@@ -537,13 +537,13 @@ Bəli... filosofun lap ilk əsəri.
 Alovlar içində yarımçıq qalmış,
 Cildi toz-torpaqlı... rəngi saralmış.
 
-**Cəlal** (*Oxuyur.*)
-
 Budur, bu, faşizmin rəzil varlığı,
 Məhv edir ağılla bəxtiyarlığı.
 Valentin, yaxın gəl, gör nə yazmışdır.
 
 *Hamı dəftərə göz dikir.*
+
+**Cəlal** (*Oxuyur.*)
 
 “Bu yarımçıq qalır, vaxtsız ölürəm,
 Ya oğlum tamamlar, ya da öz nəvəm”...

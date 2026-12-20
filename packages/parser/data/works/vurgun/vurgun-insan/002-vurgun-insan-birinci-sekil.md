@@ -130,6 +130,9 @@ Yoldaş olmuşuq ki... doğrudan, əfsus,
 O gənc filosofda dahiyə məxsus
 Bir kamal, bir idrak şəfəqi vardı,
 Lakin səhər kimi təzə parlardı.
+
+**Qoca hindli**
+
 Eşq olsun bu şəhid qəhrəmanlara!
 Mən alqış deyirəm bu gün onlara!
 

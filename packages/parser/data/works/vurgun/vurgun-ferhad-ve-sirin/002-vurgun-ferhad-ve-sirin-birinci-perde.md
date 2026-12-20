@@ -92,6 +92,8 @@ Fərhad, igid balam, mənə yaxın gəl,
 
 *Fərhad gəlir. Banu onun üzündən, Fərhad da Banunun əllərindən öpür*
 
+**Banu**
+
 Bu böyük sənətin qarşısında mən –
 Var ol! – söyləyirəm sənə ürəkdən;
 Qurduğun qalalar versin baş-başa,
@@ -109,8 +111,6 @@ Eşqimin yolunu kəsməsin hicran.
 **Banu**
 
 De, kimdir, de, kimdir sevdiyin sənin?
-
-**Fərhad**
 
 *Fərhad susur.*
 
@@ -264,7 +264,8 @@ Batmaz bu qalaya ordu qüvvəsi.
 
 *Şərqi səsi gəlir.*
 
-Qızlar
+**Qızlar**
+
 El bilir ki, sən mənimsən,
 Yurdum, yuvam məskənimsən,
 Anam – doğma vətənimsən,
@@ -563,7 +564,8 @@ Onun nə dərdi var?
 Bilsəniz, nə qədər incədir qəlbi,
 Ona dərd yaraşmır.
 
-İkinci qız
+**İkinci qız**
+
 Ay Fitnə bacı,
 Şirinin nə dərdi, nə ehtiyacı?
 
@@ -646,7 +648,8 @@ Səhər bülbülünün ilk zümzüməsi.
 
 *Qızlar piyalələri qaldırıb içirlər.*
 
-Birinci qız
+**Birinci qız**
+
 Sağ ol, Fitnə bacı... Günün ağ olsun!
 
 **Azər baba** (*arxa tərəfdən gələrək*)
@@ -823,7 +826,8 @@ Nələr öyrətmədi bizə bu qoca,
 
 *Birinci qız qaçaraq gəlir.*
 
-Birinci qız
+**Birinci qız**
+
 Ay qızlar, ay qızlar, gələn var, gələn!
 
 **Şirin** (*heyrətlə*)
@@ -957,9 +961,9 @@ Düzdür... bizsiz verir dünya hökmünü.
 
 Lakin unutmayın o keçən günü.
 
-**Fitnə**
+*Qızlar heyrətlə arxaya baxıb, ayağa dururlar.*
 
-*Qızlar heyrətlə arxaya baxıb, ayağa dururlar*
+**Fitnə**
 
 Bu yenə gəldi ki, başıma xeyir...
 
