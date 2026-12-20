@@ -175,8 +175,11 @@ export function mergePage(
     let pending: Tok[] = [];
     let after: Tok | undefined = A.toks[i1 - 1];
     const flush = () => {
-      if (pending.length >= 3 && pending.filter((t) => known(t.n)).length * 3 >= pending.length * 2) {
-        // A run of real words the model left out
+      // A run of real words the model left out. One or two words count too ("hökm sürür" read as
+      // "hökmdür", "“İqbalnamə”də" split by Tesseract as "“İqbalnamə” də"): left unmarked they were
+      // dropped without a trace, so a word the model ran together or skipped never reached a check.
+      const real = pending.filter((t) => known(t.n)).length;
+      if (pending.length >= 3 ? real * 3 >= pending.length * 2 : pending.length > 0 && real === pending.length) {
         const extra = `⟦+${pending.map((t) => t.text).join(' ')}⟧`;
         const at = after ?? a[0] ?? A.toks[i2];
         if (at) set(at, after ? `${A.cells[at.line][at.idx]} ${extra}` : `${extra} ${A.cells[at.line][at.idx]}`);
