@@ -360,7 +360,6 @@ export const MISSING: Missing[] = [
   { name: 'Mübariz Örən', years: 'd. 1967', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
-  { name: 'Cəlal Bərgüşad', years: '1924–1996', era: 'thaw', branch: 'prose' },
 ];
 
 // ── placement ───────────────────────────────────────────────────────────────
