@@ -1222,7 +1222,7 @@
     },
     "skipSources": ["wikisource-az-29526", "wikisource-az-29527"],
     "collections": [],
-    "transcribed": [{"file": "vurgun-secilmis-eserleri-iv.md", "bibid": 7504, "sections": [{"first": "Vaqif", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}, {"first": "Fərhad və Şirin", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}, {"first": "İnsan", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}]}]
+    "transcribed": [{"file": "vurgun-secilmis-eserleri-v.md", "bibid": 7507, "sections": [{"first": "Şeirdə səmimiyyət", "collection": "vurgun-secilmis-eserleri-bes-cildde-v-cild", "titleAz": "Seçilmiş əsərləri. Beş cilddə. V cild", "genre": "ESSAY", "layout": "prose"}]}, {"file": "vurgun-secilmis-eserleri-iv.md", "bibid": 7504, "sections": [{"first": "Vaqif", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}, {"first": "Fərhad və Şirin", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}, {"first": "İnsan", "collection": "vurgun-pyesler", "titleAz": "Pyeslər", "genre": "PLAY", "layout": "play"}]}]
   },
   {
     "slug": "qatran",
