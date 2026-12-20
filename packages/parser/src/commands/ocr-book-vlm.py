@@ -46,7 +46,15 @@ def blank(path: str) -> bool:
     im = Image.open(path).convert("L")
     im.thumbnail((600, 600))
     hist = im.histogram()
-    return sum(hist[:100]) / sum(hist) < 0.003
+    total = sum(hist)
+    # ink darker than the paper by a margin, not darker than a fixed grey: some prints' ink is mid-grey
+    acc, median = 0, 255
+    for v, n in enumerate(hist):
+        acc += n
+        if acc * 2 >= total:
+            median = v
+            break
+    return sum(hist[: max(100, median - 70)]) / total < 0.003
 
 
 def page_for_model(path: str, tmp: str) -> str:
