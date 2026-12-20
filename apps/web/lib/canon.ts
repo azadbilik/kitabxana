@@ -252,7 +252,6 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
 export const GAPS: Record<string, string> = {
   fuzuli: 'Ərəbcə divan',
   'cahansah-heqiqi': 'Farsca divan (116 qəzəl)',
-  'sari-asiq': 'Bayatıların çoxu',
   talibov: '«Kitabi-Əhməd»in I cildi',
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
