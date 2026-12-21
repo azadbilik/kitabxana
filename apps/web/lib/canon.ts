@@ -285,7 +285,6 @@ export const MISSING: Missing[] = [
   // khanates
   // enlightenment
   { name: 'Mirzə Cəfər Topçubaşov', years: '1790–1869', era: 'enlightenment', branch: 'prose' },
-  { name: 'Mirzə Ağa Təbrizi', years: 'XIX əsr', era: 'enlightenment', branch: 'prose', note: 'İlk pyeslər fars dilində' },
   // mollanasreddin
   // soviet
   // emigration
