@@ -353,7 +353,6 @@ export const MISSING: Missing[] = [
   { name: 'Məmmədağa Sultanov', years: '1910–1991', era: 'thaw', branch: 'poetry' },
   { name: 'Həmid Herisçi', years: 'd. 1961', era: 'independence', branch: 'prose' },
   { name: 'Eldar İsgəndərzadə', years: 'd. 1964', era: 'independence', branch: 'poetry' },
-  { name: 'Faiq Balabəyli', years: 'd. 1964', era: 'independence', branch: 'poetry' },
   { name: 'Mübariz Örən', years: 'd. 1967', era: 'independence', branch: 'prose' },
   { name: 'Akif Əli', years: 'd. 1952', era: 'independence', branch: 'prose' },
   // Third pass (2026-11-20): names neither on the site nor above, each checked on its az.wikipedia page
