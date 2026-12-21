@@ -618,3 +618,42 @@ model ReadingListItem {
   @@unique([listId, collectionId])
   @@index([listId, order])
 }
+
+// ── TEXT DONATIONS ────────────────────────────
+
+enum DonationStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+}
+
+/// Writing people give to the open Azerbaijani corpus from the form on azadbilik.org/bagisla,
+/// dedicated to the public domain (CC0). Editors read each one before it goes into a release.
+/// Kept: the text, what the donor chose to say about it, and the version of the consent they
+/// agreed to. Not kept: the sender's address (the rate limit holds it in memory only).
+model TextDonation {
+  id String @id @default(cuid())
+
+  text  String  @db.Text
+  title String?
+  /// letter, essay, story, diary, poem, memoir, message, other
+  kind  String
+  /// LATIN, CYRILLIC or ARABIC: the script the text is written in
+  script String @default("LATIN")
+  /// Where the writer grew up, for dialect; free text
+  region      String?
+  yearWritten Int?
+  /// Only to reach the donor about this text; never published
+  email String?
+
+  /// Date of the consent text the donor agreed to (azadbilik.org/bagisla)
+  consentVersion String
+
+  status     DonationStatus @default(PENDING)
+  reviewNote String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, createdAt])
+}

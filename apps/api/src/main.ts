@@ -35,6 +35,8 @@ async function bootstrap() {
   // a public peer's do not (see clientIp for how the visitor's address is found)
   app.set('trust proxy', 'loopback, linklocal, uniquelocal');
   app.useBodyParser('json', { limit: '2mb' });
+  // The text donation form (donations/) posts a plain HTML form of up to 50,000 characters
+  app.useBodyParser('urlencoded', { limit: '1mb', extended: false });
   app.useGlobalPipes(
     new ValidationPipe({
       whitelist: true,

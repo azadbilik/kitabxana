@@ -19,6 +19,7 @@ import { DownloadsModule } from './downloads/downloads.module';
 import { AccountModule } from './account/account.module';
 import { LibraryModule } from './library/library.module';
 import { TelegramModule } from './telegram/telegram.module';
+import { DonationsModule } from './donations/donations.module';
 import { validateEnv } from './common/env';
 import { PrismaExceptionFilter } from './common/filters/prisma-exception.filter';
 import { HealthController } from './common/health.controller';
@@ -45,6 +46,7 @@ import { CleanupService } from './common/services/cleanup.service';
     DownloadsModule,
     AccountModule,
     LibraryModule,
+    DonationsModule,
     TelegramModule,
   ],
   controllers: [HealthController],
