@@ -375,6 +375,9 @@
         "QASIDA": "Qasida",
         "MURABBA": "Murabba",
         "FREE_VERSE": "Free verse",
+        "QOSMA": "Qoshma",
+        "GERAYLI": "Gerayli",
+        "BAYATI": "Bayati",
         "OTHER": "Other"
       },
       "ttype": {
@@ -427,7 +430,10 @@
       "MASNAVI": "Masnavi: a long poem in self-rhyming couplets, usually an epic or a tale.",
       "RUBAI": "Rubai: a philosophical quatrain; lines one, two and four rhyme.",
       "QASIDA": "Qasida: a long, formal poem of praise or counsel.",
-      "MURABBA": "Murabba: a poem in four-line stanzas."
+      "MURABBA": "Murabba: a poem in four-line stanzas.",
+      "QOSMA": "Qoshma: the main form of ashiq poetry; four-line stanzas of eleven syllables, each stanza's last line rhyming with the first stanza.",
+      "GERAYLI": "Gerayli: ashiq poetry in four-line stanzas of eight syllables, rhymed as in the qoshma.",
+      "BAYATI": "Bayati: a four-line folk poem of seven syllables; the first, second and fourth lines rhyme."
     },
     "form_plural": {
       "GHAZAL": "Ghazals",

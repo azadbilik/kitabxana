@@ -160,7 +160,7 @@ function chooseTranslation(
   return { shown, view, choices, parallelHref, versions, translated: all.length > 0, withOriginal };
 }
 
-const GLOSSED_FORMS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA', 'MURABBA'];
+const GLOSSED_FORMS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA', 'MURABBA', 'QOSMA', 'GERAYLI', 'BAYATI'];
 // Fallback collection names for imports still titled by their slug
 const FORM_PLURALS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA'];
 

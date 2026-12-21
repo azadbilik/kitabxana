@@ -33,6 +33,9 @@ export const POEM_FORMS = [
   'QASIDA',
   'MURABBA',
   'FREE_VERSE',
+  'QOSMA',
+  'GERAYLI',
+  'BAYATI',
   'OTHER',
 ] as const;
 export type PoemForm = (typeof POEM_FORMS)[number];

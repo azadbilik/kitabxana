@@ -48,7 +48,7 @@ interface WorksResponse {
 }
 
 const GENRE_FILTERS = ['POEM', 'PROSE', 'PLAY', 'ESSAY'];
-const FORM_FILTERS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA', 'MURABBA', 'OTHER'];
+const FORM_FILTERS = ['GHAZAL', 'MASNAVI', 'RUBAI', 'QASIDA', 'MURABBA', 'QOSMA', 'GERAYLI', 'BAYATI', 'FREE_VERSE', 'OTHER'];
 
 /**
  * Orders of the list. The default takes the most-read work of each author in turn, most-read

@@ -27,6 +27,9 @@ export const FORM_SLUGS: Record<string, string> = {
   QASIDA: 'qeside',
   MURABBA: 'murebbe',
   FREE_VERSE: 'serbest',
+  QOSMA: 'qosma',
+  GERAYLI: 'gerayli',
+  BAYATI: 'bayati',
   OTHER: 'diger',
 };
 

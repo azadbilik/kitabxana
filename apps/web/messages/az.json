@@ -375,6 +375,9 @@
         "QASIDA": "Qəsidə",
         "MURABBA": "Mürəbbe",
         "FREE_VERSE": "Sərbəst şeir",
+        "QOSMA": "Qoşma",
+        "GERAYLI": "Gəraylı",
+        "BAYATI": "Bayatı",
         "OTHER": "Digər"
       },
       "ttype": {
@@ -427,7 +430,10 @@
       "MASNAVI": "Məsnəvi: hər beyti öz qafiyəsi ilə gələn uzun nəzm, adətən dastan və ya hekayə.",
       "RUBAI": "Rübai: dörd misralıq fəlsəfi şeir; birinci, ikinci və dördüncü misralar qafiyələnir.",
       "QASIDA": "Qəsidə: təntənəli, uzun lirik şeir; mədh və ya öyüd üçün yazılır.",
-      "MURABBA": "Mürəbbe: dörd misralı bəndlərdən ibarət şeir."
+      "MURABBA": "Mürəbbe: dörd misralı bəndlərdən ibarət şeir.",
+      "QOSMA": "Qoşma: aşıq şeirinin əsas forması; on bir hecalı dörd misralıq bəndlər, hər bəndin son misrası birinci bəndlə qafiyələnir.",
+      "GERAYLI": "Gəraylı: səkkiz hecalı dörd misralıq bəndlərdən qurulan aşıq şeiri; qafiyə qoşmadakı kimidir.",
+      "BAYATI": "Bayatı: yeddi hecalı dörd misralıq xalq şeiri; birinci, ikinci və dördüncü misralar qafiyələnir."
     },
     "form_plural": {
       "GHAZAL": "Qəzəllər",

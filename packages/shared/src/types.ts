@@ -29,6 +29,9 @@ export type PoemForm =
   | 'QASIDA'
   | 'MURABBA'
   | 'FREE_VERSE'
+  | 'QOSMA'
+  | 'GERAYLI'
+  | 'BAYATI'
   | 'OTHER';
 
 export type AuthorType =
