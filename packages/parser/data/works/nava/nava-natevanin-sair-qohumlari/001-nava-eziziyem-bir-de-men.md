@@ -1,6 +1,6 @@
 ---
 slug: nava-eziziyem-bir-de-men
-sourceId: anl-118099-t1
+sourceId: anl-118099-nava-t1
 titleAz: 'Əziziyəm, bir də mən'
 authorSlug: nava
 collectionSlug: nava-natevanin-sair-qohumlari

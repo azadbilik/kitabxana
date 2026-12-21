@@ -1,6 +1,6 @@
 ---
 slug: bedircahan-beyim-goresen-dilberimin-bunca-temennasi-nedir
-sourceId: anl-118099-t2
+sourceId: anl-118099-bedircahan-beyim-t2
 titleAz: Görəsən dilbərimin bunca təmənnası nədir
 authorSlug: bedircahan-beyim
 collectionSlug: bedircahan-beyim-natevanin-sair-qohumlari

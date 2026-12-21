@@ -1,6 +1,6 @@
 ---
 slug: mirze-memmedqulu-tebib-perisan-zulfun-meh-uzre-canan-sayeban-eyler
-sourceId: anl-118099-t1
+sourceId: anl-118099-mirze-memmedqulu-tebib-t1
 titleAz: Pərişan zülfün məh üzrə canan sayəban eylər
 authorSlug: mirze-memmedqulu-tebib
 collectionSlug: mirze-memmedqulu-tebib-natevanin-sair-qohumlari

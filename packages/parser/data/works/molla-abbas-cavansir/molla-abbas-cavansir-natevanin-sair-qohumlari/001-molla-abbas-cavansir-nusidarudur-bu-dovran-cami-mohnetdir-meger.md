@@ -1,6 +1,6 @@
 ---
 slug: molla-abbas-cavansir-nusidarudur-bu-dovran-cami-mohnetdir-meger
-sourceId: anl-118099-t1
+sourceId: anl-118099-molla-abbas-cavansir-t1
 titleAz: 'Nuşidarudur bu dövran, cami-möhnətdir məgər'
 authorSlug: molla-abbas-cavansir
 collectionSlug: molla-abbas-cavansir-natevanin-sair-qohumlari

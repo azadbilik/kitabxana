@@ -1,6 +1,6 @@
 ---
 slug: molla-abbas-cavansir-gul-deyil-metlubumuz-gulsende-cun-tutduq-veten
-sourceId: anl-118099-t3
+sourceId: anl-118099-molla-abbas-cavansir-t3
 titleAz: 'Gül deyil mətlubumuz, gülşəndə çün tutduq vətən'
 authorSlug: molla-abbas-cavansir
 collectionSlug: molla-abbas-cavansir-natevanin-sair-qohumlari

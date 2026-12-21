@@ -1,6 +1,6 @@
 ---
 slug: govher-aga-arizin-gormek-eger-muskil-olur-dunyada
-sourceId: anl-118099-t1
+sourceId: anl-118099-govher-aga-t1
 titleAz: Arizin görmək əgər müşkil olur dünyada
 authorSlug: govher-aga
 collectionSlug: govher-aga-natevanin-sair-qohumlari

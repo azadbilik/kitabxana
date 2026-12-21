@@ -1,13 +1,13 @@
 ---
 slug: zakir-car-hekimlerinin-rusvetxorlugu-haqqinda
-sourceId: anl-118099-t2
+sourceId: anl-118099-zakir-t1
 titleAz: Çar həkimlərinin rüşvətxorluğu haqqında
 authorSlug: zakir
 collectionSlug: zakir-natevanin-sair-qohumlari
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-order: 2
+order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=118099&pno=26'
 status: DRAFT
 ---

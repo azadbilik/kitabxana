@@ -1,6 +1,6 @@
 ---
 slug: molla-abbas-cavansir-ruxun-sethinde-xetti-husn-kim-levhu-qelem-yazmis
-sourceId: anl-118099-t2
+sourceId: anl-118099-molla-abbas-cavansir-t2
 titleAz: 'Rüxün səthində xətti-hüsn kim, ləvhü qələm yazmış'
 authorSlug: molla-abbas-cavansir
 collectionSlug: molla-abbas-cavansir-natevanin-sair-qohumlari

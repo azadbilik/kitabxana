@@ -1,6 +1,6 @@
 ---
 slug: mehdiqulu-xan-vefa-gul-geldi-gelmedi-xeber-ol-gulzarden
-sourceId: anl-118099-t2
+sourceId: anl-118099-mehdiqulu-xan-vefa-t2
 titleAz: 'Gül gəldi, gəlmədi xəbər ol gülzardən'
 authorSlug: mehdiqulu-xan-vefa
 collectionSlug: mehdiqulu-xan-vefa-natevanin-sair-qohumlari

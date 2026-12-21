@@ -1,6 +1,6 @@
 ---
 slug: xanbike-xanim-ikinci-mektub
-sourceId: anl-118099-t2
+sourceId: anl-118099-xanbike-xanim-t2
 titleAz: İkinci məktub
 authorSlug: xanbike-xanim
 collectionSlug: xanbike-xanim-natevanin-sair-qohumlari

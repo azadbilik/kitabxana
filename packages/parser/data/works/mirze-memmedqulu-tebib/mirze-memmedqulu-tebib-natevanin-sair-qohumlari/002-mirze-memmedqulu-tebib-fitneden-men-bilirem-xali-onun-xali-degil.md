@@ -1,6 +1,6 @@
 ---
 slug: mirze-memmedqulu-tebib-fitneden-men-bilirem-xali-onun-xali-degil
-sourceId: anl-118099-t2
+sourceId: anl-118099-mirze-memmedqulu-tebib-t2
 titleAz: 'Fitnədən mən bilirəm, xali onun xali dəgil'
 authorSlug: mirze-memmedqulu-tebib
 collectionSlug: mirze-memmedqulu-tebib-natevanin-sair-qohumlari

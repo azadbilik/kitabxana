@@ -1,6 +1,6 @@
 ---
 slug: mehdiqulu-xan-vefa-qarabag-icre-bu-tenhaliga-sebru-qerarim-yox
-sourceId: anl-118099-t1
+sourceId: anl-118099-mehdiqulu-xan-vefa-t1
 titleAz: Qarabağ içrə bu tənhalığa səbrü qərarım yox
 authorSlug: mehdiqulu-xan-vefa
 collectionSlug: mehdiqulu-xan-vefa-natevanin-sair-qohumlari

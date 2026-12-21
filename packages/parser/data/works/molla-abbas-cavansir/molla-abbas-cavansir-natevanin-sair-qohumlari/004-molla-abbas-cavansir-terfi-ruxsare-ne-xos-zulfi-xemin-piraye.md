@@ -1,6 +1,6 @@
 ---
 slug: molla-abbas-cavansir-terfi-ruxsare-ne-xos-zulfi-xemin-piraye
-sourceId: anl-118099-t4
+sourceId: anl-118099-molla-abbas-cavansir-t4
 titleAz: Tərfi-ruxsarə nə xoş zülfi-xəmin pirayə
 authorSlug: molla-abbas-cavansir
 collectionSlug: molla-abbas-cavansir-natevanin-sair-qohumlari

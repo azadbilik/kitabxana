@@ -126,14 +126,24 @@ export const scrapeTranscribedCommand = new Command('scrape-transcribed')
   .requiredOption('--author <slug>', 'Author slug, with a "transcribed" entry in authors.json')
   .option('--dry-run', 'Print the plan without writing files')
   .action((opts: { author: string; dryRun?: boolean }) => {
-    const cfg = (JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/authors.json'), 'utf-8')) as AuthorConfig[])
-      .find((a) => a.slug === opts.author);
+    const all = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'config/authors.json'), 'utf-8')) as AuthorConfig[];
+    const cfg = all.find((a) => a.slug === opts.author);
     if (!cfg?.transcribed) {
       console.error(`No transcribed config for "${opts.author}"`);
       process.exit(1);
     }
     // One book or several (one per volume): slugs and collection order run on across them
     const books = [cfg.transcribed].flat();
+
+    // Works are numbered per author ("-t1", "-t2"…), so two authors drawing on one book under the same
+    // stem would share sourceIds, and importing the second would take over the first's works
+    for (const book of books) {
+      const clash = all.find((a) => a.slug !== cfg.slug && [a.transcribed ?? []].flat().some((b) => sourceKey(b) === sourceKey(book)));
+      if (clash) {
+        console.error(`"${opts.author}" and "${clash.slug}" both take their works from ${sourceKey(book)}: give each a "sourceKey" of its own`);
+        process.exit(1);
+      }
+    }
 
     // Slugs the author's works from other sources hold ("Ayrı söhbət" is also a feuilleton in another book)
     const own = books.map((b) => `${sourceKey(b)}-t`);

@@ -1,6 +1,6 @@
 ---
 slug: xanbike-xanim-xursidbanu-natevana-mektub
-sourceId: anl-118099-t1
+sourceId: anl-118099-xanbike-xanim-t1
 titleAz: Xurşidbanu Natəvana məktub
 authorSlug: xanbike-xanim
 collectionSlug: xanbike-xanim-natevanin-sair-qohumlari

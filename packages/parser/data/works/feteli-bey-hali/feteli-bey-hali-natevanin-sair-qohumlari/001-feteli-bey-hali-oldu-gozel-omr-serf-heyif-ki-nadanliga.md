@@ -1,6 +1,6 @@
 ---
 slug: feteli-bey-hali-oldu-gozel-omr-serf-heyif-ki-nadanliga
-sourceId: anl-118099-t1
+sourceId: anl-118099-feteli-bey-hali-t1
 titleAz: 'Oldu gözəl ömr sərf, heyif ki, nadanlığa'
 authorSlug: feteli-bey-hali
 collectionSlug: feteli-bey-hali-natevanin-sair-qohumlari

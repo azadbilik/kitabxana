@@ -1,6 +1,6 @@
 ---
 slug: molla-abbas-cavansir-nece-dildadeyem-men-bu-dilim-dildarden-doymaz
-sourceId: anl-118099-t5
+sourceId: anl-118099-molla-abbas-cavansir-t5
 titleAz: 'Necə dildadəyəm mən, bu dilim dildardən doymaz'
 authorSlug: molla-abbas-cavansir
 collectionSlug: molla-abbas-cavansir-natevanin-sair-qohumlari

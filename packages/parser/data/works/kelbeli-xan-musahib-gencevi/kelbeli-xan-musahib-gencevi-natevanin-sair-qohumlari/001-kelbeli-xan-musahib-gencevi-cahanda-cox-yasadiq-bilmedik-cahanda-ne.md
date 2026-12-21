@@ -1,6 +1,6 @@
 ---
 slug: kelbeli-xan-musahib-gencevi-cahanda-cox-yasadiq-bilmedik-cahanda-ne
-sourceId: anl-118099-t1
+sourceId: anl-118099-kelbeli-xan-musahib-gencevi-t1
 titleAz: 'Cahanda çox yaşadıq, bilmədik cahanda nə var'
 authorSlug: kelbeli-xan-musahib-gencevi
 collectionSlug: kelbeli-xan-musahib-gencevi-natevanin-sair-qohumlari

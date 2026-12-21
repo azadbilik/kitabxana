@@ -1,6 +1,6 @@
 ---
 slug: bedircahan-beyim-ya-reb-ussaqi-ne-ucun-yaratdin
-sourceId: anl-118099-t1
+sourceId: anl-118099-bedircahan-beyim-t1
 titleAz: 'Ya rəb, üşşaqi nə üçün yaratdın'
 authorSlug: bedircahan-beyim
 collectionSlug: bedircahan-beyim-natevanin-sair-qohumlari

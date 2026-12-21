@@ -1,6 +1,6 @@
 ---
 slug: hamid-xviii-seyfelmuluk
-sourceId: anl-181181-t1
+sourceId: anl-181181-hamid-xviii-t1
 titleAz: Seyfəlmülük
 authorSlug: hamid-xviii
 collectionSlug: hamid-xviii-seyfelmuluk
