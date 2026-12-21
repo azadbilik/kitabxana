@@ -1,6 +1,6 @@
 ---
-pretty_name: Kitabxana — public-domain Azerbaijani literature
-license: cc0-1.0
+pretty_name: Kitabxana — open Azerbaijani literature
+{{licenseYaml}}
 language:
 {{languageYaml}}
 task_categories:
@@ -31,9 +31,9 @@ configs:
     path: authors.jsonl
 ---
 
-# Kitabxana: Public-Domain Azerbaijani Literature
+# Kitabxana: Open Azerbaijani Literature
 
-The public-domain part of [kitabxana.az](https://kitabxana.az), an online library of Azerbaijani literature run by the [Azad Bilik project](https://azadbilik.org). It holds {{works}} works by {{authors}} authors, {{words}} words in all, from {{earliest}} to the first half of the 20th century, each with its author, date, genre and the edition it was taken from. It also holds {{translations}} translations in the public domain, aligned to their originals.
+The part of [kitabxana.az](https://kitabxana.az), an online library of Azerbaijani literature run by the [Azad Bilik project](https://azadbilik.org), that anyone may reuse. It holds {{works}} works by {{authors}} authors, {{words}} words in all, from {{earliest}} to the first half of the 20th century, each with its author, date, genre and the edition it was taken from. It also holds {{translations}} translations in the public domain, aligned to their originals.
 
 Azerbaijani has little clean, well-described text online. Most of what exists is web crawl. This dataset adds the literature: classical poetry, plays, prose and journalism, in the spelling of the editions they come from.
 
@@ -71,6 +71,7 @@ Persian makes up much of the dataset because many classical Azerbaijani poets (N
 | `slug`, `url` | The work's page on kitabxana.az |
 | `title`, `title_ru`, `title_en`, `title_fa` | Title in Azerbaijani, and in other languages where known |
 | `author`, `author_name`, `author_died_year` | Author slug (joins `authors.slug`), name, year of death |
+| `license`, `attribution` | `public-domain`, or the open licence the rights holders granted (`CC0-1.0`, `CC-BY-4.0`) with the credit line to print |
 | `collection`, `collection_title`, `order` | The book or cycle the work belongs to, and its place in it |
 | `language`, `language_variant`, `script` | ISO 639-3 code, the library's own language code (`AZ_LATIN`, `AZ_ARABIC`, `FA`…), ISO 15924 script |
 | `genre`, `form` | `POEM`, `PROSE`, `PLAY`…; for poems the form where known (`GHAZAL`, `RUBAI`…) |
@@ -81,7 +82,7 @@ Persian makes up much of the dataset because many classical Azerbaijani poets (N
 
 **translations** has `id`, `work_slug` (the original in `works`; `work_id_in_dataset` is null when the original isn't included), `source_language_variant`, `language`, `language_variant`, `script`, `type`, `translator`, `year`, `source_note`, `transcription`, `needs_review`, `words` and `text`.
 
-**authors** has `slug`, names in Azerbaijani, Russian, English and Persian, birth and death years (with `_approx` flags), `type`, `period`, `writing_langs`, `wikidata_id` and `public_domain`. Biographies are left out: they come from Wikipedia under CC BY-SA.
+**authors** has `slug`, names in Azerbaijani, Russian, English and Persian, birth and death years (with `_approx` flags), `type`, `period`, `writing_langs`, `wikidata_id`, `public_domain` and `license`. Biographies are left out: they come from Wikipedia under CC BY-SA.
 
 ## How the Texts Were Made
 
@@ -98,7 +99,7 @@ Spelling follows the source edition, so texts printed in the 1920s–30s Latin a
 ## Rights
 
 - **Texts.** A work is included only if its author died more than 70 years before {{year}} (life + 70, the rule kitabxana.az uses for its downloads). Authors with no death year count only if they were born, or active, long enough ago that no one could still hold rights. Translations are included only when the translator also passes that test: {{translatorList}}.
-- **Left out** of this release, though readable on kitabxana.az: {{excludedWorks}} works whose authors died too recently, all translations by modern translators, and folk literature taken from modern anthologies, where the collectors may hold rights.
+{{permittedLine}}- **Left out** of this release, though readable on kitabxana.az: {{excludedWorks}} works whose authors died too recently, all translations by modern translators, and folk literature taken from modern anthologies, where the collectors may hold rights.
 - **Editions.** Many texts come from 20th-century editions of older works (Soviet-era editions, 2004–2005 state reprints). The texts are public domain. A few countries also protect critical editions for a limited time. `source_note` names the edition of every row.
 - **Other projects' texts.** Persian texts come from [Ganjoor](https://ganjoor.net) and many Azerbaijani texts from [Azerbaijani Wikisource](https://az.wikisource.org). The works are public domain, and `source_note` links each one to its page there.
 - **This compilation**, its metadata and the fields the project added are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Credit to kitabxana.az is welcome but not required.

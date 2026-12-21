@@ -163,6 +163,55 @@ function centuryOf(a: Fm): number | null {
   return total;
 }
 
+const OPEN_LICENSES = new Set(['CC0-1.0', 'CC-BY-4.0']);
+
+interface Grant {
+  license: string;
+  attribution: string | null;
+}
+
+/** RFC 4180-ish: quoted fields, doubled quotes, commas and newlines inside quotes */
+function parseCsv(text: string): Record<string, string>[] {
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let cell = '';
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') quoted = false;
+      else cell += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') { row.push(cell); cell = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i++;
+      row.push(cell); cell = '';
+      if (row.some((v) => v !== '')) rows.push(row);
+      row = [];
+    } else cell += c;
+  }
+  row.push(cell);
+  if (row.some((v) => v !== '')) rows.push(row);
+  const [head, ...body] = rows;
+  return (body ?? []).map((r) => Object.fromEntries((head ?? []).map((h, i) => [h.trim(), (r[i] ?? '').trim()])));
+}
+
+/**
+ * Authors whose rights holders granted an open licence: rows of kind `author` in the korpus
+ * repository's permissions/register.csv, keyed by kitabxana author slug. A licence other than
+ * CC0 or CC BY (or `withdrawn`) grants nothing.
+ */
+function readGrants(file: string | undefined): Map<string, Grant> {
+  const grants = new Map<string, Grant>();
+  if (!file) return grants;
+  for (const row of parseCsv(fs.readFileSync(file, 'utf8'))) {
+    if (row.kind !== 'author' || !row.covers || !OPEN_LICENSES.has(row.license)) continue;
+    grants.set(row.covers, { license: row.license, attribution: row.attribution || null });
+  }
+  return grants;
+}
+
 /** Sources whose text another project edited; a work's sourceId starts with one of these */
 const DIGITAL_EDITIONS = ['ganjoor-', 'wikisource-', 'omarfaig-', 'shamela-', 'ergin-'];
 const WEB_TEXTS = ['azerall-', 'qanun-'];
@@ -252,8 +301,13 @@ export const exportDatasetCommand = new Command('export-dataset')
   .description('Write the public-domain texts as an open dataset (JSONL) for language work')
   .option('--out <dir>', 'output directory', path.join(REPO_DIR, 'dataset'))
   .option('--year <n>', 'year the copyright rule is checked against', String(new Date().getFullYear()))
-  .action((opts: { out: string; year: string }) => {
+  .option('--permissions <csv>', "the korpus repository's permissions/register.csv: authors under copyright whose rights holders granted an open licence")
+  .action((opts: { out: string; year: string; permissions?: string }) => {
     const year = Number(opts.year);
+    const grants = readGrants(opts.permissions);
+    for (const slug of grants.keys()) if (!fs.existsSync(path.join(DATA_DIR, 'authors', `${slug}.md`))) {
+      throw new Error(`permissions: no kitabxana author "${slug}"`);
+    }
     fs.mkdirSync(opts.out, { recursive: true });
 
     // ── authors ──
@@ -282,6 +336,7 @@ export const exportDatasetCommand = new Command('export-dataset')
           writing_langs: a.writingLangs ?? [],
           wikidata_id: a.wikidataId ?? null,
           public_domain: pdAuthor(a),
+          license: pdAuthor(a) ? 'public-domain' : grants.get(a.slug)?.license ?? null,
         }) + '\n',
       );
     }
@@ -297,11 +352,14 @@ export const exportDatasetCommand = new Command('export-dataset')
     const excluded: string[] = ['kind,id,author,reason'];
     const stats = {
       year,
-      works: { included: 0, words: 0, byLang: {} as Record<string, number>, wordsByLang: {} as Record<string, number>, bySource: {} as Record<string, number>, byGenre: {} as Record<string, number>, byTranscription: {} as Record<string, number>, needsReview: {} as Record<string, number>, authors: 0 },
+      works: { included: 0, words: 0, byLang: {} as Record<string, number>, wordsByLang: {} as Record<string, number>, bySource: {} as Record<string, number>, byGenre: {} as Record<string, number>, byTranscription: {} as Record<string, number>, needsReview: {} as Record<string, number>, byLicense: {} as Record<string, number>, authors: 0 },
       translations: { included: 0, words: 0, byPair: {} as Record<string, number>, byTranslator: {} as Record<string, number>, byTranscription: {} as Record<string, number>, needsReview: {} as Record<string, number> },
       excluded: { works: {} as Record<string, number>, translations: {} as Record<string, number> },
     };
     const includedAuthors = new Set<string>();
+    // Words and needs_review values per transcription, for the card
+    const trWords: Record<string, number> = {};
+    const trReview: Record<string, Set<string>> = {};
     const workProv = workProvenanceIndex();
     const translationProv = translationProvenanceIndex();
 
@@ -316,7 +374,7 @@ export const exportDatasetCommand = new Command('export-dataset')
       if (fm.hold) reason = 'held';
       else if (!author) reason = 'unknown author';
       else if (!body) reason = 'translation only';
-      else if (!pdAuthor(author)) reason = 'author not public domain';
+      else if (!pdAuthor(author) && !grants.has(fm.authorSlug)) reason = 'author not public domain';
       workIndex.set(fm.slug, { lang: fm.originalLang, included: !reason, author: fm.authorSlug });
       if (reason) {
         excluded.push(['work', id, fm.authorSlug, reason].map(csvCell).join(','));
@@ -339,6 +397,8 @@ export const exportDatasetCommand = new Command('export-dataset')
           author: fm.authorSlug,
           author_name: author!.nameAz,
           author_died_year: author!.diedYear ?? null,
+          license: pdAuthor(author) ? 'public-domain' : grants.get(fm.authorSlug)!.license,
+          attribution: pdAuthor(author) ? null : grants.get(fm.authorSlug)!.attribution,
           collection: fm.collectionSlug ?? null,
           collection_title: collection?.titleAz ?? null,
           order: fm.order ?? null,
@@ -358,6 +418,9 @@ export const exportDatasetCommand = new Command('export-dataset')
         }) + '\n',
       );
       count(stats.works.byTranscription, prov.transcription);
+      count(trWords, prov.transcription, n);
+      (trReview[prov.transcription] ??= new Set()).add(String(prov.needs_review));
+      count(stats.works.byLicense, pdAuthor(author) ? 'public-domain' : grants.get(fm.authorSlug)!.license);
       count(stats.works.needsReview, String(prov.needs_review));
       includedAuthors.add(fm.authorSlug);
       stats.works.included++;
@@ -386,7 +449,7 @@ export const exportDatasetCommand = new Command('export-dataset')
       else if (!body) reason = 'empty';
       else if (!translatorPd.has(fm.translator)) reason = 'translator not checked';
       else if (!translatorPd.get(fm.translator)) reason = 'translator not public domain';
-      else if (!pdAuthor(authors.get(work.author))) reason = 'author not public domain';
+      else if (!pdAuthor(authors.get(work.author)) && !grants.has(work.author)) reason = 'author not public domain';
       if (reason) {
         excluded.push(['translation', id, fm.translator ?? '', reason].map(csvCell).join(','));
         count(stats.excluded.translations, reason);
@@ -428,14 +491,6 @@ export const exportDatasetCommand = new Command('export-dataset')
     // ── dataset card ──
     const centuries = [...includedAuthors].map((slug) => centuryOf(authors.get(slug)!)).filter((c): c is number => c != null);
     const byTr = stats.works.byTranscription;
-    const trWords: Record<string, number> = {};
-    const trReview: Record<string, Set<string>> = {};
-    for (const line of fs.readFileSync(path.join(opts.out, 'works.jsonl'), 'utf8').split('\n')) {
-      if (!line) continue;
-      const r = JSON.parse(line);
-      count(trWords, r.transcription, r.words);
-      (trReview[r.transcription] ??= new Set()).add(String(r.needs_review));
-    }
     const langs = Object.keys(stats.works.byLang).sort((x, y) => stats.works.wordsByLang[y] - stats.works.wordsByLang[x]);
     const hfLangs = [...new Set([...langs, ...Object.keys(stats.translations.byPair).map((p) => p.split('→')[1])].map((l) => HF_LANG[ISO[l]]).filter(Boolean))];
     const vars: Record<string, string> = {
@@ -450,6 +505,15 @@ export const exportDatasetCommand = new Command('export-dataset')
       excludedWorks: fmt(stats.excluded.works['author not public domain'] ?? 0),
       arabicScriptWorks: fmt(stats.works.byLang.AZ_ARABIC ?? 0),
       unknownWorks: fmt(byTr.unknown ?? 0),
+      licenseYaml: stats.works.byLicense['CC-BY-4.0']
+        ? 'license: other\nlicense_name: public-domain-cc0-and-cc-by-4.0\nlicense_link: README.md'
+        : 'license: cc0-1.0',
+      permittedLine: (() => {
+        const n = (stats.works.byLicense['CC0-1.0'] ?? 0) + (stats.works.byLicense['CC-BY-4.0'] ?? 0);
+        if (!n) return '';
+        const who = [...includedAuthors].filter((slug) => !pdAuthor(authors.get(slug))).length;
+        return `- **Permitted works.** ${fmt(n)} works by ${fmt(who)} ${who === 1 ? 'author' : 'authors'} still under copyright are included because their rights holders granted an open licence in writing: CC0 or CC BY 4.0, as each row's \`license\` says. Credit CC BY rows as their \`attribution\` says.\n`;
+      })(),
       earliest: centuries.length ? `the ${ordinal(Math.min(...centuries))} century` : 'the classical period',
       translatorList: pdTranslators.filter((t) => stats.translations.byTranslator[t.name]).map((t) => `${t.name} (d. ${t.diedYear})`).join(', '),
       languageYaml: hfLangs.map((l) => `- ${l}`).join('\n'),
