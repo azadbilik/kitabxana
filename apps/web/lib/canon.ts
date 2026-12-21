@@ -278,7 +278,6 @@ export const MISSING: Missing[] = [
   { name: 'İsmail ibn Yasar', years: 'ö. ~750', era: 'early', branch: 'arabic' },
   // golden
   { name: 'Zülfüqar Şirvani', years: '1191–1290', era: 'golden', branch: 'persian' },
-  { name: 'Əbubəkr ibn Xosrov əl-Ustad', years: 'XII əsr', era: 'golden', branch: 'persian', note: '«Munisnamə»' },
   // sufi
   // safavid
   { name: 'Sultan Məhəmməd', years: 'XVI əsr', era: 'safavid', branch: 'poetry' },
