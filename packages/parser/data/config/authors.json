@@ -1482,104 +1482,119 @@
     "wikisource": {
       "az": "Qasım bəy Zakir"
     },
-    "transcribed": {
-      "file": "zakir-secilmis-eserleri.md",
-      "bibid": 8230,
-      "sections": [
-        {
-          "first": "Vilayətin məğşuşluğu haqqında",
-          "collection": "zakir-satirik-seirler",
-          "titleAz": "Tənqidi-satirik şeirlər",
-          "genre": "POEM",
-          "layout": "verse"
-        },
-        {
-          "first": "Aslan, qurd və çaqqal",
-          "collection": "zakir-temsiller",
-          "titleAz": "Təmsillər",
-          "genre": "POEM",
-          "layout": "verse"
-        },
-        {
-          "first": "Aşiq və məşuq haqqında",
-          "collection": "zakir-mesneviler",
-          "titleAz": "Mənzum hekayələr",
-          "genre": "POEM",
-          "layout": "verse"
-        },
-        {
-          "first": "Qoşmalar",
-          "collection": "zakir-qosmalar",
-          "titleAz": "Qoşmalar",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Təcnislər",
-          "collection": "zakir-tecnisler",
-          "titleAz": "Təcnislər",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Gəraylılar",
-          "collection": "zakir-gerayli",
-          "titleAz": "Gəraylılar",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Bayatılar",
-          "collection": "zakir-bayatilar",
-          "titleAz": "Bayatılar",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Qəzəllər",
-          "collection": "zakir-qezeller",
-          "titleAz": "Qəzəllər",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Müxəmməslər",
-          "collection": "zakir-muxemmesler",
-          "titleAz": "Müxəmməslər",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Müstəzadlar",
-          "collection": "zakir-mustezadlar",
-          "titleAz": "Müstəzadlar",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Tərcibəndlər və tərkibbəndlər",
-          "collection": "zakir-tercibendler",
-          "titleAz": "Tərcibəndlər və tərkibbəndlər",
-          "genre": "POEM",
-          "layout": "verse",
-          "stars": true
-        },
-        {
-          "first": "Qələtdir qocaya novcəvan sevmək",
-          "collection": "zakir-meiset-seirleri",
-          "titleAz": "Məişət şeirləri",
-          "genre": "POEM",
-          "layout": "verse"
-        }
-      ]
-    },
+    "transcribed": [
+      {
+        "file": "zakir-secilmis-eserleri.md",
+        "bibid": 8230,
+        "sections": [
+          {
+            "first": "Vilayətin məğşuşluğu haqqında",
+            "collection": "zakir-satirik-seirler",
+            "titleAz": "Tənqidi-satirik şeirlər",
+            "genre": "POEM",
+            "layout": "verse"
+          },
+          {
+            "first": "Aslan, qurd və çaqqal",
+            "collection": "zakir-temsiller",
+            "titleAz": "Təmsillər",
+            "genre": "POEM",
+            "layout": "verse"
+          },
+          {
+            "first": "Aşiq və məşuq haqqında",
+            "collection": "zakir-mesneviler",
+            "titleAz": "Mənzum hekayələr",
+            "genre": "POEM",
+            "layout": "verse"
+          },
+          {
+            "first": "Qoşmalar",
+            "collection": "zakir-qosmalar",
+            "titleAz": "Qoşmalar",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Təcnislər",
+            "collection": "zakir-tecnisler",
+            "titleAz": "Təcnislər",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Gəraylılar",
+            "collection": "zakir-gerayli",
+            "titleAz": "Gəraylılar",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Bayatılar",
+            "collection": "zakir-bayatilar",
+            "titleAz": "Bayatılar",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Qəzəllər",
+            "collection": "zakir-qezeller",
+            "titleAz": "Qəzəllər",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Müxəmməslər",
+            "collection": "zakir-muxemmesler",
+            "titleAz": "Müxəmməslər",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Müstəzadlar",
+            "collection": "zakir-mustezadlar",
+            "titleAz": "Müstəzadlar",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Tərcibəndlər və tərkibbəndlər",
+            "collection": "zakir-tercibendler",
+            "titleAz": "Tərcibəndlər və tərkibbəndlər",
+            "genre": "POEM",
+            "layout": "verse",
+            "stars": true
+          },
+          {
+            "first": "Qələtdir qocaya novcəvan sevmək",
+            "collection": "zakir-meiset-seirleri",
+            "titleAz": "Məişət şeirləri",
+            "genre": "POEM",
+            "layout": "verse"
+          }
+        ]
+      },
+      {
+        "file": "zakir-natevanin-sair-qohumlari.md",
+        "bibid": 118099,
+        "sections": [
+          {
+            "first": "Dün hökm qıldı qətlimə ol şah itab ilə",
+            "collection": "zakir-natevanin-sair-qohumlari",
+            "titleAz": "Natəvanın şair qohumları",
+            "genre": "POEM",
+            "layout": "verse"
+          }
+        ]
+      }
+    ],
     "collections": []
   },
   {
@@ -3939,7 +3954,22 @@
     "wikisource": {
       "az": "Cəfərqulu xan Nəva"
     },
-    "collections": []
+    "collections": [],
+    "transcribed": [
+      {
+        "file": "nava-natevanin-sair-qohumlari.md",
+        "bibid": 118099,
+        "sections": [
+          {
+            "first": "Əziziyəm, bir də mən",
+            "collection": "nava-natevanin-sair-qohumlari",
+            "titleAz": "Natəvanın şair qohumları",
+            "genre": "POEM",
+            "layout": "verse"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "bahar-sirvani",
@@ -5493,7 +5523,22 @@
     "wikisource": {
       "az": "Mehdiqulu xan Vəfa"
     },
-    "collections": []
+    "collections": [],
+    "transcribed": [
+      {
+        "file": "mehdiqulu-xan-vefa-natevanin-sair-qohumlari.md",
+        "bibid": 118099,
+        "sections": [
+          {
+            "first": "Qarabağ içrə bu tənhalığa səbrü qərarım yox",
+            "collection": "mehdiqulu-xan-vefa-natevanin-sair-qohumlari",
+            "titleAz": "Natəvanın şair qohumları",
+            "genre": "POEM",
+            "layout": "verse"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "mir-mehdi-xezani",
@@ -6682,5 +6727,12 @@
   {"slug": "baba-kuhi", "nameAz": "Baba Kuhi Bakuvi", "nameRu": "Баба Кухи Бакуви", "nameFa": "باباکوهی", "nameEn": "Baba Kuhi Bakuvi", "type": "POET", "period": "X–XI əsr", "writingLangs": ["FA"], "wikipedia": {"az": "Baba Kuhi Bakuvi", "ru": "Баба Кухи Ширази", "en": "Baba Kuhi of Shiraz"}, "wikidata": "Q6417154", "ganjoor": {"poetUrl": "https://ganjoor.net/koohi", "collections": [{"catUrl": "/koohi/divan/ghazal", "collectionSlug": "baba-kuhi-divan", "titleAz": "Divan: qəzəllər", "form": "GHAZAL"}]}, "collections": [{"slug": "baba-kuhi-divan", "titleAz": "Divan: qəzəllər", "titleRu": "Диван: газели", "titleFa": "دیوان – غزلیات", "genre": "POEM", "originalLang": "FA"}]},
   {"slug": "terzi-efsar", "nameAz": "Tərzi Əfşar", "nameRu": "Тарзи Афшар", "nameFa": "طرزی افشار", "nameEn": "Tarzi Afshar", "type": "POET", "period": "XVII əsr", "writingLangs": ["FA"], "wikipedia": {"az": "Tərzi Avşar", "ru": "Афшар, Тарзи", "en": "Tarzi Afshar"}, "wikidata": "Q6406845", "collections": []},
   {"slug": "celal-bergusad", "nameAz": "Cəlal Bərgüşad", "nameRu": "Джалал Баргюшад", "nameEn": "Jalal Bargushad", "type": "WRITER", "period": "XX əsr", "writingLangs": ["AZ_CYRILLIC"], "wikipedia": {"az": "Cəlal Bərgüşad"}, "collections": [], "transcribed": [{"file": "celal-bergusad-bozatin-belinde.md", "bibid": 231230, "sections": [{"first": "Bozatın belində", "collection": "celal-bergusad-bozatin-belinde", "titleAz": "Bozatın belində", "genre": "PROSE", "layout": "prose", "chapters": true}]}]},
-  {"slug": "ejder-agayev", "nameAz": "Əjdər Ağayev", "nameRu": "Аждар Агаев", "nameEn": "Ajdar Agayev", "type": "WRITER", "period": "XX əsr", "writingLangs": ["AZ_CYRILLIC"], "wikipedia": {"az": "Əjdər Ağayev"}, "collections": [], "transcribed": [{"file": "ejder-agayev-sulh-gemisinin-kapitani.md", "bibid": 185279, "sections": [{"first": "«Sülh» gəmisinin kapitanı", "collection": "ejder-agayev-sulh-gemisinin-kapitani", "titleAz": "«Sülh» gəmisinin kapitanı", "genre": "PROSE", "layout": "prose", "chapters": true}]}]}
+  {"slug": "ejder-agayev", "nameAz": "Əjdər Ağayev", "nameRu": "Аждар Агаев", "nameEn": "Ajdar Agayev", "type": "WRITER", "period": "XX əsr", "writingLangs": ["AZ_CYRILLIC"], "wikipedia": {"az": "Əjdər Ağayev"}, "collections": [], "transcribed": [{"file": "ejder-agayev-sulh-gemisinin-kapitani.md", "bibid": 185279, "sections": [{"first": "«Sülh» gəmisinin kapitanı", "collection": "ejder-agayev-sulh-gemisinin-kapitani", "titleAz": "«Sülh» gəmisinin kapitanı", "genre": "PROSE", "layout": "prose", "chapters": true}]}]},
+  {"slug": "govher-aga", "nameAz": "Gövhər ağa", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "wikipedia": {"az": "Gövhər ağa"}, "collections": [], "transcribed": [{"file": "govher-aga-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Arizin görmək əgər müşkil olur dünyada", "collection": "govher-aga-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "bedircahan-beyim", "nameAz": "Bədircahan bəyim", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "collections": [], "transcribed": [{"file": "bedircahan-beyim-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Ya rəb, üşşaqi nə üçün yaratdın", "collection": "bedircahan-beyim-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "feteli-bey-hali", "nameAz": "Fətəli bəy Hali", "type": "POET", "period": "XVIII–XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "wikipedia": {"az": "Fətəli bəy Hali-Gəncəvi"}, "collections": [], "transcribed": [{"file": "feteli-bey-hali-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Oldu gözəl ömr sərf, heyif ki, nadanlığa", "collection": "feteli-bey-hali-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "kelbeli-xan-musahib-gencevi", "nameAz": "Kəlbəli xan Müsahib-Gəncəvi", "type": "POET", "period": "XVII əsr", "writingLangs": ["AZ_ARABIC", "FA"], "wikipedia": {"az": "Kəlbəli xan Müsahib-Gəncəvi"}, "collections": [], "transcribed": [{"file": "kelbeli-xan-musahib-gencevi-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Cahanda çox yaşadıq, bilmədik cahanda nə var", "collection": "kelbeli-xan-musahib-gencevi-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "molla-abbas-cavansir", "nameAz": "Molla Abbas Cavanşir", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "Molla Abbas Cavanşir"}, "collections": [], "transcribed": [{"file": "molla-abbas-cavansir-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Nuşidarudur bu dövran, cami-möhnətdir məgər", "collection": "molla-abbas-cavansir-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "mirze-memmedqulu-tebib", "nameAz": "Mirzə Məmmədqulu Təbib", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "wikipedia": {"az": "Mirzə Məmmədqulu Təbib"}, "collections": [], "transcribed": [{"file": "mirze-memmedqulu-tebib-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Pərişan zülfün məh üzrə canan sayəban eylər", "collection": "mirze-memmedqulu-tebib-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "xanbike-xanim", "nameAz": "Xanbikə xanım", "type": "POET", "period": "XIX–XX əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "Xanbikə xanım"}, "collections": [], "transcribed": [{"file": "xanbike-xanim-natevanin-sair-qohumlari.md", "bibid": 118099, "sections": [{"first": "Xurşidbanu Natəvana məktub", "collection": "xanbike-xanim-natevanin-sair-qohumlari", "titleAz": "Natəvanın şair qohumları", "genre": "POEM", "layout": "verse"}]}]}
 ]
