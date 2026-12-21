@@ -35,7 +35,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 CONTENT_TABLES=(Author Collection Work Translation Tag AuthorTag WorkTag Artwork BlogPost)
-NEVER_SYNC=(User Session LoginCode Favorite ReadingState BookState ReadingList ReadingListItem Submission _prisma_migrations)
+NEVER_SYNC=(User Session LoginCode Favorite ReadingState BookState ReadingList ReadingListItem Submission TextDonation _prisma_migrations)
 
 if [ -n "${SYNC_SOURCE_URL:-}" ]; then
   L="$SYNC_SOURCE_URL"
