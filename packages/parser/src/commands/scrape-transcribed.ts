@@ -47,6 +47,8 @@ export interface TranscribedBook {
   web?: { key: string; url: string };
   /** An anthology several authors share: their works' sourceIds take this stem instead (e.g. "halle-35518-koroglu") */
   sourceKey?: string;
+  /** Checked line by line against the scans after typing. Unset: not yet, the dataset export flags the works for review */
+  proofread?: boolean;
   sections: TranscribedSection[];
   /** Works already on the site from another source, left out by title (their numbering is kept) */
   skip?: string[];
@@ -61,7 +63,7 @@ const readerUrl = (book: TranscribedBook, page: number) =>
     : book.halle ? `https://opendata.uni-halle.de/handle/1981185920/${book.halle}`
       : `http://web2.anl.az:81/read/page.php?bibid=${book.bibid}&pno=${page}`;
 /** The stem of the book's works' sourceIds */
-const sourceKey = (book: TranscribedBook) =>
+export const sourceKey = (book: TranscribedBook) =>
   book.sourceKey ?? (book.preslib ? `preslib-${book.preslib}` : book.turuz ? `turuz-${book.turuz.match(/\/(\d+(?:-\d+)?)-/)?.[1] ?? book.turuz}` : book.kitabxana ? `kxn-${book.kitabxana.id}` : book.halle ? `halle-${book.halle}` : book.archive ? `archive-${book.archive}` : book.web ? book.web.key : `anl-${book.bibid}`);
 
 /** The book's works in order: title, the spread it starts on, and its Markdown */

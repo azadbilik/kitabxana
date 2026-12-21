@@ -12,3 +12,6 @@ coverage/
 .idea/
 .playwright-mcp/
 .impeccable/
+
+# Open dataset export (pnpm parse export-dataset)
+dataset/
