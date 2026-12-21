@@ -13,7 +13,8 @@ const navSections = [
     label: 'İdarəetmə',
     items: [
       { href: '/admin', label: 'Lövhə', exact: true },
-      { href: '/admin/submissions', label: 'Təqdimatlar', badge: true },
+      { href: '/admin/submissions', label: 'Təqdimatlar', badge: 'submissions' },
+      { href: '/admin/donations', label: 'Bağışlar', badge: 'donations' },
     ],
   },
   {
@@ -40,7 +41,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const pathname = usePathname();
   const router = useRouter();
   const { user, loading: authLoading } = useAdminAuth();
-  const [pendingCount, setPendingCount] = useState(0);
+  const [pending, setPending] = useState<Record<string, number>>({});
 
   const isLoginPage = pathname === '/admin/login';
 
@@ -55,13 +56,20 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     if (isLoginPage) return;
     const token = localStorage.getItem('token');
     if (!token) return;
-    fetch(`${API}/submissions?status=PENDING&limit=1`, {
-      headers: { Authorization: `Bearer ${token}` },
-    })
-      .then((r) => r.json())
-      .then((data) => setPendingCount(data.meta?.total ?? 0))
-      .catch(() => {});
-  }, [isLoginPage]);
+    const count = (key: string, url: string) =>
+      fetch(url, { headers: { Authorization: `Bearer ${token}` } })
+        .then((r) => r.json())
+        .then((data) => setPending((p) => ({ ...p, [key]: data.meta?.total ?? 0 })))
+        .catch(() => {});
+    const refresh = () => {
+      count('submissions', `${API}/submissions?status=PENDING&limit=1`);
+      count('donations', `${API}/admin/donations?status=PENDING&limit=1`);
+    };
+    refresh();
+    // Review pages announce a decision so the counts don't wait for the next navigation
+    window.addEventListener('adm:reviewed', refresh);
+    return () => window.removeEventListener('adm:reviewed', refresh);
+  }, [isLoginPage, pathname]);
 
   // Login page — render without sidebar
   if (isLoginPage) {
@@ -120,8 +128,8 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                   className={`adm-nav-item ${isActive(item.href, (item as any).exact) ? 'active' : ''}`}
                 >
                   <span>{item.label}</span>
-                  {(item as any).badge && pendingCount > 0 && (
-                    <span className="adm-nav-badge">{pendingCount}</span>
+                  {(item as any).badge && pending[(item as any).badge] > 0 && (
+                    <span className="adm-nav-badge">{pending[(item as any).badge]}</span>
                   )}
                 </Link>
               ))}
