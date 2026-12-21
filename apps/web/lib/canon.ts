@@ -342,7 +342,6 @@ export const MISSING: Missing[] = [
   { name: 'Alazan Baycan', years: '1913–1989', era: 'emigration', branch: 'poetry' },
   { name: 'Teymur Atəşli', years: '1923–1976', era: 'emigration', branch: 'poetry' },
   { name: 'Cəfər Qaşif', years: '1894–1946', era: 'south', branch: 'poetry' },
-  { name: 'Mir Mehdi Etimad', years: '1900–1981', era: 'south', branch: 'poetry' },
   { name: 'Mirzə Tağıxan Rafət Təbrizi', years: '1885–1920', era: 'south', branch: 'poetry' },
   { name: 'Yadulla Məftun Amini', years: '1926–2022', era: 'south', branch: 'poetry' },
   { name: 'Nahid Hacızadə', years: '1936–2018', era: 'thaw', branch: 'prose' },
