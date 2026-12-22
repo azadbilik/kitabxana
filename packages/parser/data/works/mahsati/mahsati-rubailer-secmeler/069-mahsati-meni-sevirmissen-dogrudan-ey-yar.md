@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 69
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+با من نظری بدوستی داشته
+یک لحظه مرا ز دست نگذاشته
 
+گر با تو دروغکی ببازی گفتم
+ای پور خطیب راست پنداشته

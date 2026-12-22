@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 72
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+دریاب که از رسم دل ریش نماند
+صبر من مستمند درویش نماند
 
+ای دل نفسی امید جانم دریاب
+کز روی امیدم نفسی بیش نماند

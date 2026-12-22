@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 94
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+روزم ز فراق تو همه شب گون است
+وز جور زمانه این دلم پر خون است
 
+بفرست [...] خویش یکدم بر من
+تا شرح دهم که بی تو حالم چونست

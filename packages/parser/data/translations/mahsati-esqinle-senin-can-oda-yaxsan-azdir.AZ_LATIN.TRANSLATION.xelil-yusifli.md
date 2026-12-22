@@ -5,7 +5,7 @@ type: TRANSLATION
 scriptDirection: LTR
 translator: Xəlil Yusifli
 translatorNote: >-
-  Xəlil Yusifli tərcüməsi; Məhsəti Gəncəvi, «Rübailər», Bakı, «Lider nəşriyyat», 2004, səh. 57 (kitabın birinci bölməsi; əvvəlcə Xəlil Yusiflinin «Məhsəti Gəncəvi» kitabında, «Yazıçı», 1984). Farsca orijinalı kitabxanada yoxdur.
+  Xəlil Yusifli tərcüməsi; Məhsəti Gəncəvi, «Rübailər», Bakı, «Lider nəşriyyat», 2004, səh. 57 (kitabın birinci bölməsi; əvvəlcə Xəlil Yusiflinin «Məhsəti Gəncəvi» kitabında, «Yazıçı», 1984). Farsca mətni Fritz Meierin «Die schöne Mahsatī» kitabındandır (Wiesbaden, 1963), № 56; mətn skandan süni intellektlə oxunub. Bu farsca mətnin həmin tərcümənin orijinalı olduğu ehtimal olunur: obrazlar uyğun gəlir, tutuşdurma süni intellektlədir, yoxlanmayıb.
 sourceNote: 'https://anl.az/el/m/mg_r.pdf'
 isDefault: true
 status: DRAFT

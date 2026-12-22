@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 58
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://ganjoor.net/hamgar/divan/robaee/sh502'
 status: DRAFT
 ---
+سیلاب ز جوی دیده راندم شب دوش
+خاک همه شهر برفشاندم شب دوش
 
+ای دوست ندانم که دعاهای که بود
+کاندر غم تو زنده بماندم شب دوش

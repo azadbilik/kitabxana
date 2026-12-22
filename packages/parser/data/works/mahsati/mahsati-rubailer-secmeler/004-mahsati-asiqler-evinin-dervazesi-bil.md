@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 4
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+دروازه کوی عاشقان منزل ماست
+خلقی همه در فن[?] مشکل ماست
 
+زانجا که حدیث قوم و پیغام شماست
+بیهوشی و بیخودی نشان دل ماست

@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 26
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+خواهی که فلک با تو [...] نکند
+با تو دریای سخن در نکند [?]
+
+فرمای تو از لطف و کرم ساقی را
+تا دور شراب من چنین پر نکند

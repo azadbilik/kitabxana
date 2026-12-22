@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 14
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+اقبال کنون لازم کاشانه ماست
+منشور همه جهان به پروانه ماست
 
+دولت که همیشه مردمانش طلبند
+آری صنما مونس و همخانه ماست

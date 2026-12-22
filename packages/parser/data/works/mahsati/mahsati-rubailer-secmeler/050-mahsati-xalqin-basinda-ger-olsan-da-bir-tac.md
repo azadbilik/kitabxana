@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 50
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+گر بر سر خلق دهر تو تاج شوی
+هم عاقبت آن بود که تاراج شوی
 
+نیکوئی کن چو خلق محتاج تو اند
+بندیش از آن روز که محتاج شوی

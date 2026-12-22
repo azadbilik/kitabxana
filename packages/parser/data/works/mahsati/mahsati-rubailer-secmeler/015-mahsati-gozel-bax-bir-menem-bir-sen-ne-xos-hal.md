@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 15
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+امشب منم و وصل تو ای شمع طراز
+با باده و با رباب و با عشرت ساز
 
+ای شب بکرم چو موی او باش دراز
+وی چرخ کلید صبح در چاه انداز

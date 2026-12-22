@@ -96,14 +96,17 @@ export async function importTranslations(opts: {
     };
 
     // A work can have several translations per language; the translator tells them apart,
-    // and where one translator has two versions (two editions), the source does
+    // and where one translator has two versions, the text does (two versions from one source,
+    // as in two merged works), then the source (two editions)
     const sameTranslator = await db.translation.findMany({
       where: { workId: work.id, language: fm.language, type: fm.type, translator: fm.translator ?? null },
       orderBy: { createdAt: 'asc' },
     });
     const existing =
       sameTranslator.length > 1
-        ? sameTranslator.find((t) => t.sourceNote === (fm.sourceNote ?? null)) ?? sameTranslator[0]
+        ? sameTranslator.find((t) => t.body === body) ??
+          sameTranslator.find((t) => t.sourceNote === (fm.sourceNote ?? null)) ??
+          sameTranslator[0]
         : sameTranslator[0];
     if (existing) {
       await db.translation.update({ where: { id: existing.id }, data: { ...data, ...statusUpdate(opts, fm.hold) } });

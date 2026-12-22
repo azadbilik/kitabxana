@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 103
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+آدینه ببازار شدم وقت نماز
+کبکی دیدم نشسته بد بر سر باز
 
+امنیم عجب است که کبک اندر سر باز
+هر کس که جفا کند جفا بیند باز

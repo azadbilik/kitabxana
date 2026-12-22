@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 17
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+با دل گفتم چه مصلحت می بینی
+زین تلخ خوریم یا از آن شیرینی
 
+دل گفت مرا برو می تلخ بخور
+فرهاد نه که کشته شیرینی

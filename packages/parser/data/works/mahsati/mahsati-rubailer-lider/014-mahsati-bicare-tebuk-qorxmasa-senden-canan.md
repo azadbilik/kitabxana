@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 14
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://ganjoor.net/mahsati/dehghan/sh50'
 status: DRAFT
 ---
+مسکین تُپک اَر نداشتی پروایت
+چون من نشدی شیفتهٔ هر جایت
+
+بیچاره همی لگد خورَد، وز پی دل
+می‌آید و بوسه می‌دهد بر پایت

@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 21
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+یک بوسه از آن لعل شکربار بده
+یک ساعت [?] چه بود دو سه چهار بده
 
+پنج و شش و هفت و هشت و نه طاق [?] بود
+لطفی بکن و ده هم یکبار بده

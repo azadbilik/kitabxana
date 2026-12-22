@@ -1,0 +1,15 @@
+---
+workSlug: mahsati-gel-qoy-dodagini-dodagima-yar
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translatorNote: >-
+  Tərcüməçinin adı mənbədə göstərilməyib. Mətn «Azərbaycan klassik ədəbiyyatından seçmələr» I cildindəndir (Şərq-Qərb, 2005; 1989-cu il «Azərbaycan klassik ədəbiyyatı kitabxanası»nın təkrar nəşri; mənzum tərcümələrin redaktoru Xəlil Rza). Farsca mətni «Əmir Əhməd və Məhsəti» dastanının əlyazmasındandır (İran Milli Kitabxanası, № 5-28310, 1927–1928-ci il nüsxəsi, skan səh. 21); mətn skandan süni intellektlə oxunub, yoxlanmayıb. Bu farsca mətnin həmin tərcümənin orijinalı olduğu ehtimal olunur: obrazlar uyğun gəlir, tutuşdurma süni intellektlədir, yoxlanmayıb.
+sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+isDefault: false
+status: DRAFT
+---
+Gəl sıx dodağını dodağıma, yar,
+Ölmüşəm, gəl məni həyata qaytar.
+Neyləsən, aman ki, xəbər tutmaram
+Olmuşam qoynunda xumardan xumar.

@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 20
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://ganjoor.net/mahsati/dehghan/sh70'
 status: DRAFT
 ---
+خطی که ز روی یار برخاسته شد
+تا ظن نبری که حسن او کاسته شد
+
+در باغ رخش که هست نُزهتگه جان
+گل بود به سبزه نیز آراسته شد

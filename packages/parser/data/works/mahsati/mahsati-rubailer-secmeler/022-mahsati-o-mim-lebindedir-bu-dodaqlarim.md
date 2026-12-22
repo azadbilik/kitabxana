@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 22
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://ganjoor.net/azraghi/arob/sh80'
 status: DRAFT
 ---
+بیجادۀ لولوی تو سیم اندر میم
+بازیدن عشق تو امید اندر بیم
 
+سیم اندر سنگ باشد، ای دُر یتیم
+چون در بر تو دلِ چو سنگ اندر سیم

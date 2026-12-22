@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 68
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+خواهی پی[?] لعل گرد کانم کن
+خواهی بدر میکده قربانم کن
 
+این چاه زنخدان تو زندان منست
+گر من گنهی کنم بزندانم کن

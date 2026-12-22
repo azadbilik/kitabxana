@@ -16,6 +16,7 @@ sourceNote: 'https://ganjoor.net/mahsati/divan/robaee/sh137'
 previousSlugs:
   - mahsati-rubailer-157
   - ganjoor-50217
+  - mahsati-qeminin-esqile-cahana-geldim
 status: DRAFT
 ---
 روز ازل آمدم نشان غم تو

@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 19
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+زهی [?] که استر پدر آوردی
+دانم که باشتیاق زر آوردی
 
+بفروش و بیار هر چه اندر مجلس
+تا باده خوریم که خوش خبر آوردی

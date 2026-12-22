@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 39
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://archive.org/details/nozhat-al-majales/page/n216/mode/1up'
 status: DRAFT
 ---
+دوشینه، که باد بر گلستان می‌زد
+وز چشم خود، ابر آب بستان می‌زد
+
+بر گریهٔ ابر، لاله خوش می‌خندید
+بلبل، بر گل هزار دستان می‌زد

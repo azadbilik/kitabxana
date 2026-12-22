@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 28
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+سرمست شبی نشسته بر لب جوی
+با قد چو سرو و با فروغ مه روی
+
+تا ظن نبری که نزد تو می آیم
+من بر لب جوی می روم با دو سبوی

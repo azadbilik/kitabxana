@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 25
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+هر گه که بدست قصد ساغر تیز کند
+جان در قفس قالب تن خیز کند
 
+کافر باشد که با لب چون شکرت
+سامان که بیابد دم پرهیز کند [?]

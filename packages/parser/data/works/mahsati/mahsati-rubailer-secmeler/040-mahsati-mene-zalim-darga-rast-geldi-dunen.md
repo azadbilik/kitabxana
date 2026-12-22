@@ -9,7 +9,14 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 40
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+دی محتسبی براه دیدم
+در دست گرفته چوب ارزن
 
+وانگه زنکی گرفته میبرد
+نظاره برون ز بام هر دو[?] زن
+
+گفتند ز چیست روسپی زن
+وین محتسبی است روسپی زن

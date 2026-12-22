@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 16
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://ganjoor.net/mahsati/dehghan/sh140'
 status: DRAFT
 ---
+من رفتم و دل مقیم خواهد بودن
+غم‌های تو را ندیم خواهد بودن
+
+تن گر چه مسافر است، در عشق تو دل
+بر قاعدهٔ قدیم خواهد بودن

@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 17
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://ganjoor.net/mahsati/dehghan/sh37'
 status: DRAFT
 ---
+آخر به چه جرم این همه کین می‌بایست؟
+آزار من زار چنین می‌بایست؟
+
+پرهیز کن از خون دل بی‌گنهم
+اکنون خود رفت، بیش از این می‌بایست

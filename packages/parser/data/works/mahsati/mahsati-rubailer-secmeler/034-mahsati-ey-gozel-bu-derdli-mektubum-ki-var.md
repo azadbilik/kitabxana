@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 34
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+این نامه دردناکم ای جان جهان
+هر روز هزار بار برگیر و بخوان
 
+این خسته دلی را که ربودی ز رهی[?]
+لطفی بکن و بازده ای روح روان

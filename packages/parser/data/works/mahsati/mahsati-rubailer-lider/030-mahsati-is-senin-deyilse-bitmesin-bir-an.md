@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 30
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+کاری که نه کار تست ناساخته باد
+در کوی تو مال و ملک در باخته باد
+
+گر چهره من جز از غم تست چو زر
+در بوته فرقت تو بگداخته باد

@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 59
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+پیوند زن و شوی بکابین باشد
+این راه ز شرع و دین بآیین باشد
 
+مهرم برباعی و بکابین گیرد
+کادن[?] بچنین ردی چه آیین باشد

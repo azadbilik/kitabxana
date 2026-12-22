@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 43
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+از بهر چه کار رفته‌ای از بر من
+در هجر تو بسوخت [?] دل و سر [?] من
+
+برخیز و بیا رخصتی [?] کن ... با ما [?]
+زیرا که توئی در جهان غمخور من

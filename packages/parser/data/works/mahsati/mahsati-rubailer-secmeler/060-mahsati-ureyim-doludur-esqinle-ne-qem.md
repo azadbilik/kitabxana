@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 60
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+خون گشت دلم ز غایت مشتاقی
+وین غصه نمی‌شود دمی در باقی
 
+شکست [?] دلم هیچ نیارم گفت
+هم بحر غمش خوش است [?] تا آن کی باید [?]

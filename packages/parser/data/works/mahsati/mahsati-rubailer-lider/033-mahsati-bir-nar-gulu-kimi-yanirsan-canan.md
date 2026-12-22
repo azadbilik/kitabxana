@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 33
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+جانا تو چو گلنار بر افروخته
+وز خلق جهان کناره آموخته
+
+جانا بوصال خود که این ساعد دست [...]
+از بهر کدام یار خوش سوخته

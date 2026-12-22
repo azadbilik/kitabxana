@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 9
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+پیری دیدم نشسته در کنج مست
+پر کرده و همی گریست کین توبه شکست
 
+در پیش همی گریست و آنگه میگفت
+گر طاعت من نیست تو را رحمت هست

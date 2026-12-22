@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 99
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+سر دفتر عشق قصهٔ مشکل ماست
+دروازهٔ عاشقی سر منزل ماست
 
+آن سنگ که نرمی نپذیرد دل تست
+و آن دل که ز سختی نگریزد دل ماست

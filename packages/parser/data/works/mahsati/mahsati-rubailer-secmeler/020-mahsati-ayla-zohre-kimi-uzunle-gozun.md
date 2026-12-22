@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 20
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+چشم و رخ تو چو ابر [?] و ماه بهم
+خال و زنخت چو یوسف و چاه بهم
 
+گندمگونی بتا و من چون کاهم
+رسمست قدیم گندم و کاه بهم

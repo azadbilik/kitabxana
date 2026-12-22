@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 64
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+میخواره اگر غنی بود عور شود
+ور عربده اش جهان پر از شور شود
 
+در حقهٔ لعل از آن زمرد ریزم
+تا دیدهٔ افعی غم کور شود

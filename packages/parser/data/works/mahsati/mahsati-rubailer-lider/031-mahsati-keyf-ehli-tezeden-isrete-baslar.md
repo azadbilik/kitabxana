@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 31
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+ارباب طرب چون طرب از سر گیرند
+با یار بکام خویش ساغر گیرند
+
+بخشش همه از دست دولت آموزند
+شاهان که بروز بزم ساغر گیرند

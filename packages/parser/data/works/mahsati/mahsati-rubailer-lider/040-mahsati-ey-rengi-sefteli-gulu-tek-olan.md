@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 40
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+ای انکه رخت همچو گل شفتالو
+بوسی ز لب تو در دهانها دارد [?]
+
+زیر [...] باغچه می چینم
+و زان باغچه من طلب کنم شفتالو

@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 47
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+من این نامه که اکنون می نویسم
+بآب چشم پرخون می نویسم
+
+حقیقت قصه اندوه خود را
+نمیدانم که خود چون می نویسم

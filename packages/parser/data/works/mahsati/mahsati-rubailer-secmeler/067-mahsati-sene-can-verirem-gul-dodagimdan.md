@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 67
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+که پیش تو لاف از دهن تنگ زنم
+گاهی ز رخ و زلف شبه‌رنگ [?] زنم
 
+در مستی و مخموری و در هشیاری
+هم رقص کنم پیش تو هم چنگ زنم

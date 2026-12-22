@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 18
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://ganjoor.net/mahsati/dehghan/sh48'
 status: DRAFT
 ---
+من بندهٔ آن جَستن چُست و سُبُکت
+لرزان به تو بر قُرطه‌ی‌ترّ و تُنُکت
+
+گویی باشد که بی رقیب خُنُکت
+بر پای تو من بوسه زنم چون بُتُکت

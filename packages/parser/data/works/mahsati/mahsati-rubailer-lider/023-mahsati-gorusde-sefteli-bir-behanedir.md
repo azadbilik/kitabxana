@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 23
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+شفتالو را بهانه از دور آری
+از سیب زنخ پسته چرا شور آری
+
+انار رخا چنین آلو طبع مباش
+گر بادامم[?] اشک چو انگور آری

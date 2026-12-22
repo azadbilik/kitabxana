@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 24
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+روزی دو درین جهان گرت دسترس است
+با کس منشین رفیق تو سایه بس است
+
+عزلت طلب ای دل مطلب همنفسی
+کائینه سیاه از نفس همنفس است

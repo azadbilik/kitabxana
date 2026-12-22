@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 8
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
+دنیا مثل چو کوزه زرین است
+که آب درو تلخ و گهی شیرین است
 
+تو غره مشو که عمر من چندین است
+این اسب اجل همیشه زیر زین است

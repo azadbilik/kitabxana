@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 25
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
+افتاد دلم بعشوه در دام تو دوست
+کام دل من جمله بود کام تو دوست
+
+بردست ز من صبر و قرار و خور و خواب
+پیغام تو پیغام تو پیغام تو دوست

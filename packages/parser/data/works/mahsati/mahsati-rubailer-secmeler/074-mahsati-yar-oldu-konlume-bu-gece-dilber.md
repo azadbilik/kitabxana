@@ -10,6 +10,8 @@ genre: POEM
 form: RUBAI
 order: 74
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
+previousSlugs:
+  - mahsati-konlume-yar-oldu-bu-gece-dilber
 status: DRAFT
 ---
 امشب منم و، ماهرخِ یغمایی
