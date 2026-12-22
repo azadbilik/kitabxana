@@ -1,0 +1,12 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-mehdiqulu-xana-irevan-camaatini-kocurmek
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=65'
+isDefault: true
+status: DRAFT
+---
+Nəvvab Naibüssəltənə səfər ayının on dördündə ordusu ilə Təbriz darüssəltənəsindən İrəvana yola düşdü. İrəvan qalasının yarım fərsəxliyində Zəngi çayının kənarına çatan kimi ləngimədən möhkəm səngər qurdular. Qalaya daxil olan gün oranın sakinləri ilə həmahənglik yaratdılar və top-tüfəng sədaları məscidin firuzəyi rəngli günbəzin üstündən göylərə qalxdı. Nəvvab Naibüssəltənənin ürəyi həmişə ölkənin yenidən qurulması və ərazilərin abadlaşdırması üçün döyünürdü. O, hərtərəfli məsələni araşdırıb tələb etdi ki, İrəvanın rəiyyətləri və malqarası hökmdarın ucu-bucağı bilinməyən mərhəmətinə pənah gətirsinlər, onları tam əmin-amanlıq şəraitində yeni məkana yerləşdirsinlər və müzəffər ordunun hücumundan mühafizə etsinlər. Buna görə iki ali dövlət arasındakı razılaşmaya, yekdillik və dostluq mərasimlərinin davam etməsinə, birlik və ittifaq qaydalarının möhkəmlənməsi istəyinə əsaslanaraq Osmanlı vilayətlərinin sərhədyanı hakimlərindən, həm də yaxın və uzaq məntəqələrin paşalarından İrəvan vilayətinin elini və malqarasını tələb etdi. Şahzadə Mehdiqulu xan Dəvəlu-Qacarı altı min yaraqlı süvari ilə Qars tərəfə göndərdilər ki, onlara qarşı ənənəvi mərifətini və mülayimliyini nümayiş etdirərək onların canlarına üfüqlər sultanının lütf ilə kərəminin ümid toxumunu salsın. Onların köçməkdən imtina etmələri halda və bu işdə qarşılıqlı anlaşma əldə olunmadığı təqdirdə onlarla iti qılıncın dili ilə danışsın, qadın və kişi xeylaqdan olanları əsir edib əl-qollarını bağlasın, onların mallarını qarət və tarac etsin. Mehdiqulu xan o yanlara gələn kimi oranın paşaları ixlas və sədaqət qədəmləri ilə irəli gəlib ona layiq xidmət etməyə hazır olduqlarını bildirdilər, Kəngərlu və Qacar ellərini köçürüb malları, mal-davarı və qaramalı ilə birlikdə Mehdiqulu xanın ixtiyarına verdilər. O, bunları düzüb İrəvana yolladı. İşpoxdur iyirmi min odlu silah tutan piyadası, beş-altı min atlısı və otuz lülə topla İrəvanın Pənbək mahalında Mehdiqulu xanı və onun döyüşçülərini tutmaq üçün pusquda durdular. Qaniçən ordu dəstə-dəstə mal-davarı və qaramalı sürməkdə olarkən Mehdiqulu xan xidmətində olan yeddi yüz nəfər süvari ilə Yəcuc səddinə dirəndilər. Rusiya döyüş avazını çaldı və qorxunc selə əngəl oldu, ordunun qalan hissəsi isə tayfa-qəbilələri ordugaha çatdırıb özü də orduya qoşuldu.

@@ -1,0 +1,12 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-sah-elahezretleri-qafilesinin-tebriz
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=244'
+isDefault: true
+status: DRAFT
+---
+Təbriz əhalisi pak niyyətlə və möhkəm iradə ilə ümumiyyətlə keçən illərdə və xüsusilə bu il özünə layiq xidmətlər göstərmiş, canını və malını din və dövlət yolunda qoymuşdu. Rusiyaya qarşı müxtəlif döyüşlərdə doqquz oğlu tələf olmuş Əsədüllah Sultan Hacı Əlilu yenidən öz oğullarından və nəvələrindən on iki nəfəri öldürülənlərin əvəzinə qurban verməyə gətirdi. Təbriz əhli dəhşətli hadisələr sonra təşviş ilə iztirab girdabına düşüb qəm-qüssə içində olduğuna baxmayaraq tezliklə müharibədə itirənlərin əvəzini çıxdılar. Yeddi min nəfər mükəmməl silahlanmış igid cihad tələbi ilə məvacibsiz-təmənnasız nəvvab Naibüssəltənənin gözləri önündən keçdilər. Döyüşlər zamanı hər yerdən həyəcanlı xəbərlər gəlirdi və vilayətin bütün əhli zati-ali Naibüssəltənənin sağ-salamat qalması üçün nəzirlər verirdi. Hətta ağbirçək qadınlar belə fəqir-füqəraya qızıllar paylayırdı və şah əlahəzrətləri onların bu sədaqətini və iradəsini müşahidə etmişdilər. Buna görə şaban ayının iyirmi yeddisində dünya qədər qüdrətli ordunu Naibüssəltənəyə tapşırıb və sədri-əzəm Mirzə Şəfi Büzürgü o cənabın xidmətində qoyub öz gəlişləri ilə Təbriz darüssəltənəsinə təşrif buyurdular. Şəhər əhlinən yeddi min tüfəngçi qarşılamaq üçün hazır oldular. O gün qocadancavandan kimsə evdə qalmadı. Hər kəs malik olduğu hər şeyi hökmdarın ayağı altına qurban gətirdi, lakin heç kəsdən peşkəş qəbul etmədi. Kiçikli-böyüklü hamı iltifatlar gördülər. Vilayət əhli geniş Sərbaz meydanında tədarük görüb zənburəklərdən və toplardan atəş açdılar. Bu atəş-fəşanlıq zülmətli gecəni aydın günə çevirdi. Vilayət əhli bir-bir əhsənlərə və ehsanlara müşərrəf oldular. O biri gün bəxt-dövlətə süvar olub şəhərin kənarında tikilmiş silah anbarına, topxanaya və barıtxanaya yollandılar. Gəzib tamaşa edəndən sonra dünyanı bəzəyən Günəş Şir bürcündə olduğu kimi oradakı qəsrdə mənzil saldılar və qızılsəpən əlini açıb əyan-əşrafa və qara camaata, güclüyə və gücsüzə qızıllar, ənamlar və ehsanlar buyurdular. Adamlar qızılları yığıb dövlətin mayasının təbərrükü və təyəmmümü və öz kisələrinin ziynəti etdilər. O mənzildən hərəkətə keçib yenidən ordugaha humayun qədəmlərini basdılar və oradan mübarək ramazan ayının sonuncu günü qələbə və təmtəraqla Tehran darülxilafətinə yollandılar.

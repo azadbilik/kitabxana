@@ -1,0 +1,16 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-seyxeli-xan-qubanin-ve-mustafa-xan-sirvaninin
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=182'
+isDefault: true
+status: DRAFT
+---
+Bundan öncə zikr olunmuşdu ki, İbrahim xan Qacar Kür çayının sahilinə getmək tapşırığını almışdı. Dövlətin mərhəmətinin kölgəsinə sığınmış Səlim xan Şəki və Hüseynqulu xan Bakuvi Çəməni-Ucanda padşahın hüzuruna şərəfyab oldu. Şeyxəli xanın adamları ona müraciət edib hamılıqla istədilər ki, bir sərdarı qoşunla Muğana təyin edilsin. Hökmdar dərgahından Şeyxəli xana bir məktub gəldi ki, öz əvvəlki əməllərə görə peşman olmuş Mustafa xan Şirvani Ali dövlətə xidmət və Rusiyaya müxalifət mövqeyində Şeyxəli xanla birləşib və indi istiqlalın özəyi kimi Şəkidə Səlim xanın yanında olsun. Hüseynqulu xan da Şeyxəli xana qoşulsun, ləzgi əsilli tərəfdarlar da Qubada toplaşsınlar və cəm halda Rusiyaya qarşı müharibəyə atılsınlar.
+
+Allahın Kölgəsi əlahəzrətləri bütün bu sözlərə etimad göstərməsələr də, məhz onların xətrinə bu məsuliyyəti öz üzərinə götürüb İbrahim xan Qacarı ordunun yaxşı silahlanmış bir dəstəyə təyin etdilər, lazımi qədər inayət göstərdilər və qərara aldılar ki, əgər Mustafa xanda xidmət etmək niyyətinin bir əlaməti üzə çıxsa və ya Şeyxəli xan işinin ayağını yerə bassa və hər birisi müzəffər ordunun Kür çayından keçməsini xahiş etsə, o tərəfə gedib onlara kömək etmək və yaxud Qarabağa hücum edib Şeyxəli xanın yanına getməyi israr edən Hüseynqulu xana istədiyi qədər süvarilərdən vermək və digər yolla yardım göstərmək. İbrahim xan qərarlaşdığı kimi bir müddət Muğanın Aslandüzündə dayanıb və sədaqətin rayihəsi əsla onun burnuna dəyməyib. Onun aldığı tapşırığa müvafiq Qarabağı çapovul etmək üçün oraya atılıb nağd puldan, cürbəcür əşyalardan, maldavardan və qaramaldan ələ keçirib və qayıdıb yenidən Aslandüzdə mövqe tutması labüddür. Naibüssəltənənin qələbə şüarlı rikabında xidmət edən Pirqulu xan padşahın əmrinə əsasən İrəvandan çıxıb Muğanın sərhədçiliyinə məmur edilməlidir. Naibülvüzəra Mirzə Büzürg də piyadalardan və süvarilərdən ibarət bir dəstəni padşahın ordugahından götürüb Pirqulu xana təhvil verməli və Qaracadağ ilə Dizmarın işini qaydaya salıb geri qayıtmalıdır. Qaimməqam əmrə əməl etdi. İbrahim xan göylərə ucalmış sarayı tərk edərək humayun ordugaha daxil oldu. Pirqulu xan aldığı tapşırığa əsasən müzəffər ordunu götürüb Qaracadağın hakimi Mahmud xan Qaragözlü ilə Qarabağa getdilər. Araz çayından keçən kimi, birinci növbədə Əsgəran qalasının mühafizəsinə məşğul olan Mehdiqulu xan Qarabağiyə yaxşıca qulaqburması vermək istədilər. Onlar ayaqlarını quruya basmadan Tərtər çayı ilə gedib Cəbrayıllu elini talamaq üçün yola düşdülər. Həmin el çox möhkəm sığnaqda mövqe tutmuşdu. Müzəffər qoşun irəliləyib onların sığnaqlarını aldı. Onları talan edib bayrağını oradan Qaracadağa çevirdi. Adıçəkilən sərdar yola düşərkən xəbər gəldi ki, Araz çayından keçmiş Çəlibanlu camaatı yarıyolda tərəddüd etməyə başladılar və çayın bu tərəfinə köçdülər. Sərdar da aldığı tapşırığa əməl edərək onları Yusifanlu tayfasıyla birgə köçürüb Arazın bu tayına gətirdilər. Bu əhvalat Naibüssəltənəyə məruzə edi-
+
+@@ 184 ləndə Hacı Məhəmməd xana əmr verdi ki, şiə və sünni əsirlərini zəfərin pənah gətirdiyi ordudan götürüb sahiblərinə təslim etsin.

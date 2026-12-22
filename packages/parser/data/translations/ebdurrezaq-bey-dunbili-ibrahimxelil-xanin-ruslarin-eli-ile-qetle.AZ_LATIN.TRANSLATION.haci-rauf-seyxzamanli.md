@@ -1,0 +1,16 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-ibrahimxelil-xanin-ruslarin-eli-ile-qetle
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=117'
+isDefault: true
+status: DRAFT
+---
+İbrahimxəlil xan İşpoxdurun işinin aqibətini və fitnəkar Şoftun əlaltılarıyla birlikdə necə yola salınmasını, habelə Talış hakimi Mustafa xana göstərilmiş hüsn-rəğbəti görüb tam arxayın və ümidvar halda möhtərəm nəvvab Naibüssəltənənin dərgahına çoxlu müraciətlər yazıb yaxın adamların vasitəsilə günahlara şəfa verən, fələk qədər möhtəşəm şahənşaha xidmət etmək istəyini və saysız təqsirlərə görə üzrxahlığını bildirmişdi. Həzrət şahzadə dünyanı idarə edən saraydan onun üçün şəfaət istəmişdi. İzzətli şahənşahın fərmanında deyildi ki, yetirdiyi zərərin əvəzini gətirdiyi təqdirdə onun qüsurları bağışlansın. Bu müjdə İbrahimxəlil xana çatan kimi o, çox sevinib pak niyyətlə rusları Qarabağdan qovmaq fikrinə düşdü. O, öz kürəkənini Ərdəbil darülirşadına, nəvvab Naibüssəltənənin hüzuruna göndərib arzusuna çatmış şahzadədən xahiş etmişdi ki, onun müzəffər qafiləsi Qarabağa üz tutsun. Bu halda o, öz oğlu Əbülfəth xanı bir dəstə igidlə Qapan yoluna, Fərəcüllah xan Şahsevəni isə başqa bir dəstə ilə Çanaqçı yoluna göndərər ki, müzəffər ordunun ön dəstəsini təşkil etsinlər. Nəvvab Naibüssəltənə məmnuniyyət hissilə bu təklifi qəbul edib Əbülfəth xanla Fərəcüllah xanı öz zəfərçalan ordusunun ön dəstəsinin başında, səadət rəmzli bayrağı altında Qarabağ səmtinə yolladı. Fərəcüllah xan Araz çayının üzərindəki Xudafərin körpüsündən keçib Pənahabadın yaxınlığına çatanda məlum oldu ki, Fərəcüllah xanla Əbülfəth xanın gəlişindən qabaq İbrahimxəlil xanın nəvəsi Cəfərqulu xan qaladakı rusları işin gedişatından agah etmişdi. 1221-ci ilin rəbiüləvvəlin 23-də gecə vaxtı onlardan üç yüz nəfəri evlərdən qaldırıb qaladan çölə çıxartdı. Bundan öncə İbrahimxəlil xan öz arvad-uşağı ilə qalanın kənarında dayanmışdılar. O, heç vaxt ehtiyat qaydalarına
+
+@@ 118 riayət etməzdi və onlar gecə saat 3-4-də insafsızcasına üzərlərinə cumub onun özünü, Səlim xan Şəkinin bacısı olan yastıq yoldaşını, Humay xan Ləzginin bacısı qızı olan qızını, eləcə də digər kişi və qadın xeylaqlarını tüfənglərinin şamı şöləsinə uçmuş pərvanərər kimi amansız qətl atəşində yandırdılar və rəhmsizlik odu alovlandırdılar və İbrahimxəlil xanın qoca ağacını ədalətsiz və amansız balta ilə kəsdilər və ahıllıq çağının sonunda çoxillik sərvət çeşməsinin üstünə tərslik və zülm əli ilə zillət torpağını töküb ağzını qapatdılar.
+
+Nəvvab Naibüssəltənə tərəddüd etmədən, vaxtı uzatmayıb ruslarla döyüşmək məqsədilə Pənahabad qalasına yola düşdü. Yürüş əsnasında Şəki xanı Səlim xandan məktub gəldi. O yazırdı ki, iki il bundan əvvəl Şirvan xanı Mustafa xan tərslik edib rusları Şəkiyə gətirmiş və onlara tam itaətdə olduğunu nümayiş etdirmişdi. Lakin indi ali qafilənin bu hüdudlara daxil olması və İbrahimxəlil xanın öldürülməsi xəbərləri onu səmimi-qəlbdən möhtərəm şahzadə həzrətlərinə xidmət etməyə şövqləndirib və o, iş görmək üçün yardım diləyir. Nəvvab Naibüssəltənə onun xahişini nəzərə alaraq Fərəcüllah xan Şahsevəni bir dəstə pələngbasan şirlə onun köməyinə məmur etdilər.

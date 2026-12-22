@@ -1,0 +1,14 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-gence-ermenilerinin-muxalif-olmalari
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=63'
+isDefault: true
+status: DRAFT
+---
+Ruslar Gürcüstanı öz iqamətgahlarına çevirəndən sonra oranın genişliyi və o füsunkar məkandakı ab-havanın sağlamlığı o tayfanı valeh etdi. Onlar yaxın və qonşu vilayətlərə də soxulmaq həvəsinə düşüb dəfələrlə əlçatmaz Cara və Talaya qoşun yeritdilər və hüdudlarda günahsızların qanını zəlil və rəzil torpağa tökdülər. Min iki yüz on səkkizinci ilin mübarək ramazan ayında rus qoşunları bayraqlarını Gəncə qalasına istiqamətləndirəndə oranın hakimi Cavad xan bu hərəkət barədə qüdrətli hökmdarın sarayına ərz etmişdi. Qoşun padşah astanından dərhal onun köməyinə yollanmışdı. Ancaq yol uzaq olduğundan qalaya Səid bəy Qulam adlı çapardan başqa heç kəs gəlib çıxmamışdı. İşpoxdur öz ordusu ilə gəlib qalanı mühasirəyə alaraq Gəncə əhalisini işgəncə toruna salmışdı. Cavad xan əvvəl bir-iki dəfə öz qorxmazlığı ilə qalanın xaricində onların odpüskürən toplarının şamına pərvanəsayağı cumub mərdliyini nümayiş etdirdi. Sonda ortaya xəyanətlərini qoyub dava məkanında və döyüş meydanında ondan ayrılmış və ruslara qoşulmuş Nəsib bəy Şəmsəddinlunun və Gəncə ermənilərinin müxalif mövqe tutmaları səbəbindən şəvvalın birində sübh çağı ermənilərin bələdçiliyi ilə hər tərəfdən hücuma keçib keşikçilərin mühafizəsiz qoyduqları qülləyə dırmaşaraq alovpüskürən tüfənglərlə qalanın havasını tüstü ilə doldurdular. Onun ardınca qalanın içərisinə tökülüb üç saat qətl ilə qarət etdilər, qanı torpaqla qarışdırdılar, Cavad xana bir oğlu və çoxsaylı dəstəsi ilə bərabər şəhadət şərbətini içirtdilər və qana boyanmış xəncərlər tufanı qan dalğasını göyün üst qatına qaldırdı. Qalanın alınmasından və qılınc qurbanlarının həm əsilzadələrdən, həm də qara camaatdan olanların çölə qovulmasından sonra müsəlmanların sığınacaq tapdıqları o divarlararası ərazini əhalidən boşaltdılar, özləri isə pusqularda və keçidlərdə oturdular.
+
+Bu heyrətamiz hadisələr baş verəndən sonra İşpoxdurun təkəbbürü və lovğalığı daha da artdı. O, Qarabağ və İrəvan hakimlərinə elçilər göndərib onları itaətə çağırdı, qalaları və bütün ərazilərini təslim etməyi istədi. Qarabağ və İrəvan hakimləri zahirdə əlahəzrət şaha itaət və qulluq etmək yolunu tutsalar da, batində öz xidməti vəzifələrini yerinə yetirməkdə səhlənkarlıq və başısoyuqluq göstərirdilər. Bu məqamda şahənşah Xorasanı ələ keçirməyə məşğul olurdu ki, ərşəbənzər taxtın ayaqları altında duranlar həmin xəbəri ona ərz etdilər və bu xəbər müqəddəs Məşhədi-Rəzəvinin alınması müjdəsi ilə üst-üstə düşdü. Yazıldığı kimi, nəvvab Naibüssəltənə böyük ordu ilə dərhal Azərbaycana yürüş etməyə tələsib İrəvan qalasını mühasirəyə aldı. Allahül-məlikül-mənnanın köməyi ilə bu əhvalat tezliklə qələm vasitəsilə təsvir ediləcək və onun incəlikləri bəyan olunacaqdır.

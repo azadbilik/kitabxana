@@ -1,0 +1,18 @@
+---
+workSlug: ebdurrezaq-bey-dunbili-naibusseltenenin-mugan-semtine-irelilemesi-rus
+language: AZ_LATIN
+type: TRANSLATION
+scriptDirection: LTR
+translator: Hacı Rauf Şeyxzamanlı
+year: 2023
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=854295&pno=110'
+isDefault: true
+status: DRAFT
+---
+Möhtərəm qafilə darüssəltənə Təbrizdə dayanarkən Şirvanlı Mustafa xandan bir məktub yetişdi. Mustafa xan İşpoxdurun Gəncədən Şirvana tərəf yürüməsindən xəbərdarlıq edib kömək və imdad diləyirdi. Nəvvab Naibüssəltənə Pirqulu xan Qacarı bir dəstə şirovlayan igidlə ona yardım göstərməyə təyin etmişdi. Pirqulu xan Kür çayının sahilində, Şirvana on iki fərsəng qalmış bir yerə çatanda məlum oldu ki, Mustafa xan iradə zəifliyi səbəbindən ruslarla saziş bağlayıb, İşpoxdurla görüşüb və dostluq yoluna keçərək sülh qapısını onun üzünə açıb və beləliklə yalan və kələkbazlıq yolunu seçib riyakarlıq etmişdi. O, fəxrlə üzü Bakıya sarı yürüşə keçmişdi. Eyni vaxtda Şoft da Sarıdan gəlib ona qoşulmuşdu. Bu əsnada Hüseynqulu xanın məzmunu kömək istəməkdən ibarət olan məktubu yetişdi. Nəvvab Naibüssəltənə bu xəbəri eşidən kimi Hüseynqulu xan Qacarı bir dəstə cəld tərpənən igidlə hücuma atıb Əsgər xan Əfşarı da min nəfər atlı ilə müqəddimədə tufan və ildirim sürəti ilə irəli göndərdi ki, Bakı qalasına daxil olub Hüseynqulu xanın köməyinə gəlsinlər, onların ardınca Təbriz ilə Marağanın bəylərbəyisi Əhməd xan Müqəddəmi təpədən dırnağa qədər silahlanmış piyada və süvari, eləcə də topxana ilə ulduzlar qədər möhtəşəm qafilənin önündəki mövqeyə təyin etdi. Həmin vaxt qışın sərtliyindən və şaxtanın şiddətindən odunun tüstüsü adama reyhandan və sünbüldən xoş gəlirdi. Belə bir şəraitdə ziqədətül-həramın iyirmi ikisində Nəvvab Naibüssəltənə rus ordusu ilə müharibə etməyi özünə borc bilərək qələbə bayrağını göylərə ucaldıb Təbriz darüssəltənəsindən Ərdəbil yolu ilə Muğan istiqamətinə ənbər səpdi və Ərdəbil darülirşadına daxil olarkən Pirqulu xanın məktubu yetişdi. Pirqulu xan bildirirdi ki, kamına çatmış aliməqam nəvvabın əmrinə əsasən Əsgər xan özünü sel sürətilə qalaya yetirib, Hüseynqulu xan Kür çayındakı körpünün mühafizəsi üçün tədbir görüb, Pirqulu
+
+@@ 112 xan Bakı qalasının xaricində dayanıb, Şeyxəli xan da ona qoşulubdur.
+
+Bu arada İşpoxdurun ordusu nizamı tam pozulmuş halda, itkilərə məruz qalaraq, əzab-iztirab içində, şaxtanın şiddətindən və Xəzər dənizinin təlatümündən topları sıradan çıxmış, azuqə qıtlığından tamamilə əldən düşmüş, dörd tərəfdən bəla, məşəqqət, ölüm təhlükəsi ilə üzləşmişdir. O, çarə və xilas qapısının üzünə bağlı olduğunu görüb, əlacsız vəziyyətdə ordunun içindən ayrılıb qalanın həndəvərinə gəlmişdi ki, bəlkə şirin vədlərlə Hüseynqulu xanı tamahlandırıb aldadaraq ya qaçmaq üçün bir yol, ya da qalmaq üçün bir yer tapa bildi.
+
+O əsnada Hüseynqulu xanın əmisioğullarından biri olan və öz rəşadəti və igidliyi ilə ətrafdakılaın içindən seçilən İbrahim xan xoşbəxt şahzadənin rikabından ayrılıb Bakıya təyinat alır. O, Bakıya gəlir və onlar Hüseynqulu xan Bakuyi ilə bir yerdə olanda Hüseynqulu xanın izni ilə güllə atıb onu qətlə yetirir. Pirqulu xan Qacar, Şeyxəli xan və digərləri da onun məmurlarını əhatəyə almışdılar. Onlardan bəziləri öldürüldü, digərləri əsir alınıb buxovlandı, sağ qalanlar isə qaçıb Şoftun gəmilərinə mindilər və Sarıya yollandılar. Onun qürur və təkəbbürdən qızmış və günəş altında ərimiş başını bədənindən ayırıb çaparların vasitəsilə paytaxta çatdırdılar. Amma nəvvab Naibüssəltənənin məmurlara döyüş meydanına atılıb o lovğanı aradan götürməyi əmr etdiyinə görə onun danışıq aparılan vaxtda qətlə yetirilməsi heç də sevincinə səbəb olmadı, bəlkə də səbəbkarın tutulması ilə nəticələndi.
