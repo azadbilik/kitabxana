@@ -167,7 +167,7 @@ Dağların başı görünmürdü, çən-çiskin içindəydi. Sağın vaxtıydı,
 
 Varjaped düz düşünürdü; ermənilər elə bil dağlara yox, çoxmərtəbəli binaya baxırdılar, elə bil biri daşını daşımışdı, biri tikmişdi, Aped də torpaq töküb otunu, çiçəyini əkib səpmişdi. İndi burda, bu ucqar dağ rayonunun bazarı ağzında belə bir mənzərə vardı.
 
-Qarakəlləoğlu əyilib “papaq quzunu” götürdü, sağollaşıb arxasına baxmadan bazarın qapısından çıxdı. Gənc ermənilər qoyunu tutub saxlamaq istədilər, amma daha qumral qoyunu saxlamaq olmazdı, saçaqlı papaqdan qoyunun içinin ətri gəlir... Qumral qoyun da içinin ardı ncadı.
+Qarakəlləoğlu əyilib “papaq quzunu” götürdü, sağollaşıb arxasına baxmadan bazarın qapısından çıxdı. Gənc ermənilər qoyunu tutub saxlamaq istədilər, amma daha qumral qoyunu saxlamaq olmazdı, saçaqlı papaqdan qoyunun içinin ətri gəlir... Qumral qoyun da içinin ardıncadı.
 
 ## Qeydlər
 

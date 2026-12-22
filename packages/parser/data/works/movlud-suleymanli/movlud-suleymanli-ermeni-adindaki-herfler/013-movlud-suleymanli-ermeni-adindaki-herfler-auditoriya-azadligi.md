@@ -96,7 +96,7 @@ Fikir verin, bəlkə də yüz-yüz illərdi yəhudi xalqı yoxdu, yerində mill�
 Qapının ağzında qaraltılar qaynaşdı, keçib yuxarı başacan gəldilər, boş yerlər olsa da aralıq boyu sırayla dayandılar. Mən susub qapıya baxdım, dekan da elə bu vaxt göründü, qapıdan içəri yad kimi girdi, yanında da bir-iki adam, elə bil öldürməyə aparırdı ar...Əsəbi, titrək addımlarla düz
 üstümə gəldi:
 
--Nədi bu? Nə hoqqadıçı xardırsan? Yaramazın biri, yaramaz! -Yazdıqlarımı dartıb stolun üstündən götürdü. -Yığışdır bu zir-zibili! - Üzünü auditoriyaya tutub tamam başqa səslə əlavə elədi. - Nədi, mitinqə yığı şmısız? Dağılışın siniflərinizə!
+-Nədi bu? Nə hoqqadıçı xardırsan? Yaramazın biri, yaramaz! -Yazdıqlarımı dartıb stolun üstündən götürdü. -Yığışdır bu zir-zibili! - Üzünü auditoriyaya tutub tamam başqa səslə əlavə elədi. - Nədi, mitinqə yığışmısız? Dağılışın siniflərinizə!
 
 Uşaqlar sağdan-soldan səs-səsə verdilər. Məni elə bu səs-küyün içiylə apardılar. Xallı qızın səsini eşitdim, daha doğrusu, səsini yüz cür səsin içindən tanıdım.
 
