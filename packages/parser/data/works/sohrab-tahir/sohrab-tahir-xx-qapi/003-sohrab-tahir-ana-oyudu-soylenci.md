@@ -43,7 +43,7 @@ Ata, ana qoşa tanrı deməkdir.
 Getdi bunu Dəmirqıza danışdı,
 Dəmirqız da bu yuxuya qarışdı,
 Gəzib-gəzib bir yoxsuldan yapışdı,
-Ata, ana qoşa tanrı deməkdır.
+Ata, ana qoşa tanrı deməkdir.
 
 Anasının adındaydı “Qızana” ,
 Dedi: – Qızım, kimdir atan, kim anan,

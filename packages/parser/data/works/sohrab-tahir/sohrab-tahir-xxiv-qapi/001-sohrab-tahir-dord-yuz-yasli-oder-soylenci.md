@@ -152,7 +152,7 @@ Daryaş yenə toplum çəkib gəlmişdi,
 Yaraqlını ərləşdirən inamdır.
 
 O durmuşdu Qanlı gədik boyunca,
-Yaraqlilar neçə on min sayınca,
+Yaraqlılar neçə on min sayınca,
 Ot, arpası, su, qorğası doyunca,
 Yaraqlını ərləşdirən inamdır.
 

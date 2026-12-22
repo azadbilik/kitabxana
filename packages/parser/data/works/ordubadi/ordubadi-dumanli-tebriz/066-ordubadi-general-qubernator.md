@@ -145,7 +145,7 @@ Nadim təxəllüslü daha başqa bir şair, kütlələrin nə cür bir fəlakət
 
 «Ya biz düşmənin başını daşa çırpıb əzməliyik, yainki düşmən öz dar ağaclarını bizim bədənimizlə bəzəməlidir. Bir nəfərin şərəfli ad buraxıb ölməsi, yüzlər ilə adamın həqarət içərisində yaşamasından çox yaxşıdır».
 
-Padşahın rəiyyəti soyduğu, kütlələrin fəqir halda yaşadığı, sufi şairlər arasında da təsirsiz qalmır. Sufi təxəllüslü şair padşaha müraciətlə yazdığı bir parçasında deyir: «Şahım, sənin nə taxtin, nə də tacın özünə qalacaqdır. Sənə qalan bir şey varsa, o da sandığına doldurduğun pulları ac və yoxsullara verməkdən ibarətdir».
+Padşahın rəiyyəti soyduğu, kütlələrin fəqir halda yaşadığı, sufi şairlər arasında da təsirsiz qalmır. Sufi təxəllüslü şair padşaha müraciətlə yazdığı bir parçasında deyir: «Şahım, sənin nə taxtın, nə də tacın özünə qalacaqdır. Sənə qalan bir şey varsa, o da sandığına doldurduğun pulları ac və yoxsullara verməkdən ibarətdir».
 
 Hazırda müasir və inqilabçı şairlərdən Ədibülməmalik farsca yazdığı şeirində deyir:
 

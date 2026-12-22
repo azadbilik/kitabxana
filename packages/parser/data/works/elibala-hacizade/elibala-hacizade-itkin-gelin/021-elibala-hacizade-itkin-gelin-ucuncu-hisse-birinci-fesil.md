@@ -77,7 +77,7 @@ Oğlan: «götürüb qaçıblar!» sözlərini eşidəndə gözləri hədəqəsi
 
 – Bilən yoxdur.
 
-– Yalan sözdür, Əfsanə çayda boğulüb,— deyə Elməddin axır günlər özü də şübhə eləməyə başladığı fikrini qətiyyətlə təkrar etdi, – boğulub. Vəssalam. Çünki bu məsələ namus-qeyrətlə bağlı idi. Çox da ki Elməddin ona «sən qardaşımın arvadı olubsan, mən səninlə bir yastığa baş qoymaram!»— deyib. Bunu kim eşidib, kim bilir? Amma bunu hamı bilir ki, Əfsanənin kəbini mənə kəsilib, qonaqlıq olub... Bax, bunu hamı bilir! — bu sözlər onunçun ölüm hökmü kimi səslənirdi. «Qaçırıblar, qaçırıblar...» — sözləri qulaqlarında gecə-gündüz səslənirdi.
+– Yalan sözdür, Əfsanə çayda boğulub,— deyə Elməddin axır günlər özü də şübhə eləməyə başladığı fikrini qətiyyətlə təkrar etdi, – boğulub. Vəssalam. Çünki bu məsələ namus-qeyrətlə bağlı idi. Çox da ki Elməddin ona «sən qardaşımın arvadı olubsan, mən səninlə bir yastığa baş qoymaram!»— deyib. Bunu kim eşidib, kim bilir? Amma bunu hamı bilir ki, Əfsanənin kəbini mənə kəsilib, qonaqlıq olub... Bax, bunu hamı bilir! — bu sözlər onunçun ölüm hökmü kimi səslənirdi. «Qaçırıblar, qaçırıblar...» — sözləri qulaqlarında gecə-gündüz səslənirdi.
 
 – Abrımız töküldü, — deyə Səbihə də bu adı öz mənliyinə sığışdıra bilmir, hirsindən partlayırdı.
 

@@ -83,7 +83,7 @@ Kərəm səssiz-səmirsiz addımlarla-yeriyərək, o biri otağın qapısı arxa
 
 – Hə, – Əsmər sınayıcı nəzərlə rəfiqəsinə diqqət yetirdi.
 
-Axşam televizorda onun haqqında veriliş verirdilər. Elə maraqlı idi ki... Evdə hamımız qulaq asdıq. Atam dedi ki, əsil adim, belə olar. Kişinin ürəyi bir az xarabdır axı. Elə qulaq asdı ki... Dedi kaş, professorun təcrübələri tez baş tutaydı. Hə. Mən də öyünə-öyünə dedim ki, onun arvadı mənnən işləyir. Yaman sadə adamdır ey, deyəsən hə, Əsmər?
+Axşam televizorda onun haqqında veriliş verirdilər. Elə maraqlı idi ki... Evdə hamımız qulaq asdıq. Atam dedi ki, əsil adım, belə olar. Kişinin ürəyi bir az xarabdır axı. Elə qulaq asdı ki... Dedi kaş, professorun təcrübələri tez baş tutaydı. Hə. Mən də öyünə-öyünə dedim ki, onun arvadı mənnən işləyir. Yaman sadə adamdır ey, deyəsən hə, Əsmər?
 
 – Hə, çox sadədir...
 

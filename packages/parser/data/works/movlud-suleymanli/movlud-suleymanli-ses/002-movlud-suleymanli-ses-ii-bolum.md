@@ -906,7 +906,7 @@ Nə isə, belə bir axşam idi. Süsənin əmisi çıxıb getmişdi, Rüfətlə 
 
 Lenin, Lenin yolunda,
 
-Qızıl bayraq elinde,
+Qızıl bayraq elində,
 
 Çalışırıq, vuruşuruq
 

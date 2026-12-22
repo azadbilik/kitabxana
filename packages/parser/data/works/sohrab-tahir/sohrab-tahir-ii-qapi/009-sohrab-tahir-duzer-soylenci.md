@@ -192,7 +192,7 @@ Qobuyerdə yüz-yüz ili gözləyib
 Kor olmuşdu nənəsinin gözləri.
 
 Düzər onun əllərindən öpürdü,
-Ayağına qızıl, gümuş səpirdi,
+Ayağına qızıl, gümüş səpirdi,
 Gözlərini gözlərinə təpirdi,
 Kor olmuşdu nənəsinin gözləri.
 

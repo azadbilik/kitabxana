@@ -87,7 +87,7 @@ Səninlə çıxmışam ağ günə, inan!
 Adını laylada desin analar;
 Bir səs qulağıma gəlir hər zaman:
 Sənin dostun da var, düşmənin də var.
-İldırım baxişlı gözlərinlə süz
+İldırım baxışlı gözlərinlə süz
 Həyatda milçəkdən fil yapanları!..
 Odlu kəlmələrin atəşinə düz
 Ağızdan qurd kimi söz qapanları.

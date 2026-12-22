@@ -89,7 +89,7 @@ Vergi yığdı, Əkbitənə vermədi,
 Üstüağla barışığa girmədi,
 Yerinc şahdan güclü olar yerində.
 
-Küsu, acıq tökülürdü üzündən,
+Küsü, acıq tökülürdü üzündən,
 Qan damırdı hər acıqlı sözündən,
 Küsü vardı, öc, üzüntü gözündə,
 Yerinc şahdan Güclü olur yerində.

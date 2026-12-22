@@ -22,7 +22,7 @@ Hər birisi bir qəsidə diyərlər,
 Gözəlləri türlü rənkdən giyərlər,
 Qərq olmuşti sim-ü-zara Koblıyan.
 
-Sim-ü-zər almışti hər bir yanıni,
+Sim-ü-zər almışti hər bir yanını,
 Söylərdilər çay-kəhvənin şanıni,
 Gürci göstərmədi bir nişanıni,
 Dedilər, Nikolayı ara, Koblıyan.
@@ -79,8 +79,8 @@ Gəlin qılax parə-parə, Koblıyan.
 
 Vira cəng olundi dört gün, dört gecə,
 Dövr-i-adəm görməmişti böyləcə,
-İngilis toplari yucadan yuca,
-İştər ki dağlari yara, Koblıyan.
+İngilis topları yucadan yuca,
+İştər ki dağları yara, Koblıyan.
 
 Eykara düşəndə, əgləndi qaldi,
 Talançi köylərə vəlvələ saldi,

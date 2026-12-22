@@ -20,20 +20,20 @@ Buğlana-buğlana köpüklən, atım!
 Aranda, yaylaqda kömək ol elə,
 Yerişin oxşasın əsən ağ yelə;
 Arpanı kəsmərəm ac qalsam belə,
-Yaman günlərimin gərəyi atim,
+Yaman günlərimin gərəyi atım,
 İnsanın dar gündə köməyi atım.
 Qoy vurum belinə gümüş yəhəri,
 Bir yol ayrıcında açaq səhəri...
 Gəzib oymaq-oymaq kəndi, şəhəri,
 Harda var axtaraq düşməni, atım!
-Onları vaxt ikən gör, tam, atim!
+Onları vaxt ikən gör, tam, atım!
 Bu bir manevradır indi səninçin...
 Qoy dalğalar kimi döyünsün için;
 Göydən üstümüzə düşən göyərçin
 Düşmənin yerini bildirsin, atım!
 Qoyub dizlərini yerə sin * , atım!
 Qaranlıq düşəndə qulağını çat,
-Asta get, nalıyın səsıni alçalt!
+Asta get, nalıyın səsini alçalt!
 Desinlər ustadır mindiyin bu at,
 Candan əziz tutum səni mən, atım!
 Bəzən insan kimi düşünən atım!

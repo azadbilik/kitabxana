@@ -199,7 +199,7 @@ Açığını desək, indi bir sıra elə məsələlər var ki, biz—sovet və f
 
 Madlen və Pyer müharibə illərini xatırlayırlar, bir neçə gərgin epizod nağıl edirlər. Mən bunları dərhal qeyd edirəm—sonra mütləq lazım olacaq.
 
-İşğalçılara qarşı vətənpərvərlik mübarizəsində ruhanilərin mövqeyini soruşuram, daha dürüst desək, sual verirəm ki, cənub əyalətində elə bir prelat, ya küre ola bilərdimi ki, onu hitlerçilər öz adamları hesab etsinlər, o isə gizlicə müqavimətçilərə yardım göstərsin. (Monmartrda tövbə mərasimini götürdükdən sonra xəyalımda guya Ceyranın başına gələn dramatik əhvalat canlanmağa başladı. Faşistlər gizli iş haqqında həqiqəti öyrənmək üçün Ceyranı keşişin yanına, tövbə etməyə göndərirlər).
+İşğalçılara qarşı vətənpərvərlik mübarizəsində ruhanilərin mövqeyini soruşuram, daha dürüst desək, sual verirəm ki, cənub əyalətində elə bir prelat, ya kürə ola bilərdimi ki, onu hitlerçilər öz adamları hesab etsinlər, o isə gizlicə müqavimətçilərə yardım göstərsin. (Monmartrda tövbə mərasimini götürdükdən sonra xəyalımda guya Ceyranın başına gələn dramatik əhvalat canlanmağa başladı. Faşistlər gizli iş haqqında həqiqəti öyrənmək üçün Ceyranı keşişin yanına, tövbə etməyə göndərirlər).
 
 – Belə ruhanilər var idi,—deyə Madlen müsbət cavab verir.
 

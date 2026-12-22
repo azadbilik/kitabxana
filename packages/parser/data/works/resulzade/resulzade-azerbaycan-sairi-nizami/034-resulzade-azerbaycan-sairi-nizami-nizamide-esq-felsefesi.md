@@ -20,7 +20,7 @@ N i z a m i
 Xalqa xidmətdən zövq alan kamil insan ruhunun ölməzliyinə inanan nikbin şairin bu görüşə uyğun bir fəlsəfəsi vardır. Nizamiyə görə, kainatın söykəndiyi yeganə dayaq eşqdir. Bütün varlıqlar eşqlə dayanır və onunla hərəkət edirlər. “Fələyin eşqdən başqa bir məhvəri yoxdur!”. Dünya yalnız eşq manivelası üzərində dönməkdədir. “Eşqin qulu ol, çünki qulluq ediləcək yeganə ağa odur”. Ərənlər ancaq bu işlə məşğul olmuşlar. “Eşqdən başqa dünyada nə varsa, hamısı oyuncaqdır”.
 
 Dünyada nə varsa, hamısı bazi,
-Illa ki, təriqi-eşqbazi!
+İlla ki, təriqi-eşqbazi!
 
 “Asiman aşiq olmasaydı, yer necə yaranardı?!”
 

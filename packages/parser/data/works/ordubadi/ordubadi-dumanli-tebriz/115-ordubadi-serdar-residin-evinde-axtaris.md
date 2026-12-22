@@ -15,7 +15,7 @@ Alman konsulxanasına məxsus vəsiqələr yoxlandığı zaman bizim üçün giz
 
 Əbülfət Mirzənin evindən tapılan yazılı vəsiqələr sərdar Rəşidin bu xəyanətini sübut edirdi. Buna görə 4di ki, Helmi ilə birləşərək bizi həbsə almaq və Təbriz xalqını rus təbəələri və Təbriz erməniləri üzərinə qaldırmağa çalışırdı.
 
-Lakin bizim müvəffəqiyyət qazanmağımız nəticəsində almanlarin bütün planları darmadağın oldu və sərdar Rəşid də aldığı böyük para müqabilində, az da olsa, bir iş görə bilmədi.
+Lakin bizim müvəffəqiyyət qazanmağımız nəticəsində almanların bütün planları darmadağın oldu və sərdar Rəşid də aldığı böyük para müqabilində, az da olsa, bir iş görə bilmədi.
 
 Bu vəsiqələrdən sonra qarşıda daha başqa bir məsələ dururdu. O məsələ də sərdar Rəşidin Tehranla və rus konsulxanası ilə saxladığı əlaqənin şəklini öyrənməkdən ibarət idi. Buna görə də sərdar Rəşidin evini axtarmaq lazım gəlirdi.
 
@@ -93,7 +93,7 @@ Sərdar Rəşidin dili açıldı və Şabanzadəyə yalvarıcı bir dillə müra
 
 – Buyura bilərsiniz!
 
-Şabanzadənin icazəsindən sonra sərdar Rəşid bir papiros yandırib çəkdi və özünü ələ alaraq:
+Şabanzadənin icazəsindən sonra sərdar Rəşid bir papiros yandırıb çəkdi və özünü ələ alaraq:
 
 – Komandan paşa həzrətlərinin özləri çox gözəl bilir ki, bizi özbaşımıza qoymadılar. Ona məlumdur ki, bizim yaxamız bir ovuc əşrarın əlində qalıbdır. Bu işləri bu məqama gətirib çıxaran və komandan paşa ilə bizim əlaqəmizi pozan həmin bu Əbülhəsənbəydir. Komandan paşa onu bizim ziyafətdə tanımadımı? O özü bilir ki, mən o haramzadəni tutub onun əlinə tapşırmaq istəyirdim. Bunu cənab şahzadə Əbülfət Mirzə bilmirmi? Mən onun vasitəsilə öz fikrimi komandan paşaya bildirməmişəmmi?
 

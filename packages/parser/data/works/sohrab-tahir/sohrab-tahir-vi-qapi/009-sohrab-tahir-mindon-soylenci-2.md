@@ -130,7 +130,7 @@ Hər sevinci bir üzüntü gözləyir.
 
 ***
 
-Ancaq Qarbaş düşünürdu, susurdu,
+Ancaq Qarbaş düşünürdü, susurdu,
 Qudurqanlıq qara günə elçidir.
 Qudurqanlıq tapdaq edib hər şeyi,
 Qudurqanlıq qara günə elçidir.

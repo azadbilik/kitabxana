@@ -56,7 +56,7 @@ Gündə boy atardı günəşə qarşı;
 Onun kaman kimi əyilmiş qaşı,
 Durna baxışları, şirin söhbəti,
 O gözəl xilqətin xoş təbiəti
-Gəzib dolaşırdi ağızda, dildə;
+Gəzib dolaşırdı ağızda, dildə;
 "Xuraman" dedikcə ağız da, dil də
 Gözəllik dadardı bu adda insan!
 Bir nur tökülərdi baxışlarından.

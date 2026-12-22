@@ -209,7 +209,7 @@ tamamilə ödəyir.
 Təyyarəçi:
 – İşıq və hərarət nə vasitə ilə gedir? – deyə sordu. – Halbuki şəhərin heç bir
 yerində məftil yoxdur.
-– Məftil bundan çox əvvəl götürülmuş. İndi məftilə ehtiyac yoxdur. Telefon,
+– Məftil bundan çox əvvəl götürülmüş. İndi məftilə ehtiyac yoxdur. Telefon,
 teleqraf, elektrik, hərarət – hamısı hava vasitəsilə gedir.
 Radio o qədər tərəqqi etmiş ki, adi həyatımızın hər bir sahəsində işlənir. Fikrimi
 anlatmaq üçün sizə bir misal söyləyim. Məhkəmələrimizə şahid dəvət olunmaz.

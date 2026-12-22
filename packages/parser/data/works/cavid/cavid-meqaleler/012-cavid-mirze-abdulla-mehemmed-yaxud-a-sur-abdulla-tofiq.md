@@ -243,4 +243,4 @@ Cənabi-Haqq öz birliyi hörmətinə bu nakam cavanın cənazəsi üzərində p
 
 *11 mayıs 1912 sənə*
 *Hüseyn Cavid*
-*“Iqbal”, 18 may 1912*
+*“İqbal”, 18 may 1912*

@@ -125,7 +125,7 @@ Ayrıllılar. Yazıçı tanışı kor-peşman çıxıb getdi. Qeybalı da qaz ki
 
 ### IV
 
-Bir dəfə onun şöhrətinin şəhəri tutduğu bir vaxtda, Qeybalı küçədə Səlimzadəyə rast gəldi, Səlimzadə asta addımlarla küçə aşağı enirdi. Qeybalı onu dərhal tanıdı. Əvvəl özünü itirən kimi oldü, istədi Səlimzadə onu görməmiş dönüb getsin. Düşündü ki, Səlimzadə ona diqqətlə baxacaq, özünə oxşadığını görüb Qeybalının yaxasından yapışıb deyəcək:
+Bir dəfə onun şöhrətinin şəhəri tutduğu bir vaxtda, Qeybalı küçədə Səlimzadəyə rast gəldi, Səlimzadə asta addımlarla küçə aşağı enirdi. Qeybalı onu dərhal tanıdı. Əvvəl özünü itirən kimi oldu, istədi Səlimzadə onu görməmiş dönüb getsin. Düşündü ki, Səlimzadə ona diqqətlə baxacaq, özünə oxşadığını görüb Qeybalının yaxasından yapışıb deyəcək:
 
 – Adə, mən mənəm, Səlimzadəyəm. Bəs sən kimsən, hay! Cavab ver, sən kimsən?
 

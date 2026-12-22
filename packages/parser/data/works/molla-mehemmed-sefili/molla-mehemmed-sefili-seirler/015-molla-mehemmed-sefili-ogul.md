@@ -19,7 +19,7 @@ Bəni candan edən oğul.
 
 Yollara furcun düzüldi,
 Vay nə edəm bağrım əzildi,
-Ayrilux haqdan yazıldi,
+Ayrilux haqdan yazıldı,
 Dəryalara gedən oğul,
 Bəni candan edən oğul.
 
@@ -29,7 +29,7 @@ Dört qardaşın bir tənəsi,
 Dəryalara gedən oğul,
 Bəni candan edən oğul.
 
-Kurban olem gözəl saçli,
+Kurban olem gözəl saçlı,
 Yurəgimə çəkdurmə cəhri,
 Kafir əlindən içmiş zəhri,
 Dəryalara gedən oğul,

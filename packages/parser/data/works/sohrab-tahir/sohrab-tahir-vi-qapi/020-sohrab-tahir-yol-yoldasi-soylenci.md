@@ -415,7 +415,7 @@ Umu çəkər gözüacı ölümə.
 Çoxu qaçdı, getdi, Çinə, Misirə.
 Uzaq yerdə döndü yetim-yesirə,
 Adam belə adamlığı itirər,
-Umu çəkər gözüacı ölumə.
+Umu çəkər gözüacı ölümə.
 
 ***
 

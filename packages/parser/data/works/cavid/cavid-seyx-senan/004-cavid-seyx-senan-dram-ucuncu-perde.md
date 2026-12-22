@@ -504,7 +504,7 @@ Nina
 Cəllad!..
 
 Xumar
-A-h, biçarə şeyx!.. Aman!.. Imdad!..
+A-h, biçarə şeyx!.. Aman!.. İmdad!..
 
 Bitab olaraq düşəcək olur. Nina həmən kəndisini dutar. Bu sırada Şeyx Sən’an əlində dəsti bir tərəfdən çıqar, hər kəs heyrətindən dona qalır.
 

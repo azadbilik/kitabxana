@@ -15,7 +15,7 @@ status: DRAFT
 
 Qanadım yox, uçub gəlsəm yaxana,
 Sinəndəki şahinlərə eş olsam.
-Ya da məğrur bir qartalin qonduğu
+Ya da məğrur bir qartalın qonduğu
 Köksündə bir əsirdidə daş olsam...
 
 Göy bir bulud olub səndə gərilsəm,

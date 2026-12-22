@@ -27,7 +27,7 @@ Qərəz, bütün mədəniyyətsiz yerlər, cəzirələr hamısı mədəniyyətli
 
 İndi haman oylə mədəniyyətdən məhrum yerin biri də Fas dövlətidir ki, mədəniyyətli yevropalıların tələsinə düşüb çıxa bilmir. Fas dövləti Afrika qitəsinin şimal-qərbində vaqe olub böyük bir islam dövlətidir; onun adına yevropalılar Marokko deyirlər, müsəlmanlar isə Mərakeş və ya Fas deyirlər.
 
-Ərəb mədəniyyətinin şəşəəli bir zamanında, yəni o vaxt ki, Yevropa mədəniyyətcə əhli-islamdan alçaq idi, haman yuxarıda ərz etdiyimiz hikmət üzrə Fas dövləti öz qonşusu olan İspaniyanı həmişə təhdid və təzyiq altında saxladığı halda, bu gün ispaniyalılar mədəniyyətcə onlardan qabaq olduqlarına görə, Fasın içinə girib müsəlleh və qeyri-müsəlleh surətdə məmləkəti təsxir etmək istəyirlər. Və bu məqsədlərinə nail olmaq üçun Fas əhalisindən hər bir cürə zülm və sitəmləri müzayiqə etmirlər.
+Ərəb mədəniyyətinin şəşəəli bir zamanında, yəni o vaxt ki, Yevropa mədəniyyətcə əhli-islamdan alçaq idi, haman yuxarıda ərz etdiyimiz hikmət üzrə Fas dövləti öz qonşusu olan İspaniyanı həmişə təhdid və təzyiq altında saxladığı halda, bu gün ispaniyalılar mədəniyyətcə onlardan qabaq olduqlarına görə, Fasın içinə girib müsəlləh və qeyri-müsəlləh surətdə məmləkəti təsxir etmək istəyirlər. Və bu məqsədlərinə nail olmaq üçun Fas əhalisindən hər bir cürə zülm və sitəmləri müzayiqə etmirlər.
 
 Bir kəndli, ağır bir arabanı çəkə bilməyən atın başına, gözünə şappadığı halda, gendən baxanların ata yazığı gəlib, arabaçıya acığı tutduğu kimi, bizim də və hər bir əhli-insafın da ispaniyalıların faslılara qarşı göstərdikləri boş müamiləyi-vəhşiyanədən acığı tutur.
 

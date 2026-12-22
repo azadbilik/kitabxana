@@ -25,7 +25,7 @@ Bizi bu zülmdən qurtarardı o.
 
 Uzaqdan görürəm axan Arazı,
 Deşilir qəlbimin köhnə yarası,
-Ikiyə bölünmüş bu ay parası,
+İkiyə bölünmüş bu ay parası,
 Nə vaxt birləşəcək kim bilir bunu,
 Nə zaman görcək ana oğlunu.
 Bir vətən Dağıstan, bir vətən Zəncan,

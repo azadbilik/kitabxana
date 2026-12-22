@@ -59,7 +59,7 @@ Molla, Hacının şübhəli danışmasından razı qalmadı. O yaxşı bilirdi k
 
 – Bəli, doğru buyurursan, axund ağa, bizdən təzə urusu məktəbə uşaq verən olmaz...
 
-– Verərlər, Hacı ağa, niyə vermirlər. Şamaxıda dindən-dondan dönən nə qədər istəsən var, Allahın lənətinə gəlsin onları, odu ey, biri elə o Rza bəyi götür: deyirlər dünən Tiflisdən gəlib, özü bir az işto-pişto öyrənib, bəs eləyib ona, gedib bizim gomurnatın yanına təzə üsuli-cədid deyilən bir məkteb açmağa hökumətdən izin alıb. Mahmud ağa da vəsatət eləyib, gomumat ona çox inanır axı, xətrin yaman tutur...
+– Verərlər, Hacı ağa, niyə vermirlər. Şamaxıda dindən-dondan dönən nə qədər istəsən var, Allahın lənətinə gəlsin onları, odu ey, biri elə o Rza bəyi götür: deyirlər dünən Tiflisdən gəlib, özü bir az işto-pişto öyrənib, bəs eləyib ona, gedib bizim gomurnatın yanına təzə üsuli-cədid deyilən bir məktəb açmağa hökumətdən izin alıb. Mahmud ağa da vəsatət eləyib, gomumat ona çox inanır axı, xətrin yaman tutur...
 
 – Nə danışırsan, axund ağa, mənim heç xəbərim yoxdu.
 
@@ -219,7 +219,7 @@ Molla üzüklü əlini kənara tutub aralıdan baxdı, sevə-sevə baxdı, sonra
 
 Hacı:
 
-– Nuşcan olsun, - deyib arxayın-arxayın yeməyə başladı. Lakin kişinin Tərlana qarşı qəzəbi soyumamışdı. Qəlbində oğlunun qarasınca deyirdi: "Üzümü sürtdüyüm Həcərə and olsun, bu gecə sənə bir toy tutacam ki, qiyamətəcən dadı damağından getməsin, bir ay yerində dura, o məclisə gedə bilməyəsən, nadürüst, məıni bazar camaatına gülünc eləmək, mənə şəki bağlatmaq istəyirsən, a küçük? Dayan, dayan,verrem cəzanı, hələ bir gəl çıx, görərsən..."
+– Nuşcan olsun, - deyib arxayın-arxayın yeməyə başladı. Lakin kişinin Tərlana qarşı qəzəbi soyumamışdı. Qəlbində oğlunun qarasınca deyirdi: "Üzümü sürtdüyüm Həcərə and olsun, bu gecə sənə bir toy tutacam ki, qiyamətəcən dadı damağından getməsin, bir ay yerində dura, o məclisə gedə bilməyəsən, nadürüst, məıni bazar camaatına gülünc eləmək, mənə şəki bağlatmaq istəyirsən, a küçük? Dayan, dayan,verrəm cəzanı, hələ bir gəl çıx, görərsən..."
 
 Kişi, demək olar ki, nə yediyini bilmir, yalnız qonaq xatirinə əlini süfrəyə aparıb-gətirirdi.
 
@@ -257,11 +257,11 @@ Kişi arvadını yamsılamağa başladı, sözləri Bircə xanım kimi uzada-uza
 
 – "Ay Haci, gözünün ağı-qarası bircə balandı, qoy getsin dərs oxusun, filan bəyin, fılan ağanın balasından geri düşməsin..." Allah sənə lənət eləsin, tacir babaydım, bir ərşinim vardı, bir xurcunum, bəsiydi... yox... buyur, bu da sənə oxumuş oğul! Belə oğul doğan ananın dədəsi tünbətün düşsün...
 
-Hacı çuxanı elə zəhmlə dartıb çıxdı ki, arvad üzüqoylu yerə yıxıldı. İndi o özünü saxlaya bilmirdi, hönkurüb ağlayırdı. Elə bil yazıq ana balasının başına gələcək bütün işləri, fəlakətləri irəlicədən duyur, onun cənazəsi üstünə düşüb ağlayır, oxşayırdı...
+Hacı çuxanı elə zəhmlə dartıb çıxdı ki, arvad üzüqoylu yerə yıxıldı. İndi o özünü saxlaya bilmirdi, hönkürüb ağlayırdı. Elə bil yazıq ana balasının başına gələcək bütün işləri, fəlakətləri irəlicədən duyur, onun cənazəsi üstünə düşüb ağlayır, oxşayırdı...
 
 Hacı, Tərlanı axtarmağa getdi. Gəlin biz də başqa yerə, ürəyimizə bir qədər fərəh gətirə bilən mənzilə gedək, görək gənc dostumuz haradadı, neyləyir.
 
-...Bu axşam şamaxılıların "təzə oxutmuş", "Urus İrza" adlandırdıqları ziyalılardan biri olan Rza bəygildə də məsləhət idi. Bu gün dostlar buraya yığılıb ilk qələbələrini bayram edirdilər. Bir neçə gün idi ki, Rza bəy Tiflisdən icazənamə ilə qayıdıb gəlmişdi. Ona Şamaxı şəhərində ikiillik ibtidai, yeni qaydalı bir məktəb açmağa icaze vermişdilər. Yerli "tatarlar" üçün açılacaq bu məktəbin necə olacağını hələ otaqda oturanlardan heç birisi əməlli bilmir, yaxşı təsəvvür etmirdi. Amma, hər halda, bu kiçik qələbə böyük bayrama çevrilmişdi. Bu gün Rza bəy öz dostlarını başına toplamış, yeni məktəb üçün onlardan məsləhət və kömək istəyirdi.
+...Bu axşam şamaxılıların "təzə oxutmuş", "Urus İrza" adlandırdıqları ziyalılardan biri olan Rza bəygildə də məsləhət idi. Bu gün dostlar buraya yığılıb ilk qələbələrini bayram edirdilər. Bir neçə gün idi ki, Rza bəy Tiflisdən icazənamə ilə qayıdıb gəlmişdi. Ona Şamaxı şəhərində ikiillik ibtidai, yeni qaydalı bir məktəb açmağa icazə vermişdilər. Yerli "tatarlar" üçün açılacaq bu məktəbin necə olacağını hələ otaqda oturanlardan heç birisi əməlli bilmir, yaxşı təsəvvür etmirdi. Amma, hər halda, bu kiçik qələbə böyük bayrama çevrilmişdi. Bu gün Rza bəy öz dostlarını başına toplamış, yeni məktəb üçün onlardan məsləhət və kömək istəyirdi.
 
 Geniş, səliqəli mənzil yarı Şərq, yarı avropasayağı bəzənmişdi. Döşəməyə babət xalı və palazlar döşənmiş, divar boyu nündər və mütəkkələr düzülmüş, bir küncdə isə ayaqları naxışlı dəyirmi miz qoyulmuşdu. Mizin ətrafında dörd kürsü vardı. Üstündəki otuzluq lampa Xəfıf işıq saçırdı. Divarlara bəzəkli tikmələr, urusu dəsmallar, pərdə başlıqları və bir neçə çərçivəli mənzərə şəkli asılmışdı.
 

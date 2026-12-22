@@ -1208,7 +1208,7 @@ Fəqirlər başlarını bədənlərindən ayırıb, yerə atdılar. hər bir ba�
 
 Çocuq bu mənzərədən dəhşətlənib ağladı. Başlar haman yerdən qalxaraq, bədənlərə qovuşdu. Fəqirlər çocuğun gözlərini silib, onu sakit etdilər.
 
-Nahar vaxtı fəqirlər durub yanlarındakı meşəyə gedib, hərəsi oradan bir ilan gətirdi. Ilanın bir qarış başından, bir qarış quyruğundan kəsib yedilər. Yeməyi bitirən kimi hərəsi uçub bir ağacın başına qondu.
+Nahar vaxtı fəqirlər durub yanlarındakı meşəyə gedib, hərəsi oradan bir ilan gətirdi. İlanın bir qarış başından, bir qarış quyruğundan kəsib yedilər. Yeməyi bitirən kimi hərəsi uçub bir ağacın başına qondu.
 
 Çocuq yenə qorxub ağladı. Fəqirlər haman döndülər, onun gözlərini silib, yenə sakit etdilər... Bu əsnada Ceyniz qolumu sıxaraq:
 

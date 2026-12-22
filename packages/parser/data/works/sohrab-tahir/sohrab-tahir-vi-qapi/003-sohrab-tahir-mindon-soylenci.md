@@ -260,7 +260,7 @@ Başev oldu hörümçəklər toxusu
 Toyuq içdən, balıq başdan iylənər.
 
 Yuxu üstdə neçə başlar vuruldu,
-Müğərinsə köksu iki yarıldı,
+Müğərinsə köksü iki yarıldı,
 Şah qızının kövrək könlü qırıldı,
 Toyuq içdən, balıq başdan iylənər.
 

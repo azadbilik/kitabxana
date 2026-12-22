@@ -440,7 +440,7 @@ Ruqiyyə özünü atasının üstünə salıb, ata-qız qol-boyun olub ağlaşd�
 Ruqiyyə bir neçə gün bihuş, sayə kimi dolandı, işi ağlamaq idi, evin bir tərəfində oturub, gözlərini uzaqda görünən qarlı dağlara zilləyib gömüldənirdi və pünhan ağlayırdı. Məni görcək göz yaşını silib üzümə gülümsəyirdi. Görürsənmi, bizə xoş gəlməkdən, bizə yaranmaqdan ötrü binəva arvadlar özlərinə nə zor verirdilər? Böylə şey, özünə zor vermək, adama qayət çətindir. Amma mən... Ona da mənim acığım tuturdu. Gizli ağlamağa da ixtiyar vermirdim...
 Ruqiyyə gün-gündən gül kimi solmaqda idi. Ürəyi darıxdığı, mənə aşkar idi. Bir dəfə dedim:
 - Ruqiyyə, çoxmu darıxırsan?
-Kefım açıq olduğunu bilib gülə-gülə dedi:
+Kefim açıq olduğunu bilib gülə-gülə dedi:
 - Şəhər-şəhər deyib söyləyirdilər, mən də cənnət kimi bir yer olduğunu hesab edirdim. Şəhəriniz cənnət deyilmiş, cəhənnəm imiş. Burada Tanrının havası da yoxdur ki, nəfəs alasan... Sən yanımda olmasa idin, indiyə qədər ölmüşdüm. Mənə can verən bir sənsən...
 Bu dağ çiçəyi bir əldən solmaqda idi. Evə girmək istəməzdi. Sabahdan axşama qədər qapımızda olan söyüd ağacının altında oturub qarlı dağlara baxırdı. Hərdənbir soruşurdum:
 - Ruqiyyə, niyə eşikdə oturubsan? Evdə otursan yaxşı olmazdımı?..

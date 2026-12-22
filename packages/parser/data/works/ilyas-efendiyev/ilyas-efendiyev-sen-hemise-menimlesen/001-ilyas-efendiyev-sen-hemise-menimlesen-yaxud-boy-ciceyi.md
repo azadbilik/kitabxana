@@ -3678,7 +3678,7 @@ Təzə paltar tikdirirsən?
 
 **Sarısaç qız**
 
-Sən də, təzə paltar üçün pul hardadır... Qırmızi donumu sökdürüb ayrı formada tikdirirəm... Demək, mənim məsələmi çuvakınla danışarsan...
+Sən də, təzə paltar üçün pul hardadır... Qırmızı donumu sökdürüb ayrı formada tikdirirəm... Demək, mənim məsələmi çuvakınla danışarsan...
 
 **Nargilə**
 

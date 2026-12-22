@@ -34,12 +34,12 @@ Ayılıb, başlayıbdı birləşmək.
 Günü-gündən celalımız artır,
 Olmuruq bir dəqiqə qəflətdə...
 Qoymuşuq kainatı heyrətdə,
-Həre öz səmtine bizi dartır.
+Hərə öz səmtine bizi dartır.
 
 Gah olur hami ingilis bizə,
 Gah olur dost nemsəvü alman.
 Olmuşuq yaxşı bəxtəvər insan,
-Özgəler sey edirler xeyrimizə.
+Özgələr sey edirler xeyrimizə.
 
 Bizə lazımdı indi asayiş,
 Çünki hər iş gedir qərannda.
@@ -53,7 +53,7 @@ Rehmət etsin Əmini-sultane.
 
 Çox yaşa, ey veziri-danışmənd,
 Çünki sən çox eminsen, həqqa.
-Sənsen tranı eyləyən əhya,
+Sənsən tranı eyləyən əhya,
 Yox senin tək vücudi-qeyrətmend.
 
 -"Molla Nəsrəddin", 23 iyul 1913, N 20

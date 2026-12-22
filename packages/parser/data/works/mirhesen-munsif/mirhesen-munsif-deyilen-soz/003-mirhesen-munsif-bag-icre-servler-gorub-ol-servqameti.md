@@ -18,13 +18,13 @@ Yarpaqların töküb hamı çəkdi xəcaləti.
 Məhşər günü bu qamət ilə eyləsəm qiyam,
 Bir ayrı cür qiyamət edərsən qiyaməti.
 
-Gördi kəman qaşın məhi-no, göydə başladi
+Gördi kəman qaşın məhi-no, göydə başladı
 Ulduzları yığıb, dedi səndən şikayəti.
 
-Zahid çalışdi üqdeyi-zülfüni açmağa,
+Zahid çalışdı üqdeyi-zülfüni açmağa,
 Var ikən ömrü, yazmalıdır bu hekayəti.
 
-Zülfün başından endi, öpüb gül yanaqlari,
+Zülfün başından endi, öpüb gül yanaqları,
 Aslandı, başaşağı yapıbdır cinayəti.
 
 Durdu dayanmadı mənə məndən o nazlı yar,

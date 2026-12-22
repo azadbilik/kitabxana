@@ -15,7 +15,7 @@ status: DRAFT
 ---
 NÜSRƏT
 
-Səkiz yıl sonra. Məkkədə baş rəisin evi, altın şamdanlarda rəngarəng mumlarla donatılmış, Mısır və Şam qumaşlarıyla süslənmiş, sandaliya və xalılarla göşənilmiş böyük bir qəbul odası... Sağda və solda birər qapı, qarşıda girilmək için basamaqlarla enilir geniş bir qapı və iki böyük pəncərə... Gecə... Iştirak edən əşxasın sima və qiyafətlərində səkizyıllıq bir dəyişiklik gözə çarpar. Iki xidmətçi – qara qul – ötəyi-bəriyi düzəltərək qonuşurlar.
+Səkiz yıl sonra. Məkkədə baş rəisin evi, altın şamdanlarda rəngarəng mumlarla donatılmış, Mısır və Şam qumaşlarıyla süslənmiş, sandaliya və xalılarla göşənilmiş böyük bir qəbul odası... Sağda və solda birər qapı, qarşıda girilmək için basamaqlarla enilir geniş bir qapı və iki böyük pəncərə... Gecə... İştirak edən əşxasın sima və qiyafətlərində səkizyıllıq bir dəyişiklik gözə çarpar. Iki xidmətçi – qara qul – ötəyi-bəriyi düzəltərək qonuşurlar.
 
 B i r i n c i  x i d m ə t ç i
 

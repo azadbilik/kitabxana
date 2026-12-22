@@ -145,7 +145,7 @@ status: DRAFT
 
 **Leyla** — Hə də... Elə gözün kimisə axtarır. Nə bilim, halla, bəlkə də təzə eşqə-zada düşmüsən...
 
-**Zamanov** — Hər şey ola bilər. Təmiz dağ havasi, saf təbiət...
+**Zamanov** — Hər şey ola bilər. Təmiz dağ havası, saf təbiət...
 
 **Leyla** — Zarafata salma... Mən uşaq deyiləm.
 
@@ -427,7 +427,7 @@ Yılmaz: - Səhv etmirəmsə, sən burada tək deyilsən. Qadınların burada ol
 
 **Zamanov** — Səhv etmirəmsə, evli deyilsən...
 
-**Yılmaz** — Görürem ki, informasiyan çoxdur.
+**Yılmaz** — Görürəm ki, informasiyan çoxdur.
 
 **Zamanov** — Elə də yox...
 

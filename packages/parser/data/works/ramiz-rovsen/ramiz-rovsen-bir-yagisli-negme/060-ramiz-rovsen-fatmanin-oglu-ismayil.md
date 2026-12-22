@@ -15,7 +15,7 @@ Fatmanın oğlu İsmayıl,
 bu şəhərdə nə işin var?
 
 Yoxsa ağlını, a yazıq,
-Allah elinden almışdı?
+Allah elindən almışdı?
 Bu şəhərin dərdi azdı,
 elə bircə sən qalmışdın, -
 Fatmanın oğlu İsmayıl,

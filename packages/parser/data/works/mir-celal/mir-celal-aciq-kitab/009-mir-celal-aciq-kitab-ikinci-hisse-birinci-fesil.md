@@ -40,7 +40,7 @@ Gəldiyev iki barmağını qoşalaşdırıb, xörək verənə dedi:
 
 – Yox, dadaş, biz də axı kilosu filan qədərə buğda çörəyi yeyirik. Azdan- çoxdan başa düşürük, danmağa gəlməz! Amma, mən səni qınamıram, haqqın var... - Gəldiyev çəngəlindəki kabab tikəsini ağzına qoymamış Vahidə tərəf əyildi, az qala onun qulağına dedi: - Haqqın var... çünki aralıqda gedib-gələn şeytan elə toxum səpdi ki, hər kəs olsa inciyərdi. Nə isə keçib. - Tikəsini sumağa batırıb ağzına qoydu: - Biz bolşevikik, bolşevik arasında söz də olar, sov da olar, mübahisə də olar. Amma elə ki, işdən kənar məqamə düşdü, gərək hamısını yaddan çıxardasan. Necə deyərlər: "Drujba-drujba, slujba-slujba..."
 
-İllah da sənin mənə andın yoxdur, bu çörək... bir yerdə işləmirik, hərəmiz bir yandayıq, aramızda incikliyə bəhanə tapılmaz, ikincisinə qalanda, Vahid, sənin mənə andın yoxdur, bu çörək... - Çörəkdən bir çimdik qırtıb qırağa atdı, andını dayandırıb ətrafına göz gəzdirdi; divardakı şəkilərə baxdı, mötəbər bir şey görmədiyindən əlini yenicə qırxılmış üzünə qoydu: - Sənin mənə andın yoxdur, bu Kərimi öz əlinlə qəbirə qoyasan ki, həmişə xatırını saxlamışam, həmişə əlimdən gələn qədər xeyirxahın olmuşam, elə də varam. - Bu sözdən bir az utanan kimi oldusa da davam etdi: - Baxma o zamankı nümayiş məsələsinə. Onda bizi qorxutmuşdular. Hökumet işidir, hamısını açıb demək olmur. Hələ partiyaya keçməmisən. Səni müqəssir eyləməsəydik, bütün institutun adı batardı. Çox adam güdaza gedərdi. Onun ucundan da bütün rayon, rayondan da şəhər təşkilatı öz qaydasıynan!.. Əlac yox idi, bir adamı müqəssir eləmək hara, bütün bir təşkilatı zapaçkat hara? Çox işlər siz bitərəflər bilmirsiniz, biz bilirik... - Yenə Vahid tərəfə əyilib, pıçıldadı: - Sən bitərəf adamsan, nə vecinə! – Bitərəf deyirsən?
+İllah da sənin mənə andın yoxdur, bu çörək... bir yerdə işləmirik, hərəmiz bir yandayıq, aramızda incikliyə bəhanə tapılmaz, ikincisinə qalanda, Vahid, sənin mənə andın yoxdur, bu çörək... - Çörəkdən bir çimdik qırtıb qırağa atdı, andını dayandırıb ətrafına göz gəzdirdi; divardakı şəkilərə baxdı, mötəbər bir şey görmədiyindən əlini yenicə qırxılmış üzünə qoydu: - Sənin mənə andın yoxdur, bu Kərimi öz əlinlə qəbirə qoyasan ki, həmişə xatırını saxlamışam, həmişə əlimdən gələn qədər xeyirxahın olmuşam, elə də varam. - Bu sözdən bir az utanan kimi oldusa da davam etdi: - Baxma o zamankı nümayiş məsələsinə. Onda bizi qorxutmuşdular. Hökumət işidir, hamısını açıb demək olmur. Hələ partiyaya keçməmisən. Səni müqəssir eyləməsəydik, bütün institutun adı batardı. Çox adam güdaza gedərdi. Onun ucundan da bütün rayon, rayondan da şəhər təşkilatı öz qaydasıynan!.. Əlac yox idi, bir adamı müqəssir eləmək hara, bütün bir təşkilatı zapaçkat hara? Çox işlər siz bitərəflər bilmirsiniz, biz bilirik... - Yenə Vahid tərəfə əyilib, pıçıldadı: - Sən bitərəf adamsan, nə vecinə! – Bitərəf deyirsən?
 
 – Komsomol özü də bitərəf təşkilatdı. Hər halda firqəçi deyilsən ki, yaxandan tutalar. Doğrudur, səni müqəssir elədik axırda da gördün dalında durduq. Bunun özü zaranee düşünülmüş tədbir idi. Rəsmiyyətə görə yazdıq, sonra da pozdurduq... - Kərim bir stəkan suyu başına çəkib mətləbə yanaşdı: Sən gərək bunu nəzərə alıb inciməyəsən, şərait elədi.
 
@@ -122,7 +122,7 @@ Mikayılov dedi:
 
 – Yaradıcılıq yaxşı şeydir, amma təklif olunan iş sənin iki, ya üç saatdan artıq vaxtını almaz.
 
-– Məsələ saatda deyil, bir xasiyyətim var, cismen işdən ayrılsam da, xəyalımda ayrıla bilmirəm. Saat üçdə evə qayıdıram, iş, layihə, tikinti, daş, kərpic, maşın, fəhlə de zehnimdə mənimlə gəlir. Özümü onlardan ayıra bilmirəm. Bütün bu iş aləmi mənimlə süfrə başına oturur, mənimlə yorğan- döşəyə girir, zehnimi bunlardan qurtara bilmirəm.
+– Məsələ saatda deyil, bir xasiyyətim var, cismən işdən ayrılsam da, xəyalımda ayrıla bilmirəm. Saat üçdə evə qayıdıram, iş, layihə, tikinti, daş, kərpic, maşın, fəhlə de zehnimdə mənimlə gəlir. Özümü onlardan ayıra bilmirəm. Bütün bu iş aləmi mənimlə süfrə başına oturur, mənimlə yorğan- döşəyə girir, zehnimi bunlardan qurtara bilmirəm.
 
 – Bu yaxşı deyil, dincəlməlisiniz!
 
@@ -386,7 +386,7 @@ Ağca xanım qaçıb gəldi:
 
 – Vahidə nə dəxli, əsər yazan sən.
 
-– Bilmirsən, çəkişir də mənnən! Mən nə yazıram, o da gedir onu yazır. Ağca xanım irəli yeriyib, onun əlindəki zərfı aldı, başqa zərflərin üstünə qoydu.
+– Bilmirsən, çəkişir də mənnən! Mən nə yazıram, o da gedir onu yazır. Ağca xanım irəli yeriyib, onun əlindəki zərfi aldı, başqa zərflərin üstünə qoydu.
 
 – Qabağa sal, sən yazan qoy üstə dursun!
 

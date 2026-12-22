@@ -12,9 +12,9 @@ sourceNote: 'https://az.wikisource.org/wiki/Eyl%C9%99m%C9%99%20q%C9%99m'
 status: DRAFT
 ---
 Eyləmə qəm, ey başı boş bambılı,
-Dümbəyi çal düşgilə meydane sən
+Dümbəyi çal düşgilə meydanə sən
 Mütrübə, cindarə, meyə səp pulu,
-Sərf eləme başqa bİr ehsanə sən.
+Sərf eləmə başqa bİr ehsanə sən.
 
 Gündə həna bağlagilən yalına,
 Açma gözün, baxma bir az halma,
@@ -38,11 +38,11 @@ Dik gözünü cənnəti-rİzvanə sən.
 
 Qız götürüb qaçmağı bil çox hünər,
 Dərdİn ola vermə tebıbə xəbər,
-Incİmə üz versə qəzavü qedər,
-Eylə fəda canmı canane sən.
+İncimə üz versə qəzavü qedər,
+Eylə fəda canmı cananə sən.
 
 Qoyma əyalın, çocuğuna zad qana,
-Qat otağa, bağla dilın, yıx yana.
+Qat otağa, bağla dilin, yıx yana.
 Dərs yaraşmaz qıza, ya oğlana,
 Qeyrət etə nefi-cibişdanə sən.
 

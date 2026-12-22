@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/S%C3%BCr%20%C3%B6mr%C3%BCn%C3%BC%2C%20%C3%A7%C9%99k%20l%C9%99zz%C9%99tini%20can%20%C9%99l%C9%99%20d%C3%BC%C5%9Fm%C9%99z
 status: DRAFT
 ---
-Sür ömrünü, çək ləzzətıni can ele düşməz,
+Sür ömrünü, çək ləzzətini can ele düşməz,
 Heç bir belə gün, bir bele dovran ele düşmez.
 
 Yorğanını ört üstüne, get xomeyi-xabə,
@@ -21,12 +21,12 @@ Bu cifə üçün kondini oxşatma kilabə,
 Fanİdi bu dünya, vəli, rizvan ələ düşməz.
 
 Təşviş eləmə getsə hamı qovm qabağa,
-Sen yatgile, dincel, ebəden durma ayağa,
+Sen yatgile, dincəl, ebəden durma ayağa,
 Əfkarını məhdud elə, tərpənmə qırağa,
 Mövhum ilə məmlüv olan əzhan ələ duşməz.
 
 Arifləri hər bazmidə təhqir elə yeksər,
-Alimleri hər halidə qtl xarü mükəddər,
+Alimləri hər halidə qtl xarü mükəddər,
 ö z ıneylini, öz rəğbətini cahilə göstər,
 Serveqt oİ, aman, qoyma ki, nadan ələ düşmaz.
 
@@ -40,7 +40,7 @@ Təzim elə, düş səcdəyə mollam görəndə,
 Ver var-yoxunu mütribü zumanı görəndə,
 No zuma taptlmaz, nə də bəy, xan ətə düşməz.
 
-Dünyaye əcəh demde, əceb gündə gəlibsən,
+Dünyayə əcəh demde, əceb gündə gəlibsən,
 Hər milləti vəhşətdə, zəlaiətdə bilibsən,
 Bircə özünü eyni-səadətdə görübsən,
 Bas bağrına islamı, müsəlman ələ düşməz.
@@ -65,17 +65,17 @@ Vəzində desin mİn cürə əxbari-cəfəngi,
 Qoy noql edə keyfiyyəti-sərbani-dəbəngi,
 Vallahi, bu cür mərdi-süxəndan ələ düşməz.
 
-Qafilsən əcəb, meqberənin ləzzeti vardır,
+Qafilsən əcəb, meqberənin ləzzəti vardır,
 Hər gün orada mollalann söhbəti vardır,
 Tüllabların get necə gör işreti vardır,
 Ver huşunu bu sözlərimi qan, əlo düşməz.
 
 Bu il bu məhərrəm hacılar qıldıla tədbir,
 Ta eyləyəler köhnə, uçan məscidi təmir,
-Min vermeyə, yüz vermeye and içdilə bir-bir,
+Min verməyə, yüz vermeye and içdilə bir-bir,
 İndi biləsən bır nəfer insan ələ düşməz.
 
-Getsen qaçacaqlar,
+Getsən qaçacaqlar,
 Tutsan danacaqlar,
 Müşkül dəxİ onlar
 Bir cem olacaqlar.

@@ -80,7 +80,7 @@ Yəqin ki, deyər: cansız bir büt baxışıdır.
 Beyin qayğılı,
 Ürək ağrılı yaxşıdır».
 
-Nədənsə Zərrintacı görəndə, ya da onun barəsində fikirləşəndə Elməddinin yadına Əfsanə gəlib düşürdu. Məhzun siması, gözəl gözləri önündə cilvələnir və ona lal-dinməz halda baxırdı. Bu çöhrə, o baxış Elməddinə həmişə əzab verirdi. Əfsanə yox idi, amma onun dərdi, onun qayğısı Elməddinlə idi, onun ürəyində idi.
+Nədənsə Zərrintacı görəndə, ya da onun barəsində fikirləşəndə Elməddinin yadına Əfsanə gəlib düşürdü. Məhzun siması, gözəl gözləri önündə cilvələnir və ona lal-dinməz halda baxırdı. Bu çöhrə, o baxış Elməddinə həmişə əzab verirdi. Əfsanə yox idi, amma onun dərdi, onun qayğısı Elməddinlə idi, onun ürəyində idi.
 
 Elməddinin evdən çıxdığı altı aydan çoxdu. İndi yəqin Səbihə arvad nigarançılıqla ürəyini yeyirdi. Anasını dörd divar arasında tək qoyub qaçmaq onun üçün bağışlanmaz günah idi. Bunu o özü yaxşı dərk edirdi. Kağız-qələm götürüb anasına məktub yazdı: «Əziz ana!
 

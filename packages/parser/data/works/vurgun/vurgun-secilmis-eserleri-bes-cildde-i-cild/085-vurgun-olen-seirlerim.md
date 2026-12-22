@@ -55,7 +55,7 @@ Polad nəslimizin varlığı beton!
 nə Berkley.
 nə Platon.
 Kapital
-qotur itlər kimi tükunü tökür;
+qotur itlər kimi tükünü tökür;
 Onların uzağı görməyən gözlərinə
 qaranlıq çökür...
 Tarix

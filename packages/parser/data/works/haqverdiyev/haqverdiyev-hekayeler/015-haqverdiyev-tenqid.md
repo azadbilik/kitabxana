@@ -11,7 +11,7 @@ order: 15
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8426&pno=171'
 status: DRAFT
 ---
-Sübh saat on idi. “Iftira” qəzetəsinin müdiri öz kabinəsində “İqbal”ın nömrəsini qabağına qoyub oxuyurdu:
+Sübh saat on idi. “İftira” qəzetəsinin müdiri öz kabinəsində “İqbal”ın nömrəsini qabağına qoyub oxuyurdu:
 
 “Şimdi düşün! Məlul bir beyti-həzin, bir kəlmənin üzərində bu vaxt – səkinanə ilə bitsin, sonra mütəntən bir qafieyi-digər bir beytin həşəmətimənasına bir qərari-möhtəşəm versin. Bütün şeir bir yandan vəznin əmvacimusiqiyyəsinə təslimi-nəfs edərək dalğalanırkən qafiyələr ötəyə-bəriyə mənidar zümzümələr, ruhpərvər nəğmələr sərpsin. Sonra o şeirdən bütün xabidə təşbihləri, bütün o köhnə cinasları çıxar...”
 
@@ -93,7 +93,7 @@ Bir yandan nahar və üç manat nəqd, bir yandan döyülmə qorxusu, bir yandan
 
 – Bunu düz!
 
-Yekşənbə günü “Iftira” qəzetəsində operetta xüsusunda belə bir tənqid çap olunmuşdu:
+Yekşənbə günü “İftira” qəzetəsində operetta xüsusunda belə bir tənqid çap olunmuşdu:
 
 ### Teatr və musiqi
 

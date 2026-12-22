@@ -22,7 +22,7 @@ O sağır göyləra açdığın cadə †
 Zəif qanadlarçün, bil ki, yoxuşdur.
 Məncə, istəklərin olsaydı burda,
 Qapanardı sənə göylərin yolu;
-Açiq bir nəzərlə baxsan hər yurda
+Açıq bir nəzərlə baxsan hər yurda
 Qanlı bir xəncərdir bəşərin qolu...
 Böylə bir tarixdə öylə bir dünya
 Bilməm ki, şairim, mümkünmü qurmaq?

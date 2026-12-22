@@ -122,7 +122,7 @@ Vahid ilə keçirdiyi az, lakin şirin tələbəlik günləri bir barama mərasi
 
 Rübabə elə tutulmuşdu ki, cırtmaq vursan, qanı axardı. Həyəcan onun bütün vücudunu qabartmışdı. Bu saat gözlərindən yaş, damarlarından qan, dilindən odlu fəryad qopacaqdı. Divardan tan alıb istəkli kimi bağnna basdı, simləri dindirdi. Onlann hər biri sirdaş, müsahib kimi Rübabənin dərdinə şərik, ürəyinə təsəlli idilər.
 
-Rübabe kirpiklərini qaldırıb, atasını qarşısında görəndə ürəyinə təskinlik verməyə, hissini cilovlamağa çalışdı:
+Rübabə kirpiklərini qaldırıb, atasını qarşısında görəndə ürəyinə təskinlik verməyə, hissini cilovlamağa çalışdı:
 
 – Ata, - dedi, - Vahid heç kim deyil, ancaq məktəb yoldaşımdır. Lakin vəziyyəti pis olan yoldaşdan üz döndərmək, bilirsən ki, çirkinlikdir. Gəldiyevlər dəstə ilə onun kölgəsini qılınclayırlar. Mən Vahiddə günah görməmişəm. Onun məndən kömək ummağa haqqı vardır. Bəs yoldaş nədir? Yoldaş harda lazım olar? Yadındadırmı bu bayatı:
 

@@ -14,7 +14,7 @@ status: DRAFT
 Qoy törənsin min cürə yersiz rəzalət səhnədə,
 Eylərik zira bununla biz ticarət səhnədə.
 
-Istirahət sevmərik, meyl etmərik camə, meyə,
+İstirahət sevmərik, meyl etmərik camə, meyə,
 Canfədayıq hər zamanda incə sənətlər deyə.
 Səhnə gər bazara dönsə, həm pyes həlmaşiyə
 Qəm deyil, artar yenə elmi-məharət səhnədə.
@@ -26,7 +26,7 @@ Olmasa xaltura gər bir kimsənin dolmaz cibi.
 Bir bizə məxsusdur böylə məharət səhnədə,
 Eylərik zira bununla biz ticarət səhnədə.
 
-Incəsənət yurdunun hər yerdə ağsaqqalıyıq,
+İncəsənət yurdunun hər yerdə ağsaqqalıyıq,
 Hər bir işdə qadirik, biz səhnənin baqqalıyıq,
 Hər cürə təğyir və təbdil eylərik, əl malıyıq.
 Hazırıq göstərməyə bir yox şücaət səhnədə,

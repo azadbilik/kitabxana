@@ -59,7 +59,7 @@ Bir siqaret götürdü qutudan, baş və şəhadət barmaqları arasında yumşa
 
 ⎯ Yox, yox. Sən nə danışırsan, Nəzər?
 
-Amma ürəyinə axıb dolan şübhə elə bil çiyinlərindən tutub qaldırdı, durub gəzindi, bayaqdan saxladığı siqareti yandırdı və acgözlüklə sümürdu.
+Amma ürəyinə axıb dolan şübhə elə bil çiyinlərindən tutub qaldırdı, durub gəzindi, bayaqdan saxladığı siqareti yandırdı və acgözlüklə sümürdü.
 
 «⎯ O siyahidəki adamlar… İcrakom, məhkəmə sədri, prokuror, milis rəisi… Amma bu adamların Yunislə nə əlaqəsi ola bilər, hə?
 

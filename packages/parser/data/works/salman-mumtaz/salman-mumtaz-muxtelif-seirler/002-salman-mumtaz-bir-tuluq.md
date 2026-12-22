@@ -33,7 +33,7 @@ Heyfsən, qəti-ümid etmə, gözüm,
 Sən ki, varsan, səmər eylər Qafqaz,
 Hər söz ilə dəlirib, bitmə, gözüm,
 Dediyin, işlədiyindir dəmsaz,
-Səni bən çox seviram, çox sevirem.
+Səni bən çox seviram, çox sevirəm.
 Kədərim yox, sevərim bən səni çox,
 Gözəlim, noəməlim, bibədəlim,
 Şüəra çeşminə əşannı sox,

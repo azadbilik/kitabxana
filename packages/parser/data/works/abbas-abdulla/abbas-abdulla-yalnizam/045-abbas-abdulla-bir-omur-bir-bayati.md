@@ -30,7 +30,7 @@ canından keç
 vaz keçdiyin kimi.
 Bütün dünya sənin olsa da,
 Ölməyə vətəni seç
-Şirıni acıdan seçdiyin kimi.
+Şirini acıdan seçdiyin kimi.
 Unutma,
 Vətən torpağında yanan ocağı
 tufan da söndürə bilməz.

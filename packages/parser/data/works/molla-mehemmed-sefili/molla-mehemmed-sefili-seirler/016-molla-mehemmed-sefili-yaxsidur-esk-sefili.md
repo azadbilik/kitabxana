@@ -15,7 +15,7 @@ status: DRAFT
 Eşk Səfili, dəli könül, qayna soğulma,
 Maç urud dəryaya taşmax yaxşidur,
 Qədirsiz ölkədə turma, boğulma,
-Aşıb qarli taği getmax yaxşidur.
+Aşıb qarlı taği getmax yaxşidur.
 
 Aşıxluxdan düşmişim bən bu amana,
 Millət pic törədi, döndi zamana,

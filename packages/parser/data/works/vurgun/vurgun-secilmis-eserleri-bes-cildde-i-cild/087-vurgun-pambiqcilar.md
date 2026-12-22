@@ -56,7 +56,7 @@ Azca külək də vardı,
 Otlar dalğalanırdı.
 Zərbəçilər gəldilər
 Arxın kənarlarına: -
-Azarlarıq, - dedılər, -
+Azarlarıq, - dedilər, -
 İşləsək ac qarına.
 Şirin söhbət içində,
 Çoxları bir biçimdə,

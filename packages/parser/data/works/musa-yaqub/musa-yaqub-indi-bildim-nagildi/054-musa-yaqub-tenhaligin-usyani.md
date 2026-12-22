@@ -65,7 +65,7 @@ Hiylə sözlə xoşun yox
 Bir haqsız savaşın yox.
 Eh, nə qəsdi-qərəzdi?..
 Biz küsü saxlamazdıq,
-Inciklik havasında
+İnciklik havasında
 Dilimiz işləməzdi.
 
 Hardan dogub bu duygu
@@ -85,7 +85,7 @@ Bəlkə otlar icində
 Açıb gülün, çiçəyin
 
 Baxmamışam, keçmişəm
-Incik düşüb ürəyin?
+İncik düşüb ürəyin?
 
 Bu həyət sənin idi
 Köhnə ocaq yerində

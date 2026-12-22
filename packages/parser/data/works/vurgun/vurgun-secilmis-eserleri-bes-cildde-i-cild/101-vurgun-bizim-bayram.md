@@ -62,7 +62,7 @@ Bütün torpağında, daşında fantan;
 Günəşə yüksələn, ulduza qalxan
 Sağlam insanların intuziazmı
 Dağlardan alçaqmı, sulardan azmı?
-Bu hal düşündürur qan düşmanı,
+Bu hal düşündürür qan düşmanı,
 Başına sıçrayır qəlbinin qanı;
 Qoy külə döndərsin gendən baxanı
 Ətəkli çöllərdə ağaran dəniz;

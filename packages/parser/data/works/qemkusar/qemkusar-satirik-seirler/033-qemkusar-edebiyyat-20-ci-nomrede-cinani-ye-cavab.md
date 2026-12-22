@@ -43,7 +43,7 @@ Kİlki-qəza yazıbdır bu mətləbi əzeldə,
 Bir eyib olar yəqindir aləmdə her gözeldə.
 
 Hərçendİ çoxdu bizdə boş-boş ədavət etmək,
-Hər bir işin dalınca laənşüur getmek.
+Hər bir işin dalınca laənşüur getmək.
 Her cür zülmə dözmək, hər bİr cəfayə bitmek,
 Kİlkİ-qəza yazıbdır bu mətləbi əzəldə,
 Bir eyib olar mühəqqəq dünyada hər gözəldə.

@@ -974,7 +974,7 @@ Deyər ahəstəcə hey: "Ağla, Segah, ağla, Segah".
 Buxarı başında el ağsaqqalı,
 Əyləşib
 Qəlbini açır süfrə tək.
-Danişır, anbaan dəyişir halı
+Danışır, anbaan dəyişir halı
 Zoğal çubuğunu tüstülədərək.
 Sözləri bəm simdən zil simə düşmüş,
 Danışır bir əsrin öz yarasını.

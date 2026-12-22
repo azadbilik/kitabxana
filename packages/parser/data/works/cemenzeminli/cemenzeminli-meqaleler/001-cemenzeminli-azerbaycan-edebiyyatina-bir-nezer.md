@@ -910,7 +910,7 @@ Dilşad Şirvaninin bir də tərcüməsi var: “Tarixi-ibn Kəsir”.
 
 Nəqşibəndi ariflərindən olan bu zat Naxçıvanlıdır. Təhsilindən sonra vətənini tərk edərək Anadoluda Ağşəhrə köçüb. 902 (1496) tarixdə Ağşəhrdə vəfat edib və orada da dəfn olunubdur. “Fəvateh əlilahiyyə və əl-miftahil-ğeybiyyə” adlı təfsirişərifi məşhurdur.
 
-“Gülşəni-raz”ə fars dilində yazılmış müfəssəl bir şərhi də var. Bir nüsxəsi İstanbul kitabxanalarının, bəziləri də Bursada, “Iynə bəyi” kitabxanasındadır.
+“Gülşəni-raz”ə fars dilində yazılmış müfəssəl bir şərhi də var. Bir nüsxəsi İstanbul kitabxanalarının, bəziləri də Bursada, “İynə bəyi” kitabxanasındadır.
 
 Bunlardan başqa, Şeyx Əkbərin “Füsus əl-hökm”ini və “TəfsiriQazi” yi təhşiyə eyləmişdir.
 

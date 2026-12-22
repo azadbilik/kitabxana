@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Deyirl%C9%99r%2C%20%C3%A7%C4%B1xd%C4%B1%20bir%20g%C3%BCn%20Tura%20Musa
 status: DRAFT
 ---
-Deyirler, çıxdı bir gün Tura Musa,
+Deyirlər, çıxdı bir gün Tura Musa,
 Minacat etdi: “Ey məbudi-yekta,
 Özün məcmu-dünyanı yaratdın,
 Bu müyon, milyon insam yaratdın.
@@ -44,14 +44,14 @@ Yoğurdu palçığı bir çəngə qapdı,
 Nasıl əmr olmuş idİ eylə yapdı.
 O palçıqdan düzüb bir heykəl etdi,
 O dəm Cəbrailə goydən vəhy yetdi,
-Gəlib ol heykəle nəfx etdi bir ruh,
-O heykel nitqə gətdi oldu ziruh,
+Gəlib ol heykələ nəfx etdi bir ruh,
+O heykəl nitqə gətdi oldu ziruh,
 Atıldı, düşdü, fırlandı, yumuldu,
 Çığırdı, qaçdı, her semtə cumuldu.
 
 Bu işdən düşdü Musa iztiraba,
 Vücudu titrədi, daldı əzaba.
-Dübare yalvanb qıldı minacat:
+Dübarə yalvanb qıldı minacat:
 “Məni, ya Reb, bu bəndə eyləyib mat,
 Sənin xəlq etdiyin cümlə bəşərde,
 Bu cür yüngül, səfeh yox bir nəfer də.
@@ -59,7 +59,7 @@ Nədən bu tutmayır bir ləhzə aram?
 Mənə bu hikməti gəl eylə ifham” .
 
 Yetişdi həzrəti Musaya ilham,
-Bu minval ilə göyden gəldi peyğam:
+Bu minval ilə göydən gəldi peyğam:
 Ki, sən allahlığa bixud can atdın,
 Yaratdrn brr nəfər, naqrs yaratdm,
 Yadından bir işi qıldın fəramuş,
@@ -81,8 +81,8 @@ Beyinsizdir olar, yadında saxla,
 Bir eşşək mindirib bir eşşək üstə
 Tutarlar sağ-solun dəstəbedəstə.
 Biri anqırsa, etsə bir nümayiş,
-Ona səcdə edərler, həm sitayiş,
-Deyərler müctəhiddir, ya imamdır,
+Ona səcdə edərlər, həm sitayiş,
+Deyərlər müctəhiddir, ya imamdır,
 Bir anqırmaq kifayətdir, tamamdır.
 Olardan umma sən eqlü fərasət,
 Olar kani səfahetdir, səfahət.

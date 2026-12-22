@@ -87,7 +87,7 @@ Silaya əvvəlcə elə gəldi ki, Avqust onunla zarafat edir. «Necə ola bilər
 
 Sila yaxşı bilirdi ki, briqada komandirinin yaveri olmaq adi bir vəzifə deyildir. İndi daha qərargah arxa sayılmır.
 
-Sila Avqustun danışığından öyrəndi ki, keçən günlərdə göstərdiyi qəhrəmanlıqdan qərargah xəbərdardır. Yalnız indi Avqustun onu doğrudan da yaver tə'yin edəcəyinə inandı.
+Sila Avqustun danışığından öyrəndi ki, keçən günlərdə göstərdiyi qəhrəmanlıqdan qərargah xəbərdardır. Yalnız indi Avqustun onu doğrudan da yavər tə'yin edəcəyinə inandı.
 
 Avqust Yaquba yanaşıb onunla görüşdü:
 

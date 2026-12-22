@@ -52,7 +52,7 @@ Acıqanın gözlərinə tikanam,
 Çətin yolla adam tapır istəyin.
 
 Təbəteldə baş öndərəm, başbaşı,
-Işləyirəm elbaşıyla yanaşı,
+İşləyirəm elbaşıyla yanaşı,
 Küsülülər gəlib burda barışır,
 Çətin yolla adam tapır istəyin.
 

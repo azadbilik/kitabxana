@@ -21,7 +21,7 @@ Bilmirəm, tanrım neçin xəlq eyləmiş Əzrayili?!
 Tutdu ol zülfi-pərişan dövri-ruyin yarımın,
 San bulud olmuş fələkdə tazə ayın hayili.
 
-Cənnəti-əlanı sevməz, hurü qılman istəmez,
+Cənnəti-əlanı sevməz, hurü qılman istəməz,
 Bu pərilər eşqinin hər kəs ki, olsa naili.
 
 Məndən ikrah eyləmə, vəslin təmənna eyləsəm,

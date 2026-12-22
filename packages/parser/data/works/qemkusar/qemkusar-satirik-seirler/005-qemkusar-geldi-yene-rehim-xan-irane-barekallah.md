@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Goldi yene Rəhim xan İranə, barəkallah!
-Çıxdı əceb igidtək meydanə, barəkallah!
+Çıxdı əcəb igidtək meydanə, barəkallah!
 
 Çün gördü başpozuqluq olmuş bu qövmə pişə,
 Etmiş cəmaət adət qan tökməyə həmişə,
@@ -21,7 +21,7 @@ Etmiş cəmaət adət qan tökməyə həmişə,
 Aləm bütün boyansın al-qanə, barəkallah!
 
 Bir-bir çü müstəbidlər İranə olmuş azim,
-Rusiyyede dübare qalmaq daha nə laztm?
+Rusiyyede dübarə qalmaq daha nə laztm?
 Fikri budur ki, şahe olsun genə mülazim,
 Etmiş qesəm şu ehdü peymane, barəkallah!
 
@@ -50,7 +50,7 @@ Labüddü Həştrudda qopsun gərək qiyamət,
 Kürdlər Savucbulaqda yapsın gorək cinayət,
 DÖnsün həmişə cənnət niranə, barəkallah!
 
-Müştaqdir cəmaet bəs kim vücudi-şahə,
+Müştaqdir cəmaət bəs kim vücudi-şahə,
 Tabedilər həmişə qəlbən cünudi-şahə,
 İştə yetibdı indi növbət vürudi-şahe,
 Gəlsin keçirtsin ömrünü şahanə, barəkallah!

@@ -84,7 +84,7 @@ Mehman diqqətlə baxıb Murtuzovun atmilçəyi kimi sıvaşmağından darıxdı
 
 – Bəli, çox qəribə bir tipdir! Lap bizim klub səhnəsinin o “qudurmuş əyan” tiplərindən bir addım belə geriyə qalmayan, ağzıköpüklü bir tipdir!
 
-Mehman kağızlara baxa-baxa gülümsedi, karandaşı ilə qeyd etdi. Murtuzov, prokurorun belə yumşaq gülümsəməsinə qüvvət vermək məqsədilə, əlini-əlinə vurub şaqqa çəkdi.
+Mehman kağızlara baxa-baxa gülümsədi, karandaşı ilə qeyd etdi. Murtuzov, prokurorun belə yumşaq gülümsəməsinə qüvvət vermək məqsədilə, əlini-əlinə vurub şaqqa çəkdi.
 
 – Vay səni, Kamilov, belə ha! – deyə dostunun qarasınca danışmağa başladı. – Belə görünür ki, bir gün bu Kamilov özü klubda skamyada oturacaq, tipi səhnədə gəzəcək, bu zaman, öz-özünə baxıb əl çalacaq!.. Bəlkə adı Kamilov olmayıb Kamalov olacaqdır!.. Bağışlayın, bir də görürsən ki, ağzı köpükləndi, qanunlu-qanunsuz basıb bağladı, beş pencədən-tayadan biçdi, bu Kamilovun hərəkətlərini heç zaman vicdana sığışdırmaq olmur!" Birdən adam durub demək istəyir ki, axır, balam, Kamilov, sənin bu qaba hərəkətlərin qanuna uyğun deyildir?.. Olmur, demək olmur!.. Baxırsan ki, o zaman o, dünyanı uçurmağa başladı: – “Ədə, ay korafəhm oğlu korafəhm, bu boyda mənə nə qanun?”
 

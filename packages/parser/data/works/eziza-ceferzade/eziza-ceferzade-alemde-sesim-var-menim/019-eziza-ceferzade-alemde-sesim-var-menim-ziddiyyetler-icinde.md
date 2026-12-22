@@ -108,7 +108,7 @@ Sualda təsdiqedici bir ifadə vardı. Şair bunu duydu, lakin özünü bilməm�
 – Deyərdim ki, ay rəhmətlik oğlu, yer Allahın, torpaq Allahın, su Allahın:
 
 Əbro bado məho xorşido fələk dər karənd,
-Ta to nane bekəf ari və be qəflət nə xori.
+Ta to nanə bekəf ari və be qəflət nə xori.
 
 Allahın yetirdiyi nobata "urus" adını nadanlar qoyub deyərdim... ya da o Məşədi Məhərrəm bədbəxtin nəvəsi... Məni əfv buyurun, ağa! Biçarə, bigünah tiflin döyülməsinə, nahaqdan incidilməsinə səbəb oldunuz demirəm, hələ necə rəva gördünüz? Axı siz özünüz də bilirsiniz bütün zihəyatı yaradan Allah özü də urusu yaradıb, istəməsə, kafərər üzünü murdarlamasını rəva bilməsə, öz cənab Əzrailini göndərər hamısının da canını alar, ya bir taun, zəlzələ, vəba yollar, əbabil quşun dimdiyinə bir qətrə, cəhənnəmin odlu daşından verər, hərəsinin başına bir darı boyda salar, qurtarar gedər. Dayı nə üçün bu xalqı bilə-bilə tərəqqidən, maarifdən uzaqlaşdırırsınız, gözünü açıb dünyanı görməyə qoymursuz? Axı, siz ki, milləti sevirsiz.
 
@@ -160,7 +160,7 @@ doğrudan da, əppəyimiz bala batıb.
 
 Qocanın dodaqları təbəssümdən qımıldandı:
 
-– İkinci sözüm şad bir xəbərdir, övladım! Sənə bəşarət olsun ki, cənab Səid Ünsi əfəndi Şirvana gəlir. Təzə, dünyəvi elm təlim edən məktəblər açmaq, qəzetlərə abunə yazılmaq, qəraətxano, kitabxanə açmaq haqqında danışacaq, iane toplanışı başlayacaq. Bu barədo cənab Səid Ünsi mənə, cənab Hacı Məcid əfəndiyə məktub yazıb, kömək xahiş eləyir. Mən də cavab məktubu yazdım və əlimdən gələn bütün müavinətdə olacağımı, heç nə əsirgəməyəcəyimi bildirdim. Sənin və məktəbin barəsində ayrıca məlumat verdim. İndi qabaqcadan işini bil və həmfıkirlərinizlə Səid Ünsizadə cənablarının gəlişi üçün hazırlanın. Cənab Hacı Məcid əfəndi ilə bu qənaetdəyik ki, Səid cənablarının gəlişi münasibətilə bizim otaqda sünnü və şiəməzhəb əşxasdan mürəkkəb bir yığıncaq tərtib edərik. Cənab Ünsizadə orada öz məqsədləri barədə nitq irad edəcək və Şirvan ziyalıları namindən sən də bir necə kəlmə danışarsan.
+– İkinci sözüm şad bir xəbərdir, övladım! Sənə bəşarət olsun ki, cənab Səid Ünsi əfəndi Şirvana gəlir. Təzə, dünyəvi elm təlim edən məktəblər açmaq, qəzetlərə abunə yazılmaq, qəraətxano, kitabxanə açmaq haqqında danışacaq, ianə toplanışı başlayacaq. Bu barədo cənab Səid Ünsi mənə, cənab Hacı Məcid əfəndiyə məktub yazıb, kömək xahiş eləyir. Mən də cavab məktubu yazdım və əlimdən gələn bütün müavinətdə olacağımı, heç nə əsirgəməyəcəyimi bildirdim. Sənin və məktəbin barəsində ayrıca məlumat verdim. İndi qabaqcadan işini bil və həmfıkirlərinizlə Səid Ünsizadə cənablarının gəlişi üçün hazırlanın. Cənab Hacı Məcid əfəndi ilə bu qənaetdəyik ki, Səid cənablarının gəlişi münasibətilə bizim otaqda sünnü və şiəməzhəb əşxasdan mürəkkəb bir yığıncaq tərtib edərik. Cənab Ünsizadə orada öz məqsədləri barədə nitq irad edəcək və Şirvan ziyalıları namindən sən də bir necə kəlmə danışarsan.
 
 ...Şair vidalaşıb çıxdı. Bir-birinin kölgəsini qılınclayan sünnü-şiə məzhəbləri nümayəndələrinin bu birgə iclası onun nəzərində gələcək birliyin bünövrəsi, tərəqqi mücəssəməsi kimi canlanır və burada söyləyəcəyi sözlər incitəki ipək sapa düzülür, gələcək şerin misralarına çevrilir axırda
 
@@ -179,7 +179,7 @@ Zəbani-rusi bilmək, ya danışmaq qeyri dillərdə
 
 "Buna da şükür, bu özü də böyük bir aşuba səbəb olardı vaxtiynən. Məni bədbəxt bəradərim Tərlanın, Səfanın vaxtında kimin ağlına belə bir məsələ gələ bilərdi ki, bir zaman Cümə məsciddə sünni-şiə müsəlmanlar birlikdə namaz qılıb, məktəb-maarif məsələlərinə baxacaqlar. Bu özü də elə bizim əməyimizin zaye olmadığını göstərmirmi?" Seyyid, dini donda olsa da, bu təşəbbüsə elə sevinirdi ki, uçmağa qanadı yox idi. "Qabıma sığmıram, görək məscidə kimlər gələcək, necə qarşılanacaq". Məşədi Qulamın qəlbində daima "Xaqani dəlisi" adlandırdığı Seyyid, özünü böyük sələfınin əvəzi hesab edərək, Xaqani qüruru ilə yazmışdı:
 
-Olum, ey himmətin qurbanı, bir dərk et bu mənani
+Olum, ey himmətin qurbanı, bir dərk et bu mənanı
 Ki, eylər ərz əşar ilə bu Xaqaniyi-sani
 
 Ki, var Rusiyyənin beş-altı milyon can müsəlmani,

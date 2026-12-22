@@ -74,5 +74,5 @@ ancaq ondan heç vaxt qanad istəmə,
 ora atılmaqdı çətini ancaq,
 elə nəfəssiz də,
 elə qanadsız da ora atılcaq,
-sən özun bilmədən sənin yerinə
+sən özün bilmədən sənin yerinə
 göy nəfəs alacaq, qanad açacaq.

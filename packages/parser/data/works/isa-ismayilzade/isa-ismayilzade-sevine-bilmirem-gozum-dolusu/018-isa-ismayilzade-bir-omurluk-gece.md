@@ -792,7 +792,7 @@ Mənim vaxt payım harda qaldı bəs?
 İl payım,
 Ay payım,
 gün payım hanı?—
-Bəs niye özüme qismət olmadı?
+Bəs niye özümə qismət olmadı?
 Əlimdən tutası
 mənə çatası
 Söz payım, səs payım, ün payım hanı?

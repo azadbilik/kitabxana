@@ -306,7 +306,7 @@ Tökdüm qabağıma şeirlərimi.
 Gördüm ki, ilahi, çapa getməyən
 Nə qədər şeirim var, yazı-pozum var.
 Başqa bir göz ilə oxuyanda mən
-Gördum, hər sətirdə neçə sözüm var.
+Gördüm, hər sətirdə neçə sözüm var.
 
 Düşündüm bunları yazırkən, görən,
 Hansı duyğularla yaşamışam mən?

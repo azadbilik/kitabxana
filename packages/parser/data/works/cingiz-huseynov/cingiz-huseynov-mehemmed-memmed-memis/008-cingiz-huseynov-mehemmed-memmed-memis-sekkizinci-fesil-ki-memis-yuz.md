@@ -39,7 +39,7 @@ Hər halda uzun sürə bilməzdi. Məmişin bu narahatlığı, çıxmalıydı ü
 
 Dostlarını yığıb deyəcək: «Kömək edin, uşaqlar!» Qayaya müraciət edəcək: «Sən mənə partiyaya girmək üçün zəmanət verdin, yazdın ki, namuslu—filan, mərd və sairə. Yazmaq asand idi bir növ, sən gəl de görüm nə etməliyəm?»
 
-Fərz edək ki, yığışdılar işdən sonra, yə’ni yatib ayrılandan sonra. Dağılışmadı heç kim, halbuki camaat dincəlmək, əylənmək istəyir on iki saatlıq işdən əvvəl. Deyə biləcəkmi ki, bəs mənim böyük dayım filan-filan işlər görüb və oğlunun qəzası da elə atasının günahından olmuşdu, rüşvətxordur, iki arvad saxlayır və sairə? Hamını çaşdıracaq, hərənin ağzından bir avaz çıxacaq.
+Fərz edək ki, yığışdılar işdən sonra, yə’ni yatıb ayrılandan sonra. Dağılışmadı heç kim, halbuki camaat dincəlmək, əylənmək istəyir on iki saatlıq işdən əvvəl. Deyə biləcəkmi ki, bəs mənim böyük dayım filan-filan işlər görüb və oğlunun qəzası da elə atasının günahından olmuşdu, rüşvətxordur, iki arvad saxlayır və sairə? Hamını çaşdıracaq, hərənin ağzından bir avaz çıxacaq.
 
 «Müxbir Aram,—deyəcək Məmiş ona,—gəl dayılarımı ifşa et!» Müxbir Aram da deyəcək Məmişə: «Yazmaq istəsəm elə mismarvurandan yazaram da, Qayanın işlərini qələmə alaram da! Dəli olmuşam bilmədiyim işdən yapışam?! Çox da ki, sən dərirsən bir sübutun, nə bir dəlilin!.. Sözdür də deyirsən!»
 

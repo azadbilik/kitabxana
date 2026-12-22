@@ -66,7 +66,7 @@ Cəsarət yaşadır həyatı yenə!
 Gəlir xəyalına: "Anam hardadır?"
 Deyen bir körpənin dodaq büzməsi…
 Anan yerdə deyil, buludlardadır,
-Ona yetişməyir insanin səsi.
+Ona yetişməyir insanın səsi.
 Sən ağ dumanları yarıb biçəndə
 Sevinir elin də gülür oban da;
 Sən bizim dağların üstdən keçəndə

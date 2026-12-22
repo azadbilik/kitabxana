@@ -41,7 +41,7 @@ Vətənin qədrini bilməyən dəni,
 Elimin zəfəri, qalibiyyəti,
 Hər işdə mərdliyi, fəaliyyəti,
 Qoymuşdur heyrətdə bəşəriyyəti,
-Çox çəkmez, ölkəmiz bir cənnət olur.
+Çox çəkməz, ölkəmiz bir cənnət olur.
 
 Mənə qəzəlçilik, sanma şü, ardır,
 Mənim vətənim tək sevgilim vardır.

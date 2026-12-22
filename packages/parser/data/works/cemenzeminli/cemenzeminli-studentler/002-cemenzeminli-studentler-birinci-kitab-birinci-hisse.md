@@ -818,7 +818,7 @@ Sofya xanım da iradəsini qaib etmişdi, hərdənbir dili ilə qurumuş dodaqla
 
 Çoxmu öpüşdülər – bu onlara məlum deyil idi: bütün varlıq onların gözündən itmişdi. Ancaq özlərinə gəldikdə student saata baxdı və içini çəkdi:
 
-– Vay, saat üçdür, – dedi. – Indicə əriniz gələcək. Öz otağının qapısını açdı: bir də fikirləşdi, qapının arasında dayandı. Xanımın baxışından onun getməyə əsla meyli olmadığı görünürdü.
+– Vay, saat üçdür, – dedi. – İndicə əriniz gələcək. Öz otağının qapısını açdı: bir də fikirləşdi, qapının arasında dayandı. Xanımın baxışından onun getməyə əsla meyli olmadığı görünürdü.
 
 Rüstəmbəy qapını daha da açdı və “salamat qalın”, – dedi.
 
@@ -1596,7 +1596,7 @@ Məcidin qoltuğunun altı bir az da şişdi. Yenə adi gülüşü ilə Rüstəm
 
 – Təki elə olsun, nə deyirəm, ay qardaş! Xa-xa-xa!..
 
-Taqqıltı yenə sükuta səbəb oldu. Içəriyə qoltuğu portfelli, üzündən-gözündən süni karkünlük tökülən bir tələbə girdi. Məcid güləgülə:
+Taqqıltı yenə sükuta səbəb oldu. İçəriyə qoltuğu portfelli, üzündən-gözündən süni karkünlük tökülən bir tələbə girdi. Məcid güləgülə:
 
 – Ədə, bu axşam burada məclis qurmaq istəyirsiniz, nədi? Qoyun görək, siz Allah, tutub aparıb salarlar qazamata, evimiz yıxılar.
 
@@ -1742,7 +1742,7 @@ Xanımın bu qaba sözləri hamını sükuta məcbur etdi. Həsən və Cəlal bi
 
 **17**
 
-Ertəsi gün Həsən Qulunu görməyə getdi, evdə tapmadı. Oradan Anatomiya institutuna getdi. Institutun böyük salonuna girdikdə üfunət qoxusu burnuna vurdu. Uzun masaların üstündə parçalanmış meyitlər qoyulmuşdu. Ağ geyimli tələbələr təşrihə məşğul idilər. Həsən salonu gözdən keçirmədə ikən, ucaboylu, iri bığlı bir tələbə ona qarşı gəldi:
+Ertəsi gün Həsən Qulunu görməyə getdi, evdə tapmadı. Oradan Anatomiya institutuna getdi. İnstitutun böyük salonuna girdikdə üfunət qoxusu burnuna vurdu. Uzun masaların üstündə parçalanmış meyitlər qoyulmuşdu. Ağ geyimli tələbələr təşrihə məşğul idilər. Həsən salonu gözdən keçirmədə ikən, ucaboylu, iri bığlı bir tələbə ona qarşı gəldi:
 
 – Gözüm, burada fəna qoxu var, sən alışmamısan, koridora çıxaq, – dedi.
 
@@ -2098,7 +2098,7 @@ Xəlil:
 
 – Sonra? – deyə Çingiz sual nəzəri ilə Həsənə baxdı. Həsən dinmədi.
 
-Çingiz gülümsədi. Istehza təbəssümü hər kəsin dodağına yayıldı.
+Çingiz gülümsədi. İstehza təbəssümü hər kəsin dodağına yayıldı.
 
 Həsən qızardı və hiddətlə:
 

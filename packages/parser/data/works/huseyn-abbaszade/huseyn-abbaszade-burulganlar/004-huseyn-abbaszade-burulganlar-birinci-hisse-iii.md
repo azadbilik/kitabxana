@@ -199,7 +199,7 @@ Balağa Həmiddən soruşdu:
 
 – Bəlkə, mənim sənə ayrı bir köməyim dəyə bilər, utanma, açıq de.
 
-– Çox sağ olun, Balağa qədeş, siz bu pulları mənə verməklə boynüma böyük minnət qoydunuz.
+– Çox sağ olun, Balağa qədeş, siz bu pulları mənə verməklə boynuma böyük minnət qoydunuz.
 
 – Heç bir minnəti yoxdu. Hələlik çıx get bir yana. Ara sakitləşəndən sonra qayıdarsan Bakıya, onda səninlə vacib söhbətim olacaq. Gəlmişdim sənə bunları deməyə.
 

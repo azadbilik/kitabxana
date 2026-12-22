@@ -174,7 +174,7 @@ Allaha şükür ki, kəmal da yoxdur.
 Molla Pənah Vaqif bir an əvvəl məqsədinə nail olmaq üçün Veysəlli kəndindən köçərək Qarabağa gəlir və şəhərin Saatlı məhəlləsində bir məktəb açaraq məktəbdarlığa başlayır. Əvvəldən xəyalında tutduğu kimi, İbrahim xan Cavanşirə müqərrəb olmaq istəyir. Tam bu çağlardadır ki, Vaqif fəxriyyəmanənd bir qəzəl inşad edərək bir beytində də "ali-Cavanşir"i istəməyə-istəməyə boğazdan yuxan bir qədər mədh edir:
 
 Qarabağ içrə bir şair kəlimüllah Musadır,
-Cavanşir içrə bir mövzun bayati dəsti-beyzadir.
+Cavanşir içrə bir mövzun bayatı dəsti-beyzadir.
 
 Qələm qədrin əsayi-əjdəhapeykərcə bilməkdə
 Bəni-İsrailə ali-Cavanşir yəni həmtadır.
@@ -262,7 +262,7 @@ Bilirəm tərzini hər üsulların,
 Qızıl qolbaqlı bəyaz qolların
 Sarı kəhrəbası, hayıf ki, yoxdur!
 
-Vaqif həqden dilər lütfü kərəmlər,
+Vaqif həqdən dilər lütfü kərəmlər,
 Belə yerdə duran, vallah, vərəmlər,
 Yenə yada düşdü bizim sənəmlər,
 Getməyin binası, hayıf ki, yoxdur!

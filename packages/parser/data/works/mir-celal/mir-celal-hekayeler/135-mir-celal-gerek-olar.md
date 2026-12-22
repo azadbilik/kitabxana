@@ -134,7 +134,7 @@ Mürsəlgilin ailə sirrini biləndən sonra məni heyrət götürdü:
 
 – Bəlkə, - dedim, - qadının bu xasiyyəti irsidir, nəsildən gəlmədir.
 
-– Necə irsidir ki, bu yazıq heç ata-ana görməyib, əmisinin evində qulluqçü böyüyüb.
+– Necə irsidir ki, bu yazıq heç ata-ana görməyib, əmisinin evində qulluqçu böyüyüb.
 
 – Yəqin, əmisi yaxşı saxlamırmış.
 

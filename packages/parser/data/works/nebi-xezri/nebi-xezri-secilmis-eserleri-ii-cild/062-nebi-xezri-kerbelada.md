@@ -127,7 +127,7 @@ Qəm ürək telini çəkdi tarıma.
 Tanrım, nə sehirli aləmə düşdüm,
 Tanrım, bu sehirdən məni ayırma.
 
-...Birdən gözlərimdə gur işıq söndu,
+...Birdən gözlərimdə gur işıq söndü,
 Mən onu səsləyən sonsuz harayam.
 Mehriban baxışlar xəyala döndü,
 Ecazkar dünyada gördüm tənhayam.

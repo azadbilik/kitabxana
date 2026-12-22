@@ -40,4 +40,4 @@ Ağlaşır analar, duyan nərədə?
 Seba, yetir sevgilimə sözümü,'
 Mükəddər halımı, gülməz üzümü,
 Yanıqlı ahımı, ağlar gözümü,
-Aşiqler nərədə, canan nərədə?
+Aşiqlər nərədə, canan nərədə?

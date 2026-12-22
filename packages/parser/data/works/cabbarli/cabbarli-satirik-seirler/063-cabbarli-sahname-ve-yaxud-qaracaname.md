@@ -83,7 +83,7 @@ Sonra bir gün yazıldı bir fərman.
 Hər nə var topladı ağır, yüngül,
 Hər nə etmişdi xəlqdən talan,
 Doldurub hamısını cibişdanə,
-Istiqamət: Paris – Firəngistan.
+İstiqamət: Paris – Firəngistan.
 Cib nə cib, hər biri beş-on batman,
 Hər nə qalmışdı yerdə yaxşı, yaman
 Ləlü yaqut, ləlövü mərcan.

@@ -65,7 +65,7 @@ Alüftə söylədi: nə desən mən o!... Ya ki sən?
 Qəlbən də zahirin kimi təqvapərəstmisən?
 
 Mə'rifət əhli olan kimsəyə canım qurban,
-Qoyaram payina baş, gər ola bilsə imkan.
+Qoyaram payına baş, gər ola bilsə imkan.
 İstəyirsən biləsən ciddi əzab aləmini,
 Cahilin söhbətidir iştə cahanda niran.
 

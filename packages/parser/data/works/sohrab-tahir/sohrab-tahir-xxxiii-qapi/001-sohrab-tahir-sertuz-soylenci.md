@@ -148,7 +148,7 @@ Bir olanı iki yerə ayırma.
 Sərtüz azca yazdığından danışdı,
 Hər söz üstə onlar ilə qarpışdı,
 Neçəsiylə dilbir oldu tapışdı,
-Çoxu dedi, bu nə ola, nə işdı,
+Çoxu dedi, bu nə ola, nə işdi,
 Bir olanı iki yerə ayırma.
 
 ***
@@ -241,7 +241,7 @@ Turq da dedi: – Mənim üçyüz yaşım var,
 Ancaq bilik yaşda deyil, başdadır.
 Varlı oldu yığa-yığa gələnlər,
 Qancıl oldu varı güclü bilənlər,
-Incik oldu var görmədən ölənlər,
+İncik oldu var görmədən ölənlər,
 Bilik, tutum yaşda deyil, başdadır.
 
 Tanrı yaşı bir cür verir hamıya,
@@ -417,12 +417,12 @@ Turqər, Sərtüz, Turpar qaldı Başevdə,
 
 Tunqər çox da üz vermədi Sərtüzə,
 Onun ilə çox gəlmədi üz-üzə,
-Inanmadı o Sərtüzə, Hörmüzə,
+İnanmadı o Sərtüzə, Hörmüzə,
 Hər yazıya, hər öyüdə, hər sözə,
 Ölkə çökər yoxsa əgər dibdaşı.
 
 Həbəşləri Uğureldə saxladı,
-Işlərini tez-tez gedib yoxladı,
+İşlərini tez-tez gedib yoxladı,
 Dönük çıxan tutuqları haqladı,
 Ölkə çökər yoxsa əgər dibdaşı.
 Elçiçəyin göz yaşına qarışdı,

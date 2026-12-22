@@ -80,7 +80,7 @@ Cavanşirin səsi titrədi və bir addım geri çəkildi.
 
 – Olmaya qorxdun? Qorxma, sənə pis arvadlıq eləmərəm. Gecə- gündüz nazını çəkər, erkək at kimi bordayıb tumarlayaram ki, cıdıra çıxanda büdrəməyəsən.
 
-Qızın əvəzinə Cavanşir qızardı. "Bu günü qara nə danişır, deyəsən heç qorxusu-hürküsü yoxdur. Başı batmış utanıb eləmir də. Demirmi birdən beynim qızar. İydələrin də çiçəkləyən vaxtıdı. Gələn yox, gedən yox," - xəyalından keçirdi. Həcər də ciddiləşdi. Oxunu atıb yayını gizlətmək olmazdı. Sözünü axıra çatdırdı.
+Qızın əvəzinə Cavanşir qızardı. "Bu günü qara nə danışır, deyəsən heç qorxusu-hürküsü yoxdur. Başı batmış utanıb eləmir də. Demirmi birdən beynim qızar. İydələrin də çiçəkləyən vaxtıdı. Gələn yox, gedən yox," - xəyalından keçirdi. Həcər də ciddiləşdi. Oxunu atıb yayını gizlətmək olmazdı. Sözünü axıra çatdırdı.
 
 – Cavanşir, yadında saxla, səni heç kimə verən deyiləm. Gözüm tutub, meylim qonub. Hünərin var, geri dur!
 

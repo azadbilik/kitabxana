@@ -59,7 +59,7 @@ Elçin. – İndiyə qədər mənim iki romanım – «Mahmud və Məryəm» və
 
 *Anonim: Sifarişlə dram əsəri yazırsınızmı? İlyas müəllimə neçə, teatrdan sifariş verilirdimi? Və ümumiyyətlə, sifarişli pyeslərin keyfiyyəti barədə nə fikirdəsiniz?*
 
-Elçin. – Mən sifarişlə nəinki dram əsəri, ümumiyyətlə, heç bir bədii əsər yazmamışam. Yalnız gənclik çağlarında qonarar xətrinə, Mədəniyyət Nazirliyinin sifarişi ilə rus dilindən cürbəcür pyeslər tərcümə etmişəm, yaxud Səhiyyə Nazirliyinin sifarişi ilə sağlamlıq plakatlarına (misal üçün, qrip əleyhınə) mətnlər yazmışam və indi onlar xoş və gülməli bir xatirə kimi hərdən mənim yadıma düşür. İlyas Əfəndiyev də sifariş ilə heç bir bədii əsər yazmayıb. İstəyir sifarişlə yazılmış olsun, istəyir sifarişsiz, o əsərin ki, bədii-estetik səviyyəsi yüksəkdir, deməli, yaxşıdır, aşağıdırsa, pisdir.
+Elçin. – Mən sifarişlə nəinki dram əsəri, ümumiyyətlə, heç bir bədii əsər yazmamışam. Yalnız gənclik çağlarında qonarar xətrinə, Mədəniyyət Nazirliyinin sifarişi ilə rus dilindən cürbəcür pyeslər tərcümə etmişəm, yaxud Səhiyyə Nazirliyinin sifarişi ilə sağlamlıq plakatlarına (misal üçün, qrip əleyhinə) mətnlər yazmışam və indi onlar xoş və gülməli bir xatirə kimi hərdən mənim yadıma düşür. İlyas Əfəndiyev də sifariş ilə heç bir bədii əsər yazmayıb. İstəyir sifarişlə yazılmış olsun, istəyir sifarişsiz, o əsərin ki, bədii-estetik səviyyəsi yüksəkdir, deməli, yaxşıdır, aşağıdırsa, pisdir.
 
 *Müəllimə: «Molla Nəsrəddin» bir gün dil-ədəbiyyat müəllimlərinin nəzərinə çatdırır ki, Əhməd ölüb, özünüzə başqa bir mübtəda tapın. Deyirəm, görən bir gün «Və» ölsə, Elçin müəllim neyləyər?*
 

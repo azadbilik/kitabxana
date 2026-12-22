@@ -657,7 +657,7 @@ Milisioner Səfər asta addımlarla köşkə yaxınlaşıb bir-birinin üstünə
 
 Milisioner Səfər həmişəki kimi, formasının dəmir düymələrini diş tozu ilə silib təmizləmişdi və indi pencəyindəki, papağındakı düymələr yenə də çıraq kimi hər tərəfə işıq saçırdı.
 
-Milisioner Səfər tərəzinin yanına gəldi və əlini uzadıb yeşikdən bir pomidor götürdu, orasına-burasına baxıb öz-özüylə danışırmış kimi yavaşdan:
+Milisioner Səfər tərəzinin yanına gəldi və əlini uzadıb yeşikdən bir pomidor götürdü, orasına-burasına baxıb öz-özüylə danışırmış kimi yavaşdan:
 
 – Sənə yazığım gəldi, – dedi. – Şikayəti şikayət kimi eləmədim... İkicə ili vardı azı... On beş sutka yatacaq yenə...
 

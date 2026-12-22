@@ -23,10 +23,10 @@ Müntəzirəm cana bən.
 
 İkidən üçə ilişdim,
 Təyin oldum beş yola.
-Alti üçün ataşa yandım,
+Altı üçün ataşa yandım,
 Səkkizdə kızıl gülə bən.
 
-Üç yüz altmiş alti dalda,
+Üç yüz altmış alti dalda,
 Bax iki bülbülə.
 Boş buraxmam yildə iki
 Verürdüm abudənə bən.
@@ -35,6 +35,6 @@ Səfili, yürəqə düşdi
 Daha sönməz ataşım,
 Yiqirmi səkkizdə aldım
 Ottuza erdi yaşım.
-6666-ya bağli başım
+6666-ya bağlı başım
 Bin biri ilə girdim yola
 Kəbirdə kurana bən.

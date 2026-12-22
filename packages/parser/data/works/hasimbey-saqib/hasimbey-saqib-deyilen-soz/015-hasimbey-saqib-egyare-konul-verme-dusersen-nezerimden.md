@@ -25,7 +25,7 @@ Ney tək necə, ey dil, ələmim ahü fəğani?
 Əğyar alır kamını ol simbərimdən.
 
 Məcnun, yolumi tutma, soruşma nədü halım,
-Ahım səni yandırdi, çəkil rəhgüzərimdən.
+Ahım səni yandırdı, çəkil rəhgüzərimdən.
 
 Əhvalımi heç sorma, nihali-qəmü dərdəm,
 Divanə olur, nuş edə hər kim səmərimdən.

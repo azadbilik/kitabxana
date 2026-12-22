@@ -107,7 +107,7 @@ Kağızı polkovnikin soldatına verdim, bu zaman polkovnik Brezovski də mənə
 
 P.Berezovskib.
 
-Tütünçüoğlü Əsədin azad dolanması və onun sərdar Rəşidin evinin ətrafında görünməsi sərdar Rəşidin düzəltdiyi macəranın baş tutmamasını ona göstərdi. Sərdar Rəşid bu macəradan ümidini kəsdikdən sonra Mahrunu xalxallı Əmir Əşairin qaynı Mükərrəmisoltana vermək və rus casusu olan bu qolçamağın himayəsi ilə özünü düşdüyü həqarətdən qurtarmaq istədi.
+Tütünçüoğlu Əsədin azad dolanması və onun sərdar Rəşidin evinin ətrafında görünməsi sərdar Rəşidin düzəltdiyi macəranın baş tutmamasını ona göstərdi. Sərdar Rəşid bu macəradan ümidini kəsdikdən sonra Mahrunu xalxallı Əmir Əşairin qaynı Mükərrəmisoltana vermək və rus casusu olan bu qolçamağın himayəsi ilə özünü düşdüyü həqarətdən qurtarmaq istədi.
 
 Lakin Mükərrəmisoltan qızın Əsəd Tütünçüoğluna nişanlı olduğunu və Əsədin bizimlə yaxın münasibətdə olduğunu eşitdiyi üçün sərdar Rəşidin təklifini qəbul etmədi.
 

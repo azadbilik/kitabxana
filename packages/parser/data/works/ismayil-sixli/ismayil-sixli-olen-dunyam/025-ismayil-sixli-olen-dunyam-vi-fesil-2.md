@@ -36,7 +36,7 @@ Bir neçə dəqiqədən sonra Əmrah iş otağında fikirli-fikirli gəzişən X
 
 Çapıq Əmrah dərhal həyətə düşdü və bir dəstə atlı ilə qaçaqların dalınca getdi. Bundan sonra Xudadat bəy məsələni açdı:
 
-– Ağalar, rus eşelonları Türkiyə cəbhəsindən gəlirlər, onları tərksilah etmək lazımdır. Şəfi bəy ilə İmamverdi bəy, siz təcili gedin Yevlağa, adamlarımıza xəbər verin, qoyun hazır dayansınlar. Əgər eşelonlar Gəncəni keçə bilsələr, Bakıya doğru getməyə qoymasınlar. Mümkün qədər bu işləri sakitliklə, qansız eləmek lazımdır. Di sizə yaxşı yol. Biz isə, Aslan bəy, səninlə birlikdə Şəmkirə yola düşməliyik.
+– Ağalar, rus eşelonları Türkiyə cəbhəsindən gəlirlər, onları tərksilah etmək lazımdır. Şəfi bəy ilə İmamverdi bəy, siz təcili gedin Yevlağa, adamlarımıza xəbər verin, qoyun hazır dayansınlar. Əgər eşelonlar Gəncəni keçə bilsələr, Bakıya doğru getməyə qoymasınlar. Mümkün qədər bu işləri sakitliklə, qansız eləmək lazımdır. Di sizə yaxşı yol. Biz isə, Aslan bəy, səninlə birlikdə Şəmkirə yola düşməliyik.
 
 Səhər dan qızaran zaman atlı dəstənin müşayiəti ilə Xudadat bəy Aslan bəylə faytona oturub Gəncədən Şəmkirə yola düşdülər. Xudadat bəy əlindəki kiçik yol çamadanını faytonun arxa tərəfinə qoydu. O, idarədən çıxmazdan əvvəl həmin çamadanı dava-dərman, sarğı ləvazimatları və cərrahiyyə bıçaqları ilə doldurmuş, bəlkə lazım oldu deyə xəyalından keçirmişdi. Hava soyuq idi. Yanvar ayının əvvəlində yerə düşən qar əriməmişdi. Yolun bəzi yerləri buz bağladığından at nallarından qığılcım qalxırdı. Şəmkirin üst tərəfindəki dağlar dümağ qar içində idi. Xudadat bəy üzünü faytonun küncündə sakitcə oturan Aslan bəyə çevirdi.
 

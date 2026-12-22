@@ -72,7 +72,7 @@ Arvad köksünü ötürdü. Əşrəf onun acizlikdənmi, mütilikdənmi, əlacs�
 
 Əşrəf dinmədi. Anasını qucaqlayıb, başını onun sinəsinə söykədi. Zərnigar xanım oğlunun qıvrım saçlarını sığalladı.
 
-Külək şiddətləndi. İri damlalı yağış xırdalanıb çisəyə çevrildi. Otlar ağırlaşıb boynunu əydi. Buğumlanmış çiçəklərin, sünbülləşmiş taxılların yarpaqlarında damlalar gilələndi. Cığırların tapdalanmış sarı torpaği sürüşkənləşdi. Əşrəf başıaçıq, düşüncələr içində haraya getdiyini özü də bilmədən xır yolu ilə irəlilədi. Onun ayağının altındakı xırdaca daşlar xırçıldadı, pırpızlanmış saçına narın çiskin qondu. O fikirli idi... Yolun ağımsov daşları yuyulmuşdu. Göyün üzündəki buludlar seyrəlsə hava tutqun idi. Axşam qaranlığının yaxınlaşması bu tutqunluğu daha da gücləndirirdi. Əşrəf üşürgələndiyindənmi, yoxsa islaq qanadlarını qurutmaq istədiklərindənmi, nədənsə tüklərini pırpızlandırıb çırpınan boz quşcuğazlara, çəmənlikdə dolaşan heyvanlara fikir vermədi. Yoldan burulub cığıra düşdü və asta addımlarla sahilə doğru endi.
+Külək şiddətləndi. İri damlalı yağış xırdalanıb çisəyə çevrildi. Otlar ağırlaşıb boynunu əydi. Buğumlanmış çiçəklərin, sünbülləşmiş taxılların yarpaqlarında damlalar gilələndi. Cığırların tapdalanmış sarı torpağı sürüşkənləşdi. Əşrəf başıaçıq, düşüncələr içində haraya getdiyini özü də bilmədən xır yolu ilə irəlilədi. Onun ayağının altındakı xırdaca daşlar xırçıldadı, pırpızlanmış saçına narın çiskin qondu. O fikirli idi... Yolun ağımsov daşları yuyulmuşdu. Göyün üzündəki buludlar seyrəlsə hava tutqun idi. Axşam qaranlığının yaxınlaşması bu tutqunluğu daha da gücləndirirdi. Əşrəf üşürgələndiyindənmi, yoxsa islaq qanadlarını qurutmaq istədiklərindənmi, nədənsə tüklərini pırpızlandırıb çırpınan boz quşcuğazlara, çəmənlikdə dolaşan heyvanlara fikir vermədi. Yoldan burulub cığıra düşdü və asta addımlarla sahilə doğru endi.
 
 Kürün yaxası boyu uzanan çəmənlikdəki ot adamın qurşağına çıxırdı. Cığırlar güclə seçilirdi. Suyun üstünü də duman bürümüşdü. Əşrəf yeridikcə şehə batmış otlar, toxumlamış sarı çiçəklər dizinə qonur, onu isladırdı. Şalvarı müşəmbələnmiş kimi xışıldayırdı. Lakin onları sezmirdi. Əşrəf iki suyun arasında qalmışdı. O, anasına haqq versə də atası ilə necə rəftar edəcəyini, ona nə deyəcəyini, evə təzə gətirilmiş analığı ilə necə oturub-duracağını aydınlaşdıra bilmirdi.
 
@@ -214,7 +214,7 @@ Cahandar ağa oğlunu altdan-altdan süzdü. Onun belə şax və sərt danışma
 
 – Yox.
 
-Cahandar ağanin iri həbəşi dodaqlarında qəzəb qarışıq bir istehza dolandı:
+Cahandar ağanın iri həbəşi dodaqlarında qəzəb qarışıq bir istehza dolandı:
 
 – Bəs nə eləyəcəksən, bostanda qalacaqsan?
 

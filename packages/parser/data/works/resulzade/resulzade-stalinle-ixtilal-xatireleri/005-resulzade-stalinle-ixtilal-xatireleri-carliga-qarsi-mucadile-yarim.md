@@ -80,7 +80,7 @@ də devirmək əzmində idilər. IŞçi sindikalarına, iŞçilərin ekonomik m�
 müdafiədən ziyada bunları rejimə qarŞı daima müxalif və mücadilə edən bir ixtilal
 orqanı kimi baxırdılar. Partiyanın öz içindəki təŞkilat sisteminə gəlincə, aŞağıdan
 yuxarıya gedən bir demokratik sistemi deyil, yuxarıdan aŞağıya gələn bir ixtilal
-sistemini müdafiə edirdilər. “Inqilabçı azlıq” hakimiyyəti və mərkəziyyət bolŞevik
+sistemini müdafiə edirdilər. “İnqilabçı azlıq” hakimiyyəti və mərkəziyyət bolŞevik
 partiyasının dəyiŞməz Şüarı idi.
 O zamankı Şərtlər daxilində Bakı Azərbaycan cümhuriyyətinin paytaxtını
 təŞkil edən Bakı o zamankı Şərtlər daxilində yalnız Rusiyada sosialist
@@ -190,7 +190,7 @@ mərkəzi olan Bakıda bu hadisə günün mövzusu idi. Bir təsadüflə Kobaya 
 gəldim.
 - Osmanlı inqilabı haqqında bizim dərgiyə bir məqalə yazsanız, dedi.
 “Bizim dərgi”dən məqsədi yuxarıda bir münasibətlə qeyd etdiyim Sənaye
-IŞçiləri Sindikasının orqanı “Qudok” (“Düdük”) idi. Məqaləni yazdım. “Qudok”
+İşçiləri Sindikasının orqanı “Qudok” (“Düdük”) idi. Məqaləni yazdım. “Qudok”
 redaksiyonuna gətirdim. Redaksiyanın o zamankı bir çox müəssisələr kimi iki üzü
 vardı. Bir üzü rəsmi idi. Dərginin hökumətdən icazə almıŞ imtiyaz sahibi və məsul
 müdiri iŞçilərdən SaŞa Samartsev adında birisi idi. Bunun arxasında dərginin bir də

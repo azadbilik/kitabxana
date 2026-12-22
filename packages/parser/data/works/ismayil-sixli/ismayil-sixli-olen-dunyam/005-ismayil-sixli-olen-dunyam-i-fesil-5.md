@@ -58,7 +58,7 @@ Bayaqdan kənarda, çənəsini biləklərinin üstünə qoyub uzanan it adını 
 
 Ələddin iki yanını basa-basa, cığırla yarğanın başındakı evə doğru addımladı...
 
-Qönçə xanım çaynik gətirdi, içinə quru çay tökdü, üstünə qaynar su aldı və dəmkeşin üstünə qoydu ki, dəmlənsin. Əlləri əsirdi. Nə qəder çalışsa da, sakitləşə bilmirdi. Bir istədi doqqaza çıxsın, qaynı arvadını səsləyib Həsən ağanı soruşsun. Amma nədənsə yerindən tərpənmədi. Donunun ətəyi ilə samovarın qulpundan tutub eyvana qalxmaq istədi. Elə bu vaxt suların qıjıltısı arasından acı bir ulartı eşitdi. Ona elə gəldi ki, ulayan hardasa tək qalmış yalquzaq canavardı. "Murdar yenə ziyanlıq edəcək", - deyə düşündü və pillələri qalxmağa başladı.
+Qönçə xanım çaynik gətirdi, içinə quru çay tökdü, üstünə qaynar su aldı və dəmkeşin üstünə qoydu ki, dəmlənsin. Əlləri əsirdi. Nə qədər çalışsa da, sakitləşə bilmirdi. Bir istədi doqqaza çıxsın, qaynı arvadını səsləyib Həsən ağanı soruşsun. Amma nədənsə yerindən tərpənmədi. Donunun ətəyi ilə samovarın qulpundan tutub eyvana qalxmaq istədi. Elə bu vaxt suların qıjıltısı arasından acı bir ulartı eşitdi. Ona elə gəldi ki, ulayan hardasa tək qalmış yalquzaq canavardı. "Murdar yenə ziyanlıq edəcək", - deyə düşündü və pillələri qalxmağa başladı.
 
 – Çırağı niyə yandırmayıbsan?
 

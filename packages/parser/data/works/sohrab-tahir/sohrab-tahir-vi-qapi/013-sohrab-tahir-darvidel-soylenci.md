@@ -272,7 +272,7 @@ Nə deyəcək şaha görən, Başevdə
 Yollar kimi dolambacdı düşüncə.
 
 Darvideli acıq odu bürüyüb,
-Burda alt-üst nə vardısa çürüyub,
+Burda alt-üst nə vardısa çürüyüb,
 Vergi elin var-yoxunu kürüyüb,
 Yollar kimi dolambacdır düşüncə.
 

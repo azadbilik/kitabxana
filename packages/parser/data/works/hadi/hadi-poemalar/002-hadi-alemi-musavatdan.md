@@ -135,7 +135,7 @@ Rahət ediniz, xahişiniz cümlə mühəyya”.
 Gərdunəçisi böylə mülayim olan aləm, –
 Əlbəttə, edər dilləri, vicdanları xürrəm.
 
-Xidmətçi olursa bu qədər fikri ziyali,
+Xidmətçi olursa bu qədər fikri ziyalı,
 Orda nə məratibdə olur sair əhali?
 
 Mən ücrəti-cərduneni verdim, dedim: – “Övlad!

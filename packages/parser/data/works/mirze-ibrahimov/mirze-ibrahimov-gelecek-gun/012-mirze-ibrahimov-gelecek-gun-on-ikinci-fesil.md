@@ -242,7 +242,7 @@ Vəzirlər “bəçeşm” deyib, baş əydilər...
 
 Fridunu Şimranda, yenə həmin bağda Şəmsiyyə özü qarşıladı. Bu dəfə bağda heç kəs yox idi. Hətta xidmətçilər belə gözə dəymirdi. Sanki Şəmsiyyə qəsdən onların hərəsini bir tərəfə qovmuş və bu xəlvəti yaratmışdı. Əvvəlcə bu sakitlik Friduna xoş gəlmədi. O, Şəmsiyyənin məqsədini fikrən müəyyən etməyə çalışdı. Lakin heç bir qərara gələ bilmədi. Şəmsiyyə isə sərbəst bir hərəkətlə onun qoluna girib, yavaş-yavaş saraya doğru apardı. Qız gözlərini oynadaraq:
 
-– Siz yəqin nə üçün çağırıldığımızı düşünürsünüz, elemi? Arzu etsəniz səbəbini deyə bilərəm.
+– Siz yəqin nə üçün çağırıldığımızı düşünürsünüz, eləmi? Arzu etsəniz səbəbini deyə bilərəm.
 
 – Rica edirəm. Nə qədər tez desəniz, o qədər tez məni nigarançılıqdan qurtarmış olarsınız.
 

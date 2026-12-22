@@ -89,7 +89,7 @@ Mən bu vəziyyəti görürkən yenə də qıza bir hadisə üz verdiyini yəqin
 
 Onun ağlaması artırdı, ürəyinin keçməsindən qorxurdum, qolundan tutub örtüyü götürülmüş taxta divanın üstündə əyləşirdim. Ona mehribanlıq etməyə, saçlarını tumarlamağa başladım:
 
-– Sənə nə olubdur? Nə üçün ağlayırsan? Məgər mən Təbrizdə deyiləm? Hərgah sənə bir fəlakəttüz vermiş və səni bir fəlakət təqib edirsə, mənə xəbər verə bilməzdinmi? Sən bilirsən ki, mən barmağina bir tikan batmasına razı deyiləm. Sən onu yəqin etməlisən ki, biz son imkanlara qədər səni müdafiə edəcəyik.
+– Sənə nə olubdur? Nə üçün ağlayırsan? Məgər mən Təbrizdə deyiləm? Hərgah sənə bir fəlakəttüz vermiş və səni bir fəlakət təqib edirsə, mənə xəbər verə bilməzdinmi? Sən bilirsən ki, mən barmağına bir tikan batmasına razı deyiləm. Sən onu yəqin etməlisən ki, biz son imkanlara qədər səni müdafiə edəcəyik.
 
 Qız yanımdan durub getdi, azdan sonra yenə də qayıdıb gəldi, daha ağlamırdı.
 
@@ -239,7 +239,7 @@ Rəfizadə məktubu oxuduqdan sonra sual verdi:
 
 – Hər yerə ki, sən istəyirsən, getməyə hazıram, ancaq mədəni yer olsun.
 
-– Gecdir. Saat 10-u keçir, indi mən haranı tapa bilərəm? Sizi qaraçı evlərinə aparmaq olmaz. Başqa bir yer də yoxdur. Hərgah özümün ayrica evim olsaydı, öz evimə aparardım, lakin yoxdur, özüm də müvəqqəti bacımın evində oluram. Oraya isə sizi aparmaq olmaz. Bacım namaz qılan, oruc tutan, xariciləri murdar bilən ədabazın birisidir.
+– Gecdir. Saat 10-u keçir, indi mən haranı tapa bilərəm? Sizi qaraçı evlərinə aparmaq olmaz. Başqa bir yer də yoxdur. Hərgah özümün ayrıca evim olsaydı, öz evimə aparardım, lakin yoxdur, özüm də müvəqqəti bacımın evində oluram. Oraya isə sizi aparmaq olmaz. Bacım namaz qılan, oruc tutan, xariciləri murdar bilən ədabazın birisidir.
 
 – Mən burada yaşaya bilməyəcəyəm, hər halda sizin ayrıca eviniz olmalıdır. Mən buradan köçüb getməliyəm, siz bunu bilirsiniz ki, onlar burada bizə rahat yaşamaq imkanı verməzlər.
 

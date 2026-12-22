@@ -51,7 +51,7 @@ Sözün doğrusu, Sədi burada özünü lap xarab eləyibdir. Budur götürək, 
 
 Yenə Sədi bir yerdə bu cürə deyir:
 
-Beçe kar ayədət zekol təbəqi,
+Beçə kar ayədət zekol təbəqi,
 
 Əz Golistane-mən bebər vərəqi!
 

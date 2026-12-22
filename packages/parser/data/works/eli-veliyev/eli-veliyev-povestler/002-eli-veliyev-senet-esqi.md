@@ -582,7 +582,7 @@ Dədəm, anam, mən və bacım Yaxşı da narahat və nigarandıq. Dədəm Bakı
 
 Novruz bayramı qabaqkı illərə görə o qədər də gurrah keçmədi, həmişə “şah taxtında” əyləşib əmr verən, buyruq buyuran, acığı tutdugu şəxslərə şah divanı tutan qırmızısaqqal kişi azarlamışdı. Onun yerinə qoyulan yamac Əbülhəsən söz deyib yerindən tərpənincə gün bir qarış qalxırdı.
 
-Rəngli yumurta döyüşdürən, aşıqların çaldığı havalara sındırıb süzən, döşü sırıqlı malisgin arxalıqlarını ilk dəfə geyinib qız seçməyə gəlmiş cavanların oyundan ötrü sümükləri yanmışdı. Bunun müqabilində Qızılçiqdan çağırılmış aşıq dəstəsi cavanları şövqə gətirmək əvəzinə onların qanını qaralırdı. Gah havanı yanlış çalırdılar, hərdən oyunçu çıxmamiş musiqini kəsirdilər. Arabir də yallı oynayan cavanların xahişini yerinə yetirməyib narazılıq törədirdilər.
+Rəngli yumurta döyüşdürən, aşıqların çaldığı havalara sındırıb süzən, döşü sırıqlı malisgin arxalıqlarını ilk dəfə geyinib qız seçməyə gəlmiş cavanların oyundan ötrü sümükləri yanmışdı. Bunun müqabilində Qızılçiqdan çağırılmış aşıq dəstəsi cavanları şövqə gətirmək əvəzinə onların qanını qaralırdı. Gah havanı yanlış çalırdılar, hərdən oyunçu çıxmamış musiqini kəsirdilər. Arabir də yallı oynayan cavanların xahişini yerinə yetirməyib narazılıq törədirdilər.
 
 Bir gün camaatı məscidin həyətinə yığıb dedilər:
 

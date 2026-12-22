@@ -79,7 +79,7 @@ Gülnaz dönüb, qaranlıq səhralara baxdı. Heç şey görmədi. Anası isə s
 
 – Heç şey yoxdur, ana! Səni qara basır. Fikir eləmə. Uşaqları yavaş-yavaş kəndə çatdırarıq.
 
-Beləcə onlar gah şeyləri, gah uşaqları iyirmi-otuz addım irəli aparib qayıdır, qalanını götürüb gedirdilər. Lakin hərəkət etdikcə sanki yol uzanır, kəndin ürəyə min ümid verən sönük işıqları uzaqlara qaçırdı. Buna baxmayaraq, Səriyyə xalanın bir an əvvəlki ümidsizlik və əndişəsi azalmışdı. Artıq dəhşətli kabuslar, qorxulu gözlər də xəyalından çəkilmişdi. Sakit mühakimə qabiliyyəti özünə qayıtmışdı. Bu gedişlə səhərə qədər kəndə çata bilməyəcəklərini, əldən düşüb həlak olacaqlarını düşünərək, şeylərin hamısını bir yerə yığdı, xurcunun üstündə oturub, körpələri qucağına aldı, yorğana büründü və Gülnazı kəndə göndərdi:
+Beləcə onlar gah şeyləri, gah uşaqları iyirmi-otuz addım irəli aparıb qayıdır, qalanını götürüb gedirdilər. Lakin hərəkət etdikcə sanki yol uzanır, kəndin ürəyə min ümid verən sönük işıqları uzaqlara qaçırdı. Buna baxmayaraq, Səriyyə xalanın bir an əvvəlki ümidsizlik və əndişəsi azalmışdı. Artıq dəhşətli kabuslar, qorxulu gözlər də xəyalından çəkilmişdi. Sakit mühakimə qabiliyyəti özünə qayıtmışdı. Bu gedişlə səhərə qədər kəndə çata bilməyəcəklərini, əldən düşüb həlak olacaqlarını düşünərək, şeylərin hamısını bir yerə yığdı, xurcunun üstündə oturub, körpələri qucağına aldı, yorğana büründü və Gülnazı kəndə göndərdi:
 
 – Get, qızım, bəlkə, bir Allah bəndəsi tapıldı, gəlib ayağımızı yerdən qaldırdı.
 

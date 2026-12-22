@@ -47,7 +47,7 @@ Dilərsə seyli-istibdad ilə aləm xərab olsun!
 Şu işrətgahin, ey zalim, düçari-inqilab olsun!
 Cəfadən, zülmdən gülşəndə ahü dad edər bülbül.
 
-Nə yerdə eyləsə dərdəst sazin mütribi-bidad,
+Nə yerdə eyləsə dərdəst sazın mütribi-bidad,
 Qaçar huri-ədalət, rəqs edər ifriti-istibdad,
 Şu yerdə ərzi-didar eyləməz dildari-iste'dad,
 Edər hürriyyət ilə kəsbi-rövnəq təb'ü iste'dad,

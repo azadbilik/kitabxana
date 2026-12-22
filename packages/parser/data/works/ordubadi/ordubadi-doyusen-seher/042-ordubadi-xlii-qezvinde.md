@@ -41,7 +41,7 @@ Ziyafət süfrəsi bitdi. Bahadır xan Leylanın qolundan tutaraq Savlayevə yan
 
 – Sizlə arqadaşımız, eyni zamanda dindaşımız cənab Nurəddin bəylə tanış olduğumdan özümü xoşbəxt hesab edirəm! Mən ümid edirəm ki, bu tanışlıq yalnız Qafqaz səfərində deyil, mənim Hindistana qayıtdığım və Dehli tac-taxtını qəbul etdiyim zamanda da davam edəcəkdir.
 
-Nurəddin bəy özünü düzəltdi və yaver ilə tanışlıqdan çox məmnun qaldığını bildirdi.
+Nurəddin bəy özünü düzəltdi və yavər ilə tanışlıqdan çox məmnun qaldığını bildirdi.
 
 Hərə ziyafət salonundan çıxıb bir tərəfə getdi. General Denster-Vil Biçeraxovla birlikdə maşına oturub, ərkani-hərbə getdi. Çünki bu günlər Biçeraxovun Ənzəliyə yol açmaq üçün Mənçil şəhərinə hücum hazırlığı görülürdü.
 

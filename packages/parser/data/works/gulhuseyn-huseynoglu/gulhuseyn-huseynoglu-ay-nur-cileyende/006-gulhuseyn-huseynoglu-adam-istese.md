@@ -374,7 +374,7 @@ Roza Azərbaycan dilini yaxşı bilməsə də, söhbətin ondan getdiyini başa 
 
 – Necə oldu?
 
-– Neçə olacaq? Heç görmüsən ki, mən bir işi boynüma götürəm, yarımçıq qalsın?! Əlbəttə düzəldi!
+– Neçə olacaq? Heç görmüsən ki, mən bir işi boynuma götürəm, yarımçıq qalsın?! Əlbəttə düzəldi!
 
 – Nə yaxşı!..
 

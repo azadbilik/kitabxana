@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/S%C3%B6z%20buketi%20(S%C9%99m%C9%99d%20Vur%C4%9Fun)
 status: DRAFT
 ---
-Dinləyın! Dinləyin! Danışır səhər!
+Dinləyin! Dinləyin! Danışır səhər!
 Səhərin yeni bir sözü var bizə;
 Ətirlər içində oyanır şəhər,
 Günəş buket verir ellərimizə.

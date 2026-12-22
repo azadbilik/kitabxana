@@ -36,7 +36,7 @@ Saldı dillərə, yaman hallara, yaman hallara. (2 dəfə)
 
 X a n ə n d ə q ı z--
 
-Ma dər piyale əkse-ruxi-yar dideim,
+Ma dər piyalə əkse-ruxi-yar dideim,
 Ey bixəbər ze ləzzəte-şurbe-modame-ma.
 Aman ey, aman ey, aman ey….
 Yarım ey, yarım ey, aman ey, aman….

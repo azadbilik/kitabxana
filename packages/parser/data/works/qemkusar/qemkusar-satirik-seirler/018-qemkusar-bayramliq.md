@@ -11,7 +11,7 @@ order: 18
 sourceNote: 'https://az.wikisource.org/wiki/%22Bayraml%C4%B1q%22'
 status: DRAFT
 ---
-Novruz yetişdi, füqera otdu pərişan,
+Novruz yetişdi, füqəra otdu pərişan,
 əfsürdə və nalan.
 Her məmləkətin pullulan xürrəmü xəndan,
 pulsuzlan giryan.
@@ -50,7 +50,7 @@ bədnam elə hər an.
 İlden-ilə çün rövnəqü heysiyyətin artar,
 bayraımm da xar,
 Qoyma ola, Türkiyyedə ger qopsa da tufan,
-sən qem yeme ondan.
+sən qem yemə ondan.
 Baxma ki, hər evdən ucalır nalevü feryad,
 yoxdur edən imdad.
 Olsa bütün aləm hamısı gürüsnə, üryan,

@@ -36,7 +36,7 @@ Zənciri-əsarətdə yaşar əhli-cəhalət,
 Məhkumların gün kimi bəsbəlli zəvali.
 
 Elm ilə dərağuş olunur şahidi-nüsrət,
-Elm ilə zəfərpərvər olub avropali.
+Elm ilə zəfərpərvər olub avropalı.
 
 Biz də düzülək silsileyi-əhli-ülumə--
 Öyrənmək ilə elm, hünər, fənn, məali.

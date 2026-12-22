@@ -24,7 +24,7 @@ status: DRAFT
 
 **Kərbəlayı Allahverdi**. Ay axund, yenə bu işlərdə hamımızdan çox bilən sənsən. Allahın əmrini, peyğəmbərin şəriətini bilirsən. Necə ki Allah buyurur, elə də bizə yol göstər, biz də o yolla gedək.
 
-**Molla Vəli**. Yol aydındır. Şəriət demir ki, xalq elm öyrənməsin, övladını oxutmasın. Ancaq elm də var, elm də var. Elm Allahın elmidir, islam dininin üsuludur, elm xalqın düz şəkkiyyat və səhviyyatını öyrənməsidir. Yoxsa müəllim Mirzə Həsən öyrədənə elm deməzlər: Yer göyün başına belə dolanır, ayın tutulması yerin gün ilə ayın arasına girməsindəndir. Nə bilim, insan meymundan əmələ gəlib... Belə-belə cəfəngiyatın adını elm qoyublar. Oruc bilməzlər, namaz bilməzlər, təharət tanımazlar. Istəyirlər camaatın balaların da özləri kimi kafir eləsinlər.
+**Molla Vəli**. Yol aydındır. Şəriət demir ki, xalq elm öyrənməsin, övladını oxutmasın. Ancaq elm də var, elm də var. Elm Allahın elmidir, islam dininin üsuludur, elm xalqın düz şəkkiyyat və səhviyyatını öyrənməsidir. Yoxsa müəllim Mirzə Həsən öyrədənə elm deməzlər: Yer göyün başına belə dolanır, ayın tutulması yerin gün ilə ayın arasına girməsindəndir. Nə bilim, insan meymundan əmələ gəlib... Belə-belə cəfəngiyatın adını elm qoyublar. Oruc bilməzlər, namaz bilməzlər, təharət tanımazlar. İstəyirlər camaatın balaların da özləri kimi kafir eləsinlər.
 
 **Hacı Novruz**. Heç kəs bunu qəbul eləməz.
 
@@ -36,7 +36,7 @@ status: DRAFT
 
 **Hacı Novruz**. Xalq mənim üçün müftə, atası ehsanına işləməyibdir. Cığ-cığa əsginazlar vermişəm, sarı qızıllar sayıb işlətmişəm. Mən nə vaxt camaata yalvarmışam ki, gəlib mənim üçün işləsinlər, mən də pul qazanıb doldurum cibimə?
 
-**Məşədi Əhməd**. Məni yandİran bir şeydir. Əlimlə çörək verdiklərim gəlib mənim bədimə getdilər. Məni çağırıb soruşurlar ki, neçə qoyunun, neçə malın-atın var? Mən də azda-çoxdan hesab verdim. Bu halda, – siz Allah, tamaşa eləyin, danışanda canım od tutub alışır, – bu halda çobanım ortalığa atılıb mənim mal-qaramın hesabını verir. Ax, a zalım oğlu! Əlbət bir də müsavat hökuməti geri qayıdar, sənin yeddi arxa dönənlərinə od vuracağam. İndi, axund, mal, maya əldən getdi, sən bizə bir dürüst yol göstər. Yox, belə getsə, hamımız acımızdan qırılacağıq.
+**Məşədi Əhməd**. Məni yandıran bir şeydir. Əlimlə çörək verdiklərim gəlib mənim bədimə getdilər. Məni çağırıb soruşurlar ki, neçə qoyunun, neçə malın-atın var? Mən də azda-çoxdan hesab verdim. Bu halda, – siz Allah, tamaşa eləyin, danışanda canım od tutub alışır, – bu halda çobanım ortalığa atılıb mənim mal-qaramın hesabını verir. Ax, a zalım oğlu! Əlbət bir də müsavat hökuməti geri qayıdar, sənin yeddi arxa dönənlərinə od vuracağam. İndi, axund, mal, maya əldən getdi, sən bizə bir dürüst yol göstər. Yox, belə getsə, hamımız acımızdan qırılacağıq.
 
 **Molla Vəli**. Qabaqca acından ölənin biri mən olacağam. Mən camaatla dolanıram. Camaat da, kafirlər aldadandan sonra, kafir olub bilmərrə Allah yolundan dönəcəklər. Uşaqlar gedib Mirzə Həsənin xarabasında bir az şaltay-baltay öyrənib gələcəklər ki, – nəuzöbillah, – Allah yoxdur. Hamısı dindən uzaqlaşacaqlar.
 

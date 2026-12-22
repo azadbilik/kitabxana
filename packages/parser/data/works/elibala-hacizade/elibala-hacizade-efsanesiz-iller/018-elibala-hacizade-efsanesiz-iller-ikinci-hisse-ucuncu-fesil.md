@@ -41,7 +41,7 @@ Nəcməddin qayıdıb yenə yerində oturdu;
 
 – Vallah!
 
-– Düz deyirsən, Dünya. Mənim ciyərparam qəşəngdi. Ancaq mənim üçün sən hamıdan qəşəngsən, əzizim. Dünya xanım qəmzə ilə güldu:
+– Düz deyirsən, Dünya. Mənim ciyərparam qəşəngdi. Ancaq mənim üçün sən hamıdan qəşəngsən, əzizim. Dünya xanım qəmzə ilə güldü:
 
 – Sənin gözünə elə görünür, Nəcmi. Sevirsən məni, ona görə gözündə gözələm... Sevməsən, elə-belə, adi bir qadınam... Məhəbbət sevənin gözündə çirkini də gözəlləşdirir, ilahiləşdirir,— deyirlər. Məsələn, indi Zərrintac xanımın nəzərində —deyə o ustalıqla sözü hərləyib-fırlayıb mətləb üstünə gətirdi — Elməddindən qəşəng oğlan yoxdu.
 

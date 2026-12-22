@@ -13,7 +13,7 @@ status: DRAFT
 ---
 (Xatirat dəftərindən fraqmentlər)
 
-– Əsərdə bir azərbaycanlı qızın çadrasını atması göstərilir. Kino tamaşaçıları bu bircə qızın da azərbaycanlı olmadığını öyrənincə, nə düşünə bilərlər? Ikicə gün də gözləyin, mən azərbaycanlı qızı taparam, – dedim.
+– Əsərdə bir azərbaycanlı qızın çadrasını atması göstərilir. Kino tamaşaçıları bu bircə qızın da azərbaycanlı olmadığını öyrənincə, nə düşünə bilərlər? İkicə gün də gözləyin, mən azərbaycanlı qızı taparam, – dedim.
 
 Rejissor razı oldu.
 
@@ -37,7 +37,7 @@ Məryəm xanım da yaman deyildi. Məryəm xanım dalğın gözlərini bizə dik
 
 – Bizə kinoda çəkilmək üçün sizi nişan vermişlər. Müsaidə etsəydiniz, təcrübə üçün sizi lentə çəkərdik, – dedim.
 
-Məryəm xanımın çatılmış qara qaşları ayrıldı, gülümsədi və heç da acıqlanmadı. Bəlkə bir az da xoşlanmış kimi görünürdü. Ikicə gün vaxtımız var idi. 60 adam dayanıb, azərbaycanlı qızı gözləyirdi. Mənim ürəyim dumanlı bir ümidlə döyünürdü. Biz səbirsizliklə cavab gözləyirdik.
+Məryəm xanımın çatılmış qara qaşları ayrıldı, gülümsədi və heç da acıqlanmadı. Bəlkə bir az da xoşlanmış kimi görünürdü. İkicə gün vaxtımız var idi. 60 adam dayanıb, azərbaycanlı qızı gözləyirdi. Mənim ürəyim dumanlı bir ümidlə döyünürdü. Biz səbirsizliklə cavab gözləyirdik.
 
 Gülərin qaşları tərsinə olaraq çatıldı, gülümsər gözləri, nədənsə, parladı. O, cavab gözləyirmiş kimi, əvvəlcə Məryəm xanıma, sonra da öz boğazına, mərmər kimi ağ köksünə və sonra da şümşad kimi dümdüz ayaqlarına baxdı. Mənə elə gəlirdi ki, o öz gözəlliyini təhqir edilmiş hesab edirdi. Doğrusuna gələrsək, o Məryəm xanımdan daha gözəl idi. Nə üçün ona deməyirlər, Məryəm xanıma deyirlər?
 

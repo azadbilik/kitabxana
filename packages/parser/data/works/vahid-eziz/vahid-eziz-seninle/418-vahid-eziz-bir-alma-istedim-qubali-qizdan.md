@@ -24,7 +24,7 @@ dedim: “Gəl aparım səni dağlara”,
 
 Könlündən duyduğum xoş arzulardı,
 sevinci hüdudsuz, istəkli yardı!,
-Qəlbində təlaşlı pıçılti vardı:
+Qəlbində təlaşlı pıçıltı vardı:
 “Səninlə arzuma çatmışam” – dedi.
 
 Ömrümə gəlmişdi sevdalı yazdan,

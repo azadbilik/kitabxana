@@ -101,7 +101,7 @@ müşkül işdir novruzgülü tapmaq.
 Yarpaqtögümündən yaman qorxuram, əzizim
 sən necə?
 hər gün yol çəgir gözüm,
-Yuxüma girirsən hər gecə?
+Yuxuma girirsən hər gecə?
 Vəfasız yarpaqmı,
 budaqmı,
 yoxsa,

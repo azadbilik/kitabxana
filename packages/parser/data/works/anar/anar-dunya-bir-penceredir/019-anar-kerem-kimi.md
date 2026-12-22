@@ -155,7 +155,7 @@ Bu daban-dabana zidd mülahizələrin eyni bir adama məxsus olduğuna, həm də
 
 ««Axşam» qəzeti bizi nə qədər asan aldada biləcəyini sə-yır ki, Nazimi ən bəyük vətənsevər türk şairi kimi qələmə verir. Nazim Türkiyənin üzünü ağardıbmış. Qızmayınız da, iniz də! Nazim hikmət ən böyük vətən şairi! Moskvada bir rəsmi məzarlıqda əbədiyyətə qeyb olan zavallı Nazimin belə bir iddiası yox idi. Maalasəf millətçiliyə savaş açmışdı. Milli dəyərləri mizi yıxmağa çalışırdı».
 
-Uzun illər belə ədəbi və ictimai mühitdə yaşayıb yazıq Nazim. Nazimə verilən ittihamlar başqa dövrlərdə, başqa ölkələrdə, başqa şəraitdə Nazimə bənzəməyən başqa sənətkarlara da verilib. Böyük sənətkarlar bir-birlərinə nə qədər bənzəmirlərsə, onların bədxahları, ayaqlarının altını qazanlar bir o qədər bir-birlərinə oxşayırlar. Kin-kuduretde, avamlıqda, kəmfürsətlikdə... Düşünce səviyyələri, ifadə tərzləri, hətta üslub xüsusiyyətləriylə...
+Uzun illər belə ədəbi və ictimai mühitdə yaşayıb yazıq Nazim. Nazimə verilən ittihamlar başqa dövrlərdə, başqa ölkələrdə, başqa şəraitdə Nazimə bənzəməyən başqa sənətkarlara da verilib. Böyük sənətkarlar bir-birlərinə nə qədər bənzəmirlərsə, onların bədxahları, ayaqlarının altını qazanlar bir o qədər bir-birlərinə oxşayırlar. Kin-kuduretde, avamlıqda, kəmfürsətlikdə... Düşüncə səviyyələri, ifadə tərzləri, hətta üslub xüsusiyyətləriylə...
 
 Nazimə qarşı hücumların əsas istiqaməti — onu türk xalqından, onu ruhundan, ənənələrindən ayırmaq, onu milli dəyərlərə nihilist münasibət bəsləyən «vətənsiz» bir bəşər oğlu kimi, kosmopolit kimi təqdim etmək cəhdilə bağlıydı... «Bu torpağın, nemətlərin, insanların qoxusunu verməyə çalışan ilk şairimiz miz Nazim hikməti» (Oktay Akbal) bir «kənd yazıçısı» bu sayaq təqdim edir:
 

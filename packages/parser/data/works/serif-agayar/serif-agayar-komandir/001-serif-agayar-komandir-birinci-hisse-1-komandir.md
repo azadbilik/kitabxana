@@ -88,7 +88,7 @@ Acıqlandım:
 
 “Öyrənib mənə deyərsən?”
 
-“Man bu işlərə qarışmıram. Allahı sevarsan, qoy yoluma gedım.”
+“Man bu işlərə qarışmıram. Allahı sevarsan, qoy yoluma gedim.”
 
 “Yox, Vartan kirvə, getməyəcəksən, səni Cinliyə aparacam, Cahangir kişiyə deyərsən dərdini.”
 

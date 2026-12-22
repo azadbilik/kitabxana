@@ -20,7 +20,7 @@ Bu iki qüdrətə arxalan, yetər!
 Dağlar özü boyda xəzinə qalsın,
 Ləl, cəvahir çıxsın dizinə, qalsın;
 Dünyanın nəyi var, özünə qalsın,
-Sənə təmiz südlə, təmiz qan yeter!
+Sənə təmiz südlə, təmiz qan yetər!
 
 Uca dağ görmədim ürəkdən uca!
 İnsan yaradılmış ürəklə uça!

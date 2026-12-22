@@ -489,7 +489,7 @@ N a z l ı. Əgər yaxşı çalsa qisməti gələcək.
 
 A l t u n s a ç (onu fikirli yola salan Həsənə). Sən deyirsən Qaplan silahı götürüb?
 
-H ə s ə n. Hə. Bu işlərdən sonra onun keyfi yoxdur. Dünən də o, gecəyə qədər oturdu. Eh, Altunsaç bacı, bizdə deyərlər: “Ho var dağa qaldırar, ho var dağdan endirər”. Insanı heç nəyin üstündə çərlədərlər.
+H ə s ə n. Hə. Bu işlərdən sonra onun keyfi yoxdur. Dünən də o, gecəyə qədər oturdu. Eh, Altunsaç bacı, bizdə deyərlər: “Ho var dağa qaldırar, ho var dağdan endirər”. İnsanı heç nəyin üstündə çərlədərlər.
 
 A l t u n s a ç (səmimi və xeyirxah nəzərlərlə Həsənin üzünə baxır).
 (pauza) Həsən, sən qayıt geri, məni ötürmə, mən özüm gedərəm.

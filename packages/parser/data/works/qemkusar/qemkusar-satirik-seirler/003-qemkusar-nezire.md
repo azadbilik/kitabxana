@@ -30,7 +30,7 @@ Kelami ləğv, qövlü hərzəvü bədyan olan könlüm.
 Danosbazlıqdan xalqı tovluyub hər şəklə düşməkdə,
 Təqəllübde, qərezdə heyrəto şayan olan könlüm.
 
-Orucluqda, məhərrəmdə satan xəz xirqə düşmenə,
+Orucluqda, məhərrəmdə satan xəz xirqə düşmənə,
 O aylardan sora hərrac edib üryan olan könlüm.
 
 Danan “Taza həyat” ın, “İttifaq”ın pullann savsem,

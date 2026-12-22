@@ -52,7 +52,7 @@ Həyətdə qan-tər içində odun yaran Kazım dərhal baltanı kötüyə sancı
 
 Kazım təzim edirmiş kimi aşağı əyildi:
 
-– O heykel başına and olsun, düz deyirsən, bir də belə işlərə qarışmaram.
+– O heykəl başına and olsun, düz deyirsən, bir də belə işlərə qarışmaram.
 
 Kosaoğlunım kiçik qızı sarı aftafada su gətirdi. Kazımıı dərhal aftafanı və dəsmalı qızın əlindən aldı.
 

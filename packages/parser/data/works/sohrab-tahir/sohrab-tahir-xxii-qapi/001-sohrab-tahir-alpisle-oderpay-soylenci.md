@@ -113,7 +113,7 @@ Saymayırdı o bu yersiz qır-qırı,
 Odərata eşidirdi bunları,
 Çox vurnuxma keçmiş bir də qayıtmaz.
 
-Odərata Aşa, Aman deyirdı,
+Odərata Aşa, Aman deyirdi,
 Hərdən “qardaş Odərboydan” deyirdi,
 O kiməsə tez-tez yaman deyirdi,
 Çox vurnuxma keçmiş bir də qayıtmaz.

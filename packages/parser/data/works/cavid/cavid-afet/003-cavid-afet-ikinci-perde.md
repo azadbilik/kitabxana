@@ -151,7 +151,7 @@ Ayrıldığı sırada Q a r a t a y gəlir.
 D o k t o r (istehzalı təbəssümlə uzaqlaşan Qaplanı göstərir). Yeni eşqinizi təbrik edərim.
 A f ə t (eyni tərzdə). Əskik olmayın.
 D o k t o r. Fəqət, gönül bir olduğu kibi, məhəbbət də bir olmalıdır.
-A f ə t (müstəhzi). Sizdə olduğu kibi deyilmi? (Sinirli). Ah! Insafsız, mərhəmətsiz!.. Sən bəni atıb da Altunsaça uyarsın, saətlərcə peşindən ayrılmazsın, məhtablı gecələrdə əcnəbi kokotlarla qayıq gəzintisi yaparsın, həpsi keçər, gedər. Fəqət bən... bən isə yalnız əlimi öpdürməklə böyük bir günah işləmiş olurum, öyləmi?..
+A f ə t (müstəhzi). Sizdə olduğu kibi deyilmi? (Sinirli). Ah! İnsafsız, mərhəmətsiz!.. Sən bəni atıb da Altunsaça uyarsın, saətlərcə peşindən ayrılmazsın, məhtablı gecələrdə əcnəbi kokotlarla qayıq gəzintisi yaparsın, həpsi keçər, gedər. Fəqət bən... bən isə yalnız əlimi öpdürməklə böyük bir günah işləmiş olurum, öyləmi?..
 D o k t o r. Çünki sən qadınsın, anlıyormusun?
 A f ə t (müstəhzi qəhqəhələrdən sonra, ciddi). Ah, zavallı qadınlar!.. Bütün mühit və qanunlar onlara düşman, bütün din və adətlər düşman; bütün təbiət və kainat düşman!.. Çünki zəifdirlər, onunçin də haqsızdırlar. Fəqət erkəklər həp mə’sum! Bütün
 sapqınlıqlarilə mə’sum, bütün azğınlıqlarilə mə’sumdurlar... Çünki bütün qanunları yapan onlar!.. Onunçin də haqsız deyillər... Haqsız olsalar belə haqlı görünürlər.

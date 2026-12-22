@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Ey Məmdəli, bu növi ki, İrandan ekildin,
-Doydun, bilirem, axır özün candan, əkİidin.
+Doydun, bilirəm, axır özün candan, əkİidin.
 
 Söz verdi sənə eylə ki, iik dəfə Süpehdar,
 Oldun o ləİnin hamı fikrinə xabərdar,
@@ -35,12 +35,12 @@ Getməzdi bu dövran belə kaminco həmişə,
 Vurdun nə qədər mümküıı idi milletə tişe,
 Tülkü kimi qaçdın, geııə meydandan ekildİn.
 
-Rüstəm sənə bu işdə verib gərçi cəsaret,
+Rüstəm sənə bu işdə verib gərçi cəsarət,
 Etməzlə doxi şah səni bir də rəiyyət,
 Getdi kisədən pensiya də, xeyli nədamət
 Oldu, vəli, qurtardın əcəb qandan, əkildin.
 
-Öldürdüler Ərşəd kimi bir mərdi rəşidin,
+Öldürdülər Ərşəd kimi bir mərdi rəşidin,
 Qaçdm, genə qurtardın o öz cani-pəlidin,
 İranda dəxi qalmadı bir yerdə ümidin,
 İttək biləni qovdular hər yandan, əkildin.

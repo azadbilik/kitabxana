@@ -42,7 +42,7 @@ Qədim bir keçmişə aid edilən bu tablo, şübhəsiz, şairin öz dövründə
 
 Sosial ədalət, siyasi stabillik və harmoniyaya susamış müasir bəşəriyyətin vicdanını narahat edən qorxunc reallıq və ümidlərini oxşayan yüksək fikirləri XII əsrin bu qızıl qələmli şairi nə qədər real, nə qədər canlı və nə qədər parlaq təsvir etmişdir! Deyilmi?!
 
-Insanlığın dəyərini özünə xas yüksək bir tərzdə anladan şair kainata hökm edə bilən kamil insan haqqındakı görüşləri ilə təbiəti ram etməkdə möcüzələr göstərən çağdaş insan tipi və qüvvətli şəxsiyyət idealına tərcüman olmamışdırmı?!
+İnsanlığın dəyərini özünə xas yüksək bir tərzdə anladan şair kainata hökm edə bilən kamil insan haqqındakı görüşləri ilə təbiəti ram etməkdə möcüzələr göstərən çağdaş insan tipi və qüvvətli şəxsiyyət idealına tərcüman olmamışdırmı?!
 
 Fərdi səadəti milli və bəşəri xoşbəxtlikdə və bir parçası olduğumuz cəmiyyətə faydalı olmaqda görən filosof (Nizami) ən müasir sosiologiyanın gəldiyi nəticəyə hələ o zaman gəlməmişdirmi?!
 

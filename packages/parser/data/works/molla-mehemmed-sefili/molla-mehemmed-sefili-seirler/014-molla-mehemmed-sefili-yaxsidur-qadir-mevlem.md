@@ -18,7 +18,7 @@ Namərdin əlinə keçib qalmadan,
 Dəryalara düşüb batsan yaxşidür.
 
 Hürmətsiz məclisdə qurub qalmadan,
-Xeyirsiz qazanci satıb almadan,
+Xeyirsiz qazancı satıb almadan,
 Beyxəbər dünyada xor geçinmədən,
 Qara torpax içrə yatmax yaxşidür.
 

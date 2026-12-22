@@ -53,7 +53,7 @@ Sizin üslubunuza, necə deyərlər, təhkiyeyi-kəlamınıza gəlincə, mütlə
 
 Bir-iki qeydim var.
 
-Cümlələri nə qədər «fikirləşdi ki», «düşündü ki», «anladı ki», «bilirdi ki» «xəyalına gəlırdi ki», «inandı ki» və s. ilə başlamaq olar? Bu, Sizin təhkiyənizə lazım olmayan bir yüngüllük gətirir, inandırıcılığı azaldır (hər halda, mənə belə gəlir). Xüsusən, «anladı ki»lər yerində işlənmir: «anladı ki, Xalıq öz vəzifəsini pisləyə-pisləyə tərifləyir», «anladı ki, döşəkçənin üstündə yumaq kimi büzüşmüş bu kündəsifət məxluq Minnət qarıdır», «anladı ki, bu gün Tubudan yox, onun yanındakı qızlardan utanır», «anladı ki, söhbət onun barəsində gedir» və s. və i. a... Burada «anlamaq» felinin tələb etdiyi müşkül bir şey yoxdur, bütün bunlar o saat hiss olunan və görünənlərdir.
+Cümlələri nə qədər «fikirləşdi ki», «düşündü ki», «anladı ki», «bilirdi ki» «xəyalına gəlirdi ki», «inandı ki» və s. ilə başlamaq olar? Bu, Sizin təhkiyənizə lazım olmayan bir yüngüllük gətirir, inandırıcılığı azaldır (hər halda, mənə belə gəlir). Xüsusən, «anladı ki»lər yerində işlənmir: «anladı ki, Xalıq öz vəzifəsini pisləyə-pisləyə tərifləyir», «anladı ki, döşəkçənin üstündə yumaq kimi büzüşmüş bu kündəsifət məxluq Minnət qarıdır», «anladı ki, bu gün Tubudan yox, onun yanındakı qızlardan utanır», «anladı ki, söhbət onun barəsində gedir» və s. və i. a... Burada «anlamaq» felinin tələb etdiyi müşkül bir şey yoxdur, bütün bunlar o saat hiss olunan və görünənlərdir.
 
 Bəzən yerində işlənməyən ayrı-ayrı sözlər ümumi stilistikadan kənara çıxır, məs.:
 

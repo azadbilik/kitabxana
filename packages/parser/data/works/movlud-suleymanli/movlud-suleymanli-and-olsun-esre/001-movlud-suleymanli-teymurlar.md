@@ -65,7 +65,7 @@ Arada istədim, Moskvaya zəng edim, suyla bağlı bütün bu fikirləşdikləri
 
 -Rusiyadan...!
 
-Bir anlığa çaşıb qaldım, elə bildim idarəmizdə katibə işləyən qızdı, dogrudan da səs onun səsinə oxşayirdı...O günlərdə zəng eləmişdi: “... Ölün elə, ikiniz də, nə istədiniz yerinə yetirdim, amma evsiz-eşiksiz qoyduz... məni”
+Bir anlığa çaşıb qaldım, elə bildim idarəmizdə katibə işləyən qızdı, dogrudan da səs onun səsinə oxşayırdı...O günlərdə zəng eləmişdi: “... Ölün elə, ikiniz də, nə istədiniz yerinə yetirdim, amma evsiz-eşiksiz qoyduz... məni”
 
 Telefondakı qadın səsi dinmədiyimi görüb -Alo, - demək istədi, səsi boğazında döyünüb-döyünüb batdı, mən hələ də elə bilirdim zəng eləyən katibədi, gözlədim ki, ardınca deyəcək, “...yaxşı oldu, ölsün elə Teymuru, müdir onun sözünnən çıxmazdı, bir kəlmə deyib ev işimi düzəltmədi...”
 
@@ -309,7 +309,7 @@ anlamazdın hansı respublikaya gəlmisən.
 
 Bu sözdən sonra oynamır, oynamaq istəmir, dinməz-söyləməz dənizin yaxası boyu uzaqdan dikələn bayrağımıza sarı gedirik:
 
--Siz,-deyir, birdən-birə, - çox tez dövlətə oxşaya bildiniz, oxşatdınız özünüzü, bayrağınız gözəldi. - Başını qaldırıb altdan-yuxarı bayrağa baxır, uşaq kimi sevindiyini görürəm, onun haqqında kim nə deyir, desin, mən də ona qoşulub gülümsəyirəm. -Hardan götürdünüz bu bayrağı, mən yerini tapa bilmirəm?! Türklərdə var belə bayraq, amma belə də deyil, başqa cürdü... Himniniz də gözəldi... - Sonra da əllərini yana açıb təəccüblənməyini bildırir.
+-Siz,-deyir, birdən-birə, - çox tez dövlətə oxşaya bildiniz, oxşatdınız özünüzü, bayrağınız gözəldi. - Başını qaldırıb altdan-yuxarı bayrağa baxır, uşaq kimi sevindiyini görürəm, onun haqqında kim nə deyir, desin, mən də ona qoşulub gülümsəyirəm. -Hardan götürdünüz bu bayrağı, mən yerini tapa bilmirəm?! Türklərdə var belə bayraq, amma belə də deyil, başqa cürdü... Himniniz də gözəldi... - Sonra da əllərini yana açıb təəccüblənməyini bildirir.
 
 Bayrağımızın altında dayanmışıq, başımızın üstündə bütün ruhuyla, varlığıyla dalğalanır, bu cür ahənglə, qürurla açılıb yellənməyi elə bil mənim
 
@@ -483,7 +483,7 @@ Beləcə, neçə ildi innab ağacının kökünü təsəvvür eləyə-eləyə d�
 
 -Bəlkə suyunu az eliyirsən, - dedi, - yeri yaxşıdı, görmüşəm, başqa nolmalıdı...? Sən qılıqlı adamsan, sənin bağın-bostanın yaxşı tutmalıdı, qaşqabaqlı deyilsən, kim oldu, nə oldu, sevənsən. Ağaca suyu verəndə də elə hesab elə ki, su sənin içinnən axır... İstədim ağacın kökü haqqında bəzi şeylər
 
-soruşam, yəni bitgi kökləri torpaqda nece hərəkət edir, əsasən hansı səmtə can atırlar? Oğurluğu onlar da anlayırmı? Başqa canlılar kimi dolanmaları necedi? Bir-birindən oğurluq eliyirlərmi? Nece yola gedirlər? Misalçün, budu, innabla nar yan-yanadı, kökləri
+soruşam, yəni bitgi kökləri torpaqda nece hərəkət edir, əsasən hansı səmtə can atırlar? Oğurluğu onlar da anlayırmı? Başqa canlılar kimi dolanmaları necədi? Bir-birindən oğurluq eliyirlərmi? Nece yola gedirlər? Misalçün, budu, innabla nar yan-yanadı, kökləri
 
 aşağılarda neynir? Orda da hərənin öz yeri varmı? Telefonda bu boyda şeyi burdan ora nece deyəcəyimi tez həll edə bilmədim:
 
@@ -788,7 +788,7 @@ Atası əvvəlcə narahatçılığını mənə bildirdi, onda Teymurun hardasa d
 
 -Bilirsən, -dedim, - niyə erməni kababxanasına aparıram səni?
 
-Saçları o qədər qaradı ki, qaralığından bərq vurur, deyəsən bir az da yağ sürtüb, bığ yeri yenicə tərləsə də üzünü çoxdan qırxır. Bacım da məktubunu elə başlayıb...“Bilmirəm getdi kimə oxşadı, (mənim adımı demək istəmir) işi peşəsi də saçlarını yağlayıb ortalıqlarda gəzməkdi. İndi də tosoy Gevorkun qızını istıyir, deyir, onu almasanız bir də üzümü görməyəcəksiniz. Başına dönüm, gəl onun başına ağıl qoy...”
+Saçları o qədər qaradı ki, qaralığından bərq vurur, deyəsən bir az da yağ sürtüb, bığ yeri yenicə tərləsə də üzünü çoxdan qırxır. Bacım da məktubunu elə başlayıb...“Bilmirəm getdi kimə oxşadı, (mənim adımı demək istəmir) işi peşəsi də saçlarını yağlayıb ortalıqlarda gəzməkdi. İndi də tosoy Gevorkun qızını istiyir, deyir, onu almasanız bir də üzümü görməyəcəksiniz. Başına dönüm, gəl onun başına ağıl qoy...”
 
 -Bilirəm,- dedi,- bilirəm, niyə erməni kababxanasına aparırsan məni, - çiynini qısıb güldü. Elə bil tay-tuşuyla danışırdı... -Gevorkun qızına görə, çox sağol ki, məni ora
 
@@ -987,7 +987,7 @@ Dağda döyər xırmanı,
 
 Öküzünə hiş, deyər,
 
-Arvadina şiş, deyər...
+Arvadına şiş, deyər...
 
 Türkün tükün yoldular,
 

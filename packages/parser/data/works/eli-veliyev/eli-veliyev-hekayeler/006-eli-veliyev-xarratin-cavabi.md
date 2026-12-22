@@ -36,7 +36,7 @@ Ancaq hər yerdə deşik açmaq iskənənin hünəri deyil. Misal üçün, qalı
 
 Törpünün buraxdığı səhvi rəndə düzəldəndə narazılıq dərhal hiss olunmur. Vay o gündən ki, törpünün ikiüzlülüyü ortaya çıxsın. Yoğun dişli üzünün tuta bilmədiyi düyümləri nazik dişli üzü də hamarlaya bilməyən rəndə özünü yetirir. Taxtanı elə hamarlayır, elə düzəldir ki, baxmağa iki göz azlıq eləyir.
 
-Rəndənin işindən razı qalan xarrat heç bir vaxt törpünü gözdən salmırdı. Çəkiclə kəlbətinin arasında dayanan dülgər harayçılığa hazırlaşdığı halda rəndə ilə törpünü yan-yana qoyan xarrat, alətləri əlleri ilə oxşayıb deyirdi:
+Rəndənin işindən razı qalan xarrat heç bir vaxt törpünü gözdən salmırdı. Çəkiclə kəlbətinin arasında dayanan dülgər harayçılığa hazırlaşdığı halda rəndə ilə törpünü yan-yana qoyan xarrat, alətləri əlləri ilə oxşayıb deyirdi:
 
 … Ustanın üzünü ağ, dilini uzun eləyən tutarlı alotlərdir. Rəndə ilə törpüyə fərq qoyan, ögey-doğmalıq eləyən usta işinin öhdəsindən gələ bilməz
 

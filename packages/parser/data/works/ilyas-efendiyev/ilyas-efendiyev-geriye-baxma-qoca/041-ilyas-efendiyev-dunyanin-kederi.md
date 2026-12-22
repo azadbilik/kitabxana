@@ -15,7 +15,7 @@ Bayram babam qəza milis rəisi olandan sonra Qızılbaşoğlu Alı kimi, Hacı 
 
 – Həmin öldürülən seyidin anasıdı bu arvad.
 
-Bir azdan gördük gözləri bağlı iki dustağı milis nəfərləri gətirirlər. Onların ayaqları yalın idi. Meydanda çoxlu sarı tikan vardı. Birinci fikrimdən keçən o oldu ki, «bunlar bu tikanlı yerdə ayaqyalin necə yeriyəcəklər?» Onlar izdihama çatıb dayandı. Biri ortayaşlı, o biri cavan idi, həmin cavan:
+Bir azdan gördük gözləri bağlı iki dustağı milis nəfərləri gətirirlər. Onların ayaqları yalın idi. Meydanda çoxlu sarı tikan vardı. Birinci fikrimdən keçən o oldu ki, «bunlar bu tikanlı yerdə ayaqyalın necə yeriyəcəklər?» Onlar izdihama çatıb dayandı. Biri ortayaşlı, o biri cavan idi, həmin cavan:
 
 – Ay camaat, – dedi, – razı olmayın ki, bizim nahaq qanımızı tökünlər.
 

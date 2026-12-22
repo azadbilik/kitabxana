@@ -208,7 +208,7 @@ Kazaklar sahildə, düz gəminin bərabərində dayandılar. Zabit əvvəlcə g�
 
 – Bizi o taya keçir.
 
-Kişi heç nə başa düşmədi. Çiynini çəkıb zabitin üzünə baxdı. Atlılardan biri irəli çıxdı. Yəhərin üstündən əyilib Qoca kişinin qulağına bağırdı:
+Kişi heç nə başa düşmədi. Çiynini çəkib zabitin üzünə baxdı. Atlılardan biri irəli çıxdı. Yəhərin üstündən əyilib Qoca kişinin qulağına bağırdı:
 
 – Naçalnik deyir ki, bizi o taya keçir.
 

@@ -11,7 +11,7 @@ order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Naz%20et'
 status: DRAFT
 ---
-Ey rəhmli canan, elemə ülfəte adət,
+Ey rəhmli canan, eləmə ülfəte adət,
 Nazınla vüqarın verər ətvarına zinət,
 Bihudə gülümsünmə, vüsalında nə ləzzət,
 Sıx qəlbimi, yansın ciyərim, qanımı qəynət,

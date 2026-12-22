@@ -18,7 +18,7 @@ Yoxdu ruhunda sönüklük, varlıq.
 
 Sadə quşlar kimi pərvasızdı,
 Yerə sığmaz uçağan bir qızdı.
-Ibtidai savad almış bu sənə,
+İbtidai savad almış bu sənə,
 Say vurulmazdı sıcaq nəşəsinə…
 
 Aradan keçmədi bir öylə zaman

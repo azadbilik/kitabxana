@@ -169,7 +169,7 @@ Mən bu söhbətdən bir şey anlaya bilməyib soruşdum:
 
 – Buna ehtiyac yoxdur. Siz elmlər doktorusunuz. Bir az qeyrətli olmaq lazımdır».
 
-Bu dialoq bizə, doğrusu, pis təsir edir, çünki görüruk ki, söhbət tərbiyəsiz, qanacaqsız bir adamdan – «oxucu»dan gedir və təəccüb edirik ki, hörmətli professor nə üçün elementar mədəniyyəti olmayan bu cür aşağı səviyyəli oxucu tipajına müraciət edir? Axı, bu kobud, mərifətsiz dialoq hansı elmi-nəzəri söhbətə sövq edə bilər, hansı ciddi mübahisəyə səbəb olar?
+Bu dialoq bizə, doğrusu, pis təsir edir, çünki görürük ki, söhbət tərbiyəsiz, qanacaqsız bir adamdan – «oxucu»dan gedir və təəccüb edirik ki, hörmətli professor nə üçün elementar mədəniyyəti olmayan bu cür aşağı səviyyəli oxucu tipajına müraciət edir? Axı, bu kobud, mərifətsiz dialoq hansı elmi-nəzəri söhbətə sövq edə bilər, hansı ciddi mübahisəyə səbəb olar?
 
 Arif Hacıyev isə bu suallar ətrafında düşünür. «...Doğrusu, bu telefon söhbətindən sonra karıxmış vəziyyətdə qaldım. Sorğuya cavablarıma qarşı belə bir münasibət gözləmirdim. Görəsən, bunun səbəbi nədir? Mənim «qeyri-obyektivliyimmi?» Yoxsa onun subyektivliyi? Bəlkə, mən onun sevdiyi yazıçıların adlarını çəkməmişəm? Yaxud da, əksinə, sevmədiyi yazıçılardan söz açmışam?».
 
@@ -217,7 +217,7 @@ Aydın deyil, hansı elmi-nəzəri ehtiyac nəticəsində nəsrin janrları aras
 
 Tənqidçi inandırmalıdır, onun irəli sürdüyü mülahizələr əsaslandırılmalıdır, çünki yalnız bu zaman söhbət hər hansı «filankəsin» fikirlərindən yox, tənqidin münasibətindən, tənqidin verdiyi qiymətdən gedə bilər. Tənqidçinin «mən»i adiləşdikcə, tənqidin «mən»indən ayrılıb oxucunun «mən»i ilə eyniləşdikcə, onun verdiyi ədəbi qiymət də göydən asılı qalır, əsaslandırılmır və buna görə də inandırmır.
 
-«Söhbət nəsrdən gedirsə...» məqaləsində biz, bu xoşagəlməz hadisənin, necə deyərlər, tipik nümunəsi ilə rastlaşırıq. Arif Hacıyev Tacəddinin «Gilasın gur çağında» povestindən bəhs edərək yazır: «Əlbəttə, «Gilasın gur çağında» povesti ortabab əsərdir (göründüyü kimi, «əlbəttə» ilə tamam qətiləşdirilmiş bu hökm əsərin «ortabablığı» haqqında heç bir mübahisə yeri qoymur – lakin bu əsərdə müəllifın xalq həyatına bələdliyini sezmək olur, digər tərəfdən, yazıçı hadisələrin psixoloji aspektdən işıqlandırılmasına da az diqqət yetirməmişdir».
+«Söhbət nəsrdən gedirsə...» məqaləsində biz, bu xoşagəlməz hadisənin, necə deyərlər, tipik nümunəsi ilə rastlaşırıq. Arif Hacıyev Tacəddinin «Gilasın gur çağında» povestindən bəhs edərək yazır: «Əlbəttə, «Gilasın gur çağında» povesti ortabab əsərdir (göründüyü kimi, «əlbəttə» ilə tamam qətiləşdirilmiş bu hökm əsərin «ortabablığı» haqqında heç bir mübahisə yeri qoymur – lakin bu əsərdə müəllifin xalq həyatına bələdliyini sezmək olur, digər tərəfdən, yazıçı hadisələrin psixoloji aspektdən işıqlandırılmasına da az diqqət yetirməmişdir».
 
 Təbii ki, bu qəti hökmlə bərabər söylənən bu mülahizələr, bizi çox maraqlandırır. Bu necə «əlbəttə... ortabab əsərdir» ki, burada «müəllifin xalq həyatına bələdliyini sezmək olur, burada hadisələrin psixoloji aspektdən işıqlandırılmasına da az diqqət» yetirilmir? Lakin bu təbii sual tamam cavabsızdır, çünki biz həmin povest haqqında cəmi kiçik bir abzas oxuyuruq ki, bu da əsərin məzmunundan xəbər verən iki cümlədən ibarətdir: «Şərab zavodunda dövlət əmlakını dağıdan bir neçə adam törətdikləri cinayətin izini itirmək üçün spirt dolu sisternləri yandırmaq və şayiə yaymaq istəyirlər ki, gözətçi budkasındakı elektrik plitəsindən bura yanğın düşüb. Onları yalnız bu şayiə xilas edə bilərdi». Vəssalam.
 

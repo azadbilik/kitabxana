@@ -90,7 +90,7 @@ Axşam üstü qoy uzaqdan
 Havalansın Xanın səsi,
 Qarabağın şikəstəsi.
 
-Bir dön bizım Bakıya bax,
+Bir dön bizim Bakıya bax,
 Sahilləri çıraq-çıraq,
 Buruqları hayqıraraq
 Nərə salır boz çöllərə,

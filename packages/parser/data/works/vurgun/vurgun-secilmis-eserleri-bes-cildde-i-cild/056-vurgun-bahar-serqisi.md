@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Günəş doğdu, yayıldı,
-Yatan ellər ayıldi.
+Yatan ellər ayıldı.
 Açdı çiçəkli güllər,
 Dilə gəldi bülbüllər.
 Qar, çovğun gözdən itdi,

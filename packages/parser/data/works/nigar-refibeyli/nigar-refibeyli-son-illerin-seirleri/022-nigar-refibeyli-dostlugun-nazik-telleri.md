@@ -25,5 +25,5 @@ Təmiz olsun, möhkəm olsun
 insanların etibarı...
 Dostluğun nazik telləri
 qırılmasın, qırılmasın,
-Seven ürək məhəbbətdən
+Sevən ürək məhəbbətdən
 yorulmasın.

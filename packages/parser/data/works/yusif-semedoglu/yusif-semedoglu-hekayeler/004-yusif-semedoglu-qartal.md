@@ -14,7 +14,7 @@ status: DRAFT
 ---
 (Əfsanə)
 
-Ovçu əlində tüfəng boz bir qayaya daldalanıb pusquda durmuşdu. Qıyılmış gözlərini göyə dikərək hikkəsindən dodaqlarını gəmirirdi. O, qartalı axtarırdı. Qartalsa görünmürdü. Yox, yox, qartal görünmürdü desək, düz olmaz. Qartal yenə öz məkanında uçurdu. Hüdudsuz səmaları yarır, topa buludların arasında süzür, çaxan ildırımların üstünə şığıyib göyün dərinliklərində sıldırım qayaların üstünə enirdi. Lakin ovçu qartalı görə bilmirdi. Çünki ovçunun gözləri işıqsız, səma geniş, qartal isə güclü idi.
+Ovçu əlində tüfəng boz bir qayaya daldalanıb pusquda durmuşdu. Qıyılmış gözlərini göyə dikərək hikkəsindən dodaqlarını gəmirirdi. O, qartalı axtarırdı. Qartalsa görünmürdü. Yox, yox, qartal görünmürdü desək, düz olmaz. Qartal yenə öz məkanında uçurdu. Hüdudsuz səmaları yarır, topa buludların arasında süzür, çaxan ildırımların üstünə şığıyıb göyün dərinliklərində sıldırım qayaların üstünə enirdi. Lakin ovçu qartalı görə bilmirdi. Çünki ovçunun gözləri işıqsız, səma geniş, qartal isə güclü idi.
 
 Ovçu yanırdı. Kindən, qəzəbdən, acizliyindən yanırdı. Ovçu nifrət edirdi. Qartalı gizlədən buludlara, onu geniş köksünə alan sıldırım qayalara, nəhayət, onun qanadlarına qüvvət, gözlərinə işıq verən günəşə nifrət edirdi.
 

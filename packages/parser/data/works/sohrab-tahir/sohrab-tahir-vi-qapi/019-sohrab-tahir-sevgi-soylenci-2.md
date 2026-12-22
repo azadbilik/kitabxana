@@ -167,7 +167,7 @@ Gəlin gərək ana ola bir ildə.
 Sevənləri tanrı üçə çevirmir.
 Sevən cütü ayrı salar uçüncü.
 Uşaq deyən eşidirdi bunları,
-Sevən cütü ayrı salar üçuncü.
+Sevən cütü ayrı salar üçüncü.
 
 Dəli sevgi od vurmuşdu onlara,
 Gözlərində bir olmuşdu ağ, qara,
@@ -645,7 +645,7 @@ Sağlam olub dişin, başın, caynağın.
 Qız baxırdı Şaman kimi hər yerə
 Şaman göylə, yerdə nə var görürdü.
 
-O görurdü adamların içini,
+O görürdü adamların içini,
 Yaxşısını, pisdikləşən bicini,
 İçindəki görünməyən biçimi,
 Şaman göydə, yerdə nə var görürdü.

@@ -1469,7 +1469,7 @@ Akademik yeməkxanaya girəndə Ana əlləri üzündə qalxdı ayağa:
 
 Hələ anası nə görmüşdü ki, üz-gözünün göyərtisi bir az getmişdi, bəlkə də döyülən günü görsəydi, arvadın bağrı yarılardı.
 
-Akademik heç nə olmamış kimi əvvəlcə qucaqlayıb anasını öpdu, sonra qardaşını:
+Akademik heç nə olmamış kimi əvvəlcə qucaqlayıb anasını öpdü, sonra qardaşını:
 
 – Heç nə yoxdu, ay ana. Təlimdə olub, əsgərlikdi də. Amma Ana ağlamağını kəsmədi:
 

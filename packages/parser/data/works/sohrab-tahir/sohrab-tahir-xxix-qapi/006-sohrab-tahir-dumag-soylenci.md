@@ -73,7 +73,7 @@ Hər kəs gərək öz tayıyla görüşə.
 
 Urər dedi: – Yerinc, axşam gərək sən,
 Yerincliyə gecikmədən gələsən,
-Ikilikdə görüşərik, sənlə mən,
+İkilikdə görüşərik, sənlə mən,
 Aman köçüb gələnlərin əlindən,
 Hər kəs gərək öz tayıla görüşə.
 

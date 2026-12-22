@@ -28,7 +28,7 @@ yüz əlli min idi. Əgər bu diqqəti namaza versəydi, yəqin cənnət vağzal
 
 Mən çox istərdim ki, mənim yazdıqlarımı oxuyanlar mənim özümə də bir az bələd olsunlar; ona görə özümü oxucularıma nişan vermək istəyirəm.
 
-Cəmi oxucularıma məlum olsun ki, mən İndiyədək heç bir kəsin sirrini açmamışam. Hər kəs mənə xəlvət bir söz desə, yəqin etsin ki, o söz mənimlə qəbrə gedəcək. Inanın və etiqad edin ki, əgər İskəndəri Zülqərneynin başını qırxan dəllək mən olaydım və onun buynuzlarını görəydim, gedib quyuya da deməzdim və oradan da qamış bitib xalqa xəbər verməzdi.
+Cəmi oxucularıma məlum olsun ki, mən İndiyədək heç bir kəsin sirrini açmamışam. Hər kəs mənə xəlvət bir söz desə, yəqin etsin ki, o söz mənimlə qəbrə gedəcək. İnanın və etiqad edin ki, əgər İskəndəri Zülqərneynin başını qırxan dəllək mən olaydım və onun buynuzlarını görəydim, gedib quyuya da deməzdim və oradan da qamış bitib xalqa xəbər verməzdi.
 
 Mən heç kəsə deməmişəm və qiyamətədək demərəm ki, Məşədi Qulamın arvadından başqa bir Nataşa adlı aşnası da var və Nataşa üç gün bundan qabaq məşədi ilə dava edib, onu evindən qovub. Səbəb də bu olub ki, Nataşa məşədidən brilyant üzük xahiş edib, məşədi də ona yaqut üzük gətirib.
 

@@ -24,7 +24,7 @@ Atıl cəbhələrdən, keç cəbhələrdən
 Ömrünün bu əziz, bu gənc yaşında.
 Mənim anam kiıni gəl oturma sən
 Gecələr ağlayan beşik başında.
-Gözəldır avazın, xoşdur nəfəsin
+Gözəldir avazın, xoşdur nəfəsin
 Coşub, tribunadan danışanda sən;
 Döyünən ürəyin, gurlayan səsin
 Bizə xəbər versin qərinələrdən...

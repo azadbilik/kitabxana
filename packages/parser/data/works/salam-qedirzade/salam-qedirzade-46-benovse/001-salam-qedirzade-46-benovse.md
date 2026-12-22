@@ -248,7 +248,7 @@ Kino zalında yerimiz arxa cərgədə idi. Dərya solumda əyləşmişdi. Paltom
 
 —Onda salın çiyninizdə qalsın.
 
-Işıqlar söndü. Ekran canlı, geniş bir həyat səhnəsinə çevrildi...
+İşıqlar söndü. Ekran canlı, geniş bir həyat səhnəsinə çevrildi...
 
 ıFilm başlanandan Dərya sol əlimi ovcundan buraxmadı—sığalladı, sıxdı, barmaqlarım ... şıqqıldatdı. Mənə xoş gəlirdi onun bu nəvazişi. Fikrimi yandırsa da, müqavimət göstərmirdim... Birdən qolumun büküyünə sanki od basdılar. Diksindim və cəld əlimi çəkdim; Dəryaya tərəf döndüm. Sərxoş kimi gözləri axırdı. Biləyimi öpdüyündən elə məmnun idi ki... Gülümsəyirdi, kirpikləri titrəyirdi.
 
@@ -260,7 +260,7 @@ Cavab vermədim. Dərya məyus oldu.
 
 Sonra filmin axırınadək danışmadıq. Onu incitməyi özümə rəva görmədim. Ürəyini almağa bir bəhanə axtardım.
 
-Işıqlar yandı, ayağa qalxıb paltomu geyəndə soruşdum:
+İşıqlar yandı, ayağa qalxıb paltomu geyəndə soruşdum:
 
 —Siz Rafaello Covanyolinin “Spartak”ını oxumusuz?
 

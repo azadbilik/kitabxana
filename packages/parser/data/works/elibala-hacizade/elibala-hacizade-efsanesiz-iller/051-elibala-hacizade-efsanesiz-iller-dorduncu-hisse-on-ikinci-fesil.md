@@ -85,7 +85,7 @@ Araya sükut çökdü. Nəcməddin arxasını stulun oturacağına söykəyib g�
 
 – Yerini düzəldim, yatırsan?
 
-Nəcməddin Dünyanın səsinə gözünu açıb tutqun, laqeyd baxışlarla arvadını süzdü — o, kişiyə duman içində imiş kimi göründü.
+Nəcməddin Dünyanın səsinə gözünü açıb tutqun, laqeyd baxışlarla arvadını süzdü — o, kişiyə duman içində imiş kimi göründü.
 
 – Yox. Gedəcəyəm.
 

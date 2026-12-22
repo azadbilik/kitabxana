@@ -15,12 +15,12 @@ status: DRAFT
 Millətinin halı pərİşan ola,
 Hor bir işi nifrətə şayan ola,
 Cahil ola, vəhşi və nadan ola,
-Qəm yeme, sabr et, bu da, yahu, keçər.
+Qəm yemə, sabr et, bu da, yahu, keçər.
 
 Daireyi-əqlü ədəbdən konar
 Əmri müsəiman edə daİm şüar,
 Olmaya bİr kimsədə namusü ar,
-Qəm yeme, tab et, bu da, yahu, keçər.
+Qəm yemə, tab et, bu da, yahu, keçər.
 
 Her işimiz mesxərəli, gülməli
 Olsa bizim, pozma kefin, ay dəli,
@@ -35,7 +35,7 @@ Sakitü lal ol, bu da, yahu, keçər.
 Mersiyəxan gündə çıxa mənbərə,
 Xalqı soya, düşməyə esla yerə,
 Tab elə, döz böylə yaman günlərə,
-İncime, səbr et, bu da, yahu, keçər.
+Incimə, səbr et, bu da, yahu, keçər.
 
 Oğru, əcamir doluşa məscidə,
 Zəng vura, toy çala, şaxsey gedə,

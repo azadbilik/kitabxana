@@ -20,7 +20,7 @@ Hünərsiz millətlərin yoxdur qədri-qiyməti:
 Fərzəndani-Şəbüstər, vətən bizdən elm istər.
 Elmsiz əgər biz yaşasaq gecə-gündüz,
 Vallah, billah, vətəndə gülməz hərgiz üzümüz,
-Fərzəndani-Şəbüstər, vətən bizden elm istər.
+Fərzəndani-Şəbüstər, vətən bizdən elm istər.
 Çalışan alişan olur, olmaz pərişan,
 FƏTZ edib axer bizə nəbiyi-zişan,
 Fərzəndani-Şəbüstər, vətən bizdən elm istər.

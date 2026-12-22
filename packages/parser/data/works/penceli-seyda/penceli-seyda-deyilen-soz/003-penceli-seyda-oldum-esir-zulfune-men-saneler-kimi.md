@@ -16,7 +16,7 @@ Oldum əsir zülfünə mən şanələr kimi,
 Zənburi-eşqə sinəm olub xanələr kimi.
 
 Qeysi-zəmanəni yenə Leylayi-ruzigar
-Zənciri-zülfə bağladi divanələr kimi.
+Zənciri-zülfə bağladı divanələr kimi.
 
 Yandı şüayi-nazına dilbər nigarımın,
 Canım misali-şəm’də pərvanələr kimi.

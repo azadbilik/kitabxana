@@ -83,7 +83,7 @@ Onlar bilir bu ellərin ürəyindəkin.
 Onlar bilir azərilər dözməz heç zaman,
 Bu məhkumluq zəncirini qırar bir səhər.
 Onlar qorxur bir gün gələ yenə təzədən
-Cəbhələrdən baş qaldıra iten igidlər.
+Cəbhələrdən baş qaldıra itən igidlər.
 
 “Gələr” dedim, dostum dönüb diqqətlə baxdı,
 O, qəlbimi gözlərimdən oxudu dərhal.

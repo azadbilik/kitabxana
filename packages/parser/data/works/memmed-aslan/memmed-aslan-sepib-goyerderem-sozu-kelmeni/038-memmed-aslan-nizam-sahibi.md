@@ -32,7 +32,7 @@ Haya çatdın dəmində.
 Səbrin kimi rəhmin də
 Nə böyükdür, Allahım!
 
-Bir bax: kim əsir kime?!
+Bir bax: kim əsir kimə?!
 Rəhmini əsirgəmə!
 Birlik gətir irqimə,
 Min bölükdür, Allahım!

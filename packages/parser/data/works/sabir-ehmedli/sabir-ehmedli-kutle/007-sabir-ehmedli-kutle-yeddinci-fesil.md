@@ -44,7 +44,7 @@ Adaş müəllim dolçanı götürüb, ayaqyoluna yönəlir.
 Kimsə, səhərkən çaynikdə qalmış çay kilkəsini ləyənə tökub. Su dolub, daşıb, aşağıları basıb, yer-yurd yaşdı.
 Kimdirsə, qəsdən, hər gün belə bir hoqqa düzədir. Kuzə
 dolur, kişi otağına qayıdır. Dəhlizdə kimsə görünmür.
-Çin gülü... «fantasmoqoniya»; dibçəklər balacadı, torpaq, da köhnəlib, daha orada qidalanası bir şey qalmayib. Suyun, beçərməyin sayasına yaşayırlar. Çin gülü erkəkləyib. Çiçək açmır, zərif qırmızı ləçəkləri olurdu.
+Çin gülü... «fantasmoqoniya»; dibçəklər balacadı, torpaq, da köhnəlib, daha orada qidalanası bir şey qalmayıb. Suyun, beçərməyin sayasına yaşayırlar. Çin gülü erkəkləyib. Çiçək açmır, zərif qırmızı ləçəkləri olurdu.
 Ətir saçmasa da göz oxşayırdı. Bitkinin dibindəki şeytən ala çanaq içində ölmüşdü, diri idi? Çanağın burulmış ağzından içəridə şeytanın yelini — suluq qulaqçıqaz görünmür.
 Kişi karandaş götürür, saxsa dolçadan su töküb,
 dibçəklərin dibini karandaşın ucu ilə oyub yumşaldır,

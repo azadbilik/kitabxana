@@ -48,7 +48,7 @@ Yoldaşlarımızdan biri dedi:
 
 – Axund, bəs ruslar yazırlar ki, dəryanın lap dərini səkkiz verstdir.
 
-Axund güldu və bunu nağıl etdi:
+Axund güldü və bunu nağıl etdi:
 
 – “Zərəfşan” kitabında oxumuşam ki, İskəndər-Zülqərneyn dünyanın üzünü alandan sonra, istədi ki, dəryaların dibini də alsın, ona görə dəryanın içinə cumub yetmiş il yol getdi. Nagah burada bir adama rast gəldi ki, axtarır. Sual etdi ki, sən nə axtarırsan. Dedi ki, yetmiş il bundan əvvəl mənim əlimdən bu dəryaya bir balta düşüb, dəryanın dibinə gedibdir. İndi mən gərək bundan sonra yetmiş il yol gedəm ki, bəlkə dəryanın dibinə çatam. İskəndər-Zülqərneyn bu əhvalatı eşidib səfərindən əl çəkdi.
 

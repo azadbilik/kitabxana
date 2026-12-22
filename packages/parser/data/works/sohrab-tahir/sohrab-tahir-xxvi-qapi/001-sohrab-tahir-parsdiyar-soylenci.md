@@ -38,7 +38,7 @@ El deyib ki, daldan gələn bərk gələr.
 Daryaş sanki gözü yaşlı, lılıqlı,
 Üç ay, beş ay gəzir başı sarıqlı,
 Qaldı yenə Mindiyardan yanıqlı,
-Tunqa qancil, Alpisinə qılıqlı.
+Tunqa qancıl, Alpisinə qılıqlı.
 El deyib ki, daldan gələn bərk gələr.
 Çox düşünən az danışar az gülər.
 Asurelin içi, çölü qarışıb,

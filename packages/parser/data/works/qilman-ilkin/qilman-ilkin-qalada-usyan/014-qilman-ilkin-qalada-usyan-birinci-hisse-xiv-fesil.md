@@ -24,7 +24,7 @@ Tək-tənha bir soldatın şose yolunun tən ortası ilə getməsi, əlbəttə, 
 
 Şəhər ondan xeyli dalda qalmışdı. Keşikçidən hələ də heç bir xəbər yoxdu. Artıq hər tərəfə axşam sakitliyi çökür, kolların dibində cücülər zəhlətökən bir səslə ağız-ağıza verir, oradan-buradan quşlar qəflətən pırıltı ilə uçuşaraq, fikirlə gedən Poqrebnyuku hər dəfə dıksındırırdı.
 
-Nəhayət, qabaqda bir qaraltı göründü. Pogrebnyuk hələ də açıq yola çıxmağa tələsmədi. Yaxınlaşdıqca böyüyən qaraltı yolun ağaclarla əhatə edilməmiş hissəsinə çatdıqda Pogrebnyuk onu tanıdi və xiffətli ürəyində bir uşaq sevinci duyaraq kolların dalından şose yoluna çıxdı. Tək qayıdan keşikçi onun qəflətən kolun dalından sıçramasından qorxaraq geri çəkildi. Lakin Pogrebnyuku görən kimi sakitləşdi və çaxmağa atılmış əlini yanına saldı.
+Nəhayət, qabaqda bir qaraltı göründü. Pogrebnyuk hələ də açıq yola çıxmağa tələsmədi. Yaxınlaşdıqca böyüyən qaraltı yolun ağaclarla əhatə edilməmiş hissəsinə çatdıqda Pogrebnyuk onu tanıdı və xiffətli ürəyində bir uşaq sevinci duyaraq kolların dalından şose yoluna çıxdı. Tək qayıdan keşikçi onun qəflətən kolun dalından sıçramasından qorxaraq geri çəkildi. Lakin Pogrebnyuku görən kimi sakitləşdi və çaxmağa atılmış əlini yanına saldı.
 
 – Bu nədir, soldat, sən təkbaşına buralarda nə gəzirsən? – deyə o, təəccüblə soruşdu. – Olmaya beynin yerindən oynayıb, batalyondan qaçmaq fikrinə gəlibsən, hə?
 

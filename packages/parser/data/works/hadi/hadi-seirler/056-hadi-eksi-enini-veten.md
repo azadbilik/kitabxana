@@ -22,7 +22,7 @@ Kəfənbəduş olaraq qəbrdən çıxın, əcdad!
 Görün ki, məhşəri-qəmdir fərəhfəzayi-vətən.
 Sevimli oğlunu qeyb eyləmiş zavallı ana,
 Nasıl yanarsa, yanır qəlbi-cunnümayi-vətən.
-Cəhalət ilə mükəddər səfali mir'ati,
+Cəhalət ilə mükəddər səfalı mir'ati,
 Maarif olmasa, qabilmi incilayi-vətən?
 Vətən çiçəklərini xəndədar qılmaq üçün –
 Hənuz doğmadımı bizdə də fədayi-vətən?

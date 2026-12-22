@@ -39,7 +39,7 @@ Balaxanım üzərinə cərrahiyyə alətləri yığılmış şüşə örtüklü 
 
 – Qanını müayinə etmək, sonra qan vurmaq lazımdır. Çoxlu qan itirib.
 
-Balaxanım getdi, çox keçməmiş qayıtdı. Bir azdan yaralıya qan vuruldü.
+Balaxanım getdi, çox keçməmiş qayıtdı. Bir azdan yaralıya qan vuruldu.
 
 Sultanzadə kişinin əzələli qoluna, enli sinəsinə və sağlam sifətinə baxıb Balaxanıma:
 

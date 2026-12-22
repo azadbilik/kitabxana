@@ -16,7 +16,7 @@ status: DRAFT
 
 Göyün üzü tərtəmiz idi. Yalnız o tayda, meşədən uzaqlarda, üfüqlə birləşmiş kimi görünən boz dağların başı üstündə topa-topa ağ buludlar dolaşırdı. Laylanmış buludların qalın kölgələri boz təpələrin, dərələrin üzərində qanadını gırmış nəhəng bir quş kimi sürünürdü. Bu kölgələr uzanıb bərilərə, meşənin ətəklərinə qədər gəlirdi.
 
-İndicə baş veren əhvalatın təsirindən yaxasını qurtara bilməyən Şamxal yarğanın kənarında oturdu.
+İndicə baş verən əhvalatın təsirindən yaxasını qurtara bilməyən Şamxal yarğanın kənarında oturdu.
 
 Hündür boz təpələri yarıb uçurumlara çevirən Kür meşənin yaxası boyu uzanıb gedirdi. Tez-tez köpüklənib daşan, yaz aylarında yatağına sığmayıb, gah sol sahildəki meşəyə soxulan, gah da bəri üzdəki hündür yarğanları, biçənəkləri, yulğunluqları yuyub aparan Kür bu il daha coşqun idi. O, nəhəng palıd ağaclarını kökündən qoparıb bir yumaq kimi bürmələyir, özü ilə uzaqlara - aşağıdakı kəndlərin bəra-bərinə qədər aparırdı.
 

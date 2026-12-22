@@ -53,7 +53,7 @@ Bir nəvə göndərdin mənə,
 Həqiqət oldu gümanım.
 
 Üzü Ayın bir parçası,
-Barmaqları saman çöpu.
+Barmaqları saman çöpü.
 Bir yerdə öpsəm, az olar,
 Bir-bir aç-yum, bir-bir öpüm.
 

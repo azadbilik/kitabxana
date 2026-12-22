@@ -77,7 +77,7 @@ Gəldik cahana ləzzət alaq molla qoymadı,
 
 – Yox, sağ ol, oğul, yaza, günə baxma, hava hələm soyuqdu, soyuqlarsan...
 
-– Sən də soyuq daş üstündə oturub və basir qazanarsan.
+– Sən də soyuq daş üstündə oturub və basır qazanarsan.
 
 – Canın sağ olsun, gedərəm, əttarın yanına, deyər get bir çimdik kükürdü kərə yağında ərit, yax göy çadraya, yapışdır yaraya...
 
@@ -775,7 +775,7 @@ Seyyid qəlbində gülümsədi, "bəh-bəh bitib hər bir yarağımız, qalıb s
 
 Seyid Əzim bu kəvəzəliyə cavab tapa bilmirdi: "Bəli, içərim özümü yandırır, çölüm sənin təkisini. Sənin o Allahın quymağ əvəzinə körpələrimə bir az əppek əta eləsə, toy bayramım olar... Damağlı kişisən, vallah!.."
 
-O qədimki adətini tərk etməyib, meşədinin ruhuna uyğun bir zarafat eledi. Bu zarafatda Meşədi Qənbərin çətin anlayacağı elə acı bir istehza var idi ki!.. dedi:
+O qədimki adətini tərk etməyib, meşədinin ruhuna uyğun bir zarafat elədi. Bu zarafatda Meşədi Qənbərin çətin anlayacağı elə acı bir istehza var idi ki!.. dedi:
 
 – Bəli, meşədi, elə şair də gözəl buyurub:
 

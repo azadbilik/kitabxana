@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Kirimis sular var, axmaz, deyərsən,
-Gül basmis gözler var, yaxmaz, deyərsən,
+Gül basmis gözlər var, yaxmaz, deyərsən,
 Debermez çaxmaq var, çaxmaz, deyərsən...
 Axanda, yaxanda, çaxanda bir gör!
 

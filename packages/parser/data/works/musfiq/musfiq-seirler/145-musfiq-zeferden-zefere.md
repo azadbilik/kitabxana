@@ -14,7 +14,7 @@ status: DRAFT
 Beşillik planı
 Iki il yarımda yerinə yetirdik.
 Deməli, bitirdik.
-Işlərin qalanı
+İşlərin qalanı
 Daha çox,
 Bir talçok
 Gərəkdir verilən işləri

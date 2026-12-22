@@ -36,7 +36,7 @@ O l q a. Allah eşqinə şu əskərlər nerəyə gediyor? Bu hazırlıq niçindi
 Or x a n . Yeni bir müharibə varmış.
 O l q a. Ah, müharibə, daima müharibə!.. Əcəba nerəyə, kiminlə?
 Or x a n . Onu yalnız Qızıl Qaplan bilir. Əvət’ Əmir Teymurun planını bizim kibi küçük yaradılmışlar biləməzlər.
-O l q a. Halbuki onun yüzündə hiç bir şiddət və həyəcan izi yoq... Hər zamanki vəqar və ciddiyyəti, hər zamankı halı üstündə.
+O l q a. Halbuki onun yüzündə hiç bir şiddət və həyəcan izi yoq... Hər zamankı vəqar və ciddiyyəti, hər zamankı halı üstündə.
 Or x a n . Böyük qəhrəmanlar şiddət və qəzəb zamanlarında daha mülayim və həlim görünürlər.
 O l q a. Orxan! Sən dəmi gedəcəksin?
 Or x a n . Əlbəttə, hiç onsuz olurmu? Biz türklər çadır altında doğar, açıq səhralarda, qanlı müharibələrdə ölürüz.

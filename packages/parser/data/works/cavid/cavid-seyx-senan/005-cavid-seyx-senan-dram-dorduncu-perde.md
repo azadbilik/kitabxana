@@ -50,7 +50,7 @@ Q ı z l a r v ə ç o c u q l a r
 Dünya tərəblə dolmuş,
 Bir parça cənnət olmuş,
 Hər ruh nəş’ə bulmuş,
-Hər qəlb açıq, səfali...
+Hər qəlb açıq, səfalı...
 
 D ə l i q a n l ı l a r
 Hər gözdə bir məhəbbət,
@@ -252,7 +252,7 @@ Yenə islamə qarşı hürməti var.
 
 Şeyx Sən’an
 (Platona)
-Həp yalan, iftira!.. Inanma, saqın!
+Həp yalan, iftira!.. İnanma, saqın!
 
 Papas
 (hücum ilə şeyxin göksünü açaraq)
@@ -491,7 +491,7 @@ Ah, bəndən nə istiyorsun? Get!..
 
 Xumar
 (bir az daha yaqlaşaraq)
-Möhtərəm şeyx! Inadı gəl tərk et.
+Möhtərəm şeyx! İnadı gəl tərk et.
 
 Dərviş
 Fəzlədir, şeyxim, öylə bir təhqir,

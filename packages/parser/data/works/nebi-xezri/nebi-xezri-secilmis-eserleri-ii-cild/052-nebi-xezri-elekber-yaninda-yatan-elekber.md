@@ -104,7 +104,7 @@ Almısan qoynuna Günəşi, Ayı,
 Kəhkəşan belində qızıl kəmərdir,
 Ağ atla süzürsən kainat boyu.
 A bala, atını ehmalca sür sən,
-Mən səni görmurəm, sən ki görürsən!
+Mən səni görmürəm, sən ki görürsən!
 İki otuz beşi
 Adladı atan,
 Fəqət səninlədir yenə aləmdə.

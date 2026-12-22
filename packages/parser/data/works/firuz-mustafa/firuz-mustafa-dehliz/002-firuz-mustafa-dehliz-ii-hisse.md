@@ -399,7 +399,7 @@ Rö’ya: Biz qırmızı terrorun təzədən təkرار olunmasına imkan verə 
 
 **Hacı Serkey** — Axı, nə olub?
 
-**Ramil** — Dünən buradan çıxıb Pərvanə ilə menim bağ evimə getdik. Bağ buradan o qədər də uzaqda deyil. Maşını bayırda - qapının ağzında saxladım. Yəqin dünən görmüsüz, təptəzə xarici maşındı, sud rəngli. Səhər yuxudan durub görürem, maşın yoxdur. Hələ heç deyə bildirib şikayət etməmişəm. Bir-iki şübhəli adam vardı, onlara baş çəkib gəldim bura.
+**Ramil** — Dünən buradan çıxıb Pərvanə ilə menim bağ evimə getdik. Bağ buradan o qədər də uzaqda deyil. Maşını bayırda - qapının ağzında saxladım. Yəqin dünən görmüsüz, təptəzə xarici maşındı, sud rəngli. Səhər yuxudan durub görürəm, maşın yoxdur. Hələ heç deyə bildirib şikayət etməmişəm. Bir-iki şübhəli adam vardı, onlara baş çəkib gəldim bura.
 
 **Hacı Serkey** — 
 

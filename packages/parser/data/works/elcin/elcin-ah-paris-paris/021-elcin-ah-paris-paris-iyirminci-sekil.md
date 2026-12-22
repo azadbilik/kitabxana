@@ -19,7 +19,7 @@ status: DRAFT
 
 Əhməd bəy. Bonjur, müsyö...
 
-İsgəndərzadə. *(xüsusi bir nəzakətlə)* Salam yoldaş... e-e-e... bağışlayın, cənab Əhməd bəy!.. Salam!.. E-e-e... Bizim xanımla birlikdə sizdən xahiş edirik ki, bu gün axşam bizim evə təşrif buyurasınız!.. Sizin kimi bir yoldaşla... bağışlayın... cənabla bir süfrədə oturmaq bizim üçün böyük şərəfdir!.. Zati-alinizin bizim günəşli respublikamıza o cür hədiyyəsindən sonra, sizə hörmət etmək bizim hər birimizin vətəndaşlıq borcudür!.. Tak!
+İsgəndərzadə. *(xüsusi bir nəzakətlə)* Salam yoldaş... e-e-e... bağışlayın, cənab Əhməd bəy!.. Salam!.. E-e-e... Bizim xanımla birlikdə sizdən xahiş edirik ki, bu gün axşam bizim evə təşrif buyurasınız!.. Sizin kimi bir yoldaşla... bağışlayın... cənabla bir süfrədə oturmaq bizim üçün böyük şərəfdir!.. Zati-alinizin bizim günəşli respublikamıza o cür hədiyyəsindən sonra, sizə hörmət etmək bizim hər birimizin vətəndaşlıq borcudur!.. Tak!
 
 Əhməd bəy. Mersi boku, müsyö!.. *(Özünü göstərir.)* Onun vaktı yok!
 

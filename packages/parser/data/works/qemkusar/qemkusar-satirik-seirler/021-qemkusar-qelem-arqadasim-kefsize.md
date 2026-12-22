@@ -21,7 +21,7 @@ Nəyİ xoşlarsa onun qoy dalısınca getsin.
 Senlə mən ne edə bİHik bu qədər məxluqə,
 Ya sözü ciddi yazaq, ya çevirek şuxluqə,
 Hey çalış, hey çabala, baxma vara, yoxluqə,
-Yazasan, yazmıyasan, bir kəsə təsır elemez,
+Yazasan, yazmıyasan, bir kəsə təsir elemez,
 Çox soyuqdur bu dəmir, döyme ki, təğyir eləməz.
 
 Belə bir qövm ki, daim sənİ təhqir eliyir,
@@ -37,9 +37,9 @@ Qorx o gündən ki, sene Qaxqulu bəy bir şər ata,
 Düşəsən sən qalaya, müddəiier kamə çata.
 
 Dİnmə, hər kimsə qoy olsun öz işində azad,
-Birı istər özünə gündə qoy alsm arvad,
+Biri istər özünə gündə qoy alsm arvad,
 Yazma, heç vaxt eləmə xalqı özündən naşad,
-Necə məşhur deyİbler atalar “Ərdəbili”,
+Necə məşhur deyiblər atalar “Ərdəbili”,
 Hər kəs olsun gərək aləmdə özü öz vəkili.
 
 Bizə no borcdu Bakı konsulu her cür dolamr,
@@ -52,7 +52,7 @@ Belə yazdıq ki, cəmaət bizə bədxah oldu,
 Həmi bizdən, həmi məcmuədən İkrah oldu,
 Dalımızca o qədər qarğış olub ah oldu,
 İrəvanda bir igid indi çıxıb meydanə,
-“Molla Nəsrəddin” i qoymur ki, gede İrəvanə.
+“Molla Nəsrəddin” i qoymur ki, gedə İrəvanə.
 
 Hansı məclisdə düşür bİzləri bednam eliyir,
 Jumala, kəndimizə nifrətin elam eliyir,

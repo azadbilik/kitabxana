@@ -21,8 +21,8 @@ vəzirlərini ve bir sürü boynuyoğun qubematlarını və naçalniklərini vo 
 Amma heç kəsin xəbəri yoxdur ki, öküzün böyügü tövlededir.
 Qardaş, zarafat deyil, tutaq ki, sən indi istibdadi-cismarıini yıxdm
 ve hürriyyəti-kelame sahib oldun və bundan sonra hor nə istəsən
-danışıb və hor no tıkrinə gəldı yaza biləcəksən və öz ürfı işlərini
-özün öz dilxahmca yerinə gətirə bilecəksen. Pes şerı işlərine nə
+danışıb və hor no tıkrinə gəldi yaza biləcəksən və öz ürfı işlərini
+özün öz dilxahmca yerinə gətirə bilecəksen. Pes şeri işlərine nə
 deyirson? Aya, görək buğunun qabağını vurdurub-vurdurmamağa,
 üzünü, başım qırxdmb-qırxdımıamağa, məbada gedəndə soi ayağmı
 içəri, çıxanda sağ ayağını eşiyə qayub-qoymamağa nə deyırsən?
@@ -33,7 +33,7 @@ Yoxsa eylə bilirsən ki, Qubadakı Molla Hacı Baba, Qafqaydakı Hacı
 Molİa İsmayil axund, Gəncədəki Hacı Seyid Bağır ağa, Həştərxandakı
 lənkeranlı Molla Əbdülrəhim, Tiflisdəkİ Rüstəm Zal, İrəvandakı
 şeyx Elektrik, Bakıdakı filan ağa, Şuşadakı Ağa Əbdürrəhim, Ordubaddakı
-Seyid Murtuza yatıblar nə kefın istodiyini eləyəsən ve hər
+Seyid Murtuza yatıblar nə kefin istodiyini eləyəsən ve hər
 kosi bəyənirsən ona təqlid eləyəsən, yainki bəqa bərmeiyyit qalasan?
 Vallahi, zorla boynunun kökünə tokfır çomağı ilə vura-vura
 səni şeyx höccətül-füqəhayə təqlid elətdirəcəklər.

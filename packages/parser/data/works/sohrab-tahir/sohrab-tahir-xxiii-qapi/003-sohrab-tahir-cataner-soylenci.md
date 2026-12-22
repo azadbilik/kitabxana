@@ -138,7 +138,7 @@ Aldadandı çayın axar-baxarı,
 Oddur, sudur, külək, bunlar yamandır.
 
 Lil gəlirdi sular yağış yağanda,
-Sevinirdı gündüz günəş çıxanda,
+Sevinirdi gündüz günəş çıxanda,
 Yatımlıydı çən döşündən qalxanda,
 Oddur, sudur, çovğun, bunlar yamandır.
 

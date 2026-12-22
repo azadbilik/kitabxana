@@ -488,7 +488,7 @@ Nə deyirlər bu dərdə?
 Yegənə.
 Ulquma dərd demək heç düz olmadı,
 Adəm almasidır ulqumun adı.
-Latınca: “Pomum adami”
+Latınca: “Pomum adamı”
 Bir gün Adəm alma yeyib cənnətdə,
 Sevdiyi Havvadan gizlin, xəlvətdə.
 Boğazında qalıb o çağdan bəri,

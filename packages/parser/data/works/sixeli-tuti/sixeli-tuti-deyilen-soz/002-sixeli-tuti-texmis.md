@@ -35,7 +35,7 @@ Sanma sərgəştəliyim eşqdə bir zillətdir,
 “Tövqi-zənciri-cünun daireyi-dövlətdir,
 Nə rəva kim, məni ondan çıxara zə’fi-tənim”.
 
-Yandi eşq atəşinə xeyli zaman xuni-tərim,
+Yandı eşq atəşinə xeyli zaman xuni-tərim,
 Oldi yeksan dili-qəmdidə ara bəhrü bərim.
 Həmdəm oldi qəmi yar ilə çün asudə sərim,
 “Eşq sərgəştəsiyəm, seyli-sirişk içrə yerim,

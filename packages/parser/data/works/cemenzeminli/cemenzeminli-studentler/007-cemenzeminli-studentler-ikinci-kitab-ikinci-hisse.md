@@ -795,7 +795,7 @@ Bu sözlərdən sonra Xəlil ciddiliyini qaib edərək qəhqəhə ilə gülüb �
 
 Rüstəmbəy Xəlilin sözlərini haqlayaraq susdu. Lakin ağlı təsvib edən şeyi dəruni bir başqa qüvvə inkar edirdi. Bu qüvvənin təyini yolunda çox düşündü, “bacarıqsızlıq” – deyə fikrindən keçirdi. Bir də yazıq bir əda ilə Xəlilin üzünə baxıb:
 
-– Bacarıqsızlıq, – dedi, – görürəm, sən deyənlər doğru; ancaq həyata keçirmək üçün bir şeylər lazım... vaxt və bacarıq lazımdır. Bu da ki, məndə yoxdur. Mən təbiətən yalnız bir məqsədə doğru gedə bilirəm, ikiyə ayrılmıram. Dərunimdə bir əsgər var; “arş irəli!” – dedimi, yürüyürəm. Istiqamət dəyişilməz, əfəndim! – deyə Rüstəmbəy güldü,
+– Bacarıqsızlıq, – dedi, – görürəm, sən deyənlər doğru; ancaq həyata keçirmək üçün bir şeylər lazım... vaxt və bacarıq lazımdır. Bu da ki, məndə yoxdur. Mən təbiətən yalnız bir məqsədə doğru gedə bilirəm, ikiyə ayrılmıram. Dərunimdə bir əsgər var; “arş irəli!” – dedimi, yürüyürəm. İstiqamət dəyişilməz, əfəndim! – deyə Rüstəmbəy güldü,
 
 Xəlil də gülərək:
 

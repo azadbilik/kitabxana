@@ -25,7 +25,7 @@ Qarnı şişir o hal ilə çoxları tərki – can edir,
 Bir belə vəzdən gərək nifrət edək, əkinçilər.
 
 Bir para gizlin işləri salmalıyıq bu gün səsə,
-Indiyədək açılmayıb kəndlərimizdə mədrəsə.
+İndiyədək açılmayıb kəndlərimizdə mədrəsə.
 Heç bilirikmi bəs nədir elmi – hesabü həndəsə?
 Baisə hər zaman gərək nifrət edək, əkinçilər.
 Sanki bu vergi ərbaba heç də kifayət etməyir,

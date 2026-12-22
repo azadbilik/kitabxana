@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Hacı Səməd xanın tapşırığına görə, saat doqquzda onun məktubarını yazmaq üçün Nizamüddövlə bağına getmişdim.
 
-Azərbaycan valisi, iyun istilərinə baxmayaraq, kiçik bir otağa yapanmışdı. Mən haman otağa girərkən məcmuələrdə sultan Əbdülhəmidin həyatına dair oxuduqlarım yadıma düşdü. Qapılar, pəncərələr qapalı idi. Pəncərələrin dalına bərkidəcəklər və ağır şeylər salınmişdı. Stol üzərində tapançalar, bucaqlarda isə tüfənglər dururdu. Mən Təbriz cəlladını belə bir dəmir qəfəsin içərisində ziyarət etdim. O mənim əlimi çox bərk sıxdı, yanında yer göstərdi. Onun birinci sözü bu oldu:
+Azərbaycan valisi, iyun istilərinə baxmayaraq, kiçik bir otağa yapanmışdı. Mən haman otağa girərkən məcmuələrdə sultan Əbdülhəmidin həyatına dair oxuduqlarım yadıma düşdü. Qapılar, pəncərələr qapalı idi. Pəncərələrin dalına bərkidəcəklər və ağır şeylər salınmışdı. Stol üzərində tapançalar, bucaqlarda isə tüfənglər dururdu. Mən Təbriz cəlladını belə bir dəmir qəfəsin içərisində ziyarət etdim. O mənim əlimi çox bərk sıxdı, yanında yer göstərdi. Onun birinci sözü bu oldu:
 
 – Cənab ağa, siz rusca yaxşı yaza bilirsinizmi?
 

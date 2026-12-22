@@ -47,7 +47,7 @@ Kitabın dili mümkün mərtəbə açıq, üslubi-təhriri xoş və səlisdir. K
 
 Bu kitabın gözəl çapına içindəki lətayif və rəzif şəkillər ayrıca ziynət verməkdədir. Şəkillər məşhur nemsə müsəvviri Rotter tərəfindən qayət doğru olaraq çəkilmişdir.
 
-Rusiyanın türkcə mətbuati arasında bu kitab qədər gözəl çap olunmuş, bunun kimi zərif şəkillər ilə meydana çıxan kitab yoxdur.
+Rusiyanın türkcə mətbuatı arasında bu kitab qədər gözəl çap olunmuş, bunun kimi zərif şəkillər ilə meydana çıxan kitab yoxdur.
 
 Bu cür xoş kitabı əvvəlimci dəfədir ki, milli mətbuatımız arasında məmnuniyyətlə görürük.
 

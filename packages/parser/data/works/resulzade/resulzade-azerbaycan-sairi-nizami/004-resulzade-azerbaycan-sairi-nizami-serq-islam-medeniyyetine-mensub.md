@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Son illərdə Şərq islam mədəniyyətinə mənsub böyük şəxsiyyətlərin xatirələrini anmaq üçün ildönümləri keçirmək xoş bir ənənə şəklini almışdır.
 
-Bunlardan birincisi, 1000 illiyini qeyd etmək üçün İran dövləti tərəfindən Firdovsiyə həsr olunmuş yubileydir. Ikincisi, 1050-ci ildönümü münasibətilə İslam aləminin və ümumiyyətlə, mədəni dünyanın müxtəlif mərkəzlərində avropalıların Avitsenna dedikləri İbn-Sina üçün keçirilmiş yubileydir. Üçüncüsü də, 500 illiyi münasibətilə Türk dünyasının bəzi mərkəzlərində Nəvai üçün keçirilən yubileydir.
+Bunlardan birincisi, 1000 illiyini qeyd etmək üçün İran dövləti tərəfindən Firdovsiyə həsr olunmuş yubileydir. İkincisi, 1050-ci ildönümü münasibətilə İslam aləminin və ümumiyyətlə, mədəni dünyanın müxtəlif mərkəzlərində avropalıların Avitsenna dedikləri İbn-Sina üçün keçirilmiş yubileydir. Üçüncüsü də, 500 illiyi münasibətilə Türk dünyasının bəzi mərkəzlərində Nəvai üçün keçirilən yubileydir.
 
 “Şahnamə”nin böyük yaradıcısı Əbül-Qasim Firdovsi dünya durduqca yaşayacaq bu böyük əsərini milli bir təəssüblə, milli qəlibdə, “əcəmi” diriltmək üçün “farsca” yazmışdır. Bu əsəri ilə o, ərəb istilası ilə aradan getmiş iranlılığı, ədəbi şəkildə olsa da, yenidən canlandırmışdır. Fars ənənəsini fars dilində canlandıran Firdovsi milli bir şəxsiyyətdir. O, İran millətçiliyinin ideoloqu və *fars oğlu farsdır.*
 

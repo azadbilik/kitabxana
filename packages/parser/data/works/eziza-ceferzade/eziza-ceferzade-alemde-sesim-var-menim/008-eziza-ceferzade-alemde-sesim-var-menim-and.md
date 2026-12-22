@@ -19,7 +19,7 @@ Güllübəyim mollabacının məktəbi haqqında eşidəndə Seyid Əzimin ürə
 
 ...Seyid Əzim öz məqsədini yaxın rəfıqlərinə açdı. Daha sonra o, məktəbdə şəriət dərslərini aparmaq üçün dostu molla Hüseyn Lətif oğlu ilə məsləhətləşdi, məktəbdə məhz şəriət dərsinin deyiləcəyi mollada xoş bir əhval oyatdı vo o, cavan dostunun təklifinə razılıq verdi. Bundan sonra Seyid Əzimin ən çətin işi rus dili məsələsi idi. O istə yirdi ki, məktəbdə şagirdlərə rus dili də öyrədilsin. O özü yaxın tanışlarının, xüsusilə Mahmud ağa, Aleksan bəy və başqalarının köməyilə rus dilini öyrənməyə başlamışdı. Amma çətinlik çəkirdi. Dilin ta uşaqlıqdan təlimi məsələsi zəruri idi. Doğrudur, məktəbdə rus dilinin təlim olunması bir çox valideyni bura uşaq verməkdən çəkindirəcəkdi; lakin bu dili və bu dildə yazılan zəngin ədəbiyyatı oxuyub öyrənmək, böyük bir aləmə göz açmaq üçün balaca həmvətənlərinə zəruri idi... Odur ki, şair dostlarından bir müəllimin məsləhətilə şəhər məktəbinin zəki şagirdlərindən sayılan Manveli gözaltılamışdı. İş baş tutsa onu rus dili müəllimi dəvət edəcək idi. Elə indidən atası ilə danışıb, razılığa gəlmişdi.
 
-Əsil məsələ icazə almaq və iane toplamaq məsələsi idi. Dostlar bir ağızdan demişdilər: "Əgər müvəffəq olmaq istəyirsənsə, mütləq Ağaseyidəli ağanın razılığını almalısan, əks halda aqibətin Rza bəydən uzağa getməyəcək, məktəbin də onunku kimi tezbazar olacaq".
+Əsil məsələ icazə almaq və ianə toplamaq məsələsi idi. Dostlar bir ağızdan demişdilər: "Əgər müvəffəq olmaq istəyirsənsə, mütləq Ağaseyidəli ağanın razılığını almalısan, əks halda aqibətin Rza bəydən uzağa getməyəcək, məktəbin də onunku kimi tezbazar olacaq".
 
 İndi Seyid Əzimi, Ağaseyidəli ağanın otağına gətirən də məhz bu idi. O, məqsədini ağaya açacaq və seyiddən yardım istəyəcək idi. O, ruhani olsa da, şəhərdə böyük nüfuza malik olan seyidə müraciət etməyə məcbur idi.
 
@@ -103,7 +103,7 @@ Nüfuzlu ruhani bu böyük etibardan sui-istifadə etmir, şəxsi mənfəət gü
 
 Seyid Əzimin onunla görüşə gələcəyini gözləməsə də, hər halda onu görmək, bəzi millətə xeyir verə bilən cavan kimi tanıdığı, əsərlərini bəyəndiyi şairlə söhbət etmək istəyirdi. Qəribədir ki, bir-iki gün əvvəl ona Seyyidin içkiyə qurşandığını xəbər verən Molla Qurbanqulu və daha sonra Hacı Əsəd çox canfəşanlıq elədiyindən bir neçə gün idi ki, şair onun yadından çıxmırdı; bu gün də səhərdən bir neçe dəfə onu xatırlamış və görməyi arzulamışdı. Elə indi də Hacı ilə söhbətini, Hacıya verdiyi cavabları xatırlayırdı:
 
-– "Xəti-reyhan"dan qərəz heç də məlum anlayış deyil - bu məşriq zəmin ədəbiyyatinda, qəzəliyyatda məruf bir təşbeh, bir ifadədir. Füzuli rəhmətüllah "Bağdadi ki, Gərbübəlada xuddam idi", qəzəlində istəsən elə söz və ifadələr tapa bilərsən ki... Seyyidinkilər onun yanında, övrətlər demişkən, toya getməlidi... bunlar hamısı məşriq ədəbiyyatına peyrövlüyün nəticəsidi...
+– "Xəti-reyhan"dan qərəz heç də məlum anlayış deyil - bu məşriq zəmin ədəbiyyatında, qəzəliyyatda məruf bir təşbeh, bir ifadədir. Füzuli rəhmətüllah "Bağdadi ki, Gərbübəlada xuddam idi", qəzəlində istəsən elə söz və ifadələr tapa bilərsən ki... Seyyidinkilər onun yanında, övrətlər demişkən, toya getməlidi... bunlar hamısı məşriq ədəbiyyatına peyrövlüyün nəticəsidi...
 
 Hacı haldan çıxmışdı:
 
@@ -191,7 +191,7 @@ Güllübəyim-kəsmiş elə getdi, İrza bəyinki belə getdi... indi də deyirl
 
 – Nə danışırsan? Əşədənbillah, peyğəmbər haqqı doğru sözdü, Hacı! Mən bəyəm yoxlamamış, bir işə iqdam elərəm, cənabını narahat elərəm? Sən baxma lütün biridi, amma o Kərim bəy var ha, deyirlər o da elə əvvəl əldən 120 manat ianə verib... süftəsinə, verib...
 
-Hacıların gözləri kəlləsinə çıxdı, hər ikisi əllərini dizlərine çırpdı:
+Hacıların gözləri kəlləsinə çıxdı, hər ikisi əllərini dizlərinə çırpdı:
 
 – Pah atonnan, bu babi uşağı babi, pul qoymağa yer tapmırlar da...
 

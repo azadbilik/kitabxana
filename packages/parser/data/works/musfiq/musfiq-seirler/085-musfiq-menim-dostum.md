@@ -191,7 +191,7 @@ Deyərək, dostumun dişi ağarır,
 Çılqın bir qəhqəhə havanı yarır.
 Dostum ovçuluqda olduqca pərgar,
 Onun, Tirmə adlı bir ov iti var.
-Gözunə döndüyum, Tirmə, nə Tirmə,
+Gözunə döndüyüm, Tirmə, nə Tirmə,
 Kişmir tirməsini yada gətirmə.
 Dərsdən gələn kimi Tirməyə baxır.
 Gözləri süzülür, ürəyi axır.
@@ -281,7 +281,7 @@ Vəhşi bir gözəllik, vəhşi bir aləm,
 Göy yerə aşina, yer göyə məhrəm.
 Hər tərəf yaşıllıq, hər tərəf orman,
 Dağların başında seyrək bir duman
-Ardında süzülur günün baxışı –
+Ardında süzülür günün baxışı –
 Dərədə bir çayın məxmur axışı.
 Başqa səfası var hələ Lerikin.
 Çağlaya-çağlaya uca bir dikin

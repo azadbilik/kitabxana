@@ -92,7 +92,7 @@ Olay yeydir gözlənilməz olanda.
 Sanna deyir: – Yığaq çubuq, ot, alaq,
 Daşı daşa sürtüb ondan od alaq,
 Bu şaxtadan, bu sazaqdan qorunaq,
-Olay yeydır gözlənilməz olanda.
+Olay yeydir gözlənilməz olanda.
 Alpis gedir, ötür şaxta, qar, sazaq,
 Axır yenə neçə-neçə çay, bulaq,
 Daryaş döyüş görməmişdi bu sayaq,

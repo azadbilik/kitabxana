@@ -291,7 +291,7 @@ Gənc ermənilər hələ maşındaydılar, sıxlaşıb yük maşınının üstü
 
 -Arıq, qılınc götürmüsən, xeyir olsun, - Aped əlini qaldırmışdı, salama oxşamırdı amma, kənd camaatı belə də anladı.
 
-Ariq atın belindəydi, doğrudan da bilmirdi neynəsin:
+Arıq atın belindəydi, doğrudan da bilmirdi neynəsin:
 
 -Niyə sən götürürsən, mən götürməyim?!- Belə deyib atdan düşdü, qınıyla bir yerdə başının üstə qaldırdığı qılıncı salıb kəmərinə keçirti...
 

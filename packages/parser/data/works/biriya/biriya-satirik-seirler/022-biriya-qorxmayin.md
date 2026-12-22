@@ -34,7 +34,7 @@ Xan sizin, əyan sizin, soltan sizindir, qorxmayın!
 Qoçağım, əmniyyələr, dövran sizindir, qorxmayın!
 
 Əngüzü büryan pilovla daxmalarda yağlayın,
-Çay için, tiryək çəkin, rahət damaği çağlayın,
+Çay için, tiryək çəkin, rahət damağı çağlayın,
 Firsəti fovt etməyin, sonra düşün baş bağlayın,
 Qız sizin, arvad sizin, oğlan sizindir, qorxmayın!
 Qoçağım, əmniyyələr, dövran sizindir, qorxmayın!

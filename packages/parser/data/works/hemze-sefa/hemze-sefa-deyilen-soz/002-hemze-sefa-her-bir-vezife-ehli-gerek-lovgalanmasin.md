@@ -31,4 +31,4 @@ Qəlbilə zahiri bir ola gün tək aşikar,
 Hərcayi tülkü tək ikiüzlü dolanmasın.
 
 Gördükdə aşinaların hər cür cəfasını,
-Könlün bulandi, Həmzə, neçün də bulanmasın?
+Könlün bulandı, Həmzə, neçün də bulanmasın?

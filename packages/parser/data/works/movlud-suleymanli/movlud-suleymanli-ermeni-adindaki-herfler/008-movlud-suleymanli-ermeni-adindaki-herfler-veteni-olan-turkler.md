@@ -182,7 +182,7 @@ Yan- yörədə mal-qoyun otaran azərbaycanlılar gəlib onu ermənilərin əlin
 
 Hə, ruslar getdi, doğrudan da hiss olunmadan getdilər, deyildilər, malları, qoyunları qalaydı, əkmirdilər, səpmirdilər. oxu müəllim idi, Azərbaycan, erməni məktəblərində rus dili dərsi
 
-deyirdilər. Müəllimnən də nə qalar, söz... Söz də indi kimə lazımdı ? Maşın, televizor, radio ustasıydı lar, hə, çıxıb getdı lər, olmasın bunlar, kənddə-kəsəkdə bir radio işləsə bəsdi, televizora baxmayaq,
+deyirdilər. Müəllimnən də nə qalar, söz... Söz də indi kimə lazımdı ? Maşın, televizor, radio ustasıydı lar, hə, çıxıb getdi lər, olmasın bunlar, kənddə-kəsəkdə bir radio işləsə bəsdi, televizora baxmayaq,
 
 mümkündü...Qız Anna olmasın, erməni arvadları, qızları b ki, altdan-altdan min oyundan
 
@@ -226,7 +226,7 @@ Bəlkə də soruşublar.... Amma vətənin nə demək olduğunu bilənlər bilir
 
 qurulur, ya da vətən də ata- anası varmış kimi
 
-doğulur, b y y r, oğlu- uşağı tək daşına, qayasına, dağına, dərəsinə, suyuna, dənizinə ad verilir. Ona g rə də vətənin z dili olur, vətən də yalnız z dilində danışır, yad əllərdə min-min illər ke sə də başqa dili bilməz. Necə ki, İrandan tutmuş Turana, Sibirdən tutmuş Qafqazacan, t kən yaylaları ndan Balkan dağları nacan dilini he kəs dəyişdirə bilmədi. Hərə bir s z dedi, bizim balacahunlular da sizə qoşuldu, yenə bir şey eləyə bilmədilər. Suyun oxşarlığı var, Aped, torpağın oxşarlığı var, ona g rə də deyirlər, suyu, torpağı bir yerdən g t r lənlər başqasina
+doğulur, b y y r, oğlu- uşağı tək daşına, qayasına, dağına, dərəsinə, suyuna, dənizinə ad verilir. Ona g rə də vətənin z dili olur, vətən də yalnız z dilində danışır, yad əllərdə min-min illər ke sə də başqa dili bilməz. Necə ki, İrandan tutmuş Turana, Sibirdən tutmuş Qafqazacan, t kən yaylaları ndan Balkan dağları nacan dilini he kəs dəyişdirə bilmədi. Hərə bir s z dedi, bizim balacahunlular da sizə qoşuldu, yenə bir şey eləyə bilmədilər. Suyun oxşarlığı var, Aped, torpağın oxşarlığı var, ona g rə də deyirlər, suyu, torpağı bir yerdən g t r lənlər başqasına
 
 oxşaya bilməz. İravana Erebuni dediniz, Uluxanlı ya Masis dediniz, Calaloğlyna Stepanavan, Uzunobaya Malağan- Kalinino dediniz, noldu? G mr yə
 
@@ -279,7 +279,7 @@ xoşuna gəlsə ora mənimdi, deyə-deyə yaşayacaqsan... Sənin atalar məsəl
 
 Nə isə, sağol, Aped, sizin də bizim də
 
-məktəblərimiz on illik olduğuna görə başımıza gələn hadisələr də bu on illiklərə bağlıdı . İzaha ehtiyac yoxdu, məncə, yəni nəsl dəyişir...Gənc ermənilər yalançı tarixdən başqa heç nə gətirmir. Gəlır çıxır, başını qaldıran kimi
+məktəblərimiz on illik olduğuna görə başımıza gələn hadisələr də bu on illiklərə bağlıdı . İzaha ehtiyac yoxdu, məncə, yəni nəsl dəyişir...Gənc ermənilər yalançı tarixdən başqa heç nə gətirmir. Gəlir çıxır, başını qaldıran kimi
 
 tarixi axtarır, heç yanda görmür, ağlaya-ağlaya,-
 hanı ?- deyir,- bizim tarı ximiz hanı ?
@@ -296,7 +296,7 @@ Kür, Araz, Ararat,
 Gözəldi bu həyat,
 Qardaş olub hayastan, Azərbaycan...!
 
-1980-ci illər də pis gələnə oxşayır, Aped, “atlıqarışqa yenə qonmağa yer axtarır...” axırı xeyır olsun. Beləki görünür, bu on illiyin məhsulu
+1980-ci illər də pis gələnə oxşayır, Aped, “atlıqarışqa yenə qonmağa yer axtarır...” axırı xeyir olsun. Beləki görünür, bu on illiyin məhsulu
 
 dəyməmiş də düşə bilər, düzgün əkilməyən ağac tərs bitər...Yalançıçı ğır- bağırla, yerə daş yazıb
 

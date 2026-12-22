@@ -441,7 +441,7 @@ Anam axır vaxtlar mənə çox qəribə görünürdü. Odla-su arasında qalmı�
 
 Evə-eşiyə, əvvəlləri çox istədiyi mənə qarşı elə laqeyd olmuşdu ki, adam təəccüb eləyirdi. Bə'zən heç bir şeyin üstə hirslənər, nənəmə ağır sözlər deyər, məni söyər, vurar, tezcənə də peşman olub, o biri otağa keçər, hönkür-hönkür ağlayardı. Nənəm isə çaşıb qalar, onun bu anlaşılmaz hərəkətlərindən baş aça bilməz, məyus-məyus gəzib dolanar, «Allah dava salanın evini yıxsın!» – deyib qarğıyardı.
 
-...Biz müharibənin qurtardığı o unudulmaz günun axşamını belə keçirdik...
+...Biz müharibənin qurtardığı o unudulmaz günün axşamını belə keçirdik...
 
 * * *
 
@@ -455,7 +455,7 @@ Məlikgilin evi kəndin yuxarı başında, çayın lap qırağında idi. hündü
 
 Kəndin adamları Məlikə dəyməyə gedirdilər. Mən də onlara qoşuldum...
 
-Eyvana paltar-palaz salınmışdı. Yuxarıda adam əlindən yer olmadığına görə, bəziləri pilləkənin ustündə, bəziləri də yerdə dayanmışdı. Mən əsgərlikdən gələn hər adama yaxından baxmağı sevirəm. Onların papaqlarındakı qırmızı ulduzlardan, sinələrindəki orden və medallardan, aşırmalı, iri toqqalı qayışdan xoşum gəlir. Məhəccərdən yapışıb eyvana qalxdım, yavaş-yavaş lap yuxarı başa keçib özumə yer eləyə bildim.
+Eyvana paltar-palaz salınmışdı. Yuxarıda adam əlindən yer olmadığına görə, bəziləri pilləkənin ustündə, bəziləri də yerdə dayanmışdı. Mən əsgərlikdən gələn hər adama yaxından baxmağı sevirəm. Onların papaqlarındakı qırmızı ulduzlardan, sinələrindəki orden və medallardan, aşırmalı, iri toqqalı qayışdan xoşum gəlir. Məhəccərdən yapışıb eyvana qalxdım, yavaş-yavaş lap yuxarı başa keçib özümə yer eləyə bildim.
 
 Məlik nalça üstündə oturmuşdu. İki qıçı da yoxdu... Beynimə gələn ilk sual bu oldu: «Bəs o belə hündür eyvana necə çıxıb?» Özüm-özümə cavab verdim: «çıxardıblar!!»
 
@@ -573,7 +573,7 @@ Nənəm qaranlıqda mənə sarı dönüb sözümü kəsdi:
 
 – Əgər xəbər gəlsəydi, oğlun ölüb, bu məni bəlkə o qədər də yandırmazdı. Amma satılıb, düşmən tərəfə keçib, naxələf çıxıb... Buna dözmək çətindir. Ürək istər ki, bu dərdə tablasın. Üz istər ki, bundan sonra kirpik qaldırıb birinin gözünə dik baxsın...
 
-Yenə susdu, fikirləşdi. Yenə sözunə davam elədi:
+Yenə susdu, fikirləşdi. Yenə sözünə davam elədi:
 
 – Bu nə söz-söhbətdir, oğul, kaş qulaqlarım kar olaydı, bu xəbəri eşitməyəydim. Sən satılıbsan? Sən bizi düşmənə satıbsan? Sən bu namərdliyi eləmisən yəni? Axı sən mənim döşümdən süd əmmisən, bala? Ox, ay bala, bu nə müsibətdir bizim başımıza gətirdin? Bizim ocaqdan indiyəcən naxələf adam çıxmayıb... sən...
 
@@ -665,7 +665,7 @@ Onların baxışları altında mən balacalaşdım, yumağa döndüm. Az qaldım
 
 – Satqınlara ar olsun!! – Hamı (bəlkə də hamı yox) təkrar etdi: «Ar olsun!» Yox, deməyən oldu. Əli müəllim bu zaman üzünü yana çevirdi, dalğın halda pəncərədən bayıra baxmağa başladı. Bir də mənim yanımda oturan Nərgiz bu sözləri dilinə gətirmədi.
 
-Lakin dözmədim, dayana bilmədim. Mənə zillənmiş baxışlar altında əzilə-əzilə, qılçalarım bir-birinə dolaşa-dolaşa, dəhşətə gəlmiş halda sinfi tərk elədim. Kimsə güldü, kimsə içini çəkdi. Dalımca fit çalan da oldu. Ancaq heç nəyə fikir vermədim. Gözüm ayağımın altını görmürdu. Mənə elə gəlirdi ki, üstündə yeridiyim torpaq da deyir: «Ar olsun, ar olsun!»
+Lakin dözmədim, dayana bilmədim. Mənə zillənmiş baxışlar altında əzilə-əzilə, qılçalarım bir-birinə dolaşa-dolaşa, dəhşətə gəlmiş halda sinfi tərk elədim. Kimsə güldü, kimsə içini çəkdi. Dalımca fit çalan da oldu. Ancaq heç nəyə fikir vermədim. Gözüm ayağımın altını görmürdü. Mənə elə gəlirdi ki, üstündə yeridiyim torpaq da deyir: «Ar olsun, ar olsun!»
 
 Nənəmin o gecə, qapı ağzında dediyi sözləri sanki indi-indi dərk eləyirdim: «Yox, bala, dava hələ qurtarmayıb, bizim davamız hələ qurtarmayıb...»
 
@@ -917,7 +917,7 @@ Burda şəkillər də var... Dayan, bu şəkil kimindir? Hə, tanıdım. O çalp
 
 Bəs bu şəkil?.. Atamdır... Özü də tək deyil... Anamla birgə... Atam başını ona sarı əyib... Görəsən bu şəkli çəkdirəndə onlar nə düşünüblər? Bəlkə anam düşünürmüş: «Sən mənim arxamsan, İslam, dayağımsan». Bəlkə atam da... Eh, kim bilir?
 
-Fikir məni götürur... Göz qırpmadan şəklə – qayğısız, xoşbəxt günlərin yadigarı olan o şəklə baxıram, baxıram... Düşünürəm: «O – anam, həyatda onu da, bizi də atıb getdi. Atam ona söykənmişdi, ona ürək qızdırıb arxalanmışdı. Ancaq o... Nədənsə elə bu an mənə elə gəldi ki, anam şəkildə də atamdan ayrıldı, kimsə onun qolundan tutub apardı, atam tək qaldı. Qəribə idi; o gedəndən sonra atam yana əyilmiş başını düzəltmədi. Sanki o, etibar elədiyi, inandığı bir adamın çətin ayaqda belə dönük çıxmasından pərt oldu. Qulağıma uzaqdan–xəyal aləmindən atamın incik səsi gəldi:
+Fikir məni götürür... Göz qırpmadan şəklə – qayğısız, xoşbəxt günlərin yadigarı olan o şəklə baxıram, baxıram... Düşünürəm: «O – anam, həyatda onu da, bizi də atıb getdi. Atam ona söykənmişdi, ona ürək qızdırıb arxalanmışdı. Ancaq o... Nədənsə elə bu an mənə elə gəldi ki, anam şəkildə də atamdan ayrıldı, kimsə onun qolundan tutub apardı, atam tək qaldı. Qəribə idi; o gedəndən sonra atam yana əyilmiş başını düzəltmədi. Sanki o, etibar elədiyi, inandığı bir adamın çətin ayaqda belə dönük çıxmasından pərt oldu. Qulağıma uzaqdan–xəyal aləmindən atamın incik səsi gəldi:
 
 – Bax, oğul, görürsən? Dəyanətsizə arxa söykəyən adam axırda mənim kimi dayaqsız qalır, oğul!»
 
@@ -943,7 +943,7 @@ Qaranlıqdı. Yay qaranlığı... Biz, nənə-bala səkidə, palaz üstə oturub
 
 – Ayağının çıqqıltısından bilirəm, nənə!!!
 
-Əli müəllimi zülmət gecələrdə də lap uzaqdan tanıyırdım. Tək mən yox, bütün qüdrətlilər tanıyırdı. Kor adamlar da tanıyırdı... Ayağının çıqtıltısından... hər addım atanda taxta ayağından qəribə bir çıqqıltı eşidilirdi. Əskərlikdən gələn günü, həyətə düşdüyü zaman qapılarındakı it, adət eləmədiyi bu səsə bir-iki ağız hürmuşdü. Bu aramsız çıqqıltılar Əli müəllimə əzab verirdi. Məktəbdə, tənəffüs vaxtı müəllim yoldaşlarından birinə dediyi bu sözləri özum eşitmişdim:
+Əli müəllimi zülmət gecələrdə də lap uzaqdan tanıyırdım. Tək mən yox, bütün qüdrətlilər tanıyırdı. Kor adamlar da tanıyırdı... Ayağının çıqtıltısından... hər addım atanda taxta ayağından qəribə bir çıqqıltı eşidilirdi. Əskərlikdən gələn günü, həyətə düşdüyü zaman qapılarındakı it, adət eləmədiyi bu səsə bir-iki ağız hürmuşdü. Bu aramsız çıqqıltılar Əli müəllimə əzab verirdi. Məktəbdə, tənəffüs vaxtı müəllim yoldaşlarından birinə dediyi bu sözləri özüm eşitmişdim:
 
 – Bu zəhrimarın səsi ürəyimi dəlir, beynimə işləyir. Saat çıqqıltısına bənzəyən bu səslər gecələr yuxuda da qulağımda səslənir. hər bir çıqqıltısı şikəst olmağımı yadıma salır, o qan-qada bütün dəhşəti ilə gəlib durur gözümün qabağında... Əsəblərim korlanıb... Bu da bu yandan qurd kimi gəmirir... Əlacım olsaydı, qulaqlarıma pambıq tıxayardım. Təki bu çıqqıltıları eşitməyim...
 
@@ -1029,7 +1029,7 @@ O, qəzeti açdı:
 
 – Ye, Aydın, ye...
 
-Mən yeyirdim. O, gözucu mənə fikir verirdi və nəsə düşünürdu.
+Mən yeyirdim. O, gözucu mənə fikir verirdi və nəsə düşünürdü.
 
 M Ə N – O sənin haqqında düşünürdü, Aydın. Sən arıqlamışdın, sınıxmışdın. Sifətin uzanmış, almacıq sümüklərin iriləşmişdi. Bir ay, bir ay on gün bundan qabaq, hələ müharibə davam etdiyi zaman sən bundan gümrah idin. Səni ancaq vaxtlı-vaxtında, doyunca yeməmək sıxmamışdı. Səni əzablar da çox sıxmışdı, Aydın. Nərgiz ürəyi-yuxa qızdı. Səni o ağır gündə – məktəbdə görüş keçirilən gündə yola salandan sonra evə gəlmiş, əhvalatı anası Reyhana danışmış, həmişəkindən tez yatağına girmiş və doyunca ağlamışdı. O gecə dərsini də hazırlaya bilmədi, səhər Əli müəllimdən «iki» qiymət aldı. O gün Nərgizin nə üçün pis qiymət aldığını sən bilmədin, Aydın... Hardan da biləydin? Yəqin heç indi də bilmirsən. Elə deyilmi?
 
@@ -1057,7 +1057,7 @@ Dəhlizdən birinci otağa, oradan da ikinciyə addadım. O, dalımca gəlir «h
 
 Deyəsən qapının döyüldüyünü eşidəndə şəkli tələsik döşəyin arasına qoymuşdu.
 
-– Yadıma düşmuşdü, bala...
+– Yadıma düşmüşdü, bala...
 
 O, şəkli yenə həmin qaraya büküb sandığa qoydu. Sandığın kilidi yenə cingildəyib susdu. – Şəkli dustaq olmuş, balam... – deyə nənəm astaca pıçıldadı...
 
@@ -1745,7 +1745,7 @@ Nənəmi o biri otağa götürdülər. Reyhan xala, Nərgiz onun yanında oturub
 
 Məclisə ağır bir sükut çökmüşdü.
 
-Sükutü Əli müəllimin həyəcanlı, titrək səsi pozdu.
+Sükutu Əli müəllimin həyəcanlı, titrək səsi pozdu.
 
 O danışdı, o bizim bu neçə ayda çəkdiklərimizi elə danışdı ki, hələ oturanları demirəm, mənim də gözlərim yaşardı. Elə bil, o bizim ürəyimizdəymiş, hər şeyi görürmüş, duyurmuş. Elə bil o da bizimlə bu dərdi çəkirmiş, o – mənim sevimli Əli müəllimim.
 

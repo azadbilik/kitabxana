@@ -22,7 +22,7 @@ Tufan qoparır dudeyi-qəlyan, gözün aydın!
 
 Əmmaməni qoy başına, gey tirməvü şali,
 Çiynində əba, əldə əsayi-mütəali,
-Yax rəngi-həna, “çornı” elə saqqalı, yali,
+Yax rəngi-həna, “çornı” elə saqqalı, yalı,
 Sür atını, çatdı sənə meydan, gözün aydın!
 
 Bu ayda bütün yallanacaq köhnə köpəklər,

@@ -14,7 +14,7 @@ status: DRAFT
 Getdi Sayan Hindelyana,Təbətə,
 Tanrı özü verir sənə uğuru.
 Axşam üstü o bir kəndə yetişdi,
-Tanrı özü verır sənə uğuru.
+Tanrı özü verir sənə uğuru.
 
 Ev yiyəsi yemək verdi qonağa,
 Sonra onu çəkdi yüngül sınağa,
@@ -416,7 +416,7 @@ Durna görsən öz-özünə tək uçur,
 Buzbulaqdır, onun sevgi durnası.
 
 Harda suda üzən ağ quş görəndə
-Bil,Tan-tandır, Sayanərin sonasi,
+Bil,Tan-tandır, Sayanərin sonası,
 Harda bir tək ağac gördün yellənir
 Odur körpə Buzbulağın anası.
 

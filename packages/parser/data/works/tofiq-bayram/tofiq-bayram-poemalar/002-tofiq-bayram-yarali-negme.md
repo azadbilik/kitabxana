@@ -2116,7 +2116,7 @@ Vəzifəsi dilmanclıq,
 Dəftərxana – yoxsulun
 Yüz-yüz bağlı naməsi.
 Hər qovluğda qovrulan,
-Bir külfətin nalesi
+Bir külfətin naləsi
 Hər qovluqda göz yaşı,
 Külə dönmüş arzular.
 Hər qovluğun üstündə

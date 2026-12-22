@@ -47,7 +47,7 @@ Amma prinsipial məsələ odur ki, bu gün vəzifədə olub, bir söz demək, ge
 
 *– Yəni siyasi fəaliyyətləri kölgədə qalacaq?*
 
-– Əlbəttə ki. Hansı yazıçının siyasi fəaliyyəti yazıçılığından üstündur? Əgər üstündürsə, deməli, yazıçı deyil, siyasət adamıdır. Ədəbiyyatda iyirmi-otuz ildən sonra kim qalacaqsa, bunu yalnız zaman və istedad müəyyən edəcək. Bu gün elə adlar çəkə bilərəm, otuz il bundan əvvəl Azərbaycan ədəbiyyatının canlı klassikləri hesab edilirdi. Amma bu gün siz xatırlasaz da, sabah sizdən sonra gələn nəsil onları heç tanımayacaq.
+– Əlbəttə ki. Hansı yazıçının siyasi fəaliyyəti yazıçılığından üstündür? Əgər üstündürsə, deməli, yazıçı deyil, siyasət adamıdır. Ədəbiyyatda iyirmi-otuz ildən sonra kim qalacaqsa, bunu yalnız zaman və istedad müəyyən edəcək. Bu gün elə adlar çəkə bilərəm, otuz il bundan əvvəl Azərbaycan ədəbiyyatının canlı klassikləri hesab edilirdi. Amma bu gün siz xatırlasaz da, sabah sizdən sonra gələn nəsil onları heç tanımayacaq.
 
 *– Repressiya dövründən danışaq. Ədibin o dövrü xatırlatması əlbəttə ki, yazdığı, ortaya qoyduğu əsərlərlə müəyyənləşir. Siz «Ölüm hökmü»nü yazdınız. Amma həqiqətin yalnız bu cür təqdimi kifayət edirmi? Məsələn, Vaqif Səmədoğlu «atamı qınayıram ki, o dövrün həqiqətləri haqqında heç olmasa, oğul kimi mənim üçün bir şey yazıb qoymadı» deyirdi. Sizin atanızın arxivi necə, orada o dövrün deyilməyən həqiqətləri haqqında nə isə oldumu?*
 

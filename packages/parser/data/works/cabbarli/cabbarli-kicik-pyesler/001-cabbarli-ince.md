@@ -200,7 +200,7 @@ Du rna. O səninçün, ölüm olsa, çəkinməz. Hər nə isə Allah belə istə
 
 **Aydəmir**. Məni görmək istəmişdin, gəlmişəm.
 
-**İncə**. Bir sözüm var. Istəyirdim yalvararaq onu sənə söyləyim.
+**İncə**. Bir sözüm var. İstəyirdim yalvararaq onu sənə söyləyim.
 
 **Aydəmir**. Sən inan ki, sənin üçün hər bir şeyə hazıram. Ölümümü
 

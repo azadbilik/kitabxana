@@ -41,7 +41,7 @@ Həcər xanım kağızı yazıb qocaya verdi:
 
 – Əmican, əgər işdi koxa kavahınını verməsə, bizə xəbər göndər. Qoca kişinən, özün zəhmət çəkib bir də Ərzə qayaya kəlmə. Biz özümüz əncam çəkərik.
 
-Qoca dilində dua camaatın arasında yoxa çıxdı. Şalvarının dizləri süzülmüş, ayaqyalın, ovurdları-rı batıq, saqqallı bir kişi irəli yeridi. Onun açıq, çal sinəsi həyəcandan qabarırdı. Kişi tükü getmiş buxara papağını qoltuğuna vurub, qaçaqların qabağında-da diz çökmək istədi. Qaçaq Nəbi öpün qolundan yapışib qaldırdı:
+Qoca dilində dua camaatın arasında yoxa çıxdı. Şalvarının dizləri süzülmüş, ayaqyalın, ovurdları-rı batıq, saqqallı bir kişi irəli yeridi. Onun açıq, çal sinəsi həyəcandan qabarırdı. Kişi tükü getmiş buxara papağını qoltuğuna vurub, qaçaqların qabağında-da diz çökmək istədi. Qaçaq Nəbi öpün qolundan yapışıb qaldırdı:
 
 – Əmican, mənim belə şeydən xoşum gəlmir. Şikayətçi Şikayətin kimdəndir? Qocanın qurumuş dodaqları büzüldü. Qırış boğmuş balaca, bulanıq gözlərindən iki gilə yaş qopub Qaçaq Nəbinin əlini isitdi. Qoca uçuntulu barmaqları ilə tərli papağının içindən bir kağız çıxartdı:
 
@@ -79,7 +79,7 @@ Qoca dilində dua camaatın arasında yoxa çıxdı. Şalvarının dizləri süz
 
 – A kiş!.. Qanadı sınmışlar, heyvanın ətini neçə didir?!
 
-– heç qorxuları-zadı yoxdur, lap sırtıq koxalara dönüblər. Saf və sərin dağ mehi tər çiçəklərin, yaşıl otların-rın saçlarına incə-incə daraq çəkirdi. Bənövşənin, kəklikotunun, qantəpərin, dağ nənəsinin ətri duyulurdu. Lalələr ağzını qızıl piyalələr təki açmışdı. Arılar lalələrin qara tacında zümzümə edirdi. Ağ və qızil güllərin kəpənək qanadından seçilməyən zərif ləçəkləri mehdən titrəyirdi. Göz dinçəldən bu qəşəng mənzərədən Qaçaq Nəbi xabarsız idi. «Gör nə qədər şikayətə gələn var. Gərək bunların hamısına əncam çəkəm». Qaçaq Nəbinin əlaçı olsaydı, min yero bölünər, hər bir ərizənin ardınca özü gedərdi.
+– heç qorxuları-zadı yoxdur, lap sırtıq koxalara dönüblər. Saf və sərin dağ mehi tər çiçəklərin, yaşıl otların-rın saçlarına incə-incə daraq çəkirdi. Bənövşənin, kəklikotunun, qantəpərin, dağ nənəsinin ətri duyulurdu. Lalələr ağzını qızıl piyalələr təki açmışdı. Arılar lalələrin qara tacında zümzümə edirdi. Ağ və qızıl güllərin kəpənək qanadından seçilməyən zərif ləçəkləri mehdən titrəyirdi. Göz dinçəldən bu qəşəng mənzərədən Qaçaq Nəbi xabarsız idi. «Gör nə qədər şikayətə gələn var. Gərək bunların hamısına əncam çəkəm». Qaçaq Nəbinin əlaçı olsaydı, min yero bölünər, hər bir ərizənin ardınca özü gedərdi.
 
 – Ax... tacir köpək oblu!..
 
@@ -107,7 +107,7 @@ Tacir tayfası belədir: müştərilərini aldatmasa ölər. Al bu қağızı ve
 
 – Get Mehdidən silah al! Üst-başı yamaqlı, üzgün, yekəpapaq bir erməni Qaçaq Nəbiyə yaxınlaşıb gözünün qorasını sıxdı:
 
-– Başına pırlanım, ay kibrə, qarababalı hampa. Sərkis gecə-gündüz bizi aparıb biyarda eşşək kimi işlədir. Biz də axı adamıq. Nəbi kibrə, sən oğlunun canı, ona bir qulaqburması ver, bundan sonra pağır-puğaraya dolaşmasın... Bizim qonşu Arakel də hampa Sərkisdən şikayətə gələcəkdi. Yazıx xəstələndi deyə hələ bilmedi. Dedi ki, məndən Nəbi kibrəyə salam de. harda olsa, gəlib onu tapacağam. Dərdim böyükdür... Qaçaq Nəbi qocanın ərz-halına diqqətlə qulaq asandan sonra onunla erməni dilində danışmağa başladı. O, ermənicə elə təmiz danışırdı ki, qoca məəttəl qal-qalmışdı. Nəbi kürd, fars və türk dillərini də gözəl bilirdi. O, hər şikayətçini öz ana dilində dindirməyi, öz ana dilində dinləməyi xoşlayırdı. Təəssüf ki, erməni ilə Nəbinin söhbəti yarımçıq qaldı. Ərzə qayanın başında atılan güllələr qaçaqları silaha sarılmağa məcbur elədi. Səlim bəyin, Ala Mahmud bəyin, Məmməd bəyin yırtıcı dəstələri birləşib Ərzə qayaya qəflətən hücuma keçmişdilər. Şikayətə gələn camaat pərən-pərən oldu. Qaçaqlar bir anda atlanıb Ərzə qayaya gələn» cığırları, keçidləri, yolları kəsdilər. Şiddətli bir döyüş başlandı. Güllələrin səsi qayaları titrədirdi. Birdən Şahhüseynin bağırtısı eşidildi:
+– Başına pırlanım, ay kibrə, qarababalı hampa. Sərkis gecə-gündüz bizi aparıb biyarda eşşək kimi işlədir. Biz də axı adamıq. Nəbi kibrə, sən oğlunun canı, ona bir qulaqburması ver, bundan sonra pağır-puğaraya dolaşmasın... Bizim qonşu Arakel də hampa Sərkisdən şikayətə gələcəkdi. Yazıx xəstələndi deyə hələ bilmədi. Dedi ki, məndən Nəbi kibrəyə salam de. harda olsa, gəlib onu tapacağam. Dərdim böyükdür... Qaçaq Nəbi qocanın ərz-halına diqqətlə qulaq asandan sonra onunla erməni dilində danışmağa başladı. O, ermənicə elə təmiz danışırdı ki, qoca məəttəl qal-qalmışdı. Nəbi kürd, fars və türk dillərini də gözəl bilirdi. O, hər şikayətçini öz ana dilində dindirməyi, öz ana dilində dinləməyi xoşlayırdı. Təəssüf ki, erməni ilə Nəbinin söhbəti yarımçıq qaldı. Ərzə qayanın başında atılan güllələr qaçaqları silaha sarılmağa məcbur elədi. Səlim bəyin, Ala Mahmud bəyin, Məmməd bəyin yırtıcı dəstələri birləşib Ərzə qayaya qəflətən hücuma keçmişdilər. Şikayətə gələn camaat pərən-pərən oldu. Qaçaqlar bir anda atlanıb Ərzə qayaya gələn» cığırları, keçidləri, yolları kəsdilər. Şiddətli bir döyüş başlandı. Güllələrin səsi qayaları titrədirdi. Birdən Şahhüseynin bağırtısı eşidildi:
 
 – Nəbi, özünü tez yetir, Həcər xanımı vurdular! Qaçaq Nəbi laçın təki səs gələn tərəfə şığıdı. Həcər xanım sinəsindən yaralanmışdı. Nəbi Həcərin yarasını sarıyandan sonra istədi onu döyüş meydanından çıxarsın, lakin Həcər razı olmadı:
 

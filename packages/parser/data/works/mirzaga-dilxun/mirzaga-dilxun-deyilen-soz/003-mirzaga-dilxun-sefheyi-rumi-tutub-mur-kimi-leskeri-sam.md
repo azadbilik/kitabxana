@@ -15,7 +15,7 @@ status: DRAFT
 Səfheyi-Rumi tutub mur kimi ləşkəri-Şam,
 Küfrə gör kim, nə əcəb oldi giriftar islam.
 
-Dözmək olmazdi pəriçöhrələrin cövrinə, leyk,
+Dözmək olmazdı pəriçöhrələrin cövrinə, leyk,
 Saldılar hiyləvü tədbir ilə aşiqləri xam.
 
 Göstərir zülfüni xal içrə məni bənd eləsin,

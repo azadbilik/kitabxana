@@ -63,7 +63,7 @@ Qayaquşun qanadında.
 ***
 
 Təkbuynuzlu kəl naxırı,
-Güllu yalda, yaşıl döşdə.
+Güllü yalda, yaşıl döşdə.
 Gələzdənir bir-birinə
 Güllü yalda, yaşıl döşdə.
 

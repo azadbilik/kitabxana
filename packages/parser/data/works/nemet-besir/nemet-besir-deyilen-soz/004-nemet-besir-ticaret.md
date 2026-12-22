@@ -25,6 +25,6 @@ Bu gün rəsəl-əsasi hər binanın, bil, ticarətdir.
 Cavankən, ey bəradər, ömrünü sərf etmə bihudə,
 Yapış sən də ticarətdən, cavanlıq vəqti-fürsətdir.
 Ticarət olmayan yerlər xərababad olur yeksər,
-Buna islam dünyasi, həqiqət, bir dəlalətdir.
+Buna islam dünyası, həqiqət, bir dəlalətdir.
 Bəsira, kəsbə mail ol, ümumin nəfini gözlə,
 Sənə bu mötəbər söz çün Hüseynidən nəsihətdir.

@@ -197,7 +197,7 @@ Bu gecədən sonrakı hadisələr çox sürətlə cərəyan etdi. Bir gün Şahb
 
 – Nə gədə, nə qız, nə gecə? Şahbikə, sən mənə hər şeyi əməlli danış, min dəfə demişəm ki, yarımçıq məramnan aram yoxdu.
 
-Şahbikə Sona fəqərəsini ərinə danışanda, qızın çillə gecəsində necə gözəl oynadığını, onsuz da nökərlərdən Sonanı istəyənin çoxluğunu, indi bir neçəsinin az qala dəli-divana olduğunu ərinə anlatdı. Əlyaf bəy Sonanın kimliyinin hələ də burada məlum olmadığına sevindi, lakin bu rəqs məsələsi yayılsa, işin üstü açıla bilər. O öz dostu Mahmud ağalın təkidlərinə, ricalarına qarşı dura bilməmiş, çəngini evinə almişdı. Lakin hər halda bu işin üstünün açılmasını istəmir, evində çəngi saxladığını şəninə sığışdırmırdı. Ata və qardaşları ilə arası pozulardı. Ətraf qohum-əqrəba da onu danlardı. Ən yaxşısı budur ki, Sonanı ərə versin. Yaxşı, bəs Mahmud ağanın məsləhəti olmadan necə olsun? Bir də o nə deyəcək axı?.. Ömründə bir çəngi üçün açılmayan, gözəl bəxtdir. Qoy ev-eşik sahibi olsun, can sahibi Sonadı, çağırtdırıb özündən soruşaram.
+Şahbikə Sona fəqərəsini ərinə danışanda, qızın çillə gecəsində necə gözəl oynadığını, onsuz da nökərlərdən Sonanı istəyənin çoxluğunu, indi bir neçəsinin az qala dəli-divana olduğunu ərinə anlatdı. Əlyaf bəy Sonanın kimliyinin hələ də burada məlum olmadığına sevindi, lakin bu rəqs məsələsi yayılsa, işin üstü açıla bilər. O öz dostu Mahmud ağalın təkidlərinə, ricalarına qarşı dura bilməmiş, çəngini evinə almışdı. Lakin hər halda bu işin üstünün açılmasını istəmir, evində çəngi saxladığını şəninə sığışdırmırdı. Ata və qardaşları ilə arası pozulardı. Ətraf qohum-əqrəba da onu danlardı. Ən yaxşısı budur ki, Sonanı ərə versin. Yaxşı, bəs Mahmud ağanın məsləhəti olmadan necə olsun? Bir də o nə deyəcək axı?.. Ömründə bir çəngi üçün açılmayan, gözəl bəxtdir. Qoy ev-eşik sahibi olsun, can sahibi Sonadı, çağırtdırıb özündən soruşaram.
 
 Qismən açıq fıkirli bir adam olan Əlyar bəy, zor sevməyən bəy kimi tanınırdı:
 
@@ -269,7 +269,7 @@ Seyid Əzimin yorğun yabısı Ərəbçəltikçiyə indilərdə çatar. Məsəl�
 
 O yenə də xəyala daldı: "Birdən xuda nəkərdə, cənab Mahmud ağa və şair elə xəyal edərlər ki, mən də bəzi namərbut boylor kimi Sonanı özüm tora salmışam və indi də necə deyərlər sahibinə qaytarmaq istəmirəm. Əmanətə xəyanət eləmişəm. Yox, bunu belə qoymaq olmaz! Ağa məndən incik və Sona sarıdan nigaran getməməlidi".
 
-– Ağa, hərçənd ki, indi o, özgənin övrətidi, naməhrəmdi: mən bir növ onu çağırtdırram. Burda söhbət eləyin və əsil həqiqəti öz dilindən eşidin. Yoxsa sizdən sonra ürəyim həmişə səksəkədə qalar ki, siz onu görməmiş getdiz. Doğrudur, onun əri mənim nökərimdi, amma mən o ağalardan deyiləm ki, nökərin canına və halalına da özümü sahib eləyim. İstəmirəm ki, nökər də olsa, onun kişi şərəfı mənim tərəfindən qırılsın və o məndən incisin, şübhələnsin...
+– Ağa, hərçənd ki, indi o, özgənin övrətidi, naməhrəmdi: mən bir növ onu çağırtdırram. Burda söhbət eləyin və əsil həqiqəti öz dilindən eşidin. Yoxsa sizdən sonra ürəyim həmişə səksəkədə qalar ki, siz onu görməmiş getdiz. Doğrudur, onun əri mənim nökərimdi, amma mən o ağalardan deyiləm ki, nökərin canına və halalına da özümü sahib eləyim. İstəmirəm ki, nökər də olsa, onun kişi şərəfi mənim tərəfindən qırılsın və o məndən incisin, şübhələnsin...
 
 Seyid Əzim özündən xeyli bədgüman danışan Əlyar bəyi sakitləşdirmək üçün dilləndi:
 

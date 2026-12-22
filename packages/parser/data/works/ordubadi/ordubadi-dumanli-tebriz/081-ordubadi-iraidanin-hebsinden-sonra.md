@@ -199,7 +199,7 @@ O susdu. İndi onun çöhrəsi yeni kədərlər və yeni qəmlər ifadə edirdi.
 
 Məktubu mənə verərkən o ağlayırdı.
 
-«Gözəl Nina! Şübhəsiz ki, cənab general və onun xanımı, haqqımda sizə buyurmuşlar. Buna görə də mən sizin sükutunuza heç bir məna verə bilmirəm. Əlhəmdulla, sizin özünüz məni tanıyırsıniz, bilirsiniz ki, Təbrizin həqiqi sahibi yalnız Mahmud xandır. Hacı Səməd xanın sağ əli və əmisi oğlu olmaqla bərabər Marağa şəhərinin böyük mülkədarıyam.
+«Gözəl Nina! Şübhəsiz ki, cənab general və onun xanımı, haqqımda sizə buyurmuşlar. Buna görə də mən sizin sükutunuza heç bir məna verə bilmirəm. Əlhəmdulla, sizin özünüz məni tanıyırsınız, bilirsiniz ki, Təbrizin həqiqi sahibi yalnız Mahmud xandır. Hacı Səməd xanın sağ əli və əmisi oğlu olmaqla bərabər Marağa şəhərinin böyük mülkədarıyam.
 
 Mənə yəqin olmuşdur ki, o yoxsul və əlindən heç bir iş gəlməyən tacir sizi alsa da saxlaya bilməz. Hərgah siz ondan qorxursunuz, mən onu bir gecənin içərisində Təbrizdən yox etdirərəm.
 

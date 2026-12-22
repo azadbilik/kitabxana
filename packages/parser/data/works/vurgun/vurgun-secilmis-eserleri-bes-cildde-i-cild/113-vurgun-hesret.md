@@ -65,7 +65,7 @@ O məni sevəcək, məni duyanda!
 Salam, inandığım o əziz günə,
 Eşqin, gözəlliyin böyüklüyünə.
 Salam, hər boyadan, ləkədən uzaq,
-Varlıği, vicdanı günəş kimi ağ
+Varlığı, vicdanı günəş kimi ağ
 Sabahkı insanın ilk nəğməsinə...
 Səsini sən də qoş onun səsinə!
 Salam, böyüdüyüm o ana yurda,

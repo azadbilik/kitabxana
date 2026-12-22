@@ -84,7 +84,7 @@ Nahid uçuruma enmək istəyəndə ayağı yaş gilin üstündə sürüşdü, az
 
 – Doğrudan sən lap ağlını itirmisən, Nahid. Uçuruma düşmüşdün ki... Niyə inad göstərirsən? Biz ki, bir cinayət eləmirik. Kənd sovetindən bir kağız alarıq ki, körpü uçulub. Neyləyək, təbii hadisadir də... Mədən müdiri arayışı görüb səsini kəsər. Əgər inanmırsa, qoy özü gəlib baxsın. Səfinin dedikləri özünə gülünc gəldi. O qımışdı. Nahid uçurumun qırağı ilə köhnə cığırı axtardı.
 
-– Gəl geri qayıdaq. Kənd sovetindən kağız almaq mənim boynüma, onun fikrini çəkmə. Nahid hirslə dedi:
+– Gəl geri qayıdaq. Kənd sovetindən kağız almaq mənim boynuma, onun fikrini çəkmə. Nahid hirslə dedi:
 
 – Kağız aparmasaq da niyə yubanmağımızın səbəbini mədən müdirinə desək, inanar. Məni narahat eləyən o deyil.
 

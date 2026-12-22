@@ -22,7 +22,7 @@ Qarşımızdan bu səhaibparələr getməzmi, ah,
 Şərq elinin irməz olsun nəqsi fikri tamına.
 
 Şərq oyandi, doldi bir cəm’iyyəti-əqsayi-Şərq,
-Açdi istibdad zəncirində bağlı əlləri.
+Açdı istibdad zəncirində bağlı əlləri.
 Qərq imişsən dürlü-dürlü zülmətə, ey vay, Şərq,
 İntibahın nuru canlandırdı məzmun elləri.
 

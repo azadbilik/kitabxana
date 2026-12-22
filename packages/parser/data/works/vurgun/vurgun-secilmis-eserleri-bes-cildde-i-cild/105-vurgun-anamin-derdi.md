@@ -79,7 +79,7 @@ Tutduğu işlərə peşiman kimi.
 Vaxtsız ayrılığa dözmədi qəlbi –
 Ağardı saqqalı, saçı qar oldu,
 Dərdi yetim qalmış uşaqlar oldu,
-Dərdini, fikrıni dağıtmaq üçün
+Dərdini, fikrini dağıtmaq üçün
 Gedib qonşuları gəzərdi hər gün.
 Gəzdiyi - məhv olmuş səadət idi.
 Son təsəllisi də - ibadət idi.

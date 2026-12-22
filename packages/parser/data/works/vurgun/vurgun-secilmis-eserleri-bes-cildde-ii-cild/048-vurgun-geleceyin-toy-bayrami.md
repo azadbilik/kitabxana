@@ -119,7 +119,7 @@ Hər addımda könül dostu, hər baxımda can sirdaşı.
 Tarix gəlib qovuşacaq ən müqəddəs bir niyyətə,
 Biz indidən söz qoşuruq o ilahi şeriyyətə.
 Hər dövranın bir hökmü var, hər zamanın bir qələmi
-Xoyal deyil, röya deyil gələcəyin o alemi…
+Xoyal deyil, röya deyil gələcəyin o aləmi…
 O aləmin bayrağını biz görürük al qırmızı,
 Fərhad kimi külüng vuran insan oğlu, insan qızı
 O aləmin sevgisilə cəbhələrdə sinə gərir,

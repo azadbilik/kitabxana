@@ -25,15 +25,15 @@ O qədər mədrokə yoxdur, o qədər əqlü şüur,
 Güdürük məhz ota üqbadə bizə hur, qüsur,
 Yoxsa dünyada aşıb-daşsa bu nemət, bizə nə?
 
-Etməyirsən sözüme bavər əgər, çıx o yana,
+Etməyirsən sözümə bavər əgər, çıx o yana,
 Səfor et bir Irəvan səmtinə, get Naxçıvana,
 Gör nə təzim eləyirlər orada çin taxana,
-Deme var orda egər min cürə bidət, bizə nə?
+Demə var orda egər min cürə bidət, bizə nə?
 
 Hamımız çünki vanq bircə bezin bir qırağı,
 tlana lən olsa, İstər qarası, istər ağı,
 Ya götür Gəncəni, ya Bakını, ya Qarabağj,
-Vardı hər şəhridə, hər kəndde bu söhbət, bizə nə?
+Vardı hər şəhridə, hər kənddə bu söhbət, bizə nə?
 
 Leyk hər ölkede bir cür çıxırıq meydanə,
 Mailik bir çoxumuz köhnə çürük divanə,
@@ -43,7 +43,7 @@ Deyirik olsa da hor şokl hökumət, bizə nə?
 Naxçıvan əhli demo, üç tirədır, beş tiredir,
 De görüm, xədqi sədaqətli olan yer neredir?
 Naxçıvan tekce deyil, dexli bunun her yerədir,
-Çünki her işde deyirlər bu cəmaət, bizə nə?
+Çünki her işdə deyirlər bu cəmaət, bizə nə?
 
 Saxlayır mollalan, şeyxi danosbaz tərəfm,
 Yıxılır her biri bir səmtə görür orda nəfın,
@@ -53,7 +53,7 @@ Molla, xan çünki deyir batsa da millət, bizə nə?
 Güclünün dövrəsi keçdİ, ayıl, ey vəhşi əvam,
 Quyruğundan götür əl, bəsdir, az eyle ikram,
 İndi hər yerdə bərabərdi bütün xasile am,
-GÖzün aç, söyləmə bir de, a bİqeyret, bizə nə,
+GÖzün aç, söyləmə bir de, a biqeyrət, bizə nə,
 
 İndi lazımdı bütün köhneləri rədd edesən,
 Ciddi-cehd ilə tutub tazə üsulu gedəsən,

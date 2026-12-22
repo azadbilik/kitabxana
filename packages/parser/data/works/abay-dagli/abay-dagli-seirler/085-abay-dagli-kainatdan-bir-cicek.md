@@ -121,11 +121,11 @@ Fikirlə silahlanan qazandı təcrübələr,
 Təbiətə endirdi yavaş-yavaş zərbələr.
 Geniş fikir sahibi tam təbii qüvvətlə,
 Təbii qüvvələrə üstün gəldi cürətlə.
-Çiçek də fikirli ikən tədbiri yaxşı tökdü,
+Çiçək də fikirli ikən tədbiri yaxşı tökdü,
 Cazibə qüvvəsinin qolunu əydi, bükdü.
 Öz yaşıl rəngi ilə planetlərdən biri,
 Ona çox qəşəng gəldi. Görmüşdü bizim Yeri.
-Çiçek düşündü: — Yəqin, bu, həyat ocağıdır,
+Çiçək düşündü: — Yəqin, bu, həyat ocağıdır,
 Bu yaşıl mənzərələr yəqin həyat bağıdır.
 Rədd edim her bir başqa küclü-küclü çəkməyi,
 Mən öz iradəm ilə bacarım güc gəlməyi.

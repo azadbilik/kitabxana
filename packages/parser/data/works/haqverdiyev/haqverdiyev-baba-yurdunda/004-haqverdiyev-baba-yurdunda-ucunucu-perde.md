@@ -155,7 +155,7 @@ status: DRAFT
 
 **Həsən**. Cahangir ağanın məndən xəlvət söhbəti olmaz.
 
-**Şahmarbəy**. Cahangir ağanın səndən xəlvət söhbəti olmaz, amma mənimki var. (Namaz konyak gətirir, pristav üç rumka içir.) Di haydı! Ikiniz də çölə zəhmət çəkin. (Namaz sol qapıdan gedir, Həsən həyətə çıxır.) İmdi mən gəlməyimdən niyyət nə olduğunu deyərəm.
+**Şahmarbəy**. Cahangir ağanın səndən xəlvət söhbəti olmaz, amma mənimki var. (Namaz konyak gətirir, pristav üç rumka içir.) Di haydı! İkiniz də çölə zəhmət çəkin. (Namaz sol qapıdan gedir, Həsən həyətə çıxır.) İmdi mən gəlməyimdən niyyət nə olduğunu deyərəm.
 
 **Cahangirağa**. Bəli, buyur.
 
@@ -313,7 +313,7 @@ Ha m ı. Ura... Ura... ura!
 
 **Birincikəndli**. Yaxşı oldu, haqqında oldu. Yellə gələn sellə gedər.
 
-Tu b u (alovu görüb). Oy!.. Oy!.. Evinə od düşsun, a mənim evimi yandİran! Ay üstünüzə od tökülsün, evimi niyə yandırırsınız? A sizing ananız mələsin, evimi niyə yandırırsınız? (Həsənin boynuna bir yumruq vurur.) A başı daşlı, əməzək, bivec! Allah döysün səni! Evin yanır, ölü kimi niyə dayanıb baxırsan? Yüyür, bir təhər çək! Hər ikisi yüyürür.
+Tu b u (alovu görüb). Oy!.. Oy!.. Evinə od düşsün, a mənim evimi yandİran! Ay üstünüzə od tökülsün, evimi niyə yandırırsınız? A sizing ananız mələsin, evimi niyə yandırırsınız? (Həsənin boynuna bir yumruq vurur.) A başı daşlı, əməzək, bivec! Allah döysün səni! Evin yanır, ölü kimi niyə dayanıb baxırsan? Yüyür, bir təhər çək! Hər ikisi yüyürür.
 
 **Camaat** (dalınca). Ay qoymayın, getdilər ha! Alabaş, tut ha!..
 

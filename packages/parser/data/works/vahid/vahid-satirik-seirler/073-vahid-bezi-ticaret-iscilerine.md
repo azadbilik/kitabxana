@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8376&pno=218'
 status: DRAFT
 ---
 Hər kəs mağazinlərdə ki xidmətdədir, oğlum,
-Beş gün olarin canları rahətdədir, oğlum!
+Beş gün oların canları rahətdədir, oğlum!
 
 Alverdə adam var ki, onun öz başı vardır,
 Yığmış başına hər nə qohum-qardaşı vardır,

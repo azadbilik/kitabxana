@@ -172,7 +172,7 @@ Kapitanlar özlərini itirmişdi. Belə vəziyyətlə adaya yan almaq o qədər 
 
 «Ağ bayraq qaldırmaqdan başqa çarə yoxdur! — kim isə qışqırır. — Ağ bayraq!».
 
-Bir arvad projektor işığı düşən yerə çıxıb ağ mələfə açır. Kimin isə möhkəm elləri sülh carçısı olan ağ parçanı qadının elinden alır və dırmaşıb dor ağacına bənd edir. Külək elə bunu gözləyirmiş kimi ağ parça ilə «oynamağa» başlayır.
+Bir arvad projektor işığı düşən yerə çıxıb ağ mələfə açır. Kimin isə möhkəm elləri sülh carçısı olan ağ parçanı qadının elindən alır və dırmaşıb dor ağacına bənd edir. Külək elə bunu gözləyirmiş kimi ağ parça ilə «oynamağa» başlayır.
 
 Arxaya qayıtmaqdan başqa çarə qalmır.
 

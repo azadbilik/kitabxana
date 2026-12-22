@@ -15,14 +15,14 @@ status: DRAFT
 Bu baxışlar melalü hüzn saçar,
 Bu baxış dağidar edər ciyəri,
 Qəlbə min dürlü yesü matəm açar,
-Sənde gördükcə bu nigahlərİ.
+Səndə gördükcə bu nigahlərİ.
 
 Ah, ey nocavan, ki qəlbində
 Daima bəslədin həvayi-vətən.
 Vətən uğrunda, millet eşqində
 Laləgun oldu qanlarınla kefən.
 
-Əsəfa, vermədi əcəl möhlet,
+Əsəfa, vermədi əcəl möhlət,
 Görməyə şadikam millətini.
 Düşmənin vermədi sənə fıirsət,
 Etdi nabud fıkrü niyyətİni.

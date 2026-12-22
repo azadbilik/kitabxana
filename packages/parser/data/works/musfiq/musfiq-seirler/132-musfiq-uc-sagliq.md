@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/%C3%9C%C3%A7%20sa%C4%9Fl%C4%B1q'
 status: DRAFT
 ---
 Gecənin dodaqları gülümsəyirdi,
-Masabəyi sevinclə: – Için! – deyirdi. –
+Masabəyi sevinclə: – İçin! – deyirdi. –
 – İçin, bu altun şərab torpağımızda,
 Şirin zəhmətimizlə, can bağımızda
 Bəslənən tənəklərin şirəsidir ki,

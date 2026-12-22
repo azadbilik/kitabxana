@@ -124,7 +124,7 @@ Nökər səsini bəyin eşidəcəyindon qorxurmuş kimi az qala pıçıldadı:
 
 Doğrudan da ikinci mərtəbənin eyvanında stol açmışdılar. Sarı mis samovar da bir tərəfdə poqquldayırdı.
 
-Halay bəyin yanında oxuyan maşın var idi. Nəsə oxuyurdular. Mənim gözümə nə oxuyan maşın görünürdü, nə da mahnı eşidirdim. Ürəyimdə deyirdim ki, nə olaydi Allahın altında o süfrədəki yeməklər bizim evdə olaydı, samovar da böyründə. Uşaqları doyunca yedizdirib, üstündən də hərəsinə bir stəkan çay verəydim. Elə özüm də çaydan doyunca içərdim.
+Halay bəyin yanında oxuyan maşın var idi. Nəsə oxuyurdular. Mənim gözümə nə oxuyan maşın görünürdü, nə da mahnı eşidirdim. Ürəyimdə deyirdim ki, nə olaydı Allahın altında o süfrədəki yeməklər bizim evdə olaydı, samovar da böyründə. Uşaqları doyunca yedizdirib, üstündən də hərəsinə bir stəkan çay verəydim. Elə özüm də çaydan doyunca içərdim.
 
 Üzümə salıb içəri girmək istədim, amma nökər döşümdən geri itələdi. Deyəsən, Halay bəyin gözü bunu aldı. Elə eyvandan nökəri səslədi;
 
@@ -164,7 +164,7 @@ Key kimi idim. Çaşıb qalmışdım. Nə edəcəyimi bilmirdim. Birdən əyilib
 
 – A bala, kömək eləyin, yola salın.
 
-Mən ayaqlarım dolaşa-dolaşa darvazadan uzaqlaşanda hiss etdım ki, Halay bəy ikinci mərtəbənin eyvanında dayanıb arxamca baxır...
+Mən ayaqlarım dolaşa-dolaşa darvazadan uzaqlaşanda hiss etdim ki, Halay bəy ikinci mərtəbənin eyvanında dayanıb arxamca baxır...
 
 Evdə xurcunu açanda gördüm ki, bir gözündə təndir və xamralı çörəyi, o biri gözündə isə yağ, pendir, hətta qənd, çay da var. Arvad tez ortaya süfrə saldı, isti çörəklərdən kəsib uşaqlara verdi, uşaqlar çörəyin arasına pendir doldurub dürmək elədilər. Biz özümüzün də ac olduğumuzu yaddan çıxartdıq. Uşaqların acgözlüklə çörək yediyini, rənglərinin özünə gəldiyini görəndə ürəyimiz rahatlandı. Arvad başındakı şalın ucu ilə gözünün yaşını silib ayağa durdu, hətta çay da qoydu. O gün uşaqların da, özümüzün də qarnı doydu. Axşamüstü qara damımızın qapısında bir araba dayandı. Arabada üç çuval var idi. Arabadakılarnan köməkləşib çuvalları çardağın altına düşürdük. Gələnlərdən biri bayaq məni darvazadan içəri buraxmayan idi. O, gülümsündü və astadan dilləndi:
 

@@ -26,7 +26,7 @@ Elim, gülüm, halım yaman igidlər…
 Fələk büsatını qurdu quralı,
 Ömrüm keçdi fırtınalı, boralı,
 Yaralıyam, dostlar, içdən yaralı,
-Igidlər, igidlər, canım igidlər,
+İgidlər, igidlər, canım igidlər,
 Qurumuş damarda qanım igidlər.
 *II*
 Genə bürünmüş al qana üfüqlər,
@@ -80,7 +80,7 @@ Eşqinə, baxtına küsgün igidim.
 İgidlər… Atılın köhlən atlara,
 Sarılın çəlikdən göy qanadlara,
 Qoymayın yas çökə bizim yurdlara,
-Igidlər, igidlər, yaman igidlər,
+İgidlər, igidlər, yaman igidlər,
 Yenə dağlar başı duman igidlər.
 Aç, tarix söyləsin yenə bir dastan,
 Silinsin o əski qılınclar pasdan,

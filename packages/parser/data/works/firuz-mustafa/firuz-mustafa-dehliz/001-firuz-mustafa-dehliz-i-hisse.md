@@ -469,7 +469,7 @@ Mənim əzizim Ramil, yəqin ki, Pərvanə xanım da zurnaçılarımızdandır. 
 
 **Qız** — Dedim ki, sonra. Potom...
 
-**Murğuz** — Qulaq as mənə, eloğlu. Sənin kimi ləyaqət, qeyrət, fərasət, məhəbbət, fəzilət, kəramət, xasiyyət, dəyanət, şərafət, mədəniyyət, ülviyyət, fəaliyyət, hikmet və ülfət sahibi neçə ola bilər ki, dünyanın gedişatından, zamanın saatından, əsrin sür’ət atından bixəbər olsun?! İnanmıram!
+**Murğuz** — Qulaq as mənə, eloğlu. Sənin kimi ləyaqət, qeyrət, fərasət, məhəbbət, fəzilət, kəramət, xasiyyət, dəyanət, şərafət, mədəniyyət, ülviyyət, fəaliyyət, hikmət və ülfət sahibi neçə ola bilər ki, dünyanın gedişatından, zamanın saatından, əsrin sür’ət atından bixəbər olsun?! İnanmıram!
 
 Ramin: - Axı, nə olub Zurnaçılara?
 

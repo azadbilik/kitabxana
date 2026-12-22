@@ -210,7 +210,7 @@ Gülür dumanlarda Talıstan dağı.
 Kəndi dolaşıram yedəyimdə at,
 İçimdə bir qüvvə əmr edir: yarat!
 Bu böyük günlərin adını sən yaz!
-Otür könüllərdə min sədəfli saz;
+Otur könüllərdə min sədəfli saz;
 Bu ellər, bu günlər səni səsləyir,
 O ilk sevgisini sənə bəsləyir;
 O deyir — mənim də şairim vardır,
@@ -218,7 +218,7 @@ O deyir — mənim də şairim vardır,
 Cavab ver bu səsə! Doğmadır bu səs!
 Çörək itirənə ar olsun əvəz!..
 Kəndi dolaşıram yedəyimdə at,
-Içimdə bir qüvvə əmr edir: yarat!
+İçimdə bir qüvvə əmr edir: yarat!
 Qarşıma müxtəlif insanlar çıxır,
 Kefimi soruşur, əlimi sıxır.
 Hər gələn qapıma qonaq düş, — deyir,

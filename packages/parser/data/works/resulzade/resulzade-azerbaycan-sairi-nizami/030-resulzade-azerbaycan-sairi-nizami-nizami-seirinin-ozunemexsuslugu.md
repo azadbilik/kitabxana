@@ -86,7 +86,7 @@ Rəhəm bəste be zadən sobhgəh-ra.
 Nizami yalnız şairanə təsvirlərində deyil, fəlsəfi hökmlərində də eyni istiarə və məcaz sənətindən faydalanır. Hər hansı cəmiyyətdə yüksək məqam tutanların məsuliyyət dərəcələrini anlatmaq üçün, Nizami əsən şiddətli küləkdən otların asudə olduğu halda, sərvlərin əziyyət çəkdiklərini göstərir:
 
 Ze badi k-u kolah əz sər konəd dur
-Giyah asude başəd, sərv rəncur.
+Giyah asudə başəd, sərv rəncur.
 
 Əşyaların canlı təsəvvür edilməsi Nizaminin təşbehlərini daha da təsirli edir. Məsələn, gül, Nizami şerində sadəcə olaraq açmır, “köynəyini yırtır”; bülbül yalnız ötmür, “eşqini bəyan edir”; yasəmən bir çiçək ikən “türk” olur və səhrada “çadır qurur”. “Lalə bir hindudur – atəşə tapınır”. Aşağıdakı beytdə isə, çiçəklərin kefcil (əyyaş) adamlar kimi eyş-işrətlə məşğul olduğunu görürük:
 

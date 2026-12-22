@@ -601,7 +601,7 @@ Bəhruz İmamverdi türbəsindən qərb tərəfə, ordan Şahab məhəlləsinə,
 
 – Nazlı! – deyə elə təəccüb içində səsləndi ki, qız əli ilə çadranın bir kənarını açıb gülümsündü.
 
-– Inanmırsan?!
+– İnanmırsan?!
 
 – Yox!
 

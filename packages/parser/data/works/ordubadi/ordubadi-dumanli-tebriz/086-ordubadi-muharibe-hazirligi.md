@@ -63,7 +63,7 @@ Nəhayət, Seyidbəy Xoydan Makuya gedərkən, Makunun işini bitirmək üçün 
 
 Xoy konsulu bu fitnəni yaratdıqdan sonra xariciyyə nəzarətinə və surətini Tiflisdə Vorontsov-Daşkova, Təbriz, Maku, Urmi konsullarına göndərdiyi 121 nömrəli teleqramında belə məlumat verir:
 
-«Maku konsulu Alferovun arzusuna görə mən Seyidbəyə təklif etdim ki, Makuya məktub aparsın. Seyidbəy Morux kəndinin yanından keçirkən, yeddi adam üstünə düşüb onu öldürmüşdür. Öldürənlərin başçıları Bəhram ağa, Mirabdulla və məşhur Əlibəy adlı Maku kürdüdür ki, bunlar hamısı da Maku sərdarının yaxın adamları sayılir. Hamı bilir ki, Seyidbəy Maku konsulunun arzusuna görə Makuya gedirdi.
+«Maku konsulu Alferovun arzusuna görə mən Seyidbəyə təklif etdim ki, Makuya məktub aparsın. Seyidbəy Morux kəndinin yanından keçirkən, yeddi adam üstünə düşüb onu öldürmüşdür. Öldürənlərin başçıları Bəhram ağa, Mirabdulla və məşhur Əlibəy adlı Maku kürdüdür ki, bunlar hamısı da Maku sərdarının yaxın adamları sayılır. Hamı bilir ki, Seyidbəy Maku konsulunun arzusuna görə Makuya gedirdi.
 
 Maku sərdarı rus himayəsində olanlarla daima bu cür fəna rəftar etməkdədirə.
 

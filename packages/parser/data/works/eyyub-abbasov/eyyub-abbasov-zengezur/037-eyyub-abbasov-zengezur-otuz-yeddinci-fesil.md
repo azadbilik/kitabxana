@@ -147,11 +147,11 @@ Hacı Atakişi əyilib Əli Sadiqinin qulağına dedi:
 
 Əli Sadiqi Hacının dediklərini yarı azərbaycanca, yarı türkcə zabitə qandırdı.
 
-– Kimden alacaqsınız, – deyə zabit cavab verdi: – Türk kardeşlerinizden, bizim alman dostlarımızdan. Ben Kars döyüşündə öldürülmüş bir gavurun belindən açdığım bir tapançayı şu möhterem Hacının oğluna veriyorum… Varsın şu genc bir türk askeri gibi ermenileri kırmakdan usanmasın! – Ömər Şükrü pencəyinin cibindən bir tapança çıxarıb Fərmana verdi.
+– Kimdən alacaqsınız, – deyə zabit cavab verdi: – Türk kardeşlerinizden, bizim alman dostlarımızdan. Ben Kars döyüşündə öldürülmüş bir gavurun belindən açdığım bir tapançayı şu möhterem Hacının oğluna veriyorum… Varsın şu genc bir türk askeri gibi ermenileri kırmakdan usanmasın! – Ömər Şükrü pencəyinin cibindən bir tapança çıxarıb Fərmana verdi.
 
 Fərman gülə-gülə zabitə baş əydi. Hacı Atakişi sevinə-sevinə dedi:
 
-– Sağ ol, əfəndi! Sənə canım, malım qurban, əfəndi! – deyə onun əlindən öpmək istərkən, zabit əlini kənara çəkib: – xayır, xayır, Hacı! – dedi. – Bana ehtiramınızı anlıyorum. Fakat, şöyle bir şey yapmağı müsaade edemem. Şöyle bir hareket türk zabitine yakışmaz.
+– Sağ ol, əfəndi! Sənə canım, malım qurban, əfəndi! – deyə onun əlindən öpmək istərkən, zabit əlini kənara çəkib: – xayır, xayır, Hacı! – dedi. – Bana ehtiramınızı anlıyorum. Fakat, şöylə bir şey yapmağı müsaade edemem. Şöylə bir hareket türk zabitine yakışmaz.
 
 – Yox, öpəcəyəm! – deyə Hacı Atakişi Ömər Şükrünün əlindən öpdü. – Sən ki, mənim oğluma tapança verib, başımı qəlbi elədin, lap ayağından da öpəcəyəm. Bu ayaqların Türkiyədən gəlib. – Hacı zabitin ayaqlarını qucaqlamaq istədi, Ömər Şükrü onun qolundan tutub qaldırdı.
 
@@ -269,7 +269,7 @@ Qiyasla Nifti sanki bir ağızdan çığırdılar:
 
 Ömər Şükrü məsələnin ciddi şəkil aldığını görərək, camaatı sakit eləmək istədi:
 
-– Susunuz, köylüler, susunuz! – deyə əlini yuxarı qaldırdı. – Siz, bilmem nasıl insanlarsınız?! Benim önümde, bir türk zabitinin önünde asilikmi ediyorsunuz?! Kötülük yapıyorsunuz?!
+– Susunuz, köylüler, susunuz! – deyə əlini yuxarı qaldırdı. – Siz, bilməm nasıl insanlarsınız?! Benim önümdə, bir türk zabitinin önündə asilikmi ediyorsunuz?! Kötülük yapıyorsunuz?!
 
 – Bəli əfəndim, bəli, bu kötük kimi adamlar asilik eləyirlər! – Molla Heydər aranı daha da qızışdırmağa başladı. – Asilər həm osmanlı hökumətinin, həm də Allahın düşmənləridir. Camaat siz…
 
@@ -353,7 +353,7 @@ Bəzisi fikirli, bəzisi deyinə-deyinə gedən kəndlilərin arxasınca üç-d�
 
 Kənd gündüzkü hadisədən bir-birinə dəymişdi. Türk zabitinin gülləsindən ölümcül yaralanmış İsmayılın evində ağlaşma, şivən qopmuşdu. Lakin Hacı Atakişinin evində Ömər Şükrü üçün qonaqlıq düzəlmişdi.
 
-Ömər Şükrü erkək ətinin kababından az qala partlayıncaya qədər yedikdən sonra, söhbətə başladı. Xeyli danışandan sonra, nəhayət, dedi ki: «Türklerin tezlikle geleceyini her yere yayın». O, Comərdin, Şahmərdanın, Niftinin, Qiyasın və Rüstəmin silah gücünə yanına gətirilməsi üçün sərəncam verdi.
+Ömər Şükrü erkək ətinin kababından az qala partlayıncaya qədər yedikdən sonra, söhbətə başladı. Xeyli danışandan sonra, nəhayət, dedi ki: «Türklerin tezliklə geleceyini her yere yayın». O, Comərdin, Şahmərdanın, Niftinin, Qiyasın və Rüstəmin silah gücünə yanına gətirilməsi üçün sərəncam verdi.
 
 İki türk əsgəri və Abbasəlilə Əhməd zabitin əmrini yerinə yetirməyə getdilər.
 

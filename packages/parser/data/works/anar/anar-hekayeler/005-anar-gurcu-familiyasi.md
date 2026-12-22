@@ -336,7 +336,7 @@ Biçarə şəhər,
 
 — Bilirsən, — dedi, — İçəri şəhərdə biz elə bil böyük kommunal mənzildə yaşayan kimiydik. Hamı bir-biri haqqında ner şeyi bilirdi. Birinin radiosu çalırdısa, bütün məhəllə üçün çalırdı. Birinin dərdi, yası olanda ağlaşma səsi hamının evinin içində idi. Xörəklərin iyi də həmçinin. Bir uşaq qızılca oldumu, bütün uşaqlara deyəcəkdi.
 
-Əsmərin sözleri mənimçün ne qeder yaxın idi. Axı mənim aləmimdə də İçəri şəhərin təkrarsızlığı məhz bunda idi.
+Əsmərin sözləri mənimçün ne qeder yaxın idi. Axı mənim aləmimdə də İçəri şəhərin təkrarsızlığı məhz bunda idi.
 
 Biz İçəri şəhərə qala deyirik. Bir me'mar kimi, mənim fikrimcə, Qala — müasir şəhərlərdir, nərə öz qınına çəkilən kimi mənzilinə, öz hücrəsinə çəkilir, pilləkənlər, pilləkən meydançaları da yalnız körpüdür. Bu körpüdə qonşular yalnız təsadüfən görüşə bilərlər. Bele görüşlər heç vaxt tanışlığa, dostluğa, yaxınlığa səbəb ola bilmez. Körpülər, ya da vaqonlar arasındakı buferlər. Buferlərdə tanış olub dostlaşmaq olarmı? Nərə öz evinə — öz kupesinə çəkilir. Bu kupeli vaqonlar — müasir evlər müqabilində — İçəri şəhər ümumi vaqondur. Sevinci, kədəri, narahatlığı, yuxusu müştərək ümumi vaqon. Davaları, qeybətləri, iyləri — müştərək, toyları, yasları, qayrıları müştərək. Müasir şəhərin rahatlığı qarşısında İçəri şəhərin nəyi var? Natəmizliyi, çirki, narahatlığı, yamaqları... Qoca sifətinin qırışları kimi əyri-üyrü küçələri. Yanpərtü dayanmış şikəst, əlil evləri. Bəli... Amma bir də insaniliyi, ünsiyyət sevinci, ümumi taleyin əvəzsizliyi ki, onun yerini heç nə verməz. Bir də bizim uşaqlığımız. Hər daşda izi qalan uşaqlığımız. — Budur, İçəri şəhər.
 

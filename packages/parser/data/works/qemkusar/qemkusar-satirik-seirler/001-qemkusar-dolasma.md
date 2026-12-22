@@ -35,6 +35,6 @@ Makulu Qarov xanə, Nəmov xanə, doiaşma.
 On dörd parə kənd əhli bu meşrute zəmanı,
 Gər ac-susuz diişsə biyabanə, dolaşma.
 Şeyxin təri, ya çirki şəfa oldusa xalqa,
-Gülme belə ecazə, bu dermanə dolaşma.
+Gülmə belə ecazə, bu dermanə dolaşma.
 Bir dəfə Cüvəllağı uzun etsa müşorrəf,
 Eyb etmə ona, yazdığı hedyanə dolaşma.

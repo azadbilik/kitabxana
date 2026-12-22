@@ -75,7 +75,7 @@ Zərrintac xanım kəskin bir tərzdə:
 
 – Əlbəttə, əlbəttə. Mən bunu ona görə soruşdum ki, bu xəbəri eşidəndə, düzü, bərk nigaran qaldım. Hər necə olsa, biz ağayi Nəcməddin mərhumla yoldaş olmuşuq, duz-çörək kəsmişik. Özümə borc bildim ki, bir sizə baş çəkim, görüm nə var, nə yox, bəlkə bir şeyə ehtiyacın-zadın var.
 
-– Sağ olun, ağa. Mənim heç bir şeyə ehtiyacım yoxdür. Özünüz bilirsiniz ki...
+– Sağ olun, ağa. Mənim heç bir şeyə ehtiyacım yoxdur. Özünüz bilirsiniz ki...
 
 – Bəli, bəli, — tez onun sözünə qüvvət verdi ağayi Siracəddin, — orası elədi, qızım. Amma yenə borc bildim.
 

@@ -179,7 +179,7 @@ Rüstəmbəy Çingizlə böyük otağa girər-girməz Voronovun iri heykəli qap
 
 – Vaxt çoxdur. Bütün günü burada deyilikmi? Bizim əsil işimiz idarədə deyil. Bizim müfrizənin dörd bölüyü var. Bunlar sipər boyu yayılaraq işləyir. Hərəsində iki-üç yüz fəhlə, əlli-altmış araba var. Bu gün səhər müavinim bölükləri yoxlamağa getmiş. O qayıtdıqdan biriki gün sonra mən gedəcəyəm. İşim bu!
 
-– Idarədə işiniz olmurmu?
+– İdarədə işiniz olmurmu?
 
 – Nə iş olacaq ki? Gündə bir neçə kağıza qol çəkirəm, bir neçə əmr yazıram. Düşəndə birbaş mühəndisin ya zemsoyuz müvəkkilinin yanına gedirəm. Vəssəlam.
 
@@ -753,7 +753,7 @@ Zina işvəkar bir əda ilə Rüstəmbəyi süzüb:
 
 Rüstəmbəy məmnuniyyətlə baş əydi. Qədəhləri bir-birinə vurdular, sonra diskinər kimi içib üzlərini qırışdırdılar.
 
-Yağla çörək ağızları acı təmdən qurtardı. Iştaha dillərə qələbə çaldı: kimsə danışmaq həvəsində deyildi.
+Yağla çörək ağızları acı təmdən qurtardı. İştaha dillərə qələbə çaldı: kimsə danışmaq həvəsində deyildi.
 
 Nəhayət, sükutu Rüstəmbəy pozdu; ayağa qalxıb:
 
@@ -963,7 +963,7 @@ Qar lopa-lopa yağırdı. Gecəki kefdən sonra hər kəsdə bir süstlük vard�
 
 Daş döşəli yolla gedib, balaca bir otağa girdilər. Burada bunları 44-45 yaşlı rəhban libaslı bir qadın qarşıladı. Bu, buranın müdiri imiş. Ziyarətçiləri polyaklara məxsus dadlı nəzakətlə qarşılayıb, monastıra təşyi etdi. Gözəl koridorlardan keçib, mərmər məlaikə heykəlli pilləkənlə yuxarı çıxdılar, balkondan kilsəyə tamaşa etdilər. Hər yer boş idi. Vaxtilə kübar ailələrinə mənsub qızlar burada tərbiyə və təhsil görərmişlər. Müharibə üzündən hər kəs Avstriyanın içərilərinə çəkilmişdi. Müdir qadınla bir neçə xadimədən başqa buralarda kimsə qalmamış. Bunlar monastırın bəkçiliyini bir müqəddəs vəzifə bilərək, müharibədən doğan bütün zülm və vəhşətə qarşı illərdən bəri fədakarlıq göstərə bilmişdilər. Ötüb gecən rus soldatları tərəfindən bu qadın dəfələrlə təhqir olunmuş, soyulmuş və əzablar görmüşdü. Monastırın gümüş qabları, tarla və bostanların toxumluqları belə çalınmışdı.
 
-Təbiidir ki, qadın rusların qələbəsinə açıqdan-açığa zidd idi. Imkan olsaydı, kimsəni monastır qapısından içəri buraxmazdı. Nə etməli ki, müharibə zorbalıqları qadının milli və dini heysiyyətini qırmış, onu boyun əyməyə məcbur etmişdi...
+Təbiidir ki, qadın rusların qələbəsinə açıqdan-açığa zidd idi. İmkan olsaydı, kimsəni monastır qapısından içəri buraxmazdı. Nə etməli ki, müharibə zorbalıqları qadının milli və dini heysiyyətini qırmış, onu boyun əyməyə məcbur etmişdi...
 
 Ziyarətçilər geniş otaqlarda yerləşən kitabxanaya gəldilər. Minlərcə cildlər məftil şəbəkəli çərçivələr arxasında dolablara düzülmüşdü. Qar basmış bağa enib, sönük xiyabanları, xaraba bostanları, çiçəkliyi, oranjereyaları, tövləni... bir neçə dəfə gəzdilər, vaxtilə parlaq bir mədəniyyət məhsulunun xarabazara döndüyünün şahidi oldular. Nədənsə monastırın bu qədər ələmli mənzərəsi hər kəsdən artıq Rüstəmbəyə təsir etdi. Polyakların fəlakətini məhkum millət nümayəndəsi sifətilə daha yaxından, daha səmimi olaraq duya bildi. Çoxdan bəri uyumuş milli-hissi qələyana gəldi. Halını kimsəyə bildirmədən monastırı tez tərk etməyə çalışdı. Dərin bir sükut içində qazalağına əyləşdi və qəm möhrü ilə qapanmış dodaqları şəhərə çatıncaya qədər bir dəfə də olsun qımıldanmadı.
 

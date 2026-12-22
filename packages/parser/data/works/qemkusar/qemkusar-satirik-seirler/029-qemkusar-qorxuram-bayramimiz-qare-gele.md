@@ -37,7 +37,7 @@ Türklüyə onda gərək xətt çəkilə.
 
 Işığı səltənətin söndü, veti
 Şükür edırdik genə var Memmədəli,
-Bu da fövt olsa dübare, deməli,
+Bu da fövt olsa dübarə, deməli,
 Qalanq mat-məəttəl habelə.
 
 - "Molla Nəsrəddin" 14 mart 1914. N 9

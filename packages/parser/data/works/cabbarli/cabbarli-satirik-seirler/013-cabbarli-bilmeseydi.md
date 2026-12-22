@@ -35,7 +35,7 @@ Vallah ki, pul qurtarsa, lap börkümü satardım,
 Amma məni xəlayiq biar bilməsəydi.
 
 Bilməm nə var bu xalqa daim edir məzəmmət,
-Illah ki, bu qəzetçi bilmir həyavü hörmət,
+İllah ki, bu qəzetçi bilmir həyavü hörmət,
 Lap cini aldadardım, düşsə əlimə xəlvət.
 Təzəpirin yanında cindar bilməsəydi.
 Daim oruc yeyərdim bir gizli restoranda,

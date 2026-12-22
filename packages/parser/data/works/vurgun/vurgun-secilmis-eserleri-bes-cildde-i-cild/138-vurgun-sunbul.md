@@ -71,7 +71,7 @@ Göylər yetişməyir onun dadına.
 Bu acı günlərin şahidiyəm mən,
 Gözümlə görmüşəm körpəliyimdən.
 Eşit sözlərimi cansız təbiət!
-Vicdansız, duyğusuz, qansiz təbiət!
+Vicdansız, duyğusuz, qansız təbiət!
 Yenə quduz kimi çıxma yolundan,
 Vulkanlar çəkinir insan oğlundan.
 Onun sənəti var, onun gücü var,

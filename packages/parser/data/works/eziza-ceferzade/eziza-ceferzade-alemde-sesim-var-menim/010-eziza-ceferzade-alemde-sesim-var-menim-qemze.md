@@ -99,7 +99,7 @@ Tubnisə bir az da qızarıb əlini uzatdı və Qəmzənin gülə-gülə "Allah 
 
 Çındə xaqan olmuşam,
 
-Əlım yardan üzülüb
+Əlim yardan üzülüb
 
 Yernən yeksan olmuşam.
 

@@ -17,11 +17,11 @@ Balqabaq tək yarıdan bölmüşdü xəncər başını.
 Vəqf edibdir həzrətin uğrunda hər bir zadını,
 Qaldırıbdır göylərə doqquz gecə fəryadını.
 Ruzi-aşura gələn tək yad edib əcdadını,
-Əzrəq ilə yardi bir gündə bərabər başını.
+Əzrəq ilə yardı bir gündə bərabər başını.
 Balqabaq tək yarıdan bölmüşdü xəncər başını.
 
-Aşikara almadi, əfsus, xəncər dəstinə,
-Baxmadi damdan Marusya heyf zərbi-dəstinə.
+Aşikara almadı, əfsus, xəncər dəstinə,
+Baxmadı damdan Marusya heyf zərbi-dəstinə.
 Töylədə yardı başın, durdi özü öz qəsdinə,
 Səpdi bir çəngə peyin, etdi müəttər başını.
 Balqabaq tək yarıdan bölmüşdü xəncər başını.

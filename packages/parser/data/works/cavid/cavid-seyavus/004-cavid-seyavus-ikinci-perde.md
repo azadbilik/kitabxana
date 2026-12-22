@@ -983,7 +983,7 @@ K e y k a v u s
 (sinirli adımlarla gəzinərək)
 Səyavüş də söz yoq, uymuşdur sana,
 Hər ikiniz asi! Azğın bir asi!
-Layiq sizə ancaq ölüm cəzasi!..
+Layiq sizə ancaq ölüm cəzası!..
 (Salonu tərk edər.)
 
 R ü s t ə m

@@ -82,7 +82,7 @@ Sözlə şəkillənmiş bir ürək parçamız var:
 Dağlara gün düşübdü:
 Açıl, bənövşəm, açıl!
 
-Misra yükünə bax: ürəklər qışın sıxıntısından siyrilib qalxmağa, üzüntülərdən üzülməyə can atır. Fikrin ifadəsi nə qədər şahanə! Nə qədər könül açan! Bu beyt mənə bir zamanlar “Açıl, bənövşəm, açıl” şerimi yazdırıb. Sözə qanad verən ilhamdan gözütox ulu babamızın elə bu yerdəcə yadına düşüb ki, bizim millət sevinib qurtarmamış həmişə üstümüzü kədər alır; toyumuzdan bəy olmamiş vayımız başlayır. Ona görə də yuxarıdakı misraların arxasınca bu gerçəkliyi də dilə gətiriblər.
+Misra yükünə bax: ürəklər qışın sıxıntısından siyrilib qalxmağa, üzüntülərdən üzülməyə can atır. Fikrin ifadəsi nə qədər şahanə! Nə qədər könül açan! Bu beyt mənə bir zamanlar “Açıl, bənövşəm, açıl” şerimi yazdırıb. Sözə qanad verən ilhamdan gözütox ulu babamızın elə bu yerdəcə yadına düşüb ki, bizim millət sevinib qurtarmamış həmişə üstümüzü kədər alır; toyumuzdan bəy olmamış vayımız başlayır. Ona görə də yuxarıdakı misraların arxasınca bu gerçəkliyi də dilə gətiriblər.
 
 Dağlara qar düşübdü:
 Yumul, bənövşəm, yumul!...

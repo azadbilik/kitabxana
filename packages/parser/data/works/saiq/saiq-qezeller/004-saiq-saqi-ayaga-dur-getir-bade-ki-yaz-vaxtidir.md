@@ -22,7 +22,7 @@ Zülfi-xəmində əyləşib şərh elə hali-zarimi,
 Rəhm edə bəlkə dilbərim bəndənəvaz vaxtıdır.
 
 Ağla, könül, fəraqidə, fürsəti fövtə vermə sən,
-Çünki bu gənc ömrümün durü diraz vaxtıdır.
+Çünki bu gənc ömrümün duru diraz vaxtıdır.
 
 Məndə bu əşki-zari gör, yardə əbri-rəhməti,
 Cuşü xüruşə gəl, könül, razü niyaz vaxtıdır.

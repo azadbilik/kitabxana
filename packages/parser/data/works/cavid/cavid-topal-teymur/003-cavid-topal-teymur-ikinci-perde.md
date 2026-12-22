@@ -216,7 +216,7 @@ anlasın ki, biz hər şeydən əvvəl barışıq və məhəbbət tərəfdarıy�
 S o b u t a y. Xayır, o pək məğrur, pək inadçı adam.
 T e y m u r. Bizim borcumuz itmami höcətdir. İnad edərsə, kəndisi zərər görür. Şimdi
 get, hazırlan, yarın həm məktubu, həm də lazım gələn tə’limatı Divan bəyidən alırsın.
-S o b u t a y. (tə’zim ilə). Itaət, xaqanım! (Gedər).
+S o b u t a y. (tə’zim ilə). İtaət, xaqanım! (Gedər).
 T e y m u r. (Aqbuğaya). Cəsur Aqbuğa! Ordudan pək məmnun oldum. Biz də bir qaç
 gün sonra Mısıra doğru hərəkətə başlarız. Oğullarımızdan Pir Məhəmməd Mirza
 Hindistanı, Şahrux Mirza Xarəzm və Türküstanı, Miranşah isə Azərbaycan və Gürcüstanı

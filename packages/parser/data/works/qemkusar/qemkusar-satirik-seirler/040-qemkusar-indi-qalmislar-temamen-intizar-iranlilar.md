@@ -16,9 +16,9 @@ status: DRAFT
 Bilmeyirlər məmləketde bir nə var iranlılar.
 
 Bİr tərəfdən bu mehərrəmlik girib, şaxsey vurur,
-Fikri-zikri ordadır hər sübh tezden kim durur,
-Bir tərəfden de uruslar gündə bir hiylə qurur,
-Lap itirmış özlərin bu kurii kar iranlılar.
+Fikri-zikri ordadır hər sübh tezdən kim durur,
+Bir tərəfdən de uruslar gündə bir hiylə qurur,
+Lap itirmiş özlərin bu kurii kar iranlılar.
 
 Görmədim mən bir nəfər iranlı, fəryad etmesin,
 Motlanın, xanın əlindən dad-bidad etməsin,
@@ -26,12 +26,12 @@ Qürbər eldə xammanm daima yad etməsin,
 Zülmdən qaçmışlar trandan kənar iranlıtar.
 
 Fəhləlik, hamballıq etməkdon olurlar bel yağır,
-Yad vilayətde keçir övzavü əhvah ağır,
+Yad vilayətdə keçir övzavü əhvah ağır,
 Bascaq İrane ayaq molla və bəy, hakim sağır,
 01 səbəbdendirolublarbiqərar iranlılar.
 
 Ol zaman kim, bu danosbazlıq bİnasın qoydular,
-Milləti-biçareyi-nalanı yekser soydular,
+Milləti-biçareyi-nalanı yeksər soydular,
 Sanma kim zülm etdilersə lamməhala doydular,
 Daima qan-yaş tökür, büxtiyar, iranlılar.
 
@@ -45,7 +45,7 @@ Bəs ki binamusdur, bu zillətə tab eyləməz,
 Bitərəfdİr çünki her zülm olsa dinməz-söyləməz,
 Düşməni hər ləhzədə yoxsa qovar iranlılar.
 
-Həzreti valaları almış tamam on üç oyal,
+Həzrəti valaları almış tamam on üç oyal,
 Etinası yoxdu, qoy olsun da İran payimai,
 Çün cavan şahzadədir, lazımdır etsin eyşü hal,
 Çox da ki, nari-sofalətde yanar iranlılar.

@@ -28,7 +28,7 @@ Fələk kəməndinən tutdi gəlmədi.
 Bundan belə əhbab olan nedərlər,
 Həlbət bu dünyaya gələn gedərlər,
 Fələginən alış-veriş edərlər,
-Dünyayi parasız satdi gəlmədi.
+Dünyayi parasız satdı gəlmədi.
 
 **Dəyirman:**
 Bundan belə gəzem qərib elləri,
@@ -36,15 +36,15 @@ Bundan belə gəzem qərib elləri,
 Hani İbrahimin şirin dilləri,
 Boş qalmış otaği, yeri nec olmiş?
 **Səfili:**
-Diyar hani simasi, ey fələk,
+Diyar hani siması, ey fələk,
 Rəhmət eylə, yarabbi, budur bir dilək,
 Gözün çıxsın sənin, ey çarxi fələk,
 Dəgirmançilərin piri nec olmiş?
 **Dəyirman:**
-Bu fağır dəgirman eylədi andi,
-Qohum-qardaş həm ağladi, həm yandi,
-Qurudi sulari, yıxildi bəndi,
-Dünyayi parasiz satdi gəlmədi.
+Bu fağır dəgirman eylədi andı,
+Qohum-qardaş həm ağladi, həm yandı,
+Qurudi suları, yıxildi bəndi,
+Dünyayi parasiz satdı gəlmədi.
 
 Səfili məzarluğa gəlib diyar:
 
@@ -66,7 +66,7 @@ Ey məzərlüx, İbrahim gördüzmi?
 **Məzərlux:**
 Gəldi salam verdi, soruşdu bizə,
 Mərhaba eylədi, görüşdi bizə,
-Əl çaldi dünyadan, qarışdi bizə,
+Əl çaldı dünyadan, qarışdi bizə,
 Çıxdi çan bədəndən, öldi, bundadur.
 **Səfili:**
 Diyar Səfili, nə söylədi nə güldi,
@@ -76,7 +76,7 @@ Ey məzərlüx, İbrahimi gördüzmi?
 **Məzərlux:**
 Məzəristanda der, tügənmiş güni,
 Nə yaşasa da, ölümdür soni,
-Atdi fələk, vurdi əcəl oxuni,
+Atdı fələk, vurdi əcəl oxuni,
 Bizlərə arxataş oldi, bundadur.
 
 Səfili İbrahimin türbəsnə üzünü tutub diyar:
@@ -91,7 +91,7 @@ Bən ölmişim, bən bundayim, qalxamam,
 Çarxu fələk kor eylədi gözümi,
 Görün qardaş nə gündəyim, baxamam.
 **Səfili:**
-Gözi yaşli gördün burada bəni,
+Gözi yaşlı gördün burada bəni,
 Ağlar qohum-qardaş, yad edər səni,
 Kimlərə buraxdın sən dəgirmani,
 Növbətçi çağırur, çıx, molla İbrahim.
@@ -151,7 +151,7 @@ Xeybəri qoparan Aliy neylədin?
 Yıxdım Rüstəmi-Zali, Əsvəndiyari,
 Bənə qüvvət verdi cənabi vari,
 Sahibi Zülfiqar, Ali Heydari,
-Genə varmi gələ gümənə, qardaş.
+Genə varmı gələ gümənə, qardaş.
 **Səfili:**
 Yıxdın qafdan-qafa nasi dəvürdün,
 Say eylədin saman kimi savurdun,
@@ -202,5 +202,5 @@ Netdin molla İbrahimi, ey fələk.
 **Fələk:**
 Çarxu fələk diyar, gedən gəlmədi,
 Fani dünya Suleymana qalmadi,
-Bir kəfin gətürdi, daha almadi,
+Bir kəfin gətürdi, daha almadı,
 Qarışdilər toza-dumana, qardaş.

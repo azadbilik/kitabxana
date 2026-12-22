@@ -82,7 +82,7 @@ Bu nə sözdür, mən necə ki, bir kommunist, bütün bu mesələlərə kommuni
 
 Amma onun qəlbinə-qılığına girməyi bacaran hünərli və fəndgir bir adam olsa, boş damarından tutar, Gəldiyev ürəyinin qapağını tas-kabab qapağı kimi götürər, orada nələrin qaynayıb-qarışdığı aydın görünər.
 
-Belə hünərli adam tapıldı, o gündən də Gəldiyev kələfçənin ucunu itirdı.
+Belə hünərli adam tapıldı, o gündən də Gəldiyev kələfçənin ucunu itirdi.
 
 İsti yay axşamlarının birində Gəldiyev dostu İslam Verdiyevlə, bir də Verdiyevin rayondan gəlmiş yoldaşı Qurban ilə pivəxanada əyləşib pivə içirdilər. Pivəxana ağzına qədər dolu idi. Pivə vardı, yer yox idi. Qapı ağzında azı bir otuz-qırx nəfər dayanıb, boyun-boğazlarının tərini silirdilər. İşçilər istiyə baxmadan od kimi işləyirdilər. Ağzından köpük daşan sərin pivə dolu, tərləmiş şüşə qabları bəzən qucaq-qucaq daşıyırdılar. Müştərilər də istinin gücündən yar-yoldaşın həvəsindən, bir az da pivənin öz təsirindən içdikcə içirdilər. Qapı ağzında dayananlar həsrət çəkir, ayaqlarının birini qoyub birini götürür, divara söykənir, içənlərin lap gözünün içinə baxırdılar. Atəş göstərən bu baxışları ilə deyirdilər: "Bəsdir də, bir insafın olsun. Dur, qoy biz də sərinləyək!". İçənlər isə həris nəzərləri gördükcə daha da iştahaya gəlir, ciblərinin küncünədək töküşdürür, təzədən sifariş verirdilər. Ona görə də gözlərini dayananların nəzərindən yayındırmağa çalışırdılar. Birisi gəlib kürsüyə söykənsə ki: "Sizin yerinizi tutmaq olarmı?", onlar elə vəziyyət alırdılar ki, fıkirlərini üzlərindən oxumaq olurdu: "Durası deyiləm, ayrısını gör! Ayaq üstə qalarsan!".
 
@@ -90,7 +90,7 @@ Belə bir həngamədə Gəldiyevgil arxayın əyləşmişdilər. Onların stolu 
 
 Ürəyindən keçmişdi ki: "Düz arvad bu qədər kişinin içinə soxulub pivə içməz. Görəsən, bu kimdir?.."
 
-Oturanda Verdiyev həmin gəlinə dilucu salam da verdi. Gəldiyev istedi əyilib soruşa: "Ay İslam, bu kim ola?.." Oğlanlardan çəkindi. Bir şey demədi, amma gözünü o tərəfdən də çəkmədi. Gəlinə baxdıqca narahatlığı artır, yerində otura bilmir, ağır gövdəsilə o yan-bu yana dönür, kürsünü dilləndirirdi. Nəhayət, oğlanlar durub getdilər. Gəldiyev güman etdi ki, yenə qayıdacaqlar. Ancaq on-on beş dəqiqə sonra xidmətçi gəlib pulu alanda Gəldiyev gəlinin tək əyləşdiyini, oğlanlar ilə tanış olmadığını bildi. Böyük bir sıxıntıdan qurtulmuş kimi sevindi. Meydanı boş görüb cürətləndi. Verdiyev bunu duymuşdu; ona tərəf əyildi.
+Oturanda Verdiyev həmin gəlinə dilucu salam da verdi. Gəldiyev istədi əyilib soruşa: "Ay İslam, bu kim ola?.." Oğlanlardan çəkindi. Bir şey demədi, amma gözünü o tərəfdən də çəkmədi. Gəlinə baxdıqca narahatlığı artır, yerində otura bilmir, ağır gövdəsilə o yan-bu yana dönür, kürsünü dilləndirirdi. Nəhayət, oğlanlar durub getdilər. Gəldiyev güman etdi ki, yenə qayıdacaqlar. Ancaq on-on beş dəqiqə sonra xidmətçi gəlib pulu alanda Gəldiyev gəlinin tək əyləşdiyini, oğlanlar ilə tanış olmadığını bildi. Böyük bir sıxıntıdan qurtulmuş kimi sevindi. Meydanı boş görüb cürətləndi. Verdiyev bunu duymuşdu; ona tərəf əyildi.
 
 – Çox baxırsan!
 
@@ -284,7 +284,7 @@ Dükanını möhürlü görəndə səhər başıaşağı evə qayıdıb, pul ça
 
 Atası gedəndən bir il sonra Ağcanın anası sətəlcəmdən öldü. Əmiləri də yaxın gəlmədi. Qız körpəsi ilə tək-tənha qaldısa da özünü itirmədi. Dünyagörmüş xanımların məsləhətiylə bir dayə tutub, uşağı ona tapşırdı. Özü də zəhmət çəkib, orda-burda gizlətdiyi boğçalardan birinin böyründən xərcləməyə başladı.
 
-Bundan sonra Ağcanın dost-aşnası çoxalırdı. Onu yeni tikilmiş bahalı libaslarda, şəhərin ən gözəl, ən yaraşiqlı oğlanlarının qolunda "toqsinə" girən, "mostorqdan" çıxan, "Novaya Yevropada" oturan, bulvarda gəzən, söhbət eləyən, musiqi dinləyən, nəhayət, yaxşı həkimlərin qapısında gözləyən görərdilər.
+Bundan sonra Ağcanın dost-aşnası çoxalırdı. Onu yeni tikilmiş bahalı libaslarda, şəhərin ən gözəl, ən yaraşıqlı oğlanlarının qolunda "toqsinə" girən, "mostorqdan" çıxan, "Novaya Yevropada" oturan, bulvarda gəzən, söhbət eləyən, musiqi dinləyən, nəhayət, yaxşı həkimlərin qapısında gözləyən görərdilər.
 
 Ağca xanım "bəxtəvərlərin bəxtəvəri" idi. Bakının axar-baxarlı küçələrinin birində dörd otaqdan ibarət, ağzinacan dolu, topdağıtmaz ev- eşik təkcə ona qalmışdı. Rəzəli sandıqdakı boğçaların hərəsi bir ömrə bəs elərdi. Özü də cavan, ay kimi açılmış, gün kimi gümrahlaşmış, gəlinlər bulağından təzəcə su içmişdi. Şəhərdə beş qızın söhbəti var idisə, biri Ağca xanım idi. Müsamirələrdə qabaq cərgədə oturan, teatrların baş lojasını tutan, ilk tamaşaları buraxmayan, məsxərə yarışında diqqəti cəlb edən, seyrəngahlarda ən şux görünən də Ağca xanım olardı. Güman edərdi ki, xanəndə ona baxıb segaha dəm verir, tarçı acığını simlərdən çıxır, məruzəçi ibarə başlayır, şair onun göz-qaşına bədahətdən bir bənd artıq deyir... Özünəgümaanı gələn hər gənc onunla oturub-durmağı xoşbəxtlik sayırdı.
 
@@ -532,7 +532,7 @@ Gəldiyev:
 
 – Sağ ol, - cavabını versə də, niyə mübarəkbazlıq olunduğunu seçmədi. Ağca üzünü arıq kişiyə tutub dedi:
 
-– Ay Paşa, bizı yola sal, Kərimin dərsi var.
+– Ay Paşa, bizi yola sal, Kərimin dərsi var.
 
 Paşa:
 
@@ -656,7 +656,7 @@ Vaxtilə Gəldiyev Ağcaya danışınışdı ki, məktəbdə bir neçə qız var
 
 – Xanım, - dedi, - uşaq mal deyil, istədiyin yerdə bağlayasan.
 
-Onun üçün sən məsulsan. O, tək sənin yox, gələcəyin, xalqın da övladıdır. Saxlamağı bacarmayanda əlindən ala bilərler. Uşaq tərbiyəsi indi ümumi işdir.
+Onun üçün sən məsulsan. O, tək sənin yox, gələcəyin, xalqın da övladıdır. Saxlamağı bacarmayanda əlindən ala bilərlər. Uşaq tərbiyəsi indi ümumi işdir.
 
 Ağca qəh-qəh çəkib istehza ilə güldü və şəhadət barmağını ona tərəf silkələdi:
 

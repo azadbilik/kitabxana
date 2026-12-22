@@ -73,7 +73,7 @@ Tərif kölgəsində daldalanmışam.
 Günləri sovurub köhnə pul kimi,
 Şirin yuxularda çox talanmışam.
 
-Uçdü beynimdəki alqış xumarı,
+Uçdu beynimdəki alqış xumarı,
 Keyimiş təbimə zəlzələ düşdü.
 Yolumu gözləyən ağ varaqları
 Öz kəfənim kimi yas bürümüşdü.

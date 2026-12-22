@@ -20,7 +20,7 @@ Nədən az-az görünürsən?
 Cavabımda susdu bir az.
 Sonra xumar baxışilə canlar alan o sərvinaz
 Gözlərimə yenə baxdı,
-O dinmədı... Utancaqdır...
+O dinmədi... Utancaqdır...
 O bəlkə də öz qəlbini başqasına açacaqdır?!
 Lakin onun sifətində bir solğunluq nişanı var,
 Məncə onun bu dərdini dərd çəkanlər duyub anlar...
@@ -93,7 +93,7 @@ Bir demirlər mən nəçiyəm, yarandığım gündən bəri,
 Nələr görmüş bu dünyada Ay deyilən gözəl pəri?!
 Mənim də öz dastanım var, mənim də macəram vardır,
 Bu dünyada macərasız ürəyi daş olanlardır.
-Düzdür, insan yaranmadım, bəxtım belə yazılmışdır,
+Düzdür, insan yaranmadım, bəxtim belə yazılmışdır,
 Bu səbəbdən bağrım başı bir dumanlıq, bir də qışdır.
 Lakin mənə çox tanışdır insanlığın böyük səsi,
 Bir də nəyə toxunmamış o dahinin xoş nəfəsi?

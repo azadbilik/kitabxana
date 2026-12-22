@@ -359,7 +359,7 @@ Padşah dedi:
 
 Vəzir:
 
-— Padşah sağ olsun — dedi — bütün bu qadağalar bizi xoşbəxt elədi. Amma, bilmirəm deyim-deməyim, heç dilim də gəlmir, menim də sizden bir böyük xahişim var. Şəxsi xahişim.
+— Padşah sağ olsun — dedi — bütün bu qadağalar bizi xoşbəxt elədi. Amma, bilmirəm deyim-deməyim, heç dilim də gəlmir, menim də sizdən bir böyük xahişim var. Şəxsi xahişim.
 
 Padşah:
 

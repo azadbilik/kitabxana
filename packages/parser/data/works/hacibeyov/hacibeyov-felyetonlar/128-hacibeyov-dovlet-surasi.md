@@ -17,7 +17,7 @@ Lakin hər nə tövr olsa Dövlət duması ilə bir zamanda təşkil olunmuş bu
 
 Dövlət şurasındakı adamlar bürokrat və zəngin adamlardan ibarətdir. Şübhə yoxdur ki, bürokratiya və burjuaziyanın ziddinə çalışan Dövlət dumasının qərardadları Dövlət şurası əzalarına xoş gələ bilməzdi. Bununla belə dumada elə bir “bitərəf” məsələlər keçir ki, Dövlət şurasının ona heç bir sözü ola bilməz.
 
-Əlbəttə, şuranın hərəkətə gəlib, deyib danışmağı duma üçün bir o qədər əhəmiyyətli deyildir. Əhəmiyyətli olsa da ancaq, o səbəbdən ola bilər ki, həmin şura danışıb öz təşəbbüsatını bəyan etdıkdə, duma onun özü üçün bir mərtəbə böyük bir maneə təşkil etdiyini anlayıb, rəfinə ciddi tədbirlər arayar...
+Əlbəttə, şuranın hərəkətə gəlib, deyib danışmağı duma üçün bir o qədər əhəmiyyətli deyildir. Əhəmiyyətli olsa da ancaq, o səbəbdən ola bilər ki, həmin şura danışıb öz təşəbbüsatını bəyan etdikdə, duma onun özü üçün bir mərtəbə böyük bir maneə təşkil etdiyini anlayıb, rəfinə ciddi tədbirlər arayar...
 
 Bu günlərdə Dövlət şurası hərəkətə gəlib, danışmağa başlayıbdır. Dumada çoxdan bəri müzakirə olunmuş məsələlərdən edam cəzası (ölüm tənbehi) xüsusunda Dövlət şurasının müzakirəsi olubdur. Rus qəzetələrinin müxbirləri bu məclisin iniqadlarını yazırlar: bunlardan məlum olur ki, bu məclisin və dumanın hərəkətində böyük fərq vardır.
 

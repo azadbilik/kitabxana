@@ -14,13 +14,13 @@ status: DRAFT
 ---
 Ötdünsə sənin ruhuna mən fatihəxanəm,
 Rəhmət ola, min yol sənə rəhmət, genə rəhmət.
-Mən də ölərem tezlik ilə, sanma cəvanem.
+Mən də ölərəm tezlik ilə, sanma cəvanem.
 Quylar bizi bir-bir yere, qeyrətlidi millət.
 
 Derdin ki, gərək, elm oxuyub terbiye tapmaq,
 Hər millət ile ülfətü ünsiyyəti qatmaq,
 Fikr eyləmiyirdin heç özün bircə, ay axmaq,
-Murdarla təmiz müşkül olur qılsalar ülfet.
+Murdarla təmiz müşkül olur qılsalar ülfət.
 
 Caizdi ki, ruslarla gedib mömini-dindar
 Versin el-ələ, eylesin üst-başmı mırdar?
@@ -29,7 +29,7 @@ Bidetdi, bu bidetdən elə tövbə, nedamət.
 
 İnsafdır etmək bu qədər məsxərə xalqı,
 Diksindirib adatına birdən-birə xalqı,
-Bədnam eləmek, hecv eləmək boş yerə xalqı?
+Bədnam eləmək, hecv eləmək boş yerə xalqı?
 Dözməz beie tövhinlərə ərbabi-həmiyyət.
 
 Yetdin yetənə, yetməyənə bir təpik atdın,
@@ -47,14 +47,14 @@ Sancdın hamım, birbabir oldu səne bədxah,
 İsterdin edeydin hamını mürtədü gümrah,
 Dindarlann batini gösterdi kəramət.
 
-Axır sənı atdı bakulu, eylədi bayqot,
+Axır səni atdı bakulu, eylədi bayqot,
 Dəftı etmək üçün qazdı qəbir, sazladt tabut,
 Çıxdın puça, ömr eyləmədin, tapdı sənİ mövt,
 Bu xalq getirməz dilinə doğru, həqİqət.
 
 Millət ki, alır feyzİni təsbihü qəbadən,
 Millet ki, çəkir nəşənı nəleynü ridadən.
-Asude tamamilə bu gün cunu cəradən,
+Asudə tamamilə bu gün cunu cəradən,
 Göstərməyəcək qeyrətini, bir də ne qeyrət!
 
 Qoymaz, nə qədər vardı gücü, jumal açılsın,

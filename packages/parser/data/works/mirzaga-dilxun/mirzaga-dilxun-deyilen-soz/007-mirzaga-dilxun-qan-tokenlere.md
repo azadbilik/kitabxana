@@ -33,7 +33,7 @@ Haçanadək gələcək aləm əlindən dadə?
 Nə vurursan, nə yıxırsan, nə qırırsan xəlqi?
 Sənsən onlari ədəmdən gətirn icadə?
 
-Nə tökürsən bu qədər qanlari nahaq, zalim?
+Nə tökürsən bu qədər qanları nahaq, zalim?
 Nə üçün dönmüsən ol canalıci cəlladə?
 
 Qardaşım, canım, əzizim, bir oyan, aç gözüni,

@@ -709,7 +709,7 @@ Birdən:
 
 – Bilirsiniz, – dedi, – başımız bərk qarışıqdır. Imtahanlar, cəmiyyət işi – hamısı bir-birinə qarışmışdır.
 
-– Bəhanə gətirməyin! Işsiz kimdir ki? – Hamının işi var, amma hərdənbir tanışınızı yad eləsəniz, pis olmaz.
+– Bəhanə gətirməyin! İşsiz kimdir ki? – Hamının işi var, amma hərdənbir tanışınızı yad eləsəniz, pis olmaz.
 
 Fatma xanım bu sözlərindən utanır kimi oldu. Gülümsündü, tələbələrin üzünə baxa-baxa qıpqırmızı qızardı.
 
@@ -1639,7 +1639,7 @@ Səlman ayaq üstə durdu. Iztirabdan titrəyən əli ilə qədəhini qaldırdı
 
 – Qaranlıq bir gecə idi. Xalq tamam yatmışdı. Təkcə bir gənc yuxudan oyanıb səhəri gözləyirdi. O tez-tez yatağından qalxır, intizarlı gözlərini şərq tərəfə döndərib, sübhün əlaməti olan dan ulduzunu axtarırdı. Lakin ulduzdan bir əsər görməyərək məyus bir halda yatağında uzanırdı. Yenə gözlərinə yuxu gəlmirdi. Yatmaqdan usanmışdı.
 
-Iztirab içində çırpınaraq işıq arayırdı... Münəvvərlərimizin halı yuxudan bıqan bu gəncin halını andırmırmı? Zülmət içində çarpınaraq yenə ümidlərini qaib etmir və Şərq tərəfdə əlamət arayırlar. Ey münəvvərlər, qaranlıq hökmranlığı artıq bitmişdir. Dan ulduzunu görürsünüzmü? (Əlini Fatma xanıma uzatdı). Sübh yaxınlaşır, günəş çıxacaq və həyatverici şüası yeni aləmi tənvir edəcək. Ey xalqın ümidi! Ey sevgili bacımız! Mübarək qədəmləriniz xeyirli olsun!..
+İztirab içində çırpınaraq işıq arayırdı... Münəvvərlərimizin halı yuxudan bıqan bu gəncin halını andırmırmı? Zülmət içində çarpınaraq yenə ümidlərini qaib etmir və Şərq tərəfdə əlamət arayırlar. Ey münəvvərlər, qaranlıq hökmranlığı artıq bitmişdir. Dan ulduzunu görürsünüzmü? (Əlini Fatma xanıma uzatdı). Sübh yaxınlaşır, günəş çıxacaq və həyatverici şüası yeni aləmi tənvir edəcək. Ey xalqın ümidi! Ey sevgili bacımız! Mübarək qədəmləriniz xeyirli olsun!..
 
 Səlmanın nitqindən hamı mütəəssir olaraq dik ayağa qalxdı. Fatma xanıma səmimi xeyirlər diləndi, “ura” çığıraraq, təntənəli bir surətdə badənuş oldular.
 

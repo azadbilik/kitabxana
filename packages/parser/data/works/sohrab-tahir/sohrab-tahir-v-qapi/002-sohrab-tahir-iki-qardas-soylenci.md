@@ -328,7 +328,7 @@ Hərdən şahlar bir birilə barışdı,
 Çox örtülü qala bilməz gizlilər.
 
 Bir il keçdi, birdən Düzər göründü,
-Çinel, Xançu sevinclərə bürundü.
+Çinel, Xançu sevinclərə büründü.
 Pislik düşdü qabağında süründü,
 Çox örtülü qala bilməz gizlilər.
 

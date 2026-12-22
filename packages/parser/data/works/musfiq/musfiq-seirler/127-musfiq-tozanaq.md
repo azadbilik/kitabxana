@@ -44,7 +44,7 @@ Təmin olunur ancaq bu günün əllərində.
 
 Tozlanmış, bir vərəmli kitab oxutdurmasın
 Hər tozanaq sinəndə yaşayan bu gənc elə.
-Istəməm, o küləklər pəncərəmi vurmasın
+İstəməm, o küləklər pəncərəmi vurmasın
 Sapsarı bir kölgənin qubarlı əllərilə!
 
 Mən istərəm dörd yanın ormanlarla qapansın,

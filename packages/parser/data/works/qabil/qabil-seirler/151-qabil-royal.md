@@ -45,7 +45,7 @@ Sən demə, içində bu xırda mülkün
 Koroğlu zalımdan qisas alırdı.
 
 ...Bu evin yanından keçəndə səhər,
-Şirmayi dillərdən nur tökülürdü.
+Şirmayı dillərdən nur tökülürdü.
 Sən demə, döyüşə gedir dəlilər,
 Uzaq Çənlibeldə dan sökülürdü.
 

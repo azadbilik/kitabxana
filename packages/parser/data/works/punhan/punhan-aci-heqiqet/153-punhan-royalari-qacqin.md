@@ -29,7 +29,7 @@ Qəm şairinin göz yaşı axdıqca qələmdən,
 Nəmli varaq üstündəki misraləri qaçqın.
 
 Gər erməni görməzsə qulaqların öz əlində,
-Nəmli varaq üstündəki misralari qaçqın.
+Nəmli varaq üstündəki misraları qaçqın.
 
 Gər erməni görməzsə qulaqların öz əlində,
 Vallah bürüyər dalğalı dəryaləri qaçqın.

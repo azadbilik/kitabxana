@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Neçin ah eylədin, ey bülbüli-nalani-vətən,
 Yaduva düşdü məgər hali-pərişani-vətən?
-Xəsü xaşak basib gülşəni, güllər saralıb,
+Xəsü xaşak basıb gülşəni, güllər saralıb,
 Niyə bu halə qalıb bəs bu gülüstani-vətən?
 Nə yatıbsan, ayıl, ey milləti-biçarə, ayıl!
 Satır axır vətəni düşmənə əyani-vətən.

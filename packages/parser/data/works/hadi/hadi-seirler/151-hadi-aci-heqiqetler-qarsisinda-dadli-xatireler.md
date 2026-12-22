@@ -44,7 +44,7 @@ Pərtəvəfruzi-təkamül ola bilməz fərimiz.
 Susduran pək çox idi nəğmeyi-iqazımızı.
 Çox bağırdıq tələbi-vəqtə itaət edəlim,
 Qəflətə batmayalım, dərki-həqiqət edəlim.
-Anlamış olduğumuz hikmətı təkrar etdik,
+Anlamış olduğumuz hikməti təkrar etdik,
 Əlimizdən gələni millətə iş'ar etdik.
 Anlamışdıq gələcəkdə qadının xidmətini,
 Biaman vəqt də anlatdı əhəmiyyətini.

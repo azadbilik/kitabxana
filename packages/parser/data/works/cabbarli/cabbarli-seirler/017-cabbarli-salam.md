@@ -27,7 +27,7 @@ Unutmayın tapşırdığım sözləri.
 And verirəm, durnalarım, sizləri,
 Turan ellərinə salam söyləyin.
 
-Intizar gözlərdən Xəzər doğuldu,
+İntizar gözlərdən Xəzər doğuldu,
 Həsrət ürəyimiz yanar dağ oldu.
 Dillərimiz Turan deyə yoruldu
 Turan ellərinə salam söyləyin.

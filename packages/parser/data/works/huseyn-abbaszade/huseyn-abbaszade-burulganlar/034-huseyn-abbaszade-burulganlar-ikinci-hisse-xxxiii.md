@@ -55,7 +55,7 @@ Həmidin qulağına içəridən addım tappıltısı gəldi.
 
 – Arvad evdəymiş ki... Nə bərk yatıbmış...
 
-Lakin bu vaxt Həmidgildin qapısı yox, divarları yapışıq olan mərtebə qonşularının qapısı açıldı.
+Lakin bu vaxt Həmidgildin qapısı yox, divarları yapışıq olan mərtəbə qonşularının qapısı açıldı.
 
 – Kimdi?
 

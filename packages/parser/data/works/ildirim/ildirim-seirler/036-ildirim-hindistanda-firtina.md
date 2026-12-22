@@ -56,7 +56,7 @@ Qopdu çılğın fırtınalar
 Coşdu axınlar…
 Od gətirən gecələrin qəlbi qudurdu,
 Qoşuldu bu fırtınaya uzaq, yaxınlar,
-Ingilislər bütün yolu bağladı, durdu –
+İngilislər bütün yolu bağladı, durdu –
 “Hind bizimdi!”
 “Çək əlini!”
 Dalğalandı səs,

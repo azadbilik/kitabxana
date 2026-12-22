@@ -110,9 +110,9 @@ Tanrılaşır sınıq ürək yamayan.
 
 Biri durur qəsddən salır hay-haray,
 – İnanmayın, -deyir-böyük Ahura,
-Inanmayın hər gözələ, çopura,
+İnanmayın hər gözələ, çopura,
 Inanmırıq biz bu kəşfə, uğura,
-Inanmayın bu möhtəşəm qotura,
+İnanmayın bu möhtəşəm qotura,
 Tanrılaşır sınıq ürək yamayan.
 
 Sərtüz gedir Turpar şahın yanına,
@@ -126,7 +126,7 @@ Yazısını alıb tez-tez yoxlayan,
 Ümüd verən ona, ümüd bağlayan,
 Tanrılaşır sınıq ürək yamayan.
 
-Tusun qəsdi çox gizlidir, dərindır,
+Tusun qəsdi çox gizlidir, dərindir,
 Baş çıxartmaq ondan çox-çox çətindir,
 O düşünür,”Bizə gərək bu dindir,
 Bu, tanrıdan göndərmədir; yəqindir”,
@@ -257,7 +257,7 @@ Yaratmısan bu iş üçün sən məni,
 Yaratmısan odu, suyu, çəməni,
 Yazmaq yersiz nə var pozmaq deməkdir.
 
-Icazə ver mən yollanım Babilə,
+İcazə ver mən yollanım Babilə,
 Yazdığımı mən çevirim çox dilə,
 Yerləşdirim hər elata, hər elə,
 Yazmaq yersiz nə var pozmaq deməkdir.

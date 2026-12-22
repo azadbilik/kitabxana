@@ -117,7 +117,7 @@ Heç bir işdə hamı səs- bir olanmaz.
 
 Dalğalansın Mindiyarın bayrağı,
 Gəlsin onun Buzboğazdan sorağı,
-Boldur atı, yemi, yunü, yarağı,
+Boldur atı, yemi, yunu, yarağı,
 Qarayağı, durudaşı yaylağı,
 Gönü, dəni, tikmə-tikmə bel bağı,
 Bol çörəyi, əti, otu, otlağı,

@@ -197,7 +197,7 @@ Yazığam, çəkməyin sinəmə dağlar!..
 **Axsitan**
 Qız, bəsdir, ağlama!.. Ayağa dur sən,
 Ürəyim yumşalmaz... Bil, gedəcəksən!
-Olarsan bir böyük şahın həremi,
+Olarsan bir böyük şahın hərəmi,
 Ləzzətlə vurarsan başa aləmi!..
 
 **Kəniz**

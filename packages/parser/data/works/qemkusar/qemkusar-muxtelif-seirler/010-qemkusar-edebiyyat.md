@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fd%C9%99biyyat%20(%C6%8Fliqulu%20Q%C9%99mk%C3%BCsar)
 status: DRAFT
 ---
-Bır hökumet tazə çıxmış, İsmi-Azərbaycan,
+Bır hökumət tazə çıxmış, İsmi-Azərbaycan,
 Şəkli cümhuri, idarə üzvü yeksər bəylə xan.
 Heç görübsüzmü ki, olsun kəlləyə qurtdan çoban?
 Bir nefər xalis rəiyyət kabinedə yoxdur, inan,
@@ -27,7 +27,7 @@ Hər terəfdə kamirandır bəy, əkinçi bağrı qan,
 Get Qazaxdan keç, Tovuzdan keç, Özünü ver Gencəyə,
 Gör necə vermiş rəiyyət bəylə pəncə-pəncəyə,
 Kəndliyə, rəncbərləre bax bir olan işkənceyə.
-Bax nə cür bu zülmden qan ağlayırlar hor zaman,
+Bax nə cür bu zülmdən qan ağlayırlar hor zaman,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
 Nəql edim bir-bir seno mən hər yerin əhvalını,
@@ -36,15 +36,15 @@ Bax, düşün, gör onların idbarmı, iqbalını,
 Qalma qəflət uyqusunda, dur, gözün aç, bir oyan!
 Əlaman bu müstobidlərdən, ilahi, əlaman!
 
-Xoylu xan bir müddət etdi tək idarə milleti,
-Kabinə təşkil eylədi, hər yerdo çıxdı şöhreti,
+Xoylu xan bir müddət etdi tək idarə milləti,
+Kabinə təşkil eylədi, hər yerdo çıxdı şöhrəti,
 Çünki böhran oldu, dəyişdi vizarət heyəti,
-Har tərəfden toplanıb məbus açıldı parlatnan,
+Har tərəfdən toplanıb məbus açıldı parlatnan,
 Əlaman bu müstəbidlerdən, ilahi, əlaman!
 
 Bəh, nə məbuslar kı, tann bədnəzərdən saxlasın,
 Qıymasm canlanna, hər şur-şerdən saxlasın,
-Qəlblərin sinsitməsin, qəmdan, kədordən saxlasin,
+Qəlblərin sinsitməsin, qəmdan, kədordən saxlasın,
 Çünki millət onlara mərhuni-minnətdir hər an,
 Əlaman bu müstəbİdlərdən, ilahı, əlaman!
 
@@ -72,13 +72,13 @@ Doğrudur həqqən, keçonlər mətlebin lubbün deyİb,
 İndi bülbüllər yerində qarğalar tutmuş məkan,
 Əlaman bu müstəbıdlərdən, ilahi, əlaman!
 
-Qan töküldü, can verildi, oldu hürriyyet pədid,
+Qan töküldü, can verildi, oldu hürriyyət pədid,
 Köhnə İstibdad düşdü, parladı tərzi-cədid,
 Şahidi-məqsud göstərdi üzün, verdi nəvid,
 İxtiyar olmuş könüllər oidular yeksər cavan,
 Əlaman bu müstəbidlerdən, ilahi, elaman!
 
-Leyk, heyf olsun, üzü bir binəvanın gülmedi,
+Leyk, heyf olsun, üzü bir binəvanın gülmədi,
 MİUəti-cahil bu feyzin qürb-qədrin bilmədi,
 Fəhlənin bir kəs üzündən əşkİ-aluı silmədi,
 Canəverlər əl-qol açdı, oldu zaiımlar əyan,

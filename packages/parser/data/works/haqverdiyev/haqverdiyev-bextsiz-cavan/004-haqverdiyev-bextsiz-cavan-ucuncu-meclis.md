@@ -62,7 +62,7 @@ status: DRAFT
 
 **Hacı Səmədağa**. Başına dönüm, iş tələsiyə düşdü. Baxdım, gördüm, Səfərxanlı bəyləri elçi göndəriblər. Sən gedən gündən gedib qızı istəyəcəklər, doğrusu, qorxdum qız əldən çıxar. Məsləhət bilib, sənə xəbər eləməmiş, gedib qızı istədik. Bir yamanlıq ki eləməmişik?!
 
-**Fərhad**. Dahı yamanlıq siz nəyə deyirsiniz? Insanı da özündən bixəbər evləndirmək olarmı? Məgər bu da sizlərdə adətdirmi? Doğrusu, utanıram, sizə də deyə bilmirəm. Ancaq mən heç kəsi vəkil eləməmişdim məni evləndirsin. Hərçənd siz bu işi görübsünüz, amma mən razı deyiləm.
+**Fərhad**. Dahı yamanlıq siz nəyə deyirsiniz? İnsanı da özündən bixəbər evləndirmək olarmı? Məgər bu da sizlərdə adətdirmi? Doğrusu, utanıram, sizə də deyə bilmirəm. Ancaq mən heç kəsi vəkil eləməmişdim məni evləndirsin. Hərçənd siz bu işi görübsünüz, amma mən razı deyiləm.
 
 **Hacı Səmədağa**. Yəni sənin dediyin bu deyil ki, sən bizi vücud hesab eləmirsən? Mənim xahişim budur, gərək də belə ola.
 

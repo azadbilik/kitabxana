@@ -261,7 +261,7 @@ O qancıldan bizi qurtar, yaradan,
 Gəl, bu gecə qaçaq, çıxaq aradan,
 Sevgi birdir uzaq Doğu, Batıda.
 
-– Biz ananı yalqız qoya bilmərık,
+– Biz ananı yalqız qoya bilmərik,
 Yalqız qoysaq daha deyib gülmərik,
 Yüz yaşasaq biz dincliklə ölmərik,
 Sevgi birdir uzaq Doğu, Batıda.

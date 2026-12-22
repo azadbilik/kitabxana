@@ -11,7 +11,7 @@ order: 32
 sourceNote: 'https://az.wikisource.org/wiki/Senzur'
 status: DRAFT
 ---
-Ax bivefa fəlek, sen nece qeddar və cəfakar İmişsən ve hemişe
+Ax bivəfa fəlek, sen nece qeddar və cəfakar İmişsən ve hemişe
 yarı yarından ayıran və sevgİlisini, istəküsini sevgilisindən kənar
 eden imişsən!
 
@@ -21,7 +21,7 @@ mübarək üzünü görüb, öziimü onun qədəmlerİnə salıb, ərzibəndəç
 edim ki, bədbəxtanə genə divari qismət olmuyub,
 naümid ve məyus qayıdırdım.
 
-Və hətta bəzi vaxtlar bu ayrıhğa davam gətire bilməyib Özümii
+Və hətta bəzi vaxtlar bu ayrıhğa davam gətirə bilməyib Özümii
 min zəhmətlə onun astanasma salırdım və əl-əl üstə qoyub ikiqat
 baş əyəndən sonra deyirdim: ay atam-anam, qövm-eqrəbam, külkülfətim
 sənə fəda olsun, zəhmet çəkib bəndənəvazlıq ele, mənim
@@ -35,7 +35,7 @@ Mənim bu ərzi-bəndəçilıyimi eşitcək o vücudi-mübarək ele
 qeyzo gəlib tapança kimi açıhrdı kİ, azca qahrdı mənim bağrım
 çatlasın və başlayırdı meni yuyub-arıdıb məzemmet eləməyə ki,
 “pəh, qoymazsan bir qedər yorğunluğumu alım, xeta elomirem ki,
-ayda yeddi-səkkiz yüz manat məvacib alıram, həle gündə bir saat
+ayda yeddi-səkkiz yüz manat məvacib alıram, hələ gündə bir saat
 ışleyib iki-üç vərəqəyə adımı yazdığım bəs deyii, hələ sən də
 naqafıl böyürdən çıxıb istəyirsən məni genə bu ağırlıqda zəhmotə
 salasan, Mən qol-mol çəko bilmərGm”.
@@ -44,15 +44,15 @@ Axırda çox yalvanh-yaxarandan sonra bir az yumşahb vərəqələri
 götürüb əlinə, gözü baş səhifəyə sataşcaq top kimİ gurulduyurdu ki,
 pəh, bu nə şəkildi çəkmisən kİ, Təbrizdo fılan İmam Cümə minibdir
 eşşəyə, elə də iş olar? Hələ bəs bu nədi yazıbsan ki, Qarabağda
-bəylər builki cəmı pambıq mədaxillərini qumara uduzublar. Bu cür
+bəylər builki cəmi pambıq mədaxillərini qumara uduzublar. Bu cür
 yalan-palanlara izin verə bilmərəm.
 
 Mən biçarə genə ikiqat əyilib erz eylərdim ki, belə balalarma
 qurban olum, axı sən gərək baxasan ki, burada hökumətə və siyasətə
-zidd bir mətləb olmasm, daha başqa mətləblərin sənın aləminə ne
+zidd bir mətləb olmasm, daha başqa mətləblərin sənin aləminə ne
 dəxli var? Onda buyururdu ki, xeyr, mənim hökumət senzurluğundan
 başqa, Özümün şəxsi bİr senzurluğum da var ve başhyırdı ata kimi
-məsləhət eləmoyə ki, balam, sən həle uşaqsan, öz xcyir-şərini biimirson,
+məsləhət eləmoyə ki, balam, sən hələ uşaqsan, öz xcyir-şərini biimirson,
 adam gərek dövlətliyə sataşmaya, çünki onlardan adama
 xeyir-mənfəet gəler, Adam gərək xan, bəyə sataşmaya. Çünki adaının
 onlara ehtiyacı düşər. Adam gerək axunda, seyidə, dərvişə sataşmaya,

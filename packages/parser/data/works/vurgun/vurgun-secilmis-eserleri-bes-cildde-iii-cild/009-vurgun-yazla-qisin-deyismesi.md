@@ -18,7 +18,7 @@ Dünya böyük bir tamaşa...
 Hər şey mənə tanış, - dedim,
 Baxıb, baxıb, danış, - dedim,
 Könül adlı ilk sirdaşa!
-Bu dağ mənim, o dağ sənin, gəzdım yeri qarış-qarış,
+Bu dağ mənim, o dağ sənin, gəzdim yeri qarış-qarış,
 Nələr açdı bu axtarış...
 Ey səadət səninkiyəm!
 Dünya deyir mən ikiyəm -

@@ -11,7 +11,7 @@ order: 19
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fd%C9%99biyyat'
 status: DRAFT
 ---
-Qurma bihudə, a Molla, bu qəder hengamə sən,
+Qurma bihudə, a Molla, bu qədər hengamə sən,
 Bisəmərdİr hər qədər qılsan fəğan İslamə sən.
 Dİqqət eylə, ay balam, qıl bir nəzər əyyamə sen,
 Türkiyədən çox demə, gəl burda bax bayrame sən,
@@ -25,7 +25,7 @@ Sən nə millətsen onu qan, düz yolu azma dəxi,
 0 ne surətdir çekibsən başqa bir əfsanə sən,
 Bilmemişdim, əfv elə, divanədən divanəsən.
 
-Sən bilirsən ki, bu bayram mötəber bir eyddir,
+Sən bilirsən ki, bu bayram mötəbər bir eyddir,
 Çünki banisi bunun şahi-Əcem Cəmşiddir.
 Ol səbəbdən şiənin əyyami-bazdididir
 Eyş, nuş əyyamıdır, bədməstlik təbiidir,
@@ -42,7 +42,7 @@ Bİlmemİşdim, əfv elə, dıvanədən divanəsən.
 Şİmdİ stollar bəzənmiş alma, limu, portağal,
 Hər evə getson müheyyadır sənə zuma-qabal,
 Konyakı çek başa nuş et şişə ile dalbadal,
-Çun səne mövladı heyder höşrdə yoxdur sual,
+Çun səne mövladı heydər höşrdə yoxdur sual,
 Bundan özgə saxlama yadında bir əfsanə sən,
 Bilmemişdim, əfv ele, divanədən divanəsən,
 

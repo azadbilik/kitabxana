@@ -160,7 +160,7 @@ Məhəmməd gəlib ona çatdı: böyründə dayandı, bir söz soruşmadı. İsm
 
 – Haqlısan, qardaş, halal-himmət elə! - və biçilmiş qələmə kimi yerə yıxıldı.
 
-Bir anda Zoğallı meşə fırfıra kimi fırlandı, İsmayılın gözləri qaraldı, qardaş qanına bulanmış xəncəri rulladı, dizləri onu saxlamırdı, qulaqlarinda çox səsli, dəhşətli bir uğultu var idi: Mahmud ağanın səsi: - Quramadı, inanma...a!.. Xanımsoltanın səsi: - Südümü sənə halal eləmərəm... Hacı Əsədin səsi: - Balam, Ağa onun talağını verib bəyəm?.. Alışın səsi: - A adə... deyillər qardaşun Ağanın mütrüfü olub, Ədilin yerinə…
+Bir anda Zoğallı meşə fırfıra kimi fırlandı, İsmayılın gözləri qaraldı, qardaş qanına bulanmış xəncəri rulladı, dizləri onu saxlamırdı, qulaqlarında çox səsli, dəhşətli bir uğultu var idi: Mahmud ağanın səsi: - Quramadı, inanma...a!.. Xanımsoltanın səsi: - Südümü sənə halal eləmərəm... Hacı Əsədin səsi: - Balam, Ağa onun talağını verib bəyəm?.. Alışın səsi: - A adə... deyillər qardaşun Ağanın mütrüfü olub, Ədilin yerinə…
 
 Ağaseyidəlinin səsi: - Ağa pak adamdı... özüvü bədbəxt, cəhənnəmlik eləmə... Mahmud ağanın səsi: - Ağaya öcəşillər...
 
@@ -281,7 +281,7 @@ Sirdaşım, öldürmə məni!
 
 İnanma əğyara gözüm,
 Vurma mənə yara gözüm,
-Böhtana qıl çarə özun,
+Böhtana qıl çarə özün,
 Qardaşım, öldürmə məni,
 Sirdaşım, öldürmə məni!
 
@@ -316,7 +316,7 @@ Bir az əvvəl cənazə namazına durmuş qapaqlılar şairi dəhşətə gətiri
 Məra be ruze-qiyamət qəmi ki, həst inəts
 Ki, ruyi-mordome-aləm do barə xahəm did'.
 
-Bu cisbirdə adamların üzünü görmək elə bu dünyada da qiyamətdir, məhşərdir, cəhənnəm əzabıdır, ey xaliqi-ləmyəzəl, sən hələ allı Səfaya o dünyada da bunlarla üzbəüz gəlmək üçün şərait idacaqsan? Ey göylərin adil deyilən pərvərdigarı, hanı sənin ədlin, ədalətin?" Qəbiristana yaxınlaşanda o, Mahmud ağanın əlindən işdı, titrək səslə pıçıldadı:
+Bu cisbirdə adamların üzünü görmək elə bu dünyada da qiyamətdir, məhşərdir, cəhənnəm əzabıdır, ey xaliqi-ləmyəzəl, sən hələ allı Səfaya o dünyada da bunlarla üzbəüz gəlmək üçün şərait idacaqsan? Ey göylərin adil deyilən pərvərdigarı, hanı sənin ədlin, ədalətin?" Qəbiristana yaxınlaşanda o, Mahmud ağanın əlindən işdi, titrək səslə pıçıldadı:
 
 Mən öləndə Şaxandanda basdırın,
 Çünki onun Şahi-Xəndanı vardır.

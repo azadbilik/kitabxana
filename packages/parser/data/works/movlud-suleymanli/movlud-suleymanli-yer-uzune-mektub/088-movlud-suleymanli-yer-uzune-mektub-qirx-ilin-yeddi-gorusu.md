@@ -454,7 +454,7 @@ Heydər Əliyevin qəbulunda da olmuşdular artıq. O dəstənin arasından bir 
 
 – Söyüşlərin altını qırmızı karandaşla cızmışıq… Sayını da bilirik. Yetmiş üç söyüş var.
 
-Heydər Əliyev əsəri vərəqlədi, altından xətt çəkilmiş söyüşün birini oxuyüb bərkdən güldü, dedi:
+Heydər Əliyev əsəri vərəqlədi, altından xətt çəkilmiş söyüşün birini oxuyub bərkdən güldü, dedi:
 
 – Onda gərək rus xalqı M.Şoloxovu məhkəməyə versin ki.
 

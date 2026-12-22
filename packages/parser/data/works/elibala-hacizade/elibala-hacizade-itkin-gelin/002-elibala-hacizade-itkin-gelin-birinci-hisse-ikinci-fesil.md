@@ -73,7 +73,7 @@ Gəlişlərinin məqsədi hələ məlum olmayan qonaqlar yenicə oturub yerləri
 
 – Sağ ol, xala, yaxşıyam.
 
-Səbihə ilk dəfə idi ki, Nazənini belə yaxından görürdü. Ona görə Nazəninin dolu, dağ havasından qızarmış yanaqlarına, nazik, alınma qaşları altında bic-bic parıldayan qonur gözlərinə, dolu sinəsinə diqqətlə baxır; «lap körpəymiş ki, bu yazıq?!» deyə fikirləşirdi. Əfsanə gələn arvadları — xüsusən Səbihəni tanıyanda ürəyi üşürgələndi, bədəni üçündu. Əlləri sustaldı.
+Səbihə ilk dəfə idi ki, Nazənini belə yaxından görürdü. Ona görə Nazəninin dolu, dağ havasından qızarmış yanaqlarına, nazik, alınma qaşları altında bic-bic parıldayan qonur gözlərinə, dolu sinəsinə diqqətlə baxır; «lap körpəymiş ki, bu yazıq?!» deyə fikirləşirdi. Əfsanə gələn arvadları — xüsusən Səbihəni tanıyanda ürəyi üşürgələndi, bədəni üçündü. Əlləri sustaldı.
 
 «Bəlkə... hə... Deyəsən, Elməddin dünənki sözü boş yerə demirmiş. Görünür, evlərində söhbət olubmuş!» — deyə düşündü və sonra dərhal da öz-özünə etiraz etdi: «Bəlkə elə belə, bayramlaşmağa gəliblər. Karın könlündəki — buna deyiblər ha!»
 

@@ -382,7 +382,7 @@ Dəmirdözdür qurd dərisi.
 
 ***
 
-Qurd döşünu əmmişəm mən,
+Qurd döşünü əmmişəm mən,
 Süd dirriyin anasıdır.
 Döşüm vurumbatmaz olub
 Süd dirriyin anasıdır.

@@ -11,11 +11,11 @@ order: 17
 sourceNote: 'https://www.kitabxana.net/files/books/file/1368986160.pdf#page=11'
 status: DRAFT
 ---
-Şair, Hacı Qədirin dükəninə girəndə onun oğlu Ramazanı küncdə ağlayan gördü. Ömründə uşaq döyməyən, öz övladları ilə bir dost, rəfıq kimi davranan şair və müəllim üçün bundan böyük cəza yox idi. Xüsusilə ki, son illərdə Hacı Qədir, Qapaqlının acığına (nə üçünsə araları dəymişdi) Seyid Əzimlə bərk dostlaşmış və balaca Ramazanı da gətirib məktəbə vermişdi: "Ağa, əti sənin, sümüyü mənim" nə ki, lazımdı tənbeh elə; amma qoy heç olmasa hesabdan-zaddan bir az başı çıxsın, çötkədən zaddan çəkə bilsin, dükəndə mənə ol verər. Bir az da sənin dinsiz ermənin ona işto-pişto öyrətsə, divanxanada dilmanc əvəzinə özü mənə nə deyildiyini başa salar. Yoxsa dilmanclarla heç aram yoxdu, inanmıram olara" - demişdi.
+Şair, Hacı Qədirin dükəninə girəndə onun oğlu Ramazanı küncdə ağlayan gördü. Ömründə uşaq döyməyən, öz övladları ilə bir dost, rəfiq kimi davranan şair və müəllim üçün bundan böyük cəza yox idi. Xüsusilə ki, son illərdə Hacı Qədir, Qapaqlının acığına (nə üçünsə araları dəymişdi) Seyid Əzimlə bərk dostlaşmış və balaca Ramazanı da gətirib məktəbə vermişdi: "Ağa, əti sənin, sümüyü mənim" nə ki, lazımdı tənbeh elə; amma qoy heç olmasa hesabdan-zaddan bir az başı çıxsın, çötkədən zaddan çəkə bilsin, dükəndə mənə ol verər. Bir az da sənin dinsiz ermənin ona işto-pişto öyrətsə, divanxanada dilmanc əvəzinə özü mənə nə deyildiyini başa salar. Yoxsa dilmanclarla heç aram yoxdu, inanmıram olara" - demişdi.
 
 Balaca Ramazan iki il idi ki, məktəbə gəlir və əməlli-başlı oxuyurdu da. O zaman şair, Hacı Qədirin arıq vücudunu nəzərdən keçirib gülümsəmişdi "Yəqin elə sənin də ətini molla fələqqədə əridib ki, bircə sümüklərin qalıb" - deyə düşünmüşdü.
 
-Hacı Qədir bu gün nə üçünsə Ramazanı cəzalandırmışdı. Şagirdinin günahını bilməyən müəllim çox çətinlik çəkir və uşağın yanında onun tərəfıni saxlamağı da məsləhət bilmirdi. Odur ki, əvvəlcə o qədər də dərin getmədi:
+Hacı Qədir bu gün nə üçünsə Ramazanı cəzalandırmışdı. Şagirdinin günahını bilməyən müəllim çox çətinlik çəkir və uşağın yanında onun tərəfini saxlamağı da məsləhət bilmirdi. Odur ki, əvvəlcə o qədər də dərin getmədi:
 
 – Hacı, mənim şagirdimin günahı çox böyüksə, gərək cəzasını ikimiz də çəkək. Mən də cəzalanmalıyam, deməli, yaxşı tərbiyə verməmişəm.
 

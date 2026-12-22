@@ -24,7 +24,7 @@ Qətrə-qətrə kim tökər ləli-sədəfdən dürri-nab.
 Gün üzünlə qarşı durmaz, göydə xurşidi-fələk,
 Kim yetər bilmiş zəvalə oldur eylər ictinab.
 
-Gərçi ol qönçə ləbə sordum dəhanin sirrini,
+Gərçi ol qönçə ləbə sordum dəhanın sirrini,
 Təng qıldı könlümü, ta vermədi bir dəm cavab.
 
 Tökmə qanım, dilbəra, var isə cürmüm əfv qıl,

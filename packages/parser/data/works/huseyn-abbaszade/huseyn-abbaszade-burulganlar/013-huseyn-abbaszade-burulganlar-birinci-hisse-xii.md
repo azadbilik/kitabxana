@@ -123,7 +123,7 @@ Matros Həbib yanı ilə addımlayan Həmidin boy-buxununu birinci dəfə görü
 
 – Xələfov, səndən nə gəmi kapitanı olar?! Anadan xalis dənizçi doğulmusan.
 
-Matros Həbibin sözü Həmidə gülməli göründü. Son zamanlarda kiminlə tanış olursa, hərə ona bir peşənin dalınca getməyi məsləhət görürdü. Mirhadi deyirdi ki, yük daşımaq sənin boynuna biçilib. Fəttah, Pyotr Anisimoviç deyirdi ki, sən gərək ağır atlet olub daş qaldırasan. Balağa deyirdi ki, sənin yerin xalça üstüdür, pəlvan olmalisan. İndi də Həbib Namazzadə ona ayrı peşəni məsləhət bilirdi. Həmid güldü.
+Matros Həbibin sözü Həmidə gülməli göründü. Son zamanlarda kiminlə tanış olursa, hərə ona bir peşənin dalınca getməyi məsləhət görürdü. Mirhadi deyirdi ki, yük daşımaq sənin boynuna biçilib. Fəttah, Pyotr Anisimoviç deyirdi ki, sən gərək ağır atlet olub daş qaldırasan. Balağa deyirdi ki, sənin yerin xalça üstüdür, pəlvan olmalısan. İndi də Həbib Namazzadə ona ayrı peşəni məsləhət bilirdi. Həmid güldü.
 
 – Gülmə, Xələfov, mən sənin xeyrinə deyirəm.
 

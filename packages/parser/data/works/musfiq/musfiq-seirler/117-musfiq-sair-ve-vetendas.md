@@ -72,7 +72,7 @@ Bunlar həyat üçün zəhərdən acı.
 Mən bir vətəndaşam, əski nəğmələr
 Dərdli şikəstələr mənə yabançı.
 Həyatı coşduran, dalğalandıran,
-Irəli aparan nəğmələr hanı?!
+İrəli aparan nəğmələr hanı?!
 Hanı bir möhtəşəm divi andıran
 Şeir qəhrəmanı, söz qəhrəmanı?!
 Hanı, tükəndimi sevincin, odun?

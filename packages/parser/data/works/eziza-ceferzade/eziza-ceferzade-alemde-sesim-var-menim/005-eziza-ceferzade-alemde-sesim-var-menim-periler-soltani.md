@@ -183,7 +183,7 @@ Cavanın ürəyi ağrıdı: "Kaş bunu əvvəldən duymuş olaydım, heç sənin
 
 Şairin ürəyi sızıldadı, köksündəki yara zoqquldadı; o başqalarına sevinc bəxş edən bədbəxt insanı ovundurmaq üçün söz tapa bilmirdi. Ona elə gəldi ki, Sona açıq məzara diri-diri, gəlinlik duvağı, məşşatə bəzəyi ilə soxulmuş gəlindir! "Az ömrümdə bir çox açıq və örtülü məzar görmüşəm, amma heç birində sənin kimi canlı meyit, süslü gəlin görməmişəm. Göllərimizin yaşılbaş sonası, düzlərimizin körpə ceyranı, səni qadınlıq və analıq səadətindən məhrum edən zəmanə lənətə gəlsin".
 
-Sona onun üzündən keçən kədəri, dərin-dərin qəlbini çulğalayan əzabı, yası duyurdu. Nə qədər gözüaçıq, görüb-götürmüş olsa da, birdən könlünə amansız bir qorxu hakim kəsildi. "Axı o seyid peyğəmber övladıdı, narazı qaytararam, birdən Allah eləməmiş, qarğış elər mənə, nəfsi üstümdə qalar, yıxıllam qıçım sınar, ay Allah, mən nə iş tutdum. Peyğəmbər balasının, həzrət Fatimə nəvəsinin könlünə dəydim, ah-naləyə düşərəm; kaş dilim quruyaydı..."
+Sona onun üzündən keçən kədəri, dərin-dərin qəlbini çulğalayan əzabı, yası duyurdu. Nə qədər gözüaçıq, görüb-götürmüş olsa da, birdən könlünə amansız bir qorxu hakim kəsildi. "Axı o seyid peyğəmbər övladıdı, narazı qaytararam, birdən Allah eləməmiş, qarğış elər mənə, nəfsi üstümdə qalar, yıxıllam qıçım sınar, ay Allah, mən nə iş tutdum. Peyğəmbər balasının, həzrət Fatimə nəvəsinin könlünə dəydim, ah-naləyə düşərəm; kaş dilim quruyaydı..."
 
 Sona qəfıldən əyildi, Seyidin əlindən tutdu. Cavan nə olduğunu dərk etməyə macal tapmamış, qız onun əllərini isti göz yaşları qarışıq odlu öpüşlərə qərq etdi. Şairin ürəyinin başı yandı. Qız deyirdi:
 
@@ -229,7 +229,7 @@ Salar bəlavü qəmü fırqəti araya fələk...
 
 – Bıy, nəüzənbillah...
 
-Quran ayələrindəndir. Ərəbcə mənasına görə şair Sonanın saçlarını geceyə (leyl), üzünü günəşə (şəms) bənzədir.
+Quran ayələrindəndir. Ərəbcə mənasına görə şair Sonanın saçlarını gecəyə (leyl), üzünü günəşə (şəms) bənzədir.
 
 – "Vermərəm könlümü bir dilbərə bundan sonra" -arın-arxayın qal, Sona! Hər dəfə rəqsüvə baxdıqca sənətinə səcdə edəcəyəm, qaşların qibləm, kuyin Kəbəm olacaq. Sənə səcdə, sənin övsafın dinim, imanım olacaq. Ömrümün axırınacan, Sona! Qəsəm ol xaliqə ki, səni belə ecazkar yaradıb! Əgər ondan sənə dönmüşəmsə, qoy özündən küssün!
 

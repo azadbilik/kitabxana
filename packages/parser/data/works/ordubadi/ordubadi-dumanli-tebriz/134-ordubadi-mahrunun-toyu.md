@@ -49,7 +49,7 @@ O. birdə göz qapaqlarını qaldırıb:
 
 Mahru daha danışmadı. Onun sevincini çöhrəsindəki qırmızılığın tez-tez dəyişməsindən təyin etmək olurdu.
 
-Mən Təhminə xanımı Məşədi Kazım ağanın dalınca göndərdim. Bu gün cümə günü olduğu üçün Məşədi Kazım öz ailəsi ilə, Nina da öz Məcidi ilə mənim yanımda nahar edəcəkdilər. Bu qanunü Məşədi Kazım ağa qoymuşdu.
+Mən Təhminə xanımı Məşədi Kazım ağanın dalınca göndərdim. Bu gün cümə günü olduğu üçün Məşədi Kazım öz ailəsi ilə, Nina da öz Məcidi ilə mənim yanımda nahar edəcəkdilər. Bu qanunu Məşədi Kazım ağa qoymuşdu.
 
 Hamı bir yerə yığıldı, Mahru isə bizim nə kimi söhbətlə məşğu! olmaq istədiyimizi bildiyi üçün evdən çıxdı.
 
@@ -119,7 +119,7 @@ Onsuz da gecə küçələrə çıxmağa adət etməyən Təbriz əhalisi, şidd�
 
 Biz Mahrunun tapşırığına görə axşam saat doqquzun yarısında onu gətirmək üçün Məşədi Kazım ağanın faytonunu sərdar Rəşidin qapısına göndərmişdik. Mahrunu gətirmək üçün Əsədin özü getmişdi.
 
-Əsəd Məşədi Kazım ağanın faytonu ilə sərdar Rəşidin qapısına yetişdiyi zaman orada başqa bir fayton durduğunu gördü. O bu faytondan heç də şübhələnmədi, sərdar Rəşidin evində başqa qonaqlarin olduğunu düşünərək burada qeyri-təbii heç bir şey zənn etmədi.
+Əsəd Məşədi Kazım ağanın faytonu ilə sərdar Rəşidin qapısına yetişdiyi zaman orada başqa bir fayton durduğunu gördü. O bu faytondan heç də şübhələnmədi, sərdar Rəşidin evində başqa qonaqların olduğunu düşünərək burada qeyri-təbii heç bir şey zənn etmədi.
 
 Əsəd fatyonda xeyli oturdu, Mahrunun yubanması və vədə verdiyi saatda bayıra çıxmaması Əsədi şübhəyə saldı.
 

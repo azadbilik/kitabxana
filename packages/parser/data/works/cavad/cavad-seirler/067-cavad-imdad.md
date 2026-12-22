@@ -16,7 +16,7 @@ Məzlum səsi duydum, mən dada gəldim!
 
 Ziyafət görmədim , yaslıdır ellər,
 Çoxalmış məzarlar, dərdini söylər.
-Talanmış şanələr, yolunmuş teller,
+Talanmış şanələr, yolunmuş tellər,
 Olduğunu duydum, imdada gəldim!
 
 Yarılmış qorxudan pənbə dodaqlar,

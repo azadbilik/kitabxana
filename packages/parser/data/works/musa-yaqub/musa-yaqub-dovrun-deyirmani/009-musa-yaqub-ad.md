@@ -260,7 +260,7 @@ Burdayam,
 o harda axtarır məni?..
 Oğul itirənlər,
 məni də görün.
-Itkin ünvanlardan, itkin adlardan
+İtkin ünvanlardan, itkin adlardan
 Xəbər gətirənlər,
 məni də görün.
 Bəlkə də boyumdan tanıyasınız.

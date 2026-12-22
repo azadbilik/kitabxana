@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Əsfa, ey odibi-pakzomir,
 Daim oldum qəyu dəfnə qərid.
-Millete pəndin olmaz çağir,
+Millete pəndin olmaz çağır,
 Fikrini tutdu bir sükuti-əmiq!
 
 Güi saçıb pişkahı-rabində

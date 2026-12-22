@@ -37,7 +37,7 @@ Mütəəllimə.A müəllim ələndi, siz bu gün lap özgə cür danışırsın�
 
 Müəllim. Söz açıldı da deyirəm. Çox da sevininə ki, “işıq” çıxdı, insanlıq yolu ilə istədiyimizi elərik.
 
-Görürsən, istanbulda bir xanım fotoqrafıyasını aldırmış ki, uzaqda olan bacı-qardaşına göndərsin. Bu xəbəri “İşıq” duyan kimi bax o xanım üçün nə qiyamətlər qopartdı. O xanımı şəriətdən çıxmış bir böyük günahkar hesab etdi və həqqı də var idi.
+Görürsən, istanbulda bir xanım fotoqrafıyasını aldırmış ki, uzaqda olan bacı-qardaşına göndərsin. Bu xəbəri “İşıq” duyan kimi bax o xanım üçün nə qiyamətlər qopartdı. O xanımı şəriətdən çıxmış bir böyük günahkar hesab etdi və həqqi də var idi.
 
 Mütəəllimə. Bağışlayınız, bunda yanlışlıq olmalı. Fotoqraf çıxartmaqda nə var? Xədicə xanımın özü de çıxarıbdır. Özü də Tiflisdə həmişə üzüaçıq gəzirdi. Avamı aldatmaq üçün ikiüzlü olmağı Xədicə xanıma layiq görmürəm.
 

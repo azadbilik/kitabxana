@@ -145,7 +145,7 @@ Nə deyim mən bu göyün mehvərinə
 Ki, bu köhlənləri yığmış başına.
 Hər bulud sonra çatılmış qaşına,
 Düşünür, cəzb ediyor ənzari;
-Baxaraq mən dəxi altdan yuxari,
+Baxaraq mən dəxi altdan yuxarı,
 Süzərim bunları heyran-heyran.
 Bu zaman zehnimi şiddətlə saran
 Duyğular toplaşaraq bir araya,
@@ -191,12 +191,12 @@ Saracaq dövrəni rahatlıq evi,
 Çünki əsrin şu bəşər adlı divi
 Səni pək başqa bir aləm yapacaq,
 Çayların bəlkə yolundan sapacaq.
-Işləyib çox çəkəcəklər zəhmət,
+İşləyib çox çəkəcəklər zəhmət,
 Edəcəklər bizə onlar xidmət.
 Dırmaşıb köksünə raylar bir gün
 Şəhrə əlbət olacaqsan üskün.
 Bir sabah mavi, yaşıl qoynunda
-Incilər parlayacaq boynunda.
+İncilər parlayacaq boynunda.
 O zaman aylara, ulduzlara sən
 Gecələr eyləyəcəksənmi pəsənd?
 Böylə qalsan əgər, ey Göygöl, inan

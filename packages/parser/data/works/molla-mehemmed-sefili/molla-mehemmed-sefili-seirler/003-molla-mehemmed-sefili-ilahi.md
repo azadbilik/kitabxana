@@ -30,7 +30,7 @@ O taxti tacından keçmiş yatarlar.
 Cümlə möminlərə hakkın rəhməti,
 İki cahan sərvərinin hörməti,
 Dilərlər sağlardan xeyir-xeyrəti,
-Koluni duaya açmiş yatarlar.
+Koluni duaya açmış yatarlar.
 
 Çalışıb-çalışıb boş kalmiyanlar,
 Mərhum kalmaz Allah diyanlar,
@@ -55,4 +55,4 @@ Korxuli köprilərdən keçmiş yatarlar.
 Səfili zikr edər, şahların şahi,
 Gündən-günə artiyer bu mərəq dəxi.
 Əvliya-ənbiya mömin ərvahan,
-Cənnətdən pəncərə açmiş yatarlar.
+Cənnətdən pəncərə açmış yatarlar.

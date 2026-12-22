@@ -81,7 +81,7 @@ Hacabud dəvənin belində yırğalanan qoca neftçi Mollu kəndinə çatmamış
 
 – Xala, tezdən bizim çardağa bir sağsağan qonmuşdu. Qanadlarını çala-çala elə oxuyurdu ki! Xeyir xəbər eşidəcəyik.
 
-– Ay qızım, allah ağzından eşitsin. Dünən bizim iydəyə də ikisi qonmuşdu... Ürəyimə damıb, gərək bir səs-soraq çıxsın. Sağsağan xeyirli quşdur. Eh, ay qızim, kasıba gün yoxdur bu zəmanədə. Əlim ürəymin üstə durmur. Qorxuram uşaqları bir kələklə dolaşdıra-lar. Nə bilim, deyirlər, o Topal canı yanmış Molla Əhmədin yanında qur’ana da əl basıb, bilmək olur ki! Koxa Ala Mahmud bəy də bir yandan bizə düşmən kəsilib. Nəbini də sağ olsun... yetənə yetir, yetməyənə bir daş atır.
+– Ay qızım, allah ağzından eşitsin. Dünən bizim iydəyə də ikisi qonmuşdu... Ürəyimə damıb, gərək bir səs-soraq çıxsın. Sağsağan xeyirli quşdur. Eh, ay qızım, kasıba gün yoxdur bu zəmanədə. Əlim ürəymin üstə durmur. Qorxuram uşaqları bir kələklə dolaşdıra-lar. Nə bilim, deyirlər, o Topal canı yanmış Molla Əhmədin yanında qur’ana da əl basıb, bilmək olur ki! Koxa Ala Mahmud bəy də bir yandan bizə düşmən kəsilib. Nəbini də sağ olsun... yetənə yetir, yetməyənə bir daş atır.
 
 – Gözəl xala, koxada bir koxalıq qalmayıb. Topal da qorxusundan saxsı yükü aparır.
 
@@ -119,7 +119,7 @@ Molla Əhməd canamazını təzəcə yığışdırırdı. O, ayağa qalxıb uzun
 
 – Molla, başına dönüm, istixarə hə göstərdi?
 
-– Ey allahın fağır bəndəsi, axırı xeyir olar, inşallah... Malını, pulunu özünə çəpər elə, dünya malina qızırqanma, məndən sənə əmanət, özündən yaxşı dolananlara baxıb qəmgin olma və düşün ki, sənin o pis bildiyin günlərin də həsrətini çəkənlər var. Gözəgörünməzin nəfəsi övladlarının üstündədir. Get bir ye, min dəfə allaha şükür elə. Vaxtbivaxt əlin o gözəgörünməzin ətəyində olsun. Kor quşun yuvasını allah özü tikər. Oğlanlarının qara çuxası hələ oyaqdır, inşallah, tezliklə gəlib çıxarlar. Xoruz yenə çırpınıb mollanın nəzərini oğurladı. Molla yavaşca qımışdı. Gözəl xoruzun başını yenidən qanadının altına qoyub, qoltuğuna sıxdı.
+– Ey allahın fağır bəndəsi, axırı xeyir olar, inşallah... Malını, pulunu özünə çəpər elə, dünya malına qızırqanma, məndən sənə əmanət, özündən yaxşı dolananlara baxıb qəmgin olma və düşün ki, sənin o pis bildiyin günlərin də həsrətini çəkənlər var. Gözəgörünməzin nəfəsi övladlarının üstündədir. Get bir ye, min dəfə allaha şükür elə. Vaxtbivaxt əlin o gözəgörünməzin ətəyində olsun. Kor quşun yuvasını allah özü tikər. Oğlanlarının qara çuxası hələ oyaqdır, inşallah, tezliklə gəlib çıxarlar. Xoruz yenə çırpınıb mollanın nəzərini oğurladı. Molla yavaşca qımışdı. Gözəl xoruzun başını yenidən qanadının altına qoyub, qoltuğuna sıxdı.
 
 – Molla, allah ağzından eşitsin... Nəbinin canı haqqı, elə bil heç dünyada yaşamıram. Qorxuram fikir məni öldürə, uşaqları heç görə bilməyəm.
 

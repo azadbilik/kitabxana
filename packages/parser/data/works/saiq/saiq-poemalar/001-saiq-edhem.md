@@ -254,7 +254,7 @@ Atından endi Ədil, qarşısında diz çökdü,
 Götürdü torpağını öpdü, öpdü, yaş tökdü.
 Uzatdı xəncəri: – Al intiqamını, bəlkə,
 Başımdan uçsun içimdə sızıldayan bu ləkə!
-Qocada sönmuş idi artıq intiqam və kin,
+Qocada sönmüş idi artıq intiqam və kin,
 Atından endi yerə, verdi qatilə təskin.
 Ədil coşurdu, ona etməyirdi heç təsir.
 İçində qəlbini sanki qara ilan gəmirir:

@@ -18,7 +18,7 @@ Görənlər olmasın divanələr var.
 Nəşələr əməyim bu qəmli gecə,
 Bağrına od basan pərvanələr var.
 
-Həyatin sonuymuş bir solğun çiçək,
+Həyatın sonuymuş bir solğun çiçək,
 Qəmləri öldürən qəm olsa gərək,
 Açmadı ağlayan üzləri fələk,
 Cahanda göz yaşı, qəmxanələr var.
@@ -30,7 +30,7 @@ Onda da şübhələr, əfsanələr var.
 
 Nəsibim oldusa bu ahu-vaylar,
 Dün gecə əl verib bahara yaylar,
-Ucaldı göylərə şanli saraylar,
+Ucaldı göylərə şanlı saraylar,
 Düşünməz nerədə viranələr var.
 
 Saqiya! Saqiya! Yetir özünü,

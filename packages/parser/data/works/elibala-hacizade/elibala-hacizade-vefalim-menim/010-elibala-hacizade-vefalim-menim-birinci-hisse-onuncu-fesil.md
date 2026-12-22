@@ -181,7 +181,7 @@ Qız nəzakətlə əlini əvvəl Samirə, sonra Ceyhuna uzadıb:
 
 – Beş aydan sonra...
 
-– Hm... — Regina qımışdı — Onda Suleymançikə baş çəkərəm, yəqin yaxşı suvenirlər gətirəcək... Hə, di nə durmusunuz? Yaxın gəlin. Bir az canımızı qızdıraq, hayıf, zakuskamız yoxdur... «Zakuska» sözünu eşidən kimi Samir elə bil ayıldı.
+– Hm... — Regina qımışdı — Onda Suleymançikə baş çəkərəm, yəqin yaxşı suvenirlər gətirəcək... Hə, di nə durmusunuz? Yaxın gəlin. Bir az canımızı qızdıraq, hayıf, zakuskamız yoxdur... «Zakuska» sözünü eşidən kimi Samir elə bil ayıldı.
 
 – Mən... bu saat bir şey təşkil edərəm. Siz oturun, mən gəlirəm — deyib tələsik çıxdı. Evləri beşinci mərtəbədə idi. Anası Əhmədlidə ərdə olan bacısının yanına getmişdi — Nərgiz təzə ana olmuşdu. Kömək eləmək lazım idi. Samir üçün kotlet, dolma bişirib soyuducuya qoymuşdu.
 

@@ -141,9 +141,9 @@ Xosrove keşvəre ma ta bovəd in şirinkar,
 
 Lalesan dideye mərdom həme gülgün bəşəd.
 
-Üzre təqsir-həmixahəd o kuyəd məmur,
+Üzrə təqsir-həmixahəd o kuyəd məmur,
 
-Ki cinayət həsəbül əmre hümayün başəd.
+Ki cinayət həsəbül əmrə hümayün başəd.
 
 Hər ke zin piş cəvan mord və çenin ruz nədid,
 

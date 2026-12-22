@@ -17,7 +17,7 @@ Məşhur rus şairi Nekrasov demişdir ki, şair olmaya da bilərsən, lakin və
 
 “Şaxta kəsirdi, qar yağdı, canilər isə Azərbaycanın qəhrəman oğullarının cənazələrini küçələrin daşları və xiyabanın asfaltı üzərində sürüyürdülər” (Abbas Cəfəri).
 
-İnsan bu qanlı, bu dəhşətli səhnəni göz önünə gətirdiyi zaman ürək adi vəziyyətini itirir, keçirdiyimiz təlatüm və həyəcan köksün qəfəsinə sığmır. Bu qanlı, faciəli səhnə bizə orta əsr vəhşətlərini, nəhayət, bütün insani hisslərdən məhrum olan alman faşizminin insanları diri-diri odlara-alovlara atmasını xatırlatmırmı? Lakin dünya oxucuları yuxarida təsvir olunan bu hadisəni göz önünə gətirmək istəsələr, fikrən nə orta əsrə, nə də qadir sovet xalqının hünərilə sərnişin edilmiş, külü göylərə sovrulmuş faşist Almaniyasına getməsin, indiki İrana diqqətlə baxsınlar.
+İnsan bu qanlı, bu dəhşətli səhnəni göz önünə gətirdiyi zaman ürək adi vəziyyətini itirir, keçirdiyimiz təlatüm və həyəcan köksün qəfəsinə sığmır. Bu qanlı, faciəli səhnə bizə orta əsr vəhşətlərini, nəhayət, bütün insani hisslərdən məhrum olan alman faşizminin insanları diri-diri odlara-alovlara atmasını xatırlatmırmı? Lakin dünya oxucuları yuxarıda təsvir olunan bu hadisəni göz önünə gətirmək istəsələr, fikrən nə orta əsrə, nə də qadir sovet xalqının hünərilə sərnişin edilmiş, külü göylərə sovrulmuş faşist Almaniyasına getməsin, indiki İrana diqqətlə baxsınlar.
 
 Öz müqəddəs qanları ilə Təbrizin daşlı küçələrini, meydanlarını, bütün İran Azərbaycanı torpağını, eləcə də bütün İran torpağını suvaran, dar ağacı ayağına mərdanə gedən qəhrəmanlar kimdir? Onlar nə kimi amal və məqsəd uğrunda öz canlarını, gənc və qoca ömürlərini qurban verirlər?
 

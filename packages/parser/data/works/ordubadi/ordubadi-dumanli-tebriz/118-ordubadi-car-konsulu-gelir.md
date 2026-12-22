@@ -77,7 +77,7 @@ Mən də təmiz və ziyafətə məxsus paltarlarımı geyinmişdim, bu halda Mə
 
 – Hələ günəşin başı yarımçıqdırl – dedi və tez qayıdıb evinə qaçdı, on dəqiqədən sonra ən qiymətli bir sancaq gətirib Ninanın döşünə taxdı.
 
-– Məşədi Kazım əmin səni cöldən tapmayıbdır, – dedi və güldü. İnqilabdan milyonlar qazanmış bu tacir dalımızca: – Gedin, işləriniz uğurlu olsun, – dedi və Ninaya müraciətlə: – Qızım, onu ağanın yadina salarsan hal – deyib bizi avtomobilin yanına qədər ötürdü.
+– Məşədi Kazım əmin səni cöldən tapmayıbdır, – dedi və güldü. İnqilabdan milyonlar qazanmış bu tacir dalımızca: – Gedin, işləriniz uğurlu olsun, – dedi və Ninaya müraciətlə: – Qızım, onu ağanın yadına salarsan hal – deyib bizi avtomobilin yanına qədər ötürdü.
 
 Biz konsulun ziyafət salonuna yox, öz xüsusi otaqlarına, ailəsi yaşayan mənzilə getdik. Ziyafət otaqlarında heç kəs yox idi, çünki çox tez idi. Konsul mənim əlimi sıxdığı zaman:
 

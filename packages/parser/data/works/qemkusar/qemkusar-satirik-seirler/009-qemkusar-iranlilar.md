@@ -20,7 +20,7 @@ Etiraz etmişdiiər hər bimürüvvet iutiye,
 Nitqidə natiqləri bənzərdi sanki tutiyə,
 Zənn edərdi cümlə, şəksiz, qandılar iranlılar.
 
-Hər şəhərde, qəryedə yapmışdtlar bir əncümən,
+Hər şəhərdə, qəryedə yapmışdtlar bir əncümən,
 Coqə-coqe toplanıb eylərdiler fikri-vəten,
 Dəm vuraxdı cövri-istibdadidən hər bir yetən,
 Guya hürriyyətə qurbandılar iranlılar.
@@ -46,7 +46,7 @@ Min deyil, beş min deyİl, mən hansını dəryad edim,
 Müxtəsor, bir heykəh-bicandılar iranlılar.
 
 Hər nə məclis qurdular, hər yerde şura etdilər,
-Bİr ətin, bir əkməgin taksində deva etdiler,
+Bİr ətin, bir əkməgin taksində deva etdilər,
 Hər yerin hakimlərin bir bİsərüpa etdilər,
 Onların hər məkrinə tovlandılar iranlılar,
 

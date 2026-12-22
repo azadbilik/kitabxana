@@ -973,7 +973,7 @@ Böcək. Kan kardeşlərimə şu canımı da kurban veriyorum.
 
 Mələk. Ya niçevo ne ponimayu.
 
-Kamran. Çox ürəyitəmiz, istiqanlı, sadə bir tifil, cocuq kibi sade.
+Kamran. Çox ürəyitəmiz, istiqanlı, sadə bir tifil, cocuq kibi sadə.
 
 Qüdrət. Yox ey, mən çox rəqslər görmüşəm, lap qurultaylar sarayında “Lebedinni ozera”nı da görmüşəm, Maiseyevi də, lap o Yesimbayevi də... amma belə... Hələ Fransada... inqilab adası, halal olsun ona, Kubada.. Bir dəfə də təcrübə mübadiləsi ilə bir dəstə qəhrəman deleqasiyasında Varşavaya getmişdim. Apardılar bizi Maksimbara, amma gizlin getmişdik, olmazdı, nəysə, yaxşı, kefin istəyən bir striptiz oldu... Bah-bah-bah... Bax o, sənətiydi, xalis incəsənət...
 

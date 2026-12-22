@@ -1371,7 +1371,7 @@ Haq sevər yalnız əhli-mə’rifəti.
 
 K o r l a r
 
-Ey böyük şeyx, mərhəmət!.. Imdad!..
+Ey böyük şeyx, mərhəmət!.. İmdad!..
 
 Şeyx Sən’an
 

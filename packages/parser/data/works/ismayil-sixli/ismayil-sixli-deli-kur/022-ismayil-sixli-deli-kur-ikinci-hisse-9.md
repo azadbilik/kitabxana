@@ -12,7 +12,7 @@ order: 22
 sourceNote: 'https://www.kitabxana.net/files/books/file/1281261634.pdf#page=7'
 status: DRAFT
 ---
-Qəmər at sahibinin hirsləndiyini duymuş kimi yüyəni çeynəyib fınxırdıqca ağzından köpük daşlanırdı. O, qaranlıqda güclə seçilən qadını döşünün altına alıb əzmək istəyirdi. Atin isti nəfəsini kürəyinin ortasında duyan Şahnigar isə səsini çıxartmadan yumaq kimi bükülüb irəliləyirdi. Uzun donunun ətəyi kol-kosa ilişib təngildəsə də dayanmır, ayağı büdrəyib yıxılan kimi sıçrayıb qalxır, şallağın çiyni aşağı enəcəyindən qorxduğuna görə canını dişinə tutub yorturdu. Kəndə çaxnaşmna düşmüşdü. İtlər ağız-ağıza verib ulaşır, orda-burda tüfəng atılırdı.
+Qəmər at sahibinin hirsləndiyini duymuş kimi yüyəni çeynəyib fınxırdıqca ağzından köpük daşlanırdı. O, qaranlıqda güclə seçilən qadını döşünün altına alıb əzmək istəyirdi. Atın isti nəfəsini kürəyinin ortasında duyan Şahnigar isə səsini çıxartmadan yumaq kimi bükülüb irəliləyirdi. Uzun donunun ətəyi kol-kosa ilişib təngildəsə də dayanmır, ayağı büdrəyib yıxılan kimi sıçrayıb qalxır, şallağın çiyni aşağı enəcəyindən qorxduğuna görə canını dişinə tutub yorturdu. Kəndə çaxnaşmna düşmüşdü. İtlər ağız-ağıza verib ulaşır, orda-burda tüfəng atılırdı.
 
 Cahandar ağa susurdu. Gözünü atın qulaqları arasından irəli zilləyib, güclə görünən bacısına baxırdı. O gah sirkənlikdə təmiz itən, gah da az qalan atın ayağı altına düşən. Şahnigarın ağaran paltarından başqa heç nə görmürdü. Dodaqları səyriyir, barmağı isə tüfəngin tətiyində oynayırdı.
 

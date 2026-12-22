@@ -1521,7 +1521,7 @@ Bu əsnada xan onları çağırtdırdı. Mağarın baş tərəfində əyləşmi�
 
 **14**
 
-1786-cı ilin baharı idi. Leysan yağışları iki gün idi ki, ara vermişdi. Sarayın Əsgərana baxan bürcü döşənib, qonaqlar oturmuşdu. Şəhərin bütün əyan və əşrəfı burada idi. Bu ziyafət yenicə Şişəyə gəlmiş Avar xanı Ömərin şərəfinə düzəlmişdi. Ömər xan Gürcüstanı talayıb, Vaxanq qalasından əsir götürdüyü Abaşidzenin iki qızının birini özünə, Yelena adlı o birisini də bir çox hədiyyələrlə bərabər İbrahim xana peşkəş gətirmişdi. İbrahim xan Yelenanın gözəlliyinə heyran qalaraq, onun adını “Cavahir” qoyub, hərəm tacının görkəmli bir yerinə nəsb eləmişdi. Cavahir xanımdan aldığı həzz xanın çöhrəsində həkk olunmuş daimi qəzəb izlərini silib götürmüş, onu xoşrəftar, mülayim bir süfrə sahibinə çevirmişdi: hər kəs məmnuniyyətlə ikram edirdi. Xanın bütün diqqəti yuxarı başda əyləşmiş qartal burunlu, şahbaz baxışlı, çevik hərəkətli və şumal boy-buxunlu Ömər xanda idi. Ömər xan böyük bir iştəha ilə plovu yeyir və Gürcüstan səfərini məxrəcdən gəlmə bir
+1786-cı ilin baharı idi. Leysan yağışları iki gün idi ki, ara vermişdi. Sarayın Əsgərana baxan bürcü döşənib, qonaqlar oturmuşdu. Şəhərin bütün əyan və əşrəfi burada idi. Bu ziyafət yenicə Şişəyə gəlmiş Avar xanı Ömərin şərəfinə düzəlmişdi. Ömər xan Gürcüstanı talayıb, Vaxanq qalasından əsir götürdüyü Abaşidzenin iki qızının birini özünə, Yelena adlı o birisini də bir çox hədiyyələrlə bərabər İbrahim xana peşkəş gətirmişdi. İbrahim xan Yelenanın gözəlliyinə heyran qalaraq, onun adını “Cavahir” qoyub, hərəm tacının görkəmli bir yerinə nəsb eləmişdi. Cavahir xanımdan aldığı həzz xanın çöhrəsində həkk olunmuş daimi qəzəb izlərini silib götürmüş, onu xoşrəftar, mülayim bir süfrə sahibinə çevirmişdi: hər kəs məmnuniyyətlə ikram edirdi. Xanın bütün diqqəti yuxarı başda əyləşmiş qartal burunlu, şahbaz baxışlı, çevik hərəkətli və şumal boy-buxunlu Ömər xanda idi. Ömər xan böyük bir iştəha ilə plovu yeyir və Gürcüstan səfərini məxrəcdən gəlmə bir
 
 Dağıstanlıya məxsus tələffüzlə türkcə söyləyirdi:
 
@@ -1601,7 +1601,7 @@ Vidadi bu fikrə qane olmurdu:
 
 – Bu sən deyənlər İnsanın özündən asılı olmasa?
 
-– Necə yənı olmasa? İnsan faili-muxtardır. Hər şeyi özünə tabe etməlidir.
+– Necə yəni olmasa? İnsan faili-muxtardır. Hər şeyi özünə tabe etməlidir.
 
 Vidadi Vaqiflə heç razılaşmayaraq dedi:
 

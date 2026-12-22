@@ -20,7 +20,7 @@ Qulaqları səs aldı. Axşamdan çaxnaşma içərisində vurnuxan camaatın ç�
 
 Boylanıb şüşələri qırıq-qırıq olmuş pəncərədən eşiyə baxmaq istədi. Lakin hələ də qan sızan ayağının yarası elə sızıldadı ki, yerindən tərpənə bilmədi. Başında da bərk ağrı başlamışdı. Çünki bütün gecəni bir dəqiqə belə çimir vurmamışdı. Top mərmiləri ev-evlərinin lap böyründə partlayırdı. Dəqiqəbədəqiqə gözləmişdi ki, onlardan biri də indicə damlarına düşəcək və onu körpəsi ilə birlikdə göyə sovuracaqdır. Zavallı körpə də sübhədək kiriməmişdi.
 
-Üç gün qabaq həyətlərinin ortasında partlamış top mərmisindən yaralanmış ayağının sızıltısı isə ara vermirdi. Baldırının sallana qalmiş ətini yerinə yapışdırıb, üstündən bərk-bərk sarısa da, ağrısı kəsmirdi. Qanı hələ də sızırdı.
+Üç gün qabaq həyətlərinin ortasında partlamış top mərmisindən yaralanmış ayağının sızıltısı isə ara vermirdi. Baldırının sallana qalmış ətini yerinə yapışdırıb, üstündən bərk-bərk sarısa da, ağrısı kəsmirdi. Qanı hələ də sızırdı.
 
 Bu zaman burnuna hardansa yanğın iyi gəldi. «Canını dişinə tuta-raq, yenə pəncərəyə tərəf boylandı. Dağların başı tüstüdən görünmürdü. Aşağılarda qoşa çinar tərəfdəki bütün evlər alov içində idi. Uçuq daş-divardan qalxan toz-torpaq buludları yanğının tüstülərinə qarışaraq, burula-burula onlara tərəf yayılırdı. Birdən eşik tərəfdən hənirti eşidildi. Səslər getdikcə gücləndi. Xəzangül yaxınlıqda erməni danışıqlarını aydın ayırd edə bildi. Bundan dəhşətə gəldi: “Aman Allah, ermənilər kəndə giriblər”. Bədənini titrətmə bürüdü. Yarpaq kimi əsən əlləri ilə körpəsini beşiyindən qaldırıb, sinəsinə basdı. Buz kimi soyuq yanaqları ilə süzülən göz yaşları anasının əmməyə başlamış körpənin də sifətini islatdı. Xəzangülün ürəyi sanki sinəsindən qopub, boğazında çırpınırdı.
 

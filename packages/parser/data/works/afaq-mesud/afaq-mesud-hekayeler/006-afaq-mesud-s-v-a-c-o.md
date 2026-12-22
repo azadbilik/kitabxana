@@ -180,7 +180,7 @@ Qiyam Rusiyada hərbi təhsil almış bir qrup rusdilli Azərbaycan zabiti tər�
 
 – Nə qədər qəribə də olsa, bu yazıların müəllifləri, bizim həmvətənlər, bu torpaqda böyümüş azərbaycanlılardır… - jurnalistin səsi kadr arxasından eşidildi və kamera divarlardan birinin üstünə yeridi.
 
-…Yazıların çoxu rus sözləri idi… Bəziləri qara kömürlə yazılmışdi, çoxu mıxla, ya hansısa ucuiti alətlə cızılmışdı. Bəziləri aydınca oxunurdu da.
+…Yazıların çoxu rus sözləri idi… Bəziləri qara kömürlə yazılmışdı, çoxu mıxla, ya hansısa ucuiti alətlə cızılmışdı. Bəziləri aydınca oxunurdu da.
 
 Qulam Hüseynli eynəyini gözünə yaxınlaşdırıb ekrana sarı əyildi və sözlərdən bir neçəsini hecalaya-hecalaya oxudu. Bu, iri hərflərlə yazılmış «svoboda», «slovo» sözləri idi. Yazıların arasında ani bir kadrda gözünə dəyən, ya bəlkə görünən tanış beş hərfdən isə Qulam Hüseynlinin az qaldı oturduğu yerdə ürəyi dayana…
 

@@ -33,7 +33,7 @@ Ey lətafətbəxşi-əyyami-bahar!
 
 Açılıb ol bir güli-sədbərgi-al,
 Lütfilə hər canibə saç atrlər.
-Dağlari, səhralari həp sərbəsər
+Dağları, səhralari həp sərbəsər
 Qıl müəttər cənnəti-rizvan misal.
 
 Bir süruri-vəcdə dalsın kainat,

@@ -203,7 +203,7 @@ Yatmaq üçün iki adama bir otaq təxsis edilmişdi. Ceynizlə bir yerdə düş
 
 – Əcdadın mənəviyyat dairəsi dar olsa belə onun məzmunu bizə mane təşkil edəməz. Çünki keçmişin təcrübəsi hal-hazır üçün faydalıdır.
 
-Bizim ənənələrimizdə əsrlərin təcrübəsindən başqa bir də anlaşılmaz bir hüsn var. Istehza etsən belə mən bu hüsnün məftunuyam.
+Bizim ənənələrimizdə əsrlərin təcrübəsindən başqa bir də anlaşılmaz bir hüsn var. İstehza etsən belə mən bu hüsnün məftunuyam.
 
 Sözlərimdən Çeynizin dodaqlarından şübhəli bir təbəssüm zühur etdi.
 
@@ -659,7 +659,7 @@ Başını qaldırıb, yaşılı gözlərini heyrətlə gözlərimə dikdi.
 
 – Gedərsən, sirrimiz açılar, bizə hücum edərlər. Nuşa israr etmək istədi. Mən qəti səslə:
 
-– Ya ana eşqi, ya yoldaş eşqi! Ikisindən biri olmalı. Nuşa susdu. Bu əsnada qapı yavaşca tıqqıldadı. Açdım. Ceyniz idi.
+– Ya ana eşqi, ya yoldaş eşqi! İkisindən biri olmalı. Nuşa susdu. Bu əsnada qapı yavaşca tıqqıldadı. Açdım. Ceyniz idi.
 
 – Hər kəs hazır, – dedi. – Gecə qəbilə yuxuya dalarkən yola düşəcəyik.
 
@@ -1684,7 +1684,7 @@ Hərəm ağası uzun-uzadı danışdı, ağladı, ancaq səbəbin kim olduğunu 
 
 Okabay qəzəbindən qızardısa da, müqavimətdən duyduğu həzz qəzəbini eşqə çevirdi.
 
-Axşam qız tələb olundu. Çimmək üçün su və təzə paltar hazırlatdım. Qız təklifimi rədd etdi. Israr etdim, olmadı. Xaqanın təkrar tələbinə rəğmən qız getmədi. Məsələni cəlladın bıçağı həll edəcək, zənn etdim...
+Axşam qız tələb olundu. Çimmək üçün su və təzə paltar hazırlatdım. Qız təklifimi rədd etdi. İsrar etdim, olmadı. Xaqanın təkrar tələbinə rəğmən qız getmədi. Məsələni cəlladın bıçağı həll edəcək, zənn etdim...
 
 Nəhayət, xaqanın qəzəbi mərhəmətə çevrildi və əlavə olaraq qıza bir dəstə gül və bir çox altun zinətlər göndərildi.
 

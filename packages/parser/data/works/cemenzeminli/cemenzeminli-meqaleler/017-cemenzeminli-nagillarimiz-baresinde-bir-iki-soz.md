@@ -55,7 +55,7 @@ Caçcı padşaha baş endirib çıxır.
 
 Buncuğaz yola düşür, az gedir, üz gedir, dərə-təpə düz gedir. Gedir çıxır qarının evinə. Qarıca qızla oturmuş imiş. Caçcını görcək özözünə deyir: nə yaxşı oldu, gəldi, elə bunu kəsib yeyərəm.
 
-Caçcı oturdu. Bir evə göz gəzdirdi, gördü qaşıqlar irəfə düzulüb. Çörək yedilər, yığışdırdılar. Yatanda qarı qızına dedi ki, ağ keçəni öz üstünə sal, qaranı qonağın üstünə, badyanı da qoy, sabah tezdən durub qoyunları suvarmağa gedəcəyəm.
+Caçcı oturdu. Bir evə göz gəzdirdi, gördü qaşıqlar irəfə düzülüb. Çörək yedilər, yığışdırdılar. Yatanda qarı qızına dedi ki, ağ keçəni öz üstünə sal, qaranı qonağın üstünə, badyanı da qoy, sabah tezdən durub qoyunları suvarmağa gedəcəyəm.
 
 Qız ağ keçəni öz üstünə saldı, qaranı Caçcının üstünə, badyanı da anasının yanına qoydu. Yıxılıb yatdılar.
 

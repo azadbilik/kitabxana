@@ -33,7 +33,7 @@ Mehdi nəfəsini dərməmiş geri döndü, gözdən itdi. Nəbi təzə kalinin q
 
 – ...
 
-– İstəyirsən səni buradan Arfenik kirvəkilə aparim... ora e’tibarlıdır. Arfenik kirvə yaxşı nağıllar bilir, qoymaz darıxasan. Mən də tez-tez gəlib sənə baş çəkərəm. Həcər dalğın halda Nabinin çiyninə söykəndi. Sonra özünü onun köksünə sıxdı, üzünə baxdı. Baxışlarında bir sual oxundu: «Məni sən özündən niyə qovursan, niyə?»
+– İstəyirsən səni buradan Arfenik kirvəkilə aparım... ora e’tibarlıdır. Arfenik kirvə yaxşı nağıllar bilir, qoymaz darıxasan. Mən də tez-tez gəlib sənə baş çəkərəm. Həcər dalğın halda Nabinin çiyninə söykəndi. Sonra özünü onun köksünə sıxdı, üzünə baxdı. Baxışlarında bir sual oxundu: «Məni sən özündən niyə qovursan, niyə?»
 
 – Yanımda igid olsun, kol dibi evim olsun!.. Zınqrov səsləri sakitliyi pozmuşdu. Əyriboyun, sallaqdodaq, yekəqarın «səhra gəmiləri» nərildəyə-nərildəyə Həcərkilə tərəf qalxırdı. «Bunlar da gəlməyə vaxt tapıblar»,—Həcər qorxurdu ki, təzə ayaq açan körpələr təki yıxılsın. Karvan yaxınlaşdıqca onun həyəcanı artırdı: «Torpaq ayağımın altından niyə qaçır?» Nəbi isə nərləri saymaqla məşğul idi. «Beş... on... on beş... iyirmi... iyirmi beş... İyirmi beş yüklü dəvə, beş də dəvəçi! Qoy görək tacir Hacı Fərəcoğlu İrana nə aparır! Ay şələpapaq dəvəçilər, tez gəlin görək yükünüzdə nə var». Dəvəçilərdən biri kosa idi. Yastı burnunu tez-tez çəkirdi. Qalan dəvəçilərin isə üzünü saqqal basmışdı, bircə gözləri görünürdü. Yun şaldan tikilmiş qotazlı şalvarları yeridikcə xışıldayırdı. Sarbanlar nərlərin ovsarından yapışıb ayaqlarını könülsüz halda atır, hərdən dayanıb onların boyunlarının dalını kəsən Meydiyə yalvarırdılar:
 

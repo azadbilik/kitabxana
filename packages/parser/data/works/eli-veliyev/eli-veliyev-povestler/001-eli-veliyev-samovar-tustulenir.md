@@ -792,7 +792,7 @@ Bəşir əmi, adəti mövcibincə bığlarına sığal verə-verə qətiyyətlə
 
 – Sağlıq olsun, arada bir gecə var. Darıxma.
 
-Yenə dükanda alverlə məşğul olduğum vaxt sövdəgər gəlib güle salam verdi. Hətta yaxınlaşıb təmənləşdi. Adətim mövcibincə az danışıb deyilənlərə qulaq asdım. Məşədi Salman dayı danışsa da fikri ayrı yerdə idi. Hərdən ara verib dayanması, sözləri çətinliklə düzməsi tez “o ki qaldı” deməsi qayğılı, bəlkə də nigaran adamı xatırladırdı.
+Yenə dükanda alverlə məşğul olduğum vaxt sövdəgər gəlib gülə salam verdi. Hətta yaxınlaşıb təmənləşdi. Adətim mövcibincə az danışıb deyilənlərə qulaq asdım. Məşədi Salman dayı danışsa da fikri ayrı yerdə idi. Hərdən ara verib dayanması, sözləri çətinliklə düzməsi tez “o ki qaldı” deməsi qayğılı, bəlkə də nigaran adamı xatırladırdı.
 
 Nəhayət, əsl mətləbə keçib mənə üz tutdu:
 
@@ -2544,7 +2544,7 @@ Müəllimin oğlu böyük qızımı oğluna adaxlamaq niyyətində olduqlarını
 
 Üçüncü günü polis məmuru bizə gəldi. Nə vaxt xeyir işə başlamaq təklifini elədi. Külfətin hamısı susub məndən cavab gözləyirdi. Deməyə sözüm çox idi, dilim gəlmirdi. Babasından yana od ayaqladığım bir oğlana qız vermək həmişəlik İstambula bağlanmaq, Türkiyədən aslı olmaq idi. Mən bu mülahizələrdən çox uzaq idim. Gec-tez vətənə qayıtmaq, Şura pasportu almaq, doğma ana dilində oxuyub-yazmaq, danışmaq əqidəsində idim.
 
-“Hə” deməyə dilim var gəlmədiyi kimi “yox” sözünü ifadə etməkdən də çəkinirdim. Birincisi bu idi ki, qərib idim, köməyim yox idi. Qızı qaçıra bilərdilər. İkincisi, qıza belim bağlı deyildi. Məni pis vəziyyətdə qoyub qoşulub gedərdi. Nəhayət, ən ümdəsi bu idi ki, polis məmurunun bacısı oğluna verməsəm, olacaqdım siyasi şübhəli adam, adımı qoyacaqdılar sovet casusu. Gündə neçə dəfə polis idarəsinə çağırib sorğu-suala tutulacaq, dilimdən iltizam alınacaq, get-gedə xüsusi tapşırıqla müəyyən vəzifələrə göndəriləcəkdim. Canımın qorxusundan müəllim oğlunu ikibaşlı, haça sözlərlə yola saldım.
+“Hə” deməyə dilim var gəlmədiyi kimi “yox” sözünü ifadə etməkdən də çəkinirdim. Birincisi bu idi ki, qərib idim, köməyim yox idi. Qızı qaçıra bilərdilər. İkincisi, qıza belim bağlı deyildi. Məni pis vəziyyətdə qoyub qoşulub gedərdi. Nəhayət, ən ümdəsi bu idi ki, polis məmurunun bacısı oğluna verməsəm, olacaqdım siyasi şübhəli adam, adımı qoyacaqdılar sovet casusu. Gündə neçə dəfə polis idarəsinə çağırıb sorğu-suala tutulacaq, dilimdən iltizam alınacaq, get-gedə xüsusi tapşırıqla müəyyən vəzifələrə göndəriləcəkdim. Canımın qorxusundan müəllim oğlunu ikibaşlı, haça sözlərlə yola saldım.
 
 Polis məmurunun getməsi ilə evə dolmuş kəsif hava seyrəkləşdi, nəfəs almaq asanlaşdı. Həsrət mənə üz tutdu:
 

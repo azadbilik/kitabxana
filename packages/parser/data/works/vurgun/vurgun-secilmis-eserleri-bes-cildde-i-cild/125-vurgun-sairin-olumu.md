@@ -50,7 +50,7 @@ Bəzən xatırlayır Kür qırağın,
 Alır kəkliklərin ilic sorağını.
 Şairin ilhamı gözəldir deyə
 Əzəldən aşiqdir o gözəlliyə;
-Baxır kəlağaylı keçən gəlınə,
+Baxır kəlağaylı keçən gəlinə,
 Qarğı qələmini alır əlinə;
 Könlünü bəsləmiş sazlar əlində,
 Deyir türküsünü ana dilində;
@@ -115,7 +115,7 @@ Zindanı, zənciri sevməmiş insan...
 Səninsə qəlbinin əsdi telləri,
 Yazdın Vidadiyə bu şad xəbəri.
 O da həyatının ixtiyar yaşı,
-Yönünü döndərib qibləye qarşı,
+Yönünü döndərib qibləyə qarşı,
 Dilində surələr, durdu namaza,
 Lənətlər oxudu o yaramaza.
 Vaqif, ey şerimin könül dastanı!

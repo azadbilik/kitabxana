@@ -113,7 +113,7 @@ Zeynalabdın düşünürdü: «Mən bu gözəl dünyamızı yaxından və lap d�
 
 Qoşade bal be taət həmişə in dərgah,
 
-Be həqqe eşhədu ənla ilahə illəllah.
+Be həqqə eşhədu ənla ilahə illəllah.
 
 Karvan həyətə girmədi. Dəvələr elə darvazadan azacıq aralıda xıxırdıldı. Görünür, sarvanın burada ləngimək qəsdi yox idi. Namaz qılınandan, günorta yeməyi yeyiləndən və havanın dəmi bir az alınandan sonra dərhal o birisi mənzilə yol almaq fikrindəydi. Odur ki, dəvələrin yükü alınmadı.
 

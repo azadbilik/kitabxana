@@ -46,7 +46,7 @@ Bəhramın hökmranlığı zövq və səfa içində, eşq oyunları ilə keçir.
 
 Məmləkətdə quraqlıq baş verir, qıtlıq olur; fəlakət dörd il davam edir. Bu ağır illərdə Bəhram xalqın dadına yetir. Ehtiyacı olanlara dövlət anbarından ərzaq paylayır. Bununla da xalqın məhəbbətini qazanır.
 
-Bu zaman Çin xaqanı İrana hücum edir. Içki, kef və əyləncələrə alışmış iranlılar hərbçiliyi yadırğamışlar. Çin xaqanını İranın üstünə gəlməyə cəsarətləndirən də əslində budur. Amma Bəhram şəxsi şücaəti, qeyrəti və əhalini müharibəyə təşviq etməsi sayəsində məmləkətin müdafiəsini təmin edir. Qələbə çalır.
+Bu zaman Çin xaqanı İrana hücum edir. İçki, kef və əyləncələrə alışmış iranlılar hərbçiliyi yadırğamışlar. Çin xaqanını İranın üstünə gəlməyə cəsarətləndirən də əslində budur. Amma Bəhram şəxsi şücaəti, qeyrəti və əhalini müharibəyə təşviq etməsi sayəsində məmləkətin müdafiəsini təmin edir. Qələbə çalır.
 
 Bu hadisədən sonra Bəhram, İran böyükləri ilə bərabər, Xəvərnəq qəsrini yenidən görməyə gedir. Onlar “Yeddi gözəl” tablosuna tamaşa edirlər.
 

@@ -107,14 +107,14 @@ Gərək ağır bir qatlağa gedəsən,
 Al onları, ayır biri birindən,
 Doğru danış, yalan çıxsın ortaya.
 
-Hərəsini göndər getsın bir yana,
+Hərəsini göndər getsin bir yana,
 Harda olsa Mindiyara dayanar,
 Gedər, baxar, görər, artar, oyanar,
 Doğru danış, yalan çıxsın ortaya.
 
 Yoxsa onlar bir-birini qırarlar,
 Sevgi üstə qırıb, çatıb, vurarlar,
-Həm də gəlib bizə qarşi durarlar,
+Həm də gəlib bizə qarşı durarlar,
 Doğru danış, yalan çıxsın ortaya.
 
 Tunqər yaxşı başa düşdü atanı,

@@ -137,7 +137,7 @@ Mən Məşədi Kazım ağanı sakit etmək üçün:
 
 – Eyb etməz, bu alış-verişdir, verdiyimiz pulların müqabilində bir çox şey əldə edə biləcəyik, – deyirdim.
 
-Axşam saat doqquz idi. Mən Şəmsülimarəyə getdiyim zaman vəliəhdi həyətdə gördüm. O, gülləri sulamaqda olan bağbanla danişır və bu binada keçirdiyi uşaqlığını xatırlayırdı. Mən də onlarla bir qədər dolanıb cürbəcür gül kollarına tamaşa etdim və başqa yerlərdə təsadüf etmədiyim bir çox çiçəklərin adlarını soruşdum.
+Axşam saat doqquz idi. Mən Şəmsülimarəyə getdiyim zaman vəliəhdi həyətdə gördüm. O, gülləri sulamaqda olan bağbanla danışır və bu binada keçirdiyi uşaqlığını xatırlayırdı. Mən də onlarla bir qədər dolanıb cürbəcür gül kollarına tamaşa etdim və başqa yerlərdə təsadüf etmədiyim bir çox çiçəklərin adlarını soruşdum.
 
 Saat onda bağçadan qayıdıb yazı və məşğuliyyət otağına gəldik. Vəliəhdin yazı stolunun üstündə bir neçə dərs kitabı gördüm, diqqətimi cəlb etdi, bunu vəliəhd özü də anladı.
 

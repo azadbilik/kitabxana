@@ -266,7 +266,7 @@ Yenə səs-küy qalxdı.
 
 – Görərsən!
 
-Nərgiz müəllimə diqqətlə Zeynəbə qulaq asırdı. Onun qorxmazlığı, kişi kimi sinəsini gərib danışması müəlliməni valeh etmişdi. O hətta ürəyində Zeynəbə qibtə edirdi: "Kaş ondakı cəsarətin yarısı məndə olaydı. Gör necə də camaatın üzünə şax baxır. Doğrudan da oddür".
+Nərgiz müəllimə diqqətlə Zeynəbə qulaq asırdı. Onun qorxmazlığı, kişi kimi sinəsini gərib danışması müəlliməni valeh etmişdi. O hətta ürəyində Zeynəbə qibtə edirdi: "Kaş ondakı cəsarətin yarısı məndə olaydı. Gör necə də camaatın üzünə şax baxır. Doğrudan da oddur".
 
 Nəsib dayının ürəyi dağa dönmüşdü. İmran isə sakit qıza baxırdı. Bayaqdan azacıq həyəcanlanan aqronom indi Zeynəbi görüb sakitləşmişdi. Camaat nəfəsini çəkib onun sözünə davam etməsini gözləyirdi.
 

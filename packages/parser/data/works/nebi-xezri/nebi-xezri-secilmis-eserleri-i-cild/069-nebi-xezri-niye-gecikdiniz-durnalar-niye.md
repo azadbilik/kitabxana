@@ -33,7 +33,7 @@ Tellər saldığınız çöllər gözləyir.
 Gəlin, durnalarım,
 tarix iziylə,
 Dünəndən bugünkü əsrədək, gəlin!
-Füzuli arzusu, Vaqif sözuylə,
+Füzuli arzusu, Vaqif sözüylə,
 Yollanıb Bağdaddan, Bəsrədən, gəlin!
 
 Zamanın zəhəri

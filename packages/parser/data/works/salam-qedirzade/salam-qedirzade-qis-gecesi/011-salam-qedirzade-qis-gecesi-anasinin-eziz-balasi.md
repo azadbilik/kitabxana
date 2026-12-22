@@ -215,7 +215,7 @@ Adil bu gecə onu yuxuda görmüşdü. «— Necəsən, oqlum? — deyə anası 
 
 —Ağlama, Mamulyaçan, ağlama, — deyə anası onu sakitləşdirməyə çalışdı. — Dur gedək, oğlum, əl-üzünü yuyum, sənə konfet verəcəyəm.
 
-—Əvvəl ver, sonra yu! — deyə Məmməd köynəyinin qolu ilə burnunü sildi.
+—Əvvəl ver, sonra yu! — deyə Məmməd köynəyinin qolu ilə burnunu sildi.
 
 Anası Məmmədin üstünə bir konfet tulladı.
 

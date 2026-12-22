@@ -36,7 +36,7 @@ Verdiyev katibənin sözünü axıra qədər eşitmədi, rəisin yanına qayıtd
 
 – Mənə aid qulluğunuz?
 
-Verdiyev yumşaq kursunu altına çəkdı:
+Verdiyev yumşaq kursunu altına çəkdi:
 
 – Yoldaş Zülfüqar, komissarlar sovetində bizim məruzəmizi siz qoymuşsunuz? Rəis güldü:
 
@@ -168,7 +168,7 @@ Gəldiyev son sözünü açıq deyilməsi mümkün olmayan bir xəbər kimi dedi
 
 Muxtar bunu duydu və susdu. Gəldiyev davam etdi:
 
-– Odur ki, nöqsan-möqsan... bir də, yoldaşlar, mestkom iclasından tutmuş divar qəzetinə kimi hər yerdə nöqsandan danışılır. Bəsdir, axı pis deyə-deyə pisi çıxmasın. İş gör hara yetişib ki, bal satan oğlu da institutu tənqid edir. Zənnimcə, bu məruzəni dastijenilər üstündə qurmalıyıq. Burada bu neçə müddet ərzində təşkilatın usanmadan apardığı işi göstərməliyik. İnstitut rəhbərliyinin fəaliyyətini, kadrları qeyd etməliyik. Hərçənd məruzəçiyə öz barəsində danışmaq yaxşı düşünür, hər halda ayrı-ayrı yoldaşlar çıxış eləyə bilərlər.
+– Odur ki, nöqsan-möqsan... bir də, yoldaşlar, mestkom iclasından tutmuş divar qəzetinə kimi hər yerdə nöqsandan danışılır. Bəsdir, axı pis deyə-deyə pisi çıxmasın. İş gör hara yetişib ki, bal satan oğlu da institutu tənqid edir. Zənnimcə, bu məruzəni dastijenilər üstündə qurmalıyıq. Burada bu neçə müddət ərzində təşkilatın usanmadan apardığı işi göstərməliyik. İnstitut rəhbərliyinin fəaliyyətini, kadrları qeyd etməliyik. Hərçənd məruzəçiyə öz barəsində danışmaq yaxşı düşünür, hər halda ayrı-ayrı yoldaşlar çıxış eləyə bilərlər.
 
 Verdiyev dedi:
 

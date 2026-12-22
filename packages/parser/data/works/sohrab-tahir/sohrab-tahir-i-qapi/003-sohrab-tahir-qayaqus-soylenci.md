@@ -577,7 +577,7 @@ Mən yorulsam, sən yorulma.
 Məni çatdır itginlərə
 Mən yorulsam, sən yorulma.
 
-Dən götürüm, su götürum,
+Dən götürüm, su götürüm,
 Göydə sənə yem yetirim,
 Qu belində ot bitirim,
 Mən yorulsam, sən yorulma.

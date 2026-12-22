@@ -148,7 +148,7 @@ Dedi, “Gedib Tunqa deyim düzünü,
 Mən qatdayım Tunq önündə dizimi,
 O eşitsə mənim doğru sözümü,
 Görsə mənim qanlı, yaşlı gözümü,
-Irəliyə atar Tunq Ər özünü,
+İrəliyə atar Tunq Ər özünü,
 Hər bir yolda öz yolu var hərənin.
 
 Bu olmasa, aldadaram hamını,

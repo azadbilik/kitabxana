@@ -22,7 +22,7 @@ Qurban fısıldayaraq mütəkkəyə dirsəkləndi. Qara məxmər köynəyinin ya
 
 Ərinin xasiyyətinə bələd olan Sayalı heç nə demədi. Səssizcə qapıya yönəldi: "Görəsən yenə hansı ciyəri yanmış kişiyə söz qaytarıb, gecənin bu vaxtı qanını qaraldıb?"
 
-O, qonşu otağa keçdi. İçəridə oynayıb-gülüşən uşaqlarına acıqlandı. Balacalar susub boyun-boyuna verdilər. Sayali, güzgünün qabağında oturub saçlarının ucunu oynadan qıza yaxınlaşdı. Aynada onların nəzərləri bir-birinə sataşdı. Qız Sayalıya göz vurdu. Bununla da dayısının kefıni açmaq lazım olduğunu başa düşdüyünü ona anlatdı. Şahnaz boğmalı, hacıleylək boğazı kimi uzun və əyri lüləkli sarı aftafa-ləyəni götürüb gülə-gülə dayısı olan otağa girdi. Döşəkcənin üstünə uzanıb qıraq başını qaşıyan Qurbana yaxınlaşdı.
+O, qonşu otağa keçdi. İçəridə oynayıb-gülüşən uşaqlarına acıqlandı. Balacalar susub boyun-boyuna verdilər. Sayali, güzgünün qabağında oturub saçlarının ucunu oynadan qıza yaxınlaşdı. Aynada onların nəzərləri bir-birinə sataşdı. Qız Sayalıya göz vurdu. Bununla da dayısının kefini açmaq lazım olduğunu başa düşdüyünü ona anlatdı. Şahnaz boğmalı, hacıleylək boğazı kimi uzun və əyri lüləkli sarı aftafa-ləyəni götürüb gülə-gülə dayısı olan otağa girdi. Döşəkcənin üstünə uzanıb qıraq başını qaşıyan Qurbana yaxınlaşdı.
 
 – Ay dayı, bir az bəri dur, ayaqlarını yuyum.
 
@@ -234,7 +234,7 @@ Sayalı uşaqlarını bir xeyli süzdü. Elə bil onlar analarından imdad istə
 
 Qaranlıq qarışdı. Sayalı ocağı qalamadı, lampanı yandırmadı. Uşaqlarına yer saldı, özü isə gəbənin üstünə uzanıb dirsəkləndi. Səhərə qədər gözlərini yuma bilmədi. "Bəs el-oba bilsə buna nə deyər? El içində rüsvay olaram. Camaatın üzünə necə baxacam? Axı mənim bəxtim niyə qaradır?!" O, əvvəlki ərinin necə tutulub aparıldığını gözünün qabağına gəlirdi. İkinci dəfə bu cür rüsvay olacağını düşünəndə bədəni əsdi...
 
-Sayalı qapıdakı camışı və gəbələrdən birini satdi. Hərbi xəstəxananın qapısına ayaq döyməyə başladı, çətinliklə də olsa, istədiyi adamı tapdı...
+Sayalı qapıdakı camışı və gəbələrdən birini satdı. Hərbi xəstəxananın qapısına ayaq döyməyə başladı, çətinliklə də olsa, istədiyi adamı tapdı...
 
 Bir aydan sonra Qurban yarım illik möhlət alıb evlərinə qayıtdı. Kənddə ona hörmət etdilər. Hətta arvadlar yığışıb onu sədr seçdilər. Qurban o qalmaqla qaldı.
 

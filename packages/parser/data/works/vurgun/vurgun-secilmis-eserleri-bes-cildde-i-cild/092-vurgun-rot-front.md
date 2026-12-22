@@ -46,7 +46,7 @@ Hisli, nəmli, qaranlıq podvallarda yaşayan,
 Şerim inandırmasa, gəl onun rənginə bax!
 Bu bayraq ki üfdqsüz dənizlərdən keçərək,
 Tutuldu güllələrə qızıl qanlar içərək;
-O gərdi öz köksünü bombaların səsınə,
+O gərdi öz köksünü bombaların səsinə,
 Gəlib çıxdı nəhayət Şuralar ölkəsinə.
 Bizim bu qızıl Bakı aldı onu qoynuna,
 Qardaşlıq əllərilə sanlırkən boynuna

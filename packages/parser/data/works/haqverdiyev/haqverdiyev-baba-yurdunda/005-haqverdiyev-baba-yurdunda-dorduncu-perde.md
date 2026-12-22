@@ -110,7 +110,7 @@ Bəzək verə cəmalına sərbəsər,
 
 Dİndirməmiş verə könüldən xəbər,
 
-Işarə anlayıb, hal bilən gərək!
+İşarə anlayıb, hal bilən gərək!
 
 Vaqif, yaxşı canan gərək, can üçün,
 

@@ -82,7 +82,7 @@ Nərgiz müəllimənin ürəyi daha da narahat oldu.
 
 – Heç elə şey olarmı?
 
-– Istəsəniz olar. Sizdən asılıdır...
+– İstəsəniz olar. Sizdən asılıdır...
 
 – İmran daha nə isə dedi, ancaq Nərgiz eşitmədi. Onun qulaqları uğuldadı. Otaq başına hərləndi. O, əllərini yanaqlarına apardı. İmran isə hey ona baxır, inadla cavab gözləyirdi.
 

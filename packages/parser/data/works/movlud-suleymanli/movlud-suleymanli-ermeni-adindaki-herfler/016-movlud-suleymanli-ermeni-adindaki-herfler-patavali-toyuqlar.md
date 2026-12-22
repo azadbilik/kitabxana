@@ -69,7 +69,7 @@ Gülxanım məni görüb hər əlində bir toyuq ayağa durdu:
 
 -Nolmuşdu anama, Gülxanım xala?- Sarmaşığın arasından başımı bir az da irəli uzatdım.
 
-Gəlin ayaqlarını yığışdırıb altina qoydu, üzünə kölgə düşdü elə bil:
+Gəlin ayaqlarını yığışdırıb altına qoydu, üzünə kölgə düşdü elə bil:
 
 -Səni istəyirdi, iki gün ağladı ki, uşaq gəlmədi, sonra da sənin şalvarını geyinib nə yedi, nə içdi, yolun ağzında səni gözlədi. Biz də yığışıb teleqram vurduq.
 
@@ -258,11 +258,11 @@ xayasından çəkib boylandılar. Ağ Pəri gülüb-gülüb susdu, birdən də i
 
 Ağ Pəri məndən xeyli böyükdü, mən bunu indi hesablayıram. Beş-altı yaşım olanda dizinin üstən yerə qoymazdı. Elə belə qalıb yadımda, camaat işə-gücə gedəndən, qapı-bacalardan əl-ayaq çəkiləndən sonra məni axtarıb tapardı...Sonralar ona quzu kimi
 
-öyrəşdim, hara gedirdi yanindan əl çəkmirdim. İçimdə, hisslərimdə yaşayan, daha doğrusu, yaşaya biləcək elə bir istı şey yoxdu, amma yaddaşımda unudulmaz tam qalıb, bu tamı ömrüm boyu xatırlamışam. Sevortyan Sedayla birinci görüşümdə də xatırladım...
+öyrəşdim, hara gedirdi yanindan əl çəkmirdim. İçimdə, hisslərimdə yaşayan, daha doğrusu, yaşaya biləcək elə bir isti şey yoxdu, amma yaddaşımda unudulmaz tam qalıb, bu tamı ömrüm boyu xatırlamışam. Sevortyan Sedayla birinci görüşümdə də xatırladım...
 
 ***
 
--Ay qız, bəlkə elə sənə verım, bunu...
+-Ay qız, bəlkə elə sənə verim, bunu...
 
 İyirmi il bundan qabaqdı...
 

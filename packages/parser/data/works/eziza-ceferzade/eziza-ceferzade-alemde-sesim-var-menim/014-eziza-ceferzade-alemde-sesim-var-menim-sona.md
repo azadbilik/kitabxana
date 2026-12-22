@@ -36,7 +36,7 @@ O, qarı ilə köhnə bir tanış və ailəvi dost külfəti kimi sənli-mənli 
 
 Onlar danışa-danışa binəyə endilər. Binədə deyəsən heç kəs yox idi. Kişilər biçindəydi. Dəstəgül arvad çiynindən güyümü aşırıb yerə qoydu və cəld Seyid Əzimin atının başını tutdu. Şair atdan endi.
 
-– Yaxşı vaxtında gəlmisən, Ağa. Bir az incığun çıxar, o vaxtacan kişilər də qayıdar! Yaxşı, kefın istəyən beçə çığırtması bişirirəm, -arvad bu sözləri deyə-deyə mis aftafanı doldurub şairin əlinə su tökməyə başladı...
+– Yaxşı vaxtında gəlmisən, Ağa. Bir az incığun çıxar, o vaxtacan kişilər də qayıdar! Yaxşı, kefin istəyən beçə çığırtması bişirirəm, -arvad bu sözləri deyə-deyə mis aftafanı doldurub şairin əlinə su tökməyə başladı...
 
 ...Bir az sonra şair binədəki qazmaların birində yumşaq döşəkçə üstündə məxmər mütəkkəyə yaslanıb oturmuşdu. Bürün köçəri tayfalara məxsus qonaqpərvərliyi və sadə mehribanlığı ilə Dəstəgül arvad, yaşmanıb eləmədən onun qarşısına süfrə açmışdı. Süfrədə sarı inək kərəsi, üzlü qoyun pendiri, qaymaq və nazik sarıbuğda yayması vardı. Ağa susuz idi, süfrədəki nemətlər nə qədər ləzzətli olsa da, o çay içmək istəyir, qazmanın ayaq başında gərmə üstündə qaynadılan qara aftafadakı çayın hazır olmasını gözləyirdi:
 

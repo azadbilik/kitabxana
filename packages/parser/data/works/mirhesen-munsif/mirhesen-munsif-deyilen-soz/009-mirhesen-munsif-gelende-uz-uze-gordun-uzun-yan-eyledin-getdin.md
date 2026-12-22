@@ -30,5 +30,5 @@ Gülüstanə girəndə qönçələr bağrına qan doldi,
 Xuramın görcəyin sərvi-sənubər yarpağın tökdi,
 Xəcalətdən donub, ani peşiman eylədin, getdin.
 
-Görüb şəhla gözün, nərgiz utandi, gözlərin yumdi,
+Görüb şəhla gözün, nərgiz utandı, gözlərin yumdi,
 Gözünə Münsifi, həm ani qurban eylədin, getdin.

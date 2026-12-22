@@ -434,7 +434,7 @@ Bu adam kim idi, gözbağlayıcı idi, sirk artisti idi, nə idi? Necə oldu bir
 
 Bütün bu qəribəliklərə baxmayaraq, sərnişinin sözləri Məlik Əhmədliyə gülməli göründü və gülümsəyib:
 
-– Bəs siz kimsiniz? – soruşdü.
+– Bəs siz kimsiniz? – soruşdu.
 
 Sərnişin elə bil ki, bu sualı eşitmədi və – İnsansız!.. İnsansız!.. – dedi. – Siz insansız!..
 

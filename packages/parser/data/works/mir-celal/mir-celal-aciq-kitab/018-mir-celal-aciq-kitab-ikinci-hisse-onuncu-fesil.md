@@ -36,7 +36,7 @@ Gəldiyevin qoltuğu qarpızlandı:
 
 – Dostumdur. Canlara dəyən kişidir.
 
-– Onun nəyine kişi deyirsən, qardaş, cavanca oğlandır ki!
+– Onun nəyinə kişi deyirsən, qardaş, cavanca oğlandır ki!
 
 – Necə cavan, 45-dən yuxarı yaşı var.
 
@@ -84,7 +84,7 @@ Gəldiyev qaşlarını çatdı:
 
 Gəldiyev İskəndəri xəbər aldı. Çopur kişi onun üzünə baxıb dinmədi. Sonra papirosunun kötüyünü sorub dedi:
 
-– Qardaş... Sən elə adamları soruşursan ki... İskəndər ələ keçsə, dərisinə saman təpərlər. Əmanət kassasının otuz üç min manatını götürüb yox oldu. Balaca bir oğlan uşağı pişik kimi qapını açdı, qaça-qaça gəlib, çopur kişinin dizleri arasına girdi. Əlindəki tor zənbili sinəsinə basdı:
+– Qardaş... Sən elə adamları soruşursan ki... İskəndər ələ keçsə, dərisinə saman təpərlər. Əmanət kassasının otuz üç min manatını götürüb yox oldu. Balaca bir oğlan uşağı pişik kimi qapını açdı, qaça-qaça gəlib, çopur kişinin dizləri arasına girdi. Əlindəki tor zənbili sinəsinə basdı:
 
 – Anam dedi, çörək alsın!
 

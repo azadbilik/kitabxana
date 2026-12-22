@@ -34,13 +34,13 @@ Rahatca yetişir sizin əlizə,
 Yava söz gəlməsin gərək dilizə!»
 
 Birisi partladı narıncək kimi
-Ataliq hörmətin bir an unutdu.
+Atalıq hörmətin bir an unutdu.
 Əlinə bir qəlib sabun alaraq
 Hey məni danladı, yudu, arıtdı:
 
 Ata! dinləyirəm öyüdlərini
 Əlini öpürəm oğullar kimi.
-Ataliq haqqını əziz tuturam
+Atalıq haqqını əziz tuturam
 Şe'rini oxuram nağıllar kimi.
 
 Lakin, öz beynimə deyəbilmirəm —

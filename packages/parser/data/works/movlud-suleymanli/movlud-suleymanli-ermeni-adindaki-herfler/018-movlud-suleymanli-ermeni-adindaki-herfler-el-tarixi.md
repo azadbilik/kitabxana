@@ -266,7 +266,7 @@ Biz böyüyüb tamam tərsini gördük, səhvin dərinliyinə bax, yoldaş akade
 
 ögüməliyik, aldığımız təhsili- bilgini yaddaşımız götürməməlidi, biz öyrəndiyimiz tarixi qusub geri qaytarmalıyıq ki, təmizlənək, mümkündümü bu?!”
 
-...Seda tül xalata bükülüb üz-üzə oturmuşdu, xalatdan başqa əynində heç nə yoxdu, çıl-çılpaqdı, əlindəki badəni ətli- dolu dodaqlarının üstündə saxlayıb mənə baxır, içmır, üz-gözünün sakit, yumşaq olmasından bilirəm ki, mənim bu əzabım ona xoşdu:
+...Seda tül xalata bükülüb üz-üzə oturmuşdu, xalatdan başqa əynində heç nə yoxdu, çıl-çılpaqdı, əlindəki badəni ətli- dolu dodaqlarının üstündə saxlayıb mənə baxır, içmir, üz-gözünün sakit, yumşaq olmasından bilirəm ki, mənim bu əzabım ona xoşdu:
 
 -Yaxşı ki, sənnən uşağa qalmamışam, -deyir. – Uşağa qalmış olsaydım, yəqin ki, bağrım çatdayardı.
 

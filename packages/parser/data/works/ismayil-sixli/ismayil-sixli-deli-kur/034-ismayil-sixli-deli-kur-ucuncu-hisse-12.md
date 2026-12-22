@@ -222,7 +222,7 @@ Başqasının ürəyinə çalın-çarpaz dağ çəkə bilirsən, özünə isə b
 
 – Biqeyrət-biqeyrət danışma, kəs səsini.
 
-Susdular. Şamxal qaşqabağını sallayıb qabağa düşdü. "Bu gədə lap zayıllayıb, – deyə öz-özünə düşünməyə başladı. – Hər iti-qurdu gətirib bizə tay eləyir. Hamını bir gözlə görür. Mənim atami Qoca kişiyə tay tutur. Nə olsun ki, mən onun qızını almışam, atam hara, o hara'? Qızıl quşun öz yeri var, qarğanın başqa. At-atdır ki, seçəndə cinsini, əslini axtarırlar. Yox, oxumaq onun olan-qalan ağlını da aparıb. Necə yəni biz köhnə qaydalarla yaşaya bilmərik? Necə yəni bizim əsl düşmənimiz elə dədə-baba qaydalarıdır. O nə demək istəyir? Mənim atama sataşacaqlar, mən də durub baxacam? Gündə kəndə beş-on atlı tökülüb gələcək, divan-dərə adamları görünəcək deyin mən qorxacam? Yox. Mən axtardığımı tapım, onda baxarıq kimin anası ağlar qalacaq. Deyəsən, bu gədə zənnimi itirəcək. Lap xoşqeyrət olub. Eşitdiyimə görə, mollanın qızının tumanını iyləməyə hazırdır".
+Susdular. Şamxal qaşqabağını sallayıb qabağa düşdü. "Bu gədə lap zayıllayıb, – deyə öz-özünə düşünməyə başladı. – Hər iti-qurdu gətirib bizə tay eləyir. Hamını bir gözlə görür. Mənim atamı Qoca kişiyə tay tutur. Nə olsun ki, mən onun qızını almışam, atam hara, o hara'? Qızıl quşun öz yeri var, qarğanın başqa. At-atdır ki, seçəndə cinsini, əslini axtarırlar. Yox, oxumaq onun olan-qalan ağlını da aparıb. Necə yəni biz köhnə qaydalarla yaşaya bilmərik? Necə yəni bizim əsl düşmənimiz elə dədə-baba qaydalarıdır. O nə demək istəyir? Mənim atama sataşacaqlar, mən də durub baxacam? Gündə kəndə beş-on atlı tökülüb gələcək, divan-dərə adamları görünəcək deyin mən qorxacam? Yox. Mən axtardığımı tapım, onda baxarıq kimin anası ağlar qalacaq. Deyəsən, bu gədə zənnimi itirəcək. Lap xoşqeyrət olub. Eşitdiyimə görə, mollanın qızının tumanını iyləməyə hazırdır".
 
 Dikdirə çatdılar. Burda ayrılmalı idilər. Şamxal öz dəyəsinə doğru addımlamaq istədi. Ancaq ayaq saxladı. Əşrəfin üzünə baxmadı. Zəhər tökülən qaşqabağını daha da turşaltdı:
 
@@ -294,7 +294,7 @@ Bir xeyli heç kəs dinmədi. Cahandar ağa çay içə-içə gözünü alaçığ
 
 Kişi gözaltı oğluna baxdı. Bəlkə elə belə yaxşıdır? Bəlkə bundan sonra təkbaşına dağ-daşı gəzməyib, Əhmədlə bərabər dəyələrin birində oturacaq? Beş-altı gündən sonra arana, peşqurda gedəcəm, onda Əşrəfin yanında bir kişinin olması pisdirmi?
 
-Sükut uzun çəkdi. Əhməd çayıni içib ayağa durdu:
+Sükut uzun çəkdi. Əhməd çayını içib ayağa durdu:
 
 – Sağ olun, mən gedim. Uşaqları rahatlamaq lazımdır.
 

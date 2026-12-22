@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/F%C9%99l%C9%99k%20(Molla%20M%C9%99h%C9%99mm%C9%99d%20S%C9%99fili)
 status: DRAFT
 ---
-Ey yalançi çərxu-qəddar,
+Ey yalançı çərxu-qəddar,
 Məni neylədin, fələk?
 Ğabilki Habili vurdi,
 Kani neylədin, fələk?

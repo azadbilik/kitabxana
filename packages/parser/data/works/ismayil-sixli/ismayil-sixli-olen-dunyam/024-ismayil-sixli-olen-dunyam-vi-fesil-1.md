@@ -38,7 +38,7 @@ Fətullayev tərs-tərs onun üzünə baxdı.
 
 Mustafa kişi onun zəhmli baxışlarından və sərtliyindən titrəsə də, dilləndi:
 
-– Bu qışın soyuğunda evləri necə boşaldım, arvad-uşağı necə çölə atim?
+– Bu qışın soyuğunda evləri necə boşaldım, arvad-uşağı necə çölə atım?
 
 – Deyəsən, başın bədəninə ağırlıq edir?!
 

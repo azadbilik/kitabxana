@@ -119,6 +119,6 @@ Bu sözlərə görə sənə təşəkkür edirəm, çünki mənim üçün ciddi v
 
 – Yəqin ona görə ki, rəhmətlik Aydınla dünyanın işləri barədə çox dərdləşirdik...
 
-Suallari Vaqif Bayatlı Önər verdi.
+Sualları Vaqif Bayatlı Önər verdi.
 
 *1994.*

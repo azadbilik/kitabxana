@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=135'
 status: DRAFT
 ---
 Könül cəm’iyyətin pozdi səri-zülfi-pərişanın,
-Gözümdən qan axıtdi dideyi-xunrizi-fəttanın.
+Gözümdən qan axıtdı dideyi-xunrizi-fəttanın.
 
 Giriftar eylədin yüz min bəlayə canımi, bilməm,
 Nədəndir bu əsirə etdiyin zülmi-firavanın?

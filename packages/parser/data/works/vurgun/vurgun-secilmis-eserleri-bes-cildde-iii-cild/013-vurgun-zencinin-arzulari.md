@@ -341,7 +341,7 @@ Damla-damla göz yaşları axıtmadın gözlərindən.
 Bircə ovuc torpaq atdın o məzara öz əlinlə,
 Günəş kimi şölə çəkib, alovlandı əməlinlə.
 Qoca Roma! Günəş doğur göylərinə gecə yarı,
-Gözün aydin, sağalmışdır Tolyattinin yaraları,
+Gözün aydın, sağalmışdır Tolyattinin yaraları,
 O yenə də meydan açır, qızıl bayraq əlindədir.
 Axın-axın, qoşun-qoşun salamına gəlir hamı..
 Qoca Roma! Mən görürəm qoynundakı izdihamı!

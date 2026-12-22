@@ -73,7 +73,7 @@ Qan damırdı kirpiyindən qansızın,
 Basar olar kim özünə inansa.
 
 Gücdəbirin ox batmışdı çiyninə,
-Işləmişdi ox ikiqat dərinə,
+İşləmişdi ox ikiqat dərinə,
 Bir də bir ox yəhərinin gönünə,
 Basar olar kim özünə inansa.
 

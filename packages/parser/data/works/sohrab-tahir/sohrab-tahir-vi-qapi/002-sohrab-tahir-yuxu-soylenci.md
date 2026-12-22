@@ -33,7 +33,7 @@ Yürüşlərdə çaya dönüb axandı,
 Acıqanın varlığını yaxandı,
 Minellinin başbiləni o idi.
 
-Görub bunu doğu, batı gözuylə,
+Görub bunu doğu, batı gözüylə,
 Ölməzliyə aparırdı özüylə,
 Yaşı çatıb altı kərə yüz ilə
 Minellinin başbiləni o idi.

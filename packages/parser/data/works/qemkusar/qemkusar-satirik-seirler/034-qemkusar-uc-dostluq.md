@@ -15,7 +15,7 @@ status: DRAFT
 
 Qulaq as, duzlu bir hekayətdir,
 Məzəli, gülməli rəvayətdir.
-Sal nəzer Dağyanus vilayətinə,
+Sal nəzər Dağyanus vilayətinə,
 Dİqqət et vezinə, cemaətinə,
 Gör nə aləmdı, bir nə işlər var,
 Nə əcaib yoxuş, enişlər var,
@@ -42,8 +42,8 @@ Saldılar hər üçün də zindanə.
 Zamine, zalikə buraxmadılar,
 Çox vəsatət olundu, baxmadılar.
 Qatdılar bir kiçik, kifir qəmirə,
-Ora olmazdı bir əhed de gire.
-Nə qoyurlardı şey gətirsinler,
+Ora olmazdı bir əhəd de gire.
+Nə qoyurlardı şey gətirsinlər,
 Nə bir addım yaxın götürsünler.
 Kişilər qaldılar, yanmqann, ac,
 Qalanın beysumatina möhtac.
@@ -51,8 +51,8 @@ Dişləri tutmadı yavan qalacı,
 Çünki həm bərk idi ve həm de acı.
 Üçü də qaldı damda baxa-baxa,
 Ruzgar ile oldu əlbeyaxa.
-Neçe ay keçdı boyle zillet ilən,
-Zehmetü möhnetü məşeqqet ilen.
+Neçe ay keçdı boyle zillət ilən,
+Zehmetü möhnətü məşeqqet ilen.
 Üçünün də ağardı saqqalı,
 Yuna döndü yazıqlann yalı.
 Biri aciz, yazıq bir adəm idi,
@@ -60,12 +60,12 @@ Cürətİ, həm cesarəti kəm idi.
 Azca qalmışdı sinəçak olsun,
 Qorxudan partlasın, həlak olsun.
 Nə qədər verdilər ona təskin,
-Olmadı sakit, etmedi təmkin.
-Çığınb, nerə sübhü şam eledi,
+Olmadı sakit, etmədi təmkin.
+Çığınb, nerə sübhü şam elədi,
 Yeyib-içdiklərin haram elədi.
 Gördülər qaimayıbdır tab əsla,
 Yığışıb bir gün etdİlər şura;
-Edəler nadziratelə təklif,
+Edələr nadziratelə təklif,
 Belke, bir növ İlən verib təxfıf,
 Bunların yerini dəyişdirsin,
 Bəzi əşxas ilə görüşdürsün.
@@ -96,18 +96,18 @@ Halı əfsürdə, gözləri giryan,
 Yerləri çox olubdu narahət,
 Çox çekirler türmədə zəhmət.
 Qocahqdan olublar bitaqət,
-Qocaya eylemək gərək hörmet.
+Qocaya eylemək gərək hörmət.
 Sən özün razı olmasan bu işə,
-Bir güzarın əgər bu səmte düşe,
+Bir güzarın əgər bu səmtə düşe,
 Bura bir iitifat edib gəlsən,
-Buları boylə vəzilen görsen,
+Buları boylə vəzilen görsən,
 Ürəiyn çox çətindi tab eləsin,
 Belə zülmü bica hesab elesin.
 Bir də insaf deyil bu ağsaqqal
 Kişitər burda ta ola pamal.
 Oniara yaxşı bir məqam gərək,
 Çınki piranə ehtiram gərək.
-Çox qaranlıqdı. yerleri dardı,
+Çox qaranlıqdı. yerləri dardı,
 Yanlarında böyük qəmir vardı,
 İzin ver ya dəyişdirək yerini,
 Ya qataq ayn-ayn her birini.
@@ -116,7 +116,7 @@ Kəsləri eyləmək bu cür dustaq,
 Hansı dinə, təriqətə yaraşar.
 Harda bir zülm boylə həddan aşar.
 Buraxaq qoy çıxıb dolansınlar,
-Kölge yerlərdə daldalansınlar.
+Kölgə yerlərdə daldalansınlar.
 Etməsİnlər məni de narahət,
 Vennəsİnlər başağnst, zəhmət.
 İltimasım budur cənabmdan,
@@ -142,14 +142,14 @@ Oxşasın xaçpərəstə bir məşədi.
 Qədəğən indi ki, deyil bu həna,
 Yoxdur əsla mümaniət də ona.
 Nə üçün boylə fürsəti itirək,
-Boş yere bu vəbalı biz göturək.
+Boş yere bu vəbalı biz götürək.
 Di gəlİn, saqqalımızı boyuyaq,
 Bİr doynuca hena və rəng qoyaq.
 Üçü də bu sözü qəbul etdi,
 Bir kluçnik çağırdılar, getdi
 Bazara rəng ilən həna aldı,
 Getirib isladıb suya saldı.
-Yaxdılar hər üçü de üzlərine,
+Yaxdılar hər üçü de üzlərinə,
 Sürtdüler başlarma, gözlerinə.
 Bir saatdan sora yuyub silcək
 Hamısı oldu qapqara şəvətək.
@@ -162,7 +162,7 @@ Prokuror ərzəni edib təsdiq,
 Gəldi birbaş türməye girdi,
 Əwəla nadzirateli gördü.
 Bir klyuçnik de oldu çün lazim,
-Çağınb bahem oldular azim.
+Çağınb bahəm oldular azim.
 Qapısın taki açdılar qəmirin,
 Qavzayıb halqasın, salıb dəmirin,
 Gördülər üç nəfər qarasaqqat,
@@ -171,8 +171,8 @@ Bulan birdən etdi istİqbal.
 Sonra birden təpildilər içori,
 Diqqətilen doiandılar bir də,
 Qoca yox, gördülər həman yerdə
-Üçü də ortabab, cevan kişıdi,
-Ucaboy, şəstli, pəhləvan kişıdi.
+Üçü də ortabab, cevan kişidi,
+Ucaboy, şəstli, pəhləvan kişidi.
 Nadzİratel görəndə bu halı,
 Rəngi qaçdı, pozuldu əhvalı.
 Əlbəəl çaşdt, lap İtirdi özün,
@@ -188,7 +188,7 @@ Ya ki bu, başqa bır qəmirdir açıb.
 Men görendə üçü de yaşlı idi,
 Saqqal ağ, ağılh-başh idi.
 Yoxsa olsaydılar bu hatətdə,
-Vermez İdim riza, həqiqetde,
+Verməz İdim riza, həqiqetde,
 Gəzələr arxayın, həm asudə,
 Əməyim sərf olubdu bihudə.
 Prokuror bir cəvan idi, səffak,
@@ -198,7 +198,7 @@ Qeyzə gəldi, soruşdu hiddət ilən:
 “Hanj bəs sen nişan verən qocalar?
 Görsənən, burda ayn biclİk var.
 Buraxıbsan qaçıb günəhkan,
-Qatmısan yerlərine bunları.
+Qatmısan yerlərinə bunları.
 Sən böyiik rüşvət almısan, şəksiz,
 Yoxsa olmazdı bu kələk hərgiz,
 İndi söz yox bunu danarsan sən,
@@ -213,7 +213,7 @@ Nə qədər and içib, aman ctdi,
 Prokuror baxmayıb çıxıb getdi.
 Müxtəsər, nadzirateli bir də
 Əmilər görməyib haman yerdə,
-Qaldılar damda bir uzun müddet,
+Qaldılar damda bir uzun müddət,
 Oidukr qövm-qardaşa həsrət.
 Tapdılar bir behişt əlamətini,
 Gördülər hem onun kəramətini.

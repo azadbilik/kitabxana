@@ -47,7 +47,7 @@ Zərdüşt baxıb görür ki, kəndli həqiqi bir maraqla onun söhbətini gözl
 
 Zərdüşt bunu eşidib fikrə getdi.
 
-Ərmən hələ uzaqdan bu kəndi görüb seçmişdi. Dörd tərəfi böyüklü-kiçikli quru dağlar elə bil döyüşə hazır əsgərlər idi. Bir böyründən suyu çoxdan sovulmuş çayın enli beşiyi qalmışdi; bəlkə də nə vaxtsa suyu yenə gələcəkdi, sağ böyründən isə tikanlı bir çöl başlayırdı. Kənd evlərinin çəpəri başdan-başa bu çölün tikəni idi. İndi Ərmən tikanlı çöl ilə addım-addım bu kəndə yaxınlaşdıqca seçiminin doğru olduğuna bir daha inandı. Kəndin adamları qəribə adamlar idilər. Qarşısına çıxan hər bir kəndli onun önündə dərhal diz çöküb alnını torpağa sürtürdü.
+Ərmən hələ uzaqdan bu kəndi görüb seçmişdi. Dörd tərəfi böyüklü-kiçikli quru dağlar elə bil döyüşə hazır əsgərlər idi. Bir böyründən suyu çoxdan sovulmuş çayın enli beşiyi qalmışdı; bəlkə də nə vaxtsa suyu yenə gələcəkdi, sağ böyründən isə tikanlı bir çöl başlayırdı. Kənd evlərinin çəpəri başdan-başa bu çölün tikəni idi. İndi Ərmən tikanlı çöl ilə addım-addım bu kəndə yaxınlaşdıqca seçiminin doğru olduğuna bir daha inandı. Kəndin adamları qəribə adamlar idilər. Qarşısına çıxan hər bir kəndli onun önündə dərhal diz çöküb alnını torpağa sürtürdü.
 
 “İtaətkar camaatdır”. – Ərmən düşündü. – “Bu adamları həqiqətlə sirdaş eləmək çətin olmayacaq”.
 

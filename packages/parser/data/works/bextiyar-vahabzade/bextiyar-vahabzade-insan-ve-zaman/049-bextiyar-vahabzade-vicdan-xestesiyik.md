@@ -21,7 +21,7 @@ Bizim qəlbimizi ağrıdan vicdan
 Umulan kəsləri ağrıtmamışdır.
 
 Dünya - bir bilməcə, dünya - bir təzad,
-Arifın dərdi çox, bir qəmxarı yox.
+Arifin dərdi çox, bir qəmxarı yox.
 İxtiyar sahibi - vicdandan azad,
 Vicdan sahibinin ixtiyarı yox.
 

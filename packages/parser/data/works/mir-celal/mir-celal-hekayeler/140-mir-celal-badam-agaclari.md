@@ -193,7 +193,7 @@ Ağarza dostunun dediyindən nəticə çıxartdı:
 
 Mirzəməmməd qəhqəhə çəkib güldü.
 
-– Sən, - dedi, doğrudan da lap avam imişsən. Görünür, Kəmərli dağlarının arasından kənarı görmürsən. Ay rəhmətlik oğlu, ölünü öz kefinə qoysan, şıllaq atıb kəfəni yırtar.                Sənin nə ixtiyarin var "marşallaşmayasan?”           Sən "marşallaşmayasan", bəs bu amerikan zabitlərinin qazancı haradan gəlsin? Yeddi iqlim, yeddi dərya basa-basa buraya əbəs yerə keçməyiblər axı! Yazıqsan, get, bəlkə müşavirdən bir kağız ala bildin, bəlkə yerin bahasından bir az verdilər. Yenə qənimətdir, lənət heçə?
+– Sən, - dedi, doğrudan da lap avam imişsən. Görünür, Kəmərli dağlarının arasından kənarı görmürsən. Ay rəhmətlik oğlu, ölünü öz kefinə qoysan, şıllaq atıb kəfəni yırtar.                Sənin nə ixtiyarın var "marşallaşmayasan?”           Sən "marşallaşmayasan", bəs bu amerikan zabitlərinin qazancı haradan gəlsin? Yeddi iqlim, yeddi dərya basa-basa buraya əbəs yerə keçməyiblər axı! Yazıqsan, get, bəlkə müşavirdən bir kağız ala bildin, bəlkə yerin bahasından bir az verdilər. Yenə qənimətdir, lənət heçə?
 
 Müşavirin kağızına şəhərdə güldülər. Bu kağız, - dedilər, - sənin bağçan haqqında yoxlamadır, ayrı bir şey deyil. Heç bir iddia üçün sənə əsas vermir.
 

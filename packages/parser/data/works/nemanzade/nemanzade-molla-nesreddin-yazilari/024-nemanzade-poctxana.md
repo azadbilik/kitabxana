@@ -37,7 +37,7 @@ Məşədi Cəfər.
 
 Nə qulluq?
 
-Bir elə qulluq yoxdur. Ancaq ay Molla, Allah sənə insaf versin, mən sizdən ötrü bir həftədir Tiflisdə məəttələm. Neçə dəfe fayton ile mətbəəyə getmişəm, sizi tapmamışam – deyiblər ki, Molla hamama gedib.
+Bir elə qulluq yoxdur. Ancaq ay Molla, Allah sənə insaf versin, mən sizdən ötrü bir həftədir Tiflisdə məəttələm. Neçə dəfə fayton ile mətbəəyə getmişəm, sizi tapmamışam – deyiblər ki, Molla hamama gedib.
 
 Beli, bağışlayınız, indi nə qulluq?
 

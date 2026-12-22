@@ -410,7 +410,7 @@ Gün bütün bütünə qürub etmişdi. Ay çıxırdı. Bərraq və saf havada �
 
 Münəvvərin bədənini sudan çıxarıb qardaşları ilə bir yerdə Qasımxan qəbristanında, atalarının yanında dəfn etdilər. Əvam və elm oxumayan Böyükxanım da dörd qəbrin ortasında oturub göz yaşı tökürdü. Amma bir tərəfdən də doktor Luinin Parisdə təhsil edən qızı və oğlu ata-analarını görmək üçün Təbrizə gəlmişdilər. Rəsmi-tə’ziyə və sər-səlaməti yerinə gətirmək üçün Böyükxanımın evinə getmək istəyirdilər.
 
-Münəvvərin və zavallı qardaşlarının vəfatından doqquz gün keçirdi. Doktorun qızı Olqa xanım, oğlanları müsyö Jorj mərasimi-tə’ziyəti bitirmək üçün analari Liza xanımın məiyyətində Böyükxanımın otağına gəlmişdilər.
+Münəvvərin və zavallı qardaşlarının vəfatından doqquz gün keçirdi. Doktorun qızı Olqa xanım, oğlanları müsyö Jorj mərasimi-tə’ziyəti bitirmək üçün anaları Liza xanımın məiyyətində Böyükxanımın otağına gəlmişdilər.
 
 Doktorun oğlanları Rzaqulu xanın imarətinə baxıb tanımırdılar. Çünki imarət hali-viraniyə üz tutmuş, imarətə baxdıqca insanı matəmi-müsibət qarşılayırdı. İmarətin səhni, xiyabanları tökülüb xarabazara dönmüşdü. Dəryaçada soyuq, qurumuş halda, fəqət Münəvvərin hini-intiharında vəsayasini dinləyən ördəklər dəryaçanın susuz kənarında sıxılıb qalmışdılar. Öz-özlərinə sədalaşır kimi sifarişlərini öz həmdərsi olan Olqa xanıma hekayə edirdilər.
 

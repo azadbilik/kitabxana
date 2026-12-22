@@ -16,7 +16,7 @@ Min şövq ilə ol kuyi-nigarə gedirəm mən,
 Qurban eləyim canım o yarə, gedirəm mən.
 
 Gəldim bura şayəd eləyim dərdimə dərman,
-Baxdi hükəma, tapmadi çarə, gedirəm mən.
+Baxdi hükəma, tapmadı çarə, gedirəm mən.
 
 “Narzan” dedilər, içdim, o da nəfsiz oldi,
 Xeyr etmədi ol həm məni-zarə, gedirəm mən.
@@ -24,7 +24,7 @@ Xeyr etmədi ol həm məni-zarə, gedirəm mən.
 Zülfün ki, düşər yadıma, ömrüm olu kütah,
 Qalsam, olaram kim güni qarə, gedirəm mən.
 
-Bir qaşi kəman bir ox atıb, bağrımi yardi,
+Bir qaşi kəman bir ox atıb, bağrımi yardı,
 Etdi dili-məcruhumi yarə, gedirəm mən.
 
 Ey göz, bu qədər ağlama, dur, xırda uşaq tək,

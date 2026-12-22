@@ -89,7 +89,7 @@ Bahəmeyi-in şu müddətləri fevt etməyimə yenə bais gözlərimin bir parç
 
 *Hamısını dərk edə bilməsən də hamısını tərk etmə (ərəbcə).*
 
-taşımaqdadırlar, keçən gün “Iqdam”da oqudum ki, yenə iki böyük və çoq iti yol gedən vaporlar gəlmiş, biri “Tiri-müjgan” və digəri “Feyzialəm” ismində ki, Bəhri-Səfiddə qullanmalıdırlar. İstanbulda var dört tramvay yolu ki, hər birində 24-ə qədər vaqon oluyor, qarşıda köprünün o biri tərəfində daha bir tunel yolu vardır ki, on dəqiqəyə qədər yenişdən yoquşa qalqıyor. İstanbulda çox böyük qiraətxanə və kütübxanalar var, amma layiqlərincə kitabları və qəzetələri yoqdur, çünki hər bir eyi mündəricat və mətbuat yasaqdır. Böylə anlaşılır ki, dörtbeş sənə bundan əqdəm Türkiyədə hürr əsərlər var imiş və camaata da belə dəhşətli surətdə sıqı tutulmazmış, ələlxüsus KütübxaneyiÜmumiyi-
+taşımaqdadırlar, keçən gün “İqdam”da oqudum ki, yenə iki böyük və çoq iti yol gedən vaporlar gəlmiş, biri “Tiri-müjgan” və digəri “Feyzialəm” ismində ki, Bəhri-Səfiddə qullanmalıdırlar. İstanbulda var dört tramvay yolu ki, hər birində 24-ə qədər vaqon oluyor, qarşıda köprünün o biri tərəfində daha bir tunel yolu vardır ki, on dəqiqəyə qədər yenişdən yoquşa qalqıyor. İstanbulda çox böyük qiraətxanə və kütübxanalar var, amma layiqlərincə kitabları və qəzetələri yoqdur, çünki hər bir eyi mündəricat və mətbuat yasaqdır. Böylə anlaşılır ki, dörtbeş sənə bundan əqdəm Türkiyədə hürr əsərlər var imiş və camaata da belə dəhşətli surətdə sıqı tutulmazmış, ələlxüsus KütübxaneyiÜmumiyi-
 
 Osmaninin bir tərəfində yedi-səkiz sandığa kibi kitab vardır ki, beş sənə bundan əqdəm yasaq və məmnu deyilmiş, amma şimdi yasaq olmuş...
 

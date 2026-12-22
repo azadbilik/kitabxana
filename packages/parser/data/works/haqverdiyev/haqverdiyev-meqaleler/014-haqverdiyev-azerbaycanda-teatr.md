@@ -151,7 +151,7 @@ Teatr işinin genişlənməsi ilə əlaqədar olaraq, yazılan pyeslərin sayı 
 
 Bu repertuarla yanaşı inqilabi pyeslərin də oynanılması üçün zəif təşəbbüs edilmirdi. “Bəxtsiz cavan” kimi burjua-inqilabçı bir əsər səhnəyə qoyuldu. Pyes İki qütbün – köhnəliklə yeniliyin mübarizəsini təsvir edirdi. Köhnəliyin nümayəndəsi, ixtiyarında olan kəndlilərin dərisini soyan tüfeyli mülkədar və səlimçi idi. Yeni nəsli isə mülkədarın qardaşı oğlu, kəndlilərin torpaq hüququnu müdafiə edən gənc bir sosialist-inqilabçı tələbə təmsil edirdi. Bu qeyri-bərabər mübarizədə gənc məğlub olub, özünü intihar edir.
 
-Bu pyes 1900-cü ildə yazılmışdı, səhnədə isə yalnız 1905-ci ildən sonra oynana bildi. Inqilabi ruhda yazılmış ikinci pyes “Qaranlıqda işıq” idi ki, sosial-demokrat gəncliyin gizli fəaliyyətini təsvir edirdi.
+Bu pyes 1900-cü ildə yazılmışdı, səhnədə isə yalnız 1905-ci ildən sonra oynana bildi. İnqilabi ruhda yazılmış ikinci pyes “Qaranlıqda işıq” idi ki, sosial-demokrat gəncliyin gizli fəaliyyətini təsvir edirdi.
 
 * * *
 

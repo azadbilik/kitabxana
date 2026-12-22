@@ -37,7 +37,7 @@ Təklik, xarabanın vahiməsi, qaranlıq gecə... bunların heç biri ərindən 
 
 Ata anası onun sözünü kəsib acıqlı deyirdilər:
 
-– Kəs səsini, biheya! Namısımızı yerə soqdun!
+– Kəs səsini, bihəya! Namısımızı yerə soqdun!
 
 Sitarə bunların cavabında yenə qəhqəhəsində davam edib deyirdi:
 

@@ -67,7 +67,7 @@ Sərdar Rəşidə təzəcə qəlyan vermişdilər ki, evindən telefon etdilər.
 
 Biz ona inanmadıq, çünki onu çar konsulu çağırırdı. Təbrizdə ingilis və çar hökumətinin ifşa edilməsi sərdar Rəşidin vəziyyətini bir daha ağırlaşdırmışdı, o, çıxılmaz vəziyyətdə idi. O bizi yaxşı tanıyırdı, bütün bu işlərin bizim tərəfimizdən ifşa edildiyini bilirdi, lakin bunu açıb bir yerdə deyə bilmirdi, çünki özü də bu işlərdə iştirak etmişdi.
 
-Mahru və Nina mənim yazı stolumun yanında oturmuşdu. Bu günlər özümü olduqca rahat hiss etdiyimdərn bu iki qızla bir an oturüb söhbət etmək və hallarını soruşmaq istəyirdim. Ninanın yaşadığı ev, mən özüm yaşadığım binada olduğuna baxmayaraq, son vaxtlar onunla şəxsi söhbətlər üçün vaxt tapa bilmirdim. Onun kimi də Mahrunun sərdar Rəşidin evindəki vəziyyətindən xəbərim yox idi.
+Mahru və Nina mənim yazı stolumun yanında oturmuşdu. Bu günlər özümü olduqca rahat hiss etdiyimdərn bu iki qızla bir an oturub söhbət etmək və hallarını soruşmaq istəyirdim. Ninanın yaşadığı ev, mən özüm yaşadığım binada olduğuna baxmayaraq, son vaxtlar onunla şəxsi söhbətlər üçün vaxt tapa bilmirdim. Onun kimi də Mahrunun sərdar Rəşidin evindəki vəziyyətindən xəbərim yox idi.
 
 Mən onların vəziyyətini düşündüyüm zaman hər ikisi kirpiklərini bir-biri üzərinə töküb baxırdı. Mən onların İran inqilabına göstərdiyi məsul və ağır xidmətlərini bir-bir xatirimdən kçirirdim. Bu qızların hər ikisinin 11-ci illərdə alınmış şəkilləri yazı stolunun üstündə idi. Mən bir onların özlərinə bir də şəkillərinə baxıb müqayisə edirdim. Onların nə qədər dəyişdiklərini gördüyüm zaman özüm hiss etmədən belə başıma hərəkət verərək:
 

@@ -165,6 +165,6 @@ Ağababa özü öz soyuqqanlılığına təəccüb etdi.
 
 Mahnının səsi kəsildi.
 
-Və axşamüstü Bəşir müəllim hər əlində içi dolü bir həsir zənbil şəhərdən qayıdanda Əminə xanım Bəşir müəllimə nə dedi, nə demədi, Bəşir müəllim gedib klubun qabağından bir taksi tütub gətirdi və Bəşir müəllim, Əminə xanım, Ofelya (Kələntər müəllim Adili şəhərdən gətirməmişdi) maşına doluşub «sağ ol»suz çıxıb getdilər.
+Və axşamüstü Bəşir müəllim hər əlində içi dolu bir həsir zənbil şəhərdən qayıdanda Əminə xanım Bəşir müəllimə nə dedi, nə demədi, Bəşir müəllim gedib klubun qabağından bir taksi tütub gətirdi və Bəşir müəllim, Əminə xanım, Ofelya (Kələntər müəllim Adili şəhərdən gətirməmişdi) maşına doluşub «sağ ol»suz çıxıb getdilər.
 
 Dolça bütün bu əhvalat zamanı damın yanında dayanıb səsini çıxartmadı, amma bir dəfə yavaşca hürdü və əsəbləri xarab olmuşdu, hirslənmişdi, nəydisə, Ağababaya elə gəldi ki, Dolça ona hürür.

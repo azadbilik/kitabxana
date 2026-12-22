@@ -17,7 +17,7 @@ Könül sularında üz, romantikam!
 Bu əngin sənindir, bu yer sənindir,
 Ulduzlar sənindir, güllər sənindir.
 Çırpınsın şövqunlə söz, romantikam!
-Ey mənim könlumə göz, romantikam!
+Ey mənim könlümə göz, romantikam!
 Bu zəngin varlığı bəzəsin, burax,
 Mənim öz xəyalım, öz romantikam!
     -I**
@@ -280,7 +280,7 @@ Verdi edamına bir axşam qərar.
 Anıb Tahirəni, qara baxtıma
 Göydə bulud kimi ağlasın zar-zar!
 Yetər, süslədiyin daş salonları,
-Qapansın ömrunün pavilyonları!
+Qapansın ömrünün pavilyonları!
 Yadına düşməsin hərəmxanələr,
 Nələr çəkmiş başın, ey qadın, nələr!
 Yetər oynadığın dərd oyunları,
@@ -362,7 +362,7 @@ Sevgini işinə, qəlbinə bağla,
 Cahan bir bağçadır, insan ağacdır,
 Məhəbbətsə ona sudur, əlacdır.
 Düşün ki, ibtila, dünyada ancaq,
-Insanı eyləmiş donuzdan alçaq,
+İnsanı eyləmiş donuzdan alçaq,
 Insan məhəbbətə daim möhtacdır.
 Tək sanma cismani bir ehtiyacdır.
 Ürək bir qönçədir onun başında,
@@ -526,7 +526,7 @@ Bu acı səhvini başa düşərsən!
 Bilərsən bu döyüş, bu həyat nədir,
 Nədir dünyadakı partapart, nədir,
 Sən də yavaş-yavaş möhkəmləşərsən,
-Döyuş meydanında yaxşı bişərsən.
+Döyüş meydanında yaxşı bişərsən.
 İşdir, bir qolçomaq əlinə keçə,
 İpini gizlicə özün eşərsən.
     -VII**
@@ -538,7 +538,7 @@ Baxma, düşdünsə də dara, gözəl qız.
 Tapıldı, dərdinə çara, gözəl qız!
 Söylə, öz gülünü cahan bağında
 Bulbül tapşırarmı xara, gözəl qız?!
-Qaçmışdı qorxudan üzünun qanı
+Qaçmışdı qorxudan üzünün qanı
 Əyilib yenidən aldın nağanı,
 Səhər, ürkə-ürkə baxıb arxana,
 Əlvida eylədin, həmən zindana.
@@ -625,7 +625,7 @@ Ey qadın, üfqundə yaxdı günəşlər!
 Yazıq, bir taleyin ələm xışları
 Açarkən alnında qəm qırışları.
 Nə bilim bir düha doğuraçaqmış,
-Hüquqsuz ömrünun acı qışları..
+Hüquqsuz ömrünün acı qışları..
 Uç, qadın, uç, qadın, sən nə mələksən;
 Nə altun qanadlı bir kələbəksən!
 Səni, düşgünlüyə uyanlar ancaq
@@ -647,7 +647,7 @@ Vaxtilə meydandan qaçan yoldaşım.
 Qadın hər cəbhədə böyük qüvvədir,
 Bu söz rəhbərimdən bir vədiədir.
 Ey göy dənizlərdə uçan yoldaşım,
-Ömur yelkənini açan yoldaşım.
+Ömür yelkənini açan yoldaşım.
 Bu uçuş, bu qanad, bu firuzə göy
 Sana verilmişdi haçan, yoldaşım?!
 Mən səni almadım sadə xülyadan,
@@ -716,7 +716,7 @@ Hələ bundan sonra qiyamətin var.
 Yeni bir əfsanə, yeni bir mifin,
 Yeni bir dünyaya məhəbbətin var.
 Sevirəm, sevgimin varmıdır sonu,
-Fiklrli qızını, alim oğlunü.
+Fiklrli qızını, alim oğlunu.
 Xalqa can deyərək iş görənləri,
 Gözəl kəndimizə ruh verənləri.
 Sevirəm, mənə çox görməyin bunu,-

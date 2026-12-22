@@ -29,6 +29,6 @@ Zuğulba.
 
 UŞAQ
 
-HEKAYƏLƏRI
+HEKAYƏLƏRİ
 
 SƏLIMIN HEKAYƏLƏRI

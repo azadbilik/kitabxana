@@ -239,7 +239,7 @@ Qapını açarla açıb içəri girəndə uşaqlar hər ikisi:
 
 Əllərini yuyub, uşaqlara dünəndən qalmış bişmiş toyuq döşündən və pomidor dilimlərindən yığılmış buterbrod düzəltdi, sonra əti soyuducudan çıxarıb nifrətlə stolun üstünə qoydu.
 
-Qızı qabağında açıq dəftər, əlində qələm, belini əyib divarlara baxa-baxa buterbrod yeyirdı.
+Qızı qabağında açıq dəftər, əlində qələm, belini əyib divarlara baxa-baxa buterbrod yeyirdi.
 
 Gəlib qızının kürəyindən vurdu.
 

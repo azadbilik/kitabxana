@@ -1405,7 +1405,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Əlzəm (ə) – çox lazım, vacib.*
 *Əncam həzir (ə. f.) – nəticələnən.*
 *Əndar (ə) – nəzərlər, baxışlar.*
-*Əndaz (f) – ölçu, cızıq.*
+*Əndaz (f) – ölçü, cızıq.*
 *Əndişə (f) – fikir, qayğı, dərd.*
 *Ərd (ə) – saymaq, hesab etmək.*
 *Ərzəl (ə) – alçaq adam, ən rəzil.*
@@ -1773,7 +1773,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Şafi (ə) – şəfa verən, kifayətedici.*
 *Şayifə (f) – layiq.*
 *Şetənətkafanə (ə. f.) – şeytancasına.*
-*Şədid (ə) – güclu, kəskin, ağır.*
+*Şədid (ə) – güclü, kəskin, ağır.*
 *Şərməndə (f) – xəcalətli.*
 *Şəşəə (ə) – cəlal, parlaqlıq.*
 *Şuriş (f) – qarışıqlıq, çaxnaşma.*

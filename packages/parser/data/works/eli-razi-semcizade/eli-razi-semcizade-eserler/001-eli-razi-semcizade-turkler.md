@@ -17,10 +17,10 @@ Qılınclan qanlılar,
 Səhrası heyvanlılar,
 Milləti nadanlılar,
 Qırmızı fəsli türklər,
-Qara qotazlı türkler,
+Qara qotazlı türklər,
 Yekə ip papaqlılar,
 Cübbəsi büzməlilər
-Aləme səs saldılar,
+Aləmə səs saldılar,
 Məşrutəni aldılar.
 Bir-birini çaldılar,
 Qınlıb azaldılar,
@@ -63,7 +63,7 @@ Yekə papaqlı tatlar,
 Başı çanaqlı tatlar.
 Deyir: osmanlı, həm tat
 Hürriyyətü müsavat,
-Hüquqü ixtiyarat,
+Hüququ ixtiyarat,
 Aıvadlan kənar at,
 Bunlar kişi üçündür,
 Verə bilmərik heyhat..

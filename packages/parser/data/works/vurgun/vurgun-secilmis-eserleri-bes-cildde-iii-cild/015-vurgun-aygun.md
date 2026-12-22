@@ -127,7 +127,7 @@ Bir əməllə, bir arzuyla alışıb onlar,
 Bir məqsədin yollarına düşdü həvəslə
 Təəssüf ki, bu səfərə çox sevinmədi
 Şad olmadı ürəyində yoldaş
-Əmirxan Söhbət vaxtı danışmadı, heç də dinmədı.
+Əmirxan Söhbət vaxtı danışmadı, heç də dinmədi.
 Etiraz da eləmədi utandığından...
 III
 -  Aygün, daha yığış, yetişdi zaman...
@@ -220,8 +220,8 @@ Mənim "hə" sözümə "yox" deməmişlər.
 Ərköyün yaşardım anam ölməmiş,
 Ölərdi mən ona öl desəm əgər...
 Çünki o doğrudan sevirdi məni,
-Budur, fədakarlıq, əsıl bır insan!
-İndıdən boş qoyub sən oz çənəni,
+Budur, fədakarlıq, əsil bır insan!
+Indidən boş qoyub sən oz çənəni,
 Mənə yerli-yersiz söz qaytarırsan.
 Aygün danışmadı... Alındı, ancaq,
 Bir qızartı gəldi yanaqlarına...
@@ -276,7 +276,7 @@ Sonra öz ağlında ölçüb biçdi ki,
 Əmirxan doğrudan tək gedə bilməz.
 Bir də xəyalından gəlib keçdi ki,
 O da Əmirxansız şad olub gülməz.
-- Yaxşı, gedək, - deyə dilləndı gəlin,
+- Yaxşı, gedək, - deyə dilləndi gəlin,
 Döndü Əmirxanın ürəyi dağa.
 Qərarı bir oldu sevgililərin,
 Sonra öpüşdülər dodaq-dodağa.
@@ -498,14 +498,14 @@ Qış gəlib keçəcək bir bahar kimi.
 Gəlin, sinəmizlə qoruyaq gərək
 Körpə zolaqları qardan, küləkdən.
 Maşınlar yeridi hücum çəkərək,
-Əllər də yapışdi beldən, kürəkdən.
+Əllər də yapışdı beldən, kürəkdən.
 Dəli qış getdikcə tufan qopardı,
 Yeməyi, yatmağı Nemət unutdu.
 Kimini iş üstə zorla apardı,
 Kimini yalvarıb xoş dilə tutdu.
 Qırov səpələndi çölə, yamaca,
 Göylərdə buz kimi dondu ulduzlar.
-Gecələr yatmayib, hər bir ağaca
+Gecələr yatmayıb, hər bir ağaca
 İsti paltar tikdi gəlinlər, qızlar.
 Çöldə yapıncılı adamlar kimi
 Göründü ağaclar ay işığında.
@@ -560,7 +560,7 @@ Arabir vicdanın qadir səsindan
 Diksinib oyandi... Çıxdı iş üstə.
 Onun bu ötərgi zümzüməsindən
 Yarana bilmədi böyük bir nəğmə...
-Elə ki, dörd divar canını sıxdi,
+Elə ki, dörd divar canını sıxdı,
 Qış günəşi kimi göründü tək-tək,
 Kürən bir yabının üstə minərək
 O da sahələri gəzməyə çıxdı.
@@ -946,7 +946,7 @@ Bu mənaya səcdə qılır bütün kainat...
 Uşaq açır gözlərini gülümsəyərək,
 Sifətində nur saçılır ana qəlbinə.
 Aygün bir an dərdlərini unudur, gerçək,
-O xoşbəxtdır, qəm-qüssədən azaddır yenə.
+O xoşbəxtdir, qəm-qüssədən azaddır yenə.
 Yazıqlar ki, çox sürməyir bu bəxtiyarlıq,
 Rəngi dönüb bulud kimi birdən qaralır.
 Xəzan kimi yarpaq tökür gözündə varlıq,
@@ -1098,7 +1098,7 @@ Mən də sənin bu qəlbini alqışlayıram.)
 XVII
 Neçə ayın səadəti qonaq gələrək,
 İlk baharın nəsimi tək əsdi o evə...
-Gəlinciyin sinəsində sevindı ürək,
+Gəlinciyin sinəsində sevindi ürək,
 Öz ərini, uşağını bərk sevə-sevə.
 Yaz açılır, ev-eşiyi düzəldim deyə,
 Öz əliylə təmizlədi pəncərələri...
@@ -1435,7 +1435,7 @@ Yenə qərq oldumu can möhnətinə?
 Bəlkə də ay keçib, il dolandıqca
 Başqa birisini sevmiş ürəyi.
 Yeni bir eşq ilə qəlbi yandıqca
-Açılmiş üzündə dağlar çiçəyi?
+Açılmış üzündə dağlar çiçəyi?
 Bəlkə də insandan, həyatdan uzaq,
 Artıq inanmayır o heç bir kəsə.
 Kim ona qəlb açıb sevirəm desə,
@@ -1652,7 +1652,7 @@ Bu gün hər qayğıdan, qəmdən azaddır,
 Gülür çəmən kimi o, çiçək-çiçək.
 Başdan-ayağadək geyib qırmızı,
 Məclisə gün kimi şölələr yayır.
-Gələn qonaqlara bu eller qızı
+Gələn qonaqlara bu ellər qızı
 Üstü zəfəranlı plov paylayır.
 Yayılmış nanənin, reyhanın ətri,
 Süfrədə rəngbərəng şərablar da var.
@@ -1759,7 +1759,7 @@ Yığışın qəlbinə bülbüllər kimi,
 Ey ilk xatirələr, ilk xatirələr!
 Mən onu sevınişdim bir saf ürəklə,
 O mənim eşqimi duysaydı egər...
-Girin pencərəmdən əsən küləklı,
+Girin pencərəmdən əsən küləkli,
 Ey ilk xatirələr, ilk xatirələr!
 İndi mın piyada, siz atlısınız.
 Qaldımı eşqimdən kiçik bir əsər?
@@ -2133,7 +2133,7 @@ Ayığam, demə ki, yenə sərxoşam...
 -  Eşqin, məhəbbətin nə olduğunu
 Səndən ayrılalı mən unutmuşam.
 O vaxtdan heç kəsi sevə bilmirəm...
-Diddi Əmirxanın ürəyini qəm. Nə desın?
+Diddi Əmirxanın ürəyini qəm. Nə desin?
 Doğrudur bu acı töhmət;
 Üzdən qımışdısa içdən gülmədi.
 Aygünün üzünə bir xeyli müddət
@@ -2438,11 +2438,11 @@ Təsvir etdiyim bu gözəl bağa
 Şairin ürəyi döndü bir dağa,
 Sevindi dastanın hər bir varağı.
 Kən-kənd, şəhər-şəhər bu bağın adı,
-Şöhrəti yayildı bizim ellərə.
+Şöhrəti yayıldı bizim ellərə.
 Yoldaş Əmirxanın bu istedadı
 Düşdü nağıl kimi bütün dillərə.
 (Bəzən görürsən ki, yaxşı bir hünər
-Gizlənir insanin öz varlığında.
+Gizlənir insanın öz varlığında.
 Döyüşsüz, cəbhəsiz keçəndə illər
 Qılınc da paslanır yaldığı qında...)
 Həyatın əzəldən bir qanunu var:
@@ -2460,7 +2460,7 @@ Buludlar yığışır üstümə lay-lay,
 Mənasız boylanır aləmə gözüm.
 Elə ki, sətirlər durur yan-yana,
 Yarpaqlar yığışır yarpaqlar üstə.
-Elə bil dünyalar verılir mana,
+Elə bil dünyalar verilir mana,
 Dağlar qoymasam da, mən dağlar üstə.
 Böyüdü get-gedə Əmirxan bağı,
 Hər ili ardınca bir il apardı...

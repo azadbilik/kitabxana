@@ -90,7 +90,7 @@ Hər yürüşdə başraq əl-əl öndədir.
 Daryaş yoxdur, hara qaçıb, yoxlayın,
 Atlı salın, yalı, yolu bağlayın,
 Yaralının yarasını dağlayın,
-Innən belə ayıqlığı saxlayın,
+İnnən belə ayıqlığı saxlayın,
 Hər yürüşdə başraq əl-əl öndədir.
 
 Tunqun hər bir göstərişi acıqlı,

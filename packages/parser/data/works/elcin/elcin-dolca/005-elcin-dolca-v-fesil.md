@@ -75,7 +75,7 @@ Qonaqlar Kələntər müəllimin otaqdan dartıb gətirdiyi Adili görüb:
 
 – Bay, sənə mən nə deyim, ay arvad! – dedi. – Müharibə vaxtı-zaddı bəyəm? Kabab bişirmirsiniz?
 
-Heyrətini və sairə şeyləri bu sayaq sözlərlə ifadə etməyə Əminə xanımın vaxtı yox idi və Əminə xanım şüşəbəndin altından çıxıb yekə dalını oynada-oynada tələsik Kələntər müəllimə yaxınlaşdı, Kələntər müəllim məhrəm bir adam kimi, başını aşağı əyib qulağını Əminə xanımın ağzına yaxınlaşdırdı və Əminə xanım da Kələntər müəllimin qulağına tələm-tələsik nəsə pıçıldamağa başladı; Kələntər müəllim diqqətlə Əminə xanıma qulaq asa-asa şüşəbəndin altına, Ağabacıgil tərəfə baxdı, məzəmmətlə başını buladı və tez həyətdən çıxıb maşınına mindi və qırmızı «Jiquli» sürətlə Gümüş Malikin dəniz qırağındakı kababxanasına tərəf götüruldü.
+Heyrətini və sairə şeyləri bu sayaq sözlərlə ifadə etməyə Əminə xanımın vaxtı yox idi və Əminə xanım şüşəbəndin altından çıxıb yekə dalını oynada-oynada tələsik Kələntər müəllimə yaxınlaşdı, Kələntər müəllim məhrəm bir adam kimi, başını aşağı əyib qulağını Əminə xanımın ağzına yaxınlaşdırdı və Əminə xanım da Kələntər müəllimin qulağına tələm-tələsik nəsə pıçıldamağa başladı; Kələntər müəllim diqqətlə Əminə xanıma qulaq asa-asa şüşəbəndin altına, Ağabacıgil tərəfə baxdı, məzəmmətlə başını buladı və tez həyətdən çıxıb maşınına mindi və qırmızı «Jiquli» sürətlə Gümüş Malikin dəniz qırağındakı kababxanasına tərəf götürüldü.
 
 Bir azdan bütün bu həyətə, bütün bu tərəflərə bir kabab iyi yayıldı, kabab tüstüsü aləmi basdı və Əmirqulunun arvadı Xeyransa başını pəncərədən çıxartdı ki, görsün bu nə həngamədi belə, sonra başa düşdü ki, iş nə yerdədi və tez də pəncərəni kip-kip bağladı ki, evinə kabab iyi gəlməsin, kabab tüstüsü dolmasın.
 

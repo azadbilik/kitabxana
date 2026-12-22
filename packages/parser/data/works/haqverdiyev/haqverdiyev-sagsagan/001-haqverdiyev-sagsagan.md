@@ -29,7 +29,7 @@ MollaZaman
 
 Arvadı
 
-GülpərI }qonşu Qadı nlar
+Gülpəri }qonşu Qadı nlar
 
 Sərəncam
 

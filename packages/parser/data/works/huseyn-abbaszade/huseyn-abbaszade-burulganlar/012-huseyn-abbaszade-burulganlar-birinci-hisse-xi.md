@@ -209,7 +209,7 @@ Rübabə yırtıq-yamağını qurtardı. İynə-sap qabını yığışdırıb H�
 
 – Keçdi, oğul, biz də yataq, – dedi.
 
-Həmid Həştərxandan qayıdanı Rübabə asudələşmiş, iştahası, yuxusu qaydaya düşmüşdü. Arvad indi başını yastığa qoyan kimi yuxulayırdı. Həmidinki əksinə olmuşdu. Həştərxanda olanda elə bilirdi ki, Bakıya gedib anasıgili sağ-salamat görse, nigaranlığı keçəcək, rahatlanacaq. Ancaq evə gələni onun qayğısı xeyli artmışdı.
+Həmid Həştərxandan qayıdanı Rübabə asudələşmiş, iştahası, yuxusu qaydaya düşmüşdü. Arvad indi başını yastığa qoyan kimi yuxulayırdı. Həmidinki əksinə olmuşdu. Həştərxanda olanda elə bilirdi ki, Bakıya gedib anasıgili sağ-salamat görsə, nigaranlığı keçəcək, rahatlanacaq. Ancaq evə gələni onun qayğısı xeyli artmışdı.
 
 Gecənin bir çağı yenə yağış başladı, yenicə huşa gedən Həmid o dəqiqə gözlərini açıb dikəldi. Yağış elə tökürdü ki, elə bil bu saatca damı deşib çıxacaq. “Barı bu gecə otaqlar dammayaydı. Səhər çəkdiyimiz əziyyət hədər getsə, heç nə...”
 

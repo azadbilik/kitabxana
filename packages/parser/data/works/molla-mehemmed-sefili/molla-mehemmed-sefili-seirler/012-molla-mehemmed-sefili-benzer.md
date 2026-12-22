@@ -23,6 +23,6 @@ Qüsura qalmayın, bu iş fənəsiz olmaz,
 Bir qız aldım huri mələgə bənzər.
 
 Səfili, talıb yari sevməgin gərək.
-Qaşlari qara, kiprikləridur dirək,
+Qaşları qara, kiprikləridur dirək,
 Zeyn sevmişdir canani bu ürək,
 Çənnətu ridvanına o gözəl bənzər.

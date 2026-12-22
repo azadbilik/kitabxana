@@ -103,7 +103,7 @@ Yaxaraq bir məşələ, qurardım bir hür ocaq,
 Götürüb insanlıqdan ruh alan fərmanımı
 Salardım dörd bir yana, şənlənərdi hər bucaq…
 Qazardım könüllərdə yalnız bir tək ideal:
-“Insanlara hürriyyət, millətlərə istiqlal!”
+“İnsanlara hürriyyət, millətlərə istiqlal!”
 Hardasan, ey xilaskar Bozqurdum, çıx yoluma,
 Hardasan, ey Teymurun qüdrəti, gəl qoluma,
 Şimşəklər kimi bir an mən çaxmaq istiyorum.

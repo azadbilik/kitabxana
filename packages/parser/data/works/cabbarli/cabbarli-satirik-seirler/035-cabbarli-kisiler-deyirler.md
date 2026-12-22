@@ -25,7 +25,7 @@ Arvad nə? Uşaq, ər nədir? Insan dili bilməz;
 Paltarları hisdən qaralarsa, yenə silməz;
 Insan kimi dil bilsə əgər, böylə döyülməz;
 Yox fəhmü zəkası, yenə də ar edib ölməz
-Insanlığın adabına biganə qadınlar;
+İnsanlığın adabına biganə qadınlar;
 Çıxsın necə insan kimi meydanə qadınlar?!
 
 Bir qədri də vardır oxuyub elmi-filanı,

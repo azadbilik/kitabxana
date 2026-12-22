@@ -16,7 +16,7 @@ El diridir, uman yeri vardırsa.
 Qobu yerlə, Qobuçöllə, Qobuduz,
 El diridir uman yeri vardırsa.
 
-Aşmışdılar, çölu, düzü, yoxuşu,
+Aşmışdılar, çölü, düzü, yoxuşu,
 Suboğazı, Yastıdağı, Göydöşu,
 Gəlmişdilər çatdırsınlar bu işi,
 El diridir uman yeri vardırsa.
@@ -133,7 +133,7 @@ Yüksəlişi, ucalığı onda gör,
 
 ***
 
-Üstüağ da düşünurdü beləcə
+Üstüağ da düşünürdü beləcə
 Yerdən öydür düşüncənin göyləri.
 Gah sol yanda, gah sağ yanda dururdu,
 Yerdən öydür düşünçənin göyləri.
@@ -179,7 +179,7 @@ Hər ağacı öz içindən qurd yeyər”.
 
 Onda gərək Mehcə ilə birləşəm,
 Daha Qaraş yavaş-yavaş ərləşər,
-Mən özumlə apararam Qaraşı,
+Mən özümlə apararam Qaraşı,
 Hər ağacı öz içindən qurd yeyər".
 
 ***
@@ -380,7 +380,7 @@ Hardasınız, Hur, Har, bu nə yürüşdür,
 Çox yatmağın çoxlu qara günü var.
 
 Qara olsun görüm o ağ üzünüz,
-Qoy kor olsun adamyeyən gözünuz,
+Qoy kor olsun adamyeyən gözünüz,
 Üstüağa qarşı nədir sözünüz,
 Çox yatmağın çox-çox qara günü var.
 

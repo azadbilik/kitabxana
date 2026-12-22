@@ -23,7 +23,7 @@ Ah, o sərin yellər, səfalı yellər;
 Dağıdıb huşumu divanə eylər,
 Vüsalın hər kəsə səadət, Şuşa!
 
-Xırdaca-xırdaca yağışin yağar,
+Xırdaca-xırdaca yağışın yağar,
 Çən-çisək içindən günəşin doğar,
 Bir ağız bir bulaq suyunu soğar*,
 Eyləyirsən yenə qiyamət, Şuşa!

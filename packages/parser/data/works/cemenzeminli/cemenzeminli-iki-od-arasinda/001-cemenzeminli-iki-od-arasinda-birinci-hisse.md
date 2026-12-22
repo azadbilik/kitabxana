@@ -1013,7 +1013,7 @@ Baba lələ baş əyib getdi. Belə ittifaqlarda lələ heç vaxt bəyimə söz 
 
 – Qoy gəzsin. Ayrılıq ağır dərddir...
 
-Atlılar şəhərin Xəlfəli qapısından çıxdılar: öndə Kiçikbəyimlə Məmməd bəy, arxada da Baba lələ, Güllü dayə və bir neçə silahlı nökər gedirdi. Diki çıxıb, döşə çatdılar. Çılpaq dağlıqlar arasından uzaqda, çayın o tayındakı meşə və mavi pəlmələrdə süslənən dağlar göründü; oradan sərin meh gəldi. Istidən pörtmüş Bəyim fərəhlə:
+Atlılar şəhərin Xəlfəli qapısından çıxdılar: öndə Kiçikbəyimlə Məmməd bəy, arxada da Baba lələ, Güllü dayə və bir neçə silahlı nökər gedirdi. Diki çıxıb, döşə çatdılar. Çılpaq dağlıqlar arasından uzaqda, çayın o tayındakı meşə və mavi pəlmələrdə süslənən dağlar göründü; oradan sərin meh gəldi. İstidən pörtmüş Bəyim fərəhlə:
 
 Məmməd, – dedi, – atı tərpət görüm!
 
@@ -1858,7 +1858,7 @@ Telli yenə israrla:
 
 – Əşi imarətə çağırılar... Demək, lazımdır...
 
-Qulam başını qaşıyır və mat-mat baxırdı. Bir də papağı başından düşdü, hörülmuş kəkili papağın içindən qopub üzünün bir tərəfini tutdu.
+Qulam başını qaşıyır və mat-mat baxırdı. Bir də papağı başından düşdü, hörülmüş kəkili papağın içindən qopub üzünün bir tərəfini tutdu.
 
 Gülnaz gülümsədi, Telli isə sifətindəki əndişə ifadəsini dəyişməyərək ayağa qalxdı, çit şalvarına ilişmiş qırxıntını çırpıb həyətdən çıxdı. Karxananın başında boş bir yer vardı, Səfər burda özünə ev tikirdi: dörd dirək basdırıb, aralarını çubuqla hörüb, divar qayırırdı. Tellinin təlaşı onu heyrətə gətirdi:
 
@@ -1954,7 +1954,7 @@ Biri etiraz etdi:
 
 Məmməd bəy istehza ilə:
 
-– Kiri! – dedi. – Igidə yaraşmayan söz danışırsan. İgid də daşqından qorxarmı? Mən bu axşam yola düşürəm, bir-iki də nökər götürəcəyəm.
+– Kiri! – dedi. – İgidə yaraşmayan söz danışırsan. İgid də daşqından qorxarmı? Mən bu axşam yola düşürəm, bir-iki də nökər götürəcəyəm.
 
 Arvad deyiləm ki, evdə oturam.
 
@@ -2256,7 +2256,7 @@ Vaqif bu mömin kişinin sözlərini xoş bir təbəssümlə dinləyərək:
 
 Hacı Məlikməmməd xan Vaqiflə razılaşmadı:
 
-– Heç bir şey Allahsız deyil. Beylə də gərək olaydi. Müluki-islam
+– Heç bir şey Allahsız deyil. Beylə də gərək olaydı. Müluki-islam
 
 Allahdan üz döndərib, Allah talaya səza olmayan zülmlər törədir. Bu zülmlərin cəzasını elə bu dünyada çəkirik. Özün alimsən, ülum və təvarixə vaqifsən, bilirsən ki, bir quş tükünü vaxtsız tüləmişdi, çılpaq idi.
 

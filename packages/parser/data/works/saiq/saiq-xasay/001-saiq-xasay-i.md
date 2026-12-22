@@ -28,7 +28,7 @@ Xasay gülə-gülə:
 
 – Bəli ata, ancaq əlaçı tələbələrin çağırışları qırmızı rəngdədir – deyə cavab verdi.
 
-Balakişi gözlərini çağırışdan çəkməyir, köksü şişir, atalıq qüruru artır, üzü, gözü işıqlanır, dodaqları gülümsəyirdi. Bu gecə bir əlaçı atası sifəti ilə müsamirəyə çağırılırdı. Ona bundan böyük bir bəxşış nə ola bilərdi?!
+Balakişi gözlərini çağırışdan çəkməyir, köksü şişir, atalıq qüruru artır, üzü, gözü işıqlanır, dodaqları gülümsəyirdi. Bu gecə bir əlaçı atası sifəti ilə müsamirəyə çağırılırdı. Ona bundan böyük bir bəxşiş nə ola bilərdi?!
 
 Badam şən və şaqraq bir səslə Zinyətdən soruşdu:
 

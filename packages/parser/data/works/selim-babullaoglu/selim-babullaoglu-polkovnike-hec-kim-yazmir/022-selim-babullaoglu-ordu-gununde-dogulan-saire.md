@@ -80,7 +80,7 @@ Bu ümidlə, adamdı, bax,
 eynəyinin şüşəsini silir.
 amma ümidlər eynəyin şüşəsindən
 böyümür, irilənmir.
-Yalnız təsvirlər. O təsvir sənə oxşayir, şair.
+Yalnız təsvirlər. O təsvir sənə oxşayır, şair.
 Belini dik tut, Zal Elxan!
 Sən sözün və sükütun sərhəddində duran
 əsl əsgər, qəhrəman,

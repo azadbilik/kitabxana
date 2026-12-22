@@ -15,7 +15,7 @@ status: DRAFT
 Ağalar, Derseldən başladım mətə,
 Qavği gördüm dilindən çıxmaz xətə,
 Namniyavur, Ququnaur, yapi qat-qata,
-Cani oğli Kortsox qalsin bir yana.
+Cani oğli Kortsox qalsın bir yana.
 
 Kortsoxtda kəndimi qılmişəm zahir,
 Bir şahzadə gördüm elimdə mahir,
@@ -49,7 +49,7 @@ Zediban da ziya verir o yana.
 
 Pulatelilər namaz qılandur,
 Laşelilər şəriyatdan biləndur,
-Zarzmalilər göz yaşıni siləndur,
+Zarzmalilər göz yaşını siləndur,
 Onlar da məxsusdur əlli ülfənə.
 
 Qodersdə söylənur odunun hali,
@@ -62,13 +62,13 @@ Adigündə oturur paşazədələr,
 Xizmətdə tolanur, verür badələr,
 Haxlızı aldurub olman divana.
 
-Rabat şəhər olmiş, cərgə binasi,
-Hər gün nardi oynar Sire ağasi,
+Rabat şəhər olmiş, cərgə binası,
+Hər gün nardi oynar Sire ağası,
 Zanav şöhrət buldi starşinası,
 Binar yorğa qırat, bənzər ceyrana.
 
 Baxşi beg əfəndinin öpərim əlin
-Allah bağışlasin dövlətin malin,
+Allah bağışlasın dövlətin malin,
 Kərəm et, görəyim, Qorqulun halın,
 Nəzər etdim, çox xor baxiyersin bənə.
 
@@ -128,14 +128,14 @@ Bennarada misəfirə baxmazlar,
 Bir içim su verməzlər dərdə-dərmana.
 
 Şoqay yaxşi gördüm gözəl əhbabi,
-Xeroda heç kimsə açmadi babi,
+Xeroda heç kimsə açmadı babi,
 Xeveşendə nuş etdim bir stakan abi,
 Orasi qalma-qal, tez get Varxana.
 
 Varxani yaxşı gördüm çarşi bazari,
 Sabzara ağalarına eylə nazari,
 Xarcam cəmisinin oxunur əzəni,
-Yuxari nəzər et-Abastubana.
+Yuxarı nəzər et-Abastubana.
 
 Çərmux xoş məkəndur yoxdur əmsəli,
 Çürük ayda olan cənnət misali,
@@ -165,7 +165,7 @@ Sorem bir adamdan Quratubani.
 Sordum bir adamnan getdim Çüntəyə,
 Misafir oldum Mustafa ağaya,
 Sürliləri gördüm namazda yaya,
-Şərəətdən heç qalmamiş nişana.
+Şərəətdən heç qalmamış nişana.
 
 Şurdalilər şərəti bilməzlər,
 Boqalilər bir vaxtını qılmazlar,
@@ -177,7 +177,7 @@ Faxir Parexay həp toli dögər,
 Şərəfi minara, Sulisa degər,
 Yarabbi, sən nəsib et Ali Osmana.
 
-Axısqa yıxılmiş, olmişdur əsir,
+Axısqa yıxılmış, olmişdur əsir,
 Nə kilim qalmişdur, nə əski xasır,
 Əhmədiya camisi olmuşdur yesir,
 Ağliyer gözlərim, dönmişdür qana.

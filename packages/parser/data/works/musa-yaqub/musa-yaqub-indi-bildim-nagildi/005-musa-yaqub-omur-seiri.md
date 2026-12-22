@@ -24,7 +24,7 @@ Səbr kasamı da içmişəm daha
 Quzey ağacıyam
 yanım duman, çən –
 Bircə yarpağıma gün düşənəcən
-Nələr çəkdiyimi özüm bilmışəm,
+Nələr çəkdiyimi özüm bilmişəm,
 O gülən yarpağı üzüm bilmişəm.
 
 Hanı o yamacda gün dəyən tərəf?..

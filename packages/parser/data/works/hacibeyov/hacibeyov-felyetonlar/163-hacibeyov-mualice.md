@@ -40,7 +40,7 @@ M ə ş ə d i M i l l ə t. Heç çay içə bilirəm ki, vay!..
 
 M i r z ə M ü c a h i d. Gərək içə bilməyəsən... Hə, ürəyin xiyar istəməyirmi?
 
-M ə ş ə d i M i l l ə t. İstəyır!
+M ə ş ə d i M i l l ə t. Istəyir!
 
 M i r z ə M ü c a h i d. Gərək istəsin. Durduğun yerdə gözün qaralırmı?
 

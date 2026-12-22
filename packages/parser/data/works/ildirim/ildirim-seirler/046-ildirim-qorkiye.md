@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Sən, daşqın dənizlərin qayalarla çarpışan,
 Yİldırımlar söndürən dalğasından yarandın.
-Şahlarin hökm etdiyi yoxsullar ölkəsində
+Şahların hökm etdiyi yoxsullar ölkəsində
 Ac, çılpaq “Ana”ların qəm, yasından yarandın.
 
 Ölkədə qan saçırkən knyazların qfrmancı,

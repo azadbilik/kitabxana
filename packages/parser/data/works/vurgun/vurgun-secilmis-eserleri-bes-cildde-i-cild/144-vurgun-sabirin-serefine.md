@@ -15,7 +15,7 @@ status: DRAFT
 Xəyalım bu gecə varaq-varaqdır.
 Dilsiz əsrləri o yaracaqdır.
 Gözümə bir qara keçmiş görünür,
-Bir qara keçmış ki, bizdən uzaqdır.
+Bir qara keçmiş ki, bizdən uzaqdır.
 O keçmiş – gecədir, buludu lay-lay,
 Yaslı gəlin kimi pərişandır ay;
 Orda təbiət də qara geyinmiş,

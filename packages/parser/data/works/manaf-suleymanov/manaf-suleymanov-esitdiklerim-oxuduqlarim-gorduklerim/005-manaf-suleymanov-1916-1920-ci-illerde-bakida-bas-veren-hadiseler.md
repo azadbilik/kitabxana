@@ -79,7 +79,7 @@ Mart ayının 7-sinə keçən gecədə Bakı fəhlə-əskər deputatları Soveti
 
 «Hümmət» bolşevik təşkilatı da fəhlələr arasında ciddi iş aparır, bolşeviklər kütlələrə sosialist şüuru aşılayır, onları Lenin bayrağı altında birləşdirirdi. Leninin aprelin əvvəlində mühacirətdən Petroqrada qayıtması Bakı proletariatına ilham verdi. Mədən və zavodlarda canlanma yarandı. Doqquz il fasilədən conra «Бакински рабочи» qəzeti təzədən nəşrə başladı. İyun ayının üçündə bolşevik «Hümmət» qəzeti nəşr edildi. N. Nərimanov qəzetin baş məqaləsində bolşeviklərin proqramını və məramını izah edirdi.
 
-İran fəhlələri içərisində iş aparan bolşevik «Ədalət» təşkilatı iyun ayının əvvəlindən Azərbaycan və fars dillərində «Bayraği ədalət» qəzetini nəşr edir.
+İran fəhlələri içərisində iş aparan bolşevik «Ədalət» təşkilatı iyun ayının əvvəlindən Azərbaycan və fars dillərində «Bayrağı ədalət» qəzetini nəşr edir.
 
 Bakıda işləyən tatarlar «Birlik» adlı qəzetlərini çıxardırlar. Hənifə Terequlov qəzeti redaktə edir.
 

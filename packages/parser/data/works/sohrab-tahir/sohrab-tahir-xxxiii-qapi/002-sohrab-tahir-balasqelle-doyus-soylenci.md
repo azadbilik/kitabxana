@@ -127,7 +127,7 @@ Hər çağırış qan-qadadır, barışdır.
 
 Filip dedi: – Cum irəli, Balasqlı!
 Bizim olsun gərək bu yer, bu dağlıq,
-Irəli get, atlı, iki ayaqlı!
+İrəli get, atlı, iki ayaqlı!
 Hər çağırış qan-qadadır, barışdır.
 
 Üç gün vuruş, yara, ölüm, bağırtı,
@@ -244,7 +244,7 @@ Neçəli ol, ancaq olma ikili.
 
 Anakaram, kollar, məni didməyin,
 Ey tikanlar, yolum üstə bitməyin,
-Itlər, mənim ətəyimi yırtmayın,
+İtlər, mənim ətəyimi yırtmayın,
 Boz buludlar, yolum üstün örtməyin,
 Neçəli ol, ancaq olma ikili”.
 

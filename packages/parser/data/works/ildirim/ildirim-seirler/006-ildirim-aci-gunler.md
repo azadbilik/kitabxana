@@ -114,7 +114,7 @@ Fabrikada, zavodda,
 Bir çox yerlər alışdı,
 Məhv olub getdi odda.
 “Terror” – deyə yüzlərlə
-Işçiləri tutdular.
+İşçiləri tutdular.
 Bağlayıb əl-qolunu,
 Məhbəslərə atdılar.
 Milyonerlər zərəri

@@ -30,19 +30,19 @@ Niyə, çün əkib-biçenlər olartn biləkləridir,
 Səni varlı eyleyen həm oların emekleridir,
 Puiu sən qucaqlayıbsan, o çəkİb əzab, varh,
 
-Sənə düriü-dürlü nemet olar eyleyıb fərahim,
+Sənə düriü-dürlü nemət olar eyleyıb fərahim,
 Bu sayaq ilə ki, indi dəyişildi vəzi-alom,
-Özünü kənar çəkme, dəxi keçdi, indi sən həm
+Özünü kənar çəkmə, dəxi keçdi, indi sən həm
 Gərək öz əmollerinden veresen cavab, varlı.
 
 Yeyib-içmisən doyunca, gece-gündüz olmusan şad,
 Füqəraye etmeyibsen o yaman gündə imdad.
-Bütün işçilər elinden eləyir feğan-feryad,
+Bütün işçilər elindən eləyir feğan-feryad,
 Nədi səndə böylə bir zülm, bu cürə itab, varlı.
 
-Dexi bəsdir etdiyin cövrü sitəm, yeter, dübarə
+Dexi bəsdir etdiyin cövrü sitəm, yetər, dübarə
 Seçilib qanşma xalqa, bir utan çekil kənarə,
-Zibəs etdİyin cefalar hamını getirdi zare,
+Zibəs etdİyin cefalar hamını getirdi zarə,
 Törədi bu niyyetindən belə inqilab, varlı.
 
 Sənİ sodri-meclis etsə, başına doluşsa əclaf,

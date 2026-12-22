@@ -38,7 +38,7 @@ Xor baxaraq əcdadının adətini sevənlərə,
 Zəhor verin can yerinə, sizə “can” söyləyənlərə;
 Elinizdən rahib olub itiqafə çıxanlara,
 Söyləyin ki: başqa şeylər düşünürsən, haydı ora!
-Sonra bizi Avropada vəhşi deyo yazin, pozun,
+Sonra bizi Avropada vəhşi deyo yazın, pozun,
 
 Bunun doğru olduğuna inandınmı sonin özün?
 Sonin kimi bir çox miras yedilər,

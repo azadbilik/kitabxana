@@ -51,7 +51,7 @@ Kərbəlayı Xəlil şəhadət barmağını əvvəlcə alnına tərəf uzadıb, 
 
 Kərbəlayı Xəlilin birinci vəzifəsi o idi ki, aldığı teleqramın məzmunundan Məşədi Mürsəlin arvadını, yəni öz bacısı Xavərnisəni xəbərdar etsin. Ona görə Kərbəlayı Xəlil artıq durmayıb tez dükanını bağlayıb və bacısının yanına yollandı.
 Həyət qapısından daxil olcaq, Kərbəlayı Xəlil mətbəxin qapısını açıq gördü və o idi ki, birbaş mətbəxə doğru getdi.
-Xavərnisə bu gün oruc tutmuş olduğundan, axşam üçün iftar tədarüku görürdü. Bir dəqiqə əvvəl soyulmuş soğanın acısından gözləri yaşarmışdı.
+Xavərnisə bu gün oruc tutmuş olduğundan, axşam üçün iftar tədarükü görürdü. Bir dəqiqə əvvəl soyulmuş soğanın acısından gözləri yaşarmışdı.
 – Ay bacı, daha ağlama, gözün aydın, Məşədi Mürsəldən tel var.
 – Şadxəbər olasan. Ağlamayıram, soğan şoğəribin acısıdır ki, gözlərim yaşarmışdır. Bəs nə yazır? Harada qalmışdır? Haçan gəlir?
 – Sabah axşamçağı paraxodla gəlir. Daha durma, hazırlaş, vaxt yoxdur...

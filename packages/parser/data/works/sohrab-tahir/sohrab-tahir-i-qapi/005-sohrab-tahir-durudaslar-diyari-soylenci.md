@@ -426,7 +426,7 @@ Var su, Günəş, var Yer, külək,
 Dolu, yağış, ətək-ətək
 Tanrı mənə yalan deməz.
 
-Mən özumü tapdım səndə,
+Mən özümü tapdım səndə,
 Tanrım, yerə uğur göndər,
 Gün göndərdim,-dedi, kəndə,
 Tanrı mənə yalan deməz.

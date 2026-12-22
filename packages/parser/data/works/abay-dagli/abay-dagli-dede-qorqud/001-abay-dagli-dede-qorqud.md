@@ -499,7 +499,7 @@ BAYANDUR XAN: Buyurunuz, buyurunuz.
 
 DƏDƏ QORQUD: Arpaçayı Van gölünün quzeyindədir. Güneyində Dəclə çayı qolları var.
 
-BAYANDUR XAN: A!.. Baxsanız, Arpaçayın az qala yerini dəyişdirəcəkmiş. Nə isə, o çay quzeylərdə qalsın. Bizim qala haqqında qərarımız güne olsun. (Vəzirlər Dədə Qorqudu nifrətlə süzüb, mə'nalı bahışırlar. Bayandur  xan sözünə davamla). İndi ikinci məsələmizə keçək. Ordumuzun silah hazırlığı olmalıdır. Eşitdiyimə görə, Əfşar adlı bir boyumuzun çox hünərli dəmirçi ustaları vardır. Hazırladıqları xəncər və qılıncların çox kəskin olduğunu söyləyirlər. Onlardan faydalanmaq lazımdır. Əcaba hardadır bu Əfşar boyumuz?
+BAYANDUR XAN: A!.. Baxsanız, Arpaçayın az qala yerini dəyişdirəcəkmiş. Nə isə, o çay quzeylərdə qalsın. Bizim qala haqqında qərarımız günə olsun. (Vəzirlər Dədə Qorqudu nifrətlə süzüb, mə'nalı bahışırlar. Bayandur  xan sözünə davamla). İndi ikinci məsələmizə keçək. Ordumuzun silah hazırlığı olmalıdır. Eşitdiyimə görə, Əfşar adlı bir boyumuzun çox hünərli dəmirçi ustaları vardır. Hazırladıqları xəncər və qılıncların çox kəskin olduğunu söyləyirlər. Onlardan faydalanmaq lazımdır. Əcaba hardadır bu Əfşar boyumuz?
 
 1-ci VƏZİR: (Düşünərək) Əfşar!.. Əfşar!.. Xatırlaya bilmirəm. Varmıdır belə bir boy?..
 

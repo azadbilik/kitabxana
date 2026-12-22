@@ -28,6 +28,6 @@ Görürəm, hiss edirəm xoş gələcək Novxanıda.
 
 Ey Həbib, eylə nəzər bir Xəzərin sahilinə,
 Bağlarında yetişən şanısına, əncirinə.
-Yaxşı abü havasi, düşərgəsi, lagerinə
+Yaxşı abü havası, düşərgəsi, lagerinə
 Şən uşaqlar gəlibən dincələcək Novxanıda.
 Görürəm, hiss edirəm xoş gələcək Novxanıda.

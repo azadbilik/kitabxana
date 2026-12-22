@@ -94,4 +94,4 @@ Hay, hay, səs-küy bir-birinə qarışdı,
 Deyinən çox, işləyən az,nə işdir,
 Çoxu getdi, yenə gəldi, nə işdi,
 Əski, yeni gündə üç yol döyüşdü.
-Çatmazlığa üstün gəlır bacarıq.
+Çatmazlığa üstün gəlir bacarıq.

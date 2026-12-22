@@ -75,7 +75,7 @@ Qız daha danışmadı, səhərdən bir şey dilinə dəymədiyindən naharı i�
 
 – Gedərik, heç də düşünməyin, onlar bu gecə gələrlər. Birlikdə Təbrizə gedərik, rahatlığınız üçün də qüvvəm çatınca, imkan daxilində çalışaram.
 
-Rus qızı şad bir ürəklə otaqdan çıxıb getdi, mənsə rahat olmaq üçün çarpayıya uzandım. Ancaq rahat ola bilmirdim, qızın haqqında düşünürdüm. €Bu cür qadınlar nə üçün axı mənə rast gəlir? – deyə fikirləşir, öz-özümə gülür və istehza edirdim. – Mən istəməsəydim bununla tanış da olmazdım, avtomobildə məndən başqa da adamlar var idi. Nə üçün də qızı onların öhdəsinə buraxmadım? Qızın öz dediyinə görə atası çar zabitidir, sevib ərə getmək istədiyi və onu təhqır edən adam da zabitdi. Bəs mən nə fikirlə bunu özümə bağladım?
+Rus qızı şad bir ürəklə otaqdan çıxıb getdi, mənsə rahat olmaq üçün çarpayıya uzandım. Ancaq rahat ola bilmirdim, qızın haqqında düşünürdüm. €Bu cür qadınlar nə üçün axı mənə rast gəlir? – deyə fikirləşir, öz-özümə gülür və istehza edirdim. – Mən istəməsəydim bununla tanış da olmazdım, avtomobildə məndən başqa da adamlar var idi. Nə üçün də qızı onların öhdəsinə buraxmadım? Qızın öz dediyinə görə atası çar zabitidir, sevib ərə getmək istədiyi və onu təhqir edən adam da zabitdi. Bəs mən nə fikirlə bunu özümə bağladım?
 
 Yalnız özü olsa, yenə də dərd yarıdır, özündən başqa iki nəfər də bu axşam gələcəkdir. Əcəba, mən Culfaya çar zabitinin ailəsini təmin etmək üçünmü gəldim?
 
@@ -97,7 +97,7 @@ Mən bunları düşündüyüm zaman belə bir qərara gəlirdim: umumiyyətlə, 
 
 Qadınların özü də bəzən kişilərin belə hərəkət etmələrinə haqq qazandırırlar. Onlar da rus qızının mənə c€Elədir, mənim peyğəmbərimlə dediyi kimi, fəlsəfədən, təbiətdən və ədəbiyyatdan dəm vuran kişilərə cpeyğəmbənə ləqəbi verirlər.
 
-Axşam saat 10-a qədər məni yuxu aparmadı, başım ağırlaşdı. Nəhayət, qızla bərabər stansiyaya getmək lazım gəldiyini xatırlayib qalxdım, yuyundum, geyindim, qızla bərabər stansiyaya getmək üçün otağımdan çıxdım. Qızın da çoxdan bəri məni gözlədiyini gördüm.
+Axşam saat 10-a qədər məni yuxu aparmadı, başım ağırlaşdı. Nəhayət, qızla bərabər stansiyaya getmək lazım gəldiyini xatırlayıb qalxdım, yuyundum, geyindim, qızla bərabər stansiyaya getmək üçün otağımdan çıxdım. Qızın da çoxdan bəri məni gözlədiyini gördüm.
 
 O:
 

@@ -25,7 +25,7 @@ Y.V.
 
 Rusiya müvərrixlərinin verdiyi məlumata görə Altun Ordu tatarları Özbək xan zamanından Böyük knyaz Nedemin məmləkətinin cənub tərəflərinə hücum edərdilər və yağmalar yapdıqdan sonra bir çox əsir də alırdılar. Şübhə yox ki, tatarlardan da əsir sifətində Litvanyada qalırdı. Əskidən bəri rus və Litva hökmdarları maaş ilə tatar bölükləri saxlayırdılar. Bunlar düşmənlər ilə vuruşduqda çox sədaqət və cəsurluq göstərirdilər. Knyaz Nedemin 1319 sənəsində tevtunlara qarşı açdığı müharibədə ordunun birinci səflərində tatar əsgərləri vuruşurdular.
 
-Zatən türk-tatar qövmlərinin cəngavərliyindən bir çox hökmranlar istifadə etmişlər. Islam xalqları məmləkətindəki üsyan və yaxud valilər itaətsizliyində türk qövmləri vasitəsilə mübarizə edirdilər. Cənub-şərqi Asiyada türk qövmləri kəndi iqtidarını duyaraq məmləkəti idarədə böyük rollar oynayırdılar. Istədikləri adamları iş başına gətirirdilər. Və rəğbətlərini qazanmayanları taxtından endirirdilər.
+Zatən türk-tatar qövmlərinin cəngavərliyindən bir çox hökmranlar istifadə etmişlər. Islam xalqları məmləkətindəki üsyan və yaxud valilər itaətsizliyində türk qövmləri vasitəsilə mübarizə edirdilər. Cənub-şərqi Asiyada türk qövmləri kəndi iqtidarını duyaraq məmləkəti idarədə böyük rollar oynayırdılar. İstədikləri adamları iş başına gətirirdilər. Və rəğbətlərini qazanmayanları taxtından endirirdilər.
 
 İslam padşahlarina para ilə xidmətdə bulunan türk-tatar qövmləri xristianlara da xidmət edirdilər.
 
@@ -33,7 +33,7 @@ Zatən türk-tatar qövmlərinin cəngavərliyindən bir çox hökmranlar istifa
 
 İştə Litvanya birinci tatar mühacirləri bu zamandan başlayaraq tarix səhifələrində görünür. Sonra Litvanyanın Polonya və Almanlar ilə yardığı müharibələrində tatarlar cəsarət və sədaqətlərilə Litvanya bayraqlarını yüksəltmişlər.
 
-1558 sənəsində Sultan Süleymanın vəziri Rüstəm paşa üçün bir Litvanya tatarı tərəfindən yazılmiş “Risaleyi-tatarlar” adlı kitabçada bir Canı bəyin xatirəsi var. Litvanya tatarlarının rəvayətinə görə, Canı bəy islama sadiq və ehkamının naşiri olduğu üçün bir kaç dəfə Lehistana hücum ctmiş və bir çox müsəlmanı orada tərk etmiş. Canı bəyin səfərinə dair Polonya tarixində də söylənilir. 1343 sənəsində tatar hücumuna qarşı Böyük Kazimir çıxmış, Livlin altında onlara qələbə çalmışdır. Canı bəyin başqa hücumlarına dair tarixdə bir əsər görünməyir.
+1558 sənəsində Sultan Süleymanın vəziri Rüstəm paşa üçün bir Litvanya tatarı tərəfindən yazılmış “Risaleyi-tatarlar” adlı kitabçada bir Canı bəyin xatirəsi var. Litvanya tatarlarının rəvayətinə görə, Canı bəy islama sadiq və ehkamının naşiri olduğu üçün bir kaç dəfə Lehistana hücum ctmiş və bir çox müsəlmanı orada tərk etmiş. Canı bəyin səfərinə dair Polonya tarixində də söylənilir. 1343 sənəsində tatar hücumuna qarşı Böyük Kazimir çıxmış, Livlin altında onlara qələbə çalmışdır. Canı bəyin başqa hücumlarına dair tarixdə bir əsər görünməyir.
 
 ### Iı. knyaz vitovt zamanı
 
@@ -51,7 +51,7 @@ Vitoytun adını “Vedad” və yaxud “Veted”deyə yad edirdilər. Birinci 
 
 Vitovt Qaraimlər ilə də eyni müamilədə bulundu və Krımdan Litvanyaya köçürdüyü dörd yüz ailəyə bir çox imtiyazlar verdi. Qaraimlər Vitovtun adını xeyir və dua ilə yad edirdilər.
 
-Litvanyanin mərhəməti tatarların könüllü mühacirətinə meydan açdi. Daxili qailə və dərəbəylikdən bıqanlar hər Litvanya səltənətinin sayəsinə sığındılar. Toxtamış xana taxtını əda etmək qəsdilə Vitovt 1398 sənəsində Teymura qarşı səfərə çıxdı. Litvalılardan, ruslardan Toxtamiş xan tatarlarından Poloniya, alman və Vuluş alaylarından mərkəb böyük bir qüvvə toplanmışdı. Tarixnəvislərin məlumatına görə yalnız knyazların sayi əlliyə qədər idi. Əsgərlərin cəsur müdafiələrinə baxmayaraq Vitovt məğlub oldu və yalniz qaçıb canını qurtara bildi. Litvanyanı başdan-başa pozub bərbad etdilər.
+Litvanyanin mərhəməti tatarların könüllü mühacirətinə meydan açdı. Daxili qailə və dərəbəylikdən bıqanlar hər Litvanya səltənətinin sayəsinə sığındılar. Toxtamış xana taxtını əda etmək qəsdilə Vitovt 1398 sənəsində Teymura qarşı səfərə çıxdı. Litvalılardan, ruslardan Toxtamiş xan tatarlarından Poloniya, alman və Vuluş alaylarından mərkəb böyük bir qüvvə toplanmışdı. Tarixnəvislərin məlumatına görə yalnız knyazların sayı əlliyə qədər idi. Əsgərlərin cəsur müdafiələrinə baxmayaraq Vitovt məğlub oldu və yalniz qaçıb canını qurtara bildi. Litvanyanı başdan-başa pozub bərbad etdilər.
 
 Bu müvəffəqiyyətsizlikdən sonra Vitovt Xanlar ilə müharibəyə girişmədisə də, onların işlərinə müdaxilə etməkdən vaz keçmədi və daima Toxtamış xanın övladlarının mövqeyini qüvvələndirməyə çalışdı. Bunların bir çoxu Litvanyada ətrafdakı adamlar ilə yaşayırdı. Əbədi sükunətə qərar verənləri də oldu. Tatarlardan elçilər gəlirdi, hədiyyələr gətirirdilər. Vitovt ilə tatar arasında bir ittifaq zühur etmişdi.
 
@@ -59,9 +59,9 @@ Tevtunlar ilə Kral Yaqoyeva arasında 1410 sənəsində başlanan müharibə za
 
 Şübhəsiz ki, xanın göndərdiyi əsgərin miqdarını alman müvərrixləri bir parça fazlalaşdırmışlar. Çünki Qıpçaq geniş dövlət də olsaydı əvvəlinci xanlar zamanında belə yüz mindən ziyadə əsgər çıxarmazdı. Sonra məmləkətin dairəsi daraldı, əsgərin də sayı yarıya düşdü.
 
-Tevtunlar qəsdən Poloniya-Litva ordusunu tarixlərində böyük göstərmişlər ki, onların rəşadəti kiçik və kəndi qüsurları da az görünsün – müharibədə iştirak edən Litvanya tatarı on mindən ziyadə olmali idi.
+Tevtunlar qəsdən Poloniya-Litva ordusunu tarixlərində böyük göstərmişlər ki, onların rəşadəti kiçik və kəndi qüsurları da az görünsün – müharibədə iştirak edən Litvanya tatarı on mindən ziyadə olmalı idi.
 
-Cəlaləddin əsgəri kəndisini düşmən torpağinda hiss edərək və əski adətlərinə tabe olaraq Poloniyaya yağma üçün hücumlarda bulundu. Bir çox haqsızlıqlar törətdilər. Əsirlər aldılar. Qırdılar və çocuqlara belə rəhm etmədilər. Bu vaqiəni görərək, atalar və ixtiyarlar ağlar gözlər ilə krala müraciət etdilər. Vitovt ətrafındakıların rəvayətinə tabe olaraq tatarları yardıqları qəbahət əvəzində cəzalandırdı. Qrunvold müharibəsindən sonra Cəlaləddin bir kaç vəqt Litvanyada yaşadı. 1411 sənəsində Vitovt ilə bərabər Kiyev şəhərində idi. Bir sənə keçmiş Vitovt Cəlaləddini qıpçaq taxtına oturtdu və sonrakı zamanlarda övladlarını himayəsində saxladı.
+Cəlaləddin əsgəri kəndisini düşmən torpağında hiss edərək və əski adətlərinə tabe olaraq Poloniyaya yağma üçün hücumlarda bulundu. Bir çox haqsızlıqlar törətdilər. Əsirlər aldılar. Qırdılar və çocuqlara belə rəhm etmədilər. Bu vaqiəni görərək, atalar və ixtiyarlar ağlar gözlər ilə krala müraciət etdilər. Vitovt ətrafındakıların rəvayətinə tabe olaraq tatarları yardıqları qəbahət əvəzində cəzalandırdı. Qrunvold müharibəsindən sonra Cəlaləddin bir kaç vəqt Litvanyada yaşadı. 1411 sənəsində Vitovt ilə bərabər Kiyev şəhərində idi. Bir sənə keçmiş Vitovt Cəlaləddini qıpçaq taxtına oturtdu və sonrakı zamanlarda övladlarını himayəsində saxladı.
 
 Beləliklə, tatarlar Litvaya da yavuqlaşdılar və sadiq bir müttəfiq oldular.
 

@@ -45,7 +45,7 @@ Nina başını aşağı salıb düşünürdü. Şübhəsiz ki, məni saxta bir s
 
 – Bunu bizim sevgimiz yox, məzlum bir xalqın taleyi tələb edir. Bizim sevgimiz də inqilab hərəkatına başlamış kütlələrin taleyindən asılıdır. İnsanı yalnız bir sevgi təmin edməz. Biz öz sevgimizi inqilab hərəkatının tələblərinə tabe tutmaya bilmərik.
 
-– Mənim heç bir sözüm yoxdur. Sən düşüncəsiz və bacarıqsız adam deyilsən. Təkbaşına iş görmək də çətindir. Buna mühit də icazə verməz. Tək irade, təkbaşına təşəbbüs kütləyə bir şey verməz. Hərgah sən inqilaba sadiqsənsə, sən bir cəmiyyətə qoşulubsansa, mən də öz xidmətimi əsirgəmərəm. Yalnız bunu bilmək istəyirəm, sən mənimlə öz tərəfindənmi, bir cəmiyyət və ya təşkilat tərəfindənmi danışırsan?
+– Mənim heç bir sözüm yoxdur. Sən düşüncəsiz və bacarıqsız adam deyilsən. Təkbaşına iş görmək də çətindir. Buna mühit də icazə verməz. Tək iradə, təkbaşına təşəbbüs kütləyə bir şey verməz. Hərgah sən inqilaba sadiqsənsə, sən bir cəmiyyətə qoşulubsansa, mən də öz xidmətimi əsirgəmərəm. Yalnız bunu bilmək istəyirəm, sən mənimlə öz tərəfindənmi, bir cəmiyyət və ya təşkilat tərəfindənmi danışırsan?
 
 – Mən özümdən heç bir şey demərəm. Bunu cəmiyyət adından deyirəm. Əgər siz bundan məmnun deyilsinizsə, yenə də məcburiyyət yoxdur. Sizin bu təklifdən boyun qaçırmağınız bizim tanışlığımıza heç bir zərər yetirə bilməz.
 

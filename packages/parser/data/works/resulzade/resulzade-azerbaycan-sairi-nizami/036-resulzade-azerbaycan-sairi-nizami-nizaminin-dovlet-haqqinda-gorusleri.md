@@ -26,7 +26,7 @@ Yaradılışda ikilik qəbul etməyən Nizami üçün şüurlu insan cəmiyyəti
 
 Nizamiyə görə, dövlət anlayışı ilə zülm anlayışı bir araya sığa bilməz. “Dövlət məzhəbində zülm haramdır. Zülm edən adam dövlətlə dost ola bilməz”. Dövlətin başına keçmiş zalım padşahı şair “samanlığa girmiş eşşəyə” bənzədir və “eşşəyə deyil, samanlığa yazıq” deyir.
 
-Ideal dövlətdə ağıllı hökmdar bütün işləri işbilənlərə həvalə edir: İskəndər belə etmişdir. Bilikli məsləhətçilərin köməyi ilə dövlət, qocaların təcrübəsini gənclərin gücü ilə birləşdirərək fəaliyyət göstərir. Nizamiyə görə, dövlət başçısı “sürüyə cavabdeh bir çobandır”. Hətta bundan da məsuliyyətli bir mövqedədir. Başdakı beyin bədənin bütün üzvlərini idarə etməkdə hansı mövqedədirsə, dövlət başçısı da onun kimidir. “Əl ayağın fəaliyyətindən razı deyilsə, cavabdeh başdır”.
+İdeal dövlətdə ağıllı hökmdar bütün işləri işbilənlərə həvalə edir: İskəndər belə etmişdir. Bilikli məsləhətçilərin köməyi ilə dövlət, qocaların təcrübəsini gənclərin gücü ilə birləşdirərək fəaliyyət göstərir. Nizamiyə görə, dövlət başçısı “sürüyə cavabdeh bir çobandır”. Hətta bundan da məsuliyyətli bir mövqedədir. Başdakı beyin bədənin bütün üzvlərini idarə etməkdə hansı mövqedədirsə, dövlət başçısı da onun kimidir. “Əl ayağın fəaliyyətindən razı deyilsə, cavabdeh başdır”.
 
 Fərd dövlətə münasibətdə müəyyən vəzifələri icra etməyə borcludur. Amma fərd, hər hansı dövlətdə yalnız vəzifə daşımağa borclu deyil, həm də bir sıra hüquqlara malikdir. Padşahlara xitab edən şair “heç bir fərdə zor və lovğalıqla baxma, o da özünə görə möhtəşəmdir” – deyir.
 

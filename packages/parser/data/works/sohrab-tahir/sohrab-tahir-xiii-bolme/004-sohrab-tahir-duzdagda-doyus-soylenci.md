@@ -62,7 +62,7 @@ Rəqsdən sümük, səsləncdən qan oynayar.
 
 Görüşüllər Yastıdağın belində,
 Fələk bizdən qan qoparır, tanrı can.
-Ikisinin enli qılınc əlində,
+İkisinin enli qılınc əlində,
 Fələk bizdən qan qoparır, tanrı can.
 
 Filip:
@@ -200,7 +200,7 @@ Boş-boşuna böyük İran qurursuz,
 Qan tökülməz başbaşılar bir olsa.
 
 Vergi, xərac üstə düşüb bu dava,
-Istəmirdi belə olsun el-oba,
+İstəmirdi belə olsun el-oba,
 Xuruş, Daryaş, Tusdan qalıb bu hava,
 Qan tökülməz başbaşılar bir olsa.
 

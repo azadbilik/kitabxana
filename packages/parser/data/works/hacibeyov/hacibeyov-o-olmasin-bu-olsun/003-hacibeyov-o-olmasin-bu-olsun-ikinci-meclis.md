@@ -63,7 +63,7 @@ Verməyibsə canini ol aşiq olmaz canana. (2 dəfə)
 *Bu əsnada M ə ş ə d i İ b a d, əlində bir yaylıq alma və armud küçədən gəlib, hasarın yanında dayanır.*
 
 M ə ş ə d i İ b a d. Mən istəyirdim ki, adaxlıbazlığa gecə gələm, halbuki, gündüz də bu hasardan aşmaq çətindir. Ya allah!… (İstəyir hasardan aşsın, amma bacarmayır). Yox görünür ki, mümkün olmayacaq. Qoy bir hambal çağırım, ayağımın altında yatsın. (Çağırır). Ada, hambal!
-H a m b a l (yüyurür). Nə deyirsən, Məşədi? Yükün nədir? (Kəndirini çıxardır).
+H a m b a l (yüyürür). Nə deyirsən, Məşədi? Yükün nədir? (Kəndirini çıxardır).
 M ə ş ə d i İ b a d (cibindən bir abbası çıxardır). Al abbasını, ayağımın altında yat.
 H a m b a l. Məşədi, olmaya oğurluğa gedirsən?
 M ə ş ə d i İ b a d. Kəs səsini, axmaq! Adaxlıbazlığa gedirəm!

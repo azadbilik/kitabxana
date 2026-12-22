@@ -113,7 +113,7 @@ Orxanın belə fikrə düşməsi əvvəllər Gülmirəni acıqlandırırdı, ist
 
 Gec idi, on ikinin yarısı olardı.
 
-Gülmirə anladı ki, axşamki ehtimalı düz imiş. Elə bil keçən gecə Orxan zəng eləməmişdi, özü telefon məftili ilə onların evlərinə gəlib dəstəyin içindən baxıb qayıtmışdı. Gülmirə belə düşünüb qızardı.
+Gülmirə anladı ki, axşamkı ehtimalı düz imiş. Elə bil keçən gecə Orxan zəng eləməmişdi, özü telefon məftili ilə onların evlərinə gəlib dəstəyin içindən baxıb qayıtmışdı. Gülmirə belə düşünüb qızardı.
 
 – Evdə yox idin?
 

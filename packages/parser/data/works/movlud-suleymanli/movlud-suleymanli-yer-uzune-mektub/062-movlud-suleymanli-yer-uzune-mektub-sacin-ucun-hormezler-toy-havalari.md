@@ -50,7 +50,7 @@ Oğlanların dilindən eşidirik:
 
 Musiqi sədaları dəyişir, “Qız yallısı” nın başlanğıcısu səsinə oxşar lirik melodiyadı, elə bil üstümüzə axıdılır.
 
-Qızlar doğrudan da bu çağırışı anlayıb musiqinin dediyinə uyğun, ritm altında süzə-süzə yığışırlar, səs onları çağırmaqda davam edır...
+Qızlar doğrudan da bu çağırışı anlayıb musiqinin dediyinə uyğun, ritm altında süzə-süzə yığışırlar, səs onları çağırmaqda davam edir...
 
 Görürük ki, bura bir toy evinin (Şadlıq sarayının) səhnəsidi.
 

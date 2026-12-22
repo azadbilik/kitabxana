@@ -315,7 +315,7 @@ dinib-danı şmayan, orta yaşlarında bir adamdı,
 
 bayaqdan başını qaldırmayıb. Şlyapalı erməninin belə deməyindən sonra, doğrudan da burnuna qan iyi gəldi. Ayağa durub heç nə fikirləşmədən şlyapalı
 
-erməniyə sarı getdı, bir neçə addım atmışdı ki, gənc erməninin daşı düz alnından dəydi, elə o andaca
+erməniyə sarı getdi, bir neçə addım atmışdı ki, gənc erməninin daşı düz alnından dəydi, elə o andaca
 
 qan sızdı, bu darayaqda sazını xatırlayıb gülümsədi... Yekəpər arvad yerindən dəli kimi qalxdı, qışqırtısı vağzalı aşıb yaxın təpəliklərdə əks- səda verdi:
 

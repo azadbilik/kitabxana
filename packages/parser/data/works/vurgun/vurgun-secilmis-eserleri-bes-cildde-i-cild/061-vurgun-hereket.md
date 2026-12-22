@@ -37,7 +37,7 @@ Yaşamaq istəyən hər dərdli könül,
 hər çiçək, hərgül
 Azacıq sevinmək, çırpınmaq istər
 Nə qədər dilbər,
-qayğısiz bir halım var bu axşam.
+qayğısız bir halım var bu axşam.
 Qarşımdakı şam
 azacıq sönməmək üzrə yanarsa,
 bir an dayanmadan coşacaq qələm

@@ -151,7 +151,7 @@ Həm çəkinir, həm sevirdi el onu,
 Dərin olur suyu sərin quyular.
 
 Ala gözlər ürkək idi, uyğulu,
-Gənc üzünün görünüşu qayğılı,
+Gənc üzünün görünüşü qayğılı,
 Danışığı sayıqlıydı, sorğulu,
 Dərin olur suyu sərin quyular.
 

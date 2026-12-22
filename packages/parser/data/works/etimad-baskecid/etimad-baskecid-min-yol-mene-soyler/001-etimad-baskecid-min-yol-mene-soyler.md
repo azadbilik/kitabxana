@@ -679,7 +679,7 @@ Stol arxasına keçən kimi Xıdır üzünü mənə tutub başladı:
 
 – Belə də, mən burda Ədəbiyyat İnstitutunda oxuyuram.
 
-– Pek iyi, pek ela! Bizə bir şiir okurmusun lütfen?
+– Pek iyi, pek ela! Bizə bir şiir okurmusun lütfən?
 
 Mənim orda-burda şeir oxumaqdan zəhləm gedirdi, özü də bu adam təhər-tövründən şeir-meir hərləyən adama oxşamırdı. İstədim deyəm, bağışlayın, ancaq yazdıqlarım yadımda qalmır. Sonra fikirləşdim ki, nə bilmək olar? Adamı görünüşünə görə qarşılayır, ağlına görə yola salmırlarmı? Həm də, bu adamın sayəsində öz əlim, öz başım yaşamaq şansı çıxmışdı qarşıma. Boğazımı arıtlayıb, gözlərimi qarşımdakı çay stəkanına zillədim və bu yaxınlarda Yunus Əmrənin «Allah deyü-deyü» şeirinə yazdığım nəzirəni dedim:
 

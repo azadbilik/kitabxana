@@ -15,7 +15,7 @@ Tehranın böyük və mərkəzi küçələrindən sayılan və sonra Rza xan tə
 
 – Əyləşin, ağayi-mən, – dedi, əyləşin və Göbbelsin tələblərinə qulaq asın!
 
-Yerini rahatlayıb, ucadan oxudu: “İngiltərə və Fransa Almaniyanın müstəmləkə tələblərindən yaxa qurtara bilməyəcəklər, Almaniya, mərkezi Avropa işlərinə İngiltərənin qarışmasına yol verməyəcəkdir. Çünki bura İngiltərə mənafeyi dairəsi deyildir!”
+Yerini rahatlayıb, ucadan oxudu: “İngiltərə və Fransa Almaniyanın müstəmləkə tələblərindən yaxa qurtara bilməyəcəklər, Almaniya, mərkəzi Avropa işlərinə İngiltərənin qarışmasına yol verməyəcəkdir. Çünki bura İngiltərə mənafeyi dairəsi deyildir!”
 
 Gözlərini qəzetdən çəkib, Kürd Əhmədə dikdi:
 

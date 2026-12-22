@@ -75,7 +75,7 @@ status: DRAFT
 
 **Əmrah**. Xanım, vallah, əgər doğrusunu istəyirsən ərz eləyim: iki həftə bundan irəli bir üçmanatlıq verib, aparıb vermişəm. Amma ondan bəri göndəribsə də mən bilmirəm.
 
-**Hafizəxanım**. Di get, hər nə alacaqsan al. (Əmrah gedir.) Görürsən? Mənə deyir üçlüyü cibimdən salıb itirmişəm. Bax, mənim belə dərdim var. Itin birini gətirib adam eləmişəm, o da mənə kələk qurur. (Qapıdan çağırır). Qurban, ay Qurban!
+**Hafizəxanım**. Di get, hər nə alacaqsan al. (Əmrah gedir.) Görürsən? Mənə deyir üçlüyü cibimdən salıb itirmişəm. Bax, mənim belə dərdim var. İtin birini gətirib adam eləmişəm, o da mənə kələk qurur. (Qapıdan çağırır). Qurban, ay Qurban!
 
 **Qurban** (o biri otaqdan). Bəli!
 

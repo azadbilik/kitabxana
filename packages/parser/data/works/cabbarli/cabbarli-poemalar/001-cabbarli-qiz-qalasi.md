@@ -225,7 +225,7 @@ Qorxduğu şeylərin yox heç əsəri;
 Yürüyor sevgi, başqa təkcə məal...
 Duruyor qız önündə sanki xəyal.
 Indi ay ağ buludcuğu devirib,
-Işığın sanki büsbütün çevirib,
+İşığın sanki büsbütün çevirib,
 Töküyor sahilə gülümsəyərək,
 Sanki cənnət yaratmaq istəyərək,
 Qızı guya mələkliyə sınayır.
@@ -332,7 +332,7 @@ Haqsızam sevməyə gözəlliyi mən?
 Kəndisi Məryəmə vuruldu nədən?
 Sevdi kəndi yaratdığın kəndi,
 Mən sevərsəm, mənə nə der indi?!
-Istəyirsə ki, sevməyim səni mən.
+İstəyirsə ki, sevməyim səni mən.
 Səni böylə gözəl yaratdı nədən?
 
 12
@@ -394,15 +394,15 @@ Həpsi bir heç! Önümdə bir kölgə...
 Bax özün, iştə odlu bir ölkə,
 Bir böyük kütlənin həyatı bütün
 Bir oyuncaq kimi əlimdə zəbun
-Istəsəm, həpsini əzib, didərəm,
+İstəsəm, həpsini əzib, didərəm,
 Tapdaram həp həyatı məhv edərəm.
 Tikərəm bir hasar bu ləşlərdən,
 Yaparam bir minarə başlardan.
 Orda bir şən çiçəkli bağ salaram.
 Həp bu qanlarla torpağın sularam.
 Mənə dünyada qarşı qüvvət yox,
-Istəyim verməyən şəriət yox.
-“Istəyin yapma!” söyləyən bir din
+İstəyim verməyən şəriət yox.
+“İstəyin yapma!” söyləyən bir din
 Mənə lazım deyil də, məhv olsun...
 Ulu tanrım, bu süngü, bu qalxan
 Türk üçün həp budur böyük yaradan.
@@ -562,7 +562,7 @@ Sən özün heç, sözün də biməna,
 Eşqin ancaq böyük, vuruldum ona...
 Söyləyir Durna bilmədən özünü,
 Söyləyir kəlmə-kəlmə hər sözünü...
-Işlədikcə çapıq-çapıq nəfəsi,
+İşlədikcə çapıq-çapıq nəfəsi,
 Eşidildikcə incə, dadlı səsi,
 Zənn edirsən ki, incə bir dilbər
 Sararaq bir kəmanı əllərini,
@@ -861,7 +861,7 @@ Qoy cahan dövrü saxlanıb dönsün!
 Yanmasın göydə bir ziya, sönsün!
 Bitməsin bir göyərti bir yerdə,
 Gülməsin bir çiçək çəmənlərdə!
-Ildırımlar vurub da, od, yansın.
+İldırımlar vurub da, od, yansın.
 Yerə ensin nə varsa – ulduz, gün!..
 Yerə qiyamət kəsilsin istər yer!
 Həp bu varlıq sükuta qoy dalsın,
@@ -876,7 +876,7 @@ Yenə ruhum qımıldamaz əsla!
 Yenə eşqimdə sabitəm, Durna!..
 Mən bu gün bir yabançı, sən bir qız,
 Iştə son gün, xatırla, verdin söz.
-Intixab et, önündə var iki yol:
+İntixab et, önündə var iki yol:
 Ya bu gün öl və ya ki, təslim ol!
 – Andı qırmaq yaqışmayır türkə,
 Kim bilir, mən alışqanam bəlkə.

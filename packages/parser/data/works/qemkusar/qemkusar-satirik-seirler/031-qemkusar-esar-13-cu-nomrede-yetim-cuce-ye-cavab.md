@@ -49,7 +49,7 @@ Falabaxandı hər yan - cindar haydı-haydı,
 
 Bir metlebİm də qaldı - iranlı satmaq üstə
 Yüz il tamam yatmaq - namusu atmaq üstə.
-Qardaş, nə söyləyirsən - divanesən, ya xəste?
+Qardaş, nə söyləyirsən - divanesən, ya xəstə?
 Bax bir bizim dıyara - molla medalperəstə,
 Xan İlə bəy də yekdil - cemən tutublar dəstə,
 Hərrac, getdi millət! Hən'ac, üzün ağ olsun,

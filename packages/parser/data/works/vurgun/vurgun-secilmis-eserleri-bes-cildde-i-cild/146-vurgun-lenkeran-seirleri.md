@@ -135,7 +135,7 @@ Deyil bunlar elmi əsər.
 Sən də, dostum, anla bir az!
 Elmi ucuz tutmaq olmaz!
 O insandır, təbiətdir,
-Şübhəsiz bir həqiqətdır.
+Şübhəsiz bir həqiqətdir.
 Arif gərək məni qansın,
 Tarixçilər qoy utansın!
 Yazılmamış tariximiz

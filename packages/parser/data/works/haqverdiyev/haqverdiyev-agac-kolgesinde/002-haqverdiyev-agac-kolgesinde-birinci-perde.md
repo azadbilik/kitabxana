@@ -38,7 +38,7 @@ status: DRAFT
 
 **İkincikəndli**. Ay ağa, axı biz sənin övladınıq. Bizi niyə belə dara qısnayırsan?
 
-**Mustafabəy**. Əskik olmaz. Istəmirsiniz, canınız çıxsın, acından qırılın. Zalım uşaqları, mənimlə şərikli kəhriz çıxartdırıbsınız ki, suyumu da oğurlayırsınız?!
+**Mustafabəy**. Əskik olmaz. İstəmirsiniz, canınız çıxsın, acından qırılın. Zalım uşaqları, mənimlə şərikli kəhriz çıxartdırıbsınız ki, suyumu da oğurlayırsınız?!
 
 **Ocaqverdi**. Uşaqlar, danışıq lazım deyil, bəy bir çuval istəyir, biz də bir çuval verərik. Gəlin bəri.
 

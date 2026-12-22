@@ -331,7 +331,7 @@ Yoxsul bir müəzzin ailəsinin qonşuluğuna sovet məmuru köçür. Məmurun s
 
 Günlərin bir günü həyətdən atılan bir daşla müəzzinin pəncərəsinin şüşəsi qırılır: bu daş xəstə yatağındakı qadının qəlbinə dəyir, qadın bir daha ayılmamaqla bayılır. Bundan son dərəcə mütəəssir olan ixtiyar, oğluna müraciət edərək deyir ki: “Oğlum Saleh, anan aclıqdan və pionerin atdığı daşdan öldü. Bir azdan mən də öləcəyəm. Nə qədər kədərli olsa da, ehtimal ki, sən də öləcəksən. Lakin, oğlum, iki gözüm, öz işimiz uğrunda şərəf və namusla ölək”.
 
-Bir az sonra ixtiyar müəzzin ağlını itirir. Yetim qalan Saleh iş axtarmağa başlayır. Müəzzin oğlu olduğu üçün onu hər yerdən qovurlar. Nəhayət, o, qonşudakı kommunist Sultanla tanış olur. Sultan bütün hallarda ona müti olmaq şərti ilə müdiri olduğu idarədə bir iş verir. Burada Saleh məmurlardan İncə adlı gənc bir qızla tanış olur. Sultanın eşqini rədd etmış İncənin qüdrətli müdir tərəfindən təqib edildiyini öyrənən Saleh bunu qıza xəbər verir. Bu “xəyanət”dən xəbər tutan Sultan Salehi öz himayəsindən məhrum edir, o, xidmətdən çıxarılır və müəzzin oğlu olduğu üçün komsomoldan (yəni gənc kommunist təşkilatı) çıxarılır. Saleh yenə küçələrdədir.
+Bir az sonra ixtiyar müəzzin ağlını itirir. Yetim qalan Saleh iş axtarmağa başlayır. Müəzzin oğlu olduğu üçün onu hər yerdən qovurlar. Nəhayət, o, qonşudakı kommunist Sultanla tanış olur. Sultan bütün hallarda ona müti olmaq şərti ilə müdiri olduğu idarədə bir iş verir. Burada Saleh məmurlardan İncə adlı gənc bir qızla tanış olur. Sultanın eşqini rədd etmiş İncənin qüdrətli müdir tərəfindən təqib edildiyini öyrənən Saleh bunu qıza xəbər verir. Bu “xəyanət”dən xəbər tutan Sultan Salehi öz himayəsindən məhrum edir, o, xidmətdən çıxarılır və müəzzin oğlu olduğu üçün komsomoldan (yəni gənc kommunist təşkilatı) çıxarılır. Saleh yenə küçələrdədir.
 
 Göy altında ona yer olmadığını düşündüyü ümidsiz bir çağında Saleh öz-özünə söyləyir: “Yeni rejim anamı öldürdü, atamı dəli etdi, məni isə hər hüquqdan məhrum etdi, qovdu. Nə etməli... hüquqlardan məhrum edilmiş bütün səfil məhrumların intiqamını almalı...” qərarı verir və kommunist Sultanın yanına gedir.
 
@@ -355,7 +355,7 @@ QACAR – (Vaqifə) – Şair, hökmdarın hüzurundasan.
 VAQİF – Bunu sizsiz belə düşünürəm mən.
 QACAR – Bəs baş əymədiniz?
 VAQİF –  Əymədim, bəli!
-Əyilməz vicdanin böyük heykəli...
+Əyilməz vicdanın böyük heykəli...
 QACAR –  Qılınclar toqquşub iş görən zaman
 Neylər dediyiniz quru bir vicdan?
 VAQİF –  Vicdan dedikləri bir həqiqətdir –
@@ -384,7 +384,7 @@ VAQİF – Aldada bilməmiş dünyanın varı
 Bir məslək eşqilə yaşayanları!
 Mən ellər bağında azad bir quşam,
 Mənsəbə, şöhrətə satılmamışam!..
-VƏZIR – Yaxşı da... Çarıqlı kiçik bir ölkə
+VƏZİR – Yaxşı da... Çarıqlı kiçik bir ölkə
 Böyük Firdovsilər yaratdı bəlkə?..
 VAQİF – Dayan... bu bağçanın hər bir bucağı
 Neçə çiçək, neçə güllər bitirmiş.
@@ -630,7 +630,7 @@ Onlar yüksəlmişlər başqa aləmə
 “Ölürük, yaşasın istiqlal” – deyə.
 Qalxın, ey mələklər, bir ləhzə susun
 Süsləyin əflakı, salama durun.
-Istiqlal ediniz canfədaları
+İstiqlal ediniz canfədaları
 Qanlı qələbəylə şühədaları...
 Siz ey gözəl yurdun qoynunda yatan
 Şühəda! Yolunuz sevgi izləri...
@@ -755,7 +755,7 @@ Bir imanlı millət var yerinizdə.
 Düşmən saldırsa da dörd yandan sizə
 Qorxmayın “qurtuluş çox mahal” deyə,
 Biz də gəlirik o yoldan sizə
-Istiqlal, istiqlal, istiqlal, - deyə!
+İstiqlal, istiqlal, istiqlal, - deyə!
 
 Dünya tarixinin xülasəsi haqq ilə batil, hürriyyətlə əsarət mübarizəsinin bir ifadəsidir. Bir yandan hürriyyət və demokratiya, o biri yandan isə totalitarizm ilə kommunizm cəbhəsinə ayrılan bu günkü dünya mənzərəsi həmin mübarizənin yeni, böyük qarşılaşması deməkdir. Bu, bəlkə də son qarşılaşmadır. Bu mübarizədə həqiqi ədib və şairlərin vicdanına tərcüman olan böyük şərhçilərə görə vətən, hürriyyət və istiqlal ideallarına bağlı qaldığını güclü surətdə elan edən milli Azərbaycan türklüyünün yeri çoxdan təyin olunmuşdur. Müqəddəratını hürriyyətsevər millətlərin və mədəniyyət dünyasının müqəddaratı ilə bağlamış Azərbaycan, hürriyyət və demokratiya cəbhəsinin son və qəti zəfərinə əsla şübhə etməz! Duyduğu min bir iztirabdan sonra arzuladığı hürriyyət və istiqlalına qovuşacaq, şair Gültəkinin bu beytini zəfər sevincləri içində təkrar edəcək:
 

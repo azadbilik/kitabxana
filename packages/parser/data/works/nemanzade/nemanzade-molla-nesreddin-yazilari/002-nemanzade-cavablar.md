@@ -21,7 +21,7 @@ Axısxadan:
 
 2 – Şeyx Zahidin bacısının nəvəsinin xalası yuxuda görüb ki, Şeyx Əsgər Səfərinin gecə kitabının Fanatik babının “təfriqə” bəhsində yazılıbmış ki, ortalığı bulaşdırmaq üçün qabı yumaq lazımdır…
 
-3 – Əhər Şəki, Şamaxı şəhərlərinin mədrəsələri dəxi hesaba daxil olursa qumarxana çoxdur… Çarəsi budur ki, cənab Molla Nəsrəddin qəti bir elan cari qıla ki, bundan sonra gərək yas evinin qabağına cəmiyyəti-xeyriyyə tərəfindən bir vəkil qoyula və hər gələn molla millət nəfmə hökmen bir şahı verə… və kişilər (lotular) and içələr ki, bundan sonra onlar naməhrəm Övrətlərə baxmayacaqlar.
+3 – Əhər Şəki, Şamaxı şəhərlərinin mədrəsələri dəxi hesaba daxil olursa qumarxana çoxdur… Çarəsi budur ki, cənab Molla Nəsrəddin qəti bir elan cari qıla ki, bundan sonra gərək yas evinin qabağına cəmiyyəti-xeyriyyə tərəfindən bir vəkil qoyula və hər gələn molla millət nəfmə hökmən bir şahı verə… və kişilər (lotular) and içələr ki, bundan sonra onlar naməhrəm Övrətlərə baxmayacaqlar.
 
 5- O cürə kitab ancaqAxsxa uyezdinin qəryelərində tapılar.6 – Müsəlman vaizlərinin qafil karxanalarından çıxır…
 

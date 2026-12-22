@@ -13,7 +13,7 @@ status: DRAFT
 ---
 ### I
 
-Ayazlı bir gecə idi. Göy elə bil yerə yaxınlaşmışdı, ulduzlar iri və parlaq görünürdü. Nədənsə adama elə gəlirdi ki, yerdəki bu dodaq çatladan ayaz, qulaq qızardan soyuq o sarı ulduzlardan axıb tökülürdü. Bu axşam sakitliyində çölün düzundə qıy vursaydın, qulaq tutulardı. Hər yanda bir qərib axşam səssizliyi vardı.
+Ayazlı bir gecə idi. Göy elə bil yerə yaxınlaşmışdı, ulduzlar iri və parlaq görünürdü. Nədənsə adama elə gəlirdi ki, yerdəki bu dodaq çatladan ayaz, qulaq qızardan soyuq o sarı ulduzlardan axıb tökülürdü. Bu axşam sakitliyində çölün düzündə qıy vursaydın, qulaq tutulardı. Hər yanda bir qərib axşam səssizliyi vardı.
 
 Lakin çox keçmədi, çölün lal sükutu pozuldu, kənddən xeyli aralı, köhnə əkin yerində bir traktor nərilti ilə işləməyə başladı. İki gur işıq yanır, traktorun səsi gah yaxınlaşır, gah da uzaqlaşırdı.
 
@@ -149,7 +149,7 @@ Həsənalı əllərini şalvar ciblərinə salıb gəzindi:
 
 – Əcəb oğlansan, vallah, – dedi – heyif o puldan...
 
-Əli iki ay qonşu kənddə işləyib geri dönəndə, ucqardakı evin böyründə basdırılmış qara şalbanın ucunda bir adam görüb ayaq saxladı, altdan yuxarı boylanıb əlini gözünun üstünə qoydu və diqqəqlə baxdı:
+Əli iki ay qonşu kənddə işləyib geri dönəndə, ucqardakı evin böyründə basdırılmış qara şalbanın ucunda bir adam görüb ayaq saxladı, altdan yuxarı boylanıb əlini gözünün üstünə qoydu və diqqəqlə baxdı:
 
 – Vay, ə Tamamın oğlu, orda nə qayırırsan, elə? Qarğa kimi nə qonubsan o dirəyin başına?
 
@@ -203,7 +203,7 @@ Tamam arvad nurdan düşməkdə olan gözlərini geniş açaraq dərisi qırış
 
 – Yox, ay nöyütçü Əli –deyə Xuduş gümrahlıqla güldü. –Sənin bağında yenə ərik var, ancaq daha bizə lazım deyil. Qaldı ki, salaməleyk, ona nə söz ola bilər?
 
-Doğrudan işıqlar yanandan bəri nöyütçü Əli yaddan çıxmışdı. Heç kəs onun yanına gəlmir, «qara nərini» şumun ortasında əylədib nöyut istəmir, papiros pulu vermirdi. Qurban da daha onu danlamırdı.
+Doğrudan işıqlar yanandan bəri nöyütçü Əli yaddan çıxmışdı. Heç kəs onun yanına gəlmir, «qara nərini» şumun ortasında əylədib nöyüt istəmir, papiros pulu vermirdi. Qurban da daha onu danlamırdı.
 
 – Ə, a Qurban, bir papiros ver çəkim, ciyərim yandı.
 

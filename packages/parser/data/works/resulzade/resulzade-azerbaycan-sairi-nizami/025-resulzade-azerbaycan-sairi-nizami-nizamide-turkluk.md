@@ -70,7 +70,7 @@ Be hind-o-be çin key zədi barqah?
 Türkcəsi:
 
 Bilənlərə daim qulaq asardı,
-Işlərini bilib edərdi.
+İşlərini bilib edərdi.
 Yoxsa Rum papağı geymiş bir türk
 Hindistana, Çinə necə hesab olardı?!
 
@@ -156,7 +156,7 @@ Zatı qırıqlar məni sındıra bilməz
 Türkcəmi bu həbəşlikdə alan yox,
 Dovğanı  bir yemək deyə sayan yox!
 
-“Həbəşlik”dən məqsəd təəssübkeşlərin qara cəhaləti, “türk”cəsindən məqsəd də dühasının məhsulu olan düşüncələridir. Istəsəniz, bu şikayəti şairin yaşadığı dövrdə türkcə yazmağın adət olmaması üzündən duyduğu təəssüf  kimi yozun.
+“Həbəşlik”dən məqsəd təəssübkeşlərin qara cəhaləti, “türk”cəsindən məqsəd də dühasının məhsulu olan düşüncələridir. İstəsəniz, bu şikayəti şairin yaşadığı dövrdə türkcə yazmağın adət olmaması üzündən duyduğu təəssüf  kimi yozun.
 
 Hər halda, türk məfhumuna hisslərində, duyumlarında, fikir və düşüncələrində bu qədər yüksək yer verən bir Azərbaycan övladına, gözəl ilə ucaya – “türk”, gözəllik və ucalığa – “türklük”, gözəllik və ucalıq diyarına “Türküstan” deyən bir şairə, yalnız farsca yazdığı üçün türk deməmək mümkündürmü?
 

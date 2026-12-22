@@ -67,7 +67,7 @@ Adamlar yerlərindən qalxdılar. Kişilərdən bir neçəsi cənazəyə yaxınl
 
 Molla Heydər təsbehini çevirə-çevirə dedi:
 
-– Asi-kifir olma, qızım, ölüm qəzanın işidir, nə eləmək olar? Gülüstan indi haqqi dünyanın qonağıdır. Qonağı yoldan saxlamaq olmaz. Ya Allah! Götürün!
+– Asi-kifir olma, qızım, ölüm qəzanın işidir, nə eləmək olar? Gülüstan indi haqqı dünyanın qonağıdır. Qonağı yoldan saxlamaq olmaz. Ya Allah! Götürün!
 
 Adamlar meyiti qaldırıb tabuta qoymaq istərkən, Növrəstə bərkdən qışqırıb Gilənin qolları arasına düşdü. Əhməd adamları yara-yara keçib Növrəstənin qolundan yapışaraq dedi:
 

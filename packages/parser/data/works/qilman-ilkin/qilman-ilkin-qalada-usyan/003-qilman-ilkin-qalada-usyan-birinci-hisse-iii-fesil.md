@@ -244,7 +244,7 @@ Ayişə qarını görərkən həmişə zarafatla ona dediyi sözləri Arşak yen
 
 – Ayişə xala, sənə nə olub? Bəhram haradadır?
 
-Qarının qüssəli nəzərləri Arşaka tərəf çevrildi. Damarları çıxmiş əli qeyri-ixtiyari uzanıb Arşakın qolunun üstünə düşdü; güclə bu sözləri deyə bildi:
+Qarının qüssəli nəzərləri Arşaka tərəf çevrildi. Damarları çıxmış əli qeyri-ixtiyari uzanıb Arşakın qolunun üstünə düşdü; güclə bu sözləri deyə bildi:
 
 – Onu apardılar.
 

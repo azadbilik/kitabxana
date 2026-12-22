@@ -152,7 +152,7 @@ Güc birlikdə, güc qoldadır, sayda yox.
 Qarbaş qaldı burda yerinc, baş oldu,
 Çaxnaşmanı dayandırdı Üstüağ.
 Min-min adam keçirildi qılınçdan,
-Çaxnaşmanı dayandırdi Üstüağ.
+Çaxnaşmanı dayandırdı Üstüağ.
 
 Burda vergi, tövcü yenə yığıldı.
 Öz başına iş körənlər dağıldı,

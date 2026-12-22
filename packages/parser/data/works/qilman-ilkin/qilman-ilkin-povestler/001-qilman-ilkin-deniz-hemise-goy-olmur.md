@@ -578,7 +578,7 @@ Onlar qaranlıqda cığırla büdrəyə-büdrəyə kəndə endilər. Qəni-rə s
 
 – Vallah, Qənirə, deyilməli dərd deyil. Bu qənimə gəlmiş tay-göz yenə başlayıb... Dünən axşamdan xeyli keçmiş gəldi. Uşaqlar
 
-Yatmışdılar. Onu görən kimi bədənim əsməyə başladı. Bildim ki, xeyirliyə gəlməyib. Nə qədər yalvardım ki, çıxıb getsin, qır-saqqız olub, ayağını kandardan çəkmədi. Qorxurdum qonşulardan onu görən olar. Sonra kənd içində adım vayqanlı çıxa. Axırda çarəsiz qalıb, dedim ki, sabah gələrsən, danışarıq. Bunu deyəndə də gümanim sənə idi. Bir azdan gələcək.
+Yatmışdılar. Onu görən kimi bədənim əsməyə başladı. Bildim ki, xeyirliyə gəlməyib. Nə qədər yalvardım ki, çıxıb getsin, qır-saqqız olub, ayağını kandardan çəkmədi. Qorxurdum qonşulardan onu görən olar. Sonra kənd içində adım vayqanlı çıxa. Axırda çarəsiz qalıb, dedim ki, sabah gələrsən, danışarıq. Bunu deyəndə də gümanım sənə idi. Bir azdan gələcək.
 
 Qənirə alaqaranlıqda Ərkinazın burnunu çəkdiyini eşitdi. O, ağlayırdı.
 
@@ -886,7 +886,7 @@ Bir azdan sahildəki güclü ilğımlar arxasında Qənirə tamamilə gözdən i
 
 ### 12
 
-Atası bostanda qarpız tağlarını sulayırdı. Çəpərin dibində qazılmış bir metrlik quyunun qənd kimi şirin suyu vardı. Qənirə yaxınlaşib bir vedrə sərin su çəkdi və dodaqlarına apardı. Bərk susamışdı. Atası zənn ilə ona baxdı:
+Atası bostanda qarpız tağlarını sulayırdı. Çəpərin dibində qazılmış bir metrlik quyunun qənd kimi şirin suyu vardı. Qənirə yaxınlaşıb bir vedrə sərin su çəkdi və dodaqlarına apardı. Bərk susamışdı. Atası zənn ilə ona baxdı:
 
 – Ay qız, nə olub, qanın qaradır?
 

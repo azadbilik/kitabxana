@@ -559,7 +559,7 @@ Yılmaz: - Razıyam. Sənin qardaşının özü pri-mitivdir. Axı, mən oxumuş
 
 **Yılmaz** — Səndən bir daha xahiş edirəm: mənimlə kitab dilində danışma, adam dilində danış...
 
-**Zamanov** — Mən kifayət qədər sadə dilde danışıram.
+**Zamanov** — Mən kifayət qədər sadə dildə danışıram.
 
 **Yılmaz** — Yox ey, dəqiqədəbir mənim gözümə soxma o qondarma qanunları! Bildin?.. Mən bu yaşımacan bu iyrənc dünyada “qanun-qayda” libasında o qədər yalanlarla üzləşmişəm ki, ta bu barədə söhbət eşidəndə allergiyam tutur. Mən indi sən dediyin o şeylərə bir zireh, bir şirma kimi yanaşıram. Yə’ni qanun bu gün çoxlarının əlində bir qamçı, bir qırmancdır. Ona görə sənə deyirəm ki, gəl adam dilində danışaq. Axı, biz dost-doğma qardaşıq. Qardaş!
 

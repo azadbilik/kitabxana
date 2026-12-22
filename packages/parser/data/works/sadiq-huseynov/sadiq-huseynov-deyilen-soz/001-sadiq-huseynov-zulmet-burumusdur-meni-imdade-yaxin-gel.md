@@ -21,7 +21,7 @@ Qoyma məni qərq olmağa dəryadə, yaxın gəl!
 Səndən gələn o qəmləri mən yan-yana düzəm,
 Gəlməz əbədən ölçüyə, tedadə yaxın gəl.
 
-Leylani gətir yadə, uzaqlaşma vəfadən,
+Leylanı gətir yadə, uzaqlaşma vəfadən,
 Qoyma məni Məcnun kimi səhradə, yaxın gəl.
 
 Aşiq alışıb yandı, dözəmməz belə dərdə,

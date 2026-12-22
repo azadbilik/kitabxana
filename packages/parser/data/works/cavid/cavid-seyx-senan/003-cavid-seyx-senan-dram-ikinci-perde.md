@@ -602,7 +602,7 @@ Simon
 
 (bir qadar düşündükdən sonra, Xumara)
 
-Nə olur, a-h! Inadı, gəl, tərk et!..
+Nə olur, a-h! İnadı, gəl, tərk et!..
 
 Xumar
 

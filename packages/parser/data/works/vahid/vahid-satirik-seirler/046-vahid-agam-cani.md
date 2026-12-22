@@ -31,7 +31,7 @@ Yəqin olmaz işə ol söyləsəm, filfövr oldurram,
 Təmamən yer üzün bir anda cin ilə doldurram.
 “Cəhadi-əkbər”ə fitva verib, məxluqi qırdırram.
 Xüsusən çadrasın tərk eyləyən əfradi-nisvani,
-Çevirrəm başlarına tərs dəyirmani, ağam cani.
+Çevirrəm başlarına tərs dəyirmanı, ağam cani.
 
 Əyər bir ayətəl-kürsi düasın istiqamətlə
 Çıxartsam qalibindən hərfi-həlq ilə, qəraətlə.

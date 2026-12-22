@@ -14,4 +14,4 @@ status: DRAFT
 ---
 Yaxın günlərdə ziyarət elədiyim qəbiristanlıqda başdaşılara həkk olunmuş üzlərin hamısı birdən birə mənə tanış gəldi.
 
-İllər uzunu dönə-dönə küçələrdə, parklarda, teatr tamaşalarında, ən yaxın doğmalarımın arasında görüb tanıdığım, sanki halına, xasiyyətlərinə bələd olduğum bu adamlar idi… Əsəbi, arıq kişilər, çənəsi xallı qadınlar, məsum qızlar, peşman üzlü, yorğun qarılar… Qızıma, oğluma, ərimə oxşayan mərhumlar… Bircə öz üzümü tapa bilmədım bu üzlər arasında.
+İllər uzunu dönə-dönə küçələrdə, parklarda, teatr tamaşalarında, ən yaxın doğmalarımın arasında görüb tanıdığım, sanki halına, xasiyyətlərinə bələd olduğum bu adamlar idi… Əsəbi, arıq kişilər, çənəsi xallı qadınlar, məsum qızlar, peşman üzlü, yorğun qarılar… Qızıma, oğluma, ərimə oxşayan mərhumlar… Bircə öz üzümü tapa bilmədim bu üzlər arasında.

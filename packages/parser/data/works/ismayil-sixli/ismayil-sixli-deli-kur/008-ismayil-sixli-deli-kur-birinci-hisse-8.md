@@ -182,7 +182,7 @@ Kişi oğlunun üzünə baxıb, xırıltılı səslə güldü. Çərkəz əvvəl
 
 – Hə, - deyə Çərkəz cavab verdi və qaşqabağı tökülən atasına baxdı. -Nə olarki?
 
-– Heç, - deyə kişi sakitcə dilləndı.
+– Heç, - deyə kişi sakitcə dilləndi.
 
 Bir azdan yağda qızardılmış soğan iyi ətrafa yayıldı. Güləsər iri mis cama çəkdiyi pencəri atasının qabağına qoydu. Özü isə Çərkəzlə yanaşı oturdu. Sarımsaqlı qatığı irəli çəkib bir-iki qaşıq pencərin üstünə tökdü.
 

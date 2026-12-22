@@ -1040,7 +1040,7 @@ Yalçın bunu deyib çıxır irəli,
 Açılmış bir qəbri göstərir əli.
 Nə bilim, bir fıkri, yüz fikrə qatır,
 Fikirləşir bir az...
-«İnsan torpaq altda qol-boyun yatir» -
+«İnsan torpaq altda qol-boyun yatır» -
 
 – Əşşi, nə qol-boyun?..
 

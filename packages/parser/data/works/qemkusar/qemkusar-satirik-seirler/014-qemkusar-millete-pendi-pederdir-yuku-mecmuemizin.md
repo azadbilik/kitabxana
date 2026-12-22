@@ -13,29 +13,29 @@ sourceNote: >-
 status: DRAFT
 ---
 Millətə pəndi-pədərdir yükü məcmuəmizin,
-Əhli-mənayə yetər bir təkı məcmuəmizin.
+Əhli-mənayə yetər bir təki məcmuəmizin.
 
 Qübh edər bizləri gər Şişedə Nəwabi Miriş,
 Bizo olmuşdu qabaqlarda müridi xoşkiş,
 Xah ərbabi-ğina, xah gədavü dərviş,
 Tapşırılsaydı əgəh ehline dünyada hər iş,
-Sıxmayıb düşməni hər kəlmesi məcmuəmizin,
+Sıxmayıb düşməni hər kəlməsi məcmuəmizin,
 Başına dəyməz idi çərməki məcmuəmizin.
 
 Xətteyı-Qafqaz ara hər nə ki var köhnəperəst,
 Cib kəsib başda gezen, müftə yeyən, bənginməst,
-S əf çəkıb cığ kimı durmuş hamı tiğı-bədəst,
-Göstərirler bu yazıq Mollaya' bir zərb ilə şəst,
+S əf çəkib cığ kimı durmuş hamı tiğı-bədəst,
+Göstərirlər bu yazıq Mollaya' bir zərb ilə şəst,
 Büksəler gər içİnə təmbəki mecmuəmizin,
 Haşalillah, doyişə məsleki məcmuəmizin.
 
 Əhli-Qurane ədəb qamçısıdır məşrebimiz,
-Dinləyen zatə birər moizədir mətləbimiz,
+Dinləyən zatə birər moizədir mətləbimiz,
 Xəsü xaşak olanı tapdayacaq merkebimiz,
 Vursalar ombasına min zəki məcmuəmizin,
 Haq bilir düşməyəcək bir tükü məcmuəmizin.
 
-Ədəbə düşmen olub mollavü seyyid, nə ki var,
+Ədəbə düşmən olub mollavü seyyid, nə ki var,
 Aldadıb mİlləti her ləhzə bular tapdadılar,
 İşbu din oğrulan ciblərinə doldurdular,
 İfTətü şərmü həyanı üzümüzdən yudular,

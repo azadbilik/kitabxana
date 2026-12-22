@@ -27,7 +27,7 @@ Bu arzular eylədi səndən cüda məni.
 Ney tək əbəs yerə eləməm ahü naləni,
 Eşqin yolunda tərk edib hər aşina məni.
 
-Rüxsarın atəşi məni yandırdi şəm’ tək,
+Rüxsarın atəşi məni yandırdı şəm’ tək,
 Yandırma ayrılıq oduna, məhliqa, məni.
 
 Saqibdən incimə, bu təmənnanı eyləsə,

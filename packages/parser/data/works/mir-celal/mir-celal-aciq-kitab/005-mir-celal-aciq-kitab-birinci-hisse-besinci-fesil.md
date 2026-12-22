@@ -70,7 +70,7 @@ Gəldiyevin qol-qanadı qırılmışdı. Rübabədən təmiz əl üzmüş, intiq
 
 İndi bütün bu əhvalatdan neçə ay keçmiş, gözləri səqfə ilişəndə onun damarlarında əvvəlki hisslər oynadı. Özü də bilmədi ki, nə ağıl, nə iradə ilə Rübabədən əl çəkmişdir. Odlu təəssüf vücudunu yandırdı. Ürəyindən soyuq, qılınc kimi iti bir səda keçdi:
 
-"Mən artıq evlənmişəm. Ağca xanım məni sevir, mən də Ağca xanımı sevməli olmuşam!" Sinəsinden qopan ah duman kimi havanı örtdü. Ani külək onun arzularını kül kimi göyə sovurdu, üfüqlər tutuldu, göz qapaqları, xatirələrini örtən pərdə kimi endi, qabağındakı qovluqda bənd aldı.
+"Mən artıq evlənmişəm. Ağca xanım məni sevir, mən də Ağca xanımı sevməli olmuşam!" Sinəsindən qopan ah duman kimi havanı örtdü. Ani külək onun arzularını kül kimi göyə sovurdu, üfüqlər tutuldu, göz qapaqları, xatirələrini örtən pərdə kimi endi, qabağındakı qovluqda bənd aldı.
 
 Bu qovluq şəhər rayonundakı mədəni hücum əsgərlərinin və mənətəqələrin siyahısıdır. Rayon komitəsi Gəldiyevi bu işə təhkim etmişdi. O, siyahıları almışdı ki: "Bir-bir özüm yoxlayım!".
 
@@ -202,7 +202,7 @@ Gəldiyev bayaqdan bəri Rübabədən hayıf almağı düşünürdü. Partiya t�
 
 Məsələni yazıb direktora verməyi məsləhət bildi. Bu niyyət də ona əbəs göründü, çünki direktora az-çox bələd idi.
 
-Müəyyen bir fıkrə gələ bilmədi. Deyəsən bir qüvvə qabağını kəsmişdi. Rübabəyə qarşı bütün tədbirləri pozan bir qüvvə onun kirdarını alır, iradəsini qırır, heç bir şey eləməyə imkan vermirdi. Axırda qızı mehriban danışdırmağı və beləliklə, bəlkə qəlbini ələ almağı kəsdirdi.
+Müəyyən bir fıkrə gələ bilmədi. Deyəsən bir qüvvə qabağını kəsmişdi. Rübabəyə qarşı bütün tədbirləri pozan bir qüvvə onun kirdarını alır, iradəsini qırır, heç bir şey eləməyə imkan vermirdi. Axırda qızı mehriban danışdırmağı və beləliklə, bəlkə qəlbini ələ almağı kəsdirdi.
 
 Tələbələr tənəffüsə çıxanda o, 41-ci otağa gəldi. Rübabə portfelini bağlayırdı. Gəldiyev yeriyib düz onun qolundan tutdu: "Gedək", - dedi. Rübabə onun söz deyəcəyini güman edib çıxdı. Gəldiyev öz kabinetinə tərəf üz tutmuşdu. Rübabə dedi:
 

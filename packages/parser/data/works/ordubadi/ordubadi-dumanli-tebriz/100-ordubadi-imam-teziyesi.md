@@ -167,7 +167,7 @@ Sultanüzzakirindən sonra dörd nəfər daha kürsüyə çıxdı, lakin Sultan�
 
 Konsula və Səməd xana görünmək və bir qəlyanla bir stəkan çay içmək üçün başına-gözünə döyüb tərləyən müsəlmanlar, məclisdən çıxıb Təbrizin qaranlıq küçələri ilə uzaq məhəllələrə getməyə başladılar.
 
-Biz də konsul və Hacı Səməd xanla bərabər durub başqa bir havasi təmiz olan otağa keçdik. Onlardan ötrü şam yeməyi hazırlanmışdı. Nina konsulun və Hacı Səməd xanın görüşünə gəldi. O da rolda idi, onun təziyə münasibəti ilə hər bir libası qara idi. O, Təbrizin adətincə əvvəlcə Hacı Səməd xanın əlindən öpdü və konsulun əlini sıxıb oturdu. Sonra da onların hər ikisinə müraciətlə:
+Biz də konsul və Hacı Səməd xanla bərabər durub başqa bir havası təmiz olan otağa keçdik. Onlardan ötrü şam yeməyi hazırlanmışdı. Nina konsulun və Hacı Səməd xanın görüşünə gəldi. O da rolda idi, onun təziyə münasibəti ilə hər bir libası qara idi. O, Təbrizin adətincə əvvəlcə Hacı Səməd xanın əlindən öpdü və konsulun əlini sıxıb oturdu. Sonra da onların hər ikisinə müraciətlə:
 
 – Hərgah İmam Hüseyn təziyəsi olmasaydı, şübhəsiz ki, siz cənablar tənəzzül edib, bizim evimizə gəlməyəcəkdiniz, – dedikdə Hacı Səməd xan da cavabında:
 

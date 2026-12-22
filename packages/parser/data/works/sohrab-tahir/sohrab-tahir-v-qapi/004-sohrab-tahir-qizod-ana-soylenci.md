@@ -160,7 +160,7 @@ Dönük ana soyuq ulduz kimidir.
 Qoy atam da, qardaşım da düşünsün,
 Bizə qarşı çılğınlıqdan daşınsın.
 Qızod çətin Mindiyardan boşansın.
-Dönuk ana soyuq ulduz kimidir.
+Dönük ana soyuq ulduz kimidir.
 
 ***
 
@@ -175,7 +175,7 @@ Arpa, buğda, alma, heyva, narları,
 Yersiz söz var yiyəsindən utanır.
 
 Göydaş, qızıl, inək, gümüş qab-qaçaq,
-Maral, cüyur, ov-oylaqdır hər buçaq.
+Maral, cüyür, ov-oylaqdır hər buçaq.
 Min yerlidən üstün olar bir qonaq,
 Yersiz söz var yiyəsindən utanır.
 

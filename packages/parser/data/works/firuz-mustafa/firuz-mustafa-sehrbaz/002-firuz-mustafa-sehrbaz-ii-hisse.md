@@ -233,7 +233,7 @@ Doğma adamlardır buradakılar.
 
 Məsləhət budur ki, burda qalasan.
 
-**Aysu** — Mən başa düşe bilmirəm: siz kimsiniz? Telepat, cadugər, gər, sehrbaz, falçı, man, gipnozçu, yoxsa şarlatan?
+**Aysu** — Mən başa düşə bilmirəm: siz kimsiniz? Telepat, cadugər, gər, sehrbaz, falçı, man, gipnozçu, yoxsa şarlatan?
 
 **Samit** — Doğrusu, mən özüm də bu adamı düz-əməlli tanımıram.
 

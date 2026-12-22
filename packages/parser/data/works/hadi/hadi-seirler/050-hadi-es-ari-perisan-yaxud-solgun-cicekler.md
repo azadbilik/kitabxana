@@ -60,7 +60,7 @@ Ləzzətli əməllərlə bu tiflan pərişan;
 Əfkari-fiətlə dili-dehqan pərişan.
 
 Bu rəncbərin iştə budur nöqteyi-rə'yi:
-Sən saydığını say, fələki gör ki, nə sayi!
+Sən saydığını say, fələki gör ki, nə sayı!
 Birdən-birə bir əbri-siyəh tutdu həvayi,
 Rə'din səsi sarsıtmadadır ərzü səmayi,
 Şaşqın nəzəri seyr edir afati-qəzayi,

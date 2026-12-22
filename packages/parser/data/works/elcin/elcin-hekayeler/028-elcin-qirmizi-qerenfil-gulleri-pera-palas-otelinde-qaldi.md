@@ -49,9 +49,9 @@ Bu karmon gibi,
 
 Canımı çal!..
 
-Çal, çala bilsen!
+Çal, çala bilsən!
 
-Al, ala bilsen!..
+Al, ala bilsən!..
 
 Bilse-e-e-en eger!..
 
@@ -317,7 +317,7 @@ Mən isə vəzifəsiz bir yazıçı.
 
 Amma bir vəzifə var ki, bu gənc və müstəqil və sevimli dövlətimizdə mən onu çox arzulayıram.
 
-Mən çox arzulayıram ki, məni «SEVGI MƏHKUMU (yaxud «SEVMƏYI BACARAN», ya «SEVMƏLISƏN») vəzifəsinə təyin etsinlər və bu, elə ciddi bir təyinat olsun ki, mənim qaçıb aradan çıxmağa, canımı qurtarmağa heç bir imkanım olmasın.
+Mən çox arzulayıram ki, məni «SEVGİ MƏHKUMU (yaxud «SEVMƏYI BACARAN», ya «SEVMƏLISƏN») vəzifəsinə təyin etsinlər və bu, elə ciddi bir təyinat olsun ki, mənim qaçıb aradan çıxmağa, canımı qurtarmağa heç bir imkanım olmasın.
 
 Amma kimdi məni o vəzifəyə təyin edən?!
 

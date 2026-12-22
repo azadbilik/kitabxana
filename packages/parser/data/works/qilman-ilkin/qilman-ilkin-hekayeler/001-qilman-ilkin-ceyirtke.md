@@ -72,7 +72,7 @@ Oğlu Köçəri gülümsədi:
 
 – Nyutonun qanunu.
 
-– Hə, Nyutonun, deyirəm elə o kişinin də bəxti üz dəymiş. Oturüb ağacın altında özü üçün kef eləyirmiş. Birdən tappıltı ilə alma düşür başına. O da qanun tapır, adı kitablara düşür. Sən öl, bizim başımıza lap qarpız da düşsəydi adımızı heç çəkən olmazdı.
+– Hə, Nyutonun, deyirəm elə o kişinin də bəxti üz dəymiş. Oturub ağacın altında özü üçün kef eləyirmiş. Birdən tappıltı ilə alma düşür başına. O da qanun tapır, adı kitablara düşür. Sən öl, bizim başımıza lap qarpız da düşsəydi adımızı heç çəkən olmazdı.
 
 Kəramət hiss edirdi ki, belə getsə, Babaş onu heç kupeyə də buraxmayacaq. Canını dişinə yığıb, kupeyə keçdi. Üzr istəyərək, yerinə qalxmaq istədi.
 

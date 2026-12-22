@@ -32,7 +32,7 @@ Dağ başını qar alıbdı,
 
 Geyinməyə kürk gətir,
 
-Ipək əldən quymağı
+İpək əldən quymağı
 
 Ağ fətirə bük gətir.
 

@@ -206,7 +206,7 @@ Tütəkdə əvvəlcə çobanbayatı çaldılar, sonra da zarafata başladılar. 
 
 – Yaman. Məni qınayan olmasaydı, bu saat qaçıb oynayanlara qoşulardım.
 
-– Bu da bayaqkı deyil, bizi biabir eləmə.
+– Bu da bayaqkı deyil, bizi biabır eləmə.
 
 – Niyə, oynayanda nə olar ki?
 

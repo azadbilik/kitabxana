@@ -765,7 +765,7 @@ adlı musiqi alətindən yaranmışdır; b) öz adını
 
 adlı qədim Azərbaycan qəbiləsinin adından götürmüşdür; c) «Varsaq» adlı aşığın, el sənətkarının adından əmələ gəlmişdir.
 
-musiqilik daha güclüdur. O, qafiyə sistemi etibari-
+musiqilik daha güclüdür. O, qafiyə sistemi etibari-
 
 Varsağıda
 

@@ -57,7 +57,7 @@ Ey cənnəti-səadətə rizvan olan çocuq!
 Ey zadeyi-ədəb! Həsəd olsun bu halinə!
 Vermiş müəllimin nə təravət nihalinə,
 Məczubdir dilim şu münəvvər xəyalinə,
-Baxdıqca bəxtiyar deyirəm yolü balinə,
+Baxdıqca bəxtiyar deyirəm yolu balinə,
 
 Ey kainati-izzətə sultan olan çocuq,
 Ey cənnəti-səadətə rizvan olan çocuq!

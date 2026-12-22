@@ -18,7 +18,7 @@ Gülər dumanlı fəzalarda bir mələksima.
 
 Uçar... uçar... uzaşar sadə bir gülümsəyərək,
 Aşar üfüqləri, varlıq xiyalı boynunda.
-Itər... gedər... genə ruhum, axan şu yıldız tək,
+İtər... gedər... genə ruhum, axan şu yıldız tək,
 Vərəmli bir gecə təm iztirabı qoynunda.
 Sönər... susar... qara bir yoxluğun soyuq nəfəsi,
 Zavallı fikrimi sarsıb da dondırar... yatırır.

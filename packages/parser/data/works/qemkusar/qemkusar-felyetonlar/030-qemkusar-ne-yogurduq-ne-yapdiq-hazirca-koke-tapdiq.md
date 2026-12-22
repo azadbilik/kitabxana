@@ -18,10 +18,10 @@ qardaşlar da sairləri kimi bu işıqdan istifadə etiirlər. İndiyə kİmi q�
 olunmuş hüquqlarının Özlərinə qaytanlnıasma ö z vekilləri vasitəsİlə
 Petroqraddakı İcraiyye Komitəsindən istəməkdədirlər. Odur ki, Qafqaz
 şeherlərinin haınısmdan və Türküstandan bu günlərdə öz ehtiyaclarına
-dair bir böyük layihe tərtib verıblər ki, məhəlli komitələrin
+dair bir böyük layihə tərtib verıblər ki, məhəlli komitələrin
 təsdiqi ilə möhkəmlənib bu tezliklə tazə hökumətə pişnəhad olunsun.
 
-Əhalinin istədikleri bu qərar iledİr:
+Əhalinin istədikləri bu qərar iledİr:
 
 Gəncədən. Gəncə camaatı xahiş edirlor ki, Cəngə müəllimlarinin
 təhti-nəzarətində bir qumarbaz cəmiyyəti təşkil edilib, bundan sonra
@@ -49,8 +49,8 @@ mərkəzi idarəyə və ya şöbələrə danos versin.
 tərtib veriblər. Bunİann bir dəstəsi şeyxi və o biri dəstəsi üsulidir.
 İstədikləri bütün-bütünə bir-birinə zidd mesəlelərdİr. Şeyxilər istədiklərine
 üsulilər, üsulilərinkinə şeyxilər bəroks edirlər. Dedikləri
-neço maddədən ibarətdir. Bəzi rəvayəte görə, millət çörəkçi dükanlannın
-barəsinde uzun-uzadı mübahisələr var və ağalardan bir parası
+neço maddədən ibarətdir. Bəzi rəvayətə görə, millət çörəkçi dükanlannın
+barəsində uzun-uzadı mübahisələr var və ağalardan bir parası
 o dükanların bağlanmasım lazım bilir, guya dövlətlİlərin xəyalı təzə
 hökumətə şİkayot verməkdir ki, onların bu iki-üç İldə min zəhmət
 və məşəqqətlə qazandıqları pullarım zor ilə əllərindən alıb una,
@@ -64,12 +64,12 @@ yığıncaq yerlerində asudə qol-qıçlannı uzadıb xoruldaya-xoruldaya
 yatmağa və hər yer olursa olsun, dəstələrlə düzülüb namaz qtlmağa
 açıqdan-açığa izin verilsin.
 
-**Dərhənd və Qubadan.** Bu İkİ şəhərin əhalisı böyük şadyanalıq
-ile hürriyyeti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
+**Dərhənd və Qubadan.** Bu İkİ şəhərin əhalisi böyük şadyanalıq
+ile hürriyyəti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
 hazırlaşırlar, bunlann təlebləri qayət menidar və əhəmiyyətlidir.
-Camaat indiyə kımi matom günleri bu İki şəhərin her birisinden on
+Camaat indiyə kımi matom günləri bu İki şəhərin her birisinden on
 doqquz böyük əza dəstəsi çıxanb aşurada, ərbəinde, Fatimə vefatında,
-peyğembər vəfatmda, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzeldib, həmi cahardəh mesumun ve hemi nə qədər ki, mürsel və üluləzm
+peyğembər vəfatmda, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzeldib, həmi cahardəh mesumun ve hemi nə qədər ki, mürsəl və üluləzm
 peyğəmbəriər var, hamısının şəhadət və vefatı günleritıdə baş yarmaqianna
 tazə hökumət terəfindən müsaidə edılsin.
 
@@ -77,7 +77,7 @@ tazə hökumət terəfindən müsaidə edılsin.
 təlebnamələr hazırlayıblarsa da, təfsilatı hələlikdə dürüst melum
 deyil. Ancaq bizə yetişən mövəssəq xəbərləre göre, bir cəridənin
 müdiri öz tərefındən Petroqrada məxsusi vekil göndərmək istəyir
-ki, taza hökumətdən aşağıda yazıları maddəlere icaze alsm:
+ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsm:
 
 Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsİ
 istəyirsə, küçə söyüşləri ilə söyüb biabır etmeye.

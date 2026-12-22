@@ -133,7 +133,7 @@ Kimdisə, narazılıqla pıçıldadı:
 
 – Biz bura şer oxumağa yığılmamışıq.
 
-[^p004a]: Xəyyam Morği didəm nişəste bar bareye Tus Dər piş nihadə kəlleyi-Keykavus. Ba kəlle həmi qoft ki əfsus... əfsus... Ku bange-carəs, və çe şod naleye-kus?
+[^p004a]: Xəyyam Morği didəm nişəste bar bareye Tus Dər piş nihadə kəlleyi-Keykavus. Ba kəllə həmi qoft ki əfsus... əfsus... Ku bange-carəs, və çe şod naleye-kus?
 
 [^p004b]: An qəsr ke dər çərx həmi zəd pəhlu Bər dərgəhi-u şəhan nəhadəndi ru. Didəm ki, bər konqəreəş faxteyi Nişəsto miqoft ku-ku, ku-ku? Yuxarıdakı tərcümələr Mikayıl Müşfiqindi. Mən qəsdən oxucunu nəzərə alıb əvvəlcə türkcəsini verdim, sonra oricinalını.
 

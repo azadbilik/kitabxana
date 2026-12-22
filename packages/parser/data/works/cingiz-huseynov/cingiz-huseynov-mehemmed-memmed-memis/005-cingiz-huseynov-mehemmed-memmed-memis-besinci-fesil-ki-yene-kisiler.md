@@ -171,7 +171,7 @@ Məmiş ora-bura boylandıqca mismar vuran kişi yox oldu. Gələcək evə, çay
 
 Məmiş də ki, mə’lum...
 
-Möhkəmdirlər adada. İstəsələr tərsinə çevirərlər kürəni. Axı, borular yerə sancılıb, lap dibinəcən. Yapiş borudan, çevir.
+Möhkəmdirlər adada. İstəsələr tərsinə çevirərlər kürəni. Axı, borular yerə sancılıb, lap dibinəcən. Yapış borudan, çevir.
 
 Amma nədənsə şəhərdə yığışıb bir görüşmürlər. Yaxşı olardı.
 

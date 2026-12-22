@@ -21,7 +21,7 @@ Eyle ki, gördün diridi, canhdı,
 Boynuna dırmaş, səril iranlıya.
 
 Xoyluya, salmaslıya bel bağlama,
-Ölse mərəndli gününə ağlama,
+Ölsə mərəndli gününə ağlama,
 Yəzdliden Ötrü üreyin dağlama,
 Rəhm eləmə, zir-zibil iranlıya.
 
@@ -62,7 +62,7 @@ Sənət olub səngdil iranlıya.
 
 Gördü ezirlər yazığın baş-gözün,
 Qeyrətə gəldi bu da dürtdü özün,
-Fövri soxub ortaya sərhed sözün,
+Fövri soxub ortaya sərhəd sözün,
 Hökm elədi gir, təpil, iranlıya.
 
 Aləmi-islame vurub min ləkə,

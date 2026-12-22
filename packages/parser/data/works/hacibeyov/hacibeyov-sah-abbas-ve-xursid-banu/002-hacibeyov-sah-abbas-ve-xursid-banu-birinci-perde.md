@@ -372,7 +372,7 @@ M u s i q i. P a d ş a h fikrə gedir.
 
 Ş a h (rast üstə)--Bu söz mənə xoş gəldi. Nə dersən, vəzir, yararmı ki, mən də bir peşə sahibi olam?
 V ə z i r--Padşah cağ olsun! Əgər sən bir sənət və peşə bilsən, sənin şanın daha da uca olar!
-Ş a h--Ey ağıllı qız, gəl yanıma (gəlir, əlini onun çiyninə qoyur. Odunçu və oğlanlari sevindiklərindən ağlayırlar); vəzir, mənimçin hansı peşəni məsləhət görürsən?
+Ş a h--Ey ağıllı qız, gəl yanıma (gəlir, əlini onun çiyninə qoyur. Odunçu və oğlanları sevindiklərindən ağlayırlar); vəzir, mənimçin hansı peşəni məsləhət görürsən?
 V ə z i r--Padşah sağ olsun! Keçəçilik sənəti çox yarar sənətdir.
 Ş a h--Əmr olunsun bir keçəçi ustadı gəlib, məni bu sənətə öyrətsin; (qıza) indi sən mənə gələrsənmi?
 X u r ş i d--Bəli!

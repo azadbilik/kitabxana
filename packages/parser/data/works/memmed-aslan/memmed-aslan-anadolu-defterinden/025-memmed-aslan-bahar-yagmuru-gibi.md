@@ -33,12 +33,12 @@ Seçdiğin mübarək yol, İkbal kanım!
 
 Sen şefkat mələyi, söz əfəndisi!
 Barışa mühtaçtı dünya kəndisi:
-Bu kədər hör görme, bu kədər küsü,
+Bu kədər hör görmə, bu kədər küsü,
 Dünyanın derdine gəl, İkbal kanım!
 
 Fəryadlar gəmirir Yer kürəsini,
 Naçar kaplanların duy narasını!
-"Kimse yok mu?" – diye duyur səsini:
+"Kimsə yok mu?" – diye duyur səsini:
 Hakkın kapısını çal, İkbal kanım!
 
 Çaldır davullar: kiyamet eylər!

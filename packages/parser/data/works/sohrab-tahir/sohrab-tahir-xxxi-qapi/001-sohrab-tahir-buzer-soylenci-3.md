@@ -23,7 +23,7 @@ Daryaş gedən yolu, olan-qalanı,
 Oğlan qıza, qız oğlana oxşayar.
 
 Yaxınlaşım Sona ilə Turpara,
-Ikisinə vurum lapdan bir yara,
+İkisinə vurum lapdan bir yara,
 Bu yaradan birini də Besyara,
 Oğlan qıza, qız oğlana oxşayar.
 

@@ -38,6 +38,6 @@ Söyləsən: cəhd eyləyin, əldən gedir namus, ar.
 Qeyrəti, namusu lap atsaq qiyamətmi qopar?
 
 Kim Tükəzbanla otursa, evdə bir gün görməyir,
-Işvə bilməz, qəmzə bilməz, eyşü işrət bilməyir.
+İşvə bilməz, qəmzə bilməz, eyşü işrət bilməyir.
 Maryanın nazilə gülmür, həm bizi güldürməyir,
 Biz də kamə, ay Baba, çatsaq, qiyamətmi qopar?

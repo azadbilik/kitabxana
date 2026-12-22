@@ -33,7 +33,7 @@ status: DRAFT
 
 **Padşah**. Ədalətim mənə əmr edir ki, sənin taqsırından keçim. Gərək bu arvadı nikah edib, bununla bahəm məmləkətdən çıxasan!
 
-**Rizvan**. Qibleyi-aləm. Izin verin o biri qapılardan birinə daxil olum. Mənim ürəyimdə bir məhəbbət vardır. Onunla da ölmək istəyirəm. Mən bu arvada sahib ola bilmərəm.
+**Rizvan**. Qibleyi-aləm. İzin verin o biri qapılardan birinə daxil olum. Mənim ürəyimdə bir məhəbbət vardır. Onunla da ölmək istəyirəm. Mən bu arvada sahib ola bilmərəm.
 
 *İstəyir o biri qapını açıb daxil olsun, bu halda üçüncü qapıdan çıxmış olan*
 *padşahın qızı üzünün niqabını atır.*

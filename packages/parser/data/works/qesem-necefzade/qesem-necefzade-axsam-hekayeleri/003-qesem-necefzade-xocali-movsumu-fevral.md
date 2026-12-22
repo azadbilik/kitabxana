@@ -54,7 +54,7 @@ Ya bilməsə?
 Bəlkə kəlbəcərin mövsümü başlayır
 Onun da ayrıdı lentləri
 Ölümləri ayrıdı
-Ayrıdı dərdlərı
+Ayrıdı dərdləri
 Sonra zəngilanın ildönümü
 Sonra qubadlının ağdamın...
 

@@ -338,7 +338,7 @@ Dadaşov gileyli səslə cavab verdi:
 
 Fətulla yaylığını cibindən çıxara-çıxara;
 
-– Cavandı, – dedi, səhvini düzəlder.
+– Cavandı, – dedi, səhvini düzəldər.
 
 Oğlan ovsunlanmış kimi nəzərlərini Dadaşovdan çəkmirdi. Göyümtül gözlərində daha çaşqınlıq ifadəsi yox idi: nigaran baxırdı və bu nigaran baxışlardan hiss olunurdu ki, oğlanın ürəyində yumşalmağa, mülayimləşməyə meyl, həvəs var. Bunu, deyəsən, Dadaşov da duymuşdu, ona görə də uşaqların qəbahətindən keçməyi bacaran yaşlı adam ədasıyla:
 

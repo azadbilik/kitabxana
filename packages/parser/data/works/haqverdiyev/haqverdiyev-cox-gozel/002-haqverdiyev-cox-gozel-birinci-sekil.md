@@ -63,7 +63,7 @@ Mü əllim (şagirdlərə). Nizam!
 
 **Mirzə Heydər**. Necəsiniz? Çoxdan görüşmürük. Heç şəhərə gəlmirsiniz.
 
-**Müəllim**. Məgər tərpənməyə macal var? Gündüz uşaqlarla məşğulam, axşamlar da böyüklərə dərs verirəm. Istirahət günlərində də evdə oturub balalarımı başıma yığıb onlarla vaxt keçirirəm. Yainki camaat yığıncağında oturub keçmişdən, gələcəkdən, daxili və xarici vəziyyətdən söhbət edirik. Daha şəhərə gəlməyə macal qalmır.
+**Müəllim**. Məgər tərpənməyə macal var? Gündüz uşaqlarla məşğulam, axşamlar da böyüklərə dərs verirəm. İstirahət günlərində də evdə oturub balalarımı başıma yığıb onlarla vaxt keçirirəm. Yainki camaat yığıncağında oturub keçmişdən, gələcəkdən, daxili və xarici vəziyyətdən söhbət edirik. Daha şəhərə gəlməyə macal qalmır.
 
 **Mirzə Heydər**. Uşaqlar üçün yer hazırdır?
 

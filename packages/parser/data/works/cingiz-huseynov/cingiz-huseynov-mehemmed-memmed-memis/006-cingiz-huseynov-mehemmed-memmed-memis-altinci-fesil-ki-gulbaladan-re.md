@@ -189,7 +189,7 @@ Bunu niyə mən eşitməmişdim?.. Döyülməyini deyirəm.
 
 – Hə, bu gün, maşallah, yaxşı üyüdürsən sözləri!
 
-– Amma dəyirmanım elə beləcə, dənsiz işləyir. Nə dən var, nə də, təbii ki, un. Çarx da havayı yerə fırlanır, su da elə beləcə axır… Ağlamağa yaş da qalmayib,—o günü atamın evində son kiləsinəçən axıtdım, qupquru yanan səhra kimiyəm.—Susdu, pəncərəyə yaxınlaşıb küçəyə boylandı qurşağacan bədənini çıxararaq bayıra. Beləcə bir müddət dayandı, sonra dikəlib Təmiz havadan fikirlər də təmizlənir, təzələnir. Amma mənim üçün yox. Ha fikirləri qovmaq istəyirəm, olmur ki, olmur.
+– Amma dəyirmanım elə beləcə, dənsiz işləyir. Nə dən var, nə də, təbii ki, un. Çarx da havayı yerə fırlanır, su da elə beləcə axır… Ağlamağa yaş da qalmayıb,—o günü atamın evində son kiləsinəçən axıtdım, qupquru yanan səhra kimiyəm.—Susdu, pəncərəyə yaxınlaşıb küçəyə boylandı qurşağacan bədənini çıxararaq bayıra. Beləcə bir müddət dayandı, sonra dikəlib Təmiz havadan fikirlər də təmizlənir, təzələnir. Amma mənim üçün yox. Ha fikirləri qovmaq istəyirəm, olmur ki, olmur.
 
 – Onda otur, birdəfəlik danış və boşa!. Bəs atan neçə, nə zaman çıxdı meydana.
 

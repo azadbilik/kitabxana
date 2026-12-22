@@ -19,7 +19,7 @@ Nəfsi-mənhusi üçün müttəsil hər cildə girən
 Aşiqi-zövqü-səfa sizdə də var, bizdə də var.
 Sanma biganə məni xoş görünən halınıza,
 Toqi-zənciri-bəla sizdə də var, bizdə də var.
-Bigünah kəsləri mührumi-səadət eləyen
+Bigünah kəsləri mührumi-səadət eləyən
 Qəlbsiz əhli-cəfa sizdə də var, bizdə de var.
 Mərifət qanmayan erbabi-rəyasət min-min
 Qan udan əhli-ziya sizdə də var, bizdə də var.
@@ -31,5 +31,5 @@ Gərçi bizlər elədik qibleyi-aləm tərkin
 Təzədən xan, bəy, ağa sizdə də var, bizdə də var.
 Müstəbidlik bəşərin mayeyi-zatində imiş,
 Qan içən Şümri-dəğa sizdə də var, bizdə de var.
-Derler ərzi-bəşər axır olacaqdır cənnət
+Derlər ərzi-bəşər axır olacaqdır cənnət
 Boylə bir zənni-xəta sizdə də var, bizdə de var.

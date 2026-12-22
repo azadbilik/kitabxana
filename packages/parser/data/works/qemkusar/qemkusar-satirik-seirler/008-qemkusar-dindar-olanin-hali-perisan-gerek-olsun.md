@@ -57,7 +57,7 @@ Həp bari-kəşu quli-biyaban gərek olsun.
 
 Sordari-Maku oğluna lazımdı toy etsin,
 Yüz min tüməni bir toyunun xərcins getsin,
-Bu işrətinin söhbeti dünyaiara yetsin,
+Bu işrətinin söhbəti dünyaiara yetsin,
 Dağ-daş başa baş cümlə çıraqban gərek olsun.
 
 Konyak içilə su yerİnə bəzmi-sefadə,
@@ -68,14 +68,14 @@ Axsm yero, bİr dalğalı ümman gərək olsun.
 Qafqazlı müsəlmanlarımız diqqətə calib,
 Fors etməyə, şrq gəzməyo olmuş haını talib,
 Vilhelmi-sibii, pensine, bir şeyi-əcaib,
-Avropalı görse onu heyran gərək olsun.
+Avropalı görsə onu heyran gərək olsun.
 
 Hər kəs ki, gedir rus dilini qılmağa təhsil,
 Az-maz qonuşur türki lisanın bir-iki il,
 Bəs kı qarışır bir-birinə sonra bütün dil,
 Kim zonn edəcəkdir bu müselman gerək olsun.
 
-Lazımdır ki, bildirsin özün alemə şiə,
+Lazımdır ki, bildirsin özün aləmə şiə,
 Olsun mütəhəmmil hamı dərdü qəmö şiə,
 Hor il başabaş batsm, əvət, matomo şiə,
 Oİduqca həyatı, gözü giryan gorək olsun.

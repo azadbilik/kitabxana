@@ -123,7 +123,7 @@ Nadir şah, Rza xan, Cəfər xan, Rzaqulu xan, Mirzə Mehdi xan. Nadirin bir qol
 N a d i r  ş a h. O bədbəxt atanı heç kəs görmədi?
 C ə f ə r  x a n. Qibleyi-aləm! Vəliəhd meşəyə buyurmuşdu, ancaq bir əsər tapmayıbdır.
 N a d i r  ş a h. Çağırın!
-R z a  x a n. Qibleyi-aləm! Burdadır! (Rzaqulu xan əllərini döşunə qoyub Nadirin qabağında durur.)
+R z a  x a n. Qibleyi-aləm! Burdadır! (Rzaqulu xan əllərini döşünə qoyub Nadirin qabağında durur.)
 N a d i r  ş a h (diqqətlə baxır). Oğul! Bir əsər tapmadın? Bir insan görmədin?
 R z a q u l u  x a n. Xeyr, şah baba!
 N a d i r  ş a h. Çox təəccüb! Bu saat gərəkdir o bədbəxti tapasınız. (hirsli xanlara baxır.) Durmayın! (Rza xan, Cəfdr xan və Rzaqulu xan çıxırlar. Mirzə Mehdi xan mat durur.)

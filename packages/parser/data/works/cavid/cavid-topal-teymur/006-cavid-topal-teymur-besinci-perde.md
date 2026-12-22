@@ -156,7 +156,7 @@ S o b u t a y. Onların sol cinahı az bir zaman bizə qarşı dura bildi. Sonra
 T e y m u r. Yıldırım kəndisi nə halda?
 S o b u t a y. Onu hiç sormayınız! Yıldırım gerçəkdən böyük qəhrəman. Hər kəsdən ziyadə çarpışıb vuruşdu. Ətrafındakı sipahilər və yeniçərilər də son dərəcə yigit... Bununla bərabər həpsi əsir. Həpsi təslimə məcbur oldu.
 T e y m u r. (Divan bəyiyə). Əmr et, qaçanları qovmasınlar. Saqın, Yıldırıma bir şey olmasın. Həm də ehtiramda qüsur edilməsin.
-D i v a n b ə y i. Itaət, xaqanım. (Sobutayla bərabər gedər).
+D i v a n b ə y i. İtaət, xaqanım. (Sobutayla bərabər gedər).
 Ş a i r. (ətrafa). Qəhrəmanlardakı fəzilət dəhşətləri qadar böyükdür.
 T e y m u r. (volta vurur, qızğın və sinirli). Kəlbi-əqur!.. Kəlbiəqur! Nə böyük cəsarət! Ah, məğrur!.. Idraksız! Teymurun təhəmmül və nəzakəti sənin kibi çoqlarını aldatmış. Lakin atəşli bir toqat həpsini sərxoşluqdan ayıltmış. (Çılğın). Yıldırım, ah, Yıldırım! Kəndini dev aynasında görüb də şımardın. Fəqət düşünmədin ki, sirkə nə qadar tünd olursa, qabı daha çabuq çatlar.
 Ş a i r. Əcəba böyük xaqanın bir-iki sözlə əsəbiləşməsi tuhaf deyilmi?

@@ -18,4 +18,4 @@ Belə xəyal elə verdin mənə bu dünyani.
 Bu dərdü qüssə ilə qoyma inntizar məni,
 Yanında dustlərin etmə intizar məni.
 Yetişsə namən əgər rəf olar gözüm yaşi,
-Ucalacaq fələgə iftixar ilə başim.
+Ucalacaq fələgə iftixar ilə başım.

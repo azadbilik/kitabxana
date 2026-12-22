@@ -103,7 +103,7 @@ Bir yaşıl süfrə var, duy o neməti.
 Tutub bu dünyanı qalmayacaqsan…
 Duy ömür adlanan bir şeriyyatı!
 
-Muğandan keçırəm, göydən od yağır…
+Muğandan keçirəm, göydən od yağır…
 Bir buxar istisi gətirir külək.
 Mən addım atdıqca hey ağır-ağır,
 Tərləyıb islanır əynimdə koynək.
@@ -136,7 +136,7 @@ Bir vətən eşqilə ərlər, ərənlər
 Muğan çöllərində çadırlar qurdu.
 Torpaqlı damlarda ömür sürənlər
 Xosrov ordusunun döşündən vurdu.
-O cəllad at çapdi bir vaxt Muğanda,
+O cəllad at çapdı bir vaxt Muğanda,
 Talamaq istədi ana yurdumu.
 O həris gözlyri oynadı qanda,
 Qan boğa bilmədi zəfər ordumu…
@@ -234,7 +234,7 @@ Verir cavabını fikirləşmədən:
 — Muğan, Muğan olsa, biri üç elər.
 Muğan tufan olsa, üçü heç elər…
 Oxucum! Belədir aqil babalar,
-Bir dastan yaradir ikicə sözlə;
+Bir dastan yaradır ikicə sözlə;
 Bu kamal dünyası gülər bir üzlə
 Nəsildən-nəsilə keçir yadigar…
 Bizsə vaxt itirib qafiyələrə,
@@ -461,7 +461,7 @@ Baxıram hüzn ilə "Qız bulağı"na
 Bir yanım Kür çayı, bir yanım çəmən,
 Sahillər döyünüb titrəyir zağ-zağ.
 İndi söhbət açım on beş il qabaq
-Kür üstdə baş veren bir faciədən:
+Kür üstdə baş verən bir faciədən:
 
 Fəlakət, fəlakət! Yenə Kür daşır;
 Suya qərq olacaq yenə zəmilər.
@@ -700,7 +700,7 @@ Qızcığaz bunları dediyi zaman,
 Ağ günlər boylanır baxışlarından.
 Bilirəm, görməmiş bu məsum pəri
 Anamın çəkdiyi qara günləri.
-Beşikdə tapmamiş onu ehtiyac,
+Beşikdə tapmamış onu ehtiyac,
 Od tutub yanmamış bu çöl, bu yamac.
 — Mən qıza baxdıqca, duyuram bunu!
 Duyuram toxluğun nə olduğunu…
@@ -724,7 +724,7 @@ Bu dəm qəh-qəh çəkib qız birdən gülür,
 Elə bil, ayağı yerdən üzülür.
 Az qalir uğuna səadətindən.
 Duyuram qəlbindən keçənləri mən…
-— Ay əmi, o maşin tez gəlsə əgər,
+— Ay əmi, o maşın tez gəlsə əgər,
 Nə qədər sevinər bizim bu çöllər!
 İş görər, tər tökər bir yandan o da.
 Vaxtımız çox qalar elmə, savada.
@@ -736,7 +736,7 @@ Kəndimiz böyüyüb bir şəhər olar!
 Hər gözəl axşamı bir səhər olar!
 Birdən, o üzümə baxdı diqqətlə,
 Qaşları çatıldı qızın heyrətlə:
-— Tanıdim… Kitabda görmüşəm sizi,
+— Tanıdım… Kitabda görmüşəm sizi,
 Divardan asmışam bir şəklinizi.
 Nə olar, bizə də bir şeir yazsan,
 Bizim bu pambığa bir söz qoşmazsan?
@@ -751,7 +751,7 @@ Tarlada üç dəstə qız yarışırdı.
 Tərpənib əsdikcə səhərin mehi,
 Axır damla-damla şaxların şehi.
 "Qış gəlir, qar gəlir, tez olun görək,
-Çöldə bir qoza da qalmasin gərək!" –
+Çöldə bir qoza da qalmasın gərək!" –
 Dedikcə qızların uçur əlləri,
 Elə bil, sevinir pambıq çölləri;
 Sinələr tövşüyür, yanaqlar yanır,
@@ -1641,7 +1641,7 @@ El axıb düzlərə, çöllərə gəldi.
 Şöhrəti aylara, illərə gəldi.
 Bəs bu iş zamanı, bu səhər çağı
 Bizim Sarvanımız, deyin, hardadır?
-Yaninda keçici qızıl bayrağı,
+Yanında keçici qızıl bayrağı,
 Yenə öz yerində, boz dağlardadır.
 Bir təpə üstündə sancmışdır onu;
 Meh əsir, astaca yellənir bayraq,
@@ -1914,7 +1914,7 @@ Kor kimi dolaşıb hey diyar-diyar,
 Zülmətlər içində göz döydükcə sən,
 Gecənin qoynuna nur saçmadımmı?
 O vaxt anan kimi tutub əlindən,
-Bağli tilsimləri mən açmadımmı?
+Bağlı tilsimləri mən açmadımmı?
 Yadmdan çıxdımı o uğurlu gün?
 Qolrından yapışdı dövlətim, vanm…
 O vaxt küçələrim, meydançalarım

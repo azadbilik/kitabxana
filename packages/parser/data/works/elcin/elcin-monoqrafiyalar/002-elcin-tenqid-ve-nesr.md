@@ -861,7 +861,7 @@ Surətləri süni şəkildə «mənfi» və «müsbət» deyə iki yerə bölüb
 
 50-ci illərin əvvəllərində Azərbaycan ədəbi tənqidində tez-tez elə məqalələrə rast gəlmək mümkün idi ki, bu məqalələrdə, əgər konkret bədii əsərlərdən bəhs edilirsə, adicə olaraq həmin əsərdəki «müsbət surətlər»in gördükləri işlər təriflənir, «mənfi surətlər» söyülür, bədiilikdən, sənətkarlıqdan isə qətiyyən söhbət açılmırdı; bu məqalələr bir növ bəhs olunan surətlər barədə sosioloji oçerk, həm də çox zəif oçerk təsiri bağışlayırdı.
 
-Yenə xarakter bir misal: tənqidçi Q.Xəlilov M.Əlizadənin yuxarıda adını çəkdiyimiz «Su aydınlıqdır» adlı həqiqətən zəif povestini elmi-nəzəri əsaslarla təhlil edib, əsərin sönük çıxmasının obyektiv bədii səbəblərini göstərmək əvəzinə, böyük bir səxavətlə povestin məzmununu danışır, siyasi ədəbiyyatdan cürbəcür sitatlar gətirərək «mənfi surət» Tağını «ifşa edir», axırda da bəzi tənqidi mülahizələr irəli sürürdü, məsələn: «Tağı üstünə su tökülmüş ocaq kimi öz-özünə sönür (?), halbuki, müəllif onu axıra qədər amansız surətdə biabir etməli idi (!)»
+Yenə xarakter bir misal: tənqidçi Q.Xəlilov M.Əlizadənin yuxarıda adını çəkdiyimiz «Su aydınlıqdır» adlı həqiqətən zəif povestini elmi-nəzəri əsaslarla təhlil edib, əsərin sönük çıxmasının obyektiv bədii səbəblərini göstərmək əvəzinə, böyük bir səxavətlə povestin məzmununu danışır, siyasi ədəbiyyatdan cürbəcür sitatlar gətirərək «mənfi surət» Tağını «ifşa edir», axırda da bəzi tənqidi mülahizələr irəli sürürdü, məsələn: «Tağı üstünə su tökülmüş ocaq kimi öz-özünə sönür (?), halbuki, müəllif onu axıra qədər amansız surətdə biabır etməli idi (!)»
 
 Bədii surətlərin süni şəkildə iki qismə ayrılması – həm ədəbi tənqiddə və həm də bədii ədəbiyyatda – onların real təsvir olunmaması Azərbaycan bədii nəsrində şablon situasiyaların, heç bir bədii və psixoloji əsası olmayan oxşar hadisə və «dəyişmələrin» meydana çıxmasına səbəb olmuşdu.
 
@@ -1109,7 +1109,7 @@ b) öz ailəsi barədə düşünməməlidir;
 
 v) öz arzuları ilə «məşğul olmamalıdır».
 
-Müsbət qəhrəman barədə bu cür doqmatik tələblərin sayəsindədir ki, müharibədən sonrakı dövr Azərbaycan bədii nəsrində bu tipli müqəvva «müsbət qəhrəmanlar» artırdı və bir tərəfdən, yuxarıda göstərdiyimiz kimi, Azərbaycan ədəbi tənqidinin az bir hissəsinin tənqid hədəfı olurdusa da, digər tərəfdən ədəbi tənqidin özünün bəhrəsi kimi meydana çıxırdı.
+Müsbət qəhrəman barədə bu cür doqmatik tələblərin sayəsindədir ki, müharibədən sonrakı dövr Azərbaycan bədii nəsrində bu tipli müqəvva «müsbət qəhrəmanlar» artırdı və bir tərəfdən, yuxarıda göstərdiyimiz kimi, Azərbaycan ədəbi tənqidinin az bir hissəsinin tənqid hədəfi olurdusa da, digər tərəfdən ədəbi tənqidin özünün bəhrəsi kimi meydana çıxırdı.
 
 Tənqidçi M.Əziz sanki özü də bunu hiss edərək elə həmin məqaləsində oxucuları inandırmağa çalışırdı ki, «öz şəxsi həyatlarını ümumun mənafeyinə tabe etmək bu qəhərəmanları quru, rəsmi və qeyri-təbii vəziyyətə salmır». Misal olaraq Şamonun, Büləndin, Mərdanın, Veysin çoxcəhətli, canlı surətlər kimi adları çəkilirdi.
 
@@ -1249,7 +1249,7 @@ Müsbət qəhrəmanın məhz «ümumi sözlərlə, quru təriflərlə» təbiri-
 
 M.Cəfər «Müasir kəndin təsviri» adlı digər məqaləsində də çox haqlı olaraq yazırdı ki, «B.Bayramın insanları müşahidəsində, xarakteri təsvirində mühüm kəsir cəhət... müsbət planda verməyə çalışdığı surətlərdə mənfi cəhətlərin – mənfi əhvali-ruhiyyənin, vərdiş, anlayış və mülahizələrin olmamasıdır» .
 
-Bu «mühüm kəsir cəhət» bir çox Azərbaycan yazıçılarına aid idi və biz bunu qeyd etməklə yeni bir Amerika kəşf etmək fikrində deyilik; məsələ burasındadir ki, Azərbaycan ədəbi tənqidinin şablon «tam müsbət qəhrəmana» obyektiv və düzgün münasibəti gücləndikcə Azərbaycan bədii nəsrində də bu başabəla «qəhrəmandan» yaxa qurtarmaq cəhdləri get-gedə özünü göstərirdi və bir sıra hallarda ədəbi tənqid də bu cəhdləri əlamətdar hadisə kimi qiymətləndirirdi.
+Bu «mühüm kəsir cəhət» bir çox Azərbaycan yazıçılarına aid idi və biz bunu qeyd etməklə yeni bir Amerika kəşf etmək fikrində deyilik; məsələ burasındadır ki, Azərbaycan ədəbi tənqidinin şablon «tam müsbət qəhrəmana» obyektiv və düzgün münasibəti gücləndikcə Azərbaycan bədii nəsrində də bu başabəla «qəhrəmandan» yaxa qurtarmaq cəhdləri get-gedə özünü göstərirdi və bir sıra hallarda ədəbi tənqid də bu cəhdləri əlamətdar hadisə kimi qiymətləndirirdi.
 
 Tənqidçi B.Nəbiyev də «Dağlar arxasında üç dost» (İ.Əfəndiyev) romanından bəhs edərək yazırdı ki, yazıçı romanın əsas qəhrəmanlarından biri olan Şahları «bütün qüsurlarından xali, necə deyərlər, «ideal adam» kimi deyil, cavanlığı ilə əlqədar olan, təcrübəsizliyindən doğan bəzi qüsurları ilə birlikdə təsvir edir. Lakin bütün bunlar Şahların xarakterinin bütövlüyünə xələl gətirmir, əksinə, onun daha canlı və real bədii obraz təsiri bağışlamasını təmin edir».
 

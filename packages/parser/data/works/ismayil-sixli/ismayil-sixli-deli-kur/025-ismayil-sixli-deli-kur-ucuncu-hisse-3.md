@@ -128,7 +128,7 @@ Molla Sadığın elə bil üstündən dağ götürüldü. Kişi dərindən nəf�
 
 Onlar yenidən döşəkcənin üstündə yanaşı əyləşdilər. Molla Sadıq bu dəfə yerini rahatlayıb bardaş qurdu. Arxayın-arxayın təsbehini çevirdi. "Ay uşaq" - deyə kimi isə səslədi. Qızı Pakizə içəri girdi.
 
-– A bala, bizə iki stəkan çay gətir. Anana da de, xörək tədarüku görsün, acmışıq. Atı da tövləyə çəksinlər.
+– A bala, bizə iki stəkan çay gətir. Anana da de, xörək tədarükü görsün, acmışıq. Atı da tövləyə çəksinlər.
 
 Pakizə çay gətirdi. Qapını arxasınca möhkəmcə örtdü. Yalnız bundan sonra Molla Sadıq qonağı dindirdi:
 

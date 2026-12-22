@@ -159,7 +159,7 @@ Düzdür, indi uşaqlar Naçalnikin adını lağa qoyanda və o gəlib evdə ağ
 
 Milisioner Səfər indi də uşağa belə ad qoymaqlarına peşman deyildi. Əvvəla, ona görə ki, ad adamı bəzəmirdi, adam adı bəzəyirdi. İkincisi, pis bir söz deyildi bu, Naçalnik gərək yaxşı oxuyaydı, yaxşı çalışaydı, adını doğruldaydı. Onun qanını qaraldan və axşam vaxtı bu furqona gətirən də elə burası idi.
 
-Milisioner Səfər yenə papağını qaldırıb yaş dəsmalla ağappaq başını sildi, bundan sonra uzün qara barmaqları ilə köhnə portsiqarından bir «Pamir» çıxarıb yandırdı, dərin bir qullab vurub dedi:
+Milisioner Səfər yenə papağını qaldırıb yaş dəsmalla ağappaq başını sildi, bundan sonra uzun qara barmaqları ilə köhnə portsiqarından bir «Pamir» çıxarıb yandırdı, dərin bir qullab vurub dedi:
 
 – İşığa gəlir e, qağa, bu köpək uşağı ağcaqanadlar, işığa gəlir. Bu saat mən gedirəm, sən də işığı söndür.
 
@@ -1127,7 +1127,7 @@ Eşqsiz, ey dünya, nədir dəyərin?
 
 Həmin gün məhəllədə paltarlar naftalindən çıxarıldı, kostyumlar ütüləndi, köynəklər yuyuldu. Hamı Kitabullanın Tamillanı istəməyindən, Tamillanın da Kitabullanı istəməyindən danışırdı. İndi daha hamı bilirdi ki, bir belə müddət ərzində Kitabullanı atəşində yandıran qız, yəni Tamilla institutda oxuyur və atası-anası onu bir tarix müəlliminə vermək istəyirmiş, amma Tamilla, ancaq Kitabullanı istəyirmiş və axırda da dünən gecə çamadanını götürüb evdən çıxıb. Bu xəbərlərin çoxunu Yadullanın arvadı Fatmadan öyrənirdilər. Fatma bir gecənin içində özü tikdiyi yaşıl ipək paltarını geyib dəqiqədəbir evə gəlirdi, qazan götürürdü, nimçə-boşqab, stəkan-nəlbəki götürürdü və elə hey danışırdı:
 
-– Çox ağıllı qızdır! Ömrümdə belə qəşəng qız görməmişəm, qız deyil, ay parçasıdı! Kitabullaya layiq qızdı! Bir-birlərindən ötrü dəli-divanədirlər! Amma atası əzazilin biridi! Səhər Səmədulla qədeş getmişdi onlara barışıq eləsin, toya çağırsın, desin ki, nə qədər adamuvuz var, gözümuz üstə yerləri var, amma heç evə buraxmayıblar onu! Səmədulla qədeşi e!.. Səmədulla qədeşi evə buraxmayıblar!..
+– Çox ağıllı qızdır! Ömrümdə belə qəşəng qız görməmişəm, qız deyil, ay parçasıdı! Kitabullaya layiq qızdı! Bir-birlərindən ötrü dəli-divanədirlər! Amma atası əzazilin biridi! Səhər Səmədulla qədeş getmişdi onlara barışıq eləsin, toya çağırsın, desin ki, nə qədər adamuvuz var, gözümüz üstə yerləri var, amma heç evə buraxmayıblar onu! Səmədulla qədeşi e!.. Səmədulla qədeşi evə buraxmayıblar!..
 
 Məmmədağagil heyrətdən donub qalırdı ki, bir adamın sinəsində bir belə medal ola, onu necə evə buraxmamaq olar?
 

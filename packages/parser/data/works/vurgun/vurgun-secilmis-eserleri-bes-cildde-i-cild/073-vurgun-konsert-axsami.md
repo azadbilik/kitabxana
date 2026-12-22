@@ -57,7 +57,7 @@ O zaman ki, məni Günəş salamlardı yar kimi,
 Çırpınardım ürəyimdə bir xəstəlik var kimi...
 O zaman ki, qarlı dağlar örtünərdi dumana,
 Dənizlərin dalğasından səs düşərdi ormana,
-Uca, qorxunc qayalardan ilham alib yazardım;
+Uca, qorxunc qayalardan ilham alıb yazardım;
 Qaranlıqlar çökən zaman düz yolumu azardım;
 Gecələrdim təbiətin qucağında çox zaman,
 Mən nə idim, bir çöl quşu...

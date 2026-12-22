@@ -26,7 +26,7 @@ Toyundakı cah-calaldan vayında bir əlamət görmürdü. Hanı onlar? Təbarə
 
 Həmişə İzzətin səs-küyündən şikayətlənən bu ev indi çıraqsız zülmət bir dama bənzəyirdi. Qaranlıq, tənhalıq, ayrılıq həsrəti, peşmançılıq, qulaq tutan sükut qadını məngənə kimi sıxırdı. İzzətin sağlığında arzuladığı asudəliklər, uşaq sandan sərbəstlik bir tikan olub onun gözünə girirdi. O, balası ilə bərabər bütün sevinci və ümidlərini də basdırmışdı, həyatdan əli üzülmüş kimi, özünü uçurumlardan yuvarlanmış, hələ yerə dəyməmiş bir vəziyyətdə, fəlakət göylərində duyurdu. Uşağı düşündükcə analıq hissləri qəlbinin dərinliklərindən qaynayıb çıxırdı. Əsrlərcə dağlar, daşlar təzyiqinə uğramış, sıxılmış, boğulmuş bir məhəbbət, güclü və odlu bir axın kimi təkan verib yerləri parçalayırdı. Bütün ağırlıqlan aşıraraq üzə çıxırdı. Dəhşətli gurultu qoparır, aləmi lalə rənginə boyayır, yer üzünü tuturdu. Sanki, bundan bu saat müdhiş bir zəlzələnin gurultusu qopacaq, dünyanın bütün əzab-əziyyətlərinə son qoyacaq, hər şeyi bitirəcəkdi. Ağca xanım libasını parçalayır, ağ sinəsini bu od işığına verir. Qırmızı maye hələ qaynayır, hələ qabarır, köpürür, dünyanı ağzına almaq istəyirdi. Sanki bu axının heç kəslə işi yox idi. Yalnız bu tərəfə yönəlib gəlirdi. Ağca xanımın təmiz analıq həyatını tapdayan, müqəddəs hisslərini boğan köhnə ziyafət libaslarını, gərdək pərdələrini, pəncərə tüllərini yandırınaq, işrət guşələrini, görüş məclislərini, gəzinti yerlərini dağıtmaq istəyirdi.
 
-– Qoyun! Yol verın! Həyat bağçasına su gəlir, qoyun sel də olsa səhraları bassın. Qoyun kol-kosu götürsün, zibilləri, xəzəlləri süpürüb aparsın!
+– Qoyun! Yol verin! Həyat bağçasına su gəlir, qoyun sel də olsa səhraları bassın. Qoyun kol-kosu götürsün, zibilləri, xəzəlləri süpürüb aparsın!
 
 Bu nədir?
 

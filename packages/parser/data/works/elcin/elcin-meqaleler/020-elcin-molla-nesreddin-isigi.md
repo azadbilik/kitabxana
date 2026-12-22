@@ -35,7 +35,7 @@ Biz bu ilk nömrə haqqında çox oxumuşuq, kitabxanalarda, şəxsi arxivlərd�
 
 Bu sözlərdə «Molla Nəsrəddin»in çəkdiyi dərdin az bir qismi sadalanırdı; dərvişlərin hoqqabazlığı, mərsiyəxanların lotuluğu, zorbazorların zülmü, «milləti çürüdən və çürütməkdə olan milyonlarca müfsid həşəratların eyibləri» öz-özlüyündə böyük bəla, böyük müsibət idi, lakin «Molla Nəsrəddin» dərdinin, ələminin ümumi panoramı fonunda, hətta bunlar belə kiçik idi.
 
-Xalq nə qədər böyük idisə, onun mənəvı sərvəti nə qədər zəngin idisə, xalqın ruhu nə qədər təmiz və pak idisə, dərdi də o qədər çox və böyük idi.
+Xalq nə qədər böyük idisə, onun mənəvi sərvəti nə qədər zəngin idisə, xalqın ruhu nə qədər təmiz və pak idisə, dərdi də o qədər çox və böyük idi.
 
 «Molla Nəsrəddin» bu dərdin yükünü gülə-gülə çəkirdi.
 

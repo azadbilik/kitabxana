@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Of, çəkilsin cəhənnəm ə bir pərdə
 Bu baxmaqdan yorulduğum dünyaya!
-Neron kibi bən də yüksek bir yerdə
+Neron kibi bən də yüksək bir yerdə
 Dalsam rübabımla bir zövq almaya!
 Sən ey çalan kainatın sazını,
 O tellərdə canlı nəğmən yoxmudur?

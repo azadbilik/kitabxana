@@ -28,7 +28,7 @@ Minlərlə məktəbi açılıb, bax, bu nemətin
 
 Məsdud ikən təriqi-ümumi fünun sənə,
 Ərbabi-inqilab olub rəhnimun sənə.
-Baxtın, səadətin yolun açmış günun sənə,
+Baxtın, səadətin yolun açmış günün sənə,
 Təhsili-elmə, fənnə çalış, kəsb qıl hünər.
 
 İmdi ki, açılıb üzünə babi-elmü fən,

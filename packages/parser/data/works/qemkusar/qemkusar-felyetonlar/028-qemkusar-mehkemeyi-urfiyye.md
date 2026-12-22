@@ -16,11 +16,11 @@ edirdilər ki, sız niyə bu namuslu, ədəbİİ, ismətii, əxlaqlı millətini
 exlaqını pozğunlaşdınrsıntz? Və yene siz hər bir pis və insana
 yaraşmayan hərəkətləri Öz müqəddəs din qardaşlannıza isnad verirsiniz?..
 Həqiqetde biz günahkar və üzüqara olduğumuza görə deməyə
-sözümüz və verməye cavabtmız yox idi. Çünki təmiz, pakizə, gül
+sözümüz və verməyə cavabtmız yox idi. Çünki təmiz, pakizə, gül
 kimi bir milletə götürüb bir para yaraşmayan və nalayiq iftiralar və
-böhtanlar yazanın cəzasi nəinki qara stulda eyləşib müqəssir olmaq,
+böhtanlar yazanın cəzası nəinki qara stulda eyləşib müqəssir olmaq,
 bəikə, dörd saldatm qabağında (kateıjni rabot) getməkdir,
-Bizı gürıahkar edənlərin birinci tutacağı bu idİ ki, biz guya oğrunun
+Bizi gürıahkar edənlərin birinci tutacağı bu idİ ki, biz guya oğrunun
 yadına daş salınq, yəni Tiflisə gələn gəncəli, qarabağlı, İrəvanh,
 bakılı, şəkiü, şirvanh mömin qardaşlara ki ömrlərində bilməyiblor
 və bilmezler ki, uşaqbazlıq nədir. Biz öyrədirik ki, gəlib gecələr
@@ -28,7 +28,7 @@ kəssiniər Voronsov nişangahının qabağını, keçən uşağa çiyin vursunl
 və ötən uşağa qaş-göz elesinlər və guya biz Təbrİzdən, Urmidən,
 Marağadan, Səlmasdan gəlib otuz-qırx illər ilə Qafqazda qalan İranh
 qardaşlara düsturül-əməl veririk ki, məhorrəmdə gözəl oğlanlann
-əynine gözel faxər libaslar geyindirib kəcavelaro mindirib Əli Əkbər
+əyninə gözel faxər libaslar geyindirib kəcavelaro mindirib Əli Əkbər
 və Qasım ve ərus şəbİhi qayırsınlar ki, hər bir mömin qardaş gözü
 onlara sataşanda ağzmın suyu şor-şor axsın və çaşıb məəttəl qalsın
 ki, gorəsən, məhərrəmdir, ya bayram?!
@@ -41,11 +41,11 @@ hər məclisdə, meyxanada, özləri oxuduqlanndan əlavə, evlərindəki
 on dörd, on beş yaşlarındakı uşaqlanna da ozbərlətməzlər.
 Biz hər halətdə günahkanq və gərekdir bızim müqəssir olmağımıza
 cəmi mömin qardaşlar sevinsinlər və çatışsınlar ki, biz həmişə
-təhti-məsuliyyəte düşək, çünki biz nİyə hər yetəne yetib, yetməyənə
+təhti-məsuliyyəte düşək, çünki biz nİyə hər yetənə yetib, yetməyənə
 bir daş atınq? Bize nə dəxli var ki, Osmaıüı vüzərasınm arasında
 bu axır günlərdə genə bir təzə nifaq və ədavət törəyib biri şəriət
 partiyası ve birisi firəngi masuni partiyası olublar? Biz gerək heç vaxt
-bu cür əsilsiz sözləre və yalan yazılara inanmayaq və ehyana inansaq
+bu cür əsilsiz sözlərə və yalan yazılara inanmayaq və ehyana inansaq
 da həml bər səhhət edək və deyək ki, xeyr, islamın nicatı və səadəti
 həmişə ikitırəlikdə və nifaqdadır və ona görə peyğembərimiz (mənim
 ümmətimin arasında olan ixtilaf Həsənədİr) buyumbdur və evvəl

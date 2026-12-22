@@ -294,7 +294,7 @@ O, Qurdərı yerdən qapdı, dənlədi,
 Qurdər gördü Turq bir daşdan yapışıb,
 Qızçiçəyin sonevilə tapışıb,
 Öz-özüylə nəsə deyir, danışır,
-Ikisinin səsi burda qarışıb,
+İkisinin səsi burda qarışıb,
 Şimşək çaxar, bulud yağar, göy ağlar.
 
 ***

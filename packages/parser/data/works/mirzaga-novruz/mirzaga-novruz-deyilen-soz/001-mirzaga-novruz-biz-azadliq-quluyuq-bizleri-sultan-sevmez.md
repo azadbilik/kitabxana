@@ -16,12 +16,12 @@ Biz azadlıq quluyuq, bizləri sultan sevməz,
 Qul olan kimsəni sultan deyil, heç xan sevməz.
 
 Surətim birdi, ədalətdi şüarım daim,
-İkiüzlü olani sahibi-vicdan sevməz.
+İkiüzlü olanı sahibi-vicdan sevməz.
 
 Qan içən müstəbidə nifrət edər əhli-kərəm,
 Vəhşilər adətini dilbilən insan sevməz.
 
-Bülbüləm, gül budaği məskənim olmuşdu mənim,
+Bülbüləm, gül budağı məskənim olmuşdu mənim,
 Qarğanı, az da ola, bağü gülüstan sevməz.
 
 Mərifət payəsidir səltənəti-ürfanın,

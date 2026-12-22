@@ -87,7 +87,7 @@ Mənə dərs keçib, müəllimim olub. Bir dəfə uşaqlardan biri ona sual verd
 
 **Səs** — Axı, mən öyrənmişəm, sən indi heç kəslə görüşmürsən? Sən subaysan, ərsizsən, gözəlsən, cazibədarsan... Mən bə’zən sənin arxanca düşüb yerişinə uzun-uzadı baxmışam. Sənin addım səslərin indi də ürəyimdə əks-səda verir... İnan buna... QADIN *(gülür)*:
 
-Siz neçənci əsrdən baş götürüb qaçmısınız? Nə əriş, nə duruş? Mən adi bir qadınam... Lap adi... Özü də bilmek istəsən kişilərə nifrət edirəm...
+Siz neçənci əsrdən baş götürüb qaçmısınız? Nə əriş, nə duruş? Mən adi bir qadınam... Lap adi... Özü də bilmək istəsən kişilərə nifrət edirəm...
 
 **Səs** — Amma ərə getməyə hazırlaşırsan?
 

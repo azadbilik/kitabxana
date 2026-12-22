@@ -217,7 +217,7 @@ Digər dövlət atributlarına dair hökumət 30 yanvar 1920-ci il tarixli layih
 
 Deməliyəm ki, parlament dövrü Rəsulzadənin tərcümeyi-halında xüsusi yer tutur. Onun parlamenti ən mürəkkəb vəziyyətlərdən çıxara bilmək bacarığı, ən vacib məsələlər ətrafında müzakirə apara bilmək qabiliyyəti, rəhbərlik etdiyi fraksiyası adından təqdim etdiyi qərar və qətnamələri olduğu şəkildə qəbul etdirə bilmək məharəti indi də adamı heyran qoyur.
 
-Məmməd Əmin Rəsulzadənin parlamentdəki böyük fəaliyyətini düzgün qiymətləndirmək üçün nəzərə almaq lazımdır ki, o, ən nüfuzlu fraksiyanın başçısı olaraq Azərbaycan Xalq Cümhuriyyətinin bütün fəaliyyəti dövründə nə parlamentə, nə də hökumətə başçılıq etmişdı. Məhz onun təklifi ilə parlamentin sədrliyinə Rusiyanın bütün müsəlmanlarının tanınmış liderlərindən biri – Əlimərdan bəy Topçubaşov seçilmişdi.
+Məmməd Əmin Rəsulzadənin parlamentdəki böyük fəaliyyətini düzgün qiymətləndirmək üçün nəzərə almaq lazımdır ki, o, ən nüfuzlu fraksiyanın başçısı olaraq Azərbaycan Xalq Cümhuriyyətinin bütün fəaliyyəti dövründə nə parlamentə, nə də hökumətə başçılıq etmişdi. Məhz onun təklifi ilə parlamentin sədrliyinə Rusiyanın bütün müsəlmanlarının tanınmış liderlərindən biri – Əlimərdan bəy Topçubaşov seçilmişdi.
 
 Rəsulzadənin nitq və çıxışlarının ana xəttini Azərbaycanın müstəqilliyinə – bu ali məqsədə xidmət ideyası təşkil edirdi: «Azərbaycanın müstəqilliyi bahasına olan azadlıq dövlətin azad varlığını sarsıdan ziyan kimi kökündən məhv edilməlidir».
 

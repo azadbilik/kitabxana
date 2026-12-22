@@ -248,7 +248,7 @@ Səttarzadə rədd elədi:
 
 – Səhviniz də buradadır. Bağışlayın məni, yenə köhnələr kimi düşünürsünüz, bir gənc komsomol qızın azadlığını əlindən almaq istəyirsiniz.
 
-Səttarzadə onun sözlərindən daha da hiddətləndi. Xüsusən, "köhnələr" deyəndə, Gəldiyev nəzərini kişinin ağarmış saçlarına salmışdı. Səttarzadə bunü seçmişdi. Düşündü ki: "Bu ya Gəldiyevin tayıdır, ya Gəldiyev bu hərifi doyurub, mən deyənə inanmayacaq".
+Səttarzadə onun sözlərindən daha da hiddətləndi. Xüsusən, "köhnələr" deyəndə, Gəldiyev nəzərini kişinin ağarmış saçlarına salmışdı. Səttarzadə bunu seçmişdi. Düşündü ki: "Bu ya Gəldiyevin tayıdır, ya Gəldiyev bu hərifi doyurub, mən deyənə inanmayacaq".
 
 – Hər hökmünüzdə belə cəsarətli olsanız vay bizim gənclərin halına! Mən qızımı uğursuz təsadüfdən qorumaq istəyirəm, siz mənim üstümə çaxır səpirsiniz. Aşkar çaxır səpirsiniz. Nə oldu azadlığın qədrini biz bilmədik?! Siz əgər gözünüzü açıb dünyanı süd gölündə görmüşsünüzsə, biz gözümüz ilə od üfürmüşük. Məhkumluğun acısı hələ də damağımızdan getməyib. Hansı axmaq uşağının sərbəstliyini, səadətini istəməz! Bu nə sözdür?!
 

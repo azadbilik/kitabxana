@@ -15,7 +15,7 @@ status: DRAFT
 Dirilib didmə qəbrini,
 qəbrini sayma, ölü.
 Bu torpağın qabığını
-içinden sayma, ölü.
+içindən sayma, ölü.
 
 Hələ sevin üçünəcən,
 kəfənindən içinəcən...

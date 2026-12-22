@@ -804,7 +804,7 @@ Axund buyurdu:
 
 – Vaxtdır, uzan.
 
-Itaət edib uzandım və axırıncı qaşıq dərmanı yedim. O saat gözüm qaraldı, başım gicəlləndi, məni yuxu tutdu. Birdən özümü bir böyük səhrada gördüm. Bildim ki, bu səhra cəhənnəm səhrasıdır.
+İtaət edib uzandım və axırıncı qaşıq dərmanı yedim. O saat gözüm qaraldı, başım gicəlləndi, məni yuxu tutdu. Birdən özümü bir böyük səhrada gördüm. Bildim ki, bu səhra cəhənnəm səhrasıdır.
 
 ### Cəhənnəm
 
@@ -1997,7 +1997,7 @@ Vay səni yerə girəsən!
 
 – Elə də oldu. Sənin bankda nə qədər pulun var idi, hamısını baxtaladı.
 
-Ondan sonra evlər, paraxodlar, karvansaralar hamısı birbəbir getdi. Istəyirdi ki, içində oturduğu evi də satsın. Qohum-əqrəba yığılıb, onu evdən qovdular, qaldı küçədə.
+Ondan sonra evlər, paraxodlar, karvansaralar hamısı birbəbir getdi. İstəyirdi ki, içində oturduğu evi də satsın. Qohum-əqrəba yığılıb, onu evdən qovdular, qaldı küçədə.
 
 – Acından öldü?
 
@@ -2461,7 +2461,7 @@ Həkimbaşı Gövhərtacla görüşüb əndərundan çıxdı və qapıda Hacı K
 
 Həkimbaşı gedəndən sonra hacı içəri daxil olub qızında başqa halət gördü. Qız durub libasını geyinib, şad və gülər üzlə əyləşmişdi. Atasını görən tək durub qabağına yeridi.
 
-– Sabahın xeyir olsun, ata! Həkimbaşı bu gün mənə bir gözəl dərman verdi. Içən tək cəmi mərəzlərim rəf oldu. İndi daha heç bir ağrıyan yerim yoxdur. Özüm də bilmərrə salamatam.
+– Sabahın xeyir olsun, ata! Həkimbaşı bu gün mənə bir gözəl dərman verdi. İçən tək cəmi mərəzlərim rəf oldu. İndi daha heç bir ağrıyan yerim yoxdur. Özüm də bilmərrə salamatam.
 
 Hacı Kamyab sevinmiş gedib arvadına xəbər verdi. Arvad da o saat durub qızının yanına yüyürdü. Qızını sağ və salamat görüb dedi:
 
@@ -3043,7 +3043,7 @@ Fərman dəsmalı və köynəyi neçə dəqiqə iyləyib dedi:
 
 Heyf ki, bu mərəzdən mən durmayacağam. Yoxsa sizin xəcalətinizdən layiqincə çıxardım. – Sonra köynəyi qalxızıb bir qədər yanıqlı nəzərlə baxıb odlu bir ah çəkdi:
 
-– Sevgili dilbərim! Illərcə fərağını çəkməkdən canım dərdə düşdü.
+– Sevgili dilbərim! İllərcə fərağını çəkməkdən canım dərdə düşdü.
 
 Gecə-gündüz dilimin əzbəri, şam tək gözümün qabağında şölə verən, parlaq ulduz tək yollarımda mənə rəhbər olan, gecələr Aya baxanda gördüyüm sən idin. Ölümün yetişdiyini hiss edib, axır nəfəsimi sənin yaxınlığında vermək üçün özümü buraya yetirdim. Didarın mənə müyəssər olmadı. İndi sənə ən yaxın olan köynəyinə baxıb səni vida edirəm.
 

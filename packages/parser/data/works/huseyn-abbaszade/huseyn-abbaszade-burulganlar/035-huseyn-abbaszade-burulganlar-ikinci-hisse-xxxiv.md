@@ -79,7 +79,7 @@ Kartoçka bu gündən idi. Həmid beş yüz qram çörəyini alıb evə qayıtma
 
 – Həmid.
 
-Əlində yarım kömbə tutmuş qoca kişi Həmidin sol qolundan yapışib kənara çəkdi.
+Əlində yarım kömbə tutmuş qoca kişi Həmidin sol qolundan yapışıb kənara çəkdi.
 
 – Tanımadın məni?
 

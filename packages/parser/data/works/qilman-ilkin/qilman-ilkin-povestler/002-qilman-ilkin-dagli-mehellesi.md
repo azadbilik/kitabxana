@@ -1186,7 +1186,7 @@ Fikirləşdi ki, Mirzə nə qədər ki, qapıda əyləşib Rəziyyəni heç cür
 
 ### 10
 
-İsgəndər bazardan qayıtdı. Dolu zənbili mətbəxə qoyub, nənəsine tapşırdı ki, o qayıdanadək göyərtiləri arıdıb təmizləsin.
+İsgəndər bazardan qayıtdı. Dolu zənbili mətbəxə qoyub, nənəsinə tapşırdı ki, o qayıdanadək göyərtiləri arıdıb təmizləsin.
 
 – Bəs özün haraya gedirsən? – nənəsi soruşdu.
 

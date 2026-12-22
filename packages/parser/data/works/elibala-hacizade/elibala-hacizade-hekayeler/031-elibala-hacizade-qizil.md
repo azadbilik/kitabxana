@@ -227,7 +227,7 @@ Bəhmən gecə yarıdan keçmiş evə qayıtdı. Yenə qar yağırdı. Ancaq ind
 
 ### V
 
-Səlimın toyu idi…
+Səlimin toyu idi…
 
 Bəhmənin oğlunun toyuna aşıq Ələkbər gəlmişdi. Kişinin xatirinə bütün kənd camaatı, hətta qonşu kəndlərdən də adamlar axışıb toya gəlmişdi.
 

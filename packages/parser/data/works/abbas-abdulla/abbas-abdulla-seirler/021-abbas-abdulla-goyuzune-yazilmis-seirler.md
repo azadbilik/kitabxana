@@ -73,7 +73,7 @@ Qısılıb böyrümə,
 Şep yaza bilməz,
 Daş yona bilməz.
 Ögey qardaş kimi sevinməz ölümümə,
-Yaşamağıma da elə bir kömeyi dəyməz.
+Yaşamağıma da elə bir köməyi dəyməz.
 Bu da var ki,
 Hərdən kiməsə
 solaxay bir sillə vurmağım gəlir.
@@ -188,7 +188,7 @@ Asılırlar göy üzündən.
 Biz yatarıq, gecə yatmaz
 Oyaq qalar səhərəcən.
 Allananda, xallananda
-Səhər tezden köyün üzü,
+Səhər tezdən köyün üzü,
 O göygözlü göylər bizə
 Geri verir gözümüzü.
 Geri verir yerüzünə

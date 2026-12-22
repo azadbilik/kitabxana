@@ -25,7 +25,7 @@ Genə bir dostum var idi. Bir nəfər şəxsin oxumuş və açıq gəzən qızı
 
 Hər kəsin tənxahi üç min manatdan artıqdır, İki ev saxlayır, biri övrəti üçün, biri də aşnası üçün. Bu adamlar da “hürriyyəti-nisvan”dan danışsalar evləri yıxılar.
 
-İndi gələk “Şəlalə” üstünə. Səbribəyzadə deyəndə, Anadoludan gəlmiş xanəbəduş, bambılı bir şairdi. Bu bədbəxt Əbdülhəmidinmi cövründən, ya cavan türklərinmi cümləsindən qaçıb gəlib özünü sıxıb bir nəfər sərmayədarın buşqağına. Bu şəxs də bunun qabiliyyətinə bələd olub, gətirib bir jurnal bina edib, onu da əyləşdirib idarənin başında, özünə deyibdir ki, əgər “hürriyyəti-nisvan”-filan adı çəkərsən, səni birbaş Anadoluya göndərrəm. Məndən məvacib alırsan, türkün məsəlini həmişə qulaqlarına güşvarə et, yəni “ağa buyurur sür dərəyə – sür dərəyə”. “Iqbal” idarəsində əyləşənlər də həmin dərəyə sürənlərdirlər.
+İndi gələk “Şəlalə” üstünə. Səbribəyzadə deyəndə, Anadoludan gəlmiş xanəbəduş, bambılı bir şairdi. Bu bədbəxt Əbdülhəmidinmi cövründən, ya cavan türklərinmi cümləsindən qaçıb gəlib özünü sıxıb bir nəfər sərmayədarın buşqağına. Bu şəxs də bunun qabiliyyətinə bələd olub, gətirib bir jurnal bina edib, onu da əyləşdirib idarənin başında, özünə deyibdir ki, əgər “hürriyyəti-nisvan”-filan adı çəkərsən, səni birbaş Anadoluya göndərrəm. Məndən məvacib alırsan, türkün məsəlini həmişə qulaqlarına güşvarə et, yəni “ağa buyurur sür dərəyə – sür dərəyə”. “İqbal” idarəsində əyləşənlər də həmin dərəyə sürənlərdirlər.
 
 Əgər Yevropada mətbuat əfkari-ümumiyyənin ayinəsi isə də, bizlərdə əfkar-məfkar yoxdur, qaraca pul var.
 

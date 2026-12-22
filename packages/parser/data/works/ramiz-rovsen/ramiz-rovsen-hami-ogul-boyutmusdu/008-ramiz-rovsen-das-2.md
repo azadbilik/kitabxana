@@ -256,7 +256,7 @@ Ac günü' yadında nə gəzirdi? Tamam yadından çıxmışdı, yerli-dibli ç�
 Çörəyi bilirsən necə yeyirdi? Bir tikə dişləyirdi, üz-gözünü turşudurdu, ovurdundan-ovurduna ötürürdü, çeynəməyə ərinirdi, elə bil o çörəyin boynuna minnət qoyurdu.
 Acından qarnım quruldayırdı, bir tikə çörəkdən ötrü burnumun ucu göynəyirdi, ancaq baxırdım, xoşum gəlirdi.
 Çünki o çörəkdən elə bil mənim hayıfımı alırdılar. O çörək deyilən şeyi mən heç belə yazıq kökdə görməmişdim.
-O çörək deyilən şeyin qabağında həmişə biz özümüz yazıq olmuşduq. ...Uşaqlıq, hər il qışağzı atamız bir kisə unu gətirərdi, yıxardı evin küncünə; bir o kisəyə baxardıq, bir özümüzə. Bir cüt qardaşıydıq, bala, bir atamızdı, bir anamız. O bir kisə un bizi gərək qışdan yaza çıxaraydı. Yalansa, onu siçan yesin. O kisədə o can nə gəzirdi? Yoox, o bir kisə unu biz gərək qışdan yaza çıxaraydıq; ölə-ölə, dirilə-dirilə, bir qarnı ac, bir qarnı tox. Ölmə eşşəyim, ölmə, yaz gələr, yonca biter!
+O çörək deyilən şeyin qabağında həmişə biz özümüz yazıq olmuşduq. ...Uşaqlıq, hər il qışağzı atamız bir kisə unu gətirərdi, yıxardı evin küncünə; bir o kisəyə baxardıq, bir özümüzə. Bir cüt qardaşıydıq, bala, bir atamızdı, bir anamız. O bir kisə un bizi gərək qışdan yaza çıxaraydı. Yalansa, onu siçan yesin. O kisədə o can nə gəzirdi? Yoox, o bir kisə unu biz gərək qışdan yaza çıxaraydıq; ölə-ölə, dirilə-dirilə, bir qarnı ac, bir qarnı tox. Ölmə eşşəyim, ölmə, yaz gələr, yonca bitər!
 
 Allah kəssin o çörəyi ki, biz yeyirdik. Hər loxmanı dişləyəndə, bir gözümüz kisədəydi. Çünki hər loxma o kisədən gedirdi.
 

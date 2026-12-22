@@ -53,7 +53,7 @@ Süsən və onunla əlaqədar düşüncələr məni o qədər məşğul etdi ki,
 
 Bu, bir sual deyildi. Bu, dəhşətli bir xitab idi!
 
-"Necə oldu ki, mən baxmamış, yoxlamamış belə bir şeyi əlimə aldim? Uşaq gözü dalınca qalan bir yadigarı mən uşağıma hədiyyə gətirmişəm? Dəhşət! Bəlkə də Süsənin atası müharibədə, bizim gəzib səfa sürdüyümüz bu yerləri düşməndən qoruyanda həlak olmuş bir qəhrəmandır? Mən isə onun yetim balasını himayə etmək, şəhid qızına atalıq etmək əvəzinə... kəmfürsətlik edirəm. Bu da bir qarət kimi şey deyilmi?"
+"Necə oldu ki, mən baxmamış, yoxlamamış belə bir şeyi əlimə aldım? Uşaq gözü dalınca qalan bir yadigarı mən uşağıma hədiyyə gətirmişəm? Dəhşət! Bəlkə də Süsənin atası müharibədə, bizim gəzib səfa sürdüyümüz bu yerləri düşməndən qoruyanda həlak olmuş bir qəhrəmandır? Mən isə onun yetim balasını himayə etmək, şəhid qızına atalıq etmək əvəzinə... kəmfürsətlik edirəm. Bu da bir qarət kimi şey deyilmi?"
 
 Ötüb-keçən qayğılı adamlar, şəhid qanı ilə islanmış torpaqlar, taskülahlı qəbirlər, yaralı binalar, qanadı qırılmış ağaclar, növrağı pozulmuş bağlar, bağçalar, barıt qoxusundan yenicə təmizlənən üfüqlər, təranəyə gələn quşlar - hamısı, hamısı sanki mənə nifrət yağdırırdı.
 

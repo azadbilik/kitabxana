@@ -16,9 +16,9 @@ Bir mürərrİr kİ, eybü nöqsam
 Yazdığı cümləde pədid olsun,
 Qanmasın hər sozün həqiqətini,
 Anlamaq şəninə bəid olsun.
-Saxlasın Mir Müxammedin tərəfın,
+Saxlasın Mir Müxammedin tərəfin,
 Canü dİIden ona mürid olsun.
-Əceba, böylə bir şəqavət ilə,
+Əcəba, böylə bir şəqavət ilə,
 Yaraşırmı, adı Səid olsun?!
 
 - "Molla Nəsrəddin", 30 dekabr 1913, N 29

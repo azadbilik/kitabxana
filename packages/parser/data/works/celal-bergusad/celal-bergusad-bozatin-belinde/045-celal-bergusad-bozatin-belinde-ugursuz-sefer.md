@@ -27,7 +27,7 @@ Kərbəlayı Cəfər medallı sinəsini qabağa verib Çopurun sözünü qırdı
 
 – Koxa, bəs sənin fikrin nədir: qoşunu çəkək Korusa, yoxsa Araz qırağında axtarışı davam etdirək? Ocağın istisi koxanın ala boynunu qızartmışdı. O, əli ilə boynunu ovxalaya-ovxalaya dilləndi:
 
-– Naçalnik, mənə qalsa beş yüz kazakı Araz qırağında saxlamağın mə’nası yoxdur... Ovu barədə vurmalı idik! O da ki, bizə qismət olmadı. Səlim bəy xəcalət çəkdiyi üçün sorğu-sualı uzatmağı mə’nasız saydı: «Koxa doğru deyir. Bundan sonra biz nə üzlə Araz qırağında qala bilərik?! Qubernatora nə cəva» verəcəyik? Bəlkə kazakları da özümlə Gorusa aparim. O quldur əlbət bu taya addayacaq, biz yenə görüşəcəyik!» Birdən qamışlıqdan şarıltı qopdu. Səlim bəy fifikirdən ayıldı. Bəylər dərhal silaha sarıldılar. Sən- Sanki güclü bir qoşun qamışlığı yara-yara onların üstünə gəlirdi. Çopur Məmməd bəyin gözləri alacalandı:
+– Naçalnik, mənə qalsa beş yüz kazakı Araz qırağında saxlamağın mə’nası yoxdur... Ovu barədə vurmalı idik! O da ki, bizə qismət olmadı. Səlim bəy xəcalət çəkdiyi üçün sorğu-sualı uzatmağı mə’nasız saydı: «Koxa doğru deyir. Bundan sonra biz nə üzlə Araz qırağında qala bilərik?! Qubernatora nə cəva» verəcəyik? Bəlkə kazakları da özümlə Gorusa aparım. O quldur əlbət bu taya addayacaq, biz yenə görüşəcəyik!» Birdən qamışlıqdan şarıltı qopdu. Səlim bəy fifikirdən ayıldı. Bəylər dərhal silaha sarıldılar. Sən- Sanki güclü bir qoşun qamışlığı yara-yara onların üstünə gəlirdi. Çopur Məmməd bəyin gözləri alacalandı:
 
 – Naçalnik, indi gördün ki mən deyəndi?!
 

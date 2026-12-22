@@ -75,7 +75,7 @@ Gözəl itir gözəlliklər içində.
 
 Dərin dərə, yastı təpə, sıx meşə,
 Çıxır ordan, burdan kəndli görüşə,
-Itlər cumur quş, quzuya, çəpişə,
+İtlər cumur quş, quzuya, çəpişə,
 Gözəl itir gözəlliklər içində.
 
 Səhər tezdən günəş hələ doğmayıb,

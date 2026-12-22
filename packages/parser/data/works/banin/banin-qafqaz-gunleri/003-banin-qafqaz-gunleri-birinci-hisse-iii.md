@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
 status: DRAFT
 ---
-Nənəm qəribə adam idi, hər il kənd evində ətrafına toplaşan qohum-əqrəbaya hökmranlıq eləyirdi. Elə bədəninin qeyri-adi ölçüləri də ona bu amiranə görkəmi vermişdi. Yerindən ayağa qalxanda, elə bilərdin ki, Peroldun nağıllarındakı əjdahalardan biri ilə qarşılaşırsan. Doğrudan da, fağır adam deyildi. Bütün günü əmr verir, tələb edir, söyüş söyur, evi tir-tir əsdirirdi.
+Nənəm qəribə adam idi, hər il kənd evində ətrafına toplaşan qohum-əqrəbaya hökmranlıq eləyirdi. Elə bədəninin qeyri-adi ölçüləri də ona bu amiranə görkəmi vermişdi. Yerindən ayağa qalxanda, elə bilərdin ki, Peroldun nağıllarındakı əjdahalardan biri ilə qarşılaşırsan. Doğrudan da, fağır adam deyildi. Bütün günü əmr verir, tələb edir, söyüş söyür, evi tir-tir əsdirirdi.
 
 Köklüyündən, ağırlığından çox vaxt bir yerə çöküb qalır, XIV Luinin stuluna bənzər, oturacağı dəlikli kürsüsündən nadir hallarda qalxır, aftafasını da həmişə göz önündə saxlayardı. Beləcə şah kimi öz taxtında oturur, görüşünə gəlmək istəyənləri qəbul edirdi. Kişilərlə danışanda əsl müsəlman qadını kimi təvazökarlıqla yaşmanırdı. Burası da doğrudur ki, onun görkəmində hikkə ilə yanaşı, ləyaqət də vardı, min qırçınlı milli tumanı kürsünün ətrafında yerə toxunurdu. Amma elə də olurdu ki, nənəm sadəcə görkəmindən tir-tir əsən bağbanlardan birinin aşının suyunu verirdi.
 

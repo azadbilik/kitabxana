@@ -42,7 +42,7 @@ Daxil edə Ləngə ilə Bəndərə,
 Dinmə, danışma, bu da yahu, keçər.
 
 Hacı Məmiş ayda bir arvad ala,
-Keyf eyleyə, işrət edə, dad ala,
+Keyf eyləyə, işrət edə, dad ala,
 Xansənəmi boşlaya, Pərzad ala,
 Dinmə, danışma, bu da yahu, keçər.
 

@@ -297,6 +297,6 @@ Başqa birisi dedi:
 
 – Yəqin gənclikdə əsgərlikdə bir yerdə xidmət eləyiblər.
 
-Həmid, Mixail Petroviçlə necə tanış olmasını təfsilatı ilə danışmadi, bircə bunu dedi ki, mən onun atası Pyotr Anisimoviçlə lap çoxdan gəmi təmiri zavodunda bir yerdə işləmişəm.
+Həmid, Mixail Petroviçlə necə tanış olmasını təfsilatı ilə danışmadı, bircə bunu dedi ki, mən onun atası Pyotr Anisimoviçlə lap çoxdan gəmi təmiri zavodunda bir yerdə işləmişəm.
 
 Rotada bir çoxları ona qibtə elədilər. Zarafat deyildi. Həmid korpus komandirinin özü ilə şəxsən tanış idi. O gündən yoldaşları Həmidə ayrı gözlə baxdılar, komandirlər ona xüsusi hörmət elədilər. Həmid üçün isə bunun elə bir əhəmiyyəti yox idi.

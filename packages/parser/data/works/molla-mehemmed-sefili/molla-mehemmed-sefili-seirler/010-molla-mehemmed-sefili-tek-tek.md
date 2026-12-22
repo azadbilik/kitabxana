@@ -20,14 +20,14 @@ Rövşan lisanları xoş sədası tək-tək.
 Səlamın eşitdim etdim niyazi,
 Olarda mövçütdür əhli ülfazi,
 Xəbər etdilər, gəlin qılax namazi,
-Yığıldi aldilər abdasi tək-tək.
+Yığıldı aldilər abdasi tək-tək.
 
 Abdasi alınca oyandım xabdan,
-Dad ilə əhalimin haqqi tərpətdi.
+Dad ilə əhalimin haqqı tərpətdi.
 Bəni oxutdular yeşil yarpaxda,
 Oxudum hərfini nuğdasi tək-tək.
 
 Vidasıni saydım, sızladi, yaram,
-Adami öldürür dört yilə vərəm,
+Adamı öldürür dört yilə vərəm,
 Dedilər qafisət qovuş, Səfilin,
 Yarabbım, təbib ələmin, tək-tək.

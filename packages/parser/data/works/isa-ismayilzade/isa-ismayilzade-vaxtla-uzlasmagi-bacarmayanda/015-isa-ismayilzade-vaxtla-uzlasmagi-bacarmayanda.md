@@ -19,7 +19,7 @@ Vaxtla uzlaşmağı bacarmayanda prospektlərə çıxan görünməz cığırlara
 Vaxtla uzlaşmağı bacarmayanda tanış professorun qocalmış eynəyindən, anamın gileyindən, maşın qovhaqovundan, birindən, beşindən, yüzündən, ətdən, nəsihətdən rədd olmaq, rədd olmaq istəyirəm mən—
 
 anamın gileyindən,
-birinden, beşindən, yüzünden,
+birindən, beşindən, yüzünden,
 otdan, nəsihətdən rədd olmaq çətin...
 Vaxtla uzlaşmağı bacarmayanda
 şəhərlər—əsəbi, kəndlər,

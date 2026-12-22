@@ -90,7 +90,7 @@ Təkdə dürdanələr var
 Bu yollar, işıq yollar
 Hərdən dolaşıq yollar
 Həftədə bir gəraylı
-Aşiğa aşiq yollar
+Aşığa aşiq yollar
 
 Bu payız, özəl payız
 Sovqatı xəzəl payız

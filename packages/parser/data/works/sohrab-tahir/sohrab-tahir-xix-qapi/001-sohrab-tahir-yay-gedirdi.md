@@ -94,7 +94,7 @@ Tunq sel-suyun, qasırğanın löhməsi,
 Unudulmur ilk beşiklə son beşik.
 O gedirdi öz başına hər yerə,
 Ağüz onu tapşırmışdı gör-görə,
-Itirmişdi onu ata üç kərə,
+İtirmişdi onu ata üç kərə,
 Unudulmur ilk beşiklə son beşik.
 
 ***

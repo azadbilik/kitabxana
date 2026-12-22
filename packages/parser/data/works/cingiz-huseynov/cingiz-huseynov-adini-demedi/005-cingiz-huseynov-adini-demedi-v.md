@@ -119,7 +119,7 @@ Anamın sözləri ayıltdı məni:
 
 – Müsibət dedin, axı!
 
-– Sonra...— Və özünə dəyirmiş kimi:—Hanı o şəkıl? Bir oğlan var idi...
+– Sonra...— Və özünə dəyirmiş kimi:—Hanı o şəkil? Bir oğlan var idi...
 
 – Alekseyin də şəkli var?
 

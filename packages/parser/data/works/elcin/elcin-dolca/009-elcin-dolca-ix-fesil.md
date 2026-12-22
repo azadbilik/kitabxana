@@ -163,7 +163,7 @@ Ağababa xörəkpaylayan Cəfərqulunun gətirdiyi menyüyə baxdı və gördü 
 
 Gümüş Malikin bu otağındakı pənçərədən Məşədi Manqalın manqalları görünürdü və ömrü boyu həmişə kabab bişirməklə məşğul olmuş Məşədi Manqal bu manqaldan o manqala qaça-qaça bir belə müştərinin kababını bütün gün ərzində təkbaşına bişirirdi. (Kəndin camaatı danışırdı ki, Məşədi Manqal hər gün o qədər tintüstü udur ki, axşam iş qurtarandan sonra, yəni, kababxananın manqallarının hamısına su çiləyib söndürəndən sonra, Məşədi Manqal bir tikə çiy quyruğa sap bağlayıb udur, sonra sapı dartıb quyruq tikəsini çəkib qarnından çıxarır və quyruq tikəsi hisdən qapqara olur; guya, Məşədi Manqal bu minval ilə hər axşam mədəbağırsağını təmizləyir.)
 
-Xörəkpaylayan Cəfərqulu göy-göyərti gətirib mizin üstünə düzdu, xiyar, pomidor gətirdi, pendir gətirdi, Ağababa üçün iki yüz qram araq gətirdi, quyuya sallanmış və indi buz kimi olan «Badamlı» gətirdi və:
+Xörəkpaylayan Cəfərqulu göy-göyərti gətirib mizin üstünə düzdü, xiyar, pomidor gətirdi, pendir gətirdi, Ağababa üçün iki yüz qram araq gətirdi, quyuya sallanmış və indi buz kimi olan «Badamlı» gətirdi və:
 
 – Nuş can! – deyib getdi.
 

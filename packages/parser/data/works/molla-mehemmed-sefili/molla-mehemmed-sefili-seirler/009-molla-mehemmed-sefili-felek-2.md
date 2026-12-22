@@ -18,7 +18,7 @@ Nə insaf etdin, nə də mərhəmət,
 Vurdun tələhimi qaraya, fələk.
 
 Sən də söz arturdun sözün üstünə,
-Qara yazi yazdin yazım üstünə,
+Qara yazi yazdın yazım üstünə,
 Qaldurdun vurdun yüzün üstünə,
 O zaman gəturdün siraya, fələk.
 

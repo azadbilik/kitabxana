@@ -18,7 +18,7 @@ Saxlamaq olmaz, nə eylim, dideyi-giryanımi.
 Gördi, dildarın soranda ləli-nabından həkim,
 Eylədi təyin nazından mənim dərmanımi.
 
-Qəlbimi titrər görüb daldi müalic heyrətə,
+Qəlbimi titrər görüb daldı müalic heyrətə,
 Etmədi tədbir, çarəm artırıb əfğanımi.
 
 Eylə bir dərdə məni saldı ki, yoxdur çarəsi,

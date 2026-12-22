@@ -21,7 +21,7 @@ Gör, nə gəlir düşüncəmə, dilimə.
 Gedim mən də yürüklənim gəlinə.
 Düşüncəsi, yumaqlandı, qarışdı.
 
-Mən özümu Əkbitənə yetirrəm,
+Mən özümü Əkbitənə yetirrəm,
 Manayını oğurlayıb gətirrəm,
 Yürüşünü itim-itim itirrəm,
 Düşüncəsi yumaqlandı, qarışdı".

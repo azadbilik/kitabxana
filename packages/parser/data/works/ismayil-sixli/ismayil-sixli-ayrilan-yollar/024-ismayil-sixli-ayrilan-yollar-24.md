@@ -224,7 +224,7 @@ Bir qızdı, istəyirdim, nə bilim ki, günüqara başıma bu oyunu açacaq?
 
 – Kazım, sən qanmaz adamsan. Sənin kimisi bir neçə il yatmasa ağıllanmaz.
 
-– Axı mən neyləmişəm? Zeynəb özü desin. Əlim-ayağım dəyməyib. Çıxıb evinə getsin. Elə bilsin heç nə olmayıb... Zeynəb, mən heç, özünü biabir eləmə... Zeynəb ildırım vurmuş kimi sarsıldı. Bayaqdan bu heç onun ağlına gəlmirdi. "Doğrudan, camaat bunu eşitsə nə deyəcək? Hər ağızdan bir söz çıxmayacaqmı? Elə bircə Şahnaz bilsə bəs deyilmi? Aləmə car çəkib məni biabır etməzmi? Mən ondan sonra kimi inandıra bilərəm? Axı bu mərdimazar köpəkoğlu haradan mənim qabağıma çıxdı?"
+– Axı mən neyləmişəm? Zeynəb özü desin. Əlim-ayağım dəyməyib. Çıxıb evinə getsin. Elə bilsin heç nə olmayıb... Zeynəb, mən heç, özünü biabır eləmə... Zeynəb ildırım vurmuş kimi sarsıldı. Bayaqdan bu heç onun ağlına gəlmirdi. "Doğrudan, camaat bunu eşitsə nə deyəcək? Hər ağızdan bir söz çıxmayacaqmı? Elə bircə Şahnaz bilsə bəs deyilmi? Aləmə car çəkib məni biabır etməzmi? Mən ondan sonra kimi inandıra bilərəm? Axı bu mərdimazar köpəkoğlu haradan mənim qabağıma çıxdı?"
 
 Zeynəb qəhərləndi. Bunu hiss edən Kazım yenidən sözə başladı:
 
@@ -278,7 +278,7 @@ Onlar döngəni burulub həyətə girdilər. Zeynəb hərəkətsiz dayandı. Evl
 
 – Ağıllı ol, bu saat səni heç yana buraxmaram. Sizin ev, ya bizim, nə təfavütü var? Gəl.
 
-İmran onu çəkib eyvana çıxandı. Pəncərədən süzulən işıqda üz-gözünə baxdı. Dəsmalını çıxardıb onun gözlərini sildi.
+İmran onu çəkib eyvana çıxandı. Pəncərədən süzülən işıqda üz-gözünə baxdı. Dəsmalını çıxardıb onun gözlərini sildi.
 
 – Bax belə olmaz, al burnunu da sil.
 

@@ -74,7 +74,7 @@ Motal böyüklüyündən, kiçikliyindən asılı olaraq qoyun dərisindən düz
 
 göyrüc ağacından düzəlir ki, qamqalağı (Abşeronda tilişgə) qopub pendirə qarışmasın. Həmin ağacla basılır, sıxılır ki, içində hava qalmasın. Motallıq dərinin də yağ qarını kimi yaxşı olması, yuyulub qurumasından çox asılıdır. Pendirə tük çıxmasın deyə dərini içindən cuna ilə (tənzif) örtərlər. Amma tükün pendirə çıxması dərinin hazırlığından: yuyulmasından, qurudulmasından, xüsusən duzundan asılıdır. Çox yerdə pendirə kək otu qatırlar. Yeri gəlmişkən, bu ota kəklik otu da deyirlər. Eyni şey olsa da kək otu kəkdə bitər, deyiblər, yəni dikdə bitər. “Kək” çox əsgi türkcəmizdə dik deməkdir. Saç mənasında işlətdiyimiz Kəkil də o sozdəndir, məncə “əmkək” sözünü də o sıraya aid etmək olar. Deyərlər, “Məhləmizə dəllək gəlib kəkili yannan qoyur”.
 
-Pendirin daha ətirli olmasıyçün kək otundan istifadə edilir. Kəklik sözünün əsgi tüpkcəmizdə mədə-qursaq anlamını ifadə etdiyi də məlumdur. Ifadə var: “Kəkliyim azıb...” Nə gəldi yeyəndə, çox yeyəndə mədədə narahatçılıq yaranır, ağızda pis dad hiss olunur. Bu “kəkliyi azmaq” dır.
+Pendirin daha ətirli olmasıyçün kək otundan istifadə edilir. Kəklik sözünün əsgi tüpkcəmizdə mədə-qursaq anlamını ifadə etdiyi də məlumdur. İfadə var: “Kəkliyim azıb...” Nə gəldi yeyəndə, çox yeyəndə mədədə narahatçılıq yaranır, ağızda pis dad hiss olunur. Bu “kəkliyi azmaq” dır.
 
 Axtarma pendir, bu ifadəyə ustad aşıq Ələsgərin yaradıcılığında da rast gəlinir. Axtarma pendir qoyunun çiçək axtardığı dövrün məhsuludur. Yəni, bu dövr yaylaq Süleymanlı
 

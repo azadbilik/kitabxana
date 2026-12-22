@@ -17,7 +17,7 @@ Məlul çöhrəli bir dulu andırır;
 Insanın fikrini dumanlandırır.
 Ey illər uzunu çiçəksiz, otsuz,
 Elçisiz, qonaqsız, kimsəsiz, yurdsuz,
-Ilanlar yatağı olan Mil düzü!
+İlanlar yatağı olan Mil düzü!
 Yabançı əllərdə qalan Mil düzü!
 Bilsən nələr keçmiş başından sənin,
 Qəmgin torpağından, daşından sənin!

@@ -141,7 +141,7 @@ Sən ki bu şeyləri bilirsən, niyə
 Bir son qoymayırsan bu səfilliyə?
     -Q a y a**
 Mən öz ürəyimi sıxa bilmirəm,
-Bir tordur düşmuşəm, çıxa bilmirəm.
+Bir tordur düşmüşəm, çıxa bilmirəm.
 Bir də yoldaşlarım, yaranlarım var,
 Onlarla əhdim var, peymanlarım var.
 Bilirəm bu yolun sonu qazıqdır,
@@ -269,7 +269,7 @@ Fəryada yetmədi, dada çatmadı.
 Qaldı qapılarda qadın, ağladı.
 Axırda ürəyi vərəm bağladı.
 Zavallı körpəsi əllərdə qaldı,
-Itkin maral kimi çöllərdə qaldı.
+İtkin maral kimi çöllərdə qaldı.
 Bu həyat Qayanın ilk həyatıdır,
 Bu səfil insanın ilk həyatıdır.
     -IV**

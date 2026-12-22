@@ -92,7 +92,7 @@ Xurşid, hilal – ol iki fəvvareyi-ənvar –
 Yek-digərinə eyləyəcək nurunu isar.
 Xurşidə ziyalar verəcək qövmi-hilali,
 
-Gündən-günə xurşid olacaq nurlu, ziyali.
+Gündən-günə xurşid olacaq nurlu, ziyalı.
 Gərduni-fünunda gəzəcək bu iki ayə.
 İştə Günəşə nur veriyor baxsana Ayə.
 Vardır bu səmanın iki fəyyazi-həyatı,

@@ -51,7 +51,7 @@ Kinikor Alokilə gələndə Gözəl torbaya bir ovuc düyü, bir ovuc məş, bir
 
 – Alo kibrə, uşaqlar nübar eləməyib, bizə qovunqarpız göndər.
 
-Alo bu xəbəri eşidən kimi bostanda müştərisi yepiçə qaralmış iri xunu qarpızları, şirinliyindən çatlamış alabəzək qovunları dərib xurcuna yığardı. Gecənin birində qovun-qarpız yüklü ulağı qabağına qatib kirvəsikilə yola düşərdi.
+Alo bu xəbəri eşidən kimi bostanda müştərisi yepiçə qaralmış iri xunu qarpızları, şirinliyindən çatlamış alabəzək qovunları dərib xurcuna yığardı. Gecənin birində qovun-qarpız yüklü ulağı qabağına qatıb kirvəsikilə yola düşərdi.
 
 Bu iki ailə arasında ayrıseçkilik olmazdı. İkiüç günlük keçilməz dağ yollarına, neçə deyərlər, dos-luq körpüsü salmışdılar. Gecənin bir aləmində körərdin ki, Kinikor kirvə ulağın yükünü dostunun qapı-qapısında düşürdü.
 
@@ -63,7 +63,7 @@ Kinikor kirvə dünyadan köçəndən sonra da bu iki ailənin mehribanlığı a
 
 – Arfenik bacı, evin ağadan, doyunca yedim. Düzü, bərk açmışdım, neçə gündü yoldayam. Eh... balaca küzəran düzəltmişdim. Kərbəlayı Cəfərin görüm evini allah dağıtsın! Yaylaqda Nəbiyə şər atdı...
 
-– Alo kibrə, hamısından xəbərdaram. Hə, məzhəb haqqı, mən də sınamışam, həmişə kasıbın saçı qızan-də kündəsi qurtarar. Bizim də dolanacağımız elə Kini-kor ilə getdi. İndi tövləmizə baxasan, dördayaqlıdan bir pişiyimiz də yoxdur. Karapet də gedib özgənin döv-latını saxlayırdı... Nəbiyə görə balası ölmüş Kabla Çapar onu hampaya şeytanladı. İndi cüt, şəpə, yaba satib başını kirləyir.
+– Alo kibrə, hamısından xəbərdaram. Hə, məzhəb haqqı, mən də sınamışam, həmişə kasıbın saçı qızan-də kündəsi qurtarar. Bizim də dolanacağımız elə Kini-kor ilə getdi. İndi tövləmizə baxasan, dördayaqlıdan bir pişiyimiz də yoxdur. Karapet də gedib özgənin döv-latını saxlayırdı... Nəbiyə görə balası ölmüş Kabla Çapar onu hampaya şeytanladı. İndi cüt, şəpə, yaba satıb başını kirləyir.
 
 Arfenik kövrəlmişdi. Alo onun sözünü kəsmirdi.
 

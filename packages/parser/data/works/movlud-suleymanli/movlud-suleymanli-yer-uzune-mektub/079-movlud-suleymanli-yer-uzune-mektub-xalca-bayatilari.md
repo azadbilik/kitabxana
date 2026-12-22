@@ -35,7 +35,7 @@ Bəs maral özü hanı?
 
 ***
 
-Vaxt özünü bir də nəsillərin dəyişməsində göstərir. Nəsillərin dəyişməsi əslində Vaxtın dəyişməsidir. Belə bir ifadə işlətmək olar; məsəl var, “qardaşını tanıyırsanmı? Deyir, yoldaşlıq eləməmişəm”...Bu mənada nəsillər də Vaxtın yol yoldaşıdı. Vaxt yoldaşlıq etdiyi neçə belə nəsillərdən keçib gedər, ayaq izlərini, görüşlərini, baxışlarını, ən əsası, qanunlarını-qaydalarını qoyub gedər, əgər bir-birini əvəz edən nəsillər öz yaşadıqları tarixi həm də anlayırlarsa və yaşada bilirlərsə, biz də nəsillərin yaşadıqları tarixi izləri oxüya biliriksə bu TARİXDİR.
+Vaxt özünü bir də nəsillərin dəyişməsində göstərir. Nəsillərin dəyişməsi əslində Vaxtın dəyişməsidir. Belə bir ifadə işlətmək olar; məsəl var, “qardaşını tanıyırsanmı? Deyir, yoldaşlıq eləməmişəm”...Bu mənada nəsillər də Vaxtın yol yoldaşıdı. Vaxt yoldaşlıq etdiyi neçə belə nəsillərdən keçib gedər, ayaq izlərini, görüşlərini, baxışlarını, ən əsası, qanunlarını-qaydalarını qoyub gedər, əgər bir-birini əvəz edən nəsillər öz yaşadıqları tarixi həm də anlayırlarsa və yaşada bilirlərsə, biz də nəsillərin yaşadıqları tarixi izləri oxuya biliriksə bu TARİXDİR.
 
 Bu mənada gənc nəslin, yəni cavanların yazılarını, - şerlərini, nəsr əsərlərini oxumağa başladım, düşüncələrini izlədim ki, bəlkə mən də öz yazımın yeni havasını ala bildim...yox, gənclərimizin çoxu hələlik özlərindən başqa heç kəsi görmürlər, daha doğrusu, görə bilmirlər, çoxu ayağının ucundadı, səsə-küyə boylanırlar ki, görsünlər harda nə var. Görmək üçünsə düşünmək lazımdı, bizim Süleymanlı
 

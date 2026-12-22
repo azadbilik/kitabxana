@@ -22,7 +22,7 @@ Böyrü üstə çönüb yuxuda gördüklərini yadına salmağa çalışdısa da
 
 Dəqiq olanı bir bu idi ki, professor bu gecəki yuxudan sonra ömrünü artıq başa vurduğunu, onu bu dünyayla daha heç nə bağlamadığını əlini, ayağını hiss eləyən kimi, qəribə bir rahatlıqla hiss eləyirdi. Bu gecəki yuxusunun hələ də canında qalan izləri professorun uşaqlıqdan bura görüb-tanıdığı, bacardığı qədər qavrayıb anladığı bu dünyadan artıq doyduğundan xəbər verirdi.
 
-…Dəhlizdən telefonun zəif zəngləri eşidilirdı…
+…Dəhlizdən telefonun zəif zəngləri eşidilirdi…
 Ağzına zəhər tamlı acılıq gəldi.
 Olsun ki, klinikadan zəng vururdular.
 Ayağa qalxıb döşəmənin soyuğu topuqlarını üşüdə-üşüdə dəhlizə çıxdı.

@@ -22,7 +22,7 @@ Həddi olmaz sənə həmtaliq edə şəmsü qəmər,
 Şöleyi-hüsnün edər, mehri-dirəxşanı şikəst.
 
 Gər bu qamətlə xüram eyləyərsən bağ içrə,
-Tanri şahiddi, edər sərvi-xuramanı şikəst.
+Tanrı şahiddi, edər sərvi-xuramanı şikəst.
 
 Ləblərin ləli-Yəməndir, dəhənin hoqqeyi-dürr,
 Dişlərin dövri-ləbin eyləyər mərcanı şikəst.

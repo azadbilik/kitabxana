@@ -354,7 +354,7 @@ Yelkənli qayıqtək
 Çıxdı ümmana.
 Hərdən belə dedi
 O zarafatla;
-— Bir ömur verilib
+— Bir ömür verilib
 Əfsus, insana!
 — O niyə?
 — Əlbəttə, bu, arzulardır,

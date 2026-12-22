@@ -516,5 +516,5 @@ Güc yaxşıdır, var deyildir o hələ,
 
 Şahlıqda da bu ölçünü saxlayaq,
 Yaxın olaq min-min saxlanc bağlayaq
-Özümüzu özumuzdə yoxlayaq,
+Özümüzü özumuzdə yoxlayaq,
 Güc yaxşıdır, var deyildir o hələ.

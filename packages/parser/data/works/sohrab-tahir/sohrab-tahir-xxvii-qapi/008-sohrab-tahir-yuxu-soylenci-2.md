@@ -26,7 +26,7 @@ Səni doğub mən ölmüşdüm az qala,
 Köləlikdən qurtar məni, nə olar,
 Düz yozulsa yuxu yarı doğrudur.
 
-Mən bir qancil köləsiyəm, tutuğu,
+Mən bir qancıl köləsiyəm, tutuğu,
 Quyu olub gözlərmin batığı,
 Quruyubdur gözlərimin bulağı,
 Yoxdur burda, bala, arxam, dayağım,

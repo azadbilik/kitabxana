@@ -61,9 +61,9 @@ Zəfərdən-zəfərə qüvvət alalı.
 Güdür gözü kimi har qızıl əsgər
 Qanla qazanılan bir istiqlalı.
 Sevənlər az deyil bizim Vətəni,
-Günəşə gözlərim açiq gedirəm.
+Günəşə gözlərim açıq gedirəm.
 Böyük bir ölkənin adından səni
-Bu bayram günunə dəvət edirəm.
+Bu bayram gününə dəvət edirəm.
 Gözlərin dolmasın!.. Dayan bir az da!
 Qəlbin də, sevgin də, dərdin də haqdır...
 Azadlıq bayrağı güllü bir yazda

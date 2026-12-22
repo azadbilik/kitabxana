@@ -213,7 +213,7 @@ Ona görə mən siz deyiləm ki, sizin indi də inandığınız və sevdiyiniz a
 
 Hər şey insanın özündən asılıdır, insanın həyatı öz əlindədir, özü öz həyatını dəyişdirə bilər – bunlar hamısı yaxşıdır, amma bütün bunlar üçün gərək həvəs olsun, məndə isə belə bir həvəs yoxdur, çünki bunda heç bir məna görmürəm və bütün bunlar barədə də fikirləşmirəm; fikirləşmirəm ona görə ki, hər gün Firəngiz ölmür.
 
-Tolik dedi ki, heyıf qurtardı kino, sonra dedi ki, gəl bir də baxaq. Mən də dedim ki, sabah gəlib bir də baxarıq, bu gün bəsdir.
+Tolik dedi ki, heyif qurtardı kino, sonra dedi ki, gəl bir də baxaq. Mən də dedim ki, sabah gəlib bir də baxarıq, bu gün bəsdir.
 
 Kamal Əcəlsizin qəribə təxəllüsü var, yəni ki, mən əcələ inanmıram, harada qırıldı, qırıldı. Bu özü də elə bir etirazdır, Kamal Əcəlsizin imkanı daxilində olan bir etiraz, hərçənd Fira deyərdi ki,– Fira onu üç-dörd dəfə Tolikin ad günündə görmüşdü – hə, Fira deyərdi ki, bu kişi gərək təxəllüsünü Əcəlsiz yox, Əlacsız qoyaydı.
 

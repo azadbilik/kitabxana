@@ -358,7 +358,7 @@ Qəşəngcə möcüzə yaratmışdı Mirqəzəb.
 
 Dostumuz dedi: “No ved ya uje napisal: “Bağday!”⁴⁹
 
-Mirqəzəb əlini stola vurdu: “Stalin skajet kak i çto pisat Heydər Nəcəf oğlu Hüseynov uje poluçil Stalinskuyu premiyu. Ostaetsya podpis Stalina. Yesli ne podpişet, ya tut je podkinu yemu druquyu kniqu naşeqo filosofa o şeyxe Şamile. Yesli Boq ne poluçit Stalinskuyu premiyu, Şeyx Şamil poluçit. İbo Şeyx zemlyak Baqirova! Qorets!”⁵⁰
+Mirqəzəb əlini stola vurdu: “Stalin skajet kak i çto pisat Heydər Nəcəf oğlu Hüseynov uje poluçil Stalinskuyu premiyu. Ostaetsya podpis Stalina. Yesli ne podpişet, ya tut je podkinu yemu druquyu kniqu naşeqo filosofa o şeyxə Şamile. Yesli Boq ne poluçit Stalinskuyu premiyu, Şeyx Şamil poluçit. İbo Şeyx zemlyak Baqirova! Qorets!”⁵⁰
 
 Şaqqıldaşdılar güldülər. Stalinin sağlığına içdilər.
 
@@ -1162,7 +1162,7 @@ Necə olub bu?
 
 Təfsilatına qulaq as.
 
-Geri sananan tarixin dörd mininci illərinin axırında. QalAğımızın o vaxtki ƏlAğı – “Allah”ı EySar ÜnEv OdAğÜzdən xəbər verib ki, Qreklər onun – EySar ÜnEvin çarmıxa çəkilməyini⁶⁶ Qrek Kesarının adından silib, EyOd OdƏrlərinin özlərinin üstünə yıxırlar, xalq arasında ziddiyyət düşüb, parçalanma var, icmalarda qan, qırğın ola bilər, Qreklərdən gizlin, bir Sar göndərin, ərazini gəzsin, ünümü icmalara çatdırsın... Ulu
+Geri sananan tarixin dörd mininci illərinin axırında. QalAğımızın o vaxtkı ƏlAğı – “Allah”ı EySar ÜnEv OdAğÜzdən xəbər verib ki, Qreklər onun – EySar ÜnEvin çarmıxa çəkilməyini⁶⁶ Qrek Kesarının adından silib, EyOd OdƏrlərinin özlərinin üstünə yıxırlar, xalq arasında ziddiyyət düşüb, parçalanma var, icmalarda qan, qırğın ola bilər, Qreklərdən gizlin, bir Sar göndərin, ərazini gəzsin, ünümü icmalara çatdırsın... Ulu
 
 ⁶⁶ İsraildə “Yəhudi” əqidəsinə görə, ƏlAğ EySar Bağ deyil, EySar ÜnEv (İsay) isə həqiqi Bağ Oğlu sayılır. Odur ki, xristianlıq (“staroxrestyanstvo”) ƏlAğ EySardan çox-çox əvvəllər çarmıxa çəkilmiş başqa bir EySarla bağlıdı. Bağ ƏsƏlMən o vaxt BağSar – “Musa” rütbəsində işləyirmiş. Üç min on səkkizinci ildə HəmOdÜndəki SarEyində SinOd məclisi çağırıb, EySar ÜnEvin Ününü – xəbərini danışıb, deyib SinOd üzvləri – əbədi Sarlar Yer mühitində qocalıblar, ağır xəbərlər eşidə-eşidə icmalar arasında gəzməyə dözməzlər, buna görə də Ulu Bağ təklif eləyib ki, əlli yaşı təzə tamam olan EvƏrimə Sar ÜnAğ (SafAğ İnsan Ünü Hökmdarı) rütbəsi verilib EyOd Sarı təyin edilsin.
 

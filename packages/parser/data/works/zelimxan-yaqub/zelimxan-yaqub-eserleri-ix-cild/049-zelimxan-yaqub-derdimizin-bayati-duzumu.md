@@ -189,7 +189,7 @@ Yaylağam, səndən uzaq.
 Tanrım, necə dözürəm,
 QIRXPİLLƏKƏNDƏN uzaq.
 
-Kəndimız MEŞƏLİDİ,
+Kəndimiz MEŞƏLİDİ,
 Qoynu bənövşəlidi.
 Həsrətdən sərxoş olub,
 Kədərdən nəşəlidi.

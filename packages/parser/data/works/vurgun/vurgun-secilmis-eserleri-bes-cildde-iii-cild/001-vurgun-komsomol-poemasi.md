@@ -323,7 +323,7 @@ Qanadlı nalələr, ahlar, əninlər,
 Qızın xəyalını qaldırıb yenə
 Uçurur göylərin dərinliyinə...
 Bəzən də göylərdə qızartı varsa,
-Üfuqdə bir qızıl şimşək çaxarsa,
+Üfüqdə bir qızıl şimşək çaxarsa,
 Qorxub təbiətin hikmətlərindən
 Humay ahu kimi ürkərək həmən
 Soxulur çadırın küncünə sarı,
@@ -401,7 +401,7 @@ Humay təkayaqlı bir qərinədir.
 Bizə yaşamaq da, ölmək da tanış,
 Bir az da başqa bir aləmdən danış!
 Ömür dedikləri dalğalı bir su...
-Acdır insanların fikrı, duyğusu.
+Acdır insanların fikri, duyğusu.
 Həyatı güldürən dastanlar yarat,
 Varsın da qədrini bilməsin həyat!
 Ağardı saçların, ömrün də yarı;
@@ -651,7 +651,7 @@ Etibar gorməyib bu yazıq qarı,
 Nökərin canıdır ağanın varı.
 - * *
 Qızyetərin qəlbini dönə-dönə dağlayan,
-İşığını söndürub qapısını bağlayan
+İşığını söndürüb qapısını bağlayan
 Uğursuz bir xəbərdən, bir qara faciədən
 Əziz oxucularım, sohbət, açım sizə mən:
 Bütün həyatı boyu onun əkib-biçdiyi,
@@ -953,7 +953,7 @@ Deyərək, Gəray bəy açır məclisi,
 Ona cavab verir başqa birisi:
 - Gəray bəy!
 Deyərək gözlər süzülür
-Əllərdə titrəyən qədəhlər gülur.
+Əllərdə titrəyən qədəhlər gülür.
 - Yaşasın parlaman!
 - Yaşasın millət!
 Açılır ortada bir rəsmi söhbət,
@@ -1032,7 +1032,7 @@ Keçsin öz canından, öz var-yoxundan,
 Tanıyaq onları, bilək yaxından...
 Görək Tanrısına düz çıxan hanı?
 Vetənin uğrunda tökülən qanı,
-Mələkler öz yaşıl qanadlarında
+Mələklər öz yaşıl qanadlarında
 Qaldıracaq göyə, Tanrı yanına -
 Deyib o məsləki kömürdən qara
 Bir göyə boylandı, bir insanlara.
@@ -1168,7 +1168,7 @@ Bəri gəl, ay zalım, bir qucaqlaşaq,
 Unut bu tərsliyi, gəl Allaha bax!
 Bu dünya beş gündür, beşi də qara,
 Pərişan zülffinü sübhdən dara;
-Çıx sinəm üstünə günəşdən əzel,
+Çıx sinəm üstünə günəşdən əzəl,
 Havada quşlan dindirən gözəl! –
 Deyib, Gülpəridən yapışır bərk-bərk,
 Onun gözlərindən zorla öpərək:

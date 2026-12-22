@@ -240,7 +240,7 @@ Gizli qalmaz ən örtülü gizlilər.
 Şah, yazığın gəlsin qızın Mindona,
 Qorxub qaçıb o Yastıdağ dalına,
 Qız paltarı geyindirib oğluna,
-Gizli qalmaz ən örtülu gizlilər.
+Gizli qalmaz ən örtülü gizlilər.
 
 Mən demədim, şahım Sizə qıymadım,
 Dedim, deyim, ançaq ürək qoymadı,

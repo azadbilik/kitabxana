@@ -11,7 +11,7 @@ order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=5708&pno=48'
 status: DRAFT
 ---
-XII əsrin 2-ci yarısında xəlifə bayrağı altında hökumət süren hökmdarların ən qüvvətlisi Azərbaycan atabəyləri idi. Azərbaycan hökuməti üçün yeganə bir rəqib varsa, o da Xarəzmşahlar idi. Əlaəddin Təkiş Xarəzm hökumətinin başına keçdiyi zaman bu mübarizə daha da gücləndi. Sultan Təkiş hər nə olursa olsun, xəlifəyə təsir yetirmək üçün Bağdada yol açmalı idi. Lakin Azərbaycan atabəylərinin coğrafi mövqeyi Sultan Təkişin bu arzularına imkan vermirdi. Azərbaycan, Rey və İraqın, həmçinin coğrafi və strateji üstünlüyün atabəylər əlində olması onlara Bağdadı daima öz nüfuzları altında saxlamağa kömək edirdi.
+XII əsrin 2-ci yarısında xəlifə bayrağı altında hökumət sürən hökmdarların ən qüvvətlisi Azərbaycan atabəyləri idi. Azərbaycan hökuməti üçün yeganə bir rəqib varsa, o da Xarəzmşahlar idi. Əlaəddin Təkiş Xarəzm hökumətinin başına keçdiyi zaman bu mübarizə daha da gücləndi. Sultan Təkiş hər nə olursa olsun, xəlifəyə təsir yetirmək üçün Bağdada yol açmalı idi. Lakin Azərbaycan atabəylərinin coğrafi mövqeyi Sultan Təkişin bu arzularına imkan vermirdi. Azərbaycan, Rey və İraqın, həmçinin coğrafi və strateji üstünlüyün atabəylər əlində olması onlara Bağdadı daima öz nüfuzları altında saxlamağa kömək edirdi.
 
 Azərbaycan atabəyləri istədikləri zaman Bağdadı işğal edər və öz dediklərini xəlifəyə dikdə edə bilərdilər.
 

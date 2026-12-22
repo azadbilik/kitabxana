@@ -24,7 +24,7 @@ Oxu atıb gizlətmişdi o yayı,
 Döyüşlərdə söz üstündür, güc üstün?
 
 Darvidelli ayrılmışdı Turandan,
-Istəyirdi üzülüşsün İrandan,
+İstəyirdi üzülüşsün İrandan,
 Heç bilmirdi tutsun kimdən, hayandan,
 Döyüşlərdə söz üstündür, güc üstün?
 

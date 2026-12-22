@@ -75,7 +75,7 @@ Ana könlü çırpıntıda, qorxuda.
 10 ildir ki, bala yükü dalında,
 Yastıdağın ətəyində, yalında,
 Nə yazılıb bu uşağın alnında,
-Ana könlu çırpıntıda, qorxuda.
+Ana könlü çırpıntıda, qorxuda.
 
 ***
 

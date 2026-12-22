@@ -61,7 +61,7 @@ Bəbir bu sözlərin mənasını yaxşı anladı və dərdli-dərdli ah çəkib:
 
 – Sınıq ürəklə yaşamaq çox çətin olur.
 
-– Elədi, ağa. O yaşamaq deyil daha, sürünməkdi, ağa! — Heybətəlinin ürəyi dolu idi; yeri gəlmişdi, danışmaq istəyirdi. Bəbir düşünürdü ki, insan həyatında hələ nə qədər naqisliklər, kamil olmayan cəhətlər var. İnsan yaşadığı cəmiyyətin bir parçasıdı, təmiz güzgüsüdür. Onun yaxşılıqları, pislikləri, ədalətsizliyi, əsəbiliyi, xoşbəxtliyi insanın ürəyində, mənliyində, rəftarında əks olunür. Əsəbi cəmiyyətin adamları əsəbi, nizamsız cəmiyyətin adamları intizamsız, bərabərlik üstündə bərqərar olan cəmiyyətin adamları bərabər və xoşbəxt olurlar.
+– Elədi, ağa. O yaşamaq deyil daha, sürünməkdi, ağa! — Heybətəlinin ürəyi dolu idi; yeri gəlmişdi, danışmaq istəyirdi. Bəbir düşünürdü ki, insan həyatında hələ nə qədər naqisliklər, kamil olmayan cəhətlər var. İnsan yaşadığı cəmiyyətin bir parçasıdı, təmiz güzgüsüdür. Onun yaxşılıqları, pislikləri, ədalətsizliyi, əsəbiliyi, xoşbəxtliyi insanın ürəyində, mənliyində, rəftarında əks olunur. Əsəbi cəmiyyətin adamları əsəbi, nizamsız cəmiyyətin adamları intizamsız, bərabərlik üstündə bərqərar olan cəmiyyətin adamları bərabər və xoşbəxt olurlar.
 
 Bizim cəmiyyətimiz qeyri-bərabərlik əsasında qurulub; ona görə biri ağadı, yüzü qul, nökər. Ona görə də ağalar qulların, nökərlərin qəlbini qırıblar həmişə, qıracaqlar da. Nə qədər ki belə davam edir, qıracaqlar da, bəli! Onlar buna adət etdiklərindən, bəzən, fərqinə varmadan, öz övladlarının da qəlbini sındırırlar, mənliyini tapdalayırlar!
 

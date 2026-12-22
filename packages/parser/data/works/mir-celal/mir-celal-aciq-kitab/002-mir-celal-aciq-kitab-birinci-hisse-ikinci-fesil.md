@@ -20,11 +20,11 @@ Gəldiyevin işləri öz qaydasınca gedirdi. Anbardan ağ, dolu torbalar azalı
 
 Güman eləməyin ki, indiyə qədər Gəldiyevə məsləhət demir, öyrətmirdilər. Yox! Hər dəfə, əl boyda qəbzlərə, ya dilucu tapşırığa, anbar açdırıb taxıl buraxanacan Gəldiyevin canı boğazına yığılırdı. Nə hesabdar yazır, nə anbardar buraxır, nə də fəhlə taya yaxın gəlirdi. Hamısı nəm-nüm ilə tərpəşirdilər: "Canım, sabah kim cavab verəcək? Ordersiz- mordersiz, hesabsız-kitabsız bu taxıl hara gedir?.."
 
-Gəldiyev hirslənirdi, partiya kitabçasını çıxarıb sol ovcunda tutur, sağ əli ile meşin cildə elə şappıldadırdı ki, eşiden dik atılırdı:
+Gəldiyev hirslənirdi, partiya kitabçasını çıxarıb sol ovcunda tutur, sağ əli ile meşin cildə elə şappıldadırdı ki, eşidən dik atılırdı:
 
 – Bu cavab verəcəkdir ey, bu! Qaragöz bileti cibində gəzdirən oğlan atveçatdır! Sizin qarnınıza niyə sancı dolur? Sizə deyilir: ver, ver! Daha uzun müşərrəf lazım deyil. Daverit eləyib bizi bura qoyublar!
 
-Gəldiyevin hərbə-zorbasından qorxan da olurdu. Əl-qolu gəlməyən, çəkilib mat-məəttəl qıraqda dayanan da olurdu. Xoruz kimi kişi ilə döş-döşə gələn, ora-bura yazan da herdən tapılırdı. Ancaq Gəldiyevin arxası möhkəm idi. Atalar yaxşı deyib: "Arxalı köpek qurd basar!". Artıq-əskik danışanlar haqqında, görürdün, Geldiyev zəng elədi, danışdı, sonra əmr verib başmaqlarını bayırda qoydu.
+Gəldiyevin hərbə-zorbasından qorxan da olurdu. Əl-qolu gəlməyən, çəkilib mat-məəttəl qıraqda dayanan da olurdu. Xoruz kimi kişi ilə döş-döşə gələn, ora-bura yazan da herdən tapılırdı. Ancaq Gəldiyevin arxası möhkəm idi. Atalar yaxşı deyib: "Arxalı köpək qurd basar!". Artıq-əskik danışanlar haqqında, görürdün, Geldiyev zəng elədi, danışdı, sonra əmr verib başmaqlarını bayırda qoydu.
 
 Gəldiyev işini elə qurmaq istəyirdi ki, əlinin altındakılar "yumurta yükü aparsınlar". Bu zabitə bəzilərinin lap xoşuna gəlirdi.
 
@@ -34,7 +34,7 @@ Ona elə gəlirdi ki, bu qəzet, tənqid, yoxlama-filan hamısı əvvəlcədən 
 
 Rayonda bir hadisə oldu. Ondan sonra Gəldiyevin gözlərindən pərdə çəkildi. Etiqadları da altına su düşən divar kimi uçulub töküldü.
 
-Hadise deyəndə, böyük düşməsin, rayon icraiyyə komitəsi sədrinin İskəndər adlı bir katibi var idi. Avadanlıq üstündə müəllim ilə sözləri çəp gəlmişdi. Katib müəllimə demişdi: "Xuliqan!"
+Hadisə deyəndə, böyük düşməsin, rayon icraiyyə komitəsi sədrinin İskəndər adlı bir katibi var idi. Avadanlıq üstündə müəllim ilə sözləri çəp gəlmişdi. Katib müəllimə demişdi: "Xuliqan!"
 
 Müəllim başını aşağı salıb getmişdi. Qıraqdan baxanlar müəllimin qorxaqlığına gülmüşdülər, bəziləri də demişdi: "Hökumətdir, qorxmasın, nə eləsin!".
 
@@ -48,7 +48,7 @@ Müəllim dedi:
 
 – Rəsmi niyə?
 
-– Cibində kitabçan-zadın var da, kommunist sayılırsan, gərək yadında ola ki, insan şəxsiyyətini bizim ölkədə uca tuturlar. Vətənimiz belə olmasaydı, mən baş götürüb diyarbadiyar gedərdim. Mənim üçün izzeti-nəfs hər şeydən əzizdir. Öz şərəfini qorumayan nə vətənin, nə də xalqın şərəfini qoruyar. Bizim ölkedə heç kəsə ixtiyar verilməyib başqasını təhqir eləsin. Məhkəmə mənim ərizəmə ədalətlə baxmalıdır. Arxaynıam ki, baxacaqdır. Siz katibinizin sözünü qulaqardına verirsinizsə, bu da sizin öz işinizdir.
+– Cibində kitabçan-zadın var da, kommunist sayılırsan, gərək yadında ola ki, insan şəxsiyyətini bizim ölkədə uca tuturlar. Vətənimiz belə olmasaydı, mən baş götürüb diyarbadiyar gedərdim. Mənim üçün izzeti-nəfs hər şeydən əzizdir. Öz şərəfini qorumayan nə vətənin, nə də xalqın şərəfini qoruyar. Bizim ölkədə heç kəsə ixtiyar verilməyib başqasını təhqir eləsin. Məhkəmə mənim ərizəmə ədalətlə baxmalıdır. Arxaynıam ki, baxacaqdır. Siz katibinizin sözünü qulaqardına verirsinizsə, bu da sizin öz işinizdir.
 
 İsmiyev müəllimi lağa qoydu. Gəldiyev də qəh-qəh çəkdi:
 

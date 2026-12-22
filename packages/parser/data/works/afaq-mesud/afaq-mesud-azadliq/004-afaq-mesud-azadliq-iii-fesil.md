@@ -766,7 +766,7 @@ Qalstukunu çəkib düyününü bərkitdi:
 O gəlməmişdi…
 Ayağa qalxıb:
 
-– Bir də hamınıza «xoş gəlmisiniz» deyirəm, - dedi, sonra stolun arxasında boş qalan iki kresloya baxa-baxa, yenə bir neçə ay bundan əvvəl şəhərdən uzaq kazarmada törədilən bədnam qardaş qırğınından, tökülmüş günahsız qanların yerdə qalmayacağından, bu qanlı faciəni törədənlərin ağır cəzaya məhkum ediləcəklərindən, ölkənin ağır ictimai-siyasi durumundan, ümumxalq mənafeyi üçün görüləsi vacib işlərdən danışdi.
+– Bir də hamınıza «xoş gəlmisiniz» deyirəm, - dedi, sonra stolun arxasında boş qalan iki kresloya baxa-baxa, yenə bir neçə ay bundan əvvəl şəhərdən uzaq kazarmada törədilən bədnam qardaş qırğınından, tökülmüş günahsız qanların yerdə qalmayacağından, bu qanlı faciəni törədənlərin ağır cəzaya məhkum ediləcəklərindən, ölkənin ağır ictimai-siyasi durumundan, ümumxalq mənafeyi üçün görüləsi vacib işlərdən danışdı.
 
 Uzun illərdən bəri istənilən mövzuda saatlarla sözləri mirvarini sapa düzən tək, məntiqi ardıcıllıqla düzə-düzə söylədiyi nitqlər zamanı paralel olaraq, dediklərinə dəxli olmayan digər mətləbləri çözələmək bacarığı, ölkəyə rəhbərlik etdiyi dövrlər, ondan daha sonrakı daha gərgin dövrlər – Rusiyanın aparıcı vəzifələrində çalışdığı mürəkkəb zamanlar qazandığı unikal vərdişlərdən biri, bəlkə də, ən mühüm əhəmiyyətlisi idi…
 
@@ -840,7 +840,7 @@ Televizorda «Xəbərlər» proqramının gecə buraxılışı gedirdi. Diktor h
 
 Reportaj onun iri addımlarla binaya daxil olmasından başladı. Üzü iri planda göründü. Sonra iri planda bir-bir onun nitqinə qulaq asanların üzləri görünməyə başladı. İnsanlar qulaq asmaqdan çox, elə bil ona tamaşa edirdilər...
 
-Kreslonun kürəkliyinə söykənib əllərini ovuşdurdu. Əlınin biri o birindən isti idi.
+Kreslonun kürəkliyinə söykənib əllərini ovuşdurdu. Əlinin biri o birindən isti idi.
 Televizorda indi də üzüm tarlalarını göstərirdilər…
 
 Bu həftə ərzində həll etməli olduğu işləri, gedəcəyi yerləri, görüşəcəyi adamları, söyləyəcəyi nitqləri yadına salıb ürəyini bulandırdı.

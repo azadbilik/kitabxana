@@ -173,11 +173,11 @@ Sərdar Rəşid söhbəti dəyişərək:
 
 – Xeyr, ağa, vaqedə də mən sizə elə ərz eləmədim ki, siz məndən rəncidəxatir olasınız. Gərək siz özünüz mənim şərəfimi və namusumu müdafiə edəsiniz. Axı mən böyük bir məmləkətin valisi və başı hesab olunuram. Siz mənim adi bir təbrizli ilə qohum olmağıma gərək razı olmayasınız. Qoy mənim bacım Mahrunun ətəyini buraxsın, onun üçün haradan istəyirsən mən qız tapıb evləndirim.
 
-– Sizin səhviniz də orasındadır ki, Mahrunu özünüzə bacı hesab edirsiniz. Halbuki biz haman bacı-qardaşlığın tarixini çox gözəl bilirik. Sizin səadətiniz, sizin nüfuzunuzun korlanmaması onu öz evinizdən bir bacı kimi ərə verməyinizdədir, biləks, ona bacı deyərək gecələr yatağina hücum etməklə öz nüfuzunuzu düşürə bilərsiniz. Hərgah biz sizin namusunuzu müdafiə etmək istəməsəydik, lap günü sabah sizin o qıza rəva gördüyünüz alçaqlığı ifşa edər və sizin Təbrizdə qalmağınıza imkan verməzdik. Biz sizin namusunuzu müdafiə etmək istəməsəydik, İraidanın sizin evinizdən köçüb getdiyi zaman qoyduğu məktubu bütün Təbriz xalqına elan edərdik, çünki siz zavallı qıza evlənərək onu başqalarına da təqdim edirsiniz. Hazırda məktub bizim əlimizdə qalmırmı?
+– Sizin səhviniz də orasındadır ki, Mahrunu özünüzə bacı hesab edirsiniz. Halbuki biz haman bacı-qardaşlığın tarixini çox gözəl bilirik. Sizin səadətiniz, sizin nüfuzunuzun korlanmaması onu öz evinizdən bir bacı kimi ərə verməyinizdədir, biləks, ona bacı deyərək gecələr yatağına hücum etməklə öz nüfuzunuzu düşürə bilərsiniz. Hərgah biz sizin namusunuzu müdafiə etmək istəməsəydik, lap günü sabah sizin o qıza rəva gördüyünüz alçaqlığı ifşa edər və sizin Təbrizdə qalmağınıza imkan verməzdik. Biz sizin namusunuzu müdafiə etmək istəməsəydik, İraidanın sizin evinizdən köçüb getdiyi zaman qoyduğu məktubu bütün Təbriz xalqına elan edərdik, çünki siz zavallı qıza evlənərək onu başqalarına da təqdim edirsiniz. Hazırda məktub bizim əlimizdə qalmırmı?
 
 Sərdar Rəşid öz qarşısında kimin oturduğunu dərhal hiss etdi, söhbət və şivəsini dəyişərək, məni aldatmağa başladı:
 
-– Biz həmişə sizə müxlis olmuşuq, siz o qızın sözlərinə baxmayin, o atabir, anabir bacımdır. Lakin onun əqli naqisdir. Naqis olmasaydı, rusun birisinə ərə getməzdi.
+– Biz həmişə sizə müxlis olmuşuq, siz o qızın sözlərinə baxmayın, o atabir, anabir bacımdır. Lakin onun əqli naqisdir. Naqis olmasaydı, rusun birisinə ərə getməzdi.
 
 Rus və ingilis konsulları salona girdi, ziyafət təntənəsi başlandığı üçün söhbətimiz yarımçıq qaldı.
 

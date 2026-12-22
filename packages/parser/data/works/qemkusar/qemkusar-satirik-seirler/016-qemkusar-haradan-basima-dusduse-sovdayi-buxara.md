@@ -17,7 +17,7 @@ Yandırdı mənİ vezi-qemefzayı-Buxara.
 
 Hirslendim, acmdırn, özümü odlara yaxdım,
 Fövri götürüb, gözlərimə eynəyi taxdım,
-Məktublan açdım, oxudum, sözlerə baxdım,
+Məktublan açdım, oxudum, sözlərə baxdım,
 Gördüm ki, fezihetdi sərapayi-Buxara.
 
 Sartlar, tekeler, pirü cavan həpsi müəmməm,
@@ -38,11 +38,11 @@ Zilletdə, səfaletdə yaşar bircə müsəlman,
 Qazİləri hər məhkəmədə almada rüşvət,
 Hükkam eləyib həpsi qan içməkliye adət,
 Mozlumdu, məflukdu hər yerdə rəiyyət,
-Bilmem necə təqrir eləyim, vay, Buxara!
+Bilməm necə təqrir eləyim, vay, Buxara!
 
 İran demə, İranda genə cüzi ədəb var,
 Misr əhli maariflidi, çün başqa səbəb var,
-Tunisdə, Sudanda nə qədr vəhşi əreb var,
+Tunisdə, Sudanda nə qədr vəhşi ərəb var,
 Pisdir hamtsından genə min pay Buxara,
 
 Sağ idi Əhod xan, var ıdi başqa əvalim,
@@ -51,7 +51,7 @@ Məhv oldu ədalət dəxi, başlandı məzaüm,
 Can çıxdı, fəqət qaldı həyulayi-Buxara.
 
 Vaxtında o mərhum elədİ her işə iqdam,
-Her şehri gəzib tutmadı bir ölkedə aram,
+Her şehri gəzib tutmadı bir ölkədə aram,
 Əlhəq o kişi, qıldı uşaqbazlığın İtmam,
 Sürdü kefmi, soylədi oxqay, Buxara.
 

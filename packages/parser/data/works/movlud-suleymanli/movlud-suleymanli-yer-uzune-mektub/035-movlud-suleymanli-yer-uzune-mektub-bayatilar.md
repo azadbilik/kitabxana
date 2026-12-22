@@ -19,7 +19,7 @@ Diri ayrılmışım gəl.
 
 Armud ağacı haça,
 Əlim dolaşdı saça.
-Iyid ona deyərəm,
+İyid ona deyərəm,
 
 Sevdiyin ala qaça...
 

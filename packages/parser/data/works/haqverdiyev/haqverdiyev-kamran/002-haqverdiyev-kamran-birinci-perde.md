@@ -17,7 +17,7 @@ status: DRAFT
 
 **Birnəfərcavan** (bir qocaya). Əmi can, bu süpürgəçilər nə üçün böylə ciddi-cəhd ilə küçəni süpürürlər? Küçənin bu səhər süpürülüb sulandığını gözümlə gördüm.
 
-**Qoca**. Bala, müctəhid ağa indi gəlib buradan məscidə gedəcəkdir. Küçəni süpürməkdən məqsəd budur ki, ağanın ulağının ayağının altında qarışqalar qalıb qırılmasınlar. Ağanın mübarək vücudundan bir zinəfsə, hətta qarışqaya da gərək əziyyət və azar toxunmasın. Eşitməyibsənmi Firdovsi yazır: Meyazar muri ki danəkeş əst, ke can barədə cane şirin xoş əst.
+**Qoca**. Bala, müctəhid ağa indi gəlib buradan məscidə gedəcəkdir. Küçəni süpürməkdən məqsəd budur ki, ağanın ulağının ayağının altında qarışqalar qalıb qırılmasınlar. Ağanın mübarək vücudundan bir zinəfsə, hətta qarışqaya da gərək əziyyət və azar toxunmasın. Eşitməyibsənmi Firdovsi yazır: Meyazar muri ki danəkeş əst, ke can barədə canə şirin xoş əst.
 
 **Cavan**. Eşitmişəm, bilirəm gözəl kəlamdır. Ancaq bir məsələ var, onu mənə başa salın.
 

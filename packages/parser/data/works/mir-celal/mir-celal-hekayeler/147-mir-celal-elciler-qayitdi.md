@@ -90,7 +90,7 @@ Mirzərəhman: "Bismillah" deyib, həyətə girdi, onun dalınca da yoldaşları
 
 – Bu şəhər qayda-qanununu mən yaxşı bilmirəm. Bir də ki, oğlanın atası yerində Mirzərəhmanın danışmağı münasib olar. Elə söhbəti siz başlayın, biz də köməkləşərik, - dedi.
 
-Mirzərəhman elçilik işinin şərəfıni də, məsuliyyətini də bilirdi. Zarafat deyil, iki canın birləşməyi, ailə qurmağı, məhəbbətin qələbəsi kimi bir işə bais olmaq bizim zəmanəmizdə hər bir insan üçün xeyir işdir. Burada gərək söz biləsən, fənd biləsən, mərifət, ədəb-ərkan ilə danışmaq biləsən. Gərək elə olsun ki, müqabil tərəfdə oğlana rəğbət, hörmət oyansın...
+Mirzərəhman elçilik işinin şərəfini də, məsuliyyətini də bilirdi. Zarafat deyil, iki canın birləşməyi, ailə qurmağı, məhəbbətin qələbəsi kimi bir işə bais olmaq bizim zəmanəmizdə hər bir insan üçün xeyir işdir. Burada gərək söz biləsən, fənd biləsən, mərifət, ədəb-ərkan ilə danışmaq biləsən. Gərək elə olsun ki, müqabil tərəfdə oğlana rəğbət, hörmət oyansın...
 
 İlyas müəllim kimi kamil bir adamın bu işi öhdəsinə götürməməyi Mirzərəhmanın əndişəsini daha da artırdı. İndi o, ürəyində fikirləşir, plan tökür, söz öyrənirdi ki, məclisdə qabiliyyətli çıxsın.
 

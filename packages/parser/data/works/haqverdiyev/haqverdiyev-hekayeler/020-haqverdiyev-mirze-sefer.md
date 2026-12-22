@@ -221,7 +221,7 @@ Sabahı gün Mirzə naçalnikdən izn alıb məktəb müdirinin yanına getdi. M
 
 – Mən kənardan gəlmiş bir adamam, başım ancaq məktəbin işlərinə məşğuldur. Uşaqların atalarının vəziyyətləri mənə məlum deyil, məlum olsa da, mənim əlimdən bir iş gəlməz, sizin oğlanlarınız hər İkisi yaxşı oxuyurlar. Onların məktəbdən çıxarılmalarına mən çox əfsus edirəm. Mən sizə məsləhət görürəm, gedib cəmiyyətin sədri Həsən ağa ilə görüşəsiniz. Iş onun əlindədir.
 
-Məlum oldu ki, Mirzə Səfərin Həsən ağanın qohumu ilə rəftarı ağanın qulağına çatıb, o da qeyzlənib cəmiyyəti-xeyriyyə iclasında deyibdir ki, Mirzə Səfərin vəziyyəti mənə aydın məlumdur və uşaqlarını öz xərci ilə oxutmağa onda imkan var. Iclasdan çıxanda üzvlərdən biri Həsən ağadan xəbər aldı:
+Məlum oldu ki, Mirzə Səfərin Həsən ağanın qohumu ilə rəftarı ağanın qulağına çatıb, o da qeyzlənib cəmiyyəti-xeyriyyə iclasında deyibdir ki, Mirzə Səfərin vəziyyəti mənə aydın məlumdur və uşaqlarını öz xərci ilə oxutmağa onda imkan var. İclasdan çıxanda üzvlərdən biri Həsən ağadan xəbər aldı:
 
 – Ağa, Mirzə Səfər yazıq deyilmi, biz hamımız onun vəziyyətinə bələdik, bu zülmü onun haqqında gərək siz etməyəydiniz.
 

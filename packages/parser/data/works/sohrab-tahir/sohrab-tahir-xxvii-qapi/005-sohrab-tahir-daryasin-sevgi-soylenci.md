@@ -135,7 +135,7 @@ Döyüş, barış çağı qoru yerini.
 
 Deyirlər ki, burda Turpar əli var,
 Ağılanıb düşüb ölü adamlar,
-Başsız qalıb, tək qalıbdir Mindiyar,
+Başsız qalıb, tək qalıbdır Mindiyar,
 Döyüş, barış çağı qoru yerini.
 
 Tunq özünü yetirincə gec olub,

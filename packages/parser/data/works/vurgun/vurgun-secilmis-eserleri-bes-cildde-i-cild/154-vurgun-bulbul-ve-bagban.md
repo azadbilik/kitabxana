@@ -82,7 +82,7 @@ Doğma oylağımdır bu daş, bu torpaq,
 Anamdır, yuvamdır bu gül, bu yarpaq.
 Mən burdan almışam şeri, ilhamı,
 Andıma, əhdimə şahiddir hamı.
-Azaddır ilhamım, azaddir səsim,
+Azaddır ilhamım, azaddır səsim,
 Mən burdan ayrılsam, donar nəfəsim.
 Get alçaq! Dediyin böbtandır mana,
 Doğma balasını atarmı ana".

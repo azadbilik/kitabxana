@@ -26,7 +26,7 @@ Aşıq olan yerdə elin nə dərdi?!
     -I**
 Yazdır, təbiətdə coşqun bir ahəng,
 Dərələr rəngbərəng, dağlar rəngbərəng.
-Hönkürub ağlayır göydə buludlar,
+Hönkürüb ağlayır göydə buludlar,
 Yerdə gülümsəyir çiçəklər, otlar.
 Baharın eşqilə çırpınır hər gənc,
 Yazdır, gəlin kimi bəzənmiş Xələnc.
@@ -61,15 +61,15 @@ Bilsə anam məni, abırdan eylər.
     -D u m a n**
 Mən neçin tələsik bura yüyürdüm?
     -S ə r i n**
-Yetər ki, bir qədər uzünu gördüm.
+Yetər ki, bir qədər uzunu gördüm.
     -D u m a n**
-Bəs haçan göruşək?
+Bəs haçan görüşək?
     -S ə r i n**
 Gecə gələrsən,
 Burda, burda səni gözləyərəm mən.
 Ey baba torpağı, ey köhnə Bərmək,
 Çətindir şerimdə ruhunu görmək.
-Düşmuş kitablara hansı mənzərən,
+Düşmüş kitablara hansı mənzərən,
 Bir sirr sandığıdır hər məchul dərən.
 Xilqətin füsunlu həyəcanları,
 Sevda məhəlləri, görüş anları,
@@ -583,7 +583,7 @@ Baxınız, Quşçuda böyuk bir təlaş…
 Duman tərəfindən vurulmuş Dadaş.
 Mahal pristavı, şişman kəndxuda,
 Dadaşın qardaşı, qohum-əqrəba.
-Sürdulər atları Xələncə sarı.
+Sürdülər atları Xələncə sarı.
 Acıqlı gözləri, sərt baxışları
 Yanırdı, cəhənnəm kimi yanırdı,
 Hirsli ürəkləri alovlanırdı.
@@ -831,7 +831,7 @@ Dumanın məclisə: – Çox gözəl! – deyə,
 Başladı ürəyi bərk döyünməyə,
 Boynunu buraraq çıxdı dişarı,
 Gecənin son bahar qaranlıqları
-Içindən keçərək evə yetişdi,
+İçindən keçərək evə yetişdi,
 Özü bilməyirdi bu iş, nə işdi.
 "Şəhərə getməkmi?" – Soraraq Duman,
 Düşünür qəlbində…
@@ -921,7 +921,7 @@ Baxıb saldı saza acı bir nəzər.
 Yarın sorğu-sual olacaqmıdır?
 Əlbəttə, olacaq, buna sözmü var?"
 Başında dolaşıq böyük suallar,
-Gözundə çəhənnəm-cənnət qorxusu,
+Gözündə çəhənnəm-cənnət qorxusu,
 İnkirin-minkirin çətin sorğusu…
 Amandır, sazını sındırma, aşıq,
 Onu bir yar kimi bağrına bərk sıx!

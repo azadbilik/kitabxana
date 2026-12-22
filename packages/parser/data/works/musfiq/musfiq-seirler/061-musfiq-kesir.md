@@ -19,7 +19,7 @@ O deməkdir ki, bu göylərdə bizi
 Gözləyirkən yeni dünya bəhsi,
 Bir kilid bağlanacaq ağzımıza.
 O deməkdir ki, bu benzin dursa
-Işləyən hızlı saatlar duracaq;
+İşləyən hızlı saatlar duracaq;
 Fabrikin qəlbi də tənbəl vuracaq.
 Benzinin varlığıdır varlığımız,
 Benzinin darlığıdır “darlığımız”.

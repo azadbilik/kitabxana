@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Ol gün ki çıxdı Şişede meydana dördaşıq,
-Qoydu tamam evleri viranə dördaşıq.
+Qoydu tamam evləri viranə dördaşıq.
 
 Qartın qumarı adət idi, gərçi köhnədən,
 Indi düşübdü dəb, vəli, hər yanə dördaşıq.
@@ -31,12 +31,12 @@ Anlarsan onda kim, deyil əfsanə dördaşıq.
 Oradan yayıldı Gəncəyə, Şirvanə dördaşıq.
 
 Yox Üzgə yerdə mərifət əhli olan kimi,
-Min cür oyun bilir, nə ki bir dane dordaşıq.
+Min cür oyun bilir, nə ki bir danə dordaşıq.
 Yox eylə məclis, orda qumar oynamlmasm,
 Ya kart gərək ola, ya da firlana dördaşıq.
 
 Olmaz əvəz bu dördaşığa başqa bir oyusı,
-Layiqdi bes ki her bəye, hər xane dördaşıq.
+Layiqdi bes ki her bəyə, hər xane dördaşıq.
 Qanmaz yeqindir oynamayan neşəsin onun,
 Her yol atanda ruh verir, cana, dördaşıq.
 

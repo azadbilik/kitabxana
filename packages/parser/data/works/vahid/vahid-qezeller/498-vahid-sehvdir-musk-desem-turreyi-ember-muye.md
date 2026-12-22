@@ -25,7 +25,7 @@ Mən edir eşqdən üşşaqini, bilmir səbəbin,
 Zahidi-qafilə bax, gör nə gedib uyquyə!
 
 Dilbəra, baxma çox ayinədə əksi-rüxinə,
-Tuti göftarə gəlir, baxsa əgər güzguyə.
+Tuti göftarə gəlir, baxsa əgər güzgüyə.
 
 Pasiban olmuş o gənci-ruxinə xali-siyah,
 Tapşırıbsan niyə cənnət açarın hinduyə?

@@ -16,7 +16,7 @@ Beş gündü cahan, dövləti neylərsən əmoğlu?
 Elmi, hünəri, sənəti neylərsən, əmoğlu?
 Ölç kölgəni gündüz, gecə bax ulduza, ayə,
 Kafər qayıran səati neylərsən, əmoğlu?
-Bozbaş dediyin başə bəla, cane xətərdir,
+Bozbaş dediyin başə bəla, canə xətərdir,
 Yat, dur səhər olsun, əti neylərsən, əmoğlu?
 Üryan gələcək məhşərə məxluq təmamən,
 Alma nisiyə, xələti neylərsən, əmoğlu?

@@ -194,7 +194,7 @@ Bulud-bulud alışdı.
 Göy titrədi, yer əsdi.
 Şeytan da bunu bildi,
 Şeytana da bu bəsdi.
-Keyfı duruldu bir də
+Keyfi duruldu bir də
 Şeytan gülür, oynayır,
 Aran sel-su içində,
 Dağ-dərələr qaynayır.

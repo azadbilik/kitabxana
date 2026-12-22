@@ -231,7 +231,7 @@ perspektiviniz vardır, - dedi.
 - Bəlkə Türkiyəyə gedəsiniz? - dedi.
 - Hm.„ - deyə bir az düŞündüm, sonra, - bəli, - dedim. - Artıq Türkiyə ilə
 tam anlaŞmıŞ vəziyyətdəsiniz... Bəlkə də mənim oraya getməyimə bir maneə
-yoxdur. Icazə versəniz bundan məmnuniyyətlə istifadə edərəm, nə deyirsiniz?.. -
+yoxdur. İcazə versəniz bundan məmnuniyyətlə istifadə edərəm, nə deyirsiniz?.. -
 deyə cavab verdim.
 - Stalin dərhal qalxdı. Bığlarını buraraq otağın içində o tərəf - bu tərəfə
 gedərək...
@@ -429,7 +429,7 @@ aclıq olmuŞdu. Buralarda öz əzizlərini yeyən insanların olması danıŞı
 Deyirdilər ki, qida maddəsi olan torpağı bölüŞdürə bilməmək üzündən
 kəndlilər silahlanaraq bir-birinin üstünə hücum çəkmiŞlər... Aclığın
 doğurduğu səfalət haqqında bu cür tükürpədici təfsilat ağızdan-ağıza
-təkrarlanıb gedirdi. Inqilabi hadisələr və vətəndaŞ müharibəsinin bir
+təkrarlanıb gedirdi. İnqilabi hadisələr və vətəndaŞ müharibəsinin bir
 nəticəsi olaraq yaranmıŞ bu səfalət üzündən iyirmi milyona yaxın adam
 ölüb getmiŞdi.
 Qəhətzədələrə yardım məqsədi ilə Moskvada yaŞayan bəzi ictimai xadimlər

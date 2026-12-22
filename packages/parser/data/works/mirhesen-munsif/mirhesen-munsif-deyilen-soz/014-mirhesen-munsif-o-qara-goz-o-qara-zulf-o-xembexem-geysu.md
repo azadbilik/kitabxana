@@ -17,7 +17,7 @@ Yıxarlar aləmi artırsalar, yəqindir bu.
 Düşüb camalına xal, tapdı min qiymət
 Əhaliyü həbəşü zəngbar ilə hindu.
 
-Əgər qoyam başımi asitanının daşına,
+Əgər qoyam başımı asitanının daşına,
 Belə xəyal edərəm başım altda var pərqu.
 
 Oxurlar nəğmə əgər gülsitanda bülbüllər,

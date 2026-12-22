@@ -224,7 +224,7 @@ Nizami, bilirsən zamandır daha,
 Yerdə şaha inan, göydə Allaha.
 Mən də qocalmışam, – qarışmış halım,
 Sarayım, dövlətim, cahi-cəlalım
-Rövneq verəcəkdir sənətinə, gəl!
+Rövnəq verəcəkdir sənətinə, gəl!
 Gəl, qoyaq birlikdə sənətə təməl.
 Mən bizim ellərə atayamsa, gər,
 Sən oğul olmaqdan çəkməzsən zərər.

@@ -80,7 +80,7 @@ Peyğəmbər-i əqlrast cəbril.
 Noh daire-ra por əz nəva kərd.
 
 Mən k-an honər-e homay didəm
-Çun saye bebal-e u pəridəm.
+Çun sayə bebal-e u pəridəm.
 
 (”O gözəl sözlü adam məram anladarkən, ağıl peyğəmbərinə Cəbraildir: qələmin neyini nəva ilə dolduran kimi doqquz təbəqəli göyləri öz avazı ilə doldurdu; mən onun Hümaya xas olan hünərini (sənətini) görcək, bir kölgə kimi uçub onun qanadına qondım”).
 
@@ -133,7 +133,7 @@ Qoft an soxəni ke qoftəni bud,
 Soft an qohəri ke softəni bud.
 
 Hər quş ze nəzm-e ust por dor,
-Hər pənce ze Pənc-gənc-e u por.
+Hər pəncə ze Pənc-gənc-e u por.
 
 Gənc-e do cəhan nesar-e u bad,
 Gəncur-e do koun yar-e u bad!
@@ -478,7 +478,7 @@ Dr.Vilhelm Baxer 1871-ci ildə çap etdiyi əsərində  İran klassiklərinin ə
 Nizami haqqında son zamanlarda müxtəlif Avropa dillərində bir sıra monoqrafiyalar və tərcümələr çap edilib yazılmışdır. Bunların içərisində P.Horn, 1925-ci ildə Berlində nəşr etdiyi əsərində  Nizami şerinin misilsiz dolğunluğunu belə təsvir edir: “Qraf Şaks “Leyli və Məcnun” şairinin misilsiz həssaslığını alman dilində etdiyi nəfis tərcümələrində əks etdirə bilmişdir. Bu beytlərdə tərənnüm olunan sevginin Qərbi Avropanın orta əsrlər məhəbbət hekayələrinə bənzədiyi bilavasitə gözə çarpır; bu, yəni Qərbi Avropaya orta əsrlərdə məhəbbət hekayələri, şübhəsiz, Şərqdən gəlmiş və çox güman ki, həmin janr Qərbi Avropaya ərəb İspaniyası yolu ilə keçmişdir”. P.Horn da üslub baxımından Nizamini Firdovsidən üstün tutur və aralarındakı fərq “yerdən göyə qədərdir” – deyə öz fikrini tamamlayır. Alim ayrıca qeyd edir ki, Nizami iranlılar tərəfindən “mənzum roman sahəsində sevilən yeganə ustad”dır.
 
 H.Ritter Praqa şərqşünaslıq institutu hesabına nəşr edilib yayılan “Həft peykər” mətninə yazdığı müqəddiməsində Nizami sənətkarlığını (daha əvvəllər çap etdiyi “Bildensprache des Nizamis” əsərində qeyd etdiyi kimi) təhlil edərək yazır: “Nizami yalnız öz dövründəki şer dilinə məxsus ifadə tərzinə hakim olmaqla qalmamış, eyni zamanda – bu daha qiymətlidir – bu sənəti öz əsərlərinin varlığını təşkil edən fikirlərinə xidmət etdirməyi də bacarmışdır. Sənətkarlıq baxımından “Həft peykər” şairin ən dolğun bir əsəri olduğu halda, burada sənət sənət üçün işlədilməmiş və şairlik məharəti sadəcə olaraq zövq əhli olan şer həvəskarlarının gözlərini qamaşdırmaq üçün sərf edilməmişdir: yalnız əsərin məzmunu bu ecazkar, parlaq formanı zəruri etmişdir. Bu forma o məzmuna uyğun gəldiyi üçün təbii surətdə öz-özündən yaranmışdır. Belə ki, forma pozulmadan yaymaq istədiyi fikri qüvvətləndirmək prinsipini yüksək bir surətdə həyata keçirmişdir”.
-Ingiliscə Nizami haqqında müxtəlif tədqiqlər və əsərlərindən bir çox tərcümələr vardır.
+İngiliscə Nizami haqqında müxtəlif tədqiqlər və əsərlərindən bir çox tərcümələr vardır.
 
 Bunların hamısını burada qeyd etmək cızdığımız plan çərçivəsinə sığmaz; məhz buna görə də yalnız adlı-sanlı müəlliflərdən bir neçəsinin şair haqqındakı rəy və fikirlərini göstərməklə kifayətlənirik.
 

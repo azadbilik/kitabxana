@@ -19,7 +19,7 @@ Bumudur insanla onun ilqarı?
 Sən, ey bu torpağın əziz insanı,
 De, qələmin hanı? Kağızın hanı?
 Matəmin ağlatdı Azərbaycanı,
-Yasinı saxlayır Qafqaz dağları.
+Yasını saxlayır Qafqaz dağları.
 Gülən dodaqların, söylə soldumu,
 Düşünən beyinin torpaq oldumu,
 Sevgilin saçını bir-bir yoldumu,

@@ -21,9 +21,9 @@ Aldadıb xəlqi bütün, kendime qıldım mayil,
 Ərşeyi-mənbəre çıxcaq sölərem latayil,
 Siğəsiz gün keçirib olmaram əsla qafıl,
 “Cam canan diİəmiş, verməmək olmaz, ey dil,
-Nə niza eyliyəlim, ol ne sənindır, ne menim” .
+Nə niza eyliyəlim, ol ne sənindir, ne menim” .
 
-Ffara getdimsə məne göstərilen hörmətdir,
+Ffara getdimsə məne göstərilən hörmətdir,
 Millətim çünki həqiqatdə gözəl millətdir,
 Molla olmaq belə bir qövmə böyük nemətdir.
 “Tövqi-zənciri-cünun daireyi-dövletdir,

@@ -17,7 +17,7 @@ Siz də bəlkə insan kimi buraxdınız yuvalarda,
 O gül üzlü balanızı… Yoxsa nə var havalarda?
 Aman, quşlar, mən yanıldım, sizdə ürək nur parçası,
 Bizdə murdar yığınır, o məhəbbətin Kərbəlası!
-Sizdə heç bir baba yapmaz bele müdhiş cinayeti,
+Sizdə heç bir baba yapmaz bele müdhiş cinayəti,
 Bizim kimi sizdə yoxdur anaların xəyanəti.
 Gedin, quşlar, gedin, Allah yaxşı yollar versin, gedin,
 Siz kim sədən inciməyin, kimsə sizdən incimosin!

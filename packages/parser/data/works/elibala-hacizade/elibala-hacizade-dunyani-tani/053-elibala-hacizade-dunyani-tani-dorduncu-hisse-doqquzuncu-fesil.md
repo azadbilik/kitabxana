@@ -109,7 +109,7 @@ Səlim skeleti çevirdi, küpün dibinə baxdı, güllə-filan yox idi. Kəllən
 
 Nəzərin gözləri qaranlıq gətirdi.
 
-– Bay, puldu ki, bu. – deyə Səlim yerdən güllə əvəzinə bir dənə girdə dəmir pul götürdü, baş barmaği ilə şəhadət barmağı arasında sürtüb təmizlədi. Kök kişi dedi:
+– Bay, puldu ki, bu. – deyə Səlim yerdən güllə əvəzinə bir dənə girdə dəmir pul götürdü, baş barmağı ilə şəhadət barmağı arasında sürtüb təmizlədi. Kök kişi dedi:
 
 – O, qızıl onluqdu.
 

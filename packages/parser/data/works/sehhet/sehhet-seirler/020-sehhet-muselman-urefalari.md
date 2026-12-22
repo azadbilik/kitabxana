@@ -27,7 +27,7 @@ Danışır ya frəngi, ya rusi,
 Metropoldur yeri, ya San-susi.
 Yuxudan durmağı saat birdə,
 Çay içir orda, yatdığı yerdə.
-Saat üçdə durur yeyir “dine”,
+Saat üçdə durur yeyir “dinə”,
 Saat altı olar, yeyər “dejune”.
 Professor olub bizim “müsyö”,
 Öyrənib “bonjur” ilə bir “adyö”,

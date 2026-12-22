@@ -174,7 +174,7 @@ Direktor qələmi yerinə qoyub ayağa durdu, əli cibində gəzindi, gözünün
 
 – Hara ilə?
 
-– Hara ilə olur olsun, ya komitə, ya komissıya, ya bura...
+– Hara ilə olur olsun, ya komitə, ya komissiya, ya bura...
 
 Tələbə qalxıb papağını başına qoydu.
 

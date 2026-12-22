@@ -18,7 +18,7 @@ Bütlan xətini səfheyi-gülzarə çəkirsən.
 Ol məst gözün yadına ey sərvi-qiyamət,
 Bu xəstə dili xaneyi-xummarə çəkirsən.
 
-Zəncir kimi zülfünu boynuma salıbsan,
+Zəncir kimi zülfünü boynuma salıbsan,
 Divanə kimi kuçəyə, bazarə çəkirsən.
 
 Bimarə ölüm müjdəsi vermə, hələ can var,

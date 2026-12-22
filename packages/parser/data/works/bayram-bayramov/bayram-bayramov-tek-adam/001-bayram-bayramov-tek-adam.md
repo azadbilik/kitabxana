@@ -1361,7 +1361,7 @@ Maral da yeni xəbəri Heydərə çatdırmaq üçün tələsir, tez-tez rayondan
 
 Qonşu kəndli Cümşüd kişinin sözləri onu arxayınlaşdırmışdısa da, ürəyi intizar və nigarançılıqla döyünür, Heydərin heç kəlməsinə görə çox darıxırdı...
 
-Heydər duruxdu. O, fermanın yanından düz ötüb getmək, Maralla danışmamaq istədi. Amma ürəyilə bacarmadi, ayaq saxladı, onu çəkən bir qüvvənin tə’sirilə fermaya yönəldi.
+Heydər duruxdu. O, fermanın yanından düz ötüb getmək, Maralla danışmamaq istədi. Amma ürəyilə bacarmadı, ayaq saxladı, onu çəkən bir qüvvənin tə’sirilə fermaya yönəldi.
 
 Maral, Heydəri bəlkə də indiyə qədər belə qaşqabaqlı, hirsli görməmişdi. Heydər elə bil buz kimi soyumuş, onun mehriban gözləri qızarmış, küləş sifəti tutulub bozarmışdı. Qışın şaxtalı soyuğunda dizə qədər çıxan qalın qarı yara-yara gəldiyi və ağır, üzücü düşüncələr içində qovrulub yandığı üçün başından tüstü çıxırdı.
 

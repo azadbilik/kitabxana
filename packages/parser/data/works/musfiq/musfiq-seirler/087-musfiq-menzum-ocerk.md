@@ -24,7 +24,7 @@ Bir sərin ehtirasla.
 Qışqırıqlar çıxırdı qazılan quyulardan,
 Dirəklərin ucundan asılan quyulardan.
 Ən davamlı qatları dişləyirdi baltalar.
-Işləyirdi baltalar.
+İşləyirdi baltalar.
 Hərləndikcə bir dəmir sütun vəlvələsilə
 Arayırdı, məndəki bir həycana vəsilə.
 Bu dəhşəti uzaqdan alaymı sandın, könül?

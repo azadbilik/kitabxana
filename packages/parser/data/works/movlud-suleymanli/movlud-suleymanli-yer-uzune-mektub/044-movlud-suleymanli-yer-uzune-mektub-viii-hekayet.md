@@ -70,7 +70,7 @@ Ovçu Əhməd gördu çoban Aykəm bundan o yana bir şey anlamayıb:
 
 -Sabah başa düşərsən...
 
-Elə bil Ovçu Əhmədin bu sözünə bənd idi; ildırım çaxdı, şimşək oynadı, sürü ayrılıb iki yerə bölündü. Iyirminci əsrin şairləri demiş, dərələr gələcəyin şəhərləri kimi uğuldayırdı.
+Elə bil Ovçu Əhmədin bu sözünə bənd idi; ildırım çaxdı, şimşək oynadı, sürü ayrılıb iki yerə bölündü. İyirminci əsrin şairləri demiş, dərələr gələcəyin şəhərləri kimi uğuldayırdı.
 
 -Sürü bölünəcək, ruzum gələcək, au-uuu!...
 

@@ -66,7 +66,7 @@ Rayon xəstəxanasının baş həkimi Kazım Biləndərli sağ böyründə oturm
 
 Sağlıqla yiyəsinin arasındakı məsafəni gödəltməyə çalışdım:
 
-– Rayonumuzun rəhbərlərindən sayılan Qaraqaşlı yoldaşın həqiqətən qaşları həm qaradır, həm çatmadır, həm də qalındır. Bu zahiri əlamətlər onu gözəl göstərdiyi kimi batini nişanələri də xeyirxahlıq, səxavət, alicənablıq, ələlxüsus qolundan yapışıb adamlara dayaq durmaq onun əsil rəhbər olduğuna qat-qat rövnəq verir. Ömrüm boyu özüm, ailəm qohum-əqrəbam, törəmə və tayfam Qaraqaşlı yoldaşa minnətdarıq. Arzum budur ki, o qədər ömrüm olsun ki, onun yaxşılığının müqabilində kiçik bir iş görüm. Gəlin, badələri qaldıraq rayonumuzun həqiqi rəhbəri, el ağsaqqalı, camaat dilbiləni, bacarıqlı işçi, istedadlı təşkilatçı, tanınmış bolşevik, əvəzsiz sədr olan Qədir Qaraqaşlı yoldaşin sağlığına.
+– Rayonumuzun rəhbərlərindən sayılan Qaraqaşlı yoldaşın həqiqətən qaşları həm qaradır, həm çatmadır, həm də qalındır. Bu zahiri əlamətlər onu gözəl göstərdiyi kimi batini nişanələri də xeyirxahlıq, səxavət, alicənablıq, ələlxüsus qolundan yapışıb adamlara dayaq durmaq onun əsil rəhbər olduğuna qat-qat rövnəq verir. Ömrüm boyu özüm, ailəm qohum-əqrəbam, törəmə və tayfam Qaraqaşlı yoldaşa minnətdarıq. Arzum budur ki, o qədər ömrüm olsun ki, onun yaxşılığının müqabilində kiçik bir iş görüm. Gəlin, badələri qaldıraq rayonumuzun həqiqi rəhbəri, el ağsaqqalı, camaat dilbiləni, bacarıqlı işçi, istedadlı təşkilatçı, tanınmış bolşevik, əvəzsiz sədr olan Qədir Qaraqaşlı yoldaşın sağlığına.
 
 Ayaq üstdə durduq, stəkanları öpüşdürüb boşaltdıq. Kimi pomidor, bəzisi xiyar, kimisi bibərlə ağzının acısını aldı. Qaraqaşlı dalbadal üç iri gavalı yedi.
 

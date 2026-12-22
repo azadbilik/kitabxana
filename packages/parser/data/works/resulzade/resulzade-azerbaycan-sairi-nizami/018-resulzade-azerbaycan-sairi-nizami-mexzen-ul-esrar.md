@@ -80,7 +80,7 @@ Ya sərəş əz dəst rəvəd, ya kolah!
 
 **On yeddinci məqalə** “Guşənişinlik və təcrid” haqqındadır. Sufiliyə xas olan bu iki kəlmə ilə bir insanın mənən öz qınına çəkilməsi, həva və həvəslərdən ayrılması, öz idealı yolunda hər cür məhrumiyyət və çətinliklərə dözməsi ifadə olunur.
 
-Şair, bizdən qüvvətli olan həyat şəraiti qarşısında nə sırtıq, nə də məyus olmağı bizə məsləhət görür. Nə yersiz ağlamaqla kor olmağı, nə də arsızca daima gülməyi tövsiyə edir. Bunların hər ikisi ölçüsüzlükdür. Həyatın sirri isə ölçülü olmaqdadır. Insanları bədbəxt edən içlərindəki təzaddır. Bunun şairanə misalı isə mumdur. “Yanarkən mum kimi gülənlərin ömrü qığılcım kimi qısa olur”.
+Şair, bizdən qüvvətli olan həyat şəraiti qarşısında nə sırtıq, nə də məyus olmağı bizə məsləhət görür. Nə yersiz ağlamaqla kor olmağı, nə də arsızca daima gülməyi tövsiyə edir. Bunların hər ikisi ölçüsüzlükdür. Həyatın sirri isə ölçülü olmaqdadır. İnsanları bədbəxt edən içlərindəki təzaddır. Bunun şairanə misalı isə mumdur. “Yanarkən mum kimi gülənlərin ömrü qığılcım kimi qısa olur”.
 
 **On səkkizinci məqalə** “Zəmanə adamlarının vəfasızlıqları” haqqındadır. Şair çiy süd əmmiş insan oğlunun vəfasızlığını yaxşı bilirdi. Bunun üçün işarə etdiyi insanları dost seçməkdə ehtiyatlı olmağa dəvət edir. Bu axtarışlarda vücudumuzun aciz olduğunu başa salaraq, şair vəzifəni qəlbimizin öhdəsinə qoymağı məsləhət görür.
 
@@ -100,7 +100,7 @@ Nizami bütün bu məqalələrdə yürütdüyü fikirlərin hərəsini bir hekay
 
 **Ədalət və insafdan** bəhs edən məqaləsini şair Ənuşirvan ilə vəzirinə aid bir hekayə ilə təsvir edir. Şah vəziri ilə birlikdə gəzintiyə çıxdığı zaman iki xaraba evin divarları üstünə qonmuş iki bayquşun səs-səsə verərək uladıqlarını görmüşdür. Şah vəzirə tərəf dönərək: sən quşların dilini anlayırsan; bunlar nə danışırlar? – deyə soruşmuşdur. Vəzir: – söhbət toy-düyün haqqındadır – demişdir. – Bayquşun biri o birindən qızının nigahı müqabilində yüz xaraba istəyir. Bu birisi isə cavab verir: “Günlər belə keçsə və padşah eyni adam qalsa, mən sənə yüz yox, yüz min xaraba verərəm”.
 
-Gər məlek inəst, çenin ruzeqar,
+Gər mələk inəst, çenin ruzeqar,
 Z-in deh-e viran dehəmət səd hezar.
 Tərcüməsi:
 Şah bu isə, böylə getsə ruzigar,

@@ -37,7 +37,7 @@ Təkbaşına Uğurelə gəlirdi,
 Gedən daha acı olar qalandan.
 
 Manayqıza elçiliyə gəlirdi,
-Əkbitəni kim yandırib bilirdi,
+Əkbitəni kim yandırıb bilirdi,
 Bir də gizli bir sevgidən solurdu,
 Gedən daha acı olar qalandan.
 

@@ -21,7 +21,7 @@ K o x a--kəndin yüzbaşısı.
 Ö m ə r--Hacı Abdullanın böyük oğlu, oxumuş cavan, çərkəzi libasda.
 V ə l i--Hacı Abdullanın kiçik oğlu.
 Ə H m ə d--Hacı Abdullanın nökəri.
-Bir neçə kənd adamları--Məhəmməd ağanin  yanına ərizə yazdırmağa gələnlər.
+Bir neçə kənd adamları--Məhəmməd ağanın  yanına ərizə yazdırmağa gələnlər.
 Y e t ə r--Hacı Abdullanın övrəti, 40 yaşında, çöl libasında.
 G ü l p ə r i--Qurbanəlinin övrəti, 40 yaşında, çöl libasında.
 M o l l a  Q a s ı m--kənd mollası, İran libasında.

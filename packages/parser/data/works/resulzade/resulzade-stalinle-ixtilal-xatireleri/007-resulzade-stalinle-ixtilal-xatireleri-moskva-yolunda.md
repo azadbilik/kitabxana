@@ -403,7 +403,7 @@ bilmir, maraq içində gözləyirdik. Məsələni Berzanovski və ya Stalindən 
 da münasib görmürük. Nəhayət, zehinlərimizi müəmma ilə yox, hazırkı vəziyyətlə
 məŞğul etməyə baŞladıq, özümüzü bizi bezdirən həŞəratlardan kupeni təmizləmək
 iŞi ilə məŞğul etməyə üstünlük verdik.
-Hadisənin nədən ibarət olduğunu sonra bildik. Irəlidə anladacağım kimi
+Hadisənin nədən ibarət olduğunu sonra bildik. İrəlidə anladacağım kimi
 Moskvada onunla bir tavan altında yaŞadığımız Davidov bir gün bizə danıŞdı.
 Yolda gələrkən sizi baŞqa kupeyə köçürəcəkdik, sonra bundan vaz keçdik, səbəbini
 bilirsinizmi? - dedi və izah etdi:

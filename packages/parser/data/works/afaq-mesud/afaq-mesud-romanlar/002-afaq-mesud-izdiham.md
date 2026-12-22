@@ -550,7 +550,7 @@ Cığır bir qədərdən sonra burulub üstü sürüşkən pillələrlə harasa,
 
 Atası da burda idi… ağ-qara uşaqlıq şəklindəki həmin girdə sifəti, səliqəylə yana daranmış qəhvəyi saçlarıyla babasının qucağında oturub, deyəsən, şəkil çəkdirməyə hazırlaşırdı…
 
-Onların başı üstündən qalın çərçivədə iri şəkil asılmışdı. Şəkildə də həmin adamlar idi. Həmin geyimdə, həmin üzlərlə cərgə ilə oturmuşdular. Atası orda da həmin bu nimdaş gödəkçədəydi… onu görüb babasının qucağından yerə düşdü, yaxınına gəlib aşağıdanyuxarı üzünə zilləndi, yerə oturub hıqqana-hıqqana altı yeyilmiş balaca çəkmələrini ayağından çıxartdı və onları bir-bir onun ayağına geyindirməyə başladi, iplərini dişi ilə çəkib bağladı, sonra iməkləyib yerinə qayıtdı, dırmaşıb yenə babasının qucağında oturdu.
+Onların başı üstündən qalın çərçivədə iri şəkil asılmışdı. Şəkildə də həmin adamlar idi. Həmin geyimdə, həmin üzlərlə cərgə ilə oturmuşdular. Atası orda da həmin bu nimdaş gödəkçədəydi… onu görüb babasının qucağından yerə düşdü, yaxınına gəlib aşağıdanyuxarı üzünə zilləndi, yerə oturub hıqqana-hıqqana altı yeyilmiş balaca çəkmələrini ayağından çıxartdı və onları bir-bir onun ayağına geyindirməyə başladı, iplərini dişi ilə çəkib bağladı, sonra iməkləyib yerinə qayıtdı, dırmaşıb yenə babasının qucağında oturdu.
 
 Çox keçmədi ki, babaları da onu gördülər, əl eləyib yanlarına çağırdılar, aralarında oturdub şəkil çəkdirdilər…
 

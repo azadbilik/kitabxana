@@ -127,7 +127,7 @@ Hər dillinin uyuşu var, yaxşı pis.
 Odərpayın səsi göyə çatmadı,
 Gecələri Tunq Ər alpan yatmadı,
 Yalvarışla arpa, buğda artmadı,
-Alpis qancil, ona söz – möz çatmadı,
+Alpis qancıl, ona söz – möz çatmadı,
 Hər dillinin uyuşu var, yaxşı pis.
 
 Besyar çıxdı dağ döşünə, yaylağa,

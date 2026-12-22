@@ -12,14 +12,14 @@ sourceNote: 'https://az.wikisource.org/wiki/L%C9%99zgi'
 status: DRAFT
 ---
 Nə gözə! bir işdi, ya Reb, bu işe dayana ləzgi,
-Asa xəncərin, həmışə, o sayaq dolana ləzgİ.
+Asa xəncərin, həmişə, o sayaq dolana ləzgİ.
 
 Basa yayda, qışda daim başına o qılh börkü,
 Düzə vəznəni kefıncə, geyə əyninə o, kürkü,
-Olub indİ çünki dünyahamı işde hərki-hərki,
+Olub indİ çünki dünyahamı işdə hərki-hərki,
 Niyə milli paltanndan erinə, utana ləzgi?
 
-Neçə ildi dincəlibdir, yatıb istirahet ilə,
+Neçə ildi dincəlibdir, yatıb istirahət ilə,
 Meşələrdə, dağda ömrün keçıribdi ləzzət İlə,
 İşi yoxdu mekteb ilə, nə rücuu sənət ilə,
 Gedib əlləşə uzun gün, yorulub usana lezgi.
@@ -30,8 +30,8 @@ Eyləməzdi rehm özünə, davakar bir adəm idi,
 Ne revadtr əldə tutsun onu bir behanə ləzgi?
 
 O zaman genə sağ olsun, neçasi dönüklük etdi,
-Gire verdı həmqatann, baş alıb kənara getdi,
-Biləsen, Hacı Muradt necə yaxşı işlər etdi,
+Girə verdı həmqatann, baş alıb kənara getdi,
+Biləsən, Hacı Muradt necə yaxşı işlər etdi,
 Yeri var təfaxür etsin elə pəhləvanə lezgi.
 
 Necə bizdə şiə, sünnü həməvaxt edir refaqət,

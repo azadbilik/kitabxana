@@ -76,7 +76,7 @@ Hə, biri elə həmən papaqçı Apeddi, tanımadı məni, tanımaz, hardan tan�
 
 Beş-altı uşaq, günlərin birində rayona papaq almağa gəldik, Aped bizi balaca taxta tükanı nda diqqətlə süzüb:
 
--Papaq istiyirsiz?- dedi, gödək boylu, enli kişidi, əlini Qaraca müəllimin oğluna sarı uzatdi. -Nə
+-Papaq istiyirsiz?- dedi, gödək boylu, enli kişidi, əlini Qaraca müəllimin oğluna sarı uzatdı. -Nə
 
 millətsən?
 
@@ -101,7 +101,7 @@ kəndlərindən, daha doğrusu, indinin diliylə desək, azərbaycanlılar yaşa
 
 qaldı barmaqlarını gözümə soxsun:
 
--İqrar Əliyevdən ağıllı çıxdin, əə, sən?! Niyə oxumursan, onun kitablarını ? O, belə deyir?
+-İqrar Əliyevdən ağıllı çıxdın, əə, sən?! Niyə oxumursan, onun kitablarını ? O, belə deyir?
 
 Soruşuram, belə deyir, o?
 
@@ -283,7 +283,7 @@ aşıqların qaragül dərisindən tikilmiş balaca qala divarlarına bənzəyə
 
 Avtobusa bir dəstə alabəzək qlz qalxdı, xınalı əllərində xonça var, xonçadakı fəsəlidən,
 
-qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladı lar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yerı yib pəncərədən yolun qırağındakı
+qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladı lar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeri yib pəncərədən yolun qırağındakı
 
 qayanı göstərdi, xalcalar, kilimlər, farmaşlar
 

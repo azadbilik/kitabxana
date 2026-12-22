@@ -17,7 +17,7 @@ Sel göndər aparsın bu suyu, Allah.
 Özünü əlümdən qoruyur hamı-
 hamı özün səndən qoruyur, Allah
 
-O kimdi yayındı sənin gözünden,
+O kimdi yayındı sənin gözündən,
 o kimdi ömrünü ötdü yaşı da...
 Ax, bu nə ələkdi, qəbrimiz üstə
 Düşür torpağı da, düşür daşı da.

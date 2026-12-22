@@ -87,7 +87,7 @@ O mehriban dizinə?
 Çal qəlbimin sazını,
 Aç ömrümün yazını.
 Kim çəkir gənc yaşında,
-Gecə beşık başında
+Gecə beşik başında
 Körpələrin nazını!
 
 Bil ki, təmizdir südün,
@@ -190,7 +190,7 @@ Hər yerdə, hər dildə danışığın var,
 Baxıb yurdumuza ilham alırsan,
 Göydə quşlar kimi qanad çalırsan.
 Çiçəklər rəng çalır o gül bənizdə,
-Qüvvətin görunür yerdə, dənizdə.
+Qüvvətin görünür yerdə, dənizdə.
 Qızıl bir əsgər tək sən də hazırsan!
 Xalça toxuyursan, şeir yazırsan.
 Bu yeni qəlbinlə, şüurunla sən
@@ -223,7 +223,7 @@ Azadlıq uğrunda çarpışır insan,
 Şərqin səhərləri qalxmış yuxudan.
 Qoy ölsün Adəmdən qalan bir adət,
 Azadlıq yaşasın, bir də səadət!
-Bəsti! Günəş kimi təmizdır üzün,
+Bəsti! Günəş kimi təmizdir üzün,
 Sən ilk yavrususan bizim gündüzün!
 Sənindir obalar, sənindir ellər,
 Ətəyi yellənən pambıqlı çöllər,

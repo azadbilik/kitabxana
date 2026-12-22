@@ -18,7 +18,7 @@ Təmənnayi-vüsalın gör mənə, ey gül, nələr qıldi.
 Məqamın bülbüli lal etdi, ləlin qönçə bağrın qan,
 Xürami-qamətin gülşəndə sərvi bisəmər qıldi.
 
-Saraldi rəngim, oldi qüssədən bir tar mu cismim,
+Saraldı rəngim, oldi qüssədən bir tar mu cismim,
 Məyani-yari dərağuş ta zərrinkəmər qıldi.
 
 Sakın, naseh, əgər canın sevərsən, əşkü ahımdan

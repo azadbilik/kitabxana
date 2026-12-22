@@ -71,7 +71,7 @@ Teylor zatən maddi monizm tərəfdarıdır, onun fikrincə ibtidai insane yaşa
 
 İş bu surətdə olduqda, bütün təfsilatı ilə biri-birinə bənzəyən ədəbi məhsulların qəbləttarix ibtidai ari vətənindən gətirilməsini iddia etmək doğru olarmı?
 
-Məsələni aydın etmək üçün sadə əsatiri, mürəkkəb mövzulu əsatirdən ayırmalıyıq. Ibtidai insan təbiətdə gördüyü bir çox arizələrin əsil səbəbini dərk edə bilmir. Məsələn: bizim xalqın ibtidai zehniyyətdə yaşayan qisminə müraciət edək. Bunların etiqadınca ayın anası xəmir yoğururmuş, ay gəlib çörək istəmiş, anasının acığı tutaraq əli xəmirli oğlunun üzünə bir şapalaq vurmuşdur. Ayın üzündəki ləkə haman xəmirli əldən qalan ləkədir.
+Məsələni aydın etmək üçün sadə əsatiri, mürəkkəb mövzulu əsatirdən ayırmalıyıq. İbtidai insan təbiətdə gördüyü bir çox arizələrin əsil səbəbini dərk edə bilmir. Məsələn: bizim xalqın ibtidai zehniyyətdə yaşayan qisminə müraciət edək. Bunların etiqadınca ayın anası xəmir yoğururmuş, ay gəlib çörək istəmiş, anasının acığı tutaraq əli xəmirli oğlunun üzünə bir şapalaq vurmuşdur. Ayın üzündəki ləkə haman xəmirli əldən qalan ləkədir.
 
 Nümunə üçün göstərdiyim bu əsatir sadə şəkillərdir ki, bir çox xalqlar arasında mərufdur. Bunlar ibtidai psixologiyadan doğaraq biribirinə heç bir təsiri olmayan qövmlər arasında eyni şəkil ala bilər.
 

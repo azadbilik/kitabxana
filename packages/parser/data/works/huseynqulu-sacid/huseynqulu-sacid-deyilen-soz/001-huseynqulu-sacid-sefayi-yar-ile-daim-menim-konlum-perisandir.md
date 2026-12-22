@@ -15,14 +15,14 @@ status: DRAFT
 Səfayi-yar ilə daim mənim könlüm pərişandır,
 Necə aşiqlərin qəlbi həmişə zarü giryandır.
 
-Gözəllər firqətin sanma vəfali, ey dəli könlüm,
+Gözəllər firqətin sanma vəfalı, ey dəli könlüm,
 Vəfası olmaz aləmdə yarın zülmü firavandır.
 
 Bu qədri nalələr etmə, amandır, hicri-yar ilə,
 Çox aşiqlər qalıb həsrət vüsali-yarə, heyrandır.
 
 Mənim könlüm yanar daim sənin eşqində, ey zalım,
-Belə hicran olarmi, ey vəfasız, bu nə hicrandır?
+Belə hicran olarmı, ey vəfasız, bu nə hicrandır?
 
 Ənisü munisim qəmdir, fələk cövrü cəfasından,
 Gəlib canım mənim təngə, bu dövran başqa dövrandır.

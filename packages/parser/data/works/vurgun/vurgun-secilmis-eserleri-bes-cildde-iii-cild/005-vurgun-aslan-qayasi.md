@@ -418,7 +418,7 @@ Tüfəngli çıxmağın mənası varmı? -
 Özünü irəli verərək Aslan
 Deyir: — Qoy açarı mən aparım, xan!
 Xansa qəzəblənib bağırır. — Apar!
-Əl çalib oynasın gələn ordular.
+Əl çalıb oynasın gələn ordular.
 Knyazın başında bir qara dəstə
 Gəlir yavaş-yavaş sarayın üstə.
 Durur salamına saraydakılar.
@@ -459,7 +459,7 @@ Aylıq yolu bir gündə.
 Axır Huyun üzündə
 Kakartlı göy şapkalar…
 Gecənin gündüzü var…
-Qaçir çar orduları,
+Qaçır çar orduları,
 Gilavarın ruzgarı
 Toz qaldırır göylərə,
 Seçilməyir dağ, dərə

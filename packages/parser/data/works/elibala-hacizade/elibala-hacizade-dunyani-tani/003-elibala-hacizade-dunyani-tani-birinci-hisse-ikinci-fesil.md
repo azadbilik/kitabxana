@@ -51,7 +51,7 @@ Bakıdan — nazirlikdən gələn nümayəndənin qabağında elə danışmaq...
 
 – Nə olsun əl çaldılar? Əl çalanlar bizimkilər idi. Bakıdan gələn yoldaşın —Şərifzadənin acığına gəldi, yaman acığına gəldi. O boyda kişi üz gözünü elə qırışdırdı ki.
 
-– Nəzər müəllim çoxumuzun müəllimi olub, təcrübəlidi, görüb-götürmüş adamdı, onun dediklərində böyük həqiqət vardı, Şakir müəllim, — Zakirə xanım əlində tutduğu kiçik yaylığı əzişdirə-əzişdirə sözə müdaxilə elədi. — Bizim təhsil sistemimizdə həqiqətən bəzi mühum qüsurlar var ki, demək lazımdı, yazmaq lazımdı. Şərifzadə yoldaşın üz-gözünü qırışdırmağı o demək deyil ki, heç kəs heç nə deməməlidir!
+– Nəzər müəllim çoxumuzun müəllimi olub, təcrübəlidi, görüb-götürmüş adamdı, onun dediklərində böyük həqiqət vardı, Şakir müəllim, — Zakirə xanım əlində tutduğu kiçik yaylığı əzişdirə-əzişdirə sözə müdaxilə elədi. — Bizim təhsil sistemimizdə həqiqətən bəzi mühüm qüsurlar var ki, demək lazımdı, yazmaq lazımdı. Şərifzadə yoldaşın üz-gözünü qırışdırmağı o demək deyil ki, heç kəs heç nə deməməlidir!
 
 Şakir Şakirzadə stolunun üstündəki şüşəni barmaqları ilə döyəcləyirdi, deyilənlərə qulaq asırdı.
 

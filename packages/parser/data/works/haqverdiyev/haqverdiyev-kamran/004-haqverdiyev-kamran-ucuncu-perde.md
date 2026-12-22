@@ -11,7 +11,7 @@ order: 4
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8421&pno=369'
 status: DRAFT
 ---
-### Doqquzuncu şəkıl
+### Doqquzuncu şəkil
 
 *Hacı Kamyabın evinin əndəruni. Hacı Kamyab və Bibixatun.*
 

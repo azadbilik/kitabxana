@@ -167,7 +167,7 @@ Gözümdən od çıxdı, başımdan tüstü.
 Yapışdım çomağa: "Çəkilin geri,
 Yoxsa qan elərəm bu axşam üstü!"
 
-Qızışdi, get-gedə qarışdı ara.
+Qızışdı, get-gedə qarışdı ara.
 Artıq itirmişdi döyən-döyəni,
 Burnumun üstündən aldığım yara
 Çul kimi torpağa sərmişdi məni.

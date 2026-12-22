@@ -175,7 +175,7 @@ Millətin düşməni özündən çoxdur.
 Şöhrətə, sərvətə qul olan alçaq
 Elinin dağ yenən kücünü görmür.
 Gürcüyəm söyləyən gürcüyə bir bax,
-Yer əkən, yol çəkən gürcünü görmur.
+Yer əkən, yol çəkən gürcünü görmür.
 
 Danışır millətin qədimliyindən,
 Əsir dodaqları, gözləri dolur.

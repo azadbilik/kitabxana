@@ -123,7 +123,7 @@ Bu adətin bir çox təsirlərə düşüb pozulduğunu göstərir.
 
 ### Şər vaxtı
 
-Azərbaycanlılar toran qovuşan vaxta “şər vaxtı” deyirlər. Zərdüştilərin kainatı nurla qaranlığın mübarizəsindən ibarət bildiklərini söyləmişdim. Bu mübarizə hər axşam toran vaxtı təkrar olunur: gündüzlə gecə çarpışır, axırda gecə və qaranlıq işığa qələbə çalır. Işığın məğlubiyyəti “şər” ədd olunur. Xalq adətincə “şər vaxtı” bikef olmaq, əli qoynunda durmaq, çocuqları ağlatmaq və çıraq yandırmamaq günahdır, çünki şər və fənalığa qarşı mətanətlə durmaq zərdüştilərin başlıca ehkamındandır. Bunu qışa qarşı edilən “kövsəc” nümayişində də gördük.
+Azərbaycanlılar toran qovuşan vaxta “şər vaxtı” deyirlər. Zərdüştilərin kainatı nurla qaranlığın mübarizəsindən ibarət bildiklərini söyləmişdim. Bu mübarizə hər axşam toran vaxtı təkrar olunur: gündüzlə gecə çarpışır, axırda gecə və qaranlıq işığa qələbə çalır. İşığın məğlubiyyəti “şər” ədd olunur. Xalq adətincə “şər vaxtı” bikef olmaq, əli qoynunda durmaq, çocuqları ağlatmaq və çıraq yandırmamaq günahdır, çünki şər və fənalığa qarşı mətanətlə durmaq zərdüştilərin başlıca ehkamındandır. Bunu qışa qarşı edilən “kövsəc” nümayişində də gördük.
 
 “Axşamın xeyrindənsə, sabahın şəri yaxşıdır” – məsəli də yuxarıda zikr olunan fəlsəfəyə isnad edir.
 

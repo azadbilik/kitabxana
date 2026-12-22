@@ -36,7 +36,7 @@ Bütün iranlıya bu işdə əyanəm, gəlirəm
 Qurtaran xərcliyi bitab-təvanəm, gəlirəm.
 
 Buna şadəm təbəəm əksəri fars millətidir
-Bularin boş həvəs, boş mə’rəkə xasiyyətidir
+Buların boş həvəs, boş mə’rəkə xasiyyətidir
 Köhnə məşrutə yetim millətin hürriyyətidir
 Fəqət ondan da bir az pürhəyəcanəm gəlirəm.
 Millətimdən, vətənimdən nigaranəm gəlirəm.

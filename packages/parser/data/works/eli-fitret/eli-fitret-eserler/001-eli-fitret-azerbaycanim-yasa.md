@@ -26,7 +26,7 @@ Yaşa, yaşa, Azərbaycanım, yaşa!
 Sən Babəklər, Koroğlular yurdusan,
 Yatıb sənin hər guşəndə min aslan,
 Sən yetirdin Səttarxan tək qəhrəman,
-Oldün mənim ruhi-rəvamm, yaşa,
+Oldun mənim ruhi-rəvamm, yaşa,
 Yaşa, yaşa, Azərbaycanım, yaşa!
 Vətən qədri bilən insan var olsun,
 Oğlu, qızı onun bəxtiyar olsun,

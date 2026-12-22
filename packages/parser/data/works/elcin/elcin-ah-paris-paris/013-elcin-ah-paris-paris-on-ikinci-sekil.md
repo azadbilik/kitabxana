@@ -39,7 +39,7 @@ Vera Nikolayevna. *(özünü göstərir)* O da tanxa!.. Ax, Axmed bek, aqar siz 
 
 Əhməd bəy. Pardon, madumazel, o *(özünü göstərir)* başa düşdü yok...
 
-Vera Nikolayevna. *(imkan tapdıqca, özünü Əhməd bəyə nümayiş etdirə-etdirə yavaşdan)* Hayıf, man yaxşı başa düşmüram ki, bu nə deyir? *(Bərkdən)* Man sizin o tamiz, o şəffaf e-e-e... qoziniza baxarken öz nakam taleyimi bilsaz na qadar darindan dark ediram!
+Vera Nikolayevna. *(imkan tapdıqca, özünü Əhməd bəyə nümayiş etdirə-etdirə yavaşdan)* Hayıf, man yaxşı başa düşmüram ki, bu nə deyir? *(Bərkdən)* Man sizin o tamiz, o şəffaf e-e-e... qoziniza baxarkən öz nakam taleyimi bilsaz na qadar darindan dark ediram!
 
 Əhməd bəy. E-e-e. Madumazel... Madumazel...
 
@@ -55,7 +55,7 @@ Vera Nikolayevna. *(yavaşdan)* Mənə deyən lazımdı ki, ay ifritə, otuz ild
 
 Vera Nikolayevna. *(yavaşdan)* Heç başa düşmüram ki, bu fransızca danışır, yoxsa azərbaycanca?.. Heç olmasa, fransızca bilsəydim!.. *(Bərkdən)* Ax, ax, Axmed bek!.. Urek dolu sozle!..
 
-Əhməd bəy. *(bu dəfə, deyəsən, nəsə başa düşür)* Hə! Hə!.. Un, madumazel Vera! *(Özünü göstərir.)* Onun da ürəyi söz dolu! *(Dərindən köks ötürur.)* Ah!..
+Əhməd bəy. *(bu dəfə, deyəsən, nəsə başa düşür)* Hə! Hə!.. Un, madumazel Vera! *(Özünü göstərir.)* Onun da ürəyi söz dolu! *(Dərindən köks ötürür.)* Ah!..
 
 Vera Nikolayevna. *(yavaşdan)* Davay, Vera davay! Najimay! *(Bərkdən)* Ürek dolu soz!.. Siz... va man!.. Torşer yanır. Tet-a-tet!
 

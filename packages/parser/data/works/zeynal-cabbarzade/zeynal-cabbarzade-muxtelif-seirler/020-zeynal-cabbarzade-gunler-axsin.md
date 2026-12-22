@@ -159,7 +159,7 @@ Bu yerlərə bir də gəl,
 Dincəl!
 Sonra qoca Amu-Dəryanın
 Düş qabağına,
-yol göster ona
+yol göstər ona
 Suları can gətirsin
 Vətən torpağına!
 Çöllər, düzlər, səhralar

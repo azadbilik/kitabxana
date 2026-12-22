@@ -40,7 +40,7 @@ Nədir Leyli, nədir Məcnun?
 Nədir aşiq, nədir məftun?
 Gəzirsən daima məhzun * .
 Sınıq qəlbin - sınıq sazmı?
-Yıxılmış gördüyun dövran,
+Yıxılmış gördüyün dövran,
 Dəyişmiş, başqadır insan,
 Azərbaycan, Azərbaycan,
 Böyük dahilərin azmı?

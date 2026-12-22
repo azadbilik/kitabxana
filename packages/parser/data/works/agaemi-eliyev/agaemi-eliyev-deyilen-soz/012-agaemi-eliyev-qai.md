@@ -17,7 +17,7 @@ Döngə QAİ, tin QAİ, meydan QAİ.
 Bundan əzəl savadsızdı milsoner,
 Daş-baş edib olmuş idik milyoner.
 İndi tamam QAİ olub injiner,
-Saysan əgər milyona çatar sayi.
+Saysan əgər milyona çatar sayı.
 Döngə QAİ, tin QAİ, meydan QAİ.
 
 Pul qazanıb keyf eləyərdik qabaq,

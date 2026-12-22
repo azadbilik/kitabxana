@@ -11,7 +11,7 @@ order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7743&pno=45'
 status: DRAFT
 ---
-*“Şanz-Elize” otelinin təntənəli salonunun bir guşəsi. Ipək örtülü məblə, xalı döşənmiş, divarlarda*
+*“Şanz-Elize” otelinin təntənəli salonunun bir guşəsi. İpək örtülü məblə, xalı döşənmiş, divarlarda*
 *güzgü və qiymətli tablolar var. Süleyman Salehbəy yuxarıda və ətrafında Bağır, İbadulla, Xəndan*
 *əfəndi, Naum əfəndi və başqa ziyarətçilər oturmuşlar.*
 *Hamı vizitkadadır. Arabir qırmızı geyimli, işıldar düyməli qarson gümüş təbsidə vizit kartı gətirir.*

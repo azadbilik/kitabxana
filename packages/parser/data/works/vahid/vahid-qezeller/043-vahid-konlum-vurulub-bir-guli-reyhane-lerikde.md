@@ -30,5 +30,5 @@ Bülbül oxuyur aşiqi-məstanə Lerikdə.
 Bülbül oxuyur, bir mən olam, bir də nigarım,
 Tən etsə də, neylər mənə biganə Lerikdə?
 
-Vahid, o gün olsün, bizə də qismət olaydı,
+Vahid, o gün olsun, bizə də qismət olaydı,
 Ağuşa çəkəm yarımı mərdanə Lerikdə.

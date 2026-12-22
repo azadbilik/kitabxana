@@ -11,14 +11,14 @@ order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Axund'
 status: DRAFT
 ---
-Qoydun əmmamə başına, dandın həqiqeti,
+Qoydun əmmamə başına, dandın həqiqəti,
 Alat-həcvü məsxərə qıldın şəriəti,
 Udvan olub ülumə, sevdin cəhaləti!
 Saldın əsarət altına biçarə miiləti,
 Dinİn fədayi-dirhəmü dınar edən axund,
 Millətlər içrə mitlətini xar edən axund.
 
-Insaf elə, bu qədər yalan macəra deme,
+Insaf elə, bu qədər yalan macəra demə,
 Peyğomberə, imama bu nov İftira demə,
 Mənbərdə hər cefəng sözü, qıl həya, demə,
 Hər bir yalanı həzrətə bilmə rəva, demə.

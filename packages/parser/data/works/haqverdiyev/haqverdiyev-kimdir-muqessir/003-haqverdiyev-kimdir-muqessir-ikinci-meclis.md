@@ -67,7 +67,7 @@ status: DRAFT
 
 **Mahmud**. Şüşəsini götür çək başına. Bir az tök ver nədir, ay səfeh? Bunlar hamısı bizim ixtiyarımızdadır. Bircə ağzı örtülü qabdan savay. (Saat iki dəfə vurur). Gör vaxt nə tez keçir? Saatın biri heç bilmədik nə tövr keçdi.
 
-Ba har. Allah, sənə şükür! Ikicə saatdan sonra qabın içindəkini biləcəyəm. Amma, Mahmud, bax gör nə gözəl qabdır, mən heç belə qab görməmişəm.
+Ba har. Allah, sənə şükür! İkicə saatdan sonra qabın içindəkini biləcəyəm. Amma, Mahmud, bax gör nə gözəl qabdır, mən heç belə qab görməmişəm.
 
 **Mahmud**. İstəmirəm, baxmıram, nə lazım, yaxşı deyil, heç sən də baxma.
 

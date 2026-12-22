@@ -204,13 +204,13 @@ Arıq artıq dəmlənmişdi, elə yerindəncə ayağa durub çığırdı :
 
 -Yaxşı kişidi Aped, - dedi, - bircə erməni dərsi olmayaydı ...
 
-Kim nə deyir-desin, Aped bildiyi kimi erməni dərsi deməsə rahatlaşmaz... hər axşam qədim erməni tarixindən arvadına, uşaqlarına köçürtdürdüyü vərəqələrı səhər tezdən dəri dükanının qapısını açmamış ağaclardan asardı :
+Kim nə deyir-desin, Aped bildiyi kimi erməni dərsi deməsə rahatlaşmaz... hər axşam qədim erməni tarixindən arvadına, uşaqlarına köçürtdürdüyü vərəqələri səhər tezdən dəri dükanının qapısını açmamış ağaclardan asardı :
 
 -Bax bu, Moisey Xorenskinin “Ermənistan tarixi” əsərinnəndi, iki min il qabaq yazıb.
 
 -Neçə il? - Arıq adam at arabası yla dəri
 
-gətirmişdi. Bir ayağını müharibədə itirmiş medallı Göyüş də yanında, Apedlə təzəcə salamlaşmışdı lar. Arıq, doğrudan da təəccübləndi, boğazıni uzadıb bir də soruşmaq istəyirdi ki, medallı kişi qoltuq ağacının ucuyla onun ayağına vurdu, qulağına sarı əyilib yavaşcadan dedi:
+gətirmişdi. Bir ayağını müharibədə itirmiş medallı Göyüş də yanında, Apedlə təzəcə salamlaşmışdı lar. Arıq, doğrudan da təəccübləndi, boğazını uzadıb bir də soruşmaq istəyirdi ki, medallı kişi qoltuq ağacının ucuyla onun ayağına vurdu, qulağına sarı əyilib yavaşcadan dedi:
 
 -Hə de, sən, hə de...təriflə.
 
@@ -230,7 +230,7 @@ istəyərsn. Arıq kişi ləzzət içində gülümsədi, gülüşü gözlərinin
 
 yığı rsan...elə.- Aped vərəqin bizə sarı - Sən də gəl!
 
-Medallı qoltuq ağacina söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, də
+Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, də
 
 bilmirdi niyə...
 
@@ -246,7 +246,7 @@ Medallı kişi gözlüyün olmadığını bilsə də:
 
 -Əmənim gözlüyümü gətir,-dedi.
 
-Arıq kişi də gözlüyün olmadığını bilə-bilə yolun qırağındakı at arabasına doğru qaçdı . Olmayan gözlük gəlib çıxanacan Apedin səbrı :
+Arıq kişi də gözlüyün olmadığını bilə-bilə yolun qırağındakı at arabasına doğru qaçdı . Olmayan gözlük gəlib çıxanacan Apedin səbri :
 
 -Bizim eranın beşinci əsri, - vərəqin bir ucu da əlində medallı kişiyə elə baxırdı ki, elə bil sözünü qurtaran kimi vuracaqdı .
 

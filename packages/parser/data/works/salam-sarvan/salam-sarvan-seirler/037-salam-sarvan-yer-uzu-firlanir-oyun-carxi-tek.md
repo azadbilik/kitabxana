@@ -19,7 +19,7 @@ Yatdım ki, gözümün acısı getsin.
 
 Yer üzü fırlanır oyun çarxı tək,
 başlara nömrəsiz ağ daşlar düşür.
-Allahın verdiyi göydən düşmedi,
+Allahın verdiyi göydən düşmədi,
 göydən də helə ki, yağışlar düşür.
 
 Neynək, günün çıxar illərin altdan,

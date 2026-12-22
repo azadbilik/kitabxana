@@ -25,7 +25,7 @@ Nişanlın qoynuna girər, bismillah!
 Ey hərbin taleyi bizə yol ver, yol!
 Sən ey gözəl dəniz, gəl türkə ram ol!
 Sən ey sağa, sola qılıc vuran qol
-Qollarına qüvvet gələr, bismillah!
+Qollarına qüvvət gələr, bismillah!
 
 Ey Bakı, sən qorxma, geldik, gələli
 Sənin üçün biz atıldıq iləri,

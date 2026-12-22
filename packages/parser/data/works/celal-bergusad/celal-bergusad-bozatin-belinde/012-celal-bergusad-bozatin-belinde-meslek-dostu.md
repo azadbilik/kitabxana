@@ -107,7 +107,7 @@ Nu... yaqşi.
 
 – Al, qardaş, gərəyin olar.
 
-– Vallah, almaram. Keçən-gündüzün çöllərdə keçır. İnsafdır sənin yarağını götürəm?! Mənim özümün də tüfəngim var. Evdə qalıb.
+– Vallah, almaram. Keçən-gündüzün çöllərdə keçir. İnsafdır sənin yarağını götürəm?! Mənim özümün də tüfəngim var. Evdə qalıb.
 
 – İnciyərəm, al! Dostların başı söhbətə qarışmışdı. Fürsət gözləyən çalağan şığıyıb təzə doğulmuş quzunu anasının döşündən qopardı. Nəbi Aynalını üzünə aldı. Güllə açılan kimi çalağan yelpic təki qanadlarını yıqdı. Quzu onun caynağından qopub şappıltı ilə sıldırım qayalara çırpıldı, dalınca da çalağanın özü.
 

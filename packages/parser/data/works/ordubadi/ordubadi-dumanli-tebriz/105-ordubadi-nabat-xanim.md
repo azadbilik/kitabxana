@@ -295,7 +295,7 @@ Mahru xanımla söhbətimiz bitdikdən sonra, o yenə də oturub üzümə baxır
 
 – Onda bəs məni nə kimi bir təqsirin səbəbinə məhv etmək istəyir?
 
-– Sərdar Rəşid İraidanın birdən-birə çıxıb getməsinin səbəbini sizdə görür. Son günlər o, rus konsulxanasından İraidanın ünvanını tapdırıb həmin ünvanla İraidanın anasına məktub göndərmişdir. Məktubun cavabı gəlmişdir, cavabda yazılır ki, İraida Təbrizdədir. Bu məktubdan sonra onun sizə olan münasibəti dəyişmişdir. Buna görədir ki, sizi təqib etmək işini mənə tapşırmışdır. Mən sizə yalvara-yalvara tapşırıram, ehtiyatlı olun. O, Nina haqqında da xain fikirlər bəsləyir. O sizi məhv etdirdikdən sonra Ninanı da evinə gətirmək arzusundadır. Siz onu konsulxanada verilən ziyafətdə təhqır etmişsiniz. Siz onu bir vali kimi saya salmamışsınız, onunla bir rəiyyət kimi danışmışsınız. Hətta mənim kim olduğum haqqında da ona söyləmişsiniz. Belə deyilmi?
+– Sərdar Rəşid İraidanın birdən-birə çıxıb getməsinin səbəbini sizdə görür. Son günlər o, rus konsulxanasından İraidanın ünvanını tapdırıb həmin ünvanla İraidanın anasına məktub göndərmişdir. Məktubun cavabı gəlmişdir, cavabda yazılır ki, İraida Təbrizdədir. Bu məktubdan sonra onun sizə olan münasibəti dəyişmişdir. Buna görədir ki, sizi təqib etmək işini mənə tapşırmışdır. Mən sizə yalvara-yalvara tapşırıram, ehtiyatlı olun. O, Nina haqqında da xain fikirlər bəsləyir. O sizi məhv etdirdikdən sonra Ninanı da evinə gətirmək arzusundadır. Siz onu konsulxanada verilən ziyafətdə təhqir etmişsiniz. Siz onu bir vali kimi saya salmamışsınız, onunla bir rəiyyət kimi danışmışsınız. Hətta mənim kim olduğum haqqında da ona söyləmişsiniz. Belə deyilmi?
 
 – Belədir, Mahru bacı!
 

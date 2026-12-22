@@ -22,7 +22,7 @@ Həyata müjdədir hər yeni bəstən;
 Bağrının başında qalmamış zülüm,
 Sən də insan kimi çıxdın qəfəsdən,
 Həyata müjdədir hər yeni bəstən.
-Bülbülüm, köksünün alti sarıdır,
+Bülbülüm, köksünün altı sarıdır,
 Mehriban yaratmış səni təbiət;
 Bu torpaq bülbüllər laləzarıdır;
 Gözəldir səndəki bu söz, bu sənət,

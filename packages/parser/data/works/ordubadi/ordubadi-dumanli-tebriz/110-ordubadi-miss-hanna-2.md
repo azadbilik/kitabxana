@@ -151,7 +151,7 @@ Qız bu sözdən sonra durub içəri otağa keçdi, azdan sonra məktubu gətird
 
 Təbriz şəhərini işğal etdiyimiz bu az zaman içərisində bir çox zəhmətlər çəkdiyimizə baxmayaraq, təəssüf ki, hələ arzu olunan məqsədə nail ola bilməmişik, bizim təbliğatımıza qarşı qoyulan əks-təbliğat olduqca qüvvətlidir. Təbrizdə rusofillərin təbliğatından başqa bir də demokratların təbliğatı mövcuddur ki, bu təbliğat bütün xalqı bizdən ayırmağa müvəffəq olmuşdur. Mən Təbrizdə xalqın atına, qatırına və nəqliyyat vasitələrinə toxunulmasına tərəfdar deyildim, biz bunu beş-on nəfər tacir və varlının həbsə alınması ilə əldə edə bilərdik, məhəmmədciklərin evlərə soxulması və nəhayət, onların gizlin təşkilat tərəfindən döyülüb tərk-silah olunması əhalinin yüz faiz demokratlar tərəfinə keçmələrinə səbəb oldu.
 
-Hazırda onların nüfuzu rusların və Təbrizdə mövcud olan yerli hökumətin, həmçinin bizim qoşunun nüfuzundan daha artıqdır. Onların silahlı və müntəzəm qüvvələri də vardır, onlar yalnız özlərini deyil, cErmənistanəı da müdafiəyə söz vermiş, onları da təşkıl etmişlər.
+Hazırda onların nüfuzu rusların və Təbrizdə mövcud olan yerli hökumətin, həmçinin bizim qoşunun nüfuzundan daha artıqdır. Onların silahlı və müntəzəm qüvvələri də vardır, onlar yalnız özlərini deyil, cErmənistanəı da müdafiəyə söz vermiş, onları da təşkil etmişlər.
 
 Nə qədər ki, bu qüvvə tərk-silah edilməmiş, nə qədər ki, bu təşkilatın rəhbərləri edam olunmamışdır, Təbrizdə bizim lehimizə olaraq heç bir təbəddülat yaratmaq mümkün olmayacaqdır. Demokratlara böyük tələblər vermək, onun başçılarını əldə etmək və yaxud onları terror etdirməklə də olsa bu təşkilatı dağıtmaq lazımdırə.
 

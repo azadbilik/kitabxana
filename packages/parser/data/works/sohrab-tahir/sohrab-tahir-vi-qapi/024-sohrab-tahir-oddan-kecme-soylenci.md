@@ -278,7 +278,7 @@ Gözdə qalar gözlənilməz olumlar.
 
 Qaraş gəlib şah önündə əyildi,
 Dəyişmişdi, o, dünənki deyildi,
-Dodaqaltı acı-acı o güldu,
+Dodaqaltı acı-acı o güldü,
 Gözdə qalar gözlənilməz olumlar.
 
 ***
@@ -302,7 +302,7 @@ Yaranışın bəzəyidir çal-oyna.
 
 Sevinclərin yoxdu ucu-bucağı,
 El sevinsə bil ki, tanrı sevinir.
-Qız, gəlinlər oynayırdı, gülürdu,
+Qız, gəlinlər oynayırdı, gülürdü,
 El sevinsə bil ki, tanrı sevinir.
 
 Yanar oxlar yağdırıldı göylərə,
@@ -318,7 +318,7 @@ El sevinsə bil ki, tanrı sevinir.
 ***
 
 Qaraş birdən atı üstə sıçradı,
-Alçalmağın ölçusü var, yeri var.
+Alçalmağın ölçüsü var, yeri var.
 O dözmədi alçaldılmış sevincə,
 Alçalmağın ölçüsü var, yeri var.
 
@@ -754,7 +754,7 @@ Al, ağ boya harda gördün Mineldir.
 Odər ata, Şaman ata qabaqda,
 Ötər at da bəzənilir qıraqda,
 Yəhəraltı çulu ipək saçaqda
-Al, ağ boya harda gördun Mineldir.
+Al, ağ boya harda gördün Mineldir.
 
 ***
 

@@ -112,7 +112,7 @@ Rubabə təsdiq elədi:
 
 Rübabə qızaran kimi oldu, lakin qadının söhbəti göstərirdi ki, o ayrı şeydən danışır.
 
-– Bir çamadan dəftər gətirir. Görürəm, tifıl onları bir-bir əli ilə yazır. Deyirəm, ay bala, barmaqların qabar olar, bu nədir? Bakı dərsi də ağırdı. Amma əl boyda kağıza nə var. Arada yazarsan.
+– Bir çamadan dəftər gətirir. Görürəm, tifil onları bir-bir əli ilə yazır. Deyirəm, ay bala, barmaqların qabar olar, bu nədir? Bakı dərsi də ağırdı. Amma əl boyda kağıza nə var. Arada yazarsan.
 
 Vahid bacısını yanına çağırdı:
 
@@ -238,7 +238,7 @@ Bu yerlərin nə gözəl gecələri var! Xüsusilə, qışda hava qaranlıqlaşa
 
 Rübabə içəri qayıdır. Otaqda adam xarici aləmi, sükutu, soyuğu tamam unudur. Üzlərdə şənlik, deyib-gülmək, çalıb-çağırmaq həvəsi görünür. Səkkiz gündür ki, Rübabə gəlmişdir. Bunun beşini kənar evlərdə, qonaqlıqlarda keçirmişdir. Vahidin qohumları, dostları növbə ilə onları çağırırlar. Şirin söhbətdə keçən gecələrin xoş dəqiqələrindən ayrılmaq olmur. Ev sahibi gecə qonaqları buraxmır. Səhər çayını da orada içirlər. Rübabə cürbəcür insanlar ilə tanış olur. Həkim Böyük-xanımın söhbətini xatırlayır. "Bunlar hamıyamı, həmişəmi belə hörmətlidirlər? Bəs yalanmı deyirdilər? Bəlkə mənə hörmətləri Vahidin xatirinədir?"
 
-Vahidin xatirinə də olsa, elin adeti də olsa, bu ehtimalın hər ikisi Rübabəyə xoş idi.
+Vahidin xatirinə də olsa, elin adəti də olsa, bu ehtimalın hər ikisi Rübabəyə xoş idi.
 
 * * *
 
@@ -278,7 +278,7 @@ Bunu dedi, çantasından bir turac açıb Vahidə verdi. Vahid götürmək istə
 
 – Al deyirəm sənə!
 
-Rubabə dedı:
+Rubabə dedi:
 
 – Nahaq vurursunuz bu yazıqları. Bunlar dağlar üçün yaranıblar.
 

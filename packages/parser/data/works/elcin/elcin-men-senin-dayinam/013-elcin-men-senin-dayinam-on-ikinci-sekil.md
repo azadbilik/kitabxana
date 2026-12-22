@@ -91,4 +91,4 @@ Dayı. Nə direktor?
 
 Silvana. Əhməd direktor olmalıdır! Bəli! Əhməd bizim teatrın direktoru olmalıdır! O rəhbərliyə layiqdir! Direktor! Mütləq! Mütləq! *(Qışqıra-qışqıra iti addımlarla səhnədən çıxır.)* Direktor!.
 
-*(Işıq sönur.)*
+*(Işıq sönür.)*

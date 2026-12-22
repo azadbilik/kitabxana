@@ -125,7 +125,7 @@ z cavabı ləzzət eləmişdi, arxaya sərələnib yerini rahatladı . Mən Sevo
 
 -Deyim, eşit, erməni. Sənin indi bildiyin türk
 
-dilini sənin atan da bilirdi, babaların da biliblər, ona görə ki, bu dil onları qoruyub, onlara verıb, sən də ona görə bilirsən ki, bu dildən həmişə asılı
+dilini sənin atan da bilirdi, babaların da biliblər, ona görə ki, bu dil onları qoruyub, onlara verib, sən də ona görə bilirsən ki, bu dildən həmişə asılı
 
 olmusan. İndi biz rus dilini niyə bilirik, bu
 
@@ -212,11 +212,11 @@ boynumu qoltuğunun altına salıb sıxdı, mən, o da belimdə əyilib ikiqat o
 
 acanda onun üzünü gördüm, azacıq dikələ bilsəydim, başımdan aşağı sala bilərdim, boğula- boğula onu da fikirləşdim ki, bu niyə türkcəni osmanlı ləhcəsində danışır, dizlərim yerə dəyəndə özümə gəldim, gözlənilmədən saclarından yapışıb belimi dikəltdim, o, başımın üstündən aşıb yerə dəydi. Özümə gəlməmiş qolumnan tutub fırladı, köynəyimin bir yanı əlində qaldı, mən Dəvəuçan yarğanın qaşınacan yumalandım, göylükdə daş varmış belim daşa dəydi. O, bu dirəşməyi
 
-gözləmədiyindən özündən çıxmışdı, qışqıra-qışqıra üstümə yüyrdü, çatan kimi ayaqlarımı qaldırdım, çiyinlərindən yapışıb başımın üstündən atdim, ikimiz də qucaqlaşmış halda dığarlanıb yarğan aşağı lilliyə
+gözləmədiyindən özündən çıxmışdı, qışqıra-qışqıra üstümə yüyrdü, çatan kimi ayaqlarımı qaldırdım, çiyinlərindən yapışıb başımın üstündən atdım, ikimiz də qucaqlaşmış halda dığarlanıb yarğan aşağı lilliyə
 
 yıxıldıq. Mən hələ havadaikən bilirdim ki, o mənim altımda qalacaq, çünki mənnən xeyli ağır idi...
 
-Alqış səsi gəldi, hardansa, əl çalırdılar. Yəqin qulağim səsə düşüb. Özüm arxası üstəyəm, yarıyacan lilə girmişəm. Dikəldim, erməni üzü üstə düşüb,
+Alqış səsi gəldi, hardansa, əl çalırdılar. Yəqin qulağım səsə düşüb. Özüm arxası üstəyəm, yarıyacan lilə girmişəm. Dikəldim, erməni üzü üstə düşüb,
 
 qolundan tutub qaldırdım, üz-gözünəcən palçıq
 

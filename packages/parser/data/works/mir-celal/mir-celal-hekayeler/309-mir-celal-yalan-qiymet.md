@@ -24,7 +24,7 @@ Yatma tülkü kölgəsində, qoy süpürsün yel səni,
 
 Keçmə namərd körpüsündən, qoy aparsın sel səni.
 
-Bu dəfə başıma bir iş gəldi, dostluq məsələsində lap məəttəl qaldim.
+Bu dəfə başıma bir iş gəldi, dostluq məsələsində lap məəttəl qaldım.
 
 Müseyib mənim çoxdankı dostumdur. Onun yolunda çox cəfalar çəkmişəm, heç uf da deməmişəm! Bu il uşağı instituta girəndə imtahan qiymətləri aşağı idi. Müsabiqədən keçməmək qorxusu var idi. Mən ona beş qiymət yazmasaydım kənarda qalacaq idi.
 

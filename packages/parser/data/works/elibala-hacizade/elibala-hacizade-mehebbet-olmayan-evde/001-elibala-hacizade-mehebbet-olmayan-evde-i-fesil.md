@@ -37,7 +37,7 @@ Kərəm dovşanlarını burada saxlayırdı. Üç dovşandı, üçü də şəbə
 
 «Yazıq, heç hələ özünə gəlməyib. Kərəm bilmirəm bu dilsiz-ağızsız heyvanlardan nə istəyir?! Rəhmi yoxdur, elə bil, ürəyi daşdır. Kəsir, doğrayır, bunun :ürəyini çıxarıb onun ürəyinin yerinə qoyur. Ağrıya tab gətirmirlər, ölürlər» – deyə düşünən Əsmər çömbəltmə oturub qabırğalarının üstü sarıqlı dovşanın başını sığalladı.
 
-– Can, – dedi, – sənin nə günahın var? –Dovşan bu mehriban təmasdan kövrəlmiş kimi dəhşətli ağrı, əzab həkk olunmuş qonur gözlərini qaldırıb Əsmərə baxdı. Gəlin onun qabağına doğranmış kələm, kök tökdu. Ancaq dovşan yemədi.
+– Can, – dedi, – sənin nə günahın var? –Dovşan bu mehriban təmasdan kövrəlmiş kimi dəhşətli ağrı, əzab həkk olunmuş qonur gözlərini qaldırıb Əsmərə baxdı. Gəlin onun qabağına doğranmış kələm, kök tökdü. Ancaq dovşan yemədi.
 
 Əsmər Kərəmin dovşan üzərində necə rəhmsizcəsinə cərrahiyyə əməliyyatı apardığını cəmi bircə dəfə görmüşdü. Bax, o biri otaqda – Kərəmin öz laboratoriyasında stol üstə uzadılıb köks qəfəsi yarılmış dovşanın ağrının şiddətindən böyümüş gözlərində gildir-gildir yaş axdığının şahidi olan Əsmər nəzərlərimi çəkib kənarda dayanmış, ərinin soyuq, donuq sifətinə, titrəmədən, əsmədən, çox sərrast bir hərəkətlə xırda, incə cərrahiyyə alətləri ilə işləyən əllərinə fikir vermişdi. Ağlayan dovşan bıçağın altından salamat çıxmamışdı, ölmüşdü. Bundan Kərəmin özü də mə'yus olmuşdu. O, dovşanın candan olduğuna yox, təcrübəsinin baş tutmamasına heyfsilənmişdi.
 

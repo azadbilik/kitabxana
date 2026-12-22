@@ -125,7 +125,7 @@ Cümlə nəslindən həmin Adəm ona mehman olur...
 
 – Can Əli!
 
-Dərvişlər isə cuşa gəlmişdilər. Böyük dərviş getdikcə coşur, ağzı köpüklənə-köpüklənə təbərzinini göydə oynadır və elə qeyzle oxuyurdu ki, elə bil gözləri hədəqəsindən çıxırdı... Cavan dərviş səsini ona çatdıra bilmir, heyranlıqla ustadına tamaşa eləyib dururdu.
+Dərvişlər isə cuşa gəlmişdilər. Böyük dərviş getdikcə coşur, ağzı köpüklənə-köpüklənə təbərzinini göydə oynadır və elə qeyzlə oxuyurdu ki, elə bil gözləri hədəqəsindən çıxırdı... Cavan dərviş səsini ona çatdıra bilmir, heyranlıqla ustadına tamaşa eləyib dururdu.
 
 Dərviş aranı tapıb durdu. O, qəsidəni bitirmişdi. Cavan ustadının işarəsilə bala dərviş cərgələri gəzməyə başladı.
 
@@ -223,7 +223,7 @@ Gülüşdülər. Rəzi çaydan və piyalə gətirib qoydu və dərhal da qayıtd
 
 Məşədi Qulam bir fincan çaydan sonra, əlini mücrüyə atıb orada məxsusi xiridar üçün saxladığı əl yazmalarını çıxardı və bir-bir şairə nişan verməyə başladı:
 
-– Bax, bu "Xəmsəyi-Nizami"di - cildi Buxara işidi, xəttinə bir dürüst fıkir ver, hələ haşiyələrinə bir bax! Bunu göndərən buxaralı rəfıqim yazıb ki, bu bəzəkdə, bu naxışda, bu xətdə "Xəmsə" bəlkə dünyada bir dənədi, heç şah sarayında da yoxdu!.. Tamam qızıl suyuna tutulub, xalis qızıl suyu ilə yazılıbdı... Bu sənin nəüzənbillah birinci imamın Xaqaninin - "Xərabəhayi-Mədayin" idi, xətti yaxşıdı, amma təzə işdi, şikəstəynən, naxışsız-zadsız... Bunu Təbrizdən almışam....
+– Bax, bu "Xəmsəyi-Nizami"di - cildi Buxara işidi, xəttinə bir dürüst fıkir ver, hələ haşiyələrinə bir bax! Bunu göndərən buxaralı rəfiqim yazıb ki, bu bəzəkdə, bu naxışda, bu xətdə "Xəmsə" bəlkə dünyada bir dənədi, heç şah sarayında da yoxdu!.. Tamam qızıl suyuna tutulub, xalis qızıl suyu ilə yazılıbdı... Bu sənin nəüzənbillah birinci imamın Xaqaninin - "Xərabəhayi-Mədayin" idi, xətti yaxşıdı, amma təzə işdi, şikəstəynən, naxışsız-zadsız... Bunu Təbrizdən almışam....
 
 Bax, bu Quranı görürsən?.. Bilirəm səni şeir maraqlandırır, amma bir gözəlliyinə bax, zalım oğlu xəttat və bəzəkçi buna on misqal qızıl ərintisiynən naxış vurub... Nadir şeydi...
 
@@ -355,7 +355,7 @@ Cavad işini pis gorüb cəld altında oturduğu ağaca dırmandı. Dərvişlər
 
 – Ağa, orda dərvişlər Cin Cavadı öldürmək istəyirlər. Qulamla Seyyidin təzə əlyazmaya baxmaq söhbəti sonraya qaldı. Hər ikisi cəld özünü meydana yetirəndə, artıq Cavadın dostları yasavulları, garadovoyları buraya toplamış, dərvişləri bir qədər sakitləşdirib, kənara çəkməyə başlamışdılar. Məsələyə "hökumətin" qarışdığını görən və "urus silisti" ilə arası olmayan dükançılar hərə öz yerinə - piştaxtasına tərəf çəkilməkdə idi.
 
-Seyid Əzimi görüncə yasavul Ağa Bəşir və başqaları hörmətlə ona yol verdilər: Seyyid Məşədi Qulamla birlikde dərvişləre yaxınlaşdı:
+Seyid Əzimi görüncə yasavul Ağa Bəşir və başqaları hörmətlə ona yol verdilər: Seyyid Məşədi Qulamla birlikdə dərvişləre yaxınlaşdı:
 
 – Nə qəza üz verib, cənab ağalar? – deyə soruşdu.
 
@@ -665,7 +665,7 @@ Yuxarıbaşda Seyid Əzim əyləşmişdi. Onun sağ və solunda Rağib, Bixud v�
 
 Dəstərxan yığılandan sonra ilk sözə Seyid Əzim başladı:
 
-– Ağaların icazəsi ile iki təklifım var... Yerbəyerdən səslər ucaldı: -Buyur, Ağa...
+– Ağaların icazəsi ile iki təklifim var... Yerbəyerdən səslər ucaldı: -Buyur, Ağa...
 
 – Söz cənabınındı...
 
@@ -707,7 +707,7 @@ Seyyid yenidən sözünə davam etdi:
 
 – Necə əmr eləsəniz, elə də elərik, Ağa; təki siz narazı olmayın. Amma bizim üçün şərəfdi, sizin gəlməyiniz və sizə xidmət...
 
-– Çox əcəb! Bunu bilirəm, nəhayətdə də səndən razıyam. Demək, bu birinci təklifım qəbul olundu: çay vəssalam! İkinci təklifim: Ağalar! - O, məclisə göz gəzdirdi, hamını nəzərdən keçirdi, çox ciddi və böyük bir arzusunu söyləyəcəkdi, bunun üzlərdə necə əks olunacağını bilmək istəyirdi. - Bu gün çox böyük və tarixi gündü. Biz şeir məclisi, ədəb və ədəbiyyat məclisinin əsasını qoyuruq. Biz burda təzə qəzəllərimizi oxuyacağıq, böyük ustadlarımızın, bizdən əvvəl ziqiymət xəzinələr qoyub gedən sələflərimizin kitablarını, divanlarıı oxuyacağıq. Bəlkə bizim bu məclisimiz başqa şəhərlərin şairləri üçün də ülgü olacaq. Odur ki, məclisimizə bir ad verməyi təklif edirəm. Məsləhətçün deyirəm: məclisimiz qəlbə-ruha qida və səfa verən bir mövqe olduğu üçün gəlin onu, cavan bəradərimiz Məhəmmədin təxəllüsü olan Səfa adı ilə adlandıraq. Onun evində yığıldığımızdan, məsələn, "Beytüs-Səfa" adlandıraq. Necə bilirsiniz?
+– Çox əcəb! Bunu bilirəm, nəhayətdə də səndən razıyam. Demək, bu birinci təklifim qəbul olundu: çay vəssalam! İkinci təklifim: Ağalar! - O, məclisə göz gəzdirdi, hamını nəzərdən keçirdi, çox ciddi və böyük bir arzusunu söyləyəcəkdi, bunun üzlərdə necə əks olunacağını bilmək istəyirdi. - Bu gün çox böyük və tarixi gündü. Biz şeir məclisi, ədəb və ədəbiyyat məclisinin əsasını qoyuruq. Biz burda təzə qəzəllərimizi oxuyacağıq, böyük ustadlarımızın, bizdən əvvəl ziqiymət xəzinələr qoyub gedən sələflərimizin kitablarını, divanlarıı oxuyacağıq. Bəlkə bizim bu məclisimiz başqa şəhərlərin şairləri üçün də ülgü olacaq. Odur ki, məclisimizə bir ad verməyi təklif edirəm. Məsləhətçün deyirəm: məclisimiz qəlbə-ruha qida və səfa verən bir mövqe olduğu üçün gəlin onu, cavan bəradərimiz Məhəmmədin təxəllüsü olan Səfa adı ilə adlandıraq. Onun evində yığıldığımızdan, məsələn, "Beytüs-Səfa" adlandıraq. Necə bilirsiniz?
 
 Hamı bayaqdan bəri, ilk başlanğıcın ciddiyyətini dərk etdiyindən huş-guşla şairi dinləyirdi. Söz bu yerə çatanda məclisdəki şairlərin üzündə bir razılıq ifadəsi göründü:
 
@@ -723,13 +723,13 @@ Hamı bayaqdan bəri, ilk başlanğıcın ciddiyyətini dərk etdiyindən huş-g
 
 Seyid Əzim isə deyirdi:
 
-– İndi isə gəlin ilk şeir məclisimizi böyük sələfımiz və həmvətənimiz Xaqaninin "Xərabehayi-Mədain"ini oxumaqla başlayaq,sonra ustadi-qəzəl Füzulidən bir qəzəl seçib, gəlen məclisimizdə ona yazdığımız nəzirəni oxuyarıq. Bundan başqa gələn məclis üçün hərəmiz öz təklifimizi söylərik: həftədə neçə dəfə yığışırıq, nə oxuyuruq, zəmanəmizin hansı tanınmış şairinə məclisimiz haqqında xəbər yazırıq və onlarla nə kimi əlaqə saxlayırıq...
+– İndi isə gəlin ilk şeir məclisimizi böyük sələfımiz və həmvətənimiz Xaqaninin "Xərabehayi-Mədain"ini oxumaqla başlayaq,sonra ustadi-qəzəl Füzulidən bir qəzəl seçib, gələn məclisimizdə ona yazdığımız nəzirəni oxuyarıq. Bundan başqa gələn məclis üçün hərəmiz öz təklifimizi söylərik: həftədə neçə dəfə yığışırıq, nə oxuyuruq, zəmanəmizin hansı tanınmış şairinə məclisimiz haqqında xəbər yazırıq və onlarla nə kimi əlaqə saxlayırıq...
 
 ...İlk məclis şurlu keçdi. - "Xərabəhayi-Mədain"dən oxunan parçalar nəsrən tərcümə və təhlil olundu, nəzirə üçün Füzulidən qəzəl seçildi.
 
 ...Taxçanın o biri tərəfındə çətin başa düşdüyü söhbətləri mürgü döyə-döyə dinləyən Xanımsoltan bir ara anlamadığı dildə oxunan şeri mərsiyə hesab edib doluxsunmuş, ağlamış, mənasını eşidəndə "qəbrin nurnan dolsun, a bunu yazan" demiş, sonra da rəhmətlik əri Hüseyni xatırlamışdı: "Ay rəhmətlik, tez köçdün dünyadan, görmədin balalarının bu ağ gününü, Allah ruhunu şad eləsin, ay behiştlik. Mən ki, səndən bir ağır söz eşidib, acı yumruğ yeməmişəm. Elə maşallah, namxuda, balaların da özün kimidi, torpağın sanı yaşasınlar, yerində bərqərar olsunlar, ay Hüseyin" - demiş və yorğun qadın məclisin axırına doğru artıq şirin yuxuya getmişdi. Bu gecə onun ana ürəyini narahat eləyən heç bir səbəb yox idi. Balaları möhtərəm ağsaqqalların məclisində, öz evində, qulağının dibində, səhih-salim idilər.
 
-...Gece şairlər evlerinə dağılışanda yerə ilk qar düşmüşdü. Quru kolların üstunə nazik qar tütəmişdi. Təzəcə çıxan bədirlənmiş ayın soyuq işığında quru kollar incə ağ çiçəklər açmış kimi görünürdu...
+...Gece şairlər evlerinə dağılışanda yerə ilk qar düşmüşdü. Quru kolların üstunə nazik qar tütəmişdi. Təzəcə çıxan bədirlənmiş ayın soyuq işığında quru kollar incə ağ çiçəklər açmış kimi görünürdü...
 
 ...Onlar Cavadla birlikdə Bəzzazbazar başındakı nəhəng daşın üstündə, ağac altında oturub söhbət edirdilər. Cavad ona Abid əfəndidən danışırdı...
 
@@ -813,7 +813,7 @@ Sünnüdən həm dəxi bir şeyx çıxıb qüllabi,
 
 – Qardaş, yoxsa bu şarlatanları necə aşkara çıxardasan axı... Əlac elə bunadı ki, Ağa da həcv eləyib...
 
-– Lap yerinde eləyib! Din donu geymiş bu fırıldaqçılar xalqın əhli-əyalını, namusunu bədnam eləyib, yoldan çıxarırlar, hamısına da şeriət adı, din adı qoyurlar... Belə də din olar? Bunların başına dəysin bu müridbazlıq...
+– Lap yerində eləyib! Din donu geymiş bu fırıldaqçılar xalqın əhli-əyalını, namusunu bədnam eləyib, yoldan çıxarırlar, hamısına da şeriət adı, din adı qoyurlar... Belə də din olar? Bunların başına dəysin bu müridbazlıq...
 
 – Bu rüsvayçılıqdan sonra heç kəs arvad-uşağının əlindən tutub belə məclisə getməz, Ağa yaxşı eləyib! Yoxsa nəsihət yolu ilə etiqad eləyənləri bu firıldaqçılarıq çəngindən qurtarmaq olmazdı...
 
@@ -999,7 +999,7 @@ Sözü necə qurtardığını, hacını daha hansı sözlər, kəlmələrlə uta
 
 Məclisi bürüyən uzun sükutdan sonra o dilləndi:
 
-– Ağalar, həyəcanınızın səbəbi bəndəyə aydındı. Elə mən də siz gündəyəm. Bir tərəfdən kişi qeyrətli, ən ürəkli, şirin qələmli bir şair, övrət, ana təhqir olunub. Digər tərəfdən bu xəta elə bir şair tərəfindən baş verib ki, biz hamımız onun qələminə heyranıq. Mən bu barədə dünen həcvi oxuyandan sonra bir cavab yazmışam. Əgər mültefıq olmaq istəsöz oxuyaram...
+– Ağalar, həyəcanınızın səbəbi bəndəyə aydındı. Elə mən də siz gündəyəm. Bir tərəfdən kişi qeyrətli, ən ürəkli, şirin qələmli bir şair, övrət, ana təhqir olunub. Digər tərəfdən bu xəta elə bir şair tərəfindən baş verib ki, biz hamımız onun qələminə heyranıq. Mən bu barədə dünən həcvi oxuyandan sonra bir cavab yazmışam. Əgər mültefıq olmaq istəsöz oxuyaram...
 
 Məclis əhli vəziyyetdən çıxış yolu tapıldığına sevindi. Seyid Əzim əlini qoltuq cibinə sahb bayazmı çıxartdı. Lazımi vərəqi tapdı, yerində rahatlandı, adəti bir şəkildə barmaqlarını bığlarına çəkib oxumağa hazırlaşdı. Əhli-məclis intizarla şairin başlamasını gözləyirdi. Seyyid qəmli gözlərlə yığılanları bir daha nəzərdən keçirib, diqqəti-tam olduğunu görüncə oxumağa başladı:
 
@@ -1033,7 +1033,7 @@ Gərçi ol zən dəxi bir şirzəni-yektadır
 
 Ki, bu zənlikdə bizim tək kişidən əladır...
 
-Məhəmmədin qara çatmaqaşları daha da çatıldı. Onun xatirinə Natəvanın incə qəzəlləri düşdü. Məclislərin keçən yığıncaqlarında onlar bu qəzəlləri oxuyar, təriflər, onlardakı incəliyə, həzin kədərə heyran olar, ona nəzirələr yazar, qadın qələminin dərin, fəlsəfı mənasına heyrət və qibtə edərdilər. Ağa onu "Füzuli varisi" adlandırardı. "Qəribədir, son illərdə Ağa həcvin əleyhinə çıxır, həcv yazmağı əsil şairə yaraşmayan alçaq bir şey hesab eləyir. Amma indi bir gör arabir məclisdə gülüş doguran necə də ağır həcv yazmış, necə ədəbsiz sözlər işlətmişdir. Gör bir Natəvanın, bir xeyirxah vətənpərvər, füqərapərəst, qadın şairin təhqir olunması onu necə bərk qəzəbləndirmişdir ki, o öz son adətinə rəğmən belə ağır həcv yazmışdır. Bu yaxınlarda Abid əfəndiyə yazdığı həcv də belə idi. Az qalmışdı özgə namusunu qoruduğu üçün qurban olsun".
+Məhəmmədin qara çatmaqaşları daha da çatıldı. Onun xatirinə Natəvanın incə qəzəlləri düşdü. Məclislərin keçən yığıncaqlarında onlar bu qəzəlləri oxuyar, təriflər, onlardakı incəliyə, həzin kədərə heyran olar, ona nəzirələr yazar, qadın qələminin dərin, fəlsəfi mənasına heyrət və qibtə edərdilər. Ağa onu "Füzuli varisi" adlandırardı. "Qəribədir, son illərdə Ağa həcvin əleyhinə çıxır, həcv yazmağı əsil şairə yaraşmayan alçaq bir şey hesab eləyir. Amma indi bir gör arabir məclisdə gülüş doguran necə də ağır həcv yazmış, necə ədəbsiz sözlər işlətmişdir. Gör bir Natəvanın, bir xeyirxah vətənpərvər, füqərapərəst, qadın şairin təhqir olunması onu necə bərk qəzəbləndirmişdir ki, o öz son adətinə rəğmən belə ağır həcv yazmışdır. Bu yaxınlarda Abid əfəndiyə yazdığı həcv də belə idi. Az qalmışdı özgə namusunu qoruduğu üçün qurban olsun".
 
 Şair isə getdikcə artan bir qəzəb və təəssüf hissolə sözünə davam edərək oxuyurdu; elə bil Səfanın düşüncələrinə cavab verirdi:
 
@@ -1045,7 +1045,7 @@ Həcvə adət eləmək şairə bir payə deyil...
 
 Var elə zən ki, biri əlli min oğlana dəyər...
 
-...O oxuyub bitirdi, səliqə ilə bayazı bükdü. Məclisdən afərin səsı ucaldı:
+...O oxuyub bitirdi, səliqə ilə bayazı bükdü. Məclisdən afərin səsi ucaldı:
 
 – Əhsən, şairə! Həlal olsun sənə o şirazi qələmdan...
 

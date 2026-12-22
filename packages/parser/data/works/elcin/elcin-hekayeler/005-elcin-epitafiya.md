@@ -81,7 +81,7 @@ BIRINCI EHTIMAL ondan ibarətdir ki, görkəmli alimimiz Ə.Yanan gələcəkdə 
 
 IKINCI EHTIMAL isə ondan ibarətdir ki, bu şeri Ə. Yanan özü yazmış və son dərəcə təvazökar olduğu üçün, Dilbər surətinin meşşan xarakterini ifşa etməmişdir. Gələcək məqaləmizdə bu məsələnin üzərində xüsusi olaraq dayanacağıq.
 
-NƏTICƏ OLARAQ. Ölüm amansızdır. Lakin sənətkarlar heç zaman ölməz!
+NƏTİCƏ OLARAQ. Ölüm amansızdır. Lakin sənətkarlar heç zaman ölməz!
 
 Biz əziz və qədirbilən oxucularımıza söz veririk ki, gələcəkdə təzədən və bir daha təzədən, gənc alim Əlirza Yananın yuxarıda haqqında bəhs etdiyimiz həm elmi-nəzəri və həm də bədii yaradıcılığına qayıdacağıq, yeni-yeni tədqiqat əsərlərimizlə hörmətli oxucularımızı sevindirəcəyik. Yeri gəlmişkən qeyd edək ki, həmişə olduğu kimi, bu dəfə də nəşriyyatlar bu işdə öz kömək əllərini tədqiqatçılarımızdan əsirgəməməlidirlər, vaxtsız aramızdan getmiş şöhrətli alimimiz Əlirza Yananın seçilmiş əsərlərinin ikicildliyini alimlərimizin şərhləri, giriş və son sözləri, xatirələri, şəkilləri ilə bərabər yaxın zamanda oxuculara çatdırmalıdırlar.
 

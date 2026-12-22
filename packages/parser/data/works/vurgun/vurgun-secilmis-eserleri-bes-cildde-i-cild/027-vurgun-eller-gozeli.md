@@ -18,7 +18,7 @@ Hər zümrüd yamacdan bir çiçək seçər,
 Qaynar bulaqların gözündən içər
 O ellər gözəli, o el yavrusu.
 
-Teylənər dağların qılinc yalında,
+Teylənər dağların qılınc yalında,
 Bəzən açıqlıqda, bəzən qalında,
 Elə bil ay durur bulud dalında,
 O ellər gözəli, o el yavrusu.

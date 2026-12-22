@@ -28,7 +28,7 @@ Siçan tutdun gizlə, ha.
 Qonaq bu il burdadı,
 Gələn ili gözlə, ha...
 
-Dədələr deyər, yer üzündə bircə qarış yerin də “əyəsi” var, yəni yiyəsi. Buna da bizdən yeylər” deyirik, yəni bizdən yaxşılar. Indinin özündə də aramızda belə bir inam yaşayır: “Yurdu biz tərk etsək də bizdən yeylər, yəni yaxşı ruhlar yurdu tərk etməz”. Ona görə də kimsəsiz evlərə gedəndə salam ver:-Salam,
+Dədələr deyər, yer üzündə bircə qarış yerin də “əyəsi” var, yəni yiyəsi. Buna da bizdən yeylər” deyirik, yəni bizdən yaxşılar. İndinin özündə də aramızda belə bir inam yaşayır: “Yurdu biz tərk etsək də bizdən yeylər, yəni yaxşı ruhlar yurdu tərk etməz”. Ona görə də kimsəsiz evlərə gedəndə salam ver:-Salam,
 
 əyəsi. İnancımıza görə qapının ağzına qaynar su tökməzlər, çünki gördüklərin qədər də görmədiklərin var.
 

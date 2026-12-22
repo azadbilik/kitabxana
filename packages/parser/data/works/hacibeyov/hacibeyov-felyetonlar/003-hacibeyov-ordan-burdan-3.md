@@ -25,7 +25,7 @@ Adamlar bir-birini görüb soruşurlar: bu nə olan işdir, sultandan çıxmaya?
 
 Amma o, eləyə bilməz, çünki Osmanlı camaatına qanuni əsasinin tək bir ucunu göstərmək kifayətdir, dalını özləri çəkib çıxardarlar.
 
-Bəli! Əvvəlcə İstanbul qəzetələri belə yazırlar: “Sayeyi-mərhəmət – vayeyi-xilafət pənahidə kəmali-rəfahət və səadətlə yaşamaqda olan Anadolu əhaliləri dövlət məmureyini-girmanının onlar ilə olan müamileyi müşfüqanəsindən dolayi təşərrüati – binahayələrinin xaki-payi-şahanəyə təqdim edib... kefləri kök və damaqları çağ olduqlarını bildirir.”
+Bəli! Əvvəlcə İstanbul qəzetələri belə yazırlar: “Sayeyi-mərhəmət – vayeyi-xilafət pənahidə kəmali-rəfahət və səadətlə yaşamaqda olan Anadolu əhaliləri dövlət məmureyini-girmanının onlar ilə olan müamileyi müşfüqanəsindən dolayı təşərrüati – binahayələrinin xaki-payi-şahanəyə təqdim edib... kefləri kök və damaqları çağ olduqlarını bildirir.”
 
 Amma qanuni əsasidən sonra belə yazacaqlar: “Anadolu vilayətinin əhalisi acından tələf olmaqdadır. Zalım və rüşvətxor məmurların zülmü binəva əhalini cana gətirmişdir. Arvad-uşaqların ahu-naləsi göyə qalxmışdır. İstanbul bunlara tez bir əlac eləsin.”
 

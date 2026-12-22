@@ -77,7 +77,7 @@ O sola dartınır, bu sağa çəkir.
 Onun dalısınca sürünmək olmur.
 
 Qara yel lalənin açdı üzünü,
-Qərənfıl diksinib qırpdı gözünü.
+Qərənfil diksinib qırpdı gözünü.
 Deyəndə namərdə tikan sözünü,
 Gül olub ləçəyə bürünmək olmur.
 

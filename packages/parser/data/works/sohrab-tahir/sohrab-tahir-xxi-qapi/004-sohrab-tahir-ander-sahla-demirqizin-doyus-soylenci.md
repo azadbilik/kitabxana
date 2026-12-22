@@ -138,7 +138,7 @@ Qan itirib, gültək solub, saralıb,
 
 Daryaş qaçdı Parsdiyardan Hindelə,
 O, Hindeldə olub, qalıb çox belə,
-Gedib ordan güc gətirsın Parselə,
+Gedib ordan güc gətirsin Parselə,
 Ötgəm dilli ötgəm ərə basılar.
 
 O bilirdi sınıb, köçüb minbaşı,

@@ -51,7 +51,7 @@ Kərəm daha nə dedisə, Əsmər mızıldamaqla, «hə, hi» ilə cavab verib d
 
 – Mən aparıb ötürərəm, – deyə bayaqdan bu söhbəti dinləyən Hikmət sözə qarışdı. – Yaxşı əsərdir, kedək Əsmər. Mən də gedəcəyəm.
 
-Nəcibə dilotu yemiş kimi tələsik üyüdüb tökdu:
+Nəcibə dilotu yemiş kimi tələsik üyüdüb tökdü:
 
 – Hə, odey, Hikmət qardaş aparar, dünya qopmaz ki…
 

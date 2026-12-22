@@ -79,7 +79,7 @@ Təbrizdə olan alman və osmanlı konsulları həbs edilərək Qafqaza sürüld
 
 Ninanın müvəqqəti olaraq köçüb getməsinə mən də razı idim, çünki Təbrizin müqəddəratı məlum deyildi. Lakin Nina məni Təbrizdə buraxıb getmək istəmirdi. Bunun üçün də onu olduğu binadan, öz yaşadığım evə köçürmək qərarına gəlmişdim.
 
-Bu gün Həsənağa, Tütünçüoğlu Ninanı köçürmək üçün onun şeylərini bağlamaqla məşğul idilər: biz onun Təbrizdə qaldığını gizli saxlayırdıq. Bina sahibinə və başqalarına da Ninanın Təbrizdən köçub getməsini söyləyirdik.
+Bu gün Həsənağa, Tütünçüoğlu Ninanı köçürmək üçün onun şeylərini bağlamaqla məşğul idilər: biz onun Təbrizdə qaldığını gizli saxlayırdıq. Bina sahibinə və başqalarına da Ninanın Təbrizdən köçüb getməsini söyləyirdik.
 
 Mən şeyləri bağlamaqla məşğul ikən, axşam saat səkkizdə Nina da konsulxanadan qayıtdı.
 

@@ -152,7 +152,7 @@ Yerinc kimi siz çoxdandır ayıqsız,
 ***
 
 – Gəldim sizə yardım olum qonaq yox,
-Yardim etmək çox ağrını toxdadar.
+Yardım etmək çox ağrını toxdadar.
 Yaralarım, yanıqlarım sağalıb,
 Yardım etmək çox ağrını toxdadar.
 

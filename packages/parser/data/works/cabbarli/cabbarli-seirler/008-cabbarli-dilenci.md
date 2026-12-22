@@ -91,7 +91,7 @@ Təbiətin bəşəriyyətlə var ədavətimi?
 Və ya Xuda qoparıb vəd edən qiyamətimi?!
 Nədir o kölgə ki, oldu xərabəyə daxil,
 Nə qorxulu, nə müdhiş bu iştə Əzrail.
-Qara qanatlarını iftixar ilən çırpir,
+Qara qanatlarını iftixar ilən çırpır,
 Ayağına üzini tez niar edir ol pir.
 Aman! Aparma bu ac nuri-digəmi barı,
 Tərəhhüm et mənə, rəhm etgilən sən Tarı.

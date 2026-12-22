@@ -25,7 +25,7 @@ Sement zavodundan danışan qadın aşkar hiss olunan həyəcanla:
 
 – Kimdir? Adı nədir? – deyə soruşdu.
 
-– Adı?.. – Balaxanım arayışı gözünə yaxın tutüb oxudu. – Qədir, Qədir Fərəc oğlu.
+– Adı?.. – Balaxanım arayışı gözünə yaxın tutub oxudu. – Qədir, Qədir Fərəc oğlu.
 
 – Oy, oy!.. – deyə, qadın əlini ülgüc kəsmiş adam kimi ufuldadı. – Deyirsiniz maşın vurub? Vəziyyəti necədir?
 

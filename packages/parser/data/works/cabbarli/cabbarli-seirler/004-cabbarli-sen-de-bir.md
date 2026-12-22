@@ -20,7 +20,7 @@ Ahü vayla millətə ahəngüdar ol, sən də bir.
 Ruzügarın pənceyi qəhrində solmuş gülləri,
 Görgilən ey qəlbü zarım, dağüdar ol sən də bir
 Sərsəri badü xəzan soldurudu baği-ğeyrəti,
-Ibrət eylə ey könül, rəncuri ar ol sən də bir.
+İbrət eylə ey könül, rəncuri ar ol sən də bir.
 Afitabi bəxtü millət pərdeyi-zülmətdədir.
 Hardasan ey nuri-həqq, pərtov nisar ol sən də bir.
 Şeri paki ələman hədyan ilə doldurdular,

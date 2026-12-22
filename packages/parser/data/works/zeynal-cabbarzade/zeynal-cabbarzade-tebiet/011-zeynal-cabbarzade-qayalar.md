@@ -34,7 +34,7 @@ Bu sahildə, bu yerdə, bu dənizdə tapmışam.
 Bir qanadlı quş oldu uşaqlıq zamanları,
 Demirəm ki, eşqimi, sevincimi apardı.
 İndi yada salıram bircə-bircə onları.
-Ah, o günlərimin də başqa alemi vardı!
+Ah, o günlərimin də başqa aləmi vardı!
 
 İndi də oturmuşam haman qayanın üstə,
 Axşam düşür, qaranlıq gərir öz qanadını,

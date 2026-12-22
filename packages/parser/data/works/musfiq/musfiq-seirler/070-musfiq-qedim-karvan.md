@@ -16,7 +16,7 @@ Buludlar qoynunda sanki bir gümüş,
 Dərili qanğuru yavrusudur ay.
 Iştə yol ucundan çıxdı bir alay.
 Poslası ulduzlar olan bir karvan,
-Içdiyi sarı su, yediyi yavan.
+İçdiyi sarı su, yediyi yavan.
 Sarvanlar uyqulu, dəvələr yorğun.
 Nədir bu heçlikdə bu gülünc oyun?!
 Torpaq yaraları ayaqlarında.

@@ -27,7 +27,7 @@ Ayazların şiddətilə donan soyuq daşindan,
 Möminləri çağırırdı ucalan "Allah" səsi,
 O ənini† boğmadaydi zavodların nərəsi
 
-Artıq şəhər oyanmişdı… başlanmışdı hərəkət,
+Artıq şəhər oyanmışdı… başlanmışdı hərəkət,
 Harda hərəkət yaşarsa, orda yaşar bərəkət.
 Qarşı dağın göbəyindən zər qanadlı bir pəri.
 Gülümsəyən gözlərilə söyləyirdi "iləri!"

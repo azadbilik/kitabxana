@@ -27,7 +27,7 @@ Beləcə, darvazanın yanındakı balaca otaqda yaşaya-yaşaya bir də onda ay�
 
 O yay Kərim sanki birdən yuxudan ayılmışdı, fikir vermişdi ki, o, at belində bura — çay qırağına gələn kimi, Səlminaz da cuna örpəyini başına bağlayıb, qırmızı mis farşı da çiyninə keçirib suya gəlir. Kərimə qabaqlar heç baxmazdı da, kirimişcə suyunu götürüb gedərdi. Ancaq son vaxtlar əl-üzünü, ayaqlarını yumağa başlamışdı. Bir dəfə gözləri rastlaşmışdı və ikisi də qeyri-ixtiyari gülümsünmüşdü. Kərimin elə bil onda gözləri açılmışdı: qızın çiyinlərindən düşüb topuqlarını döyəcləyən qoşa hörüyünə, saya çitdən geydiyi donunun yaxasını qabardan sinəsinə və mütənasib bədəninə heyran-heyran baxıb-baxıb, nə vaxt dəli-divanə olduğunu bilməmişdi.
 
-Qara kəhəri çayda o qədər yumuşdu ki, heyvanın qara tükləri az qala ağarmağa başlamışdı. Və arada bir kəlmə də kəsməsələr, onların sevdası dilə-dişə düşmüşdu.
+Qara kəhəri çayda o qədər yumuşdu ki, heyvanın qara tükləri az qala ağarmağa başlamışdı. Və arada bir kəlmə də kəsməsələr, onların sevdası dilə-dişə düşmüşdü.
 
 Günlərin birində isə Xanımcahan xanımın kənd içindəki bütün yenilikləri, məlumatları vaxtlı-vaxtında, isti-isti gətirən «simsiz teleqrafı» Məsmə arvad bu xəbəri də astaca onun qulağına pıçıldamışdı. O sözdən sonra Xanımcahan xanım gündə beş-on dəfə görüb buyurduğu Kərimə zənlə baxıb başa düşmüşdü ki, Məsmə arvadın bu xəbəri də düzdü, çünki Kərimin iri, qara gözləri qabaqkı kimi qayğısız, şən deyildi, fikirli-fikirli gəzib-dolanırdı, tez-tez ah çəkirdi, deyilən tapşırıqları yaxşı yadında saxlaya bilmirdi.
 
@@ -87,7 +87,7 @@ Kərim deməyə söz tapmamışdı. Gözləri yaşla dolmuşdu.
 
 Bir həftə sonra Canəli bəy Səlminazla Kərimin toyunu eləmişdi. Kənd camaatının yaman xoşuna gəlmişdi bəyin bu hərəkəti. Eşidən-bilən əlindən qopanı — kimi pul, kimi parça, kimi qoyun kətirmişdi Canəli bəyin həyətinə. Kimi, Kərimin adına, kimi bəyin adına, Canəli bəy gələn hədiyyələri — qara qoçlardan başqa — təzə bəylə gəlinə bağışlamışdı, Xanımcahan xanım da çox da böyük olmayan mağara girib qız-gəlinin arasında əyləşmiş Səlminazın başına Xorasandan Canəli bəyin gətirdiyi tirmə şalı bağlamış, əyilib onun göyçək üzündən öpmüş və:
 
-—Xoşbəxt ol, qızım! — demişdi. Anasını çoxdan itirmiş, bu xoş günundə ana xeyir-duası eşitmək arzusu ilə qəlbi çırpınan, ancaq bunun heç vaxt mümkün olmayacağını başa düşüb taleyi ilə barışaraq niskilli bir sevinc içində oturmuş Səlminaz ədəblə ayağa qalxaraq Xanımcahan xanımın əlindən öpüb başını sinəsinə söykəmiş, ağlamışdı.
+—Xoşbəxt ol, qızım! — demişdi. Anasını çoxdan itirmiş, bu xoş günündə ana xeyir-duası eşitmək arzusu ilə qəlbi çırpınan, ancaq bunun heç vaxt mümkün olmayacağını başa düşüb taleyi ilə barışaraq niskilli bir sevinc içində oturmuş Səlminaz ədəblə ayağa qalxaraq Xanımcahan xanımın əlindən öpüb başını sinəsinə söykəmiş, ağlamışdı.
 
 Səlminazın o gecə başına yağan ağ noğullar sakit, mülayim qış gecəsində yağan lapar-lapar qar dənələri kimi sonralar da heç vaxt yadından çıxmamışdı. Və əslində, Səlminazın o gecədən şirin gecəsi olmamışdı ömründə.
 
@@ -177,7 +177,7 @@ Qəzəb qarışıq bir yazıqlıqla Kərimi süzürdü. Ürəyində Allaha yalva
 
 Bayaqdan bəri, bu gərgin anların içində, Kərim birinci dəfə olaraq öz ürəyində danışmışdı: «Sənin çörəyin var idi ki!... Hamısı haramdı, qandı, irindi sənin çörəyin! O qızıllar da sənin döyül. Bu camaatın ürəyinin qanıdı o qızıllar! Mən öz çörəyimi yemişəm, sənin çörəyini yeməmişəm, bəy!»
 
-Və birdən Kərimin yadına düşmüşdü ki, bəy deyəsən adamın ürəyindən keçənləri oxuya bilir — necə ki, o zaman, Səlminazın eşqi ürəyini yandıranda onun arzularını gözündən oxuyüb üzünə demişdi. Bu, onu sarsıtmışdı. Kərim elə bilmişdi ki, ayağının altında yer aralandı və o, nəhayətsiz bir boşluğa düşdü.
+Və birdən Kərimin yadına düşmüşdü ki, bəy deyəsən adamın ürəyindən keçənləri oxuya bilir — necə ki, o zaman, Səlminazın eşqi ürəyini yandıranda onun arzularını gözündən oxuyub üzünə demişdi. Bu, onu sarsıtmışdı. Kərim elə bilmişdi ki, ayağının altında yer aralandı və o, nəhayətsiz bir boşluğa düşdü.
 
 Yaxşı ki, bu zaman bəy dillənmişdi:
 
@@ -209,7 +209,7 @@ Bəyin gülüşü elə sirayətedici idi ki, çaşıb nə edəcəyini bilməyən
 
 – Namərd! — o, quyruğu tapdanmış gürzə kimi fısıltıyla yerindəcə fırlanıb, içəri açılan qapının dalından tiyəsi par-par parıldayan beli götürərək Kərimə vermişdi:—Qaz! Qaz ocağın içini, çıxart o sarıları!
 
-Kərim heç nə demədən beli almışdı, ağzını dolduran qanı tüpürmüşdü, tüpürcəyinin içindən nə isə həsirin üstünə düşub tappıldamışdı. Canəli bəy tappıltı gələn tərəfə baxmışdı, çəliyinin ucu ilə qanlı tupürcəyin içindəki üç diş qırığını saymışdı, qəzəbli-qəzəbli çımxırmışdı:
+Kərim heç nə demədən beli almışdı, ağzını dolduran qanı tüpürmüşdü, tüpürcəyinin içindən nə isə həsirin üstünə düşüb tappıldamışdı. Canəli bəy tappıltı gələn tərəfə baxmışdı, çəliyinin ucu ilə qanlı tupürcəyin içindəki üç diş qırığını saymışdı, qəzəbli-qəzəbli çımxırmışdı:
 
 – Cəld ol, küçük!
 

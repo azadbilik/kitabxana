@@ -18,7 +18,7 @@ Nadandı ki, nadandı ki, nadan, başa gəlməz.
 İldən-ilə, gündən-günə məğşuşlaşır işlər,
 Təğyir tapır, başqalaşır rahü rövüşlər,
 Hər yanə baxırsan qıcambdır bizə dişlər,
-Axırda bizı məhv edəcəkdİr bu yerişier,
+Axırda bizi məhv edəcəkdİr bu yerişier,
 Millet olacaq qəflətə qurban, başa gəlməz.
 
 Gəzdim Bakt, Daşkondi, Orinburqu, Saman,
@@ -47,15 +47,15 @@ Bildim ki, bu cür eyb, bu nöqsan başa gəlməz.
 
 Hər yana baxırsan hamısı zirü zəbərdİr,
 Iran da, Buxara da bütün xak-bəsərdir,
-Osmanlı bulardan dəxi min kərre betərdir,
+Osmanlı bulardan dəxi min kərrə betərdir,
 Her yerdə müselman deyilən qanlı-cigərdir,
 Bu qövmidə yoxdur sərü saman, başa gslməz.
 
 Men görmedim esla oları məktəbə rağib,
-Ya mərifətə, elm ve ya sənəte talib.
-Bu məsəle moxsusən olur diqqəti-calib.
+Ya mərifətə, elm ve ya sənətə talib.
+Bu məsələ moxsusən olur diqqəti-calib.
 Var yazmah gərçi daha çox başqa motalib,
-Lakin nə somər, min kərə yazsan, başa gəlmez.
+Lakin nə somər, min kərə yazsan, başa gəlməz.
 
 Bir parələri oğrudu, quldurdu təmami,
 Bir parələri də itirİb qürbü məqami,
@@ -67,13 +67,13 @@ Her yerde soyur, soymalayır xəlqi her alim,
 Her yerdə hökumət eləyir cəbrü məzalim,
 Hər yane gedirsən görünür başqa əvalim,
 Bİr kimsədə yoxdur əbəda məsleki salim,
-Bİdad eləyib, tökmeyəsen qan, başa gəlmez.
+Bİdad eləyib, tökmeyəsen qan, başa gəlməz.
 
-Biclər bürünür intıligent cildine fahiş,
+Biclər bürünür intıligent cildinə fahiş,
 Qırxır kasıbı, şüğl eləyir fiskü fəvahiş.
 Biçarə evam eyləyir onlara nəvaziş,
 Hər kimsədə var ortahğa düşməyə xahiş,
-Bu işler olur heyrətə şayan, başa gəlməz.
+Bu işlər olur heyrətə şayan, başa gəlməz.
 
 Mən yaxşı gəzib, yaxşı düşündüm hamı halı,
 Bilmərra dəxi boşlamışam bəzi xəyah,

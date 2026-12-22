@@ -202,7 +202,7 @@ Arzu səliqə ilə öz kitablarını yığdığı kiçik dolabının yuxarı tə
 
 Ələsgər müəllim o fotoşəkilə baxdı və bir söz demədi.
 
-Arzunun çox sevdiyi və par-par parıldayan nikel çərçivəyə saldığı bu fotoplakat Stalin baba ilə balaca bir qızın şəkli idi: Kremldəki qəbul zamanı o balaca qız Stalin babaya bir dəstə gül verib onu qucaqlamışdı, Stalin baba da o balaca qızı bağrına basmışdı, ikisi də gülürdü və nə vaxtki Arzunun kimə isə hirsi tuturdu, nəyə görəsə qanı qaralırdı, onda o şəkli gözlərinin qabağına gətirirdi. Stalin babanın da, o balaca qızın da gülən gözləri Arzunun ürəyini sevinclə, məhəbbətlə, nikbinliklə doldururdu.
+Arzunun çox sevdiyi və par-par parıldayan nikel çərçivəyə saldığı bu fotoplakat Stalin baba ilə balaca bir qızın şəkli idi: Kremldəki qəbul zamanı o balaca qız Stalin babaya bir dəstə gül verib onu qucaqlamışdı, Stalin baba da o balaca qızı bağrına basmışdı, ikisi də gülürdü və nə vaxtkı Arzunun kimə isə hirsi tuturdu, nəyə görəsə qanı qaralırdı, onda o şəkli gözlərinin qabağına gətirirdi. Stalin babanın da, o balaca qızın da gülən gözləri Arzunun ürəyini sevinclə, məhəbbətlə, nikbinliklə doldururdu.
 
 Ələsgər müəllim bu fotoplakatı məktəbdəki bütün sinif otaqlarına vurdurmuşdu, amma Arzu üçün bu az idi, plakatlar satılan mağazadan bunu alıb gətirib evdə beləcə divardan asmışdı. Arzu haradasa oxumuşdu ki, bu bəxtəvər qızın adı Gelya Markizovadır və Arzu bu fotoşəkli o qədər çox istəyirdi ki, hətta Gelya Markizovaya paxıllıq da eləmirdi, düzdü, hərdən gözünü yumub o fotoda Gelya Markizovanın yerində özünü təsəvvür edirdi, özü Stalin babaya gül dəstəsi verirdi, özü Stalin babanı qucaqlayıb öpürdü və bu, Arzunun ən gözəl xəyallarından biri idi... Gelya Markizova, əlbəttə, ən xoşbəxt sovet qızı idi...
 

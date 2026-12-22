@@ -41,7 +41,7 @@ Millətsən, millət! Xoşum gəlir bu qarğalarm içİndə elə qarğa
 var ki, gecə-gündüz avtomobil ilə eşy-işrət edə-edə və yay fosli
 ömrünü gözəl yaylaqlarda naməhremlərlo keçirdə-keçirde, hor yerdə
 ki, yjğıncaq olub ve Anatolu hərbzədotorinə müavinət mesoləsi ortalığa
-qoyubdur, rəhmətlik Əbdülbəmid kimi gözlərinden əbəratiqotrati-
+qoyubdur, rəhmətlik Əbdülbəmid kimi gözlərindən əbəratiqotrati-
 yaş axjdıb yığmcaqda olan bitli-sirkəli müsəlman qardaşlara
 boyük bir minnət qoyubdur ki, mezlumların uğrunda çalışmaqdan
 neçə defələr qeşş edib özündən gedibdir. Ravi and içir və deyir ki,

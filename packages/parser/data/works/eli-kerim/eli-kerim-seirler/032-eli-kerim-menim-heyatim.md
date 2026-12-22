@@ -26,7 +26,7 @@ Qanadını bilmədən sındırdığım bir quşun
 Hanı yanaqlarının yaşını silib asta,
 Bənövşəyə, laləyə dərdli sirdaş olduğum?
 Dizəcən ot içində, ya da bir budaq üstdə,
-Gah tək qalan bir söyud, gah da
+Gah tək qalan bir söyüd, gah da
 bir daş olduğum?
 Qorxuram ki, söz açıb bunu deyəm, o qala.
 Eşqi könlümə bağlı bağça da var, bağ da var.

@@ -21,9 +21,9 @@ Zülm edir firqeyi-qəssabə, utanmır tandan,
 Möhri-zibhiyyə alır bac ölüdən, həm diridən,
 Mən belə zülmü sitəm xəlqə reva görməmişəm,
 Ey şəbüstərli dadaşlar, sizə mən neyləmişəm?
-Görürsüz mən nə ajanam, nə qazax, ay kişiler,
-Görməyir qondara hərgiz bu ayaq, ay kişiler,
-Salmışam lifəli şalvanma bağ, ay kişiler,
+Görürsüz mən nə ajanam, nə qazax, ay kişilər,
+Görməyir qondara hərgiz bu ayaq, ay kişilər,
+Salmışam lifəli şalvanma bağ, ay kişilər,
 Pantalon geyməmişəm, bığlanmı burmamışam,
 Ey şəbüstərli dadaşlar, sizə mən neyləmişəm?
 Küfnmə hökm elədiz hansı günah ilə mənim?
@@ -33,7 +33,7 @@ Qızızı hazır edib məclisə, dindirməmişəm,
 Ey şəbüstərli dadaşlar, sizə mən neyləmişəm?
 Mən filankəs deyiləm, siğəmə irad edəsən,
 “Get, kəbin kəsmə” deyə, üstümə fəryad edəsən,
-Yıxasan xəlqin evin, öz evin abad edəsen.
+Yıxasan xəlqin evin, öz evin abad edəsən.
 Mən hələ hiç kəsin qəlbini smdırmamışam,
 Ey şəbüstərli dadaşlar, sizə mən neyləmişəm?
 Ey əmu, çək qılıncın, eylə mürəbbayə hücum,

@@ -40,6 +40,6 @@ Hesari-şəhre bənzeyir ornın zəxim heykəli,
 Olub yazıq camaatın bu şəhrdə mühəssəli,
 Nisayı sevdiyindən ol soraq edər əramili.
 Ədili yox zəmanədə ağırdı daşı molianın,
-Əvezdi sanki girməye səri-təraşı mollanın.
+Əvezdi sanki girməyə səri-təraşı mollanın.
 
 - “Molla Nəsraddin”, 12 fevral 1914, N 5

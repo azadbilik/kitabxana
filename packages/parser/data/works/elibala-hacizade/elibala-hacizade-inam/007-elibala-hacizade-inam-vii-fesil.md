@@ -73,7 +73,7 @@ Bəhruz fikrə getmişdi. Bu söhbət onu elə tutmuşdu ki, Qulamı tamam yadda
 
 Bəhruz cavab vermədi. İti addımlarla uzaqlaşıb maşının yanına gəldi. Fikirli-fikirli kabinaya qalxdı.
 
-«İdris adam öldürməyib, oğurluq eləməyib. Onu tutmaq da olmaz. Amma o, qatildir. O, insanlıq öldürub, xeyirxahlıq öldürüb, inam öldürüb!» Bu yerdə nə üçünsə Bəhruz bu qış vəfat eləmiş qonşuları Əsgər kişini xatırladı. O, neçə müddət idi xəstə yatırdı. Həkimlər böyük oğluna, arvadına xəlvət başa salmışdılar ki, kişi xərçəng xəstəliyinə tutulub. Sağalıb bir də yorğan-döşəkdən durmağına ümid yoxdu. Gündən-günə zəifləyir, üzülürdü. Gözləri çuxura düşmüşdü. Ancaq kişi elə nikbin idi ki, ölüm fikrini ürəyinə belə gətirmirdi. Balalarını başına yığıb ümidlə:
+«İdris adam öldürməyib, oğurluq eləməyib. Onu tutmaq da olmaz. Amma o, qatildir. O, insanlıq öldürüb, xeyirxahlıq öldürüb, inam öldürüb!» Bu yerdə nə üçünsə Bəhruz bu qış vəfat eləmiş qonşuları Əsgər kişini xatırladı. O, neçə müddət idi xəstə yatırdı. Həkimlər böyük oğluna, arvadına xəlvət başa salmışdılar ki, kişi xərçəng xəstəliyinə tutulub. Sağalıb bir də yorğan-döşəkdən durmağına ümid yoxdu. Gündən-günə zəifləyir, üzülürdü. Gözləri çuxura düşmüşdü. Ancaq kişi elə nikbin idi ki, ölüm fikrini ürəyinə belə gətirmirdi. Balalarını başına yığıb ümidlə:
 
 – Qışın çıxmağına az qalır, – deyirdi. – Bu gün-sabah yaz, yay gəlir. Onacan mən də yaxşılaşaram, ayağa duraram. Köçərik bağımıza. Dənizə gedərik, çimərik. Mən də uzanaram kəhraba kimi qumun üstündə, gün vurar, bütün azar-bezarım canımdan çıxar...
 

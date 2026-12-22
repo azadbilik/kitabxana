@@ -31,7 +31,7 @@ Gəlir qumral quzusu!
 Yağış ruzu gətirir,
 Novruz gəlib yetirir!
 Qüvvət dolur qollara,
-Eller çıxır yollara;
+Ellər çıxır yollara;
 Dümaları gözləyir!
 Bülbül gülü izləyir,
 Şaxta, boran sovuşur!

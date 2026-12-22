@@ -211,7 +211,7 @@ Bəs məni neylərsən, vəsməni neylərsən?
 
 *Gülpəri daxil olur.*
 
-**Minnət xanım**. Ay Gülpəri, bərəkallah, çox yaxşı iş gördun. İndi mənim işim qalıbdır. Mən bu saat gedəcəyəm atam evinə, ancaq bir hovur buraya gəlib, sonra yenə gedəcəyəm. Sən sabah mənim çarşabımı geyərsən və qapının ağzında gözlərsən, mən ərimdən talağ kağızımı alıb sənə verəcəyəm. Onu da yanında saxlarsan, sonra hər nə lazımdır mən sənə deyərəm.
+**Minnət xanım**. Ay Gülpəri, bərəkallah, çox yaxşı iş gördün. İndi mənim işim qalıbdır. Mən bu saat gedəcəyəm atam evinə, ancaq bir hovur buraya gəlib, sonra yenə gedəcəyəm. Sən sabah mənim çarşabımı geyərsən və qapının ağzında gözlərsən, mən ərimdən talağ kağızımı alıb sənə verəcəyəm. Onu da yanında saxlarsan, sonra hər nə lazımdır mən sənə deyərəm.
 
 **Gülpəri**. Baş üstə, xanım.
 

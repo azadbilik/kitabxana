@@ -23,7 +23,7 @@ Söz bilməsəm ortalığa girmərəm.
 Cavanhğım aldatmasın heç səni,
 Cavabın verərəm, sazı vermərəm.
 **Qoca aşıq**
-° R|mdir ki, qan ağlayır qəminden?
+° R|mdir ki, qan ağlayır qəmindən?
 ° J^İ^dir ki, heç düşməyir dəmindən
 O kimdir ki, ayrılıb həmdəmindən
 Buna cavab verən aşıq var olsun!

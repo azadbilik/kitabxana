@@ -249,7 +249,7 @@ Kamal Abdullayevin istedadlı «ədəbi-bədii əsərləri» bizi yaxın keçmi�
 
 ### Üçüncü məqalə
 
-Əlbəttə, ədəbi proses həmişə zaman mənasında öz müasir dövrünun ədəbi-bədii təsərrüfatı ilə məşğul olur, bu təsərrüfatı saf-çürük edir, lakin xalqın taleyində elə mərhələlər yaranır ki, ədəbi proses burada yalnız çağdaş dövrün nəzəri-estetik salnaməçisi ola bilməz, o, xalqın öz irsinə həqiqi mənada sahib çıxa bilməsi naminə də fəaliyyət göstərməlidir.
+Əlbəttə, ədəbi proses həmişə zaman mənasında öz müasir dövrünün ədəbi-bədii təsərrüfatı ilə məşğul olur, bu təsərrüfatı saf-çürük edir, lakin xalqın taleyində elə mərhələlər yaranır ki, ədəbi proses burada yalnız çağdaş dövrün nəzəri-estetik salnaməçisi ola bilməz, o, xalqın öz irsinə həqiqi mənada sahib çıxa bilməsi naminə də fəaliyyət göstərməlidir.
 
 Nə demək istəyirəm?
 
@@ -369,7 +369,7 @@ Orasını da qeyd edim ki, 1990-cı ilin may ayında mən Türkiyənin Ərciyəz
 
 Pozitanoda isə, məlum olduğu kimi, 1940-cı ildə vəfat etmiş Leo Nissimbaum dəfn olunub.
 
-Lakin bu yerdə də biz maraqlı bir faktla qarşılaşırıq. Əsəd bəy yaradıcılığının araşdırıcılarından, ədəbiyyatımızın dostu Hans Əhməd Şmide Pozitanoda Əsəd bəyin həmin qəbrinin fotoşəklini mənə göndərmişdir və o şəkildə qəbrin başdaşı üzərinə həkk olunmuş yazını oxumaq mümkündur: ərəb dilində «Bismillahir-rəhmanir-rəhim. Məhəmməd Əsəd bəy. Vəfat etdi və onun ömrü 36 il oldu. Allah ona qəni-qəni rəhmət eləsin» – sözləri yazılmış və vəfat tarixi göstərilmişdir: 1942.
+Lakin bu yerdə də biz maraqlı bir faktla qarşılaşırıq. Əsəd bəy yaradıcılığının araşdırıcılarından, ədəbiyyatımızın dostu Hans Əhməd Şmide Pozitanoda Əsəd bəyin həmin qəbrinin fotoşəklini mənə göndərmişdir və o şəkildə qəbrin başdaşı üzərinə həkk olunmuş yazını oxumaq mümkündür: ərəb dilində «Bismillahir-rəhmanir-rəhim. Məhəmməd Əsəd bəy. Vəfat etdi və onun ömrü 36 il oldu. Allah ona qəni-qəni rəhmət eləsin» – sözləri yazılmış və vəfat tarixi göstərilmişdir: 1942.
 
 Məxəzlər isə, yuxarıda qeyd etdiyim kimi, Leo Nissimbaumun 1940-cı ildə vəfat etdiyini xəbər verir. Bundan başqa, belə çıxır ki, dəfn olunan şəxs 1905-ci ildə yox, 1906-cı ildə anadan olmuşdur. Deməli, Pozitano qəbiristanlığında dəfn olunmuş şəxs Leo Nissimbaum yox, başqası da ola bilər...
 

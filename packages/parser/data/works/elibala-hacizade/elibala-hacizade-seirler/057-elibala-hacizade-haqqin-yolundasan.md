@@ -21,7 +21,7 @@ Sənin dünyamızda bənzərin yoxdu!
 
 Hatəmin, Hacının qəlbi var səndə,
 Səxavət kanısan, Gülağa Tənha!
-Küskun taleyimin dərya sevinci,
+Küskün taleyimin dərya sevinci,
 Canımın canısan, Gülağa Tənha!
 
 Gözü qan-yaş tökən, sinəsi dağ-dağ

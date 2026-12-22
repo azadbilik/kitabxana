@@ -173,7 +173,7 @@ hayındaydı ki, görəsən, bu küknar ağaclarının dibini sulayandan sonra n
 
 köpükləndikcə, Ağagül fikirləşirdi ki, birdən sabahdan Nisə daha onunla görüşməz, bu ifritə arvadın ucbatından əsgərlikqabağı ürəyi düşər partlamaya və bu dəm
 
-Zübeydə də bu göy şalvarlı, nazik sarı köynəkli, «aerodrom», bukle papaqlı oğlana baxıb, fikirləşirdi ki, Firuzənin, özü də ağıllı Firuzənin göyçək qızı Nisə bu uzundraz, arıq, üzünə hələ əməlli-başlı tük çıxmamış, seyrək bığlı bu axmaqda nə görüb? Oğlan gərək yaraşıqlı olsun, oğlan gərək güclü olsun, oğlan gərək kişi olsun və kişinin də gərək cibi dolu olsun və həmin kişi də gərək qızı elə öpsün ki, bunü heç kim görməsin; amma birdən-birə Zübeydə burasını da fikirləşdi ki, əvvəla, pul əl çirkidi, ikincisi də heç kim heç nə görməz, amma Zübeydə görər.
+Zübeydə də bu göy şalvarlı, nazik sarı köynəkli, «aerodrom», bukle papaqlı oğlana baxıb, fikirləşirdi ki, Firuzənin, özü də ağıllı Firuzənin göyçək qızı Nisə bu uzundraz, arıq, üzünə hələ əməlli-başlı tük çıxmamış, seyrək bığlı bu axmaqda nə görüb? Oğlan gərək yaraşıqlı olsun, oğlan gərək güclü olsun, oğlan gərək kişi olsun və kişinin də gərək cibi dolu olsun və həmin kişi də gərək qızı elə öpsün ki, bunu heç kim görməsin; amma birdən-birə Zübeydə burasını da fikirləşdi ki, əvvəla, pul əl çirkidi, ikincisi də heç kim heç nə görməz, amma Zübeydə görər.
 
 Kəndin arvadları deyirdi ki, Zübeydə bilməyən şeyə qurd düşər. Yəqin belədi ki, belə deyirlər də... Amma niyə belədi? Bax, bax, bax, bu da birinci dəfəydi ki, Zübeydə kəndin arvadlarının onun haqqında dediyi sözləri top-tüfəngə tutmurdu, təsdiq eləyirdi, lap quzu kimi təsdiq eləyirdi və yanıb-yaxılırdı da ki, axı, niyə belədi?
 

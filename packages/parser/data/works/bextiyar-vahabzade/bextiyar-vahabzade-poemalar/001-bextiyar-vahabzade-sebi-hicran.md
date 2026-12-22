@@ -657,7 +657,7 @@ Adı insan olsa da, insana cəllad olur!
 Didir biri-birini təriqətlər, nəsillər.
 Qardaş qardaşa düşmən, oğul ataya düşmən,
 Didir biri-birini xaqanlar hikkəsindən.
-Füzuli ömru boyu
+Füzuli ömrü boyu
 Neçə-neçə qanların,
 Odların, üsyanların
 Burda şahidi oldu.

@@ -29,7 +29,7 @@ bir çıxış yoludur.
 olmağından xəbərsizlik.
 Məsələn, o qız başqa birisini
 sevdiyi halda,
-Əlındə başqa bir adamın
+Əlində başqa bir adamın
 Əlinin yazısı olduğunu bilirdi.
 Adamlar izi itirmək üçün
 Əllərini dənizə atırlar.

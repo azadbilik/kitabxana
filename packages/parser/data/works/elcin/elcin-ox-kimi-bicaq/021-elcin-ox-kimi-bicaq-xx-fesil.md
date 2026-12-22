@@ -405,7 +405,7 @@ Fəttah qızıl saatı Cəbinin ovcuna basdı:
 
 – Hə, hə, sənə verirəm! Yeri, yeri, get gir evinə! – Fəttah Cəbinin qolundan çəkib darvazanın qapısından içəri saldı və Cəbi əlində tutduğu saata baxa-baxa bu dəfə vurnuxmadı, təzədən ləzzətlə zümzümə edə-edə həyətdən keçib pilləkənlə ikinci mərtəbəyə qalxdı:
 
-Bülbul bağlarda səs salır: cəh-cəh-cəh!
+Bülbül bağlarda səs salır: cəh-cəh-cəh!
 
 Güllərin ətrini alır, bəh-bəh-bəh!
 

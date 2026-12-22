@@ -47,4 +47,4 @@ Gənc aktrisa R.Cabbarovanın ifasında cürətli, mübariz qız Gülüş surət
 
 Rəssamlardan İ.Seyidova və E.Almaszadə tərəfindən verilmiş çox ifadəli bədii tərtibat operanın ümumiyyətlə yaxşı mənimsənilməsinə çox kömək edir.
 
-Mən "Sevil" operasının bir neçə tamaşasında olmuşam. Hər dəfə tamaşaçıların böyük heyranlıqlarına şahid olmuşam və hər dəfə yuxarida qeyd etdiyim təəssürat və fikirlərimin yenidən təsdiq edildiyini kor-görmüşəm. "Sevil" tamaşası bizim ictimaiyyət və tamaşaçı kütləsi tərəfindən den 1953-cü ilin ən yaxşı, ən görkəmli əsəri kimi qiymətləndirilmişdir. "Sevil" opera və tamaşasının Dövlət mükafatına təqdim edilməsini müvafiq və layiq bilirəm.
+Mən "Sevil" operasının bir neçə tamaşasında olmuşam. Hər dəfə tamaşaçıların böyük heyranlıqlarına şahid olmuşam və hər dəfə yuxarıda qeyd etdiyim təəssürat və fikirlərimin yenidən təsdiq edildiyini kor-görmüşəm. "Sevil" tamaşası bizim ictimaiyyət və tamaşaçı kütləsi tərəfindən den 1953-cü ilin ən yaxşı, ən görkəmli əsəri kimi qiymətləndirilmişdir. "Sevil" opera və tamaşasının Dövlət mükafatına təqdim edilməsini müvafiq və layiq bilirəm.

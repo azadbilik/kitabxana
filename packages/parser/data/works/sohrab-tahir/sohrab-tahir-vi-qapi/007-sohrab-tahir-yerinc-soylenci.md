@@ -198,7 +198,7 @@ Sevir ancaq doğru, düzgün adamlar.
 
 ***
 
-Nə eşidib, nə görmuşəm səni mən.
+Nə eşidib, nə görmüşəm səni mən.
 Baş ayaqdır, aldatmaqdır bu sevgi.
 Çıxıb önə şah deyirsən özünə,
 Baş ayaqdır, aldatmaqdır bu sevgi.

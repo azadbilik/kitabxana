@@ -39,7 +39,7 @@ Məsələ aydınlaşdı, buna görə də mən qabaqca Ninanın söz açmasına i
 
 – Təzə təhlükə?
 
-Mən qabağımdakı çayı qarışdırıb içincə o bir neçə kərə bu sualı mənə verdi, çünki hamıdan artıq təhlükədən Məşədi Kazım ağa qorxurdü. Əvvəla, təhlükə zamanlarında Məşədi Kazım ağanın maliyyə işləri zərərdidə olurdu, çünki o, paranı ancaq inqilabdan qazanırdı. İkincisi də, təhlükə zamanlarında təhlükəyə qarşı hazırlıq görmək üçün artıq para lazım gəldikdə Məşədi Kazım ağa verməli idi. Onun qorxusu bu iki səbəbdən ola bilərdi. Otaqda bir səbirsizlik davam “dirdi. Məşədi Kazım ağa Ələkbər yoldaşa tərəf dönüb:
+Mən qabağımdakı çayı qarışdırıb içincə o bir neçə kərə bu sualı mənə verdi, çünki hamıdan artıq təhlükədən Məşədi Kazım ağa qorxurdu. Əvvəla, təhlükə zamanlarında Məşədi Kazım ağanın maliyyə işləri zərərdidə olurdu, çünki o, paranı ancaq inqilabdan qazanırdı. İkincisi də, təhlükə zamanlarında təhlükəyə qarşı hazırlıq görmək üçün artıq para lazım gəldikdə Məşədi Kazım ağa verməli idi. Onun qorxusu bu iki səbəbdən ola bilərdi. Otaqda bir səbirsizlik davam “dirdi. Məşədi Kazım ağa Ələkbər yoldaşa tərəf dönüb:
 
 – Qəribə adamdır hal.. – dedi və sonra da məclisə müraciətlə sözünə davam etdi: – Bu inqilabda biz də iştirak edirux, ya yox?l Bəs biz bilməyək ki, başımıza nə gəlir?1
 

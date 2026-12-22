@@ -61,7 +61,7 @@ Bir azdan bizim yaşadığımız mərtəbənin iri dəhlizində klarnet səsi e�
 
 Aradan xeyli keçdi. Birdən qızların arasından kim isə ucadan dedi:
 
-– Qarmon. – Bu bir kəlmə sözü eşidən kimi Sünbül dərhal qanrılıb səs gələn tərəfə baxdı. Bu sözü öz rəfiqəsinin dediyini görüb gülümsündu. Bu söz mənə işarə idi.
+– Qarmon. – Bu bir kəlmə sözü eşidən kimi Sünbül dərhal qanrılıb səs gələn tərəfə baxdı. Bu sözü öz rəfiqəsinin dediyini görüb gülümsündü. Bu söz mənə işarə idi.
 
 İndi də məclisə qarmon gətirmək istəyirdilər.
 
@@ -223,7 +223,7 @@ Bu ağır xəbəri eşidən kimi, başılovlu evdən çıxdım. Fikir-xəyalət 
 
 Mən barmaqlarımın ucunda, ehmal-ehmal yeriyib içəri girdim. Çarpayılara göz gəzdirdim. Budur pəncərənin ağzındakı çarpayı. Gözlərim bir anlığa bu çarpayıya zillənir. Bu anda mən hər şeyi apaydın görürəm, anamın ağ saçları pəjmürdə, pərişan halda ağ balıncın üstünə dağılmış, dodaqlarının qanı qaçmış, gözləri lap çuxura düşmüş, rəngi avazımışdı. Aman Allah!! Budu mənim anam? Bu ki, onun kölgəsidir. Bu ki, quru bir qəfəsdir. Mən özümü saxlaya bilmədim.
 
-«Ana» deyib irəli cumdum. Bu bir kəlmə sözü deyərkən səsim daş dəymiş şüşə kimi cingildədi, sınıb yerə tökuldü. O, gözlərini açıb səs gələn tərəfə baxdı. Səsimdən tanıdı:
+«Ana» deyib irəli cumdum. Bu bir kəlmə sözü deyərkən səsim daş dəymiş şüşə kimi cingildədi, sınıb yerə töküldü. O, gözlərini açıb səs gələn tərəfə baxdı. Səsimdən tanıdı:
 
 – Ay bala, başına dolanım–deyən zəif bir səs eşitdim. O qalxmaq istədi, başını qaldıra bilmədi. Bir cüt quru taxtanı andıran damarlı əllərini yuxarı qaldırıb mənə sarı uzatdı. Əyilib onun boynunu qucaqladım. O da qollarını boynuma doladı. Ağladım. O da ağladı. Ancaq gözlərindən yaş çıxmadı. Mən bildim ki, o, ürəyində ağladı.
 

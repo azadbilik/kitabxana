@@ -23,7 +23,7 @@ Iç gündə şərabı, gələ ta cisminə bir can;
 Vur gündə qumarı, boşala kisəvü həmyan.
 Ixvanını aldat, pulun al, qoy ola giryan;
 Bidətlərini axıra vur, olma peşiman,
-Islamı dağıt, ol yenə də pak müsəlman.
+İslamı dağıt, ol yenə də pak müsəlman.
 Qoy başına əmmamə, gedib Molla Cavad ol!
 Şad ol, yenə şad ol, yenə şad ol, yenə şad ol!
 Eyvah ki, axırda peşiman olacaqsan!

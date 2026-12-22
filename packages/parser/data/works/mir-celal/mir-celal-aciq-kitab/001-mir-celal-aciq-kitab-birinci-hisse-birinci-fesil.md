@@ -257,7 +257,7 @@ Vahid düz danışmırdı. Geldiyev onun nə ictimai işə yapışmamağından, 
 
 Vahid bunu atasından gizlətsə də, biz oxuculardan gizlədə bilməyəcəyik. Gəldiyev ilə onun arasında keçən ildən bəri davam edən nazik bir mətləbi oxucular bilməlidirlər. Bu mətləb bu il bir az yoğunladı, bərkidi, gərginləşdi, hərif təkan vuran kimi qırıldı, Vahid isə ağzı üstə yerə gəldi.
 
-O mətləbi Vahid atasına açıb danışa bilmirdi, danışa da bilməzdi. Qayıdanda xəyalında qoymuşdu ki, soruşsalar, deyəcəyem: "İntriqaya düşdüm".
+O mətləbi Vahid atasına açıb danışa bilmirdi, danışa da bilməzdi. Qayıdanda xəyalında qoymuşdu ki, soruşsalar, deyəcəyəm: "İntriqaya düşdüm".
 
 Vahidin qovulmasının başqa səbəbi var idi.
 
@@ -293,7 +293,7 @@ Gəldiyev bunları təkrar-təkrar xatırlayır, içindən yanır, az qalırdı 
 
 Rübabə ilə Vahid arasında ünsiyyət doğduqca, yaxınlıq artdıqca Gəldiyevdə intiqam hissi alovlanırdı. Doğrudur, Vahid adi bir tələbə idi, Gəldiyev ilə tutaşmağa tabı gəlməzdi, lakin bir adamı yıxmaq üçün tutarlı bir bəhanə də lazımdı. Əla oxuyan, hörmət qazanan bir tələbəyə nə ad qoyub, nə qara yaxasan?
 
-Gəldiyev çox götür-qoy elədi. Eşdi-eşələdi, anketləri roman kimi maraqla oxudu. Çox axtardı, tərcümeyi-haldan yaxşı vasitə tapa bilmədi. O yan-bu yandan soraqlaşdı, Şuşaya gedən işçilərə "təşkilat" "adından" "rəsmi", "məxsusi", "məxfı" tapşırıq verdi. Vahidə gələn poçt kağızlarının bir neçəsini ələ keçirib açdı. Bir şey çıxmadı. Təsərrüfat müdirindən təqaüd üçün olan sual vərəqələrini istədi. Vahidin vəsiqələrini başdan-ayağa, ayaqdan-başa oxudu. Vərəqədə yazılmış bir cavabın üstünə barmaq basdı. Vərəqədə soruşulurdu: "Kənardan gəliriniz və orta hesabla aylıq miqdarı". Vahid cavab vermişdi: "Kənardan gəlirim yoxdur. Heç yerdə işləmirəm..."
+Gəldiyev çox götür-qoy elədi. Eşdi-eşələdi, anketləri roman kimi maraqla oxudu. Çox axtardı, tərcümeyi-haldan yaxşı vasitə tapa bilmədi. O yan-bu yandan soraqlaşdı, Şuşaya gedən işçilərə "təşkilat" "adından" "rəsmi", "məxsusi", "məxfi" tapşırıq verdi. Vahidə gələn poçt kağızlarının bir neçəsini ələ keçirib açdı. Bir şey çıxmadı. Təsərrüfat müdirindən təqaüd üçün olan sual vərəqələrini istədi. Vahidin vəsiqələrini başdan-ayağa, ayaqdan-başa oxudu. Vərəqədə yazılmış bir cavabın üstünə barmaq basdı. Vərəqədə soruşulurdu: "Kənardan gəliriniz və orta hesabla aylıq miqdarı". Vahid cavab vermişdi: "Kənardan gəlirim yoxdur. Heç yerdə işləmirəm..."
 
 Gəldiyev əvvəl bu vərəqənin surətini çıxartdırdı. Notariusda möhür basdırıb təsdiqlətdi, Vahidin cavabını çəkə-çəkə komsomol bürosunun iclasına gətirdi. Vahidin özünü də çağırıb, müttəhim kimi, qapı ağzında xeyli dayandırdılar və sonra dindirdilər. Onu bayıra çıxarandan sonra Gəldiyev ayağa qalxıb, partiya komitəsinin adından iclasa nəticə vermək istədi:
 
@@ -331,7 +331,7 @@ Komsomol bürosunun katibi Muxtar direktorun sözünü kəsdi.
 
 – Hələlik beşi bəsdir!
 
-Gəldiyevin odlu nitqindən, direktorun soyuq yoxlamasından sonra Vahidə tərəfdar duran az oldu. Təkliflər var idi ki: "Təhqiqat üçün komissiya seçilsin", "yüngül tərbiyəvi cəza verilsin, töhmət olunsun". Gəldiyev bu təklifı edənlərə az qalırdı ki, göz ağartması verə.
+Gəldiyevin odlu nitqindən, direktorun soyuq yoxlamasından sonra Vahidə tərəfdar duran az oldu. Təkliflər var idi ki: "Təhqiqat üçün komissiya seçilsin", "yüngül tərbiyəvi cəza verilsin, töhmət olunsun". Gəldiyev bu təklifi edənlərə az qalırdı ki, göz ağartması verə.
 
 – Çürük liberallar düşmənin dəyirmanına su tökürlər ha!
 
@@ -355,13 +355,13 @@ Gəldiyev əmr kimi ucadan dedi:
 
 – Danışacağam, ancaq kimin xoşuna, ya bədinə gəldiyini hesaba almadan danışacağam! Gəldiyev yoldaş yaxşı bilir ki, bizim, komsomol komitəsinin borcu bir tərəfdən ayrı-ayrı üzvlərimizdə baş verə bilən intizamsızlığın, səhvin qarşısını almaqdırsa, ikinci tərəfdən ədalətsizliyə qarşı mübarizədir!..
 
-– Burada nənkı ədalətsızlıkdən söz gedır?
+– Burada nənkı ədalətsızlıkdən söz gedir?
 
 – Gəldiyev yoldaşın dediklərində bu var! Açıq görünür!
 
 – Nə var?
 
-Muxtar istədi açıq desın kı, böhtan var.
+Muxtar istədi açıq desin kı, böhtan var.
 
 – Ədalətsizlik var!
 
@@ -467,7 +467,7 @@ Deyəsən dünən idi, Vahid Rübabəni qoca kitabxanaçıya belə təqdim etmi�
 
 Rübabənin ürəyindən həm sevincli, həm kədərli bir xatirə keçdi: "Vahid bu sözlərilə mənə hisslərini deyirdi, tələbələr arasında dedi-qodudan ehtiyat edib demədiyi sözlərini burada, qoca kitabxanaçının qabağında necə də uca səslə deyirdi. Yenə de bir şeyi gizlədirdi. Kitaba, kitabxanaya dəxli olmayan bir şeyi, lakin haqqında danışanda könlünü oynadan, qəlbini titrədən bir şeyi demirdi. Bəlkə də onun üçün başını aşağı salır, dəqiqələrlə dinmirdi..."
 
-Bunlar nə qədər şirin və xoş idise də məşğul olmağa vaxt yox idi. Vahidi tapmaq, danışmaq lazım idi.
+Bunlar nə qədər şirin və xoş idisə də məşğul olmağa vaxt yox idi. Vahidi tapmaq, danışmaq lazım idi.
 
 Şər qanşınışdı. Bu zaman Vahid yataqxanada olardı. Rübabə oraya getmək istədi. Fikrinə gəldi ki: "Tələbələr söz eləyərlər". Aşağıya, dəftərxanaya düşdü. Süpürgəçidən başqa kimsə yox idi.
 

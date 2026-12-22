@@ -212,7 +212,7 @@ Kəsərlidir qız hikkəsi, qız ərki.
 Qızlar çatıb birləşdilər Sannaya,
 Bənzəmirdi onlar daha sonaya,
 Bənzəmirdı toplum-toplum durnaya,
-Bənzəyirdı qan-qan deyən anaya,
+Bənzəyirdi qan-qan deyən anaya,
 Kəsərlidir qız hikkəsi, qız ərki.
 
 Balaşq, Kumar güc artırdı onlara,

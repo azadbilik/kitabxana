@@ -199,7 +199,7 @@ Rüstəmbəy xəstəxana küçəsində bir tövləyə təsadüf etdi. Qazalağı
 
 Bir neçə dəqiqədən sonra, Rüstəmbəyin qazalağı başda olaraq, müfrizə idarəsinin qarşısına bir araba qafiləsi gəldi...
 
-Vanya Rüstəmbəyin əmrlərini yerinə yetirmək üçün bütün adamlarını səfərbərlik halına gətirmişdi. Işləri təcili olaraq, bitirdikdən sonra yemək yeyib, məsləhətə oturdular. Əvvəlcə iki verstlik xəritəni qarşılarına qoyub, geri çəkiləcək yolu təyin etdilər. Zemstvo karvanının, bilxassə çəlimsiz arabaların şosedəki şiddətli axına davam gətirə bilməyəcəyini nəzərə alaraq, şərqə deyil, cənuba – Kamenets-Podolskiyə tərəf çəkilməyi məsləhət gördülər. Cəbhənin Ternopol cəhətində yarılması ehtimal edilərək, cənubun təhlükəsiz olduğu nəzərə alındı.
+Vanya Rüstəmbəyin əmrlərini yerinə yetirmək üçün bütün adamlarını səfərbərlik halına gətirmişdi. İşləri təcili olaraq, bitirdikdən sonra yemək yeyib, məsləhətə oturdular. Əvvəlcə iki verstlik xəritəni qarşılarına qoyub, geri çəkiləcək yolu təyin etdilər. Zemstvo karvanının, bilxassə çəlimsiz arabaların şosedəki şiddətli axına davam gətirə bilməyəcəyini nəzərə alaraq, şərqə deyil, cənuba – Kamenets-Podolskiyə tərəf çəkilməyi məsləhət gördülər. Cəbhənin Ternopol cəhətində yarılması ehtimal edilərək, cənubun təhlükəsiz olduğu nəzərə alındı.
 
 Ümumi çaxnaşıqda bu yol qaçanların nəzərini cəlb etmirdi. Bura ilə çəkilmək tələsməmək imkanı verirdi. Bunun da çəkilənlər üçün əhəmiyyəti böyükdü: arabalar xarab olduqda qolayca təmir edilə bilərdi.
 
@@ -295,7 +295,7 @@ Musya Rüstəmbəyin sözlərindən son dərəcə məmnun olaraq gülümsədi v�
 
 Bir də, son araba karvandan qırılıb geridə qalmış – deyə xəbər gəldi. Rüstəmbəy, Vanya, Boris və bir neçə işçi piyada olaraq, xəndəklə yuxarı diklənməyə başladılar. Arabaya toxunulub, bir təkəri xəndəyə düşmüşdü. Boris üst tərəfə keçib yolla gələnləri qamçı ilə durdurmağa çalışdı. Şoseyə çaxnaşıq düşdü. Bir soldat arabasının qəflətən dayanması qəzaya səbəb oldu, arxadakı avtobus arabaya çarpıb onu xəndəyə sürüklədi. Boris özünü xəndəyin o biri tərəfindəki bostana atıb canını qurtardı. Bununla məsələ bitmədi, avtobus inersiyaya tabe olaraq, bir təkəri xəndəkdə olan arabanı da aşırdı. Atlar yıxılıb çapalamağa başladı. Hər tərəfdən söyüş və bağırtı qopdu. Vanya ilə Boris köməyə qoşdu. Arxadan Rüstəmbəy gəldi. Cəld atları açıb, bostana keçirdilər. Işçilər qənd və un kisələrini daşımağa başladılar. Nəhayət, oxu sınmış arabanı da böyük zəhmətlə sağ yola çıxara bildilər.
 
-Bu hadisə qadınlar üçün bir əyləncə oldu: hamı iki yolun ayrıcına toplanıb uzaqdan seyr edirdi. Işlərini müvəffəqiyyətlə bitirib geri dönən kişiləri qəhrəmanları qarşılayan kimi qarşıladılar. Rüstəmbəy Musyanın qoluna girib qazalağa mindi. Oxu sınmış arabanı və atları arxa tərəfə bağlayıb, yola düşdülər.
+Bu hadisə qadınlar üçün bir əyləncə oldu: hamı iki yolun ayrıcına toplanıb uzaqdan seyr edirdi. İşlərini müvəffəqiyyətlə bitirib geri dönən kişiləri qəhrəmanları qarşılayan kimi qarşıladılar. Rüstəmbəy Musyanın qoluna girib qazalağa mindi. Oxu sınmış arabanı və atları arxa tərəfə bağlayıb, yola düşdülər.
 
 Günəş qalxmış, isti can sıxırdı. Karvan yavaş-yavaş yürüyürdü.
 

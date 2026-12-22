@@ -25,7 +25,7 @@ Tütünçüoğlu göndərdiyi məktubda Savucbulağın həyatını təsvir edər
 
 Hacı Mirzağa Bülluri və Hüseyn Fişəngçi öz məktublarını demokratlara və siyasi işlərdə iştirak edən şəxsiyyətlərə yox, özləri kimi avantürist və lil suda balıq tutmaq istəyənlərə göndərirdi. Onlar Qaraməlikdə, Sürxabda, Lilabad və Həkimabadda olan məhlə lotuları və avam millətpərəstlər, mövhumatçı və molla qulaqlardan ibarət idi. Biz bunlara qarşı da tədbirlər görmüşük. Bu kimilərin təşkil etdikləri və Savucbulaqdan gələn dəstəyə kömək etmək üçün düzəltdiyi dəstənin nəfərləri yüz faiz bizim adamlarımız idi. Onlar bir hadisə üz verdiyi zaman özlərini tək görəcəklərdi, bunlardan bəzilərini çağırıb, danışdırıb məsələnin həqiqətini anlatmışdıq. Hər halda Təbrizin bu macəraya qoşulmaması məsələsini təmin edə bilmişdik.
 
-Bütün Təbriz yaxın günlərdə baş verəcək hadisənin intizarını çəkir, çar konsulu cəbhə vəziyyətindən lazımi xəbərləri əldə edə bilirsə də, Təbrizdəki əhvali-ruhiyyəni öyrənə bilmirdi, o, yerli xalqın gələn dəstəyə qoşulub ruslara hücum edəcəyindən qorxurdü.
+Bütün Təbriz yaxın günlərdə baş verəcək hadisənin intizarını çəkir, çar konsulu cəbhə vəziyyətindən lazımi xəbərləri əldə edə bilirsə də, Təbrizdəki əhvali-ruhiyyəni öyrənə bilmirdi, o, yerli xalqın gələn dəstəyə qoşulub ruslara hücum edəcəyindən qorxurdu.
 
 Bunlara baxmayaraq, konsul hər ehtimala qarşı hazırlıq görürdü, konsulxanadakı lazımlı vəsiqələri bağlatdırıb göndərirdi. Son günlər Ninanın verdiyi xəbərlərə görə, bəzi bağlıları gecələr konsulxana mütərcimi Mirzə Ələkbər xanın evinə göndərirlərmiş.
 

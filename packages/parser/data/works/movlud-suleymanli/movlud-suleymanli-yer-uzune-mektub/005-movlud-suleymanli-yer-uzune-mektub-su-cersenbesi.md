@@ -28,7 +28,7 @@ keçirtdiyimiz, hətta bəzi tele-kanalarımızda ələ salıb, düşmənin bel�
 
 İl-Ay gecələrinin, yəni ilin-ayın son çərşənbələrinin,- bütövlükdə Novruz bayramının dərk edilən elmi əsaslarıyla yanaşı anlaşılmaz, sirrli, daha çox yuxulara yaxın məqamları, anları da çoxdur. Dediyim kimi yarandığı gündən dini -siyasi istilalara, qadağalara, yasaqlara baxmadan bu bayramı qeyd edən Xalq bu məqamları, sirrləri dərindən anlamasa da bilir; nağıla, yuxuya bənzəsə də bilir ki, bu ərəfədə hərəkətdə-yaşamaqda olan hər şeydə talelərimiz haqda qeydə rast gəlmək mümkündür; bilir ki, “qapı pusmağa” gələn də ona görə o qapıya gəlir ki, o qapıda onun haqqında söz Süleymanlı
 
-var, hər an rastına çıxa bilər. “Tanrı rastına çıxartsın” ifadəsi demək istədiyim fikri daha yaxşı anladır. Inanır ki, “su çərşənbəsi” ndə axar sular damar gətirir, yəni daha da canlanır, duaların olduğu yerə can atır. Bir qab su bəlkə də başına yığışıb qaba üzük atan, iynə atan qızların duyğularına çevrilir. Bəlkə də...bu hər halda bizlik deyil, müasir dünya elminin də əlinin çatmadığı yerdi. Amma gerçəklərlə doludu. Minlərlə insandan soruş, doğru olduğunu söyləyəcək...
+var, hər an rastına çıxa bilər. “Tanrı rastına çıxartsın” ifadəsi demək istədiyim fikri daha yaxşı anladır. İnanır ki, “su çərşənbəsi” ndə axar sular damar gətirir, yəni daha da canlanır, duaların olduğu yerə can atır. Bir qab su bəlkə də başına yığışıb qaba üzük atan, iynə atan qızların duyğularına çevrilir. Bəlkə də...bu hər halda bizlik deyil, müasir dünya elminin də əlinin çatmadığı yerdi. Amma gerçəklərlə doludu. Minlərlə insandan soruş, doğru olduğunu söyləyəcək...
 
 ***
 

@@ -34,7 +34,7 @@ Bahar gülümsüyor, çiçəklər açır,
 Yaşayış oynayır, dirilik uçır
 Keçmiş zamanlarım gözümdən keçir.
 Çocuqluğum, oyandığım, güldüyüm...
-Iynə kimi ürəyimi dələrək
+İynə kimi ürəyimi dələrək
 Gözüm ağlar, dodaqlarım gülümsər,
 Bilmiyorom ağlayımmı, gülümmü?
 Yaşamaq da istər könlüm, ölmək də

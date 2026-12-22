@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Knyaz%2F%C3%9C%C3%A7%C3%BCnc%C3%BC%20p%C9%99rd%C9%99
 status: DRAFT
 ---
--Tiflisdə gürcü zevqinə uyğun xalça və mebellərlə süslü bir salon. Ortada yarıaçılmış ipək pərdəli qapıdan misafir dolu ikinci oda görünür. Içəridə kamançada "şur" çalınar. Şubat gecəsi… Ş a k r o yarımsərxoş olaraq içəridən salona keçər. Digər qapıdan dalğın M a r q o əlində boş təpsi gələr.*
+-Tiflisdə gürcü zevqinə uyğun xalça və mebellərlə süslü bir salon. Ortada yarıaçılmış ipək pərdəli qapıdan misafir dolu ikinci oda görünür. İçəridə kamançada "şur" çalınar. Şubat gecəsi… Ş a k r o yarımsərxoş olaraq içəridən salona keçər. Digər qapıdan dalğın M a r q o əlində boş təpsi gələr.*
 
 Ş a k r o
 Marqo! Sən pək kədərlisin bu gecə.
@@ -284,7 +284,7 @@ Dur, canım…
 S o l o m o n
 Yoq, lətifə sanma, xayır.
 
--Knyaz Solomonla bərabər çıqar. Salondakılar da dışarı fırlar. Içəridə çalqı ilə bərabər gənclər tərəfindən "Corciaşvili" nəğməsi oqunur. Bir az sonra Jasmenlə Lena geri dönər.*
+-Knyaz Solomonla bərabər çıqar. Salondakılar da dışarı fırlar. İçəridə çalqı ilə bərabər gənclər tərəfindən "Corciaşvili" nəğməsi oqunur. Bir az sonra Jasmenlə Lena geri dönər.*
 
 L e n a
 (həyəcan və təlaşla)

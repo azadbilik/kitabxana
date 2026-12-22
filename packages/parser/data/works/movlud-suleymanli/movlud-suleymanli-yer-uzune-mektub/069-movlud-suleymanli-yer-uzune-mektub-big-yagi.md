@@ -18,6 +18,6 @@ Günlərin birində kişinin oğlu bərk acıbmış, evdə də heç nə yox. Ora
 
 “Bığ yağı” ifadəsi belə yaranıb...
 
-Türklərin su, işıq, külək (hava) kimi azad, sərbəst dövrləriydi, torpağın harası yumşaqdı ora axırdılar, rüzgarlara qatılıb keçib gedirdilər, işıq tək getdiyi yerlərı aydınlada-aydınlada öz milli mədəniyyətini-kültürünü yayıb yaşayıb, yaşatdığı zamanlar
+Türklərin su, işıq, külək (hava) kimi azad, sərbəst dövrləriydi, torpağın harası yumşaqdı ora axırdılar, rüzgarlara qatılıb keçib gedirdilər, işıq tək getdiyi yerləri aydınlada-aydınlada öz milli mədəniyyətini-kültürünü yayıb yaşayıb, yaşatdığı zamanlar
 
 Yerüzündə çox geniş anlamda adlarının türk mənşəli olduğu faktı da ona görə danılmazdır...Bu cür danılmaz faktlarsa onun yaddaşının yaşamasıdı. Daha doğrusu, yaddaşlarda yaşamagıdı... İşıq göstərdikləriylə göründüyü kimi TÜRK də yaddaşıyla görünür. Özü fikrini hekayətlərlə belə bildirir...

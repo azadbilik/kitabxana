@@ -47,7 +47,7 @@ Güzgünü atdım bayıra,
 
 Yığılın qohum-qardaş
 
-Işimiz dönüb xeyirə.
+İşimiz dönüb xeyirə.
 
 Yenə paralelizm: güzgünün şəfəqi çayırı nurlandıran kimi işlər də xeyrə dönür. Güzgü xoşbəxtlik rümuzudur. Gəlin köçürüldükdə, ya xonça aparanda həmişə ön tərəfdə güzgü aparırlar ki, bu da gəlinin xoşbəxt olmasını arzulamaqdır.
 

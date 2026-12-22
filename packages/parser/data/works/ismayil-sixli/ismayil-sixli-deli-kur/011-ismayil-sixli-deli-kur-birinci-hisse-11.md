@@ -122,7 +122,7 @@ Güləsər fikrini toplayana qədər Şahnigar onun başının üstünü kəsdir
 
 – Tökülməz. - O, üzünü yenidən Güləsərə çevirdi. - Sən ona qulaq asma, qızım, cavanlıq gözəl şeydir. İllaha da ərin qəşəng olanda. Gecələr ki, qucaqlaşıb nəfəs-nəfəsə yatırsan, su da töksən ayırmaq olmur.
 
-İstəyirsən ki, qollarıyın arasındakını beçe balı kimi sorub yeyəsən.
+İstəyirsən ki, qollarıyın arasındakını beçə balı kimi sorub yeyəsən.
 
 Amma neyləyim ki, mənim bəxtim gətirmədi... Hə, belə işığa gol görüm... Sir-sifətinə diqqətlə baxmaq istəyirəm. Bəy, gözləriyin altı nə yaman qaralıb? Yəqin qırışmal səni yamanca yorub, hə, eləmi? Qoy bircə qayıtsın, gör başına nə oyun açacam!
 
@@ -282,7 +282,7 @@ Bıy, boyuna qurban, gəlibsənmi? Bə niyə dinmirsən? Qapının arxasındaca 
 
 Güləsər Şahnigarın böyrünə qısıldı.
 
-Aralığa sükut çökdü. Şamxal söhbətə başlamaq üçün münasib söz tapa bilmədiyindən əllərini ovuşdurur, tutduğu bu işə camaatin, ələlxüsus atasının nə deyəcəyini bibisindən soruşmağa cəsarət etmirdi. Sahnigar da bir anlığa çətinlik çəkdi. Qızların yanında özünü nə qədər sərbəst aparsa da, Şamxalla o qədər açıq danışa bilmirdi. Necə deyərlər cavan da olsa kişi idi. Kişinin zəhmi isə həmişə ağır olur. Qazma evin yoxsul və ürəksıxıcı görkəmi onları daha da darıxdırdı. Bir anlığa elə bil hava da çatışmadı. Şahnigar qardaşı oğlunun tutqun çöhrəsinə baxıb, köksünü ötürdü:
+Aralığa sükut çökdü. Şamxal söhbətə başlamaq üçün münasib söz tapa bilmədiyindən əllərini ovuşdurur, tutduğu bu işə camaatın, ələlxüsus atasının nə deyəcəyini bibisindən soruşmağa cəsarət etmirdi. Sahnigar da bir anlığa çətinlik çəkdi. Qızların yanında özünü nə qədər sərbəst aparsa da, Şamxalla o qədər açıq danışa bilmirdi. Necə deyərlər cavan da olsa kişi idi. Kişinin zəhmi isə həmişə ağır olur. Qazma evin yoxsul və ürəksıxıcı görkəmi onları daha da darıxdırdı. Bir anlığa elə bil hava da çatışmadı. Şahnigar qardaşı oğlunun tutqun çöhrəsinə baxıb, köksünü ötürdü:
 
 – Sənnən küsmüşəm.
 

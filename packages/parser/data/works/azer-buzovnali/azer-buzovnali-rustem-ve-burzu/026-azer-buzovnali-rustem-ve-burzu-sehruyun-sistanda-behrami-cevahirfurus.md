@@ -87,7 +87,7 @@ Onun Zalə gövhərləri satmağı,
 Buraxdı ona hər nə vardı gövhər,
 Dedi: ixtiyarın var ey namvər.
 
-Demə sat baha, xəlqı altatginən.
+Demə sat baha, xəlqi altatginən.
 Nədir qiyməti öylədə satginən.
 Sənə eylədim bunları vagüzar,
 Nə istərsəm et səndədir ixtiyar

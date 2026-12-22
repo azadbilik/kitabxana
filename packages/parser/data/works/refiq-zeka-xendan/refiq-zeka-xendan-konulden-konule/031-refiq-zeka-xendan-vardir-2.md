@@ -21,7 +21,7 @@ Sülh arzulayan başçıların başları vardır.
 Dünyada silahlar çoxalır günbəgün, ancaq
 İnsanlığın ərdəmli silahdaşları vardır.
 
-Bir bayrağın altında yığışmış gözəl eller,
+Bir bayrağın altında yığışmış gözəl ellər,
 Ardında duran sevgili qardaşları vardır.
 
 Yurd eşqinə çağlar bu uluslar gecə-gündüz,

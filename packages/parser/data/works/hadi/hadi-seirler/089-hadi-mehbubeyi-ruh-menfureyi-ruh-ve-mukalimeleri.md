@@ -69,7 +69,7 @@ Ey olan ləkkeyi-cəmali-vətən.
 
 Ən qaranlıq könüllər iştə mənə –
 Şimdilik bir məzari-rəhmətdir,
-O könül kim, ziyali türbətdir,
+O könül kim, ziyalı türbətdir,
 Olsun o qəlblər məzar sənə!
 
 ### Məhbubeyi-ruh

@@ -27,7 +27,7 @@ Bir yaxşı qalar, bir də yaman, var yanında.
 Könlüm sənə aludədi, sən yaxşı bilirsən,
 Aç sirrini de, qorxma, qalar yar yanında.
 
-Eşq bazarı açıldi, dedilər, Yusif üçündür,
+Eşq bazarı açıldı, dedilər, Yusif üçündür,
 Xublər gəlib durdu bu bazar yanında.
 
 Fail oxuyar şe’rini hərdən “Zabul” üstdə,

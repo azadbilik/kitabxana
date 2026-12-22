@@ -20,12 +20,12 @@ Yaxşı təfsir eyle oz rəyin ile Quranı,
 Qoyma getsin qabağa milləti, qaytar ani,
 İndi Qafqazda böyük bir həyəcandır, getmə!
 
-Gedəsen, kim yazacaqdır bizə “Əşqü həvəsi”,
+Gedəsən, kim yazacaqdır bizə “Əşqü həvəsi”,
 Milləti-qemzədənin kim olacaq dadi-rəsi?
 Sən ki getdin, dəxi şır-şır kəsilir, mən biləsİ,
-Bir qədər səbr elə, bir ləhzə dayan, dur, getme!
+Bir qədər səbr elə, bir ləhzə dayan, dur, getmə!
 
-Getmə, etsən də irade, səni qoymaz tsa bək,
+Getmə, etsən də iradə, səni qoymaz tsa bək,
 Serf edİbdir sənə, həm jumalma çoxlu emək,
 Sən ki getdin, ədəbiyyat bütün öldu demək,
 Bu günahi eləmə, vaxtı yubandır, getmə!
@@ -33,10 +33,10 @@ Bu günahi eləmə, vaxtı yubandır, getmə!
 Başma cəm elə “Həqqi” kimi lıer naxəlefı,
 Ağzına hər nə gəlir, yazsm, itirsİn kələfi,
 Çap ele birbəbir eşari-qüruni-sələfi,
-Sənə dikmiş hamı gözler, nigarandır, getmə!
+Sənə dikmiş hamı gözlər, nigarandır, getmə!
 
 Günde yaz, həftədə neşr et, ədəbiyyati-etiq,
-Fikri-mövhum ile qıl kəndini heyrətde qəriq,
+Fikri-mövhum ile qıl kəndini heyrətdə qəriq,
 Sənə, Həqqile Müzeffər olacaq yari-rəfiq,
 Tök ətəkdən bu daşı, gör nə zamandır, getmə!
 
@@ -48,11 +48,11 @@ Qoyma cahil qala bu milləti, qandır, gctmə!
 Sən ki getdin, deməli, vay bizim halimizə,
 Kimdi yazsın o gözəl şeİrləri bir də bizə?
 Heyf, sed heyf, o gözəl müntəxabata, o sözə,
-Qal bize sade ibretləri andır, getmə
+Qal bize sadə ibretləri andır, getmə
 
 Bu sözü məndən eşit, sanma zərafet edirəm,
 Sone məftunəm, o məcmueni sənsiz nedİrəm?
-Yazığm bizləre gəlsin, demə, hokmən gedirəm,
+Yazığm bizlərə gəlsin, demə, hokmən gedirəm,
 Getmə, Xürrəm, mən ölüm, az məni yandır, getmə!
 
 - "Molla Nəsrəddin”, 5 fevral 1914. N 4

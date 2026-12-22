@@ -275,7 +275,7 @@ Vasifə bu an elə gəlirdi ki, mö'cüzə baş vermişdir. Payızın oğlan vax
 
 – Bu gün nə gözəl gündür,—deyə xoş nəzərlə Pakizəyə baxdı. O da gözaltı onu süzdü. Xoş təbəssümlə, vaqondakı kimi.
 
-Vasif get-gedə Pakizəyə daha yaxın oturürdu. Onun kiçik əllərinə nəzər salırdı. Ağ biləyindəki qara tüklü xalı isə görə bilmirdi. Yun koftasının uzun qolu onu örtmüşdü. Vasif danışa-danışa əlini tez-tez Pakizənin əlinə vururdu.
+Vasif get-gedə Pakizəyə daha yaxın otururdu. Onun kiçik əllərinə nəzər salırdı. Ağ biləyindəki qara tüklü xalı isə görə bilmirdi. Yun koftasının uzun qolu onu örtmüşdü. Vasif danışa-danışa əlini tez-tez Pakizənin əlinə vururdu.
 
 – Mən elə bilirdim ki, vaqonda gördüyüm Pakizəni itirmişəm. Onu daha tapa bilməyəcəyəm...
 

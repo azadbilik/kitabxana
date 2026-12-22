@@ -291,7 +291,7 @@ Alpaslan Qulamzadə. Mə... Mə...
 
 *(Camaat Bakıdan gəlmiş qonağa yox, Cəfər Ağaya tərəf baxır və elə ki, Cəfər Ağa ayağa qalxır, zalda canlanma əmələ gəlir.)*
 
-*(Cəfər Ağa (batmiş səslə qışqırır). Yoldaşlar, yaşasın yoldaş Budyonnı!)*
+*(Cəfər Ağa (batmış səslə qışqırır). Yoldaşlar, yaşasın yoldaş Budyonnı!)*
 
 Əliquliyev. *(sevincək pıçıltıyla)* Vallah tapdı! Sağ ol e, sağ ol! Kişisən, Taksi Cəfər, vallah? kişisən! Tapdı! *(Bərk-bərk əl çalır.)*
 

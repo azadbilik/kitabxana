@@ -23,7 +23,7 @@ Bu qəti cavabdan sonra Boris sifətinə incik bir ifadə verdi:
 
 – Yoldaş, danışdığınız fikir verin! Əvvəla, mən Nataşanın yerində olmağı arzu eləmirəm, — deyə qız qaşlarını düyünlədi. — Sonra onu da bilin ki, bir nömrəyə ancaq ər-arvad buraxılır. Başa düşdünüzmü?
 
-– Başa düşürəm... ancaq... Mənim də sizə bircə sualım var: olarmı bu gün bizi bir nömrədə yerləşdirəsiniz, sabah sizə qanunü zaqs kağızı gətirək?
+– Başa düşürəm... ancaq... Mənim də sizə bircə sualım var: olarmı bu gün bizi bir nömrədə yerləşdirəsiniz, sabah sizə qanunu zaqs kağızı gətirək?
 
 Nataşa bu sözləri eşidəndə Borisin ətəyindən çəkdi.
 

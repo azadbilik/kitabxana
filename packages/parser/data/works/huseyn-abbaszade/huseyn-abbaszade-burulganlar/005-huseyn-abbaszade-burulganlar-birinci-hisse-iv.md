@@ -17,9 +17,9 @@ Turab səhər Həmidi Umur kişiyə, Hənifəyə tapşırıb gecə gəldiyi qaza
 
 Hənifə Həmiddən iki dəfə böyük olardı, o da qayınatası kimi balıqçı idi. Həmişə də dişləri ağarırdı. İlk tanışlıqdan Hənifə Həmidin ürəyinə yatdı. Umur kişinin zəhmli baxışları vardı. Qoca ələ bil kimdənsə yanıqlı idi, hirsini üstünə tökməyə adam axtarırdı. Hənifə onunla ehtiramla, pişim-pişimlə rəftar eləyir, arvadının – Umur kişinin qızının dili ilə “əmmə” deyə müraciət edirdi.
 
-O günü Həmid kişilərə qoşulub qayığı səfərə hazırladı, yol üçün xeyli azuqə götürdülər. Umur kişinin eyvanının gün düşən yerində duzlanıb ipə düzülmüş quru xəşəm, çapaq balıqlarından neçəsini ayırib qayığa qoydular, ehtiyat üçün çörəyi də çox götürdülər. Umur kişi deyirdi ki, çoxun zərəri yoxdu, vay onda ki, çatmaya. O, Hənifəyə inansa da, hər şeyi özü yoxlayıb arxayın olandan sonra qayığa minirdi. Bu dəfə də belə elədi.
+O günü Həmid kişilərə qoşulub qayığı səfərə hazırladı, yol üçün xeyli azuqə götürdülər. Umur kişinin eyvanının gün düşən yerində duzlanıb ipə düzülmüş quru xəşəm, çapaq balıqlarından neçəsini ayırıb qayığa qoydular, ehtiyat üçün çörəyi də çox götürdülər. Umur kişi deyirdi ki, çoxun zərəri yoxdu, vay onda ki, çatmaya. O, Hənifəyə inansa da, hər şeyi özü yoxlayıb arxayın olandan sonra qayığa minirdi. Bu dəfə də belə elədi.
 
-Neft dolu bidonların üstünə balıq pulları yapışmış köhnə əziküzük kəsirlər atdılar. Əgər qayığın içinə diqqətlə baxsaydılar, bilməzdiler həsirin altında gizlədilənlər bidondur.
+Neft dolu bidonların üstünə balıq pulları yapışmış köhnə əziküzük kəsirlər atdılar. Əgər qayığın içinə diqqətlə baxsaydılar, bilməzdilər həsirin altında gizlədilənlər bidondur.
 
 Axşama yaxın hava tutulmuşdu. Göydə bir dənə də ulduz görünmürdü. Dünən gecədən bəri gülmək nədir, Umur babanın heç dodağı da qaçmırdı. Amma indi birdən-birə qaşqabağı açıldı, göyə baxa dedi:
 

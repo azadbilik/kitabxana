@@ -46,7 +46,7 @@ Həmin o əlamətdar rastlaşmadan sonra məsələlərin bir ayrı cür qəlizl�
 
 …Qonşu mənzildə ağır nə isə yerə dəyib guruldadı və professor son bir neçə gecənin yuxusuzluğundan gicişib acışan gözlərini ova-ova fikirləşdi ki, bu davamlı yuxuları onu hansı sirli qanunauyğunluqlar, nizamlı ardıcıllıqlar üzrə harasa aparır. Amma hara?.. Yuxuların iblisanə məzmunu, hadisələrin bir-birini qəribə, nizamlı ardıcıllıqla əvəzləməsi bir şeydən xəbər verirdi: professor öz yuxularındaca hansısa sirli məkanın əsirinə çevrilir. Bu məkanın reallığı, ilğımvari görüntülərin həqiqiliyi bu ərazinin professorun təsəvvüründən çox-çox uzaqlarda, öz sərhədləri və qanunları olan bir müstəvidə baş verdiyindən xəbər verirdi...
 
-Bu gecəki yuxudan isə professor, demək olar ki, ürəyıni tam dayandırandan sonra, gözləri yuxudaca qaralıb huşu itəndən sonra ayılmışdı…
+Bu gecəki yuxudan isə professor, demək olar ki, ürəyini tam dayandırandan sonra, gözləri yuxudaca qaralıb huşu itəndən sonra ayılmışdı…
 
 Bu gecəki yuxusu professorun iş otağından başlamışdı. Həmin o boz gödəkçəlini professor qəbuluna yazılmış xəstələrin müayinəsi vaxtı, kabinetinin dəhlizə açılan qapısının arasından görmüşdü… və onu həmişəki kimi, ucuiti, sumağı ayaqqabılarının xəstə parıltısından və bozluğu canavar kürkünün rəngini andıran gödəkçəsindən tanımışdı… Yuxuda professorun kabinetinin ağır qapısı qəfildən, necəsə, öz-özünə aralanmış, qapının arasından, dəhlizdə kiminləsə, elə bil, onun barədə astadan danışan boz gödəkçəlinin tanış silueti görünmüşdü… Professor müayinə elədiyi xəstəni unudub ehtiyatla ayağa qalxmış, dəhlizə çıxıb orda nə qədər o baş-bu başa boylanmışdısa da, bozgödəkçəlini tapmamışdı. Boz gödəkçəli ilə professor bir də işdən çıxanda - xəstəxananın səkisindəki tramvay dayanacağında rastlaşmışdısa da, özünü o yerə qoymamış, mədəsini oyan həyəcanını içinə qısıb bir müddət yağış çətirini döyəcləyə-döyəcləyə tramvayı gözləmişdi... Tramvay dayanacağa çatıb dayanandan sonra baş verənlər isə, professorun əvvəlki gecələr gördüyü yuxulardan nə iləsə, olsun ki, hədsiz canlılığı və yaddaşa hopma qabiliyyəti ilə seçilmişdi….
 
@@ -96,7 +96,7 @@ Klinika yavaş-yavaş öz xəstələrinə oxşamağa başlayırdı... - professo
 
 – Siz qəbula yazılmısınız? – professor deyib, eynəyini alnına qaldırdı.
 
-Qoca professorun sualına cavab vermək əvəzinə, əlindəki içi dolu çantanı döşəməyə qoyub, müayinə kreslosuna əyləşdi, xırda, mavi gözlərini professorün üzünə dikib qəribə, tanış səslə:
+Qoca professorun sualına cavab vermək əvəzinə, əlindəki içi dolu çantanı döşəməyə qoyub, müayinə kreslosuna əyləşdi, xırda, mavi gözlərini professorun üzünə dikib qəribə, tanış səslə:
 
 – Tanış olaq, akademik Siracov. Camal Siracov, - dedi.
 
@@ -140,7 +140,7 @@ Qoca akademik bu sözdən, elə bil, azca toxtadı, əlini daraq əvəzi saçlar
 
 – Qorxulu yuxular görmək bizim peşəmizdi, əziz Camal müəllim, bundan narahat olmağa dəyməz.
 
-– Yox, elə deyil, - akademik dedi və bu sözdən sonra, elə bil, yumaq kimi büzüşdü. - Mən vahiməli yuxular görürəm. Yuxudan qan-tər içində, bəzən ürəyim, az qala, dayana-dayana ayılıram. Bəzən elə olur ki, ayıla bilmırəm. Ordan özümü, ürəyim partlaya-partlaya, boğula-boğula sürüyüb çıxarıram. Sonra nə qədər dava-dərman içirəmsə də, xeyri olmur. Ötən ay həmin bu yuxuların birində bağırmaqdan infarkt keçirmişəm…
+– Yox, elə deyil, - akademik dedi və bu sözdən sonra, elə bil, yumaq kimi büzüşdü. - Mən vahiməli yuxular görürəm. Yuxudan qan-tər içində, bəzən ürəyim, az qala, dayana-dayana ayılıram. Bəzən elə olur ki, ayıla bilmirəm. Ordan özümü, ürəyim partlaya-partlaya, boğula-boğula sürüyüb çıxarıram. Sonra nə qədər dava-dərman içirəmsə də, xeyri olmur. Ötən ay həmin bu yuxuların birində bağırmaqdan infarkt keçirmişəm…
 
 Akademik danışdıqca, professor fikirləşirdi ki, sən demə, tək bir o bu vəziyyətdə deyil. Demək alim qocalığının axırı budu; isterik psixoz. Belə bir durum onu da gözləyir. Bəlkə də, artıq «arzusuna» çatıb. Hansı dəli öz dəliliyini boynuna alır ki?!.. Axır günlər bütün klinika kimi, o da öz yuxularıyla yavaş-yavaş xəstələrinə oxşamağa başlayır...
 
@@ -226,7 +226,7 @@ Akademik professorun bu gecəki yuxusunu danışırdı… boz gödəkçəlinin t
 
 – Siz mənə inanmırsız, - akademik sakitcə dedi və yenə qırıq-qırıq öskürdü, sonra peşman halda professorun üzünə zilləndi, xırda gözlərinin dərinliyində köməksiz çıxılmazlıq həyəcanını andıran qorxunc kölgələr oynadı, - mənimsə, sizdən savayı üz tutmağa adamım yoxdu.
 
-– Əvvəla, mən demədim ki, sizə kömək eləmək istəmırəm, - professor deyib əllərini xalatının cibinə saldı və fikirləşdi ki, akademik, olsun ki, dediyi həmin o ürək çatışmazlığından öskürür, - Sadəcə, istəyirəm biləsiniz ki, şüuraltıya daxil olmaq və orda hansısa əməliyyatı aparmaq mümkün olan iş deyil. Mənim köməyim bir bu ola bilər ki, sizə, müəyyən seanslar təyin edim, şüuraltı yaddaşı dondurmaq üçün.
+– Əvvəla, mən demədim ki, sizə kömək eləmək istəmirəm, - professor deyib əllərini xalatının cibinə saldı və fikirləşdi ki, akademik, olsun ki, dediyi həmin o ürək çatışmazlığından öskürür, - Sadəcə, istəyirəm biləsiniz ki, şüuraltıya daxil olmaq və orda hansısa əməliyyatı aparmaq mümkün olan iş deyil. Mənim köməyim bir bu ola bilər ki, sizə, müəyyən seanslar təyin edim, şüuraltı yaddaşı dondurmaq üçün.
 
 – Nə istəyirsiz eləyin, - akademik təslim olan tək, başını aşağı salıb susdu, sonra lap astadan, elə bil, öz-özünə, - təki məni xilas edin, – dedi.
 
@@ -695,7 +695,7 @@ Professorun nə isə deməyə heyi yox idi.
 
 «Hamısı yorğunluqdu, beyin və sinir yorğunluğu...» - professor beyni dumanlana-dumanlana fikirləşdi və eynəyini çıxarıb üz-gözünü ovuşdurdu. – «Bir də son həftələr az qala ovuc-ovuc qəbul elədiyi ağır trankfilizatorların təsiri.»
 
-– Maraqlanırsızsa, mən o yazının üzünü çıxarıb sizə gətirə də bilərəm. - xəstə dedı.
+– Maraqlanırsızsa, mən o yazının üzünü çıxarıb sizə gətirə də bilərəm. - xəstə dedi.
 
 Professor nə isə demək istədisə də, dilini tərpədə bilmədi… üzbəüzdəki xəstə də, onun arxasındakı kitab şkafı da yerini dəyişib ha yanasa axdı…
 
@@ -707,7 +707,7 @@ Professor gözlərini bir neçə dəfə yumub-açdısa da, başgicəllənməsi s
 
 …Bir qədər sonra professor sallaqxananı andıran yarıqaranlıq bir yerdən başıaşağı asılmışdı… Bədəninin qanı, uzun müddət başıaşağı asıldığından beyninə dolmuşdu, orda nəbziylə bir aramla lükküldəyirdi... çox keçmədi ki, beyninin ən yoğun damarı qan lükkültüsünə davam gətirməyib çatladı… və qanı ağır damcılarla harasa aşağı - sonu, axırı görünməyən dibsiz dərinliklərə damcılaya-damcılaya çıqqıldamağa başladı…
 
-Damcıların səsi hardansa uzaqdan, elə bil Yerin o üzündən eşidildi… sonra qəfildən hava soyudu və professor eləcə başıaşağı asıldığı yerdə üşütdü… çənəsi bədəninə yeriyən soyuqdan titrəyib dişlərıni bir-birinə vurdu... bu məqam ha tərəfdənsə soyuq, sürüşkən bədənləriylə sürünüb biləklərinə, topuqlarına sarılan ilanabənzər əcaib məxluqların kor başlarını onun bıləklərinə sancıb qanını acgöz-acgöz sümürməyə başladığını duydu… lakin nə tərpənməyə, nə qışqırmağa heyi yox idi… Tərpəndikcə, gicgahından süzülən qanın axını güclənirdi, biləyinə sarılmış kor ilanlar dişsiz ağızlarını bir az da dərinə yeridirdi…
+Damcıların səsi hardansa uzaqdan, elə bil Yerin o üzündən eşidildi… sonra qəfildən hava soyudu və professor eləcə başıaşağı asıldığı yerdə üşütdü… çənəsi bədəninə yeriyən soyuqdan titrəyib dişlərini bir-birinə vurdu... bu məqam ha tərəfdənsə soyuq, sürüşkən bədənləriylə sürünüb biləklərinə, topuqlarına sarılan ilanabənzər əcaib məxluqların kor başlarını onun bıləklərinə sancıb qanını acgöz-acgöz sümürməyə başladığını duydu… lakin nə tərpənməyə, nə qışqırmağa heyi yox idi… Tərpəndikcə, gicgahından süzülən qanın axını güclənirdi, biləyinə sarılmış kor ilanlar dişsiz ağızlarını bir az da dərinə yeridirdi…
 
 Bütün bu müdhişlikdən xilas olmağın yeganə yolu - gözlərini yumub özünü soyuq ölüm yuxusuna vermək idi... Qan itkisinin – ölümə aparan ən qısa və ağrısız yol olduğunu professor yaxşı bilirdi, odu ki, gözlərini yumub təsəvvürünə yadında qalan xoş xatirələri salmaq istəyirdi ki, qəfildən bədəninin silkələnməsinə dik atılıb gözlərini açdı…
 
@@ -909,7 +909,7 @@ Professor «bağı…lar» kimi oxunan son sözü heç cür oxuya bilmədi.
 
 «Azad etməyəcək» - professor yarımçıq fikirləri sıraya düzüb bir neçə dəfə ürəyində təkrar elədi, sonra o biri səhifələrin bir neçəsini o üz-bü üzə çevirib son cümləni bir də oxudu və dumanlı da olsa, nə isə anladı.
 
-«Bəlkə də… Bəlkə yox, həqıqət budu - insan azad deyil...» - professor fikirləşdi və bu fikirdən, nədənsə bədənində qəribə bir soyuqluğun gəzişdiyini duydu… - «hətta yuxularında belə».
+«Bəlkə də… Bəlkə yox, həqiqət budu - insan azad deyil...» - professor fikirləşdi və bu fikirdən, nədənsə bədənində qəribə bir soyuqluğun gəzişdiyini duydu… - «hətta yuxularında belə».
 
 Akademikin qənaətləri bu idi: insanın hissləri və bağırsaqları. Buna acı istehzadan savayı, ayrı nə ad vermək olardı?.. - professor fikirləşdi və başını qaldırıb, getdikcə qaralan göyə baxdı.
 

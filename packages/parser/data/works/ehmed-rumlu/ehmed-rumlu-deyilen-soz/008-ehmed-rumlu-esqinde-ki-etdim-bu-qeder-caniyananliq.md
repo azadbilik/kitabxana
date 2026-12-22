@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=206'
 status: DRAFT
 ---
 Eşqində ki etdim bu qədər canıyananlıq,
-Bir anlamadın halımi, ey şux, bir anlıq.
+Bir anlamadın halımı, ey şux, bir anlıq.
 
 Səndən nə məhəbbət, nə vəfa gözləmək olmaz,
 İstərsə sənə yaxşılıq et, ya ki yamanlıq.

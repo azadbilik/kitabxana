@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *YUSİF VƏZİROVUN MƏRUZƏSİ*
 
-Çərşənbə günü təmuzun (iyulun – red.) 29-da axşam saat 7-də türk ədəmimərkəziyyət firqəsi “Müsavat”ın Ukrayna səfiri Yusif Vəzirovun parlaman binasında “Müsavat” firqəsinə məxsus ötədə (iqamətgahda – red.) məruzədə bulundu. İbtida Məhəmməd Əmin Rəsulzadə əfəndi məclisi açaraq məruzəçi Vəzirovu məclisə mərufilik etdilər. Vətənindən uzaq olmaqla bərabər vətən mənafeyi uğrunda çalışmaqdan yorulmaq bilməyən Vəzirov axır zamanlarda İstanbula gedəcəkdir. Ibtida ümumi bir konfrans sürətilə məruzə oxumağı təsəvvür
+Çərşənbə günü təmuzun (iyulun – red.) 29-da axşam saat 7-də türk ədəmimərkəziyyət firqəsi “Müsavat”ın Ukrayna səfiri Yusif Vəzirovun parlaman binasında “Müsavat” firqəsinə məxsus ötədə (iqamətgahda – red.) məruzədə bulundu. İbtida Məhəmməd Əmin Rəsulzadə əfəndi məclisi açaraq məruzəçi Vəzirovu məclisə mərufilik etdilər. Vətənindən uzaq olmaqla bərabər vətən mənafeyi uğrunda çalışmaqdan yorulmaq bilməyən Vəzirov axır zamanlarda İstanbula gedəcəkdir. İbtida ümumi bir konfrans sürətilə məruzə oxumağı təsəvvür
 
 olunurdu. Lakin havalar sıcaq (isti – A.B.) olduğundan ümumi konfrans vermək mümkün olmadı. Bakı komitəsinin qərarına görə rayon nümayəndələrindən ibarət kiçik bir məclisdə kəndisinə həsbi-hal etmək qərara alındı.
 
@@ -47,7 +47,7 @@ Bunun da Ukraynada yaşayan azərbaycanlılara böyük xidmətləri oldu. Evlər
 
 Ukraynada “Müsavat” firqəsi bir siyezd təşkil etdi. Siyezd Ukraynanın xariciyyə sekretariatına Ukraynada yaşayan 60-70 bin müsəlman namından müraciət edib onların siyasi və ictimai ehtiyaclarını təmin üçün bir məmurluğun lazım olduğunu qandırdı. Bu məmurluq vəzifəsi “Müsavat” şöbəsinə həvalə edildi. Rəsmi surətdə tanınan “Müsavat” şöbəsinin Rusiya müsəlmanları hərəkatında bir çox xidmətləri oldu.
 
-Krım məsələsi meydana gəldikdə anlaşıldı ki, Ukrayna Krımı ilhaq etmək istəyir. Bu xüsusda etiraz etdik. Krım məsələsində biz laqeyd qala bilməzdik. Çünki bizim proqramımızda açıqdan-açığa Rusiya daxilində yaşayan türk və islamlar üçün məhəlli və milli muxtariyyət tələb etmək var idi. Komitənin qərarı ilə Krıma getdim. Məqsədim orada parlaman çağırıb hökumət təşkil etmək idi. Ayın 4-də Krıma varid olub, səkkizində parlaman küşad edildı. Krım ziyalıları parlaman ətrafına toplandı, milli hərəkat orada böyük bir meydan aldı. “Müsavat”ın fəaliyyəti burada tamam olur. Sizə imdi Krım hərəkatından bir qədər məlumat vermək istəyirəm.
+Krım məsələsi meydana gəldikdə anlaşıldı ki, Ukrayna Krımı ilhaq etmək istəyir. Bu xüsusda etiraz etdik. Krım məsələsində biz laqeyd qala bilməzdik. Çünki bizim proqramımızda açıqdan-açığa Rusiya daxilində yaşayan türk və islamlar üçün məhəlli və milli muxtariyyət tələb etmək var idi. Komitənin qərarı ilə Krıma getdim. Məqsədim orada parlaman çağırıb hökumət təşkil etmək idi. Ayın 4-də Krıma varid olub, səkkizində parlaman küşad edildi. Krım ziyalıları parlaman ətrafına toplandı, milli hərəkat orada böyük bir meydan aldı. “Müsavat”ın fəaliyyəti burada tamam olur. Sizə imdi Krım hərəkatından bir qədər məlumat vermək istəyirəm.
 
 Krımda bir müdiriyyət təşkil edildi. Müdriyyət ibarət idi bir baş müdirdən, ədliyyə, maarif, xariciyyə mövqufat, ədyan kibi beş müdirlərdən ki, hərəsi müstəqil öz idarələrini dolandırmaqda idilər. Bu mü-
 

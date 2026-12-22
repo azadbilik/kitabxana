@@ -54,7 +54,7 @@ Kapitan iniltili bir tərzdə çığırırdı:
 
 – Aaaa...
 
-Vasya da onun dalınca yüyürdü. Kapitan alt paltarında, ayaqyalin, həyətdən çıxıb, küçə ilə qaçırdı. Denşik küçəyə çıxanacan, kapitan qarşıdakı döngəni çoxdan burulub gözdən itmişdi. Xəlvət döngələrdə onların boğuq ayaq səsləri aydın sezilirdi. Denşik qarşıdakı döngədən kapitanın bağırtısını yenə də eşitdi və addımlarını yeyinlədərək özünü tez ona çatdırmağa çalışdı.
+Vasya da onun dalınca yüyürdü. Kapitan alt paltarında, ayaqyalın, həyətdən çıxıb, küçə ilə qaçırdı. Denşik küçəyə çıxanacan, kapitan qarşıdakı döngəni çoxdan burulub gözdən itmişdi. Xəlvət döngələrdə onların boğuq ayaq səsləri aydın sezilirdi. Denşik qarşıdakı döngədən kapitanın bağırtısını yenə də eşitdi və addımlarını yeyinlədərək özünü tez ona çatdırmağa çalışdı.
 
 Kapitan xeyli aralıda idi. Denşik döngələri burularkən, onun ancaq iniltili bağırtılarını eşidir, özünü isə görə bilmirdi. Bir azdan hər ikisi döngələrin arasından şəhərin kənarına çıxdılar. Gur pərişan saçları yelpik kimi açılıb örtülən kapitan, indi onun iyirmi addımlığında qaçırdı. Təngnəfəs Vasya ondan çox sürətlə qaçan kapitana çata bilməyəcəyini hiss edirdi. Lakin çarəsi yoxdu. O, ağlı yerindən oynamış zabiti tək, kimsəsiz qoyub geri qayıda bilərdimi? Buna görə də nə olur-olsun, bütün gücünü toplayıb, Smirnova çatmalı və onu geri qaytarmalı idi. Onlar meşəli dağlara gedən kol-koslu çığıra girmişdilər. Kapitanın ara-sıra eşidilən xırıltılı bağırtıları indi qarşıdakı dağlara dəyib qayıdır, əks-sədaya çevrilirdi.
 

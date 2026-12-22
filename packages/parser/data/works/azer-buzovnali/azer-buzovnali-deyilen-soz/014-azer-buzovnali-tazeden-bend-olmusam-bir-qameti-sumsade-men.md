@@ -24,7 +24,7 @@ Ol qədi şümşad gülrüxsarə pabənd olalı,
 Bir nəzərdə əqlim uddu, hüsnünə mat eyləyib,
 Gəlməmişdim rast hərgiz böylə bir nərradə mən.
 
-Ovlamış könlüm quşun şahin baxışli gözləri,
+Ovlamış könlüm quşun şahin baxışlı gözləri,
 Neyləyim seyd olmaya bilməm belə səyyadə mən.
 
 Yar yar olsa yetər, Azər, bu dünyadə sənə,

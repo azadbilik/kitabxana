@@ -82,7 +82,7 @@ status: DRAFT
 
 **Hacı Kamyab**. Buyurun.
 
-**Müctəhid**. Ərəblər deyərlər: xeyrül-ümur övsətüha. Yəni hər işin yaxşılığı onun ortasındadır. Siz qızınızı nə Xudayar xanın oğluna və nə Kamrana verin. Izin verin onun nikahını mən özümə oxuyum. Buna sözünüz nədir? (Hacı dayanıb baxır.) Nə üçün sükut etdiniz?
+**Müctəhid**. Ərəblər deyərlər: xeyrül-ümur övsətüha. Yəni hər işin yaxşılığı onun ortasındadır. Siz qızınızı nə Xudayar xanın oğluna və nə Kamrana verin. İzin verin onun nikahını mən özümə oxuyum. Buna sözünüz nədir? (Hacı dayanıb baxır.) Nə üçün sükut etdiniz?
 
 **Hacı Kamyab**. Heç zad anlamıram. İzin verin bir qədər fikirləşim.
 
@@ -280,7 +280,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **Seyid Cabbar**. Kərbəlayı Qafar, bu oğlanlar ikisi də kafirdirlər. Bunların hər ikisinin qətli vacibdir. Bunların çay içdikləri qab murdardır, suya çəkilməlidir.
 
-**Birincicavan**. Istədiyimi dedim, arif olan anlar.
+**Birincicavan**. İstədiyimi dedim, arif olan anlar.
 
 **Seyid Cabbar** (çay içənlərə). Həzərat! Bunlar mürtəddirlər, qanları halaldır vurun bu binamusları! Neçə adam cavanların üstünə tökülür. Cavanlardan biri müdafiə üçün xəncər, o biri tapança çəkir. Üç nəfər kəndli cavanlara tərəf düzülürlər.
 
@@ -436,7 +436,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **Kamran**. Ağıllı danış görüm nə deyirsən?
 
-**Cahanbəxş**. İş belədir, qardaş. Dünən gecə Mirzə Əhməd ağanın evində böyük bir iclas olmuş. O iclasda ancaq sənin söhbətin olubdur.Iclasda sənin əmin Hacı Kamyab da var imiş. Orada səni mürtədlikdə müttəhim tutub, qətlinə fitva veriblər. Bu fitvaya görə, səni öldürənə nəinki tənbeh yoxdur, hətta behişt belə vacibdir. Müctəhid tərəfindən polis nazirinə əmr var ki, səni öldürəni həbsə almasın. Görk üçün həbsə alsa da, bu qapıdan salıb, o biri qapıdan buraxsın. İndi şəhərin uzunqulaq cavanları hər biri bir ğədr pişto bağlayıb səni gözləyir ki, öldürüb behişt qazansınlar.
+**Cahanbəxş**. İş belədir, qardaş. Dünən gecə Mirzə Əhməd ağanın evində böyük bir iclas olmuş. O iclasda ancaq sənin söhbətin olubdur.İclasda sənin əmin Hacı Kamyab da var imiş. Orada səni mürtədlikdə müttəhim tutub, qətlinə fitva veriblər. Bu fitvaya görə, səni öldürənə nəinki tənbeh yoxdur, hətta behişt belə vacibdir. Müctəhid tərəfindən polis nazirinə əmr var ki, səni öldürəni həbsə almasın. Görk üçün həbsə alsa da, bu qapıdan salıb, o biri qapıdan buraxsın. İndi şəhərin uzunqulaq cavanları hər biri bir ğədr pişto bağlayıb səni gözləyir ki, öldürüb behişt qazansınlar.
 
 **Kamran**. Müctəhiddən bunu gözləməli idi.
 

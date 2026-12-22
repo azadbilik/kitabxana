@@ -12,7 +12,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518278&pno=116'
 status: DRAFT
 ---
 Unudub ömrümdə neçənci ildir,
-zaman ləngər ilə tələsdi, axdi harasa,
+zaman ləngər ilə tələsdi, axdı harasa,
 o qədər oxudum: “Yar, məni öldür!” –
 axırda, birinin ağlına batdı!
 
