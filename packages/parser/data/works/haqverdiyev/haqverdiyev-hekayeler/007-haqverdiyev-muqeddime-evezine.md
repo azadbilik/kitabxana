@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 7
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8426&pno=149'
+previousSlugs:
+  - haqverdiyev-marallarim
 status: DRAFT
 ---
 Qədim yunan mühərrirləri hər bir yazdıqları kitabı doqquz nəfər “muza” deyilən sənaye-nəfisə allahlarının birinin, yainki hamısının adı ilə başlardılar. Miladdan 322-332 il qabaq Iskəndəri-Rumi tamam Iran zəmini təsxir edib yunana mülhəq etdi. Iran neçə yüz il daha ondan sonra yunan mədəniyyəti nüfuzundan çıxa bilməyib ədəbiyyat şivələrində həmçinin yunan şivələrinə təqlid etdilər. Odur ki, hər bir fars kitabını ki, açırsan, əvvəlcə oxuduğumuz “həmdi-bihədd və sənayi-biədəd”dir, “əvvəli dəftər bənami-eyzədi-dana”... “və namixudavəndi-canafərin”... və habelə, hamısı bu qəbildən...

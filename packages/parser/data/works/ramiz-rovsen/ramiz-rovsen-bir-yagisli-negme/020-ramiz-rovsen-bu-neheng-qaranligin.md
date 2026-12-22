@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 20
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=378'
+previousSlugs:
+  - ramiz-rovsen-qaranliq
 status: DRAFT
 ---
 Bu nəhəng qaranlığın

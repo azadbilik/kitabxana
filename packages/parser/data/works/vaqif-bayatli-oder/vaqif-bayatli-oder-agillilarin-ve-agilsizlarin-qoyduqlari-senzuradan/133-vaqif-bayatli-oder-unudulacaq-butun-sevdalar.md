@@ -10,6 +10,8 @@ genre: POEM
 form: FREE_VERSE
 order: 133
 sourceNote: 'https://www.kitabxana.net/files/books/file/1251549278.pdf#page=311'
+previousSlugs:
+  - vaqif-bayatli-oder-allahi-bir-olanin-esqi-de-bir-olar
 status: DRAFT
 ---
 Sevgi sevgiylə,

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 51
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=430'
+previousSlugs:
+  - ramiz-rovsen-yene-de-aldandim-bu-ciceklere
 status: DRAFT
 ---
 Bu şəhərin ağacları

@@ -9,6 +9,7 @@ scriptDirection: LTR
 genre: POEM
 order: 132
 sourceNote: 'https://www.kitabxana.net/files/books/file/1251549278.pdf#page=310'
+hold: 'Not a poem: a section title page with a photograph (p. 310)'
 status: DRAFT
 ---
 

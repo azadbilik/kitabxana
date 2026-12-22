@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 55
 sourceNote: 'https://www.kitabxana.net/files/books/file/1323753568.pdf#page=128'
+previousSlugs:
+  - cabir-novruz-o-butun-canlilara-musteridir
 status: DRAFT
 ---
 İllərim ötüşür karvanlar təki,
