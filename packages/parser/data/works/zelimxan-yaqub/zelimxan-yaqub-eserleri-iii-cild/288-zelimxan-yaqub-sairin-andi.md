@@ -14,7 +14,7 @@ status: DRAFT
 ---
 *Ey qadir Allah! Sənə ona görə səcdə eləmirəm ki, Sənin*
 *cənnəti nə tamahım var, ona görə səcdə eləmirəm ki, Sənin*
-*cəhənnə mindən qorxuram. Sənə ona görə səcdə edirəm ki, Sən*
+*cəhənnəmindən qorxuram. Sənə ona görə səcdə edirəm ki, Sən*
 *bu səcdəyə layiqsən.*
 *Həzrəti Əli*
 

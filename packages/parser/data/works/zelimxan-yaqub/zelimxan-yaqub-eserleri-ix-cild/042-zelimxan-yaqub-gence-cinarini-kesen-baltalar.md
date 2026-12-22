@@ -33,9 +33,9 @@ zələlər, vəlvələlər, tufanlar, savaşlar, yanğınlar, talanlar
 görmüş, adı dəfələrlə dəyişdirilən, qapısını yadlar aparan,
 Nizami təfəkkürlü, Cavad xan qeyrətli, Ələkbər bəy
 ünvanlı müqəddəs şəhər. Tarixdə başına çox faciələr gəlsə
-də, ən böyük faciəni XX əsrin əvvəllərində yaşa mısan.
+də, ən böyük faciəni XX əsrin əvvəllərində yaşamısan.
 Xanlara, bəylərə, kişilərə, şəxsiyyətlərə qan ağla dan qanlı
-bir rejimin qurbanına çevrilmisən. Bu quduz laşmış reji -
+bir rejimin qurbanına çevrilmisən. Bu quduzlaşmış reji -
 min qanlı pəncəsi bu nəslin neçə kişisini yaraladı.
 
 Əsir zəmanənin soyuq yelləri,

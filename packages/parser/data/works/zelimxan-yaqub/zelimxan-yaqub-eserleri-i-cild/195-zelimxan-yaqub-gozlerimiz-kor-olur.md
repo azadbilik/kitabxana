@@ -12,13 +12,13 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(01)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=287
 status: DRAFT
 ---
-*İşləmək üçün yazı masasının arxa sına*
-*keçdim. Eynəyi gözümə taxanda iki yaş lı*
-*nəvəm Zəlimxanın səsini eşit dim: “Baba,*
-*sən korsan?” Uşaqlara məxsus gözlə nil məz*
-*bu sual məni ye rim dən oynatdı. Xəyalım*
-*məni uzaqlara apardı. Gözlərimin aza lan*
-*nu ru nu və nəvəmin sualının cava bını*
+*İşləmək üçün yazı masasının arxasına*
+*keçdim. Eynəyi gözümə taxanda ikiyaşlı*
+*nəvəm Zəlimxanın səsini eşitdim: “Baba,*
+*sən korsan?” Uşaqlara məxsus gözlənilməz*
+*bu sual məni yerimdən oynatdı. Xəyalım*
+*məni uzaqlara apardı. Gözlərimin azalan*
+*nurunu və nəvəmin sualının cavabını*
 *axtarmağa başladım.*
 
 Körpə balam, hardan gəldi ağlına,

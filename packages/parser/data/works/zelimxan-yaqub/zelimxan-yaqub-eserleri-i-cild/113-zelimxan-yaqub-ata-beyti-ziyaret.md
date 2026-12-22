@@ -16,14 +16,14 @@ status: DRAFT
 
 *Bişkəkdən Pamirin ətəklərinə bir yol uzanır. Həsrət və nisgil,*
 *heyrət və sevgi dolu duyğularla dağlara qalxıram. Bu dağların*
-*ətəklərində mübarək bir ziya rətgah var. XX əsr dünya ədə biy -*
-*yatının ən böyük ya zıçılarından biri olan Çingiz Aytmatovun*
+*ətəklərində mübarək bir ziyarətgah var. XX əsr dünya ədəbiy -*
+*yatının ən böyük yazıçılarından biri olan Çingiz Aytmatovun*
 *məzarını ziyarətə can atıram. O yerə can atıram ki, orda qanlı*
 *Stalin rejiminin günahsız qurbanları içərisində Çingiz Aytma-*
 *tovun atası Terequl kişi də var. Çingiz Aytmatov öz vəsiyyətinə*
-*görə atası uyuyan yerdə torpağa tap şırılıb. Hələ ki, üstündə xatirə*
+*görə atası uyuyan yerdə torpağa tapşırılıb. Hələ ki, üstündə xatirə*
 *abidəsi ucal dılmayıb. Hələ ki, xatirə abidəsini qəbrinin üstündə*
-*dağ kimi uca lan güllər-çiçəklər əvəz edir.*
+*dağ kimi ucalan güllər-çiçəklər əvəz edir.*
 
 “Çingizxanın ağ buludu”
 başının üstə,

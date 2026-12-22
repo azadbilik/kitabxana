@@ -15,13 +15,13 @@ status: DRAFT
 *Payız fəslinin kövrək çağları idi. Qədim Ağstafa qəbi -*
 *ristanlığında unudulmaz xalq şairimiz Hüseyn Arifin*
 *dəfn mərasimini keçirirdik. Xatirələrin, vida sözlərinin*
-*dili mizi yandırdığı bir vaxtda qaqqıldaşa-qaqqıldaşa*
+*dilimizi yandırdığı bir vaxtda qaqqıldaşa-qaqqıldaşa*
 *başımızın üstündən bir dəstə durna keçdi. İstər-istəməz*
-*“aman dı, durnaya güllə atmayın” harayı qulaqlarımda*
-*səs ləndi. Kim bilir durnalar bəlkə də bu haray üçün şairə*
+*“amandı, durnaya güllə atmayın” harayı qulaqlarımda*
+*səsləndi. Kim bilir durnalar bəlkə də bu haray üçün şairə*
 *minnətdarlığını bildirməyə, son borclarını verməyə gəlmiş -*
 *di. Bəlkə də Vaqifin, Vidadinin ruhu durnalara dönüb,*
-*xal qımıza başsağlığı gətirmişdi.*
+*xalqımıza başsağlığı gətirmişdi.*
 
 Gedən durnam, Vidadiyə xəbər ver,
 Nə durmusan, Hüseyn Arif öldü de!

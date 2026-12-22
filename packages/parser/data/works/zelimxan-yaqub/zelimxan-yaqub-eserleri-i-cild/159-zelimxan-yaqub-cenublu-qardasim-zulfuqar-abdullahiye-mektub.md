@@ -14,20 +14,20 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(01)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=249
 status: DRAFT
 ---
-*Uca Tanrımın mənə verdiyi fürsət və möhlət sayə sində*
+*Uca Tanrımın mənə verdiyi fürsət və möhlət sayəsində*
 *taleyim üzümə güldü. Yaşımın 60-cı ilini yaxala dığım bir vaxt -*
-*da, tale mə nə 1991-ci ildən sonra ikinci dəfə Təbriz görüşünü,*
-*Cənubi Azər bay can ziyarətini nə sib elədi. Onda Təbrizdə bir ay*
+*da, tale mənə 1991-ci ildən sonra ikinci dəfə Təbriz görüşünü,*
+*Cənubi Azərbaycan ziyarətini nəsib elədi. Onda Təbrizdə bir ay*
 *qalmışdım, indi isə beş gün qala bildim. Bu beş gündə gör -*
 *düklərim ömrümün sonuna qədər mənimlə yol yoldaşı, könül*
-*sirdaşı olub, həsrətli, vü sallı şeirlərə, acılı-şirinli nəğmələrə*
-*dönəcək. İki yüz illik ayrılığın hey fini canımdan çıxarmaq üçün*
-*nə fəsim ağzımdan, ruhum bədə nimdən çıxana kimi Təbriz*
-*eşqinə qəmli bülbül, dərdli ozan, yaralı şair kimi ötə cəyəm.*
+*sirdaşı olub, həsrətli, vüsallı şeirlərə, acılı-şirinli nəğmələrə*
+*dönəcək. İki yüz illik ayrılığın heyfini canımdan çıxarmaq üçün*
+*nəfəsim ağzımdan, ruhum bədənimdən çıxana kimi Təbriz*
+*eşqinə qəmli bülbül, dərdli ozan, yaralı şair kimi ötəcəyəm.*
 *Dünyanın elə bir şəhəri yoxdur ki, onun şəninə, onun şərəfi -*
-*nə Təb rizə yazılan şeirlər, nəğmələr qədər əsər yazılmış olsun. Mən*
-*də Təbriz eşqinə ötən bülbüllərin, oxu yan ozanların, yazıb-yara -*
-*dan şairlərin sırasın da yam.*
+*nə Təbrizə yazılan şeirlər, nəğmələr qədər əsər yazılmış olsun. Mən*
+*də Təbriz eşqinə ötən bülbüllərin, oxuyan ozanların, yazıb-yara -*
+*dan şairlərin sırasındayam.*
 
 Bu da bizə bir lütfüdü Allahın,
 Gözəl keçdi səfərimiz, Zülfüqar.

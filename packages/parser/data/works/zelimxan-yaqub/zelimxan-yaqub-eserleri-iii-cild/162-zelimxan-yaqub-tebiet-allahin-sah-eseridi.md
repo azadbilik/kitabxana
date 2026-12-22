@@ -22,7 +22,7 @@ Bir səs dalğalandı qulaqlarımda,
 Təbiət Allahın şah əsəridi.
 
 Gəlir ildırımlar kəllə-kəlləyə,
-Şimşəklər döyüşür hey kəllər kimi.
+Şimşəklər döyüşür heykəllər kimi.
 Hər zaman döyüşlər sərkərdəsidi,
 Qayalar dayanıb heykəllər kimi.
 Bilinmir tarixi, bilinmir yaşı,

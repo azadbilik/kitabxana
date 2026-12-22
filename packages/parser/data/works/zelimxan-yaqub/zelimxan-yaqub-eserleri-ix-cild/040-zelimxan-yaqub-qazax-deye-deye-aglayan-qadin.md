@@ -63,7 +63,7 @@ ların gözüylə ağlayır, bütün dərdli anaların diliylə danışırdı.
 Hamının göz qapaqları enmişdi. Anaya qulaq asa-asa
 hərə öz içiylə danışırdı. Hər kəsin öz içində gedən
 danışıqlarını dünyanın heç bir bəstəkarı öz bəstə siylə,
-dünyanın heç bir şairi öz şeiriylə ifadə edə bil məzdi.
+dünyanın heç bir şairi öz şeiriylə ifadə edə bilməzdi.
 Gözüylə, kirpiyiylə odlar görmüş ananın qürbətdə mələr
 qalmış elsiz-obasız, arxasız, köməksiz balası danışırdı.
 Danışırdı ki:

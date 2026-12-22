@@ -17,9 +17,9 @@ status: DRAFT
 *sızıltılarımı, məni sazla yatırdıb, sözlə oyadan Fatma nənəmin*
 *zümzümələridimi? Ən böyük sevincimi ən ağır kədərə çevirən körpəlik*
 *çağlarımın itirilən dün yasıdımı? Əlimizdən çıxan yaylaq yerləridimi?*
-*Yara lanmış və paralanmış Azərbaycan dərdidimi? Əsirə və girova çevrilən*
+*Yaralanmış və paralanmış Azərbaycan dərdidimi? Əsirə və girova çevrilən*
 *Zəngəzurdumu, Dərələyəzdimi, Təbriz yarasıdımı, Borçalı nisgilidimi?*
-*Köhnə dərdlərimizdən daha betər olan Qarabağ ha rayı, Laçın*
+*Köhnə dərdlərimizdən daha betər olan Qarabağ harayı, Laçın*
 *fəryadı, Şuşa naləsidimi? Ələsgərin kafər tapdağında inləyən*
 *məzarıdımı? Sarı Aşığın Güləbirddə, Dədə Şəmşirin Ağdabanda,*
 *Vaqifin Cıdır düzündə, Natəvanın Ağdamda bizi çağıran, bizsiz qalan*

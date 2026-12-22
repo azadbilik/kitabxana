@@ -22,8 +22,8 @@ status: DRAFT
 *Bağışla ki, yollar səni yubatdı,*
 *Xoş gəlibsən bu yerlərə, Zəlimxan!*
 *Bəxtəvərli günlərimiz idi. Oğuldərəni, Şəlvə dərsini gəzə-gəzə*
-*ye ni şeirlər yazmışdım. Onlardan biri də Ağa Laçınlıya həsr*
-*olun muşdu. Laçının bugünkü günlərini gözümün qabağına gə -*
+*yeni şeirlər yazmışdım. Onlardan biri də Ağa Laçınlıya həsr*
+*olunmuşdu. Laçının bugünkü günlərini gözümün qabağına gə -*
 *tirib o günləri xatırladım. Elə bil yarama duz basdılar. Laçının*
 *həsrətiylə alışıb-yanan Ağa Laçınlıya yazdığım şeiri bir təsəlli ki -*
 *mi kitaba daxil etməyi məsləhət bildim.*

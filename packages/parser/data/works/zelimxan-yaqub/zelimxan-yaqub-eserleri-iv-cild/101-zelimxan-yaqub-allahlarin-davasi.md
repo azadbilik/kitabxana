@@ -15,7 +15,7 @@ status: DRAFT
 Allah baxır yuxarıdan,
 Bəndə baxır aşağıdan.
 Min illərdi azad olmur,
-Su zəhərdən, aş ağıdan.
+Su zəhərdən, aşağıdan.
 
 Allah baxır bəndələrə,
 Bəndələr Allaha baxmır.

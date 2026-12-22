@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 *Qalaaltıda müalicədə idim. Saatlı rayonundan*
-*gəl miş 80 yaşlı Ağamirzə kişi ilə tanış olub doğma -*
+*gəlmiş 80 yaşlı Ağamirzə kişi ilə tanış olub doğma -*
 *laşdıq. Sinəsi incilər xəzinəsiydi. Heyranlığımı görüb*
 *məndən yadigar bir şeir istədi. Bu misralar onun eşqi -*
 *nə dünyaya gəldi.*

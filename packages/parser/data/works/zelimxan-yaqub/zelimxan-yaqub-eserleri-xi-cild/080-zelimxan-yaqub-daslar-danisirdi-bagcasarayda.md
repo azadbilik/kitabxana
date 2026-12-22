@@ -86,7 +86,7 @@ Krım bir dastandı, bir qəmli dastan,
 Sevgili, sevdalı, ələmli dastan.
 Səsi var, qəlbi var, ruhu, canı var,
 Bu ulu dastanın Yedigey kimi,
-Şöhrəti Krımdan A ltaya çatan,
+Şöhrəti Krımdan Altaya çatan,
 Tarixə ün salan qəhrəmanı var.
 Millətin ruhunu diri saxlayan,
 Həlim Aydamak var, Çora Batır var.

@@ -40,7 +40,7 @@ Nəsimi inadı “mənim Allah”ım.
 Sözün qılıncını saldıq kəsərdən,
 İçimi göynətdi amanım, ahım.
 Şeirin qibləsinə gətirəmmədik,
-Kim səyə üz tutdu, kimi də bəyə,
+Kimsəyə üz tutdu, kimi də bəyə,
 Haqlısan şairdən gileylənməyə.
 
 Başda qapaz ola, yanaqda şillə,

@@ -28,9 +28,9 @@ eləmişdilər. Sürgündə olanların yarası mənim üçün
 doğma və tanış yaradı. Şamil babam sürgünlə bağlı
 nağıl qədər şirin, dastan qədər maraqlı söhbətlərlə qış
 gecələri mənim körpə xəyalımı o illərə aparar, mən də
-uşaq ma rağı ilə sualı sual dalınca yağdırardım. Nə mən
-sual ver məkdən doyar, nə də babam cavab verməkdən
-yoru lardı.
+uşaq marağı ilə sualı sual dalınca yağdırardım. Nə mən
+sual verməkdən doyar, nə də babam cavab verməkdən
+yorulardı.
 
 Anam on yaş olub, babam gedəndə,
 Düz səksən ildi ki, anam ağlayır.
@@ -56,7 +56,7 @@ Millətin əbədi yaralanması.
 Eşitdilər ki, Azərbaycandan gələn var. İllərlə Vətən
 həsrəti ilə qıvrıla-qıvrıla ömür sürən insanlar görüşə can
 atırdılar: Vətəndən gələnin səsini eşitməyə, hənirini
-duy mağa, nəfəsini ciyərlərinə çəkməyə. Ən azı Vətənin
+duymağa, nəfəsini ciyərlərinə çəkməyə. Ən azı Vətənin
 bir parçası kimi məni görmək istəyirdilər. Bu görüş
 qəmin-həsrətin, ağrı-acıların, göz yaşlarının, hıçqırtı la -
 rın, tükənmək bilməyən arzuların, xəyalların görüşü idi.

@@ -51,7 +51,7 @@ zündə qaldığına görə son dəfə doyunca oynamaq, odunu
 söndürmək istəyirdi. Ancaq odu sönmürdü. Bayatı
 dilini, ağı dodağını yandırırdı. Ayağı yerdən üzülmüşdü.
 Əllərini buludlara qaldırıb göylərdən imdad diləyirdi.
-Saçını süpürgə edib yollara sərirdi. Ona bax dıqca qanlı
+Saçını süpürgə edib yollara sərirdi. Ona baxdıqca qanlı
 üzündən, yorğun baxışlarından bu fikirləri oxuyurdum:
 
 Sahibim yox, yiyəm yoxdu,

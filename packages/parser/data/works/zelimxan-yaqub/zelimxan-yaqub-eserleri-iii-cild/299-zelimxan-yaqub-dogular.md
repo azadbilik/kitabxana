@@ -26,8 +26,8 @@ status: DRAFT
 *məşhur xanəndə idi. Ancaq Şəhriyar oxuyurdu. Ömrünü-günü -*
 *nü oxuyurdu. Özünü, dərdini oxuyurdu. Paralanmış Azərbay -*
 *canını oxuyurdu. Oxuya-oxuya qulaqlarıma bir həqiqəti*
-*pı çıl dayırdı. Şeirləri milyonların dilində əzbər olan, Heydər ba -*
-*ba duy ğularını könüllərə toxum kimi səpən, bərəkət kimi gö yər -*
+*pıçıldayırdı. Şeirləri milyonların dilində əzbər olan, Heydər ba -*
+*ba duyğularını könüllərə toxum kimi səpən, bərəkət kimi göyər -*
 *dən, musiqini ilahi bir məhəbbətlə sevən, duyan, qəlbən yaşayan*
 *bir şair Şəhriyar şöhrətinə yüksələ bilərdi. Mən indi bildim ki,*
 *könülləri ovsunlayan Şəhriyar şeriyyəti hansı duyğulardan*

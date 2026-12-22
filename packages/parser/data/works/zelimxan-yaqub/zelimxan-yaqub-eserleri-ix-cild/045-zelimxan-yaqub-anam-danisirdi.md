@@ -22,7 +22,7 @@ qalan anam ömrü boyu çalışıb ki, övladları onun göz
 yaşlarını görməsin. Ağlamağını həmişə bizdən gizlə -
 dərdi. Orta məktəb illərini xatırlayıram. Məktəbdən gə -
 ləndə hərdən ağlamağının üstə çıxardım. Nə qədər təkidlə
-soruşurdum ki, niyə ağlamısan? – deyirdi ağla ma mışam,
+soruşurdum ki, niyə ağlamısan? – deyirdi ağlamamışam,
 elə bir balaca kövrəlmişdim. Sonradan bilir dim ki, ilin
 əziz günlərində, bayramda, qurbanda qonşulardan
 kiminsə atası qızının yanına, kiminsə qar daşı bacısının

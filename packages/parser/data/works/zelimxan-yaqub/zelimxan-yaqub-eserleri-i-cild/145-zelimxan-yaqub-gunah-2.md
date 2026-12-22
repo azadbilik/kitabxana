@@ -13,11 +13,11 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(01)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=232
 status: DRAFT
 ---
-*Özümdən xəbərsiz bir qara pal tarlı*
+*Özümdən xəbərsiz bir qarapaltarlı*
 *qadının yanında ürəkdən şaqqanaq*
-*çəkib güldüm. Sonra dan biləndə ki,*
-*bu dərdli ana şə hid anasıdır, xəcalət*
-*təri mə ni bas dı, ölüb yerə keçdim.*
+*çəkib güldüm. Sonradan biləndə ki,*
+*bu dərdli ana şəhid anasıdır, xəcalət*
+*təri məni basdı, ölüb yerə keçdim.*
 
 Zaman sinəm üstə çaylar axıda,
 Yuyub təmizləməz su günahımı.

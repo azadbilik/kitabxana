@@ -23,8 +23,8 @@ Söyləyin sultan Mahmuda,
 Yüz səksən il bundan əvvəl yaşamış Axıska şairi
 Güləli babanın bu şeirini oxuyandan sonra, elə o za -
 mandan, o tarixi dönəmlərdən Axıska türklərinin başına
-gələn oyun lardan, əldən-ələ keçməyindən, pərən-pərən
-düş məyindən, sürgünlərdə çürüməyindən yana-yana
+gələn oyunlardan, əldən-ələ keçməyindən, pərən-pərən
+düşməyindən, sürgünlərdə çürüməyindən yana-yana
 danışdı.
 Son 70 ildə üç dəfə sürgün həyatı yaşayan, 1944-cü
 ildə rəhbərliyin qəzəbinə tuş gələn, 13 ölkəyə səpələnən,

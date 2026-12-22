@@ -452,7 +452,7 @@ Papaq unudulub yaddan çıxacaq,
 Ləçək bağlanacaq başlara, ləçək,
 Bu gün yumruq kimi biz birləşməsək!
 
-Göydə tutulsa da gün ahımızdan,
+Göydə tutulsa da günahımızdan,
 Tarix keçməyəcək günahımızdan.
 Nigaran qalmışıq bu günümüzdən,
 Bizim arxamızca gələn nəsillər,

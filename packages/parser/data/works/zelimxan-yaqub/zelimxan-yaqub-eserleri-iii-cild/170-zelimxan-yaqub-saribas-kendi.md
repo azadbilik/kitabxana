@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 *Bu kənd haqqında çox eşitmişdim. Axır ki, bu yeri ziyarət*
-*elə mək mənə də nəsib oldu. Rəşid Behbudovun, İsmayıl Şıxlının,*
+*eləmək mənə də nəsib oldu. Rəşid Behbudovun, İsmayıl Şıxlının,*
 *Məmməd Rahimin, Hüseyn Arifin yurdumuzun bu dilbər guşəsi*
 *ilə bağlı xatirələri, görüşləri, məclisləri yenidən kitab kimi varaq -*
 *landı. Bu kəndin görkəmi, təbii mənzərəsi qədim və məğlub -*

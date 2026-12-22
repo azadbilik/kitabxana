@@ -20,7 +20,7 @@ status: DRAFT
 *mənim şərəfimə könül dostlarını, ziyalıları, vaxtilə Azərbaycan -*
 *dan və Türkiyədən getmiş adamları evinə dəvət etmişdi.*
 *Şeirdən, sənətdən, Vətəndən, qürbətdən yüz ilin həsrətliləri*
-*ki mi şirinli-acılı söhbətlər edirdik. Məclisin şirin yerində Niza -*
+*kimi şirinli-acılı söhbətlər edirdik. Məclisin şirin yerində Niza -*
 *məddin bəy köynəkdə bir saz gətirdi. Gözlərimə inanmadım. Al-*
 *maniya hara, saz hara? Mənim heyrətimi görən şair dostum:*
 *“14 ildi köynəkdəydi, bu illər ərzində onu dilləndirəni gözləyir -*

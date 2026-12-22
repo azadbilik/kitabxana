@@ -17,10 +17,10 @@ status: DRAFT
 *köçən, heyrətli və unudulmaz, dirilən və durulan anlarım,*
 *dəqiqələrim çox olub.*
 *Böyük şərqşünas, quranşünas alimimiz Hacı Vasim*
-*Məmmədəliyevlə müqəddəs məbədgahlara, Azər baycanın*
+*Məmmədəliyevlə müqəddəs məbədgahlara, Azərbaycanın*
 *müxtəlif yerlərinə, Borçalı mahalına olan səfərlərimi alın yazısı,*
 *tale xoşbəxtliyi hesab edirəm.*
-*Uzun illər ruhumda, qanımda, varlığımda yaşa yan, heç*
+*Uzun illər ruhumda, qanımda, varlığımda yaşayan, heç*
 *vaxt soyumayan isti və doğma duyğularımı Vasimsevərlərə*
 *ərməğan edir, ulu Tanrıya əl açıb deyirəm: Allahım! Hacı*
 *Vasimlə müqəddəs yerlərdə yolyoldaşı, könül sirdaşı olmaq*
