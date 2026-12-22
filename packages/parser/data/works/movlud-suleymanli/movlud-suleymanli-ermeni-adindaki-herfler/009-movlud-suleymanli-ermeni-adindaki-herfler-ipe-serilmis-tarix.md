@@ -16,13 +16,13 @@ status: DRAFT
 Apedin dükanı lap adam kimi əyilib sağ
 yanındakı ağaca söykənib, uzaqdan baxanda
 
-deyirsən, ağaca dırmaşmaq istəyir. st-üstə vurulmuş alabəzək taxtaları bozarıb, rəngini dəyişməyiylə
+deyirsən, ağaca dırmaşmaq istəyir. Üst-üstə vurulmuş alabəzək taxtaları bozarıb, rəngini dəyişməyiylə
 
-payız aylarını yada salır, həm də baxan kimi bilirsən ki, taxtaların xeyli vaxt keçib. “...Vaxt
+payız aylarını yada salır, həm də baxan kimi bilirsən ki, taxtaları n üstündən xeyli vaxt keçib. “...Vaxt
 
 gəmirib taxtaları ...”, vaxtın yeri görünür. Aped
 
-dəyişməyib, amma, əynindəki paltar da elə bil iyirmi il bundan qabağın paltarlarıdı . z əliylə əkdiyi ağaclar böyüyüb göyə dirək olub. Bu gen sinəli, iri yarpaqlı ağaclara görə də Apedin dəri dükanının sıxıntılı q, tənhalıq yağan nimdaş görkəmi canlanıb elə bil, bu günün rəsmi diliylə desək, ictimailəşib... Böyükdən-kiçiyə hamı burdadı . Bayaq Sevortyan Sedaya
+dəyişməyib, amma, əynindəki paltar da elə bil iyirmi il bundan qabağın paltarlarıdı . Öz əliylə əkdiyi ağaclar böyüyüb göyə dirək olub. Bu gen sinəli, iri yarpaqlı ağaclara görə də Apedin dəri dükanının sıxıntılı q, tənhalıq yağan nimdaş görkəmi canlanıb elə bil, bu günün rəsmi diliylə desək, ictimailəşib... Böyükdən-kiçiyə hamı burdadı . Bayaq Sevortyan Sedaya
 
 bənzəməyiylə nəzərimi cəlb eləyən əndamlı erməni xanımları elə bil göl qırağındadı lar, suya
 
@@ -32,7 +32,7 @@ axtardıqları kimdi, bu gözdən- könüldən iraq dağ rayonunda darı xa-dar�
 
 “Şəhərdə hamı erməniyə oxşayır...” qardaşımın sözüdü. Bir dəfə şəhərə gəlməyiylə gör bir nə fikrə düşdü. Əvvəl bir şey anlaya bilmədim:
 
--Pisdi bəyəm, - dedim, soruşanlara, - erməniyə oxşayı rsansa, deməli, sən olursan, xırda ailə problemlərin olmur, yəni arvad hara getdi, qız hardan gəldi, deyə, erməniyə oxşayı rsansa, deməli, Sovet höküməti səni daha tez görüb irəli çəkəcək. Sən bir geyiminə bax, bu
+-Pisdi bəyəm, - dedim, soruşanlara, - erməniyə oxşayı rsansa, deməli, sən çoxbilmiş olursan, xırda ailə problemlərin olmur, yəni arvad hara getdi, qız hardan gəldi, deyə, özünü öldürmürsən, erməniyə oxşayı rsansa, deməli, Sovet höküməti səni daha tez görüb irəli çəkəcək. Sən bir öz geyiminə bax, bu
 
 geyimlə sən şəhərdə yaşaya bilərsən?
 
@@ -40,11 +40,11 @@ Yaşayammazsan, huya basallar səni...! Amma erməni bu boyda vaxtınnan şəhə
 
 Apedin qızlarını görürsən? Onnar da səninkilər kimi kəndçidilər. Az qala çılpaq gəzillər. Erməniyə oxşa-yı rsansa, deməli, dolanmanın bir yolunu yox, min yolunu bilirsən. Siz razılaşın, qardaşım bir az
 
-deyir, amma düz deyir. Erməniyə
+çobannama deyir, amma düz deyir. Erməniyə
 
-oxşamaq pis deyil ki, gördün, heç nədən necə yurd-yuva düzəltdi...
+oxşamaq pis deyil ki, gördün, heç nədən özünə necə yurd-yuva düzəltdi...
 
-Amma camaat dediklərimdən, deyəsən, bir şey anlaya bilmədi, yenə qardaşımın soruşmalı oldular:
+Amma camaat dediklərimdən, deyəsən, bir şey anlaya bilmədi, yenə qardaşımın özündən soruşmalı oldular:
 
 -hə, - dedi, qardaşım, - erməniyə oxşamasan şəhərdə yaşaya bilməzsən...
 
@@ -54,11 +54,11 @@ Amma camaat dediklərimdən, deyəsən, bir şey anlaya bilmədi, yenə qardaş�
 
 Gördüyümüz rus da rus olmayıb, malağan olub, şəhər adına haranı görmüşük? Sovet höküməti
 
-qurdu, ermənini də ordan burdan yığıb gətirib rəhbər elədi. Biz də bir yana çıxmadıq, erməni deyib erməni eşitdik.
+özüözünü qurdu, ermənini də ordan burdan yığıb gətirib rəhbər elədi. Biz də bir yana çıxmadıq, erməni deyib erməni eşitdik.
 
--Hamısını rus elədi, rus bilir neynir,- İkinci dünya müharibəsində ayağını itirmiş Medallı Göyüş yerindən elə tərpəndi ki, sinəsini orden-
+-Hamısını rus elədi, rus bilir neynir,- İkinci dünya müharibəsində ayağını itirmiş Medallı Göyüş yerindən elə tərpəndi ki, sinəsini örtmüş orden-
 
-medallar səs-səsə verdi. - Ermənini gətirdi, çıxdı aradan. Əski düşmən dost olmaz... Yadınızdadımı, Dursunoğlunu necə sürgün elədilər? - zünü yenə elə tərpətdi ki, orden-medalları oyuncaq orkestr kimi xorla cingildəşdi.
+medallar səs-səsə verdi. - Ermənini gətirdi, özü çıxdı aradan. Əski düşmən dost olmaz... Yadınızdadımı, Dursunoğlunu necə sürgün elədilər? - Özünü yenə elə tərpətdi ki, orden-medalları oyuncaq orkestr kimi xorla cingildəşdi.
 
 Yan-yörədəki kişilərin hamısı bir səmtə əyilib gülümsədi, Arıq elə medalların cingiltisi kimi nazik səslə:
 
@@ -76,7 +76,7 @@ düşmənimiz kimdi, daxili düşmənimiz kim?
 Dursunoğlu sevincək cavab verir, xarici
 düşmənimiz ermənilər, daxili düşmənimiz bizim
 
-kəndin kolxoz sədri...Elə o sözün apardılar, bir də gördüm deyən olmadı .Yaxşı dəri aşılayırdı, Apedin də kirvəsiydi. Apeddən də nəsə soruşdular, onun haqqında, nə dedi, nə demədi, allah bilir,
+kəndin kolxoz sədri...Elə o sözün üstündəcə apardılar, bir də gördüm deyən olmadı .Yaxşı dəri aşılayırdı, Apedin də kirvəsiydi. Apeddən də nəsə soruşdular, onun haqqında, nə dedi, nə demədi, allah bilir,
 
 erməninin yaxşısı da birdi, pisi də...
 Arıq kişi yenə nazik səsiylə:
@@ -85,20 +85,20 @@ Arıq kişi yenə nazik səsiylə:
 
 unutmadı, itirmədi kirvəliyi, birini elə indi də yanında işlədir, erməni də olsa, yaxşılığını elədi, adamdıdaa...
 
-Mən Apedin dükanı yla bu fikir,
-xəyaldan ayrılanda elə bildim gecə
-addayıb, indi gəlmişəm. Yolu keçmək
+Mən Apedin dükanı yla üz-üzəyəm, bu fikir,
+xəyaldan ayrılanda elə bildim üstümdən gecə
+addayıb, indi özümə gəlmişəm. Yolu keçmək
 
-istəmirəm, o tərəf elə bil arı yuvasıdı, bazar günü olduğuna görə hamı Bayaqdan baxıram, bizim kənddən gözümə dəyən yoxdu, bu da məni lap narahat eləyir, kənddə olanda heç kəs qırağa çıxmır. Anamı düşünürəm, əli sinəsinin
+istəmirəm, o tərəf elə bil arı yuvasıdı, bazar günü olduğuna görə hamı çöldədi... Bayaqdan baxıram, bizim kənddən gözümə dəyən yoxdu, bu da məni lap narahat eləyir, çünki kənddə ölüm-itim olanda heç kəs qırağa çıxmır. Anamı düşünürəm, əli sinəsinin
 
-gözümün gəlir... Başımı qaldırıb göyə baxıram, göy Apedin ağaclarından deşik-deşikdi, mən gördüklərimin hamısında kədər axtarıram,
+üstündə gözümün önünə gəlir... Başımı qaldırıb göyə baxıram, göy üzü Apedin ağaclarından deşik-deşikdi, mən gördüklərimin hamısında kədər axtarıram,
 
-amma heç yanda, heç nədə sıxıntı yoxdu, hər şeyin görünüşündə sevinmək var. Mən sufi şairləri kimi z-z m sakitləşdirirəm. Doğrudan da, elə bil ki,
+amma heç yanda, heç nədə sıxıntı yoxdu, hər şeyin görünüşündə sevinmək var. Mən sufi şairləri kimi öz-özümü sakitləşdirirəm. Doğrudan da, elə bil ki,
 
-yuyundum, gözüm açıldı . Yolun o biri
-keşdim. Dəri boşaldan tanış gəldi, hə, bu bizim
+yuyundum, üzüm- gözüm açıldı . Yolun o biri
+üzünə keşdim. Dəri boşaldan tanış gəldi, hə, bu bizim
 
-kəndçi olacaq, Dursunoğlunun kiçik oğlu. Məni görüb gülümsədi, yerinə düşdü, deməli, salamatlıqdı, daha anamı soruşmadım. Oturuşumun-duruşumun qırışığını açıb şəstlə ona tərəf getdim...
+kəndçi olacaq, Dursunoğlunun kiçik oğlu. Məni görüb gülümsədi, ürəyim yerinə düşdü, deməli, salamatlıqdı, daha anamı soruşmadım. Oturuşumun-duruşumun qırışığını açıb şəstlə ona tərəf getdim...
 
 Apedin dükanı nin yan-yörəsinə qat-qat dəri yığılıb, amma bazar yaxın olduğuna görə pendir iyi gəlir, bu iyi tut get, gedib türkə hara çıxacaqsan bəs... Sənə hansı yollar gedir, yalançı kitablarını zla?” Sevortyan Sedanıxatı rladığı ma görə içim rahatlaşsa da, qeyzləndim...Sedanın cavabı aranı daha da qatdı ... “Yalançı niyə olur, mən tarixi yazılmış xalqam, bu kitablarla V əsrdə yazıb-
 
@@ -106,23 +106,23 @@ yaratmış Vavtos Buzanda çıxacam, M.Xorenskiyə, Təbrizli Arakelə, Moisey K
 
 -Onnarda işin olmasın, onnar bizimkilərdi...
 
--Kimdi sizinkilər? –Seda elə bərkdən güldü ki, onun yaşadığı binayla kirayələdiyimiz bir otaqlı mənzilin pəncərələri cingildədi.
+-Kimdi sizinkilər? –Seda elə bərkdən güldü ki, onun yaşadığı binayla üz-üzə kirayələdiyimiz bir otaqlı mənzilin pəncərələri cingildədi.
 
 -Musa Kalankatlı yla Muxtar Qoş.
 
 -Cığallıq eləmə. Nədən bilirsən, sizinkilərdi?
 
-Bunun cavabı var, hər halda, deyə düşünürəm, amma bilmirəm nə cavab verəm. Balacahunlunun qoca boyunu yerə soxum, İqrar Əliyevin qorxusundan bidiyini də demədi, tariximizi bizdən gizlətdilər.
+Bunun cavabı var, hər halda, deyə düşünürəm, amma bilmirəm nə cavab verəm. Balacahunlunun qoca boyunu yerə soxum, İqrar Əliyevin qorxusundan bidiyini də demədi, öz tariximizi bizdən gizlətdilər.
 
--Bunu mən sənə sübut edərəm, söz verirəm... - zü pəncərəyə dayanmışam, Seda xı rdalaya-xı rdalaya gülür, bilirəm, məni cırnatmaq nəsə hazırlayır yenə. İstəyirəm dönüb deyəm ki, Seda mən tarixi
+-Bunu mən sənə sübut edərəm, söz verirəm... - Üzü pəncərəyə dayanmışam, Seda xı rdalaya-xı rdalaya gülür, bilirəm, məni cırnatmaq üçün nəsə hazırlayır yenə. İstəyirəm dönüb deyəm ki, Seda mən tarixi
 
 yaxşı bilmirəm, gəl başqa şeylərdən danışaq, elə bu vaxt qarşı binanın üşüncü mərtəbəsində qapı açıldı, Sedanın əri balkona çıxdı, bir anlığa elə bidim,
 
-gördü məni, yana çəkilib pıçıltıyla Sedanırdı m.
+gördü məni, yana çəkilib pıçıltıyla Sedanı çağı rdı m.
 
 – Gəl bura, gəl...
 
-Seda çılçı lpaqdı, qoltuğumun altından ilan kimi sürüşdü, pərdəni azacıq aralayıb balkonuna baxdı, dönüb təzədən boynuma atdandı, bütün canıyla
+Seda çılçı lpaqdı, qoltuğumun altından ilan kimi sürüşdü, pərdəni azacıq aralayıb öz balkonuna baxdı, dönüb təzədən boynuma atdandı, bütün canıyla
 
 sarmaşıb eləcə qaldı .
 
@@ -136,11 +136,11 @@ aralı kimi dalğalı, boyalı, ilğım içindəydi. Yalan-gerçək, dilimizdən
 
 mənalarına, olmuşlara, olanlara, olacaqlara aramızda “eh, nolsun...” cavabı yaşayır, əslində...Sedanı qucağımnan yerə qoymuşam, bununla da səs- küy
 
-uzaqlaşdı bizdən, hər şey dincəlib, yerini almış kimi oldu...
+uzaqlaşdı bizdən, hər şey dincəlib, öz yerini almış kimi oldu...
 
 Sedanın əri ikimizin də birdən yadımıza düşür. Pərdənin arasından baxırıq. Yenə balkondadı .
 
-Bayaq ayaq indi oturub, kitab oxuyur...Hava dəyişdiyindəndi, nədisə, kişi balkonqarışı q
+Bayaq ayaq üstəydi, indi oturub, kitab oxuyur...Hava dəyişdiyindəndi, nədisə, kişi balkonqarışı q
 
 uzaqlaşmışdı elə bil, tərpənməsəydi, deyərdin heykəldi.
 
@@ -148,26 +148,26 @@ uzaqlaşmışdı elə bil, tərpənməsəydi, deyərdin heykəldi.
 
 Seda qucağımdan dəli kimi çıxdı, tələm-tələsik əynini geyinib qapıya tərəf getdi:
 
--Bir də mənim görsən...çobanın biri
+-Bir də mənim üzümü görsən...çobanın biri
 
 “Erməni tarixi...” Həə, papaqçı Aped də erməni tarxini bu ağaclardan asardı, papaq alanlar, dəri
 
-gətirənlər əvvəcə gərək bu yazılara baxaydı, Apedin suallarına cavab verəydi, yalnız ondan sonra alver eləmək mümkündü... Apedin də alveri elə budu, təki erməni tarixini olsun, Aped də beş qazanmasın bir qazansın, erməni də olar, türk
+gətirənlər əvvəcə gərək bu yazılara baxaydı, Apedin suallarına cavab verəydi, yalnız ondan sonra alver eləmək mümkündü... Apedin də alveri elə budu, təki erməni tarixini öyrənən olsun, Aped də beş qazanmasın bir qazansın, erməni öyrənməsə də olar, türk
 
-türk. Niyəsə, rusu, gürcünü fikrinə
+öyrənsin, türk. Niyəsə, rusu, gürcünü fikrinə
 
-gətirmirdi, istədiyi odu ki, bütün türk məclislərində erməni tarixindən danışılsın, türk aşıqları sazlarını dənizdən dənizə olan böyük Ermənistan b oxusunlar. Amma tərsinəydi hər şey, türk
+gətirmirdi, istədiyi odu ki, bütün türk məclislərində erməni tarixindən danışılsın, türk aşıqları sazlarını dənizdən dənizə olan böyük Ermənistan üstünə çalı b oxusunlar. Amma tərsinəydi hər şey, türk
 
-məclilərində, ağır türk yığnaqları nda nəinki türklər, ermənilərin də böyük Ermənistanı heç kiçik
+məclilərində, ağır türk yığnaqları nda nəinki türklər, ermənilərin özü də böyük Ermənistanı heç kiçik
 
 Ermənistan kimi də xatı rlamazlar. Elə bu
 
-yaxı nlardakı toy məclisində Aped bir-iki sağlıqdan sonra qırmızı onluğu başının yelləyib:
+yaxı nlardakı toy məclisində Aped bir-iki sağlıqdan sonra qırmızı onluğu başının üstündə yelləyib:
 
 -Aşıq Ayvaz, Apedin pulu sənə qurban, gəl bura, - dedi, onluğu onun papağının altına keçirdi. -
 
 Mahmudla Məryəmnən de...
-Məclisdəkilərin bilmədi Apedin dediyi
+Məclisdəkilərin çoxu bilmədi Apedin dediyi
 adamlar kimdi, gülüşdülər.
 
 -Heç gülüb-eləməyin, - dedi, aşıq Ayvaz, - Aped bilir nə deyir, bilməyən sizsiniz, bilmirsiz ki, Kərəmin qabaqkı adı Mahmuddu, Əslinin də adı Məryəm. Məclisi alqışlar bürüdü, aşıq Ayvaz bığaltı
@@ -176,7 +176,7 @@ gülümsəyə-gülümsəyə sazıdı nqı ldadırdı . Arıq
 
 ayağa durdu, səndələyə-səndələyə Apedə sarı getdi:
 
--Aya, bu Aped ki, bizi belə tanıyır, onu.
+-Aya, bu Aped ki, bizi belə tanıyır, öpəcəm onu.
 
 Kənd məclislərinin həmişəlik tamadası Suleyman müəllim:
 
@@ -186,9 +186,9 @@ Camaat gülüşüb susdu, Apedin cavabını
 gözləyirdilər. Aped də tənbəllik eləmədi, qalxıb
 masabəyinə tərəf getdi, mikrafonu əlindən alıb:
 
--Sən get, yu, sonra erməniyə lağ elə!- dedi, dönüb məclisə göz gəzdirdi, məclisi gülüşmə
+-Sən get, üzüvü yu, sonra erməniyə lağ elə!- dedi, dönüb məclisə göz gəzdirdi, məclisi gülüşmə
 
-bürümüşdü. - Musurmandı, amma araq içir. Heç bizə r... Biz nə içək bəs?!
+bürümüşdü. - Musurmandı, amma araq içir. Heç bizə çatmı r... Biz nə içək bəs?!
 
 Türk müsəlmanların, ya da müsəlman türklərin, bir söz, azərbaycanlıların, əllərində də araq dolu
 
@@ -204,7 +204,7 @@ Arıq artıq dəmlənmişdi, elə yerindəncə ayağa durub çığırdı :
 
 -Yaxşı kişidi Aped, - dedi, - bircə erməni dərsi olmayaydı ...
 
-Kim nə deyir-desin, Aped bildiyi kimi erməni dərsi deməsə rahatlaşmaz... hər axşam qədim erməni tarixindən arvadına, uşaqlarına köçürtdürdüyü vərəqələri səhər tezdən dəri dükanının qapısını açmamış ağaclardan asardı :
+Kim nə deyir-desin, Aped özü bildiyi kimi erməni dərsi deməsə rahatlaşmaz... hər axşam qədim erməni tarixindən arvadına, uşaqlarına üzünü köçürtdürdüyü vərəqələri səhər tezdən dəri dükanının qapısını açmamış ağaclardan asardı :
 
 -Bax bu, Moisey Xorenskinin “Ermənistan tarixi” əsərinnəndi, iki min il qabaq yazıb.
 
@@ -220,23 +220,23 @@ Arıq kişi medallını n nə demək istədiyini göydə tutdu:
 
 -Sən ermənicə bilirsən hə? - Aped o biri vərəqə tərəf getdi. Arıq kişi dönüb medallı ya baxdı, medallı qoltuq ağacının dəstəyinə qoyduğu əlinin
 
-barmağını göstərdi, yəni, dərinin birinə min
+üç barmağını göstərdi, yəni, dərinin birinə üç min
 
 istəyərsn. Arıq kişi ləzzət içində gülümsədi, gülüşü gözlərinin içinəcən yayıldı .
 
 -Canın sağ olsun Aped, bu gün bizim dərimizi dörddən al, hər dəriyə dörd manat...
 
--Gəl bura, it q yığan kimi sən də pul
+-Gəl bura, it çarı q yığan kimi sən də pul
 
-yığırsan...elə.- Aped vərəqin bizə sarı - Sən də gəl!
+yığırsan...elə.- Aped vərəqin üzünü bizə sarı - Sən də gəl!
 
-Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, də
+Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, üz-gözünü turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, özü də
 
 bilmirdi niyə...
 
 -Sən oxuya bilirsən ermənicə, həə?
 
-Medallı kişi də bilmədən:
+Medallı kişi özü də bilmədən:
 
 -həə, - dedi, - oxuya bilirəm.
 
@@ -256,7 +256,7 @@ Arıq kişi ayağının ucunda yaxınlaşmışdı . Yavaşcadan soruşdu:
 
 Medallı kişini elə bil oğurluq
 
-tutmuşdular, kipriyini də qırpmırdı . iyinlərini yığıb Arığa baxdı :
+üstündə tutmuşdular, kipriyini də qırpmırdı . Çiyinlərini yığıb Arığa baxdı :
 
 --Həə, həə, - ikisi də birdən başını tərpətdi. Belə lazım olduğunu havadan duydular. -Ay maşallah, ay halal olsun. Adı nədi, nə deyir, nə yazıb?
 
@@ -268,11 +268,11 @@ Medallı kişinin fikrindəki dəridi, “ birini beşdən versəydim...” Arı
 
 -Bə niyə Buzanyan deyil?
 
-Medallı kişi qoltuq ağacını Arığın ayağının qoyub sıxdı, az qaldı təpəsinə vursun.
+Medallı kişi qoltuq ağacını Arığın ayağının üstünə qoyub sıxdı, az qaldı təpəsinə vursun.
 
--“Yan” sonranın işidi, a musurman. - Aped tərs-tərs Arığa baxdı . -Parslardan almışıq onu.
+-“Yan” çox sonranın işidi, a musurman. - Aped tərs-tərs Arığa baxdı . -Parslardan almışıq onu.
 
--Həə, gör bir, bizim bilmədiyimiz şeylər varmış.
+-Həə, gör bir, bizim bilmədiyimiz çox şeylər varmış.
 
 -Öyrən daa, - Aped tələsik dükana girib iri bir kitab gətirdi, arvadı da dalınca çıxıb qapıya
 
@@ -292,17 +292,17 @@ qızımsan.
 
 Arvad doğrudan da qız uşağı kimi atdana-atdana onlara tərəf gəldi... Aped Vavst Buzanddan danışırdı :
 
--Dənizdən-dənizə Böyük Ermənistannan yazıb, ona min rəhmət, - sözünə ara verib xaç - dəniz arası ... Böyük Ermənistan.
+-Dənizdən-dənizə Böyük Ermənistannan yazıb, ona min rəhmət, - sözünə ara verib xaç çevirdi. - Üç dəniz arası ... Böyük Ermənistan.
 
-Arıq altdan-altdan Medallı ya, ordan da onun əllərinə baxdı, Medallı yenə qoltuq ağacına söykədiyi əlini elə aşağıda yellədi, yəni, “ heç nə, batdı hər şey...”
+Arıq altdan-altdan Medallı ya, ordan da onun əllərinə baxdı, Medallı yenə qoltuq ağacına söykədiyi əlini elə üzü aşağıda yellədi, yəni, “ heç nə, batdı hər şey...”
 
-Arvad bayaqdan seyr eləyirdi, arıq heç, onsuz da ayaq güclə durur, medallı uca boylu, əzələli, yaraşıqlı kişidi, ona göz qoyduqca niyəsə arvadın dişlərinin dibi gicişirdi, elə bil indi ağzının içi
+Arvad bayaqdan seyr eləyirdi, arıq heç, onsuz da ayaq üstə güclə durur, medallı uca boylu, əzələli, yaraşıqlı kişidi, ona göz qoyduqca niyəsə arvadın dişlərinin dibi gicişirdi, elə bil indi ağzının içi
 
 partlayacaqdı ... gözlərini çəkmədən gülümsəyirdi:
 
 -Türklərin hamısı belə olmalıdı, bax, Aped, - əllərinin ikisini də medallını n kəsik ayağına sarı uzatdı . - Belə yaraşıqlı, amma ayağının biri yox!
 
-Aped tarix dərsini heç vaxt yarımçıq qoymazdı, arvadı belə deyəndən sonra tarix vərəqlərini ipdən asıb düzəltdi, gülümsəyib:
+Aped tarix dərsini heç vaxt yarımçıq qoymazdı, arvadı belə deyəndən sonra tarix vərəqlərini ipdən asıb özünü düzəltdi, gülümsəyib:
 
 -Buna elə belə baxmayın, -dedi, arvadını
 
@@ -310,7 +310,7 @@ göstərdi, - universiteti bitirib, tarix fakültəsini...
 
 Heç nə, Apedin dediyi o günki tarix dərsinin sonluğu at arabasında rayonun mərkəziylə çığıra-çığıra yol gedən Arıqla bitməkdəydi:
 
--Dərinin birinə vermədi, iki verdi, qoymadın heç olmasa boşaldam, sözümü deyəm. İşinə, gücünə bax axmaq erməninin, yerin altınnan eşib kitab çıxardıb. Yazıçısına bax, bunun... Qurani-kərimi gətirib gözünə soxaram, kafir!
+-Dərinin birinə üç vermədi, iki verdi, qoymadın heç olmasa ürəyimi boşaldam, sözümü deyəm. İşinə, gücünə bax axmaq erməninin, yerin altınnan eşib kitab çıxardıb. Yazıçısına bax, bunun... Qurani-kərimi gətirib gözünə soxaram, kafir!
 
 Medallı pərtdi, arvadın sözü tutmuşdu onu. Açıq qolları, açıq sinəsi gözlərinin qabağından
 
@@ -320,9 +320,9 @@ Arıq danışdıqca hirslənir:
 
 -Buna bax bir, qaxtağan tosoy, mən işimin
 
-xətrinə erməniyə dayı deyirəm, bəlkə deyirəm, dərinin birini ikidən yox, aldı, bu bizim
+xətrinə erməniyə dayı deyirəm, bəlkə deyirəm, dərinin birini ikidən yox, üçdən aldı, bu bizim
 
-arvadını çıxardır, sözünü arvadnan deyir, gördün? - cilovu silkələyib dönüb Medallı ya baxdı, Medallını n fikri yerdəydi, gizlin-gizlin gülümsəyirdi, Arıq məətəl qaldı,” bu niyə gülsün, yaxşı ” belə deyib aşkara soruşdu, - hıı, nə deyirsən? - İki nəhəng ağacın arasındakı dəri dükanı getdikcə
+üstümüzə arvadını çıxardır, sözünü arvadnan deyir, gördün? - cilovu silkələyib dönüb Medallı ya baxdı, Medallını n fikri özgə yerdəydi, gizlin-gizlin gülümsəyirdi, Arıq məətəl qaldı,” bu niyə gülsün, yaxşı ” ürəyində belə deyib aşkara soruşdu, - hıı, nə deyirsən? - İki nəhəng ağacın arasındakı dəri dükanı getdikcə
 
 balacalaşırdı . Arıq cır səsiylə bütün küçə boyu
 
@@ -334,27 +334,27 @@ Medallı da dikəlib arxaya baxdı :
 
 xəbərimiz yox...
 
-Medallını n gülümsədiyinin səbəbini Arıq yalnız bu sözdən sonra anladı, də gülümsəyib yüyəni tərpətdi:
+Medallını n gülümsədiyinin səbəbini Arıq yalnız bu sözdən sonra anladı, özü də gülümsəyib yüyəni tərpətdi:
 
--Kitab yazmaqla tanıtmaq olar, kişi? Sən də gəzən adamsan, qan tökmüsən, can vermisən yolunda, indi məni başa sal, nə dəniz? Deyir kitab yazıb, o dənizdən bu dənizə, ə, Qafqazda dəniz var? Erməninin baxanda elə bilirsən illərlə su
+-Kitab yazmaqla ölkə tanıtmaq olar, kişi? Sən də ölkələr gəzən adamsan, qan tökmüsən, can vermisən ölkə yolunda, indi məni başa sal, nə dəniz? Deyir kitab yazıb, o dənizdən bu dənizə, ə, Qafqazda dəniz var? Erməninin üzünə baxanda elə bilirsən illərlə su
 
-görmüyüb. Kitab yazmaqladı, kitab yazmaqla da saxlamaq olar? Qılıncdı kitab? Tüfəngdi? Gördün, İmirxanlının qoyunlarını necə yedilər? Başı kitab yazmağa qarışmışdı, nəyi vardı, yox elədilər...
+görmüyüb. Kitab yazmaqladı, kitab yazmaqla da ölkə saxlamaq olar? Qılıncdı kitab? Tüfəngdi? Gördün, İmirxanlının qoyunlarını necə yedilər? Başı kitab yazmağa qarışmışdı, nəyi vardı, yox elədilər...
 
 Mən Apedin tarix vərəqlərini asdığı ağaca
 söykənmişəm, bu on beş- iyirmi ildə mən də
 böyümüşəm, ağaclar da böyüyüb, dediyim kimi,
 
-gəlməz olub, daha vərəq yoxdu amma, yüyət məftili boyu dərilər asılıb. Heyif! Vərəqələr olanda yaxşıydı, ayağımızın ucuna qalxıb ermənicəni
+örkənə gəlməz olub, daha vərəq yoxdu amma, yüyət məftili boyu dərilər asılıb. Heyif! Vərəqələr olanda yaxşıydı, ayağımızın ucuna qalxıb ermənicəni
 
 höccələyə-höccələyə oxuyardıq...
 
--Dğerk, vordeğeceq ?- Papaqçı Apeddi, işini-gücünü atıb qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı .- Turki dğerk, o dəfə də gəlmişdiniz, erməni dilini niyə
+-Dğerk, vordeğeceq ?- Papaqçı Apeddi, işini-gücünü atıb üstümüzə qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı .- Turki dğerk, o dəfə də gəlmişdiniz, erməni dilini niyə
 
 Mən uşaqların arasından çəkinə-çəkinə əlimi qaldırdım:
 
 -Məktəbdə erməni dili keçmirik, -dedim.
 
-Apedin səsi küçəni başına götürdü, ora vurdu, bura vurdu, yolun o heykəli görəndə, birdən başladığı kimi birdən də sakitləşdi, baxdı - baxdı :
+Apedin səsi küçəni başına götürdü, özünü ora vurdu, bura vurdu, yolun o üzündəki heykəli görəndə, birdən başladığı kimi birdən də sakitləşdi, baxdı - baxdı :
 
 -Tfu, -dedi, - sənə, tfu, sənin yaratdığına...!
 
@@ -364,26 +364,26 @@ dartınırdı, elə bil bağlamışdılar onu, açılan kimi yüyürəcəydi:
 
 -Tfu sənin siyasətinə, Yüzlərlə məktub
 
-yazmışam, niyə oxumursan mənim məktubumu? Niyə oxumurlar?! Erməni tarixinə niyə qiymət qoymursan? zünə tay eliyibsən, rusun tarixi var? -Əlini bizə uzatdı, biz aralanmışdıq, aradan çıxmaqdaydı q. - Bu
+yazmışam, niyə oxumursan mənim məktubumu? Niyə oxumurlar?! Erməni tarixinə niyə qiymət qoymursan? Özünə tay eliyibsən, rusun tarixi var? -Əlini bizə uzatdı, biz aralanmışdıq, aradan çıxmaqdaydı q. - Bu
 
-tay eliyirsən. Türkün tarixi var? Gürcünün,- əlini irəli yzadıb ovcunu göstərdi, - tarixi də bir ovuc. Erməni tarixini dərsliyə niyə salmırsan? Niyə
+çobanlara tay eliyirsən. Türkün tarixi var? Gürcünün,- əlini irəli yzadıb ovcunu göstərdi, - tarixi də bir ovuc. Erməni tarixini dərsliyə niyə salmırsan? Niyə
 
-qoymursan erməni tarixini bu uşaqlar Axı, onun tarixi yoxdu!
+qoymursan erməni tarixini bu uşaqlar Axı, onun özünün öyrənməyə tarixi yoxdu!
 
 Dönüb əlini yenə bizə doğru uzatdı, biz yox idik. Amma ermənilər yan-yörədən seçilib Apedin başına yığışmışdı, getdikcə də artırdı . Artıq ağlayan
 
-vardı, Aped danışdıqca ağlayanların sayırdı, ağlayanların sayıqca da Aped qızışıb
+vardı, Aped danışdıqca ağlayanların sayı çoxalı rdı, ağlayanların sayı çoxaldı qca da Aped qızışıb
 
-çıxmaqdaydı ...
+özündən çıxmaqdaydı ...
 Bir, deyəndə mənzərə dəyişdi, küçə, bazar,
 
 dayanacaqlar seyrəlmyə başladı, azərbaycanlılar atlı - arabalı, oğullu-uşaqlı diblərə, künc-bucaqlara
 
-çəkildilər. Bir-birilərinə baxmırlar, arada utanmaq var, gizlin qatlarda bir-birilərindən utanırdılar. birdən-birə yaranmış qarışıqlıq heç
+çəkildilər. Bir-birilərinə baxmırlar, arada utanmaq var, çox-çox gizlin qatlarda bir-birilərindən utanırdılar. Çünki birdən-birə yaranmış qarışıqlıq heç
 
 nəyə oxşamırdı, nə savaşa bənzəyirdi, nə
 
-mübarizəyə. Bazarlı qlarını, alı ş-verişlərini yarımçıq qoyub avtobus vağzalına yığışmışdılar. zlər-gözlər eyni rəng almışdı, bu, pərtlik, peşimançılıq rəngiydi.
+mübarizəyə. Bazarlı qlarını, alı ş-verişlərini yarımçıq qoyub avtobus vağzalına yığışmışdılar. Üzlər-gözlər eyni rəng almışdı, bu, pərtlik, peşimançılıq rəngiydi.
 
 -Bəsdi xalaya bax... -Uşaq anasının ətəyindən dartıb dayanacağın o başında bir-birinə qarışmış adamları göstərdi. Həə, Bəsdidi, Qarakəlləqızı . Oğlu arxasındadı, küncdə. Beş-altı erməni yeniyetməsidi, - Siranuş Sumikyanın şagirdləri, onu küncdən
 
@@ -391,20 +391,20 @@ mübarizəyə. Bazarlı qlarını, alı ş-verişlərini yarımçıq qoyub avtob
 
 Arvad uşağına:
 
--Gözünü yum, - dedi, - başını çıxartma! - zünün get-gedə gözləri böyüyüb hədəqəsindən çıxmaqdaydı . Nə vaxt qışqırdığı ndan xəbəri olmadı :
+-Gözünü yum, - dedi, - başını çıxartma! - Özünün get-gedə gözləri böyüyüb hədəqəsindən çıxmaqdaydı . Nə vaxt qışqırdığı ndan xəbəri olmadı :
 
 – Uuu...!
 
-Bu, qışqırmaqdan ulamaq idi. Arada kim vardısa, b qaldı, səs o qədər güclüydü ki, hardan gəldiyi bilinmədi. Yerdə qalan bütün səslər bir anlığa da olsa unuduldu... Bu əslində hər şeyin, hamının, qorxu içində olan bütün canlıların səsiydi, bir
+Bu, qışqırmaqdan çox ulamaq idi. Arada kim vardısa, çaşı b qaldı, səs o qədər güclüydü ki, hardan gəldiyi bilinmədi. Yerdə qalan bütün səslər bir anlığa da olsa unuduldu... Bu əslində hər şeyin, hamının, qorxu içində olan bütün canlıların səsiydi, bir
 
-adamnan yayılırdı, ona görə də bilmək olmadı, nə səsidi, arvad səsidi, yoxsa kişi. Erməni yeniyetmələri dağılışıb gendən-genə bir şey anlamadan tamaşaya durmuşdular. Arvadın getmişdi, su
+adamnan yayılırdı, ona görə də bilmək olmadı, nə səsidi, arvad səsidi, yoxsa kişi. Erməni yeniyetmələri dağılışıb gendən-genə bir şey anlamadan tamaşaya durmuşdular. Arvadın ürəyi getmişdi, üzünə su
 
-vururdular. rəyi doğrudan da getməliydi. zündən asılı olmadan bütün gücü bayaqkı ulamaqla
+vururdular. Ürəyi doğrudan da getməliydi. Özündən asılı olmadan bütün gücü bayaqkı ulamaqla
 
 canından çıxmışdı, havadaydı .
 
-Avtobusun vaxtına hələ vardı, amma tez gəldi. Sürücü azərbaycanlı ydı, maşından düşən kimi gənc ermənilərin getdi:
+Avtobusun vaxtına hələ çox vardı, amma tez gəldi. Sürücü azərbaycanlı ydı, maşından düşən kimi gənc ermənilərin üstünə getdi:
 
 -Qulağınızı kəsərəm, tayqulağ eliyərəm sizi, dağılışın, burdan!
 
-Gənc ermənilər onun yeridilər, sürücü əlini cibinə atıb durdu. Onlar da dayandılar... Camaat tələsə-tələsə avtobusa doluşurdu... Bütün evlər boyu malagan, kürd, erməni pəncərələri göz gətirmişdi, Azərbaycan türklərini xata gözləyirdi.
+Gənc ermənilər onun üstünə yeridilər, sürücü əlini cibinə atıb durdu. Onlar da dayandılar... Camaat tələsə-tələsə avtobusa doluşurdu... Bütün evlər boyu malagan, kürd, erməni pəncərələri göz gətirmişdi, Azərbaycan türklərini xata gözləyirdi.

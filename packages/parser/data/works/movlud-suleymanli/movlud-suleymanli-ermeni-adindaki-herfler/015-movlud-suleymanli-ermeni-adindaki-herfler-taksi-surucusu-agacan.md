@@ -19,13 +19,13 @@ olmayaydı ...” Boylandım, taksilərin hamısı bir
 
 rəngdədi. Yaxınlaşıb maşının yanında dayandım. İstədim söykənəm, sarı olduğuna görə əlimi də
 
-vurmadım. Rayon mərkəzində yaraşıq, bəzək adına erməni əlifbasından başqa heç nə yoxdu, hara gəldi yazıb vurublar. Millətin əlifbaya görə sevindiyi hiss olunur, hər yerdə bu sevincin izi var, sevinməyə başqa şey yoxdu, bu da görünür. Başqa nə görünməlidi ki, erməni aşıq deyil, balaca qalalara oxşayan papağını göstərə, sazını göstərə, adıbəlli dağı, dilində yeri - yox, yurdu yox, deyə ki, ora mənimdi, bura mənimdi, yalan- palan yer-yurd tapıb, ona-buna göstərir, amma heç də inanmır ki, onundu. Nə isə, bayaqdan baxıram, erməni əlifbasınaxı ş kimi rayonun
+vurmadım. Rayon mərkəzində yaraşıq, bəzək adına erməni əlifbasından başqa heç nə yoxdu, hara gəldi yazıb vurublar. Millətin əlifbaya görə sevindiyi hiss olunur, hər yerdə bu sevincin izi var, sevinməyə başqa şey yoxdu, bu da görünür. Başqa nə görünməlidi ki, erməni aşıq deyil, balaca qalalara oxşayan papağını göstərə, sazını göstərə, adıbəlli dağı, öz dilində yeri - yox, yurdu yox, deyə ki, ora mənimdi, bura mənimdi, yalan- palan yer-yurd tapıb, ona-buna göstərir, amma heç özü də inanmır ki, onundu. Nə isə, bayaqdan baxıram, erməni əlifbasınaxı ş kimi rayonun
 
 mərkəzini bəzəyib... Erməni dilini azdan-şoxdan
 
 bilsəm də heyif ki, yazını -əlifbanı oxuya bilmirəm... Yazını oxusaydım dili də başqa cür
 
-yəqin ki...
+öyrənərdim yəqin ki...
 
 Rayon mərkəzində sıxlıq deyil, gediş-gəliş azdı, adamlar orda-burda beş-beş, on-ondu, ermənilərin diliylə desək türklər, bizim dilimizlə desək,
 
@@ -37,29 +37,29 @@ güclərindədilər, heç biri vaxt itirməz, hamı elədiyi işə oxşaya-oxşa
 
 Sürücü bayaqdan əl qolunu
 
-danışdığı adamlardan aralanıb yaxınlaşdı, məni unutmuşdu deyəsən, bir də soruşdu:
+ölçə-ölçə danışdığı adamlardan aralanıb yaxınlaşdı, məni unutmuşdu deyəsən, bir də soruşdu:
 
 -Du ures qı num?
 
 Bayaq başqa cür soruşmuşdu, “ures qını m?” Bu cür Yerevanda soruşurlar, “hara gedirsən?” Bayaq məni şəhər adamına oxşatmışdı, yəqin ona görə Yerevan ləhcəsində soruşub.
 
-– Hayeren gides? - Əyilib düz baxdı . zü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarışa-qarışa çığırışırdı .Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qı numem... - dedim.
+– Hayeren çi gides? - Əyilib düz üzümə baxdı . Üzü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarışa-qarışa çığırışırdı .Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qı numem... - dedim.
 
 Maşının yerindən tərpənməyiylə sürücünün söyməyi bir oldu:
 
 -Mera...
 
-“Kimi söyür görəsən ”, ağlıma başqa heç kəs gəlmədi, “ bu alçaq deyəsən məni söyür...” Dönüb baxdım. Uca, işləyib bərkiyib, daşlaşıb
+“Kimi söyür görəsən ”, ağlıma özümnən başqa heç kəs gəlmədi, “ bu alçaq deyəsən məni söyür...” Dönüb baxdım. Uca, işləyib bərkiyib, daşlaşıb
 
-durmuş bədəni var, gözünün rəngini tapmaq çətindi, yanakı bir də baxdım, elə bil göyü daha daraq görməmiş sıx saçları məftil kimidi, pəncərədən vuran güclü külək də tərpədə bilmir...çənəsinin
+durmuş bədəni var, gözünün rəngini tapmaq çətindi, yanakı bir də baxdım, elə bil göyü daha çoxdu, daraq görməmiş sıx saçları məftil kimidi, pəncərədən vuran güclü külək də tərpədə bilmir...çənəsinin
 
-q var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilişib, ya da arvad davasında
+üstündə çapı q var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilişib, ya da arvad davasında
 
 cı rmaqlayı blar, deyə düşünürəm.
 
 Mənim ona fikir verdiyimi görüb hirsli- hiirsli yenə nəsə dedi, uzun-uzadı olduğuna görə dediyindən bir şey başa düşə bilmədim:
 
-– Yes hayeren lav gidem,- dedim,- uzumes
+– Yes hayeren lav çi gidem,- dedim,- uzumes
 
 ruseren xosenk.
 
@@ -72,7 +72,7 @@ Az qaldı, başını əllərində oynatdığı sükana vursun, biz sürətlə ra
 Mənim heç nə vecimə deyil, lap hara istəyir
 çırpsın maşını, içimdən gülümsəyirəm, onu da
 
-bilirəm ki, gülməyim get- gedə daha bilinir, bəlkə də ona görə dəli olub. Düzənliyə çıxdıq, ətraf
+bilirəm ki, gülməyim get- gedə daha çox bilinir, bəlkə də ona görə dəli olub. Düzənliyə çıxdıq, ətraf
 
 dövrəmə dağlardı . Dağları görüb elə qəribsədim ki, heç şəhərdə də bu hala düşməmişdim...
 
@@ -84,17 +84,17 @@ Döndüm, əyilib mənə baxır:
 
 -Söyüş eləmə, -dedim də, tələsik ruscaya keçdim.
 
-– Tı davay, ne ruqaysya. - zündən-gözündən davadalaş yağır, mən aranı yumsaltmaq qafqazlı olmağımızı xatırlatmaq istədim, - mıje ne russkiye, mı qafkazcı, mıne doljnı materitsa.
+– Tı davay, ne ruqaysya. - Üzündən-gözündən davadalaş yağır, mən aranı yumsaltmaq üçün qafqazlı olmağımızı xatırlatmaq istədim, - mıje ne russkiye, mı qafkazcı, mıne doljnı materitsa.
 
 -Ara, qna korzıd, kafkazec naşelsa... - Maşını yenə yerdən güllə kimi götürdü. - A poçemu tıpo armyanski ne znayeş? Tıje iz Armenii...
 
 -Mən erməni deyiləm ki, nolsun
 
-Ermənistanlı yam. - Heç nəyin fərqinə varmadan azərbaycanca cavab verdim. Bayaqkı sözümdən qorxduğumu hiss eləmişdi, mən çəkindiyimi bildirdi-yim pərt idim, ona görə də belə deməyim
+Ermənistanlı yam. - Heç nəyin fərqinə varmadan azərbaycanca cavab verdim. Bayaqkı sözümdən qorxduğumu hiss eləmişdi, mən çəkindiyimi bildirdi-yim üçün pərt idim, ona görə də belə deməyim
 
-asılı olmadı ...
+özümnən asılı olmadı ...
 
-O maşını necə yavaşıtdı sa səsini də eləcə aldı, əyilib baxdı, nap-nazik səslə:
+O maşını necə yavaşıtdı sa öz səsini də eləcə aldı, əyilib üzümə baxdı, nap-nazik səslə:
 
 -İ ya, gic musurman, bə mən sənin dilini niyə bilirəm, mən türkəm?
 
@@ -102,7 +102,7 @@ Mən onun azərbaycanca, belə təmiz danışdığına məətəl qaldım, gülü
 
 -Hıı, niyə bilirəm, sənin heç nəyə lazım olmayan dilini?
 
--Lazım oldu ki, budu bax, danışırıq, də sən pis bilmirsən bizim dili, yaxşı bilirsən.
+-Lazım oldu ki, budu bax, danışırıq, özü də sən pis bilmirsən bizim dili, yaxşı bilirsən.
 
 -Bura bax, qəhbəlik eləmə, cavab ver, niyə
 
@@ -115,9 +115,9 @@ Elə bil başıma vurdular:
 
 -De.
 
--Çünki sən dil bilməz...
+-Çünki sən çobansan, çoban dil öyrənə bilməz...
 
-z cavabı ləzzət eləmişdi, arxaya sərələnib yerini rahatladı . Mən Sevortyan Sedanıxatı rladım. Bu fikri o da demişdi... “ Bu köpək uşağı gör, necə eyni yerdən idarə olunur..”
+Öz cavabı özünə ləzzət eləmişdi, arxaya sərələnib yerini rahatladı . Mən Sevortyan Sedanıxatı rladım. Bu fikri o da demişdi... “ Bu köpək uşağı gör, necə eyni yerdən idarə olunur..”
 
 -Adın nədi sənin?
 
@@ -125,25 +125,25 @@ z cavabı ləzzət eləmişdi, arxaya sərələnib yerini rahatladı . Mən Sevo
 
 -Deyim, eşit, erməni. Sənin indi bildiyin türk
 
-dilini sənin atan da bilirdi, babaların da biliblər, ona görə ki, bu dil onları qoruyub, onlara verib, sən də ona görə bilirsən ki, bu dildən həmişə asılı
+dilini sənin atan da bilirdi, babaların da biliblər, ona görə ki, bu dil onları qoruyub, onlara çörək verib, sən də ona görə bilirsən ki, bu dildən həmişə asılı
 
-olmusan. İndi biz rus dilini niyə bilirik, bu
+olmusan. İndi biz rus dilini niyə bilirik, çünki bu
 
-dildən asılıyıq, bilməsək, yaşamağımız çətin olar, elə deyil?
+dildən asılıyıq, bilməsək, öyrənməsək yaşamağımız çətin olar, elə deyil?
 
-Qaldı məsələsinə, bil, olmaq xalq kimi, millət kimi inkişafın ilk mərhələsini
+Qaldı çoban məsələsinə, bil, çoban olmaq xalq kimi, millət kimi inkişafın ilk mərhələsini
 
-yaşamaqdı ...Yeri-yurdu, torpağı, bir sözlə vətəni olmayan millətin da olmaz. oban ilk
+yaşamaqdı ...Yeri-yurdu, torpağı, bir sözlə vətəni olmayan millətin çobanı da olmaz. Çoban ilk
 
-vətəndaşdı ...Bax, bu dağları n-daşların, elin-obanın adını bircə-bircə türk qoyub. Sən nə
+vətəndaşdı ...Bax, bu dağları n-daşların, elin-obanın adını bircə-bircə türk çobanları qoyub. Sən nə
 
 zamansa buralarda olsaydın, adını sən qoyardın. Maşın daş yolda buraların səssizliyinə
 
-yaraşmayan hay-küylə yerə mıxlandı, arxadan gələn toz-duman aşıb qarşıdakı daş yola endi, yolun yan-yörəsi yam-yaşıl olduğu toz-duman yoldan çıxana oxşamadı ...dəvə karvanı kimi əyilə-əyilə xeyli yol getdi. Gün günortadan keçmişdi, dağlar gözümün rəngdən rəngə düşürdü, amma mən bu iki daşın arasında hiss elədiyim gözəlliyə qarışa bilmirdim. Bayaqdan səksəkə içində
+yaraşmayan hay-küylə yerə mıxlandı, arxadan gələn toz-duman üstümüzdən aşıb qarşıdakı daş yola endi, yolun yan-yörəsi yam-yaşıl olduğu üçün toz-duman yoldan çıxana oxşamadı ...dəvə karvanı kimi əyilə-əyilə xeyli yol getdi. Gün günortadan keçmişdi, dağlar gözümün önündəcə rəngdən rəngə düşürdü, amma mən bu iki daşın arasında hiss elədiyim gözəlliyə qarışa bilmirdim. Bayaqdan səksəkə içində
 
 gözləyirəm; “vuracaq...” Yol boyu əlləri gözlərimin qabağnda oynayıb. Əslində döyülməyim, lap
 
-belə eynimə deyil, amma söz elə yerdən başlayıb ki, orda millət var, xalq var. İnsanın qat-qat ucalarda duran məqamlar var. İndicə aranı
+ölməyim belə eynimə deyil, amma söz elə yerdən başlayıb ki, orda millət var, xalq var. İnsanın özündən qat-qat ucalarda duran məqamlar var. İndicə aranı
 
 yumşaltmaq istədim, ayağı daha da yer aldı, elə bildi qorxdum. Universitet illərində mənə məşqşilik eləmiş idman müəllimimi xtırladım...”Sən güclüsən, deyərdi, sən səksən beş çəkiyə də çıxa bilərsən.”
 
