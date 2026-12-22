@@ -64,13 +64,13 @@ Başını salıb onu fikirləşirdi, dikəlib evlərə bir də göz gəzdirdi:
 
 -Uşağa paltar alacaydım,- ürəyindən keçəni bir də bərkdən dedi, içi səslə, qışqırtıyla doldu yenə,
 
-“...İkimizə də ayıbdı, ay erməni, sənə aldatdığın üçün ayıbdı, mənə bu yaşımda aldandığım üçün...” Sonra fikirini ermənicə düzəltmək istədi, bildiyi sözləri bir yerə yığıb təzədən dikəldi.- Amota mez hamar...! - Səsi çatdığı qədərində elə belə qarasına qışqırdı.
+“...İkimizə də ayıbdı, ay erməni, sənə aldatdığın üçün ayıbdı, mənə bu yaşımda aldandığım üçün...” Sonra fikirini ermənicə düzəltmək istədi, bildiyi sözləri bir yerə yığıb təzədən dikəldi.- Amota mez hamar...!¹ - Səsi çatdığı qədərində elə belə qarasına qışqırdı.
 
 Yaxınlıqdakı binanın balkonuna çıxanlar oldu:
 
--Ubiraysa von, basurman svoloç!
+-Ubiraysa von, basurman svoloç!²
 
--Es ove, ay mart, inç uzum?! İnç asuma?
+-Es ove, ay mart, inç uzum?! İnç asuma?³
 
 Dəmir kişi deyilənləri anlamasa da əllərinin ikisini də səsə-küyə açdı:
 
@@ -151,3 +151,11 @@ lanğıc. Yaxşı ki, görməyib, tələsik atı minib qayıdıb düz ağacın a
 erməninin əlağacını budaqdan asdı, vəssalam...
 
 At kəndə qayıtmağı Dəmir kişinin ayaqlarından hiss elədi, kəsə yola çıxıb kəndə doğru şütüdü, amma Dəmir kişi elə bil getmirdi, içi harasa bağlanmışdı, elə bil..
+
+## Qeydlər
+
+¹ Bizim ikimizə də ayıbdı! (ermənicə).
+
+² İtil burdan, basurman köpəyoğlu...(rus)
+
+³ Bu kimdi, a kişilər, nə istəyir? Nə deyir? (erməni)

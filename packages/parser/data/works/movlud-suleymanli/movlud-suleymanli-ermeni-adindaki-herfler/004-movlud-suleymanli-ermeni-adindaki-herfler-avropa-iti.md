@@ -27,7 +27,7 @@ Firəng iti indi maşından gözlərini yollara diksə də heç nə görmür, ya
 
 -Necə dindirirsən firəngi?...İti deyirəm. - Ulubabyan firəng itinin başını sığalladı.
 
--Mən hansı dili bilirəmsə o dillə, -tatud dur, - görürsən varjaped, ermənicə bilmir. Amma rusca bilir. -Day lapu, lapu day!
+-Mən hansı dili bilirəmsə o dillə, -tatud¹ dur, - görürsən varjaped, ermənicə bilmir. Amma rusca bilir. -Day lapu, lapu day!²
 
 İt qolunu varjapedə tərəf uzatdı.
 
@@ -399,6 +399,16 @@ Ermənilərin gətirdiyi it özlərinə hürür, bilmirlər maşına necə apars
 
 Şaqqıltıya başını qaldırdı, maşının üstündəki gənc ermənilər avtomat silah götürmüşdülər, biri Qarakəlləoğlunu, biri də camaatı nişan almışdı. Qarakəlləoğlu elə bayaqdan gülümsəyirdi, indi də gülə-gülə onlara tərəf getdi, Ulubabyan aradaydı:
 
--...Çi qarelya, - uzun arıq barmağını gənc ermənilərə sarı silkələyirdi, - Him hınaravor çe...!
+-...Çi qarelya,³ - uzun arıq barmağını gənc ermənilərə sarı silkələyirdi, - Him hınaravor çe...!⁴
 
 Kənd onsuz da neçə gündü ayaq üstədi, avtomat silahları görüb dalğalandı, sarışın oğlanın tüfəngi hasara söykənmişdi, kimsə toxundu, qundağı yerə dəyən kimi açıldı...Bir anlığa bilmədilər səs hardan gəldi, yerdəki ermənilər səmt tapa bilmədikləri üçün kəndin adamlarına qarışdılar, maşının üstəkilər bağıra-bağıra avtomat silahla camaatın başı üstündən səs gələn trəfi atəşə tutdu, bir anın içində kəndin görünən üzündəki evlərin kirəmidləri, pəncərələri çilik- çilik oldu...
+
+## Qeydlər
+
+¹ Əl ver (ermənicə)
+
+² Ver əlini, əlini ver (rusca)
+
+³ Olmaz...! (ermənicə)
+
+⁴ İndi yeri deyil...(ermənicə)

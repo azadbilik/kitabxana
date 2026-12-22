@@ -521,14 +521,14 @@ gedirik: 1-3-5...
 
 Dünən univermağın foyesində həmin qızlarla üzüzə dayanmışdım...birinin gözləri o qədər göydü ki, göylüyündən giləsi seçilmir, baxa-baxa qalmışam; baxışlarısu kimi, hava kimi rəngini dəyişə-dəyişə axır, o yana, bu yana...Mən onlara dondurma almışam, gülümsəyə- glümsəyə dondurma yeyirlər:
 
--Net, on ne zayatc...
+-Net, on ne zayatc...¹
 
 Mən gözləri lap göy olan qızı anlamadım.
 
 “..zayatc”, kimə deyir görəsən? Mənə deyirsə, nə dovşan? Dovşan nədi?!”
 
 Ünvanını yazıb verəndə hər şeyi unutdum:
-“q. Fryazino, Şkolnaya- 27. Budim jdat...”
+“q. Fryazino, Şkolnaya- 27. Budim jdat...”²
 
 Səhəri elektrik qatarına minəndə Teymur elə belə də dedi:
 
@@ -552,7 +552,7 @@ yaşıllığa görədi. Mən gözlərinin göylüyündən giləsi seçilməyən 
 
 -Birinin gözü elə göydü... -deyirəm, əillərimin ikisini də irəli uzadıb hər şeyi canında qərq etmiş yaşıllığı göstərirəm.
 
--Ey vı, k komu idyote?
+-Ey vı, k komu idyote?³
 
 -Bunların arasında yoxdular? - Teymur soruşur.
 
@@ -594,9 +594,9 @@ Mərkəzi univermaqda tanış olduğum qızlar yoxdu aralarında, mən elə bil 
 
 Gələnlər bizi çoxdan tanıyırmışlar kimi başımıza yığışdılar. Süfrəyə düzülənləri görüb hərə bir evə qaçdı, biri qab-qacaq, biri turşu, biri də qarmon gətirdi...
 
--Jenitsya priyexali! ... -Küçənin ortasında yarı yaşını ötmüş qadın ora-bura əl eləyib çır-çır çığırırdı. Həyətlərdən nə soruşdularsa qadın tələsik, -
+-Jenitsya priyexali!⁴ ... -Küçənin ortasında yarı yaşını ötmüş qadın ora-bura əl eləyib çır-çır çığırırdı. Həyətlərdən nə soruşdularsa qadın tələsik, -
 
-pomoyemu iz Kafkaza, - dedi, dönüb bizə sarı qaçdı.
+pomoyemu iz Kafkaza⁵, - dedi, dönüb bizə sarı qaçdı.
 
 Özü tatara oxşayırdı, uzunsov, qıyma gözləri vardı, bizə doğru elə gəlirdi, elə bil neçə ildi bizi
 
@@ -626,7 +626,7 @@ divarlarına baxmaq istəyirəm... divarındakı yazılara.
 
 -Yox,-dedi, gözlüklü qadın, -vardı, otuzuncu illərdə yıxdılar.
 
--Za kovo pyom?! -Yoğun, xırıltılı səsə ikimiz də birdən döndük, orta yaşlarında əlində boş stəkan, başında əzilmiş, köhnə şlyapa olan kişinin hansı
+-Za kovo pyom?!⁶ -Yoğun, xırıltılı səsə ikimiz də birdən döndük, orta yaşlarında əlində boş stəkan, başında əzilmiş, köhnə şlyapa olan kişinin hansı
 
 səmtdən çıxdığını bilməmişik.
 
@@ -636,7 +636,7 @@ arasında çiçəyə oxşayan məktəbli qız.
 
 Kişi dodağının altında yan-yörədəkiləri söyüb:
 
--Tolko etoqo ne xvatala, -dedi.
+-Tolko etoqo ne xvatala⁷, -dedi.
 
 Keçib masanın qırağında əyləşdi, içgi şüşələrinin üstünü bir-bir oxuyub başını qaldırdı:
 
@@ -646,7 +646,7 @@ Keçib masanın qırağında əyləşdi, içgi şüşələrinin üstünü bir-bi
 
 Ayağı yer tutan üstümüzə gəlir, amma aralarında kişi yoxdu, hamısı arvad-uşaqdı. Mən özümü saxlaya bilməyib soruşuram:
 
--A qde vaşi mujiki ?!
+-A qde vaşi mujiki⁸ ?!
 
 -Sənin də işin-gücün qurtarıb daa... - Teymur gülə-gülə öz dilimizdə deyir ki, başa düşən olmasın.-Kişi lazımdı sənə?
 
@@ -676,9 +676,9 @@ yayılıb itir:
 
 boğunuq çıxır, elə bil başına yığışmış qadınlar, qızlarla bir yerdə şüşə qabın içindədi.
 
--Vına samom dele jenitsya priyexali? - Aleksandr Sergeyeviç badəni başına çəkir, qarmonu götürüb
+-Vına samom dele jenitsya priyexali?⁹ - Aleksandr Sergeyeviç badəni başına çəkir, qarmonu götürüb
 
-oynaq bir hava çalır. -Ah, Kafkasskiye orlı ... -deyib oynaya-oynaya başımıza dolanır. -Ne uyezjay qolubçik moy...
+oynaq bir hava çalır. -Ah, Kafkasskiye orlı¹⁰ ... -deyib oynaya-oynaya başımıza dolanır. -Ne uyezjay qolubçik moy...
 
 Ömrüm boyu unuda bilməyəcəyim rəqs anları başlayır; qadınlar, qızlar bizi əldən-ələ ötürə-ötürə
 
@@ -707,13 +707,13 @@ Aleksandr Sergeyeviçin qarmonu susub, bir əlində boş konyak şüşəsi, bir 
 
 Gözü mənə sataşan kimi bütün gücüylə konyak şüşəsini üstümə atdı:
 
--Sabaki Kafkasskiye...!
+-Sabaki Kafkasskiye...!¹¹
 
 Yaşıl gözlü qız məni tələsik aralayıb adam boyu olmuş gicitikanlığa tərəf apardı. Aleksandr
 
 Sergeyeviçin səsi küçəni başına götürmüşdü:
 
--Padonki Kafkasskiye, ubyu vas...!
+-Padonki Kafkasskiye, ubyu vas...!¹²
 
 Gicitikanların arasında bürüşüb oturmuşdum, qız qoruxduğumu hiss eləyib gülümsəyirdi. Elə bil
 
@@ -721,7 +721,7 @@ gicitikanlıq qapıydı, qapını açıb Aleksandr Sergeyevıçı çağıracaqd�
 
 çoxbilmişlik dolaşırdı. Adamboyu olmuş gicitikanın birini kökündən əyib əllərimin üstə qoydu, tikan əllərimi dalasa da hiss elətdirmədim. Qız tikanı canımın açıq yerlərinə sürtə-sürtə:
 
--Seryozna, sto vı xatite?! Zaçem priyexali?
+-Seryozna, sto vı xatite?! Zaçem priyexali?¹³
 
 Xəyaldan ayrıldım, Aleksandr Sergeyeviçin
 
@@ -1322,3 +1322,31 @@ cod saqqalım səs eləyirdi. Bilmirdim bu səsi
 başqaları da eşidirmi.
 
 Sürücü artıq özündə deyildi, yuxu görürdü elə bil, fikirləşirdi ki, görəsən dəllək hansıdı, saqqalı kim qırxacaq... Sonra da yəqin elədi ki, sarışın-şumal adam olar, dəllək... Çünki şumal adam əlindəki ülgücü çox ustalıqla oynadırdı...
+
+## Qeydlər
+
+¹ Yox, o, dovşana oxşamır (rusca).
+
+² Gözləyəcəqik (rusca).
+
+³ ...kimin yanına gedirsiz (rusca).
+
+⁴ Evlənməq gəliblər.
+
+⁵ Məncə Qafqazdandılar.
+
+⁶ Kimin sağlığına içirik?!
+
+⁷ Bir o qalmışdı.
+
+⁸ Bəs kişilərimiz hardadı?
+
+⁹ Siz doğurdan da evlənməyə gəlmisiz?
+
+¹⁰ Ah, Qafqaz qartalalrı.
+
+¹¹ Qafqaz kökəkləri!
+
+¹² Alçaq Qafqazlılar, öldürəcəm sizi.
+
+¹³ Doğrudan, nə istəyirsiniz, nəyə gəlmisiniz?

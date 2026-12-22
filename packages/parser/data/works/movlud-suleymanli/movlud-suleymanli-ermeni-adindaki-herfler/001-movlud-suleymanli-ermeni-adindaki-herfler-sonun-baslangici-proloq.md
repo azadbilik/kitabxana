@@ -85,7 +85,7 @@ Anası da, yıxıla-qalxa, qapı-qapı düşüb oğlunun məktubunu axtarırdı,
 
 -Bu məktub döyül, məni allatmayın, belə məktub olmaz, bu, əsgərlik kağızıdı...Booy, Allah mənə ölüm ver, uşağı davaya aparıblar, ay Partkom, ay camaat, ay el, sizə qurban olum, dava harda gedir? Haradı ora? Başınıza dönüm, görün neynirsiz!
 
-Xeyli vaxtdı beləcə, kəndin diliylə desək, sayıqlaya- sayıqlaya yaşayırdı. Sonra yatağa düşdü, “... oğlunun kürlüyünü eləyir ”, dedilər, yığışıb oğluna teleqram vurdular: “...sroçno priyezjay, mat tyajelo bolna... ”
+Xeyli vaxtdı beləcə, kəndin diliylə desək, sayıqlaya- sayıqlaya yaşayırdı. Sonra yatağa düşdü, “... oğlunun kürlüyünü eləyir ”, dedilər, yığışıb oğluna teleqram vurdular: “...sroçno priyezjay, mat tyajelo bolna...¹ ”
 
 Gürcüstandan yola saldılar ki, ermənilərin əlinə keçməsin... Belə də oldu, unutmayaq, İmirxanlı teleqramı alan kimi, yəni min doqquz yüz yetmişinci illərin axırında Yerevana, ordan da Gürcüstan yoluyla kəndə gedəcək... o maraqlı səfərin şahidi olacağıq, yadımızda saxlayaq...
 
@@ -112,3 +112,7 @@ Uğurlu ikinci mərtəbədəydi; arvadının əlləri o qədər iri göründü k
 -Hara? - Gəlinin qorxusu bir andaca su kimi başından aşağı axdı. -Qoymaram rayona gedəsən.
 
 -Heç nə olmaz...bazar bağlanmayıb ki, o qədər gedən-gələn var...Bu boyda ev tikmişəm, əkib səpməyim?!
+
+## Qeydlər
+
+¹ Tez gəl, anan ağır xəstədir... (rusca).

@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Ağ, uzun gərdənli, qaragözlü, qumral qoyundu, mələyə-mələyə bazarı dolaşır, buynuzuna əl boyda ağ yaylıq bağlanıb.
 
--Es inça, ay mart, es um oçxarne ?
+-Es inça, ay mart, es um oçxarne¹ ?
 
 Ermənilər ondan-bundan soruşa-soruşa birbirilərinə qarışmışdılar. Azərbaycanlılar dinməzsöyləməz öz işlərindəydi, dinib danışan yoxdu. Yaşlı qadınlardan biri başını qaldırıb:
 
@@ -78,9 +78,9 @@ Bayaqdan təmkinini pozmayan varjaped şlyapasını çıxardıb elə tutmuşdu k
 
 Bazarkom Civan onlara tərəf qaçdı:
 
--İnçek anum, şan dğerk, hima jamanaqiçe ...
+-İnçek anum, şan dğerk, hima jamanaqiçe² ...
 
--Es inçe, keri Civan, inçe badahel? - Gənc ermənilər bir şey anlamadıqlarından özlərinə yer tapa bilmirdilər. Bazarda malağan, erməni, türk, kürd qarışıq, hamı ayaq üstəydi, çoxu daxıla dırmaşıb. Qartofsatan kartofundan, almasatan almasından atır qoyuna... Qarakəlləoğlu hələ də yoxdu, bazarın görünməyən tinindən göz qoyur. Qoyun son səsini mələyir, Qarakəlləğluna da elə bu an lazımdı, qoyuna doğru yüyürdü:
+-Es inçe, keri Civan, inçe badahel?³ - Gənc ermənilər bir şey anlamadıqlarından özlərinə yer tapa bilmirdilər. Bazarda malağan, erməni, türk, kürd qarışıq, hamı ayaq üstəydi, çoxu daxıla dırmaşıb. Qartofsatan kartofundan, almasatan almasından atır qoyuna... Qarakəlləoğlu hələ də yoxdu, bazarın görünməyən tinindən göz qoyur. Qoyun son səsini mələyir, Qarakəlləğluna da elə bu an lazımdı, qoyuna doğru yüyürdü:
 
 -İ rreeeh...!-Saçaqlı papaq əlində diz çöküb gözləyir, bazarın arxa qapısıdı, bütün səslərdən
 seçilən bu doğma səsi qoyun özü tapacaq.
@@ -89,7 +89,7 @@ Qarakəlləoğlunun heyvanlarla danışdığı dil qələmə gəlmir, bu dilin �
 
 -İ rreeeh...!
 
--Haskacak, asuma mod ari, - Varjaped həyəcan içində erməniləri başa salırdı.
+-Haskacak, asuma mod ari,⁴ - Varjaped həyəcan içində erməniləri başa salırdı.
 
 Qoyun Qarakəlləoğlunu bazar əhlinin ayaqları arasından gördü, bir anlığa duruxdu, bu bir an, onun südünün kəsildiyi an idi, səsinin batmağı yla başlamışdı, damcı-damcı qurumaqdaydı...
 
@@ -124,7 +124,7 @@ Ermənilər hələ özlərinə gəlməmişdilər...Adicə oyun hesab etdiklərin
 
 Gülümsəyib yuxarıdan aşağı əlini Qarakəlləoğluna uzatdı:
 
--Şad şnoraqaltyun, şaman, - ermənicə dedi, tez də türkcəyə keçdi, Osmanlı türkcəsinə. - Lütfən teşekkürümü kabul ediniz, pək məmnunum!
+-Şad şnoraqaltyun, şaman,⁵ - ermənicə dedi, tez də türkcəyə keçdi, Osmanlı türkcəsinə. - Lütfən teşekkürümü kabul ediniz, pək məmnunum!
 
 Qarakəlləoğlu qalxıb varjapedın əlini sıxdı, amma bir şey anlaya bilmədiyindən dönüb Apedə baxdı. Aped:
 
@@ -140,13 +140,13 @@ Acaryan buna bənzər çox şeylər deyirdi... bunların haqqında.”
 
 Aped onun sözünü kəsdi:
 
--Hinger varjaped, es mardi anunı şaman çe,...35 -Yes gidem, es mardu anunıinça ...Şaman bunların islam dininə qədərki peyğəmbərləridi. Belə şeyləri ancaq şamanlar yapa bilirdi.
+-Hinger varjaped, es mardi anunı şaman çe,...⁶ -Yes gidem, es mardu anunıinça⁷ ...Şaman bunların islam dininə qədərki peyğəmbərləridi. Belə şeyləri ancaq şamanlar yapa bilirdi.
 
 Yenə heç kəs heç nə başa düşə bilmədi. Aped varjapedə sarı əyilib:
 
 -Qarakəlləoğlu qonaqlıq vermək istəyir,-dedi.
 
--Aped, amod çi, kez hamar, vor poğ - sonra türkcə əlavə elədi.-Pulun yoxdu sənin?- Dönüb yan- yörəsindəkilərə baxdı.- Bu boyda erməninin birinin pulu yoxdu ki, bu şaman türkə biz qonaqlıq verək?!
+-Aped, amod çi, kez hamar, vor poğ çunes?⁸ - sonra türkcə əlavə elədi.-Pulun yoxdu sənin?- Dönüb yan- yörəsindəkilərə baxdı.- Bu boyda erməninin birinin pulu yoxdu ki, bu şaman türkə biz qonaqlıq verək?!
 
 -Var,- dedi Aped,- niyə yoxdu?
 
@@ -168,3 +168,21 @@ Dağların başı görünmürdü, çən-çiskin içindəydi. Sağın vaxtıydı,
 Varjaped düz düşünürdü; ermənilər elə bil dağlara yox, çoxmərtəbəli binaya baxırdılar, elə bil biri daşını daşımışdı, biri tikmişdi, Aped də torpaq töküb otunu, çiçəyini əkib səpmişdi. İndi burda, bu ucqar dağ rayonunun bazarı ağzında belə bir mənzərə vardı.
 
 Qarakəlləoğlu əyilib “papaq quzunu” götürdü, sağollaşıb arxasına baxmadan bazarın qapısından çıxdı. Gənc ermənilər qoyunu tutub saxlamaq istədilər, amma daha qumral qoyunu saxlamaq olmazdı, saçaqlı papaqdan qoyunun içinin ətri gəlir... Qumral qoyun da içinin ardı ncadı.
+
+## Qeydlər
+
+¹ Bu nədi, a kişi? Kimin qoynudu bu? (ermənicə)
+
+² Neynirsiz, it uşağı, yeri deyil, Bura o yer deyil. (ermənicə)
+
+³ Bəs nədi bu, Civan dayı, nolyb burda? (ermənicə)
+
+⁴ Anladınız? Deyir, gəl, yaxın gəl! (ermənicə)
+
+⁵ Bu nədi, a kişi? Kimin qoynudu bu? (ermənicə)
+
+⁶ Yoldaş, müəllim, (usdad) bu adamın adı şaman deyil. (ermənicə)
+
+⁷ Mən bilirəm, bu adamın adı nədi. (ermənicə)
+
+⁸ Aped, sənin üçün ayıb deyil, pulun yoxdu? (ermənicə)

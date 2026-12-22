@@ -168,7 +168,7 @@ Ona görə də bir-birini görmürlər, bazardan qaytardıqları mal-qoyunlarıd
 
 Avtobus vağzalına bir neçə adam gəldi, Ulubabyan kimi şlyapalı bir kişidi, erməni dilində bərkdən söylənə-söylənə malları yla, qoyun-quzusuyla, göy-göyərtisiylə bölünüb-ayrılıb, hərəsi bir səmtə baxan azərbaycanlılara yaxınlaşdı:
 
--Niyə bazarı atıb çıxmısız? - gülümsəmək istədi alınmadı. - Mənə göyərti lazımdı, yerli toyuq lazımdı, pendir lazımdı... - dedi, dönüb vağzala göz gəzdirdi. Elə bil şlyapalı ermənini görən yox idi, heç kəs dinmədi. - Ay camaat, ay musurmanlar, ay türklər, eşitmirsiz?! Çek lısum?
+-Niyə bazarı atıb çıxmısız? - gülümsəmək istədi alınmadı. - Mənə göyərti lazımdı, yerli toyuq lazımdı, pendir lazımdı... - dedi, dönüb vağzala göz gəzdirdi. Elə bil şlyapalı ermənini görən yox idi, heç kəs dinmədi. - Ay camaat, ay musurmanlar, ay türklər, eşitmirsiz?! Çek lısum?¹
 
 Yenə heç kəs başını qaldırmadı. Şlyapalı
 erməninin yanıyla gələn gənc ermənilər hərəsi bir bağlamanın yanını kəsdirmişdi, əvvəlcə ayaqlarıyla qurdalamağa başladılar.
@@ -199,7 +199,7 @@ dinib-danışmayan, orta yaşlarında bir adamdı, bayaqdan başını qaldırmay
 
 Bizimki də malın-pulun üstündən aşanacandı, kimin əlinə nə keçirdisə, başlarına yağdırırdı, biri bağlamasını, biri göyərti qarışıq kisəni, biri pendir çanağını:
 
--Al, ye, ac, qaxdağan erməni, ye qarnın doysun!
+-Al, ye, ac, qaxdağan² erməni, ye qarnın doysun!
 
 Aşıq Ayvaz üzü-gözü qanlı-qanlı ermənilərə tərəf gedirdi:
 
@@ -236,3 +236,9 @@ Başlarını bir-birinin çiyninə qoyub zümzümə eləyən ermənilər də aya
 Varjaped bu çağırışı yarıyuxulu, yarıoyaq eşitdi, əvvəl bilmədi hardadı, harda olmağının nə fərqi var ki, əlini badə qarışıq, bayraq kimi hiss etdi, başının üstə qaldırıb onu gözləyən tələbələrinə baxdı, pıçıldadı:
 
 -Hayastan...! - Varjaped elə bil çiçək qoxylayırdı, doğrudan da, hardansa burnuna çiçək qoxusu gəldi... Varjaped məmnundu, hələ də yarıyumulu gözlərindən üzüaşağı sevinmək duyğusu axırdı...Tələbələrin bayrağa oxşatdıqları əlləri badə qarışıq, lap ucalarda başlarının üstündəydi, orda badələrini bir də vurdular...
+
+## Qeydlər
+
+¹ Eşitmirsiz? (ermənicə)
+
+² Yersiz, yurdsuz (sözün mənşəyi araşdırılmalıdı)

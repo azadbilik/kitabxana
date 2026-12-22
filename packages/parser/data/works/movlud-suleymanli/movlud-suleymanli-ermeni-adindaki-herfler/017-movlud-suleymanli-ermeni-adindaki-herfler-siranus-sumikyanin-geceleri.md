@@ -173,9 +173,9 @@ oturub...” Özünü güclə saxlayır, az qalır uşağın
 
 qulağından yapışıb dik qaldırsın. Bu nifrət hardandı canında:
 
--Es inç anuna? İnç azqes du?
+-Es inç anuna? İnç azqes du?¹
 
--Yes turkem.
+-Yes turkem.²
 
 Üzünü uşaqlara tutdu:
 
@@ -234,7 +234,7 @@ balalayan, amma ev-yurd sevən xalqdı... Bu haqda “Qrunk” təşkilatının 
 
 qıracağıq hamısını.
 
-“...Qıracağıq hamısını...” elə bil mübarəkdi, dedilər, Siran sığallanıb arxaya söykəndi...Qarıyıb, qarsıyıb bürüşüb bir qırıq olmuş nənəsi takun Asmik gözlərinin qabağına gəldi: “ah, bu türklər, türklər... deyə-deyə qapı-bacada dolaşırdı. Niyə belə deyirdi, axıracan biləmmədi. “Ah, türklər, türklər...”
+“...Qıracağıq hamısını...” elə bil mübarəkdi, dedilər, Siran sığallanıb arxaya söykəndi...Qarıyıb, qarsıyıb bürüşüb bir qırıq olmuş nənəsi takun³ Asmik gözlərinin qabağına gəldi: “ah, bu türklər, türklər... deyə-deyə qapı-bacada dolaşırdı. Niyə belə deyirdi, axıracan biləmmədi. “Ah, türklər, türklər...”
 
 Uzaqda dağlar vardı, yam-yaşıl, gen sinəli
 
@@ -299,7 +299,7 @@ Mən onların ikisinə də qulluq eləyirdim.
 
 -Süz! - Şaliko əlini başının üstündə yelləyib
 
-qardaşıma baxdı. - Sayad Novadı... İmarev isqaqan Sayad Novae, - boynunu uzadıb qardaşımı öpdü, - yes kez madağ, cavıt danem...
+qardaşıma baxdı. - Sayad Novadı... İmarev isqaqan Sayad Novae,⁴ - boynunu uzadıb qardaşımı öpdü, - yes kez madağ, cavıt danem...⁵
 
 O vaxtdan on il keçib, bizim dəyişdiyimiz kimi çox yəqin ki, bu on il də Şaliko da dəyişib, çəkməçi
 
@@ -706,3 +706,15 @@ Bu vaxt Siranuş Sumikyan döşünü çıxardıb türk qadınına göstərirdi:
 sağalmışam, Ayişə sağaltı məni.
 
 Şaliko onu səsləyirdi deyəsən... İki dənə onluğu yastığın üstünə qoyub çıxdı.
+
+## Qeydlər
+
+¹ Bu nə addı? Nə millətsən sən? (ermənicə)
+
+² Mən türkəm. (ermənicə)
+
+³ Kaqanlara layiq, gözəllər gözəli (əsgi türkcədən götürülüb)
+
+⁴ And olsun, lap Sayad Novanın özüdü ki, var. (ermənicə)
+
+⁵ Canım sənə qurban, dərdin alım. (ermənicə)

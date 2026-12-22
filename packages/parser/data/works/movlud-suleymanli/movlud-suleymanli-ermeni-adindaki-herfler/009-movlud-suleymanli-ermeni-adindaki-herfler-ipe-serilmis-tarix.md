@@ -220,7 +220,7 @@ Mən Apedin tarix vərəqlərini asdığı ağaca
 söykənmişəm, bu on beş- iyirmi ildə mən də
 böyümüşəm, ağaclar da böyüyüb, dediyim kimi, örkənə gəlməz olub, daha vərəq yoxdu amma, yüyət məftili boyu dərilər asılıb. Heyif! Vərəqələr olanda yaxşıydı, ayağımızın ucuna qalxıb ermənicəni höccələyə-höccələyə oxuyardıq...
 
--Dğerk, vordeğeceq ?- Papaqçı Apeddi, işini-gücünü atıb üstümüzə qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı.- Turki dğerk, o dəfə də gəlmişdiniz, erməni dilini niyə öyrənmirsiz?
+-Dğerk, vordeğeceq¹ ?- Papaqçı Apeddi, işini-gücünü atıb üstümüzə qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı.- Turki dğerk², o dəfə də gəlmişdiniz, erməni dilini niyə öyrənmirsiz?
 
 Mən uşaqların arasından çəkinə-çəkinə əlimi qaldırdım:
 
@@ -252,3 +252,9 @@ Avtobusun vaxtına hələ çox vardı, amma tez gəldi. Sürücü azərbaycanlı
 -Qulağınızı kəsərəm, tayqulağ eliyərəm sizi, dağılışın, burdan!
 
 Gənc ermənilər onun üstünə yeridilər, sürücü əlini cibinə atıb durdu. Onlar da dayandılar... Camaat tələsə-tələsə avtobusa doluşurdu... Bütün evlər boyu malagan, kürd, erməni pəncərələri göz gətirmişdi, Azərbaycan türklərini xata gözləyirdi.
+
+## Qeydlər
+
+¹ Uşaqlar (oğlanlar), haralısınız?
+
+² Türk uşaqları (oğlanları) (ermənicə)

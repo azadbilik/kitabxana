@@ -29,17 +29,17 @@ düzəldəmmir, deyəsən, belinnən vurublar, lap yaxşı. Ağbilən İsmayıl 
 
 Yanındakı qırma saqqallı adamdı, başını
 
-qaldırmadan rus dilində soruşdu: -Na kakom yazıke qovorit on?
+qaldırmadan rus dilində soruşdu: -Na kakom yazıke qovorit on?¹
 
 Mkrtç Ulubabyan:
 
--Bütün dilləri,- dedi.- Na vsex yazıkax.
+-Bütün dilləri,- dedi.- Na vsex yazıkax.²
 
 Qırma saqqallı adamı elə bil səksəndirdilər:
 
--Na armyanskom toje?
+-Na armyanskom toje?³
 
--Daje luçşe nas...
+-Daje luçşe nas...⁴
 
 Ağbilən İsmayıl ətrafını o qədər də yaxşı anlamır, olanlardan daha çox olacaqları hiss eləyir. Yuxusu bayaqdan gözlərinin önündən çəkilmir... əlində yarısı sındırılmış araq şüşəsi tutub. Üstündə süfrə açılmış masa da yuxuda gördüyüdü, yuxusunda gördüyü masanın üstü qanla örtülüdü, bir küncündən qan damcılayır...
 
@@ -256,3 +256,13 @@ hamının üzü-gözü, üstü-başı qan içində...
 Qaraginin qışqırdığını da indi eşidirlər.
 
 -Susss...! -deyir, Ulubabyan əlini dodaqlarının üstə qoyur. -Suss, səs eləmə!
+
+## Qeydlər
+
+¹ Hansı dildə danışa bilir, bu? (rus)
+
+² Bütün dillərdə...(rus)
+
+³ Erməni dilini də? (rus)
+
+⁴ Bizdən də yaxşı...(rus)

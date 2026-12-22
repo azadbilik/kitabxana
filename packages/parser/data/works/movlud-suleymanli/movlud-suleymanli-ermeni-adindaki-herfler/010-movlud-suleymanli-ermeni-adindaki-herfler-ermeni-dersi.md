@@ -82,7 +82,7 @@ ardımızca gəlirlər. Bir-ikisinin əlində daş var...
 
 Müəllim bizi irəli buraxıb erməni uşaqlarıyla aramzda qaldı :
 
-– İnçek uzum, dğerk ?
+– İnçek uzum, dğerk¹ ?
 
 Elə bu vaxt Apedin yadına düşdük, deyəsən, bizi uzaqdan-uzağa dükanın qabağına yığılmış
 
@@ -205,3 +205,7 @@ rır.
 
 Hamısı qalxıb dəstəylə “telək oyunu” na
 baxmağa getdilər...
+
+## Qeydlər
+
+¹ Nə istəyirsiz, uşaqlar? (oğlanlar) (ermənicə).

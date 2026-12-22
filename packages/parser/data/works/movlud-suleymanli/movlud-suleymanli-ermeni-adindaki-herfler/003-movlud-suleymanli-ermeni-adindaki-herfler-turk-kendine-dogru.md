@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=34
 status: DRAFT
 ---
-İki ay bundan qabaq, 1988-ci ilin yanvar ayının əvvəlləriydi, dizəcən qar yağmışdı, onda da elə beləcə, Siranuşun evinə yığışmışdılar, türk kəndinə getmək istəyirdilər, amma bilmirdilər necə getsinlər...Rayon xəstəxanasının baş həkimi, hamının “varjaped” dediyi akademik Ulubabyandı, dəriyığan Apeddi, Siranuşun şagirdləri, Şaliko Sumikyan, bir də bazarkom Civandı, it saxlayan Civan da deyirlər, o da indi girdi içəri. Bayaqdan fikirləşirlər ki, türk kəndinə nə adla getsinlər, birdən atallar, atışma olar. Neçə gündü, türk kəndlərindən ağlasığmaz xəbərlər gəlir; “...azərbaycanlılar silahlanıb...”
+İki ay bundan qabaq, 1988-ci ilin yanvar ayının əvvəlləriydi, dizəcən qar yağmışdı, onda da elə beləcə, Siranuşun evinə yığışmışdılar, türk kəndinə getmək istəyirdilər, amma bilmirdilər necə getsinlər...Rayon xəstəxanasının baş həkimi, hamının “varjaped”¹ dediyi akademik Ulubabyandı, dəriyığan Apeddi, Siranuşun şagirdləri, Şaliko Sumikyan, bir də bazarkom Civandı, it saxlayan Civan da deyirlər, o da indi girdi içəri. Bayaqdan fikirləşirlər ki, türk kəndinə nə adla getsinlər, birdən atallar, atışma olar. Neçə gündü, türk kəndlərindən ağlasığmaz xəbərlər gəlir; “...azərbaycanlılar silahlanıb...”
 
 Siranuşun üzü pəncərəyədi, özü də bilmir yatıbmı, oyaqdımı...xəyalında Xan dəyirmanının novundan ayrılıb gələn arxın töküldüyü yerə tor bağlanıb, içində balıqlar çırpınır, Uğurluyla bir yerdə balıqları tordan çıxardırlar...on iki on üç yaşlarındadırlar...əllərində küyül-küyül balıqlar, gicitkanların arasında Uğurlunu öpür...beləcə, xeyli vaxtdı gözünün qabağından çəkilmir.
 
@@ -29,9 +29,9 @@ Qalxdılar. Siranuş nəsə demək istəyirdi, artıq onlar yola çıxmışdıla
 
 Neçə gündü gediş-gəliş yoxdu, bir neçə yerdə rus- sovet əsgərlərinin düşərgəsi salınıb, amma əsgərlər səbəbini bilmədən, düşünmədən daha çox erməniləri qoruyurlar. Bunu türklər tək-tək adamlar halında bilsələr də, elliklə anlamırlar, tək adam halında istəməsələr də elliklə əsgərlərə qulluq eləyirlər, hər axşam pay aparırlar, yediribiçirirlər, “...əsgərdilər, anaları yoxdu...” amma tüfəngləri yığanda türklərin tək-tək adamlarının, daha doğrusu, İmirxanlının dedikləri düz çıxdı, silahları elliklə yığdılar, elə bil heç kəsi tanımırdılar, üzləri dönmüşdü... Kəndin Arıq dediyi kişi camaatın içində qışqıra-qışqıra qalmışdı: “...mən necə deyim ki, bir aydı yemək verirəm sənə, sən mənim tüfəngimi mənnən alıb niyə erməniyə verirsən?” Ona görə də elliklə, “...bizə dərs olmur daa...” deyib özlərinə çəkilmişdilər, kənddən çıxmırdılar. Ordan-burdan qanlı xəbərlər gəlirdi amma...Hər şey - bütün hərəkətlər - yerindən qopmuş kimiydi, yerindən oynadığına görə heç nəyə inanılası deyildi...
 
--Turki cınund...! - akademik Ulubabyan sonrasını türkcə söydü. - Türkdən dönmə köpəyoğlu! - Başını maşının pəncərəsindən çıxardıb tez də içəri saldı. Rayonun 1-ci katibi İsrailyanı söyürdü, dünən yanında olmuşdular, yanından çıxandan söyür elə. İsrailyan Yerevanda keçirilən qapalı müşavirədən yenicə qayıtmışdı, amma ordakı çıxışı bütün Ermənistana bir deyəndə yayılmışdı, bu ucqar dağ rayonuna da özündən qabaq gəlib çıxdı. “- Bəlkə tələsməyək, yoldaş Arutunyan, azərbaycanlıları Ermənistannan çıxartmaqla təsərrüfatımızı, əkin-biçinimizi, bağlarımızı, ən əsası, bazarlarımızı məhv etmiş oluruq, bəlkə bunların qovulmasının başqa variantı...
+-Turki cınund...!² - akademik Ulubabyan sonrasını türkcə söydü. - Türkdən dönmə köpəyoğlu! - Başını maşının pəncərəsindən çıxardıb tez də içəri saldı. Rayonun 1-ci katibi İsrailyanı söyürdü, dünən yanında olmuşdular, yanından çıxandan söyür elə. İsrailyan Yerevanda keçirilən qapalı müşavirədən yenicə qayıtmışdı, amma ordakı çıxışı bütün Ermənistana bir deyəndə yayılmışdı, bu ucqar dağ rayonuna da özündən qabaq gəlib çıxdı. “- Bəlkə tələsməyək, yoldaş Arutunyan, azərbaycanlıları Ermənistannan çıxartmaqla təsərrüfatımızı, əkin-biçinimizi, bağlarımızı, ən əsası, bazarlarımızı məhv etmiş oluruq, bəlkə bunların qovulmasının başqa variantı...
 
--Kezi cınoğin.... -SSRİ xalq artisti Sos Sarkisyan o boyda boyuyla qalxıb İsrayilyanı sürüyüb tribunadan yerə salıb... bu söz-söhbət Ermənistanı kənd-kənd, oymaq-oymaq dolaşmaqdaydı...
+-Kezi cınoğin....³ -SSRİ xalq artisti Sos Sarkisyan o boyda boyuyla qalxıb İsrayilyanı sürüyüb tribunadan yerə salıb... bu söz-söhbət Ermənistanı kənd-kənd, oymaq-oymaq dolaşmaqdaydı...
 
 -Türkdən dönmə, çatlaq...!
 
@@ -111,7 +111,7 @@ Aşıq Ayvazın sazı əlindəydi, astaca-astaca dınqıldadırdı.
 
 Kəndin görünən tərəfini gülüşmə bürümüşdü..
 
--Şanvordi... , nə dedin, niyə gülür bu camaat?! Mənim nəyimə gülür?-
+-Şanvordi...⁴ , nə dedin, niyə gülür bu camaat?! Mənim nəyimə gülür?-
 
 Aped özünə yer tapa bilmirdi.
 
@@ -123,7 +123,7 @@ Arıq onun qolundan tutub evə tərəf çəkdi:
 
 -Aped, bayaq qulağımı kəsmək istəyirdin, hə ?!
 
--Lazım gələr, kəsərəm, turki dığa, Andronikdən artıq deyilsən ki!
+-Lazım gələr, kəsərəm, turki dığa⁵, Andronikdən artıq deyilsən ki!
 
 ***
 
@@ -151,7 +151,7 @@ Badələri buz bağladığından səslənmədi, amma araq içlərinə bıçaq ti
 
 Kəndin görünən üzündəki evlərin bacası tüstülüdü, tüstülər o qədər qatıdı ki, elə bilirsən kəndi göydən asıblar.
 
--Görürsüz, ocaqları necə yanır? - Əlini döndərib türk kəndini göstərdi. -Bizimki yandırmağa bir şey tapmır, əlini açıb hökümətə, hökümətə də yox, dünyaya, kilsəyə, elə ver, deyir. Terder də bar-bar bağırır ki, qırıldı millət...
+-Görürsüz, ocaqları necə yanır? - Əlini döndərib türk kəndini göstərdi. -Bizimki yandırmağa bir şey tapmır, əlini açıb hökümətə, hökümətə də yox, dünyaya, kilsəyə, elə ver, deyir. Terder⁶ də bar-bar bağırır ki, qırıldı millət...
 
 Bilirsiz, nədi yandırdıqları? - Dönüb yanındakılara baxdı.- Kərmədi yandırdıqları, ona görə də gurdu tüstüsü. Akademik Acaryan, allah ona rəhmət eləsin, türkləri sevirdi, sevirdi yox, qiymətini bilirdi, amma bunu heç vaxt yazmazdı, böyük erməniydi: “bizi diri saxlayan türklər oldu, deyərdi, əlimiz rusun əlinə çatanacan türklər qorudu bizi”, bunu ancaq bizə deyərdi... Bütün bu kəndləri qarış-qarış gəzdi, həmişə də “bizim burda izimiz yoxdu, biz burda yoxuq”, dedi.
 
@@ -201,7 +201,7 @@ Dikəlib bir-birlərinə qarışa-qarışa güldülər.
 
 -Yaxşı fikirdi, - Aped belə deyib varjapedi qucaqladı, o birilər də bir-bir gəlib varjapedi qucaqladılar...
 
--Bəs, hinger İsrayilyana nə deyəcəyik, raykom katibinə?! Deyəcək, niyə getmədiz?
+-Bəs, hinger⁷ İsrayilyana nə deyəcəyik, raykom katibinə?! Deyəcək, niyə getmədiz?
 
 -Heç nə, deyərik, sabah gedəcəyik, bu gün hava pisdi.
 
@@ -256,3 +256,19 @@ Qaraca müəllimin canı təzədən buza döndü... İmirxanlı ağbilən İsmay
 Partkom ocağın yanından elə qalxdı ki, elə bildilər ermənilər gəlir, hərə bir yana səpələndi.
 
 -Mənə niyə deyirsən, əə, bu sözü? Mən qurmuşam, erməniyə dövləti?! İndi ermənini kəndin üstünə mən gətirirəm?...
+
+## Qeydlər
+
+¹ Ustad, müəllim. (ermənicə).
+
+² Türkdən dönmə...(ermənicə)
+
+³ Səni doğanın...! (ermənicə)
+
+⁴ Köpəyoğlu (ermənicə)
+
+⁵ Türk oğlu (erməni)
+
+⁶ Keşiş (ermənicə)
+
+⁷ Yoldaş. (ermənicə)

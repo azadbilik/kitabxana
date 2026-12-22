@@ -21,25 +21,25 @@ Rayon mərkəzində sıxlıq deyil, gediş-gəliş azdı, adamlar orda-burda be�
 
 Sürücü bayaqdan əl qolunu ölçə-ölçə danışdığı adamlardan aralanıb yaxınlaşdı, məni unutmuşdu deyəsən, bir də soruşdu:
 
--Du ures qınum?
+-Du ures qınum¹?
 
 Bayaq başqa cür soruşmuşdu, “ures qınım?” Bu cür Yerevanda soruşurlar, “hara gedirsən?” Bayaq məni şəhər adamına oxşatmışdı, yəqin ona görə Yerevan ləhcəsində soruşub.
 
-– Hayeren çi gides? - Əyilib düz üzümə baxdı. Üzü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarışa-qarışa çığırışırdı.Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qınumem... - dedim.
+– Hayeren çi gides?² - Əyilib düz üzümə baxdı. Üzü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarışa-qarışa çığırışırdı.Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qınumem...³ - dedim.
 
 Maşının yerindən tərpənməyiylə sürücünün söyməyi bir oldu:
 
--Mera...
+-Mera...⁴
 
 “Kimi söyür görəsən ”, ağlıma özümnən başqa heç kəs gəlmədi, “ bu alçaq deyəsən məni söyür...” Dönüb baxdım. Uca, işləyib bərkiyib, daşlaşıb durmuş bədəni var, gözünün rəngini tapmaq çətindi, yanakı bir də baxdım, elə bil göyü daha çoxdu, daraq görməmiş sıx saçları məftil kimidi, pəncərədən vuran güclü külək də tərpədə bilmir...çənəsinin üstündə çapıq var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilişib, ya da arvad davasında cı rmaqlayı blar, deyə düşünürəm.
 
 Mənim ona fikir verdiyimi görüb hirsli- hiirsli yenə nəsə dedi, uzun-uzadı olduğuna görə dediyindən bir şey başa düşə bilmədim:
 
-– Yes hayeren lav çi gidem,- dedim,- uzumes ruseren xosenk.
+– Yes hayeren lav çi gidem,- dedim,- uzumes ruseren xosenk.⁵
 
 -Du vordeğaçes?
 
--Hayestanicem...
+-Hayestanicem...⁶
 
 Az qaldı, başını əllərində oynatdığı sükana vursun, biz sürətlə rayonnan çı xmaqdayıq, yolun qırağında kim var, ardımızca baxır, biri söyüyb əlini yelləyir, biri papağını qaldırır, uşaqları yoldan aralayırlar... Elə bu halla da döngəni burulduq, maşın torpaq yola çıxıb təzədən yola düzəldi, bir dəstə qaz uçuşub göylüyə səpələndi.
 
@@ -48,7 +48,7 @@ Mənim heç nə vecimə deyil, lap hara istəyir
 
 Gözlənilmədən maşını saxladı:
 
--Mera...tı poçemu smiyoşsya?
+-Mera...tı poçemu smiyoşsya?⁷
 
 Döndüm, əyilib mənə baxır:
 
@@ -56,13 +56,13 @@ Döndüm, əyilib mənə baxır:
 
 – Tı davay, ne ruqaysya. - Üzündən-gözündən davadalaş yağır, mən aranı yumsaltmaq üçün qafqazlı olmağımızı xatırlatmaq istədim, - mıje ne russkiye, mı qafkazcı, mıne doljnı materitsa.
 
--Ara, qna korzıd, kafkazec naşelsa... - Maşını yenə yerdən güllə kimi götürdü. - A poçemu tıpo armyanski ne znayeş? Tıje iz Armenii...
+-Ara, qna korzıd,⁸ kafkazec naşelsa... - Maşını yenə yerdən güllə kimi götürdü. - A poçemu tıpo armyanski ne znayeş? Tıje iz Armenii...
 
 -Mən erməni deyiləm ki, nolsun Ermənistanlıyam. - Heç nəyin fərqinə varmadan azərbaycanca cavab verdim. Bayaqkı sözümdən qorxduğumu hiss eləmişdi, mən çəkindiyimi bildirdi-yim üçün pərt idim, ona görə də belə deməyim özümnən asılı olmadı...
 
 O maşını necə yavaşıtdı sa öz səsini də eləcə aldı, əyilib üzümə baxdı, nap-nazik səslə:
 
--İ ya, gic musurman, bə mən sənin dilini niyə bilirəm, mən türkəm?
+-İ ya,⁹ gic musurman, bə mən sənin dilini niyə bilirəm, mən türkəm?
 
 Mən onun azərbaycanca, belə təmiz danışdığına məətəl qaldım, gülümsədim.
 
@@ -103,7 +103,7 @@ Həə, mən doğrudan da gülürəm. Özümün xəbərim yoxdu amma. Çəkindiyi
 
 Pencəyi mən də çıxartdım.
 
--Danaq unes?
+-Danaq unes?¹⁰
 
 -Nə tez qorxdun, erməni! - Gülüb üst-başımı göstərdim, -yoxdu bıçağım.
 
@@ -140,13 +140,13 @@ Yox, hücum eləsəm uduzaram, bir az da gözləyim. Qol-qola tutub bir-birimizi
 
 Alqış səsi gəldi, hardansa, əl çalırdılar. Yəqin qulağım səsə düşüb. Özüm arxası üstəyəm, yarıyacan lilə girmişəm. Dikəldim, erməni üzü üstə düşüb, qolundan tutub qaldırdım, üz-gözünəcən palçıq içindədi, mənə baxan kimi güldü, əlimi üzümə çəkdim, mən də o gündəyəm, doğrudan da alqış səsi hər tərəfi bürümüşdü, əməlli-başlıəl çalırdılar. Biz suyumuz süzülə-süzülə yarğandan çıxdıq, gurultulu alqışlar bir də qopdu. Yolboyu Orta körpünün üstünəcən maşınlar dayanıb, yaylaqdan gələn, yaylağa gedən “urra” qışqırırdılar, o biri maşındasa ermənini tanıyan oldu:
 
--İnçe badahel, Ağacan?
+-İnçe badahel, Ağacan?¹¹
 
 -Qorxmayın heç nə olmayıb...- O azərbaycanca cavab verdi.
 
 Mən də ermənicə dedim:
 
--Mivaxeçek voçinç ci badahel.
+-Mivaxeçek voçinç ci badahel.¹²
 
 Camaatın arasından qoltuğunda saz aşıq Ayvaz irəli çıxdı:
 
@@ -217,3 +217,29 @@ yüngülcə baş əyib:
 Yuyulub tər-təmiz olmuş sarı rəngli taksi içi dolu yükmüş kimi ağır-ağır tərpəndi, qapıdan çıxa- çıxda dönüb baxdı, o yenə baxışlarıyla soruşurdu:
 
 “-Tıyeşo ulıbayeşsya...”
+
+## Qeydlər
+
+¹ Hara gedirsən? (ermənicə)
+
+² Ermənicə bilmirsən? (ermənicə)
+
+³ Cücəkəndə geditəm, (ermənicə)
+
+⁴ Mən ermənicə yaxşı bilmirəm. Istəyirsən rusca danışaq. (ermənicə)
+
+⁵ Sən haralısan? (ermənicə)
+
+⁶ Ermənistanlıyam... (ermənicə)
+
+⁷ Sənin ananı... (ermənicə), nəyə gülürsən? (rusca)
+
+⁸ Ərə, (türkcədə qədim müraciət forması) get işinə, Qafqazlı olub mənə. (ermənicə)
+
+⁹ Yox əşi...(ermənicədə təəccüb bildirir)
+
+¹⁰ Bıçağın var? (ermənicə)
+
+¹¹ Nolub, Ağacan? (ermənicə)
+
+¹² Qorxmayın, heç nə olmayıb...(ermənicə)

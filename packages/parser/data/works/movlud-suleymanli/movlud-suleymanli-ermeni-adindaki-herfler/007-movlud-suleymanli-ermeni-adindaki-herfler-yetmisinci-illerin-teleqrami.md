@@ -34,7 +34,7 @@ Avtobusdakıları hiss eləmirəm, heç bilmirəm yanımda oturan kimdi. Daha ç
 
 Bu fikirlər içində dönüb avtobusa göz gəzdirdim, elə bil mənim baxmağımı gözləyirdilər, hamısı rayla gülümsədi... Arxadakı qadınlar pıçıldaşdılar:
 
--Turki dığa ...
+-Turki dığa¹ ...
 
 Bu söz, yəni onların belə deməyi, məni diksindirdi, narahat oldum, yerimdən qalxıb təzədən oturdum...
 
@@ -116,7 +116,7 @@ Ermənistan sərhədinə kecməyimizi elə bil qarşısındakı dəftərçədən
 
 -Necə başlayırsa, elə də qurtarır...Gürcüstan bunnan artıq deyil, harasınnan baxırsan bax. - Papaqçı Apedin səsi dəyişməmişdi, həmin səsdi, on il, iyirmi il bunnan qabağın səsi. Dönüb saqqallının əlindəki dəftərçəni göstərdi, - Nə axtarırsınız...? Ermənistanı axtarırsınız? Sizin istədiyiniz şəkildə Ermənistan yoxdu, hə, kağız üzərində var, vəssalam, kilsə kitabları ndadı Ermənistan, Böyük Ermənistan, get, nə qədər istəyirsən, oxu, amma elə belə axtarma, tapammazsan...
 
--Du inçes asum, ay mard ?!
+-Du inçes asum, ay mard² ?!
 
 Avtobusun içində aləm qarışdı bir-birinə,
 çığırışırdılar, nə dediklı rini yaxşı
@@ -175,7 +175,7 @@ Yadında heç nə yoxmuş, bilmirəm necə deyim, nə deyim, yada salım, qucaql
 
 Saz səsi gəldi, bir anlığa harda olduğumu unutdum, pərt halda dönüb yan-yörəmə baxdım, avtobus yorub hamını. Elə bildilər yatmışam. Bəlkə də yatmışam, xəbərim yoxdu... Mənim bayaqdan eşitdiyim saz səsini avtobusdakılar da eşitdi, səs getgedə artırdı, dağlardan, dağların meşəsindən, daşından, qayasından, ağacından axırdı elə bil.
 
--Es inça ?!- Saqqallı gənc erməni qalxıb avtobusun içində özünü ora- bura vururdu.
+-Es inça³ ?!- Saqqallı gənc erməni qalxıb avtobusun içində özünü ora- bura vururdu.
 Papaqçı Aped gülüb:
 
 -Ermənistandı da, Ermənistan da Gürcüstan kimi, belə başlayır, - dedi, - indi bizi türk aşıqları qarşılayacaq. -Qalxıb gənc ermənilərə tərəf getdi. - Çıxart dəftərini yaz, əsl yazılası Gürcüstan yox, Hayastandı. Hayastan olanda yenə doğruyduq, bilirdik nəyimiz var, nəyimiz yoxdu. Yalançı Ermənistan... budu, Mığırlıdan, Səfərlidən, Abdallıdan çıxdıq, Saatlıya, Muğanlıya, İmirə, Evluya, İlməzliyə, Cücəkəndə giririk, hansı tərəfdən istiyirsiz ordan girin, Ermənistan belə başlayacaq, çünki belə də qurtarır. Hansı dağı, hansı yaylağı, hansı çayı, hansı yolu soruşursan soruş...türkcədi.
@@ -195,11 +195,11 @@ adamlarının arasından xonçanı mənə tərəf uzatdılar. Mən bayaqdan baş
 
 Avtobus tərpəndi, uzaqlaşsaq da, sazın səsi əl çəkmir, dağa-daşa dolaşa-dolaşa ardımca gəlir, onsuz da unudulan deyil, eşidilməyəndə də içimdə göynəyəcək...
 
--İnçe badahel, dı ğacan? Ay mard...?!
+-İnçe badahel, dı ğacan? Ay mard...?!⁴
 
 Apedin səsidi, lap qulağımın dibindən gəldi.
 
--Na hay çi, turki dığae ...
+-Na hay çi, turki dığae⁵ ...
 
 Sedaya oxşayan qadının səsidi. Mən başımı qaldırıb altdan yuxarı Apedə baxdım.
 
@@ -216,3 +216,15 @@ Mən artıq soyumuşdum, bütün canımla arxaya dönüb gülə-gülə:
 Avtobus artıq rayon mərkəzinə çatmışdı. Mən hələ burdan da maşın tutub kəndə getməliyəm.
 
 Tələsik maşından düşdüm...
+
+## Qeydlər
+
+¹ Türk oğlu, (ermənicə)
+
+² Sən nə danışırsan, a kişi? (ermənicə)
+
+³ Bu nədi? (ermənicə)
+
+⁴ Nolub sənə, oğlan? Ay kişi...! (ermənicə)
+
+⁵ O, erməni deyil, türkdü. (ermənicə)

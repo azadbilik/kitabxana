@@ -15,7 +15,7 @@ status: DRAFT
 ---
 İndi Kalinino adlanan rayon mərkəzində dəyişiklik yoxdu, heç yanda yenilik hiss olunmur, bir neçə bina tikilsə də yarımçıq qalıb, amma təzə yol çəkilib, bir də bu on ildə ağaclar böyüyüb nə boyda olub...Mən ayaq saxlayıb göz gəzdirirəm. Yerevan kimi, buranın da qədimliyi yoxdu, gəncdi, gənc rayon mərkəzi... səbəbi birdən ağlıma gəldi, gənc görünməyinin səbəbi, yəqin ki, daşı ndandı, təzə tapıb çıxartdıqları alabəzək tuf daşından...ya da özlərinin deyil, ona görə.
 
-Ures qınum ?
+Ures qınum¹ ?
 Səsə döndüm, hündür, dolu bədənli taksi şoferiydi, yolun o üzündən əl-qolunu ölçə-ölçə məni səsləyirdi, gördü dinmirəm:
 
 -Turki dığa, hara gedersan? -dedi, azərbaycanca. - Gəl gedax.
@@ -35,7 +35,7 @@ Dağların ətəyinəcən uzanıb gedən İlməzli düzü yüz rəngə çalır, 
 -Müəllim, o kəndin əsl adı Qalağayındı...
 
 -Nədi? - Balacahunlunun üzü balacalaşıb ağappaq ağardı.- hardan bilirsən, bala, hardan
-oxumusan, axı?! - Belə deyib başını aşağı saldı “Qalağayın hun tayfası, vpalne vozmojno ”, bu yerini rusca fikirləşdi.
+oxumusan, axı?! - Belə deyib başını aşağı saldı “Qalağayın hun tayfası, vpalne vozmojno² ”, bu yerini rusca fikirləşdi.
 
 Kimsə küçənin o başından Apedi çağırdı, mən xəyaldan ayrılıb dönüb baxdım. Papaqçı Apedin balaça dükanının qabağına xeyli dəri yığmışdılar. Bir neçə atlı, atları da yedəklərində, gözləyirdilər...
 
@@ -63,7 +63,7 @@ yesin...”
 
 Bu neçə illərdə malağanlar seyrəlmişdi, evlərini satıb getmişdilər. Yeni evlər tikilmişdi, ermənilər hiss oluna-oluna artırdı, yerli deyildilər, biri deyirdi İrandan gəlib, biri deyirdi Turandan...Heç kim heç nə bilmirdi, heç akademik Ulubabyanın, papaqçı Apedin də xəbəri yox idi. Bir də görürdün, bir gecənin içində hardansa beş-on ailə gəldi. Heç kəslə də qaynayıb-qarışmırdılar...Ona görə də, qəribə qaşqabaq hiss olunurdu hər yerdə. Artıq küçənin bu başından o başına türk sayağı bir-birini səsləyən erməni yox idi. Türkcə danışmadılar, birdən birə, hər cümlə başı türkcə məsəl çəkib atalar sözü işlətmədilər, uzaqlaşıb içlərinə çəkildilər, baxışları yığışdı, elə bil hamı bıçaq itiləyirdi. Qız Annanın üzü lap dönmüşdü, başını pəncərədən çıxardıb:
 
--Paşol von...! - deyirdi, kim gəldi... - Toje mne, narod naşelsa.
+-Paşol von...! - deyirdi, kim gəldi... - Toje mne, narod naşelsa.³
 
 Böyüklərimiz olanları yox, daha çox olacaqları hiss eləyib:
 
@@ -104,7 +104,7 @@ Tam vstretyat tebya lyudi zlıye,
 
 Nə isə, bir neçə il qabaq dedilər, Vasil də getdi... Hə, baxıram, doğrudan da, yolun qırağı boyu bir rus qalmayıb, ermənilər dolub yaşayır. Azərbaycanlı, daha doğrusu, türk ev almır, almaz da. Evi tikdirər, necə ki, tikdiriblər... Quyuya su tökməklə dolmaz. Erməni ordan-burdan axıb gəlsə də, haranınsa hesabına artıb çoxalsa da, bütün yer-yurd boşluqları heç kəsin xəbəri olmadan azərbaycanlılarla tutulurdu, çünki onlar heç yandan gəlmirdi, öz evində çox idi, öz evindən çıxırdılar... Təxminən üç yüz il qabaq malağan rusları gələndə də burdaydılar, ona görə də ruslar yerli camaatın dilini bildilər, erməni dilini yox. Ermənilər də bir gün yığışıb Ayvaz Vasili saldılar təpiyin altına ki, bizim dili niyə bilmirsən, türkcə danışırsan:
 
-Hala des, rusi merı... turkeren gide, hayeren çi gidi...
+Hala des, rusi merı... turkeren gide, hayeren çi gidi...⁴
 
 Yan- yörədə mal-qoyun otaran azərbaycanlılar gəlib onu ermənilərin əlindən aldılar, arağı sınıb elə yanındaca otluğa hopmuşdu, qurudu əlindəydi, ağzı qanlı-qanlı qurudu dişləyirdi...
 
@@ -139,7 +139,7 @@ Aramyan neynədi, bolşeviklərin arasında
 
 -Buralar bizim olub, - dedi, üzünü Sarı kilsənin daşlarına sürtə-sürtə. -Bunnar gəlib yerimizi yurdumuzu alıblar. Osmanlının casuslarıdı hamısı.
 
-Beləcə, elin-obanın adlı-sanlı kişilərəni bir-bir göstərib Sibirə sürgün elətdirdi. Bax, bu erməniyə oxşada bilmədiyiniz Ermənistanı da belə qurdunuz. Heç vaxt da özünüzünki eləyə bilməyəcəksiz. Bir adamı dəyişmək olmur, Aped, dağı necə dəyişmək olar? Dəli dağı, Ləlvəri, Babakəri necə dəyişəsən? Neçə illərdi, Ağrı dağına Ararat deyirsən. Yeri-yurdu başdan ayağa yeni adla qoltuğundakı kitablara köçürtmüsən, nolsun, min illərdi bu işlərlə məşğulsan onsuz da. Qoltuğunda kitabların elə bu cür hara xoşuna gəlsə ora mənimdi, deyə-deyə yaşayacaqsan... Sənin atalar məsəlindi: “vor değ hac, ayndeğ qac... ” yəni, harda çörək, orda vətən”.
+Beləcə, elin-obanın adlı-sanlı kişilərəni bir-bir göstərib Sibirə sürgün elətdirdi. Bax, bu erməniyə oxşada bilmədiyiniz Ermənistanı da belə qurdunuz. Heç vaxt da özünüzünki eləyə bilməyəcəksiz. Bir adamı dəyişmək olmur, Aped, dağı necə dəyişmək olar? Dəli dağı, Ləlvəri, Babakəri necə dəyişəsən? Neçə illərdi, Ağrı dağına Ararat deyirsən. Yeri-yurdu başdan ayağa yeni adla qoltuğundakı kitablara köçürtmüsən, nolsun, min illərdi bu işlərlə məşğulsan onsuz da. Qoltuğunda kitabların elə bu cür hara xoşuna gəlsə ora mənimdi, deyə-deyə yaşayacaqsan... Sənin atalar məsəlindi: “vor değ hac, ayndeğ qac...⁵ ” yəni, harda çörək, orda vətən”.
 
 Nə isə, sağol, Aped, sizin də bizim də məktəblərimiz on illik olduğuna görə başımıza gələn hadisələr də bu on illiklərə bağlıdı. İzaha ehtiyac yoxdu, məncə, yəni nəsl dəyişir...Gənc ermənilər öyrəndikləri yalançı tarixdən başqa özləriylə heç nə gətirmir. Gəlir çıxır, başını qaldıran kimi öyrəndiyi tarixi axtarır, heç yanda görmür, ağlaya-ağlaya,-
 hanı?- deyir,- bizim tarı ximiz hanı?
@@ -155,3 +155,15 @@ Gözəldi bu həyat,
 Qardaş olub hayastan, Azərbaycan...!
 
 1980-ci illər də pis gələnə oxşayır, Aped, “atlıqarışqa yenə qonmağa yer axtarır...” axırı xeyir olsun. Beləki görünür, bu on illiyin məhsulu dəyməmiş də düşə bilər, düzgün əkilməyən ağac tərs bitər...Yalançı çığır-bağırla, yerə daş yazıb basdırmaqla, kilsənin əliylə allahı belə aldatmaqla VƏTƏN tapmaq olmaz. Vətən təkcə söküb- tikməklə, təzədən qurmaqla da yaranmır, ona qalsa ildə bir vətən tikmək olar... VƏTƏN gərək doğula. Vətəni xalq doğur Aped, min illiklər boyu xalq vətənə qalır, uşağa qalan kimi, vətən xalqın boyuna düşür, öz vədəsində doğulur, ağac torpağa sancılan kimi xalq vətənə sancılır, ona görə də vətəni olan vətənsiz yaşaya bilmir, Aped, bütün bu dediklərimizə görə türk heç vaxt vətənsiz yaşaya bı lməyib...Bil, sənin axtardığın vətən deyil, çörəkdi, özün demisən: “Vordeğ hac, indeğ qac...”
+
+## Qeydlər
+
+¹ Hara gedirsən? (ermənicə)
+
+² Ola bilər. (rusca)
+
+³ İtil burdan...! Bu da mənə millət olub. (rusca)
+
+⁴ Hələ bax, rus anasını....türkcə bilir, ermənicə bilmir. (ermənicə)
+
+⁵ Harda çörək var, ora vətəndi. (ermənicə)

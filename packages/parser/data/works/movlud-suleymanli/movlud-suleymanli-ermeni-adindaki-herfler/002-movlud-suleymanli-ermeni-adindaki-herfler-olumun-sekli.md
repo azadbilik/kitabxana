@@ -21,13 +21,13 @@ Uğurlunun canından üşütmə keçdi, niyəsə düz göbəyinin üstündən sa
 
 Nə haqdasa danışırlar, hə, “Qrunk” erməni təşkilatının adını çəkirlər tez-tez, sonra bir dəstə şəkil çıxardıb öz aralarında baxmağa başladılar. Şəkildəki adamın biri Şalikodu, Şalikonu tanıyır, Sumikyan Şaliko, yanındakını tanımadı. Şəkillərin bir neçəsini yenə çevirdilər, özünü gördü, Sumikyan qolunu onun boynuna salmışdı...“...hə, it boğuşdurmağa gələndə çəkdirmişdilər...” Sevincək boynunu əlində şəkil olan saqqallıya sarı uzadıb:
 
--Kirvəmdi... -dedi, gülümsədi. - Du um dığanes?! – qolunu qaldırıb yanında çiyinçiyinə dayanmış saqqallının boynuna salmaq istədi. Saqqallı da gülümsəyirdi, hamısı gülürdü, eyni cür, eyni rəngdə. -Yes kez çem canançum, axır, axber, um dığaes? –Bu boyda sözün hamısını bir nəfəsə dedi.
+-Kirvəmdi... -dedi, gülümsədi. - Du um dığanes?!¹ – qolunu qaldırıb yanında çiyinçiyinə dayanmış saqqallının boynuna salmaq istədi. Saqqallı da gülümsəyirdi, hamısı gülürdü, eyni cür, eyni rəngdə. -Yes kez çem canançum, axır, axber, um dığaes?² –Bu boyda sözün hamısını bir nəfəsə dedi.
 
 Oğlan Uğurlunun əlini çiyninə qonmamış tutub aşağı endərdi, şəkili azacıq qaldırıb bir də göstərdi, təmiz Azərbaycan dilində soruşdu:
 
 -Sənsən?
 
--Mənəm, - dedi, yenə sevinə-sevinə. - Yanımdakı da Şalikodu, Sumikyan...Biz kirvəyik. Postalçı Şaliko...Şalikoin çes canançum? - Yenə istədi saqqallını qucaqlasın...
+-Mənəm, - dedi, yenə sevinə-sevinə. - Yanımdakı da Şalikodu, Sumikyan...Biz kirvəyik. Postalçı Şaliko...Şalikoin çes canançum?³ - Yenə istədi saqqallını qucaqlasın...
 
 Aralığı tutmuşdular, yaxınlaşdılar, sıxlaşdılar, Uğurlu arada qalıb görünməz oldu.
 
@@ -35,7 +35,7 @@ Aralığı tutmuşdular, yaxınlaşdılar, sıxlaşdılar, Uğurlu arada qalıb 
 
 Dinmədi, bir anın içində canını sızıltı bürüdü...bayaqkı sancı indi başında vururdu.
 
--Hə, - dedi, yenə ermənicəyə keçdi, bəlkə ermənicə bildiyinə görə bağışlayalar...-İnçe badahel? – səsi xırıltıyla doldu, elə bildi ağzı qandı, səsinin birdən- birə bu hala düşməyinə özü də məətəl qaldı.
+-Hə, - dedi, yenə ermənicəyə keçdi, bəlkə ermənicə bildiyinə görə bağışlayalar...-İnçe badahel?⁴ – səsi xırıltıyla doldu, elə bildi ağzı qandı, səsinin birdən- birə bu hala düşməyinə özü də məətəl qaldı.
 
 Balacaboy erməni aradan keçib üz- üzə durdu, Uğurlu onu indi görürdü, hardan çıxdığını bilmədi. Hamısı bayaqdan gülümsəyirdi, balaca boylu erməni də gülə-gülə şəkili aşağıdan yuxarı ona uzatdı:
 
@@ -122,3 +122,13 @@ Siranuşun şagirdləriylə Şaliko şəkillərə baxır, iki şəkil bu bazar g
 Siranuş unuduldu yenə, baş-başa vermişdilər, plan cızırdılar... ki, bu iki şəkli harda iki yerə böləcəklər.
 
 İki ay bundan qabaq da elə burdaca başbaşa verib fikirləşirdilər ki, türk kəndinə necə getsinlər...ölməli olanları nece öldürsünlər...
+
+## Qeydlər
+
+¹ Sən kimin oğlusan? (ermənicə)
+
+² Mən səni tanımadım, axı, qardaş kimin oğlusan? (ermənicə).
+
+³ Şalikonu tanımırsan? (ermənicə).
+
+⁴ Nolub? (ermənicə).

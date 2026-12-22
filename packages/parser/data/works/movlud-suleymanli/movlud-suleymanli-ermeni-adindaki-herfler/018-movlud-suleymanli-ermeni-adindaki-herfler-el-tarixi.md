@@ -30,7 +30,7 @@ eləyəcəyimi bilmirəm, xeyli dinməz- söyləməz baxdıq...
 
 ...Gözümün qarşısında çox işlər olub, oğurluq eləyiblər, cibə giriblər, ev yarıblar, amma indi mən erməninin elədiyinə ad tapa bilmirəm. Daşın tozu üzgözünə yapışıb, min illərin,- antiq dövrün adamına oxşayır özü, uzun əyri burnu daş tozunun altında daha da iri görünür, üzünün rəngi itdiyi üçün qorxduğu daha çox hiss edilir. Məni görüb duruxdu, amma işindən də qalmadı, toz içində olan uzun sifəti daşa sarı tuşlandı. Mən tələsik evə gəldim, çəkicimi, külüngümü götürüb qayıtdım. Erməni məni əli külünglü görüb gülümsədi, bu dəfə şox yəqin ki, erməniyə oxşatmışdı, Bakının bu məzhəbsiz məhəlləsində əli külünglü kim ola bilərdi ki, ermənidən başqa, fikirləşdi ki, köməyə gəlmişəm. Ona görə də soruşmaq istəyirdi:
 
--Ay mard, du hayes? - Amma ürək eləmirdi, soruşmaq istədiyi söz içindəydi deyən boğazı bir az da uzanmışdı. Daşların arasından sümbülqıran siçan kimi boylanırdı. Mən ona sarı endim, o gülümsəyirdi, bu iş üçün aldığı pulu yadına salıb fikrində əlini üstünə
+-Ay mard, du hayes?¹ - Amma ürək eləmirdi, soruşmaq istədiyi söz içindəydi deyən boğazı bir az da uzanmışdı. Daşların arasından sümbülqıran siçan kimi boylanırdı. Mən ona sarı endim, o gülümsəyirdi, bu iş üçün aldığı pulu yadına salıb fikrində əlini üstünə
 
 qoydu. -“ Keç, o daşlara da sən yaz...”- belə demək istəyirdi, ona görə də üzünü döndərib sıradakı qayalıqlara baxdı. Oğlum o tərəfdən qaça-qaça gəlirdi, uzunsov gözlü, qıpçaq üzlü uşaqdı, erməni onu görüb məni tanıyacaq... “qıpçaqların aslan südlü qızları,” misrasını fikirləşə-fikirləşə yazılmış daş sırasına tərəf getdim...
 
@@ -304,3 +304,7 @@ doğrusu, nə demək istəyir:
 Biləcər qayalıqlarından şəhərə tamaşa eləyirəm, fars yönlü insanların, daha doğrusu, tədqiqatçıların yüz-yüz illərdi Badü-Kübəyə döndərmək istədikləri amma bacarmadıqları doğma Bakı şəhərinə...heç kəs Badü-Kübə demir, ən sağlam olanı elə budu. Bayaq milliyə dərsi demək istədiyim gənc nəslin səs- küyü məhləni götürüb, bu da anlaşılandı, elə bil bayaqkı kimi ermənıni daşa basıblar.
 
 Heç nə, mənim sözüm akademik Balacahunluyadı, bu kiçik hekayəni də elə olduğu kimi ona göndərəcəm.
+
+## Qeydlər
+
+¹ Ay adam, sən ermənisən (haysan)? (ermənicə)

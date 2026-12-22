@@ -188,7 +188,7 @@ Barmaqlarının ucu istidi, həm də giziltisi var, bir anın içində canıma y
 
 Aram mənə tərəf döndü:
 
--Poteryal svoyu teritoriyu, tı seryozno...
+-Poteryal svoyu teritoriyu, tı seryozno...¹
 
 -Başı orda-burda kefə qarışıb, bir neçə ildən sonra gedib tanıya bilməyib, özü Noxanılı deyil axı, o qədər evlər tikilib, dəyişikliklər olub ki... çaşıb qalıb.
 
@@ -618,7 +618,7 @@ Mən dönüb təzədən həyətdəki adamlara baxdım, nə etdikləri bilinməs�
 
 Kimsə telefonla danışır, özü görünmür, səsi həyəti başına götürüb.
 
--Yes kez lısumem...ba, du çes lısum? Alo, alo...! Sevortyan... alo, Baku, yes kezi lav lısumem.
+-Yes kez lısumem...ba, du çes lısum?² Alo, alo...! Sevortyan... alo, Baku, yes kezi lav lısumem.³
 
 Düşüncəmdə öz yerişləri, görünüşləri,
 
@@ -806,3 +806,11 @@ gözləyirdilər, gedə-gedə maşının qapısını açıb yanımda oturdular, 
 Maşın karvanı izdihamın yanıyla şütüyür, amma heç kəsə çata bilmir. Bayaq düz dedilər,
 
 “...gecikmişik”. Nəbz kimi döyünən bu addımların bir ucu artıq Bakıdadı...
+
+## Qeydlər
+
+¹ Öz ərazisini itirib? Doğru sözündü? (rus)
+
+² Mən səni eşidirəm, bə sən, eşitmirsən? (ermənicə)
+
+³ Mən səni yaxşı eşidirəm. (ermənicə)
