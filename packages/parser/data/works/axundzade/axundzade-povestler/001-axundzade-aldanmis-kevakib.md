@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/Aldanm%C4%B1%C5%9F%20k%C9%99vakib'
 status: DRAFT
 ---
 POVEST
- ALDANMIŞ KƏVAKİB (H E K A Y Ə T İ - Y U S İ F Ş A H)
+ ALDANMIŞ KƏVAKİB (HEKAYƏTİ - YUSİF ŞAH)
 
 Səfəviyyənin əvaili-səltənətində Qəzvin paytəxt idi. Hadisati-mütənəvviənin vüquundan sonra Məhəmməd şah Səfəvi səltənəti öz oğlu Şah Abbasi-əvvələ təslim etdi. Şah Abbasın cülusundan altı il keçib, yeddimci il başlanmışdı ki, aşağıda zikr olunan qəziyyə vaqe oldu.
 

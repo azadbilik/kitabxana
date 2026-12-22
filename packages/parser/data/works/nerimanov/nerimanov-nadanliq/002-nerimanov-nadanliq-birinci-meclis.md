@@ -136,7 +136,7 @@ Məhəmməd  ağa. Heç. (yerə baxır)
 Məhəmməd  ağa. Bir neçə dəqiqə bundan müqəddəm atanız və qeyriləri burada idilər; oxumaqdan söz düşmüşdü və Hacının sözündən görünür ki, sizdən nəhayətdə narazıdır, amma Vəlini çox istəyir. Sözlərindən belə görünür, guya sizi oxutmaqdan çox peşimançılıq çəkir.
 Ömər (əlini əlinə vurur). Ah! Ah! Görürsən? Allahu-əkbər, avamlığa bax! Siz özünüz yaxşı bilirsiniz ki, mənim ona nə qədər xeyrim dəyir, bununla belə məndən narazıdır. (Fikrə gedir.) Nə edim, nə çarə qılım? Hərgah üzünə ağ olarsan, deyərlər ki, Ömər dəli olubdur. Olmazsan, qalarsan yana-yana. Doğrusu ki, Məhəmməd ağa, mənimki bunlar ilə düz gəlməyir, mənim nəzərim məişətə ayrı, onlarınkı ayrı.
 Məhəmməd  ağa. Atanızın deməyinə görə, görünür siz onun sözünə baxmırsınız və fikir edir ki, guya bu tövr hərəkət oxumağın əsəridir.
-Ö m ə p. Harr deyir. Bir neçə işdə onun sözünə baxmıram. Ondan ötəri ki, mənim də qanacağım var, özümü bilə-bilə oda salmaram. Məsəla, yarım ay bundan müqəddəm mənim yanıma adam göndəribdir ki, gərək mən bir dövlətli var, onun qızını alam. Əvvəla, qızı görməmişəm və ondan savayı qız on və ya on bir yaşında! Məgər bu sinnində qızı almaqmı olar? Məgər mən insan deyiləm? Xülasə, buna razı olmamışam. Bundan əlavə, mənə buyruq verir ki, hər kəs ki məni, ya bizdən birimizi incitdi, o saat onu öldürmək! Görürsüz, nə tövr təkliflər edir!
+Ömər. Harr deyir. Bir neçə işdə onun sözünə baxmıram. Ondan ötəri ki, mənim də qanacağım var, özümü bilə-bilə oda salmaram. Məsəla, yarım ay bundan müqəddəm mənim yanıma adam göndəribdir ki, gərək mən bir dövlətli var, onun qızını alam. Əvvəla, qızı görməmişəm və ondan savayı qız on və ya on bir yaşında! Məgər bu sinnində qızı almaqmı olar? Məgər mən insan deyiləm? Xülasə, buna razı olmamışam. Bundan əlavə, mənə buyruq verir ki, hər kəs ki məni, ya bizdən birimizi incitdi, o saat onu öldürmək! Görürsüz, nə tövr təkliflər edir!
 Məhəmməd  ağa (əyləşir). Bəli, çox çətindir, gərəkdir ki, səbir edəsiniz.
 Ömər. Snzin canınız üçün, hərgah mənim yerimə özgə oğul olsaydı, indi çoxdan qaçıb getmişdi. Ancaq mənim istədiyim bunları nadanlıqdan qurtarmaqdır. Bu da görürəm, nəhayətdə çətin işdir.
 Məhəmməd  ağa. Bəli, çox çətindir. Amma genə səbir etməli, çünki səbirlə hər şeyi görmək olar.
@@ -174,7 +174,7 @@ Məhəmməd  ağa. Qızın atası da razıdırmı?
 İkincisi. Atası boynu qırılmış razı deyil. Ondan ötəri ki, qız beş aydı özgəyə nişanlıdı. Kəbini də kəsilibdir. Amma nişanlısının pulu olmadığına görə bu vaxtadək toy eləyə bilmir.
 Məhəmməd  ağa. Ay kişi! Kəbini kəsilmiş olsa, sənin cürətin nədir ki, özgənin arvadını aparasan? Elə də şəriətcə düz olmaz.
 İkinci. Bu iş mollanın əlində deyilmi? Bir az pul basaram, iş düzələr.
-Ö m ə p. Ay kişi! Nə üçün başa düşmürsən? Hərgah kəbini kəsilmiş olsa, molla heç şey eyləyə bilməz.
+Ömər. Ay kişi! Nə üçün başa düşmürsən? Hərgah kəbini kəsilmiş olsa, molla heç şey eyləyə bilməz.
 İkinci. Qanıram, ancaq bircə sən nəçəlniyə yaz görək....  (Bu vaxt üç, ya dörd adam genə içəri daxil olurlar ki, ərizə yazdırsınlar.)
 
 SƏKKİZİNCİ GƏLİŞ

@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Anam%C4%B1n%20kitab%C4%B1%2FBirinci%20m%C9%99clis
 status: DRAFT
 ---
--Rüstəm bəyin, Mirzə Məhəmmədəlinin və Səməd Vahidin ümumi kabinəsi: bir tərəfdə böyük yazı stolu, üstündə qırmızı mahutdan örtük, yanında neçə dənə sandalya, kitab şkafı, stolun üstündə və şkafın içində kitablar. Stolun üstündə telefon, mürəkkəb qabı, qələmlər, kağızlar və qeyri yazı əşyası. Bu--Rüstəm bəyin yazı stolu. Bir tərəfdə qoyulub kitab qəfəsəsi (etajerka), üstə kitablar, yanında bir dənə sandalya. Bura Səməd Vahidin yeri. Bir tərəfdə qoyulub sandıq, içində və üstündə yekə və qara cildli köhnə müsəlman kitabları. Sandığın yanında döşək. Bu da Mirzə Məhəmmədəlinin yeri. Divarlarda çaharcubələr, içində şəkillər. Pərdə qalxan vaxt otaqda oturub tək R ü s t ə m b ə y öz yerində; gözlərində çeşmək, oxuyub yazmağa məşğuldur. Bir qədər sükutdan sonra içəri qapı açılır və Zəhra bəyimin başı görsənir və yenə yox olur. Bir qədər keçəndən sonra yenə Zəhra bəyim qorxa-qorxa başını uzadıb yavaşca soruşur.*
+-Rüstəm bəyin, Mirzə Məhəmmədəlinin və Səməd Vahidin ümumi kabinəsi: bir tərəfdə böyük yazı stolu, üstündə qırmızı mahutdan örtük, yanında neçə dənə sandalya, kitab şkafı, stolun üstündə və şkafın içində kitablar. Stolun üstündə telefon, mürəkkəb qabı, qələmlər, kağızlar və qeyri yazı əşyası. Bu--Rüstəm bəyin yazı stolu. Bir tərəfdə qoyulub kitab qəfəsəsi (etajerka), üstə kitablar, yanında bir dənə sandalya. Bura Səməd Vahidin yeri. Bir tərəfdə qoyulub sandıq, içində və üstündə yekə və qara cildli köhnə müsəlman kitabları. Sandığın yanında döşək. Bu da Mirzə Məhəmmədəlinin yeri. Divarlarda çaharcubələr, içində şəkillər. Pərdə qalxan vaxt otaqda oturub tək Rüstəm bəy öz yerində; gözlərində çeşmək, oxuyub yazmağa məşğuldur. Bir qədər sükutdan sonra içəri qapı açılır və Zəhra bəyimin başı görsənir və yenə yox olur. Bir qədər keçəndən sonra yenə Zəhra bəyim qorxa-qorxa başını uzadıb yavaşca soruşur.*
 
 Zəhrabəyim. Bala, görəsən niyə uşaqlar yubandılar?
 
@@ -176,7 +176,7 @@ Rüstəmbəy. Nə səbəbə razı ola bilmirsən? Xub, nə eybi var, razı olmur
 
 Mirzə Məhəmmədəli. Mən nə bilim? Kimə qismət olar, ona verərik.
 
-R ü s t ə m çb ə y. Axır necə kimə qismət olar? Hazır qızı istəyirlər, dəxi yüz il gözlətməyəcəyik ki?
+Rüstəm bəy. Axır necə kimə qismət olar? Hazır qızı istəyirlər, dəxi yüz il gözlətməyəcəyik ki?
 
 Mirzə Məhəmmədəli (bir qədər dinməyib). Mənə qalırsa, Gülbaharı Mirzə Bəxşəliyə verərik.
 
@@ -330,7 +330,7 @@ Zəhrabəyim (durur ayağa, bayazını qoltuğundan çıxardır və Səməd Vahi
 
 -Rüstəm bəy də kağızlarını yığışdırır və acıqlı, hazırlaşır çıxıb getməyə.*
 
-(İndi də Z ə h r a b ə y i m bayazını buna tərəf tutub yalvarır). Rüstəm, Rüstəm, ayaqlarının altında ölüm! Bir dayan! Bala, bir dayan, bir bu kitaba bax.
+(İndi də Zəhrabəyim bayazını buna tərəf tutub yalvarır). Rüstəm, Rüstəm, ayaqlarının altında ölüm! Bir dayan! Bala, bir dayan, bir bu kitaba bax.
 
 Rüstəmbəy (acıqlı). Eh, ana, sən allah əl çək! (Rüstəm bəy də çıxıb gedir).
 

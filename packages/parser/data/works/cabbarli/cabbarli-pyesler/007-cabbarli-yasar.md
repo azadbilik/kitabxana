@@ -30,7 +30,7 @@ Nüsrət – kolxozçu, kənd soveti sədri
 Əmirqulu – kolxozçu
 Şərəbanı – onun arvadı
 Türbət
-M i r s ə q u l u } kolxozçular
+Mirsəqulu } kolxozçular
 Əli verdi
 Həsən
 Səfər

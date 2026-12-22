@@ -122,7 +122,7 @@ Və kərna mən haman xakəm ki, həstəm!
 İnandırıram sizi ki, əgər Sədi Əlyəəlrəhmə hamama gəlməsə idi, heç vaxt bu şeri yaza bilməzdi. Əşi, belə olandan sonra kim deyə bilər ki, hamam pis şeydir?
 
 Hamı. Heç kəs!
-M ə ş ə d i Q ə z ə n f ə p. Bəs belə isə de gəlsin!
+Məşədi Qəzənfər. Bəs belə isə de gəlsin!
 
 Musiqi
 

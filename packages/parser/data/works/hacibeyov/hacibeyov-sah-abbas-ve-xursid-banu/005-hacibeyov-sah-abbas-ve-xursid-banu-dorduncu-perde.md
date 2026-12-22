@@ -327,7 +327,7 @@ Qorxmuram səndən, buyur meydanə sən, a-gəl!
 
 Musiqi.
 
-Şah ilə Məstavər ötüşürlər. Şah onun xəncərini alıb, yerə atır. Məhbuslar qorxularından küncə qısılırlar. Məstavər cəld xəncəri yerdən götürüb, şahı vurmaq istərkən bu halda qapılar tay-tay açılıb, Xurşid, vəzir, əyanlar və qoşun əhli içəri daxil olurlar və əhvalatı böylə gördükdə haman dəm Məstavəri tutub, qollarını bərk-bərk bağlayırlar. İş böylə ikən Şah A b b a s ilə Xurşid qucaqlaşırlar.
+Şah ilə Məstavər ötüşürlər. Şah onun xəncərini alıb, yerə atır. Məhbuslar qorxularından küncə qısılırlar. Məstavər cəld xəncəri yerdən götürüb, şahı vurmaq istərkən bu halda qapılar tay-tay açılıb, Xurşid, vəzir, əyanlar və qoşun əhli içəri daxil olurlar və əhvalatı böylə gördükdə haman dəm Məstavəri tutub, qollarını bərk-bərk bağlayırlar. İş böylə ikən Şah Abbas ilə Xurşid qucaqlaşırlar.
 
 Vəzir (rast; Məstavərə)--Bədbəxt nakəs, sən kimin üstə əl qalxızırsan? Bilmirsənmi ki, bu, padşahi-cahan Şah Abbas cənnətməkandır?!
 

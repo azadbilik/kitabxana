@@ -15,11 +15,11 @@ status: DRAFT
 
 Siçan. Atakişi əmi, taxılın cücərmədi?
 
-Ç i g i r t g ə. Atakişi əmi, taxılın gögərmədi?
+Çigirtgə. Atakişi əmi, taxılın gögərmədi?
 
 Dolu. Atakişi əmi, taxılın sünbüllənmədi?
 
-Ö r m i ç ə k H a c ı M u r a d x a n. Atakişi əmi, taxılını döyməyirsən?
+Örmiçək Hacı Muradxan. Atakişi əmi, taxılını döyməyirsən?
 
 Bəy. Atakişi əmi, taxılın çuvala yığılmadı?
 

@@ -23,7 +23,7 @@ Qaraçı (qaval vura-vura)--
 
 Gəl yanıma, gözüm, mən sənə qurban!
 
-O b i r i l ə r--
+O birilər--
 
 Gəl, yarım, mən ölləm, gəl, canım, mən ölləm!
 
@@ -31,7 +31,7 @@ Qaraçı--
 
 Gir qoynuma, özüm mən sənə qurban!
 
-O b i r i l ə r--
+O birilər--
 
 Gəl, yarım!… (və ilaxır).
 
@@ -39,7 +39,7 @@ Qaraçı--
 
 Eşitmişəm sənin özgə yarın var!
 
-O b i r i l ə r--
+O birilər--
 
 Ay balam, mən ölləm, ay yarım, mən ölləm!
 
@@ -47,7 +47,7 @@ Qaraçı--
 
 Sənin həmi gülün, həmi xarın var!
 
-O b i r i l ə r--
+O birilər--
 
 Ay balam, mən ölləm!… (və ilaxır).
 
@@ -79,7 +79,7 @@ Dost əli (şur üstə)--Bu nə şadlıqdır yas günündə? Şəhərin tamam ya
 
 (Musiqi)
 
-Q a r a ç i l a r çıxıb gedirlər.
+Qaraçılar çıxıb gedirlər.
 
 Şah Abbas (Dostəliyə)--Söylə görüm nədir bu yas və matəmə səbəb, nədir? Nə olub, məyər nə bədbəxtlik üz veribdir?
 
@@ -114,7 +114,7 @@ Dost əli--Doğrudan da ki, divanəsən!
 Divanə--Bəli, divanəyəm, amma sizdən ağıllı divanəyəm! Məstavər adamları oğurlayıb başını kəsir və ətini sizə yedirdir…. Tez get, ağa dərviş, tez get!…
 Dəstə (əl çala-çala)--Ay dəli şəpəli, ay dəli şəpəli, çıx bala-bala get!
 
-Musiqi. Divanə gedir, bir neçə saniyədən sonra dəstə dəxi dağılıb, səhnədə bir Ş a h A b b a s və bir də M ə s t a v ə r öz dükanında qalır.
+Musiqi. Divanə gedir, bir neçə saniyədən sonra dəstə dəxi dağılıb, səhnədə bir Şah Abbas və bir də Məstavər öz dükanında qalır.
 
 Şah (şur)--Dəlidən doğru xəbər…. Bu divanənin sözü o ağıllıların sözündən daha əhəmiyyətlidir. Doğrudan da bu aşpazın ləzzətli xörəkləri məni şübhəyə salır. Gedim bir onun yanına…. Nə cəllad surətli adamdır!
 
@@ -202,7 +202,7 @@ Musiqi. Daha işıq.
 
 Odur, gəlir, odur, gəlir, odur, gəlir!
 
-Musiqi. Qorxularından bir-bir i n ə qısılırlar.
+Musiqi. Qorxularından bir-birinə qısılırlar.
 
 Məstavər (daxil olur, əlində siyirmə xəncər və bilo)--A!… Xoş gördük, xoş gördük, qoyunlar, quzularım. Mən gəldim ki, ikinizi tutub kəsim xörək bişirim. (Musiqi). Xörək bişirim, yüyürün mənə sarı. (Onlar yüyürürlər). Çəkilin dalı-dalı. (Onlar çəkilirlər). Yüyürün mənə sarı, çəkilin dalı-dalı. Öyrənibsiniz qoçaqlarım, hay, hay.
 

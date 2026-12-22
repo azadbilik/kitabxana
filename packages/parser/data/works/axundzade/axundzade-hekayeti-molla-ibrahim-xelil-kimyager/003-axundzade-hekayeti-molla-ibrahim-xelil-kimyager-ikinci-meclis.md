@@ -56,7 +56,7 @@ Nuxulular: Çox yaxşı, çox gözəl.
 
 Bu halda dərviş Abbas, sinni otuz, saçları çiyninə tökülmüş, gəndümgün, qırmasaqqal, dolu bığlı, uca qamətli, başında tac, çiynində pələng dərisi, əlində şahnəfir, qoltuğunda bir qırmızı böyük xoruz öz mənzilindən çıxıb heybətli səs ilə «ya hu, ya həqq» deyib, çadırların yuxarı səmtinə üz qoyub, bir münasib yerdə mıx çalıb, üç kərə şahnəfiri bozluyub, dağa-daşa səs salıb, xoruzu mıxa bağlayıb, Şeyx Sədinin əşarından bu üç fərdi xoş avaz ilə oxuyur.
 
-N Ə Z M
+NƏZM
 Ruzi bəharəst xiz, ta bə-təmaşa rəvim,
 Təkyə bər əyəm nist, ta-digər ayəd bəhar.
 Xiz, qənimət şümər cünbüşi-badi-rəbi,

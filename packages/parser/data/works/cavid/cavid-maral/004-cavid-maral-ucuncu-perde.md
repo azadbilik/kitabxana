@@ -23,7 +23,7 @@ Cəmilbəy (sayıqlayaraq soğuq bir tərzdə). Ha-ha-ha-ha... Bıraqın!.. Bır
 Səltənət (gözləri yaşarır, məndil ilə silərək). Cəmil, yavrum!.. Bəypolad (daxil olaraq). Cəmil nasıl, həmşirə?
 Səltənət .  İştə uyuyor, fəqət zavallı gözümə pək bihal görünüyor. Hələ sayıqlaması, sərsəm kibi söylənib durması, büsbütün bəni mə’yus edir.
 Bəypolad. Doktor hənuz gəlmədimi?
-S  ə l t  ə n  ə t . Xayır... Bir də doktorun gəlməsindən nə çıqar! Hər nə sorsa, sükutdan başqa cəvab alamaz. Yazdığı ilaclar da həp faydasız...
+Səltənət. Xayır... Bir də doktorun gəlməsindən nə çıqar! Hər nə sorsa, sükutdan başqa cəvab alamaz. Yazdığı ilaclar da həp faydasız...
 (Göküs keçirərək). Cəmilin şəfası, bəncə yalnız həkimlər həkimi, bikəslər pənahı olan bir yaradana qalmış...
 Bəypolad. Əvət,  şu doktorlardan hiç bir  şey çıqmaz... Zatən onların bütün düşüncəsi, yalnız işlək bir makinə kibi ötəyə-bəriyə qoşmaq, zənginləşmək için xalqın var-yoqunu soymaqdan ibarət...
 Xidmətçi (daxil olaraq). Əfəndim, doktor gəliyor.
@@ -39,18 +39,18 @@ Humay. Aman, rica edərim, əlinizdən gələni əsirgəməyiniz.
 Doktor . Xayır, xayır, əmin olunuz! (Əli şapkasında təmənna edərək çıqar).
 Humay. Əskik olmayın, əfəndim!.. (deyə çəkilib gedər).
 Bəypolad (Səltənətə). Xayır, bu sərsəm hərifə inanmaq olmaz, başqasına müraciət etməli...
-S  ə l t  ə n  ə t (usanmış bir halda). Eh...h, Allah həpsinin bəlasını versin!.. Bu sırada xidmətçi daxil olub Bəypolada bir vizit kağızı verir.
+Səltənət (usanmış bir halda). Eh...h, Allah həpsinin bəlasını versin!.. Bu sırada xidmətçi daxil olub Bəypolada bir vizit kağızı verir.
 Bəypolad (kağıza baqaraq Səltənətə). Advokat Nadir bəy!.. Cəmilin əqrəbasından möhtərəm bir zat... (Xidmətçiyə). Haydı, oğlum, söylə buyursunlar, həm də bu odaya... (Xidmətçi çıqar).
 Səltənət . Pəki, bu odaya niçin?!
 Bəypolad. Başqa adam olsaydı, misafir odasına qəbul etmək lazım gəlirdi. Fəqət o, ən əvvəl Cəmili görmək istəyəcək. Daha eyisi şimdidən buraya gəlsin... (Hər ikisi sofaya çıqar. Səltənət tez o biri odaya keçmək istər).
 Bəypolad (Səltənətə). Həmşirə! Humayı da kəndinlə bərabər alıb gəlirsin...
 Səltənət . Pəki... (deyib çəkilir).
 Nadir bəy (sofaya daxil olaraq Bəypolada). Əssəlamun əleyküm!..
-B  ə y p o l a d. Vəəleykum-əssəlam,  əfəndim!.. Buyurun, buyurun, qardaşım!
+Bəypolad. Vəəleykum-əssəlam,  əfəndim!.. Buyurun, buyurun, qardaşım!
 (Görüşürlər).
 Nadir bəy . Cəmilin xəstəliyi nasıl?
 Bəypolad. Sizə kim söylədi?
-Na d i r b  ə y . Bən buraya gecə varid oldum... bildiklərimdən biri bana öylə anlatdı. (Cəmilin odasına girərlər).
+Nadir bəy. Bən buraya gecə varid oldum... bildiklərimdən biri bana öylə anlatdı. (Cəmilin odasına girərlər).
 Bəypolad (xəstəyi göstərərək təəssüflə).  İştə  Cəmil, gördüyün Cəmil deyil... Büsbütün dəyişmiş!..
 Nadir bəy (Cəmil bəyin yatağına yaqlaşaraq heyrətlə). Aman, yarəbbi!.. Cəmil! Bu nə hal?.. (Gözləri yaşarır, dərin bir təəssüflə). Cəmil!.. Cəmil!
 Cəmil bəy (sayıqlar). Vəfasız mələk!.. Ah, cənnət quşu.
@@ -61,7 +61,7 @@ Cəmil bəy (gözlərini yarı açaraq sayıqlar bir tevr ilə). Get... get!.. A
 Bəypolad. Cəmil! Cəmil! Nadir bəy səni görməyə gəlmiş...
 Cəmil bəy. Ha... Kim?.. Nadir?.. (Diqqətlə baqaraq). Ah, Nadir!.. Rö’yamı
 görüyorum, Nadir! (Yataqdan qalqmaq istər).
-N a d i r b  ə y (Cəmili qollarının arasına alaraq). Xayır, iki gözüm, xayır... Gördüyün rö’ya deyil... Bənim, bən!.. Səni canından ziyadə sevən Nadir... Talesiz Nadir...
+Nadir bəy (Cəmili qollarının arasına alaraq). Xayır, iki gözüm, xayır... Gördüyün rö’ya deyil... Bənim, bən!.. Səni canından ziyadə sevən Nadir... Talesiz Nadir...
 Cəmilbəy (Nadir bəyi qucaqlayaraq). Gediyorum. Nadir, gediyorum. Eyi ki son nəfəsimdə bir daha görüşə bildik.
 Nadir bəy . Çocuq olma, Cəmil!.. Səndə hiç bir şey yoq. İnşallah, bu gün-yarın eyiləşirsin...
 Cəmilbəy (acı təbəssümlə). Eyiləşmək ha? Bənim təbibim əcəl, istirahətgahım da məzarıstandır.
@@ -71,7 +71,7 @@ Nadir bəy (Cəmili yatağına yatıraraq). Quzum, azacıq uzan da, rahatlan, yo
 Cəmilbəy (uzanır, fəqət bu sırada pəncərədən dışarı baqaraq birdən-birə). Ah, mələklərdən ölənmi var, nədir? Yenə göy yüzündə matəm əlaməti görünüyor!..
 Bəypolad və Nadir bəy heyrətlə bir-birinə baqarlar, Cəmil də yüzünü divar tərəfinə çevirib yatar.
 Nadir bəy (Bəypolada). Əfəndim, doktorlar nə diyor?
-B  ə y p o l a d. Qorqulu bir xəstəlik olmadığını söylüyorlar, fəqət bana qalırsa xəstəliyin nə olduğunu eyi fərq edəmiyorlar.
+Bəypolad. Qorqulu bir xəstəlik olmadığını söylüyorlar, fəqət bana qalırsa xəstəliyin nə olduğunu eyi fərq edəmiyorlar.
 Nadir bəy (qafasını oynataraq).  Əvət, bilməzlər, həm də biləməzlər... çünki onların darülfünunlarda öyrəndikləri xəstəliklər başqa, bu isə daha başqa bir şeydir...
 -Bu sırada Səltənətilə Humay daxil olur.*
 Bəypolad (Nadir bəyə).  İştə həmşirəm Səltənət! Bu da həmşirəzadəm Humay...
@@ -79,7 +79,7 @@ Nadir bəy hər ikisilə əl-ələ verib görüşür və Humayın ruhunu oqumaq 
 Səltənət (Nadir bəyə). Xoş gəldiniz, səfa gətirdiniz, əfəndim!
 (Sandaliyəyə oturur).
 Nadir bəy . Doğrusu, sizləri ziyarət etdiyim için kəndimi pək bəxtiyar sanırım.
-S  ə l t  ə n  ə t .  Əskik olmayın,  əfəndim, (Təəssürlə). Ah, lakin Cəmil bəyin xəstəliyi...
+Səltənət.  Əskik olmayın,  əfəndim, (Təəssürlə). Ah, lakin Cəmil bəyin xəstəliyi...
 Nadir bəy . Hiç məraq etməyin, inşallah keçər, gedər.
 Səltənət . İnşallah, bəyim, inşallah!
 Nadir bəy (Humaya). Niçin böylə ayaqda duruyorsunuz?
@@ -89,10 +89,10 @@ Bəypolad (Humaya). Otursana!.. Pəki gedib də yalnız başına nə yapacaqsın
 Nadir bəy (Humaya nazikanə). Rica edərim. Nasıl arzu buyurulsa...
 Humay. Təşəkkür edərim.
 Səltənət . Haydı, yavrum, sən get, şimdi biz də gəliyoruz... Humay məhzun və düşüncəli bir halda çıqar.
-Na d i r b  ə y . Doğrusu, Cəmilin bu halda bulunması bütün ailənizi mütəəssir etmiş desəm, xəta etməmiş olurum.
+Nadir bəy. Doğrusu, Cəmilin bu halda bulunması bütün ailənizi mütəəssir etmiş desəm, xəta etməmiş olurum.
 Bəypolad. Onda şübhəmi var, əfəndim?
 Səltənət . Ah, hələ Humay! Hələ Humay!.. Zavallı qızcığaz xəstənin xəstəsi olmuş... Nə yediyi bəllidir, nə içdiyi... Bir çocuq belə yüzünə baqacaq olsa, biçarənin çəkdiyi əzabları, keçirdiyi sıqıntıları anlamaqda əsla güclük çəkməz. Hətta Cəmili bu halda görməmək için, xəstə yatalı bəri odasına girməyə belə cəsarət edəmiyor.
-Na d i r b ə y Bu, təbii bir haldır. Insanlar arasında ülfət ziyadələşdikcə, şübhəsiz, könüldəki təəssürat və məhəbbət də o nisbətdə artmağa başlar.
+Nadir bəy. Bu, təbii bir haldır. Insanlar arasında ülfət ziyadələşdikcə, şübhəsiz, könüldəki təəssürat və məhəbbət də o nisbətdə artmağa başlar.
 Cəmilbəy (sayıqlar). Of... Gəl!.. Gəl.. (Gülüşəbənzər bir tərzdə, arası kəsilməksizin). Ha-ha-ha-ha-ha-ha... Hər üçü Cəmilə doğru baqıb düşünürlər.
 Səltənət (qalqaraq Nadir bəyə). Bəlkə Cəmili rahatsız ediyoruz, əfəndim, daha eyisi, o biri odaya keçəlim.
 Nadir bəy . Nasıl istərsəniz...
@@ -105,7 +105,7 @@ Nadir bəy (düşünür).
 Bəypolad. Lakin bu sual nədən icab ediyor?
 Nadir bəy . Bilirmisiniz? Bən Cəmilin xəstəliyi haqqında başqa şeylər hiss ediyorum.
 Bəypolad. Nasıl?
-Na d i r b  ə y . Ehtimal ki, diqqət etdiniz, bən Cəmili gördüyüm zaman pək müztərib idim...
+Nadir bəy. Ehtimal ki, diqqət etdiniz, bən Cəmili gördüyüm zaman pək müztərib idim...
 Bəypolad. Əvət.
 Nadir bəy . Lakin o, sayıqlarkən: “Vəfasız mələk! Ah, cənnət quşu!” – derdeməz halını dəyişdi.
 Bəypolad. Əvət, pək doğru...
@@ -119,15 +119,15 @@ Nadir bəy ... Əvət... hətta deyə bilirim ki, Humay da onu seviyor, fəqət 
 Bəypolad (kəskin bir tevrlə). Əmin olunuz ki, Cəmilin sağalması için, nə mani rast gəlsə kökündən qaldırmağa hazırım, kaş ki, dediyiniz kibi olsa?
 Nadir bəy . Zənn edərsəm yanılmıyorum, çünki bir ay əvvəl Cəmildən aldığım bir məktubda “Humay cənnət quşudur” – deyə yazıyordu. Şimdi öylə sayıqlaması da apaçıq işin həqiqətini anlatdı.
 Bəypolad. Bilməm... Bəlkə də öylədir...
-Na d i r b  ə y . Humay isə,  şimdi buraya gəldiyi zaman doğru Cəmilə baqmaq istəmiyordu, lakin ruhunda pək dərin bir iztirab var idi. Onun xəstəliyinə, fəlakətinə kəndisi səbəb olmuş kibi, böyük bir vicdan  əzabı keçiriyordu...
+Nadir bəy. Humay isə,  şimdi buraya gəldiyi zaman doğru Cəmilə baqmaq istəmiyordu, lakin ruhunda pək dərin bir iztirab var idi. Onun xəstəliyinə, fəlakətinə kəndisi səbəb olmuş kibi, böyük bir vicdan  əzabı keçiriyordu...
 Bəypolad. Əvət... Əvət!..
-Na d i r b  ə y . Sonra yaralı bir ahu nasıl baqarsa,   İştə o da, Cəmil bəyə öylə baqdı. Nihayət, burada dayanamıyacağını düşünərək dərhal getmək istədi.
+Nadir bəy. Sonra yaralı bir ahu nasıl baqarsa,   İştə o da, Cəmil bəyə öylə baqdı. Nihayət, burada dayanamıyacağını düşünərək dərhal getmək istədi.
 -Bu sırada səhnənin işığı yavaş-yavaş azalır.*
 Cəmil bəy (sayıqlayaraq). Humay! Humay!.. ah... nerəyə gediyorsun? Hər ikisi heyrətlə dinlər.
 Nadir bəy . İştə! Eşidiyormusunuz?
 Bəypolad. Eşidiyorum, əvət, eşidiyorum.
 Nadir bəy . Bəncə bu məsələnin həllinə tez baqmalı, yoqsa...
-B  ə y p o l a d. Gedəlim,  əfəndim,  şimdi Cəmilə südünü içirmək için Humayı Səltənətlə bərabər göndəririz, həmşirəm hər ikisinə diqqət edib işi anlar.
+Bəypolad. Gedəlim,  əfəndim,  şimdi Cəmilə südünü içirmək için Humayı Səltənətlə bərabər göndəririz, həmşirəm hər ikisinə diqqət edib işi anlar.
 Nadir bəy . Siz bilirsiniz, əfəndim, lakin Humay ilə Cəmilin yalnız bulunması bəncə daha eyi... çünki, eşq, öksüz bir çocuq kibi daima yalnızlıqdan xoşlanır.
 Bəypolad. Zərər yoq... Səltənət sofada bəklər.
 Gedərlər.

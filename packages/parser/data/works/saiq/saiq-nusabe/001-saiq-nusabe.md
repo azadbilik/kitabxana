@@ -16,7 +16,7 @@ Beş pərdə on iki şəkildə mənzum dram
 
 *Əsər Nizami Gəncəvinin “İskəndərnamə” poeması əsasında yazılmışdır.*
 
-**İ Ş T İ R A K E D Ə N L Ə R**:
+**İŞTİRAK EDƏNLƏR**:
 
 *Nüşabə – Bərdə xaqanı*
 *Almaz – Nüşabənin vəziri*

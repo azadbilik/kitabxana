@@ -116,13 +116,13 @@ Niyaz  bəy. Elə də gərək olsun. (Fikir.) Təzə xəbər eşidibsinizmi?
 Xədicə,Yusif. Yox nə var?
 Niyaz  bəy. Şamdan dəli olubdur....  (Xədicə danışmayıb təəccüblə Niyaz bəyə baxır.)
 Yusif. Jox, ha?
-N i j a z  bəj. Sizin canınız üçün.
+Nijaz  bəj. Sizin canınız üçün.
 Yusif (fikrə gedir). Kim dedi?
-N i j a z  bəy (çay içə-içə). Mən özüm gördüm.
+Nijaz  bəy (çay içə-içə). Mən özüm gördüm.
 Xədicə. Harda?
-N i j a z  bəj. Dünən bazardan keçirdim. Bir də gördüm ki, biri meydanın ortasında durubdur və xalq də başına yığılıb. Yavuq gedib görürəm ki, bir cındır paltarda üzü-gözü torpağa bulaşmış adamdır. Diqqətlə baxıb görürəm ki, hənuz özü.... Yazığım gəldi. Amma qoy hələ bu gündə olsun ki, qəbahətini anlasın.
+Nijaz  bəj. Dünən bazardan keçirdim. Bir də gördüm ki, biri meydanın ortasında durubdur və xalq də başına yığılıb. Yavuq gedib görürəm ki, bir cındır paltarda üzü-gözü torpağa bulaşmış adamdır. Diqqətlə baxıb görürəm ki, hənuz özü.... Yazığım gəldi. Amma qoy hələ bu gündə olsun ki, qəbahətini anlasın.
 Yusif. Yəqinimdir ki, indi başa düşübdür və çox da peşmandır. Elə ki, mən onu tanımışam heç kəs tanımaz. İnandırıram sizi ki, hərgah bir də fənd bağlaya, çox işlər körər.
-N i j a z  bəj. Jox....  Dəxi ölən yeridir ki, ölübdür. A kişi, bilmirsən bu zalım oğlu dünyanı bir-birinə necə vurdu.
+Nijaz  bəj. Jox....  Dəxi ölən yeridir ki, ölübdür. A kişi, bilmirsən bu zalım oğlu dünyanı bir-birinə necə vurdu.
 (Nazlı gəlir.)
 
 SƏKKİZİNCİ GƏLİŞ
@@ -132,7 +132,7 @@ Nazlı və qeyriləri.
 Nazlı. Xədicə xanım, səni Hacı ağa çağırır. (Xədicə gedir).
 Niyaz  bəj. A kişi, mənim və Hacı İbrahimin yanında bir cürə söhbət edibdir ki, lap quruyub qalmışam.
 Yusif. Haçan?
-N i j a z  bəy. Pəh.... Görükür xəbəriniz yoxdur. Qıza hələ elçi göndərməmişdən əvvəl Hacı eşitmişdi ki, qızı istəyir. Bunu bir gün qonaq çağırıb istəyir ki, iidi bundan söz alsın. Mənim yanımda özünü bir dərəcəyə çıxartdı ki, özüm də mat  qaldım.
+Nijaz  bəy. Pəh.... Görükür xəbəriniz yoxdur. Qıza hələ elçi göndərməmişdən əvvəl Hacı eşitmişdi ki, qızı istəyir. Bunu bir gün qonaq çağırıb istəyir ki, iidi bundan söz alsın. Mənim yanımda özünü bir dərəcəyə çıxartdı ki, özüm də mat  qaldım.
 Yusif. Yaxşı, nə deyirdi ki?
 Niyaz  bəj. Dəxi iə deyəcək. Deyirdi ki, belə basdım, belə kəsdim. Nə bilim, qubernator mənim xatirimi belə istəyir, filan knyaz məni belə qonaq elədi, filan xan mənimlə belə rəftar elədi. Sizin canınız üçün, mən onun yerinə qızarmışam.
 Yusif. Hacı da, görükür, inanıbdır.

@@ -18,7 +18,7 @@ Məhərrəm. Bunlarda xəta var, qanları qaynayır. Bilirəm burada fövqəlad�
 bir iş… Ah, bədbəxt qız! Səni azad etməyə məndə iqtidar yoxdur ki, bari az da olsa
 sənə kömək edim. (Tapançanın gülləsini boşaldıb gedir.)
 
-S ə r iy yə. Ah, dünya! İllər ilə ürəyimdə bəslədiyim şirin-şirin ümidləri məhv
+Səriyyə. Ah, dünya! İllər ilə ürəyimdə bəslədiyim şirin-şirin ümidləri məhv
 etmək istəyirlər, amma, heyhat, əbəsdir, ta mən ölməyincə onlar istədiklərinə
 çatmazlar.
 
@@ -112,7 +112,7 @@ mənim otağıma gəlmişsən?
 Məhərrəm. Qardaş, Allaha bax, ona rəhm elə!
 
 Qurban. Sənə deyirəm, çıx bayıra, yoxsa. (Məhərrəmi itələyir bayıra.)
-Ay qız, qanımı qaraltma, dur bura gəl! Sənə deyirəm, dur bura gəl. (S ə r i y y ənin qolundan tutub sürüyür. Hüsniyyə baxıb gedir.)
+Ay qız, qanımı qaraltma, dur bura gəl! Sənə deyirəm, dur bura gəl. (Səriyyənin qolundan tutub sürüyür. Hüsniyyə baxıb gedir.)
 
 Səriyyə . Burax! Dəli, biinsaf, bimürvət! Mən hərgah Rüstəmə aşiq
 olmasam da, sənin kimi vicdansızla yaşamağı özümə ar bilirəm. Bir insan ki,
@@ -127,7 +127,7 @@ Qurban. Mən dəxi sənin kimi arvadı istəmirəm. Əjdaha kimi igidlər mənim
 qabağımda qorxudan titrəyirlər. İndi sən mənə belə sözlər deyirsən? (Yüyürür tapança üstünə.)
 
 Səriyyə . Mən ölümdən qorxmuram. Əlvida, ey sevgilim Rüstəm!
-Burada Səriyyə qəşş edir. Q u r b a n iki dəfə tapançanı atır. Lakin açılmır.
+Burada Səriyyə qəşş edir. Qurban iki dəfə tapançanı atır. Lakin açılmır.
 Tapançanı yerə atıb, mıxdan xəncəri götürür. Səriyyəni vurmaq istədikdə
 Rüstəm daxil olub göydə xəncəri tutur.
 

@@ -25,7 +25,7 @@ Barat
 Gül verdi komsomolçular
 Allahverdi – qoca kəndli, Baratın atası
 Sürmə – məktəbli qız, 10 yaşında
-A f t i l – yoxsul kəndli, 40 yaşında
+Aftil – yoxsul kəndli, 40 yaşında
 Yaxşı – kəndli, 22 yaşında
 Baloğlan – kənd şurası sədri, 30 yaşında
 Şərif – onun katibi
@@ -34,6 +34,6 @@ Hacı Əhməd – maskalı qolçomaq, 50 yaşında
 Balarza – varlı kəndli, 43 yaşında
 Gülxanım – onun arvadı, 26 yaşında
 Ocaqqulu – kəndli, 65 yaşında
-K ə r b ə l a y ı F a t m a n s a – mamaça, 65 yaşında
+Kərbəlayı Fatmansa – mamaça, 65 yaşında
 Prokuror
 Komissiya üzvləri, kəndlilər, kəndli qadınlar, gənclər, uşaqlar.

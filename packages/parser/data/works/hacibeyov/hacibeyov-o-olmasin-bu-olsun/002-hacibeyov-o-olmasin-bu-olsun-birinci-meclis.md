@@ -41,7 +41,7 @@ Düşübdür xəlqin ağzına. (2 dəfə)
 Gərək Məcnun, gərək Leyli
 Veribdirlər canın canə. (2 dəfə)
 
-*Pərdə enir. Hamı dağılır. S ə r v ə r ilə G ü l n a z qalırlar. Tarda segah çalınır, pərdə qalxır.*
+*Pərdə enir. Hamı dağılır. Sərvər ilə Gülnaz qalırlar. Tarda segah çalınır, pərdə qalxır.*
 
 Sərvər (oxuyur).
 

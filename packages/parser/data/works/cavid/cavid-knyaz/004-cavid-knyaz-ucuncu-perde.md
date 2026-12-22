@@ -263,7 +263,7 @@ Keyfə baq, boş quruntudan nə çıqar?
 Şakro qurnaz, gedər də doğru-yalan,
 Hər nə var, öyrənib gəlir əl’an.
 
-Şakro çıqar. Dışarıda, pək uzaqda iki top atılar. Lena ilə Jasmen salona keçər. Bə’zi m i s a f i r l ə r də onları izlər.
+Şakro çıqar. Dışarıda, pək uzaqda iki top atılar. Lena ilə Jasmen salona keçər. Bə’zi misafirlər də onları izlər.
 
 Birinci misafir
 Bu nə? Düşmanmı?
@@ -428,7 +428,7 @@ Bəlli… yetər!
 
 Solomon
 Susalım, duymasın misafirlər.
--Knyazla Solomon içəri girər. Musiqi dəyişərək "Tamara" rəqsi ahəngi çalınar. Bir qız , bir oğlan oynayaraq salona keçər. M i s a f i r l ə r də onları izlər. İki cüt daha rəqsdə iştirak edər. Anton yarımsaqallı olaraq dış qapıdan gələr. Jasmenlə yaqlaşar.*
+-Knyazla Solomon içəri girər. Musiqi dəyişərək "Tamara" rəqsi ahəngi çalınar. Bir qız , bir oğlan oynayaraq salona keçər. Misafirlər də onları izlər. İki cüt daha rəqsdə iştirak edər. Anton yarımsaqallı olaraq dış qapıdan gələr. Jasmenlə yaqlaşar.*
 
 Jasmen
 (diqqət və heyrətlə)

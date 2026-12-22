@@ -21,7 +21,7 @@ Solmaz
 Əbu Übeyd – Azərbaycanda ərəb valisi.
 Altun bay
 Rəbi
-T u r ğ u t
+Turğut
 Qorxmaz
 Dönməz
 Toğrul

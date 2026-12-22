@@ -65,7 +65,7 @@ Rzaquluxan – Sən anlamırsan. Bu, məzmundan xali deyildir. Nalə ola bilər 
 
 Fətəli – Afərin, Rzaquluxan, həqiqətdə mən bu nüktələrdən xəbərdar olmamışam. Bu kəlam başqa münasibətlərdən dəxi xali deyildir; çünki “zir” ləfzi bə’zən məq’əd mə’nasında da gəlir. Necə ki, Şeyx Sə’di rəhmətüllah buyurur:
 
-Mə’lumdur ki, Məhəmmədxan qaçarkən nə vəziyyətdə idi. Bağışla, burada mən səhv etdim. Adam səhvsiz olmaz. Bəs başqa yerdəkilərə nə deyirsən ki, yazmısan: “Şahzadə Məhəmməd Vəli Mir - z ə n i n y a r d ı m ı i l ə İ r a n q o ş u n u n u n s ə r ə x s t ü r k m ə n l ə r i i l ə m ü b a r i z ə s i n i n z i k r i. Bu işarələrin tövzihi və bu ibarələrin tənqihi odur ki”.
+Mə’lumdur ki, Məhəmmədxan qaçarkən nə vəziyyətdə idi. Bağışla, burada mən səhv etdim. Adam səhvsiz olmaz. Bəs başqa yerdəkilərə nə deyirsən ki, yazmısan: “Şahzadə Məhəmməd Vəli Mirzənin yardımı ilə İran qoşununun sərəxs türkmənləri ilə mübarizəsinin zikri. Bu işarələrin tövzihi və bu ibarələrin tənqihi odur ki”.
 
 “Tövzihin” işarəti mə’lumdur. Əgər “tənqihi” ibarəti lüzumsuz deyilsə və qafiyə xatirəsi üçün gəlməmişsə, pəs bu nə olan şeydir?
 

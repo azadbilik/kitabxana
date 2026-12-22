@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8374&pno=317'
 status: DRAFT
 ---
-**İ Ş T İ R A K E D Ə N L Ə R**:
+**İŞTİRAK EDƏNLƏR**:
 
 *Aydoğdu – 30 yaşında gənc*
 *Zəqqumə – Aydoğdunun qadını*

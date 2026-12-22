@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99li%20y%C4%B1%C4%9F%C4%B1nca%C4%9F%C4%B1%2FBirinci%20m%C9%99clis
 status: DRAFT
 ---
-Birinci məclis vaqe olur şəhərin hakimi Həzrət Əşrəfin idarəsində. Yuxarı başda sandalya üstə əyləşib Həzrət Əşrəf, yanında durub müavini Hacı Nayib. Bir tərəfdə sandalya üstə əyləşib doktor Lalbyuz, qabağında kürsü üstə kağız-küğuza baxır. Kənarda əyləşiblər şəhərin mötəbər tacirləri: Hacı Məhəmmədəli fərşfuruş, H a cı X u d a v e r d i Ş ü r ə k a, Hacı Cəfər Kompani. Qapının yanında durub fərraş Şimrəli. Həzrət Əşrəf Hacı Nayibə qanılmayan dildə yavaş-yavaş bir söz deyir.
+Birinci məclis vaqe olur şəhərin hakimi Həzrət Əşrəfin idarəsində. Yuxarı başda sandalya üstə əyləşib Həzrət Əşrəf, yanında durub müavini Hacı Nayib. Bir tərəfdə sandalya üstə əyləşib doktor Lalbyuz, qabağında kürsü üstə kağız-küğuza baxır. Kənarda əyləşiblər şəhərin mötəbər tacirləri: Hacı Məhəmmədəli fərşfuruş, Hacı Xudaverdi Şürəka, Hacı Cəfər Kompani. Qapının yanında durub fərraş Şimrəli. Həzrət Əşrəf Hacı Nayibə qanılmayan dildə yavaş-yavaş bir söz deyir.
 
 Hacı Nayib (üzü camaata). Hacılar, burada bir vacib məsələ var ki, ondan ötəri də Həzrət Əşrəf sizi buraya dəvət edib; amma and verirəm sizi uzun qollu Həzrət Abbasa, burada, əgər mümkünsə türkcə danışmayaq, çünki Həzrət Əşrəfin mənə qeyzi tutur.
 

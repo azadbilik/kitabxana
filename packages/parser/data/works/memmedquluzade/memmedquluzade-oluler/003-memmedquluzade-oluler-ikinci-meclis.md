@@ -63,7 +63,7 @@ Mir Bağır ağa başını salır aşağı.
 
 İskəndər (gəlib durur Mir Bağırın qabağında). Mən ölüm, əl ver! Lotusan həyə, əl ver! Vallah, ruhun var; düz doqquz yaşında; gərək bircə tikə artıq olmasın. Quzu əti, şax, tazə-tər, lətif, balaca. Ağzından süd qoxusu gəlir. Ləzzət, ləzzət! Vallah, ruhun var! Lotusan həyə, əl ver!
 
-M i r B a ğ i r (İskəndərə). Ayıbdı, ayıbdı! Heç olmasa, anandan həya elə, o sözləri danışma.
+Mir Bağır (İskəndərə). Ayıbdı, ayıbdı! Heç olmasa, anandan həya elə, o sözləri danışma.
 
 Kərbəlayı Fatmaxanım. Onun həyası olsa, niyə o sözləri danışır?
 
@@ -247,7 +247,7 @@ Heydər ağa (Əliqulu bəyə). Görürsən şutit eləyir.
 
 Əliqulu bəy (Heydər ağaya). Yəqin genə keflidi.
 
-Ş e y x N ə s r u l l l a h (İskəndərə). Belə məlum olur ki, sizin dərsiniz bu ağaların dərsindən azdır ki, bir mənsəbə çata bilməmisiniz.
+Şeyx Nəsrullah (İskəndərə). Belə məlum olur ki, sizin dərsiniz bu ağaların dərsindən azdır ki, bir mənsəbə çata bilməmisiniz.
 
 İskəndər. Bəli, bəli, bunlar elm dəryasıdırlar. İndi də ki, inşaallah, siz cənabdan ölü diriltmək elmini öyrənərlər, onda daha lap alim olarlar, inşaallah!
 

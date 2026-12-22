@@ -23,7 +23,7 @@ Qırmızı yarpaqlarıma, rəngimə.
 Bağı tutar ətri-dəhanım mənim,
 Eybi nədir varsa tikanım mənim?!
 
-A ğ z a n b a q
+Ağzanbaq
 
 Əldə mənim ağ qədəhim vardır,
 Ağzınadək ətr ilə sərşardır.

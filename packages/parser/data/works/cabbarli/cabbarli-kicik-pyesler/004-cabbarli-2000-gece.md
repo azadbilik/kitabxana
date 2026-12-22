@@ -78,7 +78,7 @@ Allahverdi. Axşam vaxtı genə işə düşdük də...
 
 **Xanım**. Hələ hər nə oldu deyinirsiniz! Hər nə oldu deyinirsiniz! Mən bu saat Əhmədi çağıraram. Əlini çağıraram. (Telefona gedir, mərkəz gec cavab verdiyindən ağlayır, yıxılıb, özündən gedir.)
 
-**Mahmud**. Yoldaş Əliağa, bu X a n ı mı nə üçün incidirsən?
+**Mahmud**. Yoldaş Əliağa, bu Xanımı nə üçün incidirsən?
 
 Əl iağa. Mənə nə var, yoldaş! Vəzifəsidir, yaxşı baxsın. Bu çaynik ağasını buraya kim yığıb?
 
@@ -148,7 +148,7 @@ Məmmədəli. Ada, Əbdülrəhim! Əbdülrəhim! (Əbdülrəhim tərpənmir.
 
 **Əhməd**. Necə, ada, nə danışırsan? Qurultayda nə edəcəklər?
 
-**Əbdülrəhim**. Mən nə bilim, ay Ə h m ə d!.. İndi içmişəm, vəssəlam!..
+**Əbdülrəhim**. Mən nə bilim, ay Əhməd!.. İndi içmişəm, vəssəlam!..
 
 **Əhməd**. Çortovoy materi! Get pojalyusta! Mamedali, çağır pojalyusta Caferi!..
 

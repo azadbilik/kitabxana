@@ -12,7 +12,7 @@ order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Knyaz%2FBirinci%20p%C9%99rd%C9%99'
 status: DRAFT
 ---
--Tiflisdə ətrafı yeşillik, çiçəklərlə süslü geniş bir qəməriyyə. Yıldızlı bahar gecəsi… Üstü içki və məzələrlə dolu bir masa, üzərində elektrik lampası… K n y a z ağ əlbisə geyinmiş, milli qıyafətdə, ağ qalpağını sandaliyə üzərinə bıraqmış alafranqa geyimli Solomonla qarşı-qarşıya oturub içərlər. Hər dəfə də uzun saplı qədəhləri bir-birinə vurub cınqırdamasından zevq alarlar. Şıq geyimli xidmətçi qız şərab və məzə gətirir. Milli qıyafətli Ş a k r o ilə M a r q o da bəzən yardım edər. Bağçanın uzaq guşəsində kamanda həzin və lirik nəğmə çalınır, Knyaz xidmətçi qızın doldurduğu qədəhi qaldırır, nəşəli bir tövrilə Solomona.*
+-Tiflisdə ətrafı yeşillik, çiçəklərlə süslü geniş bir qəməriyyə. Yıldızlı bahar gecəsi… Üstü içki və məzələrlə dolu bir masa, üzərində elektrik lampası… Knyaz ağ əlbisə geyinmiş, milli qıyafətdə, ağ qalpağını sandaliyə üzərinə bıraqmış alafranqa geyimli Solomonla qarşı-qarşıya oturub içərlər. Hər dəfə də uzun saplı qədəhləri bir-birinə vurub cınqırdamasından zevq alarlar. Şıq geyimli xidmətçi qız şərab və məzə gətirir. Milli qıyafətli Şakro ilə Marqo da bəzən yardım edər. Bağçanın uzaq guşəsində kamanda həzin və lirik nəğmə çalınır, Knyaz xidmətçi qızın doldurduğu qədəhi qaldırır, nəşəli bir tövrilə Solomona.*
 
 Knyaz
 İştə gülgün qədəh, ey xanəxərab!

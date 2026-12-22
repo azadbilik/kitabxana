@@ -17,7 +17,7 @@ Sizin şirin məktubunuz gəlib yetişdi. Əsərinizi başdan-ayağa oxudum. Siz
 
 Amma hələlik işinizin başlanğıcı olduğu üçün, gərək mən əsərinizin bə’zi nöqsanlarını sizə göstərəm ki, bundan sonra gözüaçıq olasınız; tainki, bu fənnə dair yazdığınız əsərdə nöqsan tutulacaq yer qalmasın və sizin əsəriniz xass və avamın xoşuna gəlsin.
 
-Nöqsanları saymağa başlamazdan əvvəl bilmək lazımdır ki, t e a t r nə olan şeydir.
+Nöqsanları saymağa başlamazdan əvvəl bilmək lazımdır ki, teatr nə olan şeydir.
 
 Teatr – uca və geniş bir salondan ibarətdir ki, içərisi üç tərəfdən divarlara bitişmiş olur, altlı-üstlü lojaların üzü dördüncü tərəfinə baxır. Ölkənin əhalisi – əşrafdan, tacirlərdən tutmuş kasıblaradək hər sinif adamlar – keyfi istəyəndə kişili-qadınlı giriş haqqı vermək şərti ilə gecələr bu salona daxil olub, bə’ziləri lojalarda, bə’ziləri isə parterdə oturub tamaşa edirlər. Ölkənin padşahı da hərdənbir teatra təşrif gətirib, öz əyalı və uşaqları ilə bərabər ona məxsus olan lojada oturur. O vaxt drama sənətinin ustadları – ki fransızca onlara aktyor deyirlər, – hər birisi xüsusi bir paltarda səhnəyə daxil olub, qabaqcadan tə’yin olunmuş bir əhvalatın oxşatmasını göstərirlər, tamaşaçılar isə onların danışıqlarına qulaq asırlar.
 

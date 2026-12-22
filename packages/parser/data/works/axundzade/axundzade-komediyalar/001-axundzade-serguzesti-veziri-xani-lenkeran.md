@@ -543,11 +543,11 @@ bir daş götürüb ata sarı tulladı, daş atın sağ gözünə dəyib tökül
 Indi at məsrəfdən çıxıbdır; diyəsini istirəm, vermir; mənim ilə cəngü
 cədəl edir.
 Xan (ikinci ərizəçiyə). A kişi, belədir?
-I k i m c i ə r i z ə ç i . Başına dönüm, belədir, amma mən qəsdən daş
+İkinci ərizəçi. Başına dönüm, belədir, amma mən qəsdən daş
 atmamışam.
 Xa n . Pərpuc danışma; qəsd olmasa necə daşı götürüb atmaq olar.
 Sənin də atın varmı?
-I k i m c i ə r i z ə ç i . Vardır başına dönüm.
+İkinci ərizəçi. Vardır başına dönüm.
 Xan (əvvəlinci ərizəçiyə). A kişi, sən də get, vur bunun atın bir
 gözün çıxart! "Əssinə bissinin, vəl eynə bil-eyni, vəl-cürufə qisas".4
 Bu şübhəli iş deyil, Səməd bəy, fərraşlardan birini qoş getsin, buları
@@ -580,13 +580,13 @@ vermədiyi yetməz, hələ deyir ki, qan almasaydı dəxi pis olacaqdı; hələ
 genə məndən iddiası var. Dadıma yetiş, başına dönüm!
 Xan (ikimci ərizəçiyə). Cənab həkim, necə qan almasaydın dəxi
 pis olacaqdı?
-I k i m c i ə r i z ə ç i . Xan, başına dönüm, bunun qardaşı möhlik istisqa
+İkinci ərizəçi. Xan, başına dönüm, bunun qardaşı möhlik istisqa
 mərəzinə mübtəla idi. Əgər qan almasaydım, altı aydan sonra
 bişək və şübhə öləcək idi; qan almaqla bu kişinin altı ay ona bica xərc
 və zəhmət çəkməkdən xilas etmişəm.
 Xa n . Cənab həkim, bəs sənin hesabına görə gərək bu kişi genə
 sənə artıq zad bağışlasın?
-I k i m c i ə r i z ə ç i . Bəli, başına dönüm, belədir, əgər insaf eləsə!
+İkinci ərizəçi. Bəli, başına dönüm, belədir, əgər insaf eləsə!
 Xan (bəylərə üzün tutub). Vallah, bilmirəm ki, buların divanını
 necə kəsim? Heç belə çətin davaya rast gəlməmişdim!
 Bəylərdən birisi . Başına dönüm, həkim taifəsinin ehtiramı

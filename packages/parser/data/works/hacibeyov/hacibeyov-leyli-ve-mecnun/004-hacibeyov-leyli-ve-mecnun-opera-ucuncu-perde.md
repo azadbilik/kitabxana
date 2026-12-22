@@ -59,7 +59,7 @@ Gül açılıb, bülbül oxur,
 Gül açılıb, bülbül oxur,
 Gul açılıb, bulbul oxur!…
 
-(Məcnun Leylini və Leyli Məcnunu görüb, bir-birinin üstünə yüyürüb bərk qucaqlaşırlar. Bir-iki saniyə sonra işıq keçir, qaranlıqda q i z l a r L e y l i n i aparırlar, Məcnuntək qalır).
+(Məcnun Leylini və Leyli Məcnunu görüb, bir-birinin üstünə yüyürüb bərk qucaqlaşırlar. Bir-iki saniyə sonra işıq keçir, qaranlıqda qızlar Leylini aparırlar, Məcnuntək qalır).
 
 (Musiqi: rast)
 
@@ -210,7 +210,7 @@ Sən cəhd elə ki, yar ola sənə mayil,
 
 (Musiqi)
 
-(Bu vaxt L e y l i n i n a t a s ı on nəfər yaraqlı ərəblə gəlir. Nofəl onlara deyir:)
+(Bu vaxt Leylinin atası on nəfər yaraqlı ərəblə gəlir. Nofəl onlara deyir:)
 
 Nofəl--
 

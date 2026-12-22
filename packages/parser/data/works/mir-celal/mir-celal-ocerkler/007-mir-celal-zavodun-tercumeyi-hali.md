@@ -54,7 +54,7 @@ Biz "yayıl" komandası aldıqdan sonra gecənin qaranlığında əriyirik. Bir-
 
 Komsomolun trevoqası tam müvəffəqiyyətlə keçmişdir. 9-cu qurultayın tapşırığını zavodun gənc oğulları bir proqram kimi ödəmişlər. Gədəbəy komsomolu Hərbi Komissarlıqdan mükafat bayrağını alır. Lenin komsomolunun sınanmış oğlu Məhəmməd Əlizadə trevoqanm nəticələri haqqında nitq söyləyir, səhnədə alın tərini silərək patrondaşını çıxaran Hüseyn əmini komsomollar əlləri üzərinə qaldırırlar. O bircə dəqiqə danışır:
 
-– Komsomollar! Rəhbərimiz deyən kimi bir qarış yerimizi düşmənə vermərik, biz bu gün gördük ki, hazırsınız. Onu da bilin ki, bizlər, sizin atalarınız, nə qədər qocalsaq, o qədər cavanıq. Bizdə də komsomol q ə lb i var. Biz sosializmi qurmaq üçün hamımız əsgərik...
+– Komsomollar! Rəhbərimiz deyən kimi bir qarış yerimizi düşmənə vermərik, biz bu gün gördük ki, hazırsınız. Onu da bilin ki, bizlər, sizin atalarınız, nə qədər qocalsaq, o qədər cavanıq. Bizdə də komsomol qəlbi var. Biz sosializmi qurmaq üçün hamımız əsgərik...
 
 Tribunadan düşərkən Hüseyn əminin əlini sıxıram. O gülümsəyir.
 

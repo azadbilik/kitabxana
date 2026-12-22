@@ -35,7 +35,7 @@ Maral (gələrək). Dəf’ oldumu?
 Nazlı . Əvət, getdi...
 Maral (Turxan bəyin çıqdığı qapıya yaqlaşaraq). Get-get, Allahın iki ayaqlı bəlası!.. Get ki, gözlərim o bürüşmüş, murdar yüzünü görməsin!.. Qulaqlarım o gönül bulandırıcı səsini eşitməsin (Qapıyı qapar). Ilahi!.. Bən nə günah işlədim ki, böylə
 işgəncələr içində  məhv olub gedəyim!.. (Pəncərədən bağçaya baqaraq sinirli və mütəəssir). Ah, bəxtiyar Humay!
-N a z l  ı . Yaradana qurban olayım!.. Kimini ağladır, kimini güldürür. Bayram (dışarıdan bağırır). Nazlı bacı! Ay Nazlı bacı!..
+Nazlı. Yaradana qurban olayım!.. Kimini ağladır, kimini güldürür. Bayram (dışarıdan bağırır). Nazlı bacı! Ay Nazlı bacı!..
 Nazlı (Marala). Səbirli ol, qızım, əlimizdən nə gəlir?! (Sağ qapıdan çıqar.) Maral (məndilini çıqarıb göz yaşını silmək istərkən bir rəsim düşər, dərhal yerdən alıb həsrətlə baqar, halı dəyişərək). Ah, Arslan! Sevgili Arslan! (Öpərək). Bir daha
 səni görsəydim, ölməzdim. Əvət, hiç olmasa sənin qollarının arasında ölsəydim, yenə məs’ud olurdum.
 Bayram (daxil olaraq, məhrəmanə). Xanım, Arslan bəy gəlmiş...
@@ -63,13 +63,13 @@ Nadir bəy . Zatən o, ta çocuqluqdan bəri açıq və sərbəst olaraq böyüm
 Turxan bəy. Pəki, bu hərəkət şəriətə müvafiqmi ya?
 Nadir bəy . Əlbəttə, ona şübhəmi var?..
 Turxan bəy (acı qəhqəhə ilə). Yanılıyorsun, əzizim, yanılıyorsun...
-Na d i r b  ə y . Bilməm!.. Fəqət bəncə:  şəriət insanların nicat və səadəti için yapılmış bir qanundur. Xalqı təhlikəli uçurumlara yuvarlayan bir qanun isə pək çürük və mə’nasız bir əfsanə deməkdir. Bir də nə islam şüarı, nə türklük səciyyəsi qadınlara “örtün!” deyə,  əsla məcbur etməz və bu hal yalnız e’tiyaddan doğma bir məhkumiyyətdir ki, o da er-gec zail olar.
+Nadir bəy. Bilməm!.. Fəqət bəncə:  şəriət insanların nicat və səadəti için yapılmış bir qanundur. Xalqı təhlikəli uçurumlara yuvarlayan bir qanun isə pək çürük və mə’nasız bir əfsanə deməkdir. Bir də nə islam şüarı, nə türklük səciyyəsi qadınlara “örtün!” deyə,  əsla məcbur etməz və bu hal yalnız e’tiyaddan doğma bir məhkumiyyətdir ki, o da er-gec zail olar.
 Turxan bəy. Pək gözəl, bu şəhirdə Humaydan başqa qız-gəlin yoqmu ya?
 Nadir bəy (mütəbəssim). Dedim ya... bir az sonra həpsini Humaya arqadaş bulursunuz...
 Turxan bəy. Nə demək istiyorsun, Nadir?! Sən dəmi şaşırdın?
 Nadir bəy . Doğrusu, dağ keçisi kibi vəhşi böyümüş bir qadına deyəcək yoq... Lakin sağlam bir tərbiyəyə, sarsılmaz bir  əxlaqa malik olan xanımların açıq gəzməsində hiç bir məhzur görəmiyorum. Bununla bərabər əcnəbilərdə olan mə’nasız sərbəstliyə də əsla tərəfdar deyilim. Hələ onun-bunun qoltuğunda rəqs edən, hər rast gəldiyi adamla qol-qola gəzən bir xanım, bəncə qadınlıq namına böyük bir ləkədir.
 Turxan bəy. Aldanıyorsun, Nadir, aldanıyorsun! Ah, qadınlara hürriyyət ha!? (Acı qəhqəhədən sonra, ciddi və həyəcanlı). Nadir! Nadir! Quyruqlu yıldızlar uğradığı yerləri nasıl zəhərlərsə, nasıl yaqıb-yıqarsa,  əmin ol ki, sərbəst qadınlar da eyni rolu oynayacaq, eyni fəsadı törədəcəkdir.
-Na d i r b  ə y . Fəqət eyicə düşünülürsə, tərbiyəli qadınların törətdikləri fəsad, yaratdıqları fəzilətə nisbətlə hiç dərəcəsindədir.
+Nadir bəy. Fəqət eyicə düşünülürsə, tərbiyəli qadınların törətdikləri fəsad, yaratdıqları fəzilətə nisbətlə hiç dərəcəsindədir.
 Turxan bəy (istehzalı qəhqəhələrlə). Öyləmi?.. Öyləmi?!
 Nadir bəy . Öylə ya... Tariximizin ən şanlı qəhrəmanlarını, ən böyük dahilərini vücuda gətirən, əcəba qadınlar deyil də kimlərdir!?
 Turxan bəy. Əfsus ki, dünyanın ən böyük qəhrəmanları yenə onların lətif vəyumşaq əllərilə məhv olub getmişlər...
@@ -81,7 +81,7 @@ Bayram tez çıqar.
 Qazı . Xayır, zəhmət etməyiniz! (Ara-sıra düşmək üzrə olan gözlüyünü əli ilə tutaraq düşməsinə mane olur).
 Turxan bəy. Pəki, biz bu gəlib-getməkdən nə anladıq?
 Qazı . Fəqət şər’i bir məsələ için gəldim. Yoqsa oturacaq deyilim.
-T u r x a n b  ə y. Nasıl məsələ? Xeyir ola!? Qazı (acı-acı gülərək, heyrətlə). Doğrusu, bu arifanə təcahülünüz pək mə’nidardır!
+Turxan bəy. Nasıl məsələ? Xeyir ola!? Qazı (acı-acı gülərək, heyrətlə). Doğrusu, bu arifanə təcahülünüz pək mə’nidardır!
 Turxan bəy. Əfv edərsiniz, sözünüzdən hiç bir mə’na çıqaramıyorum.
 Qazı . Sübhanallah!.. Şəhirdə bütün ünas-zükur, müslim, qeyrimüslim hər kəsin bildiyi bir işi, siz niçin bilmiyəsiniz?!
 Turxan bəy. Nasıl, əfəndim? Nə imiş, əcəba?
@@ -90,9 +90,9 @@ istiyorsunuz!
 Turxan bəy (sinirli). Rica edərim, hər nə söyləmək istiyorsun, qısa və açıq söylə!
 Qazı (birdən-birə bağıraraq). Nə söyləyim ki, xalqın arasına yeni bid’ət qoyursunuz... Gəlinin islam qızı olduğu halda bir xıristiyandan seçilmiyor (Qayət sinirli). Ah... Ah!.. Müsəlmanlıq böylə gedərsə, çoq sürməz ki, ev-eşiyimiz Lut şəhri
 kibi yerin dibinə keçər!
-N a d i r b  ə y . Əfv edərsiniz, qazı əfəndi!.. Əvvəla, bu, vicdani bir məsələdir. Saniyən, bunu siz bid’ət bildiyiniz halda  ən böyük üləma tamamilə şəriətə müvafiq görüyor.
+Nadir bəy. Əfv edərsiniz, qazı əfəndi!.. Əvvəla, bu, vicdani bir məsələdir. Saniyən, bunu siz bid’ət bildiyiniz halda  ən böyük üləma tamamilə şəriətə müvafiq görüyor.
 Qaz  ı . Kim? Üləmamı?.. (Zəhrxəndə ilə). Bir taqım  şəriət xainləri üləma sırasınamı keçdi?.. Yoqsa sizin kibi sərsəmlərə alət olmuşlar da, onunçünmü?!
-N a d i r b  ə y . Zənn edərsəm həddini çoq təcavüz ediyorsun, bu dərəcə tərbiyəsizliyin lüzumu yoq...
+Nadir bəy. Zənn edərsəm həddini çoq təcavüz ediyorsun, bu dərəcə tərbiyəsizliyin lüzumu yoq...
 Qazı (hiddətlə yerindən qalqaraq). Banamı? Ah, artıq banamı tərbiyəsiz diyorsun?
 Nadir bəy (kəskin). Əvət, söylədiklərinə diqqət etsən, nə dərəcədə ağzı bozuq bir səfil olduğunu anlarsın!..
 Turxan bəy. Nadir! Rica edərim, artıq yetişir...
@@ -101,7 +101,7 @@ Nadir bəy (qəhqəhə ilə gülərək). Alimləri təhqir ediyorsun...
 Qa z  ı . Ah, sapqınlar!.. Azğınlar!..  Şəriət xaini məl’unlar! (Qapıyı şiddətlə qapayıb çıqar).
 Turxan bəy . Xayır, xayır, onda hiç bir qəbahət yoq... Bütün bu rəzalətləri törədən bənim o heysiyyətsiz,  şərəfsiz oğlumdur (Hiddətli və sinirli bir halda bağıraraq). Ah, Cəmil, Cəmil! Allah sana xoş gün göstərməsin...
 Cəmilbəy (şaşırmış bir halda daxil olaraq). Yenə nə var? Nə olmuş?..
-T u r x a n b  ə y. Daha nə olacaq!.. Daha nə olsun ki, dost-düşman içində bizi yerlərə soqdun!
+Turxan bəy. Daha nə olacaq!.. Daha nə olsun ki, dost-düşman içində bizi yerlərə soqdun!
 Cəmilbəy. Bənmi!
 Turxan bəy (nifrətlə). Allahını sevərsən, söylətmə bəni!..
 Cəmilbəy.  Əgər bənim bu  şəhirdə oturmam sizi sıqıyorsa, dəf’ olub getməyə hazırım.
@@ -120,12 +120,12 @@ Cəmilbəy (küskün və sinirli). Əvət, gediyorum, babacığım! Sağlıqda q
 Nadir bəy (Turxan bəyə). Canım, sözü bir az mülayim söyləsəniz, olmazmı ya?..
 Turxan bəy (qızğın). Nadir! Nadir! Artıq bən Cəmil adında evlad tanımıyorum, zərər yoq, dəf’ olub getsin!.. Baba sözündən çıqmaq nə olduğunu  iştə sonra anlar!..
 Bayram (sol qapıdan tez içəri girib Turxan bəyə). Əfəndim,  şəhir hakimi polis göndərmiş, sizi əcələ istiyor.
-T u r x a n b  ə y. Pəki, baqalım bu nə diyor? (Baqıb dışarı çıqar. Bayram da arqasınca gedər. Nadir bəy sinirli və düşüncəli bir halda odada bir aşağı, bir yuqarı gəzinib durur. Bu sırada sağ qapı nazikanə vurulur).
+Turxan bəy. Pəki, baqalım bu nə diyor? (Baqıb dışarı çıqar. Bayram da arqasınca gedər. Nadir bəy sinirli və düşüncəli bir halda odada bir aşağı, bir yuqarı gəzinib durur. Bu sırada sağ qapı nazikanə vurulur).
 Nadir bəy . Kim o?
 Humay (bənzi uçmuş bir halda daxil olaraq). Nadir! Cəmil sizi görmək istiyor, bən də Turxan bəyi vida etməyə gəldim...
 Nadir bəy (şaşqın). Allah, Allah... Nə münasibətsiz hallar! (Qayət qızğın və sinirli). Xocalarımız  şöylə! Ixtiyarlarımız böylə!.. Gənclərimiz öylə!.. Insan düşündükcə qafası dönüyor... Hər tərəfə baqsan ya ifratdır, ya təfrit. Kimsə kimsəyi anlamıyor!.. Kimsə kimsəyi dinləmiyor!.. Nə vəhşilər kibi vəhşiyiz, nə mədənilər kibi mədəni!..
 Humay (məhzunanə).  Əvət, pək doğru,  əfəndim!.. Lakin nə yapmalı!?  (Sağ qapıdan çıqarlar).
-Maral incə, nimşəffaf bir  şal örtünmüş olduğu halda N a z l  ı ilə bərabər daxil olur.
+Maral incə, nimşəffaf bir  şal örtünmüş olduğu halda Nazlı ilə bərabər daxil olur.
 Böyük bir iztirab içində bir şey arar kibi baqınıb durur.
 Nazlı (təlaş ilə). Yenə gözümə pək pərişan görünüyorsun? Nə var? Nə olmuş! Bət-bənizin niçin öylə uçmuş?
 Maral . Bayram nerdə?
@@ -139,9 +139,9 @@ Nazlı (heyrətlə). Nerəyə?
 Maral (məhcub). Ah... Arslan bəyə söz verdim, könül verdim...
 Nazlı (şaşqın). Nasıl?! Qoşulub qaçmaqmı?
 Maral (titrək səslə). Əvət.
-N a z l  ı (mülayimətlə). Maral! Maral!.. Həyat beş günlükdür, fəqət namu...s!  Namus əbədidir!
+Nazlı (mülayimətlə). Maral! Maral!.. Həyat beş günlükdür, fəqət namu...s!  Namus əbədidir!
 Maral (mütəəssir). Of, aman, yarəbbi!
-N a z l  ı (kəskin). Maral! Yavrum! Allahın əmri... Peyğəmbərin şəriəti... ayaqlar altına alınmaz, qızım! Anlayormusun? Hələ bunu cəllad sifətli Turxan bəy duyarsa, inan ki, səni əsla sağ bıraqmaz!
+Nazlı (kəskin). Maral! Yavrum! Allahın əmri... Peyğəmbərin şəriəti... ayaqlar altına alınmaz, qızım! Anlayormusun? Hələ bunu cəllad sifətli Turxan bəy duyarsa, inan ki, səni əsla sağ bıraqmaz!
 Maral (sinirli). Ah,  şimdiyə qadar öylə bir nəzakətdə bulunsaydı, daha məmnun olurdum!
 Nazlı . Uf, yavrum!
 Maral . Söylə, Allah için söylə! Əcəba xain bir cəllad əlində qəhr olmaq, şəriətə itaətmi deməkdir?

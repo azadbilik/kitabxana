@@ -212,7 +212,7 @@ Həmin belə günlərdən birində sizi Nizami küçəsinin sol tərəfindəki b
 
 – Dünən səndən nəyi soruşdular?
 
-– O k ty ab r silahlı üsyanını. Başlamışdım, danışırdım ki, dedi: "Keç o biri suala!"
+– Oktyabr silahlı üsyanını. Başlamışdım, danışırdım ki, dedi: "Keç o biri suala!"
 
 – Mənə konstitusiya düşmüşdü. Maddə-maddə soruşurdu.
 

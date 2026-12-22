@@ -20,7 +20,7 @@ Qurbanəli, Niyazəli, Ağakişi, Hacı  Abdulla--kəndin mütəşəxxis adamlar
 Koxa--kəndin yüzbaşısı.
 Ömər--Hacı Abdullanın böyük oğlu, oxumuş cavan, çərkəzi libasda.
 Vəli--Hacı Abdullanın kiçik oğlu.
-Ə H m ə d--Hacı Abdullanın nökəri.
+Əhməd--Hacı Abdullanın nökəri.
 Bir neçə kənd adamları--Məhəmməd ağanın  yanına ərizə yazdırmağa gələnlər.
 Yetər--Hacı Abdullanın övrəti, 40 yaşında, çöl libasında.
 Gülpəri--Qurbanəlinin övrəti, 40 yaşında, çöl libasında.

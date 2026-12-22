@@ -31,7 +31,7 @@ Pirverdi. Xeyr, xeyr! Mən idim!
 İsmayıl. Elədi, əvvəl Pirverdi vurdu, ondan sonra Vəli.
 Vəli. Amma mənim qılıncımda da hünər var, ha! Vuran kimi başı düşdü.
 Şəmil. Elə şeylər çox olacaqdır; min elə cuhud öləcək. Amma görək axırımız nə olacaqdır.
-P i r v e  rdi. Qorxma, inşaallah ki, axırımız da yaxşı olar. Ölsək də igidliklə öləcəyik.
+Pirverdi. Qorxma, inşaallah ki, axırımız da yaxşı olar. Ölsək də igidliklə öləcəyik.
 Mənsur. Doğrudan, görəsən biz öləndən sonra bizə yanan olacaqmı?
 İsmayıl. Necə olmaz, ay sağ olmuş? Bir adam ki, igid ölə, ona yanmazlarmı? Vəli, sən allah, de görək, bizim bu günə düşməyimizin səbəbi çoxdu, sənə nə oldu ki, qaçaq oldun?
 Vəli. Sizinkinə səbəb nə oldu?
@@ -56,7 +56,7 @@ Pirverdi. Allahı sevirsən, qoy görək! Hərgah mən belə bilsəydim sən bun
 Mənsur (tərəfə). Evi yıxılmışın gözünü qan örtübdür.
 İsmayıl (Şəmilə). Durun, yaxşısı budur gedək. Burda bunun xatası var.
 Şəmil. Durun gedək, mən gedirəm. (Hamı durub getməkistəyir, amma Vəli istəmir.)
-İ s m a i ı l. A Vəli, sən mənim canım, dur gedək. Burda qalmağın xatası var.
+İsmayıl. A Vəli, sən mənim canım, dur gedək. Burda qalmağın xatası var.
 Vəli. Gedirsiniz, siz gedin. Mən gərək qardaşım Ömərə göstərəm ki, qardaşlıq necə olar. (Hirslənir.) Ax, ax!...  Ax! (Vəlini tutub çəkirlər, eşikdə.) Ay Əhməd! Gələndə Ömər ağana deyərsən ki, çox xoşbəxt adamdır, əgər görsəydim, mən bilərdim ki, nə eliyərdim.
 
 İKİNCİ GƏLİŞ
@@ -136,7 +136,7 @@ Məhəmməd  ağa. Gədə hardan bilir?
 Ömər. Yoldaşları ilə bu gün buraya gəlibmişlər. Hənuz bu  qəsd ilə ki, məni evdə tapıb öldürsünlər.
 Məhəmməd  ağa. Buraya gəlibmişlər?! (Təəccüb edir.) Pərvərdigara! (üzünü xalqa tutur.) Gör, insan da bu məqamaçatarmış!...  Ya rəbb! Görəsən, bundan da yaman dəhşətli  zəmanə olacaqdırmı?
 Ömər (Məhəmməd ağanın yanına gəlir). Mən bir cana borcluyam; özümdən fikir etmirəm. Ancaq mənim heyfim atama, anama gəlir ki, məndən sonra sağ qalsalar, hər divanənin ucundan böyük bəlalara giriftar olacaqlar.
-M ə h ə m m  ə d  ağa (hirslənir). Onların borcudur yaman günlər görmək, zira ki, bunun bu tövr insafsız hərəkətlərinə səbəb ata və ananın tərbiyəsidir.
+Məhəmməd ağa (hirslənir). Onların borcudur yaman günlər görmək, zira ki, bunun bu tövr insafsız hərəkətlərinə səbəb ata və ananın tərbiyəsidir.
 Ömər. Doğru buyurursunuz. Oğulun yaxşı, pis olmağı ata və ananın tərbiyəsinə bağlıdır. Amma bunlarda da günah yoxdur. Çünki onların qanacaqlarına görə tərbiyə belə lazımdır. Mənim fikrimcə, günah bir mənim ata və anamda deyil, bəlkə müsəlman millətinə yol göstərənlərdədir. Bunlar insana ən lazım olan qanunları buraxıb, cüzvi qanunlar ilə başını tovluyublar. Millət isə mədəniyyətdən uzaq düşüb. Yaman bir halda bulunur. Bu tövr bədbəxtlik hər millətin içində olubdur, amma onlar bizdən tez anlayıb oxumağın dalınca gediblər və bu tövr bəlalardan xilas olublar.
 Məhəmməd  ağa. Bircə deyin görüm, nə səbəb Vəli sizinlə ədavət başlayıbdır.
 Ömər. Mənimlə ədavətinin səbəbi odur ki, onun düşmənini mən öldürmürəm. Bu barədə də kərrat ilə mənə sifarişgöndəribdir. Amma mən cavab vermişəm ki, mən heyvan deyiləm. (Əyləşir.)
@@ -145,7 +145,7 @@ Məhəmməd  ağa (tərəfə). Gəl bundan sonra insana inan! Bir ata-ananın ba
 Məhəmməd  ağa (əyləşir). Axı, mən necə hirslənməyim ki, gözüm görə-görə insan heyvan dərəcəsinə çatıbdır.
 Ömər. Zərər yoxdur. Məşhur məsəldir deyirlər: "yaxşılıq elə at dəryaya, balıq bilməsə, xalıq bilər". İndi mən də əlimdən gəldiyi yaxşılığı edəcəyəm.
 Hacı  Abdullanın  səsi. Ay Əhməd! Ay Əhməd!
-Ö m ə p. Gəldilər. (Ayağa durur.) Siz əyləşin, mən gedim yerbəyer edim. (Dişqarı çıxır.)
+Ömər. Gəldilər. (Ayağa durur.) Siz əyləşin, mən gedim yerbəyer edim. (Dişqarı çıxır.)
 Məhəmməd  ağa (ayağa durur). Həqiqət, Ömər mənim heyfimə gəlir. Özü nəhayətdə qanacaqlı, mərifətli oğlandır. Doğrudur, Ömərin başına bir iş gəlsə, biçarə qocalar tövrbətövr bəlalara giriftar olacaqlar. (Fikrə gedir.)
 
 ALTINCI GƏLİŞ

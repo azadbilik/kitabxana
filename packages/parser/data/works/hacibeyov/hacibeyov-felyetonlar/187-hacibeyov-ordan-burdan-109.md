@@ -27,7 +27,7 @@ Maarif vəziri. Allah atana rəhmət eləsin! Bax əsil söz budur ki, bu kişi 
 
 Arxangelski. Mən onu-bunu bilmirəm, mini min söz desin, amma bizim işimiz işkolsuz tutmayacaqdır. Nə deyərsiniz, mən ölüm?
 
-H o m i n s k i. Əgər bildiniz firəng qoşununu kim basdı? Nemeslərin uçitelləri. Ona görə bizə lazımdır nə? İşkol!
+Hominski. Əgər bildiniz firəng qoşununu kim basdı? Nemeslərin uçitelləri. Ona görə bizə lazımdır nə? İşkol!
 
 Krılov. Zarafat oyanda dursun, işkolsuz işimiz fırıqdır.
 
@@ -47,7 +47,7 @@ Qlepovski. Bağışlayın, elə indi də Urusiyətdə “ağa deyir sür dərəy
 
 Sədri - məclis. Kimdən qorxursan adə, heç oturub eləmə, de qurtar sözünü.
 
-Pruşkeviç, Q l e p o v s k i və bir də S a z a n o v i ç. Di hünəri var, danışsın görək!
+Pruşkeviç, Qlepovski və bir də Sazanoviç. Di hünəri var, danışsın görək!
 
 Sədri - məclis. Ay camaat, istəyirəm Pruşkeviçi, Qlepovskini və Sazanoviçi qovalıyam bayra, nə deyirsiniz?
 
@@ -55,7 +55,7 @@ Hamı biryerdə. Ay, nə bir yaxşı iş elərsən! Sən öləsən böyük savab
 
 Sədri - məclis. Adə, Pruşkeviç və Qlepovski və Sazanoviç, Siz nəsiniz? Bu saat durun rədd olun burdan.
 
-Pruşkeviç, Q l e p o v s k i və S a z a n o v i ç. Yaxşı kamança çalırsan, amma heyif ki, səsi çıxmır.
+Pruşkeviç, Qlepovski və Sazanoviç. Yaxşı kamança çalırsan, amma heyif ki, səsi çıxmır.
 
 Məclis əhlindən biri. Üzünüz tökülsün, ay balam.
 

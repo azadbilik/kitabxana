@@ -93,7 +93,7 @@ Hey, sən söylə, sən söylə, sən söylə hey!…
 
 (Musiqi)
 
-Hamı Əsli ilə durub içəri daxil olurlar. Səhnədə heç kəs qalmır by halda K ə r ə m ilə S o f i o biri tərəfdən çıxıb bağçaya gəlirlər.
+Hamı Əsli ilə durub içəri daxil olurlar. Səhnədə heç kəs qalmır by halda Kərəm ilə Sofi o biri tərəfdən çıxıb bağçaya gəlirlər.
 
 Sofi (bayatı-Şiraz)--
 

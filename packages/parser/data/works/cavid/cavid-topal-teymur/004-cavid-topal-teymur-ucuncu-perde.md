@@ -18,7 +18,7 @@ Bursada Yıldırım Bayazid sarayında süslü bir salon. Gecə... hər tərəf 
 Nazim (diksinir, qızar, Cücəyi yaqalamaq istər). Ah, azğın Cücə! Sapqın Cücə!
 Cücə (qaçar, bir guşədə istehzalı qəhqəhələrlə hoplayaraq). Əfv edərsin, Nazim ağa! Bən Cücə, sən qara qurbağa...
 Nazim (daima sözləri ərəb şivəsinə uyğun bir tərzdə çəkərək, qızğın bir tevr ilə). Allah, allah! Sən artıq hədyan ediyorsun.
-C ü c  ə. Rica edərim ağzını bozma! Qarşındakı Cücə deyil, bəlkə cihangir bir xaqandır.
+Cücə. Rica edərim ağzını bozma! Qarşındakı Cücə deyil, bəlkə cihangir bir xaqandır.
 Nazim. İstər xaqan ol, istər şeytan. Ancaq həddini aşma, anladınmı?
 Cücə (sırıtaraq). Bağışla, Nazim ağa, azcıq sapıtdım.
 Nazim. Allah, allah! Bir boyuna baq da, utan, adəta mətbəx davşanlarına bənziyorsun.
@@ -35,9 +35,9 @@ Nazim.  İstəməm, rədd ol! (Ətrafa baqır, təlaş ilə). Ah, iştə Sultan 
 Cücə (baqar, istehzalı gülüşlə). Əvət, Serb kralının həmşirəsilə itaətli qulu Yıldırım Bayazid!
 Nazim (şaşqın və qızğın). Allah, allah! Hiç Sultan əfəndimizə qul denirmi? Halbuki o, yer yüzündə zilli-allah sayılır.
 Cücə. Əvət, sənin kibi uzunqulaqların bərəkətindən...
-İstehzalı qəhqəhələrlə çəkilir. Nazim arqasınca heyrətlə baqıb durur. Şu halda Y ı l d ır ı m l a  Meliça gəlir. Nazim əyilir.
+İstehzalı qəhqəhələrlə çəkilir. Nazim arqasınca heyrətlə baqıb durur. Şu halda Yıldırımla  Meliça gəlir. Nazim əyilir.
 Meliça. Aman əfəndim, yenə nə olmuş? Pək rahatsız görünüyorsun?
-Y  ı l d  ı r  ı m. Bu gün yemək yeyirkən fəzlə şərab içdim də qafam bir dağ qadar ağırlaşmış...
+Yıldırım. Bu gün yemək yeyirkən fəzlə şərab içdim də qafam bir dağ qadar ağırlaşmış...
 Meliça. Başdakı şərab ağrısını yenə şərab çıqarır. (Ərəbə). Nazim ağa! Bir az şərab gətir. Hanı ya, Serbistandan bənim adıma göndərilmiş şərablardan olsun.
 Yıldırım. Bir də sədri-əzəm paşa gəlmişsə, xəbər ver!
 Nazim. Baş üstünə. (Əyilir çıqar).
@@ -51,22 +51,22 @@ Meliça. Əvət, o pək eyi adam. Ona qarşı bir qardaş kibi hörmət bəslər
 Yıldırım. Əleykümsəlam! Buyurun, baqalım niçin gecikdiniz?
 Əlipaşa. Topal Teymurun dünkü məktubuna cavab yazıyordum.
 Yıldırım. Nasıl yazdınız?
-Ə l i p a  ş a. Əmr etdiyiniz kibi. Əvvəlki məktubumuza nisbətlə daha soyuq, daha qızğın. (Qoltuq cibindən çıqarır, təqdim edər). Mütaliəsi arzu buyurulursa, iştə!
+Əli paşa. Əmr etdiyiniz kibi. Əvvəlki məktubumuza nisbətlə daha soyuq, daha qızğın. (Qoltuq cibindən çıqarır, təqdim edər). Mütaliəsi arzu buyurulursa, iştə!
 Yıldırım. (məktubu açır, aşırı dərəcədə gözlərinə yaqlaşdırır). Əvət, pək gözəl.
 Əlipaşa (ətrafa). Hərif gerçəkdən kor. Az qalır ki, məktubu gözlərinə yapışdırsın. (Yıldırıma). İnsaf eyi bir şeydir, əfəndim, gör bizdən kimi istiyor. Hiç Qaraqoyunlu əmiri kibi xeyirxah bir  şəxs ona təslim edilirmi? Halbuki Qara Yusif, yaxud Sultan  Əhməd Cəlayir bizim ən yaqın dostlarımızdır.
 Meliça (heyrətlə). Aman, ya rəbbi! Şu Teymur da pək şımarıq hərif.
-Y  ı l d  ı r  ı m. (mütaliəyə dəvam ilə). Zərər yoq, nə qadar  şımarırsa o qadar ağır cavablar alır.
+Yıldırım. (mütaliəyə dəvam ilə). Zərər yoq, nə qadar  şımarırsa o qadar ağır cavablar alır.
 Meliça (ətrafa). Zavallı Yıldırım! Kor olduğunu bütün cihana e’lan edəcək. (Yıldırıma). Aman, əfəndim, gözlərinizi mə’nasız şeylərlə yormayınız.
 Yıldırım. (Əli paşaya). Pək xoşuma getdi, əvət Teymura layiq bir cəvab.
 Bu sırada Nazim digər bir xidmətçiylə bərabər üzəri şərab, məzə və gül dəməti ilə süslü bir masa gətirir. Xidmətçi çıqar.
 Əlipaşa. Rica edərim Teymuru bıraqınız, bunları buraya niçin gətirdilər?
 Yıldırım. Təbii, içilmək için.
-Ə l i p a  ş a (qədəhləri doldurur, Meliçaya). Müsaidənizlə, yarım sərxoş isəm də, şövkətli Sultanımın ən sevgili hərəmi şərəfinə bir qədəh içmək istərim. Var olsun Meliça həzrətləri! İçərlər.
+Əli paşa (qədəhləri doldurur, Meliçaya). Müsaidənizlə, yarım sərxoş isəm də, şövkətli Sultanımın ən sevgili hərəmi şərəfinə bir qədəh içmək istərim. Var olsun Meliça həzrətləri! İçərlər.
 Meliça. Doğrusu səmimiyyət və nəzakətiniz bəni heyran ediyor.
-Y  ı l d  ı r  ı m. Əvət, Əli paşa əmsalsız bir vücuddur. (Əli paşaya). İşrət xüsusunda sevgili Meliça bana ilk rəhbər isə, sən də ikinci müəllimsin. Nə yapalım, şərab dinimizcə günah isə də, amma nəş’əli bir günahdır.
-Ə l i p a  ş a. Bəncə ibadət də lazım, işrət də. Tövbə qapısı daima açıqdır. (Təkrar qədəhləri doldurur).
+Yıldırım. Əvət, Əli paşa əmsalsız bir vücuddur. (Əli paşaya). İşrət xüsusunda sevgili Meliça bana ilk rəhbər isə, sən də ikinci müəllimsin. Nə yapalım, şərab dinimizcə günah isə də, amma nəş’əli bir günahdır.
+Əli paşa. Bəncə ibadət də lazım, işrət də. Tövbə qapısı daima açıqdır. (Təkrar qədəhləri doldurur).
 Meliça. Siz diplomatlar  şərabı da  şəriətə uydurub öylə içərsiniz.. Bana qalırsa şərabda hiç bir günah yoq; baxüsus Serbistan şərabı olursa!
-Ə l i p a  ş a (nəş’əli və mə’nalı bir tevr ilə). Əvət, baxüsus Serbistan  şərabı olursa. (Qədəhi qaldırır). Yaşasın şanlı Yıldırım Bayazid!..
+Əli paşa (nəş’əli və mə’nalı bir tevr ilə). Əvət, baxüsus Serbistan  şərabı olursa. (Qədəhi qaldırır). Yaşasın şanlı Yıldırım Bayazid!..
 Yıldırım. Var ol, paşa həzrətləri!
 (İçərlər. Meliça bir yutum içər, qədəh dolu qalır).
 Əlipaşa. Hanı ya, bizim Cücə nerdə? O hər aqşam məşhur bir hökmdar qiyafətində çıqardı.
@@ -94,7 +94,7 @@ Nazim (şaşqın, ətrafa). Allah, allah!
 Yıldırım. Əvət, iştə Cücə bir dahi!
 Əlipaşa. Daha doğrusu dahi bir Cücə.
 Yıldırım. Sonra... Daha sonra?
-C ü c  ə. Bən devlətimi təhəmmül və mürüvvətlə idarə etdim. Xəlqi ümid ilə qorqu arasında tutdum. Bir çoq nifaqlara rast gəldim, əziyyət və möhnətlər çəkdim, acı sözlər vətöhmətlər eşitdim. Fəqət bəni tənqid edən  şımarıq, qəlbi kor cahillərə əhəmiyyət belə vermədim. Yalnız çalışdım, təşəbbüs və fəaliyyətimlə hər kəsi susdurmağa müvəffəq oldum. Hər işdə vətəndaşlarımla müşavirə etdim. Xain və fitnəçi vükəlayı yanıma uğratmadım. Daima məiyyətimdə əsalət və  nəcabət,  əqil və  kəyasət aradım. Daima ordu və  rəiyyətin  əhvalını eyiləşdirməyə çalışdım.
+Cücə. Bən devlətimi təhəmmül və mürüvvətlə idarə etdim. Xəlqi ümid ilə qorqu arasında tutdum. Bir çoq nifaqlara rast gəldim, əziyyət və möhnətlər çəkdim, acı sözlər vətöhmətlər eşitdim. Fəqət bəni tənqid edən  şımarıq, qəlbi kor cahillərə əhəmiyyət belə vermədim. Yalnız çalışdım, təşəbbüs və fəaliyyətimlə hər kəsi susdurmağa müvəffəq oldum. Hər işdə vətəndaşlarımla müşavirə etdim. Xain və fitnəçi vükəlayı yanıma uğratmadım. Daima məiyyətimdə əsalət və  nəcabət,  əqil və  kəyasət aradım. Daima ordu və  rəiyyətin  əhvalını eyiləşdirməyə çalışdım.
 Yıldırım. Ya şu tökdüyün qanlara, şu qopardığın tufanlara nə mə’na verəlim?
 Cücə. Bən həqq və ədalət nümayəndəsiyim. Əgər bir məmləkətdə zülm və istibdad güclənirsə, kənardan baqıb duramam. Xəlqin əmniyyəti için zülmün kökünü qazımaq və o məmləkəti uslandırmaq istərim. Iştə buna görədir ki, Xorasana girdim, bütün Iranı
 devirdim, Moskof tərəflərini sardım, Hindistana vardım. Əvət, bənim böyük Teymur... Bənim sarsılmaz imperator!.. Masqaralarda istehzalı qəhqəhələr.
@@ -114,8 +114,8 @@ Nazim. Hazır! (Əyilir, çıqar).
 Əlipaşa. Pək mədh ediyorlar. Ərəblərin rəqsləri də iqlimləri kibi atəşlidir.
 Yıldırım. Əvət, gerçəkdən pək atəşli.
 Meliça (istehzalı təbəssümlə). Saqın, Paşa həzrətlərini yaqmasın! Doğrusu, pək şaşırıyorum. Sarayda serb və macar, rum və bolqar rəqqasələri dururkən bir də şamlı qızına nə ehtiyac vardı?
-Y  ı l d  ı r  ı m. Sənət və gözəllik hər kəsin kəndi zevqilə ölçülür. Saray rəqqasələri başqa, şamlı qızı isə daha başqadır.
-Ə l i p a  ş a.  Əvət, gönül nəyi sevərsə, o, gözəldir. (Ərəb musiqisilə ərəb rəqsi başlanır, şamlı qızının gəldiyini görüncə.) İştə atəşli baqışlar!
+Yıldırım. Sənət və gözəllik hər kəsin kəndi zevqilə ölçülür. Saray rəqqasələri başqa, şamlı qızı isə daha başqadır.
+Əli paşa.  Əvət, gönül nəyi sevərsə, o, gözəldir. (Ərəb musiqisilə ərəb rəqsi başlanır, şamlı qızının gəldiyini görüncə.) İştə atəşli baqışlar!
 Nazim (rəqs bitdikdə rəqqasənin süzülüb getdiyini görüncə kəndini alamıyaraq şaşqın və coşqun bir səslə.) Allah, allah! Bu nə məlahət! Bu nə lətafət!
 Yıldırım. (mültəfit olaraq gülər). Nə oluyorsun, yahu! Pəkmi xoşuna getdi?
 Nazim (niyazkar). Aman, sultanım, qüsurə baqmayınız.
@@ -133,12 +133,12 @@ Yıldırım. Yenəmi sən?
 Cücə. Nə yapayım, məclis boş qalmaz a... Bu yerdən mələk çəkilincə şeytan girməli.
 Əlipaşa. Əhsən, əhsən! Cücə bu aqşam dəhşətdir, dəhşət!
 Yıldırım. Haydı, al, mələyin içdiyi şu qədəhi yuvarla!
-C ü c  ə (qədəhi alır). Yaşasın həşmətli Serb kralının həmşirəsi Meliça! (Şərabı burnunun üzərindən dökü verir.)
-Y  ı l d  ı r  ı m. Nə yapıyorsun  şaşqın hərif! Sən hənuz  şərab içməsinidəmi öyrənəmədin?
-C ü c  ə  (Yıldırımı  mə’nalı baqışlarla süzərək). Bən  əşirətdən yetişmə bir çoban oğluyum. Nə etməli, şimdiyə qadar ancaq qımız və ayran içməsini öyrənə bildim.
+Cücə (qədəhi alır). Yaşasın həşmətli Serb kralının həmşirəsi Meliça! (Şərabı burnunun üzərindən dökü verir.)
+Yıldırım. Nə yapıyorsun  şaşqın hərif! Sən hənuz  şərab içməsinidəmi öyrənəmədin?
+Cücə  (Yıldırımı  mə’nalı baqışlarla süzərək). Bən  əşirətdən yetişmə bir çoban oğluyum. Nə etməli, şimdiyə qadar ancaq qımız və ayran içməsini öyrənə bildim.
 Yıldırım. (ətrafa). Acı bir kinayə!
 Cücə. Şu yaqınlarda bir serb qızı alacayım, iştə o zaman şərab içməsini də ondan öyrənirim. (Əli paşayı mə’nalı bir baqışla gözdən keçirir.) Hətta bir taqım siyasilər kibi, namaz qılarkən belə sərxoşluqdan vaz keçməm.
-Ə l i p a  ş a (ətrafa). Ah, bəni təhqir ha? (Cücəyə, sinirli)  Şımarıq hərif, sən artıq həddini aşıyorsun.
+Əli paşa (ətrafa). Ah, bəni təhqir ha? (Cücəyə, sinirli)  Şımarıq hərif, sən artıq həddini aşıyorsun.
 Yıldırım. Zərər yoq, o bu gün pək nəş’əlidir, xatirini qırma! Yalnız səninlə deyil, bənimlə də əyləniyor (Cücəyə.) Bana baq, Cücə! Bənmi eyi hökmdarım, Teymurmu?
 Cücə. Aman verilirmi?
 Yıldırım. Söylə!
@@ -157,7 +157,7 @@ Nazim kəndisini bəkləyən xidmətçilə bərabər dərhal işrət masasını 
 Əlipaşa. Gələn kimdir əcəba?
 Yıldırım. Teymurun adamlarından üç nəfər casus yaqalamışlar.
 Əlipaşa. Kim bilir, bəlkə casus deyil də əhli-namusdur.
-Y  ı l d  ı r  ı m. Zənn etməm, hiç zənn etməm. (Qızğın.) Ah, azğın hərif, bir tərəfdən elçi göndəriyor, bir tərəfdən casus...
+Yıldırım. Zənn etməm, hiç zənn etməm. (Qızğın.) Ah, azğın hərif, bir tərəfdən elçi göndəriyor, bir tərəfdən casus...
 Bu sırada iki silahlı yeniçəri mühafizəsi altında Orxan, Olqa və Dəmirqaya daxil olur.
 Yıldırım. Teymur casusları sizmisiniz?
 Orxan . Əvət, öylə diyorlar.
@@ -186,8 +186,8 @@ Yıldırım. Xayır, həpsinin boynu vurulmalı! Artıq Topal həddini keçiyor.
 Yıldırım. (qızğın). Əvət vurulur, bən əmr edərsəm vurulur.
 Əlipaşa. Hiç olmasa bu hökmün icrasını yarına bıraqmal.
 Yıldırım. (daha qızğın). Yetişir, iltimasa hacət yoq...
-Bu sırada Nazim gəlir, c ə l l a d və i k i y e n i ç ə r i l ə bərabər  Sobutay daxil olur.
-Y  ı l d  ı r  ı m. (Sobutaya). Bana baq, bunları tanıyormusun? Doğru söylə, yoqsa ən yüngül cəza ölümdür.
+Bu sırada Nazim gəlir, cəllad və iki yeniçəri ilə bərabər  Sobutay daxil olur.
+Yıldırım. (Sobutaya). Bana baq, bunları tanıyormusun? Doğru söylə, yoqsa ən yüngül cəza ölümdür.
 Sobutay. Sobutay nə yalan söylər, nə də ölümdən qorqar.
 Yıldırım. (sinirli və qızğın). Sözümə cəvab ver, bunları tanıyormusun?
 Sobutay. (kinli və əzəmətli bir baqışla Orxanı süzərək). Türküstanda tanırdım, fəqət osmanlı paytaxtında xayır...
@@ -201,17 +201,17 @@ Sobutay. (acı və istehzalı təbəssümlə). Daha doğrusu Teymur sarayını s
 Yıldırım. (Sobutaya). Sən sus! (Yeniçərilərə.) Şunu kəndi odasına götürün. (Əli paşaya.) Dəminki məktubu da ver, Teymura götürsün.
 Sobutay verilən məktubu alır, yeniçərilərlə bərabər çıqar.
 Əlipaşa. Artıq məsələ aydınlaşdı.
-Y  ı l d  ı r  ı m. Xayır, daha var. (Dəmirqayaya.) Sən söylə! Dəmin gizli səbəb diyordun, o nə imiş?
+Yıldırım. Xayır, daha var. (Dəmirqayaya.) Sən söylə! Dəmin gizli səbəb diyordun, o nə imiş?
 Dəmirqaya. Daha gizli bir şey qaldımı ya? (Olqaya işarətlə.) Zatən həpsini açıb dökdü.
 Yıldırım. Gizli səbəb yalnız onun dediklərimi?
 Dəmirqaya. Daha nə olacaq, hiç qadınla səfərə çıqılırmı? Nəmə lazım, kəndi işləri...
-Y  ı l d  ı r  ı m. (qızğın). Nəmə lazım, nəmə lazım! Südəmər çocuqlar kibi iki sözdən fəzlə bir şey bilməz. (Cəllada.) Haydı, ilk öncə bunu dəf’ et. (Cəllad hazırlanır.)
+Yıldırım. (qızğın). Nəmə lazım, nəmə lazım! Südəmər çocuqlar kibi iki sözdən fəzlə bir şey bilməz. (Cəllada.) Haydı, ilk öncə bunu dəf’ et. (Cəllad hazırlanır.)
 Olqa. Ah!..
 Orxan (kəskin). Xayır. Bu həqsizlikdir. O dilsiz və düşüncəsiz bir zavallıdır.  Əsil e’dam ediləcək bənim, bən...
 Yıldırım. Cəsarət səni məğrur ediyor (Cəllada.) Pəki, əvvəl onu susdur.
 Olqa. Aman,  əfəndim, mərhəmət, mərhəmət! (Şiddətli  ıçqırıqlarla ağlar, Sultanın ayaqlarına qapanır.)
 Orxan (şiddətli və istehzalı qəhqəhələrlə gülərək). Zavallı qızcığaz! Sən həqli imişsin. Ah, Teymur, Teymur!..
-Y  ı l d  ı r  ı m. (vəzifəsini bitirmək istəyən cəllada). Dur,  əl saqla! (Orxana). Niçin güldün, niçin Teymuru xatırladın?
+Yıldırım. (vəzifəsini bitirmək istəyən cəllada). Dur,  əl saqla! (Orxana). Niçin güldün, niçin Teymuru xatırladın?
 Orxan . O bənim biləcəyim iş, sən yalnız e’dam etdirə bilirsin.
 Əlipaşa. Xayır, bu səbəbsiz deyil.
 Olqa. (başını qaldırır. Göz yaşını silərək.) Ah, səbəbini bən söylərim.
@@ -225,7 +225,7 @@ Olqa. Ah, kölgəniz əskik olmasın.
 Orxan . Lakin, bir rica etmək istərdik.
 Yıldırım. Söylə.
 Orxan . Məsələ yalnız bağışlanmaqla bitmir. Biz artıq Teymur məmləkətinə dönəməyiz, sədaqətimizə qarşı şübhə edildiyindən təbii burada qalacağımız da  şübhəli. Əgər müsaidə buyurulursa Mısır-Şam tərəflərinə keçəriz. Orda bizi himayə edənlər bulunur.
-Y  ı l d  ı r  ı m. (məmnun təbəssümlərlə yerindən qalqar). Xayır, hiç bir yerə getməyəcəksiniz. Siz bənim oğlum, bu da qızımdır. Hər üçünüzün sədaqətinə şübhəm qalmadı. Haydı, Nazim ağa! Söylə, bir dairə ayırsınlar, misafirlərə ehtiram lazım.
+Yıldırım. (məmnun təbəssümlərlə yerindən qalqar). Xayır, hiç bir yerə getməyəcəksiniz. Siz bənim oğlum, bu da qızımdır. Hər üçünüzün sədaqətinə şübhəm qalmadı. Haydı, Nazim ağa! Söylə, bir dairə ayırsınlar, misafirlərə ehtiram lazım.
 Nazim cəllad ilə bərabər çıqar.
 Orxan (arqadaşlarilə bərabər əyilir). Təşəkkür edəriz.
 Yıldırım. Sədaqətiniz dərəcəsində mükafat görəcəksiniz. (Əli paşa ilə məclisi tərk edir).

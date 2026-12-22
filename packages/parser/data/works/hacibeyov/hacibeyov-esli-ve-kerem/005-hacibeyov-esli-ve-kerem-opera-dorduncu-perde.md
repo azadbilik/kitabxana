@@ -53,7 +53,7 @@ Dərdli Kərəm sizdən sorar,
 Altı qızlar, altı qızlar!
 
 Qızlardanbiri--Siz kimsiniz və bizlərdən nə istəyirsiniz?
-S o f I--Ey gözəl qızlar, sizin bu şəhərə bir keşiş gəlib, öz qızı ilə olur, söyləyin bizə, allah eşqinə, o keşiş harada olur?
+Sofi--Ey gözəl qızlar, sizin bu şəhərə bir keşiş gəlib, öz qızı ilə olur, söyləyin bizə, allah eşqinə, o keşiş harada olur?
 Qızlardanbiri--Bildim hansı keşişdir, bax, o keşiş bu evdə olur, bu evdə. (Qızlar gedirlər).
 
 (Musiqi)
@@ -405,4 +405,4 @@ Yanaram, yanaram, Əslim, yanaram, yanaram, hey!…
 
 ikən pərdə yavaş-yavaş enir.
 
-P Ə R D Ə
+PƏRDƏ

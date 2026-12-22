@@ -17,7 +17,7 @@ status: DRAFT
 1. Həzrət Əşrəf — hakim, 55 yaşında.
 2. Hacı Nayib-- (hakimin müavini), 45 yaşında.
 3. Hacı Məhəmmədəli fərş füruş — dövlətli tacir, 50 yaşında.
-4. H a c ı X u d a v e r d i Ş ü r ə k a --dövlətli tacir, 50 yaşında.
+4. Hacı Xudaverdi Şürəka --dövlətli tacir, 50 yaşında.
 5. Hacı Cəfər Kompani-- dövlətli tacir, 50 yaşında.
 6. Doktor Lalbyuz-- (həmişə gözündə eynək), 55 yaşında.
 7. Fərraş Şimrəli --30 yaşında.

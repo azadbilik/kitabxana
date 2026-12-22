@@ -67,7 +67,7 @@ Yalçın
 (qızğın)
 Bıraq!..
 
-Z ə b t i y y ə m ə’ muru
+Zəbtiyyə mə’muru
 Azğınlar!
 
 İsyançılar
@@ -127,7 +127,7 @@ Alçaq!
 (Valiyə)
 Yarın sən də izlərsin bizi.
 
-Z ə b t i y y ə m ə’ muru
+Zəbtiyyə mə’muru
 (qırbacla vurur)
 Haydi!
 (Onları aparır)

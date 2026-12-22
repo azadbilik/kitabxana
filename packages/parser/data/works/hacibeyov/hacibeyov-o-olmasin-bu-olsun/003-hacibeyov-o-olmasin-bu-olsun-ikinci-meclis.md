@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/O%20olmas%C4%B1n%2C%20bu%20olsun%2F%C4%B0kinci%20m%C9%99clis
 status: DRAFT
 ---
-*Rüstəm bəyin həyəti ilə küçədə vaqe olur. Rüstəm bəyin həyəti hasar ilə məhsurdur. Pərdə qalxdıqda həyətdə S ə r v ə r ilə G ü l n a z görünür. Pərdədən qabaq musiqi çalınır. Sonra tarda "şahnaz" çalınır. Pərdə qalxır.*
+*Rüstəm bəyin həyəti ilə küçədə vaqe olur. Rüstəm bəyin həyəti hasar ilə məhsurdur. Pərdə qalxdıqda həyətdə Sərvər ilə Gülnaz görünür. Pərdədən qabaq musiqi çalınır. Sonra tarda "şahnaz" çalınır. Pərdə qalxır.*
 
 Sərvər.
 

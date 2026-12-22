@@ -16,7 +16,7 @@ status: DRAFT
 
 L.N.Tolstoydan iqtibas
 
-**İ Ş T İ R A K E D Ə N L Ə R**:
+**İŞTİRAK EDƏNLƏR**:
 
 *Rüstəm – əkinçi*
 *Gülsənəm – onun arvadı*

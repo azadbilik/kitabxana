@@ -34,7 +34,7 @@ Birincimə’ mur
 Çapuq yürü, aqsama,
 Çox qalmadı aqşama.
 
-İ k i n c i m ə’ mur
+İkinci mə’mur
 (İxtiyar köylüyü vurur)
 Haydi, şaşqın ixtiyar!
 Tənbəllərə qırbaç var.
@@ -43,7 +43,7 @@ Tənbəllərə qırbaç var.
 Vurma, sönmüş qüvvətim,
 Yoqdur daha taqətim.
 
-İ k i n c i m ə’ mur
+İkinci mə’mur
 Başqa laf istəməm, sus!
 Əmr eyləmiş Keykavus:
 Bu qəl’ə hər nə olsa
@@ -53,7 +53,7 @@ Birincimə’ mur
 Hər kim boyun qaçırsa,
 Ölümdür ən son cəza.
 
-İ k i n c i m ə’ mur
+İkinci mə’mur
 Əvət, bu möhkəm qəl’ə
 Yüksələcək göylərə.
 (Uzaqdakı Bəlx qəl’əsini göstərir.)
@@ -85,7 +85,7 @@ Bir xeyli əskər.
 Birincimə’ mur
 Bəlli, şah nəfərləri.
 
-İ k i n c i m ə’ mur
+İkinci mə’mur
 (baqar)
 Əvət, durma, gəl bəri!
 Gedərlər. Çalışan köylülər bir yerə toplanır.
@@ -192,7 +192,7 @@ Dəliqanlı
 Şımardın, yetər!
 Baq, adamı böylə rəzil edərlər.
 
-İ k i n c i m ə’ mur
+İkinci mə’mur
 (çalışan köylülərin içindən fırlayaraq)
 Bıraq!
 

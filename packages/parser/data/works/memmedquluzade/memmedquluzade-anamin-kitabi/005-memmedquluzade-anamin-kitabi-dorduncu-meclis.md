@@ -142,7 +142,7 @@ Zəhrabəyim. Qızım, bu kitabı al saxla yanında. Qardaşların yola getməy�
 
 Zəhra bəyim "vay-vay" eləyə-eləyə durur ayağa, Gülbahar kitabı qoyur qoltuğuna, yapışır anasının əlindən; yavaş-yavaş aparır o biri otağa. Qayıdır geri, kitabı vərəqləyir, bir yerini tapır, diqqətnən oxuyur.
 
-İ k i i c i h a m b a l daxil olur içəri.
+İkinci hambal daxil olur içəri.
 
 İkinci hambal. Mən gəlmişəm Səməd Vahidin kitablarını və yatacağını aparam.
 

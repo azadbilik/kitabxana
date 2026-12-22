@@ -19,7 +19,7 @@ status: DRAFT
 Şeyx Nəsrullah — 45 yaşında.
 Şeyx Əhməd — onun şagirdi, 40 yaşında.
 Hacı Həsən — şəhərdə mötəbər bir hacı, 50 yaşında.
-K ə r b ə l a y I F a t m a x a n ı m — onun övrəti, 40 yaşında.
+Kərbəlayı Fatma xanım — onun övrəti, 40 yaşında.
 İsgəndər — onun oğlu, 22 yaşında.
 Cəlal — onun kiçik oğlu, 10 yaşında.
 Nazlı — onun qızı, 12 yaşında.

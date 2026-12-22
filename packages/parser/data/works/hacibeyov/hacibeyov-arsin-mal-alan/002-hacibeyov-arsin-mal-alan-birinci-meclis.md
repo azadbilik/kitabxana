@@ -133,7 +133,7 @@ Cahan. Ay xalan sənə qurban, sən gəl ata-baba yolu ilə evlən. Sənin nə b
 Cahan. Xalan sənə qurban, nə yol göstərim?
 Əsgər. Görünür ki, heç bir yol yoxdur. Onun üçün mən də evlənmirəm.
 
-*V ə l i ah çəkir. Sükut. Musiqi çalınır, sonra Süleyman daxil olur.*
+*Vəli ah çəkir. Sükut. Musiqi çalınır, sonra Süleyman daxil olur.*
 
 Süleyman. Cahan xala, kefin yaxşıdırmı? Vəli, sən necəsən?
 Cahan. Allaha şükür, sağ olasan, Süleyman.

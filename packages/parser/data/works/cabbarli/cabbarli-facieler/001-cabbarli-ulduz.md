@@ -25,7 +25,7 @@ Haris
 Şəmsə
 Şüeyb
 İzzət paşa
-S ə n u si
+Sənusi
 Ənvər
 Cin ner
 Yavər

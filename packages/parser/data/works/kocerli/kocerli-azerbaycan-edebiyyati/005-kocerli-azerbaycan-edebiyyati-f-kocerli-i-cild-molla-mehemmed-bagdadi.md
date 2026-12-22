@@ -106,7 +106,7 @@ Tətimmeyi-kitabda on iki imamın təriqi-icmal üzrə əhvalları bəyan olunub
 
 "Hədiqətüs-süəda" dəxi türk dilində inşa olunubdur. Bu bərgüzidə əsərin türk lisanında təhrir olunmağının səbəbini Füzuli bu minval üzrə bəyan edib, itmamına həqqdən müavinət istəyir: "Çün cəmi müddətdə məcalis və məhafildə təqrir olunan vəqayeyi-Kərbəla və keyfiyyəti-əhvali-şühəda farsi və tazi ibarətində bəyan olmağın əşrafi-ərəb və əkabiri-əcəm təməttö bulub, əizzeyi-ətrak ki, cüzi-əzəmi-tərkibi-aləm və sinfi-növi-bəni-adəm olub, sətri-zaidi-səhaifi-kütüb kimi süfufi-məcalisdən xaric qalıb, istifayi-idraki-həqayiqdən məhrum qalırlardı, bu səbəbdən iqtizayi-ümumi-matəmi-Ali-əba zəbani-hal ilə məni-xaksarə təərrüz etdi və dəsti-təərrüz ilə giribanım tutdu ki, ey pərvərdeyi-xani-neməti-şahi-Kərbəla--Füzuliyi-mübtəla, nola ki, bir tərzi-mücəddədə müxtəre olasan və himmət tutub bir məqtəli-türki inşa qılasan ki, füsəha türki zəbanında istemalından təməttö bulalar və idraki-məzmunundan ərəbdən və əcəmdən müstəğni olalar.
 
-Q İ T Ə
+QİTƏ
 
 Təkrari-zikri-vaqieyi-dəşti-Kərbəla,
 Məqbuli-xasü amü siğarü kübardır.

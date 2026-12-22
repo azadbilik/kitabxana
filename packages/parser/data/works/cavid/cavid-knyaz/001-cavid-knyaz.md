@@ -12,7 +12,7 @@ order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Knyaz'
 status: DRAFT
 ---
-Ə Ş X A S
+ƏŞXAS
 Knyaz – yucaboylu, qarasaçlı, məğrur baqışlı, möhtəşəm bir gürcü tipi, 40 yaşında.
 Jasmen – Knyazın ikinci hərəmi, 22 yaşında.
 Lena – Knyazın qızı, əvvəlki hərəmindən, 19 yaşında.

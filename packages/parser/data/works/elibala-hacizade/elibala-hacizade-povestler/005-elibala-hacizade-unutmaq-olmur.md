@@ -67,7 +67,7 @@ Həmin hekayət budur...
 
 * * *
 
-AY D I N – Dava qurtardı!!!
+AYDIN – Dava qurtardı!!!
 
 Əskərlikdən qayıdandan sonra həmişə qaşqabaqlı olan, dodaqları nadir hallarda gülüş görən zəhmli-zabitəli Əli müəllim bir ilıq yaz günü, ucuna sarı patron gilizi taxılmış gödək çəliyini döşəməyə vura-vura, taxta ayağını çıqqıldada-çıqqıldada içəri girib yerə-göyə sığışmayan şadlıqla bu xəbəri sinifdə bildirdikdə, sanki arı yuvasına çöp uzatdın, uşaqlar ayağa durdu, qışqırıq, hıçqırıq, gülüş səsləri bir-birinə qarışdı. Elə bil o anda dünyanın bütün sevincini, gülüşünü, həyəcanını yığıb buraya, pəncərələri gündoğana baxan bu otağa tökdün...
 
@@ -203,7 +203,7 @@ Sualım cavabsız qaldı. O, gözlərini dolandırıb paltartikən maşının iy
 
 O kostyum oğlumunku idi. İslam ona bəylik kostyumu tikirdi. Payızda toyunu eləyəcəkdik. Qismət olmadı. Dediyin gün müharibə başladı. Müharibə hər şeyi yarımçıq qoydu. Bəli, o gün sən konsertə gedə bilmədin, mənim hekayəm yarımçıq qaldı, İslamın tikdiyi kostyum, oğlumun məhəbbəti yarımçıq qaldı...
 
-A Y D I N – heç yadımdan çıxmaz... Qırx birinci ilin burkülü yay səhəri idi. Rayon mərkəzində ikimərtəbəli binanın qənşərində dayanmışdıq. Mən o günəcən bu qədər çox adam görməmişdim. Həyətdə üç avto durmuşdu. Yan-yörəmə baxdım. Hamı qaşqabaqlı idi. Arvadlardan bə'zisi ağlayırdı.
+AYDIN – heç yadımdan çıxmaz... Qırx birinci ilin burkülü yay səhəri idi. Rayon mərkəzində ikimərtəbəli binanın qənşərində dayanmışdıq. Mən o günəcən bu qədər çox adam görməmişdim. Həyətdə üç avto durmuşdu. Yan-yörəmə baxdım. Hamı qaşqabaqlı idi. Arvadlardan bə'zisi ağlayırdı.
 
 Biz atamı cəbhəyə yola salırdıq. O məni qucağına almışdı, teztez çənəmdən yapışıb üzümü özünə sarı Döndərir, gözümün içinə baxırdı. Nənəmlə anam yanaşı dayanmışdılar. Özlərini saxlaya bilmədilər. Xısın-xısın ağlamağa başladılar. Atam dedi:
 
@@ -241,7 +241,7 @@ Nənəm həvəslə maşını silib təmizlədi, sonra neçə ildə bircə dəfə
 
 – Ədə, a bala, dərdin mənə, baltanı götür, damdakı o köhnə yeşiyi qır, talaşadan-zaddan qayır. Mən də bu samovarı doldurub od atım. Gülrux da bu iki daşın arasında bilmirəm hara getdi. Evdə olsaydı, mağıl, o da bir işin qulpundan yapışardı.
 
-M Ə N – Gülrux Aydının anası idi. O, gözəl qadındı. Qüdrətlidə ondan yaraşıqlı, gözəgəlimli ikinci bir gəlin tapmaq çətindi. Düz, mütənasib vücudu, uzun qara hörükləri, əsmər üzü, qara gözləri, o gözlərdəki gənclik təravəti, nuru insanın qəlbində qadın gözəlliyinə səmimi bir rəğbət oyadırdı. İslam əskər gedəndən sonra o, çox da sınıxmamışdı. Gülzar arvad evin dayağı – evin kişisi olduğuna görə, nə gəlini, nə də Aydını xiffət eləməyə qoymamışdı. Bir balaca, əlləri aşağı düşən kimi, qara-çovğuna baxmamışdı. Həftəbazarına getmiş, evdən ayından-oyundan aparmış, una-dənə verib gətirmişdi. Gülzarın əlləşib-vuruşmağına baxmayaraq, ağır illər yenə öz işini görmüş, Gülruxun da, Aydının da üzündə bir pərişanlıq, mə'yusluq əmələ gəlmişdi.
+MƏN – Gülrux Aydının anası idi. O, gözəl qadındı. Qüdrətlidə ondan yaraşıqlı, gözəgəlimli ikinci bir gəlin tapmaq çətindi. Düz, mütənasib vücudu, uzun qara hörükləri, əsmər üzü, qara gözləri, o gözlərdəki gənclik təravəti, nuru insanın qəlbində qadın gözəlliyinə səmimi bir rəğbət oyadırdı. İslam əskər gedəndən sonra o, çox da sınıxmamışdı. Gülzar arvad evin dayağı – evin kişisi olduğuna görə, nə gəlini, nə də Aydını xiffət eləməyə qoymamışdı. Bir balaca, əlləri aşağı düşən kimi, qara-çovğuna baxmamışdı. Həftəbazarına getmiş, evdən ayından-oyundan aparmış, una-dənə verib gətirmişdi. Gülzarın əlləşib-vuruşmağına baxmayaraq, ağır illər yenə öz işini görmüş, Gülruxun da, Aydının da üzündə bir pərişanlıq, mə'yusluq əmələ gəlmişdi.
 
 İslam Gülruxun yadından çıxmırdı. Gecələr bə'zən o, İslamı öz yanında sanırdı. Sevinirdi. Ancaq bu, uzun çəkmirdi. Xəyal aləmindən ayrılanda yorğan-döşəkdə özünü tək görür və mə'yus olurdu. Gecələr hamı yatandan sonra o, balışını azmı göz yaşı ilə islatmışdı? Səssiz-səmirsiz...
 
@@ -353,7 +353,7 @@ Bədəni gizildədi. Bu gizilti ötüb-keçməmiş İldırım gəlinin boynunu-b
 
 ...Həmin hadisə bu gündən – müharibə qurtaran gündən düz bir ay əvvəl olmuşdu, düz bir ay əvvəl...
 
-A Y D I N – Qəribə idi. Nənəm elə bilirdi ki, bu gün dava qurtardı, elə bu gün axşama da atam hayanda olsa, gəlib çıxacaq. Elə bil toya getmişdi, iclasa getmişdi. Qurtaran kimi gələcəkdi. Elə bil, müharibəyə, odun-alovun içinə getməmişdi, döşünü qızıl güllə qabağına verməyə getməmişdi.
+AYDIN – Qəribə idi. Nənəm elə bilirdi ki, bu gün dava qurtardı, elə bu gün axşama da atam hayanda olsa, gəlib çıxacaq. Elə bil toya getmişdi, iclasa getmişdi. Qurtaran kimi gələcəkdi. Elə bil, müharibəyə, odun-alovun içinə getməmişdi, döşünü qızıl güllə qabağına verməyə getməmişdi.
 
 Gülzar nənəm bunların heç birini düşünıür, bir uşaq sadəlövhlüyü ilə oğlunun axşama gəlib çıxacağına inanırdı. Bu da gülməli idi ki, mən özüm də bunun belə olacağına, bə'zən şübhə eləsəm də, inanırdım.
 
@@ -391,7 +391,7 @@ Anam axşam saat on birdə gəldi. Qapının astanasında görünəndə nənəm 
 
 Anam dinmədi.
 
-M Ə N – Gülrux müharibənin qurtarması xəbərini eşidəndə İldırımın yanında idi. Bir neçə an heç nə dərk etmirmiş kimi hərəkətsiz dayandı. Gözləri yol çəkdi, düşündü. Birdən sarsılmış halda:
+MƏN – Gülrux müharibənin qurtarması xəbərini eşidəndə İldırımın yanında idi. Bir neçə an heç nə dərk etmirmiş kimi hərəkətsiz dayandı. Gözləri yol çəkdi, düşündü. Birdən sarsılmış halda:
 
 – Aman allah, dava qurtardı, dava qurtardı, – dedi.
 
@@ -415,7 +415,7 @@ Biri də... Sonra o, hönkürtü vurub ağladı.
 
 – Ə, bu arvadın başına hava gəldi nədi, ə?–dedi.
 
-A Y D I N – Anam quru, gər səslə soruşdu;
+AYDIN – Anam quru, gər səslə soruşdu;
 
 – Bu nə dəm-dəsgahdı, belə?
 
@@ -837,7 +837,7 @@ Bir neçə an araya sükut çökdü.
 
 Əli müəllim ayağı çıqqıldaya-çıqqıldaya uzaqlaşdı. Mən onun kimi zəhimli, az deyib-gülən bir adamın mehribanlığı qarşısında mütəəssir olmaya bilməzdim...
 
-M Ə N – O səni çox istəyirdi, Aydın, sinfinizdəki bütün uşaqlardan çox istəyirdi. Sən dərs danışan zaman – fikir vermişdinmi – Əli müəllim həzin musiqi dinşəyirmiş kimi iri yorğun gözlərini astaca yumub xəyala dalardı. Neçə dəfə müəllimlər otağında səndən söz salıb demişdi:
+MƏN – O səni çox istəyirdi, Aydın, sinfinizdəki bütün uşaqlardan çox istəyirdi. Sən dərs danışan zaman – fikir vermişdinmi – Əli müəllim həzin musiqi dinşəyirmiş kimi iri yorğun gözlərini astaca yumub xəyala dalardı. Neçə dəfə müəllimlər otağında səndən söz salıb demişdi:
 
 – Aydın bu məktəbin gözüdür. Bilikli, sakit... O dərs danışanda mən dincəlirəm, ruhən dincəlirəm. Elə şirin, elə rəvan danışır ki...
 
@@ -849,7 +849,7 @@ O irəli, məktəbdə görüş olan gün, sən baxışlar altında əzilə-əzil
 
 Həmin gecəni o – sənin sevimli Əli müəllimin, yata bilmədi. Sən öz böyük dərdinlə onun gözləri önündən çəkilib getmədin, Aydın?!
 
-A Y D I N – Mən azca dincəlmək üçün cərgədə hündür, qalın pambıq kollarının kölgəsində oturdum.
+AYDIN – Mən azca dincəlmək üçün cərgədə hündür, qalın pambıq kollarının kölgəsində oturdum.
 
 Pambığı bir həftə qabaq suvarmışdılar, cərgələrarası arxda narın qum təbəqəsi qalmışdı. Quma sanki ütü çəkmişdin – elə şumaldı ki...
 
@@ -1031,11 +1031,11 @@ O, qəzeti açdı:
 
 Mən yeyirdim. O, gözucu mənə fikir verirdi və nəsə düşünürdü.
 
-M Ə N – O sənin haqqında düşünürdü, Aydın. Sən arıqlamışdın, sınıxmışdın. Sifətin uzanmış, almacıq sümüklərin iriləşmişdi. Bir ay, bir ay on gün bundan qabaq, hələ müharibə davam etdiyi zaman sən bundan gümrah idin. Səni ancaq vaxtlı-vaxtında, doyunca yeməmək sıxmamışdı. Səni əzablar da çox sıxmışdı, Aydın. Nərgiz ürəyi-yuxa qızdı. Səni o ağır gündə – məktəbdə görüş keçirilən gündə yola salandan sonra evə gəlmiş, əhvalatı anası Reyhana danışmış, həmişəkindən tez yatağına girmiş və doyunca ağlamışdı. O gecə dərsini də hazırlaya bilmədi, səhər Əli müəllimdən «iki» qiymət aldı. O gün Nərgizin nə üçün pis qiymət aldığını sən bilmədin, Aydın... Hardan da biləydin? Yəqin heç indi də bilmirsən. Elə deyilmi?
+MƏN – O sənin haqqında düşünürdü, Aydın. Sən arıqlamışdın, sınıxmışdın. Sifətin uzanmış, almacıq sümüklərin iriləşmişdi. Bir ay, bir ay on gün bundan qabaq, hələ müharibə davam etdiyi zaman sən bundan gümrah idin. Səni ancaq vaxtlı-vaxtında, doyunca yeməmək sıxmamışdı. Səni əzablar da çox sıxmışdı, Aydın. Nərgiz ürəyi-yuxa qızdı. Səni o ağır gündə – məktəbdə görüş keçirilən gündə yola salandan sonra evə gəlmiş, əhvalatı anası Reyhana danışmış, həmişəkindən tez yatağına girmiş və doyunca ağlamışdı. O gecə dərsini də hazırlaya bilmədi, səhər Əli müəllimdən «iki» qiymət aldı. O gün Nərgizin nə üçün pis qiymət aldığını sən bilmədin, Aydın... Hardan da biləydin? Yəqin heç indi də bilmirsən. Elə deyilmi?
 
 * * *
 
-A Y D I N – Qapını çəkdim, açılmadı. Döydüm, cavab verən olmadı. Bu necə işdi? Nənəm hanı? Gündüz-günorta vaxtı qapı içəridən niyə bağlıdı? Dəstəkdən tutub bir də bərkdən dartdım. İçəridən-hənirti eşidildi.
+AYDIN – Qapını çəkdim, açılmadı. Döydüm, cavab verən olmadı. Bu necə işdi? Nənəm hanı? Gündüz-günorta vaxtı qapı içəridən niyə bağlıdı? Dəstəkdən tutub bir də bərkdən dartdım. İçəridən-hənirti eşidildi.
 
 – Ay kimsən?
 
@@ -1389,7 +1389,7 @@ O, yalnız indi əllərimə, üst başıma fikir verdi və heyrətlə:
 
 Nərgizin üzündəki heyrət ifadəsi bir an sonra təəssüf ifadə edən məyusluqla əvəz olundu.
 
-M Ə N – Elə bil, Nərgiz onun üçün çox əziz və qiymətli olan bir adamdan həmişəlik ayrıldı. Bu gündən həmişəlik ayrıldı... Bir anda sinifləri nəzərinə gəldi. Uşaqlar, şənlik, hamı burdadır. Altı il bir sinifdə oxuduğu yoldaşları... Təkcə Aydın onların arasında yoxdur... Lap bu yaxınlarda, baharın ilk günlərində, qaranquşlar uzaq ellərdən uçub gələn zaman Nərgizin könlündə baş qaldırmış şirin arzulara, dumanlı-dadlı duyğulara su çiləndi; bu arzularda, bu duyğularda məktəbə qədəm qoyduqları gündən bir partada oturan iki yeniyetmə – Aydın və Nərgiz onuncu sinfi qurtarır, Qüdrətlidən rayon mərkəzinə uzanan torlaq yolla söhbət eləyə-eləyə qoşa gedir, ordan da köhnə bir yük maşını onları doğma Bakıya çatdırır. Bakı onlara elm, sənət öyrədib yenə geriyə– doğma Qüdrətliyə qaytarır... Bəli, arzular belə idi. Onlar nə qədər də gözəl arzulardı...
+MƏN – Elə bil, Nərgiz onun üçün çox əziz və qiymətli olan bir adamdan həmişəlik ayrıldı. Bu gündən həmişəlik ayrıldı... Bir anda sinifləri nəzərinə gəldi. Uşaqlar, şənlik, hamı burdadır. Altı il bir sinifdə oxuduğu yoldaşları... Təkcə Aydın onların arasında yoxdur... Lap bu yaxınlarda, baharın ilk günlərində, qaranquşlar uzaq ellərdən uçub gələn zaman Nərgizin könlündə baş qaldırmış şirin arzulara, dumanlı-dadlı duyğulara su çiləndi; bu arzularda, bu duyğularda məktəbə qədəm qoyduqları gündən bir partada oturan iki yeniyetmə – Aydın və Nərgiz onuncu sinfi qurtarır, Qüdrətlidən rayon mərkəzinə uzanan torlaq yolla söhbət eləyə-eləyə qoşa gedir, ordan da köhnə bir yük maşını onları doğma Bakıya çatdırır. Bakı onlara elm, sənət öyrədib yenə geriyə– doğma Qüdrətliyə qaytarır... Bəli, arzular belə idi. Onlar nə qədər də gözəl arzulardı...
 
 Lakin birdən... heç yol yarı olmamış...
 
@@ -1397,7 +1397,7 @@ Demək, yollar ayrıldı... O, qaldı...
 
 Yenə sinif, yenə yollar nəzərində canlandı. O özünü necə də tək hiss elədi, tək!
 
-A Y D I N – Sükut uzun çəkdi... Mən onun kədərləndiyini duydum. Üz-gözündən oxudum: «Yox, sən oxumalısan, Aydın! Sən axıra qədər oxumalısan!..» Ancaq nədənsə o, bu sözləri dilinə gətirmədi; kim bilir, bəlkə də ürəyindən keçirdi, amma ya utandığına, ya da gec olduğuna görə demədi!
+AYDIN – Sükut uzun çəkdi... Mən onun kədərləndiyini duydum. Üz-gözündən oxudum: «Yox, sən oxumalısan, Aydın! Sən axıra qədər oxumalısan!..» Ancaq nədənsə o, bu sözləri dilinə gətirmədi; kim bilir, bəlkə də ürəyindən keçirdi, amma ya utandığına, ya da gec olduğuna görə demədi!
 
 Birdən heç özümün də gözləmədiyim halda ondan soruşdum:
 
@@ -1419,7 +1419,7 @@ O, sözünün dalını demədi, oxlovun ucuyla saçın üstəki yuxanı çevirdi
 
 MƏN – Yox, o, sözünün dalını dedi, Aydın. Ancaq sən eşitmədin. Eşidə də bilməzdin; çünki o, sözünün dalını ürəyində, ocağı üfürə-üfürə söylədi. «Anası ölmüş... indi görəsən hardadı? Sağdımı? Yeməyi-içməyi varmı? Əyni-başı qalındımı? Eh, görəcəkli günlərimiz varmış. Dava bizim evimizi viran qoydu, başımıza kül ələdi». O, gecə də, gündüz də, çöldə işləyəndə də, çörək bişirəndə də, inək sağanda da öz dərdini ürəyinə salıb, səssiz-səmirsiz hey danışar, danışardı. Bəzən arvada elə gəlirdi ki, bu dərdlə ölsə, qəbirdə də bax beləcə danışacaq, ürəyinin ağrısını, acısını soyuq torpağa – daşa deyəcək... Çünki, o, nigaran idi, Aydın. Sən, axır vaxtlar onun İslam haqda danışdığını görməmişdin. O səndən ehtiyat eləyirdi. Çünki, o, atandan danışanda sənin gözlərin həmişə yol çəkir və yaşarırdı, Aydın.
 
-A Y D I N – Mən isti yaymadan birini götürdüm, arasına pendir qoyub dürmək bükdüm. Ləzzətlə yeməyə başladım. Bayaq korun-korun yanan sacın altı indi alışmışdı, alovun şöləsi nənəmin, mənim üzümü işıqlandırırdı.
+AYDIN – Mən isti yaymadan birini götürdüm, arasına pendir qoyub dürmək bükdüm. Ləzzətlə yeməyə başladım. Bayaq korun-korun yanan sacın altı indi alışmışdı, alovun şöləsi nənəmin, mənim üzümü işıqlandırırdı.
 
 Bu gün nə qəribə gündü? Niyə mən belə şadam? Gör ocaq nə gözəl yanır? Alovun dilləri necə də al-yaşıla çalır, kölgələri üzümüzdə rəqs eləyir!
 
@@ -1553,7 +1553,7 @@ Bu ara, küncdə oturub maraqla söhbətə qulaq asan uşaqlardan kimsə atamın
 
 – Mənim maşınım – sözlərini astaca, lap güclə eşidilə biləcək tərzdə pıçıldadı. Gözü yol çəkdi. Fikrə getdi... Kim bilir, yadına nə düşdü?
 
-M Ə N – O boğuq iynə çıqqıltıları İslamın yadına ötən günləri saldı. Müharibədən əvvəlki günləri... Nə bəxtiyar günlərdi, nə gözəl günlərdi o günlər!! İnsan şaddı, ayrılıq yoxdu, hicran yoxdu. İtkin düşmək yoxdu, yetim qalmaq, intizar qalmaq yoxdu.
+MƏN – O boğuq iynə çıqqıltıları İslamın yadına ötən günləri saldı. Müharibədən əvvəlki günləri... Nə bəxtiyar günlərdi, nə gözəl günlərdi o günlər!! İnsan şaddı, ayrılıq yoxdu, hicran yoxdu. İtkin düşmək yoxdu, yetim qalmaq, intizar qalmaq yoxdu.
 
 Xəyalən İslam gəlib paltartikən maşının arxasında oturdu; parçaların xışıltısı qulağında səsləndi. Kimsə təzə kostyumu geyindi. «Bir belə dur görüm!» «Baş üstə, usta!» «Hə bax beləcə! Hə, necədir?» «Lap yaxşıdır, usta, çox sağ ol, oğluyun toyunda bundan da yaxşısını geyək!»
 
@@ -1565,7 +1565,7 @@ AYDIN – Mən bayaqdan fikir verirdim. O, gələndən baxışıyla kimisə axta
 
 Mən bunu onun papirosu papirosun oduna calamağından başa düşürdüm. Nədənsə mənə elə gəlmişdi ki, bayaqdan o, neçə dəfə demək istədiyi sözü udmuş, dilinə gətirməmişdi.
 
-M Ə N – O nigaran idi. Berlindən – o böyük, o qanlı-qadalı, evləri, damları hələ də tüstüləyən o yanıq şəhərdən uzaq-uzaq yollar keçərək bu balaca Qüdrətliyə gələnəcən, doğma ev-eşiyə qədəm qoyana qədər anasını, Gülruxunu, Aydınını düşünmüşdü, gələ-gələ neçə dəfə xəyalında onlarla görüşmüş, qucaqlaşmış, dərdləşmişdi. O, ürəyinə heç vaxt pis şey gətirməzdi. Həmişə yaxşı şeylər düşünərdi.
+MƏN – O nigaran idi. Berlindən – o böyük, o qanlı-qadalı, evləri, damları hələ də tüstüləyən o yanıq şəhərdən uzaq-uzaq yollar keçərək bu balaca Qüdrətliyə gələnəcən, doğma ev-eşiyə qədəm qoyana qədər anasını, Gülruxunu, Aydınını düşünmüşdü, gələ-gələ neçə dəfə xəyalında onlarla görüşmüş, qucaqlaşmış, dərdləşmişdi. O, ürəyinə heç vaxt pis şey gətirməzdi. Həmişə yaxşı şeylər düşünərdi.
 
 «Kəndə çatan kimi səs çıxacaq ki, İslam gəlib. Anam, Gülrux, oğlum qabağıma qaçacaq. Ah, bu yollar nə uzundu?! Kaş tez çataydım. Fikrim orda, doğma evdə, əzizlərimin yanındadır. Kaş özüm də orda olaydım. Lap elə indi!»
 
@@ -1573,9 +1573,9 @@ M Ə N – O nigaran idi. Berlindən – o böyük, o qanlı-qadalı, evləri, d
 
 Lakin bu mümkün deyildi. O, adamlarla danışanda da fikri Gülruxu axtarır, gözü onu soraqlayırdı.
 
-A Y D I N – Mən indi çox narahat olan atama baxarkən bir şey haqqında düşünürdüm; Görəsən Gülrux atamın gəldiyini eşitmişdimi?
+AYDIN – Mən indi çox narahat olan atama baxarkən bir şey haqqında düşünürdüm; Görəsən Gülrux atamın gəldiyini eşitmişdimi?
 
-M Ə N – Eşitmişdi.
+MƏN – Eşitmişdi.
 
 Gülrux isti yuvasından didərgin düşəndən sonra çox çıxılmaz vəziyyətdə qalan İldırım xeyli götür-qoy edib axırı onu kəndin ucqarında yaşayan, qocalıb əldən düşmüş Gülsüm qarının evinə gətirdi. İkiotaqlı bu evdə saçları dümağ, beli ikiqat olmuş, güclə durub-oturan qarı tək-tənha olurdu. Züryət sarıdan mağmun olan Gülsüm əri Xan-musa kişinin vəfatından sonra lap kimsiz-kimsəsiz qalmışdı. Ancaq ona tək demək olmazdı. Yaşı həştadı addamış bu arvada qüdrətlilərin böyüyü də, kiçiyi də həmişə hörmət etmişdi... Elə İldırımın özü də ona az əl tutmamışdı.
 
@@ -1773,19 +1773,19 @@ Atam səbirsizliklə onun sözünü kəsdi:
 
 Bu xəbərin onu bərk silkələdiyini, həyəcanlandırdığını hamı gördü.
 
-M Ə N – Bəli, o, ömründə belə dərindən-dərinə sarsılmamışdı, həyatında heç bir hadisə onun ürəyini belə amansızcasına sıxıb əzişdirməmiş, əl-qolunu qırıb yanına salmamışdı. İslam on bir dəfə yaralanmışdı, sağ gözünü itirmişdi, özünün dediyi kimi, neçə dəfə ölüb təzədən dirilmişdi, ancaq belə olmamışdı, belə uçunmamış, belə öldürülməmişdi.
+MƏN – Bəli, o, ömründə belə dərindən-dərinə sarsılmamışdı, həyatında heç bir hadisə onun ürəyini belə amansızcasına sıxıb əzişdirməmiş, əl-qolunu qırıb yanına salmamışdı. İslam on bir dəfə yaralanmışdı, sağ gözünü itirmişdi, özünün dediyi kimi, neçə dəfə ölüb təzədən dirilmişdi, ancaq belə olmamışdı, belə uçunmamış, belə öldürülməmişdi.
 
 O, Gülruxu çox istəyirdi, sevmişdi, bütün varlığı ilə. Onun sədaqətinə də inanmışdı. Əskər gedəndə elə sanmışdı ki, evdə arvad yox, kişi qoyub gedir. Sən demə, yanılmışmış…
 
 «Yaxşı gündə yaxşı olmağa, bolluq zamanı əliaçıq olmağa nə var ki? Sədaqət darda– çətində sınanır. Bu sınaqdan alnıaçıq çıxanlar ömürləri boyu bəxtiyar olurlar. Sınıq çıxanlar isə... bəli, sınıq çıxanlar isə öz alınlarına bir lənət damğası yapışdırırlar. O, gözlə görünmür, o, hiss edilir, o, danışılır, o, nəsildən-nəslə keçir... Bəzən həmin adamın sümükləri də çürüyür, amma o damğa yaşayır... Oğlunun alnında, qızının alnında, nəslinin alnında...» – İslam belə düşünürdü.
 
-A Y D I N – Atam əl atıb tütün rəngli köynəyinin sarı düyməsini açdı; hərbi biletini, partiya biletini, başqa bir neçə kağız-kuğuz çıxartdı. Əlləri əsə-əsə onları varaqladı, hərbi biletinin arasından iki şəkil götürdü. Biz boylandıq. Biri anamın şəkli idi. Biri mənim... Anamın şəklini gözünə yaxın gətirdi. Diqqətlə, fəhmlə baxdı. Sonra tutqun, pərt halda:
+AYDIN – Atam əl atıb tütün rəngli köynəyinin sarı düyməsini açdı; hərbi biletini, partiya biletini, başqa bir neçə kağız-kuğuz çıxartdı. Əlləri əsə-əsə onları varaqladı, hərbi biletinin arasından iki şəkil götürdü. Biz boylandıq. Biri anamın şəkli idi. Biri mənim... Anamın şəklini gözünə yaxın gətirdi. Diqqətlə, fəhmlə baxdı. Sonra tutqun, pərt halda:
 
 – Baxın, – dedi, özü də bu sözləri yana-yana dedi,– beş il cibimdə gəzdirmişəm. Odun, alovun içində... – Dayandı, bir də baxdı, qəti bir hərəkətlə şəkli tikə-tikə elədi, külqabına atdı və astaca ah çəkib, əlavə elədi: – dəyməzmiş, heç dəyməzmiş!!! Sükut...
 
 Mən ürəyimdə dedim: «Ax, Gülrux! Sən gör nələr etdin, Gulrux! Ana, ana!.. Sən niyə belə iradəsiz oldun, sən niyə oturub gözləmədin, niyə bu Reyhan xala kimi oturub əriyin yolunu gözləmədin? Bizi atdın getdin. İndi xoşbəxtsənmi? Yox! Sən bizdən gedəli qocalmısan. Sən dərd çəkirsən. Oğlun, ərin olsa da sən təksən. Bəlkə ömrüyün axırına qədər də tək olacaqsan, kim bilir? Hələ məni görəndə sən necə də dolubdoluxsunursan, ürəyindən qara qanlar axıdırsan. Hələ bundan sonra da nələr çəkəcəksən? Nə atam kənddən köçüb gedəndi, nə sən? Bir-birinizə rast gələcəksiniz, başınızı aşağı salıb yan keçməyə məcbur olacaqsınız. Xatirələr, keçmiş səni düşündürəcək, utandıracaq. Mənim sənə yazığım gəlir, ana! Sən yazıq adamsan, ana».
 
-M Ə N – Sən heç demirsən ki, atanın gəlməsi xəbərini eşidəndə Məlik neynədi, Aydın? Yəqin bu səni maraqlandırar. Elə isə, qulaq as, mən deyim. Axşamçağı yağış yağdığına görə Məlik eyvana bir az ertədən çıxmışdı. Elə kolyaskasının üstündə oturaraq kürəyini həyətə baxan iki pəncərənin arasında divara söykəmişdi. Arvadı Səltənət hələ gəlməmişdi. Oğlu Vaqif naxırın qabağına getmişdi. Toyuq-cücə tara qalxırdı.
+MƏN – Sən heç demirsən ki, atanın gəlməsi xəbərini eşidəndə Məlik neynədi, Aydın? Yəqin bu səni maraqlandırar. Elə isə, qulaq as, mən deyim. Axşamçağı yağış yağdığına görə Məlik eyvana bir az ertədən çıxmışdı. Elə kolyaskasının üstündə oturaraq kürəyini həyətə baxan iki pəncərənin arasında divara söykəmişdi. Arvadı Səltənət hələ gəlməmişdi. Oğlu Vaqif naxırın qabağına getmişdi. Toyuq-cücə tara qalxırdı.
 
 Məlik gözlərini qırmızı pipiyi yana əyilərək sol gözünün üstünü tutmuş iri, çil xoruzdan ayırmır, onun qapı-bacadakı toyuqlar arasında necə də məğrur-məğrur gəzdiyinə tamaşa eləyirdi.
 
@@ -1849,7 +1849,7 @@ Bu sözləri eşitcək Məlik yerindən dikəldi.
 
 Atasının bu qəribə hərəkətlərindən bir şey baş açmayan Vaqif buna ancaq heyrət elədi...
 
-A Y D I N – Saat birə işləyirdi. Gündüz işdə-gücdə olmuş adamlar yorulmuşdu, əsnəyirdilər. Əmrah əmi üzünü Əli müəllimə tutub dedi:
+AYDIN – Saat birə işləyirdi. Gündüz işdə-gücdə olmuş adamlar yorulmuşdu, əsnəyirdilər. Əmrah əmi üzünü Əli müəllimə tutub dedi:
 
 – Durun, balam, gedəyin yavaş-yavaş... İslam da uzaq yol gəlib, yorulub. Elə biz də pis yorulmamışıq... Hə, ay arvad, sənin bir də gözlərin aydın. Həmişə əlində-ovcunda olsun, həmişə evində-eşiyində olsun.
 
@@ -2053,7 +2053,7 @@ Məlik Səltənətin bu sözlərinə cavab vermək istəyirdi, ancaq sözü ağz
 
 – İslam bura gəlir!.. – O bunu deyib dabanı üstə geri qayıtdı.
 
-A Y D I N – Vaqif çiynini eyvanın dirəyinə söykəməyə macal tapmamışdı ki, Səltənət üz-gözünü cıra-cıra özünü çölə atdı.
+AYDIN – Vaqif çiynini eyvanın dirəyinə söykəməyə macal tapmamışdı ki, Səltənət üz-gözünü cıra-cıra özünü çölə atdı.
 
 – Ay haray, ay dad, kişi keçindi.
 
@@ -2101,7 +2101,7 @@ MƏ N – Görəsən bu da ona çox deyildi ki?!.
 
 * * *
 
-A Y D I N – İkinci hadisə qəbiristanlıqdan qayıdarkən, yolda baş verdi...
+AYDIN – İkinci hadisə qəbiristanlıqdan qayıdarkən, yolda baş verdi...
 
 Adamlar iki-bir, üç-bir, söhbət eləyə-eləyə evə dönürdülər. Mən atamla yanaşı yeriyirdim. Biz danışmırdıq. Ancaq nədənsə mənə elə gəlirdi ki, atam ürəyində danışır. Məlikə deyə bilmədiyi sözləri deyir, özü də bir dəfə yox, iki dəfə yox... Bəlkə də o sözləri ömrü boyu deyəcək... Kim bilir?!
 

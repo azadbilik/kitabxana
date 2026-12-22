@@ -16,7 +16,7 @@ status: DRAFT
 
 Sual: Məşədi İmamqulu! Sən ki hey Mir Bağır, Mİr Bağır deyib çığır-bağır salırsan, məni də bir başa sal görüm, hansı Mir Bağırı deyirsən ki, mən də o mübarək vücudu tanıyıb dünya və axirətdo xoşbəxt olum, yoxsa sən canına qurban olduğum bizim Gəncədəki Ağa Mir Bağırı deyirsən ki, keçən il Xorasan ziyarotinə gctmişdi. Kor gözlərinə ağa şəfa verib açıldı və özü də homişə xəlifayisülaləsinİn adlannı ehtiram ilə yad edər vo hər kəs fəndi sözü onun yanmda söyləsə deyər ki, mən Seyİd Bağır ollam, əfəndi olmaram?
 Cavab; Yox, Kabla Səfərqulu omi, o Mir Bağır ağanı orz eləmirəm.
-S u a I: Yoxsa Məşhədi, sən Nurgetdi Hacı Mir Bağır ağanı buyurursan ki, bir vaxt Tiflisdə "Molla Nəsredıdin"i minbərdə təkfir edib qətiinə fıtva verirdi və sonra neçə müddət idi təşrifı-İran şəhərlərində İdi, indi İrandan lat-tüt zəwar İmam Riza qayıdıb vətəninə gün çörəyİnə möhtacdır?
+Sual: Yoxsa Məşhədi, sən Nurgetdi Hacı Mir Bağır ağanı buyurursan ki, bir vaxt Tiflisdə "Molla Nəsredıdin"i minbərdə təkfir edib qətiinə fıtva verirdi və sonra neçə müddət idi təşrifı-İran şəhərlərində İdi, indi İrandan lat-tüt zəwar İmam Riza qayıdıb vətəninə gün çörəyİnə möhtacdır?
 Cavab: Yox, Məşhədi, o Mir Bağır ağanı da ərz elemirem.
 Sua 1: Yoxsa, Məşhedı, sən o Mİr Bağır ağam buyurursarı ki, İndi onun nəvəsi Bakıda əyləşib günde bir kitab yazır ve Xaritonov Qazanda Qurani-şerifi təhrif eden kimi, bu da osmanlı tarixini başdanbaşa təhrif edir ve tarix kitablarım qoyub qabağına onlarm surətini gündəlik qəzetədə yazır?
 Cavab: He, Kablayı, həmin M irBağın ərz eləyirəm, amma bİlməyirəm ki, son onun özündən söhbət açmayıb nəvəsini çəkdin meydana? Yaxşı əməl tutubdur ki, onu tərif eləməkdən sənin ağzm dilinə girməyir?

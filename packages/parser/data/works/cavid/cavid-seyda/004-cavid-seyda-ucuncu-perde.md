@@ -96,7 +96,7 @@ Birinci mürəttib . Musayı, Qara Musayı...
 
 Rəuf. Gerçəkdən omu?
 
-İ k i n c I m ü r ə t t i b . Əvət!
+İkinci mürəttib. Əvət!
 
 Rəuf (diqqətlə baqaraq). Əvət, tam kəndisi...
 

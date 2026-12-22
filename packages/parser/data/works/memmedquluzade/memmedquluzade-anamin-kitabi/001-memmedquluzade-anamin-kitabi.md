@@ -33,7 +33,7 @@ status: DRAFT
 
 10) Senzor Mirzə Cəfər bəy--Rus çinovniki libasında. Gözlərində eynək.
 
-    -M Ə C L İ S L Ə R İ N Ə H A L İ S İ**
+    -MƏCLİSLƏRİN ƏHALİSİ**
 
 1. Zəhrabəyim--60 yaşında.
 
@@ -79,7 +79,7 @@ status: DRAFT
 
 22. Məşədi Cəfər--ərizə sahibi, 40 yaşında.
 
-23. Y e n ə ü ç n ə f ə r f ə q i r--40–45 yaşında.
+23. Yenə üç nəfər fəqir--40–45 yaşında.
 
 24. Birinci hambal--30 yaşında.
 

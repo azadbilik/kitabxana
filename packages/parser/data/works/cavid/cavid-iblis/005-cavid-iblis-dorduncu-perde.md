@@ -49,7 +49,7 @@ Birinci haydut
 
 Gəl, durma!.. Çəkil, çəkil, gələn var.
 
-Həmən ağaclığa çəkilirlər. A r i f l ə R ə ’ n a gəlir.
+Həmən ağaclığa çəkilirlər. Ariflə Rə’na gəlir.
 
 Arif
 

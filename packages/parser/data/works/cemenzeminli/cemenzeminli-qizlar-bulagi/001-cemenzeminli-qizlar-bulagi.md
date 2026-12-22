@@ -17,33 +17,33 @@ status: DRAFT
 *oxuyub, notlar tutmuş, lakin topladığı materialı kafi görməmişdi. Mütəxəssislər aşağıdakı əsərlərin də*
 *gözdən keçirilməsini ona tövsiyə etmişdilər:*
 
-1. F. G n q e l ğ s. Proisxojdenie semği, çastnoy sobstvennosti i qosudarstva.
+1. F. Engels. Proisxojdenie semği, çastnoy sobstvennosti i qosudarstva.
 
-2. K. K a u t s k i y. Evrei i rasa.
+2. K. Kautskiy. Evrei i rasa.
 
-3. Prof. F. B i r k n e r. Rası i narodnosti çeloveçestva.
+3. Prof. F. Birkner. Rası i narodnosti çeloveçestva.
 
 4. L. K r j i v i ü k i y. Antropoloqiə.
 
 5. Gd. B. Teylor. Antropoloqiə.
 
-6. Akad. B. A. T u r a e v. Klassiçeskiy Vostok.
+6. Akad. B. A. Turaev. Klassiçeskiy Vostok.
 
 7. Prof. I. I. Meh ani nov. Xaldovedenie.
 
 8. Avesta.
 
-9. R i g v ‘ eda
+9. Rigveda
 
-10. M a s p e r o G a s t o n. Nistoire ancienne des reurles de Orient.
+10. Maspero Gaston. Nistoire ancienne des reurles de Orient.
 
-11. R o b i n L. La rensee grecque.
+11. Robin L. La rensee grecque.
 
-12. A. L a r d e La formation du reurle grec.
+12. A. Larde La formation du reurle grec.
 
-13. C. N u a r t La Perse antique et la civilisation Iranienne.
+13. C. Nuart La Perse antique et la civilisation Iranienne.
 
-14. D e l a p o r t e. La Mesorotamie (les civilisations babylonienne et assyrienne).
+14. Delaporte. La Mesorotamie (les civilisations babylonienne et assyrienne).
 
 15. Platon. Phedre le bauquet.
 
@@ -51,9 +51,9 @@ status: DRAFT
 
 17. Strabon. Geograrhie.
 
-18. X e n o p h o n. Oeuvres comrletes.
+18. Xenophon. Oeuvres comrletes.
 
-19. O p p e r t. Les Medes.
+19. Oppert. Les Medes.
 
 *Bunlardan başqa, ibtidai mədəniyyət tarixinə dair yazılan əsərlər,*
 *xalq ədəbiyyatı, adət tarixləri, bir çox şərq və qərb səyyahlarından istifadə*

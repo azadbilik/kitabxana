@@ -18,7 +18,7 @@ M.F.Axundovun “Aldanmış kəvakib”
 
 adlı hekayəsi əsasında işlənmişdir
 
-**İ Ş T İ R A K E D Ə N L Ə R**:
+**İŞTİRAK EDƏNLƏR**:
 
 YusifSərrac
 

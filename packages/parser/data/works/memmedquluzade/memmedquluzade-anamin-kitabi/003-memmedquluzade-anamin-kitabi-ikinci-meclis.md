@@ -14,7 +14,7 @@ status: DRAFT
 ---
 -Rüstəm bəyin zal otağı. Ortalıqda uzun stol, ətrafında sandalyalar üstə əyləşiblər cəmiyyəti-xeyriyyə üzvləri: başdan Rüstəm bəy ki, cəmiyyəti-xeyriyyənin sədridir; onun sağ tərəfində Zivər xanım, sol tərəfində Teymurbəy. Ondan savayı əyləşiblər: Mirzə Zeynal–millətpərəst, Səlimə xanım–müəllimə, Aslan bəy, İsmayıl ağa, Münəvərxanım, Səməd Vahid, Hüseyn Şahid, yanında məktəb şagirdi, fəsli. Kənarda, yerdə diz üstə əyləşiblər: Mirzə Məhəmmədəli, Mirzə Bəxşəli, yanında bir məktəb şagirdi, börklü. Qapının yanında üç-dörd nəfər fəqir və qeyri adamlar ki, ayaq üstə durub iclasa tamaşa edirlər. Otağın küncündə, camaata görükməyən yerdə, pərdə dalında Zəhrabəyim və Gülbahar oturub, məclisə nəzər eləyirlər. Üzvlərin hərəsinin qabağında bir vərəq ağ kağız və qələmtəraş; sədrin qabağında zəng. Adamların çoxu papiros çəkir.*
 
-R ü s t a m b ə y. Qospoda, zasedanie obyavlyayu otkrıtım.
+Rüstəm bəy. Qospoda, zasedanie obyavlyayu otkrıtım.
 
 Mirzə Zeynal (durur ayağa və yumruğunu silkələyə-silkələyə, acıqlı). Ağalar, ana dilindən başqa burada özgə dil danışmaq olmaz. Ana dili, ana dili. Türk dili, milli dil.
 

@@ -601,4 +601,4 @@ Ey cənab tamada, cənab tamada!..
 
 **Kişi** — Toyumuz davam edir!..
 
-*(P Ə R D Ə)*
+*(PƏRDƏ)*

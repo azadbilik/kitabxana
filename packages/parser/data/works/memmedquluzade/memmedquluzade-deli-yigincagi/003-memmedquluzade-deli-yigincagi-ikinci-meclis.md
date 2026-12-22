@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99li%20y%C4%B1%C4%9F%C4%B1nca%C4%9F%C4%B1%2F%C4%B0kinci%20m%C9%99clis
 status: DRAFT
 ---
-Ikinci məclis vaqe olur Fazil Məhəmməd ibn Yəqubun evində. Oturub Fazilin övrəti Məşədi Zeynəb, başı aşağı, qəmgin; yanında beş-altı yaşında oğlu H e y d ə r öz-özünə oxuyur. Uzaqdan küçə uşaqlarının qiylü qalı eşidilir və küçə qapısını daşa basırlar. Daxil olurlar dəli Molla Abbas və dəli övrəti Pırpız Sona. Bunları küçə uşaqları daşa basa-basa qovurlar içəri. Məşədi Zeynəb bunları görcək tez durur ayağa və yerdən başmaq tayını götürüb, atır dəlilərin üstə. Dəlilər ağlamsınırlar və bir tərəfdən küçə uşaqlarından qorxurlar, bir tərəfdən də Məşədi Zeynəbin başmaq atmağından özlərini qoruyurlar.
+Ikinci məclis vaqe olur Fazil Məhəmməd ibn Yəqubun evində. Oturub Fazilin övrəti Məşədi Zeynəb, başı aşağı, qəmgin; yanında beş-altı yaşında oğlu Heydər öz-özünə oxuyur. Uzaqdan küçə uşaqlarının qiylü qalı eşidilir və küçə qapısını daşa basırlar. Daxil olurlar dəli Molla Abbas və dəli övrəti Pırpız Sona. Bunları küçə uşaqları daşa basa-basa qovurlar içəri. Məşədi Zeynəb bunları görcək tez durur ayağa və yerdən başmaq tayını götürüb, atır dəlilərin üstə. Dəlilər ağlamsınırlar və bir tərəfdən küçə uşaqlarından qorxurlar, bir tərəfdən də Məşədi Zeynəbin başmaq atmağından özlərini qoruyurlar.
 
 Məşədi Zeynəb (acıqlı). Itilin cəhənnəmə buradan!
 
@@ -73,7 +73,7 @@ Fazil [Məhəmməd] (durur Molla Abbası evdən qovur). Cəhənnəm ol! Çıx ge
 
 və Sona qaçırlar çölə, ara bir qədər sakit olur).
 
-Fazil [M ə h ə m m ə ə d] (Zeynəbə). Zeynəb, sənə bir söz deyəcəyəm. (Zeynəb dinmir, qulaq asır). Qulaq as gör nə deyirəm. Şəriətdə belə yazılıb ki, bir kişi ki, dəli oldu, onun övrəti ondan boşdu, onların talağı oxunmuş kimidi; bu mənim bədbəxt qardaşım Molla Abbasın dəli övrəti Pırpız Sonadır ki, mənim qabağımda qol-qıçı açıq gəzir və mən də ona xahi-nəxahi nəzər etməyə məcbur oluram, buna şəriət sahibi bəhər hal razı ola bilməz.
+Fazil [Məhəmməd] (Zeynəbə). Zeynəb, sənə bir söz deyəcəyəm. (Zeynəb dinmir, qulaq asır). Qulaq as gör nə deyirəm. Şəriətdə belə yazılıb ki, bir kişi ki, dəli oldu, onun övrəti ondan boşdu, onların talağı oxunmuş kimidi; bu mənim bədbəxt qardaşım Molla Abbasın dəli övrəti Pırpız Sonadır ki, mənim qabağımda qol-qıçı açıq gəzir və mən də ona xahi-nəxahi nəzər etməyə məcbur oluram, buna şəriət sahibi bəhər hal razı ola bilməz.
 
 Məşədi Zeynəb (Fazilə). Bəs nə eləmək istəyirsən?
 
@@ -137,7 +137,7 @@ Küçədə fərraş Şimrəli əlində şallağ daxil olur və Pırpız Sonaya d
 
 Fərraş Şimrəli. Tərpənmə, həkim gəlir.
 
-H ə k m L a l b y u z daxil olur, bir əlində mizanül-hərarə, o biri əlində yenə həkimlikdə lazım olan qulaq lüləsi. Fazil Lalbyuzu görüb, çox təəccüb edir. Molla Abbas çöl qapıda durub, adamların cəmisinə təzim edir; habelə Pırpız Sona.
+Həkim Lalbyuz daxil olur, bir əlində mizanül-hərarə, o biri əlində yenə həkimlikdə lazım olan qulaq lüləsi. Fazil Lalbyuzu görüb, çox təəccüb edir. Molla Abbas çöl qapıda durub, adamların cəmisinə təzim edir; habelə Pırpız Sona.
 
 Fərraş Şimrəli (Fazilə). Həzrət Fazilə ərz olsun ki, bu cənab (həkimi nişan verir) məşhur professor Lalbyuzdur ki, dəlilərə elə bir dava verir ki, dəli üç gün çəkmir ki, şəfa tapır və sənin-mənim kimi ağlı başına gəlir.
 

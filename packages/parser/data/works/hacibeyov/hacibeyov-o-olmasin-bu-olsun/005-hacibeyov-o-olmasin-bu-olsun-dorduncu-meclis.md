@@ -91,7 +91,7 @@ Məşədi İbad. Əşi, siz bu gəlini gətirəndə bir baxmadınız görək, bu
 Hamı. Bu nə əcəb sözdür?! Həlbəttə, gəlin arvad olar!
 Məşədi İbad. Amma bu gəlin kişi çıxdı. Rüstəm bəy mənim evimi yıxdı, qızın əvəzinə mənə kişi göndərdi. O da qaçdı getdi.
 Hamı. Paho!… Bu nə işdir ki, o görübdür, belə də adam aldatmaq olarmı?
-B i r i s I. Bəs nə tövr olsun, neyləməli?
+Birisi. Bəs nə tövr olsun, neyləməli?
 Həsənqulubəy. Məşədi, bir əlli manat ver, gedim bu saat qubernatoru buraya gətirim? Razısan?
 Məşədi İbad (azarlı kimi). Yox….
 Rzabəy. Məşədi, iyirmi manat ver, bu saat qəzetdə Rüstəm bəyi biabır eyləyim, razısan.
@@ -115,7 +115,7 @@ Sənəm. Hə! … hə!…
 Hamı (Məşədi İbada). Razısan?
 Məşədi İbad. Hə! … hə!…
 Hamı Razısız?
-M ə ş ə d i İ b a d və S ə n ə m Hə! … hə!…
+Məşədi İbad və Sənəm Hə! … hə!…
 Hamı. Bəs gedək biz?
 
 Məşədi İbad.
@@ -126,9 +126,9 @@ Qoy kəbini kəssin.(2 dəfə)
 
 Sənəm. Hə!… Hə!…
 Məşədi İbad (xora). Razısız?
-X o r Hə Hə!… Razıyıq!… Hə, Hə!… Bəs gedək biz?
+Xor Hə Hə!… Razıyıq!… Hə, Hə!… Bəs gedək biz?
 
-*Bu əsnada səhnənin dal pərdəsi qalxır, S ə r v ə r ilə G ü l n a z hündürdə dayanıb görünürlər. Tar çalınır.*
+*Bu əsnada səhnənin dal pərdəsi qalxır, Sərvər ilə Gülnaz hündürdə dayanıb görünürlər. Tar çalınır.*
 
 Sərvər (bayatı-qacar oxuyur).
 

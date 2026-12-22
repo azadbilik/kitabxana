@@ -49,7 +49,7 @@ Daxili işlər naziri cavab vermək istədi:
 
 – Heç kim!– deyə özü öz sualına cavab verdi.– Heç kim! Mayor Lisaneviç heç kimdir! Sıfırdır! Sıfır!.. Allah bu qırğının cəzasını Romanovlara verəcək!..
 
-E P İL O Q
+EPİLOQ
 
 Xacə əlində şam tutub sarayın qaranlıq arakəsmələri ilə irəlidə addımlayırdı. Ağabəyim Ağa onun ardınca gedirdi.
 

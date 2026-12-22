@@ -71,7 +71,7 @@ Yetər, Gülpəri.
 Gülpəri. Salaməleyküm!
 Yetər. Xoş gəlibsən! Otur görək. Uşaqların-zadın sağ-salamatdılarmı?
 Gülpəri. Canına duaçıdırlar.
-Y e t ə p. Qurbanəli azarlıydı, indi yaxşıdımı?
+Yetər. Qurbanəli azarlıydı, indi yaxşıdımı?
 Gülpəri. Qurbanəli dəli olub, başına at təpib.
 Yetər. Necə, ay arvad?
 Gülpəri. Ağıldan kəm olub, bilmirəm deyir, hansı dəli başını doldurubdur ki, "balaca oğlunu qoy oxusun". Deyirəm ay kişi, başına atmı təpib? Dana-buzovumuzu kim otarar? Deyir: "Sən bilmirsən! Oğlum oxuyub abrizinni olacaq".
@@ -120,7 +120,7 @@ Yetər içəri daxil olur. Molla yerindən durub təzim edir.
 
 Yetər. Əyləş! Xoş gəlibsən!
 Molla. Çox razıyam, ana! Buyruğunuz nə ola?
-Y e t ə p. Gülpəri demədimi?
+Yetər. Gülpəri demədimi?
 Molla. Bəli, bəli, bildim. Çox əcəb. Ancaq sizdən təvəqqe edirəm ki, düz qəlblə bu işə baxdırasıiız və gərəkdir ki, puldan əsla fikir etmiyəsiniz. Çünki o cinlər ki, mən onlara hökm edəcəyəm, pul barəsində çox danışıqlar sevməyirlər.
 Yetər. Ay molla, nə ki lazımdır sən elə və necə ki gərək olsa, mən hazıram. Ancaq iş düzəlsin və oğlum bilməsin.
 Molla. Oğlanın bilməməyindən arxayın olun. Ancaq mənim dualarım özğələrinki kimi deyil, mənim dualarımın hərəsinin ayrı-ayrı qiyməti var….
@@ -158,7 +158,7 @@ Yetər. Arxayın ol!
 Gülpəri. Qarnına şiş girsin, a molla! Gördün hələ, mənə dırnağa baxmadı!
 Yetər. Həlbət doğru deyir: "Bu gün dırnağa baxmaq olmaz". Bunlar hamısı kitablarda yazılıbdır, özlərindən demirlər ki.
 Gülpəri. Doğrudur, a bacı. Gördünmü sən allah, allahın tatı necə yerbəyer hamısını düz dedi!
-Y e t ə p. Hər kəsə desən ki, Molla Qasım filan şeyi, filan əhvalatı kitabnan tapdı, deyəcəklər: "İnanmayın". Axı, necə inanmayım ki, gözümün qabağında öz adımı da bildi, oğlumun adını da bildi və nədən ötrü baxdırıram, hətta onu da bildi!
+Yetər. Hər kəsə desən ki, Molla Qasım filan şeyi, filan əhvalatı kitabnan tapdı, deyəcəklər: "İnanmayın". Axı, necə inanmayım ki, gözümün qabağında öz adımı da bildi, oğlumun adını da bildi və nədən ötrü baxdırıram, hətta onu da bildi!
 (Üzünü xalqa tərəf tutur.) Bunların hamısını evi yıxılmış birbəbir kitaba baxıb dedi!
 Gülpəri. İndi görək, bir həftədən sonra nə olacaqdır.
 Yetər. İnşaallah, belə bilirəm ki, bir ayadək toyunu eliyək!

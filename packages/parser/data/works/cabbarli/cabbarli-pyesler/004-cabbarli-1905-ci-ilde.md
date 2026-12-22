@@ -28,7 +28,7 @@ Bahadır bəy – millətçi intelligent
 Ağamyan – erməni kapitalisti, mədən sahibi
 Haykaz – onun oğlu, zabit məktəbi tələbəsi
 Qubernator – Bakı general-qubernatoru
-M a r i y a T i m o f e y e v n a – onun arvadı
+Mariya Timofeyevna – onun arvadı
 Allahverdi Əsri yan – Qarabağ kəndlisi (erməni)
 Nabat – onun arvadı
 Eyvaz – onun oğlu, inqilabçı-işçi
@@ -41,7 +41,7 @@ Volodya – inqilabçı-işçi
 Arşak
 Aram
 Murad,
-M a k s i m o v işçilər
+Maksimov işçilər
 Baxmetyev
 İşçi Səməd
 Karapet

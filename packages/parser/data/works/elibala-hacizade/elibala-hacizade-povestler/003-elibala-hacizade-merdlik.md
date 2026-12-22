@@ -731,4 +731,4 @@ Nüsrət hüznlə cavab verdi. Arzu ağzını açıb nəsə demək istədi. Laki
 
 1987, Bakı
 
-R O M A N
+ROMAN

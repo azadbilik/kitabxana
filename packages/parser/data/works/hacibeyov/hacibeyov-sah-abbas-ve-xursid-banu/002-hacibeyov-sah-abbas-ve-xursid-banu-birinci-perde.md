@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eah%20Abbas%20v%C9%99%20Xur%C5%9Fid%20Banu%2FBirinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-Bir meşədə vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. O d u n ç u öz i k i o ğ l u ilə odun yığırlar.
+Bir meşədə vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. Odunçu öz iki oğlu ilə odun yığırlar.
 
 Odunçu (rast üstə)--
 
@@ -297,7 +297,7 @@ Musiqi. Vəzir gedir.
 
 Vəzir--Gəliniz padşahın hüzuruna!
 
-O ğ l a n l a r i k i s i d ə (ağlaşıb qışqırırlar)--Axı bizim günahımız nədir; bizi öldürürsünüz?! Padşah, bizi başına çevir, öldürmə! Padşah, qurban olaq, bizi öldürmə!
+Oğlanlar ikisi də (ağlaşıb qışqırırlar)--Axı bizim günahımız nədir; bizi öldürürsünüz?! Padşah, bizi başına çevir, öldürmə! Padşah, qurban olaq, bizi öldürmə!
 
 Şah (qeyz ilə)--
 

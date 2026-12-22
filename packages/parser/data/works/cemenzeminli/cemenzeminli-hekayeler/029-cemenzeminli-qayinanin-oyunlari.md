@@ -39,7 +39,7 @@ Oğlunu əlindən allam,
 
 Çatla, boğul, qayınana!”
 
-(E l s ö z l ə r i)
+(El sözləri)
 
 Mənim sizə nağıl edəcəyim qayınana olduqca məşhurdur – bunu tanımayan yoxdur; xeyirə-şərə yarar, bazarda növbələrdə dolaşar, tramvaya minmək lazım gəlsə, pilləkəni yarım saat avara qoyar və özünü içəri soxduqdan sonra da bir saat döyüşər.
 

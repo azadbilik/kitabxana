@@ -160,7 +160,7 @@ Hacı  Qara: A qardaş, mən dinc, farağat kəsb əhliyəm. Yoldan ötdüyüm y
 
 Murov: Xəlil  yüzbaşı, buyur ki, hamınız yarağınızı salın! Sonra hər kim təqsirlidir, məlum olar!
 
-M k r t ı ç və A r a k e l: Ay ağa, vallah bizim yarağımız yoxdur! İstəyirsən, yaxın gəlin, baxın.
+Mkrtıç və Arakel: Ay ağa, vallah bizim yarağımız yoxdur! İstəyirsən, yaxın gəlin, baxın.
 
 Xəlil  yüzbaşı: (Hacı  Qaraya) A kişi, sən yarağını sal, Murov buyurur!
 

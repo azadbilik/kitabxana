@@ -24,7 +24,7 @@ Səfər əlində süpürgə daxil olur.
 Səfər . Xanım, dur o biri otağa keç, buranı süpürüm. (Səriyyə keçir. Səfər
 süpürür.) Dünyada qəribə axmaq adamlar var ha! Mənə dəli deyirlər, amma məndən dəliləri çoxdur. Budur, mənim ağam gedib xalqın qızını, adaxlısını güc ilə tutub gətirib ki, nə var, bəs səni oğlumçun alacağam. Belə də, mən ölüm axmaq iş olar! İndi bir ay üç həftə iki gündür ki, qızı burada dustaq eləyiblər. O da, rəhmətliyin qızı, hələ uzun ağlayır. Hələ uzun "Rüstəm, Rüstəm!" – deyib başımızı dəng eləyir. İndi ağalarım buraya məsləhətə gələcəklər. Gərək otağı süpürüm. (Süpürür.) Qəribə burasıdır ki, oğulun biri razı deyil, amma atası və o biri oğlanları razıdırlar. O deyir belə, o birilər deyirlər, xeyr, belə, mən də deyirəm, lap hələ belədir ki, var. (Gedir.)
 
-Həmzə, Çimnaz, Camal, sonra da M ə h ə r r ə m daxil olurlar.
+Həmzə, Çimnaz, Camal, sonra da Məhərrəm daxil olurlar.
 
 Həmzə. Sən necə bilirsən, ay Çimnaz? Mən deyirəm ki, bu sözü Səriyyəyə deyək.
 

@@ -43,23 +43,23 @@ Onuncu: Ruh var olan bir şeydir; lakin gözlə görünməz. Əgər birisi Babı
 
 Lakin əgər bir kimsə Babın dinini qəbul etməyib cəhalət və qəflət içində ölərsə, ruhlu münkirlərin ruhlarının məqamı olan “nəfy”ə daxil olacaq və bu qaranlıq məqamda o vaxtadək dolaşacaqdır ki, başqa bir dövrdə və yaxud müxtəlif dövrlərdə yenə də bu aləmə qayıda və haqqı anlayaraq “isbata” daxil ola.
 
-O n b i r i n c i: Babın dinində oruc, namaz, xüms, zəkat və həcc kimi bütün əməllər onun tabe’lərindən saqitdir. Amma Şirazda Bab Seyyid Əli Məhəmmədin doğulduğu yeri ziyarət etmək onun varlı peyrəvləri üçün vacibdir və bu ev babilərin qibləsi sayılmaqdadır.
+On birinci: Babın dinində oruc, namaz, xüms, zəkat və həcc kimi bütün əməllər onun tabe’lərindən saqitdir. Amma Şirazda Bab Seyyid Əli Məhəmmədin doğulduğu yeri ziyarət etmək onun varlı peyrəvləri üçün vacibdir və bu ev babilərin qibləsi sayılmaqdadır.
 
-O n i k i n c i: Adam öldürməyi və xalqın malını oğurlamağı Bab haram etmişdir. Onun dinində cihad da yoxdur; amma babilərə əziyyət verən şəxslərə qarşı müdafiəni vacib bilir. Zəncanda Molla Məhəmmədəlinin, Mazəndəranda Molla Hüseyn Buşrəvinin müharibələri müdafiə məqsədi ilə olmuşdur.
+On ikinci: Adam öldürməyi və xalqın malını oğurlamağı Bab haram etmişdir. Onun dinində cihad da yoxdur; amma babilərə əziyyət verən şəxslərə qarşı müdafiəni vacib bilir. Zəncanda Molla Məhəmmədəlinin, Mazəndəranda Molla Hüseyn Buşrəvinin müharibələri müdafiə məqsədi ilə olmuşdur.
 
 Eyni surətdə uşaqları tərbiyə etmək üçün onları çubuqla döymək haramdır. Hər kəs öz fitrətinin təqazasına görə tərbiyə alacaqdır. Çubuqla döymək onların əhvalında can, əql və ürək zərərindən başqa heç bir fayda ilə nəticələnməz.
 
-O n ü ç ü n c ü: Qız və oğlan uşaqlarının tə’lim və tərbiyəsi tə’kid olunmuş savab işlərdəndir.
+On üçüncü: Qız və oğlan uşaqlarının tə’lim və tərbiyəsi tə’kid olunmuş savab işlərdəndir.
 
 Ondördüncü: Keçmiş peyğəmbərlər Babın e’tiqadınca məzhərdirlər; lakin bu fərqlə ki, onlardan hər birinin rütbəsinə görə bə’ziləri “fəzilətli”, bə’ziləri “aşağı” dərəcəli olurlar. Bab peyğəmbərlikdə sonunculuq iddiasını bəd’ət sayır və bunu həvayi-nəfsin nəticələrindən bilir; çünki o, dində təcdidi, təkmili və tənsixi zəruri şeylərdən hesab edir və deyir ki: Əcəba, İsa, Musa dininin batil edəni olmadımı? Məhəmməd İsa dinini batil etmədimi? O, sonradan gələn məzhərlərə dində təkmil və tənsix yaratmaq üçün ixtiyar vermiş və aləmi qətiyyən məzhərdən xali bilməmişdir.
 
 Hal-hazırda diri məhzər olan Mirzə Hüseynəli, Babın əqidəsinə görə onun bə’zi əhkamını dəyişdirmək və onun dinində bə’zi qanunları artırmaq ixtiyarına malikdir.
 
-O n b e ş i n c i: Babi alimlərinin əlaməti islam alimlərinin əmmaməsi kimi on beş batmanlıq, günbəd şəklində kobud deyil, dərvişlərin sarıqları kimi yüngüldür.
+On beşinci: Babi alimlərinin əlaməti islam alimlərinin əmmaməsi kimi on beş batmanlıq, günbəd şəklində kobud deyil, dərvişlərin sarıqları kimi yüngüldür.
 
 Onaltıncı: Mərdi-Səyyahın dediklərindən Bab Seyyid Mirzə Əli Məhəmmədin özünün dəxi xariqa’data və mö’cüzələrə qail olduğu anlaşılmadı. Amma diri məzhər olan Mirzə Hüseynəli mö’cüzənin qüdrətini və xariqa’datı izhar etmək iddiasındadır. Ancaq bir, yaxud iki nəfərin hüzurunda deyil, bəlkə Yer üzünün bütün xalqlarının vəkilləri gərək bir yerə toplanaraq öhdələrinə alsınlar və borc bilsinlər ki, əgər o bir mö’cüzə göstərsə, o vaxt Babın dinini qəbul etsinlər. O surətdə diri məzhər olan Mirzə Hüseynəli xalq vəkillərinin tələb etdikləri hər bir mö’cüzəni göstərəcəkdir.
 
-O n y e d d i n c i: Onda birdən artığına qazanc ilə pul vermək Babın dinində haramdır.
+On yeddinci: Onda birdən artığına qazanc ilə pul vermək Babın dinində haramdır.
 
 Onsəkkizinci: Yoxsul dindaşlara kömək etmək varlı babilərə vacibdir.
 

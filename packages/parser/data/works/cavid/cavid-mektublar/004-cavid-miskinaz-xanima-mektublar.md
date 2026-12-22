@@ -106,7 +106,7 @@ Fərman – Baxşının oğlu, elektrik mühəndisi, ali təhsilini Bakıda alm�
 
 Qumralın nişanlısı
 
-M ü n ş ı z a d ə – maarif naziri
+Münşizadə – maarif naziri
 
 Böyükağa – xalça fabrikinin sahibi
 
@@ -114,7 +114,7 @@ Balacaxanım – onun arvadı
 
 Püstə – onların xidmətçisi
 
-Ş ə p p ə r ə x a t u n – ümumxana sahibəsi və başqaları
+Şəppərə xatun – ümumxana sahibəsi və başqaları
 
 ...Hadisə Təbrizdə baş verir. Xalça fabrikinin sahibi Böyükağa fabrikdə fəhlə işləyən Qurbanın arvadı Laləni ələ gətirmək istəyir. Lakin o, buna nail ola bilməyir. Laləni müdafiə edən Qurbanı Böyükağanın adamları bərk döyür, başına ağır zərbələr endirirlər. Qurban çox pis vəziyyətdə ordan baş götürüb qaçır. Bütün bunlardan sonra Lalə qızı Qumral ilə, qardaşı Baxşı da oğlu Fərmanla birlikdə Bakıya gəlirlər. Lalə Bakıda tikiş fabrikində işləməyə başlayır. Uşaqlar da burda təhsil alırdar. Qumrad konservatoriyanı bitirərək musiqiçi, Fərman isə elektrik mühəndisi ixtisası alırlar.
 

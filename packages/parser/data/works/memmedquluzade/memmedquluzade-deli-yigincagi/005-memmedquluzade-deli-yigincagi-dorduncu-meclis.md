@@ -29,7 +29,7 @@ Farmasyon Rüstəm (cəld durur ayağa və əllərini ölçə-ölçə). De, de, 
 
 Molla Abbas. Bəli, ey mənim huş və zəkavət, əql və fərasət sahibi olan yoldaşlarım! Ərz olsun xidməti-şərifinizə ki, Ağayi-Fazil Məclisi öz "Ixtiyarat" kitabında belə rəvayət edir ki, (avaznan) əz həzrət imam Məhəmməd Baqir mənqul əst ki, hər kəs rəcəb ayının birinci günü iki min rükət namaz qıla və qabaqkı rükətdə iki min dəfə tövhid zikr edə və üç min dəfə "inna ənzəlna" oxuya və oxuyub qurtarana kimi üzü qibləyə dura, haman şəxs ayın axırına kimi qarın ağrısı görməz; vallahi görməz, billahi görməz.
 
-Burada Farmasyon Rüstəm və Sərsəm Heydər qah-qah ilə gülürlər; Həmzad Qurbanvə Pırpız Sona ağlayırlar; C i n n i M u s t a f a da dizlərini yerə döyür və çığırır. Bir neçə mömün əllərində təsbeh, ağlaya-ağlaya daxil olub soruşurlar: "biz də mərsiyəyə, ağlamağa gəlmişik. Ağlayın ey şiələr!".
+Burada Farmasyon Rüstəm və Sərsəm Heydər qah-qah ilə gülürlər; Həmzad Qurbanvə Pırpız Sona ağlayırlar; Cinni Mustafa da dizlərini yerə döyür və çığırır. Bir neçə mömün əllərində təsbeh, ağlaya-ağlaya daxil olub soruşurlar: "biz də mərsiyəyə, ağlamağa gəlmişik. Ağlayın ey şiələr!".
 
 Cinni Mustafa (ara sakit olandan sonra). Bax, Molla Abbas, istəyirsən mən dabanımı yerə vurum, buradan bir quş çıxsın? Bax, deyirsən vurum? Mən Ağayi-Məclisidən qorxmayacağam ki! (Dabanlarını vurur yerə). Bax, mən də üzü qibləyə durmuşam. Bəs Ağayi-Məclisi niyə üzü qibləyə durur?
 

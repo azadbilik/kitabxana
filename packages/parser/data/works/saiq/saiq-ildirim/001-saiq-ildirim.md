@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Beş pərdəli dram
 
-**İ Ş T İ R A K E D Ə N L Ə R**:
+**İŞTİRAK EDƏNLƏR**:
 
 *İldırım – inqilabçı kəndli*
 *MirzəMöhsün – kənd müəllimi*

@@ -141,7 +141,7 @@ Bahadır. Ah, xanım əfəndi! İnsan gələcəyini bilsə idi ağlı çaşardı
 Sona. İndi siz beş gündən sonra getməlisiniz, deyilmi?
 Bahadır. Bəli!
 Sona. Nə ümidlə gedirsiniz?
-B a h a d ı p. Ümidim daha bir də sizinlə görüşmək!
+Bahadır. Ümidim daha bir də sizinlə görüşmək!
 Sona (yerə baxıb). Görüşüb, daha bir də ayrılmaq....
 
 (İkisi də xeyli vaxt bir-birinin əllərini tutub fikirdə qalarkən.)

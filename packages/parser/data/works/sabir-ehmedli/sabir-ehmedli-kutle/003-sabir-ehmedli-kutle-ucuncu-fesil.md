@@ -52,7 +52,7 @@ Odur ki, bağlıyam sana,
 Hankı səmtə, hansı yana
 Hey uçsam da yuvam sənsən.
 Ayrılarmı könül candan,
-A Z Ə R B A Y C A N,
+AZƏRBAYCAN,
 AZƏRBAYCAN!
 
 – A-ZƏR-BAY-CAN!
@@ -76,7 +76,7 @@ Buraya minlərlə insan yığışmışdır. Bu böyük qüvvədir. Lakin biz har
 – VƏ-Zİ-ROV! VƏ-Zİ-ROV! VƏ-Zİ-RÖ-V-V!!!
 – Topxanaya uzanan əllər kəsilməlidir! — ön cərgələrdən dilləndi.
 – Erməni ekstremistlərinə ÖLÜM!
-– Ö L Ü M!
+– ÖLÜM!
 – Xainlərə ÖLÜM!
 – ÖLÜM!
 – SATQINLARA ÖLÜM!

@@ -89,7 +89,7 @@ status: DRAFT
 
 *Çöldən Namazın səsi gəlir.*
 
-**Namaz**. Ay H ə s ə n, ay H ə s ə n!
+**Namaz**. Ay Həsən, ay Həsən!
 
 **Həsən** (qalxır). Bu, Namazın səsidir. (Cavab verir.) Bəli! Bəli!
 

@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eah%20Abbas%20v%C9%99%20Xur%C5%9Fid%20Banu%2F%C4%B0kinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-Padşahın otaqlarından birində vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. Ş a h A b b a s və ü ç n ə f ə r k e ç ə ç i keçə qayırmaqla məşğuldurlar. Keçənin biri hazır olub bir miz üstə sərilib, camaat tərəfindən görünür. O biri də fərş üstə sərilib, ora-burası düzəldilməkdədir.
+Padşahın otaqlarından birində vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. Şah Abbas və üç nəfər keçəçi keçə qayırmaqla məşğuldurlar. Keçənin biri hazır olub bir miz üstə sərilib, camaat tərəfindən görünür. O biri də fərş üstə sərilib, ora-burası düzəldilməkdədir.
 
 Şah Abbas (keçədən əl çəkib)
 
@@ -55,7 +55,7 @@ Sayəsində ağlının tutsun məqami alini.
 Ağa ilə şöhrət tapar zillətdə qalmış bir gəda,
 Nikbəxtdir ol kişi kim, əqli vermişdir xuda.
 
-Ş a h bu sözləri oxuyarkən keçəçilər əllərindəki keçəni yumurluyub hazır edirlər. Sonra şah bu sözlərini qurtaran tək zeyldəki təsnifi oxuya-oxuya keçə təpirlər, ayaqlarını (takt ilə) vururlar.
+Şah bu sözləri oxuyarkən keçəçilər əllərindəki keçəni yumurluyub hazır edirlər. Sonra şah bu sözlərini qurtaran tək zeyldəki təsnifi oxuya-oxuya keçə təpirlər, ayaqlarını (takt ilə) vururlar.
 
 Hamı biryerdə (təsnif)--
 
@@ -165,7 +165,7 @@ Burda yoxdur heç kəs, bir sən isən, bir də ki, mən!
 Bil qənimət fürsəti, gəl et mənə izhari-eşq;
 Yanıma gəl, Xurşidim, gəl, gəl, gəl, ey nazik bədən!
 
-Musiqi. X u r ş i d və ş a h qolboyun olub otururlar.
+Musiqi. Xurşid və şah qolboyun olub otururlar.
 
 İkisi biryerdə--
 

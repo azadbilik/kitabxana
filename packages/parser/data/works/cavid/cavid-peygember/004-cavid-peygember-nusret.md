@@ -1006,7 +1006,7 @@ O böyük qüvvətə hörmət, tə’zim...
 
 (Dörd-beş adım qapıya doğru yürür)
 
-Peyğəmbər belində qılıc, həmailində altın qaplı kitab, sağında Əbu Talib oğlu , solunda X ə t t a b oğlu , arqada iki mücahid bulunduğu halda daxil olur. Şəmsa ilə ikinci rəisdən başqa hər kəs ikiqat əyilir.
+Peyğəmbər belində qılıc, həmailində altın qaplı kitab, sağında Əbu Talib oğlu , solunda Xəttab oğlu , arqada iki mücahid bulunduğu halda daxil olur. Şəmsa ilə ikinci rəisdən başqa hər kəs ikiqat əyilir.
 
 Baş  rəis
 

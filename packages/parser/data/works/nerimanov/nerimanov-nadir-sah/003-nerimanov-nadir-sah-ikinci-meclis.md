@@ -199,7 +199,7 @@ YARIM MƏCLİS
 Vaqe olur Xorasan yolunda. Bir neçə çadır, bir sərbaz əlində tüfəng çadırın qabağında gəzinir. İki sərbaz yavuqda durub
 çırpı  yığır.
 
-B i r i i c i  sərbaz. Ağlın nə kəsir, Xorasana getməkdən bir şey olacaq, ya yox?
+Birinci  sərbaz. Ağlın nə kəsir, Xorasana getməkdən bir şey olacaq, ya yox?
 İkinci  sərbaz. Necə?
 Birinci  sərbaz. Deyirlər sistanlılar qalanı möhkəm bərkidiblər.
 İkinci  sərbaz. Baxaq görək, necə olacaqdır. Şah gərək ki, bir xəbər gözləyir, ona görə hələ getmək istəmir.

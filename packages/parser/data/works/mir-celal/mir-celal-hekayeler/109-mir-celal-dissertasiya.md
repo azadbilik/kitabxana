@@ -56,7 +56,7 @@ Burnum da qulağım kimi yoxlandı, canımı dişimə tutub dözdüm, elə ki m�
 
 Qaragözov məndən bəzi şeylər soruşub yazdı: yaşın, sənətin, ünvanın, ailə vəziyyətin...
 
-– Yoldaş həkim, – dedim, – belə şeyləri adamdan qulluğa girəndo soruşurlar. Ailə vəziyyətinin, yainki sənətin qulaq azarına nə dəxli var? Qaragözov gü 1 ü m sü nd ü:
+– Yoldaş həkim, – dedim, – belə şeyləri adamdan qulluğa girəndo soruşurlar. Ailə vəziyyətinin, yainki sənətin qulaq azarına nə dəxli var? Qaragözov gülümsündü:
 
 – Siz, – dedi, – nə çox maraqlanırsınız. Bu suallar sizi qorxutmasın. Bunlar bizə elmi-tədqiqat üçün lazımdır. Biz xəstələrin harada, hansı ictimai təbəqələr içərisində, nə nisbətdə olduğunu müəyyən etməsək, əhaliyə xeyir verə bilmərik. Bunsuz təbabət elmi də inkişaf etməz. Məsələ bir sizin qulağınızla qurtarsaydı, nə dərd idi! Ancaq bu zəhrimar xəstəlik minlərlə qulağa girməyə yol axtarır. Mübarizə eləmək bizim borcumuzdur.
 

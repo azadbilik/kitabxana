@@ -59,7 +59,7 @@ mə’n edər.
 alırlar.
 Teymur. (məmnun qəhqəhəylə).  İştə səni bana sevdirən də şu rindanə xislət,  şu
 qürur və əzəmətdir.
-D i v a n b  əyi. Şair Kirmani böyük ruhşinasdır. O, pək gözəl biliyor ki, Teymur
+Divanbəyi. Şair Kirmani böyük ruhşinasdır. O, pək gözəl biliyor ki, Teymur
 hökumətləri yıqar, məmləkətləri yaqar;  ən məğrur hökmdarları əzər,  ən  şücaətli
 qəhrəmanları qəhr edər, fəqət dəyərli  şair və ədiblərə, alim və fazil  şəxslərə qarşı da o
 nisbətdə hörmət və məhəbbət bəslər. Iştə Səmərqəndin evləri, misafirxanələri deyil, şəhər
@@ -68,7 +68,7 @@ gəlmiyor. Yalnız  Şərq devlətləri deyil, hətta Qərb hökumətləri də e
 nümayəndələri göndərməkdən geri durmuyorlar.
 Teymur. Tüccar və sənətkarlara daha çoq sühulət və hörmət göstərməli. Çünki
 cihan, ancaq ticarət və sənaət sayəsində rifah bulur.
-D i v a n b  əyi. Əvət dün Ispaniya səfiri də bu nöqtəni qeyd ediyordu və böyük
+Divanbəyi. Əvət dün Ispaniya səfiri də bu nöqtəni qeyd ediyordu və böyük
 xaqanın fəzilət və məharətlərini saydıqca dili ağzına sığmıyordu.
 Teymur. Avropalıların dilləri başqa, yürəkləri daha başqadır. Hər halda
 məmləkətimiz arslanlar yurdu, qartallar yuvası olaraq qalmamalı. Bəlkə dünyada  ən
@@ -80,7 +80,7 @@ gələcək için bir başlanğıcdır. Bizim başladıqlarımızı gələcək n�
 beş-on şəhər deyil, bütün məmləkət tərəqqi və gözəlliklər için birər nümunə olmalı. Əvət,
 biz təməl daşı atıyoruz.  İştə bu təməl üzərində möhtəşəm binalar qurmaq və bu  şüarı
 çiçəkləndirmək... ancaq yeni nəslə, ancaq sarsılmaz gəncliyə aiddir.
-D i v a n b  əyi. (yazılan dəftərə baqaraq). Əcəba  şair imdi hanki vəq’əni qələmə
+Divanbəyi. (yazılan dəftərə baqaraq). Əcəba  şair imdi hanki vəq’əni qələmə
 alıyor?
 Şair. İştə son səfərlər... Türküstan ordusunun Kişmir səhrasındakı müvəffəqiyyətləri
 və sarsılmaz xaqanın Hindistanı fəth etməsi...
@@ -208,7 +208,7 @@ Orxan . Hər xüsusda əmin olunuz. (Tə’zim ilə çəkilir).
 Divanbəyi. Sağlıqla, oğlum, Elmas için məraq etmə!
 Teymur. (Divan bəyiyə). Yıldırıma bir məktub daha yaz, yarın Sobutay götürsün.
 Fəqət onun məktubu nə qadar qaba isə, bizimki də bir o qadar nəzakətli olsun.
-D i v a n b  əyi. Bən də öylə düşünüyorum. (Yola baqar).  İştə Sobutay kəndisi də
+Divanbəyi. Bən də öylə düşünüyorum. (Yola baqar).  İştə Sobutay kəndisi də
 gəliyor.
 Şair Kirmani, Aqbuğa və Sobutay gəlir, əyilirlər.
 Teymur. Qəhrəman Sobutay! Yarın bir məktub daha götürməlisin. Qoy Yıldırım
@@ -222,7 +222,7 @@ gün sonra Mısıra doğru hərəkətə başlarız. Oğullarımızdan Pir Məhə
 Hindistanı, Şahrux Mirza Xarəzm və Türküstanı, Miranşah isə Azərbaycan və Gürcüstanı
 idarə edər. Digər sərdarlar da hökumətimizə tabe olan başqa ölkələrə baqar.
 Sandaliyəyə otururlar.
-Q a r a q u  ş (gəlir,  əyilir). Azərbaycandan, oğlunuz Miranşahdan Divan bəyiyə
+Qaraquş (gəlir,  əyilir). Azərbaycandan, oğlunuz Miranşahdan Divan bəyiyə
 məktub.
 Teymur. Pəki, kəndisinə ver.
 Məktubu verir çıqar. Divan bəyi açar oqur.
@@ -293,7 +293,7 @@ Orxan . Hiç onsuz olurmu? Buyurun gedəlim.
 Dilşad . Gerçəkdən pək sevimli çocuq. Bənim də görəcəyim gəldi.
 Gedərlər. Gün batar, ay ışığı ətrafı sarmağa başlar.
 D  əmir qaya (gəlir; onların uzaqlaşdığım görüncə). Yahu,  şu Orxan da hiç yol
-adamı deyil, sanki Elması hiç görməmiş. (Dışarı çıqıb da təkrar içəri girən O l q a y  ı
+adamı deyil, sanki Elması hiç görməmiş. (Dışarı çıqıb da təkrar içəri girən Olqayı
 görür, heyrətlə). O kim? Nə gözəl də geyinmiş. Sanki gürcü knyazıdır, kim bilir, bəlkə Gürcüstandan Teymura yeni misafir gəlmiş. Nəmə lazım, kim olursa-olsun bən qarışmam.
 Orxan (çabuq geri dönər). Dəmirqaya!
 Dəmirqaya. Buyur.

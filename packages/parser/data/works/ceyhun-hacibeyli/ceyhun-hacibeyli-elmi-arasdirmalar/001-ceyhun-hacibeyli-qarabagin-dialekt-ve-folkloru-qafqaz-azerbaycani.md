@@ -1194,7 +1194,7 @@ Bu sonuncu ifadələrdən göründüyü kimi «hə» nidası sözlərin qarşıs
 Bəzən istehza məqamlarında işlənir.
 11. Hə, zalım oğlu!
 12. İyid oğlu, iyid!
-Qeyd etmək lazımdır ki, xalq danışığında ruhlandırıcı və heyranlıq bildirən sözlər bəzən danışanın fikirlərinə uyğun gəlmir. Bəzən heyranlıq bildirmək üçün söyüş işlədilir, xüsusilə, nəzərdə tutulmuş adam təqdim olunmadıqda: Məs: “K ö p ə y o ğ l u n nə oxuyurdu”.
+Qeyd etmək lazımdır ki, xalq danışığında ruhlandırıcı və heyranlıq bildirən sözlər bəzən danışanın fikirlərinə uyğun gəlmir. Bəzən heyranlıq bildirmək üçün söyüş işlədilir, xüsusilə, nəzərdə tutulmuş adam təqdim olunmadıqda: Məs: “Köpəyoğlun nə oxuyurdu”.
 
 ### XXXII. Xasiyyətlər
 

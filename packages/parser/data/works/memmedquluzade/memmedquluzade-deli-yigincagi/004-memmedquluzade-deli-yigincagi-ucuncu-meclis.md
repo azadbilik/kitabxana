@@ -21,7 +21,7 @@ Uşaqlar atdıqları daşın biri küçə qapılarının birinə dəyir, haman q
 
 vird edir, — hövlnak küçəyə çıxır və qabaqca uşaqların üstünə çığırıb, onları söyüb qovur.
 
-[M ə ş ə d I] Hacı. Cəhənnəm olun buradan, köpək uşağı köpək! (Sonra üzünü Molla Abbasa tutur). A kişi, genə bu yazıq övrəti
+[Məşədi] Hacı. Cəhənnəm olun buradan, köpək uşağı köpək! (Sonra üzünü Molla Abbasa tutur). A kişi, genə bu yazıq övrəti
 
 qol-qıçı açıq yanına salıb küçələri dolandırırsan? Allah sənə də lənət eləsin, səni əkib-doğan kişiyə də lənət eləsin!
 

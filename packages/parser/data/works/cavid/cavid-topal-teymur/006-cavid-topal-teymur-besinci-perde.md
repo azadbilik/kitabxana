@@ -21,23 +21,23 @@ Birinci növbətçi . Nə demək! Biri üç ay yaşayışdan zevq alırsa, altı
 İkinci növbətçi . Şuna baq, müharibə kəndisi də bir zevq deyilmi ya?
 Birinci növbətçi . Bıraq Allahı sevərsin. (Bir neçə adım aqsayaraq yürür.)
 Şam ətrafında vuruşurkən ayağıma bir ox dəydi də hala aqsıyorum, hala gecələr ağrıdan uyuyamıyorum.
-İ k i n c i n ö v b  ətçi (gülərək). Zərər yoq, saf mal sahibinə bənzər. Teymur da aqsaqdır, sən də... Yalnız aranızda bir fərq var ki, sən qarğasan, o qaraquş...
+İkinci növbətçi (gülərək). Zərər yoq, saf mal sahibinə bənzər. Teymur da aqsaqdır, sən də... Yalnız aranızda bir fərq var ki, sən qarğasan, o qaraquş...
 Birinci növbətçi (qızğın). Sus bə, sərsəm hərif!
 İkinci növbətçi . Pək gözəl, o qarğa olsun, sən qaraquş.
 Birinci növbətçi . Xayır, onu da istəməm.
 İkinci növbətçi . Pəki, o halda nə istərsin?
-B i r i n c i n ö v b  ətçi . Nə istəyəcəyim, baq  şu Anqara müharibəsi bənim hiç xoşuma getmiyor. Nə var, nə yoq, Teymur Yıldırımı yenəcəkmiş... Pəki, bənim xeyrim nə olur? Mısırda, Şamda hiç olmazsa əlimizə paradan-maldan bir  şey keçdi. Burda qalib gəlirsək. (Əlini avucuna vuraraq.) Söylə, baqayım, şu avcuma nə girəcək? Anqaranın quru, boş səhrasımı?
-İ k i n c i n ö v b  ətçi (istehzalı qəhqəhəylə). Vay, yəhudi dəllalı, vay! Sən müharibəyə yəğma içinmi gəldin?
+Birinci növbətçi. Nə istəyəcəyim, baq  şu Anqara müharibəsi bənim hiç xoşuma getmiyor. Nə var, nə yoq, Teymur Yıldırımı yenəcəkmiş... Pəki, bənim xeyrim nə olur? Mısırda, Şamda hiç olmazsa əlimizə paradan-maldan bir  şey keçdi. Burda qalib gəlirsək. (Əlini avucuna vuraraq.) Söylə, baqayım, şu avcuma nə girəcək? Anqaranın quru, boş səhrasımı?
+İkinci növbətçi (istehzalı qəhqəhəylə). Vay, yəhudi dəllalı, vay! Sən müharibəyə yəğma içinmi gəldin?
 Birinci növbətçi . Nə demək! Topal ad qazansın da arada bənim canım getsin, öyləmi?
 İkinci növbətçi . Sus, artıq yetişir; şu sözlər bir türkə yaraşmadığı kibi, bir əskərə hiç yaraşmaz.
 Birinci növbətçi . Nə demək? Sanki əskər insan deyilmi ya? (Sinirli). Əvət, nədemək! Ölüb-öldürən biz, gülüb-əylənən onlar! Çarpışıb-vuruşan biz, ad-san qazanan onlar! Ac-çıplaq qalan biz, zevqü səfayə dalan yenə onlar!
 İkinci növbətçi (gülərək). Yahu, sayıqlıyormusun, onlar kimdir, əcəba?
-B i r i n c i n ö v b  ətçi . Onlar, iştə saraylarda keyf sürən azğın padşahlar, dəli xaqanlar... Sərvət və səadət içində gülümsəyən qurnaz vəzirlər, yaramaz vəkillər... Eyşü nuş ilə vəqt keçirən hoppa şahzadələr, çılğın dərəbəylər...
+Birinci növbətçi. Onlar, iştə saraylarda keyf sürən azğın padşahlar, dəli xaqanlar... Sərvət və səadət içində gülümsəyən qurnaz vəzirlər, yaramaz vəkillər... Eyşü nuş ilə vəqt keçirən hoppa şahzadələr, çılğın dərəbəylər...
 İkinci növbətçi (məğrur qəhqəhəylə). Anlaşıldı, əvət anlaşıldı. Bu düşüncələr həp qorqaqlıqdan iləri gəliyor. (Əlilə onun omuzuna vuraraq.) Bana baq, hiç məraq etmə, bu gün-yarın Yıldırım basılır, yenə Səmərqəndə dönəriz.
 Birinci növbətçi . Xayır, bu qavğadan gözüm hiç su içmiyor. Yıldırımı pək qəhrəman diyorlar.
 İkinci növbətçi . Əcəba, onun nəsi qəhrəman imiş?
 Birinci növbətçi . Nə demək!  İştə qaç gündür yüz-yüzə duruyoruz. Hərif müharibəyi bıraqıb da  şikara çıqmış. Pəki, bundan nə çıqar? Demək o qadar məğrur ki, bizi saymaq belə istəmiyor.
-İ k i n c i n ö v b  ətçi . Zərər yoq, o bizi saymazsa biz onu sayarız. (Boru səsi eşidilir.) İştə Əmir gəliyor. (Baqar, heyrətlə). O nə? Sanki yüz-gözündən atəş saçılıyor.
+İkinci növbətçi. Zərər yoq, o bizi saymazsa biz onu sayarız. (Boru səsi eşidilir.) İştə Əmir gəliyor. (Baqar, heyrətlə). O nə? Sanki yüz-gözündən atəş saçılıyor.
 Teymur müharibəyə məxsus qiyafətdə gəlir. Divanbəyi, şair  Kirmani  və Aqbuğa onu izlər.
 Teymur. (son dərəcə kinli və qızğın bir ahənglə). Teymur - kəlbi-əqur! Teymur - kəlbi-əqur! Öyləmi, ah, öyləmi? 295
 Şair. Ehtimal sərxoş imiş. Yoqsa qoca bir sultanın ağzından öylə söz çıqmaz.
@@ -77,7 +77,7 @@ Birinci növbətçi (arqadaşına). Bu Divan bəyi qızı da pək tuhaf. Səmər
 Birinci növbətçi (istehzalı qəhqəhəylə). Nə demək! O da mı qavğa etməyə gəlmiş?
 İkinci növbətçi . Gülərsən ya... Hiç atalardan eşitmədinmi?! Çingizin anası bir qadın ola-ola at belinə bindi. Bütün qomşu ölkələri sıqışdırdı və qocaman bir səltənət qurdu.
 Birinci növbətçi . Nə demək, bu da Çingizin anasımı?
-İ k i n c i n ö v b  ətçi . Nə fərqi var, qadın qadındır. Bu da o cinsdən, bu da o nəsildən. Arslanın erkəyi, dişisi olur?
+İkinci növbətçi. Nə fərqi var, qadın qadındır. Bu da o cinsdən, bu da o nəsildən. Arslanın erkəyi, dişisi olur?
 Birinci növbətçi . Fəqət bana qalırsa, öydüyün şu dişi arslan müharibə için deyil, başqa bir av için gəlmiş olmalı... (Yola baqar.) Gözün aydın, iştə Dəmirqaya gəliyor.
 İkinci növbətçi . O ki, Orxanla bərabər Yıldırım yanına qaçmışdı.
 Birinci növbətçi . Nə demək! Orada yaşamamışlar da geri dönmüşlər.
@@ -166,16 +166,16 @@ fəqət şu iki sözü əsla! Əsla!
 Teymur. Əfsus ki, qardaş yarası daha acı, daha qorqunc olur.
 Sobutay. (gəlir, əyilir). Yıldırım hüzurunuza gəliyor.
 Teymur. Buyursunlar.
-Yıldırım iki nəfər Teymur əskəriylə gəlir. A q b u ğ a i l ə D i v a n b ə y i də bərabər bulunur.
+Yıldırım iki nəfər Teymur əskəriylə gəlir. Aqbuğa ilə Divanbəyi də bərabər bulunur.
 Divanbəyi. İştə, Osmanlı sultanı Yıldırım Bayazid!
 Aqbuğa. Yalnız sultan deyil, həm də cəsur bir komandan!
 Teymur. (yer göstərir, təvazölə). Buyurun, şevkətli Sultanım!
 Tanrı qulu Teymurdan daima ikram və ehtiram görəcəksiniz. Yorğunsunuz, rica edərim oturun. (Oturmaz, Teymur ona cibindən bir kağız çıqarıb verir). Lütfən  şu məktubu oqurmusunuz?
-Y  ı l d  ı r  ı m. (məktubu alır, aşırı dərəcədə gözlərinə yaqlaşdırır və Teymura iadə edər). Zatən yazıldığı zaman oqunmuş.
+Yıldırım. (məktubu alır, aşırı dərəcədə gözlərinə yaqlaşdırır və Teymura iadə edər). Zatən yazıldığı zaman oqunmuş.
 Teymur. İştə, bən şu məktubdakı sözlərinizi unutdum və sizi əfv etdim. Yalnız əfv etmək deyil, hətta məhəbbətinizi də qazanmaq istərim. Əvət, məhəbbətinizi də qazanmaq istərim. (Mə’nalı və məğrur bir tevr ilə şair Kirmaniyə baqar).  Əcəba, buna  şair nəsöylər?
 Şair. (səmimi və coşqun bir ahənglə). Məhəbbət! Məhəbbət!..  Əvət, bütün bəşəriyyəti xilas edəcək yalnız məhəbbətdir. Məhəbbətlə çırpınan bir çoban qəlbi, kin və ədavət püskürən bir sultan qafasından daha  şərəflidir. Əgər dünyanın  şanlı çarpışmaları, qanlı vuruşmaları nəticədə bir məhəbbət, fövqəlbəşər bir məhəbbət doğurmayacaqsa... bütün həyata, bütün kainata nifrətlər olsun.
 Teymur. Əcəba, məğrur Yıldırım nə düşünüyor?
-Y  ı l d  ı r  ı m. Düşünəcək bir  şey yoq.  Əvət, sən qalibsin. Lakin bu qələbə türk əqvamını deyil, yalnız fürsət bəkləyən qomşu hökumətləri məmnun etdi. (Acı bir köküs keçirdikdən sonra, çoq mütəəssir və şiddətli). Ah, daha doğrusu, Islam aləmini başsız qoydu.
+Yıldırım. Düşünəcək bir  şey yoq.  Əvət, sən qalibsin. Lakin bu qələbə türk əqvamını deyil, yalnız fürsət bəkləyən qomşu hökumətləri məmnun etdi. (Acı bir köküs keçirdikdən sonra, çoq mütəəssir və şiddətli). Ah, daha doğrusu, Islam aləmini başsız qoydu.
 Teymur. (iki-üç adım aqsayaraq Yıldırıma doğru yürür, məğrur və gur bir səslə). Hiç məraq etmə, xaqanım! Sən kor bir abdal, bən də dəli bir topal! Əgər dünyanın zərrə qadar dəyəri olsaydı, yığın-yığın insanlara, ucu-bucağı yoq məmləkətlərə... sənin kibi bir kor, bənim kimi bir topal müsəllət olmazdı.
 Pərdə
 

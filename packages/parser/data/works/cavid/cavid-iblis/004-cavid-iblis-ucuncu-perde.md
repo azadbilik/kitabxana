@@ -331,7 +331,7 @@ Həp yer yüzü qanlı, cümlə sərsəm...
 İnsandakı nəfsi-şumə daim
 İblis olur, ancaq olsa hakim.
 
-Bu sırada V a s i f l ə R ə ’ n a təlaş içində gəlirlər.
+Bu sırada Vasiflə Rə’na təlaş içində gəlirlər.
 
 R ə’ n a
 

@@ -128,7 +128,7 @@ Cəlal (başını qapıdan uzadır içəri). Dadaş, vallah, ağam gələndə de
 
 Cəlal. Gəlmirəm, sən keflisən.
 
-İ s k ə k d ə r. Cəlal, bilirsən Sokrat nə deyirmiş?
+İskəndər. Cəlal, bilirsən Sokrat nə deyirmiş?
 
 Cəlal. Sokrat kimdi?
 

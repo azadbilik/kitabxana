@@ -542,7 +542,7 @@ mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna veri
 
 **Tarverdi**. Vallah, sizə qurban olum! Dedi ki, Aslanbə ydən başqa sizə, kasıblara bir adam yox əl tutsun. Allah onun ömrün artıq eləsin. Gərək cavan olaydım.
 
-**Əsədbəy**. Eybi yoxdur, A s l a n b ə y də gətirdiyin odunları unutmaz.
+**Əsədbəy**. Eybi yoxdur, Aslanbəy də gətirdiyin odunları unutmaz.
 
 **Tarverdi**. Allah ona oğul versin! Allah onu, dedi ki, Allah onu...
 

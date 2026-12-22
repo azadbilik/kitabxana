@@ -21,7 +21,7 @@ status: DRAFT
 
 **Komsomolçu**. Yoldaşlar! Bu gün cəmi dünya proletarlarının böyük bayramıdır. Bu gün dünyanın hər yerində işçilər, kəndlilər əllərində qırmızı bayraqlar: “Yaşasın hürriyyət! Yaşasın əmək azadlığı! Yaşasın dünya inqilabı! Yaşasın beynəlmiləl!” – deyə on minlərlə, küçələrə, meydanlara çıxıb qışqırırlar. Avropa məmləkətlərində işçilər zavodçuların, fabrikantların əllərində, kəndlilər mülkədarların əllərində qul olub işləməkdədirlər. Milyonlarca işsiz qalanların bu gün bayram ocağı boşdur. Bunların hamısının ümidləri dünya inqilabında və
 
-Şuralar İt ti f a qın d a dır. Yaşasın hamı proletarları əzabdan qurtaran dünya inqilabı! Ura!..
+Şuralar İttifaqındadır. Yaşasın hamı proletarları əzabdan qurtaran dünya inqilabı! Ura!..
 
 **Camaatvəpionerlər** (qışqırırlar). Ura!..
 

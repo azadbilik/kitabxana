@@ -361,7 +361,7 @@ Azacıq burda bəkləyin yalınız,
 Şimdi nerdəysə şeyxiniz Sən’an,
 Gəlir əlbət... gəlir çıqar əl’an.
 
--Qızlar , ç o c u q l a r və d ə l i q a n l  ı l a r bir yerdə qarışıq səslə təranəsaz olaraq gəlirlər. Hər kəs onlara mültəfit olur.*
+-Qızlar , çocuqlar və dəliqanlılar bir yerdə qarışıq səslə təranəsaz olaraq gəlirlər. Hər kəs onlara mültəfit olur.*
 
 Açmış mənəkşə, sünbül,
 Xəndan olur qızılgül,

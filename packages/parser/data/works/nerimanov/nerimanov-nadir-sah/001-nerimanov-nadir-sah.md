@@ -27,6 +27,6 @@ Cavad-- Nadirin dayısı, 70 yaşında.
 İkinci  yolçu-- 50 yaşında.
 Yaraqlı  qaçaqlar  v ə  kənd  adamları.
 Mirzə  Mehdi  xan-- 40 yaşında, Nadirin müqərrəblərindən.
-Elçi  Seyid  S ə t a n-- türkmən paltarında.
+Elçi  Seyid  Sətan-- türkmən paltarında.
 Heydərxan-- 40 yaşında, Şah Təhmasibin müqərrəb vəzirlərindən.
 Saleh  bəy, Musa  bəy, Əli  Əşrəf  bəy, Fərraş-- Nadiri öldürən xanlar.

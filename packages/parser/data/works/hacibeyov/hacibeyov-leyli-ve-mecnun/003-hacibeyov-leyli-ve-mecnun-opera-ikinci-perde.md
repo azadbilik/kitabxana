@@ -156,7 +156,7 @@ Ah, olsa əgər səfihü sərkəş,
 Təşni oxuna olub nişanə,
 Bizar ola ondan ata-anə.
 
-(Qapı döyülür, Leylinin atası qapını açır. İbn-S ə l a m ilə bir neçə ərəb daxil olub oxuyurlar).
+(Qapı döyülür, Leylinin atası qapını açır. İbn-Səlam ilə bir neçə ərəb daxil olub oxuyurlar).
 
 (Musiqi)
 

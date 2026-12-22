@@ -130,7 +130,7 @@ Oqtay. Yaxşı. *(Xaspolada)* Sözünü de.
 
 Xaspolat. Oqtay! Vallah, mən axşam deyərəm.
 
-O q t a t. Canım, axşamdır də. Saat on birdir ki, evini Allah yıxmasın, hanı rolun?
+Oqtay. Canım, axşamdır də. Saat on birdir ki, evini Allah yıxmasın, hanı rolun?
 
 Xaspolat. Vallah, yadımdan çıxıb evdə qalıb.
 

@@ -21,7 +21,7 @@ istiqbal? Bumu illər ilə həsrətini çəkdiyim səadət? Beləmi günləri m�
 bəsləyirdim? Ah! Azadə bir bülbül kimi həmişə güllər arasında gəzdiyim halda, indi gör qəza məni nələrə məhkum etmiş? Alçaq cinayətkarlar kimi məni həbsə
 salıb, nökəri də üstümə zindanban qoyublar. Ilahi! Bu qədər zülm rəvamı? Ey
 rəbbim! Yox! Yox! Mən dəxi bu zülmə tab edə bilmirəm. Hər nə tövr ilə olursa
-olsun, mən gərək bu gün R ü s t ə mi görüb, həmin zənciriəsarəti ya tar-mar edəm, ya özüm məhv olam. Mənim dəxi səbr etməyə taqətim qalmadı. Ax! Zalım kişilər!
+olsun, mən gərək bu gün Rüstəmi görüb, həmin zənciriəsarəti ya tar-mar edəm, ya özüm məhv olam. Mənim dəxi səbr etməyə taqətim qalmadı. Ax! Zalım kişilər!
 Ərlər! Məzlumə qadınlar! Qızlar! (Oturub yazandan sonra.) Səfər!.. Ay Səfər!..
 
 Səfər (daxil olur). Nə deyirsən?
@@ -180,7 +180,7 @@ var?
 
 Rüstəm. Məgər o qızın yanına gəlmək qadağandır?
 
-S ə r iy yə (kənara). Allah! İndi onu öldürərlər.
+Səriyyə (kənara). Allah! İndi onu öldürərlər.
 
 Həmzə. Əlbət ki, qadağandır. Məgər sən mənim evimi nə hesab edirsən?
 
@@ -315,7 +315,7 @@ Səriyyə . Bir az səndən qabaq anam, Həmzə və oğlu Axundun yanına
 getdilər. Məni aparmadılar. Rüstəm. Yaxşı, dəxi sən ağlama! Mən gedib bu saat Axunda sizin razı
 olmamağınızı bildirərəm. Salamat qal. (Gedir.)
 
-Bu halda Q u r b a n o biri otaqdan daxil olur. Qapını itələyir,
+Bu halda Qurban o biri otaqdan daxil olur. Qapını itələyir,
 qapı bağlı olduğundan, mıxdan tapançanı götürüb, yan otaqdan
 çıxıb pəncərənin qabağına, Rüstəm gedən tərəfə yüyürür.
 

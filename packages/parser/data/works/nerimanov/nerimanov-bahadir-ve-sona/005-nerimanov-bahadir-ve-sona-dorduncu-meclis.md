@@ -70,7 +70,7 @@ Zinolin. Yaxşı.
 Sona. Çay hazır olanadək mən gələrəm, özümə əlcək alacağam. (Gedir.)
 Bahadır (durub qapıyadək ötürür). Bu yaxında taparsınız. (Gəlib oturur.) Əcəba, Maşo xanım sizinlə nə üçün gəlmədi?
 Yusif (başını aşağı salıb fikirdə). Bahadır bəy! Bizim gəlməyimizə səbəb mühüm bir məsələ olubdur....
-B a h a d ı p. Əcəba! Nə üz veribdir?
+Bahadır. Əcəba! Nə üz veribdir?
 Yusif (fikirdə). Sizin Sonaya və Sonanın sizə olan məhəbbəti məni və Maşonu böyük təşvişə salıbdır....  Siz özünüz bilirsiniz dünyanın işığına Sonanın gözləri ilə baxırıq. Biz Sonanın uğrunda can verməyə hazırıq.... İndi bu təmiz, saf ürəkli qız sizə aşiq olub, gecə-gündüz aramı yoxdur. İndi ikimiz də gəlmişik, bəlkə üçlükdə bu işə bir sərəncam verək....  Sonanın millətinə olan məhəbbəti sizə məlum: bizim və yainki sizin millətin belə məsələlərdə xüsusi bir əqidədə olmaqları da sizdən gizlin deyil....  Özünüz, əlbəttə, düşünürsünüz.... Sizin kağızınızı mən oxudum: fikirləriniz düz, əqidəniz təmiz, müqəddəs bir əqidə, fəqət. (Fikir.) Camaat ...  millət....
 Bahadır (fikirdə). Bəli....  Bəli....  Düz buyurursunuz....  Mən. Mən....  Səhv etmişəm....  Mənim məhəbbətim sizə əziyyət veribdir....  Bağışlayınız....  Əfv ediniz! Mən....  Mən....  (Söz danışa bilməyib ağlayır.) Ah!
 

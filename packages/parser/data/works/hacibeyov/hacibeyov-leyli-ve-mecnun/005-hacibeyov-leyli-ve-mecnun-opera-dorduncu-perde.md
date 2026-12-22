@@ -97,7 +97,7 @@ Biz qəmin çəkdik, sən etdin özgəyə qəmxarlıq.
 Sizdə adət bumudur? Böylə olurmu yarlıq?
 Hanı, ey zalım, bizimlə əhdü peyman etdiyin?!
 
-(Bu halda Leyli taxt üstə ağlayır. Z e y d və bir neçə nəfər ərəb gəlib Məcnuna deyirlər:)
+(Bu halda Leyli taxt üstə ağlayır. Zeyd və bir neçə nəfər ərəb gəlib Məcnuna deyirlər:)
 
 Zeyd və ərəblər--
 
@@ -207,9 +207,9 @@ Qaç, qəlbimi xunla etmə bərbad.
 Aldatma məni, cünun deyib qaç,
 Qaç, eyləmə gül üzünlə Leylini yad.
 
-(Qaçır. Z e y d də onun dalınca gedir, Leylitək qalıb oxuyur.)
+(Qaçır. Zeyd də onun dalınca gedir, Leylitək qalıb oxuyur.)
 
-L e y l I (segah üstə)--
+Leyli (segah üstə)--
 
 Xoşdur nə qədr eyləsə yarım cəfa mənə,
 Ta kim, rəqib söyləməsin bivəfa mənə.
@@ -263,7 +263,7 @@ Qəsdi-dili-natəvanım etdin?!
 Eylət məni yar olan diyarə,
 Şəm eylə məni məzari-yarə!
 
-(Məcnun u L e y l i n i n qəbri üstünə aparırlar. Məcnun qəbri qucaqlayıb oxuyur).
+(Məcnunu Leylinin qəbri üstünə aparırlar. Məcnun qəbri qucaqlayıb oxuyur).
 
 Məcnun (bayatı-qacar üstə)--
 

@@ -37,4 +37,4 @@ Məhəmməd Əmin
 Dmitri
 Vasili
 Yavər, Zabit , Bir İnci nazir ,
-İ k İ n c i n a z i r , xalq , camaat , səs vəs.
+İkinci nazir, xalq , camaat , səs vəs.

@@ -52,21 +52,21 @@ Orxan . Ehtimal ki, bu hərəkət onu saymadığın için bir ixtar, tə’bir c
 Bu sırada uzaqda aşiqanə bir ahənglə çoban qavalı-düdüyü çalınmağa başlar.
 Yıldırım. (çılğın). Nasıl? Bir ixtarmı, bir guşmalmı? Ah, nələr, eşidiyorum!
 Orxan . Əvət, ixlas və sədaqətim şu acı həqiqəti söyləməyə bəni məcbur ediyor.
-Y  ı l d  ı r  ı m. Bən üzərimə gələn qocaman Səlib ordularını qəhr etdim. Fransa və Almaniya cəngavərlərini püskürtdüm. Lehistan, Avstriya və Italiya  əskərlərini bir hücumda əzdim. Hətta qorqusuz Jan kibi məşhur bir qəhrəmanı belə hiçə saydım. Şimdi Teymur kibi bir sərsərimi bəni qorqutacaq? Ah, kor olsun fələyin gözləri. Gör kimlər bana meydan oquyor.
+Yıldırım. Bən üzərimə gələn qocaman Səlib ordularını qəhr etdim. Fransa və Almaniya cəngavərlərini püskürtdüm. Lehistan, Avstriya və Italiya  əskərlərini bir hücumda əzdim. Hətta qorqusuz Jan kibi məşhur bir qəhrəmanı belə hiçə saydım. Şimdi Teymur kibi bir sərsərimi bəni qorqutacaq? Ah, kor olsun fələyin gözləri. Gör kimlər bana meydan oquyor.
 Meliça. Aman, xaqanım! Kəndinizi pək üzüyorsunuz, vücudunuz bir qadar istirahətə möhtac.
-Y  ı l d  ı r  ı m.  İstirahətmi!? Zəhərli dırnaqlar qəlbimi parçalarkən istirahətmi?
+Yıldırım.  İstirahətmi!? Zəhərli dırnaqlar qəlbimi parçalarkən istirahətmi?
 (Çılğın). Ah, canavar! (Meliçaya.) Bizi yalnız bıraq. (Meliça Olqa ilə bərabər çəkilmək istərkən.) Söylə o çobanı susdursunlar.
 Meliça. Pəki. (Getmək istər.)
 Yıldırım. İstəməz, bıraq çalsın.
 Meliça. Pəki... (Salonu tərk edərlər.)
-Y  ı l d  ı r  ı m. (pəncərəyə yaqlaşır, çobanı dinlər. Həzin və yaralı bir ah çəkərək.) Çal!.. Çal!..  Əvət, bəxtiyar çoban, çal!.. Nə Sivas kibi  şəhrin  əlindən getmiş, nə  də Ərtoğrul kibi oğlun... Əlipaşa gəlir, düdük susar.
+Yıldırım. (pəncərəyə yaqlaşır, çobanı dinlər. Həzin və yaralı bir ah çəkərək.) Çal!.. Çal!..  Əvət, bəxtiyar çoban, çal!.. Nə Sivas kibi  şəhrin  əlindən getmiş, nə  də Ərtoğrul kibi oğlun... Əlipaşa gəlir, düdük susar.
 Əlipaşa (yapma bir təlaş ilə). Əfəndimizi bir qadar kefsiz görüyorum...
 Yıldırım. (acı təbəssümlə). Əvət, kefli vəzirlərin sultanı daima kefsiz olur.
-Ə l i p a  ş a. Hər halda  şevkətli xaqanın mərhəməti çakərlərinin qüsurundan daha böyükdür.
+Əli paşa. Hər halda  şevkətli xaqanın mərhəməti çakərlərinin qüsurundan daha böyükdür.
 Yıldırım. Bana baq, sən Sivas vəq’əsinə nə dersin?
 Əlipaşa. Yalnız çocuqca bir təcrübə. Mə’nasız bir təcrübə...
 Yıldırım. (qızğın.) Açıq söylə, nasıl mə’nasız?..
-Ə l i p a  ş a. Çünki Teymur Sivas qələsinə təcavüz etməklə bərabər müharibəyi uzatmaqdan çəkinmiş... Görünür ki, əskərlərimizin şücaətini görmüş, eyicə bir dərs almış. Cəsarəti olsaydı, Sivası bıraqıb da Mısır-Şam tərəflərinə keçməzdi.
+Əli paşa. Çünki Teymur Sivas qələsinə təcavüz etməklə bərabər müharibəyi uzatmaqdan çəkinmiş... Görünür ki, əskərlərimizin şücaətini görmüş, eyicə bir dərs almış. Cəsarəti olsaydı, Sivası bıraqıb da Mısır-Şam tərəflərinə keçməzdi.
 Yıldırım. Sən sərxoşsun, bu gün-yarın Mısırı da alt-üst edər, Şamı da.
 Orxan . Zatən etmiş.
 Yıldırım. Ah, nə söylüyorsun?
@@ -103,10 +103,10 @@ Sobutay. İtaət! (Əyilir, çıqar).
 Yıldırım. Nə yazyor, şimdi nə yazıyor?
 Əlipaşa (oqur). Tanrı qulu Teymurdan Sultani-Rum Yıldırım Bayazidə.
 Yıldırım. Uzun laf istəməm, yalnız məktubun məalını söylə!
-Ə l i p a  ş a. Yazıyor ki, bən sizi bir türk xaqanı olaraq sayarım və zatınıza qarşı hörmət bəslərim, fəqət siz bəni saymazsanız aramız soğuyar və bu soğuqluğun nəticəsi pək acı olur. Orxan gəlir.
+Əli paşa. Yazıyor ki, bən sizi bir türk xaqanı olaraq sayarım və zatınıza qarşı hörmət bəslərim, fəqət siz bəni saymazsanız aramız soğuyar və bu soğuqluğun nəticəsi pək acı olur. Orxan gəlir.
 Yıldırım. Sonra? Sonra?
-Ə l i p a  ş a (yarımbaqışla məktubu süzərək).  İştə bu bənim son məktubum və son təklifimdir. Qaraqoyunlu  əmiri Qara Yusif ordan uzaqlaşmalı...  Şahzadələrinizdən biri mə’murən yanıma göndərilməli. Bən ona evlat kibi baqacağımı şimdidən və’d eylərim, fəqət məktubuma müvafiq cəvab gəlməzsə, hücum edəcəyim  şübhəsizdir. Ona görə  də hazırlanmanızı ixtar edərim.
-Y  ı l d  ı r  ı m. Müharibəmi? Ah, müharibəmi? (Acı qəhqəhəylə.) Gör bizi nə ilə qorqutuyor. Zavallı Topal! Görünüyor ki, qarşısındakını unutuyor. (Pək qızğın). Xayır, onun cəvabı müharibədən başqa bir şey deyil.
+Əli paşa (yarımbaqışla məktubu süzərək).  İştə bu bənim son məktubum və son təklifimdir. Qaraqoyunlu  əmiri Qara Yusif ordan uzaqlaşmalı...  Şahzadələrinizdən biri mə’murən yanıma göndərilməli. Bən ona evlat kibi baqacağımı şimdidən və’d eylərim, fəqət məktubuma müvafiq cəvab gəlməzsə, hücum edəcəyim  şübhəsizdir. Ona görə  də hazırlanmanızı ixtar edərim.
+Yıldırım. Müharibəmi? Ah, müharibəmi? (Acı qəhqəhəylə.) Gör bizi nə ilə qorqutuyor. Zavallı Topal! Görünüyor ki, qarşısındakını unutuyor. (Pək qızğın). Xayır, onun cəvabı müharibədən başqa bir şey deyil.
 Şeyx Buxari. Zənnimcə qəzəb və hiddət əfəndimizi yanlış mühakimələrə sevq ediyor. Teymur da sizin qadar qəhrəman, sizing qadar cəsur və sarsılmaz bir hökmdar... Boş yerə türk evladının qanını dökdürməyin və ətrafınızı saran düşmanları  kəndi fəlakətinizə güldürməyin.
 Yıldırım. Xayır, mirim! Bən şimdiyə qadar sənin acı nəsihətlərini dinlədim. Əfsus ki, bundan sonra dinləmiyəcəyim, çünki şu məktubun məalı təhqirlərin ən acısıdır.
 Şeyx Buxari. Əvət, biliyorum acıdır, hətta bənim sözlərim ondan da acıdır. Fəqət onunla çarpışacağına, kəndi nəfsinlə mübarizə et. Cəsarət ediyorum, mümkünsərəqqasələrə uyma! Serbistan prensesi nüfuzuna qapılma! Və sərxoş vəzirlərə alət olma!
@@ -122,19 +122,19 @@ Yıldırım. Yıldırım Bayaziddən kəlbi-əqur Teymura!
 Məclisdəkilər (heyrət və dəhşətlə ətrafa). Nasıl? Kəlbiəqurmu?!
 Yıldırım. Yazdınmı? Kəlbi-əqur Teymura.
 Əlipaşa. Əvət, kəlbi-əqur Teymura.
-Y  ı l d  ı r  ı m. Yaz, müharibəmiz müharibədir. Hər kim sözündən qaçarsa, qadını üç təlaq ilə boş olsun.
+Yıldırım. Yaz, müharibəmiz müharibədir. Hər kim sözündən qaçarsa, qadını üç təlaq ilə boş olsun.
 Əlipaşa (yazır, ətrafa). Ah, fəlakət! Dəhşət!
 Yıldırım. Ötəsini kəndin bilirsin, iştə bənim deyəcəyim şu!
 Şeyx Buxari (müztərib və həyəcanlı). Əfəndim! Əfəndim, müsaidə buyurun. Bu cəvab adabi-münazirəyə əsla müvafiq deyil. Həm də hiç bir hüsni-tə’vil qəbul etməz. Əvət, bu bir xəta, bu bir təcavüz ki, hiç bir hökmdarın şanına yaqışmaz.
 Yıldırım. Artıq yetişir, rica edərim, kimsə qarışmasın.
 Şeyx Buxari (yerindən qalqar, getmək istər). Pəki, sultanım, qarışmam, lakin şu cəvabınızla böyük bir məs’uliyyəti-tarixiyyə altında qalacaqsınız. Bana müsaidə...
-Y  ı l d  ı r  ı m. Buyura bilirsiniz. (Şeyx Buxari çıqar. Yıldırım istehzalı təbəssümlə qafasını oynatır.)  Əvət, bu məktubla Yıldırım böyük bir məs’uliyyət bir məs’uliyyətitarixiyyə altında qalacaqmış!..
+Yıldırım. Buyura bilirsiniz. (Şeyx Buxari çıqar. Yıldırım istehzalı təbəssümlə qafasını oynatır.)  Əvət, bu məktubla Yıldırım böyük bir məs’uliyyət bir məs’uliyyətitarixiyyə altında qalacaqmış!..
 Orxan . Hər halda Şeyx bədxah bir şəxs deyil.
 Yıldırım. Nə olursa-olsun, bənim iradəm qətidir. (Qalqar). Bana baq, Orxan! Sən bu vəqtə qadar bizdən hörmət və məhəbbət gördün... və o sayədə Anadoluda yaşayan tatar-türkmən qəbilələrinə böyük nüfuzun var.
 Orxan . Əfəndimizin lütfündən.
 Yıldırım. Iştə onlara icrayi-tə’sir etməli. Yarın orduya səfərbərlik əmr edəcəyim. Baqalım Teymur bizə qarşı nə yapar? Fəqət saqın, vəzifəndə müsamihə etmə! (Çıqmaq üzrə bir neçə adım yürür).
 Orxan . Bəncə vəzifə hər şeydən müqəddəsdir. Amirim uğrunda başdan keçməyə hazırım.
-Y  ı l d  ı r  ı m. Haydı, arslanım, iş başına! Unutma ki, səni daha böyük rütbələr bəkliyor.  Əli paşa! Sən də məktubu elçiyə ver, bəndən son hədiyyə olaraq Teymura götürsün.
+Yıldırım. Haydı, arslanım, iş başına! Unutma ki, səni daha böyük rütbələr bəkliyor.  Əli paşa! Sən də məktubu elçiyə ver, bəndən son hədiyyə olaraq Teymura götürsün.
 Əlipaşa. Baş üstünə!
 Çıqarlar.
 Orxan (yalnız). Ah, Teymur, kəlbi-əqur! (Acı və istehzalı qəhqəhəylə). Əvət, daima sərxoşların təsəllisi həzyan, aciz və zəiflərin silahıisə söyüş və qarğışdır. (Yıldırımın getdiyi tərəfə kinli və qızğın). Fəqət, ey məğrur və əyyaş sultan! Əmin ol ki, yarın, əvət yarın o qoca qəhrəmanın dəmir pəncəsində bir yılan kibi qıvrılacaqsın. Həm də umulmaz bir məğlubiyyətlə zəbun və pərişan olacaqsın.
