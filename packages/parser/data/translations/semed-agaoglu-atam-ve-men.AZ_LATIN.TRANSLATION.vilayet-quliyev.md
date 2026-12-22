@@ -475,7 +475,7 @@ Sənə hirslənməyim də eyni şeydən qaynaqlanır. Bir uşaq kimi hər dəqiq
 
 Məktuba tarix qoyulmamışdı. Bacıma telefon etdim, “Atamdan məktub gəlib, oxudum. Heç zaman belə acı və ümidsiz sözlər yazmamışdı. Görünür, xəstəliyi daha da şiddətlənib”, – dedim.
 
-Bacım: “Elədir, – dedi. – Bu səhər İstanbuldan dan zəng vurdular. lar. Dünən ağır böhran keçirib. Məktubu isə, görünür, bundan əvvəl yazıb mış”.
+Bacım: “Elədir, – dedi. – Bu səhər İstanbuldan dan zəng vurdular. lar. Dünən ağır böhran keçirib. Məktubu isə, görünür, bundan əvvəl yazıbmış”.
 
 Vəziyyətindəki böhran dərinləşirdi. Bu məktub atamın son əl yazısıdır. Qəribəbir bir təsadüf. Məndə və bacı-qardaşlarımda olan yüzlərlə məktubunun hamısının altına tarix qoyulub. Son məktubunda isə bunu nədənsə unutmuşdu. Bəlkə artıq çox yaxında olan əbədi vida anını xəstələnməmişdən əvvəl hiss etmişdi? Ziya Göyalp öldüyü an canlı, hər şeyə hakim insanın ölüm nəticəsində qovuşacağı heçlik haqqında dəhşətlə düşünürmüş. Bundan qorxduğunu da yazmışdı. İndi artıq özü də həmin o dəhşətli heçliyin içərisindədir.
 

@@ -21,7 +21,7 @@ Alı bu fikirləri başından keçirib saman çuvallarının üstə o yan bu yan
 
 Alı yenə bəyin səsinə e’tina etmiyib öz özünə deyirdi:
 
-– Tahı imdi, mən də ayılmışam, boğazını cırsan da gəlməyəcəyəm... Bizi xam tovlamışdın, il uzunu işlədib, bir qəpik də vermirdin; kefinə də yaramıyanda baş gözümü əzirdin... Tahı imdi bəy zadə dəbdən düşdü!....
+– Tahı imdi, mən də ayılmışam, boğazını cırsan da gəlməyəcəyəm... Bizi xam tovlamışdın, il uzunu işlədib, bir qəpik də vermirdin; kefinə də yaramıyanda baş gözümü əzirdin... Tahı imdi bəyzadə dəbdən düşdü!....
 
 Məhəmməd Səfi ağa bir az səbr eləyib, xidmətçi qızı onun dalınca göndərdi. Alı qıza da cavab verdi ki, mən bəy-məy tanımıram, özüm də elə bir bəyəm! Məhəmməd Səfi ağa bunu eşitcək yerindən tik atılıb, əvvəl otaqda dəli kibi o yan bu yana yüyürdü və sonra divardan tüfəngi götürüb, qapıdan ıldırım kibi çıxdı. Güllü xanım ərinin nökəri öldürmək xiyalında olduğunu gördükdə bərk qışqırıq saldı, və səsə qonşu otaqlarından bəyzadələr çıxıb, Məhəmməd Səfi ağanın əlindən tüfəngi aldılar:
 
@@ -33,7 +33,7 @@ Məhəmməd Səfi ağa bəyzadələrə cavab verməkdən boğunuq səs ilə «bu
 
 – Heç zad! Alını öldürəcəyəm! – Bəy dartınmaqdan əl çəkmədi.
 
-Güllü xanım bəy zadələri işdən müxbir elədi. Cavan bəylər Alının «nəmək bəhəram»lığını bilib cəld pilləkandan aşağı töküldülər.
+Güllü xanım bəyzadələri işdən müxbir elədi. Cavan bəylər Alının «nəmək bəhəram»lığını bilib cəld pilləkandan aşağı töküldülər.
 
 Bir dəqiqədə Alının belinə on yerdən təpik döşəndi; o qədər döydülər ki, ağzının burnunun qanı bir birinə qarışdı, baş və gözündə sağ yer qalmadı.
 

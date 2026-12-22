@@ -83,13 +83,13 @@ Zeynal. Əhəd zarafatla soruşdu. İş bir tək yoldaşlıqda deyil. İnsan ins
 
 **Mirzə Heydər**. İndi götürək tamam dünyanı. Dünyada yaşayan millətlərin sayı-hesabı yoxdur. Bu millətlər hamısı bir-birilə qardaş kimi dolansalar yaxşı olar, ya həmişə bir-birinin əleyhinə müharibəyə hazırlaşsalar və hərdən bir də vuruşub milyonlarla xalqın qanını töksələr?
 
-Kəb lə Rəcəbəli. Əlbəttə millətlər qardaşcasına dolansalar, heç müharibə də olmaz. Hər yerdə qurd qoyunla bir yerdə otlar.
+Kəblə Rəcəbəli. Əlbəttə millətlər qardaşcasına dolansalar, heç müharibə də olmaz. Hər yerdə qurd qoyunla bir yerdə otlar.
 
 **Simonunatası**. Müharibə üçün top-tüfəngə, adam boğan qaza, pulemyota tökülən xərc millətlərin tərəqqiləri və ehtiyacı yolunda sərf olunar.
 
 **Mirzə Heydər**. Bu da bağlıdır İndiki millətçilik tərbiyəsini buraxıb beynəlmiləl tərbiyəyə keçməyə. Nəhayət, kapitalizm ölkələrində tərbiyə ancaq bir milləti o biri millətin əleyhinə qaldırmaqdan, bir sinfi o biri sinfin üzünə durğuzmaqdan, kralların, sərvətdarların istifadəsi üçün millətləri bir-birilə vuruşdurmaqdan ibarətdir. Belə fəlakətlərin önünü almaq və millətlər arasında qardaşlıq yaratmaq üçün uşaqları, onların başını millətçilik mövhumatı ilə dolduranların əlindən alıb beynəlmiləl tərbiyə altına cəlb etməkdir. Bu vəzifəni ancaq Şura tərbiyəsi öhdəsinə almış.
 
-Kəb lə Rəcəbəli. Şura hökuməti öhdəsinə gözəl tərbiyə götürmüş, çox gözəl!
+Kəblə Rəcəbəli. Şura hökuməti öhdəsinə gözəl tərbiyə götürmüş, çox gözəl!
 
 **Simonunatası**. Axırıncı Avropa müharibəsində azından bir milyon adam tələf oldu və bir elə də adam əlil, şikəst olub çörək qazanmaq iqtidarını itirdi. Bunların hamısının ailələri ac və çılpaq qaldılar. Bu nə üçün idi? Ancaq necə ki, Mirzə deyir, sərvətdarların istirahəti üçün və müharibədən sonra alınan yerlərdə, məmləkətlərdə zavodlar, fabriklər bina edib, ticarət açıb yerli əhalini soymaq üçün. Beynəlmiləl tərbiyə belə şeylərə intiha qoya bilər.
 

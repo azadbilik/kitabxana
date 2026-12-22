@@ -81,7 +81,7 @@ Gözlənilməz günü durub gözləmə.
 Mindiyardır Fərat, Dəclə, Buzboğaz,
 O boyuyur, böyükülükdən usanmaz,
 Yeniseydir, Ceyhun, Seyhun, Kür, Araz,
-Çinçay vardır, Qobu çöl də var bir az,
+Çinçay vardır, Qobuçöl də var bir az,
 Ölkə boyu ağ başraq var, al qotaz,
 Gözlənilməz günü durub gözləmə.
 

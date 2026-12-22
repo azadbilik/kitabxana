@@ -28,7 +28,7 @@ Bənövşələr kol dibinə doluşdu,
 Lalə qaçıb yamaclara yayxındı.
 
 Gur bulaqlar nur dağlarda nər gözlər,
-Qaya gördüm qoltuğunda nər gizlər.
+Qaya gördüm qoltuğunda nərgizlər.
 Həsrətini çox çəkmişəm, nərgizlər,
 Xumar gözlüm, nə yatmısan, qalx indi!
 

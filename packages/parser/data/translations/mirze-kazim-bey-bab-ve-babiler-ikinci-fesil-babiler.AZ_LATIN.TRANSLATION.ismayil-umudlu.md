@@ -605,7 +605,7 @@ Qasidlər baş verənlər barədə birbirinin ardınca Şiraz rəislərinə məl
 
 Fəssa böyükləri təhlükəli adam olan Darabinin şəhərdə törətdiyi qarışıqlıq haqda Şiraz hakimiyyətinə məlumat verdikdə, Nəsirül-Mülk təsəvvürü yaransın deyə, köhnə tanışı kimi ona nəvazişli bir məktub yazdı. Bildirdi ki, dövlətin babilərin törətdiyi iğtişaş alovlarının söndürülməsinə girişdiyi bir zamanda onun vəziyyəti əslində, çox əlverişsizdir.
 
-Onu bəsirətli və alimliyinə görə şahın özünün belə tanıdığı adam adlandırıb, başına ağıl qoymağa çalışdı. Ağlasığmaz hərəkətlərinin sayəsində adının hökumətin və üləmaların gözündə tamamilə ləkələnəcəyini bildirdi. Sonra da yazdı ki, əgər Darabi onu təskin edici bir cavab məktubu ilə sakitləşdirə bilsə, bu halda onu təmizə çıxarmağa və Fəssa rəislərinin təliqələrini hökumətə yalan şayiələrə əsaslanan anlaşılmazlıq kimi təqdim etməyə hazırdir.
+Onu bəsirətli və alimliyinə görə şahın özünün belə tanıdığı adam adlandırıb, başına ağıl qoymağa çalışdı. Ağlasığmaz hərəkətlərinin sayəsində adının hökumətin və üləmaların gözündə tamamilə ləkələnəcəyini bildirdi. Sonra da yazdı ki, əgər Darabi onu təskinedici bir cavab məktubu ilə sakitləşdirə bilsə, bu halda onu təmizə çıxarmağa və Fəssa rəislərinin təliqələrini hökumətə yalan şayiələrə əsaslanan anlaşılmazlıq kimi təqdim etməyə hazırdir.
 
 Darabinin cavabı səmimi deyildi, əksinə, yayındırıcı idi. Özü də elə yüksək tonda yazılmışdı ki, Şiraz əyalətinin rəisləri ona inandılar və heç bir tədbir görmədilər.
 

@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Toy vurulurdu. Zurnaçılar ordlarını şişirdib, gözlərini süzürdülər. Aşıq da sazı dıngıldadıb, yanğılı səs ilə oxuyurdu.
 
-«Mən bu dərədən ötmərəm / Çadramı yellətmərəm / Ağ saqqala getmərəm / Hoqqa baz oğlan gərək / Kəkili saz oğlan gərək...»
+«Mən bu dərədən ötmərəm / Çadramı yellətmərəm / Ağsaqqala getmərəm / Hoqqa baz oğlan gərək / Kəkili saz oğlan gərək...»
 
 – Sağ olsun aşıq! – deyə «padşah»[^p060] çığırdı.
 
@@ -115,7 +115,7 @@ Toy vurulurdu. Zurnaçılar ordlarını şişirdib, gözlərini süzürdülər. 
 
 Çadramı yellətmərəm
 
-Ağ saqqala getmərəm
+Ağsaqqala getmərəm
 
 Hoqqabaz oğlan gərək
 

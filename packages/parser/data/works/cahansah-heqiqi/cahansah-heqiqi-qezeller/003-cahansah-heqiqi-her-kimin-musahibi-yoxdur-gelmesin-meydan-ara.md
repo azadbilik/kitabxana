@@ -29,7 +29,7 @@ Mustafa qıldı rəfiqini Əliyyül-Murtaza,
 Şahı-mərdan söylədi meydan ara, mərdan ara.
 
 Həqq rəfiqin tanımayan div olar ol ta ədəb,
-Həşrə dək ol olub gəzər gərdişdə devran ara.
+Həşrədək ol olub gəzər gərdişdə devran ara.
 
 Həqq yaxınındır şəriat rahi ərkani-təriq,
 Mənzilin olur həqiqət can ara, canan ara.

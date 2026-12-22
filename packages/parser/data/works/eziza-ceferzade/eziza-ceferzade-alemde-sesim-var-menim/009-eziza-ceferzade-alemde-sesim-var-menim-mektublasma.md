@@ -221,7 +221,7 @@ Yəni: bir ərəb gəlib dedi ki, göndərilmişəm (yəni Allah tərəfindən) 
 
 Gülüşdülər. Rəzi çaydan və piyalə gətirib qoydu və dərhal da qayıtdı.
 
-Məşədi Qulam bir fincan çaydan sonra, əlini mücrüyə atıb orada məxsusi xiridar üçün saxladığı əl yazmalarını çıxardı və bir-bir şairə nişan verməyə başladı:
+Məşədi Qulam bir fincan çaydan sonra, əlini mücrüyə atıb orada məxsusi xiridar üçün saxladığı əlyazmalarını çıxardı və bir-bir şairə nişan verməyə başladı:
 
 – Bax, bu "Xəmsəyi-Nizami"di - cildi Buxara işidi, xəttinə bir dürüst fıkir ver, hələ haşiyələrinə bir bax! Bunu göndərən buxaralı rəfiqim yazıb ki, bu bəzəkdə, bu naxışda, bu xətdə "Xəmsə" bəlkə dünyada bir dənədi, heç şah sarayında da yoxdu!.. Tamam qızıl suyuna tutulub, xalis qızıl suyu ilə yazılıbdı... Bu sənin nəüzənbillah birinci imamın Xaqaninin - "Xərabəhayi-Mədayin" idi, xətti yaxşıdı, amma təzə işdi, şikəstəynən, naxışsız-zadsız... Bunu Təbrizdən almışam....
 

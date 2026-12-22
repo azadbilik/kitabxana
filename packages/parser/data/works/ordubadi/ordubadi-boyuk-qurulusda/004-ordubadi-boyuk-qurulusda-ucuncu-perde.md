@@ -87,7 +87,7 @@ status: DRAFT
 
 **Mirzə Əhməd** — *(gözünü divardakı xəritədən çəkib deyir)* İşin böyüklüyünə heç bir şübhə ola bilməz. Amma qüvvənin böyüklüyü barədə danışmaq hələ tezdir. Qüvvə saydan ibarət deyil, bacarıqdan ibarətdir.
 
-**Mirzə Teymur** — A barakalla! Mən neçə günlərdən bəri burada olanlara bir avropalı mütəxəssis nöqteyi-nəzərindən baxanda gözümə bir başı pozuq ordu görünür. Belə bir işi heç bir möcüzə təşkil edə bilməz.
+**Mirzə Teymur** — A barakalla! Mən neçə günlərdən bəri burada olanlara bir avropalı mütəxəssis nöqteyi-nəzərindən baxanda gözümə bir başıpozuq ordu görünür. Belə bir işi heç bir möcüzə təşkil edə bilməz.
 
 **Mirzə Əhməd** — Qısa demiş olsaq, bunlar hələ çox gəncdir. Bunlar böyük işin öhdəsindən gələ bilməzlər. Məsləhət görürəm ki, indidən gələcəyin eydinə qalın.
 

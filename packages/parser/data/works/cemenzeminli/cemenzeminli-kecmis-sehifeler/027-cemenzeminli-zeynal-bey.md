@@ -107,7 +107,7 @@ Alı-bəy cavabında gərnəşib dedi:
 
 * * *
 
-Zeynal-bəy bir neçə saat bazarı dolandıqdan sonra ürədnik Quluya rast gəldi. Ürədnik Qulu uca boy, nazik qara bəniz bir adam idi; həftənin üç gününü qulluq edəndə, dördünü təğyir libas edib, eyşi-işrətdə keçirərdi.
+Zeynal-bəy bir neçə saat bazarı dolandıqdan sonra ürədnik Quluya rast gəldi. Ürədnik Qulu uca boy, nazik qarabəniz bir adam idi; həftənin üç gününü qulluq edəndə, dördünü təğyir libas edib, eyşi-işrətdə keçirərdi.
 
 Zeynal-bəy Qulunu görcək, sərzənişli:
 

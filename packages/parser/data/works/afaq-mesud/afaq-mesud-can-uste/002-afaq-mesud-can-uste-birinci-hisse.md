@@ -285,7 +285,7 @@ Qoca. (eynəyini gözünə taxır, Yazıçını başdan-ayağa süzür) Vallah, 
 
 Qohum. (mürgü içində sayıqlayır) …bilmədiyin söz yoxdu… hər elmə yiyələndin… o qiymətli qafana yığdın hər biliyi... nə əziyyətlər çəkdin…
 
-Qoca. (Qohuma, astadan) Sən sus!.. (Yazıçıya) Belə olmaz, mənim balam. Bir özün fikirləş. Bax, cavan, yaraşıqlı qadınsan, gül kimi ailən, uşaqların, hər tərəfli uğurlu həyatın… Dünyanın ən böyük ödülünü - Nobel mükafatını da aldın. Üstündə bir ətək də pul verdilər sənə… Adın dünya tarixinə yazıldı. Hörmətin, izzətin, qılıncının qabağı da kəsir, dalı da. Balam, get yaşa də!.. Bir az da özün üçün yaşa. Özün yaşaya bilmirsən, yaxınlarına, uşaqlarına gün ağla. Onu da istəmirsən. Bəs adama deməzlər ki ya, «balam, bəs nə istəyirsən?..»
+Qoca. (Qohuma, astadan) Sən sus!.. (Yazıçıya) Belə olmaz, mənim balam. Bir özün fikirləş. Bax, cavan, yaraşıqlı qadınsan, gül kimi ailən, uşaqların, hərtərəfli uğurlu həyatın… Dünyanın ən böyük ödülünü - Nobel mükafatını da aldın. Üstündə bir ətək də pul verdilər sənə… Adın dünya tarixinə yazıldı. Hörmətin, izzətin, qılıncının qabağı da kəsir, dalı da. Balam, get yaşa də!.. Bir az da özün üçün yaşa. Özün yaşaya bilmirsən, yaxınlarına, uşaqlarına gün ağla. Onu da istəmirsən. Bəs adama deməzlər ki ya, «balam, bəs nə istəyirsən?..»
 
 Yazıçı. (fikirli halda) Nobel mükafatı? Onu mən istəməmişdim, onlar özləri verdi. Qoca. Bah-bah-bah! Sən dedin, mən də inandım. Amma məsələ onda deyil.
 

@@ -76,7 +76,7 @@ Lakin yenə də təkrar edirik ki, Axundovun əsərləri təkcə bu idealları t
 
 “Müsyö Jordan və Dərviş Məstəli şah” komediyası bu nöqteyi-nəzərdən daha maraqlıdır. Dramatik bir əsər olaraq götürülərsə, bu komediya Axundovun və ümumiyyətlə Azərbaycan ədəbiyyatının ən klassik nümunələrində biridir.
 
-Burada iki bir-birinə zidd dünya görüşünün mübarizəsi əks etdirilmişdir. Bir tərəfdən proqressiv Qərb mədəniyyətinin nümayəndəsi Müsyö Jordan, o biri tərəfdən isə Şərq cəhalətinin və fanatizminin ən mahir fırıldaqçısı Məstəli şah göstərilmişdir. Lakin konflikt yalnız bu iki adam arasında deyil, iki aləm arasında gedir.
+Burada iki bir-birinə zidd dünyagörüşünün mübarizəsi əks etdirilmişdir. Bir tərəfdən proqressiv Qərb mədəniyyətinin nümayəndəsi Müsyö Jordan, o biri tərəfdən isə Şərq cəhalətinin və fanatizminin ən mahir fırıldaqçısı Məstəli şah göstərilmişdir. Lakin konflikt yalnız bu iki adam arasında deyil, iki aləm arasında gedir.
 
 Axundov bu dərin ictimai mübarizəni komediya planında verirsə də, biz eyni zamanda müəllifin “Kimyagər” əsəri üçün çox səciyyəvi olan satiraya əl atdığını və burada da eyni yolu dərinləşdirib yalnız “mənfi” tipləri deyil, bəlkə eyni zamanda “müsbət” tipləri də kəskin tənqid etdiyini görürük. Bu tənqid özü də hadisələrin gedişindən, obrazların hərəkətindən doğur, yəni müəllif elə bil hər kəsin öz istədiyi kimi hərəkət eləməsinə yol verir və onların əxlaqını, dünyagörüşünü, düşüncəsini realistcəsinə əks edərək, bizə tanıdır.
 

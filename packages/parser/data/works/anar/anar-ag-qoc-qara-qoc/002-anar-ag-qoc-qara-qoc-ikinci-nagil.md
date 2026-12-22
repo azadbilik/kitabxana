@@ -346,7 +346,7 @@ Taksi artıq şəhərin yarıqaranlıq küçələriylə irəliləyirdi, birdən 
 
 İmamqulu: – O məlum məğşuşat günlərində kafərlər xakisar eləyib buranı – dedi.
 
-Məlik: – Dur, dur – deyə həyəcanla səsləndi – İsmailiyyə binasının yanındakı yer bom boş çöllük idi – axı burda bir bina da vardı – əlyazmaları olan bina.
+Məlik: – Dur, dur – deyə həyəcanla səsləndi – İsmailiyyə binasının yanındakı yer bomboş çöllük idi – axı burda bir bina da vardı – əlyazmaları olan bina.
 
 İmamqulu: – Ağa, səd heyf, şuriş zamanı o bina da, bu xiyabandakı çox bina da yandı – dağıldı.
 
@@ -364,7 +364,7 @@ Məlik başını tutdu: – Aman Tanrım, bütün tariximiz, keçmişimiz o yaz�
 
 – İndi Əhməd Kəsrəvi xiyabanıdır. Bizim həqiqi mənşəimizi təyin edən alimi-büzürgün naminə.
 
-Taksi adı neçə dəfə dəyişən, binaları dönə-dönə yanıb dağılan bu talesiz küçəylə irəliləyirdi. Məlik xatırladı ki, burada gözəl bir bağ vardı. İndi tamamilə bom boş, ağacsız bu sahəni yalnız yanındakı Filarmoniya binasına görə tanıya bildi. Şükür, deyəsən Filarmoniya salamat qalıb. Amma buranın indi məhz Filarmoniya olmasından şübhəliydi.
+Taksi adı neçə dəfə dəyişən, binaları dönə-dönə yanıb dağılan bu talesiz küçəylə irəliləyirdi. Məlik xatırladı ki, burada gözəl bir bağ vardı. İndi tamamilə bomboş, ağacsız bu sahəni yalnız yanındakı Filarmoniya binasına görə tanıya bildi. Şükür, deyəsən Filarmoniya salamat qalıb. Amma buranın indi məhz Filarmoniya olmasından şübhəliydi.
 
 Filarmoniyanı göstərib: – Ora nədir? – soruşdu.
 

@@ -190,7 +190,7 @@ Cavab vermədim, dərin düşüncələr içində idim. Tehran! Dünyanın ən q�
 
 Bəhram güldü:
 
-– Asiyanın ruhunu deyirsən. Top meydanının qurtaracağında biz iri bir bina inşa etdirəcəyik. Asiyanın ruhu olan məscid bayraqlarını, şairlərin əl yazmalarını, miniatür rəsmləri və şəhvət yolunda əxlaqı pozulmuş oğlan uşaqlarını o binaya yığacağıq. Çünki bunların hamısı Asiyanın ruhuna aiddir. Binanın ön tərəfində də gözəl Kufi xətti ilə “Muzey” sözü yazılacaq. Əsəd-əs-səltənə əmini də muzeyin idarə edəni və əlahəzrət şahzadə də muzey müdiri ola bilərlər.
+– Asiyanın ruhunu deyirsən. Top meydanının qurtaracağında biz iri bir bina inşa etdirəcəyik. Asiyanın ruhu olan məscid bayraqlarını, şairlərin əlyazmalarını, miniatür rəsmləri və şəhvət yolunda əxlaqı pozulmuş oğlan uşaqlarını o binaya yığacağıq. Çünki bunların hamısı Asiyanın ruhuna aiddir. Binanın ön tərəfində də gözəl Kufi xətti ilə “Muzey” sözü yazılacaq. Əsəd-əs-səltənə əmini də muzeyin idarə edəni və əlahəzrət şahzadə də muzey müdiri ola bilərlər.
 
 Bu binanı inşa etməkdə bizə yardım etmək istəyərsənmi?
 Mən fikirləşərəm, Bəhram xan.

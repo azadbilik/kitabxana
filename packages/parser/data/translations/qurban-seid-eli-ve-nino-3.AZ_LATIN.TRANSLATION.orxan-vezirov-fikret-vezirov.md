@@ -110,7 +110,7 @@ O, pərt halda gülümsədi. İndi hər şey öz yoluna düşmüşdü. Mən onu 
 
 – Çox yaxşı, belə isə yayda Şuşada görüşərik:
 
-– Əli xan, vallahi sən lap zəhlə tökən adamsan. Amma heç bilmirəm ki, niyə səndən bu qədər xoşum gəlir.
+– Əli xan, vallahi sən lap zəhlətökən adamsan. Amma heç bilmirəm ki, niyə səndən bu qədər xoşum gəlir.
 
 Nino evlərinə girdi, arxasınca qapı bağlandı. Mən isə evimizə getdim. Əmimin sifəti qurumuş bir kərtənkələni andıran xədimağası dişlərini ağarda-ağarda mənə dedi: “Gürcü qadınları çox gözəldirlər, xan. Amma onları bağlarda çoxlu adamların keçdiyi yerlərdə öpmək yaramaz. Çünki ətrafdan bunu görən olur”.
 

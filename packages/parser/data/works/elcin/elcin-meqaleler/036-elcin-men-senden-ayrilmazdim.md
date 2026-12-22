@@ -101,7 +101,7 @@ Belə bir vacib cəhəti də qeyd etmək istəyirik ki, «Arazam, Kürə bəndə
 
 Arı bal salı şanda,
 
-Baldan kam alı şanda,
+Baldan kam alışanda,
 
 Çətin olur ayrılıq,
 

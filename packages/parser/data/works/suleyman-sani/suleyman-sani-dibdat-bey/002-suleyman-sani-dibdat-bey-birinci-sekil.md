@@ -57,7 +57,7 @@ status: DRAFT
 
 Mən bu dərədən keçmərəm,
 Çadramı yellətmərəm,
-Ağ saqqala getmərəm,
+Ağsaqqala getmərəm,
 Gəl, gəl, ay evi yıxılmış,
 Tez gəl, ay evi yıxılmış.
 

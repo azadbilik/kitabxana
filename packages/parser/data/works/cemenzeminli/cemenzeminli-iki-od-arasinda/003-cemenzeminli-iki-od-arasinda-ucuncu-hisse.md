@@ -1163,7 +1163,7 @@ Mirzə Məmmədqulu üzr istədi, çox vaxt kənddə olduğunu söylədi:
 
 – Şah getmiş ikən bir az da əkin – biçinə baxmalıyıq, yoxsa işlər xarabdır.
 
-Vaqif təsvib edici bir gülümsəmə ilə:
+Vaqif təsvibedici bir gülümsəmə ilə:
 
 – Vallah, qoçaqsan, hər işdə barmağın var! Içinizdə ən fərsizi mənəm, oturduğum evdən başqa gümanım heç bir şeyə gəlmir.
 

@@ -27,7 +27,7 @@ Gecə saat üç idi. Nino yan otaqda yatırdı.
 
 Mən elə bil yuxuda danışırdım. İlyas bəy qabağımda dayanıb, kədərlə tərs-tərs üzümə baxdı:
 
--Əli xan, mən səninlə bir yerdə məktəbə getmişik və böyük tənəffüslərdə rus uşaqları ilə dalaşmışıq. Sən Naçararyanın maşınının arxasınca düşdüyün zaman, mən sənin ardınca çapırdım. O gecə Ninonu atımın yəhərinə oturdub evinə mən aparmışdım. Sisianaşvili darvazasının yanında başı pozuq rus əsgərlərinə qarşı bir yerdə vuruşmuşuq. Amma indi sən buradan çıxıb getməlisən. Ninonun və özünün yaxşılığı üçün və bəlkə də bir daha sənə ehtiyacı olacaq vətənin naminə buradan getməlisən.
+-Əli xan, mən səninlə bir yerdə məktəbə getmişik və böyük tənəffüslərdə rus uşaqları ilə dalaşmışıq. Sən Naçararyanın maşınının arxasınca düşdüyün zaman, mən sənin ardınca çapırdım. O gecə Ninonu atımın yəhərinə oturdub evinə mən aparmışdım. Sisianaşvili darvazasının yanında başıpozuq rus əsgərlərinə qarşı bir yerdə vuruşmuşuq. Amma indi sən buradan çıxıb getməlisən. Ninonun və özünün yaxşılığı üçün və bəlkə də bir daha sənə ehtiyacı olacaq vətənin naminə buradan getməlisən.
 
 -İlyas bəy, sən burada qalırsansa, mən də qalıram.
 

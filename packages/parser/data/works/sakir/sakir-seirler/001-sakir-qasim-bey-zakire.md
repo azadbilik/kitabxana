@@ -171,7 +171,7 @@ Yasin həl əta surəi-bərat
 Olub kari-aləm bir özgə siyağ
 Dolanıb qərinə olub baş ayaq
 Qırqovul pilava eyliyir dimağ
-O kəslər ki tapmırdı iç alat
+O kəslər ki tapmırdı içalat
 
 İndilər görünən bir özgə kardır
 Hər bəni-adamın bir fikri vardır

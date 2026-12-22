@@ -39,7 +39,7 @@ Pərdədə qalmışdı bu gəlin çoxdan.
 
 Tanıyan yoxdu bu gözəl alması.
 
-Bərdədəydi onun bir əl yazması.
+Bərdədəydi onun bir əlyazması.
 
 O ölkənin qədim tarixlərindən
 

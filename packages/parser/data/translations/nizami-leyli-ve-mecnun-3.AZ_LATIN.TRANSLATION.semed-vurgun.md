@@ -42,7 +42,7 @@ Dünyaya səpirəm bu şirnini mən,
 Oğlum qulaq assın buna ürəkdən.
 
 Mən bütün bədənə yem verən zaman
-Öz ciyər param da pay alar ondan.
+Öz ciyərparam da pay alar ondan.
 
 Ey varlıq nəqşinin naziri olan,
 Qaldır əngəlləri idrak yolundan.

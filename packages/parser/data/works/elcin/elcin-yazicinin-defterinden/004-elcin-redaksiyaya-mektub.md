@@ -29,7 +29,7 @@ Bu mülahizələrdə mənim bir sıra hekayələrim də təhlil obyekti kimi gö
 
 Hörmətli P. Xəlilov mənim «Beş qəpiklik motosikl» hekayəmdən bəhs edərək yazır: «Müəllifin üslubunun xüsusiyyəti belədir ki, o, bir günün ən adi və (burada və aşağı-
 
-zəhlətökə n
+zəhlətökən
 
 larda kursiv mənimdir – təfsilatını, bir gün ərzində surətin
 

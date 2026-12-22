@@ -33,7 +33,7 @@ Arvad bir az hırslı:
 
 – Yaxşıya tərpətmiyib nə qayırıram? Hansı cavanə zəndən pisəm? Kürkü düşüyün birisən, hələ sənə bu dil də azdır.
 
-Kərbəlayı tikəsi əlində qaş qabaqlı, üzünü kənara çöyürüb dodağında:
+Kərbəlayı tikəsi əlində qaşqabaqlı, üzünü kənara çöyürüb dodağında:
 
 – Zalım qızının dilindən zəhər yağır, zəhər! Vallah əgər bir adam buna bir gün çörək verib saxlıyarsa da?
 
@@ -63,7 +63,7 @@ Uşaqlar bir də mələşdilər, bir də yalvara-yalvara dədələrinin ayağın
 
 – Ay dədə, bəs biz necə olacayıq?... Ay ay ay!... Uşaqların gözlərinin yaşı tahı durmurdu; ağlamaqdan az qalırdılar zəhrəçək olsunlar. Kişi uşaqların hərəsini bir tərəfə vurub, axırda əlacı kəsilib, söylənə-söylənə getdi divarın dibində oturdu:
 
-– Mən bu on iki ildə evdə bircə qəpiklik ləzzət görmədim! Gedirəm özümü oda gözə vururam, pul qazanıram, bu xarabaya gəlirəm ki bir tikə rahat olum – bura da belə! İl uzunu qaş qabaqlı: dinməz, deməz, danışmaz; dindirsən də cavab verməz. Balam, mən sənin atanı öldürməmişəm: mən sənin sahıbınam, mən səni saqlıyıram, çörək paltar verirəm, gərəkdirmi sən də bunun qabağında mənə qulağ verəsən?... Pərvərdigara sənə min şükür! Əvvəlki arvadı mənim əlimdən aldın, ikimci başıma «tənbəki oyunu» açdı, onu boşadım: bu da bu!... Bu da, bu mürtəd qızı, ləməzhəb qızı...!
+– Mən bu on iki ildə evdə bircə qəpiklik ləzzət görmədim! Gedirəm özümü oda gözə vururam, pul qazanıram, bu xarabaya gəlirəm ki bir tikə rahat olum – bura da belə! İl uzunu qaşqabaqlı: dinməz, deməz, danışmaz; dindirsən də cavab verməz. Balam, mən sənin atanı öldürməmişəm: mən sənin sahıbınam, mən səni saqlıyıram, çörək paltar verirəm, gərəkdirmi sən də bunun qabağında mənə qulağ verəsən?... Pərvərdigara sənə min şükür! Əvvəlki arvadı mənim əlimdən aldın, ikimci başıma «tənbəki oyunu» açdı, onu boşadım: bu da bu!... Bu da, bu mürtəd qızı, ləməzhəb qızı...!
 
 Kərbəlayı-Həsən yenidən qızışdı, yenə qalxdı ki qazının dalınca gedirəm, uşaqlar bir də mələməyə başladılar, ev yenə səs küy ilə doldu. Kərbəlayı bir də sakit oldu, yenə divarın dibində oturub, öz özünə deyindi. O qədər deyindi ki axırda yorulub oturdu.
 

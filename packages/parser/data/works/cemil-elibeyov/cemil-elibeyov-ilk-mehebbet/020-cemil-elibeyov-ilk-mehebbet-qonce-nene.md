@@ -77,7 +77,7 @@ Pedaqoji məktəbin birinci kursunda oxuyurdum. Məni sinifkom eləmişdilər. Y
 
 Pedaqoji məktəbdə ilk dəfə oxuyanda İsaq müəllim tarı kənara tullayıb, məni qucaqladı: «Ə’la! Qorxurdum ki, yeniyetmə yaşına girəndə səsin bata. Əksinə açılıb. Bundan sonra qorxusu yoxdur. Amma qoru. Səs bilirsən nə deməkdir?! Sən böyük müğənni olacaqsan. İnanmırsan?!»
 
-Mən bundan ürəklənmişdim. Və haradan ağlıma gəldisə, özümü yoxlamaq istədim. Bir dəfə qəsdən, zəmi alağına gedəndə, Kəhriz yalını aşanda əlimi qulağımın dibinə qoyub, qatar oxudum. Elyarla qəsdən ayaq saxlayıb arvadlardan xeyli aralanmışdıq. Onlar kəhrizi də keçib getmiş, qaranlıq dərə yoluna düşmüşdülər. Mən zildə gəzişəndə, bir də gözümü açıb gördüm ki, arvadlar yolun içindəcə dayanıblar. Hamısı da mənə sarı baxır. Daha da ürəkləndim, onlara çatana qədər özümü bilməzliyə vurub oxudum.
+Mən bundan ürəklənmişdim. Və haradan ağlıma gəldisə, özümü yoxlamaq istədim. Bir dəfə qəsdən, zəmi alağına gedəndə, Kəhriz yalını aşanda əlimi qulağımın dibinə qoyub, qatar oxudum. Elyarla qəsdən ayaq saxlayıb arvadlardan xeyli aralanmışdıq. Onlar kəhrizi də keçib getmiş, qaranlıq dərə yoluna düşmüşdülər. Mənzildə gəzişəndə, bir də gözümü açıb gördüm ki, arvadlar yolun içindəcə dayanıblar. Hamısı da mənə sarı baxır. Daha da ürəkləndim, onlara çatana qədər özümü bilməzliyə vurub oxudum.
 
 Qönçə arvad yavaş-yavaş mənə sarı gəlirdi. Ayaq saxladı və onu gördüyümü hiss etdirəndə dedi:
 

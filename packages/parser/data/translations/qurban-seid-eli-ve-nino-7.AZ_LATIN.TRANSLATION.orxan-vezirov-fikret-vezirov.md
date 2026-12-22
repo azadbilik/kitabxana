@@ -47,7 +47,7 @@ Tənbəl-tənbəl əsnəyərək soruşdum:
 
 – Təzə nə xəbərlər var, qardaş?
 
-Qoçu da zəhlə tökən səsi ilə cavab verdi:
+Qoçu da zəhlətökən səsi ilə cavab verdi:
 
 – Elə bir şey olmayıb, ağa. Qonşuluqda qadınlar dalaşıblar, bir eşşək də qorxuya düşüb ipini qoparıb çaya qaçıb, hələ də oradadır...
 

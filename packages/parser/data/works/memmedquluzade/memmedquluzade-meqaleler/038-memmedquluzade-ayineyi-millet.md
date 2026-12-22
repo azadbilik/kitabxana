@@ -19,7 +19,7 @@ Yazanı Bakı müəllimlərindən Qafur Rəşad Mirzəzadə Şirvani, Bakı, 190
 
 Bu bir neçə sözü də danışmağımıza kitabın 27-ci səhifəsində yazılan bir kəlmə bais oldu.
 
-Kitab sahibi yazır ki, biz “indi maarif silahı ilə silahlanıb mədəniyyət meydanına Teymurxan şurada müqim Molla Əbdürrəhim Talıbov həzrətləri kimi bipərva atılmalıyız”.
+Kitab sahibi yazır ki, biz “indi maarif silahı ilə silahlanıb mədəniyyət meydanına Teymurxanşurada müqim Molla Əbdürrəhim Talıbov həzrətləri kimi bipərva atılmalıyız”.
 
 Burada biz başa düşmədiyimiz “bipərva” kəlməsidir.
 

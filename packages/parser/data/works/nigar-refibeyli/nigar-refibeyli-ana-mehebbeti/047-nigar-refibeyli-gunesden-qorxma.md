@@ -25,5 +25,5 @@ Hər gözəl adətdən, vərdişdən qorxma.
 
 Yaxşıda, yamanda dosta gərək ol,
 Güllü bağçalarda açıl, çiçək ol.
-Qaş qabaqlı olma, açıqürək ol,
+Qaşqabaqlı olma, açıqürək ol,
 Bu gözəl aləmdə gərdişdən qorxma.

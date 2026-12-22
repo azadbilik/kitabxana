@@ -104,7 +104,7 @@ Maliyyə vəziri zorla özünü toplayıb:
 
 Rza xan vəl boyda qalın əlini havada yelləyib maliyyə vəzirinin üzündə vurdu:
 
-– Mənə silah lazımdır, qoşun lazımdır. Sən pulu hara sərf edirsən! Əhməq xofə şov! Xəyal mikoni əz hoqqabazi və pədər suxtagihayət xəbər nə darəm?²
+– Mənə silah lazımdır, qoşun lazımdır. Sən pulu hara sərf edirsən! Əhməq xofə şov! Xəyal mikoni əz hoqqabazi və pədər suxtagihayət xəbər nədarəm?²
 
 Maliyyə vəziri şillənin zərbindən bir neçə addım divara tərəf səndələdi, qızarmış üzünü əli ilə tutdu, məhbəs yadına düşdü. Sərdar Əsəd və Teymur Taşın aqibətini xatırlayaraq, qəzəbini boğdu, heç bir söz deməyib susdu. Rza şah əli ilə onun çıxmasını işarə etdi.
 

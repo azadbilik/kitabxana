@@ -133,7 +133,7 @@ Orta xətt bir də yarıldı. Düşmən süvariləri hay-küylə irəli cumdular
 
 – Arxayın ol, şeyx! O kafirin başı üzüləcək!..
 
-Xürrəmilərin arasına başı pozuqluq düşmüşdü. Babək əmr etdi ki, şeypurları çalıb dağılan qoşunu yenidən ön xəttə yığsınlar. Lakin qoşun çox seyrəlmişdi, əskərlərin çoxu yaralı halda çapalayırdı.
+Xürrəmilərin arasına başıpozuqluq düşmüşdü. Babək əmr etdi ki, şeypurları çalıb dağılan qoşunu yenidən ön xəttə yığsınlar. Lakin qoşun çox seyrəlmişdi, əskərlərin çoxu yaralı halda çapalayırdı.
 
 Babək köhləninin yalına sindi:
 

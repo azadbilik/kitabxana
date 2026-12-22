@@ -493,7 +493,7 @@ Yaxşı işlə, işdən adam qocalmaz.
 ***
 
 Sərtüz tez-tez tanrılıqdan danışır,
-Yazan gedir, əl yazması yaşayır.
+Yazan gedir, əlyazması yaşayır.
 Yazıları iki ata yük olub,
 Yazan gedir, əlyazması yaşayır.
 

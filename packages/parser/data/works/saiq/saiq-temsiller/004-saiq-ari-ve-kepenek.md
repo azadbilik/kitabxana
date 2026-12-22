@@ -17,7 +17,7 @@ Bir arı allı-əlvanlı bir çəmənlikdə çiçəyə qonub şirə sorurdu. Hə
 
 Arı ona cavab vermədi, çiçəkdən-çiçəyə qonmaqda davam etdi. Bu dəfə arı kəpənəyin yanından uçub keçərkən kəpənək yenə acıqlandı:
 
-– Ey, sən bu zəhlə tökən vızıltını kəs, başım, beynim getdi. Görmürsən şirə əmirəm?
+– Ey, sən bu zəhlətökən vızıltını kəs, başım, beynim getdi. Görmürsən şirə əmirəm?
 
 Arı vızıldayaraq cavab verdi:
 

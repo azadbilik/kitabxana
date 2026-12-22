@@ -19,7 +19,7 @@ Dava qanunlarının içində biri də budur ki, bir hökumət dava edib, bir qey
 
 O gün ki, Osmanlının rəşid əsgərləri ərəblərlə birləşib, İtaliya qoşununu torpaqdan basıb tökdülər dəryaya və yarısını da qırıb, çox silahlarını zəbt elədilər, haman gün İtaliya hökuməti bilmədi ki, nə eləsin və baxıb-baxıb birdən xəbər verdi ki: “Bay, mən fındıq tapdım”.
 
-Londonda, Parijdə, Berlində, Vyanada və Peterburqda qəzetlər həmin fındıq məsələsini yada salıb, İtaliyanın üstünə o cür gülürlər, necə ki, küçədə yoldan keçənlər bir tumançaq kefliyə rast gəlib gülürlər; necə ki, Teymur xan şurada köhnəpərəstlər laməzhəblərin və məktəbə pul yığanların üstünə gülürlər.
+Londonda, Parijdə, Berlində, Vyanada və Peterburqda qəzetlər həmin fındıq məsələsini yada salıb, İtaliyanın üstünə o cür gülürlər, necə ki, küçədə yoldan keçənlər bir tumançaq kefliyə rast gəlib gülürlər; necə ki, Teymurxanşurada köhnəpərəstlər laməzhəblərin və məktəbə pul yığanların üstünə gülürlər.
 
 * * *
 

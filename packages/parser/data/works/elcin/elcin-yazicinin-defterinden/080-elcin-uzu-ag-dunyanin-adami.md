@@ -11,7 +11,7 @@ order: 80
 sourceNote: 'https://www.kitabxana.net/files/books/file/1260639437.pdf#page=380'
 status: DRAFT
 ---
-Yazı-pozu işi həqiqətən bir sirr-xudadı: mən Bəkir Nəbiyev haqqında bu qısa yazıçı sözünü yazarkən nə üçün birdən-birə yadıma Şuşa düşdü, bir an hər tərəfi bürümüş təmiz bir çən, pak bir çiskin içində Cıdır düzünün ab-havası ilə nəfəs aldım, həmin o bircə ana bənd imiş kimi, o çöllərin, düzlərin gül-çiçəyinin, kəklik otunun ətrini duydum, o incə, həzin çiskin səsinin müşayiəti ilə Daşaltı çayının yarğan dibindən gələn uzaq şırıltısını eşitdim, o çən yayımı içində dünyanın möcüzəsi kimi görünən Topxana meşəsinə təzədən baxdım?
+Yazı-pozu işi həqiqətən bir sirr-xudadı: mən Bəkir Nəbiyev haqqında bu qısa yazıçı sözünü yazarkən nə üçün birdən-birə yadıma Şuşa düşdü, bir an hər tərəfi bürümüş təmiz bir çən, pak bir çiskin içində Cıdır düzünün ab-havası ilə nəfəs aldım, həmin o bircə ana bənd imiş kimi, o çöllərin, düzlərin gül-çiçəyinin, kəklikotunun ətrini duydum, o incə, həzin çiskin səsinin müşayiəti ilə Daşaltı çayının yarğan dibindən gələn uzaq şırıltısını eşitdim, o çən yayımı içində dünyanın möcüzəsi kimi görünən Topxana meşəsinə təzədən baxdım?
 
 Niyə?
 

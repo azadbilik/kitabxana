@@ -119,7 +119,7 @@ Könüllü tapıldı. Bu, «Qartal» barkasının kapitanını idi. Sən, «daha
 
 Xəzəri tanımaq olmurdu. Əvvəlki mavi düzənliyin yerində indi dərə-təpələr əmələ gəlmişdi. Köpüklənən dalğalar barkası atıb-tuturdu. O hay dərəyə enir, hay təpəyə qalxırdı... Başın keçəllənsə də, büruzə vermir, inci kimi narın dişlərini bir-birinə sıxıb işin axırını gözləyirdin...
 
-Dalğalarla uzun çarpışmadan sonra siz gəlib istənilən buruğun meydançasına çıxdınız. Meydança yüyənini qırmış dalğaların səpələdiyi köpüklü suların altında qalmışdı. Siz quyunun tədqiqinə başladınız. Aydın oldu ki, quyu əvvəldə qoyulmuş on millimetrlik ştutserlə daha işləyə bilməz. Siz onu altı milli metrlik ştutserlə əvəz etdiniz. Quyunun başqa nöqsanlarını da öyrənib aradan qaldırdınız. O öz əvvəlki vəziyyətinə düşdü, saz işləməyə başladı.
+Dalğalarla uzun çarpışmadan sonra siz gəlib istənilən buruğun meydançasına çıxdınız. Meydança yüyənini qırmış dalğaların səpələdiyi köpüklü suların altında qalmışdı. Siz quyunun tədqiqinə başladınız. Aydın oldu ki, quyu əvvəldə qoyulmuş on millimetrlik ştutserlə daha işləyə bilməz. Siz onu altı millimetrlik ştutserlə əvəz etdiniz. Quyunun başqa nöqsanlarını da öyrənib aradan qaldırdınız. O öz əvvəlki vəziyyətinə düşdü, saz işləməyə başladı.
 
 Siz geri qayıtmaq üçün hazırlaşdınız. Sən barkasın göyərtəsinə/atılanda ayağın bərk burxuldu, lakin nec kəsə bir söz demədin. Ayağının ağrısı getdikcə şiddətlənirdi. Barkas estakadaya yaxınlaşanda sən Canını dişinə tutub bayıra tullandın. İkicə addım atmamışdın ki, ağrının gücündən başın fırlandı, tez ərə oturdun...
 

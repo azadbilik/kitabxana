@@ -105,7 +105,7 @@ Xan ağlaya-ağlaya:
 
 – Talış,-dedi: qoyarammı səni sürgün gedəsən: saçlarımı döşərəm qubernatın ayağına. Səndən vəfa görmüşəm, ay kişi.
 
-Bir dəqiqədə arvad nəkər və qulluqçudan bir neçəsini götürüb, izhari-übudiyyət və əfv diləmək üçün qubernatın evinə rəvan oldular. Talış-xan da məhəllə ağ saqqallarının dalınca getdi ki, bunları da qubernata minnətçi göndərsin. Məscidin yanından keçdikdə hələ xanın gözlərinin yaşı qurumamışdı. Biçara tez-tez göyə baxıb, allahdan qubernatın könlünə rəhm salmağı diləyirdi. Bir də... heyhat!.. xanın qarşısında bir polis paltosu durmuşdu.
+Bir dəqiqədə arvad nəkər və qulluqçudan bir neçəsini götürüb, izhari-übudiyyət və əfv diləmək üçün qubernatın evinə rəvan oldular. Talış-xan da məhəllə ağsaqqallarının dalınca getdi ki, bunları da qubernata minnətçi göndərsin. Məscidin yanından keçdikdə hələ xanın gözlərinin yaşı qurumamışdı. Biçara tez-tez göyə baxıb, allahdan qubernatın könlünə rəhm salmağı diləyirdi. Bir də... heyhat!.. xanın qarşısında bir polis paltosu durmuşdu.
 
 – Sənə fəda olum,-boğunuq və titrək bir səs ilə xan-deyirdi: Mən otuz ildir padşahıma nəkərçilik eləmişəm. Kars davasında can ilə qulluq eləmişəm; velikiy kinyazın özündən «Barakallah» almışam. Padşahın cəmi nəkərlərinin nəkəriyəm; dəftərxana qulluqçularından tutmuş uryadnikə dək-hamısının quluyam, hamısının itiyəm...
 

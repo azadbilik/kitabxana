@@ -15,7 +15,7 @@ status: DRAFT
 
 Bu min möcüzənin birincisi Qurandır. Belə ki, bu müqəddəs kitabın fəsahətinin müqabilində o əsrin cəmi füsəhası aciz qaldılar və öz əczlərini də iqrar və etiraf etdilər. Necəki Müslüm Quranının tək bircə kəlməsinin də misl və manəndini yarada bilmədi.
 
-Bəli, fəxri-kainatımız nazil olan həmin Müshəfişərifin hər bir hərfi və bir sətri bəninövibəşər üçün dünya durduqca əbədülabad, həmişə və yenə həmişə Sirat ül-müstəqimə bir yeganə rəhnüma olacaqdır.
+Bəli, fəxri-kainatımız nazil olan həmin Müshəfişərifin hər bir hərfi və bir sətri bəninövibəşər üçün dünya durduqca əbədülabad, həmişə və yenə həmişə Siratül-müstəqimə bir yeganə rəhnüma olacaqdır.
 
 Müruri-dühur minəl-əzəl iləl-əbəd kitabi-müqəddəsin hər bir hökmü baği qalacaqdır.
 

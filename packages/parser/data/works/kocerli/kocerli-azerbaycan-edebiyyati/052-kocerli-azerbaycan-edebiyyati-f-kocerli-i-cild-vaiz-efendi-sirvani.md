@@ -38,7 +38,7 @@ Dəryadilin məzacı seylab ilə bulanmaz.
 [1]- Tünük — dar və təng mənasınadır.
 
 Vaiz, sənin kəlamın hər biri niştər olsa,
-Hər kəs edərsə qəflət ta həşrə dək oyanmaz.
+Hər kəs edərsə qəflət ta həşrədək oyanmaz.
 
 Vaiz əfəndinin bu qəzəlində çox pürməna və həkimanə nöqtələr vardır ki, cümləsi indəl-üqəla məqbul və müstəhsəndir.
 

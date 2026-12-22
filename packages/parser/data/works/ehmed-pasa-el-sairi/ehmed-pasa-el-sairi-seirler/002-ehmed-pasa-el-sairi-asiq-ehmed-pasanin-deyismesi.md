@@ -49,7 +49,7 @@ Haqq saxlasın səni xövf-ü-xətərdən
 Qəsd edibsən şirin cana gedirsən
 
 — Əhməd Paşa:
-Başına döndüyüm, ey mələk zadə
+Başına döndüyüm, ey mələkzadə
 Təklif etmə, nazlı yarım var mənim
 Hicran xəstəsiyəm, yüzün görməyə
 İllər ilən ah-ü-zarım var mənim

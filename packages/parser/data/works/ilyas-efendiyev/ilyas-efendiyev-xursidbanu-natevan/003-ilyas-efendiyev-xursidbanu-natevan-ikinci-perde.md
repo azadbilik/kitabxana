@@ -505,7 +505,7 @@ Bə görmədinizmi, o məni necə bihörmətliklə qovdu?
 
 **Şahzadə**
 
-Eybi nə darəd, baba, siyasət tələb edir, bu üzünə tüpürürlər, o biri üzünü çevir. Sonra Təbrizə, Əhrə, Cənubi Azərbaycanın başqa şəhərlərinə gizli adamlar göndərib, onlara vəd edilməlidir ki, əgər, mənə kömək eləsələr, taxt-taca sahib olan kimi məşrutə verərəm.
+Eybi nədarəd, baba, siyasət tələb edir, bu üzünə tüpürürlər, o biri üzünü çevir. Sonra Təbrizə, Əhrə, Cənubi Azərbaycanın başqa şəhərlərinə gizli adamlar göndərib, onlara vəd edilməlidir ki, əgər, mənə kömək eləsələr, taxt-taca sahib olan kimi məşrutə verərəm.
 
 **Məliküldövlə**
 
@@ -529,7 +529,7 @@ Amma bunun müqabilində, o, taxta əyləşən kimi mənim boynumu vurdurmaq ist
 
 **Şahzadə**
 
-Bilirsən ki, anamız məni gizlincə xəbərdar etməsəydi, o xain qardaş mənim də gözlərimi çıxartdıracaymış. Şübhələnirmiş ki, mənim taxt-tacda gözüm var. Eybi nə darəd. Mən İran taxtına çıxan kimi səni vəziri-əzəm eliyəcəyəm. Bəli!.. Bəli!.. Vəziri-əzəm!
+Bilirsən ki, anamız məni gizlincə xəbərdar etməsəydi, o xain qardaş mənim də gözlərimi çıxartdıracaymış. Şübhələnirmiş ki, mənim taxt-tacda gözüm var. Eybi nədarəd. Mən İran taxtına çıxan kimi səni vəziri-əzəm eliyəcəyəm. Bəli!.. Bəli!.. Vəziri-əzəm!
 
 **Məliküldövlə**
 

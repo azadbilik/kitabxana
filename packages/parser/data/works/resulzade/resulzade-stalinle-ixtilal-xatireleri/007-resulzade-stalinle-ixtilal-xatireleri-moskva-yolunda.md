@@ -200,7 +200,7 @@ iqtibasla “Mamed Saltan”dan bəhs etməkdədir. Stalinin heç cür tanımad�
 
 **Müdhiş İvan bir idealdır**
 
-MüdhiŞ Ivan Stalinin dünya görüŞündə çox kök salmıŞ, nümunəvi bir
+MüdhiŞ Ivan Stalinin dünyagörüŞündə çox kök salmıŞ, nümunəvi bir
 simadır. O, bir dövlətin ancaq terrorun iŞləndiyi metodlarla yaradıla biləcəyinə
 inanır. Qurucu bir dövlət adamının ən təsirli istifadə etdiyi silah terrordur.
 Mərkəzdən qaçan qüvvələri bir mərkəz ətrafında birləŞdirmək üçün, onun fikrincə,

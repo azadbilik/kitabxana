@@ -115,7 +115,7 @@ Başqa bir insanı tanıyar məgər?
 Dedi: "Sən nəçisən, de görüm kimsən?
 Gəldiyin yollara qurban olum mən".
 
-"Mən sənin atanam, ey ciyər param,
+"Mən sənin atanam, ey ciyərparam,
 Nə vaxtdır, bir səni mən axtarıram".
 
 Məcnun atasını tanıdı bu an.

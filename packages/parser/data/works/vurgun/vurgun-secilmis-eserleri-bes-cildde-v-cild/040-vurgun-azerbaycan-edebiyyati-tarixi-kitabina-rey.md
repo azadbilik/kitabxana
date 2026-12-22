@@ -75,7 +75,7 @@ inkişafı sənətşünaslıq, rəssamlıq və musiqinin inkişafı ilə sıx
 
 əlaqələndirilmiş, onun xalq poeziyası ilə, elm və fəlsəfə ilə bağlılığından
 
-söhbət açılmışdır. Azərbaycanın mədəni həyatının hər tərəfli təsviri,
+söhbət açılmışdır. Azərbaycanın mədəni həyatının hərtərəfli təsviri,
 
 onun incəsənət sahəsində misilsiz inkişafının müxtəlif şəkildə göstərilməsi, bir sıra yeni adların və materialların aşkara çıxarılması, şübhəsiz,
 

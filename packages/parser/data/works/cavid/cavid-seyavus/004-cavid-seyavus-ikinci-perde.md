@@ -915,7 +915,7 @@ Keykavus
 Ya kimlərdir basqın yapan alçaqlar?
 
 Rüstəm
-Bir yığın ac, başı pozuq qaçaqlar.
+Bir yığın ac, başıpozuq qaçaqlar.
 
 Keykavus
 Sonra?

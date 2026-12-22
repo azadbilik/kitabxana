@@ -29,7 +29,7 @@ Mina üzünü qayın anasından ötəyə döndərdi. Ürək sıxan işsizligin d
 
 Göz altı qayın anası tərəfə baxdı. Çıxaq eyvana, Nəcibə.
 
-Bigənin yanındakı artıq, qara buğdayı qıza döndü.
+Bigənin yanındakı artıq, qarabuğdayı qıza döndü.
 
 – Mənə muştuluq nə verərsən, sənə bir şad xəbər deyəm.
 

@@ -23,7 +23,7 @@ Kişi hirsli:
 
 – Yenə nə olub? Cinin dutmuyub ki!
 
-– Nə olacaq, sabahdan axşamadək işləyirəm; heç bir demirsən: «Ay, arvad, allah atana behişt versin, allah səndən razı olsun». Ancaq onu bilirsən ki, evdə qaş qabaqlı oturub, köntöy köntöy danışırsan!
+– Nə olacaq, sabahdan axşamadək işləyirəm; heç bir demirsən: «Ay, arvad, allah atana behişt versin, allah səndən razı olsun». Ancaq onu bilirsən ki, evdə qaşqabaqlı oturub, köntöy köntöy danışırsan!
 
 Kərbəlayı Eyvaz arvadın nazından baş açmırdı-cəmi fikri zamanının dəyişilməyi ilə; bazar kəsad, müştəri yox, zindəganlıq çətin, arvadın sözləri də bir tərəfdən. Kişi tab gətirə bilmiyib, odlandı:
 
@@ -127,7 +127,7 @@ Arvad ürkə-ürkə samavara tərəf yönəldi. İstikanlara çay tökdü və ya
 
 Beləcə ər, arvad barışdı. Əvvəl axşamdan Kərbəlayı rahatlığa çıxdı; gəlib evi təmiz və isti görürdü; gecə soyuq artıq kar eləmirdi. Pişiyin də zarıldayan səsindən onun ovqatı təlx olmurdu.
 
-Aradan bir neçə vaxt keçdi. Çoğunlu qış idi. Tərəkəmə şəhərdən çəkilib, getmişdi; bazar bərk kəsadlıq idi. Axşam Kərbəlayı Eyvaz qaş qabaqlı evə gəldi. Həmişə qapıdan otağa girəndə salam verirdi, bu səfər dinməz gəlib, ocağın qırağında oturdu. Kişi fikrə batmışdı. Fikri də bu idi ki, istiyirdi dükəni yığsın və ayaq üstə dəllallıq eləsin. Bir də yadına düşdü ki, mayası yoxdur; nə ilə alış veriş edəcək. Kişinin fikri bu idi ki, evdən bir neçə şey satıb, işə girişsin. Yoxsa dükən gündəlik yemək pulunu çıxarmırdı.
+Aradan bir neçə vaxt keçdi. Çoğunlu qış idi. Tərəkəmə şəhərdən çəkilib, getmişdi; bazar bərk kəsadlıq idi. Axşam Kərbəlayı Eyvaz qaşqabaqlı evə gəldi. Həmişə qapıdan otağa girəndə salam verirdi, bu səfər dinməz gəlib, ocağın qırağında oturdu. Kişi fikrə batmışdı. Fikri də bu idi ki, istiyirdi dükəni yığsın və ayaq üstə dəllallıq eləsin. Bir də yadına düşdü ki, mayası yoxdur; nə ilə alış veriş edəcək. Kişinin fikri bu idi ki, evdən bir neçə şey satıb, işə girişsin. Yoxsa dükən gündəlik yemək pulunu çıxarmırdı.
 
 Kərbəlayı layihələrilə məşğul, ocağın kənarında sükuta getmişdi. Nə yemək nə içmək heç biri bunun yadına düşmürdü. Arvad da sakit oturub, fikirdə idi. Bu da fikir eliyirdi ki, nə olardı, allahın altında bir «alışdım yandım» çəpkənim ola idi, geyinib hamama gedə idim; toya gedə idim. Bilə idilər ki mən də arvadam, mənim də səliqəli paltarım var.
 

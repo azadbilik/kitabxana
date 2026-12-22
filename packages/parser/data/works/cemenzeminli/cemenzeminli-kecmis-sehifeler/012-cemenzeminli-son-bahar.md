@@ -11,7 +11,7 @@ order: 12
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/32329'
 status: DRAFT
 ---
-Sadə bir otaqda çarpayının üstə azarlı bir cavan yatmışdı. Çarpayının aşağı tərəfindən bətbənzi qaçmış ana durub yaşlı gözlərini ciyər parasının üzündən çəkmirdi. Xırdaca qız uşaqları, əlləri qoynunda, hərəsi otağın bir tərəfində oturub mat-məbhut qalmışdılar. Cavan yatmışdı, və hərdən köysünü ötürüb, ağır bir səs ilə inliyirdi. Bu inilti zavallı anaya belə tə’sir edirdi ki, biçarə arvad gözlərini yaşlardan xilas edib daha da zənn ilə balasına baxırdı. Güya bunun ilə onun cəmi dərunini nəzərdən keçirib nazik və cavan ciyərlərini dəlib, fövt edən xəstəliyə çarə arayırdı. Cavan bir iki dəfə şiddətli öysürüb, gözlərini yuxudan açdı. Anası əlini oğlunun alnına qoyub mehriban bir səslə halını xəbər aldı:
+Sadə bir otaqda çarpayının üstə azarlı bir cavan yatmışdı. Çarpayının aşağı tərəfindən bətbənzi qaçmış ana durub yaşlı gözlərini ciyərparasının üzündən çəkmirdi. Xırdaca qız uşaqları, əlləri qoynunda, hərəsi otağın bir tərəfində oturub mat-məbhut qalmışdılar. Cavan yatmışdı, və hərdən köysünü ötürüb, ağır bir səs ilə inliyirdi. Bu inilti zavallı anaya belə tə’sir edirdi ki, biçarə arvad gözlərini yaşlardan xilas edib daha da zənn ilə balasına baxırdı. Güya bunun ilə onun cəmi dərunini nəzərdən keçirib nazik və cavan ciyərlərini dəlib, fövt edən xəstəliyə çarə arayırdı. Cavan bir iki dəfə şiddətli öysürüb, gözlərini yuxudan açdı. Anası əlini oğlunun alnına qoyub mehriban bir səslə halını xəbər aldı:
 
 – Bala yaxşı yatdınmı?
 

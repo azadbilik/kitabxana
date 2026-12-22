@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=22956&pno=1'
 isDefault: true
 status: PUBLISHED
 ---
-O başı pozuq sözlər, o qafiyəsiz sözlər,
+O başıpozuq sözlər, o qafiyəsiz sözlər,
 Sərrafların yanında qiymət almışsa əgər
 
 Onda gör qafiyəli sözlərin qüdrətini,

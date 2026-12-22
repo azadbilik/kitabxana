@@ -247,7 +247,7 @@ Vahan ayağa qalxdı.
 
 ***
 
-Onlar çox soyuq görüşdülər. Hətta bir-birinə əl də vermədilər. Bir-iki kəlmə danışmaq üçün, alma ağacının altındakı taxtın üstündə bir-birindən aralı oturdular. Uzun müddət görüşmədiklərindəmi, yaxud utandıqlarındanmı danışmırdılar. Lakin Siranuşun alıcı baxışları Surenin qara qıvrım saçlarında, yekə saldat çəkmələrində, poqonlarında və enli toqqasına həkk olunmuş qartal şəklində gəzirdi. O, Surendəki dəyişikliklərin hamısını bir anda görmək istəyirdi. Bəs Suren necə? O, Siranuşun qara buğdayı çöhrəsini, qızılgül yarpağı kimi incə, al dodaqlarını, zərif burnunu, yaraşıqlı əllərini, nəhayət, kürəyindən dabanlarına qədər uzanan hörüklərini görməyə bilərdimi? Yox, yox, deyərlər gözə qadağan yoxdur. O, dünyada bütün gözəllikləri görmək, zövq almaq üçün yaranıbdır…
+Onlar çox soyuq görüşdülər. Hətta bir-birinə əl də vermədilər. Bir-iki kəlmə danışmaq üçün, alma ağacının altındakı taxtın üstündə bir-birindən aralı oturdular. Uzun müddət görüşmədiklərindəmi, yaxud utandıqlarındanmı danışmırdılar. Lakin Siranuşun alıcı baxışları Surenin qara qıvrım saçlarında, yekə saldat çəkmələrində, poqonlarında və enli toqqasına həkk olunmuş qartal şəklində gəzirdi. O, Surendəki dəyişikliklərin hamısını bir anda görmək istəyirdi. Bəs Suren necə? O, Siranuşun qarabuğdayı çöhrəsini, qızılgül yarpağı kimi incə, al dodaqlarını, zərif burnunu, yaraşıqlı əllərini, nəhayət, kürəyindən dabanlarına qədər uzanan hörüklərini görməyə bilərdimi? Yox, yox, deyərlər gözə qadağan yoxdur. O, dünyada bütün gözəllikləri görmək, zövq almaq üçün yaranıbdır…
 
 Aralığa çökən sükutu Suren pozdu:
 

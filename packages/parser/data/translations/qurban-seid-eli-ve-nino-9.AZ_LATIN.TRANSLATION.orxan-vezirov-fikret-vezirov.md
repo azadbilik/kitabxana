@@ -97,7 +97,7 @@ Knyaz təəccüblə üzümə baxıb soruşdu:
 
 Bu cavab yerinə düşdü. Bu cümləni mən bir ingilis yazıçısının romanında və ya başqa bir yerdə oxumuşdum. Əgər bir alicənab lordun işi-gücü yoxdursa, deməli o, öz malikanəsini idarə etməklə məşğuldur. Bu cümləni işlətdiyim üçün knyaz ailəsinin rəğbətini qazandım. Bir neçə bu cür cümlələr işlədəndən sonra Kipianilər ailəsi mənə böyük bir nəzakət göstərərək o axşam Ninonu operaya aparmağa icazə verdilər. Mən yenə də Ninonun anasının əlini öpdüm, baş əydim və hətta “r” hərfini peterburqlular kimi tələffüz edə-edə danışdım. Axşam saat səkkizin yarısında gəlib Ninonu operaya aparacağıma söz verdim.
 
-Nino məni qapıya qədər ötürdü. Papağımı xidmətçi qızın əlindən aldığım zaman o, qızarıb başını aşağı dikdi, sonra Nino heyran edici bir şirinliklə pozuq Azərbaycan ləhcəsi ilə dedi: “Şəhərdə qaldığın üçün çox sevincək oldum Əli xan”, Sən doğrudanmı müharibəyə getməkdən qorxursan? Axı kişilər müharibədən xoşlanırlar. Sən müharibəyə gedib yaralansan da yaralarını belə sevəcəyəm”.
+Nino məni qapıya qədər ötürdü. Papağımı xidmətçi qızın əlindən aldığım zaman o, qızarıb başını aşağı dikdi, sonra Nino heyranedici bir şirinliklə pozuq Azərbaycan ləhcəsi ilə dedi: “Şəhərdə qaldığın üçün çox sevincək oldum Əli xan”, Sən doğrudanmı müharibəyə getməkdən qorxursan? Axı kişilər müharibədən xoşlanırlar. Sən müharibəyə gedib yaralansan da yaralarını belə sevəcəyəm”.
 
 Mən Ninonun əlini tutub sıxdım və sakit tərzdə dedim ki, “Mən heç nədən qorxmuram, bir gün gələcək sən mənim yaralarımı sarıyacaqsan. O günə kimi məni qorxaq hesab edə bilərsən”. Nino nə demək istədiyimi anlamadan çaşqın-çaşqın mənə baxdı.
 

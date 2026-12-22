@@ -321,7 +321,7 @@ Hesabdarın sözünü Dadaş da təsdiqlədi.
 
 – Xeyr, mütəxəssis olmasa sürünü təhvil verməyəcəyəm,—deyə Heydər ayrılmış heyvanları sürüyə qataraq, qönönlərı örüşə doğru fıştırıqladı.
 
-Heydərin tələbi üzrə rayon kənd təsərrüfat şö’bəsi baş zootexnikinin başçılığı ilə təşkil olunan komissiya sürünü təhvil verdi. Dadaş yenə tə’kid etdisə də, sürü komissiya vasitəsilə düzgün qruplarla hesaba alındı. Lakin Dadaş «gələcək üçün» kolxoz hey’ət idarəsinə bir izahat yazdı ki, «Komissiya bir tərəfli hərəkət edərək, sürünü düzgün qruplaşdırmamışdır». Dadaş, Heydərin fermadan getməsinin səbəbini Soruşanlara:
+Heydərin tələbi üzrə rayon kənd təsərrüfat şö’bəsi baş zootexnikinin başçılığı ilə təşkil olunan komissiya sürünü təhvil verdi. Dadaş yenə tə’kid etdisə də, sürü komissiya vasitəsilə düzgün qruplarla hesaba alındı. Lakin Dadaş «gələcək üçün» kolxoz hey’ət idarəsinə bir izahat yazdı ki, «Komissiya birtərəfli hərəkət edərək, sürünü düzgün qruplaşdırmamışdır». Dadaş, Heydərin fermadan getməsinin səbəbini Soruşanlara:
 
 «Qovdum, can yandırmırdı, mənə də Dadaş deyərlər», deyirdi. O, öz gücünü Marala bildirmək üçün daha da bərkdən səslənirdi.
 

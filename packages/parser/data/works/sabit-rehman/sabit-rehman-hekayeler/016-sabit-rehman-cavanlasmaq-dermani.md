@@ -80,7 +80,7 @@ Ağaəmi bir söz deməyib işarə ilə divardakı təqvimi ona göstərdi. Zər
 
 – Qırx il bundan qabaq, 1924-cü il, dekabrın 27-də baş vermiş tarixi hadisə yadından çıxıb?
 
-Qırx il bundan qabaq? Dekabrın 27-də?.. Zərintac fikirləşdi, yadına bir şey sala bilmədi. Ağaəmi əyildi, pırpız buğlarla Zərintacın qulağını qıcıqlayaraq pıçıldadı: “İlk görüş”. Elə bil uzaq keçmişin üzərini örtmüş duman yavaş-yavaş çəkilməyə başladı. Zərintacın gözü qarşısına qıvırcaq saçları kəlağayının altından çıxmış, girdə, ağ üz, çatmaqaş gənc bir qız gəldi. Tində dayanıbdır, ora-bura baxır... Səliqə ilə geyinmiş, ucaboy, qara buğdayı cavan bir oğlan bu qıza yaxınlaşdı, bir dəstə qızılgül verdi... Zərintacın dodaqları güldü. Bir qolu ilə Ağaəmini qucaqlayıb pıçıldadı:
+Qırx il bundan qabaq? Dekabrın 27-də?.. Zərintac fikirləşdi, yadına bir şey sala bilmədi. Ağaəmi əyildi, pırpız buğlarla Zərintacın qulağını qıcıqlayaraq pıçıldadı: “İlk görüş”. Elə bil uzaq keçmişin üzərini örtmüş duman yavaş-yavaş çəkilməyə başladı. Zərintacın gözü qarşısına qıvırcaq saçları kəlağayının altından çıxmış, girdə, ağ üz, çatmaqaş gənc bir qız gəldi. Tində dayanıbdır, ora-bura baxır... Səliqə ilə geyinmiş, ucaboy, qarabuğdayı cavan bir oğlan bu qıza yaxınlaşdı, bir dəstə qızılgül verdi... Zərintacın dodaqları güldü. Bir qolu ilə Ağaəmini qucaqlayıb pıçıldadı:
 
 – Aquş.
 

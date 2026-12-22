@@ -182,7 +182,7 @@ Həm məzmun gözəlliyinə, həm də ifadə gözəlliyinə malik olan nəzm, Fi
 
 Beləliklə, bu qəsidəni şe’r və sahibini şair adlandırmaq olmaz.
 
-Dəlil budur: “Şəmsüş-şüəranın” qəsidəsinin məzmunu başdanayağa bə’zi şeyxi əqaidinə istinad edir. Bu əqidənin doğru və ya yanlış olduğunu tə’yin etməyi üləmaya həvalə edirik; çünki dini əqaidə qarışmaq bizim vəzifəmiz deyildir. Lakin biz bunu deyə bilərik ki, bu əqaiddə qətiyyən qəribəlik və yenilik yoxdur. Onları minlərcə dəfə mənzum və mənsur şəkildə başqaları demişlər və yazmışlar. Qəribəliyi və yeniliyi olmayan bir məzmun isə, adama qətiyyən zövq və fərəh verə bilməz; xüsusilə şe’rdə. Əksinə, belə yazılar bir yeni müctəhidin risaleyi-təharəti kimi çox zəhlə tökən və yaramaz olar.
+Dəlil budur: “Şəmsüş-şüəranın” qəsidəsinin məzmunu başdanayağa bə’zi şeyxi əqaidinə istinad edir. Bu əqidənin doğru və ya yanlış olduğunu tə’yin etməyi üləmaya həvalə edirik; çünki dini əqaidə qarışmaq bizim vəzifəmiz deyildir. Lakin biz bunu deyə bilərik ki, bu əqaiddə qətiyyən qəribəlik və yenilik yoxdur. Onları minlərcə dəfə mənzum və mənsur şəkildə başqaları demişlər və yazmışlar. Qəribəliyi və yeniliyi olmayan bir məzmun isə, adama qətiyyən zövq və fərəh verə bilməz; xüsusilə şe’rdə. Əksinə, belə yazılar bir yeni müctəhidin risaleyi-təharəti kimi çox zəhlətökən və yaramaz olar.
 
 “Şairlər günəşinin” qəsidəsində işlənilən çox zəif sözlər bunlardır: Əzzə və cəllə, əleyhümüssələvat, izzivü lat, mir’at, mabəqi, tərəhhaq, əqarib, vahiyat, xeyrat, təhərrük, həşərat, dəhüdü, mö’tərif, hədiyyə, bəzaət; məzacat və yəhtəmil və sairə.
 
