@@ -56,7 +56,7 @@ xəyaldan ayrılanda elə bildim üstümdən gecə
 addayıb, indi özümə gəlmişəm. Yolu keçmək istəmirəm, o tərəf elə bil arı yuvasıdı, bazar günü olduğuna görə hamı çöldədi... Bayaqdan baxıram, bizim kənddən gözümə dəyən yoxdu, bu da məni lap narahat eləyir, çünki kənddə ölüm-itim olanda heç kəs qırağa çıxmır. Anamı düşünürəm, əli sinəsinin üstündə gözümün önünə gəlir... Başımı qaldırıb göyə baxıram, göy üzü Apedin ağaclarından deşik-deşikdi, mən gördüklərimin hamısında kədər axtarıram, amma heç yanda, heç nədə sıxıntı yoxdu, hər şeyin görünüşündə sevinmək var. Mən sufi şairləri kimi öz-özümü sakitləşdirirəm. Doğrudan da, elə bil ki, yuyundum, üzüm- gözüm açıldı. Yolun o biri
 üzünə keşdim. Dəri boşaldan tanış gəldi, hə, bu bizim kəndçi olacaq, Dursunoğlunun kiçik oğlu. Məni görüb gülümsədi, ürəyim yerinə düşdü, deməli, salamatlıqdı, daha anamı soruşmadım. Oturuşumun-duruşumun qırışığını açıb şəstlə ona tərəf getdim...
 
-Apedin dükanının yan-yörəsinə qat-qat dəri yığılıb, amma bazar yaxın olduğuna görə pendir iyi gəlir, bu iyi tut get, gedib türkə hara çıxacaqsan bəs... Sənə hansı yollar gedir, yalançı kitablarınızla?” Sevortyan Sedanı xatırladığıma görə içim rahatlaşsa da, qeyzləndim...Sedanın cavabı aranı daha da qatdı... “Yalançı niyə olur, mən tarixi yazılmış xalqam, bu kitablarla V əsrdə yazıb-yaratmış Vavtos Buzanda çıxacam, M.Xorenskiyə, Təbrizli Arakelə, Moisey Kalankatuyskiyə, Mxitar Qoşa çıxacam...
+Apedin dükanının yan-yörəsinə qat-qat dəri yığılıb, amma bazar yaxın olduğuna görə pendir iyi gəlir, bu iyi tut get, gedib türkə çıxacaqsan...“Sən hara çıxacaqsan bəs... Sənə hansı yollar gedir, yalançı kitablarınızla?” Sevortyan Sedanı xatırladığıma görə içim rahatlaşsa da, qeyzləndim...Sedanın cavabı aranı daha da qatdı... “Yalançı niyə olur, mən tarixi yazılmış xalqam, bu kitablarla V əsrdə yazıb-yaratmış Vavtos Buzanda çıxacam, M.Xorenskiyə, Təbrizli Arakelə, Moisey Kalankatuyskiyə, Mxitar Qoşa çıxacam...
 
 -Onnarda işin olmasın, onnar bizimkilərdi...
 
@@ -86,7 +86,7 @@ Bayaq ayaq üstəydi, indi oturub, kitab oxuyur...Hava dəyişdiyindəndi, nədi
 
 Seda qucağımdan dəli kimi çıxdı, tələm-tələsik əynini geyinib qapıya tərəf getdi:
 
--Bir də mənim üzümü görsən...çobanın biri
+-Bir də mənim üzümü görsən...çobanın biri çoban!...”
 
 “Erməni tarixi...” Həə, papaqçı Aped də erməni tarxini bu ağaclardan asardı, papaq alanlar, dəri gətirənlər əvvəcə gərək bu yazılara baxaydı, Apedin suallarına cavab verəydi, yalnız ondan sonra alver eləmək mümkündü... Apedin də alveri elə budu, təki erməni tarixini öyrənən olsun, Aped də beş qazanmasın bir qazansın, erməni öyrənməsə də olar, türk öyrənsin, türk. Niyəsə, rusu, gürcünü fikrinə gətirmirdi, istədiyi odu ki, bütün türk məclislərində erməni tarixindən danışılsın, türk aşıqları sazlarını dənizdən dənizə olan böyük Ermənistan üstünə çalıb oxusunlar. Amma tərsinəydi hər şey, türk məclilərində, ağır türk yığnaqlarında nəinki türklər, ermənilərin özü də böyük Ermənistanı heç kiçik Ermənistan kimi də xatırlamazlar. Elə bu yaxınlardakı toy məclisində Aped bir-iki sağlıqdan sonra qırmızı onluğu başının üstündə yelləyib:
 
@@ -132,7 +132,7 @@ Arıq kişi medallının nə demək istədiyini göydə tutdu:
 
 -Canın sağ olsun Aped, bu gün bizim dərimizi dörddən al, hər dəriyə dörd manat...
 
--Gəl bura, it çarıq yığan kimi sən də pul yığırsan...elə.- Aped vərəqin üzünü bizə sarı - Sən də gəl!
+-Gəl bura, it çarıq yığan kimi sən də pul yığırsan...elə.- Aped vərəqin üzünü bizə sarı çevirdi. - Sən də gəl!
 
 Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, üz-gözünü turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, özü də bilmirdi niyə...
 
@@ -148,7 +148,7 @@ Medallı kişi gözlüyün olmadığını bilsə də:
 
 -Əmənim gözlüyümü gətir,-dedi.
 
-Arıq kişi də gözlüyün olmadığını bilə-bilə yolun qırağındakı at arabasına doğru qaçdı. Olmayan gözlük gəlib çıxanacan Apedin səbri :
+Arıq kişi də gözlüyün olmadığını bilə-bilə yolun qırağındakı at arabasına doğru qaçdı. Olmayan gözlük gəlib çıxanacan Apedin səbri çatmadı:
 
 -Bizim eranın beşinci əsri, - vərəqin bir ucu da əlində medallı kişiyə elə baxırdı ki, elə bil sözünü qurtaran kimi vuracaqdı.
 
@@ -220,7 +220,7 @@ Mən Apedin tarix vərəqlərini asdığı ağaca
 söykənmişəm, bu on beş- iyirmi ildə mən də
 böyümüşəm, ağaclar da böyüyüb, dediyim kimi, örkənə gəlməz olub, daha vərəq yoxdu amma, yüyət məftili boyu dərilər asılıb. Heyif! Vərəqələr olanda yaxşıydı, ayağımızın ucuna qalxıb ermənicəni höccələyə-höccələyə oxuyardıq...
 
--Dğerk, vordeğeceq ?- Papaqçı Apeddi, işini-gücünü atıb üstümüzə qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı.- Turki dğerk, o dəfə də gəlmişdiniz, erməni dilini niyə
+-Dğerk, vordeğeceq ?- Papaqçı Apeddi, işini-gücünü atıb üstümüzə qaçır, bir şey anlamadığımızı görüb hirslənir əməlli başlı.- Turki dğerk, o dəfə də gəlmişdiniz, erməni dilini niyə öyrənmirsiz?
 
 Mən uşaqların arasından çəkinə-çəkinə əlimi qaldırdım:
 
@@ -232,7 +232,7 @@ Apedin səsi küçəni başına götürdü, özünü ora vurdu, bura vurdu, yolu
 
 Bizim hamımız onun tüpürdüyü səmtə baxdıq, Lenin əlini düz ona doğru uzatmışdı. Aped dartınırdı, elə bil bağlamışdılar onu, açılan kimi yüyürəcəydi:
 
--Tfu sənin siyasətinə, Yüzlərlə məktub yazmışam, niyə oxumursan mənim məktubumu? Niyə oxumurlar?! Erməni tarixinə niyə qiymət qoymursan? Özünə tay eliyibsən, rusun tarixi var? -Əlini bizə uzatdı, biz aralanmışdıq, aradan çıxmaqdaydıq. - Bu çobanlara tay eliyirsən. Türkün tarixi var? Gürcünün,- əlini irəli yzadıb ovcunu göstərdi, - tarixi də bir ovuc. Erməni tarixini dərsliyə niyə salmırsan? Niyə qoymursan erməni tarixini bu uşaqlar Axı, onun özünün öyrənməyə tarixi yoxdu!
+-Tfu sənin siyasətinə, Yüzlərlə məktub yazmışam, niyə oxumursan mənim məktubumu? Niyə oxumurlar?! Erməni tarixinə niyə qiymət qoymursan? Özünə tay eliyibsən, rusun tarixi var? -Əlini bizə uzatdı, biz aralanmışdıq, aradan çıxmaqdaydıq. - Bu çobanlara tay eliyirsən. Türkün tarixi var? Gürcünün,- əlini irəli yzadıb ovcunu göstərdi, - tarixi də bir ovuc. Erməni tarixini dərsliyə niyə salmırsan? Niyə qoymursan erməni tarixini bu uşaqlar öyrənsin? Axı, onun özünün öyrənməyə tarixi yoxdu!
 
 Dönüb əlini yenə bizə doğru uzatdı, biz yox idik. Amma ermənilər yan-yörədən seçilib Apedin başına yığışmışdı, getdikcə də artırdı. Artıq ağlayan vardı, Aped danışdıqca ağlayanların sayı çoxalı rdı, ağlayanların sayı çoxaldı qca da Aped qızışıb özündən çıxmaqdaydı...
 Bir, deyəndə mənzərə dəyişdi, küçə, bazar, dayanacaqlar seyrəlmyə başladı, azərbaycanlılar atlı - arabalı, oğullu-uşaqlı diblərə, künc-bucaqlara çəkildilər. Bir-birilərinə baxmırlar, arada utanmaq var, çox-çox gizlin qatlarda bir-birilərindən utanırdılar. Çünki birdən-birə yaranmış qarışıqlıq heç nəyə oxşamırdı, nə savaşa bənzəyirdi, nə mübarizəyə. Bazarlı qlarını, alış-verişlərini yarımçıq qoyub avtobus vağzalına yığışmışdılar. Üzlər-gözlər eyni rəng almışdı, bu, pərtlik, peşimançılıq rəngiydi.

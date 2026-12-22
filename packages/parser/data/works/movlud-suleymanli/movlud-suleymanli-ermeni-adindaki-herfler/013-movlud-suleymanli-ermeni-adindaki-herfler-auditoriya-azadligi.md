@@ -91,7 +91,7 @@ Mənim fikrimcə rus xalq olaraq da güclüydü, 1941- 45-ci illərdə başını
 
 İnsan yuvasından çıxarkən addımını bir daha qayıtmamaq qorxusuyla atır. Düşünməyi bacaranlar bir addım qabağı görənlərdi. Düşünmək əziyyətdi deyə düşünməyənlər çoxdu; bu da bir cür köləlikdi, yəni əgər özünşün də olsa düşünmək istəmirsənsə hara dartırlar ora getməlisən. Hara dartırlar ora gedirsənsə bu güclə getmək deməkdi. Güclə getməksə yüyənin kimlərinsə əlində olmağıdı. Bu neçə yüz illərdə bizim yüyənimiz sözün əsl mənasında yad əllərdə oldu...Atın əhilləşməsi,- yəni öyrədilməsi onun tutulmasından başlayır. Tutdun, başına noxta saldın, qorxuda bildinsə sənindi...Xalqlar da belədi. Köləliyin əvvəli zəbt olunmaqdan başlayır; xalq zəbt olunur, cəmiyyət qorxaqlarıyla içinə yığılır, qorxmazları seçilir, üzə çıxır, baş qaldırır və qırılırlar, amma bu ölüb qurtarmaq deyil, əksinə yenidən dikəlməkdi, xalq öz içiylə yol gedib yenidən dikəlirsə artıq xalq kimi yox, millət olaraq görünür.
 
-Fikir verin, bəlkə də yüz-yüz illərdi yəhudi xalqı yoxdu, yerində millət var...Dediyimiz kimi öz içiylə yol getməyi bacaran xalq bu şəkildə millətə
+Fikir verin, bəlkə də yüz-yüz illərdi yəhudi xalqı yoxdu, yerində millət var...Dediyimiz kimi öz içiylə yol getməyi bacaran xalq bu şəkildə millətə çevrilir...”
 
 Qapının ağzında qaraltılar qaynaşdı, keçib yuxarı başacan gəldilər, boş yerlər olsa da aralıq boyu sırayla dayandılar. Mən susub qapıya baxdım, dekan da elə bu vaxt göründü, qapıdan içəri yad kimi girdi, yanında da bir-iki adam, elə bil öldürməyə aparırdı ar...Əsəbi, titrək addımlarla düz
 üstümə gəldi:

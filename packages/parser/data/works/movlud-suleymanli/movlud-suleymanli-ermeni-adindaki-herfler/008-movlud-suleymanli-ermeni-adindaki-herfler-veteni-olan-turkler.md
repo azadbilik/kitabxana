@@ -41,10 +41,10 @@ Kimsə küçənin o başından Apedi çağırdı, mən xəyaldan ayrılıb dön�
 
 Ətrafı seyr eləməkdə də təmkinli olan erməni arvadları, rayonu onlar qurub, düzənini onlar vermiş kimi, iddialı baxışlarıyla ora-bura boylanırdılar ki, görsünlər kim hardadı...Bir baxmaqla da görə bilirdilər. Davranışları, görkəmləri elədi ki, elə bil evləri-eşikləri yoxdu, yəni, əyin-başlarında ailə izləri hiss olunmur . Ona görə də evə gedənə yox, evdən gedənə oxşayırlar...Geyimləri şəhər geyimidi; kənddən gələn də elə geyinib, şəhərdən gələn də...Səsləri sərindi, axşam səslərinə bənzər dolu, yapışıqlı... Kişiləri, qızları o qədər yox, qadınları elə bil bir ana doğub, çoxu Sevortyan Sedanı xatırladır, hamısının suyu-suyumu birdi, mərkəzi küçə boyu orda-burda gözə dəyən irili-xırdalı bütün kişilərdə iz qoya-qoya gedirlər, ətrafı baxmadan hiss eləyəndilər...
 
-“ Qoyun canavarı yalnız qırxılanda yadından çıxardar, erməni arvadı da kişini kişiylə olanda”, mənim sözümdü, Sevortyan Seda üçün düzəltmişəm...hər halda Sedaya ləzzət eləmişdi. - Qoyun nə vaxt yadınnan çıxardır canavarı? - tez-tez soruşardı. - Yaxşı, erməni arvadı doğrudan da elə ola bilər, bəs canavarı hardan bilirsən, ay - uğunub gedərdi... - Gə bura, gəl canavarı yadımızdan çıxardaq.”
+“ Qoyun canavarı yalnız qırxılanda yadından çıxardar, erməni arvadı da kişini kişiylə olanda”, mənim sözümdü, Sevortyan Seda üçün düzəltmişəm...hər halda Sedaya ləzzət eləmişdi. - Qoyun nə vaxt yadınnan çıxardır canavarı? - tez-tez soruşardı. - Yaxşı, erməni arvadı doğrudan da elə ola bilər, bəs canavarı hardan bilirsən, ay çoban? - uğunub gedərdi... - Gə bura, gəl canavarı yadımızdan çıxardaq.”
 
 Rayonun mərkəzindən keçən yolu qaldırıblar, ona görə də evlər aşağıda qalıb, çoxu malağan evləridi, divarlarınacan ağardılmış, balaca
-həyətlərində, bizim dediyimiz kimi, “rus bitən rus evləri...Bax, orda Anna yaşayırdı, biz niyəsini bilmədən qız Anna deyirdik. Yəqin tək yaşayırdı, ona görə. Amma yox, rayona gələnin çoxu onu axtarardı, başlarını ağappaq rənglənmiş çəpərdən uzadıb:
+həyətlərində, bizim dediyimiz kimi, “rus çiçəkləri” bitən rus evləri...Bax, orda Anna yaşayırdı, biz niyəsini bilmədən qız Anna deyirdik. Yəqin tək yaşayırdı, ona görə. Amma yox, rayona gələnin çoxu onu axtarardı, başlarını ağappaq rənglənmiş çəpərdən uzadıb:
 
 – Qız, çıx eşiyə, qız Anna!
 
@@ -61,7 +61,7 @@ Sonra da hərə öz bağlamasından çıxardıb bir şey verərdi, bazara gələ
 “...Sağında türk evi, solunda erməni evi, hə, siz qırın bir-birinizi, qız Anna da aranızda oturub çılpaq ayaqlarını yellədə-yellədə yığdıqlarını
 yesin...”
 
-Bu neçə illərdə malağanlar seyrəlmişdi, evlərini satıb getmişdilər. Yeni evlər tikilmişdi, ermənilər hiss oluna-oluna artırdı, yerli deyildilər, biri deyirdi İrandan gəlib, biri deyirdi Turandan...Heç kim heç nə bilmirdi, heç akademik Ulubabyanın, papaqçı Apedin də xəbəri yox idi. Bir də görürdün, bir gecənin içində hardansa beş-on ailə gəldi. Heç kəslə də qaynayıb-qarışmırdılar...Ona görə də, qəribə qaşqabaq hiss olunurdu hər yerdə. Artıq küçənin bu başından o başına türk sayağı bir-birini səsləyən erməni yox idi. Türkcə danışmadılar, birdən birə, hər cümlə başı türkcə məsəl çəkib atalar sözü işlətmədilər, uzaqlaşıb içlərinə çəkildilər, baxışları yığışdı, elə bil hamıbı - itiləyirdi. Qız Annanın üzü lap dönmüşdü, başını pəncərədən çıxardıb:
+Bu neçə illərdə malağanlar seyrəlmişdi, evlərini satıb getmişdilər. Yeni evlər tikilmişdi, ermənilər hiss oluna-oluna artırdı, yerli deyildilər, biri deyirdi İrandan gəlib, biri deyirdi Turandan...Heç kim heç nə bilmirdi, heç akademik Ulubabyanın, papaqçı Apedin də xəbəri yox idi. Bir də görürdün, bir gecənin içində hardansa beş-on ailə gəldi. Heç kəslə də qaynayıb-qarışmırdılar...Ona görə də, qəribə qaşqabaq hiss olunurdu hər yerdə. Artıq küçənin bu başından o başına türk sayağı bir-birini səsləyən erməni yox idi. Türkcə danışmadılar, birdən birə, hər cümlə başı türkcə məsəl çəkib atalar sözü işlətmədilər, uzaqlaşıb içlərinə çəkildilər, baxışları yığışdı, elə bil hamı bıçaq itiləyirdi. Qız Annanın üzü lap dönmüşdü, başını pəncərədən çıxardıb:
 
 -Paşol von...! - deyirdi, kim gəldi... - Toje mne, narod naşelsa.
 
@@ -146,7 +146,7 @@ hanı?- deyir,- bizim tarı ximiz hanı?
 
 1960-cı illər həmin illərdən idi, Aped. İkinci Dünya Müharibəsindən sonra erməni orta məktəbləri yeni Sovet proqramlarıyla ilk gənc erməni nəsli istehsal eləmişdi... Qapılar açılan kimi yerə-yurda daraşdılar. Haranı axtardılar, içinnən türk şıxdı. Kitablarını başlarının üstə qaldırıb çığırışdılar:
 
-– Vətəni olan türklərə
+– Vətəni olan türklərə ölüm...!
 
 Elə həmin vaxtlar bizim orta məktəblərimizdə azərbaycan türklərinin gənc nəslinə məktəbin musiqi müəllimi qız Anna şərqi oxudyrdu:
 

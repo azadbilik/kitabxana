@@ -142,7 +142,7 @@ yeridilmiş proqramın həyata keçməsiydi.
 Varjaped gözləini açdı, badələr onu araya
 almışdı, gülümsəyib badəsini qaldırdı:
 
--Beşinci, erməni tarixi yolunda Hec bir erməninin haqqı yoxdu ki, heç nə eləmədən elə-belə ölüb getsin. Tarixçilərimizin yazdığı, müəllimlərimizin dediyi kimi erməniliyin uğrunda yaşayıb, erməni proqramı uğrunda
+-Beşinci, erməni tarixi yolunda ölmək! Hec bir erməninin haqqı yoxdu ki, heç nə eləmədən elə-belə ölüb getsin. Tarixçilərimizin yazdığı, müəllimlərimizin dediyi kimi erməniliyin uğrunda yaşayıb, erməni proqramı uğrunda ölmək!
 
 Badələr “Azambur” kababxanasını cingiltilərlə doldurdu, yan-yörədə oturanlar da onlara qoşulmuşdu. Yumruqlarını bir-birinin çiyninə qoyub sıraya düzüldülər:
 
@@ -187,7 +187,7 @@ Aşıq Ayvazdan başqa, vağzalın künc-bucağına doluşmuş beş-altı türk 
 
 Şlyapalı erməni qapının ağzına yaxın bir təkərin üstə çıxıb gənc ermənilərə əmrlər verirdi:
 
--Götürün hər nə var, alın əllərindən, bunların hamısı sizindi, sizin dağların, yaylaqların məhsuludu! Rədd olsun türklər! Türklərə - Təkərin üstündən bir dağ başından atdanırmış kimi atdanıb, əlini malının, məhsulunun yanını kəsdirmiş arvadlara doğru uzatdı.
+-Götürün hər nə var, alın əllərindən, bunların hamısı sizindi, sizin dağların, yaylaqların məhsuludu! Rədd olsun türklər! Türklərə ölüm! - Təkərin üstündən bir dağ başından atdanırmış kimi atdanıb, əlini malının, məhsulunun yanını kəsdirmiş arvadlara doğru uzatdı.
 
 Gənc ermənilər çığırışıb təzədən hücuma
 keçdilər...Aşıq Ayvaz uzun, hunsifət, sazdan ayrı

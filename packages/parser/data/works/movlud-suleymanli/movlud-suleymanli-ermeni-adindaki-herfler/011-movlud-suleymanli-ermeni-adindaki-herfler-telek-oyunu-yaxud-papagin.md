@@ -25,7 +25,7 @@ Yenə heç kəs heç nə anlamadı. Ermənilər heç, türklərin də çoxu bilm
 
 -Bunu niyə mal bazarına aparmır bu kişi?
 
-Bazarın tör-töküntülərindən o qədər də seçilməyən bazar itləri qoyunu yiyəsiz görüb hürməyə başlamışdılar...Qoyun artıq heç nə seçmirdi, hər şey gözlərinə eyni cür görünürdü ...Bazarda ancaq qaraltılar var, hər şey bir-birinə qarışıb, hürənlə hürməyən, gülənlə gülməyən, oturanla duran, malağan rusuyla kürd, erməniylə türk, bazar müdürüylə, bazarı indi də deyinə-deyinə süpürməkdə olan süpürgəçi hamısı bir şeydi, daş- divar kimi bomboz, qoyun da bu daş-divara vururdu. “Daş-divar” da arada qoyuna təpik atırdı, söyürdü, daşa basırdı, sonra niyəsə qaraltılar onun buynuzundan yapışdı, güllü-don geyinmiş, amma ətri olmayan bir arvad qan kimi qıp-qırmızı narı başının üstünə qaldırıb Qarakəlləoğluna baxdı... Apedgil də elə indi gəlib çatdılar. Bazarkom Civan bayaq qoyuna izin versə də, bazara girən sayseçmə erməniləri görüb özündən çıxdı:
+Bazarın tör-töküntülərindən o qədər də seçilməyən bazar itləri qoyunu yiyəsiz görüb hürməyə başlamışdılar...Qoyun artıq heç nə seçmirdi, hər şey gözlərinə eyni cür görünürdü ...Bazarda ancaq qaraltılar var, hər şey bir-birinə qarışıb, hürənlə hürməyən, gülənlə gülməyən, oturanla duran, malağan rusuyla kürd, erməniylə türk, bazar müdürüylə, bazarı indi də deyinə-deyinə süpürməkdə olan süpürgəçi hamısı bir şeydi, daş- divar kimi bomboz, qoyun da bu daş-divara vururdu. “Daş-divar” da arada qoyuna təpik atırdı, söyürdü, daşa basırdı, sonra niyəsə qaraltılar onun buynuzundan yapışdı, güllü-çiçəkli don geyinmiş, amma ətri olmayan bir arvad qan kimi qıp-qırmızı narı başının üstünə qaldırıb Qarakəlləoğluna baxdı... Apedgil də elə indi gəlib çatdılar. Bazarkom Civan bayaq qoyuna izin versə də, bazara girən sayseçmə erməniləri görüb özündən çıxdı:
 
 -Çoban köpəyuşağı, yığışdırın qoynu-zadı burdan!
 
@@ -49,7 +49,7 @@ Qarakəlləoğlu da baş əydi:
 
 Varjaped birdən-birə kədərləndi, üzü-gözü elə bil dala dartındı, handan-hana başını qaldırıb gülümsədi...Bütün bunlar onun iliyinə işləyirdi, ona görə də canının lap dərinliyində titrətmə içindəydi. İstədi desin ki, böyük türkoloq alim Acaryan işləyib bunu, amma çobanın dediyini ayrı şey hesab eləyib dinmədi.
 
--Papağı diriltmək istəyirsən Deyirsən ki, papağım quzu olacaq?
+-Papağı diriltmək istəyirsən çoban? Deyirsən ki, papağım quzu olacaq?
 
 -O qoyunun quzusu dünən doğuldu da öldü, dünənnən balasını axtarır, indi gərək elə eləyək ki, - qucağındakı saçaqlı papağı irəli uzatdı, -qoyun elə bilsin doğduğu budu...papaq!
 
@@ -74,7 +74,7 @@ Doğrudan da, kinoya baxırlarmış kimi tamaşa eləyən ermənilər təəccüb
 
 Bayaqdan təmkinini pozmayan varjaped şlyapasını çıxardıb elə tutmuşdu ki, deyirdin indi qoyuna atacaq. Aped istəyirdi varjaped bu haqda nəsə desin, amma hamı bu qarışıqlığın içindəydi, erməni erməniliyindən qalmışdı, cığallıq yox idi, qəsdən qarğaşalıq yaratmaq, hay-küy salmaq istəyənlərə meydan açılmışdı... Bayaq türk uşaqlarını müəllim qarışıq daşa basmış gənc ermənilər də gəlmişdilər, amma indi bilmirdilər daşı kimə atmaq lazımdı, çaşıb qalmışdılar, ermənilik eləyə bilmirdilər, əlləri, daş qarışıq, göydə oynayırdı:
 
--Rədd olsun türklər! Türklərə
+-Rədd olsun türklər! Türklərə ölüm!
 
 Bazarkom Civan onlara tərəf qaçdı:
 
@@ -112,7 +112,7 @@ Qarakəlləoğlu papağı qoyunun təninə, - quzuluğuna sürtüb qoyunun qaba�
 əmməlidi, nuiyə əmmir bəs? Qarakəlləoğlu bunu
 duydu da quzu papağı qoyunun altına tutub üstünə süd sağdı... Qoyunun içi gülürdü, burnunun ucyndan ətəyinəcən damarlarını sığallayırdı lar, çəkdiyi ağrılar damarları boyu sağılıb, axıb gedirdi... Qarakəlləoğlu qoyunun əmcəyi boşalanacan sağdı, sonra papaq quzunu götürüb ayağa durdu...Hər yana sakitlik çökmüşdü, bayaq ayaqlarının ucuna qalxıb qanad açmış kimi görünən bazar əhli səfərdən qayıtmışa oxşayırdı. Qarakəlləoğlu, “papaq quzu” da əlində, ermənilərə tərəf getdi, qoyun da ardınca dabanbasaraq gəlirdi, quzusunu istəyirdi. Çox dərin, insanın da anlamadığı, yalnız yaradana aid olan bir hisslə bilirdi ki, içindən çixan nədisə, o deyil, ona görə də papaq balasına daha çox bağlıydı. Papaq balasından başqa heç nə görünmürdü, bayaq tapdayıb üstündən keçməyə hazır olan bazar əhli də yoxdu, yalnız onun içinin iyini gəzdirən bir əl var, Qarakəlləoğlunun əli...başqa şey yoxdu:
 
--Bunu daha çox istəyəcək, quzudan da - Qarakəlləoğlu belə deyib, doğrudan da quzuymuş kimi, papağı ehmalca düz varjaped Ulubabyanın qarşısında yerə qoydu...-Amma gərək qoyunu həmişə sağasan, balası papaqdı, papaq əmmir axı. - dedi, varjapedə baxıb gülümsədi.
+-Bunu daha çox istəyəcək, quzudan da çox, - Qarakəlləoğlu belə deyib, doğrudan da quzuymuş kimi, papağı ehmalca düz varjaped Ulubabyanın qarşısında yerə qoydu...-Amma gərək qoyunu həmişə sağasan, balası papaqdı, papaq əmmir axı. - dedi, varjapedə baxıb gülümsədi.
 
 Qoyun, “doğduğunu” əlindən alacaqlarmış kimi, narahatçılıq içində papağın başına dolanırdı.
 
