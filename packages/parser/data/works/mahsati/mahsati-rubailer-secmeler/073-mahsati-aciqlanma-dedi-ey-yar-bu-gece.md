@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 73
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://books.google.com/books?id=1AhZEAAAQBAJ'
 status: DRAFT
 ---
+دلدار بمن گفت که مخروش امشب
+پندی که ترا گویم بنیوش[?] امشب
 
+فریاد مکن داد مجو[?] صابر باش
+باشد که بگیرمت در [آغوش] امشب

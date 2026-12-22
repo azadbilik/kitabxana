@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 91
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://books.google.com/books?id=1AhZEAAAQBAJ'
 status: DRAFT
 ---
+بی روی تو زیستن خیالی عجبست
+عشق تو و زندگی محالی عجبست
 
+تو بی من و دل نهاده شکلیست غریب
+من بی تو و جان نداده حالی عجبست

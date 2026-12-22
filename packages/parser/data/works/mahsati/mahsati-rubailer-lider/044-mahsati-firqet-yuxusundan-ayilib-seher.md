@@ -9,6 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 44
-sourceNote: 'https://anl.az/el/m/mg_r.pdf'
+sourceNote: 'https://books.google.com/books?id=1AhZEAAAQBAJ'
 status: DRAFT
 ---
+هنگام سحر چو بلبل از خواب فراق
+بیدار شود بنالد از تاب فراق
+
+معلوم کند بگوید انصاف فراق[?]
+ای وای دل خسته اصحاب فراق

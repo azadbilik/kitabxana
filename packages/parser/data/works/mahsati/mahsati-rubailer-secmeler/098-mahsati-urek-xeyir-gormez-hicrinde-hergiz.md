@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 98
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://books.google.com/books?id=1AhZEAAAQBAJ'
 status: DRAFT
 ---
+هرگز دل دوری تو نیکو نبیناد
+بی روی تو چشم من قیامت بیناد
 
+هر کس که میان من و تو بد گوید
+یا رب که شبی بروز من بنشیناد

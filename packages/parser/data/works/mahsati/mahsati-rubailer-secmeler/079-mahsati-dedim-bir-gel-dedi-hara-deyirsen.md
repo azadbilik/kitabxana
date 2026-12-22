@@ -9,7 +9,11 @@ scriptDirection: RTL
 genre: POEM
 form: RUBAI
 order: 79
-sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild'
+sourceNote: 'https://books.google.com/books?id=1AhZEAAAQBAJ'
 status: DRAFT
 ---
+گفتم آیم گفت کجا فرمایی
+گفتم بر تو گفت شکر میخایی
 
+گفتم که خوریم باده گفتا من و تو
+معشوقه کرا بود بدین زیبایی
