@@ -37,7 +37,7 @@ Vicdanını, imanını bircə pula satdm,
 Şeyxİ, qazım, xanı, bəyi bir-birə qatdın,
 İcma eləyib qıldılar axır sənə nifrət.
 
-Tutdun yaxasından Bakımn həftede y a zdm ,
+Tutdun yaxasından Bakımn həftede yazdm ,
 Milyonçu, zavodçu demədən2 beyninİ qazdm,
 Uprava, qlasnı bağınb kefləri pozdun,
 Saldın Bakıya həftədə bir şuri-qİyamət.

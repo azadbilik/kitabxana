@@ -21,7 +21,7 @@ Bu yerində barmağını dişləyəcəksən ki, aya, görəsən bunlar nə deyə
 
 Əzizim, heç ürəyini sıxma, kefini pozma, bir hövsələni bəs, bir səbr elə, toxda, darıxma, tələsmə, bu saatca hamısını sənə dürlü-dürlü, bircə-bircə deyəcəyəm. Anar — mənim ismi-şərifimdir, yə'ni ki, adımdır. 66, yə'ni bu yazını mən yazmışam miladın 1966-cı ilində və hicrinin... vallah, heç özüm də bilmirəm ki, hicrinin neçənci ili olur.
 
-Zarafat ləfzinin mö'tərizəyə alınması o mətləbə işarə ki, yə'ni hər yazının özünün bir məxsusu növü var, buna da frənk hükəmaları «janr» deyirlər. Məsələn, neçə ki, roman, dram, komediya, hekayə və bunun sayaq. Bu janr ki var, onu tə görə mö'tərizə içində və xırda yazırlar. İndi biz də, yandan belə eləmişik ki, ayıb olmasın, özümüzü böyük-böyük yazıçılara oxşadaq. Yə'ni ki, bu cızma-qaramızın növü, ya bəzistilahi-frank janrı — z a r a f a t janrıdır. Maşallah de, közə gətirərsən.
+Zarafat ləfzinin mö'tərizəyə alınması o mətləbə işarə ki, yə'ni hər yazının özünün bir məxsusu növü var, buna da frənk hükəmaları «janr» deyirlər. Məsələn, neçə ki, roman, dram, komediya, hekayə və bunun sayaq. Bu janr ki var, onu tə görə mö'tərizə içində və xırda yazırlar. İndi biz də, yandan belə eləmişik ki, ayıb olmasın, özümüzü böyük-böyük yazıçılara oxşadaq. Yə'ni ki, bu cızma-qaramızın növü, ya bəzistilahi-frank janrı — zarafat janrıdır. Maşallah de, közə gətirərsən.
 
 Hə, o ki qaldı Molla Nəsrəddinə, burda məsələ bir az tuldur. Cümlə-cahan məxluquna mə'lumdur ki, bir Molla Nəsrəddin olub 600 il bundan əqdəm, biri də 60 il bundan qabaq (vallah, lap adamın yadına təzə pul-köhnə pul əhvalatı düşür).
 

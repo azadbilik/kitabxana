@@ -11,37 +11,37 @@ order: 3
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99ri%20il%C9%99%20deyi%C5%9Fm%C9%99'
 status: DRAFT
 ---
-P ə r i
+Pəri
 Dərdin alım, əsmər oğlan,
 Dur gəl qoynuma, qoynuma!
 Yazıq canım sana qurban,
 Dur gəl qoynuma, qoynuma!
 
-Q u r b a n i
+Qurbani
 Ala gözlü nazlı Pəri!
 Yox, Pərim, gələ bilmərəm.
 Sənə qurban canü sərim,
 Yox, Pərim, gələ bilmərəm!
 
-P ə r i
+Pəri
 Otağına qədəm basdıq,
 Qəsdim budu qatam dosduq.
 Salım döşək, qoyum yasdıq,
 Dur gəl qoynuma, qoynuma!
 
-Q u r b a n i
+Qurbani
 Nigar pəncərədən baxar,
 Üzüyün barmağa taxar,
 Məkr eylər, evimiz yıxar,
 Yox, Pərim, gələ bilmərəm!
 
-P ə r i
+Pəri
 Mən Pəriyəm, boyum bəstə,
 Zülfüm dal gərdəndə dəstə.
 Yerin sallam sinəm üstə,
 Dur gəl qoynuma, qoynuma!
 
-Q u r b a n i
+Qurbani
 Özüm gördüm ərənləri,
 Mənə badə verənləri.
 Qurbaninin nadan yarı,

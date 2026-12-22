@@ -88,7 +88,7 @@ elə tək qoyunum gedibdir. Qalanını da hesaba gətirmirəm.
 
 **Molla Vəli**. Çox razıyam, Hacı Bayram. Allah sənin imanını kamil eləsin. Deməli, həzərat, biz sabahdan işə başlayırıq. İnşallah xudavəndialəmin tofiqi ilə bir neçə günün içində cəmi ətrafı qaldırıb bu dəccal hökumətini məhv edərik.
 
-H a mı. İnşallah!
+Hamı. İnşallah!
 
 **Molla Vəli**. Bəli. Mən dua eləyim, siz də amin deyin. Pərvərdigara, sən dini-islama qüvvət ver!
 

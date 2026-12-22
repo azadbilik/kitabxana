@@ -65,9 +65,9 @@ Deyir:
 
 – Şükür Allaha, hamı sağ və salamat olub, ağanın ömrünə duagurdular.
 
-A ğ a – Mənim təsis elədiyim cəmiyyəti gördünmü?
+Ağa – Mənim təsis elədiyim cəmiyyəti gördünmü?
 
-F a ğ ı r – Bəli, gördüm. Heç onun kimi iş görən cəmiyyət olmaz.
+Fağır – Bəli, gördüm. Heç onun kimi iş görən cəmiyyət olmaz.
 
 – Cəmiyyətin qəzetəsini gördünmü?
 
@@ -87,7 +87,7 @@ Amma fağıra bir şey vermədi. Onun əvəzində mehmanxanaya daxil olan bir n�
 
 – Hərgah sizin məktəbin uşaqları dağılmasaydılar, bu uşağa çox oxşardılar.
 
-A ğ a ( t ə ə c c ü b l ə) – Məgər məktəbimin uşaqları dağıldı?
+Ağa ( təəccüblə) – Məgər məktəbimin uşaqları dağıldı?
 
 – Bəli.
 
@@ -95,7 +95,7 @@ A ğ a ( t ə ə c c ü b l ə) – Məgər məktəbimin uşaqları dağıldı?
 
 – Çünki məktəb bağlanandan sonra uşaqlar daha dağıldılar.
 
-A ğ a – Məgər mənim məktəbim bağlandı ki, uşaqlar dağılırlar?
+Ağa – Məgər mənim məktəbim bağlandı ki, uşaqlar dağılırlar?
 
 – Bəli!
 

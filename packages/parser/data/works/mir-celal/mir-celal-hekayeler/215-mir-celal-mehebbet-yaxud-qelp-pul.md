@@ -114,7 +114,7 @@ Ana nagahani hadisədən təşvişə düşmüş adam kimi danışdı:
 
 Yenə özünü saxladı. Dalısını gözlədi. Səbir və təmkin ahəngi ilə məsləhətləşdi:
 
-– G ə rə k hazırlıq görək, qızım. Kənar adam, birinci dəfə, özümüzə görə adımız var. Elə deyilmi?
+– Gərək hazırlıq görək, qızım. Kənar adam, birinci dəfə, özümüzə görə adımız var. Elə deyilmi?
 
 Güləndam dinmədi, bulud kimi tutulmuş halda, sakitcə paltosunu geyib evdən çıxdı.
 

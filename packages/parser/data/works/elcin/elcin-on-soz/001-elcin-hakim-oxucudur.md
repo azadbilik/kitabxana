@@ -99,7 +99,7 @@ Mən bu suala da cavab vermirəm (bəlkə cavab vermək istəmirəm?).
 
 Mən isə, yalnız onu deyə bilərəm ki, olanı budur.
 
-E l ç i n
+Elçin
 
 2 oktyabr 2004.
 

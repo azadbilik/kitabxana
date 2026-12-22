@@ -46,25 +46,25 @@ Onun seyrangahı çayın qırağı,
 Sular aynasıdır, yellər darağı.
 Arxadan bir addım səsi yüksəlir,
 Duman tövşüyərək tələsik gəlir.
-    -D u m a n**
+    -Duman**
 Sərin, ay qız, Sərin!
-    -S ə r i n**
+    -Sərin**
 Sənmisən, aman!
 Gün günorta çağı, ayıbdır, Duman,
 Çıx get!
-    -D u m a n**
+    -Duman**
 Qorxma, Sərin, bir kimsə yoxdur,
 Bu qədər ürəyin niyə soyuqdur?
-    -S ə r i n**
+    -Sərin**
 Ayıbdır, ay Duman, görən nə söylər?
 Bilsə anam məni, abırdan eylər.
-    -D u m a n**
+    -Duman**
 Mən neçin tələsik bura yüyürdüm?
-    -S ə r i n**
+    -Sərin**
 Yetər ki, bir qədər uzunu gördüm.
-    -D u m a n**
+    -Duman**
 Bəs haçan görüşək?
-    -S ə r i n**
+    -Sərin**
 Gecə gələrsən,
 Burda, burda səni gözləyərəm mən.
 Ey baba torpağı, ey köhnə Bərmək,
@@ -117,17 +117,17 @@ Ruhlanıb, heyrətlə baxır göylərə,
 Bu nə təntənədir, bu nə mənzərə!..
 Dalmışkən seyrinə gözəlliklərin,
 Burdən qarşısında boylanır Sərin.
-    -D u m a n**
+    -Duman**
 Camalını görən, aya dalarmı?
 Ulduzlar gözlərin kimi olarmı?
 Gözlərin bəzənib süzməsin məni,
 Bu qədər süzülüb üzməsin məni.
 Qəm kəsib sinəmi budamaqdadır,
 Neçin gözəl yarım bu damaqdadır?
-    -S ə r i n**
+    -Sərin**
 Mən səndən küsmüşəm, orda-burda
 Niyə hər yetəni tərifləyirsən?
-    -D u m a n**
+    -Duman**
 Ay Sərin, gözümdə, könlümdə sənsən,
 Ulusum, oymağım, elim də sənsən!
 Hər gün and içdiyim əziz başındır,
@@ -253,10 +253,10 @@ Dinib danışmadı tutulduğundan,
 Çıxınca aşığın saz qoltuğundan
 Dəyişdi qəlblərin həyəcanları,
 İrişdi canana sanki canları.
-    -B i r i**
+    -Biri**
 Aşıq, boş durmağın vaxtı deyildir.
 Çalış, öz gücünü bu toyda bildir!
-    -D u m a n**
+    -Duman**
 O şənlikdə, bu şənlikdə
 Şirin-şirin dil mənimdir!
 Ötmə, bayquş, çəmənlikdə
@@ -342,17 +342,17 @@ Ağzından süd iyi gələn bir uşaq,
 Arvad saxlayacaq? Axmaqsan, axmaq!
 Qızının layiqi ağa Dadaşdır.
 Varlıdır, səxidir, hər yerdə başdır,
-    -B a y r a m**
+    -Bayram**
 Qızın meylini də sormaq gərəkmi?
 Kim bilir, Dadaşı istəyəcəkmi?
 Onun istədiyi, məncə, Dumandır.
-    -N ə c ə f**
+    -Nəcəf**
 Kökündən kəsərək atmaq asandır
 Bir dal ki, sallana çölə divardan,
 Qan çıxır o dalın verdiyi bardan.
 Bir də ki, sən fağır, o, qolçomaqdır;
 Verməsən, bir əngəl çıxaracaqdır.
-    -B a y r a m**
+    -Bayram**
 Xoşdur iki başdan olsa məhəbbət,
 Bir başdan olursa, olur əziyyət.
 Bir də hampa Dadaş bizdən uzaqdır;
@@ -366,9 +366,9 @@ Gedir görüşməyə hampa Dadaşla
 Gedir məsləhətə min bir təlaşla.
 Eşib bığlarını Dadaş dinləyir,
 Hirsindən qovrulub qəlbi inləyir.
-    -D a d a ş**
+    -Dadaş**
 Məni rədd eyləmək, cürətə bir bax!
-    -N ə c ə f**
+    -Nəcəf**
 Qaçırmaq gərəkdir qızı, qaçırmaq!
 Yoxdur bu işlərin başqa çarəsi,
 Yoxsa kəndimizin o mehparəsi
@@ -384,7 +384,7 @@ Bir qız qaçırmışlar? Kimin qızını?
 Sərini, Sərini…" Nə yaman xəbər!
 Nəcəf götürmuşdür yaxşı ölçülər,
 Çağırıb Dumana verir məsləhət:
-    -N ə c ə f**
+    -Nəcəf**
 Al bu tapançanı, cəsarətlə get!
 Öldür düşmənini, çıx bu ölkədən,
 Bəlkə təmizlənsin adın ləkədən.
@@ -392,13 +392,13 @@ Hər yetən namusun qədrini bilməz,
 Anadan keçilər, yardan keçilməz.
 İnsanın qeyrəti hər şeydən başdır,
 Sərini qaçıran hampa Dadaşdır.
-    -D u m a n**
+    -Duman**
 Quşçulu Dadaşmı?
-    -N ə c ə f**
+    -Nəcəf**
 Bəli, quşçulu.
-D u m a n
+Duman
 Ah, sənin… Bihəya, binamus oğlu!
-    -N ə c ə f**
+    -Nəcəf**
 Topla hövsələni, ağır ol bir az!
 Özünü üzməklə heç bir şey olmaz.
 Dadaşın əlində adaxlın əsir,
@@ -521,7 +521,7 @@ Bürümüş Dadaşı bir kəfən kimi.
 Dumanım Quşçuya yetişən kimi
 Aydınla bir qədər edib məsləhət,
 Sərini yanına gətirdi xəlvət.
-    -D u m a n**
+    -Duman**
 Sərin, danış, Sərin! Ah, sənmi gəldin,
 Ulduzdanmı düşdün, göydənmi gəldin?
 Mehriban nişanlım, göyçək nişanlım,
@@ -536,25 +536,25 @@ Köksü dalğa kimi qalxıb enərək,
 İpək kirpikləri incilənərək,
 Sızladı ürəyi bir kaman kimi,
 Dağınıq saçları bir duman kimi…
-    -D u m a n**
+    -Duman**
 Gedirsənmi?
-    -S ə r i n**
+    -Sərin**
 Aşıq, bu nə sorğudur?
 Mənim də ən böyük diləyim budur.
 Ancaq qorxuram ki, bir əngəl çıxar.
-    -D u m a n**
+    -Duman**
 Bu fikri könlündən, Sərin, gəl çıxar!
 İndi hampa Dadaş qar altındadır,
 Buzlanmış qarların alt qatındadır.
-    -S ə r i n**
+    -Sərin**
 O, səhər getmişdi aşağı kəndə.
-    -D u m a n**
+    -Duman**
 Bəli, vurdum onu yoldan keçəndə,
 Bu gecə gedirik, kimsə bilməsin.
 Bura gəlməyin də hiss edilməsin.
-    -S ə r i n**
+    -Sərin**
 Hara gedəcəyik?
-    -D u m a n**
+    -Duman**
 Yaradan bilir.
 Neçin gözlərindən yaşlar sərpilir?
 Dağlara, daşlara, çöllərə doğru;
@@ -770,7 +770,7 @@ Bu axşam Nəcəfə qonaqdır Duman,
 Yenə söhbət gedir dindən, tanrıdan.
 Məclisdə Xələncin ağsaqqalları,
 Ruhlarda qiyamət ixtilalları.
-    -N ə c ə f**
+    -Nəcəf**
 Duman, burax sazı, deyirəm buraq!
 Yamanca sənətdi bu, gözdən iraq.
 Neçə yol demişəm, deyirəm yenə;
@@ -807,7 +807,7 @@ Burax, Duman, burax bütpərəstliyi,
 Bu məlun sənəti, bu sərməstliyi!
 Ürəyin tanrıdan niyə xalıdır?
 Bu şeytan əməli qırılmalıdır!
-    -B i r q o c a**
+    -Birqoca**
 Aşıq, gözəl düşün, molla haqlıdır.
 Onun bu sözləri çox maraqlıdır.
 Oğlum, sənin hələ doludur başın,
@@ -820,7 +820,7 @@ Nəcəf deyən kimi, bu sazı unut,
 Namazını qılıb, orucunu tut.
 Bizim boynumuzda günah bir yığın,
 Barı olsun sənin o dünyalığın.
-    -N ə c ə f**
+    -Nəcəf**
 Bir də eliyirəm məsləhət sənə:
 Burda dar keçəcək məişət sənə.
 Yenə düşmənlərin axtarır məqam,

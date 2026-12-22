@@ -55,7 +55,7 @@ Yay girəndə Səmədin dəliliyi şiddətlənirdi; görürdün yolgedəndə gö
 
 – Deyirlər «dəliyə qələm nist» bəs mən dəli olmuya-olmuya bu ahmaq məni də tutub bu ağaca səriyib? Xa-xa-xa! Vallah məl’un lap dəli olub bircə saqqalına bax, başına bax, dəccala oxşayır!... Sözlərini qurtaran kibi Səməd yenə qaş qabağını sallıyıb sükuta gedirdi. Sonra yenə simasında bir təbəssüm görünüb, yavaş-yavaş gözləri daralardı, və dişləri ağarıb qəhqəhə ilə gülürdü. Ondan başlıyıb öz özünə danışardı, əvvəl aram ilə sonra bərkidirdi və axırda gücü gəldikcə çığırıb yenə sükuta gedirdi. Bir də başlıyırdı:
 
-– Deyir dədədən qalma şeyləri əlindən alaram və sonra da səni ağaca bağlıyıb döyərəm... dədədən qalma.... dədə! xa-xa-xa! Dədə... də... də. – xa-xa! nə!... hım m m !... nənə!... Ey, yazıq nənə!
+– Deyir dədədən qalma şeyləri əlindən alaram və sonra da səni ağaca bağlıyıb döyərəm... dədədən qalma.... dədə! xa-xa-xa! Dədə... də... də. – xa-xa! nə!... hımmm !... nənə!... Ey, yazıq nənə!
 
 «Nənə» sözü Səmədə artıq tə’sir etdi, qəmli gözlərini yerə dikib belə hökürtü ilə ağladı ki gözlərinin yaşı, pərişan saqqalı ilə axıb döşünə töküldü.
 

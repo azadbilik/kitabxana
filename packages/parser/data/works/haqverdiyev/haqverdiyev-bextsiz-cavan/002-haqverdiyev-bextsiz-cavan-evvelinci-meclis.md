@@ -135,7 +135,7 @@ status: DRAFT
 
 **Fərhad**. Mirzə, əyləş, işinə məşğul ol. Mirzə əyləşir.
 
-**Hacı Səmədağa**. M u s a da yaxşı qurtardımı?
+**Hacı Səmədağa**. Musada yaxşı qurtardımı?
 
 **Fərhad**. Bəli, o da yaxşı qurtardı.
 

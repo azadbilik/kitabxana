@@ -21,23 +21,23 @@ Yazıçı Emil Ağayev, mən və altı yaşlı Humay Göygöl sanatoriyasının 
 
 Səhərdən bəri söhbətimizə fikir verməyən Humay «meşə» sözünü eşidəndə başını qaldırıb bizə baxır.
 
-M ə n (Emilə göz vururam). Canavar, pələng görmədin?
+Mən (Emilə göz vururam). Canavar, pələng görmədin?
 
-E m i l. Yox, canavar, pələng yox, şir gördüm.
+Emil. Yox, canavar, pələng yox, şir gördüm.
 
 Humay gülür.
 
-E m i l. Niyə gülürsən, Humay, inanmırsan?
+Emil. Niyə gülürsən, Humay, inanmırsan?
 
-H u m a y. Yox.
+Humay. Yox.
 
-M ə n. Niyə?
+Mən. Niyə?
 
-H u m a y. Çünki burda şir olmur.
+Humay. Çünki burda şir olmur.
 
-E m i l. Bəs şir harda olur?
+Emil. Bəs şir harda olur?
 
-H u m a y. Heyvanxanada!
+Humay. Heyvanxanada!
 
 7 sentyabr 1982.
 

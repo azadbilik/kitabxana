@@ -13,7 +13,7 @@ sourceNote: >-
   https://omarfaig.info/sohb%c9%99t/
 status: DRAFT
 ---
-Bir gimnaziya mütəəlliməsi ilə şəriət müəllimi arasında M ü t ə ə ll i m ə. Müəllim əfəndi, görünüz nə xoşbəxtik ki, bizim də “İşıq” qəzetimiz var. Bundan sonra hər ixtiyarımızı, hər hüququmuzu istəyəcəyik. Razı olmayacayıq dəxi kişilərin kefmə əsir olaq. “İşıq”ın çıxmağına dünyalar qədər sevinirəm. Sağ olsun Xədicə xanım!
+Bir gimnaziya mütəəlliməsi ilə şəriət müəllimi arasında Mütəəllimə. Müəllim əfəndi, görünüz nə xoşbəxtik ki, bizim də “İşıq” qəzetimiz var. Bundan sonra hər ixtiyarımızı, hər hüququmuzu istəyəcəyik. Razı olmayacayıq dəxi kişilərin kefmə əsir olaq. “İşıq”ın çıxmağına dünyalar qədər sevinirəm. Sağ olsun Xədicə xanım!
 
 Müəllim. Ha, ha, ha! Öz başınızasınız ki, istədiyinizi edəsiniz. Bax, Xədicə xanım 3-cü nömrədə nə yazır: “Biz şəriəti-islamiyyə miivafıq əməl etmək arzu edirik”. Madam ki, şəriətə müvafiq əməl istəyirsiniz, o vaxt kef genə bizimdir.
 
@@ -27,7 +27,7 @@ Müəllim. Her vaxt!
 
 Mütəəllimə. Başa düşmürəm, bune cür ola bilər?
 
-M ü ə ll i m. Nə cür olacaq, şəriət kitablarında açıq yazılıbdır ki, kişilər arvadların qivami sahibidir. Namaz qılmasanız döyərik, oruc tutmasanız söyərik, rüsxetsiz evdən bir addım atsanız ənginızi əzərik. Kefimiz istəyəndə boşarıq. Bınmci arvadın yaşı bir az ötəndə onu aşxanada buraxıb ikincisini, üçüncüsünü, hətta dördüncüsünü də alarıq.
+Müəllim. Nə cür olacaq, şəriət kitablarında açıq yazılıbdır ki, kişilər arvadların qivami sahibidir. Namaz qılmasanız döyərik, oruc tutmasanız söyərik, rüsxetsiz evdən bir addım atsanız ənginızi əzərik. Kefimiz istəyəndə boşarıq. Bınmci arvadın yaşı bir az ötəndə onu aşxanada buraxıb ikincisini, üçüncüsünü, hətta dördüncüsünü də alarıq.
 
 Mütəəllimə. öylə, amma eşitmişəm ki, şəriətə müvafiq ikinci arvad almaq çox çətin.
 

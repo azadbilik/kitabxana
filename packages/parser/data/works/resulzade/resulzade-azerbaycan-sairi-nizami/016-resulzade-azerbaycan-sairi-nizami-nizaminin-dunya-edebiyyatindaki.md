@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Söz meydanı indi bu gün mənimdir,
 Mənimkindən yüksək şer kimindir?!
-N i z a m i
+Nizami
 
 İslamiyyətdən sonra yenidən yaranan İran ədəbiyyatının X əsrdə ən böyük siması, məlum olduğu kimi, “Şahnamə” məsnəvisinin müəllifi, dünyada məşhur olan Əbülqasim Firdovsidir. Nizami Firdovsidən sonra məsnəvi yazan ən böyük sənətkar sayılır və epik janra gətirdiyi lirik səciyyə ilə özünə xas bir əfsanə üslubu yaradaraq, Firdovsini də keçmişdir.
 

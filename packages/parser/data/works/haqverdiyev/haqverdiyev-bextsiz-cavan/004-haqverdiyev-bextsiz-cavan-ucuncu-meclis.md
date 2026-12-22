@@ -111,7 +111,7 @@ Me hrixala. Qurbanım olum, vallah, səni heç kəs dünyada əmincə istəmir. 
 *Mehrixanım sağ qapıdan və hacı orta qapıdan gedirlər. Otaq bir az vaxt boş qalır, sonra*
 *Musa daxil olur. Musa. Bu ev niyə boşdur? Fərhad da deyəsən, yorulmuş adam, evdən çıxıb.*
 
-**Fərhad** (daldan). M u s a! M u s a!
+**Fərhad** (daldan). Musa! Musa!
 
 **Musa**. Ay balam, oraya niyə giribsən?
 
@@ -177,11 +177,11 @@ Mu s a. Heç əlac yoxdur. Dinməz, söyləməz otur yerində. Müsibətə qatla
 
 **Fərhad**. Di onda, sən halvanı yeyinən, şirni pis şeydir, boğazın ağrıyar. (Şirnini çırpır Çingizin sinəsinə.) Di çıx çölə, çıx deyirəm sənə, çıx!
 
-**Çingiz**. F ə r h a d! Mən sənə nə eləmişəm ki, məni qovlayırsan?
+**Çingiz**. Fərhad! Mən sənə nə eləmişəm ki, məni qovlayırsan?
 
 **Fərhad**. Çıx deyirəm sənə, çıx çölə! Sənin gözlərin məlun adamların gözlərinə oxşayır. Çıx...Möhrü-xamuş...Xa..xa...xa... (Ucadan gülə-gülə yıxılır, Musa onu tutur.)
 
-**Musa**. F ə r h a d! Nə qayırırsan? Nə oldu sənə?!
+**Musa**. Fərhad! Nə qayırırsan? Nə oldu sənə?!
 
 **Fərhad** cavab verməyib əl-ayaq çalır. Musa onu yıxır kursunun üstə.
 

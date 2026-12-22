@@ -212,7 +212,7 @@ Onu mütləq görən edər heyrət.
 Şeyxə pək başqa bir məhəbbəti var,
 Daim ikram edər də, hörməti var.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Həp manastır deyib dururdu Xumar,
 Nə çabuq fikri döndü?
 
@@ -224,7 +224,7 @@ Daha qiymətlidir manastırdan.
 Bu onun səcdəgahı, qibləsidir,
 Şeyx onun heykəli-müqəddəsidir.
 
-İ k i n c i d ə l i q a n l ı
+İkinci dəliqanlı
 (Simona)
 Şimdi fikrin nə? Şübhə qalmadı hiç,
 Qız demək şeyxin oldu, sən vaz geç!
@@ -254,7 +254,7 @@ Nə imiş anladım, sənin əməlin.
 
 Bu sırada Özdəmir gəlir, arqa tərəfdə pusub onları dinlər. Nina da Xumarın odasından çıqaraq dərin bir heyrətlə bu əhvalı tamaşa edər.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 (Simona)
 Doğru, pək doğru söylüyor, gedəlim,
 Gecə keçsin, gəlib də öldürəlim.
@@ -265,7 +265,7 @@ Kim ki, əldən uçursa, sərxoşdur.
 
 -Həmən hücum etmək istər, Nina böyük bir iztirab içində baqıb durur. Özdəmir çarçabuq Simonun biləyini yaqalar, xəncər  əlindən düşüverir. Dəliqanlılar isə  hər biri bir tərəfdən Özdəmiri yaqalayıb qımıldanmasına imkan verməzlər.*
 
-İ k i n c i d ə l i q a n l ı
+İkinci dəliqanlı
 (Özdəmirə)
 Məhv olursun, saqın, qımıldama, dur!
 -Bu sırada Oğuz gələrək ağır və  məğrur bir baqışdan sonra arqadan hər  əlilə bir dəliqanlının boğazından tutub  şiddətlə sıqar. Hər ikisi boğulacaq bir hala gəlirlər, hər kəsi dəhşət alır.*
@@ -948,10 +948,10 @@ Endi göydən, təbəssüm eyləyərək.
 Şeyx Əbuzər
 Şübhəsiz, lütfi-həqqə şayandır.
 
-B i r i n c i ş e y x
+Birinci şeyx
 Ya niçin öylə şeyxi tərk etdik?
 
-İk i n c i ş e y x
+İkinci şeyx
 Nə xəta eylədik, nə kəc getdik!?
 
 Şeyx Hadi
@@ -960,10 +960,10 @@ Nə xəta eylədik, nə kəc getdik!?
 Əbülüla
 Fəqət ən son nədamət əfv olunur.
 
-B i r i n c i ş e y x
+Birinci şeyx
 Yenə həp şeyxə doğru qoşmalıyız.
 
-İ k i n c i ş e y x
+İkinci şeyx
 Şübhəsiz, şübhəsiz, buluşmalıyız.
 
 Şeyx Sədra

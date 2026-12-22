@@ -19,98 +19,98 @@ Deyirəm: Olar. Nə tövr olar? Bu tövr olar!
 
 Dövlət duması, sədri-məclis, sağ, sol, vəzir.
 
-S ə d r i - m ə c l i s. Hə, məclis açıqdır, indi, hər kəs nə danışacaq danışsın, ancaq təvəqqe eyləyirəm ki, “at getdi, örkən apardı” olmasın.
+Sədri - məclis. Hə, məclis açıqdır, indi, hər kəs nə danışacaq danışsın, ancaq təvəqqe eyləyirəm ki, “at getdi, örkən apardı” olmasın.
 
-S o l. Hanı o dünən burada mənəm-mənəm deyib, döşünə döyən vəzir, buyursun, çıxsın meydana, ona bir-iki sözüm var.
+Sol. Hanı o dünən burada mənəm-mənəm deyib, döşünə döyən vəzir, buyursun, çıxsın meydana, ona bir-iki sözüm var.
 
-V ə z i r. Mən buradayam; buyur sözünü de!
+Vəzir. Mən buradayam; buyur sözünü de!
 
-S o l. Bircə mənə deyin görüm, bu xalqı tutub bit-birə kimi qırmaqda sizin məqsədiniz nədir?
+Sol. Bircə mənə deyin görüm, bu xalqı tutub bit-birə kimi qırmaqda sizin məqsədiniz nədir?
 
-V ə z i r. Aranı sakit eləmək istəyirik.
+Vəzir. Aranı sakit eləmək istəyirik.
 
-S o l. Aranı sakit eləmək istəyən oğlan camaatı tutub top ağzına qoymaz.
+Sol. Aranı sakit eləmək istəyən oğlan camaatı tutub top ağzına qoymaz.
 
-S a ğ. Bəs nə qayırar?
+Sağ. Bəs nə qayırar?
 
-S ə d r i - m ə c l i s (sağa). Bircə sən dinmə!
+Sədri - məclis (sağa). Bircə sən dinmə!
 
-S o l. Nə qayırar? Bunu qayırar ki, bu gün məsələn, camaatı çağırıb soruşar ki, ay adam, ay camaat, sən nə üçün fərağat oturmayırsan. Onda camaat deyəcəkdir ki...
+Sol. Nə qayırar? Bunu qayırar ki, bu gün məsələn, camaatı çağırıb soruşar ki, ay adam, ay camaat, sən nə üçün fərağat oturmayırsan. Onda camaat deyəcəkdir ki...
 
-S a ğ. “Ərdəbil bir şəhərdir, hər kəs də öz vəkili!”
+Sağ. “Ərdəbil bir şəhərdir, hər kəs də öz vəkili!”
 
-S ə d r i - m ə c l i s (sağa). Təvəqqə eləyirəm ki, dilxorçuluq eləməyəsiniz.
+Sədri - məclis (sağa). Təvəqqə eləyirəm ki, dilxorçuluq eləməyəsiniz.
 
-S o l. Xeyr, o sözləri camaat deməyəcəkdir. Camaat bu sözləri deyəcəkdir ki, bəs nə tövr fərağat oturum ki, sən məni fərağat qoymayırsan.
+Sol. Xeyr, o sözləri camaat deməyəcəkdir. Camaat bu sözləri deyəcəkdir ki, bəs nə tövr fərağat oturum ki, sən məni fərağat qoymayırsan.
 
-V ə z i r. Nə qayırıram?
+Vəzir. Nə qayırıram?
 
-S a ğ. Kim onlara nə qayırır?
+Sağ. Kim onlara nə qayırır?
 
-S ə d r i - m ə c l i s. Əşi, biriniz danışanda, biriniz qulaq asın da!
+Sədri - məclis. Əşi, biriniz danışanda, biriniz qulaq asın da!
 
-S o l (bərk gülür). Ha-ha-ha-ha... Vəzir deyir ki, nə qayırıram?.. Əşi, necə nə qayırırsan ki, xalqın tutub yerini əlindən alıbsan – bu bir; üstlərinə xərc qoyubsan bu iki; ağzın açıb, söz deməyə qoymayırsan – bu üç; başlarına min cürə “Tənbəki oyunu” açırsan – bu dörd; xalqın pulunu keyfin gəldiyi yerə xərcləyirsən – bu beş; keşişləri yemləyib salıbsan camaatın canına – bu altı; söyürsən – bu yeddi; döyürsən – bu səkkiz; öldürürsən – bu doqquz...
+Sol (bərk gülür). Ha-ha-ha-ha... Vəzir deyir ki, nə qayırıram?.. Əşi, necə nə qayırırsan ki, xalqın tutub yerini əlindən alıbsan – bu bir; üstlərinə xərc qoyubsan bu iki; ağzın açıb, söz deməyə qoymayırsan – bu üç; başlarına min cürə “Tənbəki oyunu” açırsan – bu dörd; xalqın pulunu keyfin gəldiyi yerə xərcləyirsən – bu beş; keşişləri yemləyib salıbsan camaatın canına – bu altı; söyürsən – bu yeddi; döyürsən – bu səkkiz; öldürürsən – bu doqquz...
 
-S a ğ. Neçəyədək sayacaqsan?
+Sağ. Neçəyədək sayacaqsan?
 
-S ə d r i - m ə c l i s. Lənət sənə şeytan, dayna, balam, sənə nə?
+Sədri - məclis. Lənət sənə şeytan, dayna, balam, sənə nə?
 
-V ə z i r. Dinməyin görək ta nə deyir!
+Vəzir. Dinməyin görək ta nə deyir!
 
-S o l. Hələ bircə sən mənim bu sözlərimə cavab ver, sonra daldan “ucu güləbətinli” sözlə deyəcəyəm!
+Sol. Hələ bircə sən mənim bu sözlərimə cavab ver, sonra daldan “ucu güləbətinli” sözlə deyəcəyəm!
 
-V ə z i r. Heç sən anlayırsan ki, nə deyirsən?
+Vəzir. Heç sən anlayırsan ki, nə deyirsən?
 
-S o l. Mən anladığımı on il bundan irəli anlamışam, sözün var, söz danış!
+Sol. Mən anladığımı on il bundan irəli anlamışam, sözün var, söz danış!
 
-S a ğ (sola). Bilirsən adama nə qayırarlar?
+Sağ (sola). Bilirsən adama nə qayırarlar?
 
-S ə d r i - m ə c l i s. Təvəqqe eləyirəm bir-birinizin üstünə igidləşmiyəsiniz!
+Sədri - məclis. Təvəqqe eləyirəm bir-birinizin üstünə igidləşmiyəsiniz!
 
-S o l (sağa). Sən nə quyruğunu bulayırsan?
+Sol (sağa). Sən nə quyruğunu bulayırsan?
 
-S ə d r i - m ə c l i s. Əşi, elə sözlər lazım deyil.
+Sədri - məclis. Əşi, elə sözlər lazım deyil.
 
-S a ğ (sola). Bax, mənim dəli cinim var ha!..
+Sağ (sola). Bax, mənim dəli cinim var ha!..
 
-V ə z i r (sola). Sən heç bir zad oxuyubsan?
+Vəzir (sola). Sən heç bir zad oxuyubsan?
 
-S o l. Yaxşı, bunun mətləbə nə dəxli var?
+Sol. Yaxşı, bunun mətləbə nə dəxli var?
 
-V ə z i r. Mən imanım, sən heç hələ bilməyirsən ki, “hir” nədir, “pir” nədir?
+Vəzir. Mən imanım, sən heç hələ bilməyirsən ki, “hir” nədir, “pir” nədir?
 
-S o l. Təvəqqe eləyirəm ki, o barədə lap arxayın olasınız və zəhmət çəkib, mənim sözlərimə cavab verəsiniz!
+Sol. Təvəqqe eləyirəm ki, o barədə lap arxayın olasınız və zəhmət çəkib, mənim sözlərimə cavab verəsiniz!
 
-S a ğ. Yaxşı! Bircə de görüm sənin dediyin nədir?
+Sağ. Yaxşı! Bircə de görüm sənin dediyin nədir?
 
-S o l. Sən kimsən?
+Sol. Sən kimsən?
 
-S a ğ. Mən kim olduğumu sənə bildirərəm!
+Sağ. Mən kim olduğumu sənə bildirərəm!
 
-S o l. Əlindən gələni beş boşqaba çək!
+Sol. Əlindən gələni beş boşqaba çək!
 
-V ə z i r (sola). Mən də ona sonra layiqli cavab verərəm.
+Vəzir (sola). Mən də ona sonra layiqli cavab verərəm.
 
-S o l. Bütün bu camaatın içinə bu şuluqluğu salan siz sağlar ilə siz vəzirlərsiniz!
+Sol. Bütün bu camaatın içinə bu şuluqluğu salan siz sağlar ilə siz vəzirlərsiniz!
 
-S a ğ. Yalançının?
+Sağ. Yalançının?
 
-S o l. Olsun!
+Sol. Olsun!
 
-V ə z i r. Atasına!
+Vəzir. Atasına!
 
-S o l. Olsun!
+Sol. Olsun!
 
-S a ğ. Babasına!
+Sağ. Babasına!
 
-S o l. Olsun!
+Sol. Olsun!
 
-V ə z i r. Min lənət!
+Vəzir. Min lənət!
 
-S a ğ. İki min lənət!
+Sağ. İki min lənət!
 
-S o l. Ey olsun, ey olsun!
+Sol. Ey olsun, ey olsun!
 
-S ə d r i - m ə c l i s. Balam, indiki belə oldu, məclis tamamdır. Durun, gedin işinizə, siz ilə danışan gərək əvvəlcə “bat-bat” kökü yesin.
+Sədri - məclis. Balam, indiki belə oldu, məclis tamamdır. Durun, gedin işinizə, siz ilə danışan gərək əvvəlcə “bat-bat” kökü yesin.
 
 Buyurun, bu da Dövlət dumasının məclisi.

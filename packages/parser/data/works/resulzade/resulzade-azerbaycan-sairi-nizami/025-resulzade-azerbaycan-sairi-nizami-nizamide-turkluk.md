@@ -20,7 +20,7 @@ Türklərin çün yüksəldi dövlətləri,
 Madam ki, sən zülmə qulluq edirsən,
 Türk deyil, qarətgar bir hindusan!
 
-N i z a m i
+Nizami
 
 Klassik İran ədəbiyyatında “türk” sözünün gözəl mənasında işləndiyi həqiqətdir. Hafiz Şirazinin bir qəzəlində “tork-e Şirazi”dən bəhs etməsi məşhurdur:
 

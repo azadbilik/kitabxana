@@ -17,7 +17,7 @@ Peyğəmbərliyindir bir kölgəsi.
 Tanrı hüzurunda sıra tutmuşlar;
 Ikinci şairlər, ilkin peyğəmbərlər.
 
-*N i z a m i*
+*Nizami*
 
 **MÜƏLLIFDƏN**
 

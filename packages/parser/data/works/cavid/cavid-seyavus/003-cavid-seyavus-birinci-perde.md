@@ -13,91 +13,91 @@ sourceNote: 'https://az.wikisource.org/wiki/S%C9%99yavu%C5%9F%2FBirinci%20p%C9%9
 status: DRAFT
 ---
 -I SƏHNƏ**
--Keykavus sarayında son dərəcə parlaq bir salon… Bağçaya baqır, əlvan camlı, ipək pərdəli böyük pəncərələr… Coşqun musiqi ətrafı çıplatır. Gənc, əsmər, cazibəli, möhtəris baqışlı Südabə kölələr omuzuna yüklənmiş taxt-rəvan üzərində i k i c a r i y ə ilə bərabər gəlir. Açıq pəncərədən dışarıdakı ziyafəti seyr edər. Palabıyıq bir pişxidmət qapı önündə ayaqda durub baqır*
+-Keykavus sarayında son dərəcə parlaq bir salon… Bağçaya baqır, əlvan camlı, ipək pərdəli böyük pəncərələr… Coşqun musiqi ətrafı çıplatır. Gənc, əsmər, cazibəli, möhtəris baqışlı Südabə kölələr omuzuna yüklənmiş taxt-rəvan üzərində iki cariyə ilə bərabər gəlir. Açıq pəncərədən dışarıdakı ziyafəti seyr edər. Palabıyıq bir pişxidmət qapı önündə ayaqda durub baqır*
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (gənc… bağçeyi göstərir)
 Nə parlaq ziyafət, nə şanlı bayram!
 Keykavus sarayı rəqs edər tamam.
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 (daha gənc)
 Nazlı məlikəmiz Südabə, əfsus,
 Hər sevincə qarşı kədərli, məyus.
 
-S ü d a b ə
+Südabə
 Nəş’ədən bayılsa bütün kainat,
 Sevda bulutları gülərmi? Heyhat!
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 İştə, qədəhlər doldu.
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 Yenə meylər sunuldu.
 
-M u z i k a.
+Muzika.
 
-S ü d a b ə
+Südabə
 Səyavüşün sağlığına içdilər,
 O həm gənc və gözəl, həm də cəngavər.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Əvət, çeviklikdə bənzər qaplana.
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 Qəhrəmandır, üstün gəlir arslana.
 
-S ü d a b ə
+Südabə
 Gücsüz tanrıdansa güclü qəhrəman
 Səcdəyə, hürmətə layiq hər zaman.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Baqsana! Səyavüş gəliyor sana.
 
-S ü d a b ə
+Südabə
 Siz çəkilin!
 (Pişxidməti göstərir.)
 O da getsin bir yana.
-Hər üçü gedər. Qumral saçlı, başı açıq S ə y a v ü ş gəlir.
+Hər üçü gedər. Qumral saçlı, başı açıq Səyavüş gəlir.
 
-S ə y a v ü ş
+Səyavüş
 Südabə!
 
-S ü d a b ə
+Südabə
 Səyavüş!
 
-S ə y a v ü ş
+Səyavüş
 Şah babam bəni
 Göndərdi ki, də’vət eyləyim səni.
 
-S ü d a b ə
+Südabə
 Söylə, məraqlımı saray həyatı?
 
-S ə y a v ü ş
+Səyavüş
 Məraqlı olsa da köy xatiratı
 Könlümü daima cəzb edib durur.
 
-S ü d a b ə
+Südabə
 Səncə o yaşayış daha xoşmudur?
 
-S ə y a v ü ş
+Səyavüş
 Çocuqluqdan bəri alışdım köyə,
 Zal oğlu Rüstəmdən aldım tərbiyə.
 Dağlarda yaşadım, ceyran avladım,
 Böylə şənliklərə mənus olmadım.
 
-S ü d a b ə
+Südabə
 (onun əllərini yaqalar)
 Könül, sən söylədikcə,
 Anar əski çağları.
 Canlandı gözlərimdə
 Həp Suriyə dağları.
 
-S ə y a v ü ş
+Səyavüş
 (getmək istər)
 Babam səni bəkliyor.
 
-S ü d a b ə
+Südabə
 Bəkləsin, istəməm, dur!
 Orda bütün gözlər səni süzərkən,
 Qısqanmağa başlıyorum bən həmən.
@@ -106,44 +106,44 @@ Gəl, öpəyim səni…
 (Öpərək başını onun köksünə dayar.)
 Bəni bağışla!
 
-S ə y a v ü ş
+Səyavüş
 Anam ölmüşsə də, bu gün sən bana
 İkinci annəsin ısındım sana.
 
-S ü d a b ə
+Südabə
 Deyil ana, sən yalnız
 Bana Südabə söylə!
 Unutma, bir yaşdayız,
 Eş kimiyiz səninlə.
 (Bir daha öpmək istər.)
 
-S ə y a v ü ş
+Səyavüş
 (geri çəkilir)
 Bıraq!..
 
-S ü d a b ə
+Südabə
 Çəkinmə, ah, dur!
 
-S ə y a v ü ş
+Səyavüş
 Bən gedəyim.
 (Gedir.)
 
-S ü d a b ə
+Südabə
 Nə məğrur!
 Pusuda duran pişxidmət son mənzərəyi görür, çəkilir.
 
-R ü b a b ə
+Rübabə
 (gəlir, təlaş ilə)
 Nədir gözlərində coşan fırtına?
 
-S ü d a b ə
+Südabə
 Dərdim böyük, sorma, Rübabə, sorma!
 
-R ü b a b ə
+Rübabə
 Sən Suriyə kralının yavrusu,
 Yaraşmıyor bu hal sana doğrusu.
 
-S ü d a b ə
+Südabə
 Nə söyləyim, gəlməz dilə,
 Bəni üzən fırtınalar.
 Gəncliyimi gülə-gülə
@@ -153,39 +153,39 @@ Parlatamaz sönük yanğın.
 Çəlik qollar istərim ki,
 Bəni didsin, parçalasın.
 
-R ü b a b ə
+Rübabə
 Söylə, hər nə dərdin olsa aç bana,
 Süt anası deyilmiyim bən sana?!
 
-S ü d a b ə
+Südabə
 Qoymadı Səyavüş artıq bəndə can.
 
-R ü b a b ə
+Rübabə
 Keykavus duyarsa çıldırır, inan!
 
-S ü d a b ə
+Südabə
 Əgər bütün saray yanıb tutuşsa,
 Vaz keçəməm onun aşqından əsla!
 
-M u z i k a.
+Muzika.
 
-R ü b a b ə
+Rübabə
 Çocuqluq yetişir, topla kəndini!
 
-S ü d a b ə
+Südabə
 Ah, şu sönük tale məhv edər bəni,
 Könlümü zorluyor sevmədiklərim,
 Sevdiyimdən bilməm nələr bəklərim!?
 (Salonu tərk etmək istər.)
 
-K e y k a v u s
+Keykavus
 (qarşı gələrək)
 Niçin Səyavüşü qırdın, gəlmədin?
 
-S ü d a b ə
+Südabə
 Rahatsız kibiyim…
 
-K e y k a v u s
+Keykavus
 (onun gözlərini süzərək)
 Nə olmuş, niçin
 O şən yıldızları öpər bulutlar?
@@ -195,39 +195,39 @@ Nəş’ə dalğaları coşub qaynasın.
 
 -Pişxidmət digər salona işarə eylər, rəngarəng tüllərə bürünmüş rəqqasələr əllərində birər gülgəlir. Südabənin ayaqlarına ataraq oynarlar. Sonra bir qismi ona qarşı pərəstişkar bir ahəng ilə şarqı söyləyərək rəqsə dəvam edər. Sonra yenə sözsüz olaraq oynar və bayğınca bir işvə ilə çəkilirlər. Bu sırada pişxidmət bir məktub gətirir, vəzirə verir.*
 
-K e y k a v u s
+Keykavus
 Nə yazmış?
 
-V ə z i r
+Vəzir
 Türk ordusu
 Keçmiş bizim hüdudu.
 Atılaraq iləri,
 Talamışlar köyləri.
 
-K e y k a v u s
+Keykavus
 (sarsılaraq qalqıb oturur)
 İranda Rüstəm kibi
 Pəhlivanlar dururkən;
 Nə cür’ətdir bilməm ki,
 Oh, bu azğınlıq nədən!?
 
-R ü s t ə m
+Rüstəm
 Xayır, şahim, aldırma,
 Yersizdir bu iztirab.
 Rüstəm dursun, onlara
 Səyavüş verir cəvab.
 
-T u s
+Tus
 Səyavüş var olsun, bəla görməsin,
 Sayğısız düşmana aman verməsin.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Səyavüş bu yurdun fəxri, şanıdır.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Kəyanın sarsılmaz qəhrəmanıdır.
 
-S ə y a v ü ş
+Səyavüş
 Yurdumuzu çignəyən
 Sayğısız hər kim olsa.
 İnan ki, çoq sürmədən,
@@ -237,35 +237,35 @@ Bizdə dəmir biləklər,
 Saldırıcı, hünərvər
 Mərd oğullar az deyil.
 
-K e y k a v u s
+Keykavus
 (qızğın bir tevr ilə qalqaraq)
 Yoq kimsədən qorqumuz,
 Hazır olsun ordumuz.
 Həp parlasın qılıclar,
 Görülsün kimdə güc var.
 
-M ü n ə c c i m
+Münəccim
 (gəlir, sola doğru yürür, pişxidmətə)
 Gözlərin həp parıldar,
 Yoqsa bir xəbərmi var?
 
-P i ş x i d m ə t
+Pişxidmət
 Var yeni bir sevişmə.
 
-M ü n ə c c i m
+Münəccim
 Nasıl, anlat, kim-kimə?
 
-P i ş x i d m ə t
+Pişxidmət
 Südabəni gördüm bən
 Səyavüşü öpərkən.
 
-K e y k a v u s
+Keykavus
 Türk ordusu
 Keçmiş bizim hüdudu.
 Atılaraq iləri,
 Talamışlar köyləri.
 
-M ü n ə c c i m
+Münəccim
 Şahim! Bıraq təlaşı!
 Qulun – münəccimbaşı
 Yıldızları süzərkən;
@@ -273,33 +273,33 @@ Keçən gecə duydum bən,
 Bu səfərdə ən parlaq
 Zəfər bizimdir ancaq.
 
-S ü d a b ə
+Südabə
 Təkbaşına Zal oğlu
 Üstün gələr onlara.
 
-K e y k a v u s
+Keykavus
 Ya Səyavüş?
 
-S ü d a b ə
+Südabə
 Xayır, o
 Getməsin bu qavğaya.
 
-K e y k a v u s
+Keykavus
 Niçin?
 
-S ü d a b ə
+Südabə
 Çünki əqrəba!
 Dönüklük etməzmi ya?
 Anasıdır turanlı…
 
-K e y k a v u s
+Keykavus
 (əlini köksünə vuraraq)
 Babası da İranlı,
 Cihan xain çıqsa da,
 Çıqmaz Səyavüş əsla!
 (Sağ tərəfdən çıqar.)
 
-M ü n ə c c i m
+Münəccim
 (pişxidmətə)
 Südabəni gördün sən
 Səyavüşü öpərkən?
@@ -308,7 +308,7 @@ Gözdən qaçırma, diqqət!
 Al iştə, sus!
 (Gedir.)
 
-P i ş x i d m ə t
+Pişxidmət
 İtaət!
 (Altınları avıcında oynataraq, şən qəhqəhə ilə.)
 Altın, altın!.. O hər dərdin dərmanı,
@@ -321,93 +321,93 @@ Həp budur ağlatan, budur güldürən!..
 Bu göstərir divi mələkdən incə,
 Gündüz bunsuz olar qaranlıq gecə.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (təlaş ilə gəlir)
 Ah, fəlakət!..
 
-P i ş x i d m ə t
+Pişxidmət
 Nə var, nə olmuş sana?
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Şahın çılğınlığı varmışdır sona,
 Südabə getdi də, o fürsət buldu,
 Həmən bizim odamıza soquldu,
 Pəncəsində qaldı küçük cariyə,
 Qızcığazı sürüklüyorr heçliyə.
 
-P i ş x i d m ə t
+Pişxidmət
 (alayçı gülüşlə)
 Yoq, canım, şahımız öylə səfilmi?
 Qolundan tutaraq)
 Sarsaq! Bütün qızlar onun deyilmi?
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (geri çəkilir, kinli)
 Yerə batsın tacı, gülməsin yüzü!
 (İç qapıya baqar.)
 İştə o! Parlıyor canavar gözü,
 Qurtar bəni, aman, gəldi…
 
-P i ş x i d m ə t
+Pişxidmət
 (yan pərdəyi göstərir)
 Gir, saqlan!
 (Gizlənir.)
 Kim vaz keçər sənin kibi maraldan.
 
-K e y k a v u s
+Keykavus
 (sərxoş adımlarla ikinci cariyəyi izləyərək gəlir)
 Getmə, dur, qaçma, gəl!
 (Pişxidmətə.)
 Saqın, bıraqma!
 
-P i ş x i d m ə t
+Pişxidmət
 (qızın önünə keçib yaqalar)
 Şaşırma!
 
-K e y k a v u s
+Keykavus
 Baq, böylə!
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 (şaha qarşı diz çökərək)
 Qüsura baqma!
 Bir çocuğum, hənuz yetişmədim bən…
 
-K e y k a v u s
+Keykavus
 Könül həp zevq alır tazə qönçədən,
 Unutma ki, hər gün nazlı bir sona,
 Yavru bir gövərçin qismətdir bana.
 (Qolları arasına alır.)
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 (əlində çırpınır)
 İstəməm, istəməm, öldürün bəni,
 Lakin toqunmayın!
 
-K e y k a v u s
+Keykavus
 Pək ey, gəl səni,
 İncitməm, sevərək öpüb oqşarım.
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 İstəməm…
 
-K e y k a v u s
+Keykavus
 Sözümdən çıqsan, doğrarım.
 (İçəriyə doğru sürüklər.)
 
-P i ş x i d m ə t
+Pişxidmət
 (soyuq gülüşlə)
 Gözəl töhfə! Budur nəsibin ancaq!
 Qurtuluş yoq sana…
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (pərdə arqasından çıqar, Keykavusun getdiyi tərəfə)
 Şərəfsiz, alçaq!
 
-P i ş x i d m ə t
+Pişxidmət
 Ağzını yum, bu söz çəkilməz artıq,
 Şaha qarşı nədir bu sayğısızlıq!?
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Yetər, o həris bir canavar kibi
 Hər gün parçalayıb durur bir qəlbi
 Beş gün əvvəl, ah! O qanlı hökmdar
@@ -415,43 +415,43 @@ Bənimlə də etdi bu dürlü rəftar.
 İsmətimi aldı ayaq altına,
 Yalvardım, çıqmadı səsim bir yana.
 
-P i ş x i d m ə t
+Pişxidmət
 Qurtuluş yolu yoq deyildir sana.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Söylə, hanki yoldur o, göstər bana!
 
-P i ş x i d m ə t
+Pişxidmət
 (mə’nasız gülüşlə)
 Şah keyfini sürdü, bu gündən sonra
 (əli köksündə)
 Onun kölgəsinə gəlmişdir sıra.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Anlamadım…
 
-P i ş x i d m ə t
+Pişxidmət
 Ondan artan yosmalar,
 Bənim yatağımda nəş’əyə dalar.
 Fəqət çoq sürmədən keçər fırtına,
 O qız varır şanlı bir komandana.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (fəna halda sarsılır)
 Yetər, sus, yetər, ah, duyğusuz kölgə!
 Bən istəməm ləkə üstündən ləkə.
 (Getmək istər.)
 
-P i ş x i d m ə t
+Pişxidmət
 Getmə, dur!
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Doqunma, yetər, rəzalət!
 Göylərəmi uçdu haq və ədalət?
 
 -Bu sırada Səyavüş belində qılıc, başında yarımtac olaraq onları görüncə heyrətlə dinlər.*
 
-P i ş x i d m ə t
+Pişxidmət
 (qıza yaqlaşır)
 Haq və ədalətmi?!.. O bir quş olsa,
 Şahın sarayında yapamaz yuva.
@@ -464,22 +464,22 @@ Vaqtını xoş keçir bənim odamda.
 Unutma ki, sənin kibi yüzlərcə,
 İsmətlər pozulur burda hər gecə.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Bıraq, demək sən də Keykavus kibi,
 Hiçliyəmi gömdün vicdanı, qəlbi?
 
-P i ş x i d m ə t
+Pişxidmət
 Söylənmə, gəl bəri!
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 (geri çəkilir)
 Yetər quduzluq.
 
-P i ş x i d m ə t
+Pişxidmət
 (qucaqlar)
 Sən bir oyuncaqsın, bən də bir çocuq.
 
-S ə y a v ü ş
+Səyavüş
 (sərt və kinli)
 O bir quzu, sən bir quduz canavar.
 (Hər biri şaşqın adımlarla bir tərəfə gedər.)
@@ -491,177 +491,177 @@ Gənc yaşında ömrü sərabə dönmüş.
 Sarmış da hər yanı bayquşlar səsi,
 İştə, gülünc faciələr səhnəsi!
 
-S ü d a b ə
+Südabə
 (gəlir. Darğın baqışla ona yanaşar)
 Səyavüş! Səyavüş! Küskünüm sana.
 
-S ə y a v ü ş
+Səyavüş
 Kəyan şahı nerdə? Sözüm var ona.
 
-S ü d a b ə
+Südabə
 Nə söz?
 
-S ə y a v ü ş
+Səyavüş
 Hərbə aid…
 
-S ü d a b ə
+Südabə
 Şaşırdınmı sən?
 Niçin qavğa sözü düşməz dilindən?
 Cəlladmısın, səndə gönül yoqmudur?
 
-S ə y a v ü ş
+Səyavüş
 Bəndəmi?
 
-S ü d a b ə
+Südabə
 Öylə ya…
 
-S ə y a v ü ş
+Səyavüş
 Niçin?
 
-S ü d a b ə
+Südabə
 (əli köksündə)
 Aman, dur!
 Səbr edəməm qavğa sözü gəlincə.
 
-S ə y a v ü ş
+Səyavüş
 Yuca ruhlu annə, qəlbin nə incə!?
 
-S ü d a b ə
+Südabə
 Bir yaşdayız, insaf edib baqsana,
 Ana deyil, yalnız vurğunum sana.
 (Birdən-birə sarılır)
 
-S ə y a v ü ş
+Səyavüş
 (şaşqın bir halda geri çəkilir)
 Sən xastasın…
 
-S ü d a b ə
+Südabə
 Söylə, təbibim hanı?
 
-S ə y a v ü ş
+Səyavüş
 Səndə vardır azğın bir əqrəb qanı,
 Ehtiras alavı yaqmasın səni.
 
-S ü d a b ə
+Südabə
 Söndür o atəşi, sevindir bəni!
 Yoqsa… o atəşdə kəndin yanarsın,
 Məhv olurkən bu xoş günü anarsın.
 
-S ə y a v ü ş
+Səyavüş
 Ölümdən qorqmuyor Keykavus oğlu,
 Xəyanət ləkəsi daha qorqulu!..
 
-S ü d a b ə
+Südabə
 (diz çökərək)
 Bir busə ver bana!..
 
-S ə y a v ü ş
+Səyavüş
 (qolundan tutub qaldırır)
 Yetər bu zillət!
 
-S ü d a b ə
+Südabə
 Sənin, həp varlığım sənin…
 
-S ə y a v ü ş
+Səyavüş
 Rəzalət!
 
-S ü d a b ə
+Südabə
 Gözəlliyə qarşı kordur gözlərin,
 Baq, eyi baq!..
 (Sinəsini açar.)
 
-S ə y a v ü ş
+Səyavüş
 Əvət, gözəl hər yerin,
 Lakin, əfsus, bənim gözümdə çirkin!..
 
-S ü d a b ə
+Südabə
 Təhqir etsən belə bıraqmam səni.
 (Sarılır)
 
-S ə y a v ü ş
+Səyavüş
 (itələyər)
 Çəkil, ehtirasın qara yelkəni!
 Sən nəsin? Bir heç, bir şərəf xırsızı,
 Vəhşi Suriyənin uğursuz qızı!
 -Pişxidmət bu levhəyi görür, çəkilir. *
 
-S ü d a b ə
+Südabə
 (incə ipək kömləyini yırtıb paralar, köksü tamamilə dışarı çıqar)
 Gözəlliyə qarşı kordur gözlərin.
 (Çılğınca bir ahəng ilə bağırır.)
 Sən xainsin, əvət, duyğusuz xain!
 Ax, yetişin, bəni məhv etdi xain!
 
-K e y k a v u s
+Keykavus
 (səsə çıqar)
 Kimdir xain?
 
-S ü d a b ə
+Südabə
 Oğlun!
 
-K e y k a v u s
+Keykavus
 Nə kirli təhqir!
 
-S ü d a b ə
+Südabə
 "Babam nerdə?" – deyə gəlib söz atdı,
 Bana xəyanət əlini uzatdı.
 Baq, iştə kömləyim!..
 
-K e y k a v u s
+Keykavus
 Əvət, bəllidir.
 
-S ü d a b ə
+Südabə
 Bu çirkin ləkədən xilas et bəni!
 (Hönkürtü ilə ağlayaraq pərdə arqasına keçər.)
 
-K e y k a v u s
+Keykavus
 (səsə gələn pişxidmətə)
 Çağır münəccimi!
 Səyavüş! Səni
 Yolundan sapdıran hanki duyğudur?
 
-S ə y a v ü ş
+Səyavüş
 Oğlun nə sapqındır, nə də suçludur.
 
-K e y k a v u s
+Keykavus
 Bir həqiqət yoqmu bu sözdə?
 
-S ə y a v ü ş
+Səyavüş
 Əsla!
 Ləkəm varsa təmizlərim qanımla.
 
-M ü n ə c c i m
+Münəccim
 Nə olmuş?
 
-P i ş x i d m ə t
+Pişxidmət
 Südabə etdi iftira.
 
-M ü n ə c c i m
+Münəccim
 Şahim! Əmr ediniz!
 
-K e y k a v u s
+Keykavus
 Var bir macəra,
 Acı bir sirr!.. Onu kəşf et sən bizə!
 
-M ü n ə c c i m
+Münəccim
 (qafasını sallayaraq)
 Təlaş verir gözəl bir qadın sizə.
 
-K e y k a v u s
+Keykavus
 Səyavüş nasıldır, o suçsuzmu, ya?
 
-M ü n ə c c i m
+Münəccim
 Yoq bir düşüncəsi qavğadan başqa.
 
-K e y k a v u s
+Keykavus
 Çarə bul, seçilsin doğru əyridən.
 
-M ü n ə c c i m
+Münəccim
 Əmr ediniz atəş yaqılsın həmən;
 Keçsinlər üstündən, diqqət eyləriz,
 Yanan suçlu olur, yanmayan təmiz.
 
-K e y k a v u s
+Keykavus
 Yanan suçlu olur, yanmayan təmiz.
 (Qızğın)
 Atəş, atəş!.. Çabuq atəş yaqılsın!
@@ -671,31 +671,31 @@ Pərdə
 
 -Atəş ətrafında oquyaraq Zərdüşt ayini icra edərlər.*
 
-M ö’ b i d l ə r
+M ö’ bidlər
 Əmr etmiş yaradan,
 Bir sınaqdır iştə!
 Günahsız bir insan
 Yanmaz bu atəşdə.
 Qızlar rəqs edərlər.
 
-K e y k a v u s
+Keykavus
 Nerdədir məlikə?
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 O şimdi bayğın!..
 
-K e y k a v u s
+Keykavus
 Bayılsa ayılsın, ölsə dirilsin!
 
-C a r i y ə gedər.
+Cariyə gedər.
 
-M ü n ə c c i m
+Münəccim
 İştə, atəş!
 
-K e y k a v u s
+Keykavus
 Bıraq Südabə gəlsin.
 
-M ö b i d l ə r
+Möbidlər
 Müqəddəs alavdan
 Keçənlər qurtulur.
 Əyri yollar gedən
@@ -703,32 +703,32 @@ Həp yanar, kül olur.
 
 -Qızlar təkrar edərlər. Münəccim Səyavüşün tacını və qılıcını alır, ağ və uzun bir kömlək geyindirər, Südabə saçları dağınıq, bənizi uçmuş olduğu halda cariyələri ilə gəlir.*
 
-K e y k a v u s
+Keykavus
 Yaqın gəl!
 
-S ü d a b ə
+Südabə
 Əmriniz?
 
-K e y k a v u s
+Keykavus
 Girin atəşə!
 
-S ə y a v ü ş
+Səyavüş
 Bən hazırım.
 
-S ü d a b ə
+Südabə
 Yazıqdır Səyavüşə.
 
-K e y k a v u s
+Keykavus
 Öncə sən girərsin.
 
-S ü d a b ə
+Südabə
 Bu xoşdur bana,
 Könlümdə yanğın var, başda fırtına.
 (Acı gülüşlə.)
 Tə’sir edərmi hiç atəş atəşə?
 Vuruldum yanaraq bən Səyavüşə…
 
-K e y k a v u s
+Keykavus
 (əl çalaraq)
 Cəllad!..
 (Südabəyi kinli baqışla süzərək.)
@@ -737,7 +737,7 @@ Nə sayğısız, nə düşgün qadın.
 Alın şu azğını, həmən asılsın!
 Hər kəs ibrət alsın cənazəsindən.
 
-S ü d a b ə
+Südabə
 (acı və şaqraq qəhqəhə ilə)
 Nə dəhşətli qərar!? Gözəl düşünsən,
 Sevgisiz yaşayan canlı bir məzar!
@@ -746,65 +746,65 @@ Sevərkən ölənlər daha bəxtiyar.
 Səyavüş, Səyavüş! Sənin bir busən
 Dəyərlidir Kəyan tacından…
 
-S ə y a v ü ş
+Səyavüş
 Ah, sən!..
 
-S ü d a b ə
+Südabə
 Əlvida, əlvida… eşsiz qəhrəman!
 
 Gedərlər.
 
-K e y k a v u s
+Keykavus
 Oh, ipəkli yılan, sevimli qaplan!
 
-S ə y a v ü ş
+Səyavüş
 Lütf ediniz!
 
-K e y k a v u s
+Keykavus
 Söylə!
 
-S ə y a v ü ş
+Səyavüş
 Niçin asılsın?
 
-K e y k a v u s
+Keykavus
 Ya nə olsun?
 
-S ə y a v ü ş
+Səyavüş
 Məhbəslərə atılsın,
 Bəlkə Yəzdani-pak edər mərhəmət,
 Tutduğundan peşiman olur…
 
-V ə z i r
+Vəzir
 Əvət,
 Oğlunuz hiç yanılmıyor, əfəndim!
 Bu gözəl tədbiri bən də bəyəndim.
 
-K e y k a v u s
+Keykavus
 Xayır, bu mümkünmü?
 
-V ə z i r
+Vəzir
 Niçin olmasın?
 
-K e y k a v u s
+Keykavus
 Niçinmi? Niçinmi? İştə, o sapqın
 Çirkin bir ləkədir Kəyan tacına.
 
-S ə y a v ü ş
+Səyavüş
 Şaşırmış qadındır, acıyın ona!
 
-V ə z i r
+Vəzir
 Baş hərəmdir, əvət, e’dam etsəniz;
 Müztərib olacaq bundan ölkəmiz.
 
-K e y k a v u s
+Keykavus
 Get, söylə, o vəhşi dağlar pərisi,
 Duymamalı artıq bir insan səsi.
 
-R ü s t ə m
+Rüstəm
 Şah sağ olsun, iştə ordumuz hazır,
 Bütün qəhrəmanlar əmrə muntazır.
 
-K e y k a v u s
+Keykavus
 (münəccimlər çıqırlar, oğluna)
 Səyavüş! Qalmadı bir şübhəm sana,
 Vuruldum səndəki parlaq vicdana.

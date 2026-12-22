@@ -13,18 +13,18 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Koro%C4%9Flu%20(opera)%2F%C4%B0kinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-H ə s ə n x a n--
+Həsənxan--
 
 Bu inqilab törədəni
 Asardım mən öz əlim ilən.
 Ehsan paşa ilə barışmaq gərək,
 İttifaqa girib, çalışmaq gərək.
 
-P o l a d--
+Polad--
 
 Ehsan paşa gəlir, yarı yoldadır.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Tədarük görün, tez qabağa çıxın.
 Mina ibriqlərə şərab doldurun,
@@ -49,15 +49,15 @@ Bəzənsin qadınlar, salsın qol-qola,
 Geysin rəqqasələr təzə paltarın,
 Paşaya göstərin ölkənin varın.
 
-P o l a d--
+Polad--
 
 Ehsan paşa gəlir, əmriniz nədir?
 
-H ə s ə n x a n--
+Həsənxan--
 
 Böyük ehtiramla qonağı gətir.
 
-X o r--
+Xor--
 
 Bizə xoş gəldin, paşa!
 Dünya durduqca yaşa!
@@ -65,46 +65,46 @@ Uzun illər sür dövran,
 Belə sür dövran. Səfa gəldin sən bizim ölkəyə,
 Sür belə bir dövran.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Çox səfa gəlmisən, Ehsan paşa həzrəti,
 Mən təqdir edərəm böylə hörməti.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Məhrəbalar sənə, məhəbbətli xan,
 Məhəbbət sənə bəslərəm hər zaman.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Bizim dostluğumuz olduqca saf.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Olduqca saf.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Yoxdur aramızda heç bir ixtilaf.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Heç bir ixtilaf.
 Olmasın yerindən bir-iki kəndim.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Rəiyyət dinc olsun.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Bu sözü bəyəndim.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Bu sözü bəyəndim.
 
-H ə s ə n x a n v ə E h s a n p a ş a--
+Həsənxan və Ehsan paşa--
 
 Bu sözü bəyəndim.
 Onu aldadalım bəlkə bir təhər.
@@ -112,29 +112,29 @@ Doğrudur, düşmənik, neyləyim fəqət,
 İndi sülhə girmək eyni məsləhət,
 Eyni məsləhət, eyni məsləhət.
 
-H ə s ə n x a n--
+Həsənxan--
 
 İçək badəni bu şərəflərə.
 
-X o r--
+Xor--
 
 İçək badəni bu şərəflərə.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Gəlsin rəqqasələr,
 Gəlsin rəqqasələr, çalsın, oynasın.
 
-R ə q s
+Rəqs
 
-H ə s ə n x a n--
+Həsənxan--
 
 Əmr edin, təlxək gəlsin,
 Bizi guldursun, ha, ha, ha, ha!…
 
-Q o ş u n l a r içəri daxil olurlar.
+Qoşunlar içəri daxil olurlar.
 
-X o r (qoşunlar)--
+Xor (qoşunlar)--
 
 Xan cənabları, xan cənabları!
 Koroğlu, Koroğlu, Koroğlu.
@@ -163,27 +163,27 @@ Qalmışıq belə, əlac edin,
 Əlac edin, əlac edin,
 Əlac edin, əlac edin!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Daha bəsdir!
 
-T ə l x ə k--
+Təlxək--
 
 Kimdir məni çağıran?
 
-H ə s ə n x a n--
+Həsənxan--
 
 Kor oğlu!
 Kor oğlunun çıxışları qəti tədbir istər,
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Kor oğlunun çıxışları qəti tədbir istər.
 
-H ə s ə n x a n v ə E h s a n p a ş a--
+Həsənxan və Ehsan paşa--
 
 Əlac, əlac!…
-H ə s ə n x a n--
+Həsənxan--
 
 Çıxın gedin, çıxın gedin,
 Qalsın bəylər, əyanlar.
@@ -196,38 +196,38 @@ Qorxunc bir təhlükə olmuşdur doğrudan.
 Tezliklə biz gərək, bir çarə eyləyək.
 Koroğlunu öldürmək, məhv etdirmək!…
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Göndərək Koroğlunu tutmaq üçün min nəfər.
 O məlunu tutub gətirsin, müxtəsər.
 
-B i r i n c i ə y a n--
+Birinci əyan--
 
 Lazım olmaz min nəfər,
 Beş yüz kifayət edər.
 Məncə beş yüz olsa da,
 Bəs min nəfərə, bəs.
 
-İ k i n c i ə y a n--
+İkinci əyan--
 
 Burda müşkül bir iş yox,
 Gərək Koroğlunu məhv edək.
 
-T ə l x ə k (gülür)--
+Təlxək (gülür)--
 
 Ha, ha, ha!…
 
-H ə s ə n x a n--
+Həsənxan--
 
 Təlxək!
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Ehtiyatla iş görmək gərək,
 Güclü qoşun göndərək.
 Koroğlunu məhv etmək, öldürmək.
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Sərkərdələr getsin,
 Onu məhv eləsinlər.
@@ -235,28 +235,28 @@ Bu xalqa dərs olsun.
 Düşmənə bir zərbə çalsın,
 Bir əsər qalmasın.
 
-B i r i n c i ə y a n--
+Birinci əyan--
 
 Sürətlə getmək, tutmaq onu,
 Tutub məhv etmək.
 
-H a m ı--
+Hamı--
 
 Sürətlə onu öldürmək,
 Məhv etmək, məhv etmək, öldürmək.
 
 (Təlxək gülür.)
 
-H ə s ə n x a n--
+Həsənxan--
 
 Təlxək, bu nə gülməkdir,
 Bu nə istehza?!
 
-H a m ı--
+Hamı--
 
 De görək sən bir!
 
-Tə l x ə k--
+Təlxək--
 
 Axı necə mən gülməyim
 Bu cür axmaq sözlərə;
@@ -267,11 +267,11 @@ Göndərirsiz min əsgər,
 Amma onu tutmağa
 Kifayətdir bir nəfər.
 
-H a m ı--
+Hamı--
 
 Bir nəfər?
 
-T ə l x ə k--
+Təlxək--
 
 Bir nəfər!
 
@@ -296,39 +296,39 @@ Afərin ustadına! (2 dəfə)
 Afərin ustad?na, hey!…
 Afərin ustadına! (2 dəfə)
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Təlxəkdə ki, yox həya üzündə,
 Lakin çox ağıllıdır sözündə;
 Tək bircə nəfər gedərsə, bəsdir,
 Qırat gətirilsə, cəng əbəsdir.
 
-B i r i n c i ə y a n--
+Birinci əyan--
 
 Çox doğru danışdı burda təlxək,
 At gəlsə, gələr Koroğlu bişək.
 
-İ k i n c i ə y a n--
+İkinci əyan--
 
 Atsız yaşamaz Koroğlu bir an,
 Dönməz o yəqin ki, Qıratından.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Hər kimsə Koroğlu səngərindən
 Qıratı tutub gətirsə,
 Məndən ənam alacaq, böyük bir ənam.
 Kimdir, kimdir bu işə verən sərəncam?
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Bir şərt ilə mən gedib gətirrəm.
 
-H ə s ə n x a n-
+Həsənxan-
 
 Qəlbin nəyi istəyirsə verrəm.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Hər əmrin olursa hazıram mən,
 Qorxmam, gedərəm, Nigarı versən.
@@ -337,19 +337,19 @@ Mən tapmamışam bu dərdə çarə,
 Hər əmrin olursa hazıram mən,
 Qırat gələcək, Nigarı versən.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Verdim, sözüm üstə durmuşam mən,
 Toy başlanacaq Qırat gəlirkən.
 Çağırın Nigarı! Möhtərəm paşa,
 İndi siz bir baxın o göz, o qaşa.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Bəh, bəh, üzündə var bahar, bu qızın;
 Yolunda can qoymaq yarar bu qızın. Bəh, bəh!…
 
-H ə s ə n x a n--
+Həsənxan--
 
 Həmzə bəy özü bir böyük qəhrəman,
 Qıratın dalınca gedir sabahdan.
@@ -358,16 +358,16 @@ Qıratı gətirsə, iş olsun tamam.
 Mərhəmətli paşa, buyurun gedək,
 Dostluğumuz üçün kəsək duz-çörək.
 
-N i g a r--
+Nigar--
 
 Polad, Eyvazı tap, gətir, amandır!
 Tez ol!
 
-P o l a d--
+Polad--
 
 Bu saat.
 
-N i g a r--
+Nigar--
 
 Tez ol! Əhvalım yamandır.
 Mən iztirab içindəyəm. (2 dəfə)
@@ -376,7 +376,7 @@ Gərək kəsək o əlləri….
 Bu həyasız, bu həyasız xanlardan bir gün
 Azad ola insan, insan, insan!
 
-N i g a r ı n a r i y a s ı--
+Nigarın ariyası--
 
 Hanı o günlərim,
 Səfalı dəmlərim?
@@ -400,7 +400,7 @@ Bütün düşüncə, həsrət,
 Yazıq Nigara qismət!
 Eyvaz çıxır.
 
-N i g a r--
+Nigar--
 
 Eyvaz, amandır,
 Eyvaz durma, get Rövşənin yanına,
@@ -408,12 +408,12 @@ Dayanmadan gedib, xəbər ver ona,
 Keçəl Həmzə gəlir Qır atı çalsın,
 Əvəzində xandan Nigarı alsın.
 
-E y v a z--
+Eyvaz--
 
 Həmin saat yola düşüm,
 Qanad açıb uçum, gedim.
 
-N i g a r, P o l a d, E y v a z--
+Nigar, Polad, Eyvaz--
 
 Zəfər bizim, zəfər bizim olsun, olsun!…
 

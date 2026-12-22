@@ -21,7 +21,7 @@ Nizami
 Təbim qadın deyildir, atəşi özündəndir,
 Bakir ikən o doğur, Məryəm əyarındadır.
 
-N i z a m i
+Nizami
 
 Həyatından bəhs olunarkən göstərildiyi kimi, Nizami, şərqli-qərbli bütün tədqiqatçıların fikrincə, klassik İran ədəbiyyatında sənətin ən yüksək zirvəsinə qalxmış bir ustaddır. O, eşq dastanı ilə poema yazmaqda İslam şərqində tayı-bərabəri olmayan bir şairdir; ədəbiyyatın bu növündəki yaradıcılıq haqqı hər kəs tərəfindən tanınmış böyük sənətkardır.
 

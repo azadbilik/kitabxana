@@ -73,7 +73,7 @@ Ağabəyim Ağa bir müddət başa baxdı.
 
 Sonra Ağabəyim Ağa şamı xacəyə qaytarıb otaqdan birinci çıxdı…
 
-E k r a n d a y a z ı l d ı:
+Ekranda yazıldı:
 
 Ağabəyim Ağa Azərbaycan və fars dillərində şerlər yazaraq Şərqdə məşhur oldu, ömrünün sonlarında tərki–dünya bir həyat sürərək əri Fətəli şahdan üç il əvvəl – 1831-ci ildə İranın Qum şəhərində vəfat etdi.
 

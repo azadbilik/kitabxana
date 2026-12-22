@@ -20,7 +20,7 @@ Danışar səninlə cahan elləri.
 Bu ellərdə olmasa da tərcüman,
 Sənin rumcanı hər kəs anlar əyan.
 
-N i z a m i
+Nizami
 
 Nizaminin baxışlarına uyğun dövlət idarəsini reallaşdıran ideal hökmdar İskəndərdir. Iskəndərin şəxsində Nizami biliyə, hikmətə və sənətə bağlı olan ziyalı bir hökmdar görür. Filosoflar, alimlər və ədiblər tərəfindən əhatə olunmuş bu hökmdarın özü də xarakter (səciyyə), cəsarət və qəhrəmanlığı ilə bərabər, alim, filosof və tədbirli bir insan kimi tanınır. Ona müavinlik edən vəziri Yunanıstanın ən məşhur filosofu Ərəstudur (Aristotel). Sarayında Yunanıstanın bütün tanınmış filosof və alimlərindən təşkil olunmuş Dövlət Şurası tipli yüksək bir məclis vardır. Dövlət işlərinə dair ən köklü məsələlərdə imperator bu məclislə məsləhətləşmələr aparır.
 

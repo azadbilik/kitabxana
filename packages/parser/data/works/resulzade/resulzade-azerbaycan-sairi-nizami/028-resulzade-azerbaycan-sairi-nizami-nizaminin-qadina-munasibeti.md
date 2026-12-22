@@ -18,7 +18,7 @@ Namərd ona derlər ki, onun qayğısı olmaz.
 
 Dünyada nə qədər aslan kimi erkək qadın var,
 Erkək sayılan çoxları var ki, qadındırlar!
-N i z a m i
+Nizami
 
 Dərya qədər əngin və zəngin ilhamının doğurduğu qiymətsiz əsərlərindən Nizaminin yetişdiyi mühit ilə əlaqəsini aydınlaşdırmaq məqsədi ilə seçdiyimiz mövzulardan dörd əvvəlki ilə müqayisədə, bu beşincisinin məsələ ilə birbaşa əlaqədar olmadığı düşünülə bilər. Amma aşağıda görəcəyimiz kimi, “Xəmsə”də bəhs olunan müsbət qadın surətlərinin də hamısı Qafqaz, ya da türk möhürünü daşıyır. Bundan başqa qadınlıq haqqındakı Nizami görüşlərinin də, daha çox Qafqaz və türk dünyasının özünəməxsus həyat tərzi və ənənələrindən mayalandığı da görünməkdədir. Təsvir etdiyi qadın obrazlarından ən qüvvətliləri olan Şirin – erməni, Nüşabə - bərdəli (Azərbaycan), çinli kəniz isə türkdür.
 

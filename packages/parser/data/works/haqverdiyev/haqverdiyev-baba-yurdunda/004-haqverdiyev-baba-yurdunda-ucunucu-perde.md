@@ -273,7 +273,7 @@ Na maz (ciddi). Fikir yeri yoxdur. Düzü, gərək Həsən də, arvadı da və q
 
 **Cahangirağa**. Qovuram, bir də üstündən!
 
-**Namaz** (H ə s ə nə). Çox danışma, çıx çölə, naqqal oğlu naqqal! (Boynundan tutub salır eşiyə, çöldə camaat küyləşir.)
+**Namaz** (Həsənə). Çox danışma, çıx çölə, naqqal oğlu naqqal! (Boynundan tutub salır eşiyə, çöldə camaat küyləşir.)
 
 **Birincikəndli**. Ay camaat, gözünüz aydın olsun, ağa Həsəni iti məsciddən qovan kimi qovdu.
 
@@ -303,13 +303,13 @@ Na maz (orta qapıdan Tubunu çıxardır). Gəl, sən də əriyin dalınca buyur
 
 **İkincikəndli**. Ağamın qayınanası gəldi. Ura...ura!..
 
-Ha m ı. Ura... Ura... ura!
+Hamı. Ura... Ura... ura!
 
 *Uzaqdan alov görünür.*
 
 **Birincikəndli**. Ay uşaqlar, o görünən alov nədir?
 
-**İkincikəndli**. Deyəsən cüvəllağılar H ə s ə nin evinin yandırırlar.
+**İkincikəndli**. Deyəsən cüvəllağılar Həsənin evinin yandırırlar.
 
 **Birincikəndli**. Yaxşı oldu, haqqında oldu. Yellə gələn sellə gedər.
 

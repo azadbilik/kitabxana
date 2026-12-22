@@ -16,7 +16,7 @@ status: DRAFT
 Bismillah ər-Rəhman ər-Rəhim
 Həst kəlid-e dər-e gənc-e həkim
 
-N i z a m i
+Nizami
 
 2263 beytdən ibarət olan bu məsnəvi h. 559-da (m. 1163/4) yazılmışdır. Həmin tarixdə şair hələ çox gənc idi. “Məxzəü-ül-əsrar”ı bitirdiyi zaman Nizaminin 20 yaşlarında olduğu təxmin edilir.
 

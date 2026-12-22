@@ -49,7 +49,7 @@ qorxuram. Sən məni onun qəzəbinə düçar eləmə. Mən də bilirəm ki...
 
 **Fərhad**. Eybi yoxdur, gəlin içəri. (Kəndlilər içəri gəlib, baş əyirlər.) Xoş gördük, lələlərim, xoş gördük! Kefiniz, əhvalınız necədir? (Onlarla əl verir. Əvvəlincikəndli istəyir Fərhadın əlini öpsün, qoymur.)Yox, yox! Razı deyiləm, layiq deyil sənin kimi ağsaqqal kişi əlimdən öpsün. Ala buradan öp. (Üzünü göstərir. Kəndlilər bir-bir onun üzündən öpürlər.) Belə yaxşıdır! Di əyləşin, söhbət eləyək.
 
-**İkincikəndli**. Q u r b a n ın olum, biz ata-babadan ağa qulluğunda oturmağa adət eləməmişik. Bizə izn ver qulluğunuzda duraq.
+**İkincikəndli**. Qurbanın olum, biz ata-babadan ağa qulluğunda oturmağa adət eləməmişik. Bizə izn ver qulluğunuzda duraq.
 
 **Fərhad**. Lələ, qəlyandan, çubuqdan, papirosdan bir şeyə adətkərdəsənmi?
 

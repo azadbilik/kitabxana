@@ -19,7 +19,7 @@ Ondan bir çoq adamların şübhəyə düşmək ehtimalı var. Şübhəsiz, ana 
 
 Ən əvvəl məktəbdən məqsəd yazıb-oqumaqdır ki, ibtidai məktəblər bunun içindir və hər millətin bütün əfradına vacib bir vəzifədir. Nasıl ki, Avropa hökumətləri bunu məcburi bir qanun şəklinə qoymuşlardır. Üç-dörd il zərfində istər qız olsun, istər oğlan olsun ibtidai təhsil görməlidir. Lakin bu məktəblərə gələn çocuqlar əksəriyyətlə fəqir, kasıb çocuqları olur ki, məktəbi ikmal edər-etməz iş arqasınca qoşacaq, özünə bir kəsbü kar arayacaq, atasına yardım edəcək.
 
-Şimdi azacıq yazı-pozu bilməlidir ki, işlərini idarə etməkdə güclük çəkməsin, hər günkü həvadisi anlamaq için bir-iki sətir qəzetə oquya bilsin. Əcəba şu qısaca mə’lumata bu məktəblərdə nail olmaq mümkünmüdür? Ə s l a!..
+Şimdi azacıq yazı-pozu bilməlidir ki, işlərini idarə etməkdə güclük çəkməsin, hər günkü həvadisi anlamaq için bir-iki sətir qəzetə oquya bilsin. Əcəba şu qısaca mə’lumata bu məktəblərdə nail olmaq mümkünmüdür? Əsla!..
 
 Hər gün üç dərs rusca, bir dərs türkcə oqunsa, o yarım-yanlış türkcədən hiç bir fayda hasil olmaz. İki gün içində tamam unutulur gedər. O qarışıq yazılar, o pərişan imlalar, o qəliz kəlmələr ilə əsla bir şey anlaşılmaz.
 

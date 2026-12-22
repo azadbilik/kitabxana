@@ -68,7 +68,7 @@ HacıSəmədağa özü istirahətlə əyləşib, rəiyyəti qapıda iki saat sax
 
 **Musa** (daxil olur). Fərhad! (Gəlir yaxına.) Fərhad, nə olub sənə?
 
-**Fərhad**. M u s a, sənsən? (Əl verir.) Gəl otur görək nə var, nə yox?
+**Fərhad**. Musa, sənsən? (Əl verir.) Gəl otur görək nə var, nə yox?
 
 **Musa** (əyləşir). Gözlərin niyə qızarıb? Deyəsən ağlayıbsan?
 

@@ -28,7 +28,7 @@ status: DRAFT
 
 *Hamısı gedir. Xosrov fikirli gəzişərkən XacəMübarəkə təsadüf edir.*
 
-**Xosrov**. Nə var, X a c ə?
+**Xosrov**. Nə var, Xacə?
 
 **Xosrov**. Çox şey... Vəzirlər şəhərə aclıq salıb, xalq içində üsyan yaratmaq istəyirlər.
 

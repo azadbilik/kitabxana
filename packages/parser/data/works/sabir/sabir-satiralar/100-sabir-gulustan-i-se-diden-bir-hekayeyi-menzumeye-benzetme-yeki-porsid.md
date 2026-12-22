@@ -27,7 +27,7 @@ Gəhi bər təxti-cəbbari nişinim,
 Gəhi dər qürbət əndər ca güzinim.
 Mənü Əbdülhəmid ər zində manim,
 Be cani-millət atəş bərfeşanim.
-T ə r c ü m ə s i:
+Tərcüməsi:
 Biri sordu o oğlu şah olandan
 Ki, ey Əbdülhəmiddən nadan insan!
 Səfarətxanəni sən mənzil etdin,

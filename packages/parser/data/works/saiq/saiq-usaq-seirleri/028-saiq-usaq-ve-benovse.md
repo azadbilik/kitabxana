@@ -14,14 +14,14 @@ status: DRAFT
 ---
 (Ruscadan iqtibas)
 
-U ş a q
+Uşaq
 
 Söylə, söylə, gözəl bənövşəciyim!
 Hələ bağlarda gül, çiçək yox ikən,
 Hamı güldən əzəl, bənövşəciyim,
 Açmısan gül bu bağçalarda nədən?
 
-B ə n ö v ş ə
+Bənövşə
 
 Zinətim yox, nə gizləyim səndən,
 Başqa güllər içində yoxdur adım.

@@ -28,7 +28,7 @@ Bu qüssəni bitirmiş oldum; həmən
 Indi şerin mən girdim meydanına
 Təbil vurdum İskəndərin namına.
 
-N i z a m i
+Nizami
 
 Nizamidən qalan bi miras Şərq ədəbiyyatında mövcud olan bütün janrları əhatə edən 48 min beytdən ibarətdir. Bundan 19 mini şairin nisbətən az məşhur olan “Divan-e əşar”ını (qəzəllər, qəsidələr və başqa parçalar) təşkil edir, qalan 29 min beyt isə kitabımızın bu bölümünün mövzusu olan beş kitaba daxildir.
 

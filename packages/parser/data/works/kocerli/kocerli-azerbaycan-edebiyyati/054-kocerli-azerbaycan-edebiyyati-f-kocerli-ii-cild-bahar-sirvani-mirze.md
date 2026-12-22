@@ -359,7 +359,7 @@ Meyxanəyə Bahar girib "ya sənəm" deyir,
 Zahid girəndə Kəbəyə yüz "la ilah" ilə[14].
 
 [14] Tərcüməsi:
-La ilahə illəllah….--allahdan başqa allah yoxdur…. (Q u r a n ayəsindən).
+La ilahə illəllah….--allahdan başqa allah yoxdur…. (Quran ayəsindən).
 
 Qəzəl:
 

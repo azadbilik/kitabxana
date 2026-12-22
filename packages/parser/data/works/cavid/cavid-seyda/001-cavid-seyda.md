@@ -22,5 +22,5 @@ Roza – Müllerin qızı.
 Mariya – Rozanın anası.
 Mə s ’u d – baş mürəttib.
 Qara Musa – mürəttib.
-Y u s i f – mürəttib.
+Yusif – mürəttib.
 Məzarçı, qara geyimli mələk, sair mürəttiblər, çalğıçılar, polislər və həbsxanə mə’murları...

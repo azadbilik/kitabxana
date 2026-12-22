@@ -36,7 +36,7 @@ Burada bir e'tiraz dərmiyan oluna bilir. İngiltərə hökuməti Türkiyənin �
 
 F a ar s deyir: İn cəridə ke əhle-Qafqas qəraət mikonəd, be lesane-torki mohərrər əst.
 
-T ü r k deyir: Bu cəridə ki, əhli-Qafqas qiraət ediyor, lisani-türki üzrə mühərrərdir.
+Türk deyir: Bu cəridə ki, əhli-Qafqas qiraət ediyor, lisani-türki üzrə mühərrərdir.
 
 İran farslarının qanı türk və fars qanlarından ibarət olduğu kibi, İran türklərinin də qanı eyni-ənasirdən mürəkkəbdir.
 

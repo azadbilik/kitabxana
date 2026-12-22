@@ -130,7 +130,7 @@ kim var?
 
 Musa (çıqar. Tanınmayacaq bir səslə). Kimi istiyorsun?
 
-M ə c i d ə f ə n d i . Əşrəf buraya gəlmədimi?
+Məcid əfəndi . Əşrəf buraya gəlmədimi?
 
 Musa (sükut edər).
 
@@ -142,11 +142,11 @@ Məcid əfəndi (qorqu və hiddətlə). Sağırmısın, yahu? Niçin cəvab verm
 
 Mu s a . Əvət, alçaqca sözləri eşitməmək için sağırım.
 
-Məcid ə f ə n d i . Ah! (Deyə geri çəkilir).
+Məcid əfəndi . Ah! (Deyə geri çəkilir).
 
 Mu s a . Al, İştə sana ən kəskin cəvab! (Dərhal revolverlə köksündən vurur).
 
-M ə c i d ə f ə n d i . Ah, ax... (Deyə arqası üstə düşər).
+Məcid əfəndi . Ah, ax... (Deyə arqası üstə düşər).
 
 Musa (vəhşiyanə). Gəbər!.. Gəbər, alçaq hərif, gəbər!.. Nihayət cəzanı buldun!
 (Müstəhzi). Tək əl işə yaramazmış, tək əldən səs çıqmazmış, öyləmi? (Çılğınca
@@ -192,7 +192,7 @@ dəyməz.
 Musa (gələrək Şeydaya). Xayır! Xayır! Yaşayacaq sənsin, sən... Yalnız xainlər
 gəbərməli, xainlər məhv olmalıdır.
 
-Ə ş r ə f . Nə istiyorsun, yahu, bəndən nə istiyorsun?
+Əşrəf . Nə istiyorsun, yahu, bəndən nə istiyorsun?
 
 Şeyda (ikisinin arasına girər. Istehzalı və məcnunanə bir baqışla Musaya). Çılğın
 hərif, səndəmi şaşırdın! Bəxtiyarların ölməsində, talesizlərin
@@ -263,24 +263,24 @@ Rozanın xəyalı, munis və əfsunkar bir təbəssümlə çəkilib gedər.
 Sür’ətli adımlarla xəyala doğru ilərilər, arqadaşları da kəndini izlər, bu sırada iki polis
 əllərində silah olaraq qoşub gəlirlər.
 
-Bi r i n c i p o l i s . Ey, nə qaçıyorsunuz?
+Birinci polis . Ey, nə qaçıyorsunuz?
 
-İ k i n c i p o l i s . Qımıldanma, dur!
+İkinci polis . Qımıldanma, dur!
 
 Hər üçü durduğu yerdə dona qalır, polislər dərhal üçünün də əllərini kələpçə ilə
 bağlar.
 
-B i r i n c i p o l i s (barmağilə işarət edərək, amiranə). Haydı, buyurun!
+Birinci polis (barmağilə işarət edərək, amiranə). Haydı, buyurun!
 
-İ k i n c i p o l i s . Doğru qaraqola!
+İkinci polis . Doğru qaraqola!
 
 Rəuf. Əfəndim, bizdə silah yoq..
 
 Məs’ud (ciblərini, qoltuqlarını göstərərək). İştə baqa bilirsiniz.
 
-Bi r i n c i p o l i s . Söylənib durmaq fəzlə...
+Birinci polis . Söylənib durmaq fəzlə...
 
-İ k i n c i p o l i s . Haydı, qaraqola!
+İkinci polis . Haydı, qaraqola!
 
 Musa ilə məzarçı da əli bağlı olaraq, digər tərəfdən iki polislə bərabər gəlir, həpsi
 bir yerdə çəkilib gedərlər.

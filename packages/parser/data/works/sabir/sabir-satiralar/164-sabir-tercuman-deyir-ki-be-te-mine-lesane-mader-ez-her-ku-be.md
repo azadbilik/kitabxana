@@ -20,7 +20,7 @@ Millət deyir ki:
 Şəbi-eyd əst, yar əz mən çoğondor poxtə mixahəd,
 Xəyaləş mirəsəd mən gənci-Qarun1 ziri-sər darəm.
 
--T ə r c ü m ə s i:*
+-Tərcüməsi:*
 "Tərcüman" deyir ki:
 Ana dili bu yerdə tə’min edilsin deyə
 Petresburğa alimlər millət göndərsin gərək.

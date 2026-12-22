@@ -14,7 +14,7 @@ status: DRAFT
 *Vaqe olur Hafizə xanımı evində. Bəzəkli bir zal. Rəhim kişi durub Hafizə*
 *xanımın qabağında.*
 
-**Hafizəxanım**. R ə h i m kişi, hesabın hamısını gətiribsənmi?
+**Hafizəxanım**. Rəhim kişi, hesabın hamısını gətiribsənmi?
 
 **Rəhim** (əlini cibinə salır). Bəli, sifariş eləmişdin ki, hər nə mədaxil olsa satım, pulunu gətirim. Mən də satdım. (Pulu çıxarır.)
 
@@ -54,7 +54,7 @@ Gətirdiyi pula bax. Görək, ay qoca qurd! Gələrəm kəndə sənin canın ü�
 
 **Hafizəxanım**. Bu kİmdir yenə? (Gedir qapıya.) Nə deyirsən, ay qarı?
 
-**Şamamacadu**. Q u r b a n ın olum, ay xanım. Allah heç kəsi zəlil eləməsin, uşaqlar, tökülüb dalımca, məni daşlaya-daşlaya gətirib buraya salıblar. Başına dönüm, yorulmuşam, acam, bircə əl böyüklüyü mənə çörək ver, yeyim.
+**Şamamacadu**. Qurbanın olum, ay xanım. Allah heç kəsi zəlil eləməsin, uşaqlar, tökülüb dalımca, məni daşlaya-daşlaya gətirib buraya salıblar. Başına dönüm, yorulmuşam, acam, bircə əl böyüklüyü mənə çörək ver, yeyim.
 
 **Hafizəxanım**. Haralısan, nəçisən?
 

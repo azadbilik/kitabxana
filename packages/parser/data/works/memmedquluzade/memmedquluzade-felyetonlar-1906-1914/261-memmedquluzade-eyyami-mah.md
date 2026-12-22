@@ -17,15 +17,15 @@ Biz müsəlmanlar indiyədək günlərin səadətini və nühusətini istəməmi
 
 Keçək mətləbə.
 
-A y ı n ə v v ə l i n d ə heç bir işə məşğul olmaq olmaz; ondan ötrü ki, bu gün həzrət Xızrın və Zəkəriyyanın duası qəbul olunub və həzrət İdris behiştə daxil olub. Əz həzrət mənqul əst ki, bu gün hər bir kəsə vacibdir ki, yüz on iki rükət namaz qılsın və iki yüz dəfə “inna ənzəlna” oxusun.
+Ayın əvvəlində heçbir işə məşğul olmaq olmaz; ondan ötrü ki, bu gün həzrət Xızrın və Zəkəriyyanın duası qəbul olunub və həzrət İdris behiştə daxil olub. Əz həzrət mənqul əst ki, bu gün hər bir kəsə vacibdir ki, yüz on iki rükət namaz qılsın və iki yüz dəfə “inna ənzəlna” oxusun.
 
-A y ı n i k i s i n d ə həzrət Həvva xəlq olunub və Aşqabadda Molla Xoruzullah mərsiyəxanı müstəbid olmağına görə məsciddən qovublar və indi “Yason” qəhvəxanasında mərsiyə oxuyur. Bu gün heç bir iş görmək cayiz deyil, savayı ondan ki, hər bir müsəlman gərək bu gün yüz on yeddi rükət namaz qılsın.
+Ayın ikisində həzrət Həvva xəlq olunub və Aşqabadda Molla Xoruzullah mərsiyəxanı müstəbid olmağına görə məsciddən qovublar və indi “Yason” qəhvəxanasında mərsiyə oxuyur. Bu gün heç bir iş görmək cayiz deyil, savayı ondan ki, hər bir müsəlman gərək bu gün yüz on yeddi rükət namaz qılsın.
 
-A y ı n ü ç ü n d ə Həvva Ciddəyə nüzul olub və görüb ki, orada Mirzə Ələkbərxan Müfxəmüssəltənə iranlıların tuman-köynəklərini çıxardır və Minada hacıların malını oğurladıb satır və bu bicliklər ilə cəm elədiyi qırx beş min lirə pulu Osmanlı bangına qoyub ki, Məhəmmədəli şaha köməyə gedəndə məşrutəciləri qırmağa məsrəf eləsin. Bugün nəhsdir və heç bir iş görmək olmaz.
+Ayın üçündə Həvva Ciddəyə nüzul olub və görüb ki, orada Mirzə Ələkbərxan Müfxəmüssəltənə iranlıların tuman-köynəklərini çıxardır və Minada hacıların malını oğurladıb satır və bu bicliklər ilə cəm elədiyi qırx beş min lirə pulu Osmanlı bangına qoyub ki, Məhəmmədəli şaha köməyə gedəndə məşrutəciləri qırmağa məsrəf eləsin. Bugün nəhsdir və heç bir iş görmək olmaz.
 
-A y ı n d ö r d ü n d ə Cəbrayıl Nəmrudin minarəsini xarab eləyib və bunun sədəməsində məşriqdən məğribə kimi xəlayiq yuxudan oyanıb və bu gün Şah Əhməd Mirzə başlayıb ağlamağa; müəllimi Smirnov soruşub: “nə istəyirsən, kişmişmi istəyirsən?”. Şah deyib: “Yox, türk qəzeti istəyirəm”. Bu günün dörd yüz rükət namazı var.
+Ayın dördündə Cəbrayıl Nəmrudin minarəsini xarab eləyib və bunun sədəməsində məşriqdən məğribə kimi xəlayiq yuxudan oyanıb və bu gün Şah Əhməd Mirzə başlayıb ağlamağa; müəllimi Smirnov soruşub: “nə istəyirsən, kişmişmi istəyirsən?”. Şah deyib: “Yox, türk qəzeti istəyirəm”. Bu günün dörd yüz rükət namazı var.
 
-A y ı n b e ş i n d ə həzrət Musa Qülzüm dəryasından keçib və bu gün Qabil məlun anadan olub və “ruzinəhs əst və müvafiqi nücum hiç kar ixtiyar mümkün nist”. Bugün evdən eşiyə çıxmaq olmaz və padşah yanına getmək olmaz; və bu gün Kars nayibi Mirzə Həmid və onun fərraşı Əbdürrəhman Gur Kars mahalına çıxıb İran fəqir-füqərasından zornan köhnə fitrə pullarını alıblar. Bugün lazımdır yüz on iki rükət nafilə namazı qılmaq hər dəfə fatihədən sonra otuz altı dəfə “qul ya eyyuhəl kafirun” surəsini oxumaq və “bəd əz həmd-surə həzar dəfə qül hüvəllahü əhəd bəxanəd”.
+Ayın beşində həzrət Musa Qülzüm dəryasından keçib və bu gün Qabil məlun anadan olub və “ruzinəhs əst və müvafiqi nücum hiç kar ixtiyar mümkün nist”. Bugün evdən eşiyə çıxmaq olmaz və padşah yanına getmək olmaz; və bu gün Kars nayibi Mirzə Həmid və onun fərraşı Əbdürrəhman Gur Kars mahalına çıxıb İran fəqir-füqərasından zornan köhnə fitrə pullarını alıblar. Bugün lazımdır yüz on iki rükət nafilə namazı qılmaq hər dəfə fatihədən sonra otuz altı dəfə “qul ya eyyuhəl kafirun” surəsini oxumaq və “bəd əz həmd-surə həzar dəfə qül hüvəllahü əhəd bəxanəd”.
 
 *Molla Nəsrəddin*
 

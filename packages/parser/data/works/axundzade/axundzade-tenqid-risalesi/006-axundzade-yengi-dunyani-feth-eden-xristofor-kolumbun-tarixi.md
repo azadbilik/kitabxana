@@ -99,11 +99,11 @@ Beşinci fəsil
 
 ### Təsəvvür yaradan səbəblər
 
-B i r i n c i: Xristofor Kolumb deyirdi ki, Yer kürəvi şəkildədir. Beləliklə, Şərqdən Qərbə qədər olan uzun yolu keçib getmək mümkündür. Betlimos qanununa görə o, bu fikrə gəldi ki, Yer kürəsinin ortasında bir mehvər vardır. Elə fərz edək ki, Şərq ilə Qərb arasındakı məsafə iyirmi dörd saatlıq bir yoldur və hər saat da otuz dərəcədən ibarətdir. Keçmiş alimlər on beş saatlıq məsafəni tə’yin edərək yer üzünün qalan hissəsini bilməmişdilər. Portuqaliyalılar axır vaxtlar Azor adalarını və Əhfər boğazını fəth etməklə, guya bir saatlıq məsafəni də kəşf etmişdilər. Beləliklə, səkkiz saatlıq məsafə, yə’ni yerin üçdə biri hələ mə’lum deyildir.
+Birinci: Xristofor Kolumb deyirdi ki, Yer kürəvi şəkildədir. Beləliklə, Şərqdən Qərbə qədər olan uzun yolu keçib getmək mümkündür. Betlimos qanununa görə o, bu fikrə gəldi ki, Yer kürəsinin ortasında bir mehvər vardır. Elə fərz edək ki, Şərq ilə Qərb arasındakı məsafə iyirmi dörd saatlıq bir yoldur və hər saat da otuz dərəcədən ibarətdir. Keçmiş alimlər on beş saatlıq məsafəni tə’yin edərək yer üzünün qalan hissəsini bilməmişdilər. Portuqaliyalılar axır vaxtlar Azor adalarını və Əhfər boğazını fəth etməklə, guya bir saatlıq məsafəni də kəşf etmişdilər. Beləliklə, səkkiz saatlıq məsafə, yə’ni yerin üçdə biri hələ mə’lum deyildir.
 
-İ k i n c i: Kolumb okeanın bir bu qədər geniş, okeanın bu tərəfi ilə o biri tərəfi arasındakı məsafənin keçilməz dərəcədə çox olduğunu güman etməyən alimlərin əsərlərini düzgün hesab edirdi. O deyirdi ki, alim Aristotel də bu fikri təsdiq edib demişdir ki, Yer kürəsinin ortasından kəmər kimi uzanan Sakit okeanın bu tərəfindən o tərəfinə keçmək mümkündür.
+İkinci: Kolumb okeanın bir bu qədər geniş, okeanın bu tərəfi ilə o biri tərəfi arasındakı məsafənin keçilməz dərəcədə çox olduğunu güman etməyən alimlərin əsərlərini düzgün hesab edirdi. O deyirdi ki, alim Aristotel də bu fikri təsdiq edib demişdir ki, Yer kürəsinin ortasından kəmər kimi uzanan Sakit okeanın bu tərəfindən o tərəfinə keçmək mümkündür.
 
-Ü ç ü n c ü: Kolumb bu fikirdə idi ki, Qərb tərəfdə guya adalar və dağlar görən bə’zi adamların yazıları da onun mülahizələrinə qüvvət verir. Bu dəlillər günü-gündən onun fikrini qüvvətləndirirdi. O, öz sözünün doğruluğuna o qədər inanırdı ki, elə bil namə’lum qit’əni gözü qabağında görürdü. Onun bu qənaəti bə’zən öz fikrini sübut üçün ayrı-ayrı şəxslərlə apardığı danışıqlarda da görünürdü.
+Üçüncü: Kolumb bu fikirdə idi ki, Qərb tərəfdə guya adalar və dağlar görən bə’zi adamların yazıları da onun mülahizələrinə qüvvət verir. Bu dəlillər günü-gündən onun fikrini qüvvətləndirirdi. O, öz sözünün doğruluğuna o qədər inanırdı ki, elə bil namə’lum qit’əni gözü qabağında görürdü. Onun bu qənaəti bə’zən öz fikrini sübut üçün ayrı-ayrı şəxslərlə apardığı danışıqlarda da görünürdü.
 
 Altıncı fəsil
 

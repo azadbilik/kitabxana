@@ -13,91 +13,91 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eah%20Abbas%20v%C9%99%20Xur%C5%9Fid%20Banu%2FBirinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-B i r m e ş ə d ə vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. O d u n ç u öz i k i o ğ l u ilə odun yığırlar.
+Bir meşədə vaqe olur. Müqəddimə çalındıqdan sonra pərdə qalxır. O d u n ç u öz i k i o ğ l u ilə odun yığırlar.
 
-O d u n ç u (rast üstə)--
+Odunçu (rast üstə)--
 
 Məsəl vardır deyərlər ki,
 Çəkən zəhmət yeyər balı;
 Çəkib zəhmət, nə bal gördüm,
 Nə oldum eyşdən hali.
 
-(M u s i q i)
+(Musiqi)
 
 Bu nə gündür, nə dirlikdir
 Ki, heç bir istirahət yox;
 Pulum yoxdur, malım yoxdur,
 Evim bomboş, içi xali.
 
-(M u s i q i)
+(Musiqi)
 
-B i r i n c i o ğ l u--
+Birinci oğlu--
 
 Nə bədbəxtin biriymişsən,
 Bizi həm eylədin bədbəxt;
 Nə busət basmış hər yanı,
 Məişətmiz keçir çox səxt;
 
-(M u s i q i)
+(Musiqi)
 
-İ k i n c i o ğ l u--
+İkinci oğlu--
 
 Bizi insan bilən yoxdur,
 Deyən yoxdur ki, kimsən sən;
 Nə zillətdir, nə möhnətdir,
 Buna bais, bəli, sənsən!
 
-(M u s i q i)
+(Musiqi)
 
-İ k i s i b i r y e r d ə--
+İkisi biryerdə--
 
 Neçün oldun odunçu sən?
 
-(M u s i q i)
+(Musiqi)
 
-O d u n ç u--
+Odunçu--
 
 Kim? Mən?
 
-O ğ l a n l a r ı--
+Oğlanları--
 
 Bəli, sən!
 
-O d u n ç u--
+Odunçu--
 
 Babam kimmiş?
 
-O ğ l a n l a r ı--
+Oğlanları--
 
 Odunçuymuş!
 
-O d u n ç u--
+Odunçu--
 
 Atam kimmiş?
 
-O ğ l a n l a r ı--
+Oğlanları--
 
 Odunçuymuş!
 
-O d u n ç u--
+Odunçu--
 
 Özüm kiməm?
 
-O ğ l a n l a r ı--
+Oğlanları--
 
 Odunçusan!
 
-O d u n ç u v ə o ğ l a n l a r ı (bir yerdə)--
+Odunçu və oğlanları (bir yerdə)--
 
 Biz, siz!
 
-O d u n ç u--
+Odunçu--
 
 Siz də odunçu oğlu odunçusunuz!
 
-(M u s i q i: təsnif)
+(Musiqi: təsnif)
 
-Ü ç ü b i r y e r d ə--
+Üçü biryerdə--
 
 Gündə odun yığmaq oldu bizə sənət,
 Özgə çəkir ləzzət, qaldı bizə möhnət.
@@ -109,37 +109,37 @@ Musiqinin üsuluna (taktına) müvafiq odun yarırlar və balta endikcə "hey!" 
 Gündə odun yığmaq oldu bizə sənət (və ilaxır).
 Ay, hay … odunçuluq oldu bizə sənət!
 
-Baltaları yerə qoyub, hərəsi bir yerə yıxılıb yatırlar. Musiqi çalır. Pərdə dalından X u r ş i d oxuyur.
+Baltaları yerə qoyub, hərəsi bir yerə yıxılıb yatırlar. Musiqi çalır. Pərdə dalından Xurşid oxuyur.
 
-X u r ş i d (bayatı üstə)--
+Xurşid (bayatı üstə)--
 
 Yaz gəldi, gül açıldı,
 Çəmən, çölə saçıldı;
 Könlümdəki yaram da
 Qızıl gül tək açıldı.
 
-M u s i q i. X u r ş i d səhnəyə gəlir.
+Musiqi. Xurşid səhnəyə gəlir.
 
 Bülbül oxur nəvasın,
 Nəğməsini nəvasın;
 Kimdən sorum, ay allah!
 Mən dərdimin dəvasın.
 
-Musiqi çalır. X u r ş i d oynayır. Bəədə o d u n ç u v ə o ğ l a n l a r ı oyanırlar.
+Musiqi çalır. Xurşid oynayır. Bəədə odunçu və oğlanları oyanırlar.
 
-O d u n ç u (şur üstə)--
+Odunçu (şur üstə)--
 
 Xurşid, nə xürrəmsən, guya ki, qəmin yoxdur.
 
-B i r i n c i o ğ l u--
+Birinci oğlu--
 
 Xurşid nə bilsin ki, qəm-qüssə nədir?
 
-İ k i n c i o ğ l u--
+İkinci oğlu--
 
 Toxdur. Ac olsa bilərdi ki, dərd və qəmimiz çoxdur.
 
-X u r ş i d (səmayi-şams üstə)--
+Xurşid (səmayi-şams üstə)--
 
 Qəm nədir, qüssə nədir, bil ki, xəbərdarəm mən,
 Nəyə lazımdır olaq dərd-qəmin həmmali;
@@ -147,7 +147,7 @@ Halbuki xaliqi-sübhan yaradıbdırsa qəmi,
 Onu rəf etməyə də həqq yaradıb bir hali;
 İstiqaməqdir adı ol halın.
 
-O d u n ç u v ə o ğ l a n l a r ı (təsnif üstə)--
+Odunçu və oğlanları (təsnif üstə)--
 
 Pəh, pəh, pəh!…
 Günüz axşama qədər işliyirik heyvan tək, (2 dəfə)
@@ -156,55 +156,55 @@ Hər səhər hey, hər səhər hey, hər səhər hey!…
 Çü, çüçü, çüçü, tokkuşçu!
 Belədir dirliyimiz, belədir dirliyimiz!
 
-(M u s i q i)
+(Musiqi)
 
-X u r ş i d (şur üstə)--Eşitməyibsinizmi ki, bir nəfər odunçu Hatəmi-Taiyə nə dedi?
+Xurşid (şur üstə)--Eşitməyibsinizmi ki, bir nəfər odunçu Hatəmi-Taiyə nə dedi?
 
-(T ə s n i f)
+(Təsnif)
 
 Hər ke nan əz əməli-xiş xorəd,
 
-(M u s i q i)
+(Musiqi)
 
 Hər ke nan əz əməli-xiş xorəd,
 Minnət əz Hatəmi-Tai nəbərəd!
 
-(M u s i q i)
+(Musiqi)
 
 Minnət əz Hatəmi-Tai nə bərəd!
 
-H a m ı s ı b i r y e r d ə--
+Hamısı biryerdə--
 
 Hər ke nan əz əməli-xiş xorəd (2 dəfə)
 Minnət əz Hatəmi-Tai nə bərəd! (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Şeypur səsi gəlir; bunlar qorxu ilə qulaq asırlar.
 
-B i r i n c i o ğ l a n (qışqırır)--
+Birinci oğlan (qışqırır)--
 
 Durun qaçaq, yəqin padşah ova çıxıbdır!
 
-X u r ş i d--
+Xurşid--
 
 Qorxmayın, dayanın görək.
 
 (Yenə şeypur.)
 
-O ğ l a n l a r--
+Oğlanlar--
 
 Vallah, durun qaçaq, bizi öldürərlər!
 
-X u r ş i d--
+Xurşid--
 
 Heç qorxmayın və dayanın!
 
-Marş səsi gəlir, qoşun əhli cərgə ilə girib düzülür. Ş a h A b b a s daxil olur. Bu əsnada qoşun və sair əyan oxuyurlar:
+Marş səsi gəlir, qoşun əhli cərgə ilə girib düzülür. Şah Abbas daxil olur. Bu əsnada qoşun və sair əyan oxuyurlar:
 
-(M a r ş)
+(Marş)
 
-H a m ı--
+Hamı--
 
 Çox ömr etsin bu şahımız,
 Dadına yetsin allahımız.
@@ -214,9 +214,9 @@ Ey padşah, sən çox yaşa, (2 dəfə)
 Sən çün ədalət padşahısan,
 Bizlərə, ey şah, eylə mərhəmət!
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h A b b a s--
+Şah Abbas--
 
 Əsgərlərim, çox razıyam, (vəzirə)
 Məndən cəmi qoşun əhlinə razılıq et.
@@ -227,97 +227,97 @@ Ta heç kəs heç bir kəsi
 Zalimlərə zülm eylərəm,
 Qoy cümlə bilsin bu əmrimi.
 
-H a m ı--
+Hamı--
 
 Yaşasın padşah! (səkkiz dəfə)
 
-M u s i q i. Qoşun çadır qurmağa məşğul olur.
+Musiqi. Qoşun çadır qurmağa məşğul olur.
 
-Ş a h A b b a s (Xurşidə baxır. Rast üstə.)--
+Şah Abbas (Xurşidə baxır. Rast üstə.)--
 
 O qız kimdir?
 
-V ə z i r--
+Vəzir--
 
 Odunçudur!
 
-Ş a h--
+Şah--
 
 Ağıllıdır, yəqin o qız, özü də çox gözəl qızdır.
 Nə dersən, bax: hərəmxanə eylər bunu qəbul, ya yox?
 
-V ə z i r--
+Vəzir--
 
 Əgər iradəyi-şahanə iqtiza etsə,
 Kimin sözü ola bilər.
 
-Ş a h (təsnif üstə)--
+Şah (təsnif üstə)--
 
 Yəqin o şəxs atasıdır,
 Çağır onu gəlsin!
 
-M u s i q i. V ə z i r odunçuya tərəf gedir.
+Musiqi. Vəzir odunçuya tərəf gedir.
 
-V ə z i r (rast)--
+Vəzir (rast)--
 
 Ey şəxs, səni padşah
 Çağırır, irəli gəl!
 
-M u s i q i--odunçu gəlir; odunçunun oğlanları qorxularından bərk titrəyirlər.
+Musiqi--odunçu gəlir; odunçunun oğlanları qorxularından bərk titrəyirlər.
 
-B i r i n c i o ğ l a n (ağlamsınaraq)--Dedim sizə durun qaçaq!
+Birinci oğlan (ağlamsınaraq)--Dedim sizə durun qaçaq!
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h (odunçuya)--Sən kimsən və nəçisən?
-O d u n ç u--Padşah sağ olsun, sənin nökərin odunçudur!
-Ş a h--O qız sənin nəyindir?
-O d u n ç u--Kənizin mənim evladımdır.
+Şah (odunçuya)--Sən kimsən və nəçisən?
+Odunçu--Padşah sağ olsun, sənin nökərin odunçudur!
+Şah--O qız sənin nəyindir?
+Odunçu--Kənizin mənim evladımdır.
 
-Ş a h (təsnif)--
+Şah (təsnif)--
 
 Sənin qızın, razısanmı, mənə hərəm olsun?
 
-(M u s i q i)
+(Musiqi)
 
 Tez söylə!
 
-O d u n ç u (rast)--
+Odunçu (rast)--
 
 Padşah, əgər öldürtməliyəmsə öldürt!
 
-Ş a h--Eşit, gör nə deyirəm? Sənin qızını: almaq istəyirəm, nə deyirsən, razısanmı?
-O d u n ç u--Buyur boynumu vursunlar, günahım varsa sən yaxşı bilirsən.
-Ş a h--Nə axmaq kişidir.
-V ə z i r--A kişi, padşahın iradəsi budur ki, sənin qızını alsın, razısanmı? Söylə!
-O d u n ç u--Əşhədən-la-ilahi-illəllah və əşhəd….
-Ş a h--Burax bu divanəni, oğlanlarını buraya çağır?
+Şah--Eşit, gör nə deyirəm? Sənin qızını: almaq istəyirəm, nə deyirsən, razısanmı?
+Odunçu--Buyur boynumu vursunlar, günahım varsa sən yaxşı bilirsən.
+Şah--Nə axmaq kişidir.
+Vəzir--A kişi, padşahın iradəsi budur ki, sənin qızını alsın, razısanmı? Söylə!
+Odunçu--Əşhədən-la-ilahi-illəllah və əşhəd….
+Şah--Burax bu divanəni, oğlanlarını buraya çağır?
 
-M u s i q i. V ə z i r gedir.
+Musiqi. Vəzir gedir.
 
-V ə z i r--Gəliniz padşahın hüzuruna!
+Vəzir--Gəliniz padşahın hüzuruna!
 
 O ğ l a n l a r i k i s i d ə (ağlaşıb qışqırırlar)--Axı bizim günahımız nədir; bizi öldürürsünüz?! Padşah, bizi başına çevir, öldürmə! Padşah, qurban olaq, bizi öldürmə!
 
-Ş a h (qeyz ilə)--
+Şah (qeyz ilə)--
 
 Qoy dursun! Çağır gəlsin qızı!
 
-Q ı z ı çağırır. M u s i q i.
+Qızı çağırır. Musiqi.
 
-Ş a h (qıza)--
+Şah (qıza)--
 
 İradəm var səni almaq,
 Hərəmlər içrə yer tutmaq,
 Sənə layiq görülsə gər,
 Ona razı olarsanmı?
 
-X u r ş i d (kamali-çürət ilə)--Yox!…
-Ş a h (böyük qeyz ilə)--Cəllad!…
+Xurşid (kamali-çürət ilə)--Yox!…
+Şah (böyük qeyz ilə)--Cəllad!…
 
-C ə l l a d gəlib qılıncı siyirib hazır durur. O d u n ç u və o ğ l a n l a r ı bir-birindən tutub, bərk titrəyirlər. H a m ı sakitdir. X u r ş i d kamali-çürət ilə p a d ş a h a baxır, musiqi çalır.
+Cəllad gəlib qılıncı siyirib hazır durur. Odunçu və oğlanları bir-birindən tutub, bərk titrəyirlər. Hamı sakitdir. Xurşid kamali-çürət ilə padşaha baxır, musiqi çalır.
 
-V ə z i r (padşaha xitabən, bayatı-şiraz)--
+Vəzir (padşaha xitabən, bayatı-şiraz)--
 
 Sən şüçaətdə və qüvvətdə ki, məşhuri-cahansan,
 Həm ədalətdə də, söz yox buna, mərufi-zamansan!
@@ -326,108 +326,108 @@ Cürət etməz ola bir kimsə müxalif əmrin.
 Lakin, ey şah, azalmaz zərrə qədər şanın gər
 Dinləsən sən bu qocalmış vəzirin nitqin əgər!
 
-Ş a h--Söylə görək!
+Şah--Söylə görək!
 
-V ə z i r--
+Vəzir--
 
 Bu qızın cürət ilə yox deməyi heyrətimə oldu səbəb;
 Bir soraq ki, səbəbi-yox deməyə nəydi əcəb!
 
-Ş a h --Bil görək!
+Şah --Bil görək!
 
-V ə z i r--
+Vəzir--
 
 Söylə, doxtər, necə cürət edibən yox dedin!
 Padşahın bu sualını belə rədd etdin!
 Şübhəsizdir ki, səbəb var sənin cürətinə;
 Söylə sən ol səbəbi qıyma, qızım, gəl özünə!
 
-(M u s i q i)
+(Musiqi)
 
-X u r ş i d (təsnif)--
+Xurşid (təsnif)--
 
 Cürətimin sirrini mən söyləyim, bil, ey vəzir! (2 dəfə)
 Ta ki, olsun, ta ki, olsun qoy əyan dil, ey vəzir! (2 dəfə)
 Heç bilirmi bir peşə padişahın, ey vəzir! (2 dəfə)
 Gər peşəsi olmasa, bil, getmərəm mən heç kəsə. (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Bil ki, insanın əgər ki, heç bir peşəsi olmasa, (2 dəfə)
 Dar dünyada yaşamaq olur müşkül, ey vəzir! (2 dəfə)
 Heç bilirmi bir peşə padşahın, ey vəzir! (2 dəfə)
 Gər peşəsi olmasa, bil, getmərəm mən heç kəsə. (2 dəfə)
 
-H a m ı (qızdan başqa)--
+Hamı (qızdan başqa)--
 
 Padşaha heç yararmı olsun onun peşəsi,
 Bunca dövlət tam onundur, həm doludur xəznəsi!
 
-X u r ş i d--
+Xurşid--
 
 Xah gədadır, xan, bəydir, padşahdır hamısı,
 Olmalıdırlar hərəsi bir peşənin sahibi!
 
-M u s i q i. P a d ş a h fikrə gedir.
+Musiqi. Padşah fikrə gedir.
 
-Ş a h (rast üstə)--Bu söz mənə xoş gəldi. Nə dersən, vəzir, yararmı ki, mən də bir peşə sahibi olam?
-V ə z i r--Padşah cağ olsun! Əgər sən bir sənət və peşə bilsən, sənin şanın daha da uca olar!
-Ş a h--Ey ağıllı qız, gəl yanıma (gəlir, əlini onun çiyninə qoyur. Odunçu və oğlanları sevindiklərindən ağlayırlar); vəzir, mənimçin hansı peşəni məsləhət görürsən?
-V ə z i r--Padşah sağ olsun! Keçəçilik sənəti çox yarar sənətdir.
-Ş a h--Əmr olunsun bir keçəçi ustadı gəlib, məni bu sənətə öyrətsin; (qıza) indi sən mənə gələrsənmi?
-X u r ş i d--Bəli!
-V ə z i r--Padşahım, təzə sanətin mübarək olsun!
-H a m ı--Mübarək olsun, mübarək olsun!
+Şah (rast üstə)--Bu söz mənə xoş gəldi. Nə dersən, vəzir, yararmı ki, mən də bir peşə sahibi olam?
+Vəzir--Padşah cağ olsun! Əgər sən bir sənət və peşə bilsən, sənin şanın daha da uca olar!
+Şah--Ey ağıllı qız, gəl yanıma (gəlir, əlini onun çiyninə qoyur. Odunçu və oğlanları sevindiklərindən ağlayırlar); vəzir, mənimçin hansı peşəni məsləhət görürsən?
+Vəzir--Padşah sağ olsun! Keçəçilik sənəti çox yarar sənətdir.
+Şah--Əmr olunsun bir keçəçi ustadı gəlib, məni bu sənətə öyrətsin; (qıza) indi sən mənə gələrsənmi?
+Xurşid--Bəli!
+Vəzir--Padşahım, təzə sanətin mübarək olsun!
+Hamı--Mübarək olsun, mübarək olsun!
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h (təsnif)--
-
-Yəqin mənim bu peşəmdən camaata nəf var!
-
-H a m ı--Yəqin elədir!
-
-Ş a h--
+Şah (təsnif)--
 
 Yəqin mənim bu peşəmdən camaata nəf var!
 
-H a m ı--Yəqin elədir!
+Hamı--Yəqin elədir!
 
-Ş a h--
+Şah--
+
+Yəqin mənim bu peşəmdən camaata nəf var!
+
+Hamı--Yəqin elədir!
+
+Şah--
 
 Keçəçilik edərəm mən, keçəçi şah ollam (2 dəfə)
 
-H a m ı--
+Hamı--
 
 Artar sənin qədrin,
 Baqi qalar əsərin!
 
-Ş a h--
+Şah--
 
 Keçəçilik edərəm mən, keçəçi şah ollam (2 dəfə)
 
-H a m ı--
+Hamı--
 
 Yaşa, yaşa, yaşa, şahım, ədalətin vardır. (2 dəfə)
 Odunçu qız sözü ilə sən olmusan keçəçi. (2 dəfə)
 
-X u r ş i d--
+Xurşid--
 
 Ey … allah eylər, allah eylər,
 Biləsən sən, biləsən sən
 Səmərin bu peşənin.
 
-H a m ı--
+Hamı--
 
 Çox yaşa bizim şahımız!
 Qalmasın yerdə ahımız!
 
-Ş a h--
+Şah--
 
 Keçəçilik edərəm mən, keçəçi şah ollam (2 dəfə)
 
-H a m ı--Keçəçilik peşəsindən camaata nəf var!
-Ş a h v ə q ı z--Var! (Zəngülə)
-H a m ı--Var!
+Hamı--Keçəçilik peşəsindən camaata nəf var!
+Şah və qız--Var! (Zəngülə)
+Hamı--Var!
 
 PƏRDƏ

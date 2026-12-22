@@ -17,17 +17,17 @@ Burada mən dəxi bir müqəddimə söyləyəcəyəm. 1-2 gün bundan əvvəl m�
 
 “Canım, keçən səfər sən nə yazmışdın ki, Rəşid bəy ona böylə cavab verir?” Mən dedim ki, əvvəla Rəşid bəy mənə cavab yazma, yıbdır; o mənim məqaləmdən haşiyə çıxır və saniyən, keçən səfər mən yazmışdım ki, “məktəblərimizdə rus dilini üsuli-təbii ilə tədris etmək lazımdır”. Rəfiqim sordu: “Sən yazmışdınmı ki, tazə dil tutan uşaqlarımıza rus dili öyrətmək lazımdır?”.
 
-M ə n – Əstəğfürullah, Allaha şükür, hələ ki məndə bir cünunluq nişanəsi yoxdur.
+Mən – Əstəğfürullah, Allaha şükür, hələ ki məndə bir cünunluq nişanəsi yoxdur.
 
-R ə f i q i m – Bəs, nə üçün Rəşid bəy cənabları sənə və yaxud haşiyə olmaq üzrə yazır ki, tazə dil tutan uşaqlara üsuli-təbii ilə dil öyrətmək olmaz?!
+Rəfiqim – Bəs, nə üçün Rəşid bəy cənabları sənə və yaxud haşiyə olmaq üzrə yazır ki, tazə dil tutan uşaqlara üsuli-təbii ilə dil öyrətmək olmaz?!
 
-M ə n – Mən də təəccüb edirəm.
+Mən – Mən də təəccüb edirəm.
 
-R ə f i q i m – Sən yazmışdın ki, bütün elmləri rus dilində oxumaq lazımdır?
+Rəfiqim – Sən yazmışdın ki, bütün elmləri rus dilində oxumaq lazımdır?
 
-M ə n – Əstəğfürullah! Canım, sən məni kim hesab edirsən, mənim haqqımda bu suzən yararmı?
+Mən – Əstəğfürullah! Canım, sən məni kim hesab edirsən, mənim haqqımda bu suzən yararmı?
 
-R ə f i q i m – Canım, nə üçün Rəşid bəy əfəndi sənə cavab və ya haşiyə olaraq yazır ki, sair elmləri biz öz ana dilimizdə oxumalıyıq?
+Rəfiqim – Canım, nə üçün Rəşid bəy əfəndi sənə cavab və ya haşiyə olaraq yazır ki, sair elmləri biz öz ana dilimizdə oxumalıyıq?
 
 Bəli, mən rəfiqimin bu sözlərindən kəmal-yəs və kədərlə anladım ki, Rəşid bəy əfəndinin məni incitməyəcək bir tərzdə yazılmış olan haşiyəsini oxuyan kəslər, mənim haqqımda bir çox suzənlərdə bulunacaqdırlar. Qərəz... indi keçək Rəşid bəyin haşiyəsinə.
 

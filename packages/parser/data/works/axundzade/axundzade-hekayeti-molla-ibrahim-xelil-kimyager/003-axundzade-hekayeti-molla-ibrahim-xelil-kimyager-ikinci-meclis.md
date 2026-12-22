@@ -72,4 +72,4 @@ Molla Həmid: (qəhqəhə ilə) Xa-xa-xa-xa-xa-xa! Bəli, bu sualı etməyə haq
 
 Nuxulular: (təəccüb üzü ilə) Allahü əkbər... Sübhanallah...
 
-P ə r d ə s a l ı n ı r.
+Pərdəsalınır.

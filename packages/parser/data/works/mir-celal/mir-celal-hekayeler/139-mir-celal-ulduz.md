@@ -250,7 +250,7 @@ Müntəzir dayanıb tamaşa edən Ulduz yoldaşlarına baxdı və başını aşa
 
 – Ata, mən işləyirəm axı!
 
-– S ə n in işləməyin mənə lazım deyil! Dur, çıxaq gedək!
+– Sənin işləməyin mənə lazım deyil! Dur, çıxaq gedək!
 
 Ulduz bu dəfə çox səbir və təmkinlə nə isə demək istəyirdi, uşaqlardan kim isə dilləndi:
 

@@ -19,38 +19,38 @@ thumb
 
 ## İştirak edənlər
 
-Q o c a B a x ş ı – köhnə işçi
-G ə n c B a x ş ı – komsomolçu
-G ə n c S o n a – komsomolçu qız
-S a l a m o v Ə m i r a s l a n b ə y – mədən sahibi
-A ğ a y a r – onun əlaltısı
-B a h a d ı r b ə y – millətçi intelligent
-A ğ a m y a n – erməni kapitalisti, mədən sahibi
-H a y k a z – onun oğlu, zabit məktəbi tələbəsi
-Q u b e r n a t o r – Bakı general-qubernatoru
+Qoca Baxşı – köhnə işçi
+Gənc Baxşı – komsomolçu
+Gənc Sona – komsomolçu qız
+Salamov Əmiraslanbəy – mədən sahibi
+Ağayar – onun əlaltısı
+Bahadır bəy – millətçi intelligent
+Ağamyan – erməni kapitalisti, mədən sahibi
+Haykaz – onun oğlu, zabit məktəbi tələbəsi
+Qubernator – Bakı general-qubernatoru
 M a r i y a T i m o f e y e v n a – onun arvadı
-A l l a h v e r d i Ə s r i y a n – Qarabağ kəndlisi (erməni)
-N a b a t – onun arvadı
-E y v a z – onun oğlu, inqilabçı-işçi
-S o n a – Allahverdinin qızı
-I m a m v e r d i – Qarabağ kəndlisi (azərbaycanlı)
-G ü l s ü n – onun arvadı*
-B a x ş ı – onun oğlu
-V o l o d y a – inqilabçı-işçi
-İ s a k
-A r ş a k
-A r a m
-M u r a d,
+Allahverdi Əsri yan – Qarabağ kəndlisi (erməni)
+Nabat – onun arvadı
+Eyvaz – onun oğlu, inqilabçı-işçi
+Sona – Allahverdinin qızı
+Imam verdi – Qarabağ kəndlisi (azərbaycanlı)
+Gülsün – onun arvadı*
+Baxşı – onun oğlu
+Volodya – inqilabçı-işçi
+İsak
+Arşak
+Aram
+Murad,
 M a k s i m o v işçilər
-B a x m e t y e v
-İ ş ç i S ə m ə d
-K a r a p e t
-A x u n d
-K e ş i ş
-P o l i s m e y s t e r
-Q r a d o n a ç a l n i k
-K ö m ə k ç i – Qarabağ uryadniki
-M ə h k ə m ə s ə d r i
-P r o k u r o r
-M ə h k ə m ə p r i s t a v ı
+Baxmetyev
+İşçi Səməd
+Karapet
+Axund
+Keşiş
+Polismeyster
+Qradonaçalnik
+Köməkçi – Qarabağ uryadniki
+Məhkəmə sədri
+Prokuror
+Məhkəmə pristavı
 İşçilər, kəndlilər, qadınlar, kazaklar, zabitlər, qorodovoylar, uşaqlar.

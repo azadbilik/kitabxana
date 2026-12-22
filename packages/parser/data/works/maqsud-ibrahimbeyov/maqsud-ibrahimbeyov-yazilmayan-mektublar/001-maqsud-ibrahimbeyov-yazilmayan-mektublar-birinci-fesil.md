@@ -231,7 +231,7 @@ Heç kəs yoxdu... Səhnədə təkcə mənəm, bir də orkestr. Bir səslə, bir
 
 “Bilirsən nə var? Rədd ol! Sənin inanıb-inanmamağının mənə heç bir isti-soyuğu yoxdur!..” Ona baxa-baxa elə belə, başımı tərpətdim, məhrəbanı və köynəyimi götürüb duşxanaya getdim. Elə tərləmişdim ki, bütün paltarlarım canıma yapışmışdı. Yenə də isti su yoxdur. Yuyunub, paltarımı dəyişdim, özümə gəldim – sən demə, rahatlanıb özünə gəlməsi üçün insana çox şey lazım deyilmiş. Adil duşxananın qapısını açıb məni çağırdı:
 
-P ü p i t r – üzərinə not və kitab qoymaq üçün ştativ – Nə oldu, yatıbsan? Bizim keçmiş qonşumuz, deyəsən, yaxşı adam imiş... Tez gedək, Seymur işləri korlamasa yaxşıdır.
+Püpitr – üzərinə not və kitab qoymaq üçün ştativ – Nə oldu, yatıbsan? Bizim keçmiş qonşumuz, deyəsən, yaxşı adam imiş... Tez gedək, Seymur işləri korlamasa yaxşıdır.
 
 – Yox, Seymur işləri korlamaz; elə bil min kilometrlik məsafədən iy çəkir, nəyin sərfəli olub-olmamasını həssaslıqla duyur. Həm öz xeyrinə, həm də bizim hamımızın xeyrinə; guya qonağa könülsüz qulaq asır, amma əslində bircə kəlməni, bircə sözü belə ötürməz...
 

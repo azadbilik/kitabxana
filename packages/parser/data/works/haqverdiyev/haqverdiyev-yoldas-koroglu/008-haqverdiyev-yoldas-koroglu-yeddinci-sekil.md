@@ -50,7 +50,7 @@ Komandan (telefonla). Deyirsən üsyançıların hesabı gəldikcə azalır? El�
 
 **Komandan** (kişiyə). A kişi, haradan yaralanıbsan?
 
-**Yaralı**. Q u r b a n ın olum, güllə böyrümdən dəyib.
+**Yaralı**. Qurbanın olum, güllə böyrümdən dəyib.
 
 **Komandan**. A kişi, sizə Şura hökumətindən nə əziyyət keçdi ki, onun üzərinə üsyan qaldırdınız?
 
@@ -94,7 +94,7 @@ yavuğa gəl.
 
 **Komandan** (gəlir). Nə deyirsən?
 
-**Yaralı**. Q u r b a n ın olum, mən ölürəm. Məni başdan çıxartdılar, bir qələt idi elədim, anlamamışam. Mənim iki oğlum sizin tərəfinizdədir. Onları gözdən qoymayın. Evin yıxılsın Molla Vəli, Hacı Novruz, Məşədi... (Ölür.)
+**Yaralı**. Qurbanın olum, mən ölürəm. Məni başdan çıxartdılar, bir qələt idi elədim, anlamamışam. Mənim iki oğlum sizin tərəfinizdədir. Onları gözdən qoymayın. Evin yıxılsın Molla Vəli, Hacı Novruz, Məşədi... (Ölür.)
 
 **Komandan**. Bunu götürün bir yana qoyun.
 

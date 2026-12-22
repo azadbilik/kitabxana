@@ -18,7 +18,7 @@ Acımadan gəncliyinə parlaq əməllərinə,
 Həyatmı qurban verdi öz qatil əllərinə.
 Sayğısız bu yaramazlıq, ömrün bu iyrəncliyi
 Gələcək günlər eşqinə düşündürdü gəncliyi;
-B i r i n c i s ə s
+Birinci səs
 O bizim kəndliydi, ta çocuqluqdan
 Birlikdə çalışar, əkin əkərdik;
 Yaşıl yamaclarda, dağlar başında
@@ -31,7 +31,7 @@ O gündən bəridir təbiətində,
 Doğrusu, düşkünlük ağırlıq vardı;
 Seyrək eşitdiyim hər söhbətində
 Ölüm düşünərdi, ölmək arardı.
-İ k i n c i s ə s
+İkinci səs
 O çox mütəfəkkir, çox xəyalpərvər,
 Həyata, hər şeyə biganə idi.
 Görüb düyduğumu söyləsəm əgər,
@@ -40,7 +40,7 @@ Bəlkə bir sayğısız divanə idi.
 Çünki dumanlıydı düşüncələri.
 O bir qarşılardı gecə-günduzü
 Dadlı xəyallara uyandan bəri ...
-Ü ç ü n c ü s ə s
+Üçüncü səs
 Əsrin geniş addımları sürət tapandan bəri
 Çoxlarına çətin gəlir mübarizə günləri;
 Axan sellər qarşısında aciz, miskin qalırlar.

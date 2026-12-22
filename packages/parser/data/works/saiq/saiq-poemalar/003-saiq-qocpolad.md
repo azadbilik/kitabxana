@@ -1510,18 +1510,18 @@ Sanasan yuyunur bir dəstə pəri,
 Sırayla oxuyur dadlı bir mahnı,
 Dağlarda inlədir dərdli çobanı:
 
-B i r i n c i q ı z
+Birinciqız
 Bir ovçum var, mələr keçər,
 Gül bağrımı dələr keçər,
 Oğrun-oğrun baxar mənə,
 Bir söz deməz, gülər keçər.
 
-İ k i n c i q ı z
+İkinciqız
 Bir ovçum var, günəşdən şən,
 Ala dağda salmış məskən.
 Kiçiklikdən sevər məni,
 Fələk ayrı salmış məndən.
-Ü ç ü n c ü q ı z
+Üçüncü qız
 
 Bir ovçum var, qurbanıyam,
 Qorxu bilməz ceyranıyam,

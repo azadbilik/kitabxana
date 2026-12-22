@@ -945,13 +945,13 @@ Cavab . İran xanları və hakimləri. Çünki bunlar çox yaxşı bilirdilər k
 
 «Komediyalar» felyetonundakı bir dialoq da bu baxımdan çox səciyyəvi və əlamətdardır:
 
-«Ş a h Bəs deyirlər ki, Təbrizə rus qoşunu gəlir?
+«Şah Bəs deyirlər ki, Təbrizə rus qoşunu gəlir?
 
 (iztirab ilə).
 
 ƏmirBahadır . Bəli, gəlir.
 
-Ş a h . Bəs nə tövr olsun?
+Şah . Bəs nə tövr olsun?
 
 ƏmirBahadır . Nə təfavütü vardır. Təbriz bizim deyildir ki! Məncə, rus qoşunu məşrutəçilərdən min pay yaxşıdır».
 

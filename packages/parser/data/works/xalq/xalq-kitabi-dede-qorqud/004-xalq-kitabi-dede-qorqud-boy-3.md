@@ -35,7 +35,7 @@ Bazirganlar yatur ikən ğafillə beş yüz kafir qoyuldılar, çapdılar, yağm
 mədəd diyəyim”, - dedi.
 Bazirgan aydır: “Yigit, yigit, bəg yigit! Sən bənim ünüm anla, sözüm dinlə! On altı yıldır kim, Oğuz içindən getmiş idik. Dan-danışux kafir malın Oğuz bəglərinə gətürür idik. Pasnik Qara Dərvənd ağzına düş vermiş idik. Evnik qalasının beş yüz kafiri üzərimizə qoyıldı. Qardaşım tutsaq oldı. Malımızı, rizqimizi yağmaladılar, gerü döndilər. Qara başım götürdüm, sana gəldim. Qara başın sədəqəsi, yigit, mədəd mana!” - dedi.
 Bu gəz oğlan şərab içərkən içməz oldı. Altun ayağı əlindən yerə çaldı.
-§ S e h -
+§ Seh -
 Aydır: “Nə dedigimi yetürün, geyünimlən mənim şahbaz
 atımı gətürün! Hey, məni sevən yigitlər binsünlər!” - dedi. Bazirgan dəxi önlərinə düşdi, qulağız oldı.
 Kafir dəxi düşübən bir yerdə aqça ülüşməkdəydi. Bu məhəldə ərənlərin meydanı arslanı, pəhlivanların qaplanı Boz oğlan yetdi. Bir-iki dimədi, kafirlərə qılıc urdı. Baş qalduran kafirləri öldürdi, ğəza eylədi. Bazirganların malını qurtardı.
@@ -69,7 +69,7 @@ Qalın Oğuz bəgləri əl götürdilər, dua qıldılar: “Bu ad bu yigidə qu
 ...Bəglər həb ava bindi. Boz ayğırın çəkdirdi, Beyrək bindi. Ala dağa ala ləşkər ava çıqdı.
 Nagahandan Oğuzun üzərinə bir süri keyik gəldi. Bamsı Beyrək birini qova getdi. Qova-qova bir yerə gəldi. Nə gördi, sultanım?! Gördi gög çayırın üzərinə bir qırmızı otaq dikilmiş. “Yarəb, bu otağ kimün ola?!” -dedi. Xəbəri yoq ki, alacağı ala gözli qızın otağı olsa gərək. Bu otağın üzərinə varmağa ədəbləndi. Ayıtdı:
 “Nə olursa-olsun, hələ mən avımı alayın!” - dedi. Otağın önində irişi gəldi, keyiki sinirlədi. Baqdı gördi bu otağ Banıçiçək otağıymış ki, Beyrəgin beşikkərtmə nişanlısı-adaxlusıydı.
-§ S e h -
+§ Seh -
 Banıçiçək otaxdan baqırdı. “Mərə dayələr, bu qavat əqli qavat bizə ərlikmi göstərir?” - dedi. Varın, bundan pay dilən, görün nə der!” -dedi.
 Qısırca Yengə derlər, bir xatun vardı. İlərü vardı, pay dilədi: “Hey, bəg yigit, bizə dəxi bu keyikdən pay ver!” - dedi. Beyrək aydır: “Mərə dadı, mən avçı degiləm, bəg oğlı bəgəm həp sizə”, - dedi; amma sormaq eyib olmasun, bu otağ kimündür?” - dedi.
 Qısırca yengə aydır: “Bəg yigidim, bu otağ Baybican bəg qızı Banıçiçəgindir”, - dedi.
@@ -113,7 +113,7 @@ Dədə döndi, Baybörə bəgün evlərinə gəldi. Baybörə
 bəg aydır:
 “Dədə, oğlanmısan, qızmısan?” Dədə: “Oğlanam!” - dedi. “Ya pəs necə qurtuldun Dəli Qarçarın əlindən?” - dedi. Dədə aydır: “Allahın inayəti, ərənlərin himməti oldı; qızı aldım”, - dedi.
 Beyrəgə və anasına və qız qardaşlarına muştçı gəldi. Sevindilər, şad oldılar. Baybörə bəg aydır: “Dəlü nə qədər mal istədi?” Dədə aydır: “Yarımasun-yarçımasun, Dəlü Qarçar eylə mal istədi ki, heç bitməsün!” -dedi. Baybörə bəg aydır: “Hələ nə dilədi?” Dədə aydır: “Bin ayğır diləyübdür kim, qısrağa aşmamış ola. Bin dəxi buğra dilədi kim, maya görməmiş ola. Bin də qoç diləyübdür, qoyuna girməmiş ola.
-§ S e h -
+§ Seh -
 
 
 

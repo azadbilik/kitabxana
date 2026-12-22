@@ -800,4 +800,4 @@ Sizlərdəki rəhmət — sonu lənət!..
 
 (sürəkli qəhqəhələr...)
 
--P ə r d ə*
+-Pərdə*

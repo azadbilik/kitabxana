@@ -75,7 +75,7 @@ Və zir. Qibleyi-aləm, lazımi tədbir olubdur. Ağayi Tacül-üləma bir növ 
 
 Tacül - üləma. Səid, görünür, sən Allahın ən bədbəxt və kor bəndələrindənsən. Vilayətin padşahı şikara gedərkən sənin övrətini görüb, ona eşq yetirib və əmr edir ki, sən övrətinin talağını verəsən və padşah onu özünə əyal etsin. Amma sən kor bəndə bunu qəbul etmirsən. Axmaq kişi, pul nə qədər istəyirsən verilir, rütbə istəyirsən hazır, məmləkətin gözəl qızlarından hər kəsi bəyənsən sənin üçün alsınlar və məmləkətdə möhtərəm şəxslərin biri ol. Belə bir nemətə sən öz axmaqlığından yaxın durmursan. Budur, neçə gündür zindanda əziyyət çəkirsən, nəyə lazımdır? Gəl, sən öz razılığınla övrətinin talağını ver, padşahi-aləmpənahı da özündən razı sal.
 
-**Vəzir** (S ə i d ə). Bilginən ki, Səid, padşah əmr etsə, səni bir anda yox edərlər. Amma gör, qibleyi-aləm necə rəhmdildir ki, istəmir sənin övrətini zorla alsın.
+**Vəzir** (Səidə). Bilginən ki, Səid, padşah əmr etsə, səni bir anda yox edərlər. Amma gör, qibleyi-aləm necə rəhmdildir ki, istəmir sənin övrətini zorla alsın.
 
 **Səid**. Cənab vəzir! Ağayi Tacül-üləma! Padşahın mənim malıma, canıma ixtiyarı keçər. Mənim malımı zəbt etdirə bilər, öldürməyə, yandırmağa, dar ağacına çəkdirməyə muxtardır. Amma mənim namusuma heç kəsin əl atmasına haqqı yoxdur. Istər padşah ola, istər rəiyyət. Övrətə talaq vermək mənim ixtiyarımdadır. Mən də ölənə qədər talaq verməyəcəyəm.
 

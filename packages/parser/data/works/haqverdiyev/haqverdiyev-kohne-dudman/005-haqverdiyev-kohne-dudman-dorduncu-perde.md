@@ -52,7 +52,7 @@ status: DRAFT
 
 **Pərvizxan**. Məgər Rəhim xan anlamırmı ki, Abdulla xan məni məğlub eləyəndən sonra güclənib, Rəhim xanı da rahat qoymayacaq. Rəhim xan öz canını saxlamaqdan ötrü gərək mənə kömək versin.
 
-**Sadıqbəy**. R ə h i m xanın Abdulla xanla bir ədavəti yoxdur. Hələ, necə ki, sizə məlumdur, aralarında qohumluq da var. Rəhim xanın qızı Abdulla xanın oğlundadır. Əlavə, lazım olan vaxt Rəhim xan İrandan kömək də ala bilər. Bunun üçün ancaq İran şahlarının təhti-himayələrinə keçmək lazımdır.
+**Sadıqbəy**. Rəhim xanın Abdulla xanla bir ədavəti yoxdur. Hələ, necə ki, sizə məlumdur, aralarında qohumluq da var. Rəhim xanın qızı Abdulla xanın oğlundadır. Əlavə, lazım olan vaxt Rəhim xan İrandan kömək də ala bilər. Bunun üçün ancaq İran şahlarının təhti-himayələrinə keçmək lazımdır.
 
 **Pərvizxan**. Məgər mən də bu yolla kömək ala bilmərəm?
 

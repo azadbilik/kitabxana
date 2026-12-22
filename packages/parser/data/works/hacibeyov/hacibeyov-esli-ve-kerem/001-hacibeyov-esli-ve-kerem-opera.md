@@ -16,15 +16,15 @@ status: DRAFT
 
 İŞTİRAK EDİRLƏR
 
-İ s f a h a n p a d ş a h ı--50 yaşında.
-K ə r ə m (Əhməd Mirzə)--onun oğlu, 25 yaşında.
-K e ş i ş, p a d ş a h ı n x ə z i n ə d a r ı--50 yaşında.
-Ə s l i (Tara Sultan)--onun qızı, 15 yaşında
-S o f i, K ə r ə m i n y o l d a ş ı--30 yaşında.
-5 n ə f ə r ə y a n.
-H ə l ə b p a ş a s ı--45 yaşında.
-2 n ə f ə r z ə b t i y y ə.
-Ş e y x N u r a n i--ağsaqqal və ağ geyimli bir şeyx.
-S ə f i--bir qoca kişi.
-B ə y l ə r, k ü ç ə a d a m l a r ı, y o l ö t ə n.
-B i r d ə s t ə q ı z v ə s a i r ə.
+İsfahan padşahı--50 yaşında.
+Kərəm (Əhməd Mirzə)--onun oğlu, 25 yaşında.
+Keşiş, padşahın xəzinədarı--50 yaşında.
+Əsli (Tara Sultan)--onun qızı, 15 yaşında
+Sofi, Kərəmin yoldaşı--30 yaşında.
+5 nəfərə yan.
+Hələb paşası--45 yaşında.
+2 nəfər zəbtiyyə.
+Şeyx Nurani--ağsaqqal və ağ geyimli bir şeyx.
+Səfi--bir qoca kişi.
+Bəylər, küçə adamları, yol ötən.
+Bir dəstə qız və sairə.

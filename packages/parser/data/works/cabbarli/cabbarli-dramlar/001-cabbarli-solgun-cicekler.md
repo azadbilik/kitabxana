@@ -16,8 +16,8 @@ status: DRAFT
 
 ## Məclis əhli
 
-B ə h r a m – Saranın əmisi oğlu.
-S a r a – B ə h r a mın əmisi qızı, Gülnisənin qızlığı.
-G ü l n i s ə – Saranın analığı.
-P ə r i – Gülnisənin qızı.
-Ə b d ü l – ev nökəri.
+Bəhram – Saranın əmisi oğlu.
+Sara – Bəhramın əmisi qızı, Gülnisənin qızlığı.
+Gülnisə – Saranın analığı.
+Pəri – Gülnisənin qızı.
+Əbdül – ev nökəri.

@@ -13,76 +13,76 @@ status: DRAFT
 ---
 Bir şvesarlı ilə bir müsəlmanın söhbəti
 
-M ü s ə l m a n. Bircə de görüm, ay şvesarlı, sizin camaatınız da bizim camaatımız kimi adamdırlar, dayna?
+Müsəlman. Bircə de görüm, ay şvesarlı, sizin camaatınız da bizim camaatımız kimi adamdırlar, dayna?
 
-Ş v e s a r l ı. Bəli, adamdırlar, necə?
+Şvesarlı. Bəli, adamdırlar, necə?
 
-M ü s ə l m a n. Heç, elə-belə soruşurdum. Deməli sizdə də bəy, xan, dövlətli və qüvvətli adamlar var?
+Müsəlman. Heç, elə-belə soruşurdum. Deməli sizdə də bəy, xan, dövlətli və qüvvətli adamlar var?
 
-Ş v e s a r l ı. Bəli, hamısı var!
+Şvesarlı. Bəli, hamısı var!
 
-M ü s ə l m a n. Bəs sizin o kasıblarınız və zəifləriniz, zadınız nə təhər dolanırlar?
+Müsəlman. Bəs sizin o kasıblarınız və zəifləriniz, zadınız nə təhər dolanırlar?
 
-Ş v e s a r l ı. Kasıblarımız öz kəsbinə məşğuldur, zəiflərə də qüvvətli adamlar kömək eləyirlər...
+Şvesarlı. Kasıblarımız öz kəsbinə məşğuldur, zəiflərə də qüvvətli adamlar kömək eləyirlər...
 
-M ü s ə l m a n (təəccüblə). Necə yəni?
+Müsəlman (təəccüblə). Necə yəni?
 
-Ş v e s a r l ı. Necə “necə yəni?”
+Şvesarlı. Necə “necə yəni?”
 
-M ü s ə l m a n. Axı, sən deyirsən ki, zəiflərimizə qüvvətli adamlarımız kömək eləyir, onda bəs, deməli, siznən bizim aramızda asimanü zəmin təfavüt var!
+Müsəlman. Axı, sən deyirsən ki, zəiflərimizə qüvvətli adamlarımız kömək eləyir, onda bəs, deməli, siznən bizim aramızda asimanü zəmin təfavüt var!
 
-Ş v e s a r l ı (təəccüblə). Necə yəni?
+Şvesarlı (təəccüblə). Necə yəni?
 
-M ü s ə l m a n. Necə “necə yəni?”.
+Müsəlman. Necə “necə yəni?”.
 
-Ş v e s a r l ı. Axı sən deyirsən ki, zəif adamlarımıza qüvvətlilərimiz kömək eləyirsə, sizinlə bizim aramızda asimanü zəmin təfavüt var. Bəs, onda deməli, sizin işiniz tərsinə düşüb.
+Şvesarlı. Axı sən deyirsən ki, zəif adamlarımıza qüvvətlilərimiz kömək eləyirsə, sizinlə bizim aramızda asimanü zəmin təfavüt var. Bəs, onda deməli, sizin işiniz tərsinə düşüb.
 
-M ü s ə l m a n (təəccüblə). Necə yəni?
+Müsəlman (təəccüblə). Necə yəni?
 
-Ş v e s a r l ı. Necə “necə yəni?”.
+Şvesarlı. Necə “necə yəni?”.
 
-M ü s ə l m a n. Axı, sən deyirsən ki, sizin işiniz tərsinə düşüb nədir, nədir sizin qüvvətli adamlarınız zəif adamlarınıza kömək eləyir. Amma bizimki eləmir, halbuki, “avandına” düşən elə əsil bizimkidir. Çünki zəif yaranıbdır ki, zəif olsun, qüvvətli də yaranıbdır ki, qüvvətli olsun. Daha burada kömək, filan yəni çi?
+Müsəlman. Axı, sən deyirsən ki, sizin işiniz tərsinə düşüb nədir, nədir sizin qüvvətli adamlarınız zəif adamlarınıza kömək eləyir. Amma bizimki eləmir, halbuki, “avandına” düşən elə əsil bizimkidir. Çünki zəif yaranıbdır ki, zəif olsun, qüvvətli də yaranıbdır ki, qüvvətli olsun. Daha burada kömək, filan yəni çi?
 
-Ş v e s a r l ı. Necə “necə yəni kömək, filan yəni çi?”
+Şvesarlı. Necə “necə yəni kömək, filan yəni çi?”
 
-M ü s ə l m a n. Necə “necə yəni kömək filan yəni çi”?
+Müsəlman. Necə “necə yəni kömək filan yəni çi”?
 
-Ş v e s a r l ı. Axı, sən deyirsən ki, zəif, zəif yaranıb, qüvvətli də qüvvətli. Kömək, filan da lazım deyil. Bəs, deməli, onda dünya elə bir sinif adamlardan ötrü yaranıbdır?
+Şvesarlı. Axı, sən deyirsən ki, zəif, zəif yaranıb, qüvvətli də qüvvətli. Kömək, filan da lazım deyil. Bəs, deməli, onda dünya elə bir sinif adamlardan ötrü yaranıbdır?
 
-M ü s ə l m a n. Necə yəni?
+Müsəlman. Necə yəni?
 
-Ş v e s a r l ı. Necə “necə yəni?”
+Şvesarlı. Necə “necə yəni?”
 
-M ü s ə l m a n. Axı, sənin sözündən bu çıxır ki, guya qüvvətli gərək zəifə kömək edə, bəs, yaxşı, bəlkə onda birdən qüvvətli kömək elədi, zəif də qüvvətləndi, onda nə?
+Müsəlman. Axı, sənin sözündən bu çıxır ki, guya qüvvətli gərək zəifə kömək edə, bəs, yaxşı, bəlkə onda birdən qüvvətli kömək elədi, zəif də qüvvətləndi, onda nə?
 
-Ş v e s a r l ı. Necə yəni?
+Şvesarlı. Necə yəni?
 
-M ü s ə l m a n. Necə “necə yəni?”.
+Müsəlman. Necə “necə yəni?”.
 
-Ş v e s a r l ı. Axı, sən deyirsən ki, bəlkə zəif qüvvətləndi, onda nə? Elə bizim də istədiyimiz zəifin qüvvətlənməsi deyilmi?
+Şvesarlı. Axı, sən deyirsən ki, bəlkə zəif qüvvətləndi, onda nə? Elə bizim də istədiyimiz zəifin qüvvətlənməsi deyilmi?
 
-M ü s ə l m a n. Necə yəni?
+Müsəlman. Necə yəni?
 
-Ş v e s a r l ı. Necə “necə yəni?”
+Şvesarlı. Necə “necə yəni?”
 
-M ü s ə l m a n. Axı, sən deyirsən ki, bizim də istədiyimiz zəifin qüvvətlənməsidir. Deməli, onda siz allahsız iş görmək istəyirsiniz?
+Müsəlman. Axı, sən deyirsən ki, bizim də istədiyimiz zəifin qüvvətlənməsidir. Deməli, onda siz allahsız iş görmək istəyirsiniz?
 
-Ş v e s a r l ı. Necə yəni?
+Şvesarlı. Necə yəni?
 
-M ü s ə l m a n. Necə “necə yəni?”
+Müsəlman. Necə “necə yəni?”
 
-Ş v e s a r l ı. Axı, sən deyirsən ki, onda allahsız iş görmək istəyirsiniz. Deməli, sizlərdə zəif qüvvətlənsə vay qüvvətlinin halına, halbuki bizlərdə zəif qüvvətlənsə qüvvətli də rahət olar.
+Şvesarlı. Axı, sən deyirsən ki, onda allahsız iş görmək istəyirsiniz. Deməli, sizlərdə zəif qüvvətlənsə vay qüvvətlinin halına, halbuki bizlərdə zəif qüvvətlənsə qüvvətli də rahət olar.
 
-M ü s ə l m a n. Necə yəni?
+Müsəlman. Necə yəni?
 
-Ş v e s a r l ı. Necə “necə yəni?”
+Şvesarlı. Necə “necə yəni?”
 
-M ü s ə l m a n. Axı, sən deyirsən ki, sizlərdə zəif qüvvətlənsə, qüvvətli də rahat olar. Sözün doğrusu, görünür ki, siz çox qəribə tayfasınız?
+Müsəlman. Axı, sən deyirsən ki, sizlərdə zəif qüvvətlənsə, qüvvətli də rahat olar. Sözün doğrusu, görünür ki, siz çox qəribə tayfasınız?
 
-Ş v e s a r l ı. Xeyr, qəribə tayfa sizsiniz ki, zəif adamlarınızın qüvvətlənməsindən qorxursunuz.
+Şvesarlı. Xeyr, qəribə tayfa sizsiniz ki, zəif adamlarınızın qüvvətlənməsindən qorxursunuz.
 
-M ü s ə l m a n. Xeyr, qəribə tayfa, sizsiniz ki, öz xeyri-şərinizi bilmirsiniz!
+Müsəlman. Xeyr, qəribə tayfa, sizsiniz ki, öz xeyri-şərinizi bilmirsiniz!
 
-Ş v e s a r l ı. Ha, ha, ha, ha!..
+Şvesarlı. Ha, ha, ha, ha!..
 
-M ü s ə l m a n. Zəhrimar!..
+Müsəlman. Zəhrimar!..

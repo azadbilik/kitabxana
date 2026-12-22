@@ -76,4 +76,4 @@ Məişətimizdən
 
 – Buy, sənin evin yıxılsın Məşədi Səfi! Əşi, bilmirəm sırtıqoğlu sırtıq, hardan mənə belə əziz çıxıb, qəribədir, vallah bizim işimiz!
 
-A t a l a r s ö z ü: Hər görüşə yarım saat vaxt sərf eləsən, onda gərək ömrümüzün yarısına qələm çəkək.
+Atalar sözü: Hər görüşə yarım saat vaxt sərf eləsən, onda gərək ömrümüzün yarısına qələm çəkək.

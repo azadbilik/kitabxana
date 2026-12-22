@@ -15,7 +15,7 @@ Faciə dörd məclisdə, beş pərdədə
 
 ### İştirak edənlər
 
-N ə cə fbəy – mülkədar
+Nəcə fbəy – mülkədar
 
 **Sonaxanım** – onun övrəti
 

@@ -14,12 +14,12 @@ status: DRAFT
 ---
 ƏHLİ-MƏCLİS
 
-B a h a d ı r--  cavan oğlan, student libasında.
-Y u s i f-- Avropa libasında, 50 yaşında.
-M a ş o-- onun arvadı, 40 yaşında.
-S o n a--  cavan qız, Yusifin qızı.
-D a n i e l--  Yusifin nökəri, 17 yaşında.
-S o l t a n, A l e k s e y--  Bahadırın yoldaşları, student libasında.
-Z i n o l i n--  Bahadırın nökəri, tatar paltarında.
-B e ş  d ə l i  (paltarları -- beşinci məclisə bax.)
-N ə z a r ə t ç i-- dəlixananın böyüyü, ağ xalatlı, başında ağ yaylıq.
+Bahadır--  cavan oğlan, student libasında.
+Yusif-- Avropa libasında, 50 yaşında.
+Maşo-- onun arvadı, 40 yaşında.
+Sona--  cavan qız, Yusifin qızı.
+Daniel--  Yusifin nökəri, 17 yaşında.
+Soltan, Aleksey--  Bahadırın yoldaşları, student libasında.
+Zinolin--  Bahadırın nökəri, tatar paltarında.
+Beş  dəli  (paltarları -- beşinci məclisə bax.)
+Nəzarətçi-- dəlixananın böyüyü, ağ xalatlı, başında ağ yaylıq.

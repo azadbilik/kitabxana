@@ -260,9 +260,9 @@ Bibixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
 
 **Xudayarxan**. Səlamət olasınız, inşallah.
 
-**Hacı Kamyab**. K a m r a n, çay gətir.
+**Hacı Kamyab**. Kamran, çay gətir.
 
-**Firidunxan** (K a m r a na). Ay gədə, sənin adın Kamrandır?
+**Firidunxan** (Kamrana). Ay gədə, sənin adın Kamrandır?
 
 **Kamran**. Bəli, xanzadə.
 

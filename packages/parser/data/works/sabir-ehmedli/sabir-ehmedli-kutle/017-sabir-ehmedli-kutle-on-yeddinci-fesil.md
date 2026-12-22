@@ -124,7 +124,7 @@ Bir dəliqanlı atılıb xitabət kürsüsünün surahısına qalxdı. Surahıya
 Orada cavanlar çalışırdılar, görünür, mikrofon tapmışdılar, qururdular. Kütlə gözünü oraya — minbərə dikmişdi. Arada şayiələr gəzirdi:
 – Bəxtiyarı... infarkt vurub.
 – Elə şey olmaz!
-– ...Ürəyi partlayıb... ö l ü b.
+– ...Ürəyi partlayıb... ölüb.
 – Bəx-Ti-Yar! Bəx-Ti-Yar! Bəx-Ti-Yar!
 – Ne’mətkili tutublar?
 – Ne’mət odur, oradadır.

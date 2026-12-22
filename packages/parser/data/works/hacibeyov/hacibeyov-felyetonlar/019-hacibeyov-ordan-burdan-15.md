@@ -11,12 +11,12 @@ order: 19
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8488&pno=33'
 status: DRAFT
 ---
-F ü z u l i: – Ah kim bir dəm fələk rəyimcə dövran etmədi!
-Ş a h: – Hər kəs ki göndərdim Təbrizi viran etmədi.
-F ü z u l i: – Nalədəndir ney kimi avazeyi-eşqim bülənd.
-Ş a h: – Zülmü tərkin qılmazam ney tək kəsilsəm bənd-bənd.
+Füzuli: – Ah kim bir dəm fələk rəyimcə dövran etmədi!
+Şah: – Hər kəs ki göndərdim Təbrizi viran etmədi.
+Füzuli: – Nalədəndir ney kimi avazeyi-eşqim bülənd.
+Şah: – Zülmü tərkin qılmazam ney tək kəsilsəm bənd-bənd.
 
-H a f i z: – Del mirəvəd zedəstəm, sahebdelan xodara!
+Hafiz: – Del mirəvəd zedəstəm, sahebdelan xodara!
 
 Tiflis moqufat müdiri: – Dərda ke, raze penhan (ki, moqufat pulunun başına daş salmışam) xahəd şöd aşkaram.
 

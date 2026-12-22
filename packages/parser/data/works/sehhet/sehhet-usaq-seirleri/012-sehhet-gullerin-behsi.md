@@ -12,7 +12,7 @@ order: 12
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8415&pno=163'
 status: DRAFT
 ---
-Q ı z ı l g ü l
+Qızılgül
 
 Mən şahıyam qönçələrin, güllərin,
 Ən gözəl istəklisi bülbüllərin.
@@ -34,7 +34,7 @@ Yoxdu yenə lovğalığım, azmağım.
 Haf, kəpənək, xırda qarışqa yenə,
 Gündə gələrlər, sığınarlar mənə.
 
-Ş ə b b u
+Şəbbu
 
 Gər yox isə sevməli rəngim mənim,
 Şux deyildirsə də həngim mənim,

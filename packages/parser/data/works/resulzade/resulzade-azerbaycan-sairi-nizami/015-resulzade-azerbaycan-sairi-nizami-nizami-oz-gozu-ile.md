@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Hər  kəs  üçün  birər  inci  işlədim,
 Özümə  də  bir  qəsidə  söylədim.
-N i z a m i
+Nizami
 
 “Özü”ndən məqsəd şairin ədəbi və mənəvi mənliyidir. “İskəndərnamə”də Allaha yalvararkən, “can” adlandırdığı bu mənliyi böyük bir hikmətlə ifadə etmişdir. Vücudunun çürüyüb torpağa çevriləcəyini bilən həkim sənətkar özünü əbədiləşdirmək ümidilə “can”ını öz nəzmindən olan bir qəlibə qoyaraq demişdir: “Ey Tanrı, Sənin əbədi varlığını isbat etmək üçün cana sinən çoxlu parlaq dəlillər gətirdim, nə olardı ki, Sən də mənim mənliyimin əbədiliyini bildirəydin!”
 

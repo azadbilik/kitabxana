@@ -606,7 +606,7 @@ Baloğlan, durma, tez qaç!
 
 **Telli**. Qorxma, mən onu tapacağam.
 
-**Xan**. A gedə, S ə m ə n d ə r!
+**Xan**. A gedə, Səməndər!
 
 **Səməndər**. Bəli, xan, nə buyurursan?
 

@@ -17,386 +17,386 @@ status: DRAFT
 
 -Yaqında bir köy, uzaqda Bəlx qəl’əsi görünür, səhnədə İran köylüləri daş, çamur daşıyaraq yeni qəl’ə yapmaqla məşğuldur. İçlərində qız və qadınlar da çalışır. Ətrafda iki çadır qurulmuş. Pərdə musiqi ilə açılır. İki zəbtiyyə mə’muru ağır yürüyən işçiləri qırbaçla vurub sür’ətli hərəkətə məcbur edər. İki bənna divar üstündə türkü söyləyərək çalışır.*
 
-B i r i n c i b ə n n a
+Birinci bənna
 Gəl, quzum, tez ol da gəl!
 Gözüm qaldı yolda, gəl!
 Çamur gətir, daş gətir!
 Durma, arqadaş, gətir!
 
-İ k i n c i b ə n n a
+İkinci bənna
 Haydı, quzum, kərpic at,
 Kirəc gətir, az su qat!
 Gecikmə, gəl, durma, gəl!
 İşə zərbə vurma, gəl!
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (aqsayan bir qulu itələyir)
 Çapuq yürü, aqsama,
 Çox qalmadı aqşama.
 
-İ k i n c i m ə’ m u r
+İ k i n c i m ə’ mur
 (İxtiyar köylüyü vurur)
 Haydi, şaşqın ixtiyar!
 Tənbəllərə qırbaç var.
 
-İ x t i y a r
+İxtiyar
 Vurma, sönmüş qüvvətim,
 Yoqdur daha taqətim.
 
-İ k i n c i m ə’ m u r
+İ k i n c i m ə’ mur
 Başqa laf istəməm, sus!
 Əmr eyləmiş Keykavus:
 Bu qəl’ə hər nə olsa
 Bitməlidir bir aya.
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 Hər kim boyun qaçırsa,
 Ölümdür ən son cəza.
 
-İ k i n c i m ə’ m u r
+İ k i n c i m ə’ mur
 Əvət, bu möhkəm qəl’ə
 Yüksələcək göylərə.
 (Uzaqdakı Bəlx qəl’əsini göstərir.)
 Bəlxə qarşı daima
 Olacaq hökümfərma.
 
-B i r i n c i b ə n n a
+Birinci bənna
 Gəl, quzum, tez ol da gəl!
 Gözüm qaldı yolda, gəl!
 Çamur gətir, daş gətir!
 Durma, arqadaş gətir!
 
-İ k i n c i b ə n n a
+İkinci bənna
 Haydı, quzum, kərpic at,
 Kirəc gətir, az su qat!
 Gecikmə, gəl, durma, gəl,
 İşə zərbə vurma, gəl!
 
-B i r i ş ç i q ı z
+Bir işçi qız
 (əlində boş çamur tabağı, təlaş ilə gəlir)
 Gəldilər, ah gəldilər.
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 Kimlər?
 
-İ ş ç i q ı z
+İşçi qız
 Bir xeyli əskər.
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 Bəlli, şah nəfərləri.
 
-İ k i n c i m ə’ m u r
+İ k i n c i m ə’ mur
 (baqar)
 Əvət, durma, gəl bəri!
 Gedərlər. Çalışan köylülər bir yerə toplanır.
 
-A l t a y
+Altay
 Qızmış demək yenə saray qurtları,
 Çiynəyəcək həp keçdiyi yurtları.
 
-İ x t i y a r
+İxtiyar
 Altay, Altay, coşma, saqın, duyarlar,
 İsyançı, qaçaqçı deyə qıyarlar.
 
-A l t a y
+Altay
 Bütün ölkə inləyirkən aclıqdan,
 Şu vicdansızların qidası həp qan.
 
-İ x t i y a r
+İxtiyar
 Bitmədi də xalqı üzən qırbaçlar,
 Parlayacaq şimdi oqlar, qılıçlar.
 
-İ ş ç i q ı z
+İşçi qız
 Şah da bərabərmi?
 
-İ x t i y a r
+İxtiyar
 Kim bilir!
 
-İ ş ç i q ı z
+İşçi qız
 (Çocuqca bir sadəliklə)
 Baba!
 Şah da bizim kibi bir insanmı ya?
 
-İ x t i y a r
+İxtiyar
 Əvət, o da bir nev insan sayılır.
 
-A l t a y
+Altay
 Yalnız onun iki buynuzu vardır.
 
-İ ş ç i q ı z
+İşçi qız
 (ixtiyara)
 Bən hiç buynuzlu şah eşitməmişdim,
 Bu söz doğrumu ya?
 
-İ x t i y a r
+İxtiyar
 Doğrudur, cicim!
 
-B i r i n c i b ə n n a
+Birinci bənna
 Keykavusun olmasaydı buynuzu
 Baş hərəm saymazdı bir uğursuzu.
 
-İ x t i y a r
+İxtiyar
 Əvət, sanmayın ki, o pək şanlıdır.
 
-B i r i n c i b ə n n a
+Birinci bənna
 Qulağının dibi zə’fəranlıdır.
 
-İ ş ç i q ı z
+İşçi qız
 Bu hiç olur şeymi?
 
-İ x t i y a r
+İxtiyar
 Yavrum, ən düzü,
 Bütün sarayların budur iç yüzü.
 O sapqın böcəklər föhşə mə’nusdur,
 Həya, namus ancaq bizə məxsusdur.
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (arqadaşı ilə bərabər geri dönər)
 Nə var yenə, yoqsa fürsət buldunuz?
 Haydi, iş başına!
 (Aqsağa bir qırbaç ilişdirir.)
 Biçimsiz donuz!
 
-B i r i n c i b ə n n a
+Birinci bənna
 Çamur gətir, daş gətir!
 Durma, arqadaş, gətir!
 
-İ k i n c i b ə n n a
+İkinci bənna
 Haydi, babam kərpic at,
 Kirəc gətir, az su qat!
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (düşünüb duran ixtiyar köylüyü şiddətlə vuraraq)
 Haydi, baqıb durma, bunaq ixtiyar!
 
-İ x t i y a r
+İxtiyar
 Ah!
 
-D ə l i q a n l ı
+Dəliqanlı
 (qolundan tutub qaldırır, mə’mura)
 Vicdansız!..
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (Dəliqanlıya bir sillə vurur)
 Aşma həddini, mırdar!
 
-D ə l i q a n l ı
+Dəliqanlı
 Bir də vur!
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (bir daha vurur)
 İştə, al!
 
-D ə l i q a n l ı
+Dəliqanlı
 (onu yaqalar, dizi altına alaraq)
 Şımardın, yetər!
 Baq, adamı böylə rəzil edərlər.
 
-İ k i n c i m ə’ m u r
+İ k i n c i m ə’ mur
 (çalışan köylülərin içindən fırlayaraq)
 Bıraq!
 
-K ö y l ü l ə r
+Köylülər
 (ona hücum ilə)
 Saqın, coşma!
 (Mə’muru yaqalayırlar.)
 
-B i r i n c i m ə’ m u r
+Birincimə’ mur
 (boğuq səslə)
 Bıraq!
 
-D ə l i q a n l ı
+Dəliqanlı
 (birinci mə’muru ayağı ilə itərək)
 Sus, alçaq!
 Yetər, biz deyiliz sizə oyuncaq.
 Bu ilk ibrət olsun, unutma əsla,
 Azğınlara qarşı yoq deyil cəza!
 
--Şaşqın bir sükut… Bu sırada əskəri muzika ortalığı çınlatır. T u s ilə bərabər İ r a n c ə n g a v ə r l ə r i ətrafı sarır.*
+-Şaşqın bir sükut… Bu sırada əskəri muzika ortalığı çınlatır. Tusilə bərabər İran cəngavərləri ətrafı sarır.*
 
-B i r k ö y l ü
+Bir köylü
 (təlaş ilə gəlir, çalışanlara)
 Zavallılar! Burda siz
 Qan-tərlərə batarkən,
 Köydəki hər qülbəniz
 Batmış yasa içindən.
 
-T u s
+Tus
 Nə olmuş?
 
-K ö y l ü
+Köylü
 Aqınçılar,
 Həp var-yoqu aldılar.
 
-İ ş ç i q ı z
+İşçi qız
 (Tusun əskərlərinə)
 Yardım edin bizlərə,
 Ümid ancaq sizlərə!
 
-T u s
+Tus
 Haydi, çabuq getməli,
 Həpsini dəf’ etməli!
 
-Ə s k ə r l ə r
+Əskərlər
 Durmayın, arş iləri!
 Çevirəlim həp geri.
 
 Əskərlərin bir qısmı, mə’murlar və köylülər gedər, muzika…
 
-T u s
+Tus
 (başqa tərəfə baqar)
 Baqın, şu yoldan keçən
 Adamlar hanki eldən?
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Bəhey, yolçu! Getmə, dur!
 
-T u s
+Tus
 Yabançıya bənziyor.
 Kibar qıyafətli bir çinli onlara yaqlaşır.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Gəl bəri!
 
-T u s
+Tus
 Siz kimsiniz?
 
-E l ç i
+Elçi
 Çindən gələn elçiyiz,
 Gətirmişiz xaqandan
 Keykavusa ərməğan.
 
-T u s
+Tus
 Yoldaşların nerəli?
 
-E l ç i
+Elçi
 Bəlli, bizim ölkəli.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Kim bilir, bəlkə casus!?
 
-T u s
+Tus
 Yetər, sus!
 
-B i r ə s k ə r
+Bir əskər
 (gəlir, təmənna edər.)
 Qəhrəman Tus!
 Çoq uzaqda, yoldan bir toz yüksəldi.
 
-T u s
+Tus
 Görünür Rüstəmlə Səyavüş gəldi.
 (İki-üç əskərlə uzaqlaşır.)
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (elçiyə, gəldiyi tərəfi göstərir.)
 Dəmin orda incə bir qız da gördüm…
 
-B i r ə s k ə r
+Bir əskər
 Qız demə, bir nazdır etmiş təcəssüm.
 
-E l ç i
+Elçi
 Çin xaqanı onu göndərmiş şaha.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Gətir bana!
 
-İ k i n c i ə s k ə r
+İkinci əskər
 Bıraq, Səyavüş duysa,
 Nə azğınlıq!? – deyə həmən saldırır,
 Babamızı məzarından qaldırır.
 
-B i r i n c i ə s k ə r
+Birinci əskər
 (alayçı gülüşlə)
 Gözəllərə baqmaq könül qidası,
 Sən hiç təlaş etmə, çıqmaz qavğası.
 
-B i r ə s k ə r
+Bir əskər
 (çinli rəqqasəyi gətirir. Arıq, çirkin və yüzü bürüşük bir kösə də onları izlər)
 İştə, yad ellərin incə töhfəsi!
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Bəhey! Sən nəçisin?
 
-K ö s ə
+Kösə
 (qızı göstərir)
 Onun kölgəsi!
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (elçi ilə kösəyə)
 Siz gedin, çadırda bəkləyin bir az.
 Haydi!
 Elçi gedər.
 
-R ə q q a s ə
+Rəqqasə
 (həyəcan ilə)
 Ah!
 
-K ö s ə
+Kösə
 Bən, xayır.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Xayırmı… haylaz!
 (Ayağını hiddətlə yerə vurar.)
 
-K ö s ə
+Kösə
 Nasıl ayrılayım yosma qızımdan?
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Bu mümkünmü?! O bir mələk, sən şeytan!
 
-K ö s ə
+Kösə
 Ən parlaq gündüzlər gecədən doğar.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Sus!
 
-K ö s ə
+Kösə
 Lələyəm ona, əməklərim var.
 
 -Köyə yardıma gedən mə’murlar və əskərlər əllərində piyalələr, şərab dəstiləri və talan edilmiş şeylər gəlirlər.*
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Nə tez?
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Savuşmuşlar, yoqdu bir nəfər.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (dəstiləri göstərir)
 Bunlar nə?
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Ən nəfis, içimli şeylər!
 (Çirtik çalar.)
 Ortaq olduq köylü vətəndaşlara,
 Böylə gözəl şərab görmədim asla.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Bu mümkün…
 (Rəqqasəyə)
 Haydi, sən bizə şərab ver!
 
-K ö s ə
+Kösə
 Bən verəyim, o pək gözəl rəqs edər.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Onun sonduğu mey daha nuş olur.
 
-K ö s ə
+Kösə
 Siz nə dilərsiniz əlbət xoş olur.
 
 -Qız şərab paylar, ağır ahəng ilə musiqi çalınır. Kösə dürlü hərəkətlər və hoppalıqlarla oynar.*
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (ikinciyə rəqqasəyi göstərir)
 İştə Çin ahusu, görmədinsə gör!
 Nur gəlir gözünə ona baqsa kör.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 (Kösənin qolundan tutub kənara fırlatır)
 Qız oynasın, sən də şərab ver bizə!
 
-K ö s ə
+Kösə
 Pəki, baş üstünə, can qurban sizə.
 -Musiqi dəyişir, qız rəqs edər. Kösə qoynundan kağıza bükülü bir qadar bəng çıqarır, dəstiyə dökər. Sonra piyalələri doldurur. İçərlər. Kəndisi də dodaq altından zəmzəmə eylər.*
 Bəngi qatdım şərabə,
@@ -412,28 +412,28 @@ Qoyma könüldə həsrət.
 Ömrün hər sevincindən
 Bir busə al da əylən!
 
-H a m ı
+Hamı
 Ömrün hər sevincindən
 Bir busə al da əylən!
 
-N ö v b ə t ç i
+Növbətçi
 (ətrafa baqar, təlaş ilə)
 Bəhey, orda bir qaraltı var.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Şübhəsiz, aqınçılar!
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Əvət, bıraq gəlsinlər,
 Gücümüzü bilsinlər.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Haydi, saqlanalım gizli bir yerdə.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Şərablar nə olsun?
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Qoy içsinlər də,
 Sərxoş ikən qollarını bağlarız.
 (Kösəyə)
@@ -441,211 +441,211 @@ Al şu qızı, rədd ol! Unutma yalnız,
 Ağzınızdan bir söz belə çıqarsa,
 Batacaqdır evdə ananız yasa.
 
-K ö s ə
+Kösə
 Xayır, xayır, bizim ağzımız bütün.
 (Rəqqasə ilə bərabər gedirlər.)
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (arqadaşlarına)
 Haydi, qorqunc olur hücumu türkün.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Saqın, hiç şaşırma, hanki düşmana
 Saldırsa ordumuz, dönər davşana.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Gurlama, düşmanı küçük görənlər,
 Küçük göstərənlər çoq sürməz inlər.
 Dikbaşlar ansızın həp diz çökərlər,
 Qaliblərə qarşı boyun bükərlər.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 (alaycı gülüşlə)
 Gəl, canım, görünür çocuqkən anan
 Yıldırmış gözünü yabançılardan.
 
 -Çəkilirlər, muzika… Türk pişdarlarından beş-altı nəfər gəlir. Dəstiləri yoqlar, qədəhlərdəki içkiləri içərlər.*
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Dəstilər doludur, amma kimsə yoq.
 
-İ k i n c i d ə l i q a n l ı
+İkinci dəliqanlı
 Qorqub savuşmuşlar.
 
-Ü ç ü n c ü d ə l i q a n l ı
+Üçüncü dəliqanlı
 Öyünməyin çoq.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Az içəlim…
 
-İ k i n c i d ə l i q a n l ı
+İkinci dəliqanlı
 Gözəl şərab, baqsana!
 
-Ü ç ü n c ü d ə l i q a n l ı
+Üçüncü dəliqanlı
 Umulmaz bir nəş’ə verir insana
 
 -Təkrar doldurub içərək coşğun bir ahənglə türkü söylərlər.*
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Qılıclar parlasın, yer-göy çınlasın.
 
-H a m ı
+Hamı
 Çınlasın, çınlasın, ho, çınlasın, çınlasın.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Dost ya düşman bizim gücü anlasın.
 
-H a m ı
+Hamı
 Anlasın, anlasın, ho, anlasın, anlasın.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Oq atmayız qorqub qaçan davşana.
 
-H a m ı
+Hamı
 Davşana, davşana, ho, davşana, davşana.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Nerdə qəhrəmanlar? Çıqsın meydana!
 
-H a m ı
+Hamı
 Meydana, meydana, ho, meydana, meydana!
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 (qılıcını çəkərək)
 Arş iləri, hücum, hücum!
 
-İ k i n c i d ə l i q a n l ı
+İkinci dəliqanlı
 Bıraq bəni, sərxoş oldum.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 (arqadaşları ilə bərabər sıyırmaqılıc pusqudan çıqar)
 Bəhey, qoçaq, siz kimsiniz?
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Qorqu bilməz yigidləriz.
 
-B i r i n c i c ə n g a v ə r
+Birinci cəngavər
 Öylə isə gəl baqalım.
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Haydi, haydi çarpışalım.
 
--Hər iki tərəf sərxoşca hərəkətlərlə çarpışırlar. Bir qısmı yaralanıb, digər qısmı səndələyir. Bu sırada bir yandan Gərşivəz, bir yandan Bəhram və Tus kəndi əskərləri ilə onlara qarışır, qavğa daha qızışır. Ən sonra R ü s t ə m l ə S ə y a v ü ş gələr.*
+-Hər iki tərəf sərxoşca hərəkətlərlə çarpışırlar. Bir qısmı yaralanıb, digər qısmı səndələyir. Bu sırada bir yandan Gərşivəz, bir yandan Bəhram və Tus kəndi əskərləri ilə onlara qarışır, qavğa daha qızışır. Ən sonra Rüstəmlə Səyavüş gələr.*
 
-R ü s t ə m
+Rüstəm
 (məğrur və amİranə bir səslə bağırır)
 Bəhey! Durun, sayğısızlıq yetər!
 
-S ə y a v ü ş
+Səyavüş
 Aqan qanlar artıq yetər.
 
-İ k i n c i c ə n g a v ə r
+İkinci cəngavər
 Bən ayıldım, şərab verin!
 
-B i r i n c i d ə l i q a n l ı
+Birinci dəliqanlı
 Yay gətirin, oq gətirin!
 (Əlindəki yaya oq qoyur.)
 
-S ə y a v ü ş
+Səyavüş
 (düşən yaralıları göstərər)
 Bunca xalqı əzib bitirmək niçin?
 Hər tərəfdən çəlik qollar seçilsin.
 Çarpışsın yigitlər həp birər-birər,
 Kim üstün gəlirsə ondadır hünər.
 
-R ü s t ə m
+Rüstəm
 Əfrasiyab hanı? Çıqsın meydana!
 Büksün qollarımı, ər deyim ona.
 
-G ə r ş i v ə z
+Gərşivəz
 O yoqsa da qarşındadır Gərşivəz.
 
-R ü s t ə m
+Rüstəm
 Rüstəm hər qəhrəman ilə döyüşməz.
 
-G ə r ş i v ə z
+Gərşivəz
 Öyünmə çoq, ağlar öncə gülənlər.
 
-S ə y a v ü ş
+Səyavüş
 (Bəhrama)
 Umulmaz bir təhqir, bunu kim dinlər!?
 
-R ü s t ə m
+Rüstəm
 Unutma ki, o yılmaz bir qəhrəman!
 
-S ə y a v ü ş
+Səyavüş
 Ər deyilim ona verirsəm aman.
 
-G ə r ş i v ə z
+Gərşivəz
 (alaycı gülüşlə)
 Çocuqlarmı çıqmaq istər qarşıma?!
 
-S ə y a v ü ş
+Səyavüş
 Nə cür’ət!.. Çocuqmu söylədin bana?
 Ucuz oturmaz bu gülünc söz sana.
 
-G ə r ş i v ə z
+Gərşivəz
 Bir düşün, anana yazıq deyilmi?
 
-S ə y a v ü ş
+Səyavüş
 Boş öyünməkdənsə vuruşmaq eyi.
 Qılıclar parlar, bir qədər vuruşurlar.
 
-R ü s t ə m
+Rüstəm
 İran güvəndikcə böylə arslana,
 Gülünc olmaz hiç bir dosta, düşmana.
 
-G ə r ş i v ə z
+Gərşivəz
 (qalqar, yenə hücuma başlar)
 Böylə boş yaralar vız gəlir bizə.
 
-S ə y a v ü ş
+Səyavüş
 Bən hazırım.
 
-P i r a n
+Piran
 (xızlı adımlarla gəlir, hayqırır)
 Durun! Nə olmuş sizə?
 
-R ü s t ə m
+Rüstəm
 (Tusa, xüsusi)
 Kimdir şu ixtiyar, hanki qəhrəman?
 
-T u s
+Tus
 İştə Əfrasiyab vəziri Piran!
 
-P i r a n
+Piran
 Bu dəhşətlər niçin, bu qan niçindir?
 
-R ü s t ə m
+Rüstəm
 Onu sərdarınız Gərşivəz bilir
 
-G ə r ş i v ə z
+Gərşivəz
 Bənsiz alavlanmış bu kinli qavğa.
 
-R ü s t ə m
+Rüstəm
 (türk əskərlərini göstərir)
 Bunları coşduran hanki qasırğa?
 
-G ə r ş i v ə z
+Gərşivəz
 Bən göndərdim doğru xəbər bilsinlər,
 Gərginlik sirrini duyub gəlsinlər,
 Sonra baqdım ki, parlıyor qılıçlar.
 
-P i r a n
+Piran
 Fəqət niçin? Bəlli ki, bir səbəb var.
 
-R ü s t ə m
+Rüstəm
 (cibindən çıqardığı kağıza ona uzatır)
 İştə məktub, oqu!
 
-P i r a n
+Piran
 (oqur)
 Bu bir fitnədir.
 
-R ü s t ə m
+Rüstəm
 Ya o talanlar, o basqınlar nədir?
 
-P i r a n
+Piran
 Basqınmı? Hər zaman bildiyin oyun…
 Sizinkilər çalar qaramal, qoyun,
 Bizimkilər ərzaq için saldırır,
@@ -653,52 +653,52 @@ Məs’ulmu ya buna hökumət?.. Xayır!
 
 -Coşqun muzika… Bu sırada yarımçıplaq və yaralı bir yığın erkək köylü gəlir. Köylülər əllərindəki dəyənək, yaba, oraq və baltaları sallayaraq isyançı bir ahəng ilə.*
 
-İ x t i y a r
+İxtiyar
 İştə onlar, iştə onlar!
 Tüğyan edən şu azğınlar!
 Həp əzildik, həp soyulduq,
 Xain əllərdə məhv olduq.
 
-R ü s t ə m
+Rüstəm
 Göstər, hanı o xainlər?
 Cəza görsün birər-birər.
 
-A l t a y
+Altay
 (Həyəcan içində həm uzaqları, həm də İran əskərlərini göstərir.)
 Bir yandan Turanın qaçaq elləri,
 Bir yandan İranın azğın əskəri.
 Qanımızı içib-içib doydular,
 Qız-gəlini soyub çıplaq qoydular.
 
-İ x t i y a r
+İxtiyar
 Yüzlər soluq, gözlərdə fər qalmamış,
 Çökmüş göküslərdə cigər qalmamış.
 
-R ü s t ə m
+Rüstəm
 (ətrafındakılara)
 Ar olsun sizlərə, ar olsun, əvət!
 Əsla ummadığım alçaq xəyanət.
 Sizdən uğurludur taun, qasırğa,
 Xayır, yol verilməz bu azğınlığa.
 
-P i r a n
+Piran
 İştə, ən silinməz qara bir ləkə,
 Hiç də yaraşmıyor bu, əskərliyə.
 
-A l t a y
+Altay
 Lə’nət bu varlığa, yetər, usandıq,
 Kəndi yaqdığımız atəşdə yandıq.
 
-İ x t i y a r
+İxtiyar
 (köylüləri göstərir)
 Baqın bunlara, bir baqın bunlara!
 Nifrət sizə, sizdəki qanunlara!
 
-A l t a y
+Altay
 Taun da, vəba da uğurlu sizdən,
 Ölüm belə qaçar işgəncənizdən.
 
-S ə y a v ü ş
+Səyavüş
 (sarsılır, qızğın və coşğun)
 Ötər keçdiyiniz yerdə bayquşlar,
 Qəhrəman cildinə girən sərxoşlar!
@@ -709,7 +709,7 @@ Məgərsə çignəyən kəndi ordumuz.
 Qıtlıq, aclıq, tufan, ölüm, fırtına…
 Cümləsi bir yana, sizlər bir yana.
 
-A l t a y
+Altay
 And olsun vicdana, bu gündən sonra,
 Hər kim yan baqarsa şu yoqsullara,
 Yıldırımlar patlayacaq başında,
@@ -721,7 +721,7 @@ Pərdə
 
 -Keykavus sarayında başqa bir salon… Südabə taxt üzərində yaslanmış, cariyələr ətrafını sarmış. Rəqqasə – çinli qız incə və lirik musiqi ilə həmahəng olaraq şarqı söyləyib oynar.*
 
-R ə q q a s ə
+Rəqqasə
 Qayğısız baharın ılıq busəsi
 Tellərimə qondu zülmət uçarkən.
 Sərxoş bülbüllərin o bayğın səsi
@@ -732,44 +732,44 @@ Günəş üryan vücudumu əmdikcə,
 Bir tülə büründüm sanki lalədən.
 (Salonu tərk edər.)
 
-S ü d a b ə
+Südabə
 (qalqıb oturur, coşğun baqışlar və şən qəhqəhələrlə)
 Pək tühaf! Səyavüş öylə sandı ki,
 Zindan olur məzarım.
 Zülmətləri yaran böcəklər kibi
 Sönmək için parlarım.
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Halbuki bir quldur sana Keykavus.
 
-S ü d a b ə
+Südabə
 Çoq da bəni öymə, sus!
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 Sənsiz bütün cihan məhbəsdir ona.
 
-S ü d a b ə
+Südabə
 Xayır, inanmam buna.
 
-İ k i n c i c a r i y ə
+İkinci cariyə
 İnan, səhər yıldızına and olsun!
 
-B i r i n c i c a r i y ə
+Birinci cariyə
 Suriyənin şən qızına and olsun!
 
-S ü d a b ə
+Südabə
 (həzin bir ah ilə)
 Qarşımda diz çöksə bütün yer yüzü,
 Yenə Səyavüşdə könlümün gözü.
 Məhbəsdə inlərkən düşündüm onu,
 Aşqımın həp odur əvvəli, sonu.
 
-R ü b a b ə
+Rübabə
 (gəlir, son cümlələri dinlər)
 Yazıq!.. Bunca zəif bilməzdim səni,
 Öpsün zəfər dalğaları çöhrəni.
 
-S ü d a b ə
+Südabə
 Xayır, bu gün bənim halım başqadır,
 Könlümdəki çarpıntılar pək ağır.
 Bir diləyim varsa, onun visalı,
@@ -780,224 +780,224 @@ Onu al qanlarda görmək istərim,
 Saçlarından çələng örmək istərim.
 Muzika.
 
-K e y k a v u s
+Keykavus
 (gəlir, Südabəyi məhzun görüncə)
 Niçin dalmış yenə bahar günəşi?
 
-R ü b a b ə
+Rübabə
 Anarkən sıqıldı mənhus keçmişi.
 
-K e y k a v u s
+Keykavus
 Keçmişdən nə çıqar, yarın xoş olsun.
 
-R ü b a b ə
+Rübabə
 Lütfünüzə qarşı Südabə məmnun.
 
-P i ş x i d m ə t
+Pişxidmət
 (gəlir, əyilir)
 Çin elçisi!
 
-K e y k a v u s
+Keykavus
 Gəlsin!
 (Südabəyə)
 Səninlə sonra!..
 (Onlar çıqar, elçi gəlir. Ona yanında yer göstərir.)
 Buyur!
 
-E l ç i
+Elçi
 (oturur)
 Son görüşçün gəldim hüzura.
 
-K e y k a v u s
+Keykavus
 Əfrasiyab haqqında fikriniz nə?
 
-E l ç i
+Elçi
 O bir təhlükədir İranə, Çinə,
 Gündən-günə aşıb durur həddini,
 Həm sizə, həm bizə qarşı var kini.
 
-K e y k a v u s
+Keykavus
 Qorqutamaz bizi öylə fırtına,
 Məndən səlam edin Çin xaqanına!
 Dostluğumuz sağlam, təməlli olsa,
 Altay üfüqləri batar həp yasa.
 
-E l ç i
+Elçi
 Əlbir olsaq, əvət, onlar tez susar.
 
-S ü d a b ə
+Südabə
 (rəqqasə və kösə ilə bərabər gəlir. Keykavusa.)
 Rəqqasənin sizə bir ricası var.
 
-K e y k a v u s
+Keykavus
 Nədir?
 
-S ü d a b ə
+Südabə
 Diyor: lələm Çinə getməsin,
 Çocuqluqdan bəri alışmış ona,
 Ayrılıq yük olur incə ruhuna.
 
-K e y k a v u s
+Keykavus
 Qalsın.
 
-K ö s ə
+Kösə
 (əyilərək)
 Təşəkkürlər!..
 
-K e y k a v u s
+Keykavus
 (elçiyə)
 Həp gətirdiyin
 Töhfələr bir yana, şu qız bir yana.
 
-S ü d a b ə
+Südabə
 O pək sevimli bir munisdir bana,
 Parlaq bir incidir, misli yoq onun.
 
-K e y k a v u s
+Keykavus
 Pək gözəl, adı qoy Dürdanə olsun.
 
-S ü d a b ə
+Südabə
 Qurnaz ixtiyar da zərif bir insan!
 (Digər salona keçərlər.)
 
-K e y k a v u s
+Keykavus
 Pək tühafdır, əvət.
 
-P i ş x i d m ə t
+Pişxidmət
 (gəlir, təmənna edər)
 Rüstəm pəhləvan!
 
-K e y k a v u s
+Keykavus
 Çağır gəlsin.
 
-E l ç i
+Elçi
 Bən gedəyim.
 (Təmənna edib çıqar.)
 
-K e y k a v u s
+Keykavus
 İzzətlə!..
 (Ətrafa.)
 Nə tez? Niçin geri dönsün o böylə?!
 
-R ü s t ə m
+Rüstəm
 (Bəhramla girər, əskərcə təmənna edərək.)
 Səlam!..
 
-K e y k a v u s
+Keykavus
 Nə yapdınız? Nə oldu qavğa?
 
-R ü s t ə m
+Rüstəm
 Ordular vuruşdu qarşı-qarşıya.
 
-K e y k a v u s
+Keykavus
 Sonra?
 
-R ü s t ə m
+Rüstəm
 Birər-birər başlandı döyüş,
 Gərşivəzə üstün gəldi Səyavüş.
 
-K e y k a v u s
+Keykavus
 (məğrur və məmnun)
 Həlal olsun ona qəhrəman adı.
 
-R ü s t ə m
+Rüstəm
 Dostlar deyil, düşman da alqışladı.
 
-K e y k a v u s
+Keykavus
 Sonra?
 
-R ü s t ə m
+Rüstəm
 Piran gəldi, xəbər verdi ki,
 Onlarda olmamış qavğa istəyi.
 
-K e y k a v u s
+Keykavus
 (sinirli)
 Ya kimlərdir basqın yapan alçaqlar?
 
-R ü s t ə m
+Rüstəm
 Bir yığın ac, başı pozuq qaçaqlar.
 
-K e y k a v u s
+Keykavus
 Sonra?
 
-R ü s t ə m
+Rüstəm
 Haqsız qanlar aqmasın deyə,
 Səyavüşlə Piran gəldi bir rə’yə.
 
-K e y k a v u s
+Keykavus
 Nasıl?
 
-R ü s t ə m
+Rüstəm
 Barışdılar.
 
-K e y k a v u s
+Keykavus
 (qızğın)
 Barışdılarmı?!
 
-R ü s t ə m
+Rüstəm
 Yersiz vuruşmanın mə’nası varmı?
 
-K e y k a v u s
+Keykavus
 Xəyanət! Xəyanət!.. Alçaq xəyanət!
 Əfrasiyabdandır bu hiylə əlbət.
 
-R ü s t ə m
+Rüstəm
 Hiç də öylə deyil, basqın yapanlar;
 Həpsi yol vuranlar, yoldan sapanlar,
 Yalnız onlarmı ya, bizimkilər də
 Dirlik qoymadılar qomşu köylərdə.
 
-K e y k a v u s
+Keykavus
 Köylər dağılsa da ağrıtmaz bəni,
 Ancaq Əfrasiyab bilsin həddini.
 
-R ü s t ə m
+Rüstəm
 Bir səbəb yoq ikən, bəncə bu qavğa
 Ağır bir zərbədir qəhrəmanlığa.
 
-K e y k a v u s
+Keykavus
 (acı və alaycı qəhqəhə ilə)
 İştə, hər ikiniz qorqaq və miskin!
 Səyavüş də xain, Rüstəm də xain!..
 
-R ü s t ə m
+Rüstəm
 (sərt və kinli)
 Qorqaqmı, xainmi?! Çirkin iftira!
 Dayanmaz insan bu təhqirə əsla!
 
-K e y k a v u s
+Keykavus
 (bağırır)
 Rüstəm!
 
-R ü s t ə m
+Rüstəm
 (eyni ahənglə)
 Həddini bil, nə sandın bəni?
 
-K e y k a v u s
+Keykavus
 Sus! Şöhrətin məğrur etməsin səni.
 
-R ü s t ə m
+Rüstəm
 Saqın, güvənmə çoq təxtü tacına!
 
-K e y k a v u s
+Keykavus
 (sinirli adımlarla gəzinərək)
 Səyavüş də söz yoq, uymuşdur sana,
 Hər ikiniz asi! Azğın bir asi!
 Layiq sizə ancaq ölüm cəzası!..
 (Salonu tərk edər.)
 
-R ü s t ə m
+Rüstəm
 (sarsılır, Bəhrama)
 Eşitdinmi böhtanları?
 Eşitdinmi həzyanları?!
 İştə quduz bir canavar,
 Başda ölüm xülyası var.
 
-B ə h r a m
+Bəhram
 Çıldırsa da farqı yoqdur,
 Sənin gücün daha çoqdur.
 
-R ü s t ə m
+Rüstəm
 Artıq bana oldu əyan;
 Cənnət imiş Zabilistan.
 Dönməliyim əski yurda,
@@ -1005,10 +1005,10 @@ Namus, şərəf həpsi orda!..
 
 (Südabə pərdə arqasından görünür və geri çəkilir.)
 
-B ə h r a m
+Bəhram
 Ya Səyavüş!
 
-R ü s t ə m
+Rüstəm
 Hiçdir sonu,
 Çabuq, yoldan çevir onu!
 Gördüyünü söylə, həmən
@@ -1028,7 +1028,7 @@ Artıq yetər, lə’nət olsun!
 Ölüm qoqan şəhvətlərə!..
 Gedərlər.
 
-S ü d a b ə
+Südabə
 (pərdə arqasından çıqar, acı qəhqəhə ilə)
 Get, Südabə çoq inlətdi
 Sənin kibi arslanları.

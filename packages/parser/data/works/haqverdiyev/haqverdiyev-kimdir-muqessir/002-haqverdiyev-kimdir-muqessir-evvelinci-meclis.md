@@ -202,15 +202,15 @@ Ba har. Bax sabahdan bəri boş-boş söyləyirsən, İndi istəsəydin bir quca
 *Qasım bəy gedir. Mahmud və Bahar baş əyə-əyə aparıb ötürüb, ikisi də mütəhəyyir*
 *qayıdırlar.*
 
-**Mahmud**. B a h a r!
+**Mahmud**. Bahar!
 
-**Bahar**. Nədir, M a h m u d?
+**Bahar**. Nədir, Mahmud?
 
 **Mahmud**. Bu nə işdi?
 
-**Bahar**. M a h m u d!
+**Bahar**. Mahmud!
 
-**Mahmud**. Nədir, B a h a r?
+**Mahmud**. Nədir, Bahar?
 
 **Bahar**. Bu nə işdi?
 

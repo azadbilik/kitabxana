@@ -153,7 +153,7 @@ Mi rzəFətəli. Səbr et, ağa Dərviş, səbr et! Mən sənin barəndə səhv 
 
 **Mirzə Fətəli** (çağırır). A gədə. (Nökər daxil olur.) Dərvişi yola sal, getsin.
 
-**Nökər**. Baba D ə r v i ş, buyur.
+**Nökər**. Baba Dərviş, buyur.
 
 Dərviş Məstəli şah (Mirzə Fətəliyə). Əməlindən peşman olmasaydın, görərdin gününü. (Gedir.)
 

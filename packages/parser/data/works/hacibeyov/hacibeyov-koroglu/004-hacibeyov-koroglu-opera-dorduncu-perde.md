@@ -13,28 +13,28 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Koro%C4%9Flu%20(opera)%2FD%C3%B6rd%C3%BCnc%C3%BC%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-X a n ə n d ə q ı z--
+Xanəndə qız--
 
 Saqi, benure-bade bərəfruz came-ma (2 dəfə)
 Mütrüb, be gu ke, kare-cahan şod bekame-ma. (2 dəfə)
 Bekame-ma … aman ey … aman ey …
 
-Q ı z l a r x o r u--
+Qızlar xoru--
 
 Yarım hey … yarım ey ….
 
-X a n ə n d ə q ı z--
+Xanəndə qız--
 
 Aman ey … aman, aman, bekame-ma, bekame-ma.
 
-Q ı z l a r x o r u--
+Qızlar xoru--
 
 Əhsən qara saçlara, qara qaşlara,
 Qara gözlərə, qara xallara.
 Məcnun kimi yar məni saldı çöllərə,
 Saldı dillərə, yaman hallara, yaman hallara. (2 dəfə)
 
-X a n ə n d ə q ı z--
+Xanəndə qız--
 
 Ma dər piyalə əkse-ruxi-yar dideim,
 Ey bixəbər ze ləzzəte-şurbe-modame-ma.
@@ -42,16 +42,16 @@ Aman ey, aman ey, aman ey….
 Yarım ey, yarım ey, aman ey, aman….
 Modame-ma, modame-ma.
 
-Q ı z l a r x o r u--
+Qızlar xoru--
 
 Əhsən qara saçlara, qara qaşlara,
 Qara gözlərə, qara xallara.
 Məcnun kimi yar məni saldı çöllərə,
 Saldı dillərə, yaman hallara, yaman hallara.
 
-R ə q s.
+Rəqs.
 
-Q ı z l a r x o r u--
+Qızlar xoru--
 
 Gözəl xanım, sən mənim canım, naz eyləmə.
 Bizimlə sən bir şirin söhbət-saz elə,
@@ -59,33 +59,33 @@ Kərəm qıl gəl, lütfünü bizdən az eləmə,
 Sən bir gülsən, gəl xəzanimi yaz elə,
 Naz elə, bala, saz elə, bala, yaz elə, bala, hey!…
 
-R ə q s.
+Rəqs.
 
-K o r o ğ l u n u n çıxışı.
+Koroğlunun çıxışı.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Bu kimdir, nəçidir?
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Aşığa bənzəyir.
 
-H ə s ə n x a n--
+Həsənxan--
 
 İzinsiz girdin sən tez içəri,
 Səlam vermədin nədən ötəri?
 
-K o r o ğ l u--
+Koroğlu--
 
 Səlam verdim, səlamım almadılar,
 Səlam kəssin bəyi də, ya xanı da.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Aşıqsansa əgər, hünərini göstər.
 
-K o r o ğ l u--
+Koroğlu--
 
 Göstərim, izin verin.
 Çünki oldun dəyirmançı,
@@ -128,50 +128,50 @@ Nədir əmrin, tacidarım, sərvərim?
 Nazlı yarım, gülüzarım, işvəkarım, hey….
 Nədir əmrin, qəddi rəna dilbərim?…
 
-H a m ı--
+Hamı--
 
 Afərin!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Aşıq olmağına aşıqdır.
 
-E h s a n p a ş a--
+Ehsan paşa--
 Aşıq olmağına aşıqdır.
 
-X o r--
+Xor--
 
 Qəzəlləmə söylə!
 
-K o r o ğ l u--
+Koroğlu--
 
 Koroğlunun Qıratını gözəllərəm mən çox
 (kənara)
 
 Görüm Qırat burdadır, ya yox!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Koroğlunu tanıyırsan?
 
-K o r o ğ l u--
+Koroğlu--
 
 Tanıyıram!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Qıratını tanıyırsan?
 
-K o r o ğ l u--
+Koroğlu--
 
 Tanıyıram!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Sən indi ki, tanıyırsan,
 Bir gözəlləmə söylə, söylə!
 
-K o r o ğ l u--
+Koroğlu--
 
 Eşitsin xanlar, paşalar,
 Eşitsin bəylər, ağalar,
@@ -188,34 +188,34 @@ Yeri, yatağı, oynağı
 Çənlibeldir, (2 dəfə)
 Çənlibeldir Qıratın.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Aşıq, tərifini etdiyin Qırat,
 Koroğludan bizə edilib sovqat.
 Neçə gündür ki, at tolamda yatır,
 Yeyir, içir və şıllaq atır, ha, ha, ha….
 
-K o r o ğ l u--
+Koroğlu--
 
 Ola bilməz bu iş, sən aldanmısan,
 Ayrı düşməz Qırat çün Koroğludan.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Polad, Qıratı get çıxar toladan,
 Onda görək, kimdir adam aldadan?
 Aldatmış olsa məni Həmzə,
 Bəlkə, doğratdıraram onu tikə-tikə.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Aşıq, bir şikəstə!
 
-K o r o ğ l u--
+Koroğlu--
 
 Oxuram, baş üstə, baş üstə!
 
-Ç a l ı r.
+Çalır.
 
 Nazlı yarım, vəslə çatdım.
 Keçdi hicran günləri.
@@ -236,7 +236,7 @@ Dərdi-hicran, vəsli canan,
 Zülfü reyhan, qəlbi viran,
 Dil pərişan günləri.
 
-X o r--
+Xor--
 
 Yaxşı, yaxşı, bağla qolların.
 Möhkəm örtün qaçmaq yolların.
@@ -245,7 +245,7 @@ Xəncərinin gordasın salın.
 Alın onun bütün malın.
 Yanında beş nəfər qalın.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Axtarırdım səni göydə, yerdə düşdün əlimə.
 Əmr edərəm doğrasınlar səni dilim-dilimə.
@@ -262,14 +262,14 @@ Nə Koroğlu, nə Koroğlu, nə şil oğlu, nə lal.
 Axtarırdım səni göydə, yerdə düşdün əlimə,
 Əmr edərəm doğrasınlar səni dilim-dilimə.
 
-Ə y a n l a r--
+Əyanlar--
 
 Afərin, Həmzə bəy!
 Sözlərin doğru çıxdı, afərin!
 Rədd olar, məhv olar, bir kərə
 Başımızdan bu bəla.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Nigarı verdim sənə mən,
 Həmzə, Nigar sənindir, al,
@@ -278,7 +278,7 @@ Nigar gözəldir, ədası qəmzə,
 Nigar sənindir,
 Al, o yar sənindir.
 
-H a m ı--
+Hamı--
 
 Nigar gözəldir, ədası qəmzə,
 Nigar sənindir, al,
@@ -287,20 +287,20 @@ Sevgili, nazlı dilbərim,
 Gəlsin Nigar, tez gəlsin Nigar,
 Tez gəlsin Nigar.
 
-N i g a r--
+Nigar--
 
 Ax … bu nə müsibət!
 
-K o r o ğ l u--
+Koroğlu--
 
 Elədin xəyanət!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Nigar, Həmzə bəyin göstərdiyi şanlı rəşadət,
 Bizi şad eylədi, verdi sənə fəxri səadət.
 
-T ə l x ə k (daxil olur)--
+Təlxək (daxil olur)--
 
 Nay, nay, nay!…
 Mən demədim bəsdir ona bir nəfər?!
@@ -310,57 +310,57 @@ Bəxtəvərəm, bəxtəvərəm, bəxtəvər.
 İstədilər göndərələr üstünə on min pələng,
 Mənsə dedim bəsdir ona getsə keçəl Həmzə bəy.
 
-F ə r r a ş--
+Fərraş--
 
 Xan sağ olsun!
 Mahaldan gətirdilər bir nəfər,
 Bizlərdən Koroğluya aparırmış xəbərlər.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Kim göndərirmiş onu?
 
-F ə r r a ş--
+Fərraş--
 
 Əsla deməz, gizlədir,
 Nə qədri versən əzab,
 Ölsə də dinmir, demir.
 
-N i g a r--
+Nigar--
 
 Ah!…
 
-H ə s ə n x a n--
+Həsənxan--
 
 Səni kim göndərib, de görüm, alçaq?!
 
-E y v a z--
+Eyvaz--
 
 Vurun, öldürün, demərəm ancaq.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Cəlladı çağırın.
 
-N i g a r--
+Nigar--
 
 Qoyun mən deyim,
 Kimin göndərdiyin sizə söyləyim.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Kim imiş göndərən?
 
-N i g a r--
+Nigar--
 
 Göndərən mənəm.
 Bunu anlayın, mən sizə düşmənəm!
 
-H a m ı--
+Hamı--
 
 Belə bəs, belə bəs, belə, belə!…
 
-N i g a r--
+Nigar--
 
 Bir görün, mən sizə nə deyəcəyəm hələ.
 Bir yığın zülmkar, bir yığın cəllad,
@@ -373,45 +373,45 @@ Bu gün əzilənlər əzər sizləri,
 Xan zülmündən qurtararlar bizləri,
 Qurtararlar bizləri!
 
-Ə y a n l a r--
+Əyanlar--
 
 Rədd edilsin, məhv edilsin, öldürülsün xainə,
 Qoy cəza görsün, xəyanət eyləmişdir xaninə!
 
-H ə m z ə--
+Həmzə--
 
 Ax! Qəlbimdəki məhəbbət
 Döndü, oldu bir nifrət ol xainə!
 
-Ə y a n l a r--
+Əyanlar--
 
 Ay tutun, qoymayın! (5 dəfə)
 
-H ə s ə n x a n--
+Həsənxan--
 
 Ay tutun, qoymayın, tez Koroğlunu,
 Tez tutun, qoymayın, öldürün onu!
 
-X o r--
+Xor--
 
 Ay tutun, qoymayın! (5 dəfə)
 Ay tutun, qoymayın, tez Koroğlunu,
 Tez tutun, qoymayın, öldürün onu!
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Xan sağ olsun!
 Polad verdi Qıratı,
 Mindirib Koroğlunu, tez qaçırtdı.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Bu üç xainin də kəsilsin başı!
 
-H a m ı--
+Hamı--
 
 Cəzaya verilsin qohumu, qardaşı!
 
-N i g a r, P o l a d, E y v a z--Koroglu sag olsun!…
+Nigar, Polad, Eyvaz--Koroglu sag olsun!…
 
 PƏRDƏ

@@ -220,7 +220,7 @@ Rəşid də institut otaqlarında, tələbələr qabağında kimyadan təcrübə
 
 – Çatar!
 
-– Rektor ilə şərt kəsmişik, – gələn ayın axırında bizim m ə ru zəmizi konfransa qoyurlar, gərək onacan başa çatdıraq. Aspirantların məruzələrini yuxarıdan, qonşu institutlardan gələn alim yoldaşlar da eşidəcəklər!
+– Rektor ilə şərt kəsmişik, – gələn ayın axırında bizim məru zəmizi konfransa qoyurlar, gərək onacan başa çatdıraq. Aspirantların məruzələrini yuxarıdan, qonşu institutlardan gələn alim yoldaşlar da eşidəcəklər!
 
 – Sizin köməkliyiniz olsa, elə bilirəm vaxtında başa çatdırarıq, yoldaş professor.
 

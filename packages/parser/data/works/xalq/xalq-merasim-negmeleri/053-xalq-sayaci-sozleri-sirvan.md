@@ -49,7 +49,7 @@ Bir yekə keçi gəldi.
 
 SAYAÇI SÖZLƏRİ Nənəm, ay
 çəmli qoyun,
-B o y n u
+Boynu
 Qoyunun beşi gəldi, mərcəmli qoyun.
 
 Dolandı keşi gəldi,

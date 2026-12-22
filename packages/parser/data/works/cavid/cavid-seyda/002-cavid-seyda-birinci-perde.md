@@ -143,14 +143,14 @@ parlaq bir həqiqət qarşısında bulunmuş olurdu.
 
 Şeyda. Əvət, Roza gerçəkdən pək sevimli xilqət, pək nazlı afət...
 
-Ə ş r ə f . Doğrusu, bən hənuz böylə füsunkar bir gözələ təsadüf etmədim. (Bir
+Əşrəf . Doğrusu, bən hənuz böylə füsunkar bir gözələ təsadüf etmədim. (Bir
 cığara yaqıb da düşüncəli adımlarla çıqar).
 
 Rəuf (Şeydaya). İştə, sana müdhiş bir rəqib!..
 
 Şeyda. Əvət, hərif pək mütəəssir oldu.
 
-Bu sırada Qara Musa ilə Y u s i f daxil olur. Musa, qara bənizli, ortayaşlı,
+Bu sırada Qara Musa ilə Yusif daxil olur. Musa, qara bənizli, ortayaşlı,
 ortaboylu, qorqunc simalı bir tipdir. Sol əli biləyinin yarısına qadar ağ bez ilə
 sarınmış, üzərindəki əlbisə olduqca əski və yamalıdır. Qardşı Yusif isə vərəmin son
 devrlərini keçirməkdə olan solğun bənizli bir gəncdir.
@@ -166,11 +166,11 @@ gəlirim. Canın sıqılsa bəni bəkləməzsin, faytona oturur da evə gedərsi
 Şeydayə) Müsaidənizlə, əfəndim, sizinlə sonar görüşürüz. (Çıqar.)
 Şeyda (Yusifə). Nerdən əcəba, doktordanmı gəliyorsunuz?
 
-Y u s i f . Əvət. (Bir-iki öksürür.)
+Yusif . Əvət. (Bir-iki öksürür.)
 
 Şeyda. Kəndini nasıl hiss ediyorsun? Keçənlərə nisbətən eyisin, deyilmi?
 
-Y u s i f (acı və mə’nalı təbəssümlə). Şübhəsiz, əfəndim!.. Şimdi olmasa belə,
+Yusif (acı və mə’nalı təbəssümlə). Şübhəsiz, əfəndim!.. Şimdi olmasa belə,
 azacıq sonra büsbütün eyiləşirim, həm də şu iztirablra vidayla əbədiyyən rahatlanırım.
 (Məndilini ağzına tutaraq bir qaç dəfə öksürür).
 
@@ -181,7 +181,7 @@ Rəuf. Əvət, əzizim, hər işdə səbir və mətanət lazim... Hissiyyata qap
 için məraq edənlər təhlükəyi kəndi əlləri ilə də’vət etmiş olurlar. Inşallah, az bir
 zamanda sağalıb, eyiləşirsin, fəqət bir daha mətbəədə çalışmayacağına əminim.
 
-Y u s i f . Xayır, əfəndim, xayır... Hər ikiniz yanılıyorsunuz, yaxud öylə görünmək
+Yusif . Xayır, əfəndim, xayır... Hər ikiniz yanılıyorsunuz, yaxud öylə görünmək
 istiyorsunuz. Halbuki doktorların mə’yus baqışları, bildiklərin sönük təsəlliləri,
 Musanın, o bədbaxt qardaşımın iztirab və əndişələri, həp sönüb bitdiyimə birər aydın
 şahiddir. (Sürəkli və şiddətli öksürüklərdən sonra yerindən qalqaraq). Uf, uf! Hiç bir
@@ -196,32 +196,32 @@ qaplar. Bu sırada mürəttiblər birər-birər, ikişər-ikişər, kirli iş ə
 sağlam, kiminin bənzi solmuş, kimi qanburlaşmış; birisi də gözünü qara məndililə sarmış...
 Qalın gevdəli, gur səsli Məs’ud isə ən arqada gəlir.
 
-B i r i n c i m ü r ə t t i b (arqadaşlarına). Yusifi gördünüzmü? Allah, Allah, bu nə
+Birinci mürəttib (arqadaşlarına). Yusifi gördünüzmü? Allah, Allah, bu nə
 hal, bu nə qiyafət!? İnsan yüzünə baqmağa belə cəsarət edəmiyor. Məs’ud. Sən nə
 zənn etdin, paşam? Bu mürəttiblikdir, şaka deyil a! Hərif tam altı yıldır ki, məhbəsdən
 fərqi olmayan şu mənhus mətbəədə çalışıb durmuş...
 
-İ k i n c i m ü r ə t t i b . Zavallı!.. Hiç olmasa bir qadar parası olsaydı... Məs’ud
+İkinci mürəttib . Zavallı!.. Hiç olmasa bir qadar parası olsaydı... Məs’ud
 (laübali). Çocuqmusun, yahu, mürəttibdə paramı bulunur? On iki yıldır ki, bu kargahialəmpənahda
 çalışıb çapalıyorum və kamali-iftixar ilə baş mürəttiblik vəzifəsini ifa
 ediyorum; halbuki cibihumayunumda bir fülus belə bayat para yoq.
 
-B i r i n c i m ü r ə t t i b (təəssüflə). İştə Qara Musa göz önündə!.. Qurşun tozu
+Birinci mürəttib (təəssüflə). İştə Qara Musa göz önündə!.. Qurşun tozu
 yutaraq, alın təri dökdüyü halda aldığı mükafat nə!? Bir danəcik mə’sum yavrusu
 sıtmalar içində qəhr olub gediyor, kəndisi də bin dürlü müsibət, bin dürlü fəlakət
 qarşısında çırpınıb duruyor. Zavallı!.. Ailəsini bəsləyəcək bir ələ, nasırlı, minnətsiz bir
 ələ güvənirkən, Tanrı onu da ona çoq gördü.
 
-İ k i n c i m ü r ə t t i b . Pəki, bundan sonra bədbaxtın halı nə olacaq?
+İkinci mürəttib . Pəki, bundan sonra bədbaxtın halı nə olacaq?
 Dərmansız, ailəsini nasıl bəsləyəcək? Nasıl bəsləyə biləcək!? Məs’ud (acı
 təbəssümlə). Məraq etmə, orası pək qolay... Oturduğu ev Məcid əfəndinin yanında
 rəhn... həm də yarıfiatına... Şimdiyə qadar o paradan üçdə iki payını alıb xəstələrinə
 yedirmiş, qalan bir payını da, şübhəsiz, bu günlərdə alıb bitirir. İştə əsil fəlakət, əsil
 səfalət də bundan sonra başlar.
 
-B i r i n c i m ü r ə t t i b . Ah, insafsız, mərhəmətsiz!..
+Birinci mürəttib . Ah, insafsız, mərhəmətsiz!..
 
-İ k i n c i m ü r ə t t i b . Xalqın qanına girdiyi yetişmiyormuş kibi bir də eveşiyinə,
+İkinci mürəttib . Xalqın qanına girdiyi yetişmiyormuş kibi bir də eveşiyinə,
 var-yoquna göz dikiyor. Şeyda. Əcəba qüsur kimdə?.. Məcid əfəndidəmi?
 Yoqsa ondan insaf, mərhəmət uman sadədillərdəmi? Bu dünya çəkişib-çarpışma
 dünyasıdır. Təbii, o sizin qanınızı sorub sümürmək istər: fəqət sizdə də himmət
@@ -232,12 +232,12 @@ kənardan seyr ediyorsunuz; halbuki yarın həpiniz, əvət, həpiniz şu qanlı
 keçiddən keçməyə məcbur olacaqsınız. Əfsus ki, son nədamət, son fəryad hiç bir
 fayda verməyəcək.
 
-B i r i n c i m ü r ə t t i b . Nə yapmalı, əfəndim, nə yapmalı? Həpimiz aciz,
+Birinci mürəttib . Nə yapmalı, əfəndim, nə yapmalı? Həpimiz aciz,
 həpimiz gücsüz...
 
-İ k i n c i m ü r ə t t i b . Ah, şu istibdad qorqusilə keçinmək bəlası olmasaydı!..
+İkinci mürəttib . Ah, şu istibdad qorqusilə keçinmək bəlası olmasaydı!..
 
-Ş e y d a. Xayır, əzizim! Bəncə şu bəhanələrin hiç bir əhəmiyyəti, hiç bir mə’nası
+Şeyda. Xayır, əzizim! Bəncə şu bəhanələrin hiç bir əhəmiyyəti, hiç bir mə’nası
 yoq. Yer yüzünü sarmış olan bütün əmələlər, bütün
 füqərayi-kasibə həp sizin kibi düşünsələr, bəşəriyyət bir çoq əsrlər daha ayaqlar
 altında əzilməyə məhkum olur. Halbuki bütün cihanı bəsləyən, bütün orduları
@@ -246,9 +246,9 @@ sandığınız əmələlər, həp o nasırlı əllərdir. Bu gün yer yüzünün
 fəlakəti yalnız o əllərə baqıyor. Əmin olunuz ki, o əllər bir gün çalışmaz olursa, bütün
 bəşəriyyət şaşırır, bütün dünya hərəkətsiz qalır.
 
-B i r i n c i m ü r ə t t i b . İştə yalnız qeyrət və cəsarət istiyor.
+Birinci mürəttib . İştə yalnız qeyrət və cəsarət istiyor.
 
-İ k i n c i m ü r ə t t i b . Əvət, yalnız səbat və mətanət istiyor. Məs’ud (saata
+İkinci mürəttib . Əvət, yalnız səbat və mətanət istiyor. Məs’ud (saata
 baqaraq). Artıq vaqt keçiyor. Haydı, iş başına, arş!..
 
 Mürəttiblər gurultu ilə mətbəəyə enərlər.
@@ -304,10 +304,10 @@ inqilab ocağımı?
 
 -Şeyda düşünüb durur.*
 
-M ə c i d ə f ə n d i . Düşünmə, mətbəədə bir alacağın varsa, söylə!..
+Məcid əfəndi . Düşünmə, mətbəədə bir alacağın varsa, söylə!..
 Şeyda. Xayır...
 
-M ə c i d ə f ə n d i . Daha bəkləyib durmaqda mə’na yoq... Haydı, gedə bilirsin.
+Məcid əfəndi . Daha bəkləyib durmaqda mə’na yoq... Haydı, gedə bilirsin.
 Şeyda (paltosunu alaraq sinirli və mütəəssir). Lakin... Lakin...
 Məcid əfəndi (sözünü kəsərək). Haydı, yavrum, haydı!.. Başqa laf istəməm.
 Şeyda (kinli bir baqışla Məcid əfəndiyi süzərək yarım səslə). Ah, əvət!.. (Deyə
@@ -317,7 +317,7 @@ Məcid əfəndi (Musaya). Pəki, sən nə istiyorsun?
 
 Mu s a . Əgər mümkün olsa...
 
-M ə c i d ə f ə n d i . Söylə, bitir! Bəkləyəcək vaqtım yoq...
+Məcid əfəndi . Söylə, bitir! Bəkləyəcək vaqtım yoq...
 
 Mu s a . Əgər mümkün olsa bir qadar para veriniz, bir də...
 Məcid əfəndi (usanmış bir halda). Pəki, bir də?..
@@ -331,18 +331,18 @@ yazaraq). Haydı, gəl də, imza et...
 Musa (imza edərək). Əfəndim, şu para da ancaq iki ay evi idarə edər. Lakin
 sonra... Ah, hər halda bana bir iş verməlisiniz.
 
-M ə c i d ə f ə n d i . İş yoq deyil, fəqət tək əldən səs çıqmaz.
+Məcid əfəndi . İş yoq deyil, fəqət tək əldən səs çıqmaz.
 
 Mu s a . Pəki, bu əl ki, mətbəədə əzilmiş, o əl sahibinə burada da iş bulunmazsa,
 əcəba, nerdə bulunur?
 
-M ə c i d ə f ə n d i . Nə yapalım? Qüsur kəndində. Üsulluca hərəkət etməliydin.
+Məcid əfəndi . Nə yapalım? Qüsur kəndində. Üsulluca hərəkət etməliydin.
 Mu s a . Əfəndim, bən hiç... Fəqət çoluq-çocuğumu düşünməlisiniz.
 
-M ə c i d ə f ə n d i . Yoq dedilər. Artıq bitdi. Musa (çıqmaq üzrə qapıya yaqlaşır,
+Məcid əfəndi . Yoq dedilər. Artıq bitdi. Musa (çıqmaq üzrə qapıya yaqlaşır,
 bir daha dönərək). Əfəndim!
 
-M ə c i d ə f ə n d i . Haydı, get, daha söylənib durma!
+Məcid əfəndi . Haydı, get, daha söylənib durma!
 
 Musa (sinirli). Əfəndim, bən sizdən yardım diləmiyorum, mərhəmət ummuyorum.
 Yalnız bir iş, bir vəzifə istiyorum. (Həyəcanlı.) Yalnız bir iş... yalnız bir vəzifə!..

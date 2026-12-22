@@ -20,7 +20,7 @@ Fə əlfəhumu-l-qavmu ravbə niyəmə
 
 Bölümləmə və təfiləyə salma:
 Fə əmma /Təmimun/ Təmimu b/ nu Nurrin
-f ə ‘ U l ü n
+f ə ‘ Ulün
 5 ə l 1 m
 Fə alfa /humu-l-qav/ mu ravbə/ niyəmə
 f ə ‘ U 1 ü n
@@ -55,7 +55,7 @@ Yunəssi-r-ruvatə-l-ləzi qad ravav
 “Mən hətta ravilərin yadlarından çıxardıqları çətin bir şeri sizin üçün söyləyəcəyəm”.
 Bölümləmə və təfiləyə salma:
 Və ərvi /mine-ş-şə/ ri şi’ran/ ’avısan
-f ə ‘ U l ü n
+f ə ‘ Ulün
 s ə 1 1 m
 Yunəssi-r- /ruvatə-l-/ ləzi qad/ rəvav
 f ə ‘ U 1 ü n/ fə’al
@@ -77,7 +77,7 @@ f ə ‘ U 1 ü n
 s ə 1 i m
 Xələt min /Süleyma/ və min may/ yah
 f ə ‘ U 1 ü n/ fə’l
-s ə l i m /əbtər
+səlim /əbtər
 
 Onun müsərrası:
 Ə ləm təs’əli-l-qavmə ’an hamzəh
@@ -206,10 +206,10 @@ Fəşəcəkə və əhzənəkə-t-talalu
 Bölümləmə və təfiləyə salma:
 Ə bəkey /tə’alə/ talalin/ tarabən
 f ə ‘ i 1 ü n
-m ə x b u n
+məxbun
 Fəşəcə /kə və ah/ zənəkə-t-/talalu
 f ə ‘ i 1 ü n
-m ə x b u n
+məxbun
 Onun kimi
 Əşcəkə təşəttətu şə’bi-l-hayyi,
 Fə’əntə ləhu əriə’un, vasibu

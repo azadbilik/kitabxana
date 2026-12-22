@@ -13,29 +13,29 @@ status: DRAFT
 ---
 Mehriban qardaşım, Mirzə Ağa! Allah ömrünüzü uzun eləsin.
 
-Sizin şirin məktubunuz gəlib yetişdi. Əsərinizi başdan-ayağa oxudum. Sizə min təhsin və afərin göndərirəm; sizin qeyrət və zövqünüzdən vəcdə gəlirəm. Ümid edirəm ki, həmişə vaxtınızı fransızların istilahınca “d r a m a” fənni adlanan bu şərəfli fənnə sərf edərək çox tərəqqi edəcəksiniz və bu fəndə qeyri vətəndaşlarınıza, həmməzhəblərinizə rəhbər olacaqsınız.
+Sizin şirin məktubunuz gəlib yetişdi. Əsərinizi başdan-ayağa oxudum. Sizə min təhsin və afərin göndərirəm; sizin qeyrət və zövqünüzdən vəcdə gəlirəm. Ümid edirəm ki, həmişə vaxtınızı fransızların istilahınca “drama” fənni adlanan bu şərəfli fənnə sərf edərək çox tərəqqi edəcəksiniz və bu fəndə qeyri vətəndaşlarınıza, həmməzhəblərinizə rəhbər olacaqsınız.
 
 Amma hələlik işinizin başlanğıcı olduğu üçün, gərək mən əsərinizin bə’zi nöqsanlarını sizə göstərəm ki, bundan sonra gözüaçıq olasınız; tainki, bu fənnə dair yazdığınız əsərdə nöqsan tutulacaq yer qalmasın və sizin əsəriniz xass və avamın xoşuna gəlsin.
 
 Nöqsanları saymağa başlamazdan əvvəl bilmək lazımdır ki, t e a t r nə olan şeydir.
 
-Teatr – uca və geniş bir salondan ibarətdir ki, içərisi üç tərəfdən divarlara bitişmiş olur, altlı-üstlü lojaların üzü dördüncü tərəfinə baxır. Ölkənin əhalisi – əşrafdan, tacirlərdən tutmuş kasıblaradək hər sinif adamlar – keyfi istəyəndə kişili-qadınlı giriş haqqı vermək şərti ilə gecələr bu salona daxil olub, bə’ziləri lojalarda, bə’ziləri isə parterdə oturub tamaşa edirlər. Ölkənin padşahı da hərdənbir teatra təşrif gətirib, öz əyalı və uşaqları ilə bərabər ona məxsus olan lojada oturur. O vaxt drama sənətinin ustadları – ki fransızca onlara a k t y o r deyirlər, – hər birisi xüsusi bir paltarda səhnəyə daxil olub, qabaqcadan tə’yin olunmuş bir əhvalatın oxşatmasını göstərirlər, tamaşaçılar isə onların danışıqlarına qulaq asırlar.
+Teatr – uca və geniş bir salondan ibarətdir ki, içərisi üç tərəfdən divarlara bitişmiş olur, altlı-üstlü lojaların üzü dördüncü tərəfinə baxır. Ölkənin əhalisi – əşrafdan, tacirlərdən tutmuş kasıblaradək hər sinif adamlar – keyfi istəyəndə kişili-qadınlı giriş haqqı vermək şərti ilə gecələr bu salona daxil olub, bə’ziləri lojalarda, bə’ziləri isə parterdə oturub tamaşa edirlər. Ölkənin padşahı da hərdənbir teatra təşrif gətirib, öz əyalı və uşaqları ilə bərabər ona məxsus olan lojada oturur. O vaxt drama sənətinin ustadları – ki fransızca onlara aktyor deyirlər, – hər birisi xüsusi bir paltarda səhnəyə daxil olub, qabaqcadan tə’yin olunmuş bir əhvalatın oxşatmasını göstərirlər, tamaşaçılar isə onların danışıqlarına qulaq asırlar.
 
 Beləliklə, pyesin məzmununda qətiyyən ədəbsiz sayılan keyfiyyətlər, sözlər və hərəkətlər olmamalıdır. Buna görə də “Əşrəf xan” pyesində xəla, nəcis və... sözlər yolverilməzdir və dəyişdirilməlidir.
 
 İndi də nöqsanlara keçək.
 
-B i r i n c i: Drama sənətinin şərtləri tələb edir ki, məclis üzvlərinin hər birinin işi onun danışıqlarından tamam diqqətlə seçilsin; məsələn: məclis üzvünün hərəkətini göstərmək istədikdə onun adını sətrin üstündə, ayrıca yazmaq lazım deyil, gərək bu ad adamın işinə aid olan sətrə yapışıq yazılsın. Məclis üzvünün mükaliməsi yazılarkən, onun adı sətrin yuxarısında ayrıca yazılmalıdır.
+Birinci: Drama sənətinin şərtləri tələb edir ki, məclis üzvlərinin hər birinin işi onun danışıqlarından tamam diqqətlə seçilsin; məsələn: məclis üzvünün hərəkətini göstərmək istədikdə onun adını sətrin üstündə, ayrıca yazmaq lazım deyil, gərək bu ad adamın işinə aid olan sətrə yapışıq yazılsın. Məclis üzvünün mükaliməsi yazılarkən, onun adı sətrin yuxarısında ayrıca yazılmalıdır.
 
-İ k i n c i: Pyesdə sözü, ya işi olan hər bir iştirakçının adı əsərin başlanğıcında yazılmalıdır. Məsələn: Saranın anası Şərəfnisənin və habelə Fəramərzbəyin adı başlanğıcda yazılmalıdır ki, Tuti xanımın kim olduğu mə’lum olsun. “Əşrəf xan” pyesində sözü və işi olan bə’zi fərraşların adları da əsərin başlanğıcında yazılmamışdır.
+İkinci: Pyesdə sözü, ya işi olan hər bir iştirakçının adı əsərin başlanğıcında yazılmalıdır. Məsələn: Saranın anası Şərəfnisənin və habelə Fəramərzbəyin adı başlanğıcda yazılmalıdır ki, Tuti xanımın kim olduğu mə’lum olsun. “Əşrəf xan” pyesində sözü və işi olan bə’zi fərraşların adları da əsərin başlanğıcında yazılmamışdır.
 
-Ü ç ü n c ü: Drama sənətində qayda budur ki, əgər mümkünsə, tamaşanın sonunda bütün iştirakçılar bir yerə yığışsınlar; əgər onların hamısının yığışması mümkün olmasa, ən azı üçdə iki hissəsi tamaşanın sonunda bir yerə yığışıb, sözlərini sona çatdırmalı və pyesi bitirməlidirlər. Amma sizin pyeslərinizdə iştirakçılar tamaşanın sonunda bir yerə yığışmırlar.
+Üçüncü: Drama sənətində qayda budur ki, əgər mümkünsə, tamaşanın sonunda bütün iştirakçılar bir yerə yığışsınlar; əgər onların hamısının yığışması mümkün olmasa, ən azı üçdə iki hissəsi tamaşanın sonunda bir yerə yığışıb, sözlərini sona çatdırmalı və pyesi bitirməlidirlər. Amma sizin pyeslərinizdə iştirakçılar tamaşanın sonunda bir yerə yığışmırlar.
 
-D ö r d ü n c ü: Drama sənətinin məqsədi insanların əxlaqını yaxşılaşdırmaq, oxucu və qulaq asanları ibrətləndirməkdir. Belə olduqda Əşrəf xanın yanında bir müşavir də olmalıdır ki, Əşrəf xanı pul verməyə məcbur etdikləri zaman, həmin müşavir xanın Ərəbistan rəiyyəti ilə rəftarını bir-bir onun üçün saysın; məsələn, əsərin başlanğıcında yazmışsınız ki, guya Axund Möhsün, Əşrəf xanın müşaviri və onun oğlunun müəllimi olduğu üçün, xan onu da özü ilə paytaxta gətirmişdir.
+Dördüncü: Drama sənətinin məqsədi insanların əxlaqını yaxşılaşdırmaq, oxucu və qulaq asanları ibrətləndirməkdir. Belə olduqda Əşrəf xanın yanında bir müşavir də olmalıdır ki, Əşrəf xanı pul verməyə məcbur etdikləri zaman, həmin müşavir xanın Ərəbistan rəiyyəti ilə rəftarını bir-bir onun üçün saysın; məsələn, əsərin başlanğıcında yazmışsınız ki, guya Axund Möhsün, Əşrəf xanın müşaviri və onun oğlunun müəllimi olduğu üçün, xan onu da özü ilə paytaxta gətirmişdir.
 
 Əşrəf xan Şəxsi-əvvəlin və müstövfi Tərrar xanın zülmündən dadü-fəryad etdiyi zaman, Axund Möhsün ona deyir:
 
-A x u n d M ö h s ü n – Xan, mən dəfələrlə sizə demirdimmi ki, filan yerin rəiyyəti ilə belə-belə rəftar etmə, boynuna vəbal alma, bu yazıqların ahü naləsi nəticəsiz qalmayacaqdır?!
+Axund Möhsün – Xan, mən dəfələrlə sizə demirdimmi ki, filan yerin rəiyyəti ilə belə-belə rəftar etmə, boynuna vəbal alma, bu yazıqların ahü naləsi nəticəsiz qalmayacaqdır?!
 
 Hər dəfə bu cür şeylər vasitəsi ilə, müxtəlif ibarələrlə Əşrəf xanın Ərəbistandakı işlərini və hərəkətlərini qulaq asanlara açıb bildirmək lazımdır. Əşrəf xan isə, Axund Möhsünün məzəmmətlərinin cavabında gərək müxtəlif yollarla özünün Ərəbistandakı işindən və rəftarından heyfsilənib, peşmançılığını bildirsin.
 
@@ -47,7 +47,7 @@ Digər tərəfdən elə edin ki, Şah bir bəhanə ilə Şəxsi-əvvəlin və T�
 
 Beləliklə, sizin əsəriniz oxuculara və qulaq asanlara ibrət verə bilən kamil bir əsər olacaqdır; elə bir əsər ki, bütün İranda misli-bərabəri tapılmaz.
 
-B e ş i n c i: O dostunuz ki, Şeyx Sə’dinin tülkü hekayəsini sizə xatırlatmışdır, haqqı vardır. Müasirlər haqqında bu kimi şeyləri yazıb intişar etdirmək təhlükəlidir. Xüsusilə İran kimi bir ölkədə ki, fikir sahiblərinin əsərlərini çap etmək işinə hələ də mütləq azadlıq verilməmişdir. Bəs necə olsun? Mətləb çox ümdədir, yazılması çox vacibdir...
+Beşinci: O dostunuz ki, Şeyx Sə’dinin tülkü hekayəsini sizə xatırlatmışdır, haqqı vardır. Müasirlər haqqında bu kimi şeyləri yazıb intişar etdirmək təhlükəlidir. Xüsusilə İran kimi bir ölkədə ki, fikir sahiblərinin əsərlərini çap etmək işinə hələ də mütləq azadlıq verilməmişdir. Bəs necə olsun? Mətləb çox ümdədir, yazılması çox vacibdir...
 
 Əlacı asandır. Hadisənin əmələ gəlməsi tarixini, dövlətində qaydaqanun olmayan Şah Sultan Hüseyn Səfəvinin əsrinə atın, guya onun padşahlığı zamanında Əşrəf xan Ərəbistandan gəlir və o bəlaya düçar olur. O halda heç kəs sənin yaxanı tuta bilməyəcək və müasirlər də bu əhvalatdan öz hesablarını aparacaqlar.
 
@@ -59,7 +59,7 @@ Bu pyesdə bu məsələni də unutmayın ki, Əşrəf xan gecə vaxtı öz xidm�
 
 Bir də hər yerdə və hər zaman teatr məclisinin vəziyyəti şərh olunmalıdır. Məsələn, Əşrəf xan istəyir Şəxsi-əvvəlin divanxanasına yola düşsün. Bu halda divanxananın quruluşunu təsvir etməlisiniz ki, drama sənəti ustadları, yə’ni aktyorlar – ki, teatrda hadisənin tamaşasını göstərirlər, – sizin təsvirinizə uyğun olaraq teatr səhnəsinin quruluşunda dəyişiklik yaradıb, qabaqca Əşrəf xanın mənzili olan quruluşu bir anda dəyişib Şəxsi-əvvəlin divanxanası şəklinə salsınlar.
 
-A l t ı n c ı: Kövkəb və dəhbaşı Qasımın əhvalatı sizin bütün pyeslərinizdən daha gözəl və məzəlidir. Bu pyesin adını – “Sərgüzəştidəhbaşı Qasım və Kövkəb” qoyun; çünki Zaman xanın bu pyesdə bir o qədər rolu yoxdur. Sonra elə edin ki, Hacı Rəcəb öz işindən peşman olsun, fahişəbazlığı və şərab içməyi tövbə etsin, özünü də bir qədər cavan göstərin.
+Altıncı: Kövkəb və dəhbaşı Qasımın əhvalatı sizin bütün pyeslərinizdən daha gözəl və məzəlidir. Bu pyesin adını – “Sərgüzəştidəhbaşı Qasım və Kövkəb” qoyun; çünki Zaman xanın bu pyesdə bir o qədər rolu yoxdur. Sonra elə edin ki, Hacı Rəcəb öz işindən peşman olsun, fahişəbazlığı və şərab içməyi tövbə etsin, özünü də bir qədər cavan göstərin.
 
 Bundan başqa, Kövkəb rəğbət oyatdığı üçün, onun hüsn, gözəllik və məlahətini bir az artıq tə’rif edin və geniş surətdə yazın ki, guya o özü Hacı Rəcəbin Tavusa meyl etməsindən şübhələnərək onu öz görüşündən məhrum etmişdir. Hacı Rəcəb öz ixtiyarı ilə ondan uzaqlaşmamışdır və həqiqətdə Tavusa meyli yoxdur, bəlkə Kövkəbin məhəbbətindən aramsızdır. Və axırda elə edin ki, Kövkəb Hacı Rəcəbin səxavətindən və igidliyindən artıq dərəcədə mütəəssir olub, hiylə işlətməyinə ürəkdən peşman olsun. O, Hacı Rəcəbə bu hünərsiz, can bəsləyən, qeyrətsiz, mürüvvətsiz hakimlərin zülmündən şikayət edib desin ki, onlar gör necə namərd, nanəcib və rəzildirlər ki, cürbəcür şər-şıltaq yolu ilə öz rizqlərini biz yazıqların kürəyindən çıxarırlar. Halbuki, ölkənin ticarətinə və əkinçiliyinə rövnəq və rəvac verib, kəndlərin abadlığına və tə’mirinə çalışmaqla həm özləri faydalana bilərlər, həm də başqalarına fayda yetirə bilərlər. Bundan sonra Kövkəb Hacı Rəcəbdən xahiş etsin ki, onu qaravaşlığa qəbul edib, kəbinini kəsdirsin, bir parça çörəyini ondan əsirgəməsin, onu alçaq təbiətlilərin pəncəsindən xilas etsin və ona bu dünyanın rüsvayçılığından və axirət əzabından nicat versin. Hacı dəxi bu söhbəti Allahdan istəyirmiş kimi çox şadlıqla, bu təklifə razılıq verir və onu arvadlığa qəbul edir. Pyes tamam olur.
 
@@ -87,13 +87,13 @@ Kövkəb Hacı Rəcəbə məktub yazır və onu Ağabacıya oxumur. Hacı Rəcə
 
 Kövkəb məktubu yazıb qurtardığı zaman, Ağabacıya müraciət edib deyir:
 
-K ö v k ə b – Qulaq as, gör Hacı Rəcəbə nə yazmışam!
+Kövkəb – Qulaq as, gör Hacı Rəcəbə nə yazmışam!
 
 Məktubu oxumağa başlayır. Sonra Ağabacı gedir. Ağabacı getdiyi zaman teatr səhnəsinin quruluşu dəyişib sizin təsvirinizə görə karvansara və Hacı Rəcəbin hücrəsi görünməlidir.
 
 Ağabacı Hacı Rəcəbin cavabını gətirdiyi vaxt yenə Kövkəb Ağabacıya üz tutub deyir:
 
-K ö v k ə b – Ağabacı, qulaq as, gör Hacı Rəcəb nə cavab yazmışdır!
+Kövkəb – Ağabacı, qulaq as, gör Hacı Rəcəb nə cavab yazmışdır!
 
 Cavabı oxumağa başlayır. Burada dəxi teatr səhnəsinin quruluşu dəyişilir, yenə Kövkəbin mənzili görünür.
 
@@ -101,7 +101,7 @@ Bununla da teatrda olanların hamısı eşidib bilmiş olur ki, Kövkəb nə yaz
 
 Bir də Ağabacı yolda nə deyibsə (məsələn: “hiyləgər arvadların atasına lə’nət!” və s.), teatrda oturanlar eşitmirlər. Bunu da belə islah etmək lazımdır: Məsələn, Ağabacı bu sözləri yolda demir. O, Kövkəbin otağına girir. Guya Kövkəb hələ otaqda deyil, həyətdə, ya mətbəxdədir. O vaxt Ağabacı bu sözləri deyir:
 
-– A ğ a b a c ı – Hiyləgər arvadların atasına lə’nət!.. və ilaxır.
+– Ağabacı – Hiyləgər arvadların atasına lə’nət!.. və ilaxır.
 
 Bununla da teatrda olanlar Ağabacının sözlərini tamamilə eşidir. Bundan sonra Kövkəb otağa daxil olur.
 
@@ -117,7 +117,7 @@ Bundan başqa, Kövkəb öz otağında məktub yazanda və Hacı Rəcəb öz hü
 
 Bu keyfiyyət hər yerdə sizin nəzərinizdə olmalıdır; yə’ni səhnədə pərdə endirilmədikcə, tamaşaçıların qarşısında qətiyyən sükut və səssizlik üz verməməlidir, onlar həmişə dinləyici halında olmalı və müttəsil bir şey eşitməlidirlər.
 
-Y e d d i n c i: Ağa Haşım sərgüzəştində o, yoxsul və malsız olduğundan, elə edin ki, barı ağıllı, savadlı və vüqarlı görünsün; çünki oxucu və qulaq asan ona maildir və onun xoşbəxt olmasını istəyir. Belə olan surətdə onun ayaqlarını fələqqəyə saldırmağınız və onu dəli kimi göstərməyiniz məsləhət deyildir.
+Yeddinci: Ağa Haşım sərgüzəştində o, yoxsul və malsız olduğundan, elə edin ki, barı ağıllı, savadlı və vüqarlı görünsün; çünki oxucu və qulaq asan ona maildir və onun xoşbəxt olmasını istəyir. Belə olan surətdə onun ayaqlarını fələqqəyə saldırmağınız və onu dəli kimi göstərməyiniz məsləhət deyildir.
 
 Bir də onun sevgilisini su gətirmək üçün çeşmə başına göndərməyin, onların bir-biri ilə görüşməsini elə yerdə göstərin ki, onların heç birinin təhqirinə səbəb olmasın.
 
@@ -135,7 +135,7 @@ Bundan başqa, Ağa Haşımın yoxsulluqdan qurtarması üçün də bir fikir et
 
 Məclisdə oturanların sevinc səsləri yüksəlir. Sərgüzəşt qurtarır.
 
-S ə k k i z i n c i: “Sərgüzəşti-Şahqulu Mirzə” başdan-ayağa pisdir. Onu yandırın. Təfəkkür sahibinə bu kimi şeylər yazmaq layiq deyildir. Eyrəc Mirzə pis hərəkət etmişdir və öz əmisinin başına rüsvaylıq gətirmişdir. Vəssəlam.
+Səkkizinci: “Sərgüzəşti-Şahqulu Mirzə” başdan-ayağa pisdir. Onu yandırın. Təfəkkür sahibinə bu kimi şeylər yazmaq layiq deyildir. Eyrəc Mirzə pis hərəkət etmişdir və öz əmisinin başına rüsvaylıq gətirmişdir. Vəssəlam.
 
 Bu kimi hərəkətlər insanlar arasında ümumi bir şey deyildir; çox şit, yersiz və məzəsiz oyuncaqdır ki, drama fənninin əsaslarına ziddir, eşidilməsi zövqlərin çoxuna xoş gəlməz. Xüsusilə hal-hazırkı səltənət xanədanı fərdlərindən birini rüsvay etdiyi üçün bundan xətər də gələ bilər... Ümidvaram ki, öz əsərlərinizi göstərdiyim qərar ilə təkmilləşdirib çap edəcəksiniz; bundan sonra da bu cür əsərlər yazmaqla məşğul olub, yeni ərsəyə gələn iste’dadlı gənclərə də drama fənnini öyrədəcəksiniz ki, onlardan hər biri, avropalıların nəzərində sənətlərin ən şərəflisi olan bu fəndə bir şey düşünərək yazsınlar. Bəlkə sizin hümmətiniz sayəsində bu gözəl fənn və bu yeni yazı üsulu bizim millətimiz arasında da şöhrət tapsın və hər kəsə mə’lum olsun.
 

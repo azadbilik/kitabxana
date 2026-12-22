@@ -22,7 +22,7 @@ Bu dəfəki zəfər cahana dəyər.
 Alarıq ərzi iqtidarımıza
 Qoyarıq taci-şahı başımıza.
 
-N i z a m i
+Nizami
 
 Azərbaycanlı Nizami əsərlərini farsca yazmış olduğu halda, ondan yarım əsr sonra dünyaya gəlmiş “Pələng dərisi geymiş pəhləvan” dastanının müəllifi, gürcü Şota Rustavelidən daha artıq qafqazlıdır. Şərq İslam mədəniyyətilə İran ədəbiyyatının və xüsusən Nizaminin təsirinə məruz qalması alimlər tərəfindən qeyd olunan  bu böyük gürcü şairinin ölməz əsərində dildən başqa hər şey yaddır: mövzusu bir hind dastanlarından alınmışdır; şəxs adları və hadisələrin baş verdiyi yerlər də yaddır. Təkcə Gürcüstan deyil, bütün Qafqaz şəraitilə mənzumənin açıq bir bağlılığı yoxdur. Halbuki, dil baxımından millilikdə Rustavelidən geri qalan Nizami, mövzuları nəzərdən keçirilərsə, ondan daha milli, daha yerlidir. Bu baxımdan Qafqaz Nizaminin yaradıcılığında çox mühüm bir yer tutur.
 
@@ -51,21 +51,21 @@ Bərdənin abadlığı, ədalətlə idarə olunduğu, əhalisinin rifah və əmn
 
 Bu barədə dialoq aşağıdakı şəkildə verilir:
 
-İ s k ə n d ə r: (elçi sifətilə) – Böyük hökmdarım salam göndərir və deyir, nə oldu ki, kraliça bizi qarşılamağa gəlmədi? Nə haqsızlıq gördü ki, düşmənimiz kəsildi? Qılıncının daha kəskinliyinəmi, yoxsa oxunun daha itiliyinəmi güvəndi?..
+İskəndər: (elçi sifətilə) – Böyük hökmdarım salam göndərir və deyir, nə oldu ki, kraliça bizi qarşılamağa gəlmədi? Nə haqsızlıq gördü ki, düşmənimiz kəsildi? Qılıncının daha kəskinliyinəmi, yoxsa oxunun daha itiliyinəmi güvəndi?..
 
-N ü ş a b ə: İskəndərin qılıncından nə danışırsan? Sən öz başına çarə qıl ki, özün İskəndərsən. Pusqunu mənə qurdun, amma özün yaxalandın. Təcrübəli davran, xam olma!
+Nüşabə: İskəndərin qılıncından nə danışırsan? Sən öz başına çarə qıl ki, özün İskəndərsən. Pusqunu mənə qurdun, amma özün yaxalandın. Təcrübəli davran, xam olma!
 
-E l ç i  (İskəndər) – İskəndər bir dəryadır, mənsə bir çay; kölgəyə günəş deyə xitab etmə!
+Elçi  (İskəndər) – İskəndər bir dəryadır, mənsə bir çay; kölgəyə günəş deyə xitab etmə!
 
-N ü ş a b ə: Şöhrətin böyük, adın böyükdür! Aslanı canavar dərisində gizlətmə!
+Nüşabə: Şöhrətin böyük, adın böyükdür! Aslanı canavar dərisində gizlətmə!
 
-E l ç i (İskəndər) – Sənin gözündə böyüyəmsə də, əmin ol, İskəndər deyiləm, yalnız onun elçisiyəm. Bir elçi kimi cəsarətim çox görünməsin: tülkünün yox, aslanın yanından gəlmişəm.
+Elçi (İskəndər) – Sənin gözündə böyüyəmsə də, əmin ol, İskəndər deyiləm, yalnız onun elçisiyəm. Bir elçi kimi cəsarətim çox görünməsin: tülkünün yox, aslanın yanından gəlmişəm.
 
 Nüşabə, xidmətçi qızlardan birinə padşahın şəkilləri olan ipək kolleksiyanı gətirməyi əmr edir. Gətirirlər. Kolleksiyanın bir guşəsini açır və İskəndərə: “bax!” – deyir.
 
 Iskəndər, Nüşabənin göstərdiyi guşəni açaraq öz şəklini görür; yaxalandığını başa düşür, fikrə dalır.
 
-N ü ş a b ə: Narahat olma, məni də yad bilmə, özünə düşmən sayma! Zati-alini təqdir edənlərdənəm. Harda olur-olsun, qulluğa hazıram, nəqşini (şəklini – red.) sənə göstərməyim, vurduğum nəqşin (naxışın – red.) tutduğunu göstərmək üçündür; təsəvvür etdiyim bütün naxışlardan könlümə yatanı ancaq səninkidir. Tanrı sağlıq versin. Doğruluğuma özün şahid olacaqsan!
+Nüşabə: Narahat olma, məni də yad bilmə, özünə düşmən sayma! Zati-alini təqdir edənlərdənəm. Harda olur-olsun, qulluğa hazıram, nəqşini (şəklini – red.) sənə göstərməyim, vurduğum nəqşin (naxışın – red.) tutduğunu göstərmək üçündür; təsəvvür etdiyim bütün naxışlardan könlümə yatanı ancaq səninkidir. Tanrı sağlıq versin. Doğruluğuma özün şahid olacaqsan!
 
 Daha bir çox maraqlı məqamlar və süni yeməklərdən ibarət süfrə kimi gözlənilməzliklərlə dolu olan bu görüş axırda iki tərəf arasında bir ittifaq bağlanması ilə nəticələnir. Nüşabə İskəndər və ordusunun şərəfinə böyük bir ziyafət verir.
 

@@ -20,13 +20,13 @@ status: DRAFT
 
 **Rəhim**. Biz gedəndə atan evdə idi. Necə oldu?
 
-**Güldəstə**. M a h m u d gəldi, xəbər gətirdi ki, Qaraqullar kəndinin camaatı bəyin evini tökülüb dağıdırlar. Rüstəm bəy də nökərləri ilə mehtərliyə girib rəiyyəti ilə atışır. Atam eşitcək atını minib çapdı. Qorxuram atamı öldürərlər.
+**Güldəstə**. Mahmud gəldi, xəbər gətirdi ki, Qaraqullar kəndinin camaatı bəyin evini tökülüb dağıdırlar. Rüstəm bəy də nökərləri ilə mehtərliyə girib rəiyyəti ilə atışır. Atam eşitcək atını minib çapdı. Qorxuram atamı öldürərlər.
 
 **Rəhim**. Qorxma, heç zad olmaz. Atan tək getdi?
 
-**Güldəstə**. Yox, M a h m u d da onunla getdi.
+**Güldəstə**. Yox, Mahmudda onunla getdi.
 
-**Salman**. R ə h i m qardaş, deyəsən Bakıda təzə hökumət dikəlib. Müsavat yıxıldı. Biz bunu bir həftə bundan sonra gözləyirdik. Çox tez oldu. Yaşasın yoldaşlar.
+**Salman**. Rəhim qardaş, deyəsən Bakıda təzə hökumət dikəlib. Müsavat yıxıldı. Biz bunu bir həftə bundan sonra gözləyirdik. Çox tez oldu. Yaşasın yoldaşlar.
 
 **Rəhim**. Necə yoldaşlar?
 
@@ -60,7 +60,7 @@ status: DRAFT
 
 **Güldəstə**. Mən də Koroğlu deyim?
 
-S a lma n. Elə hamı desin.
+Salman. Elə hamı desin.
 
 **Güldəstə**. Yaxşı. (Gedir.)
 
@@ -88,7 +88,7 @@ Sal ma n. Rəhim, sevindiyimdən çörək yeyə bilmirəm. Gəl bir öpüşək.
 
 **Rəhim**. Hacı Qaraqullara getdi.
 
-**Molla Vəli**. M a h m u d haradadır?
+**Molla Vəli**. Mahmud haradadır?
 
 **Rəhim**. O da onunla getdi. Molla əmi, buyur çörək yeyək.
 

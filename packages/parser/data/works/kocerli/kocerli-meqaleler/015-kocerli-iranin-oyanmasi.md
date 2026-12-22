@@ -30,23 +30,23 @@ Bu dövrdən iyirmi beş il keçmişdir. İndi ruhanilər dərk etmişlər ki, o
 
 Məşriqi adlı birisi "İrşad" qəzetində Tehranda yayılmış bir intibahnamənin məzmununu nəql edir. Bu intibahnamə tehranlıların əhvali-ruhiyyəsini eyni ilə əks etdirir. Onun məzmunu belədir: İki nüfuzlu və məlumatlı xan arasında söhbət gedir. Onlardan biri soruşur, o birisi cavab verir:
 
-S u a l: Tehranda yenə nələr baş verir, nə üçün Eynəlüddövlə seyidləri edam və ruhaniləri sürgün etməyə hökm vermişdir?
+Sual: Tehranda yenə nələr baş verir, nə üçün Eynəlüddövlə seyidləri edam və ruhaniləri sürgün etməyə hökm vermişdir?
 
-C a v a b: Görüm onu lənətə gəlsin, o özünü də, hökuməti də rüsvay elədi və öz inamsızlığını və daxili aləmini açıb göstərdi. Onun bu hərəkəti elə ruhanilər üçün çox əlverişlidir. Xalq bu vaxta qədər düşünürdü ki, o, müsəlmandır. İndi allaha şükür o, başa düşdü ki, Eynəlüddövlə müsəlman deyil, kafirdir; əks halda müqəddəs imamın qəbri üstündə peyğəmbər nəslinin qanını tökməzdi və ona məxsus olan kəndi güllə-baran etməzdi.
+Cavab: Görüm onu lənətə gəlsin, o özünü də, hökuməti də rüsvay elədi və öz inamsızlığını və daxili aləmini açıb göstərdi. Onun bu hərəkəti elə ruhanilər üçün çox əlverişlidir. Xalq bu vaxta qədər düşünürdü ki, o, müsəlmandır. İndi allaha şükür o, başa düşdü ki, Eynəlüddövlə müsəlman deyil, kafirdir; əks halda müqəddəs imamın qəbri üstündə peyğəmbər nəslinin qanını tökməzdi və ona məxsus olan kəndi güllə-baran etməzdi.
 
-S u a l: Bəs nə əcəb şah bu cür cinayətlərə yol verir?
+Sual: Bəs nə əcəb şah bu cür cinayətlərə yol verir?
 
-C a v a b: Ay qardaş, şah kimdir, bütün bunlar onun nə vecinədir. Məyər o bilir ki, ətrafında nələr baş verir, məyər bu şümrlər[1] (vəzirlər) qoyarlar ki, şah onun ölkəsində baş verən cinayətlərin ondan birini bilsin.
+Cavab: Ay qardaş, şah kimdir, bütün bunlar onun nə vecinədir. Məyər o bilir ki, ətrafında nələr baş verir, məyər bu şümrlər[1] (vəzirlər) qoyarlar ki, şah onun ölkəsində baş verən cinayətlərin ondan birini bilsin.
 
 [1]  Təhqiredici sözdür. Şümr -- Məhəmməd peyğəmbərin nəvəsi imam Hüseynin qatilidir.
 
-S u a l: Əgər şah bilmirsə onun dövlətində nələr olur, bəs onda onun gələcəkdə taleyi necə olacaqdır?
+Sual: Əgər şah bilmirsə onun dövlətində nələr olur, bəs onda onun gələcəkdə taleyi necə olacaqdır?
 
-C a v a b: Mən sizə sözün düzünü deyirəm: əgər işlər bu vəziyyətdə davam edərsə, onda çox çəkməz ki, nə İran qalar, nə də İran xalqı. Buna görə də mütləq xalq özü haqqında düşünməli və vaxtında özünə çarə tapmalıdır. Əks halda, bu satqın hakimlər ölkəni tamam məhv edəcəklər....
+Cavab: Mən sizə sözün düzünü deyirəm: əgər işlər bu vəziyyətdə davam edərsə, onda çox çəkməz ki, nə İran qalar, nə də İran xalqı. Buna görə də mütləq xalq özü haqqında düşünməli və vaxtında özünə çarə tapmalıdır. Əks halda, bu satqın hakimlər ölkəni tamam məhv edəcəklər....
 
-S u a l: Bəs İngiltərə konsulxanasında gizlənmiş tacirlərin, sənətkarların, tələbələrin və başqalarının xahişi nədən ibarətdir?
+Sual: Bəs İngiltərə konsulxanasında gizlənmiş tacirlərin, sənətkarların, tələbələrin və başqalarının xahişi nədən ibarətdir?
 
-C a v a b: Həm onların, həm də xalqın xahişi budur ki, şah taxt-taca və xalqa düşmən olan vəzirləri məhkəməyə vermək şərti ilə rədd eləsin, iki seyidin qatillərini lazımınca cəzalandırsın, həmçinin ruhaniləri lazımi ədəb-ərkanla Tehrana geri qaytarsın. Onların başqa xahişi budur ki, Tehranda xalq məclisi təşkil olunsun, burada işlər müqəddəs quranın tələbi, mənası və ruhuna uyğun şəkildə həll edilsin və beləliklə, xalqı acgöz hakimlərin cinayətlərindən və ədalətsizliyindən azad etsin....
+Cavab: Həm onların, həm də xalqın xahişi budur ki, şah taxt-taca və xalqa düşmən olan vəzirləri məhkəməyə vermək şərti ilə rədd eləsin, iki seyidin qatillərini lazımınca cəzalandırsın, həmçinin ruhaniləri lazımi ədəb-ərkanla Tehrana geri qaytarsın. Onların başqa xahişi budur ki, Tehranda xalq məclisi təşkil olunsun, burada işlər müqəddəs quranın tələbi, mənası və ruhuna uyğun şəkildə həll edilsin və beləliklə, xalqı acgöz hakimlərin cinayətlərindən və ədalətsizliyindən azad etsin....
 
 Bütün bunlar göstərir ki, İranda xalq şüuru oyanır və İran xalqı yeni gözəl həyata qədəm qoyur.
 

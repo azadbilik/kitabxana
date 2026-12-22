@@ -17,14 +17,14 @@ Səhnə ilk pərdədə olduğu kibi ixtiyar şeyxin çardağını – qülbəsin
 
 Son bahar, öylə, sisli hava...
 
-X a v ə r
+Xavər
 
 (yaralı zabitin alnındakı və qolundakı sarğıyı açar)
 
 Çoq şükür, iştə həp sağaldı yaran,
 Baq, nasıl mərhəmətlidir Yaradan.
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Ah, sağaldıqca artıyor kədərim,
 Bəni məhv eyliyor düşüncələrim
@@ -35,7 +35,7 @@ Bəndə bir iz bıraqdı xeyli dərin;
 Çünki yalnız bənimlə uğraşaraq,
 Aqibət düşdün Arifindən uzaq.
 
-X a v ə r
+Xavər
 
 Hiç məraq istəməz, xayır, haşa
 Bana sən mane olmadın əsla.
@@ -43,67 +43,67 @@ Bana sən mane olmadın əsla.
 Bəni tale ayırdı Arifdən.
 Bu sırada iki türk zabiti gəlir.
 
-İ x t i y a r
+İxtiyar
 
 Mərhəba!
 
-B i r i n c i z a b i t
+Birinci zabit
 Mərhəba, əfəndi baba!
 
-İ k i n c i z a b i t
+İkinci zabit
 
 Qülbənizdə su varmıdır əcəba?
 
-İ x t i y a r
+İxtiyar
 
 Vardır, əlbəttə, həm də xeyli sərin,
 Buyurun, bir qədər də rahət edin.
 
 İçəri girərlər. Ixtiyar su döküb verir. Xavərlə yaralı zabit bir guşəyə sıqılıb durur.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Pək sıcaq, qalmamış təvan artıq,
 Ayrılıb ordudan fəna susadıq.
 
 Alnının tərini silib sudan içər. İxtiyar ikinci zabit için də döküb vermək istər.
 
-İk i n c i z a b i t
+İkinci zabit
 
 Dur, babam, dur, aman, rica edərim.
 
 (kəndisi döküb içər)
 
-B i r i n c i z a b i t
+Birinci zabit
 
 (yaralı zabiti süzərək)
 
 Bana baq, ixtiyar, şu zabit kim?
 
-İ x t i y a r
+İxtiyar
 
 Bir əsir, iştə ordudan aralı.
 
-X a v ə r
+Xavər
 
 Kimsəsiz bir zavallıdır, yaralı.
 
-İk i n c i z a b i t
+İkinci zabit
 
 Bir lehistanlıdır bu, ya bir rus.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Kim bilir, bəlkə, bəlkə bir casus.
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Əfv edərsin, xayır, nə bir rusum,
 Nə lehim bən, nə kirli casusum.
 Bir müsəlman, qazanlı bir türküm,
 Bəncə bir ya həyat, yaxud ölüm.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Başqa millətdən olmuş olsaydın,
 Yenə mümkündü əfvin... Ah, azğın!
@@ -111,19 +111,19 @@ Türk olub türkə atəş etmək için
 Yalınız bir cəzayə layiqsin.
 O da e’dam...
 
-X a v ə r
+Xavər
 
 (təlaş və həyəcan ilə)
 
 Aman, əfəndim, inan,
 O deyil öylə suçlu bir insan.
 
-İ x t i y a r
+İxtiyar
 
 Xayır, evladım, olmayın əsəbi,
 Başqa, pək başqadır onun qəlbi.
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 (acı qəhqəhələrlə)
 
@@ -135,30 +135,30 @@ Sizə bən vermək istəməm zəhmət...
 
 (Dərhal cibindən bir tabança çıqarır və kəndi qafasını nişan alır.)
 
-X a v ə r
+Xavər
 
 Ah, aman!..
 
-İ k i n c i z a b i t
+İkinci zabit
 
 (onun biləyini yaqalar)
 
 Dur, təlaşə yoq hacət.
 
-İ x t i y a r
+İxtiyar
 
 Ah, çılğın, bütün cihan çılğın!
 Bu günün arqasında yoqmu yarın?
 
-Bu sırada bir qara ə r ə b z a b i t i gəlir, məmnun və laübali qəhqəhələrlə gülməyə
+Bu sırada bir qara ərəb zabiti gəlir, məmnun və laübali qəhqəhələrlə gülməyə
 başlar.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Nə imiş arqadaş, nə var, nə xəbər?
 Varmıdır yoqsa başqa fəthü zəfər?
 
-Ə r ə b z a b i t i
+Ərəb zabiti
 
 (daha çılğınca qəhqəhələrlə)
 
@@ -167,7 +167,7 @@ Bitdi həp qəhrəmanlıq, əskərlik.
 İştə rahət zamanı gəldi bizə,
 Dönüyor ordu kəndi ölkəmizə.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Niçin, anlat, niçin bu?
 
@@ -175,7 +175,7 @@ Niçin, anlat, niçin bu?
 
 Ah, canavar!
 
-Ə r ə b z a b i t i
+Ərəb zabiti
 
 Açıvermiş hüdudu bolqarlar,
 Kevkəbi-tale, eyləmiş də üful,
@@ -183,25 +183,25 @@ Kevkəbi-tale, eyləmiş də üful,
 
 (Hər kəsdə təəssür və heyrət).
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Sus yetər, ah, xain alçaq, sus!
 
-Ə r ə b z a b i t i
+Ərəb zabiti
 
 (istehzalı və məmnun qəhqəhə ilə)
 
 Sanki bən susdum, öylədir əfsus.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Bu hərif iştə daima bayquş.
 
-İ k i n c i z a b i t
+İkinci zabit
 
 Zənn edərsəm, o həm də pək sərxoş...
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 (sinirli və qızğın)
 
@@ -215,7 +215,7 @@ Ya! O sərxoşmu? Yoq, inanma, xayır.
 
 Dərhal qəlbgahindən nişan alır, tabança açılır.
 
-Ə r ə b z a b i t i
+Ərəb zabiti
 
 Ah!
 
@@ -223,17 +223,17 @@ Ah!
 qarşı qoymaq istərsə də müvəffəq olamaz. Silahı hiddətlə bir tərəfə
 atar və iztirablar içində tərki-həyat edər)
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 İştə baq, nasıl ayılır?
 
 Bu sırada dışarıdan İblisin məmnun və sürəkli qəhqəhələri eşidilir.
 
-İ x t i y a r
+İxtiyar
 
 Sən nə yapdın, nədir bu hal, oğlum!
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Sadə, bir bayquş ağzı susdurdum.
 
@@ -244,21 +244,21 @@ Bəni e’dama şimdi haqlısınız.
 
 (Əlindəki silahı təqdim edər)
 
-B i r i n c i z a b i t
+Birinci zabit
 
 (silahı rədd ilə)
 
 Bu xəbərdən sevinci çoqdu onun,
 Ona layiqdi müjdə bir qurşun.
 
-İ k i n c i z a b i t
+İkinci zabit
 
 (istehzalı təbəssümlə)
 
 Pək yorulmuşdu hərbdən, əlbət,
 Etmək istərdi bir qədər rahət.
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Daha durmaq xəta, həmən gedəlim,
 Bu xəbər düz də olsa fərz edəlim,
@@ -266,12 +266,12 @@ Bir mücahid dönərmi əzmindən?
 Ah, bən şimdi ölmək istərkən
 Yaşamaq istərim də bir müddət...
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Biz yaşarsaq, əvət yaşar millət.
 Bu halda dışarıdan aşağıdakı marş eşidilir.
 
-M a r ş
+Marş
 
 Türk oğlu sözündən dönməz,
 Məhv olur da sürüklənməz.
@@ -286,30 +286,30 @@ Al şəfəqlər bayrağımız,
 Qorqu bilməz oymağımız,
 Haq için qoşar.
 
-İ k i n c i z a b i t
+İkinci zabit
 
 (marşı dinlədikdən sonra hər ikisinin qolundan tutar)
 
 Gedəlim, yoq gecikmənin səməri.
 
-Y a r a l ı z a b i t
+Yaralı zabit
 
 Gedəlim, haqqa doğru, arş iləri!
 
 Gedərlər.
 
-İ x t i y a r
+İxtiyar
 
 (yoldan keçən bir nəfərə cənazəyi göstərir)
 
 Oğlum, bana yardım eylə bir an.
 
-X a v ə r
+Xavər
 (mərhəmətli və mütəəssir)
 
 Bir hiçlə zavallı oldu qurban.
 
-İ x t i y a r
+İxtiyar
 
 Yoq kimsədə mərhəmətlə vicdan,
 
@@ -317,14 +317,14 @@ Yoq kimsədə mərhəmətlə vicdan,
 
 (cənazəyi qaldırıb götürürlər)
 
-X a v ə r
+Xavər
 
 (yalnız)
 
 İblisə uyub da əhli-aləm,
 Həp yer yüzü qanlı, cümlə sərsəm...
 
-İ b l i s
+İblis
 
 (bir guşədə ağsaqal abid qiyafətində görünür, yarımqəhqəhə ilə)
 
@@ -338,7 +338,7 @@ R ə’ n a
 Allah için eyləyin inayət,
 İzlər bizi bir yığın fəlakət.
 
-V a s i f
+Vasif
 
 (e’tinasız)
 
@@ -352,12 +352,12 @@ Tərk et də inadı, olma məğrur,
 Baq, arqadaşın çocuqluğundan
 Bir qurşuna oldu şimdi qurban.
 
-V a s i f
+Vasif
 
 Hər dürlü qəzayə razıyım bən,
 Qorqmam fəqət öylə bir dənidən.
 
-X a v ə r
+Xavər
 
 Kimdir əcəba o xain, alçaq?
 
@@ -365,14 +365,14 @@ R ə’ n a
 
 Xavər, onu sorma, yer ver ancaq.
 
-X a v ə r
+Xavər
 
 Aldınsa da Arifi əlimdən,
 Hər yardıma iştə hazırım bən.
 
 (Qülbəyə daxil olurlar. Xavər onları daha içəri keçirmək istər)
 
-İ b l i s
+İblis
 
 (bıraqmaz)
 
@@ -387,28 +387,28 @@ Gir, haydı qızım, şu yerdə saqlan!
 
 İştə, sana da geniş bir orman!
 
-Bir tərəfə çəkilirlər. Qayb olduqları kibi A r i f fəssiz olaraq gəlir, Xavər ona doğru qoşar, yaqlaşdığı sırada birdən-birə küskün və şaşqın bir tevr ilə ürküb geri çəkilir.
+Bir tərəfə çəkilirlər. Qayb olduqları kibi Arif fəssiz olaraq gəlir, Xavər ona doğru qoşar, yaqlaşdığı sırada birdən-birə küskün və şaşqın bir tevr ilə ürküb geri çəkilir.
 
-A r i f
+Arif
 
 Xavər, bana baq, zavallı Xavər!
 Bir söylə, nədir bu hali-müztər?
 Ağuşuma qoşmaq istiyorkən
 Ürkdün nə için şu sərsəridən?
 
-X a v ə r
+Xavər
 
 Qoşdum sana sevdiyimdən, amma
 Baqdım ki, sevilməyənlər əsla,
 Layiq deyil olmağa həmağuş,
 Ürkdüm də, çəkildim iştə mədhuş.
 
-A r i f
+Arif
 
 Artıq yetişir bu sərzənişlər,
 Əfv eylə, qüsurə baqma, Xavər!
 
-X a v ə r
+Xavər
 
 Xavər sana etsə də pərəstiş,
 Heyhat, dönərmi bir də keçmiş?!
@@ -421,17 +421,17 @@ Birdən-birə həp unutdun, atdın.
 Arif! Niyə susdun, ah, böylə,
 Bir söylə, düşünmə, söylə, söylə!
 
-A r i f
+Arif
 
 Susmaq, o da başqa dürlü fəryad
 Həp bənliyim oldu sanki bərbad.
 
-X a v ə r
+Xavər
 
 Bən hiç, o zavallı ixtiyarı,
 Bir ləhzə düşünmədin də barı.
 
-A r i f
+Arif
 
 Dur, qəlbimi bir də yaqma artıq,
 Arif fəqət intiharə layiq...
@@ -440,15 +440,15 @@ Bəndən babana səlam edərsin,
 
 (gedəcək olur)
 
-X a v ə r
+Xavər
 
 Lakin yenə hanki bir diyarə?
 
-A r i f
+Arif
 
 Bir hiçliyə doğru, bir məzarə.
 
-X a v ə r
+Xavər
 
 (bir az yaqlaşır)
 
@@ -459,7 +459,7 @@ Dur bir verəyim xəbər...
 
 (gedər)
 
-A r i f
+Arif
 
 Nə hacət!
 Bən yerlərə keçmək istiyorkən,
@@ -472,7 +472,7 @@ Hər dərdi unutmaq istərim bən.
 
 Son damlasına qədər içib şişəyi bir tərəfə atar. Ətrafı süzdükdə gözünə ilişən tabançayı yerdən alır, qurşunlarına diqqət edər. Bu halları kənardan seyr edən İblis isə məmnun və istehzalı qəhqəhələrlə gülər. Arif dalğın və sinirli bir tevrlə kəndi alnını nişan edər, yaqlaşmaqda olan İblisi görüncə şaşırıb durur.
 
-İ b l i s
+İblis
 
 Yahu! Bana baq, nədir bu halət?
 Parlar kibi gözlərində dəhşət.
@@ -486,7 +486,7 @@ Aşiqmisin, oğlum, aç da söylə,
 Bir çarə arar şu piri-hikmət,
 Var bəndə, əvət, böyük kəramət.
 
-A r i f
+Arif
 
 Hiç sorma, başımda macəra çoq,
 Dərdim, kədərim böyük, duyan yoq.
@@ -495,12 +495,12 @@ Bir qəmzəli işvəkarə uydum,
 Əfsus, o bənimlə könlü birkən
 Bir ləhzədə aldılar əlimdən.
 
-İ b l i s
+İblis
 
 Lakin nə tuhaf, o nazlı afət
 Etmiş sana iltica bu saət.
 
-A r i f
+Arif
 
 Ey mürşidi-pir, inayət eylə,
 Əylənmə bənimlə sən də böylə.
@@ -509,20 +509,20 @@ Yetməzmi, bu sözlərə nə hacət!
 Heyhat, o mələk, o şe’ri-pərran
 Mümkünmü ənisim olsun əl’an?!
 
-İ b l i s
+İblis
 
 Bir yanda durub da bəklə, dərhal
 Parlar sana da pəriyyi-amal.
 
 (qülbəyə daxil olur, həsiri bir tərəfə atar)
 
-A r i f
+Arif
 
 (bir guşədə bəklər)
 
 Görsəm onu bir də, bir də görsəm...
 
-İ b l i s
+İblis
 
 Dur, söyləmə!..
 
@@ -536,7 +536,7 @@ R ə’ n a
 
 Lütfən azacıq su ver...
 
-İ b l i s
+İblis
 
 (boş dəstiyi alır)
 
@@ -547,71 +547,71 @@ Saqla, baqalım, nə oldu Xavər.
 
 Qapağı endirir və üzərini həsirlə örtər, qülbədən çıqarlar.
 
-A r i f
+Arif
 
 (İblisin ayaqlarına qapanır, son dərəcə həyəcanlı)
 
 Bir Xızrmı, ya mələkmisin sən?
 Yalnız bunu bilmək istərim bən.
 
-İ b l i s
+İblis
 
 Hiç sorma, o sirri şimdi sorma!
 Gəl, gəl bəri, pək yaqında durma.
 
 Arif mütərəddid adımlarla bir qadar çəkilir. İblisin uzaqlaşdığını görüncə təkrar içəri girər, həsiri qaldırır, bu sırada Xavər gəlir.
 
-A r i f
+Arif
 
 (səndələyərək)
 
 Gəldinmi?
 
-X a v ə r
+Xavər
 
 Əvət...
 
-A r i f
+Arif
 
 (sərxoşca və istehzalı qəhqəhə ilə)
 
 Nə xoş təsadüf?
 
-X a v ə r
+Xavər
 
 Arif! Nə ararsın orda, Arif?!
 
-A r i f
+Arif
 
 Saqlanmada burda bir mücevhər,
 Könlüm onu şimdi bulmaq istər.
 
-X a v ə r
+Xavər
 
 Hər söylədiyin birər müəmma...
 Yoq orda bir öylə şey, yoq əsla.
 
-A r i f
+Arif
 
 Var, var o məzar içində bir hur,
 Zülmətdə yaşar o nəcmi-pürnur,
 Qumral saçı sanki şe’ri-mənsur
 İnsan oluyor görüncə məshur.
 
-X a v ə r
+Xavər
 
 Arif! Nə çabuq dəyişdi halın?
 Bilməm ki, nədir sənin xəyalın?
 
 (bodrum qapısının üzərinə çıqaraq mane olmaq istər)
 
-A r i f
+Arif
 
 (sərxoşca bir qabalıqla itər)
 
 Çıq get, yetişir!..
 
-X a v ə r
+Xavər
 
 (sinirli)
 
@@ -623,45 +623,45 @@ Sən getməlisin fəqət, deyil bən.
 Yoq, getmə, əvət qal, ah, lakin,
 Lakin onu həp unut!..
 
-A r i f
+Arif
 
 (sərxoşca qəhqəhə ilə)
 
 Namümkün!
 
-X a v ə r
+Xavər
 
 Yoq, yoq, onu hiç bıraqmam əsla.
 
-A r i f
+Arif
 
 Sən əski inadın üzrə hala!
 
-X a v ə r
+Xavər
 Bir kərrə düşün də, ah, qəddar!
 
-A r i f
+Arif
 
 (şiddətlə bağırır)
 
 Dəf’ ol, daha etmə fəzlə israr.
 
-X a v ə r
+Xavər
 
 Sərxoşmu, nəsin? Gəl, iştə əvvəl!
 Məhv et bəni, olmayım da əngəl.
 
-A r i f
+Arif
 
 (son dərəcə hiddət və nifrətlə itər)
 
 Dəf’ ol dedim... 67
 
-X a v ə r
+Xavər
 
 Ah, ədəbsiz, alçaq!
 
-A r i f
+Arif
 
 (vəhşi bir hücumla boğazından yaqalayıb boğar, İblisdə alçaq və məmnun bir qəhqəhə...)
 
@@ -675,7 +675,7 @@ R ə’ n a
 
 Sənmisin, Arif?!
 
-A r i f
+Arif
 
 (onun əlindən dutub çıqarır)
 
@@ -687,7 +687,7 @@ R ə’ n a
 
 Nerdə idin?
 
-A r i f
+Arif
 
 (səbirsiz)
 
@@ -702,13 +702,13 @@ R ə’ n a
 
 Gəlsə də zənnimcə bu yer pək əmin...
 
-A r i f
+Arif
 
 Burda durulmaz, çəkilib qaçmalı,
 Qaçmalı, vəhşətdən uzaqlaşmalı...
 Hər ikisi təlaş və iztirab ilə uzaqlaşıb görünməz olur.
 
-İ b l i s
+İblis
 
 (sürəkli və şiddətli qəhqəhələrlə)
 
@@ -724,7 +724,7 @@ Ayrı deyil, çünki biriz daima.
 
 (İçəri girər, qapağı endirib üzərini həsirlə örtər).
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (Qara çavuşla bərabər gəlir, alnının tərini silər. Kəndinə işarət edərək qəhqəhə ilə)
 
@@ -748,11 +748,11 @@ Saçdığım altındakı qüvvət nədir.
 
 Ey! Bana baq, nerdə bizim ixtiyar?
 
-İ b l i s
+İblis
 
 Şimdi gəlir, yoqsa bir əmrinmi var?
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Durma, həmən bul, ona var çoq sözüm.
 
@@ -765,7 +765,7 @@ Ah, o nə? Yanlış görüyormu gözüm!?
 Var şu cinayətdə yəqin bir səbəb,
 Söylə, onun məhvinə kimdir səbəb?
 
-İ b l i s
+İblis
 
 (kəkələr)
 
@@ -777,30 +777,30 @@ Həp şu dəni vəhşətə bais fəqət...
 
 (Sükut və tərəddüd)
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Kim əcəba, kimdir o xain, rəzil?
 
-İ b l i s
+İblis
 
 İşvəli Rə’nayə uyan bir səfil.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Nerdədir onlar?
 
-İ b l i s
+İblis
 
 Savuşub getdilər,
 Şimdi, əvət şimdi fərar etdilər.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 İştə bu dəhşətli xəbər pək fəna...
 
 (düşünür)
 
-İ x t i y a r
+İxtiyar
 
 (gəlir, Xavərin cənazəsini görüncə)
 

@@ -101,11 +101,11 @@ Aşıqlar çalırlar, pionerlər birbəbir oynayırlar.
 
 *Hoppanırlar.*
 
-Qəd i m (atasını görüb yüyürür qabağına). Ay dədə, bəs deyirdilər səni öldürüblər?
+Qədim (atasını görüb yüyürür qabağına). Ay dədə, bəs deyirdilər səni öldürüblər?
 
 **Tarıqulu**. Kimin nə hünəri var sənin atanı öldürə? Onu kim deyirdi?
 
-Qəd i m. Arvadlar deyirlər.
+Qədim. Arvadlar deyirlər.
 
 **Tarıqulu**. Arvadlara qalsa, adamı gündə beş dəfə öldürüb, basdırırlar.
 
@@ -117,7 +117,7 @@ Qəd i m. Arvadlar deyirlər.
 
 **Tarıqulu**. Bu nə sağsağandır?
 
-Qəd i m. Gedərik evdə bilərsən. (Yoldaşlarına) İndi mən də sizinlə bir yerdə oxuyacağam. (Oxuyurlar.) Səlli əla sağsağan, isti fətir, göy soğan!
+Qədim. Gedərik evdə bilərsən. (Yoldaşlarına) İndi mən də sizinlə bir yerdə oxuyacağam. (Oxuyurlar.) Səlli əla sağsağan, isti fətir, göy soğan!
 
 *Xalq meydançada çalıb-oynamaqda davam edir.*
 

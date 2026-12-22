@@ -11,12 +11,12 @@ order: 9
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8379&pno=10'
 status: DRAFT
 ---
-U ş a q
+Uşaq
 – Dovşan, dovşan, a dovşan!
 Qaçma dayan, a dovşan!
 Qaçma səni sevəndən,
 Can kimi istəyəndən.
-D o v ş a n
+Dovşan
 – Dura bilmərəm, dadaş,
 Yanında var alabaş.
 Xəbərdaram işindən,

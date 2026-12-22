@@ -17,7 +17,7 @@ Peyğəmbərin məktubunu cıran Xosrov Pərviz haqqında:
 
 Aydınlayan adı görüncə ünvan
 Su gördü elə bil it tutmuş insan!
-N i z a m i
+Nizami
 
 İran ədəbiyyatında Firdovsidən sonra ən böyük yeri Nizami tutur. Hətta epik əsərə verdiyi lirik ovqat, aşiqanə dastanlarda özünə xas yenilik və psixoloji təhlil baxımından Nizami, Firdovsi də daxil olmaqla, İran ədəbiyyatında heç kəsin fəth edə bilmədiyi bir zirvəyə qalxmışdır. Bununla belə ona, Firdovsi kimi, bir fars şairi adı verə bilərikmi?
 

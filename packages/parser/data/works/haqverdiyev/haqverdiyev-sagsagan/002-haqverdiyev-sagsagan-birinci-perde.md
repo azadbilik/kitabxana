@@ -350,9 +350,9 @@ adam kimi dodaqlarını tərpədir. Sonra salavat çevirib Quranı açıb oxuyur
 
 **Fatmanisə**. İspolkom mayın biri keçməsə, mənə xəbər verməz. Nə olubdur? Sağsağan yalan, noxud falı yalan, ispolkom doğru? Dinməz oturub evdə dərdimi ağlayacağam. (Qədimə) Bala, gəl yanıma. Acmısanmı?
 
-Qəd i m. Hə, ana, acam.
+Qədim. Hə, ana, acam.
 
-Fat ma n i sə (durub taxçadan bir az pendir, çörək alıb verir). Al ye, axşama bozbaşımız var.
+Fatmanisə (durub taxçadan bir az pendir, çörək alıb verir). Al ye, axşama bozbaşımız var.
 
 **Gülpəri**. Ay arvadlar, durun gedək. Axşama az qalıbdır, inəklər naxırdan qayıdacaqlar.
 
@@ -368,6 +368,6 @@ Fatmanisə (pul verir). Xoş gəldin.
 
 *Hamı gedir.*
 
-Fat ma n i sə (oğlunu qucaqlayır). Yazıq balam, atasız yetim balam!
+Fatmanisə (oğlunu qucaqlayır). Yazıq balam, atasız yetim balam!
 
 *Pərdə*

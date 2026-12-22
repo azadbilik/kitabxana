@@ -54,7 +54,7 @@ həm də son dərəcə sinirli və bədbin olmuş...
 Mariya. Gecələr çılğın, sərsəm bir aktyor kibi həp çığırıb bağırıyor. Həyəcanlı və
 qorqunc gurultular ilə kimsəyə rahət vermiyor.
 
-Ə ş r ə f . Təbii, səbəbsiz deyil a!?
+Əşrəf . Təbii, səbəbsiz deyil a!?
 
 Roza (təbəssümlə). Kim bilir!
 
@@ -66,18 +66,18 @@ deyilmi?
 Roza (heyrət və təbəssümlə). Sevməkmi!? Heyhat! Bən yalnız ona acıyorum, həm
 də bir zavallıya acır kibi acıyorum.
 
-Ə ş r ə f . Ah, nə qadar mərhəmətli, nə qadar alicənabsın! (Təkrar əllərini öpməyə
+Əşrəf . Ah, nə qadar mərhəmətli, nə qadar alicənabsın! (Təkrar əllərini öpməyə
 başlar.)
 
 Mariya (dışarıdan). Əşrəf bəy! Roza!
 
 Roza. Gedəlim artıq, validəm bəkliyor.
 
-Ə ş r ə f . Şeydayə yazılacaq bir-iki sözüm var. Sən get, bən də şimdi gəlirim.
+Əşrəf . Şeydayə yazılacaq bir-iki sözüm var. Sən get, bən də şimdi gəlirim.
 
 Roza (çıqaraq). Saqın, çoq gecikmə...
 
-Ə ş r ə f . Bu saət gəlirim. (Masa üzərindən bir parça kağız alır, lakin bir şey
+Əşrəf . Bu saət gəlirim. (Masa üzərindən bir parça kağız alır, lakin bir şey
 yazamaz, cığarayı dumanlataraq ağır və düşüncəli adımlarla odada gəzinməyə başlar.)
 
 Şeyda (pərişan bir qiyafətdə daxil olaraq). Vay, əfəndim! Xoş gəldiniz, səfa
@@ -87,11 +87,11 @@ gətirdiniz... (Əşrəfin əlini sıqaraq.) Nasıl oldu da birdənbirə dərvi�
 
 Şeyda (acı təbəssümlə). Bəlkə!..
 
-Ə ş r ə f . Lakin gözümə pək məhzun görünüyorsun.
+Əşrəf . Lakin gözümə pək məhzun görünüyorsun.
 
 Şeyda. Orasını hiç sorma.
 
-Ə ş r ə f . Təbiətimi biliyorsun, Allah eşqinə söylə, qəlbində nə varsa həpsini aç,
+Əşrəf . Təbiətimi biliyorsun, Allah eşqinə söylə, qəlbində nə varsa həpsini aç,
 söylə!
 
 Şeyda (müztərib). Nə söyləyim, qardaşım, nə söyləyim! Tam iki aydır ki, tale,
@@ -101,7 +101,7 @@ ediyordum. (Həyəcanlı.) Əfsus, əfsus ki, o da qeyb oldu. Əvət, yalnız Ro
 yaşıyordum, yalnız o qəddar afətlə təsəlli buluyordum; əfsus ki, o da bəni atdı, o da
 bəni unutdu. Bir binada yaşıyorkən həftələrlə gözümə görünmüyor.
 
-Ə ş r ə f . Xayır, Şeyda! Yanılıyorsun, çünki o son dərəcə lütfkar və mərhəmətli
+Əşrəf . Xayır, Şeyda! Yanılıyorsun, çünki o son dərəcə lütfkar və mərhəmətli
 bir mələkdir.
 
 Şeyda (mə’yus). Əvət, ehtimal ki...
@@ -115,24 +115,24 @@ gəzintisi, səhra ziyafəti yapıyorlar, bizi də misafir də’vət ediyorlar.
 
 Roza. Nerəyə? Əcəba hanki tərəfə gediyorlar!?
 
-Ə ş r ə f . Hanı ya, şəhərdən kənar, təpə başında mənzərəli bir bağça yoqmu ya?
+Əşrəf . Hanı ya, şəhərdən kənar, təpə başında mənzərəli bir bağça yoqmu ya?
 iştə oraya getmək istiyorlar.
 
 Roza. Çalğı taqımı da olacaqmı?
 
-Ə ş r ə f . Təbii, çalğısız bir ziyafət nəyə yarar?
+Əşrəf . Təbii, çalğısız bir ziyafət nəyə yarar?
 
 Roza. Nədənsə bilməm; Şərq musiqisi bənim son dərəcə xoşuma gediyor.
 
-Ə ş r ə f . Tənəzzül buyurulsa pək məmnun oluruz.
+Əşrəf . Tənəzzül buyurulsa pək məmnun oluruz.
 
 Roza. Zatən, bən səhra gəzintisini pək sevərim, maneə çıqmazsa bərabər gedəriz.
 
-Ə ş r ə f . Baqalım, Şeyda nə diyor?
+Əşrəf . Baqalım, Şeyda nə diyor?
 
 Roza. Şübhəsiz, rədd etməz.
 
-Ə ş r ə f . (Şeydayə). Gələcəkmisin?
+Əşrəf . (Şeydayə). Gələcəkmisin?
 
 Şeyda (yarı mütərəddid). Gəlirim, əfəndim.
 
@@ -180,13 +180,13 @@ Məs’ud. Fəqət niçin?
 Məs’ud (yerindən qalqaraq arqadaşlarına). Haydı, gedəlim, rahatsız etmiyəlim.
 Yarın bağçada uzun-uzadıya qonuşuruz.
 
-B i r i n c i m ü r ə t t i b . Azacıq otursana, nə əcələ ediyorsun?
+Birinci mürəttib . Azacıq otursana, nə əcələ ediyorsun?
 
 Şeyda. Otur, otur, baqalım nə yapıyorsunuz. Işlər nə yolda?
 
 Məs’ud (arqadaşlarına işarətlə). Onu inqilabçılara sormalı...
 
-B i r i n c i m ü r ə t t i b (Şeydayə). Mə’lum ya, siz Məcid əfəndiyi daha eyi
+Birinci mürəttib (Şeydayə). Mə’lum ya, siz Məcid əfəndiyi daha eyi
 tanıyorsunuz. Bu hərif bizə göz veriyor da, işıq vermir. Birisi xəstə, ya səqət oldumu,
 əsla umurunda deyil; maaşlar həp əski halda, bir quruş artdığı yoq, lakin iş, vəzifə
 qucaq-qucaq... Həm də gündən-günə üstünə gəliyor da, əksilmiyor. Artıq bu rəzalət çəkilməz, bu istibdada təhəmmül
@@ -194,23 +194,23 @@ edilməz.
 
 Şeyda. Pəki, çarə?
 
-B i r i n c i m ü r ə t t i b . Çarəsi pək qolay... (Kəskin bir ahənglə). İşdən
+Birinci mürəttib . Çarəsi pək qolay... (Kəskin bir ahənglə). İşdən
 çəkilmək, haqqımızı tələb etmək, iştə bu qadar!..
 
 Şeyda. Pək gözəl... Tələbnamə yazılmışmı?
 
-B i r i n c i m ü r ə t t i b . Əvət, baqa bilərsin... (Qoltuq cibindən böyük qit’ədə bir
+Birinci mürəttib . Əvət, baqa bilərsin... (Qoltuq cibindən böyük qit’ədə bir
 kağız çıqarar).
 
 Şeyda (alıb baqaraq). Hər halda əl birliyi, dil birliyi ən böyük şərt. Həm də son
 dərəcə diqqət və ehtiyat lazımdır.
 
-İ k i n c i m ü r ə t t i b . Əmin ol, bəyim! Həpsi öncə düşünülmüş...
+İkinci mürəttib . Əmin ol, bəyim! Həpsi öncə düşünülmüş...
 
 Məs’ud. Fəqət şu tələblər son dərəcə ağır və kəskin... Bana qalırsa, azacıq yüngül
 və mülayim yazılmalıydı.
 
-B i r i n c i m ü r ə t t i b . Yanılıyorsun, Məs’ud, pək yanılıyorsun. Bir kərə düşün
+Birinci mürəttib . Yanılıyorsun, Məs’ud, pək yanılıyorsun. Bir kərə düşün
 ki, biz tələb edəcəyiz; boyun büküb yalvarmıyacağız.
 
 Şeyda. Əvət, haqq alınır, verilməz.
@@ -228,16 +228,16 @@ dibinə batır.
 Məs’ud. Pək ə’la, nasıl istərsəniz, öylə yaparız. (Saatına baqaraq).
 Getmiyəlimmi? Vaqt pək gec...
 
-B i r i n c i m ü r ə t t i b . Əvət, artıq mane olmayalım.
+Birinci mürəttib . Əvət, artıq mane olmayalım.
 
 Şeyda. Xayır, mane deyilsiniz... fəqət şu kağız bəndə qalsın, eyicə oqur,
 düşünürüm də, yarın kəndi fikrimi söylərim.
 
-İk i n c i m ü r ə t t i b . Daha eyi, daha eyi...
+İkinci mürəttib . Daha eyi, daha eyi...
 
 Məs’ud. Haydı, gedəlim.
 
-B i r i n c i və i k i n c i m ü r ə t t i b . Allaha ısmarladıq...
+Birinci və ikinci mürəttib . Allaha ısmarladıq...
 
 Şeyda. İzzət və səadətlə...
 -Onlar təmənna edib çıqdığı sırada Şeyda bağça tərəfə olan pəncərəyi açır. Əllərini
@@ -269,11 +269,11 @@ gediyorum.
 
 Roza. Niçin? Əcələ bir işinizmi var?
 
-Ə ş r ə f . Əvət, babam uşaq göndərmiş. Bir məsələ için bəni görmək istiyormuş.
+Əşrəf . Əvət, babam uşaq göndərmiş. Bir məsələ için bəni görmək istiyormuş.
 
 Roza. Hiç bu oldumu ya!? Həftədə bir gəlirsiniz, o da böylə...
 
-Ə ş r ə f . İştə talesizlik, bənim için böyük talesizlik. (Şeydayə) Sağlıqla, əzizim,
+Əşrəf . İştə talesizlik, bənim için böyük talesizlik. (Şeydayə) Sağlıqla, əzizim,
 yarın təkrar görüşürüz. (Təmənna edərək çıqar, Roza da kəndisini izlər).
 
 Maks Müller (dəxi çıqar, Əşrəfə). Əşrəf bəy! Evimizi tanıdınız, şübhəsiz tez-tez
@@ -285,9 +285,9 @@ gəlirsiniz. (Şeydayə) Şeyda! Buyurun, qəhvə içəlim.
 
 Mariyanın səsi (dışarıdan). Əşrəf bəy! Yarın aqşamlayın yenə bəkləriz.
 
-R o z a n ı n s ə s i . Saqın, unutma, gəl ha!..
+Rozanın səsi . Saqın, unutma, gəl ha!..
 
-Ə ş r ə f i n s ə s i . Pəki, əfəndim, pəki.
+Əşrəfin səsi . Pəki, əfəndim, pəki.
 
 -Şeyda qapıyı qapar. “Ah” deyə qısqanc və mə’yus bir tevr ilə əli alnında olaraq iskəmləyə
 oturur.*

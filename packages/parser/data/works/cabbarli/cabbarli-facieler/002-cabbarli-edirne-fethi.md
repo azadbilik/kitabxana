@@ -16,25 +16,25 @@ status: DRAFT
 
 ## İştirak edənlər
 
-R ü f ə t
-X a l i d
-Ə n v ə r
-Z ö h r ə
-İ n c i
-K a m a l
-Ş ü k r i p a ş a
-K a m il paşa
-N a z im paşa
-N ə m a z i Muxtar paşa
-M u s t a f a p a ş a
-M o l l a Sübhan
-M o l l a Hacıbaba
-Ş e y x ü l-İslam
-Q a l i b
-Z iy a
-H ə s ə n
-M ə h ə m m ə d Əmin
-D m i t r i
-V a s i l i
-Y a v ə r, Z a b i t , B i r İ n c i n a z i r ,
-İ k İ n c i n a z i r , x a l q , c a m a a t , s ə s və s.
+Rüfət
+Xalid
+Ənvər
+Zöhrə
+İnci
+Kamal
+Şükri paşa
+Kamil paşa
+Nazim paşa
+Nəmazi Muxtar paşa
+Mustafa paşa
+Molla Sübhan
+Molla Hacıbaba
+Şeyxül-İslam
+Qalib
+Ziya
+Həsən
+Məhəmməd Əmin
+Dmitri
+Vasili
+Yavər, Zabit , Bir İnci nazir ,
+İ k İ n c i n a z i r , xalq , camaat , səs vəs.

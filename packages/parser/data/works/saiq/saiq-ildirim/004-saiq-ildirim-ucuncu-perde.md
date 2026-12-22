@@ -289,7 +289,7 @@ Bu dağların maralı.
 *NikolayPetroviç eşitməməzliyə vurur.*
 *Şükürbəy, Səfibəy yerlərində hərəkətə gəlirlər.*
 
-NikolayPetr ov i ç. Hə, niyə dinmirsiniz? Yoxsa...
+NikolayPetr oviç. Hə, niyə dinmirsiniz? Yoxsa...
 
 1-cikəndli. Dinirik cəza, dinmirik cəza. Bizim sözümüz bəllidir.
 

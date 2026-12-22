@@ -89,7 +89,7 @@ Firəngiz xanım. A-a-a...
 
 Züleyxa. Sən nə danışırsan, ata?
 
-*(Əsə dul l a. Onda söz sənündü!)*
+*(Əsədulla. Onda söz sənündü!)*
 
 *(Pauza.)*
 

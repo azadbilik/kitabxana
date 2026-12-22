@@ -17,28 +17,28 @@ HİCRƏT
 
 Eyni şəhərdə məzarlıq. Kənarda bir evciyəz, iki-üç xurma ağacı. İkindi çağı... Ev sahibi Səid təlaş ilə gəlir, qapıyı şiddətlə çalar. Qapı açılır. Onun 30 yaşını keçməyən qarısı – Xəttab qızı qarşısına çıqar.
 
-X ə t t a b  q ı z ı
+Xəttab  qızı
 
 Səid, yüz-gözünü saran
 Bu təlaş niçin, əcəba?
 
-S ə i d
+Səid
 
 Əhd etdi qardaşın əl’an
 Dəhşətli bir qurultayda...
 Sükut...
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Aman, nədir əhd etdiyi?
 Bu təlaş, bu susmaq niçin?
 
-S ə i d
+Səid
 
 Xəttab oğlu and içdi ki,
 Peyğəmbəri məhv eyləsin!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 (sarsılmış və qorqulu)
 
@@ -47,7 +47,7 @@ Bir yıldırım kibi vurdu.
 Tanrı qurutsun əlini
 Yoq, o artıq pək qudurdu!
 
-S ə i d
+Səid
 
 Bilsə hələ sən də, bən də
 O dinə iman etmişiz;
@@ -56,19 +56,19 @@ Bizdən öc alır şübhəsiz.
 
 (Uzaqdan Xəttab oğlu görünür)
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 İştə kəndisi! Şərrindən,
 Ya Rəb, sən saqla bizləri.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (kinli adımlarla yaqlaşır)
 
 Səid! Sizdən varmı görən
 Hiç o düzmə Peyğəmbəri?
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Yoq bir kimsənin xəbəri.
 
@@ -78,7 +78,7 @@ Nə zevcim görmüş, nə də bən.
 
 (Hər ikisi içəri girər)
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (əli qılıcının qəbzəsində, qızğın)
 
@@ -90,56 +90,56 @@ Qurtulamaz şu pəncəmdən.
 Dur, ey Əbu Talib oğlu,
 Bu sur’ətlə sən nerəyə?
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Gediyorum Tanrı qulu
 Peyğəmbərlə görüşməyə.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Sizlərdəki həsəb-nəsəb
 Bəlli, hər kəscə möhtərəm.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (onun sözünü kəsərək)
 
 Fəqət bəncə elm, ədəb
 Həsəb-nəsəbdən müqəddəm...
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Sözlərimi kəsmə, dinlə!
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Dinliyorum, əvət, söylə.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Bəncə atıb yeni dini,
 Əcdadınla öyünməli...
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 İnsan deyil əcdadını,
 Yalnız haqqı düşünməli.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Nə istərsiniz əcəba
 Gözə görünməz Tanrıdan?
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Görmədiyim bir Tanrıya
 Bən əyilməm hiç bir zaman.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Nerdə gördün onu, nerdə?
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Hər zaman iştə hər yerdə,
 Əvət, göstərir hər səda.
@@ -147,21 +147,21 @@ Hər hərəkət onu daim,
 Bir şey görmədim ki, onda
 Tanrıyı görmüş olmayım.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (yarımistehza)
 
 Sən bu fevqəl’adə yolu
 Lütf edib də öyrət bana.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (eyni ahənglə)
 
 Bir çocuq, ey Xəttab oğlu,
 Öyrətəməz bunu sana.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (mə’nalı təbəssümlə)
 
@@ -170,19 +170,19 @@ Tapınırkən Tanrısına;
 Daim izhari-əcz edər,
 Heyrətlə der “ma ərəfna”...
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 İzhari əcz edən arif
 Ən böyük idrak əhlidir.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (məğrur və istehzalı baqışlarla)
 
 Dursun! Xaliqini hərif
 Bu gün məzarda öyrənir.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (əli qılıcının qəbzəsində titrər)
 
@@ -195,24 +195,24 @@ Hər yigit qılıcı kəsməz.
 Dünya dağılsa da ona
 Əsla ölüm yeli əsməz.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (istehzalı qəhqəhə ilə)
 
 Fəqət rəngin pək dəyişdi,
 Könlün qavğamı istiyor?
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Xayır, çünki qan dökməyi,
 Böyük Tanrı mən’ ediyor.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Bu bir yaldızlı hiylə ki,
 Həp qorqudan nəş’ət eylər.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 Saqın! O sevməz hiyləyi,
 Nə söylərsə doğru söylər.
@@ -224,7 +224,7 @@ Hiç öyünmə, keçmiş ola;
 
 Onun yardımçısı pək çoq...
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 İştə qəhrəman bir çocuq!
 Ərəbsin, eşq olsun sana!
@@ -240,7 +240,7 @@ Ararsın Xəttab oğlunu.
 
 (Məğrur və əzəmətli adımlarla uzaqlaşır)
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (sinirli)
 
@@ -260,72 +260,72 @@ Güldən ağır söz söyləsin.
 
 Bu sırada digər tərəfdən azğın yüzlü, canavar gözlü bir ərəb hənuz beş-altı yaşına varmış qızının qolundan tutub qızğın adımlarla məzarlığa doğru yürür.
 
-Ə r ə b
+Ərəb
 
 Artıq usandım, gəl, yetər!
 
-Q ı z
+Qız
 
 (acı fəryad ilə)
 
 Annəciyim!.. Ah, nerəyə?
 
-Ə r ə b
+Ərəb
 
 Sən də bacın kibi gəbər!
 Qızlar məhkumdur hiçliyə!
 
-Q ı z
+Qız
 
 (yalvarır)
 
 Aman, babacığım, aman!
 
-Ə r ə b
+Ərəb
 
 Gəl, yetər!..
 
 (Hiddətlə sürüklər)
 
-Q ı z
+Qız
 
 (qorqaraq çığırır)
 
 Ah, annəciyim!
 
-Ə r ə b
+Ərəb
 
 Gəl, ölümdür sənin cəzan,
 Artıq yoq fəzlə ətməyim.
 
-Q ı z
+Qız
 
 Ah, bıraq, anamı bir də
 Görəyim, sonra vur, öldür.
 
-Ə r ə b
+Ərəb
 
 Haydı sən dəf’ ol, gəbər də,
 O da həsrətindən ölür.
 
 (Boş məzarın içinə atar)
 
-Q ı z
+Qız
 
 Ah!
 
-Ə r ə b
+Ərəb
 
 (məzarın üzərini iki-üç böyük daşla qapar)
 
 İştə... Sus, yetər, bana
 Qız evladı lazım deyil.
 
-Q ı z ı n s ə s i
+Qızın səsi
 
 Annəciyim...
 
-Ə r ə b
+Ərəb
 
 (mütəəssir)
 
@@ -346,9 +346,9 @@ Evlad istəməm, istəməm.
 Qız və qadın insanmı ya?
 Yoq, bən qıza evlad deməm.
 
-(Kinli adımlarla çəkilib gedər. O getdiyi kibi, S ə i d  ilə  X ə t t a b qızı təlaş ilə qapıyı açıb çıqarlar)
+(Kinli adımlarla çəkilib gedər. O getdiyi kibi, Səid  ilə  Xəttab qızı təlaş ilə qapıyı açıb çıqarlar)
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 (Səidə)
 
@@ -357,14 +357,14 @@ Peyğəmbəri get, ara bul!
 Ah, qardaşım onu bulsa,
 Hiç sağ bıraqmaz, əmin ol!
 
-S ə i d
+Səid
 
 Şaşırma, ey Xəttab qızı,
 Qardaşın gərçi qəhrəman.
 Peyğəmbər o imansızı
 Bir sözlə susdurur, inan!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Hər işdə ehtiyat eyi,
 Get, xəbər ver evlərinə.
@@ -373,7 +373,7 @@ Zevcəsidir, bilsin yenə.
 
 (Peyğəmbər uzaqdan görünür)
 
-S ə i d
+Səid
 
 (baqar)
 
@@ -385,13 +385,13 @@ Saqın, bir şey söyləmə, dur...
 Qayıbdan bir səs
 Annəciyim...
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Çocuq səsi.
 
 Ah, bu səs nerdən gəliyor?
 
-S ə i d
+Səid
 
 (təlaş ilə Peyğəmbərə yaqlaşır, əyilib əlini öpdükdən sonra)
 
@@ -400,24 +400,24 @@ Bir cəllad arıyor səni.
 Qayıbdan bir səs
 Annəciyim...
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Çocuq səsi.
 Qayıbdan bir səs
 Annəciyim...
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Bu səs bəni
 Xərab etdi, ah, nə həzin!..
 
-A n a
+Ana
 
 (acı fəryad ilə qoşub gəlir)
 
 Aman, yavrum, mələk yavrum,
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (xarab olmuş bir məzara yaqlaşır. Üzərindəki böyük daşı bir tərəfə çəkib baqar)
 
@@ -426,7 +426,7 @@ Yardımı əmr etmiş Tanrım.
 Ah, görünür diri-diri
 Məzarə gömmüşlər bunu.
 
-A n a
+Ana
 
 Əvət xain bir sərsəri
 Məhv etmək istiyor onu.
@@ -435,13 +435,13 @@ Səid məzara enər, qızı yuqarı qaldırır, Peyğəmbər yardım edib çıqa
 
 Of, yavrum...
 
-Q ı z
+Qız
 
 Ah, annəciyim...
 
 (Qucaqlaşırlar)
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (anaya)
 
@@ -449,7 +449,7 @@ Dur, yüksəltmə fəryadını,
 Söylə, bən bilmək istərim
 Şu mə’sumun cəlladını.
 
-A n a
+Ana
 
 Cəlladı iştə pək aydın,
 Kəndi alçaq babasıdır.
@@ -459,7 +459,7 @@ Kəndi alçaq babasıdır.
 Onca bir qız, ya bir qadın
 Uğursuz baş bəlasıdır.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (müztərib və həyəcanlı)
 
@@ -476,35 +476,35 @@ Onun ayaqları altındadır fəqət cənnət:
 Qadın gülərsə şu ıssız mühitimiz güləcək,
 Sürüklənən bəşəriyyət qadınla yüksələcək...
 
-A n a
+Ana
 
 Haydı, gəl gedəlim quzum.
 
-Q ı z
+Qız
 
 Ah, babamdan qorquyorum.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Allah əsirgəsin, aman!
 Vəhşiləri keçdi insan.
 
-A n a
+Ana
 
 Qorqma! O hiç görməz səni!
 
-Q ı z
+Qız
 
 Görsə öldürəcək bəni.
 
-A n a
+Ana
 
 Evdə yoq, bizi tərk etdi,
 Şimdi yol kəsməyə getdi.
 Qorqma, annən dilənir də,
 Verməz səni o namərdə.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Tanrı yardımçınız olur,
 Azğın cəzasını bulur.
@@ -518,7 +518,7 @@ Yuca Tanrıya iman var.
 Burda qalın hər ikiniz,
 O cəlladı görməyiniz.
 
-A n a
+Ana
 
 (qızilə bərabər Peyğəmbərin ayaqlarına qapanır)
 
@@ -526,15 +526,15 @@ Allah səndən razı olsun.
 
 Peyğəmbər qollarından tutub qaldırır.
 
-S ə i d
+Səid
 
 Gəlin, bir az rahat bulun.
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Gəlin, hiç məraq etməyin.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (mə’nalı bir baqışdan sonra)
 
@@ -542,34 +542,34 @@ Məhəbbətdir ən böyük din.
 
 İçəri girərlər.
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 (Peyğəmbərə)
 
 Aman, buyursanız siz də...
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Xayır, bən getmək istərim...
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Bir az saqlanınız bizdə,
 Qəzəblənmiş bəradərim...
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (sözünü kəsərək)
 
 Lakin Tanrının qəzəbi
 Onunkindən daha müdhiş...
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Ah, qorqarım, pək əsəbi,
 Bəlkə doğar çirkin bir iş.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Sən get, şu kimsəsizləri
 Avut, barındır, əkmək ver.
@@ -578,7 +578,7 @@ Hər an bəladan hifz edər.
 
 Qadın onun əlini öpər, müztərib baqışlarla içəri girər və qapıyı qapar. Bu mənzərəyi uzaqdan görünən Nəim ilə Topal seyr edərlər.
 
-N ə i m
+Nəim
 
 Yazıq şu Xəttab oğluna,
 Peyğəmbərə kin bəsliyor.
@@ -587,7 +587,7 @@ Din içində din bəsliyor.
 
 Peyğəmbər dalğın adımlarla məzarlıqda bir daş üzərində oturub düşünür. Bu sırada qız, oğlan bir yığın çocuq aşağıdakı şərqiyi söyləyərək gəlir və hər parça bitdikdə əl çalar, oynarlar.
 
-Ç o c u q l a r
+Çocuqlar
 
 Diyor göydə bağçalar var,
 Orda çiçəklər nur saçar,
@@ -604,7 +604,7 @@ Vətən! Ah, sevgili ana!
 
 Bir qaç çocuq ıslıq çalaraq yerdən daş parçaları alıb Peyğəmbərə atar, o çəkilib getmək istərkən Baş kahin yanında birinci, ikinci, üçüncü rəis və iki kahin olduğu halda qarşı tərəfdən çıqarlar.
 
-B a ş  k a h i n
+Baş  kahin
 
 (Peyğəmbəri göstərir, istehzalı bir tevrlə)
 
@@ -613,21 +613,21 @@ Qəhrəman nümayəndəsi!
 İştə Latü Üzzaların
 Böhtançı bir xanəndəsi!
 
-B i r i n c i r ə i s
+Birinci rəis
 
 Görünür bizdən bıqmış da,
 Şimdi başqa yol gediyor.
 Diriləri bıraqmış da,
 Ölülərə və’z ediyor.
 
-İ k i n c i r ə i s
+İkinci rəis
 
 Tuhaf!.. Bən Xəttab oğlunu
 Sadiq bilirdim əhdinə.
 Hənuz sağ bıraqmış bunu,
 Əski keyfindədir yenə.
 
-Ü ç ü n cü r ə i s
+Üçüncü rəis
 
 Qüsur yoq onda, hər kəscə
 Bəllidir ki, o pək cəsur...
@@ -637,14 +637,14 @@ Bəllidir ki, o pək cəsur...
 Bəlkə hərif sehr etmiş də,
 Yalnız ona görünmüyor.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Sus! Allahın Peyğəmbəri
 Pək uzaqdır o işlərdən.
 Onun sehridir sözləri
 Varmı qarşılıq söyləyən?!
 
-B a ş k a h i n
+Baş kahin
 
 (son dərəcə qızğın)
 
@@ -663,7 +663,7 @@ O sağ qalsın yer yüzündə?!
 
 Bu sırada ətrafda qadın, çoluq-çocuq toplaşıb dinlər.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Xayır, aldanma, ey zavallı bəşər,
 Səncə qalibmi xeyrə fitnəvü şər?
@@ -686,7 +686,7 @@ Yardım etməz güvəndiyin şöhrət.
 Həp sönər duyduğun şərəf, iqbal;
 Tanrıdan başqa hər nə varsa, xəyal!..
 
-Ü ç ü n c ü r ə i s
+Üçüncü rəis
 
 Arqadaş, söylənmə artıq
 Biz dinləməkdən usandıq.
@@ -695,7 +695,7 @@ Qarşılıq hər nə istərsən:
 Altın, riyasət, gözəl qız,
 Hər şey verməyə hazırız.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Yoqsulluq ən böyük sərvət,
 Qarşımda hiçdir rəyasət.
@@ -710,10 +710,10 @@ Bir qul yaşarmı Tanrısız?
 
 (Gedəcək olur)
 
-B a ş k a h i n
+Baş kahin
 
 Getmə, bir dur, ah, nerəyə?
-P e y ğ ə m b ə r
+Peyğəmbər
 Haqq əmrini yetirməyə;
 Kim eşitsə nicat bulur.
 Kim rədd etsə həlak olur,
@@ -722,7 +722,7 @@ Korlar qəhr olub əzilsin.
 
 (Saymazca və məğrur adımlarla uzaqlaşır)
 
-B a ş k a h i n
+Baş kahin
 
 Ah, şu uğursuz sabei
 Yaqar bəni atəş kibi.
@@ -735,7 +735,7 @@ Həp baqar, həp susarsınız,
 Məzarlıqda yatanlarla
 Yoq sizin fərqiniz əsla.
 
-C a m a a t d a n
+Camaatdan
 
 – Ah, o xain məhv olmalı!
 – Şimdi cəzayı bulmalı!
@@ -744,40 +744,40 @@ C a m a a t d a n
 
 Qadınlar və çocuqlar yerdən daş parçaları alır, Nəim ilə Topaldan başqa hər kəs gurultu ilə Peyğəmbər getdiyi tərəfə doğru yürür. Eyni zamanda göy gürlər.
 
-T o p a l
+Topal
 
 Haydı gəl, biz də bərabər gedəlim,
 Gəl şu Peyğəmbəri bir seyr edəlim.
 
-N ə i m
+Nəim
 
 Fəzlədir bəncə şu yersiz həyəcan,
 Nə imiş sanki o bədbəxt insan...
 
-Ş ə m s a
+Şəmsa
 
 (Nədimə ilə bərabər gəlir)
 
 Bu nə, yahu, bu nə dəhşət əcəba?
 Sarsılır həp təməlindən dünya.
 
-N ə i m
+Nəim
 
 (müstəhzi)
 
 Göylərin elçisi me’rac ediyor,
 O böyük baş içimizdən gediyor.
 
-Ş ə m s a
+Şəmsa
 
 Nə demək? Anlamadım, söylə, nə var?
 
-T o p a l
+Topal
 
 Verdi hər kəs onu e’damə qərar.
 Göy gurultusu kəsilir.
 
-Ş ə m s a
+Şəmsa
 
 (Nədiməyə)
 
@@ -786,28 +786,28 @@ Ah, o layiqmi ki, olsun pamal?
 
 (Sür’ətli adımlarla camaat getdiyi tərəfə gedərlər)
 
-N ə i m
+Nəim
 
 (istehzalı təbəssümlə Şəmsayə)
 
 Hiç təlaş etmə, o artıq getdi,
 Çünki göylərdəki tufan bitdi.
 
-T o p a l
+Topal
 
 (qarşı tərəfə baqar)
 
 Şuna baq!..
 
-N ə i m
+Nəim
 
 Kimdir o?
 
-T o p a l
+Topal
 
 Xəttab oğlu!
 
-N ə i m
+Nəim
 
 (baqar)
 
@@ -817,13 +817,13 @@ Nə də qızğın! Gözü al-qanla dolu...
 
 Bunca hiddət əcəba, söylə, nədən?
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Onu öldürməyə əzm etdim bən,
 Kimə sorsam, buradan keçdi diyor,
 Ararım, yoq, görünür sehr ediyor.
 
-N ə i m
+Nəim
 
 (istehzalı təbəssümlə qafasını oynatır)
 
@@ -833,18 +833,18 @@ Onu öldürmə, xayır, başqası var,
 
 Burda bir zevc ilə bir zevcə yaşar...
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Şu qadın bəlli, bənim həmşirəm.
 
-N ə i m
+Nəim
 
 İştə Peyğəmbərə onlar məhrəm,
 Çıqmıyor hiç birinin gərçi səsi.
 Yeni din aşiqidir hər ikisi;
 Öncə onlardır, əvət, məhv olacaq...
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (qılıcını yarıya qədər çəkər, son dərəcə sinirli)
 
@@ -852,7 +852,7 @@ Sus, Nəim! Ah, nə diyorsun, bana baq!
 Kə’bə mə’budlarına and olsun,
 Doğru çıqmazsa sözün, məhv oldun!
 
-N ə i m
+Nəim
 
 Xayır, əsla; bana layiqmi yalan?
 
@@ -863,7 +863,7 @@ Baq, şu evdən çıqıyorkən gördüm.
 
 (Topal ilə bərabər uzaqlaşır)
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (çılğın)
 
@@ -871,7 +871,7 @@ Ah, ölüm! Onlara dəhşətli ölüm!..
 
 (Qapıyı çalmağa başlar. Içəridən gələn xoş ahəng bir qadın səsi diqqətini cəlb edər, durub dinlər)
 
-E ş i d i l ə n  s ə s
+Eşidilən  səs
 
 Ulu Tanrı, o görünməz yaradan
 Əmr edər yalnız ədalət, ehsan.
@@ -880,9 +880,9 @@ Nəhy edər, varlığının isbatı
 Şu təbiət, şu məhabətli fəza...
 Onca birdir: ulu, zəngin, füqəra.
 
-Qapıyı bir daha şiddətlə çalar. S ə i d  ilə  r ə f i q ə s i çıqar. Xəttab qızı əlindəki yazılı bir parça dəriyi həmən qoltuğuna saqlar.
+Qapıyı bir daha şiddətlə çalar. Səid  ilə  rəfiqəsi çıqar. Xəttab qızı əlindəki yazılı bir parça dəriyi həmən qoltuğuna saqlar.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (Səidə)
 
@@ -894,11 +894,11 @@ Bıraqıb dinini oldun xain?
 Niyə susdun, niyə susdun böylə?
 Şaşırıb durma, cəvab ver, söylə!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Fəzlə israr ediyorsun, yetişir.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (Səidə)
 
@@ -910,15 +910,15 @@ Səni zənn etməz idim bunca həqir.
 
 (Araya girən həmşirəsinin başı yaralanır, fışqıran qan alnını və köksünü boyar)
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Ah, yaralandım, eyvah!
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Söylə, həmşirə! Bu söz doğrumu, ah?!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Doğru, pək doğru, əvət, Peyğəmbər
 Bizcə ən şanlı, böyük bir rəhbər…
@@ -932,44 +932,44 @@ Haq için can ilə başdan keçəriz.
 İştə öldür! Acıdan qurtuluruz,
 Qavuşub Tanrıya məs’ud oluruz.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (əvvəlki mətanəti söndüyü halda, həmşirəsinə)
 
 Bir taqım ayət oqurdun da dəmin,
 Onu göstər bana!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Olmaz!
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Bu niçin?
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Etmədin bəlkə riayət, hörmət.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Edərim.
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 And iç!
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 İnan!
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 İştə!
 
 (Yazılı dəri parçasını çıqarıb verir)
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Əvət!
 
@@ -998,13 +998,13 @@ O böyük dahiyə iman edərim.
 
 Azacıq sonra Peyğəmbər qana boyanmış və başı sarınmış olduğu halda Şəmsa ilə Nədimənin yardımı ilə gəlir.
 
-Ş ə m s a
+Şəmsa
 
 (Nədiməyə)
 
 Daha dur, bir qadar etsin rahət.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (əlini ağzına götürür, acı bir fəryad ilə)
 
@@ -1012,36 +1012,36 @@ Dişlərim! Ah, qırılıb oldu səqət.
 
 (Böyük bir daş üzərinə oturur)
 
-Ş ə m s a
+Şəmsa
 
 (əlini onun omuzuna qoyaraq)
 
 Ağrıdır, bəlkə bir az sonra keçər,
 Ölmədin, iştə bu dünyayə dəyər.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Səni pək başqa tanırdım, lakin
 Bir mələkdən daha munis qəlbin.
 Duyğusuz bütlərə vurğun cühəla
 Daha xoşdur sana aciz qul ola.
 
-Ş ə m s a
+Şəmsa
 
 Latü Üzza səni qurtardı dəmin,
 Yenə təhqir ediyorsun, bu niçin?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (sinirli)
 
 Latü Üzzamı? Çəkil, sus, dəf’ ol!
 
-Ş ə m s a
+Şəmsa
 
 Uçurum – izlədiyin qorqulu yol.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Qorqu yoq, izlədiyim haq yoludur,
 Yaradan, öldürən ancaq bir odur.
@@ -1051,23 +1051,23 @@ Hər nə mevcud isə xilqətdə onun,
 
 Bu gözəllik, bu lətafət də onun.
 
-Ş ə m s a
+Şəmsa
 
 Bana baq!
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (əlilə rədd edər)
 
 Haydı, çəkil get, yetişir.
 
-Ş ə m s a
+Şəmsa
 
 (məğrur və istehzalı təbəssümlə)
 
 Bir gözəl bunca edilməz təhqir.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Bən gözəllərdə gözəl ruh ararım,
 Ruhu düşkünləri çirkin sayarım.
@@ -1078,7 +1078,7 @@ Səndə yoq, durma, çəkil get!.. Doğru,
 Zahirin xoşsa da bədbatinsin,
 Bu gözəlliklə, əvət, çirkinsin.
 
-Ş ə m s a
+Şəmsa
 
 (pək fəna sarsılır)
 
@@ -1088,11 +1088,11 @@ Yoq, bu təhqirə dayanmam əsla.
 
 Gedəlim.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 İştə açıq yol!
 
-Ş ə m s a
+Şəmsa
 
 (hiddət və nifrətlə ətrafa)
 
@@ -1103,24 +1103,24 @@ Budala!
 İstədim bən səni məs’ud edəyim,
 Duymadın qəlbimi, artıq nə deyim?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Bəni haq düşmanı məs’ud edəməz,
 Tanrısız bir qızın eşqində nə həzz?
 
-Ş ə m s a
+Şəmsa
 
 Düşman olsam da sənin Tanrına bən,
 Sana hörmət duyarım, ah, bilsən!
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (sözünü kəsərək əli ilə rədd edir)
 
 İstəməm... öylə məhəbbət, hörmət
 Doğurur bəndə tükənməz nifrət.
 
-Ş ə m s a
+Şəmsa
 
 (acı təbəssümlə Peyğəmbərə)
 
@@ -1128,11 +1128,11 @@ Nə könül varmış, əvət səndə, nə hiss.
 
 (Nədimə ilə bərabər uzaqlaşır)
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Saçların pək uzun, əqlin naqis.
 
-Ş ə m s a
+Şəmsa
 
 (dönər, məğrur və sərt bir baqışla)
 
@@ -1143,7 +1143,7 @@ Varlığın, həm də zəvalın bəndən.
 
 Hava qararmağa başlar, Mələk nurlar və təbəssümlər içində Peyğəmbərin qarşısına enər.
 
-M ə l ə k
+Mələk
 
 Ey ulu Tanrı elçisi!
 Göydən sana müjdələr var.
@@ -1168,7 +1168,7 @@ Sevgili, tatlı busələr.
 
 (Çəkilir)
 
-İ s k e l e t
+İskelet
 
 (boş məzardan çıqar, qorqunc və istehzalı qəhqəhələrlə)
 
@@ -1198,14 +1198,14 @@ Busə istərmisin, silaha sarıl.
 
 (Sürəkli qəhqəhələrlə çəkilir)
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (yalnız)
 
 Ah, nə dəhşət, nədir bu sisli xəyal?
 Yenə rö’yamı gördüyüm, bu nə hal?
 
-M ə l ə k
+Mələk
 
 (tatlı təbəssümlərlə enər)
 
@@ -1220,7 +1220,7 @@ Kimsə olmaz evində Peyğəmbər.
 
 (Çəkilir. Hava ışıqlanır)
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (sür’ətli adımlarla gəlir. Peyğəmbəri qucaqlar)
 
@@ -1229,32 +1229,32 @@ Gözlərim kaş ki, kor olaydı da, ah!
 Görməyəydim şu halı... Söylə sənin
 Düşmanın hanki duyğusuz, xain?..
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Düşmanım varsa Tanrı düşmanıdır,
 Şu aqan qan da, iştə haq qanıdır.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (əli qılıcının qəbzəsində titrər)
 
 Daha səbrim tükəndi, söylə, aman,
 Hərb için hökm yoqmu Allahdan?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Bəklə, dur! Hiç təlaşa yoq hacət,
 Xainin bir cəzası var əlbət.
 
-Bu sırada X ə t t a b o ğ l u evdən çıqar. Peyğəmbəri görüncə heyrətdən dona qalır.
+Bu sırada Xəttab oğlu evdən çıqar. Peyğəmbəri görüncə heyrətdən dona qalır.
 
-Ə b u T a l i b o ğ l u
+Əbu Talib oğlu
 
 (sarsılmış bir halda qılıc çəkmək istər)
 
 Sağ bıraqmam, xayır, şu azğını bən!
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (sərt və kəskin bir baqışla Əbu Talib oğluna)
 
@@ -1265,27 +1265,27 @@ Dur! Unutdunmu Tanrı hökmünü sən?
 Gəl, yaqın gəl, durub şaşırma, əvət,
 Bəllidir bəncə etdiyin niyyət.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (yaqlaşır)
 
 Nə imiş niyyətim?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Bənim ölümüm!
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Əcəba yoqmu səndə qorqu?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Ölüm,
 Bəncə bir cismin inqilabı demək
 Həm də pək fəzlədir məraq etmək.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Titriyorkən bütün cihan bəndən,
 Bu cəsarətlə pək böyüksün sən.
@@ -1297,52 +1297,52 @@ Söylə, hər kimsə düşmanın gedəyim,
 Baq, şu elmas qılıc bu gün ancaq
 Sənin uğrunda parlayıb duracaq.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 İstəməm başqa dürlü yardım bən,
 Etiqad eylə tək o Tanrıya sən.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Haqdır, əlbət, inandığın Yaradan,
 Ona qəlbimlə eylədim iman.
 
 (Tə’zim ilə Peyğəmbərin əlini öpər, o da qarşılıq olaraq kəndisini öpüb qucaqlar)
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (böyük bir sevinc ilə)
 
 Cümlə dünya verildi sanki bana,
 Versin Allahım əcri-xeyr sana.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 (Əbu Talib oğlu ilə qucaqlaşıb öpüşür)
 
 Pək böyükmüş güvəndiyin qüdrət,
 Bəni, ey şanlı qəhrəman, əfv et.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Öpüşüb birləşin ki, hər ikiniz
 Haq yolun ən dəyərli rüknüsünüz.
 Dini-islamə yoq zaval artıq,
 Haqqı təbliğə başlayın apaçıq.
 
-Səid ilə X ə t t a b q ı z ı çıqar. Peyğəmbəri o halda görüncə təlaş ilə kəndisinə yaqlaşırlar.
+Səid ilə Xəttab qızı çıqar. Peyğəmbəri o halda görüncə təlaş ilə kəndisinə yaqlaşırlar.
 
-X ə t t a b q ı z ı
+Xəttab qızı
 
 Nə qiyafət bu, ah, aman, ya Rəb?
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (göyə işarətlə)
 
 Həp Onun eşqidir bu halə səbəb.
 
-Ə b u  T a l i b  o ğ l u
+Əbu  Talib  oğlu
 
 (Peyğəmbərə pək həyəcanlı)
 
@@ -1351,7 +1351,7 @@ Hər nə zülm etdilər durub baqdıq,
 Çırpınır intiqam için könlüm,
 Ya zəfər, haq və ya şərəfli ölüm!..
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Daha dur, öylə bir düşüncə əbəs...
 Bu günün hökmü başqadır: hər kəs
@@ -1360,18 +1360,18 @@ Başlayın cümlə yol tədarikinə.
 Gecə erkən beşər-üçər həpimiz
 Buradan ayrı-ayrı köçməliyiz.
 
-X ə t t a b o ğ l u
+Xəttab oğlu
 
 Hazırız cəngə, gəlsə həp dünya,
 Bu təlaş anlamam niçin əcəba?!
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 Tanrıdan çünki böylədir fərman,
 “Köç!” Əvət “köç” diyor böyük Yaradan.
 Göy gürlər, qaranlıq çökər.
 
-İ s k e l e t
+İskelet
 
 (acı qəhqəhələrlə Peyğəmbərin qarşısına fırlar)
 
@@ -1387,7 +1387,7 @@ Sana olmaz zəfər nəsib əsla.
 Xəstə bir üzvə bənzər amili-şər.
 Kəs də, bulsun şəfa vücudi-bəşər.
 
-P e y ğ ə m b ə r
+Peyğəmbər
 
 (qılıcı alır, mə’nalı və kəskin bir ahənglə)
 

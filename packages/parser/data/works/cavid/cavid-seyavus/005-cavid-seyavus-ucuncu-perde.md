@@ -17,21 +17,21 @@ status: DRAFT
 
 -Ətrafda yalçın qayalar və yeşil ovalar… Uzaqda çoban düdüyü çalınır.*
 
-S ə y a v ü ş
+Səyavüş
 (Bəhramla bərabər gəlir. Başında tunc dəbilqə var)
 İştə ana yurdu, Turan ovası!
 Yalçın qayalarda qartal yuvası!
 
-B ə h r a m
+Bəhram
 Böylə mənzərələr İranda azmı?
 Daha üstün desəm doğru olmazmı?
 
-S ə y a v ü ş
+Səyavüş
 Lakin Südabənin vəhşi ədası,
 Kinli bir babanın ölüm cəzası
 Qaçaq kibi etdi bizi dərbədər.
 
-B ə h r a m
+Bəhram
 Unut, nə olmuşsa, həp keçər, gedər.
 (Cibindən bir kağız çıqarır.)
 Hiç aldırma, Əfrasiyab var olsun,
@@ -39,7 +39,7 @@ Məktubunu oqu, nasıl da məmnun!
 O da saray, bu da!.. Nə farqı varmış,
 Bəklər səni burda həp sevgi, alqış.
 
-S ə y a v ü ş
+Səyavüş
 Saray aləminə bəndə yoq həvəs,
 Həpsi qanlı məhbəs, parlaq bir qəfəs.
 Dayım gömdürsə də bizi altına,
@@ -47,34 +47,34 @@ Qoltuğa sığınmaq ağırdır bana.
 
 -Bu sırada kənardan qızların türküsü eşidilir.*
 
-Q ı z l a r
+Qızlar
 Bəyaz, pənbə, nazlı bir quş
 Yalçın qayalıqda durmuş,
 Boynunu, baq nasıl burmuş?
 Kimi gözlər gövərçinim?
 Bənim dilbər gövərçinim!
 
-B ə h r a m
+Bəhram
 (heyrətlə göstərir)
 İştə, gözəl, yosma qızlar!
 Yayları var, oqları var.
 
-S ə y a v ü ş
+Səyavüş
 Həpsi ava çıqmış bəlli,
 Bir az yoldan çəkilməli…
 
-B ə h r a m
+Bəhram
 Nə gözəldir qadın səsi,
 Könül açar şən nəğməsi!
 
-S ə y a v ü ş
+Səyavüş
 (mə’nalı ahəng ilə)
 Əvət, qadın incə xilqət,
 Alçalırsa, hiçdir fəqət.
 
 -Əfrasiyabın qızı Firəngiz və nədimələr türkü söyləyərək gəlirlər.*
 
-Q ı z l a r
+Qızlar
 Gövərçinim qanat açar,
 Yüksək bulutlara uçar.
 Rəqs edərək uçar, uçar,
@@ -86,262 +86,262 @@ Birdən gözü tutar bəni,
 Həmən qoşar gövərçinim,
 Ruhu oqşar gövərçinim.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 Firəngiz! Diyorlar Səyavüş gəlir
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 Bən də eşitmişim, fəqət kim bilir?
 
-F i r ə n g i z
+Firəngiz
 Diyorlar yenilməz qəhrəman imiş,
 Adı-sanı dillərdə dastan imiş.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 Diyorlar Südabə vurulmuş ona.
 
-F i r ə n g i z
+Firəngiz
 Demək, annə aşıq oğlum oğluna.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 (ətrafa baqır)
 Dur, o nə? Baqsana, maral yavrusu!
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 (nişan alır)
 Ürkütmüşdür onu ölüm qorqusu.
 
-F i r ə n g i z
+Firəngiz
 (yayına oq qoyaraq)
 Durun, diri tutmalıyım bən onu.
 (Gedər.)
 Şaşırdı, baq, dəyişdirdi yolunu.
 Xızlı adımlarla gedərlər.
 
-S ə y a v ü ş
+Səyavüş
 (Bəhramla çıqaraq)
 Həpsi bir-birindən sevimli dilbər!..
 
-B ə h r a m
+Bəhram
 Şübhə yoq, saraya məxsus pərilər…
 
-S ə y a v ü ş
+Səyavüş
 O incə səslərin dalğalı şe’ri
 Xatırlatdı bana anam Xubçehri.
 Burda rast gəlib də avçılar ona,
 Armağan götürmüş İran şahına.
 
-T o s u n
+Tosun
 (yaylı, oqlu bir dəliqanlı, əlində davşan ölüsü gəlir)
 Gün aydın!
 
-S ə y a v ü ş
+Səyavüş
 Xoş bulduq, sənin adın nə?
 
-T o s u n
+Tosun
 Tosun…
 
-S ə y a v ü ş
+Səyavüş
 Əfrasiyab payi təxtinə
 Yol çoq uzaqmıdır?
 
-T o s u n
+Tosun
 Xayır, pək yaqın.
 (Yana baqaraq, məraqla)
 O nə? Çevrəsini sarmışlar avın.
 (İlərilər.)
 
-S ə y a v ü ş
+Səyavüş
 Dur, baqayım, gülərmi tale bana?
 (Yayına oq qoyaraq qaya dibinə çəkilir, görünməz olur.)
 
-T o s u n
+Tosun
 (Bəhrama bağırır)
 Afərin, afərin!
 
-B ə h r a m
+Bəhram
 Nə var?
 
-T o s u n
+Tosun
 Baqsana!
 Yoldaşın devirdi avı bir oqla.
 
-B ə h r a m
+Bəhram
 (ilərilər)
 O bir məharətmi?
 
-T o s u n
+Tosun
 Deyilmi?
 
-B ə h r a m
+Bəhram
 Asla!
 
-S ə y a v ü ş
+Səyavüş
 Ah!..
 (Səsi eşidilir.)
 
-B ə h r a m
+Bəhram
 (qoşar)
 O kimdir?
 
-T o s u n
+Tosun
 Arqadaşın vuruldu.
 
-B ə h r a m
+Bəhram
 (gəlməkdə olan Səyavüşün qoluna baqaraq)
 Yaranmı var? Ver baqayım, nə oldu?
 
-S ə y a v ü ş
+Səyavüş
 Oqla vurdu avçı qızlardan biri.
 
-B ə h r a m
+Bəhram
 Hanki?
 
-S ə y a v ü ş
+Səyavüş
 (nədimələr ilə gələn Firəngizi göstərir)
 Öndə gələn şu oynaq pəri!
 
-F i r ə n g i z
+Firəngiz
 (yaqlaşır, əlindəki vurulmuş maralı Səyavüşə uzatır)
 Al, şu sənin!.. Bən ki, qıymazdım ona.
 
-S ə y a v ü ş
+Səyavüş
 İştə, əlverir bu mükafat bana.
 
-F i r ə n g i z
+Firəngiz
 (təlaş ilə nədimələrə)
 Sarğı verin, çabuq!
 
-S ə y a v ü ş
+Səyavüş
 Bir şey deyildir.
 
-T o s u n
+Tosun
 (verir)
 Al!
 
-F i r ə n g i z
+Firəngiz
 Gətir sarayım…
 
-S ə y a v ü ş
+Səyavüş
 İstəməz.
 
-F i r ə n g i z
+Firəngiz
 Gətir!
 (Dərman qoyub yarayı sarar.)
 
-T o s u n
+Tosun
 (yardım edər, mə’nalı ahəng ilə)
 Həm yaralar bizim qızlar, həm sarar.
 
-S ə y a v ü ş
+Səyavüş
 Onda cürət də var, mərhəmət də var.
 
-F i r ə n g i z
+Firəngiz
 (süzgün baqışla)
 Avcığazı diri tutmaq istərkən
 Bıraqmadın…
 
-S ə y a v ü ş
+Səyavüş
 Suçum çoqdur gücümdən.
 
-B ə h r a m
+Bəhram
 (bir az sərt, Firəngizə)
 Qarşılıq görürdün qız olmasaydın.
 
-S ə y a v ü ş
+Səyavüş
 Bəhram! Zəifliyin sözündən aydın.
 
-F i r ə n g i z
+Firəngiz
 (gülümsər)
 Zəiflər daima gücdən bəhs edər.
 
-S ə y a v ü ş
+Səyavüş
 (Bəhrama)
 Bu ən kəskin cəvab! Düşünsən, yetər.
 
-T o s u n
+Tosun
 İştə, Əfrasiyab da çıqmış ava,
 Kimsə qalmamışdır bu gün sarayda.
 
-F i r ə n g i z
+Firəngiz
 Av için yararmı öylə dəbdəbə?
 Qarşı çıqmış onlar həp Səyavüşə.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 Əvət, doğru…
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 İştə, gəldi Piran da.
 
-F i r ə n g i z
+Firəngiz
 Haydi seyr edəlim biz də bir yanda.
 (Çəkilmək istərlər.)
 
-P i r a n
+Piran
 (gəlir)
 Səyavüş? Sənmisin? Xoş gəldin, oğlum!
 (Qucaqlar öpər, Bəhrama əl verər.)
 
-F i r ə n g i z
+Firəngiz
 (heyrətlə)
 Səyavüşmü?!
 
-P i r a n
+Piran
 (sarğıya baqar)
 O nə?
 
-S ə y a v ü ş
+Səyavüş
 Çizilmiş qolum.
 
-T o s u n
+Tosun
 Həm yaralar bizim qızlar, həm sarar.
 
-B ə h r a m
+Bəhram
 Öylə bir şey deyil, keçər…
 
-P i r a n
+Piran
 (gələnləri Səyavüşə göstərir)
 Baqsana!
 İştə, bütün saray çıqmış qarşına.
 
-S ə y a v ü ş
+Səyavüş
 Təşəkkür!.. Az deyil lütfünüz bana,
 Bilməm ki, layiqmi Səyavüş buna?
 
-P i r a n
+Piran
 Hər könüldə sana hürmət bəslənir,
 Adın Altay dağlarında səslənir.
 (Əfrasiyab hökumət ərkanı ilə gəlir.)
 
-P i r a n
+Piran
 (Səyavüşə)
 Dayın Əfrasiyab, o şanlı xaqan!
 (Əfrasiyaba)
 Oğlumuz Səyavüş, adlı qəhrəman!
 
-Ə f r a s i y a b
+Əfrasiyab
 (Səyavüşü qucaqlar, öpər)
 Xoş gəldin, bu yurda gətirdin səfa,
 Qəhrəman Səyavüş!
 
-H a m ı
+Hamı
 Var ol, bin yaşa!
 
-Ə f r a s i y a b
+Əfrasiyab
 (ətrafındakılara)
 İştə, həmşirəmin şahin yavrusu!
 Parlar gözlərində zəfər duyğusu.
 
-S ə y a v ü ş
+Səyavüş
 Çocuq babasından qaçarsa, bəlli
 Ana qucağında bulur təsəlli.
 
-Ə f r a s i y a b
+Əfrasiyab
 Əvət, İran sana baba ocağı,
 Bu yurtda bulursun ana qucağı.
 Şübhəsiz xor baqsa baba oğluna,
 Ana köksü daim açıqdır ona.
 
-G ə r ş i v ə z
+Gərşivəz
 Bu ölkənin qorqu bilməz elləri,
 Kişnəyən atları, coşğun selləri,
 Qartal yavruları səni gözlüyor,
@@ -352,65 +352,65 @@ Pərdə
 
 Əfrasiyab sarayında türk zevqinə uyğun bir salon.
 
-Ə f r a s i y a b
+Əfrasiyab
 Afərin Səyavüşə, dün vuruldum bən ona,
 Vaqif imiş gerçəkdən bütün hərb üsuluna.
 
-P i r a n
+Piran
 Bəsləmiş qucağında onu sənin həmşirən,
 Sonra almış tərbiyə Rüstəm kibi yigitdən.
 
-Ə f r a s i y a b
+Əfrasiyab
 Çalış, mümkün olduqca, al da onun könlünü,
 Unutsun keçənləri, xoş keçirsin beş günü.
 
-P i r a n
+Piran
 Bəncə Səyavüş qızın Firəngizlə birləşsə,
 Birləşir iki ölkə…
 
-G ə r ş i v ə z
+Gərşivəz
 (son sözləri dinlər, alaycı tərz ilə)
 Əvət, gözəl vəsfəsə!..
 
-Ə f r a s i y a b
+Əfrasiyab
 Firəngizlə Səyavüş görüşdülərmi?
 
-P i r a n
+Piran
 (əli ilə rədd edər)
 Asla!
 
-Ə f r a s i y a b
+Əfrasiyab
 O halda sən onların fikrini sor da, anla!
 
-G ə r ş i v ə z
+Gərşivəz
 (acı və alaycı gülümsəyişlə)
 Tezdir daha, bəkləyin, çocuq sanmayın onu,
 Bir siyasət olmasa, atmaz baba yurdunu.
 
-Ə f r a s i y a b
+Əfrasiyab
 Yersiz şübhə!.. Bu səndə ikinci bir təbiət…
 
-P i r a n
+Piran
 Səyavüşdən uzaqdır, hər hiylə, hər siyasət.
 
 Əfrasiyabla Piran çıqar.
 
-G ə r ş i v ə z
+Gərşivəz
 Gör bəndən daha əvvəl kimlər vəliəhd olur!?
 Xayır, yaşatmam onu, umulmaz cəza bulur.
 (Çıqar.)
 
 Firəngiz nədimələrlə girir.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 Firəngiz, Firəngiz! Nə olmuş sana?
 Söylə, səni üzən hanki fırtına?
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 Bayğın gözlərində acı bir hal var,
 Səyavüşdənmidir bu iztirablar?
 
-F i r ə n g i z
+Firəngiz
 O bir yıldız kibi aqdı könlümə,
 Atəşli bir çiçək taqdı könlümə.
 Əlimdən aldı səbrimi, uyqumu,
@@ -420,43 +420,43 @@ Dərdimi siz açın, ona söyləyin!..
 İstəməm, istəməm, açmayın, xayır,
 Bəlkə onun könlü başqasındadır?!
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 Xayır, sənsin onun dilək pərisi.
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 (qapıya baqar, arqadaşına)
 Biz gedəlim, gəldi iştə kəndisi!
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 (Firəngizə)
 Əmin ol ki, ələ düşməz bu fürsət.
 
-F i r ə n g i z
+Firəngiz
 Bilməm nə söyləyim?
 
-İ k i n c i n ə d i m ə
+İkinci nədimə
 Haydi, cəsarət!..
 (Pərdə arqasına çəkilirlər.)
 
-F i r ə n g i z
+Firəngiz
 (əli alnında, şaşqın)
 Uf, yadımdan çıqdı bütün sözlərim.
 
-S ə y a v ü ş
+Səyavüş
 (gəlir, vurğun bir ahəng ilə)
 Sənmisin?.. Nihayət, güldü gözlərim.
 
-F i r ə n g i z
+Firəngiz
 Yaran nə haldadır?
 
-S ə y a v ü ş
+Səyavüş
 Həp sağalmamış.
 
-F i r ə n g i z
+Firəngiz
 (qoluna baqar, şübhəli gülümsəyişlə)
 Hanı? Ondan bir iz belə qalmamış…
 
-S ə y a v ü ş
+Səyavüş
 Qəlbimdədir izi, görünməz gözə,
 Sızlar, durur, gəlincə biz yüz-yüzə.
 Bir kərrəcik səni avlaqda gördüm,
@@ -464,49 +464,49 @@ Sonra həp gözümdən iraqda gördüm.
 Bütün qızlar bana yaqın olduqca,
 Sən ürküb qaçırsın, səbəbsizmi ya?
 
-F i r ə n g i z
+Firəngiz
 (süzgün baqışla)
 Qaçmaq da yaqlaşmaq için bir yoldur.
 
-S ə y a v ü ş
+Səyavüş
 Səyavüş o halda bəxtiyar olur.
 
-F i r ə n g i z
+Firəngiz
 Bəxtiyarmı!?
 
-S ə y a v ü ş
+Səyavüş
 Əvət, bir anlat bana,
 Sənin də nisbətin varmı xaqana?
 
-F i r ə n g i z
+Firəngiz
 Bən bir misafirim bu aşiyanda,
 Köçmək üzrəyim ən yaqın zamanda.
 
-S ə y a v ü ş
+Səyavüş
 Hanki bir diyara?
 
-F i r ə n g i z
+Firəngiz
 Kəndim də bilməm!?
 
-S ə y a v ü ş
+Səyavüş
 Tühaf bilməcədir! Almaz düşüncəm,
 Hanki səyahətə çıqsa bir durna,
 Bir gövərçin uçub qaçsa hər yana,
 Yenə aqşam üstü bulur bir yuva…
 
-F i r ə n g i z
+Firəngiz
 (gülümsər, mə’nalı bir tevr ilə)
 Şübhəlidir bənim için o mə’va.
 
-S ə y a v ü ş
+Səyavüş
 Sözlərin başqadır, gözlərin başqa…
 (Əllərini yaqalamaq istər.)
 
-F i r ə n g i z
+Firəngiz
 (pərdə arqasına keçər)
 Dur, gələn var, görüş qalsın sonraya.
 
-S ə y a v ü ş
+Səyavüş
 (gözləri ilə onu izlər, həyəcan içində)
 Bən uymadım hər dilbərin kamına,
 Uğradım çoqunun intiqamına.
@@ -514,177 +514,177 @@ Bilmədim ki, bir gün bənd olur könül
 O şahin gözlərin ehtişamına.
 Yürürkən sanki naz edər göylərə,
 Səcdə etməyimmi xoş xuramana?
--Ə f r a s i y a b , P i r a n , G ə r ş i v ə z və Tosun girir.*
+-Əfrasiyab , Piran , Gərşivəz və Tosun girir.*
 Bir gövərçin əsir etdi qartalı
 Gözəllik namına, sevgi namına.
 
-Ə f r a s i y a b
+Əfrasiyab
 Nədir bu dalğınlıq, nə olmuş, oğlum?
 
-S ə y a v ü ş
+Səyavüş
 Saray həyatından artıq yoruldum.
 
-P i r a n
+Piran
 Dayın həp şən görmək istiyor səni,
 Burdan evləndirmək istiyor səni.
 
-S ə y a v ü ş
+Səyavüş
 Hər nəyə əmr etsə xaqan haqlıdır,
 Lakin Səyavüşün qəlbinə, xayır…
 
-G ə r ş i v ə z
+Gərşivəz
 Bəlkə İranda var başqa sevdiyi.
 
-S ə y a v ü ş
+Səyavüş
 Asla!..
 
-Ə f r a s i y a b
+Əfrasiyab
 (Tosuna)
 Firəngizi çağırsan eyi,
 Uzlaşsalar, düyün başlanır yarın.
 
-P i r a n
+Piran
 Firəngiz gözüdür bütün qızların.
 
-S ə y a v ü ş
+Səyavüş
 Kimsəyə bən könül vermədim daha,
 Yalnız bir avçı qız gördüm avlaqda.
 Həmən könlümü bir baqışda çaldı,
 Yadigarı iştə qolumda qaldı.
 
-Ə f r a s i y a b
+Əfrasiyab
 Bütün qızlar gəlsin!
 
-P i r a n
+Piran
 (işarə eylər)
 Olur, pək ə’la.
 
-G ə r ş i v ə z
+Gərşivəz
 (ətrafa)
 Ah, sevdiyi birdən Firəngiz olsa!?
 Dəhşət daha kəskin olur şübhəsiz.
 
-Q ı z l a r gəlir.
+Qızlar gəlir.
 
-Ə f r a s i y a b
+Əfrasiyab
 (Səyavüşə)
 Hankisidir?
 
-S ə y a v ü ş
+Səyavüş
 İştə!..
 (Firəngizi göstərir.)
 
-Ə f r a s i y a b
+Əfrasiyab
 (məmnun)
 Qızım, Firəngiz!
 
-S ə y a v ü ş
+Səyavüş
 Bən misafir sandım onu sarayda.
 
-Ə f r a s i y a b
+Əfrasiyab
 Yanlış da bir naxış!..
 
-P i r a n
+Piran
 Əvət, öylə ya,
 Həyat səhnəsində həp misafiriz.
 
-Ə f r a s i y a b
+Əfrasiyab
 (Firəngizə)
 Sən də könlünü aç!
 
-F i r ə n g i z
+Firəngiz
 Siz vəkilsiniz.
 
-Ə f r a s i y a b
+Əfrasiyab
 Afərin, pək gözəl cəvab, afərin!
 (Qolları arasına alır. Sonra vəzirə.)
 Piran! Uğurludur sənin əllərin,
 Dəyişdir bunların bazubəndini,
 İcra olunsun da nişan ayini.
 
-P i r a n
+Piran
 (Səyavüşün bazubəndini Firəngizin qoluna, onunkunu da Səyavüşün qoluna taqar.)
 İştə, ruhlardakı duman savuşdu,
 İki yıldız bir-birinə qavuşdu.
 
-G ə r ş i v ə z
+Gərşivəz
 (Tosuna, kinli)
 Xayır, xayır, mümkün deyil bu asla,
 Gərək dağılsın şu uğursuz yuva!..
 
-T o s u n
+Tosun
 Fikrin nədir?
 
-G ə r ş i v ə z
+Gərşivəz
 Onu göstərir zaman.
 
-P i r a n
+Piran
 İştə, alqışlara layiq bir nişan!
 
-Ə f r a s i y a b
+Əfrasiyab
 Səyavüşə tac və xəl’ət verilsin.
 
-S ə y a v ü ş
+Səyavüş
 İstəməm, sadəlik xoşdur bənimçin,
 İranda da vardı tacım, xəl’ətim,
 Həp bıraqdım, həzz etmədi xislətim.
 
-Ə f r a s i y a b
+Əfrasiyab
 Niçin bıraqdın? Pək uğursuz şeymi?
 
-S ə y a v ü ş
+Səyavüş
 Sıqdı bəni altın bir zəncir kibi.
 
-Ə f r a s i y a b
+Əfrasiyab
 Haydi bəndən böyük bir rütbə istə!
 
-S ə y a v ü ş
+Səyavüş
 Gözüm yoqdur bənim hiç bir rütbədə.
 
-P i r a n
+Piran
 Cəngavərlik daha xoş gəlir ona.
 
-Ə f r a s i y a b
+Əfrasiyab
 Göndərəyim səni Çin hüduduna;
 Böyük bir vilayət isyan içində
 Həp çırpınıb durur al qan içində.
 
-S ə y a v ü ş
+Səyavüş
 Al qan içindəmi? Səbəbsizmi ya?
 
-Ə f r a s i y a b
+Əfrasiyab
 Yasamızı kimsə almıyor saya.
 
-S ə y a v ü ş
+Səyavüş
 (məğrur)
 Bir ay belə sürməz o qanlı dalğa.
 
-G ə r ş i v ə z
+Gərşivəz
 (ətrafa)
 Cənazən gömülər orda toprağa.
 
-P i r a n
+Piran
 (əlini Səyavüşün omuzuna qoyaraq)
 Səyavüş söndürür onu şübhəsiz.
 
-Ə f r a s i y a b
+Əfrasiyab
 (qızını süzərək)
 E’tiraz etməzmi buna Firəngiz?
 
-F i r ə n g i z
+Firəngiz
 İki könül birsə, diləklər də bir.
 
-Ə f r a s i y a b
+Əfrasiyab
 Gedin, birlik sizə səadət verir.
 Gedirlər.
 
-B i r i n c i v ə z i r
+Birinci vəzir
 Fikrin nədir?
 
-İ k i n c i v ə z i r
+İkinci vəzir
 Onu göstərər zaman.
 
-G ə r ş i v ə z
+Gərşivəz
 İştə alqışlara layiq bir nişan,
 Xayır, xayır, mümkün deyil bu asla,
 Dağılsın gərək şu uğursuz yuva.

@@ -145,11 +145,11 @@ cibinizə, yenə qarışın camaata. Sonra camaat ayağından da nəzir çatar.
 
 **Mirzə** Əhməd ağanın ulağının ayaq basdığı yerin torpağıdı. Getdim bir ovuc gətirdim. Təhvil suyuna çalıb tökdüm naxoşun boğazına. O saat yuxu tutdu, yatdı. Elə o yatan idi ki, yatdı. Heç ayılmadı. Evim yıxıldı, qaldım düzlərdə.
 
-**Amil** (Q a d ı nın üzərinə acıqlanır). Arvad, çox füzulluq eləmə, səsini kəs!
+**Amil** (Qadının üzərinə acıqlanır). Arvad, çox füzulluq eləmə, səsini kəs!
 
 **Birinciqadın**. Mən nə danışdım, ay qardaş, dərdimicə qonşuma dedim.
 
-Am i l. Xub. Xub, sakit ol.
+Amil. Xub. Xub, sakit ol.
 
 **İkinciamil** (çıxır). Camaat, növbə ilə düzülün, arvadlar bir tərəfə, kişilər də o biri tərəfə. Ağa təşrif gətirir.
 

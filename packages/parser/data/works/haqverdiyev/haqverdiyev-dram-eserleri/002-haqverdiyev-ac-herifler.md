@@ -224,17 +224,17 @@ Və l i. Mənim üçün də.
 
 **Süleyman**. A balam, sən Salman deyilsən?
 
-S a lma n. Dayan, bəs səndə Süleyman deyilsən?
+Salman. Dayan, bəs səndə Süleyman deyilsən?
 
 **Süleyman**. Ay sənə Qurban olum, a Salman, bu neçə ildir haradasan? Bircə gəl öpüşək!
 
 *Qucaqlaşıb öpüşürlər.*
 
-S a lma n. Bir əyləş görək. (Yumruğu ilə stolu döyür.)
+Salman. Bir əyləş görək. (Yumruğu ilə stolu döyür.)
 
 **Zərbəli** (mətbəxdən). Bu saat! (Daxil olub, iki qab kəlləpaça Hüseynlə Vəliyə verir. Sonra Salmanla Süleymanın yanına gəlir).
 
-S a lma n. İki dənə piti gətir.
+Salman. İki dənə piti gətir.
 
 **Zərbəli**. Baş üstə (Gedir).
 
@@ -244,7 +244,7 @@ S a lma n. İki dənə piti gətir.
 
 *Zərbəli pitiləri gətirib qoyur.*
 
-S a lma n. Çörəyimizi yeyək, gedək şəhər bağına. Mənim qəzavüqədərim çox uzundur. Orada nağıl edərəm.
+Salman. Çörəyimizi yeyək, gedək şəhər bağına. Mənim qəzavüqədərim çox uzundur. Orada nağıl edərəm.
 
 *Yeyirlər, ahəstə söhbət edirlər.*
 
@@ -278,7 +278,7 @@ S a lma n. Çörəyimizi yeyək, gedək şəhər bağına. Mənim qəzavüqədə
 
 **Həsən** (artistlərə). Ay ağalar, siz Allah, bunu bir tövr görün rəhmə gətirə bilərsinizmi?
 
-**Hüseyn**. H ə s ə n dayı, buraya gəl. (Kənara çəkir.) Gör bir-iki manatın varmı, ver ağzı yumulsun. Həqiqət, gedib qəzetdə yazsa, gərək dükanını bağlayasan.
+**Hüseyn**. Həsən dayı, buraya gəl. (Kənara çəkir.) Gör bir-iki manatın varmı, ver ağzı yumulsun. Həqiqət, gedib qəzetdə yazsa, gərək dükanını bağlayasan.
 
 **Həsən**. Vallah, bir manat pulum var.
 
@@ -407,19 +407,19 @@ Və l i. Mənim əqidəmcə, duel haram bir əməldir. Mən harama mürtəkib ol
 
 **Həsən**. A kişilər, görürsünüz? Heç nahaqdan bir-birini öldürüb, qanı tökəcəkdilər dükana, mən də düşəcəkdim işə. Gərək il uzunu işimi-gücümü, dükanımı unudub, divana yol döyəydim. Yaxşı oldu rədd oldular. Kəlləpaçanın da pulu cəhənnəm, tək xatalarını başımdan sovsunlar. Lap dəli imişlər ki! Bu oyunbazların əlindən nələr çəkmişəm, onu bir tək mən bilirəm. Rus oyunçularından əlli manatımın otuz səkkizini alınca anadan əmdiyim süd burnumdan gəldi. Bu müsəlman oyunbazları da onlardan qalmazlar. Bunların hamısını bir qalıbdan çıxarıblar. Qəribə də özlərinə ad qoyublar: deyirlər, biz oyunbaz deyilik, biz “arsız”ıq. Heç belə ad olmaz, arsız ki, arsız. (Gedir.)
 
-S a lma n. Süleyman, getməyək?
+Salman. Süleyman, getməyək?
 
 **Süleyman**. Naharı elədik, tay nə oturaq, dur gedək bağa.
 
-S a lma n. Onda çağıraq aşpazı, pulunu verək. (Əlini cibinə salır.)
+Salman. Onda çağıraq aşpazı, pulunu verək. (Əlini cibinə salır.)
 
 **Süleyman**. Nə qayırırsan? Elə şey ola bilməz. Naharın pulu məndən çatacaq.
 
-S a lma n. Sənin canın üçün, əsla qəbul eləmərəm. Yoxsa neçə ilin ayrılığından sonra istəyirsən aramıza inciklik düşsün? Səni mən göydə axtarırdım, yerdə əlimə düşübsən. Mən ki səni bir dəfə qonaq etməyəcəyəm, nəyə lazımam?
+Salman. Sənin canın üçün, əsla qəbul eləmərəm. Yoxsa neçə ilin ayrılığından sonra istəyirsən aramıza inciklik düşsün? Səni mən göydə axtarırdım, yerdə əlimə düşübsən. Mən ki səni bir dəfə qonaq etməyəcəyəm, nəyə lazımam?
 
 **Süleyman**. Bu dəfə qoy mən verim pulu. Sabah mən sənə qonaq olaram.
 
-S a lma n. Mən sənin canına and içmişəm, andımı pozsam adam olmaram.
+Salman. Mən sənin canına and içmişəm, andımı pozsam adam olmaram.
 
 **Süleyman**. Xub, sözüm yoxdur, tək sənin xatirin xoş olsun, verirsən ver.
 
@@ -431,7 +431,7 @@ S a lma n. Mən sənin canına and içmişəm, andımı pozsam adam olmaram.
 
 **Süleyman**. Birdibli deginən pulum yoxdur. Sən öləsən, mənim özümdə də diş qurtlamağa bir quruş tapılmaz.
 
-S a lma n. Bəs onda tədbir lazımdır. (Durub Süleymanın qulağına söz deyib əyləşir yerində.)
+Salman. Bəs onda tədbir lazımdır. (Durub Süleymanın qulağına söz deyib əyləşir yerində.)
 
 **Süleyman**. Çox gözəl tədbirdir. Heç belə tədbir olmaz. (Qabı döyür.)
 
@@ -447,7 +447,7 @@ S a lma n. Bəs onda tədbir lazımdır. (Durub Süleymanın qulağına söz dey
 
 **Süleyman**. Kişinin sözü bir olar. Demişəm nahara qonaqsan, danışma. (Gedib Həsənin qolundan tutub səhnənin o biri tərəfinə çəkir. Orada cibini qurtdalayır, guya pul çıxarmaq istəyir.)
 
-S a lma n. Süleyman, mən ölüm, bu qədim höcətliyindən əl götür. Bu nə xasiyyətdir səndə? (Gəlib Həsənin qolundan tutub o biri tərəfə aparır.) Bəri gəl.
+Salman. Süleyman, mən ölüm, bu qədim höcətliyindən əl götür. Bu nə xasiyyətdir səndə? (Gəlib Həsənin qolundan tutub o biri tərəfə aparır.) Bəri gəl.
 
 **Süleyman**. Deyirəm qəbul etməyəcəm, inan! Yoxsa aramızda həqiqət, inciklik olar. (Həsənin qolundan tutub o başa aparır.) Buraya gəl!
 
@@ -457,7 +457,7 @@ S a lma n. Süleyman, mən ölüm, bu qədim höcətliyindən əl götür. Bu n�
 
 **Həsən**. Allah eləməsin, dörd abbası nə artıq şeydir ki, onun üstündə bir dava da salasınız. Hər biriniz iki abbası verin, qurtarsın getsin.
 
-S a lma n. O da olmayacaq. Sən gəl bir şeyi qəbul elə. Biz dəsmalla sənin gözlərini bağlayaq. Hansımızı tutsan, pulu o versin.
+Salman. O da olmayacaq. Sən gəl bir şeyi qəbul elə. Biz dəsmalla sənin gözlərini bağlayaq. Hansımızı tutsan, pulu o versin.
 
 **Həsən**. Nə deyirəm, təki sizin aranızda inciklik düşməsin.
 

@@ -51,7 +51,7 @@ Orası da yaxşı xatirimdədir ki, 1972-ci ilin yayında bu hekayənin son nöq
 
 Son nöqtəni isə, qoymağı bacarmaq lazımdı.
 
-E l ç i n
+Elçin
 
 3 noyabr 2000.
 

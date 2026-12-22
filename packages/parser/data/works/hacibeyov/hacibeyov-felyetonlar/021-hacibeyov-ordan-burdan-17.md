@@ -59,39 +59,39 @@ O dedi:
 
 – Əgər Bakı iranlıları bu teleqramla yalnız bir protest göstərmək istəyirdilərsə, lap nahaq yerə zəhmət çəkirlər. Çünki onsuz da biz bilirik ki, məclisin açılmağının nəinki bir Bakı, bəlkə bütün Qafqazda olan iranlıların çoxuna xoş gəlmir və bu da bizdən ötrü birdir. Əgər xoşagəlməməkdən və quru protestdən qorxsaydıq, məclisi çoxdan açmışdıq.
 
-Ş a h – Amma biz qorxmadıq!
+Şah – Amma biz qorxmadıq!
 
 O – Bəli! Ona görə də məclisi açmadıq.
 
-Ş a h – Bunu da hamı bilir.
+Şah – Bunu da hamı bilir.
 
 O – O cümlədən Bakı iranlıları da.
 
-Ş a h – Bəs?
+Şah – Bəs?
 
 O – Bəs, deməli, bunların fikri protest deyil.
 
-Ş a h – Və illah xalqı güldürürlər! Eləmi?
+Şah – Və illah xalqı güldürürlər! Eləmi?
 
 O – Əlbəttə! Bəs görünür ki, bunların fikri ayrı cürdür və necə ki buyurdunuz bunun yaman xatası var.
 
-Ş a h – Bizim də qoşunumuz yox.
+Şah – Bizim də qoşunumuz yox.
 
 O – Olsa da, yığmaq üçün pul yox!
 
-Ş a h – Pul tapmaq üçün də etibar yox!
+Şah – Pul tapmaq üçün də etibar yox!
 
 O – Etibar qazanmağa da üzümüz yox!
 
-Ş a h – Eynüddövlə, boynunu yerə soxduğum da, bişüur çıxdı! Xub, sən de görüm nədən anlayırsan ki, bu teleqram qorxuludur.
+Şah – Eynüddövlə, boynunu yerə soxduğum da, bişüur çıxdı! Xub, sən de görüm nədən anlayırsan ki, bu teleqram qorxuludur.
 
 O – Şah sağ olsun, mən bu teleqramın batini məzmununu belə anlayıram: “Biz tətil etdik”, – yəni o günü qazandığımız puldan əl çəkib cibimizə qoymadıq, bəlkə bir ayrı yerə qoyduq ki, sonra onu... Səttarxana göndərək! Şah sağ olsun, heç bilirsinizmi ki, Bakıda neçə min iranlı var!?
 
-Ş a h – Afərin, mən də o cürə qanmışam! Bəs konsulxanaya yığılmaq nədir?
+Şah – Afərin, mən də o cürə qanmışam! Bəs konsulxanaya yığılmaq nədir?
 
 O – Şah sağ olsun, “konsulxanaya yığılmaq”, yəni deyirlər ki, hamımız cəm olub, Təbrizə getmək istəyirik ki, Səttarxana kömək edək. Şah sağ olsun, heç bilirsinizmi ki, Bakıda nə qədər iranlı var?
 
-Ş a h – Doğrudur! Bəs bunların xatası var! Aya görək nə etməli?
+Şah – Doğrudur! Bəs bunların xatası var! Aya görək nə etməli?
 
 O – Şah sağ olsun, o biri vəzirləri də, Əmir Cəngi də çağıraq, görək nə deyirlər!
 

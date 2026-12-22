@@ -44,7 +44,7 @@ Və lau ‘aliqte biSəlmə
 Bölümləmə və təfiləyə salma:
 Və lau ‘alıq /tə biSəlmə/ ‘Alimtə ən/ sətəmutu
 məfA /fa’ilAtün/ məfA’ilün/ fa’ilAtün
-m ə x b u n
+məxbun
 Kəffin beyti
 Mə gənə ‘ata’uhunne
 İllə ‘iddətən dimara

@@ -17,7 +17,7 @@ Məgər xanım, Oğuzda Duxa qoca oğlı Dəli Domrul deyərlərdi, bir ər var 
 Məgər bir gün köprisinin yamacında bir bölük oba qonmuş idi. Ol obada bir yaxşı-xub yigit sayru düşmüş idi. Allah əmriylə ol yigit öldi. Kimi “oğul” deyü, kimi “qardaş” deyü ağladı. Ol yigit üzərinə möhkəm qara şivən oldı. Nagahandan Dəli Domrul çapar yetdi; aydır: “Mərə, qavatlar, nə ağlarsız? Mənim köprüm yanmda bu qovğa nədir, niyə şivən edirsiz?” - dedi. Ayıtdılar: “Xanım, bir yaxşı yigidimiz öldi, ana ağlarız” - dedilər. Dəli Domrul aydır: “Mərə, yigidinizi kim öldürdi?” Ayıtdılar: “Vallah, bəg yigit, Allah Taaladan buyruq oldı. Al qanatlu Əzrayil ol yigidin canın aldı”. Dəli Domrul aydır: “Mərə, Əzrayil dedügüniz nə kişidir kim, adamın canın alur? Ya Qadir Allah, birligin, varlığın haqqıyçun, Əzrayili mənim gözümə göstərgil, savaşayım, çəkişəyim, dürişəyim, - yaxşı yigidin canın qurtarayım. Bir dəxi yaxşı yigidin canın almaya”, - dedi. Qayıtdı-döndi Dəli Domrul, evinə gəldi.
 “Haq Taalaya Domrulun sözi xoş gəlmədi: “Baq, baq, mərə dəli qavat mənim birligim bilməz, birligümə şükr qılmaz. Mənim ulu dərgahımda gəzə, mənlik eyləyə?” - dedi. Əzrayilə buyuruq eylədi kim, ya Əzrayil, var, ol dəxi dəli qavatın gözinə görüngil, bənzini sarartğıl, - dedi; canını xırlatğıl, alğıl, - dedi.
 Dəli Domrul qırq yigid ilən yeyüb-içüb oturarkən nagahandan Əzrayil çıqa gəldi. Əzrayili nə çavuş gördi, nə qapuçı. Dəli Domrulu görər gözi görməz oldı, tutar əlləri tutmaz oldı.
-§ S e h -
+§ Seh -
 Dünya-aləm Dəli Domrulun gözinə qarannu oldı. Çağmb Dəli Domrul soylar, görəlim, xanım, nə soylar-aydar:
 
 Mərə, nə heybətlü qocasan?

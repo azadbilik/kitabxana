@@ -43,4 +43,4 @@ Erməni “Mşaq” qəzetəsinin əhli-insaf olan bir yazıçısı var idi, bu 
 
 İndi “Daşnaqsütun” firqəsi deyir ki, ey camaat, o kişini biz öldürməmişik.
 
-İ d a r ə d ə n: Soğan yeməmisən, için niyə göynəyir?
+İdarədən: Soğan yeməmisən, için niyə göynəyir?

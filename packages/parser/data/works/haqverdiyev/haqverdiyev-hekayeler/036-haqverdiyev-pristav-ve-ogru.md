@@ -13,45 +13,45 @@ status: DRAFT
 ---
 (Mükalimə)
 
-P r i s t a v – A gədə, sən qəribə bihəyasan. Neçə dəfə mənə söz veribsən ki, oğurluq eləmiyəsən. İndi bu nə işdi? Bu kasıb bədbəxtin öküzünü aparıbsan, binəvanı əli qoynunda qoyubsan.
+Pristav – A gədə, sən qəribə bihəyasan. Neçə dəfə mənə söz veribsən ki, oğurluq eləmiyəsən. İndi bu nə işdi? Bu kasıb bədbəxtin öküzünü aparıbsan, binəvanı əli qoynunda qoyubsan.
 
-O ğ r u – Bəy, and olsun o görükən İmamzadəyə, mənim xəbərim yoxdur.
+Oğru – Bəy, and olsun o görükən İmamzadəyə, mənim xəbərim yoxdur.
 
-P r i s t a v – A məlun, utanmırsan, yalandan and içirsən? Doğrusunu de görüm, sənmi aparıbsan?
+Pristav – A məlun, utanmırsan, yalandan and içirsən? Doğrusunu de görüm, sənmi aparıbsan?
 
-O ğ r u – Bəy, and olsun səni və məni yaradana, and olsun Qurana, xəbərim yoxdur.
+Oğru – Bəy, and olsun səni və məni yaradana, and olsun Qurana, xəbərim yoxdur.
 
-P r i s t a v – Doğrusunu de, yoxsa səni yıxdırıb, o qədər döydürərəm ki, bir ay yorğan-döşəkdə qalarsan.
+Pristav – Doğrusunu de, yoxsa səni yıxdırıb, o qədər döydürərəm ki, bir ay yorğan-döşəkdə qalarsan.
 
-O ğ r u – İxtiyarın var, ay bəy. Amma and olsun on iki imama, peyğəmbərə, xəbərim yoxdur.
+Oğru – İxtiyarın var, ay bəy. Amma and olsun on iki imama, peyğəmbərə, xəbərim yoxdur.
 
-P r i s t a v – Bəs belə (yasavullara). Ay uşaqlar, vurun məlun oğlu məlunu.
+Pristav – Bəs belə (yasavullara). Ay uşaqlar, vurun məlun oğlu məlunu.
 
 Yasavullar oğrunu yıxıb çox döyürlər.
 
-O ğ r u – Ay ağa, qoyma, məni öldürdülər, doğrusunu deyim.
+Oğru – Ay ağa, qoyma, məni öldürdülər, doğrusunu deyim.
 
-P r i s t a v – Uşaqlar, əldən qoyun. (Oğruya) Dur ayağa.
+Pristav – Uşaqlar, əldən qoyun. (Oğruya) Dur ayağa.
 
-O ğ r u (ayağa qalxıb) – Ay ağa, öldürmə məni. And olsun atam getdiyi Kərbəlaya, xəbərim yoxdur.
+Oğru (ayağa qalxıb) – Ay ağa, öldürmə məni. And olsun atam getdiyi Kərbəlaya, xəbərim yoxdur.
 
-P r i s t a v (yasavullara) – Basın yerə! Gərək ağlın başına gəlincə səni döydürüm. Vurun!
+Pristav (yasavullara) – Basın yerə! Gərək ağlın başına gəlincə səni döydürüm. Vurun!
 
 Yasavullar yenə yıxıb döyürlər.
 
-O ğ r u – Bəy, məni balalarının başına çevir. Ay! Ay! Vay öldüm! Vay çatladım! Atam sənə qurban, ay bəy, öldürmə məni!
+Oğru – Bəy, məni balalarının başına çevir. Ay! Ay! Vay öldüm! Vay çatladım! Atam sənə qurban, ay bəy, öldürmə məni!
 
-P r i s t a v – Doğrusunu deyərsənmi? Heyvan oğlu heyvan.
+Pristav – Doğrusunu deyərsənmi? Heyvan oğlu heyvan.
 
-O ğ r u – Deyərəm, qurbanın olum. Hamısını deyərəm.
+Oğru – Deyərəm, qurbanın olum. Hamısını deyərəm.
 
-P r i s t a v – Durğuzun bu kafir oğlunu. (Yasavullar durğuzurlar). De, söylə görüm.
+Pristav – Durğuzun bu kafir oğlunu. (Yasavullar durğuzurlar). De, söylə görüm.
 
-O ğ r u – Ay bəy, Həzrət Abbas mənim iki qolumu qələm eləsin, əgər o öküzdən mənim xəbərim varsa.
+Oğru – Ay bəy, Həzrət Abbas mənim iki qolumu qələm eləsin, əgər o öküzdən mənim xəbərim varsa.
 
-P r i s t a v (yasavullara) – Siz çölə çıxın. (Oğruya) A gədə, yavuğa gəl! (Oğru qorxaraq yavuğa gəlir.) Lotu, mən ölüm doğrusunu de, öküzü sənmi aparıbsan?
+Pristav (yasavullara) – Siz çölə çıxın. (Oğruya) A gədə, yavuğa gəl! (Oğru qorxaraq yavuğa gəlir.) Lotu, mən ölüm doğrusunu de, öküzü sənmi aparıbsan?
 
-O ğ r u – Ağa, qurbanın olum, “mən ölüm” niyə deyirsən. Yüz elə öküz qurban olsun sənin bir tükünə, mən aparmışam.
+Oğru – Ağa, qurbanın olum, “mən ölüm” niyə deyirsən. Yüz elə öküz qurban olsun sənin bir tükünə, mən aparmışam.
 
 *Axşam satılan oğurluq maldan pristavın payı qumar oynadığı*
 *vaxt gətirilib özünə verildi.*

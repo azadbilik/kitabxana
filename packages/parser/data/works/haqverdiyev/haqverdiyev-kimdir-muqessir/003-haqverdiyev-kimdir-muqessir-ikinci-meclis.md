@@ -25,7 +25,7 @@ status: DRAFT
 
 **Qasımbəy** (daxil olur, gülə-gülə). İyirmi manat yox, on səkkiz manat yarım vermişəm.
 
-**Bahar**, M a h m u d diksinirlər.
+**Bahar**, Mahmud diksinirlər.
 
 **Bahar**. Bıy, mənim başıma xeyir! Bəy burada imiş.
 
@@ -223,15 +223,15 @@ Ba har. Görünür, sən mənim ölməyimi istəyirsən, mən də ölürəm. (Y�
 
 **Qasımbəy** (qulağını verir qaba). İçəridən bir səs gəlmir, deyəsən, qabın altındakı yoxdur? (Qabın ağzını açır.) Baho... Bəs buradakı quş necə oldu? İndi, əzizlərim, belə görünür ki, dünyada insane nə qədər naz-nemət versən, yenə onun gözləri doymaz. Çox yaxşı olar ki, siz yenə qayıdasınız öz daxmanıza. Sizin gününüz orada buradan yaxşı keçir. Hər bir ehtiyacınız da olsa yenə mənim yanıma gələ bilərsiniz. Mən sizə həmişə kömək eləməyə hazıram. (Gedir.)
 
-**Mahmud**. B a h a r!
+**Mahmud**. Bahar!
 
-**Bahar**. Nədir, M a h m u d?
+**Bahar**. Nədir, Mahmud?
 
 **Mahmud**. Bu nə işdi?
 
-**Bahar**. M a h m u d!
+**Bahar**. Mahmud!
 
-**Mahmud**. Nədir, B a h a r?
+**Mahmud**. Nədir, Bahar?
 
 **Bahar**. Bu nə işdi?
 

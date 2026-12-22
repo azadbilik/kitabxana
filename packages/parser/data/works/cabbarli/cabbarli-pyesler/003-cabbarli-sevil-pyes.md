@@ -15,13 +15,13 @@ status: DRAFT
 
 ## İştirak edənlər
 
-S e v i l
-B a l a ş
-G ü l ü ş
-A t a k i ş i
-B a b a k i ş i
-M ə m m ə d ə l i b ə y
-Ə b d ü l ə l i b ə y
-D i l b ə r
-T a f t a
-G ü n d ü z
+Sevil
+Balaş
+Gülüş
+Atakişi
+Babakişi
+Məmmədəli bəy
+Əbdüləlibəy
+Dilbər
+Tafta
+Gündüz

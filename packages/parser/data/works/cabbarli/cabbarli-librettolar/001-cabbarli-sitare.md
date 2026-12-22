@@ -27,7 +27,7 @@ Cəfər
 Səfər – Hacı Səyyadın nökəri
 Çoban
 
-**Əsgərlər**, ə y a n l a r, x o r
+**Əsgərlər**, əyanlar, xor
 
 ### Birinci pərdə
 

@@ -154,7 +154,7 @@ status: DRAFT
 
 **Əmiraslan**. Burdayam, Simon, sən necəsən?
 
-S i mo n. Yaxşıyam, heç zad olmaz.
+Simon. Yaxşıyam, heç zad olmaz.
 
 **Kəblə Rəcəbəli**. Hər ikinizə qurban olum! İkiniz də sağalarsınız. Mənim oğlum İndiyədək bir idi, İndi deyərəm iki oğlum var. (Simonun alnından öpür.)
 

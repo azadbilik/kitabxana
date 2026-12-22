@@ -35,13 +35,13 @@ status: DRAFT
 
 **Molla Vəli**. Bilirsən nə var, oğul? Bu gündən sən, Hacı Bayramın itaətinə keçirsən. Hacının çörəyini yeyəcəksən, ona gərək düz və doğru qulluq edib, işinə haram qatmayasan. Əvvəla, qiyamətdə peyğəmbərin hüzurunda şərmisar olarsan, ikincisi, bu dünyada yediyin çörək gözünə durar.
 
-S a lm a n. Əlbəttə, molla dayı, hər adam boynuna götürdüyü işi gərək doğru və dürüstlüklə aparsın.
+Salman. Əlbəttə, molla dayı, hər adam boynuna götürdüyü işi gərək doğru və dürüstlüklə aparsın.
 
 **Molla Vəli**. Barakallah, oğlum. Yaxşı danışdın.
 
 **Hacı Bayram**. Molla, bu oğlanı mən çoxdan xoşlamışdım. Sirsifətindən kamallı oğlana oxşayırdı. İndi görürəm ki, səhv düşməmişəm. (Salmana) Doğruluqla qulluq elərsən, haqqını artıraram, xələt verərəm, qulluğunu artıraram. Bunu bil ki, sənin şikəst atana, qoca anana rəhmim gəlib, istəmişəm sizə bir qədər çörək verim. Sən də o çörəyin qədrini bilməlisən. Bunu da sənə deyirəm, qulağında yaxşı saxla. O avara müəllim Mirzə Həsəndən və onun kimi cibləri boş, ağızlarını Allah yoluna qoyub axmaq-axmaq danışanlardan uzaq ol. Onlardan adama ziyandan savayı bir şey dəyməz. Eşitdinmi?
 
-S a lma n. Bəli, eşitdim.
+Salman. Bəli, eşitdim.
 
 **Hacı Bayram**. Mollanın nəsihəti qulağında qalsın.
 
@@ -89,11 +89,11 @@ S a lma n. Bəli, eşitdim.
 
 **Rəhim**. Kor ki deyiləm, əlbəttə görürəm. Onun dövlətinin hamısı bizim kimi fəqir-füqəranın qanıdır. Onun bu gördüyün evinin palçığı bizim qanımızla yoğrulub.
 
-S a lma n. Belə adamlara təzə dildə kulak deyirlər.
+Salman. Belə adamlara təzə dildə kulak deyirlər.
 
 **Rəhim**. Necə təzə dil?
 
-S a lma n. Mirzə Həsən belə deyir.
+Salman. Mirzə Həsən belə deyir.
 
 **Rəhim**. Mirzə Həsən yaxşı oğlandır. Budur bir neçə ildir ki, onu buraya müəllim göndəriblər. Həmişə fəqir-füqəranın mənfəətinə çalışır.
 
@@ -103,17 +103,17 @@ S a lma n. Mirzə Həsən belə deyir.
 
 **Salman**. Doğrudan da neçə gündür bizim yüzbaşı yoxdur. Deyirlər şəhərə gediblər.
 
-**Rəhim**. S a l m a n, Mirzə Həsənin yanına getsəm, mənə dərs verərmi?
+**Rəhim**. Salman, Mirzə Həsənin yanına getsəm, mənə dərs verərmi?
 
 **Salman**. Niyə vermir.
 
 **Rəhim**. Onda gedəndə məni də apar.
 
-S a lma n. Çox yaxşı, apararam. Bu axşam gəl səni bir yerə aparım, orada bizim hər axşam yığıncağımız olur. Danışılan söhbətlərə sən də bir qulaq ver.
+Salman. Çox yaxşı, apararam. Bu axşam gəl səni bir yerə aparım, orada bizim hər axşam yığıncağımız olur. Danışılan söhbətlərə sən də bir qulaq ver.
 
 **Rəhim**. Nə yığıncaqdır?
 
-S a lma n. Gedərsən, görərsən.
+Salman. Gedərsən, görərsən.
 
 **Rəhim**. Baş üstə, oynaya-oynaya gedərəm. Gəl gedək görək Mahmudun arvadı nə zəhrimar verəcək. Sənin üçün də oradan balta, çatı götürək.
 

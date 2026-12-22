@@ -96,6 +96,6 @@ batmamış özünüzü yaxın kəndlərə yetirəsiniz. Qabaqdaki iksirin müdd�
 
 Nuxulular qurumuş mat qalır.
 
-P ə r d ə s a l ı n ı r.
+Pərdəsalınır.
 
 TAMAM OLUR.

@@ -55,7 +55,7 @@ sırada mürəttiblərin çalğı ilə həmahəng olduqları halda, marş söyl�
 eşidilir. Şeyda eyni tərəfə doğru ilərlər. Mürəttiblər tə’til günlərinə məxsus əlbisədə,
 əllərində birər qızılgül olaraq gəlirlər. Fəqət Şeyda onların arasında görülməz.
 
-M ü r ə t t i b l ə r i n s ö y l ə d i y i m a r ş :
+Mürəttiblərin söylədiyi marş :
 
 Yaş zindanlar yuvamız,
 Fəlakət aşinamız,
@@ -76,7 +76,7 @@ Qalq! Oyan, oyan, oyan!
 
 -Marş bitdiyi sırada mürəttiblər iki-bir, üç-bir sıralara otururlar. Bir qaçı da gəlişi gözəl ot üzərinə uzanıverir. Xanəndə və sazəndələr isə çalğı taqımını bıraqıb bir tərəfə gedərlər.*
 
-B i r i n c i m ü r ə t t i b (arqadaşlarına). Yahu, Şeyda nə oldu?
+Birinci mürəttib (arqadaşlarına). Yahu, Şeyda nə oldu?
 
 Rəuf. Nə olacaq?! Rozayı görməyincə mə’yus olub da bağçayı tərk etdi.
 
@@ -84,15 +84,15 @@ Məs’ud. Doğrusu məhəbbət çəkilməz bir bəladır.
 
 Rəuf. Əvət, bəla... Fəqət ən sevimli bir bəla...
 
-B i r i n c i m ü r ə t t i b . Xayır, məhəbbət bulunmaz bir səadətdir.
+Birinci mürəttib . Xayır, məhəbbət bulunmaz bir səadətdir.
 
-İ k i n c i m ü r ə t t i b . Əvət, səadət... Fəqət ən fəlakətli bir səadət!
+İkinci mürəttib . Əvət, səadət... Fəqət ən fəlakətli bir səadət!
 
 -Bu sırada mürəttiblərdən bir qaçı sağ tərəfdə, pək uzaqda məraqlı bir şey görmüş kibi baqışırlar. Haman sevinc və təlaş ilə arası kəsilməksizin ıslıq çalmağa başlarlar.*
 
 Məs’ud. Kim o? Yenə kimi çağırıyorsunuz?
 
-B i r i n c i m ü r ə t t i b . Musayı, Qara Musayı...
+Birinci mürəttib . Musayı, Qara Musayı...
 
 Rəuf. Gerçəkdən omu?
 
@@ -104,10 +104,10 @@ Məs’ud (mürəttiblərdən birinə). Haydı, onu buraya çağır.
 
 Bir mürəttib dərhal qoşub gedər.
 
-B i r i n c i m ü r ə t t i b . Fəqət tuhaf adam, bir kərə olsa da dönüb baqmaq
+Birinci mürəttib . Fəqət tuhaf adam, bir kərə olsa da dönüb baqmaq
 istəmiyor.
 
-İ k i n c i m ü r ə t t i b . Bəlkə burada bulunduğumuzu bilmiyor.
+İkinci mürəttib . Bəlkə burada bulunduğumuzu bilmiyor.
 
 Rəuf. Kim bilir; zavallının başında yenə nə fəlakət var.
 
@@ -126,46 +126,46 @@ Məs’ud. Pəki, o nə yapmış?
 Rəuf. Evi günündə boşaltmadığı için biçarəyi alçaqcasına təhqir etmiş, ağzına
 gələni savurmuş.
 
-B i r i n c i m ü r ə t t i b . İştə son mükafat!
+Birinci mürəttib . İştə son mükafat!
 
-İ k i n c i m ü r ə t t i b . İştə bizim kibi səfillərin cəzası!
+İkinci mürəttib . İştə bizim kibi səfillərin cəzası!
 
 Məs’ud. Əvət, bu gedişlə ki, biz gediyoruz, daima önümüz uçurumdur.
 Həm də öylə fəlakətli uçurum ki, əsla qurtuluş yoq, əsla çarə yoq...
 
-B i r i n c i m ü r ə t t i b (qoltuğundakı tələbnaməyi çıqarıb silkərək).
+Birinci mürəttib (qoltuğundakı tələbnaməyi çıqarıb silkərək).
 İştə çarəsi pək qolay!.. Yalnız həmiyyət, qeyrət lazım... Yalnız erkəkcə mətanət
 lazım... Yoqsa, həşərat kibi yüzüstü süründükcə, əsla ağ gün görmiyəcəyiz. Həm də
 gündən-günə əzilib məhv olacağız.
 
-İ k i n c i m ü r ə t t i b . Daha düşünmək lazım deyil, yarın tələbnaməyi verməli,
+İkinci mürəttib . Daha düşünmək lazım deyil, yarın tələbnaməyi verməli,
 hüququmuzu tələb etməli!
 
-B i r i n c i m ü r ə t t i b . Əvət, ya dediyimizi yürütməli, ya mətbəəyi tərk etməli!
+Birinci mürəttib . Əvət, ya dediyimizi yürütməli, ya mətbəəyi tərk etməli!
 
-İ k i n c i m ü r ə t t i b (yerindən qalqaraq). Həm də başqa söz istəməz. Ya əvət,
+İkinci mürəttib (yerindən qalqaraq). Həm də başqa söz istəməz. Ya əvət,
 ya xayır.
 
 Məs’ud. Bana qalırsa, bir az mülayim olmalı; hər işdə hiddətdən ziyadə
 mühakimə aramalı.
 
-B i r i n c i m ü r ə t t i b (hiddət və həyəcan ilə). Xayır, başqa laf istəməz. Ya əvət,
+Birinci mürəttib (hiddət və həyəcan ilə). Xayır, başqa laf istəməz. Ya əvət,
 ya xayır.
 
 Bu sırada Musayı çağırmaq için gedən mürəttib gəlir.
 
 Məs’ud. Nə oldu? Gəlmədimi?
 
-M ü r ə t t i b . Xayır, sür’ətli adımlarla aşağıki qapıdan çıqıb getdi.
+Mürəttib . Xayır, sür’ətli adımlarla aşağıki qapıdan çıqıb getdi.
 
 Rəuf. Eyi ki, gəlməmiş, Əşrəfi gördüyü kibi qanı xarab olacaqdı.
 
-B i r i n c i m ü r ə t t i b (ətrafa baqaraq). İştə gəliyorlar. Məs’ud. Haydı,
+Birinci mürəttib (ətrafa baqaraq). İştə gəliyorlar. Məs’ud. Haydı,
 əfəndilər! Keyf vaqtında keyf, iş vaqtında iş, anlaşıldımı?
 
-B i r i n c i m ü r ə t t i b (kağızı cibinə qoyaraq). Əvət, sözümüz sözdür.
+Birinci mürəttib (kağızı cibinə qoyaraq). Əvət, sözümüz sözdür.
 
-İ k i n c i m ü r ə t t i b . Öldü var, döndü yoq!
+İkinci mürəttib . Öldü var, döndü yoq!
 
 Məs’ud (gələn çalğıçılara). Haydı, başlayın, baqalım, çoqdan bəri ruhumuza qida
 verilmədi.
@@ -174,11 +174,11 @@ Onlar hazırlandığı sırada Roza ilə Əşrəf gələr.
 Rəuf. Maşallah, buyursunlar əfəndim.
 Hər kəs yerindən qalqar, təmənna edər.
 
-Ə ş r ə f . Aman, rica edərim, oturunuz, biz bir qadar gəzinmək istiyoruz.
+Əşrəf . Aman, rica edərim, oturunuz, biz bir qadar gəzinmək istiyoruz.
 
 Roza. Şu tərəf daha gözəl deyilmi?
 
-Ə ş r ə f . Əvət (mürəttiblərə). Lakin bizi burada bəkləməyin, doğru çinar altına
+Əşrəf . Əvət (mürəttiblərə). Lakin bizi burada bəkləməyin, doğru çinar altına
 gedərsiniz, biz də şimdi oraya gəliriz.
 
 Rəuf (çalğıçılara). Haydı, bir segah çal, baqalım.
@@ -223,7 +223,7 @@ Gəl, gəl, mələyim! Gəl, bəni qurtar bu bəladan.
 
 Onlar çəkildikdən sonra, Roza ilə Əşrəf qol-qola gəlirlər.
 
-Ə ş r ə f . Ah, şu gözəl mənzərələri seyrə daldıqca, insan cənnətin xəyaldan ziyadə
+Əşrəf . Ah, şu gözəl mənzərələri seyrə daldıqca, insan cənnətin xəyaldan ziyadə
 həqiqət olduğuna inanmaq istiyor.
 
 Roza. Əvət, gerçəkdən bahar aləmi, başqa bir aləm...
@@ -254,7 +254,7 @@ Musa (zəhrxəndlə). Əfv edərsiniz, rahatsız etdim.
 Roza. Gedəlim, Əşrəf, gedəlim.
 Musa (tabançayı əlində sallayaraq). Dedim ya, gedəmiyəcəksiniz.
 
-Ə ş r ə f . Musa! Aqlını başına topla, yoqsa...
+Əşrəf . Musa! Aqlını başına topla, yoqsa...
 
 Mu s a . Ya! Yoqsa... (Istehzalı qəhqəhələr ilə gülər.)
 
@@ -294,7 +294,7 @@ bir baqışdan sonra haman nişan alır.)
 
 Roza. Ah!
 
-Ə ş r ə f . Musa!
+Əşrəf . Musa!
 
 Mu s a . Sus, daha kafi!
 Tabança patlar, Əşrəfin sol qolu yaralanır.

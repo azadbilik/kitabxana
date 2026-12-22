@@ -11,13 +11,13 @@ order: 22
 sourceNote: 'https://www.kitabxana.net/files/books/file/1255959503.pdf#page=203'
 status: DRAFT
 ---
-Ş ə h r ə b a n u x a n ı m. Hatəmxan ağa və Şəhrəbanu xanım
+Şəhrəbanu xanım. Hatəmxan ağa və Şəhrəbanu xanım
 
 ölmüş imişlər ki, bir firəng Şahbazı tovlaşdırıb Parisə
 
 apara!..
 
-M ü s y ö J o r d a n. Dimaj Paris!.. Mon diyö!.. Mon diyo.
+Müsyö Jordan. Dimaj Paris!.. Mon diyö!.. Mon diyo.
 
 M.F.Axundov,
 

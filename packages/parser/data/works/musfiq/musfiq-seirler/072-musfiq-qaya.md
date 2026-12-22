@@ -33,7 +33,7 @@ Olduqca nəşəli bir incə gündüz,
 Sabir bağçasında bir neçə öksüz…
 Yayılmış aləmə Qayanın səsi.
 Nə qədər şirindir bu el nəğməsi!
-    -Q a y a**
+    -Qaya**
 Gözəl səhər, gözəl hava,
 Zalım ovçu çıxdı ova.
 Ceyranımı qova-qova,
@@ -77,34 +77,34 @@ Bayaqdan oynayan, qışqıran, çalan,
 Çılğın nəğmələri göyə ucalan,
 Bu dəstə tərpənib qalxdı yerindən,
 Müəllim onları süzdü dərindən.
-    -M ü ə l l i m**
+    -Müəllim**
 Bala, o şərqini söylə, mən yazım.
 Rica eyləyirəm.
-    -Q a y a**
+    -Qaya**
 Rica nə lazım?
 (Yoldaşlarına)
 Uşaqlar, siz gedin, mənim işim var.
 Lakin son yeriniz olmalı bulvar!
 (Qaya bir-bir dedi, yazdı müəllim.)
-    -M ü ə l l i m**
+    -Müəllim**
 Başqa bir nəğmən də varmı?
-    -Q a y a**
+    -Qaya**
 Nə bilim…
-    -M ü ə l l i m**
+    -Müəllim**
 Yaxşı o nəğmə də qalsın sonraya
 Sənə bir sualım vardır, ay Qaya!
 Atadan, anadan söylə nəyin var?
-    -Q a y a**
+    -Qaya**
 Çoxdan gömülmüşdür torpağa onlar,
 Üzlərini belə görməmişəm mən.
-    -M ü ə l l i m**
+    -Müəllim**
 Harda yaşayırsan, nə iş görürsən?
-    -Q a y a**
+    -Qaya**
 Bir az yaxşı deyil işimin adı,
 Bir cür keçirirəm mən də həyatı.
-    -M ü ə l l i m**
+    -Müəllim**
 Məktəbə getməyə həvəsin varmı?
-    -Q a y a**
+    -Qaya**
 Ay əmi, heç onu soruşarlarmı?
 Bax, mənim məktəbim bu küçələrdir.
 Aldığım təlimsə sizə zərərdir!
@@ -118,9 +118,9 @@ Orda bəyəndiyim bir yaxşı söz var:
 "Biz dağlara hökm edən krallar".
 Mən kiməm? Küçələr kralı Qaya.
 Aşiqəm kinoya, həm teatroya.
-    -M ü ə l l i m**
+    -Müəllim**
 Səni teatro qəmləndirirmi?
-    -Q a y a**
+    -Qaya**
 Mənim bu ürəyim daşmı, dəmirmi?
 Mən də bir insanam, qəlbim, qanım var.
 Vücudumda sel-sel həyəcanım var.
@@ -136,10 +136,10 @@ Onun qapıldığı boş-boş xəyaldır,
 Məncə, Dövlət bəyin qanı halaldır.
 Əkşi, qurban olum bolşeviklərə!
 Onların ipini eşdi bir kərə.
-    -M ü ə l l i m**
+    -Müəllim**
 Sən ki bu şeyləri bilirsən, niyə
 Bir son qoymayırsan bu səfilliyə?
-    -Q a y a**
+    -Qaya**
 Mən öz ürəyimi sıxa bilmirəm,
 Bir tordur düşmüşəm, çıxa bilmirəm.
 Bir də yoldaşlarım, yaranlarım var,
@@ -150,9 +150,9 @@ Nəysə, bir şey bizi yeyir qurd kimi,
 Ömrümüz tez keçən bir bulud kimi.
 Bu yolun sonu bir qorxunc enişdir,
 Bu da bir həyatdır, bu da bir işdir.
-    -M ü ə l l i m**
+    -Müəllim**
 Heç savadın varmı?
-    -Q a y a**
+    -Qaya**
 Bir azacıq var.
 Qoymadı artırım bizim bu dostlar.
 Bir gun bu Kommunist küçəsində biz
@@ -167,25 +167,25 @@ Mən qaldım iki il, oxudum bir az,
 Deməklə hamsını qurtarmaq olmaz;
 Sonra yoldaşları böylə görüncə,
 Əkildim oradan mən də bir gecə.
-    -M ü ə l l i m**
+    -Müəllim**
 Ay oğul aləmə yaxşı nəzər qıl,
 Sən gəl bu dəstədən biryolluq ayrıl!
 Onların gözünə görünmə bir də.
-    -Q a y a**
+    -Qaya**
 (düşünərək)
 Bir gün çürüyəcək ömrüm Sibirdə.
 Bilirəm bu həyat, bilirəm nədir,
 Bir qanlı meydandır, acı səhnədir.
-    -M ü ə l l i m**
+    -Müəllim**
 Bilirsən, uzaq ol, axırın heçdir.
 Topla iradəni, sanma ki, gecdir.
 Bax, mən müəlliməm, dinləsən məni,
 Aparıb qoyaram məktəbə səni.
 Bu çirkin işlərə bir son qoyarsan,
 Orda həm işlərsən, həm oxuyarsan.
-    -Q a y a**
+    -Qaya**
 Qoy bir fikirləşim.
-    -M ü ə l l i m**
+    -Müəllim**
 Yaxşı, fikirləş.
 Ancaq yaxşı düşün, yaxşı fikirləş!
 Adresim də budur… bizə gəl sabah.
@@ -277,29 +277,29 @@ Tufanlı bir gecə, qarlı bir gecə,
 Toplanmış bir evə yenə gizlicə
 Mehriban səfillər, kefləri çağdır,
 Kart masa üstundə daraq-daraqdır.
-    -Q a y a**
+    -Qaya**
 Ürəyim sıxılır, uşaqlar, artıq
 Gəlin yığışdıraq, bəsdir oynadıq,
 Burdanca bərabər gedək kinoya.
-    -M i ş k a**
+    -Mişka**
 Zəhləmizi tökmə, bəsdir, ay Qaya!
-    -Q a y a**
+    -Qaya**
 Teatro necədir?
-    -M i ş k a**
+    -Mişka**
 O, bundan da pis.
 Görürsən qızışıb yenicə məclis!
-    -P o l a d**
+    -Polad**
 Pul çıxar!
-    -M i ş k a**
+    -Mişka**
 Ver bangi!
-    -P o l a d**
+    -Polad**
 Pul çıxar. Birdən qızışma!
-    -M i ş k a**
+    -Mişka**
 Deyirəm sənə, ver!
 (Mişka uduzmuş,
 Boğazı qurumuş, dili qurumuş,
 Çıxmışdır gözləri hədəqəsindən.)
-    -P o l a d**
+    -Polad**
 Qızışma, bu adam qorxurmu səndən?
 Şaraq… Guruldadı bir acı sillə.
 Düşdü məclisə bir dərin vəlvələ,
@@ -366,7 +366,7 @@ Bir gün bahar oldu, bir gün qış oldu;
 Qaya o dəstədən ayrılmış oldu.
 İşlədi, oxudu, Qaya yüksəldi.
 Bir gün müəllimlə üz-üzə gəldi.
-    -Q a y a**
+    -Qaya**
 Görünür ki, məni tanımadınız,
 Günah sizdə deyil, məndədir yalnız.
 Mən səfil Qayayam, qoca müəllim!
@@ -413,7 +413,7 @@ Hamsının heyrətli nəzərlərində
 Vardı bu heyrətdə böyük təmtəraq.
 Mişka bir quş kimi sıçradı qaçdı,
 Köhnə həmdəminə ruhunu açdı.
-    -M i ş k a**
+    -Mişka**
 Mən ölüm, bəri gəl, Qaya, ay Qaya!
 Bu qədər xor baxma bizim dünyaya.
 Bunlar bütün sənin yarın, yoldaşın,
@@ -421,26 +421,26 @@ Mərdümgirizlikdən biryolluq daşın!
 Yenə gəl, yenə get, ayrılma bizdən,
 Bu saat nə keçir ürəyinizdən,
 Deyiniz, hazıram!
-    -Q a y a**
+    -Qaya**
 Mişka, çox sağ ol!
 Artıq bambaşqadır tutduğumuz yol,
 Artıq aramızda bir uçurum var.
 Mənim ayrı dərdim, ayrı yolum var.
 Daha mən sizinlə barışa bilməm!
 Sizin sıranıza qarışa bilməm!
-    -M i ş k a**
+    -Mişka**
 Neçin?
-    -Q a y a**
+    -Qaya**
 Neçinlərin cavabı çətin,
 Mən sizi çulğayan bu fəlakətin
 Bir zaman üzərək çirkablarında,
 Səfalətlərində, əzablarında.
 Nələr eşitmədim, nələr görmədim?
 Orda yaxşılıqdan əsər görmədim.
-    -M i ş k a**
+    -Mişka**
 Canım, nə yaxşılıq, budur yaxşılıq…
 (Əlini cibinə vurur.)
-    -Q a y a**
+    -Qaya**
 Xayır, keçmiş ola bu şeylər artıq,
 Siz onu özünüz qazandınızmı?
 Heç onu çalarkən utandınızmı?
@@ -451,7 +451,7 @@ Ya əli qabarlı bir oğulundur.
 O səni qarğıyır bu saat evdə,
 Sən bu səfaləti ürəklə sev də,
 Baxalım nə olur sonu?
-    -M i ş k a**
+    -Mişka**
 Ay Qaya!
 Bu qədər bənd olma çox da dünyaya.
 Bu sabah girimə düşmüşdü bir "yağ",
@@ -466,7 +466,7 @@ Müxtəsər, bu şirin bir ixtilatdır.
 Bu da öz yolunda bir cür həyatdır.
 Beş günlük ömründə kefə bax, kefə,
 Kim gəlmiş dünyaya ikinci dəfə?!.
-    -Q a y a**
+    -Qaya**
 Sizin çəkdiyiniz bu kef zəhərdir,
 Sizi içinizdən yeyir, əridir.
 Neçin boş baxalım beş günlük ömrə?
@@ -481,39 +481,39 @@ Qaranlıq çökürkən gözlərimizə,
 Dostlar ağlayaraq, baxarkən bizə,
 Güclə ayrılırız bu şən dünyadan,
 Ulduzlu dünyadan, gülşən dünyadan.
-    -M i ş k a**
+    -Mişka**
 Qaya, yadındamı, vaxtilə sən də,
 Bizimlə birlikdə keflər çəkəndə,
 Bir gözəl yanıqlı şərqi oxurdun?
 (Qaya məlul düşünür.)
 Neçin fikirləşib don kimi durdun?
 Xatırında yoxmu?
-    -Q a y a**
+    -Qaya**
 Xeyir.
-    -M i ş k a**
+    -Mişka**
 Bu saat.
 Çağırım oxusun qoy cunquş Murad.
 -(Mişka Muradı çağırır.)*
-    -M u r a d**
+    -Murad**
 Gözəl səhər, gözəl hava,
 Zalım ovçu çıxdı ova…
-    -M i ş k a**
+    -Mişka**
 Ay çanım, onu yox, o birin oxu,
 O qədər ruhumu oxşamayır bu.
-    -Q a y a**
+    -Qaya**
 Neçin bu mahnıya xor baxırsınız?
 Görünür ki, sizi dünyada yalnız,
 Ölümlü kəlmələr maraqlandırır,
 Qan deyən nəğmələr maraqlandırır.
 Öyləmi?
-    -M i ş k a**
+    -Mişka**
 Arxadaş, öylədir, öylə.
 Hər günüm keçməsə bir vəlvələylə,
 Gen dünya başıma dar gəlir mənim,
 Sanki baharıma qar gəlir mənim.
 Oxu, Murad, oxu, o birin oxu!
 O qədər ruhumu oxşamayır bu!..
-    -M u r a d**
+    -Murad**
 Mən bir quşam, yox vətənim,
 Yoxdur sevib istəyənim.
 Atam-anam kimdir mənim?
@@ -524,7 +524,7 @@ Qoltuğumda qanlı bıçaq.
 Məni öz dostum satacaq,
 Bu dünyada, bu dünyada
 Dərd əlindən gəldim dada.
-    -Q a y a**
+    -Qaya**
 Əvət, öz dostunuz satacaq sizi,
 Qana döndərəcək ürəyinizi.
 Siz öz içinizdən çürüyürsünüz,
@@ -534,12 +534,12 @@ Sizi bir heçliyə sürüyəcəkdir
 Tutduğunuz bu yol, bu dəhşətli yol,
 Bu sonu uçrumlu, fəlakətli yol.
 (Əl verib küsküncə ayrılır.)
-    -B i r i**
+    -Biri**
 Ay canım, bəri gəl, o bir kənəkdir,
 Işi molla kimi vəz eyləməkdir.
 Sən də ki, günahkar bir uşaq kimi…
 Əsirsən önündə bir yarpaq kimi,
-    -M i ş k a**
+    -Mişka**
 (hayqıraraq)
 Beş günlük ömründə kefə bax, kefə,
 Kim gəlmiş dünyaya ikinci dəfə?
@@ -582,33 +582,33 @@ Bu gün xəbər tutmuş filan yerdədir,
 O, söylənən yerə gəldi sevincək,
 Onun quşcuğazı yad əllərdədir,
 Bilir ya verəcək, ya verməyəcək.
-    -M i ş k a**
+    -Mişka**
 Mənim göyərçinim uğramış sizə.
-    -P o l a d**
+    -Polad**
 Bəli, göyərçinin uğramış bizə.
-    -M i ş k a**
+    -Mişka**
 Verin!
 (Polad gülür kinayələrlə.
 Mişkanın ürəyi yanır kədərlə.)
 Gülmə arvad kimi, ver göyərçini!
 (Bu sözlər Poladın kəsir içini.)
-    -P o l a d**
+    -Polad**
 Get burdan, əcəlin tamam olmamış!
-    -M i ş k a**
+    -Mişka**
 O yan-bu yan etmə, ağıllı danış.
 Çox da öz-özünə havalanma sən!
 Yanımdan yel olub ötə bilməzsən.
-    -P o l a d**
+    -Polad**
 Çənə döyüşdürmə mənimlə, get, get!
-    -M i ş k a**
+    -Mişka**
 Gəlmişəm, kişisən, nə bilirsən et!
-    -P o l a d**
+    -Polad**
 Qan tutmasın səni, sovuş başımdan!
-    -M i ş k a**
+    -Mişka**
 Çox uzun danışma, bu sən, bu meydan!
 (Poladın gözləri iki ocaqdı,
 Bıçaq şimşək kimi əlində çaxdı.)
-    -P o l a d**
+    -Polad**
 Al bu göyərçinin, al daha bir də
 Sənə qonub gələr quşun qəbirdə,
 Saplandı yazığın bıçaq içinə,

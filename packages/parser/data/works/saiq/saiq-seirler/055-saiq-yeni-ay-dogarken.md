@@ -14,7 +14,7 @@ status: DRAFT
 ---
 *Türk bikələri qiyafəsində alicənab bir qadın oğlu Yavuza yeni doğan Ayı göstərərək*
 
-Q a d ı n
+Qadın
 
 Oğlum, Yavuz, o alaca bulutlardan az uzaq,
 Gül yanaqlı, ağ bənizli, yeni doğan Aya bak.
@@ -23,7 +23,7 @@ Nur saçaqlı saçlarını dağıtmış üz-gözünə.
 Adaqlı bir gəlin kibi süslü, sevimli, dilbər,
 Bak, nə kadar yakışmış da yanında yeddi ülkər.
 
-Y a v u z
+Yavuz
 
 Annəciyim, bən Günəşi Aydan, yeddi ülkərdən
 Çox sevərim, lakin bilməm, şu ayə bən bakarkən
@@ -35,21 +35,21 @@ Neçin bu Ay gözündə bir dilək qadar sevimli?
 O əski Ay bunca parlaq, şux baxışlı degildi,
 Söylə, o Ay, annəciyim, noldu, nerə uğradı?
 
-Q a d ı n
+Qadın
 
 Yavrum, onu mələklər həp yıldız-yıldız doğradı,
 Bak, o Ayın bölüyüdür parlaq, o yeddi ülkər,
 Hər birisi bir ay qadar, Günəş qadar nur səpər,
 O ülkərin hər birisi bir igidin yıldızı.
 
-Y a v u z
+Yavuz
 
 Ya, bənimki hankisidir?
 
-Q a d ı n
+Qadın
 
 Pək parlaq, o qırmızı!
-Y a v u z
+Yavuz
 
 O ülkərlər, annəciyim, bak, nə qadar ufaqdır,
 İşıqları pək sönük, həm bir-birindən uzaqdır.
@@ -65,7 +65,7 @@ Qurd-quzu həp bir otlasın, bir yatağa sığınsın!
 Dört yanımda həp yıldırım çaksın, şimşək oynasın!
 O Günəşdir iştə bənim taleyimin ülkəri!
 
-Q a d ı n
+Qadın
 
 Öylə isə, anlı oğlum, o ayı, yıldızları,
 Bir-birinə bitişdirib uğurlu bir Günəş yap!

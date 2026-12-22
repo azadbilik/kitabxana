@@ -106,7 +106,7 @@ gəlməyəcəyəm.
 
 **Cahangirağa**. Xoş gəldiniz. (Həsən və İskəndər gedirlər. Namaza.) Heç insafdır ki, belə məlaikə kimi qızı əldən buraxım? Keçmiş zamanlar olsaydı, asandı, çəkib aparardım evə, heç kəsin də ağzını açıb danışmağa həddi olmazdı. İmdi zəmanə başqadır, zakon başqadır. Eləmək olmaz. Kəndlilərin gözəl qızları hamısı mənim babalarımın malları idi. Amma biz gendən baxıb ağzımızın suyunu uduruq.
 
-**Namaz**. Ağa, istəsən H ə s ə n kişinin qızı yenə sənin ola bilər, birçətin iş deyil.
+**Namaz**. Ağa, istəsən Həsən kişinin qızı yenə sənin ola bilər, birçətin iş deyil.
 
 **Cahangirağa**. Necə ola bilər? Mən gedim rəiyyətimin nişanlısını əlindən alım? Bu yaramaz. Bir özgə yol da bilmirəm.
 
@@ -140,7 +140,7 @@ NamazO mənim əlimdə.
 
 **Sadıq** (gəlir onun yanına). Nə söz deyəcəksən?
 
-**Namaz**. H ə s ə nlə İskəndərin buradan keçdiklərini gördün?
+**Namaz**. Həsənlə İskəndərin buradan keçdiklərini gördün?
 
 **Sadıq**. Gördüm.
 
@@ -235,7 +235,7 @@ gedəndən sonra, çıxır eşiyə.
 
 **Cahangirağa**. Namaz, atılan güllə idi?
 
-**Namaz**. Deyəsən, güllə H ə s ə n kişinin qapısında bir adama dəyib. Oradan qışqırıq səsi gəlir. Arvad-uşaq da hər yerdən oraya yüyürüşür.
+**Namaz**. Deyəsən, güllə Həsən kişinin qapısında bir adama dəyib. Oradan qışqırıq səsi gəlir. Arvad-uşaq da hər yerdən oraya yüyürüşür.
 
 **Gülnisə** (birdən qışqırır). Oy!.. Onu vurdular! Aman, aman! (Yıxılır.
 

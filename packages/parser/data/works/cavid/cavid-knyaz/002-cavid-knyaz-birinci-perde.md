@@ -14,78 +14,78 @@ status: DRAFT
 ---
 -Tiflisdə ətrafı yeşillik, çiçəklərlə süslü geniş bir qəməriyyə. Yıldızlı bahar gecəsi… Üstü içki və məzələrlə dolu bir masa, üzərində elektrik lampası… K n y a z ağ əlbisə geyinmiş, milli qıyafətdə, ağ qalpağını sandaliyə üzərinə bıraqmış alafranqa geyimli Solomonla qarşı-qarşıya oturub içərlər. Hər dəfə də uzun saplı qədəhləri bir-birinə vurub cınqırdamasından zevq alarlar. Şıq geyimli xidmətçi qız şərab və məzə gətirir. Milli qıyafətli Ş a k r o ilə M a r q o da bəzən yardım edər. Bağçanın uzaq guşəsində kamanda həzin və lirik nəğmə çalınır, Knyaz xidmətçi qızın doldurduğu qədəhi qaldırır, nəşəli bir tövrilə Solomona.*
 
-K n y a z
+Knyaz
 İştə gülgün qədəh, ey xanəxərab!
 Bulunur şey deyil əsla bu şərab.
 Şimdi fürsət var ikən iç!.. Bir gün
 Görəcəksin bu sönük ömrü sərab.
 
-S o l o m o n
+Solomon
 İçəlim, bəlkə təsəlli buluruz,
 Bəlkə qəmdən, acıdan qurtuluruz.
 Bir günün zevqinə dəyməz dünya.
 İçəlim, sonra peşiman oluruz.
 İçərlər, təkrar qədəhlər dolur.
 
-K n y a z
+Knyaz
 Həp düşündükcə boğar ruhu soğuq,
 Qaba, ıssız və dərin bir boşluq.
 O dərin boşluğu bir dolduracaq
 Varsa… yalnız əbədi sərxoşluq…
 
-S o l o m o n
+Solomon
 İştə xilqət dolu bin dürlü təzad.
 Hər sevincin sonu müdhiş fəryad…
 Badə ver, badə, şu divanə könül
 Coşaraq qayğıdan olsun azad.
 
-M a r q o
+Marqo
 (gəlir, Knyaza)
 Beş nəfər var, sizi bəklər qapıda.
 
-K n y a z
+Knyaz
 Nə için?
 
-M a r q o
+Marqo
 İşləri varmış.
 
-K n y a z
+Knyaz
 Əcəba?!
 (Şakroya)
 Şakro! Çıq, gör nə diyorlar.
 
-Ş a k r o
+Şakro
 Bu saət.
 
-J a s m e n ağaclar arasından çıqar. Onları qumral saçlı başı ilə salamlar.
+Jasmen ağaclar arasından çıqar. Onları qumral saçlı başı ilə salamlar.
 
-J a s m e n
+Jasmen
 Nə qadar nəş’əli rindanə həyat.
 Knyaz və Solomon qədəhlərini qaldırırlar.
 
-K n y a z
+Knyaz
 Yaşa, afət çiçəyim!
 
-J a s m e n
+Jasmen
 Nuş olsun!
 (Gedər.)
 
-S o l o m o n
+Solomon
 Bu nə səfvət, nə məlahət, nə füsun!
 Taleyin varmış, əzizim, Jasmen
 Daha dilbərdir ölən zevcəndən.
 
-K n y a z
+Knyaz
 Tale əfsanə, cəsarət lazım,
 Bir az altunla məharət lazım…
 
-S o l o m o n
+Solomon
 Orta az erməni xalqında… ya pək
 Soyuq, ölgün oluyorlar gerçək,
 Yaxud ən işvəli, cazib, tənnaz,
 Başqa, pək başqadır onlardakı naz.
 
-K n y a z
+Knyaz
 Çoq adam var ki, çiçək toplar ikən,
 Qanatır səmli dikən əllərini.
 Çalılıqlarda gəzirkən birdən
@@ -111,7 +111,7 @@ Bəlli, gəncləşmək için çarə arar.
 Pək qolay çarəsi, yalnız, yalnız
 Olsa həmdəm sana şən bir yıldız.
 
-S o l o m o n
+Solomon
 Bana baq, altmışa varmaqda yaşım,
 Sana bən həm dayı, həm arqadaşım!
 Gördüyüm təcrübələr pək qarışıq,
@@ -123,51 +123,51 @@ Bir mayıs göstərir ən sisli qışı.
 Qadın istərsə dikənlər gül açar,
 Qızacaq olsa; ölüm, fitnə saçar.
 
-K n y a z
+Knyaz
 Jasmenin fitnəsi yoq, hiyləsi yoq,
 Bil’əkis, işvəsi çoq, nəş’əsi çoq.
 Incə bir köylü müəllim qızıdır,
 Qafqazın cilvəli bir yıldızıdır.
 
-S o l o m o n
+Solomon
 Şu sürəksizcə ömürdən ancaq
 Sana tək nəş’əli dəmlər qalacaq.
 Xoş keçin, zevqinə baq hər yerdə,
 Dünkü çarlar və krallar nerdə?
 
-K n y a z
+Knyaz
 Solomon! Nəş’ə kədərdən daha az…
 
-S o l o m o n
+Solomon
 Yenə ən nəş’əli sənsin, Knyaz.
 Knyaz dolu qədəhi əlinə alaraq qafasını oynatır.
 
-K n y a z
+Knyaz
 Hər gələn bir yeni tüğyan ediyor,
 Gündə bir səltənət əldən gediyor.
 Bəkliyorkən şu qədəhlər küskün
 Bizə, yoq şübhə ki, divanə diyor.
 
-S o l o m o n
+Solomon
 Hər baharın sonu matəmli xəzan,
 Hər visalın sonu ıssız hicran.
 Bir həqiqət deyə tapdıqlarımız
 Yarın, əfsus, olacaq süslü yalan.
 
--İçərlər. J a s m e n daha şux qıyafətdə gələr, əlindəki qızılgül dəmətini masa üzərinə bıraqaraq incə qəhqəhələrlə.*
+-İçərlər. Jasmen daha şux qıyafətdə gələr, əlindəki qızılgül dəmətini masa üzərinə bıraqaraq incə qəhqəhələrlə.*
 
-J a s m e n
+Jasmen
 Mey sonulduqca doqar zevq, nişat,
 Ölülər içsə bulur tazə həyat.
 (Qədəhləri kəndisi doldurur.)
 
-K n y a z
+Knyaz
 İçəlim, badə verir ruha qida,
 Varsın, olsun, məzəmiz işvə, əda!
 Çınlıyırkən şu qədəhlər, sanırım
 Əks edər könlümə çılğın sevda.
 
-S o l o m o n
+Solomon
 Badə xoşdur, ola saqi yalnız
 Nəş’ələr yavrusu şaqraq bir qız.
 Içəlim, baq, şu üfüqlər nə gözəl,
@@ -175,260 +175,260 @@ Bizi həsrətlə süzər ay, yıldız.
 Jasmenin şərəfinə içərlər.
 Sağ olun, həp var olun!
 
-J a s m e n
+Jasmen
 Nuş olsun!
 
-K n y a z
+Knyaz
 (Jasmeni süzərək)
 Yaşasın hüsn, füsun!
 
-J a s m e n
+Jasmen
 Nuş olsun!
 
 Bu zaman bağça tərəfdən kaman səsi ilə həmahəng olaraq qarşıkı nəğmə söylənilir.
 
-İ n c ə s ə s
+İncə səs
 Vəhşi bir gül olsam, ətrafım dikən,
 Həsrətlə süzərdi hər görən bəni.
 
-Q a l ı n s ə s
+Qalın səs
 Bən bir yolçu olub yoldan keçərkən,
 Qoparıb köksümə taqardım səni.
 
-İ n c ə s ə s
+İncə səs
 Bən ağ bir güvərçin olsaydım, əngin,
 Irişilməz üfüqlərdə yaşardım.
 
-Q a l ı n s ə s
+Qalın səs
 Bən bir şahin olub səni seyd için
 Ən keçilməz fəzaları aşardım.
 
-K n y a z
+Knyaz
 İncə səs, iştə qızım Lena.
 
-J a s m e n
+Jasmen
 Əvət.
 
-S o l o m o n
+Solomon
 Şimdidən bəlli, xoş elhan afət.
 
-K n y a z
+Knyaz
 Şu qalın səsli də Anton.
 
-S o l o m o n
+Solomon
 Əcəba?
 İxtiyar bağçavanın oğlumu?
 
-K n y a z
+Knyaz
 Ya…
 Pək çocuqkən biz ədəb verdik ona,
 Oqudub xeyli əmək verdik ona.
 Adam olmuş, dəyişib baş-qulağı,
 Şimdi bir adlı mühəndis yamağı.
 
--Qafasını oynatıb gülər. L e n a ilə A n t o n gələr. Anton qəhvə rəngli üst kömləyi geyinmiş, əlində kaman bulunur. Lena məktəbli qıyafətindədir.*
+-Qafasını oynatıb gülər. Lena ilə Anton gələr. Anton qəhvə rəngli üst kömləyi geyinmiş, əlində kaman bulunur. Lena məktəbli qıyafətindədir.*
 
-S o l o m o n
+Solomon
 Afərin! Iştə böyük iste’dad.
 
-J a s m e n
+Jasmen
 Nə zərif, incə təzad…
 
-K n y a z
+Knyaz
 Lena pək başqa… əzizim Solomon.
 
-S o l o m o n
+Solomon
 Hələ Anton!.. Anton!..
 
-J a s m e n
+Jasmen
 Saray artisti demək pək uyğun.
 
-L e n a
+Lena
 Çoq təşəkkür…
 
-A n t o n
+Anton
 (istehzalı təbəssümlə)
 Var olun!
 Biz saraylarda deyil, hər ikimiz
 Xalqa xidmət diləriz.
 
-S o l o m o n
+Solomon
 (boş bir qədəhi doldurub sərxoş hərəkətlə Antona)
 Pək gözəl, haydı, gəl iç sən də bir az.
 
-A n t o n
+Anton
 Etmədim bən buna adət, Knyaz
 Biliyor halımı…
 
-S o l o m o n
+Solomon
 Zevqin yoqmuş.
 
-A n t o n
+Anton
 Neyləyim… bəncə ayıqlıq daha xoş,
 Mümkün olsaydı da yurdumdakı meyxanələri
 Həp kütübxanə yapardım.
 
-S o l o m o n
+Solomon
 (istehzalı qəhqəhələrlə)
 Çocuq əfsanələri!..
 
-K n y a z
+Knyaz
 Onu söylətmə ki, yoq çərçivəsi,
 Söz güləşdirməyə çoqdur həvəsi.
 
-A n t o n
+Anton
 Bəncə hər çərçivə dar bir zəncir.
 
-K n y a z
+Knyaz
 (dumanlı qafasını oynataraq əli ilə rədd edər kibi)
 Yetişir, sus daha, artıq yetişir.
 
-A n t o n
+Anton
 (ətrafa)
 Derlər insan yaranıb maymundan,
 Yenidən maymuna dönmək nə yaman.
 (Marqo Antona çay gətirir.)
 
-K n y a z
+Knyaz
 (içəri girən Şakroya)
 O gələn kim, nə diyor?
 
-Ş a k r o
+Şakro
 Saçma bir iş…
 Bir nəfər köylü qəzadən gəlmiş.
 Dolu vurmuş da üzüm bağlarını,
 Pək qaranlıq görüyormuş yarını.
 
-K n y a z
+Knyaz
 O bizim bağmı?
 
-Ş a k r o
+Şakro
 Əvət, vergi ağır…
 Söylüyor, endirəlim tam yarıya.
 
-K n y a z
+Knyaz
 Gəlir olsaydı da milyon, əcəba
 Bir quruş fəzlə verirmiydi?
 
-Ş a k r o
+Şakro
 Xayır!
 
-K n y a z
+Knyaz
 (qızğın)
 Həp gəbərsinlər acından, bizə nə,
 Onların verdiyi girsin gözünə.
 
-S o l o m o n
+Solomon
 Mərhəmət etməli, Knyaz!
 
-A n t o n
+Anton
 Əfsus…
 Gücsüzün haqqı əzilmək.
 
-K n y a z
+Knyaz
 Sən sus!
 
-Ş a k r o
+Şakro
 Daha bir başqa şikayətçi də var.
 
-K n y a z
+Knyaz
 Kim o?
 
-Ş a k r o
+Şakro
 Dörd işçi.
 
-K n y a z
+Knyaz
 Nə istər onlar?
 
-Ş a k r o
+Şakro
 Söylüyorlar ki, sizin zirzəmilər
 Yaş və ıslaq, bizi həp məhv eylər.
 Bəlli, var boş odalar, həm deyil az,
 Bizə üst qatda yer etsin Knyaz.
 
-K n y a z
+Knyaz
 (istehzalı qəhqəhələrlə)
 Başlamışlar, demək, onlar da naza,
 Bir bu qalmış minələr boynumuza.
 (Qızğın.)
 Tilkilər, ah, şımarıq abdallar!..
 
-S o l o m o n
+Solomon
 Knyaz! Əlbəttə bir az haqları var.
 
-Ş a k r o
+Şakro
 Bir də çoqmuş kira, endirməliyiz.
 
-K n y a z
+Knyaz
 Bu nə həzyan, çabucaq dəf’ ediniz!
 
-S o l o m o n
+Solomon
 Yenə ifrat ediyorsun, Knyaz!
 Bahalıqdır, qatı sözlər yaramaz.
 
-Ş a k r o
+Şakro
 Şübhəsiz, hiylə, müdara daha xoş.
 
-K n y a z
+Knyaz
 (Şakroya)
 Sən də onlar kibi sapğın başıboş.
 Get, xəbər ver, yarın erkən həpsi
 Tərk edib evləri dəf’ olsa eyi.
 Şakro çıqar.
 
-A n t o n
+Anton
 (Knyaza)
 Ah, sönüb məhv olacaqdır onlar,
 Mərhəmət yoqsa da bir qanun var.
 
-K n y a z
+Knyaz
 (bir cığara yaqaraq)
 Yetişir, bana dərs verməyiniz,
 Biz o qanunları ə’la biliriz.
 
 -Bu sırada dışarıda gurultu qopar, dörd işçi və bir köylü ortaya fırlar*
 
-B i r i n c i i ş ç i
+Birinciişçi
 (əlində çəkic, sağlam, başı açıq, göy kömləkdə olan bir işçi Şakronun yaqasından tutub bir tərəfə fırlatar)
 Bıraq!..
 
-İ ş ç i l ə r
+İşçilər
 Alçaq!..
 
-K n y a z
+Knyaz
 Bu nə?
 
-B i r i n c i i ş ç i
+Birinciişçi
 (Şakroya)
 Haydut, yaramaz!
 Sosialist cildinə girmiş canbaz!
 Nikolay taxta çıqıb gəlsə yarın,
 Ona candarma olurdun…
 
-İ ş ç i l ə r
+İşçilər
 (hücum edər kibi)
 Azğın!
 
-L e n a
+Lena
 (Jasmenə qısılaraq)
 Gedəlim, qorquyorum, ah, Jasmen.
 
-J a s m e n
+Jasmen
 Gedəlim…
 (Gedərlər.)
 
-K n y a z
+Knyaz
 Söyləyiniz, haydı, bu nə?
 
-İ k i n c i i ş ç i
+İkinci işçi
 (alaca saçlı, ortayaşlı, arıq…)
 Biz qarışdıq ölülər aləminə…
 
-B i r i n c i i ş ç i
+Birinciişçi
 Xayır, əsla, deyilik biz ölülər,
 Bizi kim sıqsa, məzarlıqda gülər.
 
-İ k i n c i i ş ç i
+İkinci işçi
 İştə bən! Altı qız-oğlan babası,
 Bəni məhv etdi tütün fabrikası.
 Zevq alıb içdiyiniz tatlı siqar,
@@ -439,7 +439,7 @@ Baq, zəhərdən qurumuş iskeletim,
 Bən ölərsəm sönəcək altı yetim.
 -(Cibindən bir məndil çıqarıb göz yaşlarını silər.)*
 
-B i r i n c i i ş ç i
+Birinciişçi
 (sinirli)
 Yetişir! Sızlama, abdal, başıboş,
 Ağlamaqdansa gəbərmək daha xoş.
@@ -453,106 +453,106 @@ Bitərək söndü günəşsizlikdən;
 -(Knyazı sərt baqışlarla süzərək)*
 Bu fəlakətlərə bais həp sən!
 
-K n y a z
+Knyaz
 Boşboğazlıq yetişir, sus!
 
-B i r i n c i i ş ç i
+Birinciişçi
 (çəkicini oynataraq)
 Yaramaz!..
 Bizi hiç kimsə, xayır, susduramaz.
 
-A n t o n
+Anton
 (knyaza)
 Knyaz! Yetişir, həddini bil!
 
-K n y a z
+Knyaz
 (hiddətlə bağırır)
 Anton!
 
-S o l o m o n
+Solomon
 (Knyaza)
 Sən bir az kəndinə gəl…
 
-K n y a z
+Knyaz
 Yoq, Solomon!
 (Antonu göstərir.)
 Onların başçısı yalnız bu səfil!..
 (Antona.)
 Yapdığın şöbədələr gizli deyil.
 
-A n t o n
+Anton
 Bizi qorqutma, yetər gürlədiyin,
 Dinlə, baq gör nə diyorlar…
 
-K n y a z
+Knyaz
 (Antonu nifrətlə süzərək)
 Miskin!..
 
-A n t o n
+Anton
 (kəskin)
 Fəzlədir bəncə bu nifrət, hiddət,
 Hər nə istərsə, verin onlar…
 
-K n y a z
+Knyaz
 (istehzalı)
 Əvət.
 Əmr edərsən veririz…
 
-A n t o n
+Anton
 Kəndini bil!
 Haq verilməz, alınır…
 
-K n y a z
+Knyaz
 Haydı, çəkil!
 Uzaqda ıslıq çalınır. Antonun fikrini cəlb edər.
 
-A n t o n
+Anton
 (iki-üç adım çəkilir)
 Burda dursam da bir əldən nə gəlir?
 (Knyaza, şiddətlə.)
 Eyi bil, er-gec əzənlər əzilir.
 -Uzaqlaşır. Jasmenlə Lena yenə bir tərəfdə görünüb tamaşa edərlər. Təkrar ıslıq səsi eşidilir*.
 
-S o l o m o n
+Solomon
 Yenə ıslıq səsi!..
 
-K n y a z
+Knyaz
 Hər günkü oyun…
 
-İ k i n c i i ş ç i
+İkinci işçi
 (Knyaza)
 Nə diyorsun bizə?
 
-K n y a z
+Knyaz
 (mə’nalı bir tərzdə)
 Hay-hay, buyurun!
 Paranız yoqsa əgər, üst qatda
 Yer verilməz sizə əsla, əsla…
 
-İ k i n c i i ş ç i
+İkinci işçi
 Para azdır, gözü dar fabrikaçı
 Bizə bir haqmı verir?..
 
-K n y a z
+Knyaz
 (istehzalı gülüşlə)
 Ya… pək acı…
 
-B i r i n c i i ş ç i
+Birinciişçi
 (İlərilər, masaya gumburtu ilə bir yumruq vurur.)
 Fərqi yoqdur, sən osan, ah, o da sən!..
 İştə çalmaqdasınız bir teldən.
 
-K n y a z
+Knyaz
 Yenə coşdunmu?
 
-B i r i n c i i ş ç i
+Birinciişçi
 Əvət!..
 
-S o l o m o n
+Solomon
 Knyaz can!
 İstəməz bunca gərəksiz həyəcan.
 
-B i r i n c i i ş ç i
+Birinciişçi
 (sərt və qızğın)
 Bizi aciz və küçük sanma, xayır,
 Biz bizik, sən də sən! Aldanma, xayır.
@@ -562,18 +562,18 @@ Bu nasırlar sizə ətmək qazanır.
 -(Üstündəki kömləgi iki parça edib bir tərəfə atar, beldən yuqarı çıplaq qalır. Köksünü və qollarını göstərir.)*
 İştə köksüm! Bu qolumdur, bu əlim…
 
-J a s m e n
+Jasmen
 (şaşqın)
 O nə?
 
-L e n a
+Lena
 Ah, pək qaba insan.
 
-J a s m e n
+Jasmen
 Gedəlim.
 (Çəkilirlər.)
 
-B i r i n c i i ş ç i
+Birinciişçi
 Yara, başdan-başa hər yer yaradır,
 İştə, bunlar, sizi bunlar yaşatır.
 Hərb edib qarpışırız sizlər için!
@@ -581,106 +581,106 @@ Hərb edib qarpışırız sizlər için!
 (Təkrar gumburtu ilə əlini masaya vuraraq.)
 Ah, fəqət siz bizi təhqir ediniz!..
 
-K n y a z
+Knyaz
 Yetişir, anladıq artıq, gediniz!..
 
-İ k i n c i i ş ç i
+İkinci işçi
 Gedəlim, haq sözü haqsız nə qanır.
 
-İ ş ç i l ə r
+İşçilər
 Gedəlim.
 Haydı, əvət, haqq alınır.
 (Gedərlər.)
 
-B i r i n c i i ş ç i
+Birinciişçi
 (Əlindəki çəkici oynataraq çıplaq vücudu ilə çəkilir.)
 
-K n y a z
+Knyaz
 (şaşıb duran köylüyə)
 Şimdi sən söylə!
 
-K ö y l ü
+Köylü
 Üzüm bağlarını…
 
-K n y a z
+Knyaz
 (onun sözünü kəsərək)
 Dolu vurmuş… biliriz, sən yarını
 Pək qaranlıq görüyormuşsun.
 
-K ö y l ü
+Köylü
 Əvət.
 
-K n y a z
+Knyaz
 Hiç zərər yoq… Var ədalət əlbət.
 Hər nə lazımsa gəlir Şakro yapar.
 Daha bir başqa sözün varmı?
 
-K ö y l ü
+Köylü
 Xayır.
 (Bir az düşünür.)
 Lütf edin, halımız olduqca ağır…
 
-K n y a z
+Knyaz
 Pək gözəl, get, səni məmnun edəriz.
 
-K ö y l ü
+Köylü
 Var olun!
 (Baş endirib gedər.)
 
-K n y a z
+Knyaz
 (Solomona)
 Baq, bu deyil tərbiyəsiz,
 Yenə var köylüdə insan sifəti.
 İşçilər; ah, o səfillər nə qatı
 Adəta yırtıcı, azğın canavar.
 
-S o l o m o n
+Solomon
 Şübhəsiz, haqları var, haqları var.
 
-K n y a z
+Knyaz
 Dayı can, sən də şaşırdınmı?
 
-S o l o m o n
+Solomon
 Xayır!
 Onların halı ağırdan da ağır.
 
-K n y a z
+Knyaz
 Bəlli… knyaz qanı yoq səndə…
 
-S o l o m o n
+Solomon
 (qafasını oynatır, acı təbəssümlə)
 Babam
 Köydə bir katib imiş, hiç danmam.
 
-K n y a z
+Knyaz
 (sözü dəyişdirərək)
 Zalım oğlanları şaş qoydu bizi,
 Pozdu bir anda bütün nəş’əmizi.
 (Bağçaya doğru yürüyərək uzaqlaşırlar.)
 
-M a r q o
+Marqo
 (onlar çəkildikdən sonra gəlib qabları toplamaq istər, ətrafa)
 Hey fələk… gör necə günlər gördük,
 Azdı hər kəs, nə böyük var, nə küçük…
--Bu sırada A n t o n yan tərəfdən çıqar. Ayaqda olaraq bir loqma ətmək kəsib yeyər, çayını qarışdırıb içərək, kəndi-kəndinə yarımsəslə beynəlmiləl marşı oqur, sağa-sola gedir.*
+-Bu sırada Anton yan tərəfdən çıqar. Ayaqda olaraq bir loqma ətmək kəsib yeyər, çayını qarışdırıb içərək, kəndi-kəndinə yarımsəslə beynəlmiləl marşı oqur, sağa-sola gedir.*
 
-M a r q o
+Marqo
 Xalq acından qırılır, sən yalınız…
 Marş oqur, əyləniyorsun, arsız.
 
-A n t o n
+Anton
 İnqilab iştə doğar aclıqdan.
 
-M a r q o
+Marqo
 Nə için nankör olursun? Bir utan!
 Bu soyuq marşı duyarkən Knyaz
 Sana qaç kərrə demiş sus, yaramaz.
 
-A n t o n
+Anton
 Saqın, aldırma, nə istərsə desin,
 Bən başımdan keçərim məslək için.
 
-M a r q o
+Marqo
 Bu da məsləkmi, qudurğanlığa baq,
 Bunca Knyaz eyiliklər yaparaq,
 Bəsləmişkən səni, sapmaq nə için,
@@ -689,87 +689,87 @@ Tək deyil sən, bən, o rəhmətli baban
 Mərhəmət görmüşüz ancaq ondan,
 Şimdi nankör olub azmaq nə fəna!?
 
-A n t o n
+Anton
 Bil’əkis, mərhəmət etdik biz ona,
 Onu biz bəslədik.
 
-M a r q o
+Marqo
 Ah, sus, nə yalan!?
 
-A n t o n
+Anton
 Ana! Sən aldanıyorsun…
 
-M a r q o
+Marqo
 (sinirli)
 Nə zaman?
 Nə zaman sən ona verdin ətmək?
 Nə zaman sən ona sərf etdin əmək?
 
-A n t o n
+Anton
 Bu saraylar da, bu sərvət də bizim.
 
-M a r q o
+Marqo
 Xastasın, ah, sana doktor lazim.
 
-A n t o n
+Anton
 Neyləyim, pərdəlidir gözləriniz,
 Anlamaqdan bəni siz pək aciz…
 (İslıq səsi eşidilir.)
 
-M a r q o
+Marqo
 Yenə ıslıq səsi, kimdir əcəba?
 
-A n t o n
+Anton
 Arqadaşlar.
 (Getmək istər.)
 
-M a r q o
+Marqo
 Nerəyə?
 
-A n t o n
+Anton
 Fabrikaya!
 (Şakro gəlir.)
 
-M a r q o
+Marqo
 Getmə, oğlum! Nə olar, dinlə bəni,
 Sağ bıraqmaz bu inad iştə səni.
 Bilirim, Şakro da sizdən… Lakin
 Aşmıyor həddini əsla…
 
-A n t o n
+Anton
 (Şakronu nifrətlə süzər)
 Miskin!
 (Anasına.)
 Bir müdaraçı hərifdir o, inan,
 Yardım olmaz bizə hər alçaqdan.
 
-Ş a k r o
+Şakro
 (sinirli)
 Nə demək, sən bəni təhqir etdin?!
 
-A n t o n
+Anton
 Məsləkin hiylə, müdara ki, sənin.
 Bu nə yaltaqlıq? Ədəbsiz canavar!
 Səncə yoqsulları əzməkmi şüar?
 Söylüyorlar ki, baban dəllal imiş,
 Görünür səndə də vardır o baqış.
 
-Ş a k r o
+Şakro
 Boşboğazlıq yetişir, coşma, düşün,
 Bizi məhv etdirəcəksin bir gün.
 Duysa Knyaz köpürüb çıldıracaq.
 
-A n t o n
+Anton
 Ya… timarxanə deyil burdan uzaq.
 
-M a r q o
+Marqo
 Yenə sən çıldırıyorsun, yavrum,
 Tutduğun yol uçurum, ah, uçurum.
 (Göz yaşını silər.)
 Sarmış ətrafını məhbəs və ölüm,
 Nasıl olsun buna razı könlüm.
 
-A n t o n
+Anton
 (sinirli)
 Annə! Göz yaşları versəydi nicat,
 Bən də ağlar, üzülürdüm, heyhat…

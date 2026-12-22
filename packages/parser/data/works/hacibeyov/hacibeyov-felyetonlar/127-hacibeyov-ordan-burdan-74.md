@@ -23,10 +23,10 @@ Rusiyanın ən müəzzəm bir məhəllində, yəni Darüssəltənə Peterburq ş
 
 Lənkəranda vaqe olan “drama”lardan biri.
 
-P r i s t a v (kəmali istirahət ilə oturub). Ux!.. Nə yaxşı dincəlirəm, bax buraya gələndən bəri çox kökəlmişəm (qarnına vurur). Bah, bah, bah! Bir az da burada qalsam, lap cırılaram! Özümün kökəlməyim oyanda dursun, cibimin kökəlməyi məni çox... xa, xa, xa “uspakayevat eləyir”.
+Pristav (kəmali istirahət ilə oturub). Ux!.. Nə yaxşı dincəlirəm, bax buraya gələndən bəri çox kökəlmişəm (qarnına vurur). Bah, bah, bah! Bir az da burada qalsam, lap cırılaram! Özümün kökəlməyim oyanda dursun, cibimin kökəlməyi məni çox... xa, xa, xa “uspakayevat eləyir”.
 
-U r y a d n i k (tələsik daxil olur, özü də qorxudan sapsarı saralıbdır). Barin! Razboyniki napali, çto nam delat? (Yəni quldurlar hücum edibdir, biz nə qayıraq?).
+Uryadnik (tələsik daxil olur, özü də qorxudan sapsarı saralıbdır). Barin! Razboyniki napali, çto nam delat? (Yəni quldurlar hücum edibdir, biz nə qayıraq?).
 
-P r i s t a v (lap arxayın). Poskarey vı i kazaki spryaçtes kuda nibud v podval. A musulmani qonite srajatsya s razboynikami! Pust ix!..
+Pristav (lap arxayın). Poskarey vı i kazaki spryaçtes kuda nibud v podval. A musulmani qonite srajatsya s razboynikami! Pust ix!..
 
 Yəni, siz və kazaklar zirzəmidə, zadda gizlənin, müsəlmanları da qovun ki, gedib, quldurlar ilə dalaşsınlar!? Habelə!

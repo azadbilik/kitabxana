@@ -3981,11 +3981,11 @@ onun axtarışlarını istiqamətləndirmək baxımından bu məcmuə dramaturgi
 
 Nizami
 
-m s ə»sinin rolunu oynamışdır. təcrübəsi əsasında XIX əsr Azərbaycan dramaturgiyası formalaşmış, milli teatr sənəti yaranmış, dünyəvi nəsrin ilk nümunəsi geniş kütlələrə təqdim edilmiş, yeni Azərbaycan ədəbi dilinin, dram dilinin əsası qoyulmuşdur. Bu baxımdan klassik milli ədəbi-bədii fikir tariximizdə
+msə»sinin rolunu oynamışdır. təcrübəsi əsasında XIX əsr Azərbaycan dramaturgiyası formalaşmış, milli teatr sənəti yaranmış, dünyəvi nəsrin ilk nümunəsi geniş kütlələrə təqdim edilmiş, yeni Azərbaycan ədəbi dilinin, dram dilinin əsası qoyulmuşdur. Bu baxımdan klassik milli ədəbi-bədii fikir tariximizdə
 
 mühüm yeri və rolu vardır.
 
-TƏNQİD – orta əsrlərdə Azərbaycanda ədəbi fikir üç istiqamətdə – ədabiyyatşünaslıq, ədəbiyyat tarixçiliyi və ədəbi t ə n - q i d istiqamətlərində yaranır və inkişaf edirdi. Ədəbiyyatşünaslığın və ədəbiyyat tarixçiliyinin mövqeləri daha qüvvətli idi. XI əsrin görkəmli filoloqu təkcə milli ədəbiyyat tarixində deyil, yaxın Şərqdə orta əsrlər ədəbiyyatşünaslığının, ədəbiyyat nəzəriyyəsinin, poetika məsələlərinin ən böyük bilicilərin-dən biri kimi tanınırdı. Ədəbiyyat tarixçiliyi isə, əsasən, yuxarıda haqqında bəhs açdığımız təzkirələr vasitəsilə işıqlandırılır. Onlardan fərqli olaraq XIX əsrin ortalarına qədər ədəbi tənqid milli ədəbi fikirdə öz həqiqi yerini tuta bilməmişdi. Doğrudur, orta əsr müəlliflərinin az-az müraciət etdikləri «təqriz» adlı ədəbiyyatşünaslıq janrı mövcud idi; lakin təqriz bədii əsərin məziyyətlərini, yaxud qüsurlarını göstərməyi de-Q.)
+TƏNQİD – orta əsrlərdə Azərbaycanda ədəbi fikir üç istiqamətdə – ədabiyyatşünaslıq, ədəbiyyat tarixçiliyi və ədəbi tən - q i d istiqamətlərində yaranır və inkişaf edirdi. Ədəbiyyatşünaslığın və ədəbiyyat tarixçiliyinin mövqeləri daha qüvvətli idi. XI əsrin görkəmli filoloqu təkcə milli ədəbiyyat tarixində deyil, yaxın Şərqdə orta əsrlər ədəbiyyatşünaslığının, ədəbiyyat nəzəriyyəsinin, poetika məsələlərinin ən böyük bilicilərin-dən biri kimi tanınırdı. Ədəbiyyat tarixçiliyi isə, əsasən, yuxarıda haqqında bəhs açdığımız təzkirələr vasitəsilə işıqlandırılır. Onlardan fərqli olaraq XIX əsrin ortalarına qədər ədəbi tənqid milli ədəbi fikirdə öz həqiqi yerini tuta bilməmişdi. Doğrudur, orta əsr müəlliflərinin az-az müraciət etdikləri «təqriz» adlı ədəbiyyatşünaslıq janrı mövcud idi; lakin təqriz bədii əsərin məziyyətlərini, yaxud qüsurlarını göstərməyi de-Q.)
 
 yil, onu ümumən yerlə-yeksan etməyi özünün başlıca vəzifəsi sayırdı.
 

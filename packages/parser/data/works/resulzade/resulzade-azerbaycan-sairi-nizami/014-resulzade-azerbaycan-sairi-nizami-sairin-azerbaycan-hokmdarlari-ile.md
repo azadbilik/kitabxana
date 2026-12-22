@@ -16,7 +16,7 @@ status: DRAFT
 Şairin Qızıl Arslanla görüşmələrindən:
 Girib dərgaha qasib ərzə gəldi.
 Dedi: “Şahım, nəhr dəryaya gəldi”.
-N i z a m i
+Nizami
 
 Nizami “Pənc gənc” (“Beş xəzinə”) adlandırdığı beş məsnəvisinin müasiri olmuş hökmdarların adları ilə bağlamışdır. Bu münasibətlə onların özlərilə ya yazışmaq vasitəsilə, ya da görüşmək yolu ilə təmasda olmuşdur. O, dolayısı ilə də onlardan söz açmış və mədhiyyələr yazmışdır.
 Şairin bilavasitə mədh etdiyi sülalə, dövrlərində yaşamış olduğu Azərbaycan atabəyləridir. Əsərlərindən iki böyüyünü (“Xosrov və Şirin” ilə “İskəndərnamə”ni) şair atabəylərə ithaf etmişdir.

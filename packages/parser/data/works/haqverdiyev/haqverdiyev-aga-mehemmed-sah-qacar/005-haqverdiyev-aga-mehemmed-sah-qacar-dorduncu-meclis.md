@@ -85,7 +85,7 @@ Hüseyn xan. Bu bir fikir deyil, şahın Sadıq xana o qədər məhəbbəti var 
 
 **Ağa Məhəmmədşah Qacar**. Yadıma düşdü, görünür, həqiqət kamallı şəxsdir.
 
-**Hacı İbrahimxan**. Bəli, Q u r b a n. Onun təbinə və kamalına söz ola bilməz.
+**Hacı İbrahimxan**. Bəli, Qurban. Onun təbinə və kamalına söz ola bilməz.
 
 **Ağa Məhəmmədşah Qacar**. Buyur sərkərdələrin və xanların hamısını buraya çağırsınlar. (Hacı İbrahim xan gedir.) Qaldı bir Xorasan səfəri, inşallah, bu da qurtarar. Qayıdarıq Qarabağ üstünə. Amma mən yenə ümidvaram ki, İbrahim xan özü peşman olub, beyətə gələ. (Sərkərdələr daxil olurlar.) Həzərat, budur, neçə müddətdir, biz çalışırıq və çalışmağımızın da nəticəsi aşkardır. Bunun hamısı əvvəl Allahın tövfiqindəndir və sonra sizin rəşadətinizdən. İndi bizim bir ağır səfərimiz qalıb, o səfər Xorasan səfəridir. Gərək buradan Xorasana yola düşək. Mən belə güman edirəm ki, Xorasanı davasız alaq. Çünki nə Nadir Mirzə və nə atası kor Şahrüx bizim müqabilimizə çıxa bilməyəcəklər.
 
@@ -181,7 +181,7 @@ Ağa Məhəmməd şah Qacar. Bu saat bilərsən. Çıx sərkərdələri buraya �
 
 **Ağa Məhəmmədşah Qacar**. Öldü, ya sağdır?
 
-**Fərraşbaşı**. Xeyr, Q u r b a n, sağdır, amma canı azdır.
+**Fərraşbaşı**. Xeyr, Qurban, sağdır, amma canı azdır.
 
 **Ağa Məhəmmədşah Qacar**. Ona gedib deyərsən ki, əziyyətinə səbəb özü oldu və sabah göndərərsən getsin Mazandarana. (Fərraşbaşı çıxır.) Hacı İbrahim xan!
 

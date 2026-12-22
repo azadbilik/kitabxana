@@ -25,7 +25,7 @@ status: DRAFT
 
 **Sayad**. Ala, başına daş düşsün, itə bax qarpız yeyir.
 
-Əmr a h. Ay qız, vallah, yanıram, bu odunçunu da ki gətirib mindirib boynuma. Deyir, ona ağa deginən. Lap bağrım çatlayır.
+Əmrah. Ay qız, vallah, yanıram, bu odunçunu da ki gətirib mindirib boynuma. Deyir, ona ağa deginən. Lap bağrım çatlayır.
 
 **Sayad**. Ağa da deyərsən, canın da çıxar.
 

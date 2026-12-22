@@ -71,4 +71,4 @@ Xudahafiz! Günorta namazının vaxtı yetişir.
 
 Nuxulular: (baş vurub xoşhallıq ilə) Allah ömür və dövlətinizi artırsın! (Çadırdan çıxırlar.)
 
-P ə r d ə s a l ı n ı r
+Pərdəsalınır

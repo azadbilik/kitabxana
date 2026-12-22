@@ -23,13 +23,13 @@ Odur ki, həm bəstəkar, həm də mən bu məsuliyyəti öz üzərimizə götü
 
 Bəlkə də bu təcrübənin nəticəsi uğurlu deyil, lakin milli musiqi keçilmiş mərhələ ilə öz inkişafında bir mərhələ də irəli atılacaqdır. Bəstəkarlarımız bu təcrübənin yaxşı və pis cəhətlərini nəzərə alacaq və ondan öyrənəcəklər.
 
-“Ş a h s ə n ə m” operasının musiqisi “Aşıq Qərib”ə nisbətən daha müvəffəqiyyətlidir...
+“Şahsənəm” operasının musiqisi “Aşıq Qərib”ə nisbətən daha müvəffəqiyyətlidir...
 
 Mən Xalq Maarif Komissarlığı adından danışmağa vəkil edilməmişəm, ancaq öz fikrimi deyəcəyəm. Mənim vəziyyətim belədir:
 
 1924-cü ildə Mikail Pavloviç librettonu tamamladıqdan sonar onun tərcüməsini mənə tapşırdılar. Mən sadəcə olaraq süjetə və başqa məsələlərə diqqət yetirmədən librettonu tərcümə etdim. Sonra bu iş başlı-başına buraxıldı. Il yarım bundan əvvəl Qlier Bakıda olanda mənə təklif etdilər ki, həmin məsələyə yenidən başlayım. Bir azdan deyəcəyim səbəbə görə mən tərcümədən tamamilə imtina etdim.
 
-Sizə məlumdur ki, bu türk xalq əfsanəsidir. Onu vaxtilə Lermontov qələmə almışdır. Lermontovdan sonra H a c ıbəyli (Zülfüqar H a c ıbəyli) opera şəklinə salmış və hazırda Bakıda oynanılır. Həmin opera 1912-ci ildə (1914-cü ildə) yaradılmışdır. Bütün bunlardan sonar Qalperin öz librettosunu yazmışdır.
+Sizə məlumdur ki, bu türk xalq əfsanəsidir. Onu vaxtilə Lermontov qələmə almışdır. Lermontovdan sonra Hac ıbəyli (Zülfüqar Hac ıbəyli) opera şəklinə salmış və hazırda Bakıda oynanılır. Həmin opera 1912-ci ildə (1914-cü ildə) yaradılmışdır. Bütün bunlardan sonar Qalperin öz librettosunu yazmışdır.
 
 Mən tərcümədən ona görə imtina etdim ki, librettoda qarşıya qoyulan məsələ kifayət qədər münasib şəkildə ifadə olunmamışdı.
 

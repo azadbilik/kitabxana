@@ -45,6 +45,6 @@ Erməni təqviminin üç yüz on səkkizinci ilində Dəbildə dəhşətli zəlz
 
 ---
 
-<sup>1</sup> B i r f ə r s ə n g – 6 – 7 km.
+<sup>1</sup> Bir fərsəng – 6 – 7 km.
 
 <sup>2</sup> Bax: İncil. Korinflilərə birinci risalə, X, 11.

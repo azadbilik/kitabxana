@@ -31,7 +31,7 @@ Köç vaxtı yetişdi, tez oldu getdi...
 
 Əlbəttə, Xəstə Qasım düz deyir, belədir, beyin bunu dərk edir, amma ürək dərk etmir, ürək dərk etmək istəmir.
 
-X ə s t ə Q a s ı m: «Dünya dediyin bir fanidir, fani, əzəl Nuh gəlmişdi, görünmür, hanı?» – soruşurdu və əlbəttə, bu sual cavabsızdır, bunu bilirik, dərk edirik, amma hər dəfə də bu dünyadan bir insan köçəndə sarsılırıq, bütün hisslərimizi, həyəcanlarımızı matəm toranı bürüyür.
+Xəstə Qasım: «Dünya dediyin bir fanidir, fani, əzəl Nuh gəlmişdi, görünmür, hanı?» – soruşurdu və əlbəttə, bu sual cavabsızdır, bunu bilirik, dərk edirik, amma hər dəfə də bu dünyadan bir insan köçəndə sarsılırıq, bütün hisslərimizi, həyəcanlarımızı matəm toranı bürüyür.
 
 Həmin insan yalnız özünə, yalnız öz ailəsinə, yaxınlarına, dostlarına yox, bütün xalqa, vətənə məxsus olanda, o sarsıntı daha dözülməz olur, o toran işıq ucu görünməyən bir zülmətə çevrilir.
 

@@ -70,17 +70,17 @@ Akif (əlində bir stəkan çay və yarım çörək olaraq içəri girir; otaqla
 *Əzim kamali-səliqə ilə içəri girib, şeylərini qoyur və əlləri cibində otaqları*
 *gəzməyə başlayır və Nemət Bəsirə yanaşaraq.*
 
-Ə z im. Nemət! Spişkə varındır, bir-iki dənə ver. Köpək oğludur yalan deyən, göndərmişəm, hindi gətirərlər, verərəm sənə.
+Əzim. Nemət! Spişkə varındır, bir-iki dənə ver. Köpək oğludur yalan deyən, göndərmişəm, hindi gətirərlər, verərəm sənə.
 
 Akif. Əzim! Yallah, yallah! Xəbərin yoxdur ki? Axşam qiyamətdi. Küçədə iki piyan urus keçirdi. Biri vayladı, qapımıza dəydi. Gördü mən baxıram, düz getdi.
 
-Ə z im. Yağın o nisyə içib... Görəsən bu gün pul verəcəklər? Pryamo
+Əzim. Yağın o nisyə içib... Görəsən bu gün pul verəcəklər? Pryamo
 
 bezobraziye. Şopenğauer yaxşı deyir ki, adamın pulu olmayanda iştahası da olmur. Səhər-səhər çay içməmiş gəlmişəm. O arvad hanı? Şəmsülnisa! (Çağırır.)
 
 Akif. Ay Əzim! Bu Şopenğauer hansı kitabda deyir?
 
-Ə z im. Köpək oğludur yalan deyən. Get oxu da. Nəyə gülürsən? Hi... hi... sən malçişkasan, yumurtadan dünən çıxmışsan.
+Əzim. Köpək oğludur yalan deyən. Get oxu da. Nəyə gülürsən? Hi... hi... sən malçişkasan, yumurtadan dünən çıxmışsan.
 
 *Cavadlı içəri girib oturur. Akif onun yanına qaçır.*
 
@@ -98,7 +98,7 @@ Ca vadlı. Ay Abdulla əfəndi, burada səkkiz yüz sətir materialdır; balaca 
 
 **Şərifov**. Ha. Şübhəsiz, iqtibas təriqilə...
 
-Ə z im. Bu gecə kim idi? Ştrezemanın altında yazıb çinli qadın, çinli qadının şəklinin altında Ştrezeman.
+Əzim. Bu gecə kim idi? Ştrezemanın altında yazıb çinli qadın, çinli qadının şəklinin altında Ştrezeman.
 
 *Qəzet əlində o biri otağa gedir, o biri qapıdan Məmmədəli əlləri*
 *pencəyinin cibində içəri girir.*
@@ -124,11 +124,11 @@ Durub qadının qabağına düşür. O biri qapıdan iki kəndli girir, Əzimə 
 
 **Kəndli**. Burada qazut harada yazırlar?
 
-Ə z im. Nə qəzet?
+Əzim. Nə qəzet?
 
 **Kəndli**. Bizim kənddə yerimiz var. Bax, belənçik. Meşənin... söz gəlişi, sağ böyründən... Məsələn, bu yerdir... bu da... bir nəfər Hacı Xudabaxış vardır, özü də keçmişdə kəndxuda olubdur...
 
-Ə z im. Bilirsiniz, siz Şuralar Azərbaycanına gediniz.
+Əzim. Bilirsiniz, siz Şuralar Azərbaycanına gediniz.
 
 **Kəndli**. Hara gedək? Biz qazut yazdırmaq istəyirik.
 
@@ -168,11 +168,11 @@ M ir heydər. Əsəd, telefona!
 
 **Cəfər** (qayıdaraq). Bir də bəlayə salma məni, çox bəlaliyəm. Çoxdandır aşiqəm sənə, amma həyaliyəm.
 
-Ya z ı. Cəfər telefona!
+Yazı. Cəfər telefona!
 
 Ca vadlı. Görəsən bu gün sətir hesablarımızı verəcəklər?
 
-Ə z im. Köpək oğludur yalan deyən, heç spişka almağa pulum yoxdur.
+Əzim. Köpək oğludur yalan deyən, heç spişka almağa pulum yoxdur.
 
 **Məmmədəli**. Düzəldərik sizin üçün.
 
@@ -300,7 +300,7 @@ Ca vadlı. Mən dünən Çemberlen yazmışam, amma yoldaş sözü yazmamışam.
 
 Qadın. Tovariş Aqakişiyev!
 
-Ə z im. Tovariş, on redaktor vozduşnoy qazetı.
+Əzim. Tovariş, on redaktor vozduşnoy qazetı.
 
 Əl i. A redaksiya yeqo u neqo mozqu na pravom poluşarii.
 
@@ -354,11 +354,11 @@ Ca vadlı. Yoldaş Qədir, bu gün ayın... neçəsidir? Bu vaxtadək...
 
 **Qədir**. Ay uşaqlar, hansınızda bir on manat var? Kassada bir köpük də yoxdur. Qalmışam məəttəl.
 
-Ə z im. Qədir, köpək oğludur yalan deyən, heç bir köpüyüm də yoxdur. Özüm də...
+Əzim. Qədir, köpək oğludur yalan deyən, heç bir köpüyüm də yoxdur. Özüm də...
 
 **Qədir**. Gör Cavadlıda var, beş-altı şahı al, bir-iki günə düzəldərik.
 
-Ə z im. Qədir, it oğludur yalan deyən. Həzrət Abbas haqqı, atovun goru üçün, oğlanlarımın canı üçün bir köpüyüm də yoxdur. Heç olmasa altı şayı ver, papiros aldırım.
+Əzim. Qədir, it oğludur yalan deyən. Həzrət Abbas haqqı, atovun goru üçün, oğlanlarımın canı üçün bir köpüyüm də yoxdur. Heç olmasa altı şayı ver, papiros aldırım.
 
 **Qədir**. Oldu olmadı. Siz öləsiniz beş min manatlıq vekselim var.
 
@@ -378,7 +378,7 @@ Məmmədə li. Dayan, ay Əli, iş rəsmidir.
 
 Məmmədəli (telefonu götürür). 10-40...
 
-Ya z ı. Ponedelnikdir. Smiritelni rubaşka götürüm.
+Yazı. Ponedelnikdir. Smiritelni rubaşka götürüm.
 
 Əl i. Molçat!.. Vo...laç! (Onun ardınca qaçır, o biri evdən oxumasının səsi gəlir... Tamara Dmitriyevna)
 
@@ -406,21 +406,21 @@ Məmmədə li. Qədir, mən mestkom olduğum üçün sənə deyirəm: bu gün ə
 
 **Qədir**. Yaxşı də, düzəldərik bir-iki günə. (Deyə əkilir.)
 
-**Cavadlı**, C ə f ə r, Ə s ə d, Əzimov və başqaları (dalbadal). Əli, başına dönüm, bir yeri, bəlkə Qədirdən bir şey düzəldəsən, yoxsa cib boş, qarın boş baş da ki, boşalmaq üzrədir...
+**Cavadlı**, Cəfər, Əsəd, Əzimov və başqaları (dalbadal). Əli, başına dönüm, bir yeri, bəlkə Qədirdən bir şey düzəldəsən, yoxsa cib boş, qarın boş baş da ki, boşalmaq üzrədir...
 
 Əl i. Yaxşı, siz işləyəsiniz, mən bu saat xəbər gətirim. (Gedir.)
 
-Ə z im. Ay uşaqlar, altı köpüyüm var, üstünə iki manat da qoy, bir dənə yaxşı limon, bir qutu manpası...
+Əzim. Ay uşaqlar, altı köpüyüm var, üstünə iki manat da qoy, bir dənə yaxşı limon, bir qutu manpası...
 
 Ca vadlı. Bir də bir avtomobil alaq, səni də mindirək içinə.
 
 **Akif**. Göndərək Moskvaya, istoriçeski redkostların arxivinə!
 
-Ə z im. Niçevo podobnovo! Mənim onsuz da muzeylərdə adım var. Gərək sənin özünü göndərək Ərdəbilə...
+Əzim. Niçevo podobnovo! Mənim onsuz da muzeylərdə adım var. Gərək sənin özünü göndərək Ərdəbilə...
 
 **Əsəd**. Tutmadı, Əzim, nömrən tutmadı!
 
-Ə z im. Niçevo podobnovo! Mənim onsuz da muzeylərdə adım var. Göndərək, çünki...
+Əzim. Niçevo podobnovo! Mənim onsuz da muzeylərdə adım var. Göndərək, çünki...
 
 **Əsəd**. Sənin adını muzeyə kim buraxır. Mənim adım isə doğrudan da Moskva muzeyində vardır. Tərcüməmin afişasını divara vurublar. Hətta Leninqrad muzeyində də vardır.
 
@@ -430,11 +430,11 @@ Ca vadlı. Bir də bir avtomobil alaq, səni də mindirək içinə.
 
 Ca vadlı. Uşaqlar, türkcə necə demək traktovka?
 
-Ə z im. Hələ traktorlaşdırmaq.
+Əzim. Hələ traktorlaşdırmaq.
 
 **Əsəd**. Yox, ada, avtomobilləşdirmək, ya da parovozlaşdırmaq.
 
-Ə zi m. Get, ada, malçişka! Nakonse konsev mən yüz dənə sizin
+Əzim. Get, ada, malçişka! Nakonse konsev mən yüz dənə sizin
 
 kimi malçişkalara dərs verərəm.
 
@@ -452,7 +452,7 @@ Akif. Vaxsey, Əhməd gəldi.
 
 **Əhməd**. Yahu, bu nə?
 
-**Cəfər**. Ə h m ə d, doğrusu, pulumuz yoxdur.
+**Cəfər**. Əhməd, doğrusu, pulumuz yoxdur.
 
 Ca vadlı. Özümüz də ac.
 
@@ -476,7 +476,7 @@ Ca vadlı. Özümüz də ac.
 
 **Əsəd** Əyyubi. Durunuz hələ sizə bir şiir oxuyayım. O divar, o divar, o divarın dibində...
 
-Ə z im. Ac qarına bizim üçün çargah oxuyacaqdır.
+Əzim. Ac qarına bizim üçün çargah oxuyacaqdır.
 
 Ca vadlı. Olmaz ki, sonra oxuyasan?
 
@@ -497,11 +497,11 @@ Akif (qaçaraq gəlir). Xəbəriniz yoxdur ki?.. (Əhmədi görüncə birdən s�
 
 **Əhməd**. Nerəyə böylə?
 
-**Qədir**. Ə h m ə d, cümə axşamıdır, saat ikidə kontor bağlanır.
+**Qədir**. Əhməd, cümə axşamıdır, saat ikidə kontor bağlanır.
 
 Ca vadlı. Hələ ikiyə 10 dəqiqə vardır ki!
 
-**Qədir**. Ə h m ə d, pul yoxdur, indi sinkoqrafiya da pul üçün gələcək. Ona görə bir az tez gedirik.
+**Qədir**. Əhməd, pul yoxdur, indi sinkoqrafiya da pul üçün gələcək. Ona görə bir az tez gedirik.
 
 **Mahmud**. Onsuz da kassada bir köpük də yoxdur. Oğlumun canı üçün ki...
 
@@ -509,11 +509,11 @@ Ca vadlı. Hələ ikiyə 10 dəqiqə vardır ki!
 
 **Hidayət**. Cəmisi yalvar-yaxar üç yüz manat pul qopara bilmişəm.
 
-**Qədir**. Ə h m ə d, hələ tutaq ki, var. Sinkoqrafiyaya pul verməmişik. Tipoqrafiya qalıb, ayın on səkkizinə də vekselim vardır.
+**Qədir**. Əhməd, hələ tutaq ki, var. Sinkoqrafiyaya pul verməmişik. Tipoqrafiya qalıb, ayın on səkkizinə də vekselim vardır.
 
 **Əhməd**. Gör, ada, ayın on səkkizinə hələ altı gün var. Çortovoy materi! Ver pojalusta bunlara pul!..
 
-**Qədir**. Ə h m ə d, telefonların pulu qalıb, suyu kəsiblər!...
+**Qədir**. Əhməd, telefonların pulu qalıb, suyu kəsiblər!...
 
 **Mahmud**. Siz öləsiniz, köpəy oğludur yalan deyən...
 
@@ -523,7 +523,7 @@ Ca vadlı. Hələ ikiyə 10 dəqiqə vardır ki!
 
 **Mahmud**. Gedim görüm bəlkə bir otuz manat bir təhərlən düzəldim.
 
-Ə z im. Bəs səhərdən bir köpük də yoxdur?
+Əzim. Bəs səhərdən bir köpük də yoxdur?
 
 **Mahmud**. Siz öləsiniz, atamın goru üçün ki, onu da qayınatamın pulundan verəcəyəm.
 
@@ -545,11 +545,11 @@ Akif (gəlir). Xəbəriniz yoxdur ki? Əli Əzimin balığını oğurlayıb yedi
 
 Akif (qaçır). Xəbəriniz yoxdur ki? Mahmud əlli manat pul gətirir.
 
-Ə z im. Siz öləsiniz, köpək oğludur yalan deyən, mənim 46 manat borcum var, bu günə söz vermişəm, gərək aparıb verəm.
+Əzim. Siz öləsiniz, köpək oğludur yalan deyən, mənim 46 manat borcum var, bu günə söz vermişəm, gərək aparıb verəm.
 
 Akif. Onda olmaz ki, hələ o əlli manatın hamısını verək sənə?
 
-Ə zi m. Sən səsini kəs! Sən malçişkasan. Mən sənin tayın deyiləm. Mənim oğlumun nəvəsi səndən iki yaş da böyükdür.
+Əzim. Sən səsini kəs! Sən malçişkasan. Mən sənin tayın deyiləm. Mənim oğlumun nəvəsi səndən iki yaş da böyükdür.
 
 Məmmədə li. Ada, genə nə vurhavurdur?
 

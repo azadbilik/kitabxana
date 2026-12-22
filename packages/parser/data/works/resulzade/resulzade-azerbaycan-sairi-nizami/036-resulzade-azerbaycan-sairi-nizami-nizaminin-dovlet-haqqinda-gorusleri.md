@@ -18,7 +18,7 @@ Zalımlara dövlət candan düşmandır.
 Samanlığa eşşək düşərsə nagah,
 Deməm yazıq eşşək, samana eyvah!
 
-N i z a m i
+Nizami
 
 Fərdi cəmiyyət üçün çalışmağa borclu bilən Nizaminin dövləti təmsil edən hökmdarlara verdiyi tələbləri də gözdən keçirmək lazımdır.
 

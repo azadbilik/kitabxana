@@ -13,25 +13,25 @@ sourceNote: >-
 status: DRAFT
 ---
 **I deyişmə**
-Ş i r v a n l ı D o s t u
+Şirvanlı Dostu
 Səndən xəbər alım, Aşıq Qurbani,
 O necə dəryadı – abi-zəmhəri?
 Xitab oldu, ərşdən, kürşdən yerişdi,
 O nədir ki, bu dünyanın gövhəri?
 
-Q u r b a n i
+Qurbani
 Al cavabın deyim, məndə qalmasın,
 Elm dəryasıdı – abi-zəmhəri.
 Xitab oldu, ərşdən, kürşdən yerişdi,
 Dörd kitabdı bu dünyanın gövhəri.
 
-Ş i r v a n l ı D o s t u
+Şirvanlı Dostu
 O nədir ki, olmaz onun çarası,
 O nədir ki, heç tutulmaz yarası?
 O kim idi, uzaq düşdü arası,
 Torpağına qatdılar müşk-ənbəri?
 
-Q u r b a n i
+Qurbani
 O – ölümdü, olmaz onun çarası,
 O – pis sözdü, heç tutulmaz yarası.
 Şəddad idi, uzaq düşdü arası,

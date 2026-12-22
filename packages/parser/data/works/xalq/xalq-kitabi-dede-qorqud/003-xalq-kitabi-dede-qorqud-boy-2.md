@@ -285,7 +285,7 @@ Daş Oğuz bəgləriylə Dəli Dondar sağdan dəpdi. Cılasun
 yigitlərlə Qaragünə oğlı Dəli Budaq soldan dəpdi. İç Oğuz bəgləriylə Qazan dopa dəpdi, Şökli Məlikə həvala oldı, Şökli Məliki bögürdübəni atdan yerə saldı, ğafillücə qara başın alub kəsdi, qaxışdın alca qanın yer yüzinə dökdi. Sağ tərəfdə Qara Tükən Məlikə Qıyan Selcük oğlı Dəli Dondar qarşu gəldi. Sağ yanını qılıcladı, yerə saldı. Sol tərəfdə Buğacıq Məlikə Qaragünə oğlı Dəli Budaq qarşu gəldi. Altı bərli gürz ilə dəpəsinə qatı tuta urdı. Dünya-aləm gözinə qaranu oldı. At boynın qucaqladı, yerə düşdi.
 Qazan bəgün qardaşı kafirin tuğıyla sancağı qılıcladı, yerə saldı. Dərələrdə, dəpələrdə kafirə qırğun girdi, leşinə quzğun üşdi. On iki bin kafir qılıcdan keçdi. Beş yüz Oğuz yigitləri şəhid oldı. Qaçanını Qazan bəg qomadı, aman deyəni öldürmədi. Qalın Oğuz bəgləri toyum oldı.
 Qazan bəg ordısmı, oğlanım-uşağını, xəzinəsini aldı, gerü döndi altun taxtında. Yenə evini dikdi. Qaracıq çobanı
-§ S e h -
+§ Seh -
 
 əmiraxur eylədi. Yedi gün, yedi gecə yimə-içmə oldı. Qırq baş qul, qırq qımaq oğlı Uruz başına azad eylədi. Cılasun qoç yigitlərə qalaba ölkə verdi; şalvar, cübbə, çuqa verdi.
 Dədəm Qorqut gəlübən boy boyladı, soy soyladı. Bu oğuznaməyi düzdi-qoşdı, böylə dedi:

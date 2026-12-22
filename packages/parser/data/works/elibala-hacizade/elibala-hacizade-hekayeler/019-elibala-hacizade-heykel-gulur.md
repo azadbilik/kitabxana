@@ -81,7 +81,7 @@ Zərifə darıxdı, kitab rəfinə yaxınlaşdı, dolabdan göy cildli bir kitab
 
 Sən mənim heykəlimi düzəldirdin. Yox, Zərifə, zəhmət çəkmə. O daş heykəli sındır, parçala. Aramızda nə olubsa hamısını unut, elə bil heç bir-birimizi tanımırıq. Yaxşımı?
 
-T ə y y a r
+Təyyar
 
 Zərifənin gözləri yaşardı. Əlləri boşaldı, kitab sinəsinin üstünə düşdü. O, öz oxuduquna inanmadı, kitabı qaldırdı, bir də açıb oxudu. Yox, o yazmışdı, öz əlilə yazmışdı. Özü də görünür uzun müddət götür-qoy eləyəndən sonra yazmışdı.
 

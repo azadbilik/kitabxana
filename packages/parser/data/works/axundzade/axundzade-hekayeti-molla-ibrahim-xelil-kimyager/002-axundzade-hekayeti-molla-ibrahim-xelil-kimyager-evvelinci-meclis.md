@@ -44,7 +44,7 @@ Səfərbəy mülkədar: Min manat da mənim üçün al, kəndim girov olsun.
 
 Hacı Nuru şair: (bimövqe cibindən bir kağız çıxarmış) Həzərat, bir yaxşı əhvalat, yəni avar ləzgisi altmış il bundan əqdəm Xanbutayın sərkərdəliyi ilə Nuxunu gəlib çapdığını nəzm etmişəm. Hələ bir qulaq asın, onu oxuyum, görün bu keyfiyyəti necə bəlağət və fəsahətlə bəyan etmişəm.
 
-A ğ a Z a m a n h ə k i m: Eh, Hacı Nuru, bu məclis nə şeyr məclisidir. Ağzımızda söz danışırıq, məsləhət edirik, bu da gəldi ki, mən altmış il bundan əvvəl olan keifiyyəti nəzm etmişəm. Ləzgi belə gəldi, belə getdi, bizə nə və bunun bizə nə faydası var?
+Ağa Zaman həkim: Eh, Hacı Nuru, bu məclis nə şeyr məclisidir. Ağzımızda söz danışırıq, məsləhət edirik, bu da gəldi ki, mən altmış il bundan əvvəl olan keifiyyəti nəzm etmişəm. Ləzgi belə gəldi, belə getdi, bizə nə və bunun bizə nə faydası var?
 
 Hacı Nuru şair: (incimiş) Necə nə faydası var? Görərsiniz ki, o vaxt ləzgilər nə işlər sizin
 babalarınızın başına gətiriblər, nə birəhmlik onların haqqında ediblər. Keçmiş güzarişatı

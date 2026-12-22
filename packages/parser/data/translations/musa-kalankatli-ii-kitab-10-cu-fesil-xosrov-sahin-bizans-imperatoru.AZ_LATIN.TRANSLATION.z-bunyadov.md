@@ -45,7 +45,7 @@ Bütün bunları eşidib görən çarlar qəzəblənib qeyzə gəldilər. Onlar 
 
 ---
 
-<sup>1</sup> M i l – 7420 metr.
+<sup>1</sup> Mil – 7420 metr.
 
 <sup>2</sup> Bax: İncil. Xuruc, XIV.
 

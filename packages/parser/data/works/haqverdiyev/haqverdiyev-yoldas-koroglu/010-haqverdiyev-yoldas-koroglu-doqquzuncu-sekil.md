@@ -75,7 +75,7 @@ Yaşa şuram, yaşa şuram, çox yaşa!
 
 **Hacı Bayram**. Uzaq yerlərdə idim, oğul. (Zurna səsi yaxınlaşır.) Pah, pah, tamam kənd gəlir: arvadlar, kişilər, qızlar, oğlanlar... O qabaqda gələn Salman deyilmi?
 
-**Qarovulçu**. Necə S a l m a n?
+**Qarovulçu**. Necə Salman?
 
 **Hacı Bayram**. Kor İsrafilin oğlu.
 

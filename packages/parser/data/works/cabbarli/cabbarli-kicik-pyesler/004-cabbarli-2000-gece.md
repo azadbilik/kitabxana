@@ -50,7 +50,7 @@ Allahverdi. Axşam vaxtı genə işə düşdük də...
 
 **Süleyman**. Mənim xəbərim yoxdur.
 
-Əl iağa. Di yaxşı, indi ki, elədir, dur buradan!.. (Oturub oxumağa başlayır.) “Çan Kay-şi öz hərəkətlərində hər kəsdən yardım görə bilərsə, ümumi çaynik ağası olan Əliağanın deyinməsindən qorxmayacaqdır...” Ada, bu nədir? Xanım! (Xan ı m danışmır.) Ay Xanım?.. (Xanım birdən diksinərək, kağıza baxır.) Nə yazılıb
+Əl iağa. Di yaxşı, indi ki, elədir, dur buradan!.. (Oturub oxumağa başlayır.) “Çan Kay-şi öz hərəkətlərində hər kəsdən yardım görə bilərsə, ümumi çaynik ağası olan Əliağanın deyinməsindən qorxmayacaqdır...” Ada, bu nədir? Xanım! (Xanım danışmır.) Ay Xanım?.. (Xanım birdən diksinərək, kağıza baxır.) Nə yazılıb
 
 *orada?..*
 
@@ -160,7 +160,7 @@ Məmmədə li (telefonu alaraq). 24-24! Cəfər, tez mətbəəyə gəl, Əbdülr
 
 **Əhməd**. Çağır pojalusta Yaqubu!
 
-Ə l ia ğ a (telefona gedərək). Yağub! Fatma! Yağub evdə... necə?..
+Əliağa (telefona gedərək). Yağub! Fatma! Yağub evdə... necə?..
 
 Hamama gedib. (Telefonu asaraq) Buyur da! Bu da burada hamama gedib.
 
@@ -261,7 +261,7 @@ Cavad. Necə, özüm ölüm sancılanmışdım, ölürdüm, yarımca şüşə ar
 
 **Əhməd**. Çortovoy materi! Biri yatır yuxuya qalır, biri sancılanır.
 
-**Cavad**. Ə h m ə d, sən mənə material ver, hamıdan qabaq qurtarmasam, əllərimi kəsərəm.
+**Cavad**. Əhməd, sən mənə material ver, hamıdan qabaq qurtarmasam, əllərimi kəsərəm.
 
 **Məmmədəli**. Di yaxşı, başla teleqrafları.
 
@@ -308,7 +308,7 @@ Aha! Budur, Mirzətağı burada. Bəs dedilər Mirzətağı itib?!
 
 *Münəvvər Xanım içəri girib, səsi eşidilmədən başı ilə salam verir.*
 
-**Əlipaşa**. X a n ı m, deyəsən siz də bu gecə mənim kimi yol azmışsınız?
+**Əlipaşa**. Xanım, deyəsən siz də bu gecə mənim kimi yol azmışsınız?
 
 **Münəvvər Xanım**. Heç yadımda olmamış. Mən elə bilmişəm bu gecə mənəm.
 

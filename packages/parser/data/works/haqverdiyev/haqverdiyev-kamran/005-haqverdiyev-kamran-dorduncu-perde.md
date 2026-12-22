@@ -182,7 +182,7 @@ status: DRAFT
 
 **Məşşatə**. Ay xanımlar, bura müctəhid evidir. Burada çalmaq, oynamaq haramdır. Mən gəlinə ziynət vururam, siz də yığılın bir mahnı düzəldin.
 
-**Qızlar**, q a d ı n l a r (səs-səsə verib oxuyurlar)
+**Qızlar**, qadınlar (səs-səsə verib oxuyurlar)
 
 Gəlin, qızlar, sürmə çəkin gözünə,
 
@@ -226,12 +226,12 @@ Ay qız, sənin toyun mübarək olsun. (İki dəfə)
 
 Gövhərtac (hövlnak). Kamran!
 
-Müc təh i d (daxil olur. Gövhərtac qalxıb, üzünü örtmüş, ona təzim edir). Ay qız, sən bu evə xoş gəlibsən. Bu ev sənə peşkəş.
+Müctəhid (daxil olur. Gövhərtac qalxıb, üzünü örtmüş, ona təzim edir). Ay qız, sən bu evə xoş gəlibsən. Bu ev sənə peşkəş.
 
 *Gövhərtac baş əyir. Müctəhid əbasını açıb divardan asır, əmmaməni çıxarıb*
 *kənara qoyduqda Gövhərtac şəkkə düşüb bir kənara qısılır.*
 
-Müc təh i d. Ay qız, bir üzünü mənə göstər görüm, tərifə layiqsənmi? (Gövhərtac bərk üzünü tutur.) Allahümmə rəzəqna şənnətən, lətifətən, vəchətən və zəvvicna minəl huril-eyn! (Bunu deyib qızı qucaqlamaq istəyir.
+Müctəhid. Ay qız, bir üzünü mənə göstər görüm, tərifə layiqsənmi? (Gövhərtac bərk üzünü tutur.) Allahümmə rəzəqna şənnətən, lətifətən, vəchətən və zəvvicna minəl huril-eyn! (Bunu deyib qızı qucaqlamaq istəyir.
 
 **Gövhərtac** onu döşündən itələyir. Müctəhid yıxılıb, bir də durub qıza hücum edəndə qız qışqırıb yıxılır. Arvadlar qışqırtıya yüyürürlər.) Götürün qoyun çarpayının üstünə, qız uşağıdır, qorxudan qışqırdı, İndi ayılar. (Gövhərtacı götürüb çarpayının üstünə uzadırlar.)
 

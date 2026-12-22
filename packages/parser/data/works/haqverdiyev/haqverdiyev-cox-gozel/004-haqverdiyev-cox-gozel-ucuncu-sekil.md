@@ -15,7 +15,7 @@ status: DRAFT
 
 Zeynal. Əmiraslan, Simon olmasaydı, İndi biz yığılıb başımıza döyüb “yoldaş vay” deyə ağlayırdıq.
 
-Əh ə d. Simon yaxşı yoldaşdır. O istəyir ki, ona hər bəla toxunsun, amma yoldaşına heç bir şey olmasın.
+Əhəd. Simon yaxşı yoldaşdır. O istəyir ki, ona hər bəla toxunsun, amma yoldaşına heç bir şey olmasın.
 
 **Əmiraslan**. Simon çox sağ olsun, məni təzədən dirildib anama verdi.
 
@@ -25,15 +25,15 @@ Zeynal, Əhməd, Əmiraslan. Bundan böyük nə iş ola bilər!
 
 **Simon**. Mən öz yoldaşlıq borcumu yerinə yetirmişəm. Yoldaş yoldaşının yolunda canından keçməsə, onun qiyməti bir qəpikdir.
 
-Əh ə d. Sağ olsun Simon!
+Əhəd. Sağ olsun Simon!
 
 **Zeynal** (Simona). Gözəl söz dedin, yoldaşlıqda belə olmaq gərək.
 
-Əh ə d. Simon, səndən bir söz soruşum. Necə bilirsən, suya batan sən olsaydın, Əmiraslan canından keçib özünü sənin dalınca suya atardımı?
+Əhəd. Simon, səndən bir söz soruşum. Necə bilirsən, suya batan sən olsaydın, Əmiraslan canından keçib özünü sənin dalınca suya atardımı?
 
 **Əmiraslan** (Əhədə). Bu nə sualdır? Mənim gözümün qabağında yoldaşım suya batsın, mən də oturub tamaşa eləyim?
 
-Əh ə d. Bilirəm, zarafatla soruşdum.
+Əhəd. Bilirəm, zarafatla soruşdum.
 
 Simon. Bir dəfə mən tramvaydan yıxılmışdım. Ayağım çıxmışdı.
 

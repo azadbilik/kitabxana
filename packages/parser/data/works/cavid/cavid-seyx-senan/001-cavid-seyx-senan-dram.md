@@ -19,7 +19,7 @@ Zəhra – Şeyx Kəbirin qızı.
 Əzra – Zəhranın rəfiqəsi, Şeyx Əbuzərin qızı.
 Şeyx Sən’an – otuz yaşında, xoşsima bir tələbə.
 Şeyx Hadi
-Ş e y x  S ə d r a – Şeyx Sən’anın yaqın arqadaşları. Əbülüla
+Şeyx  Sədra – Şeyx Sən’anın yaqın arqadaşları. Əbülüla
 Şeyx Mərvan – təkgözlü, orta yaşlı bir şəxs.
 Şeyx Nəim – Şeyx Mərvanın məsləkdaşı.
 Şeyx Əbülləhyə orta yaşlı, iki zahidməslək arqadaş. Fəqət Əbdülləhyə Şeyx Cəfər nin saqalı aşırı dərəcədə uzundur.
@@ -31,8 +31,8 @@ Xumar (Tamara) – olduqca gözəl və mə’sum ruhlu bir gürcü qızı.
 Nina – Xumarın rəfiqəsi.
 Anton – şıq dəliqanlı.
 Simon – şıq dəliqanlı.
-P l a t o n – Xumarın babası.
+Platon – Xumarın babası.
 Serğo – Platonun xidmətçisi.
 Papas – sağlam vücudlu, mühib simalı bir keşiş.
-S a i r  d ə l i q a n l ı l a r , q ı z l a r  və ço c u q l a r ...
-Ş e y x l ə r və m ü r i d l ə r – ərəb qiyafətində; gürcülər isə əski gürcü qiyafətindədirlər.
+Sair  dəliqanlılar , qızlar  və çocuqlar ...
+Şeyxlər və müridlər – ərəb qiyafətində; gürcülər isə əski gürcü qiyafətindədirlər.

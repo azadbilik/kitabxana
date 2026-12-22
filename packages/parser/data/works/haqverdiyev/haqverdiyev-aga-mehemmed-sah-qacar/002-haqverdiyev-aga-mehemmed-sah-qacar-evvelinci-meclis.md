@@ -113,7 +113,7 @@ Mürtəzaqulu xan (uca yerdən baxır.) Afərin, Qacar igidləri! Hər biri bir 
 
 **Mürtəzaquluxan**. Tez ol, de görüm, nə xəbər gətiribsən?
 
-**Qasid**. Xan, Q u r b a n ın olum, nəfəsim gəlmir, belə Ağa Məhəmməd xan, Ağa Məhəmməd xan!..
+**Qasid**. Xan, Qurbanın olum, nəfəsim gəlmir, belə Ağa Məhəmməd xan, Ağa Məhəmməd xan!..
 
 **Mürtəzaquluxan**. Nə olub? Ağa Məhəmməd xanı öldürüblər nədir, de görüm?
 

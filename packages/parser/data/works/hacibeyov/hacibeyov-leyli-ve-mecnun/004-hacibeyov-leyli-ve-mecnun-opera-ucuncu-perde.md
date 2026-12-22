@@ -13,13 +13,13 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Leyli%20v%C9%99%20M%C9%99cnun%20(opera)%2F%C3%9C%C3%A7%C3%BCnc%C3%BC%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-Vaqe olur bir m e ş ə d ə , sübh açılmağa yavuqdur; səhnədə əvvəl heç kəs yoxdur; ətrafda bir dağ görünür, musiqi bayatı-Şiraz başlayır; bir qədər sonra M ə c n u n dəli sifətində çıxır, başıaçıq, ayaqyalın və s.
+Vaqe olur bir meşədə , sübh açılmağa yavuqdur; səhnədə əvvəl heç kəs yoxdur; ətrafda bir dağ görünür, musiqi bayatı-Şiraz başlayır; bir qədər sonra Məcnun dəli sifətində çıxır, başıaçıq, ayaqyalın və s.
 
 (oxuyur).
 
-(M u s i q i)
+(Musiqi)
 
-M ə c n u n--
+Məcnun--
 
 Fəzayi-eşqi ta gördüm, səlahi-əqldən durəm,
 Məni rüsva görüb, eyb etmə, ey naseh ki, məzurəm.
@@ -30,11 +30,11 @@ Mənu səhrayi-vəhşət mənzil etməm afiyət güncün,
 Bəlayi-eşqü dərdi-dust tərkin qılmazam, zahid,
 Məni rəyimlə sanmın, eşq sultaninə məmurəm.
 
-(M ə c n u n oxuduqca dağ tərəfindən əks-səda gəlir.)
+(Məcnun oxuduqca dağ tərəfindən əks-səda gəlir.)
 
-(M u s i q i: bayatı-kürd)
+(Musiqi: bayatı-kürd)
 
-(M ə c n u n dağa üz tutub oxuyur.)
+(Məcnun dağa üz tutub oxuyur.)
 
 Ey guşənişini-pakdamən!
 Suzi-cikərimdən oldun agah,
@@ -43,9 +43,9 @@ Sənsən mənə həmdəmü müvafiq,
 Birdəm qoşalım səda sədayə,
 Gəl ağlayalım bu macərayə.
 
-(M u s i q i)
+(Musiqi)
 
-Q ı z l a r (pərdə dalından)--
+Qızlar (pərdə dalından)--
 
 Bu gələn yara bənzər,
 Telləri qara bənzər.
@@ -59,13 +59,13 @@ Gül açılıb, bülbül oxur,
 Gül açılıb, bülbül oxur,
 Gul açılıb, bulbul oxur!…
 
-(M ə c n u n L e y l i n i və L e y l i M ə c n u n u görüb, bir-birinin üstünə yüyürüb bərk qucaqlaşırlar. Bir-iki saniyə sonra işıq keçir, qaranlıqda q i z l a r L e y l i n i aparırlar, M ə c n u n tək qalır).
+(Məcnun Leylini və Leyli Məcnunu görüb, bir-birinin üstünə yüyürüb bərk qucaqlaşırlar. Bir-iki saniyə sonra işıq keçir, qaranlıqda q i z l a r L e y l i n i aparırlar, Məcnuntək qalır).
 
-(M u s i q i: rast)
+(Musiqi: rast)
 
-(M ə c n u n u n a t a s ı n ı n səsi gəlir və sonra özü də səhnəyə çıxır və M ə c n u n u tapır).
+(Məcnunun atasının səsi gəlir və sonra özü də səhnəyə çıxır və Məcnunu tapır).
 
-M ə c n u n u n a t a s ı--
+Məcnunun atası--
 
 Ey cövhəri-canımın həvası,
 Ey dideyi-bəxtimin ziyası!
@@ -78,7 +78,7 @@ Vəhşilər ilə nədir bu birlik?
 Rəhm et məni-zarü namuradə,
 Qoyma bu məşəqqətü bəladə.
 
-M ə c n u n--
+Məcnun--
 
 Söylə görüm, ey mənə verən pənd,
 Danayi-süxən və ru xirədmənd.
@@ -89,11 +89,11 @@ Biganəsən, aşina deyilsən.
 Mən böylə kəlamə tutmazam guş,
 Leyli sözü söylə, yoxsa xamuş!
 
-(Bu halda bir neçə ərəb gəlib keçərkən bu macəranı görüb, M ə c n u n u n a t a s ı n d a n soruşurlar).
+(Bu halda bir neçə ərəb gəlib keçərkən bu macəranı görüb, Məcnunun atasından soruşurlar).
 
-(M u s i q i; təsnif)
+(Musiqi; təsnif)
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Söylə bir görək, ərəb, bu cavan nədən xəstə, (2 dəfə)
 Bəlkə bizdə bu dərdin davası tapıla kaş….
@@ -102,9 +102,9 @@ Ey, biz də dünya görmüş adamız, (2 dəfə)
 Xəstələrə dava edəriz.
 İnsan başına ələni bilmək gərək. (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
-M ə c n u n u n a t a s ı--
+Məcnunun atası--
 
 Allahın bəndələri, bu mənim fərzəndimdir, (2 dəfə)
 Eşqdir bunun dərdi, olub bir qıza aşiq,
@@ -113,9 +113,9 @@ Ey, hər təbibə getdim, söylədim,
 Dərdi-eşqə əlac istədim.
 Min cürə dəva verdilər, kar etmədi…. (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Ey pir, bunun dərdinə əlac bircə şey var, (2 dəfə)
 Kəbəyə aparasan, həcəri görə bəlkə.
@@ -125,9 +125,9 @@ Ey, səcdə qılsın Kəbəyə oğlan, (2 dəfə)
 Sən də üz tut dərgahi-ilahə,
 Qılgilən münacat, dilə bir əlac. (2 dəfə)
 
-(M u s i q i: əraq)
+(Musiqi: əraq)
 
-M ə c n u n--
+Məcnun--
 
 Eşq dərdi, ey müalic, qabili-dərman deyil!
 Cövhərindən eyləmək cismi cida asan deyil!
@@ -136,9 +136,9 @@ Eşq məsti vaqifi-keyfiyyəti-dövran deyil!
 Canı canan ittihadi fariq eylər cismdən,
 Cismdən agah olan can vasili-canan deyil!
 
-(M u s i q i: heyratı; N o f ə l qoşunu ilə gəlir; bunları görüb oxuyur.)
+(Musiqi: heyratı; Nofəl qoşunu ilə gəlir; bunları görüb oxuyur.)
 
-N o f ə l--
+Nofəl--
 
 Ey xəstə, nədir bu çəkdiyin zəhmətü rənc,
 Viranədə zaye etdiyin dürü gənc?!
@@ -146,11 +146,11 @@ Vəhşi nə bilir sənin məqamın? (2 dəfə)
 Hal əhlisən, istə, əhli-hali etsin əlac,
 Hal əhlisən, istə, tapasan şəfa.
 
-Ə r ə b l ə r h a m ı s ı--
+Ərəblər hamısı--
 
 Bu oğlan aşiqdir
 
-(M u s i q i)
+(Musiqi)
 
 Leyli adlı bir gözələ.
 Əmma bəxti yar olmaz;
@@ -159,9 +159,9 @@ Bu da qızın eşqindən olmuş divanə, (2 dəfə)
 Əl çəkib dünyadan, ata-anadan qaçıbdır.
 Əl çəkib dünyadan, məcnun olubdur.
 
-(M u s i q i)
+(Musiqi)
 
-N o f ə l--
+Nofəl--
 
 Ey cavan, bildim dərdini sənin, bəladır,
 Əmma ümidini kəsmə, allah kərimdir.
@@ -169,11 +169,11 @@ Mən cəhd eylərəm, Leylini sənə alaram,
 Qızıl istəsələr, qızıl bəxş eylərəm.
 Yoxsa qılıncımın zoru ilə alaram.
 
-(M u s i q i)
+(Musiqi)
 
-(N o f ə l kağız yazıb göndərir.)
+(Nofəl kağız yazıb göndərir.)
 
-M ə c n u n (Kabili üstə)--
+Məcnun (Kabili üstə)--
 
 Şükr eylərəm, ey yeganeyi-əhd!
 Tədbirimə çoxlar etdilər cəhd.
@@ -182,25 +182,25 @@ Nə sud ki, məndə bəxt yoxdur.
 Bəxtim, bilirəm, mənim yamandır,
 Sud istədiyin mənə ziyandır.
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Ey Nofəl, məlumdur, səndə şücaət çoxdur,
 Əmma ki, Məcnunun bəxti, taleyi yoxdur.
 
-M ə c n u n--
+Məcnun--
 
 Bəxtim, taleyim yoxdur, bəxtim, taleyim yoxdur,
 
 Mən ki, məcnunəm.
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Məcnunin də allahdan başqa bir əlacı yox,
 Ona əlac olsa allahdan olar.
 
-(M u s i q i)
+(Musiqi)
 
-N o f ə l--
+Nofəl--
 
 Qəm çəkmə ki, mən olunca sənə qəmxar,
 Yarın, bil ki, ənqərib olur sana yar.
@@ -208,11 +208,11 @@ Yarın, bil ki, ənqərib olur sana yar.
 Sən cəhd elə ki, yar ola sənə mayil,
 Çün yar olsa mayil, kar olur asan.
 
-(M u s i q i)
+(Musiqi)
 
-(Bu vaxt L e y l i n i n a t a s ı on nəfər yaraqlı ərəblə gəlir. N o f ə l onlara deyir:)
+(Bu vaxt L e y l i n i n a t a s ı on nəfər yaraqlı ərəblə gəlir. Nofəl onlara deyir:)
 
-N o f ə l--
+Nofəl--
 
 Ey qom büləndpayə,
 Biganə olmuş aşinayə.
@@ -223,9 +223,9 @@ Simüzər verərəm,
 Əgər sözlərimi yerə salsanız, eylərəm
 Sizi şəmşirin zərbinə qurban.
 
-(M u s i q i)
+(Musiqi)
 
-L e y l i n i n a t a s ı--
+Leylinin atası--
 
 Ey hünərvər, bu cünundur,
 Bizdə cünunə qız yoxdur.
@@ -236,11 +236,11 @@ Hər nə bilsən et!
 Laf ilə qılıncdan gəl urma qıl dəm
 Kim, vardır qılınclar bizlərdə də həm.
 
-(M u s i q i)
+(Musiqi)
 
-(Qılınclarını çəkib davaya başlayırlar. M ə c n u n əlinə bir xəncər alıb N o f ə l i n qoşunlarını qırmağa başlayır. N o f ə l onu kənara çəkib deyir:)
+(Qılınclarını çəkib davaya başlayırlar. Məcnun əlinə bir xəncər alıb Nofəlin qoşunlarını qırmağa başlayır. Nofəl onu kənara çəkib deyir:)
 
-N o f ə l--
+Nofəl--
 
 Nə iş görürsən, divanə!
 Düşmənə kömək edirsən.
@@ -250,9 +250,9 @@ Xəncəri tulla,
 Mən cəhd edirəm ki, düşməni məğlub eyləyim
 Kim, Leylini alıb sənə verdirim.
 
-(M u s i q i)
+(Musiqi)
 
-M ə c n u n (Kabili üstə)--
+Məcnun (Kabili üstə)--
 
 Ey Nofəl, mən fədayi-yarəm,
 Vəslinə onun ümidvarəm,
@@ -261,9 +261,9 @@ Bəlkə ki, bulam vüsalə fürsət.
 Canım ola dust dilpəziri,
 Ya köştəsi ola, ya əsiri.
 
-(Bu vaxt L e y l i n i n a t a s ı ilə İ b n-S ə l a m gəlir; qılınclarını salıb, N o f ə l ə müraciətlə oxuyurlar:)
+(Bu vaxt Leylinin atası ilə İbn-Səlam gəlir; qılınclarını salıb, Nofələ müraciətlə oxuyurlar:)
 
-L e y l i n i n a t a s ı--
+Leylinin atası--
 
 Ey hünərvər, səndə zəfər.
 Bizə aman ver, nahaq bu xəlqi
@@ -273,9 +273,9 @@ Leyli verilib İbn-Səlamə.
 İndi razı olma iki əri olsun yarın,
 Namusa toxunan iş deyilmi bu?!
 
-(M u s i q i)
+(Musiqi)
 
-N o f ə l (əl verir)--
+Nofəl (əl verir)--
 
 Doğrudur, doğrudur, doğrudur,
 
@@ -286,17 +286,17 @@ Dəxi bəsdir cəng;
 Əvvəldən bilsəydim tökməzdim bu qədər qan,
 Məcnunə allahdan əql istərdim.
 
-(M u s i q i)
+(Musiqi)
 
-(H a m ı bir yerdə əllərini yuxarı qaldırır).
+(Hamı bir yerdə əllərini yuxarı qaldırır).
 
-H a m ı--
+Hamı--
 
 Bar, ilahi, əfv et
 Bu günahı biz bəndədən.
 Bu Məcnuni eylə
 Aşiqlikdən xilas.
 
-(M u s i q i)
+(Musiqi)
 
 PƏRDƏ

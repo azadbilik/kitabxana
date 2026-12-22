@@ -436,7 +436,7 @@ Saqiyə dilbaz ola, tənnaz ola!
 Gül sarılıb bülbülə, bülbül gülə,
 Ney coşaraq onlara dəmsaz ola!
 
-**Vəfa**, S e v d a, S ə f a
+**Vəfa**, Sevda, Səfa
 
 (hər üçü birlikdə)
 

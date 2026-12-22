@@ -25,15 +25,15 @@ status: DRAFT
 
 4. L. K r j i v i ü k i y. Antropoloqiə.
 
-5. Gd. B. T e y l o r. Antropoloqiə.
+5. Gd. B. Teylor. Antropoloqiə.
 
 6. Akad. B. A. T u r a e v. Klassiçeskiy Vostok.
 
-7. Prof. I. I. M e h a n i n o v. Xaldovedenie.
+7. Prof. I. I. Meh ani nov. Xaldovedenie.
 
-8. A v e s t a.
+8. Avesta.
 
-9. R i g v ‘ e d a
+9. R i g v ‘ eda
 
 10. M a s p e r o G a s t o n. Nistoire ancienne des reurles de Orient.
 
@@ -45,11 +45,11 @@ status: DRAFT
 
 14. D e l a p o r t e. La Mesorotamie (les civilisations babylonienne et assyrienne).
 
-15. P l a t o n. Phedre le bauquet.
+15. Platon. Phedre le bauquet.
 
-16. H e r o d o t e. Nistoire.
+16. Herodote. Nistoire.
 
-17. S t r a b o n. Geograrhie.
+17. Strabon. Geograrhie.
 
 18. X e n o p h o n. Oeuvres comrletes.
 

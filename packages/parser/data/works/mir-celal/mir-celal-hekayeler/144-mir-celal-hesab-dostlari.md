@@ -170,7 +170,7 @@ Kim idisə əlavə etdi:
 
 – Bəli, xəstəliyimiz də bir idi, müalicəsi də bir yerdə oldu.
 
-– T ə k i olsun!
+– Təki olsun!
 
 Bu söhbət əsnasında İzzət mürəbbəni vaqon pəncərəsinə qoymuşdu. Əfzəlov əlindəki kağız bükümünün yaxşı görünmədiyini hiss edib, uşağa tərəf yanaşdı:
 
@@ -202,7 +202,7 @@ Məlikzadə konduktoru çağırdı:
 
 – Onu da özünə bir dərd eləmisən, ay rəhmətliyin qızı?
 
-– Y o x , sən adam tanımaqda çox naşısan! Yaxşı adam dostun gətirdiyi peşkəşi çağırıb pravadnikə verməz. Özü də dostun gözünün qabağında!
+– Yox , sən adam tanımaqda çox naşısan! Yaxşı adam dostun gətirdiyi peşkəşi çağırıb pravadnikə verməz. Özü də dostun gözünün qabağında!
 
 – A qız, pravadnikə verəndə yəni, böyük bir iş olub? Mürəbbədir, verib ki, aç gətir, çay içək. Buna sən niyə ayrı cür məna verirsən, ay İzzət?
 

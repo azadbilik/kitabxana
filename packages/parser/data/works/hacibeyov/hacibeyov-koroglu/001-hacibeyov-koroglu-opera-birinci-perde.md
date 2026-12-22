@@ -26,12 +26,12 @@ Görmədik azadlıq üzü bir zaman,
 Bizləri əzdi bəylər,
 Əzdi xan, əzdi xan, əzdi xan. (2 dəfə)
 
-V ə l i--
+Vəli--
 
 Dönmüşdür zəmanəmiz cəhənnəmə,
 Mənim də varlığım bürünmüş qəmə.
 
-N a d i r--
+Nadir--
 
 Həsən xan dünyanı dağıdır, didir,
 Kəndləri talayır, xəlqi məhv edir.
@@ -43,73 +43,73 @@ Talanmış məmləkət, yanmış məmləkət.
 Xan bilməz insaf, insanə cəbr edər,
 Nadir, söylə görək daha nə xəbər?
 
-N a d i r--
+Nadir--
 
 Həsən xan göndərmiş öz adamların.
 
-V ə l i--
+Vəli--
 
 Öz adamların?
 
-N a d i r--
+Nadir--
 
 Allahyar kəndçinin yarmış anbarın.
 
-V ə l i--
+Vəli--
 
 Yarmış anbarın?
 
-N a d i r--
+Nadir--
 
 Tamam aparmışlar arpa, buğdasın,
 Qoyun, quzu, xoruz, toyuq, çolpasın;
 Bir şeyi yox idi bunlardan səva.
 
-X o r--
+Xor--
 
 Nə qədri zülmüdür, nə qədri cəfa.
 
-V ə l i--
+Vəli--
 
 Nə bəla gələcək görəsən yarın,
 Belə getsə işi bizim xanların.
 
-N a d i r--
+Nadir--
 
 Hər həftə başında bir xan, ya paşa.
 
-V ə l i--
+Vəli--
 
 Bir xan, ya paşa,
 
-N a d i r--
+Nadir--
 
 Qonaq gəlmiş olsa bu dağılmışa.
 
-V ə l i --
+Vəli --
 
 Bu dağılmışa,
 
-N a d i r--
+Nadir--
 
 Gedər var-yoxumuz qonaqlar üçün,
 Oğul-uşağımız qalar ac o gün,
 Bir ləzzət olmuyur əzabdan səva.
 
-X o r--
+Xor--
 
 Nə qədri zülmüdür, nə qədri cəfa.
 
-V ə l i--
+Vəli--
 
 Nə bəla gələcək görəsən yarın,
 Belə getsə işi bizim xanların.
 
-V ə l i v ə N a d i r (ikisi birlikdə)--
+Vəlivə Nadir (ikisi birlikdə)--
 
 Bizim xanlarıi, bizim xanların, bizim xanların.
 
-X o r--
+Xor--
 
 Bu gözəl təbiət, bu şən mənzərə
 Bir daha səadət verməz bizlərə,
@@ -120,7 +120,7 @@ Görmədik azadlıq üzü bir zaman,
 Bizləri əzdi bəylər,
 Əzdi xan, əzdi xan, əzdi xan. (2 dəfə)
 
-N a d i r v ə V ə l i--
+Nadir və Vəli--
 
 Həsən xan, Həsən xan,
 Həsən xanın adamları,
@@ -128,14 +128,14 @@ Həsən xan, Həsən xan,
 Həsən xanın adamları,
 Həsən xan, Həsən xan, Həsən!…
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Oğrular, quldurlar,
 Kimdə var ixtiyar,
 Xan keçən yolları tozlaya, oğrular!
 Vurun, qovun, vurun, qovun!…
 
-H ə s ə n x a n--
+Həsənxan--
 
 Qamçıdır saxlayan bu rəiyyəti,
 Qamçısız yaşamaz xanın dövləti.
@@ -145,19 +145,19 @@ Döyməsən, söyməsən, malın almasan,
 Dara çəkdirməsən dama salmasan,
 Rəiyyət bir daha xanı dinləməz.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Xanı dinləməz.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Malımın, canımın sahibi deməz.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Sahibi deməz.
 
-H ə s ə n x a n--
+Həsənxan--
 
 İstəsən xanlığı əz rəiyyəti,--
 Söyləyib atalar bu vəsiyyəti, ah!
@@ -166,41 +166,41 @@ Qamçısız yaşamaz xanın dövləti.
 Zülmə öyrənənlər sevməz mərhəmət,
 Zülmsüz yaşamaz bizim məmləkət.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Döyməsən, söyməsən, malın almasan,
 Dara çəkdirməsən, dama salmasan.
 Rəiyyət bir daha xanı dinləməz.
 
-H ə s ə n x a n --
+Həsənxan --
 
 Xanı dinləməz.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Malımın, canımın, xanısən deməz.
 
-H ə s ə n x a n --
+Həsənxan --
 
 Sahibi deməz.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 İstəsən xanlığı öz rəiyyəti,--
 Söyləyib atalar bu vəsiyyəti, bu vəsiyyəti.
 
-H ə s ə n x a n--
+Həsənxan--
 
 İbrahim xan, yügür bu saətdəİlxını hazır etdir əlbəttə.
 İlxıdan bir at gərək seçəsən,
 Söyləsin aləm afərin, əhsən!
 Görməmiş olsun oylə at insan.
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Bu saət edərəm sərəncam.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Xanların xanıyam, böyük bir xan,
 Yeddi min kəndə eylərəm fərman.
@@ -208,38 +208,38 @@ Yeddi min kəndə eylərəm fərman.
 Səltənət qurmuşam, varım hədsiz,
 Səltənət qurmuşam, varım hədsiz!
 
-X o r--
+Xor--
 
 İlxı qaçdı otlağa!
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 İlxıdan qalmadı burda bir nişan,
 Qalmış yerində beş-on cüt qulan,
 İlxıçı ilxını sürdü otlağa.
 Böyük cəza lazım o cür alçağa.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Qəsdən bunu etmiş ol haramzada.
 
-H ə m z ə b ə y--
+Həmzəbəy--
 
 Qəsdən bunu etmiş ol haramzada. (2 dəfə)
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Qəsdən etmiş bunu ol haramzada.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Gətirin hüzura!
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Bu saət, qurban!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Məlunun qətlinə verərəm fərman.
 İlxıdan ayrılmış beş-on cüt qulan,
@@ -247,14 +247,14 @@ Etina etmərəm bunlara, inan.
 Oylə at istərəm bilinsin zatı,
 Ya Dağıstan atı, ya ərəb atı.
 
-Qoca A l ı n ı gətirirlər.
+Qoca Alını gətirirlər.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Söylə, qoca məlun, bu nə, bu nə, bu nə hilədir?
 İlxını sürməkdə məqsədin nədir?
 
-A l ı--
+Alı--
 
 Ortada yox idi heç bir məqsədim,
 Mən xana bir xidmət etmək istədim.
@@ -262,13 +262,13 @@ Nə qədər cins at var seçdim, saxladım,
 Vallahi, yoxumdur heç bir məqsədim,
 Billahi, yoxumdur heç bir məqsədim.
 
-H ə s ə n x a n--
+Həsənxan--
 
 Heç mənası yoxdur yalan, yalan, yalan sözlərin,
 Aparın, çıxarın bunun gözlərin!
 Tez olun aparın, qoymayın qala!…
 
-H ə m z ə b ə y v ə H ə s ə n x a n--
+Həmzəbəy və Həsənxan--
 
 Döyməsən, söyməsən, malın almasan,
 Dara çəkdirməsən, dama salmasan,
@@ -277,7 +277,7 @@ Malımın, canımın sahibi deməz.
 Sakitlik istəsən əz rəiyyəti,--
 Söyləyib atalar bu vəsiyyəti, bu vəsiyyəti….
 
-N i g a r--
+Nigar--
 
 Şərir Həsən xan, zalım Həsən xan
 Cəllada verdi fərman:
@@ -311,15 +311,15 @@ Ah, gəlirlər, gəlirlər,
 Gəlir igid Rövşənim.
 Hanı bəs Rövşən?
 
-R ö v ş ə n (pərdə dalından)--
+Rövşən (pərdə dalından)--
 
 Səni gordum, hey!…
 
-X o r--
+Xor--
 
 Rövşəndir, Rövşən, Rövşən!
 
-R ö v ş ə n--
+Rövşən--
 
 Səni gördüm, aşiq oldum,
 Dərdə saldın canımı.
@@ -332,7 +332,7 @@ Nədir əmrin, tacidarım, sərvərim?…
 Ah, Nigarım! Sevgili, nazlı dilbərim, sevgilim,
 Sevgilim, ayrı düşdüm səndən, gəl görüm.
 
-N i g a r--
+Nigar--
 
 Şərir Həsən xan, zalım Həsən xan
 Cəllada verdi fərman,
@@ -340,69 +340,69 @@ Dilsiz, ağızsız, fağır, günahsız
 Alını etsin qurban.
 Kor etdilər yazıq Alını.
 
-X o r--
+Xor--
 
 Yazıq Alı!
 
-N i g a r--
+Nigar--
 
 Dağıtdılar bütün malını.
 
-X o r--
+Xor--
 
 Yazıq Alı!
 
-N i g a r--
+Nigar--
 
 Nə vaxtadək zalımın zülmü görməz intiqam?!
 
-R ö v ş ə n--
+Rövşən--
 
 Ax, intiqam, ax, intiqam!…
 
-N i g a r v ə x o r--
+Nigar və xor--
 
 Gərək bu gün edək qiyam,
 Alaq o xandan intiqam!
 
-N i g a r v ə R ö v ş ə n--
+Nigar və Rövşən--
 
 Ax, intiqam, ax, intiqam!…
 
-X o r--
+Xor--
 
 Gərək bu gün edək qiyam,
 Alaq o xandan intiqam!
 
-R ö v ş ə n--
+Rövşən--
 
 Ax, intiqam, ax, intiqam!…
 
-A l ı--
+Alı--
 
 Rövşən, Rövşən!…
-H a m ı--
+Hamı--
 
 Alaq o xandan intiqam!…
 
-N i g a r v ə R ö v ş ə n--
+Nigar və Rövşən--
 
 Yazıq atam!…
 
-R ö v ş ə n--
+Rövşən--
 
 Sənin qanın yerdə qalmaz!
 
-X o r--
+Xor--
 
 Yazıq Alı kor, bədbəxt oldu,
 Bədbəxt oldu, bədbəxt!
 
-R ö v ş ə n--
+Rövşən--
 
 Görünür taxsırın varimiş əlbət.
 
-A l ı--
+Alı--
 
 Ortada yox idi heç bir məqsədim,
 Mən xana bir xidmət etmək istədim.
@@ -410,7 +410,7 @@ Nə qədər cins at var seçdim, saxladım,
 Vallahi, yoxumdu heç bir məqsədim.
 Ha, ha, ha….. (ağlayır).
 
-X o r--
+Xor--
 
 Nə qədər qulluq eyləsən,
 Yolunda canından keçsən,
@@ -418,12 +418,12 @@ Yenə də axırda səndən
 Razı qalmaz əsla nə bəy, nə xan,
 Nə paşa, nə tacir, nə əyan.
 
-A l ı--
+Alı--
 
 Oldun sən kor oğlu, (2 dəfə)
 Kor oğlu, kor oğlu, kor oğlu, kor oğlu!…
 
-R ö v ş ə n--
+Rövşən--
 
 Təngə gəldik, yox tavan,
 Əzdi bizi vəhşi xan.
@@ -442,7 +442,7 @@ Xanı məhv eyləmək, onu məhv eyləmək!
 Yoxsul xalqa nicat verəcək
 Bir əlac var isə--üsyan, üsyan!…
 
-X o r--
+Xor--
 
 Hər bir yerdən--dağdan, daşdan,
 Ormanlardan, insandan
@@ -453,32 +453,32 @@ Bəylər, xanlar, zalımlar.
 Qoy məhv olsun, qoy məhv olsun
 Qəddar, xain qatillər!
 
-R ö v ş ə n--
+Rövşən--
 
 Dağlar, daşlar, dağdaşlar arasına
 Səngərlər çəkmək,
 Ordan saldırmaq, qırmaq, yıxmaq,
 Qırmaq, yıxmaq, xanları məhv eləmək!
 
-X o r--
+Xor--
 
 Məhv olsun, məhv olsun xanlar!
 
-R ö v ş ə n v ə N i g a r--
+Rövşən və Nigar--
 
 Üsyan, üsyan!…
 Üsyandan başqa yox çarə,
 Üsyandan, başqa yox çarə, çarə!…
 
-H a m ı--
+Hamı--
 
 Üsyan, üsyan!…
 
-R ö v ş ə n v ə N i g a r--
+Rövşən və Nigar--
 
 Üsyandır son çarə!
 
-R ö v ş ə n--
+Rövşən--
 
 Mənimlə gedən gəlsin, gedək dağlara.
 Qalarsan burda, Nigarım,
@@ -489,7 +489,7 @@ Səni tezliklə xilas edərəm mən.
 Sevgilimsən.
 Mənimlə gedən gəlsin, gedək.
 
-X o r--
+Xor--
 
 Qoy rədd olsun, qoy məhv olsun,
 Xanlar, bəylər, zalımlar!

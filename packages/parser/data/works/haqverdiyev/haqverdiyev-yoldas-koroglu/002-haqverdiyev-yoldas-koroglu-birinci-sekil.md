@@ -49,7 +49,7 @@ status: DRAFT
 
 heç məndə gəzməyə hal qalmayacaqdır. Bilmirəm bu külfət necə dolanacaq?
 
-S a lma n. Qəm yemə, ata. Bir az keçər rahat olarsan. Bundan sonra sən evdə oturarsan. Mən qazanıb gətirərəm. Üç-dörd ildən sonra İmran da imraz elər, o da başlar qazanmağa, belə keçməz.
+Salman. Qəm yemə, ata. Bir az keçər rahat olarsan. Bundan sonra sən evdə oturarsan. Mən qazanıb gətirərəm. Üç-dörd ildən sonra İmran da imraz elər, o da başlar qazanmağa, belə keçməz.
 
 **İmran** (atasının xurcununu açıb baxır). Ana, atam ət də gətirib.
 
@@ -71,7 +71,7 @@ S a lma n. Qəm yemə, ata. Bir az keçər rahat olarsan. Bundan sonra sən evd�
 
 **İsrafil**. Ay bala, sən bu işləri haradan bilirsən, bəs indiyədək niyə danışmırdın?
 
-S a lma n. Açıq danışmağın vaxtı deyildi. Bizim burada xəlvət komitəmiz var, hər yerdən bizə xəbər gəlir. Bakıda adamlarımız işləyir. Bir neçə gündən sonra çıxıb, açıq-açığına söyləyib, xalqın hüququnu anladacağıq.
+Salman. Açıq danışmağın vaxtı deyildi. Bizim burada xəlvət komitəmiz var, hər yerdən bizə xəbər gəlir. Bakıda adamlarımız işləyir. Bir neçə gündən sonra çıxıb, açıq-açığına söyləyib, xalqın hüququnu anladacağıq.
 
 **Hacı Bayram** (yolla ötərkən dayanır). Ay İsrafil, yenə balalarını başına toplayıb nə söhbət eləyirsən?
 
@@ -81,7 +81,7 @@ S a lma n. Açıq danışmağın vaxtı deyildi. Bizim burada xəlvət komitəmi
 
 **Şərəf** (əlində soğan doğrayarkən, ahəstə). Səni görüm, İsrafilin gününə düşəsən, arvadın da mənim günümə, onda görərsən ki, dərdqəm nəyə deyərlər.
 
-S a lma n. Az qalıbdır, ana. Bir azdan sonra biz çəkən dərd və qəmdən o da çəkəcək.
+Salman. Az qalıbdır, ana. Bir azdan sonra biz çəkən dərd və qəmdən o da çəkəcək.
 
 **İsrafil**. Ay hacı, hər adamın dərdi özünə görə yükdür. Böyük başın böyük ağrısı olar, balaca başın da balaca ağrısı.
 
@@ -93,7 +93,7 @@ S a lma n. Az qalıbdır, ana. Bir azdan sonra biz çəkən dərd və qəmdən o
 
 **İsrafil** (oğluna). Razısanmı, ay oğul?
 
-S a lma n. Sən razı olandan sonra, mənim nə sözüm ola bilər.
+Salman. Sən razı olandan sonra, mənim nə sözüm ola bilər.
 
 **Hacı Bayram**. Onda bu günlərdə gələrsən bağlaşarıq, başlarsan işləməyə.
 
@@ -105,7 +105,7 @@ S a lma n. Sən razı olandan sonra, mənim nə sözüm ola bilər.
 
 **Hacı Bayram** (dübarə qayıdır). Bax, orada duran başı şapkalını görürsən? (Barmağı ilə göstərir.) Elə adamlardan bacardıqca uzaq qaç. Sənin ağlını başından oynadarlar. (Gedir.)
 
-S a lma n. Hacı Bayramın evinə girmək bəd olmaz. Evi yaxşı evdir, kənd idarəsinə yaxşı yarar.
+Salman. Hacı Bayramın evinə girmək bəd olmaz. Evi yaxşı evdir, kənd idarəsinə yaxşı yarar.
 
 **İsrafil**. Ay oğul, o kimi göstərdi?
 
@@ -181,7 +181,7 @@ M ir zəHəsən. Burada başa düşməməli bir şey yoxdur. Hacı Bayram üçü
 
 **Mirzə Həsən**. Bu mümkün deyil. Dəmir yolu əmələləri heç vədə buna yol verməzlər. Xülasə, yoldaşlara deginən hazırda dursunlar. İnqilab vaxtı həmişə bir qarışıqlıq gözləmək olar. Bizim kənddə də bir para dələduzlardan ara qarışdırma gözləmək olar. Kənddə asayişin pozulmasına gərək bizim yoldaşlar yol verməsinlər.
 
-S a lma n. Hazırdadırlar. Mürəxxəs olum. Bir-iki saatdan görüşərik. (Qayıdır.)
+Salman. Hazırdadırlar. Mürəxxəs olum. Bir-iki saatdan görüşərik. (Qayıdır.)
 
 **İsrafil**. Salman gedir qulluğa. Payız girənədək də məni İmran gəzdirər. Mirzə Həsənin ömrü uzun olsun. Bəlkə onun köməyi ilə zəhmətdən, əzabdan qurtaraq.
 
@@ -205,6 +205,6 @@ S a lma n. Hazırdadırlar. Mürəxxəs olum. Bir-iki saatdan görüşərik. (Qa
 
 **Şərəf**. O günü görüb, ölsəydim, dərdim olmazdı.
 
-S a lma n. Görərsən, ana, tezliklə görərsən!
+Salman. Görərsən, ana, tezliklə görərsən!
 
 *Pərdə*

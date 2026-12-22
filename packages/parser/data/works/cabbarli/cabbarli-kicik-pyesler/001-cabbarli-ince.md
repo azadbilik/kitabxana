@@ -168,7 +168,7 @@ Zeynal. Məni dünya tanıyır. Sözü bir çin söyləyərəm. Su yerinə qan a
 
 **Aslanbəy**. Odur, tək özüdür. Yoldaşları gəlməmiş.
 
-**Valentinov**. Hazırlanın! (A s l a n b ə yə) Sən də tez ol tüfəngini al, qayıt, evdə ona yaxınlaşmaq çətindir, gərək bayıra çıxmasını gözləyək.
+**Valentinov**. Hazırlanın! (Aslanbəyə) Sən də tez ol tüfəngini al, qayıt, evdə ona yaxınlaşmaq çətindir, gərək bayıra çıxmasını gözləyək.
 
 **Aslanbəy**. Bircə yaylım atılarsa, kifayətdir. Hər halda 30 güllə atılarsa, ondan biri dəyəcək. Mən də evdə uşaqlarçın yemək-filan tapşırım. O vaxtadək haman dönüb gələrəm. (Gedirkən)
 
@@ -386,7 +386,7 @@ azaddır.
 
 **Aydəmir**. Adam vurdum, onunçun.
 
-**Valentinov**. A s l a n b ə yin öldürdüyü qardaşının intiqamını almaq üçün, eləmi?
+**Valentinov**. Aslanbəyin öldürdüyü qardaşının intiqamını almaq üçün, eləmi?
 
 **Aydəmir**. Əsədbəydən soruşun, o qoy özü söyləsin.
 
@@ -515,13 +515,13 @@ Pərdə
 
 **Aslanbəy**. Daşdəmirdən çəkinmə, Aydəmir bir başqadır. O şeytan oğlu doğrudan igiddir, həm də əli itidir...
 
-**Xəlfə** (gəlir). Saqi verin... zalım oğlu S ü l e y m a nı təpəsinə qaldırıb elə çırpdı ki, bir ilə də ayılmaz.
+**Xəlfə** (gəlir). Saqi verin... zalım oğlu Süleymanı təpəsinə qaldırıb elə çırpdı ki, bir ilə də ayılmaz.
 
-**Aslanbəy**. S ü l e y m a nı yıxdımı?
+**Aslanbəy**. Süleymanı yıxdımı?
 
 **Xəlfə**. Elə yıxdı, babasının kürəyinə sarıdı.
 
-**Əsədbəy**. Hayıf, hayıf. D u r s u n dayı, qocaldın.
+**Əsədbəy**. Hayıf, hayıf. Dursun dayı, qocaldın.
 
 **Xəlfə**. And içdi ki, 5 ildir güləşdiyi olmamış... Dedi daha Aslanbəyin xətirindən keçmərəm. Süleymanı bu vaxtadək heç bir yıxan olma-
 
@@ -540,7 +540,7 @@ mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna veri
 
 **Əsədbəy**. Çox sağ ol!
 
-**Tarverdi**. Vallah, sizə qurban olum! Dedi ki, A s l a n b ə ydən başqa sizə, kasıblara bir adam yox əl tutsun. Allah onun ömrün artıq eləsin. Gərək cavan olaydım.
+**Tarverdi**. Vallah, sizə qurban olum! Dedi ki, Aslanbə ydən başqa sizə, kasıblara bir adam yox əl tutsun. Allah onun ömrün artıq eləsin. Gərək cavan olaydım.
 
 **Əsədbəy**. Eybi yoxdur, A s l a n b ə y də gətirdiyin odunları unutmaz.
 
@@ -558,7 +558,7 @@ mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna veri
 
 **Tarverdi**. Allah səni, dedi ki, yazıqlara, fəqirlərə çox görməsin.
 
-**Aslanbəy**. Qoy deməsin camaat ki, A s l a n b ə yin kasıblara bir köməyi dəyməyir. Hamısının buğdasından, iş günündən keçərəm.
+**Aslanbəy**. Qoy deməsin camaat ki, Aslanbəyin kasıblara bir köməyi dəyməyir. Hamısının buğdasından, iş günündən keçərəm.
 
 **Əsədbəy**. Tarverdinin bir gözəl də qızı var.
 
@@ -584,9 +584,9 @@ mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna veri
 
 Mələk. Keçin, keçin... arvad-uşaq bulaq üstə çıxır.
 
-**Əsədbəy**. Çox gözəl! (Ə s ə d b ə y)
+**Əsədbəy**. Çox gözəl! (Əsədbəy)
 
-**Xəlfə**. Keçin burdan, keçin, gəlin bulaq üstə gəlir. (A s l a n b ə yə) Gəlin aşaq dağ ardına, orda meydan düzəldək, qoy gəlin-qız burda çalıb oynasın.
+**Xəlfə**. Keçin burdan, keçin, gəlin bulaq üstə gəlir. (Aslanbəyə) Gəlin aşaq dağ ardına, orda meydan düzəldək, qoy gəlin-qız burda çalıb oynasın.
 
 **Aslanbəy**. Çox gözəl! (Gedirlər.)
 
@@ -626,7 +626,7 @@ Bəy intizardır bu gecə.
 *Dükan-bazardır bu gecə.*
 *Hamı gülür, əl çalır.*
 
-**Sevər**. D u r s u n dayı! Bax, sən dayan, biz oynayaq. Əl-ayağa dolaşırsan. Sonra biz durarıq, sən oynayarsan.
+**Sevər**. Dursun dayı! Bax, sən dayan, biz oynayaq. Əl-ayağa dolaşırsan. Sonra biz durarıq, sən oynayarsan.
 
 **Dursun**. Hə, yaxşı!
 
@@ -639,7 +639,7 @@ Bəy intizardır bu gecə.
 *Sənin eşqin bir odun, mənim də könlüm bir ocaq,*
 *Ver nöyüt alışdıraq, tüstüsü yox, qarəsi yox.*
 
-**İncə**. D u r s u n dayı... sus, Allah eşqinə sus!
+**İncə**. Dursun dayı... sus, Allah eşqinə sus!
 
 **Dursun**. Yaxşı, susdum.
 
@@ -692,19 +692,19 @@ Balam, ağrını alım!
 *Sən dönsən, neylim sənə?*
 *Balam ağrını alım!*
 
-**İncə**. D u r s u n dayı!
+**İncə**. Dursun dayı!
 
 **Dursun**. Nə var, dovşanım! Ay qız, ağlayırsan... yaxşı, dovşan mənəm.
 
-**İncə**. D u r s u n dayı, sən həmişə deyirsən ki, yaralı ürəkləri çox sevirsən.
+**İncə**. Dursun dayı, sən həmişə deyirsən ki, yaralı ürəkləri çox sevirsən.
 
 **Dursun**. Sevirəm, ancaq sizə nə var? Çünki qız ürəyi, sac çörəyi və yaxud xirmən kürəyi, oyan-buyan dönmək üçün yetər bir axşam küləyi.
 
-**İncə**. D u r s u n dayı, sənə dəli deyirlər. Amma mən həmişə sənin sözlərinə qulaq asıram, sən ürəkləri bilirsən.
+**İncə**. Dursun dayı, sənə dəli deyirlər. Amma mən həmişə sənin sözlərinə qulaq asıram, sən ürəkləri bilirsən.
 
 **Dursun**. Bu günlərdə göydən peyğəmbərlik kağızı gözləyirəm.
 
-**İncə**. D u r s u n dayı, sən hər şeyi bilirsən, mən yazığam, mənə kömək elə.
+**İncə**. Dursun dayı, sən hər şeyi bilirsən, mən yazığam, mənə kömək elə.
 
 **Dursun**. Halbuki ərin dövlətli, az qalıb Allahı qonaqlığa çağırsın.
 
@@ -712,7 +712,7 @@ Balam, ağrını alım!
 
 **Dursun**. 2 il bundan əvvəl o gecə yadımda idi, sonra yox...
 
-**İncə**. D u r s u n dayı, Aslan sənin qardaşın oğludur. Amma bilirəm sən və... səndən qorxmuram... Dursun dayı... bu son gündə Aydəmirin heç olmasa anasını görmək istəyirəm. Ax, Dursun dayı, yazıq könlüm!
+**İncə**. Dursun dayı, Aslan sənin qardaşın oğludur. Amma bilirəm sən və... səndən qorxmuram... Dursun dayı... bu son gündə Aydəmirin heç olmasa anasını görmək istəyirəm. Ax, Dursun dayı, yazıq könlüm!
 
 **Dursun**. Yaxşı, yaxşı, ağlama, dur getdim, dayan gəldim. (Gedir.)
 
@@ -774,7 +774,7 @@ Durna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zar
 
 **Daşdəmir**. Ay ana, gəl evə, adamın yaxşı dostu olsun, bivəfa gedər qalmaz.
 
-**İncə**. D u r s u n dayı, anlat ki, mən müqəssir deyiləm, mənim ürəyimi partlatmasınlar.
+**İncə**. Dursun dayı, anlat ki, mən müqəssir deyiləm, mənim ürəyimi partlatmasınlar.
 
 **Daşdəmir**. Müqəssir deyilsən. Əlbəttə ki, deyilsən. Bu zamanda qardaş qardaşa etibar etmir, səndə nə taqsır?
 
@@ -808,7 +808,7 @@ Durna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zar
 
 **Dursun**. Bilirsən nə var? Əgər mən Daşdəmir olsaydım, Aydəmir mənim bacımın üstündə atışıb Sibirə getsəydi, mən qoymazdım onun nişanlısını aparsınlar.
 
-**İncə**. D u r s u n dayı, o bir tək adam nə edə bilər? Onun sözünə kim baxacaqdır?
+**İncə**. Dursun dayı, o bir tək adam nə edə bilər? Onun sözünə kim baxacaqdır?
 
 **Dursun**. Sözünə heç kəs, ancaq mən söz danışmazdım.
 
@@ -824,7 +824,7 @@ Durna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zar
 
 **Dursun**. Bir ildən sonra da deyərsiniz yalandan ki, bir uşağı oldu, öldü. Onda büsbütün inanarlar.
 
-**Daşdəmir**. D u r s u n dayı, fikrin mənim beynimə batdı. Ancaq nə çarə? Mən hazıram, İncə! Sən Aydəmiri istəyirsənsə, mən onun əvəzində hər bir şeyə hazıram.
+**Daşdəmir**. Dursun dayı, fikrin mənim beynimə batdı. Ancaq nə çarə? Mən hazıram, İncə! Sən Aydəmiri istəyirsənsə, mən onun əvəzində hər bir şeyə hazıram.
 
 **İncə**. Hazırsan, bəli!..
 

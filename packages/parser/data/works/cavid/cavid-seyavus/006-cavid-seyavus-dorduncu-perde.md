@@ -17,20 +17,20 @@ status: DRAFT
 
 -Çin hüdudunda türk və çin zevqi ilə süslənmiş vali qonağı…*
 
-V a l i
+Vali
 (qalın bığlarını eşər. Barmaqlarını gur saqalı içinə daldırıb düşünür.
 İçəri girən qurt baqışlı müşavirə)
 Nə var, nə yoq?
 
-M ü ş a v i r
+Müşavir
 Vali sağ olsun, bütün
 Ölkədə bir sevinc izi var bu gün.
 
-V a l i
+Vali
 Afərin, səndəki zəka bəllidir,
 Yoqdur sənin kibi qurnaz müşavir.
 
-M ü ş a v i r
+Müşavir
 Xayır, sanma bizə uymuş cəmaət,
 Hər kəs Səyavüşə edər itaət.
 Qaçaq Altay belə fürsət bulub da
@@ -38,96 +38,96 @@ Xain asilərə edər komanda.
 Bütün qaçaqları taqmış ardına,
 Atar bizim mə’murları zindana.
 
-V a l i
+Vali
 Bilməm bu haqqı kim vermişdir ona?
 
-M ü ş a v i r
+Müşavir
 Bəlli, arqalanmış xaqan oğluna,
 Onu Səyavüşmü şımartdı, yoqsa
 Bu cür’ətlə atılmazdı ortaya.
 İsyan yatırmağa gələn bu sərsəm,
 Meydan oqur bizə, nədənsə bilməm!
 
-V a l i
+Vali
 Gəlsin, onu tatlı dilə basmalı,
 Bir səbəb bulub da həmən asmalı!..
 
-M ü ş a v i r
+Müşavir
 Xayır, asmaq doğru deyil, bir gecə
 Yataqda məhv etməlidir gizlicə.
 
 -Bu sırada silahlı zəbtiyyə mə’murları, üstü, başı yırtıq isyançı köylüləri gətirirlər. İçlərində iki qadın da bulunur. Yalnız önlərincə gələn və kinli baqışla bir tərəfdə duran gənc Yalçın təmiz geyinmişdir.*
 
-M ə’ m u r
+M ə’ mur
 Gəlin, haydi!
 (Yalçının yaqasından tutub çəkər.)
 Sən də!..
 
-Y a l ç ı n
+Yalçın
 (qızğın)
 Bıraq!..
 
-Z ə b t i y y ə m ə’ m u r u
+Z ə b t i y y ə m ə’ muru
 Azğınlar!
 
-İ s y a n ç ı l a r
+İsyançılar
 Azğın biz deyilik.
 
-M ə’ m u r
+M ə’ mur
 Ya kimdir?
 
-İ s y a n ç ı l a r
+İsyançılar
 (mə’murları göstərir)
 Onlar!
 
-V a l i
+Vali
 (qadınlara işarətlə)
 Bunlardamı isyançıdır?
 
-Y a l ç ı n
+Yalçın
 Şibhəsiz,
 Taun, vəba qarşısında həp biriz.
 
-V a l i
+Vali
 Taunmu?
 
-Y a l ç ı n
+Yalçın
 Siz taundan da uğursuz,
 Ölümdən də zalım və qorquncsunuz.
 
-V a l i
+Vali
 Bu kim?
 
-M ə’ m u r
+M ə’ mur
 Yalçın! Tazə gəlinin əri!..
 
-V a l i
+Vali
 Zəncirsiz dururmu böylə sərsəri!
 
-Y a l ç ı n
+Yalçın
 Deyil bana, zəncir yaraşır sana!
 
-V a l i
+Vali
 Söylətməyin, haydi, atın zindana!
 
-Y a l ç ı n
+Yalçın
 Vicdansız canavar!
 
-V a l i
+Vali
 Susdurun!
 
-M ə’ m u r
+M ə’ mur
 Sonra?
 
-V a l i
+Vali
 Həpsi birər-birər çəkilsin dara.
 
-Y a l ç ı n
+Yalçın
 Alçaq!
 (Valiyə)
 Yarın sən də izlərsin bizi.
 
-Z ə b t i y y ə m ə’ m u r u
+Z ə b t i y y ə m ə’ muru
 (qırbacla vurur)
 Haydi!
 (Onları aparır)
@@ -136,41 +136,41 @@ Haydi!
 Nə var? Gözlərinə bir qayğı doldu,
 Yalçının gəlini əcəb nə oldu?
 
-M ü ş a v i r
+Müşavir
 (yana baqaraq)
 İştə… Baqışları olduqca kəskin!
 
-V a l i
+Vali
 (ona yaqlaşır)
 Nədir gözlərində bu hiddət, bu kin?
 Düşün, təslim olmadıqca sən bana,
 Həsrət qalacaqdır nişanlın sana.
 
-G ə l i n
+Gəlin
 Bənim duvağımı sən deyil, ancaq
 Yalçın açmalıdır.
 
-V a l i
+Vali
 (qolundan tutar)
 Yaqın gəl!
 
-G ə l i n
+Gəlin
 (geri çəkilir, nifrətlə)
 Bıraq!
 
-M ü ş a v i r
+Müşavir
 Yavrum, hər gəlin ki, yeni köçərsə,
 Bikri ancaq nəsib olur rəisə.
 Şərəfdir bu sana, düşünsən bir az,
 Valinin diləyi hiçə sayılmaz.
 
-V a l i
+Vali
 Bu bir qanun! Hər kim boyun qaçırsa,
 Eli, əqrəbası batar həp yasa.
 Qatlandım nazına bütün bir gecə,
 Qırma bəni, yaman olur nəticə.
 
-G ə l i n
+Gəlin
 Bənim könlüm hər qülbəyə,
 Nəş’ə sərpən atəş deyil.
 Bənim aşqım hər kölgəyə
@@ -181,18 +181,18 @@ Qopdu zalım bir fırtına,
 Gənc ömrümü həsrət aldı.
 (Ağlar.)
 
-V a l i
+Vali
 İstər gül, istər ağla,
 Bana ram olmadıqca,
 Qurtulamazsın, saqın!
 Nə sən, nə də nişanlın.
 
-G ə l i n
+Gəlin
 (sərt)
 Mümkün deyil bu əsla!
 Namus deyil paçavra!
 
-V a l i
+Vali
 (bağırır)
 Tərbiyəsizlik yetər!
 (Müşavirə)
@@ -200,7 +200,7 @@ Bu pərdəyi aç, göstər!
 Bəlkə bir az uslansın.
 Açar. Uzaqda dəniz və yelkən gəmisi, bir tərəfdə dağlar, ən yaqında isə dar ağacında yüzü arqaya ağ kömləkli bir cənazə görülür.
 
-G ə l i n
+Gəlin
 (onu nişanlısı zənn edərək)
 Ah, o Yalçınmı!? Yalçın!
 Aman nədir bu dəhşət!?
@@ -208,79 +208,79 @@ Sənsiz həyata nifrət!..
 
 (Hıçqırıqlar içində bayılıb düşər.)
 
-M ə’ m u r
+M ə’ mur
 Xayır, o Yalçın deyil,
 Sənin nişanlın deyil.
 O, məhbəsdə inliyor,
 Hiçlikləri dinliyor.
 
-V a l i
+Vali
 Zavallı!.. İştə bitdi,
 Bir anda söndü, getdi.
 -Cənazəyin üzərinə bir örtü çəkirlər. Dışarıda qorqunc və gurultulu səslər eşidilir*
 
-S ə s l ə r
+Səslər
 Hanı xırsızlar bəyi?
 Yetər tüğyan etdiyi.
 Nerdə, göstərin onu,
 Gəlmiş ömrünün sonu.
 
-V a l i
+Vali
 Kimdir onlar?
 
-M ü ş a v i r
+Müşavir
 Səfillər!
 Səndən öc almaq dilər.
 
-V a l i
+Vali
 Bu azğınlıq yararmı?
 Yoqsa çıldırdılarmı?!
 
 -Türk və çinli qiyafəsində bir yığın isyançı xalq gurultu ilə içəri soqulur. Sadə geyimli Səyavüşlə Bəhram da bir tərəfdə durur. Qarayanız Altay isə qabağa gəlir.*
 
-A l t a y
+Altay
 İştə, o xain burda!
 
-İ s y a n ç ı l a r
+İsyançılar
 O düşmandır bu yurda.
 
-A l t a y
+Altay
 Həmən cəza bulmalı!
 
-İ s y a n ç ı l a r
+İsyançılar
 Bir anda məhv olmalı!
 
-V a l i
+Vali
 Azğın! Şaşırdınmı sən!?
 
-M ü ş a v i r
+Müşavir
 İştə o pək sərsəri!
 
-V a l i
+Vali
 Bu sayğısızlıq nədən!?
 
-M ü ş a v i r
+Müşavir
 O, bunların rəhbəri.
 
-A l t a y
+Altay
 Artıq yetər, səbrimiz həp tükəndi.
 
-İ s y a n ç ı l a r
+İsyançılar
 Səbrimiz həp tükəndi.
 
-A l t a y
+Altay
 Hüququmuz, namusumuz çignəndi.
 
-İ s y a n ç ı l a r
+İsyançılar
 Namusumuz çignəndi.
 
-V a l i
+Vali
 Bən ayrılmam ədalətdən, qanundan.
 
-İ s y a n ç ı l a r
+İsyançılar
 Yalan!.. Çəkilməz yalan!
 
-A l t a y
+Altay
 (əlilə göstərir)
 İştə, ədalətin dar ağacları!
 Boğazlatdın acları.
@@ -291,34 +291,34 @@ Evlər məzarə döndü.
 Vergi deyə hər gün bizi soydunuz,
 Yaman günə qoydunuz.
 
-V a l i
+Vali
 Gəlirsiz hökumət təməldən bitər.
 
-İ s y a n ç ı l a r
+İsyançılar
 Bitsin yoq olsun, yetər!
 
-B i r n ə f ə r ç i n l i
+Bir nəfər çinli
 Yetər, sandınız bu xalqı oyuncaq,
 Xalqı xırpalayır hökumət ancaq.
 
-Y a l ç ı n
+Yalçın
 İştə bən!..
 
-V a l i
+Vali
 Səni kim bıraqdı?
 
-Y a l ç ı n
+Yalçın
 (İsyançıları göstərir)
 Şaşqın!
 Səncə əyləncəmi şu yılmaz aqın?
 
-V a l i
+Vali
 Sus, bu, hökumətə qarşı isyandır!
 
-Y a l ç ı n
+Yalçın
 Sənin azğınlığın bizə əyandır.
 
-A l t a y
+Altay
 (önünə keçər, qızğın)
 Yetər çıldırdınız hökumət! – deyə,
 Evləri yıqdınız, ədalət! – deyə.
@@ -331,15 +331,15 @@ Qidasız çocuqlar ot yeyib yaşar.
 Söylə, öyündüyün ədalət bumu?
 Hökumət dediyin rəzalət bumu?
 
-V a l i
+Vali
 Kimsə böylə təhqir etməmiş bəni,
 Sən nəçisin, kimsin? Aşma həddini!
 
-A l t a y
+Altay
 Zülmətləri yaran bir şimşəyim bən,
 Doğdum məzlumların diləklərindən.
 
-V a l i
+Vali
 (qafasını sallar, acı gülüşlə)
 Bildim ki, Altaysın, bəlli şöhrətin,
 Şübhəsiz böyükdür, gücün, qüdrətin.
@@ -347,18 +347,18 @@ Bildim ki, Altaysın, bəlli şöhrətin,
 Əfsus, güvəndiyin bu sərsəmlərin
 Cümləsi isyançı, cümləsi xain.
 
-S ə y a v ü ş
+Səyavüş
 Bu adlar yaraşır ancaq Valiyə.
 
-V a l i
+Vali
 Bən kimlərə isyan etdim?
 
-S ə y a v ü ş
+Səyavüş
 Hər şeyə;
 Haqqa, ədalətə, insaniyyətə,
 Namusa, vicdana və heysiyyətə.
 
-V a l i
+Vali
 Demək sən də uyub şu xırsızlara,
 Qıymaq istiyorsun böyük sərdara.
 Türk və moğol dursun, çinlilər belə
@@ -366,47 +366,47 @@ Türk və moğol dursun, çinlilər belə
 O çinlilər ki, dün bizə əsirdi,
 Qarşımızda bu gün dodaq gəmirdi.
 
-A l t a y
+Altay
 Həpsi məzlum, ya türk olsun, ya çinli.
 
-S ə y a v ü ş
+Səyavüş
 (acı gülüşlə)
 Tilki baqışların nasıl da kinli!?
 
-V a l i
+Vali
 (sinirli)
 Qəhrəmanlıq səni məğrur etməsin,
 Qorqunc olur cəzan…
 
-S ə y a v ü ş
+Səyavüş
 Söylənmə, miskin!
 (isyançılara)
 Bağlayın qolunu, susdurun onu!
 -İsyançılar Yalçınla arqadaşının yarıbağlı qolunun zəncirini açıb Vali ilə Müşavirin qolunu bağlarlar.*
 
-Ç i n l i
+Çinli
 İştə haq bağıran haqsızın sonu!
 
-Y a l ç ı n
+Yalçın
 (Valiyə dar ağacını göstərir)
 Çoq alçaldın, şimdi sənindir sıra,
 Bir az yüksəlirsin, çəksələr dara.
 
-S ə y a v ü ş
+Səyavüş
 Xayır, saqın! Onu asmış olsalar,
 Zəhərlənir leşə qonan qarğalar.
 Bəncə layiq ona bir dəmir qəfəs,
 İbrət alsın görüb keçdikcə hər kəs.
 
-Ç i n l i
+Çinli
 Altay! Sən bu yurda yeni can verdin,
 Zülmün qaba heykəlini devirdin.
 
-Y a l ç ı n
+Yalçın
 Alqış sana, alqış doğduğun soya!
 Alqış bəslədiyin böyük duyğuya!
 
-A l t a y
+Altay
 Siz çox inlədiniz zəncir altında;
 (Valiyə işarətlə)
 O zevqi tapmalı bizim şaşqın da,
@@ -421,61 +421,61 @@ Munis olur ancaq dəmir qollara.
 Pərdə
 
     -II SƏHNƏ**
--Keçən səhnə… Aqşam üstü… Qarşıdakı pərdələr qalqmış, dar ağacı üzərinə iri fanar qonulmuş, dışarıda gözəl geyinmiş t ü r k , m o ğ o l , ç i n qızları və dəliqanlıları coşğun bir sevinclə rəqs edərlər. F i r ə n g i z nədimələri ilə bərabər iri, açıq pəncərədən onlara tamaşa eylər.*
+-Keçən səhnə… Aqşam üstü… Qarşıdakı pərdələr qalqmış, dar ağacı üzərinə iri fanar qonulmuş, dışarıda gözəl geyinmiş türk , moğol , çin qızları və dəliqanlıları coşğun bir sevinclə rəqs edərlər. Firəngiz nədimələri ilə bərabər iri, açıq pəncərədən onlara tamaşa eylər.*
 
-S ə y a v ü ş
+Səyavüş
 (gəlir)
 Gözün aydın!
 
-F i r ə n g i z
+Firəngiz
 Nə var?
 
-S ə y a v ü ş
+Səyavüş
 İştə əmcəniz!
 
-F i r ə n g i z
+Firəngiz
 Gərşivəzmi?
 (Qapıya doğru ilərilər, içəri girən Gərşivəzə.)
 Xoş gəldiniz!
 
-G ə r ş i v ə z
+Gərşivəz
 (qucaqlayıb alnından öpər)
 Firəngiz!
 
-F i r ə n g i z
+Firəngiz
 Babam niçin bizi anıb gəlmədi?
 
-G ə r ş i v ə z
+Gərşivəz
 Bu gün bayram olduğunu bilmədi,
 Zərər yoq, o gəlməz, siz gedərsiniz.
 (Ətrafı süzər)
 Nə xoş mənzərələr, nə parlaq dəniz!?
 
-S ə y a v ü ş
+Səyavüş
 Dənizsiz bir ölkə çıqılmaz qəfəs,
 Havasız bir məhbəs, alınmaz nəfəs.
 
-G ə r ş i v ə z
+Gərşivəz
 İştə həp erkəklər, yosma gəlinlər
 Daşqın sevinc ilə rəqs edib gülər.
 
-S ə y a v ü ş
+Səyavüş
 Əvət, şanlı bir gün, uğurlu bayram.
 
-F i r ə n g i z
+Firəngiz
 Xalq için qurtuluş günü – şu bayram.
 
-B ə h r a m
+Bəhram
 Bir yıl əvvəl isyan qopardı burda,
 Səyavüş tazə ruh verdi bu yurda.
 
-G ə r ş i v ə z
+Gərşivəz
 Duydum şöhrətini bütün ellərdə,
 Zəfər dastanların gəzər dillərdə.
 Mümkünsə, dinləmək istərdim əl’an
 Olub keçənləri kəndi ağzından.
 
-S ə y a v ü ş
+Səyavüş
 Bən şu yurda yeni vardığım zaman,
 Sarmışdı hər yeri aclıq və isyan.
 Xain mə’murlara cəza verildi,
@@ -483,186 +483,186 @@ Qarğaşalıq bitdi, köylər dirildi.
 Bunu görən qomşu çinlilər belə,
 Yığın-yığın əlbir oldu bizimlə.
 
-G ə r ş i v ə z
+Gərşivəz
 Aşq olsun, əzizim, böyük məharət!
 Var ol, bin yaşa, ən gözəl siyasət!
 (Əlini sıqar, şübhəli baqışla.)
 Çin xalqına çoq da inanmaq olmaz,
 Onlar siyasətdə olduqca qurnaz.
 
-S ə y a v ü ş
+Səyavüş
 Xayır, həpsi Çin xaqanından qaçan,
 Yoxsul əkinçilər…
 
-G ə r ş i v ə z
+Gərşivəz
 Hiylədir, inan!
 Onlar yabançıdır bizə, unutma!
 Hər azğını türkə bərabər tutma!
 
-S ə y a v ü ş
+Səyavüş
 (sərt və kəskin)
 Bən bu düşüncəyə qarşıyım…
 
-G ə r ş i v ə z
+Gərşivəz
 Saqın!
 Er-gec qıyar sana o məzlum aqın.
 
--Q ı z l a r yemək və şərab gətirir. Bu sırada dışarıdan gurultulu səslər eşidilir.*
+-Qızlar yemək və şərab gətirir. Bu sırada dışarıdan gurultulu səslər eşidilir.*
 
-Y a l ç ı n
+Yalçın
 Yetər, verilsin cəza,
 O vicdansız xırsıza!
 
-A l t a y
+Altay
 Xain qaçsa hər yana,
 Qurtuluş yoqdur ona.
 
--A l t a y və Y a l ç ı n camaatla bərabər yaqaladıqları V a l i və M ü ş a v i r i gətirirlər.*
+-Altay və Yalçın camaatla bərabər yaqaladıqları Vali və Müşaviri gətirirlər.*
 
-S ə y a v ü ş
+Səyavüş
 Nə olmuş?
 
-A l t a y
+Altay
 Bu alçaq həriflər dəmin
 Qaçmaq istiyormuş…
 
-Y a l ç ı n
+Yalçın
 (Valiyi üstdən aşağı süzərək)
 Zavallı miskin!
 
-S ə y a v ü ş
+Səyavüş
 Durun!
 
-A l t a y
+Altay
 Bu xainlər asılsın gərək!
 
-C a m a a t
+Camaat
 Asılsın, asılsın!
 
-A l t a y
+Altay
 (Valiyə)
 Oh, quduz köpək!
 
-V a l i
+Vali
 (Səyavüşün ayaqlarına qapanır)
 Bir yıl cəza kafi deyilmi?
 
-S ə y a v ü ş
+Səyavüş
 Asla!
 
-G ə r ş i v ə z
+Gərşivəz
 Səyavüş! Onları bana bağışla.
 
-S ə y a v ü ş
+Səyavüş
 Zalim bağışlansa daha çoq azar,
 Məzlum için qazar ən dərin məzar.
 
-G ə r ş i v ə z
+Gərşivəz
 (Səyavüşə)
 Onun cəzasını bıraq bizlərə!
 
-F i r ə n g i z
+Firəngiz
 Əmcəmin sözünü salmayın yerə!
 
-S ə y a v ü ş
+Səyavüş
 Düşün, yaralanmış kinli bir yılan
 Sağ qalırsa…
 
-Y a l ç ı n
+Yalçın
 Xayır, buna yoq imkan.
 
-A l t a y
+Altay
 (Yalçına)
 Bağlayın qolunu şu azğınların!
 
-G ə r ş i v ə z
+Gərşivəz
 Xaqan hüzuruna gedərlər yarın,
 Qanun qarşısında rəzil olurlar,
 Umulmaz, amansız cəza bulurlar.
 
-A l t a y
+Altay
 Xayır, inanmayın!
 
-F i r ə n g i z
+Firəngiz
 (Səyavüşə)
 Susdur Altayı!
 
-S ə y a v ü ş
+Səyavüş
 Haydi!
 
-Y a l ç ı n
+Yalçın
 Gəl, xaqan da bunların tayı.
 
-A l t a y
+Altay
 Səyavüş də şah nəsli, xaqan nəsli,
 Onun hər kəslə var başqa bir dili.
 
 Gedirlər.
 
-G ə r ş i v ə z
+Gərşivəz
 (Səyavüşün əlini sıqaraq)
 Var ol, xalq içində qırmadın bəni,
 Sağ bıraqmam inan öylə xaini.
 Nədimələr qədəhləri doldurur.
 
-F i r ə n g i z
+Firəngiz
 (kəndisi doldurduğu böyük qədəhi Gərşivəzə verir)
 Yorğunsunuz, gözəl şərabdan için!
 
-S ə y a v ü ş
+Səyavüş
 (nədiməyə)
 Çin elçisi nerdə, çağır da gəlsin.
 
-B i r i n c i n ə d i m ə
+Birinci nədimə
 (qapıya doğru baqır.)
 
 Gəldilər.
 
-S ə y a v ü ş
+Səyavüş
 Buyurun!
 
-Eyicə geyinmiş K ö s ə, B ə h r a m l a bərabər gəlir, otururlar.
+Eyicə geyinmiş Kösə, Bəhramla bərabər gəlir, otururlar.
 
-F i r ə n g i z
+Firəngiz
 (Gərşivəzi Kösəyə tanıtaraq)
 İştə əmcəmiz.
 
-K ö s ə
+Kösə
 (Gərşivəzə)
 Məmnun etdi bizi böylə gəlməniz.
 
-S ə y a v ü ş
+Səyavüş
 (qədəhi qaldırır)
 Var olsun Gərşivəz!..
 
-B ə h r a m
+Bəhram
 (içərək)
 Yaşa, bin yaşa!
 
-G ə r ş i v ə z
+Gərşivəz
 Çoq təşəkkür!..
 
-R ə q q a s ə girər.
+Rəqqasə girər.
 O kim?
 
-F i r ə n g i z
+Firəngiz
 (gülümsəyərək)
 Canlı bir əda!
 
-K ö s ə
+Kösə
 O, Çin sarayında eşsiz bir inci,
 Həm oynamaqda, həm səsdə birinci!
 
-G ə r ş i v ə z
+Gərşivəz
 (Firəngizə baqaraq)
 Nəş’əmizə yeni bir nəş’ə qatsın.
 
-F i r ə n g i z
+Firəngiz
 (rəqqasəyə)
 Şaqraq səsin duyğuları oynatsın.
 Gərşivəz bir də içər.
 
-R ə q q a s ə
+Rəqqasə
 (həm şarqı söylər, həm də rəqs eylər)
 Doğurdu annəm bəni matəmli bir dügündə,
 İblis ilə tanrının öpüşdüyü bir gündə.
@@ -672,191 +672,191 @@ Bən istərim hər könül bənim aşqımla dolsun,
 Kimsə bana yar deyil, ancaq əsirim olsun.
 Rəqqasə çəkilir, Gərşivəz dərin ah çəkər.
 
-S ə y a v ü ş
+Səyavüş
 "Ah" niçindir?
 
-G ə r ş i v ə z
+Gərşivəz
 Bunu o cəllada sor!
 (Əlini şiddətlə masaya vurub qalqır.)
 Xayır, bu hiç vicdanıma sığmıyor.
 
-S ə y a v ü ş
+Səyavüş
 Nə oldu?
 
-G ə r ş i v ə z
+Gərşivəz
 Hiç!..
 
-S ə y a v ü ş
+Səyavüş
 Kimə qarşıdır bu kin?
 
-F i r ə n g i z
+Firəngiz
 Vali içinmidir?
 
-G ə r ş i v ə z
+Gərşivəz
 Sormayın!
 
-S ə y a v ü ş
+Səyavüş
 Niçin?
 
-G ə r ş i v ə z
+Gərşivəz
 Çünki Vali onun yanında bir hiç!
 
-S ə y a v ü ş
+Səyavüş
 O kim? Daha qorqunc insanmı?
 
-G ə r ş i v ə z
+Gərşivəz
 Vaz keç!
 Alav dalğaları yaqar beynimi,
 Hiç bir qüvvət susduramaz kinimi.
 
-S ə y a v ü ş
+Səyavüş
 Yorğunsunuz, bir az yatın, dinlənin.
 (Yan odaya götürür.)
 
-G ə r ş i v ə z
+Gərşivəz
 (qolunu Səyavüşün boynuna keçirir)
 Bilinmədi əfsus qiymətin sənin.
 
-F i r ə n g i z
+Firəngiz
 (Bəhrama)
 Daim onda böylə gülünc hallar var,
 Bir qədəh içdimi, qiyamət qopar.
 
-B ə h r a m
+Bəhram
 Xayır, bu coşğunluq səbəbsiz deyil.
 
 Həpsi çıqar. Kösə ilə rəqqasə qalır.
 
-K ö s ə
+Kösə
 (təlaş ilə qıza yaqlaşır.)
 Tam fürsətdir! Hanı o zəhri-qatil?
 
-R ə q q a s ə
+Rəqqasə
 Yolda düşürmüşüm…
 
-K ö s ə
+Kösə
 Yalan söyləmə!
 
-R ə q q a s ə
+Rəqqasə
 (ciblərini göstərir)
 Yoqdur, inan!
 
-K ö s ə
+Kösə
 Çıqar, həzyan eyləmə!
 (Ciblərini arar və boğazını yaqalar, bu sırada Firəngiz qapı arasından görünür, dinlər.)
 
-R ə q q a s ə
+Rəqqasə
 (bükülü bir kağız çıqarır)
 Buyur! Südabənin bu hiyləsində
 Sən də məhv olursun, inan ki, bən də.
 
-K ö s ə
+Kösə
 (kağızı açar, gülərək)
 Bu bir zəhir ki, ilk öncə güldürür,
 Güldürür, güldürür, sonra öldürür.
 Səyavüşə məxsus qədəh iştə bu!
 Bizdən ona tatlı, sürəkli uyğu!..
 
-R ə q q a s ə
+Rəqqasə
 (həyəcanlı)
 Həp o, həp Südabə!..
 
-K ö s ə
+Kösə
 (dalıb gedən rəqqasənin qolundan tutar, odadan çıqarmaq istər.)
 Gəl, yetər sükut!
 
-R ə q q a s ə
+Rəqqasə
 (zəhərli qədəhi alıb yerə çırpar)
 Parçalanmalıdır bu qanlı tabut…
 
-K ö s ə
+Kösə
 (kinli)
 Səyavüşə sən dəmi aşiq oldun?
 
-R ə q q a s ə
+Rəqqasə
 Sən nəsin? İştə bir duyğusuz odun!
 
-K ö s ə
+Kösə
 (cibindən küçük bir xəncər çıqarır)
 Baq, bu xəncər daha zəhirli, kəskin!
 
-R ə q q a s ə
+Rəqqasə
 (əlindən xəncəri qapar)
 Sən canavar südiyləmi bəsləndin!?
 
-K ö s ə
+Kösə
 Xəncəri ver bana!..
 
-R ə q q a s ə
+Rəqqasə
 (ətrafa)
 Zavallı şaşqın!
 Öylə qəhrəmana qıyılmaz, saqın!
 
-K ö s ə
+Kösə
 Ver diyorum…
 (Xəncəri almaq istər.)
 
-R ə q q a s ə
+Rəqqasə
 Xayır!
 (Xəncəri arqaya atar.)
 
-K ö s ə
+Kösə
 (qızı yaqalar, boğar)
 Ver!
 
-R ə q q a s ə
+Rəqqasə
 (acı fəryad ilə)
 Bıraq, bıraq!
 
-K ö s ə
+Kösə
 Xəncəri ver, yoqsa…
 
-F i r ə n g i z
+Firəngiz
 (Xəncəri yerdən alıb Kösənin böyrünə saplar)
 Al, iştə, alçaq!
 
-K ö s ə
+Kösə
 (yıqılaraq)
 Ah, bən… ölsəm belə… sizə… aman yoq…
 
-F i r ə n g i z
+Firəngiz
 Sus!
 
-S ə y a v ü ş
+Səyavüş
 (içəridəkilərlə bərabər gəlir)
 Nə olmuş?
 
-F i r ə n g i z
+Firəngiz
 Bunda asla vicdan yoq;
 Hərif Çindən gələn elçi deyilmiş.
 
-R ə q q a s ə
+Rəqqasə
 Südabə göndərmiş, səninçin gəlmiş.
 
-S ə y a v ü ş
+Səyavüş
 Hiç şübhə yoq ki, var gizli bir səbəb.
 
-R ə q q a s ə
+Rəqqasə
 (göstərir)
 Qədəh də, xəncər də zəhərlidir həp.
 
-F i r ə n g i z
+Firəngiz
 Pozmaq istiyorkən şən həyatını,
 Firəngizdən aldı mükafatını.
 
-S ə y a v ü ş
+Səyavüş
 (rəqqasəyi süzərək)
 Bu qız da şübhəsiz yoldaşdır ona.
 
-R ə q q a s ə
+Rəqqasə
 Fəqət yoldaşlığım varmadı sona,
 Biz səni öldürməkçin gəlmişkən,
 Nədənsə həp fikrim dəyişdi birdən.
 
-S ə y a v ü ş
+Səyavüş
 Söylə, niçin dəyişdi?
 
-R ə q q a s ə
+Rəqqasə
 Hiç sormayın!
 Çırpınan qəlbimə yara vurmayın!
 Bən çocuqkən saraylara satıldım,
@@ -867,10 +867,10 @@ Fəqət məzlumlara yardımçı buldum.
 Qıymaq istiyorkən bu miskin sana.
 Mane oldum iştə!..
 
-B ə h r a m
+Bəhram
 Afərin sana!
 
-F i r ə n g i z
+Firəngiz
 Qız məhv olmuşdu bən yetişməsəydim.
 (Rəqqasəyi qucaqlar, öpər.)
 İnan, səni bütün ruhumla sevdim.
@@ -880,7 +880,7 @@ Sisli taleyimiz onunla güldü.
 
 Rəqqasəyi yan odaya aparırlar.
 
-S ə y a v ü ş
+Səyavüş
 (yanındakılara)
 Alın cənazəyi!..
 Qaldırırlar.
@@ -889,7 +889,7 @@ Cihandakı bütün kinlər, fitnələr,
 Bütün ihtiraslar olsa həp gəbə,
 Bir afət doğardı, o da Südabə!
 
-G ə r ş i v ə z
+Gərşivəz
 (dərin ah çəkər)
 Doğrusu, pək uğursuzmuş taleyin,
 Bilməm nə gündə sən cihana gəldin?
@@ -898,48 +898,48 @@ Xeyr ilə şər barışdığı andamı?
 Sanma bir Südabə azmışdır yolu,
 Əfrasiyab ondan daha qorqulu!
 
-S ə y a v ü ş
+Səyavüş
 Bən nə yapdım ona? Tühaf müəmma!?
 
-G ə r ş i v ə z
+Gərşivəz
 Diyor ki, göz tikmiş taxtü tacıma.
 
-F i r ə n g i z
+Firəngiz
 Səyavüşmü?
 
-G ə r ş i v ə z
+Gərşivəz
 Əvət!
 
-S ə y a v ü ş
+Səyavüş
 Çirkin iftira!
 
-G ə r ş i v ə z
+Gərşivəz
 Diyor: "Qarşı durur o, qanunlara"!
 
-S ə y a v ü ş
+Səyavüş
 Hanki qanunlara?
 
-G ə r ş i v ə z
+Gərşivəz
 Kim bilir!?
 
-F i r ə n g i z
+Firəngiz
 Asla!..
 Sapdığımız yoqdur qanunsuz yola.
 
-G ə r ş i v ə z
+Gərşivəz
 Xayır, bu şübhələr sıqmasın sizi,
 Yoqdur Səyavüşdə xəyanət izi.
 (Digər odaya keçər.)
 
-S ə y a v ü ş
+Səyavüş
 Gedib görmədikcə Əfrasiyabı,
 Qalqmaz ortadan bu fitnə dolabı.
 
-F i r ə n g i z
+Firəngiz
 Saqın, getmə, ona bir şübhə gəlsə,
 Yalnız sana deyil, qıyar hər kəsə.
 
-S ə y a v ü ş
+Səyavüş
 Yoq, dayanılmaz bu çirkin böhtana,
 Ən küçük bir ləkə ölümdür bana.
 (Sinirli və coşqun.)

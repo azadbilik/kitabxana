@@ -116,10 +116,10 @@ vaxt dəyişməyəcəkdir”.
 Bölümləmə və təfiləyə salma:
 Və fu’ədi /kə’ahdihi/ liSuleymə
 fə’lAtün /məfA’ilün/ fə’latun
-m ə x b u n
+məxbun
 Bi havan ləm /yəhu! və ləm/ yətəğayyar
 fə’latun /məfA’ilün/ fə’latun
-m ə x b u n
+məxbun
 
 Kəffin beyti:
 Yə ’Umayru mə tuzhiru min həvakə
@@ -129,7 +129,7 @@ Au tucinnu yustəksəru hinə yəbdu
 Bölümləmə və təfiləyə salma:
 Yə ‘Umeyru /mə tuzhiru/ min həvakə
 fA’ilAtü /müstəf’ilü/ fA’ilAtü
-m ə k 4 u f
+mək 4 u f
 Au tucinnu /yustəksəru/ hinə yəbdu
 fA’ilAtü /müstəf’ilü/ fA’ilAtün
 məkfuf /məkfuf/ səlim

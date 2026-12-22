@@ -15,135 +15,135 @@ status: DRAFT
 ---
 BİRİNCİ ŞƏKİL
 
-İsfahan şəhərində p a d ş a h ı n s a r a y ı n d a vaqe olur. Saray mümkün mərtəbədə şəşəəli döşənmişdir. P a d ş a h taxtda əyləşibdir, ə y a n l a r dəxi yanına düzülübdürlar, K ə r ə m dəxi padşahın hüzurunda ortada dayanıbdır.
+İsfahan şəhərində padşahın sarayında vaqe olur. Saray mümkün mərtəbədə şəşəəli döşənmişdir. Padşah taxtda əyləşibdir, əyanlar dəxi yanına düzülübdürlar, Kərəm dəxi padşahın hüzurunda ortada dayanıbdır.
 
-P a d ş a h (rast)--
+Padşah (rast)--
 
 Söylə görüm, oğlum, bu qədər ahə səbəb nə?
 Gündüz, gecələr ahu fəğan, nalə səbəb nə?
 Derlər səni tərsa qızına aşiq olubsan,
 Söylə görüm a … bundakı dəsgahə səbəb nə?
 
-K ə r ə m (söz ilə)--Şah baba, izn ver ki, mən öz eşq bəlamı sizə dil ilə deyil, tel ilə qandırım. Sofi, ver mənim sazımı. (Sofi saz gətirir).
-P a d ş a h--Söylə qulaq asaq!
-K ə r ə m (sazı əlinə alıb çalır)--
+Kərəm (söz ilə)--Şah baba, izn ver ki, mən öz eşq bəlamı sizə dil ilə deyil, tel ilə qandırım. Sofi, ver mənim sazımı. (Sofi saz gətirir).
+Padşah--Söylə qulaq asaq!
+Kərəm (sazı əlinə alıb çalır)--
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Keşiş bağçasında bir gözəl gördüm.
 Əqlimi başımdan aldı, nə çarə?
 Daramış zülfünü, tökmüş üzünə,
 Sərimi sevdayə saldı, nə çarə?
 
-(M u s i q i)
+(Musiqi)
 
 Mən də bildim bir keşişin qızıdır,
 Səhərdən çıxmış dan ulduzudur,
 Yuxuda gördüyüm ol özüdür,
 O, halımı bilməz isə nə çarə?
 
-(M u s i q i)
+(Musiqi)
 
 Dərdli Kərəm deyir firqətim qəti,
 Kəskindir qılıncı, yürükdür atı.
 Ol İsəvi, mən Məhəmməd hümməti,
 Həqq dininə dönməz isə nə çarə?
 
-(M u s i q i)
+(Musiqi)
 
-P a d ş a h (rast)--Sən xəzinədarım keşişin qızına aşiqsən; burada heç bir ahü-nəva etməli iş yoxdur. Sən səbr elə, mən onun qızını alıb sənə verərəm.
-Ə y a n l a r (təsnif)--
+Padşah (rast)--Sən xəzinədarım keşişin qızına aşiqsən; burada heç bir ahü-nəva etməli iş yoxdur. Sən səbr elə, mən onun qızını alıb sənə verərəm.
+Əyanlar (təsnif)--
 
 Əlbəttə, şah buyursa, əgər buyursa, əgər əmr etsə,
 
-(M u s i q i)
+(Musiqi)
 
 Əlbəttə, şah buyursa, əgər buyursa, əgər əmr etsə,
 Keşişin sözü olmaz. (2 dəfə)
 
-N ö k ə r (daxil olur)--Padşah sağ olsun, xəzinədar keşiş hüzurunuza izn istəyir.
-Ş a h--Söylə gəlsin.
+Nökər (daxil olur)--Padşah sağ olsun, xəzinədar keşiş hüzurunuza izn istəyir.
+Şah--Söylə gəlsin.
 
-K ə r ə m keşişin adını eşitcək müztərib hal olur və ağlayır.
+Kərəm keşişin adını eşitcək müztərib hal olur və ağlayır.
 
-Ş a h--Oğlum, nə oldu sənə, nə üçün ağlayırsan?
+Şah--Oğlum, nə oldu sənə, nə üçün ağlayırsan?
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Aşardı qarlı dağın ardına,
 Xan Əslim ağlıma düşdü, ağlaram.
 Hey ağalar, dayanamam dərdinə,
 Xan Əslim ağlıma düşdü, ağlaram,
 
-(M u s i q i)
+(Musiqi)
 
 Eşidib keşişin adını,
 Xan Əslim ağlıma düşdü, ağlaram.
 Duymuşam məhəbbətin dadını,
 Sevdiyim xətrimə düşdü, ağlaram.
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h--Oğlum, sənin bəxtindən keşiş özü hüzuruma gəlibdir. Mən bu gün ondan nişan alaram.
+Şah--Oğlum, sənin bəxtindən keşiş özü hüzuruma gəlibdir. Mən bu gün ondan nişan alaram.
 
-K e ş i ş daxil olur, baş əyir, əlində bir dəstə açarlar.
+Keşiş daxil olur, baş əyir, əlində bir dəstə açarlar.
 
 Şah--Söylə görüm, xəzinədar, mətləbin nədir?
-K e ş i ş--Padşah sağ olsun, tamam otuz ildir ki, sənin çörəyini yeyib, sənə xidmət etmişəm, indi çörəyini mənə halal elə və məni qulluğumdan azad elə.
-Ş a h--Keşiş, nə olubdur? Yoxsa məndən və ya mənim adamlarımdan incimisən?
-K e ş i ş--Əstəgfurulla!… Ancaq mən çox qocalmışam, qorxuram ki, xidmətimdə qüsur göstərəm.
+Keşiş--Padşah sağ olsun, tamam otuz ildir ki, sənin çörəyini yeyib, sənə xidmət etmişəm, indi çörəyini mənə halal elə və məni qulluğumdan azad elə.
+Şah--Keşiş, nə olubdur? Yoxsa məndən və ya mənim adamlarımdan incimisən?
+Keşiş--Əstəgfurulla!… Ancaq mən çox qocalmışam, qorxuram ki, xidmətimdə qüsur göstərəm.
 
-Ə y a n l a r bir-birlərinə işarə edirlər.
+Əyanlar bir-birlərinə işarə edirlər.
 
-Ş a h--İndi ki, azadlıq sənin öz xahişindir, mənim də sözüm yoxdur. Lakin onu bil ki, bu otuz illik xidmətindən mən çox razıyam, məhşərəcən hümmətim üstündə baqi qalacaqdır. Ancaq, keşiş, sən də gərək mənim əmrimi yerinə yetirəsən.
-K e ş i ş--Buyur, padşah, can və baş ilə yetirərəm. (Kənara). Ax, qorxuram ki, qızımı istəyə.
-Ş a h--Keşiş, mənim oğlum Əhməd Mirzə sənin qızına aşiq olubdur (keşişdə hərəkət), sən gərək qızını mənim oğluma verəsən.
-K e ş i ş (pərişan-hal)--Padşah sağ olsun, necə ola bilər, dinimiz ayrı, adətimiz ayrı….
-Ş a h--Mən sənin qızını müsəlman edərəm.
-K e ş i ş (daha da bədhal olub)--Padşah sağ olsun, hər nə ağır təklifin varsa mənə əmr et, lakin bu təklifdən vaz keç (əyanlarda işarələr).
-Ş a h--Yox, keşiş, heç vaxt keçmərəm, gərək qızını mənim oğluma verəsən.
-K e ş i ş (yalvarır)--Padşah sağ olsun, buyur boynumu vursunlar, amma qızımı əlimdən alma.
-Ş a h--Keşiş, gözümün ağı-qarası bir nəfər oğlum var, mən onun əza və cəfasına razı ola bilmərəm, əmr edirəm ki, qızını ona verəsən.
-K e s i s--Padsah!…
-Ş a h (qəzəblə)--Xamus!… Artıq söz lazım deyildir.
-K e ş i ş--Padşah sağ olsun, indi ki, sənin əmrindir, razıyam. Ancaq mənə beş ay möhlət ver ki, toy tədarükü görüm.
-Ş a h--Razıyam möhlətə (Kərəmə); oğlum, daha sənin ahü-nəvan əbəsdir, get, arxayın ol! (Kərəm ağlayır).
-Ş a h (təəccüblə)--Oğlum, daha niyə ağlayırsan?
+Şah--İndi ki, azadlıq sənin öz xahişindir, mənim də sözüm yoxdur. Lakin onu bil ki, bu otuz illik xidmətindən mən çox razıyam, məhşərəcən hümmətim üstündə baqi qalacaqdır. Ancaq, keşiş, sən də gərək mənim əmrimi yerinə yetirəsən.
+Keşiş--Buyur, padşah, can və baş ilə yetirərəm. (Kənara). Ax, qorxuram ki, qızımı istəyə.
+Şah--Keşiş, mənim oğlum Əhməd Mirzə sənin qızına aşiq olubdur (keşişdə hərəkət), sən gərək qızını mənim oğluma verəsən.
+Keşiş (pərişan-hal)--Padşah sağ olsun, necə ola bilər, dinimiz ayrı, adətimiz ayrı….
+Şah--Mən sənin qızını müsəlman edərəm.
+Keşiş (daha da bədhal olub)--Padşah sağ olsun, hər nə ağır təklifin varsa mənə əmr et, lakin bu təklifdən vaz keç (əyanlarda işarələr).
+Şah--Yox, keşiş, heç vaxt keçmərəm, gərək qızını mənim oğluma verəsən.
+Keşiş (yalvarır)--Padşah sağ olsun, buyur boynumu vursunlar, amma qızımı əlimdən alma.
+Şah--Keşiş, gözümün ağı-qarası bir nəfər oğlum var, mən onun əza və cəfasına razı ola bilmərəm, əmr edirəm ki, qızını ona verəsən.
+Kesis--Padsah!…
+Şah (qəzəblə)--Xamus!… Artıq söz lazım deyildir.
+Keşiş--Padşah sağ olsun, indi ki, sənin əmrindir, razıyam. Ancaq mənə beş ay möhlət ver ki, toy tədarükü görüm.
+Şah--Razıyam möhlətə (Kərəmə); oğlum, daha sənin ahü-nəvan əbəsdir, get, arxayın ol! (Kərəm ağlayır).
+Şah (təəccüblə)--Oğlum, daha niyə ağlayırsan?
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 İnanmıram qara keşiş sözünə,
 Yox etibarım onun özünə;
 Salacaqdır məni çölün düzünə,
 Xan Əslim ağlıma düşdü, ağlaram.
 
-(M u s i q i)
+(Musiqi)
 
 Uca dağ başında ötüşür quşlar,
 Tərlanım uçdu kimlər görmüşlər,
 Dərdimi anlamaz bunda keşişlər;
 Xan Əslim ağlıma düşdü, ağlaram.
 
-(M u s i q i)
+(Musiqi)
 
 Dərdli Kərəm deyir: bu dərdim bitməz,
 Yarımın sevdası sərimdən getməz,
 Yüz min öyüd ver, biri kar etməz,
 Xan Əslim ağlıma düşdü, ağlaram.
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h (ayağa durur, getmək üçün oğlunun qolundan tutur)--Oğlum! Keşiş mənə söz verəndən sonra sözündən çıxa bilməz. Beş ay dözərsən, inşaallah, sonra yarın sənə yetişər. İndi gəl gedək səni şikara aparım. (Hamısı gedirlər, keşiş onları bir qədər ötürüb sonra qayıdır).
+Şah (ayağa durur, getmək üçün oğlunun qolundan tutur)--Oğlum! Keşiş mənə söz verəndən sonra sözündən çıxa bilməz. Beş ay dözərsən, inşaallah, sonra yarın sənə yetişər. İndi gəl gedək səni şikara aparım. (Hamısı gedirlər, keşiş onları bir qədər ötürüb sonra qayıdır).
 
-(M u s i q i)
+(Musiqi)
 
-K e ş i ş--
+Keşiş--
 
 Qaçmaq, qaçmaq, (2 dəfə)
 Qaçmaqdan başqa əlacı yoxdur. (2 dəfə)
@@ -159,62 +159,62 @@ PƏRDƏ
 
 İKİNCİ ŞƏKİL
 
-Zəngidə k e ş i ş i n b a ğ ç a s ı n d a vaqe olur. Ancaq bu səfər bağçadakı güllər sınıb, solub, ağacların bəziləri qırılıbdır. Sandalyalar alt-üst olubdur. Yenə sol tərəfdə dağlıq və ortada sərv ağacı. Zəngi əhlindən S ə f i adlı qoca məyus və kasıb bir bucaqda yumrulub yatıbdır. Musiqi çalınırkən səhnə açıq durur. Sonra ə y a n l a r, q o ş u n, K ə r ə m ilə p a d ş a h kamal-dəbdəbə ilə daxil olurlar.
+Zəngidə keşişin bağçasında vaqe olur. Ancaq bu səfər bağçadakı güllər sınıb, solub, ağacların bəziləri qırılıbdır. Sandalyalar alt-üst olubdur. Yenə sol tərəfdə dağlıq və ortada sərv ağacı. Zəngi əhlindən Səfi adlı qoca məyus və kasıb bir bucaqda yumrulub yatıbdır. Musiqi çalınırkən səhnə açıq durur. Sonra əyanlar, qoşun, Kərəm ilə padşah kamal-dəbdəbə ilə daxil olurlar.
 
-Ş a h (söz ilə)--Bu necə işdir, keşiş bizim qabağımıza çıxmadı? Səsləyin keşişi!
-Ə y a n l a r d a n b i r i--Hey, hey!… Kesis, hey, hey!… (Gedir içəri baxır və çıxır); şah sağ olsun, heç kəs yoxdur.
-Ş a h--Bu necə olan işdir?! Yoxsa keşiş məni aldatdı, bu saat onun başını bədənindən cida etdirərəm.
-Ə y a n l a r d a n b i r i (axtararkən Səfini görür)--Şah sağ olsun, burada bir şəxs yatıbdır.
-Ş a h--Durğuzun ondan soruşaq.
-Ə y a n (Səfini oyadır)--Hey, hey, dur ayağa! (Səfi güç ilə qalxır, gözlərini ovur). Dur, padşah gəlibdir. (Səfi üzü üstə yıxılır və səcdə edir.)
-Ş a h--Ey adam, söylə, keşiş haradadır?
-S ə f i--Atam-anam sənə qurban olsun, padşah! Keşiş budur üç aydır evli-eşikli bu vilayətdən qaçıbdır.
-Ş a h--Ax, məlun!… (fikrə gedir).
+Şah (söz ilə)--Bu necə işdir, keşiş bizim qabağımıza çıxmadı? Səsləyin keşişi!
+Əyanlardan biri--Hey, hey!… Kesis, hey, hey!… (Gedir içəri baxır və çıxır); şah sağ olsun, heç kəs yoxdur.
+Şah--Bu necə olan işdir?! Yoxsa keşiş məni aldatdı, bu saat onun başını bədənindən cida etdirərəm.
+Əyanlardan biri (axtararkən Səfini görür)--Şah sağ olsun, burada bir şəxs yatıbdır.
+Şah--Durğuzun ondan soruşaq.
+Əyan (Səfini oyadır)--Hey, hey, dur ayağa! (Səfi güç ilə qalxır, gözlərini ovur). Dur, padşah gəlibdir. (Səfi üzü üstə yıxılır və səcdə edir.)
+Şah--Ey adam, söylə, keşiş haradadır?
+Səfi--Atam-anam sənə qurban olsun, padşah! Keşiş budur üç aydır evli-eşikli bu vilayətdən qaçıbdır.
+Şah--Ax, məlun!… (fikrə gedir).
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m (birdən başlayır, üzünü dağlara tutub oxuyur)--
+Kərəm (birdən başlayır, üzünü dağlara tutub oxuyur)--
 
 Xan Əslim Zəngidən fərar eyləmiş,
 Yol verməyin, başı dumanlı dağlar!
 Belə getmiş atasilə anası,
 Yol verməyin, başı dumanlı dağlar!
 
-(M u s i q i)
+(Musiqi)
 
 İsfahan bəyləri qalxdılar toya,
 Zənginin xalqı qaçdılar Xoya,
 Aşiq gəldi məşuqundan doya,
 Yol verməyin, başı dumanlı dağlar!
 
-(M u s i q i)
+(Musiqi)
 
 Dərdli Kərəm bu eşq ilə bişmişdir,
 Sövda üçün bu sərindən keçmişdir.
 Əsli, keşiş qaçıb burdan getmişdir,
 Yol verməyin, başı dumanlı dağlar!
 
-(M u s i q i)
+(Musiqi)
 
-H a m ı (təsnif)--
+Hamı (təsnif)--
 
 Qara keşiş, qara keşiş
 Fərar etmiş Zəngidən, Zəngidən.
 Ax, üç ay edər keşiş burdan sən gedən. (2 dəfə)
 
-K ə r ə m--
+Kərəm--
 
 Haqdan mənə, haqdan mənə
 Təqdirdir: aşiqəm, aşiqəm.
 Gərəkdir olsun məndə ahü dərdü qəm. (2 dəfə)
 
-H a m ı--
+Hamı--
 
 Yolun sənin, yolun sənin
 Yumrulsun a, ay keşiş, ay keşiş!
 Sən necə qıydın şaha, gördün belə iş. (2 dəfə)
 
-K ə r ə m (sərv ağacına tərəf gedib oxuyur; segah)--
+Kərəm (sərv ağacına tərəf gedib oxuyur; segah)--
 
 Dur, sərv ağacı, xəbər ver, sorayım,
 Sərv ağacı, sənin maralın hanı?
@@ -231,32 +231,32 @@ Yarımın yanına bu gün yetərəm;
 Viran bağda bülbül olub ötərəm,
 Sərv ağacı, sənin maralın hanı?
 
-(M u s i q i)
+(Musiqi)
 
-Ş a h (şur)--Bəsdir, oğlum, bu qədər ah-nəva bəsdir. Mən bu saat hər yerə adam göndərib keşişi tapdıraram.
+Şah (şur)--Bəsdir, oğlum, bu qədər ah-nəva bəsdir. Mən bu saat hər yerə adam göndərib keşişi tapdıraram.
 
-K ə r ə m (hicaz)--
+Kərəm (hicaz)--
 
 Yeni bir sevdadır gəldi başıma,
 Gəlin halallaşaq, mən gedər oldum.
 Gəlib, ya gəlməyib sizi tapmaram,
 Gəlin halallaşaq, mən gedər oldum.
 
-(M u s i q i)
+(Musiqi)
 
 Ürəyimdə yanar bunca atəşlər,
 Yar əlindən yenə yaralar işlər.
 Gülüb oynadığım qızlar, qardaşlar,
 Gəlin halallaşaq, mən gedər oldum.
 
-(M u s i q i)
+(Musiqi)
 
 Duz-çörək yediyim qohum-qardaşlar,
 Nədir bu fələyin etdiyi işlər,
 Gözümdən axıtdı qan ilə yaşlar;
 Gəlin halallaşaq, mən gedər oldum.
 
-Ş a h (şur)--
+Şah (şur)--
 
 Oğlum, bu nə sözdür danışırsan, danışırsan?
 Eşq oduna bunca alışırsan, alışırsan?
@@ -265,16 +265,16 @@ Mən tək qocanı didəsi giryan qoyursan.
 Ölsəm, oğlum, bu hökumət kimə qalsın?
 Kim şahlıq edib dövlətin əhvalına yansın?
 
-K ə r ə m (şur)--
+Kərəm (şur)--
 
 Məndən, ata, padşahlıq uyma, uyma,
 Mən aşiqi gəl gözü yaşlı qoyma.
 Haqq aşiqi olmuşam, yəqin bil,
 Qoy yarımı axtarım tapım, bil.
 
-(M u s i q i)
+(Musiqi)
 
-H a m ı (təsnif)--
+Hamı (təsnif)--
 
 İzn verin getsin, şahım, bu Kərəm (2 dəfə)
 Getsin yarın tapsın, alsın o məram. (2 dəfə)
@@ -282,27 +282,27 @@ Sənin oğlun, şahım,
 Həqdən aşiqdir, aşiqdir, aşiqdir.
 Eşqə düşmək, şahım, ona layiqdir, Layiqdir, layiqdir.
 
-(M u s i q i)
+(Musiqi)
 
-P a d ş a h üzünü dəsmal ilə tutub ağlayır.
+Padşah üzünü dəsmal ilə tutub ağlayır.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Qəm-qəsavət bu gün başa düzüldü,
 Ağla, atam, ayrılığın günüdür.
 Bizə qismət qürbət eldə verildi,
 Ağla, atam, ayrılığın günüdür.
 
-(M u s i q i)
+(Musiqi)
 
 Məni kül eylədi elin dilləri,
 Bundan belə gözləməyin yolları.
 Varayım, gəzəyim qürbət elləri,
 Ağla, atam, ayrılığın günüdür.
 
-(M u s i q i)
+(Musiqi)
 
 Məni, ata, halal elə gedirəm,
 Bir tənbehdir öz-özümə edirəm.

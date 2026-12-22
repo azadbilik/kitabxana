@@ -94,25 +94,25 @@ Anam Mişkinaz Cavid 1945-ci ildə Hüseyn Cavidin əlimizdə olmayan “Telli s
 
 ### İştirak edənlər:
 
-Q u r b a n – Məcnunşah – xalça fabrikinin işçisi
+Qurban – Məcnunşah – xalça fabrikinin işçisi
 
-L a l ə – onun arvadı – xalça fabrikinin işçisi
+Lalə – onun arvadı – xalça fabrikinin işçisi
 
-Q u m r a l – onların qızları, Bakıda konservatoriya bitirmiş
+Qumral – onların qızları, Bakıda konservatoriya bitirmiş
 
-B a x ş ı – Lalənin qardaşı – xalça fabrikinin işçisi
+Baxşı – Lalənin qardaşı – xalça fabrikinin işçisi
 
-F ə r m a n – Baxşının oğlu, elektrik mühəndisi, ali təhsilini Bakıda almış,
+Fərman – Baxşının oğlu, elektrik mühəndisi, ali təhsilini Bakıda almış,
 
 Qumralın nişanlısı
 
 M ü n ş ı z a d ə – maarif naziri
 
-B ö y ü k a ğ a – xalça fabrikinin sahibi
+Böyükağa – xalça fabrikinin sahibi
 
-B a l a c a x a n ı m – onun arvadı
+Balacaxanım – onun arvadı
 
-P ü s t ə – onların xidmətçisi
+Püstə – onların xidmətçisi
 
 Ş ə p p ə r ə x a t u n – ümumxana sahibəsi və başqaları
 

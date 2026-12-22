@@ -16,17 +16,17 @@ status: DRAFT
 
 **Qarovul** (əlini gözünün üstünə qoyub, uzağa tamaşa eləyir). Heç bir qaraltı görünmür. Gedən yoldaşlardan da gözə bir nişan dəymir. Dəstəbaşımız da öz mağarasında əyləşib. Üç gündür nə isə bizimlə danışmaq istəmir.
 
-Ta ğ ı. Dəstəbaşının dərdini mən bilirəm. Onun nigarançılığı evindəndir. Bacısını xan çəkdirib aparandan sonra, evdə qalmış balaca qardaşının qeydi onu alıbdır.
+Tağı. Dəstəbaşının dərdini mən bilirəm. Onun nigarançılığı evindəndir. Bacısını xan çəkdirib aparandan sonra, evdə qalmış balaca qardaşının qeydi onu alıbdır.
 
 **Heydər**. Yox, o, atasının və bacısının hayfını almayınca, rahat olmayacaq.
 
-Ta ğ ı. Pərviz xanın adı gələndə cəmi aləm tük salır. Bədəl ona nə eləyə biləcək?
+Tağı. Pərviz xanın adı gələndə cəmi aləm tük salır. Bədəl ona nə eləyə biləcək?
 
 **Heydər**. Dünyanın işini bilmək olmaz. Fələk çox Bədəl kimiləri yuxarı qalxızıb. Pərviz xan kimiləri ayaq altına salıbdır. Pərviz xanın camaatla rəftarı bir az da belə gedərsə, axırda tək qalar.
 
 **Qarovul**. Bir xan ki öz rəiyyətini qaramal kimi sata, o, rəiyyət məhəbbətini qazanamı bilər ki, çətinə də düşəndə rəiyyət onun arxasında dursun?
 
-Ta ğ ı. Rəiyyət alış-verişi eləyən bir Pərviz xan deyil, hamı xanlar bu işi tuturlar.
+Tağı. Rəiyyət alış-verişi eləyən bir Pərviz xan deyil, hamı xanlar bu işi tuturlar.
 
 **Qarovul**. Hamısının da axırı bir olacaq.
 
@@ -34,7 +34,7 @@ Ta ğ ı. Rəiyyət alış-verişi eləyən bir Pərviz xan deyil, hamı xanlar 
 
 **Heydər**. Bəxtimiz onda kəsdi ki, bizim on beşimizi də bir adama satdılar. Yoxsa bölüşdürüb hər birimizi bir yana satsaydılar, hamımız puç olmuşduq.
 
-Ta ğ ı. Bədəltək igid yoldaş bizim aramızda olmasaydı, Rəhim xanın qulluğunda bizim ətimiz tökülüb, sümüklərimiz qalacaqdı.
+Tağı. Bədəltək igid yoldaş bizim aramızda olmasaydı, Rəhim xanın qulluğunda bizim ətimiz tökülüb, sümüklərimiz qalacaqdı.
 
 *Bədəl içəridən çıxır, qaçaqlar qalxırlar.*
 
@@ -42,13 +42,13 @@ Ta ğ ı. Bədəltək igid yoldaş bizim aramızda olmasaydı, Rəhim xanın qul
 
 **Qarovul**. Bu yerdən göz işlədikcə, dörd ətrafa baxıram, heç bir şey görsənmir.
 
-Ta ğ ı. Rəhim xanın adamları imdi bizi axtarmamış yer qoymayıblar. Qorxuram yoldaşlarımız girə keçələr.
+Tağı. Rəhim xanın adamları imdi bizi axtarmamış yer qoymayıblar. Qorxuram yoldaşlarımız girə keçələr.
 
 **Bədəl**. Mən Rəhim xandan qorxmuram. Heç kəsdən də qorxmuram. Bizim qaçdığımıza görə, Pərviz xanla Rəhim xanın aralarında, əlbəttə, ədavət düşəcəkdir. Bu da bizə əlverişli olar. İt itlə boğuşar, yolçunun işi avand düşər. Bizə bu dağların arasında heç bir qüvvət bata bilməz.
 
 **Qarovul**. İki qaraltı görünür, yəqin onlardır.
 
-Ta ğ ı. Ay Bədəl, nə olubdur sənə ki, necə gündür halın özünlə deyil? Yoxsa bir şeydən qorxursan? Əgər bir qorxu varsa, bizi də xəbərdar elə.
+Tağı. Ay Bədəl, nə olubdur sənə ki, necə gündür halın özünlə deyil? Yoxsa bir şeydən qorxursan? Əgər bir qorxu varsa, bizi də xəbərdar elə.
 
 **Bədəl**. Mən nədən qorxacağam? Uzaq başı ölümdür. Ölümdən də mən qorxan deyiləm. Ancaq məni çərlədən bir dərddir. Mən Bədəl olam, igidliyim hər yerdə danışıla, mənim atamı öldürüb, bacımı gəlib sürüyüb aparsınlar?! Yox, mən bu biabırçılığı yeyə bilməyəcəyəm və nə qədər də ki, hayıf almamışam, mən özümə gəlməyəcəyəm.
 
@@ -102,7 +102,7 @@ Ki ş i. Daha səbəbini bilmirəm.
 
 **Bədəl**. İki nəfər gedin, görün kimdir, gətirin buraya. (İki nəfər gedir.) Bilirsinizmi, qardaşlar, biz, doğrudur, adımızı qaçaq-quldur qoymuşuq, amma bizim qəsdimiz yol adamlarını çapıb talamaq deyil. Birinci qəsdimiz çalışıb özümüzü və öz kasıb qardaşlarımızı Pərviz xan və Rəhim xan kimi qaniçənlərin caynaqlarından qurtarmaqdır. Bizim kimi evindən, eşiyindən didərgin düşənlər çoxdur. Onların hər birinin dalınca qalan gözlər var. Camaat xanların zülmündən təngə gəlib. Onlara bircə işarə eləmək lazımdır ki, hamısı bir adamtək xanların üzlərinə dursunlar. Odur ki, biz gərək qüvvəmizi artırıb, kəndlilərin arasına adam salıb, camaatı tərpədək. Ondan sonra asanlıqla məramımıza çatarıq...
 
-Ta ğ ı. Ondan sonra sən bizim xanımız olarsan.
+Tağı. Ondan sonra sən bizim xanımız olarsan.
 
 **Bədəl**. Heç kəs xan olmaz. Farağat çəkilib, xışımın dəstəsindən yapışsam, özümü xanların hamısından böyük hesab elərəm.
 

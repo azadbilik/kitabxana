@@ -31,7 +31,7 @@ Həmə ömr cəndəbazi be zənani-adəmiyyət.
 Güzərani-fə’lə didi… to sual kon, zi qeyrət
 Bedər ay ta be bini güzərani-adəmiyyət!..
 
-T ə r c ü m ə s i:
+Tərcüməsi:
 Adamı çörəklə indi tanıyıb sayırlar insan,
 Bəşərə bəzək deyildir bu zamanda elm, irfan.
 Danışıqla, söhbət ilə birinə adam deyirlər,

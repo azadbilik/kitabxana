@@ -140,7 +140,7 @@ O, Xumarsız nasıl cihanda yaşar?
 Bəllidir, ay günəşdən ayrılmaz,
 Günəş olmazsa, ay ışıq salmaz.
 
-Ş e y x l ə r v ə m ü r i d l ə r
+Şeyxlər və müridlər
 (qoşub gələrək ahəngi-məxsus ilə)
 Nə müdhiş səadət! Nə dilbər fəlakət!
 Oyan, qalq! Oyan, ey əsiri-məhəbbət!
@@ -161,7 +161,7 @@ Ayıl, ey afəti-cihan!
 Oyan, Xumar, oyan, Xumar!
 Oyan, oyan, Xumar, oyan!..
 
-Ş e y x l ə r v ə m ü r i d l ə r
+Şeyxlər və müridlər
 Qavuşdun, böyük şeyx! O dilbər Xumarə,
 Fələk vermədi fürsət amma... nə çarə.
 Bahari-ümidin dönüb son baharə,

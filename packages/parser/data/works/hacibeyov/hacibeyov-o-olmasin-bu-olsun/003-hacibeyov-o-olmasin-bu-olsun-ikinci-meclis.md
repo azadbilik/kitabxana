@@ -15,90 +15,90 @@ status: DRAFT
 ---
 *Rüstəm bəyin həyəti ilə küçədə vaqe olur. Rüstəm bəyin həyəti hasar ilə məhsurdur. Pərdə qalxdıqda həyətdə S ə r v ə r ilə G ü l n a z görünür. Pərdədən qabaq musiqi çalınır. Sonra tarda "şahnaz" çalınır. Pərdə qalxır.*
 
-S ə r v ə r.
+Sərvər.
 
 Cahanda var görəsən dərdi-eşqə bir çara,
 Bu eşq o eşqdir ki, Məcnunu qoydu avara.
 
-G ü l n a z.
+Gülnaz.
 
 Bu eşq o eşqdir ki, Fərhada dağı çapdırdı,
 Dübarə tişəni çaldırdı başa o biçara.
 
-M u s i q i
+Musiqi
 
-İ k i s i b i r y e r d ə.
+İkisi biryerdə.
 
 Çün bahar oldu açıldı….
 Gül açıldı hər yanda.
 
-M u s i q i
+Musiqi
 
 Çün bahar oldu açıldı….
 Gül açıldı hər yanda.
 Bülbül etdi ahü zarü
 Nalə çəkdi oxudu (2 dəfə)
 
-M u s i q i
+Musiqi
 
 Çünki gördü xari bülbül,
 Söylədi ki, ey birəhm!
 
-M u s i q i
+Musiqi
 
 Çünki gördü xari bülbül
 Söylədi ki, ey birəhm!
 Səndə yoxdur eşq odu,
 Gəl həzər et naləmdən. (2 dəfə)
 
-M u s i q i
+Musiqi
 
 Aşiq oldur ki, veribdir canini ol canana.
 
-M u s i q i
+Musiqi
 
 Aşiq oldur ki, veribdir canini ol canana.
 Verməyibsə canini ol aşiq olmaz canana. (2 dəfə)
 
-*Bu əsnada M ə ş ə d i İ b a d, əlində bir yaylıq alma və armud küçədən gəlib, hasarın yanında dayanır.*
+*Bu əsnada Məşədi İbad, əlində bir yaylıq alma və armud küçədən gəlib, hasarın yanında dayanır.*
 
-M ə ş ə d i İ b a d. Mən istəyirdim ki, adaxlıbazlığa gecə gələm, halbuki, gündüz də bu hasardan aşmaq çətindir. Ya allah!… (İstəyir hasardan aşsın, amma bacarmayır). Yox görünür ki, mümkün olmayacaq. Qoy bir hambal çağırım, ayağımın altında yatsın. (Çağırır). Ada, hambal!
-H a m b a l (yüyürür). Nə deyirsən, Məşədi? Yükün nədir? (Kəndirini çıxardır).
-M ə ş ə d i İ b a d (cibindən bir abbası çıxardır). Al abbasını, ayağımın altında yat.
-H a m b a l. Məşədi, olmaya oğurluğa gedirsən?
-M ə ş ə d i İ b a d. Kəs səsini, axmaq! Adaxlıbazlığa gedirəm!
-H a m b a l. Məşədi, allah qüvvət versin, amma belimi şikəst eylərsən. (Yıxılır. Məşədi İbad onun belinə çıxır və hasardan baxır).
-M ə ş ə d i İ b a d. Ada, hambal, o yaylığı mənə ver!
-H a m b a l. Məşədi, tərpənsəm yıxılarsan ki….
-M ə ş ə d i İ b a d. Dayan görüm! (Düşüb yaylığı götürür, bir də çıxanda yaylıq açılır, alma, armud yerə dağılır).
-M ə ş ə d i İ b a d (hasardan baxır). Qız oradadır, yanında da bir oğlan var. Görəsən o kimdir?
-G ü l n a z (onu görüb). Vay, dədəm vay!… O kimdir? Mən qaçıram! (Qaçır).
-M ə ş ə d i İ b a d (Sərvərə). Oğlan, sən kimsən?
-S ə r v ə r. Bəs sən kimsən?
-M ə ş ə d i İ b a d. Mən Məşədi İbadam!
-S ə r v ə r. Mən Sərvərəm!
-M ə ş ə d i İ b a d. Bəs sən orda nə qayırırsan?
-S ə r v ə r. Bəs sən orda nə qayırırsan?
-M ə ş ə d i İ b a d. Mən adaxlıbazlığa gəlmişəm!
-S ə r v ə r. Mən də adaxlıbazlığa gəlmişəm!
-H a m b a l. A Məşədi, belim şikəst oldu!
-M ə ş ə d i İ b a d. Ada, dayan görüm bu nə deyir! Qoçaq, sən kimin adaxlısısan?
-S ə r v ə r. Qoçaq, bəs sən kimin adaxlısısan?
-M ə ş ə d i İ b a d. Mən Rüstəm bəyin qızı Gülnaz xanımın!
-S ə r v ə r. Mən də Rüstəm bəyin qızı Gülnaz xanımın!
-M ə ş ə d i İ b a d (acıqlı). Kəs səsini, axmaq! Sənin nə ixtiyarın var ki, mənim adaxlımın adını çəkirsən?
-S ə r v ə r. Axmaq sənsən ki, hasara dırmaşmısan!
-H a m b a l. A Məşədi, belim qırıldı, düş aşağı!
-M ə ş ə d i İ b a d. Qurban olasan bu altımdakı hambala, yoxsa əhədini kəsərdim! (Düşür).
-S ə r v ə r. Heç bu iş pis olmadı, görək axırı nə olacaq?
-H a m b a l. Məşədi, belim sınıbdır, bir abbası da verəcəksən.
-M ə ş ə d i İ b a d (hambala). Heç başa düşmürəm ki, bu nə işdir?
-H a m b a l. Məşədi deyəsən qızın iki namizədi vardır?
-M ə ş ə d i İ b a d. Əşi, mən qızın halalca adaxlısı ola-ola hasarın bu tayında qalım, bir dələduzun birisi də o tayda olsun? Ay bivəfa arvad! (Fikrə gedir).
+Məşədi İbad. Mən istəyirdim ki, adaxlıbazlığa gecə gələm, halbuki, gündüz də bu hasardan aşmaq çətindir. Ya allah!… (İstəyir hasardan aşsın, amma bacarmayır). Yox görünür ki, mümkün olmayacaq. Qoy bir hambal çağırım, ayağımın altında yatsın. (Çağırır). Ada, hambal!
+Hambal (yüyürür). Nə deyirsən, Məşədi? Yükün nədir? (Kəndirini çıxardır).
+Məşədi İbad (cibindən bir abbası çıxardır). Al abbasını, ayağımın altında yat.
+Hambal. Məşədi, olmaya oğurluğa gedirsən?
+Məşədi İbad. Kəs səsini, axmaq! Adaxlıbazlığa gedirəm!
+Hambal. Məşədi, allah qüvvət versin, amma belimi şikəst eylərsən. (Yıxılır. Məşədi İbad onun belinə çıxır və hasardan baxır).
+Məşədi İbad. Ada, hambal, o yaylığı mənə ver!
+Hambal. Məşədi, tərpənsəm yıxılarsan ki….
+Məşədi İbad. Dayan görüm! (Düşüb yaylığı götürür, bir də çıxanda yaylıq açılır, alma, armud yerə dağılır).
+Məşədi İbad (hasardan baxır). Qız oradadır, yanında da bir oğlan var. Görəsən o kimdir?
+Gülnaz (onu görüb). Vay, dədəm vay!… O kimdir? Mən qaçıram! (Qaçır).
+Məşədi İbad (Sərvərə). Oğlan, sən kimsən?
+Sərvər. Bəs sən kimsən?
+Məşədi İbad. Mən Məşədi İbadam!
+Sərvər. Mən Sərvərəm!
+Məşədi İbad. Bəs sən orda nə qayırırsan?
+Sərvər. Bəs sən orda nə qayırırsan?
+Məşədi İbad. Mən adaxlıbazlığa gəlmişəm!
+Sərvər. Mən də adaxlıbazlığa gəlmişəm!
+Hambal. A Məşədi, belim şikəst oldu!
+Məşədi İbad. Ada, dayan görüm bu nə deyir! Qoçaq, sən kimin adaxlısısan?
+Sərvər. Qoçaq, bəs sən kimin adaxlısısan?
+Məşədi İbad. Mən Rüstəm bəyin qızı Gülnaz xanımın!
+Sərvər. Mən də Rüstəm bəyin qızı Gülnaz xanımın!
+Məşədi İbad (acıqlı). Kəs səsini, axmaq! Sənin nə ixtiyarın var ki, mənim adaxlımın adını çəkirsən?
+Sərvər. Axmaq sənsən ki, hasara dırmaşmısan!
+Hambal. A Məşədi, belim qırıldı, düş aşağı!
+Məşədi İbad. Qurban olasan bu altımdakı hambala, yoxsa əhədini kəsərdim! (Düşür).
+Sərvər. Heç bu iş pis olmadı, görək axırı nə olacaq?
+Hambal. Məşədi, belim sınıbdır, bir abbası da verəcəksən.
+Məşədi İbad (hambala). Heç başa düşmürəm ki, bu nə işdir?
+Hambal. Məşədi deyəsən qızın iki namizədi vardır?
+Məşədi İbad. Əşi, mən qızın halalca adaxlısı ola-ola hasarın bu tayında qalım, bir dələduzun birisi də o tayda olsun? Ay bivəfa arvad! (Fikrə gedir).
 
-M u s i q i
+Musiqi
 
-M ə ş ə d i İ b a d (rast oxuyur).
+Məşədi İbad (rast oxuyur).
 
 Mən nə danəstəm əz əvvəl ke, to bi mehro vəfai,
 Əhdi nabəstən əz on beh ke, bə bəndi ya nə pai.
@@ -108,52 +108,52 @@ Burada mənim yadıma Leyli və Məcnun əhvalatı düşür.
 Məcnun o tayda ahü zar edir,
 Leyli bu tayda əğyar ilə eyş edir.
 
-M u s i q i
+Musiqi
 
 İndi mən bu tayda hambal ilə qalmışam, Yarım da o tayda əğyar ilə söhbət edir.
 
-M u s i q i
+Musiqi
 
 Yox, mən o məcnunlardan deyiləm, bu saat gedib qoçuları buraya yığacağam! (Gedir).
 
-G ü l n a z ilə S ə r v ə r çıxıb oxuyurlar.
+Gülnaz ilə Sərvər çıxıb oxuyurlar.
 
-S ə r v ə r (şikəstəyi-fars oxuyur).
+Sərvər (şikəstəyi-fars oxuyur).
 
 Ey mələksima ki, səndən özgə heyrandır sana,
 Həqq bilir, insan deməz, hər kim ki, insandır sana.
 Verməyən canın sənə bulmaz həyati-cavidan,
 Zindeyi-cavid ona derlər ki, qurbandır sana.
 
-G ü l n a z və S ə r v ə r (təsnif oxuyurlar).
+Gülnaz və Sərvər (təsnif oxuyurlar).
 
 Gözəlim sənsən mənim,
 
-M u s i q i
+Musiqi
 
 Mehribanım, həmdəmim.
 
-M u s i q i
+Musiqi
 
 Dəxi yoxdur heç qəmim,
 Çox şükür sənə, ey xuda!
 Olmadıq biz əğyarə fəda. (2 dəfə)
 
-M u s i q i
+Musiqi
 
 Sən mənimsən, mən sənin.
 
-M u s i q i
+Musiqi
 
 Ola bilməz özgənin.
 
-M u s i q i
+Musiqi
 
 Həmi bir can, bir tənin,
 Çox şükür sənə, ey xuda!
 Olmadıq biz əğyarə fəda (2dəfə).
 
-M u s i q i
+Musiqi
 
 Dərdimə tapdım dava,
 Qalmadı heç bir cəfa. (2 dəfə)
@@ -162,38 +162,38 @@ Axır ki, gördük səfa,
 Olmadıq biz əğyara fəda.
 Əğyara fəda, əğyara fəda…. (2dəfə)
 
-*Bu əsnada Q o ç u Ə s g ə r və başqa adamlar gəlib, M ə ş ə d i İ b a d l a birlikdə hasarın dalında dayanıb baxırlar.*
+*Bu əsnada Qoçu Əsgər və başqa adamlar gəlib, Məşədi İbadla birlikdə hasarın dalında dayanıb baxırlar.*
 
-M ə ş ə d i İ b a d. Eşidirsiniz? Bayatı oxuyur.
+Məşədi İbad. Eşidirsiniz? Bayatı oxuyur.
 
 *Bunlar hasarın deşiklərindən baxırlar.*
 
-G ü l n a z.
+Gülnaz.
 
 Aləmi pərvanəyi-şəmi-camalın qıldı eşq,
 Cani-aləmsən, fəda hər ləhzə min candır sana.
 
-Ə s g ə r. Oxa! Qız da oxuyur ki!
-M ə ş ə d i İ b a d. İndi gördünmü iş nə haldadır?
-Ə s g ə r. Məşədi İbad, bir bəri zəhmət çək (qabağa gətirib, nə isə deyir).
-S ə r v ə r.
+Əsgər. Oxa! Qız da oxuyur ki!
+Məşədi İbad. İndi gördünmü iş nə haldadır?
+Əsgər. Məşədi İbad, bir bəri zəhmət çək (qabağa gətirib, nə isə deyir).
+Sərvər.
 
 Çıxma, yarım, gecələr, əğyar tənindən sakın,
 Sən məhi-övci-məlahətsən, bu nöqsandır sana.
 
-Ə s g ə r. İki min manat pul verərsən: bir min mənim, bir min də yoldaşlarımın.
-M ə ş ə d i İ b a d. Mən yazıq bir o qədər pulu sənə haradan verim?
-Ə s g ə r. Özün bil, istərsən çıxaq gedək. Sən də camaat içində biabır ol. Heç kəs də sən ilə alver etməz. Sənin kimi binamus adamı biz heç içimizə qoymarıq. Adə, gedək!
-M ə ş ə d i İ b a d. Bir bura bax. Yaxşı, verərəm. Sabah gəl pulları apar, amma indi bircə əvvəl bu oğlanı öldür, yoxsa onun səsini eşitdikcə bağrım çatlayır.
+Əsgər. İki min manat pul verərsən: bir min mənim, bir min də yoldaşlarımın.
+Məşədi İbad. Mən yazıq bir o qədər pulu sənə haradan verim?
+Əsgər. Özün bil, istərsən çıxaq gedək. Sən də camaat içində biabır ol. Heç kəs də sən ilə alver etməz. Sənin kimi binamus adamı biz heç içimizə qoymarıq. Adə, gedək!
+Məşədi İbad. Bir bura bax. Yaxşı, verərəm. Sabah gəl pulları apar, amma indi bircə əvvəl bu oğlanı öldür, yoxsa onun səsini eşitdikcə bağrım çatlayır.
 
-M u s i q i
+Musiqi
 
-Q o ç u l a r.
+Qoçular.
 
 Ey kimsən orda, aç qapını!
 Aç qapını, gələk səni öldürək!
 
-M u s i q i
+Musiqi
 
 Pişto doludur, hazır etmişik,
 Aç qapını, gələk səni öldürək!
@@ -202,7 +202,7 @@ Aç qapını, gələk görək kimdir o,
 Ey kimsən, ey, aç qapını!
 Aç qapını, gələk səni öldürək!
 
-G ü l n a z.
+Gülnaz.
 
 Ax, Sərvər, qorxuram, səni öldürər bunlar.
 Gəl tez buradan qaçaq, tez-tez, gedək özgə şəhərə.
@@ -213,11 +213,11 @@ Yoxsa səni öldürər
 Qoçunun gülləsi.
 Gəl bəri, Sərvər, gəl!
 
-Q o ç u l a r.
+Qoçular.
 
 Aç qapını!
 
-S ə r v ə r.
+Sərvər.
 
 Söyləyin görüm bir siz,
 Nə istəyirsiniz məndən?
@@ -228,7 +228,7 @@ Hər nə bilsəniz edin!
 Yaxşısı budur, siz gedin,
 Öz iş-gücünüzə.
 
-Q o ç u l a r.
+Qoçular.
 
 Sənsən Məşədi İbadın
 Gəlinin əlindən alan.
@@ -240,113 +240,113 @@ Biz də ondan pul alaq,
 Eyşü işrətə məşqul olaq
 Ondan biz!
 
-Ə s g ə r (qoçulara). Çıxardın piştoları, hazır olun! Mən bir, iki, üç dedikdə siz atın! Hazır olun! Bir … iki….
+Əsgər (qoçulara). Çıxardın piştoları, hazır olun! Mən bir, iki, üç dedikdə siz atın! Hazır olun! Bir … iki….
 
-*S ə r v ə r fit çalır, qaradovoy çağırır. Q o ç u l a r həmən saat qoyub qaçırlar. H a m b a l ilə M ə ş ə d i İ b a d dəxi qaçırlar. S ə r v ə r gülür.*
+*Sərvər fit çalır, qaradovoy çağırır. Qoçular həmən saat qoyub qaçırlar. Hambal ilə Məşədi İbad dəxi qaçırlar. Sərvər gülür.*
 
-G ü l n a z. Ax, qorxudan ürəyim üstümdə durmur.
-S ə r v ə r. Heç qorxma, bəri gəl, gedək otağa (Gedirlər).
+Gülnaz. Ax, qorxudan ürəyim üstümdə durmur.
+Sərvər. Heç qorxma, bəri gəl, gedək otağa (Gedirlər).
 
-*Bu əsnada R ü s t ə m bəy küçədə vaqe olub, həyətə girmək istəyir.*
+*Bu əsnada Rüstəmbəy küçədə vaqe olub, həyətə girmək istəyir.*
 
-R ü s t ə m b ə y. Hərçənd Məşədi İbadın bir-ikimin manat qulağını kəsdim, amma Gülnaza yazığım gəlir. Binəva bədbəxt olacaqdır. Mənim qızım Məşədi İbadın tayı deyildir, amma nə eyləmək, pulsuzluğun üzü qara olsun.
+Rüstəmbəy. Hərçənd Məşədi İbadın bir-ikimin manat qulağını kəsdim, amma Gülnaza yazığım gəlir. Binəva bədbəxt olacaqdır. Mənim qızım Məşədi İbadın tayı deyildir, amma nə eyləmək, pulsuzluğun üzü qara olsun.
 
-*İstəyir ki, içəri girsin, bu əsnada S ə r v ə r dəxi həyətdən çıxır. Bunlar bir-birini görüb, bir qədər təəccüb ilə baxışırlar.*
+*İstəyir ki, içəri girsin, bu əsnada Sərvər dəxi həyətdən çıxır. Bunlar bir-birini görüb, bir qədər təəccüb ilə baxışırlar.*
 
-R ü s t ə m b ə y. Sən kimsən və mənim evimdə nə qayırırsan?
-S ə r v ə r. Mən bir student babayam və sənin evində heç nə eyləmirəm.
+Rüstəmbəy. Sən kimsən və mənim evimdə nə qayırırsan?
+Sərvər. Mən bir student babayam və sənin evində heç nə eyləmirəm.
 
-*G ü l n a z ilə S ə n ə m çıxırlar.*
+*Gülnaz ilə Sənəm çıxırlar.*
 
-R ü s t ə m b ə y (acıqlı). Bu saat de görüm, nə cürət edib mənim evimə gəlibsən?
-G ü l n a z. Öldürəcəkdir, hamımızı qıracaqdır.
-S ə n ə m. Allah, sən saxla, yazığıq!…
-S ə r v ə r. Mən sənin evinə heç vaxt gəlməzdim, hərgah sənin qızına aşiq olmasaydım və sənin qızın da mənə aşiq olmasa idi.
-R ü s t ə m b ə y (hirs ilə). Bu nə sözdür danışırsan? Nə cürət edirsən? Bu saat başına bir patron çaxaram ki, beynin dağılar.
-S ə r v ə r. Patronu mən özüm çaxacağam.
-R ü s t ə m b ə y. Kimə?
-S ə r v ə r. Özümə!
-R ü s t ə m b ə y. Bu nə sözdür!
-S ə r v ə r. Çünki mən Gülnazı öldürəndən sonra daha özüm yaşamayacağam.
-R ü s t ə m b ə y (acıqlı). Sən mənim qızımı öldürə bilməzsən!
-S ə r v ə r. Sənin xəbərin olmayacaqdır.
-R ü s t ə m b ə y. Neçün?
-S ə r v ə r. Çünki əvvəlcə səni öldürəcəyəm.
-R ü s t ə m b ə y. Bu nə danışır, ədə, dəlidir nədir?
-S ə r v ə r. Bax, sən bu qızı bədbəxt eyləmək istəyirsən. Amma mən, Sərvər, sən Rüstəm bəyə deyirəm ki, hərgah bunu mənə verməsən, onda bir güllə sənə, bir güllə qıza və bir güllə də özümə vuracağam! (Gedir).
-R ü s t ə m b ə y. Bacı oğlu, bir bura bax! Axı, mən özgəsinə söz vermişəm, iş işdən keçibdir.
-S ə r v ə r. Hərgah sən mən deyənə razı olsan, işi düzəldərəm.
-R u s t ə m b ə y. Nə tövr düzəldərsən?
-S ə r v ə r. Əvvəl de görüm, acığın soyudumu?
-R ü s t ə m b ə y. Soyudu.
+Rüstəmbəy (acıqlı). Bu saat de görüm, nə cürət edib mənim evimə gəlibsən?
+Gülnaz. Öldürəcəkdir, hamımızı qıracaqdır.
+Sənəm. Allah, sən saxla, yazığıq!…
+Sərvər. Mən sənin evinə heç vaxt gəlməzdim, hərgah sənin qızına aşiq olmasaydım və sənin qızın da mənə aşiq olmasa idi.
+Rüstəmbəy (hirs ilə). Bu nə sözdür danışırsan? Nə cürət edirsən? Bu saat başına bir patron çaxaram ki, beynin dağılar.
+Sərvər. Patronu mən özüm çaxacağam.
+Rüstəmbəy. Kimə?
+Sərvər. Özümə!
+Rüstəmbəy. Bu nə sözdür!
+Sərvər. Çünki mən Gülnazı öldürəndən sonra daha özüm yaşamayacağam.
+Rüstəmbəy (acıqlı). Sən mənim qızımı öldürə bilməzsən!
+Sərvər. Sənin xəbərin olmayacaqdır.
+Rüstəmbəy. Neçün?
+Sərvər. Çünki əvvəlcə səni öldürəcəyəm.
+Rüstəmbəy. Bu nə danışır, ədə, dəlidir nədir?
+Sərvər. Bax, sən bu qızı bədbəxt eyləmək istəyirsən. Amma mən, Sərvər, sən Rüstəm bəyə deyirəm ki, hərgah bunu mənə verməsən, onda bir güllə sənə, bir güllə qıza və bir güllə də özümə vuracağam! (Gedir).
+Rüstəmbəy. Bacı oğlu, bir bura bax! Axı, mən özgəsinə söz vermişəm, iş işdən keçibdir.
+Sərvər. Hərgah sən mən deyənə razı olsan, işi düzəldərəm.
+Rus təm bəy. Nə tövr düzəldərsən?
+Sərvər. Əvvəl de görüm, acığın soyudumu?
+Rüstəmbəy. Soyudu.
 
-*S ə r v ə r əyilib onun qulağına nə isə deyir.*
+*Sərvər əyilib onun qulağına nə isə deyir.*
 
-R ü s t ə m b ə y. Əşi, qoy görək! Eylə də iş olarmı?
-S ə r v ə r. Sənin canın üçün, mən düz deyirəm, razısanmı?
-R ü s t ə m b ə y. Yaxşı, razıyam, amma bəlkə baş tutmadı?
-S ə r v ə r. Onda qızı hər kəsə istəyirsən ver!
-R ü s t ə m b ə y. Çox gözəl!
-S ə r v ə r. Amma sən Məşədi İbada heç bir söz demə və onu tələsdir ki, tez toyu eləsin.
-R ü s t ə m b ə y. Çox gözəl, deyəsən ağıla batan şeydir, görək?
-S ə r v ə r. Bax, əyər iş tutdu-tutdu və illah tutmadı….
+Rüstəmbəy. Əşi, qoy görək! Eylə də iş olarmı?
+Sərvər. Sənin canın üçün, mən düz deyirəm, razısanmı?
+Rüstəmbəy. Yaxşı, razıyam, amma bəlkə baş tutmadı?
+Sərvər. Onda qızı hər kəsə istəyirsən ver!
+Rüstəmbəy. Çox gözəl!
+Sərvər. Amma sən Məşədi İbada heç bir söz demə və onu tələsdir ki, tez toyu eləsin.
+Rüstəmbəy. Çox gözəl, deyəsən ağıla batan şeydir, görək?
+Sərvər. Bax, əyər iş tutdu-tutdu və illah tutmadı….
 
-M u s i q i
+Musiqi
 
-H a m ı.
+Hamı.
 
 Babalı Sərvərin boynuna. (2 dəfə)
 
-S ə r v ə r.
+Sərvər.
 
 Əyər işi düz eləməsəm….
 
-R ü s t ə m b ə y.
+Rüstəmbəy.
 
 Düz eləməsən….
 
-S ə r v ə r.
+Sərvər.
 
 Gər bacarmasam….
 
-R ü s t ə m b ə y.
+Rüstəmbəy.
 
 Gər bacarmasan….
 
-H a m ı.
+Hamı.
 
 Babalı Sərvərin boynuna. (2 dəfə)
 
-*Musiqi çalınır, oynayırlar və sonra gedirlər. M ə ş ə d i İ b a d pərişan və pəcmürdə bir hal ilə küçədə vaqe olur, hambal da dalınca.*
+*Musiqi çalınır, oynayırlar və sonra gedirlər. Məşədi İbad pərişan və pəcmürdə bir hal ilə küçədə vaqe olur, hambal da dalınca.*
 
-M u s i q i
+Musiqi
 
-M ə ş ə d i İ b a d (bayatı oxuyur).
+Məşədi İbad (bayatı oxuyur).
 
 Ayrı düşdüm yarımdan,
 Əl çəkmişəm canımdan,
 O qədər başımı itirmişəm ki,
 Adım çıxıb yadımdan.
 
-H a m b a l.
+Hambal.
 
 Mən aşiq o kəndə də,
 Belə o kəndə də, bu kəndə də.
 Belə əcəb oğlan qoyub getmisən
 A bu kişini əkən dədə!
 
-*Küçə a d a m l a r ı hamısı buraya yığılırlar.*
+*Küçə adamları hamısı buraya yığılırlar.*
 
-M ə ş ə d i İ b a d.
+Məşədi İbad.
 
 İşlərim hamısı zülm getdi.
 At axtardım çulum getdi.
 Cavan qıza bel bağladım,
 Beş min manat pulum getdi.
 
-M u s i q i
+Musiqi
 
-A d a m l a r.
+Adamlar.
 
 Əvvəldən aşina idin, yad oldun nədən? (2 dəfə)
 Səni qoydu qaçdı o nazik bədən!
@@ -357,7 +357,7 @@ Aman, aman, aman, aman,
 Ay belə iş olmaz, bala,
 Heç belə iş olmaz!
 
-M ə ş ə d i İ b a d.
+Məşədi İbad.
 
 Əvvəldən bilsəydim verməzdim pulu, (2 dəfə)
 Xəlqin eyləməzdim cibini dolu.
@@ -365,120 +365,120 @@ Ay maralım, Gülnaz, bala, ay maralım, Gülnaz!
 Aman, aman, aman, aman!…
 Ay maralım, Gülnaz, bala, ay maralım, Gülnaz!
 
-A d a m l a r.
+Adamlar.
 
 Dedin qocalıqda bir qız alasan, (2 dəfə)
 Cavan qızı alıb evə salasan.
 Ay belə is olmaz!…
 
-H a m b a l. A Məşədi, belim sınıbdır, sən gəl bir abbası da verginən.
-M ə ş ə d i İ b a d (lap azarlı kimi). A gedə, rədd ol başımdan! Mən nəyin dərdindəyəm, sən nəyin dərdindəsən. Təki mənim də dərdim sənin kimi bir abbası olaydı.
+Hambal. A Məşədi, belim sınıbdır, sən gəl bir abbası da verginən.
+Məşədi İbad (lap azarlı kimi). A gedə, rədd ol başımdan! Mən nəyin dərdindəyəm, sən nəyin dərdindəsən. Təki mənim də dərdim sənin kimi bir abbası olaydı.
 
-*Millətpərəst H ə s ə n q u l u b ə y gəlir.*
+*Millətpərəst Həsənqulubəy gəlir.*
 
-H ə s ə n q u l u b ə y. Məşədi İbad, salamünəleyküm. A kişi, bu nə işdir? Eşitdim ki, qızın iki adaxlısı vardır?
-M ə ş ə d i İ b a d. A Həsənqulu bəy, sən allah, indi insaf eləyin. Sənin yanında Rüstəm bəy demədi ki, qızı sənə verirəm?
-H ə s ə n q u l u b ə y. Dedi!
-M ə ş ə d i İ b a d. Sonra məni evinə çağırmadı?
-H ə s ə n q u l u b ə y. Çağırdı!
-M ə ş ə d i İ b a d. Siz də qonaq gəlmədiniz?
-H ə s ə n q u l u b ə y. Gəldik!
-M ə ş ə d i İ b a d. Qonaqlıqda məni mübarəkbad eləmədiniz?
-H ə s ə n q u l u b ə y. Elədik!
-M ə ş ə d i İ b a d. Birisi də mənə orada meymun demədi?
-H ə s ə n q u l u b ə y. Dedi.
-M ə ş ə d i İ b a d. Mən də onunla dalaşmadım?
-H ə s ə n q u l u b ə y. Dalaşdın!
-M ə ş ə d i İ b a d. Siz də bizi aralaşdırmadınız?
-H ə s ə n q u l u b ə y. Aralaşdırdıq!
-M ə ş ə d i İ b a d (bərkdən). Bəs bu nə kələkdir ki, Rüstəm bəy mənim başıma gətirir, özü də hələ mənim beş min manat pulumu yeyibdir.
-H ə s ə n q u l u b ə y. Sən heç qəm eyləmə. İşi düzəltmək asandır. İstərsən mən düzəldərəm!
-M ə ş ə d i İ b a d. A kişi, atana allah rəhmət eyləsin, düzəlt, düzəlt yoxsa əhvalım çox pərişandır.
-H ə s ə n q u l u b ə y. Çox gözəl! Onda tez ol, bir beş yüz manat ver, çünki bu işdə bir balaca pul lazımdır.
-M ə ş ə d i İ b a d (təəccüb ilə). Nə? Beş yüz manat pul verim?!
-H ə s ə n q u l u b ə y. Əlbəttə, pulsuz olmaz ki!…
-M ə ş ə d i İ b a d. Ə kişi, vallah, mən dağıldım, mən söküldüm, mən bu qədər pulu haradan alım verim!
-H ə s ə n q u l u b ə y. Özün bilərsən, amma mən belə güman edirəm ki, beş min manat verən adam, beş yüz də verə bilər, artıq pul deyildir.
-M ə ş ə d i İ b a d (əlini qoynuna salıb pul çıxardır). Çünki oldun dəyirmançı, çağır gəlsin dən, Koroğlu! Bu bir yüz, bu iki yüz, bu üç yüz. Özün də mənə iki yüz boşlusan, elədi beş yüz.
-H ə s ə n q u l u b ə y. Hə!… İndi işi düzəldərəm, ancaq sən bir qəzetçi Rzanı da gör, çünki Rüstəm bəy qəzetədən çox qorxan adamdır. (Baxır). Aha, budur, özü də gəlir.
+Həsənqulubəy. Məşədi İbad, salamünəleyküm. A kişi, bu nə işdir? Eşitdim ki, qızın iki adaxlısı vardır?
+Məşədi İbad. A Həsənqulu bəy, sən allah, indi insaf eləyin. Sənin yanında Rüstəm bəy demədi ki, qızı sənə verirəm?
+Həsənqulubəy. Dedi!
+Məşədi İbad. Sonra məni evinə çağırmadı?
+Həsənqulubəy. Çağırdı!
+Məşədi İbad. Siz də qonaq gəlmədiniz?
+Həsənqulubəy. Gəldik!
+Məşədi İbad. Qonaqlıqda məni mübarəkbad eləmədiniz?
+Həsənqulubəy. Elədik!
+Məşədi İbad. Birisi də mənə orada meymun demədi?
+Həsənqulubəy. Dedi.
+Məşədi İbad. Mən də onunla dalaşmadım?
+Həsənqulubəy. Dalaşdın!
+Məşədi İbad. Siz də bizi aralaşdırmadınız?
+Həsənqulubəy. Aralaşdırdıq!
+Məşədi İbad (bərkdən). Bəs bu nə kələkdir ki, Rüstəm bəy mənim başıma gətirir, özü də hələ mənim beş min manat pulumu yeyibdir.
+Həsənqulubəy. Sən heç qəm eyləmə. İşi düzəltmək asandır. İstərsən mən düzəldərəm!
+Məşədi İbad. A kişi, atana allah rəhmət eyləsin, düzəlt, düzəlt yoxsa əhvalım çox pərişandır.
+Həsənqulubəy. Çox gözəl! Onda tez ol, bir beş yüz manat ver, çünki bu işdə bir balaca pul lazımdır.
+Məşədi İbad (təəccüb ilə). Nə? Beş yüz manat pul verim?!
+Həsənqulubəy. Əlbəttə, pulsuz olmaz ki!…
+Məşədi İbad. Ə kişi, vallah, mən dağıldım, mən söküldüm, mən bu qədər pulu haradan alım verim!
+Həsənqulubəy. Özün bilərsən, amma mən belə güman edirəm ki, beş min manat verən adam, beş yüz də verə bilər, artıq pul deyildir.
+Məşədi İbad (əlini qoynuna salıb pul çıxardır). Çünki oldun dəyirmançı, çağır gəlsin dən, Koroğlu! Bu bir yüz, bu iki yüz, bu üç yüz. Özün də mənə iki yüz boşlusan, elədi beş yüz.
+Həsənqulubəy. Hə!… İndi işi düzəldərəm, ancaq sən bir qəzetçi Rzanı da gör, çünki Rüstəm bəy qəzetədən çox qorxan adamdır. (Baxır). Aha, budur, özü də gəlir.
 
-*R z a vaqe olub Həsənqulu bəyə baş əyir və Məşədi İbadın yanına gedir.*
+*Rza vaqe olub Həsənqulu bəyə baş əyir və Məşədi İbadın yanına gedir.*
 
-R z a bə y. Salamünəleyküm, Məşədi! A kişi, bu nə əhvalatdır, deyirlər ki, qızın iki adaxlısı var imiş!
-M ə ş ə d i İ b a d: Ay Rza bəy, səndən bir təvəqqəm var, sən gəl qələmi al əlinə və bu əhvalatı qəzetdə yaz, Rüstəm bəyi biabır eylə, çox təvəqqə edirəm!
-R z a b ə y. Bağışlayın, Məşədi, mən onu eyləyə bilmərəm!
-M ə ş ə d i İ b a d. Neyçün?
-R z a b ə y. Çünki o cür şey mənim məsləkimə müğayirdir, bu iş sənin öz xüsusi işindir, camaata nə dəxli var qəzetdə yazam?!
-M ə ş ə d i İ b a d. A kişi, vallah, elə bunun özü qəzet əhvalatıdır.
-R z a b ə y …. Yox, Məşədi. Mən bacarmaram və heç vaxt müğyir-məslək iş görə bilmərəm!
-M ə ş ə d i İ b a d (əlini cibinə salıb, bir yüzlük çıxardır və guya kağız əvəzinə göstərir.). A kişi; axır bu bir parça kağızı yazmaq çətin şeydirmi?
-R z a b ə y (pulu görür). Hə!… Bu başqa məsələdir, indi başa düşdüm ki, sən nə deyirsən; yazaram, çox yaxşı yazaram!
-M ə ş ə d i İ b a d. Bax, elə yaz ki, xalq oxuyub Rüstəm bəyə zad eyləsin….. Adı nədir?!… Siz ona nə deyirsiniz?
-R z a b ə y. İzhari-nifrət!
-M ə ş ə d i İ b a d. Hə, hə!… İzhari-nifrət, izhari-nifrət!
+Rzabəy. Salamünəleyküm, Məşədi! A kişi, bu nə əhvalatdır, deyirlər ki, qızın iki adaxlısı var imiş!
+Məşədi İbad: Ay Rza bəy, səndən bir təvəqqəm var, sən gəl qələmi al əlinə və bu əhvalatı qəzetdə yaz, Rüstəm bəyi biabır eylə, çox təvəqqə edirəm!
+Rzabəy. Bağışlayın, Məşədi, mən onu eyləyə bilmərəm!
+Məşədi İbad. Neyçün?
+Rzabəy. Çünki o cür şey mənim məsləkimə müğayirdir, bu iş sənin öz xüsusi işindir, camaata nə dəxli var qəzetdə yazam?!
+Məşədi İbad. A kişi, vallah, elə bunun özü qəzet əhvalatıdır.
+Rzabəy …. Yox, Məşədi. Mən bacarmaram və heç vaxt müğyir-məslək iş görə bilmərəm!
+Məşədi İbad (əlini cibinə salıb, bir yüzlük çıxardır və guya kağız əvəzinə göstərir.). A kişi; axır bu bir parça kağızı yazmaq çətin şeydirmi?
+Rzabəy (pulu görür). Hə!… Bu başqa məsələdir, indi başa düşdüm ki, sən nə deyirsən; yazaram, çox yaxşı yazaram!
+Məşədi İbad. Bax, elə yaz ki, xalq oxuyub Rüstəm bəyə zad eyləsin….. Adı nədir?!… Siz ona nə deyirsiniz?
+Rzabəy. İzhari-nifrət!
+Məşədi İbad. Hə, hə!… İzhari-nifrət, izhari-nifrət!
 
-*Bu halda intelligent H ə s ə n gəlir.*
+*Bu halda intelligent Həsən gəlir.*
 
-H ə s ə n b ə y. Sən keçən səfər məni askarbit eləmişsən, zato mən səni suda çəkmişəm.
-M ə ş ə d i İ b a d. A kişi, sən allah, əl çək məndən. Mənə meymun dedin bəs deyil, sonra da suda çəkirsən?!
-H ə s ə n b ə y. Xeyr, əl çəkmərəm, gərək sudda cavab verəsən.
-M ə ş ə d i İ b a d. Ay camaat, mən burda öz həşrimə qalmışam, bu da gəlibdir ki, səni suda çəkirəm!
-H ə s ə n q u l u b ə y. (Məşədini bəri çəkir). Məşədi, ağzına bir şey ver, rədd olsun!
-M ə ş ə d i İ b a d. Yəni buna da pul verim?
-H ə s ə n q u l u b ə y. Bir əlli manat ver, əl çəkər.
-M ə ş ə d i İ b a d (çıxardır). Ala, ala, rədd ol bas?mdan!…
-H ə s ə n b ə y. Eto druqoye delo. Ərizəmi geri alaram.
-M ə ş ə d i İ b a d. Diriqoy, ya qeyri diriqoy….
-H a m b a l. A Məşədi, bu qədər xəlqə pul paylıyırsan, mənə də bir abbası ver, belimi sındırbısan!
-M ə ş ə d i İ b a d. Əşi, rəddə o ol yana, bir sən qalmışdın ki, məni soyasan. (Yüyurür hambalın üstə, hambal qaçır, amma sonra yenə gəlir).
-H ə s ə n q u l u b ə y. Həzərat! Gəlin bu məsələni müzakirəyə qoyaq. Axı belə iş olmaz ki, Rüstəm bəy eyləyir, bu kişi də axı yazıqdır. Pulu gedir, özü də biabır olur. Gəlin bu saat Rüstəm bəyi bura çağıraq və onunla seryoznı danışaq!
-H a m ı. Əlbəttə, əlbəttə.
+Həsənbəy. Sən keçən səfər məni askarbit eləmişsən, zato mən səni suda çəkmişəm.
+Məşədi İbad. A kişi, sən allah, əl çək məndən. Mənə meymun dedin bəs deyil, sonra da suda çəkirsən?!
+Həsənbəy. Xeyr, əl çəkmərəm, gərək sudda cavab verəsən.
+Məşədi İbad. Ay camaat, mən burda öz həşrimə qalmışam, bu da gəlibdir ki, səni suda çəkirəm!
+Həsənqulubəy. (Məşədini bəri çəkir). Məşədi, ağzına bir şey ver, rədd olsun!
+Məşədi İbad. Yəni buna da pul verim?
+Həsənqulubəy. Bir əlli manat ver, əl çəkər.
+Məşədi İbad (çıxardır). Ala, ala, rədd ol bas?mdan!…
+Həsənbəy. Eto druqoye delo. Ərizəmi geri alaram.
+Məşədi İbad. Diriqoy, ya qeyri diriqoy….
+Hambal. A Məşədi, bu qədər xəlqə pul paylıyırsan, mənə də bir abbası ver, belimi sındırbısan!
+Məşədi İbad. Əşi, rəddə o ol yana, bir sən qalmışdın ki, məni soyasan. (Yüyurür hambalın üstə, hambal qaçır, amma sonra yenə gəlir).
+Həsənqulubəy. Həzərat! Gəlin bu məsələni müzakirəyə qoyaq. Axı belə iş olmaz ki, Rüstəm bəy eyləyir, bu kişi də axı yazıqdır. Pulu gedir, özü də biabır olur. Gəlin bu saat Rüstəm bəyi bura çağıraq və onunla seryoznı danışaq!
+Hamı. Əlbəttə, əlbəttə.
 
-*Qapını döyürlər. R ü s t ə m b ə y gəlir.*
+*Qapını döyürlər. Rüstəmbəy gəlir.*
 
-M u s i q i
+Musiqi
 
 Böylə olmaz ki, sən aldadasan bizi,
 Sən verirsən qızı
 Özgə adama ərə getsin. (2 dəfə)
 Bəs bu kişi yazıq necə etsin? (2 dəfə)
 
-M ə ş ə d i İ b a d.
+Məşədi İbad.
 
 Alaha and olsun, budur deyirəm:
 Qızı mənə, qızı mənə gərək verəsən.
 Verməsən hərgah, eylərəm bədnam,
 Çünki mən bir adamam, baxmaram bəyə.
 
-H a m ı. Böylə olmaz ki, sən…. (i.a….).
-R ü s t ə m b ə y. Sözün doğrusu, mən qanmıram ki, siz nə deyirsiniz!
-M ə ş ə d i İ b a d. Necə qanmırsan? Mənim pulumu yeyib, yalandan deyirsən ki, qızı sənə verəcəyəm, amma özgəsinə verirsən.
-R ü s t ə m b ə y. Kim deyir onu?
-M ə ş ə d i İ b a d. Öz gözümlə gördüm ki, sənin qızının yanında bir cavan oğlan durubdur, soruşdum ki, ədə, sən kimsən, dedi: mən qızın adaxlısıyam!
-R ü s t ə m b ə y. Ha, ha, ha!… O kişi zarafat edibdir. Bilirsənmi o kimdir? O qızın öz dayısıdır. Səninlə lotuluq eləyibdir. Sən də inanırsan və bir də (onlara) Həsənqulu bəy, Rza bəy, sizin üçün eyb olsun ki, bu cürə axmaq sözə inanıb, mənim qapıma gəlirsiniz. Mən çox inciyirəm.
-H ə s ə n q u l u b ə y. Rüstəm bəy, vallah, bağışla bizi, Məşədi İbad yoldan çıxartdı.
-R z a b ə y. Sən alah incimə bizdən, burada, rus demişkən, nedarazumeniya əmələ gəlibdir.
-M ə ş ə d i İ b a d (Rüstəm bəyə tərəf gedib, əlindən tutur). Bağışla, bəy, allah səndən razı olsun ki, bizi şəkki-şübhədən çıxartdın. Amma, vallah, əhvalım çox pərişan olmuşdu. Ə kişi, mən deyirəm ki, axı Rüstəm bəy kişidir, belə şey eləməz. Qərəz ki, allah şeytana lənət eyləsin! (Gülə-gülə). Rüstəm bəy mən istəyirəm ki, toyu bu günlərdə başlayam. Nə deyirsən?
-R ü s t ə m b ə y. Çox da yaxşı olar, nə qədər tez olsa, bir o qədər yaxşıdır.
-M ə ş ə d i İ b a d. Onda mən bu gün istixarə elətdirərəm, bu yaxın xoş günlərin birində toyumuzu başlarıq.
-H a m ı. Allah mübarək eyləsin! Məşədi İbad toy hamamında bir yerdə çimək.
-M ə ş ə d i İ b a d. İnşaallah, bir yerdə çimərik. (Kənara). Bu şərtlə ki, hamam pulu sizdən.
+Hamı. Böylə olmaz ki, sən…. (i.a….).
+Rüstəmbəy. Sözün doğrusu, mən qanmıram ki, siz nə deyirsiniz!
+Məşədi İbad. Necə qanmırsan? Mənim pulumu yeyib, yalandan deyirsən ki, qızı sənə verəcəyəm, amma özgəsinə verirsən.
+Rüstəmbəy. Kim deyir onu?
+Məşədi İbad. Öz gözümlə gördüm ki, sənin qızının yanında bir cavan oğlan durubdur, soruşdum ki, ədə, sən kimsən, dedi: mən qızın adaxlısıyam!
+Rüstəmbəy. Ha, ha, ha!… O kişi zarafat edibdir. Bilirsənmi o kimdir? O qızın öz dayısıdır. Səninlə lotuluq eləyibdir. Sən də inanırsan və bir də (onlara) Həsənqulu bəy, Rza bəy, sizin üçün eyb olsun ki, bu cürə axmaq sözə inanıb, mənim qapıma gəlirsiniz. Mən çox inciyirəm.
+Həsənqulubəy. Rüstəm bəy, vallah, bağışla bizi, Məşədi İbad yoldan çıxartdı.
+Rzabəy. Sən alah incimə bizdən, burada, rus demişkən, nedarazumeniya əmələ gəlibdir.
+Məşədi İbad (Rüstəm bəyə tərəf gedib, əlindən tutur). Bağışla, bəy, allah səndən razı olsun ki, bizi şəkki-şübhədən çıxartdın. Amma, vallah, əhvalım çox pərişan olmuşdu. Ə kişi, mən deyirəm ki, axı Rüstəm bəy kişidir, belə şey eləməz. Qərəz ki, allah şeytana lənət eyləsin! (Gülə-gülə). Rüstəm bəy mən istəyirəm ki, toyu bu günlərdə başlayam. Nə deyirsən?
+Rüstəmbəy. Çox da yaxşı olar, nə qədər tez olsa, bir o qədər yaxşıdır.
+Məşədi İbad. Onda mən bu gün istixarə elətdirərəm, bu yaxın xoş günlərin birində toyumuzu başlarıq.
+Hamı. Allah mübarək eyləsin! Məşədi İbad toy hamamında bir yerdə çimək.
+Məşədi İbad. İnşaallah, bir yerdə çimərik. (Kənara). Bu şərtlə ki, hamam pulu sizdən.
 
-H a m ı.
+Hamı.
 
 Məşdi İbad, çox mübarək olsun!
 Toyun sənin çox mübarək əst! (2dəfə)
 
-M ə ş ə d i İ b a d.
+Məşədi İbad.
 
 Çox cağ olun, çox da razıyam,
 Zəhmət çəkib iş düzəltdiniz.
 
-H a m ı.
+Hamı.
 
 Məşdi İbad, çox mübarək olsun!
 Toyun sənin çox mübarək olsun!
 Çox mübarək olsun, çox mübarək olsun!
 Olsun, olsun, olsun, olsun!…
 
-P ə r d ə
+Pərdə

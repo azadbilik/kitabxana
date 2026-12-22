@@ -46,7 +46,7 @@ yönü bəri baxan dağların arxasına uçur.
 
 **Kamran**. Heç şəkk yoxdur. Biz vətən ilə əlaqədar olub xalqı hazırlamalıyıq. Hazırladıqdan sonra hamımız gedib ona rəhbər olmalıyıq. Mənim dərin siyasi savadım yoxdur. Ola bilsin fikrimi asan izah eyləyə bilmirəm. Amma gərək belə olsun.
 
-**Fəramərz**. K a m r a n, sən cavansan, niyə bu məktəblərin birinə daxil olub oxumayırsan? Oxu, bizi də öyrət.
+**Fəramərz**. Kamran, sən cavansan, niyə bu məktəblərin birinə daxil olub oxumayırsan? Oxu, bizi də öyrət.
 
 **Kamran**. Məgər xəbərin yoxdur? Bir neçə gündən sonra məni fəhlə fakültəsinin tələbəsi görərsən.
 

@@ -13,13 +13,13 @@ sourceNote: 'https://az.wikisource.org/wiki/Knyaz%2FBe%C5%9Finci%20p%C9%99rd%C9%
 status: DRAFT
 ---
 -Berlində bir kafe-restoran… Sağda, solda birər qapı… ucda küçük bir səhnə… Səhnənin bir tərəfində beş-altı nəfərlik orkestra. Ən ortada rəqsə məxsus yer… Ətrafda müştərilərə məxsus masa və sandaliyələr… Mayısın ilk günü…
-Solomon bir yanda, bufet qarşısında qəzetə oqur. Xidmətçi q a d ı n l a r və q ı z l a r masaları silib təmizlər. Qadınlar şişman ikən qara gündən avurdları batmış, qızlar isə zəif solğun görünürlər.*
+Solomon bir yanda, bufet qarşısında qəzetə oqur. Xidmətçi qadınlar və qızlar masaları silib təmizlər. Qadınlar şişman ikən qara gündən avurdları batmış, qızlar isə zəif solğun görünürlər.*
 
-K n y a z
+Knyaz
 (içəridən dəhşətlə bağırar)
 Onlar, yenə onlar, yenə onlar!..
 
-S o l o m o n
+Solomon
 (xidmətçi qızlardan birinə)
 Çıldırdımı Knyaz, nə xəbər var?
 Get, Lenaya anlat ki, usandıq,
@@ -31,9 +31,9 @@ Pək başqadır almandakı xislət,
 Bir yerdə əgər yoqsa nəzafət,
 Yaqlaşmaz, edər bəlkə də nifrət.
 
--Bu sırada saçları ağarmış K n y a z bir əldə əsa, bir əldə ağ qalpağı, əski ağ milli qiyafədə qapıdan girər. Bahar olduğuna baqmayaraq boynu xəzli qalın paltosu da üstündə bulunur. Hənuz görünmədən səsi eşidilər. İçəri girincə əlini köksünə vurub komanda edər kibi gürlər.*
+-Bu sırada saçları ağarmış Knyaz bir əldə əsa, bir əldə ağ qalpağı, əski ağ milli qiyafədə qapıdan girər. Bahar olduğuna baqmayaraq boynu xəzli qalın paltosu da üstündə bulunur. Hənuz görünmədən səsi eşidilər. İçəri girincə əlini köksünə vurub komanda edər kibi gürlər.*
 
-K n y a z
+Knyaz
 Knyaz! Bu nasıl ad?
 Hər seyhəsi isyan, acı fəryad!..
 Yoq şübhə ki, dünya dolu knyaz.
@@ -109,18 +109,18 @@ Yardım!.. Ona yardım!..
 Yardım!.. Bana yardım!..
 (Həmən gözünə yanğın görünər, sağ qapıdan dışarı fırlar.)
 
-S o l o m o n
+Solomon
 (Qapını kilidlər. Xidmətçi qızlardan birinə)
 Durma, qoş doktora, söylərsən ki,
 Bağçadan gəlsin… o görmüşdür evi.
--Qız çıqar. Son moda ilə geyinmiş alman müştəriləri… Qadın və erkək olaraq ikişərüçər gəlir, oturarlar. Kəndilərinə yanaşan xidmətçilərinə ufaq-təfək yemək, çay, qəhvə, bira, limonata kibi şeylər ısmarlayar, öz aralarında qonuşarlar. Bu sırada Anton yolçu qıyafətində gəlir, boş bir masa qarşısında oturub cağara yaqar. Bütün xidmətçilər məşğul olduğundan S o l o m o n ona külqabı gətirir. Anton onu görüncə tanır, həmən qalqar, əlini sıqaraq.*
+-Qız çıqar. Son moda ilə geyinmiş alman müştəriləri… Qadın və erkək olaraq ikişərüçər gəlir, oturarlar. Kəndilərinə yanaşan xidmətçilərinə ufaq-təfək yemək, çay, qəhvə, bira, limonata kibi şeylər ısmarlayar, öz aralarında qonuşarlar. Bu sırada Anton yolçu qıyafətində gəlir, boş bir masa qarşısında oturub cağara yaqar. Bütün xidmətçilər məşğul olduğundan Solomon ona külqabı gətirir. Anton onu görüncə tanır, həmən qalqar, əlini sıqaraq.*
 
-A n t o n
+Anton
 Əfv edərsin, Solomon, ah, Solomon!
 Pək dəyişmişsin…
 (Bir-birinin əlini sıqaraq bərabər oturarlar.)
 
-S o l o m o n
+Solomon
 (başını sallayaraq)
 Əzizim, Anton!
 Bən deyil, sən də dəyişdin… hətta
@@ -137,11 +137,11 @@ Həpsi keyf əhli ikən Moskovada;
 Bir qraf zevcəsi!.. Baq, onlar da
 Milyoner ailəsindən…
 
-A n t o n
+Anton
 Əcəba!?
 Knyazın halı nasıldır, nerdə?
 
-S o l o m o n
+Solomon
 (yan qapını göstərər)
 Burda bir qülbəsi var: pəjmürdə…
 Qara saçlar ağarıb bir yılda,
@@ -149,7 +149,7 @@ Qara saçlar ağarıb bir yılda,
 İştə çılğın kibi bir xastadır o,
 Onu məhv eylədi nankör Şakro…
 
-A n t o n
+Anton
 (gülərək)
 Knyazın sərvəti zəhr olmuş ona,
 Biri İsveçrədə anlatdı bana.
@@ -160,7 +160,7 @@ Tam səfalətdə bıraqmışdır onu.
 Ac, ümidsiz qalaraq bir aqşam
 İntihar eyləmiş…
 
-S o l o m o n
+Solomon
 Ah, sərsəm adam!..
 (Başını mə’nalı bir tevrlə sallar.)
 Məhv edən məhv olur, əlbət, bir gün,
@@ -168,14 +168,14 @@ Bəncə Anton da bir az suçlu… düşün,
 Şakro çaldıysa onun sərvətini,
 Sən də saydın hiçə heysiyyətini.
 
-A n t o n
+Anton
 Bən nə yapdım ona?
 
-S o l o m o n
+Solomon
 Jasmen, Jasmen!?
 O küçük şeymi?
 
-A n t o n
+Anton
 İnan, köydə ikən
 Biz bərabər sevişirdik… heyfa
 Bən çalışmaqda ikən fabrikada,
@@ -186,17 +186,17 @@ Sonra həp sərvəti əldən getdi,
 O da ayrıldı həmən nifrətlə,
 Bunda bən suçlumuyum, sən söylə?
 
-S o l o m o n
+Solomon
 Əcəba nerdə o afət, nerdə?
 
-A n t o n
+Anton
 Gələcək şimdi, yaqın bir yerdə…
 
-S o l o m o n
+Solomon
 Yoq, saqın, gəlməsin əsla, yaramaz,
 Çıldırır bir daha çılğın Knyaz.
 
-A n t o n
+Anton
 Knyazın bildiyi Jasmen başqa,
 Onda yoq əski kokotluq əsla.
 Atılıb şimdi əmək cəbhəsinə,
@@ -204,7 +204,7 @@ Səs verir həp əzilənlər səsinə.
 
 Lena səhnədə görünür, musiqi ilə həmahəng olaraq şərqi söylər.
 
-L e n a
+Lena
 Ey sallana-sallana
 Uçan qərib durnalar!
 Bən doydum şirin cana,
@@ -232,7 +232,7 @@ Sevdalı bülbüllərə,
 
 Lena çəkilər. Hər tərəfdən alqışlar. Təkrar görünər, şərqi söylər.
 
-L e n a
+Lena
 Bilmədim də gönül verdim hər gülə,
 Yaraladı acı dikənlər bəni.
 Yan baqıb süzdülər bin bir naz ilə
@@ -248,53 +248,53 @@ Hər gün önümdə diz çökənlər bəni.
 
 -Şiddətli alqış… Lena son iki misrayı təkrar edər, "ah" deyə bayğınca bir halda arqadakı sandaliyəyə oturur. Içəridən gələn bir xidmətçinin yardımı ilə qalqıb gedər. Kafedəki seyrçiləri acı bir sükut qaplar.*
 
-A n t o n
+Anton
 (təlaşla qalqar)
 Görünür pək acıdır halı onun.
 
-S o l o m o n
+Solomon
 (qolundan tutaraq)
 Hiç məraq etmə, bu hər günkü oyun…
 
-A n t o n
+Anton
 Əcəba, xastamı?
 
-S o l o m o n
+Solomon
 Qansız, cansız…
 
 O çalışmazsa bütün ac qalırız.
 
-A n t o n
+Anton
 Ona yardım edəlim… Ah, nə yazıq!..
 (Antona yemək gəlir.)
 
-S o l o m o n
+Solomon
 Sən ye, iç!.. Şimdi keçər bayğınlıq.
 (Sağ qapıdan çıqar.)
 
-İ x t i y a r a l m a n
+İxtiyar alman
 (öksürür, qalın səslə, yanındakı qadınla sarışın qıza işarətlə)
 Qızcığaz bir daha çıqmaz, gedəlim.
 
-Q a d ı n
+Qadın
 Kim bilir, bəlkə çıqar, səbr edəlim.
 
-İ x t i y a r a l m a n
+İxtiyar alman
 (öksürür)
 Bəlli şey, halı pərişan, çıqamaz.
 
-Q a d ı n
+Qadın
 (sarışın qızı göstərir)
 Qızımız rəqs edəcək, bəklə bir az.
 
-İ x t i y a r a l m a n
+İxtiyar alman
 (öksürür, soğuqqanlı)
 Nə çıqar? Rəqs edəcəkmiş qızımız!?
 
-Q a d ı n
+Qadın
 Siz gedin, biz də bir azdan çıqarız.
 
-İ x t i y a r a l m a n
+İxtiyar alman
 Pək gözəl… Siz deyən olsun, qalınız,
 Hoplayıb rəqs edərək, zevq alınız.
 
@@ -303,11 +303,11 @@ Nə rəzalət, nə rəzalət!.. Ən son…
 Xalqı həp sapdıracaq "çarlston".
 (Qalqıb gedər)
 
-S a r ı ş ı n q ı z
+Sarışın qız
 İştə əmcəm darılır, annəciyim,
 Gedəlim biz də…
 
-Q a d ı n
+Qadın
 Düşün bir, çiçəyim!
 Baban ölmüş də cihan hərbində.
 Qolu yoq… İştə səqət əmcən də.
@@ -318,74 +318,74 @@ Rəqsdən məqsədimiz iştə bizim,
 Eyi bir eş bulalım yavrumuza,
 Borcumuz çıqdı bu günlər boğaza…
 
-S a r ı ş ı n q ı z
+Sarışın qız
 Bilirim… Ah, nə qadar miskin rol!..
 
-Q a d ı n
+Qadın
 Sıqılıb durma, saqın, nəş’əli ol!
 
 B*u sırada bütün orkestra "çarlston" çalmağa başlar. Salondakı erkəklər qomşu masalardakı qızlara yanaşır, baş əyib rəqsə də’vət edərlər. O cümlədən sarışın qız da kəndisinə yanaşan bir gəncin qoluna girib iştirak edər. Rəqs getdikcə canlı və həyəcanlı bir hal alır. Səhnədəki kamançı rəqs dəvam etdikcə həm ayaq üzərində kaman çalar, həm də rəqs edənləri komikcə hərəkətlə təqlid edər, məclisi nəş’ələndirməyə çalışır. Kənar masada oturmuş şişman bir alman narin hərəkətlərlə omuzlarını, əl-qolunu oynatır, nəzərləri cəlb edər. Solomon geri qayıdır.*
 
-S a r ı ş ı n q ı z
+Sarışın qız
 (orkestra susarkən sinirli və sarsılmış bir halda anasına yaqlaşır)
 Gedəlim…
 
-Q a d ı n
+Qadın
 Söylə, nə olmuş?!
 
-S a r ı ş ı n q ı z
+Sarışın qız
 Artıq
 Həzm olunmaz qaba əxlaqsızlıq…
 
-Q a d ı n
+Qadın
 Qız! Nə olmuş, nə demişdir o sana?
 
-S a r ı ş ı n q ı z
+Sarışın qız
 Gedəlim, ah, gedəlim, sorma bana…
 
-Q a d ı n
+Qadın
 Föhşə də’vətmi?
 
-S a r ı ş ı n q ı z
+Sarışın qız
 Yetər, sorma, yetər!
 Bu həyat iştə ölümdən də betər…
 
--Nifrətli adımlarla dışarı çıqar, qadın da gələn xidmətçiyə para verib kəndini izlər. Çalğıçılar səhnədən çəkilir. Digər müştərilər də ikişər-üçər hesab kəsib salonu tərk edərlər. Le n a gələr. Solomon ciğarasını yaqaraq ayaqda gəzinir.*
+-Nifrətli adımlarla dışarı çıqar, qadın da gələn xidmətçiyə para verib kəndini izlər. Çalğıçılar səhnədən çəkilir. Digər müştərilər də ikişər-üçər hesab kəsib salonu tərk edərlər. Lena gələr. Solomon ciğarasını yaqaraq ayaqda gəzinir.*
 
-A n t o n
+Anton
 Lena!
 
-L e n a
+Lena
 Ah, Anton!
 (Düşünərlər.)
 
-A n t o n
+Anton
 Əzizim, gəl, gəl!
 Səni görmək nə səadət, nə gözəl…
 
 Lenanın əlini sıqar. O bir az soyuq və e’tinasız görünər. Solomon cığara içərək düşüncəyə dalar.
 
-L e n a
+Lena
 Kim bilir, bəlkə!?
 
-A n t o n
+Anton
 Müəmmalı sual!?
 Pək dəyişdin, bu nə surət, bu nə hal?
 
-L e n a
+Lena
 İnqilab iştə dəyişdirdi bizi,
 Ayırıb durdu həmən cümləmizi.
 
-A n t o n
+Anton
 Sadə bir bizmi?.. Dəyişməkdə cihan,
 Qaçıyor şimdi oğullar babadan.
 Ana qızdan, bacı qardaşdan uzaq…
 
-L e n a
+Lena
 (onun sözünü kəsərək)
 Həp qarın qavğası, yoq başqa məraq.
 
-A n t o n
+Anton
 Doğru, hər qavğa qarından doğuyor,
 Bilərək qardaşı qardaş boğuyor.
 Masqalar yırtılaraq; hər məslək
@@ -397,25 +397,25 @@ Sən bu sən’ətlə əgər yurdunda
 Oqşasan zevqini şən gürcülərin,
 Daha məqbul olur, əlbət, hünərin.
 
-L e n a
+Lena
 Bən gedərsəm nə olur xəstə babam?
 Bən ki, bir an belə onsuz duramam.
 
-A n t o n
+Anton
 Nə olur, sən get, o qalsın burada,
 Öylə sərxoşlara yer yoq orada.
 
-L e n a
+Lena
 (sarsılaraq)
 Ah, nə çirkin, nə çəkilməz qabalıq!
 O ki, yapmış sana az-çoq babalıq.
 (Sinirli adımlarla içəri odaya keçər.)
 
-S o l o m o n
+Solomon
 O təsəlli umuyorkən səndən,
 Müztərib qəlbini qırdın yenidən.
 
-A n t o n
+Anton
 (yarımqəhqəhə ilə)
 Bəndə zənnimcə qüsur yoqdu, xayır,
 İncə bir tərbiyə!.. Hiçdən darılır.
@@ -424,18 +424,18 @@ Bu sırada dışarıda beynəlmiləl marşı çalınar, Anton pəncərəyə qoş
 
 İştə beynəlmiləl ahəngi…
 
-S o l o m o n
+Solomon
 Əvət.
 
-A n t o n
+Anton
 Nə gözəl!?
 
-S o l o m o n
+Solomon
 (ona yaqlaşaraq)
 İştə budur hürriyyət,
 Burda hər məsləkə vardır hörmət.
 
-A n t o n
+Anton
 (onun sözlərini aldırmayaraq, məczub bir halda)
 Bu nə sətvət, nə şətarət!
 (Solomona)
@@ -449,13 +449,13 @@ Yeni dünyayı tamaşa edəyim.
 
 Şapkasını alaraq sol tərəfdən çıqar. Lena ürkək bir halda geriyə dönür, həyəcan və təlaşla Solomona.
 
-L e n a
+Lena
 Ah, gəldi bıraqma,
 Çıldırmış, o pək qorqulu sima…
 
--Bu sırada K n y a z pərişan bir halda içəri girər. Paltosunu atmış, bir əlində parıparçalanmış qalpağı, bir əlində də əsa gürləməyə başlar. Didilib parçalanmış əlbisəsi, dağınıq saçları, qorqunc qıyafəti çıldırmış olduğuna şübhə bıraqmaz.*
+-Bu sırada Knyaz pərişan bir halda içəri girər. Paltosunu atmış, bir əlində parıparçalanmış qalpağı, bir əlində də əsa gürləməyə başlar. Didilib parçalanmış əlbisəsi, dağınıq saçları, qorqunc qıyafəti çıldırmış olduğuna şübhə bıraqmaz.*
 
-K n y a z
+Knyaz
 (Lenanı qolları arasına alır)
 Jasmen! Gözəl afət,
 Jasmen! Bu nə halət, nə qıyafət!..
@@ -467,14 +467,14 @@ Anlat, sana kim eylədi yardım?
 Ah, bən səni məhv oldu sanırdım.
 (Lenanı öpmək istər, o geri çəkilir.)
 
-S o l o m o n
+Solomon
 (Lenaya)
 Doktor hanya?
 
-L e n a
+Lena
 Yoq, gəlmədi hala…
 
-K n y a z
+Knyaz
 Doktormu? Saqın gəlməsin əsla!
 Yoq bəndə bir ağrı…
 Təyyarə verin, bir uçayım bən,
@@ -487,17 +487,17 @@ Yoq, uyquya dalmış, ayılıb gülsə də barı…
 Ah, gülsə o pək şən
 Binlərcə günəş parlayacaq hər gülüşündən…
 
-L e n a
+Lena
 (mütəəssir)
 Knyaz, ulu Knyaz!
 Halın nə fəna, gəl, uyu bir az.
 
-K n y a z
+Knyaz
 (qızı yaqalar, başdan-aşağı süzər, sərsəmcə bir gülüşlə)
 Sənsiz uyumam, ah, nə qadar işvəli dilbər!
 Aqşam uyuruz, həm də bərabər.
 
-L e n a
+Lena
 (sarsılıb geri çəkilər, ətrafa)
 Ya Rəb, nə olur kəndinə gəlsə,
 Fırlatdığı hər saçmayı bilsə!?
@@ -505,16 +505,16 @@ Fırlatdığı hər saçmayı bilsə!?
 Bir kərrə düşün, ah, qızınım bən,
 Bən Lenayım, əfsus!..
 
-K n y a z
+Knyaz
 Ah, sus!
 Aldatma xayır, sən qaçıyorsun yenə bəndən.
 
-L e n a
+Lena
 Knyaz!
 Ulu Knyaz!
 Yoq, Lena yalan bilməz, əmin ol.
 
-K n y a z
+Knyaz
 (qızğın və çılğın)
 Dəf’ ol! Bu da bir rol…
 Sən baldırı çıplaqlara uydun.
@@ -524,12 +524,12 @@ Qaçmaq, yenə qaçmaqmı?.. Rəzalət!
 Şakro hanı? Altınları versin,
 Versin də gəbərsin!..
 
-L e n a
+Lena
 (mütəəssir)
 Knyaz!
 Ulu Knyaz!
 
-K n y a z
+Knyaz
 Yoq, getmə, bıraqmam səni əsla!
 Knyaz seviyor Jasmeni hala.
 Zənn etmə ki, Berlindəki Knyaz
@@ -551,12 +551,12 @@ Dilbər hərəmim, sən nə gözəlsin.
 Yoq, yoq, bəni atma,
 Gəl, Knyazı satma!
 
-L e n a
+Lena
 (titrək səslə)
 Knyaz,
 Ulu Knyaz!
 
-K n y a z
+Knyaz
 Bən gönlümü verdim sana ancaq,
 Gəl, işvəli afət, bəni sən etmə oyuncaq.
 Bir busə ver ancaq şu dodaqdan,
@@ -565,24 +565,24 @@ Aqşam da bərabər uyuruz, nazlı gövərçin,
 Əlbət, bu xoş əyləncə səninçin.
 (Qaba və möhtəris bir tərzdə qucaqlayıb öpmək istər.)
 
-L e n a
+Lena
 (geri çəkilir, nifrətlə)
 Knyaz!..
 
-K n y a z
+Knyaz
 Bu nasıl naz?
 
-S o l o m o n
+Solomon
 (ortaya girir, sinirli)
 Knyaz, yetişir köklədiyin saz,
 Yoq, yoq, buna əsla dayanılmaz.
 Bir kərrə düşün, baq nə diyorsun,
 Hər an qızı təhqir ediyorsun?!
 
-L e n a
+Lena
 Bir Knyaza layiqmi bu rəftar!?
 
-K n y a z
+Knyaz
 (istehzalı təbəssümlə)
 Zənnində xəta var.
 (Bu sırada dışarıda alman milli marşı çalınır. Knyaz heyrətlə dinlər. Məğrur və möhtəşəm bir baqışla qızını üstdən aşağı süzər, çılğın qəhqəhələrlə.)
@@ -619,7 +619,7 @@ Yoq şübhə, bənim əmrimi bəklər.
 Vilhelmi zaman etdi oyuncaq.
 Qeysər, ulu qeysər bənim ancaq!
 Bən qeysərim amma,
-(S o l o m o n a)
+(Solomona)
 Hiç kimsəyə bildirmə, saqın, kimsəyə açma!
 (Birdən halı dəyişər, Solomonu şiddətlə silkələr.)
 Vilson, gidi Vilson!
@@ -629,35 +629,35 @@ Qorqaq və dönəksin.
 (Dəhşətlə bağırır.)
 Tacım hanı, ver tacımı?!
 
-S o l o m o n
+Solomon
 (yerdəki parçalanmış qalpağı göstərər.)
 İştə!
 (Sinirli.)
 Tacınla bərabər yerə keç bə!..
 
-K n y a z
+Knyaz
 (qalpağı yerdən alar)
 Bir qeysərə layiqmi bu? Haşa!
 (Təkrar yerə çırpar…)
 
-S o l o m o n
+Solomon
 (ətrafa)
 Dəhşətli tamaşa!..
 
 Lena yüzünü qapayaraq şiddətlə ağlar, Knyaz ona yaqlaşaraq.
 
-K n y a z
+Knyaz
 Yoq, ağlama əsla!
 Söz verdi dəmin Həzrəti-İsa,
 Annən dirilib şimdi məzardan çıqacaqdır,
 Göylərdə günəşlər yaqacaqdır.
 
-L e n a
+Lena
 (Solomona sarılaraq)
 Məhv oldu babam, ah, ona yardım, ona rəhm et.
 (Çocuqca hönkürtülərlə ağlar.)
 
-S o l o m o n
+Solomon
 (qolundan tutub qapıya doğru aparır)
 Yavrum, üzülürsün, bəni dinlə,
 Sən get!
@@ -665,67 +665,67 @@ Doktor gəlicək gəl bana söylə.
 
 Lena çıqmaq istərkən, Jasmen sadə yolçu qıyafətində Antonla bərabər gəlir. Knyazı o halda görüncə dona qalar.
 
-L e n a
+Lena
 Heyrət!
 
-A n t o n
+Anton
 Nə qıyafət!?
 
-S o l o m o n
+Solomon
 (Knyaza)
 Jasmen dediyin iştə şu afət!
 
-K n y a z
+Knyaz
 (nifrət və həyəcanla)
 Yoq, yoq, o süpürgə,
 Ağ bir ləkə… yaxud qara kölgə!..
 
-J a s m e n
+Jasmen
 (ətrafa)
 Ya Rəb, bu nə halət, nə qıyafət!
 (Knyaza)
 Knyaz, bəni əfv et!
 
-K n y a z
+Knyaz
 Sən kimsin? Əcayib şu nə xilqət!?
 Dəf’ ol da, çəkil get!
 
-A n t o n
+Anton
 Jasmen!
 
-J a s m e n
+Jasmen
 Gedəlim…
 
-K n y a z
+Knyaz
 Dur!
 (Hər ikisi şaşırır. Knyaz tatlı gülüşlərlə Antona yanaşır, omuzlarını oqşar.)
 Şakro bana istəkli oğuldur
 Xoş gəldin, əzizim, nə xəbər var?
 Onlar hanı?
 
-A n t o n
+Anton
 Kimlər?
 
-K n y a z
+Knyaz
 Canavarlar!
 Anton… o vəfasız Klopatra
 Xırsızla o nazəndə dilara…
 
-A n t o n
+Anton
 (sarsılmış və kinli)
 Knyaz! Bizi təhqir ediyorsun.
 
-K n y a z
+Knyaz
 (hiddətlə bağırır)
 Sus!.. Qeysərə knyazmı diyorsun!?
 
-A n t o n
+Anton
 (acı qəhqəhəylə)
 Qeysər qara qaplan…
 Knyaz da onun kölgəsi əl’an…
 Bu sırada dışarıda beynəlmiləl marşı çalınır.
 
-K n y a z
+Knyaz
 (geri çəkilərək, qorqaq və həyəcanlı)
 Dəhşət! Yenə dəhşət!
 Onlar gəliyor, iştə, fəlakət!
@@ -743,19 +743,19 @@ Yenə atəş!..
 Yenə atəş!..
 (hücum əmri verir kibi bir qurşun daha atar, içəri fırlar, içəridə üçdörd qurşun açılır. Lena başını əlləri arasına alıb ağlar.)
 
-J a s m e n
+Jasmen
 Heyrət!
 
-S o l o m o n
+Solomon
 Bu nə zillət!
 
-A n t o n
+Anton
 Nə səfalət!..
 
-S o l o m o n
+Solomon
 Yardım, ona yardım?
 
-K n y a z
+Knyaz
 (çıqar)
 Lazım deyil əsla bana yardım,
 Məhv olsa da Jasmen…
@@ -766,24 +766,24 @@ Yenə atəş!..
 Yenə atəş!..
 (kəndi alnını nişan alır, qurşun açıldığı kibi düşər.)
 
-L e n a
+Lena
 Eyvah!..
 (Acı göz yaşları ilə cənazənin üzərinə qapanır)
 
-S o l o m o n
+Solomon
 Nə dəhşət!?..
 
-J a s m e n
+Jasmen
 Nə fəlakət!?
 
-K n y a z
+Knyaz
 (can çəkişərək son nəfəsində)
 Ah, onları… məhv etməli…
 
-S o l o m o n
+Solomon
 Heyhat!..
 
-A n t o n
+Anton
 (məğrur)
 Qeysərlərə, knyazlara ən şanlı mükafat!!!
 Pərdə

@@ -21,9 +21,9 @@ Edin izzət bu izzətli qonaqə,
 O həzrətdən sizə fərman çıxıbdır.
 Bər Məhəmməd və alihü səlavat!….
 
-Camaat salavat çəkir, çavuş Ə l ə l f ə l a h, F a z i l M ə h ə m m ə d i b n Y ə q u b, H a c ı B a ğ d a d, K ə r b ə l a y ı T ü r b ə t və M ə k k ə M ə h ə m m ə d, bunlardan sonra övrətlər — Ü m m i G ü l s ü m, Ə m i n ə, S ə k i n ə…. Ə l ə l f ə l a h bir atın cilovundan çəkir, atın üstündə xurcun, içində ölü sümükləri görsənir. Adamların dalınca dörd kəcavə, hərəsi bir qatıra yüklənmiş. Bunlardan savayı çox kişi və övrət gəlməkdədir. Hacı Məhəmmədəli fərşfüruş, Hacı Xudaverdi Hacı Cəfər də burada durub ağlayırlar. Bir tərəfdən dəlilər, Molla Abbas, Farmasyon Rüstəm, Sərsəm Heydər, Həmzad Qurban, Cinni Mustafa, Pırpız Sona, Şimrəli əlində şallaq dəliləri gözləyir.
+Camaat salavat çəkir, çavuş Ələlfəlah, Fazil Məhəmməd ibn Yəqub, Hacı Bağdad, Kərbəlayı Türbət və Məkkə Məhəmməd, bunlardan sonra övrətlər — Ümmi Gülsüm, Əminə, Səkinə…. Ələl fəlah bir atın cilovundan çəkir, atın üstündə xurcun, içində ölü sümükləri görsənir. Adamların dalınca dörd kəcavə, hərəsi bir qatıra yüklənmiş. Bunlardan savayı çox kişi və övrət gəlməkdədir. Hacı Məhəmmədəli fərşfüruş, Hacı Xudaverdi Hacı Cəfər də burada durub ağlayırlar. Bir tərəfdən dəlilər, Molla Abbas, Farmasyon Rüstəm, Sərsəm Heydər, Həmzad Qurban, Cinni Mustafa, Pırpız Sona, Şimrəli əlində şallaq dəliləri gözləyir.
 
-F a z i l M ə h ə m m ə d i b n Y ə q u b (əllərini qaziyul-hacata qalxızıb, bəlağət ilə deyir). Allahümmə inni əsəlükə biismikə ya rəhman
+Fazil Məhəmməd ibn Yəqub (əllərini qaziyul-hacata qalxızıb, bəlağət ilə deyir). Allahümmə inni əsəlükə biismikə ya rəhman
 
 ya rəhim! Sübhanallah, lailahə illa əntəl-qövs-əlqövs külli şeyin qədir. Ey məşəril-xəlayiq! Ey islam ümməti! Ey yer üzünün şiələri! Bilin və agah olun ki, dünyanı bədbəxtlik hər tərəfdən əhatə edibdi. Bunun ümdə səbəbi gün-gündən artmaqda olan məsiyyətlərin vücudi ki,
 
@@ -31,59 +31,59 @@ ibarət olsun dəli kişilərin övrətlərinin sahibsiz qalmağından. Bir sur�
 
 [Həzrət Yəqubdan rəvayətdir ki, əgər müsəlman arvad bir müddət sahibsiz qalsa, yetmiş min mələk o vilayətin əhalisinə lənət oxuyar.]
 
-C a m a a t. Lənət!
+Camaat. Lənət!
 
-F a z i l M ə h ə m m ə d (ağlayır). Indi bir mülahizə buyurun görün, bir məmləkətə ki, yetmiş min mələk lənət oxuya, əlbəttə, orada dünya-aləm dərhəm-barhəm olacaq. Ey yer üzünün şiələri, bu gün cümə günüdür, yəni bina bərəvayəti-ibn Həsən Səid ibn Ömər Həsən
+Fazil Məhəmməd (ağlayır). Indi bir mülahizə buyurun görün, bir məmləkətə ki, yetmiş min mələk lənət oxuya, əlbəttə, orada dünya-aləm dərhəm-barhəm olacaq. Ey yer üzünün şiələri, bu gün cümə günüdür, yəni bina bərəvayəti-ibn Həsən Səid ibn Ömər Həsən
 
 qeyr vahid, qalə yəxrucü qiamüna əhlül-beyt yövmül-cümə…. Baxın məğrib tərəfinə: gün oradan tülü edir; baxın məşriq tərəfinə: gün oradan qürub edir. (başını qalxızıb göyə baxır. Camaat təəccüblü məqrib və məşriq tərəfə baxır).
 
-F a z i l M ə h ə m m ə d (moizəsini eləyir). Odur, az qalır ulduzlar yerə tökülsün; az qalır vəlvəleyi-səthi-xakdan olsun; az qalır zəlzəleyi-səqfi asiman olsun. Bu özgə bir şey deyil, məgər sahibül-əsr vəzzəmanın zühurunun əlamətidir.
+Fazil Məhəmməd (moizəsini eləyir). Odur, az qalır ulduzlar yerə tökülsün; az qalır vəlvəleyi-səthi-xakdan olsun; az qalır zəlzəleyi-səqfi asiman olsun. Bu özgə bir şey deyil, məgər sahibül-əsr vəzzəmanın zühurunun əlamətidir.
 
 Dəlilər təzim edirlər, Həmzad Qurban və Pırpız Sona qorxularından titrəyirlər və ağlayırlar. Farmasyon Rüstəm və Sərsəm Heydər gülürlər və Cinni Mustafa çığırır. Molla Abbas çıtmıq çalır, düşür oynamağa, camaat acıqlanır və onu oradan çıxardır.
 
-C i n n i M u s t a f a. Ədə, imam gəldi! Ədə, Molla Abbas, imam gəldi. (Dizlərini yerə döyür).
+Cinni Mustafa. Ədə, imam gəldi! Ədə, Molla Abbas, imam gəldi. (Dizlərini yerə döyür).
 
 Küçədə camaat bu sözü eşidib, həyəcanla yavuq gəlib, imamı axtarır.
 
-F a z i l [M ə h ə m m ə d] (moizə edir). Ey yer üzünün şiələri, bu gün bu ağanın (çavuşa işarə edir) buraya müsafirətinin illəti budur ki, bütün yer üzünün şiələrinə elam olunsun ki, həzrət sahibül-əsr vəzzəman cümə günü Qaf dağının dalından min övladı ilə düşmənin qabağına davaya çıxıb, elani-müharibə edəcək.
+Fazil [Məhəmməd] (moizə edir). Ey yer üzünün şiələri, bu gün bu ağanın (çavuşa işarə edir) buraya müsafirətinin illəti budur ki, bütün yer üzünün şiələrinə elam olunsun ki, həzrət sahibül-əsr vəzzəman cümə günü Qaf dağının dalından min övladı ilə düşmənin qabağına davaya çıxıb, elani-müharibə edəcək.
 
-M o l l a A b b a s (uzaqdan qah-qah çəkib gülür). Az da yox, min evladı ilə!
+Molla Abbas (uzaqdan qah-qah çəkib gülür). Az da yox, min evladı ilə!
 
 Şimrəli və mömünlər Molla Abbası bir xeylək döyürlər.
 
-F a z i l M ə h ə m m ə d. Bəli, əzhər minəş-şəmsdir ki, həzrztin ümmətinin törəyib artmağına böyük zərurət müşahidə olunur və bu səbəbdən o həzrətdən təvəqqe sadir olub ki, (bir kağızı əlində tutub) bəndeyi-həqir həzrətin birinci nayibi-xassı Məhəmməd ibn Yəqub Küleyni ki, ibarət olsun "Üsuli-Kafi" kitabının sahibindən ki, şiə məzhəbinin mədari-dəyanəti hesab olunur. Bilin və agah olun ki, budur o həzrətin hökmünün məzmunu: bu vilayətdə olan dəli kişilərin övrətləri bir surətdə ki, müvafiqi-şəri-şərif ərlərindən boş və azaddırlar, gərək öz ərlərinin qardaşlarına siğə olub, bu kəcavələrə əyləşsinlər, həzrətin ziyarətinə müşərrəf olsunlar. Zəmani ki, həmin dəli kişilərin övrətləri öz dəli ərlərinin qardaşlarına siğə oldular, xudavəndi-zülcəlalın qüdrəti ilə bu övrətlərdən (dəlilərin üç övrətinə işarə edir) yetmiş günün ərzində yetmiş min övlad ərsəyə gələcək.
+Fazil Məhəmməd. Bəli, əzhər minəş-şəmsdir ki, həzrztin ümmətinin törəyib artmağına böyük zərurət müşahidə olunur və bu səbəbdən o həzrətdən təvəqqe sadir olub ki, (bir kağızı əlində tutub) bəndeyi-həqir həzrətin birinci nayibi-xassı Məhəmməd ibn Yəqub Küleyni ki, ibarət olsun "Üsuli-Kafi" kitabının sahibindən ki, şiə məzhəbinin mədari-dəyanəti hesab olunur. Bilin və agah olun ki, budur o həzrətin hökmünün məzmunu: bu vilayətdə olan dəli kişilərin övrətləri bir surətdə ki, müvafiqi-şəri-şərif ərlərindən boş və azaddırlar, gərək öz ərlərinin qardaşlarına siğə olub, bu kəcavələrə əyləşsinlər, həzrətin ziyarətinə müşərrəf olsunlar. Zəmani ki, həmin dəli kişilərin övrətləri öz dəli ərlərinin qardaşlarına siğə oldular, xudavəndi-zülcəlalın qüdrəti ilə bu övrətlərdən (dəlilərin üç övrətinə işarə edir) yetmiş günün ərzində yetmiş min övlad ərsəyə gələcək.
 
 Molla Abbas və dəlilər gülüşürlər və bunlar o büzürgüvarın köməyinə gedəcəklər və o məlun düşmənə zəfər yetirib, səğərin dib bucağına vasil edəcəklər və pak olan şiələrin nicatına bais olacaqlar və bəlkə bu qədər intəhasız savabın müqabilində də bu biçarə dəlilərə bir nicat yolu tapalar.
 
 Hamı övrətlər kəcavələrə tərəf hücum edirlər.
 
-F a z i l [M ə h ə m m ə d] (övrətlərə). Ey ağıllı övrətlər, bir səbr ediniz, ta ki siğələr cari olsun.
+Fazil [Məhəmməd] (övrətlərə). Ey ağıllı övrətlər, bir səbr ediniz, ta ki siğələr cari olsun.
 
-F a r m a s y o n R ü s t ə m (övrəti Ümmi Gülsümə ağlaya-ağlaya). Ay mənim övrətim Ümmi Gülsüm, vallah, mən dəli deyiləm; məni
+Farmasyon Rüstəm (övrəti Ümmi Gülsümə ağlaya-ağlaya). Ay mənim övrətim Ümmi Gülsüm, vallah, mən dəli deyiləm; məni
 
 qoyub getmə.
 
-H a c ı B a ğ d a d (qardaşı Rüstəmə). Qardaşım, allaha yalandan and içmə, günaha batdın.
+Hacı Bağdad (qardaşı Rüstəmə). Qardaşım, allaha yalandan and içmə, günaha batdın.
 
-S ə r s ə m H e y d ə r (övrəti Əminəyə yalvarır). Ay mənim övrətim Əminə, məni tullayıb qardaşıma ərə getmə! Vallah, mən dəli deyiləm (ağlayır).
+Sərsəm Heydər (övrəti Əminəyə yalvarır). Ay mənim övrətim Əminə, məni tullayıb qardaşıma ərə getmə! Vallah, mən dəli deyiləm (ağlayır).
 
-K a b l a T ü r b ə t (Heydərə). Qardaşım, Heydər, allaha yalandan and içmə, günaha batdın.
+Kabla Türbət (Heydərə). Qardaşım, Heydər, allaha yalandan and içmə, günaha batdın.
 
-H ə m z a d Q u r b a n (Səkinəyə). Ay mənim övrətim Səkinə, uşaqları tullayıb qardaşıma ərə getmə! Vallah, mən dəli deyiləm (ağlayır).
+Həmzad Qurban (Səkinəyə). Ay mənim övrətim Səkinə, uşaqları tullayıb qardaşıma ərə getmə! Vallah, mən dəli deyiləm (ağlayır).
 
-M ə k k ə M ə h ə m m ə d. Qardaş, Qurban, and içmə, günaha batdın.
+Məkkə Məhəmməd. Qardaş, Qurban, and içmə, günaha batdın.
 
-Ç a v u ş (oxuyur). Hər ki darəd həvəs həzrətna, bismillah!….
+Çavuş (oxuyur). Hər ki darəd həvəs həzrətna, bismillah!….
 
 Camaat salavat zikr edir: "Allahümmə səlli əla Məhəmmədün və ali Məhəmməd". Dəlilər təzim edir. Övrətlər yenə kəcavəyə hücum çəkirlər.
 
-[F a z i l] M ə h ə m m ə d i b n Y ə q u b. Ey salihə övrətlər! Macal verin, siğələr cari olsun. (Fazil gəlir durur camaatın arasında və başlayır siğə oxumağa) Əlhəmdü lillahilləzi əhəllət-təzvicə vənnikahə, vəssəlatü vəssəlamü əla xeyri xəlqihi və əcməin əüzü billahis-səmiil-əlimi minəş-şeytanir-rəcimi. Ənkəhtül-mərətəl-məlumata lirrəcülil-məlumi ələssədaqil-məlumi. Qəbiltün-nikahə.
+[Fazil] Məhəmməd ibn Yəqub. Ey salihə övrətlər! Macal verin, siğələr cari olsun. (Fazil gəlir durur camaatın arasında və başlayır siğə oxumağa) Əlhəmdü lillahilləzi əhəllət-təzvicə vənnikahə, vəssəlatü vəssəlamü əla xeyri xəlqihi və əcməin əüzü billahis-səmiil-əlimi minəş-şeytanir-rəcimi. Ənkəhtül-mərətəl-məlumata lirrəcülil-məlumi ələssədaqil-məlumi. Qəbiltün-nikahə.
 
-C i n n i M u s t a f a (dabanını yerə vurur və çığırır). Oxuma, oxuma siğəni. Biz dəli deyilik.
+Cinni Mustafa (dabanını yerə vurur və çığırır). Oxuma, oxuma siğəni. Biz dəli deyilik.
 
 Həmzad Qurban və Sona ağlayırlar Farmasyon Rüstəm və Sərsəm Heydər qah-qah çəkib gülürlər. Mömünlərin bir neçəsi: "sübhanallah, sübhanallah", bir neçəsi: "lahövlə vəla qüvvətə illa billahü əliyyül-əzim" deyir. Cinni Mustafa peydərpey çığırır: "biz dəli deyilik! Biz dəli deyilik!".
 
-F a z i l M ə h ə m m ə d (dəlilərə). Necə dəli deyilsiniz ki, dünya və aləm içrə bizim irz və namusumuzu götürübsünüz?
+Fazil Məhəmməd (dəlilərə). Necə dəli deyilsiniz ki, dünya və aləm içrə bizim irz və namusumuzu götürübsünüz?
 
 Qeyri mömünlər də dəlilərin üstə çığırırlar.
 
@@ -91,15 +91,15 @@ Necə dəli deyilsiniz ki, dünya və aləm buna şahiddir?
 
 Qiylu qal dəxi də şiddət edir.
 
-Ç a v u ş Ə l ə l f ə l a h (Fazilə). Xub, bir surətdə ki, bu allah bəndələri (dəliləri göstərir) öz dəliliklərini inkar edirlər, xub, mən eşitdiyimə görə, bu vilayətdə Əmristandan təzə varid olan və ruh əmrazinə ixtisas yetirmiş təbibi-haziq var. Xub, haman təbibi dəvət edin, özü təşxis versin ki, aya bu camaat içində kimdir ağıllı, kimdir dəli; dəxi mübahisəyə nə hacət? Dəxi münaqişəyə nə lüzum, ey məşərül-xəlayiq?
+Çavuş Ələlfəlah (Fazilə). Xub, bir surətdə ki, bu allah bəndələri (dəliləri göstərir) öz dəliliklərini inkar edirlər, xub, mən eşitdiyimə görə, bu vilayətdə Əmristandan təzə varid olan və ruh əmrazinə ixtisas yetirmiş təbibi-haziq var. Xub, haman təbibi dəvət edin, özü təşxis versin ki, aya bu camaat içində kimdir ağıllı, kimdir dəli; dəxi mübahisəyə nə hacət? Dəxi münaqişəyə nə lüzum, ey məşərül-xəlayiq?
 
-D ə l i l ə r. Nə eybi var, həkim özü təşxis versin kimdir ağıllı, kimdir dəli. Mübahisəyə nə hacət? Münaqişəyə nə lüzum?
+Dəlilər. Nə eybi var, həkim özü təşxis versin kimdir ağıllı, kimdir dəli. Mübahisəyə nə hacət? Münaqişəyə nə lüzum?
 
-M ö m ü n l ə r. Nə eybi var, həkim özü təşxis versin, kimdir dəli, kimdir ağıllı. Mübahisəyə nə hacət? Münaqişəyə nə lüzum?
+Mömünlər. Nə eybi var, həkim özü təşxis versin, kimdir dəli, kimdir ağıllı. Mübahisəyə nə hacət? Münaqişəyə nə lüzum?
 
 Çamaat içində "çəkilin, çəkilin" səsi düşür, həkim Lalbyuz girir camaatın içinə və o tərəf-bu tərəfə baxır.
 
-F ə r r a ş Ş i m r ə l i (həkimə). Cənab həkim, sizə mühəvvəl olunur təşxis vermək kimdir burada dəli, kimdir ağıllı? Zira bu barədə
+Fərraş Şimrəli (həkimə). Cənab həkim, sizə mühəvvəl olunur təşxis vermək kimdir burada dəli, kimdir ağıllı? Zira bu barədə
 
 mübahisə və münaqişə vaqe olub.
 
@@ -107,25 +107,25 @@ Cəmi dəlilər həkimə təzim edir, camaat sükutda və müntəzirdir ki, hək
 
 buraya qoyulub və hara aparırlar?
 
-Ç a v u ş (həkimə). Cənab həkim, bu sümüklər cənnət-məkan atamın sümükləridi; allah-taala cəmi mömün bəndələrini ərşi-əlada hurilər ilə həmcəlis eləsin …. Bu sümükləri aparıram ətəbati-aliyata həzrətin türbəti-mübarəklərinə tapşıram. Çünki həzrət Museyi-Kazimdən rəvayətdir ki, çün meyitra dəfn künənd dər bərabəri-qəbri-hərət
+Çavuş (həkimə). Cənab həkim, bu sümüklər cənnət-məkan atamın sümükləridi; allah-taala cəmi mömün bəndələrini ərşi-əlada hurilər ilə həmcəlis eləsin …. Bu sümükləri aparıram ətəbati-aliyata həzrətin türbəti-mübarəklərinə tapşıram. Çünki həzrət Museyi-Kazimdən rəvayətdir ki, çün meyitra dəfn künənd dər bərabəri-qəbri-hərət
 
 [Elə ki, meyiti həzrətin qəbrinin yanında dəfn elədilər ….]
 
 …. (ağlayır və başına döyür; cəmi dəlilər qah-qah çəkib gülürlər).
 
-F a z i l M ə h ə m m ə d. Vaveyla va müsibəta!…. Gör nə günlərə qaldıq!
+Fazil Məhəmməd. Vaveyla va müsibəta!…. Gör nə günlərə qaldıq!
 
-M ö m ü n l ə r. Vaveyla va müsibəta!….
+Mömünlər. Vaveyla va müsibəta!….
 
-H a c ı B a ğ d a d. Atam-anam sənə qurban, ya həzrət! (ağlayır, dodaqları vird edir: "sübhanallah, sübhanallah!").
+Hacı Bağdad. Atam-anam sənə qurban, ya həzrət! (ağlayır, dodaqları vird edir: "sübhanallah, sübhanallah!").
 
-K a b l a T ü r b ə t. Fəda olum sənə, ya həzrət! (Ağlayır. Dodaqları vird edir: "sübhanallah, sübhanallah").
+Kabla Türbət. Fəda olum sənə, ya həzrət! (Ağlayır. Dodaqları vird edir: "sübhanallah, sübhanallah").
 
-M ə k k ə M ə h ə m m ə d. Lahövlə vəla qüvvəta illa billahü əliyyül-əzim.
+Məkkə Məhəmməd. Lahövlə vəla qüvvəta illa billahü əliyyül-əzim.
 
 Həkim Lalbyuz qalır məəttəl; bilmir dəli kimdir, ağıllı kimdir.
 
-M o l l a A b b a s (həkimə, gülə-gülə). Hə, belə məəttəl qalarsan ha? Elə bilirsən dəlilərə həkimlik eləmək hasand işdi? Hə, bizi ələ salıbsan, ya özünü ələ salıbsan? Sən ki, bu camaatın dilini bilmirsən, indi tap görüm dəli kimdi, ağıllı kimdi? Hə, niyə məəttəl qalmısan?
+Molla Abbas (həkimə, gülə-gülə). Hə, belə məəttəl qalarsan ha? Elə bilirsən dəlilərə həkimlik eləmək hasand işdi? Hə, bizi ələ salıbsan, ya özünü ələ salıbsan? Sən ki, bu camaatın dilini bilmirsən, indi tap görüm dəli kimdi, ağıllı kimdi? Hə, niyə məəttəl qalmısan?
 
 Niyə lal olmusan, cənab Lalbyuz? (qah-qah çəkib gülür, dəlilər də gülürlər).
 
@@ -139,7 +139,7 @@ Bağdadın başına və gözlərinə diqqət yetirir. Farmasyon Rüstəm və Sə
 
 Camaat salavat çevirir.
 
-F a z i l [M ə h ə m m ə d.] Ey məşərül-xəlayiq! Vay dəlilərin bəxti-qarə övrətləri! Hər kəs öz ərinin qardaşına siğə olmağa və həzrətin ziyarətinə getməyə razıdırsa, daxil olsun kəcavəyə.
+Fazil [Məhəmməd.] Ey məşərül-xəlayiq! Vay dəlilərin bəxti-qarə övrətləri! Hər kəs öz ərinin qardaşına siğə olmağa və həzrətin ziyarətinə getməyə razıdırsa, daxil olsun kəcavəyə.
 
 (Ümmi Gülsüm başını aşağı salıb gedir, kəcavəyə daxil olur)
 
@@ -149,15 +149,15 @@ Rüstəm arvadının kəcavəyə tərəf ketməyinə baxıb, "ğu, ğu" eləyir.
 
 övrət — Sərsəm Heydərin arvadı. Heydər də arvadına "ğu-ğu" edir, dəlilər gülüşürlər. Bunun dalınca Kabla Türbət, ondan sonra Səkinə övrət, dalınca Məkkə Məhəmməd. Dəlilər "ğu-ğu" edib gülüşür. Fazil Məhəmməd siğəni alçaqdan oxuyur: "əngəhtü mərətül-məlumə". Oxuyub tamam edəndən sonra üzünü tutur camaata.
 
-F a z i l [M ə h ə m m ə d.] Bəli, məlumdur ki, bu vilayətdə hamıdan artıq dəliliyi ilə şöhrət qazanan mənim bədbəxt bəradərim dəli Molla Abbasdır ki, onun biçarə övrəti Pırpız Sonanı həzrətin ziyarətinə aparmaq zəhməti mənim öhdəmə mühəvvəl olunubdu. O, rəhim allahdan istiqasim budur ki, öz astanasında bu bəxti-qarə övrətə şəfa kəramət edib, bu mərəzi-nagəhanidən xilas edə. Daxil olsun kəcavəyə qol-qıçı açıq, mömün bəndələrin nəzərində küçə və bazarda dolanan Pırpız Sona!
+Fazil [Məhəmməd.] Bəli, məlumdur ki, bu vilayətdə hamıdan artıq dəliliyi ilə şöhrət qazanan mənim bədbəxt bəradərim dəli Molla Abbasdır ki, onun biçarə övrəti Pırpız Sonanı həzrətin ziyarətinə aparmaq zəhməti mənim öhdəmə mühəvvəl olunubdu. O, rəhim allahdan istiqasim budur ki, öz astanasında bu bəxti-qarə övrətə şəfa kəramət edib, bu mərəzi-nagəhanidən xilas edə. Daxil olsun kəcavəyə qol-qıçı açıq, mömün bəndələrin nəzərində küçə və bazarda dolanan Pırpız Sona!
 
 (Fazil Məhəmməd ibn Yəqub başı aşağı, gedir kəcavəyə tərəf və çönüb görür ki, Sona gəlmir. Sona dəlilərin içindən qabağa çıxır, üzünü tutur Molla Abbasa və deyir:)
 
-P ı r p ı z [S o n a.] Molla Abbas, qorxuram! Molla Abbas, məni tut, mən qorxuram! (əllərini qabağa uzadır və yalvarır). Molla Abbas, o arvadlar ki, öz ərlərini tullayıb, ərlərinin qardaşlarına qoşulub gedirlər, o arvadların ucundan qorxuram dünya və aləm dağıla, külli-küfan ola. Molla Abbls, qorxuram ulduzlar yerə tökülə (titrəyir). Vay, nələr gördüm, Molla Abbas!
+Pırpız [Sona.] Molla Abbas, qorxuram! Molla Abbas, məni tut, mən qorxuram! (əllərini qabağa uzadır və yalvarır). Molla Abbas, o arvadlar ki, öz ərlərini tullayıb, ərlərinin qardaşlarına qoşulub gedirlər, o arvadların ucundan qorxuram dünya və aləm dağıla, külli-küfan ola. Molla Abbls, qorxuram ulduzlar yerə tökülə (titrəyir). Vay, nələr gördüm, Molla Abbas!
 
 (Ağlayır və titrəyir. Fazil Məhəmməd istəyir qayıda gələ Sonanı apara, Sona da istəyir qayıda gələ dəlilərin yanına).
 
-M o l l a A b b a s (Sonaya). Sona, get, get, mən sənə izin verdim. Səni aparan mənim qardaşımdı.
+Molla Abbas (Sonaya). Sona, get, get, mən sənə izin verdim. Səni aparan mənim qardaşımdı.
 
 Fazil Sonanı zor ilə çəkir kəcavəyə tərəf, Sona çığırır. Dəlilər hücum edirlər Fazilin və möminlərin üstə. Fazil və camaat hamısı qorxub qaçır, dəlilər onları qovalayır. Molla Abbas Sonanı qucaqlayır və ətrafa baxıb görəndə ki, bir kəs yoxdur, dizi üstə düşüb, başlayır Sonanın əllərindən öpməyə və ona deyir:
 
@@ -167,5 +167,5 @@ gətirsinlər və həzrətin düşmənini səğərin dib-bucağına vasil eləsi
 
 Dəlilər gülüşür, Sona ağlayır, Cinni Mustafa yumruğunu zəvvara tərəf tutub çığırır.
 
--P ə r d ə*
+-Pərdə*
     -Axırı**

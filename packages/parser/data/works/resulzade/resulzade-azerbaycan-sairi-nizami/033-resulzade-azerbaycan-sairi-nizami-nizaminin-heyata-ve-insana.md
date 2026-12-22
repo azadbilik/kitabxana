@@ -23,7 +23,7 @@ Bəqanı Cənnətə saxladın nədən?
 Sürən məlakəsi sənsən varlığın,
 Yol göstərmək işi ancaq Xaliqin!
 
-N i z a m i
+Nizami
 
 Nizaminin həqiqi həyat qaynağı olmaq etibarilə sevincə əhəmiyyət və qiymət verməsi onun həyata münasibəti ilə tam bir ahəngdədir. Daha doğrusu, şairin sənətə münasibəti onun həyata münasibətindən doğmuşdur.
 

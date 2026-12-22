@@ -2187,30 +2187,30 @@ Qızlar rəqsə başlamışdı. Xalqın ön tərəfində biz də tamaşaya düz�
 
 Yenə Milnir əlində qopuz meydana çıxdı və gözəl səslə oxudu.
 
-*Mi l n i r:*
+*Milnir:*
 *Bu dağların qarları var.*
 
-*Q ı z l a r:*
+*Qızlar:*
 *Naçar, naçar, naçar, naçar.*
-*Mi l n i r:*
+*Milnir:*
 
 *Irəlidə barları var.*
-*Q ı z l a r:*
+*Qızlar:*
 
 *Naçar, naçar, naçar, naçar.*
-*M i l n i r:*
+*Milnir:*
 *Sevgiləri, yarları var.*
 
-*Q ı z l a r:*
+*Qızlar:*
 *Naçar, naçar, naçar, naçar.*
 
-*M i l n i r:*
+*Milnir:*
 *Heyvaları, narları var.*
-*Qız l a r:*
+*Qızlar:*
 
 *Naçar, naçar, naçar, naçar.*
 
-X a l q:
+Xalq:
 
 *Gələr, bitər də dəmləri,*
 *İtər, bitər də qəmləri.*

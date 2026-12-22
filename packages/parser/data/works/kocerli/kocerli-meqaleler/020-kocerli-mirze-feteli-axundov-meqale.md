@@ -184,7 +184,7 @@ Ki, məmləkət yeni bəzəklə
 Yeni əlifbanı işə salsınlar.
 Xoşbəxtlik ağacını meyvələndirsinlər.
 
-Ə z i z  d o s t u m  R u h ü l q ü d s ə  x i t a b
+Əziz  dostum  Ruhülqüdsə  xitab
 
 Çox şikayət etdim, söz uzandı,
 Vaz keçdim, bir daha səni görməyəcəyəm.
@@ -236,31 +236,31 @@ Heydər bəyə yoldaşı Səfər bəy məsləhət görür ki, Sona xanımı göt
 
 İkinci məclis vaqe olur Ağcabədi kəndində. Xəsis Hacı Qara dükanında oturub, bazarın kəsadlığından və malın satılmadığından şikayət edir. Şuşa qalasında ona çit, qədək, bez satanın qarasınca söylənib, ağzına gələn nifrin və bədduanı haqqında edir ki, ona çürük mal satıbdır. Bu halda Heydər bəy yoldaşları ilə Hacının yanına məlum mətləbdən ötəri gəlirlər. Hacı Qara onları müştəri hesab edib sevinir və neçə dəqiqə bundan irəli pislədiyi çürük malı başlayır tərif etməyə. Əsgər bəy deyir ki, biz parça almağa gəlməmişik, başqa bir mətləbdən ötrü gəlmişik. Bu sözlərdən xəsis Hacı məyus və mükəddər olub, istəyir ki,  bir növ bunları    başından rədd eləsin. Sonra mətləbdən xəbərdar olub və az vaxtın içində yüz manat qazanc etmək sözünü eşidib sevinir və bəylərin təklifini qəbul edir. Hacı özü də onlar ilə Təbrizdən qaçaq malı almaq fikrinə düşür və sözü bu məqamda qoyurlar ki, hazırlaşsınlar və Hacı lazım olan qədər pul götürsün ki, haman gecə yola düşsünlər.  Hacı  Qara cəld dükanı bağlayıb  evinə gəlir. Əlində açar sandığın ağzını açır, torbadan qızıl çıxardır. Üç yüz qızıl sanıyıb, əlahiddə kisələrə qoyur. Sonra gedir tüfəng-tapancasını, xəncərini, qılıncını  gətirir  yığır  qabağına.  Bu halda  arvadı Tükəz yetişir.
 
-T ü k ə z--A   kişi,   nə   qayırırsan?   Bu  yaraq-əsbabı qabağına niyə tökübsən?
-H a c ı  Q a r a--Səfərim var, yola çıxacağam.
-T ü k ə z--De görüm, hara gedəcəksən?
-H a c ı  Q a r a--Sənə deməli deyil.
-T ü k ə z--Necə, deməli deyil?  Quldurluğa ki  getmirsən,  məndən gizliyirsən?
-H a c ı  Q a r a--Elə bir elə zaddır.
-T ü k ə z--Bəs elə zad isə heç vaxt gedə bilməzsən! Dur ayağa, get dükanına, malını sat! (Yaraqları yığışdırır).
-H a c ı  Q a r a--Dükanı allah batırsın, malı yoxa çıxsın, satılır məgər? Qoymazsan başımın çarəsin görüm?
-T ü k ə z--A  kişi,  başına  nə  gəlibdir  ki,  çarəsin  görəsən? Nə danışırsan?
-H a c ı  Q a r a--Dəxi nə gələcək, evim yıxılıb gedib. Düz yüz manat indiyədək zərərim var. Boğazıma çörək getmir!
-T ü k ə z--Səni görüm boğazın elə tutulsun ki, su da ötməsin, ay göyərmiş! Uşaq aşıq yığan kimi bu qədər pulu yığıb nə eyləyəcəksən? Yüz il ömrün ola, yeyəsən, geyəsən, içəsən, sənin pulun tükənməz. Yüz manat zərərdən ötrü nə özünü öldürürsən?
-H a c ı  Q a r a--Min kərə sənə demişəm ki, sən arvadsan, get arvadlığına, mənə öyüd-nəsihət vermə! Yaraqları yerə qoy! (Əlini uzadıb tüfəng, tapancanı dartıb alır).
-T ü k ə z--Yəni sən bu yaraqları qurşanıb, olar ilə adam qorxudacaqsan? Bu tüfəng, tapancanın iyirmisin üstünə götürsən, mən bu arvadlığım ilə səndən qorxmaram. Torpaq sənin başına! (İki əlli başına qarıyır).
-H a c ı  Q a r a--Səni lənətə gələsən, arvad! Toxumunuz yer üzündən götürülsün. İtil burdan!.
-T ü k ə z--Kişi, dəli olubsan? Mən evimdən hara itiləcəyəm. De görüm hara gedirsən?
-H a c ı  Q a r a--Cəhənnəmə,  gora!  Əl  çəkməzsən?!  Nə istəyirsən məndən?
-T ü k ə z--Kaş, cəhənnəmə, gora indiyədək getmiş olaydın! O günü görərəmmi, toy-bayram edim. Çifayda, əzrailin yolu yumrulsun, sənin kimi murdarı yer üzündə qoyub, gözəl cavanları qara torpaq altına yollayır.
-H a c ı  Q a r a--Yer üzündə qalan murdarların biri sən özünsən ki, tuği-lənət olub keçibsən mənim boğazıma! Mən ömrümdə bir kimsəni incitməmişəm, bir kimsəyə zərər yetirməmişəm. Mən niyə murdar oluram?
-T ü k ə z--Bir kimsəyə zərər yetirməmisən, xeyir də verməmisən. Ondan ötrü murdarsan ki, öz malını nə özün yeyib içirsən, nə ailənə məsrəf edirsən. Sən ölsən heç olmasa arvad-uşağın doyunca çörək yeyər.
-H a c ı  Q a r a--Arvad-uşaq zəhirmar yesin!
-T ü k ə z--Sənin evində zəhirmar da tapılmaz. Olsaydı onu da qıyıb bizə verməzdin....
+Tükəz--A   kişi,   nə   qayırırsan?   Bu  yaraq-əsbabı qabağına niyə tökübsən?
+Hacı  Qara--Səfərim var, yola çıxacağam.
+Tükəz--De görüm, hara gedəcəksən?
+Hacı  Qara--Sənə deməli deyil.
+Tükəz--Necə, deməli deyil?  Quldurluğa ki  getmirsən,  məndən gizliyirsən?
+Hacı  Qara--Elə bir elə zaddır.
+Tükəz--Bəs elə zad isə heç vaxt gedə bilməzsən! Dur ayağa, get dükanına, malını sat! (Yaraqları yığışdırır).
+Hacı  Qara--Dükanı allah batırsın, malı yoxa çıxsın, satılır məgər? Qoymazsan başımın çarəsin görüm?
+Tükəz--A  kişi,  başına  nə  gəlibdir  ki,  çarəsin  görəsən? Nə danışırsan?
+Hacı  Qara--Dəxi nə gələcək, evim yıxılıb gedib. Düz yüz manat indiyədək zərərim var. Boğazıma çörək getmir!
+Tükəz--Səni görüm boğazın elə tutulsun ki, su da ötməsin, ay göyərmiş! Uşaq aşıq yığan kimi bu qədər pulu yığıb nə eyləyəcəksən? Yüz il ömrün ola, yeyəsən, geyəsən, içəsən, sənin pulun tükənməz. Yüz manat zərərdən ötrü nə özünü öldürürsən?
+Hacı  Qara--Min kərə sənə demişəm ki, sən arvadsan, get arvadlığına, mənə öyüd-nəsihət vermə! Yaraqları yerə qoy! (Əlini uzadıb tüfəng, tapancanı dartıb alır).
+Tükəz--Yəni sən bu yaraqları qurşanıb, olar ilə adam qorxudacaqsan? Bu tüfəng, tapancanın iyirmisin üstünə götürsən, mən bu arvadlığım ilə səndən qorxmaram. Torpaq sənin başına! (İki əlli başına qarıyır).
+Hacı  Qara--Səni lənətə gələsən, arvad! Toxumunuz yer üzündən götürülsün. İtil burdan!.
+Tükəz--Kişi, dəli olubsan? Mən evimdən hara itiləcəyəm. De görüm hara gedirsən?
+Hacı  Qara--Cəhənnəmə,  gora!  Əl  çəkməzsən?!  Nə istəyirsən məndən?
+Tükəz--Kaş, cəhənnəmə, gora indiyədək getmiş olaydın! O günü görərəmmi, toy-bayram edim. Çifayda, əzrailin yolu yumrulsun, sənin kimi murdarı yer üzündə qoyub, gözəl cavanları qara torpaq altına yollayır.
+Hacı  Qara--Yer üzündə qalan murdarların biri sən özünsən ki, tuği-lənət olub keçibsən mənim boğazıma! Mən ömrümdə bir kimsəni incitməmişəm, bir kimsəyə zərər yetirməmişəm. Mən niyə murdar oluram?
+Tükəz--Bir kimsəyə zərər yetirməmisən, xeyir də verməmisən. Ondan ötrü murdarsan ki, öz malını nə özün yeyib içirsən, nə ailənə məsrəf edirsən. Sən ölsən heç olmasa arvad-uşağın doyunca çörək yeyər.
+Hacı  Qara--Arvad-uşaq zəhirmar yesin!
+Tükəz--Sənin evində zəhirmar da tapılmaz. Olsaydı onu da qıyıb bizə verməzdin....
 
 (Bu halda bəylər çağırır: Hacı, Hacı!)
 
-H a c ı  Q a r a--Arvad, çəkil get, adamlar gəlir.
+Hacı  Qara--Arvad, çəkil get, adamlar gəlir.
 
 (Tükəz tez uzaqlaşıb, qapının dalısından qulaq asır).
 

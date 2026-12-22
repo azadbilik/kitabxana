@@ -12,35 +12,35 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Anam%C4%B1n%20kitab%C4%B1%2FD%C3%B6rd%C3%BCnc%C3%BC%20m%C9%99clis
 status: DRAFT
 ---
-Rüstəmbəyin və qardaşllarının haman kabinəsi. Z ə h r a b ə y i m azarlı halətində sövkənib yastığa, yanında oturub Gülbahar və yapışır anasının əlindən. Rüstəm bəy öz yerində oturub, kitaba baxır. Səməd Vahid və Mirzə Məhəmmədəli kitablarını yığışdırıb qoyurlar qutuya və az qalıb ki, qurtarsınlar Zəhra bəyim vayıldayır.
+Rüstəmbəyin və qardaşllarının haman kabinəsi. Zəhrabəyim azarlı halətində sövkənib yastığa, yanında oturub Gülbahar və yapışır anasının əlindən. Rüstəm bəy öz yerində oturub, kitaba baxır. Səməd Vahid və Mirzə Məhəmmədəli kitablarını yığışdırıb qoyurlar qutuya və az qalıb ki, qurtarsınlar Zəhra bəyim vayıldayır.
 
-R ü s t ə m b ə y (gəlir durur anasının qabağında). Ana, ay ana! (Zəhra bəyim dinmir. Rüstəm bəy yekə çağırır). Ana! Ana!
+Rüstəmbəy (gəlir durur anasının qabağında). Ana, ay ana! (Zəhra bəyim dinmir. Rüstəm bəy yekə çağırır). Ana! Ana!
 
-Z ə h r a b ə y i m (həzin səs ilə). Nə deyirsən, Rüstəm bala?
+Zəhrabəyim (həzin səs ilə). Nə deyirsən, Rüstəm bala?
 
-R ü s t ə m b ə y. Ana mən sənin yanında müqəssirəm. Mənim günahımdan keç. Dünən səni mən incitdim.
+Rüstəmbəy. Ana mən sənin yanında müqəssirəm. Mənim günahımdan keç. Dünən səni mən incitdim.
 
-Z ə h r a b ə y i m. Bala, sənin mən qadanı alım. Sənin nə bir günahın var ki, mən sənin günahından keçəm? Sən məni incitməmisən. Sən bircə qardaşlarından ayrı düşmə, mən öləndən sonra da, qəbirdə də sənə duaçı olum, ay Rüstəm bala!
+Zəhrabəyim. Bala, sənin mən qadanı alım. Sənin nə bir günahın var ki, mən sənin günahından keçəm? Sən məni incitməmisən. Sən bircə qardaşlarından ayrı düşmə, mən öləndən sonra da, qəbirdə də sənə duaçı olum, ay Rüstəm bala!
 
-R ü s t ə m b ə y (bir qədər dinmir və sonra). Ana, ay ana, axır sən bəzi işləri bilirsən, bəzisini də bilmirsən. Bizim bir-birimiznən danışığımız məslək üstədir, mübahisəmiz kitab üstədir. Yoxsa sən dediyin söz bir gözəl sözdü. Məsələn, elə mən açığını sənə deyim. Ana, ana, eşidirsən nə deyirəm? Ana, qulaq asırsan ya yox?
+Rüstəmbəy (bir qədər dinmir və sonra). Ana, ay ana, axır sən bəzi işləri bilirsən, bəzisini də bilmirsən. Bizim bir-birimiznən danışığımız məslək üstədir, mübahisəmiz kitab üstədir. Yoxsa sən dediyin söz bir gözəl sözdü. Məsələn, elə mən açığını sənə deyim. Ana, ana, eşidirsən nə deyirəm? Ana, qulaq asırsan ya yox?
 
-Z ə h r a b ə y i m (həzin səs ilə və güc ilə). Hə, hə, bala, sözünü de, eşidirəm.
+Zəhrabəyim (həzin səs ilə və güc ilə). Hə, hə, bala, sözünü de, eşidirəm.
 
-R ü s t ə m b ə y. Ana, bax, mən səni lap yaxşı başa salım: nə qədər ki, mən bu kitablara etiqad eləyirəm (öz kitabları tərəfə əlini tutur), Məhəmmədəli də bu kitablara (Mirzə Məhəmmədəlinin tərəfinə əlini uzadır) və Səməd də bu kitablara (Səməd Vahidə tərəf əlini uzadır) etiqad eləyirlər, dəxi biz nə təhər ittihad edib, mehriban yola gedə bilərik?
+Rüstəmbəy. Ana, bax, mən səni lap yaxşı başa salım: nə qədər ki, mən bu kitablara etiqad eləyirəm (öz kitabları tərəfə əlini tutur), Məhəmmədəli də bu kitablara (Mirzə Məhəmmədəlinin tərəfinə əlini uzadır) və Səməd də bu kitablara (Səməd Vahidə tərəf əlini uzadır) etiqad eləyirlər, dəxi biz nə təhər ittihad edib, mehriban yola gedə bilərik?
 
 (Rüstəm bəy yavaş-yavaş uzaqlaşır içəri otağa. Zəhra bəyim dərin ah çəkir, sonra Mirzə Məhəmmədəli gəlib çökür diz ustə anasının qabağında).
 
-M i r z ə M ə h ə m m ə d ə l i. Ana, məni bağışla, dünən hirsli vaxtımda sənə tərk-ədəblik göstərdim.
+Mirzə Məhəmmədəli. Ana, məni bağışla, dünən hirsli vaxtımda sənə tərk-ədəblik göstərdim.
 
-Z ə h r a b ə y i m. Bala, ayaqlarının altında ölüm, qardaşlarından ayrılma.
+Zəhrabəyim. Bala, ayaqlarının altında ölüm, qardaşlarından ayrılma.
 
-G ü l b a h a r. Dadaş, sən, atanın goru, ayrılma.
+Gülbahar. Dadaş, sən, atanın goru, ayrılma.
 
-M i r z ə M ə h ə m m ə d ə l i. Ana, ay ana, bir qulaq as, gör nə deyirəm. İşin əslkarı bir yerdədir ki, bax, mən səni bu saat başa salım. Bax, bu evdə üç qism kitab var ki, biz üç qardaş bunlara sitayiş edirik. Bir qismi budur (Rüstəm bəyin kitablarını nişan verir). Bir qismi budur (Səməd Vahidin kitablarını nişan verir). Bir qismi də budur (öz kitablarını nişan verir). Əgər biz bu kitabları bir-birinin yanına qoysaq, diqqətnən baxsaq və zaiqəyə tapşırsaq, baxıb görərik ki, bu üç qism kitablar bir-birinə o qədər oxşayır, necə ki, məsələn, mən Səmədə oxşayıram, Səməd Rüstəmə oxşayır, Rüstəm bəy də mənə oxşayır. Bax, qoy səni qurtarım; qulaq asırsan, ana, ya yox? Bu kitabların cəmisi əşardı, özü də əşar deyirəm ha! Fikrin özgə yana getməsin. Xoruz səsi eşitməyən əşardı!
+Mirzə Məhəmmədəli. Ana, ay ana, bir qulaq as, gör nə deyirəm. İşin əslkarı bir yerdədir ki, bax, mən səni bu saat başa salım. Bax, bu evdə üç qism kitab var ki, biz üç qardaş bunlara sitayiş edirik. Bir qismi budur (Rüstəm bəyin kitablarını nişan verir). Bir qismi budur (Səməd Vahidin kitablarını nişan verir). Bir qismi də budur (öz kitablarını nişan verir). Əgər biz bu kitabları bir-birinin yanına qoysaq, diqqətnən baxsaq və zaiqəyə tapşırsaq, baxıb görərik ki, bu üç qism kitablar bir-birinə o qədər oxşayır, necə ki, məsələn, mən Səmədə oxşayıram, Səməd Rüstəmə oxşayır, Rüstəm bəy də mənə oxşayır. Bax, qoy səni qurtarım; qulaq asırsan, ana, ya yox? Bu kitabların cəmisi əşardı, özü də əşar deyirəm ha! Fikrin özgə yana getməsin. Xoruz səsi eşitməyən əşardı!
 
-S ə m ə d V a h i d. Pəki!
+Səməd Vahid. Pəki!
 
-M i r z ə M ə h ə m m ə d ə l i (əlini Rüstəm bəyə sarı tutur). Bu kitabların da cəmisi bilirsən nədir? Bilmirsən, deyim: cəmisi rus lüğətidir. Bu da elə bir cür naxoşluqdur.
+Mirzə Məhəmmədəli (əlini Rüstəm bəyə sarı tutur). Bu kitabların da cəmisi bilirsən nədir? Bilmirsən, deyim: cəmisi rus lüğətidir. Bu da elə bir cür naxoşluqdur.
 
 Rüstəm bəy sağ əlini Mirzə Məhəmmədəliyə tərəf atır və gedir çölə.
 
@@ -50,57 +50,57 @@ Zəhra bəyim dərin ah çəkir.
 
 Ana, sözün yoxdu? Məni bağışla, mən getməliyəm. (Durur, başmaqlarını geyir). Gülbahar, mən hammal göndərəcəyəm, mənim kitab sandığımı və yatacağımı verərsən gətirsin (çıxıb gedir).
 
-S ə m ə d V a h i d (Zəhra bəyimə tərəf gəlir). Validəm, bənə də bəradərlərim ilə yola getməyi təklif edəcəksən, bəni də əfv et, zira gərək gavur lüğətlərinin (Rüstəm bəyin şkafınaa işarə edir) və gərək fanatik kitablarının (Mirzə Məhəmmədəlinin kitablarına işarə edir) sahibləri ilə bir sırada bulunmaq bəndə üçün qabili-imkan deyil. Bəni əfv et. (Gülbahara) Bənim də kitablarım ardınca hammal gələsidir, ona təslim etməkdə müzayiqə göstərməzsən, zənn ediyorum. (Çıxıb gedir).
+Səməd Vahid (Zəhra bəyimə tərəf gəlir). Validəm, bənə də bəradərlərim ilə yola getməyi təklif edəcəksən, bəni də əfv et, zira gərək gavur lüğətlərinin (Rüstəm bəyin şkafınaa işarə edir) və gərək fanatik kitablarının (Mirzə Məhəmmədəlinin kitablarına işarə edir) sahibləri ilə bir sırada bulunmaq bəndə üçün qabili-imkan deyil. Bəni əfv et. (Gülbahara) Bənim də kitablarım ardınca hammal gələsidir, ona təslim etməkdə müzayiqə göstərməzsən, zənn ediyorum. (Çıxıb gedir).
 
 Zəhra bəyim bir qədər fikir eləyir və güc ilə o tərəf-bu tərəfə baxır və Gülbahardan savayı otaqda bir kəsi görmür.
 
-Z ə h r a b ə y i m. Qızım, bunlar hara getdilər?
+Zəhrabəyim. Qızım, bunlar hara getdilər?
 
-G ü l b a h a r. Nə bilim, ana? Çıxıb getdilər.
+Gülbahar. Nə bilim, ana? Çıxıb getdilər.
 
-Z ə h r a b ə y i m (fikrə gedir). Ürəyim, ürəyim (əlini qoyur ürəyinə) üç yerə bölünə, üç tikə ola, hər tikəsi də bir tərəfə çıxıb gedə (yenə baxır otağa), onda dəxi ürəyim parçalanar, ölərəm. Qızım, pəs mənim ürəyim üç parça olsa, sən nə elərsən?! Qızım, anasız qalarsan (dərin ah çəkir və huşa gedir).
+Zəhrabəyim (fikrə gedir). Ürəyim, ürəyim (əlini qoyur ürəyinə) üç yerə bölünə, üç tikə ola, hər tikəsi də bir tərəfə çıxıb gedə (yenə baxır otağa), onda dəxi ürəyim parçalanar, ölərəm. Qızım, pəs mənim ürəyim üç parça olsa, sən nə elərsən?! Qızım, anasız qalarsan (dərin ah çəkir və huşa gedir).
 
 Gülbahar bir qədər baxır anasına və tez durur ayağa, qaçır qapıya və nə qədər səsi var, çığırır.
 
-G ü l b a h a r. Səməd, Səməd!… Məhəmmədəli dadaş!… Səməd!…
+Gülbahar. Səməd, Səməd!… Məhəmmədəli dadaş!… Səməd!…
 
-Q ə n b ə r hövlnak girir içəri, dalınca Q u r b a n və Z a m a n. Gülbahar qaçır Qənbərin yanına, yapışır əlindən və çəkə-çəkə gətirir anasının yanına və özü də çökür anasının qabağında, əlini götürür və çağırır.
+Qənbər hövlnak girir içəri, dalınca Qurbanvə Zaman. Gülbahar qaçır Qənbərin yanına, yapışır əlindən və çəkə-çəkə gətirir anasının yanına və özü də çökür anasının qabağında, əlini götürür və çağırır.
 
 Ana! Ana!
 
 Qənbər təəccüb edir və deyir.
 
-Q ə n bə r. Xanımcan, nə var? Yoxsa xanım bəyim pis haldadır?
+Qənbər. Xanımcan, nə var? Yoxsa xanım bəyim pis haldadır?
 
 Zəhra bəyim gözlərini açır və baxır Gülbahara və sonra da Qənbərə və güc ilə başını çöndərir və gözü ilə bir şey axtaran kimi çobanlara gözü sataşır.
 
-G ü l b a h a r. Ana, necəsən?
+Gülbahar. Ana, necəsən?
 
-Z ə h r a b ə y i m (Qənbərə baxır). Qənbər, sənsən? Hələ getməmisən?
+Zəhrabəyim (Qənbərə baxır). Qənbər, sənsən? Hələ getməmisən?
 
-Q ə n b ə r. Xanım bəyim, qulluğunda durmuşam.
+Qənbər. Xanım bəyim, qulluğunda durmuşam.
 
-G ü l b a h a r. Ana, Qənbər və çobanlar gəliblər sənin kefini xəbər alırlar. (Qənbərə) Qənbər, bir az danış, anamın kefi açılsın.
+Gülbahar. Ana, Qənbər və çobanlar gəliblər sənin kefini xəbər alırlar. (Qənbərə) Qənbər, bir az danış, anamın kefi açılsın.
 
-Z ə h r a b ə y i m (Qənbərə). Qənbər, bir az danış, danış. Nə olar, danış, qulaq asaq. Niyə danışmırsan? Mən istəyirəm qulaq asam. De gərək, indi qoyunların nə qayırır? Deyirdin axı azarlıyırlar.
+Zəhrabəyim (Qənbərə). Qənbər, bir az danış, danış. Nə olar, danış, qulaq asaq. Niyə danışmırsan? Mən istəyirəm qulaq asam. De gərək, indi qoyunların nə qayırır? Deyirdin axı azarlıyırlar.
 
 Qənbər utanır və başını salır aşağı.
 
-G ü l b a h a r (gülə-gülə). Qənbər, hı, indi qoyunların səni gözləyir. İndi görəsən qumral bənöyüş qoyunu canavar dağıtmayıb ki? (gülür).
+Gülbahar (gülə-gülə). Qənbər, hı, indi qoyunların səni gözləyir. İndi görəsən qumral bənöyüş qoyunu canavar dağıtmayıb ki? (gülür).
 
-Q ə n b ə r. Xanım bəyim, qumral bənöyüş qoyun sənə qurban olsun.
+Qənbər. Xanım bəyim, qumral bənöyüş qoyun sənə qurban olsun.
 
-G ü l b a h a r. Qənbər, hı, sən allah bir nağıl elə görək, qoyunu canavar dağıdanda necə ağlayırsan?
+Gülbahar. Qənbər, hı, sən allah bir nağıl elə görək, qoyunu canavar dağıdanda necə ağlayırsan?
 
-Q ə n b ə r (utana-utana). Xanımcan, onu mən sənə nağıl eləmişəm, onu sən bilirsən. Bəlkə sən Zamanın tütək çalmağını görəsən, görəsən necə tütəyin səsi ilə qoyunları qaytarır?
+Qənbər (utana-utana). Xanımcan, onu mən sənə nağıl eləmişəm, onu sən bilirsən. Bəlkə sən Zamanın tütək çalmağını görəsən, görəsən necə tütəyin səsi ilə qoyunları qaytarır?
 
-G ü l b a h a r. Necə, necə? Sən allah, Qənbər, necə? Bir nağıl elə görək. (Anasına). Ana, qulaq asırsanmı, nağıl eləsinmi? Ana, qoy nağıl eləsin, qulaq as.
+Gülbahar. Necə, necə? Sən allah, Qənbər, necə? Bir nağıl elə görək. (Anasına). Ana, qulaq asırsanmı, nağıl eləsinmi? Ana, qoy nağıl eləsin, qulaq as.
 
-Q ə n b ə r. Xanımcan, and olsun allaha, bir dəfə mən özüm təəccüb qaldım. Günorta zamanı idi. Qoyunları çobanlar aparırdılar "Qızlar bulağına". Biz də yoldaşlarımıznan oturmuşduq kəklik təpəsinin yamacında, qoyunlara baxırdıq. Bax, bu qırışmal Zaman da oturmuşdu yanımızda, tütək çalırdı. Bizim qoyunlar da, Zamangilin qoyunları da bulağa sarı getməkdə idi. Birdən Zaman bizə qayıtdı ki, "nə verərsiniz, elə çalım ki, qoyunlar getdikləri yerdə dayanıb, geri qayıtsınlar?" Söz yox, heç kəs inanmadı. Xülasə, nə başınızı ağrıdım, xanımlar, Zaman başladı çalmağa. (Zamana). Ədə, çıxart tütəyini. (Zaman utana-utana tütəyini çıxardır). And olsun sizin əziz canınıza, qoyunlar tütəyin səsini eşidən kimi elə bil ki, bir şeydən ürkdülər. Eləcə getdikləri yerdə dayandılar, qulaqlarını qırpıtdılar. Elə bil, bir şeydən qorxan kimi geri döndülər və quyruqlarını ata-ata, mələşə-mələşə başladılar təpəyə tərəf geri qaçmağa. (Zamana). Ədə, Zaman, çal.
+Qənbər. Xanımcan, and olsun allaha, bir dəfə mən özüm təəccüb qaldım. Günorta zamanı idi. Qoyunları çobanlar aparırdılar "Qızlar bulağına". Biz də yoldaşlarımıznan oturmuşduq kəklik təpəsinin yamacında, qoyunlara baxırdıq. Bax, bu qırışmal Zaman da oturmuşdu yanımızda, tütək çalırdı. Bizim qoyunlar da, Zamangilin qoyunları da bulağa sarı getməkdə idi. Birdən Zaman bizə qayıtdı ki, "nə verərsiniz, elə çalım ki, qoyunlar getdikləri yerdə dayanıb, geri qayıtsınlar?" Söz yox, heç kəs inanmadı. Xülasə, nə başınızı ağrıdım, xanımlar, Zaman başladı çalmağa. (Zamana). Ədə, çıxart tütəyini. (Zaman utana-utana tütəyini çıxardır). And olsun sizin əziz canınıza, qoyunlar tütəyin səsini eşidən kimi elə bil ki, bir şeydən ürkdülər. Eləcə getdikləri yerdə dayandılar, qulaqlarını qırpıtdılar. Elə bil, bir şeydən qorxan kimi geri döndülər və quyruqlarını ata-ata, mələşə-mələşə başladılar təpəyə tərəf geri qaçmağa. (Zamana). Ədə, Zaman, çal.
 
 Zaman başlayır tütəkdə çoban--bayatını çalmağa; bir qədər ona baxıb, Qənbər oxuyur.
 
-Q ə n b ə r.
+Qənbər.
 
 Biz çobanıq, dağdı, daşdı yerimiz,
 Yoldaşımız qoyun-quzu sürümüz,
@@ -120,107 +120,107 @@ Səsə-küyə düşər, köpəklər hürər,
 Billah, zövqü səfalıdı çobanlar,
 Qardaşlıqda vəfalıdı çobanlar.
 
-Z a m a n (tütəyi qoyur cibinə və deyir). Eh, xanımların canı sağ olsun.
+Zaman (tütəyi qoyur cibinə və deyir). Eh, xanımların canı sağ olsun.
 
-G ü l b a h a r (Qənbərə). Qənbər, sən allah o sözləri sən özün bir də de.
+Gülbahar (Qənbərə). Qənbər, sən allah o sözləri sən özün bir də de.
 
 Qənbər başını salır aşağa və bir də avazsız həmin sözləri deyir.
 
-Q ə n b ə r. Biz çobanıq, dağdı, daşdı yerimiz … (və axıra kimi).
+Qənbər. Biz çobanıq, dağdı, daşdı yerimiz … (və axıra kimi).
 
 Qənbər qurtardıqda çöl qapıdan bir hambal girir içəri.
 
-H a m b a l. Burdadımı Mirzə Məhəmmədəli ağanın kitabları? Məni göndərib aparam məscid hücrəsinə.
+Hambal. Burdadımı Mirzə Məhəmmədəli ağanın kitabları? Məni göndərib aparam məscid hücrəsinə.
 
 Gülbahar hambala əli ilə işarə eləyir dinməsin və hambala yavuq gəlib qulağına bir şey pıçıldayır. Hambal çıxıb gedir, sonra gəlir anasının yanına.
 
-G ü l b a h a r (anasına). Ana, dur səni aparım içəri otağa. Orada uzan, rahat ol.
+Gülbahar (anasına). Ana, dur səni aparım içəri otağa. Orada uzan, rahat ol.
 
 Zəhra bəyim hazırlaşır dursun ayağa, bir qədər fikir eləyir və qoltuğunu eşələyib bayazını çıxardır verir Gülbahara və deyir:
 
-Z ə h r a b ə y i m. Qızım, bu kitabı al saxla yanında. Qardaşların yola getməyəndə kitabın bir yerində atanın yazısı var,--öz əlinən yazıb,--onu axtar tap, ver qardaşların oxusun. Onu oxusalar, daxı savaşmazlar. Onu atan öləndən iki gün qabaq öz əlinən yazdı (durur ayağa) əli titrəyə-titrəyə yazdı; elə naxoş ola-ola yazdı. Dedi uşaqlar oxusunlar. Qız, yapış əlimdən, qalxa bilmirəm.
+Zəhrabəyim. Qızım, bu kitabı al saxla yanında. Qardaşların yola getməyəndə kitabın bir yerində atanın yazısı var,--öz əlinən yazıb,--onu axtar tap, ver qardaşların oxusun. Onu oxusalar, daxı savaşmazlar. Onu atan öləndən iki gün qabaq öz əlinən yazdı (durur ayağa) əli titrəyə-titrəyə yazdı; elə naxoş ola-ola yazdı. Dedi uşaqlar oxusunlar. Qız, yapış əlimdən, qalxa bilmirəm.
 
 Zəhra bəyim "vay-vay" eləyə-eləyə durur ayağa, Gülbahar kitabı qoyur qoltuğuna, yapışır anasının əlindən; yavaş-yavaş aparır o biri otağa. Qayıdır geri, kitabı vərəqləyir, bir yerini tapır, diqqətnən oxuyur.
 
 İ k i i c i h a m b a l daxil olur içəri.
 
-İ k i n c i h a m b a l. Mən gəlmişəm Səməd Vahidin kitablarını və yatacağını aparam.
+İkinci hambal. Mən gəlmişəm Səməd Vahidin kitablarını və yatacağını aparam.
 
-G ü l b a h a r. (bir qədər baxır). Bir qədər dur çöldə, bir azdan sonra gəl apar.
+Gülbahar. (bir qədər baxır). Bir qədər dur çöldə, bir azdan sonra gəl apar.
 
 Hambal gedir.
 
-G ü l b a h a r (bir qədər fikirdən sonra, Qənbərə). Qənbər, bilirsən nə var?
+Gülbahar (bir qədər fikirdən sonra, Qənbərə). Qənbər, bilirsən nə var?
 
-Q ə n b ə r. Buyur, xanımcan.
+Qənbər. Buyur, xanımcan.
 
-G ü l b a h a r. Gərək mənə kömək eləyəsən.
+Gülbahar. Gərək mənə kömək eləyəsən.
 
-Q ə n b ə r. Gözüm üstə, xanımcan, buyur. (Əlini qoyur gözünün üstə).
+Qənbər. Gözüm üstə, xanımcan, buyur. (Əlini qoyur gözünün üstə).
 
-G ü l b a h a r. Qənbər, bilirsən nə var? Qulaq as, deyim. Qənbər, Məhəmmədəli dadaşım və Səməd dadaşım indi hammalları göndərmişdilər ki, kitablarını və yatacaqlarını buradan aparsınlar. Amma anam onların köçməyini eşitcək qutaracaq; yəqin bil ki, haman dəqiqə keçinəcək. Qənbər, mənə kömək elə.
+Gülbahar. Qənbər, bilirsən nə var? Qulaq as, deyim. Qənbər, Məhəmmədəli dadaşım və Səməd dadaşım indi hammalları göndərmişdilər ki, kitablarını və yatacaqlarını buradan aparsınlar. Amma anam onların köçməyini eşitcək qutaracaq; yəqin bil ki, haman dəqiqə keçinəcək. Qənbər, mənə kömək elə.
 
-Q ə n b ə r. Xanımcan, hər nə buyurursan buyur. Hazıram.
+Qənbər. Xanımcan, hər nə buyurursan buyur. Hazıram.
 
-G ü l b a h a r (fikirli). Vallah, məəttəl qalmışam.
+Gülbahar (fikirli). Vallah, məəttəl qalmışam.
 
-Q ə n b ə r. Xanımcan, hər nə buyursan, əmələ gətirə bilərəm.
+Qənbər. Xanımcan, hər nə buyursan, əmələ gətirə bilərəm.
 
-G ü l b a h a r. Vallah, heç bilmirəm nə qayırım?
+Gülbahar. Vallah, heç bilmirəm nə qayırım?
 
 (Gülbahar gah gedir qapıya tərəf, gah girir içəri otağa, gah bir durur fikir eləyir, gah gedir qardaşlarının kitablarına diqqət ilə baxır.)
 
-Bu heyndə R ü s t ə m bəy içəri otaqdan başını uzadıb, Q ə n b ə r i və ç o b a n l a r ı görüb deyir.
+Bu heyndə Rüstəmbəy içəri otaqdan başını uzadıb, Qənbəri və çobanları görüb deyir.
 
-R ü s t ə m b ə y. Qənbər, sizin burada bir işiniz yoxdur, bu saat buradan rədd olun, bir də sizi mən burada görməyim!
+Rüstəmbəy. Qənbər, sizin burada bir işiniz yoxdur, bu saat buradan rədd olun, bir də sizi mən burada görməyim!
 
 Qənbər və çobanlar çıxıb gedirlər, Rüstəm bəy də yox olur. Gülbahar dərin
 
 fikirdə o tərəfə-bu tərəfə var-gəl eləyir və axırda gedir durur pəncərənin qabağında və baxır çölə və birdən uca səs ilə çığırır: "Qənbər!" Çöl
 
-qapıdan içəri daxil olur i k i n c i h a m b a l.
+qapıdan içəri daxil olur ikinci hambal.
 
-İ k i n c i h a m m a l. Xanım, mən məəttəl oldum, məni yola sal, gedim.
+İkinci hammal. Xanım, mən məəttəl oldum, məni yola sal, gedim.
 
 Gülbahar yenə bir qədər fikir edir, sonra gəlir yapışır onun əlindən, çəkə-çəkə aparır pəncərənin qabağına və deyir:
 
-G ü l b a h a r. Ay hammal qardaş, bir mənə de görüm, axır adamlar niyə hərə bir yana gedir?
+Gülbahar. Ay hammal qardaş, bir mənə de görüm, axır adamlar niyə hərə bir yana gedir?
 
-İ k i n c i h a m m a l. Xanım, pəs hara getsinlər?
+İkinci hammal. Xanım, pəs hara getsinlər?
 
-G ü l b a h a r. Necə hara getsinlər? Mən axır səndən söz soruşuram ki, niyə hamısı bir yerə getmir, niyə hərə bir tərəfə gedir? Bax, görürsən, o adamlar o tərəfə gedir, bu adamlar bu tərəfə gedir; mən bu işi başa düşmürəm. Yəqin ki, dəli olublar.
+Gülbahar. Necə hara getsinlər? Mən axır səndən söz soruşuram ki, niyə hamısı bir yerə getmir, niyə hərə bir tərəfə gedir? Bax, görürsən, o adamlar o tərəfə gedir, bu adamlar bu tərəfə gedir; mən bu işi başa düşmürəm. Yəqin ki, dəli olublar.
 
-İ k i n c i h a m m a l. Hərənin bir yanda işi var, hərənin evi bir tərəfdədi: biri evinə gedir, biri işinə gedir.
+İkinci hammal. Hərənin bir yanda işi var, hərənin evi bir tərəfdədi: biri evinə gedir, biri işinə gedir.
 
-G ü l b a h a r (hövsələsiz). Eh, mən səndən söz soruşuram, sən bilmirəm mənə nə cavab verirsən. Nə səbəbə, axır, hamı bir tərəfə getmir? Yox, yox, bu pis işdi, vallah, pis işdi. Bir yaxşı fikir elə (oturur pəncərənin içində).
+Gülbahar (hövsələsiz). Eh, mən səndən söz soruşuram, sən bilmirəm mənə nə cavab verirsən. Nə səbəbə, axır, hamı bir tərəfə getmir? Yox, yox, bu pis işdi, vallah, pis işdi. Bir yaxşı fikir elə (oturur pəncərənin içində).
 
-İ k i n c i h a m m a l. Xanım, məni yola sal gedim. Hansı kitabları aparacağam, ver aparım.
+İkinci hammal. Xanım, məni yola sal gedim. Hansı kitabları aparacağam, ver aparım.
 
-G ü l b a h a r (hirsli qalxır ayağa və uğadan). Axmaq-axmaq danışma! Mən səndən söz soruşuram, sən hələ məndən katab istəyirsən. Bu saat mənə de görüm ki, axır bu adamlar niyə hamısı bir tərəfə getmir? Niyə biri o tərəfə gedir, biri bu tərəfə gedir?
+Gülbahar (hirsli qalxır ayağa və uğadan). Axmaq-axmaq danışma! Mən səndən söz soruşuram, sən hələ məndən katab istəyirsən. Bu saat mənə de görüm ki, axır bu adamlar niyə hamısı bir tərəfə getmir? Niyə biri o tərəfə gedir, biri bu tərəfə gedir?
 
-İ k i n c i h a m m a l. Xanım, başına dolanım, axır mən nə bilim? Hər kəs hara istəyir gedir. Mən dəxi nə eləyim?!
+İkinci hammal. Xanım, başına dolanım, axır mən nə bilim? Hər kəs hara istəyir gedir. Mən dəxi nə eləyim?!
 
-G ü l b a h a r. Qələt eləmə, haramzada! Bu saat get onlara de ki, and olsun allaha, elə bir iş edərəm, bir dəqiqə içində, bax, bir göz yumub saatda (gözlərini yumur) quruyub daşa dönərlər. Onlar hamısı allahın yolundan çıxıblar. Yox, yox, sən onları xəbərdar elə! Yoxsa yazıqdılar, axırda özləri peşiman olarlar. Olarlar inşallah, olarlar inşallah!
+Gülbahar. Qələt eləmə, haramzada! Bu saat get onlara de ki, and olsun allaha, elə bir iş edərəm, bir dəqiqə içində, bax, bir göz yumub saatda (gözlərini yumur) quruyub daşa dönərlər. Onlar hamısı allahın yolundan çıxıblar. Yox, yox, sən onları xəbərdar elə! Yoxsa yazıqdılar, axırda özləri peşiman olarlar. Olarlar inşallah, olarlar inşallah!
 
 Hambal çönüb qapıya tərəf gedir.
 
-G ü l b a h a r (sakit). Dayan, hammal qardaş, dayan! Gəl kitabları apar. Amma mən sənə necə ki, dedim, elə də camaatı başa salarsan.
+Gülbahar (sakit). Dayan, hammal qardaş, dayan! Gəl kitabları apar. Amma mən sənə necə ki, dedim, elə də camaatı başa salarsan.
 
-İ k i n c i h a m m a l. Baş üstə, xanım. Pəs mən hansı kitabları aparacağam.
+İkinci hammal. Baş üstə, xanım. Pəs mən hansı kitabları aparacağam.
 
 Gülbahar gedir Rüstəm bəyin kitab şkafını açır, kitabları bir-bir çıxardır və cildlərini cıra-cıra, vərəqlərini dağıda-dağıda tullayır ortalığa
 
 və tullaya-tullaya deyir.
 
-G ü l b a h a r. Rus lüğəti. Slavyan lüğəti (hambal bu işi görcək yavaşca yox olur. Rüstəm bəyin kitablarını qurtarandan sonra Gülbahar Səməd Vahidin kitablarını haman minval ilə, yəni cırıb dağıda-dağıda atır yerə və ata-ata deyir): Elmi-qafiyə. Vəzni-şer. (Bu kitabları da qurtarandan sonra, Gülbahar gedir Mirzə Məhəmmədəlinin sandığından kitabları yenə bir-bir çıxarır və cıra-cıra tullayır yerə və deyir): Xüsuf. Küsuf. Sonra o tərəf-bu tərəfə baxıb görür hambal yoxdur, gəlir kitabların tikə-parçalarını qucaqlayır və pəncərədən tökür çölə. Qaçır içəri otaqdan neft və spiçka gətirir, kitabların üstünə neft töküb od vurur. Kitablar çöldə alışır və Gülbahar durur otağın ortasında; qoltuğundan anasının kitabını çıxardır, bir səhifəsini açır və diqqət ilə baxır.
+Gülbahar. Rus lüğəti. Slavyan lüğəti (hambal bu işi görcək yavaşca yox olur. Rüstəm bəyin kitablarını qurtarandan sonra Gülbahar Səməd Vahidin kitablarını haman minval ilə, yəni cırıb dağıda-dağıda atır yerə və ata-ata deyir): Elmi-qafiyə. Vəzni-şer. (Bu kitabları da qurtarandan sonra, Gülbahar gedir Mirzə Məhəmmədəlinin sandığından kitabları yenə bir-bir çıxarır və cıra-cıra tullayır yerə və deyir): Xüsuf. Küsuf. Sonra o tərəf-bu tərəfə baxıb görür hambal yoxdur, gəlir kitabların tikə-parçalarını qucaqlayır və pəncərədən tökür çölə. Qaçır içəri otaqdan neft və spiçka gətirir, kitabların üstünə neft töküb od vurur. Kitablar çöldə alışır və Gülbahar durur otağın ortasında; qoltuğundan anasının kitabını çıxardır, bir səhifəsini açır və diqqət ilə baxır.
 
-Çöl qapıdan hövlnak daxil olur, M i r z ə M ə h ə m m ə d ə l i , S ə m ə d V a h i d və dallarınca b i r i n c i və i k i n c i h a m b a l l a r. İçəri otaqdan hövlnak daxil olurlar R ü s t ə m b ə y, Z i v ə r x a n ı m və bunların dalısınca Z ə h r a b ə y i m sürünə-sürünə özünü salır qapının ağzına. Camaat hamısı kitabların yanmağını və Gülbaharın əhvalının dəyişməyini görüb mat qalır. Zəhra bəyim vayıldaya-vayıldaya deyir.
+Çöl qapıdan hövlnak daxil olur, Mirzə Məhəmmədəli , Səməd Vahid və dallarınca birinci və ikinci hamballar. İçəri otaqdan hövlnak daxil olurlar Rüstəmbəy, Zivər xanım və bunların dalısınca Zəhrabəyim sürünə-sürünə özünü salır qapının ağzına. Camaat hamısı kitabların yanmağını və Gülbaharın əhvalının dəyişməyini görüb mat qalır. Zəhra bəyim vayıldaya-vayıldaya deyir.
 
-Z ə h r a b ə y i m. Ax, yazıq canım!
+Zəhrabəyim. Ax, yazıq canım!
 
 Qardaşlar gedirlər, pəncərədən kitabların yanmağına baxırlar, sonar çönüb Gülbahara tamaşa edirlər. Gülbahar əlindəki kitabın açıq səhifəsini yuxarı qalxızıb, qardaşlarına tərəf tutub baxır. Ara bir qədər sakit keçir və heç kəs dinmir. Axırda Gülbahar ucadan mütəəssiranə deyir:
 
-G ü l b a h a r. Qaldı bircə kitab: bu da anamın kitabı! Bir qədər hamı sakit durur baxır.
+Gülbahar. Qaldı bircə kitab: bu da anamın kitabı! Bir qədər hamı sakit durur baxır.
 
 Budur atam öz əli ilə yazdığı vəsiyyət (oxuyur). Tarixi-hicrinin min iki yüz doxsan dördüncü ilində, rəbiüs-saninin on ikisində, çeşənbə günü, sübh əzanından yarım saat keçdikdə yoldaşım Zəhranın cismindən bir parça qopub ayrıldı ki, ibarət olsun Rüstəm balamdan (barmağı ilə Rüstəm bəyə işarə edir; Rüstəm bəy atasının xəttinə diqqət edəndən sonra dəsmalını basır üzünə).
 
@@ -236,10 +236,10 @@ Mən etiqad edirəm ki, mənim də balalarım dünyada hər yanı gəzib dolansa
 
 (Gülbahar qurtarcaq anası Zəhra bəyim bihuş oturduğu yerdə yıxılır. Gülbahar kitabı qoyur qoltuq cibinə və gedir oturur pəncərənin qabağında, dizlərini qucaqlayır və baxır çölə tərəf).
 
-R ü s t ə m b ə y, M i r z ə M ə h ə m m ə d ə l i, S ə m ə d V a h i d və Z i v ə r x a n ı m tökülürlər Zəhra bəyimin yanına. Mirzə Məhəmmədəli anasının əllərini soyumuş və can üstə görüb, qalxır durur övrətin başının üstündə və başlayır fatihə surəsini oxumağa. Hamı qalxır ayağa. Rüstəm bəy, Səməd Vahid və Zivər xanım dəsmallarını üzlərinə basıb, yavaşca ağlayırlar.
+Rüstəmbəy, Mirzə Məhəmmədəli, Səməd Vahid və Zivərxanım tökülürlər Zəhra bəyimin yanına. Mirzə Məhəmmədəli anasının əllərini soyumuş və can üstə görüb, qalxır durur övrətin başının üstündə və başlayır fatihə surəsini oxumağa. Hamı qalxır ayağa. Rüstəm bəy, Səməd Vahid və Zivər xanım dəsmallarını üzlərinə basıb, yavaşca ağlayırlar.
 
 (Gülbahar mat-mat baxır gah anasına tərəf, gah çölə tərəf).
 
-M i r z ə M ə h ə m m ə d ə l i (avaz ilə). Əlhəmdülillahi-rəbbil-aləmin. Ərrəhmanir-rəhim, maliki yövməddin….
+Mirzə Məhəmmədəli (avaz ilə). Əlhəmdülillahi-rəbbil-aləmin. Ərrəhmanir-rəhim, maliki yövməddin….
 
 -Pərdə salınır və Mirzə Məhəmmədəlinin oxumağını kəsir.*

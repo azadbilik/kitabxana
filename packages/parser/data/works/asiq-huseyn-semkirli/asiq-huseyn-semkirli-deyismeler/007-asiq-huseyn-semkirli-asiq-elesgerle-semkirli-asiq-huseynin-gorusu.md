@@ -310,7 +310,7 @@ Məhəmməd şəninə endi
 Doxsan min kəlmə tamam;
 Osman yazdı, cəm eylədi
 Otuz cüz Quranı mərd.
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Bir mərd ilə ülfət qılan
 Axır bir gün mərd olu,
 Namərd ilə ülfət qılan
@@ -320,7 +320,7 @@ Namərd bir mehman görəndə
 Mərd çəkər alar əlindən,
 Gen açar süfranı mərd.
 
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 İbrahimi-Xəlilullah
 Əhd-peyman eylədi;
 Çıxartdı Mina dağına,
@@ -329,7 +329,7 @@ Həcər yandı, nalə çəkdi,
 Ahu fəban eylədi,
 Barilahim kərəm qıldı,
 Göndərdi qurbanı mərd.
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Aşıq Hüseyn deyər,
 Namərd binişan olu;
 Bir məclisdə namərd olsa,
@@ -338,7 +338,7 @@ Mərd bir məclisə varanda,
 Məclis ürövşan olu;
 Hər yerdə bir xanə yapar,
 Gəşt eylər cahanı mərd.
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Ələsgər adın qurbanı,
 Ya Məhəmməd Mustafa!
 Şəninə ayə xətm oldu,
@@ -383,37 +383,37 @@ Qəhrindən yelləri ay eylər qıj-qıj.
 Qarşı gəlsə həsrət çəkən yar yara,
 Ağlı çaşar, səri ay eylər qıj-qıj.
 
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Acıqlandım əğyara: "nəsən ki!"
 Eşqin artdı, hey yanınan, nə səngi.
 Ağılkarlar qayıranda nə səngi
 Ayaqda şəcəri ay eylər qıj-qıj.
 
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Şin şəhər axtarar, şəcarə dəyər.
 Şeytan şər eyləyər, şəc ara dəyər,
 Daşar çaylar, qalxar şəcarə dəyər,
 Hərlənər daşları, ay eylər qıj-qıj.
 
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Ağılkarlar hey çəkərlər xəyatı,
 "Hey" "yey"inən al dərsini xəyatı.
 Sədairlr qayırarlar xəyatı,
 Çarx hərlənər, səsi ay eylər qıj-qıj.
 
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Aşıq çaşsa, dildə qara qar qalar,
 Dağlar sinəsində qara qar qalar.
 Gəştə çıxsa ərşə qara qarğalar,
 Çalar qanadların, ay eylər qıj-qıj.
 
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Yeri sən canana qarşı, gələndə,
 Saxla sədaqəti qarşı gələndə.
 Aşıq Hüseynin yarı qarşı gələndə,
 Ağılı sərindən ay eylər qıj-qıj.
 
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Yazıq Ələsgər, əlin yetsə nə nara,
 Nə həsrət çək, nə ah eylə, nə nara.
 Nə insandı səngi salır nə nara,
@@ -447,7 +447,7 @@ Etiqadla, sidq dillə
 Çağır şahlar şahını,
 Nahaq işdi, dilək dilər
 İnsan insandan, gədə!
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Səyyad isən, seyrə çıxsan,
 Gəşt elə dağlara sən;
 Eşq əhlisən, axtargınan
@@ -456,7 +456,7 @@ Eşq ataşı canda getsin
 Getsən hər diyara sən,
 Arı təki hey sızılda,
 Şirə çək şandan, gədə!
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Al çətirin, çıx səhraya,
 Sal sərinə sayə, gəz;
 Qədər sənlə gəzəcəkdir,
@@ -465,7 +465,7 @@ Sakin əyləş sin içində,
 Həqiqətdən ayə gəz;
 Ağ eylə sinən aynasın
 Şəri-şeytandan, gədə!
-A l d ı A ş ı q H ü s e y n :
+Aldı Aşıq Hüseyn :
 Hüseyndən kənar hərlən,
 Səni salar əngələ.
 Yenə dağlar nalə çəkir,
@@ -474,7 +474,7 @@ Yenə dağlar nalə çəkir,
 Sinən çəkər çəngələ;
 Keçərsən xirdar əlinə,
 Addadar sandan, gədə!
-A l d ı A ş ı q Ə l ə s g ə r :
+Aldı Aşıq Ələsgər :
 Ələsgərlə danışanda,
 Al əlinə saz, danış;
 Inci, səni istəyənlə,

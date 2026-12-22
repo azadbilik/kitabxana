@@ -122,7 +122,7 @@ bəxtiyarsın.
 Şeyda. Xayır... xayır... Bən hiç bir təsəlli istəməm (təlaşla). Ah, o munis çöhrən nə
 qadar nəvazişkar isə, dərin və durğun baqışların da bir o qadar qorquncdur.
 
-Q a r a g e y i m l i mələk. Qorqma, hiç qorqma! Bən səni sıqmaq için deyil,
+Qarageyimli mələk. Qorqma, hiç qorqma! Bən səni sıqmaq için deyil,
 yalnız könlünü almaq, acılarını unutdurmaq için gəldim. (Parmaqları arasında
 parlamaqda olan yüzüyü göstərir). İştə bu elmas yüzüyü görüyormusun? Əbədi bir
 nişan olmaq üzrə Rozaya təqdim ediyorum, sənin tərəfindən təqdim ediyorum. İştə,

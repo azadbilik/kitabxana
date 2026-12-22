@@ -300,7 +300,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Əli bəy Hüseynzadə – müəllim, ictimai xadim, qatı türkpərəst idi;*
 *sonralar Türkiyəyə köçüb getmişdir.*
 *Rus dilindən tərcümə məqaləsinə həsr edilmiş və bir növ Üsuli-təbii*
-*haqqında məqalələrinin davamı olan (b a x: “Tərəqqi” qəzetinin 1908-ci il 6,*
+*haqqında məqalələrinin davamı olan (bax: “Tərəqqi” qəzetinin 1908-ci il 6,*
 *8, 19 mart və 1 aprel tarixli nömrələrinə) “Üsuli-tərcümə” sərlövhəli yazı*
 *“Tərəqqi” qəzetinin 1909-cu il 13 mart tarixli 53-cü nömrəsinin 3-cü səhi-*
 *fəsində “Filankəs” təxəllüsü ilə dərc olunmuşdur.*
@@ -375,7 +375,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *“Filankəs” təxəllüsü ilə dərc edilmişdir.*
 *Sinamotoqraf – o zamanda hələ inkişaf etməmiş kino belə adlandırılırdı.*
 *Maariflənməyə, azərbaycanlı uşaqların təhsilinə və müəllim kadrları*
-*hazırlanmasına həsr edilmiş “Xəbərdarlıq” sərlövhəli üçüncü (b a x: “Tərəq-*
+*hazırlanmasına həsr edilmiş “Xəbərdarlıq” sərlövhəli üçüncü (bax: “Tərəq-*
 *qi” qəzeti 1909-cu il № 170 və 182) məqalə “Tərəqqi” qəzetinin 1909-cu il*
 *20 avqust tarixli 187-ci nömrəsinin 2-ci səhifəsində “Üzeyir” imzası ilə dərc*
 *edilmişdir.*
@@ -469,8 +469,8 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *cu il 3 yanvar tarixli 2-ci nömrəsinin 1-ci səhifəsində “Üzeyir” imzası ilə çap*
 *edilmişdir.*
 *Qəməri il (hicri) – 354 gün hesablanır.*
-*Şəmsi il – stronomik ildir, 365 (366) gün hesablanır. (B a x: N i y a z i*
-*R z a y e v. Qəməri və şəmsi təqvimləri əlaqələndirmə üsulu. “Azərbaycan*
+*Şəmsi il – stronomik ildir, 365 (366) gün hesablanır. (Bax: Niyazi*
+*Rzayev. Qəməri və şəmsi təqvimləri əlaqələndirmə üsulu. “Azərbaycan*
 *SSR Elmlər Akademiyasının Məruzələri”. 1958-ci il, XIV cild, № 4).*
 *“O yan-bu yan” sərlövhəli felyeton “Həqiqət” qəzetinin 1910-cu il*
 *4 yanvar tarixli 3-cü nömrəsinin 2-ci səhifəsində “Üç” təxəllüsü ilə dərc*
@@ -570,7 +570,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Vladiqafqaz (Şimali Qafqazdır) “dinpərəst”lərinə deməklə müəllif o*
 *zaman orada yaşayan və camaatı avamlıqda saxlamağa çalışan, öz qaragüruh*
 *fikirlərini məktub vasitəsilə Bakı qəzetlərinə bildirən islam ruhanilərini*
-*(b a x: “Həqiqət”, № 51 və 59) nəzərdə tutur.*
+*(bax: “Həqiqət”, № 51 və 59) nəzərdə tutur.*
 *Xoftəra xoftə key konəd bidar – farscadır; tərcüməsi: Yatmış yatmışı*
 *necə oyada bilər.*
 *Prixod (köhnəlmiş rus sözüdür) – keçmişdə bir məhəllə kilsə ətrafında*
@@ -1245,7 +1245,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *İki məsələyə həsr edilmiş bu yazı “İrşad” qəzetinin 1907-ci il 22 may*
 *tarixli 85-ci nömrəsinin 4-cü səhifəsində “Filankəs” təxəllüsü ilə dərc*
 *olunmuşdur.*
-*“Sabir əfəndiyə” cavab “Birisi” ilə aparılan (b a x: “İrşad”, 1907-ci il*
+*“Sabir əfəndiyə” cavab “Birisi” ilə aparılan (bax: “İrşad”, 1907-ci il*
 *9 may № 85) mübahisənin davamıdır.*
 *Yazıçı Haşım bəy Vəzirov vaxtilə Şuşada məktəb direktoru idi; Üzeyir*
 *Hacıbəyli ilk təhsilini bu məktəbdə almışdır.*

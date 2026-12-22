@@ -34,25 +34,25 @@ Artırır bəndə sanki hüznü kədər.
 
 -Bu sırada öncə əlvan geyinmiş qızlar və çocuqlar, sonra dəliqanlılar, nəş’əli, munis bir ahənglə şərqi çağıra-çağıra gəlib keçərlər.*
 
-Q ı z l a r v ə ç o c u q l a r
+Qızlar və çocuqlar
 Açmış mənəkşə, sünbül,
 Xəndan olur qızılgül;
 Ötdükcə, sanki bülbül
 Rəqs etdirir xəyali...
 
-D ə l i q a n l ı l a r
+Dəliqanlılar
 Hərdəm günəş gülümsər,
 Süslər cihanı yeksər;
 Məczub edər sərasər
 Ənzari-əhli-hali...
 
-Q ı z l a r v ə ç o c u q l a r
+Qızlar və çocuqlar
 Dünya tərəblə dolmuş,
 Bir parça cənnət olmuş,
 Hər ruh nəş’ə bulmuş,
 Hər qəlb açıq, səfalı...
 
-D ə l i q a n l ı l a r
+Dəliqanlılar
 Hər gözdə bir məhəbbət,
 Hər yüzdə bir səadət;
 Həp əhli-zevqü işrət
@@ -92,13 +92,13 @@ Hər ikisi içəri girər, təkrar çan səsi eşidilir.
 Papas
 İştə baq, dinliyormusun, Platon?
 
-P l a t o n
+Platon
 Yenə kimdir ölən?
 
 Papas
 Zavallı Simon.
 
-P l a t o n
+Platon
 Ah, yazıq! Söylə bir, nə oldu? Nasıl?
 
 Papas
@@ -106,7 +106,7 @@ Aşiq olmuş Xumarə tam iki yıl,
 Ağlayıb sızlamış... fəqət naçar,
 Aqibət vermiş intiharə qərar.
 
-P l a t o n
+Platon
 Pək yazıq!.. Başqa bir yigitti Simon.
 
 Papas
@@ -114,7 +114,7 @@ Hələ biçarə Anton, a-h, Anton!..
 Sanki bitmiş də, yoq həyat onda,
 O da er-gec olur Xumarə fəda.
 
-P l a t o n
+Platon
 Şeyx Sən’anı mütməin etdim,
 Çarə yoq, söz verib yəmin etdim.
 
@@ -122,7 +122,7 @@ Papas
 Bulunur şeymi öylə bir evlad!
 Qızı bədbəxt edərsin, etmə inad!
 
-P l a t o n
+Platon
 (laübali qəhqəhə ilə)
 Pək tuhaf!.. Kim? Xumarmı?! Pək yanılış...
 Fərq yoq, onca bir demək yaz-qış.
@@ -133,7 +133,7 @@ Papas
 Anlamam bən nədir bu lafü gəzaf
 Platon, səndə yoqmudur insaf?
 
-P l a t o n
+Platon
 (Papasın qolundan tutaraq)
 Pək gözəl... Anladım məramını, gəl!
 Dinləriz hər nə olsa hökmi-əzəl.
@@ -208,9 +208,9 @@ Yenə gönlüm edər qəbulə şitab.
 Sənin uğrunda məhv olub getmək
 Ən böyük bir səadət olsa gərək...
 
-Bu sırada P a p a s , P l a t o n və N i n a balkona çıqarlar.
+Bu sırada Papas , Platon və Nina balkona çıqarlar.
 
-P l a t o n
+Platon
 (Xumarə)
 Yenə Sən’an nə istiyor əcəba?
 
@@ -232,7 +232,7 @@ Zənn edərsəm şu dərbədər məcnun.
 (zəhrxənd ilə)
 Xəlqi məcnunlar ədd edər məcnun.
 
-P l a t o n
+Platon
 Soralım bir Xumarə...
 
 Papas
@@ -241,7 +241,7 @@ Xayır, əsla bu işdə yoq imkan.
 Şu hərif çünki tutmamış sözini,
 İzliyormuş həp əski yol-izini.
 
-P l a t o n
+Platon
 Nə diyorsun, canım!?
 
 Papas
@@ -283,7 +283,7 @@ Get! Əvət, başqa bir pənah ara, bul.
 Xumar
 A-h!
 
-P l a t o n
+Platon
 (Papasa)
 Gəl, gəl!.. Zavallı şeyxi bıraq!
 
@@ -328,7 +328,7 @@ Onu təhqir edən nasıl insan?
 Ey böyük şeyx! Ey böyük Sən’an,
 Azacıq bəklə, getmə, getmə, aman!..
 
--Həmən qoşaraq şeyxi izlər, Nina kəndisi də Xumarı izlər. Bu sırada Özdəmirlə Oğuz öndə olaraq Ş e y x H a d i , bütün şeyxlər və müridlərlə bərabər yolun sol tərəfindən çıqarlar*.
+-Həmən qoşaraq şeyxi izlər, Nina kəndisi də Xumarı izlər. Bu sırada Özdəmirlə Oğuz öndə olaraq Şeyx Hadi , bütün şeyxlər və müridlərlə bərabər yolun sol tərəfindən çıqarlar*.
 
 Ümum
 (həyəcanlı bir ahənglə)
@@ -355,13 +355,13 @@ Sana layiqmi böylə bir tə’bir,
 Sana layiqmi böylə bir həzyan?
 Bir düşün, bir düşün, səfil insan.
 
-P l a t o n
+Platon
 Arqadaşlar, qüsurə baqmayınız,
 Azacıq burda bəkləyin yalınız,
 Şimdi nerdəysə şeyxiniz Sən’an,
 Gəlir əlbət... gəlir çıqar əl’an.
 
--Q ı z l a r , ç o c u q l a r və d ə l i q a n l  ı l a r bir yerdə qarışıq səslə təranəsaz olaraq gəlirlər. Hər kəs onlara mültəfit olur.*
+-Qızlar , ç o c u q l a r və d ə l i q a n l  ı l a r bir yerdə qarışıq səslə təranəsaz olaraq gəlirlər. Hər kəs onlara mültəfit olur.*
 
 Açmış mənəkşə, sünbül,
 Xəndan olur qızılgül,
@@ -374,7 +374,7 @@ Nina
 Getdi, eyvah, getdi, getdi Xumar,
 O da Sən’anə uydu, etdi fərar.
 
-P l a t o n
+Platon
 (böyük bir hiddətlə papasa)
 İştə gördünmü? Sayğısız budala!
 Bəni aləmdə eylədin rüsva...
@@ -580,7 +580,7 @@ Baq, Xumar!  İştə hər tərəf uçurum...
 Xumar
 İstəsən bən səninlə məhv olurum.
 
--Papas və P l a t o n öndə olaraq, gürcülərlə bərabər qayanın üzərində görünürlər. Xumar “ah!” deyə Şeyx Sən’anın qolları arasına sığınır, gürcülərdən bir-ikisi hücum etmək istər.*
+-Papas və Platon öndə olaraq, gürcülərlə bərabər qayanın üzərində görünürlər. Xumar “ah!” deyə Şeyx Sən’anın qolları arasına sığınır, gürcülərdən bir-ikisi hücum etmək istər.*
 
 Papas
 (gürcülərə)
@@ -598,7 +598,7 @@ Xumar
 Bu təmənnayı bir də etmə, saqın!
 Can cəsəddən rəvamı ayrılsın!?
 
-P l a t o n
+Platon
 Qəhr olursun, Xumar, inan!.. Həm də
 Bəni bədnam edərsin aləmdə.
 
@@ -686,7 +686,7 @@ Xilas olmaq!
 (arqadakı nəhri göstərərək)
 Uçurumdur pənahgah ancaq.
 
-P l a t o n
+Platon
 (təlaş və həyəcan ilə)
 Aman, Allah, bıraqmayın...
 
@@ -698,7 +698,7 @@ Qaçalım...
 (nəhrə doğru baqaraq)
 Uçalım, haqqa doğru, gəl uçalım!
 
-P l a t o n
+Platon
 Ah, Xumar!
 Xumar
 Əlvida!..
@@ -710,10 +710,10 @@ Hər ikisi əl-ələ verib nəhrə atılarlar.
 Gürcülər
 Getdilər...
 
-Ş e y x l ə r v ə m ü r i d l ə r
+Şeyxlər və müridlər
 Uçdular...
 
-P l a t o n
+Platon
 Aman, eyva-h!..
 (deyə biixtiyar nəhrə atılmaq istər. Oğuz mane olur.)
 
@@ -721,14 +721,14 @@ Papas
 (hiddətlə)
 Platon!
 
-P l a t o n
+Platon
 Ah! Getdi, getdi...
 
 Papas
 (soğuqqanlı)
 Bıraq!
 
-P l a t o n
+Platon
 (çılğın bir halda)
 İştə sənsin səbəb... Rəzil alçaq!
 (Xəncərlə papasa hücum edər, gürcülər mane olur)
@@ -737,13 +737,13 @@ P l a t o n
 (nəhrə tərəf baqaraq)
 Gedəlim, bəlkə var ümidi-nicat...
 
-Ş e y x l ə r v ə m ü r i d l ə r
+Şeyxlər və müridlər
 Gedəlim...
 
 Gürcülər
 Haydı, durmayın!..
 
-P l a t o n
+Platon
 (məyus)
 Heyhat!..
 Pərdə

@@ -13,22 +13,22 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Koro%C4%9Flu%20(opera)%2FBe%C5%9Finci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-B i r i n c i c a r ç ı--
+Birinci carçı--
 
 Ya əyuhənnas! Ya əyuhənnas!
 Bu gün meydanda kəsilir üç baş!
 
-İ k i n c i c a r ç ı--
+İkinci carçı--
 
 Ya əyuhənnas! Ya əyuhənnas!
 Bu gün meydanda kəsilir üç baş!
 
-Ü ç ü n c ü c a r ç ı--
+Üçüncü carçı--
 
 Ya əyuhənnas! Ya əyuhənnas!
 Bu gün meydanda kəsilir üç baş!
 
-X o r--
+Xor--
 
 Gündə-gündə baş kəsilməz,
 Xanlar qandan doymaq bilməz!
@@ -36,57 +36,57 @@ Rədd olsun, batsın zalım xan!
 Rədd olsun bəy, rədd olsun xan!
 Rədd olsun bəy, rədd olsun xan!
 
-Ə y a n l a r--
+Əyanlar--
 
 Olsa xain xana hər kəs--
 Ya ölüm var, ya da məhbəs.
 Məhv edilsinlər.
 
-X o r--
+Xor--
 
 Gündə bir baş, gündə bir qan,
 Qatil insan, zalım insanlar.
 Rəiyyət təngə gəldi,
 Məhv edildi, talan edildi.
 
-Ə y a n l a r--
+Əyanlar--
 
 Olsa xain xana hər kəs--
 Ya ölüm var, ya da məhbəs.
 Bir də sizdən çıxmasın səs,
 Oğru bidinlər!
 
-X o r--
+Xor--
 
 Gündə bir baş, gündə bir qan,
 Qatil insan, vəhşi insan.
 Bu rəiyyət təngə gəldi,
 Məhv edildi, talan edildi.
 
-Ə y a n l a r--
+Əyanlar--
 
 Gətirin o məlunları,
 Vurulsun boyunları!
 Qəzəbdir tutan onları, cəzalansınlar!
 
-X o r--
+Xor--
 
 Gəl rəhm et, ey xan, bu cavanlara,
 Rəhm et bunlara, öldürmə!
 Gəl rəhm et, ey xan, sən rəhm eylə,
 Gəl rəhm et bunlara, öldürmə! (2 dəfə)
 
-Ə y a n l a r--
+Əyanlar--
 
 Etsə hər kəs xana üsyan,
 Məhv edilsin, vəssalam!
 
-X o r--
+Xor--
 
 Bir gün olsun kütlə çoşsun,
 Sizdən alsın intiqam.
 
-E h s a n p a ş a--
+Ehsan paşa--
 
 Bu gündən bircə insan
 Xana qarşı etsə üsyan,
@@ -101,17 +101,17 @@ Xəyanət çıxsa bir kəsdən,
 Əlindən, ya dilindən,
 Məhv edilsin, məhv edilsin, məhv edilsinlər!
 
-Ə y a n l a r--
+Əyanlar--
 
 Etsə hər kəs xana üsyan,
 Məhv edilsin, vəssalam!
 
-X o r--
+Xor--
 
 Bir gün olsun, kütlə coşsun,
 Sizdən alsın intiqam.
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Bu gündən bircə insan
 Xana qarşı etsə üsyan,
@@ -127,27 +127,27 @@ Xəyanət çıxsa bir kəsdən,
 Əlindən, ya dilindən,
 Məhv edilsin, məhv edilsin, məhv edilsinlər!
 
-Ə y a n l a r--
+Əyanlar--
 
 Olsa xain xana hər kəs--
 Ya ölüm var, ya da məhbəs, məhv edilsinlər!
 
-X o r--
+Xor--
 
 Gündə bir baş, gündə bir qan!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Etməsinlər bir də üsyan!
 
-X o r--
+Xor--
 
 Bu rəiyyət təngə gəldi,
 Məhv edildi, talan oldu.
 Zalım, zalım, qatil xanlar,
 Vəhşi xanlar, qanlı xanlar!
 
-H ə s ə n x a n--
+Həsənxan--
 
 Sənə mən əmr edirəm, İbrahim xan,
 Bu saatda gərək boşalsın meydan!
@@ -158,17 +158,17 @@ Boynu vurulsun xainlərin bu gün!
 Əvvəlcə Nigarın başı kəsilsin,
 Xanın ədalətin aləm bilsin!
 
-X o r--
+Xor--
 
 Zalım, zalım, zalım, qatil xanlar,
 Vəhşi xanlar, qanlı xanlar!
 
-İ b r a h i m x a n--
+İbrahimxan--
 
 Cəllad başı, tez ol, hökmü et icra,
 Ən əvvəl bu işi Nigardan başla!
 
-Q ı z l a r x o r u--
+Qızlar xoru--
 
 Ax … yazıq, bədbəxt Nigar!
 Nigar, Nigar, Nigar!
@@ -178,11 +178,11 @@ Afərin! Afərin!
 Qoy düşmən ölsün, qoy düşmən ölsün!
 Ölsün, ölsün, ölsün, ölsün, ölsün!
 
-X o r--
+Xor--
 
 Zəfər bizimdir, Nigarı etdin xilas!
 
-K o r o ğ l u--
+Koroğlu--
 
 Sevimlim, sevgilim, ayrı düşdün məndən,
 Ax, Nigarım, gülüzarım,
@@ -190,19 +190,19 @@ Qanlı düşmən eylədi qəsd,
 İntiqamın alsın səndən,
 Uçmuşam quş kimi, özümü yetirdim.
 
-N i g a r--
+Nigar--
 
 Bu xalqı sən eylədin azad, azad,
 Xalqa sən olmusan ən əziz qəhrəman, qəhrəman!
 
-K o r o ğ l u--
+Koroğlu--
 
 Məni yaşatdı, məni böyütdü
 Bu qəhrəman xalqım mənim! Yaşa!…
 
-R ə q s.
+Rəqs.
 
-X o r--
+Xor--
 
 Nə şənli, şənli bayram,
 Nə şənli əyyam, yaşa, yaşa!…

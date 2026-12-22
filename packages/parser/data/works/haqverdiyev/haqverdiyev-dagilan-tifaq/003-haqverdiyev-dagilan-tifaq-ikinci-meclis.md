@@ -125,7 +125,7 @@ Ey əzizim, bir baxın dünya nə ibrətxanədir!
 
 Axırın fikr etməyən aqil deyil, divanədir...
 
-**Nəcəfbəy** (hövlnak qalxıb pəncərəni açır). Ağa D ə r v i ş, ala bu pulu, daha dalını oxuma get. (Qayıdıb əyləşir.) Ayıltdı məni evi yıxılmış. “Axırın fikr etməyən aqil deyil, divanədir”. Amma bundan sonra nə olsun, on iki para kəndin qalıb ikisi, özüm də boğazımadək borcun içində. Kül başına, Nəcəf! Məgər sən qabağına açılan əlləri boş qaytarardın? İndi o qədər ölübsən, ahü-nalə qəbul eləyirsən. Yetim uşaqları çörəksiz qoyursan. Amma nə çarə qılım? Deyim: “Bacı, pulum yoxdur? “. Xeyr, əstəğfürullah, mənim ağzımdan belə söz çıxmaz. Əlacım kəsilir, elə yolla rədd eləyirəm ki, üstümə bəd dua tökülür. Öl, Nəcəf, öl. (Bu halda Süleyman bəy rəngi təğyir tapmış daxil olub, istəyir
+**Nəcəfbəy** (hövlnak qalxıb pəncərəni açır). Ağa Dərviş, ala bu pulu, daha dalını oxuma get. (Qayıdıb əyləşir.) Ayıltdı məni evi yıxılmış. “Axırın fikr etməyən aqil deyil, divanədir”. Amma bundan sonra nə olsun, on iki para kəndin qalıb ikisi, özüm də boğazımadək borcun içində. Kül başına, Nəcəf! Məgər sən qabağına açılan əlləri boş qaytarardın? İndi o qədər ölübsən, ahü-nalə qəbul eləyirsən. Yetim uşaqları çörəksiz qoyursan. Amma nə çarə qılım? Deyim: “Bacı, pulum yoxdur? “. Xeyr, əstəğfürullah, mənim ağzımdan belə söz çıxmaz. Əlacım kəsilir, elə yolla rədd eləyirəm ki, üstümə bəd dua tökülür. Öl, Nəcəf, öl. (Bu halda Süleyman bəy rəngi təğyir tapmış daxil olub, istəyir
 
 o biri otağa keçsin.) Nə var, nə olub?
 
@@ -151,11 +151,11 @@ Süleyman bəy. Heç, bir şey yoxdur. (Keçir o biri otağa, çöldən dəllək
 
 **Kərim**. And olsun Allaha, o mənim bacımı biabır eləyib, mən də onun qarnını balıq qarnı kimi cırıb bağırsaqlarını ayaqlarına dolamasam, atamın oğlu deyiləm. Ata, gəl gedək. (Atasının qolundan tutub çəkir çölə.)
 
-**Nəcəfbəy**. S ü l e y m a n!
+**Nəcəfbəy**. Süleyman!
 
 **Süleymanbəy** (daxil olur). Nə var?
 
-**Nəcəfbəy**. S ü l e y m a n! Axırı bu iş qalmışdı ki, mənim başıma gətirdin? İt-qurd gəlib mənim qapımda hürür. Məgər mən dəlləkməllək tayıyam? A bihəya, heç utanmırsan? A məlun, heç qızarmırsan? Budur sənə buyururam, gərək bu gün İmamverdinin qızı qayıtsın atasının evinə, yoxsa sənin belində qamçını tikə-tikə elərəm. Eşidirsən? Mənim əslim və nəcabətim heç vədə qəbul etməz ki, mənim evimə it-qurd qızı gəlsin.
+**Nəcəfbəy**. Süleyman! Axırı bu iş qalmışdı ki, mənim başıma gətirdin? İt-qurd gəlib mənim qapımda hürür. Məgər mən dəlləkməllək tayıyam? A bihəya, heç utanmırsan? A məlun, heç qızarmırsan? Budur sənə buyururam, gərək bu gün İmamverdinin qızı qayıtsın atasının evinə, yoxsa sənin belində qamçını tikə-tikə elərəm. Eşidirsən? Mənim əslim və nəcabətim heç vədə qəbul etməz ki, mənim evimə it-qurd qızı gəlsin.
 
 **Süleymanbəy**. Ağa, sən mənim atamsan və sənə hörmət eləmək mənim borcumdur. Amma bu yerdə mənə heç kəs buyuruq verə bilməz. Mən uşaq deyiləm və öz təklifimi çox yaxşı qanıram və bir adama da ixtiyar vermərəm ki, mənə nəsihət eləsin.
 

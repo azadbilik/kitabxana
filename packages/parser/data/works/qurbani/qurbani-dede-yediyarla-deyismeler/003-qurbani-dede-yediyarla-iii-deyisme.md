@@ -13,37 +13,37 @@ sourceNote: >-
 status: DRAFT
 ---
 **III deyişmə**
-D ə d ə Y e d i y a r
+Dədə Yediyar
 Məndən salam olsun cavan aşığa!
 Alnımızda yazı nə irəng idi?
 Yazdıran kim idi, yazan kim idi,
 Əlində qələmi nə irəng idi?
 
-Q u r b a n i
+Qurbani
 Al cavabın verim, Dədə Yediyar!
 Alnımızda yazı al irəng idi.
 Yazdıran Allahdı, yazan ol əmir,
 Əlində qələmi al irəng idi.
 
-D ə d ə Y e d i y a r
+Dədə Yediyar
 Nə günü yapıldı Kəbənin daşı?
 Neçə min il yoldu dünyanın başı?
 Yer altdakı göy mahinin göz yaşı,
 Sərində tükləri nə irəng idi?
 
-Q u r b a n i
+Qurbani
 Çərşənbə günü yapıldı Kəbənin daşı,
 Yetmiş min il yoldu dünyanın başı.
 Yer altdakı göy mahinin göz yaşı,
 Sərində tükləri ağ irəng idi.
 
-D ə d ə Y e d i y a r
+Dədə Yediyar
 Ustaddan dərs alan heç olmaz naşı,
 Əzəlcə meydana kim gəldi qarşı?
 Ərşdəki xoruzun neçədir yaşı,
 Sərində cıqqası nə irəng idi?
 
-Q u r b a n i
+Qurbani
 Qurbani meydanda heç olmaz naşı,
 Əmir Əntər gəldi meydana qarşı.
 Səksən min il idi xoruzun yaşı,

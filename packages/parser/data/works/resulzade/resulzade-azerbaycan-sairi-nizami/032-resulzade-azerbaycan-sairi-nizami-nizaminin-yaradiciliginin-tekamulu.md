@@ -17,7 +17,7 @@ Var ikən “Məxzən ül-əsrar” əldə
 Arayımmı müvəffəqlik həvəsdə?
 Həvəssiz yox fəqət aləmdə bir kəs,
 Həvəsnamə sevər dünyada hər kəs!
-N i z a m i
+Nizami
 
 Sevincdən ilham alan Nizami ədəbi mənliyini 1180-ci ildə yazmış olduğu “Xosrov və Şirin” poeması ilə tapmışdır. Buna qədər şair ruhi bir tərəddüd içində müəyyən kamilləşmə dövrü keçirmişdir.
 

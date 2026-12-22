@@ -15,11 +15,11 @@ status: DRAFT
 ---
 BİRİNCİ ŞƏKİL
 
-Şiraz şəhərinin böyük bir b a z a r ı n d a vaqe olur. Səhnənin sol tərəfində aşpaz M ə s t a v ə r i n dükanı görünür. Məstavər dükanının qabağına yığılmış olan adamlara xörək satır; o biri tərəfdə cürbəcür dükanlar vardır; bir tərəfdə qaraçılar oynayırlar. Müqəddəmədən sonra pərdə qalxır. Q a r a ç ı q ı z ı oynayır. Böyük qaraçı oxuya-oxuya qaval vurur. Sair qaraçılar da yerində oxuyurlar.
+Şiraz şəhərinin böyük bir bazarında vaqe olur. Səhnənin sol tərəfində aşpaz Məstavərin dükanı görünür. Məstavər dükanının qabağına yığılmış olan adamlara xörək satır; o biri tərəfdə cürbəcür dükanlar vardır; bir tərəfdə qaraçılar oynayırlar. Müqəddəmədən sonra pərdə qalxır. Qaraçı qızı oynayır. Böyük qaraçı oxuya-oxuya qaval vurur. Sair qaraçılar da yerində oxuyurlar.
 
-(M u s i q i)
+(Musiqi)
 
-Q a r a ç ı (qaval vura-vura)--
+Qaraçı (qaval vura-vura)--
 
 Gəl yanıma, gözüm, mən sənə qurban!
 
@@ -27,7 +27,7 @@ O b i r i l ə r--
 
 Gəl, yarım, mən ölləm, gəl, canım, mən ölləm!
 
-Q a r a ç ı--
+Qaraçı--
 
 Gir qoynuma, özüm mən sənə qurban!
 
@@ -35,7 +35,7 @@ O b i r i l ə r--
 
 Gəl, yarım!… (və ilaxır).
 
-Q a r a ç ı--
+Qaraçı--
 
 Eşitmişəm sənin özgə yarın var!
 
@@ -43,7 +43,7 @@ O b i r i l ə r--
 
 Ay balam, mən ölləm, ay yarım, mən ölləm!
 
-Q a r a ç ı--
+Qaraçı--
 
 Sənin həmi gülün, həmi xarın var!
 
@@ -51,9 +51,9 @@ O b i r i l ə r--
 
 Ay balam, mən ölləm!… (və ilaxır).
 
-M u s i q i. A d a m l a r buraya yığılırlar.
+Musiqi. Adamlar buraya yığılırlar.
 
-Q a r a ç ı--
+Qaraçı--
 
 Bir ala göz, uzun boylu (2 dəfə)
 Dərdimə dərman eyləməz!
@@ -64,72 +64,72 @@ Dərdimə dərman eyləməz!
 Gah sönərəm, gah yanaram,
 Mən yazığam, rəhm elə bəs. (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Sinəm olub para-para,
 Dərdimə dərman eyləməz!
 Mən nə edim, nədür çara?
 Nazlı balam, gedib gəlməz! (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
-Q a r a ç ı qavalını açıb, pul yığır; bu əsnada Ş a h A b b a s dərviş libasında olaraq buraya daxil olur. Şəhər əhlindən Dostəlinin qaraçılara acığı tutur.
+Qaraçı qavalını açıb, pul yığır; bu əsnada Şah Abbas dərviş libasında olaraq buraya daxil olur. Şəhər əhlindən Dostəlinin qaraçılara acığı tutur.
 
-D o s t ə l i (şur üstə)--Bu nə şadlıqdır yas günündə? Şəhərin tamam yarısı matəmə batıb, amma siz burada şadlıq edirsiniz. Hələ bizdən pul da istəyirsiniz; doğrudan da ki, qaraçısınız.
+Dost əli (şur üstə)--Bu nə şadlıqdır yas günündə? Şəhərin tamam yarısı matəmə batıb, amma siz burada şadlıq edirsiniz. Hələ bizdən pul da istəyirsiniz; doğrudan da ki, qaraçısınız.
 
-(M u s i q i)
+(Musiqi)
 
 Q a r a ç i l a r çıxıb gedirlər.
 
-Ş a h A b b a s (Dostəliyə)--Söylə görüm nədir bu yas və matəmə səbəb, nədir? Nə olub, məyər nə bədbəxtlik üz veribdir?
+Şah Abbas (Dostəliyə)--Söylə görüm nədir bu yas və matəmə səbəb, nədir? Nə olub, məyər nə bədbəxtlik üz veribdir?
 
-B i r d ə s t ə a d a m bunların başına yığılır.
+Bir dəstə adam bunların başına yığılır.
 
-D o s t ə l i--Ağa dərviş, görünür ki, sən buraya təzə varid olubsan. Tamam neçə aydır ki, şəhərimizin adamları itib yox olur. Bilmək olmur ki, onları kim oğurlayır.
-D ə s t ə--Doğrudur!
-D o s t ə l i--Bir çox külfət sahibsiz, atalar oğulsuz, bacılar qardaşsız qalıb, ah və nəva edirlər!
-D ə s t ə--Doğrudur!
-D o s t ə l i--Bu sirdən heç kəs əyan ola bilmir; hərgah sən cadugərsənsə bu sirri faş et.
-D ə s t ə--Faş et, ağa dərviş, faş et!
+Dost əli--Ağa dərviş, görünür ki, sən buraya təzə varid olubsan. Tamam neçə aydır ki, şəhərimizin adamları itib yox olur. Bilmək olmur ki, onları kim oğurlayır.
+Dəstə--Doğrudur!
+Dost əli--Bir çox külfət sahibsiz, atalar oğulsuz, bacılar qardaşsız qalıb, ah və nəva edirlər!
+Dəstə--Doğrudur!
+Dost əli--Bu sirdən heç kəs əyan ola bilmir; hərgah sən cadugərsənsə bu sirri faş et.
+Dəstə--Faş et, ağa dərviş, faş et!
 
-M u s i q i. D i v a n ə gəlir, o da qulaq asır.
+Musiqi. Divanə gəlir, o da qulaq asır.
 
-Ş a h--Bir də mənə söyləyin görüm, bu kimin dükanıdı və nə dükandır ki, hər kəs ora yüyürür?
-D o s t ə l i--Yazıq dərviş, görünür ki, sən Məstavərin ləzziz taamından yeməmisən.
-D ə s t ə--Yazıq!
-D o s t ə l i--Məstavər bir aşpazdır ki, onun kimi ləziz taam bişirən heç Şah Abbasın sarayında da yoxdur.
-D ə s t ə--Yoxdur!
-D o s t ə l i--Bunun məharəti qabağında heç aşpaz davam edə bilməyib, cümləsi dükanlarını bağladılar. Hərgah ləziz taamdan məhrum olmaq istəmirsənsə sən də tez ol get, ondan xörək al ye. Tez get, yoxsa dükanını bağlar, axşamdır.
-D ə s t ə--Tez get, ağa dərviş, tez get!
+Şah--Bir də mənə söyləyin görüm, bu kimin dükanıdı və nə dükandır ki, hər kəs ora yüyürür?
+Dost əli--Yazıq dərviş, görünür ki, sən Məstavərin ləzziz taamından yeməmisən.
+Dəstə--Yazıq!
+Dost əli--Məstavər bir aşpazdır ki, onun kimi ləziz taam bişirən heç Şah Abbasın sarayında da yoxdur.
+Dəstə--Yoxdur!
+Dost əli--Bunun məharəti qabağında heç aşpaz davam edə bilməyib, cümləsi dükanlarını bağladılar. Hərgah ləziz taamdan məhrum olmaq istəmirsənsə sən də tez ol get, ondan xörək al ye. Tez get, yoxsa dükanını bağlar, axşamdır.
+Dəstə--Tez get, ağa dərviş, tez get!
 
-M u s i q i. H a m ı dükanlarını bağlayıb, buraya yığılır.
+Musiqi. Hamı dükanlarını bağlayıb, buraya yığılır.
 
-D i v a n ə--Ha-ha-ha! Tez get, ağa dərviş, tez get! (Şur). Heç bilirsinizmi ki, Məstavər sizə nə yedirdir, ey mənə divanə deyib özləri məndən divanə olanlar?
-D ə s t ə--Bu nə deyir?
-D i v a n ə--Mən onu deyirəm ki, Məstavərin sizə yedirdiyi nədir, bilirsinizmi?
-D ə s t ə--Ləzzətli taamdır!
-D i v a n ə--Ha-ha-ha!… Ləzzətli taam!… Tez get, ağa dərviş, tez get. Ey divanələr, Məstavər sizə insan əti yedirdir, insan!…
-D ə s t ə--Xamuş, nə axmaq sözdür!
-D o s t ə l i--Doğrudan da ki, divanəsən!
-D i v a n ə--Bəli, divanəyəm, amma sizdən ağıllı divanəyəm! Məstavər adamları oğurlayıb başını kəsir və ətini sizə yedirdir…. Tez get, ağa dərviş, tez get!…
-D ə s t ə (əl çala-çala)--Ay dəli şəpəli, ay dəli şəpəli, çıx bala-bala get!
+Divanə--Ha-ha-ha! Tez get, ağa dərviş, tez get! (Şur). Heç bilirsinizmi ki, Məstavər sizə nə yedirdir, ey mənə divanə deyib özləri məndən divanə olanlar?
+Dəstə--Bu nə deyir?
+Divanə--Mən onu deyirəm ki, Məstavərin sizə yedirdiyi nədir, bilirsinizmi?
+Dəstə--Ləzzətli taamdır!
+Divanə--Ha-ha-ha!… Ləzzətli taam!… Tez get, ağa dərviş, tez get. Ey divanələr, Məstavər sizə insan əti yedirdir, insan!…
+Dəstə--Xamuş, nə axmaq sözdür!
+Dost əli--Doğrudan da ki, divanəsən!
+Divanə--Bəli, divanəyəm, amma sizdən ağıllı divanəyəm! Məstavər adamları oğurlayıb başını kəsir və ətini sizə yedirdir…. Tez get, ağa dərviş, tez get!…
+Dəstə (əl çala-çala)--Ay dəli şəpəli, ay dəli şəpəli, çıx bala-bala get!
 
-M u s i q i. D i v a n ə gedir, bir neçə saniyədən sonra dəstə dəxi dağılıb, səhnədə bir Ş a h A b b a s və bir də M ə s t a v ə r öz dükanında qalır.
+Musiqi. Divanə gedir, bir neçə saniyədən sonra dəstə dəxi dağılıb, səhnədə bir Ş a h A b b a s və bir də M ə s t a v ə r öz dükanında qalır.
 
-Ş a h (şur)--Dəlidən doğru xəbər…. Bu divanənin sözü o ağıllıların sözündən daha əhəmiyyətlidir. Doğrudan da bu aşpazın ləzzətli xörəkləri məni şübhəyə salır. Gedim bir onun yanına…. Nə cəllad surətli adamdır!
+Şah (şur)--Dəlidən doğru xəbər…. Bu divanənin sözü o ağıllıların sözündən daha əhəmiyyətlidir. Doğrudan da bu aşpazın ləzzətli xörəkləri məni şübhəyə salır. Gedim bir onun yanına…. Nə cəllad surətli adamdır!
 
-M u s i q i. M ə s t a v ə r ə yaxınlaşır.
+Musiqi. Məstavərə yaxınlaşır.
 
-Ş a h--
+Şah--
 
 Şöhrəti tutmuş bu şəhəri namın,
 Tərif eylər hər kəs sənin taamın;
 Mən binəva dəxi çox arzuməndəm ki, sənin
 Ləziz taamından dadmış olam.
 
-(M u s i q i).
+(Musiqi).
 
-M ə s t a v ə r (göz altı ilə şaha baxır)--
+Məstavər (göz altı ilə şaha baxır)--
 
 Doğrudur, ağa dərviş, doğrudur.
 Bəs gərək səni qonaq edim mən; (kənara)
@@ -143,137 +143,137 @@ Bəs gərək səni qonaq edim mən!
 Keç bəri. Gəl bəri, bir az bəri, bir az daha irəli….
 Ha-ha-ha!…
 
-Bu halda ş a h durduğu yerdə yerin içinə gedir, ha gücənir ki, yuxarı çıxsın olmur. Axırda bir quyuya düşən kimi yox olur. Oh!… Ha-ha-ha! (mühib bir qəhqəhə).
+Bu halda şah durduğu yerdə yerin içinə gedir, ha gücənir ki, yuxarı çıxsın olmur. Axırda bir quyuya düşən kimi yox olur. Oh!… Ha-ha-ha! (mühib bir qəhqəhə).
 
 PƏRDƏ
 
 İKİNCİ ŞƏKİL
 
-Bir z i r z ə m i d ə vaqe olur. Qaranlıqdır. Zirzəmidə Ş a h A b b a s d a n başqa beş nəfər m ə h b u s dəxi vardır. Müqəddəmədən sonra pərdə qalxır.
+Bir zirzəmidə vaqe olur. Qaranlıqdır. Zirzəmidə Şah Abbasdan başqa beş nəfər məhbus dəxi vardır. Müqəddəmədən sonra pərdə qalxır.
 
-M ə h b u s l a r (şaha; təsnif)--
+Məhbuslar (şaha; təsnif)--
 
 Bədbəxt dərviş, sən nə günahın sahibisən?
 Məstavərin hiləsinə oldun nişanə!
 Gəl ağlaşaq bəs, ağa dərviş, əhvalımıza,
 Oldu bizə, ax, a yazıq, düşmən zəmanə!
 
-Ş a h (şüştər)--
+Şah (şüştər)--
 
 Söyləyin bir dəm mənə bu hilədən məqsəd nədir?
 Çəkdiyimiz zəhmətə, dərdə, qəmə illət nədir?
 Zindəyik, ölməmişik ki, qəbrə salmışlar bizi,
 Söyləyin, Məstavərə, aya, görək neylər sizi?
 
-M ə h b u s l a r (təsnif)--
+Məhbuslar (təsnif)--
 
 Bir-bir kəsəcək, ağa dərviş, bizi Məstavər.
 Dünyada yoxdur, əcəba, bunca sitəmgər.
 Qurban əti tək ətimizi doğram edəcək,
 Ləzizi taamlar bişirib, xəlqə verəcək!
 
-Ş a h (şüştər) --
+Şah (şüştər) --
 
 Ağlamaqla, ey rəfiqan, olmayır dərdə dava,
 Qoymayaq Məstavəri versin bizə bunca cəfa,
 Cəm olaq, həmlə edək, həbs eyləyək bu zalimi,
 Ta gərək ədli-ədalətlə ona olsun cəza!
 
-M ə h b u s l a r (təsnif)--
+Məhbuslar (təsnif)--
 
 Bu fikirdən gəl daşın, ey bixanə dərviş!
 Nə qədər biz cəhd eylədik baş tutmadı iş!
 On bir nəfərdik, ağa dərviş, etdik həmlə biz,
 Olduq axırda, a yazıq, məğlub cümləmiz!
 
-Ş a h (təsnif)--
+Şah (təsnif)--
 
 Nədir əlaci bu işin, bəs söyləyin siz (2 dəfə)
 Göz görə-görə olalım qurban xəbisə?!
 Ölmək gözəldir yaşamaq əgər bu isə.
 
-M u s i q i. İ ş ı q görünür.
+Musiqi. İşıq görünür.
 
-M ə h b u s l a r (qorxu ilə)--
+Məhbuslar (qorxu ilə)--
 
 Odur, gəlir!
 
-M u s i q i. D a h a işıq.
+Musiqi. Daha işıq.
 
 Odur, gəlir, odur, gəlir, odur, gəlir!
 
-M u s i q i. Qorxularından b i r-b i r i n ə qısılırlar.
+Musiqi. Qorxularından bir-bir i n ə qısılırlar.
 
-M ə s t a v ə r (daxil olur, əlində siyirmə xəncər və bilo)--A!… Xoş gördük, xoş gördük, qoyunlar, quzularım. Mən gəldim ki, ikinizi tutub kəsim xörək bişirim. (Musiqi). Xörək bişirim, yüyürün mənə sarı. (Onlar yüyürürlər). Çəkilin dalı-dalı. (Onlar çəkilirlər). Yüyürün mənə sarı, çəkilin dalı-dalı. Öyrənibsiniz qoçaqlarım, hay, hay.
+Məstavər (daxil olur, əlində siyirmə xəncər və bilo)--A!… Xoş gördük, xoş gördük, qoyunlar, quzularım. Mən gəldim ki, ikinizi tutub kəsim xörək bişirim. (Musiqi). Xörək bişirim, yüyürün mənə sarı. (Onlar yüyürürlər). Çəkilin dalı-dalı. (Onlar çəkilirlər). Yüyürün mənə sarı, çəkilin dalı-dalı. Öyrənibsiniz qoçaqlarım, hay, hay.
 
-M u s i q i. Xəncərini itiləyir. Bunlar əllərilə üzlərini örtüb ağlayırlar. Ş a h A b b a s mat və mütəhəyyir tamaşa edir.
+Musiqi. Xəncərini itiləyir. Bunlar əllərilə üzlərini örtüb ağlayırlar. Şah Abbas mat və mütəhəyyir tamaşa edir.
 
-M ə s t a v ə r--A!… Mən çobanam, mən çoban, mən çoban, siz qoyun! Mən çoban, siz qoyun; gəlin bəri qoyunlarım. Bir-bir düzülün; ən əvvəl sən, sən, sən. Sonra da sən-sən-sən, ondan da sən-sən-sən! Sonra da sən-sən-sən-sən! Axırda ağa dərviş! Tez olun! Gün keçdi, tez olun, gün keçdi, tez olun, çox gecdir bu gün, tez olun, çox gecdir bu gün!
+Məstavər--A!… Mən çobanam, mən çoban, mən çoban, siz qoyun! Mən çoban, siz qoyun; gəlin bəri qoyunlarım. Bir-bir düzülün; ən əvvəl sən, sən, sən. Sonra da sən-sən-sən, ondan da sən-sən-sən! Sonra da sən-sən-sən-sən! Axırda ağa dərviş! Tez olun! Gün keçdi, tez olun, gün keçdi, tez olun, çox gecdir bu gün, tez olun, çox gecdir bu gün!
 
-M ə h b u s l a r (yalvarırlar)--
+Məhbuslar (yalvarırlar)--
 
 Rəhm et, rəhm et, bizi öldürmə. (3 dəfə)
 
-M ə s t a v ə r--A!… Düzülün bir-bir, tez olun bir-bir, düzülün bir-bir, tez! Tez-tez-tez-tez! Mən gəldim ki, ikinizi tutub kəsəm, xörək bişirəm. (Musiqi). Yüyürün mənə sarı (onlar yüyürürlər). Çəkilin dalı-dalı (onlar çəkilirlər). Öyrənibsiniz, öyrənibsiniz, qocaqlar?m, hay-hay!… (Xəncərini itiləyir).
-Ş a h (öz başına; bayatı-şiraz)--Taxtın tarac ola, ey şah, bu zülmə bir çarən yox, gözün önündə olan zülmə şahidsən və zülm qurbanısan.
-M ə s t a v ə r--Tez düzülün!
-Ş a h--Mən ölümdən qorxmuram, qorxum mənim bu zülmdür. İntiqam almaq bu zülmdən gərək, zülmü tamam rəf eyləmək!
-M ə s t a v ə r--Tez düzülün!
-Ş a h--Nə edim, nə çarə qılım, nədir dərmanı bu dərdin? Xəyal pəjmürdə, ağl tutqun, başımda huş pərişandır.
-M ə s t a v ə r--Tez düzülün!
-Ş a h--Bari-ilahi, zehnimə bir fikir sal, eylə mədəd!
+Məstavər--A!… Düzülün bir-bir, tez olun bir-bir, düzülün bir-bir, tez! Tez-tez-tez-tez! Mən gəldim ki, ikinizi tutub kəsəm, xörək bişirəm. (Musiqi). Yüyürün mənə sarı (onlar yüyürürlər). Çəkilin dalı-dalı (onlar çəkilirlər). Öyrənibsiniz, öyrənibsiniz, qocaqlar?m, hay-hay!… (Xəncərini itiləyir).
+Şah (öz başına; bayatı-şiraz)--Taxtın tarac ola, ey şah, bu zülmə bir çarən yox, gözün önündə olan zülmə şahidsən və zülm qurbanısan.
+Məstavər--Tez düzülün!
+Şah--Mən ölümdən qorxmuram, qorxum mənim bu zülmdür. İntiqam almaq bu zülmdən gərək, zülmü tamam rəf eyləmək!
+Məstavər--Tez düzülün!
+Şah--Nə edim, nə çarə qılım, nədir dərmanı bu dərdin? Xəyal pəjmürdə, ağl tutqun, başımda huş pərişandır.
+Məstavər--Tez düzülün!
+Şah--Bari-ilahi, zehnimə bir fikir sal, eylə mədəd!
 Qoymayın bu zalimi töksün əbəs qanı yerə!
-M ə s t a v ə r--Tez düzül!
+Məstavər--Tez düzül!
 
-M u s i q i. M ə s t a v ə r soxulub adamların içindən birini tutub yerə yıxır və qılıncını hazır edir başını kəsə.
+Musiqi. Məstavər soxulub adamların içindən birini tutub yerə yıxır və qılıncını hazır edir başını kəsə.
 
-Ş a h (qışqırır)--Tapdım, tapdım, keçəçilik…. Ey şəxs, (rast üstə) bir ləhzə dayan, sənə bir kəlmə sözüm vardır.
+Şah (qışqırır)--Tapdım, tapdım, keçəçilik…. Ey şəxs, (rast üstə) bir ləhzə dayan, sənə bir kəlmə sözüm vardır.
 
-M u s i q i. M ə s t a v ə r qurbanını əlindən buraxıb.
+Musiqi. Məstavər qurbanını əlindən buraxıb.
 
-M ə s t a v ə r--Söylə!
-Ş a h--Bu şəxsi qırıb, əbəs qan tökməkdə sənin muradın dövlət qazanmaq deyilmi?
+Məstavər--Söylə!
+Şah--Bu şəxsi qırıb, əbəs qan tökməkdə sənin muradın dövlət qazanmaq deyilmi?
 
-(M u s i q i)
+(Musiqi)
 
-M ə s t a v ə r--Əlbəttə, puldur!
-Ş a h--Öylə isə, sən bizə bir ay möhlət ver, bir yol ilə sənə xeyli pul qazandıraram.
-M ə s t a v ə r--Nə sayaq?
-Ş a h--Mən dərviş çox gözəl keçə qayıra bilirəm. Mənim keçələrimin qiyməti çox bahadır, sən bir iş eylə!
-M ə s t a v ə r--Nə iş?
-Ş a h--Sən bazardan mənə yun al və keçəçi aləti al. Mən bir keçə qayırım, bunlar da mənə kömək etsinlər.
-M ə s t a v ə r--Sonra?
-Ş a h--Sonra sən o keçəni apar Şah Abbasın imarətinə və ver şahın vəzirinə, o sənə keçə əvəzində o qədər pul verər ki, bizim hamımızın bahası əvəzinə olar.
-M ə s t a v ə r--Mən razıyam, əgər vəzir pul verməsə?
-Ş a h--O halda bizim qanımız sənə halaldır.
+Məstavər--Əlbəttə, puldur!
+Şah--Öylə isə, sən bizə bir ay möhlət ver, bir yol ilə sənə xeyli pul qazandıraram.
+Məstavər--Nə sayaq?
+Şah--Mən dərviş çox gözəl keçə qayıra bilirəm. Mənim keçələrimin qiyməti çox bahadır, sən bir iş eylə!
+Məstavər--Nə iş?
+Şah--Sən bazardan mənə yun al və keçəçi aləti al. Mən bir keçə qayırım, bunlar da mənə kömək etsinlər.
+Məstavər--Sonra?
+Şah--Sonra sən o keçəni apar Şah Abbasın imarətinə və ver şahın vəzirinə, o sənə keçə əvəzində o qədər pul verər ki, bizim hamımızın bahası əvəzinə olar.
+Məstavər--Mən razıyam, əgər vəzir pul verməsə?
+Şah--O halda bizim qanımız sənə halaldır.
 
-M ə s t a v ə r fikrə gedir.
+Məstavər fikrə gedir.
 
-Ş a h (öz-özünə)--İndi bütün ümidim vəzirin fərasətinədir. Yəqin keçəni görüb, mənim xətadə olduğumu anlar.
-M ə s t a v ə r--Razıyam bu işə, amma gər….
+Şah (öz-özünə)--İndi bütün ümidim vəzirin fərasətinədir. Yəqin keçəni görüb, mənim xətadə olduğumu anlar.
+Məstavər--Razıyam bu işə, amma gər….
 
-M u s i q i: təsnif
+Musiqi: təsnif
 
 Əgər görsəm yalan vardır sənin sözündə, dərviş,
 Sən bil kim, əzab ilə kəsib çak eylərəm.
 
-(M u s i q i)
+(Musiqi)
 
 Mənəm Məstavər, ey dərviş, bunu əvvəlcə bil,
 Məni aldatmaq olmaz, bil, səni xak eylərəm.
 
-(M u s i q i)
+(Musiqi)
 
 Bütün Şiraz yığılsa gər bunu bilməz ki, mən
 Kəsib insanları ondan da xörək eylərəm.
 A!… (Kadensiya; tez gedir).
 
-M ə h b u s l a r (təsnif)--
+Məhbuslar (təsnif)--
 
 Ağa dərviş, allah səndən razı olsun,
 Bu dünyada dərdin, qəmin az olsun!
 Həmə vəqti hər bir karın saz olsun!
 
-Ş a h--Xuda kərimdir, xuda!…
+Şah--Xuda kərimdir, xuda!…
 
 PƏRDƏ

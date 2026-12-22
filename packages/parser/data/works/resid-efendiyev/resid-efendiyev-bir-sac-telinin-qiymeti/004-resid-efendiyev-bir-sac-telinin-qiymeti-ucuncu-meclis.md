@@ -272,7 +272,7 @@ Oğul, səndən savayı mənim kimim var? Sən “öl” desən, öləcəyəm, �
 
 Çıx çağır. (*Şəfiqə çıxır, Məlikməmməd anasına.*) Arvad, daha heç çığ-bığ eləmə! Öz dilinlə özün Nizaməddinə demisən ki, mən də sənə gələcəyəm. Şəfiqənin şərti budur ki, sən ağama gələsən, mən də oğluna gedərəm. Gəlməsən, gəlmərəm. İndi oğlun Məlikməmmədin yaşamağını istəyirsənsə, Nizaməddinə get, yoxsa vallah özümü öldürəcəyəm.
 
-Şahnaz, n a z. Ay dad, ay bidad! Oğul, mən səndən ki, ər istəmirəm. Pullu-varlı kişisən, get qayınatana da kənardan bir qayınana al gətir. Moni qoy öz halıma, özüm bilən kimi yaşayım.
+Şahnaz, naz. Ay dad, ay bidad! Oğul, mən səndən ki, ər istəmirəm. Pullu-varlı kişisən, get qayınatana da kənardan bir qayınana al gətir. Moni qoy öz halıma, özüm bilən kimi yaşayım.
 
 **Məlikməmməd**
 

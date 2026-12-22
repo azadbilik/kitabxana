@@ -15,99 +15,99 @@ status: DRAFT
 ---
 -Dağ ətəyində bir ova… İki-üç çadır qurulmuş, ikindi çağı, bulutlu hava, ətraf qayalıqdır. Çadır önündə Vali, Müşavir və Tosun əskəri qiyafədə olaraq qonuşurlar. Əskərlərdən kimi nevbət bəklər, kimi ətrafı süzərək dolaşır.*
 
-V a l i
+Vali
 (kinli adımlarla gəzinir)
 Oh, Səyavüş, Səyavüş! Bilməm nə sandın bəni!?
 Bir gün didib parçalar dəmir biləklər səni.
 
-M ü ş a v i r
+Müşavir
 Gərşivəz olmasaydı, hər ikimiz bitmişdik,
 Gedər-gəlməz diyarə ziyarətə getmişdik.
 
-V a l i
+Vali
 İnan ki, sağ qaldıqca böylə vatan xaini,
 Sönməz Əfrasiyabın alav püskürən kini.
 
-M ü ş a v i r
+Müşavir
 Diyorlar ki, qorqudan Çinə qaçmış…
 
-T o s u n
+Tosun
 Həp yalan.
 
-V a l i
+Vali
 Xayır, o qorqaq deyil.
 
-M ü ş a v i r
+Müşavir
 Fəqət, xain bir insan.
 
-T o s u n
+Tosun
 (ətrafa)
 Bütün bu uydurmalar Gərşivəzin hiyləsi!
 (Onlara.)
 Xain deyil Səyavüş…
 
-M ü ş a v i r
+Müşavir
 Sus bə, şeytan köləsi!
 
-V a l i
+Vali
 (ətrafdakı əskərlərə)
 Haydi, baqın yollara, o sapqın nerdə olsa,
 Burdan keçər şübhəsiz, həmən alın ortaya!
 
-M ü ş a v i r
+Müşavir
 Bulutlara uçsa da qurtuluş yoqdur ona.
 (Üç-dörd nəfərlə uzaqlaşır.)
 
-T o s u n
+Tosun
 (ətrafa)
 Məraqlıdır tilkilər saldırırsa arslana.
 
 Bu sırada göy gurlar, şimşək çaqar.
 
-V a l i
+Vali
 Kişnər də yıldırımlar, qılıc çəkər bulutlar,
 Göylər səltənətində qavğamı, şənlikmi var!?
 
-R ü b a b ə
+Rübabə
 (qıyafətini dəyişdirmiş olduğu halda, tacir qıyafətli pişxidmətlə gəlir. Acı fəryad ilə.)
 Ah, aman!
 
-T o s u n
+Tosun
 Dur, nə olmuş?
 
-R ü b a b ə
+Rübabə
 Dəhşət aldı cihanı,
 Şaşırmış bir yolçuyuz, yoqdur səfər imkanı.
 
-P i ş x i d m ə t
+Pişxidmət
 Biz nerdəyiz? Bu yollar çıqar hanki bir yana?
 
-T o s u n
+Tosun
 O yol Çinə, baq bu da Əfrasiyab yurduna.
 
-Boru çalınır, G ə r ş i v ə z bir neçə cəngavərlə gəlir.
+Boru çalınır, Gərşivəz bir neçə cəngavərlə gəlir.
 
-R ü b a b ə
+Rübabə
 Gələn kimdir?
 
-T o s u n
+Tosun
 Gərşivəz!
 (Arqadaşlarına.)
 Hazır olun, səla…m dur!
 (Tə’zim için qılıc çəkərlər.)
 
-P i ş x i d m ə t
+Pişxidmət
 (təmənna edər, Rübabəyi Gərşivəzə təqdim ilə)
 Əfəndim! Qadıncığaz sizi görmək istiyor.
 
-G ə r ş i v ə z
+Gərşivəz
 Nerdənsiniz, kimsiniz?
 
-R ü b a b ə
+Rübabə
 Keykavusdan elçiyiz,
 İştə məktubumuz var.
 
-G ə r ş i v ə z
+Gərşivəz
 Öyləmi? Xoş gəldiniz.
 (Bir tərəfə çəkilib məktubu oqur.)
 "Ey könlümün sevinci, çəlik qollu Səyavüş!
@@ -122,60 +122,60 @@ Baq, bunu pək bəyəndim.
 (Tosuna.)
 İkram edin bunlara!
 
-T o s u n
+Tosun
 (soyuq)
 Buyursunlar, əfəndim!
 (Hər ikisini çadıra aparır, ətrafda boru çalınır.)
 
-Ə f r a s i y a b
+Əfrasiyab
 (Piranla bərabər gəlir)
 Bu çadırlar burda niçin qurulmuş?
 
-P i r a n
+Piran
 Yol pək uzaq, bəlli, əskər yorulmuş.
 
-Ə f r a s i y a b
+Əfrasiyab
 Saqın, fürsət bulub Səyavüş qaçar,
 Sonra başımıza fəlakət açar.
 
-G ə r ş i v ə z
+Gərşivəz
 Hər tərəfdən iştə tutulmuş yolu,
 Yoqdur ona asla qurtuluş yolu.
 
-Ə f r a s i y a b
+Əfrasiyab
 Hər kim o sapqını əsir edərsə,
 Mükafat alacaq hər nə istərsə.
 
-P i r a n
+Piran
 Səyavüşə sapqın demək doğrumu?
 (Çin yoluna baqar, heyrətlə.)
 O kim, Səyavüşmü? Gerçəkdən omu?
 
-Ə f r a s i y a b
+Əfrasiyab
 Kəndisi, iştə! Rəzil, ədəbsiz!
 
-G ə r ş i v ə z
+Gərşivəz
 Sağ-solunda Bəhram ilə Firəngiz!
 
-Ə f r a s i y a b
+Əfrasiyab
 Haydi, bir az rahatlansın çadırda,
 Xainləri bəklər ən ağır cəza.
 
-P i r a n
+Piran
 Hiç bir zaman,
 Zaval yoqdur doğruya.
 Gedirlər.
 
-G ə r ş i v ə z
+Gərşivəz
 (alaycı gülüşlə, ətrafa)
 Er-gec sərab olur o tatlı rö’ya,
 Sevin, sevin!.. Əvət, uzaq deyildir,
 O, başbuq olacaq, sən də baş vəzir.
 
-Ə f r a s i y a b
+Əfrasiyab
 Bəncə suçlu deyil o şanlı əskər.
 
-G ə r ş i v ə z
+Gərşivəz
 Aldatmasın səni gözəl nəğmələr,
 Hələ dağlardakı isyan sönməmiş,
 Altay da əzmindən hələ dönməmiş.
@@ -186,27 +186,27 @@ Salır bizi daha qorqunc qavğaya.
 İştə Keykavusun əli var hələ,
 İstər Səyavüşlə versin əl-ələ.
 
-Ə f r a s i y a b
+Əfrasiyab
 Xayır, Səyavüşdə hiç bir hiylə yoq.
 
-G ə r ş i v ə z
+Gərşivəz
 (kinayəli)
 Sazın tellərində əfsanələr çoq!
 
-Ə f r a s i y a b
+Əfrasiyab
 Yetər, yetər, artıq usandıq, yetər!
 
-G ə r ş i v ə z
+Gərşivəz
 Hər halda ot kökü üstündə bitər.
 
-Ə f r a s i y a b
+Əfrasiyab
 İnanmam, o xain deyildir, xayır.
 
-G ə r ş i v ə z
+Gərşivəz
 (məktubu verir)
 İştə oqu! Bu hər sirri anlatır.
 
-Ə f r a s i y a b
+Əfrasiyab
 (oquyaraq sarsılır)
 "… Çəlik qollu Səyavüş
 Sən bir yandan hücum et,
@@ -220,19 +220,19 @@ Orduları əzilsin.
 Qolları bağlı gəlsin!"
 Nə dəhşət?!
 
-G ə r ş i v ə z
+Gərşivəz
 Nə cəsarət!
 
-Ə f r a s i y a b
+Əfrasiyab
 Çəkilməz bu xəyanət!
 (Tosuna)
 Çağır gəlsin, o sapqın cəvab versin.
 
-T o s u n
+Tosun
 İtaət!
 (Çadıra girər.)
 
-Ə f r a s i y a b
+Əfrasiyab
 (Gərşivəzə)
 Bir az suçlu çıqdımı? Həbsə alınsın həmən,
 Bir bəhanə bulub da üz başını cəsəddən.
@@ -240,32 +240,32 @@ Bir bəhanə bulub da üz başını cəsəddən.
 İlk görüşdə bən sənin haq sözünə baqmadım,
 Səyavüşün bir casus olduğunu çaqmadım.
 
-S ə y a v ü ş ü gətirirlər.
+Səyavüşü gətirirlər.
 
-F i r ə n g i z
+Firəngiz
 Ah, sevgili babaciyim!
 
-Ə f r a s i y a b
+Əfrasiyab
 Yaqlaşma!
 (Sərt və kəskin tevr ilə ona və Səyavüşə.)
 Sən də, o da düşmansınız tacıma.
 
-F i r ə n g i z
+Firəngiz
 Bizmi?
 
-Ə f r a s i y a b
+Əfrasiyab
 Əvət, yapdığınız haqsızlıq,
 Qanunsuzluq deyildir əfvə layıq.
 Gəl, yaqın gəl!
 
-S ə y a v ü ş
+Səyavüş
 Əmriniz?
 
-Ə f r a s i y a b
+Əfrasiyab
 İştə məktub var sana,
 Baban çağırmış səni, yenə əski yurduna.
 
-S ə y a v ü ş
+Səyavüş
 Xayır, istəməm, xayır, İran bir cənnət olsa,
 O yurda sanma bir də Səyavüş ayaq basa,
 Hind ormanlarındakı qaplanlara qoşulsam,
@@ -275,49 +275,49 @@ Mümkün… Amma tutulmam örümçəklər ağına.
 Südabələr bəsləyən uğursuz bir ölkənin
 Uğramam hüduduna, bundan əmin ol, əmin!
 
-Ə f r a s i y a b
+Əfrasiyab
 Öylə isən güclü ordu verəyim sana,
 Alt-üst edib İranı saldır Kəyan şahına!
 
-S ə y a v ü ş
+Səyavüş
 Xayır, o alçalsa da bən alçalmaq istəməm,
 Aqıtsa da qanımı, bən öc almaq istəməm.
 
-Ə f r a s i y a b
+Əfrasiyab
 (alaycı gülüşlə)
 Aranızda, şübhəsiz, qırılmayan tellər var,
 Şu məktubu al oqu, baq gör nələr sayıqlar!?
 (Məktubu Səyavüşə verir, Səyavüş gözdən keçirir.)
 
-G ə r ş i v ə z
+Gərşivəz
 (Əfrasiyaba yanaşır, kinayə ilə)
 Bizim şanlı qəhrəman siyasətdən də anlar,
 Həmən cəvab bulur da işin içindən çıqar.
 
-S ə y a v ü ş
+Səyavüş
 (həyəcanlı)
 İştə bənim için ölüm fitvası!
 Südabənin yeni bir iftirası!
 
-Ə f r a s i y a b
+Əfrasiyab
 Yazan Südabəmi?
 
-S ə y a v ü ş
+Səyavüş
 Xayır, Keykavus.
 
-G ə r ş i v ə z
+Gərşivəz
 Gizli tədbirlərin hiç oldu, əfsus!
 
-S ə y a v ü ş
+Səyavüş
 (sinirli)
 Gərşivəz! Sən dəmi dil açdın bana?
 Sən dəmi, sən dəmi küsdün vicdana?
 
-Ə f r a s i y a b
+Əfrasiyab
 Sus, bənim qardaşım təhqir edilməz!
 Gərşivəz iftira, dəsisə bilməz.
 
-S ə y a v ü ş
+Səyavüş
 Haqlısınız, əvət, anladım işi,
 Sadəlik də abdallığın bir eşi.
 (Gərşivəzə.)
@@ -326,29 +326,29 @@ Silahsız, ordusuz çıqmazdım yola.
 Tatlı dillərinə uyub gəldim bən,
 Əsirgəmə, hər nə gəlsə əlindən.
 
-Ə f r a s i y a b
+Əfrasiyab
 Yetər, çoq şımardı, həmən susdurun!
 Bağlayın qolunu!
 
-F i r ə n g i z
+Firəngiz
 (babası önündə diz çökərək)
 Mərhəmət!
 
-S ə y a v ü ş
+Səyavüş
 (kəndisini yaqalamaq istəyənlərə)
 Durun!
 
-F i r ə n g i z
+Firəngiz
 Lütf edin, acıyın, o, xain deyil!
 
-S ə y a v ü ş
+Səyavüş
 Üzülmə, yalvarma!
 
-Ə f r a s i y a b
+Əfrasiyab
 (qızının qolundan tutub itələr)
 Çəkil!
 
-S ə y a v ü ş
+Səyavüş
 Oh, səfil!
 Lə’nət o günə ki, sığındım sana,
 Nifrət güvəndiyim qanlı xaqana!
@@ -368,83 +368,83 @@ Səncə xoşmu xalqın acı fəryadı?
 (Həyəcanla.)
 Ah, babam da, sən də məzlum cəlladı!..
 
-Ə f r a s i y a b
+Əfrasiyab
 Dəf’ edin, görməsin onu gözlərim.
 
-S ə y a v ü ş
+Səyavüş
 Bu siz, bu bən!.. Bitdi artıq sözlərim.
 (Səyavüşü əskərlər aparırlar.)
 
-F i r ə n g i z
+Firəngiz
 (babasına)
 Ah, səndə mərhəmət, vicdan yoqmudur?
 Səyavüş, Səyavüş!.. Aman, getmə, dur!
 
 Gedirlər.
 
-B ə h r a m
+Bəhram
 İştə boynum, iştə qılıc, xaqanım!
 Qurtar onu, sana halaldır qanım.
 
-Ə f r a s i y a b
+Əfrasiyab
 Xainin cəzası ölümdür ancaq!
 
-P i r a n
+Piran
 Sağın, öylə şanlı bir gəncə qıymaq
 Qəlbindən yaralar bütün dünyanı,
 Anıldıqca ağlar qoyar Turanı.
 
-D ə l i q a n l ı
+Dəliqanlı
 (təlaş ilə gəlir)
 Dəhşət!.. O kimsəyi saya salmıyor.
 
-Ə f r a s i y a b
+Əfrasiyab
 Səvavüşmü?
 
-D ə l i q a n l ı
+Dəliqanlı
 Əvət, təslim olmıyor.
 
-G ə r ş i v ə z
+Gərşivəz
 İştə, o dönmüş bir dəli qaplana,
 Saldırıyor sağa-sola hər yana.
 
--Coşğun muzika… Çarpışma və gurultu səsi… S ə y a v ü ş sıyırma qılıc gəlir. Önündə qaçan V a l i y ə, M ü ş a v i r ə hücum edər, başqa cəngavərlər onun ətrafını sarar, qılıc-nizə baqırtısı ortalığı çınlatır. Bəhram da silah çəkib Səyavüşə yardım edər.*
+-Coşğun muzika… Çarpışma və gurultu səsi… Səyavüş sıyırma qılıc gəlir. Önündə qaçan Valiyə, Müşavirə hücum edər, başqa cəngavərlər onun ətrafını sarar, qılıc-nizə baqırtısı ortalığı çınlatır. Bəhram da silah çəkib Səyavüşə yardım edər.*
 
-Ə f r a s i y a b
+Əfrasiyab
 Acımayın, vurun, həmən susdurun!
 
-S ə y a v ü ş
+Səyavüş
 Al, bu sənin!
 (Valiyi yaralar.)
 
-G ə r ş i v ə z
+Gərşivəz
 (ətrafdakılara.)
 Hücum!
 
-P i r a n
+Piran
 Ah, aman, durun!
 
-G ə r ş i v ə z
+Gərşivəz
 Baq böylə!
 (Arqadan vurur.)
 
-S ə y a v ü ş
+Səyavüş
 (yıqılır)
 Uğursuz, alçaq!
 
-Ə f r a s i y a b
+Əfrasiyab
 Xainlərin budur cəzası ancaq!
 
-G ə r ş i v ə z
+Gərşivəz
 Nihayət qırıldı zəfər şəhpəri!
 
-S ə y a v ü ş
+Səyavüş
 Səndən şərəflidir av köpəkləri!..
 
-Ə f r a s i y a b
+Əfrasiyab
 Yazıq!.. Keykavusa etmədin imdad!
 
-S ə y a v ü ş
+Səyavüş
 Keykavus bir cəllad, sən də bir cəllad!..
 (Susar, qolları yanına düşər.)
 Pərdə

@@ -16,19 +16,19 @@ status: DRAFT
 
 İŞTİRAK EDİRLƏR
 
-R ü s t ə m b ə y--45 yaşında, borclu düşmüş bir bəy.
-G ü l n a z--15 yaşında, Rüstəm bəyin qızı ki, Sərvərə aşiqdir.
-S ə r v ə r --25 yaşında bir studentdir ki, Gülnaza aşiqdir.
-S ə n ə m--qulluqçu, dul arvad, 30 yaşında.
-M ə ş ə d i İ b a d--50 yaşında, dövlətli bir tacirdir ki, Gülnazı almaq istəyir.
-H ə s ə n q u l u b ə y--40 yaşında, millətpərəst,
-R z a b ə y--40yaşında, qəzetçi,
-H ə s ə n b ə y--40 yaşında, intelligent. Rüstəm bəyin aşnaları.
-Ə s g ə r--30 yaşında, qoçu.
-H a m b a l.
-M ə ş ə d i Q ə z ə n f ə r--hamamçı.
-U s t a M ə h ə r r ə m--dəllək.
-K ə r b ə l a y ı N ə s i r--bazar əhli.
-H a m a m x i d m ə t ç i l ə r i.
-Q o ç u l a r.
-B a z a r a d a m l a r ı v ə s.
+Rüstəmbəy--45 yaşında, borclu düşmüş bir bəy.
+Gülnaz--15 yaşında, Rüstəm bəyin qızı ki, Sərvərə aşiqdir.
+Sərvər --25 yaşında bir studentdir ki, Gülnaza aşiqdir.
+Sənəm--qulluqçu, dul arvad, 30 yaşında.
+Məşədi İbad--50 yaşında, dövlətli bir tacirdir ki, Gülnazı almaq istəyir.
+Həsənqulubəy--40 yaşında, millətpərəst,
+Rzabəy--40yaşında, qəzetçi,
+Həsənbəy--40 yaşında, intelligent. Rüstəm bəyin aşnaları.
+Əsgər--30 yaşında, qoçu.
+Hambal.
+Məşədi Qəzənfər--hamamçı.
+Usta Məhərrəm--dəllək.
+Kərbəlayı Nəsir--bazar əhli.
+Hamam xidmətçiləri.
+Qoçular.
+Bazar adamları vəs.

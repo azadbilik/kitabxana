@@ -179,7 +179,7 @@ Mən xud yoxam, ol ki var, sənsən!
 
 **Fəramərz**. O qüvvətli yeri mən ərz eləyim. O yer Hacı Mirzə Əhməd ağa müctəhidin evi. Hacı Kamyab heç bir cürətlə müctəhidin evinə hücum edə bilməz.
 
-**Xurşid**. K a m r a n, sən fikirləş, qız ilə əlaqə bağlamağa yol ara, qalan iş asandır. İndi bir boş çanağı dolu çanağa vurarıq, pənah Allaha. Gedək, uşaqlar. Ancaq iş baş tutmasa da qəm yemə.
+**Xurşid**. Kamran, sən fikirləş, qız ilə əlaqə bağlamağa yol ara, qalan iş asandır. İndi bir boş çanağı dolu çanağa vurarıq, pənah Allaha. Gedək, uşaqlar. Ancaq iş baş tutmasa da qəm yemə.
 
 *Gedirlər.*
 
@@ -326,7 +326,7 @@ Gövhərtac. Kimin xiffətin eləyəcəyəm?
 
 **Kamra** nın dərdindən xəstələnibsən.
 
-**Gövhərtac**. K a m r a n nədir? Adam onun dərdindən xəstə olar? O gedəndən bir az bikef oldum. Çünki həmişə onunla bir yerdə olurduq, uşaqlıqda bir yerdə oynayırdıq, atılıb-düşürdük. Sonra yadımdan elə çıxdı ki, heç bilmirəm Kamran. adlı dünyada adam varmı.
+**Gövhərtac**. Kamran nədir? Adam onun dərdindən xəstə olar? O gedəndən bir az bikef oldum. Çünki həmişə onunla bir yerdə olurduq, uşaqlıqda bir yerdə oynayırdıq, atılıb-düşürdük. Sonra yadımdan elə çıxdı ki, heç bilmirəm Kamran. adlı dünyada adam varmı.
 
 **Bibixatun**. Atan istərdimi ki, sən gedib qotur Kamran a arvad olaydın?! Səni verdi Xudayar xan kimi kişinin oğluna. Gedəcəksən, qılıncının dalı da kəsəcək, qabağı da. Qoy Hacı Rzanın arvadının canı çıxsın.
 
@@ -407,7 +407,7 @@ Gövhərtac! Bu qız necə oldu? Bircə otağına baxın, yoxsa ürəyi pis oldu
 
 **Hacı Xudadadınarvadı**. Qəbrinə qaçsın, hara qaçacaq?
 
-**Hacı Rzanınarvadı**. Belə sevgilisi K a m r a nın evinə.
+**Hacı Rzanınarvadı**. Belə sevgilisi Kamranın evinə.
 
 **Hacı Xudadadınarvadı**. Sən də danışdığını bilmirsən, Xudayar xanın oğlunu buraxıb itin birinə gedəcək?!
 

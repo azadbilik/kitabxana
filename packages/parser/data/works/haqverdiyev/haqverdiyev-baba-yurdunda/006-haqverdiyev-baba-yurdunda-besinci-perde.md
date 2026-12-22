@@ -114,7 +114,7 @@ Qoca. Ömrün uzun olsun. Sənə bu qoca canım Qurban. (Katibə) Mirzə, kağı
 
 **İskəndərzadə**. Adın nədir?
 
-**Şikayətçi**. Behbud H ü s e y nqulu oğlu.
+**Şikayətçi**. Behbud Hüsey nqulu oğlu.
 
 **İskəndərzadə** (yazır). Di get, xatircəm ol. (Katibə) Mirzə Səməd, mirab gəlibdirmi?
 

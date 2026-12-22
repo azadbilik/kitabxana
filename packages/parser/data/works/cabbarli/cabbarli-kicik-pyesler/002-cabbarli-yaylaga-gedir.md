@@ -84,7 +84,7 @@ ki, vəqt qurtardı, get sabah gəl. (Durub gözləyir)
 
 **Əhməd**. Axı, yoldaş mənim işim pəncərəlik deyil. Pəncərədə bir həftə dayanmışam; axırda məlum olmuşdur ki, işim pəncərəlik deyildir.
 
-**Beşinci**. Nə istəyirsən? (Öz mizinə doğru gedir. Ə h m ə d də danışaraq onu təqib edir)
+**Beşinci**. Nə istəyirsən? (Öz mizinə doğru gedir. Əhməddə danışaraq onu təqib edir)
 
 **Əhməd**. Yoldaş, mən vərəmliyəm. Doktor dedi ki, iki ay şəhərdən yaylağa getməsəm...
 
@@ -120,7 +120,7 @@ Gözəl, dolu sarışın bir qız girərək 2-ci mizə müraciətlə.
 
 Qı z. Yaylaq komisyonu işləri üçün burayamı müraciət etməliyik?
 
-**İkinci**. Əvət, əvət, X a n ı m. Buyurunuz, oturunuz. Harada çalışırsınız? İstəməz, istəməz. Burada yazılmışdır. Deməli, siz Borjoma göndərilmişsiniz.
+**İkinci**. Əvət, əvət, Xanım. Buyurunuz, oturunuz. Harada çalışırsınız? İstəməz, istəməz. Burada yazılmışdır. Deməli, siz Borjoma göndərilmişsiniz.
 
 Qı z. Vur-tut bir ay göndərdilər. Dünən gəlmişəm. Yenə şəhər istidir. İstəyirəm bir qədər Mərdəkana gedim. Sentyabrı orada keçirim.
 
@@ -136,7 +136,7 @@ Qı z. Belə bir az.
 
 **Əhməd** (onun ardınca qaçaraq qorxaq bir vəziyyətlə). Yoldaş, biz də yaylaqçıyıq. Başına dönüm, mənim də kağızımı...
 
-**İkinci** (Ə h m ə di dinləmədən qıza). İki dəqiqə gözləyiniz, bu saat. (Gedir)
+**İkinci** (Əhmədi dinləmədən qıza). İki dəqiqə gözləyiniz, bu saat. (Gedir)
 
 **Qız** (Əhmədi görüncə). Axmed, bəs səni haraya göndərmişlər?
 

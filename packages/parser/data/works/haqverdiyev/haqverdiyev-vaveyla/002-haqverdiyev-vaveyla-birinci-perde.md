@@ -106,11 +106,11 @@ Qoca kişi. Bu da lazımdır?..
 
 **Molla Kazım**. Nə lazım belə eləyirdin ki, İndi əl-ayağa düşəsən? Qız sevmişdin, gələydin mən Molla Kazımın yanına, bir dəqiqədə düzəldəydim.
 
-**Qocakişi**. Keçibdir, anlamamışam, Q u r b a n ın olum, əlac elə.
+**Qocakişi**. Keçibdir, anlamamışam, Qurbanın olum, əlac elə.
 
 **Molla Kazım**. iki tümən pul ver.
 
-**Qocakişi**. Al, Q u r b a n ın olum. (Verir.)
+**Qocakişi**. Al, Qurbanın olum. (Verir.)
 
 **Molla Kazım** (bir parça kağız çıxardır). Qızın və anasının adı?
 

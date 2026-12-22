@@ -71,7 +71,7 @@ Alıb ələ telli saz,
 Həm oxuyur, həm çalır,
 Dinləyən heyran qalır:
 
-(A y a z ı nəğməsi) n ə ğ m ə s i )
+(Ayazı nəğməsi) nəğməsi )
 
 Külək, sən qılınc ol, əs,
 Qar, sən də yolları kəs;

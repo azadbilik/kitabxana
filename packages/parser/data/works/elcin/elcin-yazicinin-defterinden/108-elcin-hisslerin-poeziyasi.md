@@ -91,7 +91,7 @@ Güman edirəm, orası da yaxşı bir cəhətdir ki, Tellinin şerlərindəki h�
 
 Telli həm ənənəvi formada (qoşma, gəraylı, hətta qəzəl), həm destruktiv şer formasında, bəzən isə tamam sərbəst yazır və belə bir forma müxtəlifliyi, əlbəttə, onun poetik imkanlarının genişliyindən, bir şair kimi daxili sərbəstliyindən, hansısa doqmalardan, çərçivə sərhədlərindən uzaq olmasından xəbər verir.
 
-Mən bu kitabda maraqlı qafiyə sistemlərinə rast gəldim. Misal üçün, bəndə – m ə n – bənd sözləri görün necə təbii bir qafiyə səslənməsi yaradıb:
+Mən bu kitabda maraqlı qafiyə sistemlərinə rast gəldim. Misal üçün, bəndə – mən – bənd sözləri görün necə təbii bir qafiyə səslənməsi yaradıb:
 
 Mənəm, üzü yola bəndən,
 
@@ -101,7 +101,7 @@ Bircə işarənə bəndəm,
 
 Yüyürüb gələm yanına.
 
-Bəzən isə daha maraqlı bir poetik hadisəylə rastlaşırıq. Məsələn, cinas ilə natamam qafiyənin sintezi – a r a + y a (məsafə mənasında), a r a + y a (saf-çürük etmək mənasında) və qulaq qafiyəsi kimi səslənən a r a (axtarmaq mənasında) müştərək işlənməsi – elə həmin «Qalx ayağa, Vətən oğlu» şerindəki bu bənddə, elə bilirəm ki, çox təbii alınıb:
+Bəzən isə daha maraqlı bir poetik hadisəylə rastlaşırıq. Məsələn, cinas ilə natamam qafiyənin sintezi – ara + y a (məsafə mənasında), ara + y a (saf-çürük etmək mənasında) və qulaq qafiyəsi kimi səslənən ara (axtarmaq mənasında) müştərək işlənməsi – elə həmin «Qalx ayağa, Vətən oğlu» şerindəki bu bənddə, elə bilirəm ki, çox təbii alınıb:
 
 Yaman düşüb ayrılıqlar araya,
 

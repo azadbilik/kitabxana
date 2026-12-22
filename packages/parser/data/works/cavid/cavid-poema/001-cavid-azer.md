@@ -358,21 +358,21 @@ Dünkü şən bağcalar bu gün soluyor.
 Dəyişirkən, əvət bəşər qafası,
 Dəyişir Tanrının da siması.
 
--Ş e y x
+-Şeyx
 (çılğın)*
 Sus yetər, ah, şərəfsiz, Allahsız!..
 
--A z ə r*
+-Azər*
 Qızma, şeyxim, sizin yaratdığınız
 Tanrı ölmüş də, yoqdur ağlayanı.
 
--Ş e y x
+-Şeyx
 (yanındakılara)*
 Nə diyor, baq, halaldır iştə qanı.
 Bəlli, həp söylədiklərin həzyan,
 Bizi dünyada yoqmu bir yaşatan?..
 
--A z ə r*
+-Azər*
 Yaşatan varsa iştə xilqətdə,
 Mə’də… həp mə’də… həzrəti-mə’də…
 (əlini şeyxin qarnına vuraraq istehzalı təbəssümlə)
@@ -383,12 +383,12 @@ Nerdə bəslənsə bir ədavət, kin,
 Nerdə qan, ya ölüm, ələm görsən,
 Buna yalnız səbəb sənin mə’dən…
 
--Ş e y x
+-Şeyx
 (heyrətlə)*
 Saçma, həp saçma, anlamam səni bən,
 Nə demək məqsədin şu vəsvəsədən?
 
--A z ə r*
+-Azər*
 Şeyxim, aldatma xalqı, dinlə bəni,
 Bütün əfsunlu sözlərin xülya…
 Gəl bıraq göylərin hekayəsini,
@@ -449,31 +449,31 @@ Dalaraq seyrə, bulur zevq onda.
 Ürəfa taslağı bir qaç kişi də
 Ediyor onları tənqid: iştə!
 
--B i r i n c i t a m a ş a ç ı*
+-Birinci tamaşaçı*
 Nə fəlakət!.. Ölüb-öldürmək için
 Saçıyor paslı gönüllər həp kin.
 
--İ k i n c i t a m a ş a ç ı*
+-İkinci tamaşaçı*
 İştə tə’lim olunur cəlladlıq,
 Yazıq, insandakı vicdana yazıq…
 
--Ü ç ü n c ü t a m a ş a ç ı*
+-Üçüncü tamaşaçı*
 Ah, nə xoşdur əbədi sülh olsa,
 Bəşəriyyət acıdan qurtulsa…
 
--D ö r d ü n c ü t a m a ş a ç ı*
+-Dördüncü tamaşaçı*
 Zalım əllər nə qadar üstünsə,
 Qurtuluş yoqdur əzilmiş cinsə.
 
--B e ş i n c i t a m a ş a ç ı*
+-Beşinci tamaşaçı*
 Ən fəlakətli böyük yanğınlar
 Bir qıvılcımlı xətadan başlar.
 
--A l t ı n c ı t a m a ş a ç ı*
+-Altıncı tamaşaçı*
 Qanatım olsa uçardım da həmən,
 Qurtulurdum bəşərin şərrindən.
 
--Y e d d i n c i t a m a ş a ç ı*
+-Yeddinci tamaşaçı*
 Nə səadət!.. Ola insan dərviş,
 Hiç də aldırmaya dünya nə imiş.
 Dinləyib onları Azər gülərək,
@@ -495,15 +495,15 @@ Gülüşən hər çiçəklə həmraz ol.
 Nə öc al kimsədən, nə əz, nə əzil,
 Nə qan iç, uf!.. Nə qanlı göz yaşı sil!
 
--B i r i n c i t a m a ş a ç ı*
+-Birinci tamaşaçı*
 Bu, fəqət şaİranə bir xülya!..
 Ruha uyğun sevimli bir rö’ya!..
 
--İk i n c i t a m a ş a ç ı*
+-İkinci tamaşaçı*
 Pək gözəl söylədiklərin, heyhat,
 Nerdə? Kim sürdü öylə tatlı həyat?
 
--Ü ç ü n c ü t a m a ş a ç ı*
+-Üçüncü tamaşaçı*
 Barışıb həp sevişsə millətlər,
 Bəlkə azcıq susar şu vəhşətlər.
 
@@ -727,20 +727,20 @@ Oyandı nifrətlər.
 Yaqında rəngi soluq üç qadın gəlib dərdə,
 Açıldı söhbətlər.
 
--B i r i n c i q a d ı n*
+-Birinciqadın*
 Bənim qızım daha gənc… iştə qaldıq ətməksiz,
 Nə yaparsın, dikənli bir yaşayış!..
 Şu kirli cənnətə vardıq qarardı gözlərimiz,
 Qızı sapdırdı bir yığın alqış.
 
--İ k i n c i q a d ı n*
+-İkinciqadın*
 Bənim də qavğada məhv oldu qardaşımla ərim,
 İki qız qaldı, bir də yoqsulluq.
 (Bir lojayı göstərir)
 Nə iş bulundu, nə eş… Ah, şu nadir incilərim
 Şimdi hər zevqi oqşayan məxluq…
 
--Ü ç ü n c ü q a d ı n*
+-Üçüncüqadın*
 Bənimki iştə şu al pərdədən gülüb də bana,
 "Bir az da bəklə!" diyor.
 Nə çarə, bəklərim, az-çoq nə aqça gəlsə ona
@@ -857,22 +857,22 @@ Alev sardı gözlərini:
 "O gülüş, o nifrət niçin?
 Niçin atıb getdi bəni?"
 
--Q a d ı n*
+-Qadın*
 Üç gün oldu, izlər durursun onu;
 Yazıq ki, bir yana çıqılmaz sonu,
 Çünki o dilsizdir, eş deyil sana!
 
--Z a b i t*
+-Zabit*
 Dilsiz olsa da bən vuruldum ona.
 
--Q a d ı n*
+-Qadın*
 Vurulsan da heyhat! O sevməz səni,
 Hərb əhlinə qarşı az deyil kini.
 
--Z a b i t*
+-Zabit*
 Səbəb! Ah, bu kinə səbəb nə? Söylə!
 
--Q a d ı n*
+-Qadın*
 Bu kin ona gəlmiş cihan hərbiylə.
 O zaman ki, dünya bir məzbəh oldu,
 Hüdud boyu əskər leşiylə doldu.
@@ -934,7 +934,7 @@ Kirdən, çamurdan bunalmış gözlərdə kin çaqardı,
 Bir az ətmək çıqar deyə gülən yüzlər də vardı.
 Hətta çoqu bu dirliyi bayram sanır, oynardı,
 Şarqı söylər də bir yigit öz yurdunu anardı:
--Ş a r q ı*
+-Şarqı*
 Səfalıdır bizim dağlar, bizim ellər,
 Qayğı bilməz bizim bağlar, bizim güllər,
 Çağlayan bir yanda çağlar, orman gülər,

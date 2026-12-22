@@ -14,7 +14,7 @@ status: DRAFT
 ---
 -Tiflisdə botanika bağçası. Yuxarıda hər dürlü nümunəlik ağaclar. Aşağıda ətrafı əlvan çiçəklərlə süslü bir havuz… Yüksəkliklərə doğru sarı qumlu cığırlar gözləri oqşar. Ötədə-bəridə bülbül şaqırtıları eşidilir. Mayıs… gündüz…*
 
-L e n a
+Lena
 (Marqo ilə bərabər gəlir, ətrafı süzərək)
 Bülbülləri seyr eylə, nasıl şən,
 Şaqraq səsə məftun olurum bən.
@@ -22,74 +22,74 @@ Bülbülləri seyr eylə, nasıl şən,
 Baq, oynaşıyor dürlü balıqlar,
 Ən nəş’əli munis ufacıqlar.
 
-M a r q o
+Marqo
 Heyrət!.. Nə gözəllik, nə şətarət!..
 Hoplar, sevinirlər, nə səadət!?
 
-L e n a
+Lena
 (təkrar ətmək parçaları ataraq)
 Altın kibi parlar sarı çapqın.
 
-M a r q o
+Marqo
 Baq, baq, şu qızıllar daha sapqın.
 
-L e n a
+Lena
 Pək xoş o yosundan süzüləndə,
 Bir lalə kayar sanki çəməndə.
 -Bu sırada yandakı görünməz məzarlıqda həzin və xəfif bir ahənglə çoban düdüyü çalınmağa başlar*.
 (Lena məczub.)
 Ya Rəb, nə həzin səs, nə füsunkar?
 
-M a r q o
+Marqo
 Baq, burda məzarlıqda çalırlar.
 
-L e n a
+Lena
 (çevrilib baqar, mütəəssir olur, əlini köksünə qoyaraq həsrətli
 baqışlarla)
 Ah, annəmi xatırladım iştə…
 
-M a r q o
+Marqo
 Almışdır onu Tanrı behiştə.
 
-L e n a
+Lena
 Anton bana anlatdı ki, guya
 Cənnət yalan, əfsanədir Isa.
 
-M a r q o
+Marqo
 Hiç dinləmə, yavrum, onu ah, sus!
 Dinsizlərə uymuşdur o mənhus.
 (Ətrafa baqaraq.)
 Jasmen hanı?
 
-L e n a
+Lena
 Daim o çıqar da,
 Ətrafı dalar seyrə yuqarda.
 (Aşağı yola baqaraq.)
 Anton gəliyor, gözləri dalğın…
 
-M a r q o
+Marqo
 İnsanmı, bıraq sən də, o çılğın!..
 
-A n t o n
+Anton
 (əlində qəzetə gəlir)
 Sən burdamısın, Lena?
 
-L e n a
+Lena
 Əvət, sən…
 Ürküb qaçıyorsun yenə bizdən.
 
-A n t o n
+Anton
 (havuz kənarındakı sıraya oturur)
 Məşğul idim azcıq.
 
-L e n a
+Lena
 (əli ilə yuqarı çıqmağa də’vətlə)
 Gəl, oturma!
 
-A n t o n
+Anton
 Yorğun kibiyim.
 
-M a r q o
+Marqo
 (Lenanın qolundan tutaraq, darğın və kinayəli)
 Kəndini yorma,
 Gəl, daş daşımış, bəlli ki, yorğun…
@@ -100,32 +100,32 @@ Həp başda daşırsın dəli sevda,
 İzlər səni bin dürlü fəlakət…
 (Gedərlər.)
 
-A n t o n
+Anton
 (əli ilə rədd edər kibi)
 Söylənmə, yetər, haydı, çəkil get!
 (Əlindəki qəzetəyi mütaliəyə başlar.)
 
-Ş a k r o
+Şakro
 (bir az sonra aşağı tərəfdən çıqar. Antona yaqlaşır)
 Sən nerdə idin dün gecə, yavrum,
 Susmaq nə için? Həp bana mə’lum!
 
-A n t o n
+Anton
 Dəf’ ol, yetişir…
 
-Ş a k r o
+Şakro
 Dur, bəni dinlə,
 Bən arqadaşım iştə səninlə.
 
-A n t o n
+Anton
 Hər xainə yoldaş olamam bən.
 
-Ş a k r o
+Şakro
 Xainmi?
 (qoltuq cibindən bir dəftərçə çıqarır.)
 Bu dəftər nə imiş?
 
-A n t o n
+Anton
 (əlindən alır)
 Sən
 Həm firqəyə, həm kəndinə xain…
@@ -134,7 +134,7 @@ Al! Dərs olur əlbət bu səninçin,
 Binlərcə sənin eşlərin ancaq
 Yoqsulları etməkdə oyuncaq.
 
-Ş a k r o
+Şakro
 Bilməm ki, şaşırdınmı, nədir bu?
 Zənnimcə yolun pək uçurumlu…
 Bir arqadaşın dün gecə qaçmış,
@@ -142,7 +142,7 @@ Həp firqənizin sirrini açmış.
 Çıq get, acırım halına… Ən son
 Bir məsləhətimdir sana, Anton!
 
-A n t o n
+Anton
 (acı qəhqəhəylə)
 Binlərcə ac, işsiz əzilirkən,
 Yalnız acıyorsun bana həp sən.
@@ -153,27 +153,27 @@ Bir gün belə çıqmam bu şəhərdən.
 Anton deyil azğın, deyil alçaq,
 Acizlərə yardım dilər ancaq.
 
-Ş a k r o
+Şakro
 (gülərək)
 Şən Tiflisi atmazsın, əvət sən,
 Cəzb etmədə hər gün səni Jasmen.
 
-A n t o n
+Anton
 Həp saçma, yalan…
 
-Ş a k r o
+Şakro
 (gülərək)
 Bəlkə həqiqət,
 Kim qılsa sizin gözlərə diqqət,
 Aydın görünür girdiyiniz rol.
 
-A n t o n
+Anton
 (qafasını oynataraq, laübali)
 Bən istəmiş olsaydım, əmin ol,
 Çoqdan bana həmdəmdi o afət,
 Kəndim onu atdım…
 
-Ş a k r o
+Şakro
 (sərsəm gülüşlərlə)
 Nə məharət!?
 (İki-üç adım uzaqlaşaraq, ciddi.)
@@ -181,27 +181,27 @@ Bin təhlikə izlər səni hər gün,
 İstərsə də Jasmen sana küssün,
 Çıq get də, bıraq Tiflisi…
 
-A n t o n
+Anton
 Alçaq!..
 
-Ş a k r o
+Şakro
 Yardımçı bənim bir sana ancaq.
 (Çəkilib gedər.)
 
-A n t o n
+Anton
 Knyazlara get, yardımı qoş… Bən
 Yardım diləməm av köpəyindən.
 
-J a s m e n yuqarı tərəfdən gəlir.
+Jasmen yuqarı tərəfdən gəlir.
 
-J a s m e n
+Jasmen
 Anton yenə dalğın, yenə tənha.
 
-A n t o n
+Anton
 (hörmət və sevinclə)
 Sən nerdə idin?
 
-J a s m e n
+Jasmen
 İştə yuqarda,
 Yüksəklərə çıq, gör də nələr var.
 Xoş mənzərələr ruhunu oqşar.
@@ -210,39 +210,39 @@ Göz qırpar uzaqdan sana hər yer.
 Ətrafı tamaşayə dalırkən,
 Dünyayı yaratdım sanırım bən.
 
-A n t o n
+Anton
 Bir yanda coşub-daşsa da varlıq,
 Bir yanda sırıtmaqda məzarlıq.
 Bir yanda gülümsər mədəniyyət,
 Bir yanda amansız, acı dəhşət!
 
-J a s m e n
+Jasmen
 Seyr etdim o hiçlikləri bən də,
 Çırpındı könül matəm içində.
 
-A n t o n
+Anton
 Knyazlara həp əmr ediyorkən,
 Bilməm niyə bədbin olasın sən?..
 
-J a s m e n
+Jasmen
 (istehzalı təbəssümlə)
 Anton, yenə Jasmenlə alaymı?
 
-A n t o n
+Anton
 Jasmenlə alay, sanki qolaymı?
 
-J a s m e n
+Jasmen
 Sən köydə nəzakətli bir eşdin,
 Aç, söylə, niçin böylə dəyişdin?
 
-A n t o n
+Anton
 Sənsiz yaşıyorkən qabalaşdım,
 Həm Jasmenə, həm kəndimə şaşdım.
 
-J a s m e n
+Jasmen
 Yoq, Jasmen o Jasmendir, əmin ol.
 
-A n t o n
+Anton
 Bambaşqa bu gün oynadığın rol.
 Bən fabrikalar, paslar içində!
 (Jasmenin üstündəki elmasları göstərir.)
@@ -254,16 +254,16 @@ Altınla sönüb səndəki hər hiss,
 Oldun ulu knyazlara munis.
 Sərxoşlara uydun, bəni satdın…
 
-J a s m e n
+Jasmen
 Ya… sən nə için Jasmeni atdın?
 Ayrılmayaraq fabrikalardan,
 Etdin bəni həp məsləkə qurban.
 
-A n t o n
+Anton
 Yoq şübhə, anardım səni hər gün,
 Məslək və vəzifəm daha üstün.
 
-J a s m e n
+Jasmen
 Yoq səndə günah, iştə bu aydın,
 Sən Jasmeni əvvəl hiçə saydın.
 Baq, şimdi də bəndən qaçıyorsun,
@@ -271,38 +271,38 @@ Kinlər və dikənlər saçıyorsun.
 Könlümdəki çarpıntını bilsən,
 Bilsən ki, nələr çəkmədəyim bən…
 
-A n t o n
+Anton
 (istehzalı qəhqəhələrlə)
 Könlünmü?! İnanmam buna əsla!
 
-J a s m e n
+Jasmen
 (onun əlini köksünə qoyaraq)
 Baq, çırpınıyor, susmadı hala.
 -Knyaz qarşıdan çıqar, bu mənzərədən fəna halda sarsılır. Jasmen onu görüncə kəndini toplar.*
 
-K n y a z
+Knyaz
 Jasmen! Hanı Marqo? Hanı Lena?
 
-J a s m e n
+Jasmen
 Yoq, bəncə, təlaş etmədə mə’na.
 Çamlıqda gəzib əyləniyorlar,
 Baq, iştə bərabər eniyorlar.
 (Antona.)
 Anton! Çağırın onları lütfən.
 
-A n t o n
+Anton
 Baş üstünə!
 
-K n y a z
+Knyaz
 (Jasmenin ruhunu oqurcasına kinli və qısqanc baqışlarla süzərək)
 Jasmen! Bu nə, Jasmen?!
 Təbrik edərim eşqini, ah, sən…
 (Sözünü bitirəməz.)
 
-J a s m e n
+Jasmen
 Bilməm ki, niçindir bu kinayən?
 
-K n y a z
+Knyaz
 Sən Knyazı divanəmi sandın,
 Yoq, yoq, görünür bəndən usandın.
 Əğyar əli köksündə, nə zillət!
@@ -310,7 +310,7 @@ Bir sözlə, niçindir bu xəyanət?
 Anton sana munis ki, deyildi,
 Birdən-birə doktormu kəsildi?!
 
-J a s m e n
+Jasmen
 Knyaz! Sanırım, fəzlə bu şübhən.
 Sür’ətlə yürürkən, ürəyimdən
 Dəhşət dolu bir vəlvələ qopdu.
@@ -318,7 +318,7 @@ Sandım qara bir zəlzələ qopdu.
 (Knyazın əlini köksünə qoyar.)
 Baq, şimdi də çırpınmada…
 
-K n y a z
+Knyaz
 (şiddətlə əlini rədd edər)
 Alçaq!
 Hər sapqına oldummu oyuncaq?
@@ -326,7 +326,7 @@ Yeltənmə, saqın, hiyləyə, Jasmen!
 Hər azğına əyləncəmiyim bən?!
 (Barmağı ilə getməsi için yol göstərir.)
 
-J a s m e n
+Jasmen
 Knyaz! Bəni vur, parçala, öldür!
 Böhtan demə, qəhr et, bəni güldür.
 Anton soyuq erkək, qaba insan,
@@ -334,7 +334,7 @@ Anton soyuq erkək, qaba insan,
 Hər kəs tanıyorkən onu, söylə,
 Təhqirə nə hacət bəni böylə?
 
-K n y a z
+Knyaz
 Ah, sus! Bu nə yoldur gediyorsun,
 Sən hiç, bəni bədnam ediyorsun…
 Sapdırdı əminim səni Tiflis,
@@ -342,18 +342,18 @@ Ah, dünkü mələk, şimdi bir İblis.
 
 Solomon təlaşla gəlir.
 
-S o l o m o n
+Solomon
 Knyaz! Xəbərin yoqmu?
 
-K n y a z
+Knyaz
 Nə varmış?
 
-S o l o m o n
+Solomon
 Düşman yenə coşmuş da qabarmış.
 Gürcüstanı bir hiç sanıyormuş,
 Çarpışmağa hazırlanıyormuş.
 
-K n y a z
+Knyaz
 (acı gülüşlə)
 Həp nafilə, çarpışma nə lazim?
 Er-gec oluruz onlara təslim.
@@ -362,151 +362,151 @@ Anton kimilər burda dururkən,
 Dəhşət bizi məğlub edəcəkdir,
 Var-yoq bütün əldən gedəcəkdir.
 
-S o l o m o n
+Solomon
 Anton nəçidir?
 
-K n y a z
+Knyaz
 Ən qaba insan!
 Ən sayğısız, ən qorqulu düşman!..
 
-S o l o m o n
+Solomon
 Zənnimcə bir az səhv ediyorsun.
 
-J a s m e n
+Jasmen
 (təlaş və həyəcanla)
 Ah, sən onu həp məhv ediyorsun.
 
-K n y a z
+Knyaz
 (çılğın)
 Jasmen! Bəni söylətmə, yetər, sus!
 Anton, o, yılandan daha mənhus…
 
-Bir x ə f i y y ə i k i s i l a h l ı m i l i s l ə gəlir.
+Bir xəfiyyə iki silahlı milislə gəlir.
 
-X ə f i y y ə
+Xəfiyyə
 Anton deyə, Knyaz, biri varmış,
 Duyduq ki, sizin evdə yaşarmış…
 
-K n y a z
+Knyaz
 Pək doğru, nə olmuş?
 
-X ə f i y y ə
+Xəfiyyə
 Dəmin evdən
 Sorduq, dedilər, çıqdı o erkən.
 
-K n y a z
+Knyaz
 Anlat, nə içindir bu soruşmaq?
 
-X ə f i y y ə
+Xəfiyyə
 Bir sirr ki, hökumət bilir ancaq.
 
-K n y a z
+Knyaz
 (yuqarı tərəfi göstərir)
 Anton gəliyor, iştə!
 Milislər gedir.
 Rəzalət!
 
-S o l o m o n
+Solomon
 Yapmış, görünür, gizli xəyanət.
 
-K n y a z
+Knyaz
 (qızğın)
 Yoqsul deyərək tərbiyə etdik,
 Göstərdi fəqət tərbiyəsizlik.
 
-L e n a
+Lena
 (qoşaraq gəlir)
 Ah… Yardım edin siz ona, yardım!
 
-K n y a z
+Knyaz
 Kimdir o, qızım?
 
-L e n a
+Lena
 Antona yardım!
 
-K n y a z
+Knyaz
 Yoq qorquya hacət, yaqalansın,
 Nankör və ədəbsizdir o çapqın.
 Çıqmaz gecələr fabrikalardan,
 Tə’lim ediyor hər kəsə isyan.
 
-J a s m e n
+Jasmen
 (Lena ilə)
 Knyaz!..
 
-K n y a z
+Knyaz
 (sinirli)
 Bəni söylətmə, çəkil, get!
 
-Milislər A n t o n u gətirər.
+Milislər Antonu gətirər.
 
-M a r q o
+Marqo
 (həyəcanlı halda gəlir, ağlayaraq)
 Knyaz! Bu ağarmış saça rəhm et,
 Oğlum gediyor, ah, bana yardım.
 
-L e n a
+Lena
 (babasına yalvarır)
 Anton ki, bizimdir, ona yardım!
 
-K n y a z
+Knyaz
 Yavrum, bu hökumət işi, söylə,
 Əldən nə gəlir?
 
-M a r q o
+Marqo
 (ağlar gözlə Knyazın qarşısında diz çökər)
 Mərhəmət eylə!
 
-A n t o n
+Anton
 Yalvarma, bıraq! Məhv olalım biz.
 (Knyaza)
 Sərxoş olaraq zevqə dalın siz!
 
-M a r q o
+Marqo
 (xaç çəkərək, göyə doğru)
 Ya Rəb, bizə imdad!
 
-A n t o n
+Anton
 O eşitməz…
 
-M a r q o
+Marqo
 (mütəəssir)
 Ah, sus!
 
-A n t o n
+Anton
 O fəlakətdən edər həzz.
 
-M a r q o
+Marqo
 Ah, mərhəmət! Ey, sevgili İsa!
 Qurtar onu, bin cürmü də olsa…
 
-A n t o n
+Anton
 Olsaydı onun qüdrəti, əfsus,
 Çarmıxda bunalmazdı…
 
-K n y a z
+Knyaz
 Yetər, sus!
 Azğındakı həzyanlara bir baq!
 Məhv olmağa layiqdir o ancaq.
 
-X ə f i y y ə
+Xəfiyyə
 Artıq gedəlim.
 
-A n t o n
+Anton
 Haydı.
 Gedərlər.
 
-M a r q o
+Marqo
 (sinirli fəryad ilə)
 Səfillər!..
 Dur, getməliyim bən də bərabər…
 (Oğluna yaqlaşır.)
 
-X ə f i y y ə
+Xəfiyyə
 (onu qolundan itərək)
 Dəf’ ol!
 
-M a r q o
+Marqo
 (Knyaza)
 Bəni məhv et, onu qurtar!
 (E’tinasız görüncə)
@@ -514,30 +514,30 @@ Qatillər, amansız canavarlar!
 
 -Yaralı hıçqırıqlar içində bayılıb düşər. Jasmenlə Lena yüzünə su səpərək ayıltmağa çalışırlar.*
 
-Ş a k r o
+Şakro
 (həyəcan və təlaşla gələr)
 Knyaz! Yetişin yardıma!..
 
-S o l o m o n
+Solomon
 Nolmuş?
 
-Ş a k r o
+Şakro
 Yanqın sarıyor evləri…
 
-S o l o m o n
+Solomon
 (ətrafa)
 Bayquş!
 
-K n y a z
+Knyaz
 Kimdən bu cəsarət, bu xəyanət?!
 
-Ş a k r o
+Şakro
 Dün qovduğunuz işçilər əlbət.
 
-S o l o m o n
+Solomon
 Bir başqası yapmaz bunu…
 
-K n y a z
+Knyaz
 Lakin,
 Bir gün də yaşatmam onu… Miskin!
 Yüz buldu da hər baldırı çıplaq!
@@ -547,7 +547,7 @@ Dəhşətli ölüm vardır amansız!..
 
 Kinli və sür’ətli adımlarla gedər. Solomon və Şakro da onu izlərlər.
 
-M a r q o
+Marqo
 (gözlərini açıb başını qaldırır)
 Anton hanı, məhv etdimi cəllad?
 Ah, yavrum!… Aman, yavruma imdad!..

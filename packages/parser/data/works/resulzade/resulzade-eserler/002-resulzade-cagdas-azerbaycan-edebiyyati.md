@@ -760,4 +760,4 @@ Biz də gəlirik o yoldan sizə
 Dünya tarixinin xülasəsi haqq ilə batil, hürriyyətlə əsarət mübarizəsinin bir ifadəsidir. Bir yandan hürriyyət və demokratiya, o biri yandan isə totalitarizm ilə kommunizm cəbhəsinə ayrılan bu günkü dünya mənzərəsi həmin mübarizənin yeni, böyük qarşılaşması deməkdir. Bu, bəlkə də son qarşılaşmadır. Bu mübarizədə həqiqi ədib və şairlərin vicdanına tərcüman olan böyük şərhçilərə görə vətən, hürriyyət və istiqlal ideallarına bağlı qaldığını güclü surətdə elan edən milli Azərbaycan türklüyünün yeri çoxdan təyin olunmuşdur. Müqəddəratını hürriyyətsevər millətlərin və mədəniyyət dünyasının müqəddaratı ilə bağlamış Azərbaycan, hürriyyət və demokratiya cəbhəsinin son və qəti zəfərinə əsla şübhə etməz! Duyduğu min bir iztirabdan sonra arzuladığı hürriyyət və istiqlalına qovuşacaq, şair Gültəkinin bu beytini zəfər sevincləri içində təkrar edəcək:
 
 Sən bizimsən, bizimsən, durduqca bədəndə can,
-Yaşa, yaşa, çox yaşa, ey şanlı A z ə r b a y c a n !..
+Yaşa, yaşa, çox yaşa, ey şanlı Azərbaycan !..

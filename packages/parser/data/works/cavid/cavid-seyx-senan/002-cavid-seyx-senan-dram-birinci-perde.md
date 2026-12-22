@@ -17,59 +17,59 @@ status: DRAFT
 
 -Mədineyi-Münəvvərədə, Şeyx Kəbirin evində üləmayə məxsus bir qəbul odası... Odanın iki qapısı, üç-dört pəncərəsi var. Qapının biri Şeyxin hərəmxanəsinə açılır. Pəncərələrdən ikisi xurmalıqdan ibarət gözəl bir bağça ərz edər. Pərdə açıldıqda, Şeyx Əbuzər odanın bir guşəsində ikindi namazını bitirmiş, əlləri və yüzü göyə doğru duaya məşğul görünür.*
 
-Z ə h r a
+Zəhra
 
 (Əzra ilə bərabər hərəmxanə qapısından daxil olaraq)
 
 Şeyx, ya Şeyx!
 
-Ə z r a
+Əzra
 
 Şeyx!
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 (niyazkar)
 
 Ya Allah!
 
-Z ə h r a
+Zəhra
 
 Bana baq...
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 (mütəvəkkil)
 
 La ilahə-illəllah!
 
-Z ə h r a
+Zəhra
 
 (yaqlaşaraq)
 
 Şeyx Əbuzər!
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 (dönərək)
 
 Nədir, qızım?
 
-Z ə h r a
+Zəhra
 
 Əl’an,
 
 Bir xəbər yoqmu Şeyx Sən’andan?
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 İki-üç dəfə getdim evlərinə...
 
-Z ə h r a
+Zəhra
 
 Əcəba xastalanmamış ki yenə?
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Qomşular söylüyor ki, həp gecələr
 Uyumaq bilmiyor sabahə qadar.
@@ -80,11 +80,11 @@ Anlaşılmaz nədir məramı onun?!
 Şaşırır həp Mədinə əhli bütün
 Onu gördükcə müztərib, düşkün.
 
-Z ə h r a
+Zəhra
 
 Nə olur? Bir də get, rica edərim.
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Pəki, gedərim.
 
@@ -93,22 +93,22 @@ Pəki, gedərim.
 Bunda bir sirr var, edilməz faş,
 Nə için, anlamam, əcəb bu təlaş!?
 
-Ə z r a
+Əzra
 
 Bu məraq İştə fəzlədir, Zəhra!
 
-Z ə h r a
+Zəhra
 
 Sorma, hiç sorma, nazənin Əzra!..
 
-Ə z r a
+Əzra
 
 Səndə bir öylə hüsnü cazibə var,
 Ki olur, hər görən pərəstişkar.
 Səni Sən’an arar da kəndi bulur,
 Daima eşq hüsnə mail olur.
 
-Z ə h r a
+Zəhra
 
 Qalmamış bəndə zərrə səbrü qərar,
 Bana Sən’ansız olmuş aləm tar.
@@ -119,37 +119,37 @@ Onun eşqilə məstü bihuşim.
 Azacıq bəndə varsa hüsnü cəmal,
 Onda həm hüsn var, həm elmü kəmal.
 
-Ə z r a
+Əzra
 Kimsəsiz bir zavallıdır Sən’an,
 Səndə vardır fəqət nəcabətü şan.
 Bir baban var, cihanda şöhrətgir:
 Fazili-binəzir, Şeyx Kəbir.
 
-Z ə h r a
+Zəhra
 Doğru, pək doğrudur sözün, lakin,
 Bəncə mə’nası yoq həsəb-nəsəbin.
 Qara quldan da alçaq olsa, inan,
 Yenə bəndən şərəflidir Sən’an.
 
-Ə z r a
+Əzra
 
 (pəncərəyə baqaraq)
 
 Gəliyor, İştə, gözlərin aydın...
 
-Z ə h r a
+Zəhra
 
 (şaşqın)
 
 Kim? O kimdir?
 
-Ə z r a
+Əzra
 
 (əlilə göstərir)
 
 Zavallı pək dalğın...
 
-Z ə h r a
+Zəhra
 
 (baqaraq)
 
@@ -173,21 +173,21 @@ Nə bəla var başında? Söylə, nə var?
 
 Söylə, aç söylə...
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Etmə gəl israr.
 
-Z ə h r a
+Zəhra
 
 Səndə var bəlli, bir yığın əsrar.
 Söylə, aç söylə, bivəfa, qəddar!
 Nə qiyafət bu? Sanki ağlarsın?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Şimdi get, sonra, sonra, anlarsın.
 
-Z ə h r a
+Zəhra
 
 Bəndə bilməm nədir bu taleyi-şum!
 Sana halım deyilmidir mə’lum?
@@ -202,13 +202,13 @@ O məhəbbətlə parlayan gözlər,
 Qalmamış bəndə zərrə tabü təvan,
 Məni qəhr et də, lakin atma, aman!..
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Səni atmaqmı!? Bir düşün, əcəba
 Bu olur şeymi, nazənin Zəhra?
 Sən mələksin, sevimli afətsin...
 
-Z ə h r a
+Zəhra
 
 (Şeyx Sən’ana sarılaraq)
 
@@ -216,38 +216,38 @@ Ah, sən xaliqi-fəzilətsin.
 
 -Bu sırada səhnənin işığı çəkilir, ta ucda ikinci pərdə qalqar. Azacıq yüksəkdə, olduqca şairanə, cazibədar, behişti bir mənzərə görünür. Altın qanatlı mələklər əl-ələ, qol-qola olaraq incə qəhqəhələrlə gülüşüb gəzinirlər. Təbii, mələk qiyafətində olan Xumar da onların içində bulunur.*
 
-X u m a r
+Xumar
 
 Şeyx, gəl-gəl! Sevimli Sən’an, gəl!
 Sana layiq deyil o yer, yüksəl!
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 (şaşqın və həyəcanlı)
 
 Ah, o... Cənnət pərisi, nazlı mələk!
 Bana yüksəl diyor gülümsəyərək.
 
-Z ə h r a
+Zəhra
 
 Söylə, Sən’an, nə var? Nə oldu yenə?
 Əcəba kim göründü gözlərinə?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Baq da gör, İştə cənnət, İştə mələk!
 
-Z ə h r a
+Zəhra
 
 Nerdə?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Baq, dinlə, şimdi söyləyəcək.
 
 -Zəhrada dərin bir heyrət.*
 
-X u m a r
+Xumar
 
 (Şeyx Sən’ana)
 
@@ -256,7 +256,7 @@ Mütərəddid görünmə! Gəl, yüksəl!
 Oqunur gözlərində nuri-dəha,
 Yüksəl, ey şeyx! Gəl, düşünmə daha!..
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Of, bəndən nə istiyorsun, get!
 Bəndə can qalmamış, bir insaf et.
@@ -267,17 +267,17 @@ Gediyor... a-h... getmə, atma bəni!
 Mərhəmət qıl, aman, unutma bəni!
 Getdi, eyvah, getdi...
 
-Z ə h r a
+Zəhra
 
 Sən’an, kim?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 (Xumara)
 
 Getmə, gəl a-h, nazənin mələgim!..
 
-X u m a r
+Xumar
 
 (çəkilərək)
 
@@ -285,19 +285,19 @@ Qal, səlamətlə qal, böyük Sən’an!
 
 Ucdakı pərdə qapanır, səhnə aydınlaşır.
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Getdi, eyvah, küsdü getdi... Aman!
 
 -Məcnunanə bir ıçqırıqdan sonra bayğın bir halda düşəcək olur.*
 
-Z ə h r a
+Zəhra
 
 (dərhal tutar, başını dizi üstünə alaraq)
 
 Nə fəlakətli hal, aman, ya Rəb!
 
-Ə z r a
+Əzra
 
 (gələrək)
 
@@ -305,7 +305,7 @@ Bu nə dəhşət! Nədir bu halə səbəb?
 
 -Bu sırada Şeyx Mərvan ilə Şeyx Əbuzər qapı arasında görünür.*
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (istehzalı bir tövr ilə)
 
@@ -314,73 +314,73 @@ Hər nə gördünsə get də aç, söylə.
 Olmuş ağuşi-nərmi Zəhranın
 Bəstəri-nazi Şeyx Sən’anın.
 
-Ə z r a
+Əzra
 
 (bunları görüncə Zəhraya)
 
 Gəldilər a-h, aman, çabuq gedəlim.
 Durma, Zəhra!..
 
-Z ə h r a
+Zəhra
 Fəqət, yazıq!..
 
-Ə z r a
+Əzra
 
 Gedəlim!
 
 -Hər ikisi çəkilib gedər. Şeyx Əbuzərlə Şeyx Mərvan haman Sən’anın üstünü alırlar.*
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Bu nə pəjmürdə hal... Aman, Sən’an!
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Büsbütün hiylədir, inan...
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Sən’an!
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Xain, alçaq! Nasıl da baq, susuyor?
 Sanki bir tilki seyd için pusuyor.
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Sus bə!
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Aldanma tilkidir, tilki.
 
 (acı-acı gülər)
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 (hiddətli)
 
 Nə təbiət bu səndə, bilməm ki!..
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (müstəhzi)
 
 Əhli-hal eşq için əvət, bayılır,
 Haydı, Zəhrayı get, çağır, ayılır.
 
-Şeyx Ə b u z ə r
+Şeyx Əbuzər
 
 Sus, yetər, iştə gəldi Şeyx Kəbir.
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Gəlsin, etsin də barı bir tədbir...
 
 -Şeyx Kəbir digər şeyxlər və müridlər ilə daxil olur. Böyük bir heyrətlə ətrafı sararlar. Şeyx Hadi Şeyx Sən’anın başını qolları arasına alır.*
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Bu nasıl bət-bəniz? Oğul, Sən’an!
 
@@ -388,7 +388,7 @@ Bu nasıl bət-bəniz? Oğul, Sən’an!
 
 Su gətir, haydı qoş!
 
-Şeyx H a d i
+Şeyx Hadi
 
 Gecikmə, aman!
 
@@ -398,30 +398,30 @@ Gecikmə, aman!
 
 Hiç səbəbsiz deyil bu müdhiş hal!?
 
-Şeyx H a d i
+Şeyx Hadi
 
 Nə də bayğın!.. Yoq onda tabü məcal.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Şübhəsiz, burda bir fəlakət var.
 
-Ü m u m
+Ümum
 
 Şübhəsiz, şübhəsiz bir illət var.
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Şübhəsiz, var cəzası hər əməlin,
 Hiç zərər yoq, cəzasıdır çəksin.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (hiddətli)
 
 Söylə, Mərvan, nasıl cəza? Nə əməl!?
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Möhtərəm Şeyx! Altı gün əvvəl
 Vardı Sən’anla bir mübahisəmiz,
@@ -431,13 +431,13 @@ Həp yalandır üruci-cismani.
 Bir bəşərdir, diyordu peyğəmbər,
 Hiç görülmüşmü çıqsın ərşə bəşər?”
 
-Ü m u m
+Ümum
 
 (heyrətlə)
 
 Allah, Allah!
 
-Şeyx H a d i
+Şeyx Hadi
 
 Saqın, inanmayınız!
 Çünki Sən’anı söylətən yalınız
@@ -447,7 +447,7 @@ Yoq onun bir qüsuru, yoq əsla.
 
 -Su gəlir, həm Sən’anə içirir, həm də başını avuşdururlar.*
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Şübhədir hər həqiqətin anası,
 Şübhədir əhli-hikmətin babası.
@@ -458,23 +458,23 @@ Fərqsiz onca həp zamanü məkan...
 Ona məxsus yoqsa bir mə’va,
 Ərşə çıqmaqda varmı bir mə’na?
 
-Şeyx N ə i m
+Şeyx Nəim
 
 Sadə me’racı etmiyor inkar,
 Hələ tövhid için də şübhəsi var.
 Söylüyor: “Görməyincə xaliqi bən,
 İctinab eylərim pərəstişdən”.
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 Bu zəlalətdir İştə...
 
-Şeyx H a d i
+Şeyx Hadi
 Sus, sən sus!
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 Sanki bən susdum, öylədir, əfsus.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (böyük bir dalğınlıqdan sonra)
 
@@ -493,94 +493,94 @@ Yaşamaz ayrı hərgiz Allahdan.
 
 -Şeyx Sən’an gözlərini açaraq donuq bir vəziyyətlə baqınır.*
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 “Və minəl mai külli-şey’ün hey”
 
-Şeyx H a d i
+Şeyx Hadi
 
 Su ilə canlanır, əvət, hər şey.
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 Of...
 
-Şeyx H a d i
+Şeyx Hadi
 
 Sən’an!
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Nasılsın, evladim?
 
-Ü m u m
+Ümum
 
 Çoq şükür!..
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (Sən’ana)
 
 Tutduğundan ol nadim,
 Bir də hiç şübhə etmə!..
 
-Şeyx S ə d r a
+Şeyx Sədra
 
 (Mərvana)
 
 Sus, yahu!
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 (oturaraq, bitab)
 
 “Vəhdəhu la ilahə illa hu”
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (Şeyx Mərvana)
 
 Hiç utandınmı?
 
-Şeyx H a d i
+Şeyx Hadi
 
 (hakəza)
 
 Var sözünmü yenə?
 
-Şeyx N ə i m
+Şeyx Nəim
 
 Hələ “Şəqqülqəmər” hekayəsinə,
 Veriyor başqa dürlü bin mə’na.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (Nəimə)
 
 Yetişir, sən də sus!..
 
-Şeyx H a d i
+Şeyx Hadi
 
 (yana)
 
 Səfil, ədna!..
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (Nəimə, xüsusi)
 
 Hələ, Zəhra!..
 
-Şeyx N ə i m
+Şeyx Nəim
 
 Nasıl?
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 Tuhaf bir sirr,
 
 O da bambaşqa bir rəzalətdir.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (mırıldanmaqda olan Şeyx Mərvan ilə Şeyx Nəimə)
 
@@ -591,16 +591,16 @@ Hiç də layiq deyil... Yetər, susunuz!
 
 Söylə, Sən’an, nə var? Nə oldu sana?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Möhtərəm Şeyx! Sorma, hiç sorma!
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Nerdəsin? Üç gün oldu müntəziriz,
 Söylə, bir söylə...
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 (məhcub)
 
@@ -613,33 +613,33 @@ Utananlar pək az müvəffəq olur.
 Bu sıqılmaqda bəncə yoq mə’na,
 Hər nə var, hiç çəkinmə, söylə bana.
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Çünki dəhşətli gördüyüm rö’ya...
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Söylə...
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Hiç varmıyor dilim əsla.
 
 -Bu sırada Zəhra ilə Əzra yarı açılmış qapı arasında görünərək onları böyük bir məraq ilə dinləyib dururlar.*
 
-Şeyx H a d i
+Şeyx Hadi
 
 (Sən’ana)
 
 Bu tərəddüd, inan ki, bicadır.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Bir həqiqət deyil bu, rö’yadır.
 
 -Şeyx Sən’an yerindən qalqaraq rö’yasını söyləməyə başlar. Şeyx Kəbir onun sözlərini dinləyərək yeri gəldikcə başını təhərrüklə təsdiq və dəvam əlamətləri göstərir.*
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Ey böyük Şeyx! Gördüm ətrafi
 Sarıyor incə, xoş bir aydınlıq.
@@ -666,28 +666,28 @@ Bəni bir an içində məhv edəcək.
 Bağırıb Haqdan istəyincə aman
 Qoşdu imdadə bir ziyalı mələk...
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Sonra?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Ta şeyxə eylədim diqqət,
 Bəni titrətdi bir dərin heyrət.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Əcəba kimdi şeyx?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Sorma!..
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Niçin?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Sən idin ah, o şeyx, əvət, sən idin.
 
@@ -696,29 +696,29 @@ Sən idin ah, o şeyx, əvət, sən idin.
 Bəni, şeyxim, bağışla, mə’zurim;
 Çünki məğdur, həm də mənfurim.
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (yarım səslə Nəimə)
 
 İştə gördünmü? Baq, nasıl xain!..
 
-Şeyx N ə i m
+Şeyx Nəim
 
 (Şeyx Kəbiri göstərərək, eyni ahənglə istehzalı)
 
 Baqalım, bir nə söylüyor kahin!
 
-Şeyx H a d i
+Şeyx Hadi
 
 (Sən’anı təsliyətlə)
 
 Bunca dəhşət, inan ki, bicadır.
 
-Şeyx S ə d r a
+Şeyx Sədra
 
 Hiç təlaş istəməz, bu rö’yadır.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 (Sən’ana)
 
@@ -730,21 +730,21 @@ Bəni bir gün gəlir də xalq unutub
 Sana həp əhli-hal olur məczub.
 Hər kəsdə qibtəli bir heyrət.
 
-Şeyx H a d i
+Şeyx Hadi
 
 (arqadaşlarına)
 
 Bu nə tale, nasıl məziyyətdir?!
 
-Şeyx S ə d r a
+Şeyx Sədra
 
 -Şübhəsiz ən böyük səadətdir.*
 
-Ə b ü l ü l a
+Əbülüla
 
 Kimsə bir böylə şanlı gün görməz...
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Bu səadət fəqət uzun sürməz.
 
@@ -757,13 +757,13 @@ Ki, bütün xalq edər həman nifrət.
 Alçalır, ruhun alçalır... Ancaq,
 Səni alçaldan ehtiras olacaq.
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (Nəimə)
 
 Bu, fəzilət deyil, rəzalətdir...
 
-Şeyx N ə i m
+Şeyx Nəim
 
 (Mərvana)
 
@@ -771,7 +771,7 @@ Bu, səadət deyil də, zillətdir.
 
 -Şeyx Sən’an məbhut bir halda azacıq düşünür. Sonra ağlayacaq dərəcədə bir tutqunluqla Şeyx Kəbirin ayaqlarına qapanır. Şeyx Kəbir onun qolundan tutub qaldırır və əlini omuzuna qoyar.*
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Səni annən doğurdu Turanda,
 Yaşadın bir zaman da Iranda,
@@ -784,34 +784,34 @@ Olacaq son nəfəsdə Gürcüstan.
 Qapılıb hissə olmasan gümrah,
 Olacaq məqbərin ziyarətgah.
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 Şeyxim, əfv et, fəqət bir ərzim var.
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Söylə, yavrum, sıqılma, yoq icbar.
 
-Şeyx S ə n’a n
+Şeyx Sən’a n
 
 Hanki şeydir səbəb fəlakətimə?
 Onu mümkünsə, söylə, gizlətmə!
 
-Z ə h r a
+Zəhra
 
 A-h!..
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 O yalnız qadındır, İştə qadın!
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 (istehzalı bir tövr ilə Şeyx Əbuzərə)
 
 Söylə Zəhrayə: “Gözlərin aydın!”
 
-Şeyx S ə n’a n
+Şeyx Sən’a n
 
 (göyə doğru)
 
@@ -841,43 +841,43 @@ Sən’an!
 
 Nə çabuq çıqdı xatirindən?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 Aman!..
 Bən şaşırdım. Saqın, inanma!
 
-X u m a r
+Xumar
 
 Yalan!..
 Hər kəsdə böyük bir heyrət...
 
-Şeyx S ə n’a n
+Şeyx Sən’a n
 Ah, gəl, gəl, qüsurə baqma...
 
-Şeyx K ə b i r
+Şeyx Kəbir
 Nə o?
 Nədir, oğlum?
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 Odur, o!.. Baq, yenə o!
 
 (Xumara)
 
 Bəni əfv et!..
 
-X u m a r
+Xumar
 
 Sevimli Sən’an, gəl!
 Gəl, gəl!.. Oldunsa gər peşiman, gəl!
 
 (gedəcək olur)
 
-Şeyx S ə n’ a n
+Şeyx Sən’ a n
 
 (Xumara doğru qoşaraq şaşqın və məcnunanə)
 
 Gediyor... A-h, getmə!
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Kimdir o, kim?
 
@@ -891,11 +891,11 @@ Getmə, dur!.. Getmə, nazənin mələgim!
 
 (qoşub Xumarı qucaqlamaq istər, lakin müvəffəq olamaz, bayılıb düşər.)
 
-Şeyx K ə b i r
+Şeyx Kəbir
 
 Allah-Allah, nədir bu əfsanə!?
 
-Şeyx M ə r v a n
+Şeyx Mərvan
 
 İştə divanədir o, divanə!..
 
@@ -963,7 +963,7 @@ Ruhu təzyiq edər bir işgəncə.
 Halım, eyvah, pək müşəvvəşdir,
 Yudduğum həp alavdır, atəşdir.
 
--Hər ikisi böyük bir intizar içində çəkilib gedər. Bu sırada Ş e y x Mə r v a n ilə Şeyx Nəim görünür.*
+-Hər ikisi böyük bir intizar içində çəkilib gedər. Bu sırada Şeyx Mərvan ilə Şeyx Nəim görünür.*
 
 Şeyx Nəim
 
@@ -1027,9 +1027,9 @@ Xayır, insanda tale olmalıdır.
 
 Baqalım, bəlkə başqa maneə var.
 
--Hər ikisi geri dönər. Bu sırada i k i  k o r  ə r ə b görünərək, birinci suzişli və tutqun ahənglə ud çalar, ikinci də yaralı səslə hicaz məqamında olaraq aşağıdakı əbyatı oqur.*
+-Hər ikisi geri dönər. Bu sırada iki  kor  ərəb görünərək, birinci suzişli və tutqun ahənglə ud çalar, ikinci də yaralı səslə hicaz məqamında olaraq aşağıdakı əbyatı oqur.*
 
-İ k i n c i  k o r
+İkinci  kor
 
 Nə eşq olaydı, nə aşiq, nə nazlı afət olaydı,
 Nə xəlq olaydı, nə xaliq, nə əşki-həsrət olaydı.
@@ -1044,7 +1044,7 @@ Nə öncə öylə səadət, nə böylə zillət olaydı.
 
 -Qəzəl bitmək üzrə ikən dəvəçi qiyafətində bir ərəb sür’ətlə gəlib keçər.*
 
-B i r i n c i   k o r
+Birinci   kor
 
 Ey keçən arqadaş!..
 
@@ -1052,7 +1052,7 @@ Dəvəçi
 
 Nədir dərdin?
 
-B i r i n c i k o r
+Birinci kor
 
 Bizə Sən’anı göstər, Allah için.
 
@@ -1060,7 +1060,7 @@ Dəvəçi
 
 Şimdi əl’an o, Məkkədən çıqıyor.
 
-B i r i n c i  k o r
+Birinci  kor
 
 Bizi bir dərdi-biaman sıqıyor,
 Ona Sən’an bulur da bəlkə dəva...
@@ -1069,7 +1069,7 @@ Dəvəçi
 
 Nə imiş dərdiniz sizin əcəba?
 
-B i r i n c i k o r
+Birinci kor
 
 Biz eşitdik yığın-yığın kor, lal,
 Hər tərəfdən sağır, çolaq və topal,
@@ -1087,7 +1087,7 @@ Bu kəramətlə ya niçin Sən’an
 Barı açsın onun da tək gözünü,
 Xalq seyr eyləsin də mö’cüzünü.
 
-B i r i n c i k o r
+Birinci kor
 
 Şeyxi göstər də, bəlkə çarə bilir...
 
@@ -1139,7 +1139,7 @@ Dəvəçi
 Şimdi Sən’an müridlərilə gəlir,
 Sorunuz, bəlkə, bəlkə çarə bilir...
 
-K o r l a r
+Korlar
 
 Tanrı versin cəzayi-xeyr sana.
 
@@ -1171,7 +1171,7 @@ Bəndə can yoq, inan, inan, Əzra!
 Ayrı düşdükcə Şeyx Sən’andan,
 Bana guya cihan olur zindan.
 
--Bu sırada ş e y x l ə r və m ü r i d l ə r görünməyə başlar*
+-Bu sırada şeyxlər və müridlər görünməyə başlar*
 
 Şeyx Mərvan
 
@@ -1229,11 +1229,11 @@ Hiç məraq etmə, şimdi gəlir.
 
 -Dəvəçi sür’ətli adımlarla gəldiyi tərəfə dönər.*
 
-B i r i n c i k o r
+Birinci kor
 
 Bizə imdad edin, aman!
 
-İ k i n c i k o r
+İkinci kor
 
 Hələ dur!
 
@@ -1243,7 +1243,7 @@ Hələ dur!
 
 Gəliyor, iştə şeyximiz gəliyor.
 
--Hər kəs bir tər tərəfə çəkilib şeyxin vüruduna müntəzir olur; Ş e y x S ə n ’ a n , Şeyx Hadi və Şeyx Əbuzər sür’ətli adımlarla gəlirlər.*
+-Hər kəs bir tər tərəfə çəkilib şeyxin vüruduna müntəzir olur; Şeyx Sən ’ a n , Şeyx Hadi və Şeyx Əbuzər sür’ətli adımlarla gəlirlər.*
 
 Şeyx Hadi
 
@@ -1273,7 +1273,7 @@ Nəşr edilsin gərək o hər yerdə.
 Böylə haq yolda kim olursa fəda,
 Ona yardımçıdır rəsuli-xuda...
 
-Ş e y x l ə r
+Şeyxlər
 
 Öylədir, öylə...
 
@@ -1281,7 +1281,7 @@ Müridlər
 
 Şübhə yoq artıq.
 
-K o r l a r
+Korlar
 
 Şeyx, ya şeyx!
 Şeyx Əbuzər
@@ -1369,7 +1369,7 @@ Bunu lakin unutmayın hərgiz,
 Quru, boş səcdənin yoq aqibəti,
 Haq sevər yalnız əhli-mə’rifəti.
 
-K o r l a r
+Korlar
 
 Ey böyük şeyx, mərhəmət!.. İmdad!..
 
@@ -1377,7 +1377,7 @@ Ey böyük şeyx, mərhəmət!.. İmdad!..
 
 Siz nə istərsiniz?
 
-B i r i n c i k o r
+Birinci kor
 
 Fəqət imdad,
 Bizə imdad edib şəfa veriniz!
@@ -1394,11 +1394,11 @@ Kədər, işkəncə var; məsərrət yoq.
 Gərçi görmək də başqa ne’mətdir,
 Görməmək ən böyük səadətdir.
 
-B i r i n c i k o r
+Birinci kor
 
 Bizi rədd etmə, ah, inayət qıl!
 
-İ k i n c i k o r
+İkinci kor
 
 Nə olur, şeyx, bir kəramət qıl!..
 
@@ -1406,7 +1406,7 @@ Nə olur, şeyx, bir kəramət qıl!..
 
 Nə zamandan tutuldu gözləriniz?
 
-B i r i n c i k o r
+Birinci kor
 
 Anadan doğmadır bənimki təmiz.
 
@@ -1422,7 +1422,7 @@ Ah, bunlar niçin doğar-doğurur?
 
 Anadan doğma kormusun sən də?
 
-B i r i n c i k o r
+Birinci kor
 
 Bəndə əsrarı həp onun, bəndə...
 Ağlamaqdan bu hal gəlmiş ona,
@@ -1449,11 +1449,11 @@ Həp qadınlar başa bəla sayılır.
 İştə bunlar, zavallı insanlar,
 Nəyə sızlar, yanar?.. Səbəb onlar!..
 
-B i r i n c i k o r
+Birinci kor
 
 Şeyx, ya şeyx! Görmək istiyoruz.
 
-İ k i n c i k o r
+İkinci kor
 
 Bizi mə’yus qılma, məğduruz.
 

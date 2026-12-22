@@ -15,22 +15,22 @@ status: DRAFT
 ---
 Ormanda bir cığır... Ətrafda iki-üç kötük, qüruba yarım saət var. Pək uzaqda həzin bir ahənglə bir qədər ney, yaxud çoban düdüyü çalınır. Sonra ağacların arasından silah və qurşunlar quşanmış köylü türk qiyafətində iki haydut çıqar.
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 Tale bizə hər nədənsə küskün,
 Bir av ələ keçmiyor bütün gün.
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 Qismət nə isə gəlir, əmin ol,
 Ətmək, yeyəcək, qəm etmə, pək bol...
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 Bilməm, bu da bir həyatmı, yahu?
 Bir gün bizə varmı rahət uyqu?
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 (istehzalı qəhqəhə ilə)
 
@@ -39,11 +39,11 @@ Xoş görməli böylə halı hər an.
 
 (Uzaqdan ıslıq səsi eşidilir)
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 İslıq çalıyor, baq, arqadaşlar.
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 (yola baqar)
 
@@ -51,7 +51,7 @@ Gəl, durma!.. Çəkil, çəkil, gələn var.
 
 Həmən ağaclığa çəkilirlər. A r i f l ə R ə ’ n a gəlir.
 
-A r i f
+Arif
 
 Rə’na! Daha dur, yoruldun artıq;
 Acsın, bilirim, otur da azcıq,
@@ -63,7 +63,7 @@ R ə’ n a
 
 Pək qorquyorrum ki, arta əngəl.
 
-A r i f
+Arif
 
 Bilməm ki, niçin təlaş edərsin?
 
@@ -76,7 +76,7 @@ Kənarda ıslıq çalınır, bir qurşun atılır.
 
 Qurşun səsi!..
 
-A r i f
+Arif
 
 Şübhəsiz çobanlar...
 
@@ -84,20 +84,20 @@ R ə’ n a
 
 Yoq, onlar inan ki, yol vuranlar...
 
-A r i f
+Arif
 
 (laübali qəhqəhə ilə cibindən bir revolver çıqarır)
 
 Hiç qorqma, yanımda həm silah var,
 Həm altın... Əvət, nasıl da parlar!..
 
-Bir avuc altın çıqarır, əlində oynatıb cibinə qoyar. H a y d u t l a r arqa tərəfdə, ağaclar arasında görünür. Heyrətlə onları dinlərlər.
+Bir avuc altın çıqarır, əlində oynatıb cibinə qoyar. Haydutlar arqa tərəfdə, ağaclar arasında görünür. Heyrətlə onları dinlərlər.
 
 R ə’ n a
 
 Nerdən sana anlamam şu sərvət?
 
-A r i f
+Arif
 
 (məğrur qəhqəhə ilə)
 
@@ -113,7 +113,7 @@ R ə’ n a
 Sus, bir ləkədir bu söz səninçin;
 Beş altına qarşı bunca vəhşət!?
 
-A r i f
+Arif
 
 (sözünü kəsərək)
 
@@ -129,7 +129,7 @@ R ə’ n a
 Dur, böylə nəvaziş istəməm bən.
 Haydutlar ortaya fırlar.
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 Bir tilkiyə baq bə! Hiç səninçin
 Layiqmidir öylə bir gövərçin?
@@ -138,52 +138,52 @@ R ə’ n a
 
 Ah, iştə fəlakət!
 
-A r i f
+Arif
 
 Etmə qəsvət!
 
 Silahını çıxarır, Rə’na qolundan tutub bıraqmaz.
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 (tüfənglə nişan alır)
 
 Altınları ver!..
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 (istehzalı qəhqəhə ilə Arifə)
 
 Aman, nə cür’ət?
 
-A r i f
+Arif
 
 Siz kimsiniz?
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 İştə boş suallar...
 Biz – çöllərə hökm edən krallar...
 Baş mərkəzimiz şu vəhşi orman,
 Bac verməli kim keçərsə burdan.
 
-A r i f
+Arif
 
 İnsanlığı atdınızmı?
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 ... Kafi!..
 
 Altınları ver, bıraq da lafi.
 
-A r i f
+Arif
 
 (beş-on altın çıqarır)
 
 Al! Qaldı bir az bizimçin ancaq.
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 (xəncərini Arifin köksünə dayar)
 
@@ -195,7 +195,7 @@ Ah!..
 
 – deyə mane olmaq istər. Birinci qolundan tutub şiddətlə bir tərəfə itər. Bu sırada omuzunda əski siyah pelerin-plaş, vüqarlı, müsəlləh, zabit qılıqlı, qalın bıyıqlı, gur, qara saqallı, zində və mühib simalı Elxan ağaclar arasından çıqar.
 
-E l x a n
+Elxan
 
 (haydutlara)
 
@@ -226,12 +226,12 @@ R ə’ n a
 Ah, əfəndim, nə mərhəmətlisiniz,
 Sizə qəlbən təşəkkür etməliyiz.
 
-A r i f
+Arif
 
 Parlıyor çöhrənizdə fəzlü zəka,
 Sizə haydut denirmi? Yoq, əsla!
 
-E l x a n
+Elxan
 
 (səmimi qəhqəhə ilə)
 
@@ -240,11 +240,11 @@ Deyilim haydut, iştə bən yalınız
 Etdim isyan, bir əskəri-qaçağım,
 Yurdum orman, mağaralar yatağım.
 
-A r i f
+Arif
 
 Bir səbəb var ya?
 
-E l x a n
+Elxan
 
 Var əvət, miskin
 Bir ərəb zabit, iştə bir xain...
@@ -262,7 +262,7 @@ R ə’ n a
 
 Ah, əfəndim!
 
-E l x a n
+Elxan
 
 (Rə’nayə)
 
@@ -272,11 +272,11 @@ Dur, etməyin əcələ.
 
 Söylə kimsin? Adın nə?
 
-İ b n Y ə m i n
+İbn Yəmin
 
 ... İbn Yəmin.
 
-E l x a n
+Elxan
 
 (Ariflə Rə’nayə yarımqəhqəhə ilə)
 
@@ -287,13 +287,13 @@ Bəni asdırmaq istəyən şu ləin!
 
 Oldu məmnun könül, görüncə səni.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (diz çökər)
 
 Aman, əfv et! Qüsurluyum, Elxan!
 
-E l x a n
+Elxan
 
 Hiç təlaş etmə, sayğısız qaplan!
 Çünki yoq üzrə ehtiyac artıq.
@@ -302,12 +302,12 @@ Hiç təlaş etmə, sayğısız qaplan!
 
 Siz niçin gəldiniz?
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 Bəyim, azacıq
 Rəqs edərlər də könlünüz açılır.
 
-E l x a n
+Elxan
 
 Bən deyil, rəqs için o pək bayılır.
 
@@ -342,23 +342,23 @@ Söylər unut onu,
 
 Rəqs bitmək üzrə ikən şiddətlə göy gurlar. İblis ağaclar arasından çıqar.
 
-İ b l i s
+İblis
 
 (Məmnun qəhqəhələrlə)
 
 Bir levhə ki, iştə pək bəyəndim.
 
-E l x a n
+Elxan
 
 Yahu, səni kim bıraqdı?..
 
-İ b l i s
+İblis
 
 (məğrur bir tevr ilə əlini köksünə qoyaraq)
 
 Kəndim!
 
-A r i f
+Arif
 
 (Elxana)
 
@@ -374,7 +374,7 @@ R ə’ n a
 
 Yormuş sizi şübhəsiz bu yollar.
 
-İ b l i s
+İblis
 
 (yarımqəhqəhə ilə)
 
@@ -384,11 +384,11 @@ Dağ, daş, uçurum, dəniz və orman
 Bir şəhpər açıb da nagəhani,
 Bən teyy edərim bütün cihanı.
 
-E l x a n
+Elxan
 
 Kimsin, əcəba, səndə ki var böylə məharət?
 
-İ b l i s
+İblis
 
 Bən hiçlə doğan bir ulu qüvvət, ulu qüdrət,
 Bir qüdrəti-külliyyə ki, aləm bana bədxah,
@@ -401,24 +401,24 @@ Hər fırtına qopmuşsa, əvət, bən varam orda.
 Hər yerdə ki, vardır əzəmət, qəhr ilə dəhşət,
 Hakimdir o yerlərdə şu qarşındakı xilqət.
 
-E l x a n
+Elxan
 
 Çöhrəndə, əvət, nuri-dəha olmada məşhud,
 Derdim, bən əsatirə inansam, sana mə’bud.
 
-İ b l i s
+İblis
 
 (laübali qəhqəhə ilə)
 
 Mə’bud deyil, aləmi sarsan ulu mevcud;
 Mevcud deyil, bəlkə vücudi-ədəmalud.
 
-E l x a n
+Elxan
 
 Olduqca müşəvvəşsə də əfkarü məqalın,
 Bir abidi pək andırıyor zahiri-halın.
 
-İ b l i s
+İblis
 
 Röya kibi hər an olaraq zahirü qaib,
 Bən Şərqdə abid olurum, Qərbdə rahib.
@@ -435,26 +435,26 @@ Təbdili-qiyafətlə həmən gənc olurum bən.
 
 Səhnənin ışığı çəkilir, göy gurlar. İblis omuzundakı əbayı, başındakı sərpuşu və uzun, ağ saqalını qoparıb atar. Səhnə yarım aydınlaşır. İlk pərdədəki əzəmət və dəhşətilə, qorqunc və sürəkli qəhqəhələrilə hər kəsi heyrətdə bıraqmış olur.
 
-Ə t r a f d a k ı l a r
+Ətrafdakılar
 
 (qorqu və heyrətlə geri çəkilərək)
 
 Ah, iştə fəlakət!.. O nə surət?.. Nə qiyafət?..
 
-E l x a n
+Elxan
 
 (onlara)
 
 Yoq, zənn edərim, bunca təlaş etməyə hacət.
 
-A r i f
+Arif
 
 Eyvah! Ona yaqlaşmayın əsla, odur İblis;
 İblis o, əvət, cümlə fəlakətlərə bais...
 
 (Getdikcə acı və əsəbi hallar keçirir)
 
-İ b l i s
+İblis
 
 (heyrətli qəhqəhələrlə ətrafa)
 
@@ -468,20 +468,20 @@ Sən həm əl öpər, həm də qaçarsın, bu nə halət?
 
 (Xaricdən acı qəhqəhələr eşidilir)
 
-E l x a n
+Elxan
 
 Bu nasıl qəhqəhə? Kimdir o, baqın!
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 (yola baqar)
 
 Bir səfil iştə, o çılğın, şaşqın...
 
-Bu halda İ x t i y a r – Xavərin babası – başıaçıq olaraq pərişanhal və məcnunanə bir
+Bu halda İxtiyar – Xavərin babası – başıaçıq olaraq pərişanhal və məcnunanə bir
 qiyafətdə ağacların arasından çıqar.
 
-İ x t i y a r
+İxtiyar
 
 (həyəcanlı və çılğınca bir fəryad ilə)
 
@@ -497,7 +497,7 @@ Bən dururkən sana layiqmi ölüm?
 Onlar, eyvah, o səfil insanlar,
 Qəlbi, vicdanı sönük qaplanlar!..
 
-E l x a n
+Elxan
 
 (sözünü kəsərək)
 
@@ -505,15 +505,15 @@ Söylə, aç söylə, bilinsin dərdin,
 O sönük qəlbi ısındırmaq için,
 Nə dilərsin yaparım, etmə kədər...
 
-İ x t i y a r
+İxtiyar
 
 İntiqam istərim, ancaq bu qədər!..
 
-E l x a n
+Elxan
 
 Söylə kimdən? Əcəba kimlərdən?
 
-İ x t i y a r
+İxtiyar
 
 Tanrıdan, yırtıcı sərsəmlərdən,
 Şu batan qanlı günəşdən, göydən.
@@ -525,7 +525,7 @@ Ey sən!
 Sən ki, fəxr etmədəsin ədlinlə,
 Bu nə xilqət, bu nə hikmət? Söylə!
 
-İ b l i s
+İblis
 
 (mə’nalı qəhqəhə ilə)
 
@@ -539,7 +539,7 @@ Həm yapar, həm də qırar əylənərək,
 
 Bu da bir başqa məraq olsa gərək...
 
-E l x a n
+Elxan
 
 Bir xəyal iştə – mühal olsa da – bən
 Tanrı olsaydım əgər, gerçəkdən,
@@ -557,7 +557,7 @@ Həp fəqir olmalı, yaxud zəngin,
 Həp həkim olmalı, yaxud nadan,
 Həp mələk olmalı, yaxud şeytan.
 
-İ b l i s
+İblis
 
 (yarımqəhqəhə ilə)
 
@@ -566,24 +566,24 @@ Səni pək aldatıyor hissiyyat,
 Bıqar insan, yaşamaqdan yorulur,
 Yaşayış bəlkə də mə’nasız olur.
 
-İ x t i y a r
+İxtiyar
 
 (müztərib)
 
 Bana imdad edin, eyvah, imdad!
 Əmr edin, şimdi bulunsun cəllad!
 
-İ b l i s
+İblis
 
 Bulunub gəlsə o xain, əcəba,
 Nə yaparsın?
 
-İ x t i y a r
+İxtiyar
 
 Veririm dürlü cəza,
 Didərim, parçalarım, məhv edərim.
 
-İ b l i s
+İblis
 
 (istehzalı qəhqəhə ilə)
 
@@ -591,29 +591,29 @@ Bən sən olsam, onu həp əfv edərim,
 İbn Yusif diri olsaydı, əvət
 O da əfv etməni istərdi fəqət.
 
-İ x t i y a r
+İxtiyar
 
 Atdım insanlığı, oldum canavar,
 İntiqam istərim, ancaq bu qadar!..
 
-X a v ə r i n x ə y a l ı
+Xavərin xəyalı
 
 (görünür və çəkilib gedər)
 
 İntiqam!..
 
-İ x t i y a r
+İxtiyar
 
 İştə o, dilbər mələyim!
 Getmə dur, bən də bərabər gələyim.
 
 Çılğınca qəhqəhələrlə onu izlər. İslıq səsi eşidilir.
 
-E l x a n
+Elxan
 
 Gör o kimdir?
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 (yola baqar)
 
@@ -623,9 +623,9 @@ O da bir başqa yigit,
 
 Buna düşman kəsilən bir zabit...
 
-V a s i f v ə İ b n Y ə m i n i n çavuşu iki nəfər başqa haydutla gəlir.
+Vasif və İbn Yəminin çavuşu iki nəfər başqa haydutla gəlir.
 
-E l x a n
+Elxan
 
 (Vasifə)
 
@@ -639,7 +639,7 @@ R ə’ n a
 
 Söylə, həp söylə!
 
-V a s i f
+Vasif
 
 (Rə’nayə)
 
@@ -652,7 +652,7 @@ R ə’ n a
 
 Canavar!
 
-V a s i f
+Vasif
 
 (yanındakı əskərə işarətlə)
 
@@ -666,12 +666,12 @@ R ə’ n a
 
 Ah, aman!..
 
-E l x a n
+Elxan
 
 İstəməz artıq həyəcan,
 Yerdə qoymaz qanı adil Yaradan.
 
-İ b l i s
+İblis
 
 (istehzalı qəhqəhə ilə)
 
@@ -684,7 +684,7 @@ R ə’ n a
 
 Qara əf’i!..
 
-E l x a n
+Elxan
 
 (onun əlini yaqalar)
 
@@ -694,25 +694,25 @@ Onu öldürsə şu mə’sum əllər,
 Can çəkişdikcə, inan ruhu gülər.
 Azacıq bəklə, bulur şimdi cəza.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Ah, bəyim!..
 
-E l x a n
+Elxan
 
 (növbətçiyə)
 
 Al bunu, söylətmə daha!
 
-İbn Yəmin növbətçinin göstərdiyi yerdə çəkilib durur. Bu sırada ıslıq səsi eşidilir. Müxtəlif qiyafətli dörd-beş qaçaq önlərində bir p a p a s , bir xaxam, bir iranlı şeyx və iranlı qiyafətində ixtiyarca, qara çarşaflı xəstə bir q a d ı n , on yaşında q a n b u r , qaşları tökülmüş, gözləri mə’yub, səqət bir çocuğun əlindən tutmuş olduğu halda gəlirlər.
+İbn Yəmin növbətçinin göstərdiyi yerdə çəkilib durur. Bu sırada ıslıq səsi eşidilir. Müxtəlif qiyafətli dörd-beş qaçaq önlərində bir papas , bir xaxam, bir iranlı şeyx və iranlı qiyafətində ixtiyarca, qara çarşaflı xəstə birqadın , on yaşında qanbur , qaşları tökülmüş, gözləri mə’yub, səqət bir çocuğun əlindən tutmuş olduğu halda gəlirlər.
 
-E l x a n
+Elxan
 
 (onları gətirən növbətçilərdən birinə)
 
 Şu həriflər əcəba kim? Söylə!
 
-N ö v b ə t ç i
+Növbətçi
 
 (birər-birər göstərir)
 
@@ -720,7 +720,7 @@ N ö v b ə t ç i
 Ermənistanə daşırmış qurşun,
 Həm də Incil deyə!..
 
-E l x a n
+Elxan
 
 (istehzalı qəhqəhə ilə əlini onun omuzuna qoyaraq)
 
@@ -728,37 +728,37 @@ Ya!.. Eşq olsun,
 Nerədən aldın o hissiyyatı,
 Verdi Incilmi bu tə’limatı?
 
-P a p a s
+Papas
 
 (xaç çəkərək)
 
 Ah, suçum varsa da, əfv eylə bəni.
 
-E l x a n
+Elxan
 
 Bəklə, dur, şimdi bulur haq yerini.
 Növbətçi onu da İbn Yəminin yanına götürür.
 Şu hərif kim əcəba? Həm nə əbus...
 
-N ö v b ə t ç i
+Növbətçi
 
 Bu, fransız tərəfindən casus...
 Ərəbistanı köpürdən şu adam
 Bir yəhudi... sanırım həm də xaxam...
 
-E l x a n
+Elxan
 
 (əlilə onun sırtını oqşar, acı qəhqəhə ilə)
 
 Bu da Tevratə uyan bir dəccal!
 
-X a x a m
+Xaxam
 
 (ayaqlarına qapanır)
 
 Ah, əfəndim!..
 
-E l x a n
+Elxan
 
 Yetişir, qalq, abdal!
 
@@ -770,35 +770,35 @@ Bildik artıq, bu, siyasət güdüyor.
 
 Ya bu əmmaməli şeytan nə diyor?
 
-N ö v b ə t ç i
+Növbətçi
 
 İngilis dəllalıdır, Iranda
 Nəşri-əfkar ediyormuş...
 
-E l x a n
+Elxan
 
 Əcəba!?
 Şu dəni məsləki bir söylə, xocam,
 Hanki Qur’an sana etmiş ilham?
 
-Ş e y x
+Şeyx
 (yalvarır)
 
 Bəni aldatdı, bəyim, nəfsi-həris,
 Çaldı vicdanımı xain İblis.
 
-İ b l i s
+İblis
 (qızğın qəhqəhə ilə)
 
 İftira!.. Həm də nə abdalca yalan!
 
-Ş e y x
+Şeyx
 
 (diz çökər)
 
 Ah, aman!
 
-E l x a n
+Elxan
 
 (çizməsilə rədd edər)
 
@@ -806,26 +806,26 @@ Sus, yetər, ağ başlı yılan!
 
 (O da xaxamın yanına keçər)
 
-N ö v b ə t ç i
+Növbətçi
 
 (tüfəngi ilə şeyxin omuzundakı heybəyi göstərir)
 
 Doludur heybəsi altın, sərvət.
 
-İ b l i s
+İblis
 
 (qəhqəhə ilə)
 
 Onların tanrısı altındır, əvət.
 
-X ə s t ə q a d ı n
+Xəstə qadın
 
 (qolundan tutduğu səqət çocuğu göstərir. Elxana)
 
 Bəyim! Allahı sevərsin, lütfən
 Bizə yol ver, gedəlim erkəndən.
 
-N ö v b ə t ç i
+Növbətçi
 
 Kərbəlayə gediyorlar bunlar,
 Şu qadın xəstə, səqət oğlu da var.
@@ -838,38 +838,38 @@ Kərbəlayə gediyorlar bunlar,
 
 Bu da həp öylə, inildər hər an.
 
-E l x a n
+Elxan
 
 Bunca zəhmət nə içinmiş əcəba?
 
-N ö v b ə t ç i
+Növbətçi
 
 Gediyorlar alalar bəlkə şəfa.
 
-E l x a n
+Elxan
 
 Yoqmu İranda həkim?
 
-X ə s t ə q a d ı n
+Xəstə qadın
 
 Var, pək çoq...
 Dərdimiz mühlik imiş, çarəsi yoq...
 
-E l x a n
+Elxan
 
 Var, gözəl çarəsi var, dur orada,
 Bulunur dərdinizə şimdi dəva.
 
 (onlar da əvvəlkilərin yanına keçər)
 
-İ b l i s
+İblis
 
 (qafasını oynataraq heyrət və hiddətlə)
 
 Dərdə baq, millətə baq, niyyətə baq!
 Ölülərdən ölülər feyz alacaq!
 
-E l x a n
+Elxan
 
 (ətrafdakı haydutlara)
 
@@ -877,46 +877,46 @@ Haydı, atəş!..
 
 Tüfəklərin tətiyi çəkilir, papas xaç çəkər, şeyx ilə xaxam şaşqın bir halda gözlərini göyə dikər.
 
-Ş e y x
+Şeyx
 
 (müztərib)
 
 Aman, Allah!..
 
-X ə s t ə q a d ı n
+Xəstə qadın
 
 (təlaş ilə)
 
 Bir dur!
 
-E l x a n
+Elxan
 
 Xayır, ən kəskin ilac iştə budur,
 Yaşamaqdan daha xoşdur ölüm...
 
-X ə s t ə q a d ı n
+Xəstə qadın
 
 Ah!..
 
-E l x a n
+Elxan
 
 Hazır ol! Bir, iki, üç...
 
 Nişançılar ortada sıraya duranları yaylım atəşilə qurşuna dizərlər.
 
-H ə p s i
+Həpsi
 Ah, eyvah!..
 
 (deyə yaralı fəryad ilə yerə sərilir)
 
-İ b l i s
+İblis
 
 (istehzalı və atəşli qəhqəhələrlə)
 
 Xilqət atəşlə yaşarkən, heyhat!
 Bunlar atəşlə qılar tərki-həyat.
 
-E l x a n
+Elxan
 
 (Vasifə, İbn Yəminin cənazəsini göstərir)
 
@@ -925,19 +925,19 @@ Bana baq, izləməsəydin də dəmin,
 Xeyli məmnunim, əzizim, səndən,
 Söylə, yavrum, nə dilərsin bəndən?
 
-İ b l i s
+İblis
 
 (Rə’nayı göstərir)
 
 O gözəl afətə məftun şu çocuq.
 
-E l x a n
+Elxan
 
 (Vasifə)
 
 İştə sən, iştə o... hiç maneə yoq...
 
-V a s i f
+Vasif
 
 (Rə’nayə yaqlaşır)
 
@@ -950,31 +950,31 @@ R ə’ n a
 
 İştə, qarşında...
 
-V a s i f
+Vasif
 
 (Arifin əlini sıqar)
 
 Təşəkkür edərim.
 
-A r i f
+Arif
 
 (soyuq bir tevr ilə əlini çəkər, müstəhzi təbəssümlə)
 
 O bənim kəndi vəzifəm...
 
-V a s i f
+Vasif
 
 Nə derim!
 Yapdığın bəncə böyük bir xidmət.
 
-A r i f
+Arif
 
 Bu təşəkkürlərə hiç yoq hacət,
 O bənim Kə’bəyi-vicdanımdır.
 O bənim sevgili cananımdır;
 Bəndən ancaq qoy o olsun məmnun.
 
-İ b l i s
+İblis
 
 (məmnun qəhqəhə ilə, ətrafa)
 
@@ -985,14 +985,14 @@ R ə’ n a
 
 Çünki sərsəmdir o, aldırma, bıraq!
 
-V a s i f
+Vasif
 
 (Arifə)
 
 İstəməz bunca çocuqluq, bana baq,
 Ya sənin olmalı Rə’na, ya bənim.
 
-A r i f
+Arif
 
 (ətrafa)
 
@@ -1005,7 +1005,7 @@ Onsuz ən tatlı təsəlli ölmək...
 
 (Revolverini çıqarır)
 
-E l x a n
+Elxan
 
 Hiç təlaş etmə, əzizim, bir dur!
 Baqalım sevgili Rə’na nə diyor.
@@ -1024,13 +1024,13 @@ Haqqı əfsus, edəməm bən inkar,
 Bulsa hər kim babamın qatilini,
 Bil ki, məmnun edər ancaq o bəni.
 
-İ b l i s
+İblis
 
 (Vasifə işarətlə)
 
 Əvət, əlbəttə onundur Rə’na.
 
-A r i f
+Arif
 
 (İblisə qızğın)
 
@@ -1043,7 +1043,7 @@ Yoq, bu mümkün deyil əsla, bana baq!
 Bir düşün, əldə dururkən şu silah,
 Böylə təhqirə dayanmam...
 
-İ b l i s
+İblis
 
 Hah, hah!..
 Söz qəvinindir, əvət.
@@ -1052,7 +1052,7 @@ R ə’ n a
 
 Arif!
 
-A r i f
+Arif
 
 Sus!
 
@@ -1065,20 +1065,20 @@ Ah, bir Vasifi görsəm... əfsus!..
 Qardaşım, sevgili Vasif, bana gəl!
 Səni görsəm, bəni qorqutmaz əcəl.
 
-V a s i f
+Vasif
 
 (e’tinasız bir tevr ilə revolverini çıqarır)
 
 Pək gözəl, qismətimiz hər nə isə,
 Yetişir Tanrıdan ancaq o bizə.
 
-İ b l i s
+İblis
 
 (kinayəli qəhqəhə ilə göyə doğru)
 
 Qismət ondadır, əvət!..
 
-V a s i f
+Vasif
 
 (ətrafa)
 
@@ -1090,14 +1090,14 @@ Qardaşım Arifə qaldım həsrət.
 Nerdəsin? Gəl bana, Arif!.. Əl’an
 Kim bilir, bəlkə əcəl verməz aman.
 
-İ b l i s
+İblis
 
 (acı qəhqəhə ilə ətrafa)
 
 Nə tuhaf! Bir ananın evladı,
 Bilmədən bir-birinin cəlladı.
 
-A r i f
+Arif
 
 (silahını qaldırır, qızğın)
 
@@ -1109,27 +1109,27 @@ R ə’ n a
 
 Eyvah!
 
-V a s i f
+Vasif
 
 Çəkil!
 
-A r i f
+Arif
 
 Durma, çəkil!
 
-İ b l i s
+İblis
 
 Hazır ol: Bir, iki, üç...
 
 (Silahlar açılır)
 
-V a s i f
+Vasif
 
 (düşər)
 
 Ah!..
 
-İ b l i s
+İblis
 
 (Arifə)
 
@@ -1141,13 +1141,13 @@ Vasif! Eyvah!..
 
 (Cənazə üzərinə qapanıb ağlar)
 
-A r i f
+Arif
 
 (şaşqın)
 
 Nasıl? Vasifmi?!
 
-İ b l i s
+İblis
 
 (acı qəhqəhə ilə)
 
@@ -1155,7 +1155,7 @@ Nasıl? Vasifmi?!
 Eşqi yıllarca əsir etmişdi,
 Sana qurban oluyor, baq, şimdi.
 
-A r i f
+Arif
 
 (Şaşırır, Vasifə yaqlaşır, dəlicəsinə tədqiq edər, son dərəcə həyəcanlı)
 
@@ -1179,7 +1179,7 @@ Of, Arif!
 Biixtiyar silah Arifin əlindən düşər, Vasifə baqıb qorqar, geri çəkilir. İblisi sərsəmcə
 baqışlarla süzüb durur.
 
-İ b l i s
+İblis
 
 (məğrur qəhqəhələrlə)
 
@@ -1195,7 +1195,7 @@ O səfilin qızını məhv etdin.
 Dökülən qanlara həp düşman ikən,
 Oldun öz qardaşının qatili sən.
 
-A r i f
+Arif
 
 (çılğın)
 
@@ -1203,13 +1203,13 @@ Ah, bu sözlər bəni həp qəhr ediyor!
 
 Bu sırada həzin və rəqsavər bir musiqi səsi eşidilir və günəş batmağa başlar.
 
-İ b l i s
+İblis
 
 Dinlə! Bir baq, şu həzin səs nə diyor!
 
 Ağaclar arasında bir taqım iskeletlər çıqar, kəfənpuş olduqları halda süzülərək, qıvrılaraq rəqs edərlər. Arif pək az sürən rəqsi seyr ilə, qorqunc baqışlar, məcnunanə və şaşqın qəhqəhələrlə ölülər arasında dolaşıb durur. Kənardan kəndinə doğru gəlib, geri çəkilən Xavərin xəyalını görüncə acı bir fəryad ilə.
 
-A r i f
+Arif
 
 Eyvah, ölülər rəqs ediyor, iştə, fəlakət!
 Vasif belə, Xavər belə rəqs etmədə... heyrət!
@@ -1218,7 +1218,7 @@ Həp rəqs edərək qeyb oluyor, seyr edin, iştə!..
 
 Musiqi susar, rəqs bitər, ölülər səhnəyi tərk edər.
 
-İ b l i s
+İblis
 
 (şiddətli və istehzalı qəhqəhələrlə)
 
@@ -1240,30 +1240,30 @@ R ə’ n a
 
 Artıq yetişir... Söyləmə, İblis!
 
-Ü m u m
+Ümum
 
 (coşqun, İblisə)
 
 Sənsin bu cinayətlərə bais.
 
-B i r i n c i h a y d u t
+Birinci haydut
 
 Səndəndir, əvət, cümlə xəyanət.
 
-Ü m u m
+Ümum
 
 Lə’nət sana... Lə’nət, sana lə’nət!
 
-İ k i n c i h a y d u t
+İkinci haydut
 
 Ah, şimdi cəza bulmalı İblis!
 
-Ü m u m
+Ümum
 
 Qəhr olmalı, məhv olmalı İblis!
 Hər tərəfdən hücum etmək istərlər.
 
-İ b l i s
+İblis
 
 (gah istehzalı və məğrur, gah çılğın və qorqunc qəhqəhələrlə)
 

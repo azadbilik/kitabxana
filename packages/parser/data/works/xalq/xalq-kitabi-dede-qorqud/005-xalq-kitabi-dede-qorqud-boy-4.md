@@ -433,7 +433,7 @@ Təkür alındı, kafir qaçdı. Dərələrdə kafirə qırğun girdi. On beş b
 Qazan, oğlı üzərinə gəldi. Endi, əlin çözdi. Quca-quca ata ilə oğul görüşdi.
 Üç yüz yigit Oğuzdan şəhid oldı. Qazan oğlancuğm qurtardı, gerü döndi. öəza mübarək oldı. Oğuz bəgləri toyum oldı.
 Ağca qala Sürməlüyə gəlüb, Qazan qırq otaq dikdirdi. Yedi gün yedi gecə yemə-içmə oldı. Qırq evli qulla qırq ca-
-§ S e h -
+§ Seh -
 
 riyə oğlı başına çevirdi, azad eylədi. Cılasun ərənlərə qara ölkə verdi, cübbə-çuqa verdi.
 Dədəm Qorqut gəlübən şadlıq çaldı. Bu oğuznaməyi düzdi-qoşdı.

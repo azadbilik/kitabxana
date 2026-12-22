@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Ərəb zevqinə uyğun süslü bir salon... Qarşıda, sağda və solda birər qapı və bir qaç pəncərə... İblis xidmətçi ərəb qiyafətində ötəyi-bəriyi düzəltir.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (qarşıdakı qapıdan gələrək)
 
@@ -22,24 +22,24 @@ Bana baq, durma, əzizim, çabuq ol,
 Durma get, haydı, imamı ara-bul.
 Söylə gəlsin də nikah qıymaq için.
 
-İ b l i s
+İblis
 
 Baş çavuş zənn edərim getdi dəmin.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Pək gözəl, gəlsə, həmən söylə bana.
 
-İ b l i s
+İblis
 
 Söylərim, lakin əmin ol, Rə’na,
 Bir qadar göstərəcək istiğna.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Nə vəzifən, deyil aid bu sana.
 
-İ b l i s
+İblis
 
 Əmrə borcumdur itaət, heyfa,
 Onu məcbur edəməzsin, zira
@@ -48,7 +48,7 @@ Böylə bir cəbri hökumət duysa,
 Çünki var başqa günahın da sənin,
 Orduya, devlətə çıqdın xain.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (mütərəddid, diplomatca bir təbəssümlə)
 
@@ -57,44 +57,44 @@ Sən vəkil ol, nə dilərsən, onu yap!
 
 (gəldiyi qapıdan çıqar)
 
-İ b l i s
+İblis
 
 (məğrur qəhqəhə ilə, yalnız)
 
 Əvət, İblis, o böyük sənətkar
 Həm yapar, həm də yıqar, qüdrəti var.
 
-Bu sırada V a s i f ilə küçük zabit sağ qapıdan daxil olur, ətrafı süzməyə başlarlar.
+Bu sırada Vasif ilə küçük zabit sağ qapıdan daxil olur, ətrafı süzməyə başlarlar.
 
 Bu cəsarət nə demək? Ey, bana baq!
 
-V a s i f
+Vasif
 
 (istehzalı qəhqəhə ilə)
 
 Bir oteldir deyə sandıq bu qonaq.
 
-İ b l i s
+İblis
 
 Əcəba!? Sahibi kimdir otelin?
 
-V a s i f
+Vasif
 
 Bir ərəbdir, adı da İbn Yəmin.
 
-İ b l i s
+İblis
 
 (qızğın)
 
 Sayğısızlıq yetişir, haydı, gedin!
 
-V a s i f
+Vasif
 
 (silah çəkərək)
 
 Şımarıq abdala baq, dur! Nə dedin?
 
-K ü ç ü k z a b i t
+Küçük zabit
 
 (mane olur)
 
@@ -104,24 +104,24 @@ Vasif! Allahı sevərsən də bıraq!
 
 Dur, təlaş etmə, əzizim...
 
-V a s i f
+Vasif
 
 Alçaq!
 Nerdə Rə’na, onu göstər!
 
-İ b l i s
+İblis
 
 (istehzalı təbəssümlə)
 
 Nə demək!
 Varıyor İbn Yəminə o mələk.
 
-V a s i f
+Vasif
 
 Onu qandırmış o xain, lakin
 Bən sağ olduqca bu iş namümkün!
 
-K ü ç ü k z a b i t
+Küçük zabit
 
 (mülayim)
 
@@ -131,12 +131,12 @@ Arqadaş, gərçi o sərsəm məğrur,
 
 Qızın ən sevgili məşuqu budur.
 
-İ b l i s
+İblis
 
 Ah, ayaq səsləri var, tez çəkilin,
 Çəkilin, sonra, bir az sonra gəlin.
 
-V a s i f
+Vasif
 
 (arqadaşına, xüsusi)
 
@@ -145,14 +145,14 @@ Azacıq sonra misafir gəliriz,
 Şu hərif çünki yaqın dostumdur,
 Bəlkə bir rənglə iş həll olunur.
 
-K ü ç ü k z a b i t
+Küçük zabit
 
 (çıqarkən İblisə)
 
 Şimdi var bir sana ümmid ancaq,
 Çarə bul, yoqsa o qız məhv olacaq.
 
-İ b l i s
+İblis
 
 (məğrur qəhqəhə ilə, yalnız)
 
@@ -166,7 +166,7 @@ R ə’ n a
 Bu ziyafət nə demək, söylə niçin,
 Sana hiç açmadımı İbn Yəmin?
 
-İ b l i s
+İblis
 
 (yarımqəhqəhə ilə)
 
@@ -196,51 +196,51 @@ Hiç məraq etmə, duyar, şimdi duyar,
 
 Gəldiyi qapıdan çıqar. Bu sırada Arif fəsli olaraq, yüzünü gözəlcə təraş etdirmiş olduğu halda, sağ qapıdan girər. Rə’nanın qapıyı qapayıb getdiyini görüncə büsbütün şaşırır.
 
-İ b l i s
+İblis
 
 Bana baq, hey səni sərsəm, budala!
 Bu cəsarət sana nerdən əcəba?
 
-A r i f
+Arif
 
 (Rə’na çıqdığı qapıya işarətlə)
 
 Ondan, ah, iştə o dilbər qızdan,
 Şimdi burdan süzülən yıldızdan.
 
-İ b l i s
+İblis
 
 Söylə, dərdin nədir, aydın söylə!
 
-A r i f
+Arif
 
 Mərhəmət qıl da, aman, lütf eylə,
 Söylə Rə’nayə ki, Arif gəlmiş.
 
-İ b l i s
+İblis
 
 Anladım dərdini, lakin bu zor iş...
 Ona nail olur ancaq onlar
 Ki, avuclar dolusu altını var.
 
-A r i f
+Arif
 
 Bəndə yoq altın, əzizim, zira
 Uymamış sərvətə könlüm əsla.
 
-İ b l i s
+İblis
 
 (yarımqəhqəhə ilə)
 
 Altının yoqsa silahın var ya,
 Bəni öldür də qavuş sonra ona.
 
-A r i f
+Arif
 
 Yoq, silahım da yoq, insaf eylə,
 Sanma vəhşi bəni sən bir öylə.
 
-İ b l i s
+İblis
 
 (mə’nalı bir qəhqəhə ilə)
 
@@ -253,63 +253,63 @@ Qüvvətə, altına tabe dünya.
 
 Nəyə daldın, niçin oldun mə’yus?
 
-A r i f
+Arif
 
 Çünki yoq bir şeyim, əfsus, əfsus!
 
-İ b l i s
+İblis
 
 Bir şeyin yoqsa da könlün var ya,
 Bana ver könlünü...
 
-A r i f
+Arif
 
 Əsla, əsla!..
 Bunu hiç umma, saqın Arifdən,
 Vermişim könlümü yalnız ona bən.
 
-İ b l i s
+İblis
 
 (ətrafa)
 
 İştə Şərqin mütərəddid cocuğu!
 Şaşqın, abdal, əsəbi yavrucuğu!
 
-A r i f
+Arif
 
 (masa üzərindəki şərab qədəhini yaqalar)
 
 Ah, aman! Bir içim olsun, bana su!
 
-İ b l i s
+İblis
 
 (sürahiyi alıb qədəhi raqı ilə doldurur)
 
 Al, iç!
 
-A r i f
+Arif
 
 (yarıya qədər içər. Yüz-gözünü bürüşdürür)
 
 Eyvah, nə dəhşət, yahu!
 Su deyil, səmli bir atəşdir bu.
 
-İ b l i s
+İblis
 
 (başqa bir şüşədən böyük bir qədəh dolusu ərğəvani şərab verir)
 
 Bu fəqət tatlıdır, al iç!
 
-A r i f
+Arif
 
 Nədir o?
 
-İ b l i s
+İblis
 
 İç də baq, sonra duyarsın nə imiş,
 Ən gözəl töhfə, keşiş göndərmiş...
 
-A r i f
+Arif
 
 (bir qədər içər, qədəhi məmnun və nəş’əli bir baqışla süzərək)
 
@@ -319,11 +319,11 @@ Ah əvət, sanki şəfəq dalğalı nur...
 
 Şimdi Rə’nayı çağırsan nə olur?
 
-İ b l i s
+İblis
 
 Onu sən pəkmi sevərsin?
 
-A r i f
+Arif
 
 (cibindən bir cığara çıqarır)
 
@@ -334,13 +334,13 @@ Sızlayan könlümə atəş vurma!
 
 Ta çocuqkən seviyordum onu bən.
 
-İ b l i s
+İblis
 
 (qapıya işarətlə)
 
 Gəliyor iştə o gülqönçə dəhən.
 
-A r i f
+Arif
 
 Ah aman, halı nasıl hüznavər,
 Gözlərindən saçılır şimşəklər.
@@ -351,11 +351,11 @@ R ə’ n a
 
 Arif, Arif! Nə için gəldin sən?
 
-A r i f
+Arif
 
 Sorma bəndən, onu sor qəlbindən.
 
-İ b l i s
+İblis
 
 Şu kağızlar nə içindir, yavrum?
 
@@ -363,7 +363,7 @@ R ə’ n a
 
 Onu bunlar edəcəkdir məhkum.
 
-A r i f
+Arif
 
 Əcəba, kimdir o xain, miskin?
 
@@ -371,7 +371,7 @@ R ə’ n a
 
 Səncə pək bəlli hərif: İbn Yəmin.
 
-A r i f
+Arif
 
 (kağızları göz ucilə süzərək)
 
@@ -384,7 +384,7 @@ Bəni qandırdı da sandım o dəni,
 Bulur əlbət babamın qatilini,
 Sonra baqdım ki, o bir başqa səfil!..
 
-A r i f
+Arif
 
 (ətrafa)
 
@@ -402,11 +402,11 @@ R ə’ n a
 
 Hələ səbr et baqalım bir bu nə der.
 
-İ b l i s
+İblis
 
 Ver, əvət, ver, o nə lazımsa yapar.
 
-A r i f
+Arif
 
 Bana ver, şimdi o azğın canavar,
 Bulur əlbəttə cəza, qurtulamaz.
@@ -419,7 +419,7 @@ R ə’ n a
 
 Ah, lakin o hərif pək qurnaz...
 
-İ b l i s
+İblis
 
 Hiç təlaş etmə, quzum, dinlə bəni,
 İki bildik soruyorlardı səni...
@@ -430,7 +430,7 @@ R ə’ n a
 
 Kimdi onlar?
 
-İ b l i s
+İblis
 
 Biri olduqca yigit,
 Vasif ismində gözəl bir zabit.
@@ -441,22 +441,22 @@ R ə’ n a
 
 Ah, gerçəkmi bu söz?
 
-İ b l i s
+İblis
 
 Pək gerçək,
 Bana söz verdi, əmin ol, gələcək.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (daxil olur, İblisə)
 
 Əcəba sevgili Rə’na nə diyor?
 
-İ b l i s
+İblis
 
 Bəyim, izhari-məsərrət ediyor.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (İblisin omuzunu oqşayaraq)
 
@@ -469,7 +469,7 @@ R ə’ n a
 Xəstəyə baqmaq için gəlmiş ikən,
 Bir ziyafətdə bulunmaq nə tuhaf!
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Yoqmudur səndə, gülüm, hiç insaf!?
 Yaralı əskərə baqmaqsa məram,
@@ -484,7 +484,7 @@ R ə’ n a
 Ah, təmin ediyordun da bəni;
 Bulacaqdın babamın qatilini.
 
-İ b l i s
+İblis
 
 O da mümkün, o da mümkün, Rə’na!
 Bir düşün, bən nə dedim şimdi sana?
@@ -493,13 +493,13 @@ Həp sevin, gül, mələyim, çünki bu gün
 
 (mə’nalı qəhqəhə)
 
-Ç a v u ş
+Çavuş
 
 (daxil olur)
 
 Gəliyor iştə misafirlərimiz.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (Rə’nayə)
 
@@ -507,7 +507,7 @@ Get, gülüm, sonra məhəbbət edəriz.
 
 (Misafirləri qarşılamaq için qarşıki qapıdan çıqar).
 
-İ b l i s
+İblis
 
 (Rə’nayə)
 
@@ -516,9 +516,9 @@ Hiç məraq etmə, əmin ol, o bənim
 Durma get, bəklə də fürsət dəmini,
 Bəlkə rö’yadə görür bir də səni.
 
-İstehzalı qəhqəhə... Rə’na sağ qapıdan çıqar. İbn Yəmin ilə bərabər V a s i f , arqadaşı və iki-üç zabit daxil olurlar.
+İstehzalı qəhqəhə... Rə’na sağ qapıdan çıqar. İbn Yəmin ilə bərabər Vasif , arqadaşı və iki-üç zabit daxil olurlar.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (öndə olaraq tatlı qəhqəhələrlə)
 
@@ -530,14 +530,14 @@ Bir arqadaşımdır iştə Vasif,
 Aylarca əgərçi ayrı düşdük,
 Qismət bu, yenə bu gün görüşdük.
 
-V a s i f
+Vasif
 
 (İbn Yəminə)
 
 Xoşbaxt olaraq ziyarətindən
 Könlüm nə qədər sevindi, bilsən!
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (misafirlərə)
 
@@ -546,74 +546,74 @@ Gördümsə beş-on sevimli sima,
 Vasif, şu könüllü, şanlı zabit
 Bir yıldıza bənziyordu sabit.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Dünyayı saran şu qanlı qavğa
 Bir xeyli yigitlər etdi peyda;
 Yoq şübhə, bu dürlü nevcavanlar
 Olduqca dəyərli qəhrəmanlar.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Qavğada qolay müvəffəq olmaq,
 Tale və cəsarət olsun ancaq.
 
 Otururlar.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 (yarımsərxoş, İbn Yəminə)
 
 Yahu, bu nasıl dügün, ziyafət!?
 Məscidmi bu, ya ki, bəzmi-işrət?
 
-İ k i n c i z a b i t
+İkinci zabit
 
 Gerçək, bu nə? Oynayıb çalan yoq,
 Bir nəş’ələnib də zevq alan yoq.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Dur, həp olur, onsuz olmaz əlbət,
 İsmarlamışım, gəlir bu saət.
 
-Ç a v u ş
+Çavuş
 
 (gəlir, əskərcə təmənna edər)
 
 Rəqqasələr əmrə müntəzirdir.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Gəlsinlər, əvət, həmən xəbər ver.
 
 Çavuş çıqar
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Gəlsinlər, əvət, dəyişsin əhval,
 Gülsün azacıq pəriyi-amal.
 
-İ k i n c i z a b i t
+İkinci zabit
 
 Tam beş sənədir ki, rahib olduq,
 Ciddiyyət içində həp boğulduq.
 
 Rəqqasələr daxil olur
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (çalğıçılara)
 
 Çal, haydı çal, etmə fevti-fürsət!
 Çal, durma, sənindir iştə nevbət.
 
-B i r i n c i z a b i t
+Birinci zabit
 
 Çal, sızlayıb inləsin o tellər,
 Çırpınsın onunla həp könüllər.
 
-İ k i n c i z a b i t
+İkinci zabit
 
 Çal, məclisə zevqü nəş’ə gəlsin,
 Çal, ta ölülər də rəqsə gəlsin.
@@ -642,9 +642,9 @@ Bir gün gəlir, əldən çıqar zevqi-xərabat.
 Al nəş’ə hər şeydən, əvət, qəflət nə lazım,
 Bir gün gəlir, əldən düşər peymanə heyhat!..
 
-Rəqs bitmək üzrə ikən A r i f l ə bərabər əli silahlı iki k a n u n n ə f ə r i daxil olur.
+Rəqs bitmək üzrə ikən Ariflə bərabər əli silahlı iki kanun nəfəri daxil olur.
 
-B i r i n c i k a n u n
+Birinci kanun
 
 (kəskin və amiranə bir tevr ilə rəqqasələrə)
 
@@ -652,37 +652,37 @@ Sakit, dağılın!..
 
 Musiqi susar, rəqqasələr ikişər, üçər salonu tərk edərlər.
 
-İ b n Y ə m i n
+İbn Yəmin
 
 (heyrətlə, kanunlara)
 
 Nədir bu rəftar?
 
-A r i f
+Arif
 
 (İbn Yəmini göstərir)
 
 Tam kəndisi, iştə! Ah, qəddar!
 
-İ b n Y ə m i n
+İbn Yəmin
 
 Lakin çəkilirmi bu həqarət?
 
 (Silah çəkmək istər).
 
-B i r i n c i k a n u n
+Birinci kanun
 
 Həp nafilə bunca qeyzü hiddət,
 Əl’an səni istiyor hökumət,
 Gəl!..
 
-A r i f
+Arif
 
 Bəllidir etdiyin xəyanət.
 
 İbn Yəmini alıb götürürlər, Ariflə misafirlər də bərabər çıqar.
 
-V a s i f
+Vasif
 (ən arqada qalır, küçük zabitə)
 
 Baq, şimdi də fevt edilsə fürsət,
@@ -706,13 +706,13 @@ Vasif! Gedəlim...
 Fəqət bu müşkil,
 Heyhat, bulunmadıqca qatil...
 
-V a s i f
+Vasif
 
 (sözünü kəsərək)
 
 Sən gəl, bulunur o bir gün əlbət.
 
-İ b l i s
+İblis
 
 (gəlir)
 
@@ -722,63 +722,63 @@ R ə’ n a
 
 Lakin babam!..
 
-V a s i f
+Vasif
 
 Ah, gəl, aman gəl!
 
 Çıqarlar.
 
-İ b l i s
+İblis
 
 Get, get, daha durma, artar əngəl.
 
-A r i f
+Arif
 
 (daxil olur, son dərəcə məmnun)
 
 Xain yaqalandı ən nihayət.
 
-İ b l i s
+İblis
 
 (yarımqəhqəhə ilə)
 
 Eşq olsun, əvət, böyük məharət!
 
-A r i f
+Arif
 
 Rə’na hanı? Söylə gəlsin!
 
-İ b l i s
+İblis
 
 Əfsus,
 Bir zabitə uydu getdi...
 
-A r i f
+Arif
 
 (çılğın)
 
 Ah, sus!
 
-İ b l i s
+İblis
 
 (əlilə onun omuzunu oqşar)
 
 Yahu! Bana baq, şaşırma əsla,
 Rə’na, o mələk əlində hala...
 
-A r i f
+Arif
 
 (böyük bir təlaş ilə)
 
 Bir söylə, nə səmtə getdi onlar?
 
-İ b l i s
+İblis
 
 (qapıdan onlar getdiyi tərəfi göstərir)
 
 Baq, qarşıda iştə xurmalıq var...
 
-A r i f
+Arif
 
 (sözünü kəsərək)
 
@@ -786,7 +786,7 @@ Bildim, yetişir, o bəlli bir yol.
 
 (Dərhal dışarı fırlar)
 
-İ b l i s
+İblis
 
 Get, durma!
 

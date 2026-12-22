@@ -106,7 +106,7 @@ Kənanda gər olsaydın ey şux-dilara sən,
 
 ey şux-dilara sən.
 
-**Qurban**. N i y a z, mən ölüm, bircə qulaq ver... Oxay, az qalır adamın canını alsın. Qoy görüm o kİmdir. Belə insan səsi olmaz. (Yüyürür dala.)
+**Qurban**. Niyaz, mən ölüm, bircə qulaq ver... Oxay, az qalır adamın canını alsın. Qoy görüm o kİmdir. Belə insan səsi olmaz. (Yüyürür dala.)
 
 **Niyaz**. A kişi, sarsaq olma, gəl odununu şələlə dalına, itil cəhənnəmə. Oxuyub eləyən nə qayırır.
 

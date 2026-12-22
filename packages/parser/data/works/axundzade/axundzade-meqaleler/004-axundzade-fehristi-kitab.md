@@ -12,7 +12,7 @@ order: 4
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8293&pno=148'
 status: DRAFT
 ---
-İnsan təbiətində iki ümdə xasiyyət qoyulubdur: biri qəm, biri fərəh; a ğ l a m a q – əlaməti-qəmdir, g ü l m ə k – əlaməti-fərəhdir. Gahi məsaibin vüquu və müfərrihatın süduru və gahi onların təqriri və ya təhriri bu iki haləti, təbiəti-insanda zahir edər. Təqrir və təhrir surətində qəm və fərəhə və giryə və xəndəyə ümdə müəssir vəz’i-hekayətdir. Əksər övqat namərğub vəz’lə zikr olunan müsibətdən adəm mütəəssir olmaz; lakin haman müsibət özgə, pəsəndidə vəz’ ilə nəql olunduqda kəma-yənbəği tə’sir bağışlar; necə ki, naqis və kamil mərsiyəxanların məclisində bu iki keyfiyyəti biz mükərrər müşahidə edirik.
+İnsan təbiətində iki ümdə xasiyyət qoyulubdur: biri qəm, biri fərəh; ağlamaq – əlaməti-qəmdir, gülmək – əlaməti-fərəhdir. Gahi məsaibin vüquu və müfərrihatın süduru və gahi onların təqriri və ya təhriri bu iki haləti, təbiəti-insanda zahir edər. Təqrir və təhrir surətində qəm və fərəhə və giryə və xəndəyə ümdə müəssir vəz’i-hekayətdir. Əksər övqat namərğub vəz’lə zikr olunan müsibətdən adəm mütəəssir olmaz; lakin haman müsibət özgə, pəsəndidə vəz’ ilə nəql olunduqda kəma-yənbəği tə’sir bağışlar; necə ki, naqis və kamil mərsiyəxanların məclisində bu iki keyfiyyəti biz mükərrər müşahidə edirik.
 
 Əgər nəqli-müsibət və ya behcət təbaye və əxlaqi-bəşəriyyəni kəma-filvaqe bəyan etməklə təbiəti-müstəmiə məqbul və müəssir düşdü, haman nəqlin vazeinə və müsənnifinə həkimi-pövşənrəvan və arifi-təbaye-insani deyərlər və naqili-kamilinə süxənguyi-qabil.
 

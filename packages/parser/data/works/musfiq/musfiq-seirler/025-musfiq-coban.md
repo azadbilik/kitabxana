@@ -322,7 +322,7 @@ Hey düşünə-düşünə
 İnlədi qaval yenə!
 -(Bu zaman Mərcan öz dəstəsilə uzaqdan çobanın
 -qavalına dalaraq heyrətlə dinləyir.)'**
-    -M ə r c a n**
+    -Mərcan**
 Bu qavalı çalan kim?
 Kimdir bu şerə hakim?
 Tez ondan xəbər verin,
@@ -342,41 +342,41 @@ Maraqla baxdı, baxdı
 Çobanın göz-qaşına,
 Yamaqlı üst-başına.
 
-M ə r c a n
+Mərcan
 
 Kimdən öyrəndin, çoban,
 Sən bu qaval çalmağı?
 
-    -Ç o b a n**
+    -Çoban**
 
 Mənə öyrətdi dövran
 Dağlara ün salmağı.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Neçin nəğmən qəmlidir,
 Nəşə yox qavalında?
 
-    -Ç o b a n**
+    -Çoban**
 
 Çünki el matəmlidir
 Səbayel mahalında!
 
-    -M ə r c a n**
+    -Mərcan**
 
 Sürünü buraxsana
 Bir an özündən uzaq!
 
-    -Ç o b a n**
+    -Çoban**
 
 Ətrafına baxsana,
 Hər adam bir yalquzaq!
 
-    -M ə r c a n**
+    -Mərcan**
 
 Çoban, kimdir yalquzaq?
 
-    -Ç o b a n**
+    -Çoban**
 
 Xan qızı, yaxın uzaq,
 Olmuş olursa hər kim
@@ -390,7 +390,7 @@ Bir adı var: yalquzaq!
 Mərcan çobana baxdı,
 Çoban Mərcana baxdı.
 
-    -M ə r c a n**
+    -Mərcan**
 
 (yanındakılara)
 Arqadaşlar, siz gedin,
@@ -398,16 +398,16 @@ Bir az məni tərk edin.
 (İkisi qalır)
 Məni tanıyırmısan?
 
-    -Ç o b a n**
+    -Çoban**
 
 Xayır!
 
-    -M ə r c a n**
+    -Mərcan**
 
 Düşün, ey insan,
 Keçmişini eşələ!
 
-    -Ç o b a n**
+    -Çoban**
 
 Bu bir əmək-nafilə!
 Buraxaraq işimi,
@@ -415,17 +415,17 @@ Arasam keçmişimi,
 O kül altından ancaq
 Bir göz də çıxmayacaq.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Eşələ, çıxar, çoban,
 Orda bir od var, çoban.
 Üzümə diqqətlə bax!
 
-    -Ç o b a n**
+    -Çoban**
 
 Mərcan!
 
-    -M ə r c a n**
+    -Mərcan**
 
 Sus ancaq.
 . . . . . . . . . . . . . . . .
@@ -447,34 +447,34 @@ Sürüsünü yamaca
 Buraxaraq, dayanmış
 Üzü mis kimi yanmış.
 
-    -V ə z i r**
+    -Vəzir**
 
 Xan, nişan al çobanı!
 Yerində çıxsın canı!
 
-    -X a n**
+    -Xan**
 
 Yox, canım.
 
-    -V ə z i r**
+    -Vəzir**
 
 Görünür xan,
 Vuramayacağından
 Qorxur…
 
-    -X a n**
+    -Xan**
 
 Vəzir, qorxumu?
 Bu günədək oxumu
 Boş çıxan gördünüzmü?
 
-    -V ə z i r**
+    -Vəzir**
 
 Ay canım, bu da sözmü?
 Hünərlisən gözətlə,
 Öyünməyin nafilə!
 
-    -X a n**
+    -Xan**
 
 Mən atıram, dayanın,
 Oxum dəyməz çobanın
@@ -541,46 +541,46 @@ Bu duyğulu səsinə
 Qoşaraq, gəldi Mərcan,
 Ürəyində həyəcan.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Mana da öyrət, çoban,
 Sən bu qaval çalmağı.
 Mana da öyrət, çoban,
 Dağlara ün salmağı.
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Xan daha gözəl bilir
 Incə-incə çalmağı.
 Xan daha gözəl bilir
 Dağlara ün salmağı.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Dəmirdaş, buraq, buraq!
 Kinayəni ataraq,
 Bir az da məni dinlə,
 Səni sevəni dinlə!
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Sən xan qızı, mən çoban!
 Nə çıxar boş xəyaldan?
 
-    -M ə r c a n**
+    -Mərcan**
 
 Xəyal deyil, həqiqət!..
 Mərcan sənindir fəqət.
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Yox, Mərcan, ola bilməz,
 Bu bir dərd ki, çəkilməz!
-M ə r c a n
+Mərcan
 Onu bil ki, sevməsən,
 Öləcəksən yəqin sən!
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Səni xan mana verməz,
 Yoxsul çobana verməz!
@@ -589,14 +589,14 @@ Bir də deyirlər ki, xan,
 Doğru xəbər verərsə,
 Sahib olacaq sizə.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Qoy deyim: xallarım bu!
 Yetər, sıxma ruhumu.
 Ürəyini aç mana,
 Xəstəyəm, əlac mana!
     -
-D ə m i r d a ş**
+Dəmirdaş**
 
 Söylə "möhtərəm" atan,
 Bizim "ədalətli" xan
@@ -605,11 +605,11 @@ Yenə neçin qudurmuş?
 Qaçırmışdır bir qızı,
 Yetim bir günahsızı?
 
-    -M ə r c a n
+    -Mərcan
     -
 Mən neyləyim?
     -
-D ə m i r d a ş**
+Dəmirdaş**
 
 Sən heç nə!
 Qulaq as mən deyənə,
@@ -624,23 +624,23 @@ Dillərin əzbərisən.
 Bu şərtlə sevərəm mən:
 Çıxmasan dediyimdən.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Yox, sözündən çıxmaram,
 Ürəyini sıxmaram,
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Desəm atanı öldür!
 Ağlayan xalqı güldür.
 Edərsənmi?
 
-    -M ə r c a n**
+    -Mərcan**
 
 Edərəm,
 Ölümə də gedərəm!
 
-    -D ə m i r d a ş
+    -Dəmirdaş
     -
 Yox, hələ öldürmə, yox!
 Xanın ölməsi ən çox
@@ -649,7 +649,7 @@ Xalqa gətirər ziyan;
 Lakin dediklərim, bax,
 Yanında qalsın ancaq!
 
-    -M ə r c a n**
+    -Mərcan**
 
 Yazıq ki, bu yaxında,
 Bu ayın axırında
@@ -658,7 +658,7 @@ Bu mehriban dağ-dərə,
 Ah, bu səfalı yaylaq
 Yenə sizə qalacaq!
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Yalnız bu dağ-dərə yox,
 Bu gözəl mənzərə yox,
@@ -830,26 +830,26 @@ Yenə fikrindən dönür:
 "Əvvəl üsyan, sonra qız,
 Xanlığı yıxmalıyız!.."
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Səni bir xan istəsə,
 Xalını tapıb, desə,
 Ona gedərsənmi sən?
 
-    -M ə r c a n**
+    -Mərcan**
 
 Bir dəfə dedim ki, mən
 Səndən başqa bir kəcə
 Getməm başım kəsilsə!
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Səni bütün saraylar,
 Əyləncələr haraylar.
 Oralar başqa aləm,
 Olacaqsan baş hərəm.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Anam da bir hərəmdir,
 Fəqət yediyi qəmdir.
@@ -878,7 +878,7 @@ Hər baxış bir xəyanət.
 İnsanlar alçaq, dəni,
 Tez burdan qaçır məni!
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Burdan qurtarmaqla sən,
 Sarayın pəncəsindən
@@ -888,13 +888,13 @@ Xanlığı yıxmalıyız
 Ağ günə çıxmalıyız.
 . . . . . . . . . . . . . . .. . . .. . .
 
-    -M ə r c a n**
+    -Mərcan**
 
 Dəmirdaş, yarın səhər
 Elçilər gələcəklər.
 Sən də yarın gedərsən.
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Çocuq deyilsən ki, sən.
 Səni xan mana verməz,
@@ -966,12 +966,12 @@ Xan bağında gizlicə
 Mərcan ilə Dəmirdaş
 Danışır yavaş-yavaş,
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Dün gecə cəbbəxana
 Dağıdıldı dörd yana.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Bilir bu sirri dərban,
 Açmayır qorxusundan.
@@ -979,14 +979,14 @@ Gizlicə onu gördüm,
 Qolbaqlarımı verdim
 Qızına, susdu dərban.
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Sağ ol, sevgili Mərcan!
 Kəndlər üç günə qədər
 Hücuma keçəcəklər.
 Xanın keyfi necədir?
 
-    -M ə r c a n**
+    -Mərcan**
 
 Sənin "istəyincədir".
 Daim eyşü-işrət;
@@ -995,7 +995,7 @@ Xalqın dərdinə qalmaz,
 Sərxoşluqdan baş almaz.
 Elçilikdən nə çıxdı?
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Bütün əfsanə çıxdı.
 Budur, baxta inanan,
@@ -1035,11 +1035,11 @@ Iki ürək döyünür.
 Toranlaşır batan ay.
 Uyquda sərxoş saray.
 
-    -M ə r c a n**
+    -Mərcan**
 
 Səhər üsyanmı?
 
-    -D ə m i r d a ş**
+    -Dəmirdaş**
 
 Üsyan!
 Ayağa qalxmış hər yan.

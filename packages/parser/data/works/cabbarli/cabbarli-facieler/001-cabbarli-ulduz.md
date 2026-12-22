@@ -17,17 +17,17 @@ status: DRAFT
 
 ## İştirak edən şəxslər
 
-R a m i z
-U l d u z
-X a l i d
-H a r i s
-Ə b d ü r r ə h m a n
-Ş ə m s ə
-Ş ü e y b
-İz z ə t p a ş a
+Ramiz
+Ulduz
+Xalid
+Haris
+Əbdürrəhman
+Şəmsə
+Şüeyb
+İzzət paşa
 S ə n u si
-Ə n v ə r
-C in n e r
-Y a v ə r
-B i r n ə f ə r z a b i t
+Ənvər
+Cin ner
+Yavər
+Bir nəfər zabit
 Ərəb

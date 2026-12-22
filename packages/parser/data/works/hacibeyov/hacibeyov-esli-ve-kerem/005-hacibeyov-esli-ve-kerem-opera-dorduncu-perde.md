@@ -15,9 +15,9 @@ status: DRAFT
 ---
 BİRİNCİ ŞƏKİL
 
-H ə l ə b şəhərinin bazarında vaqe olur. Axşam çağıdır, sağ tərəfdə sair evlər var. Sol tərəfdə K e ş i ş və Ə s l i olan ikimərtəbə və balkonlu ev vardır. Ortada çeşmə qurulub, altı nəfər qız su doldurmaqla məşğuldurlar, evlərin içindən işıq gəlir. Qızlar su doldururlar və oxuyurlar.
+Hələb şəhərinin bazarında vaqe olur. Axşam çağıdır, sağ tərəfdə sair evlər var. Sol tərəfdə Keşiş və Əsli olan ikimərtəbə və balkonlu ev vardır. Ortada çeşmə qurulub, altı nəfər qız su doldurmaqla məşğuldurlar, evlərin içindən işıq gəlir. Qızlar su doldururlar və oxuyurlar.
 
-(M u s i q i)
+(Musiqi)
 
 Qızlar--
 
@@ -26,7 +26,7 @@ Tez ol, tez ol, qızlar, qaranlıq damdı. (2 dəfə)
 Hər kim istər kim, dərdi az olsun, (2 dəfə)
 Getməsin ərə, evdə qız qalsın. (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Axşam oldu hey … obalar yatdı, (2 dəfə)
 Qaranlıq çökdü, ay da həm batdı; (2 dəfə)
@@ -34,153 +34,153 @@ Arvad olanın dərdi çoxdur, (2 dəfə)
 Amma qızların heç dərdi yoxdur. (2 dəfə)
 Amma qızların heç dərdi yoxdur. (2 dəfə)
 
-Bu halda K ə r ə m ilə S o f i sağ tərəfdən nümayan olurlar, qızlar onları görüb qorxan kimi olurlar.
+Bu halda Kərəmilə Sofi sağ tərəfdən nümayan olurlar, qızlar onları görüb qorxan kimi olurlar.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Ey Hələbin gözəlləri,
 Altı qızlar, altı qızlar!
 Bulaqdan su süzənləri,
 Altı qızlar, altı qızlar!
 
-(M u s i q i)
+(Musiqi)
 
 Keşiş bunda gəlib durar,
 Xan Əslimi deyər, vurar,
 Dərdli Kərəm sizdən sorar,
 Altı qızlar, altı qızlar!
 
-Q ı z la r d a n b i r i--Siz kimsiniz və bizlərdən nə istəyirsiniz?
+Qızlardanbiri--Siz kimsiniz və bizlərdən nə istəyirsiniz?
 S o f I--Ey gözəl qızlar, sizin bu şəhərə bir keşiş gəlib, öz qızı ilə olur, söyləyin bizə, allah eşqinə, o keşiş harada olur?
-Q ı z l a r d a n b i r i--Bildim hansı keşişdir, bax, o keşiş bu evdə olur, bu evdə. (Qızlar gedirlər).
+Qızlardanbiri--Bildim hansı keşişdir, bax, o keşiş bu evdə olur, bu evdə. (Qızlar gedirlər).
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m (sevinib)--
+Kərəm (sevinib)--
 
 Gəzib-gəzib şəhərləri, kəndləri,
 Axır gəlib sənə yetişdim, Əsli!
 Unutmuşam cəfaları, dərdləri,
 Axır gəlib sənə yetişdim, Əsli!
 
-(M u s i q i)
+(Musiqi)
 
 Haqq aşiqi söylədilər adıma,
 Yetişmədi bir kəs mənim dadıma.
 Keçən günlər düşdü mənim yadıma,
 Axır gəlib sənə yetişdim, Əsli!
 
-(M u s i q i)
+(Musiqi)
 
 Şah oğluyam, dönmüşəm mən gədayə,
 Çıx gəl bəri, verək səda-sədayə,
 Dərdli Kərəm desin şükür xudayə,
 Axır gəlib sənə yetişdim, Əsli!
 
-Bu halda balkona açılan qapılar taybatay açılıb, Ə s l i hövlnak bir surətdə balkona çıxır və aşağı baxıb deyir:
+Bu halda balkona açılan qapılar taybatay açılıb, Əsli hövlnak bir surətdə balkona çıxır və aşağı baxıb deyir:
 
-Ə s l i--Kərəm!!!
-K ə r ə m--Can Əsli!
+Əsli--Kərəm!!!
+Kərəm--Can Əsli!
 
-Ə s l i bihuş kimi olur.
+Əsli bihuş kimi olur.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Gəzib-gəzib şəhərləri, kəndləri,
 Axır gəlib sənə yetişdim, Əsli!
 Unutmuşam cəfaları, dərdləri,
 Axır gəlib sənə yetişdim, Əsli!
 
-(M u s i q i)
+(Musiqi)
 
-Ə s l i--
+Əsli--
 
 Dustaq kimi gəlib qalıb bu evdə,
 Söylər idim: Kərəm, Kərəm, Kərəm, gəl!
 Bilməz idim çarə nədir bu dərdə,
 Söylər idim: Kərəm, Kərəm, Kərəm, gəl!
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Ağlar qoyub ata ilə ananı,
 İncitmişəm hər bir canı yananı.
 Ötürmüşəm Məcnunu və Sənanı,
 Axır gəlib sənə yetişdim, Əsli!
 
-(M u s i q i)
+(Musiqi)
 
-Ə s l i--
+Əsli--
 
 Keşiş babam məni döyüb söyəndə,
 Qaçar ikən o kənddən bu kəndə,
 Ahu kimi düşüb qalıb kəmənddə,
 Söylər idim: Kərəm, Kərəm, Kərəm, gəl!
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Şah oğluyam, dönmüşəm mən gədayə,
 Çıx gəl bəri, verək səda-sədayə,
 Dərdli Kərəm desin şükür xudayə,
 Axır gəlib sənə yetişdim, Əsli!
 
-(M u s i q i)
+(Musiqi)
 
-Ə s l i--
+Əsli--
 
 Keşiş babam bağlayıbdır hər yanı,
 Yanmaz imiş onun mənə heç canı.
 Gözüm görmür bu işıqlı dünyanı,
 Çıx gəl bəri, Kərəm, Kərəm, Kərəm, gəl!
 
---deyib, ipək nərdivanı aşağı atır, K ə r ə m nərdivana çıxıb, Ə s l i dəxi balkondan bədənini aşağı sallayıb, ikisi bir-biri ilə görüşməkdə ikən k e ş i ş bazardan qayıdır və əhvalatı bu halda görüb qışqırır.
+--deyib, ipək nərdivanı aşağı atır, Kərəm nərdivana çıxıb, Əsli dəxi balkondan bədənini aşağı sallayıb, ikisi bir-biri ilə görüşməkdə ikən keşiş bazardan qayıdır və əhvalatı bu halda görüb qışqırır.
 
-K e s i s--Ay haray!… Evimə oğru gəlibdir, ay haray!… Yığılın buraya?…
+Kesis--Ay haray!… Evimə oğru gəlibdir, ay haray!… Yığılın buraya?…
 
-Bu qışqırığa iki nəfər z ə b t i y y ə gəlib, K ə r ə m i və S o f i n i tuturlar, camaat dəxi evlərindən bayıra çıxıb, əllərində fanus olaraq bu əhvalatı görürlər.
+Bu qışqırığa iki nəfər zəbtiyyə gəlib, Kərəmi və Sofini tuturlar, camaat dəxi evlərindən bayıra çıxıb, əllərində fanus olaraq bu əhvalatı görürlər.
 
-B ə z i l ə r i--Nə olub? Nə olub?
-O b i r i l ə r i--Keşişin evinə oğru-quldur gəlibdir.
+Bəziləri--Nə olub? Nə olub?
+Obiri ləri--Keşişin evinə oğru-quldur gəlibdir.
 
-X a l q kamal-təəccüb ilə K ə rə m ilə S o f i n i n ora burasına tamaşa edir.
+Xalq kamal-təəccüb ilə Kərəmilə Sofinin ora burasına tamaşa edir.
 
-K e ş i ş (kənara çəkilib)--Ax-ax-ax…. Tanıdım, odur, padşahın oğlu Əhməd Mirzədir…. Yenə gəlib məni tapd?, ax!…
+Keşiş (kənara çəkilib)--Ax-ax-ax…. Tanıdım, odur, padşahın oğlu Əhməd Mirzədir…. Yenə gəlib məni tapd?, ax!…
 
-Bu halda Hələb p a ş a s ı daxil olur, yanında iki nəfər z ə b t i y y ə.
+Bu halda Hələb paşası daxil olur, yanında iki nəfər zəbtiyyə.
 
-P a ş a--Bu nə yığıncaqdır burada? Nə olubdur? Geri çəkilin!
+Paşa--Bu nə yığıncaqdır burada? Nə olubdur? Geri çəkilin!
 
-C a m a a t çəkilir.
+Camaat çəkilir.
 
-K e ş i ş--Paşam! Bu iki şəxs mənim evimi yarmaq istərkən gəlib üstə çıxmışam.
-P a ş a (acıqla)--Nakəslər! Bu şəhəri sahibsizmi zənn etdiniz? Nə cürət edib quldurluğa gəlirsiniz? Aparın bunları həbs edin!
-K ə r ə m (əcz ilə)--Paşam, izn ver, bir neçə kəlmə sözüm var.
-P a ş a--Nə sözdür, de görək.
+Keşiş--Paşam! Bu iki şəxs mənim evimi yarmaq istərkən gəlib üstə çıxmışam.
+Paşa (acıqla)--Nakəslər! Bu şəhəri sahibsizmi zənn etdiniz? Nə cürət edib quldurluğa gəlirsiniz? Aparın bunları həbs edin!
+Kərəm (əcz ilə)--Paşam, izn ver, bir neçə kəlmə sözüm var.
+Paşa--Nə sözdür, de görək.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Yazıq ömrüm qərib eldə keçirdim,
 Heç əhvalım bildirən yox, bilən yox!
 Getdi fürsət, əldə ikən qaçırdım,
 Qərib qaldım, güldürən yox, gülən yox!
 
-(M u s i q i)
+(Musiqi)
 
 Əlimdən aldırdım nazlı sonamı,
 Tərk eylədim atamı, həm anamı,
 Deyə-deyə göm-göy etdim sinəmi,
 Xəncər alıb dəldirən yox, dələn yox!
 
-(M u s i q i)
+(Musiqi)
 
 Mən Kərəməm, ah çəkərəm, ağlaram,
 Dərd bilənin ürəyini dağlaram.
@@ -193,16 +193,16 @@ PƏRDƏ
 
 İKİNCİ ŞƏKİL
 
-Hələb paşasının i m a r ə t i n d ə vaqe olur. P a ş a bir taxt üzərində əyləşib, meypuş qəlyan çəkir. Onun qabağında bir neçə q ı z oynayır. Bir qədərdən sonra n ö k ə r daxil olur, qızlar oyunu kəsib, bir kənarda dayanırlar.
+Hələb paşasının imarətində vaqe olur. Paşa bir taxt üzərində əyləşib, meypuş qəlyan çəkir. Onun qabağında bir neçə qız oynayır. Bir qədərdən sonra nökər daxil olur, qızlar oyunu kəsib, bir kənarda dayanırlar.
 
-N ö k ə r--Paşam, bir dəstə camaat hüzurunuza izn istəyir.
-P a ş a--Burax gəlsinlər.
+Nökər--Paşam, bir dəstə camaat hüzurunuza izn istəyir.
+Paşa--Burax gəlsinlər.
 
-C a m a a t və Ş e y x-N u r a n i daxil olurlar.
+Camaat və Şeyx-Nurani daxil olurlar.
 
-(M u s i q i)
+(Musiqi)
 
-C a m a a t (təsnif)--
+Camaat (təsnif)--
 
 Ey paşam, ey paşam,
 Kərəmi et azad.
@@ -211,112 +211,112 @@ Aşiq olub keşiş qızına,
 Aşiq olub keşiş qızına.(2dəfə)
 Ol aşiqdir!
 
-P a ş a (şur ilə)--Əmr olunsun, gedib dünənki məhbusu buraya gətirsinlər.
-Ş e y x-N u r a n i (Osmanlı üstə)
+Paşa (şur ilə)--Əmr olunsun, gedib dünənki məhbusu buraya gətirsinlər.
+Şeyx-Nurani (Osmanlı üstə)
 
 Aşiqə etmə əziyyət, ey paşam,
 Aşiqin üftadədir, üftadədir, üftadədir.
 İstəsə aşiq əgər öz canını,
 Yar üçün qurban edə amadədir.
 
-C a m a a t--
+Camaat--
 
 Aşiq olub keşiş qızına,
 Aşiq olub keşiş qızına. (2dəfə)
 Ol aşiqdir.
 
-Ş e y x (yenə təkrar haman sözlər başqa tərkib musiqi ilə)--
+Şeyx (yenə təkrar haman sözlər başqa tərkib musiqi ilə)--
 
 Kuhkəm nəqşin çəkib, Şirinə vermiş bir fərib,
 Gör nə cahildir, yonar daşdan özünə bir rəqib.
 
-C a m a a t--
+Camaat--
 
 Aşiq olub keşiş qızına,
 Aşiq olub keşiş qızına. (2dəfə)
 Ol aşiqdir.
 
-Oxuyub gedir. K ə r ə m i gətirirlər, əllərində zəncir vardır.
+Oxuyub gedir. Kərəmi gətirirlər, əllərində zəncir vardır.
 
-P a ş a (söz ilə)--Ey şəxs, sən kimsən və nəçisən, söylə!
+Paşa (söz ilə)--Ey şəxs, sən kimsən və nəçisən, söylə!
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Mən Kərəməm, İsfahandır elimiz,
 Ördək uçdu, viran qaldı gölümüz.
 Qoy olsun, necə olur halımız,
 Qurban olsun yar yolunda canımız.
 
-(M u s i q i)
+(Musiqi)
 
 Ayrı düşdüm vətənimdən, elimdən,
 Gör kim, nələr çəkdim eşqin əlindən.
 Hər şəhərdə xəbər aldım gələndən,
 Hələbdədir Əsli,--mənə dedilər,
 
-(M u s i q i)
+(Musiqi)
 
 Dərdimi duyanlar cümlə ağladı,
 Bəylər tutdu qollarımı bağladı,
 Ürəyimi eşq oduna dağladı,
 Burda mənə quldur adı verdilər.
 
-(M u s i q i)
+(Musiqi)
 
 Yandı ciyərciyim döndü büryana,
 Axdı çeşmim yaşı döndü ümmana.
 Gətirdilər məni ulu divana,
 Bağladılar ayağımı, əlimi.
 
-(M u s i q i)
+(Musiqi)
 
 Dərdli Kərəm qoydu başın qəzaya,
 Yar ilə getmədi xəlvət odaya.
 Çox şükürlər olsun bari-xudaya,
 Kəsmədilər ağzımdakı dilimi.
 
-P a ş a--Ey oğlan, sən keşişin qızına aşiqsən və adın Aşiq Kərəmdir. Özün də İsfahan padşahının oğlusan, öylədirmi?
-K ə r ə m--Öylədir, paşam.
-P a ş a--Əmr olunsun, keşiş və qızı buraya gəlsinlər. (Nökər gedir). Açın Kərəmin əlin. (Açırlar). Aşiq Kərəm, sən gəl keşiş qızından əl çək, mən sənə bu şəhərdə hansı gözəli desən alaram.
-K ə r ə m--Paşam, bizim öz vilayətimizdə gözəllər çox idi, lakin mən ürək sevəni istirəm, başqa məramım yoxdur.
-P a ş a--Ya istərsən gəl səni vətənə göndərim get.
-K ə r ə m--Vətən mənə Əslidən əziz olsaydı, onu buraxıb bunun dalınca düşməzdim.
+Paşa--Ey oğlan, sən keşişin qızına aşiqsən və adın Aşiq Kərəmdir. Özün də İsfahan padşahının oğlusan, öylədirmi?
+Kərəm--Öylədir, paşam.
+Paşa--Əmr olunsun, keşiş və qızı buraya gəlsinlər. (Nökər gedir). Açın Kərəmin əlin. (Açırlar). Aşiq Kərəm, sən gəl keşiş qızından əl çək, mən sənə bu şəhərdə hansı gözəli desən alaram.
+Kərəm--Paşam, bizim öz vilayətimizdə gözəllər çox idi, lakin mən ürək sevəni istirəm, başqa məramım yoxdur.
+Paşa--Ya istərsən gəl səni vətənə göndərim get.
+Kərəm--Vətən mənə Əslidən əziz olsaydı, onu buraxıb bunun dalınca düşməzdim.
 
-Bu halda k e ş i ş və Ə s l i daxil olurlar. Ə s l i və K ə r ə m bir-birini görcək bihuş olurlar.
+Bu halda keşiş və Əsli daxil olurlar. Əsli və Kərəm bir-birini görcək bihuş olurlar.
 
-P a ş a--Keşiş, bu oğlan quldur deyilmiş, bu sənin qızına aşiqdir. Sən gəl qızı ver ona, rəhm elə! Mən sənə nə qədər desən dövlət verərəm.
-K e ş i ş--Paşam, əgər mən dövlət sevən olsaydım İsfahan padşahının sözünü rədd etməz idim. Mən öz qızımı, qızımın milliyyətini hər şeydən əziz tuturam.
-P a ş a--Sən bilirsən ki, bu oğlan sənin qızının aşiqidir.
-K e ş i ş--Bilirəm.
-P a ş a--Və bilirsən ki, qızın buna aşiqdir.
-K e ş i ş--Bilirəm.
-P a ş a--Və bilirsən ki, iki aşiqi mərama çatdırmaq savabdır.
-K e ş i ş--Bilirəm.
-P a ş a--Bəs nə üçün mane olursan?
-K e ş i ş--O mənim atalıq haqqımdır.
-Pa ş a--Keşiş, sən gəl bu işə razı ol, yoxsa….
-K e ş i ş--Paşam, İran vilayətində mənim hörmətim padşah hörmətinə bərabər idi, amma mən yenə də oradan qaçıb, sənin şəhərinə gəldim və sənin kölgənə qısıldım, hərgah sən də məni incitmək istəsən, özgə bir şəhər hakiminə pənah apararam.
-P a ş a (Kərəmə)--Ey oğlan, sən müsəlmansan, bu erməni qızı, sən gəl bundan əl çək, get özünə özgə bir qismət axtar.
+Paşa--Keşiş, bu oğlan quldur deyilmiş, bu sənin qızına aşiqdir. Sən gəl qızı ver ona, rəhm elə! Mən sənə nə qədər desən dövlət verərəm.
+Keşiş--Paşam, əgər mən dövlət sevən olsaydım İsfahan padşahının sözünü rədd etməz idim. Mən öz qızımı, qızımın milliyyətini hər şeydən əziz tuturam.
+Paşa--Sən bilirsən ki, bu oğlan sənin qızının aşiqidir.
+Keşiş--Bilirəm.
+Paşa--Və bilirsən ki, qızın buna aşiqdir.
+Keşiş--Bilirəm.
+Paşa--Və bilirsən ki, iki aşiqi mərama çatdırmaq savabdır.
+Keşiş--Bilirəm.
+Paşa--Bəs nə üçün mane olursan?
+Keşiş--O mənim atalıq haqqımdır.
+Paşa--Keşiş, sən gəl bu işə razı ol, yoxsa….
+Keşiş--Paşam, İran vilayətində mənim hörmətim padşah hörmətinə bərabər idi, amma mən yenə də oradan qaçıb, sənin şəhərinə gəldim və sənin kölgənə qısıldım, hərgah sən də məni incitmək istəsən, özgə bir şəhər hakiminə pənah apararam.
+Paşa (Kərəmə)--Ey oğlan, sən müsəlmansan, bu erməni qızı, sən gəl bundan əl çək, get özünə özgə bir qismət axtar.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Hey ağalar, necə edəyim,
 Mən dönərəm, könül dönməz.
 Bir gözələ düşdü könlüm,
 Mən dönərəm, könül dönməz.
 
-(M u s i q i)
+(Musiqi)
 
 Kəklik kimi səkişindən,
 Köküs əlvan naxışından,
 Bir hərami baxışından,
 Mən dönərəm, könül dönməz.
 
-(M u s i q i)
+(Musiqi)
 
 İstəmirəm başqa özündən,
 Mənə söylə Əsli sözündən.
@@ -324,59 +324,59 @@ Mənə söylə Əsli sözündən.
 Kərəm sevdi Əsli xanı.
 Mən dönərəm, könül dönməz.
 
-(M u s i q i)
+(Musiqi)
 
 Yoluna qoymuşam canı,
 Gözümdən axıtdı qanı,
 Mən dönərəm, könül dönməz.
 
-(M u s i q i)
+(Musiqi)
 
-P a ş a--Ax!… Qoy indi bir qızdan soruşum, hərgah qız sənin yanında oğlana getmək istəsə o halda, keşiş, gərək heç bir sözün olmasın. Olsa da sənə cəza elətdirərəm. Ey qız, söylə görüm, sən Kərəmə aşiqsənmi və Kərəmə getmək istəyirsənmi?
+Paşa--Ax!… Qoy indi bir qızdan soruşum, hərgah qız sənin yanında oğlana getmək istəsə o halda, keşiş, gərək heç bir sözün olmasın. Olsa da sənə cəza elətdirərəm. Ey qız, söylə görüm, sən Kərəmə aşiqsənmi və Kərəmə getmək istəyirsənmi?
 
-(M u s i q i)
+(Musiqi)
 
-Ə s l i--
+Əsli--
 
 Kərəm mənə, mən Kərəmə aşiqik,
 Ver Kərəmə məni, paşam, rəhm elə.
 Hər ikimiz aşiqliyə layiqik,
 Ver Kərəmə məni, paşam, rəhm elə.
 
-(M u s i q i)
+(Musiqi)
 
 İllər ilə həsrətini çəkirdim,
 Gizli-gizli qan-yaşımı tökürdüm,
 İki əlli bir başıma döyürdüm,
 Ver Kərəmə məni, paşam, rəhm elə.
 
-(M u s i q i)
+(Musiqi)
 
 Qorxum yoxdur keşiş babamdan mənim,
 Dözə bilməm, təngə gəlibdir canım.
 Mənim yarım ancaq Kərəmdir, Kərəm,
 Ver Kərəmə məni, paşam, rəhm elə.
 
-(M u s i q i)
+(Musiqi)
 
-H a m ı (musiqi: təsnif)--
+Hamı (musiqi: təsnif)--
 Keşiş, razı ol bu işə!
 
-K e ş i ş--Olmam, olmam.
-C a m a a t--Keşiş, razı ol bu işə.
-P a ş a--Razı ol, razı ol (deyib, qılıncı sivirmək istəyir).
-C a m a a t--Əslini ver Kərəmə.
-K e ş i ş--Verməm, verməm.
-C a m a a t--Əslini ver Kərəmə.
-P a ş a--Razı ol, razı ol (deyib, qılıncı sivirir və keşişin üstünə qalxır.)
-K e ş i ş--Olmam, olmam, olmam!… (Söz ilə birdən). Ver, ver, ver Əslini Kərəmə! Əmma hərgah bunlar həqiqi aşiqdirlərsə, gərək bu dünyada kam almasınlar! Almasınlar! Almasınlar! (Deyib, çıxıb gedir).
-P a ş a (Kərəmə)--Al oğlan, öz yarını apar!
+Keşiş--Olmam, olmam.
+Camaat--Keşiş, razı ol bu işə.
+Paşa--Razı ol, razı ol (deyib, qılıncı sivirmək istəyir).
+Camaat--Əslini ver Kərəmə.
+Keşiş--Verməm, verməm.
+Camaat--Əslini ver Kərəmə.
+Paşa--Razı ol, razı ol (deyib, qılıncı sivirir və keşişin üstünə qalxır.)
+Keşiş--Olmam, olmam, olmam!… (Söz ilə birdən). Ver, ver, ver Əslini Kərəmə! Əmma hərgah bunlar həqiqi aşiqdirlərsə, gərək bu dünyada kam almasınlar! Almasınlar! Almasınlar! (Deyib, çıxıb gedir).
+Paşa (Kərəmə)--Al oğlan, öz yarını apar!
 
-Ə s l i ağlayır, K ə r ə m hövlnak bir haldadır ki, guya canı odlanır. Əsliyə tərəf əllərini uzadıb oxuyur.
+Əsli ağlayır, Kərəm hövlnak bir haldadır ki, guya canı odlanır. Əsliyə tərəf əllərini uzadıb oxuyur.
 
-(M u s i q i)
+(Musiqi)
 
-K ə r ə m--
+Kərəm--
 
 Gəl, gəl, Əslim, yetər, ağlama,
 Yanaram, Əslim, yanaram!
@@ -399,7 +399,7 @@ Kərəm söyləməz adım,
 Yanaram, Əslim, yanaram!
 Yanaram, yanaram, Əslim, yanaram, yanaram, hey!…
 
-(M u s i q i)
+(Musiqi)
 
 --deyirkən hər tərəfdən alov çıxıb, odlanıb yanır. Əsli də əlindəki xəncərini çıxarıb sinəsinə çaxır və yıxılıb ölür. Bütün məclis əhli mat və məəttəl qalıb, kamali-heyrətdə
 

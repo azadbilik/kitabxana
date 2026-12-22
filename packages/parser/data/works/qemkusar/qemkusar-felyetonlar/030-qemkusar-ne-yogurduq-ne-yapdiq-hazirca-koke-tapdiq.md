@@ -82,7 +82,7 @@ ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsm:
 Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsİ
 istəyirsə, küçə söyüşləri ilə söyüb biabır etmeye.
 
-İ k i n c i. Qərəzi-şəxsı və şəxsiyyətə aid məsəlelerlə, iftira və böhtanla
+İkinci. Qərəzi-şəxsı və şəxsiyyətə aid məsəlelerlə, iftira və böhtanla
 cəridəsini doldurub qabaqdan gələni dişləyib, daldan gələni
 təpikləməyə.
 

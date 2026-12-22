@@ -33,11 +33,11 @@ Xüsusən, məzar daşında yazılmış bir şeri oxuyarkən daşın üzərinə 
 
 Zibeydə rolundakı Olenskaya hərəkətcə pək gözəl idi.
 
-Quldur rolunda Rüstəm Kazımov, Rəbiə rolunda X a n ı m Lizina yaxşı idilər.
+Quldur rolunda Rüstəm Kazımov, Rəbiə rolunda Xanım Lizina yaxşı idilər.
 
-Məsud rolunda Ə h m ə d Qəmərlinski zəif idi. Bu vəqtə qədər heç bir aktyorumuzun bu tipi lazımınca təşxis edə bildiyini görəmmədik.
+Məsud rolunda Əhməd Qəmərlinski zəif idi. Bu vəqtə qədər heç bir aktyorumuzun bu tipi lazımınca təşxis edə bildiyini görəmmədik.
 
-Məsud bizcə bir dərəcəyədək sərsəm, zəif, mütərəddid, oyuncaq, əldə oynadıla bilər bir tip ikən Ə h m ə d onu ikinci bir Əbudiyab yaratmaq istiyordu ki, onu da bacarammadı. Xüsusən, yavaş söyləniləcək yerdə bərkdən, bərk söyləniləcək yerdə yavaşdan danışması gülünc idi.
+Məsud bizcə bir dərəcəyədək sərsəm, zəif, mütərəddid, oyuncaq, əldə oynadıla bilər bir tip ikən Əhməd onu ikinci bir Əbudiyab yaratmaq istiyordu ki, onu da bacarammadı. Xüsusən, yavaş söyləniləcək yerdə bərkdən, bərk söyləniləcək yerdə yavaşdan danışması gülünc idi.
 
 Qoca bir aktyor bu vəqtədək bir cümlənin içində hankı sözə qüvvət verilməsi lazım olduğunu bilməyor ki, bu, bir çox aktyorlarımızda mütəəssüfanə görülüyor.
 

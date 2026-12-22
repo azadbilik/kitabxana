@@ -13,11 +13,11 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Knyaz%2FD%C3%B6rd%C3%BCnc%C3%BC%20p%C9%99rd%C9%99
 status: DRAFT
 ---
--İki yıl sonra, Berlində üst qatda, alman zevqinə uyğun süslü bir salon. Sağda, solda və qarşıda balkona açılır birər qapı. Balkon qapısının iki tərəfində birər böyük pəncərə… Balkon və pəncərələrin ətrafında rəngarəng çiçəklər gözləri oqşar. Sağ və sol divarlarda Şiller və Hötenin böyük rəsmləri asılmış. S o l o m o n bir guşədə masa başında yazı ilə məşğuldur. Önündəki kitab və dəftərləri qarışdırıb bir qeyd yapar, həzİranın son günləri. Aqşam… Uzaq qomşuda pianoda lirik parçalar çalınar.*
+-İki yıl sonra, Berlində üst qatda, alman zevqinə uyğun süslü bir salon. Sağda, solda və qarşıda balkona açılır birər qapı. Balkon qapısının iki tərəfində birər böyük pəncərə… Balkon və pəncərələrin ətrafında rəngarəng çiçəklər gözləri oqşar. Sağ və sol divarlarda Şiller və Hötenin böyük rəsmləri asılmış. Solomon bir guşədə masa başında yazı ilə məşğuldur. Önündəki kitab və dəftərləri qarışdırıb bir qeyd yapar, həzİranın son günləri. Aqşam… Uzaq qomşuda pianoda lirik parçalar çalınar.*
 
--K n y a z alafranqa qıyafətdə olaraq balkonda ətrafı seyrə dalar. Salona keçib Solomona yaqlaşar.*
+-Knyaz alafranqa qıyafətdə olaraq balkonda ətrafı seyrə dalar. Salona keçib Solomona yaqlaşar.*
 
-K n y a z
+Knyaz
 İştə Berlin! Mədəniyyət ocağı,
 Hər yeşil səhnəsi cənnət bucağı…
 Hər tərəf dalğalı, hər mənzərə şən,
@@ -27,69 +27,69 @@ Qadın-erkək gülüşüb rəqs eylər.
 Gecə Berlində çalışmaq bəncə
 Sofuluqdur, var ikən əyləncə.
 
-S o l o m o n
+Solomon
 Bəndə əyləncəyə yoq meyl artıq,
 İki yıldır ki, usandıq, bıqdıq.
 İki yıldır ki, gedib var-yoqumuz,
 Bəklədik, həp daşa dəydi oqumuz.
 
-K n y a z
+Knyaz
 Hiç sinirlənmə, yoruldun, enəlim,
 Musiqi dinləyərək əylənəlim.
 (Yazılan dəftərləri süzərək.)
 Bu nə, bilməm, səni həp cəzb eylər…
 
-S o l o m o n
+Solomon
 Vətən əhvalına aid şeylər…
--Dəftərləri toplayıb çəkməcəyə qoyar. Bu sırada yüzü təraş edilmiş, alafranqa geyimli Ş a k r o, knyazın panama-şlyapasını və bastonunu gətirər. Solomon ona bir paket uzadar*.
+-Dəftərləri toplayıb çəkməcəyə qoyar. Bu sırada yüzü təraş edilmiş, alafranqa geyimli Şakro, knyazın panama-şlyapasını və bastonunu gətirər. Solomon ona bir paket uzadar*.
 Bunu ver postaya…
 
-K n y a z
+Knyaz
 Məktubmu?
 
-S o l o m o n
+Solomon
 Əvət.
 
-K n y a z
+Knyaz
 Nerəyə?
 
-S o l o m o n
+Solomon
 Tiflisə.
 
-Ş a k r o
+Şakro
 (dərin bir ah çəkərək)
 Qaldıq həsrət.
 
-S o l o m o n
+Solomon
 (Şakroya)
 İki gündür yenə daşmış kədərin,
 Düşünür, həp düşünürsün, bu niçin?
 
-Ş a k r o
+Şakro
 Özlərim Tiflisi hətta gecələr,
 Doğduğum ev bana rö’yadə gülər.
 Cənnət olsun da bu Berlin, nə çıqar,
 Vətənin başqa gözəllikləri var.
 
-K n y a z
+Knyaz
 Hiç məraq etmə, yaqınlarda səni
 Yenə Kür nəhri öpər…
 (Baston və şlyapasını alar.)
 Dinlə bəni!
 Lena dərs aldımı?
 
-Ş a k r o
+Şakro
 Zatən bitdi,
 Dəmin almanca müəllim getdi.
 (Sol qapıdan çıqar.)
 
-S o l o m o n
+Solomon
 Nerdə Jasmen?
 
-K n y a z
+Knyaz
 Görünür süsləniyor.
 
-S o l o m o n
+Solomon
 Süs nə lazımdır, o bir işvəli nur,
 İncə bir halı, ufaq qıvrılışı,
 Qara kirpikləri, cazib baqışı
@@ -101,204 +101,204 @@ Ona zənnimcə inanmaq yaramaz.
 Onda Isayı satan Yuda kibi
 Bir baqış var ki, bilinməz səbəbi.
 
-K n y a z
+Knyaz
 Səhviniz var…
 
-S o l o m o n
+Solomon
 Xayır, əsla!
 (Sağ qapıdan çıqarlar.)
 
-Ş a k r o
+Şakro
 (Qapı arasında görünər)
 İblis!
 Sezdi həp fikrimi bir anda xəbis.
 (Salona keçər, saçlarını qarışdırıb düşünər.)
 
-J a s m e n
+Jasmen
 (eyni qapıdan gələr)
 Yenə dalğın kibisin, söylə, nə var?
 
-Ş a k r o
+Şakro
 Anton ölmüş də, sıqıldım…
 
-J a s m e n
+Jasmen
 (ətrafa)
 Canavar!
 
-Ş a k r o
+Şakro
 Kim bilir, bəlkə də sağdır.
 
-J a s m e n
+Jasmen
 (ətrafa)
 Budala!
 (Şakroya)
 Anmadım bən onu bir an əsla!
 
-Ş a k r o
+Şakro
 (Ətrafa)
 Soğumuşdur bilirim Knyazdan,
 Bəni sevməzmi şu afət bir an?
 (Ansızın əlini yaqalar, öpər.)
 Nə gözəl, ah, nə gözəlsin!
 
-J a s m e n
+Jasmen
 (e’tinasız, məğrur bir tevrlə əlini çəkər, istehzalı qəhqəhələrlə)
 Bu nə hal?
 
-Ş a k r o
+Şakro
 Bana yoq, könlümə sor!..
 
-J a s m e n
+Jasmen
 Sus, abdal!
 Duysa Knyaz səni məhv eylər, inan.
 
-Ş a k r o
+Şakro
 Şimdi artıq o, sönük bir insan…
 İçki etmiş onu sərsəm və səfil…
 (Öz qəlbini göstərər)
 Fəqət atəşli könül öylə deyil…
 
-J a s m e n
+Jasmen
 (tatlı qəhqəhələrlə)
 Qorqarım səndəki atəşlə yarın
 Bütün Avropayı sarsın yanğın.
 
-Ş a k r o
+Şakro
 Yetişir bunca həqarət, Jasmen,
 Bəkliyorsun, bilirim Antonu sən.
 
-J a s m e n
+Jasmen
 O ki, ölmüş…
 
-Ş a k r o
+Şakro
 Ölü məktubmu yazar?
 
-J a s m e n
+Jasmen
 Kimə yazmış?
 
-Ş a k r o
+Şakro
 Sana.
 
-J a s m e n
+Jasmen
 Xain, qəddar!
 Böylə həzyanlara yol vermə, saqın!
 
-Ş a k r o
+Şakro
 Sən mələk çöhrəli bir şeytansın,
 Gecə-gündüz bəni həp sıtma yaqar.
 Səndə yalnız acı istehza var.
 
-J a s m e n
+Jasmen
 (gülərək balkona çıqar)
 Xastasın, get, azacıq yat!
 
-Ş a k r o
+Şakro
 (sol qapıdan çıqaraq, kinli və qızğın)
 Mənhus!
 Gül!.. Yarın ağlayacaqsın, əfsus!
 
-L e n a sağ qapıdan əllərini bir-birinə çarparaq gülə-gülə gələr.
+Lena sağ qapıdan əllərini bir-birinə çarparaq gülə-gülə gələr.
 
-J a s m e n
+Jasmen
 Həp gülürsün, bu nə? Mə’sum İblis!
 
-L e n a
+Lena
 Xoş xəbər!.. Berlinə gəlmiş Tiflis.
 
-J a s m e n
+Jasmen
 Söylə anlat, nə imiş?
 
-L e n a
+Lena
 Müjdəmi ver.
 (Yenə gülüb durur.)
 
-J a s m e n
+Jasmen
 Qız, nə olmuş?
 
-L e n a
+Lena
 Səni Anton bəklər.
 
-J a s m e n
+Jasmen
 Əcəba nerdə buluşdun?
 
-L e n a
+Lena
 Əl’an,
 Bana rast gəldi geçərkən qapıdan.
 
-J a s m e n
+Jasmen
 Ah, fəqət görsə, əmin ol, Knyaz
 Çıldırıb kökləyəcək bir yeni saz.
 
-L e n a
+Lena
 Kimsə duymaz, çabuq söyləşiniz,
 Bəklərim burda… Yarın hər ikimiz
 Çıqarız seyrə, "Göy orman" eyidir.
 
-J a s m e n
+Jasmen
 (Lenayı öpər, sol qapının açarını çevirib qapar)
 Burda pək az da görüşsək yetişir.
 
-L e n a
+Lena
 (sağ qapını açaraq)
 Buyurun!..
 
-A n t o n
+Anton
 (şıq alafranqa qıyafətdə görünər. Lenanın saçlarını oqşayaraq)
 Ah, nə gözəlsin, bilsən…
 
-L e n a
+Lena
 Gəlirim, şimdicik…
 (Çıqar.)
 
-J a s m e n
+Jasmen
 Anton!
 
-A n t o n
+Anton
 (onun əlini sıcaq busələrə qərq edərək)
 Jasmen!
 
-J a s m e n
+Jasmen
 Bu səfa yurduna sən xoş gəldin,
 Ah, nə parlaq, nə gözəldir Berlin.
 İştə qüdrət və mətanət ocağı,
 Hər tərəf nəş’ə, səadət bucağı.
 
-A n t o n
+Anton
 Bil’əkis, fabrikalar, mə’dənlər
 Ac və möhtac olaraq həp inlər.
 
-J a s m e n
+Jasmen
 Öylə şey görmədim əsla…
 
-A n t o n
+Anton
 Nə həzin!?
 (Təbdili-ahənglə)
 Pək küçük şeyləri, əlbəttə, sizin
 Görəməz gözləriniz… Yoq ki, məraq…
 
-J a s m e n
+Jasmen
 Yenə həp əski təbiət!.. Bana baq,
 Söylə bir, söylə nasıldır Marqo?
 
-A n t o n
+Anton
 Şimdi pək başqa bir aləmdədir o,
 Hoppa knyazlara xidmət yerinə
 Baqıyor şimdi çocuq evlərinə,
 Gürcü öksüzlərinin annəsidir.
 
-J a s m e n
+Jasmen
 Nə gözəl!.. Ah, onu görsəydim bir…
 (Bir az düşünər, Antonun əlini əlləri içinə alaraq.)
 Söylə, anlat ki, niçindir bu gəliş?
 
-A n t o n
+Anton
 Knyazın qurşunu azğın, müdhiş…
 Cigərimdən onu dəf’ etmək için
 Bəni cəlb etdi uzaqdan Berlin.
 (Cibindən bir qurşun çıqarır.)
 Nerdə Knyaz, bunu ver kəndisinə…
 
-J a s m e n
+Jasmen
 Yenə sən əski inadında, bu nə!?
 Həp unut keçmişi, gəl, söz ver də,
 Yarın erkən buluşub bir yerdə,
@@ -307,94 +307,94 @@ Yarın erkən buluşub bir yerdə,
 "Potsdam" eyidir!..
 Möhtəşəm mənzərələr var, nadir…
 
-A n t o n
+Anton
 Ya?
 
-J a s m e n
+Jasmen
 Fridrix sarayı pək dilbər,
 Bir zaman orda yaşarmış Volter.
 Nə böyük şöhrəti varmış!..
 
-A n t o n
+Anton
 Bıraqın!..
 Böyük olsaydı küçülməzdü, saqın!
 
-J a s m e n
+Jasmen
 Küçük olsun, nəmə lazım… Əməlim,
 Məqsədim bir görüşüb söyləşəlim…
 Bəni yıllarca unutdun… Var-yoq
 İki məktubunu aldım…
 
-A n t o n
+Anton
 İş çoq…
 Səni ansam da, inan, yoq vəqtim.
 
-J a s m e n
+Jasmen
 (dərin bir ah çəkərək)
 Bilirim, ah, nə qadar bədbəxtim,
 Bəni bir ləhzə düşünsən nə çıqar?
 
-A n t o n
+Anton
 Səni məs’ud edəcək yollar var…
 
-J a s m e n
+Jasmen
 Ya xilas et bəni, ya məhv eylə,
 İstəməm başqa təsəlli, söylə,
 Nə zaman Berlini tərk etməlisin?
 
-A n t o n
+Anton
 Kim bilir, bəlkə yarın…
 
-J a s m e n
+Jasmen
 Ah, nə için?
 
-A n t o n
+Anton
 Fikrim İsveçrəyə olmaq azim,
 Bir çoq alati-sənaye lazim.
 
-J a s m e n
+Jasmen
 Nə olur, söylə, bənim halım o gün,
 Nə olur, Jasmeni bir kərrə düşün!
 
-A n t o n
+Anton
 Şərqdən qərbə uçan bir tavus
 Şərqə uçmazmı?
 
-J a s m e n
+Jasmen
 Qanat yoq, əfsus!..
 
-A n t o n
+Anton
 Sana Anton qanat olsun…
 
-J a s m e n
+Jasmen
 (sevinclə)
 Nə gözəl!
 
-A n t o n
+Anton
 (bir kart-vizit verər)
 İştə adres, yarın erkən bana gəl…
 
-J a s m e n
+Jasmen
 Gəlirim.
 
-A n t o n
+Anton
 Gəl də, könül şənlənsin.
 
-J a s m e n
+Jasmen
 (onun əllərini yaqalar, süzgün baqışla)
 Sən!?
 
-A n t o n
+Anton
 Bənimsin, gözəlim.
 
-J a s m e n
+Jasmen
 Bən də…
 
-A n t o n
+Anton
 Sənin.
 (Çılğınca busələrlə öpüşürlər)
 
-J a s m e n
+Jasmen
 (dərin bir ah çəkərək)
 Altı yıldır, yetər, oldum dutsaq!
 Bəni Knyaz bir oyuncaq yaparaq,
@@ -407,69 +407,69 @@ Dilərim canlı bir atəş olaraq,
 Çalışıb zevq alayım sə’yimdən,
 Rəhbər olsan bana sən, yalnız sən!?
 
-A n t o n
+Anton
 (onu qolları arasına alır, pək məmnun və həyəcanlı)
 Nə səadət!.. Nə səadət, bilsən,
 Həmdəmim olsan, əvət, gerçəkdən.
 Uysa məfkurəmə dilbər Jasmen,
 Öyünür, göylərə sığmam belə bən.
 
-J a s m e n
+Jasmen
 Tutduğun yolları həp izləyərək,
 Sana Jasmen olacaq həmməslək.
 
-L e n a
+Lena
 (qapını açaraq)
 Gəldilər.
 
-A n t o n
+Anton
 (şapkasını alar)
 Bən gedəyim…
 
-J a s m e n
+Jasmen
 Sağlıqla.
 
-L e n a
+Lena
 Yenə təşrif ediniz.
 
-A n t o n
+Anton
 (hər ikisinə əl verib çıqar)
 Pək əla.
 
-J a s m e n
+Jasmen
 (təlaşla)
 Onu Knyaz çıqıyorkən görəcək,
 Yenə dəhşət və alev püskürəcək.
 
-L e n a
+Lena
 O qolay… qandırırım Knyazı bən.
 
-J a s m e n
+Jasmen
 Lena! Ah, sən nə mələksin, bilsən.
 Knyaz əlində gül dəməti sağ qapıdan girər.
 
-L e n a
+Lena
 (ona yaqlaşır, gülləri heyrətlə süzərək)
 Kimə aldın bunu?
 
-K n y a z
+Knyaz
 (Dəməti kin və hiddətlə Jasmenin yüzünə çırparaq.)
 Baq, iştə ona!
 
-J a s m e n
+Jasmen
 Ah, yapılmaz şu həqarət qadına.
 
-K n y a z
+Knyaz
 Söylə, burdan çıqan oynaş kim idi?
 Bana düşman, sizə yoldaş kim idi?
 Dağıdıb yurdumu məhv eylədilər,
 Söylə bir, səndən o çapqın nə dilər?
 
-L e n a
+Lena
 Bir günah yoq sanırım Jasmendə,
 Bən çağırdım da, qəbahət bəndə.
 
-K n y a z
+Knyaz
 (qızının qolundan tutub nifrətlə itər)
 Haydı, dəf’ ol, bana dərs öyrətmə,
 Bir çocuqkən, sapa yollar getmə!
@@ -477,11 +477,11 @@ Bir çocuqkən, sapa yollar getmə!
 İştə, həp bəlli qapanmış qapılar,
 Görünür pərdəli hikmətlər var.
 
-J a s m e n
+Jasmen
 Yetişir, qəhr ediyorsun bəni sən,
 İftira, bən uzağım hər ləkədən.
 
-K n y a z
+Knyaz
 Əvət, əxlaqı sönüklər, bəlli,
 Göstərir kəndini ismət modeli.
 Bir düşün, sən nə idin köydə ikən?
@@ -491,31 +491,31 @@ Gəlib oldun öyünən başlara tac.
 Səni sevdirdi də ismət az-çoq…
 Şimdi, əfsus, o da yoq, ah, o da yoq…
 
-J a s m e n
+Jasmen
 Həp yalan… ən qara, ən kirli yalan!..
 (Əlləri ilə yüzünü qapar, acı və sinirli bir halda ağlar durur.)
 
-L e n a
+Lena
 (həyəcanlı fəryadla gəlir)
 Getdi, həp var-yoqumuz getdi… Aman!
 Qırılıb çəkməcələr, sandıqlar,
 Aşırılmış paralar, hər nə ki var.
 
-K n y a z
+Knyaz
 Nerdə baq, gör şu ədəbsiz Şakro?
 
-L e n a
+Lena
 Evdə yoq…
 
-K n y a z
+Knyaz
 Hanki cəhənnəmdədir o?
 
-L e n a
+Lena
 Onu görmüş dəmin ev sahibəsi,
 Əldə bir çanta… tıqanmış nəfəsi,
 Savuşub bağça tərəfdən getmiş…
 
-K n y a z
+Knyaz
 Bitdik artıq, bu xəbər pək müdhiş.
 İştə! Oynaş güdən azğınlar için
 Bu fəlakət belə azdır…
@@ -527,18 +527,18 @@ Hər bəla səndən, əvət, həp səndən…
 Sarmış ətrafımı vicdansızlar,
 Ah, səfillər, qaniçən qansızlar!
 
-J a s m e n
+Jasmen
 (göz yaşlarını silərək, Lenanı həsrətli baqışlarla qucaqlar)
 Şimdi bildim ki, səadətmiş ölüm,
 Öpəyim, gəl, səni son dəfə, gülüm!
 (Öpər, palto və şapkasını alıb getmək istər.)
 
-L e n a
+Lena
 (önünə keçərək)
 Söylə, Jasmen, nerəyə, ah, nerəyə?
 Yoq, bıraqmam səni…
 
-J a s m e n
+Jasmen
 Dönməm geriyə.
 Yetişir dinlədiyim son təhqir,
 Bəni bıqdırdı şu altın zəncir.
@@ -551,11 +551,11 @@ Bu gülün yoq deyil, əlbət, dəyəri,
 Bir dikəndən daha kəskin zəhəri.
 (Gedəcək olur.)
 
-L e n a
+Lena
 Getmə, dur, mərhəmətin yoqmu bana?
 Lena həmşirə qadar bağlı sana.
 
-J a s m e n
+Jasmen
 Sən deyilsin bana həmşirə, xayır,
 Taleyim çünki ölümdən qaradır.
 Sən səadət və əsalət çiçəyi,
@@ -568,19 +568,19 @@ Acılar, faciələr, dəhşətlər.
 Unut artıq bəni…
 (Sağ qapıdan çıqar.)
 
-L e n a
+Lena
 (arqadan yaralı və ümidsiz bir halda)
 Jasmen!.. Jasmen!..
 
-K n y a z kinli adımlarla gələr.
+Knyaz kinli adımlarla gələr.
 
-K n y a z
+Knyaz
 Nerdə Jasmen?
 
-L e n a
+Lena
 Savuşub getdi…
 
-K n y a z
+Knyaz
 Əvət,
 Bu da bir başqa xəyanət, dəhşət!..
 Niçin uydum da, inandım ona bən!?
@@ -588,10 +588,10 @@ Sağ qalır sanma nə Jasmen, nə də sən!
 (Sinirli bir halda bütün vücudu və səsi titrəyərək Lenaya hücum edər.)
 Ah, rəzillər, yüzü ağ fahişələr!
 
-L e n a
+Lena
 Yetər, ah!..
 (Acı fəryadla başı dönüb yerə yıqılar.)
 
-K n y a z
+Knyaz
 İştə cəza! Haydı, gəbər!..
 Pərdə

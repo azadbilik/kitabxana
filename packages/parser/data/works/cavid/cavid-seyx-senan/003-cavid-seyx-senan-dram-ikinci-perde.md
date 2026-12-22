@@ -142,7 +142,7 @@ Oğuz
 Özdəmir, Özdəmir! Baq, iştə odur,
 Dəli dərvişə baq, nasıl gəliyor.
 
--Bu sırada ağ geyimli, nurani bir d ə r v i ş yol kənarında görünür. Heyrətli və kəskin bir nəzərlə baqınıb durur.*
+-Bu sırada ağ geyimli, nurani bir dərviş yol kənarında görünür. Heyrətli və kəskin bir nəzərlə baqınıb durur.*
 
 Şeyx Sən’an
 
@@ -334,7 +334,7 @@ O da bir başqa musiqidir, əvət!..
 
 -Yan tərəfdəki cığırdan, öndə çalğıçılar olduğu halda, süslənmiş gürcü qızları, əlvan geyimli çocuqlar və dəliqanlılar görünməyə başlar. Şeyxlər və müridlər bir tərəfə çəkilib onları tamaşa edərlər.*
 
-Q ı z l a r və ç o c u q l a r
+Qızlar və çocuqlar
 
 (aşağıdakı şərqiyi çalğıya uyduraraq həp bir yerdə söylərlər)
 
@@ -342,21 +342,21 @@ Q ı z l a r və ç o c u q l a r
 Gülər bahari-nəş’əza.
 Çəmən, çiçək, günəş, hava,
 Cihanı xüldzar edər
-D ə l i q a n l ı l a r
+Dəliqanlılar
 
 Səfalıdır çəmən, çiçək,
 Fəqət nə çarə eyləmək
 Ki, hər baqışda bir mələk
 Könülləri şikar edər.
 
-Q ı z l a r v ə ç o c u q l a r
+Qızlar və çocuqlar
 
 Məhəbbət əhli daima
 Olur bəlayə aşina.
 Cəfayə etməz e’tina,
 Nigarə can nisar edər.
 
-D ə l i q a n l ı l a r
+Dəliqanlılar
 
 Gözəllərin vəfası yoq,
 Cəfası var, səfası yoq,
@@ -608,7 +608,7 @@ Xumar
 
 Yetişir, get, get, Allah eşqinə get!
 
-P l a t o n
+Platon
 
 (yarımsərxoş bir halda, içəridən çıqaraq)
 
@@ -624,7 +624,7 @@ Papas
 
 Vay, əfəndim, nasılsınız?
 
-P l a t o n
+Platon
 
 Buyurun,
 Buyurun, lütf edib bir az oturun.
@@ -640,7 +640,7 @@ Yoq məsərrət sevimli çöhrəndə.
 Haydı, lütfən, qızım, bir az su gətir,
 Hiç məraq istəməz, hər iş düzəlir.
 
-P l a t o n
+Platon
 
 İstəməz, nəş’əsiz sudan nə çıqar!
 Gedəlim pək gözəl şərabım var.
@@ -654,7 +654,7 @@ Papas
 Bəncə qalsın o bir şərəfli günə,
 Sərf edilsin yarınkı bir dügünə.
 
-P l a t o n
+Platon
 
 (qəhqəhə ilə)
 
@@ -673,7 +673,7 @@ Xayır, etməz Xumar o fikrə həvəs.
 Həp cavanlar sənin əsirin ikən,
 Böylə bir söz gülünc olur səndən.
 
-P l a t o n
+Platon
 
 (papasın qolundan tutaraq)
 
@@ -694,7 +694,7 @@ Papas
 Səni məcbur edənmi var əcəba!
 Niçin and içdin? A-h, İştə xəta!..
 
-P l a t o n
+Platon
 
 Ya xəta, ya səvab... haydı bıraq,
 Gəl, sözüm sözdür, etmə fəzlə məraq.
@@ -771,7 +771,7 @@ Serğo
 
 Söylə kimsin?.. Nə istiyorsun?
 
-P l a t o n
+Platon
 
 -(əlində şərab ilə dolu bir qədəh olduğu halda papasla bərabər dışarı çıqaraq, hiddətlə Serğoya)*
 
@@ -785,14 +785,14 @@ Bir misafir ki gəldi, ikram et,
 Şeyx Sən’an
 Onu kəndim də anlamam əsla.
 
-P l a t o n
+Platon
 
 Söyləyin, hiç çəkinməyin zira...
 
 Şeyx Sən’an
 A-h, rö’ya, o gördüyüm rö’ya!
 
-P l a t o n
+Platon
 
 Şeyx, sözsüz deyilsiniz əlbət...
 
@@ -820,7 +820,7 @@ Söylə, ruhum, nə tez unutdun sən,
 Bana “gəl-gəl!” deyən nəvazişlə,
 Əcəba sən deyilmisin? Söylə..
 
-P l a t o n
+Platon
 
 (heyrətlə, Şeyx Sən’ana)
 
@@ -836,11 +836,11 @@ Papas
 
 Şübhə yoq, şübhə yoq ki, məcnundur.
 
-P l a t o n
+Platon
 
 Görünür həm Xumarə məftundur.
 
--Bu sırada ş e y x l ə r və m ü r i d l ə r gəlirlər.*
+-Bu sırada şeyxlər və müridlər gəlirlər.*
 
 Şeyx Mərvan
 
@@ -854,7 +854,7 @@ Burda şeyx...
 
 Aman Allah, nasıl da halı bozuq.
 
-P l a t o n
+Platon
 
 (papasa yarım səslə)
 
@@ -921,7 +921,7 @@ O bu gün məhv olurmu bir qız için?
 Vətənim, cümlə niyyətim, Kə’bəm,
 Şimdi yalnız odur, o, vaz keçməm.
 
-P l a t o n
+Platon
 
 (papasa)
 
@@ -1098,7 +1098,7 @@ Xumar və Nina
 
 A-h!..
 
-P l a t o n
+Platon
 
 Şeyx, istəməz, bıraq dursun.
 
@@ -1136,7 +1136,7 @@ Papas
 Daha bir çarə yoq, nə istərsən,
 O qaçırmaz boyun itaətdən.
 
-P l a t o n
+Platon
 
 Şeyxim, ancaq bir iş də yapmalısın,
 İki yıl tam domuz otarmalısın.
@@ -1187,7 +1187,7 @@ Durmayın, haydı, dəf’ olun, çəkilin!
 
 -Şeyx Sədra dərin bir heyrət və dalğınlıq içində düşünüb durur.*
 
-M ü r i d l ə r d ə n b i r i n c i q ı s ı m
+Müridlərdən birinci qısım
 
 (böyük bir təəssür və təəssüflə)
 
@@ -1196,7 +1196,7 @@ Xaliqi-kainata yalvaralım.
 Bəlkə şamil olur da mərhəməti,
 Şeyxi eylər ihatə məğfirəti.
 
-İ k i n c i q ı s ı m
+İkinci qısım
 
 (Mərvan və Nəimlə bir yerdə)
 
@@ -1205,12 +1205,12 @@ Bəlkə şamil olur da mərhəməti,
 Öncə islamə bir mürəvvic ikən,
 Xaç asıb çıqdı dinü məzhəbdən.
 
-B i r i n c i q ı s ı m
+Birinci qısım
 
 Gedəlim, Haqqa iltica edəlim,
 Gedəlim, şeyx için dua edəlim...
 
-İ k i n c i q ı s ı m
+İkinci qısım
 
 Gedəlim, ta ki biz də sapmıyalım,
 Gedəlim, biz də xaçə tapmıyalım...

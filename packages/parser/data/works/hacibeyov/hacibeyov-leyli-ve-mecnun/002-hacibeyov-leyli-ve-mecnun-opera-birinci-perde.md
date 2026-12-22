@@ -13,18 +13,18 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Leyli%20v%C9%99%20M%C9%99cnun%20(opera)%2FBirinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-Vaqe olur məktəbdən kənarə bir ç ə m ə n d ə. M ə c n u n bir kənarda durub, L e y l i n i n yolunu gözləyir. Pərdədən qabaq musiqi çalınır, xor və cəmi əhli-məclis "Şəbi-hicran" havası oxuyurlar.
+Vaqe olur məktəbdən kənarə bir çəməndə. Məcnun bir kənarda durub, Leylinin yolunu gözləyir. Pərdədən qabaq musiqi çalınır, xor və cəmi əhli-məclis "Şəbi-hicran" havası oxuyurlar.
 
-(M u s i q i)
+(Musiqi)
 
-H a m ı (xor)--
+Hamı (xor)--
 
 Şəbi-hicran yanar canım,(2 dəfə)
 Tökər qan çeşmi-giryanım, (2 dəfə)
 Oyadar xalqı əfqanım, (1 dəfə)
 Qara bəxtim oyanmazmı?! (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Güli-rüxsarına qarşu (2 dəfə)
 Gözümdən qanlı axar su, (2 dəfə)
@@ -35,98 +35,98 @@ PƏRDƏ
 
 (Hamı dağılır, Məcnun qalır)
 
-M u s i q i: mahur-hindi.
+Musiqi: mahur-hindi.
 
-M ə c n u n--
+Məcnun--
 
 Yandı canım hicr ilə, vəsli-rüxi-yar istərəm,
 Dərdməndi-firqətəm, dərmani-didar istərəm.
 Bülbüli-zarəm, deyil bihudə əfqan etdiyim,
 Qalmışam nalan qəfəs qeydində, gülzar istərəm.
 
-L e y l i (gəlir, mahur-hindi üstə)--
+Leyli (gəlir, mahur-hindi üstə)--
 
 Eşq daminə giriftar olalı zar olubam,
 Nə bəladır ki, ona böylə giriftar olubam.
 Qüdrətim yox ki, qılam kimsəyə şərhi-qəmi-dil,
 Öylə kim, arizeyi-hicr ilə bimar olubam.
 
-(Musiqi şikəsteyi-fars çalır, M ə c n u n L e y l i y ə yavuqlaşıb oxuyur).
+(Musiqi şikəsteyi-fars çalır, Məcnun Leyliyə yavuqlaşıb oxuyur).
 
-M ə c n u n--
+Məcnun--
 
 Gördüm ol xurşidi-hüsnün, ixtiyarım qalmadı,
 Sayə tək bir yerdə durmağa qərarım qalmadı.
 Rahi-eşq içrə mənə ancaq fəna məqsud idi,
 Şükr kim, məqsudə yetdim, intizarım qalmadı.
 
-L e y l i--
+Leyli--
 
 Dili-zarimdə nə kim, var bilirsən, bilirəm,
 Yar, hali-dilimi zar bilirsən, bilirəm,
 Mən, nə hacət ki, qılım şərh sənə hali-dilim,
 Dili-zarimdə nə kim, var bilirsən, bilirəm,
 
-(M u s i q i: təsnif)
+(Musiqi: təsnif)
 
-L e y l i v ə M ə c n u n (bir yerdə)--
+Leyli və Məcnun (bir yerdə)--
 
 Ah eylədiyim sərvi-xuramanın üçündür, (2 dəfə)
 Qan ağladığım qönçeyi-xəndanın üçündür. (2 dəfə)
 Sərgəştəliyim kakili-mücganın ucundan, (1 dəfə)
 Aşüftəliyim zülfi-pərişanın üçündür. (1 dəfə)
 
-(M u s i q i: segah)
+(Musiqi: segah)
 
-M ə c n u n--
+Məcnun--
 
 Payibənd oldum səri-zülfi-pərişanın görüb,
 Nitqdən düşdüm ləbi-ləli-dirəxşanın görüb.
 Oda yandım şəmvəş canım baxıb rüxsarına,
 Çərxə çəkdim dudi-dil sərvi-xuramanın görüb.
 
-L e y l i--
+Leyli--
 
 Könlüm açılır zülfi-pərişanını görcək,
 Nitqim tutulur qönçeyi-xəndanını görcək.
 Baxdıqca sənə qan saçılır didələrimdən,
 Bağrım dəlinir navəki-mücganını görcək.
 
-(M u s i q i: segah)
+(Musiqi: segah)
 
-M ə c n u n--
+Məcnun--
 
 Qəddin həlakiyəm, düşə bilməm əyaqinə,
 Bir eşqə düşmüşəm ki, bulunmaz nəhayəti.
 Bildim təriqi-eşq xətərnakdır, vəli
 Mən dönməzəm bu yoldan, ölüm olsa qayəti.
 
-L e y l i--
+Leyli--
 
 Ey hər təkəllümüm xəti-səbzin hekayəti,
 Virdim həmişə məshəfi-rüxsarın ayəti,
 Mən kim, səni görəndə gedir əldən ixtiyar,
 Gəlməz bəyanə möhnəti-eşqin şikayəti,
 
-(Bu halda q ı z l a r L e y l i y ə tərəf gəlib oxuyurlar).
+(Bu halda qızlar Leyliyə tərəf gəlib oxuyurlar).
 
-(M u s i q i)
+(Musiqi)
 
-Q ı z l a r--
+Qızlar--
 
 Nagah olur, Leyli, atan agah (2 dəfə)
 Kim, qeyrilə aşina olubsan, ay Leyli! (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
 Layiq deyil, Leyli, sənə bu üslub, (2 dəfə)
 Yaxşı nəzər eyləsən yamandır, Leyli! (2 dəfə)
 
-(M u s i q i)
+(Musiqi)
 
-(L e y l i n i aparırlar, M ə c n u n tək qalıb, bikef oturur. Bu halda M ə c n u n u n a t a s ı gəlir).
+(Leylini aparırlar, Məcnuntək qalıb, bikef oturur. Bu halda Məcnunun atası gəlir).
 
-M ə c n u n u n a t a s ı (çahargah üstə)--
+Məcnunun atası (çahargah üstə)--
 
 Ey bülbüli-bustani-bidad!
 Hali-dilini mənə bəyan et,
@@ -138,9 +138,9 @@ Bu naleyi-zarinə səbəb nə?
 Dəryadə isə sənə düri-kam,
 Sən söylə, mən eyləyim sərəncam.
 
-(M u s i q i: çahargah)
+(Musiqi: çahargah)
 
-M ə c n u n--
+Məcnun--
 
 Ey piri-şikəstə hali-naşad,
 Tanrıyçün əlimdən eyləmə dad.
@@ -151,9 +151,9 @@ Təşvişi-zəminü asimanı.
 Bilməzlik ilə xoş idi halım,
 Nə hüsnü, nə eşq idi xəyalım.
 
-(M ə c n u n u n a n a s ı gəlir və müxalif üstə oxuyur)
+(Məcnunun anası gəlir və müxalif üstə oxuyur)
 
-M ə c n u n u n a n a s ı--
+Məcnunun anası--
 
 Ey rahəti-canü nuri-didə!
 Fərzəndi-yeganeyi-güzidə!
@@ -164,7 +164,7 @@ Döndərmə günəş görüb rəvan rəng!
 Bizdən bu nəsihəti qəbul et!
 Hər ləhzə bizi, yetər, məlul et!
 
-M ə c n u n--
+Məcnun--
 
 Ey ruhi-rəvanım ata, ana!
 Kami-dilü canım ata, ana!
@@ -179,7 +179,7 @@ Ah! Yoxdur bu işimdə ixtiyarım,
 Əql oldu zəifü, eşq ğalib,
 Xatir nigəran, nigari cazib.
 
-A t a s ı (çahargah üstə)--
+Atası (çahargah üstə)--
 
 Can vermə ğəmi-eşqə ki, eşq afəti-candır.
 Eşq afəti-can olduğu məşhuri-cahandır.
@@ -188,38 +188,38 @@ Yaxşı nəzər etdikdə sərəncamı yamandır.
 Eşq içrə əzab olduğun ondan bilirəm kim,
 Hər kimsə ki, aşiqdir işi ahü fəğandır.
 
-(M u s i q i: təsnif)
+(Musiqi: təsnif)
 
-A t a s ı--
+Atası--
 
 Durun gedək evimizə! (2 dəfə)
 
-A n a s ı--
+Anası--
 
 Qeysim, Qeysim!… (1 dəfə)
 
-M ə c n u n--
+Məcnun--
 
 Ata, ana, eşqin həvası
 Məni məcnun edəcəkdir,
 Məni məcnun edəcəkdir!…
 
-(M u s i q i)
+(Musiqi)
 
-A t a s ı--
+Atası--
 
 Mən sənə Leylini gedib, alıb istərəm, (2 dəfə)
 
-A n a s ı--
+Anası--
 
 Oğlum, oğlum!… (1 dəfə)
 
-M ə c n u n--
+Məcnun--
 
 Ata, ana, eşqin həvası
 Məni məcnun edəcəkdir,
 Məni məcnun edəcəkdir.
 
-(M u s i q i)
+(Musiqi)
 
 PƏRDƏ

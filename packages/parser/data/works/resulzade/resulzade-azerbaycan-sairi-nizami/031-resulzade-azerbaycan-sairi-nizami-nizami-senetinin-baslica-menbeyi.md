@@ -16,7 +16,7 @@ status: DRAFT
 Sözün şərti nəşədədir, nazdadır
 Bu ikisi varsa, şer sazdadır.
 
-N i z a m i
+Nizami
 
 Nizami sənətə (“hünər”) son dərəcə mühüm bir qiymət verir: hər insanda qiymətləndirdiyi əsas şey onun müəyyən bir hünər sahibi olmasıdır. Hünərlər hünəri söz, sənətkarlar sənətkarı şair (onun sözü ilə desək, “süxənvər”) olsa da, Nizami əsərlərində memarlara, nəqqaşlara, rəssamlara və musiqiçilərə də layiqli yer ayırır. Yəməndəki Xəvərnəq qəsrini tikən yunanıstanlı Simnar ilə Şirinə vurulmuş bəxtsiz memar Fərhadın əsərlərini şair özünəməxsus bur həyəcan və sevgi ilə təqdim edir. Şirin Xosrova rəssam Şapurun çəkdiyi portret əsasında aşiq olmuşdur. Nüşabənin sarayında dövrün bütün hökmdarlarını tanıdan ipək üzərində işlənmiş bir kolleksiya vardır. Müxtəlif məmləkətlərin rəssamları arasında keçən müsabiqələrə dair səhifələr diqqəti cəlb edir.
 Şair Türküstanın susuz çöllərində bir Çin rəssamının daş üzərində çəkdiyi hovuzdan bəhs edir. Rəssam Manu bu “hovuz” üzərində nəqş etdiyi bir köpək leşi ilə zavallı susuzları xam xəyala düşməkdən xilas edir.

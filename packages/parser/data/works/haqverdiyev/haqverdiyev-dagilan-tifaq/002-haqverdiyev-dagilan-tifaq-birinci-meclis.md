@@ -172,7 +172,7 @@ Nəcəfbə yA balam, dəli deyilsən, başına at təpməyib, üstümə niyə ç
 
 **Nəcəfbəy**. Xoş gəldin, mirzə!
 
-**Səlimbəy**. A kişi, S ü l e y m a nın sözünün qüvvəti, buğdanı, düyünü verdin yerində, molla adamdır, aparsın, yesin. Daha bu atı niyə bağışlayırdın?
+**Səlimbəy**. A kişi, Süleymanın sözünün qüvvəti, buğdanı, düyünü verdin yerində, molla adamdır, aparsın, yesin. Daha bu atı niyə bağışlayırdın?
 
 **Nəcəfbəy**. Rəhmətlik oğlu, sən mənim xasiyyətimi bilə-bilə nə üçün belə sualı verirsən? Sən özün bilirsən ki, mən heç vədə olanıma yox demərəm. Varlığa nə darlıq və bir də bu kişi bir adamdır ki, bu gün buradadır, sabah bir ayrı adamın qapısında görərsən. Peşəsi qapı-qapı gəzib pul yığmaqdı. Hər yerdə deyəcək ki, Nəcəf bəy mənə bir at peşkəş elədi. El ağzı çuval ağzı. Bir azdan sonra eşidərsən, aləm danışacaqdır ki, Nəcəf bəy Mirzə Bayrama at bağışlayıb. Yabının da adını qoyacaqlar ərəb atı. Bu mənim dünya xeyrim. Elə ki, öldüm, bir sureyi-ərrəhman oxuyub xətm elər mənə, ruhum olar şad, bu da mənim axirət xeyrim, daha nə istəyirsən?
 

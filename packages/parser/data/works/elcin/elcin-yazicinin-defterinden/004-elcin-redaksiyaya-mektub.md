@@ -35,7 +35,7 @@ larda kursiv mənimdir – təfsilatını, bir gün ərzində surətin
 
 E.) y o-
 
-düşüncə və mühakimər u c u, usandırıcı, əzabveric i
+düşüncə və mühakimər ucu, usandırıcı, əzabveric i
 
 lərini, gördüyü şeyləri (? – bu həyatın
 

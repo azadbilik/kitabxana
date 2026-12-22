@@ -123,7 +123,7 @@ Uşaqlıq illərinin unudulmaz hadisələri Babəkin xəyalında dumana bürün�
 
 – Ehtiyatlı ol, Babək!
 
-– S s s!.. Bir az yavaş danış. Mənim bu Qaraqaşqam da kişnəməyə vaxt tapdı.
+– Sss!.. Bir az yavaş danış. Mənim bu Qaraqaşqam da kişnəməyə vaxt tapdı.
 
 Karvansaranın darvazası ağzında at izləri bir-birinə qarışmışdı. Babək bunları görcək bərk həyəcanlandı. Əli cilovdan üzülüb istər-istəməz qılıncının dəstəyinə endi:
 

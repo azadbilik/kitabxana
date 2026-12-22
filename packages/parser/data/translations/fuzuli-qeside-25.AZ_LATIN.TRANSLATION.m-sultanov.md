@@ -116,7 +116,7 @@ Kəsib əlaqələri bu sürüdə itlər ilə,
 Keçi sifətli ərəblərdən olmuşam bizar.
 
 *
-İ l ğ a r – basqın
+İlğar – basqın
 Edib də xof deyərdim: “Mən onları sevirəm”,
 Bu qorxu keçdi, indi eylərəm inkar.
 

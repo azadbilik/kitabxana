@@ -24,7 +24,7 @@ Hardasa dəniz var deyir
 Qaranlığı iynə kimi
 dələn qağayıların səsi
 Qarşı yamaclarda
-Ağız-ağıza verib qurdlar ulaşır: U u u.
+Ağız-ağıza verib qurdlar ulaşır: Uuu.
 Dərələrdə yatanlara
 Həsəd aparır su!
 Bu gecədən səhərə ağ cıxsam deyir zənci,

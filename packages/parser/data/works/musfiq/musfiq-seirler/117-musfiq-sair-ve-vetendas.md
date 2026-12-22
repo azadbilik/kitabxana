@@ -11,7 +11,7 @@ order: 117
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eair%20v%C9%99%20v%C9%99t%C9%99nda%C5%9F'
 status: DRAFT
 ---
--Ş a i r :* El köçdü, sən qaldın hamıdan arda,
+-Şair :* El köçdü, sən qaldın hamıdan arda,
 Nə qədər acıdır bu arda qalmaq!..
 Qoç bir əsgər kimi vuruşmalarda
 Yıxılıb, kimsəsiz yollarda qalmaq!..
@@ -23,7 +23,7 @@ Ey şair! Səni də düşündürən bu,
 Səni də ağladan həmən xəyaldır.
 Ömür günəşinin vaxtsız qürubu,
 Həyata verilən sərt bir sualdır...
--V ə t ə n d a ş :* Burax bu hissləri, ey şair, burax!
+-Vətəndaş :* Burax bu hissləri, ey şair, burax!
 Gördüyün, bildiyin şeylərdən danış!
 Ağac qələmini yaxşı çırparaq,
 Gətirdiyin yeni səmərdən danış!
@@ -39,7 +39,7 @@ Bir məzar qoxusu verən sözlərin
 Zamanın ruhuna uzaq, yabançı,
 Çəpərlər içindən baxan gözlərin
 Bir qəmli quş kimi nə qədər acı!
--Ş a i r :* Neçin yabançıyam mən bu varlığa,
+-Şair :* Neçin yabançıyam mən bu varlığa,
 Fikrimdə, hissimdə bu nə sükutdur?
 Içərim bənzəyir bir məzarlığa,
 Gecələr ayazdır, gündüz buluddur.
@@ -51,7 +51,7 @@ Mənim yoldaşlarım birər komandan.
 Hamsı irəldədir, hamsı öndədir.
 Bu dərin həyatı duyub qanandan
 Mənimsə taleim yaman gündədir...
--V ə t ə nda ş:* Xayır, ey şairim, sən bu varlığı
+-Vətəndaş:* Xayır, ey şairim, sən bu varlığı
 Yaxşı anlamadın, yaxşı duymadın.
 Göylərdə aradın bəxtiyarlığı,
 Bu gözəl həyata məhəl qoymadın.
@@ -79,7 +79,7 @@ Hanı, tükəndimi sevincin, odun?
 Sən xəzan kimisən bahar içində.
 Göz yaşında üzən solğun vücudun
 Bir sarı yarpaqdır sular içində!..
--Ş a i r :* Burax, dostum, burax bu töhmətləri!
+-Şair :* Burax, dostum, burax bu töhmətləri!
 Qəlbimə toplanan müsibətləri
 Sən də səsləndirmə bir başqa sazda,
 Duyduqca sızlayır ruhum bir az da.
@@ -87,7 +87,7 @@ Varlığım şam kimi yanmağa başlar,
 Başımda atəşlər, gözümdə yaşlar...
 Baxınız, baxınız, gül rəngli göylər
 Ağlayan bir çocuq üzünə bənzər...
--V ə t ə n d a ş :* Bayron da sevmişdi bu təbiəti,
+-Vətəndaş :* Bayron da sevmişdi bu təbiəti,
 Ildırım hiddəti, bulud riqqəti
 Onun da şerində çaxdı, ağladı,
 O da bu şeylərə baxdı, ağladı.
@@ -95,7 +95,7 @@ Təbiət dediyin vəhşi bir heyvan,
 Onu əhli edən insandır, insan!
 Olmasın başına sözlərim qaxınc,
 Ey həyat qınına girməyən qılınc!..
--Ş a i r :* Əvət, qəribədir xislətim mənim;
+-Şair :* Əvət, qəribədir xislətim mənim;
 Dinlə, uzunsa da söhbətim mənim.
 Mən çıxdım ziyalı bir ailədən,
 Xəyalımda millət,
@@ -168,7 +168,7 @@ Könlümdən onların acısı getməz;
 Yazmaqla qurtarmaz, deməklə bitməz.
 Çox incitdi məni tək-tək adamlar:
 Saf-çürük olunsun gərək adamlar!..
--V ə t ə n d a ş :* Səni küsdürməsin boş danışıqlar,
+-Vətəndaş :* Səni küsdürməsin boş danışıqlar,
 Göz önündə böyük bir məfkurə var
 Onu tut, onunla yürü iləri.
 Sən dünyada axan böyük selləri
@@ -182,7 +182,7 @@ Sən böyük şeylərə çevir üzünü,
 Gələcək günlərə söylə sözünü.
 Şair, səndə böyük bir qüvvə vardır,
 Gizli xəznələrə dilin açardır...
--Ş a i r :* Məni həyat sevir, həyat çağırır,
+-Şair :* Məni həyat sevir, həyat çağırır,
 – Dəyiş, yüksəl – deyə bar-bar bağırır
 O deyir: “Yüksəliş dəyişmək istər,
 Sən də dəyişməklə özünü göstər!”.
@@ -202,7 +202,7 @@ Bu yeni aləmin gözəllikləri,
 Onlar ki, insanı çəkir iləri,
 Onlara vaxtilə xor gözlə baxdım,
 Bir ildırım oldum, özümü yaxdım...
--V ə t ə nda ş:* Mən bilirəm, sənin havalı könlün
+-Vətəndaş:* Mən bilirəm, sənin havalı könlün
 Dönüb bir tərlana, uçmaq istəyir
 Və bir məhbus kimi sevdalı könlün
 Qırıb qandalını qaçmaq istəyir.

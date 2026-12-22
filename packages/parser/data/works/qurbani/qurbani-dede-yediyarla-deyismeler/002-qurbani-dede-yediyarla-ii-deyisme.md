@@ -13,37 +13,37 @@ sourceNote: >-
 status: DRAFT
 ---
 **II deyişmə**
-D ə d ə Y e d i y a r
+Dədə Yediyar
 Səndən xəbər alım, Aşıq Qurbani,
 O nədir ki, göydən haça gəlibdi?
 Neçə min peyğəmbər gəlib dünyaya?
 Əfzəli, mürsəli necə gəlibdi?
 
-Q u r b a n i
+Qurbani
 Al cavabın deyim, Dədə Yediyar!
 O – qələmdir, göydən haça gəlibdir.
 Yüz iyirmi dörd min peyğəmbər gəldi,
 On iki imamdır, vecə gəlibdi.
 
-D ə d ə Y e d i y a r
+Dədə Yediyar
 O kim idi, onu vursun yol bürkü?
 Kim idi, qəhrindən atdırdı lökü?
 Behiştdəki tubb ağacının kökü,
 Neçə min, neçə min haça gəlibdi?
 
-Q u r b a n i
+Qurbani
 Yoldan çıxanları vursun yol bürkü,
 Peyğəmbər qəhrindən atdırdı lokü.
 Behiştdəki tubb ağacının kökü,
 Səksən min, səksən min haça gəlibdi.
 
-D ə d ə Y e d i y a r
+Dədə Yediyar
 O nədir ki, olmaz onun çarası?
 O nədir ki, heç tutulmaz yarası?
 İsmayıla gələn qoçun anası
 Hansı ayda, gündə qoça gəlibdi?
 
-Q u r b a n i
+Qurbani
 O – ölümdü, olmaz onun çarası,
 O – pis sözdü, heç tutulmaz yarası.
 İsmayıla gələn qoçun anası

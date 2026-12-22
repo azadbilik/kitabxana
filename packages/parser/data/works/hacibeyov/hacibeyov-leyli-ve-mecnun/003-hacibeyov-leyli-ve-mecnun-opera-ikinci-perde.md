@@ -13,63 +13,63 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Leyli%20v%C9%99%20M%C9%99cnun%20(opera)%2F%C4%B0kinci%20p%C9%99rd%C9%99
 status: DRAFT
 ---
-Vaqe olur L e y l i n i n evində. L e y l i v ə a n a s ı oturubdurlar. Pərdə qalxmazdan qabaq musiqi (səmayi-şəms) çalınır; pərdə qalxır, Leylinin anası oxuyur.
+Vaqe olur Leylinin evində. Leyli və anası oturubdurlar. Pərdə qalxmazdan qabaq musiqi (səmayi-şəms) çalınır; pərdə qalxır, Leylinin anası oxuyur.
 
-L e y l i n i n a n a s ı--
+Leylinin anası--
 
 Ey şux! Nədir bu göftügülər?
 Qılmaq sənə tənə eybculər?
 Nəyçün özünə ziyan edirsən?
 Yaxşı adını yaman edirsən?
 
-(M u s i q i)
+(Musiqi)
 
 Derlər səni eşqə mübtəlasən,
 Biganələr ilə aşinasən.
 
-L e y l i--
+Leyli--
 
 Ey munisi-ruzigarım, ana!
 Dürgi-düri-şahvarım ana!
 
-(M u s i q i)
+(Musiqi)
 
 Sözlər dersən ki, bilməzəm mən,
 Məzmununu fəhm qılmazam mən.
 
-L e y l i n i n a n a s ı--
+Leylinin anası--
 
 Sən hardanü eşq zövqü hardan?
 Sən hardanü dust zövqü hardan?
 
-(M u s i q i)
+(Musiqi)
 
 Oğlan əcəb olmaz olsa aşiq,
 Aşiqlik işi qıza nə layiq?
 
-L e y l i--
+Leyli--
 
 Dersən məşuqü eşqü aşiq,
 Mən sadə ürək tifli-sadiq;
 Bilməm nədir ol hədisə məzmun?
 Söylə! Necə olmayım digərgun?
 
-L e y l i n i n a n a s ı--
+Leylinin anası--
 
 Neylərsən əgər atan eşitsə,
 Qəhr ilə sənə siyasət etsə?
 
-(M u s i q i)
+(Musiqi)
 
 Minbəd gəl eylə tərki-məktəb.
 Bil əbcədini həmin cədü əb.
 
-(M u s i q i)
+(Musiqi)
 
 Gərçi adın oda dildə məzkur,
 Görmək səni ola ğeyri-məqdur.
 
-L e y l i--
+Leyli--
 
 Mən məktəbə rəyim ilə getməm,
 Bir şüğli xilafi-rəyin etməm.
@@ -78,11 +78,11 @@ Məktəbdə olurmu tifl xoşnud?
 Artıq bu sözü mükərrər etmə,
 Lütf eylə, məni mükəddər etmə!
 
-(M u s i q i)
+(Musiqi)
 
-(Şur çalınır. Qapı döyülür. L e y l i a n a s ı i l ə durub o biri qapıdan çıxırlar. L e y l i n i n a t a s ı gəlib qapını açır. M ə c n u n u n a t a s ı və bir neçə ərəb gəlirlər. L e y l i n i n a t a s ı onlara oturmağı təklif edir. M ə c n u n u n a t a s ı onlara müraciət edib oxuyur).
+(Şur çalınır. Qapı döyülür. Leyli anası ilə durub o biri qapıdan çıxırlar. Leylinin atası gəlib qapını açır. Məcnunun atası və bir neçə ərəb gəlirlər. Leylinin atası onlara oturmağı təklif edir. Məcnunun atası onlara müraciət edib oxuyur).
 
-M ə c n u n u n a t a s ı (şur üstə) --
+Məcnunun atası (şur üstə) --
 
 Ey qədrlə qibleyi-qəbait!
 Əslü nəsəbim sənə əyandır,
@@ -96,7 +96,7 @@ Bir ləl ilə ola həmtərazu.
 Lütf eylə, inayətü kərəm qıl!
 Ol ləl ilə dürrü möhtərəm qıl!
 
-L e y l i n i n a t a s ı (şur üstə)--
+Leylinin atası (şur üstə)--
 
 Ey qovm içində bir xirədmənd!
 Mən kimi əsiri-dami-fərzənd!
@@ -107,34 +107,34 @@ Qürbün, bilirəm, mənə şərəfdir,
 "Məcnun"--deyə tən edir xəlayiq,
 Məcnuna mənim qızım nə layiq?!
 
-(M u s i q i)
+(Musiqi)
 
-X o r--Ərəblər (təsnif üstə)
+Xor--Ərəblər (təsnif üstə)
 
 Ey ərəb, bizləri məyus etmə!
 Vergilən Leylini Qeysə getsin.
 
-Q e y s--
+Qeys--
 
 Maldan da, candan da, puldan da,
 Maldan da, candan da, puldan da,
 Hamıdan artıqdır, bil bunu, ərəb
 Bil bunu, ərəb!
 
-(M u s i q i)
+(Musiqi)
 
-L e y l i n i n a t a s ı--
+Leylinin atası--
 
 Xeyr, vermərəm, vermərəm, vermərəm!
 Vermərəm, vermərəm, vermərəm!
 Leyliyə yaraşmaz divana oğlan,
 Divanə oğlan!
 
-(M u s i q i: kurd-şahnaz)
+(Musiqi: kurd-şahnaz)
 
-Ərəblər əl ilə, göz ilə L e y l i n i n a t a s ı n ı rağib etmək istəyirlər.
+Ərəblər əl ilə, gözilə Leylinin atasını rağib etmək istəyirlər.
 
-M ə c n u n--
+Məcnun--
 
 Ya rəbb! Bəlayi-eşq ilə qıl mübtəla məni,
 Bir dəm bəlayi-eşqdən etmə cida məni.
@@ -143,7 +143,7 @@ Yəni ki, çox bəlalara qıl mübtəla məni.
 
 (Qonaqlar gedirlər, musiqi yenə şur çalır.)
 
-L e y l i n i n a t a s ı (təkcə)--
+Leylinin atası (təkcə)--
 
 Nəsl ilə olur bəqayi-insan,
 Nəzmi-bəşərü nizami-dövran.
@@ -156,69 +156,69 @@ Ah, olsa əgər səfihü sərkəş,
 Təşni oxuna olub nişanə,
 Bizar ola ondan ata-anə.
 
-(Qapı döyülür, L e y l i n i n a t a s ı qapını açır. İ b n-S ə l a m ilə bir neçə ərəb daxil olub oxuyurlar).
+(Qapı döyülür, Leylinin atası qapını açır. İbn-S ə l a m ilə bir neçə ərəb daxil olub oxuyurlar).
 
-(M u s i q i)
+(Musiqi)
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Ali-cahani bilib, gəlmişik ziyarətə,
 Bir əmri edib izhar, əncamın alaq səndən,
 Əncamın alaq səndən.
 
-(M u s i q i)
+(Musiqi)
 
-L e y l i n i n a t a s ı--
+Leylinin atası--
 
 Xoş gəldiz, səfa gəldiz, məni siz uca etdiz,
 Hər əmrə varam hazır, mümkündürsə əlaci,
 Mümkündürsə əlaci.
 
-(M u s i q i)
+(Musiqi)
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Bu oğlan İbn-Səlam, hər cahi-cəlali çox.
 Əmma ki, onun, heyfa, həmdərdi-həmsirri yox,
 Həmdərdi-həmsirri yox.
 
-(M u s i q i)
+(Musiqi)
 
-Ə r ə b l ə r--
+Ərəblər--
 
 Bilmişdir sənin vardır ismətli gözəl qızın,
 İstər kim, ola sənlə həm qom, həm dost, həm aşina.
 Həm qom, həm dost, həm aşina.
 
-(M u s i q i)
+(Musiqi)
 
-L e y l i n i n a t a s ı--
+Leylinin atası--
 
 Ey tayifeyi-nəcib, mən bu təklifə şadam.
 Xudavəndin əmrilə verdim Leylini getsin,
 İbn-Səlamın olsun.
 
-Ə r ə b l ə r (İbn-Səlama)--
+Ərəblər (İbn-Səlama)--
 
 İbn-Səlam, ilahi
 Səni xoşbəxt eyləsin!
 
-(M u s i q i)
+(Musiqi)
 
-İ b n-S ə l a m--
+İbn-Səlam--
 
 İmdi sən mənə oldun ata-anadan əziz,
 Allah qoysa, mən də ollam sənə oğul yerində,
 Sənə oğul yerində.
 
-Ə r ə b l ə r--
+Ərəblər--
 
 İndi biz gedək toy üçün tədarükə başlayaq,
 Tədarükə başlayaq.
 
-(H a m ı gedir. L e y l i çıxıb qatar oxuyur.)
+(Hamı gedir. Leyli çıxıb qatar oxuyur.)
 
-L e y l i--
+Leyli--
 
 Xilafi-rəyim ilə, ey fələk, mədar etdin,
 Məni gül istər ikən mübtəlayi-xar etdin….

@@ -34,7 +34,7 @@ eşidib ətrafdakılar şairin nəzərində titrər və əhvalı pərişan olur.
 bir kölgə zahir olur. Əlindəki santur deyilən musiqi aləti ilə şairə
 xitabən:
 
-Ş e i r p ə r i s i
+Şeir pərisi
 
 Şairim! Seyr elə ətrafı, təbiət nə gözəl,
 Bax mənim hüsnümə, inşad elə bir dadlı qəzəl.
