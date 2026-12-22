@@ -304,7 +304,7 @@ Covanni nənəsini həyətdəki stulların birində oturtdu. Nəzirə anasının
 
 – Neynək, ay nənə, daha keçib, de görüm indi nə təhərsən?
 
-– Belə boyuna qurban olduğum nəvəni görəndə adam necə olar?! Yaxşıyam. Qurban kişi camaatı yerbəyer eləyib, arvadının yanına gəldi. Murvət qarı günahkar kimi ona baxdı.
+– Belə boyuna qurban olduğum nəvəni görəndə adam necə olar?! Yaxşıyam. Qurban kişi camaatı yerbəyer eləyib, arvadının yanına gəldi. Mürvət qarı günahkar kimi ona baxdı.
 
 – Ay Vəliş nəvəsi, biz səninlə qabaqcadan şərt kəsmişdik axı, uşaq gələndə az ah-uf eləyəsən. Bir Quran söz danışmışdıq, bəs olar necə oldu?..
 

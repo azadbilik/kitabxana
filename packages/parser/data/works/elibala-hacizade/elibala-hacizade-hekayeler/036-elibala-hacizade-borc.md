@@ -273,7 +273,7 @@ Söz arası da deyərəm ki, ana, bax bu dovğanı sənin gələcək gəlinin bi
 
 – Niyə bişirmirəm? Lap əlasından– dedi–bir dovğa bişirrəm ki, dadı damağından getməz...
 
-Bir az sonra mən bazardan göy-göyərti, qatıq alıb gətirdim. Sunbül yataqxanamızın mətbəxində dovğa bişirdi. Hər şeyi hazırlayıb dedi:
+Bir az sonra mən bazardan göy-göyərti, qatıq alıb gətirdim. Sünbül yataqxanamızın mətbəxində dovğa bişirdi. Hər şeyi hazırlayıb dedi:
 
 – Mən də gedərdim, Cavad, ancaq...
 

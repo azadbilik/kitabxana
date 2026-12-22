@@ -14,4 +14,4 @@ status: DRAFT
 Dur, səhnəyə şou-filan gətirmə!
 Həqiqi sənətə yalan gətirmə!
 İlan mələməyə nə çoxdur küdru.
-Muşfiqin bağına ilan gətirmə!
+Müşfiqin bağına ilan gətirmə!

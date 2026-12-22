@@ -279,7 +279,7 @@ I. Koroğlunun bir atı var, (2 dəfə)
 Qırat deyərlər adına. (2 dəfə)
 Qırat yaman gündə yetər (2 dəfə)
 Koroğlunun imdadına. (2 dəfə)
-Koroglunun imdad?na, hey!…
+Koroğlunun imdad?na, hey!…
 Koroğlunun imdadına. (2 dəfə)
 
 II. Bir nəfər igid gərək, (2 dəfə)

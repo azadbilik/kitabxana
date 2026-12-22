@@ -35,7 +35,7 @@ Fatma Məsmənin salamını aldı. İşarə elədi ki, kündələri yaxma yığ.
 
 Məsmənin verdiyi kündələri vərdənə altında yayır, burmacı ilə naxışlayır, yumurta sarısı sürtür, bir çimdik zəyrək səpir, sonra təndirin qızarmış yerini nişan alır, üzünü yana tutub istiyə cumulur, çörəyi yapıb tez qalxırdı.
 
-Təndirin bir tərəfi dolmamış, o biri tərəfdə çörək qızarır, köpürdü. Fatma qırğı kimi özünü təndiri toxuyur, kəhrəba kimi sarı çörəkləri əlində çıxarıb, buğlana-buğlana süfrənin üstünə atırdı. Mesmə də isti çörəyi sahmanlayır, bir-birindən aralı qoyur, soyudurdu; ötüb keçən uşağa, qonum-qonşuya "iyi gələr" deyə kəsib verirdi. Fatma öz qızı üçün, Bakıda oxuyan oğlu və Məsmənin uşaqları üçün ayrıca yağlı fətir kündəsi hazırlamışdı. Xəmirin axır-uxurunda bunları da yapacaq idi. Qəfildən külək qopdu, həyəti tozanaq bürüdü.
+Təndirin bir tərəfi dolmamış, o biri tərəfdə çörək qızarır, köpürdü. Fatma qırğı kimi özünü təndiri toxuyur, kəhrəba kimi sarı çörəkləri əlində çıxarıb, buğlana-buğlana süfrənin üstünə atırdı. Məsmə də isti çörəyi sahmanlayır, bir-birindən aralı qoyur, soyudurdu; ötüb keçən uşağa, qonum-qonşuya "iyi gələr" deyə kəsib verirdi. Fatma öz qızı üçün, Bakıda oxuyan oğlu və Məsmənin uşaqları üçün ayrıca yağlı fətir kündəsi hazırlamışdı. Xəmirin axır-uxurunda bunları da yapacaq idi. Qəfildən külək qopdu, həyəti tozanaq bürüdü.
 
 – Qanadı qurumuş, bir möhlət vermədi çörəyi yığışdıraq.
 

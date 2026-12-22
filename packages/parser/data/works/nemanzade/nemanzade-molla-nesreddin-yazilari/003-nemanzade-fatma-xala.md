@@ -37,15 +37,15 @@ Qatırlı şəhəri ile Heydərli pirinin arası iki saatlıq yoldur.
 
 Heydərli piri çox kəramətli pindi. Bu pirin barəsində çox söz danışmaq olardı, amma şamaxılıların xatirəsi üçün danışmırıq.
 
-Kerbəlayi Xalıqverdi atı çekdi küçəyə ve arvadı Fatma xalanı tərkinə alıb düşdü yola.
+Kərbəlayi Xalıqverdi atı çekdi küçəyə ve arvadı Fatma xalanı tərkinə alıb düşdü yola.
 
 Ər və övrət söhbet edə-edə gedirdilər. Ər məsələn belə söhbət edirdi: Fatma, deyəsən at bir az axsayır, mən elə bilirəm ki, nalbənd usta Əli atı mıxa salıb.
 
 Övrət belə söhbet edirdi: a kişi, sən allah, bir mənə de görüm, bu başıdaşlı naldendlər necə qorxmuyur atın qıçlarına mıx vururlar, bəlkə, birdən at təpik atdı?
 
-Kərbəlayı Xalıqverdi cavab verdi ki, Allah adamı saxlasa adama heç zad olmaz. Bir qədər bu cür söhbət edə-edə getmədə idilər ki, birdən naqafil Fatma çığırdı: a kişi, qoyma, başmağım düşdü. Kərbelayi Xalıqverdı atı saxlayıb çöndü yola baxdı, amma bir şey görmədi. Atdan yetə düşüb övrətinə dedi ki, sən yapış cilovdan atı saxla, mən başmağı axtarım.
+Kərbəlayı Xalıqverdi cavab verdi ki, Allah adamı saxlasa adama heç zad olmaz. Bir qədər bu cür söhbət edə-edə getmədə idilər ki, birdən naqafil Fatma çığırdı: a kişi, qoyma, başmağım düşdü. Kərbəlayi Xalıqverdı atı saxlayıb çöndü yola baxdı, amma bir şey görmədi. Atdan yetə düşüb övrətinə dedi ki, sən yapış cilovdan atı saxla, mən başmağı axtarım.
 
-Fatma xala bu sözləri eşitcək tez cavab verdi: yox, yox, başına dolanım, mən qələt edərəm, mən əlimi cilova vura bilmərəm. Kişi cilovu atın boynuna salıb dedi: eybi yoxdu, sən tərpənməsən, at durar. Və özü geri qayıdıb başladı başmağı axtarmağa. At bir qədər durub bir qədəm götürdü. Fatma xala çığırdı: “Ay aman!” At bir qədəm de götürdü. Fatma xala qışqırdı: “Ay aman”. Sonra at başladı yavaş-yavaş qabağa hərəkət etməyə. Bir az da keçəndən sonra Kərbelayi Xalıqverdi övrətindən o qədər uzaq düşdü ki, Fatma xalanın bağırtısı dəxi onun qulaqlarına çatmadı.
+Fatma xala bu sözləri eşitcək tez cavab verdi: yox, yox, başına dolanım, mən qələt edərəm, mən əlimi cilova vura bilmərəm. Kişi cilovu atın boynuna salıb dedi: eybi yoxdu, sən tərpənməsən, at durar. Və özü geri qayıdıb başladı başmağı axtarmağa. At bir qədər durub bir qədəm götürdü. Fatma xala çığırdı: “Ay aman!” At bir qədəm de götürdü. Fatma xala qışqırdı: “Ay aman”. Sonra at başladı yavaş-yavaş qabağa hərəkət etməyə. Bir az da keçəndən sonra Kərbəlayi Xalıqverdi övrətindən o qədər uzaq düşdü ki, Fatma xalanın bağırtısı dəxi onun qulaqlarına çatmadı.
 
 Heyvan köhnə vətəndəki axurunu yadına salıb bir baş Təzəkli kəndinə çapmaqda idi. Yazıq Fatma xala hər iki əllərini yuxan qaldırıb “ay aman” deyə-deyə nərə çəkirdi. At Fatma xalanı götürüb qaçmaqda olsun, gələk Təzəkli kəndinə.
 

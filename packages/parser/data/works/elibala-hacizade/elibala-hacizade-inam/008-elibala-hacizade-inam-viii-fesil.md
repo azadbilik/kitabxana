@@ -79,7 +79,7 @@ Umleyla içərisinə ağ alülə düyüsü tökülmüş sininin üzərindən ba�
 
 – Axşam əzizdir, ancaq iş daha vacibdir, Umu. Soltan buruqda məni gözləyəcək. Onun da ailəsi var, uşaqları var, yolunu gözləyəcəklər.
 
-Rustəmin səsi qəti və aydındı. Umleyla ərinin bu sözlərinə etiraz eləmədi, bilirdi ki, faydasızdı. Ancaq o, pəncərədən bomboz bozarmış havaya, sonra stolun üstə yığılmış bayram süfrəsinə fikir verdi və qəmli-qəmli:
+Rüstəmin səsi qəti və aydındı. Umleyla ərinin bu sözlərinə etiraz eləmədi, bilirdi ki, faydasızdı. Ancaq o, pəncərədən bomboz bozarmış havaya, sonra stolun üstə yığılmış bayram süfrəsinə fikir verdi və qəmli-qəmli:
 
 – Belə axşamda, Rüstəm? – dedi.
 

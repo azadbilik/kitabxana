@@ -51,7 +51,7 @@ Güləndam arvad əllərini dizlərinin üstünə qoyub ayağa durdu:
 
 Güləndam arvad ocağına çır-çırpı yığdı, sonra dizini yerə qoyub ocaq alışana qədər üfürdü: – Gözümüz çıxdı tay. – Sonra gəlib əri ilə üzbəüz dayandı.
 
-– Bax, neynirsən Qaçay müəllim nə təhər adamdır? Qaçay sənin tay-tuşundu, yoxsa mənim? Sən deynən Qaçayın dədəsi nə təhər adam olub, nənəsi nə təhər adam olub, mən deyim ki, hə. Yoxsa Qacay kimə nə eləyəndi...
+– Bax, neynirsən Qaçay müəllim nə təhər adamdır? Qaçay sənin tay-tuşundu, yoxsa mənim? Sən deynən Qaçayın dədəsi nə təhər adam olub, nənəsi nə təhər adam olub, mən deyim ki, hə. Yoxsa Qaçay kimə nə eləyəndi...
 
 Şükür kişi «heyvagülü» papağını çıxarıb dizinə keçirtmişdi. Güləndam arvad alt evə girib ondan soruşdu:
 
@@ -123,7 +123,7 @@ Qaçay ikipudluq daşları yan-yana yığıb tutacağından məftillə bir-birin
 
 – Sabahınız xeyir, Şükür kişi.
 
-Qacay dayandı. Şükür kişi də özündən asılı olmayaraq atın cilovunu çəkdi: – Xeyirdimi, belə səhər-səhər, müəllim? Qaçay əlindəki bir dəstə qanqalı ona göstərib dedi:
+Qaçay dayandı. Şükür kişi də özündən asılı olmayaraq atın cilovunu çəkdi: – Xeyirdimi, belə səhər-səhər, müəllim? Qaçay əlindəki bir dəstə qanqalı ona göstərib dedi:
 
 – Heç... Qanqal yığmaqdan gəlirəm.
 

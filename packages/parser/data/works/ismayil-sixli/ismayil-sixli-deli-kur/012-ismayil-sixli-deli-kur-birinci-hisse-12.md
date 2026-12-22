@@ -54,7 +54,7 @@ Bu sözdən sonra Şamxal tüfəngin çaxmağını çevirdi. Xəzinənin boş ol
 
 Şamxal sakitcə papirosunu sümürüb, tüstünü göyə üfürdü, Çərkəz dostunun da həyəcan keçirəcəyini, bu xəbəri eşidən kimi əl-ayağa düşəcəyini və onun dərdinə şərik olacağını gözləyirdi. O, elə zənn edirdi ki, Şamxal dərhal tüfəngi götürəcək, yerin altında da olsa, Güləsəri axtarıb tapacaqlar. Çərkəz xeyli vaxtdan bəri Şamxalın Güləsərə meyl saldığını duyduğundan, buna daha çox əmin idi. O, üzdə bir söz deməsə də, bunu etiraf etməyə məcbur olur, elə ona görə də dar ayaqda Şamxala dərdini açıb kömək istəyirdi. Ancaq Çərkəzin gözlədiyinin əksinə bu xəbər Şamxalı narahat etmədi. O, sakitcə papirosunu sümürdü, sonra da xəncərini yana çəkib çöməldi. Çərkəz də tüfəngini dizinin üstünə qoyub, onun yanında sallağı oturdu. Aralığa sükut çökdü. Çərkəz ondan cavab gözləyir, həm də bir az tələsmək lazım olduğunu söyləmək istəyirdi. Şamxal isə tüstünü ciyərlərinə doldurur, heç nədən xəbəri olmayan Çərkəzə nə deyəcəyini, qızı özü götürüb qaçdığını necə xəbər verəcəyini bilmirdi. Əsl həqiqəti ondan gizlətsinmi, yoxsa "bacın burdadır, görüşmək istəyirsənsə dur, evə gedəkmi" - desin? Bu xəbəri Çərkəz necə qarşılayacaq?
 
-Samxal papirosunu sümürüb kənara atdı. Səbirsizliklə cavab gözləyən Çərkəzin üzünə belə baxmadan sakitcə dilləndi;
+Şamxal papirosunu sümürüb kənara atdı. Səbirsizliklə cavab gözləyən Çərkəzin üzünə belə baxmadan sakitcə dilləndi;
 
 – Hansı tərəfə getmək fikrindəsən?
 

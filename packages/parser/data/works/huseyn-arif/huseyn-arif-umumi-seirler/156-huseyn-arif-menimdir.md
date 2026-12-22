@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=106
 status: DRAFT
 ---
-Şəttar Bəhlulzadənin “Füzuli” tablosu önündə
+Səttar Bəhlulzadənin “Füzuli” tablosu önündə
 
 Çatılan qaşınla qaşımı çatdın,
 Qarşında əyilən qamət mənimdir.

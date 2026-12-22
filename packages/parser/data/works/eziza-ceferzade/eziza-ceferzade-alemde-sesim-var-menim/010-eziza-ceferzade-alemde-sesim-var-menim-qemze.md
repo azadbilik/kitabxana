@@ -97,7 +97,7 @@ Tubnisə bir az da qızarıb əlini uzatdı və Qəmzənin gülə-gülə "Allah 
 
 Şirvanda xan olmuşam,
 
-Çındə xaqan olmuşam,
+Çində xaqan olmuşam,
 
 Əlim yardan üzülüb
 

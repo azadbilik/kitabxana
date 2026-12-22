@@ -741,7 +741,7 @@ Məhəmməd çırtıq çala-çala ayağa durdu:
 
 ...Nurunu, Rə’nanı tanıyanlardan yalnız iki nəfər sevinmədi bu sövdaya. Bir Rasim, bir də Qədir. Qədir and içdi ki, onların qapısını tanımayacaq. Rasim Rə’nanı sanki yenidən kəşf etdiyini duydu: «Qəribə qızdır Rə’na, — deyə öz-özünə düşündü. — Məni bəyənmədi. Nə olar ki, on beş yaş böyükdüm ondan. Axı, mən onu sevirdim, elə indi də sevirəm. Sənətim, az-çox varım. Evim! Xoşbəxt olardıq. Nurunun axı evi yoxdur. Gəlib qayınana qoltuğuna sığınacaq demək. Qəribə kişilər yetişib son vaxtlar. Arvadın evinə girirlər. Bunu özlərinə heç ar da bilmirlər. Bir ər-arvad tanıyıram. Arvadın qırx beş yaşı var, kişinin otuz. Otuz yaşlı bədbəxt bu qırx beş yaşlını alıb! Alıba bax ey... Evinə girib arvadın. Arvad yüz kilo gələrdi əvvəllər. Kişi əvvəl də altmış kilodu, indi də. Bax, ay kişilər, bu yüz kiloluq arvad özünü arıqlatdı, elədi incə bir «xanım». Oğlana yaraşsın deyə. Bədbəxt yenə yaraşmadı. Hələ ki, yaşayırlar onlar, guya xoşbəxtdirlər. Rə’na da hələ ki, xoşbəxtdir, görək sonrası nə olacaq.»
 
-Sonrası belə oldu: üç il yaşadılar. İki uşaqları oldu: Fatma, Cingiz. Nuru xoşbəxtdi, dünyanın bəxtəvəriydi. Rə’na da alışmışdı ərinə. İstəyirdi onu. Rə’nanın Nuruya münasibətində eşq-məhəbbət olmasa da, çox yaxşı bir insana rəğbət vardı. Nuru fədakardı, ailəcanlıydı. Bir dəfə Fatmanın ad günündə Nurunun kafedra müdiri Şirvanzadə məzəli bir sağlıq dedi:
+Sonrası belə oldu: üç il yaşadılar. İki uşaqları oldu: Fatma, Çingiz. Nuru xoşbəxtdi, dünyanın bəxtəvəriydi. Rə’na da alışmışdı ərinə. İstəyirdi onu. Rə’nanın Nuruya münasibətində eşq-məhəbbət olmasa da, çox yaxşı bir insana rəğbət vardı. Nuru fədakardı, ailəcanlıydı. Bir dəfə Fatmanın ad günündə Nurunun kafedra müdiri Şirvanzadə məzəli bir sağlıq dedi:
 
 – Mən təklif edirəm ki, bu badələrimizi içək Nurunun və onun həyat yoldaşı Rə’na xanımın sağlığına. Rə’na xanım, sizin çox yaxşı bir ömür dostunuz var. Onun bütün fikri-zikri evdədir. Politexnik institutunun bufetində nə əlamətdar hadisə olursa, onun ilk carçısı Nurudur. Bufetə toyuq, yumurta, portağal, nə bilim nə gəldisə, Nuru çantasını doldurur, sonra bizi bu işə sövq edir. Ya da, məsələn, institutdan çıxmışıq, evə gedirik. Nuru elə o dükana deyir, bu dükana deyir. Hələ bahar gələndə sən onun qayğılarını görəsən! Tez-tez məndən icazə alıb qaçır bazara. Tər meyvədən, səbzəvatdan alır, sonra da mənim üçün təbliğat aparır. Həsən müəllim, — deyir, — indi elə vaxtdır ki, uşaqların bədəninə gərək vitamin getsin. Mən bir az uzun danışdım, üzr istəyirəm. Özü də elə güman eləməyin ki, mən bunu yumoristik planda deyirəm, yox. Mən bunu ona görə deyirəm ki, Rə’na xanım, sizin ömür dostunuz bütün varlığıyla yuvasına bağlı adamdır. İndi belə kişilər azdır, Rə’na xanım. Sizin ailənizin sağlığına, qoşa qarıyasız, allah mənə də ömür versin sizi saçı-birçəyi ağarmış bir yerdə görüm.
 
@@ -1703,7 +1703,7 @@ Həsənəli sifətdolusu güldü:
 
 Həsənəli danışa-danışa pulları sayırdı. Rə’na əsəbindən titrəyirdi. «Bunun danışığına bax! Pulları da gərək elə burda sayaydı! Bəlkə yoxlayır ki, götürüb-eləyən olub üstündən, ya yox. Haram pul yeyən alçaq! Çox əyri adamları əlli-ayaqlı basıblar türməyə. Qalmısan sən. Sənin kimi tüfeyliləri tutmaq çətindir bir az. Amma geci-tezi var. İndi mən neyləyim? İstəyirəm iti qovan kimi qovum onu, rədd olsun burdan. Amma sonra gəl dayan görüm necə dayanırsan anamın qabağında. Deyəcək nə ixtiyarın var sənin, qonağı evdən qovlayırsan?
 
-Rə’na mətbəxə keçdi. Cingiz onun dalınca yüyürdü:
+Rə’na mətbəxə keçdi. Çingiz onun dalınca yüyürdü:
 
 – Ana, onlar hamısı puldur?
 

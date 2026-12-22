@@ -52,7 +52,7 @@ Buğac dərin fikrə gedib,
 Danışmır heç. Anasıyla
 Gedir yanaşı.
 Suallara cavab gəzir
-Zubeydə xatın.
+Zübeydə xatın.
 Birdən durur, yüyənini
 Çəkir tez atın.
 – Tez gedək! Atandan

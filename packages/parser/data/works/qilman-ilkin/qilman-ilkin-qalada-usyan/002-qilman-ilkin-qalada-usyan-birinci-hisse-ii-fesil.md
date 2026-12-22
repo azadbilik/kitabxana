@@ -194,7 +194,7 @@ Smirnov fikrə getdi və birdən nəyi isə xatırlayıbmış kimi dedi:
 
 – Cənab zabitlər, siz bizim partiyanı təhqir edirsiniz. Cənab Xaçaturyans ən alicənab şəxsiyyətlərdən biridir. Onun ləyaqətinə belə sözlər yaraşmaz, cənab zabit!
 
-Xacaturyans da ayağa qalxdı. Smirnov başını stolun üstündən qaldırmadan onu altdan-yuxarı süzdü; əlini uzadıb, boçkaya oxşayan bu adamın çiynindən basmaq, yerə oturtmaq istədi. Lakin Xaçaturyans stoldan xeyli aralanmışdı.
+Xaçaturyans da ayağa qalxdı. Smirnov başını stolun üstündən qaldırmadan onu altdan-yuxarı süzdü; əlini uzadıb, boçkaya oxşayan bu adamın çiynindən basmaq, yerə oturtmaq istədi. Lakin Xaçaturyans stoldan xeyli aralanmışdı.
 
 Qasse onların həqiqətdə də stoldan qalxıb getmək istədiklərini gördükdə, işarə ilə oturmalarını xahiş etdi.
 
