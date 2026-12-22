@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 6
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
+sameTextAs:
+  - mucrum-kerim-menim
 status: DRAFT
 ---
 Ey mənim ilən həmdəm olan bivəfa,

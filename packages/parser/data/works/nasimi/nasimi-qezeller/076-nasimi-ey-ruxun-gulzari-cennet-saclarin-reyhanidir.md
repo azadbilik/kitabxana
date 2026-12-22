@@ -11,6 +11,8 @@ form: GHAZAL
 order: 76
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20r%C3%BCx%C3%BCn%20g%C3%BClzari-c%C9%99nn%C9%99t%2C%20sa%C3%A7lar%C4%B1n%20reyhan%C4%B1d%C4%B1r
+sameTextAs:
+  - cahansah-heqiqi-ey-ruxun-gulzari-cennet-saclarin-reyhanidir
 status: DRAFT
 ---
 Ey rüxün gülzari-cənnət, saçların reyhanıdır,

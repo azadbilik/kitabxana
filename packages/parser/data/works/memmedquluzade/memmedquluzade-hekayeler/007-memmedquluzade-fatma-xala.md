@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 7
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258039834.pdf#page=171'
+sameTextAs:
+  - nemanzade-fatma-xala
 status: DRAFT
 ---
 Dünyada çox arvadların başmaqları düşüb, xah at üstə gedən vaxt, xah arabadan ya faytondan, xah dəmir yol ilə gedəndə.

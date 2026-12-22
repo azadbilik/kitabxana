@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 163
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=271'
+sameTextAs:
+  - nemanzade-ziyaret
 status: DRAFT
 ---
 Sən deyirsən “mənim qulağım var, hər şeyi eşidirəm”.

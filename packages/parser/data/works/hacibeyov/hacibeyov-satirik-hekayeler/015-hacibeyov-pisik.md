@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 15
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8469&pno=185'
+sameTextAs:
+  - nemanzade-pisik
 status: DRAFT
 ---
 Uşaqlıqda nənəmiz bizim üçün bir nağıl deyərdi. O nağılın başı bu idi ki: bircəciyi var idi, bircəciyi yox idi, bircə qarı var idi. Bir gün getdi su üstə, sürüşdü düşdü buz üstə.

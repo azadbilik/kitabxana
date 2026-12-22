@@ -566,8 +566,22 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
 
     this.views.set(work.id, (this.views.get(work.id) ?? 0) + 1);
 
+    // The same text under other authors' names, where they are published
+    const sameText = work.sameTextAs.length
+      ? await this.prisma.work.findMany({
+          where: { slug: { in: work.sameTextAs }, ...VISIBLE_WORK },
+          select: {
+            slug: true,
+            titleAz: true,
+            titleRu: true,
+            titleEn: true,
+            author: { select: { slug: true, nameAz: true, nameRu: true, nameEn: true } },
+          },
+        })
+      : [];
+
     // The scanned book the text was transcribed from, opened at the work's page
-    return { ...work, scan: await this.scans.forWork(work) };
+    return { ...work, sameText, scan: await this.scans.forWork(work) };
   }
 
   /** The prev/next navigation — most performance-critical query */

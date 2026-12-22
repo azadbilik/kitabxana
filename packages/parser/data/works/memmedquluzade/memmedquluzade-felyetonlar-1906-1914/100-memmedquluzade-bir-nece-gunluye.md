@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 100
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=176'
+sameTextAs:
+  - nemanzade-bir-nece-gunluye-zovci-axer-meselesi
 status: DRAFT
 ---
 Zövci-axər məsələsi

@@ -11,6 +11,8 @@ year: 1907
 order: 21
 sourceNote: >-
   https://omarfaig.info/oyun-oyuncaq/
+sameTextAs:
+  - memmedquluzade-oyun-oyuncaq
 status: DRAFT
 ---
 Yox, vallah, belə olmaz! Axır yuxanda Allah var, axır dünyada bir haqq-hesab var, axır hər bir işin bir qaydası var, yoxsa adam başına deyil ki, hər nə bilir elə də eləsin. Bir il bundan qabaq siz mənə kağız yazıb yalvardınız ki, ay Molla Nəsrəddin, sən allah biz gəncəlilərə sataşma, biz özgə şəhərlərin camaatı kimi bikar oturmamışıq, biz “Drama cəmiyyəti” açmışıq, bizim “Nəşr-maarifimiz” var, biz “Cəmiyyəti-xeyriyyə” tikmişik.

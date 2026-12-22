@@ -11,6 +11,8 @@ year: 1907
 order: 14
 sourceNote: >-
   https://omarfaig.info/bir-nece-gunluye-molla-nasreddin/
+sameTextAs:
+  - memmedquluzade-bir-nece-gunluye
 status: DRAFT
 ---
 Məcmuəmizin 19 və 20-ci nömrələrində “Zövci-axər” məsələsinə dair dərc olunan məqalələri biz yazanda yəqin eləmişdik ki, hər bir qeyrətli, namuslu və vicdanlı müsəlman bu məqalələri oxuyanda müsəlmanların vəhşi adətlərinə çoxluca güləcək və bizə də mərhəbalar söyləyəcək. Amma indi nə görürük? İndi görürük ki, bəzi saqqalları qırmızı və beyinləri sarı müsəlmanlar bizim sözümüzü əsla başa düşmüyüb deyirlər ki, “Molla Nəsrəddin şəriəti istehza edir”.

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
+sameTextAs:
+  - razi-el-sairi-gelmedi
 status: DRAFT
 ---
 Gecə gündüz intizarın çəkərəm,

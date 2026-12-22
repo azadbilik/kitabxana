@@ -10,6 +10,8 @@ genre: POEM
 year: 1912
 order: 17
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8415&pno=128'
+sameTextAs:
+  - semed-mensur-seni-men-sevmeyirem-sevmeyirem
 status: DRAFT
 ---
 Bir zaman millətimiz alim idi,

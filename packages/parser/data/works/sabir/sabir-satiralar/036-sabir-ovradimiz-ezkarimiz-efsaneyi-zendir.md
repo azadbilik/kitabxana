@@ -11,6 +11,8 @@ year: 1907
 order: 36
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96vrad%C4%B1m%C4%B1z%2C%20%C9%99zkar%C4%B1m%C4%B1z%20%C9%99fsaneyi-z%C9%99ndir
+sameTextAs:
+  - memmedquluzade-biz
 status: DRAFT
 ---
 Övradımız, əzkarımız əfsaneyi-zəndir,

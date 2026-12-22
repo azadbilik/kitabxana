@@ -10,6 +10,8 @@ genre: POEM
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0ranl%C4%B1lar%20(Bayram%C9%99li%20Abbaszad%C9%99)
+sameTextAs:
+  - sabir-sure-gelib-sad-olun-iranlilar
 status: DRAFT
 ---
 Şurə gəlib şad olun, iranlılar!

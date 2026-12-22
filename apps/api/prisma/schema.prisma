@@ -267,6 +267,9 @@ model Work {
   sourceId      String?  @unique
   // Old slugs that 301-redirect to the current one
   previousSlugs String[] @default([])
+  // Works with the same text under another author's name (a disputed or mistaken attribution):
+  // the page links to them and leaves the question open
+  sameTextAs String[] @default([])
 
   status    PublishStatus @default(DRAFT)
   viewCount Int           @default(0)

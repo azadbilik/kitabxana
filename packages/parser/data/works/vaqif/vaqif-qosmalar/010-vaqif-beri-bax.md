@@ -7,8 +7,11 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/B%C9%99ri%20bax%20(Molla%20P%C9%99nah%20Vaqif)'
+sameTextAs:
+  - kemter-el-sairi-beri-bax
 status: DRAFT
 ---
 Ala gözlü, sərvi boylu dilbərim,

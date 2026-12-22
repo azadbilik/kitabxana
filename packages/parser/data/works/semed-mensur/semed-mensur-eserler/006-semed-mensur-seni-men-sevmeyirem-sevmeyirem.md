@@ -10,6 +10,8 @@ genre: POEM
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99ni%20m%C9%99n%20sevm%C9%99yir%C9%99m%2C%20sevm%C9%99yir%C9%99m
+sameTextAs:
+  - sehhet-seni-men-sevmeyirem-sevmeyirem
 status: DRAFT
 ---
 Bir zaman millətimiz alim idi,

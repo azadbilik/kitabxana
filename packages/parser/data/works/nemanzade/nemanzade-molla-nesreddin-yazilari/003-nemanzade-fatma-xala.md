@@ -11,6 +11,8 @@ year: 1906
 order: 3
 sourceNote: >-
   https://omarfaig.info/fatma-xala-molla-nasreddin/
+sameTextAs:
+  - memmedquluzade-fatma-xala
 status: DRAFT
 ---
 Dünyada çox arvadların başmaqları düşüb, xah at üstə gedən vaxt xah arabadan ya faytondan, xah dəmir yol ilə gedəndə. Mənim bir dostum var, nağıl edir ki, bir neçə il bundan qabaq övrətlə Xorasana gedən vaxt övrətinin başmaqları otuz dörd dəfə faytondan düşdü, iyirmi bir dəfə dəmiryolda gedən zaman pilləkanları enib-çıxanda düşdü ve yüz qırx altı dəfə İranda at yolu ilə gedəndə düşdü.

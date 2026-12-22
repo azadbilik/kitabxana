@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 11
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
+sameTextAs:
+  - mucrum-kerim-qilmisan
 status: DRAFT
 ---
 Eşitmişəm bir neçə əhvalını,

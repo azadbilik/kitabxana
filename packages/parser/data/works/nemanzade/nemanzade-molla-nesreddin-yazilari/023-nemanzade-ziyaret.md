@@ -11,6 +11,8 @@ year: 1908
 order: 23
 sourceNote: >-
   https://omarfaig.info/ziyaret/
+sameTextAs:
+  - memmedquluzade-ziyaret
 status: DRAFT
 ---
 Sen deyirsən “mənim qulağım var, hər şeyi eşidirəm”. Hə, sen hər şeyi eşidirsən? Eylədə de görüm, eşidibsənmi menim nəvəm Gullünün əhvalatını? Heç eşitməyibsən? Eylədə necə də deyirsən ki, “mənim qulağım var”.

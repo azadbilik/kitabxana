@@ -11,6 +11,8 @@ year: 1907
 order: 10
 sourceNote: >-
   https://omarfaig.info/qayirma-hadisler/
+sameTextAs:
+  - memmedquluzade-qayirma-hedisler
 status: DRAFT
 ---
 Biz keçən vaxtlarda bir dəfə bunu demişik ki, vaizlərimiz məscidlərdə süylədikləri hədisələrin yüz hissədən doxsan doqquz hissəsi qayırma hədisdir.

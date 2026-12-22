@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/D%C9%99ll%C9%99k%20(%C5%9Feir)'
+sameTextAs:
+  - cabbarli-dellek
 status: DRAFT
 ---
 ... nski küçədə Qarı nəvəsi Cuqqulu dəllək dükanını açıb, bir azdan sonra dəllək dükanı da səhvən dönüb olub qumarxana. İmdi əgər Cuq¬qulu qumar oynatmasa, şətəl pulu cibindən çıxacaq. Əgər oynatsa, dəlləkliyi yaddan çıxacaq. Odur ki, həmi qumar oynadır, həmi baş qırxır. Deməli, hər barədə də qırxır.

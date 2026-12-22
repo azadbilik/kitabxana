@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 20
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=39901&pno=17'
+sameTextAs:
+  - nasimi-ey-ruxun-gulzari-cennet-saclarin-reyhanidir
 status: DRAFT
 ---
 Ey rüxün gülzari-cənnət, saçların reyhanidir,

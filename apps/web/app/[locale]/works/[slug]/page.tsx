@@ -497,6 +497,20 @@ export default async function WorkPage({ params, searchParams }: Props) {
         </p>
       )}
 
+      {(work.sameText?.length ?? 0) > 0 && (
+        <p className="work-map">
+          {t('same_text')}{' '}
+          {work.sameText.map((o: any, i: number) => (
+            <span key={o.slug}>
+              {i > 0 && ', '}
+              <Link prefetch={false} href={workPath(locale, o.slug)}>
+                {localized(o.author, 'name', locale)}, «<bdi {...titleLang(localized(o, 'title', locale) ?? o.titleAz)}>{localized(o, 'title', locale) ?? o.titleAz}</bdi>»
+              </Link>
+            </span>
+          ))}
+        </p>
+      )}
+
       {(work.artworks?.length ?? 0) > 0 && (
         <ArtworkGallery artworks={work.artworks} locale={locale} initial={4} heading={tGallery('this_passage')} />
       )}

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Yetirr%C9%99m'
+sameTextAs:
+  - mucrim-kerim-yetirerem
 status: DRAFT
 ---
 Könül, səbr et, gəl eyləmə əlaman,

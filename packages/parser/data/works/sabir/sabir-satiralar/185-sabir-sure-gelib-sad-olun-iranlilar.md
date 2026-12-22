@@ -11,6 +11,8 @@ year: 1910
 order: 185
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eur%C9%99%20g%C9%99lib%20%C5%9Fad%20olun%2C%20iranl%C4%B1lar!
+sameTextAs:
+  - bayrameli-abbaszade-iranlilar
 status: DRAFT
 ---
 Şurə gəlib şad olun, iranlılar!

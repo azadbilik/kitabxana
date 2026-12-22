@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 24
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258039834.pdf#page=632'
+sameTextAs:
+  - sabir-ovradimiz-ezkarimiz-efsaneyi-zendir
 status: DRAFT
 ---
 Övradımız, əzkarımız əfsaneyi-zəndir,

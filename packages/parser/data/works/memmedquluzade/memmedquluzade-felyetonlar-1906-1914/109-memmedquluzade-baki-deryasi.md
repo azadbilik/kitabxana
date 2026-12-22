@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 109
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=193'
+sameTextAs:
+  - nemanzade-baki-deryasi
 status: DRAFT
 ---
 Nə gözəlsən, ey Bakı dəryası! Və necə xoşbəxtsən, ey Bakı dəryası! Ey Bakı dəryası, ey dəryaların seçilmişi! Ey göllərin padşahı! Nə göl kimi gölsən, ey Bakı dəryası, çünki yer üzündə sənin kimi böyük göl yoxdu! Nə dərya kimi dəryasan, Bakı dəryası, çünki çəkilib şir kimi durmusan kənarda və heç bir özgə dəryalara qarışmırsan, heç kəs ilə işin yoxdur!

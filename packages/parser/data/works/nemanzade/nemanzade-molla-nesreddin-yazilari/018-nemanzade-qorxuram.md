@@ -11,6 +11,8 @@ year: 1907
 order: 18
 sourceNote: >-
   https://omarfaig.info/qorxuram/
+sameTextAs:
+  - memmedquluzade-qorxuram
 status: DRAFT
 ---
 “İrşad” yatan kimi bir neçə gün müsəlmanlar başladılar haray-dad eləməyə ki, “ay aman, qoymuyun “İrşad” əldən getsin!”.

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 115
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=202'
+sameTextAs:
+  - nemanzade-qorxuram
 status: DRAFT
 ---
 “İrşad” yatan kimi bir neçə gün müsəlmanlar başladılar haray-dad eləməyə ki, “ay aman, qoymuyun “İrşad” əldən getsin!”

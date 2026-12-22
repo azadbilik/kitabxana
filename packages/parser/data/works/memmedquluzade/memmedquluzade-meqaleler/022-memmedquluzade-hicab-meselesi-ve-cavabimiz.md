@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 22
 sourceNote: 'https://www.kitabxana.net/files/books/file/1262796743.pdf#page=142'
+sameTextAs:
+  - nemanzade-hicab-meselesi-ve-cavabimiz
 status: DRAFT
 ---
 Dünyada hər cür çətin və xariqüladə bir məsələ bəsirət və insaf ilə müzakirə olunsa, şəksiz, həqiqət tərəfi axtarılar. Həqiqət axtarılan yerdə də mütləq ixtilaf olur. Şüurlu ixtilaf isə, əlbət şüurlu ittihadı meydana gətirir. Hər halda, möhkəm və davamlı ittihad məhz fəhm və bəsirət yolu ilə olan ixtilafdadır. Bu səbəblədir ki, “ixtilafü ümməti rəhmətün” buyurulubdur. Amma, heyf ki, zəmanəmizin biz mollaları arasındakı ixtilaf aləmin başına böyük bir bəla olubdur. Nə cür olmasın ki, əqli ilə şəri dəlillər ilə mübahisə edib həqiqəti axtaracağımız yerdə, hər birimiz başımıza bir avam dəstəsi yığıb “təkfir” silahilə vuruşmağa başlayırız. Gözəl şəriəti əldə bəhanə edib biçarə avam camaatı öz qərəz və mərəzimizə alət edirik. Dəstə riyasətliyini, avamlıqdan gələn mənfəəti-şəxsiyyəni həmişə saxlamaq üçün araya min cür böhtan və təvil salırıq. Heç mümkün deyil ki, biz mollalar öz aramızda, öz qaydasilə müzakirə və mübahisə edib axırda bir tərəfə tabe olaq: görəcəksən ki, bir paramız əcələ bir dəstə sazlayıb qışqırırıq: filankəs, məsələn, hicabı inkar edib dinindən çıxıb, onun qanı halaldır. Biçarə camaat da elə güman edir ki, bu cür mollaların qeyrət və namusları bu cür həqarətə davam gətirə bilmir; elə zənn edir ki, bir para mollalarımızda doğrudan din, millət və vətən qanı var və o qan qoymur ki, müsəlmanların haqq və etiqadına toxunsunlar.

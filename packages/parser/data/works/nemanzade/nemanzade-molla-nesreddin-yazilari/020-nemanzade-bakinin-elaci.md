@@ -11,6 +11,8 @@ year: 1907
 order: 20
 sourceNote: >-
   https://omarfaig.info/bakinin-elaci/
+sameTextAs:
+  - memmedquluzade-bakinin-elaci
 status: DRAFT
 ---
 Bakıya lazımdır bir çarə qılmaq, dəxi bundan soııra səbir eləmək mümkün deyil. Heç mümkün deyil səbir eləmək. Bakının üfunəti dünya və alemə dağılıb qoymur nəfəs almağa. Nə qədər Bakı bu halətdədir, Qafqaz müsəlmanlarının tərəqqisi mümkün deyil, o səbəbə ki, hamı gözünü dikib Bakıya və Bakıdan nicat yolu gözləyir, amma nicat əvəzinə şəhərin müzürr həşəratı vilayətlərə dağılıb camaatı puça çıxarmaqdadır. Bakının şöhrəti müsəlmanın fikrini çaşdırır.

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 91
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=160'
+sameTextAs:
+  - nemanzade-qayirma-hedisler
 status: DRAFT
 ---
 Biz keçən vaxtlarda bir neçə dəfə bunu demişik ki, vaizlərimiz məscidlərdə söylədikləri hədislərin yüz hissədən doxsan doqquz hissəsi qayırma hədisdir.

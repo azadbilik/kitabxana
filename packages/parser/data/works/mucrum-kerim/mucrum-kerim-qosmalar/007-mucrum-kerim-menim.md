@@ -7,8 +7,11 @@ collectionSlug: mucrum-kerim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99nim%20(M%C3%BCcr%C3%BCm%20K%C9%99rim)'
+sameTextAs:
+  - mucrim-kerim-menem
 status: DRAFT
 ---
 Ey mənimlə həmdəm olan bivəfa,

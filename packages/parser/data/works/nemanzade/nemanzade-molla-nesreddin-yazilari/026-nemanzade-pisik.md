@@ -11,6 +11,8 @@ year: 1910
 order: 26
 sourceNote: >-
   https://omarfaig.info/pisik/
+sameTextAs:
+  - hacibeyov-pisik
 status: DRAFT
 ---
 Uşaqlıqda nənəmiz bizim üçün bir nağıl deyərdi, o nağılın başı bu idi ki, bircociyi var idi, birceciyi yox İdi, bircə qan var idi. Bir gün getdi su üstə, sürüşdü düşdü buz üstə. Dedi:

@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 117
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=204'
+sameTextAs:
+  - nemanzade-bakinin-elaci
 status: DRAFT
 ---
 Bakıya lazımdır bir çarə qılmaq, dəxi bundan sonra səbr eləmək mümkün deyil. Heç mümkün deyil səbr eləmək. Bakının üfunəti dünya və aləmə dağılıb qoymur nəfəs almağa.

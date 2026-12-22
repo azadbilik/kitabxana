@@ -101,6 +101,7 @@ export async function importWorks(opts: {
       collectionId,
       sourceNote: fm.sourceNote ?? null,
       sourceId: fm.sourceId ?? null,
+      sameTextAs: fm.sameTextAs ?? [],
     };
 
     // Match on the stable import key first, so a renamed slug updates the same row.

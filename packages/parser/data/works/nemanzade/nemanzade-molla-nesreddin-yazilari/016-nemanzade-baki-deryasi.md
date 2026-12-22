@@ -11,6 +11,8 @@ year: 1907
 order: 16
 sourceNote: >-
   https://omarfaig.info/baki-deryasi-molla-nasreddin/
+sameTextAs:
+  - memmedquluzade-baki-deryasi
 status: DRAFT
 ---
 Nə gözəlsən, ey Bakı dəryası! Və nə xoşbəxtsən, ey Bakı dəryası! Ey Bakı dəryası, ey dəryaların seçilmişi! Ey göllərin padşahı! Nə göl kimi gölsən, ey Bakı dəryası, çünki yer üzündə sənin kimi böyük göl yoxdur, nə dərya kimi dəryasan, ey Bakı dəryası, çünki çəkilib şir kimi durmusan kənarda və heç bir özgə dəryalara qarışmırsan, heç kəs ilə işin yoxdur!

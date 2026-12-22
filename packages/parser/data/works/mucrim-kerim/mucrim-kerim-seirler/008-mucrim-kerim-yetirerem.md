@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 8
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
+sameTextAs:
+  - mucrum-kerim-yetirrem
 status: DRAFT
 ---
 Könül, səbr ilə etmə əl-aman,

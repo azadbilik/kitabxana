@@ -11,6 +11,8 @@ year: 1910
 order: 25
 sourceNote: >-
   https://omarfaig.info/n%c9%99-deyim/
+sameTextAs:
+  - memmedquluzade-ne-deyim
 status: DRAFT
 ---
 Ax, kaş dünyada müsəlmanlardan savayı heç bir kəs olmayaydı ve gündə biri qabağımı kəsib soruşmayaydı ki, “o nədir” və “bu nədir”.

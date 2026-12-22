@@ -11,6 +11,8 @@ year: 1909
 order: 24
 sourceNote: >-
   https://omarfaig.info/poctxana/
+sameTextAs:
+  - memmedquluzade-poctxana
 status: DRAFT
 ---
 Men indiyə kimi hele qana bilməmişəm ki, bu poçtxananı unıs neden ötrü icad eləyib. Deyirlər kl, hələ Avropada bundan da dəstgahlı poçtxanalar var. Genə dəmiryolu olmaya, araba yolu olmaya, adamların tərəddüdü olmaya – o vədə tutaq ki, hələ bir yana pul göndərmək, ya kağız göndərmək üçüıı bəlkə poçtxana elə bil İri, sensur alması. Sənəm və sərv qədər laləzar gedən var, Tiflisdən Gəncəyə gedən var, Şokıdən Şırvana gedən var – dəxi poçt neyə lazım: kağız göndərəcəksən, ya pul göndərəcəksən, ya şey göndərəcəksən, çıx bazara, soruş gör gedən kimdi – ver aparsın dinməz-söyləməz, xərcsiz və zəhmətsiz.

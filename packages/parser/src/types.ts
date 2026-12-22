@@ -123,6 +123,8 @@ export interface WorkFrontmatter {
   sourceNote?: string;
   /** Slugs of works this one replaced; the importer adds them so their URLs redirect here */
   previousSlugs?: string[];
+  /** Slugs of works with the same text under another author's name; each page links to the others */
+  sameTextAs?: string[];
   /** Why the work must stay a draft; the importer never publishes it, even with --publish */
   hold?: string;
   status: PublishStatus;

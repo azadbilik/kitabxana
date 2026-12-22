@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 138
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=238'
+sameTextAs:
+  - nemanzade-oyun-oyuncaq
 status: DRAFT
 ---
 Yox vallah belə olmaz! Axı, yuxarıda Allah var, axır dünyada bir haqq-hesab var, axır hər bir işin bir qaydası var, yoxsa adam başına deyil ki, hər nə bilir elə də eləsin.

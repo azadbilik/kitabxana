@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 29
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=106'
+sameTextAs:
+  - memmedquluzade-dellek-seir
 status: DRAFT
 ---
 ... nski küçədə Qarı nəvəsi Cuqqulu dəllək dükanını açıb, bir azdan

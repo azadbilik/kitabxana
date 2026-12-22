@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 279
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=437'
+sameTextAs:
+  - nemanzade-ne-deyim
 status: DRAFT
 ---
 Ax, kaş dünyada müsəlmanlardan savayı heç bir kəs olmayaydı və gündə biri qabağımızı kəsib soruşmayaydı ki, “o nədir” və “bu nədir”.

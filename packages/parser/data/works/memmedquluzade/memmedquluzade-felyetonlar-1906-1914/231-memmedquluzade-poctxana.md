@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: PROSE
 order: 231
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258822507.pdf#page=362'
+sameTextAs:
+  - nemanzade-poctxana
 status: DRAFT
 ---
 Mən indiyə kimi hələ qana bilməmişəm ki, bu poçtxananı urus nədən ötrü icad eləyib. Deyirlər ki, hələ Avropada bundan da dəstgahlı poçtxanalar var. Gənə dəmir yolu olmaya, araba yolu olmaya, adamların tərəddüdü olmaya – o vədə tutaq ki, hələ bir yana pul göndərmək, ya kağız göndərmək üçün bəlkə poçtxana elə bil ki, sensur alması. Sənəm və sərv qədər laləzar gedən var. Tiflisdən Gəncəyə gedən var, Şəkidən Şirvana gedən var – dəxi poçt nəyə lazım: kağız göndərəcəksən, ya pul göndərəcəksən, ya şey göndərəcəksən, çıx bazara, soruş gör gedən kimdiver aparsın dinməz-söyləməz, xərcsiz və zəhmətsiz.

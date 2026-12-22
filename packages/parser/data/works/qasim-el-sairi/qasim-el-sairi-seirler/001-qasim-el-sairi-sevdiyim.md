@@ -9,6 +9,8 @@ scriptDirection: LTR
 genre: POEM
 order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
+sameTextAs:
+  - xeste-qasim-sevdiyim
 status: DRAFT
 ---
 Qədəm basdın didələrim üstünə,
