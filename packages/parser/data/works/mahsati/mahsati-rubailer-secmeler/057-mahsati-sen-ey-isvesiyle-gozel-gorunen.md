@@ -14,7 +14,7 @@ previousSlugs:
   - mahsati-qalx-ey-ikiuzlu-isvekar-oglan
 status: DRAFT
 ---
-ای [...] پر و عشوه گر و رنگ آمیز
+ای [  ] پر و عشوه گر و رنگ آمیز
 برخیز و هزار فتنه بنشان مستیز
 
 چون وعدهٔ خویش و آب روی چاکر
