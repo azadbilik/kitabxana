@@ -209,7 +209,7 @@ Buyurdu ki: “Get, indi rüşd ilə və səlah ilə!”
 
 Sonra nəzərimdən qaib oldu.
 
-Vəqta ki, mən Qum hökumətindən mə’zul olub, çoxlu mal ilə Bağdada varid oldum, xalq məni görməyə gəldilər. O cümlədən Məhəmməd ibn-Osman-Əsədi də gəlib oturdu. Hamı gəlib gedirdi; elə Məhəmməd otururdu və heç danışmırdı. Ürəyimdə çox acığım tuturdu ki, görəsən bu niyə durub getmir? Ta inki məclis münqəzi oldu, Məhəmməd mənə yaxın gəlib dedi ki, mənim ilə sənin mabeyinində bir sirr var, eşit!
+Vəqta ki, mən Qum hökumətindən mə’zul olub, çoxlu mal ilə Bağdada varid oldum, xalq məni görməyə gəldilər. O cümlədən Məhəmməd ibn-Osman-Əsədi də gəlib oturdu. Hamı gəlib gedirdi; elə Məhəmməd otururdu və heç danışmırdı. Ürəyimdə çox acığım tuturdu ki, görəsən bu niyə durub getmir? Tainki məclis münqəzi oldu, Məhəmməd mənə yaxın gəlib dedi ki, mənim ilə sənin mabeyinində bir sirr var, eşit!
 
 Dedim: – Söylə.
 
@@ -469,7 +469,7 @@ Nəcməddin bu təfsil yetişəndən sonra çox mütəğəyyir oldu. Ayağa durd
 
 Məhəmməd Büzürg Ümmid bir adam idi sadəlövh və şəriətə və məzhəbə canü dildən mö’təqid. Çox pərişanhal və mütəğiyyir olub, oğlunun əqidəsindən vəhşət etdi və xalqı cəm edib minbər üstünə çıxdı və əla-rüsul-əşhad oğlunun e’tiqadatına inkari-bəliğ elədi. Necə ki, zikr olundu *.
 
-Naçar Əla-Zikrihissəlam, atasının xofundan tərki-irşad edib təqiyyə üzündən başladı atasının rəvişinin isbatına risalələr yazmağa. Ta inki atası Məhəmməd Büzürg Ümmidin qəlbindən vəhşət rəf’ oldu və özünün vəliəhdlik mənsəbini Əla-Zikrihissəlama təfviz elədi.
+Naçar Əla-Zikrihissəlam, atasının xofundan tərki-irşad edib təqiyyə üzündən başladı atasının rəvişinin isbatına risalələr yazmağa. Tainki atası Məhəmməd Büzürg Ümmidin qəlbindən vəhşət rəf’ oldu və özünün vəliəhdlik mənsəbini Əla-Zikrihissəlama təfviz elədi.
 
 Elə ki, Məhəmməd Büzürg Ümmid fövt oldu, Əla-Zikrihissəlam məsnədi-səltənətə oturub, iddiayi-imamət edib beş yüz əlli doqquzda özünün əşraf və əyanını Ələmövt qalasında cəm edib buyurdu ki, onun eydgahında qiblə tərəfinə bir minbər nəsb etdilər və dörd böyük ələm – birisi qırmızı, birisi yaşıl, birisi sarı və birisi ağ, minbərin dörd tərəfinə qoydular. Rəməzanın on yeddisində minbərə çıxdı. Əvvəl bir xütbeyi-bəliğə oxudu, sonra xitab etdi: Ey camaat, mən imami-zəmanəm və sizin xeyr və şərrinizi və səadət və zəlalətinizi göstərməyə əqlişərif təqazasınca mükəlləfəm. Bilin və agah olun ki, aləm qədimdir və zaman namütənahidir. Yə’ni necə ki, məkanın bidayət və nihayəti yoxdur, zaman dəxi bi-ibtida və intihadır.
 

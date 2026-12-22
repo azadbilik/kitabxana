@@ -195,7 +195,7 @@ Güldü xəlq xəlvəti o görməmişə.
 Baxıban tülkü Çaqçağın üzünə,
 Dirəyib gözlərin onun gözünə,
 Elədi him ona ki: «Ey pəzəvəng<sup>6</sup>,
-Ayısan sən məgər, ya inki pələng!
+Ayısan sən məgər, yainki pələng!
 Bu qədər hövzəlik nədir səndə,
 Vurma bu qədər pənbələr qəndə.
 Zərif ol, çinə naz ilə xörəyi,

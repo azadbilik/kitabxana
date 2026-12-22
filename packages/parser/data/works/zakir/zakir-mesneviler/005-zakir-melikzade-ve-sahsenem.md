@@ -339,7 +339,7 @@ Guya ki, deyilsən xəbərdar əsla.
 Bu əhval elədi yarı püraşüft,
 İstədi ki, ola dildar ilə cüft.
 
-Ta inki eşitdi vəfati-canan,
+Tainki eşitdi vəfati-canan,
 Canan-canan deyib o da verdi can.
 
 Sanmayın afəti-eşq yalandı,

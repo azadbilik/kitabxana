@@ -35,7 +35,7 @@ Təhəmmül etməyə bari-girani-möhnətə, kaş,
 Özümdə səbrü təhəmmül, dizimdə taqət olaydı,
 
 Günüzlü yaridə ya olmayaydı işvəvü naz,
-Bu nazı çəkməyə ya inki, məndə halət olaydı.
+Bu nazı çəkməyə yainki, məndə halət olaydı.
 
 Şərari-şəmilə gördüm yanaldı pərvanə,
 Dedim: bu şivə, nolur əhli-eşqə adət olaydı.

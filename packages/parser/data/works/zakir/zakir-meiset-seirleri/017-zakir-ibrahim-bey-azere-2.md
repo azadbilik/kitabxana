@@ -37,7 +37,7 @@ Bənzəməz onlara hərgiz, özgə nemətdir dügi.
 
 Sərdtərdir, onda yox əsla yübusət maş tək,
 Kef gətirsin badəvəş, ya şireyi-xaşxaş tək,
-Dir həzm olsun və ya inki bədəndə daş tək,
+Dir həzm olsun və yainki bədəndə daş tək,
 Hər məzacilə süluk eylər qohum-qardaş tək,
 Filməsəl pakizə həmdərdü xoş-ülfətdir dügi.
 

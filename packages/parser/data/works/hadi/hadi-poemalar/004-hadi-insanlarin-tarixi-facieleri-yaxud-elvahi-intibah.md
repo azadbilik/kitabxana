@@ -254,7 +254,7 @@ Bu mətəmgahı kim görmüş sürurabad şəklində?
 
 Anandan doğduğun gündən işin fəryadü əfğandır,
 O gündən e'tibarən gözlərin hər gündə giryandır,
-Çocuqkən əmdiyin süddür və ya inki bəyaz qandır,
+Çocuqkən əmdiyin süddür və yainki bəyaz qandır,
 Demək, xunxar vəhşisən, adın hərçənd insandır!
 Nasıl, bədbəxtsən ki, aləmin bir beytüləhzandır?!
 Əzəldən ağlayırsan, son həyatın çox pərişandır,

@@ -37,7 +37,7 @@ Bu əsrdə yarəb hanı Mən ibn Süleyman,
 Bədl eyləyə mənənd-i-Hatəm bahalıqdan.
 
 Yarəb sən özün görmə rəva nakəs və dunə,
-Ta inki ola gərdənimiz xəm bahalıqdan.
+Tainki ola gərdənimiz xəm bahalıqdan.
 
 Yalvartma bizi bir para namərd ləimə,
 Etmə bizə dərdü-qəmi təvam bahalıqdan.

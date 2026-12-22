@@ -45,7 +45,7 @@ Allah baisin evini yıxsın!
 
 Bu sözləri mən yazmazdım, amma bircə cəhətdən yazdım. “Əbvab” kitabını bir yerdə görəndə az qalırıq səcdəyə düşək; amma səcdəyə düşə-düşə yenə qızlarımızı oxuduruq ki, böyüyüb elm və mərifət sahibi olsunlar, yəni məşvərət eləməyə ləyaqətləri olsun.
 
-Bu iki iş bir-birini tutmadı; ondan ötrü ki, xüruci-Dəccali-ləin vəqti xahəd bud ki, mərdüman bazənan dər kar məşvərət konənd. Yəni bir tərəfə baxanda müsəlmançılıqda övrətlə məşvərət eləməyin heç mənası yoxdur; çünki bizim cəmi kitablarımızda yazılıb ki, övrətlərin ağlı naqisdir. Məsələn, sən, ha övrətinə de ki, nə məsləhət görürsən, mən gedirəm bir arvad da alam, ya inki gedirəm mütrüb oynatmağa; söz yox ki, övrət başa düşməyəcək, çünki naqisül-əqldir.
+Bu iki iş bir-birini tutmadı; ondan ötrü ki, xüruci-Dəccali-ləin vəqti xahəd bud ki, mərdüman bazənan dər kar məşvərət konənd. Yəni bir tərəfə baxanda müsəlmançılıqda övrətlə məşvərət eləməyin heç mənası yoxdur; çünki bizim cəmi kitablarımızda yazılıb ki, övrətlərin ağlı naqisdir. Məsələn, sən, ha övrətinə de ki, nə məsləhət görürsən, mən gedirəm bir arvad da alam, yainki gedirəm mütrüb oynatmağa; söz yox ki, övrət başa düşməyəcək, çünki naqisül-əqldir.
 
 Elə “Əbvab” da bu mülahizə ilə müsəlmanlara belə nəsihətlər eləyir; çünki “Əbvabül-cinan” kişilərimizi yaxşı tanıyır.
 

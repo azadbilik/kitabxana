@@ -97,7 +97,7 @@ Saxlar özü başın.
 
 Rahət nəyə lazım edə dünyada məişət,
 Quldurçuluq öyrət.
-Ta inki, qumar oynaya, qətl eyləyə, qarət,
+Tainki, qumar oynaya, qətl eyləyə, qarət,
 Xoşdur belə sənət.
 
 Dünyanı soyub eyləyə hər gün səni xürsənd,

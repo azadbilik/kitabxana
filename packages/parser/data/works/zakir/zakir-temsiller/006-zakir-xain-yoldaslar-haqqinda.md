@@ -72,7 +72,7 @@ Gördük birimizin artıq sinni var –
 Cahıllar əl çəksin o binəvadən,
 Nəsibin istəsin bari-xudadən.
 
-Şol qocaya olsun ta inki qüvvət,
+Şol qocaya olsun tainki qüvvət,
 Bəlkə yol bacara bir neçə müddət”.
 
 Dəvə qaldı labüd laəlac, naçar,

@@ -91,7 +91,7 @@ Məzarın səsi yoxmudur? Dinlə, var.
 Topun səsləri həp sədayi-məzar.
 
 Nə səslərdir, o, mövti-əhmərmidir –
-Və ya inki avazi-məqbərmidir?
+Və yainki avazi-məqbərmidir?
 
 Ləhim düzəxəfşanıdır topların
 Səsi matəm e'lan edər topların.

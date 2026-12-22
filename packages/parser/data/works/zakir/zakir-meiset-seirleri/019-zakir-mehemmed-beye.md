@@ -18,7 +18,7 @@ status: DRAFT
 Bəyazi-çeşmi-məhbuban kimi şəffaf, seyqəlli,
 İçində mərdüməkvəş mən onun bir danə göndərdim.
 
-Və ya inki fərar olmuş qulami-hind kuyindən
+Və yainki fərar olmuş qulami-hind kuyindən
 Tutub saldım, qolu bağlı çəhi-zindanə göndərdim.
 
 Həqarət çeşmi ilə baxma cana, üstüxan sanma,

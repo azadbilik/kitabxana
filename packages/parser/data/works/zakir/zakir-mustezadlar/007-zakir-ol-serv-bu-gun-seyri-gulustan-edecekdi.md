@@ -45,7 +45,7 @@ Dildən dilə düşüdü.
 
 Məşuqə gərəkdir çəkə üşşaq qəmini,
 Dostluq ola baqi.
-Nə inki çala qətli üçün xəncəri-kini,
+Nəinki çala qətli üçün xəncəri-kini,
 Sürçəndə ayağı.
 Yox xublərin, tarı bilir, məzhəbü dini,
 Saf yağıdı, yağı!

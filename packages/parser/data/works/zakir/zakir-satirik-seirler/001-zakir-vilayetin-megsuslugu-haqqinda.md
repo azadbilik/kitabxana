@@ -149,7 +149,7 @@ Laçın seyidgahə qılanda guzar
 İlim-ilim itər bayquş, yapalaq.
 
 Var imiş söhbəti zəmani-mazi,
-Ta inki tərəfeyn oldular razi,
+Tainki tərəfeyn oldular razi,
 On dörd ağac yolu cənabi-qazi
 Beş-altı saatda getdi çaparaq.
 

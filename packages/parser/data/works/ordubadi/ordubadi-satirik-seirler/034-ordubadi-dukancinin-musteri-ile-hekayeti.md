@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=235388&pno=53'
 status: DRAFT
 ---
 Bu sirr komunxozdamı, baqqaldamı yoxsa?
-Ya inki dəmir yoldamı, ya maldamı yoxsa?
+Yainki dəmir yoldamı, ya maldamı yoxsa?
 Ancaq bilirəm günbəgün olmuş bazar ərzan,
 Dükançılar e’lan edib hürriyyəti-vicdan.
 Hər bir mal ucuz, yaxşı keçir əmri-məişət,

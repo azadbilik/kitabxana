@@ -31,7 +31,7 @@ Qaldı rəhgüzərdə biyarü yavər.
 Yox qüdrəti özün çəkə kənarə.
 
 İttifaq, keçirdi əzim qafilə,
-Ta inki gördülər əhvalı belə.
+Tainki gördülər əhvalı belə.
 
 Rəhm eləyib ona əmiri-tüccar,
 Buyurdu, yük üstə qoyub çarvadar,
@@ -252,7 +252,7 @@ Dedi: “yaz atana, elə sifariş;
 Əgər gördüm xacə Əhməd oğlusan,
 Düxtarimi səndən boşatmazam mən.
 
-Və ya inki tapam sözündə yalan,
+Və yainki tapam sözündə yalan,
 Qızımın talağın vermədin asan,
 
 Bir gecə boğdurub səni nihanı,

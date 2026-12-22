@@ -60,7 +60,7 @@ Müxtəsər, kəndə gəlib, ta Fatı gördü ərini,
 Şamova söylədi Fatı:--Çulu satdın neçəyə?
 Hanı çul? Yağlığımız noldu məgər? Eylə bəyan!
 Dedi ər:--Fatı, çula uç "xaraşo", bir "malades"
-Yaranal verdi, əgər sud ola, ya inki ziyan.
+Yaranal verdi, əgər sud ola, yainki ziyan.
 Eşidib Fatı, vurub kürdə ikiəlli qapaz.
 Kürd salıb möhra tasa, çəşminə tar oldu cahan.
 Durdu övrət ayağa, geydi çarıq, sonra dolaq,

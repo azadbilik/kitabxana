@@ -184,7 +184,7 @@ Hər firqədən gündə bir fərbeh davar
 Göndərdilər, həm şam ola, həm nahar.
 
 Bu hal ilə dolandılar bir müddət,
-Ta inki tülküyə yetişdi növbət.
+Tainki tülküyə yetişdi növbət.
 
 İlk axşamdan çavuş eylədi izhar
 Kim: “rəsəd sizindir, olun xəbərdar.

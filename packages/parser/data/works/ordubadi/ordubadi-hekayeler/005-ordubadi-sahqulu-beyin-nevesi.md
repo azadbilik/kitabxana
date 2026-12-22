@@ -37,7 +37,7 @@ Mirzə Kazım Kazımiç bu sözləri danışarkən qanı vuruldu, o, özünü ş
 
 Mirzə Kazım yalvarıcı bir surətdə danışırdı:
 
-– Ay arvad, mən bunların hamısını bilirəm. Bilirəm ki, mənim qızım iki tərəfdən də nəcibdir. Ata tərəfindən Şahqulu bəy, ana tərəfindən Qulu Soltanın nəvəsidir. Amma nə çarə etmək. İl üzünü kişinin dükanından söküb gətirib yemişik. Özünə də qızı və’də vermişik. İndi gərək ya qızı verək, ya inki kişinin pulunu özünə qaytaraq. Bu da ki, bizdə yoxdur. Arvad, sən gəl mənim alış-verişimə qarışma!
+– Ay arvad, mən bunların hamısını bilirəm. Bilirəm ki, mənim qızım iki tərəfdən də nəcibdir. Ata tərəfindən Şahqulu bəy, ana tərəfindən Qulu Soltanın nəvəsidir. Amma nə çarə etmək. İl üzünü kişinin dükanından söküb gətirib yemişik. Özünə də qızı və’də vermişik. İndi gərək ya qızı verək, yainki kişinin pulunu özünə qaytaraq. Bu da ki, bizdə yoxdur. Arvad, sən gəl mənim alış-verişimə qarışma!
 
 Şeydabəyim xanım özündən çıxdı:
 
