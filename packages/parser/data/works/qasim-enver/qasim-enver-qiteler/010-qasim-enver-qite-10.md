@@ -10,6 +10,7 @@ collectionSlug: qasim-enver-qiteler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 10
 sourceNote: 'https://ganjoor.net/ghasem/divan/ghete/sh10'
 status: DRAFT

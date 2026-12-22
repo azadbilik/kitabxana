@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Minaya%20m%C9%99n%C9%99m'
 status: DRAFT

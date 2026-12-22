@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Filank%C9%99s'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: elesger-baglamalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bizd%C9%99n%20salam%20olsun%20arif%20olana'
 status: DRAFT

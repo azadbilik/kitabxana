@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20sin%C9%99%2C%20sin%C9%99'
 status: DRAFT

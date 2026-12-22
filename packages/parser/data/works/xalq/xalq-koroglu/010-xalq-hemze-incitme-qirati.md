@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99mz%C9%99%2C%20incitm%C9%99%20Q%C4%B1rat%C4%B1

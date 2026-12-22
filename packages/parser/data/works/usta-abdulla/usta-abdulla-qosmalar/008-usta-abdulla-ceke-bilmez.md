@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87%C9%99k%C9%99%20bilm%C9%99z%20(Usta%20Abdulla)

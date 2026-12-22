@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/%C3%87atha%20%C3%A7at'
 status: DRAFT

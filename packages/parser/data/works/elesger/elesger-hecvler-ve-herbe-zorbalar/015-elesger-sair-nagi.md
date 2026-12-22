@@ -7,6 +7,7 @@ collectionSlug: elesger-hecvler-ve-herbe-zorbalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eair%20Na%C4%9F%C4%B1'
 status: DRAFT

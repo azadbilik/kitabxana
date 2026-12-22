@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 96
 sourceNote: 'https://az.wikisource.org/wiki/T%C3%B6k%C3%BCld%C3%BC'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: resad-mecid-roman
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 30
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=431474&pno=27'
 status: DRAFT

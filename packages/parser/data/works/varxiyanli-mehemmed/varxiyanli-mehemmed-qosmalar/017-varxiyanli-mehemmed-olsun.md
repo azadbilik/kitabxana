@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: >-
   https://az.wikisource.org/wiki/Olsun%20(Varxiyanl%C4%B1%20A%C5%9F%C4%B1q%20M%C9%99h%C9%99mm%C9%99d)

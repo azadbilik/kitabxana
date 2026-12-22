@@ -7,6 +7,7 @@ collectionSlug: bakixanov-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%B6rd%20bahar'
 status: DRAFT

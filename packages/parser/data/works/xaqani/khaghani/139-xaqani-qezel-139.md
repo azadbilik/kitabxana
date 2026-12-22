@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 139
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh139'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xanimana-elibeyli-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: BAYATI
 order: 258
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=48644&pno=143'
 status: DRAFT

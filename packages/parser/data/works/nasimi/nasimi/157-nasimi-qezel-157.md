@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 157
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh157'
 status: DRAFT

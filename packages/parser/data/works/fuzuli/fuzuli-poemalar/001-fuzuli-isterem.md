@@ -7,6 +7,7 @@ collectionSlug: fuzuli-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0st%C9%99r%C9%99m%20(F%C3%BCzuli)'
 status: DRAFT

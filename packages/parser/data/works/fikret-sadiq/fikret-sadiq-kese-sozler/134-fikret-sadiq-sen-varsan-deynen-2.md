@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-kese-sozler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 2007
 order: 134
 sourceNote: 'https://www.kitabxana.net/files/books/file/1334677156.pdf#page=48'

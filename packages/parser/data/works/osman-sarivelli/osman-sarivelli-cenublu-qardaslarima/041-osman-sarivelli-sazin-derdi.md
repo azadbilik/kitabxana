@@ -7,6 +7,7 @@ collectionSlug: osman-sarivelli-cenublu-qardaslarima
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1976
 order: 41
 sourceNote: >-

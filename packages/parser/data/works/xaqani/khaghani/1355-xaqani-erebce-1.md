@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 1355
 sourceNote: 'https://ganjoor.net/khaghani/divankh/arabikh/sh1'
 status: DRAFT

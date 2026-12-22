@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 96
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99raneyi-q%C9%99mp%C9%99rv%C9%99ran%C9%99'
 status: DRAFT

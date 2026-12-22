@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99lam%C9%99tliyin%20q%C9%99dri'
 status: DRAFT

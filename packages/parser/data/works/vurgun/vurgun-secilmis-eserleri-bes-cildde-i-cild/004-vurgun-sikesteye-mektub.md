@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1926
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eik%C9%99st%C9%99y%C9%99%20m%C9%99ktub'

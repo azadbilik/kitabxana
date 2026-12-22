@@ -12,6 +12,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 621
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghasidekh/sh220'
 status: DRAFT

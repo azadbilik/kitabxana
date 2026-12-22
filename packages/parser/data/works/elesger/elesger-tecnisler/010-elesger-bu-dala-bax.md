@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Bu%20dala%2C%20bax'
 status: DRAFT

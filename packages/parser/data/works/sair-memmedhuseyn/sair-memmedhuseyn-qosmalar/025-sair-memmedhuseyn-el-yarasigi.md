@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/El%20yara%C5%9F%C4%B1%C4%9F%C4%B1'
 status: DRAFT

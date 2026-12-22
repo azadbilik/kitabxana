@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20(M%C9%99h%C9%99mm%C9%99d%20b%C9%99y%20A%C5%9Fiq)

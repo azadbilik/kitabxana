@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 326
 sourceNote: 'https://ganjoor.net/beylaghani/divan/molamma/sh37'
 status: DRAFT

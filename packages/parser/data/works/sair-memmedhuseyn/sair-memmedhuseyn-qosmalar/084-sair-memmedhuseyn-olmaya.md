@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 84
 sourceNote: 'https://az.wikisource.org/wiki/Olmaya'
 status: DRAFT

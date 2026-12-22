@@ -7,6 +7,7 @@ collectionSlug: neriman-hesenzade-yasa-hayifsan
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 105
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=3975&pno=127'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: arif-sirvani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 6
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33047'
 status: DRAFT

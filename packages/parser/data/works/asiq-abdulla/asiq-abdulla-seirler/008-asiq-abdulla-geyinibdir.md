@@ -7,6 +7,7 @@ collectionSlug: asiq-abdulla-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Müəllif:Aşıq_Abdulla'
 status: PUBLISHED

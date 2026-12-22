@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 61
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0ncim%C9%99zmi%20(N%C3%B6vr%C9%99s%20%C4%B0man)

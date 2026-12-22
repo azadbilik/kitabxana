@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 34
 sourceNote: 'https://az.wikisource.org/wiki/C%C3%BCmhuriyy%C9%99t%C9%99'
 status: DRAFT

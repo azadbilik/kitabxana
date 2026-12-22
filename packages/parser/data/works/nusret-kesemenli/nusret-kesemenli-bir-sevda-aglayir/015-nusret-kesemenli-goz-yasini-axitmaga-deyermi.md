@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-bir-sevda-aglayir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://turuz.com/az/search?q=Kesemenli'
 status: DRAFT

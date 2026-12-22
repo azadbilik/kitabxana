@@ -7,6 +7,7 @@ collectionSlug: molla-cume-qosayarpaq-qosma
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Can%C4%B1m%20pe%C5%9Fk%C9%99%C5%9Fdir'
 status: DRAFT

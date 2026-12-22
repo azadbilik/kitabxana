@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 14
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghaside/sh14'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 2004
 order: 31
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=46'

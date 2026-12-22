@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 34
 sourceNote: 'https://az.wikisource.org/wiki/Oy%20oda%20m%C9%99ni'
 status: DRAFT

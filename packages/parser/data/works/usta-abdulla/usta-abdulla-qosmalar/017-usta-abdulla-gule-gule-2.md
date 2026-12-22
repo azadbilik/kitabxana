@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%BCl%C9%99-g%C3%BCl%C9%99%20(Uca%20boylu%2C%20%C5%9Firin%20dilli%20b%C9%99xt%C9%99v%C9%99r%2C%20Zodlu%20Abdulla)

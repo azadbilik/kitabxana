@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 58
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99nim%20(Qurbani)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Flif-Lam%20(A%C5%9F%C4%B1q%20Al%C4%B1)'
 status: DRAFT

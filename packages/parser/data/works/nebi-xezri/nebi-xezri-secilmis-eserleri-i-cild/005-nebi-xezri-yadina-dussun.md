@@ -7,6 +7,7 @@ collectionSlug: nebi-xezri-secilmis-eserleri-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1953
 order: 5
 sourceNote: >-

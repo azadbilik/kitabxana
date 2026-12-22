@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/A%C5%9Fnal%C4%B1%C4%9F%C4%B1'
 status: DRAFT

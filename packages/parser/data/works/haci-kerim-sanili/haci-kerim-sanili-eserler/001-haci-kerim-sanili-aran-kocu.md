@@ -7,6 +7,7 @@ collectionSlug: haci-kerim-sanili-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Aran%20k%C3%B6%C3%A7%C3%BC'
 status: DRAFT

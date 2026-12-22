@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6r%C9%99n%20harda%20bel%C9%99%20g%C3%B6z%C9%99l%20m%C9%99kan%20var

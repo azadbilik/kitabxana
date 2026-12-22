@@ -7,6 +7,7 @@ collectionSlug: fuzuli-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Meyv%C9%99l%C9%99rin%20s%C3%B6hb%C9%99ti'
 status: DRAFT

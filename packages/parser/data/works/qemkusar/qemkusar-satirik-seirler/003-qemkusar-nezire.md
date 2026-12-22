@@ -7,6 +7,7 @@ collectionSlug: qemkusar-satirik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99zir%C9%99'
 status: DRAFT

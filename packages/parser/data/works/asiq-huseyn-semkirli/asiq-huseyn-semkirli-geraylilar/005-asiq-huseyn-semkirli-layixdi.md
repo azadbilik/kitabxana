@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Lay%C4%B1xd%C4%B1'
 status: DRAFT

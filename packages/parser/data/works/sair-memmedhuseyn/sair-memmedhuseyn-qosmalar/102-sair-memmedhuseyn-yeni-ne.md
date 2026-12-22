@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 102
 sourceNote: 'https://az.wikisource.org/wiki/Y%C9%99ni%20n%C9%99'
 status: DRAFT

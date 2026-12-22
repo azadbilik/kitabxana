@@ -7,6 +7,7 @@ collectionSlug: abdulla-faruq-sahilsiz-qelbimin-dalgalari
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 24
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=95183&pno=20'
 status: DRAFT

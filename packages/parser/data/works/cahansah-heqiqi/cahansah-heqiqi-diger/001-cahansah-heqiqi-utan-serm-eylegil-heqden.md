@@ -7,6 +7,7 @@ collectionSlug: cahansah-heqiqi-diger
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Utan%20%C5%9F%C9%99rm%20eyl%C9%99gil%20h%C9%99qd%C9%99n

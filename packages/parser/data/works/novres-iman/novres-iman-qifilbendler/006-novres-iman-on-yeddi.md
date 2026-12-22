@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/On%20yeddi%20(N%C3%B6vr%C9%99s%20%C4%B0man)'
 status: DRAFT

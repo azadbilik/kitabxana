@@ -7,6 +7,7 @@ collectionSlug: mehdi-bey-seqaqi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33083'
 status: DRAFT

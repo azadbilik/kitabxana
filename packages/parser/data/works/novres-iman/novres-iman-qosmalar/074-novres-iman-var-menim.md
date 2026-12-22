@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 74
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20m%C9%99nim%20(N%C3%B6vr%C9%99s%20%C4%B0man)

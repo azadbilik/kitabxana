@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/Biz%20n%C9%99%20halday%C4%B1q'
 status: DRAFT

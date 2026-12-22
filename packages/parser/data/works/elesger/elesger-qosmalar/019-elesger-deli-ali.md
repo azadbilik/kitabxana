@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: 'https://az.wikisource.org/wiki/D%C9%99li%20Al%C4%B1'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 39
 sourceNote: 'https://az.wikisource.org/wiki/Bu%20g%C3%BCn%20dava%20g%C3%BCn%C3%BCd%C3%BC'
 status: DRAFT

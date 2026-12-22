@@ -10,6 +10,7 @@ collectionSlug: neyyir-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://ganjoor.net/nayyer/sayer-nt/sh1'
 status: DRAFT

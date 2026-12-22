@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 31
 sourceNote: >-
   https://az.wikisource.org/wiki/Qa%C5%9Flar%C4%B1n%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

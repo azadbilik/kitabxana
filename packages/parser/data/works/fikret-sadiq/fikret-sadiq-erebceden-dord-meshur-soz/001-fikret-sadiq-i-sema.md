@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-erebceden-dord-meshur-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=149'
 status: DRAFT

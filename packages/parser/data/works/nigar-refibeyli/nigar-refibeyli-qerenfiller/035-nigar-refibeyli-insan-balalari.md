@@ -7,6 +7,7 @@ collectionSlug: nigar-refibeyli-qerenfiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1968
 order: 35
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Al%C9%99md%C9%99%20s%C9%99sim%20var%20m%C9%99nim

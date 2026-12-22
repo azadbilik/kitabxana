@@ -7,6 +7,7 @@ collectionSlug: mehdiqulu-xan-vefa-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Bilm%C9%99y%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0st%C9%99r%C9%99m%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn%2C%20%C3%87a%C4%9F%C4%B1rram%20pirim%20%C6%8Flini)

@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Yax%C5%9F%C4%B1%20dan%C4%B1%C5%9Far'
 status: DRAFT

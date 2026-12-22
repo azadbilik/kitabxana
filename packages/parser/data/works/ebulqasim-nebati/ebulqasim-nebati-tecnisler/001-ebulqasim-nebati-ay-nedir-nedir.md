@@ -7,6 +7,7 @@ collectionSlug: ebulqasim-nebati-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20n%C9%99dir%2C%20n%C9%99dir'
 status: DRAFT

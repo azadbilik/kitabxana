@@ -7,6 +7,7 @@ collectionSlug: mirze-eli-leli-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6r%C3%BCm%20(Mirz%C9%99%20%C6%8Fli%20L%C9%99li)

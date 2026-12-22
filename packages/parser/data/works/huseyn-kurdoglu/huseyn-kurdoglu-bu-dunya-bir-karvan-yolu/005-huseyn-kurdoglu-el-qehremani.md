@@ -7,6 +7,7 @@ collectionSlug: huseyn-kurdoglu-bu-dunya-bir-karvan-yolu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1959
 order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518650&pno=26'

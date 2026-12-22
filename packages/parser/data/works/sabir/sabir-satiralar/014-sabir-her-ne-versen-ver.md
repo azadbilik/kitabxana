@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1906
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99r%20n%C9%99%20vers%C9%99n%2C%20ver'

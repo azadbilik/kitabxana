@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20ay%20%C9%99mindi'
 status: DRAFT

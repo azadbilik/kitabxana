@@ -7,6 +7,7 @@ collectionSlug: xetai-tuyuglar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 3
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/D3rhE0bt'
 status: DRAFT

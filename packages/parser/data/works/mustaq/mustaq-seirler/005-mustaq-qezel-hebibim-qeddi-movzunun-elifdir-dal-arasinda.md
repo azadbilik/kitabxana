@@ -7,6 +7,7 @@ collectionSlug: mustaq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 5
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/34005'
 status: DRAFT

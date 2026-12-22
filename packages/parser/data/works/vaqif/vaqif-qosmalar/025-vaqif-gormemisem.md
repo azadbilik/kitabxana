@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6rm%C9%99mi%C5%9F%C9%99m'
 status: DRAFT

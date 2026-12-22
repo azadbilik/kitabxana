@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Dem%C9%99kdi'
 status: DRAFT

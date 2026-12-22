@@ -7,6 +7,7 @@ collectionSlug: xetai-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/Ged%C9%99r%20(%C5%9Eah%20%C4%B0smay%C4%B1l%20X%C9%99tai)

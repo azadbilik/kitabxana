@@ -10,6 +10,7 @@ collectionSlug: saib-perakende
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 649
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh651'
 status: DRAFT

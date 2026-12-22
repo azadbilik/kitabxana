@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99ni%20(Koro%C4%9Flu)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 73
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(G%C3%B6z%C3%BCn%20a%C3%A7%C4%B1b%2C%20bu%20d%C3%BCnyaya%20g%C3%BCl%20olan)

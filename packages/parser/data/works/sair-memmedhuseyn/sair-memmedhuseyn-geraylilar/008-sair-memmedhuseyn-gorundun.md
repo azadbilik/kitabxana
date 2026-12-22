@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6r%C3%BCnd%C3%BCn'
 status: DRAFT

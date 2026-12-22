@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Ha%20sar%C4%B1%20da%C4%9Flar'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20s%C3%BCz%C9%99-s%C3%BCz%C9%99'
 status: DRAFT

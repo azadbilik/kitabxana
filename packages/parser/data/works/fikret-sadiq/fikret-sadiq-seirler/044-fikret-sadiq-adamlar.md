@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 2001
 order: 44
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=60'

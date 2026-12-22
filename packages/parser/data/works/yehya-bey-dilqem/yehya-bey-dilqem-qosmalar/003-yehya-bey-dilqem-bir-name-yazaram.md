@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20nam%C9%99%20yazaram'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6r%C3%BC%C5%9Fm%C9%99y%C9%99'
 status: DRAFT

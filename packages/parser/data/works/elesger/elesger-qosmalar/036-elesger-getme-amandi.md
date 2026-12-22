@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 36
 sourceNote: 'https://az.wikisource.org/wiki/Getm%C9%99%2C%20amand%C4%B1'
 status: DRAFT

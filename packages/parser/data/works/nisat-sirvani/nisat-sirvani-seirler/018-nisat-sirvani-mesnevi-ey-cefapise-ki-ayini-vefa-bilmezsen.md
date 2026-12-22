@@ -7,6 +7,7 @@ collectionSlug: nisat-sirvani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 18
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33170'
 status: DRAFT

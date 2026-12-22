@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 62
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99tirmi%C5%9F%C9%99m'
 status: DRAFT

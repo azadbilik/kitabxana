@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%9Cmidin%20bo%C5%9Fa%20%C3%A7%C4%B1xmas%C4%B1

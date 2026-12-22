@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Qas%C4%B1m'
 status: DRAFT

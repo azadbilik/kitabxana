@@ -7,6 +7,7 @@ collectionSlug: qaracaoglan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/K%C3%B6yn%C9%99kc%C9%99k%20(Qaracao%C4%9Flan)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: cavid-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Bilm%C9%99m%20kim%C9%99%3F'
 status: DRAFT

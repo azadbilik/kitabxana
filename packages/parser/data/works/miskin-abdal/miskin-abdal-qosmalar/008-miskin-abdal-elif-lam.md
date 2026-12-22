@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Flif-Lam'
 status: DRAFT

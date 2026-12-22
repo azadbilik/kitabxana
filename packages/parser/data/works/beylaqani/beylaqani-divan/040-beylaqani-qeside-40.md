@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 40
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghaside/sh40'
 status: DRAFT

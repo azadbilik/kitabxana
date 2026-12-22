@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 8
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh8'
 status: DRAFT

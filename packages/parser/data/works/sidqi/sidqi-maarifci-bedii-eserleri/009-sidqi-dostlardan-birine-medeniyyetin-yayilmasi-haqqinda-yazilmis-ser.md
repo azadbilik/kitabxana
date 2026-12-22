@@ -7,6 +7,7 @@ collectionSlug: sidqi-maarifci-bedii-eserleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/q6xh2me1'
 status: DRAFT

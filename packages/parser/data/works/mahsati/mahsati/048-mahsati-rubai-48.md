@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 48
 sourceNote: 'https://ganjoor.net/mahsati/divan/robaee/sh48'
 previousSlugs:

@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 145
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C3%BCm%20yollarda%20qalm%C4%B1%C5%9Fd%C4%B1r%20(S%C9%99m%C9%99d%20Vur%C4%9Fun)

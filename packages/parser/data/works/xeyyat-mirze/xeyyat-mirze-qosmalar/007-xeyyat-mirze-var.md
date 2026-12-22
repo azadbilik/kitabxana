@@ -7,6 +7,7 @@ collectionSlug: xeyyat-mirze-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Var%20(X%C9%99yyat%20Mirz%C9%99)'
 status: DRAFT

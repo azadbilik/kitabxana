@@ -10,6 +10,7 @@ collectionSlug: pervin-etisami-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 90
 sourceNote: 'https://ganjoor.net/parvin/divanp/mtm/sh90'
 status: DRAFT

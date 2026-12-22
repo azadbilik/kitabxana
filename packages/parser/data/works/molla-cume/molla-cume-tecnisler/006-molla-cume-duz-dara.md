@@ -7,6 +7,7 @@ collectionSlug: molla-cume-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%BCz%20dara'
 status: DRAFT

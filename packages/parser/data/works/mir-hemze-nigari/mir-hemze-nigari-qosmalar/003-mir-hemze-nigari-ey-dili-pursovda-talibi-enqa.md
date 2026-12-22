@@ -7,6 +7,7 @@ collectionSlug: mir-hemze-nigari-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ey%20dili-pursovda%2C%20talibi-%C6%8Fnqa'
 status: DRAFT

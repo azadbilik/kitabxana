@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Ke%C5%9Fi%C5%9Fin'
 status: DRAFT

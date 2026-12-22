@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 412
 sourceNote: 'https://ganjoor.net/nasimi/divan/ezafat/sh14'
 status: DRAFT

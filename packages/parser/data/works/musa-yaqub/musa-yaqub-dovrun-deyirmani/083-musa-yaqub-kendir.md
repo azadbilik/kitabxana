@@ -7,6 +7,7 @@ collectionSlug: musa-yaqub-dovrun-deyirmani
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 83
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1852-Dovrun_Deyirmani-Poemalar-Shiirler-Musa_Yaqub-Baki-2012-576s.pdf#page=486

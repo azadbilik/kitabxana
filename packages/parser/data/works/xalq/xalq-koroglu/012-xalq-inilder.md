@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0nild%C9%99r%20(Koro%C4%9Flu)'
 status: DRAFT

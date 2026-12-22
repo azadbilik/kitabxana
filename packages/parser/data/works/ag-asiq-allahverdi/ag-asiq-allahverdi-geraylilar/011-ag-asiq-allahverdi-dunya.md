@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%BCnya%20(A%C4%9F%20A%C5%9F%C4%B1q)'
 status: DRAFT

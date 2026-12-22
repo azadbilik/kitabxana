@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 1332
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghetekh/sh356'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20K%C9%99b%C9%99m%2C%20K%C9%99rb%C9%99lam%2C%20M%C9%99kk%C9%99m%2C%20M%C9%99din%C9%99m

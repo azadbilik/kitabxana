@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/Sayad%20%C9%99mm%C9%99ni'
 status: DRAFT

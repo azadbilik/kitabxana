@@ -7,6 +7,7 @@ collectionSlug: novres-iman-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Sin%20ay%C9%99sin%C9%99'
 status: DRAFT

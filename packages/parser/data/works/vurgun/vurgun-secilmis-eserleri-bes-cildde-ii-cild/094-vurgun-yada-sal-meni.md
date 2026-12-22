@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1955
 order: 94
 sourceNote: >-

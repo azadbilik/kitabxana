@@ -7,6 +7,7 @@ collectionSlug: sabir-rustemxanli-olende-bayraga-bukuleceyem
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 49
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4035&pno=119'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: elesger-hecvler-ve-herbe-zorbalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20%C5%9Fair%20%C3%A7%C4%B1x%C4%B1bd%C4%B1%20Yekallardan

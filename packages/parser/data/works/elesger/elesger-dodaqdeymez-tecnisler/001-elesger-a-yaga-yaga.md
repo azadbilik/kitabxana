@@ -7,6 +7,7 @@ collectionSlug: elesger-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/A%20ya%C4%9Fa-ya%C4%9Fa'
 status: DRAFT

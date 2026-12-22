@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 28
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96z%C3%BC%20t%C9%99k%20ged%C9%99%2C%20t%C9%99k%20ged%C9%99

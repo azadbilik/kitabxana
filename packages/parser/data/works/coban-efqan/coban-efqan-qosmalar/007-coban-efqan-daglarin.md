@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Da%C4%9Flar%C4%B1n%20(%C3%87oban%20%C6%8Ffqan)'
 status: DRAFT

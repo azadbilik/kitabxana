@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 35
 sourceNote: >-
   https://az.wikisource.org/wiki/Getm%C9%99%20g%C3%B6z%20%C3%B6n%C3%BCnd%C9%99n%2C%20ay%20%C5%9E%C9%99k%C9%99r%20xan%C4%B1m

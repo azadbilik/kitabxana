@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 26
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99rd%20%C3%BCz%20verib%2C%20nitqim%20s%C3%B6yl%C9%99r%20kalam%C4%B1

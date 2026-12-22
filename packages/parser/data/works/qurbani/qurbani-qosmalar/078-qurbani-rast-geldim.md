@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 78
 sourceNote: 'https://az.wikisource.org/wiki/Rast%20g%C9%99ldim'
 status: DRAFT

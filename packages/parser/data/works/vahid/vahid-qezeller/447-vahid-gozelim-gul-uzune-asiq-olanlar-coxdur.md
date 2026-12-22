@@ -7,6 +7,7 @@ collectionSlug: vahid-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 447
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8376&pno=7'
 status: DRAFT

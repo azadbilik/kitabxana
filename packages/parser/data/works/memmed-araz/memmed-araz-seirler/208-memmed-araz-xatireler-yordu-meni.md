@@ -7,6 +7,7 @@ collectionSlug: memmed-araz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1983
 order: 208
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9100&pno=107'

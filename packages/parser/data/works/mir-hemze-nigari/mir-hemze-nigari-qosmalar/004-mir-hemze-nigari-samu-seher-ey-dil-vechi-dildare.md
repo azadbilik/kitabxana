@@ -7,6 +7,7 @@ collectionSlug: mir-hemze-nigari-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eamu%20s%C9%99h%C9%99r%2C%20ey%20dil%2C%20v%C9%99chi-dildar%C9%99

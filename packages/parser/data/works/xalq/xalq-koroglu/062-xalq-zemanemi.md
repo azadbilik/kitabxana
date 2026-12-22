@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 62
 sourceNote: 'https://az.wikisource.org/wiki/Z%C9%99man%C9%99mi%20(Koro%C4%9Flu)'
 status: DRAFT

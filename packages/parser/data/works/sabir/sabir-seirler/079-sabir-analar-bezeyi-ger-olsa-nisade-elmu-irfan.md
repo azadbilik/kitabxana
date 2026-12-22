@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 79
 sourceNote: >-
   https://az.wikisource.org/wiki/Analar%20b%C9%99z%C9%99yi%20(G%C9%99r%20olsa%20nisad%C9%99%20elm%C3%BC%20irfan)

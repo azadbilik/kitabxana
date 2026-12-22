@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 56
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C9%99ldi%20(N%C3%B6vr%C9%99s%20%C4%B0man)

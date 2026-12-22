@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 90
 sourceNote: 'https://az.wikisource.org/wiki/Se%C3%A7ilmi%C5%9F'
 status: DRAFT

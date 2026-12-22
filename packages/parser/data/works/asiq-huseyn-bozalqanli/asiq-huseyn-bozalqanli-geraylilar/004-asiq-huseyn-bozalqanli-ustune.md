@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-bozalqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%9Cst%C3%BCn%C9%99%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20Bozalqanl%C4%B1)

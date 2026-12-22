@@ -7,6 +7,7 @@ collectionSlug: ebulqasim-nebati-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20P%C9%99ri'
 status: DRAFT

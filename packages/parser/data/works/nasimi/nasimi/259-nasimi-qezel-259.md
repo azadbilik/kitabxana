@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 259
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh259'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bil%C9%99r'
 status: DRAFT

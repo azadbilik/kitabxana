@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Yaralar%20yar%C4%B1'
 status: DRAFT

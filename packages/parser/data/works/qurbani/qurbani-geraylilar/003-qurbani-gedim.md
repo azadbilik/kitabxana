@@ -7,6 +7,7 @@ collectionSlug: qurbani-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Gedim%20(Qurbani)'
 status: DRAFT

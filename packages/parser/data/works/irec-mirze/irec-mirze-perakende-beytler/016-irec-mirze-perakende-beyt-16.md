@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-perakende-beytler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 16
 sourceNote: 'https://ganjoor.net/iraj/abiat-prakndh/sh16'
 status: DRAFT

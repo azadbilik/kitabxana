@@ -7,6 +7,7 @@ collectionSlug: osman-sarivelli-balaca-dostlara
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 9
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1467-Osman_Sarivelli-Sechilmish_Eserleri-Baki-2004-105s.pdf#page=100

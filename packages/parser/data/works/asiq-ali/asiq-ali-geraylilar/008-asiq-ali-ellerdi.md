@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Ell%C9%99rdi'
 status: DRAFT

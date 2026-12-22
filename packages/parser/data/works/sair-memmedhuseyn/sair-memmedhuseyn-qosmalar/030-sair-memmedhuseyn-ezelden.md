@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 30
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fz%C9%99ld%C9%99n'
 status: DRAFT

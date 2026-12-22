@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1943
 order: 43
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6z%20ayd%C4%B1nl%C4%B1%C4%9F%C4%B1'

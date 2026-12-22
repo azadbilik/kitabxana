@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99r%20indi'
 status: DRAFT

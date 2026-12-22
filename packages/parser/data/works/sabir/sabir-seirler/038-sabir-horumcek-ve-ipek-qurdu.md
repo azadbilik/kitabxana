@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 38
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C3%B6r%C3%BCm%C3%A7%C9%99k%20v%C9%99%20ip%C9%99k%20qurdu

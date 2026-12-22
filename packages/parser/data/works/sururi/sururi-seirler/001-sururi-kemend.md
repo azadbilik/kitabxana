@@ -7,6 +7,7 @@ collectionSlug: sururi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99m%C9%99nd'
 status: DRAFT

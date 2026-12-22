@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/Bu%20sevdaya%20d%C3%BC%C5%9F%C9%99n%20g%C3%BCn%C3%BC%20%C3%B6lm%C3%BC%C5%9F%C9%99m

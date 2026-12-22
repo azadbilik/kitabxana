@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Ke%C3%A7sin'
 status: DRAFT

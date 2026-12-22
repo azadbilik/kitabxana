@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/A%C4%9Flamazm%C4%B1'
 status: DRAFT

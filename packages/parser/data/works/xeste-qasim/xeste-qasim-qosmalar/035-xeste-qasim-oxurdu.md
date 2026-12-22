@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 35
 sourceNote: 'https://az.wikisource.org/wiki/Oxurdu'
 status: DRAFT

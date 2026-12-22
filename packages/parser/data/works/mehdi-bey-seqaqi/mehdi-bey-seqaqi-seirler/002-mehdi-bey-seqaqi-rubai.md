@@ -7,6 +7,7 @@ collectionSlug: mehdi-bey-seqaqi-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33083'
 status: DRAFT

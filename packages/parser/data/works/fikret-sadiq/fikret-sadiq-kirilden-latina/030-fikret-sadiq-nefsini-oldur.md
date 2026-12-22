@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-kirilden-latina
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1979
 order: 30
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=219'

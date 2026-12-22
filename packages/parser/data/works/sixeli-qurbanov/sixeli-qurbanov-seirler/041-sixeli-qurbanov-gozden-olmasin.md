@@ -7,6 +7,7 @@ collectionSlug: sixeli-qurbanov-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 41
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=232440&pno=276'
 status: DRAFT

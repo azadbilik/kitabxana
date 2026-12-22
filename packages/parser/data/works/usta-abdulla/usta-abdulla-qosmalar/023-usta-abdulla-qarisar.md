@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 23
 sourceNote: 'https://az.wikisource.org/wiki/Qar%C4%B1%C5%9Far'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Frg%C3%BCn%C9%99%C5%9F'
 status: DRAFT

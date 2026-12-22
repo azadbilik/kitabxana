@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20danam%20indi'
 status: DRAFT

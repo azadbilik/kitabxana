@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 33
 sourceNote: 'https://ganjoor.net/mahsati/robmah/sh33'
 status: DRAFT

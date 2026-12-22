@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Yat%C4%B1b%20oyanmaz%2C%20oyanmaz'
 status: DRAFT

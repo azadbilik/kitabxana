@@ -7,6 +7,7 @@ collectionSlug: molla-cume-asiq-revayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Haram%20%C9%99t'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 345
 sourceNote: 'https://ganjoor.net/beylaghani/divan/tarkib/sh5'
 status: DRAFT

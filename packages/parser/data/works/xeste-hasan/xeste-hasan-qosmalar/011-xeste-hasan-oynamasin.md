@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Oynamas%C4%B1n%20(X%C9%99st%C9%99%20Hasan)'
 status: DRAFT

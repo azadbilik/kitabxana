@@ -7,6 +7,7 @@ collectionSlug: ebulqasim-nebati-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Gen%C9%99%20g%C9%99ldi%20bahar%20f%C9%99sli'
 status: DRAFT

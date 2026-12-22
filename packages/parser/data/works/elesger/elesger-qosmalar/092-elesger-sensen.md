@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 92
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99ns%C9%99n%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

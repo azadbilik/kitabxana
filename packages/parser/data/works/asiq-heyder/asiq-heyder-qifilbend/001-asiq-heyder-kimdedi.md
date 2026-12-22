@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qifilbend
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Kimd%C9%99di'
 status: DRAFT

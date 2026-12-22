@@ -7,6 +7,7 @@ collectionSlug: ildirim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/A%20dost'
 status: DRAFT

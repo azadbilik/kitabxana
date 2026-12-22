@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 119
 sourceNote: 'https://az.wikisource.org/wiki/Soru%C5%9Fma'
 status: DRAFT

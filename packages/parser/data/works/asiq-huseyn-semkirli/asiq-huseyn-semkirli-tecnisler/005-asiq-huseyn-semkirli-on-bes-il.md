@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/On%20be%C5%9F%20il'
 status: DRAFT

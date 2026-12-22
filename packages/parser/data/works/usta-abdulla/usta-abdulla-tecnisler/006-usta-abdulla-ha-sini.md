@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Ha%20sini'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: qul-qarani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20a%C4%9Fa%20s%C9%99ni'
 status: DRAFT

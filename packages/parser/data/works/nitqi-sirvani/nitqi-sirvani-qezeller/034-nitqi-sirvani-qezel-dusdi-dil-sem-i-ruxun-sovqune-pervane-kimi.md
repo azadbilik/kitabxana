@@ -7,6 +7,7 @@ collectionSlug: nitqi-sirvani-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 34
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/34023'
 status: DRAFT

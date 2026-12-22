@@ -7,6 +7,7 @@ collectionSlug: memmed-rahim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 203
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1474-1-Memmed_Rahim-1-Sechilmish_Eserleri-Baki-2006-272s.pdf#page=125

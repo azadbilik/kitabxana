@@ -7,6 +7,7 @@ collectionSlug: sari-asiq-gul-defteri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 18
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=181'
 status: DRAFT

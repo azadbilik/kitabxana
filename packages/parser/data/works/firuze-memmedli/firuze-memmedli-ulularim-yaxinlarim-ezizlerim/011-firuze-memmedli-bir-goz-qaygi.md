@@ -7,6 +7,7 @@ collectionSlug: firuze-memmedli-ulularim-yaxinlarim-ezizlerim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1971
 order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4158&pno=363'

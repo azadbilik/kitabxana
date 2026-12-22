@@ -7,6 +7,7 @@ collectionSlug: eldar-baxis-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=187125&pno=41'
 status: DRAFT

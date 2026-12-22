@@ -7,6 +7,7 @@ collectionSlug: eliaga-kurcayli-her-seyi-tezeden-baslayaq-gelin
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1975
 order: 39
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=3971&pno=71'

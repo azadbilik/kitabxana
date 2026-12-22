@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Aya%C4%9Fa%20salmaz'
 status: DRAFT

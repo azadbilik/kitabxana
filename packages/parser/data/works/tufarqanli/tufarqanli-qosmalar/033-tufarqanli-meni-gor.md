@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 33
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99ni%20g%C3%B6r'
 status: DRAFT

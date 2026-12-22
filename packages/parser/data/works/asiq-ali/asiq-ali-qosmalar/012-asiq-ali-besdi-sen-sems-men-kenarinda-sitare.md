@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99sdi%20(S%C9%99n%20%C5%9F%C9%99ms%2C%20m%C9%99n%20k%C9%99nar%C4%B1nda%20sitar%C9%99)

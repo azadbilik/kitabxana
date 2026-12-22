@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-illerin-o-basindan-oxucu-yaddasindan
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 58
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=336'
 status: DRAFT

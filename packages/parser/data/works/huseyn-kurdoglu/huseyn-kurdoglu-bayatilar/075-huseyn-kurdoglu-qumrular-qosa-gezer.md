@@ -7,6 +7,7 @@ collectionSlug: huseyn-kurdoglu-bayatilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: BAYATI
 order: 75
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518660&pno=144'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: memmedquluzade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Olacaqsan%20(C%C9%99lil%20M%C9%99mm%C9%99dquluzad%C9%99)

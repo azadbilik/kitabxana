@@ -7,6 +7,7 @@ collectionSlug: asiq-mirze-bilal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20tik%C9%99'
 status: DRAFT

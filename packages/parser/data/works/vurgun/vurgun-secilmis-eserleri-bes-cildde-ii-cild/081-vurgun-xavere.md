@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1951
 order: 81
 sourceNote: 'https://az.wikisource.org/wiki/Xav%C9%99r%C9%99'

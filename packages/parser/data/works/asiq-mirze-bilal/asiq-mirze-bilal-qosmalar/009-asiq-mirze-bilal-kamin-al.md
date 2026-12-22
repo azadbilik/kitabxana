@@ -7,6 +7,7 @@ collectionSlug: asiq-mirze-bilal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Kam%C4%B1n%20al'
 status: DRAFT

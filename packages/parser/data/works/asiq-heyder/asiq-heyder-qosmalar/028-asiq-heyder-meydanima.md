@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 28
 sourceNote: 'https://az.wikisource.org/wiki/Meydan%C4%B1ma'
 status: DRAFT

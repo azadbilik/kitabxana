@@ -10,6 +10,7 @@ collectionSlug: qasim-enver-turki-sirler
 originalLang: AZ_ARABIC
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 4
 sourceNote: 'https://ganjoor.net/ghasem/divan/molamma/torki/sh4'
 status: DRAFT

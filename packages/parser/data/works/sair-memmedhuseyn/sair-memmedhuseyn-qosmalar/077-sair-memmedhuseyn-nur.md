@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 77
 sourceNote: 'https://az.wikisource.org/wiki/Nur'
 status: DRAFT

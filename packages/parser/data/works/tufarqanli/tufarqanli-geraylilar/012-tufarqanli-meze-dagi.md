@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99z%C9%99%20da%C4%9F%C4%B1'
 status: DRAFT

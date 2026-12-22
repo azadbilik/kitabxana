@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ax!..Nec%C9%99%20kef%20%C3%A7%C9%99km%C9%99li%20%C9%99yyam%20idi

@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 47
 sourceNote: 'https://az.wikisource.org/wiki/Vaqifin'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Hikm%C9%99tin%20f%C9%99zil%C9%99ti'
 status: DRAFT

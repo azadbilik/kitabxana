@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 77
 sourceNote: 'https://az.wikisource.org/wiki/Xeyirs%C3%B6yl%C9%99m%C9%99zin%20hekay%C9%99si'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Xeyirli%20i%C5%9Fin%20faydas%C4%B1'
 status: DRAFT

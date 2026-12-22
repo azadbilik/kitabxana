@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20maral'
 status: DRAFT

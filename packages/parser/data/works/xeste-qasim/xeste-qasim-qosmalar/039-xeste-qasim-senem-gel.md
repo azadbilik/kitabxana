@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 39
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99m%2C%20g%C9%99l%20(X%C9%99st%C9%99%20Qas%C4%B1m)

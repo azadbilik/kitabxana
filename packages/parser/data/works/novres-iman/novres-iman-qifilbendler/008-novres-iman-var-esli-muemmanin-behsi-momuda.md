@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(%C6%8Fsli-m%C3%BC%C9%99mman%C4%B1n%20b%C9%99hsi%20momuda)

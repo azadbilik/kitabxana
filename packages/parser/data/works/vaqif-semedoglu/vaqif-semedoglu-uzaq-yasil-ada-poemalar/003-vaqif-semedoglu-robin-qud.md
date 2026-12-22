@@ -7,6 +7,7 @@ collectionSlug: vaqif-semedoglu-uzaq-yasil-ada-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1969
 order: 3
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1907
 order: 28
 sourceNote: 'https://az.wikisource.org/wiki/Ey%20%C9%99zizim%2C%20x%C9%99l%C9%99fim'

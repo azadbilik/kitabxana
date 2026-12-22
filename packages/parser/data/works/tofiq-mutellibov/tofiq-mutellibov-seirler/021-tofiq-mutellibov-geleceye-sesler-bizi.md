@@ -7,6 +7,7 @@ collectionSlug: tofiq-mutellibov-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 21
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=693511&pno=24'
 status: DRAFT

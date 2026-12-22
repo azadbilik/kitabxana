@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 55
 sourceNote: >-
   https://az.wikisource.org/wiki/Kamil%20ov%C3%A7u%20%C3%B6lm%C9%99yinc%C9%99%20usanmaz

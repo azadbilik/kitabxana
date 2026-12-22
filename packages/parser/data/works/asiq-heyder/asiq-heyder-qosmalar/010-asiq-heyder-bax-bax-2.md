@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/Bax-bax%20(qo%C5%9Fma%2C%20A%C5%9F%C4%B1q%20Heyd%C9%99r)

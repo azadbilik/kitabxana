@@ -10,6 +10,7 @@ collectionSlug: pervin-etisami-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 67
 sourceNote: 'https://ganjoor.net/parvin/divanp/mtm/sh67'
 status: DRAFT

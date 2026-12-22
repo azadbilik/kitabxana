@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 114
 sourceNote: 'https://az.wikisource.org/wiki/Olmu%C5%9Fam%20(A%C5%9F%C4%B1q%20Al%C4%B1)'
 status: DRAFT

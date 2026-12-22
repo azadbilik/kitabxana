@@ -7,6 +7,7 @@ collectionSlug: izzeddin-hasanoglu-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fc%C9%99b%20bils%C9%99m%20b%C9%99ni%20%C5%9Feyda%20q%C4%B1lan%20kim

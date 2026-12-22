@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 22
 sourceNote: >-
   https://az.wikisource.org/wiki/Do%C4%9Frudan%20da%2C%20M%C9%99md%C9%99li%2C%20qeyr%C9%99t%20h%C9%99lal%20olsun%20s%C9%99n%C9%99!

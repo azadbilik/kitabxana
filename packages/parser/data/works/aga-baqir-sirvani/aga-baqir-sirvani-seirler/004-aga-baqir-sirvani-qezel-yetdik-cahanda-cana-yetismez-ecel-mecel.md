@@ -7,6 +7,7 @@ collectionSlug: aga-baqir-sirvani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/34819'
 status: DRAFT

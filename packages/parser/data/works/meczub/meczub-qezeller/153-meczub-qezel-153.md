@@ -10,6 +10,7 @@ collectionSlug: meczub-qezeller
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 153
 sourceNote: 'https://ganjoor.net/majzoob/divan/gh/sh153'
 status: DRAFT

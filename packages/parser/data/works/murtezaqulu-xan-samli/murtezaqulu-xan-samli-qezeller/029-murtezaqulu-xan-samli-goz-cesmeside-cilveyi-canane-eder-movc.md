@@ -7,6 +7,7 @@ collectionSlug: murtezaqulu-xan-samli-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 29
 sourceNote: 'https://archive.org/details/DivanEMurtazaQuliKhanShamluZafarTurki/page/n40'
 status: DRAFT

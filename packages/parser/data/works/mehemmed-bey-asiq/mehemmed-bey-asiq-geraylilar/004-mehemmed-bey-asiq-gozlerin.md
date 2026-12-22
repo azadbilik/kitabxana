@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6zl%C9%99rin%20(M%C9%99h%C9%99mm%C9%99d%20b%C9%99y%20A%C5%9Fiq)

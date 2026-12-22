@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99l%C9%99kbazl%C4%B1q'
 status: DRAFT

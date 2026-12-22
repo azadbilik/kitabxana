@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 41
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99lib%20gedib'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-necef-elimerdanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99mi%C5%9F%C9%99'
 status: DRAFT

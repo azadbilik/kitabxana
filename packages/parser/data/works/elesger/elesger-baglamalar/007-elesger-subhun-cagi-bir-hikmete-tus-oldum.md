@@ -7,6 +7,7 @@ collectionSlug: elesger-baglamalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C3%BCbh%C3%BCn%20%C3%A7a%C4%9F%C4%B1%20bir%20hikm%C9%99t%C9%99%20tu%C5%9F%20oldum

@@ -7,6 +7,7 @@ collectionSlug: qurbani-cahanname
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/B%C9%99yan%20eyl%C9%99di'
 status: DRAFT

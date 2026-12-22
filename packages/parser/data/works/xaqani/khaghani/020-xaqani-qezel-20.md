@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 20
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh20'
 status: DRAFT

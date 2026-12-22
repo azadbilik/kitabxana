@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Yoxumu%C5%9F'
 status: DRAFT

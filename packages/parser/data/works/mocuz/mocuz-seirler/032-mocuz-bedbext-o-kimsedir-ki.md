@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 32
 sourceNote: 'https://az.wikisource.org/wiki/B%C9%99db%C9%99xt%20o%20kims%C9%99dir%20ki...'
 status: DRAFT

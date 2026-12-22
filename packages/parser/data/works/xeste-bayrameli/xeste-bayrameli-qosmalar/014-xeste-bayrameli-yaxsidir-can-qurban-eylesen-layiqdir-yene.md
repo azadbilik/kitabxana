@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Yax%C5%9F%C4%B1d%C4%B1r%20(Can%20qurban%20eyl%C9%99s%C9%99n%2C%20layiqdir%2C%20yen%C9%99)

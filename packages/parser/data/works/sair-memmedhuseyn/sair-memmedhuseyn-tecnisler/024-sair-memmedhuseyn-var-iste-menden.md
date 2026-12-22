@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Var%20ist%C9%99%20m%C9%99nd%C9%99n'
 status: DRAFT

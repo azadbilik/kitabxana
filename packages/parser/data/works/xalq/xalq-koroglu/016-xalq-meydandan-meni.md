@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/Meydandan%20m%C9%99ni'
 status: DRAFT

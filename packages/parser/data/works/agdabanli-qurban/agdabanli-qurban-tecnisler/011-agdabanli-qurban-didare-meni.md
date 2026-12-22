@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1903
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Didar%C9%99%20m%C9%99ni'

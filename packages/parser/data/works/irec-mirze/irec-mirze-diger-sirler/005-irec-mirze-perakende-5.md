@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 5
 sourceNote: 'https://ganjoor.net/iraj/digar/sh5'
 status: DRAFT

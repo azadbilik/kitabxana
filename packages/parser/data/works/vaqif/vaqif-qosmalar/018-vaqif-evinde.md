@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: 'https://az.wikisource.org/wiki/Evind%C9%99'
 status: DRAFT

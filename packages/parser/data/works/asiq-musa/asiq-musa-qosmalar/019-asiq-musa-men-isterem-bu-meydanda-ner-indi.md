@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20ist%C9%99r%C9%99m%20bu%20meydanda%20n%C9%99r%20indi

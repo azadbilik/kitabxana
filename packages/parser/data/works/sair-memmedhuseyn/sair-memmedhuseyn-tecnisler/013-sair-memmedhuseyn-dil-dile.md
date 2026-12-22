@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Dil-dil%C9%99'
 status: DRAFT

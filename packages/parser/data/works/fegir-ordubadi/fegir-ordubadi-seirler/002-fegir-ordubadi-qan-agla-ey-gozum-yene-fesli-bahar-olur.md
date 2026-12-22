@@ -7,6 +7,7 @@ collectionSlug: fegir-ordubadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Qan%20a%C4%9Fla%2C%20ey%20g%C3%B6z%C3%BCm%2C%20yen%C9%99%20f%C9%99sli-bahar%20olur

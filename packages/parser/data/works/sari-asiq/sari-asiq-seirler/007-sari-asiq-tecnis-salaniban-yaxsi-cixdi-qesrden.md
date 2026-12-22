@@ -7,6 +7,7 @@ collectionSlug: sari-asiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33077'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: resid-efendiyev-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1907
 order: 19
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29120&pno=12'

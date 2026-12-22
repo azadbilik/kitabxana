@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Dan%C4%B1%C5%9Faq%20(%C3%87oban%20%C6%8Ffqan)'
 status: DRAFT

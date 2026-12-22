@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 397
 sourceNote: 'https://ganjoor.net/nasimi/divan/elhaghi/sh2'
 status: DRAFT

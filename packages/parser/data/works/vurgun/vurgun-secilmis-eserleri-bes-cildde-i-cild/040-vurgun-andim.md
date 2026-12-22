@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1928
 order: 40
 sourceNote: 'https://az.wikisource.org/wiki/And%C4%B1m%20(S%C9%99m%C9%99d%20Vur%C4%9Fun)'

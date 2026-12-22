@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ya%20dala'
 status: DRAFT

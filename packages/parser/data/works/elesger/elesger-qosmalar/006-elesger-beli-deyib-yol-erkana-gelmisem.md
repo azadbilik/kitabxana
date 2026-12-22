@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/%E2%80%9CB%C9%99li%E2%80%9D%2C%20-%20deyib%20yol-%C9%99rkana%20g%C9%99lmi%C5%9F%C9%99m

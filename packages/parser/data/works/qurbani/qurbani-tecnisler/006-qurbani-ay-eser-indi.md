@@ -7,6 +7,7 @@ collectionSlug: qurbani-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20%C9%99s%C9%99r%20indi'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-rubailer
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 4
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n63'
 status: DRAFT

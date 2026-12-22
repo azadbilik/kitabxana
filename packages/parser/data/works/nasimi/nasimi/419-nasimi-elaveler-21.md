@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 419
 sourceNote: 'https://ganjoor.net/nasimi/divan/ezafat/sh21'
 status: DRAFT

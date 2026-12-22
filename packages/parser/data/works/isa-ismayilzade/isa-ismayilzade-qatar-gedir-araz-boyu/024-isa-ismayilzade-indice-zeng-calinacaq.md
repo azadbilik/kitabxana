@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-qatar-gedir-araz-boyu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 24
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0042-Isa_ismayilzade(sechilmish_eserler)(51.950KB).pdf#page=44

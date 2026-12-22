@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99%20bil%C9%99r%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20%C5%9E%C9%99mkirli)

@@ -7,6 +7,7 @@ collectionSlug: miskin-veli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 38
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/ihuepfx'
 status: DRAFT

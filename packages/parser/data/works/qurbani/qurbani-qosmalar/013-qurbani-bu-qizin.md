@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Bu%20q%C4%B1z%C4%B1n%20(Qurbani)'
 status: DRAFT

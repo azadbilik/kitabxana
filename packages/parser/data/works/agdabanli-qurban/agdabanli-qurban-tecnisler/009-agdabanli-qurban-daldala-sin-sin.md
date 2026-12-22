@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1898
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Daldala%20sin-sin'

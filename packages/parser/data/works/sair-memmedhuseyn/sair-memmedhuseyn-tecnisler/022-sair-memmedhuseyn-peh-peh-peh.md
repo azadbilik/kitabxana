@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99h-p%C9%99h-p%C9%99h'
 status: DRAFT

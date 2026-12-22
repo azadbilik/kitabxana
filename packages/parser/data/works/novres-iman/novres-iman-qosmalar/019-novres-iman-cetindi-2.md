@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87%C9%99tindi%20(qo%C5%9Fma%2C%20N%C3%B6vr%C9%99s%20%C4%B0man)

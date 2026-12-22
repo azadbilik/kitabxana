@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99nar%C4%B1nda%20(Zodlu%20Abdulla)'
 status: DRAFT

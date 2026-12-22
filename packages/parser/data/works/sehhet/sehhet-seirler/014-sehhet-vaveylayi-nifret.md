@@ -7,6 +7,7 @@ collectionSlug: sehhet-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1908
 order: 14
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8415&pno=45'

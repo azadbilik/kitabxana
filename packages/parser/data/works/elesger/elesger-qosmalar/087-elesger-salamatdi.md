@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 87
 sourceNote: 'https://az.wikisource.org/wiki/Salamatd%C4%B1'
 status: DRAFT

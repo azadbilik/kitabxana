@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1924
 order: 8
 sourceNote: >-

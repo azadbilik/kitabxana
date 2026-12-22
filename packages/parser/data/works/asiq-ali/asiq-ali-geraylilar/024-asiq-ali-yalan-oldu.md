@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Yalan%20oldu'
 status: DRAFT

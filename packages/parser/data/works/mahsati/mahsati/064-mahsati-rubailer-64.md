@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 64
 sourceNote: 'https://ganjoor.net/mahsati/robmah/sh64'
 status: DRAFT

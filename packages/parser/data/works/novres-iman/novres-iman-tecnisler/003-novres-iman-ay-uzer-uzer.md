@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20%C3%BCz%C9%99r%2C%20%C3%BCz%C9%99r'
 status: DRAFT

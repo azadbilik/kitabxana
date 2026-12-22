@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 30
 sourceNote: 'https://az.wikisource.org/wiki/Qurban%C4%B1yam%20m%C9%99n'
 status: DRAFT

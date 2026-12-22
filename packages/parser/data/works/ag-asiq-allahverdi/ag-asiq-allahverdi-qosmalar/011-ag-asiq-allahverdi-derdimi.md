@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99rdimi%20(A%C4%9F%20A%C5%9F%C4%B1q%20Allahverdi)

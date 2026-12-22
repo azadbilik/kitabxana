@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 55
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6yg%C3%B6l%20(%C6%8Fhm%C9%99d%20Cavad)'
 status: DRAFT

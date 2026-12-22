@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Be%C5%9Fi%20n%C9%99%20(N%C3%B6vr%C9%99s%20%C4%B0man)

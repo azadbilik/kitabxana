@@ -7,6 +7,7 @@ collectionSlug: mikayil-refili-pencere
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 4
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=230306&pno=9'
 status: DRAFT

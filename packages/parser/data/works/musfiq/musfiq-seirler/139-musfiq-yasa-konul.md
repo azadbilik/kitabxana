@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 139
 sourceNote: 'https://az.wikisource.org/wiki/Ya%C5%9Fa%20k%C3%B6n%C3%BCl!'
 status: DRAFT

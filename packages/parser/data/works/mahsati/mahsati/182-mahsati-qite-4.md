@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 182
 sourceNote: 'https://ganjoor.net/mahsati/divan/ghete/sh4'
 status: DRAFT

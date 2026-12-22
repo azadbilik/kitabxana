@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 32
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh32'
 status: DRAFT

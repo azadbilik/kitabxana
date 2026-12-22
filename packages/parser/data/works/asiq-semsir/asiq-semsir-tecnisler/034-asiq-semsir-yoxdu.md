@@ -7,6 +7,7 @@ collectionSlug: asiq-semsir-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 34
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=133

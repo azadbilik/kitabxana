@@ -7,6 +7,7 @@ collectionSlug: xalq-tapmacalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 11
 sourceNote: 'https://turuz.com/storage/tapmaca/66-Tapmaca_2004_208.pdf#page=52'
 status: DRAFT

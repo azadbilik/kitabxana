@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99ni%20(A%C5%9F%C4%B1q%20N%C9%99sib)'
 status: DRAFT

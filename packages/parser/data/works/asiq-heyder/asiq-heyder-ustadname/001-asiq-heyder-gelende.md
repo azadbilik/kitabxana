@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-ustadname
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99l%C9%99nd%C9%99%20(A%C5%9F%C4%B1q%20Heyd%C9%99r)

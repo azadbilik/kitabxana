@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 42
 sourceNote: >-
   https://az.wikisource.org/wiki/Qoyma%20g%C9%99l%C9%99%2C%20saqiya%2C%20zahidi%20meyxan%C9%99y%C9%99

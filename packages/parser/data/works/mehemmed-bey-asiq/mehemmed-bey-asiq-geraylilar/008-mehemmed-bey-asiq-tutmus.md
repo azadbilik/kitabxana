@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Tutmu%C5%9F'
 status: DRAFT

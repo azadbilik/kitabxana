@@ -7,6 +7,7 @@ collectionSlug: cavid-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 25
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99r%20yer%20s%C9%99fal%C4%B1%2C%20n%C9%99%C5%9F%C9%99li

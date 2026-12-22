@@ -10,6 +10,7 @@ collectionSlug: neyyir-leali-menzume
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 56
 sourceNote: 'https://ganjoor.net/nayyer/laali-manzoome/sh56'
 status: DRAFT

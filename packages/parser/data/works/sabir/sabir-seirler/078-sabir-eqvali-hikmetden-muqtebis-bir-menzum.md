@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 78
 sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fqval%C4%B1-hikm%C9%99td%C9%99n%20m%C3%BCqt%C9%99bis%20bir%20m%C9%99nzum

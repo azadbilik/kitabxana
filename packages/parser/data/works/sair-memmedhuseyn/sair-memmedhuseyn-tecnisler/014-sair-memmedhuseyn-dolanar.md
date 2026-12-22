@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Dolanar%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

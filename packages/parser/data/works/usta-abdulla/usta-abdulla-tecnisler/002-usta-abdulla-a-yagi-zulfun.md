@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/A%20ya%C4%9F%C4%B1%20z%C3%BClf%C3%BCn'
 status: DRAFT

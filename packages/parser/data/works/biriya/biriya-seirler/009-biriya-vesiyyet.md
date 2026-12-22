@@ -7,6 +7,7 @@ collectionSlug: biriya-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/V%C9%99siyy%C9%99t'
 status: DRAFT

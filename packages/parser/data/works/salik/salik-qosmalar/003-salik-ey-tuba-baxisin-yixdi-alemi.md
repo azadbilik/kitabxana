@@ -7,6 +7,7 @@ collectionSlug: salik-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20Tuba%2C%20bax%C4%B1%C5%9F%C4%B1n%20y%C4%B1xd%C4%B1%20al%D3%99mi

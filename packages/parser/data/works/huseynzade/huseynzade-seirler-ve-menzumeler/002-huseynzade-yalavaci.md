@@ -7,6 +7,7 @@ collectionSlug: huseynzade-seirler-ve-menzumeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=45206&pno=12'
 status: DRAFT

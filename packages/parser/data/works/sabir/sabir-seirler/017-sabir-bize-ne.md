@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/Biz%C9%99%20n%C9%99%3F'
 status: DRAFT

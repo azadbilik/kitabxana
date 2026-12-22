@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Qadas%C4%B1n%20ald%C4%B1%C4%9F%C4%B1m%20(M%C9%99h%C9%99mm%C9%99d%20b%C9%99y%20A%C5%9Fiq)

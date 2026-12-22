@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Qocal%C4%B1ram'
 status: DRAFT

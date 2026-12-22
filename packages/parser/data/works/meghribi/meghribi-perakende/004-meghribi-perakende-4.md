@@ -10,6 +10,7 @@ collectionSlug: meghribi-perakende
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: 'https://ganjoor.net/maghrebi/parakande/sh4'
 status: DRAFT

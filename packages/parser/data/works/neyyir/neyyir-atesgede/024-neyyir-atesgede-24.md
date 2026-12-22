@@ -10,6 +10,7 @@ collectionSlug: neyyir-atesgede
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 24
 sourceNote: 'https://ganjoor.net/nayyer/atashkadehn/sh24'
 status: DRAFT

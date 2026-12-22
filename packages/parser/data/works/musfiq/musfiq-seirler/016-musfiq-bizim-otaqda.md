@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/Bizim%20otaqda'
 status: DRAFT

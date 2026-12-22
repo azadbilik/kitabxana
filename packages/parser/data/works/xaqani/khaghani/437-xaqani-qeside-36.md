@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 437
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghasidekh/sh36'
 status: DRAFT

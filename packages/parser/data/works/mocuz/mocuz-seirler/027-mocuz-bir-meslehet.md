@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 27
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20m%C9%99sl%C9%99h%C9%99t'
 status: DRAFT

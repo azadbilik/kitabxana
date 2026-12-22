@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 76
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%C4%9Fmeyi-%C9%99hraran%C9%99'
 status: DRAFT

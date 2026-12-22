@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Badi-s%C9%99ba%2C%20bir%20x%C9%99b%C9%99r%20v%D0%B5r%20k%C3%B6nl%C3%BCm%C9%99

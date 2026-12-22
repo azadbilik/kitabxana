@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-tabut-qapagindan-qeyri-butun-qapilar-qapali
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 8
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=139'
 status: DRAFT

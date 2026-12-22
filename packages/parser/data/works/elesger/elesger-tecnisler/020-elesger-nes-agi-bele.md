@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99s%20a%C4%9F%C4%B1%20bel%C9%99'
 status: DRAFT

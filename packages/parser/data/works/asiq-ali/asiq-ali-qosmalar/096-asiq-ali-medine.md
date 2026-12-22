@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 96
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99din%C9%99'
 status: DRAFT

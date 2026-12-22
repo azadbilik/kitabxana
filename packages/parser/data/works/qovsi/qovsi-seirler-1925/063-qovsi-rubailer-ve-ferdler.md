@@ -7,6 +7,7 @@ collectionSlug: qovsi-seirler-1925
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 63
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/34095'
 status: DRAFT

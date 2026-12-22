@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Leylini%20yazd%C4%B1'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 20
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87atlay%C4%B1r%2C%20Xanbac%C4%B1%2C%20q%C9%99md%C9%99n%20%C3%BCr%C9%99yim

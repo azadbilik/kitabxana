@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Nara%20hey%20yanar'
 status: DRAFT

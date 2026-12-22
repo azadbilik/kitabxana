@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 38
 sourceNote: >-
   https://az.wikisource.org/wiki/Doland%C4%B1r%C4%B1r%20(Ay%20a%C4%9Falar%2C%20g%C9%99lin%20siz%C9%99%20s%C3%B6yl%C9%99yim)

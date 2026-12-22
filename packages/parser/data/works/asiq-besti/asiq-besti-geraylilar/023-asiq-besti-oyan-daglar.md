@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 23
 sourceNote: 'https://az.wikisource.org/wiki/Oyan%2C%20da%C4%9Flar'
 status: DRAFT

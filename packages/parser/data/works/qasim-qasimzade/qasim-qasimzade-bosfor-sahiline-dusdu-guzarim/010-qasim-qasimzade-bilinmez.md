@@ -7,6 +7,7 @@ collectionSlug: qasim-qasimzade-bosfor-sahiline-dusdu-guzarim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8385&pno=83'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99z%C9%99n%20yerl%C9%99ri'
 status: DRAFT

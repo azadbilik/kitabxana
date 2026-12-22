@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 28
 sourceNote: >-
   https://az.wikisource.org/wiki/Qaba%C4%9F%C4%B1nda%20(Molla%20P%C9%99nah%20Vaqif)

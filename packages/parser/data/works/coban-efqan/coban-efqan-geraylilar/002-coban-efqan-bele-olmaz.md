@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bel%C9%99%20olmaz'
 status: DRAFT

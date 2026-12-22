@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20qala%20s%C9%99n-s%C9%99n'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xetai-mesneviler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/D3rhE0bt'
 status: DRAFT

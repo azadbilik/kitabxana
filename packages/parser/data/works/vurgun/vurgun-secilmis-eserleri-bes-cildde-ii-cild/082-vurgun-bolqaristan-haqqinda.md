@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1951
 order: 82
 sourceNote: 'https://az.wikisource.org/wiki/Bolqar%C4%B1stan%20haqq%C4%B1nda'

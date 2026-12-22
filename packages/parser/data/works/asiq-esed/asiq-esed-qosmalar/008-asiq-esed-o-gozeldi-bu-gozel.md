@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/O%20g%C3%B6z%C9%99ldi%2C%20bu%20g%C3%B6z%C9%99l'
 status: DRAFT

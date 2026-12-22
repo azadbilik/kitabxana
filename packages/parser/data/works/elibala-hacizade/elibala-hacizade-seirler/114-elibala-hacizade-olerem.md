@@ -7,6 +7,7 @@ collectionSlug: elibala-hacizade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 114
 sourceNote: 'https://www.kitabxana.net/files/books/file/1275908149.pdf#page=45'
 status: DRAFT

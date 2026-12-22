@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/A%C4%9Falar%20m%C9%99ni'
 status: DRAFT

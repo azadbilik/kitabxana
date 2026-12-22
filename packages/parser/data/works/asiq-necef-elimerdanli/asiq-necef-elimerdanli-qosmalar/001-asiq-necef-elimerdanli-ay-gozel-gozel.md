@@ -7,6 +7,7 @@ collectionSlug: asiq-necef-elimerdanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20g%C3%B6z%C9%99l-g%C3%B6z%C9%99l'
 status: DRAFT

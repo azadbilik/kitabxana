@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Yara%20qal%20indi'
 status: DRAFT

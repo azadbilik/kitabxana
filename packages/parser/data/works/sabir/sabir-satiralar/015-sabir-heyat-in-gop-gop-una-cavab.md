@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1906
 order: 15
 sourceNote: >-

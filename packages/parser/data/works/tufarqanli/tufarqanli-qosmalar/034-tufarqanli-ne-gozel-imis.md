@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 34
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20g%C3%B6z%C9%99l%20imi%C5%9F'
 status: DRAFT

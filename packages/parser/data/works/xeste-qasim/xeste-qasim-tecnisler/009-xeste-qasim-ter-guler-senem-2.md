@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99r%20g%C3%BCl%C9%99r%2C%20S%C9%99n%C9%99m'
 status: DRAFT

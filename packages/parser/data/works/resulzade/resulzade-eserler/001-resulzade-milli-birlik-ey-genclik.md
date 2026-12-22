@@ -7,6 +7,7 @@ collectionSlug: resulzade-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Milli%20birlik%2FEy%20g%C9%99nclik'
 status: DRAFT

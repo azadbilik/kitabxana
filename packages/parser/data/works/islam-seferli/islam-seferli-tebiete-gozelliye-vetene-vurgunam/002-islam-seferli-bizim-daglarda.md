@@ -7,6 +7,7 @@ collectionSlug: islam-seferli-tebiete-gozelliye-vetene-vurgunam
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8279&pno=104'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%BC%C5%9F%C9%99rmi%C5%9F'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1924
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Cavanlara%20xitab'

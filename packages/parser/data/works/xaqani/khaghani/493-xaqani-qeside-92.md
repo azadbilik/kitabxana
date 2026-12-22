@@ -12,6 +12,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 493
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghasidekh/sh92'
 status: DRAFT

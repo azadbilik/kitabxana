@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 101
 sourceNote: 'https://az.wikisource.org/wiki/Yayla%C4%9F%C4%B1m'
 status: DRAFT

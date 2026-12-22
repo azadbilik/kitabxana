@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/A%C5%9Fiqin%20d%C9%99rdi'
 status: DRAFT

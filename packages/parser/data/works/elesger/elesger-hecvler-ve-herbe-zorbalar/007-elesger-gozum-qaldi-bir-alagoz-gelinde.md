@@ -7,6 +7,7 @@ collectionSlug: elesger-hecvler-ve-herbe-zorbalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C3%BCm%20qald%C4%B1%20bir%20alag%C3%B6z%20g%C9%99lind%C9%99

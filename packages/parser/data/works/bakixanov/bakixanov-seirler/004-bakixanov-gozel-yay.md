@@ -7,6 +7,7 @@ collectionSlug: bakixanov-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6z%C9%99l%20yay'
 status: DRAFT

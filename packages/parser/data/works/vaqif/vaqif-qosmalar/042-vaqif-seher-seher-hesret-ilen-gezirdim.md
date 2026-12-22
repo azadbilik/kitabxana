@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 42
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99h%C9%99r-s%C9%99h%C9%99r%20h%C9%99sr%C9%99t%20il%C9%99n%20g%C9%99zirdim

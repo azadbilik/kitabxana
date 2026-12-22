@@ -7,6 +7,7 @@ collectionSlug: ildirim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/Da%C4%9Flar%20(Almas%20%C4%B0ld%C4%B1r%C4%B1m)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Getdi%20(K%C3%B6%C3%A7d%C3%BC%20Xan%C3%A7oban%C4%B1m%20fani%20d%C3%BCnyadan)

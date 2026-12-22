@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Qalanmal%C4%B1yam'
 status: DRAFT

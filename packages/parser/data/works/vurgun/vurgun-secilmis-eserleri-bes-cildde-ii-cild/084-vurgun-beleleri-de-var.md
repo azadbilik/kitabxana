@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1953
 order: 84
 sourceNote: 'https://az.wikisource.org/wiki/Bel%C9%99l%C9%99ri%20d%C9%99%20var'

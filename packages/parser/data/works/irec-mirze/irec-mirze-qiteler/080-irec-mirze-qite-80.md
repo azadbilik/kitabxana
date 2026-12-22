@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-qiteler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 80
 sourceNote: 'https://ganjoor.net/iraj/ghete/sh80'
 status: DRAFT

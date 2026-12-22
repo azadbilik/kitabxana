@@ -7,6 +7,7 @@ collectionSlug: huseyn-arif-umumi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=50

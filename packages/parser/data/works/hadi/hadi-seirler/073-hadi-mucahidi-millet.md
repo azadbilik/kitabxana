@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 73
 sourceNote: 'https://az.wikisource.org/wiki/M%C3%BCcahidi-Mill%C9%99t'
 status: DRAFT

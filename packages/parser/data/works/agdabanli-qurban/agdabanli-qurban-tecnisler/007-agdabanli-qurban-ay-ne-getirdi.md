@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20n%C9%99%20g%C9%99tirdi'
 status: DRAFT

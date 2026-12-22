@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 61
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh61'
 status: DRAFT

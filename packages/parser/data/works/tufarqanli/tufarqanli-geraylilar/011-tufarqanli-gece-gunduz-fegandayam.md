@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/Gec%C9%99-g%C3%BCnd%C3%BCz%20f%C9%99%C4%9Fandayam

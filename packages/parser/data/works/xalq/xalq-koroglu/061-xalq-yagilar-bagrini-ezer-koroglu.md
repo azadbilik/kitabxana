@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 61
 sourceNote: >-
   https://az.wikisource.org/wiki/Ya%C4%9F%C4%B1lar%20ba%C4%9Fr%C4%B1n%C4%B1%20%C9%99z%C9%99r%20Koro%C4%9Flu

@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 304
 sourceNote: 'https://ganjoor.net/nasimi/divan/masnavi/sh4'
 status: DRAFT

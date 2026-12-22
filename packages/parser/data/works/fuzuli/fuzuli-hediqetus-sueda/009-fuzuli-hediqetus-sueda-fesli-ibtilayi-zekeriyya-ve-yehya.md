@@ -7,6 +7,7 @@ collectionSlug: fuzuli-hediqetus-sueda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99diq%C9%99t%C3%BCs-s%C3%BC%C9%99da%2FBabi-%C9%99vv%C9%99l%2FF%C9%99sli-ibtilayi-Z%C9%99k%C9%99riyya%20v%C9%99%20Y%C9%99hya

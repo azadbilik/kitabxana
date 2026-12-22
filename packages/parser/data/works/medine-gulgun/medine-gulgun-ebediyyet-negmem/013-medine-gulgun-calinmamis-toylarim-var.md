@@ -7,6 +7,7 @@ collectionSlug: medine-gulgun-ebediyyet-negmem
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1983
 order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4042&pno=34'

@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Flimd%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: nezmi-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Yat!'
 status: DRAFT

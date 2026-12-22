@@ -7,6 +7,7 @@ collectionSlug: zelimxan-yaqub-eserleri-vii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1974
 order: 200
 sourceNote: >-

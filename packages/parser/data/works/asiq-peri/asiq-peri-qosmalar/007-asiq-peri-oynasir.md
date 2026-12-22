@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Oyna%C5%9F%C4%B1r'
 status: DRAFT

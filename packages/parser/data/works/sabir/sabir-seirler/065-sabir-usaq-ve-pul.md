@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 65
 sourceNote: 'https://az.wikisource.org/wiki/U%C5%9Faq%20v%C9%99%20pul'
 status: DRAFT

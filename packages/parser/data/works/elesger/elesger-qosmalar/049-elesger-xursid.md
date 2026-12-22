@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 49
 sourceNote: 'https://az.wikisource.org/wiki/Xur%C5%9Fid'
 status: DRAFT

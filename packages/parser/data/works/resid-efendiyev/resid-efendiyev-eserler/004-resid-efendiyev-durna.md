@@ -7,6 +7,7 @@ collectionSlug: resid-efendiyev-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/Durna%20(R%C9%99%C5%9Fid%20b%C9%99y%20%C6%8Ff%C9%99ndiyev)

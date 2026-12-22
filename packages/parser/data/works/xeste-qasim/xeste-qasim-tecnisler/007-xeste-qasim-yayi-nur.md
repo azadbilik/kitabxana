@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Yay%C4%B1%20nur'
 status: DRAFT

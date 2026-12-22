@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Da%C4%9F%C4%B1standa'
 status: DRAFT

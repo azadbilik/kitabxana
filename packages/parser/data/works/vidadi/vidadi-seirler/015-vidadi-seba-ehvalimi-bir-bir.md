@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 15
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99ba%2C%20%C9%99hval%C4%B1m%C4%B1%20bir-bir

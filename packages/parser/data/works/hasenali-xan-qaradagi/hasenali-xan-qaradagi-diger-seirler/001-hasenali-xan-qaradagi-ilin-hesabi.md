@@ -7,6 +7,7 @@ collectionSlug: hasenali-xan-qaradagi-diger-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0lin%20hesab%C4%B1'
 status: DRAFT

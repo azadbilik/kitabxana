@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 57
 sourceNote: 'https://az.wikisource.org/wiki/Q%C4%B1zlar%20ba%C4%9F%C3%A7as%C4%B1'
 status: DRAFT

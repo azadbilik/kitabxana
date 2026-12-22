@@ -7,6 +7,7 @@ collectionSlug: ordubadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 10
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=235388&pno=18'
 status: DRAFT

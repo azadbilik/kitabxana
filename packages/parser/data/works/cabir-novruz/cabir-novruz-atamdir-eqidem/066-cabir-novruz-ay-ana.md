@@ -7,6 +7,7 @@ collectionSlug: cabir-novruz-atamdir-eqidem
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 66
 sourceNote: 'https://www.kitabxana.net/files/books/file/1323753568.pdf#page=144'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 90
 sourceNote: 'https://az.wikisource.org/wiki/S%C4%B1%C4%9Fal%20verib'
 status: DRAFT

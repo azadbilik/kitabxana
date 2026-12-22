@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-vetenin-butun-yollari-axirda-qurbete-cixdi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 33
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=103'
 status: DRAFT

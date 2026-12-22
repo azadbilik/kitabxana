@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Allah%C4%B1n%20ad%C4%B1%20il%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99ym%C9%99mi%C5%9F%20(A%C5%9F%C4%B1q%20B%C9%99sti)

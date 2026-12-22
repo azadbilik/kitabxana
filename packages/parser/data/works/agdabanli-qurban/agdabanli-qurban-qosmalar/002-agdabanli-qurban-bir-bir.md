@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir-bir%20(A%C4%9Fdabanl%C4%B1%20%C5%9Fair%20Qurban)

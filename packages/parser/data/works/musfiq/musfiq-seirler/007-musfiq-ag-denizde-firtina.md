@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/A%C4%9F%20d%C9%99nizd%C9%99%20f%C4%B1rt%C4%B1na'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 37
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99v%C9%99s'
 status: DRAFT

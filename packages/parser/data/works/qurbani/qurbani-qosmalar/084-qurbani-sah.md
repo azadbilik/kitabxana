@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 84
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eah%20(Qurbani)'
 status: DRAFT

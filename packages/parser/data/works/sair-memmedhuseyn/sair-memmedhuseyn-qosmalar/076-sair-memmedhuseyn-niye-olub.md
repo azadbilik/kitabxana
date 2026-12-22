@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 76
 sourceNote: 'https://az.wikisource.org/wiki/Niy%C9%99%20olub'
 status: DRAFT

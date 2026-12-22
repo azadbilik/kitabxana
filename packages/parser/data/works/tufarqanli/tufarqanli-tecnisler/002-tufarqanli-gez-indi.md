@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99z%20indi%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

@@ -7,6 +7,7 @@ collectionSlug: molla-cume-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20a%C5%9Fa-a%C5%9Fa'
 status: DRAFT

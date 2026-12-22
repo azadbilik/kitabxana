@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ayaq%20%C3%BCst%C9%99di'
 status: DRAFT

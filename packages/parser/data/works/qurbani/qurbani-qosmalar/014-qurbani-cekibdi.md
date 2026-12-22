@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/%C3%87%C9%99kibdi%20(Qurbani)'
 status: DRAFT

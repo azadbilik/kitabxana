@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99lmisiz'
 status: DRAFT

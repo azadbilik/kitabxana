@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20m%C9%99ktuba%20cavab%20(Dusti-girami%2C%20s%C9%99n%C9%99%20olsun%20s%C9%99lam)

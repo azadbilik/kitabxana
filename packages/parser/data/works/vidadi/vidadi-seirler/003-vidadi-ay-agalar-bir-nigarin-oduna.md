@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Ay%20a%C4%9Falar%2C%20bir%20nigar%C4%B1n%20oduna

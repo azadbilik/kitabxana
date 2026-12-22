@@ -7,6 +7,7 @@ collectionSlug: nezmi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=237181&pno=19'
 status: DRAFT

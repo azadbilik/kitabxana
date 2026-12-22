@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ayr%C4%B1%20(A%C5%9F%C4%B1q%20B%C9%99sti)'
 status: DRAFT

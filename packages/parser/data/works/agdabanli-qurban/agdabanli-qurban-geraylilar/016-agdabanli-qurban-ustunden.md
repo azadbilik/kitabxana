@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/%C3%9Cst%C3%BCnd%C9%99n'
 status: DRAFT

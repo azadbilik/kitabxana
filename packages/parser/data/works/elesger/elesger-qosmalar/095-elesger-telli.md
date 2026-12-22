@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 95
 sourceNote: 'https://az.wikisource.org/wiki/Telli'
 status: DRAFT

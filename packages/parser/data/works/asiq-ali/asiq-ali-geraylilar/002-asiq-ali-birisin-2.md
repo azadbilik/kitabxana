@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Birisin%20(g%C9%99rayl%C4%B1%2C%20A%C5%9F%C4%B1q%20Al%C4%B1)

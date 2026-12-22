@@ -7,6 +7,7 @@ collectionSlug: resad-mecid-sebebi-sensen
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 77
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=62'
 status: DRAFT

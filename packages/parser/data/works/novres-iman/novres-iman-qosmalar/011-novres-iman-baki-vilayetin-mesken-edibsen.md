@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/Bak%C4%B1%20vilay%C9%99tin%20m%C9%99sk%C9%99n%20edibs%C9%99n

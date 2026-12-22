@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 63
 sourceNote: 'https://az.wikisource.org/wiki/Q%C4%B1jhaq%C4%B1j'
 status: DRAFT

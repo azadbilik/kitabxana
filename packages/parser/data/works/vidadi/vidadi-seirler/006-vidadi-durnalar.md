@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Durnalar%20(Molla%20V%C9%99li%20Vidadi)'
 status: DRAFT

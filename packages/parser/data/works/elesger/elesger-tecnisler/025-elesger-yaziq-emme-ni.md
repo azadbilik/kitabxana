@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/Yaz%C4%B1q%20%22%C9%99mm%C9%99%22ni'
 status: DRAFT

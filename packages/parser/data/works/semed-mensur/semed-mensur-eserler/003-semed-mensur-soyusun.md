@@ -7,6 +7,7 @@ collectionSlug: semed-mensur-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/S%C3%B6y%C3%BC%C5%9F%C3%BCn'
 status: DRAFT

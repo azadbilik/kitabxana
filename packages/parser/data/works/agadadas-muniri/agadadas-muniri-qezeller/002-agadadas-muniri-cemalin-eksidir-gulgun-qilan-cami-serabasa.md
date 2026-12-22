@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1917
 order: 2
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n9'

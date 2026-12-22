@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 73
 sourceNote: 'https://az.wikisource.org/wiki/Qo%C5%9Fma%20(Mikay%C4%B1l%20M%C3%BC%C5%9Ffiq)'
 status: DRAFT

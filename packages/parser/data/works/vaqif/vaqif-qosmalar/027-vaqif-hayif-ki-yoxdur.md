@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 27
 sourceNote: 'https://az.wikisource.org/wiki/Hay%C4%B1f%20ki%2C%20yoxdur!'
 status: DRAFT

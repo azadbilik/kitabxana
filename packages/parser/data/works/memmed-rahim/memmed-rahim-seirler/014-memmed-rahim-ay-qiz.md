@@ -7,6 +7,7 @@ collectionSlug: memmed-rahim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1938
 order: 14
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: asiq-senlik-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20deyir'
 status: DRAFT

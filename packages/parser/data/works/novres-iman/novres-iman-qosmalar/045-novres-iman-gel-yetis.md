@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 45
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99l%20yeti%C5%9F'
 status: DRAFT

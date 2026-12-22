@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/Can%20candan%20ayr%C4%B1'
 status: DRAFT

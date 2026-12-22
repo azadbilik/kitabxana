@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/Eyl%C9%99m%C9%99dinmi'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 396
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh396'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 72
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20dama%C4%9F%C4%B1%20var'
 status: DRAFT

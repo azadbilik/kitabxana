@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C4%9Flar%20(M%C9%99n%20gedir%C9%99m%2C%20halalla%C5%9Faq%2C%20ayr%C4%B1laq)%20(A%C5%9F%C4%B1q%20Musa)

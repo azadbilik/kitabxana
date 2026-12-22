@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 42
 sourceNote: 'https://az.wikisource.org/wiki/Sudan%20g%C9%99lir'
 status: DRAFT

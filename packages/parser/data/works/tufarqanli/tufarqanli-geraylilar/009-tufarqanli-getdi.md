@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/Getdi%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

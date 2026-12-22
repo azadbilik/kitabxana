@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Hac%C4%B1%20v%C9%99%20molla%20%C9%99hvalat%C4%B1

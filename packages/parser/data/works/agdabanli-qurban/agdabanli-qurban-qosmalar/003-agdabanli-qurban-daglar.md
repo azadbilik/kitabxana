@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C4%9Flar%20(qo%C5%9Fma%2C%20A%C4%9Fdabanl%C4%B1%20Qurban)

@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Meydan%20ba%C5%9F%C4%B1na'
 status: DRAFT

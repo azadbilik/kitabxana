@@ -7,6 +7,7 @@ collectionSlug: elesger-hecvler-ve-herbe-zorbalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/X%C9%99b%C9%99rin%20varm%C4%B1%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

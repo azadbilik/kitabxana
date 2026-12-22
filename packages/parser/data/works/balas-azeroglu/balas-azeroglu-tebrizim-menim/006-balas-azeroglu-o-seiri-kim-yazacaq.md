@@ -7,6 +7,7 @@ collectionSlug: balas-azeroglu-tebrizim-menim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1965
 order: 6
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=22&pno=76'

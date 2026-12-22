@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/Qocald%C4%B1m%20(Miskin%20Abdal)'
 status: DRAFT

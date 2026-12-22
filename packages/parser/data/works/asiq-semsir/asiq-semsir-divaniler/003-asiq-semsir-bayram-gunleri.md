@@ -7,6 +7,7 @@ collectionSlug: asiq-semsir-divaniler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=180

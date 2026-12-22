@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fhs%C9%99n%C3%BCl%20xaliq'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: medine-gulgun-durnalar-qayidanda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1971
 order: 46
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4042&pno=89'

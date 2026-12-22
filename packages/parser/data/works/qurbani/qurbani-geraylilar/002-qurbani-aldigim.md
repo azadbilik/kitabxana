@@ -7,6 +7,7 @@ collectionSlug: qurbani-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ald%C4%B1%C4%9F%C4%B1m'
 status: DRAFT

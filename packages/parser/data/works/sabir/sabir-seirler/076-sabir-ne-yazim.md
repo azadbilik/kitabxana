@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 76
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99%20yaz%C4%B1m%20(Mirz%C9%99%20%C6%8Fl%C9%99kb%C9%99r%20Sabir)

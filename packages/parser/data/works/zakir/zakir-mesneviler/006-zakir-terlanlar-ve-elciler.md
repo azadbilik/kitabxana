@@ -7,6 +7,7 @@ collectionSlug: zakir-mesneviler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 6
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8230&pno=75'
 status: DRAFT

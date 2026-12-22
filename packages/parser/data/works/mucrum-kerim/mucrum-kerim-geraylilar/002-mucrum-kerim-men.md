@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99n%20(M%C3%BCcr%C3%BCm%20K%C9%99rim)'
 status: DRAFT

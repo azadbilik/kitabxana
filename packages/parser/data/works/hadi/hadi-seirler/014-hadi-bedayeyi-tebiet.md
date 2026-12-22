@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/B%C9%99dayeyi-t%C9%99bi%C9%99t'
 status: DRAFT

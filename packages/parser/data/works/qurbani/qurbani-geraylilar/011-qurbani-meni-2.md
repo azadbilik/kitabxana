@@ -7,6 +7,7 @@ collectionSlug: qurbani-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99ni%20(g%C9%99rayl%C4%B1%2C%20A%C5%9F%C4%B1q%20Qurbani)

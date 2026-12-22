@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 33
 sourceNote: >-
   https://az.wikisource.org/wiki/Neyl%C9%99mi%C5%9F%C9%99m%20m%C9%99nd%C9%99n%20%C3%BCz%20d%C3%B6nd%C9%99ribs%C9%99n

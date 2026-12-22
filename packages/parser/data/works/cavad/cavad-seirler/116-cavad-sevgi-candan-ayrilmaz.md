@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 116
 sourceNote: 'https://az.wikisource.org/wiki/Sevgi%20candan%20ayr%C4%B1lmaz'
 status: DRAFT

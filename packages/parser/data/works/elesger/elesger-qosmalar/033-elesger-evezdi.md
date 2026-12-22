@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 33
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fv%C9%99zdi'
 status: DRAFT

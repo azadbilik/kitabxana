@@ -7,6 +7,7 @@ collectionSlug: axundzade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 9
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8291&pno=227'
 status: DRAFT

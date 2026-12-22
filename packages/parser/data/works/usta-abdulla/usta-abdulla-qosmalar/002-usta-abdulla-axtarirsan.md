@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Axtar%C4%B1rsan%20(Zodlu%20Abdulla)'
 status: DRAFT

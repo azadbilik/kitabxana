@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 31
 sourceNote: 'https://az.wikisource.org/wiki/V%C9%99d%C9%99sind%C9%99'
 status: DRAFT

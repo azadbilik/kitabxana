@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99nd%C9%99dir'
 status: DRAFT

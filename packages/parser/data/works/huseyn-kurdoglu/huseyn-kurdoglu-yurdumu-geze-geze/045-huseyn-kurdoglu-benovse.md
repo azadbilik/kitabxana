@@ -7,6 +7,7 @@ collectionSlug: huseyn-kurdoglu-yurdumu-geze-geze
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1978
 order: 45
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518650&pno=310'

@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 28
 sourceNote: 'https://az.wikisource.org/wiki/Bekarlara%20n%C9%99sih%C9%99t'
 status: DRAFT

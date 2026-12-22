@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/Yar%20g%C9%99lmir'
 status: DRAFT

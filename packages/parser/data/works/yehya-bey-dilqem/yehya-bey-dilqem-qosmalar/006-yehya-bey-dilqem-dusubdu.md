@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BC%C5%9F%C3%BCbd%C3%BC%20(Y%C9%99hya%20b%C9%99y%20Dilq%C9%99m)

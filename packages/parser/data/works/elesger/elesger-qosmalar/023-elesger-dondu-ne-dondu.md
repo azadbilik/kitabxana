@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 23
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%B6nd%C3%BC%2C%20n%C9%99%20d%C3%B6nd%C3%BC'
 status: DRAFT

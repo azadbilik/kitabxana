@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 51
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6zl%C9%99rin%20c%C9%99lladd%C4%B1r'
 status: DRAFT

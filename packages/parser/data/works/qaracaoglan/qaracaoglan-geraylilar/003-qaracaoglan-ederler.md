@@ -7,6 +7,7 @@ collectionSlug: qaracaoglan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ed%C9%99rl%C9%99r%20(Qaracao%C4%9Flan)'
 status: DRAFT

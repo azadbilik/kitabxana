@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/Qurban'
 status: DRAFT

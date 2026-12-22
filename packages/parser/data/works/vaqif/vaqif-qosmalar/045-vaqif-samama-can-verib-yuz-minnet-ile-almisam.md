@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 45
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eamama%20(Can%20verib%20yuz%20minn%C9%99t%20il%C9%99%20alm%C4%B1%C5%9Fam)%20(Molla%20P%C9%99nah%20Vaqif)

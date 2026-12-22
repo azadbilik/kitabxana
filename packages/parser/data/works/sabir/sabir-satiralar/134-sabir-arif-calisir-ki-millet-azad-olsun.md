@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 year: 1910
 order: 134
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 62
 sourceNote: 'https://az.wikisource.org/wiki/Qay%C4%B1da'
 status: DRAFT

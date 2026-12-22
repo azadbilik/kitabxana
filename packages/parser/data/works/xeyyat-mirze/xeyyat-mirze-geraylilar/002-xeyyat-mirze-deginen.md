@@ -7,6 +7,7 @@ collectionSlug: xeyyat-mirze-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Degin%C9%99n%20(X%C9%99yyat%20Mirz%C9%99)'
 status: DRAFT

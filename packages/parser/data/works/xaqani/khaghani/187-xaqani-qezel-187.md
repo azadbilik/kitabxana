@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 187
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh187'
 status: DRAFT

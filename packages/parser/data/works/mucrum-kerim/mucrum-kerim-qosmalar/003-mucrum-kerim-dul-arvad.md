@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Dul%20arvad'
 status: DRAFT

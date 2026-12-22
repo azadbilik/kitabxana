@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 55
 sourceNote: >-
   https://az.wikisource.org/wiki/Kimi%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

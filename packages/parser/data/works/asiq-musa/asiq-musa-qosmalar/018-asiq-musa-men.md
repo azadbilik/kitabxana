@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20(qo%C5%9Fma%2C%20A%C5%9F%C4%B1q%20Musa)

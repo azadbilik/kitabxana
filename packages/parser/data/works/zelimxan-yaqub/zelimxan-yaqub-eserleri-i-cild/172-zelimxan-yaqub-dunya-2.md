@@ -7,6 +7,7 @@ collectionSlug: zelimxan-yaqub-eserleri-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 2009
 order: 172
 sourceNote: >-

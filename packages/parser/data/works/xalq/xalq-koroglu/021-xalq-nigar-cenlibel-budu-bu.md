@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/Nigar%2C%20%C3%87%C9%99nlibel%20budu%2C%20bu'
 status: DRAFT

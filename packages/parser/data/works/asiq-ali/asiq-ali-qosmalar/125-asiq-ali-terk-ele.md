@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 125
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99rk%20el%C9%99'
 status: DRAFT

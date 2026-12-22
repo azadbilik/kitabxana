@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/Oxumaqla%20b%C3%BClb%C3%BCl%20olmaz%20s%C9%99r%C3%A7%C9%99l%C9%99r

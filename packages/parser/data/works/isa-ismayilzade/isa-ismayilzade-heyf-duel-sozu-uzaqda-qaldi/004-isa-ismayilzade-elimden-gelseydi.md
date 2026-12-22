@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-heyf-duel-sozu-uzaqda-qaldi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1967
 order: 4
 sourceNote: >-

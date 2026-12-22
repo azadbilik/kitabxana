@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Aras%C4%B1nda%20(A%C4%9Fdabanl%C4%B1%20%C5%9Fair%20Qurban)

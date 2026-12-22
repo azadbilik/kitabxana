@@ -7,6 +7,7 @@ collectionSlug: vuqar-ehmed-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: 'https://www.kitabxana.net/files/books/file/1350673589.pdf#page=21'
 status: DRAFT

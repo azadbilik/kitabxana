@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 86
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99nc%20Ali-%C6%8Fba'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1899
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/Vurursan'

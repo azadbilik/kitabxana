@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-bu-hicran-olmayaydi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 35
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0035-(3)Nusret_kesemenli-sechilmish_qoshulari_(_254d)(1.358KB).pdf#page=91

@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/Dal-dala%20(t%C9%99cnis%2C%20A%C5%9F%C4%B1q%20Al%C4%B1)

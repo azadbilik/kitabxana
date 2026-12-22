@@ -7,6 +7,7 @@ collectionSlug: nevvab-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Sultan%20H%C9%99mid%C9%99'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 324
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghete/sh97'
 status: DRAFT

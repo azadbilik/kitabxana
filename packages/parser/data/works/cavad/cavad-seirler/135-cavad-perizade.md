@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 135
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99rizad%C9%99'
 status: DRAFT

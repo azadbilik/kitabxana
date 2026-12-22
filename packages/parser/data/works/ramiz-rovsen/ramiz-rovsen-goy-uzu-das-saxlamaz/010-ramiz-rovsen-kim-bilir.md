@@ -7,6 +7,7 @@ collectionSlug: ramiz-rovsen-goy-uzu-das-saxlamaz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 10
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=29'
 status: DRAFT

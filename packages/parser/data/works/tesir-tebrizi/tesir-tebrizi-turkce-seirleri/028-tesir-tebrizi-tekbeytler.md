@@ -7,6 +7,7 @@ collectionSlug: tesir-tebrizi-turkce-seirleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 28
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=189318&pno=55'
 status: DRAFT

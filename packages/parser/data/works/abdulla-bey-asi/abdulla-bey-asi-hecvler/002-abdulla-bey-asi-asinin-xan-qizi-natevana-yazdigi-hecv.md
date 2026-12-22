@@ -7,6 +7,7 @@ collectionSlug: abdulla-bey-asi-hecvler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 2
 sourceNote: >-
   https://archive.org/details/AbdullaByAsininHHyatVYaradrcdlciAbdullaBdyAsieirlsri/page/n122

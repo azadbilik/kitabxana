@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20il%C9%99-il%C9%99'
 status: DRAFT

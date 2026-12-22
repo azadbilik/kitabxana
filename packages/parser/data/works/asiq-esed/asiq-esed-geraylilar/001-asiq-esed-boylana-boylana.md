@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Boylana-boylana%20(A%C5%9F%C4%B1q%20%C6%8Fs%C9%99d)

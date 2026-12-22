@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Bu%20d%C9%99rindi%20bu'
 status: DRAFT

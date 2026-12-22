@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 33
 sourceNote: 'https://az.wikisource.org/wiki/Olmaz%20(X%C9%99st%C9%99%20Qas%C4%B1m)'
 status: DRAFT

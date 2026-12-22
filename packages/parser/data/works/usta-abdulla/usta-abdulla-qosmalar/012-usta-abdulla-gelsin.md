@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99lsin%20(Zodlu%20Abdulla)'
 status: DRAFT

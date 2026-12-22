@@ -7,6 +7,7 @@ collectionSlug: cavid-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 60
 sourceNote: >-
   https://az.wikisource.org/wiki/Verdim%20o%20g%C3%BCn%20ki%2C%20z%C3%BClfi-p%C9%99ri%C5%9Fan%C9%99%20k%C3%B6nl%C3%BCm%C3%BC

@@ -10,6 +10,7 @@ collectionSlug: saib-perakende
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 224
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh225'
 status: DRAFT

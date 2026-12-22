@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 49
 sourceNote: 'https://az.wikisource.org/wiki/Z%C3%BCl%C3%BCmd%C3%BC%20m%C9%99n%C9%99'
 status: DRAFT

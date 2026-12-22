@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99lm%C9%99di%20(M%C3%BCcr%C3%BCm%20K%C9%99rim)

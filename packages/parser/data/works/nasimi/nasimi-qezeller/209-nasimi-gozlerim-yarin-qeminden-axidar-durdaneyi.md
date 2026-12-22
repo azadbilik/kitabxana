@@ -7,6 +7,7 @@ collectionSlug: nasimi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 209
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6zl%C9%99rim%20yar%C4%B1n%20q%C9%99mind%C9%99n%20a%D1%85%C4%B1dar%20d%C3%BCrdan%C9%99yi

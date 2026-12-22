@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6rd%C3%BCm%20(Y%C9%99hya%20b%C9%99y%20Dilq%C9%99m)

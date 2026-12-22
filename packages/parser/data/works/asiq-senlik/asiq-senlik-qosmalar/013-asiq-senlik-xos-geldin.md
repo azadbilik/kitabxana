@@ -7,6 +7,7 @@ collectionSlug: asiq-senlik-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: >-
   https://az.wikisource.org/wiki/Xo%C5%9F%20g%C9%99ldin%20(A%C5%9F%C4%B1q%20%C5%9Eenlik)

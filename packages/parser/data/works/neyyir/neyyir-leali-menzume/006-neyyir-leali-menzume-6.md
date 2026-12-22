@@ -10,6 +10,7 @@ collectionSlug: neyyir-leali-menzume
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 6
 sourceNote: 'https://ganjoor.net/nayyer/laali-manzoome/sh6'
 status: DRAFT

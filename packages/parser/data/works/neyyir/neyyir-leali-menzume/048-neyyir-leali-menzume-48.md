@@ -10,6 +10,7 @@ collectionSlug: neyyir-leali-menzume
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 48
 sourceNote: 'https://ganjoor.net/nayyer/laali-manzoome/sh48'
 status: DRAFT

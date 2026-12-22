@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 21
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C5%9F%20q%C9%99lbli%20insanlar%C4%B1%20neyl%C9%99rdin%2C%20%C4%B0lahi%3F!

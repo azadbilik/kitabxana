@@ -7,6 +7,7 @@ collectionSlug: fuzuli-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 15
 sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=305'
 status: DRAFT

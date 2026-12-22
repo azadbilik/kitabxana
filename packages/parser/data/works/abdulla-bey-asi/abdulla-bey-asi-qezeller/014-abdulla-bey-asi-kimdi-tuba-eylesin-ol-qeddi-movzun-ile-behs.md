@@ -7,6 +7,7 @@ collectionSlug: abdulla-bey-asi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 14
 sourceNote: >-
   https://archive.org/details/AbdullaByAsininHHyatVYaradrcdlciAbdullaBdyAsieirlsri/page/n76

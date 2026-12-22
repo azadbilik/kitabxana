@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 104
 sourceNote: >-
   https://az.wikisource.org/wiki/Yax%C5%9F%C4%B1%20h%C3%B6rm%C9%99t%20il%C9%99%2C%20t%C9%99miz%20ad%20il%C9%99

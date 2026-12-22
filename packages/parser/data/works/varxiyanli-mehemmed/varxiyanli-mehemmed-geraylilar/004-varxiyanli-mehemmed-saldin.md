@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Sald%C4%B1n'
 status: DRAFT

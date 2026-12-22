@@ -7,6 +7,7 @@ collectionSlug: xetai-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fr%C9%99nl%C9%99r'
 status: DRAFT

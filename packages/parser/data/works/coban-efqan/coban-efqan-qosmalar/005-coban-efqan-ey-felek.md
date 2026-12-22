@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20f%C9%99l%C9%99k%20(%C3%87oban%20%C6%8Ffqan)

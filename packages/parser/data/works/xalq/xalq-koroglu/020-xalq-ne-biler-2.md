@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 20
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99%20bil%C9%99r%20(g%C9%99rayl%C4%B1%2C%20Koro%C4%9Flu)

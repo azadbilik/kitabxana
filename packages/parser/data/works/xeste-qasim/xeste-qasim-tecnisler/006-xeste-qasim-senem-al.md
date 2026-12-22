@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99m%20al%20(X%C9%99st%C9%99%20Qas%C4%B1m)

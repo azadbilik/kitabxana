@@ -10,6 +10,7 @@ collectionSlug: sehriyar-turkce-seirler
 originalLang: AZ_ARABIC
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 17
 sourceNote: 'https://ganjoor.net/shahriar/torki/sh17'
 status: DRAFT

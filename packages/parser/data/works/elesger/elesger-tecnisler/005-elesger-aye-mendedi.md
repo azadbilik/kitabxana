@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/Ay%C9%99%20m%C9%99nd%C9%99di%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

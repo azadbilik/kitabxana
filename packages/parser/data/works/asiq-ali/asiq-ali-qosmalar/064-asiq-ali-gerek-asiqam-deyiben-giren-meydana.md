@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 64
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99r%C9%99k%20(A%C5%9Fiqam%20deyib%C9%99n%20gir%C9%99n%20meydana)

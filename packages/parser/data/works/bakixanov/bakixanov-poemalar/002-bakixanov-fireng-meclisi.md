@@ -7,6 +7,7 @@ collectionSlug: bakixanov-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Fir%C9%99ng%20m%C9%99clisi'
 status: DRAFT

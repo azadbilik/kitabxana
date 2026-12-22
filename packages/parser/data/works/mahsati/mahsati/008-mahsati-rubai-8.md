@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 8
 sourceNote: 'https://ganjoor.net/mahsati/divan/robaee/sh8'
 status: DRAFT

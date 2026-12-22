@@ -7,6 +7,7 @@ collectionSlug: zeynalabdin-sirvani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Gah_bu_çərxi-fələk_aləmə_tufan_gətirər'
 status: PUBLISHED

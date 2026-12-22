@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 15
 sourceNote: >-
   https://az.wikisource.org/wiki/Neyl%C9%99r%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

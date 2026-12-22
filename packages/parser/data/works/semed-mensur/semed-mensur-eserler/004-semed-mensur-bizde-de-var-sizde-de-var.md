@@ -7,6 +7,7 @@ collectionSlug: semed-mensur-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/Bizd%C9%99%20d%C9%99%20var%2C%20sizd%C9%99%20d%C9%99%20var

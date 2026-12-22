@@ -7,6 +7,7 @@ collectionSlug: ebulqasim-nebati-diger
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99l%C9%99%20l%C9%99ng%2C%20l%C9%99ng%2C%20l%C9%99ng%C9%99m

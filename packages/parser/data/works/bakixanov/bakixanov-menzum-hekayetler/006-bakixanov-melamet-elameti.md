@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99lam%C9%99t%20%C9%99lam%C9%99ti'
 status: DRAFT

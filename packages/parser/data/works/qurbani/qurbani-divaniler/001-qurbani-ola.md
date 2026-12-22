@@ -7,6 +7,7 @@ collectionSlug: qurbani-divaniler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ola%20(A%C5%9F%C4%B1q%20Qurbani)'
 status: DRAFT

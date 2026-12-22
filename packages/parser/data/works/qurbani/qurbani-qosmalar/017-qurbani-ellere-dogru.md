@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/Ell%C9%99r%C9%99%20do%C4%9Fru'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: nigar-refibeyli-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1492-nigar_refibeyli-Sechilmish_eserleri_17.pdf#page=83

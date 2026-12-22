@@ -7,6 +7,7 @@ collectionSlug: bakixanov-temsiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Yersiz%20iftixar'
 status: DRAFT

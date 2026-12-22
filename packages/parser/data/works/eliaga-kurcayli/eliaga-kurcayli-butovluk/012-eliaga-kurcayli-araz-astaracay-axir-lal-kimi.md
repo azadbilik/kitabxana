@@ -7,6 +7,7 @@ collectionSlug: eliaga-kurcayli-butovluk
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1968
 order: 12
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=3971&pno=176'

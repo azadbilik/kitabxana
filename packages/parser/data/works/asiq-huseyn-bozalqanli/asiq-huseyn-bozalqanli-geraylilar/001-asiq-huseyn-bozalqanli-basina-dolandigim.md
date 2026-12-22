@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-bozalqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ba%C5%9F%C4%B1na%20doland%C4%B1%C4%9F%C4%B1m%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20Bozalqanl%C4%B1)

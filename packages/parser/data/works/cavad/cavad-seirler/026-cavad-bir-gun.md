@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 26
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20g%C3%BCn%20(%C6%8Fhm%C9%99d%20Cavad)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 13
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99sr%C9%99t%C9%99m%20ay%20il%C9%99-il%C9%99

@@ -7,6 +7,7 @@ collectionSlug: dede-omer-rovseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99r%20n%C9%99%20kim%20almaq%20dilers%C9%99n%2C%20al%20il%C9%99%20g%C9%99l%20m%C9%99nd%C9%99n%20al

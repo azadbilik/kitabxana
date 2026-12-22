@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-bozalqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eirin-%C5%9Firin%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20Bozalqanl%C4%B1)

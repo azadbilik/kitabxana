@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 37
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96p%C9%99ydim%20(Molla%20P%C9%99nah%20Vaqif)

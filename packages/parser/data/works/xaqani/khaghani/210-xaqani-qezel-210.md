@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 210
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh210'
 status: DRAFT

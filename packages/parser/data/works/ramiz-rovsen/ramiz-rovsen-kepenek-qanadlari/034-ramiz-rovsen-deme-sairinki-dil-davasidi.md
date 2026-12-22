@@ -7,6 +7,7 @@ collectionSlug: ramiz-rovsen-kepenek-qanadlari
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 34
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=225'
 status: DRAFT

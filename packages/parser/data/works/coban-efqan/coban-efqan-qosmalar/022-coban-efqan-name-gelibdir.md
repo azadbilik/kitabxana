@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: 'https://az.wikisource.org/wiki/Nam%C9%99%20g%C9%99libdir'
 status: DRAFT

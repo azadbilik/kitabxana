@@ -7,6 +7,7 @@ collectionSlug: osman-sarivelli-yasamaq-esqi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1467-Osman_Sarivelli-Sechilmish_Eserleri-Baki-2004-105s.pdf#page=92

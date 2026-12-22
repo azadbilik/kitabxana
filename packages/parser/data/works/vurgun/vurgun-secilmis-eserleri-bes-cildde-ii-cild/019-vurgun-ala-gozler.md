@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1940
 order: 19
 sourceNote: 'https://az.wikisource.org/wiki/Ala%20g%C3%B6zl%C9%99r'

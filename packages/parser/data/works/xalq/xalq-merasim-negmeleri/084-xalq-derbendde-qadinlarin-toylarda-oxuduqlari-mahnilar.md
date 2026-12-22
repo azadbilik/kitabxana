@@ -7,6 +7,7 @@ collectionSlug: xalq-merasim-negmeleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 84
 sourceNote: >-
   https://turuz.com/storage/Folklore/2020/902-Derbend-Folklor_Ornekleri_1-2014_369s.pdf#page=40

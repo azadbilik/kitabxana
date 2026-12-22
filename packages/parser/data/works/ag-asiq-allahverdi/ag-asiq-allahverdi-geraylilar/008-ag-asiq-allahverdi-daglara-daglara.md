@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C4%9Flara-da%C4%9Flara%20(A%C4%9F%20A%C5%9F%C4%B1q%20Allahverdi)

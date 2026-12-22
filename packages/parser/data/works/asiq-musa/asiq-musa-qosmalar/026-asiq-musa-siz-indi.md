@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 26
 sourceNote: 'https://az.wikisource.org/wiki/Siz%20indi'
 status: DRAFT

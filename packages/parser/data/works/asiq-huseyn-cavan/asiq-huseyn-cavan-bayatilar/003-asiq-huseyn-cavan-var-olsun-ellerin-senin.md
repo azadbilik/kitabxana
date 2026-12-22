@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-cavan-bayatilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://turuz.com/storage/2011/49-Bayatilar-Ashiq_Husen_Cavan-24s.pdf#page=4'
 status: DRAFT

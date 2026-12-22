@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-rebiul-etfal
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 211
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8446&pno=244'
 status: DRAFT

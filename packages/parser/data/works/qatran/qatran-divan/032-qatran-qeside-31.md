@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 32
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghaside/sh31'
 status: DRAFT

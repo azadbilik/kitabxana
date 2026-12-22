@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Aya%20z%C9%99mindi'
 status: DRAFT

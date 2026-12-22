@@ -7,6 +7,7 @@ collectionSlug: suleyman-rustem-dilime-deyme
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8537&pno=5'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sukuhi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Bax%20(Mirz%C9%99%20Mehdi%20%C5%9E%C3%BCkuhi)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/Y%C3%BCz%20d%C9%99rd%C9%99%20(Zodlu%20Abdulla)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Yen%C9%99%20s%C9%99n%20oldun'
 status: DRAFT

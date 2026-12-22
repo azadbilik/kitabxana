@@ -7,6 +7,7 @@ collectionSlug: molla-cume-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Yanaram%20(Molla%20C%C3%BCm%C9%99)'
 status: DRAFT

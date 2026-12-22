@@ -7,6 +7,7 @@ collectionSlug: refiq-zeka-xendan-ulusumun-ureyince
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 99
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=5638&pno=94'
 status: DRAFT

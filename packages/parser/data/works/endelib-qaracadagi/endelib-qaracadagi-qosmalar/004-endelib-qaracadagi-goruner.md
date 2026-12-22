@@ -7,6 +7,7 @@ collectionSlug: endelib-qaracadagi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6r%C3%BCn%C9%99r'
 status: DRAFT

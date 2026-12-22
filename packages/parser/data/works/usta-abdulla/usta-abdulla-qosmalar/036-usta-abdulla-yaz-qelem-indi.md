@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 36
 sourceNote: 'https://az.wikisource.org/wiki/Yaz%2C%20q%C9%99l%C9%99m%2C%20indi'
 status: DRAFT

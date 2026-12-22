@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 37
 sourceNote: 'https://az.wikisource.org/wiki/Yet%C9%99r%20(Zodlu%20Abdulla)'
 status: DRAFT

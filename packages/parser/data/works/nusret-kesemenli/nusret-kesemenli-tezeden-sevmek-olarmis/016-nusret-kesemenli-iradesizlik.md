@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-tezeden-sevmek-olarmis
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 16
 sourceNote: 'https://turuz.com/az/search?q=Kesemenli'
 status: DRAFT

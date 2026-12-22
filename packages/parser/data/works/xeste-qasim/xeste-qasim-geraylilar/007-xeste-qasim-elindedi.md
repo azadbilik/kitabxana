@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Flind%C9%99di'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1917
 order: 129
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9E%C3%BCkriyy%C9%99m%20%C3%BC%C3%A7%C3%BCn'

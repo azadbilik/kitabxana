@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 47
 sourceNote: >-
   https://az.wikisource.org/wiki/V%C9%99t%C9%99n%20(Mirz%C9%99%20%C6%8Fli%20M%C3%B6c%C3%BCz)

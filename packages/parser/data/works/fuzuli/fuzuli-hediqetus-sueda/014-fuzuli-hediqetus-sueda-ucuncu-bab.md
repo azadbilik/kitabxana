@@ -7,6 +7,7 @@ collectionSlug: fuzuli-hediqetus-sueda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99diq%C9%99t%C3%BCs-s%C3%BC%C9%99da%2F%C3%9C%C3%A7%C3%BCnc%C3%BC%20bab

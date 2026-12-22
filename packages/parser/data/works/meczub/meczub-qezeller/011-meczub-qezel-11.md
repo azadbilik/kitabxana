@@ -10,6 +10,7 @@ collectionSlug: meczub-qezeller
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 11
 sourceNote: 'https://ganjoor.net/majzoob/divan/gh/sh11'
 status: DRAFT

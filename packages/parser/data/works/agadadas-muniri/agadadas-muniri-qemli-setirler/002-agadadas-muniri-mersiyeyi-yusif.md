@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-qemli-setirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n68'
 status: DRAFT

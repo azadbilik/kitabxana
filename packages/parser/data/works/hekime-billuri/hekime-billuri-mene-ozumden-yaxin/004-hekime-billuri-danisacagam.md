@@ -7,6 +7,7 @@ collectionSlug: hekime-billuri-mene-ozumden-yaxin
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 4
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8419&pno=86'
 status: DRAFT

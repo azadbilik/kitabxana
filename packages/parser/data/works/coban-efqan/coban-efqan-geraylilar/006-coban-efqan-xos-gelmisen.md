@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Xo%C5%9F%20g%C9%99lmis%C9%99n'
 status: DRAFT

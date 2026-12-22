@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 41
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6r%C3%BCrs%C9%99nmi%20o%C4%9Frun%20baxan%20g%C3%B6z%C9%99li

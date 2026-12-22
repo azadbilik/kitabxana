@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 41
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99%20qurban%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

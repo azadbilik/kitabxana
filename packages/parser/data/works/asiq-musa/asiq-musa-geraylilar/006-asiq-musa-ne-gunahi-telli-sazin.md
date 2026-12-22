@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20g%C3%BCnah%C4%B1%20telli%20saz%C4%B1n'
 status: DRAFT

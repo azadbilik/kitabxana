@@ -7,6 +7,7 @@ collectionSlug: bextiyar-vahabzade-qezel-qosma-gerayli
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1965
 order: 9
 sourceNote: 'https://www.kitabxana.net/files/books/file/1267799884.pdf#page=282'

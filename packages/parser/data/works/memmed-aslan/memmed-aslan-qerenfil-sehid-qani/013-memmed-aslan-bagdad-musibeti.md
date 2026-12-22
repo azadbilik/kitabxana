@@ -7,6 +7,7 @@ collectionSlug: memmed-aslan-qerenfil-sehid-qani
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1482-Memmed_Aslan_Sechilmish_Eserleri-Baki-2006-161s.pdf#page=55

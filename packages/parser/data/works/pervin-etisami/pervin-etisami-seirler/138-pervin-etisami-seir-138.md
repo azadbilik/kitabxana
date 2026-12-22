@@ -10,6 +10,7 @@ collectionSlug: pervin-etisami-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 138
 sourceNote: 'https://ganjoor.net/parvin/divanp/mtm/sh138'
 status: DRAFT

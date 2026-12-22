@@ -7,6 +7,7 @@ collectionSlug: balas-azeroglu-omur-kitabi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1966
 order: 23
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=22&pno=21'

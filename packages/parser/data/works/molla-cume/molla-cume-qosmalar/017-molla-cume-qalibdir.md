@@ -7,6 +7,7 @@ collectionSlug: molla-cume-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/Qal%C4%B1bd%C4%B1r%20(Molla%20C%C3%BCm%C9%99)'
 status: DRAFT

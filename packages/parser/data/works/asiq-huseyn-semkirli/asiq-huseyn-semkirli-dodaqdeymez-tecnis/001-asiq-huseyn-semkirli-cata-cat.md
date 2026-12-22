@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-dodaqdeymez-tecnis
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87ata-%C3%A7at%20(H%C3%BCseyn%20%C5%9E%C9%99mkirli)

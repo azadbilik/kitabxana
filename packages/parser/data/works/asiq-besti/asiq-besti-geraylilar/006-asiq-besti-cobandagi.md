@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/%C3%87obanda%C4%9F%C4%B1'
 status: DRAFT

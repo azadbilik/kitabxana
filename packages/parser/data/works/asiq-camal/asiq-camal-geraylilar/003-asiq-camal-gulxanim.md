@@ -7,6 +7,7 @@ collectionSlug: asiq-camal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BClxan%C4%B1m%20(A%C5%9F%C4%B1q%20Camal)'
 status: DRAFT

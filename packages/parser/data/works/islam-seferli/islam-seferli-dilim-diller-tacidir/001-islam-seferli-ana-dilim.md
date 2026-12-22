@@ -7,6 +7,7 @@ collectionSlug: islam-seferli-dilim-diller-tacidir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8279&pno=46'
 status: DRAFT

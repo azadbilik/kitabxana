@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-bozalqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99n%20m%C9%99ni'
 status: DRAFT

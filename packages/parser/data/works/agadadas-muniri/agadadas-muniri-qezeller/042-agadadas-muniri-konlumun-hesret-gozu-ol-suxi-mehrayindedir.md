@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 42
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n40'
 status: DRAFT

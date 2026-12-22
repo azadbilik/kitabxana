@@ -7,6 +7,7 @@ collectionSlug: hasenali-xan-qaradagi-menzum-hekayeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/A%C4%9F%20yalan%C3%A7%C4%B1'
 status: DRAFT

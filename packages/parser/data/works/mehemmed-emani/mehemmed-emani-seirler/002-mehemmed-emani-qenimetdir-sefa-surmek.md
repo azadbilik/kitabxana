@@ -7,6 +7,7 @@ collectionSlug: mehemmed-emani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Q%C9%99nim%C9%99tdir%20s%C9%99fa%20s%C3%BCrm%C9%99k

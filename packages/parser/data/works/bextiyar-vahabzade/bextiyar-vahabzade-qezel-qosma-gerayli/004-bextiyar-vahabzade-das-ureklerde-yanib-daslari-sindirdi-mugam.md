@@ -7,6 +7,7 @@ collectionSlug: bextiyar-vahabzade-qezel-qosma-gerayli
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1974
 order: 4
 sourceNote: 'https://www.kitabxana.net/files/books/file/1267799884.pdf#page=279'

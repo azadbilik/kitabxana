@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/Yas%C4%B1%20n%C9%99m%20a%C4%9Flar'
 status: DRAFT

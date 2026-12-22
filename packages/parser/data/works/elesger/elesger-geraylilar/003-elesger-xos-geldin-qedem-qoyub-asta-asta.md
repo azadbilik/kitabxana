@@ -7,6 +7,7 @@ collectionSlug: elesger-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Xo%C5%9F%20g%C9%99ldin%20(Q%C9%99d%C9%99m%20qoyub%20asta-asta)

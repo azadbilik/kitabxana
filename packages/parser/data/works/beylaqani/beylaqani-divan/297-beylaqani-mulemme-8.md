@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 297
 sourceNote: 'https://ganjoor.net/beylaghani/divan/molamma/sh8'
 status: DRAFT

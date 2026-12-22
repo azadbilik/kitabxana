@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1934
 order: 93
 sourceNote: 'https://az.wikisource.org/wiki/Q%C4%B1z%C4%B1ma%20(%C6%8Fhm%C9%99d%20Cavad)'

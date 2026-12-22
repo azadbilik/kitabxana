@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 33
 sourceNote: 'https://ganjoor.net/falaki/divan/ghazal/sh1'
 status: DRAFT

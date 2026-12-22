@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 122
 sourceNote: 'https://az.wikisource.org/wiki/Tapar'
 status: DRAFT

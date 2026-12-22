@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 302
 sourceNote: 'https://ganjoor.net/beylaghani/divan/molamma/sh13'
 status: DRAFT

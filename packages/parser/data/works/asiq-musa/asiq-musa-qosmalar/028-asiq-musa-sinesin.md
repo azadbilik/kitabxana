@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 28
 sourceNote: 'https://az.wikisource.org/wiki/Sin%C9%99sin'
 status: DRAFT

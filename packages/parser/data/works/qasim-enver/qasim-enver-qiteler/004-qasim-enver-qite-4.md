@@ -10,6 +10,7 @@ collectionSlug: qasim-enver-qiteler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: 'https://ganjoor.net/ghasem/divan/ghete/sh4'
 status: DRAFT

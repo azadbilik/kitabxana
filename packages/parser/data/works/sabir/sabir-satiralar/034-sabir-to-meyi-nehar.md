@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1907
 order: 34
 sourceNote: 'https://az.wikisource.org/wiki/T%C3%B6%E2%80%99meyi-n%C9%99har'

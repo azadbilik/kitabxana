@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-bayatilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Bayat%C4%B1lar%20(%C5%9E%C9%99mkirli%20A%C5%9F%C4%B1q%20H%C3%BCseyn)

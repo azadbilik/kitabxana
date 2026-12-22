@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ayr%C4%B1ld%C4%B1m%20(%C3%87oban%20%C6%8Ffqan)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 31
 sourceNote: 'https://az.wikisource.org/wiki/Eyl%C9%99mi%C5%9F%C9%99m'
 status: DRAFT

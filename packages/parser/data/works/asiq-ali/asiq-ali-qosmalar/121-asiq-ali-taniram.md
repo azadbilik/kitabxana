@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 121
 sourceNote: 'https://az.wikisource.org/wiki/Tan%C4%B1ram'
 status: DRAFT

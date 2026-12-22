@@ -7,6 +7,7 @@ collectionSlug: mirvarid-dilbazi-insan-ve-mehebbet
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1999
 order: 32
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=14&pno=81'

@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 62
 sourceNote: 'https://az.wikisource.org/wiki/T%C3%B6meyi-n%C9%99har'
 status: DRAFT

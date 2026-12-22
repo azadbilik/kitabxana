@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 27
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BCrdan%C9%99ni%20s%C9%99ngi-siyah%20i%C3%A7ind%C9%99

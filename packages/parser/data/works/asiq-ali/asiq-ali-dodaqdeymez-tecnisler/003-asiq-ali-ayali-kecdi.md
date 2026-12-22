@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Ayal%C4%B1%20ke%C3%A7di'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: cingiz-elioglu-gunesli-dayanacaqlar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1975
 order: 60
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=173781&pno=45'

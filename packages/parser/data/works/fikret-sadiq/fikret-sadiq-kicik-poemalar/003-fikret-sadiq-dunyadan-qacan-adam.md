@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-kicik-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 2004
 order: 3
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=163'

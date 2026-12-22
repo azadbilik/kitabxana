@@ -7,6 +7,7 @@ collectionSlug: ildirim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 75
 sourceNote: 'https://az.wikisource.org/wiki/Potyomkin'
 status: DRAFT

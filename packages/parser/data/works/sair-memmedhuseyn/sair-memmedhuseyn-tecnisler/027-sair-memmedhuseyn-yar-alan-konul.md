@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 27
 sourceNote: 'https://az.wikisource.org/wiki/Yar%20alan%20k%C3%B6n%C3%BCl'
 status: DRAFT

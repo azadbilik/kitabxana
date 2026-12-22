@@ -7,6 +7,7 @@ collectionSlug: hekime-billuri-ayrilan-urekler-birlesecekdir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1958
 order: 32
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8419&pno=29'

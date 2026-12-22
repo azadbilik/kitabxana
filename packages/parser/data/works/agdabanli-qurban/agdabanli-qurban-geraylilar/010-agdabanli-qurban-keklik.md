@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99klik%20(A%C4%9Fdabanl%C4%B1%20Qurban)'
 status: DRAFT

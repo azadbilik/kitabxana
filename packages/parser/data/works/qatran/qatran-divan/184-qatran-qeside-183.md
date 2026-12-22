@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 184
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghaside/sh183'
 status: DRAFT

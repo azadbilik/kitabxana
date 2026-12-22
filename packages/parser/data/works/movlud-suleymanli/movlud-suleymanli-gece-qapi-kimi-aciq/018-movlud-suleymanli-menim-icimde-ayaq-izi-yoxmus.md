@@ -7,6 +7,7 @@ collectionSlug: movlud-suleymanli-gece-qapi-kimi-aciq
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 18
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1425-Gece_Qapi_Kimi-Ach-Movlud_Suleymanli-2011-142s.pdf#page=31

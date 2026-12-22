@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 74
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C9%99ll%C9%99r%20(S%C9%99h%C9%99r%20%C3%A7a%C4%9F%C4%B1%20%C3%A7%C4%B1xd%C4%B1n%20m%C9%99nim%20qar%C5%9F%C4%B1ma)

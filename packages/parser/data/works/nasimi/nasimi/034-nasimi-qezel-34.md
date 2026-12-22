@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 34
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh34'
 status: DRAFT

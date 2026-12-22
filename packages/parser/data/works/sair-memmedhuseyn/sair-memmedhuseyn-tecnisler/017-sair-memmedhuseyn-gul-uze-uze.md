@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BCl%20%C3%BCz%C9%99-%C3%BCz%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: saiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1926
 order: 71
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8374&pno=77'

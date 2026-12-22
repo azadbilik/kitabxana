@@ -7,6 +7,7 @@ collectionSlug: qasim-qasimzade-olmaz-olmaz-deyirsen
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 29
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8385&pno=18'
 status: DRAFT

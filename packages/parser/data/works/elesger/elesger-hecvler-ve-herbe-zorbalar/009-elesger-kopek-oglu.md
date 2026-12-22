@@ -7,6 +7,7 @@ collectionSlug: elesger-hecvler-ve-herbe-zorbalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/K%C3%B6p%C9%99k%20o%C4%9Flu'
 status: DRAFT

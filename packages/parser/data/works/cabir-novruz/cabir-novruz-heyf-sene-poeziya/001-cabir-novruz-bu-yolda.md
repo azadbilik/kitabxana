@@ -7,6 +7,7 @@ collectionSlug: cabir-novruz-heyf-sene-poeziya
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'https://www.kitabxana.net/files/books/file/1323753568.pdf#page=160'
 status: DRAFT

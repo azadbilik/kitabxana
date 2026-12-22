@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87anaq%C3%A7%C4%B1%20m%C3%BClk%C3%BCnd%C9%99n%20s%C9%99f%C9%99r%20el%C9%99dik

@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%BCl%C3%BCstan%20xar%20olubdur%20bana%20s%C9%99nsiz

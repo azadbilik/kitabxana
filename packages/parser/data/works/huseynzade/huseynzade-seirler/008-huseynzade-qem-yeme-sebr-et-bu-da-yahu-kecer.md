@@ -7,6 +7,7 @@ collectionSlug: huseynzade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/Q%C9%99m%20yem%C9%99%2C%20s%C9%99br%20et%2C%20bu%20da%20yahu%20ke%C3%A7%C9%99r

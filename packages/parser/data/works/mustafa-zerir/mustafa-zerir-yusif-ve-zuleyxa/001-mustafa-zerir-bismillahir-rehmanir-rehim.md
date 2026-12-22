@@ -7,6 +7,7 @@ collectionSlug: mustafa-zerir-yusif-ve-zuleyxa
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/2017/1410-Yusif_Ve_Zuleyxa-Mustafa_Zerir-Baki-2006-65s.pdf#page=4

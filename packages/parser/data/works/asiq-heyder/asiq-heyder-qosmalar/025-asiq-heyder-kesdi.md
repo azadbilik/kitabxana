@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99sdi'
 status: DRAFT

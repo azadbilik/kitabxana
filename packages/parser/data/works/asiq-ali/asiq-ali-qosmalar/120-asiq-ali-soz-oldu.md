@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 120
 sourceNote: 'https://az.wikisource.org/wiki/S%C3%B6z%20oldu'
 status: DRAFT

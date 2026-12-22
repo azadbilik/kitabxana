@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 159
 sourceNote: 'https://ganjoor.net/mahsati/robmah/sh159'
 status: DRAFT

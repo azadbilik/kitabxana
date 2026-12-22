@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/Bu%20d%C3%BCnyada%20%C3%BC%C3%A7%20%C5%9Fey%20ba%C5%9Fa%20b%C9%99lad%C4%B1

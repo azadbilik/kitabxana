@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 49
 sourceNote: >-
   https://az.wikisource.org/wiki/Xo%C5%9Fq%C9%99d%C9%99m%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

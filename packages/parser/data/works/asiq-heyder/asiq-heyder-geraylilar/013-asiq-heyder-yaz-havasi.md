@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Yaz%20havas%C4%B1'
 status: DRAFT

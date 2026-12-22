@@ -7,6 +7,7 @@ collectionSlug: besiri-turkce-qesideler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 7
 sourceNote: 'https://archive.org/details/basiri-divan/page/n296'
 status: PUBLISHED

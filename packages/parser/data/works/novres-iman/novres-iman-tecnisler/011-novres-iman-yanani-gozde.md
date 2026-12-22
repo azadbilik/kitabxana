@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Yanan%C4%B1%20g%C3%B6zd%C9%99'
 status: DRAFT

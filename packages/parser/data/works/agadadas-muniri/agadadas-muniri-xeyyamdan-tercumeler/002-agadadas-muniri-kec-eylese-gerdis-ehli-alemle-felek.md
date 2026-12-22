@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-xeyyamdan-tercumeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 2
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n65'
 status: DRAFT

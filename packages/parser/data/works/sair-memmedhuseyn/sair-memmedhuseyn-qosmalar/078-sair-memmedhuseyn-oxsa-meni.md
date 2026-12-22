@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 78
 sourceNote: 'https://az.wikisource.org/wiki/Ox%C5%9Fa%20m%C9%99ni'
 status: DRAFT

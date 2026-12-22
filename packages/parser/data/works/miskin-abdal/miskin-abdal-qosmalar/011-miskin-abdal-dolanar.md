@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Dolanar%20(Miskin%20Abdal)'
 status: DRAFT

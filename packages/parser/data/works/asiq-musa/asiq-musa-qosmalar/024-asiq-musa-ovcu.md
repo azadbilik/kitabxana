@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Ov%C3%A7u'
 status: DRAFT

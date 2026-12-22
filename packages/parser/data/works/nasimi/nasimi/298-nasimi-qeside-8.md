@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 298
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghaside/sh8'
 status: DRAFT

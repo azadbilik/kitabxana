@@ -7,6 +7,7 @@ collectionSlug: salam-sarvan-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 62
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0283-Salam_Sarvan-Sheirler(Kiril)(Baki-2001).pdf#page=36

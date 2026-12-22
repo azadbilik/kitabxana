@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 58
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9E%C9%99kibai'
 status: DRAFT

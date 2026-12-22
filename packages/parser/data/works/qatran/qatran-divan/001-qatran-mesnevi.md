@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://ganjoor.net/ghatran/divan/masnavi'
 status: DRAFT

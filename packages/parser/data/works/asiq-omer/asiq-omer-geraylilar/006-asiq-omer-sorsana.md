@@ -7,6 +7,7 @@ collectionSlug: asiq-omer-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Sorsana'
 status: DRAFT

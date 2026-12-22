@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 48
 sourceNote: 'https://az.wikisource.org/wiki/Hoydu'
 status: DRAFT

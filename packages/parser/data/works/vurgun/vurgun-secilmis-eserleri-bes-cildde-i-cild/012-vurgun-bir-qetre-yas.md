@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1927
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20q%C9%99tr%C9%99%20ya%C5%9F'

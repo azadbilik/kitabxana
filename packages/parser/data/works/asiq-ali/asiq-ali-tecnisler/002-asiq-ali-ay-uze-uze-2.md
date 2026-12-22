@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Ay%20%C3%BCz%C9%99-%C3%BCz%C9%99%20(t%C9%99cnis%2C%20A%C5%9F%C4%B1q%20Al%C4%B1)

@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/Ay%20%C5%9E%C9%99k%C9%99r%20(N%C3%B6vr%C9%99s%20%C4%B0man)

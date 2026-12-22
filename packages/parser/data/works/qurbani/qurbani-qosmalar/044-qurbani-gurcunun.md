@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 44
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BCrc%C3%BCn%C3%BCn'
 status: DRAFT

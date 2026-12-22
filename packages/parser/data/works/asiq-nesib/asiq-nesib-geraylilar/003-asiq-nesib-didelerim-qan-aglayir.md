@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Did%C9%99l%C9%99rim%20qan%20a%C4%9Flay%C4%B1r'
 status: DRAFT

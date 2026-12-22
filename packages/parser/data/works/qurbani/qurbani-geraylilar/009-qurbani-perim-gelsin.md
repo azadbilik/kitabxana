@@ -7,6 +7,7 @@ collectionSlug: qurbani-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99rim%20g%C9%99lsin'
 status: DRAFT

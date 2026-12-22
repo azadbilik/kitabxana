@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%B6nd%C9%99rdin%20(Zodlu%20Abdulla)'
 status: DRAFT

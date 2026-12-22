@@ -7,6 +7,7 @@ collectionSlug: asiq-senlik-divaniler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Faydas%C4%B1%20n%C9%99%20(A%C5%9F%C4%B1q%20%C5%9Eenlik)

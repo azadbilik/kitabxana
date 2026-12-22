@@ -7,6 +7,7 @@ collectionSlug: qemkusar-muxtelif-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99sb-hal'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-bir-de-son-seirlerim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 2011
 order: 10
 sourceNote: 'https://www.kitabxana.net/files/books/file/1342959014.pdf#page=91'

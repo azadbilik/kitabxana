@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 80
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0%C3%A7%C9%99c%C9%99k'
 status: DRAFT

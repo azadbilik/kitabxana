@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 205
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh205'
 status: DRAFT

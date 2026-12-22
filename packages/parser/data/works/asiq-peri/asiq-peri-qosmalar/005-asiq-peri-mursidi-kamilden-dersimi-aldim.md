@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCr%C5%9Fidi-kamild%C9%99n%20d%C9%99rsimi%20ald%C4%B1m

@@ -7,6 +7,7 @@ collectionSlug: suleyman-rustem-veten-teraneleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 140
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8533&pno=68'
 status: DRAFT

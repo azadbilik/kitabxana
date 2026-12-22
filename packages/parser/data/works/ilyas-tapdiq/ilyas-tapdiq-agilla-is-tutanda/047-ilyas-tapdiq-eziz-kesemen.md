@@ -7,6 +7,7 @@ collectionSlug: ilyas-tapdiq-agilla-is-tutanda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 47
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=60'
 status: DRAFT

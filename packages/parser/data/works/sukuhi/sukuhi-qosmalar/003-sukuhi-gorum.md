@@ -7,6 +7,7 @@ collectionSlug: sukuhi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6r%C3%BCm%20(Mirz%C9%99%20Mehdi%20%C5%9E%C3%BCkuhi)

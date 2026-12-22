@@ -7,6 +7,7 @@ collectionSlug: besiri-turkce-qesideler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://archive.org/details/basiri-divan/page/n278'
 status: PUBLISHED

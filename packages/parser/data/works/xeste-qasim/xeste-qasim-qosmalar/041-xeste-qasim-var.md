@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 41
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(X%C9%99st%C9%99%20Qas%C4%B1m%2C%20Xiaf%C9%99t%20m%C3%BClk%C3%BCn%C3%BCn%20%C5%9Fah%C9%99n%C5%9Fah%C9%99ni)

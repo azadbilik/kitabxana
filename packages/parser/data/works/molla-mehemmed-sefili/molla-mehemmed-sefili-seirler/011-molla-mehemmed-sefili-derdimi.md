@@ -7,6 +7,7 @@ collectionSlug: molla-mehemmed-sefili-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99rdimi%20(Molla%20M%C9%99h%C9%99mm%C9%99d%20S%C9%99fili)

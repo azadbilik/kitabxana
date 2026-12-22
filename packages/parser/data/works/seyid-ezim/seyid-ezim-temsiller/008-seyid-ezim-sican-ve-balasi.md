@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-temsiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Si%C3%A7an%20v%C9%99%20balas%C4%B1'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: osman-sarivelli-cenublu-qardaslarima
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1943
 order: 21
 sourceNote: >-

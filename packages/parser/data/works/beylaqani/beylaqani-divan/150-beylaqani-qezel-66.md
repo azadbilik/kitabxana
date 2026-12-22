@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 150
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghazal/sh66'
 status: DRAFT

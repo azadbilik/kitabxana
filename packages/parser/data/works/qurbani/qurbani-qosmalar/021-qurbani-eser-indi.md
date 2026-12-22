@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fs%C9%99r%20indi'
 status: DRAFT

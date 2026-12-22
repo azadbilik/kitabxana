@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 28
 sourceNote: 'https://az.wikisource.org/wiki/Yar%20and%C4%B1'
 status: DRAFT

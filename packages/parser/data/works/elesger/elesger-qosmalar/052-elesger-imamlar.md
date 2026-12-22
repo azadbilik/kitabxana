@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 52
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0mamlar'
 status: DRAFT

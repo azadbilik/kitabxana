@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20huri%20liqal%C4%B1m%2C%20m%C9%99l%C9%99k%20simal%C4%B1m

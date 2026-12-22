@@ -7,6 +7,7 @@ collectionSlug: islam-seferli-menim-adi-gunlerim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8279&pno=26'
 status: DRAFT

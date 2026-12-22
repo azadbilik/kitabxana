@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 32
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99nc%C9%99%20hey'
 status: DRAFT

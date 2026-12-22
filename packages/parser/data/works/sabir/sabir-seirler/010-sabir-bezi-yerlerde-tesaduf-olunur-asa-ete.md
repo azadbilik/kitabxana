@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99zi%20yerl%C9%99rd%C9%99%20t%C9%99sad%C3%BCf%20olunur%20a%C5%9Fa%2C%20%C9%99t%C9%99

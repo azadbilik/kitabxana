@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Dilb%C9%99r%20(Usta%20Abdulla)'
 status: DRAFT

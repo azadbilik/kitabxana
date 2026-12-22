@@ -7,6 +7,7 @@ collectionSlug: mir-hemze-nigari-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fqlimi%20ey%20guli-x%C9%99ndan'
 status: DRAFT

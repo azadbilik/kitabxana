@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 52
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99r%20ged%C9%99n%20g%C9%99lmi%C5%9F%2C%20m%C9%99nim%20ol%20q%C9%99mk%C3%BCsar%C4%B1m%20g%C9%99lm%C9%99mi%C5%9F

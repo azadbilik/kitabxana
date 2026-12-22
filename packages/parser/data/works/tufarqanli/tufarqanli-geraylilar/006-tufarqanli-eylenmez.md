@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fyl%C9%99nm%C9%99z%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 34
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99ktublardan%20s%C9%99tirl%C9%99r'
 status: DRAFT

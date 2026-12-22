@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eayist%C9%99dir%2C%20ey%20mur%C5%9Fidi-kamilim

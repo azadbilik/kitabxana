@@ -7,6 +7,7 @@ collectionSlug: qaracaoglan-turkuler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96l%C3%BCm%2C%20ard%C4%B1ma%20d%C3%BC%C5%9F%C3%BCb%20d%C9%99%20yorulma

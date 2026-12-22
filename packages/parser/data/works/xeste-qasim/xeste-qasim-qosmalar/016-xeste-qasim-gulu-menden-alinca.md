@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BCl%C3%BC%20m%C9%99nd%C9%99n%20al%C4%B1nca'
 status: DRAFT

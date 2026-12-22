@@ -7,6 +7,7 @@ collectionSlug: mir-hemze-nigari-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Ey%20cununi-Leyla%2C%20a%C5%9Fiqi-%C5%9Feyda'
 status: DRAFT

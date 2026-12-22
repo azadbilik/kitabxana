@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99%C5%9Fv%C9%99r%C9%99tin%20%C5%9F%C9%99rtl%C9%99ri

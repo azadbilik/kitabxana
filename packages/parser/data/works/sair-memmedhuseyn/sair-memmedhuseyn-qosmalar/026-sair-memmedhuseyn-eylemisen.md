@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 26
 sourceNote: 'https://az.wikisource.org/wiki/Eyl%C9%99mis%C9%99n'
 status: DRAFT

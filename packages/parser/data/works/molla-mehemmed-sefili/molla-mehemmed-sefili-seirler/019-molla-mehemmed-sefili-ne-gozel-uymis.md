@@ -7,6 +7,7 @@ collectionSlug: molla-mehemmed-sefili-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20g%C3%B6z%C9%99l%20uymi%C5%9F'
 status: DRAFT

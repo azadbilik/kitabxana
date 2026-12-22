@@ -7,6 +7,7 @@ collectionSlug: sabir-rustemxanli-tanri-isigi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4035&pno=151'
 status: DRAFT

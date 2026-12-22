@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 173
 sourceNote: 'https://ganjoor.net/mahsati/divan/ghazal/sh4'
 status: DRAFT

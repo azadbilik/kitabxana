@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1914
 order: 37
 sourceNote: 'https://az.wikisource.org/wiki/Dan%20ulduzu%20(%C6%8Fhm%C9%99d%20Cavad)'

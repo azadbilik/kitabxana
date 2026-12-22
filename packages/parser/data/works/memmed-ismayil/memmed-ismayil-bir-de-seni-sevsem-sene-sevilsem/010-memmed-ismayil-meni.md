@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-bir-de-seni-sevsem-sene-sevilsem
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=228'
 status: DRAFT

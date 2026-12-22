@@ -7,6 +7,7 @@ collectionSlug: asiq-mirze-bilal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Ged%C9%99c%C9%99k'
 status: DRAFT

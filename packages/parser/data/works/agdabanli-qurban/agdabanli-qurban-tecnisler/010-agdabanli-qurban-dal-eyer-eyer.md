@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1931
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Dal%20%C9%99y%C9%99r-%C9%99y%C9%99r'

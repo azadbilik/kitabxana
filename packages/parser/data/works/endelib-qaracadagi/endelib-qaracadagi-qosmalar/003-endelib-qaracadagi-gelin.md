@@ -7,6 +7,7 @@ collectionSlug: endelib-qaracadagi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99lin%20(%C6%8Fnd%C9%99lib%20Qaracada%C4%9Fi)

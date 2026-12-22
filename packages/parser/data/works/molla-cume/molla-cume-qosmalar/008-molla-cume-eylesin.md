@@ -7,6 +7,7 @@ collectionSlug: molla-cume-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Eyl%C9%99sin%20(Molla%20Cuma)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: vazeh-farsca-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33996'
 status: DRAFT

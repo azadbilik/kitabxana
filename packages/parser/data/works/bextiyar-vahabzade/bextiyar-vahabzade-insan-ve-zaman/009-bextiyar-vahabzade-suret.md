@@ -7,6 +7,7 @@ collectionSlug: bextiyar-vahabzade-insan-ve-zaman
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1963
 order: 9
 sourceNote: 'https://www.kitabxana.net/files/books/file/1267799884.pdf#page=163'

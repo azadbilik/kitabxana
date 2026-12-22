@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 44
 sourceNote: 'https://az.wikisource.org/wiki/Ha%C3%A7an%20g%C9%99lirs%C9%99n'
 status: DRAFT

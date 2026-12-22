@@ -7,6 +7,7 @@ collectionSlug: cabir-novruz-ozunu-qoru-xalqim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 54
 sourceNote: 'https://www.kitabxana.net/files/books/file/1323753568.pdf#page=70'
 status: DRAFT

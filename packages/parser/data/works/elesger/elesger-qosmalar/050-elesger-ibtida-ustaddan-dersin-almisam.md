@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 50
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0btida%20ustaddan%20d%C9%99rsin%20alm%C4%B1%C5%9Fam

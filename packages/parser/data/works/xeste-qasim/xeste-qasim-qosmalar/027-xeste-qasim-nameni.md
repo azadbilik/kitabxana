@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 27
 sourceNote: 'https://az.wikisource.org/wiki/Nam%C9%99ni'
 status: DRAFT

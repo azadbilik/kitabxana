@@ -7,6 +7,7 @@ collectionSlug: balas-azeroglu-dunyada-bir-seher-var
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1971
 order: 10
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=22&pno=90'

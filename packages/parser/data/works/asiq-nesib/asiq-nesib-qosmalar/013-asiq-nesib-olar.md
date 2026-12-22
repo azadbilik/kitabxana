@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Olar%20(A%C5%9F%C4%B1q%20N%C9%99sib)'
 status: DRAFT

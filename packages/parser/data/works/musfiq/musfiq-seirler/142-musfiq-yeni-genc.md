@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 142
 sourceNote: 'https://az.wikisource.org/wiki/Yeni%20g%C9%99nc'
 status: DRAFT

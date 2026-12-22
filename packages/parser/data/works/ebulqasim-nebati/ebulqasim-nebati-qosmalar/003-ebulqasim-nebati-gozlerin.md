@@ -7,6 +7,7 @@ collectionSlug: ebulqasim-nebati-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6zl%C9%99rin%20(%C6%8Fb%C3%BClqasim%20N%C9%99bati)

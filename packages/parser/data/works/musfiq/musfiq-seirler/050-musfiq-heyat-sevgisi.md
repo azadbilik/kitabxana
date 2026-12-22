@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 50
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99yat%20sevgisi'
 status: DRAFT

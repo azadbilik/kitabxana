@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99%20qara%20s%C9%99ni'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99nin%20xatirin%C9%99'
 status: DRAFT

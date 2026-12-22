@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%9C%C3%A7%20il%2C%20be%C5%9F%20il%2C%20on%20be%C5%9F%20il

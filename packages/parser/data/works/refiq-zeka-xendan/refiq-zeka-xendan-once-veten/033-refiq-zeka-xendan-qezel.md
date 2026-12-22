@@ -7,6 +7,7 @@ collectionSlug: refiq-zeka-xendan-once-veten
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1989
 order: 33
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=5638&pno=49'

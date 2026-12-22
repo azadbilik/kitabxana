@@ -7,6 +7,7 @@ collectionSlug: nebi-xezri-secilmis-eserleri-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 109
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1442-1-Nebi_Xezri-1-Sechilmish_Eserleri-Baki-2004-248s.pdf#page=163

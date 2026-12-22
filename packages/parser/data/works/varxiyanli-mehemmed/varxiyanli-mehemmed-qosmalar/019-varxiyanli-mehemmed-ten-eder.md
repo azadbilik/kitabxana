@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 19
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99n%20ed%C9%99r'
 status: DRAFT

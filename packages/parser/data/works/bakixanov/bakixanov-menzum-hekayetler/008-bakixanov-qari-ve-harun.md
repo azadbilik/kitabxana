@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Qar%C4%B1%20v%C9%99%20harun'
 status: DRAFT

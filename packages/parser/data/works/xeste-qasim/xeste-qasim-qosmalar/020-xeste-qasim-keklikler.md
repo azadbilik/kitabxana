@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/K%C9%99klikl%C9%99r'
 status: DRAFT

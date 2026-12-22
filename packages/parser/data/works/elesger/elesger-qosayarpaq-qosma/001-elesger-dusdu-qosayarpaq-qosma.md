@@ -7,6 +7,7 @@ collectionSlug: elesger-qosayarpaq-qosma
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BC%C5%9Fd%C3%BC%20(qo%C5%9Fayarpaq%20qo%C5%9Fma)

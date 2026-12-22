@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-haqdan-gelen-sairin-sesi-qurbetden-gelir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 19
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=32'
 status: DRAFT

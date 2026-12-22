@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/Yoxdu%20(X%C9%99st%C9%99%20Qas%C4%B1m)'
 status: DRAFT

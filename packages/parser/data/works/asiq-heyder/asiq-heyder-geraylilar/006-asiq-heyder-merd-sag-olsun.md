@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99rd%20sa%C4%9F%20olsun'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: 'https://az.wikisource.org/wiki/Olmaz%20(A%C4%9F%20A%C5%9F%C4%B1q)'
 status: DRAFT

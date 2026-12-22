@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 63
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99kt%C9%99b%20(M%C9%99h%C9%99mm%C9%99d%20Hadi)

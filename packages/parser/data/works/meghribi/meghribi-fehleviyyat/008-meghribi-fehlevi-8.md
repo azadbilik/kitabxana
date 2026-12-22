@@ -10,6 +10,7 @@ collectionSlug: meghribi-fehleviyyat
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 8
 sourceNote: 'https://ganjoor.net/maghrebi/fahlavi/sh8'
 status: DRAFT

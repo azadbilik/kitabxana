@@ -7,6 +7,7 @@ collectionSlug: eli-kerim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 5
 sourceNote: 'https://www.kitabxana.net/files/books/file/1256401674.pdf#page=21'
 status: DRAFT

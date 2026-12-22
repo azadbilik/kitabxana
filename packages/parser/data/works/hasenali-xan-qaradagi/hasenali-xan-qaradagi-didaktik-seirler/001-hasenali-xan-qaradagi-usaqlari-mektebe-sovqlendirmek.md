@@ -7,6 +7,7 @@ collectionSlug: hasenali-xan-qaradagi-didaktik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/U%C5%9Faqlar%C4%B1%20m%C9%99kt%C9%99b%C9%99%20%C5%9F%C3%B6vql%C9%99ndirm%C9%99k

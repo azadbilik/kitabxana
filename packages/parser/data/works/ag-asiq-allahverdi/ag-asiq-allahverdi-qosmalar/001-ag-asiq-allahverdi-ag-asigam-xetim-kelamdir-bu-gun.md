@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/A%C4%9F%20A%C5%9F%C4%B1%C4%9Fam%20x%C9%99tim-k%C9%99lamd%C4%B1r%20bu%20g%C3%BCn

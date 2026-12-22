@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: >-
   https://az.wikisource.org/wiki/Dan%C4%B1%C5%9Fma%20(N%C3%B6vr%C9%99s%20%C4%B0man)

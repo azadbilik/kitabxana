@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1907
 order: 29
 sourceNote: 'https://az.wikisource.org/wiki/X%C9%99sisin%20heyfi%2C%20varisin%20keyfi'

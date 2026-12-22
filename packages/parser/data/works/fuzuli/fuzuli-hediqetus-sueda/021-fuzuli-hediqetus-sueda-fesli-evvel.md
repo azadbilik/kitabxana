@@ -7,6 +7,7 @@ collectionSlug: fuzuli-hediqetus-sueda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 21
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99diq%C9%99t%C3%BCs-s%C3%BC%C9%99da%2FOnuncu%20bab%2FF%C9%99sli-%C9%99vv%C9%99l

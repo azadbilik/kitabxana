@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Seyri-g%C3%BCl%C5%9F%C9%99n%20ets%C9%99n%2C%20ey%20g%C3%BCl%C3%BCzar%C4%B1m

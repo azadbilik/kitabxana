@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99l-g%C9%99l%20(A%C4%9Fdabanl%C4%B1%20Qurban)

@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 66
 sourceNote: 'https://az.wikisource.org/wiki/O%20burca'
 status: DRAFT

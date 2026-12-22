@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/A%C5%9Fiqi-p%C9%99ri%C5%9Fan'
 status: DRAFT

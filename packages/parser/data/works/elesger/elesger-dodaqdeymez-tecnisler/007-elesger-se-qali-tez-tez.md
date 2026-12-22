@@ -7,6 +7,7 @@ collectionSlug: elesger-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99%20qal%C4%B1%20tez-tez'
 status: DRAFT

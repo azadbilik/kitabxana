@@ -7,6 +7,7 @@ collectionSlug: endelib-qaracadagi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Z%C3%BClf%C3%BCn%20(%C6%8Fnd%C9%99lib%20Qaracada%C4%9Fi)

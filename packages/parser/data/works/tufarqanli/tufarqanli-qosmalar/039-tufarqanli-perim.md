@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 39
 sourceNote: >-
   https://az.wikisource.org/wiki/P%C9%99rim%20(A%C5%9F%C4%B1q%20Abbas%20Tufarqanl%C4%B1)

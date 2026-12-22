@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 23
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99r%C9%99-s%C9%99rimi'
 status: DRAFT

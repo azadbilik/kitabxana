@@ -7,6 +7,7 @@ collectionSlug: firuze-memmedli-gozumuzden-baxan-veten
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1988
 order: 67
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4168&pno=257'

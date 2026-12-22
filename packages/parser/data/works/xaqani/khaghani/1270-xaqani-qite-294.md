@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 1270
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghetekh/sh294'
 status: DRAFT

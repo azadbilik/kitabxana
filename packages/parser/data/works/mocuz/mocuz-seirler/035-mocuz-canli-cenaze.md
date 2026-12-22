@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 35
 sourceNote: 'https://az.wikisource.org/wiki/Canl%C4%B1%20c%C9%99naz%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BC%C5%9F%C3%BCbd%C3%BC%20(A%C5%9F%C4%B1q%20Al%C4%B1)

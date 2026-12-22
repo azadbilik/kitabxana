@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 74
 sourceNote: >-
   https://az.wikisource.org/wiki/Qurban%20oldu%C4%9Fum%20(Mikay%C4%B1l%20M%C3%BC%C5%9Ffiq)

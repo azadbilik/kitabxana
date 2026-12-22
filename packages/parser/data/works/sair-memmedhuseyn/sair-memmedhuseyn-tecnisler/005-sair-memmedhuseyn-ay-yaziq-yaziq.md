@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20yaz%C4%B1q-yaz%C4%B1q'
 status: DRAFT

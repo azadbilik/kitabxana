@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 507
 sourceNote: 'https://ganjoor.net/ghatran/divan/robaee/sh131'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 1178
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghetekh/sh202'
 status: DRAFT

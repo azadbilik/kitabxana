@@ -10,6 +10,7 @@ collectionSlug: meghribi-erebce-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: 'https://ganjoor.net/maghrebi/arabi/sh2'
 status: DRAFT

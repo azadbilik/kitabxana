@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(D%C9%99ryayi-h%C9%99yatda%20bir%20qala%20g%C3%B6rd%C3%BCm)

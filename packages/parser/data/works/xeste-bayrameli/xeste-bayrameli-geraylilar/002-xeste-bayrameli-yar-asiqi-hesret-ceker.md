@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Yar%20a%C5%9Fiqi%20h%C9%99sr%C9%99t%20%C3%A7%C9%99k%C9%99r

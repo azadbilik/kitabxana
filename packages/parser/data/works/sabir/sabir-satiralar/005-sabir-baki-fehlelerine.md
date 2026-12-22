@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1906
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Bak%C4%B1%20f%C9%99hl%C9%99l%C9%99rin%C9%99'

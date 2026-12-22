@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-qiteler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 6
 sourceNote: 'https://ganjoor.net/iraj/ghete/sh6'
 status: DRAFT

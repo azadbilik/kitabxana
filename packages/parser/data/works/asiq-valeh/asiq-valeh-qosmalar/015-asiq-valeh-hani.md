@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Han%C4%B1%20(A%C5%9F%C4%B1q%20Valeh)'
 status: DRAFT

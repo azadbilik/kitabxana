@@ -7,6 +7,7 @@ collectionSlug: sehhet-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1914
 order: 50
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8415&pno=81'

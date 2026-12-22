@@ -7,6 +7,7 @@ collectionSlug: musfiq-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 67
 sourceNote: 'https://az.wikisource.org/wiki/K%C3%BCsm%C9%99r%C9%99m!'
 status: DRAFT

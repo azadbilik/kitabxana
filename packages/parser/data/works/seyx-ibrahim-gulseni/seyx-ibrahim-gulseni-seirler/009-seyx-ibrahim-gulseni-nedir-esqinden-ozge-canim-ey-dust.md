@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99dir%20e%C5%9Fqind%C9%99n%20%C3%B6zg%C9%99%20can%C4%B1m%20ey%20dust

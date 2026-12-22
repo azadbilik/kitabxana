@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%BCr%C3%BCst%20olmam%C4%B1%C5%9F'
 status: DRAFT

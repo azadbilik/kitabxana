@@ -7,6 +7,7 @@ collectionSlug: teymur-elcin-ogul-bugac
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 7
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1650-Oghul_Bughac-Teymur_Elchin-Baki-1988-45s.pdf#page=38

@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 32
 sourceNote: 'https://ganjoor.net/falaki/divan/ghaside/sh32'
 status: DRAFT

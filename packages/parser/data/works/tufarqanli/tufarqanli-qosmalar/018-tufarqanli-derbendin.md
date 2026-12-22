@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: 'https://az.wikisource.org/wiki/D%C9%99rb%C9%99ndin'
 status: DRAFT

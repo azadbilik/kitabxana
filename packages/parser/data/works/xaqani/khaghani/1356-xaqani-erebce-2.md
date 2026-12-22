@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 1356
 sourceNote: 'https://ganjoor.net/khaghani/divankh/arabikh/sh2'
 status: DRAFT

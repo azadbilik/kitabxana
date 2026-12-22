@@ -7,6 +7,7 @@ collectionSlug: mirvarid-dilbazi-qoymayin-aglayim-meni
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1992
 order: 21
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=14&pno=42'

@@ -7,6 +7,7 @@ collectionSlug: xelil-rza-dasdan-cixan-bulaq
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 83
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1655-Dashdan_Chixan_Bulaq-Xelil_Rza_Uluturk-2009-216s.pdf#page=68

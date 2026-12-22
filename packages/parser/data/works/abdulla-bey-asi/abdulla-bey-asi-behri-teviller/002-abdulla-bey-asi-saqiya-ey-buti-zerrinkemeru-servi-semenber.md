@@ -7,6 +7,7 @@ collectionSlug: abdulla-bey-asi-behri-teviller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 2
 sourceNote: >-
   https://archive.org/details/AbdullaByAsininHHyatVYaradrcdlciAbdullaBdyAsieirlsri/page/n105

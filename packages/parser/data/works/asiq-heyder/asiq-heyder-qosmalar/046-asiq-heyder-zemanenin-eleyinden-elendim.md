@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 46
 sourceNote: >-
   https://az.wikisource.org/wiki/Z%C9%99man%C9%99nin%20%C9%99l%C9%99yind%C9%99n%20%C9%99l%C9%99ndim

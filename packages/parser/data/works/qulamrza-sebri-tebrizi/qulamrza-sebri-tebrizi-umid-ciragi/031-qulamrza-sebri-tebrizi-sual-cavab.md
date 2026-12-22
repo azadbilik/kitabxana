@@ -7,6 +7,7 @@ collectionSlug: qulamrza-sebri-tebrizi-umid-ciragi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 31
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=14297&pno=129'
 status: DRAFT

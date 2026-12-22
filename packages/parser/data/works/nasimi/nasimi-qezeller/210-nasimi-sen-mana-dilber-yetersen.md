@@ -7,6 +7,7 @@ collectionSlug: nasimi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 210
 sourceNote: >-
   «Azərbaycan klassik ədəbiyyatından seçmələr» II, Bakı, «Şərq-Qərb», 2005, s. 163. https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrIICild

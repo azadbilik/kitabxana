@@ -7,6 +7,7 @@ collectionSlug: medine-gulgun-qelbimde-bahar-dogmasa
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1964
 order: 12
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=4042&pno=50'

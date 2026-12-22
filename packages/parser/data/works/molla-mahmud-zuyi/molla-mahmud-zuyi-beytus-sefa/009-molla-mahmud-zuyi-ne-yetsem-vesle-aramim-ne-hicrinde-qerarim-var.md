@@ -7,6 +7,7 @@ collectionSlug: molla-mahmud-zuyi-beytus-sefa
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=306487&pno=29'
 status: DRAFT

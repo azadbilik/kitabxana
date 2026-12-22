@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Haqq%20s%C3%B6z'
 status: DRAFT

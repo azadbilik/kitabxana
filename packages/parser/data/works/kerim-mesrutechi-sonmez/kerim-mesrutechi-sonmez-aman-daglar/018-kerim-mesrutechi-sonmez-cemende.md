@@ -7,6 +7,7 @@ collectionSlug: kerim-mesrutechi-sonmez-aman-daglar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 18
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2013/0578-Aman_Daghlar_Kerim_Meshrutechi_Sonmez_Ebced_Tebriz_Turuz_2013.pdf#page=42

@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 23
 sourceNote: 'https://az.wikisource.org/wiki/Bayram%20g%C9%99lir'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 39
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87%C9%99k%20ba%C5%9Fuvu%20yor%C4%9Fan%20i%C3%A7in%C9%99

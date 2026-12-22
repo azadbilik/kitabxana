@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 112
 sourceNote: 'https://az.wikisource.org/wiki/Olgunan'
 status: DRAFT

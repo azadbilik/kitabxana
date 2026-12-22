@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 261
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghete/sh60'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/D%C4%B1rq%C4%B1nada'
 status: DRAFT

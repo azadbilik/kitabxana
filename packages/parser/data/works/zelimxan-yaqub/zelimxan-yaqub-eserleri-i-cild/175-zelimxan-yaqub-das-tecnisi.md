@@ -7,6 +7,7 @@ collectionSlug: zelimxan-yaqub-eserleri-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 2009
 order: 175
 sourceNote: >-

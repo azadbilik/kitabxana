@@ -10,6 +10,7 @@ collectionSlug: meczub-tarixler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 6
 sourceNote: 'https://ganjoor.net/majzoob/divan/tarikh/sh6'
 status: DRAFT

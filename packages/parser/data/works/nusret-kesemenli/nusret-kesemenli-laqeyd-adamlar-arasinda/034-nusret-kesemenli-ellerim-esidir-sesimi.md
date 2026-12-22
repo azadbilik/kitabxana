@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-laqeyd-adamlar-arasinda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 34
 sourceNote: 'https://turuz.com/az/search?q=Kesemenli'
 status: DRAFT

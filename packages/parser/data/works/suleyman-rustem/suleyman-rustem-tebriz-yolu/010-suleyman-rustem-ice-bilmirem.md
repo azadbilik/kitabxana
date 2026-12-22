@@ -7,6 +7,7 @@ collectionSlug: suleyman-rustem-tebriz-yolu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8537&pno=28'
 status: DRAFT

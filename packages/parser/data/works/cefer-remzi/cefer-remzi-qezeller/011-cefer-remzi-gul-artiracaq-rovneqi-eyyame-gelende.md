@@ -7,6 +7,7 @@ collectionSlug: cefer-remzi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=574451&pno=8'
 status: DRAFT

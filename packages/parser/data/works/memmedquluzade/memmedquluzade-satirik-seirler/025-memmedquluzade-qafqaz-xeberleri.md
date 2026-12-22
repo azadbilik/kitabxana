@@ -7,6 +7,7 @@ collectionSlug: memmedquluzade-satirik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 25
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258039834.pdf#page=633'
 status: DRAFT

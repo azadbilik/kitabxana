@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-deyismeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/A%C5%9F%C4%B1q%20Valehin%20cavab%C4%B1'
 status: DRAFT

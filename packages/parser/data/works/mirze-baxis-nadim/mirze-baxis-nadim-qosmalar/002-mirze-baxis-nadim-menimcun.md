@@ -7,6 +7,7 @@ collectionSlug: mirze-baxis-nadim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99nim%C3%A7%C3%BCn'
 status: DRAFT

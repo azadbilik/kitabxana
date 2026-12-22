@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 80
 sourceNote: >-
   https://az.wikisource.org/wiki/Ola%20(qo%C5%9Fma%2C%20%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

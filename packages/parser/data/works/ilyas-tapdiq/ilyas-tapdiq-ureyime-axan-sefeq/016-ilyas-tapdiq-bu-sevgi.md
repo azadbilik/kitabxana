@@ -7,6 +7,7 @@ collectionSlug: ilyas-tapdiq-ureyime-axan-sefeq
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1983
 order: 16
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=10'

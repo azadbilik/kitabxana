@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 29
 sourceNote: 'https://az.wikisource.org/wiki/Yara%20can%C4%B1m%C4%B1'
 status: DRAFT

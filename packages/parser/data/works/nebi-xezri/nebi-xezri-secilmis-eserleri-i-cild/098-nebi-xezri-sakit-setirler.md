@@ -7,6 +7,7 @@ collectionSlug: nebi-xezri-secilmis-eserleri-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1967
 order: 98
 sourceNote: >-

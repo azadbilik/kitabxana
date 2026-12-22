@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/M%C3%BCs%C9%99llim'
 status: DRAFT

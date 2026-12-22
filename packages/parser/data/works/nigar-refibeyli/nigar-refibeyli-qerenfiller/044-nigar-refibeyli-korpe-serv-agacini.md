@@ -7,6 +7,7 @@ collectionSlug: nigar-refibeyli-qerenfiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 44
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1492-nigar_refibeyli-Sechilmish_eserleri_17.pdf#page=25

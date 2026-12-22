@@ -7,6 +7,7 @@ collectionSlug: qulamrza-sebri-tebrizi-sonmez-ocaq
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 147
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=14779&pno=80'
 status: DRAFT

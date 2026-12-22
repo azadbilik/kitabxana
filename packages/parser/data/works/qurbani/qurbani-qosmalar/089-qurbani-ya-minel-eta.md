@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 89
 sourceNote: 'https://az.wikisource.org/wiki/Ya%20min%C9%99l-%C9%99ta'
 status: DRAFT

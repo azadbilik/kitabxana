@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Hal%C4%B1san%20bar%C4%B1'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 838
 sourceNote: 'https://ganjoor.net/khaghani/divankh/robaeekh/sh213'
 status: DRAFT

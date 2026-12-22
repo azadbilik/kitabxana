@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Bax%20birisin%C9%99'
 status: DRAFT

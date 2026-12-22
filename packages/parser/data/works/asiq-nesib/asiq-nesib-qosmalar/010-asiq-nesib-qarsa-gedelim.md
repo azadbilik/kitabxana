@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Qarsa%20ged%C9%99lim'
 status: DRAFT

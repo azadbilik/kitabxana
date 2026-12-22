@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 32
 sourceNote: 'https://az.wikisource.org/wiki/Fisincan'
 status: DRAFT

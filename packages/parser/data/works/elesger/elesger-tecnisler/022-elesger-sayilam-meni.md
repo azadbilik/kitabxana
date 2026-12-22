@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: 'https://az.wikisource.org/wiki/Say%C4%B1lam%2C%20m%C9%99ni'
 status: DRAFT

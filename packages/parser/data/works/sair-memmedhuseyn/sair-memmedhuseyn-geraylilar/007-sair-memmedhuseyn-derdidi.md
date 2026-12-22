@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/D%C9%99rdidi'
 status: DRAFT

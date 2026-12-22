@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 47
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BCnd%C3%BC%20bu'
 status: DRAFT

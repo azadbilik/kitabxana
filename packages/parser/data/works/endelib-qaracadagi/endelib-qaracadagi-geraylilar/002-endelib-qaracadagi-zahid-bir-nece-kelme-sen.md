@@ -7,6 +7,7 @@ collectionSlug: endelib-qaracadagi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Zahid%2C%20bir%20ne%C3%A7%C9%99%20k%C9%99lm%C9%99%20s%C9%99n

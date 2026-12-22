@@ -10,6 +10,7 @@ collectionSlug: pervin-etisami-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 145
 sourceNote: 'https://ganjoor.net/parvin/divanp/mtm/sh145'
 status: DRAFT

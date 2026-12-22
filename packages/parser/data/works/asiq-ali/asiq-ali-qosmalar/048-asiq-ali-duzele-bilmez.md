@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 48
 sourceNote: 'https://az.wikisource.org/wiki/D%C3%BCz%C9%99l%C9%99%20bilm%C9%99z'
 status: DRAFT

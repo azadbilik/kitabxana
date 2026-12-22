@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C9%99ll%C9%99rin%20%C5%9Fah%C4%B1%2C%20%C5%9Fuxu%20naz%C9%99nin

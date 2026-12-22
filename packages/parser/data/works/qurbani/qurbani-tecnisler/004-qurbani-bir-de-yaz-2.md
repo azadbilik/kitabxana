@@ -7,6 +7,7 @@ collectionSlug: qurbani-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20d%C9%99%20yaz%20(Qurbani)'
 status: DRAFT

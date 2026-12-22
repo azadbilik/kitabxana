@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 98
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C4%9Flar%20(%C3%9Cst%C3%BCnd%C9%99n%20karvan%20yerim%C9%99z)

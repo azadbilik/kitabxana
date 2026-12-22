@@ -7,6 +7,7 @@ collectionSlug: cahansah-heqiqi-seirler-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 55
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=39901&pno=36'
 status: DRAFT

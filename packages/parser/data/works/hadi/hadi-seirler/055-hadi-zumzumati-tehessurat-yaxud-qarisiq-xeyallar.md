@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 55
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8283&pno=45'
 status: DRAFT

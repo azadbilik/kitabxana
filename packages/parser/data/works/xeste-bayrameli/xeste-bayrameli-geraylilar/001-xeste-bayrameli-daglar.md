@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Da%C4%9Flar%20(X%C9%99st%C9%99%20Bayram%C9%99li)

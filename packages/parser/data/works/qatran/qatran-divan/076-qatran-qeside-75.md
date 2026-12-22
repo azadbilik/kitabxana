@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 76
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghaside/sh75'
 status: DRAFT

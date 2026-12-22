@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Biri%20n%C9%99%20(A%C5%9F%C4%B1q%20%C6%8Fs%C9%99d)

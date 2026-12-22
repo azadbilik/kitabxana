@@ -7,6 +7,7 @@ collectionSlug: memmedquluzade-satirik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 7
 sourceNote: 'https://www.kitabxana.net/files/books/file/1258039834.pdf#page=617'
 status: DRAFT

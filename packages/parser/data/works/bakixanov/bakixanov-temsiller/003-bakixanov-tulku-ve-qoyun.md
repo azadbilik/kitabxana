@@ -7,6 +7,7 @@ collectionSlug: bakixanov-temsiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/T%C3%BClk%C3%BC%20v%C9%99%20qoyun'
 status: DRAFT

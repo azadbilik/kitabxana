@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Ziba'
 status: DRAFT

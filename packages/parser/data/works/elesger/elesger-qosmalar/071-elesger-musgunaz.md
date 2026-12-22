@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 71
 sourceNote: 'https://az.wikisource.org/wiki/M%C3%BC%C5%9Fg%C3%BCnaz'
 status: DRAFT

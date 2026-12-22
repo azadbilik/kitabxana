@@ -7,6 +7,7 @@ collectionSlug: asiq-peri-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99%20yat%C4%B1bsan%20l%C9%99haf%20b%C9%99st%C9%99r%20i%C3%A7ind%C9%99

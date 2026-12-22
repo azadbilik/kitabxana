@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/C%C9%99mal%C4%B1n%20g%C3%B6z%C3%BCmd%C9%99n%20nihan%20%D0%BElal%C4%B1

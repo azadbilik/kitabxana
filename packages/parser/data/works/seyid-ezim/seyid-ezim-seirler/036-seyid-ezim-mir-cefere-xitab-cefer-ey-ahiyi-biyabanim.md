@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 36
 sourceNote: >-
   https://az.wikisource.org/wiki/Mir%20C%C9%99f%C9%99r%C9%99%20xitab%20(C%C9%99f%C9%99r%2C%20ey%20ahiyi-biyaban%C4%B1m)

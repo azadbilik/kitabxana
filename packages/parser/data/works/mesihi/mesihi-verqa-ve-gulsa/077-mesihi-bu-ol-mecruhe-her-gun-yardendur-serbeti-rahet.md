@@ -7,6 +7,7 @@ collectionSlug: mesihi-verqa-ve-gulsa
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 77
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/yXG71qiY'
 status: DRAFT

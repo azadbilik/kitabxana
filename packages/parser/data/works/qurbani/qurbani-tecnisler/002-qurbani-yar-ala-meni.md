@@ -7,6 +7,7 @@ collectionSlug: qurbani-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Yar%20ala%20m%C9%99ni'
 status: DRAFT

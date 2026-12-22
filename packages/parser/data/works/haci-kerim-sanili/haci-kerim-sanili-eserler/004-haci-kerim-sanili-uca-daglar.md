@@ -7,6 +7,7 @@ collectionSlug: haci-kerim-sanili-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Uca%20da%C4%9Flar'
 status: DRAFT

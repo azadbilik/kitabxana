@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99di%3F'
 status: DRAFT

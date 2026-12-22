@@ -7,6 +7,7 @@ collectionSlug: eli-tude-tebiet
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=898073&pno=169'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: molla-mehemmed-sefili-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/Yax%C5%9Fidur%20(E%C5%9Fk%20s%C9%99fili...)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/A%C4%9Fbabada'
 status: DRAFT

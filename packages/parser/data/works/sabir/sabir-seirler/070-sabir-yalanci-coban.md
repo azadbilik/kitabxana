@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 70
 sourceNote: 'https://az.wikisource.org/wiki/Yalan%C3%A7%C4%B1%20%C3%A7oban'
 status: DRAFT

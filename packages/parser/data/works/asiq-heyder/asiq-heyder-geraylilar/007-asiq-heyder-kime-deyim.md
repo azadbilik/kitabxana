@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Kim%C9%99%20deyim'
 status: DRAFT

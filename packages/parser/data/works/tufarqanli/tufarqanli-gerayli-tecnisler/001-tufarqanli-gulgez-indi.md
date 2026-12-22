@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-gerayli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BClg%C9%99z%20indi'
 status: DRAFT

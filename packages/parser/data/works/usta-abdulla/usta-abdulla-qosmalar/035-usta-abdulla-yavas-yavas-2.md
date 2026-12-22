@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 35
 sourceNote: >-
   https://az.wikisource.org/wiki/Yava%C5%9F-yava%C5%9F%20(Ala%20g%C3%B6zl%C3%BCm%2C%20halalla%C5%9Faq%20ayr%C4%B1laq%2C%20Zodlu%20Abdulla)

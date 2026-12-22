@@ -7,6 +7,7 @@ collectionSlug: nava-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/C%C9%99f%C9%99rqulu%20xan%C4%B1n%20Mirz%C9%99%20%C6%8Fb%C3%BClqas%C4%B1m%20Qazini%20h%C9%99cv%20etm%C9%99si

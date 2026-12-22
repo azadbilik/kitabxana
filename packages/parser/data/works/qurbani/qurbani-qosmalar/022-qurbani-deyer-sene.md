@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: 'https://az.wikisource.org/wiki/D%C9%99y%C9%99r%20s%C9%99n%C9%99'
 status: DRAFT

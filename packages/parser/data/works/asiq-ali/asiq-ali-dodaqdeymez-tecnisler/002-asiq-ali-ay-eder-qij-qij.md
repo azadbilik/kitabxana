@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Ay%20ed%C9%99r%20q%C4%B1j-q%C4%B1j'
 status: DRAFT

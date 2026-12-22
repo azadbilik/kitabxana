@@ -7,6 +7,7 @@ collectionSlug: hekime-billuri-senden-uzaqlarda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 14
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8419&pno=74'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20m%C9%99ktuba%20cavab%20(Bir%20v%C9%99qti-xoc%C9%99st%C9%99%2C%20hiyni-x%C3%BCrr%C9%99m)

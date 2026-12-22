@@ -7,6 +7,7 @@ collectionSlug: cabbarli-satirik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 50
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=134'
 status: DRAFT

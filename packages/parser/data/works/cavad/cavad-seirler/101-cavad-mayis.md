@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1916
 order: 101
 sourceNote: 'https://az.wikisource.org/wiki/May%C4%B1s'

@@ -7,6 +7,7 @@ collectionSlug: sehend-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 5
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1475-Sehend-Bulut_Qarachorlu-Sechilmish_Eserleri-Baki-2006-280s.pdf#page=14

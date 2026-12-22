@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 29
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Flin%C9%99'
 status: DRAFT

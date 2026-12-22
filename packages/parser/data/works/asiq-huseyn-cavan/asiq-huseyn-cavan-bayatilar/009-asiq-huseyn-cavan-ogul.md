@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-cavan-bayatilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://turuz.com/storage/2011/49-Bayatilar-Ashiq_Husen_Cavan-24s.pdf#page=9'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Da%C4%9Flar%C4%B1n%20(Miskin%20Abdal)'
 status: DRAFT

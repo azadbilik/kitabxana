@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 26
 sourceNote: 'https://az.wikisource.org/wiki/Yasd%C4%B1%20da%C4%9Flar'
 status: DRAFT

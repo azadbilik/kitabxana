@@ -7,6 +7,7 @@ collectionSlug: cabbarli-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 30
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=74'
 status: DRAFT

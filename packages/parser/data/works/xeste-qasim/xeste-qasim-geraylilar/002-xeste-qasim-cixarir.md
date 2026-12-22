@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/%C3%87%C4%B1xar%C4%B1r'
 status: DRAFT

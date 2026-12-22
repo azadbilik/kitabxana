@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 1365
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=575992&pno=14'
 status: PUBLISHED

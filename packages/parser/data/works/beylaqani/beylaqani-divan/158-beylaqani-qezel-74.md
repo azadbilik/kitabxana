@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 158
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghazal/sh74'
 status: DRAFT

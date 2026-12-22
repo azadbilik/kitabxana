@@ -7,6 +7,7 @@ collectionSlug: nava-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/C%C9%99f%C9%99rqulu%20xan%C4%B1n%20Zakir%C9%99%20cavab%C4%B1

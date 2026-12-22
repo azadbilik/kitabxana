@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 55
 sourceNote: >-
   https://az.wikisource.org/wiki/Olu%20(D%C3%BCnyada%20he%C3%A7%20igid%20yoxsul%20olmas%C4%B1n)

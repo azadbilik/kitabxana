@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 20
 sourceNote: >-
   https://az.wikisource.org/wiki/Olayd%C4%B1%20(g%C9%99rayl%C4%B1%2C%20%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

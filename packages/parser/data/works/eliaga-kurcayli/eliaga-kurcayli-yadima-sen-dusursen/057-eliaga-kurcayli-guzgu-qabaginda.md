@@ -7,6 +7,7 @@ collectionSlug: eliaga-kurcayli-yadima-sen-dusursen
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 57
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=3971&pno=103'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: ehmed-rumlu-deyilen-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=206'
 status: DRAFT

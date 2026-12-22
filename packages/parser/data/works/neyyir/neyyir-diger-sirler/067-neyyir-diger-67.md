@@ -10,6 +10,7 @@ collectionSlug: neyyir-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 67
 sourceNote: 'https://ganjoor.net/nayyer/sayer-nt/sh67'
 status: DRAFT

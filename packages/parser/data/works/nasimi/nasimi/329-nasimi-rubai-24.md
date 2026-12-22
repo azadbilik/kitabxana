@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 329
 sourceNote: 'https://ganjoor.net/nasimi/divan/robaee/sh24'
 status: DRAFT

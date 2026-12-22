@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/De%20bir%20%C3%BCz%2C%20bir%20%C3%BCz%20(A%C5%9F%C4%B1q%20Musa)

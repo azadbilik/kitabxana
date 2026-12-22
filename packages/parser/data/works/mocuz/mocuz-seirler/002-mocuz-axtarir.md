@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Axtar%C4%B1r'
 status: DRAFT

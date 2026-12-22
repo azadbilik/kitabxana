@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/Hardad%C4%B1'
 status: DRAFT

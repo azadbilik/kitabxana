@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99nim%20(qo%C5%9Fma%2C%20X%C9%99st%C9%99%20Hasan)

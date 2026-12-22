@@ -7,6 +7,7 @@ collectionSlug: molla-cume-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Get%20(Molla%20C%C3%BCm%C9%99)'
 status: DRAFT

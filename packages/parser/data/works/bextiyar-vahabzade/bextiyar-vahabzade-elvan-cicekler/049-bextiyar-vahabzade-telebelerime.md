@@ -7,6 +7,7 @@ collectionSlug: bextiyar-vahabzade-elvan-cicekler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1974
 order: 49
 sourceNote: 'https://www.kitabxana.net/files/books/file/1267799884.pdf#page=89'

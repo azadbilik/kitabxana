@@ -7,6 +7,7 @@ collectionSlug: huseyn-kurdoglu-dodagindan-oper-sozum
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 60
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518650&pno=239'
 status: DRAFT

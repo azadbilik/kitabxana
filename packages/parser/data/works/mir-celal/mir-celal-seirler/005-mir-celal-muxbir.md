@@ -7,6 +7,7 @@ collectionSlug: mir-celal-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1929
 order: 5
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/K5V4OFBe'

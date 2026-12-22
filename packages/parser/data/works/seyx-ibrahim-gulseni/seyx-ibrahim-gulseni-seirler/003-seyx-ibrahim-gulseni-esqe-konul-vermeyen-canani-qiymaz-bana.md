@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/E%C5%9Fq%C9%99%20k%C3%B6n%C3%BCl%20verm%C9%99y%C9%99n%20canan%C4%B1%20q%C4%B1ymaz%20bana

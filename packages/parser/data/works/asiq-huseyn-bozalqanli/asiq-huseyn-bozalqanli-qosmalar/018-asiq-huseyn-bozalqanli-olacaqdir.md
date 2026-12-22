@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-bozalqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: >-
   https://az.wikisource.org/wiki/Olacaqd%C4%B1r%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20Bozalqanl%C4%B1)

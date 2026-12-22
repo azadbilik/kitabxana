@@ -7,6 +7,7 @@ collectionSlug: qabil-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1963
 order: 82
 sourceNote: 'https://www.kitabxana.net/files/books/file/1365708335.pdf#page=339'

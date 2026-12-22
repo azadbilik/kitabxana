@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99m%20(M%C9%99h%C9%99mm%C9%99d%20b%C9%99y%20A%C5%9Fiq)

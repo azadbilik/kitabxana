@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Bu%20g%C9%99l%C9%99n%20bir%20c%C3%BCt%20g%C3%B6z%C9%99lin

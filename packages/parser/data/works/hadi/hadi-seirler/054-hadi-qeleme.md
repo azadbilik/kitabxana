@@ -7,6 +7,7 @@ collectionSlug: hadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 54
 sourceNote: 'https://az.wikisource.org/wiki/Q%C9%99l%C9%99m%C9%99'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99ni%20h%C9%99r%20d%C9%99md%C9%99%20nedim%20%C3%B6ld%C3%BCr%C3%BCr%20e%C5%9Fq

@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 14
 sourceNote: 'https://az.wikisource.org/wiki/Yersiz%20minn%C9%99t%20qoymaq'
 status: DRAFT

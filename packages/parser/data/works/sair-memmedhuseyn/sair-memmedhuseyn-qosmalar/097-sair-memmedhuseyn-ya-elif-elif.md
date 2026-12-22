@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 97
 sourceNote: 'https://az.wikisource.org/wiki/Ya%20%C6%8Flif-%C6%8Flif'
 status: DRAFT

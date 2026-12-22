@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99n%20gedir%C9%99m%2C%20halalla%C5%9Faq'
 status: DRAFT

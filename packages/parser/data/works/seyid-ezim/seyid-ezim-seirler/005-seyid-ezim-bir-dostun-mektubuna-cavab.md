@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20dostun%20m%C9%99ktubuna%20cavab'
 status: DRAFT

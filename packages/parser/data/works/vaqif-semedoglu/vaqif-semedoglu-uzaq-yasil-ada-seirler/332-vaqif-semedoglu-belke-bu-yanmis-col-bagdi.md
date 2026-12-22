@@ -7,6 +7,7 @@ collectionSlug: vaqif-semedoglu-uzaq-yasil-ada-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 332
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1573-Uzaq_Yashil_Ada-Vaqif_Semedoghlu-Baki-2004-264s.pdf#page=9

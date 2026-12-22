@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Ya%20m%C9%99n%20deyil%C9%99m'
 status: DRAFT

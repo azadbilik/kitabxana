@@ -7,6 +7,7 @@ collectionSlug: resid-efendiyev-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1914
 order: 28
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29120&pno=18'

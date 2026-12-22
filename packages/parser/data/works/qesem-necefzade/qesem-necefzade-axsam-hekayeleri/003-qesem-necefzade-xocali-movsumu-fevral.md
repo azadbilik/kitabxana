@@ -7,6 +7,7 @@ collectionSlug: qesem-necefzade-axsam-hekayeleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 3
 sourceNote: 'https://www.kitabxana.net/files/books/file/1369814990.pdf#page=106'
 status: DRAFT

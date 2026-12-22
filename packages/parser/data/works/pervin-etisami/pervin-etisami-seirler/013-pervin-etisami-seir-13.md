@@ -10,6 +10,7 @@ collectionSlug: pervin-etisami-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 13
 sourceNote: 'https://ganjoor.net/parvin/divanp/mtm/sh13'
 status: DRAFT

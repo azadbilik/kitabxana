@@ -7,6 +7,7 @@ collectionSlug: mir-celal-felyetonlar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1940
 order: 5
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/K5V4OFBe'

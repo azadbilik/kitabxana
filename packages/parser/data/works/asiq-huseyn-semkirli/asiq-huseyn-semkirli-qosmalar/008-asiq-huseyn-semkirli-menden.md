@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99nd%C9%99n%20(%C5%9E%C9%99mkirli%20A%C5%9F%C4%B1q%20H%C3%BCseyn)

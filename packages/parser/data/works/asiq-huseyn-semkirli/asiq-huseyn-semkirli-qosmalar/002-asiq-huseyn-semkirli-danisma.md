@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Dan%C4%B1%C5%9Fma%20(A%C5%9F%C4%B1q%20H%C3%BCseyn%20%C5%9E%C9%99mkirli)

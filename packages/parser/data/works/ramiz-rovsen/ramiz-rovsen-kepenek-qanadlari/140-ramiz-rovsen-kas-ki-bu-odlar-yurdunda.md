@@ -7,6 +7,7 @@ collectionSlug: ramiz-rovsen-kepenek-qanadlari
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 140
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=339'
 status: DRAFT

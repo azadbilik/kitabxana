@@ -7,6 +7,7 @@ collectionSlug: xeste-bayrameli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Ni%C5%9Fan%C9%99di'
 status: DRAFT

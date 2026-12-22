@@ -10,6 +10,7 @@ collectionSlug: qasim-enver-qiteler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 29
 sourceNote: 'https://ganjoor.net/ghasem/divan/ghete/sh29'
 status: DRAFT

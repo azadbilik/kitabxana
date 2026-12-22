@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 26
 sourceNote: 'https://az.wikisource.org/wiki/Olu%20(Koro%C4%9Flu)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 53
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0st%C9%99mir%C9%99m'
 status: DRAFT

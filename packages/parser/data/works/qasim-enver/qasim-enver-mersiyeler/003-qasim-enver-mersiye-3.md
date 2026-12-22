@@ -10,6 +10,7 @@ collectionSlug: qasim-enver-mersiyeler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: 'https://ganjoor.net/ghasem/divan/marsie/sh3'
 status: DRAFT

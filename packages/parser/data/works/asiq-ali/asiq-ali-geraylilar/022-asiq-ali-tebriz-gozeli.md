@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 22
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99briz%20g%C3%B6z%C9%99li%20(A%C5%9F%C4%B1q%20Al%C4%B1)

@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 305
 sourceNote: 'https://ganjoor.net/nasimi/divan/masnavi/sh5'
 status: DRAFT

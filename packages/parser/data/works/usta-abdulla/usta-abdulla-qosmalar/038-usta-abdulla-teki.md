@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 38
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99ki%20(Zodlu%20Abdulla)'
 status: DRAFT

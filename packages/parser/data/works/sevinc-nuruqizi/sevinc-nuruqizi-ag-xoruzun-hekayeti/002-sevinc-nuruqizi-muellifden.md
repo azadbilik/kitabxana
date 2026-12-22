@@ -7,6 +7,7 @@ collectionSlug: sevinc-nuruqizi-ag-xoruzun-hekayeti
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 2
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Children/2014/171-_Ushaq_Agh_Xoruzun_Hekayeti_Sevinc_Nuruqizi_Urmu_Turuz_2014.pdf#page=12

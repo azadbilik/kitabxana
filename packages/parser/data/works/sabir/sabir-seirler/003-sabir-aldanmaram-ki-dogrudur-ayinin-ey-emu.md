@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/Aldanmaram%20ki%2C%20do%C4%9Frudur%20ayinin%2C%20ey%20%C9%99mu!

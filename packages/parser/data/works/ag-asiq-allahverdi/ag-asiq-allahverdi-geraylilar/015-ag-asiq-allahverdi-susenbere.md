@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/S%C3%BCs%C9%99nb%C9%99r%C9%99'
 status: DRAFT

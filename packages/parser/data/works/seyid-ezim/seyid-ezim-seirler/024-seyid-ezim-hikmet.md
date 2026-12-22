@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Hikm%C9%99t'
 status: DRAFT

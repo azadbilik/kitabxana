@@ -7,6 +7,7 @@ collectionSlug: semed-mensur-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/Bac%C4%B1o%C4%9Flunun%20day%C4%B1ya%20%C9%99riz%C9%99si

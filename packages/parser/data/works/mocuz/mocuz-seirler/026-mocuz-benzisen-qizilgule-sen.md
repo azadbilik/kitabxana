@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 26
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99nzis%C9%99n%20q%C4%B1z%C4%B1lg%C3%BCl%C9%99%20s%C9%99n

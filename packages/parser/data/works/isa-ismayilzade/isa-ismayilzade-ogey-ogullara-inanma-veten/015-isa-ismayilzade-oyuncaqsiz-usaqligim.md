@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-ogey-ogullara-inanma-veten
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1967
 order: 15
 sourceNote: >-

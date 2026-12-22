@@ -7,6 +7,7 @@ collectionSlug: tofiq-bayram-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 42
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7260&pno=54'
 status: DRAFT

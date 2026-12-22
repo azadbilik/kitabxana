@@ -7,6 +7,7 @@ collectionSlug: hekime-billuri-ayrilan-urekler-birlesecekdir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 14
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8419&pno=17'
 status: DRAFT

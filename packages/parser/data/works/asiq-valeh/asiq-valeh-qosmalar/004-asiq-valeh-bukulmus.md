@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C3%BCk%C3%BClm%C3%BC%C5%9F%20(A%C5%9F%C4%B1q%20Valeh)

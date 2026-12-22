@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/G%C9%99l%2C%20ey%20Misri-dilim%20dilb%C9%99r'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Niy%C9%99%20d%C3%B6nd%C3%BC%20(A%C4%9Fdabanl%C4%B1%20%C5%9Fair%20Qurban)

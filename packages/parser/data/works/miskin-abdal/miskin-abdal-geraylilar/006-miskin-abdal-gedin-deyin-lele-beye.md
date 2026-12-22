@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: 'https://az.wikisource.org/wiki/Gedin%20deyin%20L%C9%99l%C9%99%20b%C9%99y%C9%99'
 status: DRAFT

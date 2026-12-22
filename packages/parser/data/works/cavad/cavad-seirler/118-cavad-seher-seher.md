@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 118
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99h%C9%99r-s%C9%99h%C9%99r%20(%C6%8Fhm%C9%99d%20Cavad)

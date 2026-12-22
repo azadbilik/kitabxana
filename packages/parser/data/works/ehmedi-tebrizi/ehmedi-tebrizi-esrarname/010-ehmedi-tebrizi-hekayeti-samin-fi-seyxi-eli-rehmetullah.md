@@ -7,6 +7,7 @@ collectionSlug: ehmedi-tebrizi-esrarname
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 10
 sourceNote: 'https://archive.org/details/tebrizli-ahmedinin-esrarname-tercumesi/page/n122'
 status: PUBLISHED

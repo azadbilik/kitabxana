@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 170
 sourceNote: 'https://ganjoor.net/beylaghani/divan/shakva/sh9'
 status: DRAFT

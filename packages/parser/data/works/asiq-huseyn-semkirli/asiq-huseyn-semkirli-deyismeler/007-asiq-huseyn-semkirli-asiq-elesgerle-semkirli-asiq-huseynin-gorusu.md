@@ -7,6 +7,7 @@ collectionSlug: asiq-huseyn-semkirli-deyismeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99rl%C9%99%20%C5%9E%C9%99mkirli%20A%C5%9F%C4%B1q%20H%C3%BCseynin%20g%C3%B6r%C3%BC%C5%9F%C3%BC

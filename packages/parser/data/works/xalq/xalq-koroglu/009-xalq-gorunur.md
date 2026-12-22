@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6r%C3%BCn%C3%BCr%20(Koro%C4%9Flu)'
 status: DRAFT

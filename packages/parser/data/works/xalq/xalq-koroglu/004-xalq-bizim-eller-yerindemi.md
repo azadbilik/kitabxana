@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Bizim%20ell%C9%99r%20yerind%C9%99mi'
 status: DRAFT

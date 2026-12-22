@@ -7,6 +7,7 @@ collectionSlug: mir-hemze-nigari-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20ist%C9%99y%C9%99n%20yari%2C%20sev%C9%99n%20dildari

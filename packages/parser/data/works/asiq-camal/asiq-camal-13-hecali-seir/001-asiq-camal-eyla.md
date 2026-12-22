@@ -7,6 +7,7 @@ collectionSlug: asiq-camal-13-hecali-seir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fyla'
 status: DRAFT

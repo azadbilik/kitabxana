@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/S%C3%B6hb%C9%99t%20a%C3%A7'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: mirze-hadi-sabit-deyilen-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=151'
 status: DRAFT

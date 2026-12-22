@@ -7,6 +7,7 @@ collectionSlug: qulamrza-sebri-tebrizi-poema
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 2
 sourceNote: 'https://www.kitabxana.net/files/books/file/1328549402.pdf#page=216'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: fegir-ordubadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Gu%C5%9F%20edin%20%C9%99rzim%C9%99%20yeks%C9%99r%2C%20siz%20%C9%99ya%20pir%C3%BC%20c%C9%99van

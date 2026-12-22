@@ -7,6 +7,7 @@ collectionSlug: ramiz-rovsen-bir-yagisli-negme
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 63
 sourceNote: 'https://www.kitabxana.net/files/books/file/1791643329.pdf#page=450'
 status: DRAFT

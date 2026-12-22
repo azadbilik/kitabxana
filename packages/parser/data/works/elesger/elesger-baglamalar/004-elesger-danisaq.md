@@ -7,6 +7,7 @@ collectionSlug: elesger-baglamalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/Dan%C4%B1%C5%9Faq%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

@@ -7,6 +7,7 @@ collectionSlug: mirvarid-dilbazi-qoymayin-aglayim-meni
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1977
 order: 40
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=14&pno=48'

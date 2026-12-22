@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 437
 sourceNote: 'https://ganjoor.net/beylaghani/divan/robaee/sh80'
 status: DRAFT

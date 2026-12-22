@@ -7,6 +7,7 @@ collectionSlug: zeynal-cabbarzade-muxtelif-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 17
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8466&pno=36'
 status: DRAFT

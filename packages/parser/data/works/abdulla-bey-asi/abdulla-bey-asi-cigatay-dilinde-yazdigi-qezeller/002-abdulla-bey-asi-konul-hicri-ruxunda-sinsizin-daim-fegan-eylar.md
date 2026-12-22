@@ -7,6 +7,7 @@ collectionSlug: abdulla-bey-asi-cigatay-dilinde-yazdigi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: >-
   https://archive.org/details/AbdullaByAsininHHyatVYaradrcdlciAbdullaBdyAsieirlsri/page/n88

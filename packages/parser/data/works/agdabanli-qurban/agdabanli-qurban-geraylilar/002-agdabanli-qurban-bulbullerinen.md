@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1906
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/B%C3%BClb%C3%BCll%C9%99rin%C9%99n'

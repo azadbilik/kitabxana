@@ -7,6 +7,7 @@ collectionSlug: punhan-aci-heqiqet
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 165
 sourceNote: >-
   https://web.archive.org/web/20060616103016/http://punhan.azerall.info:80/ts_gen/azl/kitab/aci-8.htm#z21

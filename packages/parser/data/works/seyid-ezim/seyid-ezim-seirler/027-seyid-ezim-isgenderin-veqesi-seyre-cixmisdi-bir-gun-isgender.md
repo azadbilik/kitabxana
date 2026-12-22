@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 27
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0sg%C9%99nd%C9%99rin%20v%C9%99q%C9%99si%20(Seyr%C9%99%20%C3%A7%C4%B1xm%C4%B1%C5%9Fd%C4%B1%20bir%20g%C3%BCn%20%C4%B0sg%C9%99nd%C9%99r)

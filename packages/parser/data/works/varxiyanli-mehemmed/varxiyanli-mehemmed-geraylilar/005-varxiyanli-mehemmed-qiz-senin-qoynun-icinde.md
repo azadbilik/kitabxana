@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/Q%C4%B1z%2C%20s%C9%99nin%20qoynun%20i%C3%A7ind%C9%99

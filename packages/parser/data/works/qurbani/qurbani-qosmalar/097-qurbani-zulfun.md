@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 97
 sourceNote: 'https://az.wikisource.org/wiki/Z%C3%BClf%C3%BCn%20(Qurbani)'
 status: DRAFT

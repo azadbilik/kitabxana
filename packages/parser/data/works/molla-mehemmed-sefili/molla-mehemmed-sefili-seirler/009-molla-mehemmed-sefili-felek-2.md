@@ -7,6 +7,7 @@ collectionSlug: molla-mehemmed-sefili-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/F%C9%99l%C9%99k%20(S%C9%99fili)'
 status: DRAFT

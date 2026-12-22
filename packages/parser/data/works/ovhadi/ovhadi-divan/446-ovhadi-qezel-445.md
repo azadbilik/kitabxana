@@ -10,6 +10,7 @@ collectionSlug: ovhadi-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 446
 sourceNote: 'https://ganjoor.net/ouhadi/divano/ghazalo/sh445'
 status: DRAFT

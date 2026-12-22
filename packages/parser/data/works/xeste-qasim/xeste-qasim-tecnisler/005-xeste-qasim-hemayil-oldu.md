@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99may%C4%B1l%20oldu'
 status: DRAFT

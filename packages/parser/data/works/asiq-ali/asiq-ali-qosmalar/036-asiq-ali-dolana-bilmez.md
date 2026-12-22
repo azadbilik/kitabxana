@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 36
 sourceNote: 'https://az.wikisource.org/wiki/Dolana%20bilm%C9%99z'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: 'https://az.wikisource.org/wiki/Yeti%C5%9Firmola'
 status: DRAFT

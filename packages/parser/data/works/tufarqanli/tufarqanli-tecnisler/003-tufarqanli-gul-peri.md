@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BCl%2C%20P%C9%99ri'
 status: DRAFT

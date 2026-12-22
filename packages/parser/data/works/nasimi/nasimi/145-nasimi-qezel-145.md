@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 145
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh145'
 status: DRAFT

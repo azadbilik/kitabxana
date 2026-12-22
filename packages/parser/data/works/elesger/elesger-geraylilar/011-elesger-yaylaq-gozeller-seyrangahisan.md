@@ -7,6 +7,7 @@ collectionSlug: elesger-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: >-
   https://az.wikisource.org/wiki/Yaylaq%20(G%C3%B6z%C9%99ll%C9%99r%20seyrangah%C4%B1san)

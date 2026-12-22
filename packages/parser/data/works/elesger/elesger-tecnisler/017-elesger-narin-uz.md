@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: >-
   https://az.wikisource.org/wiki/Nar%C4%B1n%20%C3%BCz%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

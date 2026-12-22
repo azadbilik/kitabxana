@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 17
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99z%C9%99l%C9%99nir'
 status: DRAFT

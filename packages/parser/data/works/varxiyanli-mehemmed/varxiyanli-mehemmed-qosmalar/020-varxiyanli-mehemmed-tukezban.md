@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 20
 sourceNote: 'https://az.wikisource.org/wiki/T%C3%BCk%C9%99zban'
 status: DRAFT

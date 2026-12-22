@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 99
 sourceNote: 'https://az.wikisource.org/wiki/Yar%20a%C5%9F%C4%B1%C4%9F%C4%B1yam'
 status: DRAFT

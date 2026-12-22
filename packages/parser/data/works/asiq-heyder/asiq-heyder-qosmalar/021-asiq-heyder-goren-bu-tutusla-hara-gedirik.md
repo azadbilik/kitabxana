@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6r%C9%99n%20bu%20tutu%C5%9Fla%20hara%20gedirik

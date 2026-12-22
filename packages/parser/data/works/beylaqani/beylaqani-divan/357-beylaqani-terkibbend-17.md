@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 357
 sourceNote: 'https://ganjoor.net/beylaghani/divan/tarkib/sh17'
 status: DRAFT

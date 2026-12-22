@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 52
 sourceNote: 'https://az.wikisource.org/wiki/Meydana%20gir%C9%99nd%C9%99'
 status: DRAFT

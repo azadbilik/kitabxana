@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Hey%20yanar'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: agaeli-bey-naseh-turk-negmeleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 15
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0114-Zerdabi(hesen_bey)-turk_neghme_toplusu_(1326-31d)(229KB).pdf#page=15

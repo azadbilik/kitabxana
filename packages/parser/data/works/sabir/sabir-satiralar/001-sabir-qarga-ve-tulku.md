@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Qar%C4%9Fa%20v%C9%99%20t%C3%BClk%C3%BC'
 status: DRAFT

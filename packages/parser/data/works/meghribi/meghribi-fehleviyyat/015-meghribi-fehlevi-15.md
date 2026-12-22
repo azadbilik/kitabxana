@@ -10,6 +10,7 @@ collectionSlug: meghribi-fehleviyyat
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 15
 sourceNote: 'https://ganjoor.net/maghrebi/fahlavi/sh15'
 status: DRAFT

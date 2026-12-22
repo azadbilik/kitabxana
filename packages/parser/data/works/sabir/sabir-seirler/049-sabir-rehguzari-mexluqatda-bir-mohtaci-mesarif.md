@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 49
 sourceNote: >-
   https://az.wikisource.org/wiki/R%C9%99hg%C3%BCzari-m%C9%99xluqatda%20bir%20m%C3%B6htaci-m%C9%99sarif

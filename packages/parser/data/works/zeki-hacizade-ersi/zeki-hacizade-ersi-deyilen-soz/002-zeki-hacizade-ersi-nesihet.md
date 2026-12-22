@@ -7,6 +7,7 @@ collectionSlug: zeki-hacizade-ersi-deyilen-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=26'
 status: DRAFT

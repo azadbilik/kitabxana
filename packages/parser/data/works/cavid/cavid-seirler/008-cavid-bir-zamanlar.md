@@ -7,6 +7,7 @@ collectionSlug: cavid-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20zamanlar'
 status: DRAFT

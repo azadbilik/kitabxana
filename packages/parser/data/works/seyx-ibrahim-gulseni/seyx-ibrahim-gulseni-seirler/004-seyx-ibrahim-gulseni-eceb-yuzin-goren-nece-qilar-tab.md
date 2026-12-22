@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fc%C9%99b%20y%C3%BCzin%20g%C3%B6r%C9%99n%20nec%C9%99%20q%C4%B1lar%20tab

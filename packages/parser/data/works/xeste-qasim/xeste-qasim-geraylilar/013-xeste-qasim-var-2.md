@@ -7,6 +7,7 @@ collectionSlug: xeste-qasim-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 13
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(g%C9%99rayl%C4%B1%2C%20X%C9%99st%C9%99%20Qas%C4%B1m)

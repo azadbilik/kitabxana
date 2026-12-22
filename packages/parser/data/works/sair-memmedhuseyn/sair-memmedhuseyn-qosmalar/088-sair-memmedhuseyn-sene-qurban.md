@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 88
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99%20qurban%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

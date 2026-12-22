@@ -7,6 +7,7 @@ collectionSlug: vidadi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 17
 sourceNote: >-
   https://az.wikisource.org/wiki/Yen%C9%99%20yad%20eyl%C9%99dim%20ke%C3%A7%C9%99n%20g%C3%BCnl%C9%99ri

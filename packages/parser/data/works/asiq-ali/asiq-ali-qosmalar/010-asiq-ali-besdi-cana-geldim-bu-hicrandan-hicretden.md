@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99sdi%20(Cana%20g%C9%99ldim%20bu%20hicrandan%2C%20hicr%C9%99td%C9%99n)

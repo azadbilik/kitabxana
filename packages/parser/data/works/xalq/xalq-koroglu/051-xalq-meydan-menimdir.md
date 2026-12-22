@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 51
 sourceNote: 'https://az.wikisource.org/wiki/Meydan%20m%C9%99nimdir'
 status: DRAFT

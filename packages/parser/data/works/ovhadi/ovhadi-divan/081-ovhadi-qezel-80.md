@@ -10,6 +10,7 @@ collectionSlug: ovhadi-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 81
 sourceNote: 'https://ganjoor.net/ouhadi/divano/ghazalo/sh80'
 status: DRAFT

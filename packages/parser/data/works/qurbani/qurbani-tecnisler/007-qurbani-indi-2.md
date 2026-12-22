@@ -7,6 +7,7 @@ collectionSlug: qurbani-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0ndi%20(Qurbani)'
 status: DRAFT

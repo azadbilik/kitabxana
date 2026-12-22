@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: 'https://ganjoor.net/falaki/divan/ghaside/sh2'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: varxiyanli-mehemmed-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 24
 sourceNote: 'https://az.wikisource.org/wiki/Yara%C5%9F%C4%B1%C4%9F%C4%B1'
 status: DRAFT

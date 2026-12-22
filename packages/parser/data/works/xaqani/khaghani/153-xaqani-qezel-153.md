@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 153
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh153'
 status: DRAFT

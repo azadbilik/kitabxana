@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-yaddan-cixmaz-qarabag
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 2
 sourceNote: 'https://turuz.com/az/search?q=Kesemenli'
 status: DRAFT

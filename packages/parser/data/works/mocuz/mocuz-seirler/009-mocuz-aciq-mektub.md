@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/A%C3%A7%C4%B1q%20m%C9%99ktub'
 status: DRAFT

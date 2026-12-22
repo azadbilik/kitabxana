@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Aras%C4%B1nda%20(Usta%20Abdulla)'
 status: DRAFT

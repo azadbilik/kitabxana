@@ -7,6 +7,7 @@ collectionSlug: miskin-veli-deyismeler-yazismalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/ihuepfx'
 status: DRAFT

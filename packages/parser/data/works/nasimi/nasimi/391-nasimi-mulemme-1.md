@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 391
 sourceNote: 'https://ganjoor.net/nasimi/divan/mollamma/sh1'
 status: DRAFT

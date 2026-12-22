@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 92
 sourceNote: 'https://az.wikisource.org/wiki/Yaratd%C4%B1%20(Qurbani)'
 status: DRAFT

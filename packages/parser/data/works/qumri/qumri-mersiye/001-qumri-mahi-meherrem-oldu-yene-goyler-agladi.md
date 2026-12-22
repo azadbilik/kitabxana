@@ -7,6 +7,7 @@ collectionSlug: qumri-mersiye
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Mahi-m%C9%99h%C9%99rr%C9%99m%20oldu%20yen%C9%99%20g%C3%B6yl%C9%99r%20a%C4%9Flad%C4%B1

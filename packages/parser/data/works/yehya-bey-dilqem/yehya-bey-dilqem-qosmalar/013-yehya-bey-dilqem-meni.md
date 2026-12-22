@@ -7,6 +7,7 @@ collectionSlug: yehya-bey-dilqem-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99ni%20(Y%C9%99hya%20b%C9%99y%20Dilq%C9%99m)

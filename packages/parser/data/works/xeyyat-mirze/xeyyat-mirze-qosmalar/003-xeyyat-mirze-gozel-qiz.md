@@ -7,6 +7,7 @@ collectionSlug: xeyyat-mirze-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C9%99l%20q%C4%B1z%20(X%C9%99yyat%20Mirz%C9%99)

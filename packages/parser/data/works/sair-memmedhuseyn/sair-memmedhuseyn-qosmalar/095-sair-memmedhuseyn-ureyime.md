@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 95
 sourceNote: 'https://az.wikisource.org/wiki/%C3%9Cr%C9%99yim%C9%99'
 status: DRAFT

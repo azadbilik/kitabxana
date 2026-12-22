@@ -7,6 +7,7 @@ collectionSlug: yusif-xan-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Şirvandan_əgər_nifrət_edib_olsan_dur'
 status: PUBLISHED

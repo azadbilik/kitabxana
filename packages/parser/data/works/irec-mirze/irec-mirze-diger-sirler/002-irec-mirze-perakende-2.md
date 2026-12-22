@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 2
 sourceNote: 'https://ganjoor.net/iraj/digar/sh2'
 status: DRAFT

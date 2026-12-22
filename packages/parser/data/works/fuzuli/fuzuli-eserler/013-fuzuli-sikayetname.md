@@ -7,6 +7,7 @@ collectionSlug: fuzuli-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 13
 sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=295'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/%C3%87a%C4%9Flad%C4%B1'
 status: DRAFT

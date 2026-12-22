@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1919
 order: 42
 sourceNote: 'https://az.wikisource.org/wiki/Var%20(A%C5%9F%C4%B1q%20Heyd%C9%99r)'

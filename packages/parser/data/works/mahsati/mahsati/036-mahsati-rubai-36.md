@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 36
 sourceNote: 'https://ganjoor.net/mahsati/divan/robaee/sh36'
 status: DRAFT

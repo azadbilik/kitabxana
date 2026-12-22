@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 289
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh289'
 status: DRAFT

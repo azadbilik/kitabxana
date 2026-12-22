@@ -7,6 +7,7 @@ collectionSlug: hadi-iqtibas-ve-tercumeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 15
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8283&pno=169'
 status: DRAFT

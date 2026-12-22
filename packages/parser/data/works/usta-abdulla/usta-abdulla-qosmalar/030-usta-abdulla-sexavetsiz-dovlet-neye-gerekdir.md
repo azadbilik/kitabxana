@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 30
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99xav%C9%99tsiz%20d%C3%B6vl%C9%99t%20n%C9%99y%C9%99%20g%C9%99r%C9%99kdir

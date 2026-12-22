@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/%C3%87%C9%99k%C9%99r%20(A%C4%9Fbabal%C4%B1%20N%C9%99sib)

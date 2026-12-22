@@ -7,6 +7,7 @@ collectionSlug: qurbani-qifilbendler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Kaf%C3%BC%20lam%C3%BC%20kaf'
 status: DRAFT

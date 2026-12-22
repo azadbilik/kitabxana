@@ -7,6 +7,7 @@ collectionSlug: mocuz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 30
 sourceNote: >-
   https://az.wikisource.org/wiki/Bu%20nec%C9%99%20vilay%C9%99tdir%3F%20(Mirz%C9%99%20%C6%8Fli%20M%C3%B6c%C3%BCz)

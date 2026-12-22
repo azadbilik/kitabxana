@@ -7,6 +7,7 @@ collectionSlug: fuzuli-yeddi-cam
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Yeddi%20cam'
 status: DRAFT

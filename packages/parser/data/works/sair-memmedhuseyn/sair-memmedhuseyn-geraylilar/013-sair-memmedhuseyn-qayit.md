@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Qay%C4%B1t'
 status: DRAFT

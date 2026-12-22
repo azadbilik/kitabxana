@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/M%C9%99rd%20dayanar'
 status: DRAFT

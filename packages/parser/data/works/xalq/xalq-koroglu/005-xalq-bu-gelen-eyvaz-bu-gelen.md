@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/Bu%20g%C9%99l%C9%99n%20Eyvaz%2C%20bu%20g%C9%99l%C9%99n

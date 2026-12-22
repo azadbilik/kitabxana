@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 60
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99ba%C9%99t'
 status: DRAFT

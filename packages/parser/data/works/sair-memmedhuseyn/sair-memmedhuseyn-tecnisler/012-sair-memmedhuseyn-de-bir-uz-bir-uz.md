@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/De%20bir%20%C3%BCz%2C%20bir%20%C3%BCz%20(%C5%9Eair%20M%C9%99mm%C9%99dh%C3%BCseyn)

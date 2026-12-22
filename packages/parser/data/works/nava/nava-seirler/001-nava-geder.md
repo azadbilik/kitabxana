@@ -7,6 +7,7 @@ collectionSlug: nava-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ged%C9%99r%20(C%C9%99f%C9%99rqulu%20xan%20N%C9%99va)

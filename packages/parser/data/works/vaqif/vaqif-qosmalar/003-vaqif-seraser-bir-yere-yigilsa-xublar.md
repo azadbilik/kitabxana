@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99ras%C9%99r%20bir%20yer%C9%99%20y%C4%B1%C4%9F%C4%B1lsa%20xublar

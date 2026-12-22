@@ -7,6 +7,7 @@ collectionSlug: nigar-refibeyli-seyahet-seirleri
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1957
 order: 4
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 30
 sourceNote: 'https://az.wikisource.org/wiki/Qara%20deyilmi%20(Koro%C4%9Flu)'
 status: DRAFT

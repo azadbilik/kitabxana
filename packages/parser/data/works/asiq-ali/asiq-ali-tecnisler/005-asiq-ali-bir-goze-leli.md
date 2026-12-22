@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20g%C3%B6z%C9%99%20l%C9%99li'
 status: DRAFT

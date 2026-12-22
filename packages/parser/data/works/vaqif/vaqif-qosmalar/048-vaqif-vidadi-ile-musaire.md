@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 48
 sourceNote: 'https://az.wikisource.org/wiki/Vidadi%20il%C9%99%20m%C3%BC%C5%9Fair%C9%99'
 status: DRAFT

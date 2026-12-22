@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Bir%20g%C3%BCl'
 status: DRAFT

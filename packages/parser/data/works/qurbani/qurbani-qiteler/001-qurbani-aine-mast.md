@@ -7,6 +7,7 @@ collectionSlug: qurbani-qiteler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Aine%20mast'
 status: DRAFT

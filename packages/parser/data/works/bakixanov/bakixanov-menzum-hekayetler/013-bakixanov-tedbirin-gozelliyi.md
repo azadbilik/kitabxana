@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99dbirin%20g%C3%B6z%C9%99lliyi'
 status: DRAFT

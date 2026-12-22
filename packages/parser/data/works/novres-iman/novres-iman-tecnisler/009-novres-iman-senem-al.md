@@ -7,6 +7,7 @@ collectionSlug: novres-iman-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%C9%99m%2C%20al%20(N%C3%B6vr%C9%99s%20%C4%B0man)

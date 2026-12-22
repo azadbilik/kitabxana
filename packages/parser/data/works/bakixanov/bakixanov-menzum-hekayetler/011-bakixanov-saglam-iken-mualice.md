@@ -7,6 +7,7 @@ collectionSlug: bakixanov-menzum-hekayetler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Sa%C4%9Flam%20ik%C9%99n%20m%C3%BCalic%C9%99'
 status: DRAFT

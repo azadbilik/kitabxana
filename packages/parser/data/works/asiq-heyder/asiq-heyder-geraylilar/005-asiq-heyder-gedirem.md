@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Gedir%C9%99m%20(A%C5%9F%C4%B1q%20Heyd%C9%99r)'
 status: DRAFT

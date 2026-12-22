@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-gulleler-demedi-geri-qayidin
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 11
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2011/0042-Isa_ismayilzade(sechilmish_eserler)(51.950KB).pdf#page=56

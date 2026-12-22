@@ -7,6 +7,7 @@ collectionSlug: huseynzade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Tibb%20d%C3%BCnyas%C4%B1na'
 status: DRAFT

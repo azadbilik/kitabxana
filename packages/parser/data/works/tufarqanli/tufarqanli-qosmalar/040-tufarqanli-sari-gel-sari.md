@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 40
 sourceNote: 'https://az.wikisource.org/wiki/Sar%C4%B1%20g%C9%99l%2C%20sar%C4%B1'
 status: DRAFT

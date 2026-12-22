@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 31
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99h%C9%99mm%C9%99d%20(Molla%20P%C9%99nah%20Vaqif)

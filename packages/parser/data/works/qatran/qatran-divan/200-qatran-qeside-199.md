@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 200
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghaside/sh199'
 status: DRAFT

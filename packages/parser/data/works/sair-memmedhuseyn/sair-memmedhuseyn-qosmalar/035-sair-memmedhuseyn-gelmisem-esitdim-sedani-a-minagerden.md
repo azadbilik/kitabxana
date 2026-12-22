@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 35
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99lmi%C5%9F%C9%99m%20(E%C5%9Fitdim%20s%C9%99dan%C4%B1%2C%20a%20minag%C9%99rd%C9%99n)

@@ -7,6 +7,7 @@ collectionSlug: elekber-ziyatay-sere-donen-duygular
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 86
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=184540&pno=145'
 status: DRAFT

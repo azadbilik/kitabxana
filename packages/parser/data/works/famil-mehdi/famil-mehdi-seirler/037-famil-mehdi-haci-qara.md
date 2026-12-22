@@ -7,6 +7,7 @@ collectionSlug: famil-mehdi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 37
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=89830&pno=30'
 status: DRAFT

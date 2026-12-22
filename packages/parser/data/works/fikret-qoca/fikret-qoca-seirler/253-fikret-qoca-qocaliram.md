@@ -7,6 +7,7 @@ collectionSlug: fikret-qoca-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 253
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9443&pno=104'
 status: DRAFT

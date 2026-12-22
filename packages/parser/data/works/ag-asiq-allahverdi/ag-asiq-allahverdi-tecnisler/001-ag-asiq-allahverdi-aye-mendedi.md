@@ -7,6 +7,7 @@ collectionSlug: ag-asiq-allahverdi-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ay%C9%99%20m%C9%99nd%C9%99di%20(A%C4%9F%20A%C5%9F%C4%B1q)

@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6z%C9%99ll%C9%99r%20(X%C9%99st%C9%99%20Hasan)

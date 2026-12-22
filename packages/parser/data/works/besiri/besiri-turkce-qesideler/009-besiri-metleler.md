@@ -7,6 +7,7 @@ collectionSlug: besiri-turkce-qesideler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 9
 sourceNote: 'https://archive.org/details/basiri-divan/page/n297'
 status: PUBLISHED

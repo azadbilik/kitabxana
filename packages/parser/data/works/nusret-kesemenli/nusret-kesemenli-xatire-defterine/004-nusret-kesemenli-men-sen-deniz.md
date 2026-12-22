@@ -7,6 +7,7 @@ collectionSlug: nusret-kesemenli-xatire-defterine
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 4
 sourceNote: 'https://turuz.com/az/search?q=Kesemenli'
 status: DRAFT

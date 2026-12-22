@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99dala%20t%C9%99k-t%C9%99k'
 status: DRAFT

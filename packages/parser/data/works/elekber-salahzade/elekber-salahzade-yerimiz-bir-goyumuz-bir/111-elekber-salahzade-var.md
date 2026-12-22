@@ -7,6 +7,7 @@ collectionSlug: elekber-salahzade-yerimiz-bir-goyumuz-bir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1983
 order: 111
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7278&pno=58'

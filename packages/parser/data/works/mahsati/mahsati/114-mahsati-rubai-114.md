@@ -10,6 +10,7 @@ collectionSlug: mahsati
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 114
 sourceNote: 'https://ganjoor.net/mahsati/divan/robaee/sh114'
 previousSlugs:

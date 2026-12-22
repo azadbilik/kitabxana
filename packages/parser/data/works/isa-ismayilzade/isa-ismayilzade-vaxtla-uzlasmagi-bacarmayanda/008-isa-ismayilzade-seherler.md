@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-vaxtla-uzlasmagi-bacarmayanda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1969
 order: 8
 sourceNote: >-

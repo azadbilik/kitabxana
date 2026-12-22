@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 40
 sourceNote: >-
   https://az.wikisource.org/wiki/Sevdiyim%2C%20l%C9%99bl%C9%99rin%20yaquta%20b%C9%99nz%C9%99r

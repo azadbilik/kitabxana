@@ -10,6 +10,7 @@ collectionSlug: ovhadi-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 1119
 sourceNote: 'https://ganjoor.net/ouhadi/divano/esfahani/sh1'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 109
 sourceNote: >-
   https://az.wikisource.org/wiki/Yaylaq%20(K%C3%B6nl%C3%BCm%20qaranqu%C5%9F%20t%C9%99k%20u%C3%A7ub%20qoynuna)

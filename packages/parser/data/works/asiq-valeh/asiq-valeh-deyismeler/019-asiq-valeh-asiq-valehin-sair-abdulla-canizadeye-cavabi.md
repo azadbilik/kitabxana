@@ -7,6 +7,7 @@ collectionSlug: asiq-valeh-deyismeler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 19
 sourceNote: >-
   https://az.wikisource.org/wiki/A%C5%9F%C4%B1q%20Valehin%20%C5%9Fair%20Abdulla%20Can%C4%B1zad%C9%99y%C9%99%20cavab%C4%B1

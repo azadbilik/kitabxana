@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 18
 sourceNote: >-
   https://az.wikisource.org/wiki/%C5%9Eirin-%C5%9Firin%20(A%C4%9Fdabanl%C4%B1%20Qurban)

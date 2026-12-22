@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 40
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6rm%C3%BC%C5%9F%C9%99m%20(Qurbani)'
 status: DRAFT

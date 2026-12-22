@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 29
 sourceNote: >-
   https://az.wikisource.org/wiki/Qurban%20oldu%C4%9Fum%20(Molla%20P%C9%99nah%20Vaqif)

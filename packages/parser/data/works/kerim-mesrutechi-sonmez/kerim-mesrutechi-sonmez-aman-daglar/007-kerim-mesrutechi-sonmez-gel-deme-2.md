@@ -7,6 +7,7 @@ collectionSlug: kerim-mesrutechi-sonmez-aman-daglar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1348
 order: 7
 sourceNote: >-

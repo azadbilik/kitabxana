@@ -7,6 +7,7 @@ collectionSlug: huseyn-kurdoglu-yarali-torpagim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1993
 order: 16
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518650&pno=416'

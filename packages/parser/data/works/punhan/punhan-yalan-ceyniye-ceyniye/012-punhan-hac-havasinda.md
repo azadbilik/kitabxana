@@ -7,6 +7,7 @@ collectionSlug: punhan-yalan-ceyniye-ceyniye
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 12
 sourceNote: >-
   https://web.archive.org/web/20060616185422/http://punhan.azerall.info:80/ts_gen/azl/kitab/yalan-2.htm#z14

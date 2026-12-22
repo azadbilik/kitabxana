@@ -7,6 +7,7 @@ collectionSlug: abbas-abdulla-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 30
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=182297&pno=38'
 status: DRAFT

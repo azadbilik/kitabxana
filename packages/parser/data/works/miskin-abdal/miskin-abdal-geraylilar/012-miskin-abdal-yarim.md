@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/Yar%C4%B1m'
 status: DRAFT

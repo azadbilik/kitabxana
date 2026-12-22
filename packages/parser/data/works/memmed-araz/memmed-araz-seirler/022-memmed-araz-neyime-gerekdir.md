@@ -7,6 +7,7 @@ collectionSlug: memmed-araz-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1956
 order: 22
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9100&pno=16'

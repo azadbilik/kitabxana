@@ -7,6 +7,7 @@ collectionSlug: vidadi-qosma-gerayli-bayati
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20h%C9%99md%C9%99mim%2C%20g%C9%99l%20ki%2C%20ged%C9%99r%20can%20durmaz

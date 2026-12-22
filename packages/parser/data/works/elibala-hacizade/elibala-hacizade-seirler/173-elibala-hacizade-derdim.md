@@ -7,6 +7,7 @@ collectionSlug: elibala-hacizade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 173
 sourceNote: 'https://www.kitabxana.net/files/books/file/1275908149.pdf#page=74'
 status: DRAFT

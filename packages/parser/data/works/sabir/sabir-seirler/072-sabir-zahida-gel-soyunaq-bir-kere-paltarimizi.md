@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 72
 sourceNote: >-
   https://az.wikisource.org/wiki/Zahida%2C%20g%C9%99l%20soyunaq%20bir%20k%C9%99r%C9%99%20paltar%C4%B1m%C4%B1z%C4%B1

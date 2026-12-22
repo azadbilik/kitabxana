@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 71
 sourceNote: 'https://az.wikisource.org/wiki/Ondan%20%C3%B6ld%C3%BCr'
 status: DRAFT

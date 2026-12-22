@@ -7,6 +7,7 @@ collectionSlug: asiq-besti-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/Da%C5%9F%2C%20ay%20g%C9%99lin'
 status: DRAFT

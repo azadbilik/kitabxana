@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 32
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eirinmi%C5%9F%20(Zodlu%20Abdulla)'
 status: DRAFT

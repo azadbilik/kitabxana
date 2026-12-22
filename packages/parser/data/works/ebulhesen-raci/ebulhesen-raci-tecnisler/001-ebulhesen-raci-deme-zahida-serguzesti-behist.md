@@ -7,6 +7,7 @@ collectionSlug: ebulhesen-raci-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Dem%C9%99%2C%20zahida%2C%20s%C9%99rg%C3%BCz%C9%99%C5%9Fti-behi%C5%9Ft

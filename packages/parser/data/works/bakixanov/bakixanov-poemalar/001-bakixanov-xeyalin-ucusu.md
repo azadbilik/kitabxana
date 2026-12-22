@@ -7,6 +7,7 @@ collectionSlug: bakixanov-poemalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/X%C9%99yal%C4%B1n%20u%C3%A7u%C5%9Fu'
 status: DRAFT

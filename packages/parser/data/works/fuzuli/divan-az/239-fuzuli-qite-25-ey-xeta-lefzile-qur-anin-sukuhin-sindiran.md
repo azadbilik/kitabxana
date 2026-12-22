@@ -7,6 +7,7 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 2024
 order: 239
 sourceNote: >-

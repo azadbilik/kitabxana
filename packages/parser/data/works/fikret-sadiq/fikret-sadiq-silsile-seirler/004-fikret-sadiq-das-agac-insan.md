@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-silsile-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 4
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=115'
 status: DRAFT

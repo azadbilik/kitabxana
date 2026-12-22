@@ -10,6 +10,7 @@ collectionSlug: qatran-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 326
 sourceNote: 'https://ganjoor.net/ghatran/divan/ghete/sh99'
 status: DRAFT

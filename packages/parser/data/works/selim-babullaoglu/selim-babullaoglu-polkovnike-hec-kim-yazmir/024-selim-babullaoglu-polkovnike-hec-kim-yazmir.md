@@ -7,6 +7,7 @@ collectionSlug: selim-babullaoglu-polkovnike-hec-kim-yazmir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 24
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=97'
 status: DRAFT

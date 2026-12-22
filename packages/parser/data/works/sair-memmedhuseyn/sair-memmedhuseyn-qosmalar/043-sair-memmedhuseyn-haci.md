@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 43
 sourceNote: 'https://az.wikisource.org/wiki/Hac%C4%B1'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: movlud-suleymanli-gece-qapi-kimi-aciq
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1968
 order: 70
 sourceNote: >-

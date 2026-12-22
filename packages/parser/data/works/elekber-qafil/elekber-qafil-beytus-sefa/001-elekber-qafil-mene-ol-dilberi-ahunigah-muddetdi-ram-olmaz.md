@@ -7,6 +7,7 @@ collectionSlug: elekber-qafil-beytus-sefa
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=306487&pno=33'
 status: DRAFT

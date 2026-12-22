@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 54
 sourceNote: >-
   https://az.wikisource.org/wiki/Ola%20(Can%C4%B1m%20usta%2C%20m%C9%99n%C9%99%20bir%20q%C4%B1l%C4%B1nc%20qay%C4%B1r)

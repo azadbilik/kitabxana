@@ -7,6 +7,7 @@ collectionSlug: asiq-esed-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Has%C4%B1na'
 status: DRAFT

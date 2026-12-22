@@ -7,6 +7,7 @@ collectionSlug: mehemmed-emani-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%B6rs%C9%99m%20%C3%BCz%C3%BCn%20canan%C4%B1m%C4%B1n

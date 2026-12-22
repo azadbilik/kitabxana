@@ -7,6 +7,7 @@ collectionSlug: xalq-koroglu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 31
 sourceNote: 'https://az.wikisource.org/wiki/Q%C9%99z%C9%99bl%C9%99nm%C9%99'
 status: DRAFT

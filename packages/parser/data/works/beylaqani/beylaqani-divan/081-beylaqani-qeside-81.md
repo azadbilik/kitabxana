@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 81
 sourceNote: 'https://ganjoor.net/beylaghani/divan/ghaside/sh81'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: mirze-rehim-fena-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Tarixi-C%C9%99didi%20Qaraba%C4%9F'
 status: DRAFT

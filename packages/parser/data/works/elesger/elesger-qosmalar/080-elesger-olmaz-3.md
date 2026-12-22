@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 80
 sourceNote: >-
   https://az.wikisource.org/wiki/Olmaz%20(Qabiliyy%C9%99td%C9%99%2C%20m%C9%99rif%C9%99td%C9%99%2C%20kamalda%20%E2%80%94%20A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

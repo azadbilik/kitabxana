@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/B%C9%99nz%C9%99rs%C9%99n%20(A%C5%9F%C4%B1q%20Al%C4%B1)

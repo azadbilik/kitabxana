@@ -7,6 +7,7 @@ collectionSlug: miskin-abdal-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 8
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0mdada%20%C3%A7at%2C%20qadir%20Allah'
 status: DRAFT

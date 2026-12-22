@@ -7,6 +7,7 @@ collectionSlug: vidadi-museddesler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99l%20%C3%A7%C9%99km%C9%99%20cahan%20qeydini%20s%C9%99n%2C%20can%20bel%C9%99%20qalmaz

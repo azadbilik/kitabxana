@@ -7,6 +7,7 @@ collectionSlug: fikret-sadiq-geraylilar-dan
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 year: 1991
 order: 8
 sourceNote: 'https://www.kitabxana.net/files/books/file/1335243176.pdf#page=99'

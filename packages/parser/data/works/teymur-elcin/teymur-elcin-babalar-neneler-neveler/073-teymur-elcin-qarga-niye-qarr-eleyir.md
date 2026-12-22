@@ -7,6 +7,7 @@ collectionSlug: teymur-elcin-babalar-neneler-neveler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 73
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=33670&pno=51'
 status: DRAFT

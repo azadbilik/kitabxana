@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 44
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C3%BCl%C9%99ndam%20(A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

@@ -7,6 +7,7 @@ collectionSlug: elibala-hacizade-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 year: 1953
 order: 60
 sourceNote: 'https://www.kitabxana.net/files/books/file/1275908149.pdf#page=17'

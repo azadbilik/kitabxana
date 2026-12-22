@@ -10,6 +10,7 @@ collectionSlug: irec-mirze-perakende-beytler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'https://ganjoor.net/iraj/abiat-prakndh/sh2'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: asiq-heyder-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 26
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20bilmir%C9%99m%20kim%C9%99%20deyim%20d%C9%99rdimi

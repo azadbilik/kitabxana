@@ -10,6 +10,7 @@ collectionSlug: neyyir-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 2
 sourceNote: 'https://ganjoor.net/nayyer/sayer-nt/sh2'
 status: DRAFT

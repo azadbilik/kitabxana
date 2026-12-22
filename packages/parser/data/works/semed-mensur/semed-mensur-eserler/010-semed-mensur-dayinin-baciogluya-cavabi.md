@@ -7,6 +7,7 @@ collectionSlug: semed-mensur-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 10
 sourceNote: >-
   https://az.wikisource.org/wiki/Day%C4%B1n%C4%B1n%20bac%C4%B1o%C4%9Fluya%20cavab%C4%B1

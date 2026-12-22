@@ -7,6 +7,7 @@ collectionSlug: memmed-ismayil-tebiet-talede-oxsayib-bize
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 32
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=209'
 status: DRAFT

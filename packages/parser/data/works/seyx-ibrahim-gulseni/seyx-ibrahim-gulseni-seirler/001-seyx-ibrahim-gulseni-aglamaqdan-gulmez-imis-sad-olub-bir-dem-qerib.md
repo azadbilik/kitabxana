@@ -7,6 +7,7 @@ collectionSlug: seyx-ibrahim-gulseni-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/A%C4%9Flamaqdan%20g%C3%BClm%C9%99z%20imi%C5%9F%20%C5%9Fad%20olub%20bir%20d%C9%99m%20q%C9%99rib

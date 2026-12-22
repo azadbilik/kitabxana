@@ -7,6 +7,7 @@ collectionSlug: bakixanov-miskatu-l-envar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1828
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Mi%C5%9Fkatu-l-%C9%99nvar%2FFikrin%20izah%C4%B1'

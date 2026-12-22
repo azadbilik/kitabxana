@@ -7,6 +7,7 @@ collectionSlug: agdabanli-qurban-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99yay%C9%99%20hey-hey'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: sidqi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 6
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/q6xh2me1'
 status: DRAFT

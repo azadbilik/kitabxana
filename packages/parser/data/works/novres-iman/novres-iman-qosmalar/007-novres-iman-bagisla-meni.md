@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Ba%C4%9F%C4%B1%C5%9Fla%20m%C9%99ni%20(N%C3%B6vr%C9%99s%20%C4%B0man)

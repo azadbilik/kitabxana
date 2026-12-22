@@ -7,6 +7,7 @@ collectionSlug: tufarqanli-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Varsa%C4%9F%C4%B1n%C4%B1%20g%C3%B6r'
 status: DRAFT

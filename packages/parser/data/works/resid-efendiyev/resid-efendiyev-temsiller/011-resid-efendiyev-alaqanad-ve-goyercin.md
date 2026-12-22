@@ -7,6 +7,7 @@ collectionSlug: resid-efendiyev-temsiller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29120&pno=31'
 status: DRAFT

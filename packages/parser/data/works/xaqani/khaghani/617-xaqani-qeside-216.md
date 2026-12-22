@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 617
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghasidekh/sh216'
 status: DRAFT

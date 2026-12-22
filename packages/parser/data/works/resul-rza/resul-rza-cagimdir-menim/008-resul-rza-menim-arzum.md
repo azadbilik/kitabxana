@@ -7,6 +7,7 @@ collectionSlug: resul-rza-cagimdir-menim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1955
 order: 8
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7627&pno=24'

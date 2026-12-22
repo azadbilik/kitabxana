@@ -7,6 +7,7 @@ collectionSlug: vaqif-bayatli-oder-agillilarin-ve-agilsizlarin-qoyduqlari-senzur
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 155
 sourceNote: 'https://www.kitabxana.net/files/books/file/1251549278.pdf#page=334'
 status: DRAFT

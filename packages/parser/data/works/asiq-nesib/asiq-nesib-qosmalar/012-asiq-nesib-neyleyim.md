@@ -7,6 +7,7 @@ collectionSlug: asiq-nesib-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/Neyl%C9%99yim%20(A%C4%9Fbabal%C4%B1%20A%C5%9F%C4%B1q%20N%C9%99sib)

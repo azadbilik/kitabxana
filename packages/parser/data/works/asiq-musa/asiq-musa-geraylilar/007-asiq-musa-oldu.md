@@ -7,6 +7,7 @@ collectionSlug: asiq-musa-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Oldu%20(A%C5%9F%C4%B1q%20Musa)'
 status: DRAFT

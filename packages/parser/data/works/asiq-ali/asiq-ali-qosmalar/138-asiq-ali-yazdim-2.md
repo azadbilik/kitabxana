@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 138
 sourceNote: >-
   https://az.wikisource.org/wiki/Yazd%C4%B1m%20(%C4%B0%C3%A7dim%20m%C9%99rd%20%C9%99lind%C9%99n%20e%C5%9Fqin%20bad%C9%99sin%2C%20A%C5%9F%C4%B1q%20Al%C4%B1)

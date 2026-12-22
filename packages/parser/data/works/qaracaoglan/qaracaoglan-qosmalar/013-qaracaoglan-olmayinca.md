@@ -7,6 +7,7 @@ collectionSlug: qaracaoglan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 13
 sourceNote: 'https://az.wikisource.org/wiki/Olmay%C4%B1nca%20(Qaracao%C4%9Flan)'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: mikayil-refili-lirik-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 8
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=260077&pno=13'
 status: DRAFT

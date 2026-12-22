@@ -7,6 +7,7 @@ collectionSlug: molla-cume-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99n%20d%C9%99'
 status: DRAFT

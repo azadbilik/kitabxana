@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 12
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20b%C9%99han%C9%99%20%C9%99ld%C9%99%20%C3%BCnvan%20etm%C9%99li%20bundan%20sora

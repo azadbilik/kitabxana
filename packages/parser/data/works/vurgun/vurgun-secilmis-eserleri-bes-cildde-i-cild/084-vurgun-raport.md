@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-i-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 84
 sourceNote: 'https://az.wikisource.org/wiki/Raport%20(S%C9%99m%C9%99d%20Vur%C4%9Fun)'
 status: DRAFT

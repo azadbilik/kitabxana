@@ -7,6 +7,7 @@ collectionSlug: salik-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/Ey%20%C5%9Fahin%20cilv%D3%99lim%2C%20%C5%9Funqar%20%C5%9Fiv%D3%99lim

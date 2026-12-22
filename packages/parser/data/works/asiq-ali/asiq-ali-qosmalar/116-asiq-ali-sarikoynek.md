@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 116
 sourceNote: >-
   https://az.wikisource.org/wiki/Sar%C4%B1k%C3%B6yn%C9%99k%20(A%C5%9F%C4%B1q%20Al%C4%B1)

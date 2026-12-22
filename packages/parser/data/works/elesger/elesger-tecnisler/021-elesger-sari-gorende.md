@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/Sar%C4%B1%2C%20g%C3%B6r%C9%99nd%C9%99'
 status: DRAFT

@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 51
 sourceNote: 'https://ganjoor.net/falaki/divan/robaee/sh9'
 status: DRAFT

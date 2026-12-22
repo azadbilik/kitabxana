@@ -7,6 +7,7 @@ collectionSlug: novres-iman-dodaqdeymez-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Qala%2C%20yar%2C%20qala'
 status: DRAFT

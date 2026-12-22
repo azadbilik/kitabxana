@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 11
 sourceNote: 'https://az.wikisource.org/wiki/Yeri%20(Usta%20Abdulla)'
 status: DRAFT

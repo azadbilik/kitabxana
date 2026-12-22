@@ -7,6 +7,7 @@ collectionSlug: piri-hesen-oglu-deyilen-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=18'
 status: DRAFT

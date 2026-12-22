@@ -7,6 +7,7 @@ collectionSlug: asiq-hamayil-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99lm%C9%99din%20(A%C5%9F%C4%B1q%20Hamay%C4%B1l)

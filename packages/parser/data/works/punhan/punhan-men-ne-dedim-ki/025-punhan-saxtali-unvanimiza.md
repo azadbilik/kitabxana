@@ -7,6 +7,7 @@ collectionSlug: punhan-men-ne-dedim-ki
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 2001
 order: 25
 sourceNote: >-

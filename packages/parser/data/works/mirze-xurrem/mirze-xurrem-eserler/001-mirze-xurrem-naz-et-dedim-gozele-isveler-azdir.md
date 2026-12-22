@@ -7,6 +7,7 @@ collectionSlug: mirze-xurrem-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Naz%20et%2C%20dedim%20g%C3%B6z%C9%99l%C9%99%2C%20i%C5%9Fv%C9%99l%C9%99r%20azd%C4%B1r

@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 58
 sourceNote: 'https://az.wikisource.org/wiki/K%C3%B6yn%C9%99yin%C9%99'
 status: DRAFT

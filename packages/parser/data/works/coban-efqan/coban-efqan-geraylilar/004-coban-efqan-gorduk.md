@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 4
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%B6rd%C3%BCk'
 status: DRAFT

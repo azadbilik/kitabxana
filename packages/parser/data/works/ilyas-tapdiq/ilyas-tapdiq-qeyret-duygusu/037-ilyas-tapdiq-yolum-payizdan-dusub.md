@@ -7,6 +7,7 @@ collectionSlug: ilyas-tapdiq-qeyret-duygusu
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1986
 order: 37
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=37'

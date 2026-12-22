@@ -7,6 +7,7 @@ collectionSlug: fedai-tebrizi-bextiyarname
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 35
 sourceNote: 'https://www.kitabxana.net/files/books/file/1273556917.pdf#page=140'
 status: PUBLISHED

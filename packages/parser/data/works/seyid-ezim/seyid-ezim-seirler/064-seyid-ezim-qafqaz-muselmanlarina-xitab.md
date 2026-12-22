@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 64
 sourceNote: 'https://az.wikisource.org/wiki/Qafqaz%20m%C3%BCs%C9%99lmanlar%C4%B1na%20xitab'
 status: DRAFT

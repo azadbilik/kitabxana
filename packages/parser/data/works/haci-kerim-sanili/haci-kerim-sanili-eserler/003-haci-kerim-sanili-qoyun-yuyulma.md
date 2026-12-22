@@ -7,6 +7,7 @@ collectionSlug: haci-kerim-sanili-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Qoyun%20yuyulma'
 status: DRAFT

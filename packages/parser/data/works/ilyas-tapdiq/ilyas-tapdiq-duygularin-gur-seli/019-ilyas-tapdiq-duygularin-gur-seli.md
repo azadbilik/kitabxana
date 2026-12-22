@@ -7,6 +7,7 @@ collectionSlug: ilyas-tapdiq-duygularin-gur-seli
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 19
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=71'
 status: DRAFT

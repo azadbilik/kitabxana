@@ -10,6 +10,7 @@ collectionSlug: ovhadi-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 1011
 sourceNote: 'https://ganjoor.net/ouhadi/divano/robaeeo/sh77'
 status: DRAFT

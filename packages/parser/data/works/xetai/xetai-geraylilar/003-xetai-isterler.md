@@ -7,6 +7,7 @@ collectionSlug: xetai-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0st%C9%99rl%C9%99r'
 status: DRAFT

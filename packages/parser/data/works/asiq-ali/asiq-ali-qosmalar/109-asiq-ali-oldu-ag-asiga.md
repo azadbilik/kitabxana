@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 109
 sourceNote: 'https://az.wikisource.org/wiki/Oldu%20(A%C4%9F%20A%C5%9F%C4%B1%C4%9Fa)'
 status: DRAFT

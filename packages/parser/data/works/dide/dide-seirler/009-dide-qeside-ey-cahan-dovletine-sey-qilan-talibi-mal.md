@@ -7,6 +7,7 @@ collectionSlug: dide-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QASIDA
 order: 9
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33050'
 status: DRAFT

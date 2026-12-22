@@ -7,6 +7,7 @@ collectionSlug: xetai-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 3
 sourceNote: 'https://az.wikisource.org/wiki/Degil'
 status: DRAFT

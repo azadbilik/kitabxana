@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 39
 sourceNote: >-
   https://az.wikisource.org/wiki/Doland%C4%B1r%C4%B1r%20(H%C9%99r%20yet%C9%99n%20h%C9%99rcay%C4%B1%20deyir%20a%C5%9F%C4%B1%C4%9Fam)

@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1906
 order: 25
 sourceNote: 'https://az.wikisource.org/wiki/U%C5%9Faqlara'

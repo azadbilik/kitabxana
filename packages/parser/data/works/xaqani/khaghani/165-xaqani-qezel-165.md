@@ -10,6 +10,7 @@ collectionSlug: khaghani
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 165
 sourceNote: 'https://ganjoor.net/khaghani/divankh/ghazalkh/sh165'
 status: DRAFT

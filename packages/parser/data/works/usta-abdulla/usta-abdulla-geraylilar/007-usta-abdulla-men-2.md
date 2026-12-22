@@ -7,6 +7,7 @@ collectionSlug: usta-abdulla-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20(Usta%20Abdulla%2C%20Deyil%C9%99nl%C9%99r%20ger%C3%A7%C9%99kdimi)

@@ -10,6 +10,7 @@ collectionSlug: nasimi
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 90
 sourceNote: 'https://ganjoor.net/nasimi/divan/ghazal/sh90'
 status: DRAFT

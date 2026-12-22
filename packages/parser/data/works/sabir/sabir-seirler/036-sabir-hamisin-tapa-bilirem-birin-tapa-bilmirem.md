@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 36
 sourceNote: >-
   https://az.wikisource.org/wiki/Ham%C4%B1s%C4%B1n%20tapa%20bilir%C9%99m%2C%20birin%20tapa%20bilmir%C9%99m

@@ -7,6 +7,7 @@ collectionSlug: dide-seirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: QASIDA
 order: 15
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33050'
 status: DRAFT

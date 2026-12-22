@@ -7,6 +7,7 @@ collectionSlug: suleyman-rustem-vusal-hesreti
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8537&pno=9'
 status: DRAFT

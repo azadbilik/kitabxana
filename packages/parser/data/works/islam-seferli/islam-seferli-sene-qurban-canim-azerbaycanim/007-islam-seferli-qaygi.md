@@ -7,6 +7,7 @@ collectionSlug: islam-seferli-sene-qurban-canim-azerbaycanim
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 7
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8279&pno=14'
 status: DRAFT

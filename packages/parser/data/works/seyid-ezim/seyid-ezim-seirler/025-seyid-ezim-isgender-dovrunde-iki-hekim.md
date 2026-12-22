@@ -7,6 +7,7 @@ collectionSlug: seyid-ezim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 25
 sourceNote: >-
   https://az.wikisource.org/wiki/%C4%B0sg%C9%99nd%C9%99r%20d%C3%B6vr%C3%BCnd%C9%99%20iki%20h%C9%99kim

@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: 'https://az.wikisource.org/wiki/Almas%C4%B1n'
 status: DRAFT

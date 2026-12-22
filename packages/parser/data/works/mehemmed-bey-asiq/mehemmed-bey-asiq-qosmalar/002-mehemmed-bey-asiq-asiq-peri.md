@@ -7,6 +7,7 @@ collectionSlug: mehemmed-bey-asiq-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/A%C5%9F%C4%B1q%20P%C9%99ri%20(M%C9%99h%C9%99mm%C9%99d%20b%C9%99y%20A%C5%9Fiq)

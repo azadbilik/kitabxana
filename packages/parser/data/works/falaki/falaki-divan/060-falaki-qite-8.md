@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 60
 sourceNote: 'https://ganjoor.net/falaki/divan/ghete/sh8'
 status: DRAFT

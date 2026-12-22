@@ -7,6 +7,7 @@ collectionSlug: bextiyar-vahabzade-elvan-cicekler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 18
 sourceNote: 'https://www.kitabxana.net/files/books/file/1267799884.pdf#page=38'
 status: DRAFT

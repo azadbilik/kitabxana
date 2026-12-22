@@ -7,6 +7,7 @@ collectionSlug: xalq-mahnilari
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 6
 sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(10)irevan_Chuxuru_Folkloru.pdf#page=161

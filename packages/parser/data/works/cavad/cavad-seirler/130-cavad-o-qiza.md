@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 130
 sourceNote: 'https://az.wikisource.org/wiki/O%20q%C4%B1za'
 status: DRAFT

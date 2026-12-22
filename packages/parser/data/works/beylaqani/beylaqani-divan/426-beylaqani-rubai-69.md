@@ -10,6 +10,7 @@ collectionSlug: beylaqani-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 426
 sourceNote: 'https://ganjoor.net/beylaghani/divan/robaee/sh69'
 status: DRAFT

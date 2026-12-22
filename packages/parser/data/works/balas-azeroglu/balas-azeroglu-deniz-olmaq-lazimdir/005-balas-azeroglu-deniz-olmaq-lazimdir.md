@@ -7,6 +7,7 @@ collectionSlug: balas-azeroglu-deniz-olmaq-lazimdir
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=22&pno=37'
 status: DRAFT

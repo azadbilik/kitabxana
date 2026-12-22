@@ -7,6 +7,7 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 2024
 order: 1
 sourceNote: >-

@@ -7,6 +7,7 @@ collectionSlug: ebdulxaliq-cenneti-veten-teranesi
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 55
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=26612&pno=90'
 status: DRAFT

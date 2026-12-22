@@ -7,6 +7,7 @@ collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 21
 sourceNote: 'https://az.wikisource.org/wiki/S%C9%99ninl%C9%99di'
 status: DRAFT

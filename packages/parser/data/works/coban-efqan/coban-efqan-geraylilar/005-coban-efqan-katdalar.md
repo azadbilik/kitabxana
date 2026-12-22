@@ -7,6 +7,7 @@ collectionSlug: coban-efqan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Katdalar'
 status: DRAFT

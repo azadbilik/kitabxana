@@ -7,6 +7,7 @@ collectionSlug: novres-iman-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 72
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(Ey%20m%C9%99l%C9%99k%20simal%C4%B1m%2C%20q%C9%99ddi%20minal%C4%B1m)

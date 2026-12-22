@@ -7,6 +7,7 @@ collectionSlug: xeste-hasan-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Dad%C4%B1ma%20m%C9%99nim'
 status: DRAFT

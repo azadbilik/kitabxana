@@ -10,6 +10,7 @@ collectionSlug: neyyir-diger-sirler
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 78
 sourceNote: 'https://ganjoor.net/nayyer/sayer-nt/sh78'
 status: DRAFT

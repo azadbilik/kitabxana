@@ -7,6 +7,7 @@ collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 100
 sourceNote: 'https://az.wikisource.org/wiki/Var%C4%B1ym%C4%B1%C5%9F'
 status: DRAFT

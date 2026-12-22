@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 81
 sourceNote: 'https://az.wikisource.org/wiki/Sell%C9%99ni'
 status: DRAFT

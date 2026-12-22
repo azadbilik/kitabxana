@@ -7,6 +7,7 @@ collectionSlug: fuzuli-hediqetus-sueda
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 order: 25
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99diq%C9%99t%C3%BCs-s%C3%BC%C9%99da%2FXatim%C9%99%2F%C4%B0zhari-t%C9%99v%C9%99ll%C3%BCdi-%C9%99imm%C9%99%20v%C9%99%20qeyrihi%20r%C9%99ziy%C9%99llahu%20%C9%99nhum

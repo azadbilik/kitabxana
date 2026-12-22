@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Ha%20bular%2C%20bular%20(M%C3%BCcr%C3%BCm%20K%C9%99rim)

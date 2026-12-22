@@ -7,6 +7,7 @@ collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 46
 sourceNote: 'https://az.wikisource.org/wiki/Vaxt%C4%B1%20d%D0%B5yil'
 status: DRAFT

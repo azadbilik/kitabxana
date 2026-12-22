@@ -7,6 +7,7 @@ collectionSlug: vurgun-secilmis-eserleri-bes-cildde-ii-cild
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 6
 sourceNote: >-
   https://az.wikisource.org/wiki/Az%C9%99rbaycan%20(G%C9%99lin%20siz%C9%99%20bir-bir%20dan%C4%B1%C5%9F%C4%B1m)

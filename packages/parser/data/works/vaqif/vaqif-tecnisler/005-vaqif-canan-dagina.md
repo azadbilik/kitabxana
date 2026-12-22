@@ -7,6 +7,7 @@ collectionSlug: vaqif-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Canan%20da%C4%9F%C4%B1na'
 status: DRAFT

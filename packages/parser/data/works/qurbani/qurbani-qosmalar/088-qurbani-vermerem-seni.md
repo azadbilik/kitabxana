@@ -7,6 +7,7 @@ collectionSlug: qurbani-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 88
 sourceNote: >-
   https://az.wikisource.org/wiki/Verm%C9%99r%C9%99m%20s%C9%99ni%20(A%C5%9F%C4%B1q%20Qurbani)

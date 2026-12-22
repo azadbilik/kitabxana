@@ -7,6 +7,7 @@ collectionSlug: sair-memmedhuseyn-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 72
 sourceNote: 'https://az.wikisource.org/wiki/Neynir%C9%99m'
 status: DRAFT

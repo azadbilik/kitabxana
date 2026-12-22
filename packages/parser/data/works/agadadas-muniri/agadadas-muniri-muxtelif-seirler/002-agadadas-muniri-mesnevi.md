@@ -7,6 +7,7 @@ collectionSlug: agadadas-muniri-muxtelif-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'https://archive.org/details/BaharAlay-MirzAadadaMniri/page/n56'
 status: DRAFT

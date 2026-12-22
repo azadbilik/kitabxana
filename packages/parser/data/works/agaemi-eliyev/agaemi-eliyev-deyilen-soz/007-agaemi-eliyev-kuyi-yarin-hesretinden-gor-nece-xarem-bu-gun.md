@@ -7,6 +7,7 @@ collectionSlug: agaemi-eliyev-deyilen-soz
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 7
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=273'
 status: DRAFT

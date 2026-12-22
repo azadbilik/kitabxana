@@ -7,6 +7,7 @@ collectionSlug: molla-cume-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 22
 sourceNote: 'https://az.wikisource.org/wiki/Ya%20bir%20olar%2C%20ya%20iki'
 status: DRAFT

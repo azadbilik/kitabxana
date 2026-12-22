@@ -7,6 +7,7 @@ collectionSlug: mucrum-kerim-qosmalar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Biri%20m%C9%99n%C9%99m%2C%20biri%2C%20yar%C9%99b%2C%20kim%20ola

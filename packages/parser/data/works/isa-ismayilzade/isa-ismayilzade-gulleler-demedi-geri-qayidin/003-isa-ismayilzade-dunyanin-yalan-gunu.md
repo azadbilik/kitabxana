@@ -7,6 +7,7 @@ collectionSlug: isa-ismayilzade-gulleler-demedi-geri-qayidin
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: FREE_VERSE
 year: 1966
 order: 3
 sourceNote: >-

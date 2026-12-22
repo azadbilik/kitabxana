@@ -7,6 +7,7 @@ collectionSlug: elesger-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20(g%C9%99rayl%C4%B1%2C%20A%C5%9F%C4%B1q%20%C6%8Fl%C9%99sg%C9%99r)

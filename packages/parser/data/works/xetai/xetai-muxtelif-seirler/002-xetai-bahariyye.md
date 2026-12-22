@@ -7,6 +7,7 @@ collectionSlug: xetai-muxtelif-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bahariyy%C9%99'
 status: DRAFT

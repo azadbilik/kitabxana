@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 61
 sourceNote: 'https://az.wikisource.org/wiki/T%C9%99bib%20il%C9%99%20x%C9%99st%C9%99'
 status: DRAFT

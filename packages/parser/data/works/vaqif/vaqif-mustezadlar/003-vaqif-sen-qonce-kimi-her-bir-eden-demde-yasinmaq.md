@@ -7,6 +7,7 @@ collectionSlug: vaqif-mustezadlar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%20q%C3%B6n%C3%A7%C9%99%20kimi%20h%C9%99r%20bir%20ed%C9%99n%20d%C9%99md%C9%99%20ya%C5%9F%C4%B1nmaq

@@ -7,6 +7,7 @@ collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 year: 1906
 order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Bari%C5%9Fnalara%20dair'

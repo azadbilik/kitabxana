@@ -7,6 +7,7 @@ collectionSlug: elesger-tecnisler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 15
 sourceNote: 'https://az.wikisource.org/wiki/Ha%20lala%20%C3%A7%C4%B1xar'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: kerim-mesrutechi-sonmez-aman-daglar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 year: 1363
 order: 8
 sourceNote: >-

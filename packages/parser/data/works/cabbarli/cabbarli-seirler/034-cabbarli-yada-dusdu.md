@@ -7,6 +7,7 @@ collectionSlug: cabbarli-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 34
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=76'
 status: DRAFT

@@ -7,6 +7,7 @@ collectionSlug: burhaneddin-tuyuglar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: RUBAI
 order: 77
 sourceNote: >-
   Divan, T 1410: Latin-script transcription of the Old Anatolian Turkic text

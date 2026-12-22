@@ -7,6 +7,7 @@ collectionSlug: sabir-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GHAZAL
 order: 16
 sourceNote: >-
   https://az.wikisource.org/wiki/Bim%C9%99rh%C9%99m%C9%99t%20%C9%99yanlar%C4%B1na%20%C5%9F%C3%BCkr%2C%20xudaya!

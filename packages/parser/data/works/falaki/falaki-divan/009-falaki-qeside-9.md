@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: GHAZAL
 order: 9
 sourceNote: 'https://ganjoor.net/falaki/divan/ghaside/sh9'
 status: DRAFT

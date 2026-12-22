@@ -10,6 +10,7 @@ collectionSlug: falaki-divan
 originalLang: FA
 scriptDirection: RTL
 genre: POEM
+form: RUBAI
 order: 38
 sourceNote: 'https://ganjoor.net/falaki/divan/ghazal/sh6'
 status: DRAFT

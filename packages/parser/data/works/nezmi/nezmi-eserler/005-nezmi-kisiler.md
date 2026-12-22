@@ -7,6 +7,7 @@ collectionSlug: nezmi-eserler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 5
 sourceNote: 'https://az.wikisource.org/wiki/Ki%C5%9Fil%C9%99r'
 status: DRAFT

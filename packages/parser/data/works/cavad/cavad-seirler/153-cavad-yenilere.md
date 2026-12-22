@@ -7,6 +7,7 @@ collectionSlug: cavad-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: QOSMA
 order: 153
 sourceNote: 'https://az.wikisource.org/wiki/Yenil%C9%99r%C9%99'
 status: DRAFT

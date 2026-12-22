@@ -7,6 +7,7 @@ collectionSlug: qaracaoglan-geraylilar
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: GERAYLI
 order: 10
 sourceNote: 'https://az.wikisource.org/wiki/Olarm%C4%B1%20(Qaracao%C4%9Flan)'
 status: DRAFT

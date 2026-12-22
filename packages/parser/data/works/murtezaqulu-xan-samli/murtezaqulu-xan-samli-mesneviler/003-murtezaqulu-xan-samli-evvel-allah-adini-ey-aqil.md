@@ -7,6 +7,7 @@ collectionSlug: murtezaqulu-xan-samli-mesneviler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
+form: MASNAVI
 order: 3
 sourceNote: 'https://archive.org/details/DivanEMurtazaQuliKhanShamluZafarTurki/page/n25'
 status: DRAFT
