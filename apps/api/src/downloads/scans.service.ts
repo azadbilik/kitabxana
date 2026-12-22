@@ -106,6 +106,19 @@ const KNOWN_STARTS: Record<string, number> = {
 const STARTS: Record<string, number> = { ...SCAN_STARTS, ...KNOWN_STARTS };
 
 /**
+ * A work's first printing, where its text was typed from a later reprint that has no scan here:
+ * the scan of the first printing, opened at the work's PDF page. Məhsəti's rubais in Nigar
+ * Rəfibəyli's translation were typed from «Seçmələr»; these four first appeared in the 1957
+ * Azərnəşr «Рүбаиләр» (National Library 10222, one PDF page per spread).
+ */
+const FIRST_PRINTING: Record<string, { key: string; page: number }> = {
+  'archive-kss1-mahsati-t65': { key: 'anl-10222', page: 32 }, // Meyxanə önündə: No. 50, p. 60
+  'archive-kss1-mahsati-t73': { key: 'anl-10222', page: 41 }, // Acıqlanma: p. 78
+  'archive-kss1-mahsati-t79': { key: 'anl-10222', page: 48 }, // Dedim bir gəl: p. 92
+  'archive-kss1-mahsati-t91': { key: 'anl-10222', page: 66 }, // Camalına həsrət: p. 128
+};
+
+/**
  * The last page of a book's text, read off the scan by hand: what follows is notes, contents or
  * blank pages, which the last work's estimated end would otherwise take in
  */
@@ -312,7 +325,8 @@ export class ScansService {
 
   /**
    * The scan a work was transcribed from, opened at its page, with just its pages to save: the
-   * book of its own text, else the book one of its translations was typed from
+   * book of its own text, else the book one of its translations was typed from, else its first
+   * printing
    */
   async forWork(work: {
     id?: string;
@@ -324,6 +338,9 @@ export class ScansService {
       { key: ScansService.keyOf(work.sourceId), note: work.sourceNote },
       { key: ScansService.keyOfNote(work.sourceNote), note: work.sourceNote },
       ...(work.translations ?? []).map((t) => ({ key: ScansService.keyOfNote(t.sourceNote), note: t.sourceNote })),
+      ...(work.sourceId && FIRST_PRINTING[work.sourceId]
+        ? [{ key: FIRST_PRINTING[work.sourceId].key, note: `#page=${FIRST_PRINTING[work.sourceId].page}` }]
+        : []),
     ].find((c): c is { key: string; note: string | null } => !!c.key && !!this.file(c.key));
     if (!found) return null;
     const { key } = found;

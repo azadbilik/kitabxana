@@ -35,6 +35,7 @@ describe('ScansService.forWork', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'scans-'));
   fs.writeFileSync(path.join(dir, 'kxn-500.pdf'), '%PDF-1.4');
   fs.writeFileSync(path.join(dir, 'haf-310.pdf'), '%PDF-1.4');
+  fs.writeFileSync(path.join(dir, 'anl-10222.pdf'), '%PDF-1.4');
   const config = { get: (k: string) => (k === 'SCANS_DIR' ? dir : undefined) } as any;
   // No page marks in the database: the layout is empty, the page comes from the source link
   const prisma = { $queryRaw: async () => [] } as any;
@@ -65,6 +66,15 @@ describe('ScansService.forWork', () => {
       translations: [{ sourceNote: 'https://heydar-aliyev-foundation.org/uploads/pdf_library/310.pdf#page=101' }],
     });
     expect(scan).toMatchObject({ key: 'kxn-500', page: 7 });
+  });
+
+  it("offers a reprinted work's first printing, at its page", async () => {
+    const scan = await scans.forWork({
+      sourceId: 'archive-kss1-mahsati-t65',
+      sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild',
+      translations: [{ sourceNote: 'https://archive.org/details/AzrbaycanKlassikDbiyyatyndanSenmSlrICild' }],
+    });
+    expect(scan).toMatchObject({ key: 'anl-10222', page: 32 });
   });
 
   it('offers nothing without the file', async () => {
