@@ -85,7 +85,7 @@ Səyyahlara bələdçilik eləmək, banketlərdə nitq demək direktoru çox mə
 
 – Klara, burax gəlsinlər. Şəkil gətirən yoldaşların hamısını burax! Kabinetin baş divarına söykənmiş təzə şəkilləri yan-yana görəndə direktorun rəngi açıldı: "Bax, belə ha! Tapşırıqlarımız hədər olmadı. Öz bəhrəsini verib."
 
-Əyləşənlər və əyləşməkdən yorulub ayaq üstə duranların diqqəti şəkillərə dikilib qalmışdı. Gələn şəkillər içərisindən üçünü seçib müza kirəyə qoymuşdular.
+Əyləşənlər və əyləşməkdən yorulub ayaq üstə duranların diqqəti şəkillərə dikilib qalmışdı. Gələn şəkillər içərisindən üçünü seçib müzakirəyə qoymuşdular.
 
 Biri çox səliqəli və müasir geyimli, bəzək-düzəyilə oynayan gözəl rəqqasənin gözəl çəkilmiş rəngli şəkli idi. İkincisi ay işığında meşədə yanaşı oturan aşiq-məşuq, üçüncüsü də inşaat kranında ağır yük qaldıran bir fəhlənin şəkli idi.
 

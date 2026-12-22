@@ -15,8 +15,8 @@ status: DRAFT
 *İşləmək üçün yazı masasının arxa sına*
 *keçdim. Eynəyi gözümə taxanda iki yaş lı*
 *nəvəm Zəlimxanın səsini eşit dim: “Baba,*
-*sən korsan?” Uşaqlara məx sus gözlə nil məz*
-*bu sual məni ye rim dən oynatdı. Xəya lım*
+*sən korsan?” Uşaqlara məxsus gözlə nil məz*
+*bu sual məni ye rim dən oynatdı. Xəyalım*
 *məni uzaqlara apardı. Gözlərimin aza lan*
 *nu ru nu və nəvəmin sualının cava bını*
 *axtarmağa başladım.*

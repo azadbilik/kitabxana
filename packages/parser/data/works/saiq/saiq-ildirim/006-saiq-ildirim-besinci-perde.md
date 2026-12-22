@@ -170,7 +170,7 @@ Həyat, dirlik sönmüş, ölüm qalmışdır.
 
 **Ülkər**. Rüstəm əmi, Dursunu gördünmü, Allaha şükür, o salamatdır.
 
-Rüst əm. Ancaq onu da bu mühit adamlıqdan çıxarıb, tülkü edibdir.
+Rüstəm. Ancaq onu da bu mühit adamlıqdan çıxarıb, tülkü edibdir.
 
 **Ülkər**. Əmi can, niyə mənimlə belə sərt danışırsan? Bir qədər saz çal, keyfimiz açılsın.
 

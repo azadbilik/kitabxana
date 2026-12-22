@@ -133,7 +133,7 @@ Sinifdə hamı başını aşağı salıb öz mövzusunu yazır. Biri Vaqifdən, 
 
 – Qızım, görünür, həyəcanlı olmusan, bir şey yazmamısan. Biz səni başqa bir qrupla təzədən çağırarıq, yazarsan, narahat olma!..
 
-Elmira Məşədi Rəhim qızı qoca müəllimin onu, cinayət başında tutulmuş bir adamı belə mülayim dindirəcəyinə ümid etməzdi. Müəl limlər, siniflər, imtahan verən cavanlar onun gözündə böyüyür, müqəddəs bir aləmə çevrilir. O, özünü bu aləmdən kənar ləyaqətsiz bir adam sayıb xəcalətlə yerə baxa-baxa sinifdən çıxır, heç kəsin gözünə görünməmək üçün tez məktəbdən uzaqlaşır.
+Elmira Məşədi Rəhim qızı qoca müəllimin onu, cinayət başında tutulmuş bir adamı belə mülayim dindirəcəyinə ümid etməzdi. Müəllimlər, siniflər, imtahan verən cavanlar onun gözündə böyüyür, müqəddəs bir aləmə çevrilir. O, özünü bu aləmdən kənar ləyaqətsiz bir adam sayıb xəcalətlə yerə baxa-baxa sinifdən çıxır, heç kəsin gözünə görünməmək üçün tez məktəbdən uzaqlaşır.
 
 Nə tramvaya, nə trolleybusa oturur. Yol uzunu fikirləşə-fikirləşə evlərinə gedir. İndi, özü aşkar görür ki, universitet kimi ali mərtəbəli bir məktəbə gəlmək üçün oxumaq, yazmaq, şeir əzbərləmək, mütaliə eləməkdən başqa, bunlardan daha vacib şeylər də bilmək, öyrənmək lazım imiş! Belə bir məktəbə gəlmək üçün gərək xəyalından, zehnindən, fikrindən keçən, keçə bilən pis, xəbis şeylərin hamısını kənara atsın, insan gərək dərədə-təpədə, oyanda-buyanda görüb-götürdüyü çirkin, eyibli, mərifətdən, ədəbdən kənar hərəkətlərdən təmizlənsin. Buraya yalnız təmiz paltar, parıldayan çəkmə ilə yox, təmiz niyyətlər, parlaq arzularla gəlsin, hər kəs gərək buraya bir yox, iki sağlamlıq kağızı gətirsin: birini həkimdən, birini də öz ürəyindən, cavan vicdanından alsın!
 

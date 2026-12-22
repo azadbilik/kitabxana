@@ -178,7 +178,7 @@ A bərəkallah, a bərəkallah.
 
 **Dərviş** (sol tərəfdən). Ey dust, mövlayi-mən, həzar şükür ki, tutdum təriqi-imanı, özümə fərz elədim məzhəbi-müsəlmanı. (Daxil olur.) Salaməleyküm, ağa Molla Kazım, ağa Molla Cabbar! Əhvalişərif, dimağilətif, nə əcəb siz də buradasınız?
 
-**Molla Cabbar**. Və əleyküsəssalam, ağayi Molla Qurban, sən də deyəsən bu lotuluqla meydana çıxıbsan, İndi də Dərvi şlik edirsən.
+**Molla Cabbar**. Və əleyküsəssalam, ağayi Molla Qurban, sən də deyəsən bu lotuluqla meydana çıxıbsan, İndi də Dərvişlik edirsən.
 
 **Molla Qurban**. Nə etməli? Ilin on bir ayını bekarıq, çörək lazımdır. Arvad-uşağı ac saxlamaq olmaz, gərək əldə bir vəsilə olsun.
 

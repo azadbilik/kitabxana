@@ -126,7 +126,7 @@ Mən etiraz etdim:
 
 Bibim acıqlı hərəkətlə əlini yellədi və hönkürtü ilə ağlamağa başladı:
 
-– İndi sən gedib başqa ölkələr, başqa xalqlar, başqa adamlar görəcəksən. Məni isə buna görə (o, başı ilə ərini gös tərdi) hələ Rusiyadan kənara çıxa bilməmişəm. Bu da həmişə söz verirdi ki, məni Nis şəhərinə aparacaq, amma sözünə əməl eləmədi. Sən hələ cavansan, bütün həyatın irəlidədir. Mən isə!..
+– İndi sən gedib başqa ölkələr, başqa xalqlar, başqa adamlar görəcəksən. Məni isə buna görə (o, başı ilə ərini göstərdi) hələ Rusiyadan kənara çıxa bilməmişəm. Bu da həmişə söz verirdi ki, məni Nis şəhərinə aparacaq, amma sözünə əməl eləmədi. Sən hələ cavansan, bütün həyatın irəlidədir. Mən isə!..
 
 Bu zavallı qadının dərdi ürəyimi parçalayırdı. Amma ürəyimə qəribə bir sevinc də dolurdu. Fikirləşirdim ki, ondan fərqli olaraq mən geniş bir gələcək qarşısındayam. Bu gələcək, hələlik quru bir düzən təsəvvürü yaratsa da, həmin düzəndə bağ salıb məhsul götürmək imkanları görünürdü. Heç ağlıma da gəlmirdi ki, həmin düzən boş qalıb tikanlı qanqallar da yetirə bilər. Həyatın astanasında adamın ağlına ancaq yaxşı fikirlər gəlir. Bibim ağladıqca sevincim artırdı:
 – Sən gəncsən, buradan çıxıb gedirsən, ailə məsələn də dəyişə bilər. Hələ çox işlər görəcək, həyatdan çox şey götürəcəksən.

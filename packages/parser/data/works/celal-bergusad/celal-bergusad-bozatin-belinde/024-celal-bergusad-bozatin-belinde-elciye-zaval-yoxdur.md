@@ -69,7 +69,7 @@ Güllü dərədə.
 
 – Ay Xanalı, yaylıma mal aparan uşaqların səsini eşidirsən? Səhər açılır ey, niyə ağzına su almısan? Kərbəlayının «ağzına su almısan» ifadəsi Xanalı yenə ikibaşlı göründü. «Sürümü hansı örüşə yayım?»
 
-– A kişi, qız nə qədər ağıllı-kamallı olursa-ol-sun, evdə qalanda ailənin başına əskiklik gətirər!— deyə Kərbəlayı Cəfər yerində silkələndi.— Gərək hamısını açıb deyəm?! Eşitməmisən oğlanın ağlı başında, qızın ağlı gözündə olar? Biri qızını başdan çıxa rıb qaçırtdı, onda neyləyəcəksən, vurub öldürəcəksən?! Qızın evdə qalıb un çuvalına tay olmayacaq ki!.. Nəbinin daha heç kəslə işi yoxdur, başını aşağı salıb gedir elin qoynuna. Həsən ağanın adamları ilə də barışdırdıq, qurtarıb getdi... «Allah mübarək eləsin» deyəkmi? Onu da bil ki, şirni içməmiş evdən getməyəcəyik. Xanalı canavardan qorxan quzu kimi dili tutulmuşdu. Gözləri bərələ qalmışdı. Kişi bir neçə dəfə udqunub təpimiş dodaqlarını küclə araladı:
+– A kişi, qız nə qədər ağıllı-kamallı olursa-ol-sun, evdə qalanda ailənin başına əskiklik gətirər!— deyə Kərbəlayı Cəfər yerində silkələndi.— Gərək hamısını açıb deyəm?! Eşitməmisən oğlanın ağlı başında, qızın ağlı gözündə olar? Biri qızını başdan çıxarıb qaçırtdı, onda neyləyəcəksən, vurub öldürəcəksən?! Qızın evdə qalıb un çuvalına tay olmayacaq ki!.. Nəbinin daha heç kəslə işi yoxdur, başını aşağı salıb gedir elin qoynuna. Həsən ağanın adamları ilə də barışdırdıq, qurtarıb getdi... «Allah mübarək eləsin» deyəkmi? Onu da bil ki, şirni içməmiş evdən getməyəcəyik. Xanalı canavardan qorxan quzu kimi dili tutulmuşdu. Gözləri bərələ qalmışdı. Kişi bir neçə dəfə udqunub təpimiş dodaqlarını küclə araladı:
 
 – Kərbəlayı, mən sizin sözünüzü neçə yerə sala bilərəm?! İnanın, lap oğlanlarımın başına gəlsəniz əsirgəmərəm. Amma...
 

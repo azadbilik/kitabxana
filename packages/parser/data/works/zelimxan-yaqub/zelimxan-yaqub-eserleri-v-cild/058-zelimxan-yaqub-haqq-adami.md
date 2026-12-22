@@ -18,7 +18,7 @@ status: DRAFT
 *dəqiqələrim çox olub.*
 *Böyük şərqşünas, quranşünas alimimiz Hacı Vasim*
 *Məmmədəliyevlə müqəddəs məbədgahlara, Azər baycanın*
-*müx təlif yerlərinə, Borçalı mahalına olan səfərlərimi alın yazısı,*
+*müxtəlif yerlərinə, Borçalı mahalına olan səfərlərimi alın yazısı,*
 *tale xoşbəxtliyi hesab edirəm.*
 *Uzun illər ruhumda, qanımda, varlığımda yaşa yan, heç*
 *vaxt soyumayan isti və doğma duyğularımı Vasimsevərlərə*

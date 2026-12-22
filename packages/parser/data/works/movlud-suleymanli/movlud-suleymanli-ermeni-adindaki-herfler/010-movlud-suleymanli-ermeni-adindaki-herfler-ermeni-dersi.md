@@ -88,7 +88,7 @@ Elə bu vaxt Apedin yadına düşdük, deyəsən, bizi uzaqdan-uzağa dükanın 
 
 ermənilərə göstərib deyirdi:
 
--Fikir verin, necə sağlam, necə sağdı lar...Nə oyun açı rsan-aç, dəyişən deyillər, soruşursan, millətini də bilmir, bilmir nə millətdi, amma yenə mən onun
+-Fikir verin, necə sağlam, necə sağdı lar...Nə oyun açırsan-aç, dəyişən deyillər, soruşursan, millətini də bilmir, bilmir nə millətdi, amma yenə mən onun
 
 dilində danışıram...
 

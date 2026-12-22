@@ -1959,7 +1959,7 @@ Bu vaxt Abdullayev içəri girdi, stul çəkib oturdu. Deyilənləri təmkinlə 
 
 Qulamağa iqtisadçının sözünü kəsdi:
 
-– Bura bax, İslam, nə düşmüsən onların üstünə? Başqasını təq sirləndirmək asandır, sən günahı özündə axtar. İndi də arvad kimi qeybət qırırsan. Adam gərək bilə ki, kiminlə ara açır. Əmin idin ki, tərəvəzçilər sənin dediyini eşidəcəklər? O siyahıya sözsüzcə imza atacaqlar? Yox, əmin deyildin. Əmin olmadığın halda niyə qoyurdun o kağızı – o siyahı idi, nəmənə idi, qabaqlarına? Hələ Allahınə şükür de ki, siyahını əlindən qoparıb aparmayıblar. O bilirsən nə idi? Ona deyərdilər saxta sənəd. Aparsaydılar, indi burada oturub qeybət qıra bilməzdin.
+– Bura bax, İslam, nə düşmüsən onların üstünə? Başqasını təqsirləndirmək asandır, sən günahı özündə axtar. İndi də arvad kimi qeybət qırırsan. Adam gərək bilə ki, kiminlə ara açır. Əmin idin ki, tərəvəzçilər sənin dediyini eşidəcəklər? O siyahıya sözsüzcə imza atacaqlar? Yox, əmin deyildin. Əmin olmadığın halda niyə qoyurdun o kağızı – o siyahı idi, nəmənə idi, qabaqlarına? Hələ Allahınə şükür de ki, siyahını əlindən qoparıb aparmayıblar. O bilirsən nə idi? Ona deyərdilər saxta sənəd. Aparsaydılar, indi burada oturub qeybət qıra bilməzdin.
 
 İslam gözlərini bərəldib kirpik çalmadan mühasibinin üzünə baxırdı. Qulamağanın sözlərindən boğazı qurumuşdu. Tez-tez dilinin nin ucu ilə nazik dodaqlarını yalayırdı. Nəhayət, dinə bildi:
 

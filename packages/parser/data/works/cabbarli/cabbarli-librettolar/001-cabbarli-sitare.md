@@ -696,7 +696,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Mənsur xanın nə fikri vardır bizi cəm etmişdir?*
 *Nə işi vardır, fikri nədir ki, bizi çağırmışdır?*
 
-*Məns ur*
+*Mənsur*
 
 *Həzərat, bir fikrim vardır ki, bu şəhərdən gedəm,*
 *Bir neçə günlük işim vardır ki, onu tamam edəm.*

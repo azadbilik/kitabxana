@@ -101,7 +101,7 @@ Nazilə bu etirazını elə həzin, mülayim və təcrübəsiz bir ifadə ilə d
 
 Əsgər oğlan qızdan gilas da aldı. Onu maşına qoyub evlərinəcən yola da saldı.
 
-O gün hər şey - kənd evləri, fermanın idarəsi, mal-qarası, otlaqları, yəni çəpərli yollar, həyətin tut, gilas, ərik, nar ağacları - hamısı kö kündən qopub Nazilənin başına fırlandı.
+O gün hər şey - kənd evləri, fermanın idarəsi, mal-qarası, otlaqları, yəni çəpərli yollar, həyətin tut, gilas, ərik, nar ağacları - hamısı kökündən qopub Nazilənin başına fırlandı.
 
 Əsgər oğlan bəlkə də heç Nazilənin yadına düşməzdi. Ancaq Nadir ayrı cür oğlan idi. Belə mehriban, məhrəm, güləşqabaq Nadir doğrudan da gözəl, yaraşıqlı oğlan idi. Açıq alnı, çatma qaşları, iri, qara gözləri, gül yarpağı kimi nazik dodaqları, gülümsər sifəti var idi. Nazilə diqqətlə baxanda görürdü ki, Nadir qəşəng oğlandır. Deyəsən o, Nazilə üçün yaranmışdı. Uzaq yerlərdən bu vağzala onun üçün də göndərilmişdi. Onun əsgərliyi, bu hissədə qulluğu, qıvraq hərbi libası, parıldayan boğazlı çəkmələri, bərk çəkilən bel qayışı, səsli addımları - hamısı Nazilə üçündür. Buna görə də Nazilə ilk görüşdə ona işıqlı sifət, bakir qız təbəssümü göstərmiş, könül vermişdi.
 
@@ -335,7 +335,7 @@ Almaz müəllimənin tək bircə "piryutdan gətiriblər" sözü Nazilənin şü
 
 Həmin söz Nazilənin qəlbində nə işıqlı cığır açmışdısa, Badsəba xanımın qəlbində təlatümə səbəb oldu...
 
-...Həmin sözdür ki, altı aydan bəri hər iki ailənin həyəcan və inti zarını həddən aşırmış, yediyini-içdiyini zəhərə döndərmiş, 4-cü sahə xalq məhkəməsində dindirmə, mühakimənin də bu qədər uzanmasına səbəb olmuşdu. Əvvəl Nazilə belə söhbəti salanda Badsəba xanım bərk acıqlanmışdı:
+...Həmin sözdür ki, altı aydan bəri hər iki ailənin həyəcan və intizarını həddən aşırmış, yediyini-içdiyini zəhərə döndərmiş, 4-cü sahə xalq məhkəməsində dindirmə, mühakimənin də bu qədər uzanmasına səbəb olmuşdu. Əvvəl Nazilə belə söhbəti salanda Badsəba xanım bərk acıqlanmışdı:
 
 – Siz bura paltar sifariş verməyə gəlmisiniz, ya xalqın ailə işlərinə qarışmağa revizor gəlmisiniz?
 

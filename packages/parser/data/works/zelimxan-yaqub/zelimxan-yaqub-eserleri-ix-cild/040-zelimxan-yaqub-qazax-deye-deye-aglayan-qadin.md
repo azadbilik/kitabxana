@@ -59,12 +59,12 @@ Yazıblar başda məni.
 Hamı susmuşdu. Sükutu pozan təkcə ananın səsiydi.
 Gərək daş olasan ki, ürək bu səsin şiddətindən parça-
 parça olub yerə tökülməyə. O, bütün sürgün görən ana -
-ların gözüylə ağlayır, bütün dərdli anaların diliylə danı şırdı.
+ların gözüylə ağlayır, bütün dərdli anaların diliylə danışırdı.
 Hamının göz qapaqları enmişdi. Anaya qulaq asa-asa
 hərə öz içiylə danışırdı. Hər kəsin öz içində gedən
 danışıqlarını dünyanın heç bir bəstəkarı öz bəstə siylə,
 dünyanın heç bir şairi öz şeiriylə ifadə edə bil məzdi.
-Gözüylə, kirpiyiylə odlar görmüş ananın qür bətdə mələr
+Gözüylə, kirpiyiylə odlar görmüş ananın qürbətdə mələr
 qalmış elsiz-obasız, arxasız, köməksiz balası danışırdı.
 Danışırdı ki:
 

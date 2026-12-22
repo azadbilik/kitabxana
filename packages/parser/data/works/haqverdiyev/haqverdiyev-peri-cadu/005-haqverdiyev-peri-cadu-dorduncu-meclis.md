@@ -49,7 +49,7 @@ status: DRAFT
 
 **Hafizəxanım** (məclisin dalından). Əmrah, ay Əmra h!
 
-**Əmrah**. İndi bu başladı. Çor Əmrah, dərd Əmrah! Əmra hın oğlu ölsün.
+**Əmrah**. İndi bu başladı. Çor Əmrah, dərd Əmrah! Əmrahın oğlu ölsün.
 
 **Hafizəxanım** (daxil olur). Ay heyvan, səninlə deyiləm? Çağırmaqdan boğazım yırtıldı.
 

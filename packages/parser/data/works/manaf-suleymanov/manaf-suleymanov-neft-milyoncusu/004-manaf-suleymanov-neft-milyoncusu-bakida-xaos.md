@@ -254,7 +254,7 @@ Nuru paşanın komandası altındakı Qafqaz Türk İslam Ordusu şəhəri bomba
 
 Zabit yanındakı daha yüksək rütbəli zabitlə öz dillərində nə danışdısa, ikisi də güldü və yalınqat kürən atın yüyənini oğ ləna uzatdı. O da hoppanıb atın belinə mindi. At götürüldü.
 
-Zabitlər birinə təəccüblə baxıb nə isə danışdılar... Belə mə’lum olur ki, onlar güman edirmişlər ki, kürən oğ lanı yere salıb təpiyi altında öldürəcək, ona görə də gülür lərmiş. Amma ümidləri boşa çıxdı. Kürən at öz xilaskarına xəyanət etmədi.
+Zabitlər birinə təəccüblə baxıb nə isə danışdılar... Belə mə’lum olur ki, onlar güman edirmişlər ki, kürən oğlanı yere salıb təpiyi altında öldürəcək, ona görə də gülür lərmiş. Amma ümidləri boşa çıxdı. Kürən at öz xilaskarına xəyanət etmədi.
 
 Oğlan atı hər gün dəniz kənarına aparıb yuyurdu. Türk lər şəhəri tutandan sonra bir dəfə dənizdən qayıdanda, türk zabiti qabağını kəsib deyir: «Yavrum, en görəyim! Bakalım, şu yabı nə biçim şey. Yarın öylə vaxtı, babanla bərabər komendantlığa gələrsiz».
 

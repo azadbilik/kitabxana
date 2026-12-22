@@ -91,7 +91,7 @@ Sərdar Rəşid bu məktubunda Hacı Mirzağa Bülluriyə bir tərəfdən yaltaq
 
 Hacı Mirzağanın dəstəsi Marağanı işğal edincəyə qədər sərdar Rəşidin mənimlə olan əlaqəsində heç bir düşmənçilik hiss edilmirdi. O məni məhv etmək istəsə belə, bunu dostluq və yaxınlıq pərdəsi altında icra etməyə çalışırdı, lakin Marağa alındıqdan və Səməd xar Təbrizdən çəkildikdən, xüsusən çar konsulu köçüb getdikdən sonr: sərdar Rəşid özünü vəziyyətə hakim hesab edərək, bizimlə əlaqə: sini kəsmişdi. Artıq o məni öz gücü, yaxud Təbrizə girən başıpozuc dəstənin komandanı Helmi bəyin vasitəsilə məhv etməyi düşünürdü Bunu Mahrunun son telefonoqrammasından da anlamaq olurdu.
 
-O, çar konsulu Təbrizdə ikən Nina məsələsini çox ciddi qoy: bilmirdi, çünki hər halda Nina konsulxanada məsul bir vəzifədə iş ləyirdi”, hazırda isə nə konsulxana vardı, nə də Nina məsul bir xid mətdə idi. Sərdar Rəşid Mahruya acıqlandığı vaxt:
+O, çar konsulu Təbrizdə ikən Nina məsələsini çox ciddi qoy: bilmirdi, çünki hər halda Nina konsulxanada məsul bir vəzifədə iş ləyirdi”, hazırda isə nə konsulxana vardı, nə də Nina məsul bir xidmətdə idi. Sərdar Rəşid Mahruya acıqlandığı vaxt:
 
 – Sən özünü çox da qiymətləndirmə, yaxın günlərdə səndən d: gözəl bir qadın bu evə gələcəkdir, – demişdi.
 

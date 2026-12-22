@@ -81,7 +81,7 @@ Bir dəfə Əhməd Ağaoğlu ilə binanı gəzərkən: “Bura Ocaq başçısın
 
 Aradan çox keçmədi. Bir gün memar Hikmət təlaşla gəldi:
 
-“Dünən Şərq salonunun tavan bəzəklərini vurmaq üçün yuxa rıda, taxtabəndin üstündə çalışırdım. Rəcəb bəy yanında bir neçə dost-tanışı ilə içəri girdi. Hər halda, yuxarıda olduğumdan məni görməmişdilər. Rəcəb bəy o birilərə: “Bu hissə ümumi katibliyə verilə bilər. Yanındakı salon isə partiya idarə heyəti üçün ayrılacaq”, – deyə əlüstü göstərişlərini verirdi. Deyəsən, binanı partiya mərkəzinə çevirmək istəyirlər”.
+“Dünən Şərq salonunun tavan bəzəklərini vurmaq üçün yuxarıda, taxtabəndin üstündə çalışırdım. Rəcəb bəy yanında bir neçə dost-tanışı ilə içəri girdi. Hər halda, yuxarıda olduğumdan məni görməmişdilər. Rəcəb bəy o birilərə: “Bu hissə ümumi katibliyə verilə bilər. Yanındakı salon isə partiya idarə heyəti üçün ayrılacaq”, – deyə əlüstü göstərişlərini verirdi. Deyəsən, binanı partiya mərkəzinə çevirmək istəyirlər”.
 
 Aradan nə qədər keçdi, bilmirəm. Bir xəstəlik üzündən müəyyən vaxt Ankaradan, hətta Türkiyədən kənarda qalıb geri döndüyü zaman qulaqdan-qulağa dolaşan pıçıltılar ona da gəlib çatdı. Ocaqların başçısına və idarə heyəti üzvlərinə aylıq maaş ayrılması diləağıza düşmüşdü. Üstəlik, onun lazım təqdirdə Ocaqları bir işarə ilə hər şeyə hazır mütəşəkkil qüvvə halına gətirdiyi danışılırdı. Xəstəlik məsrəflərinin Ocaq büdcəsindən ödənilməsi barəsindəki söz-söhbət də bu dediqoduların üstünə gəlmişdi. İşin ən qəribə, gözlənilməz tərəfi isə bütün söz-söhbətlərin sonda şəxsi tövsiyəsi ilə millət vəkili seçilən gənc bir dostuna, yaraşıqlı olduğu qədər də hər şeyə həris bir Ocaq üzvünə bağlanması idi.
 

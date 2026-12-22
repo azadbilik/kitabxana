@@ -28,7 +28,7 @@ Göz önündə sasıq1 əllər kəsdikcə;
 Axırdı m ənirn də üzə göz yaşım,
 Ağlayırdım, düşgünləri gördükcə!
 
-Ağlam aqda çox az idi yoldaşım,
+Ağlamaqda çox az idi yoldaşım,
 Oyatsızlar bizə dəli deyərdi.
 Qaçar idi m əndən bütün tanışım,
 Çıldır-çıldır baxıb mənə gülərdi!

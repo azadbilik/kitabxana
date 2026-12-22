@@ -20,7 +20,7 @@ status: DRAFT
 *XacəNizam – Nizamülmülk Əbülqasim – Xəyyamın həmdərsləri*
 *Sabbah – Həsən*
 *Rəmzi –*
-*Xərabati- Xəyya mın hərami*
+*Xərabati- Xəyyamın hərami*
 
 Vəfa-} – Rəmzi ilə Xərabatinin könüldaşları
 

@@ -415,7 +415,7 @@ Gövhərtac! Bu qız necə oldu? Bircə otağına baxın, yoxsa ürəyi pis oldu
 
 **Qulluqçular**. Hacı ağa gəlir.
 
-Qadı nlar hamısı çıxırlar, Bibixatundan savay.
+Qadınlar hamısı çıxırlar, Bibixatundan savay.
 
 **Hacı Kamyab**. Bu nə xəbərdir? Qız yoxdur nədir?
 

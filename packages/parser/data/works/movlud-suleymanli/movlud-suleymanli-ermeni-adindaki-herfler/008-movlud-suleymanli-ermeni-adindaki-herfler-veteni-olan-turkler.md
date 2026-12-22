@@ -42,7 +42,7 @@ duyğuları, təbiətin bu gözəlliklərini atıb onu
 
 axtaram. Olmasın heç, hələ axşama var, maşın tapılar...
 
-Dağların ətəyinəcən uzanıb gedən İlməzli düzü yüz rəngə çalır, mən havayla, yəni, göy bu cür qaynayıb qarışmış yer görməmişəm, hardan, hansı səmtdən baxı rsan-bax, göy İlməzli düzünə
+Dağların ətəyinəcən uzanıb gedən İlməzli düzü yüz rəngə çalır, mən havayla, yəni, göy bu cür qaynayıb qarışmış yer görməmişəm, hardan, hansı səmtdən baxırsan-bax, göy İlməzli düzünə
 
 enmiş kimi görəcəksən...Yerlə göyün arasındasa dörd yana qəlpə-qəlpə sancılan adsız rənglər oynaşır... Ətəklər boyu beş-altı kənd sıralanıb, yaranışdan varmış kimi, ilğım içində itir, görünür...
 
@@ -67,7 +67,7 @@ Kimsə küçənin o başından Apedi rdı, mən xəyaldan ayrılıb dönüb baxd
 
 Ətrafı seyr eləməkdə də təmkinli olan erməni arvadları, rayonu onlar qurub, düzənini onlar vermiş kimi, iddialı baxışlarıyla ora-bura boylanırdılar ki, görsünlər kim hardadı ...Bir baxmaqla da görə
 
-bilirdilər. Davranışları, görkəmləri elədi ki, elə bil evləri-eşikləri yoxdu, yəni, əyin-başları nda ailə izləri hiss olunmur . Ona görə də evə gedənə yox, evdən gedənə oxşayı rlar...Geyimləri şəhər geyimidi;
+bilirdilər. Davranışları, görkəmləri elədi ki, elə bil evləri-eşikləri yoxdu, yəni, əyin-başları nda ailə izləri hiss olunmur . Ona görə də evə gedənə yox, evdən gedənə oxşayırlar...Geyimləri şəhər geyimidi;
 
 kənddən gələn də elə geyinib, şəhərdən gələn
 

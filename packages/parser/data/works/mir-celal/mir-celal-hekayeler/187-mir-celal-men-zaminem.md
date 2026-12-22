@@ -22,7 +22,7 @@ Başda qıvraq geyinmiş, qara saçlarım dala daramış göyköynək, en-likür
 
 – Sizə kim lazımdır, əmi?
 
-Qızın sualına Əlihüseyn kişi bilmədi nə cavab versin. Bir istədi desin: "Qızım, mənə elə siz lazımsınız!" Nəzakət qaydasını pozmağı mü nasib bilməyib mülayim səslə cavab verdi:
+Qızın sualına Əlihüseyn kişi bilmədi nə cavab versin. Bir istədi desin: "Qızım, mənə elə siz lazımsınız!" Nəzakət qaydasını pozmağı münasib bilməyib mülayim səslə cavab verdi:
 
 – Qızım, mənə xalq məhkəməsi lazımdır. Dördüncü xalq məhkəməsi.
 
@@ -144,7 +144,7 @@ Ustanın övladı yox idi. Cavanlıqda buna məna verməmişdi, qocalanda da gec
 
 Əhvalat belə olmuşdu.
 
-Qüdrət indi neçə il idi, sexdən gedəndən sonra rəisin maşınını sü rürdü. Şofer idi. Axşam Zığdan qayıdanda qaranlığa, ya yağışa düşmüşdü, yuxulu olmuşdu, necə olmuşdusa bir uşağı basmışdı. Düzdür, uşaq ölməmişdi, ancaq iş məhkəməlik idi.
+Qüdrət indi neçə il idi, sexdən gedəndən sonra rəisin maşınını sürürdü. Şofer idi. Axşam Zığdan qayıdanda qaranlığa, ya yağışa düşmüşdü, yuxulu olmuşdu, necə olmuşdusa bir uşağı basmışdı. Düzdür, uşaq ölməmişdi, ancaq iş məhkəməlik idi.
 
 Bu pis xəbər Qüdrətin öz ailəsindən, rəisdən başqa bəlkə daha çox ustanı məyus etmişdi. Usta şagirdinin fəlakətini öz fəlakəti, övlad fəlakəti kimi ürəyinə salmışdı.
 
@@ -196,7 +196,7 @@ Uşağın valideynlərinin töhmətindən də o qədər qorxmurdu. Çünki ana �
 
 Qüdrət salonda addım səsləri eşitdikcə həyəcanlanırdı. Bu səslər uzaqlaşanda sakit olur, ürəyinin döyüntüsü azalırdı: "Birdən usta gəlib, ağzından çıxanı desə, camaat içində nə cavab verəcəyəm. O da bir məhkəmədir, usta rəsmi məhkəmədən əskik adam deyil. Nə desə eləyər?.." Qüdrət bu məzəmmətdən qorxurdu və ona görə də başını qaldırıb bir yana baxmırdı.
 
-Əlihüseyn əminin vəziyyəti heç də Qüdrətdən yaxşı deyildi. O, yəqin eləmişdi ki, şoferə iş kəsəcəklər, mütləq kəsəcəklər. İş kəsəsi olmasalar, bu qədər həngamə düzəltməzdilər. Aktlar, şahidlər, həkim kağızları, silis, prokuror... Əbəs yerə deyil. Bunların müqabilində Qüd rətə bir-iki il iş verəcəklər...
+Əlihüseyn əminin vəziyyəti heç də Qüdrətdən yaxşı deyildi. O, yəqin eləmişdi ki, şoferə iş kəsəcəklər, mütləq kəsəcəklər. İş kəsəsi olmasalar, bu qədər həngamə düzəltməzdilər. Aktlar, şahidlər, həkim kağızları, silis, prokuror... Əbəs yerə deyil. Bunların müqabilində Qüdrətə bir-iki il iş verəcəklər...
 
 Bəs, ondan sonra, Qüdrəti dustaqxanaya aparandan sonra Əlihüseyn kişinin təklifi nədir? Necə eləsin, nə desin?
 

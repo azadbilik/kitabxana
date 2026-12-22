@@ -126,7 +126,7 @@ Mənə aydın oldu ki, düşmən təzə hücuma hazırlaşır. Hər halda bu gec
 
 Xirtdəkləyib arxa saldım, boğdum, silahı alıb götürüldüm.
 
-İçərilərə doğru yeyinlədim, ağaclıqlar dalında köhnə qobu var idi. Özümü qobuya salıb, qərbə doğru daban aldım. Uzaqda atışma səsi eşidilirdi. Qaranlıq çökür, hava yavaş-yavaş çiskinləyirdi. Mən gizlənmədən, ehtiyat etm ədən yeyinləyirdim. Ürəyimdə tutmuşdum ki, rast gələn olsa, bomba ilə danışacağam. Qoy komandir deməsin ki, fərsizsən, düşmənin sovqatını verə bilməmisən.
+İçərilərə doğru yeyinlədim, ağaclıqlar dalında köhnə qobu var idi. Özümü qobuya salıb, qərbə doğru daban aldım. Uzaqda atışma səsi eşidilirdi. Qaranlıq çökür, hava yavaş-yavaş çiskinləyirdi. Mən gizlənmədən, ehtiyat etmədən yeyinləyirdim. Ürəyimdə tutmuşdum ki, rast gələn olsa, bomba ilə danışacağam. Qoy komandir deməsin ki, fərsizsən, düşmənin sovqatını verə bilməmisən.
 
 Komandirin təyin etdiyindən yarım saat gecikmişdim. Ancaq özümü qan-tər içində qərargaha salanda uşaqlar sevinmişdilər. Əhvalatı komandirə danışdım. Boz adam ilə olan söhbətimizi söylədim. Onun tütün barəsindəki şikayətini də unutmadım.
 

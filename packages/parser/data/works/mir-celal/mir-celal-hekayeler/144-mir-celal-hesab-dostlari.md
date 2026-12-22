@@ -98,7 +98,7 @@ O, sanatoriyada müalicə olunmurdu. Mərkəzə yaxın yerdə ayı 400 manata bi
 
 ### 2
 
-İkinci gün Əfzəlov vannalar qabağına gəldi. Birdən yadına düşdü ki, narzan vannası günaşırı verilir. Bu gün Məlikzadəni burada axtarmaq nahaqdır. İstədi müsahibinin yanına - sanatoriyaya getsin. Bunu da məsləhət görmədi. Əvvələn, sanatoriya lap uzaqda, dağın kəlləsində idi. İkincisi də, müsahibinin bu zaman orada olacağına inanmırdı. Dumduru, süd kimi hava var. Nazir müavini də cibidolu adamdır. Kislovodski şə hərində, kim bilir, bu zaman "Pobeda" maşınına oturub, hansı səfalı dağın hansı seyrəngah yamacına çəkilib... Ümid qalıb sabaha.
+İkinci gün Əfzəlov vannalar qabağına gəldi. Birdən yadına düşdü ki, narzan vannası günaşırı verilir. Bu gün Məlikzadəni burada axtarmaq nahaqdır. İstədi müsahibinin yanına - sanatoriyaya getsin. Bunu da məsləhət görmədi. Əvvələn, sanatoriya lap uzaqda, dağın kəlləsində idi. İkincisi də, müsahibinin bu zaman orada olacağına inanmırdı. Dumduru, süd kimi hava var. Nazir müavini də cibidolu adamdır. Kislovodski şəhərində, kim bilir, bu zaman "Pobeda" maşınına oturub, hansı səfalı dağın hansı seyrəngah yamacına çəkilib... Ümid qalıb sabaha.
 
 Sabah Əfzəlov bir qədər də tez gəldi. Həmin skamyanın yanında çox oturdu, çox durdu. Gəlib-gedən bəzi tanışları ilə də salamlaşdı. Ancaq Məlikzadə görünmürdü. Handan-hana, lap axşama yaxın Məlikzadə gözündə ağ gözlük, əlində gümüş yazılı qəhvəyi əsa, çiynində tüklü dəsmal, əynində həmin pijama gəlib çıxdı.
 

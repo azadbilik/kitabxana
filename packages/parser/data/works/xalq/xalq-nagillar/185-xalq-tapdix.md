@@ -54,7 +54,7 @@ Tapdıx əkinçinin arzusunu da soruşur. Dərviş deyir:
 
 – Məhsul verməyən yerin altında xəzinə var, çıxartsın, məhsul bol olacaq.
 
-Tapdıx razılığını bildirib geri qayıtdı. Əkinçinin yanına gəlib dərvişin sözünü ona çatdırdı. Əkinçi bir xeyli qazandan sora gördü ki, doğrudan da burda xəzinə varmış. Əkinçi oğ lana, dərvişə minnətdarlığını bildirdi. Tapdıx yenə yoluna davam elədi. Gəlib bazara çatdı. Mollanın yanına gəldi. Mən səninlə yenə də mərcə girmək istiyirəm. Öz mülkümü qay tarmaq üçün. Bunu deyib axundu, qazını çağırdı. Molla Tap dıx dan soruşdu:
+Tapdıx razılığını bildirib geri qayıtdı. Əkinçinin yanına gəlib dərvişin sözünü ona çatdırdı. Əkinçi bir xeyli qazandan sora gördü ki, doğrudan da burda xəzinə varmış. Əkinçi oğlana, dərvişə minnətdarlığını bildirdi. Tapdıx yenə yoluna davam elədi. Gəlib bazara çatdı. Mollanın yanına gəldi. Mən səninlə yenə də mərcə girmək istiyirəm. Öz mülkümü qaytarmaq üçün. Bunu deyib axundu, qazını çağırdı. Molla Tap dıx dan soruşdu:
 
 – Nədən mərc gəlirsən?
 

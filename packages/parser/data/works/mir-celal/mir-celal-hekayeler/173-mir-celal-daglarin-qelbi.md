@@ -15,7 +15,7 @@ Nuxadan yuxarılara, dağlara doğru dırmaşdıqca quru və ya çəmən yerlər
 
 Qafqaz dağlarının cənuba sallanıb gələn ətəklərində hər qarış yer yaşıllıq, kolluq, ağaclıqdır. Göyün vüsətini yerə, yerin qüdrətini göyə göstərən zümrüd gözlü şamlar baş-başa verir, günəşdən nur, torpaqdan qürur alır, ətrafa sağlamlıq yayırlar. Ağaclar, otlar arasından, hər addımda sağa-sola burulan nazik cığırlar içindən həzin bir şırıltı eşidirsiniz. Əvvəlcə göyə baxır, ağac başında hansı bir quşun səsləndiyini güman edirsiniz. Diqqətlə fikir verəndə kollar altından bulaq suyunun işıldadığını, şırıldadığını görürsünüz. Bu sular nə qədər təmiz, duru, nə qədər də sərin olur! Buralarda elə kənd olmaz ki, bu cür bulaqları ilə fəxr eləməsin, elə kəndli olmaz ki, yayın istisində, beşdə-üçdə bir, işini qurtarandan sonra uşaqlarını başına yığıb bu yerlərə dincəlməyə, süfrə açmağa, kabab yeməyə gəlməsin.
 
-Qutqaşen həmin yerdə, dağ yamaclarında, meşəliklərdə salınmış iri bir kənddir. Burada palıd, qoz ağacları göyün bir qatına çəkilib gü nəşdən daha çox faydalanmağa cəhd edirlər. Əsasən isti yerlərin qızmar yay günəşinə həsrət çəkən üzüm tənəkləri isə uca ağacların möhkəm gövdəsinə söykənərək, yuxarılara dırmaşır, günəş axtarmağa gedir, budaqların lap başından salxımlarını sallayır, işıqda bərq vuran gilələrilə sanki gəlib-gedəni çağırır.
+Qutqaşen həmin yerdə, dağ yamaclarında, meşəliklərdə salınmış iri bir kənddir. Burada palıd, qoz ağacları göyün bir qatına çəkilib günəşdən daha çox faydalanmağa cəhd edirlər. Əsasən isti yerlərin qızmar yay günəşinə həsrət çəkən üzüm tənəkləri isə uca ağacların möhkəm gövdəsinə söykənərək, yuxarılara dırmaşır, günəş axtarmağa gedir, budaqların lap başından salxımlarını sallayır, işıqda bərq vuran gilələrilə sanki gəlib-gedəni çağırır.
 
 Ancaq nahaqdır, çünki 10-15 metr hündürlüyündə ağac başından üzüm salxımlarını dərməyə hər adamda həvəs və hövsələ çatmır. Salxımlar budaqda o qədər qalır, qızarır ki, axırda payızda sərçə, qazalağa yem olur...
 
@@ -169,7 +169,7 @@ Sabahı gün Bərəlidən gətirilən keçəl uşağı atm tərkinə mindirib ap
 
 ### 2
 
-Bu hadisədən on il sonra kəndin həmin yerində, həmin çardağın qabağında keçmiş generalın atma oxşayan qaşqa bir kəhər dayandı. Üs tündəki atlı da düşüb Mürsəli axtardı. Mürsəl qocalmışdı. Çiyninə ağ kürk salıb qapıya çıxdı:
+Bu hadisədən on il sonra kəndin həmin yerində, həmin çardağın qabağında keçmiş generalın atma oxşayan qaşqa bir kəhər dayandı. Üstündəki atlı da düşüb Mürsəli axtardı. Mürsəl qocalmışdı. Çiyninə ağ kürk salıb qapıya çıxdı:
 
 – Mürsəl əmi, xoş gördük, məni tanıyırsanmı?
 

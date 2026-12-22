@@ -17,7 +17,7 @@ qadın məni heyrətə gətirdi. İlahi! İnsan insana necə
 oxşayarmış. Təkcə talecə yox, həm də görkəmcə. Gözü -
 mün önündə Turan Cavid idi ki, durmuşdu. Bu gözlə -
 nilməz mənzərə məni istər-istəməz bir anlığa Tür küs-
-tan dan Bakıya – Turan xanımla bir söhbətə qay tardı.
+tan dan Bakıya – Turan xanımla bir söhbətə qaytardı.
 ...Qışın şaxtalı vaxtlarıydı. Günlərin bir günü Cavid
 Əfəndinin gözünün nuru, bağrının parası Turan xanımla
 Cavidin ev-muzeyində söhbət edirdik. Söhbətin elə bir

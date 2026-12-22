@@ -1981,7 +1981,7 @@ Beləcə bitdi bizim müsahibəmiz.
 
 Ancaq deyim ki, onun "Dantenin yubileyi", "Ağ liman", "Şəhərin yay günləri" əsərlərini məmnuniyətlə xatırlasam da, bunlar hələ Anarın özü nağda dediyi böyük istedaddan xəbər vermir.
 
-Mən bir dəfə plenumlardan birindəki çıxışımda Ramiz Röv şənin şe'rlərini və Mövlud Süleymanlının "Dəyirman" və "Şeytan" əsərlərini kəskin tənqid etdim. Ancaq sonralar bu müəlliflərin əsərləri ilə daha yaxın tanışlıqdan sonra səhv etdiyimə görə xəcalət çəkdim. Ramiz Rövşənin təzəcə nəşr olunmuş şe'rlərini oxuyandan sonra bu piss mənə rahatlıq vermirdi. Oğlum yerində olsa da, ona zəng çaldım və haqsız tənqidimdən təəssüf etdiyimi boynuma aldım və üzr istədim.
+Mən bir dəfə plenumlardan birindəki çıxışımda Ramiz Rövşənin şe'rlərini və Mövlud Süleymanlının "Dəyirman" və "Şeytan" əsərlərini kəskin tənqid etdim. Ancaq sonralar bu müəlliflərin əsərləri ilə daha yaxın tanışlıqdan sonra səhv etdiyimə görə xəcalət çəkdim. Ramiz Rövşənin təzəcə nəşr olunmuş şe'rlərini oxuyandan sonra bu piss mənə rahatlıq vermirdi. Oğlum yerində olsa da, ona zəng çaldım və haqsız tənqidimdən təəssüf etdiyimi boynuma aldım və üzr istədim.
 
 Bir dəfə "Yazıçı" nəşriyatında söz düşəndə, Mövlud Süleymanlının çox dəyərli, özünəməxsus üslubu olan yazıçı kimi diqqətimi cəlb etdiyini söylədim. Əkrəm Əylisli sözümə kasib, gülə-gülə dedi:
 
@@ -3060,7 +3060,7 @@ Nəbi Xəzrinin bugünkü cəmiyyətdən narazılığı sadəcə, ötən cavanl�
 
 Bircə ondan razıyam ki,
 
-Özümdən narazıyam - məşhur misraları yaxşı səslənir, lakin bu şe'r Sokratın mə'lum kəlamını xatır ladır:
+Özümdən narazıyam - məşhur misraları yaxşı səslənir, lakin bu şe'r Sokratın mə'lum kəlamını xatırladır:
 
 "Bircə onu bilirəm ki,
 heç bir şey bilmirəm".

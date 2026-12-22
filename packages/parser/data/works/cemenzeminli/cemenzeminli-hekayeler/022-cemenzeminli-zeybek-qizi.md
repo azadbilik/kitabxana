@@ -95,7 +95,7 @@ Yunan nəfərlərinin silahlarını toplarkən ilk hücum edən zeybəyin üzün
 
 Birdən-birə dondu. Əvvəl gözlərinə inanmadı. Sonra “Zeybək qızı” deyə içini çəkdi və soyuq bir titrək vücuduna yayıldı.
 
-Midhəd əfəndi o axşamı anl aşılmaz bir nəşə içində keçirdi. İndiyə qədər gördükləri ona yuxu kimi gəlirdi. Təkrar-təkrar Süleymaniyyə və Boğaz içi mənzərəsini xəyalında ehya etdi, bu axşam gördüyü ilə müqayisə etdikdə şaşdı, qaldı.
+Midhəd əfəndi o axşamı anlaşılmaz bir nəşə içində keçirdi. İndiyə qədər gördükləri ona yuxu kimi gəlirdi. Təkrar-təkrar Süleymaniyyə və Boğaz içi mənzərəsini xəyalında ehya etdi, bu axşam gördüyü ilə müqayisə etdikdə şaşdı, qaldı.
 
 Dan yeri yavaş-yavaş söküldü. Günəşin ilk qızartısı Midhəd əfəndinin qaranlıq şübhələrini tənvir edə bilmədi.
 

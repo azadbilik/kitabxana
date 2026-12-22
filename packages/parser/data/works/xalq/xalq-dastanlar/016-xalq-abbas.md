@@ -190,7 +190,7 @@ Gülgəz xanım dedi:
 
 Kəniz dedi:
 
-– Gülgəz xanım, allah sənin üçün yetirib. O oğlan ki var, gö zəllikdə Yusifə bərabərdir, iyidlikdə Rüstəmi-Saniyə şikəstlik verir.
+– Gülgəz xanım, allah sənin üçün yetirib. O oğlan ki var, gözəllikdə Yusifə bərabərdir, iyidlikdə Rüstəmi-Saniyə şikəstlik verir.
 
 Gülgəz kənizə dedi:
 

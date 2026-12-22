@@ -19,7 +19,7 @@ status: DRAFT
 *ətəklərində mübarək bir ziya rətgah var. XX əsr dünya ədə biy -*
 *yatının ən böyük ya zıçılarından biri olan Çingiz Aytmatovun*
 *məzarını ziyarətə can atıram. O yerə can atıram ki, orda qanlı*
-*Sta lin rejiminin günahsız qurbanları içərisində Çingiz Aytma-*
+*Stalin rejiminin günahsız qurbanları içərisində Çingiz Aytma-*
 *tovun atası Terequl kişi də var. Çingiz Aytmatov öz vəsiyyətinə*
 *görə atası uyuyan yerdə torpağa tap şırılıb. Hələ ki, üstündə xatirə*
 *abidəsi ucal dılmayıb. Hələ ki, xatirə abidəsini qəbrinin üstündə*

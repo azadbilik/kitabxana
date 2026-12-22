@@ -702,7 +702,7 @@ status: DRAFT
 *Ağla, bülbül, ay yazıq bülbül, sənə xəzan yaraşır.*
 *Ağla, könlüm, ay yazıq könlüm, sənə hicran yaraşır.*
 
-*Ağcaq ız*
+*Ağcaqız*
 
 *Artıq yetər, yetər bu dərd, bu fəryad!*
 

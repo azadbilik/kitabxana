@@ -37,7 +37,7 @@ kişi çox idi və bu cəhət onların qadına münasibətini dəyişmirdi. Sad�
 
 Süleyman əmi uşaqları təzədən sillələdi və onlar yenidən zırıldaşdılar. Gülnar isə əl çəkmək bilmirdi:
 
-– Özü də ikisi birləşib onu yoldan çıxarırdı. Bəli, ikisi! Elə həmişə belə əlbir olublar. İşdi, əməlləri baş tutsaydı, za vallı Səlimin başına nə oyun açardılar? Onu balaca uşaq da aldada bilər.
+– Özü də ikisi birləşib onu yoldan çıxarırdı. Bəli, ikisi! Elə həmişə belə əlbir olublar. İşdi, əməlləri baş tutsaydı, zavallı Səlimin başına nə oyun açardılar? Onu balaca uşaq da aldada bilər.
 Bu dəfə Süleyman əmi Gülnara bir sillə çəkdi və qışqırdı.
 – Kəs səsini, ilan balası! Heç olmasa sənin abrın olsun. Sənin yaşıdların belə şeylərdən xəbərsiz olmalıdır!
 Gülnar acıqla çiyinlərini çəksə də, daha dinib danışmırdı. Əli ilə Əsəd Gülnara vurulan sillədən bir az sevinsələr də, çox keçməmiş özləri təzədən sillələndilər. Onlar hönkürüb ağladıqca gözucu Gülnara baxır və sanki demək istəyirdilər: “Bircə səbr elə, görərsən başına nə oyun açarıq”. Amma Gülnar heç kimdən qorxmur, heç nədən çəkinmirdi. O, iki ayağını bir başmağa dirəyib toyun tələsdirilməsini istədi və axırda əlacı kəsilmiş valideynlər Türkmənistandan qayıtmalarından bir ay keçməmiş toy eləməli oldular. “Toy etmək” ifadəsi çox təntənəli səslənir. İndiki ağır şəraitdə böyük şənliklərə imkan yox idi. Bir az aş bişirib qohum-əqrəbanı yığmaq və şəriətlə kəbin kəsdirmək lazım idi.

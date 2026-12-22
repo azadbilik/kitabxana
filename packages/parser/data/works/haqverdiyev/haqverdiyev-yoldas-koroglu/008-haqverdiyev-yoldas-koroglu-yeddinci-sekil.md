@@ -14,7 +14,7 @@ status: DRAFT
 *Kəndin kənarında qazma. Neçə nəfər hərbilər qazmada əyləşmişlər. Bir nəfər cavan*
 *komandan, telefon qulağında, əyləşmiş. Tək-tək atışma səsi gəlir.*
 
-Ko mandan (telefonla). Deyirsən üsyançıların hesabı gəldikcə azalır? Elə isə güllə atmayın. Məqsəd xalqı qırmaq deyil, üsyanı yatırıb üsyançıları ələ gətirməkdir.
+Komandan (telefonla). Deyirsən üsyançıların hesabı gəldikcə azalır? Elə isə güllə atmayın. Məqsəd xalqı qırmaq deyil, üsyanı yatırıb üsyançıları ələ gətirməkdir.
 
 **Rəhim** (toza bulanmış daxil olur). Yoldaş komandan, kəndimizin əhalisi, böyüklü-kiçikli, buradadırlar. Hamısı Şura yolunda ya qırılmağa, ya üsyanı yatırmağa and içmişlər.
 
@@ -60,7 +60,7 @@ Ko mandan (telefonla). Deyirsən üsyançıların hesabı gəldikcə azalır? El
 
 **Yaralı**. Evi yıxılsın Molla Vəlinin, Hacı Novruzun, Xədicə oğlu Məşədi Əhmədin, Kərbəlayı Allahverdinin. Camaatı başdan çıxarıb qırğına verən bu zalımlar oldular.
 
-Ko mandan. Hacı Bayram oralarda yox idi?
+Komandan. Hacı Bayram oralarda yox idi?
 
 Ya ralı. Yox, başına dönüm. Hacı Bayram heç yerdə görünmürdü.
 
@@ -124,7 +124,7 @@ yavuğa gəl.
 
 **Komandan**. Sizin işinizə hərbi məhkəmə baxıb, qərar çıxaracaq. Nə sözünüz var orada danışarsınız. Aparın bunları. (Əsirləri aparırlar.) Yoldaş Koroğlu, sağ ol. Sənin dəstən bu canavarları tutmaqda böyük fəaliyyət göstərdi.
 
-Ko roğlu. Bu yerdə müəllim Mirzə Həsənin qulluğu az deyil. Üsyan edən kəndlərin cavanlarının çox yarısını üsyandan qaytaran onun nəsihətləri oldu. Sağ olsun. Bundan sonra kənd cavanları arasında təbliğat aparıb, möhkəm komsomol dəstəsi düzəltmək vacibdir.
+Koroğlu. Bu yerdə müəllim Mirzə Həsənin qulluğu az deyil. Üsyan edən kəndlərin cavanlarının çox yarısını üsyandan qaytaran onun nəsihətləri oldu. Sağ olsun. Bundan sonra kənd cavanları arasında təbliğat aparıb, möhkəm komsomol dəstəsi düzəltmək vacibdir.
 
 **Komandan**. Hər kənddə məktəb açmaq lazımdır ki, kəndlilərin balaları oxuyub, gözüaçıq olsunlar və Molla Vəli kimi şeytanların dalınca getməsinlər.
 

@@ -322,7 +322,7 @@ Salam dedi:
 
 Məşriq kişinin gözü divardakı xalçaya sataşanda sifətində qəribə bir işıq oynadı. Bir kiçik oğluna, bir böyük oğluna, bir də onun toxuduğu xalçaya baxdı.
 
-– Bu, qardaşımın və bütün Şərqin mənə və azad vətənimə unudul maz hədiyyəsidir.
+– Bu, qardaşımın və bütün Şərqin mənə və azad vətənimə unudulmaz hədiyyəsidir.
 
 Salamın bu sözündən qocanın fərəhi qat-qat artdı. Özünü evindəki kimi rahat bildi. Ləbbeykdən soruşdu:
 

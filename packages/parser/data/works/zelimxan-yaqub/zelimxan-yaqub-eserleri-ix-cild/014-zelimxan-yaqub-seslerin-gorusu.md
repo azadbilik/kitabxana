@@ -46,10 +46,10 @@ Hər dəfə qənimim xaç olub, Allah!
 
 *Ananın səsi*
 Şəhid anası nalə çəkirdi. Oxşama deyə-deyə qol
-götü rüb oynayırdı. Oğul toyunda oynamaq arzusu gö -
+götürüb oynayırdı. Oğul toyunda oynamaq arzusu gö -
 zündə qaldığına görə son dəfə doyunca oynamaq, odunu
 söndürmək istəyirdi. Ancaq odu sönmürdü. Bayatı
-dilini, ağı dodağını yandırırdı. Ayağı yerdən üzül müşdü.
+dilini, ağı dodağını yandırırdı. Ayağı yerdən üzülmüşdü.
 Əllərini buludlara qaldırıb göylərdən imdad diləyirdi.
 Saçını süpürgə edib yollara sərirdi. Ona bax dıqca qanlı
 üzündən, yorğun baxışlarından bu fikirləri oxuyurdum:

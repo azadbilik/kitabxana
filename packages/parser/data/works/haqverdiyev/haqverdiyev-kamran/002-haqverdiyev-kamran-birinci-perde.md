@@ -88,7 +88,7 @@ Deyə hər kimsə bir övlad Məhəmməd, səlavat.
 
 ### İkinci bşəkil
 
-*Hacı Mirzə Əhməd ağa ağanın həyəti. Füqəra, əlil, şikəst kişilər və Qadı nlar*
+*Hacı Mirzə Əhməd ağa ağanın həyəti. Füqəra, əlil, şikəst kişilər və Qadınlar*
 *toplaşmışlar.*
 
 **Müctəhidinamili** (çıxır). Camaat, sakit olun! Nə qeylü-qaldır? Bura müctəhid qapısıdır, zənanahamam deyil. Səs-küy salıb ağanın istirahətini pozmayın.

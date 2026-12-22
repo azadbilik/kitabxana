@@ -45,7 +45,7 @@ hüququnu qızğın müdafiə edirik. Çünki, ədəbiyyatımızın vahid metodu
 
 (yalnız metodu) olan sosializm realizmi üslub rəngarəngliyini, yaradıcılıq
 
-istiqa mətinin, poe tik fərdiyyətlərin müxtəlifliyini əvvəlcədən müəyyən
+istiqa mətinin, poetik fərdiyyətlərin müxtəlifliyini əvvəlcədən müəyyən
 
 etmişdir. Fikrimizcə, bütün sovet poeziyası təcrübəsində və nəzəriyyə-
 
@@ -79,7 +79,7 @@ maya, bir sıra əsaslı nöqsanlardan təmizlənməsinə ehtiyacı vardır! Lak
 
 bununla belə, nə səbəbə Qor bunova “bizim ən sevimli üslubumuza” is-
 
-istehza edir? Onun fikrincə, Vurğunun poe tik yaradıcılığı üçün təmtəraq-
+istehza edir? Onun fikrincə, Vurğunun poetik yaradıcılığı üçün təmtəraq-
 
 lılıq səciyyəvidir. Əlbəttə, Qor bunova mənim yeganə oxucum olmuş
 

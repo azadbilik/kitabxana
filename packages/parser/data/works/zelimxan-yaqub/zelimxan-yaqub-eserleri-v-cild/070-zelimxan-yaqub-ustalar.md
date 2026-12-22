@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 *Özümə ev tikir, yuva qururam. Xeyli müddətdir ki,*
-*evimizdə ustalar işləyir. Hacı, Mu xtar, Şamil, Ağalar.*
+*evimizdə ustalar işləyir. Hacı, Muxtar, Şamil, Ağalar.*
 *Hansının adının birinci çəkilməyinə baxmayaraq, hər biri*
 *özlüyündə birinciliyə layiqdi. İstər sənətdə, qabiliyyət-də, istər*
 *adamlıqda, mərifətdə. Elə bil yüz ildi bir-birimizi tanıyırıq.*

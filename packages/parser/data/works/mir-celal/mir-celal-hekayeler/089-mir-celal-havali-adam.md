@@ -88,7 +88,7 @@ Havvanın rəngi qızarmışdı. Həyəcandan gözlərində qığılcımlar oyna
 
 Qonağın ehtiyatına qarşı Havva and-aman elədi.
 
-– Arxayın ol, bala, kim var, kim bilə. Ev bizim, sirr bizim. Söhbə tini elə, Fərmandan de!..
+– Arxayın ol, bala, kim var, kim bilə. Ev bizim, sirr bizim. Söhbətini elə, Fərmandan de!..
 
 Əsgər danışmaq istəyəndə Havvanın yadına nə düşdüsə soruşdu:
 

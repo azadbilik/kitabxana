@@ -385,7 +385,7 @@ Axırda əldən düşdü, bir çörəkxanaya girib xahiş elədi:
 
 Məsum kişi "Allah səndən razı olsun" deyib içəri girdi. Taxtın üstünə qalxıb palaz üstündə uzandı. Kişini o saat yuxu apardı.
 
-Çörəkçilər gecəni səhərə qədər işləyər, verilən unu çörək eləyib arabalara doldurmaymca rahat olmazdılar. Bu gün saat doqquzu vu randa işlər tamam qurtarmışdı. Süpürgəçi teşti yuyur, kürəni təmizləyir, aranı yığışdırırdı. Məsum kişi gözünü açanda ucaboy xamırgirin oturub çay içdiyini gördü, xamırgir soruşdu:
+Çörəkçilər gecəni səhərə qədər işləyər, verilən unu çörək eləyib arabalara doldurmaymca rahat olmazdılar. Bu gün saat doqquzu vuranda işlər tamam qurtarmışdı. Süpürgəçi teşti yuyur, kürəni təmizləyir, aranı yığışdırırdı. Məsum kişi gözünü açanda ucaboy xamırgirin oturub çay içdiyini gördü, xamırgir soruşdu:
 
 – Yəqin, taqqataqdan yatmadınız, hə?
 

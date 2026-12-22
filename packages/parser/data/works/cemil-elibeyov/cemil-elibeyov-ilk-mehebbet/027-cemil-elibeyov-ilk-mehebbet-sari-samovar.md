@@ -55,7 +55,7 @@ Bir neçə gün qaraçı qızının mülahizələri mənə havadarlıq elədi v�
 
 İştirak eləyə bilmədiyim dərslər üzrə məsləhət almalı olurdum. Müəllimlərin əksəriyyəti onun fənnini yaxşı oxuyan tələbəni mənə təhkim etmişdi. Bunların hamısı qızdı. Bir-birilərinə oxşayırdılar. Ocaq daşı kimi qapqara, cüllüt kimi qərarsız, ancaq səliqəli geyimləri ilə özlərini gözə soxmaqdan çox uzaq olan bu qızlar müəllimlərdən xahiş eləmişdilər ki, məktəbdə ləngiyəcəkləri barədə analarına xəbər versinlər. Onlardan biri kənddən gəlmişdi, yataqxanada qalırdı. O, nisbətən sərbəst idi və mənə daha çox isinişmişdi. Sinif soyuq olanda məni yataqxanaya aparır, otaq yoldaşlarından icazə istəyib, orada məşğul olurdu.
 
-Anam da iş qaydalarıma alışmışdı. Xoruzun üçüncü bənində məni oyadacaqdı. Çox yatağan idim. O illər ərzində bir gün doyunca yata biləcəyimi bəlkə də, hər şeydən çox arzula yırdım. Ancaq səhərdən oturub dərslərə hazırlaşdığım vaxtlar da az olmurdu.
+Anam da iş qaydalarıma alışmışdı. Xoruzun üçüncü bənində məni oyadacaqdı. Çox yatağan idim. O illər ərzində bir gün doyunca yata biləcəyimi bəlkə də, hər şeydən çox arzulayırdım. Ancaq səhərdən oturub dərslərə hazırlaşdığım vaxtlar da az olmurdu.
 
 İkigözlü otağımız vardı. İri gözündə hamımız oturub-durur, yatanda mən kiçik gözdə taxtın üstünə adlayırdım. Çırağın piltəsini aşağı çəkir, kiçik işıq haləsi ilə kifayətlənməli olurdum. Neft sultanı olduğum çağları xatırlayanda, hərdən özümü qınayırdım: orada qalıb işləsəydim, indi heç olmasa, işıq sarıdan korluq çəkməzdim.
 

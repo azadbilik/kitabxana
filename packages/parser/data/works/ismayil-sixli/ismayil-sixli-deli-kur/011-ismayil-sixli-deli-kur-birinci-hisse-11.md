@@ -12,7 +12,7 @@ order: 11
 sourceNote: 'https://www.kitabxana.net/files/books/file/1281261634.pdf#page=7'
 status: DRAFT
 ---
-Salatın bütün gecəni narahat yatdığından, yalnız səhərə yaxın şirin yuxuya getdi. Xoruzlar banladı, toyuqlar tardan töküldü, qapılarda mal-qara mələşməyə başladı, ancaq o oyanmadı. Həmişə dan yerinə səda düşəndə ayaq üstündə olub qapı-bacada hərlənən qız, yatıb yuxuya qaldı. Çardağın bacasından süzülüb, üzünə düşən işıq da onu oyada bilmədi. Bacısını birinci dəfə belə yorğun görən Şamxal daya nıb qıza xeyli tamaşa etdi. Salatın yorğanı üstünə çəkib paltarlı yatmışdı. Saçları yastığa dağılmışdı.
+Salatın bütün gecəni narahat yatdığından, yalnız səhərə yaxın şirin yuxuya getdi. Xoruzlar banladı, toyuqlar tardan töküldü, qapılarda mal-qara mələşməyə başladı, ancaq o oyanmadı. Həmişə dan yerinə səda düşəndə ayaq üstündə olub qapı-bacada hərlənən qız, yatıb yuxuya qaldı. Çardağın bacasından süzülüb, üzünə düşən işıq da onu oyada bilmədi. Bacısını birinci dəfə belə yorğun görən Şamxal dayanıb qıza xeyli tamaşa etdi. Salatın yorğanı üstünə çəkib paltarlı yatmışdı. Saçları yastığa dağılmışdı.
 
 – Qalx, çaydan-çörəkdən hazırla.
 

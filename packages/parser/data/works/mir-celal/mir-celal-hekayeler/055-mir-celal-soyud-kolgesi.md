@@ -52,7 +52,7 @@ Salman kişi bu üzə döndü:
 
 – Bu ağacı əkəni deyirəm ey, deyirəm tünbətün oğlu zəhmət çəkib əkirsən , meyvə ağacı əksənə, bir tut ağacı, ya armud ağacı əksəydin, əlin topal olmazdı ki...
 
-Şəhərlinin sözü Salman əmini bərk tutdu. Kişi heç bir cavab verməy ib , başını aşağı saldı, qayıdıb dəyəsinə gəldi.
+Şəhərlinin sözü Salman əmini bərk tutdu. Kişi heç bir cavab verməyib , başını aşağı saldı, qayıdıb dəyəsinə gəldi.
 
 Üçüncü gün kölgəlikdə bir kəl arabası əyləndi. Arabaçı əlində bıçaq, söyüd ağacına dırmandı.
 

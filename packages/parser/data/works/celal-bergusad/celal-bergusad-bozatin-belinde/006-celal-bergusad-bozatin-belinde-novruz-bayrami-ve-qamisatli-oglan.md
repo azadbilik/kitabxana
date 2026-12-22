@@ -63,7 +63,7 @@ Azuqəni demirəm.
 
 – Bəs nəyi deyirsən?
 
-– Qonşumuz Xanalının qızı Həcər bayaq bizə pay gətirmişdi. Qız gedəndən sonra qalmışam məəttəl, bilmirəm qaba nə qoyum. Bayaq da Həcərin anası Ballı Nəbiyə bir xoruz verib. Hələ iki arşın da qanovuz qoyub Səkinənin torbasına. Məhərrəmin də ,Mehdinin də ciblərini doldurub qoz-fındıqla. Bəs biz? Heç bir şeyə gümanım gəlmir. Alo demisinə tənbəki basıb cibindən çaxmaq daşı və qov çıxartdı. Qovu çaxmaq daşının üstünə qoyub toq qasından asılmış uzun satılı bircə dəfə daşa çaldı. Qığılcımlar qovu közərtdi. Qovdan xoş ətir gəldi. Çox keçmədən deminin tüstüsü saqqıza dönmüş qurumların asım-asım olduğu bacaya sarı süründü.
+– Qonşumuz Xanalının qızı Həcər bayaq bizə pay gətirmişdi. Qız gedəndən sonra qalmışam məəttəl, bilmirəm qaba nə qoyum. Bayaq da Həcərin anası Ballı Nəbiyə bir xoruz verib. Hələ iki arşın da qanovuz qoyub Səkinənin torbasına. Məhərrəmin də ,Mehdinin də ciblərini doldurub qoz-fındıqla. Bəs biz? Heç bir şeyə gümanım gəlmir. Alo demisinə tənbəki basıb cibindən çaxmaq daşı və qov çıxartdı. Qovu çaxmaq daşının üstünə qoyub toqqasından asılmış uzun satılı bircə dəfə daşa çaldı. Qığılcımlar qovu közərtdi. Qovdan xoş ətir gəldi. Çox keçmədən deminin tüstüsü saqqıza dönmüş qurumların asım-asım olduğu bacaya sarı süründü.
 
 – Niyə dinmirsən, a kişi?
 

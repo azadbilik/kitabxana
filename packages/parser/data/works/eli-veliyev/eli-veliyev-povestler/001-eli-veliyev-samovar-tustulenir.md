@@ -1618,7 +1618,7 @@ Gah Tavata baxdım, gah Qaratoqoyo, 1919-cu ildə təpənin böyründəki qırm�
 
 Atlar tərpəndi. Fikrim sürətlə işləyirdi. Əmimlə arvadı xəyalımdan ayrılmır, hey bizə baxıb gülürdülər: “Yay girəndən payız çıxana qədər qocaları Şuşa qalasına göndərəcəyəm... Bəlkə bir yerdə köçdük... Onlar bizsiz darıxarlar. Biz onlarsız nigaran qalarıq... Heç bilmirəm Gülablıda necə dayanacağıq... Yaxşı ki, yaxındır”.
 
-Novruzluya yaxınlaşanda atlar sağa buruldu. Altdan yuxarı getdi Gün əyiləndə dağlar döşündəki yaraşıqlı kəndə girdik. Evində olacaq ğımız dul arvad bizi qarşıladı. Kömək eləyib çamadanlarımızı mənzi limizə apardı.
+Novruzluya yaxınlaşanda atlar sağa buruldu. Altdan yuxarı getdi Gün əyiləndə dağlar döşündəki yaraşıqlı kəndə girdik. Evində olacaq ğımız dul arvad bizi qarşıladı. Kömək eləyib çamadanlarımızı mənzilimizə apardı.
 
 Adətən, bu yerlərə “Abdal Gülablı” deyirlər. Kəndə çatanda iri b dərə görünür. Sağında Abdal, solunda Gülablı yerləşir. Kəndləri bir birindən cəmi bir dərə ayırdığına baxmayaraq, əsla oxşarları yoxdu.
 

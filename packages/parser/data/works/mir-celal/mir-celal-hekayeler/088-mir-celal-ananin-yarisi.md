@@ -222,7 +222,7 @@ Tutu uçunub oturur.
 
 – Harada, a qız, Mehrab nə vaxt nişan aldı. Necə olub? Danışsana! Məsmə qəzetin bir yerini oxuyur:
 
-– "Düşmənin iki atəş nöqtəsi, əsgərlərimizi irəli getm əyə qoy murdu. İgid neft fəhləsi Mehrab Əmirov cəld ağacın başına dırmaşdı. Oradan sərrast güllə ilə düşmən pulemyotçularını dənlədi. Yol açılan kimi, əsgərlərimiz yeriyib, qabaqdakı kəndi tutdular. Sovet hökuməti Mehrabın igidliyini yüksək mükafatla qeyd etdi..."
+– "Düşmənin iki atəş nöqtəsi, əsgərlərimizi irəli getməyə qoy murdu. İgid neft fəhləsi Mehrab Əmirov cəld ağacın başına dırmaşdı. Oradan sərrast güllə ilə düşmən pulemyotçularını dənlədi. Yol açılan kimi, əsgərlərimiz yeriyib, qabaqdakı kəndi tutdular. Sovet hökuməti Mehrabın igidliyini yüksək mükafatla qeyd etdi..."
 
 Tutu ayağa durur, qəzeti alıb bağrına basır. "Can, Mehrab bala!" Sonra Məsməyə tərəf dönür: "Təki o sağ olsun, o irəli getsin. Mən ötüşərəm".
 

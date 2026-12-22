@@ -31,7 +31,7 @@ Qahirədən gəlmiş qız - Ayişə Əbdürrəhman mənəvi silaha sarılan müa
 
 Ayişənin tələbələri ondan nə öyrənirlər?
 
-Sxolastik ədəbiyyatın, qəzəl, qəsidənin, dini kitabların ruh və ehkammımı? Yox! Ayişə ərəb gənclərinə mənəvi mübarizə öyrədir. Bədii sözü gülləyə bərabər tutmağı öyrədir. Ədəbiyyatda xalq həyatı və səa dətini tərənnüm edən güclü mahnılar aramağı öyrədir. Ayişə dənizləri, dağları keçərək, buraya da həmin məqsədlə gəlmişdir ki, öyrənib görsün dünyanın qələm sahibləri bəşəriyyətin səadəti, gələcəyi yolunda necə əl-ələ verib, sıx sıralarda vuruşurlar. Bombalar üzərində kitabın, güllə üzərində həqiqi sözün qələbəsini təmin etmək yolunda Ayişə də nümayəndə yoldaşları kimi səylə çalışır.
+Sxolastik ədəbiyyatın, qəzəl, qəsidənin, dini kitabların ruh və ehkammımı? Yox! Ayişə ərəb gənclərinə mənəvi mübarizə öyrədir. Bədii sözü gülləyə bərabər tutmağı öyrədir. Ədəbiyyatda xalq həyatı və səadətini tərənnüm edən güclü mahnılar aramağı öyrədir. Ayişə dənizləri, dağları keçərək, buraya da həmin məqsədlə gəlmişdir ki, öyrənib görsün dünyanın qələm sahibləri bəşəriyyətin səadəti, gələcəyi yolunda necə əl-ələ verib, sıx sıralarda vuruşurlar. Bombalar üzərində kitabın, güllə üzərində həqiqi sözün qələbəsini təmin etmək yolunda Ayişə də nümayəndə yoldaşları kimi səylə çalışır.
 
 Ayişə konfransın fəal nümayəndələrindəndir. Müzakirə olunan məsələlər onu çox maraqlandırır, həyəcanlandırır.
 

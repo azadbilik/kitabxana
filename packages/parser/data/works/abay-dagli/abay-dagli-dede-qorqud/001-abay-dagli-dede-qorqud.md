@@ -533,7 +533,7 @@ DƏDƏ QORQUD: Belə bir ad nə çay bildirir, nə də hər hansı bir obanı. A
 
 BAYANDUR XAN: A!.. Baxınız!.. Ararat bi bizim Ağrı dağ imiş. Deməli düşmənin dilini ni də anlamaq gərək...
 
-1-ci VƏZİR: Ağrı dağını, əlbəttə, biz də bilirik. Hətta keçən il oraya əsgər sövq edərkən uzun bir nitq söyləmiş və demişdim ki: Ağrının tək zirvəsinə heç bir düş mən qarğası qona bilməz. O tək zirvəyə yal nız türk qartalı qonar.
+1-ci VƏZİR: Ağrı dağını, əlbəttə, biz də bilirik. Hətta keçən il oraya əsgər sövq edərkən uzun bir nitq söyləmiş və demişdim ki: Ağrının tək zirvəsinə heç bir düş mən qarğası qona bilməz. O tək zirvəyə yalnız türk qartalı qonar.
 
 DƏDƏ QORQUD: (Bayandur xana). İzniniz lə.
 

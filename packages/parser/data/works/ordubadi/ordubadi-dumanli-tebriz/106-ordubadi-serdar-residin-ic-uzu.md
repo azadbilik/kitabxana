@@ -319,7 +319,7 @@ Hamı bir səslə:
 
 oko
 
-İclasdan çıxıb evə gəldim. Gecə saat bir idi. İclasımız yenə de İmam Hüseyn təziyəsi pərdəsi altında keçmişdi. Bunu Nina da bi lirdi, buna görə də o məni görən kimi:
+İclasdan çıxıb evə gəldim. Gecə saat bir idi. İclasımız yenə de İmam Hüseyn təziyəsi pərdəsi altında keçmişdi. Bunu Nina da bilirdi, buna görə də o məni görən kimi:
 
 – Deyəsən, bu gecəki İmam Hüseyn təziyəsi çox rövnəqli keçmişdir, rəngin qızarmışdır, çox ağlayan adama bənzəyirsən? – deyə soruşdu.
 

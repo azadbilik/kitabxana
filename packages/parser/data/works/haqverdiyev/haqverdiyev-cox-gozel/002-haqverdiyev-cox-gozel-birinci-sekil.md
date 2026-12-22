@@ -56,7 +56,7 @@ status: DRAFT
 
 *Uşaqlar gedib yerlərində dayanırlar. Şeypur, baraban səsi eşidilir.*
 
-Mü əllim (şagirdlərə). Nizam!
+Müəllim (şagirdlərə). Nizam!
 
 *Uşaqlar düzülürlər. Bir dəstə məktəb uşağı, qabaqlarında müəllim Mirzə Heydər,*
 *daxil olurlar. İki dəstə bir-birinə qarışırlar. Müəllimlər görüşüb əl tutuşurlar.*

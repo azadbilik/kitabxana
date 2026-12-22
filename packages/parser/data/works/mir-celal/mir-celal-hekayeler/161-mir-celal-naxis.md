@@ -99,7 +99,7 @@ Nədimə istədi, başına gələni danışsın. Sonra fikirləşdi ki, buna niy
 
 – Hanı müdir?..
 
-May ayından beşcə gün ötmüş olsa da yayın ən isti havalarını andıran bir bürkü var idi. Deyəsən, gün günorta yerində, özü də məhz bu şəhərin lap üstündə dayanıb gücünü göstərmək, od ələmək, adamları kölgəliklərə qovmaq istəyirdi. Adamlar isə məşğul idilər. Elə bərk məş ğul idilər, sanki istidən xəbər tutmurdular...
+May ayından beşcə gün ötmüş olsa da yayın ən isti havalarını andıran bir bürkü var idi. Deyəsən, gün günorta yerində, özü də məhz bu şəhərin lap üstündə dayanıb gücünü göstərmək, od ələmək, adamları kölgəliklərə qovmaq istəyirdi. Adamlar isə məşğul idilər. Elə bərk məşğul idilər, sanki istidən xəbər tutmurdular...
 
 Həmkarlar ittifaqı binasının birinci mərtəbəsindəki çilçıraqlı, şəkilli, fərş döşənmiş salon ağzınacan adamla dolu idi. Gözlər tribunaya dikilmişdi. Müəllimlərin, direktorların, ustalarm biri düşüb, biri çıxırdı. Məktəblərin politexnikləşdirilməsi haqqındakı tədbirlər müzakirə olunurdu. Mərkəzi təşkilatlar hər rayonun neçə illik planını, təhkim olunduğu istehsalat yerini, uşaqların sayını, işin həcmini, peşəsini, vaxtını bilmək istəyirdilər. Özü də təcili bilmək istəyirdilər. Məktəb həyatım yenidən quran bu tədbirlə məşğul olmayan maarifçi yox idi.
 

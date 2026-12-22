@@ -92,7 +92,7 @@ Qadın fikrə getdi, həmin kəndi bu vaxta qədər nə üçün tanımadığına
 
 Qadın daha nə isə demək istəyirdi ki, qatarın uzun fiti ətrafa yayılıb, uzaqlarda əks-səda verdi. Qatar dayanırdı. Vaqon xidmətçisi kupedən çıxdı. Mən pərdəni aralayıb bayıra baxdım. Qaranlıqda sayrışan lampaların işığı relslərin üzərinə düşmüşdü. Bir qədər kənarda yük qatarı görünürdü. Bir əlində çəkic, o biri əlində fanar tutmuş yol gözətçisi qatar boru yavaş-yavaş addımlayır, vaqonların təkərləri yanında ayaq saxlayıb çəkiclə nəyi isə döyəcləyir, yenə yoluna davam edirdi. Qatarın ortasına qoşulmuş tək sərnişin vaqonunun pəncərələrindən solğun işıq gəlirdi.
 
-Yola düşdük. Mən pərdəni çəkib, qapını bağladım, paltomu, şlyapamı çıxarıb yenə pəncərə qarşısında durdum. Qapı arxasından ayaq səsləri eş idildi. Sonra kim isə dəstəyi oynatdı.
+Yola düşdük. Mən pərdəni çəkib, qapını bağladım, paltomu, şlyapamı çıxarıb yenə pəncərə qarşısında durdum. Qapı arxasından ayaq səsləri eşidildi. Sonra kim isə dəstəyi oynatdı.
 
 – Buyurun, buyurun, - dedim və həmin anda da qapını bağladığımı xatırlayıb, cəld ayağa qalxdım...
 

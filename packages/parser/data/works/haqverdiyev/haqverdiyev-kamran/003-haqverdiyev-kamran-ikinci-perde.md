@@ -473,7 +473,7 @@ Gö vhərtac. Bunlar kimin üçündür?
 
 **Bibixatun**. Belə sənin üçün!
 
-Göv hərtac. Ağam alıbdır?
+Gövhərtac. Ağam alıbdır?
 
 **Bibixatun**. Bəs kim alacaqdır?! Bir otur, qızım. Bu gərdənbəndi boynuna keçirt. Bəh, bəh, nə gözəldir! Bu gülü də döşünə tax. Bu sırğaları da gətir qulaqlarına taxım. Bu üzükləri də barmağına tax. Afərin, qızım. İndi hər kəs səni görsə deyər, bu, mələkdir, göydən enib. Mən sənin ananam, səni bu mərtəbədə gözəl bilmirdim. Bilirsənmi, qızım, bu nədir? Bu, nişandır, Xudayar xan gətiribdir. Atan səni Xudayar xanın oğluna verir. Gör sənə nə böyük bəxt açılır. (Gövhərtac söz deməyərək anasının döşünə qısılıb ağlayır.) Ağla, qızım, elə belə olar. Atam məni sənin atana verəndə, mən də bir gün ağladım.
 

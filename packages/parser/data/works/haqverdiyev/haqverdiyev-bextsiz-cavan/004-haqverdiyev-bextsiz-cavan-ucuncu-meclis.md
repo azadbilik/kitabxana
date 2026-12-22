@@ -24,7 +24,7 @@ status: DRAFT
 
 **Mehrixanım**. Dahı niyə darılırsan? Bircə qardaşın oğlu var. Belə şeyləri sən ona niyə çox görürsən?
 
-**Hacı Səmədağa**. Yox, vallah, çox görmürəm. Fərha dın adı gələndə və gələn yerdə mən canımdan keçərəm. Ancaq dediyim odur ki, bir belə şeylər nəyə lazımdır? Beş put şirni də kifayət edərdi, xələtin də yarısı.
+**Hacı Səmədağa**. Yox, vallah, çox görmürəm. Fərhadın adı gələndə və gələn yerdə mən canımdan keçərəm. Ancaq dediyim odur ki, bir belə şeylər nəyə lazımdır? Beş put şirni də kifayət edərdi, xələtin də yarısı.
 
 **Mirzə Qoşunəli**.. Nə sözdür! Fərhadın bu dünyada səndən savayı kimi var? Allah sənin oğlunu saxlasın, sən həmişə onun xoşbəxt olmağına çalışıbsan.
 

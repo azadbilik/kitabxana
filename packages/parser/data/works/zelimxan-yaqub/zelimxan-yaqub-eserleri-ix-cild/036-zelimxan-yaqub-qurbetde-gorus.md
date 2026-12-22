@@ -16,7 +16,7 @@ status: DRAFT
 tanın Çu vilayətinə görüşlərə dəvət etmişdilər. XX əsrin
 30-50-ci illərində Azərbaycanın və Gürcüstanın müx -
 təlif yerlərindən sürgün olunan soydaşlarımız, əsasən,
-o yerlərdə məskən salmışdılar. Tale belə gə tirdi ki, sür -
+o yerlərdə məskən salmışdılar. Tale belə gətirdi ki, sür -
 gündə olan əzizlərimizlə aradan 18 il keçəndən sonra
 yenidən görüşməli oldum. Bu dəfə Qırğızıstanın qəsəbə
 və kəndlərində.

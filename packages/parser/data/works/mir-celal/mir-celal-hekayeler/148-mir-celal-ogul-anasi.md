@@ -125,7 +125,7 @@ Bəndalı qəfəsdən çıxmış aslan kimi, cəld balaca açıq həyətdə bir 
 
 Həyət möhrədən hörülmüş hasar içində idi, hasarın dibi ilə boyaboy ağaclar, nar, gilənar, gül kolları var idi. Ancaq küçə dar, həm də uzun idi. Küçə boyu yerimək olmazdı, görən olardı. Dönmək, hökmən kənara burulmaq, döngələrdən yerimək lazım idi.
 
-Bəndalı sabahkı marşrutunu xəyalında düşünürdü, ancaq anasına heç nə demirdi. Məsmə isə heç bir şey bilmirdi. O, güman edirdi ki, Bəndalı qalacaqdır, çox qalacaqdır. Çünki çoxdan evdən ayrılıb, onu xəlvəti, sandığın içində, pərdənin dalında aylarla saxlamaq olar. Evdir, qa pısı, açarı. Kimin nə borcuna, Allah eləməmiş, dili qurusun, çuğul olmasa, kim biləcək. Bu qorxulu vaxtda Bəndalının qaladan, şəhərdən bura gəldiyini kim düşünər, kim ağlına gətirər?
+Bəndalı sabahkı marşrutunu xəyalında düşünürdü, ancaq anasına heç nə demirdi. Məsmə isə heç bir şey bilmirdi. O, güman edirdi ki, Bəndalı qalacaqdır, çox qalacaqdır. Çünki çoxdan evdən ayrılıb, onu xəlvəti, sandığın içində, pərdənin dalında aylarla saxlamaq olar. Evdir, qapısı, açarı. Kimin nə borcuna, Allah eləməmiş, dili qurusun, çuğul olmasa, kim biləcək. Bu qorxulu vaxtda Bəndalının qaladan, şəhərdən bura gəldiyini kim düşünər, kim ağlına gətirər?
 
 – Şaraq, şaraq! Şarraraq!..
 

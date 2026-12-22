@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 *Özümdən xəbərsiz bir qara pal tarlı*
-*qa dının yanında ürəkdən şaqqanaq*
+*qadının yanında ürəkdən şaqqanaq*
 *çəkib güldüm. Sonra dan biləndə ki,*
 *bu dərdli ana şə hid anasıdır, xəcalət*
 *təri mə ni bas dı, ölüb yerə keçdim.*

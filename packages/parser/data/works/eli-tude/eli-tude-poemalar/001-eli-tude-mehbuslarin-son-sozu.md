@@ -551,7 +551,7 @@ Deyir mən gedirəm. Bu ana torpaq
 Nəsildən-nəsilə qalacaq ancaq.
 İstər bahar ola, istər qış ola,
 Qoymayın Təbrizi düşmənlər ala!
-O ölür... Hamını yand ırıb-yaxır,
+O ölür... Hamını yandırıb-yaxır,
 Təbrizin üstündə bir ulduz axır.
 Səttarxan hiddətlə danışır yenə,
 Yox! Yox! Öz içindən alışır yenə.

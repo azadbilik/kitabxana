@@ -1384,7 +1384,7 @@ Fərid təəccübləndi:
 
 Fəridin matı-qutu qurudu.
 
-– Sən ağlını çaşıbsan-nədi? – Dili-dodağı təpimiş halda pı çıldadı. – Bu vəsaiti adamlar öz ailəsinin öynəsindən kə - sib, qara gün üçün qəpik-qəpik yığdığı xərclikdən ayırıb, şə - hidlərin ailələrinə yardım, yaralıların müalicəsinə kömək üçün veriblər. Müqəddəs əmanətə tamah salmağı özünə necə rə va bilirsən?
+– Sən ağlını çaşıbsan-nədi? – Dili-dodağı təpimiş halda pıçıldadı. – Bu vəsaiti adamlar öz ailəsinin öynəsindən kə - sib, qara gün üçün qəpik-qəpik yığdığı xərclikdən ayırıb, şə - hidlərin ailələrinə yardım, yaralıların müalicəsinə kömək üçün veriblər. Müqəddəs əmanətə tamah salmağı özünə necə rə va bilirsən?
 
 Əfsun bic-bic irişdi.
 

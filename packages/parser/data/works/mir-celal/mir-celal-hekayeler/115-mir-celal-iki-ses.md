@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Pəncərəmdən bir məktub atdılar. Oğlum yazırdı, Qafqaz cəbhəsindən yazırdı. Məktub karandaş ilə tələsik və qısa yazılmışdı. Əsgərin iri və möhkəm barmaqları, əsəbi hərəkətləri sətirlərdən hiss olunurdu. O, məktubunda heç bir yeni mətləb yazmamışdı, mənə deməli, sevindirməli bir xəbər yox idi. Salam göndərir, salamatlığını xəbər verirdi. Mən üç sətirdən ibarət olan oğul məktubunu əsgər məktubu kimi oxudum. Onun müəllifini, bu saat Qafqaz dağlarında düşmənə sinə gərib, bəla sellərinin qabağını kəsmək istəyən igid əsgəri gözümlə gördüm. O, irəli baxır, hətta atasının gəldiyini eşitsə də dönmür, bütün vücudu, diqqət və duyğuları irəlidə, canavar kimi qabağa soxulmaq istəyən faşist avtomatçılarının yerişi, hərəkətindədir. O, güllələrinə qənaət edir. Nişanını bəlləməmiş atmır, çayı bəri keçən, kolluqlarda qurdalanan düşmən nəfərlərini bir-bir şikar kimi dənləyir.
 
-Bu xəyal da olsa, oğlum ilə yaşadığım bu mənzərə mənə dərin, mənəvi bir təskinlik oldu. Başıuca bir ata iftixarı ilə sinəm qalxdı, ürə yim döyündü.
+Bu xəyal da olsa, oğlum ilə yaşadığım bu mənzərə mənə dərin, mənəvi bir təskinlik oldu. Başıuca bir ata iftixarı ilə sinəm qalxdı, ürəyim döyündü.
 
 Qalxıb oğlumun otağına keçdim. O həmişə burada dərs hazırlayır, yoldaşlarını başına yığıb əyləşirdi. Bu, onun tələbə kitablarıdır. Bu, komsomol geyimi, bunlar onun yoldaşları ilə xatirə şəkilləri, bu da sədəflənmiş tarıdır.
 

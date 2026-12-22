@@ -18,7 +18,7 @@ Zavodun meydan kimi böyük, bağ kimi hasarlı həyətinə minlərlə adam dolm
 
 Fəhlələr Baş Sovetə deputatlığa namizədlər göstərirdilər. Hamımn dilində, hamının qəlbində partiya və hökumət rəhbərlərinin adı gəzirdi.
 
-Tribunada adi bir işçinin, mühəndis müavini Barxudarın da adını çəkirdilər. Onun xalqa, vətənə sədaqətindən, məslək eşqindən, təmizli yindən, işə can yandırmasından danışırdılar.
+Tribunada adi bir işçinin, mühəndis müavini Barxudarın da adını çəkirdilər. Onun xalqa, vətənə sədaqətindən, məslək eşqindən, təmizliyindən, işə can yandırmasından danışırdılar.
 
 Barxudar özü iclasda yox idi. Vacib iş üçün Tbilisiyə göndərilmişdi. Qayıdan gün öz adını ümumi iclasın qətnaməsində oxuyanda sevincindən, heyrətindən və ya iftixarındanmı, nədənsə, rəngi qızardı.
 

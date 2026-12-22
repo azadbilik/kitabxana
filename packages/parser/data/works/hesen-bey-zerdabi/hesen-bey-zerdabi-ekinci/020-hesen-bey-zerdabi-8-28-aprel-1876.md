@@ -183,7 +183,7 @@ Bizim rus dövləti bir komis[siya] tə’yin edib ki, Türküstana gedən yolla
 
 <sup>3</sup> Gözəl üzə aşiq olmayanların hamısına bir çul və bir yügən lazımdır. Hər kimin başında yar eşqi olmasa, onun üçün noxta, palan gətir.
 
-<sup>4</sup> Ruhun qidası həqq badəsi olar. O öz ətri və rəngi ilə gülə oxşayar. Dadı ata nəsi həti kimi acı olsa da, özü faydalıdır. O batil edən yanında yalan, ağıllı adam yanında həqdir.
+<sup>4</sup> Ruhun qidası həqq badəsi olar. O öz ətri və rəngi ilə gülə oxşayar. Dadı ata nəsihəti kimi acı olsa da, özü faydalıdır. O batil edən yanında yalan, ağıllı adam yanında həqdir.
 
 <sup>5</sup> O qulağının dibindəki zülf deyildir, gecə və gündüzdür. Və o şam ağacı kimi hündür deyil, xurma ağacıdır.
 

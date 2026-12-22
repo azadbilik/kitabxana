@@ -164,7 +164,7 @@ Ze ynal. Məni dünya tanıyır. Sözü bir çin söyləyərəm. Su yerinə qan 
 
 *Bu aralıq Aydəmir əlində tüfəng, çiynində patrondaş olaraq gəlir. Gözləri*
 *ilə bir şey axtarırmış kimi, baxınaraq içəri girir. Aslanbəy,*
-*Valent inov, Dmi tri çıxırlar.*
+*Valentinov, Dmitri çıxırlar.*
 
 **Aslanbəy**. Odur, tək özüdür. Yoldaşları gəlməmiş.
 
@@ -766,7 +766,7 @@ Eybi yoxdur. Dünyanın işləri belə gəlib, belə də gedəcəkdir.
 
 **İncə**. Gedirəm. (Ağlayır.)
 
-Dursu nla Daşdəmir əlində tüfəng hərəsi bir tərəfdən girirlər.
+Dursunla Daşdəmir əlində tüfəng hərəsi bir tərəfdən girirlər.
 
 **Dursun**. Səlim qızı, bildirçinlər səhər günəş doğarkən, axşam günəş batarkən oxuyurlar. Bizim X o ruz günortadan banlayır.
 

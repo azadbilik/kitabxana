@@ -228,7 +228,7 @@ istəyərsn. Arıq kişi ləzzət içində gülümsədi, gülüşü gözlərinin
 
 -Gəl bura, it q yığan kimi sən də pul
 
-yığı rsan...elə.- Aped vərəqin bizə sarı - Sən də gəl!
+yığırsan...elə.- Aped vərəqin bizə sarı - Sən də gəl!
 
 Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, də
 

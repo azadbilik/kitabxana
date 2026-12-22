@@ -93,7 +93,7 @@ Zarafat. gülüş öz musiqi səsləri yataqxananın açıq pəncərələrindən
 
 Qədəhlər boşaldı.
 
-—Bura bax, bəs sənin qədəhin niyə yarımçıq qaldı? —deyə Tarçalan oğlan, onunla üzbəüz əyləşmiş gürcü dostuna sataşdı dı, —deyəsən, professordan beş qiymət almadığına görə sağlı ğına da ürəklə içmirsən?
+—Bura bax, bəs sənin qədəhin niyə yarımçıq qaldı? —deyə Tarçalan oğlan, onunla üzbəüz əyləşmiş gürcü dostuna sataşdı dı, —deyəsən, professordan beş qiymət almadığına görə sağlığına da ürəklə içmirsən?
 
 Məclis qızışdıqca səs-küy çoxalırdı.
 

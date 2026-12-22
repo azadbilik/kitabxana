@@ -180,7 +180,7 @@ Adaş müəllim meydanın aşağısından dolanıb, dənizə doğru üz tutdu. �
 
 Sahil işıqları dənizqırağı xiyabanı sönükcə işardırdı. Ləpədöyəndə, cavanca söyüdün altında yenə həmin iki gənc oturmuşdu. Soyuq payız mehi söyüdün buruq-buruq saçaqlanmış, əndamına tökülmüş hörüklərini yellə-dirdi. Dəniz toranlıq içində idi. Dəbərən dalğaların ağartısı seçilir, şırıltı gəlirdi. Ləpədöyən büsbütün çirkabdı; neft, mazut, şəhərin axıntısı...
 
-Abşeronun hələ çirklənməmiş bağlarında dalğalar işıq saçır, dupduru cilvələnirdi. Keçələr aləmi qaran lıq bürüyəndə, kimsəsiz bir bağın ətəyində qumlu sahildə dayanıb qalmaqla insanı vəhy alır, sehirli duyğular baş qaldırırdı. O halda, uzaqdan, qaranlıq içindən atlar çapa-çapa gəlir, kişnərti qopur, üzəngilər, çilovlar cingildəyir; ağ-ayğırlar yalmanları dağılmış, kəmik kəmirərək özlərini sahilə çırpırdı.
+Abşeronun hələ çirklənməmiş bağlarında dalğalar işıq saçır, dupduru cilvələnirdi. Keçələr aləmi qaranlıq bürüyəndə, kimsəsiz bir bağın ətəyində qumlu sahildə dayanıb qalmaqla insanı vəhy alır, sehirli duyğular baş qaldırırdı. O halda, uzaqdan, qaranlıq içindən atlar çapa-çapa gəlir, kişnərti qopur, üzəngilər, çilovlar cingildəyir; ağ-ayğırlar yalmanları dağılmış, kəmik kəmirərək özlərini sahilə çırpırdı.
 
 Keçə-dəyənin qabağında yəhər-yüyənli bir at bağlanmışdı. Hökumət Evinin eyvanına baxır, oradan tuşlanmış yupiter işığından üşənirdi.
 

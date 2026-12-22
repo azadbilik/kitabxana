@@ -22,7 +22,7 @@ status: DRAFT
 *Köhnə dərdlərimizdən daha betər olan Qarabağ ha rayı, Laçın*
 *fəryadı, Şuşa naləsidimi? Ələsgərin kafər tapdağında inləyən*
 *məzarıdımı? Sarı Aşığın Güləbirddə, Dədə Şəmşirin Ağdabanda,*
-*Vaqifin Cıdır düzündə, Natə vanın Ağdamda bizi çağıran, bizsiz qalan*
+*Vaqifin Cıdır düzündə, Natəvanın Ağdamda bizi çağıran, bizsiz qalan*
 *rııhu dumu? Nədirsə bilmirəm! Bildiyim odur ki, özüm öz ömrümü-*
 *günümü laylaya tutmuşam. Aylarla, illərlə içimdə nehrə kimi çalxanıb*
 *bu qəmli duyğular, həsrətli düşüncələr. “Yağı yağ üstə çıxıb, ayranı*

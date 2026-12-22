@@ -624,7 +624,7 @@ O, sinədolusu ah çəkib, qollarını yanına saldı. Boynunu yetimsayağı bur
 
 Əfsun xeyli kənara çəkildi, yolu boşaltdı. Başını köksünə sallayıb, fağır-fağır kirimişlədi. Bəlağətli sözlər özünü də təsirləndirmişdi.
 
-Durna xanım kirimişlədi. Oğlanın sonda dediyi cümlələrə bi ganə qalmağı bacarmadı. Zəhləsi getmişin ədəbli, tərbiyəli dav ranışı, yazıqhal görkəmi hirsini əməllicə yatırtmışdı. Da - ha onu kin lə, hədsiz nifrətlə süzmürdü. Sallaq qaşları altın - dan hə lim-həlim baxırdı. Bu qeyri-adi həlimləşməni Əfsun ay dın sez di. Özünü bir qədər də mədəni apardı. Belini əyib dalı-dalı ge dərək:
+Durna xanım kirimişlədi. Oğlanın sonda dediyi cümlələrə bi ganə qalmağı bacarmadı. Zəhləsi getmişin ədəbli, tərbiyəli davranışı, yazıqhal görkəmi hirsini əməllicə yatırtmışdı. Da - ha onu kin lə, hədsiz nifrətlə süzmürdü. Sallaq qaşları altın - dan hə lim-həlim baxırdı. Bu qeyri-adi həlimləşməni Əfsun ay dın sez di. Özünü bir qədər də mədəni apardı. Belini əyib dalı-dalı ge dərək:
 
 – Sağ və salamat qalın! Ürəyimi kitab kimi açıb söylədiklərimi səmimi etiraf sayın, – dedi.
 

@@ -22,7 +22,7 @@ Düşər bir gün uşaqlar cənginə ol
 Ururlar başına arqasına bol
 
 Uşaqlar taş atarlar hər yanadan
-Tolu yağmağa başladı hav adan
+Tolu yağmağa başladı havadan
 
 Delü yüzin çəvürdi asumana
 Didi iy Qadir-i Hayy u Tüvana

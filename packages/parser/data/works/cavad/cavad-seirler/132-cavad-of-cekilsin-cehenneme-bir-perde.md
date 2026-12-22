@@ -19,7 +19,7 @@ Dalsam rübabımla bir zövq almaya!
 Sən ey çalan kainatın sazını,
 O tellərdə canlı nəğmən yoxmudur?
 Kim lər çəkir bax kimlərin nazını!
-Naz eyləm ək hər gözələ yoxmudur?!
+Naz eyləmək hər gözələ yoxmudur?!
 H ər qələm qaş can almağa alışıq,
 A şıqlann canlarına acı, bir!
 Bu qurbançıl göylər yenə qarışıq,

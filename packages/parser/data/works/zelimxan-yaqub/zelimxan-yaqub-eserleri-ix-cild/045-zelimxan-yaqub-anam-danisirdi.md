@@ -24,7 +24,7 @@ dərdi. Orta məktəb illərini xatırlayıram. Məktəbdən gə -
 ləndə hərdən ağlamağının üstə çıxardım. Nə qədər təkidlə
 soruşurdum ki, niyə ağlamısan? – deyirdi ağla ma mışam,
 elə bir balaca kövrəlmişdim. Sonradan bilir dim ki, ilin
-əziz günlərində, bayramda, qurbanda qon şulardan
+əziz günlərində, bayramda, qurbanda qonşulardan
 kiminsə atası qızının yanına, kiminsə qar daşı bacısının
 yanına bayramlaşmağa gəlib. Onun da ürəyi yanıb,
 könlü ata istəyib, qardaş istəyib.

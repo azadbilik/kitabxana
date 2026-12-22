@@ -24,7 +24,7 @@ status: DRAFT
 
 – Bilmirəm haradır, amma kimi dindirirsən festival deyir - deyəsən təzə oyundur.
 
-– Təzə oyun deyil, oyunun təzə adıdır. Çox-çox təzə adlar çıxarıblar: spartakiada, olimpiada, forum, dekada, festival. Əvvəl mən buna təəccüb eləyirdim, sonradan öz başıma gələndə, daha bir sözüm olmadı. Məni qonşu ölkələrdən birinə qonaq çağırmışdılar. Çağıran da məktəblər idarəsi idi. Həmin ölkədə təzə bir məktəb açılması münasi bətilə bayram idi. Məni çağırmışdılar ki, qonşu ölkənin nümayəndəsi kimi, məktəblərə, dərslərə baxım, fikrimi bəyan eləyim. Bəlkə faydalı bir məsləhətim-zadım oldu.
+– Təzə oyun deyil, oyunun təzə adıdır. Çox-çox təzə adlar çıxarıblar: spartakiada, olimpiada, forum, dekada, festival. Əvvəl mən buna təəccüb eləyirdim, sonradan öz başıma gələndə, daha bir sözüm olmadı. Məni qonşu ölkələrdən birinə qonaq çağırmışdılar. Çağıran da məktəblər idarəsi idi. Həmin ölkədə təzə bir məktəb açılması münasibətilə bayram idi. Məni çağırmışdılar ki, qonşu ölkənin nümayəndəsi kimi, məktəblərə, dərslərə baxım, fikrimi bəyan eləyim. Bəlkə faydalı bir məsləhətim-zadım oldu.
 
 Məlum qaydaya görə, bir ölkəyə gələn qonaq ilə danışmaq üçün dilmanc, yəni, dilbilən ayırırlar. Sənin sözlərini yerlilərə, yerlilərin sözlərini də sənə izah eləyir.
 

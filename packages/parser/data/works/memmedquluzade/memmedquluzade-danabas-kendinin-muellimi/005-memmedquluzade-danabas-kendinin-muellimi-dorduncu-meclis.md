@@ -15,7 +15,7 @@ Dördüncü məçlis vaqe olur Danabaş kəndində təzə açılan məktəbdə. 
 
 Uçitel (şagirdlərə). Durun! (Şagirdlər dururlar). Oturun! (Otururlar). Əllərinizi yuxarı qalxızın! (Uşaqlar əllərini yuxarı qalxızıb duaya hazırlaşırlar). Dərsdən qabaq vacib olan duanı mən oxuyum, siz də mənim dalımca deyin. (Uçitel özü də əllərini qaziyül-hacata qalxızıb bu duanı oxuyur, şagirdlər kəlmə-kəlmə onun dalınca oxuyurlar). Allahümmərzüqna elmən nafiən və hifzən kamilən və zehnən şamilən və fəhmə zəkiyyən və təbən rəziyən və tövfiqən litəhsilil-ülum, Allahümməftəh əleyna əbvabə fəzlikə və səhhil əleyna elmikə və ehsanikə və rifətikə ya ərhəmərrahimin. Amin! Amin! (Şagirdlərə) Oturun!
 
-Şagirdlər otururlar. Qasım kişi əllərini üzünə sürtür və salavat çevirir: Allahümmə səlli əla Məhəmmədin və ali Məhəmməd. Kərbəlayı Qulamalı və Kə rbəlayı, Heydər də salavat çevirirlər.
+Şagirdlər otururlar. Qasım kişi əllərini üzünə sürtür və salavat çevirir: Allahümmə səlli əla Məhəmmədin və ali Məhəmməd. Kərbəlayı Qulamalı və Kərbəlayı, Heydər də salavat çevirirlər.
 
 Qasım kişi. Yaşasın belə padşah!
 

@@ -76,7 +76,7 @@ Kamildən ayrılandan sonra İlyasın ürəyi döyünməyə başladı. Sanki dos
 
 İlyas bəzəkli, bahalı konfetlərdən seçdi, hərəsindən bir az-bir az çəkdirdi. Sonra ətriyyat mağazasına keçib iki balaca şüşə ətir, bir gülcahan sabunu, bir diş şotkası, xlorodont aldı. Yadına düşdü ki, mehrabası yaman gündədir, üzə çıxası deyil. Mağazalar da bağlanmışdı. Dərzi dükanının qabağından keçəndə, divardan asılı dəsmal kimi bir şey görüb içəri girdi. Dükandar irəli yeridi ki, "xahişiniz nədir?" İlyas piştaxtanın üstündən əyilib divardakı paltarlara diqqətlə baxdı. Qadın paltarı, naxışlı köynəklərdi. Çıxmaq istədi, nə fikirləşdisə dayandı, üzünü satıcıya tutdu:
 
-– Qonşu, - dedi, - mən paltar-zad alan deyiləm, qərib adamam. Amma sizə bir işim düşüb, yoldaşımın bir yaxşı üz dəsmalı mənim çamadanımda idi, yolda oğurlatmışam. Yoldaşım da kəndlidir, pul veri rəm, almır. Deyir, öz dəsmalımı ver. Özüm də yola tələsirəm, mağazalar da bağlanıb. Mümkün elə, tanış evlərdən-zaddan mənə bir dəsmal tap, neçəyə olsa alaram.
+– Qonşu, - dedi, - mən paltar-zad alan deyiləm, qərib adamam. Amma sizə bir işim düşüb, yoldaşımın bir yaxşı üz dəsmalı mənim çamadanımda idi, yolda oğurlatmışam. Yoldaşım da kəndlidir, pul verirəm, almır. Deyir, öz dəsmalımı ver. Özüm də yola tələsirəm, mağazalar da bağlanıb. Mümkün elə, tanış evlərdən-zaddan mənə bir dəsmal tap, neçəyə olsa alaram.
 
 Satıcı bir az dinmədi, fikirləşdi, İlyasın darda qaldığına inandı.
 
