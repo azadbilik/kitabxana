@@ -119,7 +119,7 @@ Sən haraya gedirsən, ay Pəri?
 
 **Sonaxanım** (yıxılıb əziyyətlə qalxır). A kişi, Allah məni onda vurubdur ki, ömrümün əvvəlindən İndiyədək sağ can görməyirəm. Sən niyə məni vurursan? (Ahəstə-ahəstə otaqdan çıxır. Nəcəf bəyin haləti gərgin olub, tez-tez var-gəl edib, sonra gəlib özünü kürsünün üstünə yıxıb məbhut olur. Bu halda Dərviş səsi gəlir.)
 
-**Dərviş** (oxuyur). Əzizi-mən, canım ey dust! Əvvəla namixudavəndi- qədim. Yəni bismillahirrəhmanirR əhim!
+**Dərviş** (oxuyur). Əzizi-mən, canım ey dust! Əvvəla namixudavəndi-qədim. Yəni bismillahirrəhmanirrəhim!
 
 Ey əzizim, bir baxın dünya nə ibrətxanədir!
 
