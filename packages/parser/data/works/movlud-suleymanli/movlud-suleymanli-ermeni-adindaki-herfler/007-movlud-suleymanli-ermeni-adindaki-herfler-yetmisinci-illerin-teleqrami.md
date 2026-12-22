@@ -20,11 +20,7 @@ Qatardan düşəndə teleqrama bir də baxdım: “...sroçno...” ardını oxu
 Uşaq yerinə qoyduğum üçün də uşaq kimi
 uğunub getdi. Darıxmasın deyə paltarlarımın
 çoxunu özümlə ğötürmədim, kənddə saxladım.
-Bilirəm, hər səhər yerindən qalxan kimi ayaqqabılarımı təmizləyib cütləyib qapının ağzına
-
-qoyur, şalvarlarımı ütüləyir, köynəklərimi yuyur, uşaq kimi hara getdiyini bilmədən, -gəlmədi, -deyə-deyə axşamı gözləyir... - Tər-təmiz yumuşam
-
-paltarlarını, ütüləmişəm, gəlmir, gəlib geyinmir...
+Bilirəm, hər səhər yerindən qalxan kimi ayaqqabılarımı təmizləyib cütləyib qapının ağzına qoyur, şalvarlarımı ütüləyir, köynəklərimi yuyur, uşaq kimi hara getdiyini bilmədən, -gəlmədi, -deyə-deyə axşamı gözləyir... - Tər-təmiz yumuşam paltarlarını, ütüləmişəm, gəlmir, gəlib geyinmir...
 
 Qonum-qonşu da ağlını kəsdirir: - Sən də götür, şalvarını geyin, əyninnən çıxartma, gələcək...
 
@@ -34,40 +30,26 @@ Bütün bunları yenidən xatı ladım,
 ürəyim sıxıldı, üzüm-gözüm elə göynədi ki, elə bildim
 burnumun ucundan tüstü çıxdı.
 
-Avtobusdakıları hiss eləmirəm, heç bilmirəm yanımda oturan kimdi. Daha çox ermənicə
-
-danışırlar, türk yoxdu, bəlkə də var, özləri dinmir... “Erməni çox olanda bir-birini danışdırar, başqasını yox...” qardaşımın sözüdü...
+Avtobusdakıları hiss eləmirəm, heç bilmirəm yanımda oturan kimdi. Daha çox ermənicə danışırlar, türk yoxdu, bəlkə də var, özləri dinmir... “Erməni çox olanda bir-birini danışdırar, başqasını yox...” qardaşımın sözüdü...
 
 Bu fikirlər içində dönüb avtobusa göz gəzdirdim, elə bil mənim baxmağımı gözləyirdilər, hamısı rayla gülümsədi... Arxadakı qadınlar pıçıldaşdılar:
 
 -Turki dığa ...
 
-Bu söz, yəni onların belə deməyi, məni
+Bu söz, yəni onların belə deməyi, məni diksindirdi, narahat oldum, yerimdən qalxıb təzədən oturdum...
 
-diksindirdi, narahat oldum, yerimdən qalxıb təzədən oturdum...
-
-Çoxdandı bu sözü eşitmirəm... Azərbaycanda bu sözü mənə kim deyəcək, lap dünyanın harasında
-
-oluram-olum, hec kim deməyəcək... “turki dığa...” “...türk...”, söz öz ağır tarixi mənasıyla yaddaşımdan ötüb keçdi...”Yüz faiz müsəlmançılıqdan əvvəlin sözüdü, azı iki min ildi...Erməninin yaddaşında qalan ilişki.. Yer-göy dəyişdi, bu söz dəyişmədi, hər halda, söz mənasına görə yaşayır, iki min ildə erməninin özü də HAYdan dönüb ERMƏNİ oldu, özünə yurd-yuva tapdı, tarixi tarixçi kimi yox, yazıçı kimi yozdu,
-
-yazdı, yəni, özü necə istədi, elə... Tarixin bütün
-
-dönəmlərində sığınacaq aradı, ona sığındı, buna sığındı-yaşadı. Bu, əslində, qorxudan yaşamaqdı, öz böyük qorxusu onu yaşatdı... “Qorxudan sağ qalan, bir də acından sağ qalan xalq...” kim deyirdi bunu? Hə, Balacahunlu müəllim...
+Çoxdandı bu sözü eşitmirəm... Azərbaycanda bu sözü mənə kim deyəcək, lap dünyanın harasında oluram-olum, hec kim deməyəcək... “turki dığa...” “...türk...”, söz öz ağır tarixi mənasıyla yaddaşımdan ötüb keçdi...”Yüz faiz müsəlmançılıqdan əvvəlin sözüdü, azı iki min ildi...Erməninin yaddaşında qalan ilişki.. Yer-göy dəyişdi, bu söz dəyişmədi, hər halda, söz mənasına görə yaşayır, iki min ildə erməninin özü də HAYdan dönüb ERMƏNİ oldu, özünə yurd-yuva tapdı, tarixi tarixçi kimi yox, yazıçı kimi yozdu, yazdı, yəni, özü necə istədi, elə... Tarixin bütün dönəmlərində sığınacaq aradı, ona sığındı, buna sığındı-yaşadı. Bu, əslində, qorxudan yaşamaqdı, öz böyük qorxusu onu yaşatdı... “Qorxudan sağ qalan, bir də acından sağ qalan xalq...” kim deyirdi bunu? Hə, Balacahunlu müəllim...
 
 “Erməni ac qalmaz, -deyirdi, - erməni sağlam xalqdı, işləyəndi, nə iş oldu işləyəcək, nə deşik oldu girəcək...” “Müəllim, erməni qorxusundan sağ qalıb”, bu da mənim əlavəmdi.
 
-...Yüz il öncə gəmilərdə ac pişiklər saxlayırdılar, tutulan balıqlar xarab olmasın deyə, pişiklərin əli çatmayan yerdən, göyərtədən asardılar. Pişiklər
-
-balıqlara atdanardı, əlləri çatmazdı. Pişiklər
+...Yüz il öncə gəmilərdə ac pişiklər saxlayırdılar, tutulan balıqlar xarab olmasın deyə, pişiklərin əli çatmayan yerdən, göyərtədən asardılar. Pişiklər balıqlara atdanardı, əlləri çatmazdı. Pişiklər
 acından, balıqlar qorxusundan sağ qalardılar...
 
 Bütün bunlar mənim tarixi izahlarımdı, tələbəlik dövrümdə gəldiyim nəticədi...Yadımdadı, bu haqda məqalə də yazmışdım. Sevinə-sevinə redaksiyaya apardım...
 
 -İndi götürüb verərəm KQB-yə, dərini soyallar! – Redaktor gözümün qabağında dəyişib ayrı adama oxşadı...Redaksiadan doğrudan da dərisi soyulmuş kimi çıxdım...Aradan gör nə qədər keçib, özü də bu cür suallar içində, amma heç kim heç nə aydınlaşdıra bilmədi, kimsəsiz çöllüklər kimi, düşüncəmizi ot-əncər basdı, nə dedilər, hə, dedik, öyrəşdik. Budu, elə indi keçdiyimiiz yerlərin-yurdların adları, hamısı bizim dildədi, niyə bizim dildədi? Erməni yerli xalq olsaydı, bu adlar onun öz dilində yaranmazdı mı...? Beş il mən dedim, Balacahunlu müəllim ağzımın üstünnən vurdu...
 
-Nə isə, heç yerdə bu suallara cavab verən olmadı, amma gördüyünüz kimi cavabı var, biri elə budu ki, mənnən arxada oturan erməni arvadları yaraşıqlı, biçimli görkəmlərinə uyğun yağlaşov, yapışıqlı
-
-səsləriylə adımı çəkdilər, “turki dığa...” Mən türk adı olan yerdə öz adımı neynirəm... erməni yaddaşında qalan ilişkimiz... Fikirlər doğrudan da yorur məni, başımdan atmaq istəyirəm.
+Nə isə, heç yerdə bu suallara cavab verən olmadı, amma gördüyünüz kimi cavabı var, biri elə budu ki, mənnən arxada oturan erməni arvadları yaraşıqlı, biçimli görkəmlərinə uyğun yağlaşov, yapışıqlı səsləriylə adımı çəkdilər, “turki dığa...” Mən türk adı olan yerdə öz adımı neynirəm... erməni yaddaşında qalan ilişkimiz... Fikirlər doğrudan da yorur məni, başımdan atmaq istəyirəm.
 
 Pəncərəni bir az da araladım, dağların havasını illər boyu gözlədiyim adamın gəlişi kimi duydum, bir azdan dağların özü görünəcək, başımı sığalladılar elə bil. Avtobusda gördüyüm üzləri xəyalımda bir də canlandırdım.
 
@@ -75,9 +57,7 @@ Hə, biri elə həmən papaqçı Apeddi, tanımadı məni, tanımaz, hardan tan�
 
 Beş-altı uşaq, günlərin birində rayona papaq almağa gəldik, Aped bizi öz balaca taxta tükanında diqqətlə süzüb:
 
--Papaq istiyirsiz?- dedi, gödək boylu, enli kişidi, əlini Qaraca müəllimin oğluna sarı uzatdı. -Nə
-
-millətsən?
+-Papaq istiyirsiz?- dedi, gödək boylu, enli kişidi, əlini Qaraca müəllimin oğluna sarı uzatdı. -Nə millətsən?
 
 -Musurmanam...
 
@@ -94,11 +74,7 @@ Kəndə çatan kimi elə Qaraca müəllimin
 
 -Rədd olun, gedin dərsinizi oxuyun! Axmaq uşağı, axmaq!
 
-Aran Borçalıdan keçib Dağ Borçalıya, -indiki Ermənistan sınırlarına doğru irəliləyirik. Türk
-
-kəndlərindən, daha doğrusu, indinin diliylə desək, azərbaycanlılar yaşayan kəndlərdən keçirik, Sabır-tala, Orta-çala, Soğanlıq arxada qalır...hələ tələbəykən Soğanlığın əslində Sakanlıq olduğu haqda kurs işi yazdım, amma nə müəllimi inandıra bildim, nə də tələbələri, kurs rəhbəri professor Balacahunlu az
-
-qaldı barmaqlarını gözümə soxsun:
+Aran Borçalıdan keçib Dağ Borçalıya, -indiki Ermənistan sınırlarına doğru irəliləyirik. Türk kəndlərindən, daha doğrusu, indinin diliylə desək, azərbaycanlılar yaşayan kəndlərdən keçirik, Sabır-tala, Orta-çala, Soğanlıq arxada qalır...hələ tələbəykən Soğanlığın əslində Sakanlıq olduğu haqda kurs işi yazdım, amma nə müəllimi inandıra bildim, nə də tələbələri, kurs rəhbəri professor Balacahunlu az qaldı barmaqlarını gözümə soxsun:
 
 -İqrar Əliyevdən ağıllı çıxdın, əə, sən?! Niyə oxumursan, onun kitablarını? O, belə deyir?
 
@@ -108,59 +84,37 @@ Balacahunlunun bir neçə yerdən baxırmış kimi baxan balaca, düymə gözlə
 
 Budu, Ağ Təklə, Qara Təklə, Keşəli, Candar, Mığırlı, Daşdı Qullar, Kəpənəkçi, Sarvan kəndləri bir-bir arxada qalır... Kəndlərin adlarını oxuduqca Balacahunlunu xatırlayıram...
 
-“...Dərs başlayan kimi ədəb-ərkanla əlimi
-
-qaldırıb fikrimi deyəcəm, qoy dəli olsun...” Elə də elədim:
+“...Dərs başlayan kimi ədəb-ərkanla əlimi qaldırıb fikrimi deyəcəm, qoy dəli olsun...” Elə də elədim:
 
 -Müəllim, Daşdı Qullar deyil, Dışlı Qellərdi, yəni qıraq, uzaq qellər, qel tayfaları, Qel-Gel.
 
 Heredot da yazır, qelonı...”
 
-Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də öz milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı-bacadı. Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tükləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula- boğula nədənsə danışırlar, anlaya
-
-bilmirəm, kəndlərmizi gördüyümçün ürəyim kəpənəyə dönüb, qapı-qapı uçuram elə bil...
+Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də öz milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı-bacadı. Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tükləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula- boğula nədənsə danışırlar, anlaya bilmirəm, kəndlərmizi gördüyümçün ürəyim kəpənəyə dönüb, qapı-qapı uçuram elə bil...
 
 Gürcüstan sərhədini çı xhaçı xdayıq, sonuncu kənd Saatlı kəndidi.
 
 “-Müəllim, bütün Saatlı kəndləri Sakatlıdı, harda olur-olsun, mən bunu sübut eləyə bilərəm.
 
--Necə sübut eləyəcəkcən, əə, kəndçi? Qarşıdan imtahanlar gəlir...!- baş barmağını qaldırıb
+-Necə sübut eləyəcəkcən, əə, kəndçi? Qarşıdan imtahanlar gəlir...!- baş barmağını qaldırıb gözlərimin qarşısında oynatdı. - Dərini soyacam... İndi buyur!
 
-gözlərimin qarşısında oynatdı. - Dərini soyacam... İndi buyur!
+-Məllim, birincisi, o kəndlərin min ildən çox yaşı var, saatsa dünənin işidi... deməli, saat ola bilməz, ikincisi, bizim kənddə sakat öyü deyilən tayfa vardı... Balacahunlunun elə bil dizinə vurub çökürtdülər, bürüşüb oturdu, auditoryaya göz gəzdirib:
 
--Məllim, birincisi, o kəndlərin min ildən çox yaşı var, saatsa dünənin işidi... deməli, saat ola bilməz, ikincisi, bizim kənddə sakat öyü deyilən tayfa vardı... Balacahunlunun elə bil dizinə vurub
+– Axırıma çıxacaq, - dedi, - bu! - dönüb əllərinin ikisini də qapıya uzatdı, gözlərini yumub: - Sən mənim dərsimə gəlmə, bala, - dedi, - elə indi çıx get, bir də gəlmə!
 
-çökürtdülər, bürüşüb oturdu, auditoryaya göz gəzdirib:
-
-– Axırıma çıxacaq, - dedi, - bu! - dönüb əllərinin ikisini də qapıya uzatdı, gözlərini yumub: - Sən
-
-mənim dərsimə gəlmə, bala, - dedi, - elə indi çıx get, bir də gəlmə!
-
-Qapıya çatanda dönüb baxdım, Balacahunlu gözlərini yumduğundan başqa görkəm almışdı,
-
-yazığım gəldi, özümə söz verdim ki, dərsə qayıtsam, bir də onu incitməyəcəm. Gəlib Universitetin
-
-yaxınlığındakı parkda üzü qala divarlarına oturub yenə Balacahunlunu fikirləşdim... Rus ordusunun generalı Sisiyanovun qəbri qala divarlarının
-
-dibindəydi, gizlətdilər, kitablardan da yığışdırdılar...
+Qapıya çatanda dönüb baxdım, Balacahunlu gözlərini yumduğundan başqa görkəm almışdı, yazığım gəldi, özümə söz verdim ki, dərsə qayıtsam, bir də onu incitməyəcəm. Gəlib Universitetin yaxınlığındakı parkda üzü qala divarlarına oturub yenə Balacahunlunu fikirləşdim... Rus ordusunun generalı Sisiyanovun qəbri qala divarlarının dibindəydi, gizlətdilər, kitablardan da yığışdırdılar...
 
 -Müəllim, siz Qaçağan kəndinin adını düzgün izah etməmisiz, Qaçağan, əslində, Kasagandı, yəni kasların yaşadığı yer....
 
 Bu fikirlərdəykən gördüm uşaqlar məni axtarır:
 
-– Bəs..., - hamısı bir yerdə, xorla dedilər, - məllim darıxır, bizi göndərdi ki, gedin onu tapın gətirin...” Səs-küyə fikirdən ayıldım, gənc ermənilər
+– Bəs..., - hamısı bir yerdə, xorla dedilər, - məllim darıxır, bizi göndərdi ki, gedin onu tapın gətirin...” Səs-küyə fikirdən ayıldım, gənc ermənilər başlarını pəncərədən çıxartmışdılar, ikisi, üçü kənd adlarını oxuyur, saqqallı dəftərçəyə yazırdı...
 
-başlarını pəncərədən çıxartmışdılar, ikisi, üçü kənd adlarını oxuyur, saqqallı dəftərçəyə yazırdı...
-
-Ermənistan sərhədinə kecməyimizi elə bil
-
-qarşısındakı dəftərçədən oxudu, qanrılıb arxada qalan yollara baxdı, kədər qarışıq səslə:
+Ermənistan sərhədinə kecməyimizi elə bil qarşısındakı dəftərçədən oxudu, qanrılıb arxada qalan yollara baxdı, kədər qarışıq səslə:
 
 -Ermənistan kimi, heç Gürcüstan da yoxmuş ki? - dedi.- Belə qurtarır Gurcustan? - əlindəki dəftərçəyə baxdı, - Səfərli, Muğanlı, Mığırlı, Oruzman...
 
--Necə başlayırsa, elə də qurtarır...Gürcüstan bunnan artıq deyil, harasınnan baxırsan bax. -
-
-Papaqçı Apedin səsi dəyişməmişdi, həmin səsdi, on il, iyirmi il bunnan qabağın səsi. Dönüb saqqallının əlindəki dəftərçəni göstərdi, - Nə axtarırsınız...? Ermənistanı axtarırsınız? Sizin istədiyiniz şəkildə Ermənistan yoxdu, hə, kağız üzərində var, vəssalam, kilsə kitabları ndadı Ermənistan, Böyük Ermənistan, get, nə qədər istəyirsən, oxu, amma elə belə axtarma, tapammazsan...
+-Necə başlayırsa, elə də qurtarır...Gürcüstan bunnan artıq deyil, harasınnan baxırsan bax. - Papaqçı Apedin səsi dəyişməmişdi, həmin səsdi, on il, iyirmi il bunnan qabağın səsi. Dönüb saqqallının əlindəki dəftərçəni göstərdi, - Nə axtarırsınız...? Ermənistanı axtarırsınız? Sizin istədiyiniz şəkildə Ermənistan yoxdu, hə, kağız üzərində var, vəssalam, kilsə kitabları ndadı Ermənistan, Böyük Ermənistan, get, nə qədər istəyirsən, oxu, amma elə belə axtarma, tapammazsan...
 
 -Du inçes asum, ay mard ?!
 
@@ -168,88 +122,50 @@ Avtobusun içində aləm qarışdı bir-birinə,
 çığırışırdılar, nə dediklı rini yaxşı
 anlayammadım...
 
-“...Hə, Balacahunlu müəllim, düzdü, sənin dediyin zəhmətkeş erməni özünə yer tapdı, daha doğrusu, yer düzəltdilər, erməni də hər şey elədi, ev tikdi, yol
+“...Hə, Balacahunlu müəllim, düzdü, sənin dediyin zəhmətkeş erməni özünə yer tapdı, daha doğrusu, yer düzəltdilər, erməni də hər şey elədi, ev tikdi, yol çəkdi, şəhər saldı, amma özü buraların ola bilmədi, yəni, dağı anlaya bilmədi, torpağı anlaya bilmədi, hər şeyə tələsdi, hər yerdə bir addım qabaqda olmaq istədi, çox yerdə oldu da, inanın, bu cür qabaqda olmaqsa vaxtdan-zamandan çıxmaqdı... on-onbeş il əvvəl əmimin atı yol getdiyi yerdə büdrəyib yıxıldı: -atın alnınnan qan al, ay Qarakəllə, dörd yanına cız çək, üstünnən vaxt addıyıb...
 
-çəkdi, şəhər saldı, amma özü buraların ola bilmədi, yəni, dağı anlaya bilmədi, torpağı anlaya bilmədi, hər şeyə tələsdi, hər yerdə bir addım qabaqda olmaq istədi, çox yerdə oldu da, inanın, bu cür qabaqda olmaqsa vaxtdan-zamandan çıxmaqdı... on-onbeş il əvvəl əmimin atı yol getdiyi yerdə büdrəyib yıxıldı: -atın alnınnan qan al, ay Qarakəllə, dörd yanına cız çək, üstünnən vaxt addıyıb...
+Bunun əslində nə demək oldugunu indi də bilmirəm, xalq yaradıcılığı da demək olmaz, xalq yaradıcılığı üçün də qəliz düşüncədi. Onu bilirəm ki, vaxt anlayışına yaxın ancaq millət ola bilər, yəni vaxtı ancaq millətdən keçirməklə anlamaq olar...”
 
-Bunun əslində nə demək oldugunu indi də
-
-bilmirəm, xalq yaradıcılığı da demək olmaz, xalq yaradıcılığı üçün də qəliz düşüncədi. Onu bilirəm ki, vaxt anlayışına yaxın ancaq millət ola bilər, yəni vaxtı ancaq millətdən keçirməklə anlamaq olar...”
-
-Avtobusun səsindən bldim ki, yoxuşlar başladı, səs dəyişən kimi hava da dəyişdi, pəncərəyə sarı
-
-uzandım, dağlar bir sıraya düzülsələr də, insanlar kimi ayrı-ayrıdılar, ağacına - daşı nacan, otuna-
-
-bir-birindən seçilirlər...
+Avtobusun səsindən bldim ki, yoxuşlar başladı, səs dəyişən kimi hava da dəyişdi, pəncərəyə sarı uzandım, dağlar bir sıraya düzülsələr də, insanlar kimi ayrı-ayrıdılar, ağacına - daşı nacan, otuna-çiçəyinəcən bir-birindən seçilirlər...
 
 Dağlar, dağların otu, çiçəyi yenə anamı yadıma saldı, amma içimdə qüssə yoxdu artıq, anama bir şey olmayıb, yoxsa yer-göy belə xoş görünməzdi gözümə. Canlanıb özümə gəlməyimi arxada oturan erməni arvadları da hiss elədi, yenə mənnən dedilər deyəsən, döndüm, gülümsədik, dinc, rahat, bəslənmiş, daha doğrusu, özləri-özlərini bəsləmiş yaraşıqlı erməni qadınlarıdı...
 
-Mən niyəsə Sevortyan Sedanıxatı rladım, hə, bildim, arxada oturanlardan hansınısa Sedaya
-
-oxşatmışam, ona görə yadıma düşüb, dönüb gözucu bir də baxdım, çox bənzəyirlər, bayaqdan canıma yayılan tanış, yağlaşov səsi də Sedanın səsindən seçilmir...
+Mən niyəsə Sevortyan Sedanıxatı rladım, hə, bildim, arxada oturanlardan hansınısa Sedaya oxşatmışam, ona görə yadıma düşüb, dönüb gözucu bir də baxdım, çox bənzəyirlər, bayaqdan canıma yayılan tanış, yağlaşov səsi də Sedanın səsindən seçilmir...
 
 ***
 
-“...İstiyirsən, qayıdaq tarixlərə? Bil ki, tarixə qayıtsaq, sən gedib ancaq çobana çıxacaqsan. Elə deyil yoxsa?! Bəlkə səhv eləyirəm... - divana tərəf getdi. Biçimli bədəninə yapışmış qara tül paltarının bir neçə düyməsini açıb gülümsədi...Söz məni
-
-tutduğundan heç nəyə fikir verə bilmirəm. Pərt olmağım ləzzət eləyib, təntənə içindədi, elə bu cür təntənəylə də divana uzandı:
+“...İstiyirsən, qayıdaq tarixlərə? Bil ki, tarixə qayıtsaq, sən gedib ancaq çobana çıxacaqsan. Elə deyil yoxsa?! Bəlkə səhv eləyirəm... - divana tərəf getdi. Biçimli bədəninə yapışmış qara tül paltarının bir neçə düyməsini açıb gülümsədi...Söz məni tutduğundan heç nəyə fikir verə bilmirəm. Pərt olmağım ləzzət eləyib, təntənə içindədi, elə bu cür təntənəylə də divana uzandı:
 
 -Gə qucuma...
 
-Cavab verə bilməyəcəm, “...sən ancaq gedib çobana çıxacaqsan”, cavab verməyə hazır deyiləm, çığır-bağır salam gərək, ya da təzədən əynimi
-
-geyinib çıxıb gedəm. Gülür, amma içindən gəlir səsi, dərindən, qaynayır elə bil:
+Cavab verə bilməyəcəm, “...sən ancaq gedib çobana çıxacaqsan”, cavab verməyə hazır deyiləm, çığır-bağır salam gərək, ya da təzədən əynimi geyinib çıxıb gedəm. Gülür, amma içindən gəlir səsi, dərindən, qaynayır elə bil:
 
 -Gəl! - əllərini mənə sarı uzatdı, yaşıla çalan iri gözləri axdığından, qıyılıb uzandı... -Bilirsən sənnən niyə xoşum gəlir? Millətçisən, ona görə. Sizdə axı, millətçi olmur. Niyə də olsun ki? Düzdü?
 
-Bərkdən gülüb yanı üstə döndü, üstü-başı, demək olar ki, açıqdı, ağappaq bədəni su kimi
+Bərkdən gülüb yanı üstə döndü, üstü-başı, demək olar ki, açıqdı, ağappaq bədəni su kimi ləpələndi. Mən bir- iki addım atıb ona çatmamış aradakı üstü məxmərli kresloya çökdüm. Alt paltarlarım əlimdədi, hələ neynəyəcəyimi bilmirəm...Seda yəqin ki, bayaqdan “çoban” demək istəyirdi, “gə, mənim cobanım”, amma ürək eləmirdi, hirslənməyimdən xoşu gəlsə də çəkinirdi, “vurar birdən...turki dığa...”
 
-ləpələndi. Mən bir- iki addım atıb ona çatmamış aradakı üstü məxmərli kresloya çökdüm. Alt
-
-paltarlarım əlimdədi, hələ neynəyəcəyimi
-
-bilmirəm...Seda yəqin ki, bayaqdan “çoban” demək istəyirdi, “gə, mənim cobanım”, amma ürək eləmirdi, hirslənməyimdən xoşu gəlsə də çəkinirdi, “vurar
-
-birdən...turki dığa...”
-
-Oğlanın bədəni niyəsə gərildi, bükük-bükük olub daşa dönmüş əzələləri sudan dikəldi elə bil, arıqlayıb əzələlərinə axmış yaraşıqlı üzü peşmançılıqla
-
-dolmuşdu, içi üzünə çıxırdı. Sevortyan Seda bunu hiss elədiyindən, çəkinirdi artıq, bircə “...çobanı “da desəydi, bu günlük bəsiydi...amma nə fərqi var, deyib da, “...tarixlərə qayıtsaq, çobana çıxacaqsan...”
+Oğlanın bədəni niyəsə gərildi, bükük-bükük olub daşa dönmüş əzələləri sudan dikəldi elə bil, arıqlayıb əzələlərinə axmış yaraşıqlı üzü peşmançılıqla dolmuşdu, içi üzünə çıxırdı. Sevortyan Seda bunu hiss elədiyindən, çəkinirdi artıq, bircə “...çobanı “da desəydi, bu günlük bəsiydi...amma nə fərqi var, deyib da, “...tarixlərə qayıtsaq, çobana çıxacaqsan...”
 
 Oğlan alt paltarını əlində gül dəstəsi kimi tutmuşdu, bayaqdan geyinmək istəyirdi, əlləri sözünə baxmırdı, bir də, bununla hirsi soyumayacaqdı ki. Elə ordan, məxmərli kreslonun üstündən, alt paltarı qarışıq əlini silkələyə-silkələyə:
 
-– Bilirsən, - dedi, - dövlət qurub, dövlət görmüş xalq sizin kimi görməmiş olmur, cığal, gözləri
-
-özgə qapılarında... Çobanlıq da bir tarixi mərhələdi, siz onu da keçməmisiz, torpağınızın olmaması da, ac qalmağınız da çoban olmadığınıza görədi. Arxac nədi bilirsən?!
+– Bilirsən, - dedi, - dövlət qurub, dövlət görmüş xalq sizin kimi görməmiş olmur, cığal, gözləri özgə qapılarında... Çobanlıq da bir tarixi mərhələdi, siz onu da keçməmisiz, torpağınızın olmaması da, ac qalmağınız da çoban olmadığınıza görədi. Arxac nədi bilirsən?!
 
 -Oyy, mənim türk ərim, - qalxıb oğlana sarı getdi, - yaxşı, bağışla məni, erməni qızını əfv et, görürsən, türkcə xahiş edirəm.
 
 Bir anın içində yumşalıb muma döndüm, elə bil içimdə uşaq hıçqırdı, alt paltarımı, daha doğrusu, dizliyimi hara atdığımı bilmədim, yerimdən hirsi-hikkəsi yuyulmuş halda durdum. Seda yumşaldığımı elə havadan duydu:
 
--hə, bəlkə türk olmaq istəmirsən, yaxşı,
+-hə, bəlkə türk olmaq istəmirsən, yaxşı, azərbaycanlı ərim...
 
-azərbaycanlı ərim...
+Başını köksümə soxub qoxulayır məni, bir azdan nəfəsi təngiyə-təngiyə nəsə deyəcək, qollarımın arasında susuz torpaq kimi məni canına çəkib bərkiyəcək, bir anın icindəcə rənginəcən dəyişmiş əllərinin, ayaqlarının gücünə məətəl qalacam, kəlbətin kimi olacaq... Qulaqlarımın dibində nəsə deyir, heç nə anlaşılmır. Nəfəsi od kimidi, qarsıdır məni.
 
-Başını köksümə soxub qoxulayır məni, bir azdan nəfəsi təngiyə-təngiyə nəsə deyəcək,
-
-qollarımın arasında susuz torpaq kimi məni canına çəkib bərkiyəcək, bir anın icindəcə rənginəcən dəyişmiş əllərinin, ayaqlarının gücünə məətəl
-
-qalacam, kəlbətin kimi olacaq... Qulaqlarımın
-
-dibində nəsə deyir, heç nə anlaşılmır. Nəfəsi od kimidi, qarsıdır məni.
-
-Aradan xeyli keçib deyəsən, pəncərələr bayaqkı kimi işıqlı deyil, xəbərimiz olmadan gün gedib. Biz dinməz-söyləməz kofe icirik. Sevortyan Seda
-
-yarı uzanıqlıdı, kofesi də əlində, bayaqkı, adam deyilik, elə bil ikimiz də kimisə gözləyirik.
+Aradan xeyli keçib deyəsən, pəncərələr bayaqkı kimi işıqlı deyil, xəbərimiz olmadan gün gedib. Biz dinməz-söyləməz kofe icirik. Sevortyan Seda yarı uzanıqlıdı, kofesi də əlində, bayaqkı, adam deyilik, elə bil ikimiz də kimisə gözləyirik.
 
 Nə dildə danışırdın sən?- soruşuram.
 Nə vaxt?
 
 Bayaq.
 
-Yadında heç nə yoxmuş, bilmirəm necə deyim, nə deyim, yada salım, qucaqlaşdığımız yeri
-
-göstərirəm:
+Yadında heç nə yoxmuş, bilmirəm necə deyim, nə deyim, yada salım, qucaqlaşdığımız yeri göstərirəm:
 
 – Sən o vaxtlarında ermənicə danışırsan?
 
@@ -257,49 +173,27 @@ göstərirəm:
 
 ***
 
-Saz səsi gəldi, bir anlığa harda olduğumu
+Saz səsi gəldi, bir anlığa harda olduğumu unutdum, pərt halda dönüb yan-yörəmə baxdım, avtobus yorub hamını. Elə bildilər yatmışam. Bəlkə də yatmışam, xəbərim yoxdu... Mənim bayaqdan eşitdiyim saz səsini avtobusdakılar da eşitdi, səs getgedə artırdı, dağlardan, dağların meşəsindən, daşından, qayasından, ağacından axırdı elə bil.
 
-unutdum, pərt halda dönüb yan-yörəmə baxdım, avtobus yorub hamını. Elə bildilər yatmışam. Bəlkə də yatmışam, xəbərim yoxdu... Mənim bayaqdan eşitdiyim saz səsini avtobusdakılar da eşitdi, səs getgedə artırdı, dağlardan, dağların meşəsindən, daşından, qayasından, ağacından axırdı elə bil.
-
--Es inça ?!- Saqqallı gənc erməni qalxıb
-
-avtobusun içində özünü ora- bura vururdu.
+-Es inça ?!- Saqqallı gənc erməni qalxıb avtobusun içində özünü ora- bura vururdu.
 Papaqçı Aped gülüb:
 
--Ermənistandı da, Ermənistan da Gürcüstan kimi, belə başlayır, - dedi, - indi bizi türk aşıqları qarşılayacaq. -Qalxıb gənc ermənilərə tərəf getdi. - Çıxart dəftərini yaz, əsl yazılası Gürcüstan yox, Hayastandı. Hayastan olanda yenə doğruyduq, bilirdik nəyimiz var, nəyimiz yoxdu. Yalançı Ermənistan... budu, Mığırlıdan, Səfərlidən, Abdallıdan çıxdıq, Saatlıya, Muğanlıya, İmirə, Evluya, İlməzliyə,
-
-Cücəkəndə giririk, hansı tərəfdən istiyirsiz ordan girin, Ermənistan belə başlayacaq, çünki belə də qurtarır. Hansı dağı, hansı yaylağı, hansı çayı, hansı yolu soruşursan soruş...türkcədi.
+-Ermənistandı da, Ermənistan da Gürcüstan kimi, belə başlayır, - dedi, - indi bizi türk aşıqları qarşılayacaq. -Qalxıb gənc ermənilərə tərəf getdi. - Çıxart dəftərini yaz, əsl yazılası Gürcüstan yox, Hayastandı. Hayastan olanda yenə doğruyduq, bilirdik nəyimiz var, nəyimiz yoxdu. Yalançı Ermənistan... budu, Mığırlıdan, Səfərlidən, Abdallıdan çıxdıq, Saatlıya, Muğanlıya, İmirə, Evluya, İlməzliyə, Cücəkəndə giririk, hansı tərəfdən istiyirsiz ordan girin, Ermənistan belə başlayacaq, çünki belə də qurtarır. Hansı dağı, hansı yaylağı, hansı çayı, hansı yolu soruşursan soruş...türkcədi.
 
 -Türksən sən? – Saqqallı gənc ayağa durub Apedi yerinə sarı itələdi, yanındakılardan soruşdu. - Nə millətdi bu?
 
-Avtobus dayandı, daha doğrusu,
+Avtobus dayandı, daha doğrusu, dayandırdılar...İ ki aşıq avtobusun qabağında saz çala-çala oxuyub oynaırdı.
 
-dayandırdılar...İ ki aşıq avtobusun qabağında saz çala-çala oxuyub oynaırdı.
+-Papaqlarını mən tikmişəm, -dedi, Aped, aşıqların qaragül dərisindən tikilmiş balaca qala divarlarına bənzəyən şiş papaqlarını göstərdi. - Burdakıların hamısının papağını mən tı kmişəm.
 
--Papaqlarını mən tikmişəm, -dedi, Aped,
-
-aşıqların qaragül dərisindən tikilmiş balaca qala divarlarına bənzəyən şiş papaqlarını göstərdi. - Burdakıların hamısının papağını mən tı kmişəm.
-
-Avtobusa bir dəstə alabəzək qlz qalxdı, xınalı əllərində xonça var, xonçadakı fəsəlidən,
-
-qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladılar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeriyib pəncərədən yolun qırağındakı
-
-qayanı göstərdi, xalçalar, kilimlər, farmaşlar
-
-salınmış qayanın üstündə başdan - ayağa qırmızı geyinmiş bir uşaq oturub dinməz-söyləməz aşağılara tamaşa eləyirdi.
+Avtobusa bir dəstə alabəzək qlz qalxdı, xınalı əllərində xonça var, xonçadakı fəsəlidən, qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladılar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeriyib pəncərədən yolun qırağındakı qayanı göstərdi, xalçalar, kilimlər, farmaşlar salınmış qayanın üstündə başdan - ayağa qırmızı geyinmiş bir uşaq oturub dinməz-söyləməz aşağılara tamaşa eləyirdi.
 
 -Bu gün o uşağın sünnət toyudu,- dedi,- bu gün o uşaq kişi olur, onun xətrinə götürün.!
 
-Saqqallı gənc erməni yenə götürmədi, dodağının ucunda nəsə deyib qabı geri itələdi. Aşıqlar birbirinin sazının altından keçə - keçə ustadnamə
+Saqqallı gənc erməni yenə götürmədi, dodağının ucunda nəsə deyib qabı geri itələdi. Aşıqlar birbirinin sazının altından keçə - keçə ustadnamə oxuyurdular... Bir-birinə qarışmış avtobus
+adamlarının arasından xonçanı mənə tərəf uzatdılar. Mən bayaqdan başımı qaldırmamışam, sazın səsini eşidəndən gözlərim yaşlıdı, payımı da elə bası aşağı aldım.
 
-oxuyurdular... Bir-birinə qarışmış avtobus
-adamlarının arasından xonçanı mənə tərəf
-
-uzatdılar. Mən bayaqdan başımı qaldırmamışam, sazın səsini eşidəndən gözlərim yaşlıdı, payımı da elə bası aşağı aldım.
-
-Avtobus tərpəndi, uzaqlaşsaq da, sazın səsi əl çəkmir, dağa-daşa dolaşa-dolaşa ardımca gəlir, onsuz da unudulan deyil, eşidilməyəndə də içimdə
-
-göynəyəcək...
+Avtobus tərpəndi, uzaqlaşsaq da, sazın səsi əl çəkmir, dağa-daşa dolaşa-dolaşa ardımca gəlir, onsuz da unudulan deyil, eşidilməyəndə də içimdə göynəyəcək...
 
 -İnçe badahel, dı ğacan? Ay mard...?!
 
