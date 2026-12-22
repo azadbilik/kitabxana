@@ -1,7 +1,7 @@
 ---
 slug: sukuhi-oldum-nedeyim-derdimi-bir-yara-deyen-yox
 sourceId: wikisource-az-23529
-titleAz: 'Öldüm, nedeyim, derdimi bir yara deyən yox'
+titleAz: 'Öldüm, nə deyim, dərdimi bir yara deyən yox'
 authorSlug: sukuhi
 collectionSlug: sukuhi-qezeller
 originalLang: AZ_LATIN
@@ -13,19 +13,19 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96ld%C3%BCm%2C%20nedeyim%2C%20derdimi%20bir%20yara%20dey%C9%99n%20yox
 status: DRAFT
 ---
-Öldüm, nedeyim, dərdimi bir yara deyən yox,
+Öldüm, nə deyim, dərdimi bir yara deyən yox,
 Neylim ki, bu biçarəyə bir çarə deyən yox.
 
-Ol zülfüperişandır edən könlümü viıan,-
-A1 şanə elə zülfunü bir dara, - deyən yox.
+Ol zülfüpərişandır edən könlümü viran,
+Al şanə ələ zülfünü bir dara, - deyən yox.
 
-Aşıq dilini özgə ne anlar, bir özüm tək
-Yüz min dil ilə yalvaıa-yalvara deyən yox.
+Aşıq dilini özgə nə anlar, bir özüm tək
+Yüz min dil ilə yalvara-yalvara deyən yox.
 
-“Ne beylə çəkibsən üzə ol zülfi-siyahı?
+“Nə beylə çəkibsən üzə ol zülfi-siyahı?
 Gəl verməgilən cənnəti küffara”-deyən yox.
 
-Zülfün yelə venne ki, verər ömriimü badə,
+Zülfün yelə vermə ki, verər ömrümü badə,
 “Çox vermə həva beylə xatakara”-deyən yox.
 
 Biçarə Şükuhi! Səni öldürdü bu zalım!
