@@ -170,7 +170,7 @@ Yol üçün hər hazırlıq görülmüşdü.
 
 Mürvət qarı yan otaqdan naxışlı bir mücrü gətirdi. İçindən düyünlənmiş ipək yaylıq çıxartdı, düyününü açdı, Covanninin qabağında dayanıb dedi:
 
-– Oğul, əhd eləmişdim, arzu-kamla gəlin gətirmək istəyirdim, deyirdim ki, – düyünçədən qızıl üzük, brilyant qaşlı sırğa, ayparalı boyunbağı götürdü, – bunları gəlinimə bağışlayıram. Nə vaxt idi ki, bu arzu gözümdə qalmışdı. Görünür toy eləyib, gəlin gətirmək qısmətim deyilmiş. Çox şükür, gec də olsa bildim ki, gəlinim var. Bunlar onunkudu. Aparıb mənim adımdan anana verərsən.
+– Oğul, əhd eləmişdim, arzu-kamla gəlin gətirmək istəyirdim, deyirdim ki, – düyünçədən qızıl üzük, brilyant qaşlı sırğa, ayparalı boyunbağı götürdü, – bunları gəlinimə bağışlayıram. Nə vaxt idi ki, bu arzu gözümdə qalmışdı. Görünür toy eləyib, gəlin gətirmək qismətim deyilmiş. Çox şükür, gec də olsa bildim ki, gəlinim var. Bunlar onunkudu. Aparıb mənim adımdan anana verərsən.
 
 Covanni Mürvət qarıdan qiymətli bəzək şeylərini almağa tərəd-dud edirdi. Qurban kişi dilləndi:
 

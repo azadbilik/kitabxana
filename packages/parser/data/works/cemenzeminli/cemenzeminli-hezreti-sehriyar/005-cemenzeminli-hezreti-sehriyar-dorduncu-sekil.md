@@ -67,7 +67,7 @@ Qastonde - Mustaz. Şərq dostu həsəbilə böyük məqsədiniz yolunda üzəri
 
 **Süleyman Salehbəy** (bir az yerindən qalxaraq). Buyursunlar! Məmnuniyyətlə. (Qoca təqdim olunub, göstərilən yerdə oturur).
 
-**Diyodone** (təsbih çıxarıb çevirərək). Qardaş, təşrifinizdən dolayı son dərəcə məmnunam. “Əl məmununə üxüvvət” – deyə buyurulmuş. Sizi görərək köhnə fərəhli xatirələrim çanlanır... (Sükut). Hələ gənc idim. Əlcəzairdə xidmətdə idim. Quranı-Kərimi oxuyub hər yolunu buldum (dəsmalı ilə gözlərini silir)... Xristianlığı atıb islamiyyət qəbul etdim... O zaman sünnət məsələsi məni çox qorxudurdu. Dedim qanım zəhərlənər... Arvad da deyirdi: “A kişi, birdən pis kəsərlər, ziyanlıq olar”... Sonra Həzrəti-Məhəmmədin din yolundakı fədakarlıqlarını xatırlayıb, mən da sünnəti fəda etdim...(Gülümsünür).
+**Diyodone** (təsbih çıxarıb çevirərək). Qardaş, təşrifinizdən dolayı son dərəcə məmnunam. “Əl məmununə üxüvvət” – deyə buyurulmuş. Sizi görərək köhnə fərəhli xatirələrim canlanır... (Sükut). Hələ gənc idim. Əlcəzairdə xidmətdə idim. Quranı-Kərimi oxuyub hər yolunu buldum (dəsmalı ilə gözlərini silir)... Xristianlığı atıb islamiyyət qəbul etdim... O zaman sünnət məsələsi məni çox qorxudurdu. Dedim qanım zəhərlənər... Arvad da deyirdi: “A kişi, birdən pis kəsərlər, ziyanlıq olar”... Sonra Həzrəti-Məhəmmədin din yolundakı fədakarlıqlarını xatırlayıb, mən da sünnəti fəda etdim...(Gülümsünür).
 
 Şimdi də durur. Yazı masasının üzərində mıxdan asmışam. (dəsmalı ilə gözlərini silir)... Evə qonaq gəldikdə arvad fəxr ilə göstərər...
 

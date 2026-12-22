@@ -33,7 +33,7 @@ Tarçı, köklə sarı simi,
 Bir şey çal ellər eşqinə!
 Günəş qızıl, dünya yaşıl.
 Gülümsəyir işıl-işıl
-Duyan könullər eşqinə.
+Duyan könüllər eşqinə.
 Durma, köklə sədəf tarı,
 Səbrimizin yarpaqları
 Töküldü yellər eşqinə.

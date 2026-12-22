@@ -535,7 +535,7 @@ Valid. Baş üstə.
 
 Qurban. Heç bir dəyişiklik görmürəm. Mənim təsəvvürümə görə indi sənin başın tavana dəyməli idi, çiyinlərin—divarlara. (Gedir, yenə qayıdır.) Bəlkə də birinci dəfə, Valid, bu qərara gəlirəm ki, yaxınlarda pensiyaya çıxmaq olar. Bulvarda yaşıdlarımla domino vurmağa. Bir dənə siqaret ver.
 
-*Siqareti götürür, gedir. Valid çaşqın bir halda var-gəl edir, laqeydcəsinə maqnitofonu işə salır, stulu kənara çəkir, əyləşib üzünü əlləri ilə artür. Maqnitofondan qarışıq səslər, çırtıltı eşidilir, Sonra sakitlik çökür. Sükut içində birdən-birə kim isə klavesin çalır. İşıq sönür, yenidən yanır. Valid və Tahirə məntəqənin yanında, skamyada əyləşiblər. Valid göy kostyumda, Tahirə—ağ paltardadır.*
+*Siqareti götürür, gedir. Valid çaşqın bir halda var-gəl edir, laqeydcəsinə maqnitofonu işə salır, stulu kənara çəkir, əyləşib üzünü əlləri ilə örtür. Maqnitofondan qarışıq səslər, çırtıltı eşidilir, Sonra sakitlik çökür. Sükut içində birdən-birə kim isə klavesin çalır. İşıq sönür, yenidən yanır. Valid və Tahirə məntəqənin yanında, skamyada əyləşiblər. Valid göy kostyumda, Tahirə—ağ paltardadır.*
 
 Tahirə. Hava soyuqlaşdı.
 

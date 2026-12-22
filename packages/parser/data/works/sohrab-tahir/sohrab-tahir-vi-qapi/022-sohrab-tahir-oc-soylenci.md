@@ -136,7 +136,7 @@ Bayqın qaldı yerindəcə gənc ana.
 İlan ödü olur hərdən gül suyu.
 
 Üstüağa söylədilər bu işi,
-Mehcə gəlub Manay ilə görüşüb,
+Mehcə gəlib Manay ilə görüşüb,
 Sonra tutub o doğrayıb Yürüşü,
 İlan ödü olur hərdən gül suyu.
 

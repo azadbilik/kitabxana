@@ -459,7 +459,7 @@ Dünya nur içində cilvələnirdi.
 Alıb öz çiynindən dumanı, çəni
 Dağlar işıq-işıq zirvələnirdi.
 
-Gunəşin yoluna çıxıb aşırım,
+Günəşin yoluna çıxıb aşırım,
 Hələ novalarda qar şırım-şırım.
 Bir taya buludu küləklər yorub;
 Gedib sıldırıma sığınıb durub.

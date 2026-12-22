@@ -842,7 +842,7 @@ Neyləyim, Qəmər can, mübarizəsiz olmur.
 
 **Qəmər**
 
-Heç olmasa, nişanlısının yanında onu pert eləməyin, bu günlər toyları olacaq.
+Heç olmasa, nişanlısının yanında onu pərt eləməyin, bu günlər toyları olacaq.
 
 **Yusif**
 
@@ -1148,7 +1148,7 @@ Eybi yoxdur, siz də yığıb-yığıb birdən partladınız. Axırda onlara yam
 
 **Camal**
 
-Hələ harasıdır! Gör nələr eləyəcəyəm. Yusif elə bilirdi ki, məni rəisliyidən çıxardıb onu qoyacaqlar. Gözlədiyi gözündə qaldı. Məni çıxartdılar, nişanlımı qoydular. Nə təfavütü var? O reis, mən baş mühəndis. Sən sabahdan gəlib, Yusifin başındakı dəyirmana baxarsan. Amma ürəyimdən deyil. Mindilli, istəyirəm qızı vurum qoltuğuma, birbaş Bakıya... Orada məni o saat bir məsul işə təyin eləyəcəklər, onda gör Yusifdən, doğrayıb bir Yusif də çıxardıram, ya yox?..
+Hələ harasıdır! Gör nələr eləyəcəyəm. Yusif elə bilirdi ki, məni rəisliyidən çıxardıb onu qoyacaqlar. Gözlədiyi gözündə qaldı. Məni çıxartdılar, nişanlımı qoydular. Nə təfavütü var? O rəis, mən baş mühəndis. Sən sabahdan gəlib, Yusifin başındakı dəyirmana baxarsan. Amma ürəyimdən deyil. Mindilli, istəyirəm qızı vurum qoltuğuma, birbaş Bakıya... Orada məni o saat bir məsul işə təyin eləyəcəklər, onda gör Yusifdən, doğrayıb bir Yusif də çıxardıram, ya yox?..
 
 **Mindilli**
 

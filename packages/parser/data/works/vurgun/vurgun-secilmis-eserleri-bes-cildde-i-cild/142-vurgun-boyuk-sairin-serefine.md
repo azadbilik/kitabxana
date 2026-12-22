@@ -72,6 +72,6 @@ Bu bayram günündə bəzənməliyəm.
 Şairlər oylağı, ey əziz Vətən!
 Söylə, tanışmıdır sənə Onegin?
 Bilirəm Puşkini çoxdan sevirsən...
-Qizın da, oğlun da əzbərdən desin:
+Qızın da, oğlun da əzbərdən desin:
 Bizdə şeir də var, sənət də vardır!
 Şairə, sənətə hörmət də vardır!..

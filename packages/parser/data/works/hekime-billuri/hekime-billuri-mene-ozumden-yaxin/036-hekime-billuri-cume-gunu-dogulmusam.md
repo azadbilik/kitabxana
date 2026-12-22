@@ -47,7 +47,7 @@ Yazıq anam, o qul anam
 Zahirindən alışmamış,
 Məndən ötrü danışmamış...
 Ürəklərdən nigaranlıq,
-Telaş, qorxu yoxa çıxmış.
+Təlaş, qorxu yoxa çıxmış.
 Mən dünyaya göz açandan
 Evimizə, süfrəmizə bolluq axmış...
 Nələr olmur bu dünyada;

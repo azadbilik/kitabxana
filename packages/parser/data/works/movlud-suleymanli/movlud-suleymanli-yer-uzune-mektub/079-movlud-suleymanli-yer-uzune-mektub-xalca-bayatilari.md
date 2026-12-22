@@ -53,7 +53,7 @@ Dediyim kimi tarix yalnız kağıza yazılmır, tarix daşlara da yazılır. Yal
 
 doğru olar; tarixi güclü xarakteri olan, mənəviyyatca zəngin, istedadlı xalqlar yaradır və yaşadır.
 
-Su yatağından çıxanda daha asanlıqla axar, çünki ətrafına yayılır, yayıldıqca dayazlaşır, yeni, yad torpaqlara hopa-hopa axır, bilmir ki, bu onun yox olmağıdır. Özünün də xəbəri olmadan bir zaman döğrudan da yoxa çıxır. Tarix də belədir, “yatağından” çıxdı, yox olur, çünki artıq gerçəyi ifadə etməyəcək...
+Su yatağından çıxanda daha asanlıqla axar, çünki ətrafına yayılır, yayıldıqca dayazlaşır, yeni, yad torpaqlara hopa-hopa axır, bilmir ki, bu onun yox olmağıdır. Özünün də xəbəri olmadan bir zaman doğrudan da yoxa çıxır. Tarix də belədir, “yatağından” çıxdı, yox olur, çünki artıq gerçəyi ifadə etməyəcək...
 
 Yer üzündə hər şeyiylə, - ədəbiyyatıyla, incəsənətiylə, musiqisi, adət ənənəsi-gələnəkləriylə maraqlı xalqlar çoxdur. Bütün bu maraq axır üstümə, bu da dünyagörüşüdür ki, adına TARİX də demək olar və elə belə də deyilir.
 

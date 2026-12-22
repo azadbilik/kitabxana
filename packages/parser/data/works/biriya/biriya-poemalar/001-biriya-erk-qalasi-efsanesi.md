@@ -689,7 +689,7 @@ Dedi ki: - Ay ana, ağzını bir aç,
 O şirin dilindən alım bircə maç.
 Söylədi, ümidim sənə çox idi,
 Bu işdə köməyim, ana, yox idi.
-Çarəsiz dərdimə etmişən əlac,
+Çarəsiz dərdimə etmisən əlac,
 Daha heç bir şeyə yoxdur ehtiyac.
 Səhər gedib baxsın böyük hökmran,
 Xüddamın sözünü etsin imtahan.

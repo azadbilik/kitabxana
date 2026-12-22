@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Günlərin birində eşitdim ki, aşıq dostum evlənib, ayınnan-uyunnan da(şey-şüy)alıb getdim təzə ailənin “gördüsünə”. Xoş-beş, ordan-burdan, anrıdan-bəridən, hancarısan, necesən? Gəlinin ayağı sayalı, başı dövlətli, dırnağı bərk olsun, qulluğu-zadı necədi, göntöy, söz
+Günlərin birində eşitdim ki, aşıq dostum evlənib, ayınnan-uyunnan da(şey-şüy)alıb getdim təzə ailənin “gördüsünə”. Xoş-beş, ordan-burdan, anrıdan-bəridən, hancarısan, necəsən? Gəlinin ayağı sayalı, başı dövlətli, dırnağı bərk olsun, qulluğu-zadı necədi, göntöy, söz
 
 Pah, dediyimə peşiman olmadımmı? “Dəli qızın dərdi varmış” dost dediyim Aşıq cumub sazı götürmədimi? Balaca daxmada özünə yr eləyib:
 

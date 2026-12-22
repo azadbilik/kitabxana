@@ -98,7 +98,7 @@ Doğrudur, Ərknaz xanım hər yerdə oğlunu ağız dolusu tərifləməkdən do
 
 – Nə olmuşdu bəyəm? Çoğrafıyadan da zəif? Yəni Ramiz o qədər əfəl oldu ki, dağların, dəryaların adını da saya bilmədi? Mənim oğlum həmin dağları aşıb, dəryaları ötüb dönə-dönə gəzməli yerlərə gedəndə, çoxları heç Bakıdan qırağa çıxmamışdı. Kislovodskə, Soçiyə, Moskvaya onu atası neçə dəfə özü aparıb, indi götürüb coğrafiyadan uşağa iki yazıblar. Yox! Gözləri götürmür! Məktəbdəkilər bizim uşağı aşkar gözümçıxdıya salmaq istəyirlər, ögey baxırlar, ögey!..
 
-Əri mane olmasaydı, bəlkə Ərknaz xanım coğrafıya müəllimi ilə savaşacaq, kim bilir necə ağır sözlər deyəcəkdi.
+Əri mane olmasaydı, bəlkə Ərknaz xanım coğrafiya müəllimi ilə savaşacaq, kim bilir necə ağır sözlər deyəcəkdi.
 
 Üçüncüsü də bu idi ki, Ərknaz xanım oğlunun ali məktəbə düzələcəyinə arxayın idi. Xəyalına qoymuşdu ki: "İmtahan zamanı müəllim tutub hazırlaşdıraram, atası da sözü keçəndir, tapşırar. Bir də Moskva məktəblərinə gedən az olur. Ramizdən yaxşı kimi götürəcəklər..."
 
@@ -116,7 +116,7 @@ Oğlunun adını qəbul olunanlar siyahısında görməyəndə Ərknaz xanım t�
 
 Ramiz oxumağa gedəndən Ərknaz xanımın yarı canı da onunla getmişdi. İndi oğul sözü-söhbətini əvvəlkindən də beşqat artıq iştaha və həvəslə danışsa da, ürəyini sakit edə bilmirdi. Ramizə halva, şəkər-çörək bişirir, səbət-səbət meyvə göndərir, həftəbaşı bir bağlama yola salırdı. Söz yox ki, bu bağlamaları poçtla, adi qayda ilə göndərsə, gecikəcəyini, bəlkə xarab olacağını güman edirdi. Ona görə hər dəfə Moskva qatarını yola salmağa çıxır, bağlamanın ya xörəyi tanışlardan birinin kupesinə qoyur, oğluna teleqram vururdu ki: "Ramiz, ayın fılanında 19-cu qatarı qarşıla. Vaqon nömrə filan, dostumuz filankəsdə əmanətin var! Öpürəm. Anan!"
 
-Ramiz qəbul olunandan sonra poçtalyonlar inşaat institutuna çox get-gəl eleyirdilər. Görürdün bu qarabuğdayı oğlana hey kağız, teleqram, bağlamalar gəlir. Poçtalyonlar onu dərsdə, idman meydançasında, konsert zalında tapır, tələsik qol çəkdirib gedirdilər. Səhərlər saat doqquzda-onda isə Ramizi arıq, büzüşmüş bir oğlanla vağzalda - vaqon ayağında "əmanətini" almağa gələn görərdin. Bu əmanətlər onu, demək olar ki, təngə gətirmişdi. Gələn əmanəti alıb minik tapmaq, evə gətirmək, açıb yerbəyer eləmək, taxtanı, torbanı, kağızı aparıb zibilxanaya atmaq özü bir iş idi. Ramizdə bu səliqəyə hövsələ yox idi. Bir dəfə üzüm səbətini vaqondan götürüb aparmaq istəyəndə milçəklər boğanaq kimi koma ilə uçdu. Səbətin altından axan su isə Ramizin təzəcə geyindiyi triko kostyumu buladı.
+Ramiz qəbul olunandan sonra poçtalyonlar inşaat institutuna çox get-gəl eləyirdilər. Görürdün bu qarabuğdayı oğlana hey kağız, teleqram, bağlamalar gəlir. Poçtalyonlar onu dərsdə, idman meydançasında, konsert zalında tapır, tələsik qol çəkdirib gedirdilər. Səhərlər saat doqquzda-onda isə Ramizi arıq, büzüşmüş bir oğlanla vağzalda - vaqon ayağında "əmanətini" almağa gələn görərdin. Bu əmanətlər onu, demək olar ki, təngə gətirmişdi. Gələn əmanəti alıb minik tapmaq, evə gətirmək, açıb yerbəyer eləmək, taxtanı, torbanı, kağızı aparıb zibilxanaya atmaq özü bir iş idi. Ramizdə bu səliqəyə hövsələ yox idi. Bir dəfə üzüm səbətini vaqondan götürüb aparmaq istəyəndə milçəklər boğanaq kimi koma ilə uçdu. Səbətin altından axan su isə Ramizin təzəcə geyindiyi triko kostyumu buladı.
 
 Ramiz anasına dönə-dönə yazır, telefonla deyirdi ki: "Göndərməyin, heç şey lazım deyil, xörək də, meyvə də xarab olur, nahaq yerə zəhmət çəkməyin!"
 

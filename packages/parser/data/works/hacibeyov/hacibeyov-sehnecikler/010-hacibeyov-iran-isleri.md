@@ -19,7 +19,7 @@ status: DRAFT
 
 **Əmir Bahadır**. Bu dəsti-xəttdir və içində də yazdırmışam ki, məşrutə şəriyyətə xilafdır və məclis də olmayacaqdır.
 
-**Şah**. Bəs biz vədə vermişik ki, axı bu günlərdə məclisi açaq, neinki bilmərrə bağlayaq.
+**Şah**. Bəs biz vədə vermişik ki, axı bu günlərdə məclisi açaq, nəinki bilmərrə bağlayaq.
 
 **Əmir Bahadır**. Sənə qurban olum, fərman sənindir, ancaq məclisi əgər bir də açsaq, nə qədər ki, İranda molla var, yəni İranın yarısı bir iğtişaş salarlar ki, Təbriz iğtişaşı onun yanında zərafət hesab olunar. Əgər mən qocanın bu sözlərinə inanmırsınızsa (*ağzını qapıya tərəf tutub çağırır*), Şeyx Fəzlullah, ay Şeyx Fəzlullah!
 

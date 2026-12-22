@@ -44,7 +44,7 @@ Qarğa söz alır, bir sağa-qırr eləyir, bir sola, boğazını arıtlayır ki
 
 -Hə yaxşı, aydındı, keç otur...
 
-Sərçəyə söz verirlər. Sərçə çixır meydana, gözünü yumub ağzını açır, ürəyini boşaldır, heç kim də heç nə anlamır. Ovçu Əhməd soruşur ki, bəs bayquş hanı?
+Sərçəyə söz verirlər. Sərçə çıxır meydana, gözünü yumub ağzını açır, ürəyini boşaldır, heç kim də heç nə anlamır. Ovçu Əhməd soruşur ki, bəs bayquş hanı?
 
 Deyirlər, bayquş endir eləyib gəlmədi. Ovçu Əhməd deyir, - gedin ona çatdırın ki, ömrü boyu gündəlik yeməyini alacaq, gəlsin.
 
@@ -132,7 +132,7 @@ Ovçu Əhməd ayaqlarının ucuna qalxdı, ayağını qaldırdığı yerdən də
 
 -Ovçu Əhməd yaxın dur, cənə söykənim, yıxılacam indi.
 
-Ovçu Əhməd ayaqları altına baxdı, təzəcə buta bağlamaqda olan Lalə başını torpağa qoymuşdu. Ləçəkləri balaca quş qanadları təki cırpınırdı.
+Ovçu Əhməd ayaqları altına baxdı, təzəcə buta bağlamaqda olan Lalə başını torpağa qoymuşdu. Ləçəkləri balaca quş qanadları təki çırpınırdı.
 
 -Anam bu yamacdandı, Ovçu Əhməd, atam o yamacdan. Bununla min dönəmdi gəlirəm...
 

@@ -27,7 +27,7 @@ Pozmagilən halını, şirkətə get hər səhər,
 Millətə sən baxma heç, qənd-şəkər al sat, dadaş!
 
 Sor qanını məxluqun, toplagilən sərvəti,
-Kef elə afaqdə, zovq ilə çək ləzzəti,
+Kef elə afaqdə, zövq ilə çək ləzzəti,
 Ölsə acından kasıb, yox sənə bir zəhməti,
 Haqqını qəsb etgilən, dinsə kötək vur, savaş,
 Millətə sən baxma heç, qənd-şəkər al sat, dadaş!
@@ -41,7 +41,7 @@ Millətə sən baxma heç, qənd-şəkər al sat, dadaş!
 Bəzi fırıldaqçılar mənfəət etsin gərək,
 Soymağa yoxsulları daima qursun kələk,
 Qəndi ucuz eyləsə, sonra tapılmaz çörək,
-Ac, susuz, uryan qalıb xəlq olacaq dilxəraş,
+Ac, susuz, üryan qalıb xəlq olacaq dilxəraş,
 Millətə sən baxma heç, qənd-şəkər al sat, dadaş!
 
 Badəni ver şairə, məst elə tez, saqiya,

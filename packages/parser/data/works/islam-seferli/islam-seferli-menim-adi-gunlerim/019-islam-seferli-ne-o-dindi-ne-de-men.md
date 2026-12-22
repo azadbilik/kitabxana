@@ -14,7 +14,7 @@ status: DRAFT
 Yada düşdü ülkər gözlüm,
 Könlüm quşu ucar oldu.
 Axır gəlib yar mülkündə
-Bir sevdaya duçar oldu.
+Bir sevdaya düçar oldu.
 
 Bir dan üzü yola çıxdım,
 Hər qayaya, daşa baxdım.

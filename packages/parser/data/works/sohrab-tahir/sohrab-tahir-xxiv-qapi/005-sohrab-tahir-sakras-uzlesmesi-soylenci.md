@@ -33,7 +33,7 @@ Gözləmirdi bu döyüşü tanrılar.
 
 Öncə qılınc, sonra topbuz, sonra ox,
 Sonra yumruq, sonra təpik, sonra xox,
-Bu doyüşdə ölçü-biçi var, ya yox,
+Bu döyüşdə ölçü-biçi var, ya yox,
 Gözləmirdi bu döyüşü tanrılar.
 
 Çəkişmələr, güləşmələr qurtardı,

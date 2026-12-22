@@ -103,7 +103,7 @@ Professor bir papiros da yandırdı:
 
 – Bilirəm. Amma ləzzət ala-ala yazmışam, professor.
 
-Professor durub gəzindi. Pəncərənin ağzına gəlib İçərişəhərin diş-diş hasarına baxdı. Daşın üstünə bir ağ göyərçin qonub qanadının altını dimdikləyir, özünü günə verirdi. Salmanın gözləri qarşısında acılan mənzərə onun düşüncəsinə bir işıq gətirdi. Elə bil o, bayaq dolaşdırdığı düyünü açmağın çəmini tapdı. Sevincək geri döndü:
+Professor durub gəzindi. Pəncərənin ağzına gəlib İçərişəhərin diş-diş hasarına baxdı. Daşın üstünə bir ağ göyərçin qonub qanadının altını dimdikləyir, özünü günə verirdi. Salmanın gözləri qarşısında açılan mənzərə onun düşüncəsinə bir işıq gətirdi. Elə bil o, bayaq dolaşdırdığı düyünü açmağın çəmini tapdı. Sevincək geri döndü:
 
 – Səni təbrik eləyirəm! Yazmısan, əcəb eləmisən, mübarəkdi! Bizdən qalan ancaq əsər olacaq. Şair yaxşı deyib:
 

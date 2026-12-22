@@ -25,7 +25,7 @@ Yox bir könül ki, olmaya onda məhəbbətin.
 Vicdanın incə, məsləkü amalın incədir,
 Yüksəlmiş incəliklə bütün şənü şövkətin.
 
-Xəlqin, hökumətin, vətənin isteyir səni,
+Xəlqin, hökumətin, vətənin istəyir səni,
 Sən də bir üzvüsən, gözəlim, incəsənətin.
 
 Təhsinə var ləyaqətin, ey səhnə xadimi,

@@ -61,7 +61,7 @@ Anam gülərək dedi:
 
 ### Tağı əmi
 
-Əmim Mirzə Məmmədin üç oğlu var idi: Tağı, Aslan, Mehdi. Tağı böyük, Mehdi kiçik qardaş idi. Sonunçu İranda tibb təhsil edərdi. O, İrana gedən zaman mən çox kiçik olduğuma görə yadıma gəlmir. Qardaşlardan yalnız Tağı evli idi. Onun məndən iki yaş kiçik Məmmədağa adlı bir oğlu var idi. Bu, mənim oyun yoldaşım idi. Tağı əmi sair əmizadələrimə nisbətən məndə böyük tə’sir buraxmışdı. Səxavətli, rəhmdil, həlim təbiətli bu şəxs öz xasiyyəti cəhətincə hamının hörmətini qazanmışdı. Atam kimi onun da ova artıq həvəsi var idi. Qızılquş, qırğı, tula saxlayıb, ölənə kimi ondan əl götürmədi. Ata məhəbbətini görmədimsə də, atalıq məhəbbətini bu sevkili əmizadəmdə gördüm. Tağı əmi quşçular arasında məşhur idi. O, bəslədiyi quşun önündən bir qırğovul qaçıb canını qurtara bilməzdi. Ov tulaları da çox tə’limli olardılar.
+Əmim Mirzə Məmmədin üç oğlu var idi: Tağı, Aslan, Mehdi. Tağı böyük, Mehdi kiçik qardaş idi. Sonuncu İranda tibb təhsil edərdi. O, İrana gedən zaman mən çox kiçik olduğuma görə yadıma gəlmir. Qardaşlardan yalnız Tağı evli idi. Onun məndən iki yaş kiçik Məmmədağa adlı bir oğlu var idi. Bu, mənim oyun yoldaşım idi. Tağı əmi sair əmizadələrimə nisbətən məndə böyük tə’sir buraxmışdı. Səxavətli, rəhmdil, həlim təbiətli bu şəxs öz xasiyyəti cəhətincə hamının hörmətini qazanmışdı. Atam kimi onun da ova artıq həvəsi var idi. Qızılquş, qırğı, tula saxlayıb, ölənə kimi ondan əl götürmədi. Ata məhəbbətini görmədimsə də, atalıq məhəbbətini bu sevkili əmizadəmdə gördüm. Tağı əmi quşçular arasında məşhur idi. O, bəslədiyi quşun önündən bir qırğovul qaçıb canını qurtara bilməzdi. Ov tulaları da çox tə’limli olardılar.
 
 Mən əvvəllərdə quşların adlarını, növlərini, yaşayışlarını, xasiyyətlərini bilməzdim. Çalağan ilə quzğuna fərq qoymazdım. Onları mənə öyrədən Tağı əmi oldu. Göyün üzündə bir qara nöqtə görünən alıcı quşu mənə göstərərək deyərdi:
 
@@ -221,7 +221,7 @@ Mən buna çox şad idim. Şənkül və Axtar məndən də artıq şad idilər. 
 
 – Bax, oğlum, günəşdə gəzmə, çayda çimmə, yoxsa qızdırarsan, – deyə tapşırdı. Lakin özü də bilirdi ki, bunlara əməl olunmayacaqdır. Yola düşdük. Şənkül ilə Axtar arabanın ağır ayağı ilə gedə bilməyib gah irəli qaçırdılar, gah da qayıdıb qarşımıza gəlirdilər. Ağdamdan Çəriyə 9–10 kilometr yol idi. Çərinin tarlalarına çatdığda Axtar ilə Şənkül ovlamağa başladılar. Tağı əminin gözləri tulalarda idi.
 
-– Axtar ovun izinə düşmüşdü. Qırğını mənə ver, – deyə Tağı əmi arabadan düşdü. Mən qırğını ona verdim. Tağı əmi qırğının qayışını açdı. Bu halda Axtar sağ ayağını qaldıraraq marığa durdu. Tağı əmi qırğını ovçuna aldı. Axtara yaxınlaşaraq:
+– Axtar ovun izinə düşmüşdü. Qırğını mənə ver, – deyə Tağı əmi arabadan düşdü. Mən qırğını ona verdim. Tağı əmi qırğının qayışını açdı. Bu halda Axtar sağ ayağını qaldıraraq marığa durdu. Tağı əmi qırğını ovcuna aldı. Axtara yaxınlaşaraq:
 
 – Axtar, bas – deyə əmr etdi. Tula o saat özünü bildirçinin üstünə atdı. Bildirçin pırıltı ilə qalxdı. Tağı əmi qırğını kəmşədi. Bildirçin əlli addım qaçmamışdı ki, qırğı onu havada çaynağına alıb yerə endi. Mənzilə gəlib çatınca Tağı əmi altı bildirçin tutdu.
 
@@ -292,13 +292,13 @@ Tağı əmi ilandan əsla çəkinməzdi. Bir balaca ağac ilə başından basıb
 
 – Daha kifayət edər, – deyə Tağı əmi evə tərəf döndü. Bir az getmişdik ki, Şənkül ayağını qaldıraraq Tağı əminin üzünə baxdı.
 
-– Bu da Şənkülün xatiri üçün, – deyə Tağı əmi qırğını ovçuna aldı. Şənkül bunu gördükdə özünü bildirçinin üstünə atdı. Qırğı bu son bildirçini də tutdu. Tağı əmi bunu qırğıya vermək istədikdə:
+– Bu da Şənkülün xatiri üçün, – deyə Tağı əmi qırğını ovcuna aldı. Şənkül bunu gördükdə özünü bildirçinin üstünə atdı. Qırğı bu son bildirçini də tutdu. Tağı əmi bunu qırğıya vermək istədikdə:
 
 – Tağı əmi, o bildirçini öldürmə, mənə ver, onu evə diri aparacağam, – deyə rica etdim.
 
 – Yaxşı, al bunu. Torbadan bir bildirçin ver, qırğıya yedirdim.
 
-Mən Tağı əmiyə bir ölü bildirçin verdim, o da diri bildirçini mənə verdi. Bildirçini çibimdə əlimlə tutmuşdum. Zavallı heyvançığın ürəyi elə döyünürdü ki, deyəsən bu saat partlayıb, canı çıxacaqdı.
+Mən Tağı əmiyə bir ölü bildirçin verdim, o da diri bildirçini mənə verdi. Bildirçini cibimdə əlimlə tutmuşdum. Zavallı heyvançığın ürəyi elə döyünürdü ki, deyəsən bu saat partlayıb, canı çıxacaqdı.
 
 Fikrim daim bunda olaraq necə qayıdıb ilan olan kola çatdığımızı bilmədim. Tağı əmi ilanı göstərərək dedi:
 
@@ -310,7 +310,7 @@ Mənim yenə də fikrim çibimdəki quşda olaraq, ilana məhəl qoymadım. Tağ
 
 – Yox, Tağı əmi, mən yorulmamışam, amma acmışam.
 
-Yorulmağımı boynuma almadım ki, Tağı əmi bir də məni ova aparmaz. Lakin məni qəmkin və pərişan edən çibimdəki quşçuğaz idi, ona çox acıyırdım. İndi bunu Tağı əmidən almağıma peşman idim. Bu torbada başları kəsilmiş quşlara heç də acımırdım. Onları bu diridən xoşbəxt hesab edirdim. Onlar ölüb getmiş, daha bir də dirilib oxumayacaqlar, yuva tikib bala çıxarmayacaqlar... Yenə də quşçuğazın ürəyi döyünürdü. Bir an rahat olmurdu. Bu isə mənə tə’sir edirdi. Nə edim? Buraxımmı? Onda Tağı əmi mənə nə deyər? Məni sevməz, bir də ova aparmaz. Yox, bu yaramaz, – deyə fikrimi dəyişdirmək istədim. Lakin çibimdə ürəyi döyünən heyvançıq mənim də ürəyimin döyünməsinə səbəb oldu. Daha səbrim tükənmişdi. Quşu azad etməkdən artıq, özümü bu əzabdan xilas etmək fikrində idim. Axırda belə bir hiylə gəldim: bir az Tağı əmidən kəriyə qalaraq, əlimi çibimdən çıxarıb:
+Yorulmağımı boynuma almadım ki, Tağı əmi bir də məni ova aparmaz. Lakin məni qəmkin və pərişan edən çibimdəki quşçuğaz idi, ona çox acıyırdım. İndi bunu Tağı əmidən almağıma peşman idim. Bu torbada başları kəsilmiş quşlara heç də acımırdım. Onları bu diridən xoşbəxt hesab edirdim. Onlar ölüb getmiş, daha bir də dirilib oxumayacaqlar, yuva tikib bala çıxarmayacaqlar... Yenə də quşçuğazın ürəyi döyünürdü. Bir an rahat olmurdu. Bu isə mənə tə’sir edirdi. Nə edim? Buraxımmı? Onda Tağı əmi mənə nə deyər? Məni sevməz, bir də ova aparmaz. Yox, bu yaramaz, – deyə fikrimi dəyişdirmək istədim. Lakin cibimdə ürəyi döyünən heyvançıq mənim də ürəyimin döyünməsinə səbəb oldu. Daha səbrim tükənmişdi. Quşu azad etməkdən artıq, özümü bu əzabdan xilas etmək fikrində idim. Axırda belə bir hiylə gəldim: bir az Tağı əmidən kəriyə qalaraq, əlimi çibimdən çıxarıb:
 
 – Vay, yıxıldım! – deyə özümü yerə atdım. Bildirçin çibimdən çıxıb pırıltı ilə uçmağa başladı. Qırğı bunu gördükdə çırpınıb Tağı əminin əlindən çıxdı. Ayaqlarından uzun qayış sallana-sallana bildirçini tutub yerə endi. Tağı əmi onu qırğının əlindən alıb başını kəsdi. Sonra iki bölük edərək tulalara atdı.
 
@@ -328,7 +328,7 @@ Qayıb kişinin əvvəli mal-qaralı, qoyun-sürülü, dövlətli bir kəndli id
 
 – Əlbəttə arvadımın, – deyə cavab verərdi. Qayıb kişinin bu itə belə məhəbbət bağlaması hamını heyrətə gətirirdi. Səbəbini arayanlar deyirdilər ki, bir falçı onu inandırıb ki, nə qədər Qaraqıllı sağdır, sən bir zaman, yenə əvvəlki kimi dövlət sahibi olacaqsan.
 
-İtin özünə gəldikdə, adi çoban itlərindən xeyli iri, güvvətli, çəsur və hünərli bir heyvan idi. Uzun qara tükləri onu çox heybətli göstərirdi. Qaraqıllının qorxusundan bir gurd Qayıbın sürüsünə yaxın gələ bilməzmiş. «Qayıbın iti» adı ilə ətrafda məşhur olaraq, bu köpək dillərdə zərbi-məsəl kimi söylənirdi. Birisi itini çox tə’rif etdikdə:
+İtin özünə gəldikdə, adi çoban itlərindən xeyli iri, güvvətli, cəsur və hünərli bir heyvan idi. Uzun qara tükləri onu çox heybətli göstərirdi. Qaraqıllının qorxusundan bir gurd Qayıbın sürüsünə yaxın gələ bilməzmiş. «Qayıbın iti» adı ilə ətrafda məşhur olaraq, bu köpək dillərdə zərbi-məsəl kimi söylənirdi. Birisi itini çox tə’rif etdikdə:
 
 – Nə çox tə’rif edirsən? Qayıbın iti olmayacaqdır ki, – deyə onun sözünü kəsərdilər.
 

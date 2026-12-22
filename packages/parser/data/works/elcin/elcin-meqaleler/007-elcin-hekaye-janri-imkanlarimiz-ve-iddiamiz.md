@@ -69,7 +69,7 @@ Bütün bunlar doğrudur. Bəs «yaxşının» hesabına «pisin» elə hey artd
 
 Lakin bütün bunlar barədə fikirləşib «yaxşı»nı «pis»dən qorumaq, «yaxşı»nın eynihüquqlu, tərəf-müqabili kimi, «pis»in də iri addımlarla addımlamasına göz yummaq nə dərəcədə normal bir vəziyyətdir?
 
-Daha artıq bir təəssüf hissi ilə qeyd etməliyik ki, tənqid və hekayə münasibətindəki naqislik yalnız bu söylənilənlərlə sona yetmir. Biz «hekayə axını»ndan danışarkən, yuxarıdakı mülahizələri irəli sürərkən təbii ki, bədii-estetik cəhətcə sonük yazılan, necə deyərlər, peşəkarlaşmış (bəzən heç peşəkarlıq da olmayan!) qrafoman yazılarını nəzərdə tuturduq. Lakin Azərbaycan ədəbi tənqidi yalnız bu səpkili yazılardan sərf-nəzər etmir, o, eyni zamanda, istedadlı yazıçıların hekayələrindəki (və nəinki yalnız hekayələrindəki!) zəif cəhətlərə də göz yumur.
+Daha artıq bir təəssüf hissi ilə qeyd etməliyik ki, tənqid və hekayə münasibətindəki naqislik yalnız bu söylənilənlərlə sona yetmir. Biz «hekayə axını»ndan danışarkən, yuxarıdakı mülahizələri irəli sürərkən təbii ki, bədii-estetik cəhətcə sönük yazılan, necə deyərlər, peşəkarlaşmış (bəzən heç peşəkarlıq da olmayan!) qrafoman yazılarını nəzərdə tuturduq. Lakin Azərbaycan ədəbi tənqidi yalnız bu səpkili yazılardan sərf-nəzər etmir, o, eyni zamanda, istedadlı yazıçıların hekayələrindəki (və nəinki yalnız hekayələrindəki!) zəif cəhətlərə də göz yumur.
 
 Qrafoman yazıları ilə mübarizə aparmaq, eyni zamanda redaksiya, nəşriyyat işçilərinə də aiddir (hərçənd bu da tənqidin susmasına bəraət qazandırmır, çünki həmin redaksiya və nəşriyyatlar da bilavasitə tənqidin hədəfi olmalıdır), lakin istedadlı yazıçıların əsərlərinə qarşı diqqətli olmaq, məhz istedaddan çıxış edərək onların əsərlərini (indiki halda hekayələrini) təhlil etmək, estetik araşdırmalar aparmaq, bədii çatışmazlıqları, zəif cəhətləri göstərmək Azərbaycan novellasının gələcək inkişafı naminə ədəbi tənqidin birinci dərəcəli borcu, vəzifəsidir.
 
@@ -195,7 +195,7 @@ Lakin mövzumuzdan kənara çıxmayaq və «Gecə gəzintisi» hekayəsinə qay�
 
 Vəssalam.
 
-Əlbəttə, təkrar edirik, bu gün belə harın qəssablar var və onlara qarşı mübarizə aparmaq Azərbaycan ədəbiyyatının, o cümlədən, Azərbaycan novellasının da vəzifələrindən biridir, lakin bir sabit şərtlə ki, həmin mübarizənin bədii-fəlsəfi təcəssümü dolgun olsun.
+Əlbəttə, təkrar edirik, bu gün belə harın qəssablar var və onlara qarşı mübarizə aparmaq Azərbaycan ədəbiyyatının, o cümlədən, Azərbaycan novellasının da vəzifələrindən biridir, lakin bir sabit şərtlə ki, həmin mübarizənin bədii-fəlsəfi təcəssümü dolğun olsun.
 
 Yazıçı qəzəbi, vətəndaş etirazı «Gecə gəzintisi» hekayəsində özünün bədii həllini tapmayıb, çünki yaxşı bir nəsr təhkiyəsi varsa da, tələb olunan, yəni qələmə alınmış mövzudan doğan fəlsəfi-sosioloji araşdırmalar, psixoloji dərinlik yoxdur; qəssab var, aspirant var, lakin xarakterlər yoxdur; müəllif hekayədə bizim bildiyimizdən artıq bir söz demir və eyni zamanda, bildiklərimizin özünü də mənalandırmır, ümumiləşdirmir, onun qəzəbi də passiv qəzəb və etirazdır, belə bir passivlik isə bədii məğlubiyyətə gətirib çıxarmışdır.
 
@@ -271,7 +271,7 @@ Gəlib qəbrim üstdə rəhmət deyərsən.
 
 Bu mənada «Ürək yaman şeydir»dən əvvəl çap olunmuş «Kür qırağının meşələri»ni xatırlamaq, bizcə, maraqlı olar.
 
-Bu hekayə (müəllif özü onu povest adlandırır) son illərdə Azərbaycan ədəbi mühitində çox mübahisə doğuran, haqqında danışılan əsərlərdən biridir və belə diqqət, bizcə, bir tərəfdən «Kür qırağının meşələri»ndəki mövzu və xarakter yeniliyi ilə, digər tərəfdən isə həmin mövzunun işlənməsində, xarakterlərin təqdimatında bədii təsvir vasitələrinin, təhkiyənin daxili təmkinliyilə, həm də lirik bir təmkinliyilə şərtlənir. Burada müstəqimlik, birbaşalıq olmadığı üçün bəzən Qədir surəti düzgün anlaşılmır, yazıçı movqeyi tənqid tərəfindən düzgün müəyyənləşdirilmir.
+Bu hekayə (müəllif özü onu povest adlandırır) son illərdə Azərbaycan ədəbi mühitində çox mübahisə doğuran, haqqında danışılan əsərlərdən biridir və belə diqqət, bizcə, bir tərəfdən «Kür qırağının meşələri»ndəki mövzu və xarakter yeniliyi ilə, digər tərəfdən isə həmin mövzunun işlənməsində, xarakterlərin təqdimatında bədii təsvir vasitələrinin, təhkiyənin daxili təmkinliyilə, həm də lirik bir təmkinliyilə şərtlənir. Burada müstəqimlik, birbaşalıq olmadığı üçün bəzən Qədir surəti düzgün anlaşılmır, yazıçı mövqeyi tənqid tərəfindən düzgün müəyyənləşdirilmir.
 
 Qədir Ə.Əylislinin yaradıcılığında Əjdərin sələfidir, lakin bu iki surət bir-birinin təkrarı deyil; yazıçı «Kür qırağının meşələri»ndə demədiklərini «Ürək yaman şeydir» hekayəsində demişdir, təqdim etdiyi xarakterlərin mənəvi-psixoloji konsepsiyasını daha da aydınlaşdırmışdır və buna görə də sonra Qədir daha düzgün anlaşılır, daha dəqiq tanınır (yalnız bunu arəm etmək olar ki, Ə.Əylislinin gələcək əsərlərində də məhz belə bir inkişafın, surətlərin bir-birini tamamlaması hadisəsinin şahidi olaq, dediklərinin yenidən söylənməsi hadisəsi ilə rastlaşmayaq).
 
@@ -281,7 +281,7 @@ Qədir ona görə bədbəxt deyil ki, xuliqanlıq edir və camaatın zəhləsini
 
 Bu təzad «Kür qırağının meşələri»ndə özünün yaxşı səviyyəli bədii təsvirini tapmışdır ki, bu yerdə Ə.Əylislinin qələminə və yuxarıda yazdığımız kimi, ümumiyyətlə, Azərbaycan novellasının yaxşı nümunələrınə xas olan incə, həzin bir lirizm mühüm estetik rol oynayır.
 
-Qədirin, Əjdərin bir xarakter kimi Azərbaycan hekayəsindəki yeniliyi ondan ibarətdir ki, həmin xarakterlər qəhrəmana birtərəfli münasibəti sarsıtmışdır. Azərbaycan romanında, pyes və povestində bu məsələ bu və ya digər dərəcədə öz müsbət həllini tapmışdırsa da, Azərbaycan novellasında qədirlərin və əjdərlərin gördüyü iş yenidir və bu yenilik də öz novbəsində, həmin novellanın gələcək inkişafını şərtləndirən mühüm amillərdəndir.
+Qədirin, Əjdərin bir xarakter kimi Azərbaycan hekayəsindəki yeniliyi ondan ibarətdir ki, həmin xarakterlər qəhrəmana birtərəfli münasibəti sarsıtmışdır. Azərbaycan romanında, pyes və povestində bu məsələ bu və ya digər dərəcədə öz müsbət həllini tapmışdırsa da, Azərbaycan novellasında qədirlərin və əjdərlərin gördüyü iş yenidir və bu yenilik də öz növbəsində, həmin novellanın gələcək inkişafını şərtləndirən mühüm amillərdəndir.
 
 «Hekayə həyatdan gəlməlidir!» – bu çağırış, əlbəttə, yeni deyil, lakin bunu doğuran problem bu gün də Azərbaycan novellasında aktualdır: uğurlu bir hekayəni oxuyub «hekayə həyatdan gəlməlidir!» – deyirik, bax, bu hekayədə olduğu kimi – yuxarıda söylədiklərimizdən də görünür ki, belə hekayələr bizdə az deyil; uğursuz bir hekayəni də oxuyub: «hekayə həyatdan gəlməlidir!»
 
@@ -299,13 +299,13 @@ Günlərin bir günündə otuz iki yaşlı kimyaçı mühəndis Vasif Rəfibəyl
 
 Mən təkrar edirəm: o hekayələrdə ki, sənətkarlıqla həyat materialının dolğunlugu arasında vəhdət yaranır, onda İ.Məlikzadə bədii nailiyyət qazanır. Bu baxımdan onun bir sıra kiçik hekayələri yada düşür: «Qarlı bir gün», «Duz» və s. Axırıncı hekayə həcm etibarilə çox kiçikdir, lakin buradakı dürüst həyati detallar, ştrixlər yaxşı bir bədiiliklə təqdim olunduğu üçün, əsər tutarlı emosional təsir gücünə malikdir.
 
-«Duz» hekayəsində kəndi tərif edən heç bir müstəqim fikir, birbaşa deyilmiş, təsvir edilmiş cümlələr, epizodlar yoxdur və söhbət də Bakıda təzəcə instituta qəbul olunmuş kəndli balası Seymurun təbiətindəki naqislikdən gedir. Lakin bu «tənqidi situasiyalar», kənd adamının psixologiyasındakı neqativ cəhətlər bədiilik baxımından məharətlə əks olunduğu üçün, kəndə məhəbbət, sadə, zəhmətkeş, qaygıkeş kənd adamlarına dərin hörmət əsərin əsas qayəsinə çevrilə bilmişdir.
+«Duz» hekayəsində kəndi tərif edən heç bir müstəqim fikir, birbaşa deyilmiş, təsvir edilmiş cümlələr, epizodlar yoxdur və söhbət də Bakıda təzəcə instituta qəbul olunmuş kəndli balası Seymurun təbiətindəki naqislikdən gedir. Lakin bu «tənqidi situasiyalar», kənd adamının psixologiyasındakı neqativ cəhətlər bədiilik baxımından məharətlə əks olunduğu üçün, kəndə məhəbbət, sadə, zəhmətkeş, qayğıkeş kənd adamlarına dərin hörmət əsərin əsas qayəsinə çevrilə bilmişdir.
 
 Əlbəttə, biz həyatiliyin sənətkarlığı üstələdiyi kimi, sənətkarlığın həyatiliyi üstələməsi hadisəsiylə də rastlaşırıq və bunu daha artıq bir naqislik hesab edirik, çünki məhz bu yerdə sənətlə peşəkarlıq arasındakı sərhədin götürülməsi üçün çox münbit şərait yaranır. Bu cəhət bu gün yalnız Azərbaycan yox, ümumiyyətlə, sovet hekayəsində özünü göstərən bir çatışmazlıqdır, həm də ətrafında ciddi yaradıcı söhbət aparmağın vaxtı çatmış bir çatışmazlıqdır ki, ən istedadlı müasir yazıçıların belə əsərlərinə bəzən sirayət edir.
 
 Andrey Bitovun «Albinanın gözü ilə» hekayəsi ilk baxışda ənənəvi hekayə janrının, hətta biz deyərdik ki, «köhnə üslublu» (Çexova qədərki) rus hekayə janrının müasir nümunəsidir. Müəllifin adından ənənəvi giriş («Vot uje v kotorıy raz obraşayus ya k Leve Odoyevtsevu kak k qeroyu s prostoy selyu – vıyasnit, kak i zaçem jil, çeqo mojno ojidat ot neqo v ne slişkom dalekom buduşem, vtayne nadeyus çto estestvennaya posledavatelnost obedinit odnajdı porozn proizvedeniye mnoyu nabeqi na yeqo jizn...»), heç hara tələsməyən bir təhkiyə – XX əsrin kosmos sürəti həm hərfi, həm də, aşağıda görəcəyimiz kimi, məcazi mənada bu hekayədən çox uzaqdır, yeri düşdükcə, bilavasitə oxucuya müraciət, ümumi mühakimələrdən çıxış edərək mətləbə keçmək...
 
-Lakin bütün bunlar yalnız ilk baxışda zahiri oxşarlıqdır, daha dəqiq desək, usta qələmlə işlənmiş stilizasiyadan doğan bir oxşarlıqdır. Daxildə isə – biz bunu yazmasaq səmimi olmarıq – bir snobluq movcuddur və bu snobluq özünü yalnız onda göstərmir ki, Albinagilin pişiyinin adı Jilbertadır (!), yaxud müəllif Albinanın atasının məşhur inşaatçı olduğunu nəzərə çarpdırmaq üçün onun məhz Parisdə və Berndə binalar tikdiyini yazır və yaxud da Mitya əmi məhz Girlandoyonun əsərlərinin reproduksiyasına baxır.
+Lakin bütün bunlar yalnız ilk baxışda zahiri oxşarlıqdır, daha dəqiq desək, usta qələmlə işlənmiş stilizasiyadan doğan bir oxşarlıqdır. Daxildə isə – biz bunu yazmasaq səmimi olmarıq – bir snobluq mövcuddur və bu snobluq özünü yalnız onda göstərmir ki, Albinagilin pişiyinin adı Jilbertadır (!), yaxud müəllif Albinanın atasının məşhur inşaatçı olduğunu nəzərə çarpdırmaq üçün onun məhz Parisdə və Berndə binalar tikdiyini yazır və yaxud da Mitya əmi məhz Girlandoyonun əsərlərinin reproduksiyasına baxır.
 
 Məsələ bunda deyil.
 

@@ -9,7 +9,7 @@ sourceNote: 'https://archive.org/details/Seilmisrlri-Mhmmdhseynhriyar'
 isDefault: true
 status: DRAFT
 ---
-Eşqində bir ömür məni tutdu kədər, eləm,
+Eşqində bir ömür məni tutdu kədər, ələm,
 Aşiq də olmadın biləsən ki, nə çəkmişəm!
 
 Eşq ilə əql getmədilər heç zaman yola,

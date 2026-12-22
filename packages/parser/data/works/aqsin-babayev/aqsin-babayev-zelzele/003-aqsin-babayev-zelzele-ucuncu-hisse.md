@@ -2499,7 +2499,7 @@ Turan Razin qəsəbəsində işləyirdi. Rayon partiya komitəsində tə’limat
 
 – Heç nə. Sən ürəyinə salma belə şeyləri. Bizdə bir adam vəzifədən çıxarılan kimi başlayırlar ailəsini közümçıxdıya salmağa.
 
-Elə bil Hikmətin ürəyinə ox sançıldı. Turan getdi. Yol boyu da özünü danladı ki, niyə axı Hikmətə həqiqəti dedi. Gərək ört-basdır eləyəydi hər şeyi. Deməyəydi, bildirməyəydi ki, ona münasibət dəyişib. İş vaxtı birdən Turanın ürəyi istiləndi. Evə zəng vurdu. Telefon cavab vermədi. Başı işə qarışdı. Bir də baxdı ki, günorta yeməyinin vaxtıdır. Bufetə getməzdən əvvəl evə bir də zəng vurdu. Cavab verən yox idi. Katibin otağıca yüyürdü. Qəbul otağındakı Sima xanım sərt səslə dedi:
+Elə bil Hikmətin ürəyinə ox sancıldı. Turan getdi. Yol boyu da özünü danladı ki, niyə axı Hikmətə həqiqəti dedi. Gərək ört-basdır eləyəydi hər şeyi. Deməyəydi, bildirməyəydi ki, ona münasibət dəyişib. İş vaxtı birdən Turanın ürəyi istiləndi. Evə zəng vurdu. Telefon cavab vermədi. Başı işə qarışdı. Bir də baxdı ki, günorta yeməyinin vaxtıdır. Bufetə getməzdən əvvəl evə bir də zəng vurdu. Cavab verən yox idi. Katibin otağıca yüyürdü. Qəbul otağındakı Sima xanım sərt səslə dedi:
 
 – Olmayacaq bu gün katib!
 

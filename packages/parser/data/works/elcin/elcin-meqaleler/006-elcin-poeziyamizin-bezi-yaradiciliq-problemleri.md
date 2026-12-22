@@ -51,7 +51,7 @@ Moldav V.Teleuke bunun səbəbini tənqiddə görür («Literaturnaya qazeta», 
 
 Belorus şairi P.Pançenko («Literaturnaya qazeta», 15 sentyabr 1971-ci il) və Qaraçay tənqidçisi N.Bayramukova («Literaturnaya qazeta», 22 sentyabr 1971-ci il) V.Roslyakovun fikrini müdafiə edirlər və s.
 
-Bütün bu müəlliflər ilk novbədə öz milli ədəbiyyatlarına istinad edirlər. Deməli, «şer axını» prosesi, yuxarıda yazdığımız kimi, yalnız Azərbaycanda deyil, Rusiyada, Litva, Moldaviya, Belorusiyada, Qaraçay ədəbiyyatında, bir sözlə, müasir sovet poeziyasında özünü göstərir.
+Bütün bu müəlliflər ilk növbədə öz milli ədəbiyyatlarına istinad edirlər. Deməli, «şer axını» prosesi, yuxarıda yazdığımız kimi, yalnız Azərbaycanda deyil, Rusiyada, Litva, Moldaviya, Belorusiyada, Qaraçay ədəbiyyatında, bir sözlə, müasir sovet poeziyasında özünü göstərir.
 
 İstedadlı Qaraçay tənqidçisi N.Bayramukova düzgün yazır ki, «əlbəttə, şair olmaqdan ötrü xüsusi ali məktəb qurtarmaq, yaxud, ümumiyyətlə, rəsmi surətdə ali təhsil almaq vacib deyil).
 
@@ -361,7 +361,7 @@ Hərgah şair təfəkkür etibarilə bizim müasirimizdirsə, onun fitri istedad
 
 Müasirlik bugünkü fəlsəfi-əxlaqi yüksəklik səviyyəsində dayanmaq deməkdirsə, sənətkar müasirliyi həmin fəlsəfi-əxlaqi yüksəkliyin özünə belə daha ucadan baxmaq deməkdir. Bu ucalığı yalnız xarici effektlə – yeni fakturalı bənzətmələrlə, elmi-texniki tərəqqinin yaratdığı anlayış və istilahları sadalamaqla, müasir informasiya vasitələrinin insan şüuruna görünməmiş hücumunun bəhrəsi kimi faktları, rəqəmləri bir daha təkrar etmək və bununla təsvirini vermək yoluyla əldə etmək mümkün deyildir.
 
-Y.Vinokurovun «mənə elə gəlir ki, poeziya XIX əsrdə düşünüldüyü kimi, xəyalpərəstlik və fantaziyaya dalmaq deyil, poeziya şair psixikasının dürüst, demək olar ki, elmi dəqiqliklə analizidir, poeziya sənəddir» – sözlərində həm XIX əsrdə, həm də müasir dövrdə poeziyanın predmetilə əlaqədar ifrata varmaq özünü göstərirsə də, onun müasir poeziyamızın əsas cəhətini təsvirçilikdə görməsi, «Faktlar, faktlar və yalnız faktlar təsvir edilir. Halbuki faktın mahiyyətini, faktın mənasını vermək lazımdır» – fikri, məncə, tamamilə dogrudur.
+Y.Vinokurovun «mənə elə gəlir ki, poeziya XIX əsrdə düşünüldüyü kimi, xəyalpərəstlik və fantaziyaya dalmaq deyil, poeziya şair psixikasının dürüst, demək olar ki, elmi dəqiqliklə analizidir, poeziya sənəddir» – sözlərində həm XIX əsrdə, həm də müasir dövrdə poeziyanın predmetilə əlaqədar ifrata varmaq özünü göstərirsə də, onun müasir poeziyamızın əsas cəhətini təsvirçilikdə görməsi, «Faktlar, faktlar və yalnız faktlar təsvir edilir. Halbuki faktın mahiyyətini, faktın mənasını vermək lazımdır» – fikri, məncə, tamamilə doğrudur.
 
 Faktların təsviri, məlumat özünühədəfə çevrildiyi zaman, təbii ki, istənilən emosional qüvvəyə malik olmur, istənilən bədii effekti vermir. Bəzən elə olur ki, ən müasir anlayış və istilahlara istinad edilən, deyək ki, metaforalar üzərində başımızı çatladır, təfəkkürümüzü cəmləşdirib və nəhayət, bu bənzətmənin urbanist mahiyyətli soyuqluğu ilə bərabər primitivliyini (pijonluğu) duyuruq; bir təminatsızlıq çökür ürəyimizə, halbuki sərrast deyilmiş dədə-baba fakturalı bir bənzətmə, deyək ki, O.Sarıvəllinin:
 
@@ -593,7 +593,7 @@ Təbiidir ki, bu qızlar nənələrindən çox fərqlənirlər və mən onların
 
 Əlbəttə, maraqlıdır, bütün bu qalyusinasiyalardan sonra lirik qəhrəman nə deyəcək? Qulaq asaq:
 
-Nə üçün cavan müəllifin yaratdığı lirik qəhrəman bu qədər primitiv mühakimələr yürüdür, bu cür yalvarır? Çünki həmin lirik qəhrəmanın düşüncə qabiliyyəti, dünyagörüşü, hiss-həyəcanları öz müasirlərinə nisbətdə çox-çox aşagı səviyyədədir.
+Nə üçün cavan müəllifin yaratdığı lirik qəhrəman bu qədər primitiv mühakimələr yürüdür, bu cür yalvarır? Çünki həmin lirik qəhrəmanın düşüncə qabiliyyəti, dünyagörüşü, hiss-həyəcanları öz müasirlərinə nisbətdə çox-çox aşağı səviyyədədir.
 
 Digər bir lirik qəhrəman isə heyrətamiz şərəfsizliklə belə yalvarır:
 

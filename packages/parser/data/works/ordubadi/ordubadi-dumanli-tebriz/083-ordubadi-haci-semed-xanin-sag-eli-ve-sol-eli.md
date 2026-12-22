@@ -133,4 +133,4 @@ Tütünçüoğlu üstündəki silahlarını onsuz da çox yaxında olan evinə q
 
 – Səməd xanın beli büküldü!
 
-Rus kazakları hadisə məhəllinə gəlincəyə qədər camaatın danişıqları davam edirmiş.
+Rus kazakları hadisə məhəllinə gəlincəyə qədər camaatın danışıqları davam edirmiş.

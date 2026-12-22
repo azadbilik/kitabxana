@@ -16,7 +16,7 @@ status: DRAFT
 
 Amma mümkün deyildi. Göylərdə də işıqla qaranlıq çarpışır, günəşlə bulud pəncələşirdi. Bu, əməlli-başlı məğlubiyyət idi. Şəhər müdafiəçiləri hacib və həmdinin meydana atdığı təzə-təzə qüvvələr önündə tablaşmayıb geri çəkilirdi. Xilas yolunu evlərdə, binalarda görmürdü. Şəhərdən uzaqlaşır. Dizə, Əbrəqunis, Bənənyar kəndlərini bir-birinin ardınca buraxıb, Əlincəyə qalxırdı. Vaxtilə Zahidə xatunun iqamətgahı və Əlincə xəzinəsinin gözətçiləri yerləşən Xanəgah kəndinə gəlib çıxmışdılar. Düşmən hələ onlardan bir mənzil məsafədə idi. Cəlaliyyə xatunun qoşunundan qalan əsas hissə Xanəgahda və ətraf kahalarda, mağaralarda yerləşdi. Cəlaliyyə və məiyyəti Əlincənin üstünə qalxdı. Burada müdafiə olunacaqdılar.
 
-Aydoğmuş Mələkə Cəlaliyyənin döyüş gücünü, əsgərin, silahın sayını beş barmağı kimi bilirdi. Məğlubiyyətin başlıça səbəblərindən biri elə bu idi. Odur ki, Cəlaliyyəkil Əlincə yolunu tutanda Aydoğmuş qələbəsinə inandı.
+Aydoğmuş Mələkə Cəlaliyyənin döyüş gücünü, əsgərin, silahın sayını beş barmağı kimi bilirdi. Məğlubiyyətin başlıca səbəblərindən biri elə bu idi. Odur ki, Cəlaliyyəkil Əlincə yolunu tutanda Aydoğmuş qələbəsinə inandı.
 
 Bayaqdan bəri sərkərdəni üzdən və geyimindən yaxşı tanıyan naxçıvanlılardan çoxu onu ovlamaq istəmişdisə də, bir qaplan çevikliyinə malik olan, qazdan sayıq Aydoğmuşun əlində həlak olmuşdu.
 

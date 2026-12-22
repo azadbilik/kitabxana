@@ -436,7 +436,7 @@ Dünyaya məlumdur,
 Məlum dostlarım.
 Yaşayan dostlarım
 başımın tacı,
-Məğrür abidədir,
+Məğrur abidədir,
 mərhum dostlarım.
 Gecə də, gündüz də
 gəlirəm yenə,

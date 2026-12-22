@@ -336,7 +336,7 @@ Sən demə bu, Sabirin bir dəfə Bakıda, dəniz kənarında mindiyi karuseldə
 
 Fırlana-fırlana qalmışdılar, onların işi Allaha qalmışdı, bir də işıq idarəsinə – işıq sönsəydi yaxalarını bu biabırçılığın əlindən qurtara bilərdilər; bu da dəryada balıq sevdasına oxşayırdı.
 
-Üzüm yığımının qızgın vaxtı idi. Camaatı məhsul yığımına səfərbər eləyən ştab bu parkda yerləşirdi. Bir azdan Rayon Partiya Komitəsinin birinci katibi Mahmud Mahmudzadə başda olmaqla bütün partiya və təsərrüfat fəalları, prokuror, milis rəisi, hamısı bura axışacaqdı. Şəhərin işıqları Fatma ilə Sabirin xilas ümidi kimi yavaş-yavaş öləziyirdi.
+Üzüm yığımının qızğın vaxtı idi. Camaatı məhsul yığımına səfərbər eləyən ştab bu parkda yerləşirdi. Bir azdan Rayon Partiya Komitəsinin birinci katibi Mahmud Mahmudzadə başda olmaqla bütün partiya və təsərrüfat fəalları, prokuror, milis rəisi, hamısı bura axışacaqdı. Şəhərin işıqları Fatma ilə Sabirin xilas ümidi kimi yavaş-yavaş öləziyirdi.
 
 Fatmanın ara vermədən axan göz yaşları şəhərin işıqlarının üstünə bir-bir damcılayıb onları söndürdükcə rüsvayçılıq da yaxınlaşırdı.
 

@@ -95,7 +95,7 @@ Hüsaməddin oturdu. Qətibə onun kefini xəbər alaraq soruşdu:
 
 Hüsaməddin məhrumiyyət qarşısında aciz qalanların vəziyyətinə düşərək danışdı:
 
-– Ah möhtəşəm mələkə, hansı günümə şadlanım?! Madam ki, mənim şadlıq və fərəh aldığım gözəl mələkə başından ayağına qədər qaralara bürünmüşdür, mən nə cür şad ola bilərəm?! Əcəba, mələkə elə bilir ki, Əmirin başına gətirilən facıə mənim xatirimdən çıxmışdırmı? Mələkə elə bilir onun gözlərinə baxdığım zaman qəlbindəki tükənməz matəm duyğularını oxumurammı?
+– Ah möhtəşəm mələkə, hansı günümə şadlanım?! Madam ki, mənim şadlıq və fərəh aldığım gözəl mələkə başından ayağına qədər qaralara bürünmüşdür, mən nə cür şad ola bilərəm?! Əcəba, mələkə elə bilir ki, Əmirin başına gətirilən faciə mənim xatirimdən çıxmışdırmı? Mələkə elə bilir onun gözlərinə baxdığım zaman qəlbindəki tükənməz matəm duyğularını oxumurammı?
 
 Qətibə ciddi bir vəziyyət alıb dedi:
 

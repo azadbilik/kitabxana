@@ -131,7 +131,7 @@ Bizə xəlifeyi – ruziyyəminin mərhəməti daha gərək deyil! Biz daha bund
 
 – Hökmdar həzrətlərinə bəyan olsun ki, indi camaat çoxu məscidlərdə namaz qılanda “Əşədi Məhəmməd” sözünə görə peyğəmbərlə yanaşı, hökmdar barəsində də fikirləşir. Onların çoxu ali sözlərini Allah-təaladan sonra sizə aid edirlər. Camaatımız çox gözəl başa düşür ki, xalq küllən müqərrəb-dərgah³ olmasa, dövlət bərqərar olub möhkəmlənməz. Bu da hamıya əyandır ki, hökmdarın damarlarında atasının qanı axır. O, Şəmsəddin Eldəgəz kimi bir hökmdarın ilk oğlu, ləyaqətli xələfi, əvvəlinci varisidir. O istəsə öz qılıncının gücünə, ağıl və dərrakəsi ilə Azərbaycan Atabəylər dövlətinin ərazisini də, sərhədlərini də genişləndirər. Bu dövlətin ərazisi məşriqdən məğribə kimi uzanıb gedə bilər...
 
-– Amma biz gərək yüz ölçüb bir biçək. Elə edək ki, rəiyyət narazı qalmaşın. – İxtiyar vəzirin mədhiyyəsindən xeyli xoşhal olan Cahan Pəhləvanın səsində birdən rəhm çalarları hiss olundu: – Mən bütün bəni-Adəmi sevirəm. Bu bəni-Adəmdən isə mənim üçün arranlılar daha əzizdir. Onların heç birinin başından bir tükün əskik olmasını rəva bilmirəm.
+– Amma biz gərək yüz ölçüb bir biçək. Elə edək ki, rəiyyət narazı qalmasın. – İxtiyar vəzirin mədhiyyəsindən xeyli xoşhal olan Cahan Pəhləvanın səsində birdən rəhm çalarları hiss olundu: – Mən bütün bəni-Adəmi sevirəm. Bu bəni-Adəmdən isə mənim üçün arranlılar daha əzizdir. Onların heç birinin başından bir tükün əskik olmasını rəva bilmirəm.
 
 ¹ Ehtiraslılıq
 
@@ -143,7 +143,7 @@ Sədəddin Əsəd istədi deyə ki, bəs onda bu sərtlik, bu cəzalar nə üç�
 
 Cahan Pəhləvan vəzirin ürəyindən keçənləri elə bil başa düşdüyü üçün fikrini bir az da geniş izah etməyə çalışdı.
 
-– Hamıya aydındır ki, ələlxüsüs, sən ixtiyar vəzir çox yaxşı bilirsən ki, hökmdar öz məmləkətində qayda-qanun yaratmaq, asayişi bərpa etmək üçün sərt olmalıdır, yolundan azanları vaxtında cəzalandırmalıdır. Amma lazım gələndə, məqam çatanda öz qətiyyətini yağıların qəfil basqınlarından sinəsi ilə qorumalıdır. çalışmalıdır ki, heç bir əcnəbidən onun rəiyyətinə heç bir xətər toxunmasın. Deyərlər ki, hər bir ərkək öz komasının mühafizidir, hökmdar isə təkcə öz komasının yox, bütün məmləkətin mühafizidir... Yadımdadır, atabəy-əzəm də tez-tez deyərdi: hakimin ilkin borcu və məramı öz rəiyyətinin haqq-ədalət və sakitlik içərisində yaşamasın təmin etmək olmalıdır. Təəssüf ki, hər hakim buna nail ola bilmir.
+– Hamıya aydındır ki, ələlxüsus, sən ixtiyar vəzir çox yaxşı bilirsən ki, hökmdar öz məmləkətində qayda-qanun yaratmaq, asayişi bərpa etmək üçün sərt olmalıdır, yolundan azanları vaxtında cəzalandırmalıdır. Amma lazım gələndə, məqam çatanda öz qətiyyətini yağıların qəfil basqınlarından sinəsi ilə qorumalıdır. çalışmalıdır ki, heç bir əcnəbidən onun rəiyyətinə heç bir xətər toxunmasın. Deyərlər ki, hər bir ərkək öz komasının mühafizidir, hökmdar isə təkcə öz komasının yox, bütün məmləkətin mühafizidir... Yadımdadır, atabəy-əzəm də tez-tez deyərdi: hakimin ilkin borcu və məramı öz rəiyyətinin haqq-ədalət və sakitlik içərisində yaşamasın təmin etmək olmalıdır. Təəssüf ki, hər hakim buna nail ola bilmir.
 
 – Dediklərinizə nail olmaq o qədər də asan iş deyil. Hakim bütün rəiyyəti razı sala bilməz. Yunan padşahı İsgəndər də bunu istəsəydi, nail ola bilməzdi. Bu cahandidə vəzirə inanın, hökmdar. – Sədəddin Əsəd səsinin ahəngini dəyişdi: – Daha bir məlumat. Naxçıvanın baş şeyxi Hatib ibn Mübarək dünən Həmədana gəlib. Daha doğrusu, mənim yanımda olub... Sizinlə görüşmək niyyətindədir. Deyəsən, Əbubəkr oğlundan yenə narazıdır...
 

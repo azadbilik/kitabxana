@@ -177,7 +177,7 @@ Bəbir Şəfiyə üz tutdu:
 
 – Ona iki vərəq kağız və qələm ver, Şəfi!
 
-Məhəmməd Şəfi bayaqdan bəri Bəbirə baxırdı və o sukutla keçən anlarda özünə xas həssaslıqla anlayırdı ki, Bəbirin içində indi iki hiss — rəhm və qanun üz-üzə gəlib çırpışır, vuruşur: Görəsən hansı üstün gələcəkdi? Şəfi intizar içində Bəbirə baxır və elə bil, o gizli döyüşü aşkar görürdü. Lakin Bəbir əlini üzünə çəkib Şəfiyə: «Ona iki vərəq və qələm ver!» — deyəndə anladı ki, dostunun ürəyində rəhm hissi öldü və daha artıq-əskik danışıb qan qaraltmağına dəyməzdi. Şəfinin ürəyindən soyuq bir uğultu keçdi, üşüdü elə bil. Bəbirin də, Qasımın da üzünə baxmadan iki səhifə kağızı və qələmi stolun o qırağına itələdi.
+Məhəmməd Şəfi bayaqdan bəri Bəbirə baxırdı və o sükutla keçən anlarda özünə xas həssaslıqla anlayırdı ki, Bəbirin içində indi iki hiss — rəhm və qanun üz-üzə gəlib çırpışır, vuruşur: Görəsən hansı üstün gələcəkdi? Şəfi intizar içində Bəbirə baxır və elə bil, o gizli döyüşü aşkar görürdü. Lakin Bəbir əlini üzünə çəkib Şəfiyə: «Ona iki vərəq və qələm ver!» — deyəndə anladı ki, dostunun ürəyində rəhm hissi öldü və daha artıq-əskik danışıb qan qaraltmağına dəyməzdi. Şəfinin ürəyindən soyuq bir uğultu keçdi, üşüdü elə bil. Bəbirin də, Qasımın da üzünə baxmadan iki səhifə kağızı və qələmi stolun o qırağına itələdi.
 
 – Otur! — dedi Bəbir. — Otur yaz!
 

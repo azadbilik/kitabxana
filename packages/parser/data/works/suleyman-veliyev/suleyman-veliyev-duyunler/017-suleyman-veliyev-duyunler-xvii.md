@@ -17,7 +17,7 @@ Bu əhvalat xırda bir şeydən başlamışdı. Ustalar onların otaqlarına yen
 
 Nazilə qovluğun tozunu silib əlində tərpədə-tərpədə otağına getdi. «Yəqin sevgi məktublarıdır, başqa nə olacaq ki, yaxşı əlimə düşdü».
 
-O, divanda rahatça uzanaraq qovluğu açdı, bir-bir kağızları gözdən keçirdi. Yazılar, yazılar, dəhşətli yazılar, məhəbbət nədir, kağızlardan ölüm qoxusu gəlirdi. Xətt kişisinin xətti idi. Balaxanın «yaradıcılığı». Nazilənin əlləri elə bil od tutub yanırdı. «Bunlar sevgi məktubları olsaydı yenə dərd yarı idi. Axı, Balaxan kimi adam sevə bilərmi? Görünür o, yalnız alçaqlıq etməyə qadirmiş».
+O, divanda rahatca uzanaraq qovluğu açdı, bir-bir kağızları gözdən keçirdi. Yazılar, yazılar, dəhşətli yazılar, məhəbbət nədir, kağızlardan ölüm qoxusu gəlirdi. Xətt kişisinin xətti idi. Balaxanın «yaradıcılığı». Nazilənin əlləri elə bil od tutub yanırdı. «Bunlar sevgi məktubları olsaydı yenə dərd yarı idi. Axı, Balaxan kimi adam sevə bilərmi? Görünür o, yalnız alçaqlıq etməyə qadirmiş».
 
 Nazilə bütün günü özünə gələ bilmədi. Qovluqda Balaxanın yazdığı imzasız məktubların surəti qorunurdu.
 

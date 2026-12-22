@@ -27,7 +27,7 @@ Sakit tərəddüd içində olsa da, nəhayət, yerindən qoparaq irəlilədi. Ə
 
 – Nə var, nə yox, ay Əsəd? Elə o gedən getdin. Mən səndən nigaran qaldım, — dedi.
 
-– Hə, heç imkanım olmadı. Başım qarışdı. — O, başı ilə Xəzangülə işarə elədi,— büna...
+– Hə, heç imkanım olmadı. Başım qarışdı. — O, başı ilə Xəzangülə işarə elədi,— buna...
 
 Sakit arxa tərəfdən ancaq güllü yaylıqla örtülmüş başı görünən xəstəyə sarı boylandı və asta səslə:
 
@@ -145,7 +145,7 @@ Gülmirənin marağı daha da artdı. Sakit isə Əsədin, o qadının başına 
 
 – Sağlıq olsun... Sən yaxşı eləyirsən, həyatın özünü yazırsan, həyatın özündən isə böyük kitab yoxdur, məncə. Danış da, mənə. Görüm nədəndi təzə romanın.
 
-– Düzü, danışmaqdan qorxuram. Danışanda, nə isə, ürəyim boşalır, bu isə yazının keyfiyyətinə pis təsir eləyir. İkinçisi, danışsam, kitab çıxanda oxumayacaqsan; mən isə bir oxucu itirmək istəmirəm. Sənin xətrinə təkcə epiqrafını deyə bilərəm,
+– Düzü, danışmaqdan qorxuram. Danışanda, nə isə, ürəyim boşalır, bu isə yazının keyfiyyətinə pis təsir eləyir. İkincisi, danışsam, kitab çıxanda oxumayacaqsan; mən isə bir oxucu itirmək istəmirəm. Sənin xətrinə təkcə epiqrafını deyə bilərəm,
 
 – De, Sakit. Sən epiqraf verməyi xoşlayırsan kitablarında. Ağıllı, oxucu epiqrafdan əsərin əsas mənasını anlaya bilir.
 

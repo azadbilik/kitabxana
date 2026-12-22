@@ -21,7 +21,7 @@ Tale, nə bilim ki, məni axır belə eylər?!
 Zalim fələkin gərdişi atəşlərə yansın!
 Əvvəlcə nə cövr eyləsə əhli-dilə eylər.
 
-Divanəsiyəm bir üzü göycək, qara xalın,
+Divanəsiyəm bir üzü göyçək, qara xalın,
 Zülfün mənə zəncir kimi silsilə eylər.
 
 Bilsən sənə, ey gül, nə qədər aşiq olan var,

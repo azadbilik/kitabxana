@@ -55,7 +55,7 @@ Salman isə fərəhlə gülümsünə-gülümsünə əlini uzadıb Ceyhunun boynu
 
 Salman ərki çatan müəllimlərə oğlunu tapşırmışdı. Bu işdə Nadirəni də «səfərbər» eləmək istəmişdisə də, mümkün olmamışdı. «Mənciyəz elə şeyləri bacarmaram. Bacarar — girər, bacarmaz — heç!».
 
-İnşanı hamıdan axırda qurtaran Ceyhun iki gündən sonra suyu süzülə-süzülə evə qayıtmış və gətirdiyi qara xəbərlə Salmanı məyus eləmişdi.
+İnsanı hamıdan axırda qurtaran Ceyhun iki gündən sonra suyu süzülə-süzülə evə qayıtmış və gətirdiyi qara xəbərlə Salmanı məyus eləmişdi.
 
 Elə bu arada Sədəf gəlmişdi. Sevinclə gəlmişdi. Şad xəbər gətirmişdi. Rəhim imtahanını müvəffəqiyyətlə vermişdi, sevincindən evdə duruş gətirə bilməyən Sədəf bacısıgilə tələsmişdi.
 

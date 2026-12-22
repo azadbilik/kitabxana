@@ -117,7 +117,7 @@ Hüsaməddin istədiyi qədər danışdı. Qətibə onu sakit-sakit dinləyirdi.
 
 Mən sənin düşündüyün kimi rəftar etsəydim, sənin dediyin kimi tələsmiş olsaydım, ikimiz də məhv ola bilərdik. Mən iki padşahın gözünün qarşısında öz ərimin qatilinə ərə getsəydim, onlar bu hadisəyə nə kimi bir nəzərlə baxa bilərdi? Biz elə bir izdivacdan rüsvayçılıq və ölümdən başqa bir nəticə əldə edə bilərdikmi? Sənə sual verirəm, mənə cavab verməlisən...
 
-Mən adi bir qadın olsaydım, bu barədə düşünməyə heç bir lüzüm yox idi. Nəhayət, sən mənim kim olduğumu nəzərdə tutmalısan, ya yox? Bugünkü vəziyyətin şəklini dəyişmədən xoşbəxtlik məsələsini meydana atmaq xəyalpərəstlikdir, hissiyyatpərvərlikdir, bunların heç birisindən xoşbəxtlik ummaq olmaz.
+Mən adi bir qadın olsaydım, bu barədə düşünməyə heç bir lüzum yox idi. Nəhayət, sən mənim kim olduğumu nəzərdə tutmalısan, ya yox? Bugünkü vəziyyətin şəklini dəyişmədən xoşbəxtlik məsələsini meydana atmaq xəyalpərəstlikdir, hissiyyatpərvərlikdir, bunların heç birisindən xoşbəxtlik ummaq olmaz.
 
 Sevgimin aldadıcı və boyalı olduğuna işarə edirsən. Bir məmləkətin mələkəsi öz dodaqlarını və öz qəlbini bir adamın sərəncamına verərsə, onun sevgisinə boyalı və aldadıcı sevgi adını vermək, sevgiyə qarşı nankorluq və xəyanət deyildirmi?
 

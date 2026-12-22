@@ -81,7 +81,7 @@ Məhəmməd xan da:
 
 Cavad xan:
 
-– Yox, ağalar!– dedi.– Mən İbrahim xan, sənə də, xan cənabları, sizlərə də axırıncı dəfə təklif edirəm: təcili surətdə hazır atlılarımızı birləşdirib Sisianovu qovmağa razılıq verirsinizmi? Artıq dərəcədə təveqqe edirəm, son sözünüzü deyəsiniz!
+– Yox, ağalar!– dedi.– Mən İbrahim xan, sənə də, xan cənabları, sizlərə də axırıncı dəfə təklif edirəm: təcili surətdə hazır atlılarımızı birləşdirib Sisianovu qovmağa razılıq verirsinizmi? Artıq dərəcədə təvəqqe edirəm, son sözünüzü deyəsiniz!
 
 İbrahim xan:
 

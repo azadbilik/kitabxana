@@ -16,7 +16,7 @@ Oğru öskürəyi. (Nağıl-film)
 
 (El arasında “oğru öskürəyi” ifadəsi var. Sürü oğrunun gəldiyini hiss edəndə içini vura-vura çobana bildirir. Buna “oğru öskürəyi” deyirlər...Bir də canavar adətən oğrunun kölgəsinə girib sürüyə girər, istədiyini götürər. Ay arxadan düşdüyü üçün oğrunun kölgəsi özündən çox-çox qabaq sürüyə çatar. Canavarın ovu oğrunun kölgəsinə girib gizləndiyinə görə uğurlu olar. Nağıl-filmimiz bu mövzuya həsr olunub)
 
-Yalquzaq da boz idi, təpəliklər də, ona görə də yalquzaq yerdən-göydən seçilmirdi. Neçə gündü acdı, amma hardansa, nədənsə ağzında dad-tam vardı, ağzı dada gəlmişdi. Yaddaşına tam damcılayırdı...nəsə yeyəcəkdi. Beləcə, bozümtul qayaların arasında ruzusunu gözləyirdi.
+Yalquzaq da boz idi, təpəliklər də, ona görə də yalquzaq yerdən-göydən seçilmirdi. Neçə gündü acdı, amma hardansa, nədənsə ağzında dad-tam vardı, ağzı dada gəlmişdi. Yaddaşına tam damcılayırdı...nəsə yeyəcəkdi. Beləcə, bozumtul qayaların arasında ruzusunu gözləyirdi.
 
 Neçə gündü dağ dələn, xırmanda darı seçən gözləriylə dörd yanı seyr eləyirdi ki, nə ruzusudu bu? Bu ov hardan gəlməlidi, kim gətirməlidi?!
 

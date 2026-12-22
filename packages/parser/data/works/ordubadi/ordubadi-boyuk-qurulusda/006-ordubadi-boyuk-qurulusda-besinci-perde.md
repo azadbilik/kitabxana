@@ -164,7 +164,7 @@ Kədərlərin dənizindən qopub gələn xəndən.
 
 *Bu əsnada pəncərədən bir kağız atırlar.*
 
-**Durna** — *(oxuyur)* Rəhmsiz, vəfasız Durna! Bu məktubu həyatımın son dəqiqələrində yazdım. Axşam tam saat 7-də özümü dəniz kənarındakı bağda asacağam. On dəqiqə keç gəlsən məni diri görməyəcəksən. Qoy ömrün boyu bu ləkə sənin vicdanında qalsın. *(Saatına baxır. Başını tutur.)* İş çiddiləşdi, hara qaçım? Kimdən kömək istəyim? *(Qalxır)* ona nicat vermək üçün gedirəm!
+**Durna** — *(oxuyur)* Rəhmsiz, vəfasız Durna! Bu məktubu həyatımın son dəqiqələrində yazdım. Axşam tam saat 7-də özümü dəniz kənarındakı bağda asacağam. On dəqiqə keç gəlsən məni diri görməyəcəksən. Qoy ömrün boyu bu ləkə sənin vicdanında qalsın. *(Saatına baxır. Başını tutur.)* İş ciddiləşdi, hara qaçım? Kimdən kömək istəyim? *(Qalxır)* ona nicat vermək üçün gedirəm!
 
 **Nəsir** — O nə üçün özünü asır? Asırsa qoy assın. Çox da lazımlı adam deyil ki.
 

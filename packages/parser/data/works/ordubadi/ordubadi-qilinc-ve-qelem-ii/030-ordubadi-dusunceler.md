@@ -221,7 +221,7 @@ Hüsaməddin Qətibənin əlini öpdüyü zaman keçmişin mürəkkəb xatirəl�
 
 Hüsaməddin bu fikirlərdən sonra ilan kimi acığından qısqanaraq bir daha qəlbində dedi:
 
-“Şairlər nə qədər hessas şəxsiyyət imiş!.. Nizami bu ilanı birinci görüşdə tanıdı. O, bunun qəlbini nə tez oxuya bildi? Qoy Qətibə şadlanmasın, qoy o Qızıl Arslandan nicat gözləməsin, mən yenə də Toğrulu hökumət başına keçirəcəyəm. Qoy Qızıl Arslan dünyalara əyilməyən məğrur başını əclaf və vəfasız bir qadının qarşısında əysin, lakin onu da bilsin ki, bu qadına əyilən baş, bir gün torpaqdan qalxmayacaqdır. Buna Qətibə deyərlər, o bu xanədanı məhv etməmiş sakit olmayacaqdır. Bunun özünü isə yalnız mən məhv edə biləcəyəm”.
+“Şairlər nə qədər həssas şəxsiyyət imiş!.. Nizami bu ilanı birinci görüşdə tanıdı. O, bunun qəlbini nə tez oxuya bildi? Qoy Qətibə şadlanmasın, qoy o Qızıl Arslandan nicat gözləməsin, mən yenə də Toğrulu hökumət başına keçirəcəyəm. Qoy Qızıl Arslan dünyalara əyilməyən məğrur başını əclaf və vəfasız bir qadının qarşısında əysin, lakin onu da bilsin ki, bu qadına əyilən baş, bir gün torpaqdan qalxmayacaqdır. Buna Qətibə deyərlər, o bu xanədanı məhv etməmiş sakit olmayacaqdır. Bunun özünü isə yalnız mən məhv edə biləcəyəm”.
 
 Qətibə də hüzurunda duran ağılsız və sevgi əsiri olan qəhrəmana baxır və düşünürdü:
 

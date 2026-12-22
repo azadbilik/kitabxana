@@ -16,7 +16,7 @@ status: DRAFT
 Yolum payızdan düşüb,
 Çiynimdə sarı yarpaq.
 Görüşünə gəlmişəm.
-Sorusursan:
+Soruşursan:
 necəsən?
 Deyirəm: yaxşıyam.
 Yaxşıyam, qardaş,

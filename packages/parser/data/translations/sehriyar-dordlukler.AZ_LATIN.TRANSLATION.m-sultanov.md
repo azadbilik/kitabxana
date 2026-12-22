@@ -27,7 +27,7 @@ Məsləki, inamı olmaz dünyada.
 Təəccüb deyildir, iki şey üçün
 Bütün ömrü boyu dərd çəkər insan.
 İtən cavanlıqdır biri, əzizim,
-O biri dost üçün cəkilən hicran.
+O biri dost üçün çəkilən hicran.
 
 Nadan dirisə də canlı ölüdür,
 Onun vücudu da məzara bənzər.

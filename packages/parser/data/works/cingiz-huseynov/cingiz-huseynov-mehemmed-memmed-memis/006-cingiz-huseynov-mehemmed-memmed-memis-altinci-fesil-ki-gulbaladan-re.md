@@ -239,7 +239,7 @@ Amma Xasayla kəsiləndən çox sonra tanış oldu. Xasay onu qəti inamı ilə 
 
 Elə səmimi dedi ki, elə ürək yanğısı ilə ki!.. «O qədər dostlarım var ki, universitetdə, özü də məhz hüquq fakültəsində!..»
 
-Xasay düzünü deyirdi, zərrəcə də uydurmurdu; vaxtı ilə, müharibədən əvvəl, Xasay ikiillik qarıx-hüquq kurslarında oxumuşdu,—azca tarix, azca hüquqşünaslıq, azca da fəlsəfə. Xasayla o kurslarda oxuyanların bə’ziləri sonralar namizəd də oldular, doktor da, indi də bir-ikisi hüquq fakültəsində məs’ul vəzifələrdə calışırdı... «Sağlıq olsun Xasay,—sağ qalarıq, gələn il düzəldərik». Və bağladı Rə’nanı özünə.
+Xasay düzünü deyirdi, zərrəcə də uydurmurdu; vaxtı ilə, müharibədən əvvəl, Xasay ikiillik qarıx-hüquq kurslarında oxumuşdu,—azca tarix, azca hüquqşünaslıq, azca da fəlsəfə. Xasayla o kurslarda oxuyanların bə’ziləri sonralar namizəd də oldular, doktor da, indi də bir-ikisi hüquq fakültəsində məs’ul vəzifələrdə çalışırdı... «Sağlıq olsun Xasay,—sağ qalarıq, gələn il düzəldərik». Və bağladı Rə’nanı özünə.
 
 Sonra?.. Yox, nahaq Rə’nanı qınayır Gülbala. O qədər də, Gülbala deyən kimi, «bölünmürdü» Rə’na. Rə’na Gülbalanı itirmək istəmirdi, həmişə yanında görmək istəyirdi; onunla keçən dəfələrdəki kimi özünü çox sərbəst, təbii və yüngül hiss edirdi, ələlxüsus son zamanlar—axı, Rə’nanın yaşı iyirmi doqquz, Gülbalanınkı—otuz bir; Xasay isə əllini aşıb. Düzdür, canı möhkəmdir, amma Rə’nadan gizlin deyil ki, bə’zən ürəyini tutur. Rə’na da onu qoruyur. İstəmir ki, artıq Tük götürsün Xasay ürəyinə.
 

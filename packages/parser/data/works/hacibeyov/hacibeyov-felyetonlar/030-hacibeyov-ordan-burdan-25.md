@@ -19,7 +19,7 @@ təlimi nəyə deməzlər!
 
 Ağlım kəsir ki, bunu müəllimlərin hamısı bilirlər.
 
-Və yenə, əgər bir müəllim uşaqlari iki-uç saat klasda saxlaya və tənəffüsə qoymaya və uşaqlar yorula və yorulub yata və müəllim uşaqları yuxudan durğuzub deyə ki, gedin, çörək yeyin, sonra gəlin, yenə dərs deyəcəyəm, ona da üsuli-cədid üzrə təlim deməzlər.
+Və yenə, əgər bir müəllim uşaqları iki-uç saat klasda saxlaya və tənəffüsə qoymaya və uşaqlar yorula və yorulub yata və müəllim uşaqları yuxudan durğuzub deyə ki, gedin, çörək yeyin, sonra gəlin, yenə dərs deyəcəyəm, ona da üsuli-cədid üzrə təlim deməzlər.
 
 Belə zənn edirəm ki, müəllimlərin bir çoxu da bunu bilirlər.
 

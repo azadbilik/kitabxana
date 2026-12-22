@@ -22,7 +22,7 @@ Gördüm ki, fezihetdi sərapayi-Buxara.
 
 Sartlar, tekeler, pirü cavan həpsi müəmməm,
 Üst-başlan cındır, saç-saqqalları dərhəm.
-Qanmaz olar alemdə, əgər qansa da aləm,
+Qanmaz olar aləmdə, əgər qansa da aləm,
 Şəkk etmə, gedib eyle tamaşayi-Buxara.
 
 Yetmiş yaşan on yaşar oğlanlara nabend,
@@ -51,12 +51,12 @@ Məhv oldu ədalət dəxi, başlandı məzaüm,
 Can çıxdı, fəqət qaldı həyulayi-Buxara.
 
 Vaxtında o mərhum elədİ her işə iqdam,
-Her şehri gəzib tutmadı bir ölkədə aram,
+Her şəhri gəzib tutmadı bir ölkədə aram,
 Əlhəq o kişi, qıldı uşaqbazlığın İtmam,
-Sürdü kefmi, soylədi oxqay, Buxara.
+Sürdü kefmi, söylədi oxqay, Buxara.
 
 Hər hansı çocuq olsa idi qarei-Quran
-Getseydİ emirin yanına bir gecə pünhan,
+Getseydİ əmirin yanına bir gecə pünhan,
 FÖvri ona bir pensiya eylərdilər ehsan,
 Xeyrat eleməkdə yox idi tayİ-Buxara.
 

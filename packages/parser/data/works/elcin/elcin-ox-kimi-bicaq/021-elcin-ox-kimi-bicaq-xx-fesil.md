@@ -217,7 +217,7 @@ Kösöv zərblə Gündüz Kərimbəylinin sağ əlinə dəyib tapançanı ağacl
 
 Və o, doğrudan da, iki əli ilə mühüm işlər müstəntiqinin boğazından yapışıb bütün ağırlığını onun üstünə saldı; Gündüz Kərimbəyli arxası üstdə yerə yıxıldı və onun sifətinin damarları şişdi, gözləri qızarıb qanla doldu.
 
-Fəttahın gözlərindən od, alov tökülürdü, kin-küdurət, qəzəb tökülürdü, elə bil ki, neçə illərdən bəri ürəyində gizlincə saxladığı, gizlincə onu yandırıb-yaxan adam boğmaq ehtirası birdən-birə üzə çıxmışdı və bu alışıb-yanan ehtiras dolu gözlərdə indi bir təntənə şovqü oynayırdı.
+Fəttahın gözlərindən od, alov tökülürdü, kin-küdurət, qəzəb tökülürdü, elə bil ki, neçə illərdən bəri ürəyində gizlincə saxladığı, gizlincə onu yandırıb-yaxan adam boğmaq ehtirası birdən-birə üzə çıxmışdı və bu alışıb-yanan ehtiras dolu gözlərdə indi bir təntənə şövqü oynayırdı.
 
 Lakin, Gündüz Kərimbəyli bütün gücünü toplayıb ayağı ilə Fəttahı öz üzərindən ata bildi; bu dəfə Fəttah arxası üstə yerə sərildi, amma Gündüz Kərimbəyli onun üzərinə atıla bilmədi. Fəttah tez üzü üstə çevrilib ayağa qalxdı və iki əlini birləşdirib, balta ilə odun yarırmış kimi, var gücü ilə Gündüz Kərimbəylinin boynuna vurdu. Bu zərbə Gündüz Kərimbəylini sarsıtdı, o, arxasını vələs ağacının gövdəsinə söykəyib qaldı və Fəttah başını bədəninə qısıb bir az yanpörtü irəli sıçradı, bu dəfə də var gücü ilə Gündüz Kərimbəylinin qabırğalarının arasına kəllə vurdu. Gündüz Kərimbəylinin sinəsindən bir inilti qopdu və o, əlləri ilə mədəsini tutub aşağı əyildi. Fəttah:
 

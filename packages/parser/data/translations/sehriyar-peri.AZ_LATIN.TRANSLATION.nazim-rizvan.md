@@ -9,7 +9,7 @@ sourceNote: 'https://archive.org/details/Seilmisrlri-Mhmmdhseynhriyar'
 isDefault: true
 status: DRAFT
 ---
-Ey kəndli bacım, konül çırağı,
+Ey kəndli bacım, könül çırağı,
 Şadlıq gətirən gülün budağı,
 Qəlbim üzünün xətində şeyda,
 Bunlarla lətafətin hüvəyda.
@@ -32,7 +32,7 @@ Ay halədə bənzəyir turunca.
 Gül ətri deyir ki, kölgə sallam,
 Şümşad deyir - gözətçi qallam.
 Nur saçmalıdır bu nazü qəmzən,
-Paklıqla həyadır uzdə pərdən.
+Paklıqla həyadır üzdə pərdən.
 Sən evdə sevimli gülsən, ancaq,
 Məktəbdə bənövşəsən, utancaq.
 İlham bağımın baharı sənsən,
@@ -140,7 +140,7 @@ Hər cadusu, sehri, sirri vardır,
 Ölməz, ulu dildə aşikardır,
 O, bir pəridir, gülab məkanı,
 Təmsil eləyir ürəklə canı.
-Təriflərinin əşası vardır,
+Təriflərinin əsası vardır,
 Hüsnünlə onun qiyası vardır.
 İncindi, həm ulduzun – nəsihət,
 Qiymətlidi sırğadan fəzilət.
@@ -168,7 +168,7 @@ Ta çəkməyəsən pozanda zillət.
 Layiqli əməldi səhvi anmaq,
 Lakin əzabı olurmu danmaq?
 Bir gənc qız üçün qüruru sonda
-Dibsiz quyuya donür yolunda.
+Dibsiz quyuya dönür yolunda.
 Hər kim pula, hiyləyə qoşar baş,
 Quldurlara uğrayar o, birbaş.
 Zövqün çırağıyla sən işıq saç,

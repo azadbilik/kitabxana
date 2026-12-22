@@ -50,7 +50,7 @@ Susdular. Ancaq sükutu çox uzatmağa nə Birincinin, nə də İkincinin səbri
 
 Birinci ürəyində dolandırırdı: «Hm... Aşna, ayan-buyanı yoxdu: sən daş olan yerdə mən qənbərəm!..»
 
-İkincinin ürəyində dolanırdı: «Dost, o söz... dinsizin ohdəsindən imansız gələr, heç əldən buraxan deyiləm...»
+İkincinin ürəyində dolanırdı: «Dost, o söz... dinsizin öhdəsindən imansız gələr, heç əldən buraxan deyiləm...»
 
 Avtobusdan düşənəcən daha heç birindən səs-səmir gəlmədi.
 

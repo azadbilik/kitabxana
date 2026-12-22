@@ -121,7 +121,7 @@ Leyla duruxdu:
 
 – Babayev Mürsəli zəhmət çək, çağır!
 
-Xidmətçi öz qəbahətini anlamış kimi, heç bir söz demədən içəri getdi. Beş deqiqə çəkmədi ki, qoltuq ağacı ilə yeriyən uzun, qalınsaç bir oğlan palatadan çıxıb, qapıya göz gəzdirdi. Bir baş Leyla tərəfə yeridi:
+Xidmətçi öz qəbahətini anlamış kimi, heç bir söz demədən içəri getdi. Beş dəqiqə çəkmədi ki, qoltuq ağacı ilə yeriyən uzun, qalınsaç bir oğlan palatadan çıxıb, qapıya göz gəzdirdi. Bir baş Leyla tərəfə yeridi:
 
 – Bağışlayın, Babayevi axtaran sizsiniz?
 
@@ -131,7 +131,7 @@ Xidmətçi öz qəbahətini anlamış kimi, heç bir söz demədən içəri getd
 
 – Bəli!
 
-– Xoş gəlmişsiniz! - Bunu deyib Mürsəl gorüşmək üçün əlini Leylaya tərəf uzatdı. Leyla da ona əl verdi.
+– Xoş gəlmişsiniz! - Bunu deyib Mürsəl görüşmək üçün əlini Leylaya tərəf uzatdı. Leyla da ona əl verdi.
 
 Mürsəl Leylanı palatadan bağçaya baxan pəncərələrinə tərəf apardı. Skamyalardan birini göstərdi.
 

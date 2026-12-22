@@ -34,7 +34,7 @@ Xəstəliyi ilə bağlı belə qüssəli fikirləri özündən yayındırmaq niy
 
 – Onda danışın görüm, üç min manatı necə götürmüşsünüz?
 
-O, birdən-birə dillənmədi. Sinoşində saxladığı yaylığı çıxarıb çənəsinin, boynunun tərini sildi. Boğazının qəhrini açmaq məqsədilə udqundu. Şükürov hiss eləyirdi ki, o, törətdiyi cinayəti danışmaga çətinlik çəkir, su töküb, ona uzatdı. Qız stəkanı almadı. “Çox sağ olun” deyə mızıldandı və aramla nağıl eləməyə başladı. Danışdıqca qaysaq tutmuş nazik dodaqlarını tez-tez yalayardı. Höyəcanlansa da, səsi titrəyər də, danışığında ardıcılqıq və montiqi itirmirdi. Müstəntiq arada onun sözünü kəsdi:
+O, birdən-birə dillənmədi. Sinoşində saxladığı yaylığı çıxarıb çənəsinin, boynunun tərini sildi. Boğazının qəhrini açmaq məqsədilə udqundu. Şükürov hiss eləyirdi ki, o, törətdiyi cinayəti danışmağa çətinlik çəkir, su töküb, ona uzatdı. Qız stəkanı almadı. “Çox sağ olun” deyə mızıldandı və aramla nağıl eləməyə başladı. Danışdıqca qaysaq tutmuş nazik dodaqlarını tez-tez yalayardı. Höyəcanlansa da, səsi titrəyər də, danışığında ardıcılqıq və montiqi itirmirdi. Müstəntiq arada onun sözünü kəsdi:
 
 – Necə bilirsiniz, xəzinədar doğrudan da o qədər pul la kassanı bağlamağı unutmuşdunuz?
 

@@ -25,7 +25,7 @@ Yaşılbaş sonalar darıxmayırmı?
 Ay qoca Yaylacıq, ay ömrüm, günüm,
 Yuxum qarışanda yuxun qaçdımı?
 Sacdağı necəsən? Başına dönüm
-Sacına baxıram, sacın yaşdımı?
+Saçına baxıram, sacın yaşdımı?
 
 Sular dövrəsində qalxan ağaclar
 Niyə kövrəksiniz, yaşınız azmı?

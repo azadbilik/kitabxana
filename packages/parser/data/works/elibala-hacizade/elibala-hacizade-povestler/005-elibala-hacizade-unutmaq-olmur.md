@@ -77,7 +77,7 @@ Yanımda oturan, saya çitdən tuman geyib başına süzük-süzük cuna örtən
 
 Hava təmizdi, xoşdu. Havaya kim ətir səpmişdi?
 
-Dunən o heç belə deyildi. Dünən günəş də bu cur nur saçmırdı! Yox!
+Dünən o heç belə deyildi. Dünən günəş də bu cur nur saçmırdı! Yox!
 
 Əli müəllimin ağzından eşitdiyim o ikicə kəlməni ucadan deyə-deyə birbaş evə sarı qaçırdım. Uzun saçım gözümün üstünü örtəndə bildim ki, papağımı yadımdan çıxarıb sinifdə qoymuşam. Bu iki daşın arasında şişburun çarığımın eşmə bağı da açılıb tez-tez qıçıma dolaşır, məni yolumdan eləmək istəyirdi. Mənsə heç nəyə məhəl qoymadan, sol əlimlə saçımı dala ata-ata elə qaçır, qabağıma çıxanlara o iki sözü deyib ötürdüm.
 
@@ -455,7 +455,7 @@ Məlikgilin evi kəndin yuxarı başında, çayın lap qırağında idi. hündü
 
 Kəndin adamları Məlikə dəyməyə gedirdilər. Mən də onlara qoşuldum...
 
-Eyvana paltar-palaz salınmışdı. Yuxarıda adam əlindən yer olmadığına görə, bəziləri pilləkənin ustündə, bəziləri də yerdə dayanmışdı. Mən əsgərlikdən gələn hər adama yaxından baxmağı sevirəm. Onların papaqlarındakı qırmızı ulduzlardan, sinələrindəki orden və medallardan, aşırmalı, iri toqqalı qayışdan xoşum gəlir. Məhəccərdən yapışıb eyvana qalxdım, yavaş-yavaş lap yuxarı başa keçib özümə yer eləyə bildim.
+Eyvana paltar-palaz salınmışdı. Yuxarıda adam əlindən yer olmadığına görə, bəziləri pilləkənin üstündə, bəziləri də yerdə dayanmışdı. Mən əsgərlikdən gələn hər adama yaxından baxmağı sevirəm. Onların papaqlarındakı qırmızı ulduzlardan, sinələrindəki orden və medallardan, aşırmalı, iri toqqalı qayışdan xoşum gəlir. Məhəccərdən yapışıb eyvana qalxdım, yavaş-yavaş lap yuxarı başa keçib özümə yer eləyə bildim.
 
 Məlik nalça üstündə oturmuşdu. İki qıçı da yoxdu... Beynimə gələn ilk sual bu oldu: «Bəs o belə hündür eyvana necə çıxıb?» Özüm-özümə cavab verdim: «çıxardıblar!!»
 
@@ -657,7 +657,7 @@ Məlik xeyli söhbət elədi. Nəhayət, mənim qorxduğum şey baş verdi. O, s
 
 – Biz can qoyduq, özümüzü oda-suya vurduq. Bu müqəddəs sovet torpağını, əziz balalarım, sizi, ailələrimizi canımız, qanımız bahasına qoruduq. Öldük də, yaralandıq da, bədənimizin yarısını qoyduq da, ancaq bu çətin, şərəfli yoldan dönmədik.
 
-– Öldü var, döndü yoxdur! – Bu muharibədə bizim şüarımız belə idi. Ancaq niyə gizlədək ki, bu ağır sınaq illərində aramızda elələri də oldu ki, tülkü kimi qorxaq çıxdılar. Öz canlarını vətənlə-rindən, ailələrindən, övladlarından, namuslarından çox istədilər, yüksək tutdular. Mənim əlimdə ixtiyar olsaydı, belələrini elə oradaca güllələrdim. Mən çox heyfsilənirəm ki, elə şərəfsizin biri də bizim bu qeyrətli Qüdrətlidən çıxıb... Dərzi İslamı deyirəm.
+– Öldü var, döndü yoxdur! – Bu müharibədə bizim şüarımız belə idi. Ancaq niyə gizlədək ki, bu ağır sınaq illərində aramızda elələri də oldu ki, tülkü kimi qorxaq çıxdılar. Öz canlarını vətənlə-rindən, ailələrindən, övladlarından, namuslarından çox istədilər, yüksək tutdular. Mənim əlimdə ixtiyar olsaydı, belələrini elə oradaca güllələrdim. Mən çox heyfsilənirəm ki, elə şərəfsizin biri də bizim bu qeyrətli Qüdrətlidən çıxıb... Dərzi İslamı deyirəm.
 
 Aman allah, yer yarılsaydı, yerə girərdim, ya Məlik bu sözləri deyincə məni öldürsəydi, bundan min dəfə yaxşı idi, söz adamı güllədən bədtər öldürərmiş. İndi anladım. Bircə anın içində mən qüvvətli bir maqnit parçası kimi bütün otaqdakıların nəzərini özümə cəlb elədim. Müəllimlərim də mənə baxırdı, şagird dostlarım da...
 
@@ -871,7 +871,7 @@ Nərgiz məni birinci dəfə görürmüş kimi üzümə, daha doğrusu düz göz
 
 * * *
 
-Axşamüstü idi. Batmağa tələsən günəş uca çinarların arxasında gizləndiyindən onların kölgəsi çayın uzərindən körpü kimi o taya uzanmışdı.
+Axşamüstü idi. Batmağa tələsən günəş uca çinarların arxasında gizləndiyindən onların kölgəsi çayın üzərindən körpü kimi o taya uzanmışdı.
 
 Biz çay qırağı çayırlıqda dövrə vurub oturıuşduq...
 

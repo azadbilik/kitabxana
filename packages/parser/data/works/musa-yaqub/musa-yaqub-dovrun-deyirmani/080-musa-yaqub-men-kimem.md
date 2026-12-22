@@ -87,7 +87,7 @@ Sıxıldı könlüm,
 Qaçın ey buludum, açıl ey gülüm,
 Soyuqda qıvrılıb dardan çıxanda
 Qarçiçəyi kimi qardan çıxanda
-Qar kimi, gül kimi, guldən də təmiz
+Qar kimi, gül kimi, güldən də təmiz
 Təzədən nurlanıb təmizlənəndə
 Bir səhər mehiylə əzizlənəndə,
 Budaqda quş olub, çəməndə arı

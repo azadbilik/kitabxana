@@ -155,7 +155,7 @@ Böyük dünyada nə var? –
 Deyə gözəl Mahniyar
 Düşünərək arabir
 Atasına söyləyir:
-— Mən, dəniz qizıyam, adım Mahniyar,
+— Mən, dəniz qızıyam, adım Mahniyar,
 Ellər arasında şan-şöhrətim var.
 Bu torpaq, bu hava, bu zəngin Vətən –
 Bunları duyduqca, düşündükcə mən

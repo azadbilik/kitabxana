@@ -17,7 +17,7 @@ Haray bu kürən, bu balacaboy, kosasaqqal Sadığın əlindən. A kişilər, ne
 
 Sadıq bu barədə, necə deyərlər «dəstə başıdı». İclasda lazım oldu, olmadı, böyüklərdən biri çıxış eləyən kimi, Sadıq onun sözünün əvvəlində də qabağa düşüb əl çalar, axırında da. Əl çalmaq da belədi də; biri çaşıb əlini əlinə vurdumu, o birləri də düşəcəklər onun dalınca, vur ki vurasan.
 
-Belə olanda Sadıq bizi də işə salır. Gərək biz də əl çalaq. Çalmasaq, yaxşı düşməz axı: bir də görürsən ki, iclasdı. İri cüssəli, enli kürəkli müdir döşünü dayayıb tribunaya, yanına da bir stəkan su qoyub, şirin-şirin danışır. İşdən-gücdən, gələcəkdən, gedəcəkdən... Əgər bildiniz bu vaxt Sadıq harada oturub? Düz müdirin çənəsinin altında. Bir sözünü buraxmaz. Gərək hamısını bir-bir yığsın çinədanına. Altdan yuxarı marıtdayıb mudirin ağzına. Gahdan bir yanındakını da dümsükləyib deyir:
+Belə olanda Sadıq bizi də işə salır. Gərək biz də əl çalaq. Çalmasaq, yaxşı düşməz axı: bir də görürsən ki, iclasdı. İri cüssəli, enli kürəkli müdir döşünü dayayıb tribunaya, yanına da bir stəkan su qoyub, şirin-şirin danışır. İşdən-gücdən, gələcəkdən, gedəcəkdən... Əgər bildiniz bu vaxt Sadıq harada oturub? Düz müdirin çənəsinin altında. Bir sözünü buraxmaz. Gərək hamısını bir-bir yığsın çinədanına. Altdan yuxarı marıtdayıb müdirin ağzına. Gahdan bir yanındakını da dümsükləyib deyir:
 
 – Görürsən də, kişi ağzından dürr tökür, də.
 

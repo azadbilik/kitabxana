@@ -119,7 +119,7 @@ Zahının üzündə xəfif təbəssüm zahir oldu. Gücsüzlüklə başını kö
 
 «Ayla yaxşılaşır» sözləri dilləri gəzdi. Qarılı-qocalı, qızlı-gəlinli, oğullu-uşaqlı bütün oymaq özünə gəldi, tanrının böyüklüyünə dua üçün ulu, mavi, atam göylərə əl qaldırdı.
 
-Elə bu anda xaldar atını səyirdib gələn Alptəkin alaçıq ətrafında toplanmış qəbilədaşlarını gördü. Əllər yarpağını tökmüş payız meşəsinin quru ağacları kimi göylərə dirənmişdi, Alptəkin çəmiyyətə yaxınlaşıb məsələni öyrənənəcan ürəyini yedi. Atdan endi, cilovu «ovun qanlı» deyə gülümsəzərək ona yaxınlaşan cavanlardan birinə atdı və içəriyə cumdu.
+Elə bu anda xaldar atını səyirdib gələn Alptəkin alaçıq ətrafında toplanmış qəbilədaşlarını gördü. Əllər yarpağını tökmüş payız meşəsinin quru ağacları kimi göylərə dirənmişdi, Alptəkin cəmiyyətə yaxınlaşıb məsələni öyrənənəcan ürəyini yedi. Atdan endi, cilovu «ovun qanlı» deyə gülümsəzərək ona yaxınlaşan cavanlardan birinə atdı və içəriyə cumdu.
 
 Cavan, atı çəkib dəyənin çığlarını saxlayan ağacına bağladı. Yəhərin qançığabağısından bir neçə başı qanlı quş ayağından asılmışdı. Qancıq abaqı ilə yəhərə başışağı bənd edilmiş quşları açıb tükünü yolunmaq üçün qızlara verdi. Quşları pörşələmək hələ dəb düşməmişdi. Yolardılar. Qızlar Çağla xatunun göstərişiylə Ayla üçün ov quşu ətindən şişlik hazırlamağa yollandılar. Adamların bir çoxu öz iş-gücünü görməkdən ötəri dağılışmağa başladı.
 

@@ -41,7 +41,7 @@ Dünya sağ çiynindən sinəsinin üstünə düşmüş saçının ucunu oynada-
 
 – Bəli, ağayi şair. İnanmırsınız?
 
-Elməddin gülümsünüb «yox» mənasında başını tərpətdi. Onda Dünya xanım baxışlarını onun gözlərinə zilləyib Elməddinin iki şerini həzin, məlahətli bir səslə əzbərdən söyləyəndə o, doğrudan da ürəyində sonsuz bir sevinc duydu. Elməddin özü yaxşı şer deyə bilmirdi, səsində yapışıq az idi; amma Dünya xanım o şerləri elə gözəl dedi ki, oğlanın ürəyi titrədi, onları özünün yazdığına inanmaq istəmədi. Yenə Əfsanə yadına duşdü. Onun şerini ilk dəfə Əfsanə belə yox, mahnı kimi oxumuşdu. İndi də Dünya xanım.
+Elməddin gülümsünüb «yox» mənasında başını tərpətdi. Onda Dünya xanım baxışlarını onun gözlərinə zilləyib Elməddinin iki şerini həzin, məlahətli bir səslə əzbərdən söyləyəndə o, doğrudan da ürəyində sonsuz bir sevinc duydu. Elməddin özü yaxşı şer deyə bilmirdi, səsində yapışıq az idi; amma Dünya xanım o şerləri elə gözəl dedi ki, oğlanın ürəyi titrədi, onları özünün yazdığına inanmaq istəmədi. Yenə Əfsanə yadına düşdü. Onun şerini ilk dəfə Əfsanə belə yox, mahnı kimi oxumuşdu. İndi də Dünya xanım.
 
 – Hafizəniz yaxşı imiş.
 

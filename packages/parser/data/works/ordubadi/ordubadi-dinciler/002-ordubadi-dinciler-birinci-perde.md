@@ -195,7 +195,7 @@ Ay qanmaz oğlu, bu cür haramzadalar ilən niyə alışveriş edirsən? Bəlkə
 
 **Hacı Qafar** — Balam, necə sənin qeyrətin qəbul edir ki, övrətin naməhrəm kişilərin yanında başıaçıq dolansın?
 
-**Akif** — Əcəba, indidəmi yazıq qadınları taçir mətaları kimi kisələrə doldurmaq istəyirsiniz? Qoy onlar da açıq havada gəzib təmiz hava alsınlar.
+**Akif** — Əcəba, indidəmi yazıq qadınları tacir mətaları kimi kisələrə doldurmaq istəyirsiniz? Qoy onlar da açıq havada gəzib təmiz hava alsınlar.
 
 **Hacı Qafar** — Arvad, cəmi təqsirlər səndədir ki, bunu mən oxumağa göndərəndə mane’ olmadın.
 

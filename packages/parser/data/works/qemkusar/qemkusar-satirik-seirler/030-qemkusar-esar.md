@@ -11,7 +11,7 @@ order: 30
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8F%C5%9Far'
 status: DRAFT
 ---
-Mixəklİ, hıllidir ecəb tərəklə aşı mollanm,
+Mixəklİ, hıllidir əcəb tərəklə aşı mollanm,
 Tapılsa harda bir lotu olar həmaşı mollanın.
 
 Səri pilovda hər geca qoyar dərac, qırqavul,
@@ -21,21 +21,21 @@ Birin qəbul edən kimi birin qovar lədilvüsul,
 Təmayilati-nəfs ilə qızıbdı başı mollanın,
 Həvadisi-zəmanədən hanı təlaşı moiiamn.
 
-Üruc edəndə minbərə ərebcə vəzter deyər,
+Üruc edəndə minbərə ərəbcə vəzter deyər,
 Ədası, həm tekəllümü qlubi-nasi cəlb edar.
 Zibəs ki əbdi-bətndir hemişe mehman gedər,
 Hər ay başrnda bİr gecə camaatı qonaq edər.
 Cavandı, qırxı keçmeyib hənuz yaşı mollamn,
 Fərəh verir qadmlara göz ilə qaşı mollanm.
 
-Yeri düşəndə başlayır avam üçün müqeddimə.
+Yeri düşəndə başlayır avam üçün müqəddimə.
 Oxur elimi ələme, mükərremi mükerremə.
 Qıtar namazi-meyyiti besəd hezaT zümzümə,
 Sexavəti-kəremdə hem kişi əvəzdi Hatəmə.
 Tutubdu sehni-məscidi a toy şabaşı mollamn,
 Müridi secdalər yanar görünsə başı mollanın.
 
-Hesari-şəhre bənzeyir ornın zəxim heykəli,
+Hesari-şəhre bənzəyir ornın zəxim heykəli,
 Çıxar sədası top kimi dəyəndə əlmüvəkkəli,
 Olub yazıq camaatın bu şəhrdə mühəssəli,
 Nisayı sevdiyindən ol soraq edər əramili.

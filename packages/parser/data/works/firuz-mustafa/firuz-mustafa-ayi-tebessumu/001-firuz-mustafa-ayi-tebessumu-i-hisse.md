@@ -767,7 +767,7 @@ Yılmaz: - Cinayət varsa... Əgər yoxsa, onda neçə?..
 
 Yılmaz: - Bilirəm, polkovnik. Yəqin ki, sən artıq mənim barəmdə lazımi yerə mə’lumat vermisən. Amma yadda saxla: biz kişi söhbəti etməliydik, həkim-məhkum söhbəti yox.
 
-**Zamanov** — Mən sadəcə olaraq bu yerlərin mürəkkəb relyefini xatırladıram sənə: bir tərəf ucurum, bir tərəf meşə. Adam aza bilər, vəhşi heyvanlara yem ola bilər burada...
+**Zamanov** — Mən sadəcə olaraq bu yerlərin mürəkkəb relyefini xatırladıram sənə: bir tərəf uçurum, bir tərəf meşə. Adam aza bilər, vəhşi heyvanlara yem ola bilər burada...
 
 **Yılmaz** — Maşın yolu da ki, nəzarətdə... Hə, bəs bunu niyə demirsən?..
 

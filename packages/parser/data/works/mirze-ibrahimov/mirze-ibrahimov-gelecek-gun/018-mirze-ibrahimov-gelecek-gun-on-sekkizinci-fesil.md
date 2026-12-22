@@ -167,7 +167,7 @@ Bu gün də onlar çörək yemiş, Azadı yatırıb, beləcə oturmuşdular. Xav
 
 – Heç sən də bizi yad edirdinmi? – deyə soruşdu.
 
-Kərimxan onun əllərini tutub, cənub gecələri qədər dərin və saf gözlərinə baxdı, nə isə demək istədi. Lakin qapının döyülməsi mane oldu. Xavəri telaş bürüdü. Ürək döyüntüsü ilə ayağa durdu:
+Kərimxan onun əllərini tutub, cənub gecələri qədər dərin və saf gözlərinə baxdı, nə isə demək istədi. Lakin qapının döyülməsi mane oldu. Xavəri təlaş bürüdü. Ürək döyüntüsü ilə ayağa durdu:
 
 – Bu vaxt kim ola bilər?..
 

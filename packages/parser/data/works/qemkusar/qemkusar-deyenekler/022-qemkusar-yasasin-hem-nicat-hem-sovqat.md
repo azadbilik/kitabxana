@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Yaşasın həm “Nicat”, həm “Sovqat”,
-Qoydular dər heqiqət aləmi mat.
+Qoydular dər həqiqət aləmi mat.
 Müftinin hörmətin tutub mənzur,
 Ora göndərdilər böyük bir zat.
 Məclisi dəfn, kəfh təşyidə

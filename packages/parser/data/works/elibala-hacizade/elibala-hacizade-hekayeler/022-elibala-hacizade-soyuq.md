@@ -81,7 +81,7 @@ Ayaz bir gecə idi. Bərk külək qalxmışdı. Qarı sovurub ora-bura çırpır
 
 Əynimdəki gödək sırıqlı bu soyuğun qabağında nazik bir köynək misalında idi. Hərdən soyuq elə təhdi gəlirdi ki, bu boyda bədənim az qala büzüşüb yumağa dönürdü. Tez-tez papiros çəkirdim. Tənbəkini eşib papiros büküncə mənimki mənə gəlirdi. Çünki soyuqdan əlim heç nə tutmurdu. Tüstünü udurdum ki, bəlkə bir az qızınım. Özümü külək, qar tutmayan bir daldaya vermişdim. İşləyən quyulara baxdım. «İşləyirlər, – deyə düşünürdüm. – Qayğısız, sayğısız neçə də işləyirlər. Heç nə də fikirləşmirlər. Nə fikirləşəcəklər? Amma mən... işləyirəm də, fikirləşirəm də... Kimin üçün, nə üçün işlədiyimi də düşünürəm. Bax, bu dəhşətdir».
 
-Dişlərim beşaçılan çaxmaq kimi şaqqıldayırdı. Saatlar keçdikcə bədənim keyləşirdi. Səhərə yaxın deyəsən o daldada bir azça mürgülədim. Birdən mənə elə gəldi ki, yerin lap dərinliyindən bir ovuc torpaq çıxdı. Torpaq buruğa baxdı, buruq torpağa... mən elə bildim torpaq da cana gəldi, buruq da... Torpaq təəccüblə buruğa baxandan sonra dil açıb dilləndi:
+Dişlərim beşaçılan çaxmaq kimi şaqqıldayırdı. Saatlar keçdikcə bədənim keyləşirdi. Səhərə yaxın deyəsən o daldada bir azca mürgülədim. Birdən mənə elə gəldi ki, yerin lap dərinliyindən bir ovuc torpaq çıxdı. Torpaq buruğa baxdı, buruq torpağa... mən elə bildim torpaq da cana gəldi, buruq da... Torpaq təəccüblə buruğa baxandan sonra dil açıb dilləndi:
 
 – Mən təəccüb edirəm, buruq! Neçə ildir sən sinəmi yarırsan, qanımı sorursan. Mən indiyəcən elə bilirdim sənin dirəyin də qızıldan olar. Amma indi nə görürəm? Neynəmisən bu qədər var-dövləti?! Sənin ki, paslı dəmir-dümürdən başqa heç nəyin yoxdur. Ona bax, o dəmirlər də çürüyüb, pas atıb. Bu gün-sabah sınıb dağılacaq...
 

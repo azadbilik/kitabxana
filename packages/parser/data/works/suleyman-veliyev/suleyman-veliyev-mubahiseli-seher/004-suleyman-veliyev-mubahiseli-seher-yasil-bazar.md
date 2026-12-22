@@ -127,7 +127,7 @@ Adamlar bu dəfə də xorla səsləndilər:
 
 –Canavar, məhkəmə qarşısına gəl. Hamı səni görmək, cəzalandırmaq istəyir.
 
-Bir an çəkmədi ki, hamının gözü qarşısında qorxunç bir canavar canlandı. Quzu qaçmaq istədikdə, Sila onu saxladı. İzdiham çaxnaşdı.
+Bir an çəkmədi ki, hamının gözü qarşısında qorxunc bir canavar canlandı. Quzu qaçmaq istədikdə, Sila onu saxladı. İzdiham çaxnaşdı.
 
 –Vətəndaşlar, heç narahat olmayın!–deyə Vasko tamaşaçılara müraciət etdi.–Bu canavarın indi heç quzuya da gücü çatmaz.
 

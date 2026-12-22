@@ -35,7 +35,7 @@ Nəhayət, Berezovski andarm vicdanı ilə bəşəri vicdanı bir yerə qoyub on
 
 Telefonun dəstəyini götürdü, lakin danışmağa cəsarət etmədən, onu dodaqlarında saxladı, yenə də oturdu və öz-özünə sual verdi: €O bir şərqlidir, biz onları vəhşi və mədəniyyətsiz hesab edirik. Vəhşi asiyalı bir avropalını, eyni zamanda ehtiyac qarşısında qalan bir ailəni müdafiə üçün minlərlə manat parasından keçir. Bəs buna qarşı bir avropalının vəzifəsi nədir? Mən onu həbs edimmi? Mən onun üzünə bir insan kimi baxa bilərəmmi?
 
-Sonra da Berezovski Əbülhəsənbəylə birinci görüşündə dediyi: eMən arzu edirəm o qədər yaşaya biləydim ki, sizin bu yaxşılıqların əvəzini sizə yetirməyə bacaraydıml? sözlərini xatırlayırdı.
+Sonra da Berezovski Əbülhəsənbəylə birinci görüşündə dediyi: «Mən arzu edirəm o qədər yaşaya biləydim ki, sizin bu yaxşılıqların əvəzini sizə yetirməyə bacaraydıml? sözlərini xatırlayırdı.
 
 Dəstəyi yerinə qoydu, evi dolanmağa başladı. Saatına baxıb gecə saat 1-ə işlədiyini gördü, saatı cibinə qoyub bir daha telefona yanaşdı, dəstəyi götürüb cəsarətlə danışdı:
 

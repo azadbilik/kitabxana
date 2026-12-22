@@ -349,7 +349,7 @@ Otağın göy şüşəli pəncərəsindən aydın görünən yay günəşi dəni
 
 – Bura bax, ayə, sən nə kinli adamsan? Tutaq ki, mən höcətəm, bəs sənə nə olub?
 
-Bəzən bir-birilərini acı sözlərlə təhqir etsələr də, heç biri ürəkdən küsülü qalmağı bacarmırdı. Mədəndə işə girdikləri ilk həftədən bu balaca otaqda dərunı bir dostluq ittifaqı yaranmışdı. Həm Cəmil, həm də Səməndər öz-özlüyündə bunu etiraf etməsə də, bu səmimi dostluq hissləri gündən-günə artır, qüvvətlənir, ürəklərinin ən gizli guşəsində özünə daimi bir yuva tikir, ətə, qana hopurdu.
+Bəzən bir-birilərini acı sözlərlə təhqir etsələr də, heç biri ürəkdən küsülü qalmağı bacarmırdı. Mədəndə işə girdikləri ilk həftədən bu balaca otaqda dəruni bir dostluq ittifaqı yaranmışdı. Həm Cəmil, həm də Səməndər öz-özlüyündə bunu etiraf etməsə də, bu səmimi dostluq hissləri gündən-günə artır, qüvvətlənir, ürəklərinin ən gizli guşəsində özünə daimi bir yuva tikir, ətə, qana hopurdu.
 
 Səməndər Cəmilə nisbətən daha sadə və daha mehriban idi. O, yoldaşlarının heç birindən sirrini gizlətməzdi. Lakin Cəmilin, onlara məlum olmayan bir sirri vardı: keçən ilin payızından, dəniz buruqlarında tabelçi vəzifəsində çalışan Lətifəni sevirdi. Haradansa bunu Səməndər duymuşdu və bu xüsusda Cəmilə işarə belə vurmuşdu. Cəmil isə ona sərt cavab verməklə, bir də bu məsələdən danışmamağı ondan tələb etmişdi. O zamandan Cəmilin yanında Lətifənin adını dilinə gətirən olmamışdı.
 

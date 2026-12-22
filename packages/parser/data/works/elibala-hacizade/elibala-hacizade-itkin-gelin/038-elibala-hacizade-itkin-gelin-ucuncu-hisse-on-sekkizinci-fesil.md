@@ -65,4 +65,4 @@ Elməddin karikaturanı Rəhgüzərgildə qoydu, ər-arvadın səhər yeməyini 
 
 Gecəni səhərəcən yatmadığına baxmayaraq o, özünü gümrah və şad hiss eləyirdi.
 
-Mubarizə başlayırdı. Elməddinin mübarizəsi.
+Mübarizə başlayırdı. Elməddinin mübarizəsi.

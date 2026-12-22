@@ -77,7 +77,7 @@ Azərbaycan ədəbiyyatı bir çox xarici dillərdə çap olunub. Amma vacib bir
 
 *– Bu gun ədəbiyyat aləmində də ən yüksək mükafat sayılan*
 
-«Nobel mukafatı»... Nəinki Azərbaycandan, heç türk dünyasından da ora, heç olmasa, təqdim olunanlar da yoxdur.
+«Nobel mükafatı»... Nəinki Azərbaycandan, heç türk dünyasından da ora, heç olmasa, təqdim olunanlar da yoxdur.
 
 – Nə olsun? Mən Tolstoy deyiləm, amma o da «Nobel» almayıb. Bu, göstərici deyil. Azərbaycan yazıçılarının əsərləri dünyaya rus dilinə tərcümə olunmaqla çıxıb. Bu, böyük maneədir. İkinci tərəfdən isə İslandiya kimi kiçik ölkənin «Nobel mükafatı» laureatı var. Amma o böyüklükdə Ərəb dünyasından yalnız keçən il bir nəfər alıb. Yaxud türk ədəbiyatından yalnız Yaşar Kamal təqdim olunub, ancaq almayıb. Rus ədəbiyyatında Şoloxov alıb. Əlbəttə ki, layiqdir. Sonra Soljenitsin də aldı, amma onun mükafatını mən ədəbiyyat mükafatından daha artıq, siyasi mükafat sayıram. Və bu məsələdə məni narahat edən və düşünülməli tərəf Azərbaycan ədəbiyyatının xaricə təqdim olunmasıdır. Bu, proqram şəklində işlənib qarşıya qoyulmalı və onunla ciddi məşğul olunmalıdır.
 

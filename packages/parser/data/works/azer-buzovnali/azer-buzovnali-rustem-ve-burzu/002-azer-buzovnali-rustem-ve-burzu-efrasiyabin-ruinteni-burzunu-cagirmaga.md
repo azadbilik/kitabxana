@@ -160,7 +160,7 @@ Adın çəkmə layiq deyil böylə pəst.
 Bəyan etdiyin bunca böhtandan,
 Belə görsənir duymasın candan.
 Sənin kimi bir şəxsi-pəstü zəbun
-Deməz böylə həzyan , degilsə çünun.
+Deməz böylə həzyan , degilsə cünun.
 
 Deyib bu sözün çəkdi tigin dəlir,
 Cəvanə tərəf həmlə qıl cü şir

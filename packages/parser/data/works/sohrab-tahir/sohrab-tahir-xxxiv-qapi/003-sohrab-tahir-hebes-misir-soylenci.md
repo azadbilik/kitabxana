@@ -137,7 +137,7 @@ Inam gücdür, ancaq o da azalır.
 
 Firon qaçır, tapılmayır izi də,
 Qaçır gedir, toplumu da, özü də,
-Nələr olur, gör, yungülcə küsüdən,
+Nələr olur, gör, yüngülcə küsüdən,
 Inam gücdür, ancaq o da azalır.
 
 ***

@@ -357,7 +357,7 @@ R ü s t ə m b ə y. Bir beş-altı yüzdən keç, onu da sənə peşkəş elə
 M ə ş ə d i İ b a d. Yox, o hələ sonranın işidir. Yaxşı, indi hələ ki, mən getdim!
 R ü s t ə m b ə y. Yox, Məşədi, bir az dayan!
 M ə ş ə d i İ b a d. Nə var ki?
-R ü s t ə m b ə y (yalançı sədaqət ilə). Məşdi İbad, sənin üzünə demirəm, amma, sən bunu bil ki, mən sənin qohumluğunu özüm üçün böyük bir fəxr bilirəm. Ona görə bir balaca şadyanalıq edək. Bir neçə nəfər dost-aşna cağırmışam, indi bu saat gələrlər, oturub söhbət edərik.
+R ü s t ə m b ə y (yalançı sədaqət ilə). Məşdi İbad, sənin üzünə demirəm, amma, sən bunu bil ki, mən sənin qohumluğunu özüm üçün böyük bir fəxr bilirəm. Ona görə bir balaca şadyanalıq edək. Bir neçə nəfər dost-aşna çağırmışam, indi bu saat gələrlər, oturub söhbət edərik.
 M ə ş ə d i İ b a d. Rüstəm bəy! Çox adamlar mənimlə qohum olmaq istədilər, hətta qubernatın dilmancı Cəfər bəyin xalası oğlu Daşdəmir bəyki, mənə iki min manat pul verəcəkdir və səkkiz yüz otuz altı manat on dörd şahı mamiləsi edir, keçən gün mənə deyirdi ki, bir qızım olubdur, qoy böyüsün, sənə verəcəyəm. Amma mən hər adamla qohum olmaq istəmirəm. Qərəz…. Qonaqların kimdir?
 R ü s t ə m b ə y. Birisi millətpərəst Həsənqulu bəydir ki, sən onu tanıyırsan.
 M ə ş ə d iİ b a d. Yaxşı tanıyıram, mənə iki yüz manat da verəcəkdir.
@@ -466,7 +466,7 @@ M ə ş ə d i İ b a d. Heyvan özünsən!
 H ə s ə n b ə y. Məşhur uçonıy Darvin də bütün hamıya dokazat eylədi ki, insan meymundan əmələ gəlibdir. Darvinin bu sözü ilə saqlasitsya olmaq üçün gedib Afrikadakı "buşmen"lərə və "kontintot"lara baxmaq lazım deyil. Ancaq dovolno çto, bizim bu məclisimizdə oturan Məşədi İbada baxmaq lazımdır. (Hamı başını aşağa salır). Bu sözlər ilə mən Məşədi İbadı askarbit eyləmək istəmirəm, mən özüm də meymuna bənzəriyəm. Amma bir o qədər yox. No Məşədi İbad isə lap aranğutan meymunudur ki, durubdur. Mən yenə povtarit eyləyirəm ki, mənim qəsdim Məşədi İbadı askarbit eyləmək deyildir. Ancaq mən onu yetirmək istəyirəm ki, pozvolte, Məşədi İbadın nəyi və harası Rüstəm bəyə xoş gəlibdir ki, gözəl qızı olan madmazel Gülnazı ona verir? Gözəlliyi? Xeyr! Məşədi İbad, ərz eylədim ki, çirkindir.
 M ə ş ə d i İ b a d. Mürtəd oğlu mürtədi yıxıb ağzına-ağzına vurasan.
 H ə s ə n b ə y. Cavanlığı? Xeyr, Məşədi İbad qocadır. Bəs nəyi? Neujeli Məşədi İbadın pulu, malı, dövləti? Xeyr, xeyr; Rüstəm bəy pulagir adam deyildir. Nakones, bəs nəyi? Bu saat ərz eyləyim. Bax, biz burada şərab içirik, amma Məşədi İbad içmir. Deməli, Məşədi İbad nədir? Məşədi İbad istinni müsülmanindir; i tak, Rüstəm bəy öz qızını, mənim mneniyama görə, Məşədi İbadın istinni müsülmanin olmağına görə veribdir, ona görə yaşasın Rüstəm bəy!
-H a m ı (yavasdan). Yasasın, yasasın!…
+H a m ı (yavaşdan). Yaşasın, yaşasın!…
 R z a b ə y. Maşallah bu kəlama!
 H ə s ə n q u l u b ə y. Daha nitq demək lazım deyildir. Duraq ayağa!
 H a m ı. Duraq! (Dururlar).

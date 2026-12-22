@@ -30,7 +30,7 @@ Bu oyunu beş adam da oynaya bilər, iki adam da... Daha çox qız oyunu kimi ta
 
 Gediş edən oyunçu çərəyiylə qapı düzəldib rəqibini gözləyir.
 
-Rəqib oyunçu içəri ötürüləcək daşları izləmək üçün dediyimiz kimi çərək qapının agzına gözətçi qoyub
+Rəqib oyunçu içəri ötürüləcək daşları izləmək üçün dediyimiz kimi çərək qapının ağzına gözətçi qoyub
 
 adlandırmalıdı... Bunun üçün gediş edən oyunçu rəqibinə deyir:
 

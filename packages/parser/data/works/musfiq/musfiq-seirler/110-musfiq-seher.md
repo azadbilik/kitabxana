@@ -135,7 +135,7 @@ Başını qaldırıb eylədi üsyan.
 Dedi: “Bir ölmədik, qurtulaq, kişi,
 Bu qədər tənəyə dözərmi insan?”
 O gecə onların yoxdun yanında,
-Bir yuxu ağrısı vardı çanında.
+Bir yuxu ağrısı vardı canında.
 Beşiyin önündə gözün axırdı.
 Ağırlaşan başın boynunu qırdı.
 Küləklər gecənin bu zamanında
@@ -276,7 +276,7 @@ Dostlarım keçmişi varaqlasınlar.
 Türk qızı Tahirə nələr yapmadı?
 Yazıq, şəriətin əbus cəlladı
 Verdi edamına bir axşam qərar.
-Şərqin qadınlığı gullü gülüzar,
+Şərqin qadınlığı güllü gülüzar,
 Anıb Tahirəni, qara baxtıma
 Göydə bulud kimi ağlasın zar-zar!
 Yetər, süslədiyin daş salonları,
@@ -537,7 +537,7 @@ Ağalıq etməsin qəlbinə qorxu!
 Baxma, düşdünsə də dara, gözəl qız.
 Tapıldı, dərdinə çara, gözəl qız!
 Söylə, öz gülünü cahan bağında
-Bulbül tapşırarmı xara, gözəl qız?!
+Bülbül tapşırarmı xara, gözəl qız?!
 Qaçmışdı qorxudan üzünün qanı
 Əyilib yenidən aldın nağanı,
 Səhər, ürkə-ürkə baxıb arxana,
@@ -620,7 +620,7 @@ Xəbər vermək üçün başarığından,
 Oktyabr kimi bir gül gərəkmiş.
 Gərəkmiş Leninin çağırışları,
 O mətin dühanın hayqırışları.
-Onun urəyindən qopan atəşlər,
+Onun ürəyindən qopan atəşlər,
 Ey qadın, üfqundə yaxdı günəşlər!
 Yazıq, bir taleyin ələm xışları
 Açarkən alnında qəm qırışları.
@@ -651,7 +651,7 @@ Ey göy dənizlərdə uçan yoldaşım,
 Bu uçuş, bu qanad, bu firuzə göy
 Sana verilmişdi haçan, yoldaşım?!
 Mən səni almadım sadə xülyadan,
-Mən səni öyrəndim bizim dunyadan.
+Mən səni öyrəndim bizim dünyadan.
 Ey böyük həqiqət, ey şirin xəyal,
 Ey nazlı göyərçin, ey güclü qartal!
 Nə ölüm xofudur qəlbində yağan,
@@ -781,7 +781,7 @@ O qəlbi kim vurdu bir acı oxla?!
 Kim sənin bükülməz boynunu bukdu
 İncidən yapılmış boyunduruqla?!
 Uç, yayılsın səsin min bir diyara,
-Qəbrində duşməni bassın bir qara!
+Qəbrində düşməni bassın bir qara!
 Qadına dünyada dörd şey gərəkmiş:
 Məbədmiş, çocuqmuş, evmiş, bəzəkmiş.
 Sən bu laqqırtıya vermə bir para.
@@ -796,7 +796,7 @@ Yaslıda bəslənən övladın gözəl!
 Dəbdəbən, təntənən, büsatın gözəl!
 Yeni ailəyə şənlik gətirən
 Məhəbbətin gözəl, muradın gözəl!
-Siz, ey döyuşlərdə aşıb-daşanlar,
+Siz, ey döyüşlərdə aşıb-daşanlar,
 Dostluq məclisində qucaqlaşanlar!
 Səhərçin gurlasın hər sevinciniz,
 Onunçun yüksəlin ən birinciniz!

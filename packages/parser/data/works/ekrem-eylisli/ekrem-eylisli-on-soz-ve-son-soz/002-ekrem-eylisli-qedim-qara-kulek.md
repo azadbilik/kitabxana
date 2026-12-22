@@ -16,7 +16,7 @@ Siz heç təsəvvür də eləyə bilməzsiniz ki, mən – qırx ilin yazanı �
 
 O bulud həm də isti idi. Qara qoyun yunu kimi yüngül və yumşaq idi. O qara külək də, söz yox, o qara buludun küləyiydi. Və o qara külək bir xırdaca cəviz bağında – qələmə ağacı kimi dikinə uzanıb gedən – uca cəviz ağaclarının lap başdakı çılpaq budaqlarının arasında xəfifcə əsə-əsə elə bil o qara buludların sirli-sehrli nağılını bu dünyaya danışırdı.
 
-Dörd bir yandan açıq daş hasarı olan o cəviz bağının yol üstdəki girəcəyində bir ağ şallı cavan gəlin durmuşdu. O gəlinin adı Yetim Səfurə idi. O bağcada sıx-sıx yan-yana düzülüb, qələmə ağacı kimi, dikinə uzanıb gedən o cəviz ağaclarına da Əylisdə “Yetim Səfurənin cəvizləri” deyirdilər.
+Dörd bir yandan açıq daş hasarı olan o cəviz bağının yol üstdəki girəcəyində bir ağ şallı cavan gəlin durmuşdu. O gəlinin adı Yetim Səfurə idi. O bağçada sıx-sıx yan-yana düzülüb, qələmə ağacı kimi, dikinə uzanıb gedən o cəviz ağaclarına da Əylisdə “Yetim Səfurənin cəvizləri” deyirdilər.
 
 Yazın lap əvvəlləriydi. O cəvizlər hələ heç yarpaq da açmamışdı. Bəs o Səfurə ilin bu vədəsində orada neynirdi görəsən: o bağın girəcəyində o, niyə eləcə tərpənmədən dayanmışdı?.. Səfurə o cəviz ağaclarına elə bil ürəyində ovsun duası oxuyurdu, ya da sanki o uca cəviz ağaclarının baş budaqlarının arasında qəribə bir uğultu qoparmış o qara küləyin bu dünyaya danışdığı sirli-sehrli nağıl o gün Səfurəni də mənim kimi ovsunlamışdı, onu da əməllicə qorxudub, heyrət içində dondurmuşdu... Hər halda mənə belə gəlirdi. Çünki mən bu dünyanın buludundan, küləyindən o günkü qədər heç vaxt qorxmamışdım.
 

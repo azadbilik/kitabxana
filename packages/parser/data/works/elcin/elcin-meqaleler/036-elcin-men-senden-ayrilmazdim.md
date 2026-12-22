@@ -83,7 +83,7 @@ Məhəbbətin, sevginin ifadəsində hər iki variant eyni dərəcədə incə, z
 
 «Arazam, Kürə bəndəm» kitabı vasitəsilə üzə çıxmış bu cür yeni variantlar çoxdur və bu, şübhəsiz ki, kitabın qiymətli cəhətlərindəndir.
 
-Müqayisə zamanı bir maraqlı hadisə ilə rastlaşdıq: «Arazam, Kürə bəndəm» kitabında elə bayatılar var ki, onların misraları əvvəlki nəşrlərdən bizə tanış olan digər ayrı-ayrı bayatılardan götürülmüşdür. Misal üçün, «Azərbaycan bayatıları» kitabından götürdüyümüz aşagıdakı iki bayatıya diqqət edək:
+Müqayisə zamanı bir maraqlı hadisə ilə rastlaşdıq: «Arazam, Kürə bəndəm» kitabında elə bayatılar var ki, onların misraları əvvəlki nəşrlərdən bizə tanış olan digər ayrı-ayrı bayatılardan götürülmüşdür. Misal üçün, «Azərbaycan bayatıları» kitabından götürdüyümüz aşağıdakı iki bayatıya diqqət edək:
 
 Bu dərə dərin dərə,
 
@@ -115,7 +115,7 @@ Yaxud başqa bir misal. «Atalar sözü» kitabında oxuyuruq: «Bəxtini buzda 
 
 Lakin bütün bu dediklərimizdən elə nəticə çıxmamalıdır ki, folklor nümunələrimizin yalnız «Arazam, Kürə bəndəm» kitabındakı variantları kamildir. Əlbəttə, yox. Misal üçün, elə həmin «börk» sözü ilə bağlı «Arazam, Kürə bəndəm» kitabında belə bir atalar sözü verilmişdir: «Börkçü başına börk tapmaz». «Atalar sözü» kitabında isə başqa bir variant verilmişdir. «Börkçünün börkü olmaz». Nəhayət, üçüncü bir varianta – «Azərbaycan dilinin izahlı lüğəti»nin birinci cildində (Bakı, Azərbaycan SSR EA nəşriyyatı, 1964) təsadüf edirik: «Börkçünün börkü olmaz, kürkçünün kürkü».
 
-Bizcə, məhz üçüncü variant sonrakı nəşrlərdən daha kamil, daha əhatəlidir və buradakı məcazi məna da daha dolgun nəzərə çarpır.
+Bizcə, məhz üçüncü variant sonrakı nəşrlərdən daha kamil, daha əhatəlidir və buradakı məcazi məna da daha dolğun nəzərə çarpır.
 
 Cənubi Azərbaycan məxəzlərindən götürülmüş və bizim üçün bu və ya digər dərəcədə yeni olan bayatıları, atalar sözlərini, tapmacaları, «Tufarqanlı Aşıq Abbas» dastanını əhatə etməsi bu kitabın ən qiymətli cəhətlərindəndir. Həmin, deyək ki, bayatıları oxuduqca, onların estetik gözəlliyinə, məna dərinliyinə vardıqca, istər-istəməz, xalq dühasının ucalığına, ülviliyinə, qadirliyinə bir daha heyrət edirsən.
 
@@ -179,7 +179,7 @@ Təbriz üstə acı var,
 
 Qaşların qıyqacı var...
 
-və s. Bu coğrafı adlar bu gün xalq ədəbiyyatında rəmzi məna daşımağa başlayıb, bu gün Təbriz yalnız qədim, zəngin və şanlı tarixə malik gözəl Azərbaycan şəhəri deyil, bizim üçün bu söz nisgillə doludur, bu sözdə əlçatmazlıq, ünyetməzlik var, ayrılığın ağrısı, acısı var.
+və s. Bu coğrafi adlar bu gün xalq ədəbiyyatında rəmzi məna daşımağa başlayıb, bu gün Təbriz yalnız qədim, zəngin və şanlı tarixə malik gözəl Azərbaycan şəhəri deyil, bizim üçün bu söz nisgillə doludur, bu sözdə əlçatmazlıq, ünyetməzlik var, ayrılığın ağrısı, acısı var.
 
 Əlbəttə, bu gün Cənub üçün Bakı sözü də yalnız gözəl, qədim və müasir şəhər adı, sovet Azərbaycanının paytaxtının adı deyil, Təbriz bizimçün olduğu kimi, Bakı sözü də Cənublu qardaş və bacılarımız üçün bir həsrət mücəssəməsidir:
 

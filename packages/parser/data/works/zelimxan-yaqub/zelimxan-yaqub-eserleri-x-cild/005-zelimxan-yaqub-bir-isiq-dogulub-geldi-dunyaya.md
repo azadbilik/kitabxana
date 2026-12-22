@@ -238,7 +238,7 @@ Həyatın cövhəri,
 dinin həyatı
 Saflıqdan yük tutdu,
 . halaldan maya,
-Unsiyyət doğulub
+Ünsiyyət doğulub
 gəldi dünyayal
 
 Dillərin

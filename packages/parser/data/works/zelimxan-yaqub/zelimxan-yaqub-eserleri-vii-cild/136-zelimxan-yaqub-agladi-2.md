@@ -17,7 +17,7 @@ Evim yasa batdı, xanam ağladı.
 Dediyim arzuya çata bilmədim,
 Gözləri yolçəkən sonam ağladı.
 
-Bəxtimə bənzətdi nənəm sacını,
+Bəxtimə bənzətdi nənəm saçını,
 Göynətdi bu kəlmə qardaş-bacını.
 Duyanda çəkdiyim ağrı-acını,
 Atam hirsləndi, anam ağladı.

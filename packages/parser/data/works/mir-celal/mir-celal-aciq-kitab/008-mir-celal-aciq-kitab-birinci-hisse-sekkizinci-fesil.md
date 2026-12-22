@@ -244,7 +244,7 @@ Vahidin xatirinə də olsa, elin adəti də olsa, bu ehtimalın hər ikisi Rüba
 
 Bu səhər Vahid Rübabəni Cıdır düzünə tamaşaya aparmalıydı:
 
-– Rübabə, - dedi, - buraların tamaşalı vaxtı bahardır. Söz ver ki, yayda da gələrsən. İstəyirəm bu düz, bu dağlar al-əlvan geyinəndə, Qarabağın esil xanəndələri şeyda bülbüllər səs-səsə verəndə baxasan...
+– Rübabə, - dedi, - buraların tamaşalı vaxtı bahardır. Söz ver ki, yayda da gələrsən. İstəyirəm bu düz, bu dağlar al-əlvan geyinəndə, Qarabağın əsil xanəndələri şeyda bülbüllər səs-səsə verəndə baxasan...
 
 Rübabə dedi:
 

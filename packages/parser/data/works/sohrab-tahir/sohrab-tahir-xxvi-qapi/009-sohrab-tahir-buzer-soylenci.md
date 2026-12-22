@@ -35,7 +35,7 @@ Gücdəbirin səsi aldı gədiyi,
 – Vayzaqlama – dedi- Parsel köpəyi,
 Yiydir səndən tunqun bircə kirpiyi,
 Sən nəsən ki, bulanlıq su köpüyü,
-Daryaş şahın uzdə qanlı örtüyü,
+Daryaş şahın üzdə qanlı örtüyü,
 Onun yoxsul başevinin pişiyi,
 Basar olar kim özünə inansa.
 

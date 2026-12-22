@@ -21,7 +21,7 @@ Nənə gəlib hisslərimə.
 
 Şirin dili, totuq əli,
 Məni oxşayır üstəlik.
-O dogmalıq, o istilik,
+O doğmalıq, o istilik,
 Yenə gəlib hisslərimə.
 
 Çıxıb canımdan azarım,

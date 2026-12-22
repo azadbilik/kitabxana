@@ -159,7 +159,7 @@ Onun bütün fikrini əvvəldən də bilirdim, başqası da bilməsə, özüm on
 
 – Nə eybi vardır? İndi də gedə bilərik.
 
-Onun evi çoz zəngindir. Özünün deməsinə görə, Şərqin bütün entiqə və qiymətli şeyləri onun əlində imiş. Hər şeyi gözdən keçirdik. Doğrudan da, qiymətli şeylər çoxdu. Qadını və uşaqları ilə tanış etdi. Balaları özündən tərbiyəli görünürdü. Qadını rusca az-çox danışa bilirdi. Fikrini anladırdı. O məni qonaq çağırıb daimi tanış olmağımızı xahiş edirdi.
+Onun evi çoz zəngindir. Özünün deməsinə görə, Şərqin bütün əntiqə və qiymətli şeyləri onun əlində imiş. Hər şeyi gözdən keçirdik. Doğrudan da, qiymətli şeylər çoxdu. Qadını və uşaqları ilə tanış etdi. Balaları özündən tərbiyəli görünürdü. Qadını rusca az-çox danışa bilirdi. Fikrini anladırdı. O məni qonaq çağırıb daimi tanış olmağımızı xahiş edirdi.
 
 Mirzə Ələkbər xanla tanışlığımız belə başladı. O, yenə də hər dəfə görüşəndə öz nəcabətindən və konsulun yanında olan nüfuzundan danışır, mənə çox inanırdı. Konsulxanaya yolum düşdükdə kabinetinə də girməyə ixtiyarım vardı. Yanında olan gizli kağızları da görürəm. Bir çox şeyləri götürüb oxumağıma da mane olmayır; çünki o, mənim siyasətdən çox uzaq olduğumu düşünürdü.
 

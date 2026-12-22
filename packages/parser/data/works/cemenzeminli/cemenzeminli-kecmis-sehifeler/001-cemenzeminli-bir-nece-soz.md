@@ -17,7 +17,7 @@ O zaman birinci rus inqilabı, umudlarımıza baxmayaraq söndürülmüş və a�
 
 Böyük proletar inqilabı imkan verdi və istibdad hankı şəkildə olursa olsun öldürüldü.
 
-Bu gün istibdadın yıxdığı və yıxıldığı yerdə yeni bir quruluş təsis etmiş; həyat təzə bir yola girmiş. Cavanların toplanmış enerzisi faydalı bir sahədə sərf olunur – «metafizik» yerinə texnik, movhumat yerinə müsbət elmlər, cəhli yerinə maarif və mədəniyyət, millətlər ədavəti yerinə millətlər qardaşlığı hökmfərmadır.
+Bu gün istibdadın yıxdığı və yıxıldığı yerdə yeni bir quruluş təsis etmiş; həyat təzə bir yola girmiş. Cavanların toplanmış enerzisi faydalı bir sahədə sərf olunur – «metafizik» yerinə texnik, mövhumat yerinə müsbət elmlər, cəhli yerinə maarif və mədəniyyət, millətlər ədavəti yerinə millətlər qardaşlığı hökmfərmadır.
 
 İndi əvvəlki kibi deyil – həqiqi müsavat şiarı, qadınları da iş başına çəkdi, bunlar da vətəndaşlıq vəzifəsinə vaqif bir şəkildə yeni yapılan binaya öz əməklərini sevə-sevə sərf edirlər. «Keçmiş səhifələr» dəhşətini qayıb etdi və… tarixə mal olmağa başladı.
 

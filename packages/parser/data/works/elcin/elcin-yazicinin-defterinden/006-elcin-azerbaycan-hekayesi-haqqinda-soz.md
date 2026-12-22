@@ -33,7 +33,7 @@ Ancaq bütün bunlara baxmayaraq, «Şikayətnamə»dən gələn nəsr ənənəl
 
 Artıq qədim və zəngin poeziya ənənələrinə malik Azərbaycan ədəbiyyatını hekayəsiz təsəvvür etmək mümkün deyil.
 
-Bu hekayələr yüksək bədiiliklə dövrün, zamanın ictimai-əxlaqi yükünü daşıyırdı, xalqın ümümi mədəni inkişafında, ictimai-siyasi fikrin formalaşmasında müstəsna rol oynayırdı.
+Bu hekayələr yüksək bədiiliklə dövrün, zamanın ictimai-əxlaqi yükünü daşıyırdı, xalqın ümumi mədəni inkişafında, ictimai-siyasi fikrin formalaşmasında müstəsna rol oynayırdı.
 
 Qəribə idi, xalqın bir o qədər də alışmadığı, bir o qədər də bələd olmadığı bir janr – hekayə janrı həmin xalqın mənəvi sirdaşına çevrilmişdi, dərdinə şərik çıxmağı, sevincini bölüşdürməyi bacarmışdı.
 

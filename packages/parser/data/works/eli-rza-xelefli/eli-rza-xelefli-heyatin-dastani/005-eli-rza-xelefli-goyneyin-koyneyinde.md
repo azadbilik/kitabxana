@@ -57,7 +57,7 @@ Tərəflərin qarşılaşması nə qədər kövrək, duyğulu, hətta bir çox h
 
 H.İsaxanlı dilin koloritini saxlamağın, dilin daxili enerjisindən istifadə edə bilməyin yolunu canlı dilin imkanlarında görür. Ən böyük bəladan, xatadan, qəzadan xilas olanda insanlar deyirlər ki: "Allah üzümə baxdı".
 
-Müəllif görüşün, ziyarətin qədir-qiymətini, onun nə demək olduğunu yaxşı bilir. Bəlkə də, illərlə can atıb ki, bu ziyarəti həyat yoluna çevirsin. Ömrünün bir parası olsun bu ziyarət. Amma uzun illər gələ bilməyib. Və nəhayət, bu ziyarətin baş tutması üçün növ-növ çətinliklərdən keçib, iradəsinin və inadının hesabına maneələri dəf edib. Qəribədir ki, bu halı eynilə qocanın özü də keçirir. Və Yaddaş Sahibinə dedikləri də elə əslində, Yaddaş Sahibinin qəlbindən keçən duyğulardır. Sən demə, elə qocanın da dərdinin çarəsi bu görüşməkmiş. Yoxsa o, dunyadan gözü yolda, əli uzalı gedərmiş:
+Müəllif görüşün, ziyarətin qədir-qiymətini, onun nə demək olduğunu yaxşı bilir. Bəlkə də, illərlə can atıb ki, bu ziyarəti həyat yoluna çevirsin. Ömrünün bir parası olsun bu ziyarət. Amma uzun illər gələ bilməyib. Və nəhayət, bu ziyarətin baş tutması üçün növ-növ çətinliklərdən keçib, iradəsinin və inadının hesabına maneələri dəf edib. Qəribədir ki, bu halı eynilə qocanın özü də keçirir. Və Yaddaş Sahibinə dedikləri də elə əslində, Yaddaş Sahibinin qəlbindən keçən duyğulardır. Sən demə, elə qocanın da dərdinin çarəsi bu görüşməkmiş. Yoxsa o, dünyadan gözü yolda, əli uzalı gedərmiş:
 
 > Qismətdənmiş bu görüşmək,
 > Allahım üzümə baxdı.
@@ -78,7 +78,7 @@ Qoca sanki vida sözlərini deyir:
 
 Burada bir məqamı da unutmaq olmaz. Müəllifin insan dərdlərinin, ağrılarının dərinliyinə varmaq gücünü. Əsərdə Yaddaş Sahibinin dil tökməsinə, qocanın xətrini çox istəməsini dilə gətirməsinə ehtiyac duyulmur. İnsani münasibət, qoca ilə ehtiramla görüşmək, qocanı dinləmək, onun hansı hisslərlə yaşamağını duymaq Yaddaş Sahibinin baxışlarından da görünür. Şəffaf eynəyin altından baxan gözləri dolur, bu gözlər qocaya deyir ki, dərdlərimizi bölməmişik, ağrılarımızı ayırmamışıq, qocanı da, cavanı da və demək, yurdu da göynədən elə bircə dərddir. Hamımızın sinəsində göynəyə çevrilmiş dərd. Bu dərdi yurd da, qoca da, Yaddaş Sahibi də eyni biçimdə köynək kimi geyib - göynəyin rəngində olan köynək. Bu dilləşmənin, bu bir-birini asan başa düşmənin, bu üçbucağın arasında yaranan birliyin bircə adı var: insanilik. İnsanilik körpüsünün özülləri qırılmayıbsa, bir-birindən ayrı düşənləri vaxt yadlaşdıra bilməz.
 
-Həyatın davamlılığına inam, yaşarılığa inam, haqqın qudrətinə inam, qocanın son sözlərində çox kədərli simfoniyanın nikbin ovqatlı son akkordu kimi səslənir: "Sən yaşa, sən var ol, bala!" Təkcə elə bu sözlər qocanın mənən nə qədər zəngin olduğunu, yurdun nə qədər əzəmətli olduğunu təsdiq edir. Qoca onu ziyarətə gəlmiş Yaddaş Sahibindən maddi yardım istəmir. Yaxşı başa düşür ki, onun ağrısı, acısı üçün həb yox, dərmanlar yox, elə bu insani münasibət bəs edəcək bir çarədir.
+Həyatın davamlılığına inam, yaşarılığa inam, haqqın qüdrətinə inam, qocanın son sözlərində çox kədərli simfoniyanın nikbin ovqatlı son akkordu kimi səslənir: "Sən yaşa, sən var ol, bala!" Təkcə elə bu sözlər qocanın mənən nə qədər zəngin olduğunu, yurdun nə qədər əzəmətli olduğunu təsdiq edir. Qoca onu ziyarətə gəlmiş Yaddaş Sahibindən maddi yardım istəmir. Yaxşı başa düşür ki, onun ağrısı, acısı üçün həb yox, dərmanlar yox, elə bu insani münasibət bəs edəcək bir çarədir.
 
 ***
 

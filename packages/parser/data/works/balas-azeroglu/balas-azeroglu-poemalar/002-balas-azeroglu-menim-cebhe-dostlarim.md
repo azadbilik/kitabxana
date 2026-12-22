@@ -304,7 +304,7 @@ Onlar ki, baxırdı dalda-bucaqdan
 Bir az da, bir az da büzüşürdülər).
 
 Qardaşlar, faşistlər çatıb Volqaya,
-Stalinqradda döyüşlər qedir.
+Stalinqradda döyüşlər gedir.
 Meydan oxusa da Hitler dünyaya,
 Bu haylar, haraylar bir bəhanədir.
 

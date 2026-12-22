@@ -87,7 +87,7 @@ Mən olmuşam bu döngədə yatası.
 Mən zülüməm, həm quldaram, həm qulam,
 Azadlığa öyrəşirəm, qadası.
 
-Həmin çinəm, həmin çəkiç, həmin zor,
+Həmin çinəm, həmin çəkic, həmin zor,
 Günüm yoxdur başqa günə çatası
 Həmin balıq, həmin iynə, həmin gor,
 Azadlığa öyrəşirəm, qadası.

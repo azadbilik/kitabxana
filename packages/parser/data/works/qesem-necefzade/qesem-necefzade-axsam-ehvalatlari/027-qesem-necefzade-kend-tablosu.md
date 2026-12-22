@@ -19,7 +19,7 @@ Bir üzündə ləhlər.
 Burnunun ucunda arxac oturar,
 Dişində qonşumuzun
 oğlunun qanı dadar.
-Burnunun ustündə
+Burnunun üstündə
 atımızın nalı var.
 Ağzında
 nənəmin bişirdiyi

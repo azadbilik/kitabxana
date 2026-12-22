@@ -15,10 +15,10 @@ status: DRAFT
 Xaçpərast millətlərinin tökdükləri qan və verdikləri can bahasına
 olaraq.Rusiyədə hürriyyət ve azadltq günəşi parladı. İndi müsəlman
 qardaşlar da sairləri kimi bu işıqdan istifadə etiirlər. İndiyə kİmi qəsb
-olunmuş hüquqlarının Özlərinə qaytanlnıasma ö z vekilləri vasitəsİlə
+olunmuş hüquqlarının Özlərinə qaytanlnıasma ö z vəkilləri vasitəsİlə
 Petroqraddakı İcraiyye Komitəsindən istəməkdədirlər. Odur ki, Qafqaz
 şeherlərinin haınısmdan və Türküstandan bu günlərdə öz ehtiyaclarına
-dair bir böyük layihə tərtib verıblər ki, məhəlli komitələrin
+dair bir böyük layihə tərtib veriblər ki, məhəlli komitələrin
 təsdiqi ilə möhkəmlənib bu tezliklə tazə hökumətə pişnəhad olunsun.
 
 Əhalinin istədikləri bu qərar iledİr:
@@ -41,7 +41,7 @@ mümkün olurdu.
 
 **Naxçıvandan.** Naxçıvanhlar tələb edirlər ki, onlara ixtiyar veritsin,
 ta öz dilxahlanna gorə şəhərin özündə bir şpiyon zavod açıb, ətraf
-kəndlərdə də ona şöbələr qərar versinlər ki, bundan sonra her kesin
+kəndlərdə də ona şöbələr qərar versinlər ki, bundan sonra her kəsin
 bir nəfər ilə qərəzi və ya bir dəyintiliyi olsa, dinməz-söyləməz ya
 mərkəzi idarəyə və ya şöbələrə danos versin.
 
@@ -59,24 +59,24 @@ min iki yüz nəfər ac və yoxsul arvad-uşaqlanna, bu binevalann
 Özləri və əhii-əyallan qalırlar ac.
 
 **Türküstandan.** Sartlar, qırğızlar ərizo verib İstida edirlər ki, onlara
-gündüzlər bağlarda, bulvarlarda, çayxanalarda, küçəlerdə ve sair
-yığıncaq yerlerində asudə qol-qıçlannı uzadıb xoruldaya-xoruldaya
+gündüzlər bağlarda, bulvarlarda, çayxanalarda, küçələrdə ve sair
+yığıncaq yerlərində asudə qol-qıçlannı uzadıb xoruldaya-xoruldaya
 yatmağa və hər yer olursa olsun, dəstələrlə düzülüb namaz qtlmağa
 açıqdan-açığa izin verilsin.
 
 **Dərhənd və Qubadan.** Bu İkİ şəhərin əhalisi böyük şadyanalıq
 ile hürriyyəti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
-hazırlaşırlar, bunlann təlebləri qayət menidar və əhəmiyyətlidir.
+hazırlaşırlar, bunlann tələbləri qayət menidar və əhəmiyyətlidir.
 Camaat indiyə kımi matom günləri bu İki şəhərin her birisinden on
 doqquz böyük əza dəstəsi çıxanb aşurada, ərbəinde, Fatimə vefatında,
-peyğembər vəfatmda, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzeldib, həmi cahardəh mesumun ve hemi nə qədər ki, mürsəl və üluləzm
-peyğəmbəriər var, hamısının şəhadət və vefatı günleritıdə baş yarmaqianna
-tazə hökumət terəfindən müsaidə edılsin.
+peyğembər vəfatmda, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzəldib, həmi cahardəh mesumun ve həmi nə qədər ki, mürsəl və üluləzm
+peyğəmbəriər var, hamısının şəhadət və vəfatı günleritıdə baş yarmaqianna
+tazə hökumət tərəfindən müsaidə edilsin.
 
 **Bakıdan.** Bunlann cəmıyyətləri və idarələri və əhalisi çoxlu
 təlebnamələr hazırlayıblarsa da, təfsilatı hələlikdə dürüst melum
 deyil. Ancaq bizə yetişən mövəssəq xəbərləre göre, bir cəridənin
-müdiri öz tərefındən Petroqrada məxsusi vekil göndərmək istəyir
+müdiri öz tərefındən Petroqrada məxsusi vəkil göndərmək istəyir
 ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsm:
 
 Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsİ

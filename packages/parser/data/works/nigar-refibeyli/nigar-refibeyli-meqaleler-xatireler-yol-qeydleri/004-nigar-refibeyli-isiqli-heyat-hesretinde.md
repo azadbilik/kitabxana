@@ -18,7 +18,7 @@ Xalqımızın keçmişdə müdrik hökmdarı Nüşabə də olub, cəsur üsyan b
 
 Ancaq xalqımızın keçmişində qadınlarımızın göz yaşlarından doğan dəryalar, ah-nalələrindən buludlanan səmalar, ağılardan parçalanan ürəklər də olub.
 
-Ölülər dünyasının üfunəti içində yaşıl və köməksiz pöhrə kimi əsim-əsim əsən, tapdanan, əzilən, incidilən balaca, zərif bir varlıq – on iki yaşlı Nazlı, Cəlil Məmmədquluzadənin yanıqlı qələmindən doğulmuş kövrək qızcığaz, mömin və küt Hacı Həsənin qızı, bədbəxt İsgəndərin bacısı, şəhvət hərisi firıldaqçı Şeyx Nəsrullahın “şikarı”...
+Ölülər dünyasının üfunəti içində yaşıl və köməksiz pöhrə kimi əsim-əsim əsən, tapdanan, əzilən, incidilən balaca, zərif bir varlıq – on iki yaşlı Nazlı, Cəlil Məmmədquluzadənin yanıqlı qələmindən doğulmuş kövrək qızcığaz, mömin və küt Hacı Həsənin qızı, bədbəxt İsgəndərin bacısı, şəhvət hərisi fırıldaqçı Şeyx Nəsrullahın “şikarı”...
 
 Kim bilir bəlkə, Nazlının şair təbi vardı? Kim bilir, bəlkə o, başına gələn müsibətləri şeir misralarıyla ifadə etmək istəyirmiş, bacarmırmış? Bəlkə, şeir yazmağı bacarsaydı, onu Şeyx Nəsrullahın murdar ağuşuna atmaq istəyən atasına, gözü, ağlı, qulağı mövhumat dumanından tutulmuş atasına bu sözlərlə müraciət edərdi:
 

@@ -22,7 +22,7 @@ Arxayın get.
 Nə özünü incit,
 Nə məni incit!
 -Sevirəm,
-Nə lüzüm sözə, öyüdə?
+Nə lüzum sözə, öyüdə?
 Mənim qısqanclığım sevgimin özü!
 Vurulan kilidin böyüklüyü də -
 Qorunan sərvətin dəyər ölçüsü!

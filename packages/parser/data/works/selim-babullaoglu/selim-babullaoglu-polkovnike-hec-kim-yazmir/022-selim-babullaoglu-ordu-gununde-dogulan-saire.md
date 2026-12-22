@@ -27,7 +27,7 @@ Odur, bax, adamdı. Düşünür.
 Ürəyindən qara qanlar axır,
 beynindən fikirlər keçir cürbəcür.
 Bunu onun ordu günündə fərəqət dayanmış,
-gicgahını nışan almış
+gicgahını nişan almış
 şəhadət barmağı dübbədüz ifadə edir.
 Odur, bax, adamdı,
 dişini qurdalayır, bəlkə də sayır.
@@ -82,7 +82,7 @@ amma ümidlər eynəyin şüşəsindən
 böyümür, irilənmir.
 Yalnız təsvirlər. O təsvir sənə oxşayır, şair.
 Belini dik tut, Zal Elxan!
-Sən sözün və sükütun sərhəddində duran
+Sən sözün və sükutun sərhəddində duran
 əsl əsgər, qəhrəman,
 ordu günündə doğulan həqiqi şairsən.
 Bilirsən, bu bizim sənəti maraqlı edir.

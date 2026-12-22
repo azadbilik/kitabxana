@@ -32,8 +32,8 @@ Beri-ələm, möcüzi-şəqqülqəmər,
 Zəfəri-çindən sənə versə xəbər,
 Sakitü lal ol, bu da, yahu, keçər.
 
-Mersiyəxan gündə çıxa mənbərə,
-Xalqı soya, düşməyə esla yerə,
+Mərsiyəxan gündə çıxa mənbərə,
+Xalqı soya, düşməyə əsla yerə,
 Tab elə, döz böylə yaman günlərə,
 Incimə, səbr et, bu da, yahu, keçər.
 
@@ -44,7 +44,7 @@ Dinmə, danışma, bu da, yahu, keçər.
 
 Tüstü basa məscidi, külxan ola,
 Tab eləmək xarici-İmkan ola,
-Mərsiyemiz kizb ola, bohtan oia,
+Mərsiyemiz kizb ola, böhtan oia,
 İncimə, qatdaş, bu da, yahu, keçər.
 
 Çakər' ola mərsiyəxani-səhih,

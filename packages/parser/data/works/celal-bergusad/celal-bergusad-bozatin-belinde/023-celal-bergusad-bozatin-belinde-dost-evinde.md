@@ -91,7 +91,7 @@ Arfenik kövrəlmişdi. Alo onun sözünü kəsmirdi.
 
 – İndi, ay oğul!, başına dönüm, mən də o qoca təki bu gün-sabah köçəsiyəm, bir ayağım o dünyadadır. And olsun allaha, sən üzə çıxmasan, Topal məni səbətə qoyub Qaroun qayasından diri-diri atacaq. Alo oğlanlarından küsüb getmək istərkən, Nəbi onun qolundan yapışdı:
 
-– Dayan, ata!.. Arfenik məfrəşdən hələ qatı açılmamış ceyranlı bir çul çıxarıb Bozatın belinə atmışdı. Qotazlı rəşməni isə boynuna dolamışdı. Bozat hələ indiyəcən bu qədər cəzbedici görünməmişdi. Nəbi sevinçindən razılıq etməyə söz tapmadı. O utana-utana Arfenikin əllərindən öpdü... Onlar ayrılanda Arfenik Ələyə astadan deyirdi:
+– Dayan, ata!.. Arfenik məfrəşdən hələ qatı açılmamış ceyranlı bir çul çıxarıb Bozatın belinə atmışdı. Qotazlı rəşməni isə boynuna dolamışdı. Bozat hələ indiyəcən bu qədər cəzbedici görünməmişdi. Nəbi sevincindən razılıq etməyə söz tapmadı. O utana-utana Arfenikin əllərindən öpdü... Onlar ayrılanda Arfenik Ələyə astadan deyirdi:
 
 – A kibrə, sən məzhəb, kəndə gedən kimi bu saqqalı ağarmışı evləndir, türkün sözü, başını bağla, mən də görüm bizim bu Karapetə bir ağıllı qız taparammı...
 

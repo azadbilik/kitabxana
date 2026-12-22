@@ -26,8 +26,8 @@ Gedib əlləşə uzun gün, yorulub usana lezgi.
 
 Şamilin zamanı keçdi, o bir ayn alem idi,
 Kişidə olan sefahet hamıya müsəllem idi,
-Eyləməzdi rehm özünə, davakar bir adəm idi,
-Ne revadtr əldə tutsun onu bir behanə ləzgi?
+Eyləməzdi rəhm özünə, davakar bir adəm idi,
+Ne revadtr əldə tutsun onu bir bəhanə ləzgi?
 
 O zaman genə sağ olsun, neçasi dönüklük etdi,
 Girə verdı həmqatann, baş alıb kənara getdi,
@@ -46,7 +46,7 @@ Yaşa, gəlməyib sənin tək bİr igİd cəhanə, ləzgi.
 
 Yaşamaqlığın cahanda necə gör tapıbdı fəndin,
 Hara bağlasan durandtr, dəxi qırmaz öz kəmendin,
-Nəyinə gərəkdi bilsin dilini bu kend o kəndin,
+Nəyinə gərəkdi bilsin dilini bu kənd o kəndin,
 O qədər müqəyyəd olmaz, yavumaz lisanə lezgi.
 
 - “Molla Nasrəddin". 28 mart 1913. N 10

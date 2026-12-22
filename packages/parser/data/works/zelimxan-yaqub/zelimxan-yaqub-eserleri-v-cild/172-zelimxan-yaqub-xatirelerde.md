@@ -25,7 +25,7 @@ Qismət var, ruzu var xatirələrdə.
 
 Öldüm bir dodağı bal qızdan ötrü,
 Ölmədi mənimtək yalqızdan ötrü.
-Durur o çicəkli yal, qızdan ötrü,
+Durur o çiçəkli yal, qızdan ötrü,
 Bir mələr quzu var xatirələrdə.
 
 Baxtımı sınadım atdığım zərnən,

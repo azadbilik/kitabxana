@@ -19,7 +19,7 @@ status: DRAFT
 
 Ürəyiniz o qədər qayımdır ki, xəyalə gəlməyən o fəlakət mənzərəsini yaxından görmək istəyirsiniz. Çox əcəb, buyurun:
 
-Axalkələkdən Ərdəhana, Oltiyə gedin. Uzun şose yolu müsibətin başlanğıcı olan Zazola kəndindən Oltiyə 150-200 verstdir. Bu yolun boyunca gedin, iki tərəfə baxın. Oralarda minlərcə müsəlman kəndi uzaqdan birər qaraltı kimi görünəcəkdir. Sağ tərəfə dönün, bir az daha irəli gedin. Nə var, yenə dayanıb şəkk edirsiniz? Kənddə insan qalmadığını, bu xarabaların tütünsüzlüyündənmi qandınız? Göyün aşagı tərəfində beş-on gün əvvəl yandırılan evləri əski xarabamı sandınız? Zərər yox. Görünüz, siz özünüz də bir az isinmək yeri axtarırsınız. O halda soldakı tək-tük evlərin buxarılarından az-az tüstü çıxdığını görəcəksiniz.
+Axalkələkdən Ərdəhana, Oltiyə gedin. Uzun şose yolu müsibətin başlanğıcı olan Zazola kəndindən Oltiyə 150-200 verstdir. Bu yolun boyunca gedin, iki tərəfə baxın. Oralarda minlərcə müsəlman kəndi uzaqdan birər qaraltı kimi görünəcəkdir. Sağ tərəfə dönün, bir az daha irəli gedin. Nə var, yenə dayanıb şəkk edirsiniz? Kənddə insan qalmadığını, bu xarabaların tütünsüzlüyündənmi qandınız? Göyün aşağı tərəfində beş-on gün əvvəl yandırılan evləri əski xarabamı sandınız? Zərər yox. Görünüz, siz özünüz də bir az isinmək yeri axtarırsınız. O halda soldakı tək-tük evlərin buxarılarından az-az tüstü çıxdığını görəcəksiniz.
 
 Kəndə yaxlaşdıqca orda-burda qarlarla yarım-yamalaq örtülmüş boz ləkələr, çıxıntılar nəzərinizi cəlb edəcəkdir. Qoyun mən sizə bunları deyim. Guya təbiət bura müsəlmanlarının minlərcə şəhid ediləcəyini bilib hamısı üçün bu yumşaq qalın qardan ümumi kəfən hazırlamış, külək, ruzigar vasitəsi ilə onları, o qurbanları bacardığı qədər gömmüş, basdırmış.
 

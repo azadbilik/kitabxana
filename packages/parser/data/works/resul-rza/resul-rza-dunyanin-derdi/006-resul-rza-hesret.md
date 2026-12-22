@@ -63,7 +63,7 @@ yağışımız olaydı, Abşeronum!
 Yaz kimi yazımız,
 qış kimi qışımız olaydı,
 Abşeronum!
-Bir beş-on il aman verseydi
+Bir beş-on il aman versəydi
 davalar,
 dəyişərdi iqlimlər, havalar.
 Hamı adamlar insan olsaydı

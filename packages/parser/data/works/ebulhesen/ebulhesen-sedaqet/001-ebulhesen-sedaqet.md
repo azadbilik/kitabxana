@@ -249,7 +249,7 @@ Yaxın stollardan birinin arxasında oturub səliqə ilə qələm çərtən bağ
 
 Əhməd isə buradan RİK sədri ilə görüşmək üçün icrakoma getdi. Onunla söhbəti yaxşı tuturdu. Böyük Vətən müharibəsində sol qolunu itirmiş bu adamın yaxşı hafizəsi var idi. İki dəfə oxumaqla şeri əzbərlərdi. Özü də bura pambıqçılıq rayonundan göndərilmişdi. Tanıyanlar buna təəccüb edirdilər. Pambıqçılığın yığışdırıldığı və eyzən üzümçülüyə keçən rayona bu adamın təyin edilməsində cüzi belə olsun, məqsədəuyğunluq yox idi.
 
-Sədr kabinetində olmadığı üçün o, qıçını güçə salıb ikinci mərtəbəyə çıxmadı, amma onu birinci mərtəbədə yerləşən maarif şöbəsinin otaqlarının pəncərəsindən görənlər içəri çəkib söhbətə tutdular, çay gətirdilər. Söhbəti və ümumi vəziyyəti ilə maraqlanan çox idi. Bu da ki baş vermiş qəza ilə bağlı idi. Belə söhbətlərdə eyni sözlər nə qədər təkrar olunurdusa, "tikən ovsanaya düşübdür", "qurban kəsməlisən" – kimi qeyri-həssas danışıqlar ortaya çıxırdı.
+Sədr kabinetində olmadığı üçün o, qıçını gücə salıb ikinci mərtəbəyə çıxmadı, amma onu birinci mərtəbədə yerləşən maarif şöbəsinin otaqlarının pəncərəsindən görənlər içəri çəkib söhbətə tutdular, çay gətirdilər. Söhbəti və ümumi vəziyyəti ilə maraqlanan çox idi. Bu da ki baş vermiş qəza ilə bağlı idi. Belə söhbətlərdə eyni sözlər nə qədər təkrar olunurdusa, "tikən ovsanaya düşübdür", "qurban kəsməlisən" – kimi qeyri-həssas danışıqlar ortaya çıxırdı.
 
 Rayonda maarif şöbəsinin bilikli, ağıllı, təlimatçısı kimi tanınmış süzgün sözlü, qarayanız, ortayaşlı kişi gülə-gülə ehtimal nəzəriyyəsindən söz salıb dedi:
 

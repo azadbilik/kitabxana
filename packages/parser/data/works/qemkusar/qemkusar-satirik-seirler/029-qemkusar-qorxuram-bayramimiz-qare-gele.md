@@ -36,7 +36,7 @@ Bu da ölsə dəxi yox başqa ümid,
 Türklüyə onda gərək xətt çəkilə.
 
 Işığı səltənətin söndü, veti
-Şükür edırdik genə var Memmədəli,
+Şükür edirdik genə var Memmədəli,
 Bu da fövt olsa dübarə, deməli,
 Qalanq mat-məəttəl habelə.
 

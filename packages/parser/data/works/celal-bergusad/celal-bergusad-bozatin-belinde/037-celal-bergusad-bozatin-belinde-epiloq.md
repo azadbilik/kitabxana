@@ -21,7 +21,7 @@ status: DRAFT
 
 – Kərbəlayı, tərəkəmə atlıları qabağımızı kəsiblər!
 
-Kərbəlayı Cəfər atına acı bir qamçı çəkib qabağa çumdu.
+Kərbəlayı Cəfər atına acı bir qamçı çəkib qabağa cumdu.
 
 – Qurddan qorxan qoyun saxlamaz! Bilmirəm siz niyə belə ağciyər olmusunuz! ...Bozat vəfalı sahibinin hənirtisini almışdı. Atın kişnərtisi Qaroun dərəsinin qayalarında əks olunurdu. Nəbi bulanıq sularda üzə-üzə Papaqlı qayanın yanına çıxdı. Mehdi, Məhərrəm, Karapet onu burda gözləyirdilər. Mehdi qardaşını qucaqladı. Karapetin sevincdən gözləri parladı, Məhərrəm uşaq kimi gülümsədi. Bozat ayaqlarını yerə döyüb sahibinin üzünü imsilədi. Karapet Nəbini tələsdirdi:
 

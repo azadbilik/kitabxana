@@ -57,7 +57,7 @@ Bu gecə Jenya ilə Pavluşa siyasi dərnəkdən yenicə gəlmişdi. Jenya yol u
 
 – Doğrusu, mən Lado yoldaşın bu gecəki iclasda dediyi sözünü heç də həzm edə bilmirəm.
 
-Pavluşa furajkasını və pençəyini mıxdan asıb stolun başında oturdu və əlini yanındakı kürsüyə vurub Jenyaya — otur, — dedi.
+Pavluşa furajkasını və pencəyini mıxdan asıb stolun başında oturdu və əlini yanındakı kürsüyə vurub Jenyaya — otur, — dedi.
 
 Jenya oturdu və iki əlini stolun üstünə qoydu. Pavluşa əlini onun əli üzərinə qoyub dedi:
 

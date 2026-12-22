@@ -11,7 +11,7 @@ order: 236
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518278&pno=134'
 status: DRAFT
 ---
-Əl açıb eyvandan ğöyə uzandım,
+Əl açıb eyvandan göyə uzandım,
 oldum kainatın qərib yolçusu,
 ulduzlar içində özümü sandım
 adicə bir bostan qarovulçusu.

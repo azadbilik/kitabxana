@@ -270,7 +270,7 @@ Ana südü kimi olur ilıq söz.
 
 Hələ çox var ölməzliyə çatım mən,
 Yaxşı olar lapdan ölüm, yatım mən,
-Tanrıların işiğına batım mən,
+Tanrıların işığına batım mən,
 Ana südü kimi olur ilıq söz.
 
 ***
@@ -624,7 +624,7 @@ Haradasan, kimsən, eli unutma.
 
 Çıxdı üzə bu yerin də gilinci,
 Artdı yerinc seçilməyin sevinci,
-Dedilər ki, dəyərlidir hər inçi,
+Dedilər ki, dəyərlidir hər inci,
 Bu Urelin Urər olsun yerinci,
 Urər bizim içimizdə birinci,
 Urər işdə, gücdə öncül, görümcül.

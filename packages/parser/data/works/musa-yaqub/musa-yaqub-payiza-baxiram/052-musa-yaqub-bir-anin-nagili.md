@@ -43,7 +43,7 @@ Bir bax o yarpağı düşən ağaca
 O heç vaxt bürünməz belə libasa;
 
 Hər anın bir ömür libası varsa
-Hər keçən bir təzə nagıl kimidir,
+Hər keçən bir təzə nağıl kimidir,
 Bu sirr qapalıdır, bağlı kimidir.
 Bu günün sonuna qoyuldu nöqtə,
 Sən o buluda bax yanır üfüqdə;

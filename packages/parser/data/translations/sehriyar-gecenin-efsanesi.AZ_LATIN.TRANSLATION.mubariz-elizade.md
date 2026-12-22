@@ -119,7 +119,7 @@ Köynəyi nurdandır mələklər kimi,
 Ay işığı quşu çaldıqca qanad,
 Gümüş tozu səpər meşəliklərə.
 Qalib qoşun kimi nur seli axar,
-Üfuqlər qərq olar nurda bir kərə.
+Üfüqlər qərq olar nurda bir kərə.
 Ay-ulduz ordusu ellərdə nizə
 Qaranlıq üstünə hücuma keçər.
 Pərilər yurduna çevrilər meşə,
@@ -347,7 +347,7 @@ Monqol ordusutək başlamış yürüş.
 Külək qar üzündən alır pərdəni,
 Yığır mağaraya yüz min kəlləni.
 Qıcıyır dişini vəhşi div, gülür,
-Üzündən, ğözündən ölüm tökülür.
+Üzündən, gözündən ölüm tökülür.
 Bir div pəncəsidir hər yarpaq, baxsan,
 Hər ağac ölümdən qorxunc bir nişan.
 Gecə zəncisinin gur saçına bax,

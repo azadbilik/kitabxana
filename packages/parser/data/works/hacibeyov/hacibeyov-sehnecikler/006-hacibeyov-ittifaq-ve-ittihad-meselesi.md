@@ -23,7 +23,7 @@ status: DRAFT
 
 **Dərbənd**. Düzdür!
 
-**İrəvan**. Ey milləti-biçarə! Daha, sən nə vaxta kimi öz hali pərişanınə bəsirət nəzəri salıb, nifaq və ziddiyyətdən tökülən atəşi covr və zülmi görməyəcəksən?!
+**İrəvan**. Ey milləti-biçarə! Daha, sən nə vaxta kimi öz hali pərişanınə bəsirət nəzəri salıb, nifaq və ziddiyyətdən tökülən atəşi cövr və zülmi görməyəcəksən?!
 
 **Ordubad**. Bərəkallah, sən öl!
 

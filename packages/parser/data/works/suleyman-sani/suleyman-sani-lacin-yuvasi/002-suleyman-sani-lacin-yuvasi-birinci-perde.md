@@ -171,7 +171,7 @@ status: DRAFT
 
 **Əmiraslan ağa** (məktubu oxuyarkən). Biqeyrətlər! Binamuslar, vətəni satanlar! Görəsən hərəsi nə qədər rüşvət almış. Bəs batmış müsavat əsgərləri harada qalmışlar? (Hirslə məktubu çırıb atır.)
 
-**Adil bəy**. Hansı əsgərləri deyirsən? Xan, bəy, taçir övladlarından toplanmış əskərlərimi?
+**Adil bəy**. Hansı əsgərləri deyirsən? Xan, bəy, tacir övladlarından toplanmış əskərlərimi?
 
 **Mehrəli bəy**. Adil bəy, biz buraya bir-birimizə tə’nə, məzəmmət etməyə yığılmamışıq. Sənin də oğlun olsaydı, hamıdan tez İrana, Turana qaçırtmışdın. Biz buraya, Əmiraslan ağanın məsləhətinə toplaşmışıq. Nə tədbiri varsa, buyursun.
 

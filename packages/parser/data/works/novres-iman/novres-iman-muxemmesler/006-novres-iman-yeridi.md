@@ -15,7 +15,7 @@ Min üc yüz otuz beşdə,
 Tərk oldu Niqalay hanı?
 Ənvər bəyin köməkdarı
 Yaşasın Nuru Paşanı!
-Tərlan kimi qanad calıb,
+Tərlan kimi qanad çalıb,
 Gəlib aldı Qafqazyanı.
 Müşriki kor eləyib,
 Şad elədi müsəlmanı,

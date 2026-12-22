@@ -15,7 +15,7 @@ Sənətin bütün dövrlər və zamanlar üçün dəyişməz bir qanunu var: ins
 
 Əsil sənət əsərinin hüsnü olan yüksək və dolğun mənaları da biz o əsərdəki ülvi hisslərdə, həyəcanlarda, iztirab və sevinclərdə, ümid və arzularda, xəyal və əməllərdə oxumalıyıq! Bu mənalı və gözəl hisslər dünyası insan mənəviyyatının ölməz poeziyasıdır! Belə bir poeziya Belinskinin pərəstiş və tərənnüm etdiyi gözəllikdir! Bu poeziyanı şairin uydurmaları, fantaziyaları və təxəyyüllər yaratmır. Bu qadir poeziya insanın öz qəlbindən qopub gələn müxtəlif səsli simfoniyadır. Bu gözəl poeziya həyatın zəruri və qanuni bir ehtiyacıdır, onun döşlərindən süd əmən doğmaca bir övladıdır! Odur ki, həyat kimi poeziya da tasa
 
-dan ilhamlanaraq poemanın bütöv bir fəslini Pompey qoşunlarına və başqa işğalçılara qarşı igidliklə vurusan Azərbaycan xalqının keçmişinə həsr etdim.
+dan ilhamlanaraq poemanın bütöv bir fəslini Pompey qoşunlarına və başqa işğalçılara qarşı igidliklə vuruşan Azərbaycan xalqının keçmişinə həsr etdim.
 
 Ancaq bu, təkrar edirəm, qismən kiçik tapıntı idi.
 

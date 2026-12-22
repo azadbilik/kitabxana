@@ -12,7 +12,7 @@ order: 243
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8376&pno=7'
 status: DRAFT
 ---
-Olsaydı müyessər, gözəlim, yarın olardım,
+Olsaydı müyəssər, gözəlim, yarın olardım,
 Hər ləhzə qəmin çəkməyə qəmxarın olardım.
 
 Hər şəb dolanıb sübhə kimi şəmcəmalın,

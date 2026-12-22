@@ -43,7 +43,7 @@ Gəlsin, özün yetirsin Tehranə, barəkallah!
 Yefrem gorəkdir İşdən çıxsm bütün kənarə,
 Təfviz olunsun işlər öz əhlinə dübarə,
 Lazımdı mürtəcelər çatsmlar ixtiyarə,
-Gelsinlər şahsevənlər cövlanə, barəkallah!
+Gəlsinlər şahsevənlər cövlanə, barəkallah!
 
 Caiz deyil ki, olsun Təbrizdə əmnü rahət,
 Labüddü Həştrudda qopsun gərək qiyamət,

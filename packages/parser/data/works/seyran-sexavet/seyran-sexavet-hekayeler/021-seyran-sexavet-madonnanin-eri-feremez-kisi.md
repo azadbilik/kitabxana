@@ -295,7 +295,7 @@ Camaatın yaxşı bağ-bağatı vardı. Fərəməz kişinin qapısında isə də
 
 Neçə illərdi ki, Fərəməz kişi həyatını başdan-başa alça bağına çevirmək istəyir, amma hər il ağac vaxtı gələndə fikirləşirdi: «Gələn il əkərəm, gələn il...»
 
-Fərəməz kişi yay-qış qaragül papaq qoyur, qalife şalvar və uzunboğaz çəkmə geyir, müharibədən gətirdiyi əsgər qalstukunu taxırdı. Poçt şəbəkəsindən ona verilən kostyumu bir dəfə də əyninə almamışdı. İldə bir-iki dəfə şəkil çəkdirirdi. Yerli qəzetdə yaxşı poçtalyon kimi onun haqqında məqalə yazılmış, şəkli çıxmışdı. Fərəməz kişi qəzetin o nömrəsindən bəlkə əllisini alıb yastığının altına qoymuşdu, bir nüsxəsini də həmişə özü ilə gəzdirirdi, lazım olan kimi çıxarıb göstərirdi. Bu məqalədə ona ən çox ləzzət eləyən cümlə bu idi: «Şəkildə: qabaqçıl poçtalyon Fərəməz Fərəməzov».
+Fərəməz kişi yay-qış qaragül papaq qoyur, qalife şalvar və uzunboğaz çəkmə geyir, müharibədən gətirdiyi əsgər qalstukunu taxırdı. Poçt şəbəkəsindən ona verilən kostyumu bir dəfə də əyninə almamışdı. İldə bir-iki dəfə şəkil çəkdirirdi. Yerli qəzetdə yaxşı poçtalyon kimi onun haqqında məqalə yazılmış, şəkli çıxmışdı. Fərəməz kişi qəzetin o nömrəsindən bəlkə əllisini alıb yastığının altına qoymuşdu, bir nüsxəsini də həmişə özü ilə gəzdirirdi, lazım olan kimi çıxarıb göstərirdi. Bu məqalədə ona ən çox ləzzət eləyən cümlə bu idi: «Şəkildə: qabaqcıl poçtalyon Fərəməz Fərəməzov».
 
 ***
 

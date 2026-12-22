@@ -39,7 +39,7 @@ status: DRAFT
 
 – Hər halda, fərqli bir ömür yaşamaq da, indiki ömrüm kimi, mənim üçün çox maraqlı olardı...
 
-*– Elçin ilk növbədə kimdir: yazıcı, dövlət işçisi, gözəl ailə başçısı?*
+*– Elçin ilk növbədə kimdir: yazıçı, dövlət işçisi, gözəl ailə başçısı?*
 
 – Bu sualın cavabında mənim üçün mübahisəli bir şey yoxdur: 1-ci ailə, 2-ci yazıçı, 3-cü işçi.
 

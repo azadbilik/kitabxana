@@ -66,7 +66,7 @@ O köksünü ötürdü. Çırmanmış qolunu qabağa uzadaraq, Poqrebnyukun yan�
 
 – Bədəni hələ də istidir.
 
-Viktorun yanında durmuş boğazı sarıqlı soldat çiynindən sürüşü» düşən şinelini düzəldərək günahkarcasına təəssüfləndi:
+Viktorun yanında durmuş boğazı sarıqlı soldat çiynindən sürüşüb düşən şinelini düzəldərək günahkarcasına təəssüfləndi:
 
 – Bir gör ha!.. O buraya çıxanda mən oyaqdım, ancaq heç ağlıma gəlməzdi ki, özünü asmağa gedir... sonra da yuxuya getdim... xəbərim olmayıb. Yoxsa...
 

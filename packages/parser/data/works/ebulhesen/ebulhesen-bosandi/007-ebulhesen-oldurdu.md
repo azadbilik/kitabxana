@@ -321,7 +321,7 @@ Demək on beş dəqiqə sonra o, öz əlilə, öz atasını, təslim edəcəkdi.
 
 Bir an onunla danışmaq, onu yola gətirməgin mümkün olacağı fikrini başından keçirdi. Tərəddid etdi.
 
-Dörd, beş dəqiqə çəkən bu tərəddid yox, yox deyə Fərzinin içindən qalxan əşəbi nidalarla yumşalmışdı.
+Dörd, beş dəqiqə çəkən bu tərəddid yox, yox deyə Fərzinin içindən qalxan əsəbi nidalarla yumşalmışdı.
 
 – Yox artıq bəsdi. O yola gəlməyəcək—deyə ilk gözünə sataşan milisənərə nə isə pıçıldadı..
 

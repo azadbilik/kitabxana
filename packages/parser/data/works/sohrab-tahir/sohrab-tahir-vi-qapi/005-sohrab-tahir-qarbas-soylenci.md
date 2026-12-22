@@ -22,7 +22,7 @@ Bu yanlara gəliş-gediş az olsun,
 Son ayaqda yaxın yoldaş arxadır.
 
 Olsa, burdan uzaq olsun qız balam,
-Qoy uçalsın uzaq yerdə qız qalam,
+Qoy ucalsın uzaq yerdə qız qalam,
 Çıxsın üzə bundan sonra düz, yalan.
 Son ayaqda yaxın yoldaş arxadır.
 
@@ -187,13 +187,13 @@ Qaçmaq yolu qorxaqların yoludur..
 Qaçır gedir yüz minbaşı, yüzbaşı,
 Qaçmaq yolu qorxaqların yoludur.
 
-Qılınç, topbuz, ox yarası alınça
+Qılınç, topbuz, ox yarası alınca
 Sınıq-salxaq toplum gedir dalınça,
 Baş yaralı, əyin-ayaq yalınçaq,
 Qaçmaq yolu qorxaqların yoludur.
 
 Yaralılar yerdə qalıb qıvrılır,
-Alov qalxır, tustü göyə sovrulur,
+Alov qalxır, tüstü göyə sovrulur,
 Acıqanlar Qobuçöldən qovulur,
 Qaçmaq yolu qorxaqların yoludur.
 

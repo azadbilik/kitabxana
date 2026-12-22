@@ -44,7 +44,7 @@ Gör ki, razı qalmadım.
 
 Sən qayğısız-qayğısız
 Mərmər çiyinlər üstə
-Düşmüsəm köndələn, saç.
+Düşmüşəm köndələn, saç.
 Gözlərimi oxşayıb,
 Ürəyimi dələn saç.
 Sevdalı ər əlinin

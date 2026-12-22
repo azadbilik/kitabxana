@@ -149,7 +149,7 @@ A s y a (kənara). Batmış nə göyçək oğlandır.
 T e l l i. Ay xanım, o tumanlıq nə yaxşıdır.
 A s y a. A, nəyə lazım olan şeydir ki….
 G ü l ç ö h r ə (Asyaya). Sənə lazım olmaz, amma Telliyə lazım olar.
-Ə s g ə r. Doğru buyurursan, xanım. (Kənara). Agıllı qızdır, ha!… (Ona) Neçə arşın buyurursan qulluqçunuz ünün kəsim.
+Ə s g ə r. Doğru buyurursan, xanım. (Kənara). Ağıllı qızdır, ha!… (Ona) Neçə arşın buyurursan qulluqçunuz ünün kəsim.
 G ü l ç ö h r ə. Arşını neçədəndir?
 Ə s g ə r. Heç neçə, on iki qəpikdir. Amma sizə iki şahıdan hesab elərəm.
 G ü l ç ö h r ə. Bu cürə çitin arşınını biz həmişə səkkiz qəpikdən alırıq, elə versən on arşın kəs.

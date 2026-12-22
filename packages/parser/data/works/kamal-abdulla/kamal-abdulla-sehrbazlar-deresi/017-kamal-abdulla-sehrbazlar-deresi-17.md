@@ -41,7 +41,7 @@ Karvanbaşının sevincdənmi, qorxudanmı ürəyi az qaldı ağzına gələ:
 
 Belə söyləyib qeyri-ixtiyari ayağa durmaq və səsə tərəf getmək, elə bil ona toxunmaq istədi, amma uzaqdan Səyyah sehrbazın əlinin sərt işarəsindən dikəldiyi yerdəcə dondu qaldı. Sonra yenə yavaş-yavaş öz yerinə çöküb oturdu. Xacə İbrahim ağa Səyyah sehrbazın bu işarətini bir başqa cür anlayıb elə yerindəcə qurcuxa-qurcuxa bir qədər də geriyə çəkildi, daha kürəyi soyuq divara söykəndi.
 
-– …Allah, sənə şükürlər olsun. – Karvanbaşı hönkürtüsünü guclə boğub dilləndi. – Burdasan. Ağam mənim. Sənsən əlbəttə. Mən elə bu cürə də bilirdim. Əvvəl-axır gələcəkdin. Əvvəl-axır görüşəcəkdik biz səninlə. Elə də var idin yuxularımda. Sərt, təkəbbürlü… Bilirsən, ağa, necə kor qoydun sən məni, necə naəlac qoydun sən məni. Sənnən ağabəyim. Bilirsən, ağa, “ata, vay, qardaş, vay” demədiyim bir gecəm, bir gündüzüm olmadı ağlım kəsəli?! Bilirsən bunu?.. Niyə susdun? Ağa… Burdasan?
+– …Allah, sənə şükürlər olsun. – Karvanbaşı hönkürtüsünü güclə boğub dilləndi. – Burdasan. Ağam mənim. Sənsən əlbəttə. Mən elə bu cürə də bilirdim. Əvvəl-axır gələcəkdin. Əvvəl-axır görüşəcəkdik biz səninlə. Elə də var idin yuxularımda. Sərt, təkəbbürlü… Bilirsən, ağa, necə kor qoydun sən məni, necə naəlac qoydun sən məni. Sənnən ağabəyim. Bilirsən, ağa, “ata, vay, qardaş, vay” demədiyim bir gecəm, bir gündüzüm olmadı ağlım kəsəli?! Bilirsən bunu?.. Niyə susdun? Ağa… Burdasan?
 
 Ruhun səsi bu dəfə bir azca ləngidi. Bilmək olmadı ki, bu səs cavab vermək istəyir, yoxsa yox, istəmir. Amma bir müddətdən sonra Ruh cavab vermək qərarına gəldi. Özü də cavab çox gözlənilməz oldu. Ruh öz səsi ilə Karvanbaşının səsini eynən təqlid elədi:
 

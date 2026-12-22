@@ -852,7 +852,7 @@ Məmun soyuq işıltılı gözlərilə məclisi süzdü və dedi:
 
 – Və həqiqətən əmirəlmöminin bilən daha yaxşıdır, – deyə qazı bir addım geri çəkildi və öz yerində oturdu.
 
-Məmun. Sizə məlumdur ki, altı il idi, mən Xorasanda, Məşriq həddində, Mərv şəhərində iqamət eləmişdim. Və bu illər ərzində burda, Bağdadda bir çox əzim fitnələr baş verdi. Və iş o məqama çatdı ki, atamın xanəndəsi olan əmim çıxdı üç ay burda mənim taxtımda oturdu... Və sonra ki, biz öz qafiləmizlə Mərv şəhərini terk edib, Bağdada doğru hərəkət etdik, qəza öz hökmünü verdi, vəliəhdim İmam Rza rəhmətə getdi...
+Məmun. Sizə məlumdur ki, altı il idi, mən Xorasanda, Məşriq həddində, Mərv şəhərində iqamət eləmişdim. Və bu illər ərzində burda, Bağdadda bir çox əzim fitnələr baş verdi. Və iş o məqama çatdı ki, atamın xanəndəsi olan əmim çıxdı üç ay burda mənim taxtımda oturdu... Və sonra ki, biz öz qafiləmizlə Mərv şəhərini tərk edib, Bağdada doğru hərəkət etdik, qəza öz hökmünü verdi, vəliəhdim İmam Rza rəhmətə getdi...
 
 Məmun nəfəsini dərdi, məclisin arxasında isə bir nəfər digərinin qulağına pıçıldadı.
 
@@ -1640,7 +1640,7 @@ Mötəsim. Və sən o adamsan ki, Üsrüşanada atan Kavusun vəzirini öldürd�
 
 Gözləri dəhşətlə dolmuş Afşin artıq davam gətirməyərək xəlifənin sözünü kəsdi və bağırdı:
 
-– Və kifayətdir, ya əmirəlmöminin! Və mən ki, müsəlman olmaq üçün bu qədər qurban vermişəm və sən ki, evəzində məni bu qədər ittiham edirsən və indi ağzından çıxan hər sözün mənim üçün bir ölüm hökmüdür və yəqin ki, pərdə arxasında cəllad gizlətmisən və sən ki, biz əcəmilərə bu qədər nifrət edirsən.
+– Və kifayətdir, ya əmirəlmöminin! Və mən ki, müsəlman olmaq üçün bu qədər qurban vermişəm və sən ki, əvəzində məni bu qədər ittiham edirsən və indi ağzından çıxan hər sözün mənim üçün bir ölüm hökmüdür və yəqin ki, pərdə arxasında cəllad gizlətmisən və sən ki, biz əcəmilərə bu qədər nifrət edirsən.
 
 Və gözləri dəli bir ifadə almış Afşin birdən alçaq miz üstündən özünü Mötəsimin üstünə atdı. Xəlifə diksinib başını geri çəkdi, Afşinin əllərinə yalnız xəlifənin çiyinləri keçdi və hər ikisi bir an bu gərgin vəziyyətdə donub qaldılar...
 
@@ -2593,7 +2593,7 @@ Afşin dodaqlarından qaçan əyri bir təbəssümlə dedi:
 
 – Çox qəşəng, ey Divdad və bundan sonra o möminlər daha öz sarsaq röyaları ilə mənim üstümə gəlməzlər, çünki nəhayət, bu kafiristan dağları Afşinin yox, o möminlərin öz başlarına daş yağdırdı...
 
-Bu zaman çapıb gələn bir mülazim köpüklü atından yerə şıçradı və Afşinə dedi:
+Bu zaman çapıb gələn bir mülazim köpüklü atından yerə sıçradı və Afşinə dedi:
 
 – Ya əmir, Azin ilə bizim qoşunlar arasında çox heybətli bir döyüş gedir və su yerinə qan axır və kafirlərdən əsir düşən yoxdur ya ölürlər ya öldürürlər... Və indi bizim qoşunlarda süstlük əlamətləri var, çünki hamı susuzluqdan fəryad edir:
 

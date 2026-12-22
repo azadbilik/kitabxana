@@ -58,7 +58,7 @@ Dörd qardaşa çatsın ana diləyi,
 Yaradandı, yaşadandı sevgilər.
 
 Qarqışlayır Ağüz oğlu Tunqəri,
-Qardaşları o, yad yurda gondərib,
+Qardaşları o, yad yurda göndərib,
 Görən necə yuvaları, yerləri,
 Yaradandı, yaşadandı sevgilər.
 
@@ -199,7 +199,7 @@ Yardım etmək çox ağrını toxdadar.
 
 – Mən gəlmişəm sizə yardım etməyə,
 Dörd qardaşın yer-yurduna getməyə,
-Ana-bala gorüşünə yetməyə,
+Ana-bala görüşünə yetməyə,
 Yardım etmək çox ağrını toxdadar.
 
 – Öncə gedək ananı gör, qucaqla,

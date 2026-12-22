@@ -45,7 +45,7 @@ Bu gün Ninanı vədə verilmiş vaxtda görə bilmədim. Barmağım yaralanmı�
 
 Nina bunları danışırkən onun inqilaba nə qədər dərin bir rəğbət bəslədiyini görüb mən çox sevinir və bu qəhrəman qıza fəxrlə baxırdım. Nina danışdıqca onun keçmişi gözümün qarşısında canlanırdı. Yanımda iki Nina görürdüm. Bunun biri siyasət bilməyən, qəzet oxumayan Nina, ikincisi isə bütün varlığını inqilaba və əzilmiş kütlələrin səadəti yolunda mübarizəyə qurban verməyə hazır olan Nina idi.
 
-Mən onu daha da şadlandırmaq və əmin emək üçün inqilab qüvvələrinin yerləşdiyi mövqelər haqqında məlumat verməyə başladım.
+Mən onu daha da şadlandırmaq və əmin etmək üçün inqilab qüvvələrinin yerləşdiyi mövqelər haqqında məlumat verməyə başladım.
 
 – Eynüddövlənin Əmiraxiz üzərində hücumunu qırmaq və bütün hücum dairəsini atəşə tutmaq üçün Hacı Mir Bağır bağının yanlarında yeni sistemli ağır toplar yerləşdirilmişdir. Bunlardan çox qabaqda yeri heç vəchlə düşmənə məlum olmayan iki uzaqvuran top qurulmuşdur. Bağır xan cəbhəsini təmin etməkdən ötrü Göy məscid və Maralanda da yeni toplar qoyulmuşdur. Ərk tabyələrində, Ərkin damında hücuma fürsət verməyəcək qədər ağır və yüngül toplar yerləşdirilmişdir. Vəziyyətin ağırlığını nəzərə alan Qafqaz sosial-demokratları, xüsusən Bakı işçiləri axın-axın gəlməkdədir. Bakı işçiləri inqilaba rəhbərlik etmək işinə çox yardım göstərirlər. Topları müharibə görmüş qafqazlılar idarə edirlər. Bomba, patron cəhətindən heç də korluq çəkilmir.
 

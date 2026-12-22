@@ -37,7 +37,7 @@ Kiyev şöbəsi camaatımıza bilik vermək qəsdilə qərar qoydu ki, risaləl�
 
 2) “Müsavat”ın əldəki məramnaməsinin fəsilləri ilə həmfikir deyilsək də, güman edirik ki, gələcək qurultaylarda ümumi səy ilə bu fəsillər islah olunar.
 
-3) Azərbaycan muxtariyyəti üçün Ümumrusiya məclisi-müəssisan məclisini gözləməli, məhəlli məçlis çağırıb camaatın gələcək idarə üçün öz rəyini bilməli.
+3) Azərbaycan muxtariyyəti üçün Ümumrusiya məclisi-müəssisan məclisini gözləməli, məhəlli məclis çağırıb camaatın gələcək idarə üçün öz rəyini bilməli.
 
 4) Azərbaycan sərhədini türk dili işlənən dairələrdə görməli. Bu dairə təqriba Dərbənddən tutmuş Xəzər dənizinin cənubunadəkdir.
 

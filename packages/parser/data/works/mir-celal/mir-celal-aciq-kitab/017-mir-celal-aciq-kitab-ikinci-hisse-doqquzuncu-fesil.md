@@ -204,7 +204,7 @@ Səhər-səhər iş paltarında tramvaya minən, nahar vaxtı qayıdan qadınlar
 
 Ağca xanımın gözünə yuxu getmirdi. Ömrünün əziz günlərini keçirdiyi, həmişə deyib-güldüyü evdə indi şaxta, qış soyuqluğu duyulurdu. Hər şey ona düşmən görünürdü. Gözü İzzətin yatağına sataşanda ürəyi alışıb- yanırdı. Balaca yorğan, çəkili balınc, döşəkağı, çarpayı örtüsü səs-səsə verib çağırırdılar: "İzzət, İzzət!"
 
-Ağca xanım səsini onların sesinə qatıb, uşağını haraylayırdı: "İzzət, körpəm, əzizim, haradasan, gəl yat!"
+Ağca xanım səsini onların səsinə qatıb, uşağını haraylayırdı: "İzzət, körpəm, əzizim, haradasan, gəl yat!"
 
 Birdən yadına düşdü ki, İzzət çoxdan yatmışdır. Yaş torpaqlar üstündə, qaranlıq məzarda, sal daşlar altında həmişəlik yatmışdır!
 

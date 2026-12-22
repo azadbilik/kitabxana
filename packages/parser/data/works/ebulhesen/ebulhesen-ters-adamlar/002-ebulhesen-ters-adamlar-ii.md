@@ -35,7 +35,7 @@ Bunlar təzə söz deyildi. Şahnabat indi kim bilir neçənci dəfə idiki, san
 
 Bunsuz da Şahnabat ona macal vermirdi:
 
-– Nəcabəti olsaydı, pərvanə kimi bizim başımıza dolanardı. Yaxşı abstanovka almışıq, qulluqcu tutmuşuq! Sabah elmi iş zaşita eləyə bilər. Zəkinin əlində bu, bir qurtum su içmək təki asan şeydir. – Burda o, sözünü yarımçıq kəsib qızına nifrin eləməyə başladı. – Ər tapan yerdə görüm, səni yaman dərdə düşəsən!
+– Nəcabəti olsaydı, pərvanə kimi bizim başımıza dolanardı. Yaxşı abstanovka almışıq, qulluqçu tutmuşuq! Sabah elmi iş zaşita eləyə bilər. Zəkinin əlində bu, bir qurtum su içmək təki asan şeydir. – Burda o, sözünü yarımçıq kəsib qızına nifrin eləməyə başladı. – Ər tapan yerdə görüm, səni yaman dərdə düşəsən!
 
 – Ay arvad, öz ciyərparandır, yazıqdır, niyə qarğış eləyirsən?
 

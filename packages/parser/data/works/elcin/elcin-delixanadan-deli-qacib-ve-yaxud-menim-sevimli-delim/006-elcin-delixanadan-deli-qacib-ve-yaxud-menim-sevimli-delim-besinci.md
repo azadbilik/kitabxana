@@ -183,7 +183,7 @@ Katibə. *(birdən özünə gələrək)* Ah!.. Bağışlayın! Əlbəttə! Əlb�
 
 Baş redaktor. Hansı məsələ?
 
-Siyasi icmalçı. *(Katibənin ardınca qapıya tərəf işarə edərək)* Bütün bünlar hamısı təşkil olunub...
+Siyasi icmalçı. *(Katibənin ardınca qapıya tərəf işarə edərək)* Bütün bunlar hamısı təşkil olunub...
 
 Baş redaktor. Vallah, qardaş, mən sizi həmişə ciddi siyasi icmalçı hesab edirdim... Oturub televizorda sizin siyasi icmallarınıza qulaq asırdım... Bəs bu nə sözlərdi belə?..
 

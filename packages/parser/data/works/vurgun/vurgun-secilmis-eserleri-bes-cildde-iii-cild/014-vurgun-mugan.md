@@ -106,7 +106,7 @@ Duy ömür adlanan bir şeriyyatı!
 Muğandan keçirəm, göydən od yağır…
 Bir buxar istisi gətirir külək.
 Mən addım atdıqca hey ağır-ağır,
-Tərləyıb islanır əynimdə koynək.
+Tərləyıb islanır əynimdə köynək.
 
 Muğanın ciyəri su istəyir, su!
 Susuz dodaq kimi çatlayır torpaq.
@@ -249,7 +249,7 @@ Bəlkə, bir sətrim də, bircə bəndim də
 Ellərin yadında qalmayacaqdır?
 Bəlkə, bir şerimi doğma kəndimdə
 Aşıqlar sazında çalmayacaqdır?
-Taleyim beləsə… Kor olsun gozü!
+Taleyim beləsə… Kor olsun gözü!
 Bu dərdi bir şair daşıyacaqdır.
 Lakin o qocanın bayaqkı sözü
 Nəsildən-nəsilə yaşayacaqdir:
@@ -626,7 +626,7 @@ Elə bil, səs gəlir yerin qəlbindən:
 
 Uzanır axşamın əli çöllərə,
 Tarlalar qaralır buludlar kimi.
-Üfuqdən ay doğub baxır ellərə,
+Üfüqdən ay doğub baxır ellərə,
 Qəlbində bir sirri, sözü var kimi.
 
 Bir böyük tarlaya qərq olmuşam mən;
@@ -904,7 +904,7 @@ Mərmər abidələr üstündə yazdıq!
 Sənə də biz dostuq, sirdaşıq, ey Kür,
 Sənsə, üz döndərib, gəl qaçma bizdən.
 Bü ki, qəlbimizdə qəlbin döyünür,
-Qopara bılməzsən ürəyimizdən.
+Qopara bilməzsən ürəyimizdən.
 Südünü insana gəl halal elə,
 Ondan içəcəkdir ellər, obalar.
 Yenə axacaqsan sən cəlal ilə,
@@ -1140,7 +1140,7 @@ Nələr keçir ürəyindən?
 Bəlkə, şeir oxuyursan
 Öz qəlbində, qəhrəman qız?
 Şöhrətini ağız-ağız.
-Oymaq-oymaq eşıtdik biz,
+Oymaq-oymaq eşitdik biz,
 Dağa döndü ürəyimiz…
 "Əridəcək Sarvan dağı,
 İldırımdır əl-ayağı…"
@@ -1427,7 +1427,7 @@ Qəlbini qurd kimi söküb yeyənlər
 Daş üstə bir daş da qoymadı, getdi!
 Kimin ki, ürəyi eldən üzüldü,
 Bəxtinə nə Günəş, nə də Ay güldü,
-Özü xəzəl olub vaxtsız toküldü,
+Özü xəzəl olub vaxtsız töküldü,
 Ömrün baharını duymadı, getdi…
 Yeridir, bir məsəl desəm yadigar,
 Deməsəm ürəyim sıxılacaqdır:
@@ -1487,7 +1487,7 @@ Məhəbbətin meyvəsidir müqəddəs insan!
 Saf analar, saf əməllər, təmiz diləklər
 Yaranmışdır məhəbbətin ilk mənasından…
 Oğlum oğlum! Kimə yoldaş olsan əzəldən,
-Omrün boyu eşqə can ver, yaşa vüqarla.
+Ömrün boyu eşqə can ver, yaşa vüqarla.
 Öz oğlunun, öz qızının sifətinə sən
 Şərəfli bir ata kimi bax iftixarla!
 Sən de, qızım, gözəl balam, sevsən ürəklə
@@ -1542,7 +1542,7 @@ Aynabəndli bir tabutun qabağında o dayanır,
 Milyonların ürəyi tək, o da yanır, o da yanır…
 Lenin yumub gözlərini, elə bil ki, yuxu yatır…
 Sarvan baxır, gözü dolur, qaşlarını sıx-sıx çatır,
-Min sizıltı gəlib keçir ürəyindən onun bu an…
+Min sızıltı gəlib keçir ürəyindən onun bu an…
 Qucaqlayıb öpüm, deyir, qoy Leninin ağ alnından.
 Baxır… baxır… O, Leninin sifətinə, baxır yenə
 Döşündəki bir ordenə, bir də kiçik əllərinə.
@@ -1884,7 +1884,7 @@ Hələ zavodların qalsın bir yana,
 Şəkiyə, Şirvana, Milə, Muğana
 Qatarlar işıqla salınır yola;
 Dağlar dilə gəlir: — Uğurlar ola!
-Bir də, mən işiqla əkib-biçirəm
+Bir də, mən işıqla əkib-biçirəm
 Sünbülü süzülən bu zəmiləri…
 İşıqla zülməti yarıb keçirəm
 Açmamış Muğanın, Milin səhəri.

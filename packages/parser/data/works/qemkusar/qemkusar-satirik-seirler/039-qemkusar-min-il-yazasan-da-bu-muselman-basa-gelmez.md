@@ -23,12 +23,12 @@ Millet olacaq qəflətə qurban, başa gəlməz.
 
 Gəzdim Bakt, Daşkondi, Orinburqu, Saman,
 Həm Volqaboyun başaşağı, başı yuxarı,
-Gördüm hemi Həşterxanı, hem başqa diyarı,
+Gördüm həmi Həşterxanı, hem başqa diyarı,
 Hər yerdə müsəlman qoyub üz nikbetə sarı,
 Bu dərdə çətindir ola dərmən, başa gəlməz.
 
 Bəhri-Xəzərin dörd tərefı yekcə müsəlman,
-Əxlaqi pozuq, tərbiyesiz, biserüsaman,
+Əxlaqi pozuq, tərbiyəsiz, biserüsaman,
 Gördükdə bu övzai düşür vəhşətə insan,
 Vallahi, bu əhvala gərək ağlayasan qan,
 Bihoddidi zillət, belə xüsran başa geiməz.
@@ -51,7 +51,7 @@ Osmanlı bulardan dəxi min kərrə betərdir,
 Her yerdə müselman deyilən qanlı-cigərdir,
 Bu qövmidə yoxdur sərü saman, başa gslməz.
 
-Men görmedim esla oları məktəbə rağib,
+Men görmədim əsla oları məktəbə rağib,
 Ya mərifətə, elm ve ya sənətə talib.
 Bu məsələ moxsusən olur diqqəti-calib.
 Var yazmah gərçi daha çox başqa motalib,
@@ -79,5 +79,5 @@ Mən yaxşı gəzib, yaxşı düşündüm hamı halı,
 Bilmərra dəxi boşlamışam bəzi xəyah,
 Bu millətin axır yetişib hiyni-zəvah,
 İslahi onun fərz eleməklikdi məhalı,
-Öldürmə özün, boşla, ay oğlan, başa gelməz.
+Öldürmə özün, boşla, ay oğlan, başa gəlməz.
 - “Molla Nəsrəddin", 23 sentyabr 1917, N 17

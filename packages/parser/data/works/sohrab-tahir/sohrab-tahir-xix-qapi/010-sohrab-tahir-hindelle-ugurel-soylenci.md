@@ -161,7 +161,7 @@ Olacaqlar qabağında susurdu,
 Tanrılıqdır üzdə gözdən yayınmaq.
 
 Ana Qurdun sonevində görünür,
-Görünəndə çöl işıga bürünür,
+Görünəndə çöl işığa bürünür,
 Qurdlar, atlar dörd yanında sürünür,
 Tanrılıqdır üzdə gözdən yayınmaq.
 

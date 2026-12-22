@@ -20,7 +20,7 @@ Ondakı yoldaşların bədkarü bədəfkardır.
 Məktəbi zənn eyləmə kim, bir gülüstandır yazıq,
 Zahiri güldür və leykin batini pürxardır.
 Mollanın al pəndini, aldanma! Girmə məktəbə.
-Onların fikrinçə bu iş şiveyi-küffardır.
+Onların fikrincə bu iş şiveyi-küffardır.
 Rəhzənlik sən’əti puç olsa, millət puç olur,
 Adəm öldürməkliyi əldən buraxmaq ardır.
 Ey baxanlar, mollanın ləbbadeyi-qurşağına,

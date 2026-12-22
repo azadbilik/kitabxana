@@ -15,7 +15,7 @@ Bəlkə də bezmisən,
 bəlkə bu, düzdür.
 Qorxuram həsrətin həqiqətindən.
 Məni məhrum elə haqlısansa sən,
-Omrümün ən əziz səadətindən.
+Ömrümün ən əziz səadətindən.
 Bəşər çoxdan bilir, mən niyə deyim,
 Vüsal əziz olur hicran zamanı,
 Bilirəm, duyuram dağıdacaqsan

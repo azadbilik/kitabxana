@@ -34,7 +34,7 @@ Yazıq, bilməmişəm ürəklər daşmış.
 Insanlar nankormuş tarix boyunca,
 Çalıb çağırdığın yoxdu doyunca.
 Dolanmış başına dönmüş fələklər,
-Əsmiş uzərindən çılğın küləklər.
+Əsmiş üzərindən çılğın küləklər.
 Tarixdən büsbütün adını silmiş,
 Sana hər çapavul yağı kəsilmiş.
 Şırıldarkən Araz yaxınlığında,

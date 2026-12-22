@@ -24,7 +24,7 @@ Sındı məndən ürəyin tez bu təmənnayə görə.
 Yusifin eşqi Züleyxanı şərəfdən saldı,
 O da zindana düçar oldu Züleyxayə görə.
 
-Başqa məhparələr eşqində gözumdən düşdu,
+Başqa məhparələr eşqində gözümdən düşdu,
 Qətrə gözdən düşər, əlbəttə ki, dəryayə görə.
 
 Gül üçün bülbüli-şeyda keçir öz canından,

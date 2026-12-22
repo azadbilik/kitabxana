@@ -11,7 +11,7 @@ order: 166
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8488&pno=301'
 status: DRAFT
 ---
-Bəli, qaranlıqlaşır. Rusiyanın bu yaxın gələcəyi müşahidə ediləcək dərəcə qaranlıqlaşır və onunla belə həqiqi bir nuraniyyətə çıxmaq ümidi yavaş-yavaş azalır. Yağa möhtac olan çıraq, adi su ilə nurəfşan olmayan kimi, Rusiya məmləkəti dəxi bu ikinci duma vasitasilə nurihüzur və asayış kəsb edəməyir.
+Bəli, qaranlıqlaşır. Rusiyanın bu yaxın gələcəyi müşahidə ediləcək dərəcə qaranlıqlaşır və onunla belə həqiqi bir nuraniyyətə çıxmaq ümidi yavaş-yavaş azalır. Yağa möhtac olan çıraq, adi su ilə nurəfşan olmayan kimi, Rusiya məmləkəti dəxi bu ikinci duma vasitasilə nurihüzur və asayiş kəsb edəməyir.
 
 Qabaqda böyük bir hərc-mərc zülməti pişəzvəqt hiss olunmaqdadır.
 

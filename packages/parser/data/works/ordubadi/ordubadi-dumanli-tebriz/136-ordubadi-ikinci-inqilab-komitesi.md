@@ -49,7 +49,7 @@ Təbrizdə Sahibüləmr meydanında düzülüb iş gözləyən hambalların bəz
 
 Çar konsulu isə son günlər Təbrizdə işləyən gizli əlləri tapmaq üçün cürbəcür çarələr düşünürdü. Buna baxmayaraq, onun düşündüyü bütün hiylələr ifşa edilməkdə idi.
 
-Mənim zənnimə görə, amerikalı qız bu cür söhbətlərdən danişacaq və çar konsulunun təzə təşəbbüslərindən xəbər verəcəkdi.
+Mənim zənnimə görə, amerikalı qız bu cür söhbətlərdən danışacaq və çar konsulunun təzə təşəbbüslərindən xəbər verəcəkdi.
 
 Qız hər söhbətdən sonra:
 

@@ -29,7 +29,7 @@ Dəvətli - dəvətsiz adamlar
 Ən çox da xanımlar
 cumurlar vəzifəli adamlarla
 şəkil çəkdirməyə.
-Fotoaparatlar anları qaycı kimi kəsir
+Fotoaparatlar anları qayçı kimi kəsir
 Onların qışqırtısı
 yağış kimi yağır salona.
 İndi mən necə keçim?

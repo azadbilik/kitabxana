@@ -18,7 +18,7 @@ status: DRAFT
 
 İki yolçu.
 
-Ə v v ə l i n c i  y o l ç u. Qoçalıq yaman şeydir, ay balam! Bir az yol gedəndə ayaqlarında tab qalmayır. Əyləş, bir az yornuğumuzu
+Ə v v ə l i n c i  y o l ç u. Qocalıq yaman şeydir, ay balam! Bir az yol gedəndə ayaqlarında tab qalmayır. Əyləş, bir az yornuğumuzu
 alaq. Çox yaxşı oldu ki, səninlə rast gəldim, yoxsa bu uzun yolu şəhərədək yalqız gedəcəydim. Ah! Ah!
 İ k i n c i  y o l ç u. Əmi! Nə ah-vay edirsən?
 Ə v v ə l i n c i  y o l ç u. Necə etməyim, ay balam. Yetmiş sinnim var bu vaxtadək belə zəhmətlər çəkməmişdim ki, indi çəkirəm. Dolanacaq çox çətin olubdur. Evimdə yeddi baş külfət, pul yox, taxıl yox. İndi bu vaxtımda gedirəm şəhərə, bəlkə hammallıq edib bir az çörək pulu qazanam.
@@ -94,7 +94,7 @@ N a d i r (əlini başına aparıb fikir edir. Birdən Cavadın yanına gedir.) 
 Bundan sonra vətənin fikrində olmalıyam.... (Fikrə.) O qanlı yaşlar tökənlər məndən cavab gözləsinlər....
 C a v a d. Doğrumu deyirsən?
 N a d i r. Dayı! And olsun yerlə göyü yaradana! And olsun Rzaqulunun canına ki, bu qılınc ancaq vətənin yolunda işlənəcəkdir!
-C a v a d (əlini urəyinə qoyur.) İndi bir az sakit oldum....  Allah səndən razı olsun. (Alnından öpür.) Nadir! Vətən yolunda qılınc vurmaq müqəddəs və savab işdir; bir işdir ki, cəmi İran səndən razı qalar. Ata-babamızın sümükləri basdırılan yerləri düşmənlərin əlindən xilas edərsənsə, böyük bir müqəddəs iş etmiş olarsan.
+C a v a d (əlini ürəyinə qoyur.) İndi bir az sakit oldum....  Allah səndən razı olsun. (Alnından öpür.) Nadir! Vətən yolunda qılınc vurmaq müqəddəs və savab işdir; bir işdir ki, cəmi İran səndən razı qalar. Ata-babamızın sümükləri basdırılan yerləri düşmənlərin əlindən xilas edərsənsə, böyük bir müqəddəs iş etmiş olarsan.
 N a d i r. Allahın köməkliyi ilə, bu qılıncın hünərinə qoymaram qeyri millət İran torpağında baş qaldırsın....  İndi dayı, sən evə get, bir az rahat ol, mən də bir neçə buyruq verəcəyəm.
 C a v a d. Yaxşı, gözümün nuru! (Gedir.)
 N a d i r (tək). Həqiqət, mən bu vaxtadək qəflət yuxusunda imişəm; ancaq günah məndə deyil, atam tərbiyəni belə vermişdi. Çox yaxşı ki, dayım məni ayıltdı, yoxsa məndən sonra Rzaqulu da nahaq yerə bu qanları tökəcək idi. Əcəba, nə üçün mən bir fikir etməyirdim. Atamdan artıq qoçaqlıq edə bilməyəcəkdim. Amma bununla belə bu dünyada nə qoydu getdi? Harada adı hörmətlə çəkilir? Quldurların məclislərində.... Bəli, on, ya iyirmi-otuz quldur atamın adı gələndə rəhmət oxuyursa, cəmi İran haman adı nifrətlə söyləyir....  (Fikrə gedir.) Yox, dəxi durmaq vaxtı deyil. (İstəyir getsin.)

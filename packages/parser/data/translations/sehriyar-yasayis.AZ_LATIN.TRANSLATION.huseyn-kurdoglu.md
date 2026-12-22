@@ -15,7 +15,7 @@ Yığmışam gözlərimi töhfəsindən həyatın.
 Tale qonaqlığında qan içmisən, ey ürək,
 Şaxta duydun həmişə nəfəsindən həyatın.
 
-Bir gülər üz ğörmədim axıradək dünyada,
+Bir gülər üz görmədim axıradək dünyada,
 Göz yaşım selə döndü hiyləsindən həyatın.
 
 Başıma bir sayə sal, sən ey ölüm mələyi,

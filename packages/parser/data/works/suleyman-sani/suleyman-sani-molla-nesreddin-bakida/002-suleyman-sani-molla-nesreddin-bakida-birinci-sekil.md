@@ -59,7 +59,7 @@ Mülklərini əllərindən almışıq.
 
 **Mirzə Fərəc**. Molla əmi, bəli, doğrudur. Mən zavallının çörəyin kəsən o evi bərbad olmuş Narkomprosdur. Lakin o, şirkət deyil, məktəblərə baxan böyük müdirdir.
 
-**Molla Nəsrəddin**. Hə, başa düşdüm. Görünür o Narkompros Bakıda savad fabriki açıbdır. Məmməd cəfərləri, tükəzbanları orada oxudub savadlı edir və sənin də çörəyinə baiş olur. Yaxşı iş deyil! İranda da bir zaman istədilər dəmiryol salsınlar. Müctəhid ağa mane oldu ki, o, şeytan əməlidir. Dəmiryol olsa, çalvadarların rizqi kəsilər. İslam övladı gərək bu fani dünyada zillət, əziyyət, məşəqqət çəksin. Ta ki, axirətdə huri qılmanlara nail olsunlar.
+**Molla Nəsrəddin**. Hə, başa düşdüm. Görünür o Narkompros Bakıda savad fabriki açıbdır. Məmməd cəfərləri, tükəzbanları orada oxudub savadlı edir və sənin də çörəyinə bais olur. Yaxşı iş deyil! İranda da bir zaman istədilər dəmiryol salsınlar. Müctəhid ağa mane oldu ki, o, şeytan əməlidir. Dəmiryol olsa, çalvadarların rizqi kəsilər. İslam övladı gərək bu fani dünyada zillət, əziyyət, məşəqqət çəksin. Ta ki, axirətdə huri qılmanlara nail olsunlar.
 
 **Pinəçi Qafar**. Molla əmi, kommunxoz bilirmisən nədir? Belə, irəlidə şəhərlərdə dum olardı. Yadındadırmı?
 

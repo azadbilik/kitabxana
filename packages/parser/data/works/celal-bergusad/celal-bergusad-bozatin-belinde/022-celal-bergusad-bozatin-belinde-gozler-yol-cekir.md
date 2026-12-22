@@ -87,7 +87,7 @@ Hacabud dəvənin belində yırğalanan qoca neftçi Mollu kəndinə çatmamış
 
 – Qızım, neçə gündür Aloynan İsmayıl dəmir çarıq geyib düşüb bu Zəngəzur mahalının canına. O rus dostu var ha, Vasili, ona baş çəkiblər, Şahhüseynkilə gediblər, Ələkbərdən xəbər alıblar, yolda qaraçı Lotu Kərimdən soruşublar. Uşaqları gördüm deyən olmadı.
 
-– Gözəl xala, qaçaq elə olar də... Qaçaq gəlib deyəçək ki, mən burdayam?! Neçə dəfə gəlmişəm sizə, Səkinəni bu evdə görə bilmirəm. Elə deyirsən, qonşuda xal-cə toxuyur, nə bilim, bəlkə oduna gedib, o ki qaldı ğaçaq ola. Heç qorxub eləmə.
+– Gözəl xala, qaçaq elə olar də... Qaçaq gəlib deyəcək ki, mən burdayam?! Neçə dəfə gəlmişəm sizə, Səkinəni bu evdə görə bilmirəm. Elə deyirsən, qonşuda xal-cə toxuyur, nə bilim, bəlkə oduna gedib, o ki qaldı ğaçaq ola. Heç qorxub eləmə.
 
 – Allah ağzından eşitsin. Vallah, evdə tək dayana bilmirəm. Ürəyim partlayır... Molla Əhməd namazını qılmış olar. Deyirəm, gedib ona bir istixarə elətdirim, ağlın nə kəsir?
 

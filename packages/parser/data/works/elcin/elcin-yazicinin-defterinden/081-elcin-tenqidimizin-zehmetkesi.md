@@ -55,7 +55,7 @@ O kitaba son sözü kitabın redaktoru və... müəllifin kiçik qardaşı Cavan
 
 Özü də istedadlı ədəbiyyatşünas və tənqidçi olan Cavanşirin o kitabda Vaqif haqqında söylədiyi bir fikir mənim Vaqifin şəxsiyyəti və tənqidçiliyi haqqında, sadəliyi, zəhmətkeşliyi və iddiasızlığı haqqında indicə dediklərim və düşündüklərimlə üst-üstə düşür: «Vaqif Yusifli – mənim qardaşım bu kitabı illər boyu gözləyib. Və o kitabı yazanacan ömrü neçə yerə qəlpələnib və tənqidçi adını da o qəlpələnmiş ömrünün bahasına qazanıb».
 
-Bu qısaça yazını yazarkən fikrimdə bir söz də elə hey dolaşır: sədaqət!
+Bu qısaca yazını yazarkən fikrimdə bir söz də elə hey dolaşır: sədaqət!
 
 Vaqif sədaqətli adamdır.
 

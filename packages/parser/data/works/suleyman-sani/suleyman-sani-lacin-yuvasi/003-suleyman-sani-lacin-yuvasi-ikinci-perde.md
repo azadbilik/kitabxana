@@ -283,7 +283,7 @@ Sən niyə zülm tərəfdarı olursan? Biz o zülmü insanlar arasından götür
 
 **Əmiraslan ağa**. Sakit! Qorxaq yassarlar! Cəfərqulu, Qayadibi çox möhkəm, yolları da sərt qayalıq, onu necə aldılar? Yoxsa dönüklük olmuşdur?
 
-**Cəfərqulu**. Xeyr, ağa, bizimkilər çox mərdanə vuruşdular, ancaq iki səbəb təslimə baiş oldu. Biri, kəndin qaya tərəfi tutulub açılması...
+**Cəfərqulu**. Xeyr, ağa, bizimkilər çox mərdanə vuruşdular, ancaq iki səbəb təslimə bais oldu. Biri, kəndin qaya tərəfi tutulub açılması...
 
 **Əmiraslan ağa**. Qoşuna bələdçi olmasa, o yolu kimsə bilməz. Yəqin kəndçilərdən bir binamus çıxmışdır.
 

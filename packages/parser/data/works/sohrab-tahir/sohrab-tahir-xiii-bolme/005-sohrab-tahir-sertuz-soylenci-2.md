@@ -481,7 +481,7 @@ O burdadır, qoyun, inək doğursa,
 Yaxşı işlə, işdən adam qocalmaz.
 
 Qurban kəsin, tez-tez dua oxuyun,
-Üç yol döğar onda inək, mal, qoyun,
+Üç yol doğar onda inək, mal, qoyun,
 Sözdən yazı, yundan paltar toxuyun,
 Yaxşı işlə, işdən adam qocalmaz.
 

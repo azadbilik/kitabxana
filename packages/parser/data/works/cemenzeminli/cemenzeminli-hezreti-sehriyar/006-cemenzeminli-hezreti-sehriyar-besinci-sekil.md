@@ -19,7 +19,7 @@ Sağ tərəfdə piano qoyulmuşdur. 3-5 əlvan paltarda qadın ağparikli tarixi
 
 **İbadulla**. Bəzən də allahın yadından çıxırıq – otelçi bizi otelə buraxmayır, qəhvəçi qəhvə verməyir... it kökündə kəlləpəz.
 
-**Bağır**. Elə o da bir keyfdir. Mən ayda bir gecə (salonu göstərir) belə yerdə keçirdikdən sonra on gün aç qalmağa razıyam. Dünya beş gündür, onu xoş keçir, sonra çəpər altında gəbər... (Xəndan əfəndini qucaqlayır). Sən nasıl düşunürsən,
+**Bağır**. Elə o da bir keyfdir. Mən ayda bir gecə (salonu göstərir) belə yerdə keçirdikdən sonra on gün aç qalmağa razıyam. Dünya beş gündür, onu xoş keçir, sonra çəpər altında gəbər... (Xəndan əfəndini qucaqlayır). Sən nasıl düşünürsən,
 
 **Xəndan** əfəndi?
 

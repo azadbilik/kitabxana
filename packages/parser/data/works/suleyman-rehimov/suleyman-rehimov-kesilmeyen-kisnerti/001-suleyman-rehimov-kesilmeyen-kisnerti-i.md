@@ -48,7 +48,7 @@ Qədim zamanda Göyən düzəninin aşağı ətəyində bir Göylər kəndi var 
 
 – Nə olar, ay Göyalı xalaoğlu, bizə başdan-başa qız payı qismət olanda?
 
-– Eşitməmisəm qız yükü, duz yüküdür, Qaratel!
+– Eşitməmişəm qız yükü, duz yüküdür, Qaratel!
 
 – Eşitmişəm, Göyalı, indi əlacımız nədir?
 

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(01)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=205
 status: DRAFT
 ---
-Mən onu həmişə işiqlı, nurlu,
+Mən onu həmişə işıqlı, nurlu,
 Mən onu həmişə ziyalı gördüm.
 Səmimi, mehriban, ötkəm, qürurlu,
 Abırlı, ismətli, həyalı gördüm.

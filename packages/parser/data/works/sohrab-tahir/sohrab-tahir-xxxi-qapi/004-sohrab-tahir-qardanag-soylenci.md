@@ -105,7 +105,7 @@ Mindiyarın ilk beşiyi Qılqamış,
 İldə beş yol qar var, qırx yol gur yağış,
 Çaylarıyla guruldayır dolanış,
 Odur burda toxdaq olub yaşayış,
-Oncə burda başlamışdır yaranış,
+Öncə burda başlamışdır yaranış,
 İlk sevginin ilk beşiyi gözəldir.
 
 Turqər durub tanrılarla yanaşı,
@@ -346,7 +346,7 @@ Sevgi ilə hər bir ürək uçardır.
 
 Nə dərindir bunun kökü, meynəsi,
 Bu sevgiyə ata, ana neynəsin,
-Tanrım, qoyma ana konlü göynəsin,
+Tanrım, qoyma ana könlü göynəsin,
 Qoy düzünü tanrı özü söyləsin,
 Sevgi ilə hər bir ürək uçardır.
 

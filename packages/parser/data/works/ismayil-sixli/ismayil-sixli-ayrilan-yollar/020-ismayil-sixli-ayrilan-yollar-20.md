@@ -384,7 +384,7 @@ Kərim dayıya nə üçün hücum edirsiniz? Çünki sözü gözünüzün için�
 
 Zalda canlanma var idi. Kosaoğlu papirosu papirosun oduna yandırır, Zeynəb uşaq kimi sevinib tez-tez Nərgiz müəllimənin qolunu sıxırdı. Kərim kişinin gözləri yaşanmışdı. Nərgiz xəstə kimi titrəyir, bu mübahisələrin nə ilə qurtaracağını gözləyirdi. Kazım gözünü Kosaoğlundan çəkmir, onun işarəsini gözləyirdi. Yer olmadığından arxada dayanan Tükəzban xala həm sevinir, həm də qorxurdu. Kosaoğlunun qəzəbli baxışlarını görəndə titrəyir, ürəyi üstündə durmurdu. "Allah, sən bircə balamın pənahı ol" - deyə pıçıldayırdı. Şahnaz da burada idi, dinməz-söyləməz oturmuşdu. Şofer Məmməd onun yanını kəsdirmişdi. Həmişə deyib-gülən Şahnaz bu gün elə bil süst düşmüşdü.
 
-– Mən nə istəyirəm? - deyə İmran sözünə davam etdi. – Mənim arzum budur ki, kəndimiz daha da varlansın, teatrımız, elektrik stansiyamız olsun. Kolxozçular fıravan yaşasın. Bunları etnıək üçün bizim imkanımız var, ancaq işə can yandırmaq, camaatın qeydinə qalmağı bacarmaq lazımdır. Partiyamız və hökumətimiz də bizdən bunu tələb edir. Biz də bunun üçün çalışmalıyıq. İndi qoy iclas desin, kim haqlıdır? Biz, yoxsa Kosaoğlu?
+– Mən nə istəyirəm? - deyə İmran sözünə davam etdi. – Mənim arzum budur ki, kəndimiz daha da varlansın, teatrımız, elektrik stansiyamız olsun. Kolxozçular firavan yaşasın. Bunları etnıək üçün bizim imkanımız var, ancaq işə can yandırmaq, camaatın qeydinə qalmağı bacarmaq lazımdır. Partiyamız və hökumətimiz də bizdən bunu tələb edir. Biz də bunun üçün çalışmalıyıq. İndi qoy iclas desin, kim haqlıdır? Biz, yoxsa Kosaoğlu?
 
 İmran stəkandakı suyu başına çəkib aşağı endi.
 

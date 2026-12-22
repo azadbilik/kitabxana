@@ -102,7 +102,7 @@ Qız dedi:
 
 – Bəs, kiçik hisslərlə? – qız soruşdu.
 
-– Kiçik hisslər göbələk kimidir. Birini qoparanda, səhər yerində beşi bitəcək. Amma necib hisslər... Leyla, demək, “əbədi” sözü artıqdır?
+– Kiçik hisslər göbələk kimidir. Birini qoparanda, səhər yerində beşi bitəcək. Amma nəcib hisslər... Leyla, demək, “əbədi” sözü artıqdır?
 
 – Elxan, yox, artıq deyil. Böyük hisslər məhv olsalar da, biz onları heç bir zaman unuda bilmirik... Onlar bizim üçün əbədi işıqdır.
 

@@ -158,7 +158,7 @@ kompaniyamız vasitəsilə ödənilmişdi və mən özüm şəxsən onu başqa �
 
 – Əlbəttə, olmamışam. Mənim oraya getməyimin nə mənası var axı? Məşuqə kimi mən çox darıxdırıcıyam, digər təxirəsalınmaz işləri isə biz iş vaxtında müzakirə etməyə macal tapırdıq. Lakin əgər siz məndən onunla nə vaxtsa görüşüb–görüşmədiyimi xəbər alsanız, mən dərhal qəti bir tərzdə «yox» deyərdim.
 
-Berta İosifovna bunu deməyə də bilərdi. Ona nəzər saldıqda, dünyaya tənha qalmaq üçün gələn qadınlardan olduğunu anlayırsan. O da məhz belələrindən idi. Yəqin ki, bu xanım evdə «İnostrannaya literatura» jurnalının bütün nüsxələrini qoruyub saxlayır və postmodernistlərin müasir dəbdə olan nəsrini mütaliə edir. Onun bütün həyatı xırdalığa qədər qurulmuş və təqsim edilmişdir. Lakin ona öz həyatının yeganə kişisinə rast gəlmək qismət deyil. Tələblər tamasası
+Berta İosifovna bunu deməyə də bilərdi. Ona nəzər saldıqda, dünyaya tənha qalmaq üçün gələn qadınlardan olduğunu anlayırsan. O da məhz belələrindən idi. Yəqin ki, bu xanım evdə «İnostrannaya literatura» jurnalının bütün nüsxələrini qoruyub saxlayır və postmodernistlərin müasir dəbdə olan nəsrini mütaliə edir. Onun bütün həyatı xırdalığa qədər qurulmuş və təqsim edilmişdir. Lakin ona öz həyatının yeganə kişisinə rast gəlmək qismət deyil. Tələblər tamaşası
 
 >>çox yüksəkdir. Seçim meyarları da çox yüksəkdir. Kiminləsə tənha olmaqdansa, tənhalıqda tək qalmaq daha yaxşıdır. Məhz elə buna görə də o, heç kimi tapa bilmir və tapmayacaq da. Lakin belə olan təqdirdə də ağıllı, acıdil və müşahidəçi qadın olaraq qalır. Belələrini həmkarlar ilə rəislər yüksək qiymətləndirirlər, lakin bu cürləri ilə evlənir, onları məşuqələrinə çevirmirlər. Onlar, sadəcə, buna qadir deyillər.
 

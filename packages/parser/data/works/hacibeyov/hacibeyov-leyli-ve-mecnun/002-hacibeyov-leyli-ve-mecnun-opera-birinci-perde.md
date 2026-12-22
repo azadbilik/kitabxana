@@ -212,7 +212,7 @@ Mən sənə Leylini gedib, alıb istərəm, (2 dəfə)
 
 A n a s ı--
 
-Oglum, oglum!… (1 dəfə)
+Oğlum, oğlum!… (1 dəfə)
 
 M ə c n u n--
 

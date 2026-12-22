@@ -29,7 +29,7 @@ Yuğur, insana oxşar bir şəkil yap,
 Düzəlt her bir yerin İnsan kimi Iap.
 Vİcudu, cemdeyi, çiyni, qulağı,
 Qoiu, dirsəktəri, boynu, buxağı,
-Başı, beyni, qıçı, qamı serasər
+Başı, beyni, qıçı, qamı sərasər
 Ki, olsun büsbütün insana bənzər.
 Sən et bu şəkli torpaqdan kəşidə,
 Eder Cibril özü ruhun dəmidə”.
@@ -43,11 +43,11 @@ O torpağa bez-on kuzə su qatdı.
 Yoğurdu palçığı bir çəngə qapdı,
 Nasıl əmr olmuş idİ eylə yapdı.
 O palçıqdan düzüb bir heykəl etdi,
-O dəm Cəbrailə goydən vəhy yetdi,
+O dəm Cəbrailə göydən vəhy yetdi,
 Gəlib ol heykələ nəfx etdi bir ruh,
 O heykəl nitqə gətdi oldu ziruh,
 Atıldı, düşdü, fırlandı, yumuldu,
-Çığırdı, qaçdı, her semtə cumuldu.
+Çığırdı, qaçdı, her səmtə cumuldu.
 
 Bu işdən düşdü Musa iztiraba,
 Vücudu titrədi, daldı əzaba.
@@ -73,7 +73,7 @@ Dəxi keçdi əməl, fövt oldu fıirsət,
 Dilorsen olmasın bir nəfse zəhmət,
 Apar at bir çuxur məvada qaisın,
 Yesin, içsin, gözel bir Övret alsın.
-Törer nesli olarlar bir bölük hiz,
+Törer nəsli olarlar bir bölük hiz,
 Salarlar bir şahər məşhur Tebriz.
 Yeyər ol şəhrin ehli çoxlu paxla,
 Beyinsizdir olar, yadında saxla,
@@ -84,7 +84,7 @@ Biri anqırsa, etsə bir nümayiş,
 Ona səcdə edərlər, həm sitayiş,
 Deyərlər müctəhiddir, ya imamdır,
 Bir anqırmaq kifayətdir, tamamdır.
-Olardan umma sən eqlü fərasət,
+Olardan umma sən əqlü fərasət,
 Olar kani səfahetdir, səfahət.
 
 - "Molla Nəsrəddin", 14 avqust 1913, N 2l

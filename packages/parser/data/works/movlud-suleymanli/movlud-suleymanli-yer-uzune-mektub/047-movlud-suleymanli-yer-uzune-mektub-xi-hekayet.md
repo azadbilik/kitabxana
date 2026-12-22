@@ -22,7 +22,7 @@ Elə bil topa buludu sıxdılar, suyu damcıladı...Torpaq aşağılarda arxası
 
 İldırım çaxdı. Bulud neçə yerindən yarıldı. Uca binalarıaz qala buluda dirənən şəhərin camaatı bir-birinə qarışa-qarışa ora-bura doluşdu... Yuxarıdan baxanda ardıarası kəsilmədən axışan maşınlar təsbeh düzümünə bənzədi.
 
-Topa bulud yun kimi çırpıldı, içi-çölü açıldı, canından iri-iri damcılar düşdü. Nağıl danışanın sözüylə desək, buluddan düşən damcılar yer üzünə çatanda gördük ki, damçı deyil, sudan düzəldilmiş dupduru, apaydın, bapbalaca uşaqlardı...
+Topa bulud yun kimi çırpıldı, içi-çölü açıldı, canından iri-iri damcılar düşdü. Nağıl danışanın sözüylə desək, buluddan düşən damcılar yer üzünə çatanda gördük ki, damcı deyil, sudan düzəldilmiş dupduru, apaydın, bapbalaca uşaqlardı...
 
 Balıqlar suda, ağaclar meşədə, çiçəklər düzdə yağış uşaqlarını qarşılamağa çıxmışdı. Yağış uşaqlar çığırışa-çığırışa tökülüşürdülər. Biri yarıyacan sudan qırağa çıxmış balığın burnunun ucuna düşdü. Balıq, Yağış uşaq da burnunun ucunda suyun altıyla gedirdi. Suyun dibi Yağış uşağın gəlişiylə işıqlanmışdı. Yağış uşaq get-gedə rəngini dəyişir, kəhrabaya dönüb işıq saçırdı.
 

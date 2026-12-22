@@ -35,4 +35,4 @@ Yoxsa ki, bu bomboş qovuq yüngüllükdə?!
 Deyirəm ki, hayıf, beş-üç közə, hayıf?
 Bir-birinə pərcim olan sözə, hayıf!
 El-obaya – sizə hayıf, bizə hayıf!
-Caşbaş olub, qalmışıq bu düyünlükdə.
+Çaşbaş olub, qalmışıq bu düyünlükdə.

@@ -59,7 +59,7 @@ Ulduzlar gizlənmiş, itmiş asiman,
 Hər yerdə baxırsan tutğun bir duman.
 Küçələr qaranlıq, görünməz işıq.
 Şiddətli qar-yağış yağır qarışıq.
-Damçılar düşdükcə köpük partlayır,
+Damcılar düşdükcə köpük partlayır,
 Sular dalğalanır daşdan atlayır.
 Buludlar ağlayır, novdanlar axır,
 Hər daşın yanında bir şəlalə var.

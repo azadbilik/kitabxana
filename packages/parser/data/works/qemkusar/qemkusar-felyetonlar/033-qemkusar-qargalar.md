@@ -21,11 +21,11 @@ Evin yıxılsın, Haftz, sən yeddi yüz il bundan qabaq nə bildin ki,
 günlərin bir günündə Rusiya miiiətleri yığıştb Romanov stlsiləsinin
 murdar üsuli-idarəsini dağıdıb yerində müvəqqəti qarğalar hökuməti
 təşkil edəcəklər ve bu qarğalar on aytarla gecə-gündüz, vaxt-bivaxt
-hər şəhərdə və kenddə qurultaylar qurub, hey qarhaqur salacaqlar.
+hər şəhərdə və kənddə qurultaylar qurub, hey qarhaqur salacaqlar.
 Axırda da içindən bir mətləb çıxmayıb bülbülləri tıkana qonmağa
 məcbur edəcəklər?
 
-Yuvan keçsin, Hafız! Sən haradan duymuşdun ki, Rusİyanın cemi
+Yuvan keçsin, Hafız! Sən haradan duymuşdun ki, Rusİyanın cəmi
 millətləri ümumən və sənin müsəlman qardaşlann xüsusən, səba
 yeli kimi gündə bir səmtə əsib gah kadet, gah müsavatçı, gah federalist,
 gah menşevik... olacaqlar. Və hər bir yığıncaqlara doluşub,
@@ -44,7 +44,7 @@ ki, yjğıncaq olub ve Anatolu hərbzədotorinə müavinət mesoləsi ortalığa
 qoyubdur, rəhmətlik Əbdülbəmid kimi gözlərindən əbəratiqotrati-
 yaş axjdıb yığmcaqda olan bitli-sirkəli müsəlman qardaşlara
 boyük bir minnət qoyubdur ki, mezlumların uğrunda çalışmaqdan
-neçə defələr qeşş edib özündən gedibdir. Ravi and içir və deyir ki,
+neçə defələr qəşş edib özündən gedibdir. Ravi and içir və deyir ki,
 mən bu qarğaların içində elə qarğa tanıyrram ki, Səfovi padşahlan
 kimi məxsusən dərvişlər komitəsi təşkil edib hər şəhər və kəndə
 göndəribdir ki, camaat içinde onun xüsusi məddahi olsun ve Səfəvilərin

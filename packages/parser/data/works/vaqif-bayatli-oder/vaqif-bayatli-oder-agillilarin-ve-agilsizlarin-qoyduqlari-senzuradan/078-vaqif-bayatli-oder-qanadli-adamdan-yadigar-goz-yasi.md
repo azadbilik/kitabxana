@@ -42,5 +42,5 @@ qandal əridikcə açılırdı qanadları.
 bu dünyanın ortasında
 uçub qalxan o adamdan yadigar.
 Kim baxarsa o göz yaşına
-çıyinlərində öz qanadlarını görər,
+çiyinlərində öz qanadlarını görər,
 ayaqlarında öz qandalını.

@@ -51,7 +51,7 @@ Qəbul et şairi, qəbul et, ustad,
 Əliboş gəlməmiş hüzuruna o,
 Gəlib saf ürəklə, odlu ilhamla,
 Xəyyamın, Hafizin öz kuzəsindən
-Gəlmiş huzuruna bir dolu camla.
+Gəlmiş hüzuruna bir dolu camla.
 Qarşında hörmətlə diz çökərək, diz,
 Sənə əhsən deyir, sənə mərhəba!
 Elmin Allahısan, ey böyük düha!

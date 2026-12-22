@@ -28,7 +28,7 @@ De, imtahan zamanları batmısanmı sən?
 
 Yuxuda hərdən soyuq payız gecəsindəki,
 Mübahisə saatınız çəkibmi üçə?
-Döyüşlərdən qalib çıxmış qəhraman teki,
+Döyüşlərdən qalib çıxmış qəhraman təki,
 Rahat olub yatmısanmı, söylə, o gecə?
 
 Mən özüm də dörd ildir ki, bu minval ilə,

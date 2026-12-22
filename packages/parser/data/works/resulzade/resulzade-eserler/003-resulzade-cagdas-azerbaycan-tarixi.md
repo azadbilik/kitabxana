@@ -145,7 +145,7 @@ Təmasda olduğum yeni Azərbaycan qaçqınları istisnasız 1937-ci il təmizl�
 
 - * *
 
-Çağdaş tarixdən bəhs edərkən, yabançı süngüləri ilə məmləkət hüdudlarından bayıra atılan milli Azərbaycan emiqrasiyasının beynəlxalq aləmdəki siyasi və ideolojı fəaliyyəti üzərində də dayanmaq istərdim. Lakin bu fəaliyyətin ümumi mahiyyəti, məsələ ilə bağlı olanlara bəlli olduğundan bu cəhət üzərində çox durmağa ehtiyac yoxdur. Ancaq orasını qeyd etməliyəm ki, bu fəaliyyət sayəsində Azərbaycan davası beynəlxalq miqyasda tanıdıldı və Azərbaycan məsələsi bir məsələ kimi dünya mətbuatında, müxtəlif dairələrdəki mübahisələrdə etiraf edilirdi. Bu isə Azərbaycanda olduğu kimi bütün sovet mətbuatında narazılığa səbəb olmuşdur.
+Çağdaş tarixdən bəhs edərkən, yabançı süngüləri ilə məmləkət hüdudlarından bayıra atılan milli Azərbaycan emiqrasiyasının beynəlxalq aləmdəki siyasi və ideoloji fəaliyyəti üzərində də dayanmaq istərdim. Lakin bu fəaliyyətin ümumi mahiyyəti, məsələ ilə bağlı olanlara bəlli olduğundan bu cəhət üzərində çox durmağa ehtiyac yoxdur. Ancaq orasını qeyd etməliyəm ki, bu fəaliyyət sayəsində Azərbaycan davası beynəlxalq miqyasda tanıdıldı və Azərbaycan məsələsi bir məsələ kimi dünya mətbuatında, müxtəlif dairələrdəki mübahisələrdə etiraf edilirdi. Bu isə Azərbaycanda olduğu kimi bütün sovet mətbuatında narazılığa səbəb olmuşdur.
 
 Azərbaycan tarixinin bu mərhələsini daha yaxşı izləmək üçün zəruri olan bir cəhəti aydınlaşdıraq:
 Tarixin əsl materialını təşkil edən yeni Azərbaycan nəsli nə vəziyyətdədir?

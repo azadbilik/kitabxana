@@ -520,7 +520,7 @@ Bu mifik, əsatiri, əfsanəvi xüsusiyyətləriylə bir sırada Oğuz xanın re
 
 Əsasında yazan Rəşidəddin kimi ciddi alim Oğuz xanın do-ğulmasını, dövrünü, yaşını mif şəklində təqdim etsə də, ondan konkret tarixi şəxsiyyət kimi danışır və yürüşlərini real tarixi hadisələr kimi qələmə alır.
 
-Rəvayətlərdə Oğuz xan Nuhun oğlu Cəfəsin nəslindəndir. (A. Bakıxanov «Külüstann-İrəm»də Orta əsr tarixçilərinin əsərlərinə əsaslanaraq Cəfəsin oğullarının adlarını cəkir: Türk, Xəzər, Rus, Kəməri, Səqlib, Çin və 6.)
+Rəvayətlərdə Oğuz xan Nuhun oğlu Cəfəsin nəslindəndir. (A. Bakıxanov «Külüstann-İrəm»də Orta əsr tarixçilərinin əsərlərinə əsaslanaraq Cəfəsin oğullarının adlarını çəkir: Türk, Xəzər, Rus, Kəməri, Səqlib, Çin və 6.)
 
 XV əsrdə Qaraqoyunlu hökmdarları öz nəsillərinin Oğuz xanın kiçik oğlu Dəniz — alpdan törəndiklərini söyləyirdilər.
 

@@ -102,7 +102,7 @@ Gəmiçi Qoca ətrafını ot basmış cığırla kəndin ucqarındakı evinə do
 
 O, düz bir həftə idi ki, evə gəlmirdi, binəyə köçənləri o taya, meşəyə, yaylağa hazırlaşanları isə bəri üzə, kəndə keçirirdi. Aldığı haqdan, pendirdən. çörəkdən yeyib, oralarda dolanırdı. Hərdənbir də uşaqlar ona balıq gətirirdilər. Əgər srağagün Güləsər onun yanına gəlməsəydi, bəlkə heç bu gün də evə qayıtmayacaqdı. Gəmiçi Qoca həm də heç olmasa, bir-iki gün dincəlməli idi. Axı bu gün-sabah el yaylağa qalxacaqdı. Meşədən köçüb gələn binələrin, qoyun sürülərınin, mal-qaranın sayı-hesabı olmayacaqdı. Onların çoxunu Qoca kişi öz gəmisində bəri üzə keçirməli idi.
 
-Kəndin girəcəyində başını qaldırıb ətrafa baxdı. Güləsər taxılın içində pencər yığan qızlardan aralanıb atasına doğru gəlirdi. O, çit donunun ətəyini belinə sancmışdı. Ayaqları yalın idi. Yemlik yeməkdən əlləri və dodaqları bir az qaralıb, şabalıdı rəngə düşmüşdü. Çöllərin küləyi qızın yanağını cızmışdı. Dodaqları da qaysaqlanan kimi olmuşdu. Onun ətəyi dolu idi. Əlindəki bıçaq və dırnaqları nəm torpağa bulaşmışdı. Kişi qızını gorəndə sevindi. Ayaq saxladı. Güləsər bərabərinə çatanda gulümsündü:
+Kəndin girəcəyində başını qaldırıb ətrafa baxdı. Güləsər taxılın içində pencər yığan qızlardan aralanıb atasına doğru gəlirdi. O, çit donunun ətəyini belinə sancmışdı. Ayaqları yalın idi. Yemlik yeməkdən əlləri və dodaqları bir az qaralıb, şabalıdı rəngə düşmüşdü. Çöllərin küləyi qızın yanağını cızmışdı. Dodaqları da qaysaqlanan kimi olmuşdu. Onun ətəyi dolu idi. Əlindəki bıçaq və dırnaqları nəm torpağa bulaşmışdı. Kişi qızını görəndə sevindi. Ayaq saxladı. Güləsər bərabərinə çatanda gülümsündü:
 
 – Burda nə gəzirsən, a xalası göyçək?
 
@@ -150,7 +150,7 @@ Qoca kişi toz-torpaq basmış boyunduruğa və təkərləri əyilən arabaya ba
 
 – Bəlkə, dağa köçdük.
 
-Kişi oğlunun şini düşmüş təkərlə oynamasını əbəs zəhmət hesab etsə də, bir şey demədi. Arabanın cağları çürümüşdü. Təkərlərin əyrisi çatlayıb aralanmışdı. Deyəsən, ox da qacıyıb əyilmişdi. Belə bir arabanı sazlamaqdansa, təzəsini bağlamaq daha asan olardı. Bir də axı bu əziyyət nəyə lazımdır? Onlar ki, dağa köçən deyildilər.
+Kişi oğlunun şini düşmüş təkərlə oynamasını əbəs zəhmət hesab etsə də, bir şey demədi. Arabanın çağları çürümüşdü. Təkərlərin əyrisi çatlayıb aralanmışdı. Deyəsən, ox da qacıyıb əyilmişdi. Belə bir arabanı sazlamaqdansa, təzəsini bağlamaq daha asan olardı. Bir də axı bu əziyyət nəyə lazımdır? Onlar ki, dağa köçən deyildilər.
 
 Kişi çiynindəki kəndiri həyətə atdı. İslanmış corablarını talvarın üstünə tulladı. Çarıqlarını qızına verdi.
 

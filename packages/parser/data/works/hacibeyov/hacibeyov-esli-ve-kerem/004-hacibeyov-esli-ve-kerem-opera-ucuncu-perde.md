@@ -167,7 +167,7 @@ K ə r ə m (yollara sarı)--
 
 Ərzurumdan çıxdımı, üç oldu yolum,
 Mən bu yolun hangısına gedəyim?
-Çagırdım gecə-gündüz mövlamı,
+Çağırdım gecə-gündüz mövlamı,
 Mən bu yolun hankısına gedəyim?
 
 (M u s i q i)

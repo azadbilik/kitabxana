@@ -285,7 +285,7 @@ Xudayar. Çərçizadə?
 
 Xudayar (soyuq). Əyləşin.
 
-Çərçizadə. Eşq olsun nəçib insanlara. İndi məni yəqin tanıdız?
+Çərçizadə. Eşq olsun nəcib insanlara. İndi məni yəqin tanıdız?
 
 Xudayar. Yavaş-yavaş.
 

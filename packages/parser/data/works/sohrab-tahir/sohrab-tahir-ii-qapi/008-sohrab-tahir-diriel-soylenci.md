@@ -120,7 +120,7 @@ Turər, Düzər Daşqıranı dağıtdı.
 
 Yarağını atıb qaçdı çoxusu,
 Batmanqılınc Turərdəndi qorxusu,
-Səpələndi derd bir yana qurqusu,
+Səpələndi dörd bir yana qurqusu,
 Turər, Düzər Daşqıranı dağıtdı.
 
 Dağlar qardı, yollar buzdu büsbütün,

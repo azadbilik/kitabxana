@@ -43,7 +43,7 @@ Qayalar qədim insanın evi-eşiyi, qalası idi, odu-ocağı idi. Qayalar həm d
 
 Danışan Qobustan qayaları — Həm də oxuyan qayalardır. Qayalardan biri əskidən bəri el arasında Qaval-daş adlanır. Qaval-daş bəlkə də dünyada ən qədim zərb alətidir. Qaval daş neçə min il bundan əvvəl burada səslənmiş konsertin sədalarını bizim dövrümüzə gətirib çıxarmışdır. Neçə min il bundan qabaqkı ilk rəqs tamaşası da burada, qaval daşın zərbləri altında olmuşdur. İnsanlar əl-ələ verib yallı getmişlər.
 
-Qədim insanda gözəllik hissi, sənət eşqi də elə bu vaxtlar oyanmışdır. Hay verən, oxuyan qayaları dinlədikçə, torpaqda cücərən otlara, yabanı çiçəklərə baxdıqca qədim əcdadımızın qəlbində özünün də hələ tam anlamadığı, dərk edə bilmədiyi duyğular baş qaldırmışdır. O qəlb titrəyişlərini rəsmlərlə ifadə etməyə çalışmışdır.
+Qədim insanda gözəllik hissi, sənət eşqi də elə bu vaxtlar oyanmışdır. Hay verən, oxuyan qayaları dinlədikcə, torpaqda cücərən otlara, yabanı çiçəklərə baxdıqca qədim əcdadımızın qəlbində özünün də hələ tam anlamadığı, dərk edə bilmədiyi duyğular baş qaldırmışdır. O qəlb titrəyişlərini rəsmlərlə ifadə etməyə çalışmışdır.
 
 Qobustan qaya rəsmləri. Atlı və piyada, oxlu, nizəli ovçular. Keçilər, öküzlər, atlar, şaxbudaq buynuzlu marallar, ceyranlar, şirlər. Oraqlı biçinçi. Qurban kəsmə mərasimi. İki çarxlı araba. Dəvə karvanları. Balıqlar. Təknəsinin baş tərəfində günəş təsvir olunmuş avarlı qayıqçılar. Çiyni kamanlı qadınlar, Öküz döyüşü. Keçi döyüşü. Qadınların qaçırılması. Şirin canavarı və maralı tə'qib etməsi.
 

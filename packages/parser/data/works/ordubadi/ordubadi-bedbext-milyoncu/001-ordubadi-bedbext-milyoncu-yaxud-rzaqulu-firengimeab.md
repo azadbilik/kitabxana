@@ -158,7 +158,7 @@ Müsəlmansan ağaya versən təam,
 Təam olmasa küfrsən, vəssəlam!
 Axunda əgər gəlsə çayüçilov,
 Olur şövqilə millətə pişrov.
-Evində əgər görsə boş sufrəni,
+Evində əgər görsə boş süfrəni,
 Yəqin eylə islam bilməz sani.
 Edər xəttini gündə dörd yol xəzab
 Olur gündə on siğədən kamiyab.

@@ -19,7 +19,7 @@ Rayonun girəcəyində yeganə benzin doldurma stansiyasına çatanda şər qara
 
 – Yox, qayıdan baş dolduraram.
 
-Nəzər qapını açıb qoltuqağaclarını böyründən gördüyü və köşkə sarı getdi. «Yunis. Yunis Bayramov.» Oğlanın o həyasız sifəti də, gözləri də yadındaydı. Min il sonra, hətta o dünyada da görsəydi, tanıyardı. Başını girdə pencərədən içəri uzatdı. İşıqda oğlunun üzü aydın görünürdü. Bay səni, «O deyil, Yunis deyil.»- fikir sarsıtdı onu, üşüdü kişi..
+Nəzər qapını açıb qoltuqağaclarını böyründən gördüyü və köşkə sarı getdi. «Yunis. Yunis Bayramov.» Oğlanın o həyasız sifəti də, gözləri də yadındaydı. Min il sonra, hətta o dünyada da görsəydi, tanıyardı. Başını girdə pəncərədən içəri uzatdı. İşıqda oğlunun üzü aydın görünürdü. Bay səni, «O deyil, Yunis deyil.»- fikir sarsıtdı onu, üşüdü kişi..
 
 – Salam, ay bala..
 

@@ -23,7 +23,7 @@ Bir özüm nəğməli söz verin mənə,
 Alın nəyim varsa, dinən deyiləm.
 
 Bu ana yurdumun hər qarışında
-Çanlı tarixi var çansız daşın da.
+Canlı tarixi var çansız daşın da.
 Mən də daşlaşaram el yaddaşında,
 Əriyib torpağa dönən deyiləm.
 

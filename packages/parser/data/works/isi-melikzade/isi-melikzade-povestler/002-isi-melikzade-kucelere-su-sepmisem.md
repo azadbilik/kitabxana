@@ -123,7 +123,7 @@ Bir səhər Əziz yatağından qalxmadı, axşamdan pəncərənin sürahisinə q
 
 Bəhmənə teleqram vurdular. Əmisinin dəfnindən bir gün sonra kəndə gəldi. Alnını sütuna söykəyib hönkür-hönkür ağladı. Onu güclə kiritdilər. Bəhmənin kənddə çox qalmağına razı olmadılar. “Dərslərindən qalma, – dedilər. – Sənin yaxşı oxumağın hər şeydən vacibdir”.
 
-Bəhmən Bakıya dönəndən sonra məktublarının sayı çoxaldı. Üç gündən bir təsəlli dolu kağızı gəldi. Sonra özü də gəldi, qış tətilinə. Bəhmən bir az arıqlamışdı, amma ağarmışdı, yaxşılaşmışdı. Elə bil boyu da qalxmışdı. Hərəkəti, danışığı temkinli idi. Təhər-töhrü də dəyişmişdi: cığa ayırıb saçını yana darayırdı. Qoluna dördkünc saat bağlamışdı. Tüklü, qara paltosu dizindən yuxarı idi. Anası tez-tez qürrə ilə deyirdi ki, Bəhmən heç kəndçiyə oxşamır, elə bil şəhərdə doğulub böyüyüb.
+Bəhmən Bakıya dönəndən sonra məktublarının sayı çoxaldı. Üç gündən bir təsəlli dolu kağızı gəldi. Sonra özü də gəldi, qış tətilinə. Bəhmən bir az arıqlamışdı, amma ağarmışdı, yaxşılaşmışdı. Elə bil boyu da qalxmışdı. Hərəkəti, danışığı təmkinli idi. Təhər-töhrü də dəyişmişdi: cığa ayırıb saçını yana darayırdı. Qoluna dördkünc saat bağlamışdı. Tüklü, qara paltosu dizindən yuxarı idi. Anası tez-tez qürrə ilə deyirdi ki, Bəhmən heç kəndçiyə oxşamır, elə bil şəhərdə doğulub böyüyüb.
 
 Onun gəlişinə hamıdan çox Xəlil sevinirdi. Çalışırdı ki, evdəkilər atasının ölümünü yada salıb Bəhmənin qanını qaraltmasınlar... Bir gün əmisi oğlunun şərəfinə yaxşı süfrə açdırdı. Gizlicə bir şüşə araq da aldı. Özü kabab çəkdi. Təkcə qonşusu Tağını çağırdı. İstəmirdi başqaları bu məclisdən xəbər tutsunlar, yoxsa onu qınayardılar: “Atasının öldüyü iki ay deyil, eyş-işrətə qurşanıb”.
 

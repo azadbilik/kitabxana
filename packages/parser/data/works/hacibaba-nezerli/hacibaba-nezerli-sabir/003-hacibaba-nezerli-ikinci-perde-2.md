@@ -601,7 +601,7 @@ Yorğunam, Qumru! Otur sən, başımı sənin dizlərinə qoyub, yorğunluğumu 
 
 Poçtalyon (daxil olur). Mirzə, buyurunuz sizə məktub var. (Verib gedir.)
 
-Sabir (məktubu açıb oxuyur). «Möhtərəm Sabir! Sizin «Molla Nəsrəddin» jurnalının son nömrəsində «Bakı fəhlələrinə» sərlovhəli şe’rinizi oxuyub çox bəyəndim. Sənə tutduğun yolda müvəffəqiyyətlər dilərik. Yəqin ki, siz bizi tanıyırsınız. Bir dəfə sizin yanınızda olmuşuq. Dostlarınız Aslan və Setraq. Biz Bakı fəhlələrinin salamını sənə yetiririk. Hörmət və ehtiram». (Sabir məktubu oxuduqca siması dəyişilir və ruhlanır.) Yox, Qumru, yox, ağlamıram. Mən ölmək istəmirəm, mən yaşayacağam.
+Sabir (məktubu açıb oxuyur). «Möhtərəm Sabir! Sizin «Molla Nəsrəddin» jurnalının son nömrəsində «Bakı fəhlələrinə» sərlövhəli şe’rinizi oxuyub çox bəyəndim. Sənə tutduğun yolda müvəffəqiyyətlər dilərik. Yəqin ki, siz bizi tanıyırsınız. Bir dəfə sizin yanınızda olmuşuq. Dostlarınız Aslan və Setraq. Biz Bakı fəhlələrinin salamını sənə yetiririk. Hörmət və ehtiram». (Sabir məktubu oxuduqca siması dəyişilir və ruhlanır.) Yox, Qumru, yox, ağlamıram. Mən ölmək istəmirəm, mən yaşayacağam.
 
 Qumru (sevinclə). Dadaş! (Onu qucaqlayır.)
 

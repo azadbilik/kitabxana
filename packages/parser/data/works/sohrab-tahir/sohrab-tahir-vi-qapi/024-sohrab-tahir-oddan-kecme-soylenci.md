@@ -82,7 +82,7 @@ Ata əkər, oğul biçər deyiblər.
 ...Söz tanıyan, yol göstərən, yön tapan,
 Hər bir sözdə, hər baxışda düyüncə.
 Bilicilər, ağsaqqallar yığıldı,
-Hər bir sozdə, hər baxışda düyünçə.
+Hər bir sözdə, hər baxışda düyünçə.
 
 Hərə bir ad, hərə bir söz soruşdu,
 Bu yol ilə şah işinə qarışdı,
@@ -324,7 +324,7 @@ Alçalmağın ölçüsü var, yeri var.
 
 Çapdı, çapdı, gözdən itdi, yox oldu,
 Şah yatmışdı, sanki birdən ayıldı,
-Bunu görüb çox urəklər bayıldı,
+Bunu görüb çox ürəklər bayıldı,
 Alçalmağın ölçüsü var, yeri var.
 
 Niyə belə iş tutmusan Üstüağ,
@@ -679,11 +679,11 @@ Dedi: – Çıx get, bir də gözə görunmə.
 Yazıq kimdir, yanan, yoxsa yandıran?
 
 Könlü yandı, həm də nəsə duydu o,
-Gənc Qaraşı bunça yazıq saydı o,
+Gənc Qaraşı bunca yazıq saydı o,
 Necə olsa, Üstüağla soydu o,
 Yazıq kimdir, yanan, yoxsa yandıran?
 
-Qarbaş dönüb şaha yalan soylədi,
+Qarbaş dönüb şaha yalan söylədi,
 Şahlığında ona uğur dilədi,
 Heç bilmədi niyə elə elədi.
 Yazıq kimdir, yanan, yoxsa yandıran?
@@ -692,7 +692,7 @@ Yazıq kimdir, yanan, yoxsa yandıran?
 
 Şah Qaraşı ölmüş bilib inandı,
 Ürək gizli incəliyi duyandır.
-Nədən isə sançdı bərkdən ürəyi,
+Nədən isə sancdı bərkdən ürəyi,
 Ürək gizli incəliyi duyandır.
 
 Öncə susdu donub qaldı yerində,
@@ -787,7 +787,7 @@ Tanrıların öyüd yeri ocaqdır.
 
 Tanrı, bizim könlümüzdə qalginən,
 Doğru yola bizi yola salginən.
-Qancıllardan öcü, güçü alginən.
+Qancıllardan öcü, gücü alginən.
 Tanrıların öyüd yeri ocaqdır.
 
 ***

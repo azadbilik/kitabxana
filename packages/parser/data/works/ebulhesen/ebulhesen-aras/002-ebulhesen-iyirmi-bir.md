@@ -210,7 +210,7 @@ Cəco Sadayın qoluna girdi. Səsini alçaldıb o yan-bu yana baxdı, dedi:
 
 – Gəlin biz bir iş edək. Qüdrət barışmaq istəyir. Sizi gəlin barışdıraq.
 
-Cəco Əmsanı birinci dəfə görürmüş kibi idi. O, əli formasının qayışında, gözü yürüməkdə olduqları küçənin daşında olaraq dinləyirdi. O, boy və addımilə yoldaşlarilə barabardı. Özü isə həmişəki kibi ondan bir-iki addım geri idi. O Əmsanın yumru omuzlarına, sonra getdikcə bədəninin hər tərəfinə baxır, bu hər yerdə adı deyilən və nufuzu olan qızın, qız olduğuna inanmaq istəməyirdi. O, hər belə fikrə getdiyi vaxtlarda – komsomollara «mən də allaha inanmayıram» dediyini unudur, ürəyində «sənə şükür olsun allah, belə də qız olurmu» deyirdi.
+Cəco Əmsanı birinci dəfə görürmüş kibi idi. O, əli formasının qayışında, gözü yürüməkdə olduqları küçənin daşında olaraq dinləyirdi. O, boy və addımilə yoldaşlarilə barabardı. Özü isə həmişəki kibi ondan bir-iki addım geri idi. O Əmsanın yumru omuzlarına, sonra getdikcə bədəninin hər tərəfinə baxır, bu hər yerdə adı deyilən və nüfuzu olan qızın, qız olduğuna inanmaq istəməyirdi. O, hər belə fikrə getdiyi vaxtlarda – komsomollara «mən də allaha inanmayıram» dediyini unudur, ürəyində «sənə şükür olsun allah, belə də qız olurmu» deyirdi.
 
 – Qüdrət yaman peşiman olub.... O birilər də ondan bədtər.
 

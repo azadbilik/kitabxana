@@ -67,7 +67,7 @@ status: DRAFT
 
 **Pir baba**. Nə üçün getmirlər? Ürək elmə-zada baxmaz. Səni bəyzadələr istəyirdilər. Bəs nə üçün getmədin?
 
-**Yasəmən**. Çünki Əlimərdanı sevirdim. Biz müsəlmança oxumuşuq. Onlar kimi elmimiz yoxdur. (*Qəmər daxil olur.*) Qızım, gəl otur, çayın soyuyur.
+**Yasəmən**. Çünki Əlimərdanı sevirdim. Biz müsəlmanca oxumuşuq. Onlar kimi elmimiz yoxdur. (*Qəmər daxil olur.*) Qızım, gəl otur, çayın soyuyur.
 
 **Qəmər** (*çay içərkən*). Baba, indi tap görüm, bu çiçəkləri nə edəcəyəm?
 
@@ -247,7 +247,7 @@ status: DRAFT
 
 **Şəmsi bəy**. Çinkiz, mən elə fikir edirdim ki, atalarımızın ədavəti biz övladlarına keçməyəcəkdir, çünki hər iki tərəf bir-birlərindən intiqamını almış. Mən əmim İlyas bəyin və başqa qohumlarımın qanını səndən iddia etmirəm. Fəqət, indi görürəm ki, siz başqa fikrə düşmüsünüz, bismillah, mən meydandan qaçan oğlan deyiləm.
 
-**Çinkiz**. Hə, indi biqeyrət Şahbaz bəyin oğlu Şəmsi bəy özünü bürüzə verdi.
+**Çinkiz**. Hə, indi biqeyrət Şahbaz bəyin oğlu Şəmsi bəy özünü büruzə verdi.
 
 **Şəmsi bəy**. Quldurbaşı Əlimərdanın oğlu Çinkiz də öz gədalığını göstərdi.
 

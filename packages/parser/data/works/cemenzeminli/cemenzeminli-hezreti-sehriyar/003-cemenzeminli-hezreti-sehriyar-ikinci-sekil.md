@@ -56,7 +56,7 @@ Ha-ha-ha! Sonra, sən Fransızcayı mükəmməl də bilsən, mövqe alamazsan, �
 
 **Süleyman Salehbəy** (sevinərək). Pək eyi, bən hazıram (Hava qaralır. Naum əfəndi durub elektrik lampaları yandırır, yerində oturur).
 
-**Nauməfəndi**. Şimdi, əfəndim, məsələ böylədir. Qəzetləri təqib edirsən. Məsələnin zahirindən başqa bir də iç tərəfi var. Kürdüstan üsyanında ingilis barmağı görükür. Şimdilik məqsəd kurd istiqlalı deyil. Mosul neftini ələ gətirməkdir. Üsyan müvəffəqiyyət qazanarsa, ingilis himayəsində bir kürd dövləti də meydana çıxa bilər. Təbii, Kamal üsyanı çapuq söndürməyə çalışacaq. Lakin yolların fənalığı nəzərə alınarsa, hər halda hadisə bir aydan az davam etməyəcək. Şunları söyləməkdə məqsədim var.
+**Nauməfəndi**. Şimdi, əfəndim, məsələ böylədir. Qəzetləri təqib edirsən. Məsələnin zahirindən başqa bir də iç tərəfi var. Kürdüstan üsyanında ingilis barmağı görükür. Şimdilik məqsəd kürd istiqlalı deyil. Mosul neftini ələ gətirməkdir. Üsyan müvəffəqiyyət qazanarsa, ingilis himayəsində bir kürd dövləti də meydana çıxa bilər. Təbii, Kamal üsyanı çapuq söndürməyə çalışacaq. Lakin yolların fənalığı nəzərə alınarsa, hər halda hadisə bir aydan az davam etməyəcək. Şunları söyləməkdə məqsədim var.
 
 **Süleyman Salehbəy**. Naum əfəndi, müqəddiməndən bir kambinezon olduğunu duyuram.
 
@@ -108,7 +108,7 @@ Bir dəqiqə qaib etsək, iş pozular.
 
 **Nauməfəndi**. İşimizi pozmaz ki?
 
-**Süleyman Salehbəy**. Para versən, gözəl çalışar... Bir də Xəndan əfəndi var – sərsəri bir şairdir. Onun da maddi ehtiyacı böyükdür, para versək, məmnuniyyətlə çalışar. Türkiyyədən kusüb gələnlərdəndir.
+**Süleyman Salehbəy**. Para versən, gözəl çalışar... Bir də Xəndan əfəndi var – sərsəri bir şairdir. Onun da maddi ehtiyacı böyükdür, para versək, məmnuniyyətlə çalışar. Türkiyyədən küsüb gələnlərdəndir.
 
 Məbus olmaq istəmişsə, intixab etməmişlər.
 
@@ -189,7 +189,7 @@ Qastonde - Mustaz. İki gün sonra. İki gün sonra kral Beyrutdan çıxacaq. Bu
 
 **Nauməfəndi**. Hər halda sən yeniyetmə mətbuatçı deyilsən. Təcrübən çoxdur, səni öyrətmək olmaz.
 
-Qastonde - Mustaz. Əmin ola bilərsən. Əfkari-ümumiyyə lazımınça tənvir olunacaq...
+Qastonde - Mustaz. Əmin ola bilərsən. Əfkari-ümumiyyə lazımınca tənvir olunacaq...
 
 **Nauməfəndi**. Nə zənn edirsən, bir-iki məqalə buraxsaq, neçə olar? Məsələn, “Fransanın Kürdüstanda mənafeyi”... Bilirsən, Suriyaya qonşuluq hesabilə... Məqalələri siyasətcə əsaslandırmağı özün gözəlcə bilirsən...
 

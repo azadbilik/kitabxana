@@ -31,7 +31,7 @@ Silvana. E-e-e... Bir neçə ildi!.. Əzizim, siz quşların səsinə qulaq ası
 
 Dayı. O tərəfdə nədi ki?
 
-Silvana. O tərəfdə bizim teatrın damı görünür... Bu tərəfə baxın, bu tərəfə!.. Quşlara qülaq asın!.. Yarpaqların pıçıltısına fikir verin!.. *(Gözlərini yumur.)*
+Silvana. O tərəfdə bizim teatrın damı görünür... Bu tərəfə baxın, bu tərəfə!.. Quşlara qulaq asın!.. Yarpaqların pıçıltısına fikir verin!.. *(Gözlərini yumur.)*
 
 *(Pauza.)*
 

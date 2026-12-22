@@ -21,7 +21,7 @@ Toğrulun əlində olan məmləkətləri bölüşmək, xüsusən Azərbaycan mə
 
 Bu müqavilə olduqca müvəffəqiyyətli bir surətdə həyata keçdi. Arslan şah qızını Məlik Adilin oğluna verməklə aralıqda olan sərhəd ixtilafını tamamilə həll və təsviyə etdi.
 
-Şəxsən xəlifənin özü Suriya ilə Musil arasında olan ixtilafın həllində ciddi iştirak etdi. Çünki o, Bağdadın burnunun ucunda başlanmış bu ixtilafı öz nüfuzu üçün ən qorxulu bir hadisə edirdi. Toğrul məmləkəti ətrafında çevrilən bu macəra Fəxrəddini rahatsız edirdi. Həmədan yenə də ecnəbi casuslarının yuvasına çevrilmişdi. Toğrul hələlik ki, paytaxta qayıtmamışdı. O özünün bir daha paytaxta buraxılacağına inanmırdı, çünki azərbaycanlılar hökumət təbəddülatı yaratmaq və vəliəhdi hökmdar elan etmək hazırlığını aparırdılar. Bu vəziyyəti nəzərə alaraq Fəxrəddin Nizamiyə göndərdiyi məktubunda yazırdı:
+Şəxsən xəlifənin özü Suriya ilə Musil arasında olan ixtilafın həllində ciddi iştirak etdi. Çünki o, Bağdadın burnunun ucunda başlanmış bu ixtilafı öz nüfuzu üçün ən qorxulu bir hadisə edirdi. Toğrul məmləkəti ətrafında çevrilən bu macəra Fəxrəddini rahatsız edirdi. Həmədan yenə də əcnəbi casuslarının yuvasına çevrilmişdi. Toğrul hələlik ki, paytaxta qayıtmamışdı. O özünün bir daha paytaxta buraxılacağına inanmırdı, çünki azərbaycanlılar hökumət təbəddülatı yaratmaq və vəliəhdi hökmdar elan etmək hazırlığını aparırdılar. Bu vəziyyəti nəzərə alaraq Fəxrəddin Nizamiyə göndərdiyi məktubunda yazırdı:
 
 “Möhtərəm dostum! Biz azərbaycanlılar əldə etdiyimiz son qələbə nəticəsində, Bağdad və Rey məsələsini həll edilmiş bir məsələ kimi zənn etməliyik.
 
@@ -210,7 +210,7 @@ Baharın ilk sultanı qızıl taxtının üzərinə cülus etdiyi zaman, bənöv
 
 Süsən gülü ağzını açaraq bahar sultanına yazdığı şeirlərini oxumağa başladı. Sünbüllər isə səhər ruzigarının tərənnümləri altında saçlarını dalına tökub rəqs etməyə həvəslənirdi.
 
-Serv ağacı yaz paltarını geydiyi və əlini əlinin üstündə qoyub bahar sultanının qarşısında qamətini çəkib durduğu zaman, qönçələr də gülüstan məclisinin saqiləri kimi piyalələri doldurmağa, yasəmənlər isə saçlarını üzünə töküb sərxoşluğa başlayırdı.
+Sərv ağacı yaz paltarını geydiyi və əlini əlinin üstündə qoyub bahar sultanının qarşısında qamətini çəkib durduğu zaman, qönçələr də gülüstan məclisinin saqiləri kimi piyalələri doldurmağa, yasəmənlər isə saçlarını üzünə töküb sərxoşluğa başlayırdı.
 
 Lalələrin ağzından “İçin! Nuş olsun!” səsləri eşidildiyi zaman, nərgiz gülü də özündə dərin bir xumarlıq hiss edərək başını süsənbərinin çiyninə söykəmişdi.
 

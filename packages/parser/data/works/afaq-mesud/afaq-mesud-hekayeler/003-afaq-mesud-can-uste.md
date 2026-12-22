@@ -337,7 +337,7 @@ Səidə niyəsə daha ağlamırdı, ağappaq bənizi ilə otaqları gəzib dola�
 
 Məsciddən maafa gələnəcən, mən çarpayının yaxınlığındakı kətildə oturub qocanın dəqiqəbədəqiqə dəyişən, qanı çəkildikcə məsumlaşıb gözəlləşən üzünü müşahidə elədim… evdən çıxarılmaqdan ötrü, bələyə bükülən tək, yorğanına büküldükcə, gəncləşib məsumlaşan bu sirli qocanın bu dünyadan, ömrünün ən gözəl çağında, heç nə eləməyə macal tapmamış nakam vaxtında köçən bakirə oğlan cildinə düşməsindən çaşıb qaldım.
 
-Əmioğlu bütün axşamı televizorla üzbəüzdəki kresloda, sonra yuxulu halda yaxındakı divana köçürülüb orda yatan yeniyetməni oyadıb, Səidə ilə bir həyətə endilər və orda qocanı məsçidə, yumağa aparan təcili yardım maşının ardınca baxdılar.
+Əmioğlu bütün axşamı televizorla üzbəüzdəki kresloda, sonra yuxulu halda yaxındakı divana köçürülüb orda yatan yeniyetməni oyadıb, Səidə ilə bir həyətə endilər və orda qocanı məscidə, yumağa aparan təcili yardım maşının ardınca baxdılar.
 
 Mənsə, bu sirli «oğlan» barədə yazdığım romanı tamamlamaqdan ötrü icazəsini Səidədən aldığım qovluqları evə aparmaq üçün üst-üstə yığıb, səliqə ilə iplə sarıdım…
 

@@ -118,7 +118,7 @@ Babaşın gözləri bərəldi:
 
 – Ə, bacıoğlu, belə dilin varsa, dilçəyin də var yəni?
 
-Kəramət daha bir söz demədən kupedən çıxdı. Bir azdan bələdci qadınla qayıtdı. Babaş ona ağzını açmağa macal vermədi:
+Kəramət daha bir söz demədən kupedən çıxdı. Bir azdan bələdçi qadınla qayıtdı. Babaş ona ağzını açmağa macal vermədi:
 
 – Bacım, anam, bir xahişim var. Bu kişinin, – o Seyfəlini göstərdi, – yerini dəyiş bizim kupeyə. Xahiş eləyirik. Bu uşaq da keçər onun yerinə.
 

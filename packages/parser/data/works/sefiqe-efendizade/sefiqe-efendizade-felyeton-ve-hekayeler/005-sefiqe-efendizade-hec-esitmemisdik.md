@@ -25,7 +25,7 @@ Cəvahir xanım qayınanasına:
 
 – Xeyr! Novruz bayramı deyil, Mövlud bayramıdır.
 
-– Mövlüd bayramı nədir? Saçımız ağarmışdır, biz Mövlud bayramını heç eşitməmişdik. Aman Allah! Bu cavanlarımızın çıxartmadıqları nə qaldı.
+– Mövlud bayramı nədir? Saçımız ağarmışdır, biz Mövlud bayramını heç eşitməmişdik. Aman Allah! Bu cavanlarımızın çıxartmadıqları nə qaldı.
 
 – Mövlud bayramı rəbiül-əvvəlin on ikinci günüdür ki, üç yüz milyon müsəlmanın peyğəmbəri, Həqq-təalanın həbibi Həzrəti-Məhəmməd əleyhissəlamın anadan olan günüdür. Çox heyif ki, saçınız ağarmışdır da, siz din gətirən peyğəmbərinizin mövludunu tanımamışsınız.
 

@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Xəbər çıxdı ki, Osmanlıda qanuni əsasi verildi. Əlbəttə, heç kəs inanmadı.
 
-Tanışlarımdan birisi deyir ki, “Tərəqqi”ni alıb, gördüm ki, başdan “Osmanlıda qanuni əsasi” yazılıbdır. Deyir: mən heç oxumadım. Elə bildim ki, bu ünvanda bir kitab elanıdır. Amma sonra gördüm, xeyr, kitab elanı deyilmiş, bəlkə əsli qanunı əsasi elani idi.
+Tanışlarımdan birisi deyir ki, “Tərəqqi”ni alıb, gördüm ki, başdan “Osmanlıda qanuni əsasi” yazılıbdır. Deyir: mən heç oxumadım. Elə bildim ki, bu ünvanda bir kitab elanıdır. Amma sonra gördüm, xeyr, kitab elanı deyilmiş, bəlkə əsli qanuni əsasi elani idi.
 
 Bu xəbər Osmanlının düşmənlərinə artıq təsir etmədi. Onlar güldülər və özlərini arxayın etdilər ki, bu bir boş sözdür ki, bu gün yazıb, sabah deyəcəklər ki, balam, yalan imiş, elə şey yoxdur.
 

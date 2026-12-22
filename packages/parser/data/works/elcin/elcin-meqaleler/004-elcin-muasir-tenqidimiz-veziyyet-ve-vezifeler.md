@@ -45,7 +45,7 @@ Yox, deyə bilmərik, çünki S.Vurğun bu sözləri yazdığı dövrdə – 40-
 
 Bu gün böyük ədəbiyyat uğrunda mübarizə ehtirası Azərbaycan ədəbi tənqidini səciyyələndirə bilmir. Ona görə ki, bu mübarizədə vətəndaşlıq pafosu, sənət vurğunluğu çatışmır. Halbuki belə bir pafos, belə bir vurğunluq sovet ədəbi tənqidinin, o cümlədən, Azərbaycan ədəbi tənqidinin qiymətli ənənələrin-dəndir: 20-30-cu illər Azərbaycan ədəbi tənqidini – Mustafa Quliyev, Əli Nazim, Hənəfi Zeynallı, Məmməd Arif, Mehdi Hüseyn, Mikayıl Rəfili və bir çox digər tənqidçilərin dövri mətbuatda dərc olunan məqalələrini xatırlasaq, bir sıra ifrat cəhətlərlə bərabər, bu mübarizə ənənələrinin nə dərəcədə qabarıq olduğunu əyani şəkildə görərik.
 
-Müasir Azərbaycan ədəbi tənqidi nə üçün bu ənənələrə sadiq qalmamışdır? – sualının cavabı hər şeydən əvvəl tənqiddəki durğunluqda, bu durğunluğa şərait yaradan dövri mətbuatın, ilk novbədə isə Azərbaycan Yazıçılar İttifaqı orqanlarının passiv fəaliyyətində axtarılmalıdır.
+Müasir Azərbaycan ədəbi tənqidi nə üçün bu ənənələrə sadiq qalmamışdır? – sualının cavabı hər şeydən əvvəl tənqiddəki durğunluqda, bu durğunluğa şərait yaradan dövri mətbuatın, ilk növbədə isə Azərbaycan Yazıçılar İttifaqı orqanlarının passiv fəaliyyətində axtarılmalıdır.
 
 Bizcə, Y.Surkov çox sərrast deyir: «Polemika aparmağa meyli olmayan tənqidçi tənqidçi yox... Çexovun professoru Serebryakovdu». Təəssüf ki, hazırda Azərbaycan ədəbi tənqidində «professor Serebryakov» əhvali-ruhiyyəsi ümumsovet ədəbi tənqidinə nisbətən özünü daha artıq büruzə verməkdədir və aydın məsələdir, nə qədər ki, belə bir ovqat aradan qaldırılmayıb, tənqiddən bədii prosesə hərtərəfli və nüfuzlu müdaxilə etmək tələbimiz ödənilməmiş qalacaqdır.
 
@@ -89,7 +89,7 @@ Biz hələ 50-ci illərdə, 60-cı illərin əvvəllərində M.Arifin «Azərbay
 
 Resenziya ədəbi tənqidin mübariz, aktiv janrlarından biridir və son illərdə biz M.Arifin, M.Cəfərin, C.Cəfərovun, Ə.Ağayevin, K.Talıbzadənin, Y.Seyidovun, B. Nəbiyevin, Y.Qarayevin, T.Mütəllimovun, Ş.Salmanovun və digər müəlliflərin bu janrın yaxşı nümunələrini yaratmalarının şahidi olmuşuq. Lakin yenə də məsələ burasındadır ki, əvvəla, bu tipli resenziyalar annotasiya xarakteri daşıyan, tərifnamələrdən ibarət «resenziyaların» keyfiyyət mənfiliyi və kəmiyyət çoxluğu içərisində şam işığı kimi əriyib görünməz olur, digər tərəfdən isə bütün bu tipli yazılar bizim ədəbi tənqiddə yaranmış vəziyyətin nəticəsində ümumiləşdirilmiş, problematik məqalələr boşluğunu doldurmaq iddiasındadır, başqa sözlə desək, problematik məqalələrin, verilən hökmləri yüksək nəzəri səviyyədə əsaslandıran məqalələrin azlığı hesabındadır.
 
-Bu axırıncı məsələ – verilən hökmlərin havadan asılı qalması, əsaslandırılmaması müasir ədəbi tənqidimizin ən naqis cəhətlərindən biridir: filan əsər yaxşı əsərdir, filan əsər isə pis, lakin «NƏ ÜÇÜN?» sualının cavabı açıq qalır. Bu mənada A.Əfəndiyevin «Azərbaycan» jurnalının 1971-ci il 4-cü nomrəsində çap olunmuş «İnsan və sənət» məqaləsi səciyyəvi nümunədir.
+Bu axırıncı məsələ – verilən hökmlərin havadan asılı qalması, əsaslandırılmaması müasir ədəbi tənqidimizin ən naqis cəhətlərindən biridir: filan əsər yaxşı əsərdir, filan əsər isə pis, lakin «NƏ ÜÇÜN?» sualının cavabı açıq qalır. Bu mənada A.Əfəndiyevin «Azərbaycan» jurnalının 1971-ci il 4-cü nömrəsində çap olunmuş «İnsan və sənət» məqaləsi səciyyəvi nümunədir.
 
 Tənqidçi müasir Azərbaycan ədəbiyyatı ilə əlaqədar bir sıra hökmlər verir, müxtəlif əsərləri müxtəlif cür qiymətləndirir, lakin onun nə üçün məhz bu və ya digər qənaətə gəlməsinin səbəbləri aydın olmur. Məsələn, məqalədə şair F.Qocanın şerlərindən bol sitatlar gətirilir və müəllif bu şerləri qəti surətdə inkar edir. Biz onunla mübahisə etmək istəyirik, çünki bir sıra şerlər barədə başqa fikirdəyik. Mübahisə etmək istəyirik, lakin... mübahisə edə bilmirik: mübahisə etməli fikir və mülahizələr, izahlar yoxdur, yalnız quru hökmlər var.
 
@@ -177,7 +177,7 @@ Azərbaycan ədəbiyyatında «miyanə, qeyri-bitkin, sönük, bəzən də ideya
 
 Məhz belə bir vəziyyətin nəticəsidir ki, jurnal bəzən qeyri-bədii, primitiv, bugünkü oxucunun tələblərinə cavab vermək iqtidarında olmayan «əsərləri» nəinki pisləyir, əksinə, onları tərifləyib sabun köpüyü kimi şişirdir.
 
-Misal üçün, jurnal əvvəlcə C.Bərgüşadın roman janrının elementar tələblərinə cavab verməyən, son dərəcə zəif və qeyri-bədii «Boz atın belində» romanını bir neçə nomrəsində çap edir, sonra da öz səhifələrində həmin roman haqqında difiramba oxuyur. Nəticədə də «roman» müəllifi öz qələminin «qadirliyinə» inanır (başqa cür ola da bilməz!) və bu dəfə böyük Azərbaycan sərkərdəsi Babəkin həyatından bəhs edən roman yazmağa başlayır. Bu yeni romandan çap edilmiş hissələr isə göstərir ki, o da tarixi roman janrına parodiyadan başqa bir şey deyildir.
+Misal üçün, jurnal əvvəlcə C.Bərgüşadın roman janrının elementar tələblərinə cavab verməyən, son dərəcə zəif və qeyri-bədii «Boz atın belində» romanını bir neçə nömrəsində çap edir, sonra da öz səhifələrində həmin roman haqqında difiramba oxuyur. Nəticədə də «roman» müəllifi öz qələminin «qadirliyinə» inanır (başqa cür ola da bilməz!) və bu dəfə böyük Azərbaycan sərkərdəsi Babəkin həyatından bəhs edən roman yazmağa başlayır. Bu yeni romandan çap edilmiş hissələr isə göstərir ki, o da tarixi roman janrına parodiyadan başqa bir şey deyildir.
 
 «Boz atın belində» yazısı və bu yazı ilə əlaqədar çap olumnuş tərifnamələr ədəbi ictimaiyyətimizdə kəskin tənqidə məruz qaldı...
 
@@ -269,7 +269,7 @@ Burada bir cəhəti qeyd etmək lazımdır ki, yaxşı əsər və pis əsər kim
 
 Zəif əsərlər çap etdirmiş yazıçıların keçmiş xidmətlərinin «müdafiəsinə» gəlincə isə, görünür, burada tənqid məfhumunun ayrılmaz tərkib hissəsi – adicə tənqidçi cəsarəti lazımdır. Doğrudur, Süleyman Rüstəmin dediyi kimi, «sözdə obyektiv və cəsarətli tənqidə tərəfdar çıxan şəxslərin özləri tənqidə dözmür, bundan narazı qalırlar. Tənqidçi bu və ya digər əsərin nöqsanlarını göstərdikdə bəzi müəlliflər bunu özlərinə qarşı şəxsi qərəzlik kimi qarşılayırlar. Bu cür müəlliflər belə hesab edirlər ki, onlar öz əsərləri haqqında nə fikirləşirlərsə, tənqidçi də eyni ilə o fikirdə olmalıdır».
 
-Orası da dogrudur ki, bu müəlliflər əksərən «xidməti» olan müəlliflərdir, lakin təkrar edirik, bütün bunlar vətəndaş tənqidçi cəsarətinə bənddir ki, yox olub aradan götürülsün. Bu cür «müdafiələr» tənqidin qarşısını alan çətinlik deyildir, əksinə, tənqidin özünün zəifliyinin, dişsizliyinin nəticəsidir.
+Orası da doğrudur ki, bu müəlliflər əksərən «xidməti» olan müəlliflərdir, lakin təkrar edirik, bütün bunlar vətəndaş tənqidçi cəsarətinə bənddir ki, yox olub aradan götürülsün. Bu cür «müdafiələr» tənqidin qarşısını alan çətinlik deyildir, əksinə, tənqidin özünün zəifliyinin, dişsizliyinin nəticəsidir.
 
 Bizim yazıçılarla əlaqədar işlətdiyimiz «xidmət» sözü əslində ikili xarakter daşıyır: bir var «bədii xidmət» – günün estetik tələblərinə cavab verən, yüksək ideya-bədii səviyyəli əsərlər yazmaq, bir də var «ictimai xidmət» – ədəbiyyat, ümumiyyətlə, mədəniyyət sahəsində bacarıqlı bir təşkilatçı kimi çalışmaq.
 

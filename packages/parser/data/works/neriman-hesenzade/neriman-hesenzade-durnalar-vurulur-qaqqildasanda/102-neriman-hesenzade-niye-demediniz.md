@@ -40,7 +40,7 @@ həmişə günəşli açılmır səhər.
 Şirin nəğmələri oxuyan bir dil
 acı həqiqətlər söyləyə bilər.
 
-Beynimdə, fikrimdə dolaşıb gezən
+Beynimdə, fikrimdə dolaşıb gəzən
 oda da bələdəm, üşütməyə də.
 Tərif eşitdiyin insandan bəzən
 hazır ol, yüz təhqir eşitməyə də.

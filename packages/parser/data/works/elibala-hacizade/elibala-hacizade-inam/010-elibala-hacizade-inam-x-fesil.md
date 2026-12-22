@@ -21,7 +21,7 @@ Bəhruz axşam nə qədər pis yatsa da, tezdən durdu. Çay-çörəyini iştahs
 
 Bəhruz yataq otağına keçib mışıl-mışıl yatan Toğrulun üzündən öpdü, Xatirə ilə xudahafizləşib qaraja getdi.
 
-Maşını işə salıb yola düşdü. Bir reys daş gətirdi. Boşaldıb qayıdanda yolunu xəstəxananın yanından saldı. Maşını bağın böyründə saxlayıb aşağı duşdü. Darvazaya sarı addımladı. Narıngül qarı əvvəlki yerində oturmuşdu. Qarı onu görən kimi gülümsədi.
+Maşını işə salıb yola düşdü. Bir reys daş gətirdi. Boşaldıb qayıdanda yolunu xəstəxananın yanından saldı. Maşını bağın böyründə saxlayıb aşağı düşdü. Darvazaya sarı addımladı. Narıngül qarı əvvəlki yerində oturmuşdu. Qarı onu görən kimi gülümsədi.
 
 – Salam, ana! Necəsən?
 

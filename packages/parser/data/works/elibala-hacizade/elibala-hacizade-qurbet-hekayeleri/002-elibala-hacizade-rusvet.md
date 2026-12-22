@@ -59,7 +59,7 @@ Cavan müəllif nigarançılıqla redaktorun üzünə baxıb onun şüşə saya�
 
 – Yox, cavan oğlan, biz bunu çap eləyə bilmərik.
 
-– Niyə, ağayi Mənuçehri? Ruşvət, düzü-dünyanı ağzına alıb gedir. Ədəbiyyatın borcudur...
+– Niyə, ağayi Mənuçehri? Rüşvət, düzü-dünyanı ağzına alıb gedir. Ədəbiyyatın borcudur...
 
 – Onu mən də bilirəm. Ancaq bilirsənmi, bir məsələ var ki, bunu mən də buraxsam, senzor buraxmayacaq.
 

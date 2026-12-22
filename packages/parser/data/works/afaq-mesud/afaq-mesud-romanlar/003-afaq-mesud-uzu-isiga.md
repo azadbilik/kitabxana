@@ -728,7 +728,7 @@ Biləyini ehtiyatla anasının əlindən çəkmək istədisə də, anasının so
 
 …Qapı bir də aralandı. Başını çevirmədən, gözünün yanıyla qapıya baxdı.
 
-Heç kəs yox idi. Demək, qızı hələ gəlməmişdi. Qapını olsun ki, otaqların arasıyla vıyıldayan külək tərpətmişdi. Kuləyi bu yiyəsiz evin pəncərəsindən o biri otaqların hansındasa açıq qalan pəncərə, ya nəfəslik içəri buraxmışdı…
+Heç kəs yox idi. Demək, qızı hələ gəlməmişdi. Qapını olsun ki, otaqların arasıyla vıyıldayan külək tərpətmişdi. Küləyi bu yiyəsiz evin pəncərəsindən o biri otaqların hansındasa açıq qalan pəncərə, ya nəfəslik içəri buraxmışdı…
 
 Başını çevirib, yatağın o biri gözünə baxdı.
 Yatağın o biri gözü boş idi.

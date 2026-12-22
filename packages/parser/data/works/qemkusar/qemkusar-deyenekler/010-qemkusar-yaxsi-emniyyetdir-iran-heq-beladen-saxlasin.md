@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Yaxşı əmniyystdir tran, heq beladən saxlasın,
 Qurd qoyunla otlayır bir yerdə itmiaan ilə.
-Bezi yerierdo egərçi öldürürlər bir-birin,
+Bezi yerierdo əgərçi öldürürlər bir-birin,
 Eybi yoxdıır, böyle işlər çox düşer İnsan ile.
 
 - “Molla Nəsraddin", 27 noyabr 1911, N 42

@@ -75,7 +75,7 @@ Metroya minirik. "Nərimanov" stansiyasında dostum heyrətini gizləda bilmir:
 
 Bakı poçtamptının binası, "Moskva" mehmanxanası, M.Əzizbəyov adına Azərbaycan Dövlət Neft və Kimya İnstitutunun təzə korpusu, Lenin prospektindəki təzə evlər... Saymaqla qurtaran deyil. Gör, bir insan ömrü nələr yaratmağa qadirmiş.
 
-76 yaşlı qocaman memarın sinəsində alovlu, coşğun, ehtiraslı bir ürək döyünür. Bu ürəyin hərarəti hələ neçə-neçə gözəl, əzəmətli binaların, abidələrin layihəsinə çevriləcək. Mikayıl Hüseynovun yetişdirmələrinin sörağını ölkəmizin hər tərəfindən eşidirik. O, gənc memarların inkişafına müəllim qayğısı göstərir.
+76 yaşlı qocaman memarın sinəsində alovlu, coşğun, ehtiraslı bir ürək döyünür. Bu ürəyin hərarəti hələ neçə-neçə gözəl, əzəmətli binaların, abidələrin layihəsinə çevriləcək. Mikayıl Hüseynovun yetişdirmələrinin sorağını ölkəmizin hər tərəfindən eşidirik. O, gənc memarların inkişafına müəllim qayğısı göstərir.
 
 Mikayıl Hüseynov otuz ildir ki, Azərbaycan SSR Elmlər Akademiyasının Memarlıq və İncəsənət İnstitutuna rəhbərlik edir. Bu görkəmli sənətkar Varşava, London, Havana, Paris, Varna, Madrid, Mexiko və başqa yerlərdə keçirilən beynəlxalq memarlıq konqreslərində iştirak etmişdir.
 

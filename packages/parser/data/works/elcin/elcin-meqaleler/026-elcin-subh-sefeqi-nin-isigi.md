@@ -129,31 +129,31 @@ Cavid bəlkə bu İntibah novellasını rus dilində oxuyub? Bəlkə həmin nove
 
 Mən fikirləşirəm: bəlkə Cavid heç o novellanı oxumayıb?
 
-İntibah mədəniyyəti folklorun havası ilə nəfəs alıb, folklorun gözləri ilə görüb və xeyir ilə şərin mübarizəsində folklorun mövqeyi ilə öz movqeyini müəyyənləşdirib. Bu xüsusiyyət intibah dövrü İtaliya novellalarında özünü qabarıq şəkildə göstərmədədir. Həmin novellanın tədqiqatçısı mərhum E.Yeqarman yazır: «İtaliya novellası ozünün yüz illik inkişafı boyu mövzu və obrazlarını folklordan, həm keçmişdə, həm də cari dövrdə yaranan folklordan gotürmüşdür və daha çox kütləvi olan mövzu və obrazların variasiyalarını yaratmaqdan yorulmamışdır» .
+İntibah mədəniyyəti folklorun havası ilə nəfəs alıb, folklorun gözləri ilə görüb və xeyir ilə şərin mübarizəsində folklorun mövqeyi ilə öz mövqeyini müəyyənləşdirib. Bu xüsusiyyət intibah dövrü İtaliya novellalarında özünü qabarıq şəkildə göstərmədədir. Həmin novellanın tədqiqatçısı mərhum E.Yeqarman yazır: «İtaliya novellası özünün yüz illik inkişafı boyu mövzu və obrazlarını folklordan, həm keçmişdə, həm də cari dövrdə yaranan folklordan gotürmüşdür və daha çox kütləvi olan mövzu və obrazların variasiyalarını yaratmaqdan yorulmamışdır» .
 
 Folklorşünaslıqda isə müxtəlif süjetlərin bir xalqdan o biri xalqa keçmə hadisəsi yaxşı məlumdur və belə bir maraqlı (həm də əlamətdar!) hadisə bir sıra hipotezalarla, nəzəriyyələrlə izah edilir.
 
 Vilhelm və Yakov Qrimm qardaşları gözəl nagıllarını yazmaqla bərabər, nəzəriyyə ilə də məşgul oldular və yer üzünün bütün xalqlarını, əslində, eyni mənşəli hesab etdilər, mifoloji nəzəriyyə yaratdılar. Onların həmyerlisi T.Benfey iqtibas nəzəriyyəsini irəli sürdü və bütün süjetlərin ilkinci Vətəni Hindistanı hesab etdi.
 
-Bəşəriyyət min-min kilometrlərlə uzaq məsafələrdə yaşayan xalqların oxşar süjetlər şəklində meydana çıxmış eyni təfəkkür tərzini, eyni dünya gorümünü, eyni bədii-estetik zovqünü izah etməyə çalışırdı, anlamağa, başa düşməyə çalışırdı.
+Bəşəriyyət min-min kilometrlərlə uzaq məsafələrdə yaşayan xalqların oxşar süjetlər şəklində meydana çıxmış eyni təfəkkür tərzini, eyni dünya gorümünü, eyni bədii-estetik zövqünü izah etməyə çalışırdı, anlamağa, başa düşməyə çalışırdı.
 
-Antropoloji nəzəriyyə meydana çıxdı və bu nəzəriyyə bir-biri ilə əlaqəsi olmayan xalqların folklorundakı oxşar süjetləri həmin xalqların sosial-ictimai inkişaf mərhələləri arasındakı yaxınlıqla, dogmalıqla yozdu (akad. V.M.Jirmunski sovet ədəbiyyatşünaslığında bu nəzəriyyənin yeni məzmununun təhlilini vermiş və marksist estetikanın işləyib hazırladıgı tarixi-mənəvi, tarixi-tipoloji və tarixi-genetik cəhətləri əsas gotürmüşdü).
+Antropoloji nəzəriyyə meydana çıxdı və bu nəzəriyyə bir-biri ilə əlaqəsi olmayan xalqların folklorundakı oxşar süjetləri həmin xalqların sosial-ictimai inkişaf mərhələləri arasındakı yaxınlıqla, dogmalıqla yozdu (akad. V.M.Jirmunski sovet ədəbiyyatşünaslığında bu nəzəriyyənin yeni məzmununun təhlilini vermiş və marksist estetikanın işləyib hazırladığı tarixi-mənəvi, tarixi-tipoloji və tarixi-genetik cəhətləri əsas götürmüşdü).
 
 Lakin mən, necə deyərlər, fikirlərin cilovunu çəkirəm. Dogrudan da, bu ekskurslar nə üçündür? Axı, Azərbaycan folklorunda belə bir süjet yoxdur! Hər halda, mən nə dastanlarımızda, nə də nağıl və məsəllərimizdə belə bir motivə rast gəlməmişəm...
 
 Cavid Ciraldinin novellası ilə tanış idi.
 
-Cavid də bir ədəbi mənbə kimi Avropa İntibahı novellalarından istifadə edən bütün boyük dramaturqlar kimi (Şekspir, Şiller, Lope de Veqa və başqaları), mexaniki yox, yaradıcı yolla getmişdir və İntibah novellası əsasında ozünün orijinal səhnə əsərlərini yaratmışdır.
+Cavid də bir ədəbi mənbə kimi Avropa İntibahı novellalarından istifadə edən bütün boyük dramaturqlar kimi (Şekspir, Şiller, Lope de Veqa və başqaları), mexaniki yox, yaradıcı yolla getmişdir və İntibah novellası əsasında özünün orijinal səhnə əsərlərini yaratmışdır.
 
 Ciraldinin bu novellasında Avropa İntibahının son mərhələsi üçün səciyyəvi olan yuxarıda gostərdiyimiz kəsir cəhətlər «Ekatommiti»dəki digər novellalara nisbətən ozünü daha artıq büruzə verir. Həmin novellada Ciraldi təsvir olunan hadisənin bədii-estetik təsir gücünü zəiflədən bir neçə uzun-uzadı eklektik monoloqlar söyləyir və bu zaman canlılıq, təbiilik arxa plana çəkilir, didaktika ozünü büruzə verir.
 
 «Ana»da isə belə bir müstəqimlik yoxdur, müəllif nağıl etmir, gostərir: personajlar mühakimə yürütməyi oxucunun – tamaşaçının ixtiyarına verir, özləri isə hərəkətdədir. Nə Səlma, nə də digər surətlər bütün əsər boyu bircə dəfə də olsun Ana məfhumunun böyüklüyündən, müqəddəsliyindən söz açmırlar, yalnız bircə yerdə Murad ozünü saxlaya bilməyib: «Aman! Ah, nə qadınsan!»
 
-– deyir, lakin biz şahidi olduğumuz hadisəyə gorə Səlmanın timsalında ana məfhumunun zənginliyi ilə əyani şəkildə qarşılaşır, bunu əyani səkildə hiss edir, duyur və bu boyüklüyə ehtiram bəsləyirik. Novellada Liviyanın oglu Şpione ilə qatil yüngül əxlaqlı bir qadın üstündə dalaşırlar və müəllif bu hadisəni bir cümlə ilə söyləyir. «Ana»da isə tamam yeni – Qanpolad – İsmət – Orxan xətti var və bu xətt bir tərəfdən mənəvilik, paklıq nümayiş etdirir və bu, təmizliyə, paklıga çağırırsa, digər tərəfdən əsərin ümumi təsir gücünü artırır və bu məhəbbət xəttinin sonunda ananın faciəsi daha qabarıq gorünür. «Qanpoladsız hər şey gözümdə məhzun» deyən İsmət romantik hisslərlə yaşayan bir qızdır, lakin o öz ehtirasları, hərəkəti və düşüncəsi ilə həm də həyatidir və buna gorə də əsərə canlılıq, təbiilik gətirir. Akademik Məmməd Cəfər haqlı olaraq yazır ki, İsmət surətində «real cizgilər qüvvətlidir» və ümumiyyətlə, mən qeyd etmək istəyirəm ki, «Ana»nın ideyası bilavasitə həyatdan gəldiyi üçün, buradakı romantizm nəfəs alan, yaşayan, əgər belə demək mümkünsə, real romantizmdir (L.Q.Belinskinin məşhur – «romantizmin mahiyyəti onun ideya-sındadır» təlimi yada düşür).
+– deyir, lakin biz şahidi olduğumuz hadisəyə gorə Səlmanın timsalında ana məfhumunun zənginliyi ilə əyani şəkildə qarşılaşır, bunu əyani şəkildə hiss edir, duyur və bu boyüklüyə ehtiram bəsləyirik. Novellada Liviyanın oğlu Şpione ilə qatil yüngül əxlaqlı bir qadın üstündə dalaşırlar və müəllif bu hadisəni bir cümlə ilə söyləyir. «Ana»da isə tamam yeni – Qanpolad – İsmət – Orxan xətti var və bu xətt bir tərəfdən mənəvilik, paklıq nümayiş etdirir və bu, təmizliyə, paklıga çağırırsa, digər tərəfdən əsərin ümumi təsir gücünü artırır və bu məhəbbət xəttinin sonunda ananın faciəsi daha qabarıq görünür. «Qanpoladsız hər şey gözümdə məhzun» deyən İsmət romantik hisslərlə yaşayan bir qızdır, lakin o öz ehtirasları, hərəkəti və düşüncəsi ilə həm də həyatidir və buna gorə də əsərə canlılıq, təbiilik gətirir. Akademik Məmməd Cəfər haqlı olaraq yazır ki, İsmət surətində «real cizgilər qüvvətlidir» və ümumiyyətlə, mən qeyd etmək istəyirəm ki, «Ana»nın ideyası bilavasitə həyatdan gəldiyi üçün, buradakı romantizm nəfəs alan, yaşayan, əgər belə demək mümkünsə, real romantizmdir (L.Q.Belinskinin məşhur – «romantizmin mahiyyəti onun ideya-sındadır» təlimi yada düşür).
 
 Lakin biz oz movzumuza qayıdaq.
 
-Ciraldinin novellası ilə Cavidin dramı arasındakı bu cür müxtəlifliklər, yaradıcı əlaqələr çoxdur, lakin ən əsas fərq, bizcə, hər iki əsərin sonlugu ilə bağlıdır. Novellada Liviya qatilin xahişi ilə onu oğulluğa gotürür, hətta oz adını da ona verir və omrünün axırına qədər bu cavanla bir yerdə qalır, əvvəllər tanımadığı qatili öz doğma oğlu kimi sevir və Ciraldi, bütün bunların hamısını informasiya şəklində bizə çatdırır. «Ana»da isə Səlma müqayisəolunmaz dərəcədə canlıdır, onun daxilində gərgin və təzadlı hisslər burulğanı baş qaldırır:
+Ciraldinin novellası ilə Cavidin dramı arasındakı bu cür müxtəlifliklər, yaradıcı əlaqələr çoxdur, lakin ən əsas fərq, bizcə, hər iki əsərin sonlugu ilə bağlıdır. Novellada Liviya qatilin xahişi ilə onu oğulluğa götürür, hətta oz adını da ona verir və ömrünün axırına qədər bu cavanla bir yerdə qalır, əvvəllər tanımadığı qatili öz doğma oğlu kimi sevir və Ciraldi, bütün bunların hamısını informasiya şəklində bizə çatdırır. «Ana»da isə Səlma müqayisəolunmaz dərəcədə canlıdır, onun daxilində gərgin və təzadlı hisslər burulğanı baş qaldırır:
 
 Lakin Səlma anadır və onun oğlunun qatili də oğlu kimi cavan və dəliqanlıdır və bu cavan dəliqanlının da anası var yəqin...
 
@@ -199,7 +199,7 @@ Get, vicdansız! Kəndini qurtar, yaşa!
 
 Ancaq vicdansızları bəslər dünya.
 
-Get gozüm görməsin!
+Get gözüm görməsin!
 
 Uzaqlaş, dəff ol! Nə haqsızlıq etdinsə,
 
@@ -213,4 +213,4 @@ Səlma Muradı öldürməyə qoymadı, Liviyadan fərqli olaraq onu qovdu, Murad
 
 Bəli, Səlma surəti təbiiliyi, həyatiliyi ilə Liviya surətindən seçilir. Başqa nə cür ola bilər? Əlbəttə, belə də olmalıdır. Ciraldinin novellası ilə Cavidin dramı müxtəlif epoxaların, müxtəlif ictimai və bədii-estetik inkişaf mərhələlərinin bəhrəsidir. Burası da yəqin tamam aydındır ki, biz, Səlma surəti Liviya surətindən təbiidir – həyatidir dedikdə, ədəbiyyatda Səlmanın təxminən 400 il əvvəlki sələfini heç vəchlə qiymətdən, gözdən salmaq istəmirik, Söhbət Cavidin İntibah novellasına məhz yaradıcı münasibətindən gedir. Söhbət istedaddan və «sübh şəfəqi»ndən gedir.
 
-...O elə bir «sübh şəfəqi» idi ki, işığı əsrlərin süzgəcindən süzülüb gəlsə də, öz ilkin ehtirası ilə, ilkin şovqü ilə parıldayır. Əsrlər bir-birini əvəz edir, o İşıq isə həmişə İstedadı ozünə çəkir. Çünki onu da İstedad alovlandırıb.
+...O elə bir «sübh şəfəqi» idi ki, işığı əsrlərin süzgəcindən süzülüb gəlsə də, öz ilkin ehtirası ilə, ilkin şövqü ilə parıldayır. Əsrlər bir-birini əvəz edir, o İşıq isə həmişə İstedadı ozünə çəkir. Çünki onu da İstedad alovlandırıb.

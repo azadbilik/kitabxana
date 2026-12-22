@@ -41,7 +41,7 @@ Balacaboy erməni aradan keçib üz- üzə durdu, Uğurlu onu indi görürdü, h
 
 -Tut...!
 
-Uğurlu şəkli alıb bilmədi neynəsin, çaşqınlıq içindəydi, aşağı əyildi ki, balacaboy erməniylə bir boyda olsun. Balacaboy erməni şəklin bir ucundan tutmuşdu, o biri əlindəki bıçagı indi gördü, tiyəsi alaqaranlıqda düz Uğurlunun gözlərinin içinə baxdı. Bıçağın üstünə hardansa işıq düşdü, elə bil, Uğurlunun canında parıldadı. Balacaboy əlindəki bıçaqla şəkili iki yerə böldü, Sumukyan Şaliko olan tərəf də əlində aradan çıxdı... Təzədən sıxlaşdılar, hamısı gülümsəyirdi.
+Uğurlu şəkli alıb bilmədi neynəsin, çaşqınlıq içindəydi, aşağı əyildi ki, balacaboy erməniylə bir boyda olsun. Balacaboy erməni şəklin bir ucundan tutmuşdu, o biri əlindəki bıçağı indi gördü, tiyəsi alaqaranlıqda düz Uğurlunun gözlərinin içinə baxdı. Bıçağın üstünə hardansa işıq düşdü, elə bil, Uğurlunun canında parıldadı. Balacaboy əlindəki bıçaqla şəkili iki yerə böldü, Sumukyan Şaliko olan tərəf də əlində aradan çıxdı... Təzədən sıxlaşdılar, hamısı gülümsəyirdi.
 
 -Türksən sən?
 
@@ -55,7 +55,7 @@ Avtobusu səs-küy bürümüşdü, ermənilər oturacaqlarda iki-iki, üç-üç 
 
 -De ki, musurmanam, türk deyiləm...
 
-Balaca boylu erməni yenə aralarında dayandı, bıcaq əlindəydi, tiyəsi yenə hardansa işıq götürdü, bərq vurdu.
+Balaca boylu erməni yenə aralarında dayandı, bıçaq əlindəydi, tiyəsi yenə hardansa işıq götürdü, bərq vurdu.
 
 -Axı, sənin özün mənə türk düyirsən...
 

@@ -417,7 +417,7 @@ Anamın mənimlə onun arasında tərcümanlıq etməsi safqəlbli bir kəndli q
 
 – Bu nədir? – dedi, – hələ dilmancımız əskikdir. Məgər özünüz bir-birinizin dilini başa düşmürsünüz?
 
-Şərəf xala bu barədə hər nə qədər səy etdisə də, biz açıq danışa bilmədik. Hətta anamın dilmanclığı ilə başladığımız söhbət də kəsildi. Ortada bir sükut hasil oldu. Mən darıxmağa başladım. Söyləməyə bir söz tapmırdım. Çıxılmaz bir vəziyyət içərisində olduğumu görüncə anama söyləyəcək sözlərimi bildirib, ayağa qalxdım. Şərəf xala ilə xudahafizləşib, evdən çıxmaq isterkən o, üzünü Şirinnaza çevirib:
+Şərəf xala bu barədə hər nə qədər səy etdisə də, biz açıq danışa bilmədik. Hətta anamın dilmanclığı ilə başladığımız söhbət də kəsildi. Ortada bir sükut hasil oldu. Mən darıxmağa başladım. Söyləməyə bir söz tapmırdım. Çıxılmaz bir vəziyyət içərisində olduğumu görüncə anama söyləyəcək sözlərimi bildirib, ayağa qalxdım. Şərəf xala ilə xudahafizləşib, evdən çıxmaq istərkən o, üzünü Şirinnaza çevirib:
 
 – Sən də dur get, – dedi, – sonra səni ötürən olmaz. Bu qaranlıq gecədə məni zəhmətə salarsan. Gözüm-başım yaxşı görmür.
 

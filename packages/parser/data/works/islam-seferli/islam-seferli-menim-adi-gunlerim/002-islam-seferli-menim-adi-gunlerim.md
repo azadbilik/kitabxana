@@ -45,7 +45,7 @@ Siz kişi günlərsiniz,
 Əsim mən yarpaq kimi,
 Tökülüm mərdanə mən.
 Dostların ürəyində
-Qoy olum durdanə mən.
+Qoy olum dürdanə mən.
 Siz bəzən hafizəmdə,
 Qarışıq günlərsiniz.
 Bəzən şıltaq, rəhmli,

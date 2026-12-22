@@ -202,7 +202,7 @@ Fatma sevindi:
 
 – Yaxşı olmaz.
 
-– Daha da yaxşı, görərlər ki, sən gəlininə sovqat getirmisən.
+– Daha da yaxşı, görərlər ki, sən gəlininə sovqat gətirmisən.
 
 – Sovqatı qonaq evindən çıxartmaq layiqdirmi?
 
@@ -228,7 +228,7 @@ Sadıq güldü. Fatmanı aldatdığını danışdı. Səttarzadə Fatmaya dedi:
 
 – Adət odur ki, pis ilə yaxşını seçəsən. Bunu adət eləsən, aldanmazsan. Allahdan gizli deyil, sizdən nə gizlədim. Uşaqlar bunu bizdən yaxşı seçir. Can deyib, can eşitdiklərini görürəm, deyirəm təki biz də bu zaman dünyaya gələydik.
 
-Səttarzadənin sözlərindən Fatma açılışan kimi oldu. Yerində sərbəst oturmağa, etrafa arxayın baxmağa başladı. Hətta əvvəl çəkindiyi "yad kişinin" yanında ağız açıb çörək yedi, çay içdi.
+Səttarzadənin sözlərindən Fatma açılışan kimi oldu. Yerində sərbəst oturmağa, ətrafa arxayın baxmağa başladı. Hətta əvvəl çəkindiyi "yad kişinin" yanında ağız açıb çörək yedi, çay içdi.
 
 Sadıq Rübabəyə eşitdirdi:
 

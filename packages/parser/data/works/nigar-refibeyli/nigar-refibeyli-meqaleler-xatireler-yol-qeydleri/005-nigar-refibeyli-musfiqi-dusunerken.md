@@ -35,7 +35,7 @@ Başqadır gərdişin, başqadır yerin.
 Gözlərdən, doğrudur, bu gün nihansan,
 Bunun nə eybi var, könüldür yerin...
 
-Müşfiq dostlarını, yoldaşlarını çox severdi. O, bizim analarımızı çox severdi. Erkən anasız qalmış şair ana məhəbbətinə böyük ehtiyac hiss edirdi.
+Müşfiq dostlarını, yoldaşlarını çox sevərdi. O, bizim analarımızı çox sevərdi. Erkən anasız qalmış şair ana məhəbbətinə böyük ehtiyac hiss edirdi.
 
 Pirşağıda bağ qonşusu idik. Axşamları hamımız ay işığında qumların üstə yığışar, söhbət edər, şeir oxuyardıq. Müşfiqin şeir çeşməsi bitmək-tükənmək bilməzdi. Füzulini, Tofiq Fikrəti, Sabiri əzbər oxuyardı. Adını belə eşitmədiyimiz şairlərdən söz açardı, şeirlərini əzbər deyərdi.
 

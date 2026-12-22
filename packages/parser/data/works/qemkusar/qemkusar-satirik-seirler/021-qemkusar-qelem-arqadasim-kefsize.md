@@ -12,13 +12,13 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Q%C9%99l%C9%99m%20arqada%C5%9F%C4%B1m%20Kefsiz%C9%99
 status: DRAFT
 ---
-Gəlesən, dilbir edib xəlqə mətəl yazmıyalım,
+Gələsən, dilbir edib xəlqə mətəl yazmıyalım,
 Tapalım kandimize başqa əməl, yazmıyalım.
 Atalım, boşluyalını, şerü qəzəl yazmıyalım,
 Hər kəsin öz ürəyi, hər nece istər etsin,
 Nəyİ xoşlarsa onun qoy dalısınca getsin.
 
-Senlə mən ne edə bİHik bu qədər məxluqə,
+Sənlə mən ne edə bİHik bu qədər məxluqə,
 Ya sözü ciddi yazaq, ya çevirek şuxluqə,
 Hey çalış, hey çabala, baxma vara, yoxluqə,
 Yazasan, yazmıyasan, bir kəsə təsir elemez,
@@ -54,10 +54,10 @@ Dalımızca o qədər qarğış olub ah oldu,
 İrəvanda bir igid indi çıxıb meydanə,
 “Molla Nəsrəddin” i qoymur ki, gedə İrəvanə.
 
-Hansı məclisdə düşür bİzləri bednam eliyir,
+Hansı məclisdə düşür bİzləri bədnam eliyir,
 Jumala, kəndimizə nifrətin elam eliyir,
 İrəvan ehli ona çox böyük ıkram eliyir,
-Çünki qatildi, qoçaqdı, lotudu, şohrətİ var,
+Çünki qatildi, qoçaqdı, lotudu, şöhrəti var,
 İrəvanda bu cür əşxasların hörməti var,
 
 - “Molla Nəsrəddin", 5 aprel 1913, N 11

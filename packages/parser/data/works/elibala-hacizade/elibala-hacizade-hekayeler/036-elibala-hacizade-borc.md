@@ -255,7 +255,7 @@ Dovqa... Bu onun ən çox sevdiyi xörək idi.
 
 ### IV
 
-Neçə muddətdi fikirləşirdim ki, qoy oxuyum qurtarım, əlim qazanca çatsın. Anam da məndən dünyada könlü nə istəyir tələb etsin. Onda elə şad olaram ki... Lap qoy tapılmayan şey olsun. Axtarım, əlləşim, axırı tapım. Onu sevindirim. Təki onu sevindirim. Amma indi gör anam məndən nə istəyirdi. Dovğa.
+Neçə müddətdi fikirləşirdim ki, qoy oxuyum qurtarım, əlim qazanca çatsın. Anam da məndən dünyada könlü nə istəyir tələb etsin. Onda elə şad olaram ki... Lap qoy tapılmayan şey olsun. Axtarım, əlləşim, axırı tapım. Onu sevindirim. Təki onu sevindirim. Amma indi gör anam məndən nə istəyirdi. Dovğa.
 
 Mən indi qəribə bir vəziyyətdə idim. Ayırd eləyə bilmirdim ki, sevinirəm, ya kədərliyəm.
 

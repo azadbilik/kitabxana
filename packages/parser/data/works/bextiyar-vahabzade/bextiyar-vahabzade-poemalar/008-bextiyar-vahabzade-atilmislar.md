@@ -1225,7 +1225,7 @@ Susdu...
 
 Boğazında düyüldü qəhər,
 Saxladı özünü ana birtəhər.
-– Bəs hara gedirsən herdən axşamlar?
+– Bəs hara gedirsən hərdən axşamlar?
 – Körpələr evinə.
 – Orda kimin var?
 – Ora dayaq yerim, ümid yerimdir.

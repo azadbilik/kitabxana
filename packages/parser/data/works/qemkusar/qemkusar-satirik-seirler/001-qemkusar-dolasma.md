@@ -26,7 +26,7 @@ Məxluqi bu qədr eyləmə risva, həzər eylə,
 Bəsdİr bu qədər vaizü bəy, xanə dolaşma.
 Sən də əlsan bəy, yeyəsən müft-müsəlləm,
 Rəhm eyləməzsən rəncbərə, dehqanə, dolaşma.
-Xanlar kımi hergah olasan sahibİ-dövlət,
+Xanlar kımi hərgah olasan sahibİ-dövlət,
 Məğrun olusan, sərvəti-səmanə, dolaşma.
 Millət özü halvasını çaldı ağalarm,
 Sən ban çək əl, şah ilə sultane dolaşma.

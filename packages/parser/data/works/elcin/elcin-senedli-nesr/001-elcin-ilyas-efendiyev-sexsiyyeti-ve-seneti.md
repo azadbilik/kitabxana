@@ -414,7 +414,7 @@ Mən «Körpüsalanlar»a qarşı həmin qaragüruh hücumunun təfərrüatına 
 
 Maraqlananlar isə, o dövrün mətbuatına baxa bilərlər və mən özüm də vaxtilə ədəbiyyatımız üçün bu prinsipial məsələ ilə bağlı ətraflı yazmışam. (Ədəbi tənqid və xarakter məsələsi, ADU-nun elmi əsərləri, Dil və ədəbiyyat seriyası, 1968, 2; Tənqid və ədəbiyyatımızın problemləri. Bakı, 1981, səh. 174 – 189.)
 
-Yuxarıda dediyim ədəbi tənqiddəki həmin «dönüş mərhələsi»nin prinsipial xarakterini göstərən cəhətlərdən biri bu idi ki, Məmməd Arif (Keçən ilin nəsri haqqında qeydlər. «Ədəbiyyat və incəsənət» qəzeti, 25 mart 1961), Məmməd Cəfər (Həyatın romantikası. Bakı, 1968, səh.149) və başqaları kimi nüfuzlu qələm sahibləri «Körpüsalanlar»a qarşı nadan hücumlara tutarlı çavablar verdilər.
+Yuxarıda dediyim ədəbi tənqiddəki həmin «dönüş mərhələsi»nin prinsipial xarakterini göstərən cəhətlərdən biri bu idi ki, Məmməd Arif (Keçən ilin nəsri haqqında qeydlər. «Ədəbiyyat və incəsənət» qəzeti, 25 mart 1961), Məmməd Cəfər (Həyatın romantikası. Bakı, 1968, səh.149) və başqaları kimi nüfuzlu qələm sahibləri «Körpüsalanlar»a qarşı nadan hücumlara tutarlı cavablar verdilər.
 
 Yalnız bir misal gətirmək istəyirəm: Cəfər Cəfərov Azərbaycan yazıçılarının IV qurultayında «Ədəbi tənqid haqqında» söylədiyi məruzəsində, bu tənqidçiyə xas olan bir açıqlıqla deyirdi: «Körpüsalanlar» povesti ilə əlaqədar olaraq özünü göstərən avamlıqlara yol verilməməli, vaxtilə Mustafa Quliyevin dediyi «müsəlman tənqidinin» qalıqları ilə mübarizə edilməlidir». (Əsərləri. İki cilddə, 2-ci cild, Bakı, 1968, səh. 388-389.)
 

@@ -253,7 +253,7 @@ Sürücü güldü:
 
 – Oho, bravo, siyor autista, bravo.
 
-– Azərbaycanda uşaqları çox sevirlər. Onlar bizim var-dövləti-mizdi. Bilirsən var-dövlət nedi? Hardan biləsən, ay yazıq... Brilyant, necə?! Brilyant bilirsən? Hə, bax ondandı.
+– Azərbaycanda uşaqları çox sevirlər. Onlar bizim var-dövləti-mizdi. Bilirsən var-dövlət nədi? Hardan biləsən, ay yazıq... Brilyant, necə?! Brilyant bilirsən? Hə, bax ondandı.
 
 Covanni sürücünün dediklərinin hamısını başa düşməsə də, təxmini mənasını anladı. O da həmsöhbətinə nə isə demək istədi. Fikrini ifadə etməyə rusca münasib söz tapa bilmədi. Kol üstündəki gödəkçəsinin cibindən italyanca-rusca danışıq kitabçasını götürüb vərəqlədi.
 
@@ -445,7 +445,7 @@ O gündən bəri qolbaq həmişə qolumda olurdu. Gecə yatanda da çıxartmırd
 
 Çarpayımda uzanıb ha fikirləşirdimsə, təsəlli üçün qarşıda bir işıq ucu görmürdüm. Mən ilk, bəlkə də son səadətimi itirmişdim. İndi dərk edirdim ki, insan üçün səadətini tapmaq olduqca çətin, itirmək isə çox asan imiş... Həyat elə dəyişmişdi ki, insanlar bir növ laqeydləşmişdilər, hərə öz hayına qalmışdı. Yadımdadır, davadan qabaq səs çıxanda ki, filankəs ölüb, kənd əhli bir-birinə dəyirdi. Hamı matəm saxlayırdı, buna fövqəladə bir hadisə kimi baxırdılar. İndi deyəndə ki, filankəs öldü, heç kəs təəccüb eləmir. Ölümə adi bir şey kimi baxır. Ölüm sözü camaatın çox işlətdiyi sözlərdən biri olub.
 
-Cavanşironun ölümündən sonra atam mənim sarsıldığımı, gündən-günə əridiyimi görüncə çalışırdı ki, evə tez-tez gəlsin. O mənə əvvəlkindən daha mehriban olmuşdu. Anam hamilə oldugumu ona demişdi, atam bunun üstünü vurmurdu...
+Cavanşironun ölümündən sonra atam mənim sarsıldığımı, gündən-günə əridiyimi görüncə çalışırdı ki, evə tez-tez gəlsin. O mənə əvvəlkindən daha mehriban olmuşdu. Anam hamilə olduğumu ona demişdi, atam bunun üstünü vurmurdu...
 
 ...Avtobus iki yol ayrıcında dayandı. Sərnişinlərdən çoxu düşdü. Covanninin böyründə oturan saqqallı qoca ilə uşaqlı gəlin də düşüb getdi.
 

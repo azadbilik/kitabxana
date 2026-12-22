@@ -98,7 +98,7 @@ Buna mənim telefon nömrəmi kim verib? Adımı kim söyləyib? Axı, tapşırm
 Səhərədək yatağında qıvrıldı. Birdən, başına bir iş gəlsə... Kimdir cavabdeh. Kimin işidir? Gizli abort, həkim — ginekoloq da ilişəcək. Nə baş verib?..»
 – İndi bir az insaflıdırlar. Əşi, yenicə doğulmuş körpənin göbəyini zorla dartıb, yetişmədən qoparır, muştuluq almaqdan ötrü anasına göstərirlər. İnanırsanmı, bundan da neçə uşağın göbəyi fəsad verib, ölmüşdü. Əmişə gətirirlər, üç kərə. E-e-e, Adaş əmi, bu əmişi mən görmüşəm. İlahi, qoyun-ana sürü oradan gəlir, burdan təzəcə doğulmuş quzuları mərəkdən buraxırlar. Yüzlərlə körpə əmlik cumur yüzlərlə qoyunun üstünə. Hər biri öz anasını necə tapır, necə soxulur onun altına, necə əmir! Bircəsi də bu şüursuz heyvanın öz anasını çaşdırmır.
 «...— Qardaşoğlu!
-Abortdan sonra dəhşətli ağrılar başlayıb. Bədən şişib. Ölüm ayağında, onu yenidən götürüblər cərrah taxtına. Demə, İkibananın qarnındakı ekizmiş... Çərrah bilməyib, bir qismini doğrayıb çıxarıb, o biri qalıb içəridə...
+Abortdan sonra dəhşətli ağrılar başlayıb. Bədən şişib. Ölüm ayağında, onu yenidən götürüblər cərrah taxtına. Demə, İkibananın qarnındakı ekizmiş... Cərrah bilməyib, bir qismini doğrayıb çıxarıb, o biri qalıb içəridə...
 – Evin yıxılmasın, kişi!
 – Demə.
 – Yazıq qız.

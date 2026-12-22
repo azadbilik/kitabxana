@@ -42,7 +42,7 @@ Cahandar ağa susdu. Ətrafdakıları sınayıcı nəzərlərlə bir də süzdü
 
 – Arançı qardaş, xoş gördük, oralarda nə var, nə yox?
 
-– Xoş günün olsun. Nə əcəb bizi yada salibsan?
+– Xoş günün olsun. Nə əcəb bizi yada salıbsan?
 
 – Binələrin yanından ötürdüm, yadıma düşdün.
 

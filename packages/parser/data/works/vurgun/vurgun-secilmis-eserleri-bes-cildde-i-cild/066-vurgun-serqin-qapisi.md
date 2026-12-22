@@ -22,7 +22,7 @@ Uzaq yollar gələn yolçular kimi;
 Sakit bir yuxuya getmişdi dəniz,
 Dərin bir məqsədi, fikri var kimi.
 Bənzərdi ən böyük, ən xoş əmələ
-Günün üfuqlərdə alışan rəngi.
+Günün üfüqlərdə alışan rəngi.
 Söylədi: keçmişdən əsər var hələ, -
 Uzaqdan çalınan kəlisa zəngi.
 Ağardı kainat günəş gülərkən

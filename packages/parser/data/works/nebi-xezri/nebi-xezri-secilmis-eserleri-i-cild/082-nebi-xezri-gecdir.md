@@ -35,7 +35,7 @@ Daha yer üzündə sevmək də gecdir!
 var-dövlət umur,
 Sənə var-dövlət də qazanmaq gecdir,
 Şerə, sənətə də cahan göz yumur,
-Şeirlə sərvət də qazanmaq geçdir!
+Şeirlə sərvət də qazanmaq gecdir!
 
 Ürək arzularla
 döyünmək istər,

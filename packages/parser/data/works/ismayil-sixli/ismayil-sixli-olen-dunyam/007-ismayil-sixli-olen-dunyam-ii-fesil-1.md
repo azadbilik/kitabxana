@@ -200,7 +200,7 @@ Elə bu vaxt masanın üstündəki dəstəkli telefon cingildədi. Kəsəmənli 
 
 – Sorğu-suala başlama, bura gəl, bilərsən.
 
-O, astaca dəstəyi yerinə qoydu və hiss etdi ki, barmaqları titrəyir. Qan sağılmış gözləri bir az da qızardı və heç nə görmədi. Çiyni bir-iki defə qalxıb endi. Başı azacıq titrədi. Kişinin halının birdən-birə dəyişdiyini görən Kərəməli dərhal su qabını doldurub Kabı kişiyə verdi. Kişi suyu bir nəfəsə başına çəkəndən sonra azacıq sakitləşdi və özünü ələ almaq üçün yazı masasına dirsəklənərək başını qollarına söykədi.
+O, astaca dəstəyi yerinə qoydu və hiss etdi ki, barmaqları titrəyir. Qan sağılmış gözləri bir az da qızardı və heç nə görmədi. Çiyni bir-iki dəfə qalxıb endi. Başı azacıq titrədi. Kişinin halının birdən-birə dəyişdiyini görən Kərəməli dərhal su qabını doldurub Kabı kişiyə verdi. Kişi suyu bir nəfəsə başına çəkəndən sonra azacıq sakitləşdi və özünü ələ almaq üçün yazı masasına dirsəklənərək başını qollarına söykədi.
 
 Küncdəki iri kəfgirli saat əsəbləri yumşaldan məlahətli səslə astadan danqıldadı. Elə bil bu səs Kəsəmənlinin əsəblərini sakitləşdirdi. O, ayağa durub üst-başını səliqəyə saldı, bir xeyli otaqda gəzindi və əvvəlki təmkini özünə qayıtdı.
 

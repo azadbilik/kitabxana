@@ -81,7 +81,7 @@ Ağa Mir Əsədulla sözlərinin kifayətləndirici olduğunu zənn edərək sor
 
 – Çox gözəlcə əhatə etdim, lakin qəbul kəlməsilə əhatə kəlməsinin arasında olan fərqləri də anlayıram. Madam ki, biz dini mübahisəyə başlamışıq, gəliniz məsələni biri-birinə qarışdırmayaq. Əvvəlcə mən sizə bir sual verməliyəm, – deyərkən, Mir Əsədulla özünü topladı. O, bəhayi təbliğatının avam aldadıcı cümlələrini mənim qarşıma tökmək üçün bütün bacarığını və məlumatını səfərbərliyə almağa başlayıb mənə dedi:
 
-– Mən sizə tövsiyə edirəm, – dedi, – siz Bab və bəhayilik aləmi barəsində uzun və uzadı mütalıə etməlisiniz. Bu iki zatın, yəni Bəhanın, Babın peyğəmbər olmasının sübutu budur ki, onların hər ikisi Məhəmməd peyğəmbər kimi ümmi doğulmuşdur. Yəni mədrəsə və müəllim görmədən alim doğulmuşlar.
+– Mən sizə tövsiyə edirəm, – dedi, – siz Bab və bəhayilik aləmi barəsində uzun və uzadı mütaliə etməlisiniz. Bu iki zatın, yəni Bəhanın, Babın peyğəmbər olmasının sübutu budur ki, onların hər ikisi Məhəmməd peyğəmbər kimi ümmi doğulmuşdur. Yəni mədrəsə və müəllim görmədən alim doğulmuşlar.
 
 Mən:
 

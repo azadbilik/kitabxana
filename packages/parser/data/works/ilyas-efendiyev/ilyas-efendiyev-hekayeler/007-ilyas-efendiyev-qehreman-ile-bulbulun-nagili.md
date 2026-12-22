@@ -58,7 +58,7 @@ Onlar getdikcə bir-birlərinə yaxınlaşıb, nəhayət, qoşalaşdılar. Sonra
 
 ... Bülbül bütün gecəni oğlanın başı üstündəki budaqlar arasında oxudu.
 
-Səhər, üfüqlər bahar şəfəqi ilə alışıb yandığı zaman yoldaşları gəlib qəhrəmanı tapdılar. Onun cansız çöhrəsini halələndirmiş nuru, üzünə düşmüş və hələ də solmamış o gülü görüb, heyrətə gəldilər. Sonra həmin yerdə oğlanı defn edib getdilər.
+Səhər, üfüqlər bahar şəfəqi ilə alışıb yandığı zaman yoldaşları gəlib qəhrəmanı tapdılar. Onun cansız çöhrəsini halələndirmiş nuru, üzünə düşmüş və hələ də solmamış o gülü görüb, heyrətə gəldilər. Sonra həmin yerdə oğlanı dəfn edib getdilər.
 
 Gələn bahar o qərib məzardan yabanı bir qızılgül qalxdı. Bülbül gəlib onun budaqlarında özünə yuva qurdu.
 

@@ -39,7 +39,7 @@ Saqi, dayan, qulağa pıçıldar bahar yeli,
 Şövq ilə səslə bir də bu eşqi-əzabı sən.
 Dünya qopanda qəm qopacaq hər tərəfdə, bil,
 Fövt etmə fürsəti, götürüb çal rübabı sən.
-Gör ki, necə bu çərxi-fələk firlanır hələ,
+Gör ki, necə bu çərxi-fələk fırlanır hələ,
 Yad eylə torpaq olmuş o Əfrasiyabı sən.
 Xacəylə, şeyxlə vuruşur Şəhriyari-şeir,
 Çöndər, varaqla bir də o zəngin kitabı sən.

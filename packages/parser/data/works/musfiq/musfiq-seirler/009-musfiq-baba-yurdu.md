@@ -58,7 +58,7 @@ Rübabəyə zilləmişdi gözünü.
 Artıq burda saxlamadı özünü.
 – A qız, nə var, nəyə həşir salmısan?
 Söylə, yenə kimdən barıt almısan? –
-Deyə Sona daxil oldu icəri,
+Deyə Sona daxil oldu içəri,
 Rübabəni dilləndirdi sözləri.
 – A qız, neylim, sən allah, bir toza bax!
 Dağılmışda nə yazım var, nə qışı

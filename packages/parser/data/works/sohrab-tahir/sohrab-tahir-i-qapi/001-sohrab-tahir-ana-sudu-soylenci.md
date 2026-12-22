@@ -520,7 +520,7 @@ Gücər baxdı, gülümsədi,
 O, gözəldi, acıqlıydı.
 
 Boyu uca, saçı qırxıq,
-Neçə yerdən üzü capıq.
+Neçə yerdən üzü çapıq.
 Ayağında lığdan çarıq,
 O, gözəldi, acıqlıydı.
 

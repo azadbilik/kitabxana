@@ -227,7 +227,7 @@ Təngi piyada polkunun poruçiki Mişel də general Qalafeyevin dəstəsində Qa
 İstədim bir ovuc su içəm çaydan, Qanlıydı axar su, içə bilmədim.
 – ...bacaraydım kaş! — Fətəli yenə də Şərqi oyatmasından söz açdı, köhnə söhbəti təzələməyə çalışdı.
 – Mən də çalışdım oyadam, lakin bir həftə baş ştab binasında dustaq oldum, sobanın yağlı hisini şəraba qarışdırdım. Amma, təəssüf ki, bu şərab kaxet şərabı deyildi! Beləliklə, misralarımı boz kağıza yazdım ki, unutmayım.
-Lermontovun Puşkin haqqındakı şe’rini kim isə çara poçtla göndərmişdi; şe’rin başında «İnqilaba çağırış!» sözləri yazılmışdı. Bu məktub Benkendorfun əlinə keçir, sonra çar oxuyub xeyli qəzəblənir və adəti üzrə vərəqin boyründə yenə fransızca yazır: «Bu misralar cinayətdən də betərdir!» Ancaq bu şe’r artıq bütün şəhərə yayılmışdı.
+Lermontovun Puşkin haqqındakı şe’rini kim isə çara poçtla göndərmişdi; şe’rin başında «İnqilaba çağırış!» sözləri yazılmışdı. Bu məktub Benkendorfun əlinə keçir, sonra çar oxuyub xeyli qəzəblənir və adəti üzrə vərəqin böyründə yenə fransızca yazır: «Bu misralar cinayətdən də betərdir!» Ancaq bu şe’r artıq bütün şəhərə yayılmışdı.
 Və «Quberniya katibi Rayevskinin, Lermontovun Puşkinin ölümünə həsr olunan şe’rlə əlaqədar və şe’rin yayılmasına dair» izahat yazıldı, — adi mə’mur kağızında gör kimlərin adları çəkilir! Və gör kimləri aldatmaq istəyir; uşaq ki, uşaq!.. Qraf Kleynmixelin özünü!! Onun əjdahanı quzuya döndərməkdə mahir olan adamlarını!
 «…mənə vermişdi ki, üzünü köçürəm; hamı Lermontovu böyük iste’dad deyə tə’rifləyir və mən də bu tə’rifləri eşidib daha da fərəhlənir, onun şe’rinin üzünü köçürsünlər deyə başqalarına verirdim…»
 

@@ -105,7 +105,7 @@ Firəngiz xanım. Bu nə deyir?
 
 Əsədulla. Ay qız, mən Fransada-zadda olmuşam bəyəm, nə bilim nə deyir? *(Eynşteynə)* Papaq da alaciyəm sənə bir dənə! Andatra! Başla!
 
-Eynşteyn. *(ruh yuksəkliyi ilə)* Əsədulla məllimin bir sözü... e-e-e... iki yox Bakıda!.. Əhməd bəy*(saatına baxa-baxa)*. Opera...
+Eynşteyn. *(ruh yüksəkliyi ilə)* Əsədulla məllimin bir sözü... e-e-e... iki yox Bakıda!.. Əhməd bəy*(saatına baxa-baxa)*. Opera...
 
 Əsədulla. *(tələsik)* Alə, qaçar birdən. Mənnən keç day! Keç qıza!..
 

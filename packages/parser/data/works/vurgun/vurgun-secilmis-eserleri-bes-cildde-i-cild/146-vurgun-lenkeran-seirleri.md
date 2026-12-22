@@ -50,7 +50,7 @@ Hər qapıda kiçik bir bağ,
 Evcikləri boydan alçaq,
 Fəqət sadə, fəqət təmiz;
 Yorulmayır gözlərimiz
-Ortüyü ağ pəncərədən;
+Örtüyü ağ pəncərədən;
 Çox sevirəm doğrusu mən,
 Bu naxışlı örtüləri.
 Səhərlərin şehli təri
@@ -87,7 +87,7 @@ Bu gün belə durur səndə,
 Generalın məzar daşı,
 O qatilin kinli başı
 Oynamışdı at belində.
-Əyri qilınc sağ əlində
+Əyri qılınc sağ əlində
 Durub kəsdi budaqları...
 Bu çölləri, bu dağları
 Qapladı * bir nalə səsi,

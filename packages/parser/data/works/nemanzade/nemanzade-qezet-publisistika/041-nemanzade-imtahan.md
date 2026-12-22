@@ -83,7 +83,7 @@ Ancaq bu imtahanın bizə göstərdiyi nöqsanları nəzərə alıb hökumətdə
 
 Burası da var ki, bu arzu və tələblərimizi bilməklə bərabər bu gün çəkməkdə olduğumuz müsibət və səfalətləri yüngülləşdirmək, acından ölənlərimizi qurtarmaq, hər şeydən əvvəl hamımıza lazım olan fərzdir.
 
-Əgər yaşamaq istəyirsək, yaşamağa layiq olduğumuzu çüzi hərəkətimizlə də olsa, gözliyəlim. Bugünkü imtahan bizi yenə hərəkətə getirməyəcəkmi?
+Əgər yaşamaq istəyirsək, yaşamağa layiq olduğumuzu cüzi hərəkətimizlə də olsa, gözliyəlim. Bugünkü imtahan bizi yenə hərəkətə getirməyəcəkmi?
 
 Ömər Faiq
 

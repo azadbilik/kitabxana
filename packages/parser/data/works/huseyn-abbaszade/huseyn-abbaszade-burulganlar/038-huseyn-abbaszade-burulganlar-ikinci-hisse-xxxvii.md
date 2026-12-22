@@ -165,7 +165,7 @@ Firuzun bütün vücudu əsirdi, əllərində tutduğu çəliklər də bir-birin
 
 – Siz məndən nə istəyirsiniz?
 
-– Mən nə istediyimi demişəm, bir də təkrar eləyə bilərəm.
+– Mən nə istədiyimi demişəm, bir də təkrar eləyə bilərəm.
 
 – Nə haqla məni sorğu-suala çəkirsiniz? Bu ixtiyarını sizə kim verib?
 

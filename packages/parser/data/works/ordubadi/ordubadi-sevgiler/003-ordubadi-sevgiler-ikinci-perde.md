@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=235376&pno=24'
 status: DRAFT
 ---
-*Bir quyunun kənarında sıra ilə düzülmüş xurma ağaçları görünür. Yüklər biri-birinin üzərinə yığılmışdır. Qafilə camaatı xurma ağaçlarının altında rahatlanır. Karvanın dəvələri uzaqda otlayır. Zəng səsləri gəlir.*
+*Bir quyunun kənarında sıra ilə düzülmüş xurma ağacları görünür. Yüklər biri-birinin üzərinə yığılmışdır. Qafilə camaatı xurma ağaclarının altında rahatlanır. Karvanın dəvələri uzaqda otlayır. Zəng səsləri gəlir.*
 
 *Yusif qolları bağlı bir halda qardaşlarının qarşısına gətirilir.*
 

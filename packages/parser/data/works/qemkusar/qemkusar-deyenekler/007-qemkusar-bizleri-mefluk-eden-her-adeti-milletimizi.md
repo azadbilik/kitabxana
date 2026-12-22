@@ -15,6 +15,6 @@ status: DRAFT
 Bizləri məfluk edən hər adəti-millətimizi
 Əcnəbilər daima teyibü təiin eyləyir.
 Leyk böylə iftizahatın qüsurun qanmayıb,
-Bax, “İşıq”da gör Xsdicə bir ne təhsin eyleyir.
+Bax, “İşıq”da gör Xsdicə bir ne təhsin eyləyir.
 
 - “Molla Nəsrəddin", 5 yiun 1911. N 21

@@ -343,7 +343,7 @@ Düşmənimiz aman istər, bismillah.
 
 Türklər günortaya qədər şəhəri top atəşinə tutub, bombardman etdilər. Küçələr artıq bomboş idi. Yeri-göyü titrədən top gurultusu şəhərin üstündən bir an bölə əskilmirdi, əksinə, get-gedə şiddətlənirdi.
 
-Birinci dünya müharibəsinin dəhşətlərinin canlı şahidi olmuş hadi də Nuru paşa ordusilə bərabər Bakıya gəlir. Musəlman alayında imam idi. Görənlər nəql edirdi ki, hadi əynində çərkəzi çuxa, belində şəmşir, papağının dövrəsində nazik sarğı, yəhərli atın üstündə uzaqdan nəzərə çarpırdı. Bakı fəth edildikdə «Türk nəğməsi» şe'rini azır:
+Birinci dünya müharibəsinin dəhşətlərinin canlı şahidi olmuş hadi də Nuru paşa ordusilə bərabər Bakıya gəlir. Müsəlman alayında imam idi. Görənlər nəql edirdi ki, hadi əynində çərkəzi çuxa, belində şəmşir, papağının dövrəsində nazik sarğı, yəhərli atın üstündə uzaqdan nəzərə çarpırdı. Bakı fəth edildikdə «Türk nəğməsi» şe'rini azır:
 
 Türkün tökülən qanları bihudə gedərmi?
 Diqtətlə düşün, yoxsa bu qan həpsi hədərmi?

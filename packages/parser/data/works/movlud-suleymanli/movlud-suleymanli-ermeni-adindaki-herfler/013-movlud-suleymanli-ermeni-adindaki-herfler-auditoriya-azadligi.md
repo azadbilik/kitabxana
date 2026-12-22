@@ -157,7 +157,7 @@ qələbəsiydi...rus millətinin yox.
 
 Əfqanıstan müharı bəsində isə artıq rus xalqı yox idi, birləşmiş Sovetlər İttifaqının birləşmiş milliyəsimilləti, daha doğrusu, sovet vətəndaşı vardı,
 
-müharibəni də onalar aparırdı ... O biri tərəfdə isə xalq dayanmışdı, Əfqan xalqı . Bu müharibədə də xalq qələbə caldı ...Əfqan xalqı ...Millətlərin
+müharibəni də onalar aparırdı ... O biri tərəfdə isə xalq dayanmışdı, Əfqan xalqı . Bu müharibədə də xalq qələbə çaldı ...Əfqan xalqı ...Millətlərin
 
 müharibəsinə mən devlərin döyüşü deyərdim, canı şüşədə olan devlərin müharibəsi... Xalqsa daha
 

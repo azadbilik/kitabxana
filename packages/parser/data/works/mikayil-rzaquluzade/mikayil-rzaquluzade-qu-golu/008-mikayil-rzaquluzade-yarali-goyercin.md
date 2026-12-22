@@ -103,7 +103,7 @@ Ovçu yuxusu sayıq olar: o, nə qədər yorğun olsa, nə qədər gec yatsa da,
 
 Lakin bu dəfə belə olmadı. Araz sahilində gördüyüm o həzin qürub mənzərəsi və Eldarın yanıqlı nəğməsi ovu tamam yadımdan çıxarmışdı. Səhərə yaxın məni yenicə huş aparmışdı. Bu, yuxu ilə oyaqlıq arasında elə bir hal idi ki, həqiqət, xəyal və röya bir-birinə qarışmışdı:
 
-Kah üfüqlərinə qan rənki çekmuş bir zulmət aləmində dar aqaçlaoından asılmış, yırğalanan qara cəsədlər görür, urək parçalayan ana fəryadı eşidirdim. Kah bu zulmət dünyasının səmasını burumuş qara qanlı bulutlarda şıqıyan şimşəklərdən yerə tökülən qığılcımlar Hər tərəfi çulqayan bir yanğına çevrilir; yanan xanimanlardan körpələrin aqlaşma səsləri uçalır; bu ana fəryadları ilə körpə nalələri bir-birinə qarışıb. uçalır-uçalır, səmalarda yox olur; sonra əkssədaya dönüb Eldarın nəğməsində yenidən canlanırdı. KaH üfüqlər baHar günəşinin ilk şəfəqləri ila nurlanıb aydınlaşır; mərmər qayalardan sakit, güzgü gələ daman irili-xırdalı billur damçılar kimi, xoş bir aHənklə səslənirdi...
+Kah üfüqlərinə qan rənki çekmuş bir zulmət aləmində dar aqaçlaoından asılmış, yırğalanan qara cəsədlər görür, urək parçalayan ana fəryadı eşidirdim. Kah bu zulmət dünyasının səmasını burumuş qara qanlı bulutlarda şıqıyan şimşəklərdən yerə tökülən qığılcımlar Hər tərəfi çulqayan bir yanğına çevrilir; yanan xanimanlardan körpələrin aqlaşma səsləri uçalır; bu ana fəryadları ilə körpə nalələri bir-birinə qarışıb. uçalır-uçalır, səmalarda yox olur; sonra əkssədaya dönüb Eldarın nəğməsində yenidən canlanırdı. KaH üfüqlər baHar günəşinin ilk şəfəqləri ila nurlanıb aydınlaşır; mərmər qayalardan sakit, güzgü gələ daman irili-xırdalı billur damcılar kimi, xoş bir aHənklə səslənirdi...
 
 PIox... Bu daHa nə xəyal, nə re’ya deyil, bir Həqiqət idi. Bəli, mən oyaq idim, pənçərədən yasəmən budaqları arasından saf və şəffaf, bulutsuz, ləkəsiz payız səması görünür və keçədən açıq qalmış reproduktor Moskva radiosunun siqnalını çalırdı:
 
@@ -291,7 +291,7 @@ Belə deyib cibindən iri ovçu bıçağını çıxardı. Mən bunu görüb nə 
 
 Eldar doğrudan da beşcə dəqiqəyə çaqqalı soyub dərisini çantasına qoydu və biz yola düzəldik.
 
-### III. Sırr
+### III. Sirr
 
 Artıq ovlaqdan çıxıb kəndə yaxınlaşmaqda idik.
 

@@ -47,7 +47,7 @@ Avetisov.
 
 Bu məktubu oxuduqda Araratyan tamamilə çıxılmaz vəziyyətdə qaldı, çünki ingilislərdən qabaq türklərin Bakıya girməsi, Araratyanın ingilis general Denster-Vil cənablarına verdiyi vədin əleyhinə olan bir hadisə idi.
 
-Araratyan bir qədər düşündükdən sonra dəliçəsinə dedi:
+Araratyan bir qədər düşündükdən sonra dəlicəsinə dedi:
 
 – Biz daha Bakıda nə üçün oturmuşuq!
 

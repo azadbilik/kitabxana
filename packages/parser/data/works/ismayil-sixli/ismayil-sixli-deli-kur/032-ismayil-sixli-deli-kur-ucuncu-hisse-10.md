@@ -260,7 +260,7 @@ Yenə susdular. Hər ikisi bir-birinin necə nəfəs almasını eşitdi.
 
 – Deməsən əl çəkən deyiləm.
 
-Əşrəf bacısının doğrudan da həyəcan keçirdiyini duydu və onu şakitləşdirmək məqsədi ilə Kürün sahilində Pakizə ilə necə rastlaşdıqlarını ona danışdı. Salatın azacıq rahatlansa da, Pakizənin hərəkətini bağışlaya bilmədi.
+Əşrəf bacısının doğrudan da həyəcan keçirdiyini duydu və onu sakitləşdirmək məqsədi ilə Kürün sahilində Pakizə ilə necə rastlaşdıqlarını ona danışdı. Salatın azacıq rahatlansa da, Pakizənin hərəkətini bağışlaya bilmədi.
 
 Aradan xeyli keçdi. Düşərgəyə tam sükut çökdü. Ocaqların közü sönüb kül oldu. Çayın qıjıltısı çoxaldı.
 

@@ -16,7 +16,7 @@ Gəlirəm” – yox, gəlmə, amandır, gəlmə,
 Çəkdiyim əzablar qaldı arxada,
 Səni unutmuşam haçandır, gəlmə!
 
-Sən fil qüdrətini çibində gördün,
+Sən fil qüdrətini cibində gördün,
 Eşqi sevgilinin cibində gördün.
 Mənisə həyatın dibində gördün,
 Hər kəlmən, hər sözün yalandır, gəlmə.

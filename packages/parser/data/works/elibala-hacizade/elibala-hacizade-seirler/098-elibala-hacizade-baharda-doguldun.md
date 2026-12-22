@@ -12,7 +12,7 @@ sourceNote: 'https://www.kitabxana.net/files/books/file/1275908149.pdf#page=37'
 status: DRAFT
 ---
 Baharda doğuldun, ömrü baharım.
-Onünçün beləcə ətirlisən sən.
+Onunçün beləcə ətirlisən sən.
 Sənə ömrüm boyu səcdə eylərəm,
 Yanımda dünyadan xətirlisən sən.
 

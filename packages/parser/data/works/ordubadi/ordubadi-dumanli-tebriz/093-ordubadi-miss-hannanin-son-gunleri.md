@@ -177,7 +177,7 @@ Onu müdafiə etmək qərarına gəldim və müdafiə hazırlığını bitirdikd
 
 – Bu adamın daşıdığı vəzifədirsə?
 
-– Mən əvvəlcə sənin bu çirkin vəzifədə işlədiyini bilsəydim, bəlkə də, səni bu yoldan qaytarardıml Çünki sən çox gəncsən, mən sənə Almaniya cahangirliyinin iç üzünü göstərər və səni bu vəzifədən iyrəndirərdim. Lakin sən hər şeydən qiymətli olan qızlıq namüsunu mənə etibar edərkən, qəlbində olan bu sirri və daşıdığın bu vəzifəni məndən gizlətdin!
+– Mən əvvəlcə sənin bu çirkin vəzifədə işlədiyini bilsəydim, bəlkə də, səni bu yoldan qaytarardıml Çünki sən çox gəncsən, mən sənə Almaniya cahangirliyinin iç üzünü göstərər və səni bu vəzifədən iyrəndirərdim. Lakin sən hər şeydən qiymətli olan qızlıq namusunu mənə etibar edərkən, qəlbində olan bu sirri və daşıdığın bu vəzifəni məndən gizlətdin!
 
 Qızın rəngi qızardı. Əllərini daraqlayaraq soruşdu:
 

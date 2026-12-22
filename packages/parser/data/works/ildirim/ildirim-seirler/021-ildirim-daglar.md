@@ -15,7 +15,7 @@ status: DRAFT
 Öpərkən alnından füsunlu bir yaz,
 Axıyor döşündən sellər, a dağlar!
 Yaşil, zümrüd gözlü yamaclarında
-Açılır lalələr, ğüllər, a dağlar!..
+Açılır lalələr, güllər, a dağlar!..
 
 Tarixdə namının silinməz şanı,
 Karvanlar boynunun qızıl mərcanı,

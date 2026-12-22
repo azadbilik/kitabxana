@@ -113,7 +113,7 @@ Nəcəf dişləri bir-birinə dəyə-dəyə yalvardı:
 
 – Soyuqdur. Aç qapını.
 
-Səlimə yerindən tərpənmədi. Nəcəf belə sərt qarşılanmasına əvvəlcə təəccüb etdi. İradəsiz, heysiyyətsiz Səliməni elə bil dəyişmişdilər. Hardandı bu vüqar?.. Nəcəf öz heyrətini qəribə bir tərzdə ifadə etli—bu nəhəng kişi ərinə-ərinə gülümsündü, əsə-əsə, kəsik-kəsik hırıldadı, sonra isə tə’kidlə yalvardı:
+Səlimə yerindən tərpənmədi. Nəcəf belə sərt qarşılanmasına əvvəlcə təəccüb etdi. İradəsiz, heysiyyətsiz Səliməni elə bil dəyişmişdilər. Hardandı bu vüqar?.. Nəcəf öz heyrətini qəribə bir tərzdə ifadə etdi—bu nəhəng kişi ərinə-ərinə gülümsündü, əsə-əsə, kəsik-kəsik hırıldadı, sonra isə tə’kidlə yalvardı:
 
 – Burax məni içəri. Səlimə... Dörd saatdır yağışın altındayam. Deyəsən bərk soyuqlamışam.
 

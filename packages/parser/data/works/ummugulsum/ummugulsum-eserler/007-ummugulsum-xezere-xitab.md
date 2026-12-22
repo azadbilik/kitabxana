@@ -16,7 +16,7 @@ Gözümdə yuxu yox, yenə bidaram.
 Yenə qaranlığın bağnnı yaran,
 Xəzərin suyudur, tutmayır aram.
 
-Çağla çoşğun dəniz, qollannı aç,
+Çağla coşğun dəniz, qollannı aç,
 Qucaqlaşaq, verək köks-köküsə.
 Gül də, biz ki, dostuq hər qəmli səsə,
 Qovulduq evimizdən, yollannı aç.

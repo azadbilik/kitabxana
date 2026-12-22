@@ -35,7 +35,7 @@ status: DRAFT
 
 *Gülsənəm – onun arvadı.*
 
-*Qafar – pinəci.*
+*Qafar – pinəçi.*
 
 *Sandro – restoran xidmətçisi. (Laxey.)*
 
@@ -63,7 +63,7 @@ status: DRAFT
 
 **Piri-Fani**. Əyləş, cavabını alarsan. (Allahqulu və bir taqım işçi daxil olurlar, pirə təʼzim edirlər.)
 
-**Allahqulu**. Ey piri-Fani, ağa Saleh xozeyin bu gün bizləri zavoddan çıqarıb küçəyə atdı. İndi biz nə edək? Arvad-uşaqlarımız açından fəryad edirlər.
+**Allahqulu**. Ey piri-Fani, ağa Saleh xozeyin bu gün bizləri zavoddan çıqarıb küçəyə atdı. İndi biz nə edək? Arvad-uşaqlarımız acından fəryad edirlər.
 
 **Piri-Fani**. Səbəb nə olmuş?
 

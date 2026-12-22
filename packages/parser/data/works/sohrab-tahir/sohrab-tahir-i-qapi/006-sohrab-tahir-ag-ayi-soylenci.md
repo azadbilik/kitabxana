@@ -113,7 +113,7 @@ Gördün, durma, dursan ürkər.
 
 Çaylar axar dinməz-dinməz,
 Düz ağaclar yerə enməz.
-Oxusa da quş görunməz,
+Oxusa da quş görünməz,
 Gördün, durma, dursan urkər.
 
 Çəkil yana meşə çəni,

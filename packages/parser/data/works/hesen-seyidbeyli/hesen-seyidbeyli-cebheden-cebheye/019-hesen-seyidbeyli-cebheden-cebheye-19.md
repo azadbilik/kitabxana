@@ -137,7 +137,7 @@ Teymur nədənsə fikrə getdi.
 
 – Elədir, hətta bə’zi şüursuzlar özləri ilə silah da, tapança da gətirib ona-buna satırdılar və çox vaxt tapançalar canilərin, oğruların əlinə keçirdi.
 
-Seymur alışqanı cibinə qoydu. Teymur zərləri atdı, oyun qızışdı. Cavahirlə Ləman çay süfrəsi açdılar. Çay dəstgahı qurtarandan sonra, Teymur pençəyini geyib ayağa qalxdı. Ləmanla Cavahir öpüşdülər, həyətə çıxdılar. Cavahir talvardan asılmış qora salxımlarını ona göstərib dedi:
+Seymur alışqanı cibinə qoydu. Teymur zərləri atdı, oyun qızışdı. Cavahirlə Ləman çay süfrəsi açdılar. Çay dəstgahı qurtarandan sonra, Teymur pencəyini geyib ayağa qalxdı. Ləmanla Cavahir öpüşdülər, həyətə çıxdılar. Cavahir talvardan asılmış qora salxımlarını ona göstərib dedi:
 
 – Qızım, bax, bu salxımlardan sənin üçün yaxşı abqora tutacağam. Özü də utanma, ürəyin nə istədi, mənə de.
 

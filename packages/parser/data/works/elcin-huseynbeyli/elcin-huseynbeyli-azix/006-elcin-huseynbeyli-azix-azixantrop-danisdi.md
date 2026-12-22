@@ -461,7 +461,7 @@ Bu qənaətlə səhərisi günü axşam İmranbəyin yanına getdim. Ona qədər
 
 * * *
 
-Mən İmranbəyin «hücrə»sınə gələndə şər çoxdan qarışmışdı, bir azdan çaqqalların «simfoniyası» başlayacaqdı. İçəri girəndə dərhal ağ arakəsmənin arxasına fikir verdim, daha doğrusu, gözlərim onu aldı, amma təəccübdən quruyub qaldım, arakəsmənin o tərəfi boş idi.
+Mən İmranbəyin «hücrə»sinə gələndə şər çoxdan qarışmışdı, bir azdan çaqqalların «simfoniyası» başlayacaqdı. İçəri girəndə dərhal ağ arakəsmənin arxasına fikir verdim, daha doğrusu, gözlərim onu aldı, amma təəccübdən quruyub qaldım, arakəsmənin o tərəfi boş idi.
 
 – Bəs, o hanı? - deyə pərdənin arxasına işarəylə İmranbəydən soruşdum.
 
@@ -501,7 +501,7 @@ Mən İmranbəyin bu sözlərindən çox narahat oldum və yaxınlarda gördüy�
 
 İmranbəy də yerini rahatladı və böyük həvəslə söhbətini davam etdirdi:
 
-– Qorçatanla Azın sığındığı kaha meşənin ətrafındakı qayalıqdaydı. Əroğlu canına hələ su keçməyən çır-çırpı yığdı, qoynunda gizlətdi və kahaya çatan kimi ocaq çatdı. O, iki samballı quru odun seçdi, ağacları uzun muddət bir-birinə sürtməyə və üfürməyə başladı, nəhayət ağac od aldı. Odu Ər tayfasının başbilənləri çoxdan tapmışdılar. Göy tanrı onlara öncə odu göndərmiş, sonra onu qorumağın yollarını öyrətmişdi. Od tayfası ocağı min illər boyu qorumuşdu. Əvvəllər odu sönməyə qoymamaq üçün ocağın ətrafında növbə çəkirdilər, bir yerə köç eləyəndə kösövləri ağzı bağlı palçıq təknələrə qoyub aparırdılar. Təknənin böyründən deşiklər açırdılar ki, içəri hava girsin, kösövü sönməyə qoymasın, amma odu heç kimə vermirdilər.
+– Qorçatanla Azın sığındığı kaha meşənin ətrafındakı qayalıqdaydı. Əroğlu canına hələ su keçməyən çır-çırpı yığdı, qoynunda gizlətdi və kahaya çatan kimi ocaq çatdı. O, iki samballı quru odun seçdi, ağacları uzun müddət bir-birinə sürtməyə və üfürməyə başladı, nəhayət ağac od aldı. Odu Ər tayfasının başbilənləri çoxdan tapmışdılar. Göy tanrı onlara öncə odu göndərmiş, sonra onu qorumağın yollarını öyrətmişdi. Od tayfası ocağı min illər boyu qorumuşdu. Əvvəllər odu sönməyə qoymamaq üçün ocağın ətrafında növbə çəkirdilər, bir yerə köç eləyəndə kösövləri ağzı bağlı palçıq təknələrə qoyub aparırdılar. Təknənin böyründən deşiklər açırdılar ki, içəri hava girsin, kösövü sönməyə qoymasın, amma odu heç kimə vermirdilər.
 
 Ər tayfası axşamlar ocağın başına yığışar və çoxbilənlər odun tarixcəsini danışardılar. Qorçatan pələng balası boyda olanda bu barədə eşitmişdi...
 

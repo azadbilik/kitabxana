@@ -71,13 +71,13 @@ Telefondakı qadın səsi dinmədiyimi görüb -Alo, - demək istədi, səsi bo�
 
 Mən səsimi çıxartdım:
 
--Alo, kimdi? -Çaşqınlıq içində susub gözlədim ki, bir şey anlayım, görüm, sonra nə deyəcək, yenə nəsə deməlidi axı, bir anlıga xətdə hər ikimizi saran qəribə hənirti yarandı, mən bu aralığı kompyüterin hələ ad qoyulmamış səhifəsinə oxşatdım, kompyüter səhivəsi kimi içimdəki dərinliklər çözələnib düşüncəm boyu genişliklərə, sonsuzluğa yayıldı: “Nə dedi, bu?! Kim ölüb, dedi? Hansı Teymur? Bioloq?!” Hələ də bir şey anlamamışdım...
+-Alo, kimdi? -Çaşqınlıq içində susub gözlədim ki, bir şey anlayım, görüm, sonra nə deyəcək, yenə nəsə deməlidi axı, bir anlığa xətdə hər ikimizi saran qəribə hənirti yarandı, mən bu aralığı kompyüterin hələ ad qoyulmamış səhifəsinə oxşatdım, kompyüter səhivəsi kimi içimdəki dərinliklər çözələnib düşüncəm boyu genişliklərə, sonsuzluğa yayıldı: “Nə dedi, bu?! Kim ölüb, dedi? Hansı Teymur? Bioloq?!” Hələ də bir şey anlamamışdım...
 
 Axşamdan bağdayam, demək olar ki, bağa gələndən elə bu şəkildə özüm özümlə oynayıram, heç bilmirəm, ağzımı açıb bir kəlmə danışmışam, ya yox... Baş-başa vermiş iki nar ağacının altına taxt qoyub üstünə uzanmışam, ağac o qədər nar gətirib ki, saymaq istəyirəm, bir şey çıxmır... Ağacın altını göy üzünə bənzədirəm, ulduzlarıyla bir yerdə; “NLO...” jurnalında oxuduğum...işdən qayıdarkən küçənin ortasındaca birdən-birə yoxa çıxmış alimləri,- ər-arvadı xatırlayıram, neçə ildən sonra harda yoxa çıxmışdılarsa elə orda, hərəkətlərinin, düşüncələrinin hansı anında qeyb olmuşdularsa neçə ildən sonra vaxtın həmin anında da peyda oldular...İşdən sonraydı, aradan illər keçməmiş, heç nə olmamış kimi sabahkı tapşırığı düşünə-düşünə yenə evə gedirdilər. Tanıyanların, qonum-qonşunun heyrətinə təəccüblənərək evlərinə tələsirdilər...
 
 Hər şey aydın olandan sonra kişinin yadına heç nə düşmədi, amma qadın harda olduğunu belə xatırladı: “haraydısa, gecələr burda başım üstə gördüyüm göy qübbəsini orda ayağımın altında görürüdüm, harda dayanmışdımsa aşağı baxırdım, göyüzü ayağım altındaydı...”
 
-Mən nar ağacının altında bunları fikirləşə-fikirləşə istəyirəm harda olduğumu unudam...Onsuz da unudulmuş adamam, yəqinki heç yerdə də xatırlanmıram...kənddə şəhərli kimi olmaga çalışdım. Teymurun özü eləydi...
+Mən nar ağacının altında bunları fikirləşə-fikirləşə istəyirəm harda olduğumu unudam...Onsuz da unudulmuş adamam, yəqinki heç yerdə də xatırlanmıram...kənddə şəhərli kimi olmağa çalışdım. Teymurun özü eləydi...
 
 “...Sən mənnən zəifsən, sən heç vaxt şortik geyib kəndə gedə bilməzsən, amma mən getmişəm, bir dəfə də yox, çox getmişəm. Bax, mənim bu saqqalımnan saxlaya bilməzsən sən...çünki öz üzünə də gücün çatmaz sənin”.
 
@@ -117,7 +117,7 @@ Dedi:
 
 Dikəlib nar ağaclarının altından çıxıram...
 
-Birinci kərədi şortik geyinmişəm, bəlkə də kəndə şortikdə getmək üçün məşq eləyirəm. Teymur o vaxt deyirdi, kəndçilərindən baga qonaq çagır, şortikdə göstər özünü, üzləri-gözləri öyrəşsin. Beləcə, şortiki dogrudan da geyinmişəm, şairlər sözü, yarıya bölünmüş kimiyəm, hava isti olsa da açıq yerlərimə dəyən sərinliyi hiss eləyirəm...Katibə yadımdan çıxmır, bayaqdan xatırlayıram.
+Birinci kərədi şortik geyinmişəm, bəlkə də kəndə şortikdə getmək üçün məşq eləyirəm. Teymur o vaxt deyirdi, kəndçilərindən bağa qonaq çağır, şortikdə göstər özünü, üzləri-gözləri öyrəşsin. Beləcə, şortiki dogrudan da geyinmişəm, şairlər sözü, yarıya bölünmüş kimiyəm, hava isti olsa da açıq yerlərimə dəyən sərinliyi hiss eləyirəm...Katibə yadımdan çıxmır, bayaqdan xatırlayıram.
 
 “...Bilirsənmi, sən əslndə Teymurun katibəsisən, Murtuz müəllimin yox,-dedim güldüm.-Teymur hardadı?
 
@@ -131,7 +131,7 @@ O, belə deməyimdən yox, gülməyimə görə incidi.
 
 Mən xeyli dinmədim, əllərim beli uzunu enib açıq sağrısında durdu. Ürəyimin sallandığını hiss etdim, elə bil liftdəydik, üzüaşağı enirdik elə bil...
 
-“-Həm uşaq istəyirsən, həm də qarnı açıq gəzirsən...gör harana kimi açıqdı.” ...Yadıma düşdü, bir ay qabaq Teymurla sahil bağında onu gözləyirdik, hava sərin idi, ikimiz də yanaşı dayanıb küçənin o başına baxırdıq... Amma o, tamam başqa səmtdən çıxdı. Az qala qaça-qaça bizə tərəf gəlirdi. Çanta qarışıq əllərini yellədikçə köbəyinə qədər acılırdı... Çatan kimi Teymurun boynuna atdandı, Teymur, o da boynunda:
+“-Həm uşaq istəyirsən, həm də qarnı açıq gəzirsən...gör harana kimi açıqdı.” ...Yadıma düşdü, bir ay qabaq Teymurla sahil bağında onu gözləyirdik, hava sərin idi, ikimiz də yanaşı dayanıb küçənin o başına baxırdıq... Amma o, tamam başqa səmtdən çıxdı. Az qala qaça-qaça bizə tərəf gəlirdi. Çanta qarışıq əllərini yellədikçə köbəyinə qədər açılırdı... Çatan kimi Teymurun boynuna atdandı, Teymur, o da boynunda:
 
 -Mən ölüm, bunun qarnına bax, buz kimidi,-dedi.- Bir əlini vur.
 
@@ -368,7 +368,7 @@ Qız qalasına doğru gedirik. “Hə, Qız qalası bizli də-bizsiz də hər ş
 
 bütün adamların üz-gözündən bilinir. Üstümüzə yeriyir elə bil. Anlayançün bəsdi. Bu arada hardansa mahnı səsi eşidilir. İçimizə bağlı qədim mahnıdı, başımı qaldırıb boylanıram... -Bizim mahnılarımız da qala kimidi, - dedim, əllərimi qalaya tərəf uzatdım, qucaqlamışdım elə bil. - Qalaya oxşayan musiqilərimiz, mahnılarımız var. - Danışığımın yersiz olduğunu birdə-birə anladım, səsim boğazımdan su kimi çıxdı, suyulub azaldı, elə bil radioda danışırdım.
 
--Atam içənnən sonra işıqları söndürüb belə bir müsiqiyə qulaq asardı, anam bizi onun otağına
+-Atam içənnən sonra işıqları söndürüb belə bir musiqiyə qulaq asardı, anam bizi onun otağına
 
 qoymurdu, başına yığıb “pust sluşaet” deyərdi, “pust uspokoitsya”. Bilirsən,-dedi, dönüb mənə baxdı, - atam elə bilirdi, mən rus olacam... bir vaxtlar bunun fərqinə varmırdım, indi anlayıram ki, atam elə ona görə o
 
@@ -1008,7 +1008,7 @@ Darını Süsənə verdim...
 
 Beləcə, hara gəldi oxuyurdu... Ona görə də indi nə oralıqdı, nə buralıq... O gün deyir, “... dayı, inanırsanmı, mən hələ at minməmişəm. Öz atımız da olub, amma yaxın durmamışam... Deyirəm, niyə? Qorxursan atda-aan? Yox, deyir, qorxmuram, elə belə zəhləm gedir. Gördü, mat-məətəl dayanıb ona baxıram. Bilirsənmi, dedi, at bir az bizim kəndin adamlarına oxşayır...”
 
-Kötüyün üstə oturub fikirləşirəm...Bütün bunlar onun tərbiyəsinə niyə təsir elədi? Onu niyə bu qədər dəyişə bildi? Ona görə ki, Teymurun böyüməyi öz başına qaldı... Yox, düz olmadı, mən hər halda ayrı şeyi demək istəyirəm; heç olmasa bizi kimi təbiətə böyümədi, apardılar qoydular, rus məktəbinə, dedilər ki, bax, rus məktəbində oxuyacaqsan, amma rus olmayacaqsan, rus, erməni qızını sevsən də evlənməyəcəksən... Amma evin tək uşağıdı, rus məktəbində oxusa yaxşı olar, rus dilini bilər, irəli çəkilər, bir vəzifə alar, rus dilini bilməyəni vəzfəyə qoyan kimdi, işləyər, adam olar, bizimkilər kimi dana-buzov qovlamaz... Beləcə, bir tərəfi boş qaldı, daha döğrusu, bilmədi niyə doğulub, bilmədi adı niyə Teymurdu, bu nə dildi ki, yalnız məktəbdən qıraqda danışılır, atası-anası danışır, bu qədər maraqsız olan kənddə niyə yaşayır camaat, ata, itə, toyuq-cücəyə qarışıb böyüyənlər niyə böyüyürlər...
+Kötüyün üstə oturub fikirləşirəm...Bütün bunlar onun tərbiyəsinə niyə təsir elədi? Onu niyə bu qədər dəyişə bildi? Ona görə ki, Teymurun böyüməyi öz başına qaldı... Yox, düz olmadı, mən hər halda ayrı şeyi demək istəyirəm; heç olmasa bizi kimi təbiətə böyümədi, apardılar qoydular, rus məktəbinə, dedilər ki, bax, rus məktəbində oxuyacaqsan, amma rus olmayacaqsan, rus, erməni qızını sevsən də evlənməyəcəksən... Amma evin tək uşağıdı, rus məktəbində oxusa yaxşı olar, rus dilini bilər, irəli çəkilər, bir vəzifə alar, rus dilini bilməyəni vəzfəyə qoyan kimdi, işləyər, adam olar, bizimkilər kimi dana-buzov qovlamaz... Beləcə, bir tərəfi boş qaldı, daha doğrusu, bilmədi niyə doğulub, bilmədi adı niyə Teymurdu, bu nə dildi ki, yalnız məktəbdən qıraqda danışılır, atası-anası danışır, bu qədər maraqsız olan kənddə niyə yaşayır camaat, ata, itə, toyuq-cücəyə qarışıb böyüyənlər niyə böyüyürlər...
 
 Atasının gündüz traktor səsindən, axşam araq içməkdən ayıq vaxtı olmadı...Anası da “bir belə” vaxtından rusca danışmasına az qalırdı bayılsın. Bağrına basıb, - ay qıı-ız, gör, rusca nece danışır, - deyə-deyə qapıları gəzdirirdi...
 
@@ -1268,7 +1268,7 @@ Uşaqların ikisi də birdən qanrılıb baxır. Kənddə nə qədər Teymur var
 
 -Hə,-deyir, sürücü...
 
-Molla zəndlə uşaqlara baxır, cənazədə gedən atalarını xatırlayırdı: “...kafır oğlu, rayonnan kəndə mənimçün gəlirdi, elə bil. Elə bil rus məktəbi dərsini mənnən keçirdi. Kəndə gələn kimi yapışırdı yaxamnan... Şəkk eləyir, Allaha...Allah budu bax, belə aldı canını, inanarsan indi...” Yasdan sonra gənc mollaya deyəcək bu sözləri. Hələlik dinməz-söyləməz camaatın önündə qəbrstanlığa gedirlər. “...bir qırıq uşaq, gör, düz üzümə qarşı nə deyirdi...Molla əmi, deyir, Allahın dili yoxdu ki, ərəbcə danışsın, Allah duyğudu, duyğu, anlayış olduğuna görə də bütün canlılar onu anlaya bilir. Ərəbçə danışsaydı onu ərəbdən başqa kim başa düşərdi... Allah bütün dinlərdən ucada olduğu kimi, bütün dillərdən də Süleymanlı
+Molla zəndlə uşaqlara baxır, cənazədə gedən atalarını xatırlayırdı: “...kafır oğlu, rayonnan kəndə mənimçün gəlirdi, elə bil. Elə bil rus məktəbi dərsini mənnən keçirdi. Kəndə gələn kimi yapışırdı yaxamnan... Şəkk eləyir, Allaha...Allah budu bax, belə aldı canını, inanarsan indi...” Yasdan sonra gənc mollaya deyəcək bu sözləri. Hələlik dinməz-söyləməz camaatın önündə qəbrstanlığa gedirlər. “...bir qırıq uşaq, gör, düz üzümə qarşı nə deyirdi...Molla əmi, deyir, Allahın dili yoxdu ki, ərəbcə danışsın, Allah duyğudu, duyğu, anlayış olduğuna görə də bütün canlılar onu anlaya bilir. Ərəbcə danışsaydı onu ərəbdən başqa kim başa düşərdi... Allah bütün dinlərdən ucada olduğu kimi, bütün dillərdən də Süleymanlı
 
 ucadadı...İndi sən mənə rus dilində danışdığım üçün, kafir, deyirsən, amma sən rus dilini bilməyə-bilməyə yuxuda rusca danışa bilərsən. Elədi?! Yuxuda nə dil? Allahdan gələn Vəhyin də dili olmaz, ürəyə dammaqdı, Vəhy. Vəhy bütün yaranış üçündü...canlı nə varsa onun üçün...Ona görə də biz sənə kömək eliyək “Qurani- Kərimi” dilimizə çevirək. Dünyanın bütün dillərinə tərcümə olunub, bizim dildən başqa...Nə deyirsən, molla əmi? lazımdı ki, savab qazanaq...” Beləcə, fikirləşə-fikirləşə saqqalsız gənc mollayla cənazənin ardınca qəbrstanlığa tərəf gedir...
 

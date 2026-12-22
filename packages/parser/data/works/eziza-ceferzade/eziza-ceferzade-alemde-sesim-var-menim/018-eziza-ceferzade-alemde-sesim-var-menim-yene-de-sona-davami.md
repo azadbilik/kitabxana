@@ -117,7 +117,7 @@ Qonaq hələ də fikir, xəyal içində, ondan söhbət getdiyini duymadan həy�
 
 Olur da Allahın işidi... hərənin bu dünyada bir tayı var deyirlər... Bəlkə də, Allah işidi, nə bilmək olar...
 
-İcəridən yarımsərxoş qəhqəhə və hay-küy yüksəldi:
+İçəridən yarımsərxoş qəhqəhə və hay-küy yüksəldi:
 
 – Balam camaatı burda qoyub, hara əkilib görəsən?
 
@@ -135,7 +135,7 @@ Bir gün sonra qonaqlar dağılışıb getdilər. Səhərisi gün günorta nahar
 
 Qızın gözləri doldu:
 
-– Dedəm bir ildən də çoxdu Allah rəhmətinə gedib.
+– Dədəm bir ildən də çoxdu Allah rəhmətinə gedib.
 
 – Allah rəhmətinə... bə anan kimdi?
 
@@ -221,7 +221,7 @@ Və qızı axtarmaq üçün həyətə cumdu.
 
 – Bu qara yazını mən yazmamışam, Çəmən, alnıma yazılıb bu qara yazı!..
 
-Çəmənin tükləri ürpərdi. Hər ikisi yerlərindən hövlnak qalxıb, ağanın otagına sarı yeridilər. Qabaqda gedən Sona yavaşca Çəmənə pıçıldaya bildi:
+Çəmənin tükləri ürpərdi. Hər ikisi yerlərindən hövlnak qalxıb, ağanın otağına sarı yeridilər. Qabaqda gedən Sona yavaşca Çəmənə pıçıldaya bildi:
 
 – Başuva dolanım, Çəmən, sən qaç İsrafıl qardaşa de ki, Şamaxıya hacı Ağanın yanına getmək istəyirəm. Məni də, balamı da başına çevirib, bir əncam çəksin...
 
@@ -241,4 +241,4 @@ Sona nə etdiyini, nə dediyini bilmədən, nifrət oyatsa da Bəybala bəyin ay
 
 ...Bəybala bəyin otağından çıxanda səsə tökülüşmüş nökər-qulluqçu qanqaysan olmuş Sona və Qaratelin əhvalına zar-zar ağlayırdı, qadını güclə ayaq üstə sürüyüb apardılar. Gözləmədiyi hücumdan və qamçıya doladığı ana-balanın müqavimətsiz yalvarışlarından Bəybala bəyin kefı tamamilə pozulmuş, içdiyi şərabın dumanı dağılmış, ayılmışdı. "Yaxşı, köpəyin qızı, neynək, qoy dursun! Xoşnan olmadın, gücnən razı olarsan". Bu "xoşnanın" içərisində isə Sonanın yalvarışlarını eşidir, sözlər qulaqlarını dəlir, dərinliklərə, daxilinə nüfuz edirdi: "Vur, öldür, bəy, təki binamus eləmə!..." "Gədə-güdə də namus çəkən olub..." Bəyin beyni çaflayırdı...
 
-...Karvanqıran göy üzündə dan ulduzu kimi par-par yananda kəndin qırağından dörd kölgə ayrıldı. Bunlardan biri Sona, biri Qaratel, biri Kəndlərdə duz və qara neft satan dəvəçi və biri də qoşa hürgüclü qara nərin kölgəsi idi. Sona arabir başını qaldırıb asimanın zülmət qaranlığını məşəl kimi yaran karvanqıran ulduzuna baxır, ümidlə bu "dan ulduzundan" kömək diləyir, "Niyazımı, nəzrimi, dualarımı o dibsiz göylərə, məni məndən soruşmadan, razılığımı almadan yaradan və sonra da bu qədər əzab-əziyyətə salmaqla imtahana çəkən pərvərdigara yetir" deyirdi. Sonanın qulaqlarında Çəmənlə İsrafılin son sözləri bir yaddaş kimi səslənirdi: "Çox gözə-zada görünməyin, elə daldada olun. Qaratel əl-üzünü yumasın, elə sən özün də". Sonra Çəmən əlini sacın altına aparıb qızın üzünü hislə, sac qarasıyla elə şəklə salmışdı ki, alahı vaxt olsaydı, özü qıza baxıb uğunub gedərdi. Sonra da İsrafıl Sonanın hələ də incə təravətini itirməmiş gözəl üzünə baxıb demişdi: "Sona bacı, əlacım olsaydı səni dünyada buraxmazdım. Amma bu aralarda hansı obada gizlənsəz, bəy gec-tez xəbər tutasıdı. Nə yaxşı göz- dən uzaq olasız, kişi olan şəxs dünyada nə ki, zənən ha, heç oğlan uşağını bu yiyəsizliyə buraxmaz. Ala, bu sigəzini də üstən salın başuza, həm soyuqdan saxlar, həm də görkəminizi xarablar". O demək istədiklərinin birini də deməsə Sona anlayırdı: "Bu biyabana, boş yollara təkcə kışi çıxar, təkcə karvan gedər, o da bələdinən. Arvadın-qızın bu yollarda neyşi var? Get bacı, Allah amanında olasan, bu dəvəçini tanıyıram, qorxub-eləmə. Uduludandı. Həmişə Həlib bəyliyə nöyüt, duz gətirir Bəkidən. Çox etibarlı adamdı. Lap arın-arxayın, sizi daldalarnan ağzında dili kimi aparacaq. Doğma bacısı gözündə görəcək sizi, yoxsa heç ona da qoşmazdım, əlac nədi". Sonra köksünü ötürüb demişdi: "Fağır İsinin yəqin bu gecə qəbri çatladı". İsrafil dolmuş gözlərini silmiş və yenidən aralıda duran dəvəçiyə yanaşıb nəsə tapşırmağa başlamışdı.
+...Karvanqıran göy üzündə dan ulduzu kimi par-par yananda kəndin qırağından dörd kölgə ayrıldı. Bunlardan biri Sona, biri Qaratel, biri Kəndlərdə duz və qara neft satan dəvəçi və biri də qoşa hürgüclü qara nərin kölgəsi idi. Sona arabir başını qaldırıb asimanın zülmət qaranlığını məşəl kimi yaran karvanqıran ulduzuna baxır, ümidlə bu "dan ulduzundan" kömək diləyir, "Niyazımı, nəzrimi, dualarımı o dibsiz göylərə, məni məndən soruşmadan, razılığımı almadan yaradan və sonra da bu qədər əzab-əziyyətə salmaqla imtahana çəkən pərvərdigara yetir" deyirdi. Sonanın qulaqlarında Çəmənlə İsrafılin son sözləri bir yaddaş kimi səslənirdi: "Çox gözə-zada görünməyin, elə daldada olun. Qaratel əl-üzünü yumasın, elə sən özün də". Sonra Çəmən əlini sacın altına aparıb qızın üzünü hislə, sac qarasıyla elə şəklə salmışdı ki, alahı vaxt olsaydı, özü qıza baxıb uğunub gedərdi. Sonra da İsrafıl Sonanın hələ də incə təravətini itirməmiş gözəl üzünə baxıb demişdi: "Sona bacı, əlacım olsaydı səni dünyada buraxmazdım. Amma bu aralarda hansı obada gizlənsəz, bəy gec-tez xəbər tutasıdı. Nə yaxşı göz- dən uzaq olasız, kişi olan şəxs dünyada nə ki, zənən ha, heç oğlan uşağını bu yiyəsizliyə buraxmaz. Ala, bu sigəzini də üstən salın başuza, həm soyuqdan saxlar, həm də görkəminizi xarablar". O demək istədiklərinin birini də deməsə Sona anlayırdı: "Bu biyabana, boş yollara təkcə kişi çıxar, təkcə karvan gedər, o da bələdinən. Arvadın-qızın bu yollarda neyşi var? Get bacı, Allah amanında olasan, bu dəvəçini tanıyıram, qorxub-eləmə. Uduludandı. Həmişə Həlib bəyliyə nöyüt, duz gətirir Bəkidən. Çox etibarlı adamdı. Lap arın-arxayın, sizi daldalarnan ağzında dili kimi aparacaq. Doğma bacısı gözündə görəcək sizi, yoxsa heç ona da qoşmazdım, əlac nədi". Sonra köksünü ötürüb demişdi: "Fağır İsinin yəqin bu gecə qəbri çatladı". İsrafil dolmuş gözlərini silmiş və yenidən aralıda duran dəvəçiyə yanaşıb nəsə tapşırmağa başlamışdı.

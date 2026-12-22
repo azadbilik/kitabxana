@@ -65,7 +65,7 @@ Hcç görübsənmi, çobansız otlaya bilsİn qoyun?
 Düşdü meydanə beş-on dinsiz çıxartdı min oyun,
 Ol oyundan, ıştə, bağrı qandılar iranlılar.
 
-Aforin məşrutəyə bedxah olan oğlanlara,
+Aforin məşrutəyə bədxah olan oğlanlara,
 Gündə istefa verən, eraz edən əyanlara,
 Şükr kim şimdi baxan yox nahaq axmış qanlara,
 İrticaya qəlbdən xahandılar iranlılar.

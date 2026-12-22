@@ -59,7 +59,7 @@ Bircə misra da qoyub Xacə bütün bəhsə xitam:
 “Hər kəsi ruzi-behi mitələbəd öz əyyam”1.
 Cam doldur mənə, ey saqiyi-şəngül, mənə cam,
 Mənü sən gülməlidir, pirü cavan gülməlidir.
-Rəngi bu dehrdə təlin eləmişdir beşəri,
+Rəngi bu dəhrdə təlin eləmişdir bəşəri,
 Gəlməz heç guşədən aləmdə ədalət xəbəri
 Al da tədqiq elə “Timon Afinski” əsəri,
 Gör: Şekspir nə deyir - Hikmətin ali pədəri,

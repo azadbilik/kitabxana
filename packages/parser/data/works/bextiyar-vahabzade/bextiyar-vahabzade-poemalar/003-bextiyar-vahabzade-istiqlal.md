@@ -23,7 +23,7 @@ Məqsədə yönəlir bu başsız axın.
 Məndən rica etdi bir vətənsevər
 Yazım davamını mən "Gülüstan"ın.
 
-Yazmışdım mən onu düz qirx il qabaq.
+Yazmışdım mən onu düz qırx il qabaq.
 O vaxtdan bu yana çox sular axdı.
 Arazın suyunda enib-qalxaraq
 Ürəkdə bəslənən arzular axdı.

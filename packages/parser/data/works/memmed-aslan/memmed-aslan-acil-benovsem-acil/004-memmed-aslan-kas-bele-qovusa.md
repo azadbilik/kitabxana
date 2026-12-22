@@ -21,7 +21,7 @@ Hündür zirvələri sırsıra dağlar.
 Gün vurduqca çalmasını əridir,
 Şeh deyil, üzündə həya təridir!
 Buludlar dolanan kəmər yeridir,
-Qüdrətdən dikəlib gör hara daglar!
+Qüdrətdən dikəlib gör hara dağlar!
 
 Mehriban açılıb qucaqlarınız,
 Dəyir bir-birinə dodaqlarınız

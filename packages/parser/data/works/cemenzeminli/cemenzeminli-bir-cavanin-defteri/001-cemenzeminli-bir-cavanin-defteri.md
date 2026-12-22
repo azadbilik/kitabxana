@@ -545,7 +545,7 @@ Atalarımızın sözü danışılanda utanardıq, Mürsəl də qızarıb, Həsə
 
 – Bir segah de, qulaq asaq, – dedi. Həsən gülə-gülə:
 
-– Segahı neynirsən? İndicə evə çatdıqda atamız bir elə segah deyəcək ki, dadı sabaha qədər damağımızdan getməyəçək. Bu saat yatıblar (xasiyyətləridir – gün batan kimi soyunurlar), elə ki, darvazanın döyəcəyini üç dəfə kəlmə-kəlmə vurdum, biləcək mənəm. Bu kifayətdir, zümzümə başlayacaq: “Başınıza dönüm, – deyəcək, – adam da bir bu qədər gəzərmi? Axır bilmirəm o bulvarda nə var ki, bu oradan üəl çəkmir. Biz görmüşdük bağa gəzməyə gündüz gedərlər, daha gecə getməzlər, özü də hər gün yox, düşəndə bir. Bu, iş-peşə eləyib...”.
+– Segahı neynirsən? İndicə evə çatdıqda atamız bir elə segah deyəcək ki, dadı sabaha qədər damağımızdan getməyəcək. Bu saat yatıblar (xasiyyətləridir – gün batan kimi soyunurlar), elə ki, darvazanın döyəcəyini üç dəfə kəlmə-kəlmə vurdum, biləcək mənəm. Bu kifayətdir, zümzümə başlayacaq: “Başınıza dönüm, – deyəcək, – adam da bir bu qədər gəzərmi? Axır bilmirəm o bulvarda nə var ki, bu oradan üəl çəkmir. Biz görmüşdük bağa gəzməyə gündüz gedərlər, daha gecə getməzlər, özü də hər gün yox, düşəndə bir. Bu, iş-peşə eləyib...”.
 
 Deməli qapıya gəlincəyə qədər “çalacaq”. Mən də adət eləmişəm, heç dinmirəm. Deyir, deyir, yorulur.
 

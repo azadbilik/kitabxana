@@ -180,7 +180,7 @@ Günün müəyyən vaxtlarında, müəyyən yerlərdə yığışmağa başladıq
 
 Bir il təşkilatlandıqdan sonra o zaman müəllimimiz olan Bəxtiyar Vahabzadənin yanına getdik.
 
-Üniversitetin uzun dəhlizində Bəxtiyar müəllimin başına yığışmışdıq. Çox həyəcanlanmışdı.
+Universitetin uzun dəhlizində Bəxtiyar müəllimin başına yığışmışdıq. Çox həyəcanlanmışdı.
 
 – Bura gəlin – Bəxtiyar müəllim belə deyib, bizi boş auditoriyaya apardı. O vaxt onun hər sözü, hər addımı göz qabağındaydı, daha doğrusu, göz qabağında olmalıydı.
 

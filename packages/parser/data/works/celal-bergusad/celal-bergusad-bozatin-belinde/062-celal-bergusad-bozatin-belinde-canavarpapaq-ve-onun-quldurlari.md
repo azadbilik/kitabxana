@@ -15,7 +15,7 @@ status: DRAFT
 
 Təbiətin gözləri didədən düşürdü. Axşamın qara ləçəyi hiss olunmadan açılıb, Kəpəzin yaşıl köbəsi sayılan çunqur meşələrə sərilirdi. Hanı bəs odlu-alovlu günəş? Hanı bəs çalpapaq dağlara qalxan qıvrım yollar? Hanı bəs gündüzün göz oxşayan xoş mənzərələri? Üfüqdəki buludlar Həcər xanımın gəlinlik paltarı təki alışıb-yanırdı. Səma yenə okean təki nəhayətsiz, gəmisiz görünürdü. Hə gecələrin çırağı ay közə dəyirdi, nə də onun dövrəsində şə’lələnən şamlar. Qaranlıq tündləşdikçə Kəpəz daha məğrur görünür, fikirli, müdrik şərq ağsaqqallarını xatırladırdı. Adama elə gəlirdi ki, bu dağ bir vaxt nəhəng bir gəmi imiş, hansı dəryada isə fırtınaya düşüb, ğəripələrin sərt, sıldırım dalğaları qayalara dönüb, Kəpəz isə göydən asılı qalıb.
 
-Kəpəzin mavi gözü sayılan Çilli çəməni qaranlıq çoxdan oğurlamışdı. Lakin hərdən çəmənin gözündən alov qalxırdı. Qonur ayı dərisinin üstündə yarıçılpaq, qulağı qızıl sırğalı bir məxluq uzanmışdı. O, gözlərini qırpmadan qarşısında yanan ocağa baxırdı. Onun əynində bircə şalvar vardı. Bu qabana oxşayan adamın tüklü sinəsində xəncər çapığı görünürdü. Capıq yerinə əl girsəydi gizlənərdi. Sol çiynində isə şahı boyda güllə yeri qalmışdı. Yastı monqol gözlərindən qığılcım yağırdı.
+Kəpəzin mavi gözü sayılan Çilli çəməni qaranlıq çoxdan oğurlamışdı. Lakin hərdən çəmənin gözündən alov qalxırdı. Qonur ayı dərisinin üstündə yarıçılpaq, qulağı qızıl sırğalı bir məxluq uzanmışdı. O, gözlərini qırpmadan qarşısında yanan ocağa baxırdı. Onun əynində bircə şalvar vardı. Bu qabana oxşayan adamın tüklü sinəsində xəncər çapığı görünürdü. Çapıq yerinə əl girsəydi gizlənərdi. Sol çiynində isə şahı boyda güllə yeri qalmışdı. Yastı monqol gözlərindən qığılcım yağırdı.
 
 – Ocaq da qaralır, bu it uşaqları bəs harda qaldılar?!—O, yerindən qalxmadan ocağa bir yarmaça atdı. Göz dağılanda ətrafa çoxlu qığılcım səpələndi. Qığılcımlardan bir neçəsi quldurbaşının tüklü sinəsi-nə düşüb cızıldadı. Ocağın dörd böyrü çubuqdan qayrılmış yanıq şişlər, dişə çəkilmiş quru qabırğa-lar, bomboş qalmış iri qovurma qazanları, bir-biri-nə qısılmış yağ, pendir, şor motalları ilə dolu idi. Ocaq dilimləndikçə quldurbaşının açıb böyrünə qoyduğu kəmərdəki sarı güllələr işıldayır, dürbininin şüşəsi parıldayır, tüfəngin lüləsi göz qamaşdırırdı. Quldurbaşını bu meşənin içində saxlayan da həmin silahlar idi. O, bu silahların gücü ilə bir çox baş kəsmiş, bir çox fağırların tikəsini boğazından çıxarmışdı.
 
@@ -27,7 +27,7 @@ Ocaq çırtaçırtla yanırdı. Alovun zərli dilləri palıdın alçaq budaqlar
 
 Qara Nəbi öz-özünə deyindi və birdən qızmış dəvə təki nərildəyə-nərildəyə cod tüklü ayı dərisinin üstünə sərilib ağnadı: «Ox, canım dincəldi!»
 
-Ocağın işığında palıdın koğuşu aydın görünürdü. Qurdlar qoğuşun bir tərəfini deşik-deşik eləmişdi. Alovdan qorxan barmaq boyda ağ qurdlar ağaçın çürük qoğuşundan çıxıb maral buynuzuna oxşar budaqlarında kütləşirdi. Qurdlardan bir neçəsi quldurbaşının böyrünə düşdü.
+Ocağın işığında palıdın koğuşu aydın görünürdü. Qurdlar qoğuşun bir tərəfini deşik-deşik eləmişdi. Alovdan qorxan barmaq boyda ağ qurdlar ağacın çürük qoğuşundan çıxıb maral buynuzuna oxşar budaqlarında kütləşirdi. Qurdlardan bir neçəsi quldurbaşının böyrünə düşdü.
 
 – Xoş gördük, igidlər!
 
@@ -171,7 +171,7 @@ Atın tərkində iri bir xurcun vardı. Quldurbaşı oğlanın yaxasından yapı
 
 – Ə, qoduq, indi yadıma düşdü: Qaçaq Nəbidən oxuyan sən idin? And olsun atamın qəbrinə, boynunu şəm-bələ kimi eşərəm! Oğlanun qorxudan ağzı açıla qalmışdı. Qızıl dişləri görünürdü. Quldurbaşı yoldaşlarını qırdı:
 
-– Ay uşaqlar, bura gəlin, qızıl xəzinəsi şam! Qara Nəbi əl atıb oğlanın qızıl dişlərini çıxar maq istədi, lakin məkkəm olduğundan qopara bilmədi. Qara Nəbi qundaqla vurub oğlanun qızıl dişlərini ovcuna saldı. «Çoxdandır bu sarıya həsrət idim. Qənimətdir, dama-dama göl! olar». Quldurbaşı oğlanın yıl dişlərini sevinə-sevinə çibində gizlədi. Quldurlar part olmuşdular, lakin qorxudan dinmir. dilər. Nişanlı oğlanın ağzı-burnu, pal-paltarı, yəhəri qan içində idi. O, quldurbaşına qəzəblə baxırdı:
+– Ay uşaqlar, bura gəlin, qızıl xəzinəsi şam! Qara Nəbi əl atıb oğlanın qızıl dişlərini çıxar maq istədi, lakin məkkəm olduğundan qopara bilmədi. Qara Nəbi qundaqla vurub oğlanun qızıl dişlərini ovcuna saldı. «Çoxdandır bu sarıya həsrət idim. Qənimətdir, dama-dama göl! olar». Quldurbaşı oğlanın yıl dişlərini sevinə-sevinə cibində gizlədi. Quldurlar part olmuşdular, lakin qorxudan dinmir. dilər. Nişanlı oğlanın ağzı-burnu, pal-paltarı, yəhəri qan içində idi. O, quldurbaşına qəzəblə baxırdı:
 
 – Məni niyə bu günə qoydun?
 

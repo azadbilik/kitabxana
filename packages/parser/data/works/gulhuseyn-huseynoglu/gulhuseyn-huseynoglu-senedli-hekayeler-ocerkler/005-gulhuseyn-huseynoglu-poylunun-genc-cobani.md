@@ -121,7 +121,7 @@ Bu zaman təxminən iyirmi altı-iyirmi yeddi yaşlarında ortaboylu, girdəsif�
 
 Yol boyunca irili-xırdalı təpələr gözə çarpırdı. Tanrıverdi bu yerlərə maraqla baxırdı. Budu, qarşıda görünən böyük bir təpənin arxasında səma qırmızı rəngə boyanmışdır.
 
-Maşın bu təpəyə yaxınlaşdıqça günəş də yavaş-yavaş təpənin arxasından boylanırdı...
+Maşın bu təpəyə yaxınlaşdıqca günəş də yavaş-yavaş təpənin arxasından boylanırdı...
 
 Maşın İlanlıçaya çatanda günəş artıq öz şüalarını «Ceyrançölün hər tərəfinə yaymışdı. Əbdülrəhman kişi maşından düşüb oğlu ilə birlikdə çoban yoldaşlarının yanına gəldi.
 
@@ -223,7 +223,7 @@ Onlar küçəyə çıxdılar. Səs-səmir çoxdan kəsilmişdi. Lakin hərdənbi
 
 – Ramiz, buraya gəldiyim on bir il içərisində kənd neçə də dəyişib. Bayaq iclas keçirdiyimiz mədəniyyət evi... bu gördüyümüz elektrik lampaları onda yox idi. Ancaq bunlar hələ çox azdır, Ramiz, çox azdır.
 
-Fəridə Ramizin gözlərinə baxdı. İti baxışları onun düşünçəli gözlərinə dikiləndə ürəyinə nəsə gəldi. O, tez əlini Ramizin çiyninə qoyub tələsik və mehribanlıqla soruşdu:
+Fəridə Ramizin gözlərinə baxdı. İti baxışları onun düşüncəli gözlərinə dikiləndə ürəyinə nəsə gəldi. O, tez əlini Ramizin çiyninə qoyub tələsik və mehribanlıqla soruşdu:
 
 – Çox fikirlisən, Ramiz!.. Birdən mənim çıxışımdan inciyərsən ha!..
 

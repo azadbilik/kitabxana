@@ -973,7 +973,7 @@ Deyirdim ki, məhəbbətin mənası solmaz,
 Ah, budurmu ilk taleyim, əzəl qismətim?
 Vədə verir, and da içir, sonra unudur,
 İllər keçir... Məclislərdir onu azdıran.
-Mənim cavan ürəyimsə qızıl qan üdur,
+Mənim cavan ürəyimsə qızıl qan udur,
 Nə yazan var bu dərdimi, nə də yazdıran.
 Bəsdir! Baxa bilməyirəm artıq üzünə,
 Oz evinə isnişməsə bir insan kimi,
@@ -1032,7 +1032,7 @@ Qılıncdan da kəskin olur bir ipək bəzən,
 Təbiətin qəhrəmanlıq sifətidir bu.)
 -  Əvvəl, mənə aşna demə! Bir anayam mən!
 Bizim evə yaraşmayır bu küçə sözü;
-Bir de çalış, gəl əl gotür bu vərdişindən,
+Bir de çalış, gəl əl götür bu vərdişindən,
 Öz evini yıxar yalnız insanın özü...
 -  Hansı vərdiş? Nə olub ki? Oğruyam, nəyəm?
 Ya da məndən böyüklərə yaltaqlanıram?
@@ -1300,7 +1300,7 @@ Sinəmdə dil açan böyük arzular
 Gözəl bir sabaha çağırdı məni.
 Səninsə buz kimi bir ürəyin var –
 Nə şeri sevirsən, nə də nəğməni.
-"Getsən, birdəfəlik gedesən gərək",
+"Getsən, birdəfəlik gedəsən gərək",
 Deyib öz əhdini sən unutdun, sən!
 Bilmirəm, yenəmi hərcayilər tək
 Qayəsiz, məqsədsiz keçinəcəksən.
@@ -1409,7 +1409,7 @@ Nə oldu, bəs hanı sənin o şəstin?
 Buydumu məqsədin, buydumu qəsdin?
 Badə dostların da başından bir-bir
 Sürüşüb, rədd olub hara getmişdir?..
-(Həyat dəniz kimi temizlik sevər,
+(Həyat dəniz kimi təmizlik sevər,
 Sahilə çıxarar zir-zibilləri,
 Keçdikcə zamanın, ömrün illəri
 Səadət carçısı hər yeni səhər
@@ -1704,7 +1704,7 @@ Odlu gözlərində şimşəkmi çaxır?
 Aygün də hiss edir o baxışları,
 Rəng alıb, rəng verir gəlinin üzü;
 Sözsüz də anlayır, duyur Elyarı.
-(Duymaqla keçirək öz ömrumüzü.)
+(Duymaqla keçirək öz ömrümüzü.)
 Qızlar fürsət tapıb pıçıldaşırlar:
 -  Deyəsən yamanca vurulub Elyar.
 -  Mən də bu rütbəyə çatsaydım əgər,
@@ -1899,7 +1899,7 @@ O da məni gördü...
 - Görüşmədiniz?
 -  Niyə, qucaqlaşıb öpüşdük də biz...
 O məni bağrının başına basdı,
-Bütün sozlərimə qulaq da asdı.
+Bütün sözlərimə qulaq da asdı.
 Qayıq seyrinə də apardı məni,
 Sənin "Xatirələr" adlı nəğməni
 Üç dəfə oxutdu... O, qəmgin oldu,
@@ -2005,7 +2005,7 @@ Hər qızda bir cürə ayıb görərək.
 Sizin şairanə xilqətinizi.
 Elə ki, simanız qarşımda durur,
 Ürəyim döyünüb şiddətlə vurur...
-Bəzən yuxum belə qaçır gozümdən.
+Bəzən yuxum belə qaçır gözümdən.
 (Açıq btr fikirlə deyirəm bunu)
 Dünyada bir sizi sevməliyəm mən
 Bildim məhəbbətin nə olduğunu...
@@ -2063,7 +2063,7 @@ Qəlbimin yarası sağalmamışdır...
 Bəlkə də sevgiyə heç indən belə
 Könlümün evində yer qalmamışdır.
 Yalnız sənətimlə yaşayıram mən,
-Bir də ki, gözümün işiğı Ülkər..-
+Bir də ki, gözümün işığı Ülkər..-
 Niyə gizlədim ki, bəzən qəlbimdən
 İsti bir nəfəs də keçir, müxtəsər.
 Fəqət sevməyirəm mən heç bir kəsi,
@@ -2165,7 +2165,7 @@ Qeyrətdən danışır, deyir kişiyəm,
 Deyir ki, mən namus keşikçisiyəm.
 Eh, bir də illərcə yaşadı evsiz,
 Bəlkə də qəlbində yurd saldı iblis...
-Kişidir... yəqin ki, neçə üz gordü,
+Kişidir... yəqin ki, neçə üz gördü,
 Qapılar tanıdı evlərə girdi...
 XXXIV
 Aygün, əziz bacım, bilirsən ki, mən
@@ -2592,7 +2592,7 @@ Yaşıl yarpaqlara üzünü qoydu...
 Şəfqət bacıları qızın bir zaman
 Doğma ana kimi qeydinə qaldı.
 Bir səhər gözünü açan Əmirxan
-Başının üstündə gorüb Ülkəri,
+Başının üstündə görüb Ülkəri,
 Zəif qollarilə bağrına basdı.
 Onu görməmişdi üç ildən bəri,
 Döyünən qəlbinə qulaq da asdı...

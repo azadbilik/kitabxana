@@ -314,7 +314,7 @@ Covanni nənəsini həyətdəki stulların birində oturtdu. Nəzirə anasının
 
 – Tapşırmışam, hər şey yerli-yerində olacaq. Bəs qurbanlıq qoyun necə oldu? 
 
-Sən fikrimizi elə qarışdırdın ki, qoydun düşündüyümüzü eleyək?! – Qurban kişi geri döndü, gözü ilə adamların arasında kimisə axtardı. Pota, enlikürək bir kişi özünü qabağa verdi.
+Sən fikrimizi elə qarışdırdın ki, qoydun düşündüyümüzü eləyək?! – Qurban kişi geri döndü, gözü ilə adamların arasında kimisə axtardı. Pota, enlikürək bir kişi özünü qabağa verdi.
 
 – Mən burdayam, Qurban dayı.
 

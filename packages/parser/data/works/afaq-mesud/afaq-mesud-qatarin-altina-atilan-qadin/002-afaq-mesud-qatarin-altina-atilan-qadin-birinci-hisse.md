@@ -276,7 +276,7 @@ Gültəkin. (əlini saxlayır) Allah əkbər!.. (Tumsatana) Ay bacım, ay anam, 
 Gültəkinlə Tumsatan qadın danışdıqca Xasayın gözü Tumsatanın
 zənbilinin bir kənarında, tum yığmaq üçün qatlanıb biri-birinin içinə
 keçirilən kağız bükülülərinə sataşır. Ayağa qalxıb ehmal addımlarla arxadan
-Tumsatana yaxınlaşır, əlini uzadıb bükülülərdən birini çəkib cıxarır, qatını açıb
+Tumsatana yaxınlaşır, əlini uzadıb bükülülərdən birini çəkib çıxarır, qatını açıb
 eynəyini düzəldir, ürəyində oxuya-oxuya yerinə qayıdır. Çox keçmir ki,
 oxuduğundan təsirlənir, üzünü tutub səssiz-səssiz ağlayır.
 

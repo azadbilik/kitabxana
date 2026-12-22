@@ -157,7 +157,7 @@ Züleyxa qorxdu ki, Əlipaşa, doğrudan da, bir belə camaatın içində onu ö
 
 Züleyxa, düzdü, qorxdu ki, birdən Əlipaşa onu bu qədər camaatın içində öpər, amma o qorxuda nəsə elə bir şey də vardı ki, adamın ürəyinə sevinc gətirirdi.
 
-«Gül dedi bulbülə: – «Bağıma gəlmə...».
+«Gül dedi bülbülə: – «Bağıma gəlmə...».
 
 – Züleyxa...
 

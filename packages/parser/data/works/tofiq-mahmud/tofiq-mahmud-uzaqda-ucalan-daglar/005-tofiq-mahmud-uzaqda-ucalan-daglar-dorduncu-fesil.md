@@ -137,7 +137,7 @@ O tərəfdəki qapı ağzında iki qoca kişi dayanmışdı. Biri kəndli çuxas
 
 – Allah qoysa, ya qismət! Necə istəsən. Mən daha getdim, sənə yaxşı yol!
 
-Arabacı heç dəyişməmiş, təkcə saçı-saqqalı tam ağarmışdı. Onun küçənin başında itməsilə faytonun görünməsi bir oldu. Bəhruz içəriyə keçib iri, taxta çamadanı götürdü.
+Arabaçı heç dəyişməmiş, təkcə saçı-saqqalı tam ağarmışdı. Onun küçənin başında itməsilə faytonun görünməsi bir oldu. Bəhruz içəriyə keçib iri, taxta çamadanı götürdü.
 
 – Fayton gəlib?! – Şirəlibəyin sorğusunu başı ilə təsdiq edib, küçəyə çıxdı.
 

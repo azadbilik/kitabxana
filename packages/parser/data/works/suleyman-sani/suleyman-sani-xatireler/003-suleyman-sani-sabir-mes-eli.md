@@ -21,7 +21,7 @@ Rö’yada özümü «Sabir bağçasında» gördüm. Fəqət bu kiçik bağça 
 
 Bu meydanda Şərq millətləri qarınca kimi qaynaşırlardı.
 
-Bir yanda «Qaç oğlan, qaç at basdı, millət gəlir!» sədası uçalırdı. Bir yanda Bakı qoçuları parta-part salıb növrəstə çavanları yanbayan yıxırlardı. Bu səmtdə əkinçi və fəhlələrin fəryadı gəlirdi. Bu küşədə mollalar sünni və şiə üstə vurhavur salırlardı. Məmdəli «Rey mülkünü satıram, ay alan!» – deyə bağırırdı...
+Bir yanda «Qaç oğlan, qaç at basdı, millət gəlir!» sədası ucalırdı. Bir yanda Bakı qoçuları parta-part salıb növrəstə cavanları yanbayan yıxırlardı. Bu səmtdə əkinçi və fəhlələrin fəryadı gəlirdi. Bu küşədə mollalar sünni və şiə üstə vurhavur salırlardı. Məmdəli «Rey mülkünü satıram, ay alan!» – deyə bağırırdı...
 
 Bir də gördüm bu qaynaşan insanlar sükut etdilər. Sonra Sabirin heykəlinə tərəf yürüş etməyə başladılar. Anladım ki, bu həşərat heykəli uçurtmaq fikrinə düşmüşlər.
 

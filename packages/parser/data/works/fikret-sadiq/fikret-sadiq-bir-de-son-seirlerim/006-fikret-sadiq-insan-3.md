@@ -143,7 +143,7 @@ Bu çərxi-fələk belə fırlanırsa,
 Bir azdan aqil ilə cahildə fərq olmaz.
 Dur! Fəlsəfə vaxtı deyil,
 Bəsdi, yetər!
-Qafıyə yağışını da kəs!
+Qafiyə yağışını da kəs!
 Yoxsa doğru söz də
 Yalana qarışıb itər...
 

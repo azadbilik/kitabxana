@@ -11,7 +11,7 @@ order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=633091&pno=148'
 status: DRAFT
 ---
-Son baharın nisanı andıran gözəl bir günlərdəndi. Axşam üzəri könlüm pək gəzmək, gözəl havadan müstəfid olmaq arzu etdi.
+Son baharın nişanı andıran gözəl bir günlərdəndi. Axşam üzəri könlüm pək gəzmək, gözəl havadan müstəfid olmaq arzu etdi.
 
 Evdən çıxıb doğruca dəniz sahilinə getdim. Boş bulduğum skamyalardan birinin üzərinə otururkən, bağdakı iki nəfər ortabab şəxslərin bir-birinə söylədikləri söhbət nəzəri-diqqətimi cəlb etdi. Qulaq asmağa başladım. Onlardan birisi diyordu ki:
 

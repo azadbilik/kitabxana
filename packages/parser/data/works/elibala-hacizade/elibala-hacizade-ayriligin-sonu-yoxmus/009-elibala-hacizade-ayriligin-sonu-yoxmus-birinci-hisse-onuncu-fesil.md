@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Adamın öz evi, öz isti ocağı necə yaxşı imiş, rahat imiş! Ata yurdundan çıxdığı gündən keçən bu illər ərzində Elməddin haralarda yaşamamışdı? — çayxana günclərində, təpə üstündə açıq havada, Şəfigildə, ağayi Nəcməddinin işlər müdiri üçün ayırdığı tək otaqda, nəhayət, nəhayət, bərli-bəzəkli gəlin otağında — Zərrintacla birgə!..
 
-Bunların hamısı — hərəsi bir cür onu sıxmışdı, əzmişdi. Özgə paltarı geymiş adam kimi hiss eləmişdi özünü Elməddin. Hətta Zərrintacla yaşadığı o gen-bol, muzəyyən otaqlarda da o, qonağa oxşamışdı.
+Bunların hamısı — hərəsi bir cür onu sıxmışdı, əzmişdi. Özgə paltarı geymiş adam kimi hiss eləmişdi özünü Elməddin. Hətta Zərrintacla yaşadığı o gen-bol, müzəyyən otaqlarda da o, qonağa oxşamışdı.
 
 Ancaq indi... indi bu qədər sıxıntıdan sonra; Şəfinin köməkliyi və bələdçiliyi ilə aldığı otaqlarda yazıq rahatlığa çıxmışdı, sıxıntısız, çəkinmədən yaşayırdı; bu otaqlar elə bil, daha geniş idi, daha işıqlı idi. Düzdü, Zərrintacın otaqları kimi zəngin, bahalı mebellə, xalılarla, çilçıraqlarla bəzənməmişdi, müqayisədə çox sadə idi, kasıbyana idi.
 

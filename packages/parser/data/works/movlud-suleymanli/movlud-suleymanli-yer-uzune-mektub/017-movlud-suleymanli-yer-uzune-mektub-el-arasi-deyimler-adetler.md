@@ -22,7 +22,7 @@ Deyərlər, “yuxudan gec duran gəlinin buzovu arxacda qalar”. İş bilməy�
 
 Aranda xırman ayıdı, yaylaqda ağartı ayı... Təzə evə köçərkən, köhnə evin ocağından od götürərlər.
 
-Toy günü qız evi oçağa gözətçi qoyardı ki, oğlan evi ocaqdan köz oğurlamasın... El arası deyərlər: evin bərəkəti ocağındadır.
+Toy günü qız evi ocağa gözətçi qoyardı ki, oğlan evi ocaqdan köz oğurlamasın... El arası deyərlər: evin bərəkəti ocağındadır.
 
 Deyərlər, hansı ocağın közü dik durdusa o ocağa qonaq gələcək. Deyərlər, gilas ağacının qabığı çıraq kimi
 

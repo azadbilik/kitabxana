@@ -40,7 +40,7 @@ dəvəmin ovsarı ata düşəndə!
 
 Ömrü adam kimi sürə biləydim,
 zülmə zindanımı hörə biləydim,
-İlahim, ölməyib ğörə biləydim
+İlahim, ölməyib görə biləydim
 dəryazlar minnətçi ota düşəndə!
 
 Duyğular korşalar, bükülər dizim,

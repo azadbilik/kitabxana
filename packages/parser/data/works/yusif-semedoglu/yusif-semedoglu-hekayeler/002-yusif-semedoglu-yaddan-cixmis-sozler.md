@@ -52,7 +52,7 @@ Bax, mənim əzizim, mən həmin o şahzadəyəm. İntəhası nə dəmir libası
 
 Lakin dünyaya gəldiyim gündən o nəhəng qışın qanadlarındayam. Biz hey uçuruq, hey işıqlı dünya axtarırıq.
 
-Qardasım, məmləkətimdə, Təbrizdə xəzri əsir... Xəzri!
+Qardaşım, məmləkətimdə, Təbrizdə xəzri əsir... Xəzri!
 
 Əşidirsonmi?!
 

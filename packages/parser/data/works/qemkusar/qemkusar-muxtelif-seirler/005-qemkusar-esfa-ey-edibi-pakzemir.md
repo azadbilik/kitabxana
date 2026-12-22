@@ -17,7 +17,7 @@ Millete pəndin olmaz çağır,
 Fikrini tutdu bir sükuti-əmiq!
 
 Güi saçıb pişkahı-rabində
-Gərçe Qafqaziya elvida eylor!
+Gərçe Qafqaziya əlvida eylor!
 Səni həqq saxlasm penahmdo
 Gy ədibi-müxalisətpərvər!
 

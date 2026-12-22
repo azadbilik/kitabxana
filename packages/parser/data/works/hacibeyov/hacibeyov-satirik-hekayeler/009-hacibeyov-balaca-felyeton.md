@@ -83,7 +83,7 @@ Mən dərhal öz aldığım məvacibi, kişinin halətini mülahizə edib görd�
 
 –Yaxşı, Hacı dayı, dilbilən müsəlman qardaşlarımızın birisi də artıq olsa, nə ziyan edər?
 
-–Xeyr, xeyr, xeyr, xeyr! Mən, sözün doğrusu, haman oğlana nəinki beş manat, hətta beş qəpik də göndərə bilmərəm. Çünki mən göndərdiyim pulla oxuyub, sonra bir rus ovrəti alıb həm məni tanımayacaqdır.
+–Xeyr, xeyr, xeyr, xeyr! Mən, sözün doğrusu, haman oğlana nəinki beş manat, hətta beş qəpik də göndərə bilmərəm. Çünki mən göndərdiyim pulla oxuyub, sonra bir rus övrəti alıb həm məni tanımayacaqdır.
 
 Xülasə Hacı dayıdan əlimi üzüb getdim dəftərxanaya.
 

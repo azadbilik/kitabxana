@@ -151,7 +151,7 @@ Anam çaşqın-çaşqın mənə baxırdı. Qəhqəhə çəkib güldüm, daha da 
 
 – Tilsimli məsələdir, telli-simli, nazlı-sazlı, ul-düzlu! Danış çıxaq tilsimdən!
 
-Anam diqqətlə və məncə qorxa-qorxa ki, oğlunun başına birdən hava gələr məni dinləyirdi. Şübhələri uzaqlaşdırmağa çalışaraq danışmağa başladı çarəsiz. Asta-asta yeriyirdi keçmişin yollarında və danışdıqça mə’nalı-mə’nalı mənə baxırdı və qorxurdu ki, gözlənilməz söz deyərəm, yenə tilsimdən-ovsundan sayıqlamağa başlaram. Batumda olmalarından dedi. Dursunun Bakıya qaçmasından, tacir atalarından, onun inqilabdan sonra xaricə qaçmasından, Lamiyənin qardaşını axtarıb tapmasından və sairə bu kimi mənə dəxli olmayan mətləblərdən danışdı, möhkəm inam-əqidədən, inqilabi hərəkatdan—filandan,—ay səni anam!.. Elə danışırdı ki, sanasan mühazirə oxuyurdu zavodumuzda. Knyaz da iclasımızın sədri...
+Anam diqqətlə və məncə qorxa-qorxa ki, oğlunun başına birdən hava gələr məni dinləyirdi. Şübhələri uzaqlaşdırmağa çalışaraq danışmağa başladı çarəsiz. Asta-asta yeriyirdi keçmişin yollarında və danışdıqca mə’nalı-mə’nalı mənə baxırdı və qorxurdu ki, gözlənilməz söz deyərəm, yenə tilsimdən-ovsundan sayıqlamağa başlaram. Batumda olmalarından dedi. Dursunun Bakıya qaçmasından, tacir atalarından, onun inqilabdan sonra xaricə qaçmasından, Lamiyənin qardaşını axtarıb tapmasından və sairə bu kimi mənə dəxli olmayan mətləblərdən danışdı, möhkəm inam-əqidədən, inqilabi hərəkatdan—filandan,—ay səni anam!.. Elə danışırdı ki, sanasan mühazirə oxuyurdu zavodumuzda. Knyaz da iclasımızın sədri...
 
 Duydu anam:
 

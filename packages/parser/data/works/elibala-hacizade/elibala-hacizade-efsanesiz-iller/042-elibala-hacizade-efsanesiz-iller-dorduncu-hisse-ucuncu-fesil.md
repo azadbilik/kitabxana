@@ -27,7 +27,7 @@ Bəbir atasının üzünə baxıb qəmli-qəmln gülümsündü:
 
 – Bunu yaman dedin, qibləgahım, həqiqətən də belədir.
 
-– Mən bilirəm ki, Rəhgüzər və Elməddin sənin dəstənin ən ləyaqətli üzvləridir, oğul. Onların həbsxanaya düşməsi, ruznamənin bağlanması sizin işə çox böyük ziyan vurub. İş bununla bitmir hələ. Məni qorxudan bir də budur ki, həbs olunan yoldaşlarınızdan, allah eləməmiş, zəiflik göstərsə, satılsa, təşkilatınızın varlığı, umumən yaşaması təhlükə altına düşəcəkdir. Onda sən də kedəcəksən, oğul.
+– Mən bilirəm ki, Rəhgüzər və Elməddin sənin dəstənin ən ləyaqətli üzvləridir, oğul. Onların həbsxanaya düşməsi, ruznamənin bağlanması sizin işə çox böyük ziyan vurub. İş bununla bitmir hələ. Məni qorxudan bir də budur ki, həbs olunan yoldaşlarınızdan, allah eləməmiş, zəiflik göstərsə, satılsa, təşkilatınızın varlığı, ümumən yaşaması təhlükə altına düşəcəkdir. Onda sən də kedəcəksən, oğul.
 
 – Sən mənim üçün qorxursan, qibləgahım?
 

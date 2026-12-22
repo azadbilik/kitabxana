@@ -491,7 +491,7 @@ Hər ulduz dil açıb deyirdi: - Xumar!
 Sənin nə möhtəşəm gözəlliyin var?!
 Camalın süd kimi belə dümağdır,
 Daima sönməyən bir şebçıraqdır.
-Gözəllik sozünün ruhu var səndə,
+Gözəllik sözünün ruhu var səndə,
 Arabir sən bizə qonaq gələndə
 Sayrışan ulduzlar verib baş-başa
 Gözəl camalına qılır tamaşa.

@@ -28,7 +28,7 @@ qoyun qar yeyir, xamda otlayandan sonra xarlanmış qar yoncanın, xam otunun h�
 
 Sağından qabaq qoyunu sulamazlar, deyərlər ki, südünə su yığar. Səhər otunun şehiylə, günortaüstü qara çıxmağı sürüyə bəs edir. Bütün bunlardan sonra sürü sağına gəlir, sağmalı subayı ayrılır. Sağmal sağın bərəsinə keçir, sağıncı çobanlar bərənin ağzında yerlərini tutub sağına başlayırlar. Bütün bunları bərəçi tənzim edir... Budur, minilliklərin dəyişməz yaylaq qaydaları...
 
-Sağın növlərindən ən əsası oyşar sağınıdı, buna sıxma sağın da deyilir. Çirtma sağın da var, tək məmə də adlanır.
+Sağın növlərindən ən əsası oyşar sağınıdı, buna sıxma sağın da deyilir. Çırtma sağın da var, tək məmə də adlanır.
 
 Sağın qurtarandan sonra quzuçunu səsləyirlər. Niyəsə quzuçunu adıyla çağırmazlar. Mən o vaxtlar çox soruşdum çobanlardan, aydınlaşdıra bilmədilər. mənə elə gəlir ki, quzuçunun tanınmaması üçün adsız çağırırlar. Qardaşım da elə dedi: quzuçinin adını bilməsələr yaxşıdı.
 
@@ -141,7 +141,7 @@ Iti alaçığın ağzında yemləməzlər.
 
 Bu dediklərimi bilməyən çobanlara əl çobanı deyərlər.
 
-Kök qoyunlar həmişə sürüdən aralı yatar. Ona gırə də canavar gələndə qıraqdan yapışar. Oğrular da canavardan öyrənib.
+Kök qoyunlar həmişə sürüdən aralı yatar. Ona görə də canavar gələndə qıraqdan yapışar. Oğrular da canavardan öyrənib.
 
 ***
 
@@ -275,7 +275,7 @@ folklor, tarixi numunələrdən uzaq düşməyimizdəndir. Ona görə də milli 
 
 Dərindən yanaşsaq görərik ki, bu hal yalnız çoban məsələsində deyil, bir çox səmtlərdə-istiqamətlərdə də belədir. Son yüzilliklərdə aşığa da münasibət belə oldu, bəlli qüvvələr sazı gözdən salmağa çalışdı. Hardasa bunu bacardılar da... Sazı üzə çıxartmağa çəkindik. Görün nə Süleymanlı
 
-günlərə qaldıq ki, daha dəqiq desək bizi nə günlərə saldılar ki, bunun nə demək olduğunu anlamadan ruslara, ermənilərə qarışıb aşığın geyiminə, papağına sataşmağa başladıq. Zaman da o zaman idi ki, erməni əsilli Paracanov sahibsiz, yiyəsiz mövzü kimi “Aşıq Qərib” dastanından film çəkirdi...
+günlərə qaldıq ki, daha dəqiq desək bizi nə günlərə saldılar ki, bunun nə demək olduğunu anlamadan ruslara, ermənilərə qarışıb aşığın geyiminə, papağına sataşmağa başladıq. Zaman da o zaman idi ki, erməni əsilli Paracanov sahibsiz, yiyəsiz mövzu kimi “Aşıq Qərib” dastanından film çəkirdi...
 
 Azərbaycan Dövlət Tele-Radio Verilişlərində işlədiyim vaxt sədrlərdən biri müavinlərin, baş redaktorların yanında belə bir olmuş hadisəni danışdı: -Günlərin birində Ulu öndərimiz Heydər Əliyevə verilişlərlə bağlı məruzə edirdim. Proqramımızda çıxış edən bir siyasət adamıyla əlaqədar belə bir ifadə işlətdim: Aşıq papağını da qoyub başına,-dedim. Sözümü kəsdi,-Sən də sataşırsan, aşıq papağına, -dedi. -Bil və yadında saxla, aşıqlar minilliklər boyu bizim mədəniyyətimizi, mədəni sərvətlərimizi yaşadanlardır, bir də belə səhv etmə...
 

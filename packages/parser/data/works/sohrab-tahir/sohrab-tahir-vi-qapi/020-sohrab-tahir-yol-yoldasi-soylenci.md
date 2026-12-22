@@ -51,7 +51,7 @@ Olacağı daha yaxşı görürdü,
 Var sevənin ancaq sevgi duyğusu.
 
 Qırx gün idi sevgisinə köləydi.
-Başev gərək bunu önçə biləydi.
+Başev gərək bunu öncə biləydi.
 Onun şahlıq yönü-yolu beləydi,
 Var sevənin ancaq sevgi duyğusu.
 
@@ -136,7 +136,7 @@ Bu, Mindiyar şahı ola, olmaya.
 Bu, Mindiyar şahı ola, olmaya.
 
 Yolkəsənlər karıxdılar, bu kimdir,
-Hər vurumu neçə-neçə ölumdür.
+Hər vurumu neçə-neçə ölümdür.
 Əynindəki şahsayağı geyimdir,
 Bu, Minldiyar şahı ola, olmaya.
 
@@ -335,7 +335,7 @@ Qan üstündə üzməlidir bu şahlıq.
 ***
 
 Sıçrayaraq Boz Qurd çıxdı ortaya,
-Qorxdu bütün cızığından çixanlar.
+Qorxdu bütün cızığından çıxanlar.
 Diş qıcadıb tüklərini qabartdı,
 Qorxdu bütün cızığından çıxanlar.
 
@@ -404,7 +404,7 @@ Göz dağıdır özgəsinə bu birlik.
 
 Mehcə, Qammad ölgün döndü bir daha,
 Umu çəkər gözüacı ölümə.
-Şah ölmağın yanğısında yandılar,
+Şah olmağın yanğısında yandılar,
 Umu çəkər gözüacı ölümə.
 
 Darvideldən yerinc yeri alındı,

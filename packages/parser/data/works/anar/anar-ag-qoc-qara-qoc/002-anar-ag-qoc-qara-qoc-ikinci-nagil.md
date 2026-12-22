@@ -1136,7 +1136,7 @@ O, bu sözü çətinliklə tələffüz etdi. Arağın təsirindəndimi ya bütü
 
 – Kim partlatmışdı Mingcəçevir bəndini? Daxildə çəkişən qüvvələr, kompüterin səhvi nəticəsində raketlərin yolundan sapması, separatçı ya xarici qüvvələr? Açılmamış və heç bir vaxt açılmayacaq sirr...
 
-Məlik bilirdi: Ermənistan atom stansiyasının partlayışı kimi Mingəçevir bəndinin dağılması da tək XXI əsrin deyil, bəlkə də bütün əsrlərin ən böyük fəlakəti, ən nəhəng ekoloji və humanitar musibəti idi. Azərbaycanın bütün aran rayonları su altında qalmışdı. Əhalinin bir hissəsi dağlara qaçmışdı.
+Məlik bilirdi: Ermənistan atom stansiyasının partlayışı kimi Mingəçevir bəndinin dağılması da tək XXI əsrin deyil, bəlkə də bütün əsrlərin ən böyük fəlakəti, ən nəhəng ekoloji və humanitar müsibəti idi. Azərbaycanın bütün aran rayonları su altında qalmışdı. Əhalinin bir hissəsi dağlara qaçmışdı.
 
 Məlik:
 

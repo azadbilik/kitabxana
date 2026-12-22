@@ -263,7 +263,7 @@ Sakit nə isə fikrə getdi, ani sükutdan sonra:
 
 – Yox! — dedi, — olmayıb.
 
-Sakit başının seyrəlmiş tüklərinə əl çəkib köksünü otürdü:
+Sakit başının seyrəlmiş tüklərinə əl çəkib köksünü ötürdü:
 
 – Hayıf!..
 

@@ -71,7 +71,7 @@ Simin bu sözləri deyəndə Elməddin onun dodaqlarından hərarətlə öpdü, 
 
 – Mənim ağıllı körpəm! — dedi.
 
-Ayağa durub geyindi. Simin kiçik otaqda səhər yeməyi hazırladı. Çay töküb ortalığa qoydu. Deyə-gülə yedilər, içdilər. Şəfi toy axşamı Elməddinə bir həftə işə çıxmamaq içazəsi vermişdi. Bu gün Dəftərə getmək vaxtı idi. Ona görə geyinib-kecindi və sual dolu nəzərlərlə Siminə baxdı:
+Ayağa durub geyindi. Simin kiçik otaqda səhər yeməyi hazırladı. Çay töküb ortalığa qoydu. Deyə-gülə yedilər, içdilər. Şəfi toy axşamı Elməddinə bir həftə işə çıxmamaq icazəsi vermişdi. Bu gün Dəftərə getmək vaxtı idi. Ona görə geyinib-kecindi və sual dolu nəzərlərlə Siminə baxdı:
 
 – Mən işə getməliyəm. Mənim körpə gəlinimin etirazı yoxdur ki?
 

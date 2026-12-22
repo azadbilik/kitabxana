@@ -159,7 +159,7 @@ Ancaq Qızbax əlaltıydı, köləydi.
 
 Kölə hara, şah sevgisi haraya,
 Su səpirdi bu ikilik araya.
-Duz dasırdı sevgi açan yaraya,
+Duz daşırdı sevgi açan yaraya,
 Ancaq Qızbax əlaltıydı, köləydi.
 
 ***

@@ -28,7 +28,7 @@ Bayram gəlir, bəzən deyə sevindirir könül məni,
 Baş götürüb uçur yenə xəyalımın ağ yelkəni.
 İnsan uğlu bir ötmürlük sıxıntıdan qurtulalı,
 Səhərlərə müjdə verir hər vicdanın istiqlalı.
-Həyat dərin, nəşə dərin, könül dərin, duygu dərin,
+Həyat dərin, nəşə dərin, könül dərin, duyğu dərin,
 Mən saz tutub şeir yazan aşiqiyəm bu günlərin.
 Ey səhərin ətir saçan, layla deyən sabah yeli!
 Sən mehriban ana kimi oxşadıqca bizim eli

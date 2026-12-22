@@ -31,7 +31,7 @@ Mən onun yolunu düz on yeddi il gözləmişəm, boynu bükük bönəvşə kimi
 
 Səni mən bir dəfə də olsa başıma örtmədim, kəlağay!
 
-Səni mən bir dəfə də olsa barmağıma salmadım, uzük, füruzəyi qaşlı üzük! Siz məni qınamayın. Günah məndə deyil, yox, günah məndə deyil!..
+Səni mən bir dəfə də olsa barmağıma salmadım, üzük, füruzəyi qaşlı üzük! Siz məni qınamayın. Günah məndə deyil, yox, günah məndə deyil!..
 
 ### II
 
@@ -47,7 +47,7 @@ Axı o neyləsin?! Günah onda da deyil, yox, onda da deyil! Bir anlıq sükut..
 
 Bu ani sükut içərisində ömrümün on yeddi ilinə yazılıb qurtarmış həsrət kitabının son sözünü sevinc qarışıq bir kədərlə, gülüş qarışıq göz yaşı ilə demək üçün titrək əlimi ona uzadıram və qırıq bir səslə:
 
-– Xoş gəlmisən, – deyirəm. – Gözlərim dolur, yaş yanaqlarımı yalayır. A Ğ birçəyim cüna altından çıxır, külək, bahar küləyi onları uzümdə oynadır. O, ağ saçlarımı gördumü?!
+– Xoş gəlmisən, – deyirəm. – Gözlərim dolur, yaş yanaqlarımı yalayır. A Ğ birçəyim cüna altından çıxır, külək, bahar küləyi onları üzümdə oynadır. O, ağ saçlarımı gördumü?!
 
 Yox, yox, görməsin, görməsin! O, qadınına və uşaqlarına baxır, başını aşağı salır. Bu, mənim üçün hər şey deməkdir: bu mənim üçün son deməkdir, qovuşmadan əbədi ayrılıq deməkdir. Mən özümü onların yanında artıq hiss elədim. Geri qaçdım, evə gəldim, içəri girib çarpayıya uzandım. Dayana bilmədim. Ev başıma dolandı, qəlbim sıxıldı. Mən əldən-ayaqdan uzaq bir yerdə oturub ağlamaq, ürəyim boşalınca ağlamaq istəyirdim. Evdən çıxdım. Kəndin yaxınlığındakı meşəyə üz qoydum. Yolda qonşu kəndin qızlarından biri mənə rast gəldi:
 

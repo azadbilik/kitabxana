@@ -871,7 +871,7 @@ Bağda da qoymusan?
 
 **Alxas**
 
-Bağda nəyimə lazımdı? Qohum-əqrəbadan başqa orda kim görəçək onu? Onlar onsuzda başıma and içirlər. Amma qəbirstanlığa hər gün səhər-axşam xalq ziyarətə gəlir… Bax sənin yaxşı müşahidə qabiliyyətin var, ancaq heykəlin ayağından aşağıda boş yer olduğuna heç fikir vermisən?
+Bağda nəyimə lazımdı? Qohum-əqrəbadan başqa orda kim görəcək onu? Onlar onsuzda başıma and içirlər. Amma qəbirstanlığa hər gün səhər-axşam xalq ziyarətə gəlir… Bax sənin yaxşı müşahidə qabiliyyətin var, ancaq heykəlin ayağından aşağıda boş yer olduğuna heç fikir vermisən?
 
 **Dəmir bəy**
 

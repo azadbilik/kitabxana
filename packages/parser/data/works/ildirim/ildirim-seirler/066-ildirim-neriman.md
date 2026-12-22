@@ -28,4 +28,4 @@ Viran Şərq elinin yanıqlı səsi...
 Önümüzü kəsən dərəmi, dağmı?
 Uçurumlar bizi qorxudacaqmı?
 Ətrafımız olsa zalımlar dolu.
-Yenə izləyiriz ğetdiyin yolu.
+Yenə izləyiriz getdiyin yolu.

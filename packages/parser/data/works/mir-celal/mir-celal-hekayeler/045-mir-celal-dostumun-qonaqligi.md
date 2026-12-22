@@ -48,7 +48,7 @@ Mən tələsirdim. Qalxıb gedəndə, Mirzə Qulam ev yiyəsi ilə bərabər bir
 
 Ayrılandan sonra daha mən Mirzə Qulamı görmürdüm və tamamilə unutmuşdum. 1930-cu ilin yayında təzəcə tətilə çıxmışdım. Yay maaşını da almışdım. Cibim dolu, kefim saz idi. Gürcüstan kurortlarından birinə istirahətə getməyə hazırlaşırdım. Şəhərə gəlmişdim. Balaca, səliqəli, sulu, ağaclı, bağlı-bağçalı rayon şəhəri yay vaxtı yaxşı olur. Dost-aşna hər tərəfdən məzuniyyət alıb gəlir. Yar-yoldaşla görüşüb əhvallaşırsan, şəhər bağının sərin, musiqili, şənlik axşamlarında gəzirsən...
 
-Acmışdım, yeməkxanaya nahar etməyə gedirdim. Fikrimdə tutmuşdum ki, gedib naharımı yeyərəm, qayıdıb mehmanxanada bir saat istirahət edərəm, axşam geyinib-kecinib, yoldaşlarımla vədələşdiyim yerə - kluba gederəm.
+Acmışdım, yeməkxanaya nahar etməyə gedirdim. Fikrimdə tutmuşdum ki, gedib naharımı yeyərəm, qayıdıb mehmanxanada bir saat istirahət edərəm, axşam geyinib-kecinib, yoldaşlarımla vədələşdiyim yerə - kluba gedərəm.
 
 Bir ortaboylu, qarapaltar adamın qarşımda durduğunu hiss etdim: o, dümdüz dayanmışdı, bığlarının altından yüngülcə qımışırdı, əlini də mənə tərəf uzatmışdı.
 
@@ -142,7 +142,7 @@ Cavan oğlan göstərdikcə, Mirzə seçdi. Şüşələri də lavaşın üstünd
 
 Mən konfet xoşlamadığımı dedim. Mirzə başa saldı ki: "Konfeti yalxı yeməzlər, ancaq uşaqlar elə yeyər. Amma məclisdə içki ilə, kef-damaqla ayrı ləzzəti var! Xanımlar konfetsiz adama kəlmə verib, kəlmə almazlar!..."
 
-Anladım ki, Mirzənin nahar üçün, deyəsən, böyük məclisi olacaqdır. Tədarükünə mane olmaq yaxşı deyil. Konfetin də pulunu verib çıxanda, cibimə fikir verdim. Pulum azalmışdı. Axşam yeməyinə və mehmanxanaçıya bir gecəlik mənzil pulu verməyə ancaq çatardı. Bir də fikirləşdim ki, Mirzə Qulam qanacaqlı adama oxşayır; nə bilirsən: bəlkə mən xərclədiyim pulların hesabını saxlayır. Bəlkə evə çatan kımı ovcuma sayacaq! Bəlkə kişi hazırlıqsız bazara çıxıbmış, məni gördü, qonaqlıq fıkrinə düşdü. Puldan ötrü bir də evə getməmək üçün mənim xərcləməyimə razı oldu, evdə qaytaracaqdır. Bu fikirlərlə məşğul idim. Mirzənin səsi gəldi:
+Anladım ki, Mirzənin nahar üçün, deyəsən, böyük məclisi olacaqdır. Tədarükünə mane olmaq yaxşı deyil. Konfetin də pulunu verib çıxanda, cibimə fikir verdim. Pulum azalmışdı. Axşam yeməyinə və mehmanxanaçıya bir gecəlik mənzil pulu verməyə ancaq çatardı. Bir də fikirləşdim ki, Mirzə Qulam qanacaqlı adama oxşayır; nə bilirsən: bəlkə mən xərclədiyim pulların hesabını saxlayır. Bəlkə evə çatan kımı ovcuma sayacaq! Bəlkə kişi hazırlıqsız bazara çıxıbmış, məni gördü, qonaqlıq fikrinə düşdü. Puldan ötrü bir də evə getməmək üçün mənim xərcləməyimə razı oldu, evdə qaytaracaqdır. Bu fikirlərlə məşğul idim. Mirzənin səsi gəldi:
 
 – Fayton, fayton, bəri sür!
 

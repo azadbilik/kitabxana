@@ -37,7 +37,7 @@ Təlatümə uğramışız həpsimiz,
 Qalmamışdır inan daha səbrimiz.
 Bir sahil yoxmudur çıxa gəmimiz
 Ağlaşır analar, duyan nərədə?
-Seba, yetir sevgilimə sözümü,'
+Səba, yetir sevgilimə sözümü,'
 Mükəddər halımı, gülməz üzümü,
 Yanıqlı ahımı, ağlar gözümü,
 Aşiqlər nərədə, canan nərədə?

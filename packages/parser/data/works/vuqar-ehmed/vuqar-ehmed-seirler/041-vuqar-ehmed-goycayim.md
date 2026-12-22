@@ -31,7 +31,7 @@ Dövlətdən alırlar gücü, ilhamı.
 Bütün Göyçayımız sevir İlhamı,
 Gözəllər gözəli, gözəl Göyçayım.
 
-Cavanşır.Babəkim qəhrəmanların,
+Cavanşir.Babəkim qəhrəmanların,
 Şirvana çox deyir Azərbaycanım.
 Vüqar Əhməd deyir:-xoşdur sabahım,
 Gözəllər gözəli, gözəl Göyçayım.

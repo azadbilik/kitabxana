@@ -11,7 +11,7 @@ order: 32
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BClm%C9%99sin'
 status: DRAFT
 ---
-Gülmesin, hergiz cahanda ruyİ-ürfan, gülmesin,
+Gülmesin, hərgiz cahanda ruyİ-ürfan, gülmesin,
 Çıxmasm şəmsi-temoddun, əhli-vicdan gülməsin.
 
 Gülsün ol kəslər ki, dünyanı xerabistan sevər,

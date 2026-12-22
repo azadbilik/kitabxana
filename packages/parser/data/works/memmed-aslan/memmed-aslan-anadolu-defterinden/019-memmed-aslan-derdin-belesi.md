@@ -45,4 +45,4 @@ Nə ağla sığışar, nə dərkə sənin.
 Sarcılmaz, inşallah, ruhum ucadan!
 Doğar Güneş kimi Fateh gecədən!
 Dünya çaşıb qalır bu bilməcədən,
-Gözlerin kor olar bu görkə sənin!
+Gözlərin kor olar bu görkə sənin!

@@ -172,7 +172,7 @@ O, Sərdarın cavabını gözləmədən ulağı çubuqladı və düzən yol-la g
 
 Axşamüstü, mayak hələ yandırılmamış, rəis bütün işçiləri (burada özü ilə birlikdə cəmi beş nəfər idilər) toplayıb, bugünkü qəzetdən Sovet Məlumat Bürosunun son xəbərini oxudu. Cəbhələrdə əhəmiyyətli bir dəyişiklik baş verməmişdi. Sovet qoşunları bir neçə rayon mərkəzini ələ keçirmişdilər. Sonra atası aşağı enib tövlədə atı və ulağı yemlədi və yuxarıya, növbəyə qalxdı. Qənirə ertədən otağına çəkildi. Bütün qışı peçi yandırılmamış otaqdan rütubət hələ də çəkilməmişdi. Qənirə pəncərəni açdı. Aşağıda, həyətdə yenicə çiçəkləmiş yasəmənin xoş ətri otağa doldu. Bundan elə bil qızın başı hərləndi.
 
-Çarpayısına uzanaraq qollarını boynunun ardında çarpazladı. Gözlərini yumdu. Əzgin və yorğun olsa da, yuxusu gəlmirdi. Gözlərinin qar-qarşısında qırmızı, qara dairəciklər oynayırdı. Onlar gah birləşir, gah ayrılır, rəngdən rəngə düşürdülər, sonra da lap xırdalaşaraq, birdənbire yoxa çıxırdılar. Qənirə bunu ancaq yorğunluğu ilə izah edirdi.
+Çarpayısına uzanaraq qollarını boynunun ardında çarpazladı. Gözlərini yumdu. Əzgin və yorğun olsa da, yuxusu gəlmirdi. Gözlərinin qar-qarşısında qırmızı, qara dairəciklər oynayırdı. Onlar gah birləşir, gah ayrılır, rəngdən rəngə düşürdülər, sonra da lap xırdalaşaraq, birdənbirə yoxa çıxırdılar. Qənirə bunu ancaq yorğunluğu ilə izah edirdi.
 
 Dizləri də sızlayırdı. Ayaqlarının altı dəmrov düşmüş kimi qaşınırdı.
 
@@ -280,7 +280,7 @@ O, qollarını yerə dayaq verərək, ayağa qalxdı.
 
 ### 4
 
-Sakit bir gecə idi. Dəniz də aram-aram uğuldayırdı. Qənirə qüllədə növbədə idi. Mayakın işığı gecənin zil qaranlığını yayaraq, bu zülmət içərisinə işıq ziyası yaydığı zaman Qənirə özünü dilsiz gecegecənin sinəsində yaranmış işıq səltənətində hiss edirdi. Bu zülmətli səssizlik içərisində bir işıq ziyası idi, bir də o. Aşağıda isə dəniz yuxuya getmişdi. Zülmətli göylə qovuşmuş dəniz. Belə gecələrdə göyün harada başladığını, dənizin isə harada bitdiyini müəyyən etmək çətindi. Sağda qaranlığa qərq olmuş doğma kəndləri də murgü vururdu. Mayakdakılar da yatmışdılar. Təkcə o, bir də işıq oyaqdı. Yol göstərən, yol arayan bu xeyirxah işıq.
+Sakit bir gecə idi. Dəniz də aram-aram uğuldayırdı. Qənirə qüllədə növbədə idi. Mayakın işığı gecənin zil qaranlığını yayaraq, bu zülmət içərisinə işıq ziyası yaydığı zaman Qənirə özünü dilsiz gecegecənin sinəsində yaranmış işıq səltənətində hiss edirdi. Bu zülmətli səssizlik içərisində bir işıq ziyası idi, bir də o. Aşağıda isə dəniz yuxuya getmişdi. Zülmətli göylə qovuşmuş dəniz. Belə gecələrdə göyün harada başladığını, dənizin isə harada bitdiyini müəyyən etmək çətindi. Sağda qaranlığa qərq olmuş doğma kəndləri də mürgü vururdu. Mayakdakılar da yatmışdılar. Təkcə o, bir də işıq oyaqdı. Yol göstərən, yol arayan bu xeyirxah işıq.
 
 Qənirənin nəzərləri dənizin üzərinə qara məxmər kimi döşənmiş gecəyə zillənmişdi. Bu dəqiqələrdə onun gözlərinin qarası ilə gecegecənin qaranlığı qovuşmuşdu bir-birinə. Bir azdan «cənub» tərəfdən xır-xırdaca titrək işıqlar göründü. Getdikcə böyüdülər, saflaşdılar. Gəmi idi.
 
@@ -1274,7 +1274,7 @@ Qapını onlar üçün Dərgah kişi açdı. Seyfəli yuxarıda növbədə idi.
 
 – Qənirə, gözlə, mən də çimərliyə gedirəm. Tənəffüsümüzdür. İstəyirəm bir az sərinləyim.
 
-Birgə sahilə gəldilər. İstirahət günü olmasa da, çimərlikdə adam çox idi. Əksəriyyəti uşaqlardı. Yaxınlıqdakı pioner düşərgələri acılan kimi, çimərlikdə axşamadək uşaqlar qaynaşırdı. Çox vaxt sahildə çadırlar qurular və gecəni burada keçirərdilər. İndi isə sahil boş idi. Qənirə çimmək həvəsinə düşdü. Soyunub, suya atıldılar.
+Birgə sahilə gəldilər. İstirahət günü olmasa da, çimərlikdə adam çox idi. Əksəriyyəti uşaqlardı. Yaxınlıqdakı pioner düşərgələri açılan kimi, çimərlikdə axşamadək uşaqlar qaynaşırdı. Çox vaxt sahildə çadırlar qurular və gecəni burada keçirərdilər. İndi isə sahil boş idi. Qənirə çimmək həvəsinə düşdü. Soyunub, suya atıldılar.
 
 Yarım saatdan artıq suda qaldılar. Dəniz sakit və xoş idi. Heç biri sudan çıxmaq istəmirdi. Axırda Gülданә dilləndi:
 

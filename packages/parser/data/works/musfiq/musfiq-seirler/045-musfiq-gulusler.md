@@ -23,7 +23,7 @@ Və başlarız göz yaşları aləmini təvafa.
 
 Gülüş vardır dodaqaltı, gülüş vardır müstəhzi.
 Zəncirləyər uçanları halqalandıqca bəzi
-Bəzi sıçaq görüşlərə doğru yollar göstərir.
+Bəzi sıcaq görüşlərə doğru yollar göstərir.
 
 Fəqət onun gülüşləri bir qönçəyə yaslanan
 Rəngsiz parlaq jalələrdən nümunədir, hər zaman

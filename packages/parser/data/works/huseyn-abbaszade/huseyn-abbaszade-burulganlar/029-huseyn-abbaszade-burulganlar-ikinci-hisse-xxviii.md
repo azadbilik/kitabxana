@@ -273,7 +273,7 @@ Ruhulla bəy Həmidə əyləşməyi təklif elədi. O, tikan üstündə otururmu
 
 Kapitan Ruhulla bəy otağın ortasında duran Çopur Abdullaya baxdı. Həmidin də gözü onda idi. Çopur Abdullanın saçları, qalın bığı çallaşmışdı, alnında qırışlar iz salmışdı. Həmid onu axırıncı dəfə Bakıda görəndən bəri çox düşmüşdü, irəli çıxan qarnı xırdaca gün-bəzə oxşayırdı. Çopur Abdulla dinib-danışmayan Hamıdan xəbər aldı:
 
-– Səsin çıxmır, eloğlu, mənimlə rastlaşmağına sevinmirsən, qurbətdə bir-birimizə arxa olarıq. Qabaqda aramızda nə olub olub, gəl onları yaddan çıxaraq. İndi ayrı məqam, ayrı işlər var, gücümüzü onlara sərf eləyək.
+– Səsin çıxmır, eloğlu, mənimlə rastlaşmağına sevinmirsən, qürbətdə bir-birimizə arxa olarıq. Qabaqda aramızda nə olub olub, gəl onları yaddan çıxaraq. İndi ayrı məqam, ayrı işlər var, gücümüzü onlara sərf eləyək.
 
 Həmid cavab verməyə tələsmədi. Çopur Abdulla səmimiyyət göstərdi:
 

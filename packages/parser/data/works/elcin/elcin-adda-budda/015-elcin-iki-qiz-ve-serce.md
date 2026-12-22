@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Maşınımda işdən evə qayıdırdım və tinlərdən birinin qabağında qırmızı işıq bizi saxladı.
 
-Qarşıdakı səki ilə bizə tərəf iki qız gəlirdi: ozündən razı, həddən artıq dəblə geyinmiş, ding-ding dingildəyən və bütün görkəmləri ilə, yerişləri, gülüşləri ilə aləmə meydan oxuyan iki qız.
+Qarşıdakı səki ilə bizə tərəf iki qız gəlirdi: özündən razı, həddən artıq dəblə geyinmiş, ding-ding dingildəyən və bütün görkəmləri ilə, yerişləri, gülüşləri ilə aləmə meydan oxuyan iki qız.
 
 Küçə ilə o tərəf-bu tərəfə gedib-gələn adamlar elə bil ki, bu qızlar üçün sıfır idi, elə bil ki, bu qızlar dağın zirvəsində, adamlar isə dərənin dibində idi və dünya açıq-aşkar bu qızların vecinə deyildi.
 

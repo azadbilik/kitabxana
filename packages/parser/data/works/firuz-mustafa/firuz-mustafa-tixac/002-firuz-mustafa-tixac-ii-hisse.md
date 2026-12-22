@@ -483,7 +483,7 @@ Niyəsini sonra deyərəm. Ə, ən boyük tıxac elə buradadır! *(Pauza)*. Bil
 
 **Tamada** — 
 
-– O kiminləsə telefonla danışırdı... Deyəsən, toy karvanının ağzını geri döndərmək isteyir... Hər halda, özünüz danışıb məsələni yoluna qoyun.
+– O kiminləsə telefonla danışırdı... Deyəsən, toy karvanının ağzını geri döndərmək istəyir... Hər halda, özünüz danışıb məsələni yoluna qoyun.
 
 **Bəyin atası** — 
 

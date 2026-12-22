@@ -18,12 +18,12 @@ Batdı batmagına inanmadıgım
 Birdən bəxtimin də yuxusu gəldi,
 Yatdı yatmagına inanmadıgım.
 
-Bagda gülüm soldu, cənnətdə tubum
-Bir payız axsamı çatdı qürubum
+Bağda gülüm soldu, cənnətdə tubum
+Bir payız axşamı çatdı qürubum
 Çatdı çatmagına inanmadığım.
 
 Üzümdə zəlzələ, ruhumda qiyam
-Dartdı əllərimdən o biri dunyam
+Dartdı əllərimdən o biri dünyam
 Dartdı dartmağına inanmadığım.
 
 Axır hesabımı verdi əlimə,

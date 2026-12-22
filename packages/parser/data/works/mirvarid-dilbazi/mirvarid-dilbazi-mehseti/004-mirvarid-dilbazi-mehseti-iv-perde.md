@@ -187,7 +187,7 @@ Onu məndən alsa, nə qazanar şah!
 **Şah**
 Şairə, qələmin küfür saçanda,
 Qadınsan, qapını yadlar açanda,
-Məclislər düzəldib, reqs edəndə sən,
+Məclislər düzəldib, rəqs edəndə sən,
 Söylə, şah önündə nə deyəcəksən?
 
 **Məhsəti**

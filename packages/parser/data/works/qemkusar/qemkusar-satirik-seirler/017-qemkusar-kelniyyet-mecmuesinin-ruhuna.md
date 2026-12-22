@@ -23,19 +23,19 @@ Fikr eyləmiyirdin heç özün bircə, ay axmaq,
 Murdarla təmiz müşkül olur qılsalar ülfət.
 
 Caizdi ki, ruslarla gedib mömini-dindar
-Versin el-ələ, eylesin üst-başmı mırdar?
+Versin el-ələ, eyləsin üst-başmı mırdar?
 Başdan-ayağe söylədiyin qandı, a kaftar,
 Bidetdi, bu bidetdən elə tövbə, nedamət.
 
 İnsafdır etmək bu qədər məsxərə xalqı,
 Diksindirib adatına birdən-birə xalqı,
-Bədnam eləmək, hecv eləmək boş yerə xalqı?
+Bədnam eləmək, həcv eləmək boş yerə xalqı?
 Dözməz beie tövhinlərə ərbabi-həmiyyət.
 
 Yetdin yetənə, yetməyənə bir təpik atdın,
 Vicdanını, imanını bircə pula satdm,
 Şeyxİ, qazım, xanı, bəyi bir-birə qatdın,
-İcma eleyib qıldılar axır sənə nifrət.
+İcma eləyib qıldılar axır sənə nifrət.
 
 Tutdun yaxasından Bakımn həftede y a zdm ,
 Milyonçu, zavodçu demədən2 beyninİ qazdm,
@@ -45,7 +45,7 @@ Saldın Bakıya həftədə bir şuri-qİyamət.
 Sancdın hamım, birbabir oldu səne bədxah,
 Çün qarğıya düşdün, səni tutdu belə, Allah.
 İsterdin edeydin hamını mürtədü gümrah,
-Dindarlann batini gösterdi kəramət.
+Dindarlann batini göstərdi kəramət.
 
 Axır səni atdı bakulu, eylədi bayqot,
 Dəftı etmək üçün qazdı qəbir, sazladt tabut,

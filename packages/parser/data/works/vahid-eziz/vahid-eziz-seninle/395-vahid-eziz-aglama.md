@@ -19,7 +19,7 @@ gözümü silsəm, ağlama.
 
 Alış yuxular yozmağa,
 üçkünc məktublar yazmağa,
-gedirəm sənğər qazmağa –
+gedirəm səngər qazmağa –
 yaralı gəlsəm, ağlama.
 
 Tellərini aç, gözəlim,

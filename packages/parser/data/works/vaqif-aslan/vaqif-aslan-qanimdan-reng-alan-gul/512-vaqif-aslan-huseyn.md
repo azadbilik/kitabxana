@@ -113,7 +113,7 @@ Qışdan sonra bahar gələr, Hüseyn.
 Üstümüzə çiçək ələr, Hüseyn.
 
 Miskin Abdal, Aşıq Alı ocağı
-Ələsgərə oldu ana quçağı.
+Ələsgərə oldu ana qucağı.
 Alan oldu əlimizdən o çağı,
 “Keçər dövran, belə qalmaz”, Hüseyn.
 Bu olanlar bir də olmaz, Hüseyn.

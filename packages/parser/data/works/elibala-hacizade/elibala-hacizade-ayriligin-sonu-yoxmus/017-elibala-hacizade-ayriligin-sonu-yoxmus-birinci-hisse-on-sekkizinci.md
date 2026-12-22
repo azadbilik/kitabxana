@@ -87,7 +87,7 @@ Munis, deyəsən, ilk heyranlığın əlindən yaxasını qurtarıb yenə əvvə
 
 – Bilsəydiz gedərdim, axtarıb tapardım, qaytarıb gətirərdim...
 
-– Elə tapmaq olmaz... Munis, pulunuz qürtarıb, hə?
+– Elə tapmaq olmaz... Munis, pulunuz qurtarıb, hə?
 
 – Siz verən pul?
 

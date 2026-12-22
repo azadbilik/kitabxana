@@ -52,7 +52,7 @@ Daha fəryad eləmə, cümlə sözün oldu yalan.
 Sən də izhari əqidə elə bir, Mirzə Məmi,
 Boş görüb mərəkəni eşşəyi çox çapdı əmi,
 Həqqi kəşf eyləgilən əldə tutarkən qələmi,
-Elm ilə rovnəq alıb ərzü səmavatü zaman,
+Elm ilə rövnəq alıb ərzü səmavatü zaman,
 Daha fəryad eləmə, cümlə sözün oldu yalan.
 
 Çox biləndir, çıxarıb din ilə Qurana qələt,

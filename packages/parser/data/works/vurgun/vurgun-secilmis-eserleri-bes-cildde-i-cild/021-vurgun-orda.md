@@ -21,7 +21,7 @@ Müxtəlif dərdlərim və qayğılarım
 Orda, o ilahi çöhrədə gülər,
 Qarşımda saraylar, taclar bükülər.
 Həm də bidətlərdən, dürlü imandan
-Bir əsər görunməz, çünki hər yandan
+Bir əsər görünməz, çünki hər yandan
 Hər qəlbə müsavi məşəllər doğar,
 Bütün məsləkləri bir məslək boğar:
 Bu isə yaşamaq, həm yaşatmaqdır,

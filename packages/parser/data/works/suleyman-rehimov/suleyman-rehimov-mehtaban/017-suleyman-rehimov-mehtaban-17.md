@@ -51,7 +51,7 @@ Qoca xan qızışdı:
 
 – Ərmağanın əli ilə qoca Həlaku bizim hamımızı zəhərlədə bilər! – deyə qoca xan qıvrılıb-açıldı. – Dədə-baba ədusi çal-cod pədər süxtə hər cinayətə desən gedə bilər!
 
-– Xudaya, mən bilmirəm bunca amansızlıq nə üstündədir? – Məhtaban gözlərini gəzdirdi, – bu qədər qovğa nəyə göredir, nə üstündədir?
+– Xudaya, mən bilmirəm bunca amansızlıq nə üstündədir? – Məhtaban gözlərini gəzdirdi, – bu qədər qovğa nəyə görədir, nə üstündədir?
 
 – Hamısı Ərdaha mülkünün vərəsəliyi üstündə!
 

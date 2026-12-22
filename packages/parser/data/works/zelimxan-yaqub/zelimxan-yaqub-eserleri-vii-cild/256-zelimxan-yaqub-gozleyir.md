@@ -23,7 +23,7 @@ Düzə dirsəklənən dağlara dönüb,
 Əli çənəsində məni gözləyir.
 
 Nə həsrət tükənər, nə ağrım, acım,
-Quruyur fəsəlim, soyuyur sacım.
+Quruyur fəsəlim, soyuyur saçım.
 “Qaqam hanı” deyir dil açan bacım,
 Gözü nənəsində, məni gözləyir.
 

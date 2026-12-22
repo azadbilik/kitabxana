@@ -17,7 +17,7 @@ Her məmləkətin pullulan xürrəmü xəndan,
 pulsuzlan giryan.
 Çöllərdə, çemenlerdə gözəl güllər açıldı,
 ətrafa saçıldı.
-Bir başqa təravətde olub qönçələr elvan,
+Bir başqa təravətde olub qönçələr əlvan,
 dər terfı-gülüstan.
 Keflənmək üçün düşmüş ələ yaxşı bəhanə,
 her tacirə, xanə,
@@ -33,11 +33,11 @@ Bayram bizə miras yetişdi, əgər İran
 oldu dəxi viran.
 MİIEətlər ayıldı, bu işin tərkini qıidı,
 təkliflni bildi.
-Indı bizə məxsus qahb məhz bu meydan,
+İndi bizə məxsus qahb məhz bu meydan,
 yox başqa bir insan.
 Matəm zedəra, eyd bəvəd matəmi-digər',
 boşdur belə sözlər.
-Matəmzadədir gerçi həqiqətdə müselman,
+Matəmzadədir gərçi həqiqətdə müselman,
 sən olma herasan.
 Kimdir belə təfrih tle dünyada dolansın,
 bu iəzzeti qansın?
@@ -51,7 +51,7 @@ bədnam elə hər an.
 bayraımm da xar,
 Qoyma ola, Türkiyyedə ger qopsa da tufan,
 sən qem yemə ondan.
-Baxma ki, hər evdən ucalır nalevü feryad,
+Baxma ki, hər evdən ucalır nalevü fəryad,
 yoxdur edən imdad.
 Olsa bütün aləm hamısı gürüsnə, üryan,
 sən eyləmə ehsan.
@@ -60,12 +60,12 @@ sür zövqü səfanı,
 Bayram günüdür, al yanına bir gözəl, oğlan,
 qıl camnı qurban.
 Keflen gecə-gündüz,
-Xerc et pulu yüz-yüz.
+Xərc et pulu yüz-yüz.
 Çaldır nağaram,
 Düş ortalığa süz.
-Qoy alemi heyran,
+Qoy aləmi heyran,
 Olsan da pəşiman...
 Axırda deyərsən:
-Lenət sənə, şeytan!
+Lənət sənə, şeytan!
 
 - "Molla Nəsrəddin”, 8 mart 1913, N 8

@@ -40,7 +40,7 @@ Yolunu “candan baxıb müəyyənləşdirərək yeriməyi və bununla iki düny
 
 Şair özgüdərlikdən (eqoizmdən) uzaq,  mənfəət məqsədi daşımayan bir həyatı vəsf edir. Onun fikrincə, bütün maddi imkanların dəyəri onların mənəviyyata xidməti ilə ölçülür. Nizamiyə görə, məsələn, varlılığın öz-özlüyündə heç bir dəyəri yoxdur. “Qızıl yalnız müəyyən bir məqsəd sikkəsini daşıdığı zaman dəyərlidir!”.
 
-Ideal yolunda mətanət göstərib çətinliklərə qatlanmaq qədər yüksək bir şey yoxdur; çünki belə bir “riyazət” məktəbini keçməyən insanlıq şərəfini qazana bilməz. Müvəffəqiyyətin yeganə vasitəsi zəhmət və dözümlülükdür.
+İdeal yolunda mətanət göstərib çətinliklərə qatlanmaq qədər yüksək bir şey yoxdur; çünki belə bir “riyazət” məktəbini keçməyən insanlıq şərəfini qazana bilməz. Müvəffəqiyyətin yeganə vasitəsi zəhmət və dözümlülükdür.
 
 Doğrudur, bu yol çətindir, yoxuşludur; zindanlarla doludur. Amma unutmaq lazım deyil ki, həqiqi və ideal sahibi olan insan üçün zindan – bir şərəf pilləsidir.
 

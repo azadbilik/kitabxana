@@ -123,7 +123,7 @@ Daha dirrik, deyən, bircə içimdi,
 Bəs bir belə Tanrı görən nəçindi,
 Bəs hardadır könlüyuxa Tanrılar.
 
-El qırıldı çöl qaraldı ölumdən,
+El qırıldı çöl qaraldı ölümdən,
 İsti-isti əsən doğu yelindən,
 Biz yalvaraq kimə Tanrı dilində,
 Bəs hardadır könlüyuxa Tanrılar.

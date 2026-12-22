@@ -28,7 +28,7 @@ Dəriğa sənin sərf edən qeyrətin- tək,
 Bu yolda çəkən rəncilə zəhmətin.
 
 Qəza xanəyi- qəlbi yıxmaqdadır
-Çəkən zəhmətin puca çıxmaqdadır.
+Çəkən zəhmətin puça çıxmaqdadır.
 
 Bu gərdü qubar, bu bihədd- sipah,
 Qabaqda ucalmış dirəfşi- siyah.

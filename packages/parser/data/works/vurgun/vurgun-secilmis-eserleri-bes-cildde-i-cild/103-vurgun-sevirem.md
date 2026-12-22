@@ -41,7 +41,7 @@ Ay kimi saf dolan, gün kimi açıq.
 Keçmişin üstünə qələm çəkərək,
 Vuruş meydanında vuruşmağa çıx,
 Ay kimi saf dolan, gün kimi açıq!
-Bu son sozlərimi qulağından as!
+Bu son sözlərimi qulağından as!
 Dünyada, hər günün bir hökmü vardır.
 Vaxtını almasın nə toy, nə də yas,
 Gurlayan səsinlə "irəli!" hayqır;

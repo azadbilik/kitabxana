@@ -78,13 +78,13 @@ Bəli, Gəldiyevin belə dostları var idi.
 
 Cəmiyyətin həyatı, ictimai mübarizələr haqqında Gəldiyevin fikri qapalıdır. Bu barədə ondan soruşanda acığı da tutur.
 
-Bu nə sözdür, mən necə ki, bir kommunist, bütün bu mesələlərə kommunistcəsinə baxıram.
+Bu nə sözdür, mən necə ki, bir kommunist, bütün bu məsələlərə kommunistcəsinə baxıram.
 
 Amma onun qəlbinə-qılığına girməyi bacaran hünərli və fəndgir bir adam olsa, boş damarından tutar, Gəldiyev ürəyinin qapağını tas-kabab qapağı kimi götürər, orada nələrin qaynayıb-qarışdığı aydın görünər.
 
 Belə hünərli adam tapıldı, o gündən də Gəldiyev kələfçənin ucunu itirdi.
 
-İsti yay axşamlarının birində Gəldiyev dostu İslam Verdiyevlə, bir də Verdiyevin rayondan gəlmiş yoldaşı Qurban ilə pivəxanada əyləşib pivə içirdilər. Pivəxana ağzına qədər dolu idi. Pivə vardı, yer yox idi. Qapı ağzında azı bir otuz-qırx nəfər dayanıb, boyun-boğazlarının tərini silirdilər. İşçilər istiyə baxmadan od kimi işləyirdilər. Ağzından köpük daşan sərin pivə dolu, tərləmiş şüşə qabları bəzən qucaq-qucaq daşıyırdılar. Müştərilər də istinin gücündən yar-yoldaşın həvəsindən, bir az da pivənin öz təsirindən içdikcə içirdilər. Qapı ağzında dayananlar həsrət çəkir, ayaqlarının birini qoyub birini götürür, divara söykənir, içənlərin lap gözünün içinə baxırdılar. Atəş göstərən bu baxışları ilə deyirdilər: "Bəsdir də, bir insafın olsun. Dur, qoy biz də sərinləyək!". İçənlər isə həris nəzərləri gördükcə daha da iştahaya gəlir, ciblərinin küncünədək töküşdürür, təzədən sifariş verirdilər. Ona görə də gözlərini dayananların nəzərindən yayındırmağa çalışırdılar. Birisi gəlib kürsüyə söykənsə ki: "Sizin yerinizi tutmaq olarmı?", onlar elə vəziyyət alırdılar ki, fıkirlərini üzlərindən oxumaq olurdu: "Durası deyiləm, ayrısını gör! Ayaq üstə qalarsan!".
+İsti yay axşamlarının birində Gəldiyev dostu İslam Verdiyevlə, bir də Verdiyevin rayondan gəlmiş yoldaşı Qurban ilə pivəxanada əyləşib pivə içirdilər. Pivəxana ağzına qədər dolu idi. Pivə vardı, yer yox idi. Qapı ağzında azı bir otuz-qırx nəfər dayanıb, boyun-boğazlarının tərini silirdilər. İşçilər istiyə baxmadan od kimi işləyirdilər. Ağzından köpük daşan sərin pivə dolu, tərləmiş şüşə qabları bəzən qucaq-qucaq daşıyırdılar. Müştərilər də istinin gücündən yar-yoldaşın həvəsindən, bir az da pivənin öz təsirindən içdikcə içirdilər. Qapı ağzında dayananlar həsrət çəkir, ayaqlarının birini qoyub birini götürür, divara söykənir, içənlərin lap gözünün içinə baxırdılar. Atəş göstərən bu baxışları ilə deyirdilər: "Bəsdir də, bir insafın olsun. Dur, qoy biz də sərinləyək!". İçənlər isə həris nəzərləri gördükcə daha da iştahaya gəlir, ciblərinin küncünədək töküşdürür, təzədən sifariş verirdilər. Ona görə də gözlərini dayananların nəzərindən yayındırmağa çalışırdılar. Birisi gəlib kürsüyə söykənsə ki: "Sizin yerinizi tutmaq olarmı?", onlar elə vəziyyət alırdılar ki, fikirlərini üzlərindən oxumaq olurdu: "Durası deyiləm, ayrısını gör! Ayaq üstə qalarsan!".
 
 Belə bir həngamədə Gəldiyevgil arxayın əyləşmişdilər. Onların stolu pəncərə tərəfdə idi. Bir az o yanda bir cavan gəlin, iki nəfər də oğlan oturmuşdu. Pivəxanaya girən kimi Gəldiyev gəlini görmüşdü.
 
@@ -130,7 +130,7 @@ Verdiyev Gəldiyevi Ağca xanıma təqdim edəndə "tələbə" deməsi ona bərk
 
 Ağca xanım dizi üstə qoyduğu redikuluna baxa-baxa dedi:
 
-– Partnixaya gelmişdim. İt qızı da məni zavtra-zavtraya salmaqdan təngə gətirib. Platiyam hazır deyil, istidən boğulurdum, dedim, bir stəkan sərin pivə içim, ürəyim yanırdı.
+– Partnixaya gəlmişdim. İt qızı da məni zavtra-zavtraya salmaqdan təngə gətirib. Platiyam hazır deyil, istidən boğulurdum, dedim, bir stəkan sərin pivə içim, ürəyim yanırdı.
 
 Gəldiyev söhbətə qarışdı.
 
@@ -170,7 +170,7 @@ Verdiyev Qurbanı susdurmaq istədi: "Toxta!".
 
 Gəldiyev kiridi. Qurban elə bildi ki, o pərt olub, daha danışmaq istəmir. Ancaq belə deyildi. Gəldiyev ayrı şey düşünürdü:
 
-– Yoldaş Qurban burada bir təzə söz danışdı. Guya gözəllik bədbəxtlikdir, nesçastiyedir. Qurban ağıllı adamdır, amma mən ha fıkirləşirəm, bu sözü başıma yerləşdirə bilmirəm.
+– Yoldaş Qurban burada bir təzə söz danışdı. Guya gözəllik bədbəxtlikdir, nesçastiyedir. Qurban ağıllı adamdır, amma mən ha fikirləşirəm, bu sözü başıma yerləşdirə bilmirəm.
 
 – Hansı sözü başına yerləşdirə bilmirsən? Qurbanın ağıllı olmağınımı?
 
@@ -214,7 +214,7 @@ Gəldiyev kişiləndi:
 
 – Bizə nə deyərlər, ay Ağca xanım! Deməzlər bəs üç başı papaqlıdan bir qanacaqlı tapılmadı?..
 
-Onlar Kommunist küçəsindən diklənib, sağa buruldular. Oradan da qaranlıq, tərəddüdsüz döngələrin birinə keçib, gözdən itdilər. Gəldiyev bu görüşdən sonra Ağca xanımın həyat yoluna beləd oldu. Bildi ki, o Zakirbəyovlardandır. Firavan güzəran görmüş adamdır. Altı ay ərdə olub. Xasiyyətləri tutmadığından ayrılıblar. Dörd yaş yarımlıq bir oğlu var, övlad haqqı verirlərsə də almır, ehtiyacı yoxdur. Özü işləmək istəyir.
+Onlar Kommunist küçəsindən diklənib, sağa buruldular. Oradan da qaranlıq, tərəddüdsüz döngələrin birinə keçib, gözdən itdilər. Gəldiyev bu görüşdən sonra Ağca xanımın həyat yoluna bələd oldu. Bildi ki, o Zakirbəyovlardandır. Firavan güzəran görmüş adamdır. Altı ay ərdə olub. Xasiyyətləri tutmadığından ayrılıblar. Dörd yaş yarımlıq bir oğlu var, övlad haqqı verirlərsə də almır, ehtiyacı yoxdur. Özü işləmək istəyir.
 
 Ağca xanım keçmiş ərini deyəndə, rıədənsə, Gəldiyev Zoyanı xatırlamadı. Ancaq övlad haqqı adı gələndə xəyal elədi ki: "Deyəsən, taleyimiz arasında oxşayış var. O, nəcibdir, aliment istəmir, mənimki nanəcibdir, əl çəkmir". Ürəyinə gəldi ki: "Belə şeyin üstünü vurmazlar".
 
@@ -340,7 +340,7 @@ Gəldiyev ha inandırırdı:
 
 Ağca xanım tərəfdən Gəldiyevi tanıyanlar isə ədəb-ərkanla təbrik edirdilər: "Mübarək olsun, amma bizi toya çağırmadm ha..." Gəldiyev bunlardan da danırdı.
 
-– A kişi, evlənmək nədir, zad nədir, məktəbi qurtarmaymca elə şey fıkrimə gəlmir.
+– A kişi, evlənmək nədir, zad nədir, məktəbi qurtarmaymca elə şey fikrimə gəlmir.
 
 * * *
 
@@ -518,7 +518,7 @@ Gəldiyev şeir ilə cavab verdi:
 
 – Hara getsən səninlə mən də varam...
 
-Ağca xanım şüşəbəndi təzə salınmış, hələ rənglənməmiş bir dükanın qapısında dayandı. Əvvəlcə Gəldiyevi itələdi, dalınca özü girdi. Gəldiyev güman elədi ki, haradırsa Ağca xanımın işi var. Tək gelməyi münasib bilməyib.
+Ağca xanım şüşəbəndi təzə salınmış, hələ rənglənməmiş bir dükanın qapısında dayandı. Əvvəlcə Gəldiyevi itələdi, dalınca özü girdi. Gəldiyev güman elədi ki, haradırsa Ağca xanımın işi var. Tək gəlməyi münasib bilməyib.
 
 Bura darısqal, alçaq, yarımqaranlıq bir otaq idi. Ancaq səliqədə idi. Sağ və sol tərəfdə köhnə, uzun kürsülər qoyulmuşdu. Bir neçə adam oturub gözləyirdi. Gəldiyev gülə-gülə soruşdu:
 

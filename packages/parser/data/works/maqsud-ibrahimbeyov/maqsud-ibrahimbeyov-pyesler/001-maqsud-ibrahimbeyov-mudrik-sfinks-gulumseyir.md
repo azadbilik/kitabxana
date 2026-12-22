@@ -2513,7 +2513,7 @@ Bu nədir, deyəsən, ruh düşkünlüyünə qapılmısan?
 
 **Seymur**
 
-İstəyirsən ruh düşgülüyü de, istəyirsən qəm dəryası... Tam səmimiyyətlə deyirəm, ömrümdə təsəvvür edə bilməzdim ki, insan bu dərəcədə ümidsizliyə dücar olarmış. Bircə şeyi başa düşə bilmirəm, necə oldu ki, özüm öz əlimlə evimi yıxdım. Heç bilirsən necə xoşbəxt idim! Ancaq qədrini bilmədim. Məni elə bir məhəbbətlə sevən qadını uçuruma sürüklədim. Öz əlimlə hər şeyi dağıtdım.
+İstəyirsən ruh düşgülüyü de, istəyirsən qəm dəryası... Tam səmimiyyətlə deyirəm, ömrümdə təsəvvür edə bilməzdim ki, insan bu dərəcədə ümidsizliyə düçar olarmış. Bircə şeyi başa düşə bilmirəm, necə oldu ki, özüm öz əlimlə evimi yıxdım. Heç bilirsən necə xoşbəxt idim! Ancaq qədrini bilmədim. Məni elə bir məhəbbətlə sevən qadını uçuruma sürüklədim. Öz əlimlə hər şeyi dağıtdım.
 
 **Peter**
 
@@ -2897,7 +2897,7 @@ Konkret kimləri satmısız?
 
 **Lənkəranski**
 
-Hamısını. Onların güllələnməsində də istirak etmişəm.
+Hamısını. Onların güllələnməsində də iştirak etmişəm.
 
 **Seymur**
 

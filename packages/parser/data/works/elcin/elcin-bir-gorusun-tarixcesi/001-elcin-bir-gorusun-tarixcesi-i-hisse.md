@@ -589,7 +589,7 @@ Sarı hamamın arxa tərəfində, yuxarıda balaca bir pəncərə vardı və bu 
 
 Məmmədağa, elə bil, yuxudaydı və bura necə gəldiyini heç özü də bilmirdi; o, başa düşürdü ki, Mirzoppaya qoşulub bura gəlməyi çox pis işdi və burasını da başa düşürdü ki, bir halda ki, Mirzoppa it kimi iyləyə-iyləyə gəlib bu balaca pəncərəni tapıb, deməli, dünyanın ən alçaq adamıdı və alçağa qoşulmaq da alçaqlıqdı; o qaçıb buradan getmək istədi; buranın nəm havası az qalırdı onun ürəyini bulandırsın, amma elə bil ki, nəsə maqnit kimi onu özünə çəkib burada saxlayırdı, həm də, daha gec idi, indi buradan qaçıb getsəydi, Mirzoppanın yanında, doğrudan da, maymaq olacaqdı, onun ürəyindən bir inilti keçdi ki, tezcə qurtaraydı bütün bu əhvalat.
 
-– Hələ kişilər çimir.... - Mirzoppa qulaqlarını şəkləyib həmin balaca pəncərədən gələn tas-ləyən səsinə, su şappıltısına qulaq asırdı, çimənlərin kişi, ya arvad olduğunu bu səbəbdən bilirdi və Məmmədağaya məlum oldu ki, Mirzoppa bu quşxananın yanında az geçələr keçirməyib.
+– Hələ kişilər çimir.... - Mirzoppa qulaqlarını şəkləyib həmin balaca pəncərədən gələn tas-ləyən səsinə, su şappıltısına qulaq asırdı, çimənlərin kişi, ya arvad olduğunu bu səbəbdən bilirdi və Məmmədağaya məlum oldu ki, Mirzoppa bu quşxananın yanında az gecələr keçirməyib.
 
 Göyərçinlər adam hiss eləyib quruldamağa başladı və bu qurultu Məmmədağanın ürəyini daha da artıq döyündürdü. Mirzoppa tərləmiş əli ilə Məmmədağanın biləyindən tutub:
 

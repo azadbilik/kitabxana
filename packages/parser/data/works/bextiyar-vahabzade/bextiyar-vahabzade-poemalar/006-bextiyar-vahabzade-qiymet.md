@@ -377,7 +377,7 @@ Bu gülüş düzlüyün sapını qırdı,
 Onun gülüşündə haqq ağlayırdı.
 O çatdı qəsdinə... Dikəldi...
 Bəs mən?
-İndi mən əyilib dondüm yumağa.
+İndi mən əyilib döndüm yumağa.
 Demək, şirnikdirdim onu indidən,
 Özgənin haqqını oğurlamağa...
 

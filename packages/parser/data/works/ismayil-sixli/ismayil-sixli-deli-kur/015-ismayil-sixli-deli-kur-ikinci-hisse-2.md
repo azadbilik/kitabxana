@@ -130,7 +130,7 @@ Elə həmin axşam Semyonov Aleksey Osipoviçi yanına çağırdı. Olqa Konstan
 
 – Mən onun haqqında çox eşitmişəm. Əsərlərini oxumuşam. Böyük zəkadır.
 
-– Elə bəzilərini də qorxuya salan budur. Çayınızı için. Olqa Konstantinovna, deyesən, Aleksey Osipoviçin çayını təzələyəsi olacaqsınız.
+– Elə bəzilərini də qorxuya salan budur. Çayınızı için. Olqa Konstantinovna, deyəsən, Aleksey Osipoviçin çayını təzələyəsi olacaqsınız.
 
 Hə, indi mən Sizə arxayınam. Əməli təkliflərinizi yazın, fikrinizi mənə bildirin. Hər şeydən əvvəl şagirdlərin haqqında düşünmək lazımdır.
 

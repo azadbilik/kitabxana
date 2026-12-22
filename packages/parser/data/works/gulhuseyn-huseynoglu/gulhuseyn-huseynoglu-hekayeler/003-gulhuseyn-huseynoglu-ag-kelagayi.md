@@ -167,7 +167,7 @@ Gözəl bir yaz səhəri idi.
 
 Çiçəklər çətir kimi ağacların budaqlarını örtmüşdü.
 
-Mahiyyə bu gün çox erkən oyandı. Bahar xalaya dəymək üçün tələsdi. Lakin qapıya yetişər-yetişməz poçtalyonla qabaqlaşdı. Poçtalyonun əlində məktub vardı. Mahiyyə ünvanına baxdı. Sevinçi yerə-göyə sığmadı, zərfi alıb evə qaçdı. İçəri girən kimi:
+Mahiyyə bu gün çox erkən oyandı. Bahar xalaya dəymək üçün tələsdi. Lakin qapıya yetişər-yetişməz poçtalyonla qabaqlaşdı. Poçtalyonun əlində məktub vardı. Mahiyyə ünvanına baxdı. Sevinci yerə-göyə sığmadı, zərfi alıb evə qaçdı. İçəri girən kimi:
 
 – Bahar xala, məktub... Rövşəndən!.. Muştuluğumu ver! — deyərək onun boynuna sarıldı, dodaqlarından öpdü.
 

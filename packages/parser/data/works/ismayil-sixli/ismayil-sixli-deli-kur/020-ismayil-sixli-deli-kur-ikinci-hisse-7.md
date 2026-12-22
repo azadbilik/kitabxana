@@ -22,7 +22,7 @@ Kişinin zahirən laqeyd, bir qədər də kobud şəkildə yoğun səslə dediyi
 
 – Qoy dursun, uşaqlar aparar.
 
-Mələk bu sözlərdə özünə qarşı bir qayğının olduğunu duydu. İndiyə qədər heç kəsdən nəvaziş görməyən bu qadın dikəlib ərinin üzünə baxdı. Zahirən kobud görünən bu enlikürək, qarayanız kişinin ürəyindən nələr keçdiyini bilmək istədi. Cahandar ağa üzünə dikilən gözlərdə sevinc qarışıq narahatlığı gördü. O dərk etdi ki, arvadı lal baxışlarla qəlbini açır, ərinə öz razılığını, təşəkkür və minnətdarlığını bildirir. Kişinin ürəyi birdən-birə kövrəldi. O, yaşına və təbiətinə uygun olmayan bir həvəslə arvadının başını sinəsinə sıxmaq arzusunun bir ildırım sürəti ilə beynindən keçdiyini duydu.
+Mələk bu sözlərdə özünə qarşı bir qayğının olduğunu duydu. İndiyə qədər heç kəsdən nəvaziş görməyən bu qadın dikəlib ərinin üzünə baxdı. Zahirən kobud görünən bu enlikürək, qarayanız kişinin ürəyindən nələr keçdiyini bilmək istədi. Cahandar ağa üzünə dikilən gözlərdə sevinc qarışıq narahatlığı gördü. O dərk etdi ki, arvadı lal baxışlarla qəlbini açır, ərinə öz razılığını, təşəkkür və minnətdarlığını bildirir. Kişinin ürəyi birdən-birə kövrəldi. O, yaşına və təbiətinə uyğun olmayan bir həvəslə arvadının başını sinəsinə sıxmaq arzusunun bir ildırım sürəti ilə beynindən keçdiyini duydu.
 
 – Hamı yoldan sağlıqnan, ağa.
 

@@ -18,7 +18,7 @@ Budaqları qaralıbdı, ay aman.
 
 Gözəl günlər əldə çıraq aranı,—
 Qovuşmadıq, kimdi kəsən aranı?
-Zalım fələk qarsılayır aranı,
+Zalım fələk qarşılayır aranı,
 Bu dağları qar alıbdı, aj aman.
 
 Mən Abbasam, Abdullanın oğluyam,

@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Çox da Rusiyyədə nəşr oldu ədalət, bizə nə?
-Qoymuruq biz ki, ona zərrəcə qiymət, bızə nə?
+Qoymuruq biz ki, ona zərrəcə qiymət, bizə nə?
 
 Bizə lazımdı ki, hər işdə olaq köhnəperəst,
 Gəlməsin şənimizə köhnəpərəstlikdə şikəst,
@@ -42,7 +42,7 @@ Deyirik olsa da hor şokl hökumət, bizə nə?
 
 Naxçıvan əhli demo, üç tirədır, beş tiredir,
 De görüm, xədqi sədaqətli olan yer neredir?
-Naxçıvan tekce deyil, dexli bunun her yerədir,
+Naxçıvan tekce deyil, dəxli bunun her yerədir,
 Çünki her işdə deyirlər bu cəmaət, bizə nə?
 
 Saxlayır mollalan, şeyxi danosbaz tərəfm,
@@ -55,7 +55,7 @@ Quyruğundan götür əl, bəsdir, az eyle ikram,
 İndi hər yerdə bərabərdi bütün xasile am,
 GÖzün aç, söyləmə bir de, a biqeyrət, bizə nə,
 
-İndi lazımdı bütün köhneləri rədd edesən,
+İndi lazımdı bütün köhneləri rədd edəsən,
 Ciddi-cehd ilə tutub tazə üsulu gedəsən,
 Açacaqsan gözünü bir de haçan bas gedə, sən!
 Deyəcəksən genə, olsun pisə lənət, bizə nə?!

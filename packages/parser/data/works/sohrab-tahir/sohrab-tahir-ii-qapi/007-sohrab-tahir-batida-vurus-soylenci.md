@@ -211,7 +211,7 @@ Qılınc səsi yeri-göyü bürüdü.
 Başçı duruş gətirmədi savaşa,
 Qaçdı getdi ordan Misrə birbaşa,
 Düzər, Yüzər qol qoymadı barışa,
-Qılınc səsi yeri-göyü burüdü.
+Qılınc səsi yeri-göyü bürüdü.
 
 ***
 

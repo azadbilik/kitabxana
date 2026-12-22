@@ -39,7 +39,7 @@ Onun sözünə baxan kim idi... Ağaməli atı hörükləməyə apardı. Ürfət
 
 Qaravəlli öz baməzə, bəzən hətta, həcvə bənzər həzliyyatı, lətifələri ilə məşhurdur. Şair Qaravəlliyə tez-tez də olmasa, ildə heç olmasa 1-2 dəfə gələr; yaz və küz binlərində. Buradan ona mümkün olan şeylərdən: motalla pendirdən, dəri ilə yağdan, sərniclə qaymaqdan pay göndərər, unutmaz, "nəcim seyiddi" - deyib hörmətini tutarlar. Şair Buraya bir də obanın qəribə bir xüsusiyyəti üçün gəlir. Buranın camaatı deyil, qatı dindar da deyil; molla, seyid və dərvişlər buraya həvəslə ugramır, xam düşüb gəlirlər. Burada dərvişləri, pay yığan seyidləri, kəmsavad mollaları əməlli-başlı dolayıb yola salarlar. Oba bir nəfər böyüklü-kiçikli məzəlilərdən ibarətdir. Şair "Köpəyə ehsan",Molla və çoban" kimi mənzum hekayələrindəki zəki kəndli surətlərini onların xasiyyət və rəftarını, dərvişə, mollaya münasibətlərini məhz tərəkəmə arasında görüb-götürüb, buralarda, bu ülgüdo elə lətifələr ki, dindar yanında danışsan, səni kafir hesab edər, dindən xaric elan eləyər, lənətləyərlər.
 
-Molla dərviş buralarda çox duruş gətirə bilməz. Burada ən çox qiymətləndirilən şey ağıldır, tizfəhmlikdir, incə-qaba-zarafata dözüm, anlaqdır. Tərəkəmə camaatı şairi həm də bu tizfəhmliyinə, baməzə lətifələrə mayilliyinə görə də sevir, qiymətləndirirdilər. Seyid Əzim burada hər evin öz adamı idi, ailə üzvü, el ağsaqqalı, başbiləni idi. Gəldimi, böyüklü-kiçikli, kişili-arvadlı hər axşam başına yığılar, söhbətlərini , evbəev qonaq aparar, hansı evdə gecələsə, başına yığılar, onun qonagı olardılar. Gecə yarıyacan yanından ayrılmaz, xeyir işi olanlar Agadan xeyir-dua istərdilər.
+Molla dərviş buralarda çox duruş gətirə bilməz. Burada ən çox qiymətləndirilən şey ağıldır, tizfəhmlikdir, incə-qaba-zarafata dözüm, anlaqdır. Tərəkəmə camaatı şairi həm də bu tizfəhmliyinə, baməzə lətifələrə mayilliyinə görə də sevir, qiymətləndirirdilər. Seyid Əzim burada hər evin öz adamı idi, ailə üzvü, el ağsaqqalı, başbiləni idi. Gəldimi, böyüklü-kiçikli, kişili-arvadlı hər axşam başına yığılar, söhbətlərini , evbəev qonaq aparar, hansı evdə gecələsə, başına yığılar, onun qonağı olardılar. Gecə yarıyacan yanından ayrılmaz, xeyir işi olanlar Agadan xeyir-dua istərdilər.
 
 Yari xoş-yarı güc ayaqlarını yuyub quruladılar, evə keçirib döşək üstə əyləşdirdilər. Hələ kişilərdən heç kəs görünmürdü. Hamının başı toyxanada, ağsaqqalların cəmləşdiyi alaçıqda, qazan üstə, heyvan kəsdidə qarışıq idi. Mənsimə arvad qara aftafadan mis piyaləyə çay töküb qənşərinə qoydu:
 
@@ -51,7 +51,7 @@ Seyid Əzim çayı içdi:
 
 – Hardadı bəs bəy?
 
-– Əl-ayağını qayırmışam - xına yaxmışam, alaçıqların dalında, _bucaga çəkilib oturub.
+– Əl-ayağını qayırmışam - xına yaxmışam, alaçıqların dalında, _bucağa çəkilib oturub.
 
 Şair təzə bəyi görməyə tələsdi. Piyalanı yerə qoyub qalxdı:
 
@@ -87,7 +87,7 @@ Kəblə Saleh - yox əşi, - deyib dinmədi, cırt çubuğunu sümürdü. Onun y
 
 Məclisdən qəhqəhə qopdu.
 
-Aşıq yenə də Kəblə Salehi dindirməyə calışdı:
+Aşıq yenə də Kəblə Salehi dindirməyə çalışdı:
 
 – Sən on iki imamnan üsuli-dini bir-birinə qatmısan, bundan Allah dünyada özün bilərsən; amma bax, o bizim əmdostunu (aşıq, arvadını nəzərdə tuturdu) incitməkdə heç yaxşı iş görmürsən. əybaşıya gedəndə rast oldu mənə, yaman gileyləndi. Deyir: elə selbələyib mənə örkon doğanağı ki, üç gündü qıçımı çəkə bilmirəm. Qiyamətdə yaxasından tutacağam, çəkəcəm məhşər ayağına.
 
@@ -135,7 +135,7 @@ Məsləhət çoxunun ürəyindən oldu. Məhəbbət dastanı eşitməyi daha ço
 
 Məclisə dərin sükut çökdü. O ilk əvvəl, ustadnamə oxumağa başladı.
 
-Seyid ustadnamələrdəki ağıllı fıkirlərə diqqət və heyranlıqla qulaq asıb öz-özünə düşünürdü: "Ağıllı sözlər deyib bizdən qabaqkı şairlər: üsul da seçiblər? Bu ustadnamələrin bizim nəsihətamiz şeirlərdən fərqi nədədi? Heç nədə. Tək bircə vəznində".
+Seyid ustadnamələrdəki ağıllı fikirlərə diqqət və heyranlıqla qulaq asıb öz-özünə düşünürdü: "Ağıllı sözlər deyib bizdən qabaqkı şairlər: üsul da seçiblər? Bu ustadnamələrin bizim nəsihətamiz şeirlərdən fərqi nədədi? Heç nədə. Tək bircə vəznində".
 
 Aşıq isə ikinci ustadnaməyə keçirdi; şair huşguşla aşığın ikinci nəsihətnaməsinə qulaq verməyə başladı:
 
@@ -151,7 +151,7 @@ Adam var ki, yetə bilməz murada,
 Adam var ki, çörək tapmaz dünyada,
 Adam var yağ yeyər, balı bəyənməz...
 
-Şairin gözü qarşısından Şirin Abdulla, Sərçə Bağı, Yetim Hüseyn, lap elə öz külfəti keçdi: "Əhsən, aşıq qardaş, ehsən, Abbas, sənə min rəhmət! Sənin zamanından bəri heç nə dəyişməyib, elə indi də biri tapanda, onu tapmır, üzü gülməyənin, çörəyə möhtacın sayı çoxdur".
+Şairin gözü qarşısından Şirin Abdulla, Sərçə Bağı, Yetim Hüseyn, lap elə öz külfəti keçdi: "Əhsən, aşıq qardaş, əhsən, Abbas, sənə min rəhmət! Sənin zamanından bəri heç nə dəyişməyib, elə indi də biri tapanda, onu tapmır, üzü gülməyənin, çörəyə möhtacın sayı çoxdur".
 
 Aşıq deyirdi:
 
@@ -189,7 +189,7 @@ Bu elə təbii bir mənzərə idi ki... şairin məftun, vurğun gözləri alaç
 
 Gözəl xəyallar onu alıb aparırdı...
 
-Şair Qaravəllidən qayıdırdı. Atın cilovunu yəhərin qaşına keçirmiş, birayaq addımlarla gəlib Rusdarçaya çatmışdı. At caya girən kimi dayandı. Dağlardakı buz bulaqlardan süzülüb gələn göz yaşı kimi dumduru, səhər mehi kimi sərinlik və təzəlik gətirən sudan içməyə başladı, O boynunu çayın alçaq səthinə uzadıb, qalın, bozumtul və pırpız tüklü yumşaq dodaqları ilə zərif-zərif, ehmal-ehmal suyun üst qatlarını sormağa başladı. Arabir yügənli ağzını yuxarı qaldırıb göyşədikcə şehə bənzər parlaq damcılar dodaqlarından çaya süzülür, xırda ləpə ciklər yaradıb axır, gedirdi. Şair təəssüfləndi: "Kaş çaya girməmiş yügəni aleydim, yazıq heyvan rahat içeydi".
+Şair Qaravəllidən qayıdırdı. Atın cilovunu yəhərin qaşına keçirmiş, birayaq addımlarla gəlib Rusdarçaya çatmışdı. At çaya girən kimi dayandı. Dağlardakı buz bulaqlardan süzülüb gələn göz yaşı kimi dumduru, səhər mehi kimi sərinlik və təzəlik gətirən sudan içməyə başladı, O boynunu çayın alçaq səthinə uzadıb, qalın, bozumtul və pırpız tüklü yumşaq dodaqları ilə zərif-zərif, ehmal-ehmal suyun üst qatlarını sormağa başladı. Arabir yügənli ağzını yuxarı qaldırıb göyşədikcə şehə bənzər parlaq damcılar dodaqlarından çaya süzülür, xırda ləpə ciklər yaradıb axır, gedirdi. Şair təəssüfləndi: "Kaş çaya girməmiş yügəni aleydim, yazıq heyvan rahat içeydi".
 
 Çayın o tayında sürünü enişə endirən çoban aram-aram, irəliyə-irəliyə, həzin bir səslə Şirvan şikəstəsi çağırır, sanki el sənətinə heyran olmuş şairin xəyallarına cavab verərək oxuyurdu:
 

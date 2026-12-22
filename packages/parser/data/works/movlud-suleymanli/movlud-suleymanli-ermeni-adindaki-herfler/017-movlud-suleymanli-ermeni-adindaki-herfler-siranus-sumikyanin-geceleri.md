@@ -137,7 +137,7 @@ Axşam düşdüyündən hər yan pəncərə rəngindəydi, bayırda heç nə se�
 
 Şalikonun emalatxanasının qapısı açıqdı,
 
-divardan boydan-boya döyülüb, aşılanıb, biçilib, seçılmiş dərilər asılıb. Ürəyi ağzına gəldi...
+divardan boydan-boya döyülüb, aşılanıb, biçilib, seçilmiş dərilər asılıb. Ürəyi ağzına gəldi...
 
 -Dəri iyi məni öldürəcək, Şaliko!
 
@@ -200,7 +200,7 @@ bacarammırdı, canıyla bir olan hikkəsi partdamaq dərəcəsindəydi.
 
 Amma Aytəkin baxışları Siranuşun canında köz kimi qalmışdı, o tərəfə baxmasa da uşağın üzü-gözü fikrindən çıxmırdı, dərsin axırınacan da belə oldu. Birinci sıradan Sona tez-tez qanrılıb geri baxırdı,
 
-birdən içini çəkə-çəkə ağlayıb başını əllərinin arasına aldı. Siran peşmançılıq içində Sonaya nəsə deyirdi. Zəng də elə bu vaxt vuruldu. Aytək anasının yundan toxuduğu çantasını yığışdırıb, atasının quzu dərisindən tikdiyi papağı başına qoyub çixdı, bir də bu məktəbə qayıtmadı.
+birdən içini çəkə-çəkə ağlayıb başını əllərinin arasına aldı. Siran peşmançılıq içində Sonaya nəsə deyirdi. Zəng də elə bu vaxt vuruldu. Aytək anasının yundan toxuduğu çantasını yığışdırıb, atasının quzu dərisindən tikdiyi papağı başına qoyub çıxdı, bir də bu məktəbə qayıtmadı.
 
 İndi axşamın bu çağında Siran Sumikyan türk uşağı Aytəki xatırladığına görə gecəni bu rəngdə, - pəncərə rəngində görürdü, bəlkə də ona görəydi ki, hər yandan dəri iyi gəlirdi, bəlkə canındakı ağrılar da ona görədi. Bayaq qışqıranda da böyüyüb bütün yaddaşını tutmuş o üzün, - Aytəkin üzünün, - içindən qışqırırdı...
 
@@ -307,7 +307,7 @@ O vaxtdan on il keçib, bizim dəyişdiyimiz kimi çox yəqin ki, bu on il də �
 
 Görək indi neyniyəcək, nədən danışacaq, nədən danışır danışsın, qardaşımçün fərqi yoxdu...Qardaşım tarixin bu başından baxanda o başını görür, yəni
 
-qardaşımçün tarix düzəlişsizdi; yaylaqdan qışlağa qədərdi... Şaliko üçünsə tarix sümüyə düşən oyun havasıdı, şeirdi, işlənib, redəktə olunub, özü dəyişdikcə tarixini də dəyişib. Tarix onun üçün əli catmayan, amma iyi, qoxusu həmişə burnunun ucunda olan, hamısı mənimdi, deyən ara payıdı...
+qardaşımçün tarix düzəlişsizdi; yaylaqdan qışlağa qədərdi... Şaliko üçünsə tarix sümüyə düşən oyun havasıdı, şeirdi, işlənib, redəktə olunub, özü dəyişdikcə tarixini də dəyişib. Tarix onun üçün əli çatmayan, amma iyi, qoxusu həmişə burnunun ucunda olan, hamısı mənimdi, deyən ara payıdı...
 
 Süfrə hazır idi, anam qablara xəngəl çəkirdi:
 
@@ -323,7 +323,7 @@ Birinci badəni mənim sağlığıma içdilər. Anam Siranuşla nə haqdasa dan�
 
 deyirdin, uşaqdı qucağına götürüb
 
-Mənim yaddaşım qarışdı, düşüncəmdə hər şey yerini dəyişdi, on beş, iyirmi il qabağı xatırladım, balaca bir uşağı Ağ Pərinin ardınca qacan gördüm... Günortadan sonraydı, Pərini sahədə qızların arasında tapdım, tarlanın yaxasında dayanıb içimi çəkə-çəkə onu cağırırdım. Pəri məni görən kimi qaça-qaça gəldi, boynumu qucaqlayıb öpdü:
+Mənim yaddaşım qarışdı, düşüncəmdə hər şey yerini dəyişdi, on beş, iyirmi il qabağı xatırladım, balaca bir uşağı Ağ Pərinin ardınca qaçan gördüm... Günortadan sonraydı, Pərini sahədə qızların arasında tapdım, tarlanın yaxasında dayanıb içimi çəkə-çəkə onu cağırırdım. Pəri məni görən kimi qaça-qaça gəldi, boynumu qucaqlayıb öpdü:
 
 -Qurban olum, niyə ağlayırsan?
 
@@ -441,7 +441,7 @@ Elə bil Siranuşu gördüyü üçün yadına düşdü:
 
 -Bıçağı atmazlar, Şaliko, bıçağı saxlayarlar...
 
-Anam Siranuşu süfrənin qıragında əyləşdirdi:
+Anam Siranuşu süfrənin qırağında əyləşdirdi:
 
 -Fikir vermə bunlara, çörəyini ye.
 
@@ -627,7 +627,7 @@ döşlərinin üstünə qoyub ağrıdan gözləri yaşara-yaşara şagirdlərin�
 
 O vaxtdan beş-altı ay keçib, yenidən doğulmuş kimidi, ağrısı yoxdu daha...Kimi görür, döşündəki yara yerini göstərir: - Türk sağaltdı... -deyir, - türk
 
-Ayişə...Yaddaşı yoxdu, daha döğrusu, yaddaşı da
+Ayişə...Yaddaşı yoxdu, daha doğrusu, yaddaşı da
 
 dəyişib, ermənilik eləyə bilmir, erməniliyin nə demək olduğu ağlında yoxdu... Bir neçə aydı, dərsdən çıxan kimi bazara gəlib türk arvadlarını axtarır:
 

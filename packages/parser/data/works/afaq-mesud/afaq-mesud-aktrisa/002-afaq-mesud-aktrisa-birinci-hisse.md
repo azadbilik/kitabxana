@@ -256,7 +256,7 @@ Tumsatan. Al, peşman olmazsan, gözəl. Özün də yol üstəsən, başını qa
 
 Məxmirə. Didim: «sağ ol» də, istəmirəm.
 
-Məxmirəylə Tumsatan danışdıqca, Qulamın gözü Tumsatanın zənbilinin kənarına yığılmış tum bükülülərinə sataşır. Ayağa qalxıb ehmal addımlarla arxadan zənbilə, əlini uzadıb bükülülərdən birini çəkib cıxarır, qatını açıb oxumağa başlayır. Orda oxuduğu nədənsə qolları yanına düşür, yerinə qayıdır, üzünü tutub səssiz-səssiz ağlayır.
+Məxmirəylə Tumsatan danışdıqca, Qulamın gözü Tumsatanın zənbilinin kənarına yığılmış tum bükülülərinə sataşır. Ayağa qalxıb ehmal addımlarla arxadan zənbilə, əlini uzadıb bükülülərdən birini çəkib çıxarır, qatını açıb oxumağa başlayır. Orda oxuduğu nədənsə qolları yanına düşür, yerinə qayıdır, üzünü tutub səssiz-səssiz ağlayır.
 
 Tumsatan. Axı niyə istəmirsən? Nə səbəbə?
 

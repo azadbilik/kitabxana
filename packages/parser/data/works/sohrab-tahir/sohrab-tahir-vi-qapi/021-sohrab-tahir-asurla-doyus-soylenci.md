@@ -260,7 +260,7 @@ Güclü olar söykənəndə dağ dağa.
 Qalan varım bu yolundur, bax, budur,
 Dönən kimi göndərərəm at, otu,
 Diz çökdürək təki Asur qoturu,
-Güçlü olar söykənəndə dağ dağa.
+Güclü olar söykənəndə dağ dağa.
 
 Bağlaşmanı, şahım, mən də bəyəndim,
 Şah başraqdı, uman yerdi, önəm yer,
@@ -555,6 +555,6 @@ Vergi, qızıl, gümüş, girov verdilər
 Sevinc, qorxu bacı-qardaş doğulub.
 
 Üç ay çəkdi bu üçyanlı yürüşlər,
-Çox iyidə sonev oldu döyuşlər,
+Çox iyidə sonev oldu döyüşlər,
 Öz yerinə qaytarıldı çox işlər,
 Sevinc, qorxu bacı-qardaş doğulub.

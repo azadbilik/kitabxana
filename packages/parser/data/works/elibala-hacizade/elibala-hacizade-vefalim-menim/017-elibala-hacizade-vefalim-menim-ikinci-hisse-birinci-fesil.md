@@ -455,7 +455,7 @@ Həmin ləziz günlərin birində, artıq məktəbə hamıdan əvvəl gəlməyə
 
 – Bəs necə elədin?
 
-– Belə elədim, — Əsəd iki gözünü də qırpdı. — Bu isə göz vürmaq deyil..
+– Belə elədim, — Əsəd iki gözünü də qırpdı. — Bu isə göz vurmaq deyil..
 
 – Bəs nədir?
 

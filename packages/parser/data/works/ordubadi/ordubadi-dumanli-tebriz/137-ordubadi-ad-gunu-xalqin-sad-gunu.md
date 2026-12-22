@@ -137,7 +137,7 @@ Eyni zamanda Rusiya bolşeviklərinin məqsədləri və bu inqilaba nə kimi nə
 
 Soldatlar arasında Rusiyaya qayıtmaq barəsində çıxışların sayı gündən-günə artırdı. Bizim intibahnamə buraxdığımızdan bir neçə gün sonra rəsmi olaraq cəbhə komandalarına və İran Azərbaycanında yerləşən ayrı-ayrı hissələrə Petroqrad fəhlə nümayəndələri Sovetinin müraciətnaməsi gəlmişdi. Soldatlar arasında «xala xatırın qalmasın?p – deyə sovet düzəlirdi, lakin soldatların həyatı və zabitlərin onlara qarşı zalımcasına münasibəti heç də dəyişməmişdi. Biz bununla da mübarizə aparır və bolşevik ədəbiyyatını əldə edən kimi soldatlar arasına dağıdırdıq.
 
-Bu gün Nina birinci kərədir ki, konsulxanaya getmişdi. Axşam onunla görüşdük, o, çox kədərli görünürdü. Bundan şübhələndim, öz-özümə: 4Bəlkə də, konsul bizim bu hərəkatda istirak etdiyimiz barəsində Ninaya bir söz demişdirə, – deyə zənn etdim, çünki Nikolay taxtından yıxıldıqdan sonra Rusiya qoşun dairələrinin yerli xalqa qarşı münasibəti daha da fənalaşmışdı, onlar xırda bir şübhə üzərində onlarca iranlını həbs etdirirdilər.
+Bu gün Nina birinci kərədir ki, konsulxanaya getmişdi. Axşam onunla görüşdük, o, çox kədərli görünürdü. Bundan şübhələndim, öz-özümə: 4Bəlkə də, konsul bizim bu hərəkatda iştirak etdiyimiz barəsində Ninaya bir söz demişdirə, – deyə zənn etdim, çünki Nikolay taxtından yıxıldıqdan sonra Rusiya qoşun dairələrinin yerli xalqa qarşı münasibəti daha da fənalaşmışdı, onlar xırda bir şübhə üzərində onlarca iranlını həbs etdirirdilər.
 
 Bu cür fikirlər üzərində çox düşünmədim, əlimi Ninanın saçlarında gəzdirərək:
 

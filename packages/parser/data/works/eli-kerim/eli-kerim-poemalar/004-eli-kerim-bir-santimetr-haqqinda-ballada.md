@@ -59,7 +59,7 @@ Boyu bir santi düşməndən!
 * * *
 Əjdər durub sahilin
 sakit bir guşəsində
-Döş vürmaq istəyirdi
+Döş vurmaq istəyirdi
 qağayılarla birgə
 dalğaların yalına.
 Sonra düşərdi

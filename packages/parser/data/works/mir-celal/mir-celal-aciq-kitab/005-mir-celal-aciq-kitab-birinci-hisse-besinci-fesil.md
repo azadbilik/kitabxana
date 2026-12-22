@@ -74,7 +74,7 @@ Gəldiyevin qol-qanadı qırılmışdı. Rübabədən təmiz əl üzmüş, intiq
 
 Bu qovluq şəhər rayonundakı mədəni hücum əsgərlərinin və mənətəqələrin siyahısıdır. Rayon komitəsi Gəldiyevi bu işə təhkim etmişdi. O, siyahıları almışdı ki: "Bir-bir özüm yoxlayım!".
 
-Dolu qovluğun içindəki kağızları görendə gözü bərəldi: "Bunu kim oxuyacaq?".
+Dolu qovluğun içindəki kağızları görəndə gözü bərəldi: "Bunu kim oxuyacaq?".
 
 Qalxıb dəhlizə çıxdı, göz gəzdirdi, boş adam tapmadı. Yadına nə düşdüsə, qırx birinci otağın qapısını açıb içəri girdi. Qoca, gödək və ağbaş professor dərs deyirdi. Gəldiyev girən kimi tələbələrin nəzəri qapıya çevrildi. Gəldiyev dedi:
 

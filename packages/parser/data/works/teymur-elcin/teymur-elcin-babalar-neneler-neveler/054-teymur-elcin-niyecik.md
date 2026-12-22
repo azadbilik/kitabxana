@@ -24,7 +24,7 @@ Verdiyi hər suala
 Gərək tez cavab ala.
 Hamının budur sözü:
 — Humay olub niyəcik,
-Nə vaxtaçan biz ona
+Nə vaxtacan biz ona
 Görən belə deyəcik?!
 
 Çırıb təzə kitabı,

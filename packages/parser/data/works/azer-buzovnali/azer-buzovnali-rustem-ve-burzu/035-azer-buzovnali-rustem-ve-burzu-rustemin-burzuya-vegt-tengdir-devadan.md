@@ -91,7 +91,7 @@ Düş atdan oğul, dincin al, rahat ol
 Səhər düşmənin canına afət ol
 
 Atından düşən kimi ol namdar,
-Basıb bagrına onu Şəhruyi-zar.
+Basıb bağrına onu Şəhruyi-zar.
 
 Soruşdu əzəl oğlunun halını,
 Sonra rəzmdə bəxtü iğbalını.

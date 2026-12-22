@@ -46,7 +46,7 @@ Qadın keçdi mətbəxə
 Kecən ilki lentdi
 Təkrardı-təkrar.
 
-Müxbir kücədə
+Müxbir küçədə
 Kəlbəcərin getdiyi günü soruşur
 Nazlı bir oğlandan
 Güya bilsə nə olacaq

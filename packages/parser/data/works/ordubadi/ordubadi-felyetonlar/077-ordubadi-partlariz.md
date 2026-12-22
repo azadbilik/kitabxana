@@ -38,5 +38,5 @@ Qoymarız əf-əflə dünya xalqı dalsın rahətə
 Yapmışıq bir öylə dərya onda qərq olsun bəşər
 Etməsin təkrar hürriyyət sözün heç bir nəfər
 Həp faşist olsun cahan cəlladə dönsün müxtəsər
-Həp əsir olsun xəlayıq beş nəfər xoş qeyrətə
+Həp əsir olsun xəlayiq beş nəfər xoş qeyrətə
 Partlarız hər kimsə nail olsa azadiyyətə.

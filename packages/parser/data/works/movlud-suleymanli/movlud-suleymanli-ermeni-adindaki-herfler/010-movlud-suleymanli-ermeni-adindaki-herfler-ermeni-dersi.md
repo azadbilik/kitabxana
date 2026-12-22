@@ -25,7 +25,7 @@ yeniyetmə mız idi. Apedin xəbəri yoxdu, bıçağı götürüb bir- bir ağac
 
 bunnar? Niyə tumannarını çəkirlər?
 
-Aped düz demir, acığından, hikkəsindən belə deyir, o bizi tozun torpağın içində, bulaşıqlı, kirli, əzılmiş, ağlayan görmək istəyir. Bizsə səliqəli,
+Aped düz demir, acığından, hikkəsindən belə deyir, o bizi tozun torpağın içində, bulaşıqlı, kirli, əzilmiş, ağlayan görmək istəyir. Bizsə səliqəli,
 
 yaraşıqlı, buz baltası kimi sağlam yaylaq
 
@@ -136,7 +136,7 @@ dünyanı tanıya, dünyaya tanıda, əgər bu
 
 varsa, bu cür oxumuşları, savadlıları varsa deməli, millət yaranır. Bunun da oxumuşları var, amma oxumuşlarını oxşada bilmədi, - varjapedin birdənbirə gülməyə başlamışdı .-Bax, burda düzgün yol seçildi, - Apedə baxıb başıyla yenə Partiya
 
-Kömitəsinin binasıqrşı sı ndakı heykəli göstərdi. -Sən ona pis baxma, onun ağıllı işləri birinci ağıllı işi o oldu ki, millətin adını dəyişdi, millətin adı
+Komitəsinin binasıqrşı sı ndakı heykəli göstərdi. -Sən ona pis baxma, onun ağıllı işləri birinci ağıllı işi o oldu ki, millətin adını dəyişdi, millətin adı
 
 dəyişirsə deməli, tarixi də dəyişir, tarix də dəyişdisə, deməli, sən bir millət kimi indi doğulmusan, təzə
 

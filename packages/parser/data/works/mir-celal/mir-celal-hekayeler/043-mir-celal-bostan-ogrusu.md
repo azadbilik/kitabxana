@@ -18,7 +18,7 @@ Gecənin bir aləmində Durmuş kişi yerindən qalxıb, ətrafa göz gəzdirdi.
 
 – İş yiyəsi işdə gərək! - deyən Durmuş kişi çoxdan bəri suvarılmadığından qurumuş və torpağı çatlamış ləklərin arası ilə gedirdi. Quru otlara, yemiş tağlarının süfrə kimi enli yarpaqlarına dəyib, səs salmamaq üçün şalvarını dizinə qədər çırmadı, papağını qoltuğuna vurub, sinə-sinə yeridi. Sonra özünə ürək verməyə başladı: "Heç qorxmaq istəməz! Yatıbsa, işim işdir. Oyaq olsa, deyərəm: "Söhbətə gəlmişəm. Tutdu hənək, tutmadı dəyənək!"
 
-Kərbəlayı Tapdığın dəyəsinə yaxınlaşanda qulağına səs gəldi. Deyəsən, haradansa: "Ey-hey-hey, ey!" çağırırdılar. Qızılgül kollarının dibinə çöküb, qulaqlarını şəklədi. Bir şey xışıldayırdı. Durmuşun fıkrinə gəldi ki, "kişi pusquda dayanmış olar, məni oğru bilib, doldurar qırmanı qarnıma". Bu fikir çəkic kimi onun başına dəydi, bədənini odlandırdı. Kişi diksindi. Ayağa qalxıb, qardaşını səsləmək istədi. Bir dəqiqə də gözlədi. Xışıldayan şeyin kərtənkələ olduğuna inandı.
+Kərbəlayı Tapdığın dəyəsinə yaxınlaşanda qulağına səs gəldi. Deyəsən, haradansa: "Ey-hey-hey, ey!" çağırırdılar. Qızılgül kollarının dibinə çöküb, qulaqlarını şəklədi. Bir şey xışıldayırdı. Durmuşun fikrinə gəldi ki, "kişi pusquda dayanmış olar, məni oğru bilib, doldurar qırmanı qarnıma". Bu fikir çəkic kimi onun başına dəydi, bədənini odlandırdı. Kişi diksindi. Ayağa qalxıb, qardaşını səsləmək istədi. Bir dəqiqə də gözlədi. Xışıldayan şeyin kərtənkələ olduğuna inandı.
 
 Heyvan, Durmuşun vedrəyə oxşayan gövdəsini görüb hürkmüş, rahatsız olmuşdu.
 

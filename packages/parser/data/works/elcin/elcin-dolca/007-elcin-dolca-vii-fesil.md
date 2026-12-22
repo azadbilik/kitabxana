@@ -167,7 +167,7 @@ Bu vaxta qədər Dolçaya təpik dəyməmişdi və Dolça Kələntər müəllimi
 
 Pişiklər daha Dolçanın qorxusundan cürət eləyib bu həyətə gələ bilmədi, hərdənbir gizlincə gələndə də yeməyə bir şey tapmadı, çünki nə olurdusa hamısını Dolça özü yeyirdi.
 
-Dovşanlar Ağababanın bostanında kef çəkdi, çünki Dolça səhərlər, günortalar və axşamlar Əminə xanımın bişirdiklərindən, Kələntər müəllimin kabablarından o qədər yeyirdi ki, bütün geçəni ağırlaşırdı, damdan bayıra çıxmırdı.
+Dovşanlar Ağababanın bostanında kef çəkdi, çünki Dolça səhərlər, günortalar və axşamlar Əminə xanımın bişirdiklərindən, Kələntər müəllimin kabablarından o qədər yeyirdi ki, bütün gecəni ağırlaşırdı, damdan bayıra çıxmırdı.
 
 Dolça bir neçə günün içində canlandı, ətə-qana doldu, əməlli-başlı kökəlməyə başladı.
 

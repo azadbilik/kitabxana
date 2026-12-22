@@ -72,7 +72,7 @@ Gəldiyev deyirdi:
 
 Xalq arasında, qulaq asın, təmiz adınız var. Biz bu adın ləkələnməyinə təəssüf etməyə bilmərik. Demək vəzifəmizdir, vəzifəmizdir!
 
-Gəldiyev sözünü bitirəndə cavab gözləməyib telefonun dəstəyini asdı. Səttarzadə isə, eşitdikləri ilə kifayətlənmirıniş kimi, bir neçə dəfə çağırdı: "Alo, alo..." cavab çıxmadı. Əlacsız qalıb dəstəyi yerinə qoydu. Tezədən götürüb qulağına tutdu. Yenə səs verən olmadı. O biri otağa keçdi.
+Gəldiyev sözünü bitirəndə cavab gözləməyib telefonun dəstəyini asdı. Səttarzadə isə, eşitdikləri ilə kifayətlənmirıniş kimi, bir neçə dəfə çağırdı: "Alo, alo..." cavab çıxmadı. Əlacsız qalıb dəstəyi yerinə qoydu. Təzədən götürüb qulağına tutdu. Yenə səs verən olmadı. O biri otağa keçdi.
 
 Kişi, simasında bir iztirab olduğu halda, pianonu silməklə məşğul olan Rübabəyə baxırdı. Sanki Rübabəyə nə isə xəbər verdilər. O da atasına tərəf döndü. Atasının nəzərlərində qeyri-adilik duyub, yaxın gəldi. Səttarzadə bunu istəyirdi.
 
@@ -144,7 +144,7 @@ Rübabə atasının iztirabına dözə bilmədi, qalxıb onun boynunu qucaqladı
 
 * * *
 
-Rübabə qəfəsdəki quş kimi darıxırdı. Əlinə kitab aldı, baxa bilmədi. Telefonla söhbət eləmək istədi, hövsələsi gəlmədi. Geyinib çıxdı, yavaş- yavaş tək gedir, başını fıkirdən qaldırmırdı. İndi-indi atasının təklifi onu odlandırır, təhqir edirdi. Elə bir işi Rübabə özü üçün çox qəribə sayırdı. Bütün ömrü boyu qadınlar haqqında eşitdiyi böhtanlar xatırına gəldi. O, həmişə bunları istehza ilə dinləmiş, nifrətlə unutmağa çalışınışdı. Bir an üçün özünə yaraşdırdığı etibarsızlıq üçün Vahid gəlib qabağını kəsir, soruşurdu...
+Rübabə qəfəsdəki quş kimi darıxırdı. Əlinə kitab aldı, baxa bilmədi. Telefonla söhbət eləmək istədi, hövsələsi gəlmədi. Geyinib çıxdı, yavaş- yavaş tək gedir, başını fikirdən qaldırmırdı. İndi-indi atasının təklifi onu odlandırır, təhqir edirdi. Elə bir işi Rübabə özü üçün çox qəribə sayırdı. Bütün ömrü boyu qadınlar haqqında eşitdiyi böhtanlar xatırına gəldi. O, həmişə bunları istehza ilə dinləmiş, nifrətlə unutmağa çalışınışdı. Bir an üçün özünə yaraşdırdığı etibarsızlıq üçün Vahid gəlib qabağını kəsir, soruşurdu...
 
 Gözəl qızlar, vaxtilə pərəstiş etdiyi adamlar Rübabənin xəyalında canlandı. Turgenevin qəhrəmanı Yelena, məhəbbət deyib İnsarov üçün üzülən, el-günündən ayrılıb gedən o pak xilqət Rübabənin ətəyindən tuturdu: "Mənim adımı böyük hərflərlə yazan sən deyildinmi? İqrarıma and içən, sözlərimi mahnı ilə təkrar eden sən deyildinmi?".
 
@@ -178,7 +178,7 @@ Dərviş Nakamın dərdi ilə yorğan-döşəklərə düşən Gövhər Tacın z�
 
 Budur çiynində ipək əba, xəstə qızın nəbzini yoxlayan filosof Əbu-Əli Sina, böyük həkim dayanmışdır. Xəstənin yaşadığı şəhərin küçələrini saydırır. Bir küçənin adı gələndə qızın qəlbi çırpmır. Həmin küçənin evləri sayılır, bir evin adında qızın nəbzi bərk vurur. Həmin evdəki gənclərin adını deyirlər. Bir gəncin adını söyləyəndə qız özündən gedir. Həkim ayağa qalxıb ah çəkir. Ev sahibindən üzr istəyir: "Bunun, - deyir, - dərdi böyükdür, bu vurulmuşdur..."
 
-Rübabənin nəzəri gəlib öz küçələrində bənd aldı. Budur, süd kombinatında zəif, lakin üzündən-gözündən sönmüş bir məlahətin izələri seçilən bir qadın çalışır, o, kimsənin nəzərində deyil. Nə məclisələrdə, nə mərasimlərdə, nə qəzetlərdə adı çekilir, onu az adam tanıyır, lakin tanıyanlar yaxşı tanıyır. O həmin Zəhradır ki, on beş il bundan qabaq vərəmdən ölən sevgilisi Xəlilin xahişinə əməl edirdi. Xəlildən yeddiaylıq bir uşaq qalmışdı; kişi son nəfəsində demişdi: "Zəhra, oğlumu ögeylər umuduna qoyma". Zəhra əlini ağlar gözlərinin üstünə qoymuşdu. O gündən uşağa həm də ata olmuşdu. Rübabə bilirdi ki, Zəhra qadınlıq hissi və məhəbbətini öz körpəsinin başına sadağa elədi. Oğlunu böyütdü. İndi onun oğlu qabiliyyətli gənclərdən biridir. Anası ilə qol-qola gedəndə deyirsən bacı-qardaş gəlir.
+Rübabənin nəzəri gəlib öz küçələrində bənd aldı. Budur, süd kombinatında zəif, lakin üzündən-gözündən sönmüş bir məlahətin izələri seçilən bir qadın çalışır, o, kimsənin nəzərində deyil. Nə məclisələrdə, nə mərasimlərdə, nə qəzetlərdə adı çəkilir, onu az adam tanıyır, lakin tanıyanlar yaxşı tanıyır. O həmin Zəhradır ki, on beş il bundan qabaq vərəmdən ölən sevgilisi Xəlilin xahişinə əməl edirdi. Xəlildən yeddiaylıq bir uşaq qalmışdı; kişi son nəfəsində demişdi: "Zəhra, oğlumu ögeylər umuduna qoyma". Zəhra əlini ağlar gözlərinin üstünə qoymuşdu. O gündən uşağa həm də ata olmuşdu. Rübabə bilirdi ki, Zəhra qadınlıq hissi və məhəbbətini öz körpəsinin başına sadağa elədi. Oğlunu böyütdü. İndi onun oğlu qabiliyyətli gənclərdən biridir. Anası ilə qol-qola gedəndə deyirsən bacı-qardaş gəlir.
 
 Sanki bu saat Zəhra da Rübabənin qabağına çıxacaq idi. Ancaq tamam başqa, gözlənilməz bir adam çıxdı. Rübabə Gəldiyevlə qabaqlaşdı. Özünü görməməzliyə vurub, ötmək istədi, küçənin o biri tərəfınə keçdi. Gəldiyev səsləndi:
 
@@ -200,7 +200,7 @@ Onun sözü də, mətləbi də Rübabəyə aydın idi. Üzünü görmək isə m�
 
 Gəldiyev onu kənara çəkmək istədi.
 
-– Vacıb yerə gecikirəm, tələsirəm. Qalsın, məktəbdə danışarıq!
+– Vacib yerə gecikirəm, tələsirəm. Qalsın, məktəbdə danışarıq!
 
 Rübabə bunu elə bir ahəng ilə dedi və getməyə üz qoydu ki, Gəldiyev macal tapmadı. O, Rübabəni saxlamaq üçün söz axtarır, bəhanə düşünürdü. Rübabə tramvaya yönəldi. Vaqonlar onu götürüb sanki Gəldiyevin şərrindən uzaqlaşdırmaq üçün yeyinlədilər.
 

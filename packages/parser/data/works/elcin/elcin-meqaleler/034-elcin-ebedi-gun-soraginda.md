@@ -29,7 +29,7 @@ Həmin poetik arzularda vətənpərvərlik ehtirası, mübarizə əzmi, vətənd
 
 Mədinə Gülgünün poeziyasında vətəndaşlıq ilə incə lirika bir-birini tamamlayır, biz, hətta xüsusi bir zərifliyin, xəfifliyin sinonim kimi «qadın lirikası» ifadəsini işlətmək istəyirik.
 
-Qayıdaydıq o Təbrizli gunlərə,
+Qayıdaydıq o Təbrizli günlərə,
 
 Arzularım qönçəsindən çıxaydı,
 
@@ -67,9 +67,9 @@ Bir qolum Bakıdır, bir qolum Təbriz.
 
 Belə bir eynilik hissi Mədinə Gülgünün Cənub həsrətini daha da qabarıqlaşdırır, daha artıq təsirli edir, çünki burada məhəlli təəssübkeşlik yox, yuxarıda yazdığımız kimi, Vətən təəssübkeşliyi var. Bu cəhət şairin «Nənələr və nəvələr», «Xatirələrimin nəğməsi», «Ürəklərdə, nəğmələrdə yaşayanlar», «Dastana çevrilmiş həyat» kimi poemalarına da xasdır.
 
-Mədinə Gülgünün ən yaxşı şerlərində bədii ümumiləşdirmə gücü şəxsi hiss-həyəcanlara ümumxalq mahiyyəti verə bilir: Təbrizdə yaşayan ana ilə Bakıda yaşayan qızı uzun ayrılıqdan sonra telefonla danışırlar: «telefon xətlərində bir səs düşdü dünyaya, telefon xətlərində birləşdi ana, bala. Bir ananın səsindən sanki üşüdü dünya, bir balanın səsindən göy agladı az qala». Artıq burada sohbət konkret anadan və konkret baladan getmir. Sohbət Cənubdan və Şimaldan gedir.
+Mədinə Gülgünün ən yaxşı şerlərində bədii ümumiləşdirmə gücü şəxsi hiss-həyəcanlara ümumxalq mahiyyəti verə bilir: Təbrizdə yaşayan ana ilə Bakıda yaşayan qızı uzun ayrılıqdan sonra telefonla danışırlar: «telefon xətlərində bir səs düşdü dünyaya, telefon xətlərində birləşdi ana, bala. Bir ananın səsindən sanki üşüdü dünya, bir balanın səsindən göy ağladı az qala». Artıq burada sohbət konkret anadan və konkret baladan getmir. Sohbət Cənubdan və Şimaldan gedir.
 
-Mədinə Gülgün ya Təbrizə, Savalana, Marağaya müraciət edəndə, ya Mərənddən, Səlmasdan danışanda bu qədim toponim-lərimiz müəyyən bir cografi ərazini bildirmir, Cənubun rəmzinə çevrilir. «Siz ey Ərdəbildə qalan günlərim, illərin əlində talan günlərim» – uzun-uzun illərin əlində talan olan o günlər yalnız Ərdəbildə qalmayıb, bütov Cənubda qalıb və o günlər yalnız Mədinə Gülgünün lirik qəhrəmanına yox, bizim hamımıza məxsusdur.
+Mədinə Gülgün ya Təbrizə, Savalana, Marağaya müraciət edəndə, ya Mərənddən, Səlmasdan danışanda bu qədim toponim-lərimiz müəyyən bir coğrafi ərazini bildirmir, Cənubun rəmzinə çevrilir. «Siz ey Ərdəbildə qalan günlərim, illərin əlində talan günlərim» – uzun-uzun illərin əlində talan olan o günlər yalnız Ərdəbildə qalmayıb, bütov Cənubda qalıb və o günlər yalnız Mədinə Gülgünün lirik qəhrəmanına yox, bizim hamımıza məxsusdur.
 
 Burası da diqqətəlayiqdir ki, bütün bu dərdə, həsrətə, nisgilə baxmayaraq, Mədinə Gülgünün poeziyası nostalgiya xəstəliyinə tutulmayıb, əksinə, buradakı nostalgiya, hərgah belə demək olarsa, ümidlə nəfəs alır, arzuyla yaşayır; bu poeziya bədbin, əlacsız bir poeziya deyil («Hər gün məni oyadarlar qızıl rəngli səhərlərim»), mübarizəyə çağıran, yadda qalan, qəzəb oyadan bədii-estetik təbliğat vasitəsidir. Mən söz birləşməsini – «bədii-estetik təbliğat vasitəsi» – yazdım və ani olaraq duruxdum: poeziyaya belə bir meyarla yanaşıb onu «təbliğat vasitəsi» hesab etmək olarmı? Bu sualın cavabında mənim üçün mübahisəli bir şey yoxdur: o yerdə ki, söhbət Vətəndən gedir, o yerdə ki, poeziya xalqı ifadə etməyə çalışır, olar və olmalıdır.
 

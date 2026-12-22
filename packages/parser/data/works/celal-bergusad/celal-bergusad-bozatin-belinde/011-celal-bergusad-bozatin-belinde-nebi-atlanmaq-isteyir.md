@@ -17,7 +17,7 @@ Bahar təzəcə gəlib. Budaqlara baxın! Heç bilmirsən ki, bu tumurcuqlar bal
 
 Çobanların ağlayanı da vardı, küləni də. Muzdla çörək yemək məgər asandırmı? Mollunun bə’zi insaflı ağaları sürüsünü qışdan salamat çıxaran çobanların ürəyini almışdılar; ya bir yol öküz gönü, ya da iki-üç çorablıq yun vermişdilər. Belələrinə Kərbəlayı Cə- Cəfərin acığı tuturdu: «Çobanı başınıza çıxarmayın! Nökəri qudurtsan, qurd olar». Kərbəlayının on çobanı birdən ölsəydi, uf deməzdi. Ancaq bircə axsaq çəpişi-nin dırnağına daş dəysəydi, dünyanı uçurardı. O, gecəgündüz var-dövlətinin üstündə əsirdi. Gecə az qal dığından gecələr yata da bilmirdi. Yazın gözü açılar-açılmaz qoyun-quzu sürülərini dönə-dönə sayır, var-dövlətinin hesabını dürüstləşdirirdi. Bədbəxt-yiyə bir bax; çoban Kərimin otardığı sürüdən iki quzunu çalağan aparmışdı. «Mən, maymağa çörək verə bilməram!» Kərbəlayı Cəfər muzd vermədən çoban Kərimi dərhal qovmuş və onun yerinə Alonun oğlu Nəbini kötürmüşdü. Balaca çoban arxamda quzuları sayıb öz öhdəsinə alanda Kərbəlayı Cəfərin qarşısında belə bir şərt toydu:
 
-– Ağa, mənim muzduma qoyun-keçi yox, bir dayça verəçəksən!
+– Ağa, mənim muzduma qoyun-keçi yox, bir dayça verəcəksən!
 
 Kərbəlayı Cəfər səkkiz yaşlı nökərin bu qəribə şərtinə güldü:
 

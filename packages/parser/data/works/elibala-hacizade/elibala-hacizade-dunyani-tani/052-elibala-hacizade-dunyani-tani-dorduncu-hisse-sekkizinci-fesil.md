@@ -229,7 +229,7 @@ Simuzər nə qədər şad idisə, Ələmdar bir o qədər tutqun qanıqara idi v
 
 – Hə.
 
-Simuzər qonağını içəri aparmışdı. Böyük və yaraşıqlı otaq yaxşıca bəzənmişdi. Sərin iti-bağa açılan pəncərənin yuxarı tərəfinə qoyulmuş kondisionerdən ürək sərinlədən bir hava axıb dolurdu içəri. Alaqaranlıqdı otaq. Simuzər əl atıb işığı yandırmışdı, ev nura qərq olmuşdu. Elə bil buna bənd imiş, Ələmdar çevrilib Simuzərin boynunu qucaqlamışdı, onun ipək kimi yumşaq, xurmayı saclarını qoxlaya-qoxlaya öpüb oxşamışdı, nəfəsi tıncıxa-tıncıxa:
+Simuzər qonağını içəri aparmışdı. Böyük və yaraşıqlı otaq yaxşıca bəzənmişdi. Sərin iti-bağa açılan pəncərənin yuxarı tərəfinə qoyulmuş kondisionerdən ürək sərinlədən bir hava axıb dolurdu içəri. Alaqaranlıqdı otaq. Simuzər əl atıb işığı yandırmışdı, ev nura qərq olmuşdu. Elə bil buna bənd imiş, Ələmdar çevrilib Simuzərin boynunu qucaqlamışdı, onun ipək kimi yumşaq, xurmayı saçlarını qoxlaya-qoxlaya öpüb oxşamışdı, nəfəsi tıncıxa-tıncıxa:
 
 – Səni çox istəyirəm Sim – demişdi. Simuzər həyəcandan titrəyən ağ, incə əlini onun üzündə-gözündə gəzdirəndə ağladığını hiss eləyib mütəəssir olmuşdu, bir addım geri çəkilərək Ələmdarın həqiqətən yaşarmış gözlərini görüb:
 
@@ -341,7 +341,7 @@ Tapdıq bir az fikrə gedib xatırlıyırmış kimi qaşlarını çatdı və sö
 
 – Bildimmm, Müseyib qağa. Ölənəcən qulunam. – Yunis arxayın olmuşdu ki, Müseyib daha onu öldürməyəcək. – Cağa İbrahimə deyərəm gəlib əlimdən zorla aldılar pulları. Tanıyammadım kim idi…
 
-Ancaq bu zaman …güllə acılmışdı və Yunis vəhşi kimi qışqırıb başını mizin üstünə qoymuşdu.
+Ancaq bu zaman …güllə açılmışdı və Yunis vəhşi kimi qışqırıb başını mizin üstünə qoymuşdu.
 
 …– Bə toy gecəsinə niyə saxlayırdı o çərxi dönmüş? Başqa vaxd öldürə bilməzdi? – Ərinin fikirlərini birinci dəfə eşidən Güldanə xəbər aldı.
 

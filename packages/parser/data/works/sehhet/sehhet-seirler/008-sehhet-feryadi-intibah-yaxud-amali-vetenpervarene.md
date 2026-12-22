@@ -27,7 +27,7 @@ Qanadın altına qoyma başını,
 Tökmə gül arizinə göz yaşını.
 Qalx, elə övci-səmayə pərvaz,
 Bəsdi bu qəflət ilən xabi-diraz.
-Ayıl, ey xabi-qəmə alüdə!
+Ayıl, ey xabi-qəmə aludə!
 Bu qədər yatma dəxi asudə!
 Aç gözün, gözlərinin qurbanı!
 Bir tamaşa elə, gör dünyanı!

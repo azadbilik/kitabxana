@@ -11,14 +11,14 @@ order: 74
 sourceNote: 'https://www.kitabxana.net/files/books/file/1371750351.pdf#page=89'
 status: DRAFT
 ---
-Kücəni süpürən kişi
+Küçəni süpürən kişi
 Mini yubkalı
 “qəhbə” sözünü
-tüpürdü kücəyə,
+tüpürdü küçəyə,
 Bəlkə maaşı
 az olduğuna görə,
 Bəlkə də uşağı
 ac qaldığına görə.
 Amma yenə də
 Hər şeydən
-əzab cəkir qadınlıq.
+əzab çəkir qadınlıq.

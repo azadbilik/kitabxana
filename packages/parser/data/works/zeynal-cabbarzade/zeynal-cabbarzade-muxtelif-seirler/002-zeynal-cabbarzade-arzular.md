@@ -49,7 +49,7 @@ Beşiyinin üstünə atmışam mən özümü.
 Qolum yastığa dönmüş, sinəm yorğana dönmüş,
 Nəfəsimlə isinmiş uşaqların bədəni.
 Büdrəyib yıxılanda ürəyim qana dönmüş,
-Onların gülüşləri bextəvər etmiş məni.
+Onların gülüşləri bəxtəvər etmiş məni.
 
 Qınamayın a dostlar, söyləyirəm özümdən,
 Görürəm ki, mənim ilk arzularım verir bar.

@@ -47,7 +47,7 @@ O şərbət hazırlayıb gətirəndə Simin:
 
 – Nə bilim, heç yaxşı fikir vermədim. Ancaq böyüyüb, kişiləşib...
 
-Simin daha heç nə soruşmamışdı. Ürəyində Allaha yalvarmışdı ki, Şahin Əfsanənin dalınca gəlmiş olaydı. Onu alıb aparsaydı, yaxşı olardı. Simin uşaq deyildi, başa duşürdü görürdü ki, Əfsanə Elməddini sevir, çox sevir. Elməddin isə ona məhəl qoymur. Yazıq qadın əzab çəkə-çəkə qalıb. Simin bunu da başa düşürdü ki, özü Əfsanədən az əzab içində deyil. Fatimə arvada Allah kömək olsun — qızının fikrini çaşdırmışdı, ürəyinə qısqanclıq toxumu səpmişdi o vaxtdan. Simin səksəkə içində yaşayırdı. Ürəyində anlaşılmaz bir qorxu yaranmışdı ki, Elməddin... günlərin birində... Əfsanənin yanına gedə bilər! Simini unuda bilər!.. Əfsanə ərə getsəydi, çox gözəl olardı.
+Simin daha heç nə soruşmamışdı. Ürəyində Allaha yalvarmışdı ki, Şahin Əfsanənin dalınca gəlmiş olaydı. Onu alıb aparsaydı, yaxşı olardı. Simin uşaq deyildi, başa düşürdü görürdü ki, Əfsanə Elməddini sevir, çox sevir. Elməddin isə ona məhəl qoymur. Yazıq qadın əzab çəkə-çəkə qalıb. Simin bunu da başa düşürdü ki, özü Əfsanədən az əzab içində deyil. Fatimə arvada Allah kömək olsun — qızının fikrini çaşdırmışdı, ürəyinə qısqanclıq toxumu səpmişdi o vaxtdan. Simin səksəkə içində yaşayırdı. Ürəyində anlaşılmaz bir qorxu yaranmışdı ki, Elməddin... günlərin birində... Əfsanənin yanına gedə bilər! Simini unuda bilər!.. Əfsanə ərə getsəydi, çox gözəl olardı.
 
 Əfsanə öz otağına çəkilib pəncərədən baxanda... görmüşdü ki, Şahin gedib. Elməddin isə... başını əlləri arasına alaraq tək oturub, Şahin niyə belə tez getmişdi? Heç xudafizləşməmişdi də. Bu, nə olan iş idi? Yox, burda nə isə başqa məsələ var. Bəlkə sözləri çəp gəlib? Bəlkə...
 
@@ -169,7 +169,7 @@ Ayrılıq var—sonu şirin vüsaldı,
 
 Ayrılıq var — sonu yoxmuş, ay aman!
 
-– bax bu sətirləri yazdırarsan sinə daşıma. Vəssalam. Səndən bu iki şeydən başqa heç bir təmənnam yoxdu, Elmi. Sənə verdiyim əzablar üçün bağışla məni, halal elə. Hər şey üçün çox sağ ol, Elmi. — Elməddinin vucudu titrədi. Beynində dəhşətli bir fikir gəzib dolandı: «Özünü öldürəcək!» Və o qışqırdı:
+– bax bu sətirləri yazdırarsan sinə daşıma. Vəssalam. Səndən bu iki şeydən başqa heç bir təmənnam yoxdu, Elmi. Sənə verdiyim əzablar üçün bağışla məni, halal elə. Hər şey üçün çox sağ ol, Elmi. — Elməddinin vücudu titrədi. Beynində dəhşətli bir fikir gəzib dolandı: «Özünü öldürəcək!» Və o qışqırdı:
 
 – Sən nə danışırsan, Əfsanə? Heç bilirsən nə danışırsan?
 

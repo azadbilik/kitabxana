@@ -119,7 +119,7 @@ Leyla hacıdan icazə alaraq danışdı:
 
 Hacı dedi:
 
-– Bir şərt var! Mən Almaniyanın qalib gələcəyinə inansaydım, osmanlı himayəsinin bizim üçün kifayət olduğunu təsdiq edərdim. Qızım, sən bilirsən ki, Bakı milyonerlər şəhəridir. Burada on minlərçə işçi vardır. Onlar təşkil olunur. Rusiya—işçiləri ilə əlaqəyə girişirlər. Əski Rusiya daha yoxdur. Ola da bilməz. Siz bunu bütün tanışlarınıza deyə bilərsiniz. Siz o tərəf-bu tərəfə baş qaldıran çar generallarının bir iş görə biləcəyinə də inanmayın! Nikolay kimi padşahı vurub yıxanlar, onun generallarını da yıxacaqlar. Sizin bolşeviklərə qarşı çıxa biləcək qüdrətiniz varsa, hacı öz malından keçməyə hazırdır.
+– Bir şərt var! Mən Almaniyanın qalib gələcəyinə inansaydım, osmanlı himayəsinin bizim üçün kifayət olduğunu təsdiq edərdim. Qızım, sən bilirsən ki, Bakı milyonerlər şəhəridir. Burada on minlərcə işçi vardır. Onlar təşkil olunur. Rusiya—işçiləri ilə əlaqəyə girişirlər. Əski Rusiya daha yoxdur. Ola da bilməz. Siz bunu bütün tanışlarınıza deyə bilərsiniz. Siz o tərəf-bu tərəfə baş qaldıran çar generallarının bir iş görə biləcəyinə də inanmayın! Nikolay kimi padşahı vurub yıxanlar, onun generallarını da yıxacaqlar. Sizin bolşeviklərə qarşı çıxa biləcək qüdrətiniz varsa, hacı öz malından keçməyə hazırdır.
 
 Leyla hacıya bir sual da verdi:
 

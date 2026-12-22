@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/O%20olmas%C4%B1n%2C%20bu%20olsun%2F%C3%9C%C3%A7%C3%BCnc%C3%BC%20m%C9%99clis
 status: DRAFT
 ---
-*Bir h a m a m ı n soyunub-geyinən yerində vaqe olur. Sol tərəfdə (zaldan baxarkən) qapı və pilləkənlər, sağ tərəfdə, küncdə hamamın çimilən yerinə girən qapı var. Ortada hovuz və fantan, üstündən qəndil asılıbdır. Hamamçı Məşədi Qəzənfər sarı kürkə burünüb, bayır qapının solunda öz yerində əyləşibdir. Qabağında manqal, üstündə güvəc, yanında mücrü. Özü də qəlyan çəkir. Ondan bir az sağ tərəfdə dəllək usta M ə h ə r r ə m K ə r b ə l a y ı N ə s i r i n başını qırxır. Bir az o yanda zurnaçılar oturubdurlar. Bir kənarda bir neçə nəfər camadar əllərində qırmızı fitə, balaqları çırmala dayanıbdırlar.*
+*Bir h a m a m ı n soyunub-geyinən yerində vaqe olur. Sol tərəfdə (zaldan baxarkən) qapı və pilləkənlər, sağ tərəfdə, küncdə hamamın çimilən yerinə girən qapı var. Ortada hovuz və fantan, üstündən qəndil asılıbdır. Hamamçı Məşədi Qəzənfər sarı kürkə bürünüb, bayır qapının solunda öz yerində əyləşibdir. Qabağında manqal, üstündə güvəc, yanında mücrü. Özü də qəlyan çəkir. Ondan bir az sağ tərəfdə dəllək usta M ə h ə r r ə m K ə r b ə l a y ı N ə s i r i n başını qırxır. Bir az o yanda zurnaçılar oturubdurlar. Bir kənarda bir neçə nəfər camadar əllərində qırmızı fitə, balaqları çırmala dayanıbdırlar.*
 
 M u s i q i
 

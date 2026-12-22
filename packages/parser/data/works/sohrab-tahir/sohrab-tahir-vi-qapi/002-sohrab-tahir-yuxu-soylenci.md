@@ -129,7 +129,7 @@ Yolu budur qızla özüm danışım,
 Yol qurtarar yolsuzluqdan adamı".
 
 Daraşdılar hər gün şaha falçılar,
-Hər ağaçı öz içindən qurd yeyər.
+Hər ağacı öz içindən qurd yeyər.
 İnandırıb yalvardılar, yozdular,
 Hər ağacı öz içindən qurd yeyər".
 

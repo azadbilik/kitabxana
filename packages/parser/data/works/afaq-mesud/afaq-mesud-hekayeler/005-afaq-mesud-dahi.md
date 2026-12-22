@@ -258,7 +258,7 @@ Deyilənə görə, ömrünü milli ədəbiyyatın düzgün istiqamətdə inkişa
 
 – O, bunu mənə görə elədi... – deyərək, yenə özündən getmişdi.
 
-Bir də, deyilənə görə, Atilla Zərdüştün vəziyyəti ağır idi. Bu zəhmətkeş ədəbiyyat fədaisi Prezidentlə görüşdən qayıdandan sonra dinməz-söyləməz otağına girib qapısını o biri uzdən kilidləmiş, ailə üzvlərinin, sonradan onların hay-küyünə qoşulan qonşuların, qapını döyəcləməsinə baxmayaraq, ordan çıxmamışdı. Gecədən xeyli keçəndən sonra qonşular qapını sındıraraq otağa daxil olmuş və qocanı yazı stolunun arxasında ağzı əyilmiş halda, döyükmüş üzü ilə oturmuş vəziyyətdə tapmışdılar.
+Bir də, deyilənə görə, Atilla Zərdüştün vəziyyəti ağır idi. Bu zəhmətkeş ədəbiyyat fədaisi Prezidentlə görüşdən qayıdandan sonra dinməz-söyləməz otağına girib qapısını o biri üzdən kilidləmiş, ailə üzvlərinin, sonradan onların hay-küyünə qoşulan qonşuların, qapını döyəcləməsinə baxmayaraq, ordan çıxmamışdı. Gecədən xeyli keçəndən sonra qonşular qapını sındıraraq otağa daxil olmuş və qocanı yazı stolunun arxasında ağzı əyilmiş halda, döyükmüş üzü ilə oturmuş vəziyyətdə tapmışdılar.
 
 Deyilənə görə, onu xərəyə qoyub pillələri düşürərkən, qoca sənətçi keyimiş dilini ağzının içində zorla tərpədə-tərpədə:
 

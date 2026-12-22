@@ -135,7 +135,7 @@ Qaraltıdan səs gəldi:
 
 – Mənəm, Pərviz! İrəli gəlin!
 
-Nabat xanım qabaqda, Pərviz ilə yoldaşları isə onun dalınca gedirdi. Nabat xanım gecə paltarına bürünmüşdü. Gecədən daha qara olan saçları bir hörükdə dalına tökülmüşdü, ayağında nazik və səssiz bir keçə başmağı vardı. Onun bədəninin hərəkəti və yavaşdan danişarkən səsinin titrəməsi özünün uzun zaman durub gözlədiyini və dekabr soyuqlarından üşüdüyünü göstərirdi.
+Nabat xanım qabaqda, Pərviz ilə yoldaşları isə onun dalınca gedirdi. Nabat xanım gecə paltarına bürünmüşdü. Gecədən daha qara olan saçları bir hörükdə dalına tökülmüşdü, ayağında nazik və səssiz bir keçə başmağı vardı. Onun bədəninin hərəkəti və yavaşdan danışarkən səsinin titrəməsi özünün uzun zaman durub gözlədiyini və dekabr soyuqlarından üşüdüyünü göstərirdi.
 
 Nabat ev dəhlizinə girib oradan kiçik bir otağa keçdi, otaq kiçik bir lampa ilə işıqlanmışdı. Nabat xanım işıqlı otağa girən kimi vaxtikən hazırladığı bir şalı götürüb başına saldı və otaqdakılara muraciətlə:
 

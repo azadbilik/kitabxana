@@ -33,7 +33,7 @@ Sərhəddə bitdiyi birinci gündən
 tikanlı məftillər sarınmış ona.
 
 Söyüd bitdiyinə peşiman olmuş,
-söyüdü görənlər perişan olmuş.
+söyüdü görənlər pərişan olmuş.
 
 Söyüdüm, əyilib o tayı öpdün,
 gətir saçlarından öpüm, söyüdüm.

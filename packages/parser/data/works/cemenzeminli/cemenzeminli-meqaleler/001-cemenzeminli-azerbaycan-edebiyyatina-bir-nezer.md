@@ -639,7 +639,7 @@ Nəvanın bu şerinə Zakir cavab yazıbdır ki, daha da acı və rişxəndlidir
 
 Zakirin ictimai həcv və zarafatyana yazılmış əsərlərindən başqa, ciddi şeirləri də çoxdur. Bunların bir qismi xalq ədəbiyyatını andıran bir tərzdə yazılıb, digərləri isə Iran ədəbiyyatı təhti-təsirindədirlər:
 
-### Durnalara xıtab
+### Durnalara xitab
 
 *Bir saət havada qanad saxlayın,*
 *Rəhm edin didəmdə yaşa durnalar!*
@@ -963,7 +963,7 @@ Bir çox qeyri-mətbu əsərləri var. Bəzilərini aşağıda qeyd edirik:
 
 13. Yusif bin Ibrahim Şirvani
 
-Bu zat Mədineyi-münəvvərdə ixtiyari-mücavirət edərdi. Vəfatı 1134 (1721) tarixindədir. Iki çild “Miltəqi” şərhilə “Hədiyət-əs-səbih fi şərhi-müşkat-əl məsabih” ismində “Məsabihi-şərif” şərhi vardır.
+Bu zat Mədineyi-münəvvərdə ixtiyari-mücavirət edərdi. Vəfatı 1134 (1721) tarixindədir. Iki cild “Miltəqi” şərhilə “Hədiyət-əs-səbih fi şərhi-müşkat-əl məsabih” ismində “Məsabihi-şərif” şərhi vardır.
 
 14. Əbu-Bəkr bin Rüstəm Şirvani
 

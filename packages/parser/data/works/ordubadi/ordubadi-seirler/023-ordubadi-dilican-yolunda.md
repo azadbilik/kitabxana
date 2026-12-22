@@ -27,7 +27,7 @@ Yoxuşun meşədir, enişin çayır,
 Büsbütün varlığın çalıb-oynayır.
 Bir gəlin boyudur hər yaşıl çamın,
 Nəqşəni çox gözəl çəkib rəssamın.
-Maralın fınxırar, çeyranın mələr,
+Maralın fınxırar, ceyranın mələr,
 Səhnəsən varındır əlvan pərdələr.
 Ovçular gəzməmiş keçilməz «dərən»,
 Kino lentasıdır sahir mənzərən.
@@ -93,7 +93,7 @@ Kəndlər buraxılır, yurdlar daşlanır.
 Örüşün buraxan, evin tərk edən,
 Əkinin biçməmiş yüklənib gedən,
 Arabasın çəkən, camışın qoşan,
-Yollarda başlanır «çoşan ha çoşan».
+Yollarda başlanır «coşan ha coşan».
 Xəncərin bağlayan, atın nallayan,
 Toyuğun kişləyən, köpək yallıyan,
 Tüfəngin götürən, çəkməsin geyən,

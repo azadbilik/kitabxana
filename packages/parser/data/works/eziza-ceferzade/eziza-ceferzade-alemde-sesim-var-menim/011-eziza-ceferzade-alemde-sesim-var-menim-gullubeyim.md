@@ -15,7 +15,7 @@ Bilirəm nigaransan, ay dost, Sona dərdilə səni intizarda qoymuşdum, üstün
 
 İntizar yamandır, dost, bilirəm, səndən çox vaxt istəməmişəm, bir az sonra Sona ilə, Qəmzəylə görükəcəyik, indilik nağıl xəzinəsi, nənələr demişkən, Sonayla Qəmzə burda qalsın, sizə kimdən deyim, kimdən danışım Güllübəyimdən... Güllübəyimin şəxsiyyəti ilə gec tanış oluruq, onun həyatının ağır dəqiqələridir, bir neçə ildən bəri yarı mollaxana, yarı yeni tipli bir qız məktəbi kimi Şirvanda şöhrətlənmiş bu dərsxana ilə, Güllübəyimin oradakı fəaliyyəti ilə yaxından maraqlanmağa vaxtımız indi müsaidə edir. Buyurun, irəli, əziz dost, əlinizi mənə verin, Şirvanın, bəlkə də bütün Azərbaycanın ilk qız məktəbini açmağa cəsarət etmiş bu münəvvər qadının, müəllimənin məktəb-dərsxana yerini görən evinə gedək.
 
-Güllübəyim axşamdan İsrafıllə bərk höcətləşmişdi. Əslində çox üsul və mehriban adam olan İsrafil, Güllübəyimin işlərinə o qədər də baş qoşmazdı. Xətrini çox istədiyi arvadının mollaxana açmağı da belə oldu. Məhəllənin kasıb uşaqlarından bir neçəsini evinə toplayıb çərəkədən dərs verməsinə də mane olmadı. "Nə qədər ki, oğul-uşaq sahibi deyil, qoy başı qarışsın, sonrasına baxarıq", deyə düşündü. Evləri Qurbanqulugillə qonşu idi. Molla arvadı vasvası Umsəlmə də, qızı Narıncla birlikdə öz evlərində çərəkədən dərs oxudurdular. Buraya gələnlər az-çox varlı qızları olduğundan Umsəlmənin qazancı çox idi. Həm də qızlar Umsəlmənin ev işlərinə də kömək eleyirdilər. Birdən-birə Güllübəyimin pulsuz-pənəsiz dərs deməyə başlaması Molla Qurbanqulu ailəsinin qazancına zərər verməyə başladı. Əvvəl Narınc "eh, canı cəhənnəmə, ora gedən kimdi ki? Ac-yalavacın törəməsi, onlardan nə xeyir olacaq?" demişdi. Amma Güllübəyimin qızları pulsuz oxutması, evdə işlətməməsi xəbəri qonşulara çatanda, çoxları öz qızını Umsəlmənin və xüsusilə Narıncın qulluqçusu olmaqdan xilas eləyib Güllübəyimin mollaxanasına apardı. Narınc Güllübəyimə düşmən kəsildi. Söz-sov çıxmağa başladı.
+Güllübəyim axşamdan İsrafıllə bərk höcətləşmişdi. Əslində çox üsul və mehriban adam olan İsrafil, Güllübəyimin işlərinə o qədər də baş qoşmazdı. Xətrini çox istədiyi arvadının mollaxana açmağı da belə oldu. Məhəllənin kasıb uşaqlarından bir neçəsini evinə toplayıb çərəkədən dərs verməsinə də mane olmadı. "Nə qədər ki, oğul-uşaq sahibi deyil, qoy başı qarışsın, sonrasına baxarıq", deyə düşündü. Evləri Qurbanqulugillə qonşu idi. Molla arvadı vasvası Umsəlmə də, qızı Narıncla birlikdə öz evlərində çərəkədən dərs oxudurdular. Buraya gələnlər az-çox varlı qızları olduğundan Umsəlmənin qazancı çox idi. Həm də qızlar Umsəlmənin ev işlərinə də kömək eləyirdilər. Birdən-birə Güllübəyimin pulsuz-pənəsiz dərs deməyə başlaması Molla Qurbanqulu ailəsinin qazancına zərər verməyə başladı. Əvvəl Narınc "eh, canı cəhənnəmə, ora gedən kimdi ki? Ac-yalavacın törəməsi, onlardan nə xeyir olacaq?" demişdi. Amma Güllübəyimin qızları pulsuz oxutması, evdə işlətməməsi xəbəri qonşulara çatanda, çoxları öz qızını Umsəlmənin və xüsusilə Narıncın qulluqçusu olmaqdan xilas eləyib Güllübəyimin mollaxanasına apardı. Narınc Güllübəyimə düşmən kəsildi. Söz-sov çıxmağa başladı.
 
 ...Doğrudan da, Güllübəyimin mollaxanası qəribə idi. Burada mollabacı Güllübəyim xüsusi, özü düşündüyü bir tərzdə dərs verirdi. O, bir saat qızlara çərəkədən oxumaq öyrədir, bir saat yazı yazdırır, sonrakı vaxtı isə tikiş tikmək, ev işləri görmək, özünə qulluq etmək, necə dolanmaq kimi mollaxanaya dəxli olmayan şeylər təlim eləyirdi. Analar Güllübəyimdən çox razı idilər. Uşaqlar evə gələndə mollabacını tərifləməkdən doymurdular. Qızlar elə üsul, mehriban, təmizkar, çalışqan və səliqəli olmuşdular ki, valideynlər ikitərəfli razı idilər: təzə mollabacı həm pul almır, həm də yaxşı dərs öyrədir. Bir qisim adamlar isə Narıncın yaymağa başladığı və Molla Qurbanqulunun da arabir dəstəklədiyi fikri qüvvətləndirir: "Qız uşağına yazı yazmaq nəyə lazımdır? Sonra da əli qələm tutan kimi oğlanlara eşqnamə yazacaqlar" deyirdilər. Söz-sov artıb İsrafılin qulağına çatır, Baqqalbazarda ona birtəhər baxmağa başlayırdılar.
 
@@ -37,7 +37,7 @@ Güllübəyim mehribanlıqla ərinin sözünü kəsdi:
 
 Güllübəyim susdu... Bir söz deyə bilmədi. Amma son zamanlarda yeni dərs kimi uşaqlara öyrətməyə başladığı "nəğmə-mahnı" dərsi haqqında düşünməyə başladı: "Yaxşı ki, hələ bundan xəbərləri yoxdur! Düzdü, qızlara tapşırmışam, amma heç ürəyim yerində durmur. Görəsən kəsimmi, yox, axı mən təkcə onların xeyrini düşünürəm. Mənə ki, bir mənfəəti yoxdu. Haxçıx Şuşanıkın, Marya bacının ev uşqolunda necə görürəm, elə də istəyirəm ki, bizim qızlar da bir şey öyrənsinlər. Elə ölü duası, fatihə surəsi, namaz qaydaları, oruc, xüms, zəkat... Bəs bu dünyada onlara heç nə lazım deyil? Dayıoğlum da deyirdi ki, Allah insanı bu dünya üçün xəlq eləyib, o biri dünya, axirət, Allahın öz rəhminə bağlıdı. Sən çalış ki, bu dünyada beş günlük ömrünü fənaya verməyəsən... Amma bizim yazıq qızların bu beşgünlük dünyada fənadan başqa heç bir xeyri yoxdu. Elə o dünya üçün çalışırlar, vəhşət namazı, Ayət namazı, qəza namazı, nimeyi-şəban namazı, nə bilim daha nələr. Allahın insana bəxş elədiyi bu aləmdə, onun üzü gülməsin gərək? mən ki, günahkar deyiləm - Allah özü məni yaradıb". .
 
-O bu sözləri düşünə-düşünə ərini yola salıb, sinif otağını silib-süpürməyə, bir azdan sonra dərsə gələcək qızlar üçün hazırlığa başladı. Bu çox təmiz və işıqlı bir otaq idi, yerə təmiz, nimdaş palazlar salınmışdı. Divarlara qəşəng qətələr', taxçalara salmanclar, camaxatanlara ləbaşlıqları vurulmuş, rəflərə incə, lacivərdi kasa və boşqablar, çaydan və gülabzənlər qoyulmuşdu. Divar boyu xırda döşəkçələr salınmış hər döşəkçənin önünə kiçik rəhil qoyulmuşdu. Rəhillərin üstündə çərəkə, Quran, yanda - yerdə isə qələmdan və balaca bayazlar düzüldü. Güllübəyim bütün əşyanı bir də nəzərdən keçirib sildi, qapı agzına salınmış ayaqaltını da çırpıb səliqə ilə yerinə döşədi. ...
+O bu sözləri düşünə-düşünə ərini yola salıb, sinif otağını silib-süpürməyə, bir azdan sonra dərsə gələcək qızlar üçün hazırlığa başladı. Bu çox təmiz və işıqlı bir otaq idi, yerə təmiz, nimdaş palazlar salınmışdı. Divarlara qəşəng qətələr', taxçalara salmanclar, camaxatanlara ləbaşlıqları vurulmuş, rəflərə incə, lacivərdi kasa və boşqablar, çaydan və gülabzənlər qoyulmuşdu. Divar boyu xırda döşəkçələr salınmış hər döşəkçənin önünə kiçik rəhil qoyulmuşdu. Rəhillərin üstündə çərəkə, Quran, yanda - yerdə isə qələmdan və balaca bayazlar düzüldü. Güllübəyim bütün əşyanı bir də nəzərdən keçirib sildi, qapı ağzına salınmış ayaqaltını da çırpıb səliqə ilə yerinə döşədi. ...
 
 Qızlar iki-bir, üç-bir gəlməyə başladılar.
 
@@ -191,7 +191,7 @@ Hamısından ağır dərd Alışın hədəsi idi. Çovuş Kəblə Abbasla təzə
 
 – Bilirsən, Güllü, mən sənə demişdim, sən mənə qulaq asmadın, indi özündən küs... Məndən incimə, mən səndən inciməmişəm. Bir baş yoldaşı kimi həmişə qulluğumda olmusan. Səndən yaman bir əməl görməmişəm, amma bu boyda həngaməyə dözmək üçün məndə tavana, tab-taqət yoxdu, mən gedirəm...
 
-Güllübəyimin dodaqları əsdi, aciz də olsa, fağır adam olsa da, istəkli ərindən ayrılmaq ona çox ağır idi. ; -Hara? İsrafilin də ürəyi oycalanırdı, o da mehriban, nəcib və nəvazişkar, qayğıkeş sevdiyindən ayrılmaq istəmirdi: amma bazara bələd olduğundan, bundan sonra gününün necə keçəcəyini yaxşı bildiyindən, özündə mübarizə əzmi görmədiyindən sozündən dönmədi:
+Güllübəyimin dodaqları əsdi, aciz də olsa, fağır adam olsa da, istəkli ərindən ayrılmaq ona çox ağır idi. ; -Hara? İsrafilin də ürəyi oycalanırdı, o da mehriban, nəcib və nəvazişkar, qayğıkeş sevdiyindən ayrılmaq istəmirdi: amma bazara bələd olduğundan, bundan sonra gününün necə keçəcəyini yaxşı bildiyindən, özündə mübarizə əzmi görmədiyindən sözündən dönmədi:
 
 – Hara gəldi... Ya Bakıya, ya Aşqabada... nə bilim....Bəlkə Qafqaya... Mən daha burada qala bilmərəm. Əgər sən mənim sözümə baxıb əməlindən dönsəydin... Bu da ki, mümkiin deyil, mən sənin təbinə bələdəm. Sən ölərsən, dönməzsən, Mən isə... Yox, səndəki hünər, ayıb da olsa, ağır da olsa qoy deyim ki, məndə yoxdur.
 
@@ -265,7 +265,7 @@ Hamamda bir səs əks-səda kimi gumbuldadı:
 
 ...Satıl, ləyən və turnaların zərbi bir neçə gün Güllübəyimi yatağa saldı. Yerindən tərpənə bilmədi. İndi neçə gün idi ki, Güllübəyim bulağa suya da gedə bilmirdi. "Axşam?.. Yox, qorxuludu, uzaq, kimsəsiz... İsrafıl fağır yaxşı ki, burda deyil. Eh... yazıq... dözmədi..." Gündüz isə nə vaxt bulaq üstə getsə hökmən kiməsə rast olacaq, arvadlar... xüsusilə Qurbanqulunun qızı Narınc əqrəbası ilə onun bulaq başına getdiyini görən kimi satıl-sərnic, güyüm götürüb dalınca cumacaq, satıl-döydüyə başlayacaqlar... Yox... Çarə təkcə Sərçə Bağıyadı. Göz göz eləyib gələn kimi suyun başını bağlamaq, güyümlərin dördünü də alıb qablara boşaltmaq lazımdı. Bir-iki gün bəs elər, sonra da, bəlkə Allah kərimdi, yadlarından çıxdı, yorulub usandılar, əl götürdülər, ya başqa çarə tapıldı...
 
-Güllübəyim bu fıkirlərlə erkəndən darvazanın dalında qab hazırlayıb durmuşdu. Sərçə Bağının "höşşə"sini güdürdü.Gün bir cida boyu qalxmamış Sərçə Bağının səsi eşidildi. Güllübəyim cəld darvazanı açıb çıxdı, bu tezlikdə bəlkə bir kəsə rast olmadı, amma bununla belə yenə də səs çıxarmadan Bağıya tərəf əl elədi... Bağı eşşəyi həmişə hörmət gördüyü mollabacının darvazasına tərəf yonəltdi... Amma sən demə başqa güdükçü də var imiş... Umsəlmənin qızı Narınc da darvazadan çıxdı, cır səslə çığırdı:
+Güllübəyim bu fikirlərlə erkəndən darvazanın dalında qab hazırlayıb durmuşdu. Sərçə Bağının "höşşə"sini güdürdü.Gün bir cida boyu qalxmamış Sərçə Bağının səsi eşidildi. Güllübəyim cəld darvazanı açıb çıxdı, bu tezlikdə bəlkə bir kəsə rast olmadı, amma bununla belə yenə də səs çıxarmadan Bağıya tərəf əl elədi... Bağı eşşəyi həmişə hörmət gördüyü mollabacının darvazasına tərəf yonəltdi... Amma sən demə başqa güdükçü də var imiş... Umsəlmənin qızı Narınc da darvazadan çıxdı, cır səslə çığırdı:
 
 – Əyşi, Bağı, Bağı... ə-ədə...
 
@@ -327,7 +327,7 @@ Deyillər Güllübəyim vurub kişini...
 
 – Yazığın külfətinin başı kəsildi...
 
-– A bala, elə də mollaxana olardı?.. Onun bir qadası var idi, dəydi fagır bagıra -Əşi, bizimkilərdə qeyrət hardadı?
+– A bala, elə də mollaxana olardı?.. Onun bir qadası var idi, dəydi fağır bağıra -Əşi, bizimkilərdə qeyrət hardadı?
 
 – Yox eləyən yoxdu balam da...
 
@@ -441,7 +441,7 @@ Seyid Əzimin üzünü bir ələm kölgəsi çulğadı:
 
 Mahmud ağa bu sözləri deyə-deyə dilmanlı Kərimin ona gətirdiyi içi xez astarlı əzəmini əyninə geydi, havalar soyumağa başlayırdı. Seyid Əzim də payızın əvvəllərində beş manata Hacı Qədirdən aldığı sarı Xorasan kürkünə büründü: Bərabər çıxdılar...
 
-...Murovun otağında adamın çoxluğundan nəfəs almaq mümkün deyildi. Cənazəni bir küncdə palaz arasında qoymuşdular. Ölümdən və ölüdən qorxması ilə Şamaxıda bir çox lətifələrə səbəb olmuş Mahmud ağa, cənazə tərəfə baxmadan uryadnikin yanına keçdi. Murov Kostritski otaqda yox idi. Kərim bəy Mahmud ağanı görcək üzünü camaata cevirdi:
+...Murovun otağında adamın çoxluğundan nəfəs almaq mümkün deyildi. Cənazəni bir küncdə palaz arasında qoymuşdular. Ölümdən və ölüdən qorxması ilə Şamaxıda bir çox lətifələrə səbəb olmuş Mahmud ağa, cənazə tərəfə baxmadan uryadnikin yanına keçdi. Murov Kostritski otaqda yox idi. Kərim bəy Mahmud ağanı görcək üzünü camaata çevirdi:
 
 – Adə, Ağa Bəşir, çıxart camaatı çölə, şahıdları sonra çağırtdırrıq bir-bir. Qoy bir görək ağalar nə eləyir...
 
@@ -557,11 +557,11 @@ Alış isə hüdüləyib tökür, Güllübəyimin qəlbindən keçən suallara c
 
 Alış qadına yaxınlaşdı. Çoxdan bəri həsrətini çəkdiyi gözəlin əlini əlinə aldıqda elə bil kişinin canına od düşdü.
 
-Güllübəyim əlini çəkmədi, uzun mübarizədən artıq yorulmuşdu. Və bu mübarizənin çoxunu da öz vicdanı, qəlbi, namus qorxusu ilə aparmışdı. Xəyanət onu dəhşətə gətirirdi. Həm də bu elə bil ki, sevən bir insanın, həsrətini çəkdiyi ərin əli idi. Ona bir anlıq elə gəlirdi ki, bu dilləri danışan, qorxusundan onu təkbaşına, qaragüruhun caynağında buraxıb getsə də, vücuduna, qəlbinə doğma olan ərinin əlidir... Kişi bunu duydu, onda kinli bir qalib hissi baş qaldırdı: "Canın elə bu deyilmiş?" deyə düşünüb dişlərini qıcıdı və daha kəskin bir hərəkətlə hücuma keçdi: boğuq, rutqun bir seslə mırıldandı:
+Güllübəyim əlini çəkmədi, uzun mübarizədən artıq yorulmuşdu. Və bu mübarizənin çoxunu da öz vicdanı, qəlbi, namus qorxusu ilə aparmışdı. Xəyanət onu dəhşətə gətirirdi. Həm də bu elə bil ki, sevən bir insanın, həsrətini çəkdiyi ərin əli idi. Ona bir anlıq elə gəlirdi ki, bu dilləri danışan, qorxusundan onu təkbaşına, qaragüruhun caynağında buraxıb getsə də, vücuduna, qəlbinə doğma olan ərinin əlidir... Kişi bunu duydu, onda kinli bir qalib hissi baş qaldırdı: "Canın elə bu deyilmiş?" deyə düşünüb dişlərini qıcıdı və daha kəskin bir hərəkətlə hücuma keçdi: boğuq, rutqun bir səslə mırıldandı:
 
 – Iraanlının hayıfmı səndə qoymayacağam, imanhdan heç kəsə getmədin...
 
-Güllübəyim lap ayıldı, "necə?" imanlının hayıfını? Demək, bu dillər, bu yalvarışlar tək bir hayıf üçünmüş? Mən axmaq isə onun doğrudan da tövbə eləyib, insan olduğunu, qohum kimi kəmfursət ərimi əvəz eləyə biləcək igid olduğunu, məni müdafıə edəcəyini güman eləməyə başlamışdım... Qaçaq şöhrəti qızların çoxunun ağlını alan kimi... o isə..."
+Güllübəyim lap ayıldı, "necə?" imanlının hayıfını? Demək, bu dillər, bu yalvarışlar tək bir hayıf üçünmüş? Mən axmaq isə onun doğrudan da tövbə eləyib, insan olduğunu, qohum kimi kəmfursət ərimi əvəz eləyə biləcək igid olduğunu, məni müdafiə edəcəyini güman eləməyə başlamışdım... Qaçaq şöhrəti qızların çoxunun ağlını alan kimi... o isə..."
 
 Qadın kəskin bir hərəkətlə qalxdı. İndi onun üz-gözündən qəzəb, həqarət yağırdı:
 
@@ -638,7 +638,7 @@ Onun da içindən gəlir,
 Xətcə biçindən gəlir,
 Sayad bulaqdan gəlir,
 Xanbikə bağdan gəlir,
-Orcalı dağdan gəlir!.. qafıyə, ad çox, Narıncın boğazı da elə bil gavahınla deşilib, yorulub-usanmaq bilmir, əlləri, qamı, dizləri göyərib ağrımır, atəş saçan gözlərilə getdikcə kükrəyir, coşur, föhş yağdırırdı.
+Orcalı dağdan gəlir!.. qafiyə, ad çox, Narıncın boğazı da elə bil gavahınla deşilib, yorulub-usanmaq bilmir, əlləri, qamı, dizləri göyərib ağrımır, atəş saçan gözlərilə getdikcə kükrəyir, coşur, föhş yağdırırdı.
 
 – Hə... Ay əskik uşağının törəməsi! Sərçə Bağının vayına oturdun, bir sürü yetimi qaldı. Yaxşı ki, dilənib-dolanıb gətirirlər. Bir parça dan cadını bulğurtda boğazından getdikcən.
 
@@ -651,7 +651,7 @@ Dayı bizdən nə istəyirsən? Yoxsa təzədən gözün İmannı gədələrinə
 
 Güllübəyim anladı, bayaqdan bəri başına yağdırılan sözlərin məğzini. davanın səbəbini bilmirdi; demək, Alışın onlara gəlməsindən xəbər tutan olub, ya Narınc özü Alışı onların evinin həndəvərində görüb... "Bəs Alışdan Narınca nə var? Hə... Deyirlər axı... Molla Qurbanqulu Alışla qohum olur... bu imiş qohumluq... Su suyu tapar, su çuxuru; Güvəc yumbalanar, qapağını tapar... Əsil yerindi Narınc... Əgər qulağın söz eşitməyə, qəlbin kimə isə inanmağa qabil olsaydı səni başa salardım... Deyərdim... O namərdi qapımdan necə və nə üçün qovduğumu söylərdim... heyif... heyif ki, heç nə eşidən, heç kəsə inanan deyilsən..."
 
-Bu hadisədən sonra Güllübəyim artıq Şamaxıda sağ baş gora apara bilməyəcəyini anladı. Mahmud ağanın köməyi ilə şəhərdən çıxıb, Qafqayda yaşayan qohumlarının yanına yola düşdü. Az sonra İsrafıldən Şirvana talaq məktubu gəldi və Molla Qurbanqulu məmnuniyyətlə bu talaq hökmünü icra elədi. İsrafilin məktubunu dostəvüz eləyib Güllübəyimi, özü meydanda olmadığı halda, ərindən boşadı... Əqrəba bu xəbəri Qafqayda Güllübəyimə çatdıranda onun üçün artıq heç bir əhəmiyyəti qalmamışdı. Onu müdafıə etməyən, meydanda tək qoyan ər nəyinə gərəkdi. Güllübəyim Qafqayda xüsusi təhsillə məşğul idi.
+Bu hadisədən sonra Güllübəyim artıq Şamaxıda sağ baş gora apara bilməyəcəyini anladı. Mahmud ağanın köməyi ilə şəhərdən çıxıb, Qafqayda yaşayan qohumlarının yanına yola düşdü. Az sonra İsrafıldən Şirvana talaq məktubu gəldi və Molla Qurbanqulu məmnuniyyətlə bu talaq hökmünü icra elədi. İsrafilin məktubunu dostəvüz eləyib Güllübəyimi, özü meydanda olmadığı halda, ərindən boşadı... Əqrəba bu xəbəri Qafqayda Güllübəyimə çatdıranda onun üçün artıq heç bir əhəmiyyəti qalmamışdı. Onu müdafiə etməyən, meydanda tək qoyan ər nəyinə gərəkdi. Güllübəyim Qafqayda xüsusi təhsillə məşğul idi.
 
 Güllübəyim hadisəsi belə qurtarmışdı. Bundan sonra Seyid Əzimin məktəb açdığını, "Beytüs-Səfa" ədəbi məclisinin fəaliyyətə başladığını siz artıq bilirsiniz. Siz Qara Məhəmməd Səfa, onun istəklisi Qəmzə faciəsinin başlanğıcında ondan ayrılmışdınız. Xəstə Qəmzənin pirdən qayıdanda, Səfa və Seyyidə rast gəldiyini, onların atına minib Şamaxıya yollandıqları zaman cavan şairlə Seyyidin mükaliməsi yadınızdadırmı?
 

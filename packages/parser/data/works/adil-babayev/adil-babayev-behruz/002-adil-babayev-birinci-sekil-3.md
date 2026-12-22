@@ -31,7 +31,7 @@ Vaso. Görmürsən? Dəli-qudurmuşlar dünən gecə Ortaçalada yenə iki adam 
 
 Bəhruz. İki adam?
 
-Vaso. Vallah, belə vaxtlarda heç bilmirəm neyləyim? Yaxşı ki, qurbanı olduğum bu şərab var. Gəlsənə səni bax, bu yaxında, Sakonun dukanında, səhər-səhər bir buynuz Kaxet şərabına qonaq eləyim?
+Vaso. Vallah, belə vaxtlarda heç bilmirəm neyləyim? Yaxşı ki, qurbanı olduğum bu şərab var. Gəlsənə səni bax, bu yaxında, Sakonun dükanında, səhər-səhər bir buynuz Kaxet şərabına qonaq eləyim?
 
 Bəhruz. Özün bilirsən ki...
 

@@ -722,7 +722,7 @@ Hamı şəhərdən, kənddən,
 Yaxın, uzaqdan gəlib.
 Onunsa səs-sədası
 Şuşadan, İstisudan,
-Damçı bulaqdan gəlib.
+Damcı bulaqdan gəlib.
 İkilikdə söhbətin,
 Danlağın, məzəmmətin,
 Tapşırığın, töhmətin

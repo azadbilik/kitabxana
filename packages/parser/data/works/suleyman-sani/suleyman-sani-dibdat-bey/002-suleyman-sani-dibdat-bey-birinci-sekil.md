@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Səhnə Səfdərqulu bəyin otağını göstərir. Otaq yarı Asiya, yarı Avropa qaydası ilə bəzənmiş. Ortada girdə stol. Üstə şamdan, kart vəqeyri qumar şeyləri. Sandalyalar qaydasız halda durmuş. Açıq qapıdan yemək otağı görünür. Pərdə qalxdığda Nəbi otağı qaydaya salarkən öz-özünə söylənir.*
 
-**Nəbi**. Vay sizin evinizi Allah yıxsın, a belə ağalar. Bir belə də qumar oynamaq olarmı? Hər gün səhərə kimi oynayırlar. Çox vaxtı gecəni gündüzə qatıb o biri günə kimi kart vururlar. Vallah, mən nökər belə rahatsızlığa davam edə bilmərəm. Amma bizim bu nəçib bəylərimiz davam edirlər. Özkə vaxtı «o yana dur» üstə xəncər, tapançaya çıxırlar. Amma qumarda bir-birlərinə itə deyilməz sözləri deyirlər. Yenə də keçir gedir. Amma lotular mənim bu səfeh ağamı yaxşı tovlayıb tapıblar. Gecə-gündüz çörəyini yeyib, çayını içib, özünü də, qumarda sağmal inək kimi sağırlar. Ha-ha-ha... (Bir az dayanıb yenə də) Ha-ha-ha... A kişilər, bu lotuların hər kələkləri qurtarmışdı, gəlmişdi elə bu. İndi də tutublar ki, Səfdərqulu ağa, səni cəmi bəylər tərəfindən dibdat seçəcəyik. Gedib Fitilbörkdə dum deyirlər, nə deyirlər, orada vəzirlər yanında danışasan. Ha-ha-ha... Səfdərqulu bəy vəzirlər yanında danışacaq? Vay o yazıqların halına. «Vot tebe na»dan başqa bir şey başa düşə bilməyəcəklər. (Cəbi daxil olur). Xoş gördük, a Cəbi lələ. Mənə qulluq.
+**Nəbi**. Vay sizin evinizi Allah yıxsın, a belə ağalar. Bir belə də qumar oynamaq olarmı? Hər gün səhərə kimi oynayırlar. Çox vaxtı gecəni gündüzə qatıb o biri günə kimi kart vururlar. Vallah, mən nökər belə rahatsızlığa davam edə bilmərəm. Amma bizim bu nəcib bəylərimiz davam edirlər. Özkə vaxtı «o yana dur» üstə xəncər, tapançaya çıxırlar. Amma qumarda bir-birlərinə itə deyilməz sözləri deyirlər. Yenə də keçir gedir. Amma lotular mənim bu səfeh ağamı yaxşı tovlayıb tapıblar. Gecə-gündüz çörəyini yeyib, çayını içib, özünü də, qumarda sağmal inək kimi sağırlar. Ha-ha-ha... (Bir az dayanıb yenə də) Ha-ha-ha... A kişilər, bu lotuların hər kələkləri qurtarmışdı, gəlmişdi elə bu. İndi də tutublar ki, Səfdərqulu ağa, səni cəmi bəylər tərəfindən dibdat seçəcəyik. Gedib Fitilbörkdə dum deyirlər, nə deyirlər, orada vəzirlər yanında danışasan. Ha-ha-ha... Səfdərqulu bəy vəzirlər yanında danışacaq? Vay o yazıqların halına. «Vot tebe na»dan başqa bir şey başa düşə bilməyəcəklər. (Cəbi daxil olur). Xoş gördük, a Cəbi lələ. Mənə qulluq.
 
 **Cəbi**. Gecə ağamın papiros qutusu burada qalıbdır. Ona gəlmişəm.
 
@@ -88,7 +88,7 @@ Göy kişnər, bulud ağlar.
 
 *Ovanes daxil olur.*
 
-**Ovanes**. Nəbi, Saşa bəyin ağaçı burada qalıb. Ona gəlmişəm.
+**Ovanes**. Nəbi, Saşa bəyin ağacı burada qalıb. Ona gəlmişəm.
 
 **Nəbi**. Kirvə, yaxşı vaxtda gəlmisən, bir adamımız çatmırdı. (Durub onun əlindən tutub stola tərəf çəkir.) Hələ buyur, otur.
 

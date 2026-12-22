@@ -1202,7 +1202,7 @@ Hamı, o cümlədən də Həmzə Meşəbəyi Camalın sözlərindən ləzzət al
 
 – Afərin, ustad!—dedi.—Yox, başın hələ işdiyir.
 
-Meşəbəyi Camalın Sağsağan Bilal haqqında dediyi sözlər elə o gün şəhərə yayıldı, şəhər canlandı, köhnə dostlar, yaşlı ər-arvadlar bir-birinə sataşırdılar ki, vallah, elə nimdaş ölmuşuq, astarımızı üzümüzə çevirmək də mümkün deyil.
+Meşəbəyi Camalın Sağsağan Bilal haqqında dediyi sözlər elə o gün şəhərə yayıldı, şəhər canlandı, köhnə dostlar, yaşlı ər-arvadlar bir-birinə sataşırdılar ki, vallah, elə nimdaş olmuşuq, astarımızı üzümüzə çevirmək də mümkün deyil.
 
 Belə şənlənə-şənlənə bir ayı da başa vurdular.
 

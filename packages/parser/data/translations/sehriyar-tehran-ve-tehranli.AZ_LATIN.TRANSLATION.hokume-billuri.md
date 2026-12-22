@@ -28,7 +28,7 @@ Ayə, tehranlı, insaf et, də
 Eşşək sənmisən, ya mən?
 
 Sən əhli paytəxtsən,
-Leyk, sənde tərbiyət yoxdur.
+Leyk, səndə tərbiyət yoxdur.
 Mənim sən eybimə güldün,
 Özündə mərifət yoxdur.
 Səni vəsf etməyə mən neyləyim ki,

@@ -95,7 +95,7 @@ Qəlbi düşmənlərə kinlə doludur.
 O firqə əmrini bir fərman kimi,
 Yerdə qoymamışdır qəhrəman kimi.
 O yeri gələndə sadiq bir ana –
-Kimi sarılacaq öz ovladına,
+Kimi sarılacaq öz övladına,
 Öpüb oxşayacaq ürəkdən onu,
 Deyəcək balamın xoşbəxtdir sonu.
 Vəsf etmək nə lazım, bu əsərdə sən,

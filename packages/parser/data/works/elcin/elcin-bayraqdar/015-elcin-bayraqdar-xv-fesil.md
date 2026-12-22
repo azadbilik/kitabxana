@@ -107,7 +107,7 @@ Bir dəfə məşq zamanı yenə Əbülfətin oyununa baxan Karlos Alberto Torres
 
 – Allaha and olsun, bunun yaşında Pele də belə oynaya bilmirdi!..
 
-Əbülfətin ayaqları topu özünə necə çəkirdisə, Buzovna Fəhlə Yataqxanasının həyəti də indi onu eləcə özünə çəkirdi. Əbülfət imkan tapan kimi, elektrik qatarına minib Buzovnaya gedirdi və həyətdə futbol oynaya-oynaya tez-tez gözlərini topdan çəkib yuxarı – beşinci mərtəbəyə – pencərənin küncündən gözlərini ona zilləmiş o qıza baxırdı və o qızı görmək, o qızın baxışları ilə öz baxışlarının eləcə toqquşması topdan sonra Ələkbər üçün ən əziz bir şey olmuşdu, amma bu bir ildə onlar bir dəfə də olsun görüşüb-danışa bilməmişdilər, təkcə iki dəfə məktublaşmışdılar.
+Əbülfətin ayaqları topu özünə necə çəkirdisə, Buzovna Fəhlə Yataqxanasının həyəti də indi onu eləcə özünə çəkirdi. Əbülfət imkan tapan kimi, elektrik qatarına minib Buzovnaya gedirdi və həyətdə futbol oynaya-oynaya tez-tez gözlərini topdan çəkib yuxarı – beşinci mərtəbəyə – pəncərənin küncündən gözlərini ona zilləmiş o qıza baxırdı və o qızı görmək, o qızın baxışları ilə öz baxışlarının eləcə toqquşması topdan sonra Ələkbər üçün ən əziz bir şey olmuşdu, amma bu bir ildə onlar bir dəfə də olsun görüşüb-danışa bilməmişdilər, təkcə iki dəfə məktublaşmışdılar.
 
 Birinci məktubu (əslində ikinci məktubu) yenə də Yataqxananın pilləkənində Cəmilə ona verməyə macal tapmışdı və o məktubu da Əbülfət xlor iyi burnuna dola-dola elə pilləkəndə oxumuşdu:
 

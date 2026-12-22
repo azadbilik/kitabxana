@@ -23,7 +23,7 @@ dönəydim.
 Açaydı çiçəklər
 köksümdə.
 Axşamüstü
-Göy üzünün günəsi
+Göy üzünün günəşi
 saralıb sönərkən,
 Kəndimizin sürüləri
 Örüşdən dönərkən kən

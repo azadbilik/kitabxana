@@ -34,7 +34,7 @@ və yazmağa nə vaxtdan başlamısız?
 Əlbəttə, yazmaq- ilk ağla gələn budu ki,
 əl üçün soldan sağa gəzişmədir.
 Daha çox dik, şaquli keçirdiyimiz narahat,
-yorğün ömrü bir az dincəltmə, yerə sərmədir.
+yorğun ömrü bir az dincəltmə, yerə sərmədir.
 Bəzən də yazmaq- bir az da həyatdan qisasdır,
 qısası, onu dəyişmək üçün peşədir, ixtisasdır.
 Bizim ilk müəllimimiz nitqdir. Başqa sözlə,

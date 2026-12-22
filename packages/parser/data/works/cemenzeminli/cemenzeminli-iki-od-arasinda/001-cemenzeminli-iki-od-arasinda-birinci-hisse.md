@@ -1280,7 +1280,7 @@ Bel bağlamanın icrasından sonra Kiçikbəyimin bir qoluna İbrahim xan, o bir
 
 Saraya alışmış qul-qaravaş getmək istəməyərək hönkürüşdülər. Bu adətin icrasından sonra İbrahim xanla Vaqif Kiçikbəyimi qapıya doğru apardılar. Zurnaçılar qabağa düşüb, “Gəlin atlandı” havası çalırdılar. Qapının girəcəyinə üzüqoylu bir boşqab qoyulmuşdu. Gəlin bunun üstünə çıxıb sındırmalı və həyatda üz verə biləcək bütün dərd-bəlaya qalib gəlməli idi. Kiçikbəyim boşqabı sındırıb keçdi.
 
-Gəlinin artırmada görünməsi ətrafa toplanan əhali içində bir həyəcan doğurdu. Izdihamın üzərindən bir şışıltı dalğası keçib sakit oldu...
+Gəlinin artırmada görünməsi ətrafa toplanan əhali içində bir həyəcan doğurdu. İzdihamın üzərindən bir şışıltı dalğası keçib sakit oldu...
 
 Kəcavəli dəvələr irəli çəkilib xıxırdılmışdı. Kiçikbəyimi kəcavənin bir gözünə, yengənin birini də o biri gözünə mindirdilər. Gedəcək başqa adamlar da ikinci yengə ilə o biri kəcavələrə yerləşdilər. Dəvələr qalxdı, kədərli zınqırov səsləri ətrafa yayıldı. Kiçikbəyim duvağını qaldırıb son dəfə olaraq doğma yurduna, yaxın adamlarına bir nəzər saldı. Hər şey sanki təbii idi. Yalnız Məmməd bəyin pəjmürdə durması bir xəncər olub onun qəlbinə sancıldı.
 

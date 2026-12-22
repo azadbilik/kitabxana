@@ -42,7 +42,7 @@ Cümə günü idi. Bu günlər istəyir lap dünya dağılsın Əhməd evdən ba
 
 Qapını açdı, heç kəs yox idi.
 
-«Bəlkə mənə elə gəlir. Yox! Özüm-öz qulağımnan eşitdim, tıq-tıq-tıq!» O, barmağının ücünü qatladı: «Tıq-tıq-tıq!»
+«Bəlkə mənə elə gəlir. Yox! Özüm-öz qulağımnan eşitdim, tıq-tıq-tıq!» O, barmağının ucunu qatladı: «Tıq-tıq-tıq!»
 
 Telefon zəng çaldı. Özünü telefonun üstünə atdı.
 

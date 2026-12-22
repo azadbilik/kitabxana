@@ -45,7 +45,7 @@ Mirzə Əbdülhəsən əlini qara burma bığına çəkib rişxəndlə:
 
 – Hə, dinmirsən? Demək təsdiq eləyirsən! Tümbətünün qızı, tünbətün, sənə min dəfə deməmişəm ki, yalan danışma! Gözümün içinə yenə yalan danışırsan, yenə adama böhtan atırsan?
 
-Mirzə Əbdülhəsən həmişəki adəti üzrə özundən çıxdı. Gözləri eynəyin şüşələri arxasında qayır-qayır qaynadı. Sənəm yazıq əl-ayağa düşdü;
+Mirzə Əbdülhəsən həmişəki adəti üzrə özündən çıxdı. Gözləri eynəyin şüşələri arxasında qayır-qayır qaynadı. Sənəm yazıq əl-ayağa düşdü;
 
 – Kişi, sakit ol, sən canın. Yaxşı, yaxşı, həmişə mən günahkar olmuşam.
 

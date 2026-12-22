@@ -35,7 +35,7 @@ Mazan arvadının özündən ağılsız olduğuna qane; burun qanadından ta ç�
 
 – Arvat sən allah başlama!
 
-Bu sözü dedikdən sonra o sufrənin bir yanında qurtdalanmaqda olan yaş yarımlıq qızını, yoğun dizinin üstünə aldı. Arvadına gülən kibi ona da güldü. Qızının yumru başını tumarladıqdan sonra, çocuq dilini təqlid etdi. Ağzını qapadıqda, nazik üst dodağını, basan qalın alt dodağını tərpətməyə başladı:
+Bu sözü dedikdən sonra o süfrənin bir yanında qurtdalanmaqda olan yaş yarımlıq qızını, yoğun dizinin üstünə aldı. Arvadına gülən kibi ona da güldü. Qızının yumru başını tumarladıqdan sonra, çocuq dilini təqlid etdi. Ağzını qapadıqda, nazik üst dodağını, basan qalın alt dodağını tərpətməyə başladı:
 
 – Bu yoldaşı istəyən əlini qaldırsın!
 

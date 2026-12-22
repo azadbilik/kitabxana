@@ -130,7 +130,7 @@ Hərgiz əz şaxi-bid bər nə xuri»
 
 – Qızıl kibi qardaşdur. Qızıl kibi adamdur. Bütün mahalda onun işi məşhurdur.
 
-Bir dəfə eşitmiş olduğu bu sözlər indi bütün ev şeylərinin ağzilə təkrar edilirmiş kibi idi. Altına döşənən xalça, qaba divara vurulan aynalar, asılan dəstmal, pərdələr, rəfdə sıra ilə düzülən yaşıl, mavi, al, sumağı qasa, boşqab və dərilər, gülab süzən və çayniklər hamısı o cümləni təkrar edirdi.
+Bir dəfə eşitmiş olduğu bu sözlər indi bütün ev şeylərinin ağzilə təkrar edilirmiş kibi idi. Altına döşənən xalça, qaba divara vurulan aynalar, asılan dəstmal, pərdələr, rəfdə sıra ilə düzülən yaşıl, mavi, al, sumağı kasa, boşqab və dərilər, gülab süzən və çayniklər hamısı o cümləni təkrar edirdi.
 
 – Qızıl kibi adamı, qızıl kibi qardaş, işi bütün mahalda məşhurdur.
 

@@ -79,7 +79,7 @@ Qılınc saxlar kölgəsində düzlüyü.
 
 ***
 
-– Qammad mənəm, Mehcə mənə çataçaq,
+– Qammad mənəm, Mehcə mənə çatacaq,
 Sevgi satdıq, bağış deyil özkəyə.
 Sevdiyimi aparıram özümlə
 Sevgi satdıq, bağış deyil özgəyə.
@@ -123,7 +123,7 @@ Könlü soyuq, üzü dönük yabançı,
 Üzü adam, özü isə adamcıl
 Üz güzgüdür, göz oxudur hamıda.
 
-Yaralandı düşdü güçdən, ölmədi
+Yaralandı düşdü gücdən, ölmədi
 Öz yerindən daha dura bilmədi.
 Şəlitlilər harayına gəlmədi,
 Üz güzgüdür, göz oxudur hamıda.

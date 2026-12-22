@@ -20,7 +20,7 @@ Duyurdum hərəkət namütənahi…
 Titrəyirdi çəmən, titrəyirdi gül,
 Oxurdu nəğmələr sabaha bülbül,
 Bükmüşdü boynunu saralmış sünbül,
-Qoxladım o yeri, laləzar gordüm.
+Qoxladım o yeri, laləzar gördüm.
 
 Uçurdu dağlara quş kimi ceyran,
 Boylana-boylana səmada tərlan,

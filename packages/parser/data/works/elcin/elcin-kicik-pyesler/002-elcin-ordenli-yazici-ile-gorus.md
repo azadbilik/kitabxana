@@ -33,7 +33,7 @@ status: DRAFT
 
 *Məkan – Papanin adına Rayon Mədəniyyət Evinin klubu.*
 
-*(Papanin adına Rayon Mədəniyyət Evinin klubu ağzına qədər doludur. Klubun divarlarından qırmızı parça üzərində iri hərflərlə yazılmış şüarlar asılıb: «ŞANLI RƏHBƏRİMİZ, ATAMIZ STALİN YOLDAŞA EŞQ OLSUN!», «XIX PARTİYA QURULTAYININ TARİXİ QƏRARLARINI HƏYATA KEÇİRƏCƏYİK!», «SOVET BƏDƏN TƏRBİYƏÇİLƏRİNƏ EŞQ OLSUN!» , «YAŞASIN DÜNYA ZƏHMƏTKEŞLƏRİNİN SEVİMLİ RƏHBƏRİ DAHİ STALİN!», «XOŞBƏXT HƏYATIMIZ ÜÇÜN ƏZİZ ATAMIZ STALİN YOLDAŞA MİNNƏTDARIQ!», «YAŞASIN ŞANLI KOMMUNİST PARTİYASI!», «YENILMƏZ MARKS – ENGELS – LENİN – STALİN BAYRAĞI ALTINDA İRƏLİ!».)*
+*(Papanin adına Rayon Mədəniyyət Evinin klubu ağzına qədər doludur. Klubun divarlarından qırmızı parça üzərində iri hərflərlə yazılmış şüarlar asılıb: «ŞANLI RƏHBƏRİMİZ, ATAMIZ STALİN YOLDAŞA EŞQ OLSUN!», «XIX PARTİYA QURULTAYININ TARİXİ QƏRARLARINI HƏYATA KEÇİRƏCƏYİK!», «SOVET BƏDƏN TƏRBİYƏÇİLƏRİNƏ EŞQ OLSUN!» , «YAŞASIN DÜNYA ZƏHMƏTKEŞLƏRİNİN SEVİMLİ RƏHBƏRİ DAHİ STALİN!», «XOŞBƏXT HƏYATIMIZ ÜÇÜN ƏZİZ ATAMIZ STALİN YOLDAŞA MİNNƏTDARIQ!», «YAŞASIN ŞANLI KOMMUNİST PARTİYASI!», «YENİLMƏZ MARKS – ENGELS – LENİN – STALİN BAYRAĞI ALTINDA İRƏLİ!».)*
 
 *(Klub səhnəsinin ortasında, divardan İosif Vissarionoviç Stalin yoldaşın marşal paltarında rəngli şəkli asılıb. Yoldaş Stalin zala baxa-baxa gülümsəyir.)*
 

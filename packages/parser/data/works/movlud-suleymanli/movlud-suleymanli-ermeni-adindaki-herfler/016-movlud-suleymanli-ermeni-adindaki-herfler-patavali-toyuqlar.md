@@ -55,7 +55,7 @@ təzədən yuyunmağa başladım. Suyu bayaqkı kimi hiss eləmədim...Üzümə 
 
 Kəndin səssiz vaxtıdı, heç quş səsi də gəlmir, işigücü qoyub kimdi səs eləyən, dönüb qonşu evə tərəf getdim. Burda da heç kəs gözə dəyməir, amma
 
-hardansa şıqqıltı gəlir. Sarmaşıqlar basmış hasardan başımı uzatdım. Ona qədər toyuğun ayağını bağlayıb otluğa yığmışdılar, bostanı eşməsinlər deyə bir-bir ayaqlarına çəkələk-patava geyindirirdilər, Gülxanım arvad toyuğun ayağını tutmuşdu, gəlin bərk parcadan təzəcə tikdiyi ayaqqabını - şap-şapı toyuğun ayağına keçirdirdi. Bir neçə toyuq artıq ayaqqabılıydı,
+hardansa şıqqıltı gəlir. Sarmaşıqlar basmış hasardan başımı uzatdım. Ona qədər toyuğun ayağını bağlayıb otluğa yığmışdılar, bostanı eşməsinlər deyə bir-bir ayaqlarına çəkələk-patava geyindirirdilər, Gülxanım arvad toyuğun ayağını tutmuşdu, gəlin bərk parçadan təzəcə tikdiyi ayaqqabını - şap-şapı toyuğun ayağına keçirdirdi. Bir neçə toyuq artıq ayaqqabılıydı,
 
 bostanda gəzişirdi. Şap-şaplı toyuqları mən elə
 Gülxanımın özünə oxşatdım, toyuqların ikisi də
@@ -258,7 +258,7 @@ xayasından çəkib boylandılar. Ağ Pəri gülüb-gülüb susdu, birdən də i
 
 Ağ Pəri məndən xeyli böyükdü, mən bunu indi hesablayıram. Beş-altı yaşım olanda dizinin üstən yerə qoymazdı. Elə belə qalıb yadımda, camaat işə-gücə gedəndən, qapı-bacalardan əl-ayaq çəkiləndən sonra məni axtarıb tapardı...Sonralar ona quzu kimi
 
-öyrəşdim, hara gedirdi yanindan əl çəkmirdim. İçimdə, hisslərimdə yaşayan, daha doğrusu, yaşaya biləcək elə bir isti şey yoxdu, amma yaddaşımda unudulmaz tam qalıb, bu tamı ömrüm boyu xatırlamışam. Sevortyan Sedayla birinci görüşümdə də xatırladım...
+öyrəşdim, hara gedirdi yanından əl çəkmirdim. İçimdə, hisslərimdə yaşayan, daha doğrusu, yaşaya biləcək elə bir isti şey yoxdu, amma yaddaşımda unudulmaz tam qalıb, bu tamı ömrüm boyu xatırlamışam. Sevortyan Sedayla birinci görüşümdə də xatırladım...
 
 ***
 

@@ -28,5 +28,5 @@ Könlümdə ümidlər sərab oldu, hey...
 
 Mən bezginəm sənsiz hər bir günümdən,
 Könül asi bəxtə olan kinimdən.
-Keçdim ugrunda Tanrımdan, dinimdən
+Keçdim uğrunda Tanrımdan, dinimdən
 Basdığın yer mana mehrab oldu, hey!..

@@ -67,7 +67,7 @@ Adaş müəllimə inanmasa, açığı tutardı belə suala.
 
 Düz demirlər.
 
-Külək yenə güclənib, dünən gecədən bərkiyib. Beşmər-təbə binalar ağacları qorusa da, həyətdəki əbrişinlər, qovaqlar üç gündən bəri o yan-bu yana əyilməkdən təngə gəliblər. Elə bil gəlinin əyin-başını külək qaldırıb açır; cüssəsi-canı çır-çılpaq qalır, bir uçdan qapanmaq istəyir, axırda bezir. Sərçələr çivhaçivdə, arabir qumru quruldayır.
+Külək yenə güclənib, dünən gecədən bərkiyib. Beşmər-təbə binalar ağacları qorusa da, həyətdəki əbrişinlər, qovaqlar üç gündən bəri o yan-bu yana əyilməkdən təngə gəliblər. Elə bil gəlinin əyin-başını külək qaldırıb açır; cüssəsi-canı çır-çılpaq qalır, bir ucdan qapanmaq istəyir, axırda bezir. Sərçələr çivhaçivdə, arabir qumru quruldayır.
 
 – Ümumiyyətlə vəziyyət necədir? Mərkəzi Komitə neylə-yir?
 

@@ -259,7 +259,7 @@ Mixail Petroviç Həmidin yaralı yerinə toxundu. O elə yaşda idi ki, çox qa
 
 – Prinsipial kişisən, sözünün üstündə möhkəm durmusan. – General, Həmidin sıravi əsgər olmasına təəccüb elədi: – Nə əcəb səni əsgər aparıblar? Göstəriş var ki, sənin kimi sənət adamlarına bron verib arxada saxlasınlar.
 
-– Məni də saxlamışdılar, brondan özüm imtina eləmişəm. Bura gələndən sonra belə hərəkət eləməyimdən çox razıyam. Bu gün səhərki kimi ağır döyüşləri görəndə fikirləşirsən, arxada qalıb kiminsə hesabına yorgan–döşəkdə rahat yatmaq kişilikdən deyil.
+– Məni də saxlamışdılar, brondan özüm imtina eləmişəm. Bura gələndən sonra belə hərəkət eləməyimdən çox razıyam. Bu gün səhərki kimi ağır döyüşləri görəndə fikirləşirsən, arxada qalıb kiminsə hesabına yorğan–döşəkdə rahat yatmaq kişilikdən deyil.
 
 – Əgər burda rotada ağırdırsa, səni öz yanıma, korpusun arxasına apara bilərəm!
 

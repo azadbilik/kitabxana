@@ -28,4 +28,4 @@ Gələndə gərdişə əldən alır ünani-taqətimi
 O şəhsəvarın əli hər zaman ünanə dəyəndə.
 
 Dübarə can verir insanə, Vahid, ol pəri, guya
-Bir özgə neşəsi var tiri-nazi canə dəyəndə.
+Bir özgə nəşəsi var tiri-nazi canə dəyəndə.

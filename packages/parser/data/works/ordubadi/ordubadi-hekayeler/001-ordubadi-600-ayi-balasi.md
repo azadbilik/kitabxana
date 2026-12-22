@@ -51,7 +51,7 @@ Maarif nazirinin layihəsi Dövləti Şurada muzakirə olunduqdan sonra elmi hey
 
 Baharın əvvəlinci ayları idi. Gəncə kimnaziyasının müdiri Maarif nazirliyindən aşağıdakı məzmunda bir telegram almışdı:
 
-«Cənab müdir, Gəncədə ayı balası istehsalını müayinə etmək üçün göndərilən elmi heyʼət martın 22-də Peterburqdan hərəkət elədi. Onlardan ötrü mənzil hazır edəsəniz. Onların elmi tətəbbuatda bulunmalarına yardım göstəriniz. Hər çins ayı balasının nəzərdən keçrilməsi üçün elmi heyʼətə nə lazım olursa muzajigə edilməsin.
+«Cənab müdir, Gəncədə ayı balası istehsalını müayinə etmək üçün göndərilən elmi heyʼət martın 22-də Peterburqdan hərəkət elədi. Onlardan ötrü mənzil hazır edəsəniz. Onların elmi tətəbbuatda bulunmalarına yardım göstəriniz. Hər cins ayı balasının nəzərdən keçrilməsi üçün elmi heyʼətə nə lazım olursa muzajigə edilməsin.
 
 *Maarif nəzarəti dəftərxanası.»*
 

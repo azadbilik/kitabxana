@@ -42,7 +42,7 @@ Bu, Mustafanın xatirat dəftərçəsindən bir vərəqdir.
 
 Dünənə qədər tumançaq bir yetim, səsi çəpərlərdən uzağa getməyən, adı kənddən qıraqda çəkilməyən Mustafanın bu qədər böyüməsinə, dillərə düşməsinə necə heyran qalmırlar? Bunda onun öz anası da duruxur. Olan şeylərə, gördüklərinə inanmaq istəmir. Bildir deyildimi ki, Bəhmən ("komandirlik oxuyan") əmioğlusu Mustafanın adam olması üçün məsləhətlər görür, məktub yazırdı:
 
-"Mən indi məktəbin 2-ci kursundayam. Gələn il bitirəcəyəm. Heç bir dərdim yoxdur. Bircə sənin kənddə qalmağına, elmdən uzaqlığına yanıram. Sən gənə calış, özünü məktəbə sal. Ananın sözünə baxma, at hər şeyi məktəbə get..."
+"Mən indi məktəbin 2-ci kursundayam. Gələn il bitirəcəyəm. Heç bir dərdim yoxdur. Bircə sənin kənddə qalmağına, elmdən uzaqlığına yanıram. Sən gənə çalış, özünü məktəbə sal. Ananın sözünə baxma, at hər şeyi məktəbə get..."
 
 Bunlar nə birinci və nə də sonuncu dəfə idi. Mustafa bunları çox eşitmiş, alışmış, cavabsız buraxmışdı. Belə məktublar əvvəllər onu kədərləndirir, ruhdan salır, böyük təəssüflər oyadırdı. Lakin o bir şeyə, özündəki bacarıq, iradə, mənliyə inanırdı.
 

@@ -18,7 +18,7 @@ Beş alıb Elcan.
 
 Bütün həyətə
 O haray salıb;
-İkiçə dərsdən
+İkicə dərsdən
 Bu gün beş alıb.
 Ana dilindən — 3,
 Hesabdan — 2;

@@ -211,7 +211,7 @@ H a c ı A b d u l l a, Y e t ə r, N i y a z ə l i. (ayağa dururlar). Nə olu
 Ö m ə r. Dəxi nə olacaqdır! Bundan artıqdamı şey istəyirsiniz olsun? Oğlun Vəli poçt yolunda dörd nəfər adamı bir-birinin yanına salıbdır.
 H a c ı A b d u l l a. Öldürübdürmü?
 Ö m ə r. Bəs neyləyibdir? Məni də az qalmışdı güllələyələr. Pristav elə bilir, gəlib evdə gizlənibdir. Bu saat kazaklar ilə gəlib evin dörd ətrafını kəsdiribdir. (Tüfəng açılır. Hamısı qorxur: Yetər başına, Hacı dizinə vururlar. Niyazəli qaçır.) İndicə pristav gəlib hamınızı tutacaqdır.
-H a c ı A b d u l l a. Gördün hələ nə oldu?! Allah, özün rəhm elə! Bircə mən gizlənim, demiyəsiniz mən evdəyəm. (Qaçıb gizlənir, Yetər də onun dalınca. Genə tufəng açılır. Ömər bilmir nə etsin, bu vaxt pristav kazaklar ilə içəri daxil olur.
+H a c ı A b d u l l a. Gördün hələ nə oldu?! Allah, özün rəhm elə! Bircə mən gizlənim, demiyəsiniz mən evdəyəm. (Qaçıb gizlənir, Yetər də onun dalınca. Genə tüfəng açılır. Ömər bilmir nə etsin, bu vaxt pristav kazaklar ilə içəri daxil olur.
 Burada adam tapmayıb, özgə otağa gedirlər.)
 
 PƏRDƏ

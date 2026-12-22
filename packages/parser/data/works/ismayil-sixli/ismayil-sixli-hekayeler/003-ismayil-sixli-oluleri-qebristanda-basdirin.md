@@ -26,7 +26,7 @@ Birdən at fınxırdı. Başını qaldıranda qurşağa çıxan otu ortadan biç
 
 – Bıy, ciyərin yansın, ədə, tula qovmuş dovşan kimi qabağıma hardan çıxdın?
 
-Qızın səsi onu özünə gətirdi. Elə bil gözünün önündən duman çəkildi. Urəyinin döyüntüsü, qulaqlarının güyültüsü azaldı.
+Qızın səsi onu özünə gətirdi. Elə bil gözünün önündən duman çəkildi. Ürəyinin döyüntüsü, qulaqlarının güyültüsü azaldı.
 
 – Mənə niyə qarğayırsan, sənə nə pislik eləmişəm?
 

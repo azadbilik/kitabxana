@@ -31,7 +31,7 @@ Hərbi komissar nitqinə davam edərək:
 
 – ...belədir, Qızıl Ordu yalnız və yalnız işçi-kəndlilərin mühafizi və sarsılmaz qalasıdır, – deyirdi.
 
-Qoca qarılar nitqin tə’sirindən dodaqlarını büzüşdürüb, qırışıq çöhrələrini göz yaşları ilə isladırdılar. Uzun saqqallı ixtiyar kəndlilər ağızlarını açıb, hər kəlməni səbirsiz dinləyir, gəlinlər və qızlar nazik dodaqlarını külümsədib, mə’nalı nəzərlər ilə gah komissarın yaraşıqlı üzünə, gah da yanlarındakı bacılıqlarına baxırdılar... Hətta çoçuqlar da sakit-samit durub məclisi ixlal etməməyə və danışılan sözlərdən bir şey anlamağa çalışırdılar.
+Qoca qarılar nitqin tə’sirindən dodaqlarını büzüşdürüb, qırışıq çöhrələrini göz yaşları ilə isladırdılar. Uzun saqqallı ixtiyar kəndlilər ağızlarını açıb, hər kəlməni səbirsiz dinləyir, gəlinlər və qızlar nazik dodaqlarını külümsədib, mə’nalı nəzərlər ilə gah komissarın yaraşıqlı üzünə, gah da yanlarındakı bacılıqlarına baxırdılar... Hətta çocuqlar da sakit-samit durub məclisi ixlal etməməyə və danışılan sözlərdən bir şey anlamağa çalışırdılar.
 
 Bu müxtəlif geyimli, müxtəlif görkəmli kütlə içərisində hamıdan artıq nəzəri cəlb edən bir şəxs var idi. O, qara üzlü, qalın və çevirik dodaqlı, qıvrım saçlı bir Həbəşistan zənçisi idi. Arxasını ağaca söykəyib, böyükcə dodaqları arasından dişlərini ağardır, danışılan sözləri çox diqqətlə dinləyirdi.
 

@@ -255,7 +255,7 @@ Pristav qaşlarını düyünləyərək:
 
 – Qanlı körpüdə, qadan alım! Heç belə də zülm, müsibət olarmı?.. Soyub soğan qabığına döndərdikləri bəs deyil, hələ iki dişimi də tüfəng qundağı ilə vurub salıblar... Bircə uşağa bax! Vallah, yarpaq kimi əsir!.. Adə Rəfail!.. Danış da... Aç bədənini göstər, görsün ki, necə qaralıb, tuluğa dönmüsən...
 
-Pristav ayağa qalxdı və yumruğu ilə Aşurun cənəsini taqqıldadaraq bağırdı:
+Pristav ayağa qalxdı və yumruğu ilə Aşurun çənəsini taqqıldadaraq bağırdı:
 
 – Yalan deyirsən, köpək oğlu!.. Yalan deyirsən. Mənim mahalımda oğurluq ola bilməz...
 

@@ -20,7 +20,7 @@ Fikri-zikri ordadır hər sübh tezdən kim durur,
 Bir tərəfdən de uruslar gündə bir hiylə qurur,
 Lap itirmiş özlərin bu kurii kar iranlılar.
 
-Görmədim mən bir nəfər iranlı, fəryad etmesin,
+Görmədim mən bir nəfər iranlı, fəryad etməsin,
 Motlanın, xanın əlindən dad-bidad etməsin,
 Qürbər eldə xammanm daima yad etməsin,
 Zülmdən qaçmışlar trandan kənar iranlıtar.

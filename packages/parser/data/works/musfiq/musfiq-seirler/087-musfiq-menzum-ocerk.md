@@ -14,7 +14,7 @@ status: DRAFT
 -Buruq adamı**
     -I**
 Buruqları göylərə boy atan bir diyarın,
-Uzümüzü dünyada ağardan bir diyarın
+Üzümüzü dünyada ağardan bir diyarın
 Bir təsadüf üzündən gedib yolçusu oldum.
 Onu seyrə qoyuldum.
 Gecəydi… Yox, ətrafı görən gündüz sanırdı,

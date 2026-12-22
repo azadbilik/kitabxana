@@ -92,7 +92,7 @@ Bunları eşidəndə mən vicdanən sıxıldım. Belə bir qadına evlənmiş ad
 
 – Məncə, Səadət xanım, siz nahaq inad edirsiniz. Ürək verdiyiniz adam ilə başacan olmalı idiniz... Hər kiçik ixtilaf ailəni pozarsa, onda nə olar?
 
-Bu söhbətlərlə biz vağzal yanında yeni tikilmiş evlərə çatmışdıq. Səadət xanım burada güllər, sarmaşıqlarla örtülüb, üfuqləri açıq bir həyətdə yaşayırdı. Qapıda dayandım, axşama az qalırdı. Günəş batırdı, batmasından da acıqlanmış kimi qızarmışdı. Buna baxan kim idi; dağlardan, meşələrdən uzanıb gələn böyük, qara kölgələr üst-üstə mindikcə qatılaşır, qaralır, günəşin bozarmış ətəklərini qamçılayırdı. Günəş çəkilib, yuvasına getdi.
+Bu söhbətlərlə biz vağzal yanında yeni tikilmiş evlərə çatmışdıq. Səadət xanım burada güllər, sarmaşıqlarla örtülüb, üfüqləri açıq bir həyətdə yaşayırdı. Qapıda dayandım, axşama az qalırdı. Günəş batırdı, batmasından da acıqlanmış kimi qızarmışdı. Buna baxan kim idi; dağlardan, meşələrdən uzanıb gələn böyük, qara kölgələr üst-üstə mindikcə qatılaşır, qaralır, günəşin bozarmış ətəklərini qamçılayırdı. Günəş çəkilib, yuvasına getdi.
 
 Mən əl verib Səadət xanımla vidalaşmaq istərkən, o bir az duruxdu, əlimi buraxmadı. Pambıq kimi yumşaq, ağ əllərinin hərarəti ürəyimə qədər işlədi.
 

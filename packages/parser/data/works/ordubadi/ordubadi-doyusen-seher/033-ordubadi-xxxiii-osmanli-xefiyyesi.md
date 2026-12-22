@@ -261,7 +261,7 @@ Nəcməddin bəy ikinci qoçunu çağırdı və sual verdi:
 
 Əliabas Kəbləməhərrəm oğlu irəli keçib danışdı:
 
-– Cənab Ağabala bizə buyurdu ki, siz haçının evindən bir erməni qızını faytona basıb yuxarı məhəlləyə aparacaqsınız. Biz haçının evinə getdik, orada gözəl bir qız bizə rast gəldi. Bizi bir otağa oturdub dedi: «Burada oturun, nə vaxt ki, sizi çağırdım, o vaxt gələrsiniz». Bizə çay gətirdilər. Adama üç stəkan şirin çay içdik, sonra yaxşı xörək də yedik. Bir az sonra qız yanımıza gəlib dedi: «İndi iş başqa cürdür. Siz bu saat gedərsiniz və Stanislavski küçə ilə Nijni Priyutski küçələrinin tinində durarsınız. Mən fayton ilə gəlib orada bir erməni evinə girəcəyəm. Siz məni gözləyərsiniz, elə ki, mən erməni qızı ilə çıxıb faytona oturdum, siz də atılıb faytona oturarsınız və tapançanı erməni qızının döşünə dirəyib çığırmağa qoymazsınız...»
+– Cənab Ağabala bizə buyurdu ki, siz hacının evindən bir erməni qızını faytona basıb yuxarı məhəlləyə aparacaqsınız. Biz hacının evinə getdik, orada gözəl bir qız bizə rast gəldi. Bizi bir otağa oturdub dedi: «Burada oturun, nə vaxt ki, sizi çağırdım, o vaxt gələrsiniz». Bizə çay gətirdilər. Adama üç stəkan şirin çay içdik, sonra yaxşı xörək də yedik. Bir az sonra qız yanımıza gəlib dedi: «İndi iş başqa cürdür. Siz bu saat gedərsiniz və Stanislavski küçə ilə Nijni Priyutski küçələrinin tinində durarsınız. Mən fayton ilə gəlib orada bir erməni evinə girəcəyəm. Siz məni gözləyərsiniz, elə ki, mən erməni qızı ilə çıxıb faytona oturdum, siz də atılıb faytona oturarsınız və tapançanı erməni qızının döşünə dirəyib çığırmağa qoymazsınız...»
 
 – Bəs nə üçün siz gedib orada durmadınız? Siz nə üçün onun dediklərinə əməl etmədiniz?!
 

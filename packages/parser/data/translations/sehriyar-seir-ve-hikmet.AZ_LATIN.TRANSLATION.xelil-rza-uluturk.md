@@ -421,7 +421,7 @@ Onlar eldən deyir, obadan deyir,
 Onlar xarabaya abadan deyir.
 
 Maraqlan, seyr elə şerin ömrünü.
-Vəfatı günüdür təvəllüd günu.
+Vəfatı günüdür təvəllüd günü.
 
 Haram tikə kimi dadı bilinməz,
 Bic uşaqlar kimi zatı bilinməz.
@@ -609,7 +609,7 @@ Hökmüylə ordular ayağa qalxır,
 Şerdə cadu var, şerdə əsrar,
 Yatırar, oyadar xumarlandırar.
 
-Üreyin cövhəri, canı ondadır,
+Ürəyin cövhəri, canı ondadır,
 Qartal misraların qanadındadır.
 
 Daşürəkliləri yumşaldan odur,
@@ -907,7 +907,7 @@ Biz demirik şeir göydən enibdir,
 O, insan əliylə qönçələnibdir.
 
 Şeir mədəniyyət, incəsənətdir,
-İncə ruh, incə zovq, incə sənətdir.
+İncə ruh, incə zövq, incə sənətdir.
 
 O da musiqitək qəlbin səsidir,
 İnsanın ən böyük möcüzəsidir.

@@ -116,7 +116,7 @@ Düşərlikdir boşluq ilə əyrilik.
 
 Sənə, bala, yaraşmayır bu paltar,
 Söylə görüm oralarda nələr var,
-Tunq necedir, Mindiyarla Parslıyar,
+Tunq necədir, Mindiyarla Parslıyar,
 Düşərlikdir boşluq ilə əyrilik.
 
 “Ata” deyib sanki ana sarsıldı,

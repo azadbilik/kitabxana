@@ -211,7 +211,7 @@ Qancıq, səni doğramağa gəlmişəm".
 Qızod verir göz yaşını yellərə,
 Qan boyası dənizlərə, göllərə,
 Son ayaqda bir səs düşür çöllərə,
-Qançıq, səni doğramağa gəlmişəm".
+Qancıq, səni doğramağa gəlmişəm".
 
 ***
 

@@ -22,7 +22,7 @@ Boynuna dırmaş, səril iranlıya.
 
 Xoyluya, salmaslıya bel bağlama,
 Ölsə mərəndli gününə ağlama,
-Yəzdliden Ötrü üreyin dağlama,
+Yəzdliden Ötrü ürəyin dağlama,
 Rəhm eləmə, zir-zibil iranlıya.
 
 Qılma nəzər onlara insan kimi,
@@ -36,8 +36,8 @@ Qeyrətİnİn məşəli çoxdan sönüb,
 Bİrdi söyüş, yağh dil, iranlıya.
 
 Şiədi, dünyada cəlal istəməz,
-Elm oxumaz, fezlü kemal İsteməz,
-Cənnətə müştaqdı, mal ıstəməz,
+Elm oxumaz, fezlü kəmal İsteməz,
+Cənnətə müştaqdı, mal istəməz,
 BCövsər olub selsəbil iranhya.
 
 Sal sixəki qoy yıxıla palçığa,
@@ -51,7 +51,7 @@ Boş tutasan, alsa ayaq üstüne,
 Yüz dəfə get sən əyil, iranlıya.
 
 Yaxşı Seməd xan başarır fəndlərin,
-Odlaıa qurban eləyir kəndlerin,
+Odlaıa qurban eləyir kəndlərin,
 Qorxmasalar, keçselər sərhədlərin,
 Söyləmək olmaz çəkil, iranlıya.
 

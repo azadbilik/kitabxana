@@ -113,7 +113,7 @@ Olay yeydir gözlənilməz olanda.
 
 Yürüş etdi Parsdiyara Alp Tunqər,
 Hər döyüşdə neçə qanlı ölüm var.
-Dörd öğlu da at səyirdir yanında.
+Dörd oğlu da at səyirdir yanında.
 Hər döyüşdə neçə qanlı ölüm var.
 
 Alan,Sayan, Qaplan, Çatan ayıqdır,

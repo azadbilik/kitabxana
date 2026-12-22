@@ -132,7 +132,7 @@ Məlikzadəni gülmək tutdu:
 
 Məlikzadə bir də saatına baxıb dedi:
 
-– Mənim çekim beş qırx beşədir. Siz necə, vanna götürmüsünüzmü?
+– Mənim çəkim beş qırx beşədir. Siz necə, vanna götürmüsünüzmü?
 
 – Xeyr, mənim bu gün vannam elə sizi görməkdir. Ancaq sizin dalınızca gəlmişəm ki, qonaq aparam.
 

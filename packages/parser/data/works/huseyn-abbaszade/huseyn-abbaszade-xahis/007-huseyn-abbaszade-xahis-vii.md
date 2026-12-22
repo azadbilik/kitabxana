@@ -130,7 +130,7 @@ Qarı fərəhlə canamaza tamaşa elədi. – Gör nə yaraşıqlı düzəldibl�
 
 Canamaz həqiqətən yaraşıqlı idi. Ortasında qoşa uzunsov minarəsi olan məscid şəkli vardı.
 
-Güləndam xala gedib köhnə canamazı gətirdi. Kim bilir haçandan qalmışdı. Ancaq görünürdü ki, vaxtilə çox gözəl olub. İndi naxışların rengi soluxmuşdu, yaraşıqdan düşmüşdü. Qarı çox işləməkdən, sürtülüb parıldayan möhürünü təzə canamazın içinə qoyub ehmalca bükdü.
+Güləndam xala gedib köhnə canamazı gətirdi. Kim bilir haçandan qalmışdı. Ancaq görünürdü ki, vaxtilə çox gözəl olub. İndi naxışların rəngi soluxmuşdu, yaraşıqdan düşmüşdü. Qarı çox işləməkdən, sürtülüb parıldayan möhürünü təzə canamazın içinə qoyub ehmalca bükdü.
 
 – Eh, ömrüm hanı axıracan işlədim bunu. Səliqə ilə işlədilsə, neçə adama bəsdi. Şamili görüm heç neynim deməsin. Məni yarıtdı.
 

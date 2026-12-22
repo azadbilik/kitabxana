@@ -40,7 +40,7 @@ status: DRAFT
 
 **Valentinov** (Dmitriyə). Aslanbəyin buyurduğu doğrudur. Onu mən də eşitdim. Bir də bir şeyi unutdum. Özü nə cür adamdır, nə cür paltar geyinmiş?
 
-**Aslanbəy**. 19 yaşında çubuq uşaq. Üç ay var ki görməmişəm, geyimini bilmirəm. Ancaq yazıq Əsədbəyi yaralayıb qaçarkən bir qırmızı cuxa vardı əynində. Ondan sonra kəndə ayaq basmamış, meşədəki qaçaqları toplamış.
+**Aslanbəy**. 19 yaşında çubuq uşaq. Üç ay var ki görməmişəm, geyimini bilmirəm. Ancaq yazıq Əsədbəyi yaralayıb qaçarkən bir qırmızı çuxa vardı əynində. Ondan sonra kəndə ayaq basmamış, meşədəki qaçaqları toplamış.
 
 **Valentinov**. Təkmi gələr?
 

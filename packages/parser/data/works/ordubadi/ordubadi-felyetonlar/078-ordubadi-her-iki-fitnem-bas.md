@@ -27,7 +27,7 @@ Nə cəfalərlə mərakəşlinin almış canını.
 Bir kəsin mülkünü almağlığa rəğbətləri yox
 Seviyor hər kəsi xalq ilə ədavətləri yox.
 Nə gəlib təngə cəfasında bunun Şamü Hələb
-Nə frənk adın eşitcək titrəyər çilpaq ərəb.
+Nə frənk adın eşitcək titrəyər çılpaq ərəb.
 Xilqətən bir yaranıbdır bu iki zat kiram,
 Bundakı şərm-həya xalq olunub onda tamam.
 Hər iki əhli-vəfa bir ağacın meyvəsidir

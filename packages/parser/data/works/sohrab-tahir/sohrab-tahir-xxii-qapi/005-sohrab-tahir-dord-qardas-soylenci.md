@@ -18,7 +18,7 @@ Gündüz yeni başlanqıcdır gecəyə.
 
 Dörd qardaşı Sanna gördü, qımışdı,
 Qardaşların gözü yandı, alışdı,
-Dördünün də ğözü sanki qamaşdı,
+Dördünün də gözü sanki qamaşdı,
 O gözəllə hamı yayqın danışdı,
 Gündüz yeni başlanqıcdır gecəyə.
 
@@ -46,8 +46,8 @@ Sevə bilməz bir gözəli dörd qardaş.
 
 Dörd qardaşda sevgi tək,tək doğuldu,
 
-Bu kal sevgi gündən günə coxaldı,
-Aradakı döğmalıq da yoxaldı,
+Bu kal sevgi gündən günə çoxaldı,
+Aradakı doğmalıq da yoxaldı,
 Sevə bilməz bir gözəli dörd qardaş.
 Ana gördü onlar düşüb qadaya,
 Dörd oğulu vurulubdur Sannaya,

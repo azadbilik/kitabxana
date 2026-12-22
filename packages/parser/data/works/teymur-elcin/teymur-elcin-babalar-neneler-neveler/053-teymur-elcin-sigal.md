@@ -18,7 +18,7 @@ Babasına duz nəvə.
 
 Baba ehmal sığal çəkir
 Qızın qızıl saçına.
-Dünya boyda sevinçini
+Dünya boyda sevincini
 Baba alır qucuna...
 
 * * *

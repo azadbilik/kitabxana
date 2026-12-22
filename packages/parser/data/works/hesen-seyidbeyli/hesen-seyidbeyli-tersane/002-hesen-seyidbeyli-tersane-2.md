@@ -11,7 +11,7 @@ order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
 status: DRAFT
 ---
-Səlimənin atası ilə anası avtobus parkında işləyirdilər. Anası Gülzar arıq, çılız bir arvad idi. Amma az qala hər il dünyaya bir uşaq gətirirdi. Elə bir ucdan qız doğurdu. Səlimə üçüncü idi. Beşinci qızdan sonra Gülzar işdən çıxdı. Yeddinci qızdan sonra ərlə arvad bir az ara verməli oldular. Oğlan istəyə-istəyə yeddi qız tapmışdılar. Yaxşı ki, yeddisi də duzlu, qəşəngdi. Məhəllədə onlara «Yeddi gözəl» deyirdilər... İki ildən sonra yenə də oğlan arzulamağa başladılar. Ancaq bu dəfə də qız gəldi, özü də ikisi birdən. Qonşular gülüşdülər: «Gülzar doğmadığı illərin əvəzini çıxır».
+Səlimənin atası ilə anası avtobus parkında işləyirdilər. Anası Gülzar arıq, cılız bir arvad idi. Amma az qala hər il dünyaya bir uşaq gətirirdi. Elə bir ucdan qız doğurdu. Səlimə üçüncü idi. Beşinci qızdan sonra Gülzar işdən çıxdı. Yeddinci qızdan sonra ərlə arvad bir az ara verməli oldular. Oğlan istəyə-istəyə yeddi qız tapmışdılar. Yaxşı ki, yeddisi də duzlu, qəşəngdi. Məhəllədə onlara «Yeddi gözəl» deyirdilər... İki ildən sonra yenə də oğlan arzulamağa başladılar. Ancaq bu dəfə də qız gəldi, özü də ikisi birdən. Qonşular gülüşdülər: «Gülzar doğmadığı illərin əvəzini çıxır».
 
 Ailə böyüdükcə Yuxarı dağlıq küçəsindəki evləri onlara darısqallıq edirdi. Buna görə də Səlimənin atası Zabrat qəsəbəsində təzəcə salınmış şitillik sovxozunda işə düzəldi. Burada yenicə tikilmiş binalardan birinin bütün aşağı mərtəbəsini Səlimə-gilin ailəsinə verdilər. Otaqların sayı artandan sonra qızların sayı da artdı və tezliklə Gülzar «Qəhrəman ana» oldu. Lakin nə hökumətin mükafatı, nə də sovxozun bağışladığı cins inək bu nəhəng ailənin tələbatını ödəyə bilirdi. Ata da, ana da böyük qızlarından kömək gözləyirdilər.
 
@@ -137,7 +137,7 @@ Səlimə, əlində qızmar ütü, yorğun, laqeyd bir halda, nifrətlə dillənd
 
 Səlimə ütü əlində hər ehtimala qarşı otaqdan çıxdı, tində dayanıb gözlədi. Bir az sonra Nəcəf də çıxdı, baxışları ilə onu axtara-axtara səki boyunca uzaqlaşdı.
 
-Səlimə içəri qayıtdı, qapını bağlayıb, təzəcə aldığı açma divanda oturdu. Gecə yarıdan keçdi, Səlimə qalxıb soyunmadı, döşəyə, yorğana heç gözuçu da baxmadı. Pəncərənin şüşələri göyərdi, səhərin işığı lampanın işığına qarışdı. Səlimə hələ də divanda oturmuşdu. Ütü hələ də əlində idi, dizinin üstündə tutub saxlayırdı. Bu gecə Səlimə adi bir həqiqəti, həyatda müqavimətsiz yaşamağın qeyri-mümkün olduğunu dərk etmişdi. Lakin qəribə idi ki, Damğalı Nəcəfin, o cür mürdar heyvanın əzabını, ağrıdan necə qıvrıldığını unuda bilmirdi...
+Səlimə içəri qayıtdı, qapını bağlayıb, təzəcə aldığı açma divanda oturdu. Gecə yarıdan keçdi, Səlimə qalxıb soyunmadı, döşəyə, yorğana heç gözucu da baxmadı. Pəncərənin şüşələri göyərdi, səhərin işığı lampanın işığına qarışdı. Səlimə hələ də divanda oturmuşdu. Ütü hələ də əlində idi, dizinin üstündə tutub saxlayırdı. Bu gecə Səlimə adi bir həqiqəti, həyatda müqavimətsiz yaşamağın qeyri-mümkün olduğunu dərk etmişdi. Lakin qəribə idi ki, Damğalı Nəcəfin, o cür mürdar heyvanın əzabını, ağrıdan necə qıvrıldığını unuda bilmirdi...
 
 Günlər keçdi, aylar ötdü, qaz pilətəsinin küncündə duran ütü gözünə sataşdıqca Səlimə o gecəni və o zərbəsini xatırladı. Bir dəfə paltar ütüləyəndə fikrə gedib ən çox xoşladığı yaşıl ipək paltarını yandırdı. Yox, Səlimə amansızlığa müqavimət göstərməyə alışmamışdı. Necə deyərlər, həmiri başqa cür yoğrulmuşdu. Belə ürək, belə xasiyyət kim bilir onu hələ nə cür keşməkeşlərdən keçirəcəkdi?..
 

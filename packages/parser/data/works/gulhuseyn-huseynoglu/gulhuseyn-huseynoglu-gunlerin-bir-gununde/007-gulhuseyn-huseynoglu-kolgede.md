@@ -65,6 +65,6 @@ Birinci domino oynayan da əsəbi-əsəbi:
 
 Direktor özündən çıxdı, nə çıxdı:
 
-– Adə, bu nə danışır?!. Mənim yanımda domotduxun qiyməti yoxdur?!. Vay övünnən sənin. Adə, heç bilirsən nə danışırsan?!. Domotdux mənim canımdı, vidim-fasonumdu, maşınım...—Bunun ardınca da istəyirdi desin ki, «dolanışığım, əyin-başımdı, malımdı, həyatımdı... Arvadımın dublyonkası, bər-bəzəkli, xariçi paltarları, brilyant sırğalarıdı...» Demədi, güclə, özünü zorlaya-zorlaya sözlərini əlüstü çevirdi.—Domotdux olmasa, neylərəm, adə, mən?! Neylərəm?! Domotduxsuz mən ölərəm!
+– Adə, bu nə danışır?!. Mənim yanımda domotduxun qiyməti yoxdur?!. Vay övünnən sənin. Adə, heç bilirsən nə danışırsan?!. Domotdux mənim canımdı, vidim-fasonumdu, maşınım...—Bunun ardınca da istəyirdi desin ki, «dolanışığım, əyin-başımdı, malımdı, həyatımdı... Arvadımın dublyonkası, bər-bəzəkli, xarici paltarları, brilyant sırğalarıdı...» Demədi, güclə, özünü zorlaya-zorlaya sözlərini əlüstü çevirdi.—Domotdux olmasa, neylərəm, adə, mən?! Neylərəm?! Domotduxsuz mən ölərəm!
 
 Mart, 1971

@@ -38,7 +38,7 @@ o göyüzü xanımlarının
 nazına bənzəyirdi hər təzə bahar da,
 yerüzündə yerişinə baxıb o xanımların
 göyüzündə yeriyirmiştək
-üçmağa çalışırdı quşlar,
+uçmağa çalışırdı quşlar,
 göyüzündə uçuşuna baxıb o xanımların
 
 yerüzündə uçurmuştək

@@ -28,7 +28,7 @@ Bu bir ana istəyidir.
 Kövrək, körpə bu balalar
 zərif ömür çiçəyidir.
 Topların qorxunc səsindən,
-Kor ejdaha nəfəsindən
+Kor əjdaha nəfəsindən
 bizlər qorumalıyıq
 gələcək nəsilləri,
 parlaq və dinc illəri.

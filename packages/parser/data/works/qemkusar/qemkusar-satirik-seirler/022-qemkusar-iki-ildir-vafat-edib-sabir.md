@@ -49,7 +49,7 @@ Eləyir hər ümuri-pirayiş.
 Göndərİb paytəxti-İranə,
 Ərfəüddövləni vəzir olsun,
 Bütün Iran ona əsir olsun,
-Rehmət etsin Əmini-sultane.
+Rəhmət etsin Əmini-sultane.
 
 Çox yaşa, ey veziri-danışmənd,
 Çünki sən çox eminsen, həqqa.

@@ -94,7 +94,7 @@ Qədəm qoydun ilk dəfə...
 Görmədiyin yerlərə
 Ekranda seyrə çıxdın.
 Sənət ilahəsinin
-Şumşad əlini sıxdın.
+Şümşad əlini sıxdın.
 Öpüb bağrına basdı
 Tar səni, qaval səni.
 Yeddi möcüzədən biri

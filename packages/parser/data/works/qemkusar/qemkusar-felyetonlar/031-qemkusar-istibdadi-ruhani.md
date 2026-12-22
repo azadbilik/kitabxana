@@ -25,7 +25,7 @@ danışıb və hor no tıkrinə gəldi yaza biləcəksən və öz ürfı işlər
 özün öz dilxahmca yerinə gətirə bilecəksen. Pes şeri işlərine nə
 deyirson? Aya, görək buğunun qabağını vurdurub-vurdurmamağa,
 üzünü, başım qırxdmb-qırxdımıamağa, məbada gedəndə soi ayağmı
-içəri, çıxanda sağ ayağını eşiyə qayub-qoymamağa nə deyırsən?
+içəri, çıxanda sağ ayağını eşiyə qayub-qoymamağa nə deyirsən?
 Onlardandamı azadsan?
 
 Sən eylə bilirsən ki, bundan sonra təqhd mesolosı də olmuyacaq?

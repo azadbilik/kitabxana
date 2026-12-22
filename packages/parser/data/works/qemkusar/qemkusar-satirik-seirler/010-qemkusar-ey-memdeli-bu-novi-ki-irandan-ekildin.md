@@ -17,7 +17,7 @@ Doydun, bilirəm, axır özün candan, əkİidin.
 
 Söz verdi sənə eylə ki, iik dəfə Süpehdar,
 Oldun o ləİnin hamı fikrinə xabərdar,
-Düşdün yenidən səltenətin fikrinə, təkrar
+Düşdün yenidən səltənətin fikrinə, təkrar
 Məşruta verən neməti-ehsandan əkildm,
 
 Türkmanlara bel bağladm, ey əhməqi-gövdan,
@@ -58,6 +58,6 @@ Fikrin no idi, olmadı, səd şükr, mühəyya,
 Bundan sonra labüddü son darə-səzasan,
 Ya pinti Həmid tək necə divarə sezasan,
 Min lənətə, min nikbətə, min barə səzasan,
-Viran eledin mütkü, o virandan əkildin.
+Viran elədin mütkü, o virandan əkildin.
 
 - "Molla Nəsraddin", 11 sentyabr 1911, N 33

@@ -42,7 +42,7 @@ Sağlam ürəyin xəstə satıb, mərhəmin istər,
 Nəfsi, həvəsiyçin səni yox, həmdəmin istər,
 Hər kəs özün istər, deyərəm xoş dəmin istər,
 Mən istəmərəm vəslini, könlüm qəmin istər,
-Mən söyləmərəm çövrü, cəfanı mənə az et!
+Mən söyləmərəm cövrü, cəfanı mənə az et!
 Naz et mənə, ey sevgili yarım, mənə naz et!
 Eşqdir əzəldən yaradan kövnü məkani,
 Dünya denilən əski binayə odu, bani,

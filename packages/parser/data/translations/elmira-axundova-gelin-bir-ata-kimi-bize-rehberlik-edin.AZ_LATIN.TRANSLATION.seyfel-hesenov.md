@@ -78,7 +78,7 @@ Bu məsələləri qarışdırmayın. Mənim ora getməyim Ali Sovetin sədri se�
 
 O, tribunadan düşüb zalın çıxışına tərəf getdi.
 
-İclasdan sonra həyəcanlanmış İsa Qəmbər və Tamerlan Qarayev Əbülfəzin kabınetinə soxuldular. O isə tək qalmaq istəyirdi. Elçibəy Əliyevin sessiyada verdiyi bəyanatı müzakirə etməyə hazır deyildi.
+İclasdan sonra həyəcanlanmış İsa Qəmbər və Tamerlan Qarayev Əbülfəzin kabinetinə soxuldular. O isə tək qalmaq istəyirdi. Elçibəy Əliyevin sessiyada verdiyi bəyanatı müzakirə etməyə hazır deyildi.
 
 O, bir tərəfdən Əliyevin Gəncəyə getməsini özü də təqdir etmişdi. Dünən onlar gecədən xeyli keçmişə qədər bu haqda danışmışdılar. Digər tərəfdən isə, o gözləmirdi ki, Heydər bəy bu qərarını parlamentdə belə ultimativ tərzdə elan edəcək. Əliyev sakit danışırdı, lakin onun səsi Elçibəyə vahiməli aslan nərəsi kimi gəlib çatırdı. Görünür, təkcə ona yox...
 

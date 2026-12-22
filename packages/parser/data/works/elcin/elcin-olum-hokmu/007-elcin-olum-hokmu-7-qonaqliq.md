@@ -464,7 +464,7 @@ Məktəbdə Ələsgər müəllimin müdir otağına birinci girən adam Kələnt
 
 – Nə olsun?
 
-Suyu içəndən sonra bir az özünə gəlmiş Kələntər müəllim çiynini çəkdi, sonra söruşdu:
+Suyu içəndən sonra bir az özünə gəlmiş Kələntər müəllim çiynini çəkdi, sonra soruşdu:
 
 – Necə bilirsən, o köpək oğlu Xıdır gedib xəbər verəcək? – Köhnə bakılı olduğu üçün Bakı sakinlərinin çoxunu tanıyan Kələntər müəllim: – Bunlar, – dedi, – Xıdırgil nəsillikcə pis adam olublar!.. Bunun atası hambal Orduxan, deyirlər, bir kasa bozbaşdan ötrü hazırmış bütün Bakını satsın!..
 

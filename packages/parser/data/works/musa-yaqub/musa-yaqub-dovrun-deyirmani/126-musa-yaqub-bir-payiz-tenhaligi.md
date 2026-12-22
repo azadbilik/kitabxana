@@ -43,7 +43,7 @@ Məni bu payızın içindən keçirt.
 Çinar yarpağına əlim demişdim -
 
 O da budağından üzüldü düşdü;
-Qoyma üşüməyə çilpaq əlimi,
+Qoyma üşüməyə çılpaq əlimi,
 Tut götür torpaqdan yarpaq əlimi
 Məni bu payızın içindən keçirt.
 

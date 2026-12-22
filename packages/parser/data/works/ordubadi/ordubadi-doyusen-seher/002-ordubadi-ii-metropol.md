@@ -321,7 +321,7 @@ Sadovski:
 
 – Bunların səhvi də burasındadır ki, cənubdan gözlənən yardımı şimaldan gözləməkdədirlər. Artıq şimal yoxdur. Onun yerinə çəbhələr, vuruşlar, hərç-mərçliklər, qarətlər, talanlar, acından ölənlər və sairə vardır. İngilislər isə qulağımızın dibində, hətta bir neçə saatlıq yoldadırlar.
 
-Gecə saat ikidə general Dukaçiyevə gələn təçili telegram «Metropol» salonunun ahəngini hiss edilməyəcək surətdə pozdu.
+Gecə saat ikidə general Dukaçiyevə gələn təcili telegram «Metropol» salonunun ahəngini hiss edilməyəcək surətdə pozdu.
 
 Zabitlər hamısı ayağa qalxdı, xanımlarla vidalaşma başlandı. Dukaçiyev Rayanın əlini sıxaraq:
 

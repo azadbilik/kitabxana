@@ -34,7 +34,7 @@ Yerini-yurdunu xatırlayıb, dərindən ah çəkdi:
 
 Hə, bu Dədələr məsəlini çəkməkdə məqsədim var; Sovet İttifaqı həmin dəvə kimi dizlərini qatdayıb yatdı, bütün yer üzünü təbrik etmək olar. Amma bir şey var ki, Avropanın da əslində nə olduğunu yaxşı anlamayan, tanımayan bizlər üzümüzü elə o səmtə tutub - Urraaa! - deyə qışqırmağa başladıq...
 
-Bir dəmir barmaqlıqlar arasında yaşayıb, bir qazandan yeyənlər, bir yerdən idarə olunub bir əmri yerinə yetirənlər hələ ki qəfəs canlıları kimi, ya da dəvə belindən düşmüş kimi çaşqınlıq içindəydilər... İmperiya dəvətək cökmüşdü, gerçək olan bu idi... Azadlıq yelləri əsməkdəydi.
+Bir dəmir barmaqlıqlar arasında yaşayıb, bir qazandan yeyənlər, bir yerdən idarə olunub bir əmri yerinə yetirənlər hələ ki qəfəs canlıları kimi, ya da dəvə belindən düşmüş kimi çaşqınlıq içindəydilər... İmperiya dəvətək çökmüşdü, gerçək olan bu idi... Azadlıq yelləri əsməkdəydi.
 
 Əl altından, -müstəmləkəçilikdən yəni, qurtarmaq yük altından çıxmaqdır. Yəni ömrün boyu daşıdığın yükün birdən-birə üstündən götürülməyidir. Qəddini düzəldirsən, əvvəl-əvvəl öz boyunu hiss edirsən, başını Süleymanlı
 

@@ -43,7 +43,7 @@ Bayaq isti-isti yaralanmağını hiss eləməyən Həmid getdikcə ağrıdan kü
 
 – Doktor, nə lazımdırsa, eləyin, məndən soruşmayın.
 
-– Əvvəla, mən doktor deyiləm, feldşerəm, ona görə sənə qabaqçadan xəbərdarlıq eləyirəm ki, yaranı tikəndə incidəcək, o yana-bu yana dönüb mane olmayasan.
+– Əvvəla, mən doktor deyiləm, feldşerəm, ona görə sənə qabaqcadan xəbərdarlıq eləyirəm ki, yaranı tikəndə incidəcək, o yana-bu yana dönüb mane olmayasan.
 
 Feldşer yaranı tikməyə hazırlıq görə-görə Həmidlə tibb məntəqəsinə gələnlərdən bayıra çıxmağı xahiş elədi. İçəridə komissarla Davud qaldı. Qoca feldşer yaraya tikiş vurub Həmidin kürəyini çalın-çarpaz sarıdı.
 

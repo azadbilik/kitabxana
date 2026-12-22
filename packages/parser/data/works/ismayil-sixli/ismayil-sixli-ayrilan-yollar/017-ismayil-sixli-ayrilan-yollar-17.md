@@ -302,7 +302,7 @@ Harada isə qurbağa quruldadı. Yaxındakı çinarın başında anadil ötdü. 
 
 İmran papirosunu kötüyünə qədər sümürüb atdı.
 
-Körpüdən aralandı, klubun qabağından keçib evlərinə yollandı. Ayaqları dalınca sürünsə də, geri donmədi. Evlərinin yanına qədər bu cür səssiz-səmirsiz getdi. Ancaq orada dayandı, papiros qutusunu açdı, əlinə heç nə gəlmədi. Çəpərin dibinə atılan papiros qabı ağardı.
+Körpüdən aralandı, klubun qabağından keçib evlərinə yollandı. Ayaqları dalınca sürünsə də, geri dönmədi. Evlərinin yanına qədər bu cür səssiz-səmirsiz getdi. Ancaq orada dayandı, papiros qutusunu açdı, əlinə heç nə gəlmədi. Çəpərin dibinə atılan papiros qabı ağardı.
 
 Birdən o sanki yuxudan ayıldı. Ətrafına boylandı. Bəs Nərgiz necə oldu? Hara getdi?
 

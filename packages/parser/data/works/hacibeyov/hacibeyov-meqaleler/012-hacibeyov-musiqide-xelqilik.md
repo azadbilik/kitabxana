@@ -1794,7 +1794,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Təərdi (ə) – zülm.*
 *Təərüz (ə) – əluzatma, basqın.*
 *Təfərrücgah (ə. f.) – ürək açan yer, seyr yeri.*
-*Təfəvvüq (ə) – üstunlük, üstün olma.*
+*Təfəvvüq (ə) – üstünlük, üstün olma.*
 *Təğəyyurat (ə) – dəyişikliklər.*
 *Təğyir (ə) – dəyişdirmə, xarabetmə, pozma.*
 *Təhdid (ə) – hududlandırmaq, azaltmaq.*

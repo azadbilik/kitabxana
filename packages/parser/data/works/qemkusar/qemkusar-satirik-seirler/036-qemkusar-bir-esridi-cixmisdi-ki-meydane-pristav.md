@@ -22,8 +22,8 @@ Daim çalışıb öz cibinin xeyrinə olmuş,
 Xain, hem əbləh, hem də ki, divanə pristav.
 Tutmuş füqəranın qanını şİşəyə salmış,
 Hər əlsiz-ayaqsızları zindanə pristav
-Mən her nə qedər səy elədim, görmedim əsla,
-İnsaflı və vıcdanlı bir danə pristav.
+Mən her nə qedər səy elədim, görmədim əsla,
+İnsaflı və vicdanlı bir danə pristav.
 Hərçəndi ki, hər milləti, hər qövmü soyurdu,
 CəIIad ıdi məxsus müsəlmanə pristav.
 Göstərməsin Allah o günü kim, gecə-gündüz

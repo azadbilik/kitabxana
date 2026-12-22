@@ -80,7 +80,7 @@ Dedim, dəlləklər altı yüzdən artıq alır. Vahid kimi kadronu bir tikintid
 
 Gəldiyev gülümsədi:
 
-– Heç kəs demir, arifə işarə bəsdir. Bu saat bir cüt qadın çəkməsi neçə yüzə başa gelmir, toy eyləyən ayaqyalın gəlin gətirnəyəcək ki!
+– Heç kəs demir, arifə işarə bəsdir. Bu saat bir cüt qadın çəkməsi neçə yüzə başa gəlmir, toy eyləyən ayaqyalın gəlin gətirnəyəcək ki!
 
 Bunun xərci var, paltarı var, zinəti var, üzüyü-müzüyü var, çalanı- çağıranı var... Kooperativçi deyilsən ki, oğurlayasan. Sən sovet mühəndisi, cibin dolu ola gərək.
 
@@ -132,7 +132,7 @@ Mikayılov dedi:
 
 – Bəlkə elədim!
 
-– Bu gözəl fıkirdir, sizə mane olmaq cinayətdir. Onda biz düşünək, başqa yoldaş tapaq, bağışla.
+– Bu gözəl fikirdir, sizə mane olmaq cinayətdir. Onda biz düşünək, başqa yoldaş tapaq, bağışla.
 
 Səhər Gəldiyev inşaat şöbəsinə gəldi. Mikayılovun bir adamla söhbət etdiyini gördü. Mikayılov qarşısındakına inşaat haqqında məlumat verirdi. Geldiyev vacib işi olanlar kimi oturdu. Mikayılovun başı ayılanda kürsünü yaxına çəkdi.
 
@@ -214,7 +214,7 @@ Bu da Gəldiyevə çox ağır gəldi. Aylar keçdi, il döndü, layihələr çə
 
 – Yoldaş katib, baxa bilməmişəm və yaxın günlərə söz verə bilmirəm. Gəl sən bunları əvvəlcə vaxtı olan yoldaşlara ver, layihələr yatıb qalmasın, başım ayılanda mən də tanış olaram. Qoy yoldaşlar baxsınlar! Qoy öz mülahizələrini hazırlasınlar.
 
-Gəldiyev belə fürsət axtarırdı: "Ürəy"i sədrdən alıb, Vəzirbəyliyə göndərdi. Bir məktüb da yazdı:
+Gəldiyev belə fürsət axtarırdı: "Ürəy"i sədrdən alıb, Vəzirbəyliyə göndərdi. Bir məktub da yazdı:
 
 "Yoldaş Vəzirbəyli, müsabiqəyə gələn "Ürək" əsərini göndərirəm, beş günəcən ona baxıb rəyinizi bildirmənizi xahiş edirəm. Bu əsər haqqında üzvlərin fıkri vardır, yaxşıdır. Sədrə göndərilmişdir. Sizin də tez baxmanız məsləhət görülür".
 
@@ -376,7 +376,7 @@ Ağca xanım bildi ki, Gəldiyev özgənin məktublarını açmaq istəyir.
 
 – Xalqın deyil, qulluq işidir. Dəyişik salmışıq, konvertlərə hayıfım gəlir. Gəldiyev əlindəki kibrit çöpünü nəm çəkmiş zərflərin böyründən salır, bura-bura açırdı. İstədiyini tapa bilməyəndə təkrar bağlayırdı. Yeddinci zərfdə Vahidin əsərini öyrənə bildi: "Açıq kitab!"
 
-– A zalım oğlu, adını "Açıq kitab" qöyursan, daha niyə belə bərk-bərk bağlayıb, məni əziyyətə salırsan! Sevincdən qayıdıb Ağca xanıma qışqırdı: - Ağca, çay qoy, süfrə hazırla, işimiz işdi.
+– A zalım oğlu, adını "Açıq kitab" qoyursan, daha niyə belə bərk-bərk bağlayıb, məni əziyyətə salırsan! Sevincdən qayıdıb Ağca xanıma qışqırdı: - Ağca, çay qoy, süfrə hazırla, işimiz işdi.
 
 Ağca xanım qaçıb gəldi:
 

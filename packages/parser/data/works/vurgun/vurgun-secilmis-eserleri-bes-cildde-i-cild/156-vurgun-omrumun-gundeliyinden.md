@@ -26,7 +26,7 @@ Gözümü zillədim gözünə bir az,
 Özü də bilmədən güldü qızcığaz,
 Sanki tanımışdır atasını, bax!
 O, bir pişik kimi xumarlanaraq
-Nazlanmaq isləyir qucağında tək,
+Nazlanmaq istəyir qucağında tək,
 Sanki dağa dönür sinəmdə ürək!
 Ah, mehriban balam, günahsız quzum.
 Çoxdan istədiyim mənim ilk qızım.

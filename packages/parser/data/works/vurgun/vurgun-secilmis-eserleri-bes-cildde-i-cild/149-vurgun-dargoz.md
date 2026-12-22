@@ -27,7 +27,7 @@ Mən az görməmişəm badalaqları...
 Min fırıldaq gələn o alçaqları;
 Catdı gəncliyimin bahar çağları,
 Vaxtsız çiçək tökən bir bahar olmaz!
-Konlümün otağı buludlardadır.
+Könlümün otağı buludlardadır.
 Elə zənn etmə ki, ömrüm dardadır.
 Bəs sənin dərrakən, ağlın hardadır?
 Tərlan oylağında qarğa, sar olmaz!

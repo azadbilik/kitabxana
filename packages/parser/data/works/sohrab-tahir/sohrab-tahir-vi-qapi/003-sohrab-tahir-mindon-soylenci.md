@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'https://www.kitabxana.net/files/books/file/1471895923.pdf#page=226'
 status: DRAFT
 ---
-– Qızım, ötur, sən də gərək biləsən,
+– Qızım, otur, sən də gərək biləsən,
 Tanrı bilir daha səndən nə gizli.
 Qanlı qorxu hədələyir şahlığı,
 Tanrı bilir daha səndən nə gizli.

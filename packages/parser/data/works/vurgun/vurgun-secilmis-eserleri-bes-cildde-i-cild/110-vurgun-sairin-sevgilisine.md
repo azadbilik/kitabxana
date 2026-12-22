@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Sevgilim! Xavərim! Son bahar çağı
 Uçub tökülürdü ömrümün bağı...
-Həyata küsmüşdüm sozümün sağı,
+Həyata küsmüşdüm sözümün sağı,
 Üzümə ilk dəfə gülən sən oldun,
 Şairin qədrini bilən sən oldun.
 Qaşların surməsiz, üzün boyasız,

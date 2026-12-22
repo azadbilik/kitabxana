@@ -15,7 +15,7 @@ Qərəzlə çırpdı daşa şişeyi-məhəbbətimi.
 Görüb o qönçə dodaqlı çətin həyat sürürəm,
 Bəyənmədi belə ağır keçən məişətimi.
 
-Könüldə kimsəyə kin bəsləməzdim, ah, konlüm,
+Könüldə kimsəyə kin bəsləməzdim, ah, könlüm,
 Edibsə ayinə tək aydın hər küdurətimi.
 
 Zəlalətin yoluna qoymayın düşüm məni siz,

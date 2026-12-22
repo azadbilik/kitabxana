@@ -836,7 +836,7 @@ Deyilənlərə görə, o qəşəng qız vərəm azarına tutulubmuş. Ona görə
 
 Məktəblərdə təhsil pullu idi; valideynlər oxumaq haqqının yarısını tədris ilinin əvvəlində ödəməli idilər, əks təqdirdə uşağı məktəbə buraxmırdılar; az miqdarda kasıb və yetim uşaqlardan pul almırdılar.
 
-Şagirdləri yaşlı adamlar məktəbə gətirib aparırdı, küçəyə tək çıxmağa qoymazdılar, cürət də etməzdilər. Min bir xata vardı. Qoçular dövlətli şəxşlərin uşaqlarını oğurlayıb, güclü pul alandan sonra buraxırdılar; odur ki, dövlətlilər uşaqlarını qorumaq üçün silahlı mühafizlər saxlayırdılar.
+Şagirdləri yaşlı adamlar məktəbə gətirib aparırdı, küçəyə tək çıxmağa qoymazdılar, cürət də etməzdilər. Min bir xata vardı. Qoçular dövlətli şəxslərin uşaqlarını oğurlayıb, güclü pul alandan sonra buraxırdılar; odur ki, dövlətlilər uşaqlarını qorumaq üçün silahlı mühafizlər saxlayırdılar.
 
 Binaların darvazaları gecə-gündüz bağlı olardı, arxadan möhkəmcə bərkidilərdi, iri qıfıllar vurulardı; dalandarlar darvaza üstündə yaşadıqları otağın pəncərəsindən gələnlərə baxar, yad, kənar adamı həyətə buraxmazdılar. Darvazaların ortasında «bala qapı» vardı, gediş-gəliş ordan olardı; tez də arxadan bağlayardılar.
 

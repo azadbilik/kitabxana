@@ -39,7 +39,7 @@ Bəzi tutmuş iki əlilə başın,
 Fikrə dalmış, unutmuş arkadaşın.
 Özünə yoldaşın görüb üskün,
 Bəzi olmuş həyatına küskün.
-Gah mudirin acıqlı qaşqabağı
+Gah müdirin acıqlı qaşqabağı
 O sayaq qorxudub yazıq uşağı –
 Ki, yazıq büsbütün itirmiş özün,
 Yazmağa tapmayır dünənki sözün.

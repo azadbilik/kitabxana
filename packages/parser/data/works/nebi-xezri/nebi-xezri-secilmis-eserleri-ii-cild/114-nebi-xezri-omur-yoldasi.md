@@ -64,7 +64,7 @@ Heyrət də buna.
 Elə bil intizar illər qovuşur —
 Tale də deyirlər,
 Qismət də buna!
-İnsan yer uzünün
+İnsan yer üzünün
 Şahı olsa da,
 Başlara qoyulan
 Bir tacdır ömür.
@@ -708,7 +708,7 @@ Müqəddəs, uca
 Doğma ulduzlar da
 halay-halaydı.
 Əsrin sahilinə
-Yaxınlaşdıqça,
+Yaxınlaşdıqca,
 Kaş ömrün sahili
 Uzaqlaşaydı.
 Bəşər bizə verib
@@ -730,7 +730,7 @@ Kaş ki, müharibə
 Sözü silinsin!
 Arzular böyükdür,
 Yollar da uzun,
-Nəvə, nətiçələr
+Nəvə, nəticələr
 Çatsın murada.
 Bütün intizarlar
 Yerdən yox olsun,
@@ -862,7 +862,7 @@ Baxtın qapısını
 Nə yaxşı döydük,
 Nə yaxşı bir vaxtda
 Dünyaya vardıq.
-...Təzədən çahana
+...Təzədən cahana
 Gələ bilsəydik,
 Yenə bir-birini
 Mütləq tapardıq!

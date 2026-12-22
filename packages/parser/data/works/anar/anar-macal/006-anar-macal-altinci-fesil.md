@@ -123,7 +123,7 @@ Oqtay tutulan kimi oldu:
 
 — Düzdür, olmusan. — Oqtayın səsində nə isə bir xal, çalar vardı, bunu yalnız Fuad duya bilərdi! — Amma qəribə bir höcətlik Fuada da hakim kəsilmişdi, xəstə bir həvəs — məsələni axıracan açıb-ağartmaq həvəsi duyurdu.
 
-— Nədi, Oqtay? Deyəsən, bu heç səni açmadı axı... Məni öz dəstənizə yaraşdırmırsınız axı deyəsən? İndi yəqin ürəyində deyirsən; əcəb işə düşdük, kaş heç bu məsələyçün Fuada müraçiət etməyədik, nə biləydiz ki, öz adımı da böyrünüzə qoşacam? İndi məni kənar eləmək də yaxşı düşməz, amma mənim adımı öz aranızda görmək də ürəyindən deyil... axı heç kim bilməsə də siz ki biləcəksiniz — Fuad — ə'ni hansı Fuaddır bu
+— Nədi, Oqtay? Deyəsən, bu heç səni açmadı axı... Məni öz dəstənizə yaraşdırmırsınız axı deyəsən? İndi yəqin ürəyində deyirsən; əcəb işə düşdük, kaş heç bu məsələyçün Fuada müraciət etməyədik, nə biləydiz ki, öz adımı da böyrünüzə qoşacam? İndi məni kənar eləmək də yaxşı düşməz, amma mənim adımı öz aranızda görmək də ürəyindən deyil... axı heç kim bilməsə də siz ki biləcəksiniz — Fuad — ə'ni hansı Fuaddır bu
 
 — Sənə nə olub, Fuad? Bu nə qəribə söhbətdir belə?
 

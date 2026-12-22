@@ -41,7 +41,7 @@ Qəlbinin simini tez-tez danışdır".
 Bülbül bu rəftardan qüvvət alardı,
 Qəlbini saz kimi tutub çalardı.
 Baxaraq güllərin ilk qönçəsinə,
-Söz verərdi konül kəmənçəsinə.
+Söz verərdi könül kəmənçəsinə.
 Bağban deyərdi ki: "El bəxtiyardır
 Bizim də bağçanın bülbülü vardır".
 Günlərin birində bağın yanından
@@ -63,7 +63,7 @@ Könlüm ayrılmamış bir gün yanından.
 Nə gözəl, nə şirin avazın vardır,
 Bu bağın bağbanı nə bəxtiyardır.
 Fəqət bilirsənmi başında nə var?
-Sənə həsəd çokən ala qarğalar
+Sənə həsəd çökən ala qarğalar
 Şikayət eyləmiş sizin bağbana
 Admı salmışdır qara böhtana.
 Tez ol, öz başının çarəsini qıl,

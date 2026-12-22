@@ -25,7 +25,7 @@ Bəylərin başı söhbətə qarışmışdı. Birdən iri bir dovşan özünü y
 
 – Afərin, naçalnik, afərin!
 
-– Əşi, sən əsil ovçuymuşsan ki!.. Dovşanın tükü sovruldu. Yazıq heyvan güllə acıyanda özünü bir boy atıb xilas olmaq istədisə də baçarmadı. Qumaş onu göydə iti dişlərinə keçirmişdi. Qızılquş dərhal şığıdı, ovu tuladan alıb məğrurməğrur sahibinin çiyninə qondu. Çalpapaq ovçu faytondakıların gözünə görünməmək üçün dərəyə tərəf «ötürüldü. Bu hadisə elə gözlənilməz oldu ki... Dostlarının gülümsər gözləri qırpılmadan Səlim bəyə baxırdı. Elə bil buludların arasında güclə közərən günəşdən işıq alırdılar. Səlim bəy isə tapançasının lüləsini üfürüb təmizləməklə məşqul idi.
+– Əşi, sən əsil ovçuymuşsan ki!.. Dovşanın tükü sovruldu. Yazıq heyvan güllə acıyanda özünü bir boy atıb xilas olmaq istədisə də bacarmadı. Qumaş onu göydə iti dişlərinə keçirmişdi. Qızılquş dərhal şığıdı, ovu tuladan alıb məğrurməğrur sahibinin çiyninə qondu. Çalpapaq ovçu faytondakıların gözünə görünməmək üçün dərəyə tərəf «ötürüldü. Bu hadisə elə gözlənilməz oldu ki... Dostlarının gülümsər gözləri qırpılmadan Səlim bəyə baxırdı. Elə bil buludların arasında güclə közərən günəşdən işıq alırdılar. Səlim bəy isə tapançasının lüləsini üfürüb təmizləməklə məşqul idi.
 
 Kərbəlayı Cəfər əlini Səlim bəyin zərli epoletinin üstünə qoyub gülümsədi:
 

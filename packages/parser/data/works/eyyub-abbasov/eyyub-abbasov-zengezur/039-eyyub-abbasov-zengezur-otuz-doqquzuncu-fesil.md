@@ -79,7 +79,7 @@ NÉbi BÉnÉvşÉnin qışqırığına, ağlamasına laqeyd olmadı. Tez
 
 Hacı Atakişi BÉnÉvşÉni buraxıb geri döndü. HeyrÉt onu götürdü.
 
-– NÉbi!!! SÉnin burda nÉ işin var? MÉnim dalıma düşmüsÉn?! SÉni dÉ öldürÉcÉyÉm, sÉnin bolşovoy qardaşını da, giyÉvini dÉ! Bu dağların ağası indi mÉnÉm! MÉnim hÉlÉ gücüm dÉ var, pulum da!
+– NÉbi!!! SÉnin burda nÉ işin var? MÉnim dalıma düşmüşÉn?! SÉni dÉ öldürÉcÉyÉm, sÉnin bolşovoy qardaşını da, giyÉvini dÉ! Bu dağların ağası indi mÉnÉm! MÉnim hÉlÉ gücüm dÉ var, pulum da!
 
 GözlÉri az qala hÉdÉqÉsindÉn çıxan, adam öldürmÉyi qarışqa öldürmÉk kimi bir şey sanan Hacı Atakişi, canavar kimi onun üstünÉ atıldı. Onlar dar alaçıqda xeyli süpürlÉşdilÉr. Aclıqdan, yorğunluqdan girdÉn düşmüş NÉbi, Hacının ÉlindÉ davam gÉtirÉ bilmÉdi. Hacı Atakişi onu yerÉ yıxıb boğmağa başladı. BÉnÉvşÉ Érinin qolundan tutub kÉnara çÉkdi vÉ NÉbini öldürmÉmÉsi üçün ona yalvardı…
 

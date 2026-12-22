@@ -113,6 +113,6 @@ Rəfiqələr göz-gözə gəldilər. Peykər xanımın çaşqınlığından isti
 
 – Mən də tanıyıram onu. Sən də dost tapdın tərifləməyə! Sənin ərini də elə bu Nuriyev korlayacaq da, a yazıq! Siqnaldan xəbərin yoxdur... - O, nazik biləyinin yaraşığı olan brilyantla bəzənmiş iri saatına baxaraq, ayağa qalxdı. - Sizin bu dostunuzu, Əhmədi Nabat təzədən məhkəməyə verir. Sənin ərin əgər ərim İnayətlə danışmağa dil tapmasa, dostunuzun işi çox əngəl ola bilər.
 
-Yasəmən qızarırdı. Peykərin tələbi onun qarşısında, deyəsən, bəzi örtülü sirlərin üstündəki pərdənin ücünü qaldırırdı, ancan Yasəmən sərt cavab vermək istəmirdi.
+Yasəmən qızarırdı. Peykərin tələbi onun qarşısında, deyəsən, bəzi örtülü sirlərin üstündəki pərdənin ucunu qaldırırdı, ancan Yasəmən sərt cavab vermək istəmirdi.
 
 – Bunlar, Peykər xanım, hamısı kişi işidir. Mənim öz arvad işim var, sənin də... Uşaqlarımız var. Nəyimizə gərəkdir bu söhbət?! Kişilərimiz öz qulluq işində nə qayırırlar, özləri bilərlər!

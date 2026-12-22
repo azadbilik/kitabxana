@@ -45,7 +45,7 @@ tükləri kimi.
 İynə-iynə,
 sancı-sancı,
 qıyma-qıyma
-enirdi içinə agrılar.
+enirdi içinə ağrılar.
 Doğranırdı içi.
 Başının yerindəki
 təbəssüm isə

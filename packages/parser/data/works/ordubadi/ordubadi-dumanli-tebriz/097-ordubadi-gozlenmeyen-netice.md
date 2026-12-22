@@ -149,7 +149,7 @@ Onlar durub gedəndən sonra meyxana sahibi ilə birlikdə qadınların əl-aya�
 
 Bu xəbərlər ildırım sürəti ilə Təbrizə yayıldı. Səhər könüllü toplayan məntəqə açılmamışdı, küçələrdə bir nəfər də olsa silahlı gəzən daşnak görünməyirdi, bir çox daşnak rəhbərlərinin gecəykən Təbrizdən qaçdıqları xəbəri gəldi.
 
-Andranik paşanın Təbriz nümayəndəsi Hayk gecə küçədə bərk döyüldüyü və başı-gözü dağıldığı üçün yorğan-döşəkdə yatırdı, könüllü toplanan məntəqənin qapısını gecəykən erməni gəncləri sındırib oranı talan etmişdi. Divarlarda olan qanlı şüarları yırtıb, Andranik paşanın böyük təsvirinin altından yazmışdılar:
+Andranik paşanın Təbriz nümayəndəsi Hayk gecə küçədə bərk döyüldüyü və başı-gözü dağıldığı üçün yorğan-döşəkdə yatırdı, könüllü toplanan məntəqənin qapısını gecəykən erməni gəncləri sındırıb oranı talan etmişdi. Divarlarda olan qanlı şüarları yırtıb, Andranik paşanın böyük təsvirinin altından yazmışdılar:
 
 €Qanlı əlini çək Təbriz ermənilərindəni
 

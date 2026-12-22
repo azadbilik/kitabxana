@@ -59,7 +59,7 @@ Dünya xanımın «evdən getməsi» xəbəri tez yayıldı. Zərrintac bildi ə
 
 Sonra o, vəsiyyətnamə məsələsini açıb qızına söylədi. Zərrintac dünya malında gözü olmadığına görə, bu barədə heç nə demədi. «Özün bilən məsləhətdi, qibləgahım!..».
 
-– Mən ömrümün çoxunu yaşamışam, bala. Bu gün varam, sabah yox. İstəmirəm körpəm sonra əllərdə qalsın, onun-bunun əlinə baxan olsun. Sənin ailən var, pulun var, nəvə-nəticənə də bəs edər. Qalan varidatımı da Əbdüllə oğluma vəsiyyət eləmişəm. Əbdül təmiz adamdı, qızım. Zəmanə hələ onu poza bilməyib. Sədaqətini də sınamışam. Öz uşağı kimi baxır ona, əgər səhər mən olmasam... Ancaq səndən xahişim büdur ki, tez-tez baş çəkərsən, lazımi məsləhət verərsən, nəzarət eləyərsən, bala. Həm də uşaq böyüyəndə bilər ki tək deyil, sənin kimi bir bacısı da var. Evin nizamını dağıtmazsınız, elə beləcə də qalar, oğluma gəlini də bu evə gətirərsiniz... Burada ağayi Nəcməddin yaşayıb, qoy yenə Nəcməddin yaşasın, qızım.
+– Mən ömrümün çoxunu yaşamışam, bala. Bu gün varam, sabah yox. İstəmirəm körpəm sonra əllərdə qalsın, onun-bunun əlinə baxan olsun. Sənin ailən var, pulun var, nəvə-nəticənə də bəs edər. Qalan varidatımı da Əbdüllə oğluma vəsiyyət eləmişəm. Əbdül təmiz adamdı, qızım. Zəmanə hələ onu poza bilməyib. Sədaqətini də sınamışam. Öz uşağı kimi baxır ona, əgər səhər mən olmasam... Ancaq səndən xahişim budur ki, tez-tez baş çəkərsən, lazımi məsləhət verərsən, nəzarət eləyərsən, bala. Həm də uşaq böyüyəndə bilər ki tək deyil, sənin kimi bir bacısı da var. Evin nizamını dağıtmazsınız, elə beləcə də qalar, oğluma gəlini də bu evə gətirərsiniz... Burada ağayi Nəcməddin yaşayıb, qoy yenə Nəcməddin yaşasın, qızım.
 
 Zərrintac doluxsundu:
 

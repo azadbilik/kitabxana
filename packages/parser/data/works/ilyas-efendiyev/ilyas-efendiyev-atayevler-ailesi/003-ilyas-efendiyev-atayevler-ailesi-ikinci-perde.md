@@ -1204,7 +1204,7 @@ Başa düşürəm.
 
 **Şahsuvarov**
 
-Di tərpən! Unutma ki, boran nə qədər tez gəlsə, çanavarın işi o qədər asan olar.
+Di tərpən! Unutma ki, boran nə qədər tez gəlsə, canavarın işi o qədər asan olar.
 
 **Sadıqov**
 

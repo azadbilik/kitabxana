@@ -16,7 +16,7 @@ status: DRAFT
 
 Bir para axmaq-uxmaq çünkü qahblar bikar,
 Pəs indi neyləsinİər onunçun yazıllar əşar.
-Amma nə soyləyirlər bir bax nə söz, ne iqrar,
+Amma nə söyləyirlər bir bax nə söz, ne iqrar,
 İrane mərhəbaler, iranlılar sağ olsun.
 
 Qafqazda yoxdur aya, iranlıca dirayət,
@@ -24,7 +24,7 @@ Hər kəndə, şəhrə bir bax, bir etgilən ziyarət,
 Eşşəkçilikdə varnıı Uluxaniıtek vilayət?
 İranh olmasm, qoy Ulucxanlılar sağ olsun,
 
-Bakı zavodlarmda aya, kim iş görerdi?
+Bakı zavodlarmda aya, kim iş görərdi?
 Dərd etmə tum-çeşıaim, fermayi^m. hədardi.
 Hər kənddə yüz reiyyet, her bir bəyə nökerdi,
 Bakıya lazım olsa, dehqanlılar sağ olsun.
@@ -50,7 +50,7 @@ Falabaxandı hər yan - cindar haydı-haydı,
 Bir metlebİm də qaldı - iranlı satmaq üstə
 Yüz il tamam yatmaq - namusu atmaq üstə.
 Qardaş, nə söyləyirsən - divanesən, ya xəstə?
-Bax bir bizim dıyara - molla medalperəstə,
+Bax bir bizim diyara - molla medalperəstə,
 Xan İlə bəy də yekdil - cemən tutublar dəstə,
 Hərrac, getdi millət! Hən'ac, üzün ağ olsun,
 Hərrac, üzün ağ olsun - iranlılar sağ olsun.

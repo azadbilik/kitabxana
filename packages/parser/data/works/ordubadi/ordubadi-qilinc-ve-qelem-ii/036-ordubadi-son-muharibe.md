@@ -43,7 +43,7 @@ Nizami sözünü əvvəlcə başladığı mövzuda davam etdirirdi. Onun adəti 
 
 Bu gün Nizami haman fikirlə sözünü davam etdirib dedi:
 
-– İnsanın gələcəyə deyil, keçmişə bu qədər əhəmiyyət verməsində o qədərdə insanı düşündürəcək bir müəmma yoxdur. İnsanın çocuqluğu və gənçliyi keçmişin qoynunda basdırıldığı üçün o, daima keçmişi xatırlamalıdır. Keçmiş nə qədər fəna, nə qədər əziyyətli olursa olsun, yenə də insan qəlbini unuda biləcəyi bir şey deyildir.
+– İnsanın gələcəyə deyil, keçmişə bu qədər əhəmiyyət verməsində o qədərdə insanı düşündürəcək bir müəmma yoxdur. İnsanın çocuqluğu və gəncliyi keçmişin qoynunda basdırıldığı üçün o, daima keçmişi xatırlamalıdır. Keçmiş nə qədər fəna, nə qədər əziyyətli olursa olsun, yenə də insan qəlbini unuda biləcəyi bir şey deyildir.
 
 Mən gənçliyimi xatırlarkən, onunla bir daha qovuşub öpüşmək istərkən, ancaq üç şeydən təsəlli tapa bilirəm. Sanki mən onların vasitəsi ilə uzaq yolları bir anda seyr edir və gəncliyimi ziyarət edirəm.
 

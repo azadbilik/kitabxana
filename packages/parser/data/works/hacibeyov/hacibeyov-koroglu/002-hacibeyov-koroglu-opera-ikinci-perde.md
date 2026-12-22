@@ -384,7 +384,7 @@ Yazıq Nigar, yazıq Nigar,
 Bütün bahar əsir ikən bu evdə sən,
 Nə sevgi var, nə yar.
 Yox ahuzarımı eşitdirən yara,
-Keçirdiyim həyat geçəm kimi qara;
+Keçirdiyim həyat gecəm kimi qara;
 Dedim gələr bahar,
 Olar yanımda yar,
 O yarımdan məni ayırdı ruzigar.

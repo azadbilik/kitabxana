@@ -15,7 +15,7 @@ Sən iftixarısan Azərbaycanın,
 Parlaq günə bənzər böyük vicdanın.
 Gözəldir məramın, təmizdir qanın,
 Yüksəkdir məsləkin, pakdır imanın,
-Sövetlər şairi, cavan Süleyman,
+Sovetlər şairi, cavan Süleyman,
 Təbi bülbül kimi rəvan Süleyman!
 
 Coşqun ədibisən Şərqin, Şimalın,

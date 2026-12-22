@@ -161,7 +161,7 @@ Biz həmin lirik qəhrəmanın gözləri ilə belə bir epik mənzərə görür�
 
 və bu ricətdəki epiklikdə, sərtlikdə artıq bir intimlik də özünü göstərir; lirik qəhrəman Arazın üstündən salınmış, «şahidi min bahar, bəlkə min qış» olan qədim daş körpüyə baxır, həmin körpü tamam gedişsiz-gəlişsizdir, yay-qış üzərində ayaq izi olmur və hisslər tamam kövrəlib, budəfəki tamam kamera səciyyəlidir:
 
-Bu zaman lirik qəhrəman o kimsəsiz, o yetim korpüdə bir qoca görür. Yox, bu xəyal deyil, əfsanə deyil, görünən «insandır, gözlərində qəm...». Bu qoca o qədim daş körpünün memarıdır və bu yerdə Səməd Vurğun monumentallığı ilə Səməd Vurğun intimliyi ən sıx surətdə bir-birinə hopur, vahid bir poetik təhkiyəyə çevrilir:
+Bu zaman lirik qəhrəman o kimsəsiz, o yetim körpüdə bir qoca görür. Yox, bu xəyal deyil, əfsanə deyil, görünən «insandır, gözlərində qəm...». Bu qoca o qədim daş körpünün memarıdır və bu yerdə Səməd Vurğun monumentallığı ilə Səməd Vurğun intimliyi ən sıx surətdə bir-birinə hopur, vahid bir poetik təhkiyəyə çevrilir:
 
 Bildim, o memardır... O yaradandır.
 
@@ -293,7 +293,7 @@ Vurğun öldü deməyin, bir əbədi sənəti var...
 
 Səməd Vurğunun bu kövrək, emosional misralarını oxuyuram, onları nümunə üçün qarşımdakı ağ kağıza köçürürəm, xəyal isə məni otuz beş il bundan əvvələ, əllinci illərin əvvəllərinə aparır... O uzaq illərdə mən orta məktəbin ibtidai siniflərində oxuyurdum. Bu dünyanın ölüm-dirim işlərindən xəbərsiz bir uşaq kimi, gözəl günlərimi yaşayırdım, amma bəzən mənim uşaq qəlbimə həyatın, yaşayışın gəldi-gedərilik nigarançılığı qonurdu...
 
-Mənim Bilqeyis nənəm çeşməyini gozünə taxıb diqqətlə Səməd Vurğunun qəzetdə dərc edilmiş, yaxud kitabda çap olunmuş şəklinə baxırdı (onda Bakıda hələ televizor yox idi), sonra ürəkdən gələn bir təəssüf ilə, hətta mənim belə hiss etdiyim daxili bir yanğı ilə: «– Pah atonan! Səməd nətər qocalıb e!..» – deyirdi, sonra əlindəki qəzeti, ya kitabı bir kənara qoyurdu, «Kazbek» qutusundan bir papiros çıxarıb yandırırdı və mən nənəmin uzaqlara dikilmiş göy gözlərinin dərinlərində bir qüssə görürdüm...
+Mənim Bilqeyis nənəm çeşməyini gözünə taxıb diqqətlə Səməd Vurğunun qəzetdə dərc edilmiş, yaxud kitabda çap olunmuş şəklinə baxırdı (onda Bakıda hələ televizor yox idi), sonra ürəkdən gələn bir təəssüf ilə, hətta mənim belə hiss etdiyim daxili bir yanğı ilə: «– Pah atonan! Səməd nətər qocalıb e!..» – deyirdi, sonra əlindəki qəzeti, ya kitabı bir kənara qoyurdu, «Kazbek» qutusundan bir papiros çıxarıb yandırırdı və mən nənəmin uzaqlara dikilmiş göy gözlərinin dərinlərində bir qüssə görürdüm...
 
 Nənəmin arıq barmaqlarının arasındakı papiros tüstüləyirdi və o tüstü qıvrıla-qıvrıla nənəmin uzaqlara baxan gözlərinə dolurdu, nənəmin gözlərini yaşardırdı, amma mənə elə gəlirdi ki, həmin dəm o gözləri yaşardan papiros tüstüsü deyildi, o təəssüf, o yanğı, o qüssə idi...
 
@@ -301,7 +301,7 @@ Səməd Vurğunun o vaxt qırx dörd-qırx beş yaşı var idi və o vaxt bu mə
 
 O zaman Səməd Vurğunun «Şair, nə tez qocaldın sən!» şeri dildən-dilə gəzirdi, elə bil ki, bütün Bakı bu şeri əzbərləmişdi və mən də dünyanın təəssüf doğuracaq işlərinə qarşı həmin kin-küdurətimi o şerin sonuncu bəndini tez-tez öz-özümə əzbər deməklə ifadə edirdim:
 
-Saç agardı, ancaq ürək
+Saç ağardı, ancaq ürək
 
 Alovludur əvvəlki tək.
 
@@ -379,11 +379,11 @@ Bircə gün sonra, mayın 13-də isə A.Fadeyevin «vaxtsız və faciəli surət
 
 Bu teleqram da, olsun ki, A.Fadeyevin son teleqramı idi, hər halda son təbrik teleqramı idi...
 
-Sonralar, illər keçdikdən sonra, Yusif Səmədoğlu mənə danışırdı ki, A.Fadeyevin həlak olması xəbərini Səməd Vurğundan gizlədiblər, amma həmin faciədən bir gün keçmiş səhər yuxudan ayılan Səməd Vurğun nigarançılıqla soruşub: «– Saşaya nə olub? Qarışıq yuxu gormüşəm...».
+Sonralar, illər keçdikdən sonra, Yusif Səmədoğlu mənə danışırdı ki, A.Fadeyevin həlak olması xəbərini Səməd Vurğundan gizlədiblər, amma həmin faciədən bir gün keçmiş səhər yuxudan ayılan Səməd Vurğun nigarançılıqla soruşub: «– Saşaya nə olub? Qarışıq yuxu görmüşəm...».
 
 İstedadlar, eyni zamanda, görünür, dünyanın ən fəhmli adamları olur...
 
-Mən Səməd Vurğunun o son məktubundan da, A.Fadeyevin, güman ki, o son teleqramından da həmin cümlələri dürüst olmaqdan otrü «Ədəbiyyat və incəsənət» qəzetinin 1956-cı il may nömrələrindən götürmüşəm və qəzetin 12 may yubiley nömrəsində A.Şaiq, S.Rəhimov, Mir Cəlal, Ə.Bədəlbəyli, M.Rzaquluzadə, Ə.Vəliyev, M.Seyidzadə, S.Şamilov... da Səməd Vurğun haqqında ürək sözlərini deyiblər.
+Mən Səməd Vurğunun o son məktubundan da, A.Fadeyevin, güman ki, o son teleqramından da həmin cümlələri dürüst olmaqdan ötrü «Ədəbiyyat və incəsənət» qəzetinin 1956-cı il may nömrələrindən götürmüşəm və qəzetin 12 may yubiley nömrəsində A.Şaiq, S.Rəhimov, Mir Cəlal, Ə.Bədəlbəyli, M.Rzaquluzadə, Ə.Vəliyev, M.Seyidzadə, S.Şamilov... da Səməd Vurğun haqqında ürək sözlərini deyiblər.
 
 İndi onlar da həyatda yoxdur...
 

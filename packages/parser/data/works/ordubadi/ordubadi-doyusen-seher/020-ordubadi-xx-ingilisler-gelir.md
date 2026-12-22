@@ -83,7 +83,7 @@ Mərdəkan, 4 avqust, 1918-ci il».
 
 Leyla xanım hacının ingilis qonaqlara yazdığı məktubu da oxudu:
 
-«Möhtərəm qonaqlar! Çox təəssüf edirəm ki, bir tərəfdən qoçalıq, o biri tərəfdən də xəsislik möhtərəm qonaqlarla bir sufrədə əyləşməyimə imkan vermədi.
+«Möhtərəm qonaqlar! Çox təəssüf edirəm ki, bir tərəfdən qocalıq, o biri tərəfdən də xəsislik möhtərəm qonaqlarla bir süfrədə əyləşməyimə imkan vermədi.
 
 Mən möhtərəm qonaqların zəhmət çəkib evimə təşrif buyurmasını özüm üçün böyük, həm də tarixi bir iftixar sayıram. Mən həyatımda çox xoşbəxtliklər görmüşəm. Mən, Buxara əmiri—həzrətləri ilə bir süfrədə çörək yemişəm. 3-cü Aleksandr həzrətləri böyük kilsənin bünövrə daşını qoymaq üçün Bakıya gəldiyi zaman onunla da bir süfrədə nahar etmək səadətinə nail olmuşam. Daxiliyyə naziri müavini cənab Fon-Val Bakıya təşrif gətirdiyi vaxt onunla da bir süfrə başında əyləşmişik.
 
@@ -153,7 +153,7 @@ Sadovski aşpazlar və aşpaz şəyirdlərin sürəkli alqışları ilə sözün
 
 Hamı çıxıb getdi. İvan İvaniç ilə Sadovski oturub kitabçanı oxuyur və lazımi xörəklər seçirdilər.
 
-Sadovski aşpazlara və aşpaz şəyirdlərinə məruzə oxuduğu vaxt, Bakı proletariatının həqiqi rəhbərləri də «İvan Kolesnikov» gəmisində toplanıb şəhərin müdafiə tədbirlərini düşünürdülər. Çəbhədən şəhərə yağan top güllələri binaları dağıtdığı, insanları məhv etdiyi və Petrovun cavab atəşi ilə köhnə qəbiristanlıq (türk çəbhəsi) alt-üst edildiyi bir zamanda, Sadovski də aşpazlara və aşpaz şəyirdlərinə məruzə oxuyurdu.
+Sadovski aşpazlara və aşpaz şəyirdlərinə məruzə oxuduğu vaxt, Bakı proletariatının həqiqi rəhbərləri də «İvan Kolesnikov» gəmisində toplanıb şəhərin müdafiə tədbirlərini düşünürdülər. Çəbhədən şəhərə yağan top güllələri binaları dağıtdığı, insanları məhv etdiyi və Petrovun cavab atəşi ilə köhnə qəbiristanlıq (türk cəbhəsi) alt-üst edildiyi bir zamanda, Sadovski də aşpazlara və aşpaz şəyirdlərinə məruzə oxuyurdu.
 
 Petrovun ərkani-hərbində bolşeviklər ciddiyyətlə xəritəyə baxdığı və türklərin hücum xətlərini atəşə tutduğu zaman, Sadovski də İvan İvaniçlə «Evdar xanımlara yardım» kitabından ingilislər üçün xörək seçirdilər.
 

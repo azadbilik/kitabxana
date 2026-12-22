@@ -67,7 +67,7 @@ Hər iki əlini yanlardan irəli uzadıb onun nazik qollarından tutaraq bədən
 
 – Nəfəs alın. Dərindən.
 
-Rentgenoloq azça irəli əyildi. Bir saniyə əvvəl nəfəs aldığı aydın eşidilirdi: indi nəfəsini udmuşdu.
+Rentgenoloq azca irəli əyildi. Bir saniyə əvvəl nəfəs aldığı aydın eşidilirdi: indi nəfəsini udmuşdu.
 
 Oğlanın gözü qaranlıqda dörd olmuşdu. Həkimin hər bir hərəkətini, mimikasını oxumaq, anlamaq, nəticə çıxartmaq istəyirdi. Kaş indi oğlan həkimin ürəyindən keçənləri, düşündüklərini biləydi. Rentgenoloq sağ böyründə, oğlanın şübhələndiyi yerdə çox ləngimədi. Özünü belə anlarda sakit və təmkinli tutmağı bacaran həkim, yaxşı bilirdi ki, yersiz çəkilən ah, dodaqlarından qopan naqafil bir nida xəstə üçün ölüm hökmü ola bilər. Odur ki, gümrah səslə:
 
@@ -103,7 +103,7 @@ Oğlan geyinməyə başladı. Kişi üzünü çevirib qırmızı işığa sarı,
 
 Oğlanın bir dəqiqə əvvəl təmkinli olan səsi titrədi:
 
-– Sənin dünyada ən çox inandığın bir and varmı, ağayi doktor? Rentgenoloq guldü və dərhal ciddi səslə:
+– Sənin dünyada ən çox inandığın bir and varmı, ağayi doktor? Rentgenoloq güldü və dərhal ciddi səslə:
 
 – Heç bir şeyiniz yoxdur. Sağlamsınız,–dedi.
 

@@ -96,7 +96,7 @@ Səfalı müəllimin çamadanına öz antaqonist münasibətini heç cür dəyi�
 
 – Kafır bəyəm tək urusdan, ermənidən olur? Kafırlıq millətə-zada baxmır, bacoğlu, insanın xislətində olur kafırlıq. O bakıdakıların dillərin qanmaq olmur. O tırvizordan biri də bizdədi. Axşamlar baxıram hərdənbir. Qansertdərin-zadın başa düşürəm, ancaq dediklərindən heç bir mətləb qanammıram. O İranın, Türkiyənin radyoda dediyindən yenə adam azdan-çoxdan bir şey qana bilir... Mən o Qobıçovı da lap yaxşı başa düşürəm, nə olar urusca danışanda.
 
-Xızır kişi axırıncı sözdən sonra yerindən dik ayağa qalxdı, yenə üzünü Səfalı müəllimin çamadanına sarı tutdu. Ancaq bu baxmaq o baxmaqdan deyildi. Xızır kişinin o çamadana budəfəki baxmağı açıq-aşkar o deməkdi ki, söhbət bitdi, çamadanını götürüb gedə bilərsən və istəyir əlli il yox, lap yüz əlli ildən sonra gəlsəydin, mən sənnən bundan artıq danışası deyildim. Onun sorakı sözləri də Səfalı müəllimin o çamadan barədəki müşahidəsinin dürüst olduğunu tesdiq elədi:
+Xızır kişi axırıncı sözdən sonra yerindən dik ayağa qalxdı, yenə üzünü Səfalı müəllimin çamadanına sarı tutdu. Ancaq bu baxmaq o baxmaqdan deyildi. Xızır kişinin o çamadana budəfəki baxmağı açıq-aşkar o deməkdi ki, söhbət bitdi, çamadanını götürüb gedə bilərsən və istəyir əlli il yox, lap yüz əlli ildən sonra gəlsəydin, mən sənnən bundan artıq danışası deyildim. Onun sorakı sözləri də Səfalı müəllimin o çamadan barədəki müşahidəsinin dürüst olduğunu təsdiq elədi:
 
 – Qoqan gələn kimi gətirəcək yorğan-döşəyi. Eyvanda lastraduşka (raskladuşka!) var. Üstünə keçi dərisi salmışam, yorğun olsan, uzan dincəl. Qoqan bir qab qatıq da gətirər – günorta çörəyinən yeyərsən. Axşam xörəyimiz olsa, sənə də pay göndərəcəyəm...
 

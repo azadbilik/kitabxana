@@ -33,7 +33,7 @@ Rəislər qalan kərpic binanın qabağında keşikçi dayanmışdı. Almanlar g
 
 Dəhlizin işıqları yanırdı. Otaqların bir neçəsinin qapısı üstündəki yarım pəncərələrdən işıq gəlirdi. Ruhulla bəyin iş otağının işığı yanmırdı. Həmid fikirləşdi ki, yəqin indi o da Çopur Abdullanın yanındadır.
 
-O, qapını döymədən içəri girdi. Çopur Abdulla yaxasının duymələrini açıb stol arxasında tək əyləşərək acgözlüklə təpişdirirdi. Qabağında rus arağı, şoraba, konserv və yarım kömbə çörək vardı. Həmidi görcək ağzındakı iri tikəni çeynəyə-çeynəyə dedi:
+O, qapını döymədən içəri girdi. Çopur Abdulla yaxasının düymələrini açıb stol arxasında tək əyləşərək acgözlüklə təpişdirirdi. Qabağında rus arağı, şoraba, konserv və yarım kömbə çörək vardı. Həmidi görcək ağzındakı iri tikəni çeynəyə-çeynəyə dedi:
 
 – Gəl otur, qayınanan səni çox istəyir.
 

@@ -95,7 +95,7 @@ Axşam buludlar qızaranda, günəş qırmızı kürə kimi Muğan düzünün ü
 
 – İndiyə qədər ucuz satırdım. İndi baha satacağam. İllərdən bəri gəzdiyim əjdahalaşmış gürzəni tutmuşam. – İlantutanın əllərində, ayaqlarında neçə çapıq vardı.
 
-Lələ təəçcüb elədi:
+Lələ təəccüb elədi:
 
 – Şirvanşah özü ilan ola-ola, o ilanları neynəyir?
 

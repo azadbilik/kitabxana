@@ -15,7 +15,7 @@ status: DRAFT
 Arabir işvəli, nazlı gözəllər
 Çiçəkdən başına çələng toxuyur.
 Arabir ömrünə uğursuz dillər
-Möhürlü, imzalı ferman oxuyur.
+Möhürlü, imzalı fərman oxuyur.
 
 Arabir görürəm çarın bağında
 Ətrafında qızlar kefi çağ səni.

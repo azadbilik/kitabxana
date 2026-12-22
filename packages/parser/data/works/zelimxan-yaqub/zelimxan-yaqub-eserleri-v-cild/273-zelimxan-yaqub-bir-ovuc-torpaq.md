@@ -50,7 +50,7 @@ bir ovuc torpaq götür!
 
 Evdə səni gözləyən
 kor olmuş bir ana var,
-Canında can yanğışı,
+Canında can yanğısı,
 qəlbində qəmxana var,
 Əriş-arxacı solmuş,
 sökülmüş bir xana var.

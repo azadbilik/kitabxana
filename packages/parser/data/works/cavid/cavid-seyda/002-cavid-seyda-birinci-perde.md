@@ -39,7 +39,7 @@ Ağlamaq istiyorum da, ağlıyamıyorum. Daima ıssız bir qaranlıq, sisli bir 
 bütün bənliyimi sarsıyor. Daima əməlsiz bir boşluq, acı bir yorğunluq bəni boğuyor,
 bəni məhv ediyor. Könlümü sevindirəcək hiç bir hiss, hiç bir qüvvət yoq. Ruhumu
 güldürəcək hiç bir ümid, hiç bir təsliyət yoq... Xəyalımı oqşayacaq bir şö’lə, bir yıldız
-arıyorum da bulamıyorum. Intihar edib də qurtulmaq istiyorum, heyhat! Ona da
+arıyorum da bulamıyorum. İntihar edib də qurtulmaq istiyorum, heyhat! Ona da
 müvəffəq olamıyorum.
 
 Rəuf. Nafilə, əzizim, həp nafilə... Çünki hər ümidsizlikdə bir ümid, hər qaranlıqda

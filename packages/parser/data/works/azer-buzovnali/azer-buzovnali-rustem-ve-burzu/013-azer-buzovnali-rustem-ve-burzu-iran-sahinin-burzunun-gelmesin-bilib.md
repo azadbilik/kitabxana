@@ -81,7 +81,7 @@ Süvaran bimisl zərrin rikab.
 Edin əzm Turan zəminə tərəf,
 Siz ey gövhərani- şahan sələf.
 
-Dücar olsa hər yerdə Əfrasiyab,
+Düçar olsa hər yerdə Əfrasiyab,
 Olun səddi -rahı çü dəryayi- ab.
 
 Dəliranə ağaz edib cəngi- cuş,

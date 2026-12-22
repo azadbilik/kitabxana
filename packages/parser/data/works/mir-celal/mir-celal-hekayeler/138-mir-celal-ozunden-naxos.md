@@ -17,7 +17,7 @@ status: DRAFT
 *в свою скорлупу, их на этом свете немало.*
 *Антон Чехов*
 
-– Naxoş-maxoş bilmirəm. Kim getməsə, məsələsini ümumi iclasa qoyacagam.
+– Naxoş-maxoş bilmirəm. Kim getməsə, məsələsini ümumi iclasa qoyacağam.
 
 – Bu nə danışır e!
 

@@ -227,7 +227,7 @@ Yox, yox! Unutmadım mən öz əslimi,
 Köksüz bir ağacın meyvəsi varmı?
 İnsan da əslini heç unudarmı?
 Zənci bu sözləri dedi vüqarla,
-Göylərə siğmayan bir iftixarla.
+Göylərə sığmayan bir iftixarla.
 Bir günəş parladı onun üzündə,
 Bir şimşək oynadı tutqun gözündə,
 Əsdi yarpaq kimi dodaqları da.
@@ -362,7 +362,7 @@ Gah da nəbzi döyünməyir bir can verən insan kimi!
 Qatar durur… Yollar susur… Yer tərpənir ağır-ağır,
 Dilim-dilim alovlanan baxışlardan qəzəb yağır.
 Təyyarələr uçuşmayır, vaporların odu sönür.
-Hər saatın, dəqiqənin ağırlığı ilə donür… Odur! Odur!
+Hər saatın, dəqiqənin ağırlığı ilə dönür… Odur! Odur!
 Al bayraqlar cərgə-cərgə gəlib keçir,
 Zülmətlərin daş qəlbini nizə kimi dəlib keçir.
 Avropanın oğulları qılıncını qoymur qına,

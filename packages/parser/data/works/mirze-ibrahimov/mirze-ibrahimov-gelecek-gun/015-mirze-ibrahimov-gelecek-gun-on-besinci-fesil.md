@@ -189,7 +189,7 @@ Riqqətdən gözü yaşarmış Hikmət İsfahani:
 
 * * *
 
-Hikmət İsfahaninin kefi yenə xeyli yüksəkdi. O, bugünkü müvəffəqiyyətindən vecdə gəlmişdi. Ona əbədi görünən ruhi müvazinət içərisində sonsuz bir zövq duyurdu. Hətta özündən, öz gələcəyindən o qədər arxayın idi ki, ayaqlarını yerə qoyduqda, nə isə heç zaman hiss etmədiyi bir möhkəmlik və qüdrət hiss edirdi. Ona elə gəlirdi ki, öz həqiqi hökmdarını tapmış torpaq ayaqlarının altında titrəyir, belə bir nəşə ilə o maşına oturdu:
+Hikmət İsfahaninin kefi yenə xeyli yüksəkdi. O, bugünkü müvəffəqiyyətindən vəcdə gəlmişdi. Ona əbədi görünən ruhi müvazinət içərisində sonsuz bir zövq duyurdu. Hətta özündən, öz gələcəyindən o qədər arxayın idi ki, ayaqlarını yerə qoyduqda, nə isə heç zaman hiss etmədiyi bir möhkəmlik və qüdrət hiss edirdi. Ona elə gəlirdi ki, öz həqiqi hökmdarını tapmış torpaq ayaqlarının altında titrəyir, belə bir nəşə ilə o maşına oturdu:
 
 – Gədə, bir İstambuliyə, oradan da Laləzara sür, ürəyim gəzmək istəyir.
 

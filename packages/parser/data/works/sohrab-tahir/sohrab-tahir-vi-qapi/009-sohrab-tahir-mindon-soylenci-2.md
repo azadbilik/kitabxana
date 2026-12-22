@@ -57,7 +57,7 @@ Alın ötkəm olacağa güzgüdür.
 
 Ana, qoru falçılardan körpəni,
 Ver yalanlar qabağına gövdəni,
-Yalan ilə daglar, daşlar tərpənir,
+Yalan ilə dağlar, daşlar tərpənir,
 Alın ötkəm olacağa güzgüdür.
 
 ***
@@ -196,12 +196,12 @@ Ata qızın arxasıdır, dayağı.
 
 Güdük qoydum Darvideldə üç ay mən,
 Dedilər ki, Fərzad olub öldürən.
-Yerinç olsun orda baçın, istəsən.
+Yerinç olsun orda bacın, istəsən.
 İş qurtarır ölsə işdə öldürən.
 
 Yozmaçılar söylədilər arada,
 Darvideli bürüyəcək qan-qada,
-Başçı olsun orda güçlü bir adam,
+Başçı olsun orda güclü bir adam,
 İş qurtarır ölsə işdə öldürən.
 
 ***

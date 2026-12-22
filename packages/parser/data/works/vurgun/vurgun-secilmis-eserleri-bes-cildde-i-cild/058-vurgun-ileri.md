@@ -23,7 +23,7 @@ Yalnız ayrı dağlardakı suların nərəsi vardı.
 İştə, təbiətə bu gün hökm edən bir sükunət
 Dünyaları qəhr edərdi bəlkə bulsaydı fürsət.
 Azca keçməmişdi həmən minarənin başından
-Ayazların şiddətilə donan soyuq daşindan,
+Ayazların şiddətilə donan soyuq daşından,
 Möminləri çağırırdı ucalan "Allah" səsi,
 O ənini† boğmadaydi zavodların nərəsi
 

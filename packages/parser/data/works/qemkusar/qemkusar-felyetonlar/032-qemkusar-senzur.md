@@ -11,12 +11,12 @@ order: 32
 sourceNote: 'https://az.wikisource.org/wiki/Senzur'
 status: DRAFT
 ---
-Ax bivəfa fəlek, sen nece qeddar və cəfakar İmişsən ve hemişe
+Ax bivəfa fəlek, sen nece qəddar və cəfakar İmişsən ve hemişe
 yarı yarından ayıran və sevgİlisini, istəküsini sevgilisindən kənar
 eden imişsən!
 
 Hanı o günlər kİ, mən saatlarla senzur idarəsində əlim qoynumda,
-boynum çiynimdo titrəyə-titrəyə müntezir olurdum ki, öz sevgilimin
+boynum çiynimdo titrəyə-titrəyə müntəzir olurdum ki, öz sevgilimin
 mübarək üzünü görüb, öziimü onun qədəmlerİnə salıb, ərzibəndəçüiyimi
 edim ki, bədbəxtanə genə divari qismət olmuyub,
 naümid ve məyus qayıdırdım.
@@ -34,7 +34,7 @@ mürəxxəs elə.
 Mənim bu ərzi-bəndəçilıyimi eşitcək o vücudi-mübarək ele
 qeyzo gəlib tapança kimi açıhrdı kİ, azca qahrdı mənim bağrım
 çatlasın və başlayırdı meni yuyub-arıdıb məzemmet eləməyə ki,
-“pəh, qoymazsan bir qedər yorğunluğumu alım, xeta elomirem ki,
+“pəh, qoymazsan bir qedər yorğunluğumu alım, xəta elomirem ki,
 ayda yeddi-səkkiz yüz manat məvacib alıram, hələ gündə bir saat
 ışleyib iki-üç vərəqəyə adımı yazdığım bəs deyii, hələ sən də
 naqafıl böyürdən çıxıb istəyirsən məni genə bu ağırlıqda zəhmotə
@@ -60,10 +60,10 @@ onlara ehtiyacı düşər. Adam gerək axunda, seyidə, dərvişə sataşmaya,
 alış-verişçlyə sataşmaya, çünki adama nisyə şey verməzlər, Adam
 gərək hacıya, məşhədiyə, kərbəlayiyə sataşmaya, çünki adamın xeyir-şəritıə gəlmezlər və adamı qonaqlığa, ehsana çağırmazlar.
 
-Adam gərək oğruya sataşmaya, çünkı gələr adamın evini yarar. Adam
+Adam gərək oğruya sataşmaya, çünki gələr adamın evini yarar. Adam
 gerək adam öldürəne, yol kəsənə sataşmaya, çünki golər adamın
 Özünii öldürər və... ve.„ O cənab bu gözəl nəsihetləri eleyendə mən
-gözlerimi berəldə-berəldə qalıb, hürüt-hürüt onun o gözel camalına
+gözlərimi berəldə-berəldə qalıb, hürüt-hürüt onun o gözel camalına
 tamaşa eləyib dinməz-söyləməz qulaq asırdım.
 
 Indi heyf olsun haman gözəl giinlorə...

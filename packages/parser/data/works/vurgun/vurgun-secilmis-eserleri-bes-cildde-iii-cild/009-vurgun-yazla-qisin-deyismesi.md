@@ -92,7 +92,7 @@ Bəzən  mənə qara bulud düşmən kimi baxır, gedər,
 Şimşəklərin çaxar, gedər.
 Çox sevirəm mən gündüzü,
 Qaranlığın o dar gözü
-Serxoş kımi axar, gedər.
+Sərxoş kımi axar, gedər.
 Günəş mənim ilk anamdır, istisi var saf qanımda,
 Axar sular dörd yanımda.
 Görən mənə heyran qalar,

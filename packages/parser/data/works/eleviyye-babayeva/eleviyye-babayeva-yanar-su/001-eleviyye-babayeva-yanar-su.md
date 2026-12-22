@@ -1577,7 +1577,7 @@ Kapitan güldü:
 
 – Deyir çay içə-içə yuxu tutub onu?
 
-– Hə başa düşürəm. Stəkanı ekspertə vermək istədik. Xidmətci yuyub yığışdırmışdı.
+– Hə başa düşürəm. Stəkanı ekspertə vermək istədik. Xidmətçi yuyub yığışdırmışdı.
 
 – Çayniki necə?
 
@@ -1889,7 +1889,7 @@ O qəzəbini uddu:
 
 – Göstərməmişdilər. – Orasını üzə vurmadı ki, anası Kinəvəs ona başqa üzük göstərmişdi.
 
-Üzük məsələsi Şamili yaman əsəbiləşdirmişdi. Pərtliyini bürüzə verməmək üçün bir müddət dinib-danışmadı. Kəndin mərkəzi məhəlləsi ilə addımlayırdılar. Şamil hərdən ayaq saxlayır, böyürdən dən ötən dost-tanışla salamlaşır, hal-əhval tutur, kimsə ondan nə isə soruşur, kimə isə özü bir söz deyir, sonra yenə yoluna davam edirdi.
+Üzük məsələsi Şamili yaman əsəbiləşdirmişdi. Pərtliyini büruzə verməmək üçün bir müddət dinib-danışmadı. Kəndin mərkəzi məhəlləsi ilə addımlayırdılar. Şamil hərdən ayaq saxlayır, böyürdən dən ötən dost-tanışla salamlaşır, hal-əhval tutur, kimsə ondan nə isə soruşur, kimə isə özü bir söz deyir, sonra yenə yoluna davam edirdi.
 
 Günəş göyün zirvəsinə qalxmışdı. Bir neçə gün mütəmadi davam edən yağışlardan sonra bahar günəşi daşın, torpağın canına hopmuş rütubəti buxarlandırdığından havada bir ağırlıq vardı. Səmayə köhnə paltosunun yaxasını açmışdı. Palto çiyinlərini sıxırdı. Cavanlıq həddinin baharına, çiçəkli dövrünə qədəm qoymuş qızın biçimli bədəninin gözəlliyini nə nimdaş palto, nə köhnə ayaqqabılar, heç bir şey gizləyə bilmirdi. Buna görə də yoldan ötənlər, bu iki cavanı tanıyanlar və tanımayanlar elə hey arxaya çönür, şəstlə gedən enli kürəkli, boy-buxunlu, gözə görümlü cavana və onunla çiyin-çiyinə addımlayan gözələ baxırdılar. Bu baxışların təsiri iləmi, ya ürəyindən keçən arzunun hökmü iləmi Şamil qızın əyin-başını qayğılı-qayğılı nəzərdən keçirib, əli ilə üzünü ovxaladı:
 

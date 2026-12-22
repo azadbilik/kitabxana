@@ -145,7 +145,7 @@ Sonra tələsik paltonu çıxardı, divana tullayıb getdi.
 
 Bu vaxt Zəki Tağıyev dəhlizdə paltosunu soyunurdu. O, küçədə Nadirlə Zəkiyyəni görüb əhvalatı bilmiş, gülə-gülə onları evlərinə yola salıb arxayın etmişdi ki, Oqtay gələn kimi Turuncu onunla göndərəcəyəm.
 
-Arvadının şəsini eşidib ayağını lap qapı ağzında saxladı, bir ara toxtayıb sonra ehtiyatla içəri girdi. Yumşaq səslə arvadına müraciət etdi:
+Arvadının səsini eşidib ayağını lap qapı ağzında saxladı, bir ara toxtayıb sonra ehtiyatla içəri girdi. Yumşaq səslə arvadına müraciət etdi:
 
 – Şahı, sən bu cavanlardan soruşmadın ki, nə istəyirlər? – Və gülə-gülə arvadının cavabını bircə cümlə ilə özü verdi: – Bu cavan adamların istədiyi budur ki, onların müstəqil həyat qurmalarına mane olmayasan! Vəssalam! – İkiəlli arvadının qollarından tutub onu qaldırmaq istədi. – Hə, dur çörəyimizi yeyək. Dur, dur...
 

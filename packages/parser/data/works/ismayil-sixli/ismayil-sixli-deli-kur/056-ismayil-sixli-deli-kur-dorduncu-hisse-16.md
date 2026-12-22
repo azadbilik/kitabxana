@@ -26,7 +26,7 @@ Pəncərənin şüşəsi elə bil tərlədi. Çisək şüşədə birləşib gil�
 
 Əşrəf diksindi. Dönüb qapının ağzında dayanan qardaşına baxdı. Şamxal çərkəzi çuxasının ətəyini belinə sancmışdı. Sallamalı gümüş kəmərinə yaraşan xəncər bağlamışdı. Başdan-ayağa geyindiyi qara paltar onun rəngini boğmur, əksinə bir az da açırdı. Qaşqabağı tökülmüşdü. Əlində tüfəng var idi. Şamxal hiss etdi ki, qardaşı dönüb ona baxsa da, hələ tamam özünə gəlməyib, fikrini cəmləşdirə bilmir.
 
-Bir az əvvəl ürəyində coşan hirsini boğdu. Əşrəfi tapdığına sevindi və içəri keçib stulun birində oturdu. Tüfəngini dizinin üstünə qoyub, papiros qutusunu çıxartdı. Əşrəf onun eyni ilə atası kimi təmkinlə papiros eşdiyinə, barmaqları əsə-əsə müştüyə keçirib yandırdığına və asta-asta, ancaq hərisliklə sümürüb, tüstünü necə ciyərinə çəkdiyinə baxdı. Əşrəfə elə gəldi ki, gozünün qabağındakı Şamxal yox, atasıdır. Ona heç nə olmayıb, əksinə bir az da cavanlaşıb.
+Bir az əvvəl ürəyində coşan hirsini boğdu. Əşrəfi tapdığına sevindi və içəri keçib stulun birində oturdu. Tüfəngini dizinin üstünə qoyub, papiros qutusunu çıxartdı. Əşrəf onun eyni ilə atası kimi təmkinlə papiros eşdiyinə, barmaqları əsə-əsə müştüyə keçirib yandırdığına və asta-asta, ancaq hərisliklə sümürüb, tüstünü necə ciyərinə çəkdiyinə baxdı. Əşrəfə elə gəldi ki, gözünün qabağındakı Şamxal yox, atasıdır. Ona heç nə olmayıb, əksinə bir az da cavanlaşıb.
 
 Pəncərədən aralandı. Stul götürüb Şamxalla yanaşı oturdu:
 

@@ -76,9 +76,9 @@ Arvad durub yerin içində oturur:
 
 – Bax, gör bu nə hay-küydü belə?
 
-Zarafat arvadın xoşuna gəlmir. Bir xeyli məzəmmətlə üzümə baxdıqdan sonra narazılıqla dilini nırçıldada-nırçıldada uzanıb yorganı başına çəkir.
+Zarafat arvadın xoşuna gəlmir. Bir xeyli məzəmmətlə üzümə baxdıqdan sonra narazılıqla dilini nırçıldada-nırçıldada uzanıb yorğanı başına çəkir.
 
-Naəlac durub çəkələkləri ayagıma keçirirəm və mətbəxə adlayıram. Uşaqlar üçün həmişə isti saxladığımız termosdan bir stəkan çay süzüb içirəm və pəncərəni azacıq aralayıb dalbadal iki siqaret çəkirəm. Artıq hava yavaş-yavaş işıqlaşmaga başlayır, ancaq mənim evdən çıxmagıma azından hələ iki saat var. Gözüm elə buradaca, pəncərənin önünə qoyulmuş maqnitafona sataşır. İlk əlimə keçən kaseti maqnitafona qoyub düyməni basıram. Əvvəlcə tarın dınqıltısı, daha doğrusu şikayəti başlayır. Üstündən xeyli keçmiş böyük bir «ax-tüf»lə kamança da ona qoşulur. Beləcə bir müddət baş-başa verib sızıldaşırlar. Axırda sıra sanki bu halətə dözməyən xanəndəyə çatır:
+Naəlac durub çəkələkləri ayağıma keçirirəm və mətbəxə adlayıram. Uşaqlar üçün həmişə isti saxladığımız termosdan bir stəkan çay süzüb içirəm və pəncərəni azacıq aralayıb dalbadal iki siqaret çəkirəm. Artıq hava yavaş-yavaş işıqlaşmaga başlayır, ancaq mənim evdən çıxmagıma azından hələ iki saat var. Gözüm elə buradaca, pəncərənin önünə qoyulmuş maqnitafona sataşır. İlk əlimə keçən kaseti maqnitafona qoyub düyməni basıram. Əvvəlcə tarın dınqıltısı, daha doğrusu şikayəti başlayır. Üstündən xeyli keçmiş böyük bir «ax-tüf»lə kamança da ona qoşulur. Beləcə bir müddət baş-başa verib sızıldaşırlar. Axırda sıra sanki bu halətə dözməyən xanəndəyə çatır:
 
 Əman, əman, əman, əmaaan, əmma...n,
 Ehehehe...uyy, heyy...uyy...

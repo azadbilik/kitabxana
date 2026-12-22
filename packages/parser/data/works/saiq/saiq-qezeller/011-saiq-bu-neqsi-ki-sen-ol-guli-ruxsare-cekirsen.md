@@ -19,7 +19,7 @@ Ol məst gözün yadına ey sərvi-qiyamət,
 Bu xəstə dili xaneyi-xummarə çəkirsən.
 
 Zəncir kimi zülfünü boynuma salıbsan,
-Divanə kimi kuçəyə, bazarə çəkirsən.
+Divanə kimi küçəyə, bazarə çəkirsən.
 
 Bimarə ölüm müjdəsi vermə, hələ can var,
 Çeşmim baxa-baxa üzünə qarə çəkirsən.

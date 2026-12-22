@@ -59,7 +59,7 @@ Nə qədər vardır hünər əhli aramızda, ölür.
 Ölməz insan olanın ölməsi bir dərd deyil,
 Ölməyə qalsa əgər, şahü gədamız da ölür.
 
-Lakin hər yerdə ki, cəkmiş hünərə pərdə qərəz,
+Lakin hər yerdə ki, çəkmiş hünərə pərdə qərəz,
 Zövq ölür, sənət ölür, işvə-ədamız da ölür.
 
 Bağiban mehrini salmışsa alaq otlarına,

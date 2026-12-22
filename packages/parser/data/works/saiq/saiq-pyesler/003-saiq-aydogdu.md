@@ -49,7 +49,7 @@ Sənin kimi güc verər göz yaşına.
 
 **Uğurlu**. Oğlum, qəribmisən? Bir dərdinmi var? Bu sazın incə tellərini nə qədər yanıq və acı-acı söylədirsən! Dərdin nədir? Söylə!
 
-**Aydoğdu**. Uf! Dərdimi sorma, baba! Bilsən nə qədər dərdlərim var! Dağlar qədər, dunyalar qədər.
+**Aydoğdu**. Uf! Dərdimi sorma, baba! Bilsən nə qədər dərdlərim var! Dağlar qədər, dünyalar qədər.
 
 **Uğurlu**. Söylə, dərdini söylə. Yer üzündə çarəsi olmayan bir dərd yoxdur.
 

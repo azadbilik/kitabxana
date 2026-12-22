@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1552-1-Vaqif_Aslan-Sechilmish_Eserleri-1-Baki-2009-746s.pdf#page=580
 status: DRAFT
 ---
-Eşitmisəm, məndən gizli köçübsən,
+Eşitmişəm, məndən gizli köçübsən,
 Təzə yerin, təzə bağın mübarək!
 Qohumlardan xalangili seçibsən,
 Qohum-qardaş seçən çağın mübarək!

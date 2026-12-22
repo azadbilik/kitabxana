@@ -42,7 +42,7 @@ Kişi belini düzəldib dayandı. Orağı sol əlinə alıb, alnının tərini s
 
 – Elə ona görə də çalışın tez qurtaraq, bulaqların suyu bizi gözləyir.
 
-– Biz sizdən də çox tələsirik, ağa, arvad-uşağı toküb gəlmişik, indi gözləri yoldadır.
+– Biz sizdən də çox tələsirik, ağa, arvad-uşağı töküb gəlmişik, indi gözləri yoldadır.
 
 – Heç nə olmaz, az qalıb.
 

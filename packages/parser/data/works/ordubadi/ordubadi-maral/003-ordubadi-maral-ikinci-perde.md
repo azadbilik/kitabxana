@@ -636,7 +636,7 @@ Ey mənim ə’yanlarım, anlayın niyyətimi.
 Gizlin siyasət yoxdur başladığım işlərdə,
 Xalqımız yorulmuşdur bu uzun döyüşlərdə.
 Gərək dinçini alsın bir qədər Arran atı,
-Zəfər qartallarının dinçəlsin qol-qanatı.
+Zəfər qartallarının dincəlsin qol-qanatı.
 Siyasət tələb edir bir qədər qalın dinçə,
 Kamanları bərkidin, sığal verin qılınca.
 

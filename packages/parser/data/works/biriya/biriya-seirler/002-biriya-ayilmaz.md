@@ -48,7 +48,7 @@ Beş yorğanın altında bu bədbəxt necə yatmış,
 Çıxmır nəfəsi fıs-fıs edir, qan-tərə batmış,
 Top-güllə səsi aləmi-imkanı oyatmış,
 Vah-vah, onu qoymaz dura bu qəflət, ayılmaz,
-Qəm çəkmə, əmöğlu, hələ bu millət ayılmaz.
+Qəm çəkmə, əmoğlu, hələ bu millət ayılmaz.
 
 Bir gün gələcək mən görürəm dik duracaqsan,
 Ətrafə baxıb başə cüt əlli vuracaqsan,

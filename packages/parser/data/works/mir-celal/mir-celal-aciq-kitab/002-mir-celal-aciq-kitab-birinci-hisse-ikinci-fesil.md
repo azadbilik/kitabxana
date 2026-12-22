@@ -24,7 +24,7 @@ Gəldiyev hirslənirdi, partiya kitabçasını çıxarıb sol ovcunda tutur, sa�
 
 – Bu cavab verəcəkdir ey, bu! Qaragöz bileti cibində gəzdirən oğlan atveçatdır! Sizin qarnınıza niyə sancı dolur? Sizə deyilir: ver, ver! Daha uzun müşərrəf lazım deyil. Daverit eləyib bizi bura qoyublar!
 
-Gəldiyevin hərbə-zorbasından qorxan da olurdu. Əl-qolu gəlməyən, çəkilib mat-məəttəl qıraqda dayanan da olurdu. Xoruz kimi kişi ilə döş-döşə gələn, ora-bura yazan da herdən tapılırdı. Ancaq Gəldiyevin arxası möhkəm idi. Atalar yaxşı deyib: "Arxalı köpək qurd basar!". Artıq-əskik danışanlar haqqında, görürdün, Geldiyev zəng elədi, danışdı, sonra əmr verib başmaqlarını bayırda qoydu.
+Gəldiyevin hərbə-zorbasından qorxan da olurdu. Əl-qolu gəlməyən, çəkilib mat-məəttəl qıraqda dayanan da olurdu. Xoruz kimi kişi ilə döş-döşə gələn, ora-bura yazan da hərdən tapılırdı. Ancaq Gəldiyevin arxası möhkəm idi. Atalar yaxşı deyib: "Arxalı köpək qurd basar!". Artıq-əskik danışanlar haqqında, görürdün, Geldiyev zəng elədi, danışdı, sonra əmr verib başmaqlarını bayırda qoydu.
 
 Gəldiyev işini elə qurmaq istəyirdi ki, əlinin altındakılar "yumurta yükü aparsınlar". Bu zabitə bəzilərinin lap xoşuna gəlirdi.
 
@@ -72,7 +72,7 @@ Müəllim ovqatı qarışmış halda ağzını çevirib küçə aşağı getdi.
 
 Üç gün çəkmədi, bir də gördülər, budur, maarif komissarının müavini icraiyyə komitəsinin qapısından içəri girdi. Salam-kalam elədi. Bir az məktəblərdən, məktəblilərdən xəbər aldı. Sonra başladı müəllimin təhqir olunması barəsində dəftər-kitab açmağa. İsmiyev and içdi ki: "Canım, təhqir-filan olmayıb, siz allah şişirtməyin, ona bircə kəlmə "xuliqan" deyilib, lap xuliqan olanda nə olar? Burjuaziya deyilməyib, qolçomaq deyilməyib, opportunist deyilməyib. Burada nə var axı?".
 
-Komissarın müavini hamıdan çox Gəldiyevi heyrətə salmışdı. Gəldiyev onun, o böyük qulluq sahibinin elə bir iş dalınca gəlməsinə ınana bilmirdi. Öz-özünə deyirdi: "Taxıl hazırlığı deyil, plan deyil, tədarük deyil, iclas deyil, bir dılğır müəllim üçün də komissar müavini gedərmi?.."
+Komissarın müavini hamıdan çox Gəldiyevi heyrətə salmışdı. Gəldiyev onun, o böyük qulluq sahibinin elə bir iş dalınca gəlməsinə inana bilmirdi. Öz-özünə deyirdi: "Taxıl hazırlığı deyil, plan deyil, tədarük deyil, iclas deyil, bir dılğır müəllim üçün də komissar müavini gedərmi?.."
 
 O yandan da rayon məhkəməsindən maddə gətirdilər. İskəndəri müttəhim kimi dindirdilər. İsmiyev ha zəng elədi: "Ay yoldaş məhkəmə, pustyak işdir, sürtün getsin". Prokurora papaq açdı, mümkün olmadı. Məhkəmə sədri deyirdi:
 

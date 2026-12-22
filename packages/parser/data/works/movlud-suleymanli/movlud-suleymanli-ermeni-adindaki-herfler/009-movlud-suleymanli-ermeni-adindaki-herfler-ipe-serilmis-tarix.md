@@ -375,7 +375,7 @@ Dönüb əlini yenə bizə doğru uzatdı, biz yox idik. Amma ermənilər yan-y�
 vardı, Aped danışdıqca ağlayanların sayırdı, ağlayanların sayıqca da Aped qızışıb
 
 çıxmaqdaydı ...
-Bir, deyəndə mənzərə dəyişdi, kücə, bazar,
+Bir, deyəndə mənzərə dəyişdi, küçə, bazar,
 
 dayanacaqlar seyrəlmyə başladı, azərbaycanlılar atlı - arabalı, oğullu-uşaqlı diblərə, künc-bucaqlara
 

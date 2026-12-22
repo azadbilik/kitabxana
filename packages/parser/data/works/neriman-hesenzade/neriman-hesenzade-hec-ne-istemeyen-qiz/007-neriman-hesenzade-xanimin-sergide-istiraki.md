@@ -20,4 +20,4 @@ Sonra başqa sənətkar:
 Xanım,
 Tahir və Səttar! –
 əsərləri yanaşı.
-Təbrik etdim anaşı.
+Təbrik etdim anası.

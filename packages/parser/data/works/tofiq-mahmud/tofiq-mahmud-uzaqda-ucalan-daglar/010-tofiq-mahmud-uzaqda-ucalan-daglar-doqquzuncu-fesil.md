@@ -475,7 +475,7 @@ Cəfərqulu xan onu soyuq qarşıladı, elə bil yayda, sərgiyə gələndə gö
 
 – Hazıram.
 
-Bir azdan nökərin müşayiəti ilə Bəhruz uzun dəhlizdən keçib, başdan-başa xalılarla döşənmiş geniş otağa daxil oldu. Otağın bir yanında dəmir çarpayı, bir yanında beş-altı gözlü komod, komodun yuxarı hissəsində, divarda, ətrafı naxışlı güzgü, çarpayının üstündə isə xalı, xalının üstündə Bəhruzun Haça dağ şəkli vardı. Öz əsərini belə otaqda görən Bəhruza sanki dünyanı verdilər. Bunu ona Tiflisdə Narınc deyəndə, əhəmiyyət verməmişdi, amma indi gözləri ilə görəndə tamam başqa təsir duydu, sevinib divara baxdı, olduğundan iki qat güclü və füsünkar əsər kimi göründü. Bu vaxt qulluqçu ilə birlikdə Narınc içəri girdi və düz Bəhruzun üstünə gəldi. Yenə gah kiçilən, itən, gah çıxan, böyüyən xalı ilə birlikdə qəşəng üzü işıq saçdı.
+Bir azdan nökərin müşayiəti ilə Bəhruz uzun dəhlizdən keçib, başdan-başa xalılarla döşənmiş geniş otağa daxil oldu. Otağın bir yanında dəmir çarpayı, bir yanında beş-altı gözlü komod, komodun yuxarı hissəsində, divarda, ətrafı naxışlı güzgü, çarpayının üstündə isə xalı, xalının üstündə Bəhruzun Haça dağ şəkli vardı. Öz əsərini belə otaqda görən Bəhruza sanki dünyanı verdilər. Bunu ona Tiflisdə Narınc deyəndə, əhəmiyyət verməmişdi, amma indi gözləri ilə görəndə tamam başqa təsir duydu, sevinib divara baxdı, olduğundan iki qat güclü və füsunkar əsər kimi göründü. Bu vaxt qulluqçu ilə birlikdə Narınc içəri girdi və düz Bəhruzun üstünə gəldi. Yenə gah kiçilən, itən, gah çıxan, böyüyən xalı ilə birlikdə qəşəng üzü işıq saçdı.
 
 – Bəhruz, xoş gördük, – deyə əlini uzatdı, – necəsən, Bəhruz?!
 

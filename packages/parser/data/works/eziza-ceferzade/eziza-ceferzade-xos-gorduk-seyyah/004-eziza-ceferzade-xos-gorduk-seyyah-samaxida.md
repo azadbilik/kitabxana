@@ -473,7 +473,7 @@ Sonra da Soltanbikə qızına sarıldı, onu da yanan bağrına basdı, söz tap
 
 Cavanlar həyətdən çıxdılar. Soltanbikə əyildi, aftafadan onların dalınca su çilədi: «Allah bu qaranlıq gecədə yolunuzu aydınlıq eləsin, balalarım!» — deyə pıçıldadı və cəld yerinə qayıtdı, qor dolmuş yorğanına girdi.
 
-...Rəhim qabaqda Telizər arxada gedirdilər. Öz məhəllələrindən tez aralandılar. Şəhərdən çıxıb Çaylı yoluna düşəndə Rəhim addımını yavaşıtdı; indi o qızla anaşı gedirdi:
+...Rəhim qabaqda Telizər arxada gedirdilər. Öz məhəllələrindən tez aralandılar. Şəhərdən çıxıb Çaylı yoluna düşəndə Rəhim addımını yavaşıtdı; indi o qızla yanaşı gedirdi:
 
 — Telizər, atnan getməyimizi atam məsləhət bilmədi. Yorulacaqsan.
 

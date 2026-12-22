@@ -496,7 +496,7 @@ Belə yerdə çaşmaq pis olardı, ayıb olardı, amma mən çaşmadım və nə 
 
 – Malades! – Qənbərə də elə bu cavab lazım idi. – Bunu sənə tapşırıram. Kinoya-zada qoyma. Bədən tərbiyəsində “Zinyətin tursiqi”ni geysə, mənə yazarsan... – Qənbərin dediyi – Zinyət Şəkərək qızının, o il dərs başlanandan bəri, bədən tərbiyəsit dərslərində Buzbulaq məktəbinin qızlarına geydirmək istədiyi idman paltarı idi. Bundan ötrü Zinyət Şəkərək qızı hətta bir neçə dəfə məktəbdə valideyn iclası da çağırmışdı, amma kənar adamlar bir yana, heç bizim müəllimlərin özü də o paltarı qızlarına geydirmək istəmirdilər. Buzbulaqda, hələlik, vur-tut bircə qız, cəmisi bircə dəfə o paltarda idman dərsinə gəlib, özünü “rüsvayi-cahan” eləyəndən sonra o paltarın adı “Zinyətin tursiqi” qalmışdı. Və bu yerdə Qənbər elə bil doğrudan da hirsləndi: “O paltarı geysən, gəlib başını kəsərəm!” – dedi. Sonra mənə baxıb qıza əmr elədi: – Sən yeri get!
 
-Qız getdi. Və Qənbərin kolxoz bostanından o gün çıxartdığı iki iri qovunun birini biz elə o bağcada ləzzətlə yedik. O biri qovunu Qənbər bir kolun içində otun-alafın altında yaxşı-yaxşı gizlətdi və Qənbərin – mənim həmişəlik yadımda qalan o qəribə gülümsəməyini bu yerdə mən bir də gördüm:
+Qız getdi. Və Qənbərin kolxoz bostanından o gün çıxartdığı iki iri qovunun birini biz elə o bağçada ləzzətlə yedik. O biri qovunu Qənbər bir kolun içində otun-alafın altında yaxşı-yaxşı gizlətdi və Qənbərin – mənim həmişəlik yadımda qalan o qəribə gülümsəməyini bu yerdə mən bir də gördüm:
 
 – Bilirsən də?..
 

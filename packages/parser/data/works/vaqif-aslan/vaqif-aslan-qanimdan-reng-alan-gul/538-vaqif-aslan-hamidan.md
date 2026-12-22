@@ -26,7 +26,7 @@ Hamılıq zirvəsisən.
 qohumsanmış Buş ilə.
 Bağdaddan məktub gəlib
 sənə qaranquş ilə.
-Bəsrədəki ciyin də,
+Bəsrədəki çiyin də,
 Leyləklər qanadında,
 durnalar dimdiyində
 sığallayıb çənəni

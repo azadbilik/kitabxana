@@ -33,7 +33,7 @@ Xəyal və düşüncələri bu yerə gəlib çatanda yenidən o özünü çıxı
 
 Qəmərbanu söyə-söyə pillələri çıxmağa başladı. Bir ayağı bir pillədə, biri o biri pillədə geri döndü, iki əlini də havada oynadaraq hədələdi və boğuq səslə dedi:
 
-– Bu gecə axırıncı gecədir, vessalam!
+– Bu gecə axırıncı gecədir, vəssalam!
 
 Gülnaz yerindən tərpənmədi, gözdən itincəyə qədər onun dalınca baxdı. Ani və qəti bir fikrin təsirilə bir daha geri dönməsini gözləyərək, ağ neft dolu qabı və kibriti qapıb zirzəmiyə qaçdı... Qabı kərpic döşəmənin üstünə qoydu. Artıq boğuq və rütubətli havasına, soyuq divarlarına isinişmiş olduğu, ağır və tənha dəqiqələrdə bir yuva sandığı zirzəmi ilə əbədi vidalaşar kimi dörd tərəfə göz gəzdirdi. Bu başdan o başa getdi. Küncdə nə isə ayağına ilişdi. Qaldırıb baxdı. Anasının kəfənlə əvəz olunmuş cırıq paltarları idi. Dizi üstə yerə yıxılıb, cır-cındırı qucaqladı, ağladı. Bu zaman həyətdə hənirti duydu. Səs eşitdi, deyəsən onu çağırırdılar. Tez yerindən qalxdı. Qapının dal tərəfindən cəftəsini saldı. Neft qabını tapıb, çiynindən aşağı üstünə caladı. Soyuq və yapışqan kimi bir şey bədəni aşağı süzülməyə başladı. Onun canı gizildədi. Qabı yerə atdı. Kibriti axtarmağa başladı. Uzun müddət tapa bilmədi. Üşütmə iliyinə sirayət edirdi. Əsəbi halda əlini divarların dibinə sürtdü. Nəhayət, kibriti uzunsov, balaca və nimdaş balışının yanından tapdı. Budur, bircə an qalmışdır. O, kibriti çəkəcək və qırmızı bir alov canını əbədi olaraq dözülməz təhqir və sonsuz iztirablardan qurtaracaqdı.
 

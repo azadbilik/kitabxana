@@ -149,7 +149,7 @@ Gülmirə çaşmışdı, hadisələrin gedişi tamam dönmüşdü, nə cavab ver
 
 – Yox! — dedi Gülmirə, — mən inanıram ki, bu əsər sizin deyil, Mirzə Yanarındır. Bəlkə qovluq dəyişilib. Bəlkə... siz onun əlyazmasını götürüb yerinə öz əlyazmanızı qoymusunuz?... Deyə bilmərəm. Nə isə burda qarışdırılıb, dolaşdırılıb. Orxan mənə deyirdi ki...
 
-– Mən bilirəm Orxan sizə nə deyib, Gülmirə xanım. Onu bilirəm ki, siz mənə böhtan atırsınız. Və mən sizi bax rəyiniz əsasında məhkəməyə verəcəyəm. Böhtan atdığınıza görə, namuslu, bütün ömrünü elmin inkişafına həsr eləmiş, yuzlərlə kadrlar yetişdirmiş (əlbəttə, sənin kimi kadrlarımı nəzərdə tutmuram) bir alimi ləkələməyə çalışdığınıza görə.,..
+– Mən bilirəm Orxan sizə nə deyib, Gülmirə xanım. Onu bilirəm ki, siz mənə böhtan atırsınız. Və mən sizi bax rəyiniz əsasında məhkəməyə verəcəyəm. Böhtan atdığınıza görə, namuslu, bütün ömrünü elmin inkişafına həsr eləmiş, yüzlərlə kadrlar yetişdirmiş (əlbəttə, sənin kimi kadrlarımı nəzərdə tutmuram) bir alimi ləkələməyə çalışdığınıza görə.,..
 
 Salman bu sözləri deyib imzalı rəyi götürərək otaqdan çıxdıqda hamı sükut içində donmuşdu. Təkcə Gülalı udqunub astaca söylədi:
 

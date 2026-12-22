@@ -24,4 +24,4 @@ Orta əsrlərdə isə ingilis əsgərlərində belə bir inam var idi ki, təzə
 
 Fransız kralı IV Henrix öz titullarına birini də əlavə etmişdi – “çörək kralı”.
 
-Qədim Romada çörəkbişirən ən hörmətli insanlardan biri hesab edilirdi və onun şəninə heykəllər ucaldılırdı. Çörəkbişirənlər neslinin nümayəndəsi olan Mark Verqiliya Evrisaka 2 min il bundan əvvəl qoyulan 13 metrlik abidə bu günə qədər qorunub.
+Qədim Romada çörəkbişirən ən hörmətli insanlardan biri hesab edilirdi və onun şəninə heykəllər ucaldılırdı. Çörəkbişirənlər nəslinin nümayəndəsi olan Mark Verqiliya Evrisaka 2 min il bundan əvvəl qoyulan 13 metrlik abidə bu günə qədər qorunub.

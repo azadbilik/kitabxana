@@ -73,7 +73,7 @@ Mən diqqətlə baxdım. Sizi tanıdım. Demək o, sizi deyirmiş. Bunu bilmək 
 
 Siz elə hey deyirsiniz oxuyun, oxuyun. Bu da oxumaq. Nə üçün, oxuyasan? Ali savadlı dilənçi olmaq üçünmü? Savadsızlar da dilənçi olurlar, savadlılar da. Savadsız dilənçi olmaq daha yaxşı deyilmi? Bir sözlə, oxumuram, ay müəllim, oxumuram, oxumuram».
 
-Məqsudun yuxusu qaçdı. Elə bil, bu sözləri bir məktəb şagirdi yox, dünya görmüş bir adam yazmışdı. Yox, bunu Məqsudun öz şagirdi yazmışdı. Otaqda hər şey onun başına dolandı. Müəllim özü də fərqinə varmadan yazının altından bir «pis» qiymət yazdı. Öz şagirdi bu ara sanki gəlib onun qabağında dayandı, əvvəl dəftərə, yazının altındakı qiymətə, sonra da muəllimin qan sağılmış gözünə, tutqun üzünə baxdı və dedi:
+Məqsudun yuxusu qaçdı. Elə bil, bu sözləri bir məktəb şagirdi yox, dünya görmüş bir adam yazmışdı. Yox, bunu Məqsudun öz şagirdi yazmışdı. Otaqda hər şey onun başına dolandı. Müəllim özü də fərqinə varmadan yazının altından bir «pis» qiymət yazdı. Öz şagirdi bu ara sanki gəlib onun qabağında dayandı, əvvəl dəftərə, yazının altındakı qiymətə, sonra da müəllimin qan sağılmış gözünə, tutqun üzünə baxdı və dedi:
 
 – Mənə pis qiymət verirsən, ya zəmanəyə, müəllim?!
 

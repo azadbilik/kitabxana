@@ -15,5 +15,5 @@ status: DRAFT
 Döyür pəncərəmi qışın ruzgarı
 Vaxtsız ölümmüdür üstümə gələn?
 Çəkilsin gecənin qaranlıqları...
-Ömrə son sozümü deməmişəm mən,
+Ömrə son sözümü deməmişəm mən,
 Vaxtsız ölümmüdür üstümə gələn?

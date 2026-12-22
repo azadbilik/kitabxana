@@ -15,7 +15,7 @@ Gənc xəfiyyə həddindən artıq sevinirdi. Nə üçün də sevinməsin? Bu s�
 
 Biletlər yumşaq vagona alınmışdı. Hambal, Jenya ilə gənc casusun çemodanlarını kupeyə qoydu. Orada iki nəfər başqa adam da oturmuşdu. Onlardan birisi Moskva taçirlərindən idi. O, çay əkini işləri ilə tanış olmaq üçün Çakvaya gedirdi. İkincisi də bir erməni keşişi idi. Onun oğlu Odessa şəhərində evləndiyi üçün atasını toya çağırmışdı.
 
-Jenyanın çemodanı gənc xəfiyyənin gözü qarşısında moskvalı taçirin çemodanı ilə yan-yana dururdu. Moskva taçiri öz çemodanını açdı, bir kitab çıxarıb oxumağa başladı. Gənc xəfiyyə gözünü Jenyanın çemodanından ayırmırdı, çemodanların dəyişik düşməsindən qorxurdu. O öz gələcəyini, səadətini, bütün varlığını bu çemodandan asılı görürdü. Ona görə də bir qalibiyyətə, hətta qazanılmış bir qalibiyyətə sahiblənmək üçün getdiyinə sevinirdi. Gülürdü, oxuyurdu, çürbəçür lətifələrlə Jenyanı məşğul edirdi. Jenya da gülürdü, gənc xəfiyyənin lətifələrini öz lətifələrilə qarşılayırdı.
+Jenyanın çemodanı gənc xəfiyyənin gözü qarşısında moskvalı tacirin çemodanı ilə yan-yana dururdu. Moskva taçiri öz çemodanını açdı, bir kitab çıxarıb oxumağa başladı. Gənc xəfiyyə gözünü Jenyanın çemodanından ayırmırdı, çemodanların dəyişik düşməsindən qorxurdu. O öz gələcəyini, səadətini, bütün varlığını bu çemodandan asılı görürdü. Ona görə də bir qalibiyyətə, hətta qazanılmış bir qalibiyyətə sahiblənmək üçün getdiyinə sevinirdi. Gülürdü, oxuyurdu, çürbəçür lətifələrlə Jenyanı məşğul edirdi. Jenya da gülürdü, gənc xəfiyyənin lətifələrini öz lətifələrilə qarşılayırdı.
 
 Batumiyə yaxınlaşırdılar. Rus taçiri vidalaşıb Çakva stansiyasında düşdü, keşiş Batumiyə qədər gedəcəkdi.
 
@@ -149,7 +149,7 @@ Jandarm miralayı Jenyadan soruşdu:
 
 – Çakva stansiyasında düşdü.
 
-– Taçirin Konstantin İvaniçlə əvvəldən tanışlığı var idimi?
+– Tacirin Konstantin İvaniçlə əvvəldən tanışlığı var idimi?
 
 – Bilmirəm. Ancaq onlar vagonda tanış oldular.
 

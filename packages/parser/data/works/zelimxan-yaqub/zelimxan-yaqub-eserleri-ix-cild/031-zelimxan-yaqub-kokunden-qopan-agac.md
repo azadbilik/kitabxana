@@ -323,7 +323,7 @@ Gövdəsindən, kökündən!
 O ağac Cəfəriydi,
 Qəlbini sındırdılar!
 Barlı budaqlarını
-Şaxladılar, qırdılar!
+Saxladılar, qırdılar!
 O ağac Vurğunuydu,
 Getdi əlli yaşında!
 

@@ -39,6 +39,6 @@ Candan əziz tutum səni mən, atım!
 Bəzən insan kimi düşünən atım!
 Canın poladdandır, qolların dəmir;
 Komandan orduya verəndə əmr,
-Duşmənin başını qoparıb gəmir,
+Düşmənin başını qoparıb gəmir,
 Ey aslan ürəkli, pəhləvan atım!
 Əslində mülayim, mehriban atım!

@@ -15,7 +15,7 @@ Həyatda ancaq son dəbdə bəzəkli paltarlar geymək və gəzmək arzusu ilə 
 
 Keçən ay Diləfruz qiymətli parçadan son dəbdə, ürəyinə yatan bir paltar tikdirmişdi. Həmin paltarı birinci dəfə idiki, geyinib şəhərə çıxmışdı. O, univermağa, bəzək şeyləri satılan dükanlara, komisyon mağazalara baxa-baxa gedirdi. Bu vaxt iyirmi iki-iyirmi üç yaşlarında bəzəkli bir qız tələsik ona yaxınlaşdı:
 
-—Ay bacı, sən allah, bir ayaq saxla görüm, bu nə qiyamət parçadır, sən geyinmisən... Bunu hardan gətirtmisən? Mamam canı, bilsəm ki, metrəsi lap min manatdır, yenə alaram. Nə gözəl də tikdirmisən! — Qız az qala paltarı Diləfruzun əynindən cıxarmaq istəyirdi; arvadın ha sağına, hay da soluna keçib həsrət dolu gözlərlə o onun geyiminə diqqət yetirirdi. — Dayan, dayan, bir görüm nə fasondur. Hə, daldan iki sklad, qabaqdan pliserovkalı. Yaxası da ki, mənim krepsatin paltarım kimi buracan açıq. Fiquranıza da nə yaxşı yaraşır... Ay bacı, yerini deyinən bu parçanı hardan gətirtmisən, hansı partnixaya tikdirmisən?
+—Ay bacı, sən allah, bir ayaq saxla görüm, bu nə qiyamət parçadır, sən geyinmisən... Bunu hardan gətirtmisən? Mamam canı, bilsəm ki, metrəsi lap min manatdır, yenə alaram. Nə gözəl də tikdirmisən! — Qız az qala paltarı Diləfruzun əynindən çıxarmaq istəyirdi; arvadın ha sağına, hay da soluna keçib həsrət dolu gözlərlə o onun geyiminə diqqət yetirirdi. — Dayan, dayan, bir görüm nə fasondur. Hə, daldan iki sklad, qabaqdan pliserovkalı. Yaxası da ki, mənim krepsatin paltarım kimi buracan açıq. Fiquranıza da nə yaxşı yaraşır... Ay bacı, yerini deyinən bu parçanı hardan gətirtmisən, hansı partnixaya tikdirmisən?
 
 Diləfruzu heç nə bu qədər sevindirə bilməzdi. Onun paltarı cavan bir qızın, özü də belə bir qızın xoşuna gəlmişdi.
 

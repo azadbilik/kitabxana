@@ -39,7 +39,7 @@ Diqqətli oxucu ilk informasiyanı şeirin adından alır. Məktub həm dənizin
 
 Sevgililər, çox ola bilsin, hər ikisi sahildə yaşayır. Qağayı ilə göndərilibsə, deməli, uzaqlıq və ünsiyyətin çətinliyi (və yaxud yoxluğu) var; başqa tərəfdən, məktubun çatacağına xəfif ümid də hələ var.
 
-Daha sonra mətnə “daxil olan” “Tramvayın səsinin batırdığı / Əski payız romansıtək qəmliyəm” şeirin dominant, kədərli ovqatını müəyyən etməklə yanaşı, informativ yükünü də boşaldır. Tramvay varsa, şəhər var. Şəhər varsa, çağdaş həyatın səs-küyü var, bu həyat isə romantik, mübhəm duyguları eynən tramvayın səsi kimi boğur. “Əski payız romansı” öləziməkdə olan, ya da itirilmiş sevginin nişanıdır; üstəgəl, “payız” sözünün “dövriyyəyə girməsi” həmin öləziməkliyi də artırır; hərçənd payızdırmı, deyilmi, bu, dəqiq bilinmir.
+Daha sonra mətnə “daxil olan” “Tramvayın səsinin batırdığı / Əski payız romansıtək qəmliyəm” şeirin dominant, kədərli ovqatını müəyyən etməklə yanaşı, informativ yükünü də boşaldır. Tramvay varsa, şəhər var. Şəhər varsa, çağdaş həyatın səs-küyü var, bu həyat isə romantik, mübhəm duyğuları eynən tramvayın səsi kimi boğur. “Əski payız romansı” öləziməkdə olan, ya da itirilmiş sevginin nişanıdır; üstəgəl, “payız” sözünün “dövriyyəyə girməsi” həmin öləziməkliyi də artırır; hərçənd payızdırmı, deyilmi, bu, dəqiq bilinmir.
 
 “Ovuclarım dopdolu qəm bardağı, / Kənarından aşıb-daşır, birdənəm” deyişi ovucları ilə üzünü qapayan adamı, o ovuclara, qəm bardağına dolub-daşan göz yaşlarını nişan verir.
 

@@ -24,7 +24,7 @@ Nə əcaib yoxuş, enişlər var,
 Biri molla, biri müddərris İdi,
 Fitrəten hər ikisi də pis idi.
 Leyk yoldaşlan olan əllaf
-Hemi dindar idi, hem də adəmi-saf.
+Həmi dindar idi, hem də adəmi-saf.
 O da aldandı bunlann sözünə,
 Quyu qazdt həqiqətan özüne.
 Getdilər oldular yalan şahid,
@@ -34,7 +34,7 @@ Bunlann çıxdı zahire yalanı.
 İstəyib salsın özgəsin cələye,
 Düşdülər özləri həman teleyə.
 Üzə düşdü axırda iş naçar,
-Oldular bir böyük qezaya düçar.
+Oldular bir böyük qəzaya düçar.
 Çün silistçi işi silist etdi,
 Üçü birden gurultuya getdi.
 Padloq iş çıxdı çünki meydanə,
@@ -50,13 +50,13 @@ Qalanın beysumatina möhtac.
 Dişləri tutmadı yavan qalacı,
 Çünki həm bərk idi ve həm de acı.
 Üçü də qaldı damda baxa-baxa,
-Ruzgar ile oldu əlbeyaxa.
+Ruzgar ile oldu əlbəyaxa.
 Neçe ay keçdı boyle zillət ilən,
 Zehmetü möhnətü məşeqqet ilen.
 Üçünün də ağardı saqqalı,
 Yuna döndü yazıqlann yalı.
 Biri aciz, yazıq bir adəm idi,
-Cürətİ, həm cesarəti kəm idi.
+Cürətİ, həm cəsarəti kəm idi.
 Azca qalmışdı sinəçak olsun,
 Qorxudan partlasın, həlak olsun.
 Nə qədər verdilər ona təskin,
@@ -70,17 +70,17 @@ Belke, bir növ İlən verib təxfıf,
 Bunların yerini dəyişdirsin,
 Bəzi əşxas ilə görüşdürsün.
 Yazdılar bir ərizə surətini,
-Açdılar mətlebin həqiqətini.
+Açdılar mətləbin həqiqətini.
 Şarh edib iziganə her üzünü,
 Dedİler lap sehihini, düzünü
-Ki, bı'zə tənglik eyleyib təsir,
+Ki, bı'zə tənglik eyləyib təsir,
 Çox danşhqdır, olmuşuq diigir.
 Qalanın biz yeyenmirik çörəyin,
 Görmürük qövm-qardaşın köməyin.
 Qalmışıq damda ac-susuz, heyran,
-Qoymuyurlar gelə nə bir insan,
-Bircə yorğan, bir döşək gətire,
-Laməhalə yavan çörək getirə.
+Qoymuyurlar gələ nə bir insan,
+Bircə yorğan, bir döşək gətirə,
+Laməhalə yavan çörək gətirə.
 Dəxi btzdə nə tab var, ne təvan,
 Müxtəsər, çarə qıl, amandır, aman!
 Nadziratel ərizəyə baxdı,
@@ -96,7 +96,7 @@ Halı əfsürdə, gözləri giryan,
 Yerləri çox olubdu narahət,
 Çox çekirler türmədə zəhmət.
 Qocahqdan olublar bitaqət,
-Qocaya eylemək gərək hörmət.
+Qocaya eyləmək gərək hörmət.
 Sən özün razı olmasan bu işə,
 Bir güzarın əgər bu səmtə düşe,
 Bura bir iitifat edib gəlsən,
@@ -130,7 +130,7 @@ Deyirəm gör senə nə ləzzət ilən.
 Əmilər qaldılar haman damda,
 Müntəzir həm səhər də, axşam da,
 Ta ərizə gedib qəbul olsun,
-Bəlkə, bir menfəət hüsul olsun.
+Bəlkə, bir mənfəət hüsul olsun.
 Biri bir gün dedi üzüm qaşınır,
 Çün keçibdir hənası, anlaşılır.
 Xəttİmiz yun kimi solubdu tamam,
@@ -144,16 +144,16 @@ Yoxdur əsla mümaniət də ona.
 Nə üçün boylə fürsəti itirək,
 Boş yere bu vəbalı biz götürək.
 Di gəlİn, saqqalımızı boyuyaq,
-Bİr doynuca hena və rəng qoyaq.
+Bİr doynuca həna və rəng qoyaq.
 Üçü də bu sözü qəbul etdi,
 Bir kluçnik çağırdılar, getdi
 Bazara rəng ilən həna aldı,
 Getirib isladıb suya saldı.
 Yaxdılar hər üçü de üzlərinə,
-Sürtdüler başlarma, gözlerinə.
+Sürtdüler başlarma, gözlərinə.
 Bir saatdan sora yuyub silcək
 Hamısı oldu qapqara şəvətək.
-Xınaru, rengi yaxmaq ilə həman,
+Xınaru, rəngi yaxmaq ilə həman,
 Oldular bir otuz yaşmda cəvan.
 İndi boylum eşit prokurordan,
 Mən senə nəq! edim, biryol ordan.
@@ -178,14 +178,14 @@ Rəngi qaçdı, pozuldu əhvalı.
 Əlbəəl çaşdt, lap İtirdi özün,
 Dili çəpləşdi, anlamırdı sozün.
 Fövri baxdı prokrorun üzünə,
-Çaldı birden ikielli dizinə.
+Çaldı birden ikiəlli dizinə.
 Dedi, ey vay, yaman günə düşdüm,
 O adamlar deyil ki, görmüşdüm.
 Nasıl onlar bu cür cevan oldu,
 Yoxsa ecazıdır əyan oldu.
 Görəsən ya olar çıxıb da qaçıb,
 Ya ki bu, başqa bır qəmirdir açıb.
-Men görendə üçü de yaşlı idi,
+Men görəndə üçü de yaşlı idi,
 Saqqal ağ, ağılh-başh idi.
 Yoxsa olsaydılar bu hatətdə,
 Verməz İdim riza, həqiqetde,
@@ -193,7 +193,7 @@ Gəzələr arxayın, həm asudə,
 Əməyim sərf olubdu bihudə.
 Prokuror bir cəvan idi, səffak,
 Baxçağm bunlara olub qəmnak,
-Gördü dustaqları bu halet ilen,
+Gördü dustaqları bu halət ilen,
 Qeyzə gəldi, soruşdu hiddət ilən:
 “Hanj bəs sen nişan verən qocalar?
 Görsənən, burda ayn biclİk var.
@@ -204,7 +204,7 @@ Yoxsa olmazdı bu kələk hərgiz,
 İndi söz yox bunu danarsan sən,
 Sora təkİifıni qanarsan sən.
 Yazaram, tez səni çıxartsınlar,
-İşe salstnlar, hebsə qatsınlar.
+İşe salstnlar, həbsə qatsınlar.
 Ola her nadziratelə ibrət,
 Ta aristanta qoymaya hörmət”.
 Qorxudan tİtrəyirdi zindanban,

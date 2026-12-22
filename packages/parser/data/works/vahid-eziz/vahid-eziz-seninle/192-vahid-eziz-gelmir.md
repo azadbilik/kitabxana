@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Dərdindən öldüyüm gülüzlü sonam
 ay keçir, il keçir – imana gəlmir,
-fıkrimi çəkməkdən saralır anam,
+fikrimi çəkməkdən saralır anam,
 bəxtəvər ömrümə gümanı gəlmir.
 
 Sevməsəm, bu eldən çıxıb gedərdim,

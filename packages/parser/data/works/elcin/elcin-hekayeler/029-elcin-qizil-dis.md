@@ -391,7 +391,7 @@ Yəqin ki, o ulduzlar dünyasının içi indi burdan göründüyü kimi gözəl 
 
 Əliqulunun bütün həyatında – evlənənə qədər də, evlənəndən sonra da, ancaq bir qadın olmuşdu, o da arvadı idi və arvadı indi belinə yuyulmaqdan adda-budda süzülmüş ağ mələfə salıb və böyrü üstə nazik döşəyin üstündə uzanıb o on altı qızıl dişli karonka macərasından xəbərsiz yavaşdan xoruldaya-xoruldaya yatmışdı və hərgah, doğrudan da, bir möcüzə baş versəydi, yəni, o əcaib-qəraib məxluqlar Əliqulunu götürüb özləriylə o ulduzlar dünyasına aparsaydı, bəs, bu yazıq arvadın işi necə olacaqdı?
 
-Onda bu yazıq arvadın gedib məsçidin qapısında oturub dilənçilik eləməkdən savayı bir çarəsi qalmayacaqdı.
+Onda bu yazıq arvadın gedib məscidin qapısında oturub dilənçilik eləməkdən savayı bir çarəsi qalmayacaqdı.
 
 Yox, lazım deyildi o ulduzlar dünyası, bu gözəl arzunu ürəyindən çıxarıb atmaq nə qədər kədərli bir şeydisə də, belə olmalı idi, çünki kimin alnında yazılmışdısa, o da o ulduzlar dünyasında yaşayırdı, Əliqulunun isə alnında yazılmışdı ki, bu Yer kürəsində yaşasın, burda ölüb, burda da izi-sorağı itsin, Yer kürəsinin torpağında çürüyüb qalıqları milyon-milyon insanın qalıqlarına qarışsın.
 

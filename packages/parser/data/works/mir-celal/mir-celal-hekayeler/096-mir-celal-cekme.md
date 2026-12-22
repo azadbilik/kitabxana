@@ -48,7 +48,7 @@ Mirzə Xəyal o saat hiss etdi ki, bəy ciddiləşmiş, əmələ gələn vəziyy
 
 Mirzə Xəyalın işarəsi İsrafil bəyi də işdən ayırdı. O da əlini belinə qoyub düzəldi, bir müddət dinməz-söyləməz yoldaşının üzünə baxdı. Mirzə Xəyal sözsüz də bəyi fikrindən agah etdiyi üçün, özündən razı bir halda dedi:
 
-– Sən demişkən, bura heç! Axı orada bizi tanıyırlar. Beş kişinin bıri idik. Eşidəndə ki, İsrafil bəy gəlir", - dost da, düşmən də tamaşaya duracaq. Səni, məni belə görsələr, deyərlər: "Bunlar haranın bambılısıdır." Xəspuşdu, nədi... Bu barədə nazir ilə danışdınmı? Heç olmasa, əl borcu ilə bizi bir az abıra mindirsinlər?
+– Sən demişkən, bura heç! Axı orada bizi tanıyırlar. Beş kişinin biri idik. Eşidəndə ki, İsrafil bəy gəlir", - dost da, düşmən də tamaşaya duracaq. Səni, məni belə görsələr, deyərlər: "Bunlar haranın bambılısıdır." Xəspuşdu, nədi... Bu barədə nazir ilə danışdınmı? Heç olmasa, əl borcu ilə bizi bir az abıra mindirsinlər?
 
 İsrafil bəy duruxdu. Mirzə Xəyal öz qiyafəsi ilə onun qarşısında danışan bir mənzərə kimi dayandı. Kişinin əynində bir boz pencək var idi ki, Berlin Amerikankalarının hamısını ziyarət etmişdi. Yaxası bir kilometrlik məsafədən gümüş kimi işım-işım işıldayırdı. Şalvarının ağzı kəsilə-kəsilə baldıracan yüksəlmiş, yanakı əyilən və nə rəngdə meşindən tikildiyi seçilməyən tufliləri quruyub dabanının altınacan yığışmışdı. Həm aşağıdan və həm yuxarıdan zağarası getmiş qəhvəyi buxara papağı elə bil büzüşüb kəlləyə qalxmışdı. Bu papağı görəndə İsrafil bəy özünü gülümsəməkdən saxlaya bilmədi:
 

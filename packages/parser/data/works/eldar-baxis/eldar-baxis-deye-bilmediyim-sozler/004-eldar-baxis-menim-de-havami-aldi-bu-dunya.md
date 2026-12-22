@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Mənim də havamı aldı bu dünya,
 Görməli işləri görə bilmədim,
-Yığıb, topalayıb sevinçi mərdə,
+Yığıb, topalayıb sevinci mərdə,
 Qədəri namərdə verə bilmədim.
 
 Bəslədiyim arzu gözümdə qaldı,

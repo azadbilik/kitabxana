@@ -11,7 +11,7 @@ order: 75
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24965&pno=113'
 status: DRAFT
 ---
-“Ya qismət, kömeyim ol!” deyə-deyə
+“Ya qismət, köməyim ol!” deyə-deyə
 Qırğı sərçə gəzir, şir ət axtarır.
 Gizli tələ qurur ölkə ölkəyə
 Dövlət ovlamağa dövlət axtarır.
@@ -36,7 +36,7 @@ Yaşamaq kamalı kəm olan insan.
 Nəfsini yemləyib doyura bilmir,
 Özü qara yerə yem olan insan.
 
-“Ya qismət, kömeyim ol!” deyə-deyə
+“Ya qismət, köməyim ol!” deyə-deyə
 Qırğı sərçə gəzir, şir ət axtarır.
 Gizli tələ qurur ölkə ölkəyə
 Dövlət ovlamağa dövlət axtarır.

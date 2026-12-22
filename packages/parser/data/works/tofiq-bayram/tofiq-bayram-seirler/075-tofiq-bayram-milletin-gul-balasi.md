@@ -56,7 +56,7 @@ Nə quyusan, nə də kənkan.
 Bir tükün də tərpənməyir,
 Dağılsa da yüz Mərdəkan.
 Ye kababı, həzm et, gəyir,
-Gül suyu iç bir stekan,
+Gül suyu iç bir stəkan,
 Millətimin gül balası!
 
 Alimlər var, sındırar baş,

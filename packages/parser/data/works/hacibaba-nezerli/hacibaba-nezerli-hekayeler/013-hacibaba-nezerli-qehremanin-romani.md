@@ -167,13 +167,13 @@ Bir dəqiqə sonra onun vücudu qucağımda ağırlaşmışdı. Sironka ölmüş
 
 O ölmüşdü...
 
-Qəhrəmanın gözləri yaşla dolmuş, səsində dərin bir ələm və təəssüf görünürdü. Masa başındakı yoldaşların nəzərləri bir-birinə keçir və hamısında eyni kədər və ələm muşahidə olunurdu.
+Qəhrəmanın gözləri yaşla dolmuş, səsində dərin bir ələm və təəssüf görünürdü. Masa başındakı yoldaşların nəzərləri bir-birinə keçir və hamısında eyni kədər və ələm müşahidə olunurdu.
 
 Qəhrəman yenidən başladı:
 
 – Roman hələ bitmədi... Arxasını dinləyiniz... Vuruşma əvvəlki şiddətlə davam edirdi. Birdən-birə üçüncü otaqda bir partıltı eşitdim. Bu səs bir-iki dəfə təkrar olundu. Şübhələndim, orada evin damına çıxan bir nərdivan vardı. Evin damından qonşu damına keçmək və oradan da küçəyə çıxmaq mümkün idi. Odur ki, mən əvvəlcə düşünüb dama açılan qapını böyük bir qıfıl ilə bağlamışdım. Gurultunu eşitdikdə dərhal üçüncü otağa keçdim. Nəzərimi bir şey cəlb etdi. Nərdivanın üst pilləsində qara li-
 
-baslı bir kişi dam qapısının qıfılını sındırmaqla məşğul idi. O, mənim daxil olduğumu bilməyir, daha doğrusu gurultunun şiddətindən ayaqlarımın səsini duymayırdı. Mən bir dəqiqə kimi gözlədim. O, qıfılı əlindəki uzunca dəmirlə qırdı və qapını qaldırdı. Mən bu halda tüfəngi ona doğru çevirdim:
+başlı bir kişi dam qapısının qıfılını sındırmaqla məşğul idi. O, mənim daxil olduğumu bilməyir, daha doğrusu gurultunun şiddətindən ayaqlarımın səsini duymayırdı. Mən bir dəqiqə kimi gözlədim. O, qıfılı əlindəki uzunca dəmirlə qırdı və qapını qaldırdı. Mən bu halda tüfəngi ona doğru çevirdim:
 
 – Dur, kimsən? — deyə bağırdım.
 

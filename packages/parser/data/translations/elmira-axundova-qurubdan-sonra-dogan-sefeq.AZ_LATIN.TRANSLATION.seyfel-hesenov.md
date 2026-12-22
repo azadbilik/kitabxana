@@ -38,7 +38,7 @@ Hökumət iflic vəziyyətinə düşmüşdü, parlamentdə isə sanki prezidenti
 
 Təcili olaraq yeni parlamentə seçkiləri elan etmək lazım idi. O, parlamentə elə adamları çağıracaqdı ki, həmin adamlar həqiqətən də Azərbaycanın rifahı naminə işləmək istəyəcək və işləyəcək, partiyadaxili çəkişmələrlə və özünüreklamla məşğul olmayacaqlar. Bu partiyalar və partiyacıqlar da o qədərdir ki, heç saymaqla qurtarmır. On beş-iyirmi nəfər qohum-əqrəbanı, dost tanışını, həmyerlilərini yığıb, özünü lider elan etdin – partiya artıq hazırdır... Həqiqətən də azad və demokratik seçkilər lazımdır. Qoy vicdanlı mübarizədə xalqın öz taleyini etibar etdiyi adamlar qalib gəlsinlər.
 
-Fikir və şubhələr Elçibəyi əldən salmışdı. Artıq bir neçə gecə idi ki, yuxusu ərşə çəkilmişdi. Hər dəfə o, payız seçkilərinin keçirilməsi haqqında fərman hazırlamaq üçün əlini ağ kağıza uzatmaq istəyəndə yeni tənqid dalğasını gözünün qabağına gətirir və tərəddüd edirdi.
+Fikir və şübhələr Elçibəyi əldən salmışdı. Artıq bir neçə gecə idi ki, yuxusu ərşə çəkilmişdi. Hər dəfə o, payız seçkilərinin keçirilməsi haqqında fərman hazırlamaq üçün əlini ağ kağıza uzatmaq istəyəndə yeni tənqid dalğasını gözünün qabağına gətirir və tərəddüd edirdi.
 
 O bilirdi ki, bu qərar Mütəllibovun vaxtında seçilmiş, amma öz deputat imtiyazlarını və hüquqlarını, o cümlədən də ən vacib
 

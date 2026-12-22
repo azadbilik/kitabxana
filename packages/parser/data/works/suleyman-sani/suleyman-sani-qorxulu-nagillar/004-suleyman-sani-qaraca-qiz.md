@@ -241,7 +241,7 @@ Bu sözlər Pəricahan xanıma əsla tə’sir etmədi.
 
 – Sən mənə söz vermişdin ki, tərbiyə məsələsinə qarışmayacaqsan. İndi nə üçün sözünə davam etmirsən? Bu qız buradan gedəsidir, artıq söz lazım deyil.
 
-– Xeyr, bu qız burada qalasıdır, — deyə Hüseynqulu səsini uçaltdı.
+– Xeyr, bu qız burada qalasıdır, — deyə Hüseynqulu səsini ucaltdı.
 
 – Sənə deyirəm, bu qız bu saat buradan gedəsidir. Yoxsa, mən burada qalmaram, — deyə Pəricahan xanım qəzəbləndi.
 
@@ -309,7 +309,7 @@ Qaraca qız paltarını geyib dedi:
 
 – Budur, daxmamızın yanından su axır, get orada yu.
 
-Qaraca qız üzünü yumağa getdi. Piri kişi də sufrəni salıb pendir, çörək və yağ qoydu, sonra çaydandan iki fincan çay töküb sufrəyə qoydu. Bu vaxt Qaraca qız üzünü yuyub içəri girdi.
+Qaraca qız üzünü yumağa getdi. Piri kişi də süfrəni salıb pendir, çörək və yağ qoydu, sonra çaydandan iki fincan çay töküb sufrəyə qoydu. Bu vaxt Qaraca qız üzünü yuyub içəri girdi.
 
 – Al, qızım, üzünü sil, otur çay içək.
 
@@ -371,7 +371,7 @@ Qaraca qız armudları dərib, pişiyi qucağına alaraq yerə düşdü. Qara k�
 
 – Yox, qızım, getsən Pəricahan xanıma xoş gəlməz, elə bilər ki, onun əmrindən çıxırıq.
 
-Qaraca qız Piri kişini bağın qapısına kimi ötürüb öz xal-xal pişiyini qucağına aldı, bağı gəzməyə başladı. Çəpərin qırağı ilə gedərkən, Qaraca qız gördü ki, Ağça xanım da müərrəbbiyəsi ilə skamyanın üstündə oturub kitab oxuyur. Görünürdü ki, Ağça xanım kitabı fikirlə oxumur və oxuduğunu da sevmirdi. Bu halda bir gözəl kəpənək gəlib Ağça xanım oturduğu skamyanın üstünə qondu. Ağça xanım gizlinçə kəpənəyi tutmaq istədisə də lakin tuta bilmədi. Bunu müərrəbbiyə görüb çox acığı tutdu və hirsli Ağça xanımın əlindən tutub evə apardı.
+Qaraca qız Piri kişini bağın qapısına kimi ötürüb öz xal-xal pişiyini qucağına aldı, bağı gəzməyə başladı. Çəpərin qırağı ilə gedərkən, Qaraca qız gördü ki, Ağça xanım da müərrəbbiyəsi ilə skamyanın üstündə oturub kitab oxuyur. Görünürdü ki, Ağça xanım kitabı fikirlə oxumur və oxuduğunu da sevmirdi. Bu halda bir gözəl kəpənək gəlib Ağça xanım oturduğu skamyanın üstünə qondu. Ağça xanım gizlincə kəpənəyi tutmaq istədisə də lakin tuta bilmədi. Bunu müərrəbbiyə görüb çox acığı tutdu və hirsli Ağça xanımın əlindən tutub evə apardı.
 
 Qaraca qız bir müddət dayandı ki, görsün Ağça xanım yenə bağçaya çıxacaqmı. Bir azdan sonra müərrəbbiyə yalnızca gəlib skamyanın üstündə əyləşdi və kitab oxumağa məşğul oldu. Qaraca qız duydu ki, o, Ağça xanımı evə salıb dustaq etdi. Bu işdən rəhmdil Qaraca qızın nə qədər Ağça xanıma ürəyi yanıb yazığı gəldisə, bir o qədər də müərrəbbiyəyə düşmənçiliyi artdı.
 
@@ -411,7 +411,7 @@ Qaraca qız xallı pişiyi ona göstərib dedi:
 
 – Gör çəpərdən keçə bilərsənmi?
 
-– Yaxşı, görüm keçə bilərəmmi, – deyə Qaraca qız ağacdan düşüb çəpərdən keçməyə yol axtarmağa başladı. Gəzərkən çəpərin altından su arxının yolunu gördü, bu dəşikdən Qaraca qız xeyli çətinliklə evin dal həyətinə çıxdı. Sonra gizlinçə gəlib pəncərənin qabağına çıxdı. Ağça xanım sevinə-sevinə dedi:
+– Yaxşı, görüm keçə bilərəmmi, – deyə Qaraca qız ağacdan düşüb çəpərdən keçməyə yol axtarmağa başladı. Gəzərkən çəpərin altından su arxının yolunu gördü, bu dəşikdən Qaraca qız xeyli çətinliklə evin dal həyətinə çıxdı. Sonra gizlincə gəlib pəncərənin qabağına çıxdı. Ağça xanım sevinə-sevinə dedi:
 
 – Haradan keçdin?
 
@@ -681,7 +681,7 @@ Qaraca qız babasından qarışqa toyu eşitcək, əllərini bir-birinə vurub �
 
 Piri babanın bu fikri Qaraca qıza xoş gəldi. O, qaçarağ komaya gedib, qavalını gətirdi. Çalıb, oynamağa başladı. Piri kişi bu işdən şad oldu.
 
-Bu vaxt Ağça xanım müərrəbbiyəsilə bağçada oturmuşdu. Mariya İvanovna kitab oxuyurdu. Ağça xanım da evçik tikirdi. Çiçəkləri dərib onu bəzəyirdi. Bu zaman onun qulağına Qaraca qızın nəğməsinin səsi gəldi. Onu görmək üçün çəpərin qırağına gəldi. Ağça xanım, Qaraca qızın çəpərin yanında oxuduğu mahnını dinləyərkən, qıvrılıb özünü günəşə verən zəhərli bir ilan atılıb Ağça xanımın çılpaq qolundan sançdı. Ağça xanım qışqırıb özünü müərrəbbiyəsinin üstünə atdı. Bunun qışqırığına anası və xidmətçilər töküldülər. Mariya İvanovna özünü itirib, Ağça xanımı bağçada tək qoyub evə su gətirməyə qaçdı. Ağça xanım da qışqıra-qışqıra onun dalınca yüyürməyə başladı.
+Bu vaxt Ağça xanım müərrəbbiyəsilə bağçada oturmuşdu. Mariya İvanovna kitab oxuyurdu. Ağça xanım da evçik tikirdi. Çiçəkləri dərib onu bəzəyirdi. Bu zaman onun qulağına Qaraca qızın nəğməsinin səsi gəldi. Onu görmək üçün çəpərin qırağına gəldi. Ağça xanım, Qaraca qızın çəpərin yanında oxuduğu mahnını dinləyərkən, qıvrılıb özünü günəşə verən zəhərli bir ilan atılıb Ağça xanımın çılpaq qolundan sancdı. Ağça xanım qışqırıb özünü müərrəbbiyəsinin üstünə atdı. Bunun qışqırığına anası və xidmətçilər töküldülər. Mariya İvanovna özünü itirib, Ağça xanımı bağçada tək qoyub evə su gətirməyə qaçdı. Ağça xanım da qışqıra-qışqıra onun dalınca yüyürməyə başladı.
 
 – Qızım, qavalını çalma, görək o ağalıqdan gələn səs nədir, – deyə Piri baba Qaraca qızı dayandırdı.
 

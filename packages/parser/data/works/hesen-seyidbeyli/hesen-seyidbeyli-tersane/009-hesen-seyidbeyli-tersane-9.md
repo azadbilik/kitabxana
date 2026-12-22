@@ -709,7 +709,7 @@ Yenə də hamı güldü. Bayaqdan, bütün müsahibə vaxtı susan gənc müxbir
 
 Ələskər, Həbibullanın yanında bu məsələyə toxunmaq istəmirdi. Lakin bir halda ki, ona sual vermişdilər, hökmən cavab verməli idi.
 
-– Həqiqi yazıçının dünya görüşü, fəlsəfi düşünçələri, incə, dərin müşahidələri, böyük həyat təcrübəsi, insanlara demək istədiyi həqiqəti çatdırmaq üçün zəngin, həm də yalnız özünəməxsus söz xəzinəsindən əlavə öz sehrli aləmi var. Həqiqi yazıçı məni sehrləndirir, inandırır, çox vaxt məni də öz qəhrəmanı eləyir... — Ələskər dayandı və bir qədər çətinliklə davam etdi. — O biriləri... o biriləri də zəhmətkeşdirlər, həyatı öyrənirlər, çox gəzirlər, görüb-götürürlər, oxuyurlar, geniş informasiya yığırlar. Camaata deməyə müəyyən sözləri də var. Ancaq... sehr yoxdur. Sehrli dünyaları yoxdur... Onların əsərlərində hər şey — həyat da, hadisələr də, faktın şəkli, fotosu kimi təsvir təsiri bağışlayır.
+– Həqiqi yazıçının dünya görüşü, fəlsəfi düşüncələri, incə, dərin müşahidələri, böyük həyat təcrübəsi, insanlara demək istədiyi həqiqəti çatdırmaq üçün zəngin, həm də yalnız özünəməxsus söz xəzinəsindən əlavə öz sehrli aləmi var. Həqiqi yazıçı məni sehrləndirir, inandırır, çox vaxt məni də öz qəhrəmanı eləyir... — Ələskər dayandı və bir qədər çətinliklə davam etdi. — O biriləri... o biriləri də zəhmətkeşdirlər, həyatı öyrənirlər, çox gəzirlər, görüb-götürürlər, oxuyurlar, geniş informasiya yığırlar. Camaata deməyə müəyyən sözləri də var. Ancaq... sehr yoxdur. Sehrli dünyaları yoxdur... Onların əsərlərində hər şey — həyat da, hadisələr də, faktın şəkli, fotosu kimi təsvir təsiri bağışlayır.
 
 – İnsanlarda harmonik inkişaf haqqında nə deyə bilərsiz?
 

@@ -81,7 +81,7 @@ Biz Azərbaycanın mövsüm və mərasim nəğmələrini, toy və yas adətləri
 
 60-cı illərdən etibarən bizdə bir dəfə də olsun əməlli-başlı «Ədəbiyyat nəzəriyyəsi» kitabı, yaxud dərsliyi çap olunmayıb. Ona görə çap olunmayıb ki, hazırlanmayıb. Unudulmaz professorlar Cəfər Xəndanın, Mikayıl Rəfilinin 50-ci illərdə yaranan «Ədəbiyyat nəzəriyyələri» isə bir sıra məziyyətlərinə baxmayaraq, illər keçdiyi və dövr dəyişdiyi üçün artıq köhnəliblər. Bu, Şərq poetikası məsələlərinə münasibətdə daha aydın nəzərə çarpmaqdadır. Azərbayçan ədəbiyyatının tarixi poetikasını öyrənmək, onun janrlar nəzəriyyəsini işləyib hazırlamaq filoloq-alimlərimizin qarşısında dayanan birinci dərəcəli vəzifələrdən olmalıdır. Lüğət üzərində iş prosesində biz klassik Azərbaycan ədəbiyyatının poetikasının, sənətkarlıq xüsusiyyətlərinin, janrlarının indiyə qədər öyrənilməməsinin nə kimi çətinliklər doğurduğunun dönə-dönə şahidi olduq. Əlbəttə, biz bu lüğətlə həmin boşluğu doldurmaq iddiasında deyilik, lakin o, həmin istiqamətdə yeni tədqiqatların yaranmasına təkan versə, çəkdiyimiz əziyyətin hədər getmədiyini düşünərdik.
 
-Lüğətin yazılıb hazırlanması prosesində Azərbaycan folkloru nümunələrindən, aşıqların yaradıcılığından, klassik şair, yazıçı və dramaturqlarımızın əsərlərindən illüstrativ material kimi geniş istifadə edilmişdir. Hər bir folklor, yaxud klassik poeziya termini, anlayışı haqqında konkret misallar gətirilmiş və bununla da təsəvvürün əyaniləşdirilməsinə imkan yaradılmışdır. Biz bədii ədəbiyyata, xüsusən, klassik poeziyaya və folklora dair tədqiqatlardan, o cümlədən, görkəmli alimimiz Əziz Mirəhmədovun indiyə qədər dörd nəşri çıxmış «Ədəbiyyatşünaslıq terminləri lüğətindən» imkan daxilində istifadə etmişik. Lakin, adından da göründüyü kimi, biz geniş mənada ədəbiyyatşünaslıq terminləri lüğəti yox, yalnız Azərbaycan bədii fikrinin müraçiət etdiyi anlayış və istilahların lüğətini yazıb hazırlamağı qarşımıza məqsəd qoymuşuq.
+Lüğətin yazılıb hazırlanması prosesində Azərbaycan folkloru nümunələrindən, aşıqların yaradıcılığından, klassik şair, yazıçı və dramaturqlarımızın əsərlərindən illüstrativ material kimi geniş istifadə edilmişdir. Hər bir folklor, yaxud klassik poeziya termini, anlayışı haqqında konkret misallar gətirilmiş və bununla da təsəvvürün əyaniləşdirilməsinə imkan yaradılmışdır. Biz bədii ədəbiyyata, xüsusən, klassik poeziyaya və folklora dair tədqiqatlardan, o cümlədən, görkəmli alimimiz Əziz Mirəhmədovun indiyə qədər dörd nəşri çıxmış «Ədəbiyyatşünaslıq terminləri lüğətindən» imkan daxilində istifadə etmişik. Lakin, adından da göründüyü kimi, biz geniş mənada ədəbiyyatşünaslıq terminləri lüğəti yox, yalnız Azərbaycan bədii fikrinin müraciət etdiyi anlayış və istilahların lüğətini yazıb hazırlamağı qarşımıza məqsəd qoymuşuq.
 
 Qoy bu vəzifənin öhdəsindən nə dərəcədə gəldiyimizi oxucular və mütəxəssislər desinlər.
 
@@ -483,7 +483,7 @@ olur. Lakin bir sıra hallarda dörd misralıq sabitləşmiş
 
 bayatının
 
-formasının pozulması hallarına təsadüf olunur. İraqda yaşayan azərbaycanlılar arasında geniş yayılmış – Kərkük xoryatlarında altı misradan ibarət bəndlərə də təsaduf edilir:
+formasının pozulması hallarına təsadüf olunur. İraqda yaşayan azərbaycanlılar arasında geniş yayılmış – Kərkük xoryatlarında altı misradan ibarət bəndlərə də təsadüf edilir:
 
 Əlbəttə, burada bir iki variantda deyilməsi fikrinin həqiqiliyi ilə də razılaşmaq lazımdır. əsas özəyinə əlavə olunan misralar ondakı fikri, hissi daha da qüvvətləndirməyə xidmət edir.
 
@@ -1851,7 +1851,7 @@ tapmışdır. Məsələn, ərəb əlifbasının bütün hərflərindən Ələsg�
 
 istifadə yolu ilə yazılmış bir əlif-lamı var:
 
-İbtidaı «əlif» – Allah,
+İbtidai «əlif» – Allah,
 
 «Bey» – birliyə dəlalətdi.
 
@@ -2037,7 +2037,7 @@ Beşi qoz yüklü boz eşşək.
 
 Yanıltmaclar yazılı ədəbiyyata da nüfuz etmişdir. Xüsusən, müasir Azərbaycan uşaq ədəbiyyatında bu janrın poetik-linqvistik xüsusiyyətlərindən və imkanlarından müvəffəqiyyətlə istifadə olunur:
 
-KOMEDİYA – XIX əsrin ortalarından başlayaraq Azərbaycan dramaturgiyasında geniş yayılmış janr. ictimai həyatda və insan mənəviyyatında təsadüf edilən naqislikləri, eybəcərlikləri açıb göstərir və onlara gülür. Komik gülüşdə həm yumor, həm satira ünsürləri olur. Komediyanın lirik komediya, tragikomediya kimi janr müxtəlifliklərinə də təsadüf olunur. İlk dəfə qədim Yunanıstanda meydana çıxan komediya zaman keçdikçə bütün dünya xalqlarının ədəbiyyatında özünə vətəndaşlıq hüququ qazanmışdır. Təsadüfi deyildir ki, Azərbaycan dramaturgiyası da tarix meydanına ilə ayaq açmışdır. komediyaları bu janrın klassik nümunələri kimi Azərbaycan komediyasının sonrakı inkişafına mühüm təsir göstərmişdir.
+KOMEDİYA – XIX əsrin ortalarından başlayaraq Azərbaycan dramaturgiyasında geniş yayılmış janr. ictimai həyatda və insan mənəviyyatında təsadüf edilən naqislikləri, eybəcərlikləri açıb göstərir və onlara gülür. Komik gülüşdə həm yumor, həm satira ünsürləri olur. Komediyanın lirik komediya, tragikomediya kimi janr müxtəlifliklərinə də təsadüf olunur. İlk dəfə qədim Yunanıstanda meydana çıxan komediya zaman keçdikcə bütün dünya xalqlarının ədəbiyyatında özünə vətəndaşlıq hüququ qazanmışdır. Təsadüfi deyildir ki, Azərbaycan dramaturgiyası da tarix meydanına ilə ayaq açmışdır. komediyaları bu janrın klassik nümunələri kimi Azərbaycan komediyasının sonrakı inkişafına mühüm təsir göstərmişdir.
 
 N. Vəzirovun, Ə. Haqverdiyevin, C. Məmmədquluzadənin, N. Nərimanovun,
 
@@ -3257,7 +3257,7 @@ Nadə Əliyyən, Əliyyən, ya Əli.
 
 Növhəni poetik janr səviyyəsinə qaldıran, onun klassik nümunələrini yaradan Kərbəla hadisələri ilə bağlı növhələrin-Racinin
 
-dən birinin başlanğıc bəndlərini də burada numunə gətiririk:
+dən birinin başlanğıc bəndlərini də burada nümunə gətiririk:
 
 Belə əhd eyləmişəm, ay bacı, cananım ilən,
 
@@ -3497,7 +3497,7 @@ rəcəzi
 
 Məndən salam olsun əcəm oğluna,
 
-ROMAN – epik janrın iri şəkillərindən biri. XX əsrin əvvəllərindən başlayaraq Azərbaycan yazıçıları da roman janrına müraciət edirlər. Bəzi tədqiqatçılar Nizaminin poemalarını mənzum adlandırırlar. O cümlədən, «Aldanmış Kəvakib» povestini hesab edənlər var. Bizim fikrimizcə, bir janr kimi Azərbaycan ədəbiyyatında yalnız əsrimizin əvvəllərində vətəndaşlıq huququ qazanmış, tam dəyərli Azərbaycan isə, əsasən, XX yüzilliyin 20-ci illərindən sonra
+ROMAN – epik janrın iri şəkillərindən biri. XX əsrin əvvəllərindən başlayaraq Azərbaycan yazıçıları da roman janrına müraciət edirlər. Bəzi tədqiqatçılar Nizaminin poemalarını mənzum adlandırırlar. O cümlədən, «Aldanmış Kəvakib» povestini hesab edənlər var. Bizim fikrimizcə, bir janr kimi Azərbaycan ədəbiyyatında yalnız əsrimizin əvvəllərində vətəndaşlıq hüququ qazanmış, tam dəyərli Azərbaycan isə, əsasən, XX yüzilliyin 20-ci illərindən sonra
 
 romanları
 
@@ -4411,7 +4411,7 @@ baycan ədəbiyyatında janrının ilk nümunəsi
 
 faciə N.B.Vəzirovun «Müsibəti-Fəxrəddin» əsəridir
 
-(bəzi tədqiqatçılar N.Nərimanovun «Nadanlıq» dramını da façiə hesab edirlər, lakin bizim fikrimizcə bu əsərdə konkret fəci kolliziya olmadığından həmin fikrin
+(bəzi tədqiqatçılar N.Nərimanovun «Nadanlıq» dramını da faciə hesab edirlər, lakin bizim fikrimizcə bu əsərdə konkret fəci kolliziya olmadığından həmin fikrin
 
 Bir neçə nümunə istisna üzərində israr etməyə ehtiyac yoxdur).
 
@@ -4533,7 +4533,7 @@ Hekayədə
 
 ən yaxşı nümunələri XX əsrin əvvəllərində meydana çıxmışdır.
 
-HECA – Azərbaycan aqış şerinin və xəlqi poeziyanın əsas vəzni. Sait səslərin və təqtillərin hər misradakı bərabərliyi prinsipi üzrə qurulmuş vəzninə aşıq yaradıçılığında bəzən barmaqhesabı da deyirlər. Heca vəzni müasir Azərbaycan şairlərinin yaradıcılığında bir sıra dəyişikliklərə uğramışdır.
+HECA – Azərbaycan aqış şerinin və xəlqi poeziyanın əsas vəzni. Sait səslərin və təqtillərin hər misradakı bərabərliyi prinsipi üzrə qurulmuş vəzninə aşıq yaradıcılığında bəzən barmaqhesabı da deyirlər. Heca vəzni müasir Azərbaycan şairlərinin yaradıcılığında bir sıra dəyişikliklərə uğramışdır.
 
 HƏBSİYYƏ – orta əsrlər Şərq, eləcə də Azərbaycan poeziyasında geniş yayılmış janr. Həbs, zindan həyatı ilə bağlı şəkildə meydana çıxırdı. müəyyən mənada həm də azadlıqlarını hökmdar qulluğuna girdikləri gündən itirmiş saray şairlərinin yaradıcılıqlarının təbii və məntiqi janrı hesab etmək lazımdır. Klassik Azərbaycan poeziyasında
 

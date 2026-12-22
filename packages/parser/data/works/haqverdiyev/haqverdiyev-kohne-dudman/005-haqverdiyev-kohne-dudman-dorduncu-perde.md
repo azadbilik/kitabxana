@@ -136,7 +136,7 @@ Bədələm.
 
 **Pərvizxan**. Sən nə ixtiyarla öz xanının üstünə gəlirsən?
 
-**Bədəl**. Nə ixtiyarla? Bu ixtiyarla! (Güllə ilə vurur. Xan yıxılır.) Daha ürəyimdə dərdim qalmadı. Axırıncı hayıfı aldım. (Ayağını qoyur xanın bədəninin üstünə). Rəşid, yavuğa gəl. Mən bu xanın nəşinin üstündə sənə bir xələt vəd eləmişdim. Bu peşkəs mənim bacımdır ki, burada sənə verirəm.
+**Bədəl**. Nə ixtiyarla? Bu ixtiyarla! (Güllə ilə vurur. Xan yıxılır.) Daha ürəyimdə dərdim qalmadı. Axırıncı hayıfı aldım. (Ayağını qoyur xanın bədəninin üstünə). Rəşid, yavuğa gəl. Mən bu xanın nəşinin üstündə sənə bir xələt vəd eləmişdim. Bu peşkəş mənim bacımdır ki, burada sənə verirəm.
 
 Rə şid. Çox gözəl, bu mənim ürəyimdən keçən peşkəşdir. Gəl qardaş, bu fəthdən sonra bir şirin öpüşək.
 

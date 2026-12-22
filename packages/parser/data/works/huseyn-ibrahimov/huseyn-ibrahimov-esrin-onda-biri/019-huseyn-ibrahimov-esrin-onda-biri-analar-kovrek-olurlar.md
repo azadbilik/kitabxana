@@ -39,7 +39,7 @@ Cəmil səhvini düzəltməyə çalışdı:
 
 – Bilir ki, sən qoyun qatığını çox istəyirsən. Çox gətirməyib, bircə səricdi. Bir az da sac lavaşıdı... Bilir ki, sən təzə buğdanın lavaşını daha çox xoşlayırsan. Nübardı...
 
-– Deyirəm axı, otaq doldu ətirnən, mənim basımın əllərinin ətri də üstəlik.
+– Deyirəm axı, otaq doldu ətirnən, mənim başımın əllərinin ətri də üstəlik.
 
 Əcəminin nəzərləri birdən ona maddım-maddım baxan Zəhranın sifətində ilişib qaldı...
 

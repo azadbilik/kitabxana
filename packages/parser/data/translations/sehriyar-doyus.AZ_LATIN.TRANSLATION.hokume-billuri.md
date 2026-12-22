@@ -37,7 +37,7 @@ Bu son nəfəsdə təbəssüm nisar edib getdin.
 Şəbidinəm, məni şəmi-məzar edib getdin.
 
 Vüsalə, hicrə özün hakim idin, ey dilbər,
-Mənə həmişə feraq ixtiyar edib getdin.
+Mənə həmişə fəraq ixtiyar edib getdin.
 
 Mənim gözəl maralım, tülküyə şikar olma,
 Məhəbbətinlə sən aslan şikar edib getdin.

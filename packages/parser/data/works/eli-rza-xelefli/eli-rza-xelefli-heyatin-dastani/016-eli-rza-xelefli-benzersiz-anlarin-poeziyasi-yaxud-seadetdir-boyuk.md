@@ -81,7 +81,7 @@ Bircə sözü də saxlamaq, bircə misranı da kəsmək istəmirsən. Elə bil k
 > Salxım söyüdün altında ağlamağım.
 > "Ömrüm-günüm, sən ağlama" deyən mələk
 > Baxdı mənə, yenə gözləri yol çəkdi.
-> Doluxsunub öpdu yorğun gözlərimdən,
+> Doluxsunub öpdü yorğun gözlərimdən,
 > Bir gün o da məni qoyub gedəcəkdi.
 
 Nədənsə, buradaca türk dünyasının böyük ustadı Oljas Suleymenovun ölməz "Az-Ya"sından çox məşhur olan bir epizod xatirimdə canlandı:

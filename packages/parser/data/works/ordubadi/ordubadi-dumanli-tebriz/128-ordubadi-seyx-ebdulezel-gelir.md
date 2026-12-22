@@ -111,7 +111,7 @@ Hələ o qədər gedilməmişdi ki, şeyx həyəcanlı bir surətdə səsləndi:
 
 – Saxlayın kəcavəni! – Kəcavəni saxladılar, qafilə dayandı. Şeyx bir daha yanındakılara müraciət edərək: – Allahın kəlamını itirmişəm! Qayıdın, bəlkə onu yıxıldığım yerdə salmışam. Onu axtarmaq lazımdır, – deyə qışqırdı.
 
-Şeyx özü də kəcavədən düşdü. Hava hələ işıqlanmamışdı, gün çixana qədər dayandılar, hər tərəfi axtardılar, lakin heç bir şey tapılmadı. Şeyx Əbdüləzəl Müəyyəd Təbrizə getməkdən boyun qaçıraraq:
+Şeyx özü də kəcavədən düşdü. Hava hələ işıqlanmamışdı, gün çıxana qədər dayandılar, hər tərəfi axtardılar, lakin heç bir şey tapılmadı. Şeyx Əbdüləzəl Müəyyəd Təbrizə getməkdən boyun qaçıraraq:
 
 – Görünür ki, həzrət Sahibüləmr təbrizlilərin gözünə görünməyi məsləhət görməmişdir, siz günahkar xalqsınız, Allahın kəlamı sizin ortalığınızda yox oldu.
 

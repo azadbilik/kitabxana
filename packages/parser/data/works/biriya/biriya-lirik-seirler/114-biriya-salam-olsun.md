@@ -14,7 +14,7 @@ status: DRAFT
 Salam olsun Azərbaycan elinə,
 Bağçasına, bülbülünə, gülünə,
 Şair deyir: - Qurban olsun bu canım,
-Təkcə ona gəlir mənim gumanım.
+Təkcə ona gəlir mənim gümanım.
 Salam olsun ana, doğma vətənə,
 Anadan da mehribandır o mənə,
 Tökə-tökə gözlərimin yaşını,

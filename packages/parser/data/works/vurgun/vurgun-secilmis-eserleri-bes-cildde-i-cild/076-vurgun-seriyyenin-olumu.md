@@ -15,7 +15,7 @@ status: DRAFT
 Mən görmədim, söyləyirlər bir gecənin sonunda
 Sənə qıyan mərhəmətsiz, soyuq bir əl qudurdu.
 Bu gün qurmaq istədiyin yeni həyat yolunda,
-Ağ sınənə sağalmayan isti yaralar vurdu.
+Ağ sinənə sağalmayan isti yaralar vurdu.
 Dalğalandı bu xəbərdən xəyalımın dənizi,
 Uzaq-uzaq keçmişləri xatırladım nifrətlə...
 Bu hal mənə düşündürdü hər qulu, hər kənizi,

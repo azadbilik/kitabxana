@@ -67,7 +67,7 @@ Vahan işdən əl saxlayıb soruşdu:
 
 – Bəs kəndlilər nə deyirlər?
 
-– Nə deyəcəklər? Kimin hünəri var melikə söz desin. Divanda da, dərədə də onun sözü keçir, ay usta!
+– Nə deyəcəklər? Kimin hünəri var məlikə söz desin. Divanda da, dərədə də onun sözü keçir, ay usta!
 
 – Düz deyirsən. Birdən o meliklərin torpağını alıb yoxsullara versələr, onda nə olar?
 

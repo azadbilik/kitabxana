@@ -189,7 +189,7 @@ Y u s i f   (təəccüblə). Niyaz bəy?
 Q u l u. Bəli.
 Y u s i f (tərəfə). Pərvərdigara! Görəsən nə ittifaq üz veribdir. (Mizin üstünü təmiz edir. Quluya tərəf.) Ay gədə, oraları  yığışdır, de, buyursun. (Qulu dişqarı çıxır.)
 P ə r z a d (durur). Mən də gedim, salamat qal. Amma dediyimi elə, cavansan, yazıqsan. (Gedir).
-Y u s i f   (kitabları duzəldir). Sağ ol!
+Y u s i f   (kitabları düzəldir). Sağ ol!
 
 (Niyaz bəy daxil olur.)
 

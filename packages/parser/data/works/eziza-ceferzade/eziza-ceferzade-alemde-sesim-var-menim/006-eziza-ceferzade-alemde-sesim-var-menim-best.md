@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Gecədən xeyli keçmişdi. Gözlərindən yuxu tökülən sazandalar evlərinə getmiş, otaqda təkcə Sona ilə Mütrüf Ədil qalmışdı. Onlar təzə bir oyun havasını məşq etməklə məşğul idilər. Otağın baş və ayaq tərəfində yanan iki onluq lampanın işığında Sona rəqs edirdi. Mütrüf Ədil əlmdəki dəflə ahəng tutur və artıq qocalsa da, anası Gülzamanın çənəsi kimi möhkəm çənəsilə oyun havasını çalırdı. Sona rəqsin yeni yollarını, təzə hərəkətləri dönə-dönə təkrarlamaqdan yorulmurdu...
 
-Qız oynadıqca onun kölgəsi divarlara düşür və sanki Sonanın dövrəsində onlarla xəyali rəqqasə firlanır, onun hərəkətlərini təqlidə çalışırdı. Hər ikisinin başı rəqsə qarışmışdı. Bayır isə zil qaranlıq idi.
+Qız oynadıqca onun kölgəsi divarlara düşür və sanki Sonanın dövrəsində onlarla xəyali rəqqasə fırlanır, onun hərəkətlərini təqlidə çalışırdı. Hər ikisinin başı rəqsə qarışmışdı. Bayır isə zil qaranlıq idi.
 
 Gecə qorxunc, gecə sağır, gecə lal idi. Bu təhlükəli gecədə Sonanın başı üzərində koma-koma, dəstə-dəstə bulud toplandığı bir zamanda, onu tək-tənha qoymayaq, müdaxilə edə bilməsək də, görək, tale donuna girmiş xəbis adamlar onun üçün nə qurğu qurub?..
 
@@ -99,7 +99,7 @@ Ağa Səməd dik onun gözünün içinə baxıb saymazca dedi:
 
 Alış ucadan güldü:
 
-– Baxtun işləməyib, neyləmək olar. Qalsın gələn səfərə... Hə,uşaqlar, tez olun, əkilək, Hacıya muştuluğa. Biz əhdimizə vefa eləyib fıtnə yuvasını dağıtdıq.
+– Baxtun işləməyib, neyləmək olar. Qalsın gələn səfərə... Hə,uşaqlar, tez olun, əkilək, Hacıya muştuluğa. Biz əhdimizə vəfa eləyib fıtnə yuvasını dağıtdıq.
 
 Onlar tələsik otağı tərk etdilər.
 
@@ -115,11 +115,11 @@ Duyduğu hər bir hənirtidən ürkürdü. Sübhün bu erkən çağında kimə r
 
 ...Ayaqları onu elə bir yerə gətirib çıxartdı ki, nə ağlı, nə də ürəyi buna razı olmazdı. Bu onların qapısı idi! Onun!.. "Aman Allah, mən onun da başım bəlaya sallam! Mən bura nə üçün gəlmişəm? Bəs hara gedim? Hara? Ay yeri-göyü yaradan Allah! Kimə üz tutum?"
 
-Hava aralanmışdı. Evdən azacıq aralı Qalabazar məscidinin minarəsindən azançının səsi ucaldı... Bu Şamaxı məhəllə məscidləri içərisində, Şamaxı azançıları arasında gözəl səsi ilə tanınmış Kəblə Mürvət idi. Onun çəkdiyi azan ürəklərə işləyirdi. Kəblə Mürvətin azanı başqa məhəllə möminlərinin qibtəsinə səbəb olurdu. "Əşhədü ənna la ilahə illəllah"... Kəblə Mürvət sanki ağlayır, dibsiz göylərə minlərin, milyonların naləsini, fəryadını çatdırmağa cəhd edirdi. "Əşhədü ənna Mühəmmədən rəsulullah" - Sona bu səsi eşidəndə titrədi, ürəyində anlaşılmaz bir ümid doğdu: "Bəlkə məscidə gedim, bəstə girim, aman istəyim, Allahın evində mənə heç nə eləməzlər", deyə məscidə, "Ia ilahə" səsi ucalan səmtə tərəf bir addım atdı. Lakin dərhal fıkrindən döndü:."Yox, onda bəs Ağa Səməd? Bəs Alış bilən kimi ona divan tutmazmı? Yox, o mənə inandı, şəhərdən yox ol, Alış bilməsin", dedi. Sona fikrini toplayıb nə edəcəyini, hara üz tutacağını qərarlaşdırmağa macal tapmamış, qarşıdakı alçaq qapıdan əli boğçalı bir kişi çıxdı. Şiş uzun papaq qoymuş, qara əbalı, ayağı nəleyinli kişi "lahövlə vəla qüvvətə ilk billahi əliyül əzim" - deyə əqiq üzüklü barmağını bığlarını, sonra da saqqalına çəkib maraqla Seyid Məhəmmədin hasarına sığınmış zənən xaylağına baxdı: "Bu kim ola? Pay yığana oxşamır, bir də bu vaxt pay yığan qapıya gəlməz. Minasoltan da deyil, təhrindən cavan adamdı. Yəqin naxoşu-zadı var, ağanın canamazın, ya da Quranın aparmağa gəlib onuyçun", - deyə kişi qonşu evinə gələn naməhrəm arvada diqqət etməyi ədəbdən kənar iş hesab elədi və qələmkar boğçasını qoltuğuna sıxıb hamama tərəf yollandı. Bu, Məşədi Qənbər idi, o adəti üzrə "təkbir" deyə-deyə tələsik gedirdi; axı sübh namazımın vaxtı keçirdi, qüsl etməli, dəstəmaz almalı idi.
+Hava aralanmışdı. Evdən azacıq aralı Qalabazar məscidinin minarəsindən azançının səsi ucaldı... Bu Şamaxı məhəllə məscidləri içərisində, Şamaxı azançıları arasında gözəl səsi ilə tanınmış Kəblə Mürvət idi. Onun çəkdiyi azan ürəklərə işləyirdi. Kəblə Mürvətin azanı başqa məhəllə möminlərinin qibtəsinə səbəb olurdu. "Əşhədü ənna la ilahə illəllah"... Kəblə Mürvət sanki ağlayır, dibsiz göylərə minlərin, milyonların naləsini, fəryadını çatdırmağa cəhd edirdi. "Əşhədü ənna Mühəmmədən rəsulullah" - Sona bu səsi eşidəndə titrədi, ürəyində anlaşılmaz bir ümid doğdu: "Bəlkə məscidə gedim, bəstə girim, aman istəyim, Allahın evində mənə heç nə eləməzlər", deyə məscidə, "Ia ilahə" səsi ucalan səmtə tərəf bir addım atdı. Lakin dərhal fikrindən döndü:."Yox, onda bəs Ağa Səməd? Bəs Alış bilən kimi ona divan tutmazmı? Yox, o mənə inandı, şəhərdən yox ol, Alış bilməsin", dedi. Sona fikrini toplayıb nə edəcəyini, hara üz tutacağını qərarlaşdırmağa macal tapmamış, qarşıdakı alçaq qapıdan əli boğçalı bir kişi çıxdı. Şiş uzun papaq qoymuş, qara əbalı, ayağı nəleyinli kişi "lahövlə vəla qüvvətə ilk billahi əliyül əzim" - deyə əqiq üzüklü barmağını bığlarını, sonra da saqqalına çəkib maraqla Seyid Məhəmmədin hasarına sığınmış zənən xaylağına baxdı: "Bu kim ola? Pay yığana oxşamır, bir də bu vaxt pay yığan qapıya gəlməz. Minasoltan da deyil, təhrindən cavan adamdı. Yəqin naxoşu-zadı var, ağanın canamazın, ya da Quranın aparmağa gəlib onuyçun", - deyə kişi qonşu evinə gələn naməhrəm arvada diqqət etməyi ədəbdən kənar iş hesab elədi və qələmkar boğçasını qoltuğuna sıxıb hamama tərəf yollandı. Bu, Məşədi Qənbər idi, o adəti üzrə "təkbir" deyə-deyə tələsik gedirdi; axı sübh namazımın vaxtı keçirdi, qüsl etməli, dəstəmaz almalı idi.
 
 Əgər Sona, kişinin nə fikrə gəldiyini duya bilsəydi, bəlkə də əlini qapının çaxçaxına atmazdı, sübh namazı üçün dəstəmaza çıxan Mina-soltan da, qapını açıb heyrət və təəccüblə donub durmazdı.
 
-Şirvanda yaştı adamlara kiçiklər tərəfindən bir "hörmət adı" qoymaq dəbdi. Evə gəlin gələn gündən kiçiklər gəlini: gəlin soltan, qönçeyi-can, gəlin də qayınlarını mirzə dadaş, ağa dadaş, baldızlarını yaşına və mövqeyinə görə Minasoltan, işvercan, noğulbacı, bircəbacı adlandırırdı. Seyid Əzimin anasının əsil adı kiçginə xanım idi, amma bütün əqrəba Şirvan qaydasında ona Minasoltan deyirdi. Biz də gəlin onu elə bu adla adlandıraq.
+Şirvanda yaşlı adamlara kiçiklər tərəfindən bir "hörmət adı" qoymaq dəbdi. Evə gəlin gələn gündən kiçiklər gəlini: gəlin soltan, qönçeyi-can, gəlin də qayınlarını mirzə dadaş, ağa dadaş, baldızlarını yaşına və mövqeyinə görə Minasoltan, işvercan, noğulbacı, bircəbacı adlandırırdı. Seyid Əzimin anasının əsil adı kiçginə xanım idi, amma bütün əqrəba Şirvan qaydasında ona Minasoltan deyirdi. Biz də gəlin onu elə bu adla adlandıraq.
 
 Minasoltan dedi:
 
@@ -205,7 +205,7 @@ Minasoltan duruxdu. Seyid Əzim gördü ki, anasının anlayışlarına münasib
 
 – Ana can, mənə inan, onu hardan, necə tanıdığımı sonra sənə deyərəm, indi vaxtı deyil, inan ki, bir neçə vaxt əvvəl həmin bu Sona, sənin oğlunu, sənin xatalı hesab etdiyin bir addımı atmağa qoymayıb. Sən ona borclusan. Bu gün də borcunu əda elə. Mənə tək bircə gün möhlət ver. Bu gecəynən o burdan salamat bir yerə çıxıb gedər. Amma bir şərtlə; gərək onun burada olmağını heç kəs bilməsin. Evə gəlib eləyən onu görməsin, yoxsa mənə də xoş keçməz.
 
-– Allah, sən saxla! – deyə Minasoltan yerindən qalxdı. Arvadın başqa carəsi qalmamışdı.
+– Allah, sən saxla! – deyə Minasoltan yerindən qalxdı. Arvadın başqa çarəsi qalmamışdı.
 
 ...Şair bazara girəndə bazarda səstər bir-birinə qarışmışdı; ağız deyəni qulaq eşitmirdi, dəmirçilərin, nalbəndlərin, misgərlərin vurduğu çəkicin, xarratların rəndəsinin səsi aləmi başına götürmüşdü. Ayaqçılar, tabaqçılar, suçular, sələb satanlar bir-birinə qarışmışdı.
 
@@ -323,7 +323,7 @@ Cavad gülməyini boğur:
 
 – Balam, bura Şirvandı, hərə öz fitini yaxşı tanıyır burda...
 
-– Amma cəddinə qurban oldugum, nə deyib!..
+– Amma cəddinə qurban olduğum, nə deyib!..
 
 – Ağa yaman dağ çəkib Hacməlik oğluna...
 
@@ -467,7 +467,7 @@ Evdə bütün iş-güc anamnan mənim üstümə töküldü, çoban-çoluğa çö
 
 – Helədi, amma, necə də olsa qürbətdi, Allah heç bəndəni özgə qapısında, əlindən-obasından uzaq qulluqçu eləməsin... Amma, şükür Allaha, heç olmasa qarnın doyub, eynin bitib.
 
-Doğrudan da, Səlbi bəyimin köhnə-küləsindən anam özünə və mənə bir dəst təzə paltar düzəltmişdi, palaz-paltar yumağa gedəndə, çay qırağında qazan asıb su qızdırmış, başımı-bədənimi yuyub arıtmışdı. İndi hər ikimiz insan sifətinə düşmüşdük... Yaman-yaxşı yeyib-içirdik. Heç bir korluğumuz yox idi, heç kimə əl açmırdıq, bir parça halalca zəhmətnən qazandığımız çörəyi yeyirdik, bircə Səlbi bəyimin yarasından çimçəşmək olmasaydı... Bəyimin bir xasiyyəti var idi, hər gün səhər yarasının tənzifı dəyişiləndən sonra aftafa-ləyəndə azca əlini yuyub verdiyim dəsmalla silər, sonra da çobanların gətirdiyi əti tələb edir, onu indicə yaraya piltə çəkdiyi əli ilə bölüb ayırardı, kimə nə lazımdı bişirməyi tapşırardı... Deyəsən, anam da əvvəllər qulluqçu kimi bu isdən çimçinirdi... Amma genə də dözür, bir söz demirdi... Bəy gəldi, əvvəlcə həyətdə ocaq qalayan məni gördü:
+Doğrudan da, Səlbi bəyimin köhnə-küləsindən anam özünə və mənə bir dəst təzə paltar düzəltmişdi, palaz-paltar yumağa gedəndə, çay qırağında qazan asıb su qızdırmış, başımı-bədənimi yuyub arıtmışdı. İndi hər ikimiz insan sifətinə düşmüşdük... Yaman-yaxşı yeyib-içirdik. Heç bir korluğumuz yox idi, heç kimə əl açmırdıq, bir parça halalca zəhmətnən qazandığımız çörəyi yeyirdik, bircə Səlbi bəyimin yarasından çimçəşmək olmasaydı... Bəyimin bir xasiyyəti var idi, hər gün səhər yarasının tənzifı dəyişiləndən sonra aftafa-ləyəndə azca əlini yuyub verdiyim dəsmalla silər, sonra da çobanların gətirdiyi əti tələb edir, onu indicə yaraya piltə çəkdiyi əli ilə bölüb ayırardı, kimə nə lazımdı bişirməyi tapşırardı... Deyəsən, anam da əvvəllər qulluqçu kimi bu işdən çimçinirdi... Amma genə də dözür, bir söz demirdi... Bəy gəldi, əvvəlcə həyətdə ocaq qalayan məni gördü:
 
 – Hə, bu hansı itin küçüyüdü?
 
@@ -599,7 +599,7 @@ Seyid Əbdül Əzim Dağıstandan anası ilə birlikdə Şamaxıya qayıdanda, S
 
 – Amma hamısından pisi bu idi ki, hüzur yerinə də gedə bilmirdim,təziyəyə də... Mənə belə gəlirdi ki, getsəm, ağlaram, ürəyim boşalar...
 
-Amma qorxurdum, gedəndə qapıdan da aşağıda otururdum, həzrət Fatimənin itindən də pis, qotur it idim elə bil. Heç kəs yanımda əyləşmək istəmirdi. Mənə hamı pis-pis baxırdı. Bir dəfə lap az qaldı dəli olam... Bir toya aparmışdılar bizi... Oynadım, yorulub yan otağa keç dim, cavan qız-gəlin mənə maraqla baxırdı, amma yaxınlaşmağa cürət eləmirdilər. Otaqda bir qadın var idi. Yaşlı olsa da, qoca deyildi, çox gözəl arvad idi. Məni gorcək, "çəngi" sözünü eşitcək, tez yasmandı, üzünü örtdü! İlahi, elə bil naməhrəm kişidən gizlənirdi! Bu mənə ölümdən də arttq gəldi... İçəridə dayana, verilən yeməyi yeyə bilmədim, utandım, ölüb yerə girdim, çıxıb təzədən məclisə qayıtdım, amma necə oynadım, nə elədim, o gecə heç bilmədim. O mehriban ana kimi gözəl, gülərüz arvadın məndən yaşınması mənə dərd olmuşdu... İndi də arvadın əvvəl mehriban, gülümsər, "çəngi" sozünü eşidəndən sonra qorxu və nifrət dolu baxışları gözlərimin önündən getmir...
+Amma qorxurdum, gedəndə qapıdan da aşağıda otururdum, həzrət Fatimənin itindən də pis, qotur it idim elə bil. Heç kəs yanımda əyləşmək istəmirdi. Mənə hamı pis-pis baxırdı. Bir dəfə lap az qaldı dəli olam... Bir toya aparmışdılar bizi... Oynadım, yorulub yan otağa keç dim, cavan qız-gəlin mənə maraqla baxırdı, amma yaxınlaşmağa cürət eləmirdilər. Otaqda bir qadın var idi. Yaşlı olsa da, qoca deyildi, çox gözəl arvad idi. Məni görcək, "çəngi" sözünü eşitcək, tez yasmandı, üzünü örtdü! İlahi, elə bil naməhrəm kişidən gizlənirdi! Bu mənə ölümdən də arttq gəldi... İçəridə dayana, verilən yeməyi yeyə bilmədim, utandım, ölüb yerə girdim, çıxıb təzədən məclisə qayıtdım, amma necə oynadım, nə elədim, o gecə heç bilmədim. O mehriban ana kimi gözəl, gülərüz arvadın məndən yaşınması mənə dərd olmuşdu... İndi də arvadın əvvəl mehriban, gülümsər, "çəngi" sözünü eşidəndən sonra qorxu və nifrət dolu baxışları gözlərimin önündən getmir...
 
 – Yazıq... nə əzablar çəkmisən...
 
@@ -697,7 +697,7 @@ Ana dəsmala bükülü əti oğlundan alıb, məsələni anlatmağa başladı:
 
 – Bəs...
 
-Hər iki ana məsələni anladı; Ağa, Hacının bu işə necə baxacağını fıkirləşirdi, o razı olardımı ki, şair, Tərlanla görüşsün? Tərlanın anası tələsik dedi:
+Hər iki ana məsələni anladı; Ağa, Hacının bu işə necə baxacağını fikirləşirdi, o razı olardımı ki, şair, Tərlanla görüşsün? Tərlanın anası tələsik dedi:
 
 – Qurbanın olum, Ağa, kişi kəsmiş. şəhərdə yoxdu, Şəkiyə gedib...
 
@@ -825,7 +825,7 @@ Tərlan təəccüblə soruşdu:
 
 – Səfərin uğurlu olsun, Ağa!
 
-Onlar bir daha öpüşdülər, vidalaşdılar, şair durub otağı tərk etdi. Bircəxanım bir fıncan çaya belə qonaq edə bilmədiyi seyid-peyğembər övladının bu gəlişindən çox ümidlər gözləyir, oğlunun Ağanın səfayi-batinindən sağalacağını, qədəminin düşərgəli olacağını düşünüb qətbi rahatlanırdı. Başı üzərində necə qorxunc ildırımların çaxmağa hazırlaşdığından bixəbər ana, şairi qapıdan ötürəndə əyilib əlindən öpdü.
+Onlar bir daha öpüşdülər, vidalaşdılar, şair durub otağı tərk etdi. Bircəxanım bir fincan çaya belə qonaq edə bilmədiyi seyid-peyğembər övladının bu gəlişindən çox ümidlər gözləyir, oğlunun Ağanın səfayi-batinindən sağalacağını, qədəminin düşərgəli olacağını düşünüb qətbi rahatlanırdı. Başı üzərində necə qorxunc ildırımların çaxmağa hazırlaşdığından bixəbər ana, şairi qapıdan ötürəndə əyilib əlindən öpdü.
 
 ...Qarşıda yol görünürdü... Şirvandan çıxan karvan yolu. O, dostlarımızdan ikisini aparacaqdı; bu yolların biri müəyyən idi, gələcəyə, ümidlərə doğru, təhsilə aparırdı. Bəs o biri yol qolu-qanadı qırılmış Tərlanı hara aparıb çıxaracaqdı?
 
@@ -847,7 +847,7 @@ Kərəm qıl, kəsmə, saqi iltifatın binəvalərdən,
 
 Əlindən gəldiyi xeyri diriğ etmə gədalərdən
 
-mətləli məşhur qəzəlini təxmis etmək arzusuna düşmüşdü.., Təxmis bir növ nəzirə olsa da, şairdən böyük ustadlıq tələb edirdi: axı şair öz sələfindən aldığı qəzəlin hər beytinə üc elə misra əlavə etməli idi ki, həm məzmun, həm də vəzn və qafiyəsini pozmasın, qəzəlin gözəlliyini, məna və bədii keyfıyyətini mühafızə etməklə, yeni bir əsər, bir müxəmməs meydana qoysun. Şair yazırdı:
+mətləli məşhur qəzəlini təxmis etmək arzusuna düşmüşdü.., Təxmis bir növ nəzirə olsa da, şairdən böyük ustadlıq tələb edirdi: axı şair öz sələfindən aldığı qəzəlin hər beytinə üc elə misra əlavə etməli idi ki, həm məzmun, həm də vəzn və qafiyəsini pozmasın, qəzəlin gözəlliyini, məna və bədii keyfıyyətini mühafizə etməklə, yeni bir əsər, bir müxəmməs meydana qoysun. Şair yazırdı:
 
 Şikəstə kaseyi-çini misalı bir sədamız yox,
 
@@ -909,7 +909,7 @@ Arvad məsələni başa düşdü, gülümsədi:
 
 – Bıy, başıma xeyir, neyşə bilmək olmur, evlənən sən deyilsən bəyəm? Belə Bəyimxanım xalanın qızı Ceyranı.
 
-Seyid Əzimin qəlbi qismən sakitləşdi, o, Ceyranı ömründə görməmişdisə də, "Fit dağından köçüb gəlmiş" və uzaq ana qohumlarından olan anasını, Bəyim xalanı tanıyırdı. Arvad bacılığı Kiçginəxamıngilə tez-tez gələr, çox vaxt rəfıqəsi ilə birlikdə yorğan-döşək salmaq kimi mövsümi işlərdə ona kömək elər, bəzən burda gecələrdi də; yaşlı bir qadm olmasına baxmayaraq: oğlu yerində olan Ağadan yaşmaqlanardı. Amma bununla belə Seyid Əzim onu görmüşdü, gözəl deyiləcək qədər yaraşıqlı, gülərüzlü bir qadın idi. O, "Əgər, "anasına bax qızını al" məsəli doğrudursa, onda mən börkümü göyə ataram" deyə düşündü. Daha başqa çarə yox idi. "Dədəm də, babam da, bütün el-obam da belə evlənib. Mənim kimi sortalar eşqinə düşüb, görüb-aşıqlayıb evlənən bəxtəvər bu diyarda yoxdu. Gec-tez bu olasıdı. Yaxşısı budu, nə anamı rəncidə eləyim, nə də Bəyim xala kimi tərbiyəli bir arvadın əlində böyümüş baş yoldaşım rədd eləyim. Sonra Allah bilir kimə ürcah ollam. Bunlar heç olmasa doğrudan da nəcib, hamısı da az-çox əhli-qələm tayfadı".
+Seyid Əzimin qəlbi qismən sakitləşdi, o, Ceyranı ömründə görməmişdisə də, "Fit dağından köçüb gəlmiş" və uzaq ana qohumlarından olan anasını, Bəyim xalanı tanıyırdı. Arvad bacılığı Kiçginəxamıngilə tez-tez gələr, çox vaxt rəfiqəsi ilə birlikdə yorğan-döşək salmaq kimi mövsümi işlərdə ona kömək elər, bəzən burda gecələrdi də; yaşlı bir qadm olmasına baxmayaraq: oğlu yerində olan Ağadan yaşmaqlanardı. Amma bununla belə Seyid Əzim onu görmüşdü, gözəl deyiləcək qədər yaraşıqlı, gülərüzlü bir qadın idi. O, "Əgər, "anasına bax qızını al" məsəli doğrudursa, onda mən börkümü göyə ataram" deyə düşündü. Daha başqa çarə yox idi. "Dədəm də, babam da, bütün el-obam da belə evlənib. Mənim kimi sortalar eşqinə düşüb, görüb-aşıqlayıb evlənən bəxtəvər bu diyarda yoxdu. Gec-tez bu olasıdı. Yaxşısı budu, nə anamı rəncidə eləyim, nə də Bəyim xala kimi tərbiyəli bir arvadın əlində böyümüş baş yoldaşım rədd eləyim. Sonra Allah bilir kimə ürcah ollam. Bunlar heç olmasa doğrudan da nəcib, hamısı da az-çox əhli-qələm tayfadı".
 
 Oğlunun xatirindən nə keçdiyini bilməyən ana, gəncin dərin xəyala dalmasından darıxdı:
 
@@ -949,7 +949,7 @@ Sonanınmı, anasınınmı, könlününmü?..
 
 ...Onlar hələ kəlmə kəsməmiş, yengə Əzizbike əlində aftafaləyən içəri girdi, Qafarın təlimi yadına düşdü: "Əvvəlcə iki rükət namaz qılmalısan, sonra gəlinə əl uzadıb, duvağını başından götürərsən", Seyid Əzim, gülümsədi, "Bay evin tikilsin, aadə, telimin, yadımdan lap çıxıb ki! Ceyranı görməyə elə mayil idim ki, Qafarın dediklərini deyəsən lap alt-üst eləyəcəyəm". O, aftafanı görürüb dəstəmaz almağa başladı. "Yaxşı ki, Əzizbikə gəlin tərəfə baxmadı, yoxsa qaydanın pozulduğunu görəcəkdi. Belə də adət olar? Sən ölməyəsən, Qafar, səni bilmirəm, mən belə adəti heç bəyənmirəm axı! Gərdəyə girəsən, cavan olasan, gəlinlə söhbət əvəzinə başlayasan namaza". O, qəlbindən keçən bu sözlərə gülümsəyə-gülümsəyə namaza başladı.
 
-Ceyranın zahirdə anası Bikəxanıma bənzəməsi gəncin ürəyini ümidlə doldurmuşdu: "Bəlkə, batində də oxşadı, eləcə nəcib, ağıllı oldu?.. Amma Bikəxanım xala qızına Ceyran adı qoymaqda heç yanılmayıb. Bir də görursən idbarın birinin adı Pərizad, Gözəl, axsağın adı-Maral, ifritənin adı - Huri, eh..." Onun dili namazın kəlmələrini deyir, qəlbi isə gəncliyin ilıq-sıcaq hissləri ilə dolurdu. Namaz qurtarana yaxın Əzizbikə bir də içəri girdi. Bu dəfə onun əlində plov dolu dövrə vardı. "Hə, bu başqa məsələ, yoxsa acından qarnım curuldayır,sən ölməyəsən, Bixud zalım gözüm görə-görə "Sənin payın behiştdə,yəni gərdəkdə" - deyib qulağıma pıçıldayır, mənə hər nə gətirirdilərsə, hamısını içəri ötürürdü; bu gün, səhərdən utandığımdan, nigarançılıqdan dilimə heç nə dəyməyib... Yəqin sən də elə, hə?"
+Ceyranın zahirdə anası Bikəxanıma bənzəməsi gəncin ürəyini ümidlə doldurmuşdu: "Bəlkə, batində də oxşadı, eləcə nəcib, ağıllı oldu?.. Amma Bikəxanım xala qızına Ceyran adı qoymaqda heç yanılmayıb. Bir də görürsən idbarın birinin adı Pərizad, Gözəl, axsağın adı-Maral, ifritənin adı - Huri, eh..." Onun dili namazın kəlmələrini deyir, qəlbi isə gəncliyin ilıq-sıcaq hissləri ilə dolurdu. Namaz qurtarana yaxın Əzizbikə bir də içəri girdi. Bu dəfə onun əlində plov dolu dövrə vardı. "Hə, bu başqa məsələ, yoxsa acından qarnım curuldayır,sən ölməyəsən, Bixud zalım gözüm görə-görə "Sənin payın behiştdə,yəni gərdəkdə" - deyib qulağıma pıçıldayır, mənə hər nə gətirirdilərsə, hamısını içəri ötürürdü; bu gün, səhərdən utandığımdan, nigarançılıqdan dilimə heç nə dəyməyib... Yəqin sən də elə, hə?"
 
 Əzizbikə süfrəni düzəldib gedən kimi o, gəlinə elə bu sözlərlə də müraciət elədi. Dövrəni aralarına qoyub oturdu:
 

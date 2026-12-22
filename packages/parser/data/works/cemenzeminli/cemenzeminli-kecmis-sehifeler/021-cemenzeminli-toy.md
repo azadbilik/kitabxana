@@ -61,7 +61,7 @@ O biri:
 
 – Fərraş, o kimdir orada söhbət eliyir?
 
-– «Padşah» sağ olsun, çaycı, Məşədi-Həsəndir.
+– «Padşah» sağ olsun, çayçı, Məşədi-Həsəndir.
 
 – Çək Məşədi-Həsəni bura. Gərək Məşədi Həsən məclisdə danışdığı üstə falaqqaya salınsın.
 

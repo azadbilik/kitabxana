@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Səhər tezdən durub yuxudan ana,
-Belə dərs deyirdi öz uşagına.
+Belə dərs deyirdi öz uşağına.
 — Bu gün biz səninlə gedirik birgə,
 Qızım, üzümüzə gün doğdu, bəlkə.
 "Çörək pulu verin bədbəxt yetimə!"

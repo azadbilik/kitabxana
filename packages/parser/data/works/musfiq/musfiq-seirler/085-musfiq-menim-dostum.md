@@ -213,7 +213,7 @@ Canım, indi nə var? Gecə-gündüz iş,
 Insan iş əlindən cəzana gəlmiş.
 Baş, beyin yorulur. Hər yerdə iclas
 Çağrılır, qurulur hər yerdə iclas.
-İçlasdan nə çıxar, iş gərək, canım!..
+İclasdan nə çıxar, iş gərək, canım!..
 Yenə də boş yerə qaraldı qanım...
 Mənim qəhrəmanım “gözəl işlədi”,
 Zuvandda şöhrəti çox genişlədi.
@@ -272,7 +272,7 @@ Bir sana məlumdur, bir də ki, mana.
 – Çək, gəlsin!
 – Gedəydin Talışıstana,
 Görəydin nələr var, nə mənzərələr!
-Bir gumüş ney kimi körpə dərələr
+Bir gümüş ney kimi körpə dərələr
 Dağların dibində inləyən zaman,
 Həmən iniltini dinləyən zaman,
 Düşünə-düşünə qalın meşələr

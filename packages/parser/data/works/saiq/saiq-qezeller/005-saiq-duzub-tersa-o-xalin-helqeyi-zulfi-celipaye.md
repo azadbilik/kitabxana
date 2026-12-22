@@ -25,7 +25,7 @@ Mənim də vardır artıq sidqilə mehrim Məsihayə.
 Mənimlə qaşların bir dost kimi davransa, nəzr etdim,
 Asım qəndil kimi bu canımı taqi-kəlisayə.
 
-Geyirsən gündə min curə fason ol nazik əndamə,
+Geyirsən gündə min cürə fason ol nazik əndamə,
 Xoşa ol pirəhən, camə, xoşa ol şalü dibayə.
 
 Nə göyçəkdir o əndamın, o qəddü sərvi-bustanın,

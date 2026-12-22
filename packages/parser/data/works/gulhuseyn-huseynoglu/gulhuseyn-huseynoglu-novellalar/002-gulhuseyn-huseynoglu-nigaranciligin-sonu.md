@@ -37,7 +37,7 @@ Mustafa buraya gəlib-gedəndən «Metal malları» şö’bəsinə dönüb heç
 
 «Utancaq oğlan». Satıcı qızın Mustafaya bu adı qoymasından onun xəbəri yox idi. Hardan da olaydı?
 
-Bəs necə olmuşdu ki, satıcı qız ona bu adı qoymuşdu? Sadəçə. Mustafa gəlib nişan üzüyü soruşmuşdu. Doğrudur, çox sıxıla-sıxıla, çəkinə-çəkinə, pıçıldayırmış kimi soruşmuşdu. Soruşanda da qıpqırmızı qızarmışdı. Haldan-hala düşmüşdü. Bu da qızın nəzərini cəlb eləmiş, hələ, deyəsən xoşuna da gəlmişdi:
+Bəs necə olmuşdu ki, satıcı qız ona bu adı qoymuşdu? Sadəcə. Mustafa gəlib nişan üzüyü soruşmuşdu. Doğrudur, çox sıxıla-sıxıla, çəkinə-çəkinə, pıçıldayırmış kimi soruşmuşdu. Soruşanda da qıpqırmızı qızarmışdı. Haldan-hala düşmüşdü. Bu da qızın nəzərini cəlb eləmiş, hələ, deyəsən xoşuna da gəlmişdi:
 
 «Gör nə utancaq oğlandır. Başqaları gələndə az qalırlar ki, adamın gözünə girsinlər, hələ üz göstərsən söz atmamış da çıxıb getməzlər. Bu isə... Yox, sən demə, oğlanlar içərisində də üzüsuluları varmış... Xoş beləsinə gedənin halına».
 

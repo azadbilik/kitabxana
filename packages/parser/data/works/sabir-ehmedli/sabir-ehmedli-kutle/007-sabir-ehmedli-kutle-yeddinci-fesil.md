@@ -72,7 +72,7 @@ idin?
 İşi qurtarıb, gedib evə çıxınca keçə düşür.
 – Anankilin fabriki tətilə qoşulmayıb?
 
-Ütü sexi iştəyir. Qalanlarından xəbərim yoxdur!
+Ütü sexi istəyir. Qalanlarından xəbərim yoxdur!
 
 – Tə'tilə qoşulmaq lazımdır. Sən oraya gedəndə başa sal ananı, fəhlələri. Tə'tilə qoşulsunlar. Bütün fabriklər, zavodlar işi dayandırsınlar! — Adaş müəllim dünənki çıxışını təzələyirdi — Bu hökumətin qorxusu, ən zəif yeri iqtisadiyyatdır. Oradan da kirişməliyik. İqtisadi təzyiq! Tə'til!
 
@@ -100,7 +100,7 @@ Masanın üstdəki qovluqlar sovxa-miskindir. Bunları yığışdırıb verməli
 
 Saxsı kuzədə su var, bulantısı dibinə çökmüş olar. Tökür çaynikə, pəncərə önünə qoyur, çəngəli salıb içinə, toka taxır. Özüysə pəncərədən eşiyə göz dikir. Küçədə maşın azdır, tək,təkdir. Qazma avadanlığı, proton sifonları, qırmızı qaz balonları yüklənib gedir. 9-cü qatdan yük avtomobillərinin təhnəsi pətənək təki seçilir. Daş daşıyan da var.
 
-«Spesmağaza»nın bir qapısı açıqdı, bir qadın ərzaq maşınının kuzovuna qalxıb; o, oradan qutuları verir, yerdəki iki qadın alır, içəri ötürürlər. Qadınlar ağ xalat geyiblər, aralı olsa da bilinir; xalatlar təzədir, parlayır, başlarındakı qalpaqlar ağappaqdır; hər biri cərraha oxşayır. Daşıyırlar içəri. Qapıda iki-üç sürüçü kirlənir, kömək eləyir, yarınırlar. Bəlkə «xozeyn»dən savayı özləri üçün də üstəlik bir-para ərzaq qoparda bildilər: konfet, kolbasa, qara kürü, servilat, yaxşı-yağlı qoyun əti, hind çayı, marmelad, qəhvə, İran düyüsü, quru kütüm...
+«Spesmağaza»nın bir qapısı açıqdı, bir qadın ərzaq maşınının kuzovuna qalxıb; o, oradan qutuları verir, yerdəki iki qadın alır, içəri ötürürlər. Qadınlar ağ xalat geyiblər, aralı olsa da bilinir; xalatlar təzədir, parlayır, başlarındakı qalpaqlar ağappaqdır; hər biri cərraha oxşayır. Daşıyırlar içəri. Qapıda iki-üç sürücü kirlənir, kömək eləyir, yarınırlar. Bəlkə «xozeyn»dən savayı özləri üçün də üstəlik bir-para ərzaq qoparda bildilər: konfet, kolbasa, qara kürü, servilat, yaxşı-yağlı qoyun əti, hind çayı, marmelad, qəhvə, İran düyüsü, quru kütüm...
 
 Zəng çalınır, Adaş müəllim dəstəyi qaldırır.
 – A-lo?

@@ -142,7 +142,7 @@ Padşah Caçcını çağırdı, dedi:
 
 Caçcı bir az fikirləşdi, öz-özünə dedi: Mən qarının qızının ölməsinə səbəb olmuşam, tazısını gətirmişəm, kürsülərini oğurlamışam.
 
-Əlinə düşsəm ətimi aşıqca eləyəçək, qanımı qaşıqca. Mən onu necə gətirim?..
+Əlinə düşsəm ətimi aşıqca eləyəcək, qanımı qaşıqca. Mən onu necə gətirim?..
 
 Fikir-fikir elədi, gördü əlacı yoxdu. Dedi:
 

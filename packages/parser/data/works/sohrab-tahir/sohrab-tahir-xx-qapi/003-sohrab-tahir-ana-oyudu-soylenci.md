@@ -55,7 +55,7 @@ O, hündürboy, çevik, tez-tov, qaraşın,
 Yaşayarsız, qocalarsız yanaşı,
 Ata, ana qoşa tanrı deməkdir.
 
-Baş əyərək, ağlayaraq ğözəl qız,
+Baş əyərək, ağlayaraq gözəl qız,
 Dedi: – Sizi tanıyıram, Dəmirqız,
 Necə gəlib bu yerləri tapıbsız,
 Ata, ana qoşa tanrı deməkdir.

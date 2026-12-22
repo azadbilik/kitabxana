@@ -30,7 +30,7 @@ Payız keçdi,
 Üstünü qış aldı
 Bağçamızdakı ağacların.
 Bir qış günü
-Ğörüşünə gəldim,
+Görüşünə gəldim,
 Halını xəbər aldım
 Bağçamızdakı ağacların.
 Hərəsi bir nağıl danışdı.

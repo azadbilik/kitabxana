@@ -21,7 +21,7 @@ Teymurun möhkəm bədəni ağır xəstəliyə qalib gəlir, özünü get-gedə 
 
 Rayon partiya komitəsində ona təşkilat işi də təklif etdilər. Lakin Teymur, bir fikirləşim, — deyə hələ götür-qoy edirdi.
 
-Bütün çəbhələrdə vəziyyət yaxşı idi. Sovet Ordusu düşməni sərhədlərimizdən qovub, Avropa xalqlarını faşizm əsarətindən qurtarmağa başlamışdı.
+Bütün cəbhələrdə vəziyyət yaxşı idi. Sovet Ordusu düşməni sərhədlərimizdən qovub, Avropa xalqlarını faşizm əsarətindən qurtarmağa başlamışdı.
 
 Teymur Bakının küçələri ilə gəzir, adamların üzünə baxır, onların səslərinin ahənginə qulaq verir, elə bil nəyisə axtarırdı. Elə bil mühüm bir şey itirmişdi və onu hökmən tapmaq istəyirdi. Elə bil o, küçələrdə, idarələrdə, qonşuluğunda gördüyü adamların hamısını tanıyırdı. Çünki bu adamlar da onun kimi namusla yaşamaq, işləmək, çalışmaq istəyən adamlar idi. O, hər gün bu adamlarla salamlaşır, bu adamların işə getdiyini, işdən qayıtdığını, görüşə tələsdiyini, yaxud uşaqlarını gəzməyə çıxardıqlarını görür, kədərlərini sevinclərini duyurdu. Bəs o gecə, o qaranlıq dalanda onun yolunu kəsən, onun başına toppuz endirən hansı vəhşi idi? Onun gicgahlarında gəzən əl: «hələ ölməyib, vu-un, vu-un», deyən səs kimi idi? Bu adamlar harda gizlənmişdilər. Bəlkə onlar bu saat şəhərin küçələrində gəzən, tikintilərində işləyən, harasa tələsən, meydançalarda, bağlarda görüş tə’yin edən adamların arasındadır? Axı o qız da əvvəlcə yaxşı tə’sir bağışlamışdı. Teymur bacarıqlı bir kəşfiyyatçı olmasına baxmayaraq ona inanmışdı. Deməli, adamları tanımaq çox çətin imiş...
 

@@ -29,7 +29,7 @@ Mən hərdənbir bu barədə fikirləşəndə gözlərimin qabağına Əylisin o
 
 O quru barmaqlarda gizlənmiş mehribançılıq, məhəbbət illər keçdikcə hərdən yada düşəndə elə bil ki, daha artıq bir hərarətlə adamın içini qızdırır: adam elə bil ki, o quru barmaqların bərəkətini, nəsə, işıqlı bir varlıq kimi, gözləri ilə görür...
 
-İndi də pəncərəmdən Eyfel qülləsinin o soyuq dəmirlərinə baxdıqça mənə elə gəlir ki, o quru barmaqlar nəsə tikəndə də, bişirəndə də, silib-süpürəndə də əslində həmişə bütün ətrafa gizli bir layla deyir.
+İndi də pəncərəmdən Eyfel qülləsinin o soyuq dəmirlərinə baxdıqca mənə elə gəlir ki, o quru barmaqlar nəsə tikəndə də, bişirəndə də, silib-süpürəndə də əslində həmişə bütün ətrafa gizli bir layla deyir.
 
 15 oktyabr 1988.
 

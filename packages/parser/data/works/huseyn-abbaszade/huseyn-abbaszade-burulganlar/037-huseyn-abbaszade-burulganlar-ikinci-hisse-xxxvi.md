@@ -177,7 +177,7 @@ Körpüyə çıxdılar. Həmid Davudu küçəyəcən ötürmək istədi. Onlar l
 
 – Məni bircə dəqiqə gözlə, qayıdıram.
 
-– O, otağına getdi və qezet bükülüsü ilə qayıtdı.
+– O, otağına getdi və qəzet bükülüsü ilə qayıtdı.
 
 – Bu ənzəli balıqdı, srağagün İrandan gələn bir gəmi kapitanı, mənim dostumdu, çənbərəkəndlidi, o bağışlayıb. Al bunu, apar uşaqlara.
 

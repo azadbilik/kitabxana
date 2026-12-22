@@ -17,7 +17,7 @@ Sadə geyimimdən gileylənirsən.
 Bəzən də yuxudan yarımçıq qalxıb,
 Titrəyib, döyünən o qəlbinlə sən
 Sadə geyimimdən gileylənirsən.
-Omrümün ən yoxsul zamanlarından
+Ömrümün ən yoxsul zamanlarından
 Məndə bu sadəlik bir adət olmuş.
 Başqadır güzəran, başqadır insan.
 Könlüm azad gəzən havalı bir quş –

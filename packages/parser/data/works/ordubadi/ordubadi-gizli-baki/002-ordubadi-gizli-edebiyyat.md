@@ -439,7 +439,7 @@ Qapı açıldı. Pavluşa ilə yoldaşları, ətrafına köhnə dəmir vərəqə
 
 Sergey Vasiliçin arvadı Anna mədən müdirlərinin evində paltar yumaqdan yenicə gəlmiş və samovarı hazırlamağa başlamışdı.
 
-Pavluşanın yoldaşları ilə içəri girməsi, ailədə olan pərişanlığı müvəqqəti olaraq dağıtdı. Ana, qızının gimnaziyaya götürülməməsi xəbərindən aldığı kədərləri də qısmən unutdu.
+Pavluşanın yoldaşları ilə içəri girməsi, ailədə olan pərişanlığı müvəqqəti olaraq dağıtdı. Ana, qızının gimnaziyaya götürülməməsi xəbərindən aldığı kədərləri də qismən unutdu.
 
 Jenya samovarı gətirib üstünə kiçik, köhnə bir muşamba salınmış stolun üstünə qoydu. Stəkan üç idi, növbətlə içmək lazım gəlirdi. Oturmaq üçün taxta kürsülər də yoxdu.
 

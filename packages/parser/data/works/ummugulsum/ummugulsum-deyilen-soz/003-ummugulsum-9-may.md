@@ -11,11 +11,11 @@ order: 3
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=695016&pno=199'
 status: DRAFT
 ---
-Əziz ana, dogma yurdum, şən vətən,
+Əziz ana, doğma yurdum, şən vətən,
 Nə dərdin var bu dünyada söylə sən.
 Bu gün doqquz maydır, oyna, fərəhlən,
 Yağı düşmənlərə qalıb gəlmisən.
-Əziz ana, dogma yurdum, şən vətən.
+Əziz ana, doğma yurdum, şən vətən.
 
 Aləmə bəllidir var otuz yaşın,
 Böyük partiyadır həyat yoldaşın.

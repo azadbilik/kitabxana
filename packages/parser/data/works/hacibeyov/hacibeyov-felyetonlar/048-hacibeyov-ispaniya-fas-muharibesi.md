@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Ülamalarımızdan möhtərəm axund molla Ələkbər həzrətləri bir məclisdə İran inqilabı xüsusunda camaata məlumat vermək üzrə böylə bir əhvalat nəql etdi:
 
-“Uşaqlığımda xırmən sürürdüm, vələ qoşduğum at həm işini görüb vəli surürdü, həm də ac olduğuna görə, hərdənbir ağzını uzadıb çaparaq ot qapıb yeyirdi. Atın ot yeməyi xoşuma gəlmədi. Bir-iki şallaq çəkdim, at incidi, amma, yenə işinə məşğul olub bir müddət otdan əl çəkdi; lakin qarın aclığı binəva heyvanı dinc qoymurdu. Gördüm yenə damınır, ot qapmaq xəyalındadır. Şallağı əlimə alıb düşdüm atın canına, vurdum-vurdum; axırda at təngə gəlib mənə bir cüt təpik atdı: alnımdan dəydi, ürəyim getdi... Məni bir növ ayıltdılar və yaramı sağaltmağa başladılar. O vaxtdan bəri həmin at ilə hörmətlə dolanmağa məcbur oldum”.
+“Uşaqlığımda xırmən sürürdüm, vələ qoşduğum at həm işini görüb vəli sürürdü, həm də ac olduğuna görə, hərdənbir ağzını uzadıb çaparaq ot qapıb yeyirdi. Atın ot yeməyi xoşuma gəlmədi. Bir-iki şallaq çəkdim, at incidi, amma, yenə işinə məşğul olub bir müddət otdan əl çəkdi; lakin qarın aclığı binəva heyvanı dinc qoymurdu. Gördüm yenə damınır, ot qapmaq xəyalındadır. Şallağı əlimə alıb düşdüm atın canına, vurdum-vurdum; axırda at təngə gəlib mənə bir cüt təpik atdı: alnımdan dəydi, ürəyim getdi... Məni bir növ ayıltdılar və yaramı sağaltmağa başladılar. O vaxtdan bəri həmin at ilə hörmətlə dolanmağa məcbur oldum”.
 
 Doğrudan da biz bu heyvanları özümüz üçün vasitəyi-məişət edib də, keyfimiz istədiyi yolda işlətdiyimiz kimi, mədəniyyətli yevropalılar dəxi onlardan mədəniyyətcə alçaq olan öz növlərini, yəni insanları özləri üçün heyvan ittixaz edib, onlar ilə heyvan kimi müamilə edirlər.
 

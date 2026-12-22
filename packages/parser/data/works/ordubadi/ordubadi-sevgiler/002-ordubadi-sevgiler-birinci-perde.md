@@ -11,7 +11,7 @@ order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=235376&pno=24'
 status: DRAFT
 ---
-*Birinci pərdə vaqe olur bir qoyun otlağında. Ara-sıra xurma ağaçları görünür. Qoyun sürüləri Şəriənin kənarında yatırılmışdır. Yə’qubun çoban qiyafətli oğlanları xurma ağaçlarının kölgəsində toplanıb danışırlar. Hava çox istidir. Yə’qubun oğlu Cad çoban qiyafəsində gəlir və çox qeyzli bir surətdə qardaşlarına yanaşır.*
+*Birinci pərdə vaqe olur bir qoyun otlağında. Ara-sıra xurma ağacları görünür. Qoyun sürüləri Şəriənin kənarında yatırılmışdır. Yə’qubun çoban qiyafətli oğlanları xurma ağaclarının kölgəsində toplanıb danışırlar. Hava çox istidir. Yə’qubun oğlu Cad çoban qiyafəsində gəlir və çox qeyzli bir surətdə qardaşlarına yanaşır.*
 
 **Cad** — Qovurur beynimi atəşli səma,
 Bir cəhənnəm bu hərarətlə fəza.
@@ -47,7 +47,7 @@ Atamızdır yenə nöqsanlı, əvət.
 Bir oğul çox sevilirsə, biri az,
 Belə bir ailə xoşbəxt olmaz.
 
-*Yəhuda xurma ağaçlarının altında yatmışdır. Bu danışıqları eşidərək oyanmaq istəyir.*
+*Yəhuda xurma ağaclarının altında yatmışdır. Bu danışıqları eşidərək oyanmaq istəyir.*
 
 **Nəfta** — *(Şəm’una)*
 Sus daha dinmə, danışdınsa yetər!
@@ -189,7 +189,7 @@ Bir çarə düşün, varlığımız olmaya pamal.
 
 **Yəhuda** — On bir kişini eyləmə bir Yusifə qurban.
 
-**Yusif** — Ölmək məni bir zərrəçə qorxutmayır əsla!
+**Yusif** — Ölmək məni bir zərrəcə qorxutmayır əsla!
 Yoxsa belə cahil yaşayışlarda nə mə’na?
 Bir məqsəd üçündür yaşamaq dəhrdə ancaq,
 Biləks ölümdən çəkilən varmı bir alçaq?

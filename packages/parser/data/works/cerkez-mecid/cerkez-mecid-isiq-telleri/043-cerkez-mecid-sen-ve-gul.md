@@ -24,4 +24,4 @@ Gözlərin gülə.
 Sən gül sevənsən
 Heyran gül sənə.
 Güllər gülüşür,
-Sən də gülsənə?
+Sən də gülşənə?

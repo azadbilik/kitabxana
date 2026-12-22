@@ -309,7 +309,7 @@ Hər bir görüş dönür qat-qat anıma.
 
 Turq toplumu böldü iki bölümə,
 Biri Asur, biri Darvidelinə,
-Çapıb, capıb döndü dəniz yelinə,
+Çapıb, çapıb döndü dəniz yelinə,
 Hər bir görüş dönür qat-qat anıma.
 
 Dedi: – Ağüz, bu yerlərdə sən dayan,

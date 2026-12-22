@@ -233,7 +233,7 @@ Rüstəmbəy gülümsündü və sonra gözlərini küncdəki kitab qəfəsəsin�
 
 – Yoldaş, – dedi, – o iri kitab Tövratmıdır?
 
-Rüstəmbəy gulümsündü:
+Rüstəmbəy gülümsündü:
 
 – Tövratdır; müsəlman studentlərini qorxudan Tövrat. Əli yavaşca qalxdı, kitabxanaya tərəf yönəldi:
 

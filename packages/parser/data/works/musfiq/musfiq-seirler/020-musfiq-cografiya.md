@@ -79,5 +79,5 @@ Bahar gedib, gəlmişdi qış.
 Hamı məktəbə toplanmış.
 Əhməd, Güllü, Sara, Bəbir
 Dərslərini yaxşı bilir.
-Xüsusilə çoğrafiya
+Xüsusilə coğrafiya
 Dərsindən aldılar əla!

@@ -554,7 +554,7 @@ Mərhumlar dolabın yanındakı stulu çarpayının üstünə qoyurlar, Qocanı 
 
 Qoca. (vahimə və təlaş içində) Yox-yox!.. Bu, mənim çəkməmdi. Dəqiq mənimkidi. İnanmırsız mənimkidi?..
 
-Mərhumlar Qocanın çəkmə ilə əlləşməyini müşahidə edirlər. Mərhüm Məmur əl çantasından çıxardığı sənədi hakim təbiri ilə oxuyur.
+Mərhumlar Qocanın çəkmə ilə əlləşməyini müşahidə edirlər. Mərhum Məmur əl çantasından çıxardığı sənədi hakim təbiri ilə oxuyur.
 
 Məmur. «Salmanova Müşkiyyə Paşa qızı. 1912-ci il. Varlığıyla partiya ideyalarına antitəbliğat ovqatı yaratmaqda günahlandırılır…»
 

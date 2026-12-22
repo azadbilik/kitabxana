@@ -44,7 +44,7 @@ Postdan davamlı güllələr yağdıran pulemyotçunun durduğu yeri nişan alı
 
 Səsinin titrəməsindən vəziyyəti anladım. Səfərov yuxarıdan qışqırdı:
 
-“Komandir, sən məni müdafiə elə, Rəfiyevi cıxardım.”
+“Komandir, sən məni müdafiə elə, Rəfiyevi çıxardım.”
 
 “Öküzlük eləmə! Sənin gəlib-qayıtmağındansa, mənim bir istiqamətə hərəkətim daha doğrudur.”
 

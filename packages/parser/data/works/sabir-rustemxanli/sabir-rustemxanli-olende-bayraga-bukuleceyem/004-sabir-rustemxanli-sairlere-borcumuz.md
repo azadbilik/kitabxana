@@ -65,7 +65,7 @@ Canlı olsun,
 Bütöv bir qayada yonun heykəli,
 Adsız-ünvansız,
 Bir aşiq heykəli,
-çünun heykəli.
+cünun heykəli.
 Çəksin könlümüzdən bu dərdi-səri,
 toplasın, qoy olsun qəmin heykəli.
 Bu qayaya dönən kimdi, – sorsalar

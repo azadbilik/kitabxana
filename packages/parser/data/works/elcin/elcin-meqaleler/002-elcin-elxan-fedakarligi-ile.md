@@ -13,7 +13,7 @@ status: DRAFT
 ---
 «Ədəbiyyat və incəsənət» qəzetinin açdığı müzakirədən istifadə edib, müasir dramaturgiyamız və ona münasibət barədə, müasir teatrımız haqqında bəzi mülahizələrimizi qısa şəkildə bildirmək istəyirik.
 
-İlk novbədə qeyd etməliyik ki, bu müzakirə vaxtında açılmışdır, çünki müasir dramaturgiyamızın məziyyətlərinin və eləcə də kəsir cəhətlərinin, çatişmazlıqlarının müəyyənləşdirilməsinin, müasir teatrımızla əlaqədar bir sıra məsələlərin həllinin bu gün, olsun ki, daha artıq dərəcədə müzakirəyə ehtiyacı vardır. Biz hamımız elə bir müzakirə arzulayırıq ki, mədəni həyatımızda iz qoya biləcək bir sanbala malik olsun, dramaturgiyamızın və teatr sənətimizin gələcək ümumi inkişafına müəyyən təsir göstərsin, bir çox məsələlərlə əlaqədar müxtəlif fikirlərin açıqlanması üçün imkan yaratsın.
+İlk növbədə qeyd etməliyik ki, bu müzakirə vaxtında açılmışdır, çünki müasir dramaturgiyamızın məziyyətlərinin və eləcə də kəsir cəhətlərinin, çatişmazlıqlarının müəyyənləşdirilməsinin, müasir teatrımızla əlaqədar bir sıra məsələlərin həllinin bu gün, olsun ki, daha artıq dərəcədə müzakirəyə ehtiyacı vardır. Biz hamımız elə bir müzakirə arzulayırıq ki, mədəni həyatımızda iz qoya biləcək bir sanbala malik olsun, dramaturgiyamızın və teatr sənətimizin gələcək ümumi inkişafına müəyyən təsir göstərsin, bir çox məsələlərlə əlaqədar müxtəlif fikirlərin açıqlanması üçün imkan yaratsın.
 
 Azərbaycan dramaturgiyası, Azərbaycan teatr sənəti dedikdə, söhbət zəngin ədəbi irsə malik dramaturgiyadan, yüksək bədii-estetik ənənələrə malik bir teatr sənətindən gedir və bu dolğun-luq, bu yetkinlik də, öz növbəsində, mühüm problemlər qaldırır.
 

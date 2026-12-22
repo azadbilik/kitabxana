@@ -25,7 +25,7 @@ Zərdüşt kəndlinin bu cavabını bəyənir və ondan soruşur:
 
 Zərdüşt görür ki, kəndli onun suallarına ağıllı cavablar verir, söhbəti davam etmək qərarına gəlir, ona sərildiyi yerdən ayağa durmağa kömək edir, hər ikisi yoldan çıxır və boz daşlar arasında bir balaca otluqda otururlar.
 
-Ətrafa həzin bir axşam düşürmüş. Günün yorğunluğu yavaş-yavaş ətrafda nə vardısa hər şeyin canından çıxırmış. Yolboyu bitən ağaclar, kollar, koslar, yol kənarındaki daşlar, kəsəklər süst bir halda imişlər, hər biri dərindən nəfəs alıb verirmiş elə bir dincəlirmiş. Cır-cıramalar səslərini başlarına atmışdılar, hərdənbir qəfildən susurdular, onlar susan kimi yaxından-uzaqdan cır quş səsləri idi, girirdi bu sükutun içinə, bəzən də çox-çox uzaqlardan, başı ağaran dağlar tərəfdən qartal qıyı yuxarıdan aşağı yorğun-yorğun elə o dağlardan enən bu yolun düz ortasına qədər gəlib çatırdı.
+Ətrafa həzin bir axşam düşürmüş. Günün yorğunluğu yavaş-yavaş ətrafda nə vardısa hər şeyin canından çıxırmış. Yolboyu bitən ağaclar, kollar, koslar, yol kənarındakı daşlar, kəsəklər süst bir halda imişlər, hər biri dərindən nəfəs alıb verirmiş elə bir dincəlirmiş. Cır-cıramalar səslərini başlarına atmışdılar, hərdənbir qəfildən susurdular, onlar susan kimi yaxından-uzaqdan cır quş səsləri idi, girirdi bu sükutun içinə, bəzən də çox-çox uzaqlardan, başı ağaran dağlar tərəfdən qartal qıyı yuxarıdan aşağı yorğun-yorğun elə o dağlardan enən bu yolun düz ortasına qədər gəlib çatırdı.
 
 – Sən dedin ki, ölüm Allahınla ildə bir dəfə eyni gündə görüşürsünüz. Sən o günü necə tanıyırsan? – Zərdüşt kəndlidən soruşur.
 

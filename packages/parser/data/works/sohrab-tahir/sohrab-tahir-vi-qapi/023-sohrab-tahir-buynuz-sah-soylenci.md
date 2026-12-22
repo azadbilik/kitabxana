@@ -184,7 +184,7 @@ Uludur hər işdə başlıca istək.
 – Adım Asurandır mənim,-o dedi
 Qolunda bir tanrı gücü var sənin.
 Keçilməz yerləri sən keçəcəksən,
-Qolunda bir tanrı gucü var sənin.
+Qolunda bir tanrı gücü var sənin.
 
 Qarşına təkbuynuz bir kəl çıxacaq,
 Ağacı, qayanı vurub yıxacaq,
@@ -293,7 +293,7 @@ Dağa kələzdəndi, daşı vurdu o,
 Böyük ağacları vurub qırdı o,
 İyid səsə doğru gedər, yayınmaz.
 
-Şah bizucla vurdu kəlin gözundən
+Şah bizucla vurdu kəlin gözündən
 Kəl daha qızıxıb çıxdı özündən,
 Dağ-daş tir-tir əsdi onun səsindən,
 İyid səsə doğru gedər, yayınmaz.

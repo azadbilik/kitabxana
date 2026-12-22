@@ -28,7 +28,7 @@ Həmişə təlatümdə,
 həmişə narahat bir insan...
 Yanında yarı da var idi,
 Bəstə boylu, badam gözlü
-göycək Əminə,
+göyçək Əminə,
 Şərik olardı sevincinə, qəminə...
 Şair idi Musa,
 əsgər paltarı geydi

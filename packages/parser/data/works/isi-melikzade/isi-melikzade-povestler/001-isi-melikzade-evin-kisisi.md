@@ -763,7 +763,7 @@ Canəlinin donuq nəzərləri Qaçayın üzündə ilişib qaldı. Köks ötürd�
 
 – Yox, yox! Allah eləməsin. Sən müharibə görməmisən. Dədəndən soruşsan, danışar. Müharibə müsibətdir. Razıyam, ac olum, susuz olum, amma müharibə olmasın, – Canəli qıçını qıçının üstündən götürüb, qolunu skamyanın söykənəcəyinə qoydu. – Kiçik qızım Bakıda institutda oxuyur. Qurtarsın, çıxacam pensiyaya. Əl-ayağımı uzadıb dincələcəm. Davanın ağrısı hələ canımdan çıxmayıb... Yox, yox, müharibə olmasın. Gecələr rahat yatmaq istəyirəm... Adam gərək öləndə də rahat ölsün.
 
-Qaçay söhbətin semtini dəyişdirməyə çalışdı. Yoxsa Canəlinin ovqatı təlx vaxtında ondan borc istəmək yerinə düşməzdi. Ancaq nə desin? Birdən-birə bulud kimi tutulmuş kişinin könlünü necə açsın?
+Qaçay söhbətin səmtini dəyişdirməyə çalışdı. Yoxsa Canəlinin ovqatı təlx vaxtında ondan borc istəmək yerinə düşməzdi. Ancaq nə desin? Birdən-birə bulud kimi tutulmuş kişinin könlünü necə açsın?
 
 Canəli köks ötürdü. Furajkasının günlüyündən tutub bir balaca tərpətdi. Bu vaxta qədər hamıdan gizlətdiyi qırmızı ləkəli, tüksüz başının qabağı göründü. Qaçayın yadına Qıratı qaçırdan fəndgir Həmzə düşdü. Və indi, allah bilir, Türkmənistanın hansı guşəsində olan Nurmurad Çarıyevi xatırladı.
 

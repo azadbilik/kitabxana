@@ -1542,7 +1542,7 @@ Andı o nazənin ceyran Çimnazı,
 Bağrına basdı tez sədəfli sazı:
 – Ey gəlinlər, qönçə qızlar,
 Sizi gördüm, yarı andım.
-Urəyimin başı sızlar,
+Ürəyimin başı sızlar,
 Bağçalarda barı andım.
 
 Bostanımın göy tağında,

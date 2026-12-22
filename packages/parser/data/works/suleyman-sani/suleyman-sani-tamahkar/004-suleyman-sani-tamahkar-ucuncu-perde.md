@@ -147,7 +147,7 @@ status: DRAFT
 
 **Gülzar**. Yenə təkrar edirəm ki, zəhər içib özümü öldürərəm, Məhərrəm bəyə getmərəm.
 
-**Hacı Murad**. Bu sənin axırınçı sözündür?
+**Hacı Murad**. Bu sənin axırıncı sözündür?
 
 **Gülzar**. Bəli.
 

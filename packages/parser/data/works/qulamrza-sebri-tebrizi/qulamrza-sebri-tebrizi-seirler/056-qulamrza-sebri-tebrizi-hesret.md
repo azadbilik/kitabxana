@@ -13,7 +13,7 @@ sourceNote: 'https://www.kitabxana.net/files/books/file/1328549402.pdf#page=68'
 status: DRAFT
 ---
 Təbrizdə axır çərşənbə görməlidi,
-Kücəni, bazarı bürüyür
+Küçəni, bazarı bürüyür
 Uşaqların sevincləri.
 Bazarlar çilçıraqla bəzənir,
 Çərşənbə yemişləri teştlərdə qalanır.

@@ -417,7 +417,7 @@ Nina onun təxirini görərək bir daha sual verdi:
 
 Nina yenə də soruşdu:
 
-– Bəs nədəndir ki, başqa kişilərlə başqa arvadların arasında ıxtilaf yoxdur?
+– Bəs nədəndir ki, başqa kişilərlə başqa arvadların arasında ixtilaf yoxdur?
 
 Hüseynəli əmi:
 

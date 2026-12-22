@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/Bu%20da%20yahu%2C%20ke%C3%A7%C9%99r'
 status: DRAFT
 ---
 Qonşulann elmə həvəskar ola,
-Tibb oxuya, fənnə xəberdar ola,
+Tibb oxuya, fənnə xəbərdar ola,
 Leyk müsürman gedə cindar ola
 Dinmə, danışma, bu da yahu, keçər.
 
@@ -47,7 +47,7 @@ Xansənəmi boşlaya, Pərzad ala,
 Dinmə, danışma, bu da yahu, keçər.
 
 Beylərimiz qasdinara keyf edə,
-Destə ilə fahişəni zeyf edə,
+Dəstə ilə fahişəni zeyf edə,
 Verməyə pul millət üçün heyf edə,
 Dinmə, danışma, bu da yahu, keçər.
 

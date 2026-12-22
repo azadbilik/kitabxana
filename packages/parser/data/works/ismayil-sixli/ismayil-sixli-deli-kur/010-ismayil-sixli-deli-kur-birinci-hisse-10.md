@@ -226,7 +226,7 @@ Elə bil Salatını birdən-birə dəyişdirdilər, azca bundan əvvəlki donuq 
 
 – Aman Allah, gör necə də titrəyirsən? Aaz, gömgöy kəsilibsən. Tez ol, əynindəkini soyun. Al, Allah eləməmiş naxoşlayıb-elərsən, biabırçılıq olar. Tez-tez.
 
-Bu yüngüllük və şıtıxlıq Güləsərə də təsir etdi. Onun da çöhrəsi açıldı. Qaşlarını oynadıb gulümsündü. Salatın çırağın işığında onun yaşlı gözlərinin dərinliklərində parlayan qığılcımlan duydu. Qız koftasını soyunanda Salatın Güləsərin alt paltarının da islaq olduğunu gördü. Onun yenicə ətə dolan ağ sinəsinə baxdı. Yaş köynək qızın yumru döşlərinə yapışmışdı. Bəzi yerlərdə ətlə paltar arasında hava qalmışdı. Ağ zolaqların arasında açıq-çəhrayı rəngə çalan bədəni görünürdü.
+Bu yüngüllük və şıtıxlıq Güləsərə də təsir etdi. Onun da çöhrəsi açıldı. Qaşlarını oynadıb gülümsündü. Salatın çırağın işığında onun yaşlı gözlərinin dərinliklərində parlayan qığılcımlan duydu. Qız koftasını soyunanda Salatın Güləsərin alt paltarının da islaq olduğunu gördü. Onun yenicə ətə dolan ağ sinəsinə baxdı. Yaş köynək qızın yumru döşlərinə yapışmışdı. Bəzi yerlərdə ətlə paltar arasında hava qalmışdı. Ağ zolaqların arasında açıq-çəhrayı rəngə çalan bədəni görünürdü.
 
 Salatının ürəyi çırpınırdı. Gicgahlarındakı damarlar nəbzinin ahənginə uyğun olaraq vurmağa başladı. Elə bil qızın sifətinə isti buğ verdilər. Yanaqları allanıb pörtdü. Birdən Güləsər də dayandı. Əlindəki donu sinəsinə tutub geri çəkildi.
 

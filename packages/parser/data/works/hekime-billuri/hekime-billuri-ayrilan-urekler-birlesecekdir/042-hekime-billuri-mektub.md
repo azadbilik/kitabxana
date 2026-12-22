@@ -43,7 +43,7 @@ Bircə sətir yazdı, ancaq bir sətir,
 Bu sətir bir kitab, qalın bir kitab,
 Orda könül açan min hörmət, xətir.
 
-– Divardan asdığım sazıma deymə!
+– Divardan asdığım sazıma dəymə!
 Mən onu bir səhər dindirəcəyəm.
 Mən sənə nisgilli məktublar deyil,
 Görüş müjdəsini göndərəcəyəm.

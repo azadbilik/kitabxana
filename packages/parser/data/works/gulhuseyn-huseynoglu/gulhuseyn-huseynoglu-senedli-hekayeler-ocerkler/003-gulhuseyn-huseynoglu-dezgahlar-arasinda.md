@@ -323,7 +323,7 @@ Qız uşağı anasına necə bağlanırsa, Çimnaz da Dostuxanıma elə bağlanm
 
 – Usta, bir söz də demək istəyirəm, amma bilmirəm deyim, ya yox?
 
-– Əgər tərəddüd edirsənsə, deməsən yaxşıdır. Çünki tərəddud edənlər əli aşından da olurlar, vəli aşından da.
+– Əgər tərəddüd edirsənsə, deməsən yaxşıdır. Çünki tərəddüd edənlər əli aşından da olurlar, vəli aşından da.
 
 – Usta, mən qəti fikirləşmişəm. Ancaq bilmirəm, siz nə deyəcəksiz!..
 

@@ -21,7 +21,7 @@ Bəli, Qriqore Vyeru adi görünən kiçik detallarda böyük mətləbləri niş
 
 “Ana” sözü yeganə sözdür ki, onunla “dil” sö-zünun arasında bərabərlik işarəsi qoymaq olar. Düşünürəm, anasına sevgisi, iztirab dolu sevgisi onun dilə, dilin də ona münasibətini formalaşdırıb, bu münasibəti az-az şairlərin yaradıcılığında rast gəlinəcək qədər doğmalaşdırıb, dil ona, o da dilə ana-oğul kimi isinişib. Sirr burdadı, məncə. Dil ona, ana oğluna rəva bildiyi qədər etibar edib. Çoxları hesab edir ki, dil şairin, yazıçının aləti, yaxud materialıdır. Əlbəttə, səhv edirlər. İnsanın fizikasından daha qədim olan söz/dil insanın deyil, insan sözün/dilin alətidir. Yeri gəlmişkən, mən əksər şeirləri sətri tərcümələr əsasında çevirmişəm və prosesdə bəzən rumın dostlarımdan xahiş edirəm ki, onlar mənim üçün “Köynəklər”, “İntizar”, “Bağışla”, “Vəsiyyət” şeirlərini qiraət etsinlər; dəfələrlə həm onların qiraətinə, həm də Vyerunun “Eminesku” rədifli uzun şeirinin müəllif qiraətinə, audioyazıya qulaq kəsilirdim, şeirlərə dalırdım, şeirlərin səs sırasına ki, bəlkə, hansısa gözdən qaçmış sirr mənim üçün açıla.
 
-Görəsən, nə cür belə yazmaq olardı: “– Valideynləriniz..? / – Anam, təkcə anam var indi. // – Adı nədir..? / – Ana. // – Bir işi varmı..? / – Yol çəkir gözləri. // Məhkum olunubmu? / – Bəli, bir neçə il təkadamlıq kamerada, öz içində” (“Şorğu vərəqəsi”).
+Görəsən, nə cür belə yazmaq olardı: “– Valideynləriniz..? / – Anam, təkcə anam var indi. // – Adı nədir..? / – Ana. // – Bir işi varmı..? / – Yol çəkir gözləri. // Məhkum olunubmu? / – Bəli, bir neçə il təkadamlıq kamerada, öz içində” (“Sorğu vərəqəsi”).
 
 Yaxud Emineskuya ithaf etdiyi “Vəsiyyət” şeiri necə belə bitə bilərdi:
 

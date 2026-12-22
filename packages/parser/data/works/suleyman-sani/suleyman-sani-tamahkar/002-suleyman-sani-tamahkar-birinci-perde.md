@@ -99,7 +99,7 @@ status: DRAFT
 
 **Qulu**. Ağa, bunu neynirsən?
 
-**Hacı Murad**. Çanına dərd edəcəyəm, səfeh oğlu səfeh! İndi durub mənnən silist edəcəkdir. Nə edəcəyəm, dırnaqlarımı kəsəcəyəm.
+**Hacı Murad**. Canına dərd edəcəyəm, səfeh oğlu səfeh! İndi durub mənnən silist edəcəkdir. Nə edəcəyəm, dırnaqlarımı kəsəcəyəm.
 
 **Qulu**. Ağa, bunnan mən ət döyürəm. Bu, dırnaq kəsməz.
 
@@ -181,7 +181,7 @@ status: DRAFT
 
 **Nabat**. Ağa, vallah, yalan deyir, inanma Quluya. Mən də sənin kimi gizlin, gündə ocaqda yumurta bişirib yeyirəm?
 
-**Qulu**. Ağa, Nabat qəndi doğrayanda çiblərinə doldurur.
+**Qulu**. Ağa, Nabat qəndi doğrayanda ciblərinə doldurur.
 
 **Hacı Murad**. Dayanın, kafir uşaqları, siz mənim evimə quldurluğa gəlmisiniz, mənim evimi tar-mar etmişsiniz. Mənim xəbərim yoxdur, bu saat sizin divanınızı edəcəyəm.
 

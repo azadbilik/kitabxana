@@ -253,7 +253,7 @@ Bir aydı görməmişəm.
 
 Həmişə də yollarda olardı, bu şikəstəni ondan eşidəndə soruşdum ki, Ay Udulu hey, evlisən, köçün-külfətin var?" Gülümsədi, dedi: neyşə yoxdu, yer ayrılıb yerdən çıxmamışam ki! Bir nökərçən də var elə təzə dil açıb, ayaq açıb, nənəsi də öyrədib, o irəli gələn kimi cumub üstümə ki, "qar yağır pillə-pillə, dədə, mənə qaqqa, billə". İndi bu səfər ona gərək saçaqlı qəndəf alam, billə ona deyir..."
 
-Qərəz ki, gözüm Udulu dəvəçidə qalıb, uşaqlar bu yankıların üstünü açıblar. Bir də nə gördüm, uşaqlar qışqırışır məni səsləyir. Sarı kürkün arasında iki zənən xeylağı, biri lap uşaqdı, on iki-on üç yaşında ola-olmaya. O biri bir az ahıl, amma elə də qoca-zad deyil, özü də elə cansızdı ki, bilmirsən dünən ölüb, israğa gün ölüb... Bu çöllü bəri-biyabanda arvad nə gəzir, ay Allah?! Birdən o bayaqkı nökərlər yadıma düşdü. Dedim, yazıqlar yəqin bu dəvəçiyə pənah gətiriblərmiş, ya da elə buna qoşulub qaçıblarmış. Qərəz üst-başlarından da görünürdü ki, fuğara- dılar. Dəvəci öz kürkün bunlara verib, qalıb yalınqat paltarda, bucuğazlar da ölməyiblərsə də, kürk arasında elə yarıcan donan kimidilər. Mən qananı, Udulu dəvəçi soyuğa can verən adam deyildi. Görünür nəsə başına ayrı qəziyyə gəlmişdi, neyçün ki, belə yerdə cənazənin uzanışı alahı cür idi. Donsaydı, dəvənin böyrünə, ya bir yerə qısılıb, büzüşüb qalardı. Busa əl-qolunu atmışdı, elə bil boğulmuşdu, gözləri də bərələ qalmışdı. Bir yasin oxuya-oxuya yazığın gözlərini örtdüm. Şəhid kimi elə ordaca ala-tələsik qəbir qazdırdıq. Suya, kəfənə tuta bilmədik. Təyəmmüm verib dəfn elətdirdim. Bunu da deyim ki, uşaqlar qəbir qazıncan mən zənənlərnən məşğul oldum. Qız uşağının qolunda tikili dördkünc bir şey var idi, bazubəndə oxşayırdı. Dua-pitiyə oxşamırdı. Keçə parçasıynan onların əl-ayaqlarını ovxalayıb isindirdik. Arvad hələm-hələm özünə gəlmədi. Qız isə tez gözlərini açıb, tanı- madığı adamları görəncən "ay ana" deyib yarımcan arvada sovxaşdı. Özü onun əl- ayağın, sinəsin-başın ovmağa başladı. Onda bizimkilər kənara çəkildilər. Sirr- sifətləri qara-quraya bulaşıq olsa da, oxşarları var idi, o saat bilinirdi ki, ana- baladılar. Mənim nədənsə əlim dinc solmuş qızılgül çıxdı. Kağızda, Ağa, sənin iki qəzəlinin əlyazması, özü də öz dəsti-xəttinlə, bilirsən ki, sənin xəttini yüz xətt içində tanıyıram. Tutiya kimi gözlərimə sürtdüm, öpdüm, biri "gül" rədifli, digəri "istər" rədifli qəzəllər idi.
+Qərəz ki, gözüm Udulu dəvəçidə qalıb, uşaqlar bu yankıların üstünü açıblar. Bir də nə gördüm, uşaqlar qışqırışır məni səsləyir. Sarı kürkün arasında iki zənən xeylağı, biri lap uşaqdı, on iki-on üç yaşında ola-olmaya. O biri bir az ahıl, amma elə də qoca-zad deyil, özü də elə cansızdı ki, bilmirsən dünən ölüb, israğa gün ölüb... Bu çöllü bəri-biyabanda arvad nə gəzir, ay Allah?! Birdən o bayaqkı nökərlər yadıma düşdü. Dedim, yazıqlar yəqin bu dəvəçiyə pənah gətiriblərmiş, ya da elə buna qoşulub qaçıblarmış. Qərəz üst-başlarından da görünürdü ki, fuğara- dılar. Dəvəçi öz kürkün bunlara verib, qalıb yalınqat paltarda, bucuğazlar da ölməyiblərsə də, kürk arasında elə yarıcan donan kimidilər. Mən qananı, Udulu dəvəçi soyuğa can verən adam deyildi. Görünür nəsə başına ayrı qəziyyə gəlmişdi, neyçün ki, belə yerdə cənazənin uzanışı alahı cür idi. Donsaydı, dəvənin böyrünə, ya bir yerə qısılıb, büzüşüb qalardı. Busa əl-qolunu atmışdı, elə bil boğulmuşdu, gözləri də bərələ qalmışdı. Bir yasin oxuya-oxuya yazığın gözlərini örtdüm. Şəhid kimi elə ordaca ala-tələsik qəbir qazdırdıq. Suya, kəfənə tuta bilmədik. Təyəmmüm verib dəfn elətdirdim. Bunu da deyim ki, uşaqlar qəbir qazıncan mən zənənlərnən məşğul oldum. Qız uşağının qolunda tikili dördkünc bir şey var idi, bazubəndə oxşayırdı. Dua-pitiyə oxşamırdı. Keçə parçasıynan onların əl-ayaqlarını ovxalayıb isindirdik. Arvad hələm-hələm özünə gəlmədi. Qız isə tez gözlərini açıb, tanı- madığı adamları görəncən "ay ana" deyib yarımcan arvada sovxaşdı. Özü onun əl- ayağın, sinəsin-başın ovmağa başladı. Onda bizimkilər kənara çəkildilər. Sirr- sifətləri qara-quraya bulaşıq olsa da, oxşarları var idi, o saat bilinirdi ki, ana- baladılar. Mənim nədənsə əlim dinc solmuş qızılgül çıxdı. Kağızda, Ağa, sənin iki qəzəlinin əlyazması, özü də öz dəsti-xəttinlə, bilirsən ki, sənin xəttini yüz xətt içində tanıyıram. Tutiya kimi gözlərimə sürtdüm, öpdüm, biri "gül" rədifli, digəri "istər" rədifli qəzəllər idi.
 
 Şair diksindi, bu hal Kərbəlayı Vəlinin nəzərindən qaçmadı, bundan sonra nə etmişdisə, "yersiz etməmişəmmiş, deməli, dürüst başa düşmüşəmmiş..." - deyə düşündü.
 
@@ -349,9 +349,9 @@ Sona dayana bilməyib Minasoltanın qabağında yerə çökdü, yenə ondakı ki
 
 – Kim deyir ki, alma ağacından gen düşər? Budu necə anam bədbəxt hələ bu yaşında Şirvana gətirib çıxartdı, özü ölüb getdi, məni əllərdə qoydu, indi mənim də öldüyüm gündür, Minasoltan amma sizə umudla gətirmişəm ki, yad əllərə düşməsin...
 
-Seyid Əzim özünü evə yetirəndə Sonanı yatağında rahatlamışdılar. İçəri girdi, pərişan-pərişan yasdığa dağılmış saclara, Səmərqənd kağızına dönmüş sifətə baxdı. Gözləri doldu, qapısını ilham pərisi, pərilər döyüb! Lənət sənə, fələk, lənət sənə, zəmanə, nə gündə döyüb qapımı? Elə ac, yalavacı tapar! Mənim kimi lüt şairin pərilər da bu kökdə olar! Məni nə günə qoydu zəmanə ki, pərimə bir gün aglasın?
+Seyid Əzim özünü evə yetirəndə Sonanı yatağında rahatlamışdılar. İçəri girdi, pərişan-pərişan yasdığa dağılmış saclara, Səmərqənd kağızına dönmüş sifətə baxdı. Gözləri doldu, qapısını ilham pərisi, pərilər döyüb! Lənət sənə, fələk, lənət sənə, zəmanə, nə gündə döyüb qapımı? Elə ac, yalavacı tapar! Mənim kimi lüt şairin pərilər da bu kökdə olar! Məni nə günə qoydu zəmanə ki, pərimə bir gün ağlasın?
 
-– Ağlama, Sona, nə uşağın, nə də məmənin ürəyini ağrıtma... Sən ki, dogulub böyüdüyün, içində azurğu ömür elədiyin zəmanəni yaxşı tanıyırsan...
+– Ağlama, Sona, nə uşağın, nə də məmənin ürəyini ağrıtma... Sən ki, doğulub böyüdüyün, içində azurğu ömür elədiyin zəmanəni yaxşı tanıyırsan...
 
 – Tanıyıram
 
@@ -448,7 +448,7 @@ Birdən Ceyran taxçaya yanaşdı, oradan bir zərf çıxarıb şairə uzatdı.
 
 – Ağa, Şirin gətirib...
 
-Şair zərfı açdı, Tərlandandı, dərhal duydu, barmaqlarını xəfıf hərəkəti ilə Ceyranın çənəsini sığalladı, yorğun gözlərinə baxdı, baxdı, heç bir söz deyə bilmədi. Dərindən köks ötürüb məktubu oxumağa başladı:
+Şair zərfi açdı, Tərlandandı, dərhal duydu, barmaqlarını xəfıf hərəkəti ilə Ceyranın çənəsini sığalladı, yorğun gözlərinə baxdı, baxdı, heç bir söz deyə bilmədi. Dərindən köks ötürüb məktubu oxumağa başladı:
 
 Nuri-çeşmim, əziz şairim!
 
@@ -480,7 +480,7 @@ Mən istəyirəm ki, Sonanın balasını özüm istədiyim kimi xoşbəxt elə �
 
 Bu xahişimə əməl etsən və yerinə yetirsən onda ömrüm uzunu sənə borclu olacam.
 
-Sənin tövsiyənlə "Əkinçi" qəzetini alıram. Bakılı tacir dostlarımdan Ağabba cənabları bura göndərir. Gözlərimiz aydın olsun ki, sənin də ordakı nəzmini böyük bir maraqla oxuduq. Hamımız binihəyat sevinmişik. Allah qələminə qüvvət, gözünə isıq versin. Sən millətin dərdini çəkənlərə indi dayaqsan, rəhnümasan, qardaşım!
+Sənin tövsiyənlə "Əkinçi" qəzetini alıram. Bakılı tacir dostlarımdan Ağabba cənabları bura göndərir. Gözlərimiz aydın olsun ki, sənin də ordakı nəzmini böyük bir maraqla oxuduq. Hamımız binihəyat sevinmişik. Allah qələminə qüvvət, gözünə işıq versin. Sən millətin dərdini çəkənlərə indi dayaqsan, rəhnümasan, qardaşım!
 
 Tərlan
 
@@ -500,13 +500,13 @@ Ceyran mehriban üzündə xəfif bir təbəssüm bəlirdi:
 
 – Yox, amma yazıq yaman xiffət eləyir. Anasız... Hey ovundururam, elə hey ağlayır...
 
-Seyid Əzim nə fıkirləşdisə birdən-birə dedi:
+Seyid Əzim nə fikirləşdisə birdən-birə dedi:
 
 – Ceyran, onun Eşqabadda dayısı varmış, Sonanın ölməyini eşidib, mənə o kağız yazıb, xahiş eləyir ki, onu ora göndərim. Sən məməmi də, qızı da yavaş- yavaş başa sal, hazırlıq gör, görüm mən Eşqabada gedən tap billəmmi?
 
 – Hayıf, yaxşı qız idi... Qalardı bizdə...
 
-– Yox, Ceyran, hər quşun öz yuvası! İndi ki, dayısı istəyir, saxlamaga haqqımız yoxdu. Bir də, orda özünü qohumu yanında biləcək, o qədər də sıxılmayacaq...
+– Yox, Ceyran, hər quşun öz yuvası! İndi ki, dayısı istəyir, saxlamağa haqqımız yoxdu. Bir də, orda özünü qohumu yanında biləcək, o qədər də sıxılmayacaq...
 
 Elə bu zaman Kəblə Mürvətin nalələri göyə ucaldı: "La ilahə illəllah..."
 
@@ -620,7 +620,7 @@ Seyyida, ölmənəm, aləmdə səsim var mənim!
 
 ...Təzə qələm, ağ kağız üzərində işlədikcə yeni-yeni, "Köpəyə ehsan verənlər, öz xeyrində olanda şeytanı belə müqəddəsləşdirənlərrüsvay edilirdi...
 
-Minasoltan gecə namazı üçün həyətə çıxanda hələ də Seyid Əzimin otagından işıq gəlirdi: "Yazır, cəddinə qurban olduğum, bu orucluqda da canına qəsd eləyir!" Ana təşvişlə otağa girdi:
+Minasoltan gecə namazı üçün həyətə çıxanda hələ də Seyid Əzimin otağından işıq gəlirdi: "Yazır, cəddinə qurban olduğum, bu orucluqda da canına qəsd eləyir!" Ana təşvişlə otağa girdi:
 
 – Ay bala, hələ yatmamısan? Haçanacan, ay bala? Yorulub usanmadın bəyəm?
 
@@ -683,7 +683,7 @@ Anası dalınca qırxhaçar camından su atırdı... Onun gözləri Ceyrana sata
 
 Şair axşamdan bəri uşaqlara o ki, var nağıl demiş, şeir oxumuş, lətifə söyləmişdi, amma "ac qılınca çapar", əlindən bir şey gəlməmişdi, o uşaqları ovundura bilməmişdi. "İlahi, nə yaman dərddir aclıq dərdi. İlahi, məni aclıqla imtahana çəkmə! Mən bu dilsiz-ağızsız körpələrin üzünə baxa bilmirəm. Mən Ceyranın solmuş simasını seyr eləyə bilmirəm. Anamın məndən gizlətdiyi baxışlarına nəzərim toqquşanda xəcalətdən yer ayrılmır ki, içinə girim".
 
-İndi artıq ana və nənənin dilə tutub ovundurduğu uşaqlar bitab düsüb uyumuş, səksəkəli, həyəcanlı bir yuxuya getmişdilər. "Ceyran, sübh əzanında deyirsən? Doğrudan? Şirin dayı gətirəcəy? Yox? Onda bəs kim? Xortdan? Damdabaca? (o vaxt uşaqlar lap kiçik idi) Eh, heç onlar da adama şey verər? Yəqin Ağam gedib alacay!.." Ana zəif təbəssüm, ehmal sığallarla bu xırda başları, incə ürəkləri ovundurmuşdu. Sonra Ceyranla məmə o biri evdə oturub nə isə pıçıldaşırdılar. Yəqin ki, dünən Şirini hardansa gətirdiyi azuğu lobyanı qaynatmaq haqqında məsləhətləşirlər. Gəlin deyirdi:
+İndi artıq ana və nənənin dilə tutub ovundurduğu uşaqlar bitab düşüb uyumuş, səksəkəli, həyəcanlı bir yuxuya getmişdilər. "Ceyran, sübh əzanında deyirsən? Doğrudan? Şirin dayı gətirəcəy? Yox? Onda bəs kim? Xortdan? Damdabaca? (o vaxt uşaqlar lap kiçik idi) Eh, heç onlar da adama şey verər? Yəqin Ağam gedib alacay!.." Ana zəif təbəssüm, ehmal sığallarla bu xırda başları, incə ürəkləri ovundurmuşdu. Sonra Ceyranla məmə o biri evdə oturub nə isə pıçıldaşırdılar. Yəqin ki, dünən Şirini hardansa gətirdiyi azuğu lobyanı qaynatmaq haqqında məsləhətləşirlər. Gəlin deyirdi:
 
 – Məmə, gəlsənəm, o boranını da kəsim vurum böyrünə, bir sıxma axta zoğalı da varımızdı, eləyim pırtdama-qəlyə.
 
@@ -722,7 +722,7 @@ Ana hər şeyi anladı...
 
 – Allah amanında... - O adəti bir hərəkətlə oğlunun ardınca bir cam su atdı...
 
-İrəlilədikcə indicə arxasınca göz yaşlarını gizləyib su atan ananın əziz surəti canlanır, o getdikcə bu surətdə qarşısında yol göstərən canlı-qanlı bir bələdçi kimi irəliləyirdi. Şairin ürəyi öykələnir, ananın halını düşünürdü: "Mənim anam, zəhmətkeş anam, cavanlığını, həyatının ən əziz günlərini yolumda qurban verən anam! Əvvəl məni, indi də balalarımı yiyələnib böyüdən, pərəstarım ana! Qadınların ən nəcibi, anaların ən şərəflisi, fədakarı anam! Əgər Məhəmmədin dinindən üz döndərsəm, cəddim rəsulallahın bütün fıkirlərini rədd edib, düşüncələrini inkar etmiş olsam belə, insanlara, xüsusən qadınlığa qarşı bütün haq- sızlıqları, zülmü, hicabı, cəhaləti ona tək bircə cümləsi üçün bağışlardım: "Əlcənnətü təhtə əqdamil-ümməhat" - behişt dedikləri yer anaların qədəmləri, ayaqları altındadır. Sənin kimi anaların, ana! Ana adını daşımağa layiq olan qadınların ən nəcibinə, sənə qurban olum, mənim arxam, köməyim ana!"
+İrəlilədikcə indicə arxasınca göz yaşlarını gizləyib su atan ananın əziz surəti canlanır, o getdikcə bu surətdə qarşısında yol göstərən canlı-qanlı bir bələdçi kimi irəliləyirdi. Şairin ürəyi öykələnir, ananın halını düşünürdü: "Mənim anam, zəhmətkeş anam, cavanlığını, həyatının ən əziz günlərini yolumda qurban verən anam! Əvvəl məni, indi də balalarımı yiyələnib böyüdən, pərəstarım ana! Qadınların ən nəcibi, anaların ən şərəflisi, fədakarı anam! Əgər Məhəmmədin dinindən üz döndərsəm, cəddim rəsulallahın bütün fikirlərini rədd edib, düşüncələrini inkar etmiş olsam belə, insanlara, xüsusən qadınlığa qarşı bütün haq- sızlıqları, zülmü, hicabı, cəhaləti ona tək bircə cümləsi üçün bağışlardım: "Əlcənnətü təhtə əqdamil-ümməhat" - behişt dedikləri yer anaların qədəmləri, ayaqları altındadır. Sənin kimi anaların, ana! Ana adını daşımağa layiq olan qadınların ən nəcibinə, sənə qurban olum, mənim arxam, köməyim ana!"
 
 Beş bayatım var, dostlar... beşi də ana diliylə qoşulub. Bir görün necə də yaraşır. Minasoltan anaya... Seyyidin anasına, şairin anasına...
 

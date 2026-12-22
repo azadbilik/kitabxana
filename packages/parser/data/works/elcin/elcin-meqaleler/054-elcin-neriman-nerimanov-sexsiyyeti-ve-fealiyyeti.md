@@ -59,7 +59,7 @@ Nəriman Nərimanov – xalq müəllimi, «Azərbaycan dilinin qısa qrammatikas
 
 Nəriman Nərimanov – Odessa Universitetinin tibb fakültəsini bitirmiş yüksək ixtisaslı həkim; əlbəttə, yüksək ixtisaslı bir həkim olmaq şərəfli işdir, amma bütün xalq tərəfindən «Bizim doktor» – deyə sevilmək isə, elə bilirəm ki, ondan az şərəfli bir iş deyil...
 
-«Bizim doktor»un – Nəriman Nərimanovun Bakının mazutdan, tüstüdən, hisdən-pasdan qaralmış «Qara şəhər» adlı hissəsində açdıgı xəstəxana adi xəstəxana deyildi, çünki bu xəstəxanada hökm sürən təmənnasız xidmət ehtirası, şövqü, burada görülən işlərin işığı, savabı, əslində, xəstəxana işçilərinin əyinlərinə geydikləri ağ xalatlar kimi bəyaz əməllərdən xəbər verirdi...
+«Bizim doktor»un – Nəriman Nərimanovun Bakının mazutdan, tüstüdən, hisdən-pasdan qaralmış «Qara şəhər» adlı hissəsində açdığı xəstəxana adi xəstəxana deyildi, çünki bu xəstəxanada hökm sürən təmənnasız xidmət ehtirası, şövqü, burada görülən işlərin işığı, savabı, əslində, xəstəxana işçilərinin əyinlərinə geydikləri ağ xalatlar kimi bəyaz əməllərdən xəbər verirdi...
 
 Nəriman Nərimanov – yüzlərlə felyetonların, məqalələrin, publisist yazıların müəllifi, Azərbaycan jurnalistika məktəbinin Həsən bəy Zərdabi, Cəlil Məmmədquluzadə, Əli bəy Hüseynzadə, Əhməd bəy Ağayev, Üzeyir bəy Hacıbəyov, Ömər Faiq Nemanzadə kimi görkəmli nümayəndələrindən biri...
 
@@ -131,7 +131,7 @@ caqdır».
 
 Partiyanın hakimiyyətdəki təcrübəsi belə bir mənzərə yaratmışdı və Nərimanov başqalarından (susanlardan və yaxud «yorğana bürün, elnən sürün» prinsipi ilə yaşayanlardan) fərqli olaraq, gördüklərini gizlətmirdi: «Mən bildirirəm ki, bir il bundan əvvəl Azərbaycanda hakimiyyət azərbaycanlı kütlələrinin sovet hakimiyyətinə ümumi rəğbəti ilə müdafiə edilirdisə, lakin hal-hazırda hakimiyyət yalnız süngü gücünə müdafiə edilir».
 
-Və o, ömrünün sonunda oğluna yazdıgı məktubda arxasında dəruni bir «Heyhat!..» pərişanlığı dayanmış bu sözləri söyləyirdi: «Mən sosial-demokrat idim, lakin bu təşkilat getdikcə daha çox idealdan uzaqlaşır...».
+Və o, ömrünün sonunda oğluna yazdığı məktubda arxasında dəruni bir «Heyhat!..» pərişanlığı dayanmış bu sözləri söyləyirdi: «Mən sosial-demokrat idim, lakin bu təşkilat getdikcə daha çox idealdan uzaqlaşır...».
 
 Azərbaycan tarixinin qəribə faktlarından biridir ki, o zaman Məmməd Əmin Rəsulzadə də gələcək müstəqil Azərbaycan Xalq Cümhuriyyətinin əsas yaradıcılarından biri _ kommunist əqidəsi və sosial-demokrat fəaliyyəti ilə seçilən bir gənc idi və Azərbaycanda ilk siyasi partiya olan «Hümmət»in də yaranmasında Məmməd Əmin bəyin işgüzarlığı və təşkilatçılıq istedadı az rol oynamamışdı...
 
@@ -279,7 +279,7 @@ Komitəsinə məruzə edəcək ki, qurultay onun Azərbaycandakı siyasətini ye
 
 Ömrü boyu şəxsi rahatlığının və firavanlığının bahasına (halbuki məşhur bir yazıçı, yaxud yüksək ixtisaslı bir həkim kimi, belə bir rahatlıq və firavanlıq üçün bütün imkanları yarada bilərdi!) apardığı ölüm-dirim mübarizələrində başı daşdan-daşa dəymiş və sonralar uğrunda vuruşduğu o ideyaların sən demə, tamam illüziyalar aləmindən ibarət olduğunu dərk edən, bu illüziyaların tar-mar olduğunu görən «bizim doktor»un– bu maarifçinin, milli təəssübkeşin və cəfakeşin gəldiyi son nəticə də qəti və birmənalıdır: «Mənimçün heç bir şəkk-şübhə yoxdur ki, AKP MK-sı Serqonun və Stalinin simasında biz türklərə etibar etmir və Azərbaycanın taleyini erməni daşnaklarına tapşırır».
 
-Əlbəttə, bu fikirlərin müqabilində mənim opponentlərim Nərimanovdan, xüsusən, XI ordunun Azərbaycanı işgal etməsi ilə, yaxud Gəncə üsyanının yatırılması ilə bağlı elə sitatlar da gətirə bilərlər ki (təəssüf ki, onlar da mövcuddur və Nərimanov bi-
+Əlbəttə, bu fikirlərin müqabilində mənim opponentlərim Nərimanovdan, xüsusən, XI ordunun Azərbaycanı işğal etməsi ilə, yaxud Gəncə üsyanının yatırılması ilə bağlı elə sitatlar da gətirə bilərlər ki (təəssüf ki, onlar da mövcuddur və Nərimanov bi-
 
 _
 
@@ -419,7 +419,7 @@ Nəriman Nərimanov Moskvada isə SİSTEMin tam əsiri idi.
 
 Moskvada işləyərkən Nərimanov bir neçə dəfə Stalinə rəsmi ərizə göndərib və səhhətini bəhanə gətirərək vəzifədən azad edilməsini, Bakıya qayıdıb yaradıcılıqla məşğul olmasına razılıq verməsini xahiş edib və təbii ki, SİSTEM də Stalinin simasında (ya da əksinə, Stalin də SİSTEMin simasında) «yox» deyib...
 
-O yubiley təntənələrindən düz bir ay sonra – 1925-ci ilin 19 martında Nəriman Nərimanov qəflətən vəfat etdi (bir atalar sozü yada düşür: «Ürək ətdəndir...»). Sovet İttifaqının bütün dövlət müəssisələrində iş dayandırıldı. Xarici İşlər Komissarlığının ölkənin xaricindəki bütün idarə və müəssisələrində iki günlük matəm elan edildi.
+O yubiley təntənələrindən düz bir ay sonra – 1925-ci ilin 19 martında Nəriman Nərimanov qəflətən vəfat etdi (bir atalar sözü yada düşür: «Ürək ətdəndir...»). Sovet İttifaqının bütün dövlət müəssisələrində iş dayandırıldı. Xarici İşlər Komissarlığının ölkənin xaricindəki bütün idarə və müəssisələrində iki günlük matəm elan edildi.
 
 Xalq yas içində idi və xalq bilmirdi ki, illər keçəcək, SİS-TEMin bəşəriyyətə zidd mahiyyətinin bütün çılpaqlığı ilə açılması mümkün olacaq və məlum olacaq ki, bu qəfil ölümün özünü də çox güman ki, o zaman dərin bir matəm içində Nərimanovun tabutu önündə dayanmış Stalinin əli ilə elə SİSTEM özü təşkil edib.
 

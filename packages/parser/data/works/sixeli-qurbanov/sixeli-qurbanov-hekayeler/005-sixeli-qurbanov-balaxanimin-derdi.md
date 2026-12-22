@@ -99,7 +99,7 @@ Həsənbala onu gözaltı süzüb soruşdu:
 
 Qonaq əlindəki şlyapanı oynada-oynada gülümsədi. Onun bütün hərəkətlərini izləyən Həsənbala hövsələsiz halda donquldandı:
 
-– Sən atanın göru, bircə o şlyapanı qoy bir yana, sonra oynadarsan. Sözünü de.
+– Sən atanın goru, bircə o şlyapanı qoy bir yana, sonra oynadarsan. Sözünü de.
 
 – Mümkün olsaydı... Məni bazaya...
 

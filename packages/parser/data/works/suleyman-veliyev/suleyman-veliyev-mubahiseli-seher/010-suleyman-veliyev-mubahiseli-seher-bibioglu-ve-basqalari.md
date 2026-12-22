@@ -157,7 +157,7 @@ Qucaqlaşdılar.
 
 – Bu böyük xoşbəxtlikdir!
 
-– Sən bu kupə kimi Abbas olmusan?
+– Sən bu küpə kimi Abbas olmusan?
 
 – Bəli.
 

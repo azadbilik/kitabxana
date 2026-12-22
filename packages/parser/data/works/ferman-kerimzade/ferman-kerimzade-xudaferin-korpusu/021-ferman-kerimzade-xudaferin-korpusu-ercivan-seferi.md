@@ -457,7 +457,7 @@ Fərrux Yasar hər şeyi tərəziyə qoyub ölçüb biçdi. Bəysunquru da, Sül
 
 – Təbriz taxtı. Onu da osmanlı sultanına sən verdin. Yoxsa Əhməd padşah Təbrizə girə bilməzdi. Mən hər şeyi bilirəm, Əbih Sultan. Rüstəm Mirzəyə kəmənd atıb Əhməd padşahın qabağına sürüyən, başına bıçaq çəkən kim olub? Sən olmusan. – Elə bil qoca şir qabaq qolunu qaldırdı, korşalmış caynağını ovuna tuşlayıb balalarına göstərdi.
 
-Əbih Sultanı yenə qorxu burüdü. Bu qoca tülkü gör nə qədər çox bilir ey. Bunları ona kim xəbər verir?
+Əbih Sultanı yenə qorxu bürüdü. Bu qoca tülkü gör nə qədər çox bilir ey. Bunları ona kim xəbər verir?
 
 – Sultan Bəyazidin qabağında kim dayana bilərdi. Rüstəm Mirzə eyş-işrətdə, öz kefində, xəzinə boş. Qoşunu haradan yığaydım? O cür silahlanmış ordunun qabağına nəynən çıxmaq olardı? Onlarda top adlı bir silah var, uzunluğu üç addım, barıt adlı bir şey doldururlar, üstünnən də yumru dəmir qoyurlar. Fitili var, yandırırlar. Bir də baxırsan elə partladı ki, adamın qulaqları tutuldu. Üç yüz addımlıqdakı atlıların hamısını pamal elədi. Bu şeytan əməlinin qabağında nə eləmək olar axı?!
 

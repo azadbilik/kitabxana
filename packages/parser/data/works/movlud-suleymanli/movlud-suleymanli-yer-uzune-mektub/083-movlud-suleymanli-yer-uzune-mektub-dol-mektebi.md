@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Döl ayı qoyun-quzunun doğum ayına deyilir...Döl məktəbi də döl ayında açılır. Döl ayında, deyərlər, kənddən-kəsəkdən süd qoxusu gələr. Döl ayı əsasən boz aya düşür, yəni yanvarın yarısından martın yarısınacan uzanır. El arasında deyərlər, döl ayında analar balalarını çox ictəyər. Uşaq mehirli, yəni uşağını çox istəyən gəlinlər uşagının ardınca dolananda deyərlər, döl ayınamı düşmüsən, uşağı ərkəsöyün böyüdəcəksən... Ona görə də məsəl var, “ ağacı kökündən qoru, uşağı ərköyünlükdən... Süleymanlı
+Döl ayı qoyun-quzunun doğum ayına deyilir...Döl məktəbi də döl ayında açılır. Döl ayında, deyərlər, kənddən-kəsəkdən süd qoxusu gələr. Döl ayı əsasən boz aya düşür, yəni yanvarın yarısından martın yarısınacan uzanır. El arasında deyərlər, döl ayında analar balalarını çox ictəyər. Uşaq mehirli, yəni uşağını çox istəyən gəlinlər uşağının ardınca dolananda deyərlər, döl ayınamı düşmüsən, uşağı ərkəsöyün böyüdəcəksən... Ona görə də məsəl var, “ ağacı kökündən qoru, uşağı ərköyünlükdən... Süleymanlı
 
 Döl ayı tərəkəmə məktəbinin sınaq, təcrübə ayıdır, əgər bir tərəkəmə döl ayının nə demək olduğunu bilmirsə, tərəkəmə deyil. Tərəkəmə suyu, torpağı, otu-çiçəyi necə anlayırsa dölü də elə anlayır; həmişə ona hazırdı, səhv etsə dölü baş tutmaz, o bu dərsi keçməlidir...
 

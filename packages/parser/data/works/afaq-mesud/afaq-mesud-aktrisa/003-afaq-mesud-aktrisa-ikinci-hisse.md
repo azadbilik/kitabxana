@@ -325,7 +325,7 @@ Möhtəşəm ildırım çaxıntıları. Zələzələ uğultsu, külək vıyılt�
 
 Məxmirə. (Saçları küləkdən bir-birinə qarışa-qarışa, səsi uğultunun içiylə əks-səda verir) İnsanlar başlarını itiriblər… hərə bir yana qaçır... Nə ana oğlunun hayındadı, nə qardaş bacının, nə ər arvadının...
 
-Şimşək və kulək uğultusu getdikcə güclənir. Külək hardansa sovurub gətirdiyi bir yığın müxtəlif rəngli əlcəkləri, papaqları, şərfləri və çətirləri «perrona» dağıdır. Qulam küləyin müqavimətindən laxlaya-laxlaya, səhrada azmış tək, Məxmirəni axtarır. «Məxmirə!!!» deyə qışqırırsa da, səsi uğultunun içində itib-batır. Uzaqlardan ötən sürət qatarının vahiməli fiti eşidilir. Qulam ayaq saxlayıb səs gələn tərəfə baxır.
+Şimşək və külək uğultusu getdikcə güclənir. Külək hardansa sovurub gətirdiyi bir yığın müxtəlif rəngli əlcəkləri, papaqları, şərfləri və çətirləri «perrona» dağıdır. Qulam küləyin müqavimətindən laxlaya-laxlaya, səhrada azmış tək, Məxmirəni axtarır. «Məxmirə!!!» deyə qışqırırsa da, səsi uğultunun içində itib-batır. Uzaqlardan ötən sürət qatarının vahiməli fiti eşidilir. Qulam ayaq saxlayıb səs gələn tərəfə baxır.
 
 Məxmirə. (Qulamı sezmir, küləyin müqavimətindən yerində laxlaya-laxlaya) …Bu məqam uca yüksəkliklərdən - qeybdən səda eşidilir!.. (Qarpız yeşiyinin üstünə dırmaşıb, bas səslə) Ey Adəmin övladları! (Səsi əks-səda verir. Küləyin uğultusu, şimşək çaxıntıları.) Siz yuxudasız!.. Qulaqlarınız da, gözləriniz də möhürlüdü…
 

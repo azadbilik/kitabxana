@@ -16,7 +16,7 @@ Bu gecə səhər bir saat az yatdı. Tramvaylar əsrin aktiv oğullarını göt�
 
 Müxtəlif yerlərdə eyni hədəfə, eyni cəbhəyə hücum başlandı. Qoca Volqa diksindi, qorxdu, sahil ləpələrlə doldu.
 
-7 xətdən hərəkət edən tramvaylar tələsdilər. Bilet soruşmadılar, zəng çalmadılar. Motorun çilovunu buraxdılar; 18 min tələbəni Volqanın ətəyinə tökdülər.
+7 xətdən hərəkət edən tramvaylar tələsdilər. Bilet soruşmadılar, zəng çalmadılar. Motorun cilovunu buraxdılar; 18 min tələbəni Volqanın ətəyinə tökdülər.
 
 Günəş tez çıxdı, mahnılarla yoğrulmuş, poladlarda qaynamış zəncir kimi bir-birini tamamlayan hərəkətləri salamladı.
 

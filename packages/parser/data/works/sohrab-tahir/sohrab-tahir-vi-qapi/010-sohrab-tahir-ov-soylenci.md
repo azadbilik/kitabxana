@@ -107,7 +107,7 @@ Mehcə deyir;-Vurma, ana yazıqdır,
 Ov həm yasdır, həm sevincdir ovçuya.
 
 Ovçu birdən dartım yayı buraxır,
-O, çeyranı vıyıldayan ox yaxır,
+O, ceyranı vıyıldayan ox yaxır,
 Ana aşır, bala çeyran qarıxır,
 Ov həm yasdır, həm sevincdir ovçuya.
 

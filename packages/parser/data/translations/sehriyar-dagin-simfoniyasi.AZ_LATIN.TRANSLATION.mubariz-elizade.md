@@ -286,7 +286,7 @@ Qara pərdə çəkib abı lövhəyə.
 Söyüdün kölgəsi bir dama düşmüş,
 Rəqsdə söyüdlə kölgə ötüşmüş.
 Tovlama hərlənir, o qızıl xətdən,
-Əlvan dairələr cəkilir həmən.
+Əlvan dairələr çəkilir həmən.
 Zivədən asılmış paltarlar hələ,
 Elə bil rəqs edir, vermiş əl-ələ.
 Kimi inək sağır, ocaq püfləyir,
@@ -392,7 +392,7 @@ Necə təmtəraqla vəsmə qaynatmış.
 Toyunda çalınmış zurna-balaban,
 Belə toy görməmiş hələ bir insan.
 Oyun çıxaran kim, at oynadan kim,
-Tonqal qalayan kim, tufəng atan kim.
+Tonqal qalayan kim, tüfəng atan kim.
 Zəri şəltə, tuman atlanır-düşür.
 Sağrılar yırğanır, məclis gülüşür.
 Ləzgi rəqsi edir qəmə-xəncərlə,
@@ -647,7 +647,7 @@ Bu deyər: "İgidsən, qoçaqsan, inan!".
 O deyər: "Bu canım heyana qurban!".
 Bu, şux bir maraldır, əndamı qəşəng,
 O, qoç bir igiddir, şikarı pələng.
-Bu, kəmənd zülfunə baxıb nazlanar,
+Bu, kəmənd zülfünə baxıb nazlanar,
 O öz qol gücüylə edər iftixar.
 O istər toy olsun, başlansın düyün,
 Bu susar, görünər həyadan küskün.
@@ -696,7 +696,7 @@ Gecə yuxu gələr, göz xumarlanar,
 Olar yorğunluqdan aləm biqərar.
 Gecə ana kimi açar qoynunu,
 Rahatlıq beşiyi bilərlər onu.
-Gecenin canında yuxu dərmanı,
+Gecənin canında yuxu dərmanı,
 Haq quşu oxuyar şirin dastanı.
 Onun peymanəsi gətirməz xumar,
 Bunun əfsanəsi qulağı oxşar.
@@ -750,7 +750,7 @@ O edir ariflər başına nisar,
 Baxır göz yaşına, coşğun təbimə,
 Tökür gövhərləri hey ətəyimə.
 Gecələr şairə gətirir zəfər,
-Aləmə nur saçır belə gecelər.
+Aləmə nur saçır belə gecələr.
 Şairin gecəsi şərəfdir, şandır,
 İlham güzgüsündə aləm əyandır.
 Açıqdır qapısı gecə fələyin,
@@ -993,7 +993,7 @@ Sürünər gah əli, gah dizi üstə,
 Əli yara olmuş, dizləri xəstə.
 Gah əli-ayağı tutar sütundan,
 
-Gah başı görüner bacadan bir an.
+Gah başı görünər bacadan bir an.
 Gah bir təkan ilə süst ayaqlan,
 Ağır əndamını dartar yuxan.
 Oturar bir uca dam üstdə, ağlar,
@@ -1001,7 +1001,7 @@ Görünən saraya könlünü bağlar.
 Bu haman cənnətin gözəl qəsridir,
 Behişt hurisinin əzəl qəsridir
 Burada yaşamış o füsunkar yar,
-Bəli, buradaydı o şux füsünkar.
+Bəli, buradaydı o şux füsunkar.
 Yarın zülfü kimi bükülmüş saray,
 Salıb fələklərə hiddətdən haray.
 Açıb aslan kimi ağzını eyvan,
@@ -1025,7 +1025,7 @@ Ki, göyün ayağı aciz qalacaq.
 Milçək o mənzilə çatarmı, heyhat,
 Ki, simurğ orada salmışdı qanad!
 Açıb mələk kimi qol-qanad insan,
-Pərilər qəsrində tutmusdur məkan.
+Pərilər qəsrində tutmuşdur məkan.
 Ağzını açaraq gözəl qəsrlər,
 Püstə ağzı ilə hekayə söylər.
 Varaqlarla dolmuş içi qönçənin,
@@ -1135,7 +1135,7 @@ Ehtiras orada pələngə oxşar,
 Çəkib budlarını pərgar qələmi,
 Qıçı zərifliyin cəmidir, cəmi.
 Dizləri qönçətək qəlbi edir bənd,
-Cüt bullur şaxəyə vurulmuş peyvənd.
+Cüt büllur şaxəyə vurulmuş peyvənd.
 Aşiq bu gözəli gördüyü zaman,
 Təşnə, həyat suyu tapmış sanarsan.
 Görər məməsini, heyrətdən donar,

@@ -218,7 +218,7 @@ Yenə Sən’an nə istiyor əcəba?
 Tək vəfa istərim də, və’də vəfa.
 
 Papas
-Nə demək istiyorsun? Izah et!
+Nə demək istiyorsun? İzah et!
 
 Şeyx Sən’an
 (azacıq hiddətli və e’tinasız)

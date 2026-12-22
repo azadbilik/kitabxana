@@ -423,7 +423,7 @@ Təbrizin qərb tərəfində yaşayan xalqa, bir ayın müddətində köçüb İ
 
 Lakin onlar nə qədər qəhrəman olsalar da, mübarizəni uzun müddət davam etdirə bilməyəcəklər. Çünki onlar rəhbərsizdirlər. Toğrul hələ Naxçıvan üzərinə hücuma başlamazdan əvvəl xalqın rəhbərlərini və iş bilən adamlarını həbs etdirmişdir.
 
-Mən özüm də xəstə olduğum üçün, evimdə həbsə alınmışam. Təbrizə tecili surətdə kömək verməyiniz lazımdır.
+Mən özüm də xəstə olduğum üçün, evimdə həbsə alınmışam. Təbrizə təcili surətdə kömək verməyiniz lazımdır.
 
 Üsyançı kəndləri dağıtmaq üçün Həmədandan böyük məncəniqlər gətirilməkdədir.
 

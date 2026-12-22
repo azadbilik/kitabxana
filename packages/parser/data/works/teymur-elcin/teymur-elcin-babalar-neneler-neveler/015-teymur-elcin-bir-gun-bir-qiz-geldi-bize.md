@@ -57,5 +57,5 @@ Qulaq asın,
 Yazdığımdan,
 Gördüyümdən deyim sizə.
 Bir nənənin,
-Bir babanın sevinçini
+Bir babanın sevincini
 Siz götürün özünüzə...

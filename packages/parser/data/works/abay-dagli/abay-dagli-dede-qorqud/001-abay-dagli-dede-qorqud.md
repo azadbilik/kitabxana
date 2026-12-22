@@ -1241,7 +1241,7 @@ ERMƏNİ: Nəymiş sizin o xanın sözü?
 
 RUMLU: Söylə, dinləyirik!
 
-DƏDƏ QORQUD: Xanımız barış istəyir. Siz bunu pozursunuz. Öncüllərimiz 'bizim ellərimizə qədər gəlmişlərdi. Bir hərəkət hazırlığı etdiyinizi də görürük. Qonşuluqda yaxşı bir şey deyil bu. Savaş cıxar, qan tökülər.
+DƏDƏ QORQUD: Xanımız barış istəyir. Siz bunu pozursunuz. Öncüllərimiz 'bizim ellərimizə qədər gəlmişlərdi. Bir hərəkət hazırlığı etdiyinizi də görürük. Qonşuluqda yaxşı bir şey deyil bu. Savaş çıxar, qan tökülər.
 
 GÜRCÜ: Qandanmı qorxursunuz?
 

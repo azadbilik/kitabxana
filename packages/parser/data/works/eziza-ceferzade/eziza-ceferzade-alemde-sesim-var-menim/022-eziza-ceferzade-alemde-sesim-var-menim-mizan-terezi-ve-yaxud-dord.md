@@ -72,14 +72,14 @@ Molla Qurbanqulu dizləri üstünə qalxıb əlini yuxarı qaldıranda məscidd�
 
 – Ağalar, cənab behiştməsnəd Ağaseyidəli ağa (məsciddən "rəhmət"səsi ucaldı) bir həlim, mülayim insan idi, onun həqpərəstliyin hamımız bilirik, bəli, bəli, bilirik. Mən bu saat şairin bir neçə şerilə sizin qulluğunuzda sübut edəcəyəm ki, o hətta cənab Ağaseyidəli ağanı da (yenə "rəhmət" səsi ucaldı) alladıb, xilafı-tövbə eləyib, günahi-əzimə batıb, bəli, batıb. Baxın!
 
-Burada öz kəskin hafızəsinə əmin olan Molla Qurbanqulu heç bir yazı-bayaz çıxarmadan sözünə davam etmək üçün bir anlıq sükut etdi. Hamının nəzərini, dostun da, düşmənin də diqqətini cəlb etdiyinə əmin olduqdan sonra boğazını arıtlayıb, sozünə davam etdi:
+Burada öz kəskin hafızəsinə əmin olan Molla Qurbanqulu heç bir yazı-bayaz çıxarmadan sözünə davam etmək üçün bir anlıq sükut etdi. Hamının nəzərini, dostun da, düşmənin də diqqətini cəlb etdiyinə əmin olduqdan sonra boğazını arıtlayıb, sözünə davam etdi:
 
 – Sizi böyük xudavəndi-aləmə and verirəm, ədalətlə diqqət buyurun:
 
 Peşimanəm ki, bir müddət qılıb vaiz sözün bavər,
 Bahari-ömrdə mey ülfətindən ictinab etdim.
 
-Bu nə deməkdir? Hansı şirvanlı bilmir ki, ona meydən tövbəni məhz Ağaseyid ağa verib! (Yenə "rəhmət" oxundu). Hazır göz qabagındadır ki, peşman olub, özü də boynuna alır ki, vaizin sözünə nahaq qulaq verib. Çox əcəb, bu onun öz işidi, özü bilən yaxşıdı. Deyə bilər-peşman olub, nə olsun, əhdini sındırmayıb ki! Əhdini sındırmağını mək istəyirsinizsə, buyurun:
+Bu nə deməkdir? Hansı şirvanlı bilmir ki, ona meydən tövbəni məhz Ağaseyid ağa verib! (Yenə "rəhmət" oxundu). Hazır göz qabağındadır ki, peşman olub, özü də boynuna alır ki, vaizin sözünə nahaq qulaq verib. Çox əcəb, bu onun öz işidi, özü bilən yaxşıdı. Deyə bilər-peşman olub, nə olsun, əhdini sındırmayıb ki! Əhdini sındırmağını mək istəyirsinizsə, buyurun:
 
 Meyi-nab ilə abad eylədim, səd şükür, can mülkün
 Əgərçi xaneyi-təqvamı aləmdə xərab etdim.
@@ -229,7 +229,7 @@ Pərilər soltanı dilləndi:
 
 – Hayıf ki, Yetim Hüseyn o ağır qış Hacı Soltan Hüseyn hamamının külxanında donub öldü. İndi mənim fotuma söz qoşan da olmayacaq, -deyə şair yaxası açıq yetimi təəssüf və həzin bir məhəbbətlə xatırladı.
 
-Şaırin xəyalı bir zaman haradasa yarımçıq qalmış mübahisəni indi davam etdirməyə başladı. O qəlbində də özü ilə deyişir, çarpışırdı:
+Şairin xəyalı bir zaman haradasa yarımçıq qalmış mübahisəni indi davam etdirməyə başladı. O qəlbində də özü ilə deyişir, çarpışırdı:
 
 – Mən qorxuram.
 
@@ -255,7 +255,7 @@ Birdən kiminlə isə nə zamansa yarımçıq qalmış, ipi-sapı çürümüş x
 
 – Bilirsənmi ki, bizim xalqın ziyahsı tez gördü, tez öyrəndi olur; ərəb gəlir, onun dilini, adətini, fars gəlir onunkunu, türk gəlir onunkunu götürür. İndi də bir başqasının yolunu, ərganını, şərabxorluğunu öyrənəcək...
 
-– Əbədən səhvsən... Əvvələn, bu fıkir özü kökündən düz deyil. Bizdə Ərəbistanın orta göbəyində yaşayıb öz doğma ana dilini, adətini mühafızə edən qəbilələr, şairlər var... Füzulini unutdun? Kərgüklüləri görmədin?
+– Əbədən səhvsən... Əvvələn, bu fıkir özü kökündən düz deyil. Bizdə Ərəbistanın orta göbəyində yaşayıb öz doğma ana dilini, adətini mühafizə edən qəbilələr, şairlər var... Füzulini unutdun? Kərgüklüləri görmədin?
 
 Sonra da Kərbəlada Nəcəf təhsili zamanı gördüyü, dönə-dönə ziyarət elədiyi məzar gözlərində canlandı. Bu onun çox sevdiyi Füzulinin məzarı idi... "Bütün qəzəllərimin sələfı, başlanğıcı, ilhamı Füzuli...
 
@@ -393,7 +393,7 @@ Seyyida, ölmənəm, aləmdə səsim var mənim...
 Mövti-cismani ilə sanma mənim ölməyimi,
 Seyyida, ölmənəm, aləmdə səsim var mənim...
 
-Şirvan ziyalıları bu beyti şair Hacı Seyid Əzim Şirvani yaradıcılıgı istiqamətləndirən, bütün ədəbi və ictimai fəaliyyətinə qiymət verən bir rəmz kimi qəbul etmişdilər.
+Şirvan ziyalıları bu beyti şair Hacı Seyid Əzim Şirvani yaradıcılığı istiqamətləndirən, bütün ədəbi və ictimai fəaliyyətinə qiymət verən bir rəmz kimi qəbul etmişdilər.
 
 Bu gün 8 ramazan 1305-ci il idi. Elə həmin gün şairin həmvətənlərindən, gənc qələm dostlarından biri olan Ağaəli Naseh, nazik dodaqlarını qəzəb və kədərlə sıxmış, mülayim ifadəli ağ bənizi boğulmuş, cənazə alayını müşayiət etdikcə düşünürdü: "Sevinməyin, şadlanmayın, ağalar! Seyid Əzim öldü - Seyyid ki, şeir ki, ölmədi, Vəfat edən Hacı Seyid Əzim Seyid Məhəmməd oğludur. - Əməl ki deyil! Siz, sağlığında onun özündən, kəlamından, öləndən sonra da cənazəsindən, cənazə alayından qorxursunuz və hələ çox da qorxacaqsınız!!! Bundan sonra da "öldü", deyə sevinməyin. Bundan hələ çox-çox sonra balalarınız mənzumələrini oxuyanda, satiralarını söyləyən Cavadın səsini eşidəndə, qəzəliyyatını xanəndələrin sövtündə dinləyəndə, kitablarını rəflərdə, nəsihətlərini çərəkə əvəzinə şagird əllərində görüb dəfən-dəfən boğulacaq, fovt olacaqsınız... hələ bu harasıdır?!"
 

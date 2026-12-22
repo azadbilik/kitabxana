@@ -181,7 +181,7 @@ Zərifə xala ayağa durub elə cəld mətbəxə getdi ki, Vasif Ramizə baxıb 
 
 Bir neçə saatdan sonra qohum-qardaş, tanış-biliş Zərifə xalakilə gəlib gözaydınlığı verdilər. Vasif adamlarla görüşərkən öpüşüb qucaqlaşmağı sevməzdi. Xüsusən kişilərlə. Bu yalnız adət və ən’ənə üçündürmü? Qucaqlaşma və öpüşmə?.. «Adamlar gəlişimdən nə tez xəbər tutdular, mənim nə çox qohum-əqrəbam varmış. Bəs onlar həyatımın dar günündə məni düşünürdülərmi? Kim bilir, bəlkə də mənə nifrət edirdilər».
 
-Gələnlərin içində ucaboylu, makintoş geymiş kök bir kişi Vasiflə daha təntənə ilə görüşdü. Bu onun xalası oğlu Balaxan idi. Vasifi hamıdan çox o öpdü. Hər ikisinin gözü yaşardı. Bu başqalarını da mütəessir etdi:
+Gələnlərin içində ucaboylu, makintoş geymiş kök bir kişi Vasiflə daha təntənə ilə görüşdü. Bu onun xalası oğlu Balaxan idi. Vasifi hamıdan çox o öpdü. Hər ikisinin gözü yaşardı. Bu başqalarını da mütəəssir etdi:
 
 – Əzizim, sən birdən getdin, birdən də gəldin.
 

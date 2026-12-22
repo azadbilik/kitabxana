@@ -1819,7 +1819,7 @@ Vur, itələ,
 Tut qapını,
 Kəs yolu.
 Mükafatın ya pul olar,
-Ya da reis “sağ olu”.
+Ya da rəis “sağ olu”.
 Dövlət bilir
 Kimdir onun
 Keşikçisi, dayağı:

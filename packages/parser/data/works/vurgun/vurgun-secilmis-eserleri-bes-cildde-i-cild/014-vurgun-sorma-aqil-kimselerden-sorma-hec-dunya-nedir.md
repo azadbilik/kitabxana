@@ -20,7 +20,7 @@ Böylə bir düstur qocalmış ideal olsun gərək!
 Bu kəlamın barəsində qilüqal olsun gərək!
 
 Çünki boşdur nalə qılmaq, çünki boşdur ahu-zar,
-Göz yaşindan gözlənən məlhəm mahal olsun gərək!
+Göz yaşından gözlənən məlhəm mahal olsun gərək!
 
 Aqil olmaq istəyənlər bir-birindən küsməsin,
 Əhli-haldan dəm vuran kəs əhli-hal olsun gərək!

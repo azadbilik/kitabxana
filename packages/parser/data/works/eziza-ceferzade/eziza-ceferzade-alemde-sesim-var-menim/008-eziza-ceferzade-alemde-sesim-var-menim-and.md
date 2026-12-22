@@ -15,7 +15,7 @@ Seyid Əzim bazara çıxdı. İndi artıq Şamaxının küçə və meydanları x
 
 Şəhərdə rus və erməni qızları ücün açılmış "Müqəddəs Nina" məktəbinin Tiflis şöbəsi fəaliyyət göstərirdi. Deyilənə görə Şamaxının bəzi nücəba qızlarından bu məktəblərdə oxumaq xəyalına düşənlər olduğu kimi, hətta bu məktəbdə dərs deyən müəllimlərin təsirilə cənab Mahmud ağanın xüsusi təhsil görmüş bibisi qızı Güllübəyim də, yeni qaydalı, xüsusi mollaxana kimi bir şey açmış, bir neçə qızı bu məktəbə cəlb etmişdi. Rus dilinə maraqnücəba, tacir qızları arasında elə dəb düşmüşdü ki, şəhərə gələn erməni və rus müəllimləri gündüz çıraqla axtarılır, böyük qiymətə, xüsusi zəhmət və tanışlıqla əldə edilirdi.
 
-Güllübəyim mollabacının məktəbi haqqında eşidəndə Seyid Əzimin ürəyi telləndi: "Afərin sənə, bacım, sən bizdən qeyrətli çıxdın, bizim oğlanlar üçün eləyə bilmədiyimizi, bəlkə sən öz hüquqsuz bacıların üçün əlaltından eləyə biləcəksən. Ah, kaş mən də belə bir iş görə bileydim, amma cifayda, oğlan məktəbini molla məktəbi adı ilə açmağın mənası və faydası yoxdur. Mən mütləq şəhərin nücəba, üləma və tüccan ilə əlaqəyə girməli, rəsmi icazə almalıyam... Bütün bunlar isə nə tələb eləyir, bu, bir Allaha məlumdur"....Aylar, illər bir-birini əvəz edirdi.
+Güllübəyim mollabacının məktəbi haqqında eşidəndə Seyid Əzimin ürəyi telləndi: "Afərin sənə, bacım, sən bizdən qeyrətli çıxdın, bizim oğlanlar üçün eləyə bilmədiyimizi, bəlkə sən öz hüquqsuz bacıların üçün əlaltından eləyə biləcəksən. Ah, kaş mən də belə bir iş görə bileydim, amma çifayda, oğlan məktəbini molla məktəbi adı ilə açmağın mənası və faydası yoxdur. Mən mütləq şəhərin nücəba, üləma və tüccan ilə əlaqəyə girməli, rəsmi icazə almalıyam... Bütün bunlar isə nə tələb eləyir, bu, bir Allaha məlumdur"....Aylar, illər bir-birini əvəz edirdi.
 
 ...Seyid Əzim öz məqsədini yaxın rəfıqlərinə açdı. Daha sonra o, məktəbdə şəriət dərslərini aparmaq üçün dostu molla Hüseyn Lətif oğlu ilə məsləhətləşdi, məktəbdə məhz şəriət dərsinin deyiləcəyi mollada xoş bir əhval oyatdı vo o, cavan dostunun təklifinə razılıq verdi. Bundan sonra Seyid Əzimin ən çətin işi rus dili məsələsi idi. O istə yirdi ki, məktəbdə şagirdlərə rus dili də öyrədilsin. O özü yaxın tanışlarının, xüsusilə Mahmud ağa, Aleksan bəy və başqalarının köməyilə rus dilini öyrənməyə başlamışdı. Amma çətinlik çəkirdi. Dilin ta uşaqlıqdan təlimi məsələsi zəruri idi. Doğrudur, məktəbdə rus dilinin təlim olunması bir çox valideyni bura uşaq verməkdən çəkindirəcəkdi; lakin bu dili və bu dildə yazılan zəngin ədəbiyyatı oxuyub öyrənmək, böyük bir aləmə göz açmaq üçün balaca həmvətənlərinə zəruri idi... Odur ki, şair dostlarından bir müəllimin məsləhətilə şəhər məktəbinin zəki şagirdlərindən sayılan Manveli gözaltılamışdı. İş baş tutsa onu rus dili müəllimi dəvət edəcək idi. Elə indidən atası ilə danışıb, razılığa gəlmişdi.
 
@@ -79,7 +79,7 @@ Tez yazıb hökmü verir qaziyi-şirinhərəkat.
 
 Bu tərəfdən verə məcbun olan üç danə manat,
 
-Filfövr yazdıgı hökmünü elər rədd qazi.
+Filfövr yazdığı hökmünü elər rədd qazi.
 
 Hər ikisi güldü. Cavad dedi;
 
@@ -161,7 +161,7 @@ Qapaqlı həmişəki yerində taxt üstündə oturub qəfəsələri ağırlıqda
 
 – Qalxma, qalxma, sən Allah, zəhmət çəkmə... Salaməleyk.
 
-– Ay əleykəssalam... heç dura bilirəm ki... yaman ağırlaşmışam, axund... Xoş gəlmisən, səfa ğətirmisən, sən də Məşədi Alış – ürəyində isə deyindi: "Bu qaraxəbərdən Allah xeyir xəbər göstərərmi? Görəsən, genə kürəkən-qaynata nə pəstaha açacaqlar, kimin evin yıxacaqlar? Allah özü şərlərindən saxlasın, sən öləsən heç Alışa məşədi deməyə də dilim gəlmir".
+– Ay əleykəssalam... heç dura bilirəm ki... yaman ağırlaşmışam, axund... Xoş gəlmisən, səfa gətirmisən, sən də Məşədi Alış – ürəyində isə deyindi: "Bu qaraxəbərdən Allah xeyir xəbər göstərərmi? Görəsən, genə kürəkən-qaynata nə pəstaha açacaqlar, kimin evin yıxacaqlar? Allah özü şərlərindən saxlasın, sən öləsən heç Alışa məşədi deməyə də dilim gəlmir".
 
 – Əli, bir Rəzini səslə, ağalara çay..,
 
@@ -183,7 +183,7 @@ Oturanların hamısı intizar içində gözlərini Molla Qurbanqulunun üzünə 
 
 – Hacı, Məşədi Alış da, özüm də eşitmişəm ki, bu təzələrin bir-birinin dalınca bağlanan təzə uşqolları elə yağışdan sonrakı göbələk kimi genə də bir-birinin dalıncan yerdən dombalıb çıxır... bəli, bəli, çıxır.
 
-Güllübəyim-kəsmiş elə getdi, İrza bəyinki belə getdi... indi də deyirlər ki, o naseyid Əzim təzə qaydada bir məktəb acmaq üçün dost-aşnaynan xosunlaşır, bəli, bəli, xosunlaşır... lap səhih xəbərdi...
+Güllübəyim-kəsmiş elə getdi, İrza bəyinki belə getdi... indi də deyirlər ki, o naseyid Əzim təzə qaydada bir məktəb açmaq üçün dost-aşnaynan xosunlaşır, bəli, bəli, xosunlaşır... lap səhih xəbərdi...
 
 – Nə danışırsan, canım? Onda pul hardeydi uşqol aça? Uşqolun bir aləm xərci, dərdi-azarı var.
 
@@ -225,7 +225,7 @@ Məşədi Alış söhbətə qarışdı:
 
 – Bu ola bilməz, əgər söz veribsə... - yenə də şübhə Hacı Qədiri dilləndirdi.
 
-Bu pir və ocaq dəlisi omründə Ağaseyidəli ağaya inanan kimi heç Allaha da inanmırdı.
+Bu pir və ocaq dəlisi ömründə Ağaseyidəli ağaya inanan kimi heç Allaha da inanmırdı.
 
 – Olar, olar, deyirlər ki, hələm onun uşqolunda urus dilindən də bir erməni dığası dərs verəcək; belə qayda qoyub...
 

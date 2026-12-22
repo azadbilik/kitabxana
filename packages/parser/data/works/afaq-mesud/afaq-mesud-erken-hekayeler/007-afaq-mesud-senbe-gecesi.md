@@ -18,7 +18,7 @@ Yatmamışdan qabaq üz-gözünün boyasını silməyi heç cür çatdırmırdı
 
 Hər axşam da hər şey ondan başlayırdı ki, işdən evə qayıtmağıyla, ayağını qapıdan içəri qoymağıyla ev işləri əri və uşaqlarıyla bir sonu olmayacaq qorxunc yuxu kimi üstünə tökülürdü…
 
-Anası onu görən kimi başını dəsmalla bağlayıb divarları tuta-tuta, ləngər vura-vura yataq otağına gedirdi. Elə gedirdi, elə bil bir daha geriyə qayıtmayacaqdı, yataq otağının qapısını elə bağlayırdı, elə bil o qapını bir daha açmayacaqdı. Elə bil otağın qapısını yox, içinə girib əbədilik yuxuya gedəcəyi qəsrin ağır qapılarını bağlayıb o biri uzdən kilidləyirdi, yatağına yox, yatağından da aşağıda - evin, uşaqların səsi eşidilməyən dərin quyuya girib orda ölürdü.
+Anası onu görən kimi başını dəsmalla bağlayıb divarları tuta-tuta, ləngər vura-vura yataq otağına gedirdi. Elə gedirdi, elə bil bir daha geriyə qayıtmayacaqdı, yataq otağının qapısını elə bağlayırdı, elə bil o qapını bir daha açmayacaqdı. Elə bil otağın qapısını yox, içinə girib əbədilik yuxuya gedəcəyi qəsrin ağır qapılarını bağlayıb o biri üzdən kilidləyirdi, yatağına yox, yatağından da aşağıda - evin, uşaqların səsi eşidilməyən dərin quyuya girib orda ölürdü.
 
 Anası hər axşam ayaqlarını beləcə yorğun-yorğun ardınca sürüyə-sürüyə yataq otağına gedəndə, özünü müttəhim kürsüsündə, üzünün hər xırda cizgisini bütün dəqiqliyi ilə göstərən gur projektorların işığı altında hiss eləyirdi. Çünki uşaqları dünyaya gələndən bəri qonum-qonşu, qohum-əqrəba ittiham və kinayə dolu baxışlarla ona elə baxırdılar, elə bil onu nə vaxtsa, lap bu yaxınlarda hansısa dəhşətli cinayətin üstündə yaxalamışdılar, ona deyiləsi sözlərini ürəklərində qəribə bir nisgillə elə saxlayırdılar, elə bil dillərinə gətirməklə nə isə daha dəhşətli bir cinayətin baiskarlarına çevrilməkdən qorxurdular. Yolda, ya həyətdə rastına çıxanlardan hansı birisə utanıb sıxıla-sıxıla, dişlərinin arasına sıxdığı sözlərini zorla dilə gətirə-gətirə:
 
@@ -48,7 +48,7 @@ Hər dəfə bu yerə gəlib çatanda, özünə haqq qazandırmaqdan ötrü fikir
 
 Uşaqlar da ki, böyümək bilmirdi, - gözləri əsəbilikdən qarala-qarala fikirləşib yorğanı başına çəkdi. Nə ona, nə anasına oxşamayan bu balaca, şıltaq məxluqların səhər-axşam anasının hövsələsini daralda-daralda, ömrünü çürüdə-çürüdə zıqqıldayıb, az qala, düz divara dırmaşmaqlarını təsəvvürünə gətirdi. Allah eləməmiş, anasına bir şey olsa, neyləyəcək?.. – fikirləşdi. Uşaqlarının ikisini də bir əli ilə boğub öldürəcək, anasının da, özünün də canını bu insan simalı cücülərdən qurtaracaq… və hər şey əvvəlki qaydasına - öz normal halına qayıdacaq.
 
-Bir də anası, Allah eləməmiş, yorğan-döşəyə düşsə, qonum-qonşunun, tanış-bilişin acıqlı baxışları üzünə zillənəcək, dörd bir yandan üstünə tuşlanan yuzlərlə şəhadət barmağının arxasından:
+Bir də anası, Allah eləməmiş, yorğan-döşəyə düşsə, qonum-qonşunun, tanış-bilişin acıqlı baxışları üzünə zillənəcək, dörd bir yandan üstünə tuşlanan yüzlərlə şəhadət barmağının arxasından:
 
 – Vicdansız!.. – deyə qışqıran səsləri göylərə ucalacaq...
 

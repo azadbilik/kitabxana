@@ -32,7 +32,7 @@ Bu millət, ay Baba, lap ittifaq edir, nə əcəb?
 Yox idi bir kişi cəmiyyətə qoyaydı məhəl;
 Odur ki, millət ələ almış idi cami-əcəl,
 Bax, indi səy eləyir hər nə varsa kor və keçəl.
-Özün bu millət içində sinaq edir, nə əcəb?
+Özün bu millət içində sınaq edir, nə əcəb?
 Bu millət, ay Baba, lap ittifaq edir, nə əcəb?
 
 Hamı dilər ki, ola millətin havadarı,

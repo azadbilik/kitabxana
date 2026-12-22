@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=34
 status: DRAFT
 ---
-“Volqa” markalı köhnə taksi maşını gözümə burnunu sallamış kimi göründü, yolun qırağında ləhləyirdi elə bil... rəngi-ruhu yaxşı olsa da əldən düsmüşdü tamam, dik maşın tapmaq olarmı dağ yerində, fikirləşdim... Buraların atalar sözüdü: “Aranın atına minmə, dağın maşınına,” təzə düzəldiblər, yaxşıdı amma. “Hər şey cəhənnəm, rəngi sarı
+“Volqa” markalı köhnə taksi maşını gözümə burnunu sallamış kimi göründü, yolun qırağında ləhləyirdi elə bil... rəngi-ruhu yaxşı olsa da əldən düşmüşdü tamam, dik maşın tapmaq olarmı dağ yerində, fikirləşdim... Buraların atalar sözüdü: “Aranın atına minmə, dağın maşınına,” təzə düzəldiblər, yaxşıdı amma. “Hər şey cəhənnəm, rəngi sarı
 
 olmayaydı ...” Boylandım, taksilərin hamısı bir
 
@@ -53,7 +53,7 @@ Maşının yerindən tərpənməyiylə sürücünün söyməyi bir oldu:
 
 durmuş bədəni var, gözünün rəngini tapmaq çətindi, yanakı bir də baxdım, elə bil göyü daha daraq görməmiş sıx saçları məftil kimidi, pəncərədən vuran güclü külək də tərpədə bilmir...çənəsinin
 
-q var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilisib, ya da arvad davasında
+q var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilişib, ya da arvad davasında
 
 cı rmaqlayı blar, deyə düşünürəm.
 
@@ -196,7 +196,7 @@ Birdən-birə belə dəyişməyim onu çaşdırdı, duruxub boynunu irəli uzatd
 
 -Cibindəki, nədi?
 
--Hec nə,- əlimi cibimə salıb cıxartdım, sevincək halda üstünə yeridim, biləyimnən yapışmaq istədi, mən onun qolundan tutub da çəkdim, əlim sürüşüb çıxdı, arxası üstə göylüyə yıxıldım, o da səntirlədi, amma yıxılmadı, tələsik qalxıb onun hücumunu gözlədim:
+-Hec nə,- əlimi cibimə salıb çıxartdım, sevincək halda üstünə yeridim, biləyimnən yapışmaq istədi, mən onun qolundan tutub da çəkdim, əlim sürüşüb çıxdı, arxası üstə göylüyə yıxıldım, o da səntirlədi, amma yıxılmadı, tələsik qalxıb onun hücumunu gözlədim:
 
 -Hıı, suplis eləmək istəyirdin, Bakıda öyrənmisən, həə?! İndi mən sənə göstərərəm, suplisi necə eləyirlər.
 
@@ -208,9 +208,9 @@ Yox, hücum eləsəm uduzaram, bir az da gözləyim. Qol-qola tutub bir-birimizi
 
 güləşdən heç xəbəri yoxmuş, eşşək kimi güclüdü amma. Nə isə, gözləməyə səbrim çatmadı, qollarını yana atıb arxasına keçmək istədim, alınmadı, necə oldusa,
 
-boynumu qoltuğunun altına salıb sıxdı, mən, o da belimdə əyilib ikiqat oldum, qulağımın dibində nəsə deyirdi, anlayası halda deyildim, mən onun ağırlığı altında qalmısdım, yarı bükülü, qanrılıb gözlərimi
+boynumu qoltuğunun altına salıb sıxdı, mən, o da belimdə əyilib ikiqat oldum, qulağımın dibində nəsə deyirdi, anlayası halda deyildim, mən onun ağırlığı altında qalmışdım, yarı bükülü, qanrılıb gözlərimi
 
-acanda onun üzünü gördüm, azacıq dikələ bilsəydim, başımdan aşağı sala bilərdim, boğula- boğula onu da fikirləşdim ki, bu niyə türkcəni osmanlı ləhcəsində danışır, dizlərim yerə dəyəndə özümə gəldim, gözlənilmədən saclarından yapışıb belimi dikəltdim, o, başımın üstündən aşıb yerə dəydi. Özümə gəlməmiş qolumnan tutub fırladı, köynəyimin bir yanı əlində qaldı, mən Dəvəuçan yarğanın qaşınacan yumalandım, göylükdə daş varmış belim daşa dəydi. O, bu dirəşməyi
+acanda onun üzünü gördüm, azacıq dikələ bilsəydim, başımdan aşağı sala bilərdim, boğula- boğula onu da fikirləşdim ki, bu niyə türkcəni osmanlı ləhcəsində danışır, dizlərim yerə dəyəndə özümə gəldim, gözlənilmədən saçlarından yapışıb belimi dikəltdim, o, başımın üstündən aşıb yerə dəydi. Özümə gəlməmiş qolumnan tutub fırladı, köynəyimin bir yanı əlində qaldı, mən Dəvəuçan yarğanın qaşınacan yumalandım, göylükdə daş varmış belim daşa dəydi. O, bu dirəşməyi
 
 gözləmədiyindən özündən çıxmışdı, qışqıra-qışqıra üstümə yüyrdü, çatan kimi ayaqlarımı qaldırdım, çiyinlərindən yapışıb başımın üstündən atdım, ikimiz də qucaqlaşmış halda dığarlanıb yarğan aşağı lilliyə
 

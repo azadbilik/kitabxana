@@ -21,7 +21,7 @@ Yaylaq bu il çox abad olmuşdur. Bir tərəfdə böyük klub tikilmiş, bir tə
 
 Qızıl əsgərlərin içərisində tə’lim və dərsdən başqa fikir edənlər çox az idi. Bütün yoldaşlar kimi 14-cü Suraxanı alayının qızıl əsgəri Dəmirqayanın da kefi kök idi.
 
-Dəmirqaya çalışqan olub, tənbəllik, filan bilməzdi. Hərbi nizamı və dərsləri yaxşı öyrənməyə çalışardı. Hətta gecələr bütün yoldaşlar yatanda, bu da əlaçsız taxtın üzərində uzanıb, gözlərini çadırın damına dikib, barmaqları ilə hesab öyrənərdi. Bunu görən yoldaşlar bə’zi vaxt elə bilərdilər ki, Dəmirqaya yoldaş sayıqlayır, amma belə deyildi. Dəmirqaya sayıqlamır, hesab öyrənərdi.
+Dəmirqaya çalışqan olub, tənbəllik, filan bilməzdi. Hərbi nizamı və dərsləri yaxşı öyrənməyə çalışardı. Hətta gecələr bütün yoldaşlar yatanda, bu da əlacsız taxtın üzərində uzanıb, gözlərini çadırın damına dikib, barmaqları ilə hesab öyrənərdi. Bunu görən yoldaşlar bə’zi vaxt elə bilərdilər ki, Dəmirqaya yoldaş sayıqlayır, amma belə deyildi. Dəmirqaya sayıqlamır, hesab öyrənərdi.
 
 Məsələn, hamı yatırkən, birdən Dəmirqaya səslənirdi:
 

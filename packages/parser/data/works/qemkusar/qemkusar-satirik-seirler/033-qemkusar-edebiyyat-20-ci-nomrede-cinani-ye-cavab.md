@@ -15,13 +15,13 @@ status: DRAFT
 Çox eybculuq etmə, məndən senə vəsiyyət,
 Sanma ki millətində bilmərrə yoxdu qeyrət.
 Osınanlılardan etmə bir bu qədər şikayət,
-Kilki-qəza yazıbdır bu metləbi ezəldə,
+Kilki-qəza yazıbdır bu mətləbi ezəldə,
 Bir eyib olar yəqinən dünyada hər gozəlde.
 
 Allahını sevorsən, hər eybi eyb sanma,
 Insaf, mürüvvət eylə, çox sözlərə inanma,
 Şam, Hələb, yəmənli vəhşisə də utanma,
-Kilki-qəza yazıbdır bu metləbi əzəldə,
+Kilki-qəza yazıbdır bu mətləbi əzəldə,
 Bir eyib olar mühəqqəq dünyada hər gözəldə.
 
 Tunis, Səvadən, Cəzair əhlin birəlli tutma,
@@ -30,11 +30,11 @@ Xalqm yuma babalm, çox da sözü uzatma,
 Kilki-qəza yazıbdır bu mətləbi əzəldə,
 Bir eyib olar müsəlləm dünyada hər gözəldə.
 
-Gerçi Mərakeş əhli bir yerdə girə keçdı,
+Gərçi Mərakeş əhli bir yerdə girə keçdı,
 Molla Əzizi qovdu Molla Həfıdi seçdi.
 Getdi o da Parijde cami-məhəbbət içdi,
 Kilki-qeza yazıbdır bu mətləbi ezəlde
-Bir eyib olar hemişə vazehdı hər gözəldə.
+Bir eyib olar həmişə vazehdı hər gözəldə.
 
 Tehranda gözləyirlər gərçi cülusi-şahı,
 Təbrizli qurmuş amma bir başqa dəstgahı,

@@ -24,7 +24,7 @@ Cahandar ağa atını girmədən salıb sahilə çıxanda enişdən gələn arab
 
 – A bala, a Tapdıq, arabanı yuxarıdan, girmədən sal. Qız qayasının alt tərəfindəki cələyə sür. Oradakı içi ovuq qovağı görmüsənmi? Həmin ağacın dibində maral var. Arabaya qoy gətir.
 
-Oğlan horultu ilə su içən kəlləri çubuqlayıb arabanı suya saldı. Təkərin dəmir şini xırda daşları əzib qıcırdadı. Su əvvəlcə təkərin topunu, sonra da cağları batırıb tara çıxanda təkərlərin qıcıltısı da çəkildi. Atını mahmızlayıb dikdirə qalxan Cahandar ağa qanrılıb geri baxdı.
+Oğlan horultu ilə su içən kəlləri çubuqlayıb arabanı suya saldı. Təkərin dəmir şini xırda daşları əzib qıcırdadı. Su əvvəlcə təkərin topunu, sonra da çağları batırıb tara çıxanda təkərlərin qıcıltısı da çəkildi. Atını mahmızlayıb dikdirə qalxan Cahandar ağa qanrılıb geri baxdı.
 
 – Ayə, yuxarıdan sür, yoxsa arabanı çiləkənə vurub döndərərsən. - Araba qarşıdakı cələdə gözdən itəndə, sahildən düz həyətlərinə çıxan cığırla birbaş evlərinə gəldi. Atdan düşüb nökərləri səslədi: - Ay uşaq, kim var, gəlin, atın yəhərini alın!
 

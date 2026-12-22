@@ -52,7 +52,7 @@ Gündüzümdə,
 gecəmdə -
 Evdən-eşikdən uzaq…
 Mən bir asi yalquzaq
-Qurd ulayır icimdə.
+Qurd ulayır içimdə.
 
 Dayan görüm, sən Allah,
 Yol yaratsın yaradan!
@@ -68,7 +68,7 @@ Biz küsü saxlamazdıq,
 İnciklik havasında
 Dilimiz işləməzdi.
 
-Hardan dogub bu duygu
+Hardan doğub bu duyğu
 Hardan gəlib bu sorğu;
 Ömrün hansı üzüdü? -
 Sən yoxsan bu dünyada
@@ -111,7 +111,7 @@ Məni də diksindirib.
 Dayan, sən Allah, dayan,
 Könlüm sınıq darıxqan.
 Çaxıb çox ildırımlar
-Çaylaq dası od tutub
+Çaylaq daşı od tutub
 Məni də yandırıblar.
 Göyün tagına baxma,
 Bulud qalıb, dan keçib.
@@ -121,7 +121,7 @@ Sinə dagıma baxma
 Xoş xəbər ol,
 xos çapar,
 
-Dur ayaga, umudum!
+Dur ayağa, umudum!
 Tut qolumdan sən apar:
 Gedim, təzədən gedim
 Ocagım yanan yerə.

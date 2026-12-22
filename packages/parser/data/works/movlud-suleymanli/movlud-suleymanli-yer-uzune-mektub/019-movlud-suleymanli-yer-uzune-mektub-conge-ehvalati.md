@@ -32,7 +32,7 @@ Oğlu deyir:
 
 Cavanlardan biri işin nə yerdə olduğunu anlayıb deyir:
 
--Abbas dayı, qız deyil, öküzdü, oküz...
+-Abbas dayı, qız deyil, öküzdü, öküz...
 
 Aşıq yenə bir şey başa düşmür, deyir:
 

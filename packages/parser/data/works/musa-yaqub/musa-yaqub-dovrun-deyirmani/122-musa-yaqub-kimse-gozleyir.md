@@ -34,7 +34,7 @@ Qaranquş yuvada - kimsə gözləyir.
 Yəqin tənhalıqdan bezib bu dəfə,
 Axır durub keçib qonşu tərəfə -
 Getdiyi yolla da dönüb gələcək
-Allah mələkləri goydən endirib
+Allah mələkləri göydən endirib
 O da hardan isə enib gələcək
 Məni o pünhanda kimsə gözləyir.
 

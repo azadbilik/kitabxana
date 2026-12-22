@@ -19,7 +19,7 @@ Yerdəyişmə qıvraq edər adamı.
 Güləşirdi Sona ilə Tayqulaq,
 Ot üstündə dığırlanıb qurdsayaq,
 At üstündə quştək uçub, çaparaq,
-Yıxıl-yıxıl ötüşürdü qacaraq,
+Yıxıl-yıxıl ötüşürdü qaçaraq,
 Yerdəyişmə qıvraq edər adamı.
 
 Boylu sona sevinirdi, gülürdü,

@@ -25,5 +25,5 @@ Durna, gəl qəbul et, sən bu çarpaşıq oyunu,
 Tənəli söz önündə bükmə zərif boynunu.
 Küsmə, sevdalı durnam, hər dərdimiz bəlli, gəl,
 Gəl birlikdə bulalım baş-başa təsəlli, gəl.
-Ğetmə durnam, getmə, dur, axı yollar dolaşıq,
+Getmə durnam, getmə, dur, axı yollar dolaşıq,
 Bir dinlə, bax nə diyor başı bəlalı aşıq...

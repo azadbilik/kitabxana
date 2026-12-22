@@ -18,5 +18,5 @@ O bəzən bir mələk, bəzən iblisdir,
 Çünki başdan-başa zövqdür, hissdir;
 Onda sevinclər var, iztirablar var.
 Bütün mənasilə etila, vüqar
-Həp ondan, qadindan, o gözəldəndir,
+Həp ondan, qadından, o gözəldəndir,
 Bu bır yeni deyil, bu əzəldəndir.

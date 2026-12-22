@@ -483,7 +483,7 @@ Leyla xanımın qəbrinin yanındakı qəbrə işıq çəkmişdilər, o, lampan�
 
 – Dünən Leyla xanım yuxuma girmişdi. Sənin də?
 
-– Yox... Bilirsən, katib olandan məndə qəribə vərdiş yaranıb; çox ciddi bir tədbir görəndə, kimisə cəzalandıranda həmin gün mütləq gəlib anamla məsləhətləşirəm, dərdləşirəm. Elə ki, anam mənə haqq qazandırır, sanki üstümdən dağ götürülür, gücüm də birə on qat artır. İkinci qəribəlik, qəribəlik nədir, mö’çüzə də ondadır ki, həmin gecə anam mütləq yuxuma girir.
+– Yox... Bilirsən, katib olandan məndə qəribə vərdiş yaranıb; çox ciddi bir tədbir görəndə, kimisə cəzalandıranda həmin gün mütləq gəlib anamla məsləhətləşirəm, dərdləşirəm. Elə ki, anam mənə haqq qazandırır, sanki üstümdən dağ götürülür, gücüm də birə on qat artır. İkinci qəribəlik, qəribəlik nədir, mö’cüzə də ondadır ki, həmin gecə anam mütləq yuxuma girir.
 
 – Rəhmətlik Leyla xala xeyirxah, həm də çox ədalətli adam idi.
 

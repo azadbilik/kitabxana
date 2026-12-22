@@ -120,7 +120,7 @@ Ağır gündə doğma, özgə nə demək.
 
 Yaxın gəldi benterklərin başçısı,
 Dedi: – Sərtüz peyğəmbərdir yazıçı,
-Məndə qalır onun türkçə yazısı,
+Məndə qalır onun türkcə yazısı,
 Ağır gündə doğma, özgə nə demək.
 
 Yara-yara, qıra-qıra keçdilər,
@@ -210,7 +210,7 @@ O, İrana kömək üçün can atır,
 Az qazanır, çox itirir tələsən.
 
 Deyir orda ölüm-dirim savaşdır,
-Muğlar, Saklar, Türklər döğma qardaşdır,
+Muğlar, Saklar, Türklər doğma qardaşdır,
 Turpar oğul, Besyar bizə Anaşdır,
 Nec olsa da İran bizə qardaşdır,
 Az qazanır, çox itirir tələsən.

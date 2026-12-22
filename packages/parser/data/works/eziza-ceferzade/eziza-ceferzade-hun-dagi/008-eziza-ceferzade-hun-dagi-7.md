@@ -19,7 +19,7 @@ Sonra... Sonra.... Budur Ayla elə bil ki, həmin gəlinlik geyimində ona doğr
 
 — Altuntellim...
 
-Ayla əllərini onun boynundan açmadan yavaş-yavaş sarışın ipəklərini dala, arxasına itələdi. Çənəsini Alptəkinin sinəsinə sürtə-sürtə, ər-igid ətrini çiyərlərinə çəkə-çəkə üzünü yuxarı, ona tərəf qaldırdı. Bir an əvvəl igidin gözlərindəki çağırışın mərhəmət hissilə əvəz olunduğunu görüncə təbəddülatın səbəbini anladı. Güclü igid zərif çiçəyi əzməklə, qoparmaqdan, soldurmaqdan qorxmuşdu. Ər igid incə gözəli incitməkdən ehtiyat etmişdi... Qız könlü qadın könlünə çevrildi. Dodaqlar incə-incə, oxşayan təmaslar oğlanın tüklü çənəsində gəzməyə başladı. Yavaşca yolu üzü yuxarı — qalın kişi dodaqlarına tərəf giziltilər yaya-yaya keçdi və... Və birləşdilər.
+Ayla əllərini onun boynundan açmadan yavaş-yavaş sarışın ipəklərini dala, arxasına itələdi. Çənəsini Alptəkinin sinəsinə sürtə-sürtə, ər-igid ətrini ciyərlərinə çəkə-çəkə üzünü yuxarı, ona tərəf qaldırdı. Bir an əvvəl igidin gözlərindəki çağırışın mərhəmət hissilə əvəz olunduğunu görüncə təbəddülatın səbəbini anladı. Güclü igid zərif çiçəyi əzməklə, qoparmaqdan, soldurmaqdan qorxmuşdu. Ər igid incə gözəli incitməkdən ehtiyat etmişdi... Qız könlü qadın könlünə çevrildi. Dodaqlar incə-incə, oxşayan təmaslar oğlanın tüklü çənəsində gəzməyə başladı. Yavaşca yolu üzü yuxarı — qalın kişi dodaqlarına tərəf giziltilər yaya-yaya keçdi və... Və birləşdilər.
 
 Zaman dayandı. Ürəklərin çırpıntısından, döyüntüsündən başqa bütün səslər, nəğmələr, çoban neylərinin sədası, quşların çəhiçəhi, atların kişnərtisi, qoçların mələrtisi... eşidilməz oldu. İki nəfəsin yaydığı hərarətdən, sıcaqlıqdan başqa bütün hisslər duyulmadı. Gözlər də yumuldu.
 

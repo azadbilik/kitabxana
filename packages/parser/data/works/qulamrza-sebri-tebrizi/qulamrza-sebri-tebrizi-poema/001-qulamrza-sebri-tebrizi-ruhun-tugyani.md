@@ -347,7 +347,7 @@ Bir qürur yaranmışdı insanlarda
 Qocalarda, gənclərdə, uşaqlarda,
 
 Mən də məktəbdə oxuyurdum,
-Duaları, seirləri öz dilimdə,
+Duaları, şeirləri öz dilimdə,
 Xatirimdədir öyrənməmişdik
 bir şeiri:
 «Daşları ləldi, qumları mərcan,

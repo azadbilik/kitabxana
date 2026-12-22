@@ -35,7 +35,7 @@ Qoy doymasın küləklər,
 Qoy oxusun küləklər,
 Qoy oynasın küləklər!
 
-Xəyalımdan gənçliyim
+Xəyalımdan gəncliyim
 Baxır mənə həsədlə.
 Yola saldım illəri
 Neçə qəmli həsrətlə.

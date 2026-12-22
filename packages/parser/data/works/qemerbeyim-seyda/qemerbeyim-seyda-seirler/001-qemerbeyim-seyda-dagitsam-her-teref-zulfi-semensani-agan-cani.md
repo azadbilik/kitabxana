@@ -28,5 +28,5 @@ Açılsam gər tutar qovğa bu dünyam, ağan canı.
 Lətafət mülkünün sultaniyəm, sen kimi Zibalər,
 Kənizi-mətbeximdir, et tamaşanı, ağan canı.
 
-Ləbi şekər, sözü şirin bu Şeyda tək hərifın var,
+Ləbi şəkər, sözü şirin bu Şeyda tək hərifın var,
 Əgər mümkün ola tərk et bu sevdam, ağan canı.

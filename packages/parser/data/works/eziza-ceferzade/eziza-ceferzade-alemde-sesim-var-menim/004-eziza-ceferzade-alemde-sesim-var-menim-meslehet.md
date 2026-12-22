@@ -53,7 +53,7 @@ Hacı maraqlandı:
 
 – Vallah, nə deyim, sən özün də elə məndən yaxşı bilirsən, amma özün də yaxşı bilirsən ki, zəmanə dəyişib, çox xarab olub dünya, axund ağa, əgər rəhmətlik xanın vaxtı olsaydı, bir sahatın içində, gedələrdən biriynən sifariş göndərib hər şeyi yerbəyer elərdim. Amma indi... Onun dalı böyüklərə bağlıdı, urusun da məhkəməsi, silisti üzündən açıq-açığına bir şey eləmək olmur. Elə cahılları da yoldan çıxardan budu...
 
-Molla, Hacının şübhəli danışmasından razı qalmadı. O yaxşı bilirdi ki, Şirvanda Mahmud ağaya heç kəs dəyib dolaşa bilməz, elə onun özü də qazanc mənbəyi kimi qiymətləndirdiyi Mahmud ağa ehsanlarından az bəhrələnmirdi. O bu gün buraya Mahmud ağa məsələsini həll etməyə gəlməmisdi, Hacı Əsəd nə qədər dövlətli və arxalı olsa da onun Mahmud ağa kimi adama gücü çatmazdı və bu lazım da deyildi. O, Tərlanın çəngiyə uymağını da Hacıya öz dili ilə çatdırmayacaq, "gördüm" deməyəcəkdi. Onun qurğusu ayrı idi. O Hacıdan da başqasının əli ilə o birisi qazanc mənbələrinə toxunmadan faydalanmaq fikrində idi.
+Molla, Hacının şübhəli danışmasından razı qalmadı. O yaxşı bilirdi ki, Şirvanda Mahmud ağaya heç kəs dəyib dolaşa bilməz, elə onun özü də qazanc mənbəyi kimi qiymətləndirdiyi Mahmud ağa ehsanlarından az bəhrələnmirdi. O bu gün buraya Mahmud ağa məsələsini həll etməyə gəlməmişdi, Hacı Əsəd nə qədər dövlətli və arxalı olsa da onun Mahmud ağa kimi adama gücü çatmazdı və bu lazım da deyildi. O, Tərlanın çəngiyə uymağını da Hacıya öz dili ilə çatdırmayacaq, "gördüm" deməyəcəkdi. Onun qurğusu ayrı idi. O Hacıdan da başqasının əli ilə o birisi qazanc mənbələrinə toxunmadan faydalanmaq fikrində idi.
 
 – Hacı ağa, məqsədim o deyil, bu urus evi yıxılmış axı bizim camaatı tanımır, bilmir ki, bura necə yerdi, adamları necə adamdı, hələ bir burda öz yerindəki məktəblərdən də açmaq fikrinə düşüb. Cahıl-cuhul qeyri yerlərə ayaq açır, gör-götür dünyasıdı. Onlar urus dilini,təzə məktəbi neynir axı? Hazır can kimi mədrəsələrimiz var, öz şəriətimizin yolu ilə getsək bu bizə kifayətdi, kifayətdi, kifayətdi bizə...
 
@@ -109,7 +109,7 @@ Hacı razılaşdı:
 
 Hacının ehtiyat etdiyi, eşitmək istəmədiyi söhbət başlandı. O heç bir şeylə də bunun qarşısını ala bilməyəcəkdi. O ürəyində Allaha, getdiyi Kəbəyə, üzünü sürtdüyü Həcərə yalvarırdı ki, Tərlanla bağlı yaman bir xəbər eşitməsin. Qəlbinin ən dərin bir guşəsində Tərlanın öz yeri, öz məhəbbəti var idi. Kişi atalıq məhəbbətinin bütün qüvvəsi ilə bu mövqeyi qoruyurdu, lakin, buna baxmayaraq, Tərlanın ölümünə razı olardı, şəriətə müxalif iş tutmasına razı olmazdı. Molla Qurbanqulu Hacını qızışdırmaq, vuracağı zərbəni daha kəskin etmək üçün bir an durdu, yerini daha da rahatladı, boğazını bir də artlayıb sözə başladı:
 
-– Hacı ağa, bu gunlərdə yəni beş-altı gün irəli iraq olsun, bir yaman xəbər eşitmişəm, vallah, elə bəddi ki, heç dilim də varmır. Əvvəl heç inanmadım, amma sonra təhqiq öyrənib, əmin oldum, indi Hacı qardaş, gərək çarəsini eləyək... eləyək gərək çarəsini...
+– Hacı ağa, bu günlərdə yəni beş-altı gün irəli iraq olsun, bir yaman xəbər eşitmişəm, vallah, elə bəddi ki, heç dilim də varmır. Əvvəl heç inanmadım, amma sonra təhqiq öyrənib, əmin oldum, indi Hacı qardaş, gərək çarəsini eləyək... eləyək gərək çarəsini...
 
 Hacının həyəcanı artdı:
 
@@ -311,7 +311,7 @@ Tərlan piyaləni qaldırıb gülümsədi:
 
 – Dədəmin və bir də Molla Qurbanqulunun gözündən İraq, əgər bilsələr - mən öldüm! Rza bəyin məktəbi isə ömürlük boş qaldı! O saat aləmə səs salacaqlar ki, "O məşrəbidi, şərab istemal eləyir, ona uşaq ki verdiz, özü kimi sərxoşlar yetişdirəcək övladlarınızdan".
 
-Bu sözə şair də gulümsədi, piyaləni əlinə alıb baxdı, xəfif bir təbəssümlə gözünün bərabərinə qaldırdı, baxışlarını dostu Mahmud ağayı zilləyib dedi:
+Bu sözə şair də gülümsədi, piyaləni əlinə alıb baxdı, xəfif bir təbəssümlə gözünün bərabərinə qaldırdı, baxışlarını dostu Mahmud ağayı zilləyib dedi:
 
 – Elə ona görə də gizlin adət eləmədən, az-az və xirədmənlərlə nuş etmək lazımdı badəni, necə ki, Xəyyam rəhmətüllah buyurubdu:
 

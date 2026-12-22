@@ -28,7 +28,7 @@ can oldu.
 
 İllər nə tez
 gəlib-keçdi,
-gənçliyi
+gəncliyi
 bir an oldu.
 
 Hər nəvəyə

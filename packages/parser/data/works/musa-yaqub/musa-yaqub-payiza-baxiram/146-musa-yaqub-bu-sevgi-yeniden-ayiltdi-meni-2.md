@@ -24,7 +24,7 @@ O şehli bədənin köynəyi oldum,
 Bu sevgi yenidən ayıltdı məni.
 
 Nə qədər oxusan kitabı bitməz,
-Sınağı, gunahı, savabı bitməz.
+Sınağı, günahı, savabı bitməz.
 Nəşəsi qutarmaz, əzabı bitməz,
 Bu sevgi yenidən ayıltdı məni.
 

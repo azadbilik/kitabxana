@@ -175,7 +175,7 @@ Eynşteyn. Yandı.
 
 Firəngiz xanım. Vay... yazıq iranlı!..
 
-Əsədulla. *(otaqda var-gəl edir)* Znaçit, ili, ili! İli, ili! Tak! Tak! O biri – pojar! Bəlkə heç bunnar olmayacaq? Görmürsən o kam... kampyüter rusca danışır?.. Amma indikindən mənim də gözüm çoxdan su içmir, bunnan bir şey çıxmayacaq! İli, ili! Druqoy pojar!.. Bəlkə Kişi təzədən qayıdacaq iş başına, hə?! Qayıdan kimi əlüstü satdıq onu, vallah, qayıtsa, vay halımıza! Dərimizə saman təpsə də azdı! Znaçit ili, ili! Bəlkə ruslar təzədən gəlib alaçaqlar buranı? Hə? Bəs onda?! Yox, vallah, billah, baş açmaq mümkün döyül! Mümkün döyül! *(Qışqırır.)* Fransa! Fransa! Fransa!
+Əsədulla. *(otaqda var-gəl edir)* Znaçit, ili, ili! İli, ili! Tak! Tak! O biri – pojar! Bəlkə heç bunnar olmayacaq? Görmürsən o kam... kampyüter rusca danışır?.. Amma indikindən mənim də gözüm çoxdan su içmir, bunnan bir şey çıxmayacaq! İli, ili! Druqoy pojar!.. Bəlkə Kişi təzədən qayıdacaq iş başına, hə?! Qayıdan kimi əlüstü satdıq onu, vallah, qayıtsa, vay halımıza! Dərimizə saman təpsə də azdı! Znaçit ili, ili! Bəlkə ruslar təzədən gəlib alacaqlar buranı? Hə? Bəs onda?! Yox, vallah, billah, baş açmaq mümkün döyül! Mümkün döyül! *(Qışqırır.)* Fransa! Fransa! Fransa!
 
 *(Pauza.)*
 

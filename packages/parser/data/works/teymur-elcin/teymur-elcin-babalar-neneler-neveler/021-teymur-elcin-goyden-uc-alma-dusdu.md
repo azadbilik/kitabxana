@@ -15,7 +15,7 @@ Nənə nağıl danışdı;
 Nağıl sizə tanışdır:
 Bir keçinin
 Üç çəpişin,
-Çanavarın nağılı.
+Canavarın nağılı.
 Dəcəllərin,
 Qoçaqların,
 Lap balaca

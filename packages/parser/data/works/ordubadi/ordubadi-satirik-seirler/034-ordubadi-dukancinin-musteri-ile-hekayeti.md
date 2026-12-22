@@ -49,5 +49,5 @@ Liza tazə şlyapa görüb eyləyir israr,
 Gülçöhrə tələb etmədə çadirşəbi-zərtar.
 Cəm eyləmişəm bunca məsarifləri mən də,
 Labüdd qalaraq yükləmişəm bir kisə qəndə.
-İşlər belədir, incıməsin müştəri qardaş,
+İşlər belədir, inciməsin müştəri qardaş,
 Çox istəmirəm, olsa yetər bir kasa bozbaş.

@@ -157,7 +157,7 @@ Vahid bu bəhanənin yersizliyini daha artıq hiss etdi:
 
 – Yəni ki, hökumətə vergi-filan verir!
 
-Sadıq təəccübdən dik qalxıb oturdu. Yenə qalxdı, hirsdən boğulmuş kimi, baxa-baxa qalxdı. Birdən sesləndi:
+Sadıq təəccübdən dik qalxıb oturdu. Yenə qalxdı, hirsdən boğulmuş kimi, baxa-baxa qalxdı. Birdən səsləndi:
 
 – Ədə, bəs vergi verınəsəm ispalkom mənə nə deyər? Bu nə sözdü? Hökumətimin qoyduğu vergini qəpiyinəcən ödəyirəm. Bu günah olur?
 
@@ -223,13 +223,13 @@ Komsomol haqqın vəkilidi. Nə əcəb sən sözünü yerinə çatdırmamısan?
 
 Vahid dedi:
 
-– O vaxta baxma. İndi olsa... Bir də rayon hara, Bakı hara. Yekə, derya kimi şəhərdir. Bir böyüyə şikayət eləmək üçün gərək neçə qapıdan keçəsən.
+– O vaxta baxma. İndi olsa... Bir də rayon hara, Bakı hara. Yekə, dərya kimi şəhərdir. Bir böyüyə şikayət eləmək üçün gərək neçə qapıdan keçəsən.
 
 – Əsil elə şikayətə baxan yer oradır. Şəhərə, raykoma hay sala bilmirdin ki, nahaq iş var, gəlin!
 
 – Hay salarsan, deyərlər xuliqanlıq eləyir, hay nədir?
 
-– İndi bəs fıkrin nədi, dərsi boşluyacaqsan?
+– İndi bəs fikrin nədi, dərsi boşluyacaqsan?
 
 – Dərsi niyə buraxıram. Bu məktəb olmasın o birisi olsun. Gərək elə Gəldiyevin murdar üzünə duram. Gedərəm Neft institutuna, həkimliyə. Ancaq ilin bu vaxtında heç yerə götürməzlər. Səntyabracan götürınəzlər.
 
@@ -247,7 +247,7 @@ Ayağa qalxdı:
 
 – Sən çayını iç, gəlirəm. Yəhya müəllimgilə dəyim görüm. Sən çayını iç, qayıdıram!
 
-Sadıq kişi yaxasını əli ilə örtmüş, qabağa tərəf əyilmiş halda soyuq küləyə qarşı gedir, gedə-gedə fıkirləşirdi: "Mənim oğlumu ata-baba üstündə qovmazlar. Biz əvvəldən əliqabarlıyıq. Pis oxumağına görə də olmaz. Həvəsli uşaqdır, kitabı üfürə-üfürə saylayır. Gecəsi-gündüzü dərsdir. Çaxır içən, şayka-maykaya qoşulan da deyil. Pis yol tanımır. Mən elə oğul böyütmərəm. Vahid quzu kimi uşaqdır. Qovsalar-qovmasalar, bir paxıllıq üstündə, gözgötürməzlikdən olacaq. Müsürman qardaşıq, mərdimazarlıq kimi dədə-baba sənətimiz var".
+Sadıq kişi yaxasını əli ilə örtmüş, qabağa tərəf əyilmiş halda soyuq küləyə qarşı gedir, gedə-gedə fikirləşirdi: "Mənim oğlumu ata-baba üstündə qovmazlar. Biz əvvəldən əliqabarlıyıq. Pis oxumağına görə də olmaz. Həvəsli uşaqdır, kitabı üfürə-üfürə saylayır. Gecəsi-gündüzü dərsdir. Çaxır içən, şayka-maykaya qoşulan da deyil. Pis yol tanımır. Mən elə oğul böyütmərəm. Vahid quzu kimi uşaqdır. Qovsalar-qovmasalar, bir paxıllıq üstündə, gözgötürməzlikdən olacaq. Müsürman qardaşıq, mərdimazarlıq kimi dədə-baba sənətimiz var".
 
 Sadıq kişi mərdimazardan çox çəkmişdi. Oğluna atılan bu daşın bədxahlar əlindən çıxdığı xəyalına gələndə əsəbiləşdi, qaşları düyüldü, addımlarını yeyinlətdi, ürəyində dedi: "Vahid bacarmasa da, mərdimazarın öhdəsindən özüm gələcəyəm! Hələ o qədər əldən düşməmişəm. Özüm sübuta yetirəcəyəm. Şura hökuməti haqq üstündə qurulub, haqqa zaval yoxdur! Lap səntirəcən getməyə varam!".
 
@@ -315,7 +315,7 @@ Doğrudur, direktor Vahidin məsələsi müzakirə olunan iclasa gəlmişdi. Anc
 
 İclasa ona görə gəlmişdi ki, müxtəsər bir məlumat versin, Vahid kimilərin məktəbdə təsadüfi olduğunu, deyənlər düz çıxsa hərifın əmr ilə kənar ediləcəyini komsomol bürosuna hiss etdirsin.
 
-Beləliklə, Verdiyev bir tərəfdən məsuliyyəti boynundan atmış, verilən "siqnallara" vaxtında qulaq asdığını isbat etmiş olurdu. İkinci tərəfdən də yaxın dostu Gəldiyevin könlünü alır, onun Vahid haqqındakı niyyətlərinə mane olmadığını bildirirdi. Üçüncü tərəfdən Verdiyev Vahidin qəbul işinin köhnə bir iş olduğunu, köhnə rəhbərlikdə bir səhv olduğunu söyləməklə özünün direktorluq vəzifəsində təmiz işləməyinə işarə edirdi. Dördüncüsü də bu idi ki, Vahidin işinə bu qədər diqqət və əhəmiyyət verildiyini görən başqa tələbələr, aydındır ki, "özlərini yığışdıracaq", "zabitəli" direktordan qorxub çəkinəcəklər. Bu da ki vəzifə başında, Verdiyevin fıkrincə, ən mühüm şərtdir.
+Beləliklə, Verdiyev bir tərəfdən məsuliyyəti boynundan atmış, verilən "siqnallara" vaxtında qulaq asdığını isbat etmiş olurdu. İkinci tərəfdən də yaxın dostu Gəldiyevin könlünü alır, onun Vahid haqqındakı niyyətlərinə mane olmadığını bildirirdi. Üçüncü tərəfdən Verdiyev Vahidin qəbul işinin köhnə bir iş olduğunu, köhnə rəhbərlikdə bir səhv olduğunu söyləməklə özünün direktorluq vəzifəsində təmiz işləməyinə işarə edirdi. Dördüncüsü də bu idi ki, Vahidin işinə bu qədər diqqət və əhəmiyyət verildiyini görən başqa tələbələr, aydındır ki, "özlərini yığışdıracaq", "zabitəli" direktordan qorxub çəkinəcəklər. Bu da ki vəzifə başında, Verdiyevin fikrincə, ən mühüm şərtdir.
 
 Nə isə, Verdiyev papirosunun kötüyünü söndürüb külqabına atdı, yoxlamasını belə başladı.
 
@@ -339,7 +339,7 @@ Muxtar onun üzünə baxdı: "Sss!" - deyə sükut istədiyini bildirdi.
 
 Sonra sözə başladı:
 
-– İki kəlmə də mən deyim. Vahid haqqında deyilənlər, elbət ki, bir ittifaq üzvü üçün arzu olıman hərəkətlər deyil. Ancaq yoldaşlar unutmasınlar ki, canlı bir insan, özü də gənc, dünən kənddən gəlmiş bir gənc haqqında, onun taleyi haqqında söhbət gedir...
+– İki kəlmə də mən deyim. Vahid haqqında deyilənlər, əlbət ki, bir ittifaq üzvü üçün arzu olıman hərəkətlər deyil. Ancaq yoldaşlar unutmasınlar ki, canlı bir insan, özü də gənc, dünən kənddən gəlmiş bir gənc haqqında, onun taleyi haqqında söhbət gedir...
 
 Gəldiyev Muxtarın sözünü lağa qoydu:
 

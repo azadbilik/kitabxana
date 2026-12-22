@@ -105,7 +105,7 @@ Aşıq Ayvazın sazı əlindəydi, astaca-astaca dınqıldadırdı.
 
 -Sazı əlindədisə cavabını verəcək. - Medallı kişi dedi, sakitcə.
 
--“Kəsiləsi başın ikən kəsəllər sünnətini...”- Aşıq Ayvaz bunu deyib bir ayaq yuxarı qalxdı, ayagının altına nəsə qoydu, deyəsən.
+-“Kəsiləsi başın ikən kəsəllər sünnətini...”- Aşıq Ayvaz bunu deyib bir ayaq yuxarı qalxdı, ayağının altına nəsə qoydu, deyəsən.
 
 Əvvəl heç kəs heç nə anlayammadı, duruxub bir-birnə baxdılar, birdən medallı kişi elə güldü, qonum- qonşuda kim vardı, hamısı bayıra çıxdı.
 
@@ -207,7 +207,7 @@ Dikəlib bir-birlərinə qarışa-qarışa güldülər.
 
 -İndi yüz kərə zəng eləyib öyrənib, gəldilər, gəlmədilər.
 
--Türkdən dönmə köpəyoğlu!... - Maşına doğru gəlirdilər, hərəsi varjapedin bir qolundan tutmuşdu. Varjapedin canında titrətmə vardı, bilmək olmazdı soyuqdandı, yoxsa əsəbdən.- Bu alçağın sözünə bax, rayona rəhbər seçiblər bunu, özü də erməni rayonuna, incitməyin deyir, türkləri... amma deyir, görərsiz, qoy getsinlər deyir, acınnan qırılacaqsınız. Heç olmasa elə eləyin ki, deyir, razılıqla getsinlər, yola salın, deyir. A köpəyoğlu, türk heç öz xoşuna evinnən çıxandı?- Maşına çata-çatda ayaq saxladı. - Mən onu yaxşı tanıyıram, anası da, özü də türklərin qucağında böyüyüb. Görmürsən, hara gedir aşıq oxudur.- Nə fikirləşdisə dönüb Apedə baxdı.-Səndə də var, o xasıyyət, türk toylarında aşıq oxudursan, yığışdır bu xasiyyətini. Mənim türk dostlarım bilirsiz kimlərdi, ancaq mollalar, sağlara mahnı oxuyanlar yox, ölülərə mahnı oxuyanlar...
+-Türkdən dönmə köpəyoğlu!... - Maşına doğru gəlirdilər, hərəsi varjapedin bir qolundan tutmuşdu. Varjapedin canında titrətmə vardı, bilmək olmazdı soyuqdandı, yoxsa əsəbdən.- Bu alçağın sözünə bax, rayona rəhbər seçiblər bunu, özü də erməni rayonuna, incitməyin deyir, türkləri... amma deyir, görərsiz, qoy getsinlər deyir, acınnan qırılacaqsınız. Heç olmasa elə eləyin ki, deyir, razılıqla getsinlər, yola salın, deyir. A köpəyoğlu, türk heç öz xoşuna evinnən çıxandı?- Maşına çata-çatda ayaq saxladı. - Mən onu yaxşı tanıyıram, anası da, özü də türklərin qucağında böyüyüb. Görmürsən, hara gedir aşıq oxudur.- Nə fikirləşdisə dönüb Apedə baxdı.-Səndə də var, o xasiyyət, türk toylarında aşıq oxudursan, yığışdır bu xasiyyətini. Mənim türk dostlarım bilirsiz kimlərdi, ancaq mollalar, sağlara mahnı oxuyanlar yox, ölülərə mahnı oxuyanlar...
 
 -Sağol, -dedilər, hınger varjaped, - sən hər şeyi dərinnən bilirsən. Sağlıq sənə!
 

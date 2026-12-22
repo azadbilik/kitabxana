@@ -106,7 +106,7 @@ Kimin nəyinə gərək.
 
 **13. Yeni il gecəsinin təkliyi**
 
-Yansa da gözlərdə çılçıraq kimi
+Yansa da gözlərdə çilçıraq kimi
 Mən indi bildim ki, kasıbmış dünya.
 Ömrün budağından oyuncaq kimi
 Bizi bir günlüyə asıbmış dünya.

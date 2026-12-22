@@ -98,7 +98,7 @@ Atadan, anadan söylə nəyin var?
 Çoxdan gömülmüşdür torpağa onlar,
 Üzlərini belə görməmişəm mən.
     -M ü ə l l i m**
-Harda yaşayırsan, nə iş görursən?
+Harda yaşayırsan, nə iş görürsən?
     -Q a y a**
 Bir az yaxşı deyil işimin adı,
 Bir cür keçirirəm mən də həyatı.
@@ -628,7 +628,7 @@ Bu axşam olduqca qəmlidir Qaya,
 Yenə dalmış kimi dərin xülyaya,
 Dolanır gözündə hansı səhnələr?
 Edir gövdəsinə başı ağırlıq,
-Muztərib dolaşır öz otağında.
+Müztərib dolaşır öz otağında.
 Yandırıb paprosu çəkmədə sıq-sıq,
 Bir xəyal dolaşır qaşqabağında.
 Bu xəyal ömrünün ilk sarvanıdır,

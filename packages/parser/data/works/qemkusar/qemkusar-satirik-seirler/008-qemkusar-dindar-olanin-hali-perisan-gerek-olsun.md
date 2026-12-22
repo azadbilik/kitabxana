@@ -17,15 +17,15 @@ Dindar olanın halı pərişan gerək olsun,
 
 Hər qövmə ləkəd-küb ola ger milləti-islam,
 Hər adəd-mezmum ilə kəndin qıla bədnam;
-Sixma ürəyin, eyləmə qəm, olmagilən xam,
+Sıxma ürəyin, eyləmə qəm, olmagilən xam,
 Bu tayife rizvanə şitaban gərək olsun.
 
 Mömin gərək alsın özünə ildə bir arvad,
 Damad arayıb kəndina, olsun həmi damad,
 Getsin Məşədə, kebləyə, qılsm ağasın yad,
-Cənnetdə də hemxabcyi-qılman gərək olsun.
+Cənnətdə də hemxabcyi-qılman gərək olsun.
 
-Qoysun başına moUa gəvək üç pud emmamə,
+Qoysun başına moUa gəvək üç pud əmmamə,
 Yay, qış ola əynində onun bir cürə camə,
 Ləbbadə və qurşaq ilə gəldikdə xüramə,
 Şalvarsız ayağında da tuman gərək olsun.

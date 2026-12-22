@@ -28,7 +28,7 @@ Xumar gəzir otaqda.
 Danlayır heyvanları,
 Deyir: utanın, barı,
 Özünü öymə, dovşan,
-Döşünə döymə, dövşan.
+Döşünə döymə, dovşan.
 Çıxarmırsan səsini,
 Bilməyirsən dərsini.
 Tənbəllərlə yox aram,

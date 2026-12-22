@@ -45,6 +45,6 @@ Atası sualedici nəzərlə Cəmiləyə baxanda o, bir istədi desin «yox», so
 
 – İsti yer lazımdı, ata, isti deyə cavab verdi.
 
-– Doğrudur, qızım, ancaq elə belə isti yox, isti ana qoynu, isti ana nəvazişi. Bunların isə anaları yoxdur. Bir balaca soyuq oldumu, o saat bir yerə yığışır, özləri üçün bu sayaq ana qoynu düzəldirlər... İndi kərək, qızım, sən cücələrinə elə baxasan ki, anasız olduqlarını hiss etməsinlər. Yadında saxla ki, körpə üçün dünyada ana qoynundan isti, rahat yer tapmaq cətindir.
+– Doğrudur, qızım, ancaq elə belə isti yox, isti ana qoynu, isti ana nəvazişi. Bunların isə anaları yoxdur. Bir balaca soyuq oldumu, o saat bir yerə yığışır, özləri üçün bu sayaq ana qoynu düzəldirlər... İndi kərək, qızım, sən cücələrinə elə baxasan ki, anasız olduqlarını hiss etməsinlər. Yadında saxla ki, körpə üçün dünyada ana qoynundan isti, rahat yer tapmaq çətindir.
 
 Atası gedəndən sonra, Cəmilə cücələrini yedizdirməyə başladı. Onu indi bir şey çox düşündürürdü: körsən o, cücələri üçün atasının dediyi rahatlığı yarada biləcəkmi?

@@ -319,7 +319,7 @@ Gülmirə soyuq bir ah çəkdi.
 
 «— Hə, düz deyirsən, Gülü»
 
-Orxan susdu. Arıq, soyuq əlini Gülmirənin isti sinəsində gəzdirdi. Gülmirə bihuş oldu. Əllərini belinə dolayıb sonsuz bir həvəs və həsrətlə özünə tərəf çəkdi. Vücudunda xoş bir ağrı, sonra gözəl bir gizilti duydu. «Ah» — deyib süstəldi, qolları Orxanın kürəyindən surüşüb yanına düşdü.
+Orxan susdu. Arıq, soyuq əlini Gülmirənin isti sinəsində gəzdirdi. Gülmirə bihuş oldu. Əllərini belinə dolayıb sonsuz bir həvəs və həsrətlə özünə tərəf çəkdi. Vücudunda xoş bir ağrı, sonra gözəl bir gizilti duydu. «Ah» — deyib süstəldi, qolları Orxanın kürəyindən sürüşüb yanına düşdü.
 
 «— Sən nə gözəlsən, Gülüm. Sən nə əvəzsizsən, nə doyulmazsan, Gülüm!»
 

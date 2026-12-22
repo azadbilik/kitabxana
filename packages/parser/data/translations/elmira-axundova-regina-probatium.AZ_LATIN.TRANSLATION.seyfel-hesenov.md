@@ -176,7 +176,7 @@ Nazir gələnə kimi Əsədov Cavanşirə özünü necə aparmalı, nə deməli 
 
 – Danış. Özün də heç nədən qorxma.
 
-Müstəntiqin gözlədiyinin əksinə olaraq, Cavanşir əvvəl dediklərini bir də təkrar etdi. Dedi ki, Əsgərovun qətlində iştirak etməyib və Ramiz Babayevin verdiyi bütün ifadələr ağ yalandır. Həmidov köksünü otürdü, ağır-ağır yerindən durdu və Cavanşirə «özünü yaxşı aparmağı», istintaqın bütün suallarına doğru cavab verməyi məsləhət gördü. Sonra tərs-tərs Əsədova baxdı və bu işlə «ciddi» məşğul olmağı, Nizami Musayevə isə ona hərtərəfli kömək etməyi tapşırdı.
+Müstəntiqin gözlədiyinin əksinə olaraq, Cavanşir əvvəl dediklərini bir də təkrar etdi. Dedi ki, Əsgərovun qətlində iştirak etməyib və Ramiz Babayevin verdiyi bütün ifadələr ağ yalandır. Həmidov köksünü ötürdü, ağır-ağır yerindən durdu və Cavanşirə «özünü yaxşı aparmağı», istintaqın bütün suallarına doğru cavab verməyi məsləhət gördü. Sonra tərs-tərs Əsədova baxdı və bu işlə «ciddi» məşğul olmağı, Nizami Musayevə isə ona hərtərəfli kömək etməyi tapşırdı.
 
 Nazir və idarə rəisi gedəndən sonra Malik və Vidadi Cavanşiri hirslə döyməyə başladılar.
 
@@ -283,7 +283,7 @@ Elxan ona çölə çıxmağı əmr etdi. Sonra isə yenə Cavanşiri dilə tutma
 
 – Mütləq, – Elxan cavab verdi. – İstəyirsən, diktafona yazaq, ya da videokameraya.
 
-O, otaqdan çıxdı və əlində bir diplomatla qayıtdı. Diplomatın içində videokamera var idi. Elxan kameranı qurmağa başladı, Vidadi isə Cavanşiri dilə tuturdu ki, hər şeyi olduğu kimi danışsın. Cavanşir Elxanın hər bir hərəkətini izləyirdi. Onun yadına körpə oğlu və... arxasına salınmış şuşə düşdü... Az qaldı inildəsin, dişini dişinə sıxdı.... Təsəvvürünə gətirdi ki, Miri və BTMİ-nin başqa əməkdaşları onu yenə ələ salırlar və alçaldırlar. Dərindən nəfəs aldı. Kameranın gözcüyü ona baxırdı. O, robot kimi danışmağa başladı...
+O, otaqdan çıxdı və əlində bir diplomatla qayıtdı. Diplomatın içində videokamera var idi. Elxan kameranı qurmağa başladı, Vidadi isə Cavanşiri dilə tuturdu ki, hər şeyi olduğu kimi danışsın. Cavanşir Elxanın hər bir hərəkətini izləyirdi. Onun yadına körpə oğlu və... arxasına salınmış şüşə düşdü... Az qaldı inildəsin, dişini dişinə sıxdı.... Təsəvvürünə gətirdi ki, Miri və BTMİ-nin başqa əməkdaşları onu yenə ələ salırlar və alçaldırlar. Dərindən nəfəs aldı. Kameranın gözcüyü ona baxırdı. O, robot kimi danışmağa başladı...
 
 – ...1992-ci ilin fevralında mən Şuşada, könüllülər batalyonunda xidmət edirdim. Ələkbər Əsgərov şəhərin komendantı, Nail Kazımov isə yefreytor rütbəsində bu
 
@@ -409,7 +409,7 @@ Cavanşir susurdu, təkcə yanaqlarından yaş axırdı. Nizami otaqdan çıxdı
 
 >>öldür, onsuz da mən buna daha tab gətirə bilmirəm».
 
-Zavallı, sadəlövh Cavanşirin ağlına da gəlmirdi ki, Nizami Musayev çox qəddar bir tamaşanı səhnələşdirmək qərarına gəlib (məşhur ssenarist olmaq istəyi onu rahat buraxmırdı. Effektli səhnələrdən yaman xoşu gəlirdi). O, bir neçə nəfəri içəri çağırdı, tapançasını qoburundan çıxartdı, qoruyucusunu açdı və stolun üstünə qoydu. «İndi özun özünü güllələyərsən!» – təmkinlə Cavanşirə dedi.
+Zavallı, sadəlövh Cavanşirin ağlına da gəlmirdi ki, Nizami Musayev çox qəddar bir tamaşanı səhnələşdirmək qərarına gəlib (məşhur ssenarist olmaq istəyi onu rahat buraxmırdı. Effektli səhnələrdən yaman xoşu gəlirdi). O, bir neçə nəfəri içəri çağırdı, tapançasını qoburundan çıxartdı, qoruyucusunu açdı və stolun üstünə qoydu. «İndi özün özünü güllələyərsən!» – təmkinlə Cavanşirə dedi.
 
 – Nə olar, mən hazıram... – Cavanşir başını aşağı saldı. – Ancaq yoldaşımla vidalaşmağa beş dəqiqə vaxt verin. Sonra mən bunu edərəm...
 

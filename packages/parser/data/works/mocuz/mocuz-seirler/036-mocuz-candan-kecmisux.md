@@ -28,7 +28,7 @@ Aləmi-meyxanəyə kəc baxma, oğlan, keç görax,
 Bir belə aləm tapammaz, gər, atan memar ola!
 Şeyxana, birahə getmaxdan xəyalım var mənim,
 Çıxmışam yoldan, onunçün qorxuram tərrar ola!
-Saqiya, çami dolandır başuva, ver, nuş edim,
+Saqiya, cami dolandır başuva, ver, nuş edim,
 Dərd-sərdən az qalır başım iki xərvar ola!
 Əhli-qeyrət cənkcur, dəvatələbdir daima,
 Ey cəmaət, qoymayın tiryakilər meyxar ola!

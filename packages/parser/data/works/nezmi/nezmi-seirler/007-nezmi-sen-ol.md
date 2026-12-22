@@ -14,7 +14,7 @@ status: DRAFT
 *Hacı Seyid Bağır Ağaya*
 
 Atılıb düşməyin əfsanədir, əfsanə, sən öl!
-Daha tə’sir eləməz sözlərin nisanə, sən öl!
+Daha tə’sir eləməz sözlərin nişanə, sən öl!
 
 Köhnə əfkarını əfkarımıza qatmakilən,
 Çürümüş məsləkini xalqa baha satmakilən,

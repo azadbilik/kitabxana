@@ -45,7 +45,7 @@ Mindiyarda durub aya qarşı tək,
 
 ***
 
-Ay dişləyir barmağının uçunu,
+Ay dişləyir barmağının ucunu,
 Belə gözəl görməyibdir Mindiyar.
 Günəş gedib, durub bulud dalında,
 Belə gözəl görməyibdir Mindiyar.
@@ -165,7 +165,7 @@ Gəlin gərək ana ola bir ildə.
 ***
 
 Sevənləri tanrı üçə çevirmir.
-Sevən cütü ayrı salar uçüncü.
+Sevən cütü ayrı salar üçüncü.
 Uşaq deyən eşidirdi bunları,
 Sevən cütü ayrı salar üçüncü.
 
@@ -183,7 +183,7 @@ Sevən cütü ayrı salar üçüncü.
 
 Ana açıq deyənmirdi oğluna,
 Oğul, gərək şah artarsız olmasın,
-Bir ölkənin gələçəyi bundadır.
+Bir ölkənin gələcəyi bundadır.
 Oğul, gərək şah artarsız olmasın.
 
 Mehcə buna sevinirdi bəlkə də,
@@ -271,7 +271,7 @@ Meşə dağa dırmaşarsa diridir.
 O, dağları alıb basıb qoynuna,
 Meşə dağa dırmaşarsa diridir.
 
-Bu çökəkdə, o yamaçda, o döşdə.
+Bu çökəkdə, o yamacda, o döşdə.
 Ağac kimi göyər, ucal hər işdə,
 Kövdən qızıl, yarpaqların gümüşdən,
 Meşə dağa dırmaşarsa diridir.

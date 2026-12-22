@@ -47,7 +47,7 @@ Kəndin uçuq-sökük komaları qatı qaranlıq içində can verirdi. Torpağa q
 
 – Əgər yatıblarsa, işləri bitdi! Əhməd xan arxası üzülməyən gücünə qürrələnirdi. Lakin ehtiyatı əldən buraxmırdı, karvansaraya isə səssiz girmək mümkün deyildi. Gecənin sakitliyində hər şey xəbərçilərə dönmüşdü. Lap Qarasu çayının özü də səsini ucaltmışdı. Çör-çöplər elə şıqqıldayırdı ki... Gecə quşları qəribə civilti ilə alçaqdan uçuşurdu. İlbizlər öz mahnıları ilə qaranlığı yenə doldurmuşdu. Bə’zi itlər hürə-hürə pişikləri qovub ağaca dırmaşdırırdı. Əgər xan fürsət tapsaydı, tərpənən, dil açan canlıları tutub nəfəsini kəsərdi. Əhməd xan əlində tüfəng yəhərdə oturmuşdu. O, döyüşə hazır vəziyyətdə idi. Qulağının biri karvansarada-rada, o biri isə dostu Kərbəlayı Çəfərdə idi.
 
-– Xan sağ olsun, o quldur ayıq olsa, bizə əl verməyəçək. Eytiyatlı olmalıyıq. Əhməd xanın kürəni Kərbəlayı Cəfərin köhləninin qulağını dişlədi. Sahibləri davakar atlarının cilovunu yığdılar. Əhməd xan hiddətlə pıçıldadı:
+– Xan sağ olsun, o quldur ayıq olsa, bizə əl verməyəcək. Eytiyatlı olmalıyıq. Əhməd xanın kürəni Kərbəlayı Cəfərin köhləninin qulağını dişlədi. Sahibləri davakar atlarının cilovunu yığdılar. Əhməd xan hiddətlə pıçıldadı:
 
 – Kərbəlayı, görəsən, o quldur köpək oğlu hansı evdə olar?
 
@@ -55,7 +55,7 @@ Kəndin uçuq-sökük komaları qatı qaranlıq içində can verirdi. Torpağa q
 
 Qaradağ tərəfdən ada-ada qara buludlar gəlib ayın, ulduzun qabağını kəsirdi. Əhməd xana da bu lazım idi. Ətrafa qaranlıq çökür, lakin bulud uzaqlaşan kimi karvansara yenə də işıqlaşırdı.
 
-Balaca bir otaq. Ayın məxmər işığı otağın dəmir barmaqlıqları arasından içəri süzülüb» anasının quçağında mışıldayan Arazın üzündə gəzir. Gözəl pənçərənin qabağında mürgüləyir. Nəbi isə patrondaşını balınc eyləyib. Amma gözləri açıqdır. Deyirdilər onun kirpiklərinin qapanan vaxtını görən olmayıb... Birdən hənirti alan Bozat ayağını yerə döyüb kişnədi. Nəbi hövlnak qalxdı.
+Balaca bir otaq. Ayın məxmər işığı otağın dəmir barmaqlıqları arasından içəri süzülüb» anasının qucağında mışıldayan Arazın üzündə gəzir. Gözəl pəncərənin qabağında mürgüləyir. Nəbi isə patrondaşını balınc eyləyib. Amma gözləri açıqdır. Deyirdilər onun kirpiklərinin qapanan vaxtını görən olmayıb... Birdən hənirti alan Bozat ayağını yerə döyüb kişnədi. Nəbi hövlnak qalxdı.
 
 Qaçaqlar atlandılar. Amansız bir döyüş başlandı. Əhməd xan öz qoşunu ilə qaçaqları məngənə kimi sıxırdı. Güllələr gecənin gözünü deşib ovcuna tökürdü. Karvansara çırtaçırt yanırdı. Elə bil heyvan gəl-ləsi ütürdülər. Od almış pişiklər miyoldaşır, dəvələr nərildəyir, atlar kişnəyir, itlər hürüşürdü. Xoruzlar isə lal olmuşdu.
 

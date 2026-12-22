@@ -103,7 +103,7 @@ Təsərrüfat müdirini gülmək tutdu:
 
 – Bəs mən nəyi deyirəm! O bizim hava büromuzdur!
 
-Hərənin bir şeyə təəşşüqü olur: biri geymək, biri gəzmək, biri vemək, biri teatr, rəqs istəyir. Qürbət xalanın isə ancaq bircə şevə təəşşüqü var: danışmaq! Deyəcəksiniz, danışmaq istəyən adam başqalarına diqqətlə qulaq asmaz! Axı Qürbət xalanın qulaq asmağı da danışmağa hazırlıq üçündür. Bilsə ki, eşitdiklərini danışa bilməyəcək, bir dəqiqə də qulaq asmaz!
+Hərənin bir şeyə təəşşüqü olur: biri geymək, biri gəzmək, biri vemək, biri teatr, rəqs istəyir. Qürbət xalanın isə ancaq bircə şeyə təəşşüqü var: danışmaq! Deyəcəksiniz, danışmaq istəyən adam başqalarına diqqətlə qulaq asmaz! Axı Qürbət xalanın qulaq asmağı da danışmağa hazırlıq üçündür. Bilsə ki, eşitdiklərini danışa bilməyəcək, bir dəqiqə də qulaq asmaz!
 
 Bir dəfə yerli komitə işçiləri yığıb qapını örtdü. Məktəbdə olub-keçən bir məsələ haqqında direktorun əmrini oxudu. Tapşırdı ki: "Söhbət buradan qırağa çıxmasın ha!" İclasdan sonra hərə öz işinə getdi. Amma Qürbət xala ilan vurmuş kimi, ikiqat büküldü, ürəyini tuta-tuta gəzdi. Bu gün burada olanları o deməsə, danışmasa, nə otura biləcək, nə də yata biləcəkdi. Söz bir ağır qurğuşun olub onun ürəyindən asılmışdı. İçində danışırdı, amma ağırlıq azalmırdı, daha da artırdı. Elə bil asılan daşı tərpədir, ürəyinin iplərini az qala qırırdılar: "Yox, dözəmmərəm! Söz, qarmmı dələcək!"
 

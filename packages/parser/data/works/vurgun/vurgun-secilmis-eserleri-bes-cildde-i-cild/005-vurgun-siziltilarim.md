@@ -19,7 +19,7 @@ Gəl çıxalım seyrə, günlər ötüşsün!
 
 Sürmədim bir həyat canlı dünyada,
 Şövkətli dünyada, qanlı dünyada,
-Şu* xəstə konlümdən qopan fəryada
+Şu* xəstə könlümdən qopan fəryada
 Bülbüllər dillənsin, güllər ötüşsün!
 
 Həsrətlər yorğunu, şikəstə könlüm,

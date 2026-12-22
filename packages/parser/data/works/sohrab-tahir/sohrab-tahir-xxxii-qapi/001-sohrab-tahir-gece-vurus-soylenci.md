@@ -226,7 +226,7 @@ Mindiyarla çox yaxınlıq saxlasın,
 Yannan gələn əl-ayaqlı baş olar.
 
 Salxım saqqal, topa birçək, qalın qaş,
-Uzun boyun, xirda burun, iri baş,
+Uzun boyun, xırda burun, iri baş,
 Qara gozlər soyuq daşdır, qara daş,
 Yannan gələn əl-ayaqlı baş olar.
 

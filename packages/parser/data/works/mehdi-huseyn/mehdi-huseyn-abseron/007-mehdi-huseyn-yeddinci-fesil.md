@@ -439,7 +439,7 @@ Səməndər haqlı idi. Tahir Lətifənin əlindən yanıqlı olduğu üçün, d
 
 – Bu saat deyər. Aha, özünündür!
 
-Doğrudan da Tahir dostluqdan, vəfadan, məhəbbətdən bəhs edən bu gözəl qoşmanı özü söyləmişdi. Paşanın mühazirəsində eşitdiyi hekayələrdən, xüsusilə gənc qvardiyaçıların fədakar dostluğundan nə qədər müteəssir olduğu bu qoşmadan aydın görünürdü. Şerin məzmunu çox sadə idi: tufanlı dənizdə qərq olmaq təhlükəsi də üz versə, dost yolunda canını əsirgəmə, çünki bizim həyatımız bu dostluq üzərində yüksəlir!
+Doğrudan da Tahir dostluqdan, vəfadan, məhəbbətdən bəhs edən bu gözəl qoşmanı özü söyləmişdi. Paşanın mühazirəsində eşitdiyi hekayələrdən, xüsusilə gənc qvardiyaçıların fədakar dostluğundan nə qədər mütəəssir olduğu bu qoşmadan aydın görünürdü. Şerin məzmunu çox sadə idi: tufanlı dənizdə qərq olmaq təhlükəsi də üz versə, dost yolunda canını əsirgəmə, çünki bizim həyatımız bu dostluq üzərində yüksəlir!
 
 Tahir qoşmanın son bəndini zilə çəkib oxumağına ara verəndə, salonda elə bil tufan qopdu. Hamı ondan bir də oxumağı xahiş elədi. Konferansye ortaya çıxıb mahnıya “duz” qatmağa belə ehtiyac görmədi.
 

@@ -580,7 +580,7 @@ Dədəm əməlli-başlı sağalmışdı. Rənginə qan gəlmişdi. Yaxşı, işt
 
 Dədəm, anam, mən və bacım Yaxşı da narahat və nigarandıq. Dədəm Bakı üçün darıxırdı. Anam ərindən yana nigaran idi ki, kişi yenə kənddən üz döndərəcəkdir. Mən bərk narahat idim ki, gələn il dövlətli oğlanları Gorusa gedib təhsillərini davam etdirəcəklər, mən isə kənddə də qalıb naxırçılıq eləyəcəyəm.
 
-Novruz bayramı qabaqkı illərə görə o qədər də gurrah keçmədi, həmişə “şah taxtında” əyləşib əmr verən, buyruq buyuran, acığı tutdugu şəxslərə şah divanı tutan qırmızısaqqal kişi azarlamışdı. Onun yerinə qoyulan yamac Əbülhəsən söz deyib yerindən tərpənincə gün bir qarış qalxırdı.
+Novruz bayramı qabaqkı illərə görə o qədər də gurrah keçmədi, həmişə “şah taxtında” əyləşib əmr verən, buyruq buyuran, acığı tutduğu şəxslərə şah divanı tutan qırmızısaqqal kişi azarlamışdı. Onun yerinə qoyulan yamac Əbülhəsən söz deyib yerindən tərpənincə gün bir qarış qalxırdı.
 
 Rəngli yumurta döyüşdürən, aşıqların çaldığı havalara sındırıb süzən, döşü sırıqlı malisgin arxalıqlarını ilk dəfə geyinib qız seçməyə gəlmiş cavanların oyundan ötrü sümükləri yanmışdı. Bunun müqabilində Qızılçiqdan çağırılmış aşıq dəstəsi cavanları şövqə gətirmək əvəzinə onların qanını qaralırdı. Gah havanı yanlış çalırdılar, hərdən oyunçu çıxmamış musiqini kəsirdilər. Arabir də yallı oynayan cavanların xahişini yerinə yetirməyib narazılıq törədirdilər.
 
@@ -1490,7 +1490,7 @@ Məktəb müdiri çağırıb mənə başsağlığı verdi. Getməyimi məsləhə
 
 İşimdəki dəqiqlik və intizam, canı-dildən çalışmaq və tapşırıqları müəyyən olunmuş vaxtda yerinə yetirmək dərslərimdə adət şəklinə düşmüşdü. Müəllimlərin xatirini hədsiz istəyirdim. Onlar məni əzizləyir, tez-tez tərifləyirdilər.
 
-Ürəyimdə bircə nisgil qalmışdı. İşdən çıxıb oxumağa gələndə usta Heydərin yanına gedib minnətdarlıq eləməmişdim. Günahımı yumalı, sədaqətimi doğrultmalı idim. Oktyabr inqilabının ildönümü münasibətilə çağırılmış təntənəli iclasda görüşdük. Doğrudur, usta mənimlə sərin görüşdü. Mən isə ürəyimin sönməz hərarəti ilə sərinliyini işıqlandırdım. Yanında oturub üzrxahlıq eləyəndə usta yavaşca gülümşünüb dedi:
+Ürəyimdə bircə nisgil qalmışdı. İşdən çıxıb oxumağa gələndə usta Heydərin yanına gedib minnətdarlıq eləməmişdim. Günahımı yumalı, sədaqətimi doğrultmalı idim. Oktyabr inqilabının ildönümü münasibətilə çağırılmış təntənəli iclasda görüşdük. Doğrudur, usta mənimlə sərin görüşdü. Mən isə ürəyimin sönməz hərarəti ilə sərinliyini işıqlandırdım. Yanında oturub üzrxahlıq eləyəndə usta yavaşca gülümsünüb dedi:
 
 – Həbib, bala, heç gözləməzdim ki, sən bu yola qurşanasan. Utancaq şəkildə olsa da ürək sözlərimi dilimə gətirdim:
 

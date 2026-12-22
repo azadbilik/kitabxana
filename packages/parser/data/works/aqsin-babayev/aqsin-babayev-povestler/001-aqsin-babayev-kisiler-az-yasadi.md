@@ -2891,7 +2891,7 @@ Sona nazlandı, «yox», dedi. Həsənəli təzədən çoşdu:
 
 – Ona nə qədər verdin?
 
-– Nə dəxli var. Bir də ki, mən hərif deyiləm. Yaxşı qazanıram, yaxşı xərcləyirəm, yaxşı da, sağlığıva, dostlarım var. Elə bir dostum rayonumuzun prokurorudur. Qılınçının dalı da kəsir, qabağı da...
+– Nə dəxli var. Bir də ki, mən hərif deyiləm. Yaxşı qazanıram, yaxşı xərcləyirəm, yaxşı da, sağlığıva, dostlarım var. Elə bir dostum rayonumuzun prokurorudur. Qılıncının dalı da kəsir, qabağı da...
 
 Sonanın gözü Həsənəlinin saatında, üstündə adının baş hərfi yazılmış üzüyündə, yazılı əllərində gəzdi.
 

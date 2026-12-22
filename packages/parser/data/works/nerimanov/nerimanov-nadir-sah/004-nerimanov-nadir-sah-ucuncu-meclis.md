@@ -57,7 +57,7 @@ DÖRDÜNCÜ GƏLİŞ
 M i r z ə  M e h d i  x a n. Əfqanıstandan məktub var.
 N a d i r. Aç oxu! (Nadir baxır, Mirzə ayaq ustə səslə oxuyur.)
 M i r z ə  M e h d i  x a n. "Süpəhsalar sağ olsun! Əfqanlar şücaət və rəşidliyinizi eşidiblər və fikrinizdən xəbərdar olublar ki, Xorasandan Əfqana üz qoyacaqsınız. Bu xəbər bunları təşvişə salıb, ciddi surətdə hazırlaşırlar. Məclis qurub əhd etdilər ki, Allahyar xanı zindandan xilas edib qoşunu ona tapşırsınlar. Təzə qalalar tikməyə mübaşirdirlər. Hər növlə çalışırlar ki, qabağınızı kəssinlər. Kəhrizi Allahyar xanın qoşunu tutubdur və oradan Fərmanabada atlı qoşun göndərib istəyirlər dal tərəfdən sizə mane olsunlar. Bu əhvalatları vacib bilib qulluğu-şərifinizə məlum edirəm. Şərif xan."
-N a d i r. Başımdakı fikrimi bu xəbər busbütün dəyişdirdi. (Fikrə gedir.) Hər nə olmuş-olsa gərəkdir bu gün sistanlılarla qurtaram. Mirzə! Sən çıx yuxarı, tamaşa et davanı başlıyıram.  (Hazırlaşır. Mirzə çıxır, uca səslə.) Şeypur! (Şeypur səslənir, dişqarıda qilu-qal düşür.) Əvvəlinci foc, sağ tərəfdən! İkinci foc, sol tərəfdən! Üçüncü, daldan hazır olun! (Nadir əli ilə işarə edir, şeypur çalınır. Uca səslə.) Allah! Allah! Allah!
+N a d i r. Başımdakı fikrimi bu xəbər büsbütün dəyişdirdi. (Fikrə gedir.) Hər nə olmuş-olsa gərəkdir bu gün sistanlılarla qurtaram. Mirzə! Sən çıx yuxarı, tamaşa et davanı başlıyıram.  (Hazırlaşır. Mirzə çıxır, uca səslə.) Şeypur! (Şeypur səslənir, dişqarıda qilu-qal düşür.) Əvvəlinci foc, sağ tərəfdən! İkinci foc, sol tərəfdən! Üçüncü, daldan hazır olun! (Nadir əli ilə işarə edir, şeypur çalınır. Uca səslə.) Allah! Allah! Allah!
 
 PƏRDƏ
 

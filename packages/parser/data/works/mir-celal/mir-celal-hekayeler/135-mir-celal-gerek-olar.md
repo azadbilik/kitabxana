@@ -114,7 +114,7 @@ Mürsəl doğrudan da məni çağırdı. Mətləbi açıb danışdı. Budur mən
 
 – Bunlar hamısı gərək olur.
 
-Bəzən mən lap hövsələdən çıxıram, evi ütil daxmasına oxşadan bu qadınla az qalıram bir yad kimi reftar edəm. Anam mənalı-mənalı üzümə baxır. Sonra başımı sığallayır.
+Bəzən mən lap hövsələdən çıxıram, evi ütil daxmasına oxşadan bu qadınla az qalıram bir yad kimi rəftar edəm. Anam mənalı-mənalı üzümə baxır. Sonra başımı sığallayır.
 
 – Oğul, - deyir, - ev-eşik yığmaq asan deyil. Sən hələ uşaqsan, hələ dabanınla qapı açmamışsan. Sən bilmirsən ki, adam hər bir mismar üçün, bir iynə, bir şüşə üçün məəttəl qalır. Adam öz şeyinin qədrini bilər! Nə olar köhnə olanda. Köhnənin köhnə, sınığın sınıq yeri var, təzənin də təzə. Niyə atıram, dəli-zad olmamışam ki, malımı çölə atam! Bir kənarda durub, məndən kira-zad istəmir ki, təzə nəlbəkini qonaq qabağına qoyaram, ucuzunda özüm çay içərəm, köhnəsini də bağda işlədərəm...
 

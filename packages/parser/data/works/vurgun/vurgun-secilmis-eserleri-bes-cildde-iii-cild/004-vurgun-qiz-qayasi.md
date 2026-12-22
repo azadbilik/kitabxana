@@ -58,7 +58,7 @@ Unutdum əbədi sizi dünyada.
 Bəzən o günləri gətirib yada,
 Keçdiyim yollara baxıb gülürəm,
 Nələr çəkdiyimi indi bilirəm...
-Mən Cıdır düzünü gordüyüm zaman
+Mən Cıdır düzünü gördüyüm zaman
 Keçmişəm gecələr Çanaqqaladan;
 Orda dinməmişəm bir qız səsini,
 Bülbülün Qarabağ şikəstəsini.
@@ -106,7 +106,7 @@ Sirrini verməmiş ulduza, Aya..."
 Buludlar töküldü qaş-qabağından.
 Ey ana torpağı! Ey əziz Vətən!
 Bilirəm dünyada gözlərinlə sən
-Nə odlar gormüsən! Bu bir həqiqət,
+Nə odlar görmüsən! Bu bir həqiqət,
 Lakin küsənməmiş sənə təbiət!
 Burda qurutmuşdur böyük saraylar,
 Onlara sirr açıb ulduzlar, aylar.

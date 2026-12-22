@@ -261,7 +261,7 @@ Usta Həlim:
 
 – Mənim bir tanışım var, ə’la bak düzəldir. Tapşıraram ona,— dedi.
 
-Usta Həlim özünü stulun birinə yıxdı, təklifsiz-zadsız, çayın da birini qabağına çəkdi. Çiçək gördü Həlim bu oturuşla tez durub gedənə oxşamır. Bir balaca qazan dolusu xörək bişirib üçünə, dörd nimçəyə çəksə, heç kim doymayacaq. Həm də bilirdi Həlimin xasiyyətini, xörək az olanda çörəyin hər dilimini ovçunda dürməkləyib bircə udumluq eləyirdi. O yeməyə başlasa, səhərə bir tikə də çörək qalmazdı. Çiçək gərək sübh tezdən durub çörək almağa gedəydi. Niyə axı?! Hamısı puldur, hamısı cibdən gedir.
+Usta Həlim özünü stulun birinə yıxdı, təklifsiz-zadsız, çayın da birini qabağına çəkdi. Çiçək gördü Həlim bu oturuşla tez durub gedənə oxşamır. Bir balaca qazan dolusu xörək bişirib üçünə, dörd nimçəyə çəksə, heç kim doymayacaq. Həm də bilirdi Həlimin xasiyyətini, xörək az olanda çörəyin hər dilimini ovcunda dürməkləyib bircə udumluq eləyirdi. O yeməyə başlasa, səhərə bir tikə də çörək qalmazdı. Çiçək gərək sübh tezdən durub çörək almağa gedəydi. Niyə axı?! Hamısı puldur, hamısı cibdən gedir.
 
 Çiçək Həlimi hamamxanaya çağırdı:
 

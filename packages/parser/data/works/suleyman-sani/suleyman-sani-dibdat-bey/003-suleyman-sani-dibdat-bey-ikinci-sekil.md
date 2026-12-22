@@ -97,7 +97,7 @@ status: DRAFT
 
 **Hamı**. Tez ol, ver.
 
-**Səfdərqulu bəy**. Görünür, bir Saşa bəyə borçum yoxdur.
+**Səfdərqulu bəy**. Görünür, bir Saşa bəyə borcum yoxdur.
 
 **Saşa bəy**. Kela, necə yoxdur. Ağlamayan uşağa süd verməzlər? Dünən gecə özün demədinmi, Saşa, bu banki aparsam sənə əlli manat dəsxoş verəcəyəm. Apardın, amma vermədin. Kela, kişinin sözü bir olar.
 

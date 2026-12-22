@@ -140,7 +140,7 @@ Qadın Fəxrəddini gördüyü zaman ona yaxınlaşıb soruşdu:
 
 Gəmiçi Fəxrəddindən bu sözü eşidərkən dedi:
 
-– Görünür ki, mənim möhtərəm ağam Bağdada təzə gəlibdir. Biz xanımı heç bir vechlə götürə bilmərik, çünki xanım yaşadığı Hərbiyyə məhəlləsi ilə ağanın getmək istədiyi məhəllənin arası bir neçə saatlıq yoldur. Sizin getmək istədiyiniz Əmin qəsri, şəhərin şərq tərəfində və Məxrəm məhəlləsinin cənub tərəfindədir. Xanımın getmək istədiyi Hərbiyyə məhəlləsinə gəldikdə, o da yuxarıda, şəhərin qərb hissəsi ilə “Bəndəfruş” bazarının arasındadır. Buna görə də xanımı bərabər götürmək mümkün olmayacaqdır.
+– Görünür ki, mənim möhtərəm ağam Bağdada təzə gəlibdir. Biz xanımı heç bir vəchlə götürə bilmərik, çünki xanım yaşadığı Hərbiyyə məhəlləsi ilə ağanın getmək istədiyi məhəllənin arası bir neçə saatlıq yoldur. Sizin getmək istədiyiniz Əmin qəsri, şəhərin şərq tərəfində və Məxrəm məhəlləsinin cənub tərəfindədir. Xanımın getmək istədiyi Hərbiyyə məhəlləsinə gəldikdə, o da yuxarıda, şəhərin qərb hissəsi ilə “Bəndəfruş” bazarının arasındadır. Buna görə də xanımı bərabər götürmək mümkün olmayacaqdır.
 
 Qadın çox sakit durub baxır və düşünürdü; çünki körpüdə başqa yelkən yox idi. Fəxrəddin isə bu qadını əlindən buraxa bilməyəcəkdi. Ona böyük ümidlər bəsləyirdi. Bunun üçün də gəmiçini razı eləmək lazım gəlirdi. Fəxrəddin bunun üçün də gəmiçiyə belə bir məsləhət verdi:
 

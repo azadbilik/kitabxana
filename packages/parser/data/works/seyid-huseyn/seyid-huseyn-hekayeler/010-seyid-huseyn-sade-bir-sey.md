@@ -21,7 +21,7 @@ Məmmədbağır tam üç il olardı ki, Əsmərlə evlənmişdi. Evlənərkən y
 
 Bu surətlə Məmmədbağır nə yapa bilərdi? Ümidini Bakıdan kəsib, qəzalara verməkdən başqa çarəsi yoxdu. Bütün Azərbaycanı ayaqdan saldı, bir çox kəndlərdə həftələrlə qaldı, bulağa gedən qızlara uzaqdan və yaxından tamaşa elədi, axırda Əsməri tapıb onunla evləndi, çünki Əsmər onun istədiyi şərtlərə tamamilə uyğun idi.
 
-Məmmədbağırın belə bir zəhmətlə əldə etdiyi gənc və gözəl arvadın üstünə ikinci arvad almaq istəməsi övlad məhəbbəti, oğul eşqi idi. Əsmərin uşağı olmurdu. Halbuki Məmmədbağır ata olmaq istəyirdi. O baxıb görürdü ki, özü öldükdən sonra mərhum atasının ocağı tamamilə sönəcək, Hacı Ramazanlı nəsli tarix səhifəsindən pozulmuş olacaqdır. Bu hala soyuqqanlılıqla baxa bilmirdi. Hər qıymətə olursa olsun onun bir oğlan uşağı olmalı idi. Adı da Böyükağa!..
+Məmmədbağırın belə bir zəhmətlə əldə etdiyi gənc və gözəl arvadın üstünə ikinci arvad almaq istəməsi övlad məhəbbəti, oğul eşqi idi. Əsmərin uşağı olmurdu. Halbuki Məmmədbağır ata olmaq istəyirdi. O baxıb görürdü ki, özü öldükdən sonra mərhum atasının ocağı tamamilə sönəcək, Hacı Ramazanlı nəsli tarix səhifəsindən pozulmuş olacaqdır. Bu hala soyuqqanlılıqla baxa bilmirdi. Hər qiymətə olursa olsun onun bir oğlan uşağı olmalı idi. Adı da Böyükağa!..
 
 Əsmərin uşağı olmurdu, Məmmədbağır bundan mütəəssif<sup>1</sup> də deyildi. Əgər açığını söyləmək lazım gəlsə, demək olur ki, Məmmədbağır Əsmərin ana olmasını heç arzu etmirdi, çünki uşaq anası olmaq Əsmərin gözəlliyini, vücudundakı tənasübü yavaş-yavaş əlindən alacaq, onu adi qadın şəklinə salacaqdı.
 

@@ -35,7 +35,7 @@ status: DRAFT
 
 *Mehrəli bəy – Bəylər.*
 
-*Hacı İmanqulu – taçir, 60 yaşında.*
+*Hacı İmanqulu – tacir, 60 yaşında.*
 
 *Molla Sadıq – axund.*
 

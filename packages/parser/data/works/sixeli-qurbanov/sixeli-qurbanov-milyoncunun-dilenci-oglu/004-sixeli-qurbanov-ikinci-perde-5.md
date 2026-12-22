@@ -63,7 +63,7 @@ Bildirçin. Kim bilir. (Gülür.)
 
 I xidmətçi. Sənə nə var?!
 
-Bildirçin. İnçimə, vaxt gələr mən
+Bildirçin. İncimə, vaxt gələr mən
 
 sənə hər şeyi başa salaram. Mənim qısqanc cəngavərim!
 

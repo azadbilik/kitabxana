@@ -609,7 +609,7 @@ Qurd dərisi geyən oğlan.
 – Anam torpaq, öpüm səni,
 Gücü mənə sən vermisən.
 Mənim dadım-duzum sənsən,
-Güçü mənə sən vermisən.
+Gücü mənə sən vermisən.
 
 Səni duydum ürəyimdə,
 Dizim, qolum, dirsəyimdə,

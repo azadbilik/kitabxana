@@ -24,7 +24,7 @@ Amma hər dəfə çörəyi ona atanda
 qorxub uzaqlaşırdı əvvəl,
 Sonra yaxınlaşıb çörəyi qorxuyla
 götürürdü yerdən,
-Sordum ozümdən nə üçün qorxur
+Sordum özümdən nə üçün qorxur
 bu it məndən?
 İt niyə gərək qorxa insandan.
 Bu qorxu nədi, hakimdi dünyada

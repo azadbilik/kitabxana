@@ -28,9 +28,9 @@ Dil-dodağı dadlı, yuxa biçimli.
 
 ***
 
-Mehcə sevir ilk baxışdan qoçanı,
+Mehcə sevir ilk baxışdan qocanı,
 Sevgi şaha, yaşa, başa baxmayır.
-Qız oxşayır bunça sevən ərini
+Qız oxşayır bunca sevən ərini
 Sevgi şaha, yaşa, başa baxmayır.
 
 Mehcə gedir İşdayaqla hər yana
@@ -211,6 +211,6 @@ Gələr onda bizim yola ayağı,
 Böyüklərlə çarpışanlar böyüyür.
 
 – Sərdarı da mən götürrəm aradan,
-Sonevinə kedər bircə yaradan.
+Sonevinə kədər bircə yaradan.
 Bir yalanla Başev çıxar sıradan,
 Böyüklərlə çarpışanlar böyüyür.

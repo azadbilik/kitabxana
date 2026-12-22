@@ -48,7 +48,7 @@ Bağçamızı
 Sulayırdıq
 Səhərdən.
 Hərənin də
-İkiçə gül
+İkicə gül
 Ləki var,
 Sulamışıq çiçəkləri
 Nə ki var.

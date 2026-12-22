@@ -20,7 +20,7 @@ Kim deyir gecələr bizə qəfəsdir?
 Daima qısqanan ürkək bir həyat,
 Məncə, bu dünyada bir quru səsdir!
 Sən, azad ilhamım, baş götürüb gəz,
-Əngin üfuqlərə şığıyıb, yol al!
+Əngin üfüqlərə şığıyıb, yol al!
 Əzəldən belədir: geriyə dönməz
 Atılan bir güllə, uçan bir xəyal.
 İnsan, deyirlər ki, çiy süd əməndir...

@@ -263,7 +263,7 @@ Gördüm ki, tərəddüd edir, fikirləşdim ki, arvadını dəvat etmək lazım
 
 Və çıxdım.
 
-Nazirliyə dəydim, o mağaza, bu mağaza, tabaka çüçələri ki, xahiş edərik Lina hazırlar və taksini sürdüm instituta, mindirdim Kostyanı və birbaş evimizə. Yolda fikirləşdim ki, bəs yaxşı, məgər hipnozçu ilə tanışlıq «sürpriz» deyil? Bu bir. Axtarsan ikinçisi də tapılar—elə ay parçası kimi gözəl! Linanın özü!
+Nazirliyə dəydim, o mağaza, bu mağaza, tabaka çüçələri ki, xahiş edərik Lina hazırlar və taksini sürdüm instituta, mindirdim Kostyanı və birbaş evimizə. Yolda fikirləşdim ki, bəs yaxşı, məgər hipnozçu ilə tanışlıq «sürpriz» deyil? Bu bir. Axtarsan ikincisi də tapılar—elə ay parçası kimi gözəl! Linanın özü!
 
 İşlərimi elə qurmuşdum ki, gedişinə söz ola bilməzdi. Və qəribəsi bu idi ki, hipnozçu da, onun arvadı da məndən artıq Kostyanı bişirirdilər. Dediyim səbəblərə görə. Knyaz bilsəydi ki, nə kimi sərkərdəsi var!.. Lap arxayın qonaqları qoyub evdən çıxa bilərdim. Bütün mövzular unudulub, söhbət yalnız və yalnız nə hipnozçuya dəxli olan, nə onun arvadına lazım olan «avtomatik xətt»dən və «tomlardan—akt»dan gedirdi.
 

@@ -37,4 +37,4 @@ Ağababa Bəşir müəllimin üzünə baxa bilmirdi, çünki əvvəllərdə dedi
 
 Ağababa Bəşir müəllimin öz pulunu və səfərini gizlətməsi barədə bir söz deyə bilməzdi, amma o ki, qaldı arvada, Kələntər müəllimin Bəşir müəllimgilə tez-tez gəlib-getməsindən Ağababanın heç xoşu gəlmirdi. Əlbəttə, burası məlum idi ki, Kələntər müəllim ona görə hər gün bura gəlib-gedir ki, Bəşir müəllimin oğlunu instituta düzəldirdi, dostluq xatirinə, ya bir başqa işə görə, özləri bilərdi, bunun Ağababaya dəxli yox idi, amma Kələntər müəllimin hərdən Əminə xanımın arxasınca baxmasından Ağababanın heç xoşu gəlmirdi və burasından da Ağababanın heç xoşu gəlmirdi ki, deyəsən, Əminə xanımın özü də Kələntər müəllimin bu baxışlarının, udqunub-udqunub iri hulqumunun aşağı-yuxarı getməsinin mənasını başa düşürdü.
 
-Ağababa və ümümiyyətlə, bu tərəflərin kişiləri elə adamlardı ki, hər şeyə dözərdilər, amma namus məsələsində heç bir şeyə dözməzdilər.
+Ağababa və ümumiyyətlə, bu tərəflərin kişiləri elə adamlardı ki, hər şeyə dözərdilər, amma namus məsələsində heç bir şeyə dözməzdilər.

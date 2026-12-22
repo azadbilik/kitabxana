@@ -99,7 +99,7 @@ Qalayçı məcməyiyə yenə diqqətlə baxdı, oradakı yazıları təzədən o
 
 – Azdır, usta, azdır, lap on beş yumurta verərik. Sən bizi elə də kasıb bilmə. Beş toyuğumuz yumurtlayır. Təki sən mənim bu körpəmin adını məcməyiyə yaxşı yaz. Elə yaz ki, pozulmasın.
 
-– Arxayın ol, ay bacı, lap ürəyin istəyən təki yazaçağam. Uşaq nə vaxt olub? Adı nədir?
+– Arxayın ol, ay bacı, lap ürəyin istəyən təki yazacağam. Uşaq nə vaxt olub? Adı nədir?
 
 Atasından soruş. Alo gülümsəyib qıyığı saplamağa başladı.
 

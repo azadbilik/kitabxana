@@ -46,7 +46,7 @@ Açılır örtülü pərdə...
 Sənriyə-sənriyə
 piyləndikcə
 göbəklərindəki qatlar.
-Dərisinə siğmayan bürokratlar
+Dərisinə sığmayan bürokratlar
 Yox deyil kəndlərdə;
 Açılır örtülü pərdə...
 Əgər

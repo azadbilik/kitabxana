@@ -43,7 +43,7 @@ Sən hər yerdə: «Mənim iki övladım vardır, birisi Ester, digəri də Hama
 
 İngilislərlə müzakirə aparmaq üçün adam göndərmək lazım olanda yenə də sənin namizədliyini mən qoydum və keçirtdim. Sənin kimi adi bir doktorun Britaniya missiyası ilə tanış olmasına mən səbəb oldum. Mən indi bildim ki, sən öz yüksəlməyin üçün qızını əlində alət etmişsən. Sən oğulluğa qəbul etmək və qız böyüdükdən sonra xeyir işi bitirmək vədəsi ilə məndən istifadə etdin. İndi də onu Avetisova verir, ondan istifadə edirsən. Əcəba, mənim xidmətlərimə mükafat verilmiş qızı, indi hansı xidmətlər üçün Avetisova mükafat verirsən?!
 
-Lakin onu bilməlisən ki, Avetisov çəbhə komandanı olmaqla yüksək rütbə tutmasına baxmayaraq məndən və Qazarovdan asılıdır. Bizim nüfuzumuz olmasa, başıpozuq daşnaq saldatları onun qapışını boğazına keçirərlər. Çox gözəl bilirəm ki, sənin qızın namuslu bir qızdır. O, satılmağa heç bir zaman razı olmaz. Sən onu məcbur etməsəydin o, heç vaxt Avetisov kimi namussuz adamların qoluna girməzdi.
+Lakin onu bilməlisən ki, Avetisov çəbhə komandanı olmaqla yüksək rütbə tutmasına baxmayaraq məndən və Qazarovdan asılıdır. Bizim nüfuzumuz olmasa, başıpozuq daşnaq saldatları onun qapısını boğazına keçirərlər. Çox gözəl bilirəm ki, sənin qızın namuslu bir qızdır. O, satılmağa heç bir zaman razı olmaz. Sən onu məcbur etməsəydin o, heç vaxt Avetisov kimi namussuz adamların qoluna girməzdi.
 
 Mən bilirdim ki, sənin qızın məni sevməsə də mənə hörmət bəsləyir. İndi isə o mənə əlini uzatmır və məni görərkən üzünü kənara çevirir.
 

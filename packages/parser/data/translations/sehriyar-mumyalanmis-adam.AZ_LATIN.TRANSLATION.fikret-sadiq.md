@@ -100,7 +100,7 @@ Oyunlarla dolu köhnə dağarcığını
 Hər dəfə bir axmağın dalına çatır,
 Yenə bir axmaq yük altındadır.
 Bu yükü daşımışam mən də bir zaman.
-Ozümü gülməkdən necə saxlayım?
+Özümü gülməkdən necə saxlayım?
 O dağarcığın yükü
 Pərişanlıq və qəlb ağrılarıdır.
 Bu acı taleyə
@@ -163,5 +163,5 @@ O tikələrdən qanad düzəldərəm.
 Taleyimin bağlarını açaram.
 Ay işığı bu darısqal dərəyə düşəndə, uçaram.
 Ucalaram dağların fövqünə....
-Ucub bu yerlərdən gedərəm.
+Uçub bu yerlərdən gedərəm.
 Uzaqlara...lap uzaqlara!

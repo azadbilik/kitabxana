@@ -56,7 +56,7 @@ Qızların özləri Nigar həyalı,
 Qızların mahnısı qılınc kəsərli!..
 
 Bir mahnı oxuyur kənd gözəlləri,
-sədalar zamanı zamana calar.
+sədalar zamanı zamana çalar.
 Hardasa yol gözlər banubirçəklər,
 Hardasa at çapar amazonkalar.
 

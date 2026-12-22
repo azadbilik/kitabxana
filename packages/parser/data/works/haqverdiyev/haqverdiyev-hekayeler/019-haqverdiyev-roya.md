@@ -121,7 +121,7 @@ Küləyin guvultusuna dürüst qulaq verib gördüm külək səsi deyil, insan n
 
 – Oğul vay!..Bala vay..Oğul... Oğul!
 
-Övrətlər səs-səsə verib qışqıranda, küləyin səsi hərdən zilə dönür. İkinci məni təəccübə gətirən halət bu idi ki, göyün üzünü qara bulud tutmuşdu. Amma buludlar arasından ulduzlar parıldaşırdı və qışın soyuğunda qətrə-qətrə yağış tökülürdü. Göyün üzünə dürüst baxıb gördüm başımın üstündə bulud hesab etdiyim övrət başlarıdır ki, pırtlaşmış sacları bir-birinə dolaşıb, qara bulud tək havada dolanırlar və işıldayan ulduzlar anaların, bacıların gözləridirlər ki, yerə qətrə-qətrə yaş tökürlər.
+Övrətlər səs-səsə verib qışqıranda, küləyin səsi hərdən zilə dönür. İkinci məni təəccübə gətirən halət bu idi ki, göyün üzünü qara bulud tutmuşdu. Amma buludlar arasından ulduzlar parıldaşırdı və qışın soyuğunda qətrə-qətrə yağış tökülürdü. Göyün üzünə dürüst baxıb gördüm başımın üstündə bulud hesab etdiyim övrət başlarıdır ki, pırtlaşmış saçları bir-birinə dolaşıb, qara bulud tək havada dolanırlar və işıldayan ulduzlar anaların, bacıların gözləridirlər ki, yerə qətrə-qətrə yaş tökürlər.
 
 Gözümü göydən döndərib, yenə dağın ətəyi ilə gedən ana-balaya tərəf baxdım. Gördüm övrət bir daşın dalında əyləşib, balaca qız da özünü onun ağuşuna qısıb deyir:
 

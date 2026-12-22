@@ -111,7 +111,7 @@ Qızlar pendir-çörəklərini yeyib qurtarıb, çaylarını içib məktəbə ge
 
 Gəlin mizin üstündəki stəkan-nəlbəkiləri yığışdıra-yığışdıra həmişəki kimi üzünü qocaya tutub (günün çox vaxtını ikisi evdə tək qaldıqları üçün, adət eləmişdi, bütün sözlərini qocaya deyirdi, əslində isə, özü özüylə danışırdı) dedi:
 
-– Düzələcək e, Allah qoysa, düzələcək!.. Nöş düzəlmir? Gül kimi oğlandı! Əsgərlikdən xarakteristi də əntiqədi, özü də azərbaycannı qol çekməyib ki, desinlər ki, bu heç, özümüzünküdü, rus qol çəkib, İvanov mayor! O boyda kişi də ağız açıb, o boyda ministerliydi, bir nəfər özünnən böyüyüdü, vəssalam! Kanalizasiya da ona baxır!..
+– Düzələcək e, Allah qoysa, düzələcək!.. Nöş düzəlmir? Gül kimi oğlandı! Əsgərlikdən xarakteristi də əntiqədi, özü də azərbaycannı qol çəkməyib ki, desinlər ki, bu heç, özümüzünküdü, rus qol çəkib, İvanov mayor! O boyda kişi də ağız açıb, o boyda ministerliydi, bir nəfər özünnən böyüyüdü, vəssalam! Kanalizasiya da ona baxır!..
 
 Qoca pendir-çörəyini yeyib, çayını içmişdi və indi də yerində oturub diqqətlə bu arvada baxırdı və bu arvadın dediyi bu çoxlu sözləri bu qulağından alıb, o biri qulağından buraxırdı, təkcə o «kanalizasiya» sözü bir an ilişib beynində qaldı və qoca yenə soruşdu:
 

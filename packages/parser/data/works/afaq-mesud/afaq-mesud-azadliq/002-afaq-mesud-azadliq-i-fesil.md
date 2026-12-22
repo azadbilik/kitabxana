@@ -24,7 +24,7 @@ Günortaya yaxın parlamentin növbədənkənar təcili iclası çağırılmış
 
 Hakimiyyət kürsüsündə cəmi ikicə ilə davam gətirən iqtidarın fitnə-fəsadından cana yığılmış camaatın isə ağzı yumulmaq bilmirdi… Əksəriyyətin fikri bu idi ki, onların axırı eləbelə də olmalıydı. Hakimiyyətə gələndən bəri ölkənin başına açdıqları oyunları dünya yaranandan üzü bəri, nə bu məmləkətin daşı-torpağı görmüşdü, nə də adamları belə müsibətlər haqqında o biri məmləkətlərin tarix kitablarında oxumuşdular.
 
-– Bu, nə idisə, görünməmiş lənət idi, - camaat danışırdı. – Bir növ, taxıl zəmilərinə daraşıb hər yanı lüt-üryan qoyan cəyirtkə sürüsünün hücumunu andıran, əcaib, əcayib olduğu qədər də qorxunc bir mənzərə idi. Çox güman ki, - deyirdilər, - onların hamısını tutub dama basacaqdılar. Hələ ola bilsin, lap güllələyəcəkdilər.
+– Bu, nə idisə, görünməmiş lənət idi, - camaat danışırdı. – Bir növ, taxıl zəmilərinə daraşıb hər yanı lüt-üryan qoyan çəyirtkə sürüsünün hücumunu andıran, əcaib, əcayib olduğu qədər də qorxunc bir mənzərə idi. Çox güman ki, - deyirdilər, - onların hamısını tutub dama basacaqdılar. Hələ ola bilsin, lap güllələyəcəkdilər.
 
 – Əcəb də eləyəcəkdilər, - qadınlar deyirdi. Axı gör bir neçə illərdi, bu «millət fədailəri», «azadlıq aşiqləri» millətin ana-bacılarını ağladırdı, övladlarını yalın-çılpaq halda, dəqiq səmtini özləri də bilmədikləri müharibə bölgələrinə göndərib qırdırırdı?!..
 

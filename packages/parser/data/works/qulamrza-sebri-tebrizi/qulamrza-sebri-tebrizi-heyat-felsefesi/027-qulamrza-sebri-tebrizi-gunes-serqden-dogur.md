@@ -18,6 +18,6 @@ Bu cəhənnəm kimi əzablı,
 dolanbac yollarda.
 Müqəddəs ruhum yardımçımdı
 İçərimdə yol göstərir mənə.
-Görürəm günəsi,
+Görürəm günəşi,
 Görürəm ki, günəş
 yenə də Şərqdən doğur.

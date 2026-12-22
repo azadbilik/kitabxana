@@ -36,7 +36,7 @@ Verək, verək nə qədər varsa bu fəqirlərə,
 Kömək verək ki, olar sədqəyə səzadırlar,
 Kömək verək ki, qərib, həm də binəvadırlar!
 O şəxslər ki, gəzir cənnəti iştiyağında,
-Acarları niyə bəs görməyir qabağında?!
+Açarları niyə bəs görməyir qabağında?!
 Gedin, görün o zaman yandırar sizi atəş:
 Nə qədər olsa hərarət, nə qədər yaxsa günəş,
 Bir istəkan suya bir kəs kifayət etməlidir,

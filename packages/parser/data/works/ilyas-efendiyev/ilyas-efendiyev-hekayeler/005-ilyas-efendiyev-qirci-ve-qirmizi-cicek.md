@@ -241,7 +241,7 @@ Birlikdə işlədikləri bu üç ildə oğlan birinci dəfəydi ki, onun bu cür
 
 Birinci dəfəydi ki, oğlan onun səsində bu qədər mehribanlıq, nəvaziş hiss edirdi və bu hiss onun ürəyini ağrıdırdı.
 
-Oğlan keskin hərəkətlə balaca armudu stəkanı götürüb üç-dörd qurtuma boşaldaraq, təkrar nəlbəkiyə qoydu. Qoca əlini cəld stəkana uzatdı. Oğlan onun əlindən tutaraq:
+Oğlan kəskin hərəkətlə balaca armudu stəkanı götürüb üç-dörd qurtuma boşaldaraq, təkrar nəlbəkiyə qoydu. Qoca əlini cəld stəkana uzatdı. Oğlan onun əlindən tutaraq:
 
 – Tay içmirəm, – dedi.
 

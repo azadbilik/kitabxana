@@ -42,7 +42,7 @@ Zirehlər olub qəddinə narəsa,
 Əlində uzun nizələr çün əsa.
 
 Gözünə gəlib tiği- almaslar,
-İlan karına gəlməyib daslar.
+İlan karına gəlməyib daşlar.
 
 Bu minval ilə qeyri alati həm,
 Pəsənd etmədi ol pələngi- düjəm.
@@ -146,7 +146,7 @@ Hücum eylədi misli- şiri-jiyan.
 Xürüşanü cuşan çün rudbar,
 Rikabındaki bərəyi- rahvar.
 
-Tutub hər süvarı səri-zindən,
+Tutub hər süvari səri-zindən,
 Alardı əl üzrə rəvan kindən.
 
 Edərdi işarə gəhi püşti- tiğ,

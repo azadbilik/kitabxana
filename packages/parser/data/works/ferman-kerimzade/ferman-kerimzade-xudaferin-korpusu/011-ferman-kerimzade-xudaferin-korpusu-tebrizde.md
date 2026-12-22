@@ -349,7 +349,7 @@ Murad Səfəri də özü ilə bərabər gətirdi. Ona ürəyi yatmışdı. Neç�
 
 Cibo Səfər göy gözlərini qıyıb bic-bic onların söhbətlərinə qulaq asırdı. Nazik dodaqları da qaçmışdı, çürük, xırda dişləri görünürdü.
 
-– Oduna, suya, duza göndərməyə dəvələrimiz var. Onların ovsarını tapşırdığımız adamlar da mə’lumdur. Bir qalır o sarvanların hamısının ovsarını tapşırmağa igid lazımdı, o da sən. Axır günümdə mənə kömək durmusam, arxamda dayanmısan, indi o haqqı-sayı və boynumda saxlaya bilmərəm.
+– Oduna, suya, duza göndərməyə dəvələrimiz var. Onların ovsarını tapşırdığımız adamlar da mə’lumdur. Bir qalır o sarvanların hamısının ovsarını tapşırmağa igid lazımdı, o da sən. Axır günümdə mənə kömək durmusan, arxamda dayanmısan, indi o haqqı-sayı və boynumda saxlaya bilmərəm.
 
 Murad sakitcə qulaq asır. Əbih Sultanın qatladığı dizinin kündəsində gərilib hamarlanan zoğalı ipək parçanın parıltısına baxıb fikirləşirdi. “İndi karvanların sarvanlarını mənə ümid eləyir. Əlinə fürsət düşən kimi o dizini boğazıma qoymaz ki? Hələlik karvanların ovsarını mənə verib, məni ovsarlayıb yedəyində aparmaq fikrindədir. Yaşayaq, hər şeyi görərik”.
 

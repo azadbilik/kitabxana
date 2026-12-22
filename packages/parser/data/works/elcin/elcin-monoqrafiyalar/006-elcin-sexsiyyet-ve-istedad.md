@@ -193,7 +193,7 @@ Sənətkar qələminin mənəvi təmizliyinin sayəsində, biz mənəvi paklıq,
 
 Cabbarlı yaradıcılığındakı mənəvi təmizlik mənim üçün ikili xarakter daşıyır: sənətkarın özünün mənəvi təmizliyi və yaradıcılığının, sənətinin mövzusu olan mənəvi təmizlik.
 
-Cabbarlıda zəif yazı tapmaq olar (yazıcılar sanballı əsərlərini 35-dən sonra yazırlar, Cabbarlı isə 15 ilə 35 yaş arasında yazıb!), hissə qapılması, aludəçiliyi ilə də qarşılaşa bilərik, amma Cabbarlıda falş tapmaq mümkün deyil, çünki o nə yazıbsa, içindən gələn bir inamla, içindən gələn odla-alovla, içindən gələn bir təbiiliklə yazıb.
+Cabbarlıda zəif yazı tapmaq olar (yazıçılar sanballı əsərlərini 35-dən sonra yazırlar, Cabbarlı isə 15 ilə 35 yaş arasında yazıb!), hissə qapılması, aludəçiliyi ilə də qarşılaşa bilərik, amma Cabbarlıda falş tapmaq mümkün deyil, çünki o nə yazıbsa, içindən gələn bir inamla, içindən gələn odla-alovla, içindən gələn bir təbiiliklə yazıb.
 
 Hətta Almaz əqidəsi, Almaz istəyi, Almaz çağırışı və mübarizəsi də dövrün konyukturasının yox, müəllif inamının ifadəsidir və buna görə də Almaz bir bədii surət kimi Mirzə Səməndərə, Hacı Əhmədə, Şərifə («Almaz») (zəmanənin «mənfi» qəhrəmanlarına!), hətta epizodik Ocaqquluya («Almaz») belə uduzsa da, həmin sidq-ürəkdən gələn yazıçı inamının sayəsində dövrün bir çox başqa eyni tipli, oxşar surətlərindən fərqli olaraq sönük bir müqəvvaya çevrilmir.
 

@@ -471,7 +471,7 @@ Ata. Çox dərin kəlamdır.
 
 Elçiqadın. Qədir bəy, indi bizə biologiya dərsi keçəcəksən?
 
-Ana. Dəyməyin, Zəhra xanım, qoyun danışşın, yaxşı sözlərdir.
+Ana. Dəyməyin, Zəhra xanım, qoyun danışsın, yaxşı sözlərdir.
 
 Elçikişi. Çox sağ ol, İzzət xanım.
 

@@ -21,7 +21,7 @@ Səhnə Sadıq kişinin kumasını göstərir. Həyətdə Nazpəri corab hörür
 
 **Şahpəri**. Mənimki də Şahpəri.
 
-**Şeytan**. Demədimmi siz pərisiniz? Simalarınız buna sahiddir. Siz kibi pərilərə belə işlər yaraşarmı? Toqda, gözəlim (Nazpərinin əlini əlinə alıb) bu şumşad kibi barmaqlara nə yaraşar gözəlim?
+**Şeytan**. Demədimmi siz pərisiniz? Simalarınız buna şahiddir. Siz kibi pərilərə belə işlər yaraşarmı? Toqda, gözəlim (Nazpərinin əlini əlinə alıb) bu şümşad kibi barmaqlara nə yaraşar gözəlim?
 
 **Gülpəri**. Həna yaqmaq. (Gülüşürlər.) Ha, ha, ha.
 

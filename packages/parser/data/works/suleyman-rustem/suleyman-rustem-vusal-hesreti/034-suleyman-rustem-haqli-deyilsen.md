@@ -19,7 +19,7 @@ Bir güzgüyə bax gör ki, günü ağlı deyilsən,
 Gəncəm deyə fəxr etmə, bahar çağlı deyilsən.
 Xəlvətdə müqəddəs vətən ünvanına heç vaxt
 Bir güldən ağır söz deməyə haqlı deyilsən.
-Ey ömrü xəzan, bir daha söz acma bahardan,
+Ey ömrü xəzan, bir daha söz açma bahardan,
 Sən can evi gül bağçalı, gül bağlı deyilsən.
 Dərviş kimi cövlan edib hər yerdə öyünmə,
 Sən ki, yolu düz qırmızı bayraqlı deyilsən.

@@ -162,7 +162,7 @@ Göz qorxulu, üzü dolu, alyanaq,
 Sevgi daha yanqı olur uzaqdan.
 
 Hamı gəldi bu güləşlə görüşə,
-Az qaldı ki, güləş donsün döyüşə,
+Az qaldı ki, güləş dönsün döyüşə,
 Bu iş döndü üzdə acı gülüşə,
 Sevgi daha yanqı olur uzaqdan.
 

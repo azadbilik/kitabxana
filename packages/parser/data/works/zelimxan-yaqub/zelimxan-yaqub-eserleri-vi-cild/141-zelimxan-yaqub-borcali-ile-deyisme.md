@@ -65,7 +65,7 @@ Zəlimxan:
 
 Heç nə çıxmır döyüşümdən, davamdan,
 Qan tökülür rüzgarımdan, havamdan.
-Ozbaşına ayrılmadım yuvamdan,
+Özbaşına ayrılmadım yuvamdan,
 Tüstüləndim, yana-yana çəkildim.
 
 Borçalı:

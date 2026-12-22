@@ -113,7 +113,7 @@ Duru olsun gərək sevən, sevilən.
 
 Bölgəmicəm, mən sevirəm düz sözü,
 Bir bəzəksiz gözəl qızda var gözüm.
-İştər gəlsin sənin kimi yüz yüzü,
+İstər gəlsin sənin kimi yüz yüzü,
 Duru olsun gərək sevən, sevilən.
 
 ***

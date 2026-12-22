@@ -147,7 +147,7 @@ Arif. Bazar günü axşam. Özü də Lənkərana yox. Poçtalyon göyərçinimi 
 
 Nuridə. Hər gəmidə rasiya var. Göyərçinlə məktub göndərməkdənsə radioqram versən asan olmazmı?
 
-Arif. Radioqram nədi? Nöqtələr, xətlər. Amma göyərçin dilsiz şe’rdir. Gül çiçəyi—gözəl ağaça çiçək də. Ancaq bu gün nə isə xoşuma gəlmirsən.
+Arif. Radioqram nədi? Nöqtələr, xətlər. Amma göyərçin dilsiz şe’rdir. Gül çiçəyi—gözəl ağaca çiçək də. Ancaq bu gün nə isə xoşuma gəlmirsən.
 
 Nuridə. Açıq sözün üçün təşəkkür edirəm.
 

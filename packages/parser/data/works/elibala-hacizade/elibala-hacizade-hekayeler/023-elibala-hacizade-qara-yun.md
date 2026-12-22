@@ -43,7 +43,7 @@ Oğlan bir az irəli gəldi, uca səslə dilləndi:
 
 Əli oturacağın altındakı dəmir qutudan uzun rezin şlanq çıxartdı, bir ucunu baka salıb:
 
-– Bəri elə, qabı – dedi. Şlanqın o biri uçunu sümürüb tez qaba saldı, neft şırıltı ilə axmağa başladı. Qab dolandan sonra Xuduş, Əlinin sırıqlısının cibinə nəsə dürtdü.
+– Bəri elə, qabı – dedi. Şlanqın o biri ucunu sümürüb tez qaba saldı, neft şırıltı ilə axmağa başladı. Qab dolandan sonra Xuduş, Əlinin sırıqlısının cibinə nəsə dürtdü.
 
 Əli soruşdu:
 

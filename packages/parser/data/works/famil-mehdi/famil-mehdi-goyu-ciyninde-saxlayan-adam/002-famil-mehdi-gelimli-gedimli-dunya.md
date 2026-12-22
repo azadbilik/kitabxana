@@ -222,7 +222,7 @@ Yetər! Atılsa torpağa göyərib bitər:
 Qılça qatlasana... Nəfəs dərsənə?..»
 «Bəsdir, hər qayğıdan bu gün uzağam,
 Bu gün özüm üçün yaşayacağam» –
-Keçdi kabinəyə – sukan dalına.
+Keçdi kabinəyə – sükan dalına.
 Arvad da bilmədi bu nə gedişdi.
 Gizlicə-gizlicə yandı halına:
 «Yaman sınıxıbdı, düşübdü kişi...»

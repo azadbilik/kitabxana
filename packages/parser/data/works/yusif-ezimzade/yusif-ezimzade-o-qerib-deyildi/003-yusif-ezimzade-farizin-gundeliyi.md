@@ -69,7 +69,7 @@ Aralıqda söz olmasın.
 
 Oxuyuram, oxuya-oxuya da fikirləşirəm: məhəbbət sarıdan ömrümüzün küçələri hələ ki, tozdur, daşdır. Bunları bizim üçün heç kəs təmizləməyəcək, heç kəs yığışdırmayacaq. Bunu gərək özümüz eləyək. Gültəkin, bir də mən. Ancaq necə? Mən bundan sonrakı həyatımı onsuz fikrimə gətirə bilmirəm. Elə bu barədə fikirləşəndə əhd-peyman elədiyimiz son gecə yadıma düşür: ordudan qayıdan kimi, lap birinci gün ikimiz də hər şeyi açıb deyəcəyik: sevirik bir-birimizi, vəssalam!
 
-Bəli, saatlarla o tərəf-bu tərəfə gedə-gedə fikirləşirsən, fikirləşirsən, heç bilmirsən vaxt nevə keçib. Kazarma tərəfdən addım səsləri eşidilir. Azacıq sonra çiyni tüfəngli üç nəfərin sənə sarı gəldiyini görürsən. Qabaqdakı adam - keşikçiləri dəyişməyə cavabdeh olan komandir, daldakılar da öz yoldaşlarını dəyişməyə gedən əsgərlərdir. Mən bunu bilə-bilə nizamnaməyə görə, tüfəngi çiynimdən aşırıb bərkdən çığırıram:
+Bəli, saatlarla o tərəf-bu tərəfə gedə-gedə fikirləşirsən, fikirləşirsən, heç bilmirsən vaxt necə keçib. Kazarma tərəfdən addım səsləri eşidilir. Azacıq sonra çiyni tüfəngli üç nəfərin sənə sarı gəldiyini görürsən. Qabaqdakı adam - keşikçiləri dəyişməyə cavabdeh olan komandir, daldakılar da öz yoldaşlarını dəyişməyə gedən əsgərlərdir. Mən bunu bilə-bilə nizamnaməyə görə, tüfəngi çiynimdən aşırıb bərkdən çığırıram:
 
 – Dayan! Gələn kimdir?
 

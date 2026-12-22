@@ -12,7 +12,7 @@ order: 3
 sourceNote: 'https://az.wikisource.org/wiki/N%C9%99zir%C9%99'
 status: DRAFT
 ---
-Mənim ey naxçıvanlı şairə heyran olan konlüm,
+Mənim ey naxçıvanlı şairə heyran olan könlüm,
 Yazan latayilate matü sərgərdan olan könlüm.
 
 Həya qılma, açıq soylə, cahanda sən görübsənmi
@@ -25,7 +25,7 @@ Rəvadır gər desə: ey tııtmayan bir məsləki qaim,
 Olub aiudə dünya mahna, xulqan olan köntüm.
 
 Münəzzəh adəmiyyətdən, mübərra hüsnİ-sirətdən,
-Kelami ləğv, qövlü hərzəvü bədyan olan könlüm.
+Kəlami ləğv, qövlü hərzəvü bədyan olan könlüm.
 
 Danosbazlıqdan xalqı tovluyub hər şəklə düşməkdə,
 Təqəllübde, qərezdə heyrəto şayan olan könlüm.

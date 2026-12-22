@@ -43,7 +43,7 @@ Desələr ki, ay günəşdən əlli dəfə yekədir,
 Desələr ki, pendir verən, qaymaq verən təkədir,
 Bütün bunlar bir yel kimi gəlib keçər yanından,
 Bir istilik belə keçməz onun soyuq qanından.
-"Nə işim var, neçin salım qeylu qala başımı?
+"Nə işim var, neçin salım qeylü qala başımı?
 Neçin incik salmalıyam öz araq yoldaşımı?
       -
 At kəlləni yastığına yaxşı uzan, yaxşı yat,

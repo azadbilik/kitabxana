@@ -21,7 +21,7 @@ Bu ziyafətdə Təhminə xanım, iki qızı, Həsənağanın arvadı Nazənin xa
 
 Ninanın Təbrizdə öz üzərinə götürmüş olduğu mədəni vəzifələrdən birisi də Təhminə xanımın ailəsini mədəniləşdirməkdən ibarət idi. Nina qızlar və gəlin üçün qiymətli paltarlar tikdirmiş, onları avropalı bir qız vəziyyətinə salmaqla bərabər, dərslərinə də diqqət yetirmişdi. İndi Təhminə xanımın qızları və gəlini Nazənin xanım rusca oxuyur, yazır və danışırdı, eyni zamanda Ninanın özü də türkcəni bu qızlardan öyrənmişdi. Nina hər sözbaşı sənin əziz canına and olsun, öz başım üçün, dünya Məcidin bir qırıq tükünə qurban olsun? deyə Təbriz qadınlarının şivəsini bütün incəliyinə qədər mənimsədiyini nümayiş etdirdi.
 
-Mən evdə tovuzquşu kimi süzən və varlığını qara örtükdən çixaran bu üç Təbriz qızına baxdıqda Şərqin bu, indiyə qədər varlığı nəzərə çarpmayan nümunəvi qadınlığını düşünürdüm.
+Mən evdə tovuzquşu kimi süzən və varlığını qara örtükdən çıxaran bu üç Təbriz qızına baxdıqda Şərqin bu, indiyə qədər varlığı nəzərə çarpmayan nümunəvi qadınlığını düşünürdüm.
 
 Bu mənzərə çoxdan bəri bəslədiyim bir arzunu mənə bir daha xatırlatdı. Təbrizdə qadın azadlığı uğrunda çalışmaq üçün gizli bir cəmiyyət təşkili məni çox düşündürən şeylərdən biri idi. Mənim bir düşüncə şəklində qalan bu arzumu bir latış qızının, türk qadınlığı ilə heç bir əlaqəsi olmayan Ninanın həyata keçirməsinə həm sevinir, həm də doğrusu, ona həsəd aparırdım. “Qız nə qədər bacarıqlı qızdırə, – deyə təəccüb edirdim.
 

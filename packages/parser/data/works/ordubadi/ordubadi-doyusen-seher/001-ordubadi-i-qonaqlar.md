@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231671&pno=3'
 status: DRAFT
 ---
-Cənub küləkləri Xəzər dənizinin həyəçanlı qəlbini bir daha coşdururdu; dalğalar suya enmiş təyyarənin qanadları kimi sahilə hücum edirdi.
+Cənub küləkləri Xəzər dənizinin həyəcanlı qəlbini bir daha coşdururdu; dalğalar suya enmiş təyyarənin qanadları kimi sahilə hücum edirdi.
 
 Küləklər, sahil bağındakı söyüd ağaclarının sükutunu pozur və qızıl Bakının yaxın gələcəyindən dastanlar oxuyurdu.
 
@@ -87,7 +87,7 @@ Yoldaşlar!
 
 Ərzaq böhranı davam etməkdədir. İşçi, soldat nümayəndələri soveti və onun icraiyyə orqanlarının bütün təlaşına baxmayaraq, böyük miqdarda alınan taxıldan, ən az bir hissəsini gətirmək mümkün olmuşdur.
 
-Bu zəminədə, yəni aclıq zəminəsindəki həyəcan sizin ruhunuzu sıxdığından biz bir daha sizə müraçiət edirik: həyəcan və səbirsizlik lazım deyildir. Aclıq, fitnəkarlar üçün gözəl bir zəminədir.
+Bu zəminədə, yəni aclıq zəminəsindəki həyəcan sizin ruhunuzu sıxdığından biz bir daha sizə müraciət edirik: həyəcan və səbirsizlik lazım deyildir. Aclıq, fitnəkarlar üçün gözəl bir zəminədir.
 
 Yoldaşlar! Düşmənlərin akitasiyasına qapılmayın!»
 

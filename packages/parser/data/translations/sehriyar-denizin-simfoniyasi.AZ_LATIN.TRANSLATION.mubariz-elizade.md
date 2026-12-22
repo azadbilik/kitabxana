@@ -156,7 +156,7 @@ Balıq qarmağına ilişir qəsdən
 Ki, bəlkə bir öpüş alsın əlindən.
 Zülfüdür aşiqlər boynuna zəncir,
 Qarmaq o zülfdən xəcalət çəkir.
-Nurani inləyə oxsar o dilbər,
+Nurani inləyə oxşar o dilbər,
 Hərdənbir oxuyur şirin nəğmələr.
 Yayır o nəğməni ətrafa səba,
 Huşu başdan alır o şirin layla.
@@ -644,7 +644,7 @@ Dağların canında duyuldu ağrı.
 Ağırlıq qaldıran, mancanaq, ehram,
 Filə, arabaya yükləndi tamam.
 Qayalar çəkildi divar başına,
-Qoyuldu hər bir sutun daşına.
+Qoyuldu hər bir sütun daşına.
 Nəccarlar döndərdi qəsri cənnətə,
 Saldı daşyonanlar xalqı heyrətə.
 Naxış bağlayan kim, günbəz çatan kim,
@@ -687,7 +687,7 @@ Bu pərdə nə qədər könül açandı,
 O biri pərdədə işlər yamandı.
 Hurini Əhrimən çənginə salmış,
 Qaranlıq günəşə qələbə çalmış.
-İskəndər nağılı, budur tamasa,
+İskəndər nağılı, budur tamaşa,
 Enir kinli qılınc günahsız başa.
 Dara büsatını pozmuşdur fələk,
 Talanır el-oba, yoxdur bir kömək.
@@ -837,7 +837,7 @@ Belə bir cəlalla onlar nazlanır.
 Tüstü cilvə verir xəttü xalına,
 Alov bəzək vurur məh cəmalına.
 Şölə eyvanlardan yüksəlir dil-dil,
-Sanki güldanlarda açmiş sarı gül.
+Sanki güldanlarda açmış sarı gül.
 Gözəl naxışlarla bəzənmiş eyvan,
 Od içrə görünür daha da əlvan.
 Təlai, innabi, yaşıl şölələr,

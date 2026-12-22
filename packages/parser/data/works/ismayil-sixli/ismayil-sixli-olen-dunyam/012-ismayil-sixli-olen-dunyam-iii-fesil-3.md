@@ -32,7 +32,7 @@ Düz bir həftə Ömər koxa qəbristanlıq tərəfi dinşədi. Hər dətə acı
 
 – Yox, necə bəyəm?
 
-Kişi oğlunun təşdiq dolu baxışlarını üzündə hiss etdi.
+Kişi oğlunun təsdiq dolu baxışlarını üzündə hiss etdi.
 
 – Qız uşağın qəbrinin üstündən əl çəkmir.
 

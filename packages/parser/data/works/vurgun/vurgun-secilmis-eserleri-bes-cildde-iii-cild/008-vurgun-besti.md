@@ -285,7 +285,7 @@ Sən düzləri tək
 Vurur sinəndə
 Böyük bir ürək.
 
-Gulür çiçəklik,
+Gülür çiçəklik,
 Hər qaya, hər dik.
 Sənə söz qoşur
 Xınalı kəklik.

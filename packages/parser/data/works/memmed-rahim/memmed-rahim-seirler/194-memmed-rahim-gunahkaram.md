@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Qəmlənmişəm gülüşün bəzən yüksəlməyəndə,
 Səsin qulaqlarıma bir saat gəlməyəndə.
-Görünməyəndə bir gün gözlərimə suretin,
+Görünməyəndə bir gün gözlərimə surətin,
 Demişəm ki, nə oldu, hardadır mərhəmətin?
 Söyləmişəm etibar, sədaqət, vəfa hanı?
 Pozma, əhdi-peymanı.

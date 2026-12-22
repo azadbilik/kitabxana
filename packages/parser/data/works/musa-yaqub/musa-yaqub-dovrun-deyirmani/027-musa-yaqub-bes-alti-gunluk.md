@@ -49,7 +49,7 @@ Yaşaram
 axşamdan gün doğanacan,
 Sarala-sarala günəş gözləyən
 Bir günəbaxanın arzularında;
-Ya da qızılağac büdağı olub
+Ya da qızılağac budağı olub
 Əcəb çiməcəyəm arx sularında
 beş-altı günlük.
 

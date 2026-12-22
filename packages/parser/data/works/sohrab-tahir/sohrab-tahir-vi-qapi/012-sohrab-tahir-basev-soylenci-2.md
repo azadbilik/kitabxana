@@ -119,7 +119,7 @@ Ağ dişləri şaqqıldayıb parıldar.
 Qurdun soyuq ulartısı qorxudur.
 
 Dörd bir yanı qurd sürüsü bürüdü,
-Döyuşçülər, yaraqlılar kiridi,
+Döyüşçülər, yaraqlılar kiridi,
 Qorxu haray qucağında əridi,
 Qurdun soyuq ulartısı qorxudur.
 
@@ -175,8 +175,8 @@ Od püskürdü, alov saçdı o, şaha,
 Daşboğazda örtümlüydü daşağız.
 
 Birdən çıxdı ortalığa bir oğlan
-Çəkdi şahın qılınçını qınından,
-Əjdahanın üstə çumdu qorxmadan,
+Çəkdi şahın qılıncını qınından,
+Əjdahanın üstə cumdu qorxmadan,
 Daşboğazda örtümlüydü daşağız.
 
 ***
@@ -303,7 +303,7 @@ Yol azdıran sonda özü yol azar.
 Başev doğma Üstüağa güvənir,
 Dəniz üzdən adam gözdən durular.
 O, minbaşı olur şah toplumunda,
-Dəniz uzdən, adam gözdən durular.
+Dəniz üzdən, adam gözdən durular.
 
 O öyrənir yaraqlarla döyüşü,
 Böyük uzaq yürüşlərə girişir

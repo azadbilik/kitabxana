@@ -17,7 +17,7 @@ Ermənistanın bu ucqar dağ rayonunda akademik Balacahunlunu yenidən xatırlad
 
 “ -...otuz yeddinci ildə türk dediyi
 
-atamı sürğün elədilər. – Balacahunlu badam ağacının dibində gözləri yaşara-yaşara deyirdi, - səhər tezdən aparmışdılar, axşamayaxın gətirdilər,
+atamı sürgün elədilər. – Balacahunlu badam ağacının dibində gözləri yaşara-yaşara deyirdi, - səhər tezdən aparmışdılar, axşamayaxın gətirdilər,
 
 sağ yer yox idi, qan içindəydi. Gözlüklü, yekəpər kişi:
 

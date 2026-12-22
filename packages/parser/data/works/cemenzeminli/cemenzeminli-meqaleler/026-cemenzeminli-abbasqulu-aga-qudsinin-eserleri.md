@@ -29,13 +29,13 @@ Bu əsər “Azərbaycanı öyrənən” cəmiyyət tərəfindən ruscaya tərc�
 
 5) “Təhzibi-əxlaq”. 12 bab və xatimədən ibarət olan bu əsər dini kitabların, islam, yunan və firəng hükəmasının əxlaqa dair söylədiklərinin yekunudur. Farsca yazılmışdır.
 
-6) “Eynül-mizan”. Ərəbçə yazılmış məntiq kitabıdır.
+6) “Eynül-mizan”. Ərəbcə yazılmış məntiq kitabıdır.
 
 7) “Nəsihətnamə”. Türkcə yazılmış 102 nəsihətdən ibarətdir.
 
 8) “Əsrarül-mələkut”. Nücuma dair fars və ərəb dilində yazılmış bir əsərdir. Qüdsi hicrətin 1262-ci sənəsində Istanbuldan Məkkə ziyarətinə keçirkən bu əsərin ərəbcəsini Sultan Əbdül Məcidə təqdim etmişdir. Sonra bu kitab Həyatzadə Seyid Şərif tərəfindən türkcəyə tərcümə olunub, hicrin 1265-ci ilində “Əfkarül-cəbərut fi tərcümey“Əsrarül-mələküt” ünvanı ilə Istanbulda çap edilmişdir.
 
-9) “Çoğrafiya”. Farsca yazılmış coğrafiya kitabıdır.
+9) “Coğrafiya”. Farsca yazılmış coğrafiya kitabıdır.
 
 10) “Mişkatül-ənvar”. Farsca əxlaqi şeirlərdir.
 

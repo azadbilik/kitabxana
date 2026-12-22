@@ -17,7 +17,7 @@ Dinləməzsəm əgər dadlı sözünü,
 Ötən bülbüllərdən soraram səni.
 
 Səni düşünürəm, ey gözəl xülya,
-Sensən kirpiyimdən asılmış röya.
+Sənsən kirpiyimdən asılmış röya.
 Nuhun dövrü gəlsə, dağılsa dünya,
 Yenə kainatda araram səni.
 

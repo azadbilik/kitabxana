@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Səhnə Hacı Muradın bağçasını göstərir. Aydınlıq bir gecə, İmran gəzinərkən söylənir.*
 
-**İmran**. Ay zalım, ey biinsaf kişi, əhdindən dönüb, səni dövlətli edəni evindən qovursan. Dünya malından ötrü Gülzar kimi qızı bir qocanın puluna satırsan? Yox, zor ilə də olsa gərək bu gecə aparam. Nabatdan bir xəbər çıxmadı. Yoxsa qoca kaftar küçlə Gülzarın nikahını oxutdu? Ya Gülzar naəlac qalıb razı oldu? Yox, yox, elə iş ola bilməz. Gülzar özünü öldürər, Məhərrəm bəyə getməz... Deyəsən qaraltı görünür. Arvaddır.
+**İmran**. Ay zalım, ey biinsaf kişi, əhdindən dönüb, səni dövlətli edəni evindən qovursan. Dünya malından ötrü Gülzar kimi qızı bir qocanın puluna satırsan? Yox, zor ilə də olsa gərək bu gecə aparam. Nabatdan bir xəbər çıxmadı. Yoxsa qoca kaftar küclə Gülzarın nikahını oxutdu? Ya Gülzar naəlac qalıb razı oldu? Yox, yox, elə iş ola bilməz. Gülzar özünü öldürər, Məhərrəm bəyə getməz... Deyəsən qaraltı görünür. Arvaddır.
 
 *Nabat gəlir.*
 

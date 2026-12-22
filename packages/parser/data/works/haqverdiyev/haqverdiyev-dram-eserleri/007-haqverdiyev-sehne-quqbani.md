@@ -138,7 +138,7 @@ Və l i. Nədən?
 
 **Dayısı**. Adə, nə qələt eləyirsən? Yoxsa istəyirsən təpənə bir güllə vurum orada yatasan?
 
-**Hüseyn**. Səndən onu da gözləmək olar. Mən sənətim yolunda canımı qoymusam. Əvvəl-axır sənin kimi pula Allah deyənlərin biri o güllənin birini mənim başıma vuracaq. Mən hazıram. Nə vaxt istəsəniz məni öldürə bilərsiniz. İmdi isə zəhmət çək, buradan təşrif apar.
+**Hüseyn**. Səndən onu da gözləmək olar. Mən sənətim yolunda canımı qoymuşam. Əvvəl-axır sənin kimi pula Allah deyənlərin biri o güllənin birini mənim başıma vuracaq. Mən hazıram. Nə vaxt istəsəniz məni öldürə bilərsiniz. İmdi isə zəhmət çək, buradan təşrif apar.
 
 **Dayısı**. Binamus, biqeyrət, gör sənin başına nə gətirəcəyəm. (Gedir).
 

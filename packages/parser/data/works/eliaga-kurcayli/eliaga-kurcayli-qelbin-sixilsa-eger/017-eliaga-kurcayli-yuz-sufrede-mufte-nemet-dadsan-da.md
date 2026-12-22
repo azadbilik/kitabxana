@@ -20,7 +20,7 @@ Dolu ürəyinə minnətdar ol sən.
 
 Qalsan da illərlə sən ac-acına.
 Haram çarə qılma ehtiyacına.
-Üstü ağ çətirli qara sacına,
+Üstü ağ çətirli qara saçına,
 Unlu ələyinə minnətdar ol sən.
 
 Tapın Allah kimi sən öz gücünə,

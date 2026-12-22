@@ -22,7 +22,7 @@ bir rüzgar xəzəllə qarışıq salıb,
 məni bir yağının bağına atdı.
 
 Bilmədi, qayadı, yoxsa ürəkdi,
-sevgi baş ucunda bir fıdan əkdi,
+sevgi baş ucunda bir fidan əkdi,
 elə ki, gül açdı – harasa çəkdi,
 rəsmini gözümün yağına satdı.
 

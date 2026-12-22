@@ -16,7 +16,7 @@ Gecəydi...
 Moskva hər günkü kimi
 insan dalğasilə dalğalanırdı.
 Kim bilir, fikrim
-nələr düşunürdü, nələr anırdı?
+nələr düşünürdü, nələr anırdı?
 Yorğun-arğın insanlar
 işdən sonra
 Yığışmışdı, divarları

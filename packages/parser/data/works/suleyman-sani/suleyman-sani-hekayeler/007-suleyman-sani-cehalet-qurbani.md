@@ -19,7 +19,7 @@ Bir gün əmim oğlunun altı yaşlı oğlu ilə həyətimizdə oynarkən palanl
 
 – Baba, kimi istəyirsiniz? – deyə soruşdum. Cavabından mə’lum oldu ki, əmim oğlu ilə görüşmək istəyir. – Buyurun içəriyə, – deyə mən əmim oğluna xəbər verməyə qaçdım. Qoca, əmim oğlu ilə görüşdü, salamlaşdı. Mən də yoldaşım ilə oynamağa məşğul oldum. Bir qədər söhbətdən sonra salamatlaşıb, «allah sizdən razı olsun, mən qocanı ümidsiz qaytarmadınız» – deyə atını minib getdi.
 
-Bundan bir neçə gün sonra həmin qoca, üstünə on dörd yaşında bir qız minmiş yüklü atın çilovunu çəkərək, yanında da on yeddi yaşlı digər bir qız ilə həyətə girdi.
+Bundan bir neçə gün sonra həmin qoca, üstünə on dörd yaşında bir qız minmiş yüklü atın cilovunu çəkərək, yanında da on yeddi yaşlı digər bir qız ilə həyətə girdi.
 
 Əmim oğlu onlara xoşgəldin elədi. Qoca, kiçik qızı atdan düşürtdü və sonra ata çatılmış iki mafraşı açıb yerə saldı. Bu mafraşlarda bir qədər qab-qacaq və qeyri ev şeyləri vardı. Əmim oğlu həyətimizdəki bir əski komanı göstərib dedi:
 

@@ -30,4 +30,4 @@ Elmü irfan ilə parlar ərzdə Şərqü Şimal,
 Ordumuz qalib çıxar, təslim olar biganələr.
 
 Nura təzim et, könül, əsla əyilmə atəşə,
-Aldanıbdır zahirə ödda yanan pərvanələr.
+Aldanıbdır zahirə odda yanan pərvanələr.

@@ -84,7 +84,7 @@ Bunu ona, onu buna vur, yaşa.
 Kəndlə şəhər durdu yenə üz-üzə.
 Bunu ona, onu buna vur, yaşa.
 
-Vuruşdurdu, barışdırdı bir uçdan,
+Vuruşdurdu, barışdırdı bir ucdan,
 Vergi aldı asqırmaqdan, quluncdan,
 Şey qalmadı qabar dolu ovuçda,
 Bunu ona, onu buna vur, yaşa.
@@ -103,7 +103,7 @@ Yerinc şahın köləsidir, şah deyil.
 
 Şaha qarşı getməliyik hamımız,
 Öz əlimiz, öz yurdumuz, qapımız.
-Özumüzdən olmalıdır sapımız.
+Özümüzdən olmalıdır sapımız.
 Yerinc şahın köləsidir, şah deyil.
 
 Şahın dolu saxlancları partlayır,
@@ -204,7 +204,7 @@ Qaraş başdır, mən də onun önəri,
 Oğul şahdır, ataşahın yerində.
 
 Mən gəlmişəm aparmağa sizləri,
-Nə çox gördüm bu çoxdan çox uzləri,
+Nə çox gördüm bu çoxdan çox üzləri,
 Saymayıram artıq əskik sözləri,
 Oğul şahdır ataşahın yerində.
 
@@ -237,7 +237,7 @@ Bir qandandır, bir soykökdən olanlar
 Bizik şahın bükülməyən dizləri,
 Bir qandandır bir soykökdən olanlar.
 
-Sən gedəndən şah da çox-çox qoçalıb,
+Sən gedəndən şah da çox-çox qocalıb,
 Düşüncəli baxışları haçalı,
 Azalıbdır huşu-başı, bacarı,
 Bir qandandır bir soykökdən olanlar.
@@ -276,7 +276,7 @@ Burda alt-üst nə vardısa çürüyüb,
 Vergi elin var-yoxunu kürüyüb,
 Yollar kimi dolambacdır düşüncə.
 
-Nə deyəçək gördüyündən babaya,
+Nə deyəcək gördüyündən babaya,
 Doğru desə qan düşəçək araya.
 Nə dərman var görən belə yaraya,
 Yollar kimi dolambacdır düşüncə.
@@ -293,7 +293,7 @@ Yolkəsənin yolda qalar gündəri.
 Bu, mənə yox, böyük şaha qarşıdır,
 Yolkəsənin yolda qalar gündəri.
 
-Bunu deyib qılınçını çəkdi o,
+Bunu deyib qılıncını çəkdi o,
 Acıqanı kəsib, qırıb, tökdü o,
 Bir da baxdı, gördü burda təkdi o,
 Yolkəsənin yolda qalar gündəri.

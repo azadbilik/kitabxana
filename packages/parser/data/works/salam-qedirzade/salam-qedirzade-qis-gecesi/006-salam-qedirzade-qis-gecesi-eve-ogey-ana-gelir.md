@@ -127,7 +127,7 @@ Diləfruzun öz hikkəsindən əl çəkməyəcəyini görən Rəhman içindən q
 
 —Daha sözüm yoxdur. Nə deyirəm ki! Çox sağ ol. İltifatın rütubət çəkməsin! İndi ki, uşağa seyid-peyğəmbər övladı atan Mirməmmədin adını qoyub Mişa çağırırsan, onda yavan Mişa neyçün deyirsən, elə birbaşa deginən, «Mirmişə», rəhmətlik atanın da ruhi səndən inciməsin.
 
-Bu qayda ilə günlər, həftələr keçdi, aylar yaşa dolub illər oldu. Məmmədin də yavaş-yavaş dili söz, ayağı yer tutmağa başladı. Uşaq böyüdükçə qırmızı kirəmidli evin səs-küyü ilə bir-birlikdə davası da artırdı.
+Bu qayda ilə günlər, həftələr keçdi, aylar yaşa dolub illər oldu. Məmmədin də yavaş-yavaş dili söz, ayağı yer tutmağa başladı. Uşaq böyüdükcə qırmızı kirəmidli evin səs-küyü ilə bir-birlikdə davası da artırdı.
 
 Diləfruzla Adilin arasında ziddiyyət daha da güclənmişdi.
 

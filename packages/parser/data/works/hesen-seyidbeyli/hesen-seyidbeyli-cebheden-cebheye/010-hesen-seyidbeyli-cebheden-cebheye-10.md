@@ -53,7 +53,7 @@ Qoca nə isə fikirləşib razı oldu.
 
 – Buyurun içəri.
 
-Teymurla serjant içəri girib papaqlarını çıxartdılar. Onların bu hərəkəti qocanın xoşuna gəldi. Tanış oldular. Qoca keçmiş buruq ustası Artaşes Arutyunoviç Mirimanov idi. Teymur çox vaçib bir məsələ üçün qonşu mənzildəki gəlinlə görüşməli olduğunu, o qızdan bir neçə şey soruşacağını qocaya bildirib ondan məsləhət istədi:
+Teymurla serjant içəri girib papaqlarını çıxartdılar. Onların bu hərəkəti qocanın xoşuna gəldi. Tanış oldular. Qoca keçmiş buruq ustası Artaşes Arutyunoviç Mirimanov idi. Teymur çox vacib bir məsələ üçün qonşu mənzildəki gəlinlə görüşməli olduğunu, o qızdan bir neçə şey soruşacağını qocaya bildirib ondan məsləhət istədi:
 
 – Siz, Artaşes Arutyunoviç, yaxşı bilirsiniz ki, belə məclisdə qanqaralıq eləmək olmaz. Necə eləyək ki, heç kəsin ürəyi inciməsin?
 

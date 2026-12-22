@@ -66,6 +66,6 @@ Düşəndə dar günə insan danlmaz!"
 Duyub bir insanın dost olduğunu,
 Güclə tanıyıram səsindən onu.
 O, cəbhə yoldaşım, öz sevgilimdir,
-O, mənim agzımda şirin dilimdir.
+O, mənim ağzımda şirin dilimdir.
 Silir gözlərimin qanını təmiz:
 "Biryerdə ölsəydik, deyir, ikimiz..."

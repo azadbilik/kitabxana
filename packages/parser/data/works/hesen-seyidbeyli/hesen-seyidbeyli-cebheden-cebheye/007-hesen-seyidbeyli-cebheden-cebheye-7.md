@@ -91,7 +91,7 @@ Teymur kapitan Tərlanovun, mayor Səmədovun işində müşahidə etdiyi nöqsa
 
 Teymur bunu bacaracaqdımı? Əgər həmin qızın Turac olduğuna əmindisə, onu hürkütmək istəmirdisə, bəs nə üçün burda dayanıb onun yolunu gözləyirdi?
 
-Fikirlər ildırım sür'ətilə onun beynində çərəyan edir, bu çətin məsələnin həlli üçün yollar axtarırdı.
+Fikirlər ildırım sür'ətilə onun beynində cərəyan edir, bu çətin məsələnin həlli üçün yollar axtarırdı.
 
 Nəhayət həmin qızı bir cinayətkar kimi yox, təqsirkar kimi, təsadüfi bir adam kimi, daha doğrusu, mağazanın şüşəsini sındırmış və bunun üçün cərimə verməli olacaq bir adam kimi tutub milis şö'bəsinə aparmaq qərarına gəldi. Beləliklə onun şəxsiyyətini, harda yaşadığını tə'yin etməyə çalışacaqdı. Bundan sonra Teymur, əlbəttə, həmin qızda heç bir şübhə oyatmadan azad buraxacaqdı.
 

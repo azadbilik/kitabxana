@@ -35,7 +35,7 @@ Həqiqətin nəğməsini duyarlar!
 Lakin şerin ilahəsi bir qadın,
 Bəyəndiyi ancaq məxmər, ipəkdir,
 Ona almaz, qızıl küpə, al örpək,
-Bir də dəli bir sevdaşı gərəkdir!
+Bir də dəli bir sevdası gərəkdir!
 
 Şer yalnız odlananlar üçündür,
 Şerin dili atəşindir, dərindir...

@@ -45,7 +45,7 @@ Və ya:
 
 Ya gecə onu yatağına salanda Sayad deyərdi:
 
-– Di tez yat, yorğanı çək başına, rahatça yat... Unutma ki, Sona nənən yuxarıdan hər şeyi görür ha! Yoxsa, inciyər, birdəfəlik üz döndərər bizdən.
+– Di tez yat, yorğanı çək başına, rahatca yat... Unutma ki, Sona nənən yuxarıdan hər şeyi görür ha! Yoxsa, inciyər, birdəfəlik üz döndərər bizdən.
 
 Gülaçar da bu müəmmalı sözləri eşidəndə fikirləşərdi:
 

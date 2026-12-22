@@ -162,7 +162,7 @@ Fəxrəddin Azərbaycanda olduğu zaman və Dilşada nişanlandığı zaman onun
 
 Nahar yeməyi bitdi, Fəxrəddin qalxıb getmək istərkən qadın etiraz edərək:
 
-– Yox, mənim ağam, günün bu zamanı Bağdadda dışarı çıxılmaz, axşam sərinləri düşünçəyə qədər burada istirahət etməlisiniz, – dedi.
+– Yox, mənim ağam, günün bu zamanı Bağdadda dışarı çıxılmaz, axşam sərinləri düşüncəyə qədər burada istirahət etməlisiniz, – dedi.
 
 Cariyələrdən birisi qabağa düşüb Fəxrəddini zəngin bir otağa gətirdi. Lakin Fəxrəddini yuxu aparmırdı. O, otağın zənginliyinə baxır, düşünür, bu müəmmalı qadının kimliyi barəsində fikrə gedirdi.
 

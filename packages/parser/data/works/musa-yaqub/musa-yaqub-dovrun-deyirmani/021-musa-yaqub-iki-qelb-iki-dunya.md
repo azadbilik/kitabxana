@@ -88,7 +88,7 @@ Yox, daha vağzala sığmır izdiham
 Fəqət dayanmayır insanlar gəlir.
 Gənclər bir-birinə verirlər salam,
 Fərəhli gülüşlər yenə yüksəlir.
-Budur, rəfiqələr vermis qol-qola
+Budur, rəfiqələr vermiş qol-qola
 Hamının əlində güldür-çiçəkdir.
 Biri öz oğlunu salacaq yola.
 Biri sevgilisin ötürəcəkdir.
@@ -443,7 +443,7 @@ Hərə bir şey satdı yenə pulun naminə.
 Bir paltarın vaxtı keçib rəngi solsa
 da,
 Adamların gur yerində satıldı yenə.
-Mən nə etdim, onu bil ki, gumanım
+Mən nə etdim, onu bil ki, gümanım
 ancaq,
 Qulağımda sırğa vardı gəlirdi ona
 Anamın tək yadigarı, bir gün sataraq
@@ -627,7 +627,7 @@ Ayağa qalxaraq Fələstin qızı,
 Ürəkdən əl çaldı Bakı oğluna.
 Sonra da vüqarla çıxdı səhnədən,
 Yoldaşlar içində heç dayanmadı.
-Bir an da fıkrindən çıxmadı Gülşən,
+Bir an da fikrindən çıxmadı Gülşən,
 Elə bil bir qüvvə sıxır Azadı,
 Görünür qəlbində hər iki gəncin
 Bir gizli məhəbbət yuva salıbdır
@@ -1121,7 +1121,7 @@ Məhv olacaq bir gün haman.
 Neçə-neçə qəhrəmana,
 Səttar xana, Bağır xana
 Bu vətənim olmuş ana.
-O, süd vermis döşlərindən,
+O, süd vermiş döşlərindən,
 Unutmaram bu haqqı mən.
 
 Yer fəxr edir cürətimlə,

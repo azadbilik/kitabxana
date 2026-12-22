@@ -591,7 +591,7 @@ Peyğəmbər dalğın adımlarla məzarlıqda bir daş üzərində oturub düş�
 
 Diyor göydə bağçalar var,
 Orda çiçəklər nur saçar,
-İnsan mələk kibi üçar...
+İnsan mələk kibi uçar...
 İstəməm, masaldır onlar,
 Bən vuruldum yalnız sana
 Vətən! Ah, sevgili ana!

@@ -109,7 +109,7 @@ Bunu eşidəndə nənəm özünə əl qatıb:
 
 – Dava qurtardı ey, dava qurtardı– deyə ucadan qışqırdı.
 
-Sonra nənəm ev-eşiyi sahmana saldı, qapı-bacanı silib süpürdü. Sandığı açıb mənim «çiçi» paltarımı çıxartdı, məni yaxşıça geyindirdi. həmin samovara od saldı, ocaq çatıb xörək asdı.
+Sonra nənəm ev-eşiyi sahmana saldı, qapı-bacanı silib süpürdü. Sandığı açıb mənim «çiçi» paltarımı çıxartdı, məni yaxşıca geyindirdi. həmin samovara od saldı, ocaq çatıb xörək asdı.
 
 – Atamgil gələcəgdir, ay nənə?
 

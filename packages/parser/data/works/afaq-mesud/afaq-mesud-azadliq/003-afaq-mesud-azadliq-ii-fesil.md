@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/uz-4-edebiyat-2020New_Folder/7272-Afaq_Mesud-Sechilmish_Eserleri-Yashar_Aliyev-706s.pdf#page=363
 status: DRAFT
 ---
-…Şəhərin tanınmış psixiatrı, professor N.Veyisov həmışəki kimi, bu gün də yuxudan dan yeri sökülməmiş, havasızlıqdan qulaqları uğuldaya-uğuldaya ayıldı... bir müddət yerinin içində vurnuxa-vurnuxa, bu gecəki yuxusunu yadına salmağa çalışdı və tam da olmasa, bəzi məqamları xatırladı…
+…Şəhərin tanınmış psixiatrı, professor N.Veyisov həmişəki kimi, bu gün də yuxudan dan yeri sökülməmiş, havasızlıqdan qulaqları uğuldaya-uğuldaya ayıldı... bir müddət yerinin içində vurnuxa-vurnuxa, bu gecəki yuxusunu yadına salmağa çalışdı və tam da olmasa, bəzi məqamları xatırladı…
 
 Bu gecə professor yenə yuxunun ən ürəkdağıdan yerindən - özünü zorla yetirdiyi qapılarının ağzından, bir qulağı qaranlıq blokun aşağı mərtəbələrindən eşidilən hənirtiyə kəsildiyi an oyanmışdı. Hər dəfə yuxunun bu məqamına çatanda professor dənizin qaranlıq dibindən təkan alıb suyun üzünə atılan kimi, özünü yuxunun ən çıxılmaz yerindən, havasız döngəsindən çəkib çıxarmağa bir növ adət eləmişdi və bunu, yəni yuxunun istənilən məqamından silkinib çıxmağı son bir neçə ayı necəsə, elə yuxunun içində öyrənmişdi.
 
@@ -20,7 +20,7 @@ Son günlər isə bu «yuxu sıçrayışları» professor üçün o qədər asan
 
 Bəzi hallarda isə - yuxunu istədiyi səmtə yönəldə bilməyəndə və qorxunc yuxu məngənəsi professorun fantaziyasını üstələyib bədəninə soyuq vahimə cərəyanları yeritməyə başlayanda, professor dərhal yuxunu tərk etməyin zəruriliyini anlayır, həmin dəqiqə nəfəsini içinə yığıb, ürəyi havasızlıqdan partlayanacan, ürək döyüntüləri zəifləyib susanacan səbrlə gözləyir, sonra bədəninin min bir həyat eşqli toxumalarıyla tapançadan açılan güllə kimi yuxudan sıçrayırdı.
 
-Belə yuxulardan sonra ala-bula xırdaçılıqlarından bezib zinhara gəldiyi yeknəsəq həyatı professor üçün təzələnir, hər bir şeyin rəngi, dadı dəyişir, qəribə, sirli mənalar kəsb etməyə başlayırdı... Son vaxtlarsa, professor özünü artıq günortadın gecə yuxusuna hazırladığını tutur, bu ucsuz-bucaqsız yuxu ərazisindən ötrü darıxdığını, işinin ən qızmar məqamlarında belə, yaxud evləri ilə üzbəüzdəki yaşıl xiyabanda gəzdiyi yerdə qəfildən qəribsəyib, gecədən-gecəyə dəyişə-dəyişə, təzələnən yuxu həyatına tezcə qovuşmaqdan ötrü səbrsizliklə gecənin düşməyini gözlədiyini hiss edir, hava qaralar-qaralmaz, özünü evə çatdırıb şam yeməyini tələm-tələsik başa vurur, iş otağına çəkilib orda saatlarla qədim kitabların arasında eşələnə-eşələnə, yuxular və ruhlarla bağlı qərq olduğu ədəbiyyatları çarpayısının içində, stolüstü lampanın zəif işığında oxumağa başlayır və eləcə oxuya-oxuya da, kıtab sinəsində, eynəyi burnunda, sirli yollarla, yarıqaranlıq, dumanlı cığırlarla, asta-asta yuxuya gedirdi… Lakin gərgin iş günündən sonra maraqdan nəfəsi tutula-tutula, səylə apardığı bu yuxuqabağı hazırlıq işləri hər dəfə professorun gözlədiyi nəticəni vermirdi. Məsələn, bir neçə ay bundan əvvəl yuxuya getməzdən, ötən əsrin axırlarında Rusiyanın uzaq Saxalin dustaqxanasından ətli-canlı dustaqları «azadlıq» fitvasıyla yoldan çıxarıb qarlı Tayqa meşələriylə guya azadlığa buraxan və zavallıları elə yoldaca, Tayqanın qarlı uçqunları arasında diri-dıri yeyib geriyə qayıdan Qubar adlı birisi haqqında oxuyandan və kitabın saralmış səhifələrinin birində, adamyeyən olduğu bilinsin deyə, başının tən yarısı ülgüclə qırxılmış, öküzəbənzər casusun səhifə ölçüsündə vahiməli şəklinə uzun-uzadı baxdıqdan sonra professor yuxuda niyəsə, bir neçə il bundan əvvəl itirdiyi balaca qarısını görmüşdü… Qarısı bütün yuxunu ona baxa-baxa, titrək əlləriylə xırçhaxırçla başını qaşımışdı… sonra seyrək saçlarının arasından tapıb çıxartdığı rəngbərəng bitləri stolun üstünə buraxıb, onları professorun heç vaxt eşitmədiyi dəli bir civiltiylə gülə-gülə bir-bir öldürməyə başlamışdı…
+Belə yuxulardan sonra ala-bula xırdaçılıqlarından bezib zinhara gəldiyi yeknəsəq həyatı professor üçün təzələnir, hər bir şeyin rəngi, dadı dəyişir, qəribə, sirli mənalar kəsb etməyə başlayırdı... Son vaxtlarsa, professor özünü artıq günortadın gecə yuxusuna hazırladığını tutur, bu ucsuz-bucaqsız yuxu ərazisindən ötrü darıxdığını, işinin ən qızmar məqamlarında belə, yaxud evləri ilə üzbəüzdəki yaşıl xiyabanda gəzdiyi yerdə qəfildən qəribsəyib, gecədən-gecəyə dəyişə-dəyişə, təzələnən yuxu həyatına tezcə qovuşmaqdan ötrü səbrsizliklə gecənin düşməyini gözlədiyini hiss edir, hava qaralar-qaralmaz, özünü evə çatdırıb şam yeməyini tələm-tələsik başa vurur, iş otağına çəkilib orda saatlarla qədim kitabların arasında eşələnə-eşələnə, yuxular və ruhlarla bağlı qərq olduğu ədəbiyyatları çarpayısının içində, stolüstü lampanın zəif işığında oxumağa başlayır və eləcə oxuya-oxuya da, kitab sinəsində, eynəyi burnunda, sirli yollarla, yarıqaranlıq, dumanlı cığırlarla, asta-asta yuxuya gedirdi… Lakin gərgin iş günündən sonra maraqdan nəfəsi tutula-tutula, səylə apardığı bu yuxuqabağı hazırlıq işləri hər dəfə professorun gözlədiyi nəticəni vermirdi. Məsələn, bir neçə ay bundan əvvəl yuxuya getməzdən, ötən əsrin axırlarında Rusiyanın uzaq Saxalin dustaqxanasından ətli-canlı dustaqları «azadlıq» fitvasıyla yoldan çıxarıb qarlı Tayqa meşələriylə guya azadlığa buraxan və zavallıları elə yoldaca, Tayqanın qarlı uçqunları arasında diri-dıri yeyib geriyə qayıdan Qubar adlı birisi haqqında oxuyandan və kitabın saralmış səhifələrinin birində, adamyeyən olduğu bilinsin deyə, başının tən yarısı ülgüclə qırxılmış, öküzəbənzər casusun səhifə ölçüsündə vahiməli şəklinə uzun-uzadı baxdıqdan sonra professor yuxuda niyəsə, bir neçə il bundan əvvəl itirdiyi balaca qarısını görmüşdü… Qarısı bütün yuxunu ona baxa-baxa, titrək əlləriylə xırçhaxırçla başını qaşımışdı… sonra seyrək saçlarının arasından tapıb çıxartdığı rəngbərəng bitləri stolun üstünə buraxıb, onları professorun heç vaxt eşitmədiyi dəli bir civiltiylə gülə-gülə bir-bir öldürməyə başlamışdı…
 
 O yuxudan sonra professor bir müddət gecələrlə tənha evinin dəhlizindən, qaranlıq mətbəxdən eşidilən hənirtilərdən vahimələnir, səhərlərin gözünü bu sirli yuxu vaqiəsinin heç bir izaha gəlməyən tilsimi haqqında fikirləşə-fikirləşə açırdı.
 
@@ -32,7 +32,7 @@ Hər dəfə professor bu yerə çatanda, ürəyinin pis-pis bulanmağa başladı
 
 Hər şey ondan başlamışdı ki, professor yuxularının hansı birindəsə hansısa naməlum səbəbdən, qətiyyən tanımadığı, həyatında belə rastlaşmadığı naməlum bir kəsin təqibinə girişmişdi... Yuxunun hansı məqamı isə həmin o naməlumun izinə düşən professor «ovunu» qan-tərdən boğula-boğula, vahimədən dizləri əsə-əsə, yarıqaranlıq tinlərin və çardaqların arasından sivişib kimsəsiz dalanlara soxula-soxula izləyir, hərifin diqqətini cəlb eləməməkdən ötrü maşınların altında, küçə izdihamının arasında gizlənirdi. İşin qəribəsi o idi ki, yuxunun bir yerində professor, inadla təqib elədiyi bu adamın özünün də, kimisə inadla təqib etdiyindən - onun da, qaranlıq dəhlizlərdən adlayıb meşin qapıların arxasında gizlənə-gizlənə, oğrun-oğrun geriyə qanrıla-qanrıla kimisə güddüyündən duyuq düşmüş, bundan qorxusunun bir az da artığını hiss eləmişdi…
 
-Professor gərnəşib sol böyrü üstə çöndü və qəfildən yuxularında təqib elədiyi bu naməlum adamı hansı səbəbdən güddüyünü yuxuda bildiyini və o adamın gözünə məhz həmin o səbəbdən çarpmaqdan dəhşətli dərəcədə qorxduğunu anladı… Sonra yadına bu gecəki dəhşəti – bütün yuxunu xəbis inadla təqib etdiyi həmin o adamın İstiqlaliyyət küçəsindəki Elmlər Akademıyasının Rəyasət Heyətinin qədim bınasına daxil olarkən, qəfildən ayaq saxlayıb geriyə çönməyini və üzbəüz səkidəki qəzet köşkünün arxasında gizlənmiş onu, necəsə gördüyünü xatırladı...
+Professor gərnəşib sol böyrü üstə çöndü və qəfildən yuxularında təqib elədiyi bu naməlum adamı hansı səbəbdən güddüyünü yuxuda bildiyini və o adamın gözünə məhz həmin o səbəbdən çarpmaqdan dəhşətli dərəcədə qorxduğunu anladı… Sonra yadına bu gecəki dəhşəti – bütün yuxunu xəbis inadla təqib etdiyi həmin o adamın İstiqlaliyyət küçəsindəki Elmlər Akademıyasının Rəyasət Heyətinin qədim binasına daxil olarkən, qəfildən ayaq saxlayıb geriyə çönməyini və üzbəüz səkidəki qəzet köşkünün arxasında gizlənmiş onu, necəsə gördüyünü xatırladı...
 
 Bu xatırlamadan professor nəfəsinin təngidiyni, bədənini bürüyən soyuq tərdən üşüdüyünü hiss edib adyalı üstünə çəkdi və yaddaşını gərib yuxunun ardını xatırlamağa çalışdı...
 
@@ -50,7 +50,7 @@ Bu gecəki yuxudan isə professor, demək olar ki, ürəyini tam dayandırandan 
 
 Bu gecəki yuxusu professorun iş otağından başlamışdı. Həmin o boz gödəkçəlini professor qəbuluna yazılmış xəstələrin müayinəsi vaxtı, kabinetinin dəhlizə açılan qapısının arasından görmüşdü… və onu həmişəki kimi, ucuiti, sumağı ayaqqabılarının xəstə parıltısından və bozluğu canavar kürkünün rəngini andıran gödəkçəsindən tanımışdı… Yuxuda professorun kabinetinin ağır qapısı qəfildən, necəsə, öz-özünə aralanmış, qapının arasından, dəhlizdə kiminləsə, elə bil, onun barədə astadan danışan boz gödəkçəlinin tanış silueti görünmüşdü… Professor müayinə elədiyi xəstəni unudub ehtiyatla ayağa qalxmış, dəhlizə çıxıb orda nə qədər o baş-bu başa boylanmışdısa da, bozgödəkçəlini tapmamışdı. Boz gödəkçəli ilə professor bir də işdən çıxanda - xəstəxananın səkisindəki tramvay dayanacağında rastlaşmışdısa da, özünü o yerə qoymamış, mədəsini oyan həyəcanını içinə qısıb bir müddət yağış çətirini döyəcləyə-döyəcləyə tramvayı gözləmişdi... Tramvay dayanacağa çatıb dayanandan sonra baş verənlər isə, professorun əvvəlki gecələr gördüyü yuxulardan nə iləsə, olsun ki, hədsiz canlılığı və yaddaşa hopma qabiliyyəti ilə seçilmişdi….
 
-Yuxuları ilə əlaqədar professoru narahat eləyən digər əsaslı səbəb - yuxudanyuxuya dəyişən sonluqlar - professorun oyanmaq fəndlərini yaxına buraxmayan, yuxudan sıçrama məqamını hansı möcüzəyləsə gecikdirən anlaşılmaz hərəkət və hadisə ləngliyi idi… Əvvəllərdən fərqli olaraq, son yuxularda professorun peşəkar «sıçrayış» üsulları kara gəlmir, yuxunun sonuna yaxın özünü tövşüyə-tövşüyə çatdırdığı blokun ağzında əvvəlki yuxulardan daha çox ləngiyir, pillələri qalxmağa heyi, zəngi vürmağa əli çatmır, ayılandan sonra isə yuxuda dayandırdığı ürəyini elə də asanlıqla hərəkətə gətirə bilmirdi...
+Yuxuları ilə əlaqədar professoru narahat eləyən digər əsaslı səbəb - yuxudanyuxuya dəyişən sonluqlar - professorun oyanmaq fəndlərini yaxına buraxmayan, yuxudan sıçrama məqamını hansı möcüzəyləsə gecikdirən anlaşılmaz hərəkət və hadisə ləngliyi idi… Əvvəllərdən fərqli olaraq, son yuxularda professorun peşəkar «sıçrayış» üsulları kara gəlmir, yuxunun sonuna yaxın özünü tövşüyə-tövşüyə çatdırdığı blokun ağzında əvvəlki yuxulardan daha çox ləngiyir, pillələri qalxmağa heyi, zəngi vurmağa əli çatmır, ayılandan sonra isə yuxuda dayandırdığı ürəyini elə də asanlıqla hərəkətə gətirə bilmirdi...
 
 Bu gecəki yuxuda isə – professor qaranlıq dalanlarla qaçıb özünü tövşüyə-tövşüyə qapılarının ağzına çatdıranda, həyəcandan əl-ayağı əsə-əsə məlum «açaraxtarma» əməliyyatına girişəndə, digər yuxularda aşağı mərtəbələrdən eşdilən hənirtilər professorun, az qala, qulağının dibində eşidlmiş, geriyə qanrılmağa macal tapmamış arxada dayanan kiminsə zindan əli onun vahimədən keyimiş çiyninə qonmuşdu…
 
@@ -122,7 +122,7 @@ Professor vərəqəni qabağına çəkib oxudu:
 «Siracov C.N. - 1918 - ci il. Təqribi diaqnoz: maniakal depressiv psixoz.
 simptomlar: təqib və təhlükə hissi, skleroz».
 
-– Professor, - akademik altındakı stulu irəli çəkmək istədisə də, çəkə bilmədi, olsun ki, pianoçu əllərini andıran balaca əllərinin buna gücü çatmadı, - sizdən bir xahişim var, mənə xəstə kimi yanaşmayın. Mən sızin yanınıza müalicə üçün gəlməmişəm.
+– Professor, - akademik altındakı stulu irəli çəkmək istədisə də, çəkə bilmədi, olsun ki, pianoçu əllərini andıran balaca əllərinin buna gücü çatmadı, - sizdən bir xahişim var, mənə xəstə kimi yanaşmayın. Mən sizin yanınıza müalicə üçün gəlməmişəm.
 
 Akademikin bu sözlərindən professorun ürəyi sıxıldı.
 
@@ -174,7 +174,7 @@ Akademik bayaqdan bu sualı gözləyirmiş kimi, bütün bədəniylə professora
 
 – Onun üzünü görmək heç vaxt müyəssər olmur, – deyə pıçıldadı.
 
-– Deməli, onu tanımırsız, – professor vaxt udmaq üçün dedi, özü isə akademikin dedikləri ilə öz yuxuları arasındakı qorxunc paralellərin arasında azıb qaldı. - Kimdənsə şübhələnirsiz?.. Məsələn, ola bilər, həyatınızda, lap elə cavanlıqda kıminsə ürəyini sındırmısız, ya kiməsə borclu qalmısız…
+– Deməli, onu tanımırsız, – professor vaxt udmaq üçün dedi, özü isə akademikin dedikləri ilə öz yuxuları arasındakı qorxunc paralellərin arasında azıb qaldı. - Kimdənsə şübhələnirsiz?.. Məsələn, ola bilər, həyatınızda, lap elə cavanlıqda kiminsə ürəyini sındırmısız, ya kiməsə borclu qalmısız…
 
 Akademik nə isə demək istədi, amma demədi, susub bulanıq gözlərini professorun üzünə zillədi.
 
@@ -186,7 +186,7 @@ Akademik nə isə demək istədi, amma demədi, susub bulanıq gözlərini profe
 
 Akademik çiyinlərini çəkib fikrə getdi, sonra elə fikirli-fikirli, qəribə bir hüznlə:
 
-– Onların hamısı əslində, bir şeydi... - dedi və elə bil, dedıyindən özü də xoflandı.
+– Onların hamısı əslində, bir şeydi... - dedi və elə bil, dediyindən özü də xoflandı.
 
 Akademikin bu sözündən sonra professorun qanı əməlli başlı qaraldı, stolun siyirtməsindən çıxardığı qəlyanı doldurub dişlərinin arasına basdı:
 
@@ -540,7 +540,7 @@ Akademik solğun üzü ilə, içində sönük işartılar oynayan qonur gözlər
 
 Yox, akademik xəstə deyildi. Sadəcə, nə isə baş verirdi... və onlar hər ikisi həmin o baş verənin qurbanları seçilmişdilər. Belə olmasaydı, bu gecə həyətin qaranlıq ağaclığında ağlaya-ağlaya onu köməyə çağıran akademikin dediyi son sözləri şəhərin ayrı bir başındakı mənzildə əriylə yanaşı yatan arvadı eşidə bilməzdi. Yox-yox, hər şey ağlasığmaz dərəcədə sirli və qəliz idi… - professor fikirləşdi. Təşfişə düşüb tələsik nəticə çıxarmaqla heç bir şey əldə edilməyəcək. Soyuq ağıl və səbr – bütün düyünlərin və kələflərin açarı budu… - professor fikirlərinə beləcə aydınlıq gətirməyə çalışdı, bu məqsədlə masanın kənarına qoyulmuş su qrafininin qapağını açıb stəkana su süzdü.
 
-Birinci ehtimal budu ki, akademik xəstə deyildi və indi belə məlum olurdu ki, o, həqıqətən, dediyi tələyə keçmişdi. Akademiki həmin o ölüm tələsinə özü dediyi kimi, elmi işində toxunduğu «bəzi qadağa mətləblərə» görə salmışdılar. Bu gecəki qətl tezliklə onunla da belə bir hadisənin baş verə biləcəyindən xəbər verirdi. Akademiki neçə vaxtdan bəri kölgə kimi təqib edib, axır ki, canını alan sirli yuxu casusunun cənginə, belə çıxır ki, həmin o yuxuda – bozgödəkçəli Elmlər Akademiyasının binasına daxil olmaq istəyərkən, hansı sirli duyumlasa geriyə qanrıldığı məqam düşmüşdü…
+Birinci ehtimal budu ki, akademik xəstə deyildi və indi belə məlum olurdu ki, o, həqiqətən, dediyi tələyə keçmişdi. Akademiki həmin o ölüm tələsinə özü dediyi kimi, elmi işində toxunduğu «bəzi qadağa mətləblərə» görə salmışdılar. Bu gecəki qətl tezliklə onunla da belə bir hadisənin baş verə biləcəyindən xəbər verirdi. Akademiki neçə vaxtdan bəri kölgə kimi təqib edib, axır ki, canını alan sirli yuxu casusunun cənginə, belə çıxır ki, həmin o yuxuda – bozgödəkçəli Elmlər Akademiyasının binasına daxil olmaq istəyərkən, hansı sirli duyumlasa geriyə qanrıldığı məqam düşmüşdü…
 
 Bozgödəkçəli yuxu casusunun onda Elmlər Akademiyasının binasına məhz akademikdən ötrü girdiyini və elə onda da necəsə, həmin o sirli əraziyə düşdüyünü professor yalnız indi anlamağa başladı və bundan ürəyi pis-pis sıxıldı.
 
@@ -762,7 +762,7 @@ Gələn yenə tabelçi idi, armudu stəkanda gətirib gəldiyi çayı professoru
 
 Akademikin cənazəsi Akademiyanın böyük iclas salonunun gur işıqlı səhnəsində - qırmızı məxmər üzlü hündür pyedestalın üstündə, gül səbətlərinin və əklillərin ortasında qoyulmuşdu. Cənazənin içində rəngsiz bəniziylə uyuyan akademikin sarımtıl əlləri bircə gecənin içində ağlasızmaz dərəcədə şişib üfürlənmiş qarnının üstə çarpazlanmışdı, ötən gecəki yuxuda keçirdiyi qorxular və iztirablar dolu vahimə ifadəsi üzünün hər əzasında olduğu vəziyyətində qalmışdı. Burun pərələri iri-iri açılmış, nazik dodaqları ağlamsınan tək, büzülmüşdü.
 
-Eyni ilə həmin bu ifadəylə bir gün əvvəl akademik onunla klinikadakı otağında üzbəüz oturmuşdu, saman çöpündən yapışan tək, içi çıxılmazlıqlar dolu gözləriylə yaxasından asılmışdı… - arxa cərgələrin birində bir neçə qoca, eynəkli qarının arasında oturmuş professor səhnəyə baxa-baxa fikirləşirdi... - Akademikin ölümündə o da təqsirli idi və bundan sonrakı ömrünü bəlkə də artıq barmaqla sayılmış günlərini bu günah hissi ilə yaşamağa məhküm idi.
+Eyni ilə həmin bu ifadəylə bir gün əvvəl akademik onunla klinikadakı otağında üzbəüz oturmuşdu, saman çöpündən yapışan tək, içi çıxılmazlıqlar dolu gözləriylə yaxasından asılmışdı… - arxa cərgələrin birində bir neçə qoca, eynəkli qarının arasında oturmuş professor səhnəyə baxa-baxa fikirləşirdi... - Akademikin ölümündə o da təqsirli idi və bundan sonrakı ömrünü bəlkə də artıq barmaqla sayılmış günlərini bu günah hissi ilə yaşamağa məhkum idi.
 
 Salonun qabaq cərgələrində oturan bir neçə qadından və beş-on kişidən, onunla yanaşı oturub ciyərlərini xışıldada-xışıldada ağır-ağır nəfəs alan qarılardan, bir də cənazənin ətrafında fəxri qarovulda dayanmaqdan hərəsi bir tərəfə əyilən və dayandıqca, getdikcə tabutda yatan akademikə oxşamağa başlayan sinəsi ordenli qoca alimlərdən savayı, heç kəs yox idi.
 
@@ -865,7 +865,7 @@ Qadın addımlarını bilərəkdən yavaşıtmışdı, indi onunla yanaşı add�
 
 «Olsun ki, bütün gecəni ərinin formalinlənmiş meyiti ilə bir otaqda keçirib…» - professor addımlaya-addımlaya fıkirləşdi və özünü də gecələrin birində beləcə formalinlənmiş, cansız bədənlə kimsəsiz mənzilinin tən ortasına qoyulmuş tabutda gördü…
 
-– Professor, - akademikin arvadı balaca əl sumkasını sınəsinə sıxıb xırda addımlarla yanaşı yeriyirdi, - siz heç demədiniz, əlyazma nəyinizə gərəkdi?..
+– Professor, - akademikin arvadı balaca əl sumkasını sinəsinə sıxıb xırda addımlarla yanaşı yeriyirdi, - siz heç demədiniz, əlyazma nəyinizə gərəkdi?..
 
 – Mən sadəcə… - professor hiss elədi ki, bütün bu təntənədən, yuxularının davamını andıran bu qara bəbəkli qadından tezcə qurtulmaq istəyir, - onun son işini oxumaq istəyirdim. Daha doğrusu, bunu o özü istəyirdi.
 
@@ -937,7 +937,7 @@ Professor ayaq saxladı, bir müddət qovaqların arasıyla harasa qaranlıqlara
 
 Bir qədərdən sonra professor xiyabana daxil olduğu qısa yolu axtara-axtara ağacların səmti ilə geriyə addımlayırdı…
 
-Gıriş hardasa, bu tərəflərdə olmalıydı. Çünki yaxşı yadındaydı ki, xiyabana daxil olduqdan sonra bir o qədər də dərinə getməmişdi, daha doğrusu, buna hövsələsi çatmamışdı, müəyyən məsafəni qət etdikdən sonra özünü yaxınlıqdakı skamyalardan birinə salmışdı…
+Giriş hardasa, bu tərəflərdə olmalıydı. Çünki yaxşı yadındaydı ki, xiyabana daxil olduqdan sonra bir o qədər də dərinə getməmişdi, daha doğrusu, buna hövsələsi çatmamışdı, müəyyən məsafəni qət etdikdən sonra özünü yaxınlıqdakı skamyalardan birinə salmışdı…
 
 Professor bir qədər də addımlayıb girişi bağın ayrı səmtlərində axtardısa da, girişin bənzərinə oxşar yerdən əlamət tapa bilmədi. Xiyabanın içinə aparan sütunlu giriş necəsə, yoxa çıxmışdı… Yoxsa girişi bağın dörd bir yanına çökmüş bu sirli qaranlıq yoxa çıxarmışdı?..
 

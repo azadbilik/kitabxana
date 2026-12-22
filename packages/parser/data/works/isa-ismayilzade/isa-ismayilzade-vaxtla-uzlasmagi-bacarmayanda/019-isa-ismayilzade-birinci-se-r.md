@@ -17,7 +17,7 @@ status: DRAFT
 
 Susacağam, susaچağam lal olunca...
 Sonra, qələm-kağız götürüb
-Qəhqəhə çəkəçəyəm—
+Qəhqəhə çəkəcəyəm—
 buludlar sərxoş badələr kimi toqquşunca,
 yüzüncü mərtəbədə
 pəncərə şüşələri çilik-çilik

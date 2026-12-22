@@ -446,7 +446,7 @@ Sözümü burada bitirmək istəyirdim, lakin Mahru yenə də məğrur qaşları
 
 Nina burada:
 
-– Ah, bu mənzərə, doğrudan da, bədii bir mənzərədir! – deyərək köks otürdü. Onun öz Məcidini xatırlamış olduğu aşkardı.
+– Ah, bu mənzərə, doğrudan da, bədii bir mənzərədir! – deyərək köks ötürdü. Onun öz Məcidini xatırlamış olduğu aşkardı.
 
 Mən:
 

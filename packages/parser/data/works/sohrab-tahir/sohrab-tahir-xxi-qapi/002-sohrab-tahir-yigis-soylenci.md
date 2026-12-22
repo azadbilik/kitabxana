@@ -73,7 +73,7 @@ Qurultaydır birləşdirən gücləri.
 
 Biri deyir: – Tanrılaşıb Turq ata,
 Görən indi o hardadır, o harda,
-O gəlseydi qurultayı görərdi,
+O gəlsəydi qurultayı görərdi,
 Baş başlığı Ağüzərə verərdi.
 Qurultaydır birləşdirən gücləri.
 

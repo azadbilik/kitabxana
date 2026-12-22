@@ -625,7 +625,7 @@ Hamı bulağa gəlir.
 Atların dırnağında
 Qığılcımlar alışır,
 Elə bil ki, cıdırda
-Qəhremanlar yarışır.
+Qəhrəmanlar yarışır.
 Hamı yaylağa gəlir.
 Səlminin şöhrətini
 Xana verirlər xəbər.

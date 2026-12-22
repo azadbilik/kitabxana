@@ -40,7 +40,7 @@ Quruntlu bir kədər çökmüş Turan yurduna.
 Qoç igitlər Turanda bığ çeynəyib də durur.
 Bəni daim inlətən, bax, şu acı duyğudur,
 Çağlayanlar dağımda köpüklü qan qusdurur”.
-Çoşğun Araz sözünü qıçqırıqla bitirdi,
+Coşğun Araz sözünü qıçqırıqla bitirdi,
 Kür nəhrini bu xəbər xələcana gətirdi.
 Əvət, qara bulutlar almış yurdu, qardaşım,
 Nə yaşarız, nə gülər çəmənlərim, dağ-daşım.

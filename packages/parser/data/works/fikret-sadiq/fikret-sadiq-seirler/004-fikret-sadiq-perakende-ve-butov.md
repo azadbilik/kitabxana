@@ -114,7 +114,7 @@ Nəyisə nəyəsə birləşdirəsən.
 Ya içindən
 bir qayım
 sap kecə gərək,
-böyunbağı sapı kimi.
+boyunbağı sapı kimi.
 Qəlbin açıq ola gərək
 taybatay qapı kimi.
 O sap gəlib gecə bizdən,

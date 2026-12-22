@@ -159,7 +159,7 @@ O, Rza xanın yumşaldığını görüb, qəbaləni onun qabağına qoydu və qa
 
 Rza xan başını qaldırdı:
 
-– Xanım Şəmsiyyə necedir?
+– Xanım Şəmsiyyə necədir?
 
 – Allaha şükür, əlahəzrətə duası var. Sayeyi-mərhəmətinizdən, yaxşı dolanır.
 

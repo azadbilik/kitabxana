@@ -101,7 +101,7 @@ Bəhruz əvvəl Əşrəf bəyə tərəf getdi, gözlənilmədən atasına baxdı
 
 ### 3
 
-Şirəlibəy zəncirli saatını cibindən çıxarıb kiçik düyməni basan kimi qapağı acıldı, vaxtı bilib arxayınlaşdı, qapağı təzədən bağlayıb saatı cibinə qoydu. Zənciri sallana-sallana qaldı. Bundan sonra pencəyini geydi, qatlama güzgünün qarşısında dayanıb səliqəsinə fikir verdi. Bu vaxt Bəhruzun yatdığı otaqdan arvadların hay-küyünü eşitdi, tələsik dəhlizə çıxanda arvadlardan birinin qorxu, dəhşət içində qapını açdığını, əllərini ona doğru uzadıb – “Bəhruz!” – deyə qışqırdığını görəndə özünü içəri atdı. Bəhruzun yanaqları qıpqırmızı qızarmışdı. Şirəlibəy əlini uzatmağı ilə geriyə çəkməyi bir oldu. Uşaq od içində yanırdı.
+Şirəlibəy zəncirli saatını cibindən çıxarıb kiçik düyməni basan kimi qapağı açıldı, vaxtı bilib arxayınlaşdı, qapağı təzədən bağlayıb saatı cibinə qoydu. Zənciri sallana-sallana qaldı. Bundan sonra pencəyini geydi, qatlama güzgünün qarşısında dayanıb səliqəsinə fikir verdi. Bu vaxt Bəhruzun yatdığı otaqdan arvadların hay-küyünü eşitdi, tələsik dəhlizə çıxanda arvadlardan birinin qorxu, dəhşət içində qapını açdığını, əllərini ona doğru uzadıb – “Bəhruz!” – deyə qışqırdığını görəndə özünü içəri atdı. Bəhruzun yanaqları qıpqırmızı qızarmışdı. Şirəlibəy əlini uzatmağı ilə geriyə çəkməyi bir oldu. Uşaq od içində yanırdı.
 
 Hər şeyi unudub Şirəlibəy birbaş həkim dalınca qaçdı, yaxşı ki, rastına fayton çıxdı; Kərbalayı Abbasın bər-bəzəkli, məşhur faytonu. Şirəlibəy onu tələsdirdi, Abbas da atları qovdu. Həkim Şengelaya Şirəlibəyin sir-sifətini görüb, söz demədən tələsik yığışdı. Faytonda fikrini yayındırmaq üçün sorğu-suala tutmaq istədisə də, bunun nəticəsiz olduğunu, hətta zarafatcıl Kərbalayı Abbasın da ciddiliyini görüb susdu.
 

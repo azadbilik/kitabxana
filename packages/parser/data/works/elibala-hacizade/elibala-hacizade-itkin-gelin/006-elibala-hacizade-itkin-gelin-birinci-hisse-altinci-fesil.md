@@ -66,7 +66,7 @@ Elməddin istəyirdi ki, hər kəlmə başı «Əfsanə» sözünü işlətsin. 
 
 – O şeri hardan götürüb əzbərləmisən, Əfsanə?
 
-Əfsanə Elməddinin sualını eşidəndə gözlərini qıyğacı dolandırıb baxaraq günahkar uşaq kimi gülumsündü:
+Əfsanə Elməddinin sualını eşidəndə gözlərini qıyğacı dolandırıb baxaraq günahkar uşaq kimi gülümsündü:
 
 – Sənin dəftərindən götürmüşəm, Elməddin!
 

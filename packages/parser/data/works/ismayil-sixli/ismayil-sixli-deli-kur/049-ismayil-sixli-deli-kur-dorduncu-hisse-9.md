@@ -44,7 +44,7 @@ Rəis özü qapını açdı. Ev sahibi kimi irəli keçdi. Polis nəfərləri d�
 
 – Bunun üçün əlinizdə rəsmi sərəncam varmı?
 
-Rəis Semyonovu qıyqacı baxışlarla tərs-tərs süzdü. Sonra Kipianinin həbs olunması barədəki sənədi süni bir nəzakətlə direktora təqdim etdi. Semyonov kağızı oxumağa tələsmədi. Yenə əvvəlki kimi təmkinli rəisi süzdü. Eynəyini taxdı. Kağızı stolun üstünə qoydu. Onun hər kəlməsini diqqətlə nəzərdən keçirdikdən sonra qaytarıb rəisə verdi. Bir xeyli fikirli-fikirli susdu. "Bu niyə belə olsun? – deyə düşünməyə başladı. – Axı mən onlara yazmışdım ki, Kipianidə heç bir sübhəli hərəkət görməmişəm. Yoxsa mənə inanmırlar? Axı biz bir yerdə işləyirik. Mən Kipianini xəfiyyələrdən yaxşı tanıyıram".
+Rəis Semyonovu qıyqacı baxışlarla tərs-tərs süzdü. Sonra Kipianinin həbs olunması barədəki sənədi süni bir nəzakətlə direktora təqdim etdi. Semyonov kağızı oxumağa tələsmədi. Yenə əvvəlki kimi təmkinli rəisi süzdü. Eynəyini taxdı. Kağızı stolun üstünə qoydu. Onun hər kəlməsini diqqətlə nəzərdən keçirdikdən sonra qaytarıb rəisə verdi. Bir xeyli fikirli-fikirli susdu. "Bu niyə belə olsun? – deyə düşünməyə başladı. – Axı mən onlara yazmışdım ki, Kipianidə heç bir şübhəli hərəkət görməmişəm. Yoxsa mənə inanmırlar? Axı biz bir yerdə işləyirik. Mən Kipianini xəfiyyələrdən yaxşı tanıyıram".
 
 Rəis direktorun bu işdən narazı qaldığını sifətindən oxudu. Dodaqları azacıq qaçdı. Onun gülüşündəki istehza Semyonovun gözündən yayınmadı.
 
@@ -66,7 +66,7 @@ Rəis direktorun bu işdən narazı qaldığını sifətindən oxudu. Dodaqları
 
 – Əsəbiləşməyin. Gedək, Kipianinin yerini göstərin.
 
-Semyonov başa düşdü ki, mübahisə etmək faydasızdır. Onun etirazına heç kəs əhəmiyyət verməyəcək, Kipianini həbs edəcəklər. Ancaq o bu işi ləngitmək istədi. Tələbələrin gözü qarşısında müəllimin dustaq edilməsi pedaqoji qaydaların ciddi pozulması demək idi. Belə hərəkət muəllimi ən güclü, müqəddəs və toxunulmaz bir insan hesab edən pərəstişkar şagirdlərin təsəvvürünü alt-üst etməyə, onların gözəl arzularının, həyat amallarının tapdalanmasına, ideal bir əlçatmazlığın məhvinə bərabər idi. Pedaqoji müəssisədə buna yol vermək olmazdı.
+Semyonov başa düşdü ki, mübahisə etmək faydasızdır. Onun etirazına heç kəs əhəmiyyət verməyəcək, Kipianini həbs edəcəklər. Ancaq o bu işi ləngitmək istədi. Tələbələrin gözü qarşısında müəllimin dustaq edilməsi pedaqoji qaydaların ciddi pozulması demək idi. Belə hərəkət müəllimi ən güclü, müqəddəs və toxunulmaz bir insan hesab edən pərəstişkar şagirdlərin təsəvvürünü alt-üst etməyə, onların gözəl arzularının, həyat amallarının tapdalanmasına, ideal bir əlçatmazlığın məhvinə bərabər idi. Pedaqoji müəssisədə buna yol vermək olmazdı.
 
 – Mən dərsi dayandıra bilmərəm, cənab, yaxşı olar ki, məşğələdən sonra...
 

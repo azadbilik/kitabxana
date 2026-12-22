@@ -15,6 +15,6 @@ status: DRAFT
 Özgələr dərs oxuyur, alimi-ferzane olur,
 Özünə, millətinə qövli-həkimanə olur,
 Student olsa biri leyk bizim millətdə,
-Ya qumarbaz, ya piyan, ya da ki, dıvanə olur.
+Ya qumarbaz, ya piyan, ya da ki, divanə olur.
 
 - “Molla Nəsrəddin", 3 fevral 1913, N 4

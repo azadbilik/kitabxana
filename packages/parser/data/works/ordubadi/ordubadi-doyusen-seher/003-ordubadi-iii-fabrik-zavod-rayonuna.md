@@ -189,7 +189,7 @@ Başqa cür danışanlar da var idi.
 
 – Bolşeviklər bizdə kişilik qoymadı. Bir neçə ay bundan qabaqkı vaxtım olsaydı, uşaqlardan birisinə deyərdim: «adə, o qapıda duran qızların üçünü də bas faytona, düz-doğru apar Maştağaya!», ondan sonra soruşardım ki, deyin görüm siz kimin qızısınız?!
 
-Bu sözləri danışanlar Bakı milyonçularının quyruğu qocu Nəcəfqulu və Teymurbəy Aşurbəyov idi.
+Bu sözləri danışanlar Bakı milyonçularının quyruğu qoçu Nəcəfqulu və Teymurbəy Aşurbəyov idi.
 
 Faytonların ətrafına toplaşıb gənc qızlara tamaşa edənlər arasında belə söhbətlər də eşidilirdi:
 
@@ -287,11 +287,11 @@ Hafizin bu misrasını eşidən şair, özünü düzəldərək:
 
 – Mən özüm əsrin Hafiziyəm, lakin bizim təbi şairanəmizə təkan verən yoxdur.
 
-Sən Sədi və Hafiz dövrünün şairlərə qiymət qoyan «Ətabək»lərini ver mənə, özüm də ənçir ağacının kölgəsində oturum, təzə xiyar, sarımsaqlı qatıq, şor kütümlə arağı da qoy qarşıma, onda Sədi ilə Hafizi çağır gəlsin görüm, bu lələşin qabağında nə iş görəcəklər.
+Sən Sədi və Hafiz dövrünün şairlərə qiymət qoyan «Ətabək»lərini ver mənə, özüm də əncir ağacının kölgəsində oturum, təzə xiyar, sarımsaqlı qatıq, şor kütümlə arağı da qoy qarşıma, onda Sədi ilə Hafizi çağır gəlsin görüm, bu lələşin qabağında nə iş görəcəklər.
 
 O biri şair xəfif surətdə güldükdən sonra:
 
-– Amma mən belə deyiləm, – dedi. – Mən Puşkin və Tofiq Fikrət yolu ilə gedirəm. Mən ki, yazmağa başladım, gərək labüddən qabağımda mürəbbədən, ənçir ricalından-zaddan bir şey olsun, bir qaşıq rical – bir bənd şer, nə qədər yaxşı şerlərim varsa, hamısını bağ vaxtı yazmışam.
+– Amma mən belə deyiləm, – dedi. – Mən Puşkin və Tofiq Fikrət yolu ilə gedirəm. Mən ki, yazmağa başladım, gərək labüddən qabağımda mürəbbədən, əncir ricalından-zaddan bir şey olsun, bir qaşıq rical – bir bənd şer, nə qədər yaxşı şerlərim varsa, hamısını bağ vaxtı yazmışam.
 
 «Metropol»un qarşısında duran qızların təxirinə səbəb Ayollonun öz vədini pozub yubanması idi. Ayolla gələn kimi onlar faytonlara oturmağa başladılar, şairlərin Hafiz, Sədi, Puşkin və Tofiq Fikrətlə başladıqları «müsabiqə» söhbətləri də bitməmiş qaldı.
 

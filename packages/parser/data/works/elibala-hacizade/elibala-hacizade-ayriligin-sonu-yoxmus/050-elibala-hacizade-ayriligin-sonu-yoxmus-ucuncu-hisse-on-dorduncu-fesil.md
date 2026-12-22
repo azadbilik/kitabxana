@@ -29,7 +29,7 @@ sözü qəlbini titrətdi, başını dumanlandırdı, bir anlığına, təzədə
 
 Elməddin qabağa düşdü, qapını açdı, Əfsanə arxasınca həyətə girdi. İlk qədəm basdığı həyət Əfsanənin xoşuna gəldi, gül ətri gərgin əsəblərini oxşadı... Qəribə, naməlum bir dünyanın qapısı önündə dayanan adam kimi qorxu, həyəcan içində hər şeyə göz qoya-qoya addımlayırdı.
 
-Simin pencərədən baxırdı. Elməddinin bir qadınla içəri girdiyini görmüşdü. Lakin nə üçünsə yerindən tərpənə bilmirdi. Elə bil, ayaqlarını bağlamışdılar. Ona yəqin idi ki, gələn Əfsanədi. Maraqla diqqətlə baxırdı — sifətinə, gözlərinə, əllərinə baxırdı, yerişinə baxırdı. Anlar keçirdi. O, sehrlənmiş kimi hələ də dayanmışdı. Halbuki o, Əfsanə bu həyətə qədəm basarkən qabağına qaçacağına, bağrına bacacağına, üzündən öpüb: «Xoş gəlmisən, bacım!» — deyəcəyinə qəlbində dönə-dönə söz vermişdi. Bəs indi nə olmuşdu? Hansı bir sehr onu yerə, döşəməyə mıxlamışdı?!
+Simin pəncərədən baxırdı. Elməddinin bir qadınla içəri girdiyini görmüşdü. Lakin nə üçünsə yerindən tərpənə bilmirdi. Elə bil, ayaqlarını bağlamışdılar. Ona yəqin idi ki, gələn Əfsanədi. Maraqla diqqətlə baxırdı — sifətinə, gözlərinə, əllərinə baxırdı, yerişinə baxırdı. Anlar keçirdi. O, sehrlənmiş kimi hələ də dayanmışdı. Halbuki o, Əfsanə bu həyətə qədəm basarkən qabağına qaçacağına, bağrına bacacağına, üzündən öpüb: «Xoş gəlmisən, bacım!» — deyəcəyinə qəlbində dönə-dönə söz vermişdi. Bəs indi nə olmuşdu? Hansı bir sehr onu yerə, döşəməyə mıxlamışdı?!
 
 Onlar artırmaya çıxanda Elməddin evdəki sakitlikdən şübhələndi. «Yəqin yatıblar!» — deyə ürəyindən keçirtdi və səsləndi:
 
@@ -115,6 +115,6 @@ Ara qapıdan yan otağa keçdilər. Üstünə süfrə salınmış girdə stolun 
 
 – O, ah çəkdi. Simin Əfsanənin çox, lap çox bədbəxt olduğunu sanki indicə anladı və ona elə yazığı gəldi ki boğazı kilidləndi. Qaşığını yerə qoyub Əfsanəyə ürək-dirək vermək üçün:
 
-– Üç dörd saatdan sonra gələcək, bacı, — dedi. Belə şeylər tez-tez olur. Bir də görürsən gedir, bütün gecəni qayıtmır. Səhərəcən yolunu gözləyirəm, yerinə qor duşmüş adam kimi çalıxıb-çapalayıram. — Birdən Simin anladı ki bunları demək istəmirdi, nə isə ayrı şey deyəcəkdi. Hə, xatırladı və əlavə elədi: — Darıxma bacı, bundan sonra həmişə bir yerdə çörək yeyəcəyik. Üçümüz də bir süfrə başında.
+– Üç dörd saatdan sonra gələcək, bacı, — dedi. Belə şeylər tez-tez olur. Bir də görürsən gedir, bütün gecəni qayıtmır. Səhərəcən yolunu gözləyirəm, yerinə qor düşmüş adam kimi çalıxıb-çapalayıram. — Birdən Simin anladı ki bunları demək istəmirdi, nə isə ayrı şey deyəcəkdi. Hə, xatırladı və əlavə elədi: — Darıxma bacı, bundan sonra həmişə bir yerdə çörək yeyəcəyik. Üçümüz də bir süfrə başında.
 
 Elməddin razılıqla gülümsündü və qızını öpüb anasına verərək evdən çıxdı.

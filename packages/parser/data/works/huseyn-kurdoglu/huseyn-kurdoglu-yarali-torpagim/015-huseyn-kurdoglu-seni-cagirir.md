@@ -28,7 +28,7 @@ Nəmdir gözü çiçəyin də, gülün də.
 Nəsiminin, Füzulinin əlində
 Qələm olmuş lələk səni çağırır.
 
-Xınzır oğlu ha qısqırır qoşunu,
+Xınzır oğlu ha qışqırır qoşunu,
 Quduz kimi şaqqıldadır dişini.
 Cəllad kəsir anaların başını,
 Qana batan birçək səni çağırır.

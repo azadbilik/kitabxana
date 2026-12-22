@@ -49,7 +49,7 @@ Dəstəmizdəkilər müxtəlif yerlərdə yaşamış, hər biri özünə görə 
 
 Çobanımızın adı Məhəmməd idi. Hamı onu Məmi çağırardı. Qazax nahiyəsində yaşayarmış. Yetmiş yaşlı qoca atasını İrana, bu biçarəni də anası, iki bacısı və arvad-uşaqları ilə bura sürmüşdülər. Dumanlı gələcəyi yazığı şaşırmışdı.
 
-Doktor Şəfa Nəcat Bakıda yaşamış bir adam idi. Oktyabr inqilabına kimi tacir imiş. Qaçaq mal alveri ilə özünü yaxşıca tutmuş imiş. İnqilabdan sonra özünü mühitə uyqunlaşdırmaq üçün oxuyur, doktor olur. Harda olsam doktoram. Mənə bura, ora, nə təfavut eylər, – deyə hər şeyə etinasız idi. Dülgər yoldaşımız erməni idi. Yaşı əllidən aşmış, çənəsinə qoyduqu saqqalı və başı çallaşmış, iri gövdəli. Rusiyanın bir çox yerlərini gəzmiş, isti-soyuğa düşmüş təcrübəli bir adam idi. Öz başının qəza və qədərini qurtarandan sonra üzünü mənə tutaraq:
+Doktor Şəfa Nəcat Bakıda yaşamış bir adam idi. Oktyabr inqilabına kimi tacir imiş. Qaçaq mal alveri ilə özünü yaxşıca tutmuş imiş. İnqilabdan sonra özünü mühitə uyqunlaşdırmaq üçün oxuyur, doktor olur. Harda olsam doktoram. Mənə bura, ora, nə təfavüt eylər, – deyə hər şeyə etinasız idi. Dülgər yoldaşımız erməni idi. Yaşı əllidən aşmış, çənəsinə qoyduqu saqqalı və başı çallaşmış, iri gövdəli. Rusiyanın bir çox yerlərini gəzmiş, isti-soyuğa düşmüş təcrübəli bir adam idi. Öz başının qəza və qədərini qurtarandan sonra üzünü mənə tutaraq:
 
 – Qardaş, sən haralısan, – deyə sual verdi.
 

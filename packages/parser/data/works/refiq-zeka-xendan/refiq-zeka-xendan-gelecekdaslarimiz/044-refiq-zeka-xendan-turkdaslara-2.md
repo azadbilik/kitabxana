@@ -18,7 +18,7 @@ Sizlərsiniz ərkdaşlarım,
 Türk Türkə ögey olmasın.
 
 Ulduza eş Ay olsun da,
-İsiniz kolay olsun da.
+İşiniz kolay olsun da.
 Olarmı halay olsun da,
 Tanbur, qopuz, ney olmasın?!
 

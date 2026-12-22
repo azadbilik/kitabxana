@@ -258,7 +258,7 @@ Yatmış ruhu ayıldı.
 Yıxıldı böyrü üstə,
 Bir yanıqlı şikəstə
 Qavalında inlədi;
-Urəyi sərinlədi.
+Ürəyi sərinlədi.
 Çaldı, düşündü, çaldı,
 Başını duman aldı.
 Bu duman nəzərində

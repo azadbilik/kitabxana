@@ -138,7 +138,7 @@ Gözünü qan örtmüş Şamxal isə getdikcə qızışır, gəlini sürüyüb e
 
 Cahandar ağa qolunu hərləyib oğluna bir şillə çəkdi. Şamxal gözləmədiyi bu zərbədən dik atılıb bir pişik cəldliyi ilə geri sıçradı. Onun gözlərində qığılcım oynadı. Ata ilə oğul döyüşə hazırlaşan buğalar kimi qabaq-qabağa dayandılar.
 
-Başı az qala tavana dəyən, pəhləvan cüssəli Cahandar ağanın qara sifəti tunc kimi bozardı, iri həbəşi dodaqları titrədi, qalın, qıllı çatma qaşlarının arası düyünləndi. O az qala yerlə sürünən iri qollarını irəli uzadıb oğluna doğru ayıldı. Şamxal quzğun kimi üstünə gələn atasından əvvəlcə qorxdu. Onun nəzərində kişi getdikcə böyüdü və nərildəyərək ov üstünə atılmağa hazırlaşan heybətli bir pələngə döndü. O gördü ki, atası iri pəncəli əlləri ilə bu saat onu yaxalayacaq, sonra da qabarıq sinəsinin altına salıb xurd-xəşil edəcəkdir. Lakın o özünü ələ aldı və birdən atasının üstünə atıldı.
+Başı az qala tavana dəyən, pəhləvan cüssəli Cahandar ağanın qara sifəti tunc kimi bozardı, iri həbəşi dodaqları titrədi, qalın, qıllı çatma qaşlarının arası düyünləndi. O az qala yerlə sürünən iri qollarını irəli uzadıb oğluna doğru ayıldı. Şamxal quzğun kimi üstünə gələn atasından əvvəlcə qorxdu. Onun nəzərində kişi getdikcə böyüdü və nərildəyərək ov üstünə atılmağa hazırlaşan heybətli bir pələngə döndü. O gördü ki, atası iri pəncəli əlləri ilə bu saat onu yaxalayacaq, sonra da qabarıq sinəsinin altına salıb xurd-xəşil edəcəkdir. Lakin o özünü ələ aldı və birdən atasının üstünə atıldı.
 
 Oğlunun qəfil hücumunu gözləməyən Cahandar ağa tüfəngin qundağı və Şamxalın sinəsindən vurub yerə sərdi. Sonra da təpiklə döyəcləməyə başladı.
 

@@ -143,7 +143,7 @@ Bəs, kitablar? Bəs, bu qədər zəngin tədqiqat, təhlil, elmi-pedaqoji fəal
 
 Ədəbiyyat fədaisi – bu söz öz geniş mənasında «Fikrin karvanı»nın söhbət açdığı ədəbi simalara xasdır.
 
-...Günlərin bir günündə Mehdi Hüseynlə birlikdə bizim o zaman Masallıda yaşayan qohumlarımızgilə getdik. Mən universitetin dordüncü kursunda oxuyurdum (Mehdi Hüseynin isə həyatının sonuna bircə il qalıbmış!). O balıqçı idi və iş belə gətirdi ki, sübh tezdən mən onunla birlikdə Masallı ilə Lənkəran arasındakı kiçik Sara adasına gedəsi oldum: o balıq tuturdu, mən də gələcəkdə balıqçı olmaq həvəsilə onu müşayiət edirdim.
+...Günlərin bir günündə Mehdi Hüseynlə birlikdə bizim o zaman Masallıda yaşayan qohumlarımızgilə getdik. Mən universitetin dördüncü kursunda oxuyurdum (Mehdi Hüseynin isə həyatının sonuna bircə il qalıbmış!). O balıqçı idi və iş belə gətirdi ki, sübh tezdən mən onunla birlikdə Masallı ilə Lənkəran arasındakı kiçik Sara adasına gedəsi oldum: o balıq tuturdu, mən də gələcəkdə balıqçı olmaq həvəsilə onu müşayiət edirdim.
 
 O aprel səhərində üfüq təzəcə qızarmağa başlamışdı, hava da ayaz idi. Mehdi Hüseyn tünd-qəhvəyi pencəyinin boynunu qaldırıb, hələ heç nə yeməmişdən, içini pambıqla doldurduğu «Kazbek» papiroslarından çəkə-çəkə dənizə atdığı qarmaqların qarğı-larını qumluğa basdırırdı, qayaların arasına keçirib bərkidirdi.
 

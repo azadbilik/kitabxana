@@ -21,7 +21,7 @@ Bu qədər yekəltme qamın, puluna güvənmə çox da,
 Olu bir zaman çəkərlər sən ilə hesab, varlı.
 
 Sən əgərçi varlanıbsan, pulu yığmısan cəfasız,
-Bunu bil ki, varlı hergiz dolananmayıb gədasız,
+Bunu bil ki, varlı hərgiz dolananmayıb gədasız,
 Bu qədər, görondə yoxsullan, baxma etinasız,
 Olann, həzər qıl, etmə üroyin kabab, varlı.
 
@@ -41,7 +41,7 @@ Bütün işçilər elindən eləyir feğan-feryad,
 Nədi səndə böylə bir zülm, bu cürə itab, varlı.
 
 Dexi bəsdir etdiyin cövrü sitəm, yetər, dübarə
-Seçilib qanşma xalqa, bir utan çekil kənarə,
+Seçilib qanşma xalqa, bir utan çəkil kənarə,
 Zibəs etdİyin cefalar hamını getirdi zarə,
 Törədi bu niyyetindən belə inqilab, varlı.
 

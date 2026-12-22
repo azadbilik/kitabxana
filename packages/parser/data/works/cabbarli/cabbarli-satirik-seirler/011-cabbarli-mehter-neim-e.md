@@ -16,7 +16,7 @@ Eyləmə çox dadü-fəryadü-nəva “Mehtər Nəim”!
 
 Söyləyib millət sözün sübhi-məsa dad eyləmə!
 Millətin keçmişlərin barmaqla tedad eyləmə!
-Milləti-qafil iştəmir sən də ki, fəryad eyləmə!
+Milləti-qafil istəmir sən də ki, fəryad eyləmə!
 Çox da kəskinləşdirib əşarını ad eyləmə,
 Eyləmə çox dadü-fəryadü-nəva “Mehtər Nəim”!
 Ümməti-islamı tutmaz heç Süratəlmüstəqim.

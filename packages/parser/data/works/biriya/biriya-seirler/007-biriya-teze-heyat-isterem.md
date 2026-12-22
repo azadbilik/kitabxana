@@ -35,7 +35,7 @@ Duyduqca o yazıq günahsızları.
 Ərzdən uçmağa qanad istərəm,
 Təzə aləm, təzə həyat istərəm.
 
-Gordükcə yaş ilə dolan gözləri,
+Gördükcə yaş ilə dolan gözləri,
 Sarı çiçək kimi solan üzləri,
 Eşitdikcə acı-acı sözləri,
 Ərzdən uçmağa qanad istərəm,

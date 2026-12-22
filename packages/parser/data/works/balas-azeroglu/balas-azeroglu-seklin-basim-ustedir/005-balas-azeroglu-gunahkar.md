@@ -94,7 +94,7 @@ Yetər.
 Dünyanın ən gözəl qızı,
 Səni bu halda görsə əgər,
 Qabağında diz çökər,
-Sənə secdə edər, inan.
+Sənə səcdə edər, inan.
 Axı sən
 Günaha yox,
 Pərəstişə layiqsən.

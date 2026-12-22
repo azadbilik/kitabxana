@@ -249,7 +249,7 @@ Direktor. Hə?.. Yaxşı... Mən razıyam!.. Razıyam!.. Qoy... qoy... *(Kövrə
 
 Katibə. *(açıq qapıdan kabinetə tərəf boylana-boylana əlindəki dəstəyə)* Sosiska maşınına da razı oldu. Yazıq qorxur ki, o da əldən çıxar! *(Onu sıxışdırıb içəri boylanan Müəllifə çımxırır.)* Çəkil də!.. Görmürsən, baxıram?!
 
-Müəllif. *(həyəcanlı)* Neçə çəkil? Necə çəkil? Siz mənim müəllif hüquqlarımı əlimdən ala bilməzsiz! Mən bədii material yığıram! Mən zəmanəmizin faciəsini yazaçağam!..
+Müəllif. *(həyəcanlı)* Neçə çəkil? Necə çəkil? Siz mənim müəllif hüquqlarımı əlimdən ala bilməzsiz! Mən bədii material yığıram! Mən zəmanəmizin faciəsini yazacağam!..
 
 Katibə. *(əlini yelləyir)* Ay-hay!..
 

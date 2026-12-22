@@ -136,7 +136,7 @@ Sənin artıb, çoxalıbdır ər yerin,
 Yeydir mənə, mən beləcə üz görüm,
 Tanrı gücü verib ölməz sevgiyə.
 Turpar atdı üz örtüyü üzündən,
-Çox sevindi qızın igid sözundən,
+Çox sevindi qızın igid sözündən,
 Aldı öpdü qızın qara gözündən,
 Tanrı gücü verib ölməz sevgiyə.
 

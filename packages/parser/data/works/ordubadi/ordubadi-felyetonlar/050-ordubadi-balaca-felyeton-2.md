@@ -32,7 +32,7 @@ Sən öylə zənn qılma doğrudan da bir xilafətsən.
 Varındır təxtü tacın bu yetər artıq nə heyvanlıq?
 Sənə sərbəstliki kim verdi söylə nə qudurqanlıq
 Fələstin nerdə, sən nerdə, ay axmaq bu nə şeytanlıq
-Qoçalmış bir köpəksən bəlkə bir parça həmaqətsən
+Qocalmış bir köpəksən bəlkə bir parça həmaqətsən
 Sən öylə zənn edirdin doğrudan da bir xilafətsən.
 
 Köpəktək ağnama daş kölgəsində, olma çox məğrur,

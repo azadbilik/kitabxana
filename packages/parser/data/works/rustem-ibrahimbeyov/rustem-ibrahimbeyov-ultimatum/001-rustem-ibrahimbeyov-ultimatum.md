@@ -1032,7 +1032,7 @@ Birinci Mən. Biz məhdud sayda intellektual potensialı olan kiçik bir xalqıq
 
 İkinci Mən. Biz özümüzün yeni, fəhlə-kəndli ziyalılarımızı yetirəcəyik, onlar bizim ideallarımıza sadiq olacaqlar.
 
-Üçüncü Mən. Bu iş düşündüyünüz qədər də sadə deyil. Əsil ziyalılıq neçə-neçə nəsillərin səyi ilə yaranır. Ziyalılıq təhsil səviyyəsi ilə ölçülmür, bu ruhun xüsüsi vəziyyətidir.
+Üçüncü Mən. Bu iş düşündüyünüz qədər də sadə deyil. Əsil ziyalılıq neçə-neçə nəsillərin səyi ilə yaranır. Ziyalılıq təhsil səviyyəsi ilə ölçülmür, bu ruhun xüsusi vəziyyətidir.
 
 O. *(Üçüncü Mənə)* Proletirat diktaturası—müvəqqəti, keçici hakimiyyət formasıdır. Biz inqilabımızın daxili və xarici düşmənlərinin müqavimətini qırandan sonra, əsil demokratik qaydalar yaradacağıq.
 

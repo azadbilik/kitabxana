@@ -32,7 +32,7 @@ Payıza çətin qala.
 
 Qalanın daşı oldum,
 Gözünün yaşı oldum,
-Dünyada gün ğörmədim –
+Dünyada gün görmədim –
 Sevəndə naşı oldum.
 
 Yenə də axşam oldu,

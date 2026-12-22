@@ -22,7 +22,7 @@ Icild, səh.341)
 
 Köməksiz qalanda
 . insan övladı
-Umidi gözünün
+Ümidi gözünün
 yaşına gəlir.
 Uçrum kənarında
 dayanır ömrü,

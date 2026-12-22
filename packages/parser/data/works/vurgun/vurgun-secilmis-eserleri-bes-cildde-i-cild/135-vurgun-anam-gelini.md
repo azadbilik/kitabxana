@@ -33,7 +33,7 @@ Keçmişin üstünə qələm çəkərək,
 Vuruş meydanında vuruşmağa çıx,
 Ay kimi saf dolan, gün kimi açıq.
 Könlümdə sirri var, tərlan sonamın
-Bütün gozəlliyin gözüdür insan,
+Bütün gözəlliyin gözüdür insan,
 Zülmətdə şam kimi sönən anamın
 Ölüm qisasını alaq dünyadan
 Bütün gözəlliyin gözüdür insan.

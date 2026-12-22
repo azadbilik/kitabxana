@@ -29,7 +29,7 @@ Hərdəm ucalanıb, hərdəm enməyə,
 Ha çalışsan, aşikarı, çətindi.
 
 Dar gündə istəyə, gen gündə nə var,
-Təbi nazik, sədaqətli, umidvar,
+Təbi nazik, sədaqətli, ümidvar,
 Dura bir-biriynən ola köməkkar,
 Hər işində cəm inkarı çətindi.
 

@@ -38,7 +38,7 @@ Rəssamımız öz parlamış səadətini daha da parlatmaq üçün yaratmağa ba
 
 Bəla də oldu.
 
-Rəssam ilk fantaziyalarının artıq daha real cizgilər üzrə əks edildiyini gördükcə fərəhdən-fərəhə keçirdi. O öz iş otağında olduqca məğrur bir həyəcanla işləyərək canlı təsəvvürlərin aydın ifadəsini meydana çıxarırdı. O öz həyəcanlı nəzərlərini arasıra dəyişərək qarşıdakı cizgilərə bir daha baxdıqcə ona elə gəlirdi ki, əvvəllərdə səma genişliyi qədər uzanan pərdələrin arxasından gördüyü məchul obraz artıq daha canlanmağa başladığından az qala, hərəkət etmək, ona təbrik əlini uzatmaq istəyir. Doğrudan da, böyük simanın üzünü əsrlərcə qapamış olan ortük yavaş-yavaş açılır, onun arxasından indiyə kimi ancaq təsəvvürlərdə yaradıla bilən əzəmətli bir obraz parlayırdı.
+Rəssam ilk fantaziyalarının artıq daha real cizgilər üzrə əks edildiyini gördükcə fərəhdən-fərəhə keçirdi. O öz iş otağında olduqca məğrur bir həyəcanla işləyərək canlı təsəvvürlərin aydın ifadəsini meydana çıxarırdı. O öz həyəcanlı nəzərlərini arasıra dəyişərək qarşıdakı cizgilərə bir daha baxdıqcə ona elə gəlirdi ki, əvvəllərdə səma genişliyi qədər uzanan pərdələrin arxasından gördüyü məchul obraz artıq daha canlanmağa başladığından az qala, hərəkət etmək, ona təbrik əlini uzatmaq istəyir. Doğrudan da, böyük simanın üzünü əsrlərcə qapamış olan örtük yavaş-yavaş açılır, onun arxasından indiyə kimi ancaq təsəvvürlərdə yaradıla bilən əzəmətli bir obraz parlayırdı.
 
 Əzəmətli bir obraz. Elə bir obraz ki, o həm sadədir, həm də dərin. Onun əzəməti də bundadır. Onu sevdirən və parladan da budur.
 

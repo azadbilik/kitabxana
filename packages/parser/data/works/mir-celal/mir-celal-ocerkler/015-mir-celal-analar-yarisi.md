@@ -64,4 +64,4 @@ Pakizə xala Kürdəmirli Muxtarın çağırışını alqışladı. O, hazırla�
 
 – Mən vədəmi yerinə yetirirəm. Pakizə xalanın sözlərini elan edirəm. Qoy hamı analar oxusun. Qoy hamı yazsın, danışsınlar, radiolar səslənsin, bolşevik oğul analarının yarışı başlansın.
 
-Mədəni yaşayış qurmaq, mədəni istirahət yaratmaq, savadlanmaq, yeni üsulda bişmiş bişirmək, radionu, patefonu, elektrik lampalarını, telefonu işlətməyi bacarmaq uğrunda Pakizə xala kolxoz analarını yanşa çağırır. Onu dinləyin, ona səs verin! Ən yaxşı oğul böyütmək uğrunda yarışın! Qoy ana ilə oğul arasındakı "uçurumdan" bəhs edən Paris falçıları boş-boşuna qırıldatsınlar! Bu, nə mehriban anaların sevincinə, nə qəhrəman oğulların döyüşünə mane ola bilməz!
+Mədəni yaşayış qurmaq, mədəni istirahət yaratmaq, savadlanmaq, yeni üsulda bişmiş bişirmək, radionu, patefonu, elektrik lampalarını, telefonu işlətməyi bacarmaq uğrunda Pakizə xala kolxoz analarını yarışa çağırır. Onu dinləyin, ona səs verin! Ən yaxşı oğul böyütmək uğrunda yarışın! Qoy ana ilə oğul arasındakı "uçurumdan" bəhs edən Paris falçıları boş-boşuna qırıldatsınlar! Bu, nə mehriban anaların sevincinə, nə qəhrəman oğulların döyüşünə mane ola bilməz!

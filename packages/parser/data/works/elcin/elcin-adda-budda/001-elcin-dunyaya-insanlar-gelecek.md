@@ -23,7 +23,7 @@ O, Türkiyəyə birinci səfərindən yenicə qayıtmışdı. Mən çox maraqlan
 
 Yavaş-yavaş işıqlanırdı. Yalnız ayaqlarımızın altına qədər gələn ləpəciklərin ahəngdar səsi və haradansa hacıleylək dimdiyinin taqqıltısı eşidilirdi.
 
-Mən ona baxırdım. O, gözlərini dənizə zilləmişdi. Mənə elə gəldi ki, bu dəm o, bütün varlığı ilə suyun altında qarmağa keçəcək balığın yanındadır. Mənə elə gəlirdi ki, bu dəqiqə onun ağlında qarmaq və balıqdan başqa heç nə yoxdur. Mənə elə gəlirdi ki, bu an o, yalnız və yalnız qarmağa keçəcək həmin kiçiçik balığın hicranındadır və indi o, yalnız və yalnız həmin hicranla, həmin həsrətlə yaşayır...
+Mən ona baxırdım. O, gözlərini dənizə zilləmişdi. Mənə elə gəldi ki, bu dəm o, bütün varlığı ilə suyun altında qarmağa keçəcək balığın yanındadır. Mənə elə gəlirdi ki, bu dəqiqə onun ağlında qarmaq və balıqdan başqa heç nə yoxdur. Mənə elə gəlirdi ki, bu an o, yalnız və yalnız qarmağa keçəcək həmin kiçicik balığın hicranındadır və indi o, yalnız və yalnız həmin hicranla, həmin həsrətlə yaşayır...
 
 Birdən üzünü mənə tutub hacıleylək müşayiətli sükutu ürəkdən gələn bir səslə pozdu:
 

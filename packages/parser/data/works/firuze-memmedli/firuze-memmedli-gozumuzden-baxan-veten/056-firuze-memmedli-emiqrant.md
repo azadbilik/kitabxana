@@ -38,7 +38,7 @@ Yağı, düşmən izlərinə yad imiş.
 Yurdun qala dizlərinə yad imiş,
 Araz dərdi əyməyibmiş belini...
 
-Ömrü boyu qurbətdə bəxt aradı,
+Ömrü boyu qürbətdə bəxt aradı,
 Nə bəxtindən, nə ömründən yarıdı.
 Son nəfəsdə yad küləklər daradı
 Bu qəribin təkəm-seyrək telini.

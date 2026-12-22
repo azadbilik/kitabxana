@@ -32,7 +32,7 @@ Düşmənə bir kəfənlik.
 
 Qızışmalı düşmənlik).
 
-Rəsul Rza çox doğru olaraq düşmənlik olmamaq üçün xalqı ən qızğın sinfi mübarizəyə çağırır. O, bu mübarizədə proletar şairinin—Sovet şairinin qabaqçıl rolunu anlayır. O, anlayır ki, bizim dövrümüzdə yazıçı sosializm işi uğrunda çalışan bir mübariz olmalıdır. Odur ki, deyir:
+Rəsul Rza çox doğru olaraq düşmənlik olmamaq üçün xalqı ən qızğın sinfi mübarizəyə çağırır. O, bu mübarizədə proletar şairinin—Sovet şairinin qabaqcıl rolunu anlayır. O, anlayır ki, bizim dövrümüzdə yazıçı sosializm işi uğrunda çalışan bir mübariz olmalıdır. Odur ki, deyir:
 
 Mübarizə bu gün də var, yarın da,
 

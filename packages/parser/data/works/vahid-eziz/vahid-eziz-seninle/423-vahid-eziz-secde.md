@@ -29,7 +29,7 @@ bir daha yenilməz Vətən bayrağı!
 Dünyanı cürbəcür adamlar tutub,
 bəzən unudulub inkar oluruq,
 şəri – şir bilərək tüfəngi atıb
-qaçan ovçulara şıkar oluruq.
+qaçan ovçulara şikar oluruq.
 
 Amma ki, bir həzin təskinliyim var;
 torpağın ürəyi köksümdə vurar,

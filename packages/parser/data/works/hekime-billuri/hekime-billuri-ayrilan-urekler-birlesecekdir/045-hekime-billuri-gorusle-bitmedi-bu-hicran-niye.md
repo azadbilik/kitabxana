@@ -21,7 +21,7 @@ Bir arzu, bir nisgil yaşayır ancaq.
 İllərin üstünə qalanan illər,
 Nə qədər yaxındır nə qədər uzaq.
 
-Bir il də üstünə ğəldi illərin,
+Bir il də üstünə gəldi illərin,
 Yetər, bir ömürdür ayrılmışıq biz.
 Səbri nə böyükmüş bizim ellərin,
 Gözləri yoldadır yaralı Təbriz.

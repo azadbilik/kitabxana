@@ -42,7 +42,7 @@ Aləm dəyişmiş indi, o Şərq hara, sən hara?
 Mərsiyəsi o Şərqin çünki çoxdan oxunmuş.
 
 Təbiidir ki, ay qız, yaz ayları gəlincə
-Yarpaqlanıb pərdədə qalmaz örtülü qöncə.
+Yarpaqlanıb pərdədə qalmaz örtülü qönçə.
 Rəvamıdır yurdunun açıq bir səhərində
 Dalğalansın bir bahar buludu gözlərində?!
 

@@ -39,7 +39,7 @@ Tanklar doğrudan da yaxınlaşmaq üzrə idi.
 
 Üç tank sür’ətlə irəliləyirdi... Nəhayət məftil çəpərə çatdılar. Azər Vasyanın yanında özünə yer düzəldib atəş açmağı əmr etdi. İlk atəşdən bir tank alışıb yanmağa başladı. Onun üstündən yerə atılan faşist əsgərləri özlərini itirdiklərindən nə etdiklərini bilməyirdilər.
 
-Bəxtiyar ikinci tankı nişan alıb atdı. Tank tüstüyə buründü. O biri tank dönüb sür’ətlə geri getdi. Bəxtiyar dedi:
+Bəxtiyar ikinci tankı nişan alıb atdı. Tank tüstüyə büründü. O biri tank dönüb sür’ətlə geri getdi. Bəxtiyar dedi:
 
 – Hə, aldın payını, çağır Qulamseyn dayıvu, Vasya, sağ-salamatsan?
 

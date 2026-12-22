@@ -140,7 +140,7 @@ Lalə tək təndirlər qaladı.
 Bir bulaq çək!
 Bir ömür dağda
 Qayalar arasında çırpındı,
-O, heyata təşnə qaldı, həyat ona.
+O, həyata təşnə qaldı, həyat ona.
 Səd çəkildi bu zümrüd gözlü
 Şəlalənin yoluna.
 Bir nalə çək!

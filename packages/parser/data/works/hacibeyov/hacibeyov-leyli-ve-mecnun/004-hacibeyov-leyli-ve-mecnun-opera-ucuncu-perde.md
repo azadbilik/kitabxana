@@ -57,7 +57,7 @@ Gəl, Leyli, bala, gəl, Leyli!
 Gedək gəzək bu bağda.
 Gül açılıb, bülbül oxur,
 Gül açılıb, bülbül oxur,
-Gul acılıb, bulbul oxur!…
+Gul açılıb, bulbul oxur!…
 
 (M ə c n u n L e y l i n i və L e y l i M ə c n u n u görüb, bir-birinin üstünə yüyürüb bərk qucaqlaşırlar. Bir-iki saniyə sonra işıq keçir, qaranlıqda q i z l a r L e y l i n i aparırlar, M ə c n u n tək qalır).
 

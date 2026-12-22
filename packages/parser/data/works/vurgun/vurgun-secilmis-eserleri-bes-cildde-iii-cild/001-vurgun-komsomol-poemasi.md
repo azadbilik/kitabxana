@@ -251,7 +251,7 @@ Qalıb pəncəsində namusla arın,
 At kimi sıçrayan ağ dalğaların
 Qoynuna gözləri dikilib qalır,
 Qəlbində həsrəti, kini çoxalır...
-Sonra gozlərinə görünür birdən
+Sonra gözlərinə görünür birdən
 Sahilə göz çəkən gəmiçi Bəhmən.
 - Sənmisən, ay Bəhmən?
 - Kimdir soruşan?
@@ -451,7 +451,7 @@ Gəlsin Verxarinı yamsılayanlar!..
 Gəlsin Verxarini yamsılayanlar!..
 Kimindir sabahdan axşama qədər
 Yağışda, yağmurda çalışan əllər?
-Kimindir ğecələr yuxusuz qalan,
+Kimindir gecələr yuxusuz qalan,
 Səhvlər buraxan, töhmətlər alan,
 Fəqət hər ağrıya köksünü gərən,
 İşıqlı bir günə yollar göstərən,
@@ -520,7 +520,7 @@ Mənim dastanımın baş qəhrəmanı.
 Birinci səs
 - Mirpaşa doğrudan bir yaramazdır,
 Elə bir alçağa ölüm də azdır!
-Nə qədər kömsomol olsaq da, yenə
+Nə qədər komsomol olsaq da, yenə
 Gərək sataşmayaq Allah evinə! –
 Dedikcə alışıb yanır gözləri,
 Qabardıb döşünü verir irəli.
@@ -619,7 +619,7 @@ Ki, onun ağlına nə gəlsə tutsun.
 Ar olsun, doğrudan, sana ar olsun!
 Mırpaşa çatmışdı iki qaşını,
 Sallamışdı yerə yekə başını...
-Deyesən, qaçmışdı rəngindəki qan,
+Deyəsən, qaçmışdı rəngindəki qan,
 Peşiman kimiydi tutduqlarından...
 
     -İməclik**
@@ -628,7 +628,7 @@ Bir daxma, görməmiş nə bahar, nə qış...
 Nəmli divarlan məzar kimi dar,
 Duyan ürəkləri sıxıb ağladar.
 Kərəm, pərdisi hörümçək toru,
-Deyirlər kasıbın bilınməz goru.
+Deyirlər kasıbın bilinməz goru.
 Hisli buxarısı kömürdən qara,
 Qaranlıq qapısı küsüb dağlara...
 Burda ömr eləyir Qızyetər qarı,
@@ -647,7 +647,7 @@ Sənəti yağ tutub, nəhrə çalxamaq,
 Zərli xanımlara uşaq saxlamaq,
 Taleyinin suyu bulanıb başdan...
 Qohumdan, qonşudan, yaxın yoldaşdan
-Etibar gorməyib bu yazıq qarı,
+Etibar görməyib bu yazıq qarı,
 Nökərin canıdır ağanın varı.
 - * *
 Qızyetərin qəlbini dönə-dönə dağlayan,
@@ -728,7 +728,7 @@ Onları seyr edir kənardan Cəlal,
 Birinci dəfədir ömründə bu hal
 Ki, yoldaşlarından geriyə qalmış,
 İçini göynədir boranlı bir qış...
-Rəngi bozarmışdır, baxişları sərt,
+Rəngi bozarmışdır, baxışları sərt,
 Soyutmuşdur onu işdən məhəbbət
 Gecəni uyqusuz keçirmiş bütün,
 Cəlalın duyğusu ağlından üstün, -
@@ -1016,7 +1016,7 @@ Bir də baş qaldırıb deyinməsinlər!..
 Onlar da gırmızı geyimməsinlər!.. Malades!
 Yaşasın belə parlaman! –
 Gəray bəy bu sözü dediyi zaman
-Əlindən hədəfi düşüb tokülür.
+Əlindən hədəfi düşüb tökülür.
 "Niçevo" deyərək balaca gülür.
 
 Üçüncü pərdə
@@ -1031,7 +1031,7 @@ Bu gün din yolunda, millət yolunda
 Keçsin öz canından, öz var-yoxundan,
 Tanıyaq onları, bilək yaxından...
 Görək Tanrısına düz çıxan hanı?
-Vetənin uğrunda tökülən qanı,
+Vətənin uğrunda tökülən qanı,
 Mələklər öz yaşıl qanadlarında
 Qaldıracaq göyə, Tanrı yanına -
 Deyib o məsləki kömürdən qara
@@ -1429,7 +1429,7 @@ Başımda toplaşıb yuva salacaq.
 Yoldaş oxucular, xəyal ediniz,
 Cəlal düşündükcə bu qədər aciz,
 İçini bir qüvvət dağıdıb sökür,
-Rənginə bir narın sarılıq çokür,
+Rənginə bir narın sarılıq çökür,
 O indi dustaqdır hissin əlində,
 Asılmış sevginin bu cəngəlində...
 "Xayır!" Məcnunların dövrü yaşandı,

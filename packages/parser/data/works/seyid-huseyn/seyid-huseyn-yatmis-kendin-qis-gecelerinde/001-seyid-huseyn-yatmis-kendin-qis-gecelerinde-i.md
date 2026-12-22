@@ -145,7 +145,7 @@ Dedi:
 
 – Necə ola bilər ki, bir həyətdə, bir binada yaşadığımız halda bu vaxtadək bunu öyrənməyim.
 
-Telli sükut etdi. O da artıq yatağına uzanmışdı. Fikrində məşğul idi: sabahdan etibarən müəllimlə olan reftarı nə yolda olmalı idi? O bu barədə düşünürdü; yenə əvvəlki kimi üzünü ondan tutub yaşınsın və ya bu gecəki kimi onunla sənli-mənli danışsın. Bu halda müəllimin səsini eşitdi. O deyirdi:
+Telli sükut etdi. O da artıq yatağına uzanmışdı. Fikrində məşğul idi: sabahdan etibarən müəllimlə olan rəftarı nə yolda olmalı idi? O bu barədə düşünürdü; yenə əvvəlki kimi üzünü ondan tutub yaşınsın və ya bu gecəki kimi onunla sənli-mənli danışsın. Bu halda müəllimin səsini eşitdi. O deyirdi:
 
 – İndi bundan sonra sən gərək məndən yaşınmayasan. Biz artıq rəsmi surətdə bir-birimizi tanıyıb tanış olduq.
 

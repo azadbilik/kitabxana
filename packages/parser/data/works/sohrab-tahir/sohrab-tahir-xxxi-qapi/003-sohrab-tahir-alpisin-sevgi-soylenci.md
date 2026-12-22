@@ -86,7 +86,7 @@ Qaçmaq yeni yaşamaqdır, sən demə.
 
 Neçə takım qıvrağ getdi qabaqda,
 Busqudakı Buzərçilər uzaqdan,
-Gordülər ki, takım gəlir yaraqda,
+Gördülər ki, takım gəlir yaraqda,
 Qorxub, qaçıb onlar düşdü ayaqdan,
 Boş qalmışdır qazmaları bayaqdan,
 Qaçmaq yeni yaşamaqdır, sən demə.
@@ -219,6 +219,6 @@ Dadan varsa istəyinə çatmayıb.
 El şah seçdi üzüyanıq Turparı,
 Şah yey tutdu yoxsul, əli qabarı,
 Beli əyən vergi yarı, yapyarı,
-Yanaqlar al, təkcə çorək sap-sarı,
+Yanaqlar al, təkcə çörək sap-sarı,
 Sevgi nədir, çoxu bunu dadmayıb,
 Dadan varsa istəyinə çatmayıb.

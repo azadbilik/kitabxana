@@ -205,7 +205,7 @@ Yol aparır səni istək yerinə.
 
 Otanapişt oturmuşdu geyimsiz,
 Quru yerdə, söykənəksiz, cecimsiz.
-Arıqdan da arıq idi, cəlimsiz,
+Arıqdan da arıq idi, çəlimsiz,
 Yol aparır səni istək yerinə.
 
 Baş əydilər, danışdılar hər işi,

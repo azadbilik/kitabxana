@@ -449,7 +449,7 @@ Mayaya”. Mən bu hərəkətimlə bir növ özümü dolayırdım. Ələ salırd
 
 **Çapar** — Heç nə anlamıram, heç nə... Axı. bu, mümkün olan şey deyil. Bir özünə bax, mənə nəzər sal. Sən cavan, gözəl, təravətli bir xanım... Mən isə... əldən düşmüş zəif bir qoca...
 
-**Maya** — Dəqiqədə bir öz yaşını, qocalığını gözə soxma. Sən yenə cavan, deliqanlı bir oğlansan. Mənim nəzərimdə sən yenə əzəlki Çaparsan: sevən, sevilən, deyib-gülən, alışıb-yanan Çapar... Sənin yazdığın o məktubları oxuyarkən mən bir daha əmin oldum ki, sən qətiyyən qocalmamısan. İndi isə bunu öz gözlərimlə görüb inandım.
+**Maya** — Dəqiqədə bir öz yaşını, qocalığını gözə soxma. Sən yenə cavan, dəliqanlı bir oğlansan. Mənim nəzərimdə sən yenə əzəlki Çaparsan: sevən, sevilən, deyib-gülən, alışıb-yanan Çapar... Sənin yazdığın o məktubları oxuyarkən mən bir daha əmin oldum ki, sən qətiyyən qocalmamısan. İndi isə bunu öz gözlərimlə görüb inandım.
 
 **Çapar** — Görəsən, bütün bunlar məzhəkədir, ya faciə?.. Görəsən, mən ağlamalıyam, yoxsa gülməli?..
 

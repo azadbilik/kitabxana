@@ -70,7 +70,7 @@ Kişinin ürəyi uçundu. Burnuna təzəcə çevrilmiş torpaq ətri dəydi. Də
 
 — Bilirsən, burnuma xışın ağzından çıxan torpaq ətri dəydi. Dünyada üç ətri var ki, onu heç bir müşki-ənbərə, ətirə, Hilə, darçına, zə’fərana dəyişmərəm. Biri xışın ağzında çevrilən torpaq ətridi. İkiminçisi təzə çalınmış ot ətridi. Bir də təndirdən çıxan çörək ətri. Heç birinin yanından dinc keçə bilmərəm. Gərək ovuçlayam iyləyəm. Ciyərimə çəkəm, dadından doymuram.
 
-Dostu da dərindən nəfəs çəkdi, elə bildi ki, Fatma qarı təndirdən çörək çıxardır. Qıpqırmızı qızarmış üzü, utançaq gəlin üzünə dönüb. Özündən də, döşlüyündən də təzə çörək ətri gəlir.
+Dostu da dərindən nəfəs çəkdi, elə bildi ki, Fatma qarı təndirdən çörək çıxardır. Qıpqırmızı qızarmış üzü, utancaq gəlin üzünə dönüb. Özündən də, döşlüyündən də təzə çörək ətri gəlir.
 
 Qarı təndirə çörək yapanda elə gözəl olur ki... Həmişə də soruşanda deyir: «Elə rəhmətlik kişi də əlimdə rəfətə, təndirə çörək yapanda görüb bəyənmişdi məni».
 

@@ -152,7 +152,7 @@ Saxlancında qızıl aşıb daşırdı.
 Gətirilən çox dəyərli bağışlar,
 Saxlancında qızıl aşıb daşırdı.
 
-Qızıl küplər, gümüş qablar, çiraqlar,
+Qızıl küplər, gümüş qablar, çıraqlar,
 Sudaşından muncuqlanan qolbaqlar,
 Mərmərdəndir, qızıldandır suvaqlar,
 Saxlancında qızıl aşıb daşırdı.

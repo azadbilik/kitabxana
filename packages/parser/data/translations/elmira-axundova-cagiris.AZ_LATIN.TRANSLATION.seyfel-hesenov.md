@@ -208,7 +208,7 @@ Yanvarın 15-də dindirilmiş Terrorizmə və banditizmə qarşı mübarizə ida
 
 Əslində isə bütün hüquq-mühafizə orqanlarının bir tərəfdən XTPD və Cavadov qardaşları, digər tərəfdən isə İsgəndər
 
->>Həmidov arasında baş vermiş sərt «razborka»lardan, Həmidovun göstərişi ilə XTPD-nin bazasının muhasirəyə alınmasından, idarə rəisi Nizami Musayevin yaralanmasından xəbərləri var idi. Lakin mərhumun həmkarları susmağa üstünlük verirdilər, çünki bu iki qardaş və XTPD haqqında düşündüklərini açıq deməkdən çəkinməyən, aralarında ən cəsarətli adam olan Alikin qətli onları qorxuya salmışdı. (c.21, i.v.231-240).
+>>Həmidov arasında baş vermiş sərt «razborka»lardan, Həmidovun göstərişi ilə XTPD-nin bazasının mühasirəyə alınmasından, idarə rəisi Nizami Musayevin yaralanmasından xəbərləri var idi. Lakin mərhumun həmkarları susmağa üstünlük verirdilər, çünki bu iki qardaş və XTPD haqqında düşündüklərini açıq deməkdən çəkinməyən, aralarında ən cəsarətli adam olan Alikin qətli onları qorxuya salmışdı. (c.21, i.v.231-240).
 
 Həmin o faciəli gündə Aliki evə kimi gətirmiş və onu sağ görmüş sonuncu adam olan, Əsgərovun dostu, ticarətçi Fazil Mehdiyev də ilk ifadələrində səmimi danışmışdı. Öz ifadəsində o deyirdi ki, maşını düz Əsgərovun yaşadığı blokun qarşısında saxlayıb. Hətta onun guya liftin düyməsini basmasını və liftin işləmədiyini də görüb. Bundan sonra guya Alik ona əl eləyib ki, hər şey qaydasındadır, sən get və pilləkənlə qalxmağa başlayıb. Qapının ağzında və blokun içində Fazil Mehdiyevin gözünə şübhəli heç nə dəyməyib.
 

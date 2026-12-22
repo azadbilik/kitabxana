@@ -2236,7 +2236,7 @@ O, ciddi və sərt görkəm alıb soruşdu:
 
 Soyuq-soyuq zərfi aldı. Könülsüz-könülsüz açdı. Sərin-sərin oxudu.
 
-Kabineti gözdən keçirirdim. Sağa və sola xüsusi qapısı olan iri otağın dəhlizə açılan qapısının üzünə müşəmbə çəkilmişdi. Açılıb örtüləndə səs çıxmırdı. Sağ künçdəki şkafda çoxlu kitab vardı. Əksəri siyasi ədəbiyyat və Leninin cildləri idi. Sol küncdəki kassanın qabağında mor rəngli əl çamadanı nəzərimi cəlb etdi. Otağın ləmpəsinə baxmaq istəyəndə rəisin səsindən diksindim:
+Kabineti gözdən keçirirdim. Sağa və sola xüsusi qapısı olan iri otağın dəhlizə açılan qapısının üzünə müşəmbə çəkilmişdi. Açılıb örtüləndə səs çıxmırdı. Sağ küncdəki şkafda çoxlu kitab vardı. Əksəri siyasi ədəbiyyat və Leninin cildləri idi. Sol küncdəki kassanın qabağında mor rəngli əl çamadanı nəzərimi cəlb etdi. Otağın ləmpəsinə baxmaq istəyəndə rəisin səsindən diksindim:
 
 – Orqan işçisi barəsində cəsarət eləyib bu cür yazmaq sizə baha oturacaq.
 

@@ -60,7 +60,7 @@ Bu günə qədər adət və ayinlərimiz tədqiq sahəsindən uzaqda qalmışdı
 *ilin və yazın ilk günü deməkdir. Bu gün həyatın oyanmasının, qış kimi müzür düşmənin*
 *məğlub edilməsinin bayramıdır. “Novruz” bir rümuzdur: işıq, haqq və həqiqətin qələbəsi*
 *deməkdir. Odur ki, ruhunda əbədi həqiqət daşıyan xalq onu təntənə ilə qarşılayır – hər kəs*
-*təzə paltar geyir, evlər təmizlənir, şamlar yanır, şirnilər düzülür, masalar ciçək, səməni otu*
+*təzə paltar geyir, evlər təmizlənir, şamlar yanır, şirnilər düzülür, masalar çiçək, səməni otu*
 *və meyvələrlə bəzənir.*
 *Qədim zamanlar “Novruz” gününə kimi adətlər icra olunduğunu Nizamül-mülkün*
 *“Səyasətnamə”sindən öyrənirik. Bayrama bir neçə gün qalmış carçılar bazarlarda car*

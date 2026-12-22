@@ -56,7 +56,7 @@ oturacaq var, “...ermənilər belə şeylərdə səliqəlidi...” bu iki daş
 
 Beşmərtəbəli çalın-çarpaz evlərdi, artıq bütün pəncərələrin işıqları yanır, küçələrdəki incan axınısu kimi sıpqarılıb, azalıb, onun heyini də alıb aparıb, tək qaldığı üçün də üzülüb əldən düşdüyünü hiss eləyir, dönüb yaxınlıqdakı ağac oturacağa sarı gedir, özü öz içinə batır elə bil...
 
-“Erməninin, rusun arasında niyə pis görünsünlər, Dəmir kişi, uşaga paltar al, bu günlərdə komsomola keçirdəcəm...” Dünən Qara müəllim düz onun qapısına gəlmişdi, bunu eşidəndə sevindi:
+“Erməninin, rusun arasında niyə pis görünsünlər, Dəmir kişi, uşağa paltar al, bu günlərdə komsomola keçirdəcəm...” Dünən Qara müəllim düz onun qapısına gəlmişdi, bunu eşidəndə sevindi:
 
 -Bax, covet hökümətinə yol burdan başlayır, arvad, uşağı komsomola keçirdillər, yağı hazırla, aparım satım, paltar alım...
 

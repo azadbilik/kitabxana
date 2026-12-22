@@ -221,7 +221,7 @@ Salmanın, Nadirənin, Gülmirənin, Cəfərin və onlarla başqa adamın qəlbi
 
 – Niyə?
 
-– Ona görə ki, — Sakit İltifatın təəçcüb və narazılıqla dediyi bu «niyə»dən dərhal anladı ki, söylədiklərini düzgün başa düşməyəcək və bəlkə də inciyəcək. Lakin artıq gec idi. Başlamışdı və sözünü deməli idi. Odur ki, ani tərəddüdən sonra davam etdi:
+– Ona görə ki, — Sakit İltifatın təəccüb və narazılıqla dediyi bu «niyə»dən dərhal anladı ki, söylədiklərini düzgün başa düşməyəcək və bəlkə də inciyəcək. Lakin artıq gec idi. Başlamışdı və sözünü deməli idi. Odur ki, ani tərəddüdən sonra davam etdi:
 
 – Ona görə ki, kollektivdə çox pis təəssürat yaradıb o şer.
 

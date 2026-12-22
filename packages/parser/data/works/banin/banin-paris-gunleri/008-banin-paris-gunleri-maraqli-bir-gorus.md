@@ -17,7 +17,7 @@ Mən də bu ümumi şənliyin üçündə idim. Özümü qıvraq və xoşbəxtliy
 
 Aleksandr Düma (oğul) deyib: «Qadın gözəl bir məxluqdur və o özünü gah əl zənginə, gah da qırbasan dəmirə bənzətməyə çalışmaqla ömür sürür». Elə bunu yazdığım dövrdə biz qadınlar özümüzü başdan ayağa qədər sıxıb kiçildərək kiçik boruya bənzətməyə çalışırdıq. Görkəmimiz pis olsa da geyimimizlə lovğalanırdıq, kişilərin bizə meyili də azalmırdı. Mən də öz geyimimdən çox razı idim və gözləyirdim ki, moda jurnallarından birinin fotomüxbiri gəlib mənim şəklimi çəkəcək, nəhayət, bir dəfə Gülnardan çox mənə diqqət yetirəcəklər.
 
-Ayrılmaz dostumuz Jerom da bizimlə idi, əyninə geydiyi miləmil şalvar və beli boğmalı pencək ona çox yaraşırdı. Az qala hər addımda bir tanışla salamlaşır. Həmin parisli kişi və ya qadınların intim həyatı haqqında məlumat verməyi də unutmurdu. Şöhbətdən belə məlum olurdu ki, cıdır meydanındakı çəmənlikdə gəzişənlərin çoxu tanınmış adamlardır və Gülnar öz gələcəyini fikirləşərək qəmli-qəmli dedi:
+Ayrılmaz dostumuz Jerom da bizimlə idi, əyninə geydiyi miləmil şalvar və beli boğmalı pencək ona çox yaraşırdı. Az qala hər addımda bir tanışla salamlaşır. Həmin parisli kişi və ya qadınların intim həyatı haqqında məlumat verməyi də unutmurdu. Söhbətdən belə məlum olurdu ki, cıdır meydanındakı çəmənlikdə gəzişənlərin çoxu tanınmış adamlardır və Gülnar öz gələcəyini fikirləşərək qəmli-qəmli dedi:
 
 – Eh, bircə görün nə qədər qərib var, əgər kişilərlə də mübarizə aparmalı olsa, adam əldən düşər.
 
@@ -134,7 +134,7 @@ Gülnar onun sözünü kobudluqla kəsdi:
 
 – Zavallı səfeh! Gic qadın! Bakıdan, o vəhşixanadan təzəcə çıxıb, indi özünü müasir qadın sayır! Özünü abırlı xanım kimi qələmə verib, cıdırda yalançı qraflarla tanışlıq axtarır.
 
-– Mən heç kimlə tanışlıq axtarmıram. Onun özü məni görəndən sonra Jeromdan xahis etdi ki, bizi tanış etsin. Sən bəy olduğun kimi, o da əsl qrafdır. Sən bu bəy adına görə hələ də lovğalanır, fısıldayırsan. Şəmsinin burnu yastı və gözləri monqolsayaq idi, dişləri də at dislərinə bənzəyirdi. Bütün cəhətlərinə görə peşəsi qırıb-talamaq olan düzən tatarlarına daha çox oxşayırdı. O, əyan nəslindən sayılsa da, Gülnar daha nəcib görünürdü. Şəmsi Jeroma tərəf çevrilib dedi:
+– Mən heç kimlə tanışlıq axtarmıram. Onun özü məni görəndən sonra Jeromdan xahiş etdi ki, bizi tanış etsin. Sən bəy olduğun kimi, o da əsl qrafdır. Sən bu bəy adına görə hələ də lovğalanır, fısıldayırsan. Şəmsinin burnu yastı və gözləri monqolsayaq idi, dişləri də at dislərinə bənzəyirdi. Bütün cəhətlərinə görə peşəsi qırıb-talamaq olan düzən tatarlarına daha çox oxşayırdı. O, əyan nəslindən sayılsa da, Gülnar daha nəcib görünürdü. Şəmsi Jeroma tərəf çevrilib dedi:
 
 – Əzizim Jerom, təəssüflə nəzərinizə çatdırmaq istəyirəm ki, bu maraqsız qızlara bu qədər xidmət göstərməniz sizin özünüzü hörmətdən sala bilər.
 
@@ -158,7 +158,7 @@ Ertəsi gündən tələ qurulmağa başladı. Yaxşı, bəs tələni kim kimə q
 Öz qələbəsinə elə arxayın idi ki, ingilis dilini daha yaxşı öyrənməyə başlamışdı. İstəyirdi ki, bu dildə də öz gələcək qrafinya rütbəsinə layiq səviyyədə danışa bilsin. Qrafın özü ilə münasibətdə mülayim olmağı, lakin arada pərdə saxlayıb qürurlu görünməyi qərara almışdı. Monforjeni ram etmək üçün özünün yalançı qürurundan əsas silah kimi istifadə edəcəkdi.
 Bir ay ərzində onlar hər gün görüşdülər. Gah Monforje bizə gəlir, gah dördümüz birgə gəzməyə çıxır, gah da onların ikisi ayrıca görüşürdülər. Amma Monforje onu Sən-Jermen
 
-Dominik küçəsində anası ilə birgə yasadığı evə dəvət eləmirdi. Bu məsələ hərdən Gülnarı əsəbiləşdirirdi:
+Dominik küçəsində anası ilə birgə yaşadığı evə dəvət eləmirdi. Bu məsələ hərdən Gülnarı əsəbiləşdirirdi:
 – Məlum məsələdir, mənim kimi bir qadını ailəsinə təqdim eləmək istəmir. Yaxşı, qoy belə olsun. Amma bu Monforje ayaqlarıma döşənib ağlasa da mənə yaxın dura bilməyəcək. Görək kim kimi ələ keçirəcək.
 – Əzizim Gülnar, «kim kimi ələ keçirəcək» ifadəsi fransızca pis səslənir. Madmazel Aise pis ifadələrdən istifadə etməməlidir.
 – Yaxşı, yaxşı – deyə Gülnar acıqla razılaşdı. İndi onu Gülnar – Aisedən çox Gülnar – Monforje məsələsi maraqlandırırdı.
@@ -166,7 +166,7 @@ Dominik küçəsində anası ilə birgə yasadığı evə dəvət eləmirdi. Bu 
 – Yaxşı, məni ələ salmayın, – deyə Gülnar cavab verdi.
 – Doğrudur, mən zarafatyana danışdım, amma səmimiyyətlə deyirəm ki, əzizimiz Monforje eşqdən başını itirir.
 – Elə başını itirməyi yaxşıdır, yoxsa mənim özümü itirə bilər.
-Tələ quruldugu (kimin kimə qurdugu?) bir aydan bəri Monforje hər iki gündən bir Gülnara gül dəstələri göndərirdi. Gül dəstələri getdikcə gözəlləşir, böyüyür, nəticədə gül dəstələri və səbətlərlə dolmuş mənzilimiz gül dükanına bənzəyirdi. Güllərin qarışıq ətri bəzən bizə başağrısı da verirdi. Əvvəllər Gülnar gülləri sevinclə qarşılayırdısa, indi onlara ağız büzürdü. Bir sözlə, daha başı yaxşılıq götürmürdü. Günlərin birində mülayim səslə Monforjedən xahiş etdi ki, daha gül göndərməsin.
+Tələ quruldugu (kimin kimə qurduğu?) bir aydan bəri Monforje hər iki gündən bir Gülnara gül dəstələri göndərirdi. Gül dəstələri getdikcə gözəlləşir, böyüyür, nəticədə gül dəstələri və səbətlərlə dolmuş mənzilimiz gül dükanına bənzəyirdi. Güllərin qarışıq ətri bəzən bizə başağrısı da verirdi. Əvvəllər Gülnar gülləri sevinclə qarşılayırdısa, indi onlara ağız büzürdü. Bir sözlə, daha başı yaxşılıq götürmürdü. Günlərin birində mülayim səslə Monforjedən xahiş etdi ki, daha gül göndərməsin.
 
 – Daha bu gözəl gülləri yığmağa yer qalmayıb. Ətir canımıza çökür, onların gözəlliyindən başım gicəllənir.
 Monforje girəvəcil adam olmasa da bu fürsətdən istifadə etməyə çalışdı:
@@ -180,9 +180,9 @@ Gülnar qutunu açanda gül formalı bir sancaq göründü. Briliyant dənələr
 – Cənab... – deyə Gülnar təkrar dillənəndə Monforje yerində nigaran-nigaran qurdalandı... – İndiyə qədər mənim haqqımda nə fikirləşdiyinizi bilmirdim. Güman edirdim ki, mənə azacıq da olsa hörmətiniz var. Sizin bu hərəkətiniz hər şeyi məlum edir: deməli, siz məni daş-qaşa satılan bir qadın hesab edirsinizmiş.
 Qraf «Ah!» deyə yerində qurdalandı. Gülnar ona fikir vermədən davam etdi:
 
-– Cənab, bilin ki, məni ürəkdən sevən bir kişi var və mən də onu bacardığım kimi sevirəm, yəni çox sevirəm. Əgər o kişi bilsə ki, mən basqa kişidən hədiyyə almışam, buna dözə bilməz. Mənim haqqımda pis fikirləşməklə mənə əzab verdiniz. Sizdən belə hərəkət gözləməzdim. (Jerom ləngiyib belə bir səhnənin iştirakçısı olduguna peşmançılıq çəkirdi).
+– Cənab, bilin ki, məni ürəkdən sevən bir kişi var və mən də onu bacardığım kimi sevirəm, yəni çox sevirəm. Əgər o kişi bilsə ki, mən basqa kişidən hədiyyə almışam, buna dözə bilməz. Mənim haqqımda pis fikirləşməklə mənə əzab verdiniz. Sizdən belə hərəkət gözləməzdim. (Jerom ləngiyib belə bir səhnənin iştirakçısı olduğuna peşmançılıq çəkirdi).
 
-Gülnar ayaga qalxdı, rəngi ağarmış Monforje də onunla birgə qalxdı.
+Gülnar ayağa qalxdı, rəngi ağarmış Monforje də onunla birgə qalxdı.
 
 – Cənab, yəqin anladınız ki, bu axşam sizinlə çıxmamağa haqqım var. Beləliklə, Fransa kraliçası Mari-Antuanet dük dö Rohana ədalı bir təzim edib bizdən ayrıldı.
 
@@ -196,7 +196,7 @@ Onun himayəyə ehtiyacı vardı, bizdən, Gülnarın adamlarından himayə göz
 
 Onun nəfəsi təngiyirdi. Mən qorxu içində fikirləşirdim ki, birdən bu kişinin ürəyi getsə nə vəziyyətə düşərik? Görəsən ağlamayacaq ki? Əsilli-nəcabətli adam belə dözümsüz olmalı idi.
 
-– Qəfildən gözlərim qarşısında qədim bir mənzərə canlandı. Monforjenin ali əcdadlarından birinin Qüdsdən Səlahəddin tərəfindən məglub edilərək yerə sərilməsi, dizi
+– Qəfildən gözlərim qarşısında qədim bir mənzərə canlandı. Monforjenin ali əcdadlarından birinin Qüdsdən Səlahəddin tərəfindən məğlub edilərək yerə sərilməsi, dizi
 
 Üste durub üzr istəməsi mənzərəsi gözümün önünə gəldi.
 İndi isə bəlkə də hansı yollasa ərəb fatehinə qohumluğu çatan bir müsəlman qadının qarşısında, Parisin ortasında Monforje üzr istəməyə çalışırdı. Tarixi cəhətdən hər cür qohumluq mümkündür. Əsrlər boyu tarix milyonlarla insanın taleyini bir-birinə calamaq, yaxud onları parçalayıb ayırmaqla məşğul olub.
@@ -241,22 +241,22 @@ Jerom yenidən Gülnara müraciət elədi:
 
 Qəbahət etdiyi günün ertəsi Monforje Jeroma yalvardı ki, onu tez Gülnarla barışdırsın. Gülnar isə özünü tunc heykəl kimi sərt və soyuq aparıb etirazını bildirdi. O, qrafın yazdığı dörd səhifəlik üzrxahlıq və yalvarışlarla dolu məktubuna da cavab vermədi. Nəhayət, heç birimizin gözləmədiyi hadisə nəticəsində onun get-gəli kəsildi. Otto gəlib çıxdı. Doğrudur, o qəfildən gəlmədi, bir gün əvvəldən teleqram vurmuşdu. Qəfildən gəlmək onun özünə də sərf etmirdi. Ailə həyatının bərpa olunması Gülnarın ürəyindən idi. İndi o, ərli, hörmətli, öz ailəsi ilə məşğul olan, ərinin sevib hörmət etdiyi bir xanıma dönmüşdü. Onunla eşqbazlıq etməyə çalışmış hiyləgər kişi isə qəm-qüssə içində Sən-Dominik küçəsindəki evinə çəkilib xoslamadığı anası ilə baş-başa qalmışdı. Ottonun gəlişindən Jerom vasitəsilə xəbər tutmuş qraf düz bir ay, Otto qayıdanadək gözə görünmədi.
 
-Biz Ottonu arıqlamış, melanxolik bir vəziyyətdə gördük və elə bil dərdi üzündən oxunurdu. İndi məndə ona qarşı daha dərin bir rəğbət oyanmışdı. Hiss edirdim ki, o, Gülnara alovlu esqdən əlavə, həqiqətən hörmət də bəsləyir. O, dogrudan da Gülnara «yaxşılıq etmək» istəyir, ona xoşbəxtlik diləyirdi. Gülnar indiyə qədər belə xeyirxah adama rast gəlməmişdi.
+Biz Ottonu arıqlamış, melanxolik bir vəziyyətdə gördük və elə bil dərdi üzündən oxunurdu. İndi məndə ona qarşı daha dərin bir rəğbət oyanmışdı. Hiss edirdim ki, o, Gülnara alovlu eşqdən əlavə, həqiqətən hörmət də bəsləyir. O, dogrudan da Gülnara «yaxşılıq etmək» istəyir, ona xoşbəxtlik diləyirdi. Gülnar indiyə qədər belə xeyirxah adama rast gəlməmişdi.
 
 O öz xeyirxahlığını işdə də sübuta yetirirdi. Parisə axırıncı səfəri vaxtı bankda Gülnarın adına böyük məbləğdə pul qoymuşdu. Otto Gülnarın gələcəyinin qeydinə qalır, özünün qocaldığını, taleyinin naməlumluğunu duyur, qüssəsini güc-bəla gizlədirdi. Otto mənim gözümdə xeyirxahlıq nümunəsinə çevrilmişdi.
 
 Gülnarın iki kişinin taleyi ilə oynadığı vaxt mən nə edirdim? Mühüm bir işim yox idi. Əvvəlki kimi Qrando ilə soyuq görüşləri davam etdirir və Vandom meydanındakı atelyedə işləyirdim. Yaxşı cəhət bu idi ki, indi buradakı bütün qızlar kimi mənimdə məşuqum vardı və daha məni maymaq saymırdılar. Bu şad xəbəri eşidən kimi Mari demişdi:
 – Axır ki, ağlın başına gəldi.
-Əslində onun özü artıq kişilərdən bezmişdi, ona görə də məşuqları lap tez-tez dəyişirdi. Bizim bu sərbəst cəmiyyətdə Marinin eyş-işrət sahəsindəki bacarığı ən uydurmaçı yazıçının belə təsəvvürünə gəlməzdi. Əgər o öz bacarığını başqa səmərəli bir işə sərf etmis olsaydı çox böyük uğurlar qazanardı.
+Əslində onun özü artıq kişilərdən bezmişdi, ona görə də məşuqları lap tez-tez dəyişirdi. Bizim bu sərbəst cəmiyyətdə Marinin eyş-işrət sahəsindəki bacarığı ən uydurmaçı yazıçının belə təsəvvürünə gəlməzdi. Əgər o öz bacarığını başqa səmərəli bir işə sərf etmiş olsaydı çox böyük uğurlar qazanardı.
 Marinin danışıq qabiliyyəti də yaxşı idi və seksin ən xırda ustalıqlarını da məharətlə nəql edirdi. Elə buna görə də «madamı» hirsləndirmək üçün tez-tez belə söhbətlər salır, o isə acıqla qışqırırdı:
 – Bəsdir! Belə murdar söhbətlər eşitmək istəmirəm. Əgər bir də danışsan gedib şahibə şikayət edəcəyəm.
 – Oh la, la, işə bax! Xoşun gəlmir, çıx özünü havaya ver. Özü vaxtilə hər gün bir məşuq tapıb, indi adını təmizə çıxarır.
 – Mənim cəmisi on səkkiz məşuqum olub, – deyə «madam» təmkinlə cavab verdi.
-Hər sahədə səliqə-səhman xoşladığı üçün o ən qarışıq məsələdə, məşuq məsələsində də səliqəli imis və sayı da unutmamışdı. Mari ondan soruşdu:
+Hər sahədə səliqə-səhman xoşladığı üçün o ən qarışıq məsələdə, məşuq məsələsində də səliqəli imiş və sayı da unutmamışdı. Mari ondan soruşdu:
 – Yaxşı, de görək bizim nə barədə söhbət etməmizi istəyirsən? Bəlkə ingilis toxuculuğu, yaxud gülçülük barəsində söhbət edək? Bunlar yaxşı şeylərdir, bəzən kişilər vasitəsilə onlardan həzz də alırıq, amma söhbət mövzusu deyillər. Yaxşı, balaca, sizin o hakimlə necə eyş-işrətlə məşğul olmağınızdan danış görək.
 «Madam»ın yalançı utancağlığına ortaq olmamaq üçün Qrando haqqında məlumatları bir növ açıq-sayıq danışdım. Görüşlərimizin yeknəsəqliyindən, bu görüşləri kəsmək istəyimdən, ona qarşı soyuq və sərt münasibətimdən da danışdım. «Madam» təmkinli səslə məsləhət verdi:
 
-– Kisilərlə mülayim olmaq lazımdır. Bu, qadının əsas vəzifəsidir.
+– Kişilərlə mülayim olmaq lazımdır. Bu, qadının əsas vəzifəsidir.
 Mari güldü. Lüsi də ona qoşuldu. Mən susub durdum.
 «Madam» hirsini boğub daha bir söz demədi.
 Buradakı söhbətlərimiz haqqında geniş danışmaq fikrində deyiləm, çünki həmin söhbətlər də adətən yeknəsəq olurdu. Yalnız Marinin məzəli sözləri bir az canlanma gətirirdi.

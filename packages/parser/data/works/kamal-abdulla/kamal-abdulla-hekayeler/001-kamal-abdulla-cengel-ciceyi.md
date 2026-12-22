@@ -19,7 +19,7 @@ Ani sükut kürəyinə soyuq tər gələn Baş kahinə imkan verdi ki, bu məqam
 
 – Qızıl yox, məhz mis küzədən şərab içən şəxsin Misir xalqına başçılıq edəcəyini, qüdrətli firon olacağını allahlar bəyan etmişdilər.
 
-– Elə idi. Allahlar öz iradələrini bildirmişdilər. Amma o biri on bir hakim elə guman eləmişdi ki, gənc Psammetix onlara hiylə gəlmək istəyib və bilərəkdən mis kuzədən şərab içir…
+– Elə idi. Allahlar öz iradələrini bildirmişdilər. Amma o biri on bir hakim elə güman eləmişdi ki, gənc Psammetix onlara hiylə gəlmək istəyib və bilərəkdən mis kuzədən şərab içir…
 
 – O zaman mən onları inandırmaq üçün əlimdən gələni etdim. Mənim huşsuzluğuma, qızıl kuzələrin birini unutduğuma və sənin tamamilə təsadüfən başındakı mis kuzəni şərab üçün mənə uzatdığına onlar asanlıqla inanmadılar. – Baş kahin dedi.
 

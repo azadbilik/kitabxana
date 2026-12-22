@@ -287,7 +287,7 @@ Dolaşıb bircə-bircə,
 Ən şirin gilələri
 Dimdikləyirdi sərçə;
 Sanki şərbət içirdi.
-Ordan ucub bir armud
+Ordan uçub bir armud
 Ağacına keçirdi.
 Alacəhrə yuxuda
 Ötürdü bir cığırdan

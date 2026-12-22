@@ -30,7 +30,7 @@ Nəyi düşünür. Qərarı!..
 
 Güman etməyin ki, iclas qurusu ancaq ictimai yerlərdə belədir. Siz düşünürsünüz ki, evinə qayıdıb papağını çıxardanda, arvadı, uşağı ilə görüşəndə iclas qurusunun halı dəyişmiş olur, üzündə işıq, dodağında təbəssüm doğur.
 
-Yox! Səhv edirsiniz! O iradəli, prinsipli, müstəqim adamdır. Onun şəxsi ailə həyatı özü də bir növ iclasdır. O, bir dəfə qət etmişdir ki, iclas üçün yaranmışıq, başımız qərar hazırlamaq, barmaqlarımız protokol yazmaq, əllərimiz çəpik çalmaq, səsimiz çıxış etmək üçün bizə verilmişdir. Onun fıkrincə, bütün kainat da mühüm bir iclasdan sonra yaranmış və imzalanmış bir qərar üstündə dayanır. İnanmırsan, başını qaldır göyə bax. Gör neçə milyonlarla ulduzlar sədrlik edən ayın başına toplanmışdır. Min illərdən bəri göydə elə qızğın iclas gedir ki, bəzən gurultusu yerdə qulaqlara düşür.
+Yox! Səhv edirsiniz! O iradəli, prinsipli, müstəqim adamdır. Onun şəxsi ailə həyatı özü də bir növ iclasdır. O, bir dəfə qət etmişdir ki, iclas üçün yaranmışıq, başımız qərar hazırlamaq, barmaqlarımız protokol yazmaq, əllərimiz çəpik çalmaq, səsimiz çıxış etmək üçün bizə verilmişdir. Onun fikrincə, bütün kainat da mühüm bir iclasdan sonra yaranmış və imzalanmış bir qərar üstündə dayanır. İnanmırsan, başını qaldır göyə bax. Gör neçə milyonlarla ulduzlar sədrlik edən ayın başına toplanmışdır. Min illərdən bəri göydə elə qızğın iclas gedir ki, bəzən gurultusu yerdə qulaqlara düşür.
 
 İclas qurusu arvadı Meyransa ilə belə danışır:
 

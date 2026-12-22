@@ -125,7 +125,7 @@ Sən ona görə narahat olursan ki, Salamovu yaxşı tanımırsan. Hədiyyə ver
 
 **Salamov** (*qonaqların yanına qayıdaraq pasportu Seymura qaytarır*)
 
-Bazar ertəsi bütün sənədləri hazırlayacaqlar, iki gün sonra isə maşını təyyarə ilə Bakıya göndərəcəklər. Mən görürəm ki, siz nəyə görəsə pərtsiniz. Amma əbəs yerə, inanın mənə, bu elə cuzi bir hədiyyədir ki.
+Bazar ertəsi bütün sənədləri hazırlayacaqlar, iki gün sonra isə maşını təyyarə ilə Bakıya göndərəcəklər. Mən görürəm ki, siz nəyə görəsə pərtsiniz. Amma əbəs yerə, inanın mənə, bu elə cüzi bir hədiyyədir ki.
 
 **Seymur**
 
@@ -537,7 +537,7 @@ Təəssüflər olsun ki, mən ingilis dilini bilmirəm. Sadəcə olaraq, "tayger
 
 **Seymur**
 
-Mən fikir vermişəm, Bakıda jurnalistlərin özlərinə heyvan adlarını təxəllüs götürməsi dəbə çevrilib. Məsələn, məqaləni oxuyuram, imza qoyulub: "Ceyran". Nə biləsən, dişisidir, yoxsa erkəyi. Əsşi, bunu sözgəlişi dedim, ceyrandır da – gövşəyən çöl heyvanıdır, heç olmasa, yırtıcı deyil. Bəs siz bilən, "Zebrus" nə deməkdir?
+Mən fikir vermişəm, Bakıda jurnalistlərin özlərinə heyvan adlarını təxəllüs götürməsi dəbə çevrilib. Məsələn, məqaləni oxuyuram, imza qoyulub: "Ceyran". Nə biləsən, dişisidir, yoxsa erkəyi. Əşşi, bunu sözgəlişi dedim, ceyrandır da – gövşəyən çöl heyvanıdır, heç olmasa, yırtıcı deyil. Bəs siz bilən, "Zebrus" nə deməkdir?
 
 **Tayger**
 

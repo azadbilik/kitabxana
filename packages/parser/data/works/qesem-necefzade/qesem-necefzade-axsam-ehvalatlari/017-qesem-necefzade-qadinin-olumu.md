@@ -15,7 +15,7 @@ status: DRAFT
 Aşiqi məşuqə mahir eylər
 M.Füzuli
 
-Qadınlar kişiləri qəhrəmana cevirə bilmirlər
+Qadınlar kişiləri qəhrəmana çevirə bilmirlər
 kicik qadınların kişisi böyüməz deyirlər.
 Bu gün bizim kişi kimi qadınlarımız
 kişilərdə kişiliyi öldürən qəhrəmanlardı.
@@ -26,20 +26,20 @@ qoy elə qadın kimi qalsın.
 
 Böyük qadınlığın böyük kişilik doğduğunun
 fərqində deyilik.
-Səngəri qoyub qacan kişinin
+Səngəri qoyub qaçan kişinin
 ən böyük günahgarı öz qadınıdır.
 Möhtərəm hakim, o zaman ki, qadını
 hirslənmişdi onun üstünə
-usaqların gözü qabağında
+uşaqların gözü qabağında
 itin sözünü demişdi üzünə
 kişi hec nə deməmişdi ona
 sadəcə sözünü bu günə saxlamışdı.
 
 Qadın kişinin altını üstünə
-cevirən realist üslubdu.
-Bu üslubla kücə kişisini də
+çevirən realist üslubdu.
+Bu üslubla küçə kişisini də
 bir anın icində qəhrəmana
-cevirmək olar.
+çevirmək olar.
 Bilirsənmi Məcnunun böyüklüyündə
 qadın gizlənib.
 Onu da bil ki hər fərari döyüşcünün

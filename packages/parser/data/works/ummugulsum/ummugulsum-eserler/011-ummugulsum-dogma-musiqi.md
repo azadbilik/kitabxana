@@ -20,15 +20,15 @@ Titrərkən telləri tar, kamançanm,
 Ey gözəl vətənim! Eşqinlə sənin
 Gözlərim yaşardı, dilim titrədi.
 Ah gözəl musiqi, susma bir az da
-Qoy ötsün bülbüllər, onlar menimdir.
+Qoy ötsün bülbüllər, onlar mənimdir.
 Bir aləm canlanır hər tarda, sazda,
 Bütün o sənətkar canlar mənimdir.
-Çal, doğma musiqi, çal ki, sesinə
+Çal, doğma musiqi, çal ki, səsinə
 Qərib könüllərin ehtiyacı var.
 Vurğun aşiqlərin hər nəfəsilə
 Xəstələr dərdinə min şəfa tapar.
 Çal, gözəl musiqi, gözəl muğamat,
-Çal, bir az ağlayım, gülüm seninlə.
+Çal, bir az ağlayım, gülüm səninlə.
 Qoy bəlkə özümü bir yanm saat
 Elimin qəlbində bilim səninlə.
 Bütün varlığımla dinlərəm səni,

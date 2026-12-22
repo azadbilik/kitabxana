@@ -15,9 +15,9 @@ status: DRAFT
 Bəlkə suyu döndü, çarxı ilişdi,
 Bu nə zəlzələdi, nə titrəyişdi?!
 Bəlkə bir dağ uçur, bir dərə dolur?!
-Yerimiz yenidən yerbeyer olur?!
+Yerimiz yenidən yerbəyer olur?!
 
-Yerimiz yenidən yerbeyer olur!
+Yerimiz yenidən yerbəyer olur!
 Eh, yoxsa bizimlə nə cəngi varmış.
 Sən demə, hələ yer tərəzimizin
 

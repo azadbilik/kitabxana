@@ -43,7 +43,7 @@ Bakıya iki tələbə göndərdik. Onlar Bakıya gəldilər. Lakin özlərinin f
 Ukraynanın Rusiya xırda millətlərinə böyük xidməti olmuşdu.
 Odur ki, biz daimi surətdə Ukraynanı tuturduq. Hətta məclisi-məbusan seçkilərində bir xitabnamə ilə Ümumukrayna daxilində yaşayan müsəlmanlara tövsiyə elədik ki, səslərini ukraynalılara versinlar. Bunun üçün Ukrayna ilə aramızda bir müddət səmimi dostluq zühur etdi.
 
-Bunun da Ukraynada yaşayan azərbaycanlılara böyük xidmətləri oldu. Evləri hicz etdikdə azərbaycanlılara toxunmadılar, əsləhələrini almadılar. Azərbaycanlılar ilə sair xarici təbəələr kimi müamilədə bulunurdular. “Müsavat” adı da Ukraynada böyük rol oynayırdı. Ukrayna “Müsavat”ı tanıyırdı. Hətta əsgərlər tərəfindən tutulan bir musəlmanı müsavatçı olduğunu bildikdən sonra buraxmışlardı.
+Bunun da Ukraynada yaşayan azərbaycanlılara böyük xidmətləri oldu. Evləri hicz etdikdə azərbaycanlılara toxunmadılar, əsləhələrini almadılar. Azərbaycanlılar ilə sair xarici təbəələr kimi müamilədə bulunurdular. “Müsavat” adı da Ukraynada böyük rol oynayırdı. Ukrayna “Müsavat”ı tanıyırdı. Hətta əsgərlər tərəfindən tutulan bir müsəlmanı müsavatçı olduğunu bildikdən sonra buraxmışlardı.
 
 Ukraynada “Müsavat” firqəsi bir siyezd təşkil etdi. Siyezd Ukraynanın xariciyyə sekretariatına Ukraynada yaşayan 60-70 bin müsəlman namından müraciət edib onların siyasi və ictimai ehtiyaclarını təmin üçün bir məmurluğun lazım olduğunu qandırdı. Bu məmurluq vəzifəsi “Müsavat” şöbəsinə həvalə edildi. Rəsmi surətdə tanınan “Müsavat” şöbəsinin Rusiya müsəlmanları hərəkatında bir çox xidmətləri oldu.
 

@@ -76,7 +76,7 @@ Bu havasız məscid, bu tünd sumağı butalar, iniltili azan səsi, sözləri h
 
 Məscidin xırda, zərli naxışlarla işlənmiş dar nəfəslikli tavanına baxdı…
 
-Tavan üzüyuxarı qalxdıqca daralırdı və bu daralmanın özü məsçidin içinə qəribə bir darısqallıq ovqatı çökdürürdü elə bil. Yoxsa onun ürəyi sıxılırdı?..
+Tavan üzüyuxarı qalxdıqca daralırdı və bu daralmanın özü məscidin içinə qəribə bir darısqallıq ovqatı çökdürürdü elə bil. Yoxsa onun ürəyi sıxılırdı?..
 
 Dikəlib oturdu, əllərini kitab oxuyurmuş kimi, sinəsinin qarşısında cütləyib duanın sözlərini deyə-deyə fikirləşdi ki, indi bu qorxaq böcəklərlə bir bu darısqallıq qoxulu yerdə namaz qılmasaydı belə, bir şəhərdə onlarla bir yaşamalı, əvvəl-axır torpağa da onlarla bir gömülməlidi.
 
@@ -1323,13 +1323,13 @@ Dəhlizin yarıqaranlığında aralanan qapının arxasında kimsə vardı…
 
 Tapançanın tətiyini çəkib hazır vəziyyət aldı. Bədənini keçmiş illərin xüsusi təlim keçmiş hazırlıqlı əzələlərinin yaddaşıyla gərib qıvraq bəbir sıçrayışıyla dəhlizə atıldı... Sağ əlinin şəhadət barmağı tətiyi ardıcıl nizamla basa-basa, qaranlıq dəhlizin mümkün tərəflərində qurşaqdan yuxarı, yanpörtü, çöməli vəziyyətlərdə dayana biləcək Polkovnikin bədənini güllələdi…
 
-…Güllələr hədəfi aldı və dəhlizin sol küncünə qısılmış kiminsə əlindən taqqıltıyla yerə dəyən tapançanın səsi eşidildi… və kimsə yarıbükülü vəziyyətdə ləngər vurub qapıya söykəndi, sonra dəhlizin dıvarlarına sürtülə-sürtülə bir neçə addım atdı və içi qənbər dolu çuvalın ağırlığıyla yerə sərildi…
+…Güllələr hədəfi aldı və dəhlizin sol küncünə qısılmış kiminsə əlindən taqqıltıyla yerə dəyən tapançanın səsi eşidildi… və kimsə yarıbükülü vəziyyətdə ləngər vurub qapıya söykəndi, sonra dəhlizin divarlarına sürtülə-sürtülə bir neçə addım atdı və içi qənbər dolu çuvalın ağırlığıyla yerə sərildi…
 
 … Əlini, vahimədən vücudu soyuya-soyuya divar boyu gəzdirib işıq düyməsini tapdı… düyməni basdı və gördüyü mənzərədən az qaldı ürəyi dayana…
 
 Tapança keyimiş əlinin içindən yerə düşdü… boğazı qəhərdən tutula-tutula dizi üstə yerə düşüb qaldı…
 
-…Sevimli arvadı sönməkdə olan donuq gözlərini tavan boyu hərləyib onun üzündə saxladı… sınəsinin qanına bulaşan əli qanı yanaqlarına yaxa-yaxa:
+…Sevimli arvadı sönməkdə olan donuq gözlərini tavan boyu hərləyib onun üzündə saxladı… sinəsinin qanına bulaşan əli qanı yanaqlarına yaxa-yaxa:
 
 – Axı niyə… niyə belə elədin?.. – deyib ağrı dolu səslə zarıdı…
 
@@ -1424,7 +1424,7 @@ Baş nazir başını aşağı salıb qarşısındakı təmiz vərəqdə nə isə
 
 – Kimin nə ilə məşğul olduğu hamıya məlumdu, – çoxdan bəri itirdiyi tanış kini hansı möcüzəyləsə geriyə qayıtmışdı. - Kim nə ilə nəfəs alır, o nəfəsi necə alır, o da məlumdu.
 
-Baş nazirin əlinin əsəbi hərəkətiylə sol gözünü ovduğunu gözünün yanıyla tutdu. Gərgin vəziyyətlərdə sol gözünü ovmaq adəti baş nazırin çoxdankı vərdişiydi. Ən gərgin məqamlarda baş nazirin gözlərini acışdıran, olsun ki, içinə qəfil həmləylə dolub damarlarını donduran xof dolu qoxudan, ya nədənsə toxumabatoxuma böyüyüb genişlənən, irilib gözünün ağını tutan bəbəkləridi… - fikirləşdi.
+Baş nazirin əlinin əsəbi hərəkətiylə sol gözünü ovduğunu gözünün yanıyla tutdu. Gərgin vəziyyətlərdə sol gözünü ovmaq adəti baş nazirin çoxdankı vərdişiydi. Ən gərgin məqamlarda baş nazirin gözlərini acışdıran, olsun ki, içinə qəfil həmləylə dolub damarlarını donduran xof dolu qoxudan, ya nədənsə toxumabatoxuma böyüyüb genişlənən, irilib gözünün ağını tutan bəbəkləridi… - fikirləşdi.
 
 Baş nazir başını mikrofona yaxınlaşdırıb boğuq səslə:
 
@@ -1450,7 +1450,7 @@ Geriyə söykənib üzünü hər iki əli ilə ovuşdura-ovuşdura fikirləşdi 
 
 Komissiyanın sədriylə bərabər, bütün zal ona zillənmişdi… hamı ölkə üçün həyatəhəmiyyətli olan nəyinsə həlli barədə onun nə deyəcəyini gözləyirdi... Olsun ki, komissiya sədri baş vermiş faciə ilə bağlı hansısa əsaslı mətləbə toxunmuşdu…
 
-– Bəlkə də elədi, - özünü toplayıb təmkinlə dedi. - Amma belə bir ciddi məsələ ilə bağlı bu cür tələsik nəticə çıxarmaq olmaz. Təqdim etdiyiniz materiallar, hadısə haqqında hələ tam təsəvvür yaratmır. Bu hadisə daha ciddi araşdırmalar, dəqiq faktlar, situasiyaya incədən-incə yanaşma tələb edir, - dedi və hiss elədi ki, əlləri soyudu. İlk dəfəydi ki, fikirləri çıxışçının dediklərini eşitməyə imkan verməmişdi… Bu necə olmuşdu?.. - zala göz gəzdirə-gəzdirə fikirləşdi.
+– Bəlkə də elədi, - özünü toplayıb təmkinlə dedi. - Amma belə bir ciddi məsələ ilə bağlı bu cür tələsik nəticə çıxarmaq olmaz. Təqdim etdiyiniz materiallar, hadisə haqqında hələ tam təsəvvür yaratmır. Bu hadisə daha ciddi araşdırmalar, dəqiq faktlar, situasiyaya incədən-incə yanaşma tələb edir, - dedi və hiss elədi ki, əlləri soyudu. İlk dəfəydi ki, fikirləri çıxışçının dediklərini eşitməyə imkan verməmişdi… Bu necə olmuşdu?.. - zala göz gəzdirə-gəzdirə fikirləşdi.
 
 İstintaq komissiyasının sədri onun cavabından məmnun olub çıxışına davam elədi.
 
@@ -1481,6 +1481,6 @@ Məktubu naməlum familiyalı bir ana yazmışdı. Qadın narkomaniya azarına d
 
 Sonra professorun məktubun yan tərəfində yerləşdirilmiş şəklini – dalğın gözlü, dəyirmi eynəkli üzünü xatırladı və çıxışçıya sarı çönüb:
 
-– Sizə deyim ki, saydığınız o artilleriya qurğuları dedıyiniz mənbələrdən yox, yaxın qonşuluqda yerləşən respublıkalardan alınır. Silahların bir hissəsi isə son məlumatlara görə, bölgələrə xarici təyyarələrlə gətirilir. Sözünüzə davam edin, - dedi və hardansa yadına bir vaxtlar yolu düşdüyü əcnəbi ölkələrin birinin vağzalında rastlaşdığı, boş vaxtını öldürmək xatirinə falına baxmağa icazə verdiyi beli bükük qaraçı qarının onun ölümü ilə bağlı dedikləri düşdü…
+– Sizə deyim ki, saydığınız o artilleriya qurğuları dediyiniz mənbələrdən yox, yaxın qonşuluqda yerləşən respublıkalardan alınır. Silahların bir hissəsi isə son məlumatlara görə, bölgələrə xarici təyyarələrlə gətirilir. Sözünüzə davam edin, - dedi və hardansa yadına bir vaxtlar yolu düşdüyü əcnəbi ölkələrin birinin vağzalında rastlaşdığı, boş vaxtını öldürmək xatirinə falına baxmağa icazə verdiyi beli bükük qaraçı qarının onun ölümü ilə bağlı dedikləri düşdü…
 
 – Buna ölüm də demək olmaz, bala!.. Şəkli o üzünə çevirən kimi, sənin də üzünü o biri dünyaya çevirəcəklər...

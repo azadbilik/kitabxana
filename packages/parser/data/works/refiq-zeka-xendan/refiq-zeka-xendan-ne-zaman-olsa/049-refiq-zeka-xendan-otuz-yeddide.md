@@ -108,7 +108,7 @@ Qanlı xiyabandı otuzyeddidə.
 Məmləkətin taleyi bir alçağın,
 Əmrinə qurbandı otuzyeddidə.
 
-Görbagor oğlu köpəyin şöhrəti,
+Gorbagor oğlu köpəyin şöhrəti,
 Rüstəmi-dastandı otuzyeddidə.
 
 Tarixinə ayna tutan xalqların,

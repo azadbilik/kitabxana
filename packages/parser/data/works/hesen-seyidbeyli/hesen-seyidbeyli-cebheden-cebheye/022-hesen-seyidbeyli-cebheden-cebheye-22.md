@@ -215,7 +215,7 @@ Teymurun qaşları çatıldı.
 
 – Hələ gec deyil.
 
-Çapıq Şəmsi əsəbi nəzərlərini Teymurun üzünə sançdı:
+Çapıq Şəmsi əsəbi nəzərlərini Teymurun üzünə sancdı:
 
 – Mənə dərs deməyə gəlmisən?
 

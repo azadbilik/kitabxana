@@ -120,7 +120,7 @@ Nəfəsləri od olan
 Gəldi sözü bütövlər,
 Gəldi baxışı sərtlər.
 Dalğaların içində
-Goründü tunc sifətlər,
+Göründü tunc sifətlər,
 Bərkidi tunc bədənlər.
 Bir də inama dönüb
 Gəldi qurban gedənlər.
@@ -185,7 +185,7 @@ Qazan qaynatmışıq həmin alovda».
 Mənim uşaq fikrim, uşaq xəyalım
 Daim yol gedərdi bu söz dalınca.
 Bilməzdim Odyana hayanda yanar,
-O ocaq başında fıkrim dolanar,
+O ocaq başında fikrim dolanar,
 Körpə hislərimi isindirərdim.
 Dağa qar düşəndə
 Titrədi könlüm,
@@ -195,7 +195,7 @@ Onda nə biləydim
 buz altında da
 Bizim ocağımız yanır həmişə.
 Çox ocaqlar yanır ocağımızdan,
-Çox cıraq alışır çırağımızdan.
+Çox çıraq alışır çırağımızdan.
 Arandan dağlara,
 Dağdan arana,
 Daşlar Odyanadır,

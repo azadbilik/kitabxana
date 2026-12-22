@@ -14,7 +14,7 @@ status: DRAFT
 Dünyanı qutaran qəmdən, kədərdən,
 Xalqı azad edən şərdən, xətərdən,
 Zövq alan həmişə gücdən, hünərdən,
-Doymayan fəthdən, sönsuz zəfərdən,
+Doymayan fəthdən, sonsuz zəfərdən,
 Bütün aləm bilir Qızıl ordudur,
 Müqəddəs vətəni Sövet yurdudur.
 

@@ -77,7 +77,7 @@ Mehdinin buraya—İtaliyaya gətirdiyim fotoşəkillərinə baxıram: o, məkt�
 
 Yeri gəlmişkən deyim ki, Sovet Belorusiyasının 50 illiyi bayramında, Böyük Vətən müharibəsi muzeyinin insan qəlbini sarsıdan salonlarından birində Mixaylonun iri portretini gördüm. Orada bizim Mehdiyə bütöv bir stend həsr ediblər, onu unutmurlar, unuda bilmirlər, həm də ona görə yox ki, Mehdinin beynəlmiləl kəşfiyyatçılar dəstəsində beloruslar da var idi. O yerdə ki, müharibə əhalinin hər dörd nəfərindən birini həmişəlik aparıbdır, o yerdə ki, muzeyin salonlarından birində şüşə qoruyucu altında, ekskavator qovşağının qaldırdığı uşaq sümükləri ilə dolu olan torpaq saxlanır, orada yaxşı dərk edirlər ki, müharibə haqqında acı xatirələr sülhün qədir-qiymətini yüzqat artırır.
 
-Doğrudanmı burada, İtaliyada belə deyil, hər şey başqa çürdür?
+Doğrudanmı burada, İtaliyada belə deyil, hər şey başqa cürdür?
 
 Lakin biz axı buraya İPMA—İtaliya Partizanlarının Milli Assosiasiyası tərəfindən də’vət olunmuşuq, həm də bu cəmiyyətin baş katibi Roberto Vatteroninin məktubundan görünür ki, onlar Mixaylonu çox gözəl tanıyırlar.
 
@@ -373,7 +373,7 @@ Bəli, bu çox dəqiq və dolğun sözdür, onun geniş və dərin mə’nası �
 
 Pareze ilə danışıb şərtləşirik ki, vaxt tapıb bir axşam yenə görüşək, söhbət edək. O, Moskvaya gəlməyə hazırlaşır, yəqin elə Moskvada görüşərik. İndi isə Kral Viktor Emmanuilin heykəlinə yaxınlaşırıq. Çox nəhəng abidədir, lakin ətrafdakı həqiqi şedevrlərlə müqayisədə xeyli zövqsüz me’marlıq kompleksi olduğu dərhal nəzərə çarpır.
 
-Hələ o qədər də geç deyil, ona görə Kudryavtsevadan xahiş edirəm ki, bir yer tapaq, çay içək—bir azərbaycanlı kimi, mənə çay, sözün əsl mə’nasında, gecə-gündüz vacibdir. İtaliyada isə (Fransada olduğu kimi) belə bir rə’y qəti surətdə rədd edilir ki, şərab istehsal edən ölkələrdə guya çay içməyə yer tapılmır: hər yerdə, hətta barda və ya şirniyyat dukanında da o dəqiqə bu sehrli çayı sizin qabağınıza qoyacaqlar—lap bizim ən yaxşı çayxanamızda təqdim etdikləri kimi, ancaq armudu stəkanlarda yox.
+Hələ o qədər də geç deyil, ona görə Kudryavtsevadan xahiş edirəm ki, bir yer tapaq, çay içək—bir azərbaycanlı kimi, mənə çay, sözün əsl mə’nasında, gecə-gündüz vacibdir. İtaliyada isə (Fransada olduğu kimi) belə bir rə’y qəti surətdə rədd edilir ki, şərab istehsal edən ölkələrdə guya çay içməyə yer tapılmır: hər yerdə, hətta barda və ya şirniyyat dükanında da o dəqiqə bu sehrli çayı sizin qabağınıza qoyacaqlar—lap bizim ən yaxşı çayxanamızda təqdim etdikləri kimi, ancaq armudu stəkanlarda yox.
 
 Səkiyə qoyulmuş, üstünə dama-dama süfrə sərilmiş kiçik masanın arxasında xeyli əyləşirik, qarşımızda isə uşaqlara məxsus kaleydoskopda olduğu kimi (borunu gözünə yaxınlaşdırıb hərlədirsən, onun əks tərəfində hər cür mozaik şəkillər, naxışlar əmələ gəlir), gecə meydanı əlvan rəngləri ilə parlayır: bir avtomobil axınının qırmızı işıqları, o birinin açıq-sarı gözləri yanır, mağazaların vitrinləri alışıb işıq saçır, projektorların şüaları oraya-buraya atılıb oynayır, diribaş, yorğun, hara isə tələsən, avara gəzən adamlar görüşür, ayrılır, təzədən görüşürlər.
 
@@ -399,7 +399,7 @@ Payettanın siyasi-nəzəri mübahisələrdə böyük üstünlüyü və iste’d
 
 (Gözlənməz replikalarla, ifadələrlə fərqlənən belə polemik iste’dad bizim ədəbiyyatda Viktor Şklovskinin adı ilə bağlıdır: müharibə ərəfəsində Moskvanın Kino evində dəniz donanmasındakı inqilabi hadisələr haqqında bir film göstərdilər. Tənqidçilərin hamısı filmi ağızdolusu tə’riflədi, rejissor isə həyəcanla gözləyirdi ki, görək Şklovskinə nə deyəcək. Yazıçı onu sevindirib, başqaları kimi, filmi tə’riflədi, ancaq xahiş etdi ki, onun adını dəyişsinlər. Rejissor onunla dərhal razılaşdı: «Buyurun, siz nə təklif edirsinizsə, deyin, indiki adı mənim də ürəyimdən deyil. Siz nə təklif edirsiniz?» Ortalığa sukut çökdü, sonra Viktor Şklovski dedi: «Filmin adını «Biz Kronştatdanıq» qoyun»).
 
-Biz deputatlara məxsus darısgal otaqdayıq, Payetta kresloda sərbəst əyləşib gözlərini az qala yummuşdur, qızğın parlament mübahisələri arasında dinçəlməyə çalışır.
+Biz deputatlara məxsus darısgal otaqdayıq, Payetta kresloda sərbəst əyləşib gözlərini az qala yummuşdur, qızğın parlament mübahisələri arasında dincəlməyə çalışır.
 
 O bizim səfərimizin məqsədindən xəbərdardır, axı, Mixaylonun qəhrəmanlığı haqqında birinci dəfə məqalə çap edən «Unita» qəzeti olmuşdur, məhz «Unita» bütün dünyaya bildirmişdi ki, bu ləqəblə döyüşən partizan kəşfiyyatçısı əfsanə deyil, qafqazlı sovet gənci Mehdi Hüseynzadədir.
 
@@ -717,7 +717,7 @@ Milka keçmişin səhnələrini qarşımızda əyani surətdə canlandırır, bi
 
 Onlar «Zoldaten-xaym»ı məhv etmək üçün məşhur əməliyyata buradan gediblər, bu mətbəxdə paltarlarını dəyişib Monfolkonedə körpünü partlatmağa yola düşüblər, paltarlarını çardağın küncündə gizlədiblər, sonralar ətraf kəndlərin sakinlərinə kömək ediblər ki, Todtun düşərkələrindən yaxa qurtarıb qaçsınlar.
 
-– Mixaylo kefçil, şən, dəçəl idi,—deyə Milka davam edir.—İvanla bərabər yuxarıda yatmışdılar. Birdən qurultu qopdu. Olmuya, çantada gətirdikləri bomba partladı? Cəld yuxarı qaçıram. Nə görsəm yaxşıdır? Uzanıb qəhqəhə çəkirlər. Mixaylo çarpayının qıçını boşaldıb ki, İvanın altındakı matras yerə düşsün. Bir əməliyyat baş tutmadığı üçün İvanın qanı qara idi.
+– Mixaylo kefçil, şən, dəcəl idi,—deyə Milka davam edir.—İvanla bərabər yuxarıda yatmışdılar. Birdən qurultu qopdu. Olmuya, çantada gətirdikləri bomba partladı? Cəld yuxarı qaçıram. Nə görsəm yaxşıdır? Uzanıb qəhqəhə çəkirlər. Mixaylo çarpayının qıçını boşaldıb ki, İvanın altındakı matras yerə düşsün. Bir əməliyyat baş tutmadığı üçün İvanın qanı qara idi.
 
 – Hansı əməliyyat?
 
@@ -1007,7 +1007,7 @@ Buna baxmayaraq, ehtimal etmək olar ki, Mixaylo özünəməxsus məntiqlə bel�
 
 Bu torpağın iri şəhərləri—Lozanna, Cenevrə də kurortlara bənzəyir; şəhərətrafı rayonlarla və başqa kiçik şəhərlərlə birləşərək, onlar Cenevrə gölünün bütün sahili boyu uzanan və zəncir halqaları kimi bir-birinə bağlanan, həm də çoxifadəli adları olan yaşayış məntəqələrinin sıx yığımını təşkil edirlər.
 
-Hərarətli, coşğun, gərkin İtaliyadan, onun ziddiyyətlərlə dolu qaynar həyatından sonra hər kvadrat metri əkilib-becərilmiş İsveçrə həddindən artıq səliqəli, sakit görünür və əgər ilkin, əzəli təbiət gözəlliklərini istisna etsək, ümumiyyətlə sust, cansıxıcı bir ölkə tə’siri bağışlayır.
+Hərarətli, coşğun, gərkin İtaliyadan, onun ziddiyyətlərlə dolu qaynar həyatından sonra hər kvadrat metri əkilib-becərilmiş İsveçrə həddindən artıq səliqəli, sakit görünür və əgər ilkin, əzəli təbiət gözəlliklərini istisna etsək, ümumiyyətlə süst, cansıxıcı bir ölkə tə’siri bağışlayır.
 
 Elə də böyük olmayan «Ekselsior»un pəncərəsindən (məncə, bu adı daşıyan otellər Avropanın az qala bütün şəhərlərində var) Cenevrənin adi gündüz küçəsi görünür—tək-tək avtomobillər ehtiyatla keçib gedir, adamlar tələsmədən addımlayırlar, küçələr kəsişən yerlərdə tramvay dayanır.
 

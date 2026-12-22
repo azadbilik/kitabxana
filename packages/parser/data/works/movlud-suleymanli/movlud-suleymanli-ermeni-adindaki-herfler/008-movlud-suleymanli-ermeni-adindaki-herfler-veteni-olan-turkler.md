@@ -42,7 +42,7 @@ duyğuları, təbiətin bu gözəlliklərini atıb onu
 
 axtaram. Olmasın heç, hələ axşama var, maşın tapılar...
 
-Dağların ətəyinəcən uzanıb gedən İlməzli düzü yüz rəngə calır, mən havayla, yəni, göy bu cür qaynayıb qarışmış yer görməmişəm, hardan, hansı səmtdən baxı rsan-bax, göy İlməzli düzünə
+Dağların ətəyinəcən uzanıb gedən İlməzli düzü yüz rəngə çalır, mən havayla, yəni, göy bu cür qaynayıb qarışmış yer görməmişəm, hardan, hansı səmtdən baxı rsan-bax, göy İlməzli düzünə
 
 enmiş kimi görəcəksən...Yerlə göyün arasındasa dörd yana qəlpə-qəlpə sancılan adsız rənglər oynaşır... Ətəklər boyu beş-altı kənd sıralanıb, yaranışdan varmış kimi, ilğım içində itir, görünür...
 
@@ -86,7 +86,7 @@ həyətlərində, bizim dediyimiz kimi, “rus
 
 bitən rus evləri...Bax, orda Anna yaşayırdı, biz niyəsini bilmədən qız Anna deyirdik. Yəqin tək
 
-yaşayırdı, ona görə. Amma yox, rayona gələnin onu axtarardı, baslarını ağappaq rənglənmiş
+yaşayırdı, ona görə. Amma yox, rayona gələnin onu axtarardı, başlarını ağappaq rənglənmiş
 
 çəpərdən uzadıb:
 
@@ -158,7 +158,7 @@ qurudla araq içməyi...
 
 -Sizi bax, buna görə sevirəm, bax, bu quruda görə, bir də Ayvazın sazına görə...Hanı Ayvaz?
 
-Bir azdan Ayvaz sazını Vasil quruddan dişləyib araqdan içəcək, basını yelləyə-yelləyə
+Bir azdan Ayvaz sazını Vasil quruddan dişləyib araqdan içəcək, başını yelləyə-yelləyə
 
 ağladığından xəbəri olmayacaq...
 Ne uyezjay, qolubçik moy,
@@ -239,7 +239,7 @@ yurdlarını alıb sizin n Ermənistan d zəltdilər, amma yenə təkbaşına ya
 
 hərəkətlər, i hərəkətləri ən sahmanlı quruluşdadı, nki nəbz kimi vurur...Vətənin nəbzi...Rus he vaxt Qafqaza vətən demədi, bəlkə də demək istədi, deyə bilmədi. Rus Qafqaza təlaş, təəcc b, qorxu kimi
 
-dolmusdu; ona g rə... bir də rus azdan- oxdan vətənin nə demək olduğunu bilirdi...Min illər ke sə də Sibir rusun ancaq- doğulduğu yer ola bilər, vətəni ola
+dolmuşdu; ona g rə... bir də rus azdan- oxdan vətənin nə demək olduğunu bilirdi...Min illər ke sə də Sibir rusun ancaq- doğulduğu yer ola bilər, vətəni ola
 
 bilməz. Razılaşı rsanmı ? nki i hərəkəti başqa quruluşdadı . Nəbzi başqa c r vurur, bəlkə irsi hərəkət deyək, genetik...
 
@@ -249,13 +249,13 @@ Doğrudu, Aped, papaq tikmək də işdi, amma gərək dəri olsun ki, papaq tik�
 
 hərəkətlərindən, puçurun açmağına, suların
 
-axmağına bənzər birinci islər, vətənin nəbzi...Birinci işləri bütün dünyada vətənin dilini bilənlər görür...
+axmağına bənzər birinci işlər, vətənin nəbzi...Birinci işləri bütün dünyada vətənin dilini bilənlər görür...
 
 Papaq ustası kimi, ən gözəl saz ustası da sizdən olub, tanıyarsan, sazbənd Tepanus, amma Tepanus ha şdı, ha əlləşdi, ha aşıqlıq eləyəmmədi, aşıqlıq da iç hərəkətlərindəndi, onu da vətənin dilini bilənlər bacarır. Saz düzəltmək də ikinci
 
 işlərdəndi, Aped, onnan da danışarıq. Qonaq ev işi görməz ki, nə iş tapşı rarlarsa, qonaq o işi
 
-ğörər...Bağışla, sizin işləriniz bir az ona oxşayır.
+görər...Bağışla, sizin işləriniz bir az ona oxşayır.
 
 Mən bu sözləri ona görə sənə deyirəm ki, səni yaxşı tanıyıram, yüz illərdi sənin nəslinlə bizimkilər dostluq eləyirlər. Neçə yüz il bundan qabaq sənin baban Qaraxaçda Cücəkənd köyünün yaylaqlarında Qarakəlləoğlunu axtarıb ki, icazə ver, sənin yurduna yaxın yerdə düşərgə salım, oğlum, qızım qulluğunda olsun, sən də bizi əyridən-oğrudan qoru...Elə də oldu, Qarakəlləoğluna sığınıb, artıb b böyük bir obaya islama qədərki ziyarət yeri olan Sarı kilsəyə yiyələndiniz, yazısını - pozusunu dəyişdirib gətirdiyiniz kitablara köçürtdünüz...
 
@@ -302,4 +302,4 @@ dəyməmiş də düşə bilər, düzgün əkilməyən ağac tərs bitər...Yalan
 
 basdı rmaqla, kilsənin əliylə allahı belə aldatmaqla VƏTƏN tapmaq olmaz. Vətən təkcə söküb- tikməklə, təzədən qurmaqla da yaranmır, ona qalsa ildə bir vətən tikmək olar... VƏTƏN gərək doğula. Vətəni xalq doğur Aped, min illiklər boyu xalq vətənə qalır, uşağa qalan kimi, vətən xalqın boyuna düşür, vədəsində doğulur, ağac torpağa sancılan kimi xalq vətənə
 
-sancılır, ona görə də vətəni olan vətənsiz yaşaya bilmir, Aped, bütün bu dediklərimizə ğörə türk heç vaxt vətənsiz yaşaya bı lməyib...Bil, sənin axtardığın vətən deyil, demisən: “Vordeğ hac, indeğ qac...”
+sancılır, ona görə də vətəni olan vətənsiz yaşaya bilmir, Aped, bütün bu dediklərimizə görə türk heç vaxt vətənsiz yaşaya bı lməyib...Bil, sənin axtardığın vətən deyil, demisən: “Vordeğ hac, indeğ qac...”

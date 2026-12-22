@@ -116,7 +116,7 @@ Ona üç həkim,
 Qayğı —
 üç bacının düşüb payına...
 Qayğı —
-alındakı inçi tər kimi.
+alındakı inci tər kimi.
 Üç bacı —
 Quruyan ömür çayına
 Pərişan əyilən söyüdlər kimi.
@@ -480,7 +480,7 @@ Onunçün deyirəm,
 Ey əziz insan,
 Yaxşı ki, sən məni şair doğmusan!
 
-İndi düşünçəli,
+İndi düşüncəli,
 qəmli anımda
 Gəlib böyük qızım
 durur yanımda.

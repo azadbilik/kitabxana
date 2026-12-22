@@ -153,7 +153,7 @@ Getməsəm əgər əngəlim çoxdur.
 Qaçmaq, qaçmaq, (2 dəfə)
 Qaçmaqdan başqa əlacı yoxdur. (2 dəfə)
 Qaçmaq, qaçmaq, qaçmaq,
-Qacmaq!… (Qaçır gedir).
+Qaçmaq!… (Qaçır gedir).
 
 PƏRDƏ
 

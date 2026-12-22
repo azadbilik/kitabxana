@@ -38,7 +38,7 @@ Camaat da onların dalınca dağılışırlar. Cabar xanın dəfni qalır ailəs
 
 Belə deyirlər ki, Şəril bölgələrinin birində Əsəd oğlu Zal adında bir igid varmış. İgidin də deyərlər, adı olar, varı-dövləti olmaz. Əsəd oğlu Zal da kasıbmış. Bir halalıymış(arvadı), bir də özü. bir-birilərini çox istəyirmişlər.
 
-Günlərin birində harda var, harda yox, pristav bunlara qonaq gəlir. Pristavın belə bir xasıyyəti vardı,
+Günlərin birində harda var, harda yox, pristav bunlara qonaq gəlir. Pristavın belə bir xasiyyəti vardı,
 
 kimin arvadı gözə gəlimlidi, onlara qonaq getməyi xoşlayardı. Kənd camaatı bunu bilirdi...Nə isə keçən söhbətdi. Əsəd oğlu başdı (ağıllı) adam idi, bilirdi ki, pristav xeyirliyə gəlməyib, gözlədi. Gördü arvada əl uzatmaq istəyir. Qalxıb dinməz- söyləməz Pristavı öldürdü. Gəlib onu tutdular. El-oba yığılıb ona vəkil tutdu. Dindiriş vaxtı vəkil qaçdı. Belə deyirlər ki, el böyükü-kiçikli yeridi qol zoruna Əsəd oğlunu azad elədi. Ürəyi soyumadı, belə bir qoşma da qoşdu.
 

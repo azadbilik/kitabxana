@@ -144,7 +144,7 @@ Vəzirbəyli Verdiyevdən soruşdu:
 
 Vahidin rəngi qaçdı:
 
-– Təxminən bir ay olar ki, mən gətirib qeyd elətdirmişəm. İtsə, bilmirəm daha mən nə edecəyəm.
+– Təxminən bir ay olar ki, mən gətirib qeyd elətdirmişəm. İtsə, bilmirəm daha mən nə edəcəyəm.
 
 Vəzirbəyli Verdiyevə eşitdirdi:
 

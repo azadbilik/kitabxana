@@ -25,7 +25,7 @@ Səhər irişincə* bin† nəğmə qurar
 Şahbazı, tərlanı bizim dağların.
 
 Əlvan çiçəkləri saralmaz, solmaz,
-Baxdıqca onlara konüllər doymaz,
+Baxdıqca onlara könüllər doymaz,
 Çeşmələr başından heç əskik olmaz
 Zurna-balabanı bizim dağların
 

@@ -17,7 +17,7 @@ Apedin “ Villis “ markalı maşını da elə bu vaxt sürüşə-sürüşə t
 
 -Çiy ət olmaz, türk deyil ki, çiy yesin. - Səhər tezdəndi, Civan arvadını güldürməkçün belə deyir, bir-birinə sıxıla-sıxıla gülüşürlər ki, uşaqlar oyanmasın.
 
-Arvad bazarda qəssablıq eləyən ətçi İbrahimi xatirlayır... Əlində balta, köynəyinə sığışmayan əzələli bədəni gözlərinin önünə gəlir, əlindəki iri ağızlı baltanı da itə oxşadır:
+Arvad bazarda qəssablıq eləyən ətçi İbrahimi xatırlayır... Əlində balta, köynəyinə sığışmayan əzələli bədəni gözlərinin önünə gəlir, əlindəki iri ağızlı baltanı da itə oxşadır:
 
 -Gedim türk İbrahimnən ət alım? - İtlə ərinin arasındadı, ərinin qucağından başını qaldırıb baxır.
 
@@ -73,7 +73,7 @@ Kəndin içindən indicə gəlmiş kişi gələn kimi də sözün nədən getdiy
 
 -Tarixdən vaxtında danışmaq lazımdı, bu gün yox... hamımız bilirdik ki, erməni silah yığır, silahlanır, baş bilənlərimizdən heç biri düşünmədi ki, erməni bu silahı niyə yığır. - Otursa da qollarını qoltuq ağaclarından sallamış medallı kişi ocağa baxa-baxa dedi. - İmrxanlıdan yaxşı tarix yazmayacaqlar ki? Hanı bəs? Nə yazdığı ağlımızda qalıb, nə özü yanımızdadı... İndi də, deyir, bir erməni qızına uyub, nə kənd yadına düşür, nə anası.
 
-Qarakəlləoğlunun yapıncısı şaxtadan bərkiyib agaca dönmüşdü, ona görə də balaca otağa oxşayırdı, Qarakəlləoğlu da elə bil yapıncıdan yox, qapının ağzından baxırdı.
+Qarakəlləoğlunun yapıncısı şaxtadan bərkiyib ağaca dönmüşdü, ona görə də balaca otağa oxşayırdı, Qarakəlləoğlu da elə bil yapıncıdan yox, qapının ağzından baxırdı.
 
 -Anası nə təhərdi, onun? Xəstəydi, necədi görəsən?!
 

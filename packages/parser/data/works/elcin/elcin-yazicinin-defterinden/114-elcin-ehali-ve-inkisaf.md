@@ -21,7 +21,7 @@ Orta Müddətli İcmal Toplantısın-
 
 da çıxışın stenoqramı
 
-Mənim üçün xoşdur ki, bu gün BMT-nin Əhali Fondunun Azərbaycanda həyata kecirdiyi Ölkə Proqramının ilk Orta Müddətli İcmal Toplantısını açıq elan edir və sizin hər birinizi ürəkdən salamlayıram.
+Mənim üçün xoşdur ki, bu gün BMT-nin Əhali Fondunun Azərbaycanda həyata keçirdiyi Ölkə Proqramının ilk Orta Müddətli İcmal Toplantısını açıq elan edir və sizin hər birinizi ürəkdən salamlayıram.
 
 Əhali və İnkişaf məsələləri, o cümlədən, əhaliyə tibbi xidmətin yaxşılaşdırılması, ana və uşaq sağlamlığının qorunması, əhalinin məskunlaşması və demoqrafik inkişaf, ətraf mühitin qorunması, təhsilin geniş ehtiva dairəsi və s. bu kimi məsələlər insan huquqlarının qorunması, demokratiya yolu ilə irəliləmək baxımından müstəqil Azərbaycan Respublikası üçün olduqca önəmlidir.
 
@@ -29,7 +29,7 @@ Azərbaycan hökuməti Qahirədə keçirilmiş Ümumdünya Əhali Konfransının
 
 BMT-nin Əhali Fondu 1994-cü ildən başlayaraq Azərbaycan hökuməti ilə əməkdaşlıq edir və bu əməkdaşlıq çərçivəsində indiyə kimi mühüm nailiyyətlər əldə edilmişdir.
 
-Bu baxımdan, BMT-nin həyata keçirdiyi proqramlar arasında Azərbaycan Respublikasının Reproduktiv Sağlamlıq və Ailə Planlaşdırması Proqramını xüsusi qeyd etmək istəyirəm. Həmin proqramın həyata keçirilməsi nəticəsində respublika ərazisində 20-dən cox Reproduktiv Sağlamlıq və Ailə Planlaşdırması Mərkəzləri yaradılmış, respublikaya zəruri tibbi avadanlıq və ləvazimatlar gətirilmiş, iki min nəfərə qədər tibb işcisi təkmilləşdirmə kurslarını bitirmişdir. Proqrama uyğun olaraq, Azərbaycanın qaçqın və köçkün əhalisinə göstərilmiş tibbi yardım Azərbaycan hökumətinin bu sahədəki fəaliyyətinə kömək etmişdir.
+Bu baxımdan, BMT-nin həyata keçirdiyi proqramlar arasında Azərbaycan Respublikasının Reproduktiv Sağlamlıq və Ailə Planlaşdırması Proqramını xüsusi qeyd etmək istəyirəm. Həmin proqramın həyata keçirilməsi nəticəsində respublika ərazisində 20-dən cox Reproduktiv Sağlamlıq və Ailə Planlaşdırması Mərkəzləri yaradılmış, respublikaya zəruri tibbi avadanlıq və ləvazimatlar gətirilmiş, iki min nəfərə qədər tibb işçisi təkmilləşdirmə kurslarını bitirmişdir. Proqrama uyğun olaraq, Azərbaycanın qaçqın və köçkün əhalisinə göstərilmiş tibbi yardım Azərbaycan hökumətinin bu sahədəki fəaliyyətinə kömək etmişdir.
 
 Qeyd etmək lazımdır ki, Proqram çərçivəsində, Azərbaycanda yeniyetmələrin təhsili sahəsində də mühüm işlər görülmüşdür və biz bu işlərin gələcəkdə də davam etdirilməsinə böyük ehtiyac duyuruq. BMT-nin Əhali Fondunun maliyyə yardımı ilə təhsil sahəsində mərhələlərlə keçirilməsi nəzərdə tutulmuş və 3000 -dən çox məktəblini ehtiva edəcək Ailə Həyatının Əsasları üzrə sınaq layihəsi mühüm əhəmiyyət kəsb edir.
 

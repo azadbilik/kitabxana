@@ -276,7 +276,7 @@ Bizim tələbə vaxtımızda bir riyaziyyatçı vardı. Onun heç bir elmi rütb
 – Nə ağıldı, əşi?
 – Demərəm.
 – Rica edirəm, söylə!
-– Biz subuta yetirdik ki, getdiyimiz yol nə özümüzü, nə bəşəriyyəti xoşbaxtlığa çatdırmır. Tənlik açılmadı. Dünyanı agah etməliyik:
+– Biz sübuta yetirdik ki, getdiyimiz yol nə özümüzü, nə bəşəriyyəti xoşbaxtlığa çatdırmır. Tənlik açılmadı. Dünyanı agah etməliyik:
 
 «Ey bəşəriyyət! Ayıq olun. Yer kürəsinin altıda birində yetmiş il aparılan axtarış boş çıxdı. Heç kim bu yolla getməsin».
 

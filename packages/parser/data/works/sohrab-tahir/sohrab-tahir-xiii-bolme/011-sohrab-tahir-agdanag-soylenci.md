@@ -71,7 +71,7 @@ Vurdu otu, kolu çöldə seyrəltdi,
 Evdə keçir oğlan hər bir sınaqdan.
 
 Bir atlını gördü, qalxan əlində,
-Xənçər, pıçaq, bir də qılınc belində,
+Xəncər, pıçaq, bir də qılınc belində,
 Neçə muncuq astanmışdı telində,
 Evdə keçir oğlan hər bir sınaqdan.
 
@@ -114,7 +114,7 @@ Söylə görüm adın nədir, ay qonaq,
 – Mənim adım Urel qızı Ağdanağ,
 – Adınla da sən gözəlsən busayaq,
 Yaxşı olar adın olsun Göygözağ,
-Oncə buyur evimizə, ol qonaq,
+Öncə buyur evimizə, ol qonaq,
 Evdə keçir oğlan hər bir sınaqdan.
 
 ***

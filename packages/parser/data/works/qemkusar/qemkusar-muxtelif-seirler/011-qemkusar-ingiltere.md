@@ -31,8 +31,8 @@ Bunlann her fəndini aləm duyubdur, əzqəza,
 Eybi yoxdur, her qedər qazsa məzar İngiltərə.
 
 Biztəri osmanlı, alman, rus getirdi heyrətə,
-Zerbə vurdu hər biri mümkün qədər hürriyyətə,
-Ozləri axırda düşdü gör ne cahi-zilləte.
+Zərbə vurdu hər biri mümkün qədər hürriyyətə,
+Özləri axırda düşdü gör ne cahi-zilləte.
 İşte vazehdir, olar axırda xar, İngilterə.
 
 Bu bəlanın biz bacardıqca biz qabağın sədd edək,

@@ -161,7 +161,7 @@ Elə bil Həmid ildırım vurdu. Qapını açmaq istəyirdi, əli rəzədə qald
 
 – Məni bu qapıdan əliboş qaytarma, bir pay ver.
 
-Həmid qapını açıb kandarda duran dilənçiyə baxdı. Üst-başı kirli, əl-ayağı yerində olan əlli-əlli beş yaşlarında bir kişi ovcunu açıb sədəqə gözləyirdi. Həmid dilənçinin dilindən “şikəst” sözünü eşidəndə xəyalına gətirdi ki, yəqin başqasından sədəqə almağa məcbur olan əlsiz-ayaqsız bir adamdır. Təsəvvüründə yanıldığını görəndə hirslə qapını çırpdı. “Bu dilənməkçün belə yuxarı mərtəbələrə çıxmağa bacarırsa, niyə gedib çörək pulu qazanmaqdan ötrü özünə munasib bir iş tapmır? Kişi də başqasına əl açar, pay umar?! Yox mən ona pul verməyəcəyəm, qoy itilib-getsin...”
+Həmid qapını açıb kandarda duran dilənçiyə baxdı. Üst-başı kirli, əl-ayağı yerində olan əlli-əlli beş yaşlarında bir kişi ovcunu açıb sədəqə gözləyirdi. Həmid dilənçinin dilindən “şikəst” sözünü eşidəndə xəyalına gətirdi ki, yəqin başqasından sədəqə almağa məcbur olan əlsiz-ayaqsız bir adamdır. Təsəvvüründə yanıldığını görəndə hirslə qapını çırpdı. “Bu dilənməkçün belə yuxarı mərtəbələrə çıxmağa bacarırsa, niyə gedib çörək pulu qazanmaqdan ötrü özünə münasib bir iş tapmır? Kişi də başqasına əl açar, pay umar?! Yox mən ona pul verməyəcəyəm, qoy itilib-getsin...”
 
 Dilənçi bir müddət qapıda gözlədi, ev sahibinin qayıtmadığını görüb çıxıb getdi.
 

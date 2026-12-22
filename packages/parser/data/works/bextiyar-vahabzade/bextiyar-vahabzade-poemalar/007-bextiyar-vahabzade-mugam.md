@@ -341,7 +341,7 @@ Dərələrdə suya dönüb
 Gülüşməsi,
 Marxallarda qar uçqunu
 
-Yazla qişın savaşıdır,
+Yazla qışın savaşıdır,
 Novruz ötüb... Yazbaşıdır...
 Sellər, sular aşıb-daşır,
 Bir-birilə qucaqlaşır.

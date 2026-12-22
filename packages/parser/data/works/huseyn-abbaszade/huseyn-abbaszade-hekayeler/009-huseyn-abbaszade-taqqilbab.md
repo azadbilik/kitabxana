@@ -100,7 +100,7 @@ Taqqılbabı döyməyə başı qarışan Cəlil qonşu həyətdən çıxan qarı
 
 – Tükəz bacı, salam! Cəlildə günah yoxdur, taqqılbabı döyməyi mən ondan rica eləmişəm.
 
-Tükəz arvad küçenin o tayında, səkinin qırağında dayanan Əhməd Şahbazlını görməmişdi.
+Tükəz arvad küçənin o tayında, səkinin qırağında dayanan Əhməd Şahbazlını görməmişdi.
 
 – Bıyyy, sən də burdaymışsan ki... Xoş gəlmisən, Əhməd müəllim. Həmişə ata-baba yurdunda olasan. Nə əcəb yolunu salmısan buralara?
 

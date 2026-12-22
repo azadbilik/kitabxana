@@ -75,7 +75,7 @@ Hikmətin nitqi batdı.
 
 – Nə bişirsəm, yeyəcək, – deyə o, kiməsə ərinin xasiyyətini deyirmiş kimi astaca pıçıldadı.
 
-Yemək hazır olanda Əsmər sufrə açdı, xörəyi qablara çəkdi, gətirib stolun üstünə qoydu. Süfrədə hər şey var idi. Tər-təmiz yuyulmuş göyərti, doğranmış ağ turp adamı iştaha gətirirdi. Əsmər yavaşca Kərəmin iş otağının qapısını açdı:
+Yemək hazır olanda Əsmər süfrə açdı, xörəyi qablara çəkdi, gətirib stolun üstünə qoydu. Süfrədə hər şey var idi. Tər-təmiz yuyulmuş göyərti, doğranmış ağ turp adamı iştaha gətirirdi. Əsmər yavaşca Kərəmin iş otağının qapısını açdı:
 
 – Dur gəl çörəyimizi yeyək, Kərəm... – dedi. Kərəm başını kitabın üstündən qaldırmadan cavab verdi:
 
@@ -169,7 +169,7 @@ Kərəm papirosuna dərin bir qullab vurub sinədolusu ah çəkdi.
 
 – Mən səni lap yaxşı başa düşürəm.
 
-– Düşmürsən, duşsən belə deməzsən. Deməzsən, Əsmər. Mənim böyük-böyük arzularım var, Əsmər. Onlar mənim həyatımdır, xoşbəxtliyimdir. O arzularıma çatsam, əlimdəki problemi müvəffəqiyyətlə qurtarsam, inan ki, yer üzündə məndən xoşbəxt adam tapa bilməzsən. Mən bir ömür yaşayaçağam, ancaq nəsil-nəsil insanlar məni yad edəcəklər, rəhmət oxuyacaqlar. Ömrü sona çatan nə qədər insan yenidən dünyaya gəlmiş kimi olacaq. Onlar yenidən yaşayacaq, o zaman mən də yenidən doğulacaq, təzədən yaşayacağam. Bu xoşbəxtlik deyilmi?
+– Düşmürsən, düşsən belə deməzsən. Deməzsən, Əsmər. Mənim böyük-böyük arzularım var, Əsmər. Onlar mənim həyatımdır, xoşbəxtliyimdir. O arzularıma çatsam, əlimdəki problemi müvəffəqiyyətlə qurtarsam, inan ki, yer üzündə məndən xoşbəxt adam tapa bilməzsən. Mən bir ömür yaşayaçağam, ancaq nəsil-nəsil insanlar məni yad edəcəklər, rəhmət oxuyacaqlar. Ömrü sona çatan nə qədər insan yenidən dünyaya gəlmiş kimi olacaq. Onlar yenidən yaşayacaq, o zaman mən də yenidən doğulacaq, təzədən yaşayacağam. Bu xoşbəxtlik deyilmi?
 
 – Sən tanımadığın, bilmədiyin adamların ömrünü uzatmaq, vaxtsız ölümləri yox etmək, insanları xoşbəxt eləmək istəyirsən?
 

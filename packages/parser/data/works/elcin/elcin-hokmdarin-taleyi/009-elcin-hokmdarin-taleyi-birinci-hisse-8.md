@@ -95,7 +95,7 @@ Zirzəmiyə narahat bir sükut çökdü və bu sükutu Vanya yüzbaşı pozdu:
 
 Petros Dəlləkyan:
 
-– Siz tərbiyəsiz adamsız, Vanya yuzbaşı!– dedi.
+– Siz tərbiyəsiz adamsız, Vanya yüzbaşı!– dedi.
 
 Vanya yüzbaşı eləcə ləzzətlə gülə-gülə:
 

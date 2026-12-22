@@ -67,7 +67,7 @@ Gah ATƏT, gah da NATO işləri yubatdı, bala!
 Şükür ki, Kosovadan bizdəki babatdı, bala!
 
 Ay bala, Vahid ƏZİZ hər nə desə düz danışır,
-Şahı ekranda görür, «Xanış<sup>1</sup>» üzbəuz danışır,
+Şahı ekranda görür, «Xanış<sup>1</sup>» üzbəüz danışır,
 Oxumuş hambal olur, alimlə öküz danışır,
 Şair ömrü bəladı, bir miskin urvatdı, bala!
 İşdir ölsəm, agah ol – vaxt məni çatlatdı, bala,

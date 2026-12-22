@@ -15,7 +15,7 @@ Səhərlər uyar-uymaz üfüqlər bir xoş rəngə,
 Tıxanır qulağımız sinirli bir ahəngə,
 O zaman xəyalımız düdüklər coşmuş sanır.
 
-Bir cılğın ürpərişlə bu hayqıran düdüklər,
+Bir çılğın ürpərişlə bu hayqıran düdüklər,
 Boynumuza həyatın ağır yükünü yüklər,
 Nəhayət hər tərəfdə gediş-gəliş başlanır.
 

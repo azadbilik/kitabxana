@@ -29,7 +29,7 @@ Bəzək-düzək qabalığı azaldır.
 ***
 
 – Sərdar ölüb, öldürülüb yuxuda,
-Yuxu elə bir geçəlik ölümdür.
+Yuxu elə bir gecəlik ölümdür.
 Bıçaq ilə doğrayıblar boynunu
 Yuxu elə bir gecəlik ölümdür.
 
@@ -125,7 +125,7 @@ Qançıl adam üz-gözündən bəllidir.
 
 Öz qanına bələşəçək qan tökən,
 Yurd dağıdan, adam yıxan, ev sökən,
-Dağ görəçək ürəklərə dağ çəkən,
+Dağ görəcək ürəklərə dağ çəkən,
 Qançıl adam üz-gözündən bəllidir.
 
 ***
@@ -193,7 +193,7 @@ Sevir ancaq doğru, düzgün adamlar.
 
 Mənim sevgim onun ilə bitibdir.
 Mən ərliyəm, sevən çağım ötübdür,
-İlk gənçliyim daha sona yetibdir,
+İlk gəncliyim daha sona yetibdir,
 Sevir ancaq doğru, düzgün adamlar.
 
 ***

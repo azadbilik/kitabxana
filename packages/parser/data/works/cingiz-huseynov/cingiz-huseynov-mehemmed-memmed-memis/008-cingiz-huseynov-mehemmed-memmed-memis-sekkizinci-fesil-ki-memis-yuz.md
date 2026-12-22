@@ -47,7 +47,7 @@ Görəsən Qaya nə deyər? Bax bu maraqlıdır! Bəlkə təkcə elə Qaya ilə 
 
 Nəticəsi nə ola bilər? Nədir Məmişin istəyi?
 
-Xasay Rə’nanı atıb Hüsniyyə xanımın yanına dönsün? Bu, olmayacaq! Xasay Rə’nanın günahlarından keçsin? Buna da inanmaq olmaz ki, barışa bilsinlər, ya əzib öldürəçək, ya da rədd eləyib atacaq, qana batacaq və məhkəməyə veriləcək. Nan! olacaqmı Məmiş istədiyinə? Deməyəcəklərmi, ay Məmiş, dayının evini niyə yıxdın?
+Xasay Rə’nanı atıb Hüsniyyə xanımın yanına dönsün? Bu, olmayacaq! Xasay Rə’nanın günahlarından keçsin? Buna da inanmaq olmaz ki, barışa bilsinlər, ya əzib öldürəcək, ya da rədd eləyib atacaq, qana batacaq və məhkəməyə veriləcək. Nan! olacaqmı Məmiş istədiyinə? Deməyəcəklərmi, ay Məmiş, dayının evini niyə yıxdın?
 
 Anası, qohumlar, qonşular, elə—Qayanın özü hələ nələr deyəcəkdi...
 

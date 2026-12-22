@@ -41,7 +41,7 @@ Dayı Qaraqoyunlu. Ağqoyunlularla Qaraqoyunlular arasındakı münasibət o və
 
 Əmi Ağqoyunlu. Bu bizi də təmin eləyərdi.
 
-Dayı Qaraqoyunlu. Ata Qaraqoyunlunun cəmiyyətdəki mövqeyi, nüfuzu, ad-sanı, vəzifəsi, heç şübhəsiz ki, sizə məlumdur. Ümumiyyətlə, Qaraqoyunlular nisbətən az vaxt içərisində respublikanın ən tanınmış güclü nəsillərindən birinə çevrilib. Bizim birlik partiyasının da nufuzu durmadan artır.
+Dayı Qaraqoyunlu. Ata Qaraqoyunlunun cəmiyyətdəki mövqeyi, nüfuzu, ad-sanı, vəzifəsi, heç şübhəsiz ki, sizə məlumdur. Ümumiyyətlə, Qaraqoyunlular nisbətən az vaxt içərisində respublikanın ən tanınmış güclü nəsillərindən birinə çevrilib. Bizim birlik partiyasının da nüfuzu durmadan artır.
 
 Ata Qaraqoyunlu. Dayı, mətləbə keç! Güman eləyirəm ki, Ata Ağqoyunlu məni kifayət qədər tanıyır, hətta mənim cavanlıq sərgüzəştlərimdən də halıdır. Demirəm fikri mənim haqqımda müsbətdir, amma tanımağına yaxşı tanıyır.
 

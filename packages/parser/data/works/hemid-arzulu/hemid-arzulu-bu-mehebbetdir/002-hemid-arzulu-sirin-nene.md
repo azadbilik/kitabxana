@@ -74,7 +74,7 @@ Qurban kişi istədi başqa bir misal çəksin, lakin sözünü uddu. Kartı ça
 
 Yox e, deməsən olmur, Şirin nənə. On altı manat da pensiya olar? Bu yuxarıda işləyənlərin başları xarab olub, insafları, dinləri yoxdu. Ay Şirin nənə, oğlun niyə gedib bu pulunu artırmır? Xalq qırx-əlli manat alır. İstəsə düzəldər. Bir az xərc çəkmək lazımdır. Bunsuz olmaz -o, barmaqlarını bir-birinə sürtdü-indi hər şey rüşvətlədi.
 
--Nə bilim, oğul, vaxtilə kənddə çox işləmişəm. Müharıbədən əvvəl də, sonra da! İndi deyirlər o nədir axı, arxivdi nədi orada sənədlər yoxdu, guya yanıb. Oğlum gedib, şahidlər toplamaq istəmir. Ayıbına gəlir. Deyir onu məzəmmət edərlər ki, oğulsan anandan muğayat ol da! Neynirsən hökumət sədəqəsini! Bir də ki, ay Qurban, mən neyniyirəm pulu? Allah səninkiləri də saxlasın, hazırda iki qızım, iki oğlum var, şükür dolanışıqları çox yaxşıdı. Biri mənə don alır, biri jaket. Biri gələndə bazarlıq edir, biri cibimə pul qoyur. Allah canlarına dəyməsin. Böyük qızım mənə hey əl tutur.
+-Nə bilim, oğul, vaxtilə kənddə çox işləmişəm. Müharibədən əvvəl də, sonra da! İndi deyirlər o nədir axı, arxivdi nədi orada sənədlər yoxdu, guya yanıb. Oğlum gedib, şahidlər toplamaq istəmir. Ayıbına gəlir. Deyir onu məzəmmət edərlər ki, oğulsan anandan muğayat ol da! Neynirsən hökumət sədəqəsini! Bir də ki, ay Qurban, mən neyniyirəm pulu? Allah səninkiləri də saxlasın, hazırda iki qızım, iki oğlum var, şükür dolanışıqları çox yaxşıdı. Biri mənə don alır, biri jaket. Biri gələndə bazarlıq edir, biri cibimə pul qoyur. Allah canlarına dəyməsin. Böyük qızım mənə hey əl tutur.
 
 Qurban etiraz etdi:
 

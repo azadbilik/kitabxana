@@ -137,4 +137,4 @@ O, gümrah, arxayın əsgərə oxşayırdı. Zənnlə baxan, qəti deyərdi ki, 
 
 Qonşu məhəllələrdən o yanda gözdən qaib oluncaya qədər Zəkiyyə ərinin arxasınca baxa-baxa düşünürdü: "Onunla bu yolda ayaqlaşa bilmək üçün mən necə dözümlü, nə qədər səbatlı olmalıyam!".
 
-Bəli o, uzun sürəcək pşixoloji mübarizəyə hazırlaşmalı idi!
+Bəli o, uzun sürəcək psixoloji mübarizəyə hazırlaşmalı idi!

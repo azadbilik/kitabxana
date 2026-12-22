@@ -23,7 +23,7 @@ Nəqarət:
 Mən sənə inandım,
 başına dolandım,
 hər sözün, hər andın
-nə bıləydim yalandı.
+nə biləydim yalandı.
 
 ### II.
 

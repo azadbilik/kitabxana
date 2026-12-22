@@ -23,7 +23,7 @@ Təbiət çöllərə bir xalı sərib,
 Torpağı, kəsəyi, daşı bilinməz.
 
 Boldur narıngisi, gülöyşə narı,
-Uzanır şahildə xurma bağları,
+Uzanır sahildə xurma bağları,
 Mehriban Dəclənin axar-baxarı
 Gözəldir – ayağı, başı bilinməz.
 

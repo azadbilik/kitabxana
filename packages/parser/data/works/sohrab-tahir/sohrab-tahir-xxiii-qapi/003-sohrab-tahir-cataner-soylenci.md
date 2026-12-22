@@ -365,4 +365,4 @@ Sevgi öncə ilk baxışdan başlayır.
 Çox tələsmə, ayrılıq var, görüş var,
 Soyuqluqla, ayrılıqla vuruş var,
 Gündə-gündə yüngül küsü,barış var,
-Sevgi öncə ilk baxişdan başlayır.
+Sevgi öncə ilk baxışdan başlayır.

@@ -118,7 +118,7 @@ Oxuyur yazdığı bloknotundan:
 "Ay ellər, nə gözəl, nə xoş gəlibdir
 Uğurlu baharı, yazı pambığın.
 Doğrudan ağıza, dilə düşübdür
-Məclisi, sohbəti, sazı pambığın.
+Məclisi, söhbəti, sazı pambığın.
 Xoş gəlib bu qonaq bizim bu kəndə,
 Qarış cərgəmizə dayanma sən də,
 Səhərin qoynunda yellər əsəndə,

@@ -101,7 +101,7 @@ Zakirin dəryası dərindən dərin oldu…
 
 ***
 
-– Mən Tanrının sevimlisiyəm, - olub-keçənlərdən, başına gələn hadisələrdən, əzablı dustaq həyatından danışanda Zakir sözünə mutləq belə başlayırdı. - Bütün əzabları da ona görə verir mənə ki, Onu unutmayım.
+– Mən Tanrının sevimlisiyəm, - olub-keçənlərdən, başına gələn hadisələrdən, əzablı dustaq həyatından danışanda Zakir sözünə mütləq belə başlayırdı. - Bütün əzabları da ona görə verir mənə ki, Onu unutmayım.
 
 Zakir bu gün də belə deyir. Sevimli oğlunu - Sadığı itirəndən sonra yenə bu fikrində qalır.
 

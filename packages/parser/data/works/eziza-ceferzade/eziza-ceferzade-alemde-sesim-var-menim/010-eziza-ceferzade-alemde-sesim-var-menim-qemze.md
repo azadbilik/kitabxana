@@ -103,7 +103,7 @@ Tubnisə bir az da qızarıb əlini uzatdı və Qəmzənin gülə-gülə "Allah 
 
 Yernən yeksan olmuşam.
 
-Qızların hamısının, elə bayatını düşünmədən deyən Gülnisənin də elə bil ki, üstünə su ələndi. Hamının da olmasa uzüyü - "xeyridə" qalanların rəngi torpaq rənginə döndü. Bu şum bayatının dalıyca kimin üzüyü çıxacaqdı? Qəmzənin əli gəlmirdi, Gülsüm özünü saxlaya bilmədi, Gülnisənin qolundan acı bir çimdik qoparıb dedi:
+Qızların hamısının, elə bayatını düşünmədən deyən Gülnisənin də elə bil ki, üstünə su ələndi. Hamının da olmasa üzüyü - "xeyridə" qalanların rəngi torpaq rənginə döndü. Bu şum bayatının dalıyca kimin üzüyü çıxacaqdı? Qəmzənin əli gəlmirdi, Gülsüm özünü saxlaya bilmədi, Gülnisənin qolundan acı bir çimdik qoparıb dedi:
 
 – Başuva bayatı qəhət olsun!
 
@@ -127,7 +127,7 @@ Qızlar qaqqıldadı, sonalar gülüşdü. Qəmzənin dodağı güclə qımılda
 
 – Yanır, a yanır! Gör necə alovlanır...
 
-gülsüm bu sözləri eşidincə qəlbindən bir üşütmə keçdi: "Yaman da yaxşı söz dedilər! Yazıq Qəmzə, sənin üçün niyyət elemişdim, , alovlanacaqsan! Deyirdim bəlkə o bayaqkı şum bayatının əvəzinə yaxşı bir söz eşidib, gəlim, səni bir az fərəhləndirim, sevindirim amma... hayıf... Yox, bunu heç ona deyə də bilmərəm! Deyəcəm ki, özüm üçün eşitmişəm, Allah eləməmişkən..."
+gülsüm bu sözləri eşidincə qəlbindən bir üşütmə keçdi: "Yaman da yaxşı söz dedilər! Yazıq Qəmzə, sənin üçün niyyət eləmişdim, , alovlanacaqsan! Deyirdim bəlkə o bayaqkı şum bayatının əvəzinə yaxşı bir söz eşidib, gəlim, səni bir az fərəhləndirim, sevindirim amma... hayıf... Yox, bunu heç ona deyə də bilmərəm! Deyəcəm ki, özüm üçün eşitmişəm, Allah eləməmişkən..."
 
 …..Bayramdan üç gün ötmüş Hacı kişi axşam namazından sonra tək qalan kimi Badambəyimə dedi:
 
@@ -189,7 +189,7 @@ Dağ yandı, daş qaraldı.
 
 Arvad da ağlayırdı:
 
-– Neynim, necə eləyim, bala? Dədəndi, böyügündü! Nə dedi, eləyək görək! Ağrın alım, dərd eləmə, Allah kərimdi, bəlkə fıkrin dəyişdi...
+– Neynim, necə eləyim, bala? Dədəndi, böyügündü! Nə dedi, eləyək görək! Ağrın alım, dərd eləmə, Allah kərimdi, bəlkə fikrin dəyişdi...
 
 – Yox, ana, mən bilirəm! Elə ürəyimə də dammışdı... O gün üzük falında da Gülnisə bir bayatı çəkdi...
 
@@ -233,7 +233,7 @@ Qızın xəstəliyinin uzanmasından pərt olan, söz-sovu qurtarmaq üçün toy
 
 – Nasaza danışma, əyşi!..
 
-– Bura bax, arvad! Bax, mən biləni qız özünü faqqılığa vurub! Azarı uzadır ki, bəlkəm mənim ürəyim yumşala, rayımı dəyişəm! Amma budu irəm, bu axır sözümdü: haqqeydi-nədi gedin, amma ondan sonra ayaga durdu - toydu, durmadı - qəbir. O biri barədə söz olmayacaq...
+– Bura bax, arvad! Bax, mən biləni qız özünü faqqılığa vurub! Azarı uzadır ki, bəlkəm mənim ürəyim yumşala, rayımı dəyişəm! Amma budu irəm, bu axır sözümdü: haqqeydi-nədi gedin, amma ondan sonra ayağa durdu - toydu, durmadı - qəbir. O biri barədə söz olmayacaq...
 
 Söhbət həyətdə kişinin dükana yollandığı vaxtda gedirdi. Arvad ərinin yavaş səslə, lakin dərin bir küdurət və qəzəblə dediyi bu sözləri eşidəndə, təəccübündən dona qaldı! "İlahi, görəsən Qara neynəyib ki, kişi onun əlindən belə hirslənib?" və ana anladı ki, qızının hökmü verilib, bundan sonra Məhəmməd haqqında heç bir söz ola bilməz. Qəmzə haqlıdır, kişi dönməyəcək. Sözləri elə dedi ki, ana onun qəlbinin dərinliklərindən yaralandığını və artıq heç zaman Qaranın adını çəkməyəcəyini başa düşdü. "Bayısın evi yıxılsın", - deyə ah çəkdi. Arvad yenə də Qaraya, Qaranın özünə heç bir bəd əməl yovuşdura bilmir, elə baisi qarğıyırdı.
 

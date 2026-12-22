@@ -85,7 +85,7 @@ Baş ər qoydu Başevində Qammadı,
 Yerinc şahdan güclü olar yerində.
 
 Vergi yığdı, Əkbitənə vermədi,
-Ölkə açlıq içindəydi, görmədi,
+Ölkə aclıq içindəydi, görmədi,
 Üstüağla barışığa girmədi,
 Yerinc şahdan güclü olar yerində.
 
@@ -140,7 +140,7 @@ Dəmir tutaq neçə yerdən yarıldı.
 Birdən qılınç parçalandı, qırıldı,
 Dur qardaşın qabağında yaraqsız.
 
-Topbuz, bizuç, balta düşdü əlindən,
+Topbuz, bizuc, balta düşdü əlindən,
 İti bıçaq o çıxartdı belindən,
 Qatı söyüş, alçaq sözlər dilində,
 Dur qardaşın qabağında yaraqsız.
@@ -259,7 +259,7 @@ Tay-tay açıb yaxşılıqla qapını,
 Yaxşılıqdan hörüb uca damını
 Suya, oda bağlı olub adamlar.
 
-Qoyun kəsib, atla, dəvə oçağa,
+Qoyun kəsib, atla, dəvə ocağa,
 Bolluq gəlib çölə, düzə otlağa,
 Pislik qorxub çəkilibdir qırağa,
 Suya, oda, baqlı olub adamlar.
@@ -294,7 +294,7 @@ Onu alıb bu ölkəyə biz qataq,
 Baxış iti, qılınc iti, əl iti.
 
 Böyük Tanrı, oçağımı alışdır,
-Dəçlə, İrtış çaylarımı calaşdır,
+Dəclə, İrtış çaylarımı calaşdır,
 Mənim şahlıq duyumumu bollaşdır
 Baxış iti, qılınc iti, əl iti.
 

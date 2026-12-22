@@ -11,7 +11,7 @@ order: 32
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=189179&pno=34'
 status: DRAFT
 ---
-Sövetlər ölkəsi, İngilis, İran,
+Sovetlər ölkəsi, İngilis, İran,
 Üç dövlət birləşib bağlamış peyman.
 Faşistdən gərəkdir qalmasın nişan,
 Çatsın cəzasına qəsbkar insan.

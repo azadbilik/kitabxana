@@ -921,7 +921,7 @@ Fridun kəndin sakit küçələrilə gedir, itləri ayıq salacağından qorxara
 
 – Gülnaz... – deyə çağırdı.
 
-Qız dərhal qalxıb oturdu və yastığının altından qədək köynəyini götürüb başına keçirtdi. Fridun damdan həyətə atıldıqda artıq divarın dibinə gəlmiş Gülnaz qollarını uzadıb, onu tutdu. Fridun yıxılmamaq və qızı da özü ilə bərabər yıxmamaq üçün qeyri-ixtiyari olaraq, onun yumşaq və hərarətli çiyinlərindən yapışdı. Qız onun qolları arasına qısıldı. Fridun bundan, nə isə, xoş bir ətir və istilik duydu. Qızın ay işiğında qarışıb itən ala gözlərində bir qığılcım gördü.
+Qız dərhal qalxıb oturdu və yastığının altından qədək köynəyini götürüb başına keçirtdi. Fridun damdan həyətə atıldıqda artıq divarın dibinə gəlmiş Gülnaz qollarını uzadıb, onu tutdu. Fridun yıxılmamaq və qızı da özü ilə bərabər yıxmamaq üçün qeyri-ixtiyari olaraq, onun yumşaq və hərarətli çiyinlərindən yapışdı. Qız onun qolları arasına qısıldı. Fridun bundan, nə isə, xoş bir ətir və istilik duydu. Qızın ay işığında qarışıb itən ala gözlərində bir qığılcım gördü.
 
 Səsə oyanmış Səriyyə xala:
 

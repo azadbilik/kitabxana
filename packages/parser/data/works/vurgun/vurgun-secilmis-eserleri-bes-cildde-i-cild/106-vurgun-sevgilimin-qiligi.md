@@ -39,7 +39,7 @@ Daşa dəysin də, qayıtsın da başım,
 Ta ki, dünyadakı hər sirri bilim,
 Uzun olsun da həyatımda dilim.
 Demə sərsəm gecələr yolçusuyam,
-Mən doyüşlərdə həyat ordusuyam!
+Mən döyüşlərdə həyat ordusuyam!
 Geri qalmaq - ölümün nərdivəni,
 O qaranlıqlara qaytarma məni.
 Sən deyirsən ki, "yazıqsan, daha yat,
@@ -61,6 +61,6 @@ Tutma, qoy yazsın, əzizim, əlimi.
 Nə rəyasət, nə cəlal istəyirəm,
 Sadə hiss, sadə xəyal istəyirəm,
 - Məni şerinlə sevindirdin, əvət!
-- Yaşaşın öyləsə dünyada sənət!
+- Yaşasın öyləsə dünyada sənət!
 Onun ardında nə hikmət görünür!.
 Bütün insan və təbiət görünür.

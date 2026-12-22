@@ -18,14 +18,14 @@ yaraşmayan hərəkətləri Öz müqəddəs din qardaşlannıza isnad verirsiniz
 Həqiqetde biz günahkar və üzüqara olduğumuza görə deməyə
 sözümüz və verməyə cavabtmız yox idi. Çünki təmiz, pakizə, gül
 kimi bir milletə götürüb bir para yaraşmayan və nalayiq iftiralar və
-böhtanlar yazanın cəzası nəinki qara stulda eyləşib müqəssir olmaq,
+böhtanlar yazanın cəzası nəinki qara stulda əyləşib müqəssir olmaq,
 bəikə, dörd saldatm qabağında (kateıjni rabot) getməkdir,
 Bizi gürıahkar edənlərin birinci tutacağı bu idİ ki, biz guya oğrunun
 yadına daş salınq, yəni Tiflisə gələn gəncəli, qarabağlı, İrəvanh,
 bakılı, şəkiü, şirvanh mömin qardaşlara ki ömrlərində bilməyiblor
 və bilmezler ki, uşaqbazlıq nədir. Biz öyrədirik ki, gəlib gecələr
 kəssiniər Voronsov nişangahının qabağını, keçən uşağa çiyin vursunlar
-və ötən uşağa qaş-göz elesinlər və guya biz Təbrİzdən, Urmidən,
+və ötən uşağa qaş-göz eləsinlər və guya biz Təbrİzdən, Urmidən,
 Marağadan, Səlmasdan gəlib otuz-qırx illər ilə Qafqazda qalan İranh
 qardaşlara düsturül-əməl veririk ki, məhorrəmdə gözəl oğlanlann
 əyninə gözel faxər libaslar geyindirib kəcavelaro mindirib Əli Əkbər
@@ -34,12 +34,12 @@ onlara sataşanda ağzmın suyu şor-şor axsın və çaşıb məəttəl qalsın
 ki, gorəsən, məhərrəmdir, ya bayram?!
 
 Biz doğrudan da günahkanq. Çünki biz “Molla Nəsrəddin” jurnalım
-çıxartmasaq və xaiqa sataşmasaq və abırlı müsəlmanlan bıabır
-eləməsək, hamısı exlaq sahibi olub ləlinin və Seyid Əzim Şirvaninin
+çıxartmasaq və xaiqa sataşmasaq və abırlı müsəlmanlan biabır
+eləməsək, hamısı əxlaq sahibi olub ləlinin və Seyid Əzim Şirvaninin
 külliyyatlannı (hansılan kİ, başdan-başa ədəbli sözlərdirlər) ezbərləyib
 hər məclisdə, meyxanada, özləri oxuduqlanndan əlavə, evlərindəki
 on dörd, on beş yaşlarındakı uşaqlanna da ozbərlətməzlər.
-Biz hər halətdə günahkanq və gərekdir bızim müqəssir olmağımıza
+Biz hər halətdə günahkanq və gərəkdir bizim müqəssir olmağımıza
 cəmi mömin qardaşlar sevinsinlər və çatışsınlar ki, biz həmişə
 təhti-məsuliyyəte düşək, çünki biz nİyə hər yetənə yetib, yetməyənə
 bir daş atınq? Bize nə dəxli var ki, Osmaıüı vüzərasınm arasında
@@ -59,6 +59,6 @@ Xoşum galor danışanda nifaq söhbolini,
 Bizim bu milləti xoşbəxt, xoşseadet eder,
 Əger nifaq içimizdə bu halotilə gedər.
 Nİfaq cdib bütün islamrn ölkasin abad,
-Hemişe qelbimi cylərnifaq söhbeti-şad.
+Hemişe qəlbimi cylərnifaq söhbeti-şad.
 
 - “Molla Nəsrəddin", 21 mart 1914, N 10

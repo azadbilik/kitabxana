@@ -15,7 +15,7 @@ Qoydun əmmamə başına, dandın həqiqəti,
 Alat-həcvü məsxərə qıldın şəriəti,
 Udvan olub ülumə, sevdin cəhaləti!
 Saldın əsarət altına biçarə miiləti,
-Dinİn fədayi-dirhəmü dınar edən axund,
+Dinİn fədayi-dirhəmü dinar edən axund,
 Millətlər içrə mitlətini xar edən axund.
 
 Insaf elə, bu qədər yalan macəra demə,

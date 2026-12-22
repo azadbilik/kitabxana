@@ -53,7 +53,7 @@ Yox, yox, orda gəzənin əksəri mö'min sayılar.
 
 Lap sənin tək əmilərdir və mənim tək dayılar,
 
-Pakü mö'min haçılar, məşhədilər, kəblayılar.
+Pakü mö'min hacılar, məşhədilər, kəblayılar.
 
 Hamsının səcdədən alnında nişanlar var, əmu!
 

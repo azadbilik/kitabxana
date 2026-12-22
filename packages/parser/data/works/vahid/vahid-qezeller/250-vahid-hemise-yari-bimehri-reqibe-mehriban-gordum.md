@@ -24,7 +24,7 @@ Cəfavü cövrdən üşşaqlər qəddin kaman gördüm.
 Düşüb sevdayi-zülfi-yarə oldumsa xiridarı,
 Bu sevdadən məni – bəxti qara daim ziyan gördüm.
 
-Gəlib tüti kimi göftarə, yarım mehriban olmuş,
+Gəlib tuti kimi göftarə, yarım mehriban olmuş,
 Bihəmdillah, mənimlə ol gülü şirinzəban gördüm.
 
 Ləbindən ayrı düşdükdə, nigara, qəlbi-üşşaqi,

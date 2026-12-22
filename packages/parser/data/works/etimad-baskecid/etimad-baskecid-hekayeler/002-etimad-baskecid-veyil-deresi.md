@@ -229,7 +229,7 @@ Yeddiyüz qramlıq araq şüşəsi boşalmışdı. Stolun üstündəki külqabı
 
 – Üz vurma, Paşa, mən daha içməyəcəyəm, – dedim, – yaxşısı budur de görüm, əgər siçovulları zəhərləmək mümkün deyilsə bu vur-çatdasın nə üçündür, ev-ev gəzib camaatın başını niyə xarab eləyirlər?
 
-Paveli gic bir gulmək tutdu. O, yoğun səsilə bir xeyli hırıldadıqdan sonra sakitləşdi.
+Paveli gic bir gülmək tutdu. O, yoğun səsilə bir xeyli hırıldadıqdan sonra sakitləşdi.
 
 – Onlar da bir şey eləməlidirlər, ya yox?
 

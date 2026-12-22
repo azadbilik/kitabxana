@@ -99,7 +99,7 @@ Uşağa yoldaş olan,
 Bu çay kimi, nəhayət,
 Durulub təmiz oldu,
 Nəğmə axdı, çay axdı,
-Nəğmədə vusal, həsrət,
+Nəğmədə vüsal, həsrət,
 Çayda ulduz, Ay axdı.
 Uşaq, gözündə heyrət,
 Əksini çayda gördü,
@@ -1335,7 +1335,7 @@ Həsrəti var canında.
 
 "Bu idimi ailə?
 Bu idimi məhəbbət?
-Bu idimi xoş vusal?
+Bu idimi xoş vüsal?
 Həsrət gözəldir, həsrət!
 
 Məlal istərəm, məlal.

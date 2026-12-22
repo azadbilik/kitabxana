@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=34
 status: DRAFT
 ---
-Qatardan düşəndə teleqrama bir də baxdım: “...sroçno...” ardını oxumadım. Qonşumuz ağ Pərinin mənə yazdığı məktubu xatırladım...“Deyirlər, hansı kişini görmək istəyirsən, salvarını tap, əyninə geyin, Saya anaya sənin şalvarını geyindirmişəm ki, gəlib çıxasan...” Anamın güləndə də qəmini dəyişməyən qüssəli gözləri gözlərimə dikildi. Çantamı boynumdan aşırıb “Bakı- Yerevan” qatarından indicə düşdüyüm şəhərə baxdım. Yerevan şəhərinin niyəsə həmişə cavan görünən binaları işıqsızdı, daha doğrusu, tutqundu. Səhər tezdən olduğundandı yəqin; yuxu içindədi hər şey. Mən içimi boşaltmaq üçün qışqırmaq istəyirəm, səsim, gücüm çatdığı qədərində...Vağzalın o başından süpürgə səsi gəlir, elə bil dəri soyurlar...gön qaşıyırlar. Mən səsə doğru getdim, səs məndən də keçib obaşdanın təmiz havasına yayılır. Süpürgənin səsi çox yadda qalanmış, küçənin bu başınnan o başına hər nə var, titrətmə içindədi. Yolun qırağında ağ mərmərlə süslənmiş bulağın suyunu bütün ruhumla hiss elədim, sərinliyi canımı dolaşdı. Çantamı bir yana qoyub yuyundum, buz kimi soyuq su düşüncəməcən dəyişdirdi. Yuxarıdan aşağı şəhərə bir də göz gəzdirdim. Hər halda, şəhər doğrudan da cavan görükür. Elə bil dünən tikilib, şəhərin görkəmində qədimlik yoxdu, niyəsini fikirləşmək lazımdı. Əlli il bundan qabağacan əhalisinin doxsan faizi Azərbaycan türkləriydi, indi yox kimidilər, bəlkə ona görə belə fikirləşirəm. ...Ayağımın ucuna qalxıb boylanıram, bir dənə də olsun qədim bina gözümə dəymir. Ardını fikirləşə bilmirəm, anam şəhərin bu ayazlı, sərin havasıyla bir yerdə yaddaşıma çökür: “ Heç olmasa öləndəsə tək qoyma məni...” Axırıncı dəfə ayrılanda dediyi sözdü, nənəsinin pal-paltarını geyinmiş balaca qız uşağı kimi sinəmə sığınmışdı, elə uşaq kimi də ağlamsına-ağlamsına aralandı, kəlağayısı sürüşüb çiyninə düşmüşdü, bozarıb çallaşmış hörükləri uşaq hörüyünə oxşayırdı... Ayağımı yerə vurub yalandan hirsləndim:
+Qatardan düşəndə teleqrama bir də baxdım: “...sroçno...” ardını oxumadım. Qonşumuz ağ Pərinin mənə yazdığı məktubu xatırladım...“Deyirlər, hansı kişini görmək istəyirsən, şalvarını tap, əyninə geyin, Saya anaya sənin şalvarını geyindirmişəm ki, gəlib çıxasan...” Anamın güləndə də qəmini dəyişməyən qüssəli gözləri gözlərimə dikildi. Çantamı boynumdan aşırıb “Bakı- Yerevan” qatarından indicə düşdüyüm şəhərə baxdım. Yerevan şəhərinin niyəsə həmişə cavan görünən binaları işıqsızdı, daha doğrusu, tutqundu. Səhər tezdən olduğundandı yəqin; yuxu içindədi hər şey. Mən içimi boşaltmaq üçün qışqırmaq istəyirəm, səsim, gücüm çatdığı qədərində...Vağzalın o başından süpürgə səsi gəlir, elə bil dəri soyurlar...gön qaşıyırlar. Mən səsə doğru getdim, səs məndən də keçib obaşdanın təmiz havasına yayılır. Süpürgənin səsi çox yadda qalanmış, küçənin bu başınnan o başına hər nə var, titrətmə içindədi. Yolun qırağında ağ mərmərlə süslənmiş bulağın suyunu bütün ruhumla hiss elədim, sərinliyi canımı dolaşdı. Çantamı bir yana qoyub yuyundum, buz kimi soyuq su düşüncəməcən dəyişdirdi. Yuxarıdan aşağı şəhərə bir də göz gəzdirdim. Hər halda, şəhər doğrudan da cavan görükür. Elə bil dünən tikilib, şəhərin görkəmində qədimlik yoxdu, niyəsini fikirləşmək lazımdı. Əlli il bundan qabağacan əhalisinin doxsan faizi Azərbaycan türkləriydi, indi yox kimidilər, bəlkə ona görə belə fikirləşirəm. ...Ayağımın ucuna qalxıb boylanıram, bir dənə də olsun qədim bina gözümə dəymir. Ardını fikirləşə bilmirəm, anam şəhərin bu ayazlı, sərin havasıyla bir yerdə yaddaşıma çökür: “ Heç olmasa öləndəsə tək qoyma məni...” Axırıncı dəfə ayrılanda dediyi sözdü, nənəsinin pal-paltarını geyinmiş balaca qız uşağı kimi sinəmə sığınmışdı, elə uşaq kimi də ağlamsına-ağlamsına aralandı, kəlağayısı sürüşüb çiyninə düşmüşdü, bozarıb çallaşmış hörükləri uşaq hörüyünə oxşayırdı... Ayağımı yerə vurub yalandan hirsləndim:
 
 -Ört başını !
 
@@ -57,7 +57,7 @@ d nəmlərində sığınacaq aradı, ona sığındı, buna sığındı -yaşadı
 
 “Erməni ac qalmaz, -deyirdi, - erməni sağlam xalqdı, işləyəndi, nə iş oldu işləyəcək, nə deşik oldu girəcək...” “Müəllim, erməni qorxusundan sağ qalıb”, bu da mənim əlavəmdi.
 
-...Yüz il gəmilərdə ac pişiklər saxlayırdılar, tutulan balıqlar xarab olmasın deyə, pişiklərin əli catmayan yerdən, göyərtədən asardılar. Pişiklər
+...Yüz il gəmilərdə ac pişiklər saxlayırdılar, tutulan balıqlar xarab olmasın deyə, pişiklərin əli çatmayan yerdən, göyərtədən asardılar. Pişiklər
 
 balıqlara atdanardı, əlləri . Pişiklər
 acından, balıqlar qorxusundan sağ qalardılar...
@@ -93,7 +93,7 @@ soruşduq.
 
 -Bəs nə millətik, müəllim, musurmanıq?
 
--Rədd olun, gedin dərsinizi oxuyun! Axmaq usağı, axmaq!
+-Rədd olun, gedin dərsinizi oxuyun! Axmaq uşağı, axmaq!
 
 Aran Borçalıdan keçib Dağ Borçalıya, -indiki Ermənistan sınırlarına doğru irəliləyirik. Türk
 
@@ -105,7 +105,7 @@ qaldı barmaqlarını gözümə soxsun:
 
 Soruşuram, belə deyir, o?
 
-Balacahunlunun bir neçə yerdən baxırmış kimi baxan balaca, düymə gözləri yaddaşıma sancıldı ... O vaxt da tüpürmək istəyirdim hər şeyə, Balacahunlunun düymə ğözlərinə, lövhədən asdığı Qafqaz xəritəsinə, hər şeyə, elə indi də tüpürmək istədim...
+Balacahunlunun bir neçə yerdən baxırmış kimi baxan balaca, düymə gözləri yaddaşıma sancıldı ... O vaxt da tüpürmək istəyirdim hər şeyə, Balacahunlunun düymə gözlərinə, lövhədən asdığı Qafqaz xəritəsinə, hər şeyə, elə indi də tüpürmək istədim...
 
 Budu, Ağ Təklə, Qara Təklə, Keşəli, Candar, Mığı rlı, Daşdı Qullar, Kəpənəkçi, Sarvan kəndləri bir-bir arxada qalır... Kəndlərin adlarını oxuduqca Balacahunlunu xatırlayıram...
 
@@ -117,7 +117,7 @@ qaldırıb fikrimi deyəcəm, qoy dəli olsun...” Elə də elədim:
 
 Heredot da yazır, qelonı ...”
 
-Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı -bacadı . Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tukləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula- boğula nədənsə danışırlar, anlaya
+Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı -bacadı . Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tükləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula- boğula nədənsə danışırlar, anlaya
 
 bilmirəm, kəndlərmizi gördüyümçün kəpənəyə dönüb, qapı -qapı uçuram elə bil...
 
@@ -127,7 +127,7 @@ Gürcüstan sərhədini çı xhaçı xdayıq, sonuncu kənd Saatlı kəndidi.
 
 -Necə sübut eləyəcəkcən, əə, kəndçi? Qarşıdan imtahanlar gəlir...!- baş barmağını qaldırıb
 
-ğözlərimin qarşısında oynatdı . - Dərini soyacam... İndi buyur!
+gözlərimin qarşısında oynatdı . - Dərini soyacam... İndi buyur!
 
 -Məllim, birincisi, o kəndlərin min ildən yaşı var, saatsa dünənin işidi... deməli, saat ola bilməz, ikincisi, bizim kənddə sakat deyilən tayfa vardı ... Balacahunlunun elə bil dizinə vurub
 
@@ -285,11 +285,11 @@ Avtobusa bir dəstə alabəzək qlz qalxdı, xınalı əllərində xonça var, x
 
 qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladı lar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeri yib pəncərədən yolun qırağındakı
 
-qayanı göstərdi, xalcalar, kilimlər, farmaşlar
+qayanı göstərdi, xalçalar, kilimlər, farmaşlar
 
 salınmış qayanın başdan - ayağa qırmızı geyinmiş bir uşaq oturub dinməz-söyləməz aşağılara tamaşa eləyirdi.
 
--Bu gün o uşağın sünnət toyudu,- dedi,- bu gün o uşaq kışi olur, onun xətrinə götürün.!
+-Bu gün o uşağın sünnət toyudu,- dedi,- bu gün o uşaq kişi olur, onun xətrinə götürün.!
 
 Saqqallı gənc erməni yenə götürmədi, dodağının ucunda nəsə deyib qabı geri itələdi. Aşıqlar birbirinin sazının altından keçə - keçə ustadnamə
 
@@ -304,7 +304,7 @@ göynəyəcək...
 
 -İnçe badahel, dı ğacan? Ay mard...?!
 
-Apedin səsidi, lap qulağımın dibindən ğəldi.
+Apedin səsidi, lap qulağımın dibindən gəldi.
 
 -Na hay turki dığae ...
 

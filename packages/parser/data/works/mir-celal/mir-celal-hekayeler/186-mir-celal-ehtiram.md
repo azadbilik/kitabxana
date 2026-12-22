@@ -218,7 +218,7 @@ Bir zəiflik yoxdur.
 
 Səltənət xanım həm iftixar, həm də xəcalət hissi ilə başını tərpədib sanki təsdiq edirdi.
 
-Dağda, kəşfıyyat işində çalışan qıza, Ağsu təsadüfünü danışanda inanmaq istəmədi.
+Dağda, kəşfiyyat işində çalışan qıza, Ağsu təsadüfünü danışanda inanmaq istəmədi.
 
 – Nənəm elə şeyləri qonağa danışmaz.
 

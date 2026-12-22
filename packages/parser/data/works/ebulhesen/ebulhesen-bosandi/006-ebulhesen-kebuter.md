@@ -49,7 +49,7 @@ Xəlil artıq davam gətirməmək üzrə olduğunu duyur. Ürəgində:—ax keç
 
 – Məsələn?
 
-– Sən bizim gözümüzü pərdələdin. Dostumuzu, düşmənimizi tanımağa gecikdik. Sən iki üzlü siyasət aparırdın. Xəlil bizi eşşək hesab eyləmə! Buradan komsomol, firqəçi, gedib rabfakda oxuyursan; o yandan da dövlətli dayın Qədirin tərəfini saxlayırsan.... Bakıda necə varlı balası, saxta vəsiqə ilə oxuyur, bilirsənmi? Özün də muxbir. Hansı ehtiyacımızı və ya müvəffəqiyyətimizi yazdın. Neyə başını yelləyirsən, yə'ni deyirsən təzədən başlayaq, bunları ki, iclasda danışdıq....
+– Sən bizim gözümüzü pərdələdin. Dostumuzu, düşmənimizi tanımağa gecikdik. Sən iki üzlü siyasət aparırdın. Xəlil bizi eşşək hesab eyləmə! Buradan komsomol, firqəçi, gedib rabfakda oxuyursan; o yandan da dövlətli dayın Qədirin tərəfini saxlayırsan.... Bakıda necə varlı balası, saxta vəsiqə ilə oxuyur, bilirsənmi? Özün də müxbir. Hansı ehtiyacımızı və ya müvəffəqiyyətimizi yazdın. Neyə başını yelləyirsən, yə'ni deyirsən təzədən başlayaq, bunları ki, iclasda danışdıq....
 
 Əsgər Xəlilə söyləmək üçün imkan vermək qəsdilə susdu. Fəqət Xəlil dodaqları, ağır bir yük imiş kibi onları, qımıldatmayır, istəməyərəkdən doğruluğunu təsdiq etdigi bu töhmət dolusuna, qarşı qoymaq yolunu arayırdı. Nihayət güclə:
 

@@ -92,7 +92,7 @@ Tövlədən niyə çıxdı?
 
 İkisi su içəndə,
 
-Səkizi göyə çıxdı... ( cavab: “göy” birda yaşıl çəmənlik mənasındadır)
+Səkizi göyə çıxdı... ( cavab: “göy” burda yaşıl çəmənlik mənasındadır)
 
 Bir balıqdı, bir ceyrandı, bir də quş, Gördüm, bir-bir əl elədim onlara!
 

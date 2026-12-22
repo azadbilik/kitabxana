@@ -327,7 +327,7 @@ Dalan adamının qəhqəhəsi məşhur «Olimp allahlarının» qəhqəhəsini �
 
 * * *
 
-«Yaman oyun işlədi mənnən fələk» — deyə hacı Soltan pilləri ayağı enəndə arvad həyətdə paltarları hələ heç bir əl yuyub qurtarmamışdı. Qəribədi, kişini fikir götürmüşdü. Özü də heç vəziyyəti ilə uyuşmayan bir fikir: «Neçə olub ki, Fatmaxanım arvad qızın öldürülməyini duymayıb? Ana ürəyi ona neçə olub ki, deməyib?» Bu fikirlərlə də kişi arvada yaxınlaşdı. Pencəyinin bir qolunu geymişdi, o biri qolu çiy-nından sallanırdı. Arvad əllərini sudan çıxarmadan başını qaldırıb ərinin üzünə baxdı, heç bir qeyri-adi şey görmədi. Amma kişi Hürriyə ilə danışacaqdı. Necə keçdi söhbətləri görəsən ata-bala? Döyməyib, döysəydi bilinərdi. Elə neçə pençəyi çiynində getmişdi, elə də qayıdıb. Görünür söhbəti sonraya qoyub, axşama...
+«Yaman oyun işlədi mənnən fələk» — deyə hacı Soltan pilləri ayağı enəndə arvad həyətdə paltarları hələ heç bir əl yuyub qurtarmamışdı. Qəribədi, kişini fikir götürmüşdü. Özü də heç vəziyyəti ilə uyuşmayan bir fikir: «Neçə olub ki, Fatmaxanım arvad qızın öldürülməyini duymayıb? Ana ürəyi ona neçə olub ki, deməyib?» Bu fikirlərlə də kişi arvada yaxınlaşdı. Pencəyinin bir qolunu geymişdi, o biri qolu çiy-nından sallanırdı. Arvad əllərini sudan çıxarmadan başını qaldırıb ərinin üzünə baxdı, heç bir qeyri-adi şey görmədi. Amma kişi Hürriyə ilə danışacaqdı. Necə keçdi söhbətləri görəsən ata-bala? Döyməyib, döysəydi bilinərdi. Elə neçə pencəyi çiynində getmişdi, elə də qayıdıb. Görünür söhbəti sonraya qoyub, axşama...
 
 Əlləri sabundan, paltar yumaqdan qıpqırmızı olmuşdu. Kişi bir zaman ağ, kobbuş, iş görməməkdən məxmər kimi yumşaq olan həmin bu əllərə baxdı. Yadına düşməyinə, həm də belə bir anda yadına düşməyinə özü də heyrət etdi. Çətinlik çəkirdi. Bu yazıq olmuş, əvvəli dövran, meydan, axırı zindan olan arvada hayfsılandı. Qara xəbəri tez vermək istəmədi, yubatdı. Amma gec-tez bilinməliydi. Deməliydi. Özü də özgədən yox, elə hacının öz dilindən eşitsəydi yaxşıydı. Ağır-ağır dilləndi:
 
@@ -932,7 +932,7 @@ Arvad başını qaldırsa da açığı hələ soyumadığından əllərini teşt
 
 Gülsüm xanım:
 
-— Abadan olsun. Oğul-qız toyu eləyəsiz, — deyə alxış elədi. Ev sahibi hərəkətindən utandı. Belə şirindil, ağzı dualı, nəçib arvadı məhribanlıqla qarşılamadığından xəcalət çəkdi. Üzü qızardı. Cəld əllərini kilabılı sudan çıxarıb qonaqlara yaxınlaşdı:
+— Abadan olsun. Oğul-qız toyu eləyəsiz, — deyə alxış elədi. Ev sahibi hərəkətindən utandı. Belə şirindil, ağzı dualı, nəcib arvadı məhribanlıqla qarşılamadığından xəcalət çəkdi. Üzü qızardı. Cəld əllərini kilabılı sudan çıxarıb qonaqlara yaxınlaşdı:
 
 — Allah ağzından eşitsin, bacı! Xoş gəlmisiz. Kimi istəyirsiz?
 

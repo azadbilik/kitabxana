@@ -365,7 +365,7 @@ Fikrət gecə görmə cihazı olan qumbaraatanı və iki tank əleyhinə mərmin
 
 ... Həmin gün Rəhim Qazıyevin gəlişini dörd saat gözlədilər. O, gecə yarısı, mühafizəçilərinin müşayiəti ilə gəlib çıxdı.
 
-«Vur!» – Fikrət əmr etdi. Şəmsi atəş açdı, amma hədəfə deyil, iki-üç metr aralıya atdı. O, Rəhimin yanında olan dörd cavan mühafizəçini keçmiş nazirlə bir yerdə oldürməyə qıymadı. Həm də bilirdi ki, qohumu Rəhim Qazıyevin mühafizəsində işləyir, birdən onu da vurub öldürər? Axı, yaramaz Elçinə təklif etmişdi ki, Rəhim Qazıyevi tapançadan, ya da ki avtomatdan vurub öldürsünlər, o isə nə üçünsə qumbaraatanla vurmaqda təkid edirdi. Atəşdən sonra Şəmsi həyətə bir əl qumbarası da atdı.
+«Vur!» – Fikrət əmr etdi. Şəmsi atəş açdı, amma hədəfə deyil, iki-üç metr aralıya atdı. O, Rəhimin yanında olan dörd cavan mühafizəçini keçmiş nazirlə bir yerdə öldürməyə qıymadı. Həm də bilirdi ki, qohumu Rəhim Qazıyevin mühafizəsində işləyir, birdən onu da vurub öldürər? Axı, yaramaz Elçinə təklif etmişdi ki, Rəhim Qazıyevi tapançadan, ya da ki avtomatdan vurub öldürsünlər, o isə nə üçünsə qumbaraatanla vurmaqda təkid edirdi. Atəşdən sonra Şəmsi həyətə bir əl qumbarası da atdı.
 
 Qumbaraatandan açılan atəşi eşidən kimi, küçədə pusquda duranlar avtomatlardan havaya atəş açmağa başladılar ki, diqqəti yayındırsınlar, beləliklə də yoldaşları doqquzmərtəbənin damından düşə bilsinlər.
 

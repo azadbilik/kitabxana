@@ -121,7 +121,7 @@ Bəhruz gölü çəkdi, sonra çapar Məcidi axtarmağa getdi, ona heç yerdə r
 
 Bəhruz da gülməyə başladı. Şirin xanım gözünü döyə-döyə, sadəlövhcəsinə baxa-baxa qaldı.
 
-Bəhruz dalbadal neçə gün şəhərə şəhərə çıxsa, çapar Məcidi axtarsa da, heç yerdə onu tapa bilmədi. Tiflisə getməyinə bir neçə gün qalmış, Araz qırağını gəzərkən, sahilə bir atlının gəldiyini görüb, ayaq saxladı. Atlı eyni ilə Məcidə oxşayırdı. Onun kimi uzun, dik biğları, uzunsov, ciddi üzü, sərt qaşları, böyründən sallanan qılıncı, vəznəli çuxası, ədalı görkəmi vardı. Bəhruz səhv etməmişdi. Qabağına gedib:
+Bəhruz dalbadal neçə gün şəhərə şəhərə çıxsa, çapar Məcidi axtarsa da, heç yerdə onu tapa bilmədi. Tiflisə getməyinə bir neçə gün qalmış, Araz qırağını gəzərkən, sahilə bir atlının gəldiyini görüb, ayaq saxladı. Atlı eyni ilə Məcidə oxşayırdı. Onun kimi uzun, dik bığları, uzunsov, ciddi üzü, sərt qaşları, böyründən sallanan qılıncı, vəznəli çuxası, ədalı görkəmi vardı. Bəhruz səhv etməmişdi. Qabağına gedib:
 
 – Salam, Məcid dayı! – deyə atın sağ tərəfində dayandı.
 

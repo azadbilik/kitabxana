@@ -52,6 +52,6 @@ Tolstoya görə Çexov həyatda gördüyünü alırdı və aldıqda da o qədər
 
 “Başlıca olaraq o səmimi idi, bu yazıçı üçün böyük bir ləyaqətdir. Səmimiliyi sayəsində də Çexov, yeni bir dünya üçün tamamilə yeni bir yazı şəkli yaratdı. Bu yazı şəklinə mən heç yerdə rast gəlməmişəm”.
 
-Qorki xatirələrində Tolstoyun Çexova olan münasibətini belə təsvir edir: “Tolstoy Çexovu ata kimi sevir. Bu sevgidə yaradıçı iftixarı duyulur. Çexovu Lev Nikolayeviç sevirdi və həmişə ona baxarkən nəfis baxışı ilə sanki onun üzünü oxşayırdı”. 1902-ci ildə Qorki fəxri akademik seçilmişdi. Bu seçki “yüksək dairələrdə” həyəcana səbəb oldu. Məsələ Ikinci Nikolaya “ərz” olundu. Təbiidir ki, Qorkinin akademiyadan çıxarılması məsələsi meydana atıldı. Akademiklər məsələni köləcəsinə sükutla qarşıladılar. Yalnız ədib Korolenko ilə Çexov bu hərəkətə qarşı etiraz edərək akademiklikdən istefa verdilər.
+Qorki xatirələrində Tolstoyun Çexova olan münasibətini belə təsvir edir: “Tolstoy Çexovu ata kimi sevir. Bu sevgidə yaradıcı iftixarı duyulur. Çexovu Lev Nikolayeviç sevirdi və həmişə ona baxarkən nəfis baxışı ilə sanki onun üzünü oxşayırdı”. 1902-ci ildə Qorki fəxri akademik seçilmişdi. Bu seçki “yüksək dairələrdə” həyəcana səbəb oldu. Məsələ Ikinci Nikolaya “ərz” olundu. Təbiidir ki, Qorkinin akademiyadan çıxarılması məsələsi meydana atıldı. Akademiklər məsələni köləcəsinə sükutla qarşıladılar. Yalnız ədib Korolenko ilə Çexov bu hərəkətə qarşı etiraz edərək akademiklikdən istefa verdilər.
 
 1935

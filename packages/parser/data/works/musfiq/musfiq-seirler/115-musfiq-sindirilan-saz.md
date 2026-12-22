@@ -77,7 +77,7 @@ Can kimi sevməli, görməli qızlar,
 Gözləri binadan sürməli qızlar,
 Gənclər ki, ruhları dağlar qarından,
 Hissləri günəşin işıqlarından,
-Həsrətli gundüzlər, sonsuz xülyalar.
+Həsrətli gündüzlər, sonsuz xülyalar.
 İşıqlı gecələr, dadlı röyalar,
 Göylərə sığmayan parlaq diləklər,
 Ulduzdan ulduza uçan mələklər,
@@ -155,7 +155,7 @@ Sinəsində məhəbbətin dağları,
 Yazıq Kərəm alış deyə, yan deyə,
 Od içindən əl uzatdı Əsliyə.
 Qərib irdi Şahsənəmə, şad oldu,
-Yerlər, göylər dad ustündən, dad oldu!
+Yerlər, göylər dad üstündən, dad oldu!
     -II**
 Payızdır, bağçalar xəzələ dönmüş,
 Təbiət bir solğun gözələ dönmüş.
@@ -216,7 +216,7 @@ Sayır ağladıqca, yaxıcı səslə,
 Məclis də dinləyir onu həvəslə.
 – Başımız getdi ki, ağzı yumulmuş…
 Hardan gəlib çıxdı bu qara bayquş?
-Çana doyduracaq bizi axırda.
+Cana doyduracaq bizi axırda.
 Altdan-altdan bizə hələ baxır da,
 Sanki marıtlayıb oğru bir pişik.
 Biz toya gəlmişik? Yasa gəlmişik?
@@ -260,7 +260,7 @@ Aşıq, boş durmağın vaxtı deyildir.
 O şənlikdə, bu şənlikdə
 Şirin-şirin dil mənimdir!
 Ötmə, bayquş, çəmənlikdə
-Mən bulbüləm, gül mənimdir!
+Mən bülbüləm, gül mənimdir!
 Sənsiz könlüm ağlar mənim,
 Göz yaşlarım çağlar mənim,
 Fərhad olsam dağlar mənim,
@@ -378,7 +378,7 @@ Yada Bayram kişi qız verən deyil.
 Camaat yuxudan erkən ayılmış;
 Bəs bu xəbər nədir kəndə yayılmış?
 Deyirlər: "Bu gecə bir atlı dəstə
-Tökulmüş qəflətən Xələnçin üstə.
+Tökülmüş qəflətən Xələnçin üstə.
 Bir qız qaçırmışlar? Kimin qızını?
 "Aşığın mehriban adaxlısını,
 Sərini, Sərini…" Nə yaman xəbər!
@@ -517,7 +517,7 @@ Sərinin Dadaşdan xəbəri yoxdur,
 O ürəyidaşdan xəbəri yoxdur.
 Bir dustaq nə bilir çöldə nələr var?
 İndi əlçim-əlçim təpələyən qar
-Burümüş Dadaşı bir kəfən kimi.
+Bürümüş Dadaşı bir kəfən kimi.
 Dumanım Quşçuya yetişən kimi
 Aydınla bir qədər edib məsləhət,
 Sərini yanına gətirdi xəlvət.
@@ -568,11 +568,11 @@ Aşığım ölmədi, diri qayıtdı.
 Döşünə düşmədi mollanın bu iş,
 Dedi: "Zalım oğlu yamanca şeymiş!"
 Dedi: "Nə eybi var, gedər sürgünə,
-Bir ölumdən daha betər sürgünə.
+Bir ölümdən daha betər sürgünə.
 Nə qədər soyuqdur darısqal qəbir,
 O qədər soyuqdur o geniş Sibir".
 "Duman, doğrudan da cəsarətin var.
-Quvvətin, qudrətin, məharətin var.
+Quvvətin, qüdrətin, məharətin var.
 Bil ki, şəriətlə qız Dadaşındı;
 Neyləyim, sənin də can yoldaşındı.
 Sizə kəbin kəsmək doğru deyildir,
@@ -706,7 +706,7 @@ Qonmuşdur bülbülün yerinə bayquş.
 Bu gün ümidlərin söndüyü gündür,
 Şərbətin ağıya döndüyü gündür.
 Kamanlar ürəkdir, ürəklər kaman,
-Ölum hökmürandır, zulüm qəhrəman.
+Ölum hökmürandır, zülüm qəhrəman.
 Bu gündən zəncirlər döyülmüş mətin,
 Sağlığın əsli yox, əminlik çətin.
 Cəhlin əllərində qılınc görürsən,
@@ -988,7 +988,7 @@ Qırılan sazların, kamanların var!
 O gündən bir mahal qaldı aşıqsız,
 Könüllər işıqsız, gözlər işıqsız.
 Xələncdə kədərli bir hərəkətlə
-O gündən məscidə üz qoydu kutlə.
+O gündən məscidə üz qoydu kütlə.
 O gundən Nəcəfin könlü açıldı,
 Gözlərdən od kimi yaşlar saçıldı.
 Nəcəfin məclisi boşaldı, doldu;
@@ -1031,7 +1031,7 @@ Saya keçmişini söyüb, danladın.
 Sonra onlar sənə gör nələr etdi;
 Sevgilin də getdi, sazın da getdi.
 İndi qabaqdadır yeni döyüşlər,
-Çağırır sazını, səni doyüşlər!
+Çağırır sazını, səni döyüşlər!
 Yenə haraylayır təbiət səni,
 Həyat, mübarizə, məişət səni.
 Sazını qaytardı işçilər sana,

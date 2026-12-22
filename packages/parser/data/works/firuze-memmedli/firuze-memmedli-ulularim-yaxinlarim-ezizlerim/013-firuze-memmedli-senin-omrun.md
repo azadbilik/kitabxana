@@ -27,7 +27,7 @@ Qapı-bacnızın gülüşü artıb.
 Sevda gəzmək dəmi çəkib yükünü,
 İşin, əməyinlə alqışlanırsan.
 Evdə ərköyünlük böyüklüyünü
-Xırdaca ogluna bağışlamısan.
+Xırdaca oğluna bağışlamısan.
 
 Axar-baxarlıdır ömrünün yolu,
 Tale qapılarda qoymayıb səni.

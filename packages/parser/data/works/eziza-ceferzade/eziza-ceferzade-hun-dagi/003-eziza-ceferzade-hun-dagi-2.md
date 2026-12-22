@@ -57,7 +57,7 @@ Amma indi... İndi bu kamanı işlətmək bir yana dursun, onu heç azacıq gər
 
 Əlilə «aparın» işarəsi verdi. Nəmərlər aparıldı. Xaqan sübh yeməyini tək yedi. Bir xırda şor çanağıçan qımız içdi. Vəssalam. Ayrı çağlar... Ayrı çağlar, ayrı çağlarda qaldı...
 
-Xaqan yerindən qalxdı, Ala seyvana çıxdı. Ağ banlı alaçıqlar onun saray seyvanını əhatə etmişdi. Yaz yurdundaydılar. Hər il yaz macalı bu yerlərə köçürdülər. Arxası dağlara dayanmış yaz yurdunun qənşəri gömgöy düzənlik idi. Göz işlədikçə uzanan, sonu üfüqlərdə bitən bir yaşıl xalıdı bu düzənlik. Arabir yaşıl əriş üstündə al lalə butalar, sapsarı çöl çiçəkləri, Köktanrının səltənəti kimi mavi kasnılar göz oxşayırdı.
+Xaqan yerindən qalxdı, Ala seyvana çıxdı. Ağ banlı alaçıqlar onun saray seyvanını əhatə etmişdi. Yaz yurdundaydılar. Hər il yaz macalı bu yerlərə köçürdülər. Arxası dağlara dayanmış yaz yurdunun qənşəri gömgöy düzənlik idi. Göz işlədikcə uzanan, sonu üfüqlərdə bitən bir yaşıl xalıdı bu düzənlik. Arabir yaşıl əriş üstündə al lalə butalar, sapsarı çöl çiçəkləri, Köktanrının səltənəti kimi mavi kasnılar göz oxşayırdı.
 
 Ətraf cıdıra — qızqovduya hazırlaşan cavanlarla dolu idi. Köhlən atlar kişnəşirdi. Çakıl-çakıl, çak-çakıl səsləri çıxaran at ayaqlarının səsi dəstələrə daha yeni çıdırçıların gəlib qoşulmaqda olduğunu bildirirdi.
 

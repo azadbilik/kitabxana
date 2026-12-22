@@ -1010,7 +1010,7 @@ Ay görüklüm? – deyə sorur.
 Yağı gəlmiş!
 Qanturah gözün açdı
 Görüklüsün at üstündə
-Silahlanmış, əldə sünğü
+Silahlanmış, əldə süngü
 Hazır gördü.
 Yeri öpdü: – Hey “amənna və səddəqna”!
 

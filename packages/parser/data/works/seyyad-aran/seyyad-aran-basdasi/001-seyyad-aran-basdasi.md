@@ -903,7 +903,7 @@ Belə qərara gəldilər ki, gedib yığışsınlar çadır şəhərciyinə, yer
 – Balasının başdaşını hamara necə atıb getsin, ya-ziq. Sən qoyub gedərsən?
 – Bu qan yerdə qalmaz, neynək.
 “Qaz-51” tərpəndi. Qürbət bu dəfə təkcə valideynlərinə yox, o biri kəndçilərinə də baxıb gülümsəyir-di.
-“Gedin, gedin. Mən indi kimə lazımam ki. Ca-maat bir yana, dogma atam-anam da məndən bezib deyəsən. Hamıya yer tapıldı, məndən başqa. Mən indi bir daş parçasıyam. Adım da pis səslənir: başdaşı.”
+“Gedin, gedin. Mən indi kimə lazımam ki. Ca-maat bir yana, doğma atam-anam da məndən bezib deyəsən. Hamıya yer tapıldı, məndən başqa. Mən indi bir daş parçasıyam. Adım da pis səslənir: başdaşı.”
 
 İmişlidəki çadır evləri nisbətən babat idi. Yaşa-maq üçün yox, sığınacaq kimi müvəqqəti daldalan-maq olardı. Yaxınlıqda, yerlilərin diliylə desək, meşə vardı, daha doğrusu, böyük ağaclıq idi. Əsl meşələr o dağlarda qaldı. Ucu-bucağı görünməyən, içinə bir ordu girsə, elə oradaca batıb qalacaq meşələr. Nə etməli? Birtəhər ötüşmək olardı. Meşəyə qırılıb tökülən ağaclardan yandırıb bu qışdan çıxmaq da mümkün idi. Bunlar hələlik ağla gələn ilk planlar idi. İndi əsas məsələ sər-sahman olmaq, Qürbətin başdaşını gətirmək idi.
 

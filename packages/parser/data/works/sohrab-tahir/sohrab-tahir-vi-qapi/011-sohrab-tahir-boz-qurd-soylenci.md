@@ -177,7 +177,7 @@ Damarında ikicə qan boğuşur.
 Al, atanın paltarını geyginən,
 Son qoy daha bu 10 illik sürgünə,
 Daha çıx sən el içinə, ağ günə,
-Damarında ikiçə qan boğuşur.
+Damarında ikicə qan boğuşur.
 
 ***
 
@@ -273,7 +273,7 @@ Hər savaşla bir ölüm var, batım var.
 
 Qaça-qaça o Boz qurdu çağırdı,
 Səs eşidib qurd gücləndi, bağırdı,
-Üç ağızdan qopdu qorxunç bağırtı,
+Üç ağızdan qopdu qorxunc bağırtı,
 Hər savaşda bir ölüm var, batım var,
 
 Qaplan deyən çox yemişdi, tox idi,
@@ -293,7 +293,7 @@ Qurd olsa da o qaplandan qıvraqdı,
 Yiyə ona o yiyəyə dayaqdı,
 Arxalı qurd qaplanı da dağıdar.
 
-Yiyə baxır qorxunç qurda bayaqdan,
+Yiyə baxır qorxunc qurda bayaqdan,
 Qurdun ağzı, başı-döşü qızıl qan,
 Dönüb onlar qayıdırdı bir azdan,
 Arxalı qurd qaplanı da dağıdar.

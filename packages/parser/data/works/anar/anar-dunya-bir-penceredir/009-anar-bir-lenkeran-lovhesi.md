@@ -55,7 +55,7 @@ Saat 18.20 dəqiqədir. Qarışıq səslər məni fikirdən ayırır:
 
 – «Şeş-beş?» Bu da «şeş-beş».
 
-Balığın bol yerinə qədər dörd saat yol getməliyik. Bu saatlar balıqçıların istirahət saatlarıdır. Onların qız-qın iş günü, daha doğrusu, iş gecəsi gəmi gəlib mənzilə catan vaxt başlayacaq. Ona qədər isə...
+Balığın bol yerinə qədər dörd saat yol getməliyik. Bu saatlar balıqçıların istirahət saatlarıdır. Onların qız-qın iş günü, daha doğrusu, iş gecəsi gəmi gəlib mənzilə çatan vaxt başlayacaq. Ona qədər isə...
 
 – Bir «cüt sə» istəyirəm.
 

@@ -19,7 +19,7 @@ Kremlin əmri və hüdudsuz maddi yardımı ilə (Kominternin-Kominformun uşağ
 
 Bu konfransdan sonra hür (azad) məmləkətlərdə "sülh tərəfdarları" milli təşkilatları qurulmuş və yuxarıda adı çəkilən mənfur "Dünya Sülh Şurası" meydana gətirilmişdir.
 
-"Dünya Sülh Şurası" Kremlin tükənməz yardımı və rəhbərliyi altında qaynar bir fəaliyyətdə olmuş, "millətlərarası gərginliyi yumşaltmaq" uğrunda çox çalışmışdır. Türlü məmləkətlərdə mitinqlər, toplantılar, görüşmələr tərtib edilmişdir. "Sülhçülər" xalqların ən geniş təbəqələrinə, müxtəlif dini, siyasi və sosial gorüşləri olan ən müxtəlif təşkilatlara, hərəkatlara, cərəyanlara soxulmağa müvəffəq olmuşlar.
+"Dünya Sülh Şurası" Kremlin tükənməz yardımı və rəhbərliyi altında qaynar bir fəaliyyətdə olmuş, "millətlərarası gərginliyi yumşaltmaq" uğrunda çox çalışmışdır. Türlü məmləkətlərdə mitinqlər, toplantılar, görüşmələr tərtib edilmişdir. "Sülhçülər" xalqların ən geniş təbəqələrinə, müxtəlif dini, siyasi və sosial görüşləri olan ən müxtəlif təşkilatlara, hərəkatlara, cərəyanlara soxulmağa müvəffəq olmuşlar.
 
 Tükürpədici yalanlar nəticəsində hür məmləkətlərin bir çox təşkilatlarını da Vyanaya qədər sürükləmişlər.
 

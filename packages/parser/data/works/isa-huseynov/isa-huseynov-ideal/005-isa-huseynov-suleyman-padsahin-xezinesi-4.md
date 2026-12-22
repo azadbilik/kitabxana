@@ -11,7 +11,7 @@ order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8430&pno=5'
 status: DRAFT
 ---
-Qocalıqdan kiçilmiş sifətinin qırışları nə qədər qeyri-adi idisə, xirdaca cüssəsinə uyuşmayan uzun qolları, enli, güclü əlləri bir o qədər heyrətli idi. Manqalın on addımlığından, qaranlıqdan peyda olub kələkötür barmaqlarla Səmədin yaxasından yapışmağı ilə xançalı pencəyin altından çıxarıb bağın dərinliyinə firlatmağı bir oldu.
+Qocalıqdan kiçilmiş sifətinin qırışları nə qədər qeyri-adi idisə, xırdaca cüssəsinə uyuşmayan uzun qolları, enli, güclü əlləri bir o qədər heyrətli idi. Manqalın on addımlığından, qaranlıqdan peyda olub kələkötür barmaqlarla Səmədin yaxasından yapışmağı ilə xançalı pencəyin altından çıxarıb bağın dərinliyinə firlatmağı bir oldu.
 
 – Məqsədin nədi, nadürüst?!. Ağ Əmirnən Boz Əmir elm, həqiqət uğrunda qurban getdilər! Mədəd Əmirli də məhz həqiqət uğrunda getdi! Bu gün-sabah Sultan Əmirli də gedə bilər! Ən ağıllı, istəkli kənd partkomu saydığı “diapazonlu qadını” bir tərəfinə şpik²⁹ qoyublar, öz əmiuşağınız Əziz Mayılovu da o biri tərəfinə! Dilindən nə çıxar Sultan bədbəxtimizin elə günü çatdırılır Mirqəzəbə! Bəs necə?! “Dovşanı arabaynan tutan Şura hökuməti” deyiblər buna! Kimin ümidinə qalacaq Kainat Elmi, ey Elmdən, dünyadan xəbərsiz cahil!.. Bilirsənmi kimsən sən?! Düş qabağıma! Seyidin qapısında, o xəlvətdə sözümü eşit, sonra hansı cəhənnəmə rədd olursan ol, bir də belə divanə sifətində görünmə buralarda!.. Nə baxırsan üzümə, a heyvərə?! Sənin tanıdığın Xızr Abı deyiləm mən, AdıPünhan Əlifbeyəm! AdıPünhan Ələsgərnən Dəli Alıynan³⁰ oturub-durardım, indi gəlib Əmirli yurduna qısılmışam, uşağ-muşağa elm öyrədə-öyrədə sənin təhsildən qayıtmağını gözləyirdim. Çünki məhz səndən ötrü dustağam mən o Əmirli mülkündə!
 

@@ -87,4 +87,4 @@ Amma fikrində yanıldığını zaman keçdikcə anlayırdı. Çünki Elməddin 
 
 Onun taleyinin qaranlıq üfüqlərindən boylanan günəş, — az isidən günəş olsa da, — yenicə doğmuşdu. Çox çəkmədi, əsl səadətin nə demək olduğunu anlamağa imkan olmadan, o günəş yenə qara buludlar arasında qeyb oldu. Yenə qaranlıq, qeyri-müəyyənlik.
 
-«Bəs mənim axırım nə olacaq? — indi bu sual onu çox duşündürürdü.
+«Bəs mənim axırım nə olacaq? — indi bu sual onu çox düşündürürdü.

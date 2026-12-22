@@ -54,7 +54,7 @@ Bir ümid, bir həsrət yandı hər gözdə.
 Ah, o üfüqdəki qaraltı nədir,
 Görəsən adadır, yoxsa balina?!
 Elə bil çağırır, bizə əl edir
-Bu qərib geminin yanır halına.
+Bu qərib gəminin yanır halına.
 
 Böyüdü, böyüdü o tutqun ləkə,
 Sinəsi meşəli uca dağ oldu.

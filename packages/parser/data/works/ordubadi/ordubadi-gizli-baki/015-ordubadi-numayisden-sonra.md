@@ -276,7 +276,7 @@ Kiselyov sonra nazirə başqa teleqramları da oxudu:
 
 «4 iyul. Ağşəhər dayanmış. Tətillər artır. Maaşın artırılması tələb edilir. Yarım aylıq maaşın qabaqca verilməsi. Razılaşma baş tutmur. Mədən fəhlələri də dəmiryol deposu fəhlələrinə qoşulurlar. Dəmir yolunda iş dayandırılmış. Qatarlar hərəkət etmir. Qoşun çağırılmışdır. Qoşun azdır. Böyük nizamsızlıq gözlənir».
 
-«7 iyul. Mexaniki emalatxanalar, çövhər zavodları, konka parkı, tərsanələr, fabriklər, neft mədənləri dayandırılmış. Su təmizləyən və elektrik stansiyasının dayandırılması gözlənilir. Şəhərdən kənar hər gün yığıncaqlar. Kontorların dayandırılması təşəbbüsü. Qəti təlimat gözləyirəm».
+«7 iyul. Mexaniki emalatxanalar, cövhər zavodları, konka parkı, tərsanələr, fabriklər, neft mədənləri dayandırılmış. Su təmizləyən və elektrik stansiyasının dayandırılması gözlənilir. Şəhərdən kənar hər gün yığıncaqlar. Kontorların dayandırılması təşəbbüsü. Qəti təlimat gözləyirəm».
 
 – Cənab nazir! Bu cür teleqramlar həddindən artıqdır. Hərgah nazir cənabları bununla maraqlanırsa, bunların hamısını nəzərdən keçirmək və sizə məlumat vermək üçün katibinizə təqdim edə bilərəm.
 

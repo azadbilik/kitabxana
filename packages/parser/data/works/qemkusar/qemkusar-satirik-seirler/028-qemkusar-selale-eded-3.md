@@ -26,7 +26,7 @@ Sən ki getdin, dəxi şır-şır kəsilir, mən biləsİ,
 Bir qədər səbr elə, bir ləhzə dayan, dur, getmə!
 
 Getmə, etsən də iradə, səni qoymaz tsa bək,
-Serf edİbdir sənə, həm jumalma çoxlu emək,
+Serf edİbdir sənə, həm jumalma çoxlu əmək,
 Sən ki getdin, ədəbiyyat bütün öldu demək,
 Bu günahi eləmə, vaxtı yubandır, getmə!
 
@@ -35,7 +35,7 @@ Ağzına hər nə gəlir, yazsm, itirsİn kələfi,
 Çap ele birbəbir eşari-qüruni-sələfi,
 Sənə dikmiş hamı gözlər, nigarandır, getmə!
 
-Günde yaz, həftədə neşr et, ədəbiyyati-etiq,
+Günde yaz, həftədə nəşr et, ədəbiyyati-etiq,
 Fikri-mövhum ile qıl kəndini heyrətdə qəriq,
 Sənə, Həqqile Müzeffər olacaq yari-rəfiq,
 Tök ətəkdən bu daşı, gör nə zamandır, getmə!
@@ -52,7 +52,7 @@ Qal bize sadə ibretləri andır, getmə
 
 Bu sözü məndən eşit, sanma zərafet edirəm,
 Sone məftunəm, o məcmueni sənsiz nedİrəm?
-Yazığm bizlərə gəlsin, demə, hokmən gedirəm,
+Yazığm bizlərə gəlsin, demə, hökmən gedirəm,
 Getmə, Xürrəm, mən ölüm, az məni yandır, getmə!
 
 - "Molla Nəsrəddin”, 5 fevral 1914. N 4

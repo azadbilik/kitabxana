@@ -281,7 +281,7 @@ Kainatın mülayimləşməyi Külbəstini ovundurdu və keyi açıldı:
 
 – Yalan deyib.
 
-Kainatın qıza yazığı gəldi: «Aşkar üzüqaralığı danıb, yalan uydurub inandırmaq istəyirsən. Onu sən yox, handa firıldaqçı lotular bacararlar».
+Kainatın qıza yazığı gəldi: «Aşkar üzüqaralığı danıb, yalan uydurub inandırmaq istəyirsən. Onu sən yox, handa fırıldaqçı lotular bacararlar».
 
 – Üzağlığı qız üçün, valideynləri və yaxın adamları üçün baş ucalığıdır.
 

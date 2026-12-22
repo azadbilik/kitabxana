@@ -18,7 +18,7 @@ Yenə şükür,
 yenə minnət özümə.
 Qəlbim məni tək buraxmaz-deyirəm.
 
-Divar-divar gözlərimdə agaran
+Divar-divar gözlərimdə ağaran
 Tənha otaq sanki məndən qaçırdı.
 Sükut-sükut qulağıma çığıran
 Xəyallarım tavan boyu uçurdu.

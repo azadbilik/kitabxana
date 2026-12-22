@@ -35,7 +35,7 @@ Trubkanı götürüb, Sofi İranpərəsti yanına çağırtdırmamışdı ki, Ha
 
 – Mister Harold, bizi şərəfyab buyurmusunuz! Bu gəlişlə başımızı uca etdiniz. Buyurun, buyurun içəri!
 
-Mister Harold ticarət məsələləri haqqında Hikmət İsfahaniyə sevindirici xəbərlər gətirmişdi. Amerikadan onun adresinə maşınlar, qənd və sənaye malları göndərildiyini, yun və meyvə qurusunun qıyməti haqqında təkliflərinin qəbul edildiyini söylədi.
+Mister Harold ticarət məsələləri haqqında Hikmət İsfahaniyə sevindirici xəbərlər gətirmişdi. Amerikadan onun adresinə maşınlar, qənd və sənaye malları göndərildiyini, yun və meyvə qurusunun qiyməti haqqında təkliflərinin qəbul edildiyini söylədi.
 
 – Amerika alış-verişdə səxavətlidir. Xüsusilə geridə qalmış və köməyə ehtiyacı olan sizin vətəniniz kimi məmləkətlərlə o, alicənab rəftar etmək fikrindədir...
 
@@ -53,7 +53,7 @@ Mister Harold güldü:
 
 – Bəli, görmüşəm.
 
-– Siz də yazın. Siz də hay salın, dünyanı köməyə çağırın. Bolşeviklərin balaca bir dövləti məhv etmək istədiyini car çəkin. Elə edin ki, bizim də əlimizdə sizə kömək etməyə bir bəhanə olsun. Bu barədə meclis də gərək fikrini desin...
+– Siz də yazın. Siz də hay salın, dünyanı köməyə çağırın. Bolşeviklərin balaca bir dövləti məhv etmək istədiyini car çəkin. Elə edin ki, bizim də əlimizdə sizə kömək etməyə bir bəhanə olsun. Bu barədə məclis də gərək fikrini desin...
 
 Mister Haroldun fikrini bir sözdən anlamağa adət etmiş Hikmət İsfahani:
 

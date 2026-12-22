@@ -52,7 +52,7 @@ Birdən-birə təşvişə düşmüş Səfalı müəllim, ürəyinin döyüntüs�
 
 – Səfalı! Oy, skolko let, skolko zim!.. Gördüz, mən Sizi nə tez tanıdım, Səfalı?!
 
-– Əvvəlcə mən Sizi tanıdım. – Səfalı müəllim gülümsədi və gözucu pişiyə baxdı. – Sizinkidi? Nə yaxşı pişikdi. – Səfalı müəllim əlini uzadıb, pişiyin başını sığallamaq istədi: – Vaska, xoroşiy moy Vaska! – deyə o, az qala nalə çəkdi. Ancaq pişik büzüşüb, yumrulanıb, dişlərini qıcırdadıb, Səfalı müəllimə bir üz göstərdi ki, Səfalı müəllim öz əməlinə peşman oldu. Üstəlik, bütün bu nanecib hərəkətlərindən sonra Vaska üz-gözünü turşudub, bir uzun-uzadı: – Myau! – da dedi. Yəni: rədd ol, mən səni yaxşı tanıyıram. Əgər sən pişik qədri bilən olsaydın, o vaxt məni o Zuğulba viranxanada Allahın umuduna atıb getməzdin.
+– Əvvəlcə mən Sizi tanıdım. – Səfalı müəllim gülümsədi və gözucu pişiyə baxdı. – Sizinkidi? Nə yaxşı pişikdi. – Səfalı müəllim əlini uzadıb, pişiyin başını sığallamaq istədi: – Vaska, xoroşiy moy Vaska! – deyə o, az qala nalə çəkdi. Ancaq pişik büzüşüb, yumrulanıb, dişlərini qıcırdadıb, Səfalı müəllimə bir üz göstərdi ki, Səfalı müəllim öz əməlinə peşman oldu. Üstəlik, bütün bu nanəcib hərəkətlərindən sonra Vaska üz-gözünü turşudub, bir uzun-uzadı: – Myau! – da dedi. Yəni: rədd ol, mən səni yaxşı tanıyıram. Əgər sən pişik qədri bilən olsaydın, o vaxt məni o Zuğulba viranxanada Allahın umuduna atıb getməzdin.
 
 – Vaska! Kak tebe ne stıdno! – Sima pişiyin əvəzinə xəcalət çəkə-çəkə acıqlı səslə dedi. Və tez də səsini yumşaldıb əlavə elədi: – Bir gör haçandan biz bir-birimizi görməmişik.
 

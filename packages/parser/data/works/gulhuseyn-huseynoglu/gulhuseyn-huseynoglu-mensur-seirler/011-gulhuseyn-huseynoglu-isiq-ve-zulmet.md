@@ -15,7 +15,7 @@ Sinif gözləyir. Sinif nigarandır. «Kimdən soruşacaq, kimdən?!»
 
 Qarşıda oturan iki qızdan biri kordur. Müəllim nə düşünür, nə düşünmür, sorğu-suala elə onlardan başlayır...
 
-Kor qız danışır... Üzündə xoş bir ifadə gəzir. Ağır, halal zəhmətinin bəhrəsini görənlərin üzündə gəzən kimi. Səsi, çingiltili səsi inam yaradır. Biliyinə, qüvvəsinə inam! İstər-istəməz yaradır.
+Kor qız danışır... Üzündə xoş bir ifadə gəzir. Ağır, halal zəhmətinin bəhrəsini görənlərin üzündə gəzən kimi. Səsi, cingiltili səsi inam yaradır. Biliyinə, qüvvəsinə inam! İstər-istəməz yaradır.
 
 Rəfiqəsi danışır... Əsim-əsim əsir. Əsim-əsim! Əlləri də, səsi də, varlığı da əsir. Əsdikcə də inamsızlıq oyadır. İstər-istəməz oyadır.
 

@@ -11,7 +11,7 @@ order: 406
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518278&pno=226'
 status: DRAFT
 ---
-Son zamanlar cayır kimi,
+Son zamanlar çayır kimi,
 yaman artır yaramaz,
 sayı sıxdı ürəyimi,
 saymaq ilə qurtarmaz.

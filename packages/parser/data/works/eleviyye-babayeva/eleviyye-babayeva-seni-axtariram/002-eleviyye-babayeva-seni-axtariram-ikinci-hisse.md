@@ -1971,7 +1971,7 @@ Elxan tərləmiş dəstəyi dəsmalı ilə silib öskürdü.
 
 – Hə,—dedi,—deməli, qəzet haqqında danışanda xoşunuza gəlmir. Mənim də, işdən başı çıxmayan qəzetçilər tikinti işlərinə qarışanda xoşum gəlmir.
 
-Kişi danışdıqca gah kağız kimi ağarır, gah da çoşub qızarırdı. Sonra mənə böyük bir qərar layihəsi göstərdi. Soruşdu ki, «necədir?» Dedim: «Çox yaxşı.» Kişi yenə bozardı: «Mənə sizin komplementiniz lazım deyil. İstədim biləsiniz ki, biz də burda kefdə deyilik, iş başımızdan aşır. Əlimizi əlimizin üstünə qoyub oturmuruq.»
+Kişi danışdıqca gah kağız kimi ağarır, gah da coşub qızarırdı. Sonra mənə böyük bir qərar layihəsi göstərdi. Soruşdu ki, «necədir?» Dedim: «Çox yaxşı.» Kişi yenə bozardı: «Mənə sizin komplementiniz lazım deyil. İstədim biləsiniz ki, biz də burda kefdə deyilik, iş başımızdan aşır. Əlimizi əlimizin üstünə qoyub oturmuruq.»
 
 Ziya sözünü bitirdi. Elxanın dinmədiyini görüb çığırdı:
 
@@ -2085,7 +2085,7 @@ Görürsünüz təmkini? Hər şeyi öyrənmək arzusu və təmkin? Bu zor işdi
 
 Firəngiz dediyi vaxtda gəldi. Düz saat beşdə. Azad Şahdağlı ilə gəlmişdilər. Xoşbeşdən sonra Azad iri pəncərəsi prospektə açılan, səliqəli, rahat palatanı nəzərdən keçirib gümrah səslə ucadan dedi:
 
-– Arif Azəri, bura ki, xalis iş otağıdır. Oturub yaxşıça yazmaq olar. Bircə makinanız əskikdir. İcazə ver onu da göndərək.
+– Arif Azəri, bura ki, xalis iş otağıdır. Oturub yaxşıca yazmaq olar. Bircə makinanız əskikdir. İcazə ver onu da göndərək.
 
 Qoca boğazını tumarladı, udqundu:
 
@@ -2177,7 +2177,7 @@ Elxan güldü:
 
 Qısa kəsilmiş saçları alnında qaşlarına kimi uzandığından üzünün yarısını gizlədirdi. Nəcib burnunun, yanaqlarının üstünə xırdaca çillər səpələnmişdi. Danışarkən yanaqları tez-tez pörtdüyündən üzü uşaq kimi mə’sum görünürdü. Ağzı bir balaca iri, dodaqları qalın olsa da dişləri o qədər sərrast, gözqamaşdıracaq qədər parlaq və ağ idi ki, bu kiçik qüsur üzünü daha da gözəlləşdirirdi. Boyu uca deyildi. Lakin boynu uzun olduğundan ucaboy qadın tə’siri bağışlayırdı. Evdə çox zaman şalvarda gəzərdi. Şalvarın kəməri belindən xeyli aşağı biçildiyindən belinin yeniyetmə beli kimi incə olması nəzəri cəlb edirdi. Qız həmişə bu geyimdə olduğundan Azad onu ilk dəfə küçədə görəndə tanımadı.
 
-Bu belə olmuşdu: Dənizkənarı parkın girəcəyinə yaxın trolleybus duracağında qamətli, gözəl bir qadın durmuşdu. Əynindəki dəri palto mütənasib bədənini elə gözəl sıxırdı ki, yanından ötənlər laqeyd keçə bilmir, dönüb bir də baxırdılar. Başındakı tüklüçə papaq qulaqlarını və alnını gizlətsə də üzünün nəcib cizgiləri nəzəri çəlb edirdi. Bir neçə addım qalmış qadın çiyni üstündən Azada baxıb gülümsədi. Azad bir an özünü itirən kimi oldu. Gözlərini qıyıb diqqətlə baxdı, qaşları təəccüblə yuxarı dartıldı: « Firəngiz bu sənsən?»— deyə bildi. Gülüş qızın dodaqlarını daha da araladı, ağ, uzun dişləri bərq vurdu:
+Bu belə olmuşdu: Dənizkənarı parkın girəcəyinə yaxın trolleybus duracağında qamətli, gözəl bir qadın durmuşdu. Əynindəki dəri palto mütənasib bədənini elə gözəl sıxırdı ki, yanından ötənlər laqeyd keçə bilmir, dönüb bir də baxırdılar. Başındakı tüklüçə papaq qulaqlarını və alnını gizlətsə də üzünün nəcib cizgiləri nəzəri cəlb edirdi. Bir neçə addım qalmış qadın çiyni üstündən Azada baxıb gülümsədi. Azad bir an özünü itirən kimi oldu. Gözlərini qıyıb diqqətlə baxdı, qaşları təəccüblə yuxarı dartıldı: « Firəngiz bu sənsən?»— deyə bildi. Gülüş qızın dodaqlarını daha da araladı, ağ, uzun dişləri bərq vurdu:
 
 – Baxıram, təəccüblənirəm ki, görən Azad müəllim niyə salamlaşmaq istəmir?
 

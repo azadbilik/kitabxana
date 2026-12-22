@@ -65,7 +65,7 @@ Gənc müəllim sevincindən gözləri yaşarmış, boğulur kimi, bir söz dem�
 
 Müzakirələr davam edirdi...
 
-Gənc natiq məruzəçi deyildi, o ancaq müzakirə təriqilə danışmışdı. Fəqət məsələ ətrafında artıq bitməkdə olan müzakirə yenidən qızışdı. Əvvəlləri gənc natiq sözlərinə etina edilməyəcəyini, hətta adı belə çəkilməyəcəyini gözləyirkən, iş tam tərsinə çıxdı. Gənc natiqin adı və dedikləri bir müsahidə məhvəri kəsildi. Sonuncu natiqlər onun nitqinə toxunur, bir çoxları, hətta maarif komissarlığı nümayəndəsi də nitqini tənqid edirdilər. Fəqət bu danışıqların hamısında bir cəhət var idi.
+Gənc natiq məruzəçi deyildi, o ancaq müzakirə təriqilə danışmışdı. Fəqət məsələ ətrafında artıq bitməkdə olan müzakirə yenidən qızışdı. Əvvəlləri gənc natiq sözlərinə etina edilməyəcəyini, hətta adı belə çəkilməyəcəyini gözləyirkən, iş tam tərsinə çıxdı. Gənc natiqin adı və dedikləri bir müşahidə məhvəri kəsildi. Sonuncu natiqlər onun nitqinə toxunur, bir çoxları, hətta maarif komissarlığı nümayəndəsi də nitqini tənqid edirdilər. Fəqət bu danışıqların hamısında bir cəhət var idi.
 
 Gənc natiqə müxalif olanlar belə onu böyük bir qüvvət kimi tələqqi edir, sözlərində ona qarşı müəyyən bir hörmət ifadə edirdilər. Yalnız bürünc düyməli müəllimin sözləri bir qədər sərt idi. “Bunlar hamısı çocuqluğun, təcrübəsizliyin nəticələridir, bizdə ən böyük nöqsan – hər kəsin bildiyindən artıq danışmasıdır... ”, deyə bu kimi sözlərlə gənc natiqi tənqid edirdi. O, dünənki bu çocuqluqla bu qədər hesablaşmanın lazım olduğunu qəbul eləmirdi. Halbuki məktəbdə həmin çocuğu ikinci sözdə susdurmaq olurdu.
 

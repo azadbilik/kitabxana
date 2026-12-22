@@ -111,11 +111,11 @@ Dərdi kimə söyləyək?
 
 Qırmızı «Jiquli» tozanaq qaldıra-qaldıra gəlib darvazanın qabağında dayandı və Ağabacı ürəyində: «– Vallah, – dedi, – adam hesab eləmirlər bizi bunlar! Bizi də it bilirlər! Tramvay altda qalasuz sizi! Özdəridi it! Qayalıq itdəri kimi hoqqadan çıxırlar camaatın gözü qabağında, köpəkuşağı!», sonra Ağabacı birinci mərtəbədəki mətbəxə girib qapını da örtdü ki, Ağababanın yanında bu rüsvayçılığın şahidi olmasın.
 
-Kələntər müəllim maşından düşüb həyətə girəndə və tələsik şüşəbəndə qalxanda Ağababa əvvəlcə büna fikir vermədi, yəni, əvvəlcə Ağababanın ağlına bir şey gəlmədi və kişi ikiəlli kəndiri darta-darta vedrəni quyudan çıxartdı, amma o vaxt ki, şüşəbəndin bayır qapısının cəftəsi bağlandı və bu bağlanan cəftənin səsi gəlib Ağababaya çatdı, Ağababa əlində vedrə quyunun qabağında necə dayanmışdısa bir müddət eləçə dayandı, vedrənin içindəki suya baxdı və həmin avqust günü Ağababanın rəngi ağappaq ağardı, sonra vedrəni quyunun yanında quma qoyub baş barmağı ilə hələ lap cavan yaşlarından ağarmış bığını qaşıdı, sonra düz şüşəbəndin qabağına gəldi:
+Kələntər müəllim maşından düşüb həyətə girəndə və tələsik şüşəbəndə qalxanda Ağababa əvvəlcə buna fikir vermədi, yəni, əvvəlcə Ağababanın ağlına bir şey gəlmədi və kişi ikiəlli kəndiri darta-darta vedrəni quyudan çıxartdı, amma o vaxt ki, şüşəbəndin bayır qapısının cəftəsi bağlandı və bu bağlanan cəftənin səsi gəlib Ağababaya çatdı, Ağababa əlində vedrə quyunun qabağında necə dayanmışdısa bir müddət eləçə dayandı, vedrənin içindəki suya baxdı və həmin avqust günü Ağababanın rəngi ağappaq ağardı, sonra vedrəni quyunun yanında quma qoyub baş barmağı ilə hələ lap cavan yaşlarından ağarmış bığını qaşıdı, sonra düz şüşəbəndin qabağına gəldi:
 
 – Məllim! Ay məllim!
 
-Ağababanın səsini eşidən kimi, Ağabacının ürəyi düşdü: «– Öldürəcək! – dedi öz-özünə. – Qan salaçaq! Bu köpəkoğlunun bağırsaqlarını tökəcək yerə! Bədbəxt olaciyik! Ay Ağababa, vay!.. Ölüm ayaqlaruvun altında, Ağababa, batırma əlivü bu əclaf oğlunun qanına, Ağababa!..», sonra Ağabacı istədi həyətə qaçsın, Ağababanın əl-ayağından yapışsın, haray salsın, həşir qoparsın, qonşuları köməyə çağırsın ki, Ağababa Kələntər müəllimin zibilinə düşməsin, amma Ağabacı mətbəxdən çıxa bilmədi, çünki belə bir məqamda, rüsvayçılığın bu çağında, Ağabacı ölərdi, amma heç cürə Ağababanın gözünə görünə bilməzdi.
+Ağababanın səsini eşidən kimi, Ağabacının ürəyi düşdü: «– Öldürəcək! – dedi öz-özünə. – Qan salacaq! Bu köpəkoğlunun bağırsaqlarını tökəcək yerə! Bədbəxt olaciyik! Ay Ağababa, vay!.. Ölüm ayaqlaruvun altında, Ağababa, batırma əlivü bu əclaf oğlunun qanına, Ağababa!..», sonra Ağabacı istədi həyətə qaçsın, Ağababanın əl-ayağından yapışsın, haray salsın, həşir qoparsın, qonşuları köməyə çağırsın ki, Ağababa Kələntər müəllimin zibilinə düşməsin, amma Ağabacı mətbəxdən çıxa bilmədi, çünki belə bir məqamda, rüsvayçılığın bu çağında, Ağabacı ölərdi, amma heç cürə Ağababanın gözünə görünə bilməzdi.
 
 – Alə, məllim!
 
@@ -165,6 +165,6 @@ Ağababa özü öz soyuqqanlılığına təəccüb etdi.
 
 Mahnının səsi kəsildi.
 
-Və axşamüstü Bəşir müəllim hər əlində içi dolu bir həsir zənbil şəhərdən qayıdanda Əminə xanım Bəşir müəllimə nə dedi, nə demədi, Bəşir müəllim gedib klubun qabağından bir taksi tütub gətirdi və Bəşir müəllim, Əminə xanım, Ofelya (Kələntər müəllim Adili şəhərdən gətirməmişdi) maşına doluşub «sağ ol»suz çıxıb getdilər.
+Və axşamüstü Bəşir müəllim hər əlində içi dolu bir həsir zənbil şəhərdən qayıdanda Əminə xanım Bəşir müəllimə nə dedi, nə demədi, Bəşir müəllim gedib klubun qabağından bir taksi tutub gətirdi və Bəşir müəllim, Əminə xanım, Ofelya (Kələntər müəllim Adili şəhərdən gətirməmişdi) maşına doluşub «sağ ol»suz çıxıb getdilər.
 
 Dolça bütün bu əhvalat zamanı damın yanında dayanıb səsini çıxartmadı, amma bir dəfə yavaşca hürdü və əsəbləri xarab olmuşdu, hirslənmişdi, nəydisə, Ağababaya elə gəldi ki, Dolça ona hürür.

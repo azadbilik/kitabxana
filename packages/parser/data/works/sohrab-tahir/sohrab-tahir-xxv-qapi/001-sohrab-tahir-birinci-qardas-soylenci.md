@@ -266,7 +266,7 @@ Eldəbirlə irəliyə atılır,
 Ata hər gün yarı candır qızıyçün.
 
 Yaraqlandı qılınc ilə iki ər,
-Qaçır çoxu, aşır, ucur çöl - çəpər,
+Qaçır çoxu, aşır, uçur çöl - çəpər,
 Sarsılırlar gələnləri görənlər,
 Ata hər gün yarı candır qızıyçün.
 

@@ -562,7 +562,7 @@ Sən işlədən dəyirmana.
 Ən mötəbər məclislərdən
 gələcəyik.
 
-Agır daşlar
+Ağır daşlar
 Yana-yana fırlanacaq,
 Bu yanğından od almağa,
 Alışmağa gələcəyik

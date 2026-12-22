@@ -77,7 +77,7 @@ Mən də təmiz və ziyafətə məxsus paltarlarımı geyinmişdim, bu halda Mə
 
 – Hələ günəşin başı yarımçıqdırl – dedi və tez qayıdıb evinə qaçdı, on dəqiqədən sonra ən qiymətli bir sancaq gətirib Ninanın döşünə taxdı.
 
-– Məşədi Kazım əmin səni cöldən tapmayıbdır, – dedi və güldü. İnqilabdan milyonlar qazanmış bu tacir dalımızca: – Gedin, işləriniz uğurlu olsun, – dedi və Ninaya müraciətlə: – Qızım, onu ağanın yadına salarsan hal – deyib bizi avtomobilin yanına qədər ötürdü.
+– Məşədi Kazım əmin səni çöldən tapmayıbdır, – dedi və güldü. İnqilabdan milyonlar qazanmış bu tacir dalımızca: – Gedin, işləriniz uğurlu olsun, – dedi və Ninaya müraciətlə: – Qızım, onu ağanın yadına salarsan hal – deyib bizi avtomobilin yanına qədər ötürdü.
 
 Biz konsulun ziyafət salonuna yox, öz xüsusi otaqlarına, ailəsi yaşayan mənzilə getdik. Ziyafət otaqlarında heç kəs yox idi, çünki çox tez idi. Konsul mənim əlimi sıxdığı zaman:
 
@@ -97,7 +97,7 @@ Konsul bu sözlərimdən sonra yenə də bir neçə kərə:
 
 – Afərin, afərin! – deyərək əlavə etdi. – Sizin bu xidmətinizi təqdir edirik. Xariciyyə nəzarətinə yazmışam, sizin üçün birinci dərəcəli nişan xahiş etmişəm. Siz Rusiyanın iftixar nişanına layiq bir şəxsiyyətsinizl İndiyə qədər biz dostlarımızın heç birisindən bu cürə xidmət görməmişik.
 
-– Cənab generalın böyük himayəsi bizim üçün yüz nişandan qıymətlidir. Bu qapıdan öz doğma evimə girən kimi girməyimin özü mənə böyük bir şərəfdir!
+– Cənab generalın böyük himayəsi bizim üçün yüz nişandan qiymətlidir. Bu qapıdan öz doğma evimə girən kimi girməyimin özü mənə böyük bir şərəfdir!
 
 – Təşəkkür edirəm! Hələlik siz gərək yenə də bizim qoşun təchizatı məsələlərimizi öz öhdənizə alasınız.
 

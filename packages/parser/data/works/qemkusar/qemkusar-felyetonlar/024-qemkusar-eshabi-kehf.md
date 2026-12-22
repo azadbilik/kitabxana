@@ -11,8 +11,8 @@ order: 24
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Fshabi-k%C9%99hf'
 status: DRAFT
 ---
-Bizim Naxçıvan şehərində hər vaxt ki, bir teziyə məelisi, yainki
-təkiyə və ya bir ehsan və qonaxlıq oldu ve şəherin ağbaş, göybaş və sanbaşlart cərgə ilə dallarında mütəkkə ve altlarında döşək yuxan tərəfdə əyləşdilər, danışmağa heç bir söz tapmasalar başlayacaqlar
+Bizim Naxçıvan şəhərində hər vaxt ki, bir təziyə məelisi, yainki
+təkiyə və ya bir ehsan və qonaxlıq oldu ve şəhərin ağbaş, göybaş və sanbaşlart cərgə ilə dallarında mütəkkə ve altlarında döşək yuxan tərəfdə əyləşdilər, danışmağa heç bir söz tapmasalar başlayacaqlar
 Əshabi-kəhf barəsində bəhs etməyi. Biri deyəcək ki, esi! Əshabikəhf
 həmİn Naxçıvanın iki ağaclığmda olan mağaradadır ki, hər il baharda arvad-uşaq, böyük-kiçik gedib oram ziyarət edib həm kef çekiriər və həmi hər kəsin nə muradı olursa hasil olur. O birisi deyecek ki, xeyr, əstəğfurullah elə, Əshabi-kəhf o mağaradan ibarətdir
 ki, gün çıxandan batana kİmi onun içindən işığını kəsməsin və həmin
@@ -33,7 +33,7 @@ Bu cür piriər və zİyarətgahlar, Allaha şükür, islam aləminin hər
 vardır. Və İldə yüz minləriə azarlılar, kor və şikəstlər oralara züvvar
 oiub, gedib sağalıb gəlirlər. Və daha yaxaları dinsiz-imansız rus həkimlerinin
 elindən qurtanr. Müsəlman camaatıntn dünya və axirətdə xoşbəxtliyi
-bir bu cür ocaqlann və imamzadaların bərəkətindəndir, bir Kerbəla və Xorasan ziyarətinin nezirindən və bir də məhərrəm və səfər aylannda şükuhlu ve cəlallı təziyedarhqdan. Çünki insan o şəxsə demok olar ki, onda temiz ürək və saf qəlb ve dürüst etiqad olsun.
+bir bu cür ocaqlann və imamzadaların bərəkətindəndir, bir Kerbəla və Xorasan ziyarətinin nezirindən və bir də məhərrəm və səfər aylannda şükuhlu ve cəlallı təziyedarhqdan. Çünki insan o şəxsə demok olar ki, onda təmiz ürək və saf qəlb ve dürüst etiqad olsun.
 Yoxsa, “ger nə bəşed etiqadət, cümle karət batil əst" Kişidə ki, iman və etiqad olmadı bir qəpiyə dəyməz. Çox adamlar heqiqətde ctiqad- SLzhqdan və imanı süstlükden dünya və axirətdə zəlil ve xar olurlar...
 Bu cür ziyarətgahlarda və müqəddəs rövzəlordə ildə minlərlə
 nıöcüzəler və xarüqüladələr olub, necə ki, korların gözleri açılıb və
@@ -58,7 +58,7 @@ scçməkdən ötrü bir neçə nəfərin gəlməyini eşitcək hökm yazıb rast
 və dərbəndlərə yapışdınbdır ki, hər kəs məcIİs intixabı barəsİndə
 bir kəlmə belə danışsa onun başı formandadır ve Tehran da
 həndə-məndə danışsa, Azərbaycanı büsbütün İrandan ayıracağam.
-Odur ki, yazıq əhalı cınqırlann belə çeks bilmirlar. Çünki çox şiddətli
+Odur ki, yazıq əhali cınqırlann belə çeks bilmirlar. Çünki çox şiddətli
 və bərk hökmdür və hökmün altmda da öz möhrünü basıbdır, hansımn
 ki, səci bu mezmundadır:
 

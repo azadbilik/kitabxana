@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Kitabsızlıq dərdi istər məktəb, mədrəsə şagirdlərimiz üçün, istər camaatımız üçün doğrudan da böyük dərddir.
 
-Məktəb şagirdlərimizin, məktəb xaricində, yəni evdə oxumaq üçün nafe kıtabları heç yoxdur desək, heç yalan olmaz. Çünki əgər ötədəbəridə bir-iki kitabça, filan adı çəkilirsə də, bu, onsuz da az olan kitabçaların bir qismi möhtəviyyat və məalının uşaqlar üçün yaramamazlığı cəhətindən, digər birisinin imla və inşasının başdan-ayağa fahiş qələtlər ilə dolu olmasından və bəzilərinin də qiyməti çox baha olduğundan işə getmir və getmələri də zatən heç lazım deyildir. Çünki hər bir kitabı uşağın əlinə vermək olmaz.
+Məktəb şagirdlərimizin, məktəb xaricində, yəni evdə oxumaq üçün nafe kitabları heç yoxdur desək, heç yalan olmaz. Çünki əgər ötədəbəridə bir-iki kitabça, filan adı çəkilirsə də, bu, onsuz da az olan kitabçaların bir qismi möhtəviyyat və məalının uşaqlar üçün yaramamazlığı cəhətindən, digər birisinin imla və inşasının başdan-ayağa fahiş qələtlər ilə dolu olmasından və bəzilərinin də qiyməti çox baha olduğundan işə getmir və getmələri də zatən heç lazım deyildir. Çünki hər bir kitabı uşağın əlinə vermək olmaz.
 
 Dərs kitablarına gəlincə, onların da yoxluğu əşəddi surətdə hiss olunmaqdadır.
 

@@ -27,7 +27,7 @@ Qışda isə külək, qar.
 Ancaq mən sarsılmıram!
 İlin heç bir çağında
 Mən başımı əymədim
-Bir kesin qabağında.
+Bir kəsin qabağında.
 Tanımadım dövlət, mal,
 Bilmədim nədir şöhrət,
 Heç kimin yanında mən

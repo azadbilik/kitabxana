@@ -59,7 +59,7 @@ Qoynuna uğurlu bir səhər gəlir...
 
 O səhər gəldi, o uğurlu səhərin işığı Cənubi Azərbaycanda həsrətdən solmuş sifətlərə, şah istibdadından xilas olub azad, müstəqil yaşamaq, ana dilində oxumaq, ana dilində yazmaq istəyinə, ehtirasına, ümidsiz ürəklərə bir hərarət gətirdi, lakin o səhərin ömrü uzun olmadı, o səhər günorta günəşinin şəfəqləri ilə yanmadı, ayrılıq yenə də xan Arazın axar sularının üstündən sərhəd saldı, qardaşı qardaşdan, bacını bacıdan ayırdı və artıq 1974-cü ildə Süleyman Rüstəmin lirik qəhrəmanı Təbriz gözəlinə müraciətlə deyirdi:
 
-O zaman ki, sevib səni konül verdim, ey gözəl,
+O zaman ki, sevib səni könül verdim, ey gözəl,
 
 Dedim olmaz bu dünyada daha dərdim, ey gözəl,
 
@@ -105,7 +105,7 @@ O vuruş davam edir – bəzən mənəvi bir vuruş kimi, bəzən silahlı bir d
 
 «Haqq, ədalət vuruşu» həmişə haqqın və ədalətin qələbəsilə qurtarır. Bu qələbə bəzən on il, bəzən yüz il tələb edir, minlərin, yüz minlərin, hətta milyonların qanı hesabına başa gəlir, lakin o «haqq, ədalət vuruşu»nun son nəticəsində dialektik bir qanunauyğunluq var.
 
-Xalqın oğullarının başını kəsmək, onları dar ağacından asmaq mümkündür, lakin bütün xalqın başını kəsmək, bütün xalqı dar agacından asmaq mümkün deyil!
+Xalqın oğullarının başını kəsmək, onları dar ağacından asmaq mümkündür, lakin bütün xalqın başını kəsmək, bütün xalqı dar ağacından asmaq mümkün deyil!
 
 Xalqın oğullarına ömürlük həbs cəzası kəsmək olar, onları ömürlərinin axırınacan məhbəslərdə saxlamaq olar, lakin xalqı əbədi məhbəsdə saxlamaq olmaz!
 

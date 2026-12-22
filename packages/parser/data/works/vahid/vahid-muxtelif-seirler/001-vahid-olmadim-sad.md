@@ -27,7 +27,7 @@ Dövr zülm etdi mənə peyvəstə, çərci-bihicab,
 Atəşi fərq içrə yandırdı məni, qıldı kabab.
 Etmədi ahü fəqanimdən fələk şiçictinab,
 Qalmayıb bir mu qədər ol zülmü qəmdən məndə tab
-Aglar oldu halıma, əhvalım hər kəs qıldı yad.
+Ağlar oldu halıma, əhvalım hər kəs qıldı yad.
 
 Dərdü qəmdir bəstəri-eşq içrə hər gün həmdəmim,
 Bir müalic tapmadım, ta eyləsin nəfi-qəmim,

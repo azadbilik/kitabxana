@@ -47,7 +47,7 @@ sən!
 qız şəfəqləri,
 Tanıyırlar hər yeri.
 Tapşır bərk-bərk;
-Axşamaçan qayıtsınlar,
+Axşamacan qayıtsınlar,
 Mən qalmayım tək.
 Qızılsaçlı,
 Alyanaqlı
@@ -301,7 +301,7 @@ Eldən, obadan.
 Bahar xatırladı
 Gecə sayrışan
 Min-min ulduzu.
-Bu vaxtaçan
+Bu vaxtacan
 Ona rast gəlməmişdi
 Balaca çobanın
 Üzündə gördüyü Sevinc,

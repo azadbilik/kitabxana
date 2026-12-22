@@ -805,7 +805,7 @@ Dərə boyu yol kiçik Karmo şəhərinə gəlib çatır, burada kəmimizin boş
 
 Səfər planımızda Marsel qeyd olunmamışdı, lakin onu görmək imkanı elə şirindir ki, bu məsələnin müzakirəsi heç bir dəqiqə də çəkmir.
 
-– Biz indi Oveyrondayıq... Ero departamenti bu yanda qalır... Kastrı, Bezyeni keçirik... Arl...—Kudryavtseva təçrübəli mütəxəssisin e’tinasızlıq kimi görünən arxayınlığı ilə əlini xəritə üstündə gəzdirir.
+– Biz indi Oveyrondayıq... Ero departamenti bu yanda qalır... Kastrı, Bezyeni keçirik... Arl...—Kudryavtseva təcrübəli mütəxəssisin e’tinasızlıq kimi görünən arxayınlığı ilə əlini xəritə üstündə gəzdirir.
 
 Biz onun yüksək ixtisasına qətiyyən şübhə etmirik, halbuki müəyyən nömrəli şoseyə keçərkən mən yol lövhələrində «Nim», «Ale» sözlərini oxuyuram; yaddaşım məni aldatmırsa bu yerlərdə biz hələ srağagün olmuşuq.
 

@@ -17,7 +17,7 @@ Hm!.. Bu nə oldu? Köhnə hamam, köhnə tas? Nə etməli? “...hər şeyin ta
 
 * * *
 
-Amma müsəlmanların dürlü-dürlü “dostları” vardır. Ha! Uzaq “dost”, yaxın “dost”, laübali “dost”... kefin istəyən “dost!”. Kutayisin sabiq qubernatoru Straoselski həzrətləri də, görünür ki, müsəlmanların “dostu” imiş! Qafqaza əlvida edib Rusiyaya gedəndən sonra cənab Staroselski “dostluq” vəzifəsini ifa etmə niyyətilə Peterburqda “ictimai və siyasi klub”da müsəlmanları tərif və tovsifə başlayıbdır. Deyibdir ki: “müsəlmanlar ermənilərin düşmənidir, özləri də vəhşidir, qanmazdırlar, hökumət də bunu bilir, onları sairlərin üstünə qısqırır”. Lakin bunun səbəbini cənab Staroselski bəyan etmək istəməyibdir, çünki o surətdə sözlərinin şayani etibar olduğuna xələl yetərdi. Nə lazım?..
+Amma müsəlmanların dürlü-dürlü “dostları” vardır. Ha! Uzaq “dost”, yaxın “dost”, laübali “dost”... kefin istəyən “dost!”. Kutayisin sabiq qubernatoru Straoselski həzrətləri də, görünür ki, müsəlmanların “dostu” imiş! Qafqaza əlvida edib Rusiyaya gedəndən sonra cənab Staroselski “dostluq” vəzifəsini ifa etmə niyyətilə Peterburqda “ictimai və siyasi klub”da müsəlmanları tərif və tovsifə başlayıbdır. Deyibdir ki: “müsəlmanlar ermənilərin düşmənidir, özləri də vəhşidir, qanmazdırlar, hökumət də bunu bilir, onları sairlərin üstünə qışqırır”. Lakin bunun səbəbini cənab Staroselski bəyan etmək istəməyibdir, çünki o surətdə sözlərinin şayani etibar olduğuna xələl yetərdi. Nə lazım?..
 
 Lakin buna “dostluq” deməzlər, əli dinc durmayıb salba (selbə) atmaq deyərlər. Amma, hər “dostumuz” bizə bir salba atsa, bizdə başgöz qalmaz...
 

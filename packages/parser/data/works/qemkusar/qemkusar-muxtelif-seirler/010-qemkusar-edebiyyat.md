@@ -15,13 +15,13 @@ status: DRAFT
 Bır hökumət tazə çıxmış, İsmi-Azərbaycan,
 Şəkli cümhuri, idarə üzvü yeksər bəylə xan.
 Heç görübsüzmü ki, olsun kəlləyə qurtdan çoban?
-Bir nefər xalis rəiyyət kabinedə yoxdur, inan,
+Bir nəfər xalis rəiyyət kabinedə yoxdur, inan,
 Əlaman bu müstəbİdlərden, ilahi, əlaman!
 
 Hər şehərda xandır, eyandır keçib iş başına,
 Hər cəhətdən üz görür öz qövmu, öz qardaşma.
 Get dolan kend-kəseyi, bax bir axan göz yaşına,
-Hər terəfdə kamirandır bəy, əkinçi bağrı qan,
+Hər tərəfdə kamirandır bəy, əkinçi bağrı qan,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
 Get Qazaxdan keç, Tovuzdan keç, Özünü ver Gencəyə,
@@ -63,12 +63,12 @@ Ayda on min doniuq alsın, müftə olsun kamiran,
 Boyle getse binəvalər büsbütün pamal olur,
 Bu fəlakətdən, yaqin, axırda İzmehlal olur,
 Kim bu bəylərdən səvay bu vəzidən xoşhal olur,
-Hər tərefden ərşə qalxıbdır bütün ahü feğan,
+Hər tərefden ərşə qalxıbdır bütün ahü fəğan,
 Əlaman bu müstəbidlərdən, İlahi, əlaman!
 
 Vardı min dinsİz-İmansız, hər biri milyon yeyib,
-Beş gün aqdəm lüt gezərkən indi xəz paltun geyib,
-Doğrudur həqqən, keçonlər mətlebin lubbün deyİb,
+Beş gün aqdəm lüt gəzərkən indi xəz paltun geyib,
+Doğrudur həqqən, keçonlər mətləbin lubbün deyİb,
 İndi bülbüllər yerində qarğalar tutmuş məkan,
 Əlaman bu müstəbıdlərdən, ilahi, əlaman!
 
@@ -92,7 +92,7 @@ Qalmayıbdır rencbərlərdə dəxi tabü təvan,
 
 İndi lazımdır ki, millət huşunu cəm eyləsin,
 Hər cür olsa haq damşsm, haq desin, haq söyləsin,
-Yoxsa bizlərdə təpər yoxsa, buna kim neylesin?
+Yoxsa bizlərdə təpər yoxsa, buna kim neyləsin?
 Qalmaz axırda bu cür bivaye millətdən nişan,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 

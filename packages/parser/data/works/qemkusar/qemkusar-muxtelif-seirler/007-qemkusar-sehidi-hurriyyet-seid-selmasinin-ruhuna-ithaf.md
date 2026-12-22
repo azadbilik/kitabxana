@@ -20,7 +20,7 @@ Səndə gördükcə bu nigahlərİ.
 Ah, ey nocavan, ki qəlbində
 Daima bəslədin həvayi-vətən.
 Vətən uğrunda, millet eşqində
-Laləgun oldu qanlarınla kefən.
+Laləgun oldu qanlarınla kəfən.
 
 Əsəfa, vermədi əcəl möhlət,
 Görməyə şadikam millətini.
@@ -45,6 +45,6 @@ Qayim oldu əsası məsləkinin.
 İştə min kərrə mərhəba olsun
 O mübarək-nihad fitrətinə.
 Cismü canım menim fəda olsun
-O müqeddəs türabi-türbətinə.
+O müqəddəs türabi-türbətinə.
 
 - "Yeni Füyuzat" jurnalı, 11 yanvar 1911, N 2

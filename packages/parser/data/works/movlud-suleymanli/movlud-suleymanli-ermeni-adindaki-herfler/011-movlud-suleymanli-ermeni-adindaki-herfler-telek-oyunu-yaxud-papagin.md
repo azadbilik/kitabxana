@@ -17,7 +17,7 @@ Ağ, uzun gərdənli, qaragözlü, qumral qoyundu, mələyə-mələyə bazarı d
 
 -Es inça, ay mart, es um oçxarne ?
 
-Ermənilər ondan-bundan soruşa-soruşa birbirilərinə qarışmışdılar. Azərbaycanlılar dinməzsöyləməz işlərindəydi, dinib danışan yoxdu. Yaşlı qadınlardan biri basını qaldırıb:
+Ermənilər ondan-bundan soruşa-soruşa birbirilərinə qarışmışdılar. Azərbaycanlılar dinməzsöyləməz işlərindəydi, dinib danışan yoxdu. Yaşlı qadınlardan biri başını qaldırıb:
 
 -Telək qoyunudu, - dedi, buynuzundakıağ
 

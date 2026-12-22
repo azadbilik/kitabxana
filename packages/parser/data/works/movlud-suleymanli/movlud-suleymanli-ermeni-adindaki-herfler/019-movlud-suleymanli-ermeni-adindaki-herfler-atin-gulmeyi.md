@@ -76,7 +76,7 @@ deyirdi. “Ana, vallah mən atın gülməyini gördüm...” Səhəri elə mək
 
 İndi Ulubabyana baxa-baxa qonağın atını
 
-xatirlayırdı... “vallah atın üzü gülürdü...” Özünün gülümsədiyindən xəbəri yox idi.
+xatırlayırdı... “vallah atın üzü gülürdü...” Özünün gülümsədiyindən xəbəri yox idi.
 
 -Necə demisən...?- Mkrtç Ulubabyan əlini qırma saqqallı adamın əlinin üstə qoydu. - Familyası türkcə olan ermənilər xristyan azərbaycanlılardı, yəni
 

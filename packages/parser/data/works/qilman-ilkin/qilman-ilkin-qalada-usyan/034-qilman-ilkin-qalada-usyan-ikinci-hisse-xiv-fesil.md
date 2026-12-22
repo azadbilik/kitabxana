@@ -162,7 +162,7 @@ Pristav və onun ətrafındakılar özlərini elə itirmişdilər ki, Taytsın a
 
 – Maymaqlar, niyə durmusunuz? Tez yaylığı ağzından çıxarın!
 
-Qorodovoylardan biri əyilib yaylığı Taytsın dişlərinin arasından çəkib çıxardı. Taytsın cəhəngləri köpüklənmişdi. Sonra köməkləşib, onu torbanın içindən çıxardılar. Huşunu itirmisdi. Tez yerə uzatdılar. Pristavın tapşırığı ilə qorodovoylardan biri xərək dalınca qaçdı. Bir azdan qazamatda hamı bir-birinə dəydi. Pristavın bağırtısı küçədə eşidilirdi.
+Qorodovoylardan biri əyilib yaylığı Taytsın dişlərinin arasından çəkib çıxardı. Taytsın cəhəngləri köpüklənmişdi. Sonra köməkləşib, onu torbanın içindən çıxardılar. Huşunu itirmişdi. Tez yerə uzatdılar. Pristavın tapşırığı ilə qorodovoylardan biri xərək dalınca qaçdı. Bir azdan qazamatda hamı bir-birinə dəydi. Pristavın bağırtısı küçədə eşidilirdi.
 
 -Axmaqlar! Maymaqlar, bundan ötrü sizi güllələmək də azdır... Dardan asmaq lazımdır, dardan! Qoy başqalarına da dərs olsun... Maymaqlar...
 

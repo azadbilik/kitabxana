@@ -522,7 +522,7 @@ Bir fikir çək əhvalına Vaqifin.
 Ol qaşı qibləyə üz sürtmək istər,
 Mədəd eylə iqbalına Vaqifin.
 
-Mənim yarım deyil ol Kə’bedən kəm,
+Mənim yarım deyil ol Kə’bədən kəm,
 Xali-həcəril-əsvəd, dəhanı zəm-zəm.
 Bir zaman ki, olsam onunla həmdəm,
 Xət çəkilər vəbalına Vaqifin.

@@ -236,7 +236,7 @@ Yerim burda cənnətdir.
 
 **Mərcan bəy**. Yaxşı, nə tövr edərsən?
 
-**Kərbəlayı Qubad**. Onu mən bilirəm, sənə demərəm və bir də mən arvad almağın da yolunu bilirəm, boşamağın da, amma siz oxumuşlar o cürə şeyləri dürüst bilməzsiniz. Sizin bu curə səriştəniz olmaz.
+**Kərbəlayı Qubad**. Onu mən bilirəm, sənə demərəm və bir də mən arvad almağın da yolunu bilirəm, boşamağın da, amma siz oxumuşlar o cürə şeyləri dürüst bilməzsiniz. Sizin bu cürə səriştəniz olmaz.
 
 **Mərcan bəy**. Yaxşı, sən heç ухаживать eləmisən ki, belə danışırsan?
 
@@ -262,7 +262,7 @@ Yerim burda cənnətdir.
 
 **Kərbəlayı Qubad**. Allah sənə ömür versin, indi, bəy, olmazmı ki, bu işi notarius əli ilə eyliyək?
 
-**Mərcan bəy**. Yaxşı, o da mumkündür. Gedək notariusun yanına; ancaq de görüm nə tövr edəcəksən?
+**Mərcan bəy**. Yaxşı, o da mümkündür. Gedək notariusun yanına; ancaq de görüm nə tövr edəcəksən?
 
 **Kərbəlayı Qubad**. Sən bir iş eylə ki, mən bu otaqda arvad ilə bir dəfə görüşüm, vəssalam. Ondan sonra sənin işin yoxdur.
 

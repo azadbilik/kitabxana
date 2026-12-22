@@ -90,7 +90,7 @@ Adamı dilindən tuturdu: bir təklif dedinmi, oradaca qoyurdu sənin öz boynun
 – Mütləq — e, mütləq! — dedi Elmar. İmirin onu qabağlaması ürəyincə olmasa da, qoşuldu. — Şəkil də verməliyik. — Bunun ayağı yer almışdı. Gör bir basıb redaktorun qabağında necə dil-dil ötür. Elə olar də.
 Üçü də birlikdə çıxdılar. Heç kandardan üçcə addım aralanmamışdılar, Elmar Adaş müəllimin qulağına pıçıldadı:
 
-Verməҗəçək. Baxarsınız. Kim yazır yazsın, verməyəçək. O cür neçə yazı yatır onda, vermir. Güdür, gözlə-ir, sərfəlidir, |oxsa yox. Bu məqamda o, yalnız vəzifəsini düşünür.
+Verməҗəçək. Baxarsınız. Kim yazır yazsın, verməyəcək. O cür neçə yazı yatır onda, vermir. Güdür, gözlə-ir, sərfəlidir, |oxsa yox. Bu məqamda o, yalnız vəzifəsini düşünür.
 
 – Mən yazacam! — dedi İmir. Onun səsi alçaqdı, heç-vaxt bağırmır, çoşmurdu, amma Elmardan inamlıydı.
 

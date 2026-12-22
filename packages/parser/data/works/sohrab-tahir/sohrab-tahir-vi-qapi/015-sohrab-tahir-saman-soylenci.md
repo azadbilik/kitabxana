@@ -68,7 +68,7 @@ Ona çəkib əl tutmaqda, bağışda,
 Boy, baş, kürək, qol babadan gəlmədir.
 
 Oturubdur qızıl atın belində,
-Dağ çəkili tunç topbuzu əlində,
+Dağ çəkili tunc topbuzu əlində,
 Torpaq nənə qayğıları dilində,
 Boy, baş, kürək, qol babadan gəlmədir.
 
@@ -465,7 +465,7 @@ Qonşulara elçi göndər,
 
 Bu yollarda yol dolaqdır,
 Yol get göylə, yer çalaqdır.
-Biçlik var ki, bir yaraqdır,
+Biclik var ki, bir yaraqdır,
 İllər, yollar dəyişilib.
 
 ***

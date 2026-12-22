@@ -24,7 +24,7 @@ Qan birdirsə düşüncələr bir deuil.
 Bacardıqca sən Turqtaudan uzaq ol,
 Bizə uerinc ueri verən, bil, odur,
 Hər bir döuüş bizə baha oturur,
-Qan birdirsə duşüncələr bir deuil.
+Qan birdirsə düşüncələr bir deuil.
 
 Xruş dedi: – Sən vurğunsan, azmısan,
 Sonevini bu sevginlə qazmısan,

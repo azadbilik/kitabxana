@@ -181,7 +181,7 @@ O gecə başqa gecə,
 O yer başqa yer idi.
 Cığırları, yolları
 Bəlkə elə sehr idi.
-Ardıc agacı kimi
+Ardıc ağacı kimi
 Bitmişdi bu qayada.
 Eh, Odvar nə bilirdi,
 Nə görmüşdü dünyada.
@@ -391,7 +391,7 @@ Qalx ayağa baban gəlir!
 
 – Yox, babacan,
 
-Ruhumdadır fıkrin bütün
+Ruhumdadır fikrin bütün
 Eşidirəm hər kəlməni.
 
 – Yox, başqadır səndəki hal,

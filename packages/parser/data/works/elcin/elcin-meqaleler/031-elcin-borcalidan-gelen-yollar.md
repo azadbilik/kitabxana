@@ -29,7 +29,7 @@ Keçib ürəyimin tən ortasından.
 
 Ürəyin «tən ortasından» keçən yollar həmin ürəyin poetik özünüifadəsində vətəndaşlığı, xalq və Vətən məhəbbətini, övladlıq borcunu ilk plana çəkir və belə bir milliliklə bərabər, daha doğrusu, məhz bu milliliyə görə də Eyvazın lirik qəhrəmanı öz daxili aləmi ilə bəşəri mövqedə dayana bilir, həmin mövqe onun üçün əlçatmaz deyil.
 
-Lirik qəhrəman, Eyvazın misraları ilə: «Anam, ana Vətənim, hər misrada bitənim; Əlborcunam, gərək mən, ömrüm ilə ödə-nim» - dedikdə biz onun sözlərinə inanırıq, başqa bir şerdə «Turist şairlərin saxta həsrəti, Vətən sevgisini ucuzlaşdırıb» - dedikdə də biz onun ürəyinin vətəndaş ağrısını hiss edirik. Ona görə ki, biz bu lirik qəhrəmanı Vətənə, torpağa baglayan hisslərin, həyəcanların poetik yetkinliyini və eyni zamanda, təravətini görürük, onun vətəndaşlıq qayələrinin həqiqiliyinin, səmimiliyinin şahidi oluruq. Yeri gəlmişkən deyək ki, elə buna görə də biz istəməzdik ki, ayrı-ayrı şerlərində olduğu kimi, Eyvazın lirik qəhrəmanı «Səndən gözəli yoxdur, anam, Azərbaycanım», «Çiçəklənən, güllənən, sonam Azərbaycanım» - kimi birbaşa vəsfçilik, çılpaq təriflər yolu ilə getsin. Qoca Borçalıdan gələn yollarda Eyvaz Borçalının öz poetik izi var və əlbəttə, onun lirik qəhrəmanı məhz bu məxsusi izlərin vüsətini artırmalıdır, isbatdan çıxmış cıgırlarla getməməlidir, çünki bu, həmin lirik qəhrəmanın artıq formalaşmış, sabitləşmiş poetik təbiətinə ziddir.
+Lirik qəhrəman, Eyvazın misraları ilə: «Anam, ana Vətənim, hər misrada bitənim; Əlborcunam, gərək mən, ömrüm ilə ödə-nim» - dedikdə biz onun sözlərinə inanırıq, başqa bir şerdə «Turist şairlərin saxta həsrəti, Vətən sevgisini ucuzlaşdırıb» - dedikdə də biz onun ürəyinin vətəndaş ağrısını hiss edirik. Ona görə ki, biz bu lirik qəhrəmanı Vətənə, torpağa bağlayan hisslərin, həyəcanların poetik yetkinliyini və eyni zamanda, təravətini görürük, onun vətəndaşlıq qayələrinin həqiqiliyinin, səmimiliyinin şahidi oluruq. Yeri gəlmişkən deyək ki, elə buna görə də biz istəməzdik ki, ayrı-ayrı şerlərində olduğu kimi, Eyvazın lirik qəhrəmanı «Səndən gözəli yoxdur, anam, Azərbaycanım», «Çiçəklənən, güllənən, sonam Azərbaycanım» - kimi birbaşa vəsfçilik, çılpaq təriflər yolu ilə getsin. Qoca Borçalıdan gələn yollarda Eyvaz Borçalının öz poetik izi var və əlbəttə, onun lirik qəhrəmanı məhz bu məxsusi izlərin vüsətini artırmalıdır, isbatdan çıxmış cıgırlarla getməməlidir, çünki bu, həmin lirik qəhrəmanın artıq formalaşmış, sabitləşmiş poetik təbiətinə ziddir.
 
 Bax, bu cür məğrur çagırışa görə, dünəndən gələn və sabaha aparan yollar axtarışındakı bu vüsətə, epikliyə görə biz həmin lirik qəhrəmanı qəbul edirik və ona ürək qızdırırıq. Eyvazın lirik qəhrəmanı belə misralarda müasir dünya ilə təkbətək dayanmaq iqtidarındadır və onun həyati detalları, ictimai məqamları, hiss və həyəcanları mənalandırmaq və ümumiləşdirə bilmək bacarığı, fikirləri, müşahidələri göstərir ki, söhbət o lirik qəhrəmanın simasında həm ictimai, həm də estetik bir kateqoriya kimi müasirliyin səviyyəli tərəfmüqabilindən gedir.
 
@@ -45,7 +45,7 @@ Mən dağlara yağan qaram,
 
 Qar əriyib itəsidir.
 
-Mən daglarda bitən baram,
+Mən dağlarda bitən baram,
 
 Bar yeyilib gedəsidir.
 
