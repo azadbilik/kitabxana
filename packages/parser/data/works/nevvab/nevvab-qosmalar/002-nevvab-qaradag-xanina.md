@@ -14,8 +14,8 @@ status: DRAFT
 Otuz dəfə dad etmişəm sənə mən
 Zahidlərə uymagilən ağa, sən.
 
-Yüz il eyləş hüzurunda zahidin,
-Görəcəksən onda derdə dəva sen?
+Yüz il əyləş hüzurunda zahidin,
+Görəcəksən onda dərdə dəva sən?
 
 Dəva bilsə keçəl başma eylər,
 Cənabına bulma zəhmət rəva sən.

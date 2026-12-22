@@ -13,20 +13,20 @@ sourceNote: >-
 status: DRAFT
 ---
 Mən saralıb sollam qərib ellərdə,
-Sözüm dastan olar bütün dillerdə,
+Sözüm dastan olar bütün dillərdə,
 Gözüm qaldı çiçəklərdə, güllərdə,
 Gül dərmədim, düşdüm çəmən aynsı,
 Sürgünəm, düşkünəm vətən aynsı.
 
 Ağlaram gözümün yaşı bitincə,
 Sızıldaram əlim sizə yetincə,
-Şerler düzərəm incədən incə,
+Şerlər düzərəm incədən incə,
 Canım candan cida, bədən aynsı,
 Sürgünəm, düşkünəm, vətən aynsı.
 
 Könül həsretidir gül benizlərin,
 Lalə yanaqlann, gülər üzlərin,
-Xurmayı tellerin, ala gözlərin,
-Gül dərmedim, düşdüm çəmən aynsi,
+Xurmayı tellərin, ala gözlərin,
+Gül dərmədim, düşdüm çəmən aynsi,
 Sürgünəm, düşkünem vətən aynsı...
 **Aprel 1938, Bayıl həbsxanası**

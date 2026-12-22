@@ -18,18 +18,18 @@ Hacılar, ay hacılar, can sizə qurban hacılar,
 Kəbə vacibdi müsəlmanə bə fərmani-rəsul,
 İşbu fərman nə gözəl şeydi kim eylərsə qəbul,
 Mən müsəlman demem ol şəxsə edə bundan üdul,
-Ərş hamilleri hem Kəbeyə eylərlə hülul,
+Ərş hamilleri həm Kəbəyə eylərlə hülul,
 Hacılar, ay hacılar, ay hacılar, hacılar,
-Qövmi-qüttali-ərəb verdi size vay, hacılar!
+Qövmi-qüttali-ərəb verdi sizə vay, hacılar!
 
-Kəbedən sizləro vacibdi, evət, hifzi-bədən,
-Etməyirsiz bədeni hifzi-müraat, nəden?
-Malü canı buraxırsız nedən, ey Kəbasevən,
+Kəbedən sizləro vacibdi, əvət, hifzi-bədən,
+Etməyirsiz bədəni hifzi-müraat, nədən?
+Malü canı buraxırsız nədən, ey Kəbasevən,
 Kəbənİz düzmü, əgər ac yata övladi-vətən?
 Hacılar, ay hactlar, ay evi viran hacılar,
-Gündə min defe içər aileniz qan, hacılar!
+Gündə min dəfə içər aileniz qan, hacılar!
 
-Pah pür xöfv-xəter, qafİIə bir yarü müin,
+Pah pür xöfv-xətər, qafİIə bir yarü müin,
 Gömülüb rikə, sizi eyləyər ərab, kemin,
 Qorxulu bir səfərə razımıdır sahibi-din?
 Haşalillah, belə bir hökmü sanam fərzül-eyn.
@@ -43,18 +43,18 @@ Baz edıb malınıza ağzmı konsullarmız.
 Sizi satmış bulara dövləti-İran, hacılar,
 Axçanızla dolacaq hər qəfə-şantan, hacılar!
 
-Nazpərvər balamz kuçevü bazan gəzer,
-Ağlasmlarmı düşəndə yadına mehri-pəder,
-“Ata vay” naləsi çeksinmi bərader, xahər,
-Neylesin bunlan gördükdə yazıq bir madər?
-Oldunuz nafile siz qerqeyi-tufan, hacılar,
+Nazpərvər balamz kuçevü bazan gəzər,
+Ağlasmlarmı düşəndə yadına mehri-pədər,
+“Ata vay” naləsi çeksinmi bəradər, xahər,
+Neyləsin bunlan gördükdə yazıq bir madər?
+Oldunuz nafilə siz qerqeyi-tufan, hacılar,
 Dəvələr halımza eyləyir əfğan, hacılar!
 
 Hərəmi-Kəbəyə sükkani-səma hacibdir,
-Kebənin hökmü müsəlmanə, əvet, cazibdir,
-Mənce bu hökmü danan mürtəd, həm kazibdir,
+Kəbənin hökmü müsəlmanə, əvət, cazibdir,
+Məncə bu hökmü danan mürtəd, həm kazibdir,
 Kəbədən sİteyi-erham sizə vacibdir,
-Verseniz sileyi-ərhamə əgər nan, hacılar,
-Kəbəni lütf edəcekdir sizə yəzdan, hacılar!
+Versəniz sileyi-ərhamə əgər nan, hacılar,
+Kəbəni lütf edəcəkdir sizə yəzdan, hacılar!
 
 -“Molla Nəsrəddin”, 11 yanvar 1914, N 1

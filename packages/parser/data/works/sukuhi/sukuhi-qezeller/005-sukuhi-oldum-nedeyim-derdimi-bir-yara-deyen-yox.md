@@ -13,20 +13,20 @@ sourceNote: >-
   https://az.wikisource.org/wiki/%C3%96ld%C3%BCm%2C%20nedeyim%2C%20derdimi%20bir%20yara%20dey%C9%99n%20yox
 status: DRAFT
 ---
-Öldüm, nedeyim, derdimi bir yara deyən yox,
-Neylim ki, bu biçarəyə bir çare deyen yox.
+Öldüm, nedeyim, dərdimi bir yara deyən yox,
+Neylim ki, bu biçarəyə bir çarə deyən yox.
 
 Ol zülfüperişandır edən könlümü viıan,-
-A1 şanə ele zülfunü bir dara, - deyən yox.
+A1 şanə elə zülfunü bir dara, - deyən yox.
 
-Aşıq dilini özgə ne anlar, bir özüm tek
-Yüz min dil ile yalvaıa-yalvara deyən yox.
+Aşıq dilini özgə ne anlar, bir özüm tək
+Yüz min dil ilə yalvaıa-yalvara deyən yox.
 
-“Ne beylə çəkibsen üzə ol zülfi-siyahı?
-Gel verməgilən cənnəti küffara”-deyən yox.
+“Ne beylə çəkibsən üzə ol zülfi-siyahı?
+Gəl verməgilən cənnəti küffara”-deyən yox.
 
-Zülfün yele venne ki, verər ömriimü badə,
-“Çox vermə həva beyle xatakara”-deyen yox.
+Zülfün yelə venne ki, verər ömriimü badə,
+“Çox vermə həva beylə xatakara”-deyən yox.
 
 Biçarə Şükuhi! Səni öldürdü bu zalım!
-Səd ah, bu keyfiyyeti sərdara deyən yox.
+Səd ah, bu keyfiyyəti sərdara deyən yox.

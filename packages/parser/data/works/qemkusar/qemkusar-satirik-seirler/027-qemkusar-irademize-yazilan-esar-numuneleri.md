@@ -14,23 +14,23 @@ status: DRAFT
 ---
 **Mühərrlrlərimiz**
 
-Şeyx Hüseynİn görse Mirxaniyan “Bəyanül-həqqi”ni,
+Şeyx Hüseynİn görsə Mirxaniyan “Bəyanül-həqqi”ni,
 Dİno golmiş guşəmizdən qət edər dığdığını.
 Barəkallah, afərin, almaz belə şərhi-cəmii,
 Düşməni üskat üçün yazmiş qoçaq bir çox dəiil.
-Müştərini görsə kim Azer yazıb biz təzkirə,
+Müştərini görsə kim Azər yazıb biz təzkirə,
 Qorxuram salsm “Riyazül-aşiqf'ni təndirə,
 Başma topraq, kitab yazmaq yazıq Nəwaba bax,
-O da bir Nuşaferin yazmtş yaman gözden iraq,
+O da bir Nuşaferin yazmtş yaman gözdən iraq,
 Çərxi-dövran, barilaha, sındıraydı xaməsin.
-Yazmayıb göstərmiyəydi xelqe məzlum naməsin.
-Mir Kərim eylər teəssüf daim öz tefsırinə,
-Olmadt biçara məzhər bir kesin teqdirinə.
-Ruhi-Sədİnİ edİb də kəndine nifrin xan,
-Yazdı bir bax cürətə Rahildə şerhİ-Gülüstan.
-Ərseyi-şıranı seyr eyler baxm bir tülküyə,
+Yazmayıb göstərmiyəydi xəlqə məzlum naməsin.
+Mir Kərim eylər təəssüf daim öz tefsırinə,
+Olmadt biçara məzhər bir kəsin teqdirinə.
+Ruhi-Sədİnİ edİb də kəndinə nifrin xan,
+Yazdı bir bax cürətə Rahildə şərhi-Gülüstan.
+Ərseyi-şıranı seyr eylər baxm bir tülküyə,
 Seyyidi-Zərgər çevirdi “Bustan”i-türküyə.
 Bizdə gər olsaydı bir sahibqələm Hadiyi-rah,
-Cahile olmazdı meydani-ədəb baziçəgah,
+Cahilə olmazdı meydani-ədəb baziçəgah,
 
 - "Molla Nəsrəddin", 29 yanvar 1914, N 3

@@ -12,12 +12,12 @@ order: 9
 sourceNote: 'https://az.wikisource.org/wiki/H%C9%99sb-hal'
 status: DRAFT
 ---
-Tesviri pürmelalımı mütləq gören zevat
-Anlar keçirtmişəm necə efsürdə bir həyat,
-Gəldim cəhane sanki həmişə bəta çəkim,
-Könlümde vardı min eməlü min təhəssürat.
+Təsviri pürmelalımı mütləq görən zevat
+Anlar keçirtmişəm necə əfsürdə bir həyat,
+Gəldim cəhanə sanki həmişə bəta çəkim,
+Könlümdə vardı min eməlü min təhəssürat.
 Dünyada bir merami-diiim hasil olmayır,
-Yəsi olub məne bütün əcrami-kainat.
+Yəsi olub mənə bütün əcrami-kainat.
 Bəs kim düşünmüşam, qırışıbdır üzüm-gözüm,
 Zaye edib vücudumu işbu tefəkkürat.
 Sinnim otuzda, tüklərim iştə bəyaz olub,

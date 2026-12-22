@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Bilmirəm bu Kamal əfəndilər,
 Nə üçün bikamal olur, ya Rəb?
-Elm, fezlü kamal başda gərək,
-Adı qondarmağa ne oldu sebəb?
+Elm, fəzlü kamal başda gərək,
+Adı qondarmağa ne oldu səbəb?
 
 - “Molla Nəsrəddin", 5 aprel 1913, N 11

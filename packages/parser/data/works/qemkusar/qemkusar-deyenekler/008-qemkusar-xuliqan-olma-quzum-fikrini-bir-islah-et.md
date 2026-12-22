@@ -13,8 +13,8 @@ sourceNote: >-
 status: DRAFT
 ---
 Xuliqan olma, quzum, fikrini bir isJah et,
-İstəmə bir bu qədor qəlbden İran şahm.
+İstəmə bir bu qədor qəlbdən İran şahm.
 Payimal olsa da qanuni-osasi yenidən,
-Gene müşkül yetire canə sənin dılxahın.
+Genə müşkül yetirə canə sənin dılxahın.
 
 -“Molla Nəsrəddin", 27 iyul 1911, N 27

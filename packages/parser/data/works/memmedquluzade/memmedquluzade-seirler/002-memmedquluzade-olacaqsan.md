@@ -14,18 +14,18 @@ sourceNote: >-
 status: DRAFT
 ---
 Mən eylə bilirdim kı, mənə yar olacaqsan,
-Aləmdə məne yari-vəfadar olacaqsan,
-Mən eylə xeyal etmiş idim, ah, bəradər!
+Aləmdə mənə yari-vəfadar olacaqsan,
+Mən eylə xəyal etmiş idim, ah, bəradər!
 İranda ölän qəmlətə qəmxar olacaqsan.
 Dərdi-dilimi annämayıb zərrəcə, axır
 Məndən, nə bilim ki, belə bizar olacaqsan.
 Biçaıə vətən tarü qaranlıqda qalanda,
 Əğyäfä gedib şəmi-şəbi tar olacaqsan.
 Soz verməz idim mən sənə, ey dusti-dilazar,
-Bilsəydim əger böyle dilazar olacaqsan.
+Bilsəydim əgər böylə dilazar olacaqsan.
 Sərməsti-meyü mütribü tiryakisan indi,
 Bir vaxt ayılıb axın huşyar olacaqsan
 Meğrurisən indi, xəbərin yoxdur özündən,
-Əlden vetənin getsə, xəbərdar olacaqsan.
-Xar eylədi qəflet səni əğyar yanında,
-Yatdıqca bu qəfletdə yenə xar olacaqsan.
+Əldən vətənin getsə, xəbərdar olacaqsan.
+Xar eylədi qəflət səni əğyar yanında,
+Yatdıqca bu qəflətdə yenə xar olacaqsan.

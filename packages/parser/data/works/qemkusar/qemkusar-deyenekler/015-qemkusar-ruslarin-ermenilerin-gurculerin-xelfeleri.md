@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Rusların, ermənilərin, gürcülərin xəlfələri
-Birliyə, mehrə, vəfaye çağırır milletini,
+Birliyə, mehrə, vəfaye çağırır millətini,
 Nə şəqavətdir bu, bəs Naxçıvan əllamələri
 tstəyiriər yeyələr bir-birisinin ətini,
 

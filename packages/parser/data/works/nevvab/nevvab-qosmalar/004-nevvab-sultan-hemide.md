@@ -12,14 +12,14 @@ order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Sultan%20H%C9%99mid%C9%99'
 status: DRAFT
 ---
-Nərədə qalıb həzreti xeyriil bəşər,
+Nərədə qalıb həzrəti xeyriil bəşər,
 Hümmətinə şövq ilə etsin nəzər.
 
 Ləşkəri yunanı necə tarü-mar
-Eyledilər esgeri fəthü zəfər.
+Eylədilər əsgəri fəthü zəfər.
 
 Səngərini, tiqlərini bitamam
-Topu şerərbar ile zirü-zəbər.
+Topu şerərbar ilə zirü-zəbər.
 
 Qeleleri xak ilə yeksan qılıb
 Vəliəhdi eylədilər dəıbədər.
@@ -28,7 +28,7 @@ Qürur edən ləşkəri ədalərin
 Ədəm diyanna hamu köçdülər.
 
 Aldı səda aləmi əflakidən,
-Söyledi ol dəmdə qəzavü-qədər..
+Söylədi ol dəmdə qəzavü-qədər..
 
 Sayeyi alisi cähanə müfid
 Çox yaşasın həzrəti Sultan Həmid.

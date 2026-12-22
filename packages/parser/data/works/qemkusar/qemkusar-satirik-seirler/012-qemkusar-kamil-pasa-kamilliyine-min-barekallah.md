@@ -13,11 +13,11 @@ sourceNote: >-
 status: DRAFT
 ---
 Kamil paşa, kamİlliyinə min barəkallah,
-Etdin nə gözəl millətini xürrəmi xendan.
-Tedbirle, politkayla bütün, əşhədi billah,
+Etdin nə gözəl millətini xürrəmi xəndan.
+Tədbirlə, politkayla bütün, əşhədi billah,
 Dünyalan qıldm özünə valehü heyran.
 
-Sədr əzem olub boyle böyük rütbəye çatdın,
+Sədr əzəm olub boylə böyük rütbəyə çatdın,
 Jon türkləri qovdun, aradan daşlann atdm,
 Osmanlıların üzlərini bir sən ağartdm,
 Düşmənlərİ qoydun işinə matü hərasan.
@@ -28,33 +28,33 @@ Sən say elə, ancaq bu bütün yurdu təməldən
 Sahiblənə Bolqar, Qaradağ, Serb və Yunan.
 
 Hörmət qazan, et şənini hər yerdə müraat,
-Fürset ki, düşübdür əline boşlama, heyhat!
+Fürsət ki, düşübdür əlinə boşlama, heyhat!
 Türkdənsə yavuqdur sənə avropalı min qat,
 Gir ingilisin bəstinə, qıl əhdinə peyman.
 
 Yunanhlara indi ki, mal oldn Salanik,
 Bolqarları da Ədİməyə qoy ola malik,
-Qoyma eləsin bir əhdi herbə tedarik,
+Qoyma eləsin bir əhdi hərbə tedarik,
 Cınqır çəkənin məskənini etgilə zindan.
 
 Yoxsa hamısı birdir bu yerlər gedecəkdır,
 Bir-bir hamısın avropah mal edəcəkdir,
-Nə Ədiməbazlıqdı, nə boş küydü, keləkdir?
-Bir də necə dəva, nece Balkan, nece qan-qan?
+Nə Ədiməbazlıqdı, nə boş küydü, kələkdir?
+Bir də necə dəva, necə Balkan, necə qan-qan?
 
 Sən vermə riza, qoyma dəxi hərb ola təkrar,
-Ta bəlke desinler adına sülhə terəfdar,
+Ta bəlkə desinlər adına sülhə tərəfdar,
 01 aləm ara mərhəmətə, lütfe səzavar,
-Beş parça yer üstündə sıxarmı ürek insan?
+Beş parça yer üstündə sıxarmı ürək insan?
 
-İş döndü əgerçi, kabinə oldu mübəddəl,
+İş döndü əgərçi, kabinə oldu mübəddəl,
 Sən axiri qatdm arada mat-məəttəl,
-Bənd olma, yerində elese başqası əngəl,
+Bənd olma, yerində eləsə başqası əngəl,
 Beş gündü bu İşlər, yaşamaz boylə bu dövran.
 
 Axırda sədarətde genə sən qalacaqsan,
-Şövkət paşanın partfelin elden alacaqsan,
+Şövkət paşanın partfelin əldən alacaqsan,
 Öz dəstİni öz ardına bir-bir salacaqsan,
-Qəm çəkmə heç, Öz işlerinə olma peşiman.
+Qəm çəkmə heç, Öz işlərinə olma peşiman.
 
 - “Molla Nəsrəddin", 20 yanvar 1913, N 2

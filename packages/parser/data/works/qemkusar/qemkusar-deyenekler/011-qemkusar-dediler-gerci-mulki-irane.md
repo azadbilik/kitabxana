@@ -16,8 +16,8 @@ Dedilər gəıçi mülki-İranə
 Açdı məşrutə bir təriqi-nəcat,
 Püftəyib ruhi-tazə hər yanə,
 Eylədi mürdəkanə bəxş həyat.
-Leğvdir büsbütün bu efsanə,
-Demişəm mən bu mətlebİ kərrat,
+Leğvdir büsbütün bu əfsanə,
+Demişəm mən bu mətləbi kərrat,
 Altı min il yatan səfılane,
 Oyananmaz, mahalıdir, heyhat...
 

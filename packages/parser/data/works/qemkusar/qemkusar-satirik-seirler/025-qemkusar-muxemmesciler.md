@@ -14,20 +14,20 @@ status: DRAFT
 Molla dayı, işbu müxəmməsçiler,
 Yazmadılar şövqə gəlib şeİrlər.
 Görsə bu əşarı Füzuli əgar,
-Mənce, onun qailinə həcv edər.
+Məncə, onun qailinə həcv edər.
 Şeir yükündən düzülüb qafılə,
 Hey yazılır, hey pozutur nafilə.
 Səhfeyi- “İqbal” 1 dönüb dəftəıə,
-Şeir yazır onda yetən mesxərə.
+Şeir yazır onda yetən məsxərə.
 XeJqə müdiri veriyor müzvəre,
 Biz de gərək ondan edək qerqərə.
-Mənden əgər olsa, çəkib kendire
-Çırpı yerine ataram təndİrə.
-Şeirle lran kimi bir məmleket
-Vermedi övladına bir mənfəət.
-Çəkdi göyə özgeləri mərifat,
+Məndən əgər olsa, çəkib kəndirə
+Çırpı yerinə ataram təndİrə.
+Şeirlə lran kimi bir məmləkət
+Vermədi övladına bir mənfəət.
+Çəkdi göyə özgələri mərifat,
 Qıldılar ehrac kelamü sənət.
-Mən kimi hər bambılı, her bisavad,
+Mən kimi hər bambılı, hər bisavad,
 İstər ala şeir deməklikdən ad.
 
 - "Molla Nəsrəddin", 30 dekabr 1913, N 29

@@ -13,20 +13,20 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Saqi%2C%20n%C9%99%20olubdur%2C%20m%C9%99ni%20yade%20getirm%C9%99z
 status: DRAFT
 ---
-Saqi, nə olubdur, məni yade getirməz?
-Könlüm tutulubdur, menə bir badə getirməz.
+Saqi, nə olubdur, məni yadə gətirməz?
+Könlüm tutulubdur, mənə bir badə gətirməz.
 
-Rehme gələr axər, gətirer saqi meyi-nab,
-Gül feslidi, sed heyf bu esnade gətirmez.
+Rəhmə gələr axər, gətirər saqi meyi-nab,
+Gül feslidi, səd heyf bu esnade gətirməz.
 
 Zahid tapa ger taqi-qaşın səcdəsin, ey şux,
 Mehrabi-ibadetlere seccade gətirməz.
 
 Naqisləre təklif eləmin eşq rümuzun,
-“Əbcəd” deyi, her tifli bu, irşadə gətirməz.
+“Əbcəd” deyi, hər tifli bu, irşadə gətirməz.
 
-Məhbus ele zülfundə könül mürğünü, yoxsa,
-Divaneyi-qəm tabırn qəllade getirməz.
+Məhbus elə zülfundə könül mürğünü, yoxsa,
+Divaneyi-qəm tabırn qəllade gətirməz.
 
-Herçənd dedin, Raci, de bu beyti mükəırər:
-Saqi, ne olubdur, məni bir yade gətirməz.
+Hərçənd dedin, Raci, de bu beyti mükəırər:
+Saqi, ne olubdur, məni bir yadə gətirməz.

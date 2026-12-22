@@ -13,26 +13,26 @@ sourceNote: >-
 status: DRAFT
 ---
 Qaibden dəlil göründün,
-Dədəm, xoş geldin, xoş gəldin!
+Dədəm, xoş gəldin, xoş gəldin!
 Bizi sevib sevindirdin,
-Dədem, xoşgəldin, xoş geldin!
+Dədəm, xoşgəldin, xoş gəldin!
 
 Iki can idik birləşdik,
 Məhəbbət qapısın aşdıq,
 Şükür didara irişdik,
-Dedəm, xoş geldin, xoş geldin!
+Dədəm, xoş gəldin, xoş gəldin!
 
 Üstümüzə yol uğratdm,
-Gövhər aldın, gövher satdın,
+Gövhər aldın, gövhər satdın,
 Ərliyini isbat etdin,
-Dədəm, xoş geldin, xoş gəldin!
+Dədəm, xoş gəldin, xoş gəldin!
 
 Bir ağacda güllər bitər,
-Dalında bülbüller öter,
+Dalında bülbüllər ötər,
 Şahıma bərgüzar gedər,
-Dədəm, xoş geldin, xoş gəldin!
+Dədəm, xoş gəldin, xoş gəldin!
 
 Boylə, Şah Xətaim, boylo,
 Pirim dəstur versin söylə,
-Şaha məndən niyaz eyle,
+Şaha məndən niyaz eylə,
 Dədəm, xoş gəldin, xoş gəldin!
