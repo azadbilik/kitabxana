@@ -62,7 +62,7 @@ Komandan (telefonla). Deyirsən üsyançıların hesabı gəldikcə azalır? El�
 
 Komandan. Hacı Bayram oralarda yox idi?
 
-Ya ralı. Yox, başına dönüm. Hacı Bayram heç yerdə görünmürdü.
+Yaralı. Yox, başına dönüm. Hacı Bayram heç yerdə görünmürdü.
 
 **İsrafil**. Oğul, Hacı Bayramı məndən soruş. Hacı Bayram qarışıqlıq düşdüyünü eşidib, evini, eşiyini Mahmuda tapşırıb, bircə qızını tərkinə alıb Kəbirli mahalına tərəf qaçdı. Deyirmiş ki, mən Şura hökuməti ilə dava eləməyəcəyəm.
 

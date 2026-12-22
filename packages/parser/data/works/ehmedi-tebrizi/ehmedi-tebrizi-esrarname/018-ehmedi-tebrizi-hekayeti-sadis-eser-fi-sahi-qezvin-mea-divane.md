@@ -30,7 +30,7 @@ Həm arqasına birəz yavşan urmiş
 Bunı gördi təəccüb qıldı sultan
 Didi kim nə gəzər ola bu bi-can
 
-Rəvan pir vi rdi sultana səlami
+Rəvan pir virdi sultana səlami
 Didi niçün yitürdün nik-nami
 
 Bunə həngamədür bunca yürürsin

@@ -820,7 +820,7 @@ Söhbət yenə də mənim üstümə gələndə özümü yığışdırıb soruşd
 
 Vəziyyətini dəyişmədən cavab verdi:
 
-– Peterburqda incinarlıq qurtarıb, nodənsə öz sənətində işləməyib, gimna ziyada dərs verir.
+– Peterburqda incinarlıq qurtarıb, nodənsə öz sənətində işləməyib, gimnaziyada dərs verir.
 
 Qeyri-iradi köks ötürdüyümü görüb sövdəgər dedi:
 

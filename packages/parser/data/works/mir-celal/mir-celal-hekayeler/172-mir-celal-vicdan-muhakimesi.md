@@ -379,7 +379,7 @@ Xülasə, iclasçılarm vəziyyəti mühakimə olunanların vəziyyətindən he�
 
 Həsrət Naziləni yaxın qoymurdu: "Ana, bu arvad məktəbdə mənim dalımca gəzir." "Ana, bu arvad tutub mənim üzümdən öpdü". "Mən bu arvaddan qorxuram!.."
 
-Ona Naziləni bir ana kimi təhvil vermək çox çətin, bəlkə faciəli bir iş olardı. Ana kimi müqəddəs bir xilqət haqqında uşaqda indiyəcən yaranan təmiz təsəvvürlər kirlənib puç ola bilərdi. Məhkəmə sədri Nazi ləni təhlili suallarla qısnaşdıranda tamamilə haqlı idi:
+Ona Naziləni bir ana kimi təhvil vermək çox çətin, bəlkə faciəli bir iş olardı. Ana kimi müqəddəs bir xilqət haqqında uşaqda indiyəcən yaranan təmiz təsəvvürlər kirlənib puç ola bilərdi. Məhkəmə sədri Naziləni təhlili suallarla qısnaşdıranda tamamilə haqlı idi:
 
 – Necə anasınız ki, övladı bir qadının evinə atıb qaçırsınız? Necə anasınız ki, bu səkkiz ilin müddətində uşaq ilə bir dəfə də maraqlanmırsınız? Kim sizə uşaq böyütməyə borcludur? Analıq hissiniz var idisə, büruzə verməli idiniz! Yalnız bioloji, fizioloji faktorlar analığı sübut üçün kifayət ola bilməz. Ana böyük, təmiz, müqəddəs bir addır. Ana olan, övladı üçün hər cür iztirab və məhrumiyyətlərə dözməlidir. Yalnız özü üçün deyil, həm də övlad üçün, ictimai tərbiyə üçün yaşamalıdır!..
 

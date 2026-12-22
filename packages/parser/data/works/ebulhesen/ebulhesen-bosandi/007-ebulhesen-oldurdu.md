@@ -289,7 +289,7 @@ Nəriman və Billur yatırdı. Zərrin vərəqləməkdə olduğu «Şərq Qadın
 
 – Yox heç bir söz ola bilməz Zərrin! Fərzi əlini Zərrinin çiyninə qoydu, mən ki, şübhəmi sənə deməmişəm... Bu dəqiqə, bu saat. Gözətləmə yat gəlirəm! Artıq heç bir söz deməyib çıxdı. O, vaxtı qeyb etmiş olduğundan qorxur, öz-özünə: İndi kim bilir bəlkə—deyə düşünürdü.
 
-Nədənsə tramvaya minmədi. Get-gedə addımını böyütdü. Tələsirdi. Ona elə gəlirdi ki, hər addımı yetişmək istədigi yerdən onu uzaqlaşdırırdı. İşin tərsliginden ara-bir tanış küçələrdən keçdigine baxmayaraq divarlara baxırdı. O, içində hiss və fikirlərinin sovurğa tutulmuş qar kibi uçuşduğunu duyur, gecikmiş olduğu zənnilə özünü təqdir edirdi. O ki, bir şey sezirdi. Bəs nə üçün doğruluğuna inandığı hissi-qəblüvüqüna qarşı, o belə soyuq qanlılıqla davranırdı.
+Nədənsə tramvaya minmədi. Get-gedə addımını böyütdü. Tələsirdi. Ona elə gəlirdi ki, hər addımı yetişmək istədigi yerdən onu uzaqlaşdırırdı. İşin tərsliginden ara-bir tanış küçələrdən keçdigine baxmayaraq divarlara baxırdı. O, içində hiss və fikirlərinin sovurğa tutulmuş qar kibi uçuşduğunu duyur, gecikmiş olduğu zənnilə özünü təqdir edirdi. O ki, bir şey sezirdi. Bəs nə üçün doğruluğuna inandığı hissi-qəblüvüqüna qarşı, o belə soyuqqanlılıqla davranırdı.
 
 Zirzəminin qarşısında ilk müşahidəsi onu dayandırdı. Kiçik pəncərə həmişəkinin əksinə, bu gün əski parçaları ilə qapalı idi. Ətrafına baxındı. Şəhərdə hərəkət azalırdı. Dalandan içəri keçdi. Daş pilləkanın üçüncü ayağında qapı, onun-da dayandı. Qapının sayğısız arasından çirkin bir işıqın işarə ilə göz qırpdığı bəlli olurdu.
 

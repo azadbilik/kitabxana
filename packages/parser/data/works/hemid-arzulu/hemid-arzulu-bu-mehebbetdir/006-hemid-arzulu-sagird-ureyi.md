@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/her_konu-2018/2823-Bu_Mehebbetdir-Hikayeler-Hemid_Arzulu-Naxchivan-2002-98s.pdf#page=51
 status: DRAFT
 ---
-D irektorun müəllimlər otağına girəcəyini gözləyirmiş kimi, bayaqdan bir tərəfdə dilxor oturmuş kimya müəllimi Surə Əlizadə onun salamlaşmasına imkan verməyib, dik ayağa qalxdı. Üzü timsah dərisinə oxşar çantasını açaraq içərisindən əl boyda əzik bir kağız çıxarıb, stolun üstünə atdı.
+Direktorun müəllimlər otağına girəcəyini gözləyirmiş kimi, bayaqdan bir tərəfdə dilxor oturmuş kimya müəllimi Surə Əlizadə onun salamlaşmasına imkan verməyib, dik ayağa qalxdı. Üzü timsah dərisinə oxşar çantasını açaraq içərisindən əl boyda əzik bir kağız çıxarıb, stolun üstünə atdı.
 
 -Buyurun, Tofiq müəllim, zəhmət olmasa tanış olun. Mən bir də o sinfə ayaq basmayacağam.
 

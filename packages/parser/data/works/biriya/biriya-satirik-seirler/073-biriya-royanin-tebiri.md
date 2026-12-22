@@ -34,7 +34,7 @@ Ağlırsan əgər ağla, utanma, gədə Göbbels,
 Təbir elə röyamı, dayanma, gədə Göbbels!
 
 Gördüm ki, Göringin sürüyüblər ayağından,
-Düşmüş üzü qoylu, canı çıxmış dodağından,
+Düşmüş üzüqoylu, canı çıxmış dodağından,
 Qopmuşdu üqab əksi cırılmış papağından,
 Gər qanmayacaqsan yenə qanma, gədə Göbbels,
 Təbir elə röyamı, dayanma, gədə Göbbels!

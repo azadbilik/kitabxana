@@ -175,7 +175,7 @@ Qədir özünü yığışdırıb nə isə təfsilatı ilə danışmaq istəyirdi
 
 Hilal durub stulunu irəli çəkdi, barmaqları ilə şoferin qəbahətlərini saydı:
 
-– içkiyə elə qurşanmısan ki, özündən xəbərin yoxdur, bu bir. Aldığın maaşı arağa verib ailəni saya salmırsan, bu iki. Sənə nəsihət ve rəndə ağzına nə gəlir deyirsən, bu üç. Belə hərəkətləri də hünər sayırsan, bu dörd. Sənin fikrin belədir, get özünə həmfikir olanlar ilə işlə. Bizim trestdə sənin kimisinə yer yoxdu!
+– içkiyə elə qurşanmısan ki, özündən xəbərin yoxdur, bu bir. Aldığın maaşı arağa verib ailəni saya salmırsan, bu iki. Sənə nəsihət verəndə ağzına nə gəlir deyirsən, bu üç. Belə hərəkətləri də hünər sayırsan, bu dörd. Sənin fikrin belədir, get özünə həmfikir olanlar ilə işlə. Bizim trestdə sənin kimisinə yer yoxdu!
 
 Qədir güman eləməzdi ki, trestdə onu belə qarşılayacaqlar.
 

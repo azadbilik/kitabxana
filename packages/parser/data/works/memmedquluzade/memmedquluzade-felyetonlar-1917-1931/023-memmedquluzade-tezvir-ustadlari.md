@@ -25,7 +25,7 @@ Küçədə divar dibində bir övrət oturub acından ağlayır.
 
 – Ay əssalamün əleyküm, hacı ağa.
 
-– Əleykəs səlam, mərhəmətiniz artıq.
+– Əleykəssəlam, mərhəmətiniz artıq.
 
 Amma şikəst övrətə bir şey verilmədi. Kənarda yenə bir uşaq acından ağlayır.
 

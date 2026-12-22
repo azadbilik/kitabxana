@@ -433,7 +433,7 @@ Nihad, gərək oxucuna qonaqlıq verəsən!
 
 **Ağa** — Niyə ki? Mən sizin qulluğunuzda hazıram. Doğrusu, *(Nihada)* mən sizi üzdən tanımıram. Amma səsinizi eşidəndə bildim ki, bu siz ola bilərsiniz. Səsinizdən tanıdım. Radioda tez-tez çıxış edirsiniz. Mən gecələr radioya qulaq asıram. Sizin söhbətinizdən heç vaxt yorulmuram. Çox şadam ki, sizi belə yaxından gördüm.
 
-**Türfə** — Doğrusu, mən radioya qulaq asıram... Amma Nihad Fa rizin bir-iki kitabı əlimə düşüb; çox maraqla oxumuşam.
+**Türfə** — Doğrusu, mən radioya qulaq asıram... Amma Nihad Farizin bir-iki kitabı əlimə düşüb; çox maraqla oxumuşam.
 
 **Tumaş** — Hə, bax bu da ikinci oxucu...
 

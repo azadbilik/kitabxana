@@ -15,7 +15,7 @@ status: DRAFT
 Biri bizim Həsən, biri də Cəfər.
 Həsən dəm ir şişi götürüb dedi:
 - Əgər bu dəmiri sən gecə vaxtı.
-Bir m əzara yalqız sancıb gəlesən;
+Bir məzara yalqız sancıb gəlesən;
 Nə istəsən verrəm, bu sən öləsən.
 Cəfər kişiləndi, aldı dəmiri,
 Həsən də göstərdi bir köhnə qəbri.

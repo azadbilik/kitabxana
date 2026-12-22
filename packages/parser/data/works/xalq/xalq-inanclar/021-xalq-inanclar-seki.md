@@ -288,7 +288,7 @@ Uşağın ilk dişi çıxanda hədik bişirirlər. Qarğıdalı və buğda dən�
 
 Ay işığı dərd qəm, gün işığı sevinc deməkdir.
 
-Açar – yuxuda açar görmək iki mə’na kəsb edir. Açar tapmaq o de məkdir ki, nəsə müşkül bir işin asanlaşıb düzələcək. Açar itirmək işlərin dolaşığa düşməsinə işarədir. Açarla qapı açmaq çətinlikdən qurtarmaq, bağlamaq isə dara düşməkdir.
+Açar – yuxuda açar görmək iki mə’na kəsb edir. Açar tapmaq o deməkdir ki, nəsə müşkül bir işin asanlaşıb düzələcək. Açar itirmək işlərin dolaşığa düşməsinə işarədir. Açarla qapı açmaq çətinlikdən qurtarmaq, bağlamaq isə dara düşməkdir.
 
 Anasını görəni xoşbəxtlik gözləyir.
 

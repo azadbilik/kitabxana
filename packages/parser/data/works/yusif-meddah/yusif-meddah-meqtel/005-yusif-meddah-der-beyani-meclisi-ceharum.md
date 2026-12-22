@@ -321,7 +321,7 @@ Taqətim qalmadı, ya fəxri-cahan.
 
 Seyyid eydür ana kim: ya pəhləvan,
 Nə qılayım səni, ey cani-cahan,
-Necə qoyayım, cigər guşəm, səni
+Necə qoyayım, cigərguşəm, səni
 Xaricidən qurtara ol Müstəan.
 Tüp fəraqun odu yaxdı canımı
 Ey igidlər şahı, ey xani-cahan.

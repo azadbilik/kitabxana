@@ -153,7 +153,7 @@ Afiş şerlərinin Bar çeşidi pisdir. Nazim hikməti be türk şairi olaraq q�
 
 Bu daban-dabana zidd mülahizələrin eyni bir adama məxsus olduğuna, həm də son ikisinin eyni bir ildə deyildiyinə inanmaq çətindir. Amma bu belədir və bu məhz bele olduğuna kərədir ki, Orxan Seyfi Nazimin bir kərə tapındığı əqidəyə ömrü boyu sadiq qalmasını nec cür ağlına sığışdıra bilmir. Orxan Seyfinin «fikir deyişmələri» bununla bitmir. Elə həmin 1967-ci ildə «Son həvadis» qəzetində dərc olunmuş və Nazimə həsr olunmuş üçüncü yazısında yenidən kəllə-maya!- lağ aşır:
 
-««Axşam» qəzeti bizi nə qədər asan aldada biləcəyini sə-yır ki, Nazimi ən bəyük vətənsevər türk şairi kimi qələmə verir. Nazim Türkiyənin üzünü ağardıbmış. Qızmayınız da, iniz də! Nazim hikmət ən böyük vətən şairi! Moskvada bir rəsmi məzarlıqda əbədiyyətə qeyb olan zavallı Nazimin belə bir iddiası yox idi. Maalasəf millətçiliyə savaş açmışdı. Milli dəyərləri mizi yıxmağa çalışırdı».
+««Axşam» qəzeti bizi nə qədər asan aldada biləcəyini sə-yır ki, Nazimi ən bəyük vətənsevər türk şairi kimi qələmə verir. Nazim Türkiyənin üzünü ağardıbmış. Qızmayınız da, iniz də! Nazim hikmət ən böyük vətən şairi! Moskvada bir rəsmi məzarlıqda əbədiyyətə qeyb olan zavallı Nazimin belə bir iddiası yox idi. Maalasəf millətçiliyə savaş açmışdı. Milli dəyərlərimizi yıxmağa çalışırdı».
 
 Uzun illər belə ədəbi və ictimai mühitdə yaşayıb yazıq Nazim. Nazimə verilən ittihamlar başqa dövrlərdə, başqa ölkələrdə, başqa şəraitdə Nazimə bənzəməyən başqa sənətkarlara da verilib. Böyük sənətkarlar bir-birlərinə nə qədər bənzəmirlərsə, onların bədxahları, ayaqlarının altını qazanlar bir o qədər bir-birlərinə oxşayırlar. Kin-kuduretde, avamlıqda, kəmfürsətlikdə... Düşüncə səviyyələri, ifadə tərzləri, hətta üslub xüsusiyyətləriylə...
 

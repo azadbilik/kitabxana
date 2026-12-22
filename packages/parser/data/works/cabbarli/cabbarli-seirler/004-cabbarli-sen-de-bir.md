@@ -15,7 +15,7 @@ Ağlağan, ey qəmli könlüm, pürğübar ol, sən də bir,
 Zövqü ləzzət, eyşi-işrətdən kənar ol, sən də bir.
 Zaği tək daim siyahpuş olma bifikri-xiyal,
 Şaxeye baği vətəndə gül, həzar ol, sən də bir.
-Cəh-cəhi hüzn avər ilə söylə halın millətin,
+Cəh-cəhi hüznavər ilə söylə halın millətin,
 Ahü vayla millətə ahəngüdar ol, sən də bir.
 Ruzügarın pənceyi qəhrində solmuş gülləri,
 Görgilən ey qəlbü zarım, dağüdar ol sən də bir

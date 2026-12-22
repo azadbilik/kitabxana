@@ -79,7 +79,7 @@ Heyrət! (sükut).
 
 Karata kamalçılar eylə bir sürətlə hərəkət etdilər ki, şeyxlər qaçıb dağılmağa da fürsət bulamadılar. Bu qışda, qar basmış yollarda nasıl yapdılar...
 
-İ nsan şaşırır.
+İnsan şaşırır.
 
 **İbadulla**. Canım, bir ovuc başıpozuq xalq müntəzəm dövlət ordusuna qarşı durmayacaqdı ki. Bu da bir ingilis oyunu idi. Mosul neftinin xatirəsi üçün türkləri bir az sıxışdırıb güzəştə məcbur etmək lazım idi... Tacir pul qazanacaq, kürd də lotu xərci oldu... (Sükut).
 

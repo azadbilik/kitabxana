@@ -13,7 +13,7 @@ status: DRAFT
 ---
 «Sən dostunu mənə göstər, bilim ki, sən neçə adamsan». Azərbaycan xalq məsəli.
 
-Yerölçən Vasili Bortsov bə'zən aylarla Korusa dönməzdi, günləri Zəngəzur dağlarında, kövşənlərində keçirdi. Nəbi də onun kimi. Bu «çöl quşları»nın ilk tanışlığı belə olmuşdur: bahar yenə Yazının boz tornağına çiçəklərdən naxış vurub —Həcər xalçaya nəxış vuran təki. Qoyun-quzu sürüləri yenə yamaclara səpələnib. Nəbi fikirlidir. Tütəyini toqqasına sancıb. Gözü qarakürə qoyundadır, bir də onun körpəsində. Quzu əsir, yumşaq dırnaqlarını torpağa güclə dirəyir, qalx maq istəyir, bacarmır. Qarakürə dili ilə balasının başını darayır. Zəhmli bir çalağan lap, alçaqdan uçur, kölgəsindən qarakürə hürkür.
+Yerölçən Vasili Bortsov bə'zən aylarla Korusa dönməzdi, günləri Zəngəzur dağlarında, kövşənlərində keçirdi. Nəbi də onun kimi. Bu «çöl quşları»nın ilk tanışlığı belə olmuşdur: bahar yenə Yazının boz tornağına çiçəklərdən naxış vurub —Həcər xalçaya nəxış vuran təki. Qoyun-quzu sürüləri yenə yamaclara səpələnib. Nəbi fikirlidir. Tütəyini toqqasına sancıb. Gözü qarakürə qoyundadır, bir də onun körpəsində. Quzu əsir, yumşaq dırnaqlarını torpağa güclə dirəyir, qalxmaq istəyir, bacarmır. Qarakürə dili ilə balasının başını darayır. Zəhmli bir çalağan lap, alçaqdan uçur, kölgəsindən qarakürə hürkür.
 
 Mamır yaşmaqlı iri bir qayanın dibində ocaq yeri qaralır. Dörd yana ütülmüş sünbüllər səpələnib. Bir az əvvəl Nəbi həmin ocaqda həm kətəməz bişirmiş, həm də sütül ütmüşdü.
 

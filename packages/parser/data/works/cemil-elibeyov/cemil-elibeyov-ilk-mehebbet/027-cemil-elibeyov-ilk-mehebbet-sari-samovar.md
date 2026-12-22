@@ -135,7 +135,7 @@ Mən güldüm.
 
 Anam bir axşam fərəhlə dedi:
 
-— Görürsən, oğlum, naşükürlük pis şeydi, pis dolanmırıq. Atandan əl boyda kağız gəlsə, heç bir dərdimiz olmazdı. Namxuda, əmələ gəlmisən, üzünün qırışı düzəlib. Özünə korluq vermə. Yayda hamımız işləyərik, onda vəziyyətimiz bundan yax şı olar. Ancaq bir mətləbim var. Bacın buranın məktəbini qurtarır. İstəmirəm dərsdən yayınsın, qaldı-qalasıdır. Atan da qızları oxutmaq istəyirdi. Səninlə gedib-gələr şəhərə. Bizə nə ağırlığı olacaq, oxusun... Savadsız, indiki zəmanədə, özü də qız xeylağı dəstəyi sınmış su sənəyi kimidir, düşüb qalacaq evin bir küncündə. Qız sınıqdır axı...
+— Görürsən, oğlum, naşükürlük pis şeydi, pis dolanmırıq. Atandan əl boyda kağız gəlsə, heç bir dərdimiz olmazdı. Namxuda, əmələ gəlmisən, üzünün qırışı düzəlib. Özünə korluq vermə. Yayda hamımız işləyərik, onda vəziyyətimiz bundan yaxşı olar. Ancaq bir mətləbim var. Bacın buranın məktəbini qurtarır. İstəmirəm dərsdən yayınsın, qaldı-qalasıdır. Atan da qızları oxutmaq istəyirdi. Səninlə gedib-gələr şəhərə. Bizə nə ağırlığı olacaq, oxusun... Savadsız, indiki zəmanədə, özü də qız xeylağı dəstəyi sınmış su sənəyi kimidir, düşüb qalacaq evin bir küncündə. Qız sınıqdır axı...
 
 — Mən nə deyirəm ki?!
 

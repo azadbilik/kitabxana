@@ -114,7 +114,7 @@ Nəcəfbə yƏleykəssalam, mirzə. Buyur əyləş. (Mirzə əyləşir.) Əhvali
 
 vəqqeim budur, əgər iltifatınız olsa, bəndəyə bir yabı əta eləsiniz ayaqlarımı yerdən götürsün, həmişə sizə duagu olum.
 
-**Nəcəfbəy**. Xub, o da baş üstə. (Çağırır.) Süleyman! Cavad, Süleyma nı buraya çağır. (Cavad çıxır.) Bu saat Süleyman bəy gələr, deyərəm kağız yazar. Gedərsən kəndə, taxıl da götürərsən, yabı da verərlər. (Süleyman bəy daxil olur gimnaziya libasında, uzun birçək, papaq əyri, damağında papiros.) Süleyman, qadan alım, bir kağız yaz darğa Avanesə, Mirzə Bayram gələn kimi ona bir çuval buğda, bir çuval düyü və kənddəki boz yabını da versin.
+**Nəcəfbəy**. Xub, o da baş üstə. (Çağırır.) Süleyman! Cavad, Süleymanı buraya çağır. (Cavad çıxır.) Bu saat Süleyman bəy gələr, deyərəm kağız yazar. Gedərsən kəndə, taxıl da götürərsən, yabı da verərlər. (Süleyman bəy daxil olur gimnaziya libasında, uzun birçək, papaq əyri, damağında papiros.) Süleyman, qadan alım, bir kağız yaz darğa Avanesə, Mirzə Bayram gələn kimi ona bir çuval buğda, bir çuval düyü və kənddəki boz yabını da versin.
 
 **Süleymanbəy**. Niyə, ağa? Buğda, düyü bəs deyilmi? Daha yabı niyə verirsən?
 

@@ -279,7 +279,7 @@ Gətirin görək! – Özü bir onluq çıxarıb stolun üstünə atdı...
 
 Hamı çıxıb getmişdi, amma binanın girəcəyində qızlar gözə dəyirdi. Seymur mənim böyrümü dümsüklədi – elədir ki, var, bayaqkı “sarı geyimli qız”, əlində bir dəstə çiçək vurnuxa-vurnuxa qalmışdı. Deyəsən, qız mənə baxırdı; amma mən özümü o yerə qoymadım, Seymurun qoluna girib guya şirin-şirin söhbət eləyirdim, guya heç nə görmürdüm, heç nə eşitmirdim – elə beləcə yanından keçib getdik. Adil əlüstü qulaqlarını şəklədi, heyrətlə, ağzının suyu axa-axa qıza sarı boylandı.
 
-Seymur ayaq s axlamadan ona dedi:
+Seymur ayaq saxlamadan ona dedi:
 
 – Yolunu azma, hə, “Göy göl”də səni gözləyirik.
 

@@ -1225,7 +1225,7 @@ Yol tap, bu meydandan çıx yavaş-yavaş!
 Yanmaq hər yetənin gəlməz əlindən,
 Eşqə könül verər canından keçən.
 Aşiqi yandırıb-yaxan dərd gərək,
-O dərd səndə yoxdur, eşqdən əl cək!
+O dərd səndə yoxdur, eşqdən əl çək!
 Qızıl tək qızarmaq, bu, yanmaq deyil,
 Yanan - eşq oduna kül olmalı, kül!
 Başım sevdalıdır, mən gərək yanam,

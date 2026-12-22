@@ -533,7 +533,7 @@ Bu çay şəhəri İki hissəyə bölüb, yuxarı hissəsi ermənistandır, aşa
 
 Toyuqçu (məşhur mücahid Molla Əta kişinin vətəni) və Sofulu. Ozanda olanlar gecə-gündüz yatmayıb, əllərində tüfəng, qarovul çəkirlər, çünki orada sakin olanların malı quldurlara çox şirin gəlir. Zərrabi Gəncənin Yevropasıdır: dövlət idarələri və urus qulluqçuları hamısı Zərrabidə olurlar. Əttarların ləzzəti, cuhudun evi bağlanandan bəri qaçıb. Toyuqçu və Sofulu küçələrinə gedə bilmədik, çünki yağış yağmışdı, yolun palçığından tərpənmək olmayırdı, hətta tat məscidinin qabağında bir camış arabası palçığa batmışdı. Neçə adam çalışırdı, nə camışları, nə arabanı palçıqdan çıxarda bilməyirdilər. İmamlı küçəsində ancaq hamamları gördük. Məşədi Həsən uzaq getməyi məsləhət görmədi. Dedi:
 
-– Xuda nə kərdə, Hacı Seyid Ağa Balanın əlinə düşərsən, evin yıxılar.
+– Xudanəkərdə, Hacı Seyid Ağa Balanın əlinə düşərsən, evin yıxılar.
 
 Soruşdum:
 

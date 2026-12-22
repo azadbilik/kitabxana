@@ -52,7 +52,7 @@ Divlər bilmirlər harada gizlənsinlər. Tülkü deyir:
 
 – Cəld olun, ot tayasının altına girin, sizi görən olmasın.
 
-Tülkü tayalara od vurur. Toy divlər padşahının həyətinə girincə tayalar kül olur. Tülkü bəylə gəlini altı dəryadan nəm çəkən, üstü buluda dəyən evlərə qonaq edir. Bəyin də adını Armu dan bəy qoyur. Günlər keçir. Armudan bəylə gəlin şad-xürrəm yaşayır. Günlərin bir günündə tülkü Armudan bəyə deyir:
+Tülkü tayalara od vurur. Toy divlər padşahının həyətinə girincə tayalar kül olur. Tülkü bəylə gəlini altı dəryadan nəm çəkən, üstü buluda dəyən evlərə qonaq edir. Bəyin də adını Armudan bəy qoyur. Günlər keçir. Armudan bəylə gəlin şad-xürrəm yaşayır. Günlərin bir günündə tülkü Armudan bəyə deyir:
 
 – Armudan bəy, indi mən ölsəm məni neynərsən?
 

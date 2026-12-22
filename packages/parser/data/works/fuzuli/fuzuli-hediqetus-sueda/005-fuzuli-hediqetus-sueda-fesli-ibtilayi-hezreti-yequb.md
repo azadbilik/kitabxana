@@ -245,7 +245,7 @@ Dərda ki, dari-dəhrdə bir yar qalmadı,
 Tey qıldı cövr dövri-mürüvvət büsatını,
 Mütləq büsati-dəhrdə dəyyar qalmadı.
 
-Yusuf gördü ki, ümidi-nəcat yox, təzərr ö’etdi ki: "Ey əzizlər, möhnət verün
+Yusuf gördü ki, ümidi-nəcat yox, təzərrö’etdi ki: "Ey əzizlər, möhnət verün
 ki, iki rik’ət nəmazə qiyam edim". Dedilər: "Sən [nə bilürsən] nəmaz nədir?"
 Yusuf ayıtdı: "Əgərçi tifləm, əmma pedəribüzürgvarimlə mehrabi-ibadətə çox
 təvəccöh edüb adət etməgin mə’lufum olmuşdur". Əlqissə, icazət alub nəmazə

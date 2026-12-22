@@ -12,4 +12,4 @@ isDefault: true
 status: PUBLISHED
 ---
 Al bu canı vergilən bir busə hüsnün solmadan
-Çün bu malın al veri bir neçə gün şirin olar.
+Çün bu malın alveri bir neçə gün şirin olar.

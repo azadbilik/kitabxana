@@ -62,7 +62,7 @@ d nəmlərində sığınacaq aradı, ona sığındı, buna sığındı -yaşadı
 balıqlara atdanardı, əlləri . Pişiklər
 acından, balıqlar qorxusundan sağ qalardılar...
 
-Bütün bunlar mənim tarixi izahlarımdı, tələbəlik dövrümdə gəldiyim nəticədi...Yadı mdadı, bu haqda məqalə də yazmışdım. Sevinə-sevinə redaksiyaya apardım...
+Bütün bunlar mənim tarixi izahlarımdı, tələbəlik dövrümdə gəldiyim nəticədi...Yadımdadı, bu haqda məqalə də yazmışdım. Sevinə-sevinə redaksiyaya apardım...
 
 -İndi götürüb verərəm KQB-yə, dərini soyallar! – Redaktor gözümün qabağında dəyişib ayrı adama oxşadı ...Redaksiadan doğrudan da dərisi soyulmuş kimi çıxdı m...Aradan gör nə qədər keçib, də bu cür suallar içində, amma heç kim heç nə aydınlaşdıra bilmədi, kimsəsiz kimi, düşüncəmizi ot-əncər basdı, nə dedilər, hə, dedik, Budu, elə indi keçdiyimiiz yerlərin-yurdların adları, hamısı bizim dildədi, niyə bizim dildədi? Erməni yerli xalq olsaydı, bu adlar onun dilində yaranmazdı mı ...? Beş il mən dedim, Balacahunlu müəllim ağzımın vurdu...
 
@@ -70,7 +70,7 @@ Nə isə, heç yerdə bu suallara cavab verən olmadı, amma gördüyünüz kimi
 
 səsləriylə adımı çəkdilər, “turki dığa...” Mən türk adı olan yerdə adımı neynirəm... erməni yaddaşında qalan ilişkimiz... Fikirlər doğrudan da yorur məni, başımdan atmaq istəyirəm.
 
-Pəncərəni bir az da araladım, dağların havasını illər boyu gözlədiyim adamın gəlişi kimi duydum, bir azdan dağların görünəcək, başımı sığalladılar elə bil. Avtobusda gördüyüm xəyalımda bir də canlandırdı m.
+Pəncərəni bir az da araladım, dağların havasını illər boyu gözlədiyim adamın gəlişi kimi duydum, bir azdan dağların görünəcək, başımı sığalladılar elə bil. Avtobusda gördüyüm xəyalımda bir də canlandırdım.
 
 Hə, biri elə həmən papaqçı Apeddi, tanımadı məni, tanımaz, hardan tanısın, aradan gör neçə il keçib...
 
@@ -89,7 +89,7 @@ millətsən?
 Kəndə kimi elə Qaraca müəllimin
 soruşduq.
 
--Biz türk deyə bilmərik, yığışdırın belə axmaq sualları ! - Qaraca müəllim elə qışqırırdı səsi kəndin o biri başında da eşidilirdi, elə bil Qaraca müəllimin gözə görünməz quyruğu varmış, qapı arasında qalmışdı . Qışqı rı b-bağırdı, sonra iniltiyə bənzər səslər çıxartdı, nə dediyi anlaşılmadı .
+-Biz türk deyə bilmərik, yığışdırın belə axmaq sualları ! - Qaraca müəllim elə qışqırırdı səsi kəndin o biri başında da eşidilirdi, elə bil Qaraca müəllimin gözə görünməz quyruğu varmış, qapı arasında qalmışdı . Qışqırıb-bağırdı, sonra iniltiyə bənzər səslər çıxartdı, nə dediyi anlaşılmadı .
 
 -Bəs nə millətik, müəllim, musurmanıq?
 
@@ -159,9 +159,9 @@ qarşısındakı dəftərçədən oxudu, qanrılıb arxada qalan yollara baxdı,
 
 -Ermənistan kimi, heç Gürcüstan da yoxmuş ki? - dedi.- Belə qurtarır Gurcustan? - əlindəki dəftərçəyə baxdı, - Səfərli, Muğanlı, Mığı rlı, Oruzman...
 
--Necə başlayırsa, elə də qurtarı r...Gürcüstan bunnan artıq deyil, harasınnan baxırsan bax. -
+-Necə başlayırsa, elə də qurtarır...Gürcüstan bunnan artıq deyil, harasınnan baxırsan bax. -
 
-Papaqçı Apedin səsi dəyişməmişdi, həmin səsdi, on il, iyirmi il bunnan qabağın səsi. Dönüb saqqallını n əlindəki dəftərçəni göstərdi, - Nə axtarırsınız...? Ermənistanı axtarırsınız? Sizin istədiyiniz şəkildə Ermənistan yoxdu, hə, kağız var, vəssalam, kilsə kitabları ndadı Ermənistan, Böyük Ermənistan, get, nə qədər istəyirsən, oxu, amma elə belə axtarma, tapammazsan...
+Papaqçı Apedin səsi dəyişməmişdi, həmin səsdi, on il, iyirmi il bunnan qabağın səsi. Dönüb saqqallının əlindəki dəftərçəni göstərdi, - Nə axtarırsınız...? Ermənistanı axtarırsınız? Sizin istədiyiniz şəkildə Ermənistan yoxdu, hə, kağız var, vəssalam, kilsə kitabları ndadı Ermənistan, Böyük Ermənistan, get, nə qədər istəyirsən, oxu, amma elə belə axtarma, tapammazsan...
 
 -Du inçes asum, ay mard ?!
 
@@ -283,7 +283,7 @@ aşıqların qaragül dərisindən tikilmiş balaca qala divarlarına bənzəyə
 
 Avtobusa bir dəstə alabəzək qlz qalxdı, xınalı əllərində xonça var, xonçadakı fəsəlidən,
 
-qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladı lar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeri yib pəncərədən yolun qırağındakı
+qatdamadan, şəkərburadan, yağlı kökədən oturanlara payladı lar...Saqqallı gənc götürmək istəmədi. Qızın biri irəli yeriyib pəncərədən yolun qırağındakı
 
 qayanı göstərdi, xalçalar, kilimlər, farmaşlar
 

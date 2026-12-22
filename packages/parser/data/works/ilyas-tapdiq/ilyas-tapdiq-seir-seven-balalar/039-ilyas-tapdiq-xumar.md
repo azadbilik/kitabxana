@@ -32,7 +32,7 @@ Xalam gətirmiş dünən.
 Qalxsa birdən havaya,
 Tutammazsan onu sən.
 Cırmaqlayıb üzünü
-Məs tan alar əlindən.
+Məstan alar əlindən.
 Alıb verərəm əgər
 Şarı məstanım alsa,
 Kim düşürər bəs onu

@@ -35,7 +35,7 @@ Leytenant köşkün arxasında durub onu gözləyir, o isə yaxınlaşırdı. Ti
 
 – Yox, sağ olun, anamgil nigaran qalar, gedim, bəlkə hələ yatmayıblar... - Ayağa qalxanda leytenant da durub stoldan aralandı, hədə ilə baxan gözlərini ona zilləyib dedi:
 
-– Hə, gec də olsa, evə getməkdə yaxşı eləyirsən. - Canı yananlıqla onu gözdən keçirdi.
+– Hə, gec də olsa, evə getməkdə yaxşı eləyirsən. - Canıyananlıqla onu gözdən keçirdi.
 
 Şahin çox solmuş, arıqlamışdı. Dodaqlarının qanı qaçıb, gözləri yumulurdu. Üstü-başı əzik-üzük idi. Pencəyinin altından görünən köynəyinin bir vaxt ağ olduğuna güman gəlməzdi.
 

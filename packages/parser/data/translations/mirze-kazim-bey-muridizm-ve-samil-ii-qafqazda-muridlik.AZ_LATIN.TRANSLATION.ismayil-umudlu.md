@@ -49,7 +49,7 @@ Beləliklə, əgər Dağıstanda 500 il əvvəl müridlər mövcud idisə və or
 
 a) güclü dini mövqeyi; b) təriqət barədə bilikləri; c) soyuqqanlı və sarsılmaz igidliyi olan adamın hüzuruna gəlmək kifayət edirdi.
 
-Birinci və sonuncu Dağıstanda nadir hal deyildir, lakin hakimiyyət məqsədlərinə qovuşmaq üçün gözəl bir si lah olaraq ikincini də onlara birləşdirmək lazımdır; müridizmə rəsmi və ya siyasi xarakter vermək üçün əldə bəhanə olmalı idi. Bu məsələni gözdən keçirək.
+Birinci və sonuncu Dağıstanda nadir hal deyildir, lakin hakimiyyət məqsədlərinə qovuşmaq üçün gözəl bir silah olaraq ikincini də onlara birləşdirmək lazımdır; müridizmə rəsmi və ya siyasi xarakter vermək üçün əldə bəhanə olmalı idi. Bu məsələni gözdən keçirək.
 
 Biz yuxarıda qeyd etdik ki, rahiblik qardaşlığı müsəlman Şərqində ilk vaxtlardan mürid adını daşıyıb və rahib zümrəsindən ayrılıqda da müridlər vardı: bunlar hər zaman sayca xeyli çox olublar. Təriqətdə azçox yüksək mövqeyə çatan və rəsmi ordenlərdən birinə mənsub olmayan adamların da müridləri olurdu. Bu ruhani şəxslər sırasından olan və əksərən imam-rəbbani Şeyx Əhməd soyundan gələn Buxara işanlarının bütün Türküstanda və müsəlman Hindistanında müridləri vardı və bu gün də var. İyirmi il olar bundan əvvəl Xokand xanının elçisi qismində Rusiya sarayına gələn və hazırda Buxarada yaşayan İşan Sahibzadə Qufranullahın Türküstanda və Rusiya tatarları arasında 40 000 müridi vardır. Onlar ona hörmət edir və tam səmimi olaraq ehtiramını saxlayırdılar. Fəqət bu müridçiliyə pis niyyətlərin kölgəsi düşmür: o, təriqətin zərərsiz, hətta faydalı olan təməllərinə söykənir.
 

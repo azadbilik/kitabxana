@@ -1369,7 +1369,7 @@ O qədim, möhtəşəm abidələrdən
 Düşən kərpiclərin dərdi kimindir?
 
 Nə qədər güclüsən, ey qadir insan,
-Ö zün bir yanasan, əzmin bir yana.
+Özün bir yanasan, əzmin bir yana.
 Nə qədər acizsən, əsir olursan
 Özün öz əlinlə yaratdığına...
 

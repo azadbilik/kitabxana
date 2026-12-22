@@ -41,7 +41,7 @@ Açılası tilsimtək
 Açıl, bənövşəm, açıl!
 
 Gül, avazım ucalsın,
-Düyün fikrim uc alsın!
+Düyün fikrim ucalsın!
 Qaşqabaq töküb dünya,
 Açıl, eyni açılsın:
 Açıl, bənövşəm, açıl!

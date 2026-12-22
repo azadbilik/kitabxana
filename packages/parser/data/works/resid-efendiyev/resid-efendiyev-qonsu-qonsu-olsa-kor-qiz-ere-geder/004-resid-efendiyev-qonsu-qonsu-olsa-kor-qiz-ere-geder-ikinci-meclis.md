@@ -83,7 +83,7 @@ Dayan, a qızmış, a di nə deyəsən deginən... görək nə xəbərnən gəlm
 
 Bu qızmışa baxsana... Gör sözünü deyir ki, görək bu sayaq niyə baş yarır. Göz çıxardır.
 
-*Mələk töyşüyünü dərə-dərə yan pörtü yerə uzanıb gülümsünür*
+*Mələk töyşüyünü dərə-dərə yanpörtü yerə uzanıb gülümsünür*
 
 **Sona xanım**
 

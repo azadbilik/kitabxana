@@ -151,7 +151,7 @@ Sərxoşluq zamanı ülfət edirkən
 Qarı bir cam kimi düşdü əlindən.
 
 Qırıldı onların arzu şüşəsi,
-Pozuldu bir anda şahın nəş əsi.
+Pozuldu bir anda şahın nəşəsi.
 
 Güclə haray saldı o qoca arvad:
 "Şirincan, öldürdü, gəl, dadıma çat!"

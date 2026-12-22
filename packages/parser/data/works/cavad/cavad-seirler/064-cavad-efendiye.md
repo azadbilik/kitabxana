@@ -11,7 +11,7 @@ order: 64
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8Ff%C9%99ndiy%C9%99'
 status: DRAFT
 ---
-Dəng eyləm ə məni artıq qalmamış
+Dəng eyləmə məni artıq qalmamış
 Ehtiyacım cənnətinə, əfəndi!
 Hanı səndən huri satın alanlar?
 Onlar gəlsin xidmətinə, əfəndi!

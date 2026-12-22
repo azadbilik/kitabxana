@@ -94,7 +94,7 @@ Komendant fikirləşdi.
 
 – Sizin təklifinizi, - dedi, - komendantlığa çatdıra bilərəm. Ancaq əlimdə sübut, etimad olsa, daha yaxşıdır. Çünki komendantlıq sizə bəslədiyim etibar və əmniyyətə dəlil istəyəcəkdir. Buna görə də mən radio vasitəsilə əhaliyə müraciət etmənizi məsləhət görürəm.
 
-– Cənab zabit, - dedim, - məni bərkə qısnamayın, bolşevik müs təntiqinin əlindən təzəcə qurtarmışam, mümkünsə, dincəlmək istəyirəm.
+– Cənab zabit, - dedim, - məni bərkə qısnamayın, bolşevik müstəntiqinin əlindən təzəcə qurtarmışam, mümkünsə, dincəlmək istəyirəm.
 
 Komendant susdu. Başını aşağı salıb hirslə icazənamə yazdı.
 

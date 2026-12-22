@@ -146,7 +146,7 @@ Axşam üstü şahzadə Rüstəmin otağına gələndə gördü ki, o qabağına
 
 Alı dedi:
 
-– Şahzadə Rüstəm gərək məni bağışlayasan. Sapa mun juq düzmək qız işidi. Mən gedim yatım səhər tezdən dur malıyam.
+– Şahzadə Rüstəm gərək məni bağışlayasan. Sapa munjuq düzmək qız işidi. Mən gedim yatım səhər tezdən durmalıyam.
 
 Alı gedəndə bir munjuq götürüb qabaq dişinin arasına qoydu. Çünki qabaq dişlərində bir az seyrəklik var idi. Şahzadə Rüstəm gəlib əhvalatı anasına nəql elədi. Anası onu fikrindən yayındırmaq üçün dedi:
 
@@ -207,6 +207,6 @@ Gülənə bir ovuj atıram mən.
 
 Şahzadə Rüstəm belə deyəndə qız gülüb qaşdı. Şahzadə rüstəm dişindəki munjuqdan tanıdı onu. O fərəhindən bütün munjuqları qızlara payladı. Şahzadə Rüstəm ordan düz evlərinə qayıtdı.
 
-Şahzadə Rüstəm evə gəlib məsələni anasına nəql elədi. Padşahın arvadı gedib ərini əhvalatdan hali etdi. Padşah o saat əmr etdi bir gəjavə qurulsun. Elə ki, gəjavə quruldu, onnar qız gilin evlərinə yola düşdülər. Anasından razılıq alıb qızı padşahın oğluna aldılar. Qızı gəjavəyə mindirib şahzadə Rüstəmin vilayətinə gətirdilər. Burada padşah oğluna qırx gün, qırx gejə elədi.
+Şahzadə Rüstəm evə gəlib məsələni anasına nəql elədi. Padşahın arvadı gedib ərini əhvalatdan hali etdi. Padşah o saat əmr etdi bir gəjavə qurulsun. Elə ki, gəjavə quruldu, onnar qızgilin evlərinə yola düşdülər. Anasından razılıq alıb qızı padşahın oğluna aldılar. Qızı gəjavəyə mindirib şahzadə Rüstəmin vilayətinə gətirdilər. Burada padşah oğluna qırx gün, qırx gejə elədi.
 
 Göydən üç alma düşdü. Biri mənim, biri nağıla qulaq asannarın, biri də istəmirəm deyib bajadan baxannarın.

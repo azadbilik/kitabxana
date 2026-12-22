@@ -48,7 +48,7 @@ Fərzixanovun mövizəsinə baxan kim idi! Sərrafların biri o birindən insafs
 
 – Elə olar ha, dünya başına deyil! Tavarişlərin axır-uxurudu! Daha keçmiş ola! Sabah yarımdünya gəmilər gəlib Odesdə, Batumda dayananda, uzaqvuran toplar guruldayanda görüm bolşeviklərin harayına kim gələcək!
 
-Həmin günlər Fərzixanov əskinaslarını sandıqdan çıxarıb ipək kimi ütüləyir, çin-çin büküb bağlayırdı: "Nikolayın puluna söz yoxdur. Üç yüz illik padşahlıq eləyən bir imperatorun pulu da batarm ı?"
+Həmin günlər Fərzixanov əskinaslarını sandıqdan çıxarıb ipək kimi ütüləyir, çin-çin büküb bağlayırdı: "Nikolayın puluna söz yoxdur. Üç yüz illik padşahlıq eləyən bir imperatorun pulu da batarmı?"
 
 Ancaq həmişə olduğu kimi bu bayram da uzun sürmədi. Kerzondan bir şey çıxmadığını görəndə Fərzixanov yenə sərrafların qapısını döyməli oldu.
 
@@ -64,7 +64,7 @@ Ancaq həmişə olduğu kimi bu bayram da uzun sürmədi. Kerzondan bir şey ç�
 
 – Soruşmamışam. İmperator hökumətini özün tap soruş, əgər tapa bilsən, soruş!
 
-Fərzixanov müsahibinin,üzünə nifrətlə baxıb, düz qayıtdı: "B əyəm, dünya başınadı, Kerenski odur, Parisdə gur-gur guruldamır? Yaranallar sərhəddə qoşun yığmır? Dünya başlı -başınadı bəyəm? O boyda ölkə lütqomlara qalacaq?.."
+Fərzixanov müsahibinin,üzünə nifrətlə baxıb, düz qayıtdı: "Bəyəm, dünya başınadı, Kerenski odur, Parisdə gur-gur guruldamır? Yaranallar sərhəddə qoşun yığmır? Dünya başlı -başınadı bəyəm? O boyda ölkə lütqomlara qalacaq?.."
 
 Hitler Sovet ölkəsinə hücum edəndə Fərzixanov yenə bayram libası geydi. Əskinaslarını bir də sayıb yoxladıqdan sonra arvadına dedi:
 

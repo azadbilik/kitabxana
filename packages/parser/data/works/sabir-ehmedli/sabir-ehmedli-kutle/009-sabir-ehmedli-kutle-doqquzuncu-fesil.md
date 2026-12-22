@@ -197,7 +197,7 @@ Lap qabaqdan, tə'tilin gecə-gündüz getdiyini bildiyim gündən mənim könl�
 
 – Bu təbii artımdır. Hər kəs indi özündən bir meydan-ca böyükdür. Milyon nəfəsli, bir ürəklidir.
 
-– Bilirəm, şairliyin də var... Amma şair olsan da, özünü meydanda şair cildində göstərmə. Mən burada alovlu nitqlər söyləyən, yanıb-yaxılan şairlərin səmimiyyə tinə inanmıram.
+– Bilirəm, şairliyin də var... Amma şair olsan da, özünü meydanda şair cildində göstərmə. Mən burada alovlu nitqlər söyləyən, yanıb-yaxılan şairlərin səmimiyyətinə inanmıram.
 
 – Mən də. Bircə Bəxtiyar Vahabzadə ilə Sabir Rüstəmxanlıdan başqa. Qalanlar oynayırlar. Hökumətlə xalq arasında gəzişir, hansından daha artıq xal toplayacağı ilə vurnuxurlar. Bu nümayiş sayasına ad qazanan, ev alan, vəzifə güdənlər var.
 

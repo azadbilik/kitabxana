@@ -32,7 +32,7 @@ Dağ-daşından uçsun duman.
 
 Qara geysini xain insan!
 
-*Məstur qadın paltarı geyinmiş Tərxa nı gətirib bağçanın kənarında olan ağac*
+*Məstur qadın paltarı geyinmiş Tərxanı gətirib bağçanın kənarında olan ağac*
 *altında saxlayır. Tərxan bağçada qılınc oynadan Nüşabəyə həsrətlə baxır.*
 
 Məstur

@@ -11,7 +11,7 @@ order: 29
 sourceNote: 'https://www.kitabxana.net/files/books/file/1259951834.pdf#page=46'
 status: DRAFT
 ---
-Cəmadi yəs-saninin on doqquzunda düşənbə günü maarifin təravici yolunda elə bir binagüzarlıq olunub ki, İran tarixində bunun misli yada düşmür.
+Cəmadiyəs-saninin on doqquzunda düşənbə günü maarifin təravici yolunda elə bir binagüzarlıq olunub ki, İran tarixində bunun misli yada düşmür.
 
 Həmin gün millətin təlaşı və hökumətin müsaidəti sayəsində qərar qoyulub şəhri-Təbrizdə və Azərbaycanın sair şəhərlərində və qəryələrində min iki yüz təzə mədrəsə təsis olunsun: beş yüz mədrəsə Təbrizdə və yeddi yüz mədrəsə kənar nöqtələrdə.
 

@@ -134,7 +134,7 @@ Bəd heybət ərəbin lağ-lağ sözündən
 Məcnunun sinəsi od tutdu həmən.
 
 Yenə ahlar çəkdi o birdən-birə,
-Düşdü üzü qoylu quş kimi yerə.
+Düşdü üzüqoylu quş kimi yerə.
 
 O qədər döydü ki, başını daşa,
 Qızardı gül kimi daş başdan-başa.

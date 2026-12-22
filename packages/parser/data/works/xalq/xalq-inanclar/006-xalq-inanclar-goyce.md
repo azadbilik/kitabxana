@@ -427,7 +427,7 @@ Qulaxda cingilti olanda kiminsə həmin adam haqqında danışdığı güman edi
 
 Göz qapaxlarının səyriməsi pis əlamət hesav olunar. Buna görə də səyriyən göz qapağına dərhal qırmızı rəngli sap yapışdırardılar. Bununla gözlənilən təhlükənin sovuşduğu güman olunardı.
 
-Yazda ilk göy gurultusu vaxtı qaşığı dam üstə atallar. Qaşıx üzü qoylu düşüfsə, bolluq, əksinə düşüfsə, qıtdıx olajağına işarədi.
+Yazda ilk göy gurultusu vaxtı qaşığı dam üstə atallar. Qaşıx üzüqoylu düşüfsə, bolluq, əksinə düşüfsə, qıtdıx olajağına işarədi.
 
 Süfrəyə duz töküləndə evdə qalmağal düşər, – deyiflər. Dərhal o duzun üstünə bir tikə qənd qoyallar kı, hər şey dava-şavasız qurtarsın.
 

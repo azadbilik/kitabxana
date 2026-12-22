@@ -122,7 +122,7 @@ Hay vermədi.
 – Eşidirəm.
 – Əlim qalıb ürəyimin üstə. Oğlandan nigaranam. Kiçik oğlumdan. «Qorki»də işlər yaxşı deyil. Bu cavanların hay-harayı huşumu çəkib oraya aparır. Oğlanın hərbi qulluğu olduqca çətin keçir... Böyükdən qurtarıb, kiçikdən ilişsəm, heç nə. Sənsən, mənəm, makinadır; əllərim çırpır, gözümün önündə sən — Meydandakı sən, qulağım telefonda!
 Aşağı «Abşeron», yuxarı — «Azərbaycan» mehmanxanası səmtdən axışıb gəlir, kütlə-kütləyə qovuşurdu. İzdiham şişir, köpürürdü.
-Yuxarıdan iri bir dəstənin qabağı açıldı. Sıx cərgələrlə, təpərlə irəliləyirdilər. Meydandan alqış qop du, gələnləri salamladılar. Bunlar bayaq Adaş müəllimin Nərimanov prospektində gördüyü tələbə dəstələriydi, indi gəlib yetişirdilər.
+Yuxarıdan iri bir dəstənin qabağı açıldı. Sıx cərgələrlə, təpərlə irəliləyirdilər. Meydandan alqış qopdu, gələnləri salamladılar. Bunlar bayaq Adaş müəllimin Nərimanov prospektində gördüyü tələbə dəstələriydi, indi gəlib yetişirdilər.
 Tələbələr ilk cərgələrə, bölmələrə doğru yönəldilər. Kütlə, camaat aralanıb, onlara yol verdi. Yumruqlar göydə oynadı.
 Nümayişin üçüncü günü idi. Hökumət Evinin eyvanı, qənşəri, tağbənd divarlar, dənizqırağı xiyabanla meydanın qovuşduğu yerdən qalxan hündür şəbəkə şüarlar, çağrışlarla bəzənmişdi. Xitabət kürsüsünün surahısı üstə bir heykəl-büst qoyulmuşdu. Orada, xitabət kürsüsündə təlaş duyulurdu. Nümayiş başçıları dolanır, oradan bölmələrə tapşırıqlar verir, bu başdan o birinə cumurdular.
 İlk cərgələrdən səsləndilər:

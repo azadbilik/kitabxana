@@ -239,7 +239,7 @@ Qafam öylə fəna bir halda dönüyor ki, nə yazdığımı və nə yazacağım
 
 Cənabi-Haqq öz birliyi hörmətinə bu nakam cavanın cənazəsi üzərində paralanan sinələrə, qoparılan saçlara, tökülən göz yaşlarına, sızlayan yürəklərə mərhəmət buyurub da onu, o namurad bəndəsini dəryayi-ehsan və kərəminə qərq eyləsin.
 
-Əgər günahı var isə, öz lütfilə, öz böyüklüyilə bağışlasın. (Ami n...)
+Əgər günahı var isə, öz lütfilə, öz böyüklüyilə bağışlasın. (Amin...)
 
 *11 mayıs 1912 sənə*
 *Hüseyn Cavid*

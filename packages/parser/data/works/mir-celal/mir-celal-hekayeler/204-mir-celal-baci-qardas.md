@@ -106,7 +106,7 @@ Biz yolu keçdik, indiki həmkarlar binasının qabağı ilə sahilə tərəf ge
 
 Mən gözləyirdim ki, qız nə deyəcək. O isə dinmir, mənim danışmağımı gözləyirdi, mənim deməyə bir sözüm yox idi. Bəlkə hərif məni yoxlayır, "hərəkətə gətirmək" üçün susurdu. Bu intizarlı sükut uzun sürmədi, qız mənim darıxdığımı hiss edib dilləndi:
 
-– B əlkə mənimlə bir neçə addım atmaq istəmirsiniz? Sizə eyib gəlmir ki?
+– Bəlkə mənimlə bir neçə addım atmaq istəmirsiniz? Sizə eyib gəlmir ki?
 
 – Xeyr, xoşdur.
 
@@ -158,7 +158,7 @@ Dünyanın işi belədir...
 
 Bu fikirlər məni sevindirmir, fərəhləndirmir, əksinə, kədərləndirir, düşündürür, daha da ciddi məsuliyyətə, insanlığa çağırırdı. Qət etmişdim ki, bu qızın nəyə ehtiyacı olsa, kömək etməliyəm! Lap neçə tutsa, bunun naharma əsirgəməməliyəm, bəlkə mağazadan istədiyi ətir və başqa şeylər də almalıyam?!
 
-Onu da gizlətmirəm ki, belə hallarda oxucularımın xəyalına gələnlər mənim də fikrimdən keçməmiş deyildi. Belə cavan, gözəl qız ilə gəz mək, kəlmə kəsmək, söhbət eləmək mənə nə qədər xoş idi. Ancaq əvvəl dediklərim də mənim zehnimdə, vicdanımdan gələn bir səs kimi qızğın hisslərimi cilovlayırdı. Mən indi, hər şeydən əvvəl, etibar edilən bir müəllim idim, xalq müəllimi! Ehtiyac, məcburiyyət qarşısında qalan bir qızın fəlakətindən istifadə etmək, onu təklifə çəkmək, hətta adi, sıravi bir insan üçün nə qədər çirkinlik, alçaqlıq olar. Handa qalmış müəllim! Məndə bir yəqinlik hasil olub ki, bu qız məni təmiz, nəcib adam hesab eləyib, müəllim olduğuma inanıb, ona görə də dərdini deməyi qət edib. Bu məqamda mən də insanlıq etməli, bunun zənnini doğrultmalıyam. Adıma layiq olmalıyam.
+Onu da gizlətmirəm ki, belə hallarda oxucularımın xəyalına gələnlər mənim də fikrimdən keçməmiş deyildi. Belə cavan, gözəl qız ilə gəzmək, kəlmə kəsmək, söhbət eləmək mənə nə qədər xoş idi. Ancaq əvvəl dediklərim də mənim zehnimdə, vicdanımdan gələn bir səs kimi qızğın hisslərimi cilovlayırdı. Mən indi, hər şeydən əvvəl, etibar edilən bir müəllim idim, xalq müəllimi! Ehtiyac, məcburiyyət qarşısında qalan bir qızın fəlakətindən istifadə etmək, onu təklifə çəkmək, hətta adi, sıravi bir insan üçün nə qədər çirkinlik, alçaqlıq olar. Handa qalmış müəllim! Məndə bir yəqinlik hasil olub ki, bu qız məni təmiz, nəcib adam hesab eləyib, müəllim olduğuma inanıb, ona görə də dərdini deməyi qət edib. Bu məqamda mən də insanlıq etməli, bunun zənnini doğrultmalıyam. Adıma layiq olmalıyam.
 
 Burada da bir xalq məsəli yadıma düşür: yoldan ötən atlının şikəst, zarıltılı bir naxoşa rəhmi gəlir. Naxoş xahiş edir ki, atlı onu götürsün. Atlı düşüb naxoşu mindirmək istəyəndə naxoş cəld atın üstünə qalxır, cilovu boşaldır, at sahibini yerdə qoyub çapır. At sahibi arxadan baxa-baxa qalır.
 

@@ -56,7 +56,7 @@ status: DRAFT
 
 **Mirzə Səməd**. Heyf ki, mən dəftərxananı buraxıb gedə bilmədim. Yəqin gözəl nitqlər söyləndi.
 
-İs kəndərzadə. Bəli, mərkəzdən gələn inspektor göyçək danışdı. Mən də bir neçə söz dedim. Danışdığım yerdə gözüm Molla Talıba sataşdı. Bir kənardan durub dəvə nalbəndə baxan kimi tamaşa eləyirdi. (Əyləşir yerində, şikayətçilərə) Di gəlin görüm, dərdiniz nədir? (Qadına) Bacı, qabaqca sən gəl.
+İskəndərzadə. Bəli, mərkəzdən gələn inspektor göyçək danışdı. Mən də bir neçə söz dedim. Danışdığım yerdə gözüm Molla Talıba sataşdı. Bir kənardan durub dəvə nalbəndə baxan kimi tamaşa eləyirdi. (Əyləşir yerində, şikayətçilərə) Di gəlin görüm, dərdiniz nədir? (Qadına) Bacı, qabaqca sən gəl.
 
 **Qadın** (qabağa yeriyir). Ay oğul, mənim, ayıb olmasın, bir qızım var, on yaşı ola, ya olmaya. Özünü də kənddə məktəbə qoymuşam. İmdi mənim kişim deyir, gərək qızı ərə verim. Deyirəm, ay kişi, bir insafın olsun, mürüvvətin olsun. Qoy bir az oxusun, böyüsün. On yaşında uşağı sən hara ərə verirsən? Deyir, olmaz ki olmaz. İmdi, budur, neçə gündür, ağacın birini itdə eləyib, birini məndə. Axır labüd qalıb, yanına gəlmişəm.
 
@@ -92,13 +92,13 @@ status: DRAFT
 
 **Qoca** (qabağa gəlir). Ay oğul, mənim, ayıb olmasın, üç oğlum var, üçünü də evləndirmişəm. İmdi əkin yerimiz azlıq eləyir. Kənd komitəsinə neçə dəfə getdim-gəldim, əlac olmadı. İmdi səni deyib gəlmişəm. Yazasan qonşumuzdakı xali yerdən bir az kəsib bizə versinlər.
 
-İs kəndərzadə. Əlinizdə nə qədər yer var?
+İskəndərzadə. Əlinizdə nə qədər yer var?
 
 **Qoca**. Olar bir üç çuvalın yeri.
 
 **İskəndərzadə**. (katibə). Yoldaş Mirzə Səməd, götürün bunların kənd şurasına yazın ki, buna, arvad və uşaqlarına nüfuz hesabı ilə nə qədər yer düşürsə, müəyyən edib versinlər. (Mirzə başlayır yazmağa.) Dayı, sən get, arxayın ol.
 
-Qo c a. Ömrün uzun olsun. Sənə bu qoca canım Qurban. (Katibə) Mirzə, kağızı yaz ver, elə özüm aparım.
+Qoca. Ömrün uzun olsun. Sənə bu qoca canım Qurban. (Katibə) Mirzə, kağızı yaz ver, elə özüm aparım.
 
 **Mirzə Səməd**. Budur, əlimdə yazıram. Dayan qurtarım, qol çəkdirim, apar.
 
@@ -186,7 +186,7 @@ Qo c a. Ömrün uzun olsun. Sənə bu qoca canım Qurban. (Katibə) Mirzə, kağ
 
 **Qoca**. Oğul, deginən məni burada öldürüb, əziyyətdən qurtarsınlar.
 
-İs kəndərzadə. Yox, sənin üçün ölüm səadətdir. Səni öldürən sənə böyük iltifat etmiş olar. Özün fikir elə, gör sənin vücudun bir güllənin qiymətinə dəyərmi? Sənə böyük tənbeh, səni bu halətdə qoymaqdır ki, ömrüyün axırınadək avara dolanıb, köhnə hökumətin qayıtmasına müntəzir olasan. Get buradan, get, get. (Zəng çalır, milisioner daxil olur.) Bu kişini aparıb, qədim xanlıq meşənin ortasında yola buraxıb, qayıdarsan.
+İskəndərzadə. Yox, sənin üçün ölüm səadətdir. Səni öldürən sənə böyük iltifat etmiş olar. Özün fikir elə, gör sənin vücudun bir güllənin qiymətinə dəyərmi? Sənə böyük tənbeh, səni bu halətdə qoymaqdır ki, ömrüyün axırınadək avara dolanıb, köhnə hökumətin qayıtmasına müntəzir olasan. Get buradan, get, get. (Zəng çalır, milisioner daxil olur.) Bu kişini aparıb, qədim xanlıq meşənin ortasında yola buraxıb, qayıdarsan.
 
 **Milisioner**. Baş üstə. Gedək, qoca.
 

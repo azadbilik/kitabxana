@@ -118,7 +118,7 @@ Uzun kişi qımışdı. Gözləri alacalandı, səsinə qəzəb gəldi:
 
 İki ay sonra məni məhkəməyə çağırdılar. Xalq iclasçısı kimi, mən bir cinayət işinin mühakiməsində iştirak etməli idim. Məhkəmə sədri işlə məni tanış eləyəndə dedi:
 
-– Q eyrət məsələsi! Qardaş bacıya qəsd eləyib. Qız indi ölüm yatağındadır.
+– Qeyrət məsələsi! Qardaş bacıya qəsd eləyib. Qız indi ölüm yatağındadır.
 
 Məhkəmə iclası açılanda müqəssir kürsüsündə uzun kişinin oturduğunu gördüm. Sədrin sözü yadıma düşdü: "Qeyrət məsələsi!"
 
@@ -126,11 +126,11 @@ Müqəssir dindirilməmiş, sorğu-sual başlanmamış cinayət işinin süjeti 
 
 Məhkəmə sədri "qeyrət” sözünü təkrar elədi. Mən təshih verdim:
 
-– Q eyrət sözünü beləsinə (mən işarə ilə müqəssiri göstərirdim) isnad eləmək insafdankənardır. Bunun cinayətində turşumuş qeyrət iş görüb.
+– Qeyrət sözünü beləsinə (mən işarə ilə müqəssiri göstərirdim) isnad eləmək insafdankənardır. Bunun cinayətində turşumuş qeyrət iş görüb.
 
 Sən demə, bu termin məsələsi sədri də düşündürürmüş.
 
-– Ə lb ət ki, istilahı düz işlətmək gərək.
+– Əlbət ki, istilahı düz işlətmək gərək.
 
 – Turşuqeyrət.
 
@@ -140,7 +140,7 @@ Sədr bunu dedi, mənim rəyimə müntəzir dayanıb üzümə baxdı. Mən təsd
 
 Pis ad deyil!
 
-– D ürüst xasiyyətnamədir.
+– Dürüst xasiyyətnamədir.
 
 Sədr katibə işarə elədi. O da tələsik yazdı:
 

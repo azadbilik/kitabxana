@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Bir il bundan əvvəl bir səhər erkən
 Günəş üfüqlərə sırma düzərkən,
-İşıqlar zülməti saldı kəm əndə.
+İşıqlar zülməti saldı kəməndə.
 Günəşlə bərabər oyandın sən də.
 Yuyundun, darandın, qarlar kimi saf,
 Tellərin sığallı, gözlərin şəffaf;

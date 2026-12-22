@@ -70,7 +70,7 @@ Aleksey Osipoviç sözünə ara verib, müsahibini süzdü, sonra kənd evlərin
 
 – Nə mənası var?
 
-– Heç olmasa tanış ola rıq, görərik nə canlı-cinlidir.
+– Heç olmasa tanış olarıq, görərik nə canlı-cinlidir.
 
 Onlar kəndin ortasından keçən əyri yolla məscidə sarı irəlilədilər. Hava isti idi. Aleksey Osipoviç pencəyini soyunub çiyninə salmışdı. Əlindəki dəsmalla tez-tez alnının, üzünün tərini silirdi. Yolun az qala topuğa çıxan narın tozu onun çəkmələrini və şalvarını bomboz etmişdi. Əlindəki iri ağac ona qəribə bir görkəm verirdi. Yəqin elə buna görə də qara damların həyətinə toplaşan uşaqlar bic-bic gülür, bu topasaqqal kişinin haradan gəldiyini və kim oldugunu bilmək istəyirdilər. Bunu Aleksey Osipoviç özü də duymuşdu. Ancaq heç nəyə fikir vermir, hətta zarafata salıb Əhmədə göz vurur, "sənin keçisaqqal bir rusla yol getməyinə gülürlər", - deyə uşaqları göstərirdi.
 

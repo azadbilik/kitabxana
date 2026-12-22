@@ -21,7 +21,7 @@ status: DRAFT
 
 **Komsomolçu**. Yoldaşlar! Bu gün cəmi dünya proletarlarının böyük bayramıdır. Bu gün dünyanın hər yerində işçilər, kəndlilər əllərində qırmızı bayraqlar: “Yaşasın hürriyyət! Yaşasın əmək azadlığı! Yaşasın dünya inqilabı! Yaşasın beynəlmiləl!” – deyə on minlərlə, küçələrə, meydanlara çıxıb qışqırırlar. Avropa məmləkətlərində işçilər zavodçuların, fabrikantların əllərində, kəndlilər mülkədarların əllərində qul olub işləməkdədirlər. Milyonlarca işsiz qalanların bu gün bayram ocağı boşdur. Bunların hamısının ümidləri dünya inqilabında və
 
-Şu ralar İt ti f a qın d a dır. Yaşasın hamı proletarları əzabdan qurtaran dünya inqilabı! Ura!..
+Şuralar İt ti f a qın d a dır. Yaşasın hamı proletarları əzabdan qurtaran dünya inqilabı! Ura!..
 
 **Camaatvəpionerlər** (qışqırırlar). Ura!..
 
@@ -139,7 +139,7 @@ Tarıqulunun evi. Fatmanisə cəhrə əyirir, hərdənbir ah çəkir.
 
 **Fatmanisə**. Yazıq dedin qoydun? Yazıq günə qaldım, yamanca yerdə axşamladım.
 
-Ta rıqulu (daxil olur). Arvad, nə olubdur ki, yaman yerdə axşamlayasan?
+Tarıqulu (daxil olur). Arvad, nə olubdur ki, yaman yerdə axşamlayasan?
 
 *Fatmanisə ərini görüb, gözləri böyümüş halda bir az ərinin üzünə mat*
 *baxdıqdan sonra qışqırıb özünü bir küncə soxur, başlayır titrəməyə.*

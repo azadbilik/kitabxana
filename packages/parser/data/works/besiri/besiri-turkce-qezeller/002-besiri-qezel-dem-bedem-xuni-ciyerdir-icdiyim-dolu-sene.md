@@ -12,7 +12,7 @@ order: 2
 sourceNote: 'https://archive.org/details/basiri-divan/page/n189'
 status: PUBLISHED
 ---
-Dəm bədəm xuni-ciyərdir içdiyim dolu sənə.
+Dəmbədəm xuni-ciyərdir içdiyim dolu sənə.
 Gözlərim cami dolubdur dostum yahu sənə.
 
 Mahın ol üzümi var kim, öykünə ruxsarına,

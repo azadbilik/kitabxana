@@ -23,7 +23,7 @@ Mən heç zarafat-zad eləmirəm və sözün doğrusunu deyirəm. Çünki hələ
 
 * * *
 
-Zarafat kənarda qalsın, mən qorxuram ki, İran azərbaycanlıları deyələr ki, Culfadan başlamış, bir tərəfi Savuc bulaq İran Kürdüstanı: Həmədan, Qəzvin, ta gəldi çıxdı Gilana və şimal tərəfdə Şura Azərbaycanına qədər, belə bir məmləkətin – ki, adı İran Azərbaycanıdır, – cəmi əhalisinin ana dili türk dilidir və turk dili də olmalıdır.
+Zarafat kənarda qalsın, mən qorxuram ki, İran azərbaycanlıları deyələr ki, Culfadan başlamış, bir tərəfi Savucbulaq İran Kürdüstanı: Həmədan, Qəzvin, ta gəldi çıxdı Gilana və şimal tərəfdə Şura Azərbaycanına qədər, belə bir məmləkətin – ki, adı İran Azərbaycanıdır, – cəmi əhalisinin ana dili türk dilidir və turk dili də olmalıdır.
 
 * * *
 

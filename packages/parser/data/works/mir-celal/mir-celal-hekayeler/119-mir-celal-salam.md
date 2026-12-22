@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Vağzal səkisinin enli, daş pilləkənlərindən enib uzaqlaşanda, köç yolunun başına çıxanda Salamın ürəyi döyündü. Buraya iri, yeyin və bərk addımlarla yeriyərək, ətrafındakı hər şeyə etinasız olan ucaboy gənc əsgər atəşi azalmış maşın kimi yavaşıdı və yerişini dəyişdi. O yalnız yerişini yox, duruşunu, baxışını, hərəkətini, fikir-xəyalını da dəyişdi.
 
-Atəşi... yox, atəşi azalmadı. İgidlər damarında yanan bu atəş istiqamətini dəyişdi. Alov Salamın qəlbinə axdı. Əsgər sinəsində yeni, isti bir hərarət duydu. Şiddətli və sərt boranlar qoparaq, ilıq yaz günəşinin hərarəti ilə köpürüb oyanan və çoxdan quruyub saxladığı bitkilərə: "Ç ıxın!" – deyən məhsuldar şum zəmiləri Salamın yadına düşdü. Ona elə gəldi ki, sinəsindən isti qalxır, ürəyindəkilər-buradan apardığı və sağ-salamat qaytarıb gətirdiyi bütün hisslər bahar suları kimi qaynamaq, aşıb-daşmaq istəyir.
+Atəşi... yox, atəşi azalmadı. İgidlər damarında yanan bu atəş istiqamətini dəyişdi. Alov Salamın qəlbinə axdı. Əsgər sinəsində yeni, isti bir hərarət duydu. Şiddətli və sərt boranlar qoparaq, ilıq yaz günəşinin hərarəti ilə köpürüb oyanan və çoxdan quruyub saxladığı bitkilərə: "Çıxın!" – deyən məhsuldar şum zəmiləri Salamın yadına düşdü. Ona elə gəldi ki, sinəsindən isti qalxır, ürəyindəkilər-buradan apardığı və sağ-salamat qaytarıb gətirdiyi bütün hisslər bahar suları kimi qaynamaq, aşıb-daşmaq istəyir.
 
 Müharibə meydanlarında, ölüb-öldürmək çağlarında hökm və hərəkəti ilə səngər yaran, səflər pozan və böyük dəstələri təhlükələrdən xilas edən topçu zabit indi öz qapılarında bir uşaq kimi donub durmuşdu. Bilmirdi nə etsin, haradan başlasın.
 

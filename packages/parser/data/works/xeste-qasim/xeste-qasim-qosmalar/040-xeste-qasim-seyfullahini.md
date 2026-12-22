@@ -11,7 +11,7 @@ order: 40
 sourceNote: 'https://az.wikisource.org/wiki/%C5%9Eeyfullah%C4%B1n%C4%B1'
 status: DRAFT
 ---
-Qəzəb nak olanda, heydarı kərrar,
+Qəzəbnak olanda, heydarı kərrar,
 Kafərə yetirdi seyfullahını.
 Cəbrayil şapərin salmasa yerə,
 Zülfüqar kəsərdi gavu mahını.

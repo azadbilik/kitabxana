@@ -47,7 +47,7 @@ status: DRAFT
 
 **Sayad** (onun başına qapaz vurur). Di öl, canın çıxsın! Get odunçu ağana papiros al.
 
-**Hafizəxanım** (məclisin dalından). Əmrah, ay Əmra h!
+**Hafizəxanım** (məclisin dalından). Əmrah, ay Əmrah!
 
 **Əmrah**. İndi bu başladı. Çor Əmrah, dərd Əmrah! Əmrahın oğlu ölsün.
 

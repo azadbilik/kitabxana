@@ -51,7 +51,7 @@ Bir nəfər cavabında durub deyərdi:
 
 – Heç mənim xoşuma gəlmir. Deyəsən o da qoçuluq fikrinə düşübdür.
 
-Mənim yanımdan bu gün belə təşəxxüslə ötdü ki, guya alçaq dağları o yaradıbdır. Papağı endirib gözünün üstünə, təmkinlə qədəmlərin ataraq yeriyir, guya bu adamları gözü görmür. Ona bir qulaq burması eyb eləməz.
+Mənim yanımdan bu gün belə təşəxxüslə ötdü ki, guya alçaq dağları o yaradıbdır. Papağı endirib gözünün üstünə, təmkinlə qədəmlərin ataraq yeriyir, guya bu adamları gözü görmür. Ona bir qulaqburması eyb eləməz.
 
 Sabahdan şəhərə bir xəbər düşəcəkdi ki, filan oğlu filankəsi bu gecə öldürüblər.
 

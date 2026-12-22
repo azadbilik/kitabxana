@@ -197,7 +197,7 @@ Seylab duta fəzayi-hamun.
 Düşmən dura ta ki, cüstü cuyə,
 O ləşkəri bu sərü o sərdar,
 Yox olmağı lazım eylər əfkar.
-Qılduqda sitarə sər büləndi,
+Qılduqda sitarə sərbüləndi,
 Bu söz şəhin oldu dil pəsəndi.
 Durdu əyağə o bəhri-mövvac,
 Dutdu yüzə rahi-qətlü tarac.

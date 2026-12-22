@@ -31,7 +31,7 @@ Xəstə degil, yazıq insan əsirdi!
 
 Doğmaz oldu artıq sağlıq yıldızı,
 Ay görmədik, gecə saydıq yüdızı!
-Nədon gəlm əz, Allah, səhərin qızı?
+Nədon gəlməz, Allah, səhərin qızı?
 Gülsün ki, yolçular yol üstündədir,
 Bən ağlaram, çünki könlüm xəstədir.
 Bir xəstə ki, yazıq yol üstündədir!

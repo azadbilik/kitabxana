@@ -131,7 +131,7 @@ Alpis qancıl, ona söz – möz çatmadı,
 Hər dillinin uyuşu var, yaxşı pis.
 
 Besyar çıxdı dağ döşünə, yaylağa,
-Üzü quylu o sərildi torpağa,
+Üzüquylu o sərildi torpağa,
 Ağlar, ağlar əl gəzdirdi otlağa,
 Hər dillinin uyuşu var, yaxşı, pis.
 
@@ -148,7 +148,7 @@ Sınsın onun qanadının lələyi,
 Mindiyarın açsın gülü, çiçəyi,
 Hər dillinin uyuşu var, yaxş, pis.
 
-Besyar üç gün üzü quylu uzandı,
+Besyar üç gün üzüquylu uzandı,
 Hamı baxdı, ağlamaqdan usandı,
 Dürdüncü gün çatdı göyə qız andı,
 Bulud gəldi, yay silkəndi, yazlandı,

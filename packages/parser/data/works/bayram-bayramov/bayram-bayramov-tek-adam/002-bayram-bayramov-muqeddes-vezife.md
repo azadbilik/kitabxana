@@ -1005,7 +1005,7 @@ Mühəndis tikintinin hər tərəfini dolandı, hər qoyulan daşa, palçığa, 
 
 Usta daşı düz qoyduğunu iddia edəndə, Bəhram prorabı çağırdı:
 
-– O tağa hörülən ortadakı daş səncə düzmü qoyulub?
+– Otağa hörülən ortadakı daş səncə düzmü qoyulub?
 
 Prorab gözünü qıyaraq, başını o yan, bu yana əyib diqqətlə baxdıqdan sonra, ustanın sözünü təsdiq etdi. Bəhram tarazı götürüb daşı yoxladı. Daşın gözlə çox çətin müəyyən ədilə biləcək dərəcədə çölə meyilli olduğunu sübut ətli:
 

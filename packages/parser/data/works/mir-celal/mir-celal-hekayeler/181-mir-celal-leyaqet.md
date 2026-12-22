@@ -69,7 +69,7 @@ Tələbə şirin danışdığı, misal təhlil etdiyi yerdə mən yavaşca onun 
 
 Özündən əvvəlki nömrələrə baxıb tələbəyə qiymət yazmaq müəllim üçün böyük qəbahətdir. Öz dərsini, sənətini sevməyənlər, yoxlamada özünü zəhmətə salmaq istəməyənlər, tələbəsini tanımayanlar belə hərəkət edə bilərlər.
 
-Belə müəllimə tələbənin də ehtiramı olmaz. Mən bu dəfə qəsdən zaçot kitabçasını bir dekan kimi nəzərdən keçirməyə məcbur oldum, çünki aşkar görürdüm ki, yanılmışam, tələbəyə haqsızlıq eləmişəm. Tə ləbə də nəcib, mərifətli olub səsini çıxarmayıb. Nömrə davası döyən gənclər var axı!
+Belə müəllimə tələbənin də ehtiramı olmaz. Mən bu dəfə qəsdən zaçot kitabçasını bir dekan kimi nəzərdən keçirməyə məcbur oldum, çünki aşkar görürdüm ki, yanılmışam, tələbəyə haqsızlıq eləmişəm. Tələbə də nəcib, mərifətli olub səsini çıxarmayıb. Nömrə davası döyən gənclər var axı!
 
 Mən burada təəccüblü bir mənzərə gördüm. Tələbə bütün dərslərindən, bir mənim dərsimdən başqa əla almışdı. Mən o zaman buna üç vermişdim.
 

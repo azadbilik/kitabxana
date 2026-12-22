@@ -50,7 +50,7 @@ Firidun məndən ayrılsa da, zehnim uzun müddət ondan ayrıla bilmədi. Pedaq
 
 O zaman həvəsdən gözümə yuxu getməzdi. Səhərin tez açılmasını, zəngin çalınmasını səbirsizliklə gözlərdim. Əlimdə sinif jurnalı qapıdan içəri girmək, lövhədə yazdığım sözləri uşaqlara oxutmaq, təkrarlatmaq, yazdırmaq, sonra dəftərləri yığıb düzəltmək, gecə hamı şirin yuxuda ikən uşaq dəftərlərinin vərəqləri arasında səhv axtarmaq, şagirdlərlə danışmaq mənə nə qədər ləzzət verərdi!
 
-Onlar – boy sırası ilə oturub sinif otağını dolduran məsum baxış lı, zirək, duru səsli uşaqlar indi gör nə boyda igid adamlar olmuşlar! Doğrudanmı onların, hər biri Firidun kimi düşüncəli, mədəniyyət adamı, ev-eşik sahibi olmuşdur?
+Onlar – boy sırası ilə oturub sinif otağını dolduran məsum baxışlı, zirək, duru səsli uşaqlar indi gör nə boyda igid adamlar olmuşlar! Doğrudanmı onların, hər biri Firidun kimi düşüncəli, mədəniyyət adamı, ev-eşik sahibi olmuşdur?
 
 * * *
 

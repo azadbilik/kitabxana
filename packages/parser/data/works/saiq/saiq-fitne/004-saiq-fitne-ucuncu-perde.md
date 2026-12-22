@@ -15,7 +15,7 @@ status: DRAFT
 *Səhnə vəzirin sarayını təsvir edir. Sağda ikimərtəbəli evin eyvanı. Solda qırx*
 *pilləkən. Pilləkən başında bir otaq. Yaz fəsli. Həyət güllük, çiçəklikdir.*
 
-Gövh ər
+Gövhər
 
 Qalx, Fitnə, Afətlə bəzənin bir az;
 
@@ -145,13 +145,13 @@ Fitnəyə gətirdin bunu, ya mənə?
 Qoca
 Ananı qızından kim ayıra bilər?
 
-Gövh ər
+Gövhər
 Baba can, qəlbimi dəlir bir nəştər.
 
 Qoca
 Xeyir olsun!
 
-Gövh ər
+Gövhər
 Könlümə yatmır toy-bayram,
 Bu gün süfrəmizə qonaqdır Bəhram.
 

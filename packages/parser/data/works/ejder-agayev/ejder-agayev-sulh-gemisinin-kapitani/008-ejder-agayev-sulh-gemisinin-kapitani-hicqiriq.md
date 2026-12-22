@@ -15,7 +15,7 @@ Güldəstə xala oğlu Mehdini səslədi:
 
 – Ay oğul, get bibingildən süd gətir.
 
-Mehdi evə girib bir parça çörək kəsdi. Yeyə-yeyə yola düşdü. Kənar yola çıxmayıb, arxdan bibisigilin bağına adladı. Uzaqdan iri gövdəli ağacın al tına düşmüş qırmızı almalar onun diqqətini cəlb etdi. Çatan kimi iki alma götürüb hərəsini bir cibinə saldı. Elə bil hıçqırıq onun əyilməsini gözləyirmiş, qalxan kimi hıçqırmağa başladı: kık, kık. Elə hıçqıra-hıçqıra da bibisinin yanına gəldi. Süd aldı. Getmək istəyirdi ki, gözləmədiyi bir hadisə baş verdi. Bibisi üzünü Mehdiyə tutub dedi:
+Mehdi evə girib bir parça çörək kəsdi. Yeyə-yeyə yola düşdü. Kənar yola çıxmayıb, arxdan bibisigilin bağına adladı. Uzaqdan iri gövdəli ağacın altına düşmüş qırmızı almalar onun diqqətini cəlb etdi. Çatan kimi iki alma götürüb hərəsini bir cibinə saldı. Elə bil hıçqırıq onun əyilməsini gözləyirmiş, qalxan kimi hıçqırmağa başladı: kık, kık. Elə hıçqıra-hıçqıra da bibisinin yanına gəldi. Süd aldı. Getmək istəyirdi ki, gözləmədiyi bir hadisə baş verdi. Bibisi üzünü Mehdiyə tutub dedi:
 
 – Bala, niyə oğurluq etmisən, ayıb deyilmi?
 

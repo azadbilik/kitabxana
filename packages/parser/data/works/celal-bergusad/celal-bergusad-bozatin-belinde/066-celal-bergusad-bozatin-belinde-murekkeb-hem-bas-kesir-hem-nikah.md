@@ -17,7 +17,7 @@ Səlim bəyin kabineti qazamatla üzbəüz idi. Pəncərələri Həcər xanımı
 
 Səlim bəy kreslodan fikirli halda qalxıb pəncərənin qalın, yaşıl pərdələrini əsəbi halda yana çəkdi. Otağa gur işıq doldu. Həsrət qarışıq bir düşüncə içərisində qazamata baxdı. Dəmir qapının ağzında bir neçə silahlı keşikçi dayanmışdı, tərpənmirdilər, sanki daşa dönmüşdülər. Həcər xanım bilək boyda barmaqlıqdan yapışıb Gorusun şiş dağlarının döşü ilə ağaran yollara baxır, ürəkdən gələn bir səslə yanayana oxuyurdu:
 
-Qazamata çəkib qazax hasarı, Dərd yandan çevrəmə vurulub barı, Dəmi rdi qapısı, dövrə divarı, Gözümü dikmişəm yollara, Nəbi! Bəs nacan çıxasan yollara, Nəbi!
+Qazamata çəkib qazax hasarı, Dərd yandan çevrəmə vurulub barı, Dəmirdi qapısı, dövrə divarı, Gözümü dikmişəm yollara, Nəbi! Bəs nacan çıxasan yollara, Nəbi!
 
 Qazamatın anı tikmə qaladı, Ürənik doludur, ahı naladı, Səlim də bir yandan aman baladı, Göz yaşım dönübdür sellərə, Nəbi! Bəs haçan gələrsən yollara, Nəbi!
 

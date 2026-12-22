@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Əhvalat vaqe olur Bakıda, “Kommunist” qəzeti idarəsində. Səhər alaqaranlıqda. Pərdə açılınca səhnədə kimsə görünmür. Tərcüməçilər otağının açıq pəncərəsindən qatışıq bir taqım gurultular eşidilməkdədir.*
 
-**Səhnəarxasındansəslər**. Yaxşı alma! Yaxşı alma! Yablok X o roşi! Taza kök, isti qutab! Ay uşaq, milis gəlir! Isti noxud! Adə, milis gəldi... (Bu qarışıq gurultular oyunun sonunadək mütəmadi davam edir).
+**Səhnəarxasındansəslər**. Yaxşı alma! Yaxşı alma! Yablok Xoroşi! Taza kök, isti qutab! Ay uşaq, milis gəlir! Isti noxud! Adə, milis gəldi... (Bu qarışıq gurultular oyunun sonunadək mütəmadi davam edir).
 
 *Bu aralıq geniş kürəkli bir tatar arvadı şotka və xəkəndaz ilə içəri girir və ağzında*
 *mızıldanaraq, otaqları süpürməyə başlayır. Ardınca çiynində süd*
@@ -48,11 +48,11 @@ status: DRAFT
 
 **Əhməd**. A şto?
 
-Qad ın. Sekretar, sekretar!
+Qadın. Sekretar, sekretar!
 
 **Əhməd**. Ya! Nu?..
 
-Qad ın. A tovariş Aqakişiyev? Slovom, seqodnya u vas poluçka budet!..
+Qadın. A tovariş Aqakişiyev? Slovom, seqodnya u vas poluçka budet!..
 
 **Əhməd**. Ne znayu, nu!.. (O biri otağa keçir və mütəmadiyən səsi eşidilir.) Ali! Məmmədəli! Yəqub! Akif! Fatma! Azim! Çortovoy materi! Bərbad ediblər.
 
@@ -61,7 +61,7 @@ Qad ın. A tovariş Aqakişiyev? Slovom, seqodnya u vas poluçka budet!..
 
 Tamara Dmitriyevna. Opyat ne qorit! Pryamo bezobraziye (Pudramudrasını çıxarıb boyanmağa başlayır.)
 
-A k if (əlində bir stəkan çay və yarım çörək olaraq içəri girir; otaqları gəzdikdən sonra Nemətə yanaşır). Heç kəs gəlməyib (deyə keçir və otaqları gəzib kimsəni görmədiyindən Nemətin yanına qayıdır.) Xəbərin yoxdur ki? Axşam burada qiyamətdi!
+Akif (əlində bir stəkan çay və yarım çörək olaraq içəri girir; otaqları gəzdikdən sonra Nemətə yanaşır). Heç kəs gəlməyib (deyə keçir və otaqları gəzib kimsəni görmədiyindən Nemətin yanına qayıdır.) Xəbərin yoxdur ki? Axşam burada qiyamətdi!
 
 **Nemət** (soyuq bir maraqla). Yox. Nolubdur?
 
@@ -72,19 +72,19 @@ A k if (əlində bir stəkan çay və yarım çörək olaraq içəri girir; otaq
 
 Ə z im. Nemət! Spişkə varındır, bir-iki dənə ver. Köpək oğludur yalan deyən, göndərmişəm, hindi gətirərlər, verərəm sənə.
 
-Ak i f. Əzim! Yallah, yallah! Xəbərin yoxdur ki? Axşam qiyamətdi. Küçədə iki piyan urus keçirdi. Biri vayladı, qapımıza dəydi. Gördü mən baxıram, düz getdi.
+Akif. Əzim! Yallah, yallah! Xəbərin yoxdur ki? Axşam qiyamətdi. Küçədə iki piyan urus keçirdi. Biri vayladı, qapımıza dəydi. Gördü mən baxıram, düz getdi.
 
 Ə z im. Yağın o nisyə içib... Görəsən bu gün pul verəcəklər? Pryamo
 
 bezobraziye. Şopenğauer yaxşı deyir ki, adamın pulu olmayanda iştahası da olmur. Səhər-səhər çay içməmiş gəlmişəm. O arvad hanı? Şəmsülnisa! (Çağırır.)
 
-Ak i f. Ay Əzim! Bu Şopenğauer hansı kitabda deyir?
+Akif. Ay Əzim! Bu Şopenğauer hansı kitabda deyir?
 
 Ə z im. Köpək oğludur yalan deyən. Get oxu da. Nəyə gülürsən? Hi... hi... sən malçişkasan, yumurtadan dünən çıxmışsan.
 
 *Cavadlı içəri girib oturur. Akif onun yanına qaçır.*
 
-Ak i f. Oho! Yallah, yallah! Xəbərin yoxdur ki? Qiyamətdir. Əzim deyirdi Şopen... nə bilim nəmənə, nəmənə. Deyir ki, adam acıyanda iştahası olmur. Dedim ay Əzim, bu harada yazılıb? Cinləndi. Qiyamətdir. Hə, xəbərin yoxdur ki? Axşam iki piyan urus keçirdi...
+Akif. Oho! Yallah, yallah! Xəbərin yoxdur ki? Qiyamətdir. Əzim deyirdi Şopen... nə bilim nəmənə, nəmənə. Deyir ki, adam acıyanda iştahası olmur. Dedim ay Əzim, bu harada yazılıb? Cinləndi. Qiyamətdir. Hə, xəbərin yoxdur ki? Axşam iki piyan urus keçirdi...
 
 **Nemət**. Cavadlı, materialı gətirdin?
 
@@ -105,18 +105,18 @@ Ca vadlı. Ay Abdulla əfəndi, burada səkkiz yüz sətir materialdır; balaca 
 
 **Məmmədəli**. Qeyd nömrəsi burdadır.
 
-A k if (qaça-qaça gəlir). Adə, vaxsey, vaxsey... Xəbəriniz yoxdur ki? Qəzetin atasını yandırıblar. Kişi altına arvad qoyublar, arvad altına kişi! Kişi şəklinin altına arvad adı, arvad adı altına kişi adı çıxıb. Vaxsey, vaxsey! Hindi Əhməd qiyamət qoparacaq!...
+Akif (qaça-qaça gəlir). Adə, vaxsey, vaxsey... Xəbəriniz yoxdur ki? Qəzetin atasını yandırıblar. Kişi altına arvad qoyublar, arvad altına kişi! Kişi şəklinin altına arvad adı, arvad adı altına kişi adı çıxıb. Vaxsey, vaxsey! Hindi Əhməd qiyamət qoparacaq!...
 
 **Məmmədəli**. Hanı o qəzet? Yəqin genə sterotipçi kefli imiş, şəkilləri qatışdırıbdır.
 
 *Bu vaxtadək gələn adamların hamısı otağın bir qapısından girib o biri*
 *qapısından çıxırlar. Çadralı bir qadın içəri girir.*
 
-Qad ın. Ay qərdəş, burda kimə şikayət eləyirlər?
+Qadın. Ay qərdəş, burda kimə şikayət eləyirlər?
 
 Ca vadlı. Nə şikayət?
 
-Qad ın. Mənim kişim gedib bir başqa arvad alıb. Indi...
+Qadın. Mənim kişim gedib bir başqa arvad alıb. Indi...
 
 Ca vadlı. Yaxşı, o biri otağa gediniz. Əməkçi şöbəsinə. Gəliniz göstərim...
 
@@ -152,7 +152,7 @@ Durub qadının qabağına düşür. O biri qapıdan iki kəndli girir, Əzimə 
 
 **Məmmədəli**. Adə, nə vurhavurdur genə? (İçəri girir.) Deyir bəs Qlier kontrabasda çargah oxuyur, hə? Niyə, yaman olmaz!
 
-A k if (qaçaraq). Xəbəriniz yoxdur ki, bir arvadın əri gedib bir də arvad alıbdır...
+Akif (qaçaraq). Xəbəriniz yoxdur ki, bir arvadın əri gedib bir də arvad alıbdır...
 
 **Yazı** (başını qapıdan çıxarır). Tahirov, telefon!
 
@@ -162,7 +162,7 @@ A k if (qaçaraq). Xəbəriniz yoxdur ki, bir arvadın əri gedib bir də arvad 
 
 M ir heydər. Cəfər, telefona! (İçəri girərək) Telefona!
 
-Ak i f. Məmmədəli, arvad telefona çağırır.
+Akif. Məmmədəli, arvad telefona çağırır.
 
 M ir heydər. Əsəd, telefona!
 
@@ -226,11 +226,11 @@ Ca vadlı. Haradan. Heç başlamamışıq ki...
 
 **Məmmədəli**. Adə, genə artistləri dəyişik saldınız, bir bilmədik kim kimi yaxşı deyir?
 
-Ak i f. Xəbəriniz yoxdur ki?..
+Akif. Xəbəriniz yoxdur ki?..
 
 **Xəlil**. Şübhəsiz, bu gün biz Hüseynağa və Bülbülü Avropa aktyorları ilə qiyas edəcək olursaq, bəlkə də heç birinin aktyor olmadığı mühəqqəq görünmüş olur. Lakin...
 
-Ak i f. Necə? Nöşün? Hər ikisi yaxşı artistdir. Əsəd. Hər ikisi xarabdır?
+Akif. Necə? Nöşün? Hər ikisi yaxşı artistdir. Əsəd. Hər ikisi xarabdır?
 
 **Cəfər**. Hər ikisi yaxşıdır!
 
@@ -298,7 +298,7 @@ Ca vadlı. Mən dünən Çemberlen yazmışam, amma yoldaş sözü yazmamışam.
 
 **Əhməd**. Kakoy redaktor?
 
-Qad ın. Tovariş Aqakişiyev!
+Qadın. Tovariş Aqakişiyev!
 
 Ə z im. Tovariş, on redaktor vozduşnoy qazetı.
 
@@ -306,7 +306,7 @@ Qad ın. Tovariş Aqakişiyev!
 
 **Əhməd**. Gör, ada, köpək oğlunun qoduğu nə xalet ediyor? Habib Almaniyada oturmuş, bunun burada yediyi nanaya bax!
 
-Qad ın. Slovom, on mne doljen za...
+Qadın. Slovom, on mne doljen za...
 
 Əl i. On uyexal!
 
@@ -326,7 +326,7 @@ Ca vadlı. Vaxsey, neçə səhifədir o?
 
 Əl i. Məni çağırsalar, de yoxdur.
 
-Ak i f. Əli... telefona!..
+Akif. Əli... telefona!..
 
 Əl i. Genə kimdir o? Deyəydin yoxdur də. (Gedir.)
 
@@ -364,11 +364,11 @@ Ca vadlı. Yoldaş Qədir, bu gün ayın... neçəsidir? Bu vaxtadək...
 
 **Mahmud** Sadıqov (Qədirin çiyni üzərindən). Kassada siçan oynayır.
 
-A k if (qaçaraq gəlir). Xəbəriniz yoxdur ki? Əli telefonu sındırdı, trubkanı-zadı vurdu yerə. (Deyib qayıdır.)
+Akif (qaçaraq gəlir). Xəbəriniz yoxdur ki? Əli telefonu sındırdı, trubkanı-zadı vurdu yerə. (Deyib qayıdır.)
 
 **Qədir**. Yaxşıdır də. Gündə ustaya bir ətək pul veririk.
 
-Ak i f. Adə, vaxsey, Əli genə dəli olub stolları qırdı çatdı.
+Akif. Adə, vaxsey, Əli genə dəli olub stolları qırdı çatdı.
 
 **Əli** (yüyürərək gəlib Məmmədəlinin boynuna sarılır). O Bayadera!.. (Oxuyur, Məmmədəlini öpür.)
 
@@ -376,7 +376,7 @@ Məmmədə li. Dayan, ay Əli, iş rəsmidir.
 
 Əl i. Molçat!.. Laç!.. Vot tebe!.. (Şkafa bir təpik çəkir, üstündəki kağızlar tökülür.)
 
-Məmmə dəli (telefonu götürür). 10-40...
+Məmmədəli (telefonu götürür). 10-40...
 
 Ya z ı. Ponedelnikdir. Smiritelni rubaşka götürüm.
 
@@ -448,7 +448,7 @@ kimi malçişkalara dərs verərəm.
 
 **Cavadlı** bariton ilə səs verir. Xor ilə yas marşı.
 
-Ak i f. Vaxsey, Əhməd gəldi.
+Akif. Vaxsey, Əhməd gəldi.
 
 **Əhməd**. Yahu, bu nə?
 
@@ -486,7 +486,7 @@ Ca vadlı. Olmaz ki, sonra oxuyasan?
 
 **Əsəd** Əyyubi. O divar, o divar o divarın dibində... O divar, o divar vız gəlir bizə, vız...
 
-A k if (qaçaraq gəlir). Xəbəriniz yoxdur ki?.. (Əhmə di görüncə birdən sözünü saxlayır və Əhmə də yanaşaraq) Əhməd yoldaş, xəbəriniz yoxdur ki? Axşam burada qiyamət idi. Səkimizdən iki piyan urus keçirdi. Biri valayladı, qapımıza dəydi. Gördü mən baxıram, düz getdi.
+Akif (qaçaraq gəlir). Xəbəriniz yoxdur ki?.. (Əhmədi görüncə birdən sözünü saxlayır və Əhmə də yanaşaraq) Əhməd yoldaş, xəbəriniz yoxdur ki? Axşam burada qiyamət idi. Səkimizdən iki piyan urus keçirdi. Biri valayladı, qapımıza dəydi. Gördü mən baxıram, düz getdi.
 
 **Əhməd**. Nə oldu? Bu Qadırın Allah bəlasını versin!
 
@@ -527,7 +527,7 @@ Ca vadlı. Hələ ikiyə 10 dəqiqə vardır ki!
 
 **Mahmud**. Siz öləsiniz, atamın goru üçün ki, onu da qayınatamın pulundan verəcəyəm.
 
-A k if (gəlir). Xəbəriniz yoxdur ki? Əli Əzimin balığını oğurlayıb yedi!
+Akif (gəlir). Xəbəriniz yoxdur ki? Əli Əzimin balığını oğurlayıb yedi!
 
 *Bu aralıq Əl i qaçır, Əsəd Əyyubi ardınca yüyürür.*
 
@@ -543,11 +543,11 @@ A k if (gəlir). Xəbəriniz yoxdur ki? Əli Əzimin balığını oğurlayıb ye
 
 **Əsəd**. Cəfər, zəngi bas, kabablayaq.
 
-A k if (qaçır). Xəbəriniz yoxdur ki? Mahmud əlli manat pul gətirir.
+Akif (qaçır). Xəbəriniz yoxdur ki? Mahmud əlli manat pul gətirir.
 
 Ə z im. Siz öləsiniz, köpək oğludur yalan deyən, mənim 46 manat borcum var, bu günə söz vermişəm, gərək aparıb verəm.
 
-Ak i f. Onda olmaz ki, hələ o əlli manatın hamısını verək sənə?
+Akif. Onda olmaz ki, hələ o əlli manatın hamısını verək sənə?
 
 Ə zi m. Sən səsini kəs! Sən malçişkasan. Mən sənin tayın deyiləm. Mənim oğlumun nəvəsi səndən iki yaş da böyükdür.
 
@@ -599,7 +599,7 @@ Ca vadlı. Di, yaxşı, hər kəs öz istədiyini desin. Başlayın.
 *Əli Kərimov Tamara Dmitriyevnanı qucmuş bir halda dayanmış, Cəfər bir*
 *stulda oturmuş, ayaqlarını da o biri stula qoymuş, Cavadlı da stulu döyür.*
 
-Ak i f. Xəbəriniz yoxdur ki? Mahmud gəlir, pul gətirir.
+Akif. Xəbəriniz yoxdur ki? Mahmud gəlir, pul gətirir.
 
 **Xəlil**. Ay uşaqlar, siz allah məni düşürün!
 

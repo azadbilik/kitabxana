@@ -243,7 +243,7 @@ Qadının səsini eşidən yasovullar təkrar güllə yağdırmağa, qapıpənc�
 
 Adamların gözü qapıya, içəriyə enən birpilləli astanaya dikildi. Güman edirdilər ki, "qaçaq" koldan çıxan yaralı aslan kimi, qanı axaaxa qapıda görünəcək, tüfəngi şaqqıltı ilə yerə atıb, əllərini göyə qaldıracaqdır...
 
-Bu gözləmə bir an çəkdi, qapıda heç nə görünmədi. Bəndalı buradan salamat çıxmayacağını yəqin etmiş, axırıncı gülləni özünə saxlamışdı. Ancaq anasına, bu dəhşətli mənzərəyə şahid olmasın deyə, neçə dəfə təklif etdi ki, çıxıb getsin. Məsmə razı olmadı, nəinki razı olmadı, ilk dəqiqələrdə Məsmədə olan vahimə uçub getmişdi. İndi o, özü də hiss etmədən oğlunun mərd və cəsur köməkçisinə çevrilmişdi. Pəncərə qabağına sandıq itələyir, qatardan patron verir, oğlunun boğazdan sel kimi axan tərini silir, su verirdi. "Sənsiz mən yaşamamışam, yaşamaram!". "Əvvəl mənə bir güllə vur, sonra nə olar-olar!.." Əlinin üstünü yalayıb keçən güllədən sonra qan görünməsin deyə sol qolunu qoynunda gizlətmişdi. Bəndalı isə düşməndən aman istəyib ananı həyətə buraxmaq, xilas etmək fikrində idi. Bir də ürəyinə gəlirdi ki, bunlar, Nikolay məmurları, namərd cəlladdırlar. Kim bilir, aldadıb anamı da, əliyalın qadın xaylağım da vurarlar. Çəpərlər dalında isə kənd camaatından adam çoxalmışdı. Burada Bəndalının igidliyinə sevinənlər də, ona mümkün kömək üçün çarə arayanlar, "qaçağı tutmaqda" pristava tərəf olub özünü gözə soxmaq istəyənlər də, sadəcə tamaşa ilə maraqla nanlar da var idi. Yasovullar acıqlanıb camaatı qovmaq istəsələr də, intizar və həyəcan hamını bürümüşdü. Kənddən, şəhərdən xəbər tutan axıb gəlirdi. Atışmanın şirin yerində çəpərlərdə hərəkət oldu, adamlar aralandı. Tahirzadənin səsi eşidildi:
+Bu gözləmə bir an çəkdi, qapıda heç nə görünmədi. Bəndalı buradan salamat çıxmayacağını yəqin etmiş, axırıncı gülləni özünə saxlamışdı. Ancaq anasına, bu dəhşətli mənzərəyə şahid olmasın deyə, neçə dəfə təklif etdi ki, çıxıb getsin. Məsmə razı olmadı, nəinki razı olmadı, ilk dəqiqələrdə Məsmədə olan vahimə uçub getmişdi. İndi o, özü də hiss etmədən oğlunun mərd və cəsur köməkçisinə çevrilmişdi. Pəncərə qabağına sandıq itələyir, qatardan patron verir, oğlunun boğazdan sel kimi axan tərini silir, su verirdi. "Sənsiz mən yaşamamışam, yaşamaram!". "Əvvəl mənə bir güllə vur, sonra nə olar-olar!.." Əlinin üstünü yalayıb keçən güllədən sonra qan görünməsin deyə sol qolunu qoynunda gizlətmişdi. Bəndalı isə düşməndən aman istəyib ananı həyətə buraxmaq, xilas etmək fikrində idi. Bir də ürəyinə gəlirdi ki, bunlar, Nikolay məmurları, namərd cəlladdırlar. Kim bilir, aldadıb anamı da, əliyalın qadın xaylağım da vurarlar. Çəpərlər dalında isə kənd camaatından adam çoxalmışdı. Burada Bəndalının igidliyinə sevinənlər də, ona mümkün kömək üçün çarə arayanlar, "qaçağı tutmaqda" pristava tərəf olub özünü gözə soxmaq istəyənlər də, sadəcə tamaşa ilə maraqlananlar da var idi. Yasovullar acıqlanıb camaatı qovmaq istəsələr də, intizar və həyəcan hamını bürümüşdü. Kənddən, şəhərdən xəbər tutan axıb gəlirdi. Atışmanın şirin yerində çəpərlərdə hərəkət oldu, adamlar aralandı. Tahirzadənin səsi eşidildi:
 
 – Ay bimürvətlər, qadın xaylağmın günahı nədir? Hansı dində, hansı tarixdə, hansı millətdə görünüb ki, bala üçün ananı da gülləyə tutasan. Bəs namus harda qaldı?
 
@@ -285,7 +285,7 @@ Bu dəfə Mələknisə yox, lap 8 yaşlı bir uşaq, çaydan su götürməyə g�
 
 Uşaq anasına, anası qonşusuna, qonşusu qonşusuna. Axırda söz Mələknisəyə çatdı. "Xalam bildi, aləm bildi." Bayaqdan "Qaçağı qaçırdan Tahirzadə olub. Gərək naçalnikin hüzurunda cavab versin", - deyə atını sağa-sola oynadan Kəblə İsrafil bu xəbəri eşidən kimi, dəstəsini çəkib dəyirman altını gülləyə basdı, aşağı-yuxarı yollar kəsildi. Nişan verilən yerə dolu kimi güllə yağdı.
 
-Burada Bəndalınm vəziyyəti daha ağır idi. Burada daha nə ağac var idi, nə daldalanacaq, nə də gecə qaranlığı. Doğrudur, ağaclar ara sından nişanladığı bir yasovulu vurmuşdu, birinin də əlindən elə vurmuşdu ki, tüfəngi çaya düşmüşdü. Həmin tüfəngin daşa dəyib çaya düşdüyünü Bəndalı özü gördü. Bunun dalınca söyüş eşidildi, atışma gücləndi. Bəndalınm patronu qurtarmış, özünü də qan aparıb taqətdən salmışdı. Dörd bir tərəfdən yağan güllələr onun vücudunu çoxdan parçalamışdı. Handan-hana güllə açılmadığını, suyun qızardığını görəndən sonra yasovullar yaxınlaşmağa cəsarət etdilər.
+Burada Bəndalınm vəziyyəti daha ağır idi. Burada daha nə ağac var idi, nə daldalanacaq, nə də gecə qaranlığı. Doğrudur, ağaclar arasından nişanladığı bir yasovulu vurmuşdu, birinin də əlindən elə vurmuşdu ki, tüfəngi çaya düşmüşdü. Həmin tüfəngin daşa dəyib çaya düşdüyünü Bəndalı özü gördü. Bunun dalınca söyüş eşidildi, atışma gücləndi. Bəndalınm patronu qurtarmış, özünü də qan aparıb taqətdən salmışdı. Dörd bir tərəfdən yağan güllələr onun vücudunu çoxdan parçalamışdı. Handan-hana güllə açılmadığını, suyun qızardığını görəndən sonra yasovullar yaxınlaşmağa cəsarət etdilər.
 
 Bəndalınm meyitini arabaya qoyub ot ilə üstünü örtdülər, təntənə ilə polis həyətinə gətirdilər.
 
@@ -357,7 +357,7 @@ Kəblə İsrafil nəzakət gözləməyin camaat üçün təsirsiz olmayacağım 
 
 Namaz qılmağa getdiyini dedilər. Bu anda darvazada qara kəlağayılı, ağır yerişli, ucaboy bir arvad göründü. Məsmə kölgə kimi sakit, səssiz yaxınlaşanda Kəblə İsrafil istehzalı səslə dedi:
 
-– A ğla, ağla, ay arvad! Sən oğul doğmamısan, ilan-əjdaha doğmusan, camaatı qırıb çatdı! Di get ağla!
+– Ağla, ağla, ay arvad! Sən oğul doğmamısan, ilan-əjdaha doğmusan, camaatı qırıb çatdı! Di get ağla!
 
 Məsmə cavab vermədi. Ağır, təmkinli, səssiz yerişini, istiqamətini dəyişmədi. Elə bil o sözləri eşitmirdi, elə bil heç kəsi görmürdü. Oğlunun yanına yaxınlaşdı. Meyitin üstündən otları kənar elədi. Dəsmal çıxarıb Bəndalınm üz-gözünü sildi, bəzəkli, balaca saxsı gülabdanı qoltuğundan çıxarıb oğlunun üstünə gülab səpdi. Təzə bir kəlağayı açıb onun üstünə saldı. Bunu Məsmə üç il əvvəl, oğlunun biçindən gətirdiyi taxıl ilə Çərçi Ağa Rəhimdən almış, böyük arzu-kam ilə sandığa qalayıb oğlunun toyuna, "bircə gəlininə" saxlamışdı.
 
@@ -373,7 +373,7 @@ Məsmənin səsi sakit, riqqətli, lakin qəti və kəsərli idi. Pristavlıqda 
 
 Məsmə səsini ucaltdı, əlini havada silah kimi oynatdı.
 
-– Yox, mən ağlamayacağam, mənim igid balam qanını alıbdır. Mə nim balam təkbaşına Nikolay padşahının, sizin kimi tüfəng-qatarlı qoşunu ilə üz-üzə durub öldürüb-ölüb, atışıb ölüb! Belə igidə də ağlayarlarmı?
+– Yox, mən ağlamayacağam, mənim igid balam qanını alıbdır. Mənim balam təkbaşına Nikolay padşahının, sizin kimi tüfəng-qatarlı qoşunu ilə üz-üzə durub öldürüb-ölüb, atışıb ölüb! Belə igidə də ağlayarlarmı?
 
 Mən igid anasıyam. Namərd sizlərsiniz ki, qara günümdə mənə sərzəniş eləyirsiniz! Çünki mənim oğlumun şəhərdə, kənddə tayları var. Onlar da mənim oğlumdur. Mən onları intiqama çağıracağam. Dərdimi intiqam odunda əridib kənd cavanlarına süd kimi içirəcəyəm! Mənim oğlumun nahaq qanma gərək bir sən yox, sənin o Fitilbörkdəki şaşqalı ttilək-tülkülərin cavab versin! Mənim sizin kimi nə divanım, nə top-topxanam, nə sudum-qazamatım var. Amma!..
 

@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=34
 status: DRAFT
 ---
-“... m r boyu daşıdığın y k iyinlərindən atdığın andan azadlıq anlayışı başlayı r...Qəddini d zəldirsən, ilk ncə z boyunu hiss edirsən, bu
+“... m r boyu daşıdığın y k iyinlərindən atdığın andan azadlıq anlayışı başlayır...Qəddini d zəldirsən, ilk ncə z boyunu hiss edirsən, bu
 
 vaxtacan daşıdığın y k n sənin olmadığını
 
@@ -115,7 +115,7 @@ xalqı həm də millətdi. Yəni, alman xalqı alman
 
 millətini doğdu, ana uşağa qalan kimi alman xalqı alman millətinə boylu oldu, Avropada yüz illik, ikiyüz illik millətə hamiləlik dövrü yaşandı, qısır qalan, doğmayan xalqlar olsa da mən bu dövrü, həm də
 
-xalqın təlim, tərbiyə dövrü adlandırı ram...Vaxt gəlir, vədə tamam olur, xalq millətini, yəni,
+xalqın təlim, tərbiyə dövrü adlandırıram...Vaxt gəlir, vədə tamam olur, xalq millətini, yəni,
 
 dünyaya gətirir...İstədi istəmədi, xalq bic də doğur...”
 
@@ -133,7 +133,7 @@ bədbəxt oğlu, başqa yerdə demə. - Balacahunlu bunu dünən dedi, mənə. B
 
 hardan bilib görəsən?
 
-Rus sektorunun azərbaycanca bilən tələbələri mənim çıxışı mdan qeydlər eləyirlər... “Azərbaycanca bilən tələbələr” 1960-cı illər nə deməkdi? zü də rus bölməsində. İnqilaba bərabər bir şeydi.
+Rus sektorunun azərbaycanca bilən tələbələri mənim çıxışımdan qeydlər eləyirlər... “Azərbaycanca bilən tələbələr” 1960-cı illər nə deməkdi? zü də rus bölməsində. İnqilaba bərabər bir şeydi.
 
 Xalq bic də doğa bilər...Bu fikrə bir də qayıtdım, daha rus sektorunun azərbaycanca bilən
 
@@ -189,7 +189,7 @@ Uşaqlar sağdan-soldan səs-səsə verdilər. Məni elə bu səs-küyün içiyl
 -Biz onun kurs işini dinləmək istədik, onu biz məcbur elədik...
 
 Dönüb baxdım, gözləri iri-iri açılmışdı,
-ardımca kədər, nəm qarışıq işartı lar saçırdı .
+ardımca kədər, nəm qarışıq işartılar saçırdı .
 Gülümsəyib əlimi qaldırdım, bizim qızlar
 
 axışdılar, amma mən könlümün dərinliyində Xallı yla vidalaşırdım.

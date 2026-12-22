@@ -94,7 +94,7 @@ Amma, deyəsən, heç səs-səda yox idi. Nə gələn, nə gedən, nə lövhəni
 
 – Yoldaş Əmirqulu, qız rəssam dalınca gedib, sizin qapının lövhəsini düzəldir, deyəsən rəng seçir, məsləhətləşirlər.
 
-Rəis dinm əz-söyləm əz geri qayıdıb yerində oturdu, dəstəyi götürüb telefon eləmək istəyirdi ki, katibə gəldi. Rəisin onu soruşduğunu eşidib tövşümüş özünü kabinetə saldı:
+Rəis dinməz-söyləm əz geri qayıdıb yerində oturdu, dəstəyi götürüb telefon eləmək istəyirdi ki, katibə gəldi. Rəisin onu soruşduğunu eşidib tövşümüş özünü kabinetə saldı:
 
 – Bunlarla iş görmək çətindir. Yoldaş rəis, deyən gündən məşğulam, bir səhər gedirəm, bir axşam!
 

@@ -40,7 +40,7 @@ Tapındığım o nur saçan fələklər
 Məndə şübhə doğurdu.
 Eşqindən ilham aldığım mələklər
 Artıq məni boğurdu.
-Üzü quylu duran qübbə göylərdə
+Üzüquylu duran qübbə göylərdə
 Baxdıqca boş dərinlik.
 Atəş yurdu sandığınız o yerdə
 Bir yaxıcı sərinlik.

@@ -178,7 +178,7 @@ Molla Zamanın evində. Molla və arvadı.
 
 **Molla Zaman**. Bunlar keçəndən sonra, yenə bir de görüm, günortanın fikrini çəkibsən, ya yox? Axı bir azdan sonra acacağıq. Qız, Həmid də ac gəlib, çörək istəyəcək.
 
-Ar vad. Həmidi görüm zəhrimar yesin. Onun yediyi çörək də heyfdir...
+Arvad. Həmidi görüm zəhrimar yesin. Onun yediyi çörək də heyfdir...
 
 **Molla Zaman**. Onun xoşbəxtliyi ondadır ki, səğirdir. Kəbir olsaydı, şəriətə görə onun qətli vacib olardı. Axı heç demədin, günorta nə yeyəcəyik?
 
@@ -358,13 +358,13 @@ Fat ma n i sə (durub taxçadan bir az pendir, çörək alıb verir). Al ye, ax�
 
 Sərən cam. (Fatmanisəyə). Ümidini kəsmə.
 
-G ü lən dam. Neyləməli, səbrdən başqa əlac yoxdur.
+Gülən dam. Neyləməli, səbrdən başqa əlac yoxdur.
 
 **Qızyetər**. Bu işlər hamısı keçəndən sonra, bir səhih xəbər gəlincə özünə əziyyət vermə.
 
 Həmş ər iCa ha n. Mən də durum gedim, a Fatmanisə, axşamdır.
 
-Fa tmanisə (pul verir). Xoş gəldin.
+Fatmanisə (pul verir). Xoş gəldin.
 
 *Hamı gedir.*
 

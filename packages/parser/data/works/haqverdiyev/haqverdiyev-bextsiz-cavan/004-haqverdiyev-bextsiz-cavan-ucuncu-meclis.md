@@ -74,7 +74,7 @@ status: DRAFT
 
 **Hacı Səmədağa**. Artıq-əskik danışmaq lazım deyil. Sənin borcundur oturasan öz yerində və böyük nə desə itaət eləyəsən.
 
-Me hrixala. Qurban ım olum, vallah, səni heç kəs dünyada əmincə istəmir. Sən niyə onun sözünə bərəks gedirsən?!
+Me hrixala. Qurbanım olum, vallah, səni heç kəs dünyada əmincə istəmir. Sən niyə onun sözünə bərəks gedirsən?!
 
 **Fərhad**. Bəli! Sən də məni çox istəyirsən, onu da görürəm. Belə məlum olur ki, sənin də beynini yeyiblər. Sən hərgah mənə ana olsaydın, mənim kimi oğlu tullayıb, dingildəyib ərə getməzdin. Heç kəsin sözü bu saat mənim qulağıma girməz. Mən uşaq deyiləm, bu dəqiqə gedirəm Məcnun bəyin evinə. (Getmək istəyir.)
 

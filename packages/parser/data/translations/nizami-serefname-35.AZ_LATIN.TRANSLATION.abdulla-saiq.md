@@ -217,7 +217,7 @@ Torpağa gömdü öz xəzinəsini,
 Nişanla bərkitdi dörd dövrəsini.
 
 Əmr etdi, basdırsın sərvəti olan,
-Qəlbindən sil insin qorxu və duman.
+Qəlbindən silinsin qorxu və duman.
 
 Dağlarda, daşlarda hamı yer-yerdən
 Daş-qaşı gömərək döndülər şən-şən.

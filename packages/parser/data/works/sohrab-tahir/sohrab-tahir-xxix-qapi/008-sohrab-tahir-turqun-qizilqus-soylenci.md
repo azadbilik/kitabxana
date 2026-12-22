@@ -17,7 +17,7 @@ Gedək silək dolub yağan gözləri,
 Dəmir caynaq, yelkən qanad qızıl quş.
 
 Gərək yerdən köçüb gedə yazıqlıq,
-Ac gözlüklə gedə gözü qıpıqlıq,
+Acgözlüklə gedə gözü qıpıqlıq,
 Ürəklərdə kök salmaya sınıqlıq,
 Gərək arta yaxşılıqla, ayıqlıq,
 Dəmir caynaq, yelkən qanad qızıl quş.

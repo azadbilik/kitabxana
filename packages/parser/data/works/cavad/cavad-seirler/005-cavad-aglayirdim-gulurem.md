@@ -30,7 +30,7 @@ Ağlayırdım, düşgünləri gördükcə!
 
 Ağlamaqda çox az idi yoldaşım,
 Oyatsızlar bizə dəli deyərdi.
-Qaçar idi m əndən bütün tanışım,
+Qaçar idi məndən bütün tanışım,
 Çıldır-çıldır baxıb mənə gülərdi!
 
 Şimdi isə dəyişildi həp işlər,
@@ -49,6 +49,6 @@ Dayduları çıxartmısan aradan,
 Saqın, bir də sataşmasın gözünü!
 
 Göstərməsən bundan sonra sən ərlik,
-Beş gün çəkm əz yurdun-yuvan dağılar!
+Beş gün çəkməz yurdun-yuvan dağılar!
 Qardaş kimi eyloməsən hop birlik,
 Yenə girər torpağına yağılar!

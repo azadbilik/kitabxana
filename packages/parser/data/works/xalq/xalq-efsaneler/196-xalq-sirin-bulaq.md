@@ -38,7 +38,7 @@ Xan yenə hiylə işlədir. Qızı ələ gətirib sonra Əmrahı öldürmək ist
 
 Əmrah geri qayıdır.
 
-Günəş doğanda özünü Güllünü qoyduğu yerə çatdırır. Lakin gözlərinə inanmır. Güllü üzü qoylu, qolları irəli açılmış halda, yerdə hərəkətsiz qalmışdı. Ondan bir qədər aralıda göz yaşı kimi dumduru bulaq qaynayırdı. Bulağın dörd yanı güllük, çiçəklik idi.
+Günəş doğanda özünü Güllünü qoyduğu yerə çatdırır. Lakin gözlərinə inanmır. Güllü üzüqoylu, qolları irəli açılmış halda, yerdə hərəkətsiz qalmışdı. Ondan bir qədər aralıda göz yaşı kimi dumduru bulaq qaynayırdı. Bulağın dörd yanı güllük, çiçəklik idi.
 
 Deyilənə görə Əmrah ömrünün sonuna qədər «Güllü bulağ»ın yanından heç yana getməmiş, öləndə Güllünün yanında ölmüşdür.
 

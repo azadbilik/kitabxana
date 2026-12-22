@@ -22,7 +22,7 @@ Tapdıx bağbanın tapşırığını evdəkilərə danışdı. Bunnar ümüdlə 
 
 – Sən bu qədər narı hardan alırsan?
 
-Tapdıx cavab verir ki, başqa yerdən alıram. Mənim qapımda nar ağacı yoxdur. Tapdıx evdə arvadına tapşır mışdı ki, bağlarında nar ağacının olduğunu heş kimə deməsin. Molla oğlana inanmır. Nə qədər deyir başqa yerdən gətirmişəm, molla əl çəhmir. Axırda Molla Tapdıxla mərc gəlir. Axundu, qazını çağırırlar. Nar ağacı sənin qapında olmasa, mən o mül kün qiymətini sənə verəcəyəm. Tapdıx razılaşır. Tapdıx evdə dönə-dönə tapşırmışdı. Ona görə də arxayın idi. Tapdıx bazar da qaldı, molla getdi oğlanın evinə. Molla gedib gördü ki, oğlanın arvadı uşağa yeməh verir. Molla deyir:
+Tapdıx cavab verir ki, başqa yerdən alıram. Mənim qapımda nar ağacı yoxdur. Tapdıx evdə arvadına tapşırmışdı ki, bağlarında nar ağacının olduğunu heş kimə deməsin. Molla oğlana inanmır. Nə qədər deyir başqa yerdən gətirmişəm, molla əl çəhmir. Axırda Molla Tapdıxla mərc gəlir. Axundu, qazını çağırırlar. Nar ağacı sənin qapında olmasa, mən o mülkün qiymətini sənə verəcəyəm. Tapdıx razılaşır. Tapdıx evdə dönə-dönə tapşırmışdı. Ona görə də arxayın idi. Tapdıx bazar da qaldı, molla getdi oğlanın evinə. Molla gedib gördü ki, oğlanın arvadı uşağa yeməh verir. Molla deyir:
 
 – Ay bacı, yoldaşın tapşırdı ki, bazar yaxşıdır, bir az nar dərib versin.
 
@@ -30,7 +30,7 @@ Arvad dedi:
 
 – Mənim əlim boş deyil, al heybəni keç evin dalına özün dər.
 
-Mollaya da elə bu lazım idi. Xeyli nar dərib özünü baza ra salır. Tapdıx görür ki,iş-işdən keçib razılaşır. Tapdığın ev-eşiyi, arvad-uşağı əlindən çıxmışdı. Tapdıx tutduğu işdən çox peşman olmuşdur. Fikirrəşir ki, gedim qurban olduğum allahın yanına. Görüm mənə bir tikə çörəh vermişdi, niyə aldı. Bu fikirlə yola düzəldi. Xeyli yol gedəndən sora bir əkinçiyə rast gəldi.
+Mollaya da elə bu lazım idi. Xeyli nar dərib özünü bazara salır. Tapdıx görür ki,iş-işdən keçib razılaşır. Tapdığın ev-eşiyi, arvad-uşağı əlindən çıxmışdı. Tapdıx tutduğu işdən çox peşman olmuşdur. Fikirrəşir ki, gedim qurban olduğum allahın yanına. Görüm mənə bir tikə çörəh vermişdi, niyə aldı. Bu fikirlə yola düzəldi. Xeyli yol gedəndən sora bir əkinçiyə rast gəldi.
 
 Əkinçi soruşdu:
 
@@ -54,7 +54,7 @@ Tapdıx əkinçinin arzusunu da soruşur. Dərviş deyir:
 
 – Məhsul verməyən yerin altında xəzinə var, çıxartsın, məhsul bol olacaq.
 
-Tapdıx razılığını bildirib geri qayıtdı. Əkinçinin yanına gəlib dərvişin sözünü ona çatdırdı. Əkinçi bir xeyli qazandan sora gördü ki, doğrudan da burda xəzinə varmış. Əkinçi oğlana, dərvişə minnətdarlığını bildirdi. Tapdıx yenə yoluna davam elədi. Gəlib bazara çatdı. Mollanın yanına gəldi. Mən səninlə yenə də mərcə girmək istiyirəm. Öz mülkümü qaytarmaq üçün. Bunu deyib axundu, qazını çağırdı. Molla Tap dıx dan soruşdu:
+Tapdıx razılığını bildirib geri qayıtdı. Əkinçinin yanına gəlib dərvişin sözünü ona çatdırdı. Əkinçi bir xeyli qazandan sora gördü ki, doğrudan da burda xəzinə varmış. Əkinçi oğlana, dərvişə minnətdarlığını bildirdi. Tapdıx yenə yoluna davam elədi. Gəlib bazara çatdı. Mollanın yanına gəldi. Mən səninlə yenə də mərcə girmək istiyirəm. Öz mülkümü qaytarmaq üçün. Bunu deyib axundu, qazını çağırdı. Molla Tapdıx dan soruşdu:
 
 – Nədən mərc gəlirsən?
 
@@ -62,6 +62,6 @@ Tapdıx dedi:
 
 – Sabah gün günbatandan doğacaq, gündoğandan batacaq.
 
-Hamı Tapdığın dəli olduğunu fikirrəşdi. Gecəni yatdılar. Səhər gün çıxmazdan əvvəl bazara toplaşırlar, günün çıx masını gözlədilər. Doğrudanda Tapdığın sözü düz oldu. Gün günbatandan doğdu,gundoğandan da batdı. Molla çox peşman oldu. Oğlansa təzədən öz mülkünə, arvad-uşağına sahib durdu. Yenə də əvvəlki kimi gün-güzəran keçirməyə başladı.
+Hamı Tapdığın dəli olduğunu fikirrəşdi. Gecəni yatdılar. Səhər gün çıxmazdan əvvəl bazara toplaşırlar, günün çıxmasını gözlədilər. Doğrudanda Tapdığın sözü düz oldu. Gün günbatandan doğdu,gundoğandan da batdı. Molla çox peşman oldu. Oğlansa təzədən öz mülkünə, arvad-uşağına sahib durdu. Yenə də əvvəlki kimi gün-güzəran keçirməyə başladı.
 
 Fırıldaxçı mollanınsa öz pisliyi özünə qaldı.

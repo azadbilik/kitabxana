@@ -18,7 +18,7 @@ Biri də həyatda özünü böyük mövqedə olanlar arasında göstərmək iddi
 
 Mənim bu tanışım orta məktəblərin birində müəllimdir. Özü də əxlaq müəllimi. Sinifdə uşaqlara nə deyir, nə demir, onu mən bilmirəm, bildiyim odur ki, uşaqlar, özü də lap yuxarı siniflərin uşaqları, İzibala müəllimi heç sevmirlər. Tənəffüs zamanı müəllimlər dəftər əlində müəllimlər otağına gələndə uşaqlar onların qabağını kəsib cürbəcür suallar verir, dəftərçələrinə yazırlar.
 
-Amma izibala müəllimin yanma gedən, heç bir söz soruşan olmur. O bu məktəbdə lap kənar adam kimi görünür və bununla da fəxr edir: "Müəllim gərək zabitəli olsun. Şagird müəllimə yanaşanda ondan qorxsun!" Doğrudanmı, uşaqlar İzibaladan qorxurlar? Bunu da deyə bil mərəm. Ancaq ona yanaşmadıqları məlumdur. İzibala gah bununla fəxr edir, gah da darıxır. Bir yerə yığışıb söhbət edən uşaqlara yanaşır, əlini sağa-sola əsdirərək deyir:
+Amma izibala müəllimin yanma gedən, heç bir söz soruşan olmur. O bu məktəbdə lap kənar adam kimi görünür və bununla da fəxr edir: "Müəllim gərək zabitəli olsun. Şagird müəllimə yanaşanda ondan qorxsun!" Doğrudanmı, uşaqlar İzibaladan qorxurlar? Bunu da deyə bilmərəm. Ancaq ona yanaşmadıqları məlumdur. İzibala gah bununla fəxr edir, gah da darıxır. Bir yerə yığışıb söhbət edən uşaqlara yanaşır, əlini sağa-sola əsdirərək deyir:
 
 – Ay uşaqlar, siz nə yaman passivsiniz? Mənim kimi bir mütəxəssisdən istifadə etməyi niyə başarmırsınız? Mən həmişə sizin məktəbdə, bu yerlərdə olmayacağam. Mən gedirəm, nazirlik çağırır. Amma nə qədər ki, burdayam, məndən istifadə eləyin, fürsətdir, ələ düşüb: soruşun, öyrənin, dediklərimdən qeyd götürün, vacib yerlərə yazm! Nə durmusunuz?
 

@@ -108,7 +108,7 @@ Mən Həbibənin könlünü alır, məktubumu davam etdirirdim.
 
 Yazırdım, gəncliyimin bəxtiyar günlərindən, Vətənimin boy atmasından yazdıqca yazırdım:
 
-"...Eşitmiş olarsan, ana, ölkəmizdə Staxanov adlı bir igid çıxıb, sadə, yaraşıqlı, cavan fəhlədir. Köhnə normaları, qədim adamların qoy duğu iş üsullarını vurub darmadağın edib, aləmə sübut eləyib ki, indi azadlıq və hünər ölkəsində, əl-qolu açıq, ruhla, ürəklə işləyəndə dağı dağ üstə qoymaq olar. Onun iş qaydasını indi hamı öyrənir! Minlərlə qabaqcıl adam staxanovçu olub, o qayda ilə işləyir. Ayda birə beş, birə on məhsul verən, 3000-3600 manat qazanan fəhlələr çoxdur.
+"...Eşitmiş olarsan, ana, ölkəmizdə Staxanov adlı bir igid çıxıb, sadə, yaraşıqlı, cavan fəhlədir. Köhnə normaları, qədim adamların qoyduğu iş üsullarını vurub darmadağın edib, aləmə sübut eləyib ki, indi azadlıq və hünər ölkəsində, əl-qolu açıq, ruhla, ürəklə işləyəndə dağı dağ üstə qoymaq olar. Onun iş qaydasını indi hamı öyrənir! Minlərlə qabaqcıl adam staxanovçu olub, o qayda ilə işləyir. Ayda birə beş, birə on məhsul verən, 3000-3600 manat qazanan fəhlələr çoxdur.
 
 Bir ucdan da şəhər bəzənir, abadlaşır, gözəlləşir.
 

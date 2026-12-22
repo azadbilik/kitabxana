@@ -44,9 +44,9 @@ Bir nəfər yaşlı qadın Kənanın təklifinə qarşı çıxdı:
 
 İclasda səs-küy qopdu. Xüsusən limit sözü hamının xoşuna gəldi, təltif işində bunu gözləmək gülünc olardı. Danışanlar oldu. Kimi ona, kimi buna tərəf çıxdı. Səfərli zəng vurub sükut istədi:
 
-– K ənanın sözündə həqiqət var, Seyfi qocaman, fəal işçidir. Mükafata layiq adamdır. Neçə dəfə onun haqqında ədalətsizlik olub, bu dəfə düzəltmək lazımdır!
+– Kənanın sözündə həqiqət var, Seyfi qocaman, fəal işçidir. Mükafata layiq adamdır. Neçə dəfə onun haqqında ədalətsizlik olub, bu dəfə düzəltmək lazımdır!
 
-– K ənan qalsın!
+– Kənan qalsın!
 
 – Seyfi də yazılsın, Kənan silinməsin.
 
@@ -96,9 +96,9 @@ Yaqubu gülmək tutdu. Ürəyində Kənana güldü: "Xalq yaxşı deyib, dərgah
 
 – Bildirərəm. Günü sabah yanına gedərəm.
 
-– M ütləq gedin, ancaq mənim adım olmasın! Bilməsinlər ki, nazirliyin niyyətini sizə elan etmişəm, yaxşı olmaz.
+– Mütləq gedin, ancaq mənim adım olmasın! Bilməsinlər ki, nazirliyin niyyətini sizə elan etmişəm, yaxşı olmaz.
 
-– X eyr, xeyr, heç kəsin adı olmayacaq. Mən öz sözümü nazirə bildirib təvəqqe eləyəcəyəm.
+– Xeyr, xeyr, heç kəsin adı olmayacaq. Mən öz sözümü nazirə bildirib təvəqqe eləyəcəyəm.
 
 – Yaxşı! Yaxşı!
 
@@ -106,11 +106,11 @@ Yaqubu gülmək tutdu. Ürəyində Kənana güldü: "Xalq yaxşı deyib, dərgah
 
 – Sağ olun, amma yaxşı eləmədiniz. Qorxuram sabah peşman olasınız! Hər zaman belə fürsət ələ düşməz.
 
-– X eyr, məndən xatircəm olun! Fürsət axtaran deyiləm.
+– Xeyr, məndən xatircəm olun! Fürsət axtaran deyiləm.
 
 – E lə olsun!
 
-– Y əqin edə bilərsiniz...
+– Yəqin edə bilərsiniz...
 
 Kənan gedəndən sonra Yaqub bir müddət ayaq üstdə dayanıb əlindəki karandaşı şüşəyə döyə-döyə: "Qəribə adamlar var. Biri vəzifə üçün özünü oda-közə vurub, yer qalmır baş vurmasın, biri də bunun kimi, deyəsən zalım oğlu "yeyib, içib - dünyadan keçib!" Heç nədə tamahı yox, heç yerə meyli yox! Qoyasan elə sinif otağında partalar arasında uşaqlara riyaziyyat düsturlarını saya, vəssalam! Özü savadlı, özü qüvvətli, hörmətli, nüfuz sahibi, zamanın işini, maarif sahəsini bilən, sözü keçən, əlində qələm... Di, gəl, heç nəyə həvəsi yox! Nə üçün? Necə deyərlər, küməsi uçub, dünyadan köçüb. Bilmirsən qorxudandır, ehtiyatdandır, istirahət arzusundan, ya nədəndir? Təəssüf!"
 
@@ -130,7 +130,7 @@ O biri tərəfdən də nazir Kənanın şəxsi işini vərəqləyib görür ki, 
 
 – Doğrudur!
 
-– N ahaq! Çox nahaq yerə!
+– Nahaq! Çox nahaq yerə!
 
 – Doğrudur!
 

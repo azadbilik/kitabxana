@@ -197,7 +197,7 @@ Qapıları qaldırdılar. Ölənləri götürdülər. Çiyinlərində açıq qal
 
 Artıq Əli bəy Cəyirlinin fərraşları da işi belə görüb camaata qoşuldular.
 
-İnsanların fəryadları, fəci nidaları damlardan içəriyə torpaq tökürdü. Amma bu fəryadlar imam tə’ziyyəsindəki tük ürpədən ağlaşma deyildi. İndi hamı sevindiyindən ağlayırdı, sevincindən başını yarır, sevincindən yanaqlarını cırır, sevincindən saçlarını yolur, əyinlərindəki paltarlarını cırırdılar.
+İnsanların fəryadları, fəci nidaları damlardan içəriyə torpaq tökürdü. Amma bu fəryadlar imam tə’ziyyəsindəki tükürpədən ağlaşma deyildi. İndi hamı sevindiyindən ağlayırdı, sevincindən başını yarır, sevincindən yanaqlarını cırır, sevincindən saçlarını yolur, əyinlərindəki paltarlarını cırırdılar.
 
 Birdən bu yüksəkliyin, ekstazın, müqəddəsliyin təzahürünün yanında xoşa gəlməyən bir iş oldu ki, o hər şeyi korlaya bilərdi. Lələnin dediyi kimi, qeybdən keçi çıxa bilməyən qayalara düşən, orada ayaq izləri qoyan, həmin ayaq izləri ziyarətə çevrilən Qızılqanad bütün atlar kimi yolda təsləməyə başladı.
 

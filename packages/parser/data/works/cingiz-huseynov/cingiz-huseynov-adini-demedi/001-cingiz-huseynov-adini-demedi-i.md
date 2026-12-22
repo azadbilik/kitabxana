@@ -51,7 +51,7 @@ Tələsik, heç özüm də bilmirəm niyə:
 
 – Hipnozla müalicə mə’nasında,—dedi.
 
-Gələnlər yemək-içməklə dolu masa ətrafında oturdular. Adam çox, yer isə darısqal idi. Nə cür oldusa, hipnozçu nun arvadı yanımda oturdu. Gələnlərə yer verildikçə daha yaxın. Sanki yapışmışdı mənə bu yay axşamında. Gah buz parçası idi, gah da yanar ocaq. Hipnozçu üzbəzimdə oturub hamını diqqətlə süzür, ipək saqqalının ucundan yapışıb bizə baxırdı. Birdən əlini döş cibinə atıb çi» dəftəri çıxartdı:
+Gələnlər yemək-içməklə dolu masa ətrafında oturdular. Adam çox, yer isə darısqal idi. Nə cür oldusa, hipnozçunun arvadı yanımda oturdu. Gələnlərə yer verildikçə daha yaxın. Sanki yapışmışdı mənə bu yay axşamında. Gah buz parçası idi, gah da yanar ocaq. Hipnozçu üzbəzimdə oturub hamını diqqətlə süzür, ipək saqqalının ucundan yapışıb bizə baxırdı. Birdən əlini döş cibinə atıb çi» dəftəri çıxartdı:
 
 – «Sən xoşuma gəlirsən», soruşdu.
 
@@ -71,7 +71,7 @@ Arvadı da bu fikri təsdiqləyib:
 
 Süfrəmizə çay gəldi.
 
-Hipnozçu nun arvadı işini tələsmədən və elə səliqə ilə görürdü ki, nəlbəki-fincanları masaya elə incə zövqlə düzürdü ki, deyərdin dayan, tamaşa elə, ləzzət apar.
+Hipnozçunun arvadı işini tələsmədən və elə səliqə ilə görürdü ki, nəlbəki-fincanları masaya elə incə zövqlə düzürdü ki, deyərdin dayan, tamaşa elə, ləzzət apar.
 
 Yenə yanımda oturmuşdu. Qulağına şirin söz demək keçdi, ürəyimdən. Hərdən şe’rə bənzər misraları düzürəm yana. Özü də iki dildə. Baxır şəraitə. İstəsəniz qıfıl qafiyələrlə bağlaram lap ingilis misralarını. Vallah tə’rif deyil. Bu dəfə də kədər-sevincin qarışığından qığılcım yarandı qəlbimdə, qonşuma baxıb iki misra dedim. Qanla eşqi qafiyələndirdim. Yaman xoşuna gəldi. Yanaqlarına qızartı çökdü. Özünə gəlməmiş iki misra da dedim. Gözəlliklə arzunu qoşdum qanadlar tək, xəyallarıma. Tamam əridi.
 

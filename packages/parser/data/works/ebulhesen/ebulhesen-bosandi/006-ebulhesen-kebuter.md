@@ -39,7 +39,7 @@ Xəlil artıq davam gətirməmək üzrə olduğunu duyur. Ürəgində:—ax keç
 
 – Kommunist haqq tərəfdarı olmalıdır, deyə səsini ucaltdı.
 
-Əsgər soyuq qanlılıqla, qalibiyyətinə əmin olduğu halda, Xəlilin qarşısına keçdi. Əlini özündən boylu olan müxatəbinin çiyninə qoydu.
+Əsgər soyuqqanlılıqla, qalibiyyətinə əmin olduğu halda, Xəlilin qarşısına keçdi. Əlini özündən boylu olan müxatəbinin çiyninə qoydu.
 
 – Özündən çıxma Xəlil! Firqənin və hökumətin də boynuna minnət qoyma! Ev sənin deyildi. Atan axund, o imarəti camaatın zəhməti və pulu ilə tikmişdi. Hələ sevin ki, orada sənə bir-iki otaq da verildi... Dayan görüm. Əlilə yenə danışmaq istəyən Xəlili sakit etdi—səkkiz ildür işləyirəm deyirsən! Nə qayırmısan? Heç şey! Bolşeviklər qələmi əlində gərəksiz kağızlar, əski qəzetlər ilə dolu portfel, papka oyan bu yana qaçmaq hərdən bir teatroda suflyor olmaq, bəratulkevl yazmaq. Sənin işin bu olub. Vəssalam. Qısası, səndən biz bir xeyir görmədik.
 

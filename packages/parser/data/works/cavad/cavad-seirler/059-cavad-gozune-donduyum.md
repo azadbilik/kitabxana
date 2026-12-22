@@ -57,14 +57,14 @@ Nə umulmaz yerlərdir,
 Verirlər sorağını;
 Daş dövrü yaşayanlar
 Yolların irağını
-H əsrətlə gözləyirlər,
+Həsrətlə gözləyirlər,
 Bax gözünə döndüyüm!
 Sən bir ümid nurusan,
 Çax, gözüno döndüyüm!
 Beş-on il bundan ovvəl
 Bir ilin sərt qışında;
 Mon səni ilkin gördüm
-M ilyonlar axışında;
+Milyonlar axışında;
 Yolçular nur arardı
 İnamlı baxışında
 O baxışın sirrini,

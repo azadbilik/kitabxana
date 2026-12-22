@@ -261,11 +261,11 @@ II yasavul. Bu nə sirrdir?
 
 **Ülkər**. Ana, qonağı qapıda saxlamaq ayıbdır.
 
-Solt an xanım (Dursuna). Get, qonağı baş otağa apar. (Dursun gedir) Sibirdən gəlir, bəlkə bizim Fərruxu da görübdür. Onu ataanasına yetirən Allah, Fərruxu da bizə yetirsin. (Fərrux, əlində çamadan, Dursun ilə daxil olur)
+Soltanxanım (Dursuna). Get, qonağı baş otağa apar. (Dursun gedir) Sibirdən gəlir, bəlkə bizim Fərruxu da görübdür. Onu ataanasına yetirən Allah, Fərruxu da bizə yetirsin. (Fərrux, əlində çamadan, Dursun ilə daxil olur)
 
 **Dursun**. Bəy, bu otağa gəlin. (Qapını açıb Fərruxu baş otağa aparıb qayıdır)
 
-Soltan xa nım. A gədə, soruş görək Səfi bəyin oğlu Fərruxu o tərəflərdə görmüşdü?
+Soltanxanım. A gədə, soruş görək Səfi bəyin oğlu Fərruxu o tərəflərdə görmüşdü?
 
 **Ülkər**. Bir az danışdır, gör nə var, nə yox. Bizə xəbər gətir.
 
@@ -325,7 +325,7 @@ Soltan xa nım. A gədə, soruş görək Səfi bəyin oğlu Fərruxu o tərəfl�
 
 **Şükürbəy**. İldırımdan özümüzü gözləməliyik.
 
-Səfib əy. Yoxsa bir xəbər eşitmisən?
+Səfibəy. Yoxsa bir xəbər eşitmisən?
 
 **Şükürbəy** (əlini onun çiyninə qoyaraq). Dostum, igidin igiddən bir ehtiyatı artıq olur, deyirlər. O, yatmır, bizə də yatmaq olmaz. Əmr verdim sabaha qədər yatmasınlar, ayıq olsunlar. (Qürurla əllərini oynadaraq) Qorxma, sən yeməyi hazırla. Bəydostu və Ülkər xanım da gəlsin ki, süfrəmiz bir az şənlənsin.
 
@@ -510,7 +510,7 @@ Səfib əy. Yoxsa bir xəbər eşitmisən?
 
 *Göydə ildırım hiddətlə çaxır.*
 
-Ülk ər (ayılır, şaşqın-şaşqın İldırıma baxaraq). İldırım, səndəmi Fərruxun toyuna gəldin? Bax, yer, göy şənlik edir, atam da əllərini xınalamış, ha-ha-ha! (Əsəbi və çılğın qəhqəhələrlə gülür)
+Ülkər (ayılır, şaşqın-şaşqın İldırıma baxaraq). İldırım, səndəmi Fərruxun toyuna gəldin? Bax, yer, göy şənlik edir, atam da əllərini xınalamış, ha-ha-ha! (Əsəbi və çılğın qəhqəhələrlə gülür)
 
 **İldırım**. Acıqlanma, Ülkər, ömrümdə birinci dəfədir ki, qadın olan yerə silah ilə girirəm. Bağışla məni.
 

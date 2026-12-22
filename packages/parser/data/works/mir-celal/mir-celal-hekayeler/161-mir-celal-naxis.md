@@ -57,7 +57,7 @@ Ancaq nə edəsən ki, bir gündə, bir andaca nənənin xəyalları su basmış
 
 O da belə oldu:
 
-Bir gün adəti üzrə fasilə vaxtı evə gələndə nənə nəvəsini evdən çı xan gördü. Ayrı cür gördü: uşaq bir əlində uzun ağac, o biri əlində də rəndə təngnəfəs məktəbə tərəf gedirdi.
+Bir gün adəti üzrə fasilə vaxtı evə gələndə nənə nəvəsini evdən çıxan gördü. Ayrı cür gördü: uşaq bir əlində uzun ağac, o biri əlində də rəndə təngnəfəs məktəbə tərəf gedirdi.
 
 – Naxış, bu nə halətdir? Taxta-zad nədir?
 

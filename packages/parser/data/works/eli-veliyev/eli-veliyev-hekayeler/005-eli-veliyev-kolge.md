@@ -64,7 +64,7 @@ Palıd ağacı balta səsindən uzaq, dəhrə taqqıltısından iraq idi. Yaşı
 
 Səndə bitər bir neçə vəcsiz qoza Oda ancaq qismət olar donquza!
 
-Yayda sərin, payızda yaraşıqlı, qışda can sıxıcı, yazda ürəkaçan mənzərəyə çevrilən meşə yüzlərcə, minlərcə, milyonlarca ağaclar bəsləyir, insanların ehtiyacına verirdi. Tanıdığımız palıd özündən güclü, qüvvəli, yaraşıqlı ağac təsəvvür eləmirdi. Barəsində deyilən bu misralar qulaqlarına çatmışdısa da vecinə almamışdı: 
+Yayda sərin, payızda yaraşıqlı, qışda cansıxıcı, yazda ürəkaçan mənzərəyə çevrilən meşə yüzlərcə, minlərcə, milyonlarca ağaclar bəsləyir, insanların ehtiyacına verirdi. Tanıdığımız palıd özündən güclü, qüvvəli, yaraşıqlı ağac təsəvvür eləmirdi. Barəsində deyilən bu misralar qulaqlarına çatmışdısa da vecinə almamışdı: 
 
 “Səndə bitər bir neçə vecsiz qoza Oda ancaq qismət olar donquza!”
 

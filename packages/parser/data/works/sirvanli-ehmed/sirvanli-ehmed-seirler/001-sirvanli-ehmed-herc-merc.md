@@ -60,7 +60,7 @@ Bu şəhərdə nə ki muzdur əhli var
 
 Candar ağa nə yaxşıca kimsənə
 Yaxşılıqda heç kimsə yetməz sənə
-Gün bəgündən hörmətin artsın gənə
+Günbəgündən hörmətin artsın gənə
 Livon kəsbər çox yedi düşdü dənə
 Həbs olubdu qələyi-zindanımız
 

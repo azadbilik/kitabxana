@@ -1793,7 +1793,7 @@ Bütün bu suallara nə qız cavab verə bilərdi, nə də o özü.
 
 * * *
 
-Qəzet Ədalət Kərimlinin imzası ilə çıxırdı. Redaktorun üç günlük e'zamiyyəti uzanırdı. Bir həftə idi ki, Ədalət Kərimli hər səhər qəzeti məmnuniyyətlə vərəqləyir, axı rıncı səhifədə e'lanın üstündə qalın çap hərflərilə yazılmış imzaya baxanda üzündə xoş bir təbəssüm oynayırdı.
+Qəzet Ədalət Kərimlinin imzası ilə çıxırdı. Redaktorun üç günlük e'zamiyyəti uzanırdı. Bir həftə idi ki, Ədalət Kərimli hər səhər qəzeti məmnuniyyətlə vərəqləyir, axırıncı səhifədə e'lanın üstündə qalın çap hərflərilə yazılmış imzaya baxanda üzündə xoş bir təbəssüm oynayırdı.
 
 Hər bazar ertəsi, adətən qəzetin bir həftə müddətində dərc etdiyi materiallar, cəmisi otuz-qırx dəqiqə çəkən yığıncaqda müzakirə olunar, şöbələrin qüsuru, müvəffəqiyyəti göstərilər, üzə gələn həftənin planı nəzərdən keçirilərdi.
 
@@ -2005,7 +2005,7 @@ Elxan aram-aram ünvanı, telefon nömrəsini, hətta məktəb direktorunun adı
 
 Dəstəyi yerinə qoyan kimi məs’ul katibin yanına cumdu. Ancaq Sadıq yoxdu. Katibə dedi ki, buraxıcı ilə mətbəəyə getdilər. Xeyli gözlədi. Bir azdan maşın mətbəədən boş qayıtdı. Demək, Sadıq redaksiyaya gəlməyəcəkdi. Təzə mənzillə isə telefon yoxdu.
 
-Səhər, işə başlamazdan əvvəl, katibə bütün əməkdaşları redaktorun otağına çağırdı. Birinci keçən həftənin işinə yekun vurulmalıydı, ikincisi də redaktor Moskvada, sonra da komsomolun Mərkəzi Komitəsinin plenumunda qoyulan məsələləri əməkdaşlara çatdırmaq, gələcək nömrələr haqqında yoldaşların fikrini öyrənmək, şö’bələrin quru luşunda olacaq dəyişikliklər barədə söhbət etmək istəyirdi.
+Səhər, işə başlamazdan əvvəl, katibə bütün əməkdaşları redaktorun otağına çağırdı. Birinci keçən həftənin işinə yekun vurulmalıydı, ikincisi də redaktor Moskvada, sonra da komsomolun Mərkəzi Komitəsinin plenumunda qoyulan məsələləri əməkdaşlara çatdırmaq, gələcək nömrələr haqqında yoldaşların fikrini öyrənmək, şö’bələrin quruluşunda olacaq dəyişikliklər barədə söhbət etmək istəyirdi.
 
 Son həftə ərzində qəzetdə dərc olunan materiallar barədə danışmaq üçün Əbil Şirvanlı söz istədi. Əbil materialların yüksək səviyyəsindən, yazıların aktuallığından, müəssisələrdəki komsomol briqadaları arasında gedən sosializm yarışına və kənar müəlliflərin yazılarına son həftədə geniş yer verilməsindən uzun-uzadı danışdı.
 

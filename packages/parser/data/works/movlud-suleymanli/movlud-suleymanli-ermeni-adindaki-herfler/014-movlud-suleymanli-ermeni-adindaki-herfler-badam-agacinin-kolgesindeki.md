@@ -52,7 +52,7 @@ Mən onu anlayıb:
 
 sonrasını danı smadı, heç vaxt da
 
-danı şmayacaq...Amma o gün, yəni, 1937- ci ilin payız aylarından birində axşam cağı qorxa-qorxa, titrəyə-titrəyə “mən türk deyiləm...” dedi də, yoldaş
+danışmayacaq...Amma o gün, yəni, 1937- ci ilin payız aylarından birində axşam cağı qorxa-qorxa, titrəyə-titrəyə “mən türk deyiləm...” dedi də, yoldaş
 
 Nersesyanın əlindən yapışıb dodaqlarına
 
@@ -66,7 +66,7 @@ oturmuşduq, mən nlıq içindəydim, Balacahunlunun bu qanlı tarixcəsini dinl
 
 b qaldım:
 
--Məni bağı şlayı n,-dedim,- müəllim!
+-Məni bağışlayın,-dedim,- müəllim!
 
 -Sən də məni bağışla... – dedi Balacahunlu, - bu beş ildə bir yerdə yol gedə bilmədim səninlə, şox şeyi düz deyirdin, mənim yazdığım tarix də
 

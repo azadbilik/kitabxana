@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Qəlp pul yayan kəs ölkədə cinayətkar hesab olunur və ən ağır cəza ilə cəzalanır. Çünki, bu peşənin sahibi dövlət və xalq təsərrüfatını pozub dağıdan, aralığa hərc-mərclik salan adamdır. Hansı yerdə qəlp pulun kökü kəsilməsə, oranın əhalisi rahat yaşaya bilməz. Bu azara təkcə təsərrüfatda yox, əxlaqda da təsadüf olunur.
 
-Xüsusən bəzi nadürüst cavanlar, üzdəniraq, nəcisi konfet kağızına bükən kimi ürəklərini məhəbbət yazılı bəzəkli-düzəkli ibarə ilə m əsum, sadəlövh qızların qarşısında beş günlüyə səxavətlə xərcə verirlər: "Həyatım qədər sevdiyim", "Qəlbimin sultanı, ömrümün baharı, filan xanıma!"
+Xüsusən bəzi nadürüst cavanlar, üzdəniraq, nəcisi konfet kağızına bükən kimi ürəklərini məhəbbət yazılı bəzəkli-düzəkli ibarə ilə məsum, sadəlövh qızların qarşısında beş günlüyə səxavətlə xərcə verirlər: "Həyatım qədər sevdiyim", "Qəlbimin sultanı, ömrümün baharı, filan xanıma!"
 
 "Səndən ayrı yüz qəmü-dərdü-məlamətdir mənə,
 
@@ -128,11 +128,11 @@ Güləndamın qəlbinə və zehninə dolan, onun bütün vücuduna iynə kimi ba
 
 İsmayıl ilə başlanan sevgi macərasının aqibəti və bəlkə də lap davamı idi. Deyəsən, onu götürüb mübhəm və yeni bir aləmə atmışdılar. Nə oradan çıxmaq, nə də orada qalmaq haqqında bir niyyət, nəticəyə gəlmək mümkün deyildi, hər dəqiqə İsmayılın müraciəti, ağızdolusu dediyi şirin sözlər qulağında səslənirdi:
 
-"H əyatım qədər sevdiyim!", "Qəlbimin soltanı, ömrümün baharı, Güləndam xanıma!"
+"Həyatım qədər sevdiyim!", "Qəlbimin soltanı, ömrümün baharı, Güləndam xanıma!"
 
-Bunlar, gəlişigözəl deyilən sözlər, romandan gətirilən sitatlar deyildi. Bunları deyən oğlan Güləndamın qarşısında fır-fır fırlanır. C əm iyyətdə şiş udm uş kimi dik, m əğrur gəzən oğlan, sevgilisinin önündə mum kimi əriyir, kölgə kimi yerə sərilirdi.
+Bunlar, gəlişigözəl deyilən sözlər, romandan gətirilən sitatlar deyildi. Bunları deyən oğlan Güləndamın qarşısında fır-fır fırlanır. Cəmiyyətdə şiş udmuş kimi dik, məğrur gəzən oğlan, sevgilisinin önündə mum kimi əriyir, kölgə kimi yerə sərilirdi.
 
-Bu nəvazişlər nə üçün idi? İsmayılın, ali təhsilli bir mühəndisin kasıb bir kitabxanaçıya nə ehtiyacı var idi? O, yaraşıqda, şəkil kimi boy-buxunda, naz-nemət içində üzən bir cavana, evlənmək üçün qızını az idi? Elə oxuduğu institutda, bəlkə də onun üçün əldən gedən, vasitə salanlar az deyildi. Ancaq İsmayıl, görünür, elə-belə evlənməyəcək. Sevdiyini alacaq. "Q əlbim in soltanı!" – Bu söz ancaq odlu ürəkdən gələ bilərdi.
+Bu nəvazişlər nə üçün idi? İsmayılın, ali təhsilli bir mühəndisin kasıb bir kitabxanaçıya nə ehtiyacı var idi? O, yaraşıqda, şəkil kimi boy-buxunda, naz-nemət içində üzən bir cavana, evlənmək üçün qızını az idi? Elə oxuduğu institutda, bəlkə də onun üçün əldən gedən, vasitə salanlar az deyildi. Ancaq İsmayıl, görünür, elə-belə evlənməyəcək. Sevdiyini alacaq. "Qəlbimin soltanı!" – Bu söz ancaq odlu ürəkdən gələ bilərdi.
 
 Oğlanın Güləndam qarşısında kiçilməyi, əyilməyi də, ancaq sevgiyə görədir, ürəyinin hökmü ilədir: məhəbbətə zor yoxdur, könül sevən gözəldi. Sevənlərin xəmiri haqdan yoğrulub, taleyi əzəldən yazılıb...
 
@@ -146,7 +146,7 @@ Nəinki qonaqların, hətta evdəkilərin də gözündən yayınmağa çalışd�
 
 İsmayıl qıza bunu deməmişdi. Gözləmək də olmazdı...
 
-Bir qurtum çay içir, sonra büllur stəkanı nəlbəkiyə qoyub danışırdı. Onun öz elçiliyinə gəlməyi təəccüblü, qız evində hamıdan qayım danışmağı isə lap dəhşət idi. Axı, İsmayıl burada, m əsləhət-m əşvərətə yığılan ağsaqqal kişilərin qarşısında nə danışa bilərdi? Nə üz ilə danışardı?
+Bir qurtum çay içir, sonra büllur stəkanı nəlbəkiyə qoyub danışırdı. Onun öz elçiliyinə gəlməyi təəccüblü, qız evində hamıdan qayım danışmağı isə lap dəhşət idi. Axı, İsmayıl burada, məsləhət-m əşvərətə yığılan ağsaqqal kişilərin qarşısında nə danışa bilərdi? Nə üz ilə danışardı?
 
 Güləndam təəccübdən pərdənin dalında donub qaldı və gözünü içəriyə zilləyib dinlədi. İsmayıl lap komsomol iclasındakı sərbəst ahəng və ədası ilə əl-qolunu ölçərək deyirdi:
 

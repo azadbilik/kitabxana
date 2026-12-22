@@ -68,7 +68,7 @@ Sonra divara tərəf çönərək qalxır və hamiləliyini gizlətmək üçün i
 
 Baxsan da bir kaç dəfə görüşdük, şimdi səkkiz aylıq çocuğu var. Evlən deyir. Ölümdən, intiqamdan bəhs edir.
 
-İb adulla (bir şey kəşf edər kimi). Onun əlacı məndə.
+İbadulla (bir şey kəşf edər kimi). Onun əlacı məndə.
 
 **Süleyman Salehbəy** (sevinclə). Yox, əfəndim?
 

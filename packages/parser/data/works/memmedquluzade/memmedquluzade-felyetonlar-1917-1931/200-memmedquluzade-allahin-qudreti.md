@@ -19,7 +19,7 @@ Amma indi bir maşın icad ediblər ki, görürsən adamlar minirlər, bir dəqi
 
 Mən də dörd nəfər qoca kəndli ilə dünən getmişdim Ədliyyə komissarlığına. Orada işim var idi. Danaqırd kəndindən dörd nəfər vəkil gəlmişdi. Şikayətləri var idi. İki mərtəbəni çıxandan sonra lap nəfəsimiz kəsildi. Oturduq dincəldik və bir çubuq çəkdik. Sonra bir tövrlə elə ki biz qalxdıq. Biz yuxarı çıxınca manşın altı dəfə qalxdı və altı dəfə də yendi. Hər dəfə də görürdük cavan-cavan oğlanlar gülə-gülə maşının içində qalxıb, enirlər.
 
-Mən bir istədim bu xəyala düşəm ki, Xuda nəkərdə bəlkə bizi də maşına mindirələr. Pənah Allaha deyib, getdim dərdi-dilimi maşınçıya söylədim. Belə məlum oldu ki, bir belə feyz hamıya qismət olmaz. Çünki həmin maşını qayıtdıran Xalq təsərrüfat şurasının qulluqçularından başqa heç kəs həmən maşından istifadə illətə bilməz (Yəni minə bilməz).
+Mən bir istədim bu xəyala düşəm ki, Xudanəkərdə bəlkə bizi də maşına mindirələr. Pənah Allaha deyib, getdim dərdi-dilimi maşınçıya söylədim. Belə məlum oldu ki, bir belə feyz hamıya qismət olmaz. Çünki həmin maşını qayıtdıran Xalq təsərrüfat şurasının qulluqçularından başqa heç kəs həmən maşından istifadə illətə bilməz (Yəni minə bilməz).
 
 Xülasə, bizi mindirmədilər.
 

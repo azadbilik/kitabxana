@@ -24,7 +24,7 @@ Gənclər işə girişdilər, itirilmiş qiymətli bir şeyi yer altından tapı
 
 Fərrux həmin yerdə öz əli ilə qumdan xilas etdiyi binalarda mənzil elədi. Bir müddət torpaq və palçıq işi ilə məşğul oldusa da, ancaq bunu özünə sənət seçmədi.
 
-Mühəndis yeddiillik məktəb bitirdiyini və riyaziyyata maraq göstərdiyini bilib, onu model sexinə gətirdi. Sex ustası Obruçev ortaboylu, itibaxışlı, cəld bir gənc idi. Özü cavan olsa da, çox cavanlar öyrədib sənət sahibi etmişdi. Obruçev ixtisaslı işçi azlığından şikayət edənlərə acıqlanar və həmişə belə deyərdi: "M ütəxəssis göydən düşməz, neçəsini öyrətmişsən."
+Mühəndis yeddiillik məktəb bitirdiyini və riyaziyyata maraq göstərdiyini bilib, onu model sexinə gətirdi. Sex ustası Obruçev ortaboylu, itibaxışlı, cəld bir gənc idi. Özü cavan olsa da, çox cavanlar öyrədib sənət sahibi etmişdi. Obruçev ixtisaslı işçi azlığından şikayət edənlərə acıqlanar və həmişə belə deyərdi: "Mütəxəssis göydən düşməz, neçəsini öyrətmişsən."
 
 Obruçevin yanında çalışan doqquz nəfər mütəxəssisin yeddisini özü hazırlamışdı. Hərəsinə də iki il əmək sərf etmişdi. Obruçevdə ustalıqdan başqa bir müəllim qabiliyyəti var idi. Öz şagirdlərinin zəif tərəflərini seçib oradan başlamağı, onların gələcəyini görüb göstərməyi, hünər üçün ruhlandırmağı, get-gedə mürəkkəb işlərə alışdırmağı bacarırdı. Fərruxu bir müddət dülgər kimi sadə taxta işində çalışdırdı. "Əlin yatsın", dedi. Alətləri, onlarla rəftar etməyi öyrənəndən sonra onu poladəridən sexə gətirdi.
 
@@ -82,7 +82,7 @@ Yəhyanın deməyə sözü qalmır. Fərruxun yanına gəlib dinməz-söyləməz
 
 Fərrux Yəhyanın minnətdarlığını qəbul etmək istəməyib gülümsəyir:
 
-– A qardaş, o mənim borcumdur, kom som ol komitəsi tapşırıb. Minnətdarlıq lazımdırsa, gəl ikimiz də təşkilata eləyək!..
+– A qardaş, o mənim borcumdur, komsomol komitəsi tapşırıb. Minnətdarlıq lazımdırsa, gəl ikimiz də təşkilata eləyək!..
 
 Fərrux bunu ürəkdən deyir, səmimi deyir. O özünün təhsilində, inkişafında və fəaliyyətində həmişə komsomola arxalanınış, onunla fəxr etmişdir.
 

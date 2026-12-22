@@ -83,7 +83,7 @@ fonla xəbər verdikdə evdəkilərdən bir çoxu hakimi istiqbal üçün qapıy
 
 Mən və Məşədi Kazım ağa qabaq cərgədə durmuşduq. Saat doqquza beş dəqiqə işləyəndə Hacı Səməd xanın avtomobili qapıda dayandı. Bunu da qeyd etmək lazımdır ki, çar himayəsində olan əks-inqilabçılar, yaltaqlar Hacı Səməd xanın avtomobilinin yanınca, palçıq içərisində qaça-qaça piyada gəlmişdilər. Mən və Məşədi Kazim ağa Hacı Səməd xanın qolundan tutub avtomobildən düşürtdükdə qapıda duran camaat: €Zindəbad həzrət əşrəf! Zindəbad Hacı Şücaüddövlələ – deyə qışqırırdı.
 
-Hacı Səməd xan əyilən başlardan düzəlmiş canlı hasarın arasından keçib həyətə girdi və həyətin divarlarındakı təzi yə əlamətlərini gördükdə:
+Hacı Səməd xan əyilən başlardan düzəlmiş canlı hasarın arasından keçib həyətə girdi və həyətin divarlarındakı təziyə əlamətlərini gördükdə:
 
 – Mərhəba! – dedi. – Səliqəniz həzrət Seyyüdüşşühədanın şəninə layiq bir səliqədir. Bunu adi adamlar bacarmaz, təziyə saxlayanda da mədəni bir surətdə saxlamaq lazımdır.
 

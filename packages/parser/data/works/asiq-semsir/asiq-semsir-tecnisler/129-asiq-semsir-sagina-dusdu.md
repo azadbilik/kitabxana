@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Leysan yağar, göllər dolar a yazda,
 Sonalar soluna, sağına düşdü.
-Görən yoxdu dolu düşə ay azda,
+Görən yoxdu dolu düşə ayazda,
 Könlümün çiçəkli çağına düşdü.
 
 Ləbtəşnəyəm, qoy alışım, alma su,

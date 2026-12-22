@@ -720,7 +720,7 @@ Hər bir işdə ilk başlayan udacaq.
 
 Hamı dedi: – Qoy güləşsin Ur, Dümağ,
 Basar olan burda yarinc olacaq,
-Yığışılsın üz görənlik, dəf - daraq,
+Yığışılsın üzgörənlik, dəf - daraq,
 Hər bir işdə ilk başlayan udacaq.
 Dümağ qıvraq qol-qıçını yoxladı,
 Döş-başını qayım-qayım bağladı,

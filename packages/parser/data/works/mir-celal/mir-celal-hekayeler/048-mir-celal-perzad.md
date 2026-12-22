@@ -180,7 +180,7 @@ Sitarə evə qayıdanda bərk tutulmuşdu, himə bənd idi, ya ağlayacaq, ya da
 
 Pərzad onun fikirlərini dağıtmaq üçün bir az oxşadı, başına dolandı, sonra yemək verdi.
 
-– Qızım - dedi, - sabah dərsə getmə, evimizə adam gələcək, yaxşım ı?!
+– Qızım - dedi, - sabah dərsə getmə, evimizə adam gələcək, yaxşımı?!
 
 Sitarənin o saat ürəyinə damdı.
 

@@ -843,7 +843,7 @@ Qazıların mazaratı çıxıbdı...
 
 (Aşıq Ələsgər)
 
-«Dünya» aşığın lirik qəhrəmanının özünü tərifind ə kimi götürülür.
+«Dünya» aşığın lirik qəhrəmanının özünü tərifində kimi götürülür.
 
 Lirik qəhrəman «Dünya»dan inciyir XVIII əsrin sonu, XIX əsrin birinci yarısında deyib-söyləmiş ustad Abdulla Padarlının lirik qəhrəmanı, qəribədir, «qara qızlar sürmə çəkib gözünə, gözəllikdə Züleyxanı» bəyənmədikləri, «ayaq üstə sini dibi yalayanların qohum-qardaş, əmi-dayı» bəyənmədikləri, «hampalar incidir çörək verəni, it qudurub qaysavanı» bəyənmədiyi, alacəhrə «cib-cib eləyib» oxumaqda torağayı bəyənmədiyi, «namərdlərin torbası dolu» və «Simurğ qan içində» olduğu bir vaxtda «Ay ağalar, bir zamanə gəlibdi...» – deyə «Dünya»dan inciyir:
 

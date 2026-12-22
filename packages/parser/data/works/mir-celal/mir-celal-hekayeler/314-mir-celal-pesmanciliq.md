@@ -78,7 +78,7 @@ Qayıdanların deməyinə görə, Bitdilidə zühur eləyən imam, indiyəcən g
 
 Dünya xali deyil. Hələ pinəçi Məşədi Əhməd kimi gecədə 7 rükət qəza namazı qılan, Asta xala kimi sutkada yezidə 33 təsbeh lənət oxuyan, Buxaxlı kimi tək səbir gələndə yolundan dönənlər var. Nikolay yüzlüklərini Mirzəkərim kimi sandıqda saxlayıb əzizləyən, baxdıqca ah çəkən var. Yer üzündə hələ Ağaələsgərin xaki eşşəyi və özü kimi əməlisaleh məxluq var.
 
-Bu eşşək - Allahın fağır məxluqu, yolda bir komsomolçu görən kimi fınxırıb üzünü yana çevirər, "m əlunların" üzünə baxmaqla özünü günaha batırmaq istəməzdi. Ağaələsgər nəslində görmədiyi belə fazilliyi eşşəyində görəndə onun qabağına keçib, üzündən, gözündən öpdü və onun dərgah qapısında sallanan yekə başına and içdi ki, özü də komsomolçuların üzünə baxmasın. O, eşşəyi ilə özü arasında qoyduğu bu şərti, əhdü-peymanı təsdiqlətmək üçün üzünü göylərə çevirdi və əllərini qaldırıb, "sidq-dil" ilə Allahından istədi:
+Bu eşşək - Allahın fağır məxluqu, yolda bir komsomolçu görən kimi fınxırıb üzünü yana çevirər, "məlunların" üzünə baxmaqla özünü günaha batırmaq istəməzdi. Ağaələsgər nəslində görmədiyi belə fazilliyi eşşəyində görəndə onun qabağına keçib, üzündən, gözündən öpdü və onun dərgah qapısında sallanan yekə başına and içdi ki, özü də komsomolçuların üzünə baxmasın. O, eşşəyi ilə özü arasında qoyduğu bu şərti, əhdü-peymanı təsdiqlətmək üçün üzünü göylərə çevirdi və əllərini qaldırıb, "sidq-dil" ilə Allahından istədi:
 
 – Pərvərdigara, qiyamətin günündə məni bu günahsız, xoşbəxt məxluqdan ayırma! Bu dünyada bu mənə xidmət edib, o dünyada da mən həqiri buna xadim ver. Bu dünyada mənim ağırlığımı bu çəkib, o dünyada da bunun ağırlığını mənim belimə yüklə. Ta ki bunun xeyir-duasının sayəsində mən də bir parça feyz alım...
 

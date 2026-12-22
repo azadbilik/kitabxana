@@ -19,17 +19,17 @@ Hava meyxoş, hava sərin,
 Qışla-Yazın arasında.
 Bu nə qışdır, bu nə yazdır?
 Soyuq çoxdur, isti azdır.
-G ünəş doğur, bəs Günəşin,
+Günəş doğur, bəs Günəşin,
 O istisi harda qalıb?
 O həniri, hərarəti,
 Yoxsa ondan qışmı alıb?
 Soyuq, şaxta Yerə hopub
-İşləm işdir iliyinə.
+İşləmişdir iliyinə.
 Şehlər dönüb qrov olub,
 Səpələnib Yer üzünə!
 Qar da, buz da yağış təkin,
 Çisək təkin tez-tez yağır.
-Qarı N ənə ətəyini
+Qarı Nənə ətəyini
 Bulud kimi tez-tez sıxır.
 Qara bulud durulaşır,
 Pambıq kimi dümağ olur.

@@ -28,7 +28,7 @@ Bu sualları bəlkə siz özünüz də vermisiniz. Bəlkə təzə bakılını si
 
 – Necə gəlib çıxıb?
 
-Belə bir əziz müsafiri Bakıda görmək kimi sevindirməz! Ancaq onun Bakıya gəlməsi asanlıqla olmamışdır. Əsrlər boyu düşünmüşlər, güman etmişlər ki, o "Bakıda yaşaya bilməz!", "Buranın iqlimi ona düş məz!", "O, dədə-babadan Gəncədə, Göyçayda, Səmərqənddə, Daşkənddə yaşayıb."
+Belə bir əziz müsafiri Bakıda görmək kimi sevindirməz! Ancaq onun Bakıya gəlməsi asanlıqla olmamışdır. Əsrlər boyu düşünmüşlər, güman etmişlər ki, o "Bakıda yaşaya bilməz!", "Buranın iqlimi ona düşməz!", "O, dədə-babadan Gəncədə, Göyçayda, Səmərqənddə, Daşkənddə yaşayıb."
 
 Bakı Şəhər Sovetinin işçiləri bu müsafiri yaxşı tanıdıqları üçün onun "qılığına girmiş", onunla dostlaşmışlar.
 

@@ -203,7 +203,7 @@ Mahmud ağa, bu bədbəxt və yazıqları görür və onların halının təsiri
 Günəş isə yandırır, gün vuranların sayı artır, ağlamaqdan, tozdan bihal düşənlərin iniltisi ucalırdı, göylər isə... amansız göylər odlu-atəşli nəzərlərlə yerdəkilərə baxır, lakin gözlərindən bircə damla yaş gəlmir, daldalanacaq üçün bircə parça bulud göndərmirdi.
 
 O alimlər ki, nitqindən olurdu mürdələr əhya,
-Olardan olmadı bir çarə hər giz ərzi-movtayə... ...
+Olardan olmadı bir çarə hərgiz ərzi-movtayə... ...
 
 Və leykin düşmədi bir qətrə baran səhni-səhrayə.
 Ələndi su məqamında havadan başlara torpaq,

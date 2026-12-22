@@ -62,7 +62,7 @@ Təəssüflə bu qızın söhbətindən ayrılmalı oldum, liftdən çıxıb get
 
 – Deyəsən, "Bəstini" oxuyub qurtarmısınız. Necə idi?
 
-– Yaxş idi! Bizim anaların taleyini şair doğru təsvir eləyib.
+– Yaxşı idi! Bizim anaların taleyini şair doğru təsvir eləyib.
 
 – Yəqin, bacınız ona görə sizə məsləhət verib.
 

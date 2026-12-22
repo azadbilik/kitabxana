@@ -20,7 +20,7 @@ Həq yox, bu cəhan içrə əvət yoxdu həqiqət.
 Zalim, yaxıcı, qəhredici, ah, bu təbiət,
 Qəhr olmada, məhv olmada milyonla cavanlar
 Mən tək yazıq insan, yazıq insan, nə balan var?
-Həp pənc eyi qəhrində bu zalim bələyin, ah
+Həp pənceyi qəhrində bu zalim bələyin, ah
 Hər bəzmdə, hər anidə, hər aşıdə, ey vah
 Gün görəmədən əsla alır ağuşuna torpaq.
 Gücsüz bəşəri solduruyor, solduruyor, bax.

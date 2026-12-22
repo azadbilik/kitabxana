@@ -342,7 +342,7 @@ Ol Ziyad oğlı alayında anın
 Qoydular, baxdı ana, qorxdı canı.
 Halı kim gördi Hüseynin yüzüni,
 Kəndüdən getdi, unutdı özüni.
-Ol saray içində kilər hər biri
+Ol saray içindəkilər hər biri
 Baş aşağa qoydular heyranvarı.
 Aldı başı dizi üstünə qodı,
 Amiri-nəhs ol ilərü oxudı.

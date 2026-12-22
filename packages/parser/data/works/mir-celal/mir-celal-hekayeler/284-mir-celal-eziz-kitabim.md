@@ -127,7 +127,7 @@ Yox, yox, oğul, məktəbi üsyandı bu.
 
 Molla deyil bundakı təlim edən,
 
-Əlhəzər et, bir yeni şey tandı bu,
+Əlhəzər et, bir yeni şeytandı bu,
 
 Dərs deyil, hərzəvii-hədyandı bu.
 

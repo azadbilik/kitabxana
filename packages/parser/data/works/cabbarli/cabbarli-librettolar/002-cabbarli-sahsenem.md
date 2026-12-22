@@ -79,7 +79,7 @@ status: DRAFT
 *Çalın, qızlar, qaçsın dərdim, yoxsa çoxdan gülməyir.*
 *Rəqslər. Aşıq Qəribin səsi gəlir.*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Bir gül sevdim çəməndə,*
 *Soldu yellər əsəndə.*
@@ -161,7 +161,7 @@ status: DRAFT
 
 *Oxu, aşıq, gülsün qoy dağlar,*
 *Gülsün meşələr, bağlar.*
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Dillənsin tel, söylənsin saz,*
 *Dünya zövq alsın,*
@@ -199,7 +199,7 @@ status: DRAFT
 
 *Gülməz yenə könlüm əsla sənsiz mənə cənnət olsa dünya.*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Mən bilməzdim dünya nədir, sən, ey yar, öyrətdin.*
 *Şahsənəm*
@@ -375,7 +375,7 @@ status: DRAFT
 
 *Aman hicran!*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Aman hicran!*
 *Canyaxan hicran!*
@@ -400,7 +400,7 @@ status: DRAFT
 *Get, Qəribim, yoxsa bu iş ölümdür!*
 
 *Aşıq Qərib görünməz olur. Bəhram bəy yenidən gəlir.*
-*Şahsənə min Aşıq Qəribi azad etdiyini bilincə, qəzəblənir*
+*Şahsənəmin Aşıq Qəribi azad etdiyini bilincə, qəzəblənir*
 *və qızını cəzalandıracağı ilə təhdid edir.*
 
 ### İkinci pərdə
@@ -493,7 +493,7 @@ status: DRAFT
 *O nədir ki, hava görcək boğular?*
 *O nədir ki, doğar, törər, canı yox?*
 
-*A ş ıq Səməd*
+*Aşıq Səməd*
 
 *Sənə xəbər verim, mötəbər aşıq!*
 *O, kirpikdir, ölçüsü var, sanı yox.*
@@ -505,7 +505,7 @@ status: DRAFT
 *O nədir ki, uçar qanad çalmadan?*
 *O nədir ki, od dəyməmiş alışar?*
 
-*A ş ıq Həsən*
+*Aşıq Həsən*
 
 *Sənə xəbər verim, mötəbər aşıq!*
 *O, kitabdır, səsi çıxmaz, danışar.*
@@ -517,18 +517,18 @@ status: DRAFT
 *O nədir ki, adı vardır, özü yox?*
 *O nədir ki, hər bir şeydən qocadır?*
 
-*A ş ıq Səməd*
+*Aşıq Səməd*
 
 *Mən bilmədim, aşıq, özün cavab ver!*
 
-*A ş ıq Həs ən*
+*Aşıq Həsən*
 
 *Kim istərsə, gəlsin, meydan açıqdır!*
 *Qoca olsun, cavan olsun, fərqi yox;*
 *Mən soruşum, cavab versin, o soruşsun, mən deyim,*
 *İstər sözü min pərdədə nihan olsun, fərqi yox.*
 
-*A ş ıq Qərib*
+*Aşıq Qərib*
 
 *İzn verin hər nə deyir, cavabını mən verim!*
 
@@ -557,7 +557,7 @@ status: DRAFT
 *O nədir ki, yanğın salar, odu yox?*
 *O nədir ki, bir baxışla çalınar?*
 
-*A ş ıq Həsən*
+*Aşıq Həsən*
 
 *Mən bilmədim, oğlan, özün cavab ver.*
 
@@ -565,7 +565,7 @@ status: DRAFT
 
 *Qərib oğlan, göstər özün, cavab ver!*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 *Sənə xəbər verim, mötəbər aşıq!*
 *Yar vəslidir, candan baha alınar.*
 *O, sevdadır, yanğın salar, odu yox.*
@@ -583,7 +583,7 @@ status: DRAFT
 
 *Xor*
 
-*Saf onundur, saf onundur, haqqın desin Xanı mız.*
+*Saf onundur, saf onundur, haqqın desin Xanımız.*
 *Yaşa, aşıq, sağ ol, aşıq, yaşa, aşıq, çox yaşa!*
 
 *Xan*
@@ -638,7 +638,7 @@ status: DRAFT
 *Toy olacaq bu gün-sabah,*
 *Şahsənəm gedir.*
 
-*A ş ıq Q ə rib*
+*Aşıq Qərib*
 
 *Getmək gərək! Olmasın xan xələti.*
 *Qurban yara dünya dövləti.*
@@ -658,14 +658,14 @@ status: DRAFT
 
 *AşIqQər ib*
 
-*Şahsənə mə.*
+*Şahsənəmə.*
 
 *Xor*
 
-*Şahsənə mə?*
+*Şahsənəmə?*
 *Hara gedirsən, söylə? Aşıq, söylə, hara?*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Dostlar, mənə siz verin bir at,*
 *Yetim yarə, ya da bitsin həyat.*
@@ -1002,7 +1002,7 @@ status: DRAFT
 *Zəhər içib ölməkdən başqa heç bir çarəm yox.*
 *Aşıq Qəribin səsi eşidilir.*
 
-*A ş ıq Qər ib*
+*Aşıq Qərib*
 
 *Bir gül sevdim çəməndə;*
 *Soldu yellər əsəndə.*

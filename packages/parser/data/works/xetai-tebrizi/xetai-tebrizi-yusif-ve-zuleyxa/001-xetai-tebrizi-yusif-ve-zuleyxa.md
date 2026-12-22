@@ -1275,7 +1275,7 @@ Qeybət etmə, qeybət etmək şur olur,
 Cənnətə girməz qalur məhrum olur.
 
 Qeybət edən yalan edən ümməti,
-Olmaz ana hər giz Allah rəhməti.
+Olmaz ana hərgiz Allah rəhməti.
 
 Hər sözi əlbəttə bir oxdur atar,
 Həm oğurluqdən, zinadən ol betər.

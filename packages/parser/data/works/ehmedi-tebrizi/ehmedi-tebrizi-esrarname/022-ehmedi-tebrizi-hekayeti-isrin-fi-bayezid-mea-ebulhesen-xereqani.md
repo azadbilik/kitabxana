@@ -113,7 +113,7 @@ Taki müşkiller ola hal iy imam
 Çün bunı gördi imamül-müttəqin
 Gitmək istər oldı gönline yəqin
 
-Turdı örü geydi nalını r əvan
+Turdı örü geydi nalını rəvan
 Dər-zaman düşdi yola şeyx-i cihan
 
 Çünki yola girdi ol şah-i cihan

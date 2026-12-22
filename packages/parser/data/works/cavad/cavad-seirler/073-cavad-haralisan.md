@@ -19,9 +19,9 @@ Bir badə içmişəm, bir gözəl əldən!
 Çıxdım, səni buludlarda aradım!
 Yıldızlardan sordum: - “Aydır!” - dedilor,
 Aya getdim, o da sənsiz mükəddər.
-“Sonsiz” gördüm, m ələklərə darıldım,
+“Sonsiz” gördüm, mələklərə darıldım,
 Endim yerə, qələm im ə sarıldım!
-Yazdım... yazdım, fəqət gəlm əz bizim yaz,
+Yazdım... yazdım, fəqət gəlməz bizim yaz,
 Heç bir şeir baxdım, sənsiz şən olmaz!
 Heç “yazmayım ” dedim, istəyim söndü,
 Qələm sükut etdi, könül düşündü...
@@ -30,5 +30,5 @@ Bir səs duydum, qələm əldən düşüncə,
 ... Bayılmışdım... durdum, gördüm ki, həp sən,
 Sən imişsən, bana badə içirtən!..
 Nerdə idin, cənnətm idir məkamn?!
-M ələkm isən, nə dadlıdır lisamn?!
+Mələkmisən, nə dadlıdır lisamn?!
 1916, Batum, 25 yanvar

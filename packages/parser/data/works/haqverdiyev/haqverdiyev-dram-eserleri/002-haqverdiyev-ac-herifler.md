@@ -19,7 +19,7 @@ Məzhəkə bir məclisdə
 
 **Zərbəli** – şagirdi
 
-İb rahimbəy – çinovnik
+İbrahimbəy – çinovnik
 
 Vəli
 
@@ -47,7 +47,7 @@ Rza
 *İbrahim bəy əyləşib. Dal stolların birində Lətif və Səməd, ortalıqda Rza əyləşiblər. Hamı*
 *çörək yeməyə məşğuldular. Mətbəxdən dəhrə-taxta səsi gəlir.*
 
-İb rahimbəy (qaşıqla su şüşəsini döyür). Kababçı! Kababçı!
+İbrahimbəy (qaşıqla su şüşəsini döyür). Kababçı! Kababçı!
 
 **Zərbəli** (gəlir). Nə buyurursan?
 
@@ -77,7 +77,7 @@ Rza
 
 **Həsən**. Bəli, iki manat yetmiş üç qəpik.
 
-İb rahimbəy. Çox gözəl! Nə az imiş, mən çox bilirdim. İki manat yetmiş üç qəpik. A kişi, Allah bərəkət versin müsəlman aşpazxanasına. Qarnın doyunca yeyirsən, özü də ucuz. O gün bir nəfər yoldaşım məni restorana qonaq aparmışdı. Quzu əti istədim, bir parça gətirdi, heç yarım girvənkə olmazdı. Qiyməti neçə? Manat yarım. Dedim: ay nainsaf uşağı, məgər sizin Allahınız yoxdur? Bizim yerlərdə manat yarıma bir bütöv quzu almaq olar. Deyir ki, bəs nə bilim icarəyə bir belə verirəm, məvacib bir belə, tüstü pulu bir belə... Cəhənnəmə ver, gora ver! Allah bərəkət versin Həsən dayının restoranına, hesabın nə elədi?
+İbrahimbəy. Çox gözəl! Nə az imiş, mən çox bilirdim. İki manat yetmiş üç qəpik. A kişi, Allah bərəkət versin müsəlman aşpazxanasına. Qarnın doyunca yeyirsən, özü də ucuz. O gün bir nəfər yoldaşım məni restorana qonaq aparmışdı. Quzu əti istədim, bir parça gətirdi, heç yarım girvənkə olmazdı. Qiyməti neçə? Manat yarım. Dedim: ay nainsaf uşağı, məgər sizin Allahınız yoxdur? Bizim yerlərdə manat yarıma bir bütöv quzu almaq olar. Deyir ki, bəs nə bilim icarəyə bir belə verirəm, məvacib bir belə, tüstü pulu bir belə... Cəhənnəmə ver, gora ver! Allah bərəkət versin Həsən dayının restoranına, hesabın nə elədi?
 
 **Həsən**. İki manat yetmiş üç qəpik.
 
@@ -91,7 +91,7 @@ Rza
 
 *Zərbəli spiçka əvəzinə maşada od gətirir.*
 
-İb rahimbəy (yandırıb ayağa qalxır). İki manat yetmiş üç qəpik, xub, sabah çatar.
+İbrahimbəy (yandırıb ayağa qalxır). İki manat yetmiş üç qəpik, xub, sabah çatar.
 
 **Həsən**. A başına dönüm, necə çatar? Ayın iyirmisinə vədə qoymuşdun, ayın iyirmisi də dünən keçdi, gəlmədin, bu gün də belə deyirsən, axı mən də yazığam.
 
@@ -461,7 +461,7 @@ S a lma n. O da olmayacaq. Sən gəl bir şeyi qəbul elə. Biz dəsmalla sənin
 
 **Həsən**. Nə deyirəm, təki sizin aranızda inciklik düşməsin.
 
-Həsə nin kəmərindən dəsmalını alıb gözlərini bağlayırlar, sonra qaçırlar.
+Həsənin kəmərindən dəsmalını alıb gözlərini bağlayırlar, sonra qaçırlar.
 
 **Həsən** iki qollarını açıb axtarır. Bu halda Zərbəli mətbəxdən çıxıb Həsənə tərəf gəlir.
 

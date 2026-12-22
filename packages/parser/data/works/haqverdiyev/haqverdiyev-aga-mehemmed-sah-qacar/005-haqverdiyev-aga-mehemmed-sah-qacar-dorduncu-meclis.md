@@ -139,7 +139,7 @@ Ağa Məhəmməd şah Qacar (daxil olur). Sadıq xan, get Şahrüxü buraya gət
 
 **Şahrüx**. İranda mən bir şah tanıyırdım, mənim atam Nadir şahı. Ağa Məhəmməd şah Qacar. Hədyan danışma, qoca, yaxına gəl! Sadıq xan, onu yaxına gətir! (Şahrüxü yaxına gətirirlər.) De görüm, oğlun Nadir Mirzə haradadır?
 
-Şa hrüx. Nadir Mirzə Əfqan tərəfə keçib. Neyləyirsən Nadir Mirzəni? Mən onun əvəzinə gəlmişəm.
+Şahrüx. Nadir Mirzə Əfqan tərəfə keçib. Neyləyirsən Nadir Mirzəni? Mən onun əvəzinə gəlmişəm.
 
 **Ağa Məhəmmədşah Qacar**. Qoca, sən dünyada çox müsibət çəkibsən. Mən istəmirəm sənin axır günlərin də əziyyətlə keçsin. Mən bilirəm Nadir hər nə cavahirat qoyub, hamısı səndədir. Bundan sonra onların heç biri sənə lazım deyil. Gərək verəsən mənim xəzinəmə.
 

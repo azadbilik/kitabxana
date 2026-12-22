@@ -15,7 +15,7 @@ status: PUBLISHED
 Gərçi kim, yoxdur Məsih ənfəsinin fərqində dəm,
 Şimdi ecazi-ləbin gəçmişdür anı, ey sənəm.
 
-Vəsfi-hüsnün mu bəmu təhriru təqrir etməyə,
+Vəsfi-hüsnün mubəmu təhriru təqrir etməyə,
 Oldı cana xətti-müşkinindəki hər qıl qələm.
 
 Sərfi-nəqdi can ilə təsrifə gəlməz ol pəri,

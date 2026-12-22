@@ -31,7 +31,7 @@ O, Əlincə qalasına qalxmağa ürək eləməmişdi. Qaladan adam çıxmasını
 
 Onlar burada olan müddətdə Təbrizdən çapar gəlsə, yenə də hər şey alt-üst ola bilərdi.
 
-Rüstəm Mirzəni gətirdilər. Qollarında zəncir, ayaqlarında kündə vardı. Kündələr o addım atdıqca, daş üstündə sürünür, ət ürpədən səs çıxarırdı. Qollarını qaldırıb qaşlarının üstünə qoydu. Günəş işığından az qalmışdı kor olsun.
+Rüstəm Mirzəni gətirdilər. Qollarında zəncir, ayaqlarında kündə vardı. Kündələr o addım atdıqca, daş üstündə sürünür, ətürpədən səs çıxarırdı. Qollarını qaldırıb qaşlarının üstünə qoydu. Günəş işığından az qalmışdı kor olsun.
 
 – Asmağa aparırsan? – Rüstəm Mirzə kinayə ilə soruşdu.
 

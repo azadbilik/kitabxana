@@ -36,7 +36,7 @@ Zəif hekayənin müəllifi Həpir Keçiyev bir müddət sükut elədi, səsini 
 
 Kişilər mənə hörmət edib, əsərimi çap eləyiblər. Tənqidçilər də məni, necə bir gənc yazıçıya kömək məqsədi ilə tənqid edirlər. Daha burada gizlənm əyin adı yoxdur. Mərd-mərdanə meydana çıxmaq, talantı büruzə vermək lazımdır..."
 
-H əpir redaksiyaya məktub yazıb, qayğıkeş sovet mətbuatına minnətdarlığını bildirdi, hekayəsinin qüsurlarını "kommunistcəsinə boynuna aldı, tənqidçilərə göstərişlərinə görə xüsusi təşəkkürünü bildirdi.
+Həpir redaksiyaya məktub yazıb, qayğıkeş sovet mətbuatına minnətdarlığını bildirdi, hekayəsinin qüsurlarını "kommunistcəsinə boynuna aldı, tənqidçilərə göstərişlərinə görə xüsusi təşəkkürünü bildirdi.
 
 Əlaqədar tənqidçilər də, həyatda çox az təsadüf etdikləri yazıçı etirafından ruhlanıb zəif hekayəni müasirlik mövqeyindən, elmi hökmlər, məntiqi düsturlarla dönə-dönə təzədən təhlilə başladılar.
 

@@ -35,7 +35,7 @@ Pək derdliyiz, bir arzumuz var ancaq,
 Cəbrayılla göndər bizə bir sancaq!
 Yarəb, Vətən sənin, iman sənindir!
 Mömünü güldürən Quran sənindir!
-Kərəm inlə xəbər verdin adını,
+Kərəminlə xəbər verdin adını,
 Bizə daddır o cənnətin dadını!
 Ümmətinin düşündürüb şadmı,
 Ağa, tikmə bizə, hər yad qadmı!..

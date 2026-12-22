@@ -53,7 +53,7 @@ Anı məhbub-i Xudadur bəllü bil
 Bil kim ol tac-i səadət andadur
 Ol mükərrəm həm muqarrəb bendedür
 
-Tanla İsra fil ki ol suri çala
+Tanla İsrafil ki ol suri çala
 Qamu aləm ortada hayran qala
 
 Gəlməyə ol bəndəyə xavf u xətər

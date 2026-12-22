@@ -101,7 +101,7 @@ Rəhman ürəyindəki yeganə arzunu Diləfruza güzəştə getmək istəmirdi. 
 
 —Arvad, indi ki belədir, gəl sən razı ol, — deyə Rəhman çox fikirləşdikdən sonra vəziyyətdən çıxış yolu tapdı,—nə şiş yansın, nə kabab. uşağın adını qoyaq Əzizməmməd, nə sənin atanın adı yerdə qalsın, nə də mənim...
 
-—Neçə, neçə?! —Diləfruzu elə bil ilan çaldı; arvad oturduğu yerdən dik ayağa qalxdı, üz-gözünü turşudub boynunu qabağa uzatdı. — Hələ bir utanmaz-utanmaz öz atanı mənimkindən üs tün tutub onun adını qabağa salırsan?! Əzizməmməd?.. Yenə Məmmədəziz desəydin, dərd yarı idi! Uşağın adı Məmməddir, salam! Lazım deyil mənə pinəçi Əzizin adı!
+—Neçə, neçə?! —Diləfruzu elə bil ilan çaldı; arvad oturduğu yerdən dik ayağa qalxdı, üz-gözünü turşudub boynunu qabağa uzatdı. — Hələ bir utanmaz-utanmaz öz atanı mənimkindən üstün tutub onun adını qabağa salırsan?! Əzizməmməd?.. Yenə Məmmədəziz desəydin, dərd yarı idi! Uşağın adı Məmməddir, salam! Lazım deyil mənə pinəçi Əzizin adı!
 
 —Ay arvad, vallah-billah atam ömründə pinəçilik eləməyib.
 

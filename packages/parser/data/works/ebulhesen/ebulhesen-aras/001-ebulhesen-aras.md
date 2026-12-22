@@ -329,7 +329,7 @@ O səsini alçaldaraq yaxınlaşdı və:
 
 – Mən sənin arvadın deyiləm!
 
-Tavus Qulaməlinin düşündüyünün əksinə, soyuq qanlılıqla dedi:
+Tavus Qulaməlinin düşündüyünün əksinə, soyuqqanlılıqla dedi:
 
 – Sən mənim üçün heç nə qoyub getməmişdin!
 

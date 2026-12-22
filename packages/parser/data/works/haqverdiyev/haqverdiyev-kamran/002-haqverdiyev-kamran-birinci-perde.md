@@ -218,7 +218,7 @@ Am i l. Xub. Xub, sakit ol.
 
 **Nökər** (daxil olur). Bir nəfər firəng və bir üzüaçıq Qadın hüzura gəlmək istəyirlər.
 
-**Amil**. De buyursunlar. (Nökər gedir. Səyyah və Qadı nı daxil olurlar.) Buyurunuz, buyurunuz.
+**Amil**. De buyursunlar. (Nökər gedir. Səyyah və Qadını daxil olurlar.) Buyurunuz, buyurunuz.
 
 **Səyyah**. Bəs ağa haradadır?
 
@@ -228,9 +228,9 @@ Am i l. Xub. Xub, sakit ol.
 
 **Səyyah**. Bunlardan uzaq yaşayanlar hamısı bu fikirdədirlər. Belə söhbətləri Avropa avamları arasında və Roma papası haqqında danışırlar.
 
-Mü ctəhid (başdan ayağa bir dəst ağ ipək libas geyinmiş daxil olur.
+Müctəhid (başdan ayağa bir dəst ağ ipək libas geyinmiş daxil olur.
 
-**Səyyah** və Qadı nı baş əyib qabağa gəlirlər. Müctəhid hər ikisinə əl verir.) Əyləşiniz. Xoş gəlibsiniz və səfa gətiribsiniz. Çoxdanmı bizim şəhərə təşrif gətiribsiniz?
+**Səyyah** və Qadını baş əyib qabağa gəlirlər. Müctəhid hər ikisinə əl verir.) Əyləşiniz. Xoş gəlibsiniz və səfa gətiribsiniz. Çoxdanmı bizim şəhərə təşrif gətiribsiniz?
 
 **Səyyah**. Dünən varid olmuşuq.
 

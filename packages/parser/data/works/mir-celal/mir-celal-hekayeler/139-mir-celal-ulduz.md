@@ -74,7 +74,7 @@ Günlərin, ayların, illərin necə keçdiyini bəzən hiss etmək olmur. Ulduz
 
 Ulduzun məktəb həyatı, təhsil illəri başlandı. Atasının, aylarla rayonlara yoxlamaya gedən meşin qovluqlu maliyyə müfəttişinin harada, kimlə, necə yaşadığını uşaq hiss etmirdi.
 
-Evi süpürən, uşağa çay-çörək verən qonşu qadın Səkinə xala həmişə Q ələndərovun dalınca deyinər və Ulduza təsəlli verərdi:
+Evi süpürən, uşağa çay-çörək verən qonşu qadın Səkinə xala həmişə Qələndərovun dalınca deyinər və Ulduza təsəlli verərdi:
 
 – Oğul, dərsində ol, atan da rayonlardan qurtarar, inşallah, sən böyüyənəcən, onun da ağlı başına gələr.
 

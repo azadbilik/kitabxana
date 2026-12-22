@@ -65,7 +65,7 @@ Zivər Həqiqət xanımı inandırdı ki:
 
 – Budur, buradadır, yaxında, iki addımlıqdadır. Bir şey olmaz! Fəraməz də gəlib stol başında oturdu.
 
-Şübhəsiz ki, Zivər uşağı qatıq almağa göndərəndə Fəraməz eşitdi. Onun da fikrinə gəldi ki: "Bəlkə özüm gedəm ". Sonra adəti üzrə düşündü: "Uşağı o qədər də əzizləməyin, ərköyün böyütməyin xeyri yoxdur. Sabah həyata çıxacaq, müstəqil vətəndaş olacaq. İndi bir stəkan qatıq almağı da öyrənməsə, on səkkiz yaşında da gərək ana qucağından ayrıl masın. Nə olacaq, uzağı satıcıya bir abbası, beş şahı artıq verəcək. Bunun heç eybi yoxdur... Hətta batumlu bir dostunun sözü də yadına düşdü. Guya Batumda hambal çağıranda belə deyirdilər: "Ay ananın əziz oğlu, bura gəl! Çünki əzizlənib, böyüyən, heç bir sənət dalınca getməyən cavanlar axırda hamballığa məcbur olurmuş.
+Şübhəsiz ki, Zivər uşağı qatıq almağa göndərəndə Fəraməz eşitdi. Onun da fikrinə gəldi ki: "Bəlkə özüm gedəm ". Sonra adəti üzrə düşündü: "Uşağı o qədər də əzizləməyin, ərköyün böyütməyin xeyri yoxdur. Sabah həyata çıxacaq, müstəqil vətəndaş olacaq. İndi bir stəkan qatıq almağı da öyrənməsə, on səkkiz yaşında da gərək ana qucağından ayrılmasın. Nə olacaq, uzağı satıcıya bir abbası, beş şahı artıq verəcək. Bunun heç eybi yoxdur... Hətta batumlu bir dostunun sözü də yadına düşdü. Guya Batumda hambal çağıranda belə deyirdilər: "Ay ananın əziz oğlu, bura gəl! Çünki əzizlənib, böyüyən, heç bir sənət dalınca getməyən cavanlar axırda hamballığa məcbur olurmuş.
 
 Həqiqət xanım "uşağı göndərməyin" deyəndə Fəraməz istədi bu misalı çəksin, aralığa ayrı söhbət düşdü.
 
@@ -213,7 +213,7 @@ Yarpız əlləri ilə üzünü tutub ağladı. Zivər isə: "Uşağı harda itir
 
 – Bacı, – dedi, – uşaq itibsə, rayona müraciət edin! Onlar bilərlər.
 
-Zivər düz qayıdıb rayona yol aldı. Yol aldı, ancaq nə ayaqları ge dir, nə gözləri ətrafdan çəkilirdi.
+Zivər düz qayıdıb rayona yol aldı. Yol aldı, ancaq nə ayaqları gedir, nə gözləri ətrafdan çəkilirdi.
 
 O hər addımda, hər küncdə, hər tində Aydını axtarırdı, bütün küçəni diqqətlə nəzərindən keçirməmiş ötmək istəmirdi.
 

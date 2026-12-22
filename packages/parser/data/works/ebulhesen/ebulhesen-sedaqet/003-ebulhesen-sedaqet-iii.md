@@ -43,7 +43,7 @@ Zabitə çevik hərəkətlə sıçrayıb onun kürəyindən ikiəlli qaldırdı 
 
 – Özü də çağıran Rəfiyevdi, iş qalıb qıraqda, o, iclasla baş qarışdırır.
 
-Bakıya getməyə könlü yox idisə də, bir səbəbə görə bu səfər yerinə düşürdü. Yaxın dostu, mühüm bir şöbənin müdiri Çaylıyevin rayonlararası müşavirədə iştirak etmədiyi ona şübhəli görünürdü. Bunda Rəfiyevin əl idə var idi, deyəsən. Çaylıyevin tribunaya qalxıb Rəfiyevi biabır edəcəyi ehtimalına görə bəlkə Rəfiyev onu müşavirəyə gəlməyə qoymamışdı. Çaylıyev ondan elə şeylər deyə bilərdi ki! Eh, nə isə...
+Bakıya getməyə könlü yox idisə də, bir səbəbə görə bu səfər yerinə düşürdü. Yaxın dostu, mühüm bir şöbənin müdiri Çaylıyevin rayonlararası müşavirədə iştirak etmədiyi ona şübhəli görünürdü. Bunda Rəfiyevin əli də var idi, deyəsən. Çaylıyevin tribunaya qalxıb Rəfiyevi biabır edəcəyi ehtimalına görə bəlkə Rəfiyev onu müşavirəyə gəlməyə qoymamışdı. Çaylıyev ondan elə şeylər deyə bilərdi ki! Eh, nə isə...
 
 Zabitə, qolsuz, sırıqlı gödəkçəsini oğluna geydirib, qarışıq çal saçını tumarladı:
 

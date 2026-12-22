@@ -34,7 +34,7 @@ Boğazından tutdı anı ta basa
 Yire ura ol zaman başın kəsə
 
 Gördi öz boğazını tutmış turur
-Bir əliylən həm dəpəsinə u rur
+Bir əliylən həm dəpəsinə urur
 
 Hayret irdi Bayəzida ol zaman
 Əqli zail oldı başından həman

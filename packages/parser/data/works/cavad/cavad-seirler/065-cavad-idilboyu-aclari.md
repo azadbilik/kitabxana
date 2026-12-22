@@ -34,7 +34,7 @@ Bu cəbhənin də şəhidləri həm olur,
 Bu uğurda ölənləri ad bulur...
 
 Faciəyi görən gözüm yaşardı,
-Volqa hissiz, mərhəm ətsiz axardı.
+Volqa hissiz, mərhəmətsiz axardı.
 Qəlbə tazə qüvvət ilə qafilə,
 - Başında o mühib, vüqur əmələ.
 Təvəkkül təkrar düzəldi yola,

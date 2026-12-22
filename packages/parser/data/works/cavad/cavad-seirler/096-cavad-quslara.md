@@ -20,7 +20,7 @@ Bizdə murdar yığınır, o məhəbbətin Kərbəlası!
 Sizdə heç bir baba yapmaz bele müdhiş cinayəti,
 Bizim kimi sizdə yoxdur anaların xəyanəti.
 Gedin, quşlar, gedin, Allah yaxşı yollar versin, gedin,
-Siz kim sədən inciməyin, kimsə sizdən incimosin!
+Siz kimsədən inciməyin, kimsə sizdən incimosin!
 Aman, quşlar, bilməm nə var bu məzarlıq aləmində?
 Ruhum aydm bir iz arar bu qaranlıq çöl içində.
 Varsa sizdə artıq qanad, Allah üçün, verin mana,

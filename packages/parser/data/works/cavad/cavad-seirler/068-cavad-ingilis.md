@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/%C4%B0ngilis%20(%C6%8Fhm%C9%99d%20Ca
 status: DRAFT
 ---
 Damağında Çanaqqala ağısı,
-Sənm isən türk ellərinin yağısı?
+Sənmisən türk ellərinin yağısı?
 İslam dünyasının ölüm çalğısı,
 Ölüm ninnisiylə yaxan ingilis!
 

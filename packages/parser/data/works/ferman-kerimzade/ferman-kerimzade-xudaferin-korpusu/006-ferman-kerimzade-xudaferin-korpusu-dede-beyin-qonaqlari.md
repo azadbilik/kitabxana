@@ -129,7 +129,7 @@ O, qonaqları alaçığa çağırdı. Divar boyu buta güllü Şamaxı ipəyind�
 
 Cavanlardan biri qalxıb, alaçığın qapısına qoyduqları bükülü yəhəri, yüyəni açdı. Gümüşü, qızılı bərq vurdu. Sədəf, mina işləmələr göz oxşadı.
 
-Dəd ə bəy ona nə deyəcəyini, nə edəcəyini bilmirdi. Nazik bığlı oğlunu çağırıb qulağına nəsə pıçıldadı. Oğlu razılığını bildirib alaçıqdan çıxdı. O, üzünü qocaya tutub dedi:
+Dədə bəy ona nə deyəcəyini, nə edəcəyini bilmirdi. Nazik bığlı oğlunu çağırıb qulağına nəsə pıçıldadı. Oğlu razılığını bildirib alaçıqdan çıxdı. O, üzünü qocaya tutub dedi:
 
 – Mənim atımı qaytarıb gətirmisiniz, buna sevinmirəm, atı aparanın düşmən olmadığı da məni o qədər sevindirmir. Mənim ürəyimi dağ boyda eləyən ağsaqqalın müdrikliyidir. Məmləkətdə sənin kimi beş-on ağsaqqal olsa qurd qoyunla otlayar.
 

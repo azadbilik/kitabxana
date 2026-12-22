@@ -623,7 +623,7 @@ Bu mətəmgahı kim görmüş sürurabad şəklində?
 Geyimlər cümləsi xunin idi əndami-mövtadə,
 Dururdu həp qızıl qanlar bütün gözlərlə simadə,
 Şu naməs'udlar da yaralanmışlardı qövğadə,
-Demək ki, ruyi-rahət görməm iş onlar da dünyadə,
+Demək ki, ruyi-rahət görməmiş onlar da dünyadə,
 Cərayihdardır insan o keçmişlərdə, haladə,
 O mazi qanlı; hal işte... səadət varmı fərdadə?
 Və yaxud nəsli-ati də yaşar eynən bu mə'nadə:

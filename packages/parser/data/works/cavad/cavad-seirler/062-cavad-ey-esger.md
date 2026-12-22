@@ -18,7 +18,7 @@ Dənizlərə salam rəsmi yapdırıb
 Göylərdəki bulud kimi yürüdün!
 
 Yürü, yürü batan günün izinə!
-Gülüm səyir doğan Günəş yüzünə!
+Gülümsəyir doğan Günəş yüzünə!
 
 Baş əydi bax, toplarının səsinə
 Yad ellərin yıldırımı, şimşəyi!
@@ -26,7 +26,7 @@ Quzğun kimi qurumağa başladı
 Səni görən cəlladların biləyi!
 
 Yürü, yürü batan günün izinə!
-Gülüm səyir doğan Günəş yüzünə!
+Gülümsəyir doğan Günəş yüzünə!
 
 Arslan kibi saldırdığın düşmana,
 Ər oğlu ər olduğunu göstərdin!
@@ -66,4 +66,4 @@ Durnalarla göndərdiyim salami
 Yetirdimi, sana ninen torpağı?!
 
 Yürü, yürü batan günün izinə!
-Gülüm səyir doğan Günəş yüzünə!
+Gülümsəyir doğan Günəş yüzünə!

@@ -826,7 +826,7 @@ Bu dəlillər «Kitabi Dədə Qorqud» mətninin üç cəhətinə əsaslanır: d
 
 Kamil Vəliyev «Dastan poetikası» adlı kitabında (1984) Yazıçıoğlu Əlinin «Tarix əl-Səlcuq» (XV əsr) əsərindən 65 sətirlik «Oğuznamə» ilə «Kitabi Dədə Qorqud»un müəyyən parçalarını tutuşdurur. Bu tutuşdurmadan bir daha aydın olur ki, Yazıçıoğlunun «Oğuznamə»si həm dil, həm üslub, həm mazmun baxımından «Kitab»ın Drezden və Vatikan nüsxələriylə demək olar ki, tam bir eyniyyət təşkil edir.
 
-Məhərrəm Erkin Vatikan nüsxəsinin Drezden əlyazmasından köçürüldüyünü güman edir. Bu fikri yanlış sayan həmid Araslı hər iki nüsxənin daha qədim bir əlyazmasından köçü rüldüyünü irəli sürür.
+Məhərrəm Erkin Vatikan nüsxəsinin Drezden əlyazmasından köçürüldüyünü güman edir. Bu fikri yanlış sayan həmid Araslı hər iki nüsxənin daha qədim bir əlyazmasından köçürüldüyünü irəli sürür.
 
 Məntiqlə yanaşsaq görərik ki, iki nüsxənin arasındakı cümlə fərqləri onların bir-birindən (Vatikan əlyazmasının Drezden əlyazmasından) köçürülməsi müddəasını təkzib edirsə, dil, süjet, personajlar cəhətdən uyğunluq hər iki nüsxə-o üçüncü və şübhəsiz daha qədim mətidən köçürüldüyünü təsbit edir.
 
@@ -1301,7 +1301,7 @@ Dastanın yaranmasından əlimizdəki nüsxələrdəki şəklinə qədər keçdi
 
 Dastan dövrünün ilk mərhələsi Dədə Qorquddan qabaqkı dövr, tarixin dərinliklərində yüzilliklərdir ki, bu zamanlar eposun ən arxaik motivləri, süjetləri (məsələn, Təpəgöz — Basat mövzusu) təşəkkül tapmışdır.
 
-İkinci mərhələ VII əsrdir; bu mərhələdə Dədə Qorqud adlı ozan həm keçmişdə eşitdiyi əhvalatları, həm də şahidi olduğu hadisələri, müasiri olduğu qəhrəmanların sərgüzəştlərini bədiiləşdirərək «Oğuznamə»lər şəklində yaratmışdır. Həm də bu oğuznamələrin sayı indi əlimizdə olan boyla rın sayıyla yəqin ki, düz gəlmir. Süjetlərinə, hadisələrinə müəyyən işarələr qalmış «Oğuznamə»lər bu gün bizə mə'lum deyil və bizə mə'lum olan boyların bə'ziləri daha sonralar da təşəkkül tapa bilərdi. Dədə Qorqud özü qoşduğu, düzdüyü «Oğuznamə»lərin ondan sonra gələn ozanlar tərəfindən söylənəcəyinə ümid edirdi.
+İkinci mərhələ VII əsrdir; bu mərhələdə Dədə Qorqud adlı ozan həm keçmişdə eşitdiyi əhvalatları, həm də şahidi olduğu hadisələri, müasiri olduğu qəhrəmanların sərgüzəştlərini bədiiləşdirərək «Oğuznamə»lər şəklində yaratmışdır. Həm də bu oğuznamələrin sayı indi əlimizdə olan boyların sayıyla yəqin ki, düz gəlmir. Süjetlərinə, hadisələrinə müəyyən işarələr qalmış «Oğuznamə»lər bu gün bizə mə'lum deyil və bizə mə'lum olan boyların bə'ziləri daha sonralar da təşəkkül tapa bilərdi. Dədə Qorqud özü qoşduğu, düzdüyü «Oğuznamə»lərin ondan sonra gələn ozanlar tərəfindən söylənəcəyinə ümid edirdi.
 
 Üçüncü mərhələ Dastanın «ifa dövrü» adlana biləcək dövrüdür ki, bu zaman Qorqudu özlərinə Dədə, ustad sayan ozanlar onun yaratdığı boyları söyləyir, çalıb-oxuyur, «ol zamanları» — artıq tarix olmuş vaxtları xatırlayır, Qorqudun özünü də «Oğuznamə»lərin həm iştirakçısı, həm yaradıcısı, həm ilk ifaçısı kimi qavrayırdılar.
 

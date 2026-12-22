@@ -20,7 +20,7 @@ Tutulmuş könlümü cam ilə şadan eyləmək olmaz,
 Əl ilən püstənin ağzını xəndan eyləmək olmaz.
 
 Nə sözdür bu ki, olsun sahib nəzər zühad,
-Qara torpağı hər giz abi-heyvan eyləmək olmaz.
+Qara torpağı hərgiz abi-heyvan eyləmək olmaz.
 
 Bulut qılan kimi cövlan urar da ildırım tiği,
 Könül pərdələrində Eşqi pünhan eyləmək olmaz.

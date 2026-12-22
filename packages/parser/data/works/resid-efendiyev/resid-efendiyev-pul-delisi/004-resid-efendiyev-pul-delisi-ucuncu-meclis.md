@@ -64,7 +64,7 @@ A səni dörd ağac ilə götürüləsən. Çıx ha bu evdən. İbrahimin bu saa
 
 **Sitarə** (*Hönkürləyib ağlayır Kəlbə Zeynəb çıxır gedir*)
 
-Ay allahın ölümü haradasan, gəl məni bir yolluq götür. Vallah gora gedərəm, ha bu nə gündür, nə dirilikdir? (*Baş layır lampaları silməyə, meyzərinin ətəyi ilə gözünü ara bir silir. Bu halda İbrahim evə gəlir, Sitarə lampaları qoyub evdən çıxır*).
+Ay allahın ölümü haradasan, gəl məni bir yolluq götür. Vallah gora gedərəm, ha bu nə gündür, nə dirilikdir? (*Başlayır lampaları silməyə, meyzərinin ətəyi ilə gözünü ara bir silir. Bu halda İbrahim evə gəlir, Sitarə lampaları qoyub evdən çıxır*).
 
 **İbrahim**
 

@@ -854,7 +854,7 @@ Tima niyə, Teymur, deyir. Hələ, deyir, hansı ana babamınsa adı da Teymur o
 
 -Doğrudan?
 
--Hə, dayı, görəcəksən, elə yaxşı qızdı...! Deyir, hansı babamsa Teymur ləngin ordusunda əsgər olub.
+-Hə, dayı, görəcəksən, elə yaxşı qızdı...! Deyir, hansı babamsa Teymurləngin ordusunda əsgər olub.
 
 “Ermənidən əsgər olmaz” fikrimdən keçir, ona görə də tanıdığım-tanımadığım ermənilər gözlərimin qarşısına gəlir, hamısı da gördükləri işin üstündə...amma üz-
 
@@ -1080,7 +1080,7 @@ göynəyə-göynəyə kəndə gedirəm. Elə bilirəm bütün günahlar mənim b
 
 xanasının yanından keçəcəyik... Adicə, günün
 
-döyüb rəngini dəyişdirdiyi yüngül bir yol maşınıdı, gedənlərin heç biri bir-birini tanımır, hiss olunur ki, tanımaq da istəmirlər, ona görə də hərə bir tərəfə baxı r...Sürücü belə deyil amma, hər şeylə maraqlanandı, bayaqdan yerində qurcalanır, bilmir aranı nece açsın, yerli yersiz hərəyə bir söz deyir, heç kəs dinmir. Kök adamdı, uşaq kimi küsüb incidiyi
+döyüb rəngini dəyişdirdiyi yüngül bir yol maşınıdı, gedənlərin heç biri bir-birini tanımır, hiss olunur ki, tanımaq da istəmirlər, ona görə də hərə bir tərəfə baxır...Sürücü belə deyil amma, hər şeylə maraqlanandı, bayaqdan yerində qurcalanır, bilmir aranı nece açsın, yerli yersiz hərəyə bir söz deyir, heç kəs dinmir. Kök adamdı, uşaq kimi küsüb incidiyi
 
 gözündən bilinir... Bu arada mənə elə gəlir ki, hamı yasa gedir. zümə sıxılıb gözlərimi yumuram...
 

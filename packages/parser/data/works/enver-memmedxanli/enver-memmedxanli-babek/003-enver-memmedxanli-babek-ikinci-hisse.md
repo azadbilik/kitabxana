@@ -1758,7 +1758,7 @@ Barsis bir an boğuldu, sonra özünü komadan bayıra atdı, qaşları çatılm
 
 #### Barsisin koması.
 
-Barsis qamışdan hörülmüş ikinci komaya girdi və üzü quylu küləş üzərinə sərildi. Komanın o biri küncündə dizlərini qucaqlayaraq oturmuş gənc bir qadın təlaş içərisində ayağa qalxdı, gəldi Barsisin yanında diz çökdü:
+Barsis qamışdan hörülmüş ikinci komaya girdi və üzüquylu küləş üzərinə sərildi. Komanın o biri küncündə dizlərini qucaqlayaraq oturmuş gənc bir qadın təlaş içərisində ayağa qalxdı, gəldi Barsisin yanında diz çökdü:
 
 – Nə olmuşdur, Barsis?
 

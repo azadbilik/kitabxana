@@ -25,7 +25,7 @@ Kür suyu məgər çeşmeyi-heyvanə dönübdür!?
 
 Hər şuxi-pəripeykər açıb türreyi-tərrər,
 Dildadələri etmək üçün damə giriftar.
-Səy yadi sitəmgər bu guzərgahdə çox var,
+Səyyadi sitəmgər bu guzərgahdə çox var,
 Ahubeçələr tək doludur kuçəvü bazar,
 Çin mülkünə bu mənzili-viranə dönübdür.
 

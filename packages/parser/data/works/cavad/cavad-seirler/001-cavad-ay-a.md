@@ -17,7 +17,7 @@ Ey solğun bənizli, sevdalı pəri?!
 
 Mənim sevdiyimin xəyalı kimi,
 Bəzən bürünərək pənbə bir tülə.
-Çıxarsan üzm əyə o dərin gölə...
+Çıxarsan üzməyə o dərin gölə...
 
 Çıxdıqca yoluna buluddan dalğa
 Sən onun yanından baxıb uzağa,
@@ -40,5 +40,5 @@ Nə olmuşdur, səsin çıxmayır çoxdan,
 Sən də o boşluqda avaramısan?!
 
 Sənin o sevdalı, solğun baxışın,
-Xatırladır m ənə bir pərizadı;
+Xatırladır mənə bir pərizadı;
 Ki, düşməz ölüncə dilimdən adı

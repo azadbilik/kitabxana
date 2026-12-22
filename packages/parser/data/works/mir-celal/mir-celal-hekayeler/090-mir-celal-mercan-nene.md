@@ -46,7 +46,7 @@ Mərcan nənə bu sözü demişdi-deməmişdi, birdən fit verildi. Hava həyəc
 
 Sabahısı gün Mərcan nənənin gəlini, deyəsən, tamam başqa adam olmuşdu. O, ev damına düşən üç yanğın bombasından ikisinin üstünü torpaqlayıb söndürmüş, birini vurub küçəyə salmışdı. Bütün bina yanğından xilas edilmişdi.
 
-Həyətdəkilər gəlinin başına yığılıb danışırdılar. Mərcan nənə isə ehtiyat ilə dama çıxır, söndürülmüş bombanı öz gözü ilə görmək istəyirdi. "Badım cana oxşayan bu uzun, saplaqlı dəmir" əvvəl başmaq tayı ilə qurdaladı. Zərərsiz olduğunu yəqin edəndə əlinə alıb, o yan-bu yanına diqqətlə baxdı:
+Həyətdəkilər gəlinin başına yığılıb danışırdılar. Mərcan nənə isə ehtiyat ilə dama çıxır, söndürülmüş bombanı öz gözü ilə görmək istəyirdi. "Badımcana oxşayan bu uzun, saplaqlı dəmir" əvvəl başmaq tayı ilə qurdaladı. Zərərsiz olduğunu yəqin edəndə əlinə alıb, o yan-bu yanına diqqətlə baxdı:
 
 – Hə, – dedi, – sənin ki canın bir ovuc torpaq imiş, nə qiyamət qopartmışdın, ay kafirin malı!
 

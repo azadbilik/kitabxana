@@ -22,7 +22,7 @@ Belə yerdə hökmdar qarşısında işləmək nə qədər çətindir! Dünyanı
 
 Onlar bir-birindən xəbərsiz işləməli idilər. Elə işləməli idilər ki, nə bu onun fikrindən istifadə etsin, nə də o bunun niyyətini bilsin.
 
-Şahın əmri ilə rəssamları işıqlı, böyük və bəzəkli bir otaqda əyləş dirdilər, aradan qalın və ağır pərdə saldılar. Rəssamların hər ikisi mənzərə çəkməyə başladı. Hər ikisi var qüvvəsilə çalışdı, qələminin qüdrətini işə saldı. Hər iki sənətkar işini tamamlayandan sonra tamaşaçılar hazır oldular.
+Şahın əmri ilə rəssamları işıqlı, böyük və bəzəkli bir otaqda əyləşdirdilər, aradan qalın və ağır pərdə saldılar. Rəssamların hər ikisi mənzərə çəkməyə başladı. Hər ikisi var qüvvəsilə çalışdı, qələminin qüdrətini işə saldı. Hər iki sənətkar işini tamamlayandan sonra tamaşaçılar hazır oldular.
 
 Tamaşaya gələnlərin hamısının üzündə sevinc və maraq vardı, rəssamların qəlbi isə intizarla döyünürdü: "Görəsən, necə olacaq? Kimin bəxti güləcək, kiminki ağlayacaq?"
 

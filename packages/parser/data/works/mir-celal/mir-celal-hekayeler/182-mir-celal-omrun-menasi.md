@@ -53,7 +53,7 @@ Ancaq buralarda Ülkərdən əsər-əlamət görünmürdü.
 
 Bu necə işdir? Ülkər burada yoxdursa, katib nə üçün onun adını çağırır?
 
-Olur, bəzən təltif zamanı orada olmayan yoldaşın adını çağırırlar. Çağırırlar, ancaq gəlmədiyini görüb ötür, siyahının dalısını oxuyurlar. Burada belə olmadı. Ülkərin adı çıxanda, özü görünməyəndə katib səbirlə dayanıb dururdu. Mən sıraları nəzərdən keçirəndən sonra tribu naya baxırdım. Görürdüm ki, sədr də, katib də Ülkər üçün dayanıblar - deyəsən məclis də bir hörmətli adamı gözləyən kimi, intizarda dayanıbdır!
+Olur, bəzən təltif zamanı orada olmayan yoldaşın adını çağırırlar. Çağırırlar, ancaq gəlmədiyini görüb ötür, siyahının dalısını oxuyurlar. Burada belə olmadı. Ülkərin adı çıxanda, özü görünməyəndə katib səbirlə dayanıb dururdu. Mən sıraları nəzərdən keçirəndən sonra tribunaya baxırdım. Görürdüm ki, sədr də, katib də Ülkər üçün dayanıblar - deyəsən məclis də bir hörmətli adamı gözləyən kimi, intizarda dayanıbdır!
 
 – Ülkər bəs hanı?
 

@@ -242,7 +242,7 @@ Söz dürigə müntəzim Nizami.
 Vəli Gəncə üzrə daim dami anın.
 
 Tutub gövhərləri yeksər cahanı,
-Ne çük kim xeyli i-əxtər asimanı.
+Neçük kim xeyli i-əxtər asimanı.
 
 Nə ol zinət ki asılqay qulaqdan,
 Və gər açılsa ayrılqay qulaqdan.

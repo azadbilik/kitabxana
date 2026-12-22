@@ -37,7 +37,7 @@ Atasının rəngdən-rəngə düşən sifəti, alnındakı tər damcıları göz
 
 «Ata can, ata! Mənim əvəzimə qızaran, tər tökən ata! Sözlərin gözlərimi yaman açdı, məni...»
 
-Qulağının dibindəcə qopan qəhqəhə Əjdəri fikirlərindən ayırdı. Yan-yörəsinə göz gəzdirdi. Hər şey öz axını ilə gedirdi. Atası da məclisdəkilərə qoşulmuşdu. Gözləri gözlərinə sa taşanda duydu ki, xalaxətri qoşulmuşdur. Özlüyündə buna haqq verdi. Axı qonaqların kefinə soğan doğramaq nə lazım idi?!
+Qulağının dibindəcə qopan qəhqəhə Əjdəri fikirlərindən ayırdı. Yan-yörəsinə göz gəzdirdi. Hər şey öz axını ilə gedirdi. Atası da məclisdəkilərə qoşulmuşdu. Gözləri gözlərinə sataşanda duydu ki, xalaxətri qoşulmuşdur. Özlüyündə buna haqq verdi. Axı qonaqların kefinə soğan doğramaq nə lazım idi?!
 
 Əjdərə elə bil hava çatışmırdı. Yaxasını açdı. Sonra nə düşündüsə, o da atası kimi özünü şad göstərməyə çalışdı, istər-istəməz bu axına qoşuldu.
 

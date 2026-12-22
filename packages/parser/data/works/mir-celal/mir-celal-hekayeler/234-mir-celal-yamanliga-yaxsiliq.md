@@ -62,7 +62,7 @@ Professor Şəkibəylinin şəxsi işinə baxanda partkom katibi Alışanı heyr
 
 – Necə yoxdur?
 
-– H eç nə yoxdur!
+– Heçnə yoxdur!
 
 – Olmamış olmaz!
 
@@ -88,7 +88,7 @@ Alışan başı ilə rədd işarəsi verdi, məni sayıq salmağa çalışdı. �
 
 – Əşi, qocaman professorumuzdur, onu aləm tanıyır.
 
-– Y old aş rektor, tanımağıma, quruca tanışlığa indi bir qəpik verməzlər! Sənəd olmayandan sonra lap hamı tanısın, kim gəlib şahid duracaq? Mən bu tanışları ki, işə tikməyəcəm. Sənəd lazımdır! Möhürlü, ştamplı, imzalı sənəd lazımdır! Bizdən sənəd istəyirlər, məsul bir yerdə iki saat leksiya oxuyub tapşırıq verdilər.
+– Yoldaş rektor, tanımağıma, quruca tanışlığa indi bir qəpik verməzlər! Sənəd olmayandan sonra lap hamı tanısın, kim gəlib şahid duracaq? Mən bu tanışları ki, işə tikməyəcəm. Sənəd lazımdır! Möhürlü, ştamplı, imzalı sənəd lazımdır! Bizdən sənəd istəyirlər, məsul bir yerdə iki saat leksiya oxuyub tapşırıq verdilər.
 
 Alışan bunları dedi, Şəkibəylinin adı üstündən yavaşca qələm çəkib ötdü.
 
@@ -100,9 +100,9 @@ Bu yerdə daha mənim xahişim faydasız idi. Professorun şəxsi vərəqəsini 
 
 – B iz qoymuruq, özünün işləri qoyur. Biz ona vəsiqə düzəldə bilmərik ki!?
 
-– C am aat bizə nə deyər?
+– Camaat bizə nə deyər?
 
-– C am aat deyər, həmin bu boş qovluğu gətirib göstərərik: şəxsi işi bu halda olan adamı, ali məktəb nədir, heç su butkasına da yaxın qoymazlar.
+– Camaat deyər, həmin bu boş qovluğu gətirib göstərərik: şəxsi işi bu halda olan adamı, ali məktəb nədir, heç su butkasına da yaxın qoymazlar.
 
 – O kişi məhşur adamdır, axı.
 

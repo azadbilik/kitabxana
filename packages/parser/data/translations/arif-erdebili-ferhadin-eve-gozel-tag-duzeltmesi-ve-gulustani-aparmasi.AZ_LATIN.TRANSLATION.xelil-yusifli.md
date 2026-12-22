@@ -95,7 +95,7 @@ O, acı şərabı bal tək nuş etdi.
 Çağırdı süfrəçi gəlsin yanına,
 İzzətlə yanında yer verdi ona.
 Soruşdu aşiqlər hekayətini,
-O tağın, pərdənin söz-söhbətini.
+Otağın, pərdənin söz-söhbətini.
 Ey Eylədi Şavura Fərhad işarət,
 Tağ haqda əvvəldən eyləsin söhbət.
 O söz ki pərdədə qalmışdır nihan,

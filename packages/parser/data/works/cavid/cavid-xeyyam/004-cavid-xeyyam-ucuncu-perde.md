@@ -14,7 +14,7 @@ status: DRAFT
 *Alp Arslan sarayında qəbul odası... Aqşamüstü, Hacib düşüncəyə dalmış. Bu sırada*
 *Xacə Nizam gəlir, Hacıb baş əyər.*
 
-XacəNi za m
+XacəNizam
 
 Haydı, Sabbah ilə Xəyyamı çağır.
 

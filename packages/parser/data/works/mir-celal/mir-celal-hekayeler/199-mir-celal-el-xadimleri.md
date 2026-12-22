@@ -54,7 +54,7 @@ Taq-taq-taq!
 
 Güman edilməsin ki, Gülər xalanın qapısında zəngi yox idi, mənzilə köçən ilk günlərdə bu zəng hələ hazır deyildi. Heç kəsin qapısında hazır deyildi. Həmin günlər cavanlar qapını barmaqla tıqqıldatmağa alışdılar.
 
-Zəng rəsmi görünür, qonaq səsinə oxşayırdı. Ancaq şəhadət bar mağının üç kərə qapıya toxunması daha Gülər xalaya məhrəm və xoş idi.
+Zəng rəsmi görünür, qonaq səsinə oxşayırdı. Ancaq şəhadət barmağının üç kərə qapıya toxunması daha Gülər xalaya məhrəm və xoş idi.
 
 Nazlı səhər saat beşdə durur, tələsik geyinir, özünü növbətçi trolleybusa çatdırırdı. Ancaq parka gedəndə, yaxşı maşınların bir-bir qanad açıb səsləndiyini, hərəkətə gəldiyini görəndə işin başlandığını, nəhəng şəhərin oyandığını duyur, damarlarında qızan qan oynayırdı. Elektrik cərəyanının yalnız məftillərin yox, sanki qaynaşan adamların, vücudundan keçdiyini güman edirdi.
 

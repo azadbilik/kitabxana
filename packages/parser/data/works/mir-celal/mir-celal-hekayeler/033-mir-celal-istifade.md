@@ -222,7 +222,7 @@ Mən istəsəm də kənar dura bilməzdim; adamlar onu mənimlə görmüşdülə
 
 Bir müddət gözümə yuxu getmədi. Səadət xanımın qorxusundan ürəyim döyünürdü. Hətta yuxuma girirdi. Dönə-dönə məni qara basırdı. Bu əhvalatın, sevgilimin qulağına çatmasından qorxurdum. Məni belə bir qadınla görənlər nə deyəcəklər?
 
-Şəhərə çıxanda dostlar mənə mübarək badlıq edirdilər.
+Şəhərə çıxanda dostlar mənə mübarəkbadlıq edirdilər.
 
 – Mübarək olsun!
 

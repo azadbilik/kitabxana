@@ -166,7 +166,7 @@ Fuad anlamadı.
 
 — Nə yazım?
 
-Götür məli!
+Götürməli!
 
 Fuad tabaşiri əlinə aldı.
 

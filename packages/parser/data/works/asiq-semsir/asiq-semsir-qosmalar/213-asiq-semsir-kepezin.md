@@ -40,4 +40,4 @@ Qayası səslənir Xan oxuyanda,
 Baxanda Murova, Çilgəzə çarı,
 Şəmşirin çoxalır eşqi, vüqarı,
 Qoy qalsın, sözlərim yadigar, barı,
-Yazılsın k öksünə yazı Kəpəzin.
+Yazılsın köksünə yazı Kəpəzin.

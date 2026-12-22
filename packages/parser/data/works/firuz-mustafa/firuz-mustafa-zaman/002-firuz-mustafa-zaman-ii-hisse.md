@@ -713,7 +713,7 @@ Rəsul qapını açır. Cərulla gəlir. Qapının ağzında dayanıb əlini gö
 
 **Mədinə** *(Cərullaya)* — Çıx get buradan... *(Zəhraya)*. Elə sən də... Sizi kim dəvət edib bura?..
 
-Zəhra və Cərulla mənali tərzdə əvvəlcə bir-birlərinə, sonra ətrafda kılara baxıb susurlar. Qapı döyülür. Hamı irəli yeriyib, qulaq asır.
+Zəhra və Cərulla mənali tərzdə əvvəlcə bir-birlərinə, sonra ətrafdakılara baxıb susurlar. Qapı döyülür. Hamı irəli yeriyib, qulaq asır.
 
 **Sona** — Rəsul, aç qapını...
 

@@ -161,7 +161,7 @@ Kələntər (İrəcə): Alicənab şahlıq imarətində qalacaqsınızmı?
 
 Şahqulu Mirzə: Nə faydası? Bizim ki, bu ədliyyə nizam-intizam işində əlimiz yoxdur. Tehranda qalmışam boş-boşuna. Sənin də bu ürzəsiz atan olub Kirmanşahın hakimi, əlindən də heç bir iş gəlmir. Ey dad-bidad. Püf-püf-püf.
 
-İrəc: Xan əmi, çox yaxşı o ldu siz buraya təşrif buyurdunuz. Mən az qala qəm-qüssədən ölmüşdüm. Həəə, çatırıq, baax. Sən Allah, xan əmi bir diqqət edin görün bir kələntərin bu boyda imarəti olsun. Siz elə onu görsəniz, anlayacaqsınız, mən nə deyirəm.
+İrəc: Xan əmi, çox yaxşı oldu siz buraya təşrif buyurdunuz. Mən az qala qəm-qüssədən ölmüşdüm. Həəə, çatırıq, baax. Sən Allah, xan əmi bir diqqət edin görün bir kələntərin bu boyda imarəti olsun. Siz elə onu görsəniz, anlayacaqsınız, mən nə deyirəm.
 
 (Şahqulu mirzə atın yəhərinin üstündə birtərəfli oturur. Papağını da qıyqacı qoyur. Əlini bığına, saqqalına çəkərək ax-ax-ax, of-of-of).
 
@@ -183,7 +183,7 @@ Kələntər və Məmərzə (ikisi birdən): Tanrı sizi bu rəiyyətin başında
 
 (Şəhərin yaxınlığında rəiyyətlər yolun bir tərəfi ilə sıraya düzülüblər, əsgərlər də o biri tərəfində. Rəiyyətlər qoyun kəsirlər, əsgərlər də əsgəri salamlarla qonağı qarşılayırlar. Dua edə-edə tərif və mədh deyə-deyə imarətə daxil olurlar. Sabahısı gün Şahqulu mirzə iqtidar kürsüsünə çıxaraq oradan yeddi qapılı bağa baxır. Lalələr hər yeri bürüyüb, divarlarda mumlar yanır, hər yer işıq və çarağandır. Əsgərlər orta xiyabanda durublar. Hovuzun ətrafında da ətrafdan gələn böyüklər və dövlət adamı sıraya düzülüblər. Şahzadə İrəc də sarayın qapısının yaxınlığında durub. O, hər gözucu ilə Kələntər və Məmərzəyə baxıb işarə edir ki, işlər yaxşı gedir).
 
-Şahqulu Mirzə (şahzadə İrəcə xitabən): Şahzadə İrəc, bizə görə bu əyalətin durumu çox da yaxşı görünmür. Buradan ixtişaş və ictimai sərkeşlik iyisi burnuma dəyir. Bu əhali bilsin ki, biz şahzadə Murad kimi sazişkar hakim deyilik. Ona görə də burada öz başınalıq edənlərin hesabını verərik, bilsinlər. Bir an belə qüsur etmərik. Bir günaha görə iki tənbeh edərik biz. Nizamsızlıq mənasız şeydir. Biz Tehranda qanunları nizamintizamın bərqərar olması üçün yazmışıq. Bütün qanunların icrasını və gərəkəninin edilməsini kələnt ərdən istəyirəm. Hər kəs bilməlidir ki, vergilərin son dinarına qədər bu 10 gün müddətində ödənilməsi gərəkdir. Elə isə, adam öldürməkdən asan iş nədir? Bununla yanaşı Kələntər də ağlını başına toplamalıdır ki, 10 gün içərisində bütün vergiləri toplamalıdır. Biz heç bir üzr və bəhanəni qəbul etmirik.
+Şahqulu Mirzə (şahzadə İrəcə xitabən): Şahzadə İrəc, bizə görə bu əyalətin durumu çox da yaxşı görünmür. Buradan ixtişaş və ictimai sərkeşlik iyisi burnuma dəyir. Bu əhali bilsin ki, biz şahzadə Murad kimi sazişkar hakim deyilik. Ona görə də burada özbaşınalıq edənlərin hesabını verərik, bilsinlər. Bir an belə qüsur etmərik. Bir günaha görə iki tənbeh edərik biz. Nizamsızlıq mənasız şeydir. Biz Tehranda qanunları nizamintizamın bərqərar olması üçün yazmışıq. Bütün qanunların icrasını və gərəkəninin edilməsini kələnt ərdən istəyirəm. Hər kəs bilməlidir ki, vergilərin son dinarına qədər bu 10 gün müddətində ödənilməsi gərəkdir. Elə isə, adam öldürməkdən asan iş nədir? Bununla yanaşı Kələntər də ağlını başına toplamalıdır ki, 10 gün içərisində bütün vergiləri toplamalıdır. Biz heç bir üzr və bəhanəni qəbul etmirik.
 
 Kələntər və Məmərzə (hər ikisi uca səslə): İnşallah. İtaət edirik, alicənab.
 

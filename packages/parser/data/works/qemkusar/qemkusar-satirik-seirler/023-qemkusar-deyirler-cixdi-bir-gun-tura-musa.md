@@ -22,7 +22,7 @@ Qəbul olsa mənim bu iltimasım,
 Dəxİ dünyada yox xofu hərasım” .
 
 Kəlimullaha oldu vəhy nazil,
-Böyük bir m ərhəmət haqqında şamil.
+Böyük bir mərhəmət haqqında şamil.
 Dedi: “Verdim sənə hər ixtiyan,
 N& istərson elo, hökmündii cari.
 Yuğur, insana oxşar bir şəkil yap,

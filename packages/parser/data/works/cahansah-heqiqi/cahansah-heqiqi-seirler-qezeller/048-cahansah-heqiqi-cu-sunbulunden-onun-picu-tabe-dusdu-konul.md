@@ -24,7 +24,7 @@ Gəhi təəşşüqə, gah iztirabə düşdü könül.
 Gözümdən abımı bağrım qanı rəvan edəli,
 Be dəsti-daməni-dilbər xizabə düşdü könül.
 
-Çü əsdi dan yeli ənbər fəşan saçından onun,
+Çü əsdi dan yeli ənbərfəşan saçından onun,
 Nəsimi-mişk ilə pəs mişki-nabə düşdü könül.
 
 İtabü naz ilə yaxdı Həqiqini yarı,

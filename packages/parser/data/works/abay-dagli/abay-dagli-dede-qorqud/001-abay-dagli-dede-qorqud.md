@@ -489,7 +489,7 @@ BAYANDUR XAN: (Sədrin yüksək yerində oturaraq Dədə Qorquda). Lütfən otur
 
 DƏDƏ QORQUD: Təşəkkür edirəm. (Dibdəki stul üzərində oturur).
 
-BAYANDUR XAN: (Vəzirlərə xitabla) Sizi danışıb bir qərar vermək üçün çağır dım. Bu gün üç məsələmiz var. Birinci bir qala yapılışı. Sonra ordumuza silah hazırlığı. Daha sonra bir düşmən iddiası. Oğuz xanlarımızla danışdıq. Doğuda bir qala yapdıracağıq, fəqət yerini birdən seçmədik. Əcəba, deyirəm, bu qala Van gölünün quzeyindəmi yapılsın, güneyindəmi?
+BAYANDUR XAN: (Vəzirlərə xitabla) Sizi danışıb bir qərar vermək üçün çağırdım. Bu gün üç məsələmiz var. Birinci bir qala yapılışı. Sonra ordumuza silah hazırlığı. Daha sonra bir düşmən iddiası. Oğuz xanlarımızla danışdıq. Doğuda bir qala yapdıracağıq, fəqət yerini birdən seçmədik. Əcəba, deyirəm, bu qala Van gölünün quzeyindəmi yapılsın, güneyindəmi?
 
 1-ci VƏZİR: Qənaətimçə güneylərə önəm verməliyik. Yeni bir qala gölün güneyindəki Arpaçayı boylarında yapılarsa, yaxşı olar.
 
@@ -535,7 +535,7 @@ BAYANDUR XAN: A!.. Baxınız!.. Ararat bi bizim Ağrı dağ imiş. Deməli düş
 
 1-ci VƏZİR: Ağrı dağını, əlbəttə, biz də bilirik. Hətta keçən il oraya əsgər sövq edərkən uzun bir nitq söyləmiş və demişdim ki: Ağrının tək zirvəsinə heç bir düş mən qarğası qona bilməz. O tək zirvəyə yalnız türk qartalı qonar.
 
-DƏDƏ QORQUD: (Bayandur xana). İzniniz lə.
+DƏDƏ QORQUD: (Bayandur xana). İzninizlə.
 
 BAYANDUR XAN: Buyurunuz, 'buyurunuz.
 

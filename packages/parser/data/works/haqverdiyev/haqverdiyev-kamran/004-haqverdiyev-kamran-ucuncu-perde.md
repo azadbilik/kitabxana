@@ -139,7 +139,7 @@ Mən xud yoxam, ol ki var, sənsən!
 
 **İbrahim**. Ay arvad, oğluna sən nəsihət elə, uşağın ağlı özündə deyil.
 
-**Kamran** (qayıdır). Yoldaşlarım gəlirlər. Siz gedin. Sonra söhbət edərik. (İbrahim və Cahanbanu gedirlər. Daxil olurlar: Cahanbəxş, F əramərz, Xurşid). Buyurun, buyurun.
+**Kamran** (qayıdır). Yoldaşlarım gəlirlər. Siz gedin. Sonra söhbət edərik. (İbrahim və Cahanbanu gedirlər. Daxil olurlar: Cahanbəxş, Fəramərz, Xurşid). Buyurun, buyurun.
 
 **Cahanbəxş**. Oğlan, harada qalıbsan? Bu gün neçə gündür görünmürsən. Biz fikir etdik xəstələnibsən.
 
@@ -320,7 +320,7 @@ təqdim edir.)
 
 **Bibixatun**. Həkimbaşı da elə buyururdu. Deyirdi gərək Gövhərtacın başını qarışdırasınız oxumağa, çalmağa. Gərək xiffət eləməsin.
 
-Gö vhərtac. Kimin xiffətin eləyəcəyəm?
+Gövhərtac. Kimin xiffətin eləyəcəyəm?
 
 **Bibixatun**. Nə bilim? Bir para Hacı Rzanın, Xudadadın arvadları kimi ağzı göyçəklər orada, burada danışırdılar ki, guya sən qotur
 

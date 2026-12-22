@@ -37,7 +37,7 @@ Gözəlin tutqun sifəti işıqlandı. O, şəlləyini bərkidib oğlanın tərk
 
 – Mən də Həmzəliyə dəyib bir azdan qayıdacağam, rastlaşsaq—yenə addadaram.
 
-– Sağ ol, ay bala, sən get, yolundan qalma. Qaşqa madyan yerə mıxlanmışdı. Qulun dümsük vururdu. Gözəl şəlləyini açdı. Arxın köbəsinə söykənib oğlunu döşünə saldı. Nəbi gözlərini çırpa-çırpa külümsəyirdi. O bilmirdi ki, həyatda gülmək hamı üçün deyildir. Bilmirdi ki, mühit həm zəhər kimi acı, həm nabat kimi şirindir. Bilmirdi ki, həyatın qasırğala rı təbiəti bəzəyən qönçələri, zərif çiçəkləri, ətirli külləri, qanadı bərkiməmiş qartal balalarını məhv edir. Anaları körpəsiz qoyur, gözü yaşlı qoyur.
+– Sağ ol, ay bala, sən get, yolundan qalma. Qaşqa madyan yerə mıxlanmışdı. Qulun dümsük vururdu. Gözəl şəlləyini açdı. Arxın köbəsinə söykənib oğlunu döşünə saldı. Nəbi gözlərini çırpa-çırpa külümsəyirdi. O bilmirdi ki, həyatda gülmək hamı üçün deyildir. Bilmirdi ki, mühit həm zəhər kimi acı, həm nabat kimi şirindir. Bilmirdi ki, həyatın qasırğaları təbiəti bəzəyən qönçələri, zərif çiçəkləri, ətirli külləri, qanadı bərkiməmiş qartal balalarını məhv edir. Anaları körpəsiz qoyur, gözü yaşlı qoyur.
 
 Ananın yarı canı evdə qalmışdı. «Görəsən, Alo uşaqların yeməyini verdimi? Onları Zəhraya tapşırdımı? Zəhranın da o qədər işi var ki! Eh, niyə də qaldı susuz».
 

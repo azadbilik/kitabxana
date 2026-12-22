@@ -11,7 +11,7 @@ order: 35
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Bir insan ömründə nə qədər çox kef, eyş-işrət toplanmış olsa da, bu hələ xoş bəxtlik demək deyildir. Bu, ancaq insanların arxasınca qaçdıqları xəyalın qanadlarından qopan tozlardır». K. D. Uşinski. Keşikçilərin tərksilah edilməsi, Mehdikilin həbsdən qaçırılması Səlim bəyi bərk qəzəbləndirmişdi. Lakin nədənsə bəy bu məsələni açıb-ağartmaq istəmirdi. Deyəsən, Həcərdən şübhələnmişdi. Toy vaxtı bunu gəlinin üzünə vurmaqmı olardı?! Kərbəlayı Cəfərin də nə gecəsi vardı, nə gündüzü. O, hər səhər atlanıb Xanalıkilə gəlir, ən adi xəbərləri belə Səlim bəyə çatdırırdı.
+«Bir insan ömründə nə qədər çox kef, eyş-işrət toplanmış olsa da, bu hələ xoşbəxtlik demək deyildir. Bu, ancaq insanların arxasınca qaçdıqları xəyalın qanadlarından qopan tozlardır». K. D. Uşinski. Keşikçilərin tərksilah edilməsi, Mehdikilin həbsdən qaçırılması Səlim bəyi bərk qəzəbləndirmişdi. Lakin nədənsə bəy bu məsələni açıb-ağartmaq istəmirdi. Deyəsən, Həcərdən şübhələnmişdi. Toy vaxtı bunu gəlinin üzünə vurmaqmı olardı?! Kərbəlayı Cəfərin də nə gecəsi vardı, nə gündüzü. O, hər səhər atlanıb Xanalıkilə gəlir, ən adi xəbərləri belə Səlim bəyə çatdırırdı.
 
 – Naçalnik, qartalları da yuvadan qovmuşuq. Neçə olursa-olsun o qulduru diri tutub sizin toyunuza gətirəcəyəm. Əsil toy onda olacaq. Səlim bəy hər dəfə əlini Topalın kürəyinə çəkib ona böyük mükafatlar və'd edirdi:
 

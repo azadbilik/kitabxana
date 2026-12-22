@@ -187,7 +187,7 @@ Eynşteyn. İstəyir ki, evlənsin, uşağı olsun! İstəyir ki, oğlu... oğlu
 
 Əsədulla. Nə?
 
-*(Əhmədb əy (özünü göstərir). Onun oğlu olsun! Sosialist ideallar olsun! Fransa Kommunist Partiyasına otursun!)*
+*(Əhmədbəy (özünü göstərir). Onun oğlu olsun! Sosialist ideallar olsun! Fransa Kommunist Partiyasına otursun!)*
 
 *(Pauza.)*
 

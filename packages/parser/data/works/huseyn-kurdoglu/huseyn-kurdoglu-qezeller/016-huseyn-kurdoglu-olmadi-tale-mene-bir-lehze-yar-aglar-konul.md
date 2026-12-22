@@ -18,7 +18,7 @@ Olmadı tale mənə bir ləhzə yar, ağlar könül,
 Şərmisar olmuş əcəb barsız xəzanımdan mənim,
 Möhnətimdən başıma yağdıqca qar, ağlar könül.
 
-Hər gecə bayquş kimi vira nələr sirdaşıyam,
+Hər gecə bayquş kimi viranələr sirdaşıyam,
 Qəm qovur evdən məni, eldən kənar ağlar könül.
 
 Kəsdi dövran qeyz ilə, indi qanadsız bir quşam,

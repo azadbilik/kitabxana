@@ -99,7 +99,7 @@ Xan həzrətləri müsaidə buyursa, Hind-Çin vali-müstəşari-əsbəq katibi,
 
 **Dreyyer** (burnunu çəkərək). Kürd milləti nəcibəsinin əlində silah istiqlal qazanması cəmiyyətimiz üzvlərini olduqca sevindirir.
 
-Süleym an Salehbəy. Mersi! Mersi!
+Süleyman Salehbəy. Mersi! Mersi!
 
 **Dreyyer** (burnunu çəkərək). Himayəmizdə bulunan Suriya ilə qonşuluqda bizə dost, bizimlə sıxı əlaqədə bulunan bir yeni dövlətin olması, zənnimcə, mətlub olunan arzularımızdandır.
 

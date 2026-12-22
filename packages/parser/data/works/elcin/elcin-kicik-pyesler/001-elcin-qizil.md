@@ -301,7 +301,7 @@ Kərbəlayi Muxtar. Yox!.. Yox!.. *(Qışqırır.)* Va-ay!..
 
 Hacı Kazım ağa. *(o biri otaqda)* Gör nə böyürür! Öküz oğlu öküz! Elə bil üç yaşında dananın xayası qalıb qapı arasında!
 
-*(Qoçu Hə sənqulu. Qan tökəcəyəm, qədeş!)*
+*(Qoçu Həsənqulu. Qan tökəcəyəm, qədeş!)*
 
 Hacı Kazım ağa. Kəs səsini, səfeh oğlu səfeh!
 
@@ -539,7 +539,7 @@ Hacı Kazım ağa. Ehtiyat igidin yaraşığıdır, bacım!
 
 *(Addım səsləri.)*
 
-*(Səkinə xa nım. Gələnlər kimdir, Məleykə?)*
+*(Səkinə xanım. Gələnlər kimdir, Məleykə?)*
 
 Məleykə xanım. Qubernatorun arvadı ilə qoçu gəlir, ana.
 
@@ -707,7 +707,7 @@ Qoçu Həsənqulu. *(özünü itirir)* Qədeş...
 
 Hacı Kazım ağa. Kül sənin başuva ki, bir dənə Ohanla da bacarmırsan! Tez elə, millətin adını batıran qurumsaq! Ac qoyaram səni!..
 
-*(Qoçu Hə sənqulu (təşvişlə). Ala, qədeş...)*
+*(Qoçu Həsənqulu (təşvişlə). Ala, qədeş...)*
 
 Aslan bəy. Sakit ol, ana. Məleykə, sakit ol. Mən bu saat özüm atamın yanına gedərəm.
 

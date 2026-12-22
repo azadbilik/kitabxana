@@ -673,7 +673,7 @@ Qumru müəllimə dedi:
 
 – Bax, bu olsun sənin çarpayın. Çaş salmayasan ha! O başdan beşinci.
 
-Çingiz başını tərpətdi. Qumru müəllimə daha nə isə demək istədi, ağzını açıb-yumdu, ancaq dillənmədi. Birdən-birə üzü elə də yişildi ki, elə bil nəyinsə əzabını çəkirdi. "Bəlkə dişi ağrıyır?" Bir dəfə Çingizin dişi qəfildən sancmışdı. Bilirdi ki, dişağrısı yaman olur. Onun yazığı gəldi Qumru müəlliməyə. Bayaqdan ovcunda saxladığı konfeti ona uzatdı.
+Çingiz başını tərpətdi. Qumru müəllimə daha nə isə demək istədi, ağzını açıb-yumdu, ancaq dillənmədi. Birdən-birə üzü elə dəyişildi ki, elə bil nəyinsə əzabını çəkirdi. "Bəlkə dişi ağrıyır?" Bir dəfə Çingizin dişi qəfildən sancmışdı. Bilirdi ki, dişağrısı yaman olur. Onun yazığı gəldi Qumru müəlliməyə. Bayaqdan ovcunda saxladığı konfeti ona uzatdı.
 
 – Bu nədir?
 

@@ -115,7 +115,7 @@ Müəllif. Gülzar.
 
 Baş rejissor. Hə. Gülzar... Bura bax, bu Gülzar adı da birtəhərdir. Onu da dəyişdir, elə Güləndam.
 
-Müəllif. *(qəflətən protest eləyərək ayağa qalxır)* Yox! Heç vaxt! Mən heç vaxt Gülzarın adını dəyişməyəcəyəm! O... O mənim ilk məhəbbətimin adıdı! Sizdən xahiş edirəm ki... Baş reji ss or. Yaxşı, yaxşı, sadis, doroqoy! Mən nə bilim ki, sənin ilk məhəbbətin olub?
+Müəllif. *(qəflətən protest eləyərək ayağa qalxır)* Yox! Heç vaxt! Mən heç vaxt Gülzarın adını dəyişməyəcəyəm! O... O mənim ilk məhəbbətimin adıdı! Sizdən xahiş edirəm ki... Baş rejissor. Yaxşı, yaxşı, sadis, doroqoy! Mən nə bilim ki, sənin ilk məhəbbətin olub?
 
 *(Müəllif yenidən oturur.)*
 

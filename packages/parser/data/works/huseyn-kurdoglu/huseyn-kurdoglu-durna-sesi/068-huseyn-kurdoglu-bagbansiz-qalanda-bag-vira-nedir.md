@@ -11,7 +11,7 @@ order: 68
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518660&pno=323'
 status: DRAFT
 ---
-Bağbansız qalanda bağ vira nədir,
-İnsandan ayrılsa, dağ vira nədir.
+Bağbansız qalanda bağ viranədir,
+İnsandan ayrılsa, dağ viranədir.
 Qışda yolum düşdü uca dağlara,
-Baxdım ki, yaylaqlar ağ vira nədir.
+Baxdım ki, yaylaqlar ağ viranədir.

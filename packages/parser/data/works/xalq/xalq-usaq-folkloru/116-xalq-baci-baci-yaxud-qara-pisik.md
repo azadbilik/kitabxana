@@ -64,4 +64,4 @@ Hər iki dəstənin uşaqları bir ağızdan qışqırırlar:
 
 – Vay, ala pişiknən, qara bişiyi axtaraq, ətimizi qarnından çıxaraq.
 
-Uşaqların hərəsi bir tərəfə qaçıb pişik axtarmağa başlayırlar. Pişiyi birinci tapan dəs tə oyunu aparmış olur.
+Uşaqların hərəsi bir tərəfə qaçıb pişik axtarmağa başlayırlar. Pişiyi birinci tapan dəstə oyunu aparmış olur.

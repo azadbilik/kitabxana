@@ -1316,7 +1316,7 @@ O parlaq bir şəhər, şahsa gecədir.
 **Əxsitan**
 
 Ey, sən kəs səsini, səfil dərbədər!
-(*Xaqa niyə*)
+(*Xaqaniyə*)
 Əziyyət verməyib sənə zəncirlər?
 
 **Xaqani**

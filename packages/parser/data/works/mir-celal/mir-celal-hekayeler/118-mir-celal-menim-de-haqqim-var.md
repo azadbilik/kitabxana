@@ -174,7 +174,7 @@ Kazım utancaqlıq elədi:
 
 – De gəlsin, a kişi, sən boş söz danışmazsan, səni yaxşı tanıyıram. Kazım da gülümsədi. Əlini stola söykədi, vücudunu bir qədər irəli verib, sözünü dedi. O, ağzını açanda, üzündəki təbəssüm yox oldu. Ciddiyyət onun bütün simasında, qızaran rəngində və parlayan gözlərində oxundu. O, papağını başından çıxarıb dizi üstə qoydu və mətləbini belə başladı:
 
-– Yoldaş İlyasov, məsəl var: "Üstüm ü unlu görüb, adımı dəyirmançı demə!" Biz də insanıq, bizim də ürəyimiz var... – Yumruğu ilə sinəsinin sol tərəfinə vurdu. – Ürəyin də hökmünə qulaq asmalıyıq... Kazım ya söz tapa bilmir, ya cürət eləmirdi ki, cümləsini bitirsin. İlyasov kömək elədi:
+– Yoldaş İlyasov, məsəl var: "Üstümü unlu görüb, adımı dəyirmançı demə!" Biz də insanıq, bizim də ürəyimiz var... – Yumruğu ilə sinəsinin sol tərəfinə vurdu. – Ürəyin də hökmünə qulaq asmalıyıq... Kazım ya söz tapa bilmir, ya cürət eləmirdi ki, cümləsini bitirsin. İlyasov kömək elədi:
 
 – Pis olmaz, əlbəttə ki, ürəyin də hökmünə qulaq asmaq yaxşı olar. Bu sözdən sonra, sanki, Kazım kişinin dili açıldı. O indi bir fəhlə, bir konduktor kimi, nardaranlı bağban Kazım kimi yox, kitablardan çox şev öyrənmiş bir müəllim kimi ürəyinin hökmünü nağıl elədi.
 

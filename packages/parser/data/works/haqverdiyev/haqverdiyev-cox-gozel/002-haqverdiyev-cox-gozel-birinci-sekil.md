@@ -69,7 +69,7 @@ Müəllim (şagirdlərə). Nizam!
 
 **Müəllim**. Əlbəttə, uşaqlar üçün məktəbin həyətində çay və yeyinti hazır edilibdir. Gecəni də məktəbdə qalacaqlar. Siz də mənim mənzilimdə rahat olarsınız.
 
-Əm iraslan (Mirzə Heydərin yanına gəlir). Yoldaş müəllim, siz də, mənim yoldaşım Simon da bizim evdə mənzil edəcəksiniz.
+Əmiraslan (Mirzə Heydərin yanına gəlir). Yoldaş müəllim, siz də, mənim yoldaşım Simon da bizim evdə mənzil edəcəksiniz.
 
 **Müəllim**. Yox, müəllimin söhbəti müəllimlə tutar. Sizin evdə o, sıxıntı çəkər. Sən öz yoldaşını qonaq apar. Mirzə Heydər də mənimlə qalsın.
 

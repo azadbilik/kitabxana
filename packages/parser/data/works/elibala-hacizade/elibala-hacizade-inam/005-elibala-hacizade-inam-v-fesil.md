@@ -67,7 +67,7 @@ Doktor heyrətlə gözlərini qırpdı.
 
 – Verdim.
 
-– Bir şey hiss eləmədiniz? Görmədiniz o, necə hə yəcanlıdır? Ağzında sözünü danışa bilmirdi, uçunurdu.
+– Bir şey hiss eləmədiniz? Görmədiniz o, necə həyəcanlıdır? Ağzında sözünü danışa bilmirdi, uçunurdu.
 
 – Sən bununla nə demək istəyirsən ki?
 

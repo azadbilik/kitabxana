@@ -159,7 +159,7 @@ Bu, qəflət yoludur onunla getmə.
 Ömür otuz ildən keçdimi bir az,
 Qəflətdə yaşayıb dolanmaq olmaz.
 
-Qırx yaşa qədərdir həyat nəş əsi,
+Qırx yaşa qədərdir həyat nəşəsi,
 Qırxda bitib gedir könlün həvəsi.
 
 Əllidən aşdınmı, canın sağ olmaz,

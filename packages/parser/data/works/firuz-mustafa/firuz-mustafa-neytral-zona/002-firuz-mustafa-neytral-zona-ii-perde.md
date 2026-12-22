@@ -1001,7 +1001,7 @@ HAMI. İtin?.. İt nədir?.. Hansı it?..
 
 **2-ci Sərhədçi** — Ərsiz prezident olursa arvadsız prezident də ola bilər.
 
-**Kişi** — Prezidentin arvadı olmayanda birinci ledilik avtomatik baş naz irin arvadına keçir.
+**Kişi** — Prezidentin arvadı olmayanda birinci ledilik avtomatik baş nazirin arvadına keçir.
 
 **2-ci Sərhədçi** — Bəs görəsən ölkənin prezidenti qadın olanda onun ərinə nə deyirlər?..
 

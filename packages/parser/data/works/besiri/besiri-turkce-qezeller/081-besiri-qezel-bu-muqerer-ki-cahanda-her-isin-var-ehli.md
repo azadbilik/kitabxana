@@ -18,7 +18,7 @@ Eşq əhlin sorar isən, mənəm ey yar, əhli.
 Sinəsin kəffi-tərazu kimi daşlarla döyər,
 Görsə ey Yusifi-Misri səni bazar əhli.
 
-Arı bir yana qoyub, eşqinə uydu m sənəmə,
+Arı bir yana qoyub, eşqinə uydum sənəmə,
 Yəni kim, aşiqi-şeyda olamaz xar əhli.
 
 Gördülər ataşı-ahım şərərin məhşərdə,

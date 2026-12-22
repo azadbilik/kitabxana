@@ -34,5 +34,5 @@ Təbib dərman etsə yamən deyiləm
 
 Niyaz ağlar qəm dəryasın üzgələr
 Sevdicəm bağçasında üzgələr
-Hər cayının qaşı oynar üzgələr
+Hərcayının qaşı oynar üzgələr
 Elə gəl sevdiyim yamən deyiləm

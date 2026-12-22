@@ -131,7 +131,7 @@ Teymurun son sözləri Seymuru sevindirdi. Onun dodaqları qaçdı:
 
 – Onda daha anamızın dərdi olmaz.
 
-Teymur tez-tez axşamlar da milis şö’bəsində qalırdı. Bə’zən şahidləri dindirir, bə’zən də növ bətçi olurdu. Buna görə də çox vaxt evə gecəyarı qayıdırdı.
+Teymur tez-tez axşamlar da milis şö’bəsində qalırdı. Bə’zən şahidləri dindirir, bə’zən də növbətçi olurdu. Buna görə də çox vaxt evə gecəyarı qayıdırdı.
 
 Bir gecə saat on iki radələrində onun başına qəribə bir əhvalat gəldi. Sovet küçəsini keçib yanğın dəstəsinin uca qülləsi yanından ötəndə uzaqdan bir qız səsi eşidib ayaq saxladı. Kimsə arxadan sür’ətlə ona tərəf qaçırdı. Teymur cəld geri dönüb gördü ki, qızı izləyən iki kölgə yoxa çıxdı. O, tələsik qıza tərəf yüyürdü və:
 

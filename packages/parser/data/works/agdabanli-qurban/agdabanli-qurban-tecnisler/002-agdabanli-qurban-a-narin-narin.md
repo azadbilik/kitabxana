@@ -19,7 +19,7 @@ Gah yaxır səqərin, a narın-narın.
 
 Nə alidi, nə alçaqdı a qala,
 Yar istəyir yar yanında a qala.
-Sənginərsə, eşq ataşın a qala,
+Sənginərsə, eşq ataşına qala,
 Yandırırsan yandır, a narın-narın.
 
 Dərdi-hicran artır hərdən yar, aşır,

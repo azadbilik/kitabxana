@@ -21,7 +21,7 @@ Birdən eşim-eşim olur.
 Sevirəm dostun mərdini,
 Xoşlamıram namərdini.
 Çəkirəm elin dərdini,
-Qə milə güləşim olur.
+Qəm ilə güləşim olur.
 
 Şəmşirəm bir baratım var,
 Ustad verib Qıratım var.

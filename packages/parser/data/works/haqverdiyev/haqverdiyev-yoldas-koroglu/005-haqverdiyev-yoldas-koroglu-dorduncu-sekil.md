@@ -77,7 +77,7 @@ MirzəHəsə nin özü ilə durub-otururlar.
 
 **Məşədi Əhməd**. Almışam, sözümün də üstündə duracağam.
 
-Mo lla Və livəqalanları. Çox gözəl, çox gözəl!
+Molla Və livəqalanları. Çox gözəl, çox gözəl!
 
 **Hacı Novruz**. Sabahdan camaatın arasına adam salıb, qüvvət hazır eləməlidir. Söz lazım olan yerdə söz, pul lazım olan yerdə gərək pul müzayiqə olunmasın.
 

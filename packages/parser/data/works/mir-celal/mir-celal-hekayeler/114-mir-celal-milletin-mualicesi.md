@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Kiçik zabit Maltus papiros çəkmək üçün ovcunda xəzəl ovurdu ki, bir məktub atdılar. Nürnberq şəhərindən, arvadından gəlmişdi. Sevincək açıb oxudu:
 
-"M ənim əzizim, neçə vaxtdır səndən xəbər yoxdur, nigaranam. Axı sənə nə tapşırmışdım. Deyirlər, Rusiya torpağını bölüşdürürlər. Üç ildir vuruşursan, gərək sənə lap yaxşı yerdə bir malikanə versinlər. Böyüklərə ərizə ver, tələb elə! Qoy Odessada bizə yaxşı mülk versinlər. Bağımız olsun, inək saxlayaq, qaz saxlayaq. Otaqlarımızı kirayəyə verək, ruslardan kəniz tutaq, ömrümüzün axır-uxurunda biz də bir gün görək!"
+"Mənim əzizim, neçə vaxtdır səndən xəbər yoxdur, nigaranam. Axı sənə nə tapşırmışdım. Deyirlər, Rusiya torpağını bölüşdürürlər. Üç ildir vuruşursan, gərək sənə lap yaxşı yerdə bir malikanə versinlər. Böyüklərə ərizə ver, tələb elə! Qoy Odessada bizə yaxşı mülk versinlər. Bağımız olsun, inək saxlayaq, qaz saxlayaq. Otaqlarımızı kirayəyə verək, ruslardan kəniz tutaq, ömrümüzün axır-uxurunda biz də bir gün görək!"
 
 Maltus kağızı cırıb atdı, başını tovladı:
 
@@ -56,7 +56,7 @@ Maltusu arxaya, hansı hissəninsə ştabına göndərdilər. Ucaboy, qoldan şi
 
 – Tapsan soyarsan!
 
-Qadın bunu deyib içəri getdi. Kirli və ağzıaçıq bir qutu gətirib ma sanın üstünə çevirdi. Qutudan rəngbərəng, müxtəlif həcmdə, müxtəlif biçimdə, müxtəlif ünvanlı məktublar töküldü. Qadın Maltusa dedi:
+Qadın bunu deyib içəri getdi. Kirli və ağzıaçıq bir qutu gətirib masanın üstünə çevirdi. Qutudan rəngbərəng, müxtəlif həcmdə, müxtəlif biçimdə, müxtəlif ünvanlı məktublar töküldü. Qadın Maltusa dedi:
 
 – Bunları açıb diqqətlə oxuyacaqsan. Əsəblərə toxunan nə varsa qaralayacaqsan. Əvəzinə beş-on kəlmə xoş söz əlavə edəcəksən ki, oxuyanın ürəyi açılsın. Lazım gəlsə bütün məktubu bir tərəfə qoy, özün bir yaxşısını yaz! Millətin ruhuna bələdsən, yaz! Fürerin əmri var, müharibə millətin əsəblərini korlamışdır, müalicə lazımdır!
 

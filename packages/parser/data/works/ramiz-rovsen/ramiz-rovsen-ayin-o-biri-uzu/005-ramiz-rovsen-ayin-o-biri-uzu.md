@@ -106,7 +106,7 @@ Poetik obraz düzəltməyin bir yolu da adi məntiqi pozmaq, allogizmlərlə dan
 
 Amma bu saydıqlarım hamısı adicə texniki məsələlər idi. Və bu "texnikanın" köməyilə şair olmayan da şeir yaza bilərdi.
 
-Hər bir hadisənin və ya predmetin poetik mahiyyətisə, əslində, ondan qıraqda yox, onun öz canındadı; meyvənin turu kimi. Və şeir aydan, günəşdən, yağışdan, şimşəkdən, y arpaqdan, çiçəkdən... nədən danışırsa danışsın, haqqında danışdığı hər bir şeydən elə bil nəsə alır; ayın işığından, günəşin istisindən, yağışın şırıltısından, şimşəyin parıltısından, yarpağın rəngindən, çiçəyin qoxusundan...
+Hər bir hadisənin və ya predmetin poetik mahiyyətisə, əslində, ondan qıraqda yox, onun öz canındadı; meyvənin turu kimi. Və şeir aydan, günəşdən, yağışdan, şimşəkdən, yarpaqdan, çiçəkdən... nədən danışırsa danışsın, haqqında danışdığı hər bir şeydən elə bil nəsə alır; ayın işığından, günəşin istisindən, yağışın şırıltısından, şimşəyin parıltısından, yarpağın rəngindən, çiçəyin qoxusundan...
 
 O hesabla, bu dünya haqqında yazılan ən dahiyanə şeir bəlkə də bu dünyanın canını ala bilərdi və o şerin yarandığı gün dünyanın son günü olardı.
 

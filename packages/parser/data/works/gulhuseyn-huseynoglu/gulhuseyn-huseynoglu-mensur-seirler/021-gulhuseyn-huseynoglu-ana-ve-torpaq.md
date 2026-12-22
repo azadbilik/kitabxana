@@ -11,7 +11,7 @@ order: 21
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=135'
 status: DRAFT
 ---
-Körpə ananın südünü əmdi, yuxusunu yedi. Ana yanmadı gözlərinin nuruna, ürəyinin qanına, qollarının qüvvəsinə, hamısını, hamısını verdi körpəsinə, nəfəsinə, həyat səsinə. Bir ti kəsinə də yanmadı. Bir tikəsinə də. Böyütdü körpəsini, ömür səyyarəsini. Ayaq üstə qoydu. Torpaq üstə qoydu.
+Körpə ananın südünü əmdi, yuxusunu yedi. Ana yanmadı gözlərinin nuruna, ürəyinin qanına, qollarının qüvvəsinə, hamısını, hamısını verdi körpəsinə, nəfəsinə, həyat səsinə. Bir tikəsinə də yanmadı. Bir tikəsinə də. Böyütdü körpəsini, ömür səyyarəsini. Ayaq üstə qoydu. Torpaq üstə qoydu.
 
 Torpaq sinəsində gəzdirdi onu. Yedirtdi, geydirdi. Ana nəvazişiylə, ana zövqüylə. Heç nəyini əsirgəmədi torpaq, heç nəyini. Əsirgəmədi ondan!
 

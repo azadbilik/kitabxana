@@ -19,7 +19,7 @@ Qismət olsa mənə dərgahi- mülkdi-dərbanun
 Sahəti-eşqdən hər bisərü pa çatmasın at
 Yekə tazı mənəm ancaq bu geniş meydanın
 Əqldə hər kəsə nasih mən idim aləmdə
-Oynamış əql başımdan, o lalı heyranın
+Oynamış əql başımdan, olalı heyranın
 Etdi təsxir könül mülkünü ahu baxışun
 Seyd et arslanı tərzi - nəzər ceyranın
 Qoymagil vadiyi- eşqündə məni sərgərdan

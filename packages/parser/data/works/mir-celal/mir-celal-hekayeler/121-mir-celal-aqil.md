@@ -100,7 +100,7 @@ Aqil şüşəsini hazırlayandan sonra çay içməyə oturmuşdu ki, Murad kişi
 
 – Bala,- dedi, – sənin atan handa bir oxumuşlardan idi. Oxumuşdu, ancaq vacib dərsləri oxumuşdu. Parovozun allahı idi. Buxarın dilini bilirdi. Vaqonlara xod verirdi, camaatı bir saatda quş kimi şəhərdən-şəhərə aparırdı. Sən də, şükür, böyüyürsən, oxuyursan, oxu, amma sənin göydə-zadda nə işin var! Gün tutuldu, ay açıldı, nə bilim ulduz-filan... Bunlar sənin, mənim işimiz deyil. Bunlara əl atmağı sənə kim öyrədir. Əbəs yerə belə işlərə baş qoşursan, bala! Sən uşaqsan, başını sal aşağı, dərsini oxu, bəyəm, yeri qurtardın ki, üzünü göyə çevirirsən? Adama çox söz deyərlər, qulaq asma!
 
-Aqil müəllimdən eşitdiyini demək istədi. "M üəllim " sözünü demişdi ki, kişi qışqırdı:
+Aqil müəllimdən eşitdiyini demək istədi. "Müəllim " sözünü demişdi ki, kişi qışqırdı:
 
 – Müəllim! Müəlliminə bax bunun!
 

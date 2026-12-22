@@ -2481,6 +2481,6 @@ Nə satırdın?
 
 **Nəsrullah bəy**
 
-Daş. Çaydan daşları yığıb camaata satırdım ki, guya, bu daşlar özləri öz ayaqları ilə ziyarətə gəliblər. Axund deyirdi, Nəsrullah, üzündə şeytan tükü var, daşdan da pul çıxardırsan. Çeki düzəlt, hazır elə. Həştərxanda bir manata teatrdan aldığımız brilyantı qoy cibinə, axşam Kəbleyinin qızına verərik. İndi isə xörəyi gətir. (*Əhməd bəy xörəyi gətirir*) Pəh, pəh, pəh, gəl, kefimin günortası... Əhməd, çırma qollarını, giriş yeməyə... Bismillahir rəhmanirrəhim.
+Daş. Çaydan daşları yığıb camaata satırdım ki, guya, bu daşlar özləri öz ayaqları ilə ziyarətə gəliblər. Axund deyirdi, Nəsrullah, üzündə şeytan tükü var, daşdan da pul çıxardırsan. Çeki düzəlt, hazır elə. Həştərxanda bir manata teatrdan aldığımız brilyantı qoy cibinə, axşam Kəbleyinin qızına verərik. İndi isə xörəyi gətir. (*Əhməd bəy xörəyi gətirir*) Pəh, pəh, pəh, gəl, kefimin günortası... Əhməd, çırma qollarını, giriş yeməyə... Bismillahirrəhmanirrəhim.
 
 *Yeməyə başlayırlar.*

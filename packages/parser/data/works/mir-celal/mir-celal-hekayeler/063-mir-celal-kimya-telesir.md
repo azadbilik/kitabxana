@@ -22,7 +22,7 @@ Kimyanın saatdan o qədər başı çıxmazdı. Ancaq üç vaxtı yaxşı bilird
 
 – Ay ana, tez ol, mənim qalstukumu bağla!
 
-Anası gözünü açıb, Kimyanı görəndə yerindən sıçradı. Havaya ba xıb yerə oturdu:
+Anası gözünü açıb, Kimyanı görəndə yerindən sıçradı. Havaya baxıb yerə oturdu:
 
 – Tezdir! Tezdir hələ, qızım, darıxma!
 
@@ -48,7 +48,7 @@ Müəllim Kimyanı adı ilə çağıranda, əlindən tutub skamyalardan birində
 
 Müəllimin bu mehriban sözləri Kimyanı lap ürəkləndirdi, oturduğu skamyadan durub, düz müəllimin stolunun qabağına gəldi. Onun ətəyindən tutub dedi:
 
-– M üəllim dayı!..
+– Müəllim dayı!..
 
 Müəllim yanında pişik kimi ehmallıca tərpənən uşağa döndü, onun bir şey xahiş etdiyini və ya bir söz demək istədiyini güman edib soruşdu:
 

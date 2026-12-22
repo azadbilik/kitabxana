@@ -22,7 +22,7 @@ Vaz keçirsəm səni yad eylər sarar,
 Gör necə abdal elədi ar məni
 
 Mən sadiq aşiqəm, hiylə bilmərəm,
-Hər cayı dəyiləm, üzə gəlmərəm,
+Hərcayı dəyiləm, üzə gəlmərəm,
 Yar yolunda heç sevdadan dönmərəm,
 Saf dərunum aləmə et car məni
 

@@ -43,7 +43,7 @@ danışdığı adamlardan aralanıb yaxınlaşdı, məni unutmuşdu deyəsən, b
 
 Bayaq başqa cür soruşmuşdu, “ures qını m?” Bu cür Yerevanda soruşurlar, “hara gedirsən?” Bayaq məni şəhər adamına oxşatmışdı, yəqin ona görə Yerevan ləhcəsində soruşub.
 
-– Hayeren gides? - Əyilib düz baxdı . zü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarı şa-qarışa çığırışırdı .Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qı numem... - dedim.
+– Hayeren gides? - Əyilib düz baxdı . zü-gözü hikkəliydi, aralandığı beş-altı adam hələ də bir-birinə qarışa-qarışa çığırışırdı .Türklərdən danışırlarsa batdıq, bu da burda zəhlə tökəcək. Cucakand qı numem... - dedim.
 
 Maşının yerindən tərpənməyiylə sürücünün söyməyi bir oldu:
 

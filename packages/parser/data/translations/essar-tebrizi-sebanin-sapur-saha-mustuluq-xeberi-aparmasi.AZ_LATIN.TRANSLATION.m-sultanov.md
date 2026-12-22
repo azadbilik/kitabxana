@@ -55,7 +55,7 @@ Oxuduqca artdı heyrət, getdi əldən ixtiyar.
 Tez Səbanı məktub ilə baş hərəmə göndərdi,
 Ana Mehrin məktubunu oxudu, artdı dərdi.
 
-Oxuduqca Şəmsə banu nalə çəkib ağladı,
+Oxuduqca Şəmsəbanu nalə çəkib ağladı,
 Onun odlu ahü zarı ürəkləri dağladı.
 
 Tökdü dərhal dürr, cavahir ayağına Səbanın,

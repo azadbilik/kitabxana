@@ -536,7 +536,7 @@ Komandirimiz, baş leytenant Sokolov siyasi rəhbərə nisbətən cavandır, hə
 
 – Xeyr. Hələ yox. Bu gün yazacağam.
 
-– Gecikdirməyin. Yaxın adamları in tizarda qoymaq yaxşı şey deyil.
+– Gecikdirməyin. Yaxın adamları intizarda qoymaq yaxşı şey deyil.
 
 – Başa düşürəm.
 
@@ -1084,7 +1084,7 @@ Artyom, eşməni yana-yana ovcunun içində əzib atdı və:
 
 – “Nə demək istəyirsən?” Məgər aydın deyildimi ki, Artyom, Lyubanın məhəbbətini qazana bilmədiyi üçün özünü dünyanın ən bədbəxt adamı hesab eləyir, məni isə özünə qarşı qoyur? Axı, mən neyləyə bilərdim?
 
-Qatar sürətlə gedirdi. Artıq gün xeyli qalxmışdı. İsti artmışdı. Döyüşçülərdən bəziləri oyanmışdı. Bəziləri uzandıqları yerdə papiros tüstülədirdi, bir parası da şirin söhbətə qızışmışdı. İbrahim qarmonun dillərini səsləndirir, görünür bir şey çalmağa hazırlaşırdı. Azacıq sonra mən, “Koroğlu” operasından aşıq mahnısının akkordlarını seçə bildim. Bu mahnını mən hərdənbir öz-özümə ahəstə oxuyurdum. Bir axşam İbrahim mahnını əvvəldən axıra kimi mənə oxutdurub, qarmonda çalmaq həvəsinə düşmüşdü, “qiyamət mahnıdır, özfəaliyyət konsertində çalacağam” demişdi. Qismət deyilmiş. Konsertin gününü, saatını xəbər verən afişanı elan lövhəsinə vurmağa hazırla şırdıq ki, yürüşlə əlaqədar olaraq, özfəaliyyətçilərin çıxışları təxirə salındı...
+Qatar sürətlə gedirdi. Artıq gün xeyli qalxmışdı. İsti artmışdı. Döyüşçülərdən bəziləri oyanmışdı. Bəziləri uzandıqları yerdə papiros tüstülədirdi, bir parası da şirin söhbətə qızışmışdı. İbrahim qarmonun dillərini səsləndirir, görünür bir şey çalmağa hazırlaşırdı. Azacıq sonra mən, “Koroğlu” operasından aşıq mahnısının akkordlarını seçə bildim. Bu mahnını mən hərdənbir öz-özümə ahəstə oxuyurdum. Bir axşam İbrahim mahnını əvvəldən axıra kimi mənə oxutdurub, qarmonda çalmaq həvəsinə düşmüşdü, “qiyamət mahnıdır, özfəaliyyət konsertində çalacağam” demişdi. Qismət deyilmiş. Konsertin gününü, saatını xəbər verən afişanı elan lövhəsinə vurmağa hazırlaşırdıq ki, yürüşlə əlaqədar olaraq, özfəaliyyətçilərin çıxışları təxirə salındı...
 
 Aşıq mahnısı qarmonda heç də pis səslənmirdi.
 

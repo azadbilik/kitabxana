@@ -277,7 +277,7 @@ IV adam. Gəl-gəl, deyirəm. Mən canımdan keçməmişəm. (Çəkə-çəkə ap
 
 **Yusif**. Əleykəssalam...
 
-Mollaba şı. Usta Yusif, qəza və qədərdən qaçmaq olmaz! Bu gündən siz Allahın əmrilə İran taxt-tacının sahibi Yusif şahsınız!
+Mollabaşı. Usta Yusif, qəza və qədərdən qaçmaq olmaz! Bu gündən siz Allahın əmrilə İran taxt-tacının sahibi Yusif şahsınız!
 
 **Camaat**. Yaşasın Yusif şah!
 

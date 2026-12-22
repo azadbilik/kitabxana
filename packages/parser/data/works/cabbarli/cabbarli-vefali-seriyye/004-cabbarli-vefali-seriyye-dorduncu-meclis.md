@@ -26,7 +26,7 @@ H ə m z ə və Çimnaz daxil olurlar.
 
 H ə m z ə. Yenə nə danışırsan?
 
-Çimn a z . Neçün ağlayırsan?
+Çimnaz . Neçün ağlayırsan?
 
 S ə r i y y ə . Mən Q u r b a na getmirəm! Ay baba, mənə mərhəmət et. Məni
 azad elə, Allah xatiri üçün, mənim bir kəsim yoxdur.

@@ -356,7 +356,7 @@ Dəyirmanın qapısını qıfılladı, dəhnənin suyunu sovdu, dəyirmana gəl�
 Dəyirmançı arxın qırağında dayanmışdı, arxın dibində susuzluqdan boğula-boğula ağzını açıb-yuman balıqlara baxırdı, burnunun altında nəsə mızıldanırdı, bəlkə elə o balıqları sayırdı.
 Güllü arvad dəyirmançıya qışqırdı ki:
 – Nəyə baxırsan orda? Niyə gəlmirsən?!..
-Və dəyirmançı tez üzünü döndərdi, bu dəfə arxın qırağındakı ağaclara baxa-baxa bir az o tərəf-bu tərəfə hər lən-
+Və dəyirmançı tez üzünü döndərdi, bu dəfə arxın qırağındakı ağaclara baxa-baxa bir az o tərəf-bu tərəfə hərlən-
 
 di, guya öküzləri vurmaqçın çubuq qırmaq istəyirdi.
 Bayaq tulladığı sapoqlar o ağaclardan birinin böyrünə düşmüşdü.

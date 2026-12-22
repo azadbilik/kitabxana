@@ -1046,7 +1046,7 @@ Fariz cavab vermədi. Anam isə tərs-tərs bacıma baxdı, başı ilə işarə 
 
 Gültəkin bu dəfə də otaqdan çıxmalı oldu. Üzündə yenə də eyni inciklik, narazılıq ifadəsi vardı. Anamın Gültəkinə bu cür acıqlanmağı mənə şübhəli göründü, doşablıq üzüm əzəndə baş verən əhvalatı xatırladım. Fariz də deyəsən şübhələnmişdi. Anam ona baxanda qızarıb üzünü divara çevirdi.
 
-Səhər artıq Farizin halı xeyli yaxşılaşmış dı. Üç gündən sonra isə yatağından qalxıb yavaş-yavaş gəzməyə başladı. Rəngi özünə gəlirdi. Hətta axşam bizimlə bərabər ağacın altında oturub dincəlirdi. Həftənin axırında onun xəstəliyinin demək olar izi-tozu qalmamışdı. Ancaq sonra...
+Səhər artıq Farizin halı xeyli yaxşılaşmışdı. Üç gündən sonra isə yatağından qalxıb yavaş-yavaş gəzməyə başladı. Rəngi özünə gəlirdi. Hətta axşam bizimlə bərabər ağacın altında oturub dincəlirdi. Həftənin axırında onun xəstəliyinin demək olar izi-tozu qalmamışdı. Ancaq sonra...
 
 ...Bağban əmi şirəxəki, deyildiyinə görə, haradansa, Buzovna ilə Dərəqılınc bağları arasındakı dən gətirirdi. O, çox dəqiq adam idi. Elə bir vaxt olmamışdı ki, şirəkəxi gecikdirsin, ümumiyyətlə boynuna götürdüyü hər hansı bir işi vaxtında yerinə yetirməsin. Bağlara qulluq eləməyi, onların keşiyin çəkməyi, üzüm vaxtı gilələri quşlardan qorumaq, bağlarda müqəvvalar düzəltməyi, şirəsi getmiş və buna görə də yağışlı günlərdə su buraxan damlara gil torpaq daşımağı, bacaları təmizləməyi və başqa işləri heç kəs Bağban əmiyə tapşırmamışdı. Bu, dediyim kimi, onun öz ürəyincə olan işlər idi və görünür həyatının mənasını adamlara bu yolla xidmət elə də tapmışdı.
 
@@ -1486,7 +1486,7 @@ Stəkanı tutan əlim havada donub qaldı. Sonra saata baxdım. Birə on dəqiq�
 
 – Heç bu vaxta qalmazdı. Yoldaşlarının evlərini tanısaydım, axşamdan gedib xəbər tutardım. Ağlıma qara-qura fikirlər gəlir. Şəhər yeridir: maşın, xuliqan, bandit...
 
-Anamın bu sadəlövh sözlərindən ürəyim elə çırpın dı ki... Əlbəttə, şəhər yerində yaxın bir adamından nigaran qalanda hər şeydən əvvəl bədbəxt bir hadisənin üz verdiyini fikirləşmək təbii bir şeydir. Lakin mən, nədənsə, özüm istəmədiyim halda, başqa şeylər düşünürdüm. Şübhə gənə kimi ürəyimə ilişib qalmışdı. Səhər baş verən hadisə haqqında fikirləşdikcə bu şübhə daha da artırdı. Hətta birdən mənə elə gəldi ki, bulvarda bizdən bir qədər kənarda bir-birinə sıxılıb oturan gənclərdən biri Gültəkin imiş! Nə üçün durub onlara baxmadım, bir bəhanə ilə - məsələn papiros yandırmaq, saatı soruşmaq bəhanəsilə onlara yaxınlaşmadım?!
+Anamın bu sadəlövh sözlərindən ürəyim elə çırpındı ki... Əlbəttə, şəhər yerində yaxın bir adamından nigaran qalanda hər şeydən əvvəl bədbəxt bir hadisənin üz verdiyini fikirləşmək təbii bir şeydir. Lakin mən, nədənsə, özüm istəmədiyim halda, başqa şeylər düşünürdüm. Şübhə gənə kimi ürəyimə ilişib qalmışdı. Səhər baş verən hadisə haqqında fikirləşdikcə bu şübhə daha da artırdı. Hətta birdən mənə elə gəldi ki, bulvarda bizdən bir qədər kənarda bir-birinə sıxılıb oturan gənclərdən biri Gültəkin imiş! Nə üçün durub onlara baxmadım, bir bəhanə ilə - məsələn papiros yandırmaq, saatı soruşmaq bəhanəsilə onlara yaxınlaşmadım?!
 
 Qapını yavaşca döydülər. Fikirdən ayılıb başımı qaldıranda anamın qorxu ilə mənə baxdığını gördüm. O, hətta yerimdən tərpənməyə belə imkan vermədi, qapını açmağa tələsdi. Qabaqca anam, onun dalınca Gültəkin otağa girəndə mən hələ də ayaq üstə idim. Elə bil qıçlarımın taqəti getmişdi. durduğum nöqtədən tərpənməyə qüvvəm qalmamışdı, Gültəkin dinməzcə yanımdan ötüb, paltar şkafına tərəf gedəndə:
 

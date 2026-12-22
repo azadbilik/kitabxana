@@ -186,15 +186,15 @@ Məsrur da, Cəbrayıl da qaça-qaça ətrafa baxırdılar: «Hanı Şeyx İsmay
 Qara bayraqlar ayaqlar altında qalmışdı. Qaçmağa üz
 qoyan xəlifə əskərlərinin bağırtısı Həştadsəri lərzəyə salırdı:
 
-– Va veyla! Şeyx İsmayıl harda gizlənib?! Kafirlər bizi qırdı!
+– Vaveyla! Şeyx İsmayıl harda gizlənib?! Kafirlər bizi qırdı!
 
 – Ya sahibi-zaman, zühur elə!
 
 – Allah, sən kafirlərin başına siççil daşı yağdır!
 
-– Va veyla!.. Bu kafir nə yaman üstümüzü aldı?!
+– Vaveyla!.. Bu kafir nə yaman üstümüzü aldı?!
 
-– Va veyla!.. Bu qara bulud hardan gəldi?!
+– Vaveyla!.. Bu qara bulud hardan gəldi?!
 
 Günəş batır, aləmə qaranlıq çökürdü. Üfüqdən ağ buludlar döyüş meydanı təki qızarırdı. Babək yenə nə’rə çəkir və o, xürrəmiləri döyüşə ruhlandırırdı:
 

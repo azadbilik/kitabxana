@@ -16,7 +16,7 @@ Başa Xaçın axar, ayağa – Qarqar.
 Göyçə qar əlindən zara gəlibdi,
 Muğan həsrət çəkər: a yağa qar, qar…
 
-Ahən gəzər, səngə verər mər dana,
+Ahən gəzər, səngə verər mərdana,
 Mərd oğulun qəhrin çəkər mərd ana.
 Mərd iyid meydanda durar mərdana,
 Müxənnət yapışar ayağa, Qarqar.

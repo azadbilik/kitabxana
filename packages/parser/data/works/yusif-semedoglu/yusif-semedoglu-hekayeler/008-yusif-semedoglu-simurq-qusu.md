@@ -158,7 +158,7 @@ Qoca birdən hirsli-hirsli qışqırdı:
 
 Cavan məhbus yerindən qalxdı. Gözlərini dolandırıb, qocanın düz üzünə baxdı.
 
-– Bura bax, nə özündən çıxıb xoruqlanırsan?! Bu kişinin yanında elə danışırsan ki, guya dünyada səndən təmizi yoxdur. Belə, bizim qəbri mizi bir yerdə qazacaqlar ey, bir yerdə!
+– Bura bax, nə özündən çıxıb xoruqlanırsan?! Bu kişinin yanında elə danışırsan ki, guya dünyada səndən təmizi yoxdur. Belə, bizim qəbrimizi bir yerdə qazacaqlar ey, bir yerdə!
 
 Cavan məhbusun sözləri hədəfə dəydi. Qoca elə bil büzüşdü, papiros tutan barmaqları titrədi. Başını aşağı salıb ah çəkdi.
 

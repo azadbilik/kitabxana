@@ -15,7 +15,7 @@ Xudat stansiyasından Qusara gələn avtobus sürətlə boşaldı. Son enən ort
 
 – Reyhan, odur gəlir! – deyə arvadının qolundan dartıb gülümsədi:
 
-Bir cavan oğlan gülə-gülə o nlara yanaşıb, əl verdi:
+Bir cavan oğlan gülə-gülə onlara yanaşıb, əl verdi:
 
 – Möhsün əmi, bu gün iki-üç dəfə buraya gəlmişəm, – dedi. – Dedim yəqin yolda ləngidiniz... Buyurun, gedək! Gənc haman bir adam tapıb, qonaqların şeylərini yüklədi, yola düşdülər. Sağa dönüb, Qusarın çaya tərəf küçəsində bir evə girdilər.
 

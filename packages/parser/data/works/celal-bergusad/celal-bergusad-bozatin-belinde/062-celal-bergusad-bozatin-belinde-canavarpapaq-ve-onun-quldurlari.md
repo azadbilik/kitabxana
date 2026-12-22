@@ -171,7 +171,7 @@ Atın tərkində iri bir xurcun vardı. Quldurbaşı oğlanın yaxasından yapı
 
 – Ə, qoduq, indi yadıma düşdü: Qaçaq Nəbidən oxuyan sən idin? And olsun atamın qəbrinə, boynunu şəm-bələ kimi eşərəm! Oğlanun qorxudan ağzı açıla qalmışdı. Qızıl dişləri görünürdü. Quldurbaşı yoldaşlarını qırdı:
 
-– Ay uşaqlar, bura gəlin, qızıl xəzinəsi şam! Qara Nəbi əl atıb oğlanın qızıl dişlərini çıxar maq istədi, lakin məkkəm olduğundan qopara bilmədi. Qara Nəbi qundaqla vurub oğlanun qızıl dişlərini ovcuna saldı. «Çoxdandır bu sarıya həsrət idim. Qənimətdir, dama-dama göl! olar». Quldurbaşı oğlanın yıl dişlərini sevinə-sevinə cibində gizlədi. Quldurlar part olmuşdular, lakin qorxudan dinmir. dilər. Nişanlı oğlanın ağzı-burnu, pal-paltarı, yəhəri qan içində idi. O, quldurbaşına qəzəblə baxırdı:
+– Ay uşaqlar, bura gəlin, qızıl xəzinəsi şam! Qara Nəbi əl atıb oğlanın qızıl dişlərini çıxarmaq istədi, lakin məkkəm olduğundan qopara bilmədi. Qara Nəbi qundaqla vurub oğlanun qızıl dişlərini ovcuna saldı. «Çoxdandır bu sarıya həsrət idim. Qənimətdir, dama-dama göl! olar». Quldurbaşı oğlanın yıl dişlərini sevinə-sevinə cibində gizlədi. Quldurlar part olmuşdular, lakin qorxudan dinmir. dilər. Nişanlı oğlanın ağzı-burnu, pal-paltarı, yəhəri qan içində idi. O, quldurbaşına qəzəblə baxırdı:
 
 – Məni niyə bu günə qoydun?
 

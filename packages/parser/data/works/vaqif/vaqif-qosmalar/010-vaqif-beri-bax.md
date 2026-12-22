@@ -30,7 +30,7 @@ Razi-dilim edə bilməm aşikar,
 Çəkərəm dərdini pünhan, bəri bax!
 
 Günbəgün könlümün artır qubarı
-Pərişandır, tapmaz o qəm küsarı.
+Pərişandır, tapmaz o qəmküsarı.
 Ölsün, itkin olsun belə əğyarı,
 Gəzməsin arada yaman, bəri bax!
 

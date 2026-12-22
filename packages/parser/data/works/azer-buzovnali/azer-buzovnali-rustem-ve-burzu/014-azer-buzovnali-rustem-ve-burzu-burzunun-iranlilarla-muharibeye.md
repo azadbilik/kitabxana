@@ -27,7 +27,7 @@ Xuruşənda dəryatək iki qoşun,
 Çəkib tiği- rəxşani- almasgun.
 
 Xuruşanü cuşan dəyib bir- birə
-Yetib gərdu nə günbədi- əxzərə.
+Yetib gərdunə günbədi- əxzərə.
 
 Sipahdar Bürzu aşüftə şir,
 Çəkib tiği- kin ol cavani- dəlir,

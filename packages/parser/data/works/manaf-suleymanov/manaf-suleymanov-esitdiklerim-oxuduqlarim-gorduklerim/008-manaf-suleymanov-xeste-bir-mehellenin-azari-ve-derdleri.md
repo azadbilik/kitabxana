@@ -1084,7 +1084,7 @@ Məni hörmətlə qəbul etdi, oturmağa yer göstərdi; parlamandan tanıyırd�
 
 Aprelin 5-də axşam saat 9-a yaxın evdə idim. Ömər Faiq gəldi bizə, soruşdu ki, «Əlini tanıya bilərsən?», «Bəli, tanıyaram, - dedim, - niyə tanımıram?!». «Onda dur gedək mənimlə».
 
-Qapıda fayton dayanmışdı. Minib getdim Çəmbərə kənd qəbristanlığına. Küçələr bərbad, atlar faytonu zorla çəkirdilər, tez-tez büdrəyirdilər, yoxuşu qalxdıqca tövşüyür, fınxırırdılar. Faytonçu tez-tez atlara acıqlanırdı: «Ay çər dəysin sizə!.. Hə, kürən! Tərpən!».
+Qapıda fayton dayanmışdı. Minib getdim Çəmbərəkənd qəbristanlığına. Küçələr bərbad, atlar faytonu zorla çəkirdilər, tez-tez büdrəyirdilər, yoxuşu qalxdıqca tövşüyür, fınxırırdılar. Faytonçu tez-tez atlara acıqlanırdı: «Ay çər dəysin sizə!.. Hə, kürən! Tərpən!».
 
 Hər yer bomboş idi. Əhali qorxu və ehtiyatdan gün batanda, hələ qaranlıq düşməmişdən ev-eşiyinə çəkilib, darvazaları arxadan lomlamışdılar. Az evdə, qırılmaqda, üzülməkdə olan ümidi xatırladan zəif işıq görünürdü, elə bir təsəvvür oyanırdı ki, indi, bir azdan sönəcək. Hər addımda küçə uzunu o tay-bu tayda xaraba daxmalar, evlər, viranə məhəllələrin acınacaqlı görkəmi göz ağrıdır, ürək yandırırdı. Qəbiristanlığın ətrafında əsl mənada məzar, ölüm sükutu vardı.
 

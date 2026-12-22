@@ -25,7 +25,7 @@ Bəs, ev idarələrini belə bir çətinlikdən qurtarmaq üçün biz “Molla N
 
 Məsələn: Həmən Zinoyev küçəsindəki beş və yeddinci nömrəli evə bir belə ad qoymaq olar. Məsələn:
 
-“Qarət”. Bu adı bu evə biz o səbəbdən münasib görürük ki, hər kəs bu evin tarixindən xəbərdardır, o bilir ki, bildir yox iniş il həmin ev torpaq-meşə soyuzunda olan zaman bu evin bir neçə qoçaq müdiri evin taxtapuş dəmirini, qarını və qapılarının qıfıl həncamalarını və evin daxı da qeyri bir dəyərli şeylərini təmir bəhanəsi ilə xəlvətcə satıb, pullarını... o söz.
+“Qarət”. Bu adı bu evə biz o səbəbdən münasib görürük ki, hər kəs bu evin tarixindən xəbərdardır, o bilir ki, bildir yox inişil həmin ev torpaq-meşə soyuzunda olan zaman bu evin bir neçə qoçaq müdiri evin taxtapuş dəmirini, qarını və qapılarının qıfıl həncamalarını və evin daxı da qeyri bir dəyərli şeylərini təmir bəhanəsi ilə xəlvətcə satıb, pullarını... o söz.
 
 Sonra qeyri böyük evlər üçün biz yenə cürbəcür ad təklif edə bilərik:
 

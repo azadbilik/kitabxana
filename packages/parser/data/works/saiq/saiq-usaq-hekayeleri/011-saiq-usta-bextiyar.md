@@ -46,7 +46,7 @@ Padşah istehza ilə gülərək soruşdu:
 
 Padşah lap hövsələdən çıxdı, elə o saatca taxtdan enərək:
 
-– Yaxşı, qalx gedək, onu mənə göstər, göstər görüm səhərdən ax şamacan çəkic vuran bu kasıb dəmirçinin məndən nəyi artıqdır, – dedi.
+– Yaxşı, qalx gedək, onu mənə göstər, göstər görüm səhərdən axşamacan çəkic vuran bu kasıb dəmirçinin məndən nəyi artıqdır, – dedi.
 
 Vəzir qalxdı, hər ikisi dərviş paltarı geyib yola düşdü. Bazara çatdıqda, vəzir dəmirçi Əhmədin dükanını göstərib, özü qayıtdı. Padşah dərviş paltarında gedib Usta Əhmədin dükanı ağzında dayandı; Əhməd qonşu dəmirçilərlə söhbət edirdi. Dəmirçilərdən biri ondan soruşurdu:
 

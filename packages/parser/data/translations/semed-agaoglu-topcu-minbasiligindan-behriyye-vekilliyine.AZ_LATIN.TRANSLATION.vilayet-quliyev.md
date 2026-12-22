@@ -87,7 +87,7 @@ Məclis araşdırması uzun sürmədi. Amma Cümhuriyyət tarixinin ən diqqət�
 
 Əhmədin xanımı ilə qızları içəri girdilər. Səhər açılana qədər orada qaldılar.
 
-Bir gün sonra “Hakimiyyəti-Milliyyə” qəzetində bu həbslə bağlı yazıda Əhməd Ağaoğlunun qızlarının əski Bəhriyyə vəkilinin xanı mına təsəlli vermək üçün teztələsik evinə qaçdıqlarından uzunuzadı bəhs olunurdu. Atam həmin yazını yazan adamı çox yaxşı tanıyırdı. yirdi. Onu görəndə qulağını dartıb: “Sənin də başına belə iş gəldiyi zaman xanımına, uşaqlarına hayan durmaq üçün birinci özüm qaçıb gələcəyəm. Bunu indidən bilməyini istəyirəm, cavan oğlan! – demişdi”.
+Bir gün sonra “Hakimiyyəti-Milliyyə” qəzetində bu həbslə bağlı yazıda Əhməd Ağaoğlunun qızlarının əski Bəhriyyə vəkilinin xanımına təsəlli vermək üçün teztələsik evinə qaçdıqlarından uzunuzadı bəhs olunurdu. Atam həmin yazını yazan adamı çox yaxşı tanıyırdı. yirdi. Onu görəndə qulağını dartıb: “Sənin də başına belə iş gəldiyi zaman xanımına, uşaqlarına hayan durmaq üçün birinci özüm qaçıb gələcəyəm. Bunu indidən bilməyini istəyirəm, cavan oğlan! – demişdi”.
 
 Yaraşığı ilə məşhur üzü qulaqlarının dibinə qədər qızaran yazı müəllifi atamın əllərindən yapışmışdı:
 
@@ -133,7 +133,7 @@ Bu düşüncənin altında yatan arzu bir zamanlar ölümdən qurtardıqı adama
 
 Birinci Böyük Millət Məclisinin ölçüsüz səlahiyyətlərə malik millət vəkili, həyata və ölümə hökm edən İstiqlal Məhkəmələrinin əzəmətli rəisi necə bir vəziyyətə düşmüşdü?!
 
-Atam öldüyü zaman əski Bəhriyyə vəkili həqiqi iztirab günləri yaşadı. Ölənin simasında tam on yeddi illik bir keçmişin, həm də öz keçmişinin xatirələri vardı. Bir axşamçağını xatırlayırdı. Keçiörəndəki evimizin salonunda o, xanımı, birlikdə məhkum olunduğu Sapançalı Haqqı ilə xanımı, anam, bacı-qardaşlarım birlikdə oturmuşduq. Bir gün öncə edam olunan mərhum Cavidin dar ağa cından asıldığı zaman şüurunu itirdikdən sonra bəzi qəribə əlqol hərəkətlərindən gülə-gülə danışırdılar. Əski Bəhriyyə vəkili Cavidin dar ağacının altında skamyaya qalxarkən Allahın zalımları cəzalandıracağını söyləməsindən söz açıb: “Haydı, baxalım, – demişdi, – qoy Allahın sənin intiqamını alsın da, görəlim”.
+Atam öldüyü zaman əski Bəhriyyə vəkili həqiqi iztirab günləri yaşadı. Ölənin simasında tam on yeddi illik bir keçmişin, həm də öz keçmişinin xatirələri vardı. Bir axşamçağını xatırlayırdı. Keçiörəndəki evimizin salonunda o, xanımı, birlikdə məhkum olunduğu Sapançalı Haqqı ilə xanımı, anam, bacı-qardaşlarım birlikdə oturmuşduq. Bir gün öncə edam olunan mərhum Cavidin darağacından asıldığı zaman şüurunu itirdikdən sonra bəzi qəribə əlqol hərəkətlərindən gülə-gülə danışırdılar. Əski Bəhriyyə vəkili Cavidin dar ağacının altında skamyaya qalxarkən Allahın zalımları cəzalandıracağını söyləməsindən söz açıb: “Haydı, baxalım, – demişdi, – qoy Allahın sənin intiqamını alsın da, görəlim”.
 
 Anam birdən ayağa qalxdı. Üzü sapsarı idi. Gözlərindən yaş axırdı. Titrək səslə: “Gülməyin! Gülməyin! – deyə çığırdı. – Bu Allaha xoş getməz. Hamımızın başına eyni fəlakət gələ bilər”.
 

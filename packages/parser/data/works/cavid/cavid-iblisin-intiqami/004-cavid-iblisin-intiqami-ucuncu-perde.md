@@ -142,9 +142,9 @@ B ə’ zinümayəndələr (yerlərindən). Rədd olsunlar.
 
 **Birincialman** (məğrur və sərt bir ahəng ilə). Həzərat! Hər kəs kibi Almaniya xalqının da sülhə böyük ehtiyacı var. Lakin bizim ölkədə yaşayış getdikcə ağırlaşır. Bu acı həqiqəti bilməyən yoqdur. Burada sevgidən, mərhəmətdən bəhs etdilər. Bu bir xəstəlikdir. Həqiqi sülhü əldə etmək için hər kəsin haqqı tə’min olunmalıdır. Bizə hüquq və topraq verilmədikcə, barışıqdan söz açmaq yersizdir.
 
-Birinci İt alyan. Doğrudur, doğrudur.
+Birinci İtalyan. Doğrudur, doğrudur.
 
-İk inci İt alyan (işçi). Hiç də öylə deyil.
+İk inci İtalyan (işçi). Hiç də öylə deyil.
 
 **Birinciyapon**. Natiq yanılmayır. Hər ölkənin ehtiyacı ödənilməlidir.
 
@@ -174,7 +174,7 @@ Birinci İt alyan. Doğrudur, doğrudur.
 
 **Birincialman**. Onsuz da mən çıqmaq istəyirəm. Burada durmaq qan qaraltmaqdan başqa bir şeyə yaramaz.
 
-Birinci İt alyan (yerindən qalqar). Əvət, sıra-sayğısı olmayan məclisdə oturulmaz.
+Birinci İtalyan (yerindən qalqar). Əvət, sıra-sayğısı olmayan məclisdə oturulmaz.
 
 **Birinciyapon** (qalqar). Haydı, mən də sizinlə bərabər. Hər üçü kinli baqışlarla çıqıb gedər.
 

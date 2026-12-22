@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Folklore/2017/0537-Azerbaycan_Folkloru_Kulliyyati-Naghillar-1-Baki-2006-400s.pdf#page=175
 status: DRAFT
 ---
-Biri var imiş, biri yox imiş, keçmiş zamannarda bir padşah var imiş. Bu padşahın da Məlik Əjdər addı bir oğlu və bir arvadı var ımış. Məlik Əjdərin anası ölübmüş, bu arvadı padşah qonşu məmləkətdən alıb gətiribmiş. Məlik Əjdər analığını öz anası qədər isdiyir, onun hörmətini saxlıyırmış.
+Biri var imiş, biri yox imiş, keçmiş zamannarda bir padşah var imiş. Bu padşahın da Məlik Əjdər addı bir oğlu və bir arvadı varımış. Məlik Əjdərin anası ölübmüş, bu arvadı padşah qonşu məmləkətdən alıb gətiribmiş. Məlik Əjdər analığını öz anası qədər isdiyir, onun hörmətini saxlıyırmış.
 
 Bu padşahın bir adəti varmış. İldə bir dəfə bütün məmləkətini gəzib gələrmiş. Bu dəfə də səfərə çıxıbmış. Padşahın qulağına çatdı ki, arvadın pis yola gedir. Padşah bunu eşidib oğluna xəbər göndərdi:
 

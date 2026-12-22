@@ -38,7 +38,7 @@ status: DRAFT
 
 **Əhməd**. Allaha şükür, iki saatdır bütün otaqları axtarıram, axırı gəlib on altıncı otağı tapdım. Buyurunuz, bu kağızı həkim verdi. Mən vərəmli olduğum üçün gərək yaylaq komissiyasına gedəm.
 
-B iri nci yazıçı (kağıza baxaraq). Ora ver. (3-cü mizi göstərir). Ora.
+Birinci yazıçı (kağıza baxaraq). Ora ver. (3-cü mizi göstərir). Ora.
 
 **Əhməd** (barmağı ilə göstərərək). Ora? (3-cü mizə doğru yollanaraq) Yoldaş, bir zəhmət çək, bu kağıza bax. Mən neçə ildir çalışıram, axırda bir-iki ildir vərəm xəstəliyinə tutulmuşam.
 
@@ -88,7 +88,7 @@ ki, vəqt qurtardı, get sabah gəl. (Durub gözləyir)
 
 **Əhməd**. Yoldaş, mən vərəmliyəm. Doktor dedi ki, iki ay şəhərdən yaylağa getməsəm...
 
-*Lida 5-ci mizə yanaşaraq Əhmə din sözünü kəsir.*
+*Lida 5-ci mizə yanaşaraq Əhmədin sözünü kəsir.*
 
 **Dördüncü**. Siz kişilərin eşqi bir ildırım kimidir. Bir saniyə parlar, sonra həmişəlik məhv olub gedər.
 
@@ -138,7 +138,7 @@ Qı z. Belə bir az.
 
 **İkinci** (Ə h m ə di dinləmədən qıza). İki dəqiqə gözləyiniz, bu saat. (Gedir)
 
-**Qız** (Əhmə di görüncə). Axmed, bəs səni haraya göndərmişlər?
+**Qız** (Əhmədi görüncə). Axmed, bəs səni haraya göndərmişlər?
 
 **Əhməd**. Məni evimizə. Heç bir yerə. Hələ heç kağızımı düzəldə bilməmişəm. (Üçüncü gəlir. Əhməd qaçıb kağızı ona uzadaraq) Başına dönüm, səhərdən sizi gözləyirəm. Dedilər bu kağıza gərək siz baxasınız.
 
@@ -322,7 +322,7 @@ həftə yazsa, Qasımgilin işini tamam-kamal qurtarıb təhvil verərəm.
 
 **Doktor** (katibə). Yaxşı, yaz ki, bu xəstəni işdən azad etsinlər.
 
-Ka tib. Yazdım, ancaq nə qədər?
+Katib. Yazdım, ancaq nə qədər?
 
 **Doktor**. Qolunu heç yerindən tərpədə bilməyir. Yaz bir ay.
 
@@ -435,7 +435,7 @@ Dərdimə dərman olunmaz.
 
 *Əhməd pək zəif, kürk geyinmiş olaraq dayanmışdır.*
 
-Kom is yon sədri. Zavallının vərəm ciyərlərini dağıtmışdır. Səkkiz aydır onu bu gün-sabah salmışlardır. Böylə də iş olurmu? (Əhmə də) Neçin sən orada etiraz etmədin?
+Komisyon sədri. Zavallının vərəm ciyərlərini dağıtmışdır. Səkkiz aydır onu bu gün-sabah salmışlardır. Böylə də iş olurmu? (Əhmə də) Neçin sən orada etiraz etmədin?
 
 **Əhməd**. Qurbanın olum, nəfəsim gəlməyir. (Öskürür) Danışmayıram, kimə deyəydim. Hər kimə deyirdim, deyirdi mənim işim deyil, o biridir. Axırda da deyirdilər, get sabah gəl. Gələn həftə gəl, hamı sənin kimi deyil ki, başına dönüm.
 

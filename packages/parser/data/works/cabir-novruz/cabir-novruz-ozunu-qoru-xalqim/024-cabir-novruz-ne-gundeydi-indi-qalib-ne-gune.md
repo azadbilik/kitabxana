@@ -22,7 +22,7 @@ Xidmət edir öz nəfsinə, cibinə,
 Düşüb zülmət bir quyunun dibinə,
 Zaman-zaman üzdə olan-bu millət.
 
-Başlanıbdır soy qırımı, ölümü,
+Başlanıbdır soyqırımı, ölümü,
 Nə biləsən, bəlkə məhşər günüdür,
 Neçə yerə parçalanıb, bölünüb,
 Neçə-neçə dəstə olub-bu millət…

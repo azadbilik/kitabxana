@@ -41,7 +41,7 @@ Oldu bahar gülə-gülə!
 Gəldi bahar gülə-gülə!
 
 Toplayıb bir dəstə çiçək
-Di gəlin m əktəbə gedək.
+Di gəlin məktəbə gedək.
 Tənbəlliyə lənət edək,
 Oldu bahar giilə-gülə!
 Gəldi bahar gülə-gülə!

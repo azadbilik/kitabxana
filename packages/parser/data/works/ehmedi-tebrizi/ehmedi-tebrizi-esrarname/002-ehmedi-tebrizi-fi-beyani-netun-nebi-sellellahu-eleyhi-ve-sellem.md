@@ -89,8 +89,8 @@ Həbib-i Haqq həm məhbub-i peyğəmbər
 Özin Haqq yolinə salan zəvalə
 Ki bulur hər gəda andan nəvalə
 
-Qılan Haybər qapusın p arə parə
-İden hər dəm ədüvvi p arə parə
+Qılan Haybər qapusın parə parə
+İden hər dəm ədüvvi parə parə
 
 Didi iki cihanun sevgülüsi
 Bənəm şəhr-i ulum oldur qapusı

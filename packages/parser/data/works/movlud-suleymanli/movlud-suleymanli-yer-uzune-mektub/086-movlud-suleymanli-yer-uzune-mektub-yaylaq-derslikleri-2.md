@@ -55,7 +55,7 @@ düşüncəsində, anlayışı nda gözdən axan yaş su olmadığı kimi, bulaq
 
 Yaylaq həyatı haqqındakı söhbətimə
 
-qayıdı ram.1950-ci illərə qədər yaylaqda heç nə dəyişməmişdi, min il bundan qabaq neceydisə eləydi. Minilliklər boyu quzular əmiş zamanı anasına tərəf nece qaçırdısa indi də elə qaçırdı ... Xalq arasında buna “sərdən sürmək” də deyilir. Sərdən sürmək beş yüz quzunun hamısının anasını tapmağıdı . Bu boyda səsin içində anasını
+qayıdıram.1950-ci illərə qədər yaylaqda heç nə dəyişməmişdi, min il bundan qabaq neceydisə eləydi. Minilliklər boyu quzular əmiş zamanı anasına tərəf nece qaçırdısa indi də elə qaçırdı ... Xalq arasında buna “sərdən sürmək” də deyilir. Sərdən sürmək beş yüz quzunun hamısının anasını tapmağıdı . Bu boyda səsin içində anasını
 
 tapmayanlar olur, Sərdənçi ananı balaya
 

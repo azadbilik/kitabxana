@@ -12,7 +12,7 @@ order: 113
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/wSgLFb8W'
 status: DRAFT
 ---
-K ölgədə bitən ağacın k ölg əsi olmaz.
+Kölgədə bitən ağacın kölgəsi olmaz.
 
 ### 1
 
@@ -104,7 +104,7 @@ Qulluqçu Firidunun təzə kostyumunu səliqə ilə qatladı. İki dəst alt pal
 
 * * *
 
-Gədəbəy səhiyyə şöbəsi müdiri çopur, yaşı az olsa da, saçma dən düşmüş, çəyirdəyə oxşayan balaca gözləri ilə altdan yuxarı baxan, bəl kə də çox bildiyi üçün az danışan, Sərvərov deyilən bir oğlan idi. Firidunun gəlişinə çox sevindi, lakin sevincini büruzə vermədi. Əvvəl onun vəsiqələrinə baxdı, sonra guya komissarlıqdan təyinnamə gətirmədiyi üçün qəbul etməyə çətinlik çəkdiyini bildirdi.
+Gədəbəy səhiyyə şöbəsi müdiri çopur, yaşı az olsa da, saçma dən düşmüş, çəyirdəyə oxşayan balaca gözləri ilə altdan yuxarı baxan, bəlkə də çox bildiyi üçün az danışan, Sərvərov deyilən bir oğlan idi. Firidunun gəlişinə çox sevindi, lakin sevincini büruzə vermədi. Əvvəl onun vəsiqələrinə baxdı, sonra guya komissarlıqdan təyinnamə gətirmədiyi üçün qəbul etməyə çətinlik çəkdiyini bildirdi.
 
 Firidun təyinnamə ala biləcəyini deyəndə Sərvərov etimad edirmiş kimi, başını tərpətdi:
 
@@ -240,7 +240,7 @@ Böhtana düşən qardaşının məhkəmə işi üçün Bakıya getmiş olan Gö
 
 – Xeyr, düşməyib.
 
-– Q ap ısı lap dərgah qapısıdır, o qədər gələn-gedən var ki! Bilirsən necə adamlar gəlir! İşi çətinə düşən hər kəsi onun qapısında görərsən. Kişi hamını ata kimi, qardaş kimi dindirib danışdırır. Təki elə adamlardan bizim rayonda da çox olaydı.
+– Qapısı lap dərgah qapısıdır, o qədər gələn-gedən var ki! Bilirsən necə adamlar gəlir! İşi çətinə düşən hər kəsi onun qapısında görərsən. Kişi hamını ata kimi, qardaş kimi dindirib danışdırır. Təki elə adamlardan bizim rayonda da çox olaydı.
 
 Firidun özünü güclə gülməkdən saxlayıb, Göyüşə: "Bəli, bəli", – deyirdi.
 
@@ -298,7 +298,7 @@ Bakıda Firidunu növbətçi çağırışçılara qoşub, Tbilisiyə göndərdil
 
 ### 3
 
-Firidun beş gün Tbilisidə ləngiyəndən sonra cəbhəyə yollandı. Anasına təcili bir teleqram vurub, onu Biləcəri vağzalına çağırdı. Əsgə ri qatar Biləcəriyə çatanda Firidun atasını, anasını və balaca qardaşını səkidə dayanan, pəncərələrə baxan gördü. Tez özünü yerə atıb çağırdı:
+Firidun beş gün Tbilisidə ləngiyəndən sonra cəbhəyə yollandı. Anasına təcili bir teleqram vurub, onu Biləcəri vağzalına çağırdı. Əsgəri qatar Biləcəriyə çatanda Firidun atasını, anasını və balaca qardaşını səkidə dayanan, pəncərələrə baxan gördü. Tez özünü yerə atıb çağırdı:
 
 – Ata!
 

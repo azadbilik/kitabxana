@@ -15,7 +15,7 @@ status: DRAFT
 Daneyi-xalın ki, qursi-afitab üstündədir,
 Nöqtəyi-sevdaya bənzər kim, kitab üstündədir.
 
-Arizində dürr duzüldügi, nə sirin yaraşır!
+Arizində dürr duzüldügi, nə şirin yaraşır!
 Nazik olur, lacərəm, dürr xoşab üstündədir.
 
 Busələr virüb məgər kim, can alam demiş ləbin,

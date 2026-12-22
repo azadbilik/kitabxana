@@ -51,7 +51,7 @@ Ağı ağ, qırmızısı lalə-i-əhmər kimidir,
 Əti ağ, əndamı ağ, sinəsi mərmər kimidir,
 Çəkilib qəddi onun sərvi-sənubər kimidir,
 Məmələr şəhd-şəkər, qəndi-mükərrər kimidir,
-Gəldi cənnət pərisi sən kimi o baya gəlin
+Gəldi cənnət pərisi sən kimi obaya gəlin
 
 Mənə bir şahi-cahan, rəhm ilə qurbanın olum,
 Ölərəm ölməyimi fəhm ilə qurbanın olum,

@@ -29,7 +29,7 @@ Heş kim bilməsə də, Çiçək sevirmiş. O öz obalarının boylu-buxunnu, q�
 
 Qəfil deyilən bu sözdər Çiçəyin qəlbində əks-səda verif dağlaradaşdara ün saldı. Ona elə gəldi ki, bu xəvərə qayalar da, daşdar da, dağlar da, dərələr də sevindi, meşələr şaddıxdan bir boy da artdı. Çiçək bilmədi neynəsin. İndi onun gözünə heş nə görünmürdü, qulağı heş nə eşitmirdi. Titrəyən dodaxları yalnız "Çingiz qayıdıf", "Çingiz gəlif" sözdərini pıçıllıyırdı.
 
-Çiçək səhəngini çiyninə atıf evə yollandı. Bulağın ağzını bağlamax heş yadına da düşmədi. Gur sular baş götürüf getdi. Bir də camaat ayılıf gördü kü, hər yer suyun içindədi. Hamı bayıra axışdı. İstədilər bulağı tapıf ağzını bağlasınnar. Baxdılar kı, iş-işdən keçif. Başdadılar mal-qaranı, palaz-paltarı evdən çıxarıf dağlara tərəf çəkilməyə. Uca dağların qoynunda təhlükənin sovuşduğunu ya qın edənnən sonra obanın ağsaqqalı irəli yeriyif dedi:
+Çiçək səhəngini çiyninə atıf evə yollandı. Bulağın ağzını bağlamax heş yadına da düşmədi. Gur sular baş götürüf getdi. Bir də camaat ayılıf gördü kü, hər yer suyun içindədi. Hamı bayıra axışdı. İstədilər bulağı tapıf ağzını bağlasınnar. Baxdılar kı, iş-işdən keçif. Başdadılar mal-qaranı, palaz-paltarı evdən çıxarıf dağlara tərəf çəkilməyə. Uca dağların qoynunda təhlükənin sovuşduğunu yaqın edənnən sonra obanın ağsaqqalı irəli yeriyif dedi:
 
 – Bulağın suyunu kim açıf buraxıfsa, öz günahını boynuna alsın.
 

@@ -238,7 +238,7 @@ Cəzlin beyti-müftə’ilün:
 Mənzilətun latun samma sadahə və ‘afət
 Ərsumuhə in su’ilət ləm tucibi
 “Səsdən xalı və izləri itmiş bir mənzil l. Sual versən cavab verməz.”
-Bölüm ləmə və təf təfiləyə salma:
+Bölümləmə və təf təfiləyə salma:
 Mənzilətun latun / samma səda / hə və ‘afət
 müftə’ilün / müftə’ilün / müftə’ilün
 məczul / məczul / məczul
@@ -249,7 +249,7 @@ Mudmar mürəffəlin beyti-müstəf’ilAtün:
 Və ğarartəni, və zə’amtə ənnəkə
 Ləbinun, fi-s-sayfi, təmir
 “Sən məni aldatdın və iddia etdin ki, sən yay vaxtının qatığı və xurması (kimi dadlısan)”.
-Bölüm ləmə və təf təfiləyə salma:
+Bölümləmə və təf təfiləyə salma:
 Və ğarartəni / və zə’amtə ən / nəkə ləbinun / fi-s-sayfi təmir
 mütəfA’ilün / mütəfA’ilün / mütəfA’ilün / müstəf’ilAtün
 səlim / səlim / səlim / mudmar mürəffə’l
@@ -257,7 +257,7 @@ Mavqus mürəffəlin beyti-müfA’ilAtün:
 Və ləqəd şəhidtu vəfatəhum,
 Və naqəltuhum, ilə-l-məqabir
 “Mən onların ölümünün şahidi oldum və qəbrə qədər onları apardım”.
-Bölüm ləmə və təf təfiləyə salma:
+Bölümləmə və təf təfiləyə salma:
 Və ləqəd şahad / tu vəfatəhum / və naqəltuhum / ilə-l-məqabir
 
 mütəfA’ilün / mütəfA’ilün / mütəfA’ilün / müfA’ilAtün

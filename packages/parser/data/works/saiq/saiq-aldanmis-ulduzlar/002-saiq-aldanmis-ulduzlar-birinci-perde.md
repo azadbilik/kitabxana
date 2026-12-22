@@ -655,7 +655,7 @@ Doğma kəndə, könül açan diyara!
 
 **Şah Abbas**. Molla Səməd, mən öz tərəfimdən səni vəkil edirəm: hərəmxanada olan arvadlarımın talağını verərsən. Ancaq bir Səlmanı, o gözəllər gözəlini qoruyarsan. Ona saraydan bir an uzaqlaşmağa imkan versən, başın bədənindən ayrılacaqdır, bildin?
 
-Mollaba şı (baş əyib). İtaət, qibleyi-aləm.
+Mollabaşı (baş əyib). İtaət, qibleyi-aləm.
 
 **Şah Abbas**. Vəzirlər, yeddi ildir ki, Allah-taalanın qüdrətilə sizə padşahlıq edirəm, hər zaman mənim əmrlərimə itaət etdiyinizə görə, çox təşəkkür edirəm. Ancaq bu gün sizinlə son görüşümdür. (Şah Abbas başından tacı götürür, qolundan bazubəndləri, belindən qızıl kəməri və qılıncı açır. Şahanə libasını əynindən çıxarır. Adi qiyafədə) İndi mən də sizin kimi bir bəndəyəm. Abbas Məhəmməd oğlu... Siz çıxardığınız qərarı həyata keçirin. Mən getdim, xudahafiz!..
 

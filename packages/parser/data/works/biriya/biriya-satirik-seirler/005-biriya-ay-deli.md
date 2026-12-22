@@ -23,7 +23,7 @@ Qoyma kənara manqalı, sən bəyənən zaman deyil,
 Mən demirəm ki, işləmə, döy gözüvü otur bekar,
 Xəlvət elə idarəni, katibə olgilən savar,
 Yoxdu vəfası övrətin, etmə bu qövmə etibar,
-Sal üzü qoylu məzqəli, sən bəyənən zaman deyil,
+Sal üzüqoylu məzqəli, sən bəyənən zaman deyil,
 Əngüvü yorma, ay dəli, sən bəyənən zaman deyil.
 
 Məsləki, dini, vicdanı ruzi-əzəldə atmısan,

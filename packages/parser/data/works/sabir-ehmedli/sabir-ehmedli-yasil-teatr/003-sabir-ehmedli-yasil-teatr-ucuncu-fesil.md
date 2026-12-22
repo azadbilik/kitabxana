@@ -269,7 +269,7 @@ Külbəsti onunla yaxınlaşar, dostlaşardı. Heyf ki, Elşadın atası Kişib�
 
 Bazar ertəsiydi. Şıdırğı yağış yağırdı. Kainat xala ilə Külbəstinin anası Dərnəkülə getmişdilər. Onları Şiraslan əmi maşında aparmışdı. Külbəsti nazikcə donda çıxdı eşiyə. Baxdı ki, kimsə yoxdu. Külbəsti yeridi yağışın altına. Gəzib dolandı, canını isladan yağmurda o ki var çimib çumçuluq oldu.
 
-Evə təzəcə girmişdi ki, Şiraslan əminin maşını onların pəncərəsi önündə dayandı. Şiraslan əmi kabinədən Külbəstini səslədi. Göy guruldayırdı, yağış şırıldayırdı. Şiraslan əminin xırıltılı səsi də onlara qarışmışdı. Ona görə də Külbəsti səsi almadı. Göy hər kuruldadıqca Kül bəstinin canına səksəkə düşür və elə bil üstünə səpilmiş hər damcı dönüb olurdu yanar düyməçə.
+Evə təzəcə girmişdi ki, Şiraslan əminin maşını onların pəncərəsi önündə dayandı. Şiraslan əmi kabinədən Külbəstini səslədi. Göy guruldayırdı, yağış şırıldayırdı. Şiraslan əminin xırıltılı səsi də onlara qarışmışdı. Ona görə də Külbəsti səsi almadı. Göy hər kuruldadıqca Külbəstinin canına səksəkə düşür və elə bil üstünə səpilmiş hər damcı dönüb olurdu yanar düyməçə.
 
 Şiraslan əmi Külbəstini daha ucadan səsləyəndə Külbəsti pəncərəyə durdu, Şiraslan əmi tapşırığı çatdırdı:
 

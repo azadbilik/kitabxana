@@ -24,7 +24,7 @@ Yazıçı. (dik atılıb qovluğu, əlini yandıran kimi, yerə atır) Uy bismil
 
 Qohum məkrli qəhqəhəylə gülür.
 
-Qoca. (Qohumun təbiri ilə astadan) Bisimillahir-rəhmanir-rəhim, əlhəmdü lillah rəbbül aləmin… Ər rəhmanir rəhim, maliki yavmiddin… İyyakə nəbudu və iyyakə nəstəin… İhdinəs Sirat-əl müstəqim, Sirat - əl ləzinə əl əmtə əleyhim…
+Qoca. (Qohumun təbiri ilə astadan) Bisimillahir-rəhmanir-rəhim, əlhəmdülillah rəbbül aləmin… Ər rəhmanir rəhim, maliki yavmiddin… İyyakə nəbudu və iyyakə nəstəin… İhdinəs Sirat-əl müstəqim, Sirat - əl ləzinə əl əmtə əleyhim…
 
 Yazıçı. (qovluğun içindən düşmüş vərəqi əlinə alıb oxuyur) «…hər şeyi kağıza köçürə bilmək - böyük səadətdir… Bütün gördüklərini, eşitdiklərini, hər səsi, sözü yaza bilmək xüsusi istedad və səbr tələb eləyir…
 
@@ -38,7 +38,7 @@ Yazıçı. (qovluqdan çıxardığı o biri vərəqi stolüstü lapmanın işı�
 
 Qohum. (sualı gözləyirmiş kimi, Qocanın təbiri ilə astadan) Onlar həqiqətən ölməli köpək uşağı idilər. Bir özün fikirləş. bir şair ki… (o yan-bu yanına baxır, astadan) …yüksək, ali hisslərdən, dünyanın özündən də böyük mətləblərdən yazan dahi filosof «xox!» eləyən kimi, mücül olub qorxaq dovşana çevrilə… (yamsılayır, yaltaq səslə) «Mən yox-mən yox, o…» - deyə… əl-ayağı əsə-əsə. «Sizə yazıb bildirirəm ki, mən - filankəsov filankəs bu sətirləri yazarkən heç də partiyama, onun səadət dolu işıqlı gələcəyinə, böyük, humanist kommunist ideyalarına xələl yetirmək fikrində olmamışam» yaza, bunun harası yazıqdı?..
 
-Qoca. (ağzının içində dua oxuyur) …əuzu billahi min-əş şeytanır-rəcim… Bismillahir rəhmanir rəhim… Əlhəmdü lillah rəbbül aləmin… (duanın ardını oxuyur)
+Qoca. (ağzının içində dua oxuyur) …əuzu billahi min-əş şeytanır-rəcim… Bismillahir rəhmanir rəhim… Əlhəmdülillah rəbbül aləmin… (duanın ardını oxuyur)
 
 Qohum. Balam, biz görmüşük şairi dar ağacına çəkərlər, diri-diri tonqallarda yandırarlar, o da sinəsini qabağa verib. «Öldürün məni!» deyər. Bax, Nəsimi. Dərisini diri-diri soydular, o da… (çarmıxa çəkilmiş pozanı alır) …qan gözünü tuta-tuta. (pafosla) «Ənəl-həqq!..» - deyib durdu.
 

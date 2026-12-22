@@ -20,7 +20,7 @@ Mən əvvəl belə düşünərdim. Nə qədər ki böyük qulluqda idim, belə d
 
 – Əssalaməleyküm, ay filankəs, xoş gördük, kefiniz, əhvalınız necədir, uşaqlar necədir? Lap yaxşıdırlarmı? Şükür, şükür Allaha!..
 
-Məlumdur ki, adam həmişə bir qulluqda, bir vəzifədə qalmır. Bir yerdən götürüb, o birisinə qoyurlar, gah rayona, gah şəhərə, gah ticarət, gah maarif, gah təsərrüfat sisteminə göndərirlər. Mən də çox vəzi fələrdə, çox idarələrdə işləmişəm. İşlədiyim vəzifənin dərəcəsini, əhəmiyyətini mən vəsiqəmdən, kabinetim, telefonum, ya maşınımdan yox, məhz Kərimin salammdanca başa düşərdim. Kərim ikiqat olub, sağ əlimi iki ovcunun arasında bərk-bərk sıxanda, şirin-şirin danışanda yəqin edərdim ki, görünür, mühüm qulluqdayam:
+Məlumdur ki, adam həmişə bir qulluqda, bir vəzifədə qalmır. Bir yerdən götürüb, o birisinə qoyurlar, gah rayona, gah şəhərə, gah ticarət, gah maarif, gah təsərrüfat sisteminə göndərirlər. Mən də çox vəzifələrdə, çox idarələrdə işləmişəm. İşlədiyim vəzifənin dərəcəsini, əhəmiyyətini mən vəsiqəmdən, kabinetim, telefonum, ya maşınımdan yox, məhz Kərimin salammdanca başa düşərdim. Kərim ikiqat olub, sağ əlimi iki ovcunun arasında bərk-bərk sıxanda, şirin-şirin danışanda yəqin edərdim ki, görünür, mühüm qulluqdayam:
 
 – Əssalaməleyküm, ay hörmətli filankəs, sizi çox-çox xoş gördük, keflər, əhvallar? Buyurun, qulluğunuzda olaq!
 

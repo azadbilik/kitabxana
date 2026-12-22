@@ -440,7 +440,7 @@ Kunyayev söylədi:
 
 — Nəinki eşitmişəm, hətta evdə, kabinetimdə bir şəklini də asmışam. Gələn qonaqlarım soruşur: «Bu gözəl oğlan kimdir?» «Mənim gəncliyimdir» — deyirəm.
 
-Şaleş ədəbi məsələlər, çap işləri, mütəqabil tərcümələr dən xeyli söhbət edib hərəmizə bir hədiyyə bağlaması verdi. Burada İraq rəngkarlıq sənətini əks etdirən şəkillər, incəsənətə aid kitablar və ərəb əlyazmalarının dünya muzeylərindən alınmış foto surətləri, miniatürləri əsasında yaranmış gözəl tərtibli bir kitab vardır. Ayrılarkən Şaleşə bizim xalçalarımız haqqında ərəb, Azərbaycan və ingilis dillərində çap olunmuş rəngli albom bağışladım:
+Şaleş ədəbi məsələlər, çap işləri, mütəqabil tərcümələrdən xeyli söhbət edib hərəmizə bir hədiyyə bağlaması verdi. Burada İraq rəngkarlıq sənətini əks etdirən şəkillər, incəsənətə aid kitablar və ərəb əlyazmalarının dünya muzeylərindən alınmış foto surətləri, miniatürləri əsasında yaranmış gözəl tərtibli bir kitab vardır. Ayrılarkən Şaleşə bizim xalçalarımız haqqında ərəb, Azərbaycan və ingilis dillərində çap olunmuş rəngli albom bağışladım:
 
 — «Cənab» Şaleş şairdir, şair gözəllik sevir. Bu gözəllikləri də mənim xalqımın qızları toxuyub yaradıblar. Təəssüf ki, vaxtilə onların da bir qismi, sizin burdakı miniatür əlyazmaları təkin dünyanın müxtəlif muzeylərinə aparılıb, —dedim.
 

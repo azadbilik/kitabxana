@@ -61,7 +61,7 @@ status: DRAFT
 
 *Həsən otaqda gəzinir və hərdən qapıya gedib kəndlilərin danışığına qulaq verir.*
 
-**Həzrətqulu**. Axır, pulum yoxdur, iyirmi manat haradan alım. Bir də, Həsə nin qırımı yaman qırımdır, pula-zada yaxın düşən canavara oxşamır.
+**Həzrətqulu**. Axır, pulum yoxdur, iyirmi manat haradan alım. Bir də, Həsənin qırımı yaman qırımdır, pula-zada yaxın düşən canavara oxşamır.
 
 **Kəndli**. Sən mən deyənə qulaq as.
 

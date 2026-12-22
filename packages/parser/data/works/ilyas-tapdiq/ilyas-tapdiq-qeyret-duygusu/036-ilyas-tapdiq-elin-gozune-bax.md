@@ -40,7 +40,7 @@ Oyuncaq həvəsi uşaq üçündür!
 İnsana sonradan verilən adlar
 Xalqın verdiyi ad sayılmalıdır.
 Adam var—«adıyla» ölkələr adlar,
-Yığdığı var deyil—sayıl malıdır!
+Yığdığı var deyil—sayılmalıdır!
 
 Bə'zən gur ocağın tez sönür közü,
 Şöhrət tüstü kimi boğur insanı!

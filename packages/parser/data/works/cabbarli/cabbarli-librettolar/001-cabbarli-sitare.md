@@ -589,7 +589,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 
 *Əsəd*
 
-*Anacan, bəs Vəz irin oğlu oxur,*
+*Anacan, bəs Vəzirin oğlu oxur,*
 *Nənəsindən gözəl hədiyyə alır.*
 
 *Sitarə*
@@ -764,7 +764,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Fikr eylədim aparram onu təmtəraq ilən.*
 *Ümid şəmi söndü qəzadən, nə etməli?*
 
-*(Vəz irlərə)*
+*(Vəzirlərə)*
 *Çarə tapın bu dərdimə, ta olmayım zəbun.*
 *Olsun xilas o şux-nəvadən, nə etməli?*
 
@@ -800,7 +800,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Çox yaşa sən, ey sərkərdə, çox yaşa, çox yaşa, çox yaşa.*
 *Mənsur xan, sən ədalətli bir xan!*
 
-*Mənsu rdan savay hamı gedir. Sitarə daxil olur.*
+*Mənsurdan savay hamı gedir. Sitarə daxil olur.*
 
 *Mənsur*
 
@@ -820,7 +820,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Mənsur*
 
 *Etmə sən bica xəyalı, olma məhzun, etmə ah,*
-*Bu Vəz irin çox zamandır sidqi-karın görmüşəm.*
+*Bu Vəzirin çox zamandır sidqi-karın görmüşəm.*
 
 *Sitarə*
 
@@ -833,7 +833,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Mənsur*
 
 *Sevgilim, bicadi fikrin, at əbəs xülyaları,*
-*Mən Vəz irin doğruluq, həm etibarın görmüşəm...*
+*Mən Vəzirin doğruluq, həm etibarın görmüşəm...*
 
 *Sitarə*
 
@@ -875,7 +875,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Xor*
 
 *Gedək, gedək biz, vaxt olur, təbl-ney-şeypur çalınır,*
-*Yaşasın Xanı mız Mənsur, çox yaşa, çox yaşa, çox yaşa,*
+*Yaşasın Xanımız Mənsur, çox yaşa, çox yaşa, çox yaşa,*
 *Mənsurxan sən ədalətli bir xansan!*
 
 *(Gedirlər.)*

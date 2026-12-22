@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8374&pno=345'
 status: DRAFT
 ---
 *Səhnə. Azərbaycan kəndlərindən birini təsvir edir. Qabaq tərəfdə kəndə gedən*
-*dar bir yol, sağ tərəfdə İldırımın kiçik bağı və dəyirmanı. Sol tərəfdə Ba laxanımın*
+*dar bir yol, sağ tərəfdə İldırımın kiçik bağı və dəyirmanı. Sol tərəfdə Balaxanımın*
 *evinin pəncərələri, qapısı və iki-üç pilləsi. Səhnənin arxası sıx meşəlikdir. İldırımın*
 *bağının yanından meşəyə ensiz bir cığır gedir. Arxasında dağarcıq, yoxsul müsafir qi-*
 *yafəsində olan Rüstəmlə Mürşüd danışa-danışa gəlirlər. İldırımın bağını görün-*

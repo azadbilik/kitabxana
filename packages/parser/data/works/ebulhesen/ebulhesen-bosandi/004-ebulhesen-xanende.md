@@ -138,7 +138,7 @@ Ağızlardan sonra ovuclar işə düşmüşdü.
 
 – Salona, rəqs başlanır, salona!!
 
-Duran kimdur? Oyanmaq, gülmək, sevmək, sevilmək həvəsində olan bu dəli qanlılar üçün şur nə idi, şahnaz nə idi?!
+Duran kimdur? Oyanmaq, gülmək, sevmək, sevilmək həvəsində olan bu dəliqanlılar üçün şur nə idi, şahnaz nə idi?!
 
 Rənglər dəryası, cərəyanı dəyişdi. Dalğalana-dalğalana salonun dörd çevrəsini burudu.
 

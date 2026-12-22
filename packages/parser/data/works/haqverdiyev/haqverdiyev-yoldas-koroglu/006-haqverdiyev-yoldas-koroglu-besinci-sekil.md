@@ -33,7 +33,7 @@ Kənd idarəsi qırmızı bayraqla bəzənmiş. Xalq, cavan və qoca, idarənin 
 
 **Birincikəndli**. Səfiqulu, bir şey başa düşdün?
 
-**Səfiqulu**. Heç bir şey başa düşmədim. H ökumətdə, görmüşük, biri ağa olar, biri nökər, biri bəy, xan, ya padşah olar, qalanı rəiyyət. Yoldaş nədir? Hökumət adamından da yoldaş olarmı? Heç zad başa düşmürəm.
+**Səfiqulu**. Heç bir şey başa düşmədim. Hökumətdə, görmüşük, biri ağa olar, biri nökər, biri bəy, xan, ya padşah olar, qalanı rəiyyət. Yoldaş nədir? Hökumət adamından da yoldaş olarmı? Heç zad başa düşmürəm.
 
 **Birincikəndli**. Dayan, axırını gözləyək.
 

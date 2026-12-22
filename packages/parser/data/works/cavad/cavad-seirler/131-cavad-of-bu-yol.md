@@ -15,7 +15,7 @@ Bənim yolum yalançı
 Girdablarla dolmuşdur.
 Yıxılmamaq bu yolda
 Bana haram olmuşdur.
-İman etm ək güc olmuş,
+İman etmək güc olmuş,
 Bir doğruya, yalana.
 Hər kəs əngəl oluyor
 Bir imanda qalana!

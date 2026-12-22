@@ -36,7 +36,7 @@ Ey neçə dürlü yalanlar söylədi,
 Ta ki, babamızı məhbub eylədi.
 Gördünüzmi, şol qədərcə avaz ilə
 Babamızı aldadı bir söz ilə.
-Buncılayın düşü bən gördüm, dedi,
+Buncılayın düşübən gördüm, dedi,
 Babamızı bir söz ilə aldədi.
 Ayıtdılar, imdi necə çarə edəlim,
 Dəriləlim, bir müdarə edəlim.

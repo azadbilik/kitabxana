@@ -32,7 +32,7 @@ Qismət olur ölkə, qopub qeylü qal.
 Serb aparır ölkədən öz hissəsin
 Rim lotusu hazır edib çənkəsin.
 Bizdə yəqinən payı var hər kəsin
-Bizdən ötür saziş olur dal badal
+Bizdən ötür saziş olur dalbadal
 Biz baxarız xalq eliyir qeylü qal
 
 Bir bağa bənzər bu açıq məmləkət

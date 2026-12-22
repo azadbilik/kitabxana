@@ -66,7 +66,7 @@ Nəvəsinin bu arzusu Salman kişiyə xoş gəldi! Onu qucaqlayıb göyə qaldı
 
 – Oğlum, – dedi – sən böyüyəndə, boya-başa çatanda o qədər yazacaqsan, qol çəkəcəksən ki... Gələcək, böyük gələcək sizi gözləyir!
 
-Salman bunu deyib nəvəsinin üzünə baxdı. Onun gül kimi zərif uşaq simasında oğlunu, Bəndalını gördü. Bəndalı ordu sıralarında idi. O, Vətənimizin şərq sərhədlərində keşik çəkirdi. Hər həftə məktubu, te leqramı gəlirdi. Hər dəfə Aqili bir dil ilə dindirirdi.
+Salman bunu deyib nəvəsinin üzünə baxdı. Onun gül kimi zərif uşaq simasında oğlunu, Bəndalını gördü. Bəndalı ordu sıralarında idi. O, Vətənimizin şərq sərhədlərində keşik çəkirdi. Hər həftə məktubu, teleqramı gəlirdi. Hər dəfə Aqili bir dil ilə dindirirdi.
 
 Babanın sözü Aqili təmin etmədi:
 

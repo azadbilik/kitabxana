@@ -32,9 +32,9 @@ Katibə məktubun imzasını oxuyanda iclasdakılar maraqlandılar:
 
 – İslam nə yazıb, görəsən?
 
-– Y əq in otaq istəyir.
+– Yəqin otaq istəyir.
 
-– B əlkə, bağ məsələsidir?
+– Bəlkə, bağ məsələsidir?
 
 – islam ın İcraiyyə Komitəsində nə işi?
 
@@ -74,13 +74,13 @@ Amma bircə mətləb var ki, onu mən başa düşmürəm, görürəm, onu İslam
 
 İclasdakılar gülüşdülər, zarafata saldılar:
 
-– Y oldaş müəllim, nazirə qalsa, gərək xüsusi iclas çağırıla. Orada əmzik məsələsi, ya da İslamın əxlaqı müzakirə oluna!
+– Yoldaş müəllim, nazirə qalsa, gərək xüsusi iclas çağırıla. Orada əmzik məsələsi, ya da İslamın əxlaqı müzakirə oluna!
 
 Kim idisə əlini-əlinə çaldı, yerindən dilləndi:
 
 – Bəzi nazirlərin özünə əmzik vermək lazımdır.
 
-– B əlk ə İslam əmziyi elə onun üçün axtarırmış?!
+– Bəlkə İslam əmziyi elə onun üçün axtarırmış?!
 
 İslam özünü saxlaya bilmədi:
 

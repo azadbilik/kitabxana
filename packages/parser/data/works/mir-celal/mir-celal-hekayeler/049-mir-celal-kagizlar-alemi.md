@@ -92,7 +92,7 @@ Müdir davam etdi:
 
 Kimdənsə belə bir heyrət nidası çıxdı. Müdir sözünü təkrar etdi:
 
-– Bəli, alçaldırsınız! Necə yəni "xahiş", "rica", "təm ənna", yaxud "arzu." Axır biz də bir müəssisəyik, ya yox? Axır bu idarənin də başında bir nəfər bəy oturub, ya yox? Bütün ümuratı inanıb mənə həvalə ediblər, ya yox?
+– Bəli, alçaldırsınız! Necə yəni "xahiş", "rica", "təmənna", yaxud "arzu." Axır biz də bir müəssisəyik, ya yox? Axır bu idarənin də başında bir nəfər bəy oturub, ya yox? Bütün ümuratı inanıb mənə həvalə ediblər, ya yox?
 
 Müdir bu sualları verdikcə idarə işçilərinin heyrəti, diqqəti artırdı. Onlar ixtiyarsız, əlacsız müdirin suallarına bir ağızdan cavab verirdilər:
 
@@ -102,7 +102,7 @@ Müdir bu sualları verdikcə idarə işçilərinin heyrəti, diqqəti artırdı
 
 – İnanıblar!
 
-– İndi ki belə imiş, nə üçün bütün idarələrə düşüb "rica", "xahiş", "təm ənna", "arzu" edən biz oluruq? Bu qətiyyən doğru deyil! Qoy başqaları bizdən rica eləsin!
+– İndi ki belə imiş, nə üçün bütün idarələrə düşüb "rica", "xahiş", "təmənna", "arzu" edən biz oluruq? Bu qətiyyən doğru deyil! Qoy başqaları bizdən rica eləsin!
 
 Fikri Nəcat əlini stola vurdu:
 

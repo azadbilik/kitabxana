@@ -2216,7 +2216,7 @@ Tapşırıqları vaxtında, təmiz, səhvsiz yerinə yetirib yaxşı, əla qiym�
 
 Oktyabr-noyabr aylarında həqiqətən bizi Biləcəri ilə Qaradağın arasındakı biyabana apardılar. Müəlliməmiz məşhur geoloq idi. Dediyindən öyrəndik ki, Lökbatan adlı bu biyabanda dərin və tükənmə neft yataqları vardır. Yaxın vaxtlarda geoloqlar bir neçə yerdə quy qazacaqlar.
 
-Bir dəfə dərs zamanı müəllimdən xahiş elədim ki, Lökbatanda qa zılan quyulara baxmaq, fəhlələrlə bir yerdə işləmək üçün mənə icazə versin. Müəllim gülümsünüb dedi:
+Bir dəfə dərs zamanı müəllimdən xahiş elədim ki, Lökbatanda qazılan quyulara baxmaq, fəhlələrlə bir yerdə işləmək üçün mənə icazə versin. Müəllim gülümsünüb dedi:
 
 – İndi getməyə icazə istəyirsən, bir gün gələcək şəhərə qayıtmağı icazə alacaqsan. – Mən söz qaytarmayanda müəllim xeyirxahlıqla dedi
 

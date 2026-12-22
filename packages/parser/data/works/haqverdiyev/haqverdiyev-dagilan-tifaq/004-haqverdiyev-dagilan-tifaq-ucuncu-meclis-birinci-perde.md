@@ -45,7 +45,7 @@ status: DRAFT
 
 **Süleymanbəy** (suyu içir). Bəh-bəh, nə gözəl sudur! Xalis abi-kövsərdir!
 
-**Əvvəlincicavan**. Balam, boş-boş danışmaqdan fayda yoxdur. S ü leyman bəy, burada bəy və ya qeyri-bəy gərək olmasın, gərək yoldaşlıq olsun. Biz gedək odundan-zaddan yığaq, sən də samavar hazır elə.
+**Əvvəlincicavan**. Balam, boş-boş danışmaqdan fayda yoxdur. Süleyman bəy, burada bəy və ya qeyri-bəy gərək olmasın, gərək yoldaşlıq olsun. Biz gedək odundan-zaddan yığaq, sən də samavar hazır elə.
 
 **Süleymanbəy**. Baş üstə, samavar da hazır elərəm, hələ desəniz kabab üçün ət də doğraram.
 

@@ -11,7 +11,7 @@ order: 104
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=261114&pno=210'
 status: DRAFT
 ---
-Təhlükə yaxınlaşırdı. İranı osmanlı-alman ittifaqına sürükləmək üçün qurulan planlar həyat səhnəsinə keçməyə başlayırdı. Hacı Mirzağa Bülluri və Kəblə Hüseyn Fişəngçil öz xain düşüncələrini həyata keçirməkdə idilər. Onlar İttəhadi-tərəqqi firqəsinin göstəriş lərinə görə Kərkük və Süleymaniyə sancaqlarında könüllü ordu təşkilinə başlamışdılar.
+Təhlükə yaxınlaşırdı. İranı osmanlı-alman ittifaqına sürükləmək üçün qurulan planlar həyat səhnəsinə keçməyə başlayırdı. Hacı Mirzağa Bülluri və Kəblə Hüseyn Fişəngçil öz xain düşüncələrini həyata keçirməkdə idilər. Onlar İttəhadi-tərəqqi firqəsinin göstərişlərinə görə Kərkük və Süleymaniyə sancaqlarında könüllü ordu təşkilinə başlamışdılar.
 
 Könüllü ordunun komandanı sabiq ərkan-hərb zabitlərindən Helmi bəy, ordunun siyasi rəhbəri və təşkilatçısı isə İbrahim Fovzidən ibarət idi.
 

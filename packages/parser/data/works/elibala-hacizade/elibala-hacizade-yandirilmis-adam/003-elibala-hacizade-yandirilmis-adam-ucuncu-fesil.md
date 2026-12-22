@@ -151,7 +151,7 @@ Neçə gündü ki, bax bu cür içində öz-özüylə çarpışırdı, gah bəra
 
 ⎯ Deyirsən şəhərdə də, dünyada da sakitlikdi, hə?
 
-⎯ Eyzən sakitlikdi, ustad. Sən yaxşı bilirsən ki, mən, sənin əziz dostun və qonşun bütün mejdunarodnı hadisələrin sentrindəyəm. Ne ujeli, sən elə düşünə bilərsən ki, mən bir xoruz səsi eşitməmiş təzə xəbər eşidəm və sənə çatdırmayam. Ni za çto.
+⎯ Eyzən sakitlikdi, ustad. Sən yaxşı bilirsən ki, mən, sənin əziz dostun və qonşun bütün mejdunarodnı hadisələrin sentrindəyəm. Neujeli, sən elə düşünə bilərsən ki, mən bir xoruz səsi eşitməmiş təzə xəbər eşidəm və sənə çatdırmayam. Ni za çto.
 
 ⎯ Hə. İnanıram, Qulu. ⎯ Divanda təzədən qurcuxub qollarını qoynunda çarpazlamışdı Paşa. ⎯ Onda icazə ver, mən sənin barəndə şübhələnim. Denən niyə? Ona görə ki, bu böyük və əzəmətli şəhərin yarısı, yox, yarısı yox, bəlkə yarısından çoxu uçub, sənin xəbərin yoxdu və sən bu dünyaya avam gəlib, avam da gedəcəksən. Yox, sözümü kəsmə. Qulas as, Qulu. Yeri gəlmişkən bunu da deyim: mən səni neçə ildi tanıyıram?
 

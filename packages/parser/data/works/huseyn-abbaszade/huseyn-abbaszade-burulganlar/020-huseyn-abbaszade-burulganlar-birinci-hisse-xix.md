@@ -203,7 +203,7 @@ Qutabların hamısı bişib qurtarmışdı. Rübabə süfrənin ununu çırpıb 
 
 – Həmid, – dedi, – mən səninlə Nurlu barəsində danışmaq istəyirəm. Əvvəlcə, bir də görüm, o sənin ürəyinə yatır mı?
 
-Həmid bildi ki, anası bunu niyə soruşur və onun fikrini öyrənəndən sonra nə təklif eləyəcək. Tərəddüd elədi. Nə deyəydi? Desəydi ki, Nurlu xoşuna gəlir, Rübabə dərhal təklif eləyəcəkdi evlənsinlər. Əgər həqiqəti gizlədib desə ydi ürəyimə yatmır, onda da anası soruşacaqdı, nöşün, Nurlunun nəyi xoşuna gəlmir? Nə cavab verəydi? Həmidin Nurluya pis deməyə dili gəlmirdi. Onunla evlənmək ən böyük arzusu idi, ancaq Hacıyevlə olan söhbət qabağını kəsmişdi.
+Həmid bildi ki, anası bunu niyə soruşur və onun fikrini öyrənəndən sonra nə təklif eləyəcək. Tərəddüd elədi. Nə deyəydi? Desəydi ki, Nurlu xoşuna gəlir, Rübabə dərhal təklif eləyəcəkdi evlənsinlər. Əgər həqiqəti gizlədib desəydi ürəyimə yatmır, onda da anası soruşacaqdı, nöşün, Nurlunun nəyi xoşuna gəlmir? Nə cavab verəydi? Həmidin Nurluya pis deməyə dili gəlmirdi. Onunla evlənmək ən böyük arzusu idi, ancaq Hacıyevlə olan söhbət qabağını kəsmişdi.
 
 Nə eləyəydi?
 

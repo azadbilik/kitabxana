@@ -1045,7 +1045,7 @@ Gülara özünü elə göstərdi ki, guya ərinin dediklərindən utanıb ar el�
 
 – Gülara bacı, mən sizi başa düşürəm.
 
-– Nə etmək, Səmirə, məsəl var, deyirlər ki, “Çünki oldun dəyirmançı, çağır gəlsin dən Koroğlu”. İndi biz də belə. Başa düşürəm ki, əri milis zabiti olan arvad gərək bir az səbirli olsun. Mən də ki, hərdən bir kəm hövsələlik eləyirəm.
+– Nə etmək, Səmirə, məsəl var, deyirlər ki, “Çünki oldun dəyirmançı, çağır gəlsin dən Koroğlu”. İndi biz də belə. Başa düşürəm ki, əri milis zabiti olan arvad gərək bir az səbirli olsun. Mən də ki, hərdən bir kəmhövsələlik eləyirəm.
 
 – Gülara, burada oturanların hamısı özümüzünkülərdir, odur ki, hər şeyi açıq demək istəyirəm. Sən bir az deyil, hərdən çox kəmhövsələlik edirsən.
 

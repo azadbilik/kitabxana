@@ -94,7 +94,7 @@ Cahan Pəhləvan 582-də vəfat etdi və yerinə qardaşı Qızıl Arslan Osman 
 
 Qızıl Arslanın vəfatından sonra Eldəniz sülaləsinin hümməti ilə toplanmış böyük Azərbaycan parçalandı: Iraqi-Əcəm Qütluğ Inanc tərəfindən əldə edildi. Təbriz taxtına Qızıl Arslanın qardaşı oğlu Atabəy Əbubəkr cülus elədi.
 
-Atabəy Nüsrətəddin Əbubəkr Cahan Pəhləvan Aran və Azərbaycanda iyirmi il səltənət sürdü. Öldükdə yerinə keçən oğlu Atabəy Müzəffərəddin Özbək on beş sənə müstəqil Azərbay canı idarə etdi.
+Atabəy Nüsrətəddin Əbubəkr Cahan Pəhləvan Aran və Azərbaycanda iyirmi il səltənət sürdü. Öldükdə yerinə keçən oğlu Atabəy Müzəffərəddin Özbək on beş sənə müstəqil Azərbaycanı idarə etdi.
 
 622 tarixində Cəlaləddin Xarəzmşah Azərbaycanı istila edərək Eldəniz sülaləsinin hökumətinə nəhayət verdi.
 
@@ -545,7 +545,7 @@ Bu daşın sabit olduğu məhəllədən qaldırıldığı vaxt yerində əzim, �
 Azərbaycanın ilk təxtgahı Marağanın Huşənk şah tərəfindən bina olunduğu rəvayət olunur. Əməvilərdən Mərvan bin Məhamməd İslam ordusu ilə gəldikdə otlaq və çəmənlərin bəyənib, şəhəri təmir etdirdi. Sonra hasarını Ibn-Əbu-əl-Sac xərab etdi. Hulaku xanın Bağdad xəlifəsi Müstənsər Billah üzərinə xüruc zamanında şəhər təkrar dağılmışdı. Osmanlı sultanı Muradxan Rabein Iran səfəri əsnasında Marağa yenə xarab oldu. Üç əsr əvvəl Marağa min əsgərə malik bir sultanlıq idi. Yeddi min yüz altmış torpaq örtülü evləri, on bir camei, qırx xanı, altmış ədəd məscidi, qırx dərviş təkyəsi, on bir hamamı, üç min dükanı var imiş.
 
 *“Əsanla daşa vur” demişdik, vurmuşdu, daşdan on iki bulaq fışqırmışdı.*
-*Ö vliyanın rəvayətinə görə Ərdəbil farəsi (kəsəyən) çox və pişiyi az bir şəhər*
+*Övliyanın rəvayətinə görə Ərdəbil farəsi (kəsəyən) çox və pişiyi az bir şəhər*
 *imiş. Pişiyi dəllallar bazarda qəfəs içində satarmışlar və bu beytləri oxuyarmışlar:*
 *Ey taleban sərabə sənsureyi-səyyadə*
 *Mövdibəvü hərane munisəvü tərabe*

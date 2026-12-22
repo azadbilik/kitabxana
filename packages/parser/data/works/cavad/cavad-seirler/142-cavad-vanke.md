@@ -39,6 +39,6 @@ Bu iş fənalığa bulurdu əncam.
 Sən məndən razı qal, yayınma, Vankə!
 
 O qədər nanəcib deyilsən gerçək,
-Təm izlədik evi, məscidə köçək.
+Təmizlədik evi, məscidə köçək.
 Bu insanlıq nədir, sən ondan əl çək,
 Ömründə mərhəmət tanıma, “Vankə” !

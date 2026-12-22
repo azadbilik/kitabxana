@@ -31,7 +31,7 @@ Konsul bizim fikrimizi çox bəyəndi və eyni zamanda:
 
 – Təbrizdə qalan çar təbəələrini və çar himayəsində olanlarır ailəsini mümkün olursa mühafizə edin, – deyə tapşırdı. Vidalaşıt çıxdım. Doğrudan da, Ninanı Təbrizdən köçürmək istəyirdim.
 
-Təbrizə girən qüvvələrin kimlərdən ibarət olması mənim üçür aydın idi, onlar Təbrizdə qalan rusları başlı-başına buraxmaya «aqdı. Bu nöqteyi-nəzərdən də Ninanı Təbrizdə saxlamaq yarama yacaqdı, o biri tərəfdən də sərdar Rəşidin Nina haqqındakı xalı fikri məni düşündürürdü. O, Təbrizi işğal edən başıpozuq dəstələ rin rəhbərləri ilə uyuşduqdan sonra öz fikrini həyata keçirməyi çalışacaqdı.
+Təbrizə girən qüvvələrin kimlərdən ibarət olması mənim üçür aydın idi, onlar Təbrizdə qalan rusları başlı-başına buraxmaya «aqdı. Bu nöqteyi-nəzərdən də Ninanı Təbrizdə saxlamaq yarama yacaqdı, o biri tərəfdən də sərdar Rəşidin Nina haqqındakı xalı fikri məni düşündürürdü. O, Təbrizi işğal edən başıpozuq dəstələrin rəhbərləri ilə uyuşduqdan sonra öz fikrini həyata keçirməyi çalışacaqdı.
 
 Lakin bu fikrimi Ninaya nə cür deyə biləcəkdim? Bu barədə çox çətinlik çəkirdim, çünki onun bu kimi təklifi qəbul etməyəcəyini bilirdim.
 
@@ -91,7 +91,7 @@ Sərdar Rəşid bu məktubunda Hacı Mirzağa Bülluriyə bir tərəfdən yaltaq
 
 Hacı Mirzağanın dəstəsi Marağanı işğal edincəyə qədər sərdar Rəşidin mənimlə olan əlaqəsində heç bir düşmənçilik hiss edilmirdi. O məni məhv etmək istəsə belə, bunu dostluq və yaxınlıq pərdəsi altında icra etməyə çalışırdı, lakin Marağa alındıqdan və Səməd xar Təbrizdən çəkildikdən, xüsusən çar konsulu köçüb getdikdən sonr: sərdar Rəşid özünü vəziyyətə hakim hesab edərək, bizimlə əlaqə: sini kəsmişdi. Artıq o məni öz gücü, yaxud Təbrizə girən başıpozuc dəstənin komandanı Helmi bəyin vasitəsilə məhv etməyi düşünürdü Bunu Mahrunun son telefonoqrammasından da anlamaq olurdu.
 
-O, çar konsulu Təbrizdə ikən Nina məsələsini çox ciddi qoy: bilmirdi, çünki hər halda Nina konsulxanada məsul bir vəzifədə iş ləyirdi”, hazırda isə nə konsulxana vardı, nə də Nina məsul bir xidmətdə idi. Sərdar Rəşid Mahruya acıqlandığı vaxt:
+O, çar konsulu Təbrizdə ikən Nina məsələsini çox ciddi qoy: bilmirdi, çünki hər halda Nina konsulxanada məsul bir vəzifədə işləyirdi”, hazırda isə nə konsulxana vardı, nə də Nina məsul bir xidmətdə idi. Sərdar Rəşid Mahruya acıqlandığı vaxt:
 
 – Sən özünü çox da qiymətləndirmə, yaxın günlərdə səndən d: gözəl bir qadın bu evə gələcəkdir, – demişdi.
 
@@ -145,7 +145,7 @@ Qoşun keçdikdən çox sonra qoşun komandanı Helmi bəy və siyası komandan 
 
 Mirzağa Bülluri bir az düşündükdən sonra cavab verdi:
 
-– Xalqımız cİrandostə və millətpərəst bir xalqdır, onların ruhun: təkan vermək lazımdır. Biz öz gətirdiyimiz qüvvənin dəyərli bi qüvvə olmadığına inanırıq. Bizim istinad etdiyimiz qüvvə daxildək qüvvədir, ellər, əşirətlər, istiqlaliyyət tərəfdarı olan bütün xanla bizim arxamızdadır. Səsimizə bütün İran səs verəcəkdir. Mən siz: söz verirəm ki, on günün içərisində Təbrizə əlli min atlı yığılacaqdır Ağa, biz yalnız Təbriz məsələsini yox, bütün İran, bəlkə, Qafqa: məsələsini qoymuşuq. Bu söz Ərkan paşanın dilindən eşitdiyim söz lərdir ki, sizə ərz edirəm. Mən sizə təəccüb edirəm, sizin bu hərəkata soyuqqanlı baxmağınıza heç bir məna verə bilmirəm. Halbuk siz İranın azadlığı uğrunda hamıdan artıq çalışmışsınız.
+– Xalqımız cİrandostə və millətpərəst bir xalqdır, onların ruhun: təkan vermək lazımdır. Biz öz gətirdiyimiz qüvvənin dəyərli bi qüvvə olmadığına inanırıq. Bizim istinad etdiyimiz qüvvə daxildək qüvvədir, ellər, əşirətlər, istiqlaliyyət tərəfdarı olan bütün xanla bizim arxamızdadır. Səsimizə bütün İran səs verəcəkdir. Mən siz: söz verirəm ki, on günün içərisində Təbrizə əlli min atlı yığılacaqdır Ağa, biz yalnız Təbriz məsələsini yox, bütün İran, bəlkə, Qafqa: məsələsini qoymuşuq. Bu söz Ərkan paşanın dilindən eşitdiyim sözlərdir ki, sizə ərz edirəm. Mən sizə təəccüb edirəm, sizin bu hərəkata soyuqqanlı baxmağınıza heç bir məna verə bilmirəm. Halbuk siz İranın azadlığı uğrunda hamıdan artıq çalışmışsınız.
 
 Təbrizə yetişdik, mən öz fikrimi Bülluriyə deməli idim, buna görə də ona uzun danışmaq imkanı verməyib sözə başladım:
 
@@ -181,7 +181,7 @@ Bu sözümdə Hacı Mirzağa Bülluri özünü düzəltdi və üzümə şübhəl
 
 – İnanıram, lakin mən ümid edirəm ki, sənin bu təşəbbüsünə lüzum görülməyəcəkdir, Təbrizə gələn dəstə namuslu və müntəzəm bir ordunun hissəsidir.
 
-– Etiraz etmirəm. Hərgah sən dediyin kimi olarsa, biz sizir nə nəfinizə, nə də zərərinizə olaraq hərəkət etməyəcəyik. Dedi. yinin əksinə bir hərəkət görsək qətiyyən tamaşaçı qala bilməyə cəyik.
+– Etiraz etmirəm. Hərgah sən dediyin kimi olarsa, biz sizir nə nəfinizə, nə də zərərinizə olaraq hərəkət etməyəcəyik. Dedi. yinin əksinə bir hərəkət görsək qətiyyən tamaşaçı qala bilməyəcəyik.
 
 Mirzağa Bülluri bir kərə ah çəkərək:
 

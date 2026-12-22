@@ -53,7 +53,7 @@ Arvad əlini dolmadan çəkirdib, bir az da hırslı:
 
 Kərbəlayı-Həsən yerindən sıçrayıb, arvadı saçladı, və baş göz demiyib hər yerinə yumruqdan döşədi.
 
-Arvad qışqırdı, uşaqlar çığırışdılar; məcməi üzü quylu çönüb dolmanın hərəsi evin bir quncuna diyirləndi. Kişi arvadda sağ yer qoymadı; ağzının burunun qanını bir yerə qatdı; hörüklərini qoparıb kürək və qabırqasını əzik-əzik elədi.
+Arvad qışqırdı, uşaqlar çığırışdılar; məcməi üzüquylu çönüb dolmanın hərəsi evin bir quncuna diyirləndi. Kişi arvadda sağ yer qoymadı; ağzının burunun qanını bir yerə qatdı; hörüklərini qoparıb kürək və qabırqasını əzik-əzik elədi.
 
 – Bu saat qazı gəlsin boşuyuram!... On iki ildir biz belə ömür keçiririk, belə güzəran ediriq, buna dağ dayanmazdı ki mən dayandım!... Ay uşaq, mənim paltarımı, fanusumu buraya gətirin, qazının dalınca gedirəm!...
 

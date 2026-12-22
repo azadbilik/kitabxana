@@ -81,7 +81,7 @@ Qoca gizlin yeri verəndə nişan
 Əmri icra oldu, qazıldı torpaq,
 Orda qart daşlardan göründü bir tağ.
 
-O tağın altında bir mərmər sandıq,
+Otağın altında bir mərmər sandıq,
 Ağzında qıfılı, xalis zər sandıq.
 
 Şahın buyruğuyla onu açdılar,

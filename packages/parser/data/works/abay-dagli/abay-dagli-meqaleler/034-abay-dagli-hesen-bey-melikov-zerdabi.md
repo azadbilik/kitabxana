@@ -25,7 +25,7 @@ Moskvada ikən sosialist fikirli yazıçılarla tanış olmuş, bə’zi dərnə
 
 Qəzetdə mövhumat və cəhaləti tənqid edən, xalqı maarifə, kulturaya çağıran və s. bu kimi yeni ideyalar nəşr edən məqalələr çap edirdi. Seyid Əzim və Vəzirov dəxi onun səsinə səs verir, qəzetdə iştirak edirdilər. Axundov dəxi ona kömək edirdi.
 
-Zərdabi öz dövründəki kultur geriliyi, bununla bərabər, xəsis «qara qəpikçi» tacirləri, cəmiyyətə pa razit olan bəyləri və s. müftəxorları tənqid edib, maarifə, ata-baba adətlərindən uzaqlaşmağa çağırmaqla proqressiv iş görürdü. O, «Dilimizi itirmişik, onu tapmaq lazımdır» fikrini yürütməklə yazıda sadə dil işlədilməsinə dəxi çalışırdı.
+Zərdabi öz dövründəki kultur geriliyi, bununla bərabər, xəsis «qara qəpikçi» tacirləri, cəmiyyətə parazit olan bəyləri və s. müftəxorları tənqid edib, maarifə, ata-baba adətlərindən uzaqlaşmağa çağırmaqla proqressiv iş görürdü. O, «Dilimizi itirmişik, onu tapmaq lazımdır» fikrini yürütməklə yazıda sadə dil işlədilməsinə dəxi çalışırdı.
 
 Lakin bütün bu işlərdə xırda burjua görüşlərindən irəli gedə bilmirdi. O, elə zənn edirdi ki, dövrün bütün ictimai çətinlikləri ancaq maariflə yox edilə bilər. O, sinfi münasibətləri yaxşı anlaya bilmirdi.
 

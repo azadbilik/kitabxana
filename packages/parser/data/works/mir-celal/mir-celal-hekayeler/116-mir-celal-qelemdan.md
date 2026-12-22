@@ -266,7 +266,7 @@ Mirzənin bu sualı Hacını qəzəbləndirdi:
 
 – Demək istəyirəm ki, ictimai aləm üçün maraqlı şeyi on beş il boxçada saxlamaq çox hövsələ istər.
 
-– Bunda mən müqəssir deyiləm! Xiridar gərək! “Qədri-zər – zərgər bədanəd qədri-köhər – köhəri". Əzizim, nadir şey – hər ələ verilməz. Bu gün həmin qələmdan əbəs yerə sizin hüzurunuza gəlməyib, əgər xuda nə kərdə sizin kimi nüktədan simalara rast gəlməsəm, qələmdan on beş il yox, otuz il də sandıqda yatası idi və yatacaq idi. Buna inan!
+– Bunda mən müqəssir deyiləm! Xiridar gərək! “Qədri-zər – zərgər bədanəd qədri-köhər – köhəri". Əzizim, nadir şey – hər ələ verilməz. Bu gün həmin qələmdan əbəs yerə sizin hüzurunuza gəlməyib, əgər xudanəkərdə sizin kimi nüktədan simalara rast gəlməsəm, qələmdan on beş il yox, otuz il də sandıqda yatası idi və yatacaq idi. Buna inan!
 
 Mirzə qələmdanı o yan-bu yana çevirib soruşdu:
 
@@ -410,7 +410,7 @@ Hacı şikayətinin cavabına müntəzir idi ki, qəzetdə elan gördü. Bu gec�
 
 – Yaxşı, bəs qələmdan bu sərgidə də olmayıb, harada olacaq? Belə bir təntənəli mərasimdə xalq gərək öz şairinin əziz yadigarı olan bu nadir qələmdana baxsın, ya baxmasın? Xüsusilə nəzərə alanda ki...
 
-Hacı danışa-danışa qələmdanı qoltuğundan çıxarıb nümayiş etdirmək, onun "im zasını" camaata göstərib diqqət cəlb etmək istəyirdi ki, Səfər Hacının qolundan tutdu:
+Hacı danışa-danışa qələmdanı qoltuğundan çıxarıb nümayiş etdirmək, onun "imzasını" camaata göstərib diqqət cəlb etmək istəyirdi ki, Səfər Hacının qolundan tutdu:
 
 – Əmi, – dedi, – o qələmdandan yenə var ha! Bizim qohumlarda çox qalıb, lazım olsa, gəl apar!
 

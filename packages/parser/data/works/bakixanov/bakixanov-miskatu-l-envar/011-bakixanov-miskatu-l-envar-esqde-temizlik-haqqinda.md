@@ -85,7 +85,7 @@ Cunki bu nəfs istəyidir, xudpərəstlik deməkdir,
 Bəhaidən yenə duşdu yadıma bir rəvayət,
 Bu yerdə cox munasibdir, qoy eyləyim hekayət.
 O demişdir: İtaətdən əvəz almaq istəsən,
-Bu korluqdur, muzdurluqdur, əl cək belə adətdən.
+Bu korluqdur, muzdurluqdur, əl çək belə adətdən.
 Aşiqlərə məqsəd ancaq yar vəslidir hər zaman,
 Cənnət şovqi, ya cəhənnəm xovfi bilməz o bir an.
 Kimdə olsa yar sovdası de nə qəmi var onun?

@@ -23,7 +23,7 @@ Doğrudan da, dəfələrlə Əbdül Kərim eyhamsız verilmiş bir sual kimi bo�
 
 Bu qüsursuz, möhtəşəm, sakitləşdirici ifadələrin əvəzinə, yazıq kişi hansı çağırışlardan istifadə edə bilərdi? Yalnız hamının işlətdiyi bayağı, duzsuz, məsələn, bu kimi andlardan: «Sizə Allahın adı ilə and içirəm!» və ya: «Uşaqlarım ölsün, yalan deyirəmsə» və daha sonra: «Meyidini görüm, səni qəbrə qoyum, əgər…».
 
-Bu iki mənalı ifadələr satıcı və alıcı arasında müəyyən yaxınlıq tələb edir, əks təqdirdə isə bəzi düz başa düşməyən və ya pis əhvali-ruhiyyədə olan müştəri belə açıq və nəzakətsiz bir replika atıb çıxıb gedə bilər: «Elə öz meyidini gör! Özünü qoy qəbrə!» Başqaları, tərbiyəsiz kəndlilər ona gülürdülər və … heç bir söz demədən Məşədi Qa sım və ya Kərbəlayi Əhmədin yaxındakı dükanlarına girdilər, onların şıltaq və tərəddüd edən müştəriləri saxlamağa heç olmasa nəyisə var idi.
+Bu iki mənalı ifadələr satıcı və alıcı arasında müəyyən yaxınlıq tələb edir, əks təqdirdə isə bəzi düz başa düşməyən və ya pis əhvali-ruhiyyədə olan müştəri belə açıq və nəzakətsiz bir replika atıb çıxıb gedə bilər: «Elə öz meyidini gör! Özünü qoy qəbrə!» Başqaları, tərbiyəsiz kəndlilər ona gülürdülər və … heç bir söz demədən Məşədi Qasım və ya Kərbəlayi Əhmədin yaxındakı dükanlarına girdilər, onların şıltaq və tərəddüd edən müştəriləri saxlamağa heç olmasa nəyisə var idi.
 
 Hacı olan kimi bizim tacir bütün bu qayğılardan birdəfəlik qurtulmayacaqmı? Bu şərəfli ad ona müştərilərin hüdudsuz etibarını və rəqiblərin hörmətini qazandırmayacaqmı?
 

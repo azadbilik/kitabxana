@@ -52,7 +52,7 @@ Nagah birdən xəstələndi Şapur - qoca şəhriyar.
 Bir zərbəylə həyatını aldı onun əlindən,
 Ömrünün də kaşanəsi pozuldu təməlindən.
 
-Kəyanilər adətincə qaldırdılar nə şini,
+Kəyanilər adətincə qaldırdılar nəşini,
 İcra oldu kəm-kəsirsiz babaların ayini.
 
 Tabutunun ətrafına toplandı xalq bihesab,

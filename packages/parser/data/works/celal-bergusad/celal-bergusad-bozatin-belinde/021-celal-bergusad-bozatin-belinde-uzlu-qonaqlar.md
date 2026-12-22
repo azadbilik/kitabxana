@@ -53,7 +53,7 @@ Xoş gəlmisiniz, ağalar, bu kasıb komamız sizə qurbandır.
 
 – Özüm ölüm, Şuşaya pərdəbağını mən aparmasam, bağrım çatlayar,—deyə koxa sinəsinə döydü.—Görək kiin atı Şuşaya birinci çatacaq.
 
-– Mənim ilxımda o qədər boğulmamış xam ürkə var ki, çoxu da «Tufan»ın cinsindən dir. Əbilin canı haqqı, naçalnikin toyunda hamısını yəhərləyib verəçəəm kəndin cavanlarına, özüm də qoşulaçağam onlara. Həcərin qardaşı Lətif də qonaqların arasında idi. Xanalı qaş-gözü ilə oğluna işarə etdi: «Sənin burda işin yoxdur. Get, atları rahatla». Lətif könülsüz halda atları bir-bir tövləyə çəkdi.
+– Mənim ilxımda o qədər boğulmamış xam ürkə var ki, çoxu da «Tufan»ın cinsindəndir. Əbilin canı haqqı, naçalnikin toyunda hamısını yəhərləyib verəçəəm kəndin cavanlarına, özüm də qoşulaçağam onlara. Həcərin qardaşı Lətif də qonaqların arasında idi. Xanalı qaş-gözü ilə oğluna işarə etdi: «Sənin burda işin yoxdur. Get, atları rahatla». Lətif könülsüz halda atları bir-bir tövləyə çəkdi.
 
 – Ə, atlar tərlidir, birdən arpa verərsən ha!.. Lətif atasının sözünü eşitməməzliyə vurdu. Gər-əlayi Cəfər qazdan ayıq idi. O, Xanalını ərkyana məzəmmət etdi:
 

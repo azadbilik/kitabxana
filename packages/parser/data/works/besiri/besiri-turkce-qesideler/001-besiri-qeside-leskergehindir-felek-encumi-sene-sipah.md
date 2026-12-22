@@ -63,7 +63,7 @@ Edərlər anı sumi sutur ilə xaki-rah.
 Ey aftabi-dövlətü ey sayeyi-xuday,
 Vey Xosrovi zəmanə, ey şahi-din,
 
-Çeşmi inay ət ilə Bəsiri qulana bax,
+Çeşmi inayət ilə Bəsiri qulana bax,
 Kim, aləmi zülf kmi pərişandır u təbah.
 
 Çərxin ərusi ta bın altınlular geyə,

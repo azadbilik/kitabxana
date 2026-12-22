@@ -319,7 +319,7 @@ Bu halda Q u r b a n o biri otaqdan daxil olur. Qapını itələyir,
 qapı bağlı olduğundan, mıxdan tapançanı götürüb, yan otaqdan
 çıxıb pəncərənin qabağına, R ü s t ə m gedən tərəfə yüyürür.
 
-S ə r i y y ə . Ah, zalım, getdi! İlahi, sən Rüstə mə kömək ol.
+S ə r i y y ə . Ah, zalım, getdi! İlahi, sən Rüstəmə kömək ol.
 Bir bərk səs gəlir. Bir azdan sonra Q u r b a n qayıdır.
 
 Q u r b a n. Hə… Yaxşıdır? İndi görək nə edəcəksən? Kiminlə danışacaqsan?

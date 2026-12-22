@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99%20k%C3%B6vk%C9%99bdir%20bu%2C%20ya%20r%C9%99bb%20kim%2C%20G%C3%BCn%20%C9%99%C5%9Fd%C9%99n%20nuri%20r%C3%B6v%C5%9F%C9%99ndir
 status: DRAFT
 ---
-Nə kövkəbdir bu, ya rəbb kim, Gün əşdən nuri rövşəndir,
+Nə kövkəbdir bu, ya rəbb kim, Günəşdən nuri rövşəndir,
 Nə qəbqəbdir ki, ətrafı gülü reyhanü gülşəndir.
 
 Nə xəddü arizü xət kim, mühəqqəq nəqşi-Çin olmuş,

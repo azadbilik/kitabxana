@@ -58,7 +58,7 @@ Cahangiri söz tutdusa da, istehza ilə soruşdu:
 
 – Bu niyyət ki sizdə var, əksəniz də bitməz!..
 
-Cahangir bunu deyib qapıdan içəri girdi. Hacı oğlunun isə küçədə əsəbi səsi eşidilirdi: "M ənim əkdiyim bitməz? Mən Hacı oğluna deyirsən bu sözü? Görərsən, mən sənin o qulluq yerinə bir toxum əkim ki, səni yerindən dingildətsin."
+Cahangir bunu deyib qapıdan içəri girdi. Hacı oğlunun isə küçədə əsəbi səsi eşidilirdi: "Mənim əkdiyim bitməz? Mən Hacı oğluna deyirsən bu sözü? Görərsən, mən sənin o qulluq yerinə bir toxum əkim ki, səni yerindən dingildətsin."
 
 Hacı oğlu dərhal evinə qayıdıb portfelini hirslə stolun üstünə atdı, güləşməyə gedən bir pəhlivan kimi, cəld soyundu, arvadını səslədi:
 
@@ -68,7 +68,7 @@ Arvadı ərinin peşəsindən xəbərdar idi. Pəncərələri örtdü, kağız-q
 
 "...Direktoruna məlumat,
 
-Hörmətli direktor yoldaş, sizə məlum ola ki, cürbəcür fırıldaq yollarla idarənizə soxulmuş Cahangirin bizə yad bir ünsür olduğunu bütün şəhər bilir. Belə ki, bu adamın atası keçm işdə ikinci dərəcəli gildi sahibi ixlas baqqal olmuşdur. Deməli, yumurta da satmışdır. Tarixdən də bizə m əlumdur ki, 1918-19-cu illərdə im perialist qoşunları Qafqazdan keçəndə bu adamın atası baqqal dükanında şirin alış-verişlə xalqı istism ar edirmiş. Düşmən qoşunlarına yağ-yumurta satırmış. Həmin bu gördüyünüz Cahangirin əti, qanı o yumurtaların qazancı ilə maya tutub, xahiş edirəm adına da diqqət yetirəsiniz! Cahangir – xalis imperialist adıdır. Əlbəttə ki, təsadüfi deyildir! Farsca bilənlərdən soruşun. Əminəm ki, belə bir xəbis mayadan yoğrulmuş adamın nə fəsad sahibi olduğu, bizə necə ziyan verdiyi hər kəsə məlumdur və birinci növbədə sizə, necə ki bir sayıq yoldaş!"
+Hörmətli direktor yoldaş, sizə məlum ola ki, cürbəcür fırıldaq yollarla idarənizə soxulmuş Cahangirin bizə yad bir ünsür olduğunu bütün şəhər bilir. Belə ki, bu adamın atası keçmişdə ikinci dərəcəli gildi sahibi ixlas baqqal olmuşdur. Deməli, yumurta da satmışdır. Tarixdən də bizə məlumdur ki, 1918-19-cu illərdə imperialist qoşunları Qafqazdan keçəndə bu adamın atası baqqal dükanında şirin alış-verişlə xalqı istismar edirmiş. Düşmən qoşunlarına yağ-yumurta satırmış. Həmin bu gördüyünüz Cahangirin əti, qanı o yumurtaların qazancı ilə maya tutub, xahiş edirəm adına da diqqət yetirəsiniz! Cahangir – xalis imperialist adıdır. Əlbəttə ki, təsadüfi deyildir! Farsca bilənlərdən soruşun. Əminəm ki, belə bir xəbis mayadan yoğrulmuş adamın nə fəsad sahibi olduğu, bizə necə ziyan verdiyi hər kəsə məlumdur və birinci növbədə sizə, necə ki bir sayıq yoldaş!"
 
 Hacı oğlu yazdıqlarını sətir-sətir zehnindən keçirərək, ildırım vurmuş kimi, dik qalxdı: "Ədə, mən nə qayırmışam, çort vazmi!" – dedi. Tez paketin birini açdı. Diqqətlə oxudu: "Bu adamın atası... xalqı istismar edirmiş. Düşmən qoşunlarına yağ-yumurta satırmış..."
 
@@ -82,7 +82,7 @@ O, məktubların hər birini ayrı xətlə yazır, paketləri ayrı rəngdə gö
 
 Gözləyirdi ki, Cahangiri işdən qovsunlar, heç olmazsa, ora-bura çəksinlər, o da yuxarı pilləkəndə, əli cibində dayanıb papirosunu fıs-qırtsın, öskürsün və öz-özünə desin: "İndi gör Hacı oğlu əkən toxum necə bitər!"
 
-Doğrudur, onu bir-iki dəfə müstəntiq çağırdı, prokuror m araqlandı. Ancaq Hacı oğlu hər dəfə qonşusu haqqında "şahid" kimi danışdı, bəlkə də yazdıqlarına bir şey artırmağa çalışdı.
+Doğrudur, onu bir-iki dəfə müstəntiq çağırdı, prokuror maraqlandı. Ancaq Hacı oğlu hər dəfə qonşusu haqqında "şahid" kimi danışdı, bəlkə də yazdıqlarına bir şey artırmağa çalışdı.
 
 Hacı oğlunun hesabına görə materiallar öz təsirini gərək göstərəydi. Gərək bu günlər Cahangiri çağıraydılar, "mitilini bayıra ataydılar..."
 
@@ -96,7 +96,7 @@ Deyəsən, onun xəyalından da 'keçəni bilirmişlər. Həyət qapısı cırı
 
 – Necəsi yoxdur, oxuyun!
 
-Hacı oğlu vərəqəni oxuyanda gözü bərəldi. Vərəqədə yazılmışdı: "Sovet adam larına iftira atmaqda təqsirləndirilən Hacı oğlunun işinə ayın 4-də rayon xalq məhkəməsinin açıq iclasında baxılacaqdır."
+Hacı oğlu vərəqəni oxuyanda gözü bərəldi. Vərəqədə yazılmışdı: "Sovet adamlarına iftira atmaqda təqsirləndirilən Hacı oğlunun işinə ayın 4-də rayon xalq məhkəməsinin açıq iclasında baxılacaqdır."
 
 Hacı oğlunun müşdüyü əlindən düşdü, dizi büküldü. O, elektrik vurmuş kimi, pilləkənlərdəcə yerə çökdü. Arvadı içəridən qışqırdı.
 

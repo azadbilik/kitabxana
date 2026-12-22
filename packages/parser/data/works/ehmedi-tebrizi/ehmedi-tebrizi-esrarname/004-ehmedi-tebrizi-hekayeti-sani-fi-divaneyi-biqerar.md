@@ -146,5 +146,5 @@ Nə məqamı bizə məlum qıldunuz
 Didiler Firdevs-i Aladur yirün
 Həm məqamıdur o yir sərvərlerün
 
-Muntazırdur sənə anda hur ilər
+Muntazırdur sənə anda hurilər
 Xub-i cəmalüni qamu görmək dilər

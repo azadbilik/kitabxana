@@ -220,7 +220,7 @@ Mən ayağa qalxdım. Xəlilin otağı, onun dərs kitabları, nəhayət, onun s
 
 – Valeri, bura bax, bizim komandir burada nə gəzir.
 
-Şəklin qabağına keçdim, cavan, lakin təmkinli, mehriban koman dirimiz, baş leytenant Allahverdiyev bizə baxıb gülümsünürdü.
+Şəklin qabağına keçdim, cavan, lakin təmkinli, mehriban komandirimiz, baş leytenant Allahverdiyev bizə baxıb gülümsünürdü.
 
 – Asya bacı, bunu haradan tanıyırsınız, – deyə soruşdum:
 

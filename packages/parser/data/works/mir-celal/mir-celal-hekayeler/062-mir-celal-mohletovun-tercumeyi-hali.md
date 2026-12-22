@@ -52,7 +52,7 @@ Müdir məruzəyə hazırlaşırdı. Möhlətovun dediklərinə də əslinə yet
 
 Allahsızlar İttifaqı rayon şöbələrinin işini yoxlamaq üçün adam göndəriləndə Möhlətov özünü yırtıb tökürdü ki, "məni Fındıqlıya yazın, rayonun şəraitini bilirəm, müdirin tapşırığı üzrə oradakı şöbənin də işlərini öyrənmişəm. Orada məndən yaxşı kim iş aparacaq!.."
 
-Möhlətov Fındıqlı rayonuna yola düşəndə elə bildi ki, anadan olandan indiyə qədər ürəyinə gələn kiçik, böyük, çətin, asan, köhnə, yeni, yaxın, uzaq, müvəqqəti, daimi, maddi, mənəvi... arzuların hamısı artıqlaması ilə həyata keçdi. Müdir onun aylardan bəri həsrətini çəkdiyi komandirovka kağızına qol çəkəndə Möhlətov elə bildi ki, ona həmişəlik səadət vərəqəsi verildi. Şadlığından qızardı, özünü itirdi, ixtiyarsız əl lərini uzadıb müdirin əlindən tutdu, bərk-bərk sıxdı. Müdir bunun mənasını anlaya bilmədiyindən dik-dik baxdı. Möhlətov öz hərəkətinin yersiz olduğunu duyub müdiri dilə basdı:
+Möhlətov Fındıqlı rayonuna yola düşəndə elə bildi ki, anadan olandan indiyə qədər ürəyinə gələn kiçik, böyük, çətin, asan, köhnə, yeni, yaxın, uzaq, müvəqqəti, daimi, maddi, mənəvi... arzuların hamısı artıqlaması ilə həyata keçdi. Müdir onun aylardan bəri həsrətini çəkdiyi komandirovka kağızına qol çəkəndə Möhlətov elə bildi ki, ona həmişəlik səadət vərəqəsi verildi. Şadlığından qızardı, özünü itirdi, ixtiyarsız əllərini uzadıb müdirin əlindən tutdu, bərk-bərk sıxdı. Müdir bunun mənasını anlaya bilmədiyindən dik-dik baxdı. Möhlətov öz hərəkətinin yersiz olduğunu duyub müdiri dilə basdı:
 
 – Bağışla, yoldaş müdir, sabah tezdən çıxıram, bəlkə görüşə bilmədik. Hələlik xudahafiz!
 
@@ -224,7 +224,7 @@ Heydərov qızarmış və hirslənmişdi:
 
 Möhlətov təslim olmaq istəmədi:
 
-– Sən, - dedi, - yəqin bil: boynuna alsan da, almasan da ifşa oluna caqsan. Kütlənin qabağında sənin bütün biabırçılıqların açılır və açılacaqdır. Sonrasını özün bilərsən.
+– Sən, - dedi, - yəqin bil: boynuna alsan da, almasan da ifşa olunacaqsan. Kütlənin qabağında sənin bütün biabırçılıqların açılır və açılacaqdır. Sonrasını özün bilərsən.
 
 Üzvlər Möhlətovun sözünə və hərəkətinə təəccüb etdilər. Səs-səsə verib soruşdular:
 

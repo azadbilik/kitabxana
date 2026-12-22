@@ -128,15 +128,15 @@ bir az düşün. Özün də bir ağacda qarpız kimisən.
 
 **Səlimqızı**. Zeynal, vallah, biz heç yerdə İncə sözün...
 
-Ze ynal. Allahıma and içirəm, bu daxmanı alt-üstünə çevirər, od vuraram, torpağı da görünməz. Qan su kimi yol tutar. Qızım sizə tay deyil, ağzınızı toplayın!
+Zeynal. Allahıma and içirəm, bu daxmanı alt-üstünə çevirər, od vuraram, torpağı da görünməz. Qan su kimi yol tutar. Qızım sizə tay deyil, ağzınızı toplayın!
 
 **Səlimqızı**. Zeynal qardaş, biz elə söz demədik. Heç bir zaman cürət edib demərik. Sənin adın-sanın var. Biz bu kənddə iki nəfər kimsəsiz. Yavan çörək, o da güclə tapırıq. Yazıq balam, sən bilirsən, meşələrdə...
 
-Ze ynal. Mən qaçaqdan qorxmuram. Mən çox qaçaq görmüşəm. Mənim qızım xalq dilində bir oyuncaq olmaz. Mənim qızım xalq dilində bir oyuncaq olmaz. Qaçaq-maçaq bu gün sabah bir gülləyə qurban olub gedəcək. Qudurğanlıq sizə xeyir gətirməz. Həddinizi bilin. Bir də əgər belə bir söz eşitsəm, onda məndən görməyin...
+Zeynal. Mən qaçaqdan qorxmuram. Mən çox qaçaq görmüşəm. Mənim qızım xalq dilində bir oyuncaq olmaz. Mənim qızım xalq dilində bir oyuncaq olmaz. Qaçaq-maçaq bu gün sabah bir gülləyə qurban olub gedəcək. Qudurğanlıq sizə xeyir gətirməz. Həddinizi bilin. Bir də əgər belə bir söz eşitsəm, onda məndən görməyin...
 
 **Səlimqızı**. Axı bunu kim deyir? Zeynal qardaş, biz yazığıq, elə sözlər deməmişik. Sən bizimçin ata ol, sən bizimçin qardaş ol! Biz kimsəsiz adamlar... Zeynalbəyin qızını almaq... Sən bilirsən bir oğlumu 5 ay əvvəl zalım Aslan öldürdü. Aydəmir də, bilirsən ki, dağda-daşda, ona qızmı yaraşar?
 
-Ze ynal. Məni dünya tanıyır. Sözü bir çin söyləyərəm. Su yerinə qan axar. Qızım sizə tay deyil. Sonra məndən görməyin. (Gedərək.) Qızım sizə tay deyil. Yurdunuzu darmadağın yandıraram, yaxaram. Sözlərinə bir baxın, nanəciblər, qudurğanlar, tulalar (Gedir.)
+Zeynal. Məni dünya tanıyır. Sözü bir çin söyləyərəm. Su yerinə qan axar. Qızım sizə tay deyil. Sonra məndən görməyin. (Gedərək.) Qızım sizə tay deyil. Yurdunuzu darmadağın yandıraram, yaxaram. Sözlərinə bir baxın, nanəciblər, qudurğanlar, tulalar (Gedir.)
 
 **Xaspolad**. Ana, neçin Zeynal əmi səni döymək istədi? Neçin bizi söyürdü?
 
@@ -178,23 +178,23 @@ Ze ynal. Məni dünya tanıyır. Sözü bir çin söyləyərəm. Su yerinə qan 
 
 **İncə**. Bir xəbər bil, gəldimi?
 
-Du rna. İncə, sənin bu sözlərin Aydəmirçin çox ağır. Zavallını məhv edər.
+Durna. İncə, sənin bu sözlərin Aydəmirçin çox ağır. Zavallını məhv edər.
 
 **İncə**. Könlüm ona nədən isə bir yaxınlıq hiss edir. Fəqət, Durna, mən atama bağlıyam. İstəmirəm bir şey olsun, qan düşsün, atam məndən incisin.
 
-Du rna. Deyirlər ki, atan səni Aslanbəyə verəcək.
+Durna. Deyirlər ki, atan səni Aslanbəyə verəcək.
 
 **İncə**. Mənə qalsa, onu görmək belə istəmirəm. Fəqət qızdan soruşan kim? Ata hər nə söyləyərsə, qız da onu dinləməli, öl deyərsə, ölməlidir.
 
-Du rna. İndi yazıq Aydəmirin halı görən nə olar?
+Durna. İndi yazıq Aydəmirin halı görən nə olar?
 
 **İncə**. Mənim ona heç bir zaman söz verdiyim olmamış. Mən bir qızam, öz başına öldürsələr, elə bir şey etmərəm. Təkbətək də bir kəlmə söz bir-biri ilə kəsmədik. Ancaq gah sən, gah o birisi ondan mənə, məndən ona söyləmiş, iki dəfə çox uzaqdan gözlərimiz birbirinə sataşmış. O da baxmış, mən də bir az baxmışam. Sonra uşaq yaylığımı oğurlayıb Aydəmirə vermişdir. Uşaq könlüm heç fərqinə varmadı. O hər kəsdən dəyərli, igid, gözəl, sevimli. Fəqət atam bilmirəm kimdən eşitmiş, istəyirdi bütün evi uçursun. Inanmayır. Doğru bir şey bilərsə, inan məni para-para doğrayar.
 
-Du rna. Yaxşı, əgər gəlmişsə, neyləsin?
+Durna. Yaxşı, əgər gəlmişsə, neyləsin?
 
 **İncə**. Evlərinə getmərəm. İki kəlmə sözüm var. Mən qorxuram, yaylığımı verməsə atam məni öldürər. Ona söyləyim. Tapşırdım. Söz vermişdi bu gecə üçün gələcək.
 
-Du rna. O səninçün, ölüm olsa, çəkinməz. Hər nə isə Allah belə istəmiş.
+Durna. O səninçün, ölüm olsa, çəkinməz. Hər nə isə Allah belə istəmiş.
 
 *Gedir. Bir azdan sonra Aydəmir yenə əlində tüfəng çıxır.*
 
@@ -402,27 +402,27 @@ azaddır.
 
 **Aydəmir**. Mən bir işə min bir adam qarışdırmaq istəmirəm, işdi düşdü, vuruşduq.
 
-Du rna. Ağa, durun, mən doğrusun söyləyim.
+Durna. Ağa, durun, mən doğrusun söyləyim.
 
 **Aydəmir**. Durna!
 
 **Valentinov**. Danışın, sizdən xahiş edirəm, buyurun!
 
-Du rna. Biz bu kənddə iki nəfər bacı-qardaş yaşayırıq. Yoxsul, gücsüz, əqrəbasız, kimsəsiz. Bu Aydəmir mənim təkcə qardaşımın yoldaşıdır. Aydəmir də bir kimsəsiz adamdır. Beş ay bundan əvvəlləri biz evimizdə ac qaldıq. İstəyirdi qardaşım ki, şəhərə gedib işləsin, bir az çörək qazansın...
+Durna. Biz bu kənddə iki nəfər bacı-qardaş yaşayırıq. Yoxsul, gücsüz, əqrəbasız, kimsəsiz. Bu Aydəmir mənim təkcə qardaşımın yoldaşıdır. Aydəmir də bir kimsəsiz adamdır. Beş ay bundan əvvəlləri biz evimizdə ac qaldıq. İstəyirdi qardaşım ki, şəhərə gedib işləsin, bir az çörək qazansın...
 
 **Valentinov**. Sonra, sonra?
 
-Du rna. Gedirkən can yoldaşı saydığı Aydəmirə dedi ki, evimizdə kişi yox, bu bacımı ümidində buraxır, gedirəm. Bacın kimi ona bax!
+Durna. Gedirkən can yoldaşı saydığı Aydəmirə dedi ki, evimizdə kişi yox, bu bacımı ümidində buraxır, gedirəm. Bacın kimi ona bax!
 
 **Valentinov**. Sonra?
 
-Du rna. Sonra bir gün Əsədbəy, o yırtıcı canavar, məni kənddə yalqız görüb istədi ki, qaçırsın. Çay başından gəlirkən saçlarımı əllərinə doladı. Kənd içindən sürüdü. Mən bağırdım. Heç bir kimsə qorxusundan yaxın dura bilmədi. Bircə yazıq
+Durna. Sonra bir gün Əsədbəy, o yırtıcı canavar, məni kənddə yalqız görüb istədi ki, qaçırsın. Çay başından gəlirkən saçlarımı əllərinə doladı. Kənd içindən sürüdü. Mən bağırdım. Heç bir kimsə qorxusundan yaxın dura bilmədi. Bircə yazıq
 
 **Aydəmir** bu səs-küyü eşidib, harayıma yüyürdü. Bir atışma başlandı. Əsədbəyə güllə dəydi, yaralandı, vəssalam. İşin əsli belədir.
 
 **Valentinov**. Sən əvvəldən Əsədbəyə qaçmaq üçün söz vermişdin, deyilmi?
 
-Du rna. Yox, yox! Qoy otuz cüz Quran mənim ciyərimi parça-parça doğrasın. And içirəm o görünməz Tanrıya ki, heç bir zaman mənim ona göz ucuyla baxdığım da olmamışdı. Qoyun gəlsin, gözlərinə söyləyim.
+Durna. Yox, yox! Qoy otuz cüz Quran mənim ciyərimi parça-parça doğrasın. And içirəm o görünməz Tanrıya ki, heç bir zaman mənim ona göz ucuyla baxdığım da olmamışdı. Qoyun gəlsin, gözlərinə söyləyim.
 
 **Valentinov**. Çox gözəl! (Aydəmirə) Hə, bu qızın dedikləri doğrumu?
 
@@ -468,7 +468,7 @@ Du rna. Yox, yox! Qoy otuz cüz Quran mənim ciyərimi parça-parça doğrasın.
 
 **İncə**. Aman Allah, o yazığı mən çağırdım. Mənim üçün qayıtdı.
 
-Du rna. Allah Aslanbə yin evini dağıtsın, qapısını bağlasın.
+Durna. Allah Aslanbə yin evini dağıtsın, qapısını bağlasın.
 
 **İncə**. Onun belə görkəmi ürəyimi didir. Fəqət atam... Ox, zavallı ürəyim!..
 
@@ -476,7 +476,7 @@ Du rna. Allah Aslanbə yin evini dağıtsın, qapısını bağlasın.
 
 **Aydəmir**. Durna, bacım, o zavallı uşağı – Xaspoladı unutma!
 
-Du rna. Allah işlərini avand salsın. Get... Allah... (Ağlayır.)
+Durna. Allah işlərini avand salsın. Get... Allah... (Ağlayır.)
 
 **Valentinov**. Haydı, marş!
 
@@ -523,9 +523,9 @@ Pərdə
 
 **Əsədbəy**. Hayıf, hayıf. D u r s u n dayı, qocaldın.
 
-**Xəlfə**. And içdi ki, 5 ildir güləşdiyi olmamış... Dedi daha Aslanbəyin xətirindən keçmərəm. Süleyma nı bu vaxtadək heç bir yıxan olma-
+**Xəlfə**. And içdi ki, 5 ildir güləşdiyi olmamış... Dedi daha Aslanbəyin xətirindən keçmərəm. Süleymanı bu vaxtadək heç bir yıxan olma-
 
-mışdı, elə verdi X o ruzunu qoltuğuna... (Padnosları götürüb Dursu na verir; uşaqlar, gənclər fındıqları, qənnadıları dartmağa başlayırlar.) Dinc durun, yazıq-yazıq orda uzanıbdır. Tazı kimi ləhləyir.
+mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna verir; uşaqlar, gənclər fındıqları, qənnadıları dartmağa başlayırlar.) Dinc durun, yazıq-yazıq orda uzanıbdır. Tazı kimi ləhləyir.
 
 **Əsədbəy**. Qoçdur, qoç...
 
@@ -582,7 +582,7 @@ mışdı, elə verdi X o ruzunu qoltuğuna... (Padnosları götürüb Dursu na v
 
 **Aslanbəy**. Bu nanəcib adamlara gəl də sonra yaxşılıq et. Mən istəsəm zorla tutub oynadaram, heç bir söz də deməz, deməz də.
 
-Mə lək. Keçin, keçin... arvad-uşaq bulaq üstə çıxır.
+Mələk. Keçin, keçin... arvad-uşaq bulaq üstə çıxır.
 
 **Əsədbəy**. Çox gözəl! (Ə s ə d b ə y)
 
@@ -603,7 +603,7 @@ Mə lək. Keçin, keçin... arvad-uşaq bulaq üstə çıxır.
 
 **Sevər**. Yaxşı, yaxşı meydan açın! Çalın! Gülbacı, başla!
 
-Mə lək. Nədən utanırsan? İndicə gəlinin özünü də oynadacağıq.
+Mələk. Nədən utanırsan? İndicə gəlinin özünü də oynadacağıq.
 
 **Sevər**. İncə, hazırlan! Gəl də... yerə soxum boynunu, bax mən də oynayıram, gəl!
 
@@ -720,7 +720,7 @@ Balam, ağrını alım!
 
 **İncə**. Sevər, bacıcan!
 
-**Sevər**. Yaxşı-yaxşı, bilirəm nə deyəcəksən. Bu saat görün ki, necə göndərərəm. Getsin dərədə kişilərə desin belə Dursu nlar ki, qızlar da meydanı görsünlər. Qızları da göndərərəm ki, çöldən sənin üçün tac qayırmaqdan ötrü çiçək dərsinlər. Əlbəttə, yaxşıdır. Mən bu günlərdə şeytanla bicliyə şərik olmaq istəyirəm, amma Dursun dayı da başqa qiyamətdir.
+**Sevər**. Yaxşı-yaxşı, bilirəm nə deyəcəksən. Bu saat görün ki, necə göndərərəm. Getsin dərədə kişilərə desin belə Dursunlar ki, qızlar da meydanı görsünlər. Qızları da göndərərəm ki, çöldən sənin üçün tac qayırmaqdan ötrü çiçək dərsinlər. Əlbəttə, yaxşıdır. Mən bu günlərdə şeytanla bicliyə şərik olmaq istəyirəm, amma Dursun dayı da başqa qiyamətdir.
 
 **İncə**. Sevər, sən anlayırsan ki, mən nə gündəyəm. Mənə belə gəlir ki, bu gecə cəhənnəmə gedirəm. Sən bilirsən ki, mən o yazığa söz verdim...
 
@@ -760,7 +760,7 @@ Balam, ağrını alım!
 
 *Durna girir.*
 
-Du rna. İncə! (Qucaqlaşıb öpüşürlər.) Gedirmisən? (Sükut) Ağlayırmısan?
+Durna. İncə! (Qucaqlaşıb öpüşürlər.) Gedirmisən? (Sükut) Ağlayırmısan?
 
 Eybi yoxdur. Dünyanın işləri belə gəlib, belə də gedəcəkdir.
 
@@ -770,7 +770,7 @@ Dursunla Daşdəmir əlində tüfəng hərəsi bir tərəfdən girirlər.
 
 **Dursun**. Səlim qızı, bildirçinlər səhər günəş doğarkən, axşam günəş batarkən oxuyurlar. Bizim X o ruz günortadan banlayır.
 
-Du rna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zarafatdan əl çəkmirsən.
+Durna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zarafatdan əl çəkmirsən.
 
 **Daşdəmir**. Ay ana, gəl evə, adamın yaxşı dostu olsun, bivəfa gedər qalmaz.
 
@@ -876,7 +876,7 @@ Hər kəs sükut içində durub dinləyir, səs davam edir.
 
 **Səlimqızı**. Ay balam, özünüzü xataya salmayın!
 
-Du rna. Allah kömək olar!
+Durna. Allah kömək olar!
 
 **Dursun**. Gedəcəksinizsə, gecikmək olmaz. Sonra vaxt keçər.
 
@@ -890,13 +890,13 @@ Du rna. Allah kömək olar!
 
 **Daşdəmir**. Gedək! (Əl-ələ verib səhnədən çıxırlar.)
 
-Du rna. Ay Allah, indi biz nə edəcəyik?
+Durna. Ay Allah, indi biz nə edəcəyik?
 
 **Səlimqızı**. Bunlar bizi öldürərlər.
 
 **Dursun**. Daha durmaq yeri deyil. Kişilər gəlir.
 
-Du rna. Ay Allah, biz hara gedək!
+Durna. Ay Allah, biz hara gedək!
 
 **Dursun**. Evə getməyin. Gəlin, mən sizi daldalaram. Yubanmayın. Durnanın əlindən tutub dartır. Səlim qızı Xaspoladı bağrına basıb onları təqib edir. Yengə və
 

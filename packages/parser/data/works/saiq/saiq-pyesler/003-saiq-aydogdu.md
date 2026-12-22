@@ -59,7 +59,7 @@ Sənin kimi güc verər göz yaşına.
 
 **Aydoğdu**. Baba, mənim dərdim xatun dərdidir.
 
-Uğur lu. Qızmı sevdin? Sazı acı-acı söylətməndən bir şey duymuşdum.
+Uğurlu. Qızmı sevdin? Sazı acı-acı söylətməndən bir şey duymuşdum.
 
 **Aydoğdu**. Yox, baba, qız, filan sevmədim. Kaş ki, dərdim o olaydı...
 

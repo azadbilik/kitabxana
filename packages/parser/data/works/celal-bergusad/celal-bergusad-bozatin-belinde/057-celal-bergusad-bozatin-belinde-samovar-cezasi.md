@@ -133,7 +133,7 @@ Körpəyə elə bil dünyanı bağışlamışdılar.
 
 Dovşan balası uzun qulaqlarını belinə yatırdıb Arazın qucağında gözlərini bərəldirdi. Gözəl nəvəsinin dovşanı qucaqlayıb öz dilində şirin-şirin nə isə danışdığını görəndə ayağa qalxdı, onun gözündən öpdü.
 
-– Alo, ay Alo, sən allah, bura bax, qurban olum ba lama, hə... bu dovşanı baban sənə tutub? A kişi, yadındadır, Nəbi körpə olanda ona kəklik! yumurtası tap-tapmışdın.
+– Alo, ay Alo, sən allah, bura bax, qurban olum balama, hə... bu dovşanı baban sənə tutub? A kişi, yadındadır, Nəbi körpə olanda ona kəklik! yumurtası tap-tapmışdın.
 
 – Niyə yadımda deyil, ay Gözəl! Onda cavan idim. Gündə beş pəncə dərz biçirdim. Heyif cavanlıq! Tezdən bəri vur-tut iki pəncə dərz biçmişəm. Tər məni aparır, başım da gicəllənir.
 

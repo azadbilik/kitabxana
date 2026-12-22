@@ -291,9 +291,9 @@ Qarnənənin çaxmağında qovunda,
 Heydərbaba, özün qatar sözlərə,
 İşqi kimi xumar verər gözlərə.
 
-Aşıq deyər bir nazlı yar var ımış,
-Eşqindən odlanıp yanar var ımış,
-Bir sazlı-sözlü Şəhriyar var ımış,
+Aşıq deyər bir nazlı yar varımış,
+Eşqindən odlanıp yanar varımış,
+Bir sazlı-sözlü Şəhriyar varımış,
 Odlar sönüp onun odu sönməiyp,
 Fələk çönüp onun çərxi çönməyip.
 

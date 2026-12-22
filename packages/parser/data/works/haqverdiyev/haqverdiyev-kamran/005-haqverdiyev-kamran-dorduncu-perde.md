@@ -141,7 +141,7 @@ status: DRAFT
 
 **Bibixatun**. Nə deyəcəksən? Bilirəm nə deyəcəksən. Deyəcəksən getdim qızın kəbinini kəsdirdim qotur Kamrana, götürüb apardı. Bundan sonra mən camaat içinə çıxa biləcəyəm? Bundan sonra mən Hacı Rzanın, Hacı Xudadadın bihəya arvadlarının üzlərinə baxa biləcəyəm? Bundan sonra...
 
-**Hacı Kamyab**. Ay canım, bircə dil qəfəsə sal, bircə aram ol, gör nə deyirəm. Kamra na qız verən kİmdir? Qız yiyəsi məgər dəlidir?
+**Hacı Kamyab**. Ay canım, bircə dil qəfəsə sal, bircə aram ol, gör nə deyirəm. Kamrana qız verən kİmdir? Qız yiyəsi məgər dəlidir?
 
 **Bibixatun**. Sən çox da vermə. Bu biabırçılıqdan sonra Xudayar xanın oğlu sənin qızına yiyəmi duracaq?! Bir kor pişik kimi qalacaq ocağının qırağında. Axırda qotur Kamranı çağırıb, yalvarıb verəcəksən.
 
@@ -224,7 +224,7 @@ Ay qız, sənin toyun mübarək olsun. (İki dəfə)
 
 *Gedirlər. Gövhərtac gözünü qapıya dikib. Qapı açılır.*
 
-Göv hər tac (hövlnak). Kamran!
+Gövhərtac (hövlnak). Kamran!
 
 Müc təh i d (daxil olur. Gövhərtac qalxıb, üzünü örtmüş, ona təzim edir). Ay qız, sən bu evə xoş gəlibsən. Bu ev sənə peşkəş.
 

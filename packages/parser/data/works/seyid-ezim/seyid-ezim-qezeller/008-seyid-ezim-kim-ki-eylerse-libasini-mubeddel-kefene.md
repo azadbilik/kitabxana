@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Kim ki, eylərsə libasini mübəddəl kəfənə,
-Deyirəm: "Çəng vurub daməni-"Hübb ül-Vətən"ə.
+Deyirəm: "Çəng vurub daməni-"Hübbül-Vətən"ə.
 
 Vətənə, ey Vətən övladi, himayət günüdür,
 Toplaşun düşməni dəf etməyə hər əncümənə.

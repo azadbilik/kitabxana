@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Sən piri-cəhandidəsən, ey Seyyidi-sərkar,
-Məndən çək əlin, eylə gilən pir ilə rəftar!
+Məndən çək əlin, eyləgilən pir ilə rəftar!
 Olmaz sənə qismət dəxi bu dövləti-didar,
 Bundan sora hicrimdə ciyərqan olacaqsan!
 

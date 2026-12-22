@@ -17,7 +17,7 @@ Ey axund, ey pişivayi-əhli-im an, bir utan!
 Hansı dinin ohlisən sən, yolmudur göstərdiyin?
 Ümmoti mohv eyləyəndo varmı iman, bir utan?
 
-Hansı “Q uran”dır sənə öyrətdi şeytan sirrini?
+Hansı “Quran”dır sənə öyrətdi şeytan sirrini?
 İşlərinçin qaldı şeytanlar da heyran, bir utan?!
 
 Zati-napakında, yahu, hissi-rəhm an yoxmudur?
@@ -38,7 +38,7 @@ Ey həqiqət qatilə, ey canlı peykan, bir utan!
 Toqi-lənətdən nişanm var, çalış - əz, parçala,
 Başqa bir şöhrət qazanmaqçın yox imkan, bir utan!
 
-Milləti sərm əst edən sözlər - o pək müdhiş şərab, -
+Milləti sərməst edən sözlər - o pək müdhiş şərab, -
 Həp sənindir, dəhşətindən xamə lərzan, bir utan!
 
 Qara günlər əl götürməz yaxamdan,

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Yuxuda kəndimizdəyəm,
 O dağ-daşdan utanıram.
-Şə! basmış o vira nədən,
+Şə! basmış o viranədən,
 Yal-yamacdan utanıram.
 
 Sular həsrətlə çağlayır,

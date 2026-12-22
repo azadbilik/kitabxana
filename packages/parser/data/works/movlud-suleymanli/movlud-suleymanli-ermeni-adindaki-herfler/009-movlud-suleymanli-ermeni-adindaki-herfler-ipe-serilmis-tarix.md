@@ -208,7 +208,7 @@ Kim nə deyir-desin, Aped bildiyi kimi erməni dərsi deməsə rahatlaşmaz... h
 
 -Bax bu, Moisey Xorenskinin “Ermənistan tarixi” əsərinnəndi, iki min il qabaq yazıb.
 
--Neçə il? - Arıq adam at arabası yla dəri
+-Neçə il? - Arıq adam at arabasıyla dəri
 
 gətirmişdi. Bir ayağını müharibədə itirmiş medallı Göyüş də yanında, Apedlə təzəcə salamlaşmışdı lar. Arıq, doğrudan da təəccübləndi, boğazını uzadıb bir də soruşmaq istəyirdi ki, medallı kişi qoltuq ağacının ucuyla onun ayağına vurdu, qulağına sarı əyilib yavaşcadan dedi:
 
@@ -280,7 +280,7 @@ söykəndi.
 
 -Hamısını mənə yazdırıb, bütün gecəni
 
-yazmı şam...-Arvad, doğrudan da, yuxuluydu, yuxulu olduğuna görə də lap cavan göründü.
+yazmışam...-Arvad, doğrudan da, yuxuluydu, yuxulu olduğuna görə də lap cavan göründü.
 
 -Qızındı ?- Medallı kişi arvada xoş gəlməkçin bilmədi daha nə desin, açıq qollarına, açıq sinəsinə gülümsəyə-gülümsəyə bir də baxıb, - allah saxlasın, - dedi.
 
@@ -338,7 +338,7 @@ Medallını n gülümsədiyinin səbəbini Arıq yalnız bu sözdən sonra anlad
 
 -Kitab yazmaqla tanıtmaq olar, kişi? Sən də gəzən adamsan, qan tökmüsən, can vermisən yolunda, indi məni başa sal, nə dəniz? Deyir kitab yazıb, o dənizdən bu dənizə, ə, Qafqazda dəniz var? Erməninin baxanda elə bilirsən illərlə su
 
-görmüyüb. Kitab yazmaqladı, kitab yazmaqla da saxlamaq olar? Qılıncdı kitab? Tüfəngdi? Gördün, İ mirxanlını n qoyunlarını necə yedilər? Başı kitab yazmağa qarışmışdı, nəyi vardı, yox elədilər...
+görmüyüb. Kitab yazmaqladı, kitab yazmaqla da saxlamaq olar? Qılıncdı kitab? Tüfəngdi? Gördün, İmirxanlının qoyunlarını necə yedilər? Başı kitab yazmağa qarışmışdı, nəyi vardı, yox elədilər...
 
 Mən Apedin tarix vərəqlərini asdığı ağaca
 söykənmişəm, bu on beş- iyirmi ildə mən də

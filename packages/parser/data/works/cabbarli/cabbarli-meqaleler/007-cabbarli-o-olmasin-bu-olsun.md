@@ -11,7 +11,7 @@ order: 7
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/wi1DtOWT'
 status: DRAFT
 ---
-Srağagün, mayın 10-da Azərbaycan Dövlət Teatrında Dövlət teatr heyəti tərəfindən Üzeyirbəy Hac ıbəylinin “O olmasın, bu olsun” adlı operettası mövqeyi tamaşaya qoyuldu.
+Srağagün, mayın 10-da Azərbaycan Dövlət Teatrında Dövlət teatr heyəti tərəfindən Üzeyirbəy Hacıbəylinin “O olmasın, bu olsun” adlı operettası mövqeyi tamaşaya qoyuldu.
 Bu pyesin həftə səkkiz, mən doqquz oynanmasına baxmayaraq, istər rejissorluq və səhnə tərtibatı cəhətincə, istər aktyorların oyunu cəhətincə yenə bir çox nöqsanlar buraxılmışdır ki, məəttəəssüf şərait qeyri-müsaid olduğundan kiçik xətalardan sərf nəzərlə yalnız mühüm nöqtələrini qeydlə kifayət edəcəyik. Səhnə tərtibatına nə qədər laqeyd qalırsaq, yenə ikinci pərdə üzərində bir qədər durmaq istərdik.
 Bu səhnənin görünüşü hər kəsi maraqlandırır. Əcəba, məclis harada vaqe olur: Ərəbistanın qumsal çöllərindəmi? Ya Sibirin bir şəhərindəmi? Uzaq cənubdamı? Uzaq şimaldamı? Səhnənin sağ tərəf cənubu andırır: ərəb stilində otaq, kiçik, yastı evciklər; bunu görüncə səhnənin cənubu təsvir etdiyi düşünülür. Tamaşaçılarla üzbəüz kərpicdən tikilmiş bir-iki mərtəbə rus izbası ki, bu da şimalı andırır. Bu iki bir-birindən uzaq tərəflərin hansını qəbul etməli? Hələ Rüstəmbəyin evi heç birinə oxşamır, bəlkə xüsusi evdən daha əvvəl, klub, ya bu kimi bir şeyə oxşayırdı.
 Hər halda rejissor əfəndi nədənsə bunları düşünməmiş, halbuki, bizcə, əhvalatın cərəyan etdiyi məhəlli layiqi ilə təsəvvür edə bilmək çox əhəmiyyətlidir.

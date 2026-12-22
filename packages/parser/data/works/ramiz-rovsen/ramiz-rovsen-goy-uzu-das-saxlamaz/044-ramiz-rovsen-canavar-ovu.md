@@ -409,7 +409,7 @@ Yox, bu qurdun qarnındakı
 o quzu udacaq səni...
 
 Gecə yarısı Əjdər kişi diksinib oyandı.
-Yuxuda nə görmüşdüsə qarnına sancı dolmuşdu. Ayaq-yolu həyətin o başında, arxın qırağında ydı. Gündə azı üç dəfə getdiyi o yolu qaranlıqda yuxulu-yuxulu addımladı. Aftafa boş idi. Götürdü. Elə əyilib arxın suyundan doldur-maq istəyirdi ki, yerində quruyub qaldı.
+Yuxuda nə görmüşdüsə qarnına sancı dolmuşdu. Ayaq-yolu həyətin o başında, arxın qırağındaydı. Gündə azı üç dəfə getdiyi o yolu qaranlıqda yuxulu-yuxulu addımladı. Aftafa boş idi. Götürdü. Elə əyilib arxın suyundan doldur-maq istəyirdi ki, yerində quruyub qaldı.
 Arxın o tərəfindəki yastı çəpərin arxasından ona qaranlıqda işim-işım işıldayan bir cüt göz zillənmişdi.
 Əjdər kişi aftafadakı suyun axıb şalvarının balağından damcıladığını hiss elədi. Amma aftafanı deyəsən axı hələ doldurmamışdı.
 Tfu!..

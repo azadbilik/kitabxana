@@ -1061,7 +1061,7 @@ Bayandur İxtiyarın səsi. Qarşı yatan qara dağlar qarıyıbdı, köşək ve
 
 #### İyirmi birinci şəkil
 
-*(Mahmud, Danışan, Qırmızıtuman kişi, Ayağıyalın kişi, Bığlı kişi, Muxtar Bədheybət, Heybə qadın, Mələk Pırpızaq, Palan Ömər, Axsaq qarı, Qul Məhə mm əd, Sarışın oğlan və başqaları.)*
+*(Mahmud, Danışan, Qırmızıtuman kişi, Ayağıyalın kişi, Bığlı kişi, Muxtar Bədheybət, Heybə qadın, Mələk Pırpızaq, Palan Ömər, Axsaq qarı, Qul Məhəmməd, Sarışın oğlan və başqaları.)*
 
 *(Çöl. Günorta.)*
 

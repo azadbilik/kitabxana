@@ -19,7 +19,7 @@ yeddi şəkilli komediya
 
 *SüleymanSalehbəy – sabiq Türkiyə mütəsərrifi*
 *Bəhicə – rəssam*
-*İb adulla – azərbaycanlı tələbə*
+*İbadulla – azərbaycanlı tələbə*
 *Bağır – azərbaycanlı tələbə*
 *Xəndanəfəndi – türkiyəli bir şair*
 *Nauməfəndi – tacir*

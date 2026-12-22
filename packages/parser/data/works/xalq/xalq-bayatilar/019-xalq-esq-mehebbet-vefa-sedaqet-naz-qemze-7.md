@@ -383,7 +383,7 @@ Yanağın gül qönçəsi,
 Sinən cənnət bağıdır.
 
 Aşiq yar aşığıdır,
-Xalın yara şığıdır.
+Xalın yaraşığıdır.
 Qurban olum o zülfə,
 Boyun yaraşığıdır.
 

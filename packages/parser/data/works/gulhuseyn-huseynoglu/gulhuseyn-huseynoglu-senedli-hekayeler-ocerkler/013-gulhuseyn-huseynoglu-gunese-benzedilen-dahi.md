@@ -47,7 +47,7 @@ Süleyman qohum-əqrəbasına, dost-doğmasına, tanış-bilişinə deyərdi: «
 
 Məsləhət gördüyünü Süleyman özü birinci eləyirdi. Məhəmmədin oxumaq yaşı çatanda əlindən tutub mollaxanaya apardı. Məhəmməd yaxşı oxudu. Adı mollanın dilindən düşmədi. Süleyman fərəhləndi. Gözləri güldü.
 
-Gün gəldi. Məhəmməd mollaxananı «Əhsən!», «Afərin!» eşidə-eşidə bitirdi. Bu dəfə atası onu Kərbəlanın yaxınlığındakı böyük şəhərə — Bağdada apardı. Məhəmməd Bağdad mədrə səsində təhsilini bir az da həvəslə davam etdirdi. İllər keçdikcə o, elmin daha dərinliklərinə baş vurdu. Mədrəsəni də uğurla bitirdi.
+Gün gəldi. Məhəmməd mollaxananı «Əhsən!», «Afərin!» eşidə-eşidə bitirdi. Bu dəfə atası onu Kərbəlanın yaxınlığındakı böyük şəhərə — Bağdada apardı. Məhəmməd Bağdad mədrəsəsində təhsilini bir az da həvəslə davam etdirdi. İllər keçdikcə o, elmin daha dərinliklərinə baş vurdu. Mədrəsəni də uğurla bitirdi.
 
 Ancaq onun oxumağı, mütaliəsi bitmədi. Hey oxudu, oxudu... Başa düşmüşdü ki, insan ömrü boyu oxumalı, öyrənməli, heç vaxt mütaliəsini dayandırmamalıdır. O da dayandırmadı. Dövrünün elmlərini mənimsədi, zəmanəsinin ən bilikli adamlarından oldu.
 

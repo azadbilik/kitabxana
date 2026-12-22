@@ -871,7 +871,7 @@ Həqiqət əhliyəm, əhli-riyalər peyrəvi olmam,
 
 "Girib məscidlərə gər müqtədalər peyrəvi olmam,
 
-Budur vəchi ki, hər giz görmədim üz müqəddalərdən".
+Budur vəchi ki, hərgiz görmədim üz müqəddalərdən".
 
 Minasoltan yalnız analara məxsus ahəstə addımlarla otağa girdi, mis sinidəki zağlı çaydan və fıncanı oğlunun qarşısına qoydu və sözlü-sözlü durub baxdı, o bu gün mütləq Seyid Əzimlə danışmaq, ürəyindəki arzularını həyata keçirmək üçün razılığını almaq fıkrində idi. Sonra da Dağıstana, Yaqsay qazısı olan atası Molla Hüseynə xəbər yollamalı; onu da dəvət edib xeyir işi tamamlamalı idi.
 

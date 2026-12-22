@@ -61,7 +61,7 @@ Fatma atasına da bu cavabı verib, geri qaytardı.
 
 Kəbin kəsilib, toy oldu... Fatmanı bir uçuq daxmaya gəlin gətirdilər. Heyhat, kişinin burada bir ayrı arvadı da var imiş! Elə ilk gecədən evdə dava-şava başlandı. Yengələr hərdən bir sevinə-sevinə zifaf otağına yüyürür, bir də üzlərini turşudub, geri qayıdırdılar: “Biz elə bildik görəsən nə olub, demə hələ dava eləyirlər” deyirdilər.
 
-Xülasə, “duvaq qapma” gününədək gəlinin üç dişini saldılar.
+Xülasə, “duvaqqapma” gününədək gəlinin üç dişini saldılar.
 
 Ay ötdü, il dolandı, Fatmanın cəmi qızılları çəkilib sahiblərinə getdi. Ona qalan bircə günü, bir də boş damlar oldu. Kişi bazara gedəndə günülərin əlinə fürsət düşürdü: bir-birinin cıbırığını çəkirdilər. Kişi axşam evə qayıdanda arvadları üzləri cırılmış, başları yolunmuş görürdü. Bir gün “fələk Fatmaya kəm baxdı”, biçarə azarladı. Altı ay davam edən xəstəlik Fatmanın üzünü soldurdu. Bütün gənclik təravətini qaib etdirdi. O gündən etibarən gününün dili uzandı: “Bicins idi, tez xarab oldu” deyə hər an, hər dəqiqə ərinə qandırdı:
 

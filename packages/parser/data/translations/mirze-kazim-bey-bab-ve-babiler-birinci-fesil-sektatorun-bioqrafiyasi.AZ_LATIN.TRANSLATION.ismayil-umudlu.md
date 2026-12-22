@@ -93,7 +93,7 @@ Babın burada olmamağının nə qədər davam etdiyini bilmirik, lakin o, 1260/
 
 Babın Şirazda başına gələnlər barədə əlimizdə iki qaynaq vardır. Biri İranın ən yeni tarixinin müəllifinə aiddir. Bunlar şahidlərin ümumi şəkildə söylədiklərinə tamamilə zidd olsa da, sağlam düşüncəyə sığmasa da, ondan yan keçməyə haqqımız yoxdur. Üstəlik, belə görünur ki, onlar saray dedi-qodularına və ruhanilərin sözlərinə əsaslanır.
 
-Tarixinin sözlərinə görə, Nizamüddövlənin sərəncamına əsasən Bab Şiraza gətiriləndə (2 dekabr 1844-cü ildə), atasından miras qalmış şəxsi evində yerləşdirilmiş dir. Vali sektatoru ifşa etməkdən ötrü, ruhanilərlə ilkin razılaşmaya əsasən, Babın müridi cildinə girmiş və məxfi görüşdə onu öz sədaqətinə inandıra bilmişdi. Deyəsən, Bab, Hüseyn xanın hiyləgərliyini səmimiyyət kimi qəbul etmiş, öz vəzərini daha cəsarətlə davam etdirmişdi.
+Tarixinin sözlərinə görə, Nizamüddövlənin sərəncamına əsasən Bab Şiraza gətiriləndə (2 dekabr 1844-cü ildə), atasından miras qalmış şəxsi evində yerləşdirilmişdir. Vali sektatoru ifşa etməkdən ötrü, ruhanilərlə ilkin razılaşmaya əsasən, Babın müridi cildinə girmiş və məxfi görüşdə onu öz sədaqətinə inandıra bilmişdi. Deyəsən, Bab, Hüseyn xanın hiyləgərliyini səmimiyyət kimi qəbul etmiş, öz vəzərini daha cəsarətlə davam etdirmişdi.
 
 Vali ona çıxaraq öz xeyirxah təlimini uğurla yaya bilmək üçün ona Şiraz üləmasını inandırmağı təklif etmişdir.
 

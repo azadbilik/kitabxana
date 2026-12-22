@@ -23,11 +23,11 @@ Bənim sevdiyim qız dünya gözəli,
 Ona bu dünyada eş yaranmamış!
 
 Deyirlər, könliinü fələk pozalı
-Sürm əli telləri heç daranmamış!
+Sürməli telləri heç daranmamış!
 Ah, ey solğun yüzlü, dalğın Istanbul!
 Mavi gözləri, ipək bayğın İstanbul!
 
-Q ırıq dala qonm uş dün yavru bir quş,
+Qırıq dala qonmuş dün yavru bir quş,
 “0 ” ndan xəbər verdi, gözüm yaşardı.
 Gəl, zavallı könlüm, sorma nə olmuş?
 Sorma ki, sevdiyin kimlərə vardı?!
@@ -52,7 +52,7 @@ Mavi gözləri, ipək bayğın İstanbul!
 Bu qəlbimdən qopan yanıq bir fəryad,
 Çəkdiyim dərdlərin tərcümanımı?
 
-Yoxm udur kim sodən könlüm ə imdad,
+Yoxmudur kim sodən könlüm ə imdad,
 Bu bəxtsiz sevdamın son zamanımı?
 Ah, ey solğun yüzlü, dalğım İstanbul!
 Mavi gözləri, ipək bayğın İstanbul!

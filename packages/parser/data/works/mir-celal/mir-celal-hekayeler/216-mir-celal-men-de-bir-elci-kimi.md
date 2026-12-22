@@ -84,7 +84,7 @@ Mən bir dəqiqə susdum. Müəllim yoldaşım da başını tovladı.
 
 – Yaxşı misal deyil! Kiflənmiş fikirdir!
 
-– T əcrü bəli kişilərin misalıdır.
+– Təcrübəli kişilərin misalıdır.
 
 – İndiki həyatımız üçün zərərli misaldır, yoldaş Qələndər!
 

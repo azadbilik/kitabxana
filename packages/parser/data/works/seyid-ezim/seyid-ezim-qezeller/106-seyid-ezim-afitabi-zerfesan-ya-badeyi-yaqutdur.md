@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8437&pno=139'
 status: DRAFT
 ---
 Afitabi-zərfəşan, ya badeyi-yaqutdur,
-Ruhi-ruhullahi-əzəm, ruh üçün ya qutdur.
+Ruhi-ruhullahi-əzəm, ruh üçün yaqutdur.
 
 Ləbmidir, ey Xızri-xət, ya çeşmeyi-abi-həyat,
 Xaldır dövri-rüxündə, ya xəti-yaqutdur.

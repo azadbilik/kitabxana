@@ -120,27 +120,27 @@ Rəşidi xəlvət gətirt yanına, onunla bir növ mehriban söhbət elə, qaşg
 
 **Başhərəm**. Sən mənim üzümə niyə belə məzlum baxırsan? Guya ürəyində dərmansız bir dərdin var?
 
-Rə şid. Sizin tək xanımın, Pərviz xan tək ağanın qulluğunda yaşayanın nə dərdi ola bilər?
+Rəşid. Sizin tək xanımın, Pərviz xan tək ağanın qulluğunda yaşayanın nə dərdi ola bilər?
 
 **Başhərəm**. Rəngin gün-gündən saralır. Yoxsa bir adama bəndsən? Hər kəsdirsə, deginən bu saat əmr edim versinlər sənə. (Rəşid dərin bir ah çəkir.) Niyə belə ah çəkdin?
 
-Rə şid. Bağışlayın, xanım, qulluğunuzda biədəblik elədim.
+Rəşid. Bağışlayın, xanım, qulluğunuzda biədəblik elədim.
 
 **Başhərəm**. Səndən bir söz soruşacağam, doğru cavab ver.
 
-Rə şid. Yalan cavab verməyə həddim yoxdur, xanım.
+Rəşid. Yalan cavab verməyə həddim yoxdur, xanım.
 
 **Başhərəm**. De görüm, mən sənin xoşuna gəlirəmmi?
 
-Rə şid. Xanım, bu nə sualdır edirsiniz?
+Rəşid. Xanım, bu nə sualdır edirsiniz?
 
 **Başhərəm**. Sualıma cavab ver, ya deginən bəli, ya deginən xeyr.
 
-Rə şid. Xanım, mən nəkarayam, nə cürət eləyib belə şeyləri xəyalımdan da keçirə bilərəm?
+Rəşid. Xanım, mən nəkarayam, nə cürət eləyib belə şeyləri xəyalımdan da keçirə bilərəm?
 
 **Başhərəm**. Mən soruşduğumu bilirəm. Sənin də danışdıqlarını eşitmişəm.
 
-Rə şid. Atam sənə Qurban, xanım, məni Pərviz xanın qəzəbinə toxuma. Yoxsa bədənimin hər tikəsi bir kolda qalar. Hər nə deyiblərsə, ədavətlə deyiblər. Axı mən nə cürət edib sizin sözünüzü danışa bilərəm?
+Rəşid. Atam sənə Qurban, xanım, məni Pərviz xanın qəzəbinə toxuma. Yoxsa bədənimin hər tikəsi bir kolda qalar. Hər nə deyiblərsə, ədavətlə deyiblər. Axı mən nə cürət edib sizin sözünüzü danışa bilərəm?
 
 **Başhərəm**. Dörd gün bundan qabaq mətbəxdə aşpazla nə danışırdın? Ha, rəngin qaçdımı? Görürsən, hamısını bilirəm. Di sualıma cavab ver!
 
@@ -148,51 +148,51 @@ Rə şid. Atam sənə Qurban, xanım, məni Pərviz xanın qəzəbinə toxuma. Y
 
 **Başhərəm**. Dur ayağa. (Rəşid qalxır.) Eybi yoxdur, göyçək xanımların haqqında hamı danışar. Nə olar? Məgər nökər ürəyi ilə sair ürəklərdə təfavüt var? Hamının ürəyində məhəbbət ola bilər. Pərviz xan, məsələn, xandır, neçə min rəiyyətin canının, malının sahibidir. Bununla belə, məhəbbət nə olduğunu anlamır. Budur, hərəmxanasında on iki arvadı var. Onların hansına o, məhəbbət bağlayıb? Hər birindən doyandan sonra, gedib bir təzəsini gətirir. Buna məhəbbət deməzlər, bu, heyvanlıqdır. Budur, İmdi də kənddən bir təzəsini gətirib. Görək onunla neçə müddət dolanacaq. Amma biz arvadlar heyvanlıq axtarmırıq. Biz həqiqi məhəbbət axtarırıq. Sən mənim evimdə nökərsən. Sənin də dilindən məhəbbət sözü eşidəndə ürəyimiz oynayır. De görüm, aşpaza dediyin sözlər ürəkdən idi, ya yox?
 
-Rə şid. Ayağının altında Qurban kəsilim, xanım, mənə izin ver bu gün buradan çıxıb, başımı götürüb bir az uzaq yerə gedim.
+Rəşid. Ayağının altında Qurban kəsilim, xanım, mənə izin ver bu gün buradan çıxıb, başımı götürüb bir az uzaq yerə gedim.
 
 **Başhərəm**. Əgər doğrusunu söyləməsən, səni Pərviz xanın əlinə verəcəyəm. O da bilirsən ki, ətini kabab eləyəcək.
 
-Rə şid. Ay xanım, sənə atam, anam Qurban! Axı mən evi yıxılmış nə dedim?
+Rəşid. Ay xanım, sənə atam, anam Qurban! Axı mən evi yıxılmış nə dedim?
 
 **Başhərəm**. Boynuna al, görüm mən sənin xoşuna gəlirəm, ya yox?
 
-Rə şid. Bu nə qələt idi mən elədim? Nə daş idi başıma saldım?
+Rəşid. Bu nə qələt idi mən elədim? Nə daş idi başıma saldım?
 
 **Başhərəm**. Axır sualımdır, cavab ver!
 
-Rə şid. Doğrusu, xanım, bir qələt eləyib demişəm, qəzəbin tutmasın.
+Rəşid. Doğrusu, xanım, bir qələt eləyib demişəm, qəzəbin tutmasın.
 
 **Başhərəm**. Ürəkdən deyibsən, ya lağ ilə?
 
-Rə şid. Mənim nə həddim var sənə lağ eləyim. Ürəkdən demişəm.
+Rəşid. Mənim nə həddim var sənə lağ eləyim. Ürəkdən demişəm.
 
 **Başhərəm**. Deməli, mən göyçək xanımammı?
 
-Rə şid. Məgər buna bir söz olar? Göyçək olmasaydın, Pərviz xan səni baş hərəm elərdimi?
+Rəşid. Məgər buna bir söz olar? Göyçək olmasaydın, Pərviz xan səni baş hərəm elərdimi?
 
 **Başhərəm**. Onu demirəm. Sənin gözündə necə?
 
-Rə şid. Vaxt ki mənim ağamsan, əlbəttə gözəlsən.
+Rəşid. Vaxt ki mənim ağamsan, əlbəttə gözəlsən.
 
 **Başhərəm**. Açıq danış, yoxsa bu saat dərini soyduraram.
 
-Rə şid. Daha nə gizlətmək, gözəlsən!
+Rəşid. Daha nə gizlətmək, gözəlsən!
 
 **Başhərəm**. Di al mənim əlimdən öp.
 
-Rə şid. Qələt elərəm, xanım.
+Rəşid. Qələt elərəm, xanım.
 
 **Başhərəm**. Öp deyirəm sənə! (Rəşid onun əlindən öpür.) Necədir, dadlıdırmı?
 
-Rə şid. Daha nə söz ola bilər?!
+Rəşid. Daha nə söz ola bilər?!
 
 **Başhərəm**. Əgər mənim xahişimi əmələ gətirsən, mən də sənin hər xahişini əmələ gətirərəm. Bu gün əlimdən öpdün, sonra da anla nə deyirəm…
 
-Rə şid. Əmr elə, xanım, özümü suya qərq eləyim, bədənimi odlara atım, yandırım. Gözünün qabağında xəncəri ürəyimə çaxıb, qanımı sənin ayağının altına töküm.
+Rəşid. Əmr elə, xanım, özümü suya qərq eləyim, bədənimi odlara atım, yandırım. Gözünün qabağında xəncəri ürəyimə çaxıb, qanımı sənin ayağının altına töküm.
 
 **Başhərəm**. Xeyr, mənim xahişim bunların heç birisi deyil. Xan kənddən təzə bir kəniz gətirib. Mən baxıram, o, cavan, məndən gözəl. Qorxuram bir azdan sonra xan onu bizim başımıza mİndirə. Əgər sənin ürəyində mənə məhəbbət varsa, gərək o qızın başını batırasan.
 
-Rə şid. Xanım, mənim öz canıma qüvvətim çatar. Onu da, necə ki, ərz elədim, sənin yolunda qoymağa hazıram. Ancaq mənə sən nahaq qan tökdürmə.
+Rəşid. Xanım, mənim öz canıma qüvvətim çatar. Onu da, necə ki, ərz elədim, sənin yolunda qoymağa hazıram. Ancaq mənə sən nahaq qan tökdürmə.
 
 **Başhərəm**. Bəs onda sənin məhəbbətin yalanmış.
 
@@ -200,7 +200,7 @@ Rə şid. Xanım, mənim öz canıma qüvvətim çatar. Onu da, necə ki, ərz e
 
 **Başhərəm**. Mən sabah o qızı xacələrin birisi ilə çay kənarına paltar yumağa göndərəcəyəm. Bir kolun dalından onu güllə ilə vurub öldürərsən. Əgər xacə eşidib, səni görüb-tanısa, eyb eləməz, onu da vurub öldürərsən. Qəbul eləyirsən?
 
-Rə şid. Qəbul elərəm, xanım, ancaq…
+Rəşid. Qəbul elərəm, xanım, ancaq…
 
 **Başhərəm**. Bu saat hər şeyi qəbul elərsən. (Barmağı ilə üzünü göstərir.) Di buradan da bir öpüş ala bilərsən.
 

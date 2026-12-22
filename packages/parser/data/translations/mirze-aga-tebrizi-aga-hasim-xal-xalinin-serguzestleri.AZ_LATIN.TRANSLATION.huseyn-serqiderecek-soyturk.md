@@ -225,7 +225,7 @@ Hakim xan: Bəllidir bizim hakimiyyətimiz dövründə sizə heç kim əyri baxa
 
 Pirqulu: Sizə qurban olum. Bizim evdə bir kəniziniz var. Ağa Haşım adında köpək oğlunun biri tapılıb, deyir ki, mən ona aşiq olmuşam. Zorla da olmuş olsa, gərək qızınızı mənə verəsiniz. Məni biabır eləyib. Əl çəkənə də oxşamır. Xan həzrətləri, siz bilirsiniz ki, bu mahalda beş-on kişinin də biri mənəm. Əlinizdən nə gəlir eləyin.
 
-Hakim xan: Bildim. Siz sakit olun. İndi məmur gön dərəm onu bura gətirərlər. Ayaq dırmaqlarını çəkərəm, huşu başınə gələr. Fərraş, get Haşımı bura gətir. (Fərraşlar tökülür şəhərə, Haşımı tapıb sürüyə-sürüyə aparırlar xanın yanına).
+Hakim xan: Bildim. Siz sakit olun. İndi məmur göndərəm onu bura gətirərlər. Ayaq dırmaqlarını çəkərəm, huşu başınə gələr. Fərraş, get Haşımı bura gətir. (Fərraşlar tökülür şəhərə, Haşımı tapıb sürüyə-sürüyə aparırlar xanın yanına).
 
 Hakim xan: Haşım, ey oğlan!
 

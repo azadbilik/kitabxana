@@ -29,11 +29,11 @@ Qafqazda şəhər meydanında böyük izdiham. Arvad, uşaq, kişilər bir-birin
 
 **Əkbər**. İgid gərək özünü belə-belə yerlərdə göstərsin. (Onlardan ayrılıb, bir neçə qədəmdə Rəsula rast gəlir.)
 
-Rə sul. Sən haraya gedirsən?
+Rəsul. Sən haraya gedirsən?
 
 **Əkbər**. Görmürsən haraya gedirəm? Daha soruşmağın nə lüzumu?
 
-Rə sul. Görürəm haraya gedirsən, dörd il gedib dünyanı səyahət edib qayıdandan sonra, yenə ağlın başına gəlməyib. Vurdun başını yardın. Bir beş girvənkə də qanın axdı, görək nə qazanacaqsan dünya üçün və ya axirət üçün…
+Rəsul. Görürəm haraya gedirsən, dörd il gedib dünyanı səyahət edib qayıdandan sonra, yenə ağlın başına gəlməyib. Vurdun başını yardın. Bir beş girvənkə də qanın axdı, görək nə qazanacaqsan dünya üçün və ya axirət üçün…
 
 **Əkbər**. Dünyada özüm üçün ad qazanaram, axirətdə behişt. Mənim danışmağa məcalım yoxdur. Təvəqqe edirəm belə günlərdə mənimlə belə söhbətləri eləməyəsən. Özgə vaxt danışarıq. İndi mənim gözlərim qızışıb, qan vurub başıma, qulağım heç bir şey eşitmir, hətta əlimdən xata da çıxa bilər. Odur Molla Kazım mərsiyəxan gəlir. Onunla danış, o məndən ağıllıdır. Budur, on beş gündür bizim evimizdə qonaqdır. İrandan mənimlə bir yerdə gəlib. On beş gündə mənə söylədiyi nəsihətlərdən sənə də desə, bəlkə sən də imana gələrsən. Sən çoxdanın bidinisən.
 
@@ -43,7 +43,7 @@ Rə sul. Görürəm haraya gedirsən, dörd il gedib dünyanı səyahət edib qa
 
 **Kərbəlayı Qədim** (yüyürərək daxil olur). Xudaya, cəlalına şükür! İndi sənə inanmayanlar sənin qüdrətini öz gözləri ilə gördülər.
 
-Rə sul. Nə var, ay kərbəlayi, nə olub?
+Rəsul. Nə var, ay kərbəlayi, nə olub?
 
 **Kərbəlayı Qədim**. Sən çəkil kənara. İndi görərsən nə var.
 
@@ -81,11 +81,11 @@ Rə sul. Nə var, ay kərbəlayi, nə olub?
 
 **Şəhərli** (Rəsula). Sən niyə belə kənardan baxırsan?
 
-Rə sul. Möcüzəyə tamaşa edirəm, qəribə möcüzədir.
+Rəsul. Möcüzəyə tamaşa edirəm, qəribə möcüzədir.
 
 **Şəhərli**. Ay Rəsul, sən həmişə danışırsan, İndi nə olub dilin batıb? Axır mən bu erməni arvadını tanıyıram, o da məni yaxşı tanıyır. Mən bunların kəndindən həmişə gedib toyuq-cücə, yumurta alıram. Vallah, bunun kor oğlu yoxdur. Bu uşağın özünü də həmişə qapıda görürdüm ki, oynayır. Kor, filan da deyildi. Danışmaq yeri indidir.
 
-Rə sul. Bu halda belə başların hansını inandırmaq olar? Gözlər qanla dolub, beyin qızışıb, çox danışarsan vurub cəmdəyini yıxarlar yerə. Hər kəs bir lotuluqla çıxır meydana, camaatın qulağını kəsir. Erməni arvadı da bu kələklə meydana çıxıb. Kasıb arvaddı, qoy puldan-zaddan versinlər, aparıb qapısına bir-iki öküzdən-inəkdən alsın. Erməni arvadı ilə Molla Kazımın heç təfavütü yoxdur. Vaxtında bu qoyun kimi camaat xeyir-şərrini gözəlcə anlayacaq. Bu erməni arvadını tək sən tanımırsan, səndən də savayı tanıyan çoxdur. Amma danışmağa qorxurlar, çünki mövqe müsaid deyil, vaxtı deyil. (Erməni arvadı camaatdan uzaqlaşır.) Getdi qulaq kəsməyə, aybı yoxdur.
+Rəsul. Bu halda belə başların hansını inandırmaq olar? Gözlər qanla dolub, beyin qızışıb, çox danışarsan vurub cəmdəyini yıxarlar yerə. Hər kəs bir lotuluqla çıxır meydana, camaatın qulağını kəsir. Erməni arvadı da bu kələklə meydana çıxıb. Kasıb arvaddı, qoy puldan-zaddan versinlər, aparıb qapısına bir-iki öküzdən-inəkdən alsın. Erməni arvadı ilə Molla Kazımın heç təfavütü yoxdur. Vaxtında bu qoyun kimi camaat xeyir-şərrini gözəlcə anlayacaq. Bu erməni arvadını tək sən tanımırsan, səndən də savayı tanıyan çoxdur. Amma danışmağa qorxurlar, çünki mövqe müsaid deyil, vaxtı deyil. (Erməni arvadı camaatdan uzaqlaşır.) Getdi qulaq kəsməyə, aybı yoxdur.
 
 **Kərbəlayı Xudaverdi** (başına döyə-döyə). Evimi yıxan oğlum vay! Məni qoca vaxtımda düzlərdə qoyan oğlum vay! Belimi sındiran oğlum vay! Gözümün işığı, qolumun qüvvəti oğlum vay!..
 
@@ -103,13 +103,13 @@ Rə sul. Bu halda belə başların hansını inandırmaq olar? Gözlər qanla do
 
 **Əkbərinanası**. Toyu yasa dönən balam vay! Allah, məni oğulsuz qoyanı oğulsuz qoy!
 
-Rə sul. Bu da mövhumat Qurbanı!
+Rəsul. Bu da mövhumat Qurbanı!
 
 **Birnəfərşəhərli**. Üç nəfər də yenə öldü. Biri Hacı Vəlinin oğlu, biri Kərbəlayı Namazın oğlu Əsəd, biri də Hacı Qəmbərin oğlu Bəşir.
 
 *Üç nəfər başlarına döyə-döyə yüyürürlər.*
 
-Rə sul. Bu da üç Qurban.
+Rəsul. Bu da üç Qurban.
 
 **Molla Kazım**. Hamısının ruhu bu dəmdə cənnətdədir.
 
@@ -129,17 +129,17 @@ Rə sul. Bu da üç Qurban.
 
 **İranlı**. Yalançı mən deyiləm, sənsən. Fikir edin, həzərat, heç bir cavan, ürəyi yanmasa, gəlib camaat arasında öz arvadının söhbətini edərmi? Görün bu ləin vücud məni necə oda yaxıb?
 
-Rə sul. Həzərat, bu oğlan yalançı deyil. Mən hər vaxt sizə deyəndə bir para lotulara inanıb malınızı, pulunuzu çöllərə dağıtmayın, mənə kafir dediniz. Budur, bu gün dörd cavan, əcəlsiz, dünyadan getdi. Onların anabacıları, əyalları sahibsiz qaldılar. İndi görək Molla Kazım onlara çörək verəcəkmi? Bunlar sizə deyirlər ki, bu yolda ölən şəhid zümrəsindən olurlar. Elə isə bəs bunlar özləri niyə başlarını çapmırlar? Fikir edin bircə, heç bir molla ağköynək olub, başını yardığını görən varmı? Səbəb nədir?
+Rəsul. Həzərat, bu oğlan yalançı deyil. Mən hər vaxt sizə deyəndə bir para lotulara inanıb malınızı, pulunuzu çöllərə dağıtmayın, mənə kafir dediniz. Budur, bu gün dörd cavan, əcəlsiz, dünyadan getdi. Onların anabacıları, əyalları sahibsiz qaldılar. İndi görək Molla Kazım onlara çörək verəcəkmi? Bunlar sizə deyirlər ki, bu yolda ölən şəhid zümrəsindən olurlar. Elə isə bəs bunlar özləri niyə başlarını çapmırlar? Fikir edin bircə, heç bir molla ağköynək olub, başını yardığını görən varmı? Səbəb nədir?
 
 **Camaatdanbiri**. Doğrudan da, heç molladan, mərsiyəxandan ağköynək, baş yaran, zəncir vuran görməmişəm!
 
-Rə sul. İndi ki görməyibsiniz, bilin ki, bu əməl yaxşı olsa, qabaqca mollalar gedər. Bunlar ancaq mövhumatları özləri üçün mədaxil yolu qayırıblar. Camaatın başını doldurub, kənardan tamaşa etməklə ləzzət aparırlar. İnanmayın, camaat, belə adamlara. Gedin sənət dalınca, elm dalınca, ta bir işığa çıxasınız! O guya kor uşaq ki, erməni arvadı gəzdirirdi, onu bu şəhərdə çox adam tanıyır. Mənim bir yaxşı dostum bu saat mənə dedi ki, o erməni arvadını ildə bir otuz dəfə görür və özünü də tanıyır. Onun oğlu kor deyil. Deyir: burada onu tanıyan çoxdu, danışmağa qorxurlar.
+Rəsul. İndi ki görməyibsiniz, bilin ki, bu əməl yaxşı olsa, qabaqca mollalar gedər. Bunlar ancaq mövhumatları özləri üçün mədaxil yolu qayırıblar. Camaatın başını doldurub, kənardan tamaşa etməklə ləzzət aparırlar. İnanmayın, camaat, belə adamlara. Gedin sənət dalınca, elm dalınca, ta bir işığa çıxasınız! O guya kor uşaq ki, erməni arvadı gəzdirirdi, onu bu şəhərdə çox adam tanıyır. Mənim bir yaxşı dostum bu saat mənə dedi ki, o erməni arvadını ildə bir otuz dəfə görür və özünü də tanıyır. Onun oğlu kor deyil. Deyir: burada onu tanıyan çoxdu, danışmağa qorxurlar.
 
 **Neçənəfərcamaatdan** (ürəklə). Mən də tanıyıram.
 
-Rə sul. Budur, eşidin, ağlınızı başınıza cəm edin! Molla Kazımlardan özünüzü qoruyunuz.
+Rəsul. Budur, eşidin, ağlınızı başınıza cəm edin! Molla Kazımlardan özünüzü qoruyunuz.
 
-İr anlı (istehza ilə). İndi, cənab axund Molla Kazım, zəhmət çək gedək söhbətə!
+İranlı (istehza ilə). İndi, cənab axund Molla Kazım, zəhmət çək gedək söhbətə!
 
 **Molla Kazım**. Oğlan, əl çək məndən!
 

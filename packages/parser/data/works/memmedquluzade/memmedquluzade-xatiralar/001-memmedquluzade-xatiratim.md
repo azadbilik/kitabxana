@@ -390,7 +390,7 @@ Məktəbdə aldığımız dərslərdən biz səkkiz-doqquz yaşında təharətxa
 
 ### Sövm – orucluq
 
-Küfr, nasəza danışmaq hərgiz heç bir kəs üçün rəva deyil, amma mən bir yanda orucluq söhbəti düşəndə, çox mail oluram ki, küfr və nasəza danışam... Səbəb budur ki, orucluq söhbəti düşəndə mənim yadıma uşaqlığımın qara günləri düşür. Haman günlər ki, mən yay fəslində üzü üstə zirzəminin rütubətli, amma sərin yataqlarına üzü quylu sərilib və dilimi ağzımdan bir qarış da çıxarıb axşam azanını gözləyirəm. Gözləyirəm ki, müəzzin “Allahü əkbər” sədası ilə camaata su içməyə və çörək yeməyə izin versin.
+Küfr, nasəza danışmaq hərgiz heç bir kəs üçün rəva deyil, amma mən bir yanda orucluq söhbəti düşəndə, çox mail oluram ki, küfr və nasəza danışam... Səbəb budur ki, orucluq söhbəti düşəndə mənim yadıma uşaqlığımın qara günləri düşür. Haman günlər ki, mən yay fəslində üzü üstə zirzəminin rütubətli, amma sərin yataqlarına üzüquylu sərilib və dilimi ağzımdan bir qarış da çıxarıb axşam azanını gözləyirəm. Gözləyirəm ki, müəzzin “Allahü əkbər” sədası ilə camaata su içməyə və çörək yeməyə izin versin.
 
 Bir yanda rəməzan söhbəti düşəndə mənim uşaqlıq günlərim yadıma gəlir. Haman günlərim ki, yeddi-səkkiz yaşında valideynim mənə oruc tutdurardılar.
 

@@ -22,7 +22,7 @@ Ol hümanın seydinə dil mürğini göndərmişəm,
 Pəşşə ilə yəni ənqayi şikar etsəm gərək.
 
 Ah edib, səbru qərarı canu dildən bir nəfəs,
-Ol həbibin xülfı kimi taru mar etsəm gərək.
+Ol həbibin xülfı kimi tarumar etsəm gərək.
 
 Görməsin əğyar gözi, deyü, üzün mehrini,
 Cismimi xak eyləyib, ondan ğubar etsəm gərək.

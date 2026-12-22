@@ -111,7 +111,7 @@ Bən anun sözinə qılmışdum nigah
 Sən bilürsin özgəsin iy padişah
 
 Haqq Təala didi iy şuridə-hal
-Ol bana rəmz ilə qılmışdur s ual
+Ol bana rəmz ilə qılmışdur sual
 
 Sən anı anlamadun iy bi-xəbər
 Eydəyim anlar-isən şimdi əgər

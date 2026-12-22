@@ -208,7 +208,7 @@ Bizi də, səni də rüsvay edirlər.
 Leyli də olmuşdur sinəsi dağ-dağ,
 O yeldən sönəcək bizim bu çırağ.
 
-Bir qulaq burması göstər ona sən,
+Bir qulaqburması göstər ona sən,
 Bizim ay qurtarsın onun şərrindən".
 
 Oğru yorğun idi, darğa qan tökən

@@ -47,7 +47,7 @@ Siz eli, xalqı etdiniz talan,
 Talançı hara, sənətkar hara?
 Mən şer yazan, siz pulu kalan,
 Mənimki sözdür, sizinki para...
-Mənim param yox, bilirsini z siz,
+Mənim param yox, bilirsiniz siz,
 Gülün, nə qədər gücünüz çatar.
 Mənə lağ gülürsünüz siz...
 Bu qoca dünya tutandan qərar

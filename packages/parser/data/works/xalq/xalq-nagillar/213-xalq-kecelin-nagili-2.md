@@ -142,7 +142,7 @@ Dedi:
 
 Dedi:
 
-– A bala, lal deyilsən, kar deyilsən, bir soruş, de ginən ay Əli xan, məni bəyənmirdin, bə niyə toy elədin? Soruş, sabah yenə gələcəm.
+– A bala, lal deyilsən, kar deyilsən, bir soruş, deginən ay Əli xan, məni bəyənmirdin, bə niyə toy elədin? Soruş, sabah yenə gələcəm.
 
 Arvad kor-peşman qayıtdı evə. Gejdən arvad yeni bir xonça bəzədi. Gecə Əli xan belə eləyəndə, qız ondan soruşdu ki, bə niyə belə eləyirsən? İndi ki, məni bəyənmirdin, bə niyə məni bədbəxt elədin? Əli xan qayıtdı ki, sən də eşşəksən, dədən də eşşəkdi, anan da eşşəkdi. Qız dedi, niyə? Dedi, aaz, bu nədi, sən bunu toy hesab eləyirsən? Mən elə sənin dədənin bu otağında yatıb durmayacağam ki? Mənim şah oğlu Şah Abbas kimi bir atam var. Mənim toyum orda olacaq. Molla gələcək kəbin kəsəcək.
 

@@ -32,7 +32,7 @@ Sənəm xala sözümü kəsərək, məni anladığını bildirmək üçün danı
 
 – Sənəm xalanı lap avam bilmə, Stalin yoldaş qızıl kimi söz deyib. Necə deyərlər, çobanın könlü olsa təkədən pendir tutar. El gücü, sel gücü. Biz həmişə belə qalmayacağıq ki. Odur, 540 hektar pambığımız üç gün qabaqdan əkilib qurtarıb.
 
-– Mən dediyimi siz başa düşmədiniz. Kəndlilərin bəzisi kolxoza hökumət malı kimi baxırdı. Odur, dünən dağa qalxanda Əməzək Abbas bir öküzünü saxlayıb ki, "bu özümündür, qatmamışam, göy taxıl da özüm ündür", di gəl bunu qandır ki, balam, kolxoz kimindir, özün kimsən? Belələri kolxozu qaldırmazlar. Axsadarlar.
+– Mən dediyimi siz başa düşmədiniz. Kəndlilərin bəzisi kolxoza hökumət malı kimi baxırdı. Odur, dünən dağa qalxanda Əməzək Abbas bir öküzünü saxlayıb ki, "bu özümündür, qatmamışam, göy taxıl da özümündür", di gəl bunu qandır ki, balam, kolxoz kimindir, özün kimsən? Belələri kolxozu qaldırmazlar. Axsadarlar.
 
 Sənəm xala ahəngini dəyişdirir və bir az da əsəbicəsinə danışır:
 

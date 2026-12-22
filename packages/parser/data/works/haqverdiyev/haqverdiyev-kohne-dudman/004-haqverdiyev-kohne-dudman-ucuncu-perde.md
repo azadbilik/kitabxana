@@ -196,11 +196,11 @@ Er məni (gedə-gedə). Hər bazar günü sağa dua eləyəcəyəm.
 
 **Abdullaxan**. Mən gedirəm, hər hazırlığımdan hər vaxt səni xəbərdar edəcəyəm.
 
-Bə dəl. Çox gözəl, etibar elədiyin adamlardan bir neçəsini dilənçi, ya çərçi sifəti ilə sal Pərviz xanın kəndlərinə, camaatı hazırlasınlar.
+Bədəl. Çox gözəl, etibar elədiyin adamlardan bir neçəsini dilənçi, ya çərçi sifəti ilə sal Pərviz xanın kəndlərinə, camaatı hazırlasınlar.
 
 **Abdullaxan**. Gözəl məsləhətdir, elərəm. Salamat qal. (Əl verir.)
 
-Bə dəl. Xoş gəldin, xan. Yaxşı olardı, əyləşəydin bir quzu kəsdirəydim.
+Bədəl. Xoş gəldin, xan. Yaxşı olardı, əyləşəydin bir quzu kəsdirəydim.
 
 **Abdullaxan**. Çox sağ ol. Sənin mənimlə birləşməyin özü bir böyük qonaqlıqdır. (Gedir.)
 
@@ -279,7 +279,7 @@ deyərlər. Həqiqət, dəyərli peşkəş gətiribsiniz. (Mirzə İsmayıla) Mi
 
 **Bədəl** (onu qucaqlayır). Əziz bacım, xoş gəldin. Daha mənim bir qeydim qalmadı. Bəs bu səni gətirən oğlan kİmdir?
 
-Rə şid. Mən Pərviz xanın pişxidmətlərindənəm. Adım Rəşiddir. Bu qızı gətirdilər xanın evinə. Baxdım ki, hərəmlər bunu, gözəlliyinə görə, öldürəcəklər. Doğrusu, mən özüm kəndli balasıyam, bir kəndli qızının mənim gözümün qabağında öldürülməsini namusum götürmədi. Bunu qapıda görüb dedim, bacı, sən buradan qaçmasan, səni öldürəcəklər. Gəl mən səni qaçırım. Qız razı oldu. Pərviz xanın atlarının bir yaxşısını yəhərləyib, minib, bunu da tərkimə alıb qaçdım. Hara qaçdığımı özüm də bilmirdim. Kəndbəkənd gəzib orada, burada gizləndik. Sonra sənin Rəhim xanın yanından yoldaşlarınla qaçdığın xəbəri yayıldı. Bu ağlayıb özünü öldürdü ki, gərək məni qardaşıma yetirəsən. Budur, mən də gətirdim.
+Rəşid. Mən Pərviz xanın pişxidmətlərindənəm. Adım Rəşiddir. Bu qızı gətirdilər xanın evinə. Baxdım ki, hərəmlər bunu, gözəlliyinə görə, öldürəcəklər. Doğrusu, mən özüm kəndli balasıyam, bir kəndli qızının mənim gözümün qabağında öldürülməsini namusum götürmədi. Bunu qapıda görüb dedim, bacı, sən buradan qaçmasan, səni öldürəcəklər. Gəl mən səni qaçırım. Qız razı oldu. Pərviz xanın atlarının bir yaxşısını yəhərləyib, minib, bunu da tərkimə alıb qaçdım. Hara qaçdığımı özüm də bilmirdim. Kəndbəkənd gəzib orada, burada gizləndik. Sonra sənin Rəhim xanın yanından yoldaşlarınla qaçdığın xəbəri yayıldı. Bu ağlayıb özünü öldürdü ki, gərək məni qardaşıma yetirəsən. Budur, mən də gətirdim.
 
 **Bədəl**. Çox razıyam, qardaşım. Adın Rəşiddir, yəqin özün də Rəşid sən.
 

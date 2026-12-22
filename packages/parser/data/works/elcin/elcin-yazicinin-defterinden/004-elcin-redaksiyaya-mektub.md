@@ -39,7 +39,7 @@ düşüncə və mühakimər u c u, usandırıcı, əzabveric i
 
 lərini, gördüyü şeyləri (? – bu həyatın
 
-E.) sadalamaql a
+E.) sadalamaqla
 
 eybəcərliyinə istehza oyadır».
 

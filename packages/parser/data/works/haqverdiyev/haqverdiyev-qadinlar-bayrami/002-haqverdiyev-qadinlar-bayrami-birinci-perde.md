@@ -18,7 +18,7 @@ status: DRAFT
 
 **Feyzi**. Canım, heç zad deyil, yəqin dünyanın axırıdır! Bundan qabaq toyuq xoruz kimi banlayanda başını kəsirdilər. İmdi toyuqlar hamısı xoruz olublar. Gərək İmdi də xoruzlar yumurta üstündə cücə çıxardalar.
 
-Ba lakişi. Yumurta üstündə yatıb cücə çıxartmaq bu saat elə mənim peşəmdir. Bir də gördün ki, arvad deyir: a kişi, sən uşaqlara muğayat ol, bu gün nümayəndə iclasına, nə bilim, savad kursuna, nə bilim haraya gedəcəyəm. Deyirəm, a mürtədin qızı, mən uşaq saxlamağı nə bilirəm? Mən inək sağmağı nə bilirəm? Budur, çuxam dağılıb, bu gün oraya getmək əvəzinə, xana qurub mənə bir çuxalıq şal toxu. Cavabından gör mənə nə deyir: mən seçilmişəm, vəzifəmdir ki, gərək gedib işləyəm. Sən də mənə mane ola bilməzsən! Ay sizi bizim başımıza çıxardanlar dərbədər düşsünlər!
+Balakişi. Yumurta üstündə yatıb cücə çıxartmaq bu saat elə mənim peşəmdir. Bir də gördün ki, arvad deyir: a kişi, sən uşaqlara muğayat ol, bu gün nümayəndə iclasına, nə bilim, savad kursuna, nə bilim haraya gedəcəyəm. Deyirəm, a mürtədin qızı, mən uşaq saxlamağı nə bilirəm? Mən inək sağmağı nə bilirəm? Budur, çuxam dağılıb, bu gün oraya getmək əvəzinə, xana qurub mənə bir çuxalıq şal toxu. Cavabından gör mənə nə deyir: mən seçilmişəm, vəzifəmdir ki, gərək gedib işləyəm. Sən də mənə mane ola bilməzsən! Ay sizi bizim başımıza çıxardanlar dərbədər düşsünlər!
 
 **Hadi**. Mənim arvadımı hamınız tanıyırsınız. Allahın ağzı otlu bir heyvanı idi. Hamı deyirdi ki, mələsə, əti halaldır. Başına yüz qapaz vursaydın, yuxarı baxmazdı. Bir gün orucunu yeməzdi, namazını keçirməzdi, həmişə də deyirdi ki, a kişi, sən atanın goru, məni bir Xorasana apar, gedim ağamı ziyarət edim. İmdi namazın da, orucun da vaxtını yadından çıxarıbdır. Axmağın qızı, nənəm yaşına çatıb, İmdi başlayıb ki, dərs oxuyuram. Şurada gedib çalışacağam. Elə bil ki, bu kəndin kişiləri şuranın işlərini onsuz apara bilməyəcəklər.
 
@@ -28,33 +28,33 @@ Ba lakişi. Yumurta üstündə yatıb cücə çıxartmaq bu saat elə mənim pe�
 
 **Zaman**. Qardaşlar, burada oturub boğaz yırtmaqdan fayda yoxdur. Durun, buradan hamımız gedək molla Xəlil axundun yanına. Yenə o bizdən ağıllıdır. Görək nə məsləhət görəcək. Bu tüstü bir bizim bacamızdan çıxmır, hamının bacasından çıxır.
 
-Ba lakişi. Pis məsləhət deyil. Axır, ay Zaman kişi, bir buraya bir işdən ötrü gəlmişik.
+Balakişi. Pis məsləhət deyil. Axır, ay Zaman kişi, bir buraya bir işdən ötrü gəlmişik.
 
 **Zaman**. Necə iş, xeyir ola?
 
-Ba lakişi. İnşallah xeyirdir. Şər düşmənin qapısından girsin. Sən bu
+Balakişi. İnşallah xeyirdir. Şər düşmənin qapısından girsin. Sən bu
 
 **Hadi** kişini necə tanıyırsan?
 
 **Zaman**. Hadi kişini kim tanımır? Bunun kimi düz, doğru adam harada tapılar?
 
-Ba lakişi. Çox gözəl. Atan rəhmətlik. Bunun oğlu Qədimi necə görürsən?
+Balakişi. Çox gözəl. Atan rəhmətlik. Bunun oğlu Qədimi necə görürsən?
 
 **Zaman**. Niyə, yaxşı oğlandır. Əkən, tökən, qoçaq, əlindən hər iş gələn oğlandır. Allah öz pənahında saxlasın.
 
-Ba lakişi. İmdi bizim buraya gəlməyimizdən qəsdimiz budur ki, Hadinin oğlu Qədimi sənə oğulluğa verək. Sən də gərək bizim sözümüzü yerə salmayasan. Bir qız əvvəl-axır bir oğlana qismət olasıdır. Hadidən yaxşı qohum, Qədimdən yaxşı yeznəni də sən tapmayacaqsan.
+Balakişi. İmdi bizim buraya gəlməyimizdən qəsdimiz budur ki, Hadinin oğlu Qədimi sənə oğulluğa verək. Sən də gərək bizim sözümüzü yerə salmayasan. Bir qız əvvəl-axır bir oğlana qismət olasıdır. Hadidən yaxşı qohum, Qədimdən yaxşı yeznəni də sən tapmayacaqsan.
 
 **Zaman**. Mən heç vədə Qədimə bilayiq oğlan demərəm. Yaxşı, başıaşağı, həyalı oğlandır. Hadi də nəinki öz kəndimizdə, hətta cəmi mahalda abırlı bir adam sayılır. Ancaq, izin verin, bir qızın anası ilə də danışım. Onun da ürəyini bilim. Sonra sizə cavab verərəm. Keçən vaxtlar olsaydı, dinməzsöyləməz deyərdim: “Allah xeyir versin!”. Amma İndi özünüz arvadların xasiyyətlərinə bələdsiniz. Kişinin bir sözünə otuz bir cavab verirlər.
 
-Ba lakişi. Nə eyib elər, arvadınla da bir danış. Yəqin onun da bir sözü olmayacaq.
+Balakişi. Nə eyib elər, arvadınla da bir danış. Yəqin onun da bir sözü olmayacaq.
 
 **Hadi**. Eybi yoxdur, danış, sabah cavabına gələrəm.
 
-Ba lakişi. Inşallah, əliniz yaxşı yağa bulaşar. İmdi qalx, Zaman kişi, düş qabağa, gedək, görək axund bizə nə yol göstərəcək.
+Balakişi. Inşallah, əliniz yaxşı yağa bulaşar. İmdi qalx, Zaman kişi, düş qabağa, gedək, görək axund bizə nə yol göstərəcək.
 
 **Zaman**. Siz yavaş-yavaş gedin, mən də daldan gəlib sizə çataram. Qonaqlar bir-bir çıxırlar.
 
-Ba lakişi. Qırılasınız sizi, ay arvad tayfası!
+Balakişi. Qırılasınız sizi, ay arvad tayfası!
 
 **Feyzi**. Toxumunuz kalana düşsün, kalana da bir od.
 

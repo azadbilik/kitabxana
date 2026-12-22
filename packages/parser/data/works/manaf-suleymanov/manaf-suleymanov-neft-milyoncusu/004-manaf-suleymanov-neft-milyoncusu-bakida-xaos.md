@@ -258,9 +258,9 @@ Zabitlər birinə təəccüblə baxıb nə isə danışdılar... Belə mə’lum
 
 Oğlan atı hər gün dəniz kənarına aparıb yuyurdu. Türk lər şəhəri tutandan sonra bir dəfə dənizdən qayıdanda, türk zabiti qabağını kəsib deyir: «Yavrum, en görəyim! Bakalım, şu yabı nə biçim şey. Yarın öylə vaxtı, babanla bərabər komendantlığa gələrsiz».
 
-Nə komandanlığa getdilər, nə də oğlan o atı, sevdiyi kü rəni bir daha görə bildi.
+Nə komandanlığa getdilər, nə də oğlan o atı, sevdiyi kürəni bir daha görə bildi.
 
-Nuru paşa və Mürsəl paşa son hücum planı əsasında qo şuna «irəli» əmrini vermişdilər. Sentyabrın 14-də səhər toranlığında topların atəşindən bütün şəhər lərzəyə gəl gəlmişdi. Başlayan hücüm müvəffəqiyyətlə davam edir, əsgərlər irəliləyirdi. Qısa müddətdə çeh|e çox yerdən yarılmışdı.
+Nuru paşa və Mürsəl paşa son hücum planı əsasında qoşuna «irəli» əmrini vermişdilər. Sentyabrın 14-də səhər toranlığında topların atəşindən bütün şəhər lərzəyə gəl gəlmişdi. Başlayan hücüm müvəffəqiyyətlə davam edir, əsgərlər irəliləyirdi. Qısa müddətdə çeh|e çox yerdən yarılmışdı.
 
 İngilislərin «Stafford» bölmələri dala çəkilməyə mon bur olduğundan cəbhənin mərkəzi xətti də artıq türklərin əlində idi. Türklərin atdıqları top güllələrindən dəniz qaynayır, ləpələr şahə qalxırdı. «Prezident Kryuker» gəmisi tez ərini dəyişdirdi.
 
@@ -270,7 +270,7 @@ Küçələrdə dolaşmaq xata idi. heç kəs çölə çıxmırdı .
 
 Erməni milli şurası üzvləri, daşnak başçıları və on ların yaxın qohumları hamıdan əvvəl öz gəmilərində, ya da çox baba qiymətə kirayələdikləri gəmilərdə aradan çıxmışdı lar. Aradan çıxa bilməyənlər müsəlman milyonçu dostlarının, ya da qız verdikləri qudalarının qala təki möhkəm evlərin də, Mərdəkan bağlarında daldalanmışdılar.
 
-«Sentrokaspi» diktaturasının menşevik, eser, daşnak qüvvələri Qaraşəhər və Ağşəhər körpülərinə doluşub, can larını götürüb qaçmaq üçün gəmilərə, barjlara, katerlərə, barkaslara və hətta, xırda qayıqlara minməyə tələsirdilər.
+«Sentrokaspi» diktaturasının menşevik, eser, daşnak qüvvələri Qaraşəhər və Ağşəhər körpülərinə doluşub, canlarını götürüb qaçmaq üçün gəmilərə, barjlara, katerlərə, barkaslara və hətta, xırda qayıqlara minməyə tələsirdilər.
 
 Matroslar gəmilərin göyərtəsində pulemyot qurub, ancaq çoxlu qızıl pul verənləri gəmiyə buraxırdılar. İnad kosta rənləri tüfəng qundağı ilə vurub dənizə salırdılar...
 

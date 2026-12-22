@@ -24,7 +24,7 @@ Necə yəni vağzala gəl?!
 
 Əsəd bu çağırışı heç anlaya bilmirdi.
 
-Lirik şeir, ya ürəyə yatan bir söz eşitmək istədiyim vaxt, vağzal! Məhəbbət aləmində nə vağzal? "Bəlkə, qız məni yoxlayır, bəlkə, vali deyni ilə tanış eləmək, bəlkə xəlvəti söhbət eləmək, bəlkə, məni hara isə, rayona, toya, banketə, qonaqlığa aparmaq istəyir..."
+Lirik şeir, ya ürəyə yatan bir söz eşitmək istədiyim vaxt, vağzal! Məhəbbət aləmində nə vağzal? "Bəlkə, qız məni yoxlayır, bəlkə, valideyni ilə tanış eləmək, bəlkə xəlvəti söhbət eləmək, bəlkə, məni hara isə, rayona, toya, banketə, qonaqlığa aparmaq istəyir..."
 
 Əsəd çox düşündü, çox yozdu, qəti bir fikrə gələ bilmədi. Novellanı bu günlərdə görüb vədəsinin mənasını soruşmaq, aydın eləmək də mümkün deyildi. O, çarəsiz qalıb, intizarla ayın on dördünü gözləməli oldu. Bu bir həftə yəqin ki, Əsədin gözünə yuxu, boğazına bir tikə getməyəcək, canı rahat olmayacaq idi. Günün hərəsi bir il keçirdi, özü də elə bil qanqal üstündə oturmuşdu. Əsəd özünə təskinlik, təsəlli vermək üçün hadisəni başdan bir də xatırladı, Novella ilə son görüşünü, söhbətini, giley-güzarını gözünün qabağına gətirdi.
 

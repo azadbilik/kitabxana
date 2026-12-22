@@ -624,7 +624,7 @@ O, sinədolusu ah çəkib, qollarını yanına saldı. Boynunu yetimsayağı bur
 
 Əfsun xeyli kənara çəkildi, yolu boşaltdı. Başını köksünə sallayıb, fağır-fağır kirimişlədi. Bəlağətli sözlər özünü də təsirləndirmişdi.
 
-Durna xanım kirimişlədi. Oğlanın sonda dediyi cümlələrə bi ganə qalmağı bacarmadı. Zəhləsi getmişin ədəbli, tərbiyəli davranışı, yazıqhal görkəmi hirsini əməllicə yatırtmışdı. Da - ha onu kin lə, hədsiz nifrətlə süzmürdü. Sallaq qaşları altın - dan hə lim-həlim baxırdı. Bu qeyri-adi həlimləşməni Əfsun ay dın sez di. Özünü bir qədər də mədəni apardı. Belini əyib dalı-dalı ge dərək:
+Durna xanım kirimişlədi. Oğlanın sonda dediyi cümlələrə biganə qalmağı bacarmadı. Zəhləsi getmişin ədəbli, tərbiyəli davranışı, yazıqhal görkəmi hirsini əməllicə yatırtmışdı. Da - ha onu kin lə, hədsiz nifrətlə süzmürdü. Sallaq qaşları altın - dan hə lim-həlim baxırdı. Bu qeyri-adi həlimləşməni Əfsun aydın sezdi. Özünü bir qədər də mədəni apardı. Belini əyib dalı-dalı gedərək:
 
 – Sağ və salamat qalın! Ürəyimi kitab kimi açıb söylədiklərimi səmimi etiraf sayın, – dedi.
 
@@ -1006,7 +1006,7 @@ Durna xanım yaralı quş halında çırpındı. Səsini üsyankarlıqla ucaltd�
 
 Və bu inamın, özünə güvənmənin güclü təsiri ilə də təpərləndi. Sevincək geyindi. Böyük güzgü qabağında saçlarına daraq çəkdi, qaşlarını, kirpiklərini tumarladı. Ovuclarının içi ilə hər iki üzünü, alnını sığalladı. Ağır-arxayın tərpəndi. Evlə işlədiyi kitabxananın arası iyirmi-otuz dəqiqəlik piyada yolu idi. Geciksə də eyib etməzdi. Oxucular kitabxanaya günün ikinci yarısında axışırdılar. Kitab tələb edənlərin böyük əksəriyyəti tələbələr olduğundan, gərginlik günortadan sonra yaranırdı.
 
-Astagəl yuyundu, darandı. Ayna qabağında təkrar dayandı. Qaş larının pırpızlarını yatırtdı. Burnunun yan-yancaqlarına, gözlərinin alt və üstünə sığal çəkdi. Pudralandı, ətirləndi. Gedib şifoneri açıb, asılqanlardan cərgə-cərgə asılmış dəb-dəb paltarlarından könlünə ən çox yatanını, diqqət çəkənini seçdi. Əfsunla öndəki görüşə xüsusi həvəslə bəzənib-düzəndi. Toya, nişana, teatra hərdənbir gedəndə heç belə cəhd göstərməzdi. Elə bilərdin, cavanca qızdı.
+Astagəl yuyundu, darandı. Ayna qabağında təkrar dayandı. Qaşlarının pırpızlarını yatırtdı. Burnunun yan-yancaqlarına, gözlərinin alt və üstünə sığal çəkdi. Pudralandı, ətirləndi. Gedib şifoneri açıb, asılqanlardan cərgə-cərgə asılmış dəb-dəb paltarlarından könlünə ən çox yatanını, diqqət çəkənini seçdi. Əfsunla öndəki görüşə xüsusi həvəslə bəzənib-düzəndi. Toya, nişana, teatra hərdənbir gedəndə heç belə cəhd göstərməzdi. Elə bilərdin, cavanca qızdı.
 
 Görüş anlarını dərin intizarla gözlədi. İş vaxtı bitər-bitməz, tələm-tələsik yığışdı. Ona təəccüblə baxan iş yoldaşları ilə dilucu xudahafizləşib, yeri-yüyürlə kitabxananı arxada qoydu.
 

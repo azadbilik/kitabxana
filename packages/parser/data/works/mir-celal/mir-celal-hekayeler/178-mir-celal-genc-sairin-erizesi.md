@@ -96,7 +96,7 @@ Gödək kişi qovluğundakı "əsərlərinin" üstünə tutarlı bir yumruq vurd
 
 Mən işarə elədim ki, əsərlərinizi stolun üstünə qoyun:
 
-– Danışın görək necə mane olurlar, nə barədə yazmısmız, nə de yirlər?
+– Danışın görək necə mane olurlar, nə barədə yazmısmız, nə deyirlər?
 
 Kişi bunu gözləyirmiş kimi, yaxasının düymələrini açdı, kürsünü yaxma çəkdi, qrafindən bir stəkan su töküb qurthaqurtla içdi, dodaqlarını yumruğu ilə sildi. Dərdini danışmağa başladı:
 

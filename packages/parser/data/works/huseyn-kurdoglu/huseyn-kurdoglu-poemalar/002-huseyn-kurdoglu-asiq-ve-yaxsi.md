@@ -1027,7 +1027,7 @@ Mənim dünyam özgədir,
 Görünən röya deyil.
 
 Qəm yedim zəmanədən,
-Bezdim bu vira nədən.
+Bezdim bu viranədən.
 Sevda dəlisiyəm mən,
 Nə fayda divanədən.
 

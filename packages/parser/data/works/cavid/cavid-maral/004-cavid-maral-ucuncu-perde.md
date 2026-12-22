@@ -85,7 +85,7 @@ S ə l t ə n ə t . İnşallah, bəyim, inşallah!
 Nadir bəy (Humaya). Niçin böylə ayaqda duruyorsunuz?
 H u m a y. Rahatsız etmək istəmiyorum.
 Na d i r b ə y . Burada rahatsız olacaq kimsə yoq... Humay (yaralı bir ahu baqış ilə Cəmilə doğru baqdıqdan sonra mütəəssir bir halda Nadir bəyə). Müsaidənizlə, əfəndim...
-B ə y p o l a d (Humaya). Otursan a!.. Pəki gedib də yalnız başına nə yapacaqsın?
+B ə y p o l a d (Humaya). Otursana!.. Pəki gedib də yalnız başına nə yapacaqsın?
 N a d i r bəy (Humaya nazikanə). Rica edərim. Nasıl arzu buyurulsa...
 H u m a y. Təşəkkür edərim.
 S ə l t ə n ə t . Haydı, yavrum, sən get, şimdi biz də gəliyoruz... Humay məhzun və düşüncəli bir halda çıqar.

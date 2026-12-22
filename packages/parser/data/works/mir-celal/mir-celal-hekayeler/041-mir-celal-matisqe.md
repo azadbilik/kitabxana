@@ -82,7 +82,7 @@ O səsinin tonunu dəyişdi:
 
 – Bəs, Məşədi, sən hara, bura hara? Arvad-uşaq hardadır?
 
-Matişgə ayaq üstə quruyub qalmışdı. Hamıda sevincli bir utancaqlıq hiss olunurdu. Məşədi Hənifə Ağa Rəhimdən utanırdı; çünki onun arvadına "pis göz ilə" baxmışdı. Ağa Rəhim Məşədi Hənifədən utanırd ı, çünki bu köçə-köçdə ona qulluq edə bilməyəcəkdi. "Matişgə" isə onların hər ikisindən utandığı üçün başını aşağı salmışdı.
+Matişgə ayaq üstə quruyub qalmışdı. Hamıda sevincli bir utancaqlıq hiss olunurdu. Məşədi Hənifə Ağa Rəhimdən utanırdı; çünki onun arvadına "pis göz ilə" baxmışdı. Ağa Rəhim Məşədi Hənifədən utanırdı, çünki bu köçə-köçdə ona qulluq edə bilməyəcəkdi. "Matişgə" isə onların hər ikisindən utandığı üçün başını aşağı salmışdı.
 
 Ağa Rəhim davam etdi:
 

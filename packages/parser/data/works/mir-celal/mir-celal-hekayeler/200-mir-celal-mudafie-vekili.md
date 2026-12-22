@@ -189,7 +189,7 @@ Mənzər xanım mənim imtina etdiyimi eşidəndə çox məyus oldu, pul kimi q�
 
 – instituta raport lazımdır, yəqin, sizə isə əsər, adam qabağına çıxası ləyaqətli əsər!
 
-– Mən bunun üçün gecə-gündüz çalışmağa hazıram! Kömək üçün sizə ömrüm boyu minnətdar olaram. Sizin tələbləriniz mənim üçün qa nundur. Hərfinəcən düzəltməyə söz verirəm.
+– Mən bunun üçün gecə-gündüz çalışmağa hazıram! Kömək üçün sizə ömrüm boyu minnətdar olaram. Sizin tələbləriniz mənim üçün qanundur. Hərfinəcən düzəltməyə söz verirəm.
 
 – O halda, sənə institutda raport hazırlanmağına tələsmə.
 

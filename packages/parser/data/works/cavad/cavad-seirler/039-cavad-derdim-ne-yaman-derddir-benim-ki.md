@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Nə yaman dərddir bənim ki,
-Söyləm əyə dilim yoxdur.
+Söyləməyə dilim yoxdur.
 Nə qəribəm, qərib kibi,
 Nə dərd bilən elim yoxdur!
 Qaldım belə, bir ah, bir bən,

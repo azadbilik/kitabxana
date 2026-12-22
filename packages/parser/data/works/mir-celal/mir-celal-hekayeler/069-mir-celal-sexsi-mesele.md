@@ -28,7 +28,7 @@ Cənnət xanım əlində pudrasilən, üzü güzgüyə sarı durmuşdu. Başın�
 
 – Ört qapını, kaftarın biri kaftar! Gözün kordur!
 
-Məsum kişi peşman oldu, dərhal qapını basıb mətbəxə qayıtdı. Bir müddət ayaq üstündə tir kimi dayandı. Ömrünün bu axır çağlarında düşdüyü ağır vəziyyəti, gördüyü bihörmətliyi, eşitdiyi nalayiq sözləri düşündü. Min bir sevinclə böyütdüyü yeganə oğlunun körpəlik, uşaq lıq çağlarında ona bəslədiyi ümidi nəzərində canlandırdı, mərhum arvadını xatırladı...
+Məsum kişi peşman oldu, dərhal qapını basıb mətbəxə qayıtdı. Bir müddət ayaq üstündə tir kimi dayandı. Ömrünün bu axır çağlarında düşdüyü ağır vəziyyəti, gördüyü bihörmətliyi, eşitdiyi nalayiq sözləri düşündü. Min bir sevinclə böyütdüyü yeganə oğlunun körpəlik, uşaqlıq çağlarında ona bəslədiyi ümidi nəzərində canlandırdı, mərhum arvadını xatırladı...
 
 Bütün bunlar iti bir külək kimi onun başından əsib keçdi, canına ani bir üşütmə gəldi. Sinəsindən odlu bir ah qopdu. Sanki bu ah illərdən bəri oğluna bağladığı böyük və dadlı ümidlərin yanıb kül olduğunu bildirən tüstü idi. Bu ahdan sonra, deyəsən, onun sinəsi şumlanmış zəmi kimi boşaldı. Kirpiklərini qaldıranda havanın tamam qaranlıqlaşdığını görüb yatağını açdı, soyunub yerinə girmək istədi.
 

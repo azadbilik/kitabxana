@@ -82,7 +82,7 @@ Məhəmməd dedi:
 
 – Qazana birinci şirin başını tök, ikinci şirin döşünü, əgər bu azlıq eləsə, onda budundan da bir parça kəsib atarsan qazana.
 
-Pəhlivan onnarın danışığını eşidəndə yaman qorxdu, ye rindən hövlnak qalxıb qaçdı. Pəhlivan qaçarkən qabağına tülkü ilə canavar çıxdı. Onnan soruşdular:
+Pəhlivan onnarın danışığını eşidəndə yaman qorxdu, yerindən hövlnak qalxıb qaçdı. Pəhlivan qaçarkən qabağına tülkü ilə canavar çıxdı. Onnan soruşdular:
 
 – Kimnən belə qorxub qaçırsan?
 
@@ -102,7 +102,7 @@ Pəhlivan onnarın sözünə inanmadı. Canavarla tülkü pəhlivanı dilə tutd
 
 – Ay sizi, mənim əziz dostlarım. Nə yaxşı oldu ki, qaçanı tutub gətirdiniz.
 
-Bu vaxt pəhlivan daha bərk qaçmağa başdadı. Bir həm lədə canavarı da, tülkünü də vurub öldürdü.
+Bu vaxt pəhlivan daha bərk qaçmağa başdadı. Bir həmlədə canavarı da, tülkünü də vurub öldürdü.
 
 – Hamı fikirrəşəcəh ki, mən Məhəmməddən qorxub qaçmışam. Bunu eşitməkdənsə, ölməyim daha yaxşıdır.
 

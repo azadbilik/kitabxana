@@ -40,4 +40,4 @@ Türk aşiqi söyləyəni!
 Aşiqin bir el dərdi var,
 Ellər oxur, ellər yazar!
 Bən düzərəm , zaman pozar,
-Göz götürm əz bu gülşəni!
+Göz götürməz bu gülşəni!

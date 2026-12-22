@@ -512,7 +512,7 @@ Amma bəzən çox ciddi şəkildə fikirləşirdi ki, tutalım evlənsəydi, Fua
 
 -
 
-Nə qədər laqeyd adam olsa da, öz içində belə hisslərin doğul ması hərdən onu narahat etməyə bilməzdi. «Bu nədi belə – düşünürdü, – beynim horraya dönür deyəsən. Belə axmaq fikirlər Fuada xasdı, qoy o belə sarsaq xəyallarla məşğul olsun. Mənsə diqqətimi cəmləməliyəm, qarşıda çox vacib bir iş var».
+Nə qədər laqeyd adam olsa da, öz içində belə hisslərin doğulması hərdən onu narahat etməyə bilməzdi. «Bu nədi belə – düşünürdü, – beynim horraya dönür deyəsən. Belə axmaq fikirlər Fuada xasdı, qoy o belə sarsaq xəyallarla məşğul olsun. Mənsə diqqətimi cəmləməliyəm, qarşıda çox vacib bir iş var».
 
 ***
 

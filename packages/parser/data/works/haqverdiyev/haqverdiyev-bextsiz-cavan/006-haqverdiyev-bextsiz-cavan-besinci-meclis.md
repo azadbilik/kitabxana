@@ -19,7 +19,7 @@ status: DRAFT
 
 **Fərhad**. Niyə ziyandır? Yəni azar məni öldürər? Mən çox yaxşı bilirəm ki, mənim işim qurtarıb gedib. Öləndə də ölərəm. Mən ölməyi gecə-gündüz arzu edirəm.
 
-*Dusta q. Yox, bəy, sənin yaran artıq yara deyil. İnşallah, sağalarsan.Ancaq ah-zar azarı*
+*Dustaq. Yox, bəy, sənin yaran artıq yara deyil. İnşallah, sağalarsan.Ancaq ah-zar azarı*
 *uzadar.*
 
 **Fərhad**. Nə deyim. Mənim sair yaralarımdan xəbərin yoxdur. Bir mənə de görüm sən ölü kimə deyirsən? Məgər ölü o şəxsdir ki, uzanıb ruhu bədənindən çıxır, aparırlar dəfn edirlər? Məgər sən o adamları görmürsən ki, bazarda, küçədə gəzirlər? Onlar çoxdan dəfn olunublar. Ölü o adamdır ki, mənim kimi camaat arasında müttəhim ola. Görəndə üzlərini divara çevirələr. Dünyada sərgərdan qalan ölü o adamdır ki, həmişə düz-düz gəzib, nə millətə nəfi var, nə camaata! Heç kəs ondan zərrəcə xeyir görmür. Diri o şəxslərdir ki, həmişə camaata nəsihət eləyirlər, düz yollar göstərirlər və bu barədə gözəl-gözəl kitablar yazırlar. Belə şəxslərə ölü demək olmaz!

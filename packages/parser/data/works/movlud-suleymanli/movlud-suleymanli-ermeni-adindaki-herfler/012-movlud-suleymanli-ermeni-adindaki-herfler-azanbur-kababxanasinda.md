@@ -226,7 +226,7 @@ başqa içlərə-başqa millət içinə hopmalıdı lar. zlərigözləri, görü
 ayaqları, gözləri buyruğa lazım olar.
 Basurmanlarısa məhv eləmək, elə bunların
 
-əliylə. Ona görə də kürdlər heç nədən xəbərləri yoxmuş kimi yaxınlaşırlar ki, görsünlər nə baş verib. Azərbaycanlı larsa yanpörtü aralanırlar, yəni, elə gedirlər ki, qaçmağa oxşaması n...Əslində, qaçmaq elə belə olur, daha doğrusu, qaçmaq belə başlayır.
+əliylə. Ona görə də kürdlər heç nədən xəbərləri yoxmuş kimi yaxınlaşırlar ki, görsünlər nə baş verib. Azərbaycanlı larsa yanpörtü aralanırlar, yəni, elə gedirlər ki, qaçmağa oxşamasın...Əslində, qaçmaq elə belə olur, daha doğrusu, qaçmaq belə başlayır.
 
 ...İndi mən bütün bunları 1970-ci illərin
 
@@ -258,7 +258,7 @@ Ayvazın da, o boyda camaatın da mat-məətəl
 
 qalmağı bütün bunları bilmədiyinə görədi. “...nə
 
-düşüb bu gic erməni sazın st nə, bir qırıq taxta par asını n st nə, g r he papağı uzun olduğuna g rə də adamıld rərlərmi...”
+düşüb bu gic erməni sazın st nə, bir qırıq taxta parasının st nə, g r he papağı uzun olduğuna g rə də adamıld rərlərmi...”
 
 Bir-birinə baxan yoxdu, hərə bir səmtə baxır, bir-birinə baxmaq arada nəsə olmalıdı, misalçün, aşıq Ayvazın papağı kimi, sazı kimi....şeylər
 
@@ -331,7 +331,7 @@ Bizimki də malı n-pulun aşanacandı, kimin əlinə nə keçirdisə, başları
 
 Aşıq Ayvaz qanlı -qanlı ermənilərə tərəf gedirdi:
 
--Mən bu daşı görmüşəm, erməni! - Bu söz də sazını xatırladığı na görə ağlına gəlmişdi. - Amma sən hələ daş görməmisən, qana rsan.
+-Mən bu daşı görmüşəm, erməni! - Bu söz də sazını xatırladığı na görə ağlına gəlmişdi. - Amma sən hələ daş görməmisən, qanarsan.
 
 Şlyapalı yla bir yerdə gənc ermənilər aşığın daha qanlı -qanlı gülməyindən, bir də heç nəyi saya almadan yeriməyindən qorxdular. - Mən bu daşı görmüşəm, - bir də dedi. Ağrı hiss eləmirdi, heç bir qorxusu yox idi artıq, Ayvazın aşıqlığı tutmuşdu, aşıqlığı tutanda şeirlər deyirdi, yəni bədahətən, indi də beləydi, belə də olmalıydı ... Sazıyla papağı da avtobus vağzalının bir küncündə balaca kurqan kimi basdırılmışdı .
 
@@ -341,7 +341,7 @@ obalarını -oymaqlarını bürüyəcək fəlakətləri
 ulayırdı ...
 “Azambur” kababxanası ndasa bir az əvvəl
 
-yumruqlarını bir-birinin qoyub “Hay, hay, Hayastan...” oxuyan ermənilər indi başlarını birbirinin söykəyib, yı rğalana-yı rğalana
+yumruqlarını bir-birinin qoyub “Hay, hay, Hayastan...” oxuyan ermənilər indi başlarını birbirinin söykəyib, yırğalana-yı rğalana
 
 zümzümə eləyirdilər, heç nə anlaşılmırdı . Aped
 yumruqlarını stolun qoyub başını da
@@ -361,7 +361,7 @@ pəmmədim doyunca...
 
 “Azambur” restoranının qapısı -bacasıd zənlik kimi hamının z nə açıqdı, bu yanından gir, o
 
-yanından çıx, içəridəkilərin he biri harda olduğunu xatırlamır, i kinin təsirindən elə yerdədilər ki, orda nə erməni var, nə t rk, nə rus var, nə k rd. Qohum əqraba da yoxdu, ailə də yoxdu he . Tarix var amma, çəmən- ayır kimi hiss olunmadan bitib c cərən
+yanından çıx, içəridəkilərin he biri harda olduğunu xatırlamır, içkinin təsirindən elə yerdədilər ki, orda nə erməni var, nə t rk, nə rus var, nə k rd. Qohum əqraba da yoxdu, ailə də yoxdu he . Tarix var amma, çəmən- ayır kimi hiss olunmadan bitib c cərən
 
 tarix...
 

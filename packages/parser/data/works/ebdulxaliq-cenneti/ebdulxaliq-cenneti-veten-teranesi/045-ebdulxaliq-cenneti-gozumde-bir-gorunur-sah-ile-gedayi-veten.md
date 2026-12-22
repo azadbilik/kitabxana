@@ -33,7 +33,7 @@ Qülubi-mürdəyə canbəxşdir həvayi-vətən.
 Mükəddər olmaya səhni-fərəhəfzayi-vətən.
 
 Vətən çocuqları gər qalsalar belə cahil,
-Xuda nəkərdə, çıxar ərşə ahü vayi-vətən.
+Xudanəkərdə, çıxar ərşə ahü vayi-vətən.
 
 Məzar içində edər çak, şübhəsiz, kəfənin,
 Oxunsa mürdəyə hərgah macərayi-vətən.

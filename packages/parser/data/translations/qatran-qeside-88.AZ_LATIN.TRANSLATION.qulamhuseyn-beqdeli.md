@@ -109,6 +109,6 @@ Düşmənlərinin gözünə gülün tikanı batsın!
 
 ---
 
-<sup>1</sup> Bəzzaz—Arşın malçı, sövdəkar, parça satan.
+<sup>1</sup> Bəzzaz—Arşınmalçı, sövdəkar, parça satan.
 
 <sup>2</sup> Minbər—Qətran minbəri taxt yerinə işlətmişdir.

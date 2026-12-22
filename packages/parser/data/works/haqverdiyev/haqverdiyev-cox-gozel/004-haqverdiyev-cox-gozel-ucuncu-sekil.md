@@ -13,15 +13,15 @@ status: DRAFT
 ---
 *Həmin otaq Əmiraslan, Simon, Əhəd, Zeynal.*
 
-Ze ynal. Əmiraslan, Simon olmasaydı, İndi biz yığılıb başımıza döyüb “yoldaş vay” deyə ağlayırdıq.
+Zeynal. Əmiraslan, Simon olmasaydı, İndi biz yığılıb başımıza döyüb “yoldaş vay” deyə ağlayırdıq.
 
 Əh ə d. Simon yaxşı yoldaşdır. O istəyir ki, ona hər bəla toxunsun, amma yoldaşına heç bir şey olmasın.
 
 **Əmiraslan**. Simon çox sağ olsun, məni təzədən dirildib anama verdi.
 
-S imo n. Əmiraslan, bunlar danışırlar qoy danışsınlar, mən ki, bir böyük iş görməmişəm.
+Simon. Əmiraslan, bunlar danışırlar qoy danışsınlar, mən ki, bir böyük iş görməmişəm.
 
-Ze ynal, Əhməd, Əmiraslan. Bundan böyük nə iş ola bilər!
+Zeynal, Əhməd, Əmiraslan. Bundan böyük nə iş ola bilər!
 
 **Simon**. Mən öz yoldaşlıq borcumu yerinə yetirmişəm. Yoldaş yoldaşının yolunda canından keçməsə, onun qiyməti bir qəpikdir.
 
@@ -35,11 +35,11 @@ Ze ynal, Əhməd, Əmiraslan. Bundan böyük nə iş ola bilər!
 
 Əh ə d. Bilirəm, zarafatla soruşdum.
 
-S imo n. Bir dəfə mən tramvaydan yıxılmışdım. Ayağım çıxmışdı.
+Simon. Bir dəfə mən tramvaydan yıxılmışdım. Ayağım çıxmışdı.
 
 **Əmiraslan** məni məktəbdə görməyib, dərsdən çıxan kimi yanıma yüyürmüşdü. Məni yerdə uzanmış görüb başladı gözlərindən yaş töküb ağlamağa. Mən nə qədər dedim: “Ay Əmiraslan, bir şey olmayıb, ayağım çıxmışdı. Həkim gəldi yerinə saldı” kiridə bilmədim. Axırda atam güclə onu kiritdi. Əmiraslan belə yoldaşdı.
 
-Ze ynal. Əhəd zarafatla soruşdu. İş bir tək yoldaşlıqda deyil. İnsan insanı fəlakətdə görəndə borcludur kömək eləsin.
+Zeynal. Əhəd zarafatla soruşdu. İş bir tək yoldaşlıqda deyil. İnsan insanı fəlakətdə görəndə borcludur kömək eləsin.
 
 **Kəblə Rəcəbəli** (daxil olur). Ay uşaqlar, yenə də söhbət edirsiniz? (Simona) Bala, necəsən, yaxşısanmı?
 
@@ -83,13 +83,13 @@ Ze ynal. Əhəd zarafatla soruşdu. İş bir tək yoldaşlıqda deyil. İnsan in
 
 **Mirzə Heydər**. İndi götürək tamam dünyanı. Dünyada yaşayan millətlərin sayı-hesabı yoxdur. Bu millətlər hamısı bir-birilə qardaş kimi dolansalar yaxşı olar, ya həmişə bir-birinin əleyhinə müharibəyə hazırlaşsalar və hərdən bir də vuruşub milyonlarla xalqın qanını töksələr?
 
-Kəb lə Rəcəbəl i. Əlbəttə millətlər qardaşcasına dolansalar, heç müharibə də olmaz. Hər yerdə qurd qoyunla bir yerdə otlar.
+Kəb lə Rəcəbəli. Əlbəttə millətlər qardaşcasına dolansalar, heç müharibə də olmaz. Hər yerdə qurd qoyunla bir yerdə otlar.
 
 **Simonunatası**. Müharibə üçün top-tüfəngə, adam boğan qaza, pulemyota tökülən xərc millətlərin tərəqqiləri və ehtiyacı yolunda sərf olunar.
 
 **Mirzə Heydər**. Bu da bağlıdır İndiki millətçilik tərbiyəsini buraxıb beynəlmiləl tərbiyəyə keçməyə. Nəhayət, kapitalizm ölkələrində tərbiyə ancaq bir milləti o biri millətin əleyhinə qaldırmaqdan, bir sinfi o biri sinfin üzünə durğuzmaqdan, kralların, sərvətdarların istifadəsi üçün millətləri bir-birilə vuruşdurmaqdan ibarətdir. Belə fəlakətlərin önünü almaq və millətlər arasında qardaşlıq yaratmaq üçün uşaqları, onların başını millətçilik mövhumatı ilə dolduranların əlindən alıb beynəlmiləl tərbiyə altına cəlb etməkdir. Bu vəzifəni ancaq Şura tərbiyəsi öhdəsinə almış.
 
-Kəb lə Rəcəbəl i. Şura hökuməti öhdəsinə gözəl tərbiyə götürmüş, çox gözəl!
+Kəb lə Rəcəbəli. Şura hökuməti öhdəsinə gözəl tərbiyə götürmüş, çox gözəl!
 
 **Simonunatası**. Axırıncı Avropa müharibəsində azından bir milyon adam tələf oldu və bir elə də adam əlil, şikəst olub çörək qazanmaq iqtidarını itirdi. Bunların hamısının ailələri ac və çılpaq qaldılar. Bu nə üçün idi? Ancaq necə ki, Mirzə deyir, sərvətdarların istirahəti üçün və müharibədən sonra alınan yerlərdə, məmləkətlərdə zavodlar, fabriklər bina edib, ticarət açıb yerli əhalini soymaq üçün. Beynəlmiləl tərbiyə belə şeylərə intiha qoya bilər.
 

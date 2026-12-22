@@ -19,17 +19,17 @@ status: DRAFT
 
 **Birincimirzə**. Kamran sən ki, bir belə Hacı Kamyaba can yandırırsan, nə olar, Hacı Kamyab da bunun müqabilində öz qardaşı – sənin atan İbrahimə dörd-beş min tümən verə, o da gedib bir növ güzəran keçirə. Atan baqqallıqdan nə qazanacaq və nə külfət saxlayacaq?
 
-İkinci mi rzə. Kamran. qoçaq bir oğlandır. Hansı tacirin yanında dayansa, ayda yüz tümən məvacib alar. Burada müftə çalışmasının mənası aydındır.
+İkinci mirzə. Kamran. qoçaq bir oğlandır. Hansı tacirin yanında dayansa, ayda yüz tümən məvacib alar. Burada müftə çalışmasının mənası aydındır.
 
 **Birincimirzə**. Məna aydındır, düz buyurursan. Hacı Kamyabın bircə nəfər qızı, bircə nəfər də qardaşı oğlu var. Kamranın fikri İndi müftə qulluq edib axırda Hacı Kamyabın sərvətinə malik olmaqdır.
 
 **Kamran**. Səhv edirsiniz. Hacı Kamyab mənim əmimdir. Bununla belə, onun sərvətində zərrəcə gözüm yoxdur. O sərvətin nə yol ilə cəm olmasını yaxşı bilirəm. Siz də bilirsiniz, məni buraya bağlayan sərvət deyil. Mən harada olsam dolanacağam. Kəsilsin o iki əli ki, bir başı saxlaya bilməyir. Bircə çıxıb qapıda göz yaşı tökənləri görsəniz, Hacı Kamyabın sərvət yolları sizə aydın olar.
 
-İkinci mi rzə. Deməli, səni buraya cəlb edən ahənruba sərvət deyil, başqadır, boş xəyaldır.
+İkinci mirzə. Deməli, səni buraya cəlb edən ahənruba sərvət deyil, başqadır, boş xəyaldır.
 
 **Kamran**. Necə boş xəyaldır? Nə demək istəyirsən?
 
-İkinci mi rzə. Sərvətdarların təməkarlıqları hamıya məlumdur. Onlar nə qədər qazansalar “kifayətdir” deməzlər. Hacı Kamyab bir həris kişidir. Özünü özü kimi bir sərvətdar ilə qohum etməyə çalışacaq. Sənin əl-ayaq vurmağın da özünə qalacaqdır.
+İkinci mirzə. Sərvətdarların təməkarlıqları hamıya məlumdur. Onlar nə qədər qazansalar “kifayətdir” deməzlər. Hacı Kamyab bir həris kişidir. Özünü özü kimi bir sərvətdar ilə qohum etməyə çalışacaq. Sənin əl-ayaq vurmağın da özünə qalacaqdır.
 
 **Hacı Kamyab** (daxil olur, mirzələr qalxıb salam verib əyləşirlər). Kamran, o qapıdakı kişilər nəçidirlər?
 
@@ -103,7 +103,7 @@ status: DRAFT
 ### Beşinci şəkil
 
 *Hacı Kamyabın əndəruni bağçası. Kamran bikef oturub, fikrə qərq olmuş.*
-*Gövhərtac bağçanın girəcəyində peyda olur. Bir qədər dayanıb Kamra na baxır.*
+*Gövhərtac bağçanın girəcəyində peyda olur. Bir qədər dayanıb Kamrana baxır.*
 *Kamran onu görmür. Gövhərtac bir gül qırıb ona atır, Kamran ayılmayır, bir gül*
 *də qırıb atanda Kamran diksinir.*
 
@@ -141,7 +141,7 @@ status: DRAFT
 
 KamranO deyil.
 
-Gö vhərtac. Bəs nədir?
+Gövhərtac. Bəs nədir?
 
 **Kamran** Xudayar xan həmişə tək gəlib-gedər. Bu dəfə o, fərasətsiz oğlu Firidun xanı da özü ilə gətirir. Bu xəbər məni nədənsə təşvişə salıb, ürəyim az qalır partlasın.
 
@@ -165,7 +165,7 @@ Gö vhərtac. Bəs nədir?
 
 **Kamran**. Bu saat. (Yüyürək gedir.)
 
-Bi bixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
+Bibixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
 
 **Kamran** sənin əmin oğlu isə də, böyük, on yeddi-on səkkiz yaşında oğlandı. Sənin onunla təklikdə danışmağın yaxşı deyil. Xalq onu da bir söz qayırar ki, guya Hacı Kamyab qızını qapıçı İbrahimin oğluna verir. Hacı Kamyab hər avaraya qız versə idi, min yerdən elçi gələrdi. Cavan oğlandır, malı, dükanı, bağı-bağatı, alış-verişi. O boyda oğlan, bikar, əmi qoltuğunda qalmaz, gedər çörək qazanar.
 
@@ -381,7 +381,7 @@ Bi bixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
 
 *Hacı Kamyabın əndərunində. Gövhərtac və Kamran.*
 
-Göv hər tac. Əmioğlu, axır bu gün sənin sifətin mənim xoşuma gəlməyir. Bilmirəm ürəyində nə ağır fikirlər var. Guya tamam məmləkətin xəracını sənin üstünə qoyublar. Gah deyirsən gül qırılanda ağrıyır, gah ağac kəsiləndə ufuldayır, gah da bilmirəm nə. İndi də mat durubsan, nə danışırsan, nə gülürsən.
+Gövhərtac. Əmioğlu, axır bu gün sənin sifətin mənim xoşuma gəlməyir. Bilmirəm ürəyində nə ağır fikirlər var. Guya tamam məmləkətin xəracını sənin üstünə qoyublar. Gah deyirsən gül qırılanda ağrıyır, gah ağac kəsiləndə ufuldayır, gah da bilmirəm nə. İndi də mat durubsan, nə danışırsan, nə gülürsən.
 
 **Kamran**. İndiyədək uşaq idim, insanların arasında olan fərqi düşünmürdüm. İndi böyüdükcə baxıb görürəm ki, dövlətli ilə kasıbın aralarında böyük fərq var. Məsələn, mənim əmim Hacı Kamyab pulunun hesabını bilməyir. Atam baqqal İbrahim borclarının hesabını dinarınadək bilir. Bunların hər biri bir sinif nümayəndələridir. Odur ki, onlarınkı bir-birilə tutmur. Mən burada, budur neçə ildir, məvacibsiz, müftə hambalam. Səbəbini sən yaxşı bilirsən. Bağban bir gül üçün yüz xarə xidmətkar olar. İndi sənə də baxıram, özümə də baxıram və bir böyük səhv içində olduğumu düşünürəm. Sən hara, mən hara?! Sən dövlətli, mən kasıb. Sən Hacı Kamyabın qızı, mən baqqal İbrahimin oğlu.
 
@@ -401,7 +401,7 @@ Göv hər tac. Əmioğlu, axır bu gün sənin sifətin mənim xoşuma gəlməyi
 
 **Hacı Kamyab**. Bu nə sözdür, oğul, mənim evim sənin evin deyilmi? Yenə elə burada yaşayacaqsan, kontorda işləyəcəksən. İndiyədək uşaqdın. İndi sənə bir xırda məvacib də təyin elərəm. Bir müddət qulluq elərsən, sonra kontorun tamam ixtiyarını sənə tapşıraram. Səni Parisə, Londona, Istanbula göndərrəm və mənim, doğrudan da, oğlum olarsan.
 
-Kam ran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, indi də itaətinizdə varam. Mən bu əndərundan çıxdıqdan sonra tamam bu evdən uzaqlaşacağam. Hətta bu evə gendən tamaşa etməyə mənim ürəyim davam gətirə bilməyəcək.
+Kamran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, indi də itaətinizdə varam. Mən bu əndərundan çıxdıqdan sonra tamam bu evdən uzaqlaşacağam. Hətta bu evə gendən tamaşa etməyə mənim ürəyim davam gətirə bilməyəcək.
 
 **Hacı Kamyab**. Belə sözü danışma, oğul. Sən iki qardaşın bir oğlusan. Səndən mən əlimi çəkə bilərəm?!
 
@@ -435,7 +435,7 @@ Kam ran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, 
 
 **Hacı Kamyab**. O nədir?
 
-**Bibixatun**. Bir azdan sonra da qızını götürüb verəcəksən qardaşın oğlu qotur Kamra na. Ondan sonra hünəri olan evdən bayıra çıxsın. Adım olacaq qotur Kamra nın qaynanası. Bəxtəvər başımıza, qır satıb qazanc eləyəcəyik.
+**Bibixatun**. Bir azdan sonra da qızını götürüb verəcəksən qardaşın oğlu qotur Kamrana. Ondan sonra hünəri olan evdən bayıra çıxsın. Adım olacaq qotur Kamranın qaynanası. Bəxtəvər başımıza, qır satıb qazanc eləyəcəyik.
 
 **Hacı Kamyab**. Sözünü qurtardın?
 
@@ -469,7 +469,7 @@ Kam ran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, 
 
 **Bibixatun**. Bir gəl gör bu cavahirat xoşuna gəlirmi?
 
-Gö vhərtac. Bunlar kimin üçündür?
+Gövhərtac. Bunlar kimin üçündür?
 
 **Bibixatun**. Belə sənin üçün!
 
@@ -477,7 +477,7 @@ Gövhərtac. Ağam alıbdır?
 
 **Bibixatun**. Bəs kim alacaqdır?! Bir otur, qızım. Bu gərdənbəndi boynuna keçirt. Bəh, bəh, nə gözəldir! Bu gülü də döşünə tax. Bu sırğaları da gətir qulaqlarına taxım. Bu üzükləri də barmağına tax. Afərin, qızım. İndi hər kəs səni görsə deyər, bu, mələkdir, göydən enib. Mən sənin ananam, səni bu mərtəbədə gözəl bilmirdim. Bilirsənmi, qızım, bu nədir? Bu, nişandır, Xudayar xan gətiribdir. Atan səni Xudayar xanın oğluna verir. Gör sənə nə böyük bəxt açılır. (Gövhərtac söz deməyərək anasının döşünə qısılıb ağlayır.) Ağla, qızım, elə belə olar. Atam məni sənin atana verəndə, mən də bir gün ağladım.
 
-Gö vhərtac. Bunu Kamran bilirmi?
+Gövhərtac. Bunu Kamran bilirmi?
 
 **Bibixatun**. Kamran kimdir?! O nə itdir, bu sözü dilinə gətirirsən! Atan sənin başını it qibləsinə kəsər. Sən gərək fəxr eləyəsən ki, xan arvadı olub hökumət işlədəcəksən. Neçə min adam sənə baş əyəcək. Anan bir yerə gələndə hamı onun ayağına qalxacaq. Hacı Rzanın arvadı kimi itlər cürət edib mənə deyə bilməyəcəklər ki, başını kənarda yu. Hamamçıya sifariş gedəcək: Xudayar xanın oğlunun qayınanası hamama gəlir. Gərək hamama bir nəfər buraxılmasın. Bircə buraya bax. (Qalxıb əlini belinə vurur.) Ay camaat, geri çəkilin, Xudayar xanın oğlunun qayınanası gəlir!
 

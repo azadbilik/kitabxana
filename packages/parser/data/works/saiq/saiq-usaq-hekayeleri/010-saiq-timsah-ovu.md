@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Günəş tovuz qanadlarını Nil çayı sahillərinə çətir kimi açmış, quşlar xurma, limon və portağal ağaclarında səhər şənliyinə başlayaraq, budaqdan-budağa atılır, yeni doğmaqda olan günəşi şən nəğmələri ilə salamlayırdı. Səid, oğlu Nail ilə xurma ağaclarının quru budaqlarını kəsib yerə atırdılar. Bu zaman arvadı Zəhra aşağıdan səsləndi:
 
-– Səid, qapıya arşın malçı gəlmişdir, pul ver, Naziləyə paltarlıq üçün üç arşın çit alım.
+– Səid, qapıya arşınmalçı gəlmişdir, pul ver, Naziləyə paltarlıq üçün üç arşın çit alım.
 
 Səid ciblərini araşdıra-araşdıra:
 

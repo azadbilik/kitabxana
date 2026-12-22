@@ -1303,7 +1303,7 @@ Misali-məşhurdur: hər oxuyan Molla Pənah, hər qatırçı Murad olmaz. Molla
 
 Ağdam tərəfə yolları düşənlər, orada Muradbəyli adlı kənd olduğunu yəqin eşidiblər. Bu kənd hal-hazırda Ağdam şəhəri ilə birləşməkdədir. Bu kəndin birinci sahibi Murad bəy olubdur ki, qabaqca
 
-Qarabağ xanının qatırçısı olubdur. Qatırçılıqda çox mahir olduğund an
+Qarabağ xanının qatırçısı olubdur. Qatırçılıqda çox mahir olduğundan
 
 xan ona bəylik verib, haman kəndi də ona bağışlayıb. İndi Murad bə
 

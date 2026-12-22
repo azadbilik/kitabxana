@@ -108,4 +108,4 @@ Saray adamnarı işə başdıyıllar. Hətəm kişini də tapıb şahın hüzuru
 
 – Yusif, oğlum, bu sənsənmi? – deyə şahı qucaxlıyır.
 
-Ata-oğul burda görüşüllər. Mərcanı gətirillər, toy qur tarır. Şən həyat başdıyır. Onnar öz arzularına çatıllar. Hamı öz arzusuna çatsın.
+Ata-oğul burda görüşüllər. Mərcanı gətirillər, toy qurtarır. Şən həyat başdıyır. Onnar öz arzularına çatıllar. Hamı öz arzusuna çatsın.

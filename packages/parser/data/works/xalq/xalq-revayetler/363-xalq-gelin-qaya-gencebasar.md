@@ -66,4 +66,4 @@ Deyilənlərə görə, həmin gündən o kəndin adı «Gəlin qaya» kəndi qal
 
 Hacı Abdalın qəbri uca bir dağın başında olduğuna görə, dörd bir yanı gül-çiçəyin içindədir.
 
-Hacı Abdalın qəbri ilə «Gəlin qaya» da şı isə bir-birinə tamaşa edir. Hal-hazırda həmin dağın ətəklərinə hər il kənd camaatı yaylağa çıxır. Hər yerdən oraya qonaqlar gəlir. Hacı Abdal dağının mənzərəsi adamı heyran qoyur. Gül-çiçəyinin iyisindən adamlar nəfəs dolusu çəkirlər. Hacı Abdal dağının bir tərəfi də meşəlikdir.
+Hacı Abdalın qəbri ilə «Gəlin qaya» daşı isə bir-birinə tamaşa edir. Hal-hazırda həmin dağın ətəklərinə hər il kənd camaatı yaylağa çıxır. Hər yerdən oraya qonaqlar gəlir. Hacı Abdal dağının mənzərəsi adamı heyran qoyur. Gül-çiçəyinin iyisindən adamlar nəfəs dolusu çəkirlər. Hacı Abdal dağının bir tərəfi də meşəlikdir.

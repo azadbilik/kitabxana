@@ -11,8 +11,8 @@ order: 83
 sourceNote: 'https://az.wikisource.org/wiki/Kuropatkin%C9%99'
 status: DRAFT
 ---
-Kimdir bizim m inarədə əzanları susduranlar?
-“Doğru yola sapm a!” deyib qanlı irin qusduranlar?
+Kimdir bizim minarədə əzanları susduranlar?
+“Doğru yola sapma!” deyib qanlı irin qusduranlar?
 Kimlor böylə qara pərdə çəkdi bizim bu minbərə?
 “Qari!” deyə xitab etdi Türküstanda yigitləro?
 Təkməloyib Türküstanın ogilməyon başlarını?
@@ -29,7 +29,7 @@ Unut, oski günü, unut!
 Bax, göydəki qara bulud
 Mozlumların ahıdır!..
 “Din” söylodik, Quranların təbdilinə yeltondiniz,
-“Dil” söylodik, fıkrimizo m əzar oldu Qara doniz.
+“Dil” söylodik, fıkrimizo məzar oldu Qara doniz.
 Zongin idik, qurd oldunuz, yurdumuza saldırdınız,
 Gözollərin köksündoki altunları çaldırdınız!
 Adlarını doyişdirib məmləkətin, ilin, ayın,

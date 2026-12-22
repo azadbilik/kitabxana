@@ -31,7 +31,7 @@ Ağdaş xəyalı ilə ağarmış qaşım, gözüm,
 Üzünük üzübdü taqəti biganələr kimi.
 
 Şeytansifət rəqib sənə yol tapan günü,
-Bərbad oldu qəlb evi vira nələr kimi.
+Bərbad oldu qəlb evi viranələr kimi.
 
 Məcnunla yan-yana çəkilir Rəmzinin adı,
 Gəzməkdə indi dilləri əfsanələr kimi.

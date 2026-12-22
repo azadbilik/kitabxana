@@ -20,7 +20,7 @@ status: DRAFT
 
 **Əliağa** (girərək və oyan-buyana baxaraq). Yaxşıdır də! Döndərmişsiniz xarabanı kababçı dükanına. Xor - Xor qəlyan... piti... Yaxşıdır də... (Kimsə danışmır.) Yoldaş Süleyman, olar ki, zəhmət çəkəsiniz, biz burada işləyək? Pojalsta! Naborşiklərin öz otağı var...
 
-Al lahverdi. Axşam vaxtı genə işə düşdük də...
+Allahverdi. Axşam vaxtı genə işə düşdük də...
 
 **Süleyman**. Saat yeddidir, atıla-atıla durub gəlib üstümə ki, nə var iş bilmişəm.
 
@@ -124,7 +124,7 @@ Məmmədə li. Əbdülrəhim, necə gedirəm? Başla görək!
 
 Əbdülrəh im. Əlimə də ala bilməyəcəyəm. Məcbur deyiləm ki, kefli-kefli tərcümə edim. (Başını yerə qoyur, yatır.)
 
-Məmmə dəli. Ada, Əbdülrəhim! Əbdülrəhim! (Əbdülrəhim tərpənmir.
+Məmmədəli. Ada, Əbdülrəhim! Əbdülrəhim! (Əbdülrəhim tərpənmir.
 
 **Məmmədəli** onu silkələyərək.) Əbdülrəhim! Əbdülrəhim! (Əbdülrəhim tərpənmir.)
 
@@ -257,7 +257,7 @@ Hə, olmıya ölünüz ölüb?..
 
 **Əhməd**. Get, ada! Gözləri şişib...
 
-Cav ad. Necə, özüm ölüm sancılanmışdım, ölürdüm, yarımca şüşə araq içmişəm ki, sancım kəsilsin.
+Cavad. Necə, özüm ölüm sancılanmışdım, ölürdüm, yarımca şüşə araq içmişəm ki, sancım kəsilsin.
 
 **Əhməd**. Çortovoy materi! Biri yatır yuxuya qalır, biri sancılanır.
 
@@ -335,7 +335,7 @@ Qara Əbdülrəhman. Baqrat gedib yatıb; çağırdıq, tumanköynəkdə yorğan
 
 **Əbdülrəhman**. Məmmədəli, nöşün deyirsən dekret onundur? Keçən ayın 12-də dekretləri Cavad eləmişdi, ondan sonra hesab ilə bu gecə düz mənə düşür.
 
-Məmmə dəli. Mən bilmirəm, özünüz ayırd eləyiniz.
+Məmmədəli. Mən bilmirəm, özünüz ayırd eləyiniz.
 
 **Cavad**. Necə bilmirəm? Özün bilmirsən ki, bu gecə dekret mənimdir?
 

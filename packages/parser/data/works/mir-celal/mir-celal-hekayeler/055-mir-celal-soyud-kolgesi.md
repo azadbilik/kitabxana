@@ -40,7 +40,7 @@ Papiros çəkən də soyuqqanlı cavab verdi:
 
 Atlılar kimin barəsindəsə deyişirdilər. O dedi: bu dandı, bu dedi, o rədd elədi. Onların söhbətindən bir mətləb çıxmadığını görən bostançı məyus və peşman öz dəyəsinə qayıtdı.
 
-İkinci gün Salman əmi kölgəlikdə uzanan bir şəhərlini dinləyirdi. Ş əhə rli, görünür ki, piyadalıq görmədiyindən, yol yorğunu olduğundan səssiz, hərəkətsiz uzanmışdı. Bir xeyli dayanandan sonra Salman əmi çıxıb getmək istəyirdi ki, şəhərli dilləndi:
+İkinci gün Salman əmi kölgəlikdə uzanan bir şəhərlini dinləyirdi. Şəhərli, görünür ki, piyadalıq görmədiyindən, yol yorğunu olduğundan səssiz, hərəkətsiz uzanmışdı. Bir xeyli dayanandan sonra Salman əmi çıxıb getmək istəyirdi ki, şəhərli dilləndi:
 
 – Necə sözdü, ay dayı?
 

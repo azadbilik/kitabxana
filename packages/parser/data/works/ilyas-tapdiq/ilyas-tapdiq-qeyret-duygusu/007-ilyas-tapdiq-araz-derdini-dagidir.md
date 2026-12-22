@@ -52,7 +52,7 @@ Sağ yanında çox yubandıq,
 Keçək soluna-soluna!
 
 Yatağından sərpib ana,
-Araz sevmir bu daş qını!
+Araz sevmir bu daşqını!
 Yarpaq-yarpaq yağır sona—
 Duru göldür hər daşqını!
 Yarğanlıqdan keçib Araz!..

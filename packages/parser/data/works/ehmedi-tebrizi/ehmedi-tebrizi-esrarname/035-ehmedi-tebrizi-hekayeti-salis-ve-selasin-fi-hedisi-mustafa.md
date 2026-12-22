@@ -11,7 +11,7 @@ order: 35
 sourceNote: 'https://archive.org/details/tebrizli-ahmedinin-esrarname-tercumesi/page/n192'
 status: PUBLISHED
 ---
-Mustafa didi ki bir cəmi mə lək
+Mustafa didi ki bir cəmi mələk
 Hər zaman yire inərlər əz-fələk
 
 Tağılurlar cümlə bər-ru-yi zəmin
@@ -78,7 +78,7 @@ Bən anunçun qılmışam anı ulu
 Ta olam gönlündə anun sevgülü
 
 Çün anun meyli benümlendür bilün
-Özgəsin qamu ana tabi qı lun
+Özgəsin qamu ana tabi qılun
 
 Çün benüm dostum anlar dost bilə
 Pəs həqiqətdə benümlen dost ola

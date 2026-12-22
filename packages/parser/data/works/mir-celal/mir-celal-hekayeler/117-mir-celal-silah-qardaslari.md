@@ -186,7 +186,7 @@ Alyoşa üç ay Bakıda yaşayandan, möhlətini bitirəndən sonra cəbhəyə, 
 
 – Oğul, başarsan Nəcəfi də yola sal gəlsin, beş-on gün dincəlsin, neçə ildir ev üzü görmür. Lap elə ikiniz gəlsəniz, nə yaxşı olar!..
 
-Səltənətin – zahirən sadə, yoxsul görünən, sinəsində aslan ürəyi döyünən, ana məhəbbəti müqəddəsliyinin canlı bir təcəssümü olan bu qadının Aleksandra buraxdığı təsir silinməz idi. O özünü danlayıb de yirdi: "Sən kölgə kimi yavaş, səssiz gəzən bu qadınları görüb onları avam sayırdın. Gör ki, yüksəklik yalnız kitab və elmlə deyil. Yad bir adamı xəstəxanalardan gələn bir yaralını oğul məhəbbəti ilə əzizləyən, istehsalatda fəal çalışan, ailədə müharibənin törətdiyi məhrumiyyətləri həzm edən, ağır oğul intizarına dözən dul bir qadın cəbhə adamlarından, əsgərdən az iş görmür. Arxada belə adamlar qoyub gedən əsgər, əlbət ki, basılmavacaqdır..."
+Səltənətin – zahirən sadə, yoxsul görünən, sinəsində aslan ürəyi döyünən, ana məhəbbəti müqəddəsliyinin canlı bir təcəssümü olan bu qadının Aleksandra buraxdığı təsir silinməz idi. O özünü danlayıb deyirdi: "Sən kölgə kimi yavaş, səssiz gəzən bu qadınları görüb onları avam sayırdın. Gör ki, yüksəklik yalnız kitab və elmlə deyil. Yad bir adamı xəstəxanalardan gələn bir yaralını oğul məhəbbəti ilə əzizləyən, istehsalatda fəal çalışan, ailədə müharibənin törətdiyi məhrumiyyətləri həzm edən, ağır oğul intizarına dözən dul bir qadın cəbhə adamlarından, əsgərdən az iş görmür. Arxada belə adamlar qoyub gedən əsgər, əlbət ki, basılmavacaqdır..."
 
 Aleksandr Zvonaryov cəbhəyə çatmağa tələsirdi. O, əziz komandirini qucaqlayacaq, anasından gördüyü yaxşılıqlar üçün ona təşəkkür edəcək, evlərində keçirdiyi günlərdən fürsət düşdükcə, şirin-şirin danışacaqdı...
 
@@ -274,7 +274,7 @@ Aleksandr Zvonaryov möhkəm istehkamları yarıb gedən qoşunlara, alman şəh
 
 Hansı döyüşçü, şəhid komandirin adını çəksə Alyoşa qabaqlara, Almaniyanın mərkəzlərinə işarə edirdi:
 
-– N əcəf irəlidədir! Kim Nəcəfi sevir və onun ruhunu sevindirmək istəyirsə, dayanmadan irəliyə!
+– Nəcəf irəlidədir! Kim Nəcəfi sevir və onun ruhunu sevindirmək istəyirsə, dayanmadan irəliyə!
 
 Aleksandr Zvonaryov bir günü, gələcəkdə labüddən yaşamalı olduğu bir günün ağırlığını duyurdu: "Gedənlər qayıdanda, analar yollara çıxıb öz balasını qucaqlayanda, Səltənət oğlunu soruşanda mən nə cavab verəcəyəm?.."
 

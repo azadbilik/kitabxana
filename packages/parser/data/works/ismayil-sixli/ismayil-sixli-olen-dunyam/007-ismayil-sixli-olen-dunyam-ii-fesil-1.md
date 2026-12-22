@@ -108,7 +108,7 @@ Kabı kişi Kərəməlinin həyəcandan titrəyən əllərinə, səyriyən dodaq
 
 – Mən yenə soruşuram; sənin Halay bəylə nə işin?
 
-Kərəməli yerini rahatladı, bir az bundan əvvəl canına hopmuş qor xunu unutdu:
+Kərəməli yerini rahatladı, bir az bundan əvvəl canına hopmuş qorxunu unutdu:
 
 – Kabı dayı, Şura hökuməti yeni qurulanda olan aclıq ili yadınıza gəlirmi? Yadınızdadımı kəndimizdə neçə adam acından şişib tuluğa döndü. Damların altında para əppəkdən ötrü uşaqlar sabah açılana qədər mələşirdilər. Bax onda mən də balalarımnan birlikdə damın altında ac qalmışdım, Uşaqlar yerlərinə qor dolmuş kimi yorğanın altında çapalayır, gözlərinə yuxu getmirdi. Eşitməyibsənmi ilan vuran yatar, ac yatmaz. Səndən də üzüm qara, uşaqların anası da yorğana bürünüb hıçqırırdı. Elə mən özüm də. Gözümü damın his basmış pərdilərinə zilləyib elə hey fikirləşirdim. Evdə satılası bir şeyim yox idi ki, bazara çıxardım. Nə qonumda bir şey var idi, nə də qonşuda. Hamı mənim günümdə idi. Səhəri diri gözlü açdım. Dan qızaranda evdən çıxdım, gün xeyli qalxana qədər fikrimdə aranı dağa koçürdüm, dağı arana:
 

@@ -3304,7 +3304,7 @@ Beləcə aylar, illər ötdü. Ayzenat əldən-ələ düşdü. “Günkeçirməl
 
 Bu, hələ başlanğıc idi. İki il sonra sovet hakimiyyəti devrilib, ölkədə “keçid dövrü”nə qədəm qoyulanda, iqtisadi böhran dərinləşən də, qadın alveri yeni vüsət götürəcək, təşkilatlanacaqdı. Sərhəd lər açılanda isə cavan, göyçək qız-gəlinlərin sorağı Türkiyədən, İrandan, Dubaydan, neçə-neçə qeyri-məmləkətlərdən gələcəkdi.
 
-İndilikdə isə bütün çirkin əməllər yalnız daxildə hökmfərma idi. Mahamovanın “qız-gəlin kolleksiyası”nda hər millət dən nü ma yəndələr vardı. Kimin könlü hansı xalqın “gözəlini” istəyir, lüt fən bu yursun Mahamovanın hüzuruna, ar zusuna mütləq çatacaqdı...
+İndilikdə isə bütün çirkin əməllər yalnız daxildə hökmfərma idi. Mahamovanın “qız-gəlin kolleksiyası”nda hər millət dən nümayəndələr vardı. Kimin könlü hansı xalqın “gözəlini” istəyir, lütfən buyursun Mahamovanın hüzuruna, arzusuna mütləq çatacaqdı...
 
 ***
 

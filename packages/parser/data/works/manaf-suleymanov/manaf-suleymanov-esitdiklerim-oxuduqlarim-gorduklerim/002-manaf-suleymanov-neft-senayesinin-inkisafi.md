@@ -566,15 +566,15 @@ Liza xanımla Avropa səyahətinə gedirlər. Venetsiyadakı binaların arxitekt
 
 Murtuz Muxtarovun bu mülkünü ev podratçısı Hacı Qasımov icarəyə götürüb başa çatdırır.
 
-Bir dəfə yenə də Beslanda, restoranda oturub nahar edir və qatarı gözləyirmiş. Birdən qaçhaqaç düşür: «Zəlim xan gəlir...», «Zəlim xanın süvari dəstəsi stansiyaya basqın edir...» sözləri ağızdan-ağıza keçir.
+Bir dəfə yenə də Beslanda, restoranda oturub nahar edir və qatarı gözləyirmiş. Birdən qaçhaqaç düşür: «Zəlimxan gəlir...», «Zəlimxanın süvari dəstəsi stansiyaya basqın edir...» sözləri ağızdan-ağıza keçir.
 
 Neftxudanın yanındakı adam deyir ki, «ağa, at da var, kareta da, hazırdır, dur qaçaq!».
 
 «Heç yerə gedən deyiləm!» deyə o cavab verir. «Sən də otur».
 
-Çox çəkmir, salon boşalır, atlılar stansiyanı araya alırlar. Salonda oturmuş iki adamın geyimi və görkəmi Zəlim xanın diqqətini cəlb edir; adam göndərib onu yanına çağırtdırır. Neftxuda təklifi rədd edir. Süvarilər onu öldürməyə Zəlim xandan icazə istəyirlər. O razılaşmır, özü neftxudaya yaxınlaşır. Muxtarov stulu çəkib ona yer təklif edir: «Əyləş, qonağım ol!» deyir. Qonaq sözü Zəlim xanın xoşuna gəlir, oturur. Dostlaşırlar. Sonralar bir-birinə hədiyyələr göndərirlər. Zəlim xan mərdlik əlaməti kimi ona bir gümüş xəncər və zər qotazlı bir başlıq da yollayır.
+Çox çəkmir, salon boşalır, atlılar stansiyanı araya alırlar. Salonda oturmuş iki adamın geyimi və görkəmi Zəlimxanın diqqətini cəlb edir; adam göndərib onu yanına çağırtdırır. Neftxuda təklifi rədd edir. Süvarilər onu öldürməyə Zəlimxandan icazə istəyirlər. O razılaşmır, özü neftxudaya yaxınlaşır. Muxtarov stulu çəkib ona yer təklif edir: «Əyləş, qonağım ol!» deyir. Qonaq sözü Zəlimxanın xoşuna gəlir, oturur. Dostlaşırlar. Sonralar bir-birinə hədiyyələr göndərirlər. Zəlimxan mərdlik əlaməti kimi ona bir gümüş xəncər və zər qotazlı bir başlıq da yollayır.
 
-Çar hökuməti Zəlim xanı öldürəndən sonra, neftxuda adam göndərib onun oğlunu və qızını Bakıya gətizdirir, xeyli qonaq saxlayır; hər ikisini Peterburqa, öz xərcinə oxumağa göndərir. Oğlan aqronom, qız isə həkim olur.
+Çar hökuməti Zəlimxanı öldürəndən sonra, neftxuda adam göndərib onun oğlunu və qızını Bakıya gətizdirir, xeyli qonaq saxlayır; hər ikisini Peterburqa, öz xərcinə oxumağa göndərir. Oğlan aqronom, qız isə həkim olur.
 
 Həyətlərdə gəzib mahnı oxuyan Fatma adlı bir qız Muxtarovun diqqətini cəlb edir, onu qızlığa götürür, ona öz familiyasını verir, musiqi təhsili almağına kömək göstərir. Sonralar Fatma Muxtarova respublikanın adlı-sanlı sənətkarı olur.
 

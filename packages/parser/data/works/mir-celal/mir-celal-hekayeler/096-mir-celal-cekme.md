@@ -142,7 +142,7 @@ Mirzə Xəyal bir az da ehtirasla danışdı:
 
 Mirzə Xəyalın indidən oturub elə məsələlərə əl atması bəyə acıq gəldi:
 
-– Sənin bağın da, kəhrizin də çoxdan Allah rəhmətinə gedib. Bol şeviklər onun yerində motor qoyublar, kim bilir, necə kolxoz-molxoz qurublar, çox da gücləndiriblər.
+– Sənin bağın da, kəhrizin də çoxdan Allah rəhmətinə gedib. Bolşeviklər onun yerində motor qoyublar, kim bilir, necə kolxoz-molxoz qurublar, çox da gücləndiriblər.
 
 Mirzə Xəyal əvvəldən, hələ bolşeviklər gəlməmişdən çox-çox qabaq duymuşdu ki, İsrafil bəyin, onun rəhmətdən uzaq atası Mikayıl bəyin gözü Sulduz bağlarındadır. Bir dəfə bu bağlarda çaxır zavodu tikmək üçün Mikayıl bəy Mirzənin yanına da gəlmişdi. Mirzə onu qapısından qovmuşdu:
 

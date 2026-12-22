@@ -122,7 +122,7 @@ Qızın belə bir ağır and verməsi onu əsəbləşdirmişdi:
 
 Qız daha heç nə soruşmamışdı, çevrilib üzü erməni kəndinə doğru qaçmağa başlamışdı, heç dala da baxmamışdı.
 
-Axşam Komandir erməni qızını burax dığına görə onu danlayanda demişdi:
+Axşam Komandir erməni qızını buraxdığına görə onu danlayanda demişdi:
 
 - Komandir, mən arvad davası eləmirəm, torpaq davası eliyirəm.
 
@@ -1484,7 +1484,7 @@ Komandir xəbər göndərmişdi:
 
 - Ona deyin, proletariatın inqilabda itirəcəyi bircə zənciridi, onu da biz çoxdan itirmişik. Bağırmasın, yoxsa onun özünü də oğurlayarıq.
 
-İkinci görmüşdü bu həna o hənadan d eyil barışmalı olmuşdu. Bundan sonra Komandir gətirdikləri ermənini prokurorla dəyişmişdi. İkinci də hökumətin şər maşınını işə salmışdı.
+İkinci görmüşdü bu həna o hənadan deyil barışmalı olmuşdu. Bundan sonra Komandir gətirdikləri ermənini prokurorla dəyişmişdi. İkinci də hökumətin şər maşınını işə salmışdı.
 
 - Cəbhəçilər prokuroru Salatın Əsgərovanın qatili ilə dəyişiblər.
 

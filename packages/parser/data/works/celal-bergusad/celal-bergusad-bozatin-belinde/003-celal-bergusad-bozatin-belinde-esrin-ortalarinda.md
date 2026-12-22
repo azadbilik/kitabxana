@@ -55,7 +55,7 @@ Birdən it uzun zəncirini cingildədib hürdü. Qalayçı devikə-devikə yerid
 
 – Ya iti saxlayın, ya kötüyü!
 
-Qalayçı qapıdan keçərkən ikiqat oldusa da, qoltuğundakı qazandan böyük, saçaqlı papağı çərçivəyə dəydi. Alo əl saxladı. Hələ də şişi çəkilməyən gözləri ilə qonağı başdan-ayağa nəzərdən keçirdi. Qalayçının gümüş toqqasından gümüş qınlı uzun bir xəncər sallanmışdı. Əynindəki gödək, ağ kürkü, baldırlarına dola dığı boz dolaqları hisli-paslı idi. Sarı saçları qara papağının altından axıb, enli alnını və seyrək, qızılı qaşlarını örtmüşdü. Ağ, arıq sifətində Alo nun oğluna gətirdiyi kəklik yumurtasına bənzər balaca çillər görünürdü. Qırğı burnu, kərki çənəsi, qabarıq almacıqları onu bir qədər zəhmli göstərirdi. Onun ağıllı qonur gözləri Alonun yoxsul daxmasını gəzir, ləmədəki paxır qabların üstündə dayanırdı.
+Qalayçı qapıdan keçərkən ikiqat oldusa da, qoltuğundakı qazandan böyük, saçaqlı papağı çərçivəyə dəydi. Alo əl saxladı. Hələ də şişi çəkilməyən gözləri ilə qonağı başdan-ayağa nəzərdən keçirdi. Qalayçının gümüş toqqasından gümüş qınlı uzun bir xəncər sallanmışdı. Əynindəki gödək, ağ kürkü, baldırlarına doladığı boz dolaqları hisli-paslı idi. Sarı saçları qara papağının altından axıb, enli alnını və seyrək, qızılı qaşlarını örtmüşdü. Ağ, arıq sifətində Alo nun oğluna gətirdiyi kəklik yumurtasına bənzər balaca çillər görünürdü. Qırğı burnu, kərki çənəsi, qabarıq almacıqları onu bir qədər zəhmli göstərirdi. Onun ağıllı qonur gözləri Alonun yoxsul daxmasını gəzir, ləmədəki paxır qabların üstündə dayanırdı.
 
 Alo qonağının ağıllı adam olduğunu anlayıb kürəyini dağarcıqdan çəkdi, əlindəki qıyığı palana taxıb mehribanlıqla ona yer göstərdi:
 

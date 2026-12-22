@@ -14,19 +14,19 @@ status: DRAFT
 *Vaqe olur Nataşanın otağında. Məşədi Qulam əyləşib başında araqçın. Nataşa qolunu*
 *onun boynuna salıb, şərab verir.*
 
-Na taşa. Bu rumkanı da mənim sağlığıma vur.
+Nataşa. Bu rumkanı da mənim sağlığıma vur.
 
 **Məşədi Qulam**. İçmirəm, ay məşədinin maral balası, dəxi doymuşam.
 
-Na taşa. Mənim sağlığıma içmirsən, mən də səndən küsəcəyəm. Ölsən də sənə öpüş verməyəcəyəm.
+Nataşa. Mənim sağlığıma içmirsən, mən də səndən küsəcəyəm. Ölsən də sənə öpüş verməyəcəyəm.
 
 **Məşədi Qulam**. İçsəm, öpüş verərsən?
 
-Na taşa. Əlbəttə.
+Nataşa. Əlbəttə.
 
 **Məşədi Qulam**. Ver bura, ay madam. (İçir.) Bir busə məndən eləmə müzayiqə. Mən səndən etmərəm müzayiqə. Can, di buxaqdan iki busə ver.
 
-Na taşa. Sonra.. sonra. Görürəm yuxun gəlir. Gəl uzan təxtin üstündə.
+Nataşa. Sonra.. sonra. Görürəm yuxun gəlir. Gəl uzan təxtin üstündə.
 
 *Məşədi Qulamı təxtin üstə uzadır.*
 
@@ -36,11 +36,11 @@ Na taşa. Sonra.. sonra. Görürəm yuxun gəlir. Gəl uzan təxtin üstündə.
 
 **Məşədi Qulam**. Loblu, loblu.
 
-Na taşa. Əməlli de, lyublyu, lyublyu...
+Nataşa. Əməlli de, lyublyu, lyublyu...
 
 **Məşədi Qulam**. Loblu, loblu.
 
-Na taşa. Lyublyu de, maşaduşka.
+Nataşa. Lyublyu de, maşaduşka.
 
 **Məşədi Qulam**. Loblu... Yenə loblu.
 

@@ -478,7 +478,7 @@ Tək əldən səs çıxmaz, birləşsək, zəfər Bizimdir, şübhəsiz, neylər
 
 *Dilbər içəri girib baş əyir.*
 
-Di lbər
+Dilbər
 Şövkətli hökmdar, Uluğ bəy gəlmiş.
 
 Nüşabə

@@ -228,7 +228,7 @@ Bayaqdan İmranın onunla razılaşdığını zənn edən Kosaoğlu, birə sancm
 
 – Nə? Yağ-pendir? Başına söz qəhətdir? Ə, o qədər yağ-pendir hardadır ki, hazırlığı da ödəyək, əməkgününə də paylayaq?
 
-– Demək, pis işləyirik. Anbarda yağ da, pendir də, ət də, y umurta da, lap alma-armud da olmalıdır ki, kolxozçular əməkgünə alsınlar. Bax, onda kolxozçu qapı-bacadan əl çəkəcək. İnəyi gətirib kolxoza təhvil verəcək və deyəcək ki, alın bunu məndən, onsuz da hər şeyi hazır alıram. Amma siz neyləmək istəyirsiniz? Kolxozdan heç nə vermirsiniz, normalarını da əllərindən alırsınız. Bəs camaat nəylə dolansın? Sizin belə hərəkətiniz hökumətin, partiyanın siyasətinə ziddir.
+– Demək, pis işləyirik. Anbarda yağ da, pendir də, ət də, yumurta da, lap alma-armud da olmalıdır ki, kolxozçular əməkgünə alsınlar. Bax, onda kolxozçu qapı-bacadan əl çəkəcək. İnəyi gətirib kolxoza təhvil verəcək və deyəcək ki, alın bunu məndən, onsuz da hər şeyi hazır alıram. Amma siz neyləmək istəyirsiniz? Kolxozdan heç nə vermirsiniz, normalarını da əllərindən alırsınız. Bəs camaat nəylə dolansın? Sizin belə hərəkətiniz hökumətin, partiyanın siyasətinə ziddir.
 
 – Avazın yaxşı gəlir, oxuduğun Quran olsa. Ə, bunları hardan alım?
 

@@ -20,7 +20,7 @@ Qardaşlarım! Yazmağa qolum yorulub, danışmağa dilim bağlanıb. Əhvalım 
 
 – Bəndə Təbrizdən gəlmişəm, dost-aşnaları ziyarət etməyə (pul yığmağa).
 
-Uzun donlu, saqqalı sığallı ağam ilə söhbət imiz xeyli səkdi. Əzon cümlə buyurdular:
+Uzun donlu, saqqalı sığallı ağam ilə söhbətimiz xeyli səkdi. Əzon cümlə buyurdular:
 
 – Mənim mərhum atamın “bir təsbihdən bir dənə artıq, ya bir dənə əskik övrəti var idi”.
 

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Ol zamandan ki, etdi həft aba
 Ümməhat izdivacini peyda,
-Gəldi ondan vüc udə çox fərzənd.
+Gəldi ondan vücudə çox fərzənd.
 Bəzi biəqlü bəzi danişmənd.
 Mən dəxi bir yeganə fərzəndəm,
 Deyiləm naxələf, xirədməndəm.

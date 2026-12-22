@@ -132,7 +132,7 @@ Bənd üstündə, mitinqin şirin yerində Qumaş Barxudarı geri çağırdı ki
 
 – Bağışla, ay oğul, xəstə olmuşam, qocalığın üzü qara olsun, məni bağışla!
 
-Kənd soveti sədri Qələndər kişi kənardan göz qoyurdu. Bədirnisənin, ömründə ictimai həyat, idarə, iclas tanımayan qarının deputata ərizə gətirdiyini görəndə bir az da narahat olmuşdu: "Görəsən, bu nə şikayətdir. Yəqin, bunu öyrədən var. Bəlkə mənim özümdən ərizə ve rir, kim bilir..."
+Kənd soveti sədri Qələndər kişi kənardan göz qoyurdu. Bədirnisənin, ömründə ictimai həyat, idarə, iclas tanımayan qarının deputata ərizə gətirdiyini görəndə bir az da narahat olmuşdu: "Görəsən, bu nə şikayətdir. Yəqin, bunu öyrədən var. Bəlkə mənim özümdən ərizə verir, kim bilir..."
 
 Başqa bir məsələ olsaydı, Qələndər kişi Barxudardan soruşardı. Bilirdi ki, Barxudar ondan söz gizlətməz. Amma burada özü haqqında bir iş olacağından ehtiyatlanıb, soruşmağa ürək eləmədi. Yanakı bir Bədimisəyə baxdı, bir də Barxudann əlindəki paketə baxdı, bir şey hiss edə bilmədiyindən köksünü ötürdü.
 

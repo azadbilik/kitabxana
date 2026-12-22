@@ -37,4 +37,4 @@ Qoyun-quzu qorxmadan
 Kim qıyar insanları
 İşdən, gücdən ayıra.
 İş, həyat hərəkətdir,
-H ərəkət - bərəkətdir.
+Hərəkət - bərəkətdir.

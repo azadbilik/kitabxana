@@ -31,7 +31,7 @@ Mövalilər imamı Cəfər oldı.
 İmam Kazım, Əli, Musa, Rizadan
 Təqidür, hanqi şah əsgər oldı
 
-İirşdi vəd əsi Sahib-Zamanun,
+İirşdi vədəsi Sahib-Zamanun,
 Ulu divan quruldı, məhşər oldı.
 
 Olar ki, tabeyi mərvanil ərdür,

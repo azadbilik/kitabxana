@@ -157,7 +157,7 @@ Elmira eyni əzmlə rektorun qəbul günündə növbəyə yazılıb kağızları
 
 Elmira indi atasına izah edir:
 
-– A tacan, sən məni yarımçıq qəzetçi eləmək istəmisən, belə adamı ali məktəbə qoysalar da, səhvdir. Neçə il yalandan corab artelindən mənə kağız almısan. Mən yalandan yox, doğrudan işləyəcəyəm. Həmin corab artelində toxucu olacağam. İstehsalatçı olacağam. Fəhlələrə özümü sevdirəcəyəm, son qərarım budur!
+– Atacan, sən məni yarımçıq qəzetçi eləmək istəmisən, belə adamı ali məktəbə qoysalar da, səhvdir. Neçə il yalandan corab artelindən mənə kağız almısan. Mən yalandan yox, doğrudan işləyəcəyəm. Həmin corab artelində toxucu olacağam. İstehsalatçı olacağam. Fəhlələrə özümü sevdirəcəyəm, son qərarım budur!
 
 İndi qəssab Məşədi Rəhim, qızının bu hərəkətinə təəccüb qalır, bilmir ki, məktəblə, müəllimlərlə dalaşsın, yoxsa onunla üzə duran Elmira ilə!
 

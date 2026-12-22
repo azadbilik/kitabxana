@@ -853,7 +853,7 @@ Ah, o gözlər bəni öldürdü, yetər!
 
 *Dışarıdan əskəri musiqi eşidilir. Əbu Tahir təlaşla içəri soqulur.*
 
-ƏbuTah ir
+ƏbuTahir
 
 Gəldilər, gizlənəlim.
 

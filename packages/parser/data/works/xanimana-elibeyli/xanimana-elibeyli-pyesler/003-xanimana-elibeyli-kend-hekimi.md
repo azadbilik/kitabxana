@@ -796,7 +796,7 @@ Olmuşdu kənddə bir dəfə.
 Bütün kənd adamı hamı
 Toplaşmışdı hər tərəfə.
 Qırxırdılar qoyunları,
-İpək-ipək o yunları.
+İpək-ipək oyunları.
 Nə gözəldir o çöl, düz,
 Çay büllur beşiyində...
 Durarıq gecə-gündüz

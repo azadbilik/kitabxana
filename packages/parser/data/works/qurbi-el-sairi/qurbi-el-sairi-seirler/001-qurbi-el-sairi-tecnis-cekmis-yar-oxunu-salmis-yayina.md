@@ -23,7 +23,7 @@ Gəlibdir sinəm ğəmzənin oxuna,
 
 Boynunu uzatmış ay qular kimi,
 Pünhan avçını say qular kimi,
-Yarını itirən bay qular kimi,
+Yarını itirən bayqular kimi,
 Gecə gündüz gərək bu sədaqları.
 
 Yar kimlərdir yağı sevdiyim,

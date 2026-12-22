@@ -18,7 +18,7 @@ Muştuluq sənə söyüdlər,
 Kölgəyə qızlar gələyir
 
 Gələr bir bölük göyçəklər,
-Ağ üzdə qara bir çəklər,
+Ağ üzdə qara birçəklər,
 Bağçada alvan çiçəklər,
 Dərməyə nazlar gələyir
 

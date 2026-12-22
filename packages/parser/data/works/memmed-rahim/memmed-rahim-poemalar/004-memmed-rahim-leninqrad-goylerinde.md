@@ -1292,7 +1292,7 @@ Göydə ləngər vuran bir tərlan gəlir,
 Bəs neçin o belə pərişan gəlir?!
 Sanki bir gəmidir həyatı darda,
 Gah batır, gah çıxır göy dalğalarda.
-Cahan gözlərində bir vira nədir,
+Cahan gözlərində bir viranədir,
 Qərib durna kimi yol azmış, nədir?!
 Yox, yox… Durna deyil, o, qəhrəmandır,
 Asiman içində bir asimandır!

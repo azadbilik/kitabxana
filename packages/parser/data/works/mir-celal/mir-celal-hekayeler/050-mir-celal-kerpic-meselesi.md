@@ -316,7 +316,7 @@ O, əlini qaldırdı:
 
 – Açığı budur.
 
-– O lu b belə şey?
+– Olub belə şey?
 
 – Olmayıb elə şey.
 

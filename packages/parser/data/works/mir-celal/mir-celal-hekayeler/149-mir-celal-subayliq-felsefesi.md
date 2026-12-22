@@ -173,7 +173,7 @@ Bəs indi?
 
 Maym birində Cavad nümayişə getmədi, çünki daha onda addımlamaq taqəti qalmayıb. Doğrudur, yaşı 60-a çatmayıb, amma görənlər ona 60-dan da çox yaş verər. Üzü qırışıb, gözləri kiçilib, başı ağarıb, bel əyilib, yerişi yavaşıyıb, özü də dinib-danışmaz olub. Ancaq, necə deyərlər, alovu sönməyib. Camaat kimi o da bayram eləmək, çox şeyləri unutmaq, bir çox şeyləri də yada salmaq istəyir.
 
-Bəlkə bugünkü ümumi şənliyi, çalıb-çağıranları, əlvan geyinib kü çələri, bağları dolduran camaatı gördüyü, özünün də bunlardan biri olduğunu, vaxtilə onların hamısından artıq gəzdiyini xatırladığı üçün ürəyi tərpənir, hərəkətə gəlir?..
+Bəlkə bugünkü ümumi şənliyi, çalıb-çağıranları, əlvan geyinib küçələri, bağları dolduran camaatı gördüyü, özünün də bunlardan biri olduğunu, vaxtilə onların hamısından artıq gəzdiyini xatırladığı üçün ürəyi tərpənir, hərəkətə gəlir?..
 
 Cavad geyinib küçəyə çıxanda dəstə-dəstə uşaqların şar oynatdığını, velosiped sürdüyünü, top vurduğunu, əl-ələ verib, belədən-belə getdiyini görəndə yarası təzələndi. Üzünü döndərib Mirzə Kəmtərgilə tərəf getdi. Mirzə Kəmtərin çoxdan rəhmətə getdiyini, həmin mənzildə ayrı adamlar olduğunu xatırlayıb tez qayıtdı. Hafizəsinin bu dərəcə pozulduğunu güman etmədi. Qayıtdı, ancaq hara getməli olduğunu müəyyən edə bilmədi: restorana getsin, orada yer tapmaq çətindir. Tapsa da, qabaq-qabağa oturmalı kim var? Evə getsin, günün bu vaxtında bayquş kimi qapanıb tək soyuq otaqda oturmaqmı olar? Yenə tanışlardan birini tapmaq gərək!
 

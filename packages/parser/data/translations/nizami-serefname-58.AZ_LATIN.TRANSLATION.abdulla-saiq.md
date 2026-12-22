@@ -301,7 +301,7 @@ Gecə türk üzümü görmüşmü, nədir?
 Xalımtək mənə bir hindli bəndədir.
 
 Yeni Ay bir hilal kimi doğaraq,
-Vüsalım fikri ylə boşaltmış otaq.
+Vüsalım fikriylə boşaltmış otaq.
 
 Tellərim başlasa rəqsə, yox çara,
 Kəkliyin ayağı düşəcək tora.

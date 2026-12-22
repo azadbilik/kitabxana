@@ -132,7 +132,7 @@ Haqq cəmaliydı ana hər dəm qida
 Ancılayın aşiqə canlar fida
 
 Misir əhli niçe yıllar bi-xəta
-Yusufun hüsnindən aldılar q ida
+Yusufun hüsnindən aldılar qida
 
 Hüsnü məxluq olıcaq dərdə dəva
 Xaliqün hüsni qida olmaq rəva

@@ -81,7 +81,7 @@ Bir zamanlar o qara mərmər başdaşı olan qəbir yox idi... Mən o qara mərm
 
 #### Birinci şəkil
 
-*(Balakərim, Ziba xala, Qoca, Ədilə, Ələkbər, Gü la ğa , Sona, Muxtar, Əziz ağaəmi, Ağahüseyn əmi, Əliabbas kişi, Həsənağa əmi, Meyranqulu əmi, Xanım arvad, Səfurə xala, Məşədixanım, Firuzə xala, Şövkət, Əminə xala, İbadulla, Cəfər, Adil, Qoca, Cəbrayıl, Ağarəhim.)*
+*(Balakərim, Ziba xala, Qoca, Ədilə, Ələkbər, Gülağa , Sona, Muxtar, Əziz ağaəmi, Ağahüseyn əmi, Əliabbas kişi, Həsənağa əmi, Meyranqulu əmi, Xanım arvad, Səfurə xala, Məşədixanım, Firuzə xala, Şövkət, Əminə xala, İbadulla, Cəfər, Adil, Qoca, Cəbrayıl, Ağarəhim.)*
 
 *(Məhəllə. Günorta.)*
 
@@ -501,7 +501,7 @@ Sona. Vallah, Balakərim bu uşağın başını xarab edəcək...
 
 *(Işıq yalnız Müəllifin üzərinə düşür.)*
 
-Müəllif. Qədim bir filosof dünyanın ən müdrik və ən qəmgin sözlərindən birini deyib: «Hər şey keçib gedir... Biz həmin axşam Qocayla sirkə getdik. Mən ömrümdə bu boyda binada, bu qədər adamların arasında olmamışdım. Mən burda olmağımla fəxr edirdim, mən Qocayla fəxr edirdim. Qoca bizim məhəlləmizdə birinci adam idi ki, institutda oxuyurdu, həkim olacaqdı. Analarımız bizə öyüd, nəsihət verəndə, Qocanı misal gətirirdilər. Hətta Muxtar da məhəllədə ancaq Qocaya salam verirdi. Sirkdə tamaşanın başlanmasına az qalmış, mən Ədiləni bir qızla gördüm. Oturmamışdan əvvəl, Ədilənin gözləri yuxarı sıraları axtardı və bizi gördü. Qocanı görən kimi gözlərini çəkdi və onlar yerlərində əyləşdilər. Tez Ədiləni Qocaya göstərmək istədim, amma ehtiyac yox idi, Qoca da Ədiləni görmüşdü. Mən birdən-birə pərt oldum və başa düşdüm ki, Qoca mənə görə yox, Ədiləyə görə sirkə gə lib. Bayaqkı sevincdən, fərəhdən heç nə qalmadı. Tamaşa başlandı. Sonra fasilə oldu. Qoca mənə bir üçkünc məktub verdi ki, Ədiləyə aparım. Mən məktubu Ədiləyə verdim.
+Müəllif. Qədim bir filosof dünyanın ən müdrik və ən qəmgin sözlərindən birini deyib: «Hər şey keçib gedir... Biz həmin axşam Qocayla sirkə getdik. Mən ömrümdə bu boyda binada, bu qədər adamların arasında olmamışdım. Mən burda olmağımla fəxr edirdim, mən Qocayla fəxr edirdim. Qoca bizim məhəlləmizdə birinci adam idi ki, institutda oxuyurdu, həkim olacaqdı. Analarımız bizə öyüd, nəsihət verəndə, Qocanı misal gətirirdilər. Hətta Muxtar da məhəllədə ancaq Qocaya salam verirdi. Sirkdə tamaşanın başlanmasına az qalmış, mən Ədiləni bir qızla gördüm. Oturmamışdan əvvəl, Ədilənin gözləri yuxarı sıraları axtardı və bizi gördü. Qocanı görən kimi gözlərini çəkdi və onlar yerlərində əyləşdilər. Tez Ədiləni Qocaya göstərmək istədim, amma ehtiyac yox idi, Qoca da Ədiləni görmüşdü. Mən birdən-birə pərt oldum və başa düşdüm ki, Qoca mənə görə yox, Ədiləyə görə sirkə gəlib. Bayaqkı sevincdən, fərəhdən heç nə qalmadı. Tamaşa başlandı. Sonra fasilə oldu. Qoca mənə bir üçkünc məktub verdi ki, Ədiləyə aparım. Mən məktubu Ədiləyə verdim.
 
 *(Səhnə işıqlanır.)*
 

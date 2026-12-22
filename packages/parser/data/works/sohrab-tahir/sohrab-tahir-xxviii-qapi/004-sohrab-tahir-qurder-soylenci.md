@@ -156,7 +156,7 @@ Sevgi də var doğur, ölür gizlidə.
 Qılınc qalxır, birdən enir aşağı,
 Yerə dəyir şahın iti yarağı,
 Qıvrılaraq Daryaş ilbiz sayağı,
-Üzü qoylu qucaqlayır torpağı,
+Üzüqoylu qucaqlayır torpağı,
 Deyir, dəysin qoy Altyerə ayağım,
 Olum pislik tanrıların qonağı,
 Çatar sənə Şimşəkağız yarağım,

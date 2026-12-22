@@ -25,7 +25,7 @@ Varmı bir siması düz mənim kimi?
 Əsir Dağıstanın yeli Qoşqara,
 Yolum çox düşübdü, bəli, Qoşqara,
 Kəpəzə, Murova, dəli Qoşqara,
-Salar şagirdlərim iz mənim kimi.
+Salar şagirdlərimiz mənim kimi.
 
 Şəmşir bu dövrandan olmadı küskün,
 Ustadım Qurbandı, babası Miskin.

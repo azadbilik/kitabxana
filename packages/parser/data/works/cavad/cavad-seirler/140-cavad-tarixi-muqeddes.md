@@ -25,7 +25,7 @@ Sanki eşiyorum bir məzar toprağını.
 İncə əl yazıları canlandı bir-bir,
 Masallarda cızılan yüzləri göstərdilər.
 
-İblis bir yılan oldu. Adəm H əvvayə qaldı;
+İblis bir yılan oldu. Adəm Həvvayə qaldı;
 Qardaşını öldürən lənətli ruhi gördüm.
 Qoca taxta bir gəmi ümmanlarda qalqaxdı.
 Üfüqlərdə gövərçin bəkləyən Nuhi gördüm;

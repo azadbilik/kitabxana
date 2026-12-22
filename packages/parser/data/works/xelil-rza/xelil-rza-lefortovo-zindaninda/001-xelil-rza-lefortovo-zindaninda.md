@@ -28,7 +28,7 @@ Son çağlarda boyu xeyli ucalmış, əzələləri möhkəmlənmiş kimi görün
 
 ... Çantamı götürüb evdən çıxıram. İnstitutda son hadisələri incə təhlildən keçirən ağ saçlı Əkbər Ağayevi dinləyirik.
 
-– Ruslar heç vaxt ağıllı diplomatiya, müdrik dövlət qoruyuculuğu nümayiş etdirə bilməmişlər! – deyir. – Rus imperi yası yalnız süngüyə, zorakılığa arxalanmışdır. İngilislər Hindistanda 300 il hökm etdi, vaxtın bitdiyini sezəndə getdilər. Amma qırmızı imperializm həyasızdır, adı kimi qırmızıdır. Hələ yenicə başlanan döyüşlərdə biz müdafiəsizik. Qarşımızda səngər dalında səngər dayanır. Həm daşnak murdarlığının, həm də gözləri buz kimi soyuq velikorus şovinizminin qarşısında duruş gətirməliyik. Asan olmayacaq. Qanımız töküləcək. Allah özü bizi bəladan saxlasın.
+– Ruslar heç vaxt ağıllı diplomatiya, müdrik dövlət qoruyuculuğu nümayiş etdirə bilməmişlər! – deyir. – Rus imperiyası yalnız süngüyə, zorakılığa arxalanmışdır. İngilislər Hindistanda 300 il hökm etdi, vaxtın bitdiyini sezəndə getdilər. Amma qırmızı imperializm həyasızdır, adı kimi qırmızıdır. Hələ yenicə başlanan döyüşlərdə biz müdafiəsizik. Qarşımızda səngər dalında səngər dayanır. Həm daşnak murdarlığının, həm də gözləri buz kimi soyuq velikorus şovinizminin qarşısında duruş gətirməliyik. Asan olmayacaq. Qanımız töküləcək. Allah özü bizi bəladan saxlasın.
 
 Söhbətə qoşulan qırımızı yanaqlı Nadir Məmmədov deyir ki, dünən mənim oğlumu erməni bilib sahil meydanında bərk əzişdiriblər.
 
@@ -1263,7 +1263,7 @@ Ustad Molla Pənah Vaqif düşür yada:
 
 Müxtəsər kim, böylə dünyadan gərək etmək həzər,
 Ondan ötrü kim, deyildir öz yerində xeyrü şər.
-Alilər xaki məzəll ətdə, dənilər mötəbər.
+Alilər xaki məzəllətdə, dənilər mötəbər.
 Sahibi zərdə kərəm yoxdur, kərəm əhlində zər,
 İşlənən işlərdə ehkamü ləyaqət görmədim.
 

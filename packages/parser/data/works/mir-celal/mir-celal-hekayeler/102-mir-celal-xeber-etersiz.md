@@ -148,6 +148,6 @@ Fətulla üç gündən artıq qalmadı. Vacib bir xəbəri yerinə çatdırmalı
 
 Fətulla ailəsi və dost-aşnası ilə vidalaşıb, təkrar döyüş meydanına getdi. Səkinə isə uzun intizar və nigaranlıqdan silkinərək, evə qayıtdı. Fətulla indi elə həvəs, elə bir eşqlə gedirdi ki, deyərdin, qüdrəti dağları titrədəcək. Səkinə elə bir qürur, elə bir iftixar hissi ilə yaşayırdı ki, deyərdin dünyanın ən xoşbəxt adamıdır.
 
-Fətulla həmişə keçdiyi şəhərlərdən ev, ailə, işıq saçan bir çıraq gör dükdə Səkinəni, onun dinc həyatını xatırlayıb ürəklənərdi. Səkinə həmişə partizanların rəşadətindən eşidəndə ürəyi genişlənir, başı ucalırdı. Körpəsini atıb-tutaraq:
+Fətulla həmişə keçdiyi şəhərlərdən ev, ailə, işıq saçan bir çıraq gördükdə Səkinəni, onun dinc həyatını xatırlayıb ürəklənərdi. Səkinə həmişə partizanların rəşadətindən eşidəndə ürəyi genişlənir, başı ucalırdı. Körpəsini atıb-tutaraq:
 
 – Partizan balası! - deyə gülümsəyirdi.
