@@ -4,7 +4,7 @@ sourceId: wikisource-az-25560
 titleAz: Aine mast
 authorSlug: qurbani
 collectionSlug: qurbani-qiteler
-originalLang: AZ_LATIN
+originalLang: FA
 scriptDirection: LTR
 genre: POEM
 form: GHAZAL
