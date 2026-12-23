@@ -242,7 +242,7 @@ dağlardı, ucalığı uzaqlığıydı, yəni yaxın olsalar da elə ucaydılar 
 
 eləmişdilər: Gə-əəl! Arada səs vardı, dağların doğrudan da ilğımlara qarışıb gedənə oxşayan ətəyiylə Siran Sumikyanın arasında səs dolaşırdı: GƏƏƏL...! Yuxusu yadına düşmədiyi üçün ermənilik eləmək istəyirdi:
 
-İmkanım ola qıraram hamısını!- dedi, get-gedə yaxınlaşan türk kəndinə baxa- baxa.
+İmkanım ola qıraram hamısını!- dedi, get-gedə yaxınlaşan türk kəndinə baxa-baxa.
 
 Şaliko əlini onun əlinin üstünə qoydu:
 

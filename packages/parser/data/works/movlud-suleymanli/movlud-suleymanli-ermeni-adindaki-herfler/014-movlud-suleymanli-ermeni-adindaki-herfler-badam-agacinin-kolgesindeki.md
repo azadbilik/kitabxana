@@ -58,9 +58,7 @@ Nersesyanın əlindən yapışıb dodaqlarına
 
 sıxdı ...bununla da anasını, balaca qardaşını, bir də özünü sürgündən, bəlkə də ölümnən qurtardı ...
 
-Axırıncı kursun imtahanlarını verib universitet həyatıyla vidalaşırdıq. Akademik Balacahunlu o boyda tələbənin içindən bir məni bağına dəvət etdi. Bağ o qədər təntənəliydi ki, mən baxa- baxa
-
-qalmışdım. “Əgər Balacahunlunun belə imkanları varmışsa niyə özünü belə sınıq, belə fağır aparır,” deyə düşündüm. Badam ağacının altında
+Axırıncı kursun imtahanlarını verib universitet həyatıyla vidalaşırdıq. Akademik Balacahunlu o boyda tələbənin içindən bir məni bağına dəvət etdi. Bağ o qədər təntənəliydi ki, mən baxa-baxa qalmışdım. “Əgər Balacahunlunun belə imkanları varmışsa niyə özünü belə sınıq, belə fağır aparır,” deyə düşündüm. Badam ağacının altında
 
 üz-üzə oturmuşduq, mən çaşqınlıq içindəydim, Balacahunlunun bu qanlı tarixcəsini dinləyəndən sonra lap
 
