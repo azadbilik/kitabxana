@@ -14,7 +14,7 @@ previousSlugs:
   - mahsati-gel-six-dodagini-dodagima-yar
 status: DRAFT
 ---
-لب بر لب لعل میتوانم ننهی[?]
+لب بر لب لعل میتانم ننهی[?]
 تا جان بیهانه[?] در دهانم ننهی
 
 من در غم عشق تو چنانم که مپرس
