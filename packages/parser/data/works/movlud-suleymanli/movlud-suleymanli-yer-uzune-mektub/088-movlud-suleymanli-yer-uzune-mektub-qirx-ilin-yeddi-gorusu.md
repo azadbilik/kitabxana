@@ -102,7 +102,7 @@ Fikir verin, bir millət olaraq bizə dəyən zərbələr Heydər Əliyevin xalq
 
 – Heydər Əliyev yoxdur, indi kimi gözləyirsiniz? – ifadəsi yadınızda deyilmi?!
 
-Və biz bu tarixi yoxluqda talan olmadıqmı, torpaqlarımız yağmalanıb, insanlarımız yerindən-yurdundan didərgin düşüb, ərazilərimizin 20%- işğal olunub, əhalimizin bir milyondan çoxunun qaçqınaköçkünə çevrilməsiylə nəticələnmədimi?!
+Və biz bu tarixi yoxluqda talan olmadıqmı, torpaqlarımız yağmalanıb, insanlarımız yerindən-yurdundan didərgin düşüb, ərazilərimizin 20%- işğal olunub, əhalimizin bir milyondan çoxunun qaçqına-köçkünə çevrilməsiylə nəticələnmədimi?!
 
 1994-cü il oktyabr ayının 4-ü gecəsini xatırlayaq. Azərbaycan dövlətinin və dövlətçiliyinin ölüm-dirim məsələsi həll olunurdu… İllər boyu fürsət axtaran düşmən
 

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Aşıq Ələsgərin qardaşı çoban Məmmədin də sinədən söz deməyi vardı. Kasıb idi, bir bölük də oğul uşağı vardı, bir qarına ac, bir qarına tox yaşayırdılar. Arvad bir gün ərinə deyir: -Dananı sat, əynimə paltar al, kənd bir yana, artıq öz uşaqlarımdan da utanıram.
 
-Çoban Məmmədin çarəsi qalmır, görür arvad düz deyir, dananı yedəkləyib aparır bazara. Düşərinədüşməzinə yenicə satıbmış ki, borclular tökülüşür üstünə, əlindəkinin hamısını alırlar. Məmməd də neynəsin, suyu süzülə-süzülə qayıdır evə. Arvad elə dana gedəndən qapıda gızləyirdi, gördü, əri gəlir, özü də əli ətəyindən uzun gəlir, istədi daşı-kəsəyi başına yağdırsın, amma düşündü ki, bunun da xeyri yoxdu. Deyərlər “gəlin ocağa çəkər, kömbə bucağa”, arvad da sinədən deyənmiş. Saz divardan asılıydı, götürüb görək nə dedi, necə dedi:
+Çoban Məmmədin çarəsi qalmır, görür arvad düz deyir, dananı yedəkləyib aparır bazara. Düşərinə-düşməzinə yenicə satıbmış ki, borclular tökülüşür üstünə, əlindəkinin hamısını alırlar. Məmməd də neynəsin, suyu süzülə-süzülə qayıdır evə. Arvad elə dana gedəndən qapıda gızləyirdi, gördü, əri gəlir, özü də əli ətəyindən uzun gəlir, istədi daşı-kəsəyi başına yağdırsın, amma düşündü ki, bunun da xeyri yoxdu. Deyərlər “gəlin ocağa çəkər, kömbə bucağa”, arvad da sinədən deyənmiş. Saz divardan asılıydı, götürüb görək nə dedi, necə dedi:
 
 Dedim paltar gəti, yaşıldan-aldan,
 Əbrüdən-atlasdan, tirmədən, şaldan,

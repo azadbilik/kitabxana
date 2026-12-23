@@ -22,7 +22,7 @@ Kişi toxdamış, ağayana adam idi, deyir:-Qardaş, tanımaza bilməzə qapıma
 
 Sövdagər kor-peşiman qayıdası olur, amma atın sevdası başından çıxmır. Bir ay keçir, iki ay keçir, dolanıb yenə gedir at yiyəsinin yanına. At yiyəsi deyir: -Qonaq mən sənə yox demişəm, yenə yox, deyirəm. Mənim yaxşı atım olduğu kimi yaxşı da itim var, bir də gəlsən itə yedirdərəm səni.
 
-Sövdagər deyir: - İzin ver, heç olmasa gennən də olsa baxım. Deyir, nə qədər istəyirsən bax. Sövdagər ata xeyli tamaşa edir, nə fikirləşir, nə fikirləşmir deyir: - Qardaş, sən mərd adama oxşayırsan, mən də mərdimərdanə deyim, mənim başqa yolum qalmayıb, bəlkə mən bu atı oğrlamaq fikrinə düşdüm, neyniyərsən?
+Sövdagər deyir: - İzin ver, heç olmasa gennən də olsa baxım. Deyir, nə qədər istəyirsən bax. Sövdagər ata xeyli tamaşa edir, nə fikirləşir, nə fikirləşmir deyir: - Qardaş, sən mərd adama oxşayırsan, mən də mərdi-mərdanə deyim, mənim başqa yolum qalmayıb, bəlkə mən bu atı oğrlamaq fikrinə düşdüm, neyniyərsən?
 
 At yiyəsi deyir: -Gəl belə danışaq, mən atımı qoruyacam, əgər oğurlaya bilsən sənindi...halal eləyirəm.
 
@@ -36,7 +36,7 @@ O vaxtdan sövdagərə noxtalı adam dedilər...
 
 “Quyruq donandan” sonra elin-obanın yaylaqdan enməyi də yaylağa qalxmağı kimi xalqın yaradıcılığı, toyu-düyünü, sazı-sözüylə müşayət olunardı, bəzənərdi: el gəlir, -deyərdilər, -bir yanında ağ-arxa sürüləri, bir yanında muraz üstə bulud-bulud atları, yelini paçasına sığmaz haçalı-paçalı ağartılı inəklər, toysin cöngələr, burnu halqalı buğalar, yayla motallarıyla, toyla yununnan Süleymanlı
 
-toyluq kələfləriylə, kərə yağ qarınları, üzdü-üzsüz qurudları, qız hörüyü kimi hörülən yaylaq əvəliyi, kəklik otu-kək otlarıyla yaylaqdan enərdilər. El-oba zurnabalabanla yola çıxıb qarşılayardı...
+toyluq kələfləriylə, kərə yağ qarınları, üzdü-üzsüz qurudları, qız hörüyü kimi hörülən yaylaq əvəliyi, kəklik otu-kək otlarıyla yaylaqdan enərdilər. El-oba zurna-balabanla yola çıxıb qarşılayardı...
 
 Hər halda yaylaqdan enən məhsul, ağartı Aran azığı (azuqəsi-ruzusu) seçilirdi... yaylaq ruzusu idi.
 
@@ -50,7 +50,7 @@ tapşırıb...Yalnız onnan sonra işə başlayardılar. Belə bir deyim var; ya
 
 Çalxandıqca yağdan ayrılmış nehrə ayranı da maraqlı ağartılardandı. “Ayran aşı” deyilən yemək növü var. Ən yaxşı dovğa ayrandan olar. Ayran dovğasının ətri bütün kəndi başına götürər. Ayran bir də qurud hazırlananda işlədilər, süzməyə ayran qatıb qurud üçün yoğurub qurud kündəsi yapılardı...Bir zamanlar yəni, tələbə olduğum illərdə rus-sovet arxeoloqları Sibirdə, səhv etmirəmsə, Tuva Muxtar Respublikasında arxeoloji qazıntılar zamanı üç min il bundan qabaq düzəldilmiş qurud aşkar etmişdilər, o vaxtın mətbuatının verdiyi bilgiyə görə tərkibini o qədər də dəyişməmişdi, tədqiqatçılar bunun nə olduğunu bilmirdilər, onlara yerli tuvalılar anlatmışdı...
 
-Dediyimiz kimi qatıq çalınır, (qatığın mayalanmasıçalınması haqda artıq yazmışam) uyuşandan-tutandan sonra kətan torbaya doldurulur, asılır bir yerdən ki, suyu süzülsün. Suyu süzülür, torbada qalır süzmə. Süzmə kündələnir, xəmir kündəsindən fərqli olaraq bir ucu iti, armudvari yumrulanır. Qurud üçün əsas olan onun harda qurumağıdı. Həmişə hündürdə yelquzda günün altında qurudarlar. Qurud günəş şüalarını özündə bol və uzun Süleymanlı
+Dediyimiz kimi qatıq çalınır, (qatığın mayalanması-çalınması haqda artıq yazmışam) uyuşandan-tutandan sonra kətan torbaya doldurulur, asılır bir yerdən ki, suyu süzülsün. Suyu süzülür, torbada qalır süzmə. Süzmə kündələnir, xəmir kündəsindən fərqli olaraq bir ucu iti, armudvari yumrulanır. Qurud üçün əsas olan onun harda qurumağıdı. Həmişə hündürdə yelquzda günün altında qurudarlar. Qurud günəş şüalarını özündə bol və uzun Süleymanlı
 
 müddət saxlayandır. 1970-ci illərdə kinorejissor Xamis Muradovun aptekçi qardaşı Məhəmməd Muradovun xahişiylə kənddən beş-on dənə qurud gətirdim. Labaratoriya şəraitində tərkibini araşdırdı, heyrətli nəticələr söyləyirdi: ikinci elə bir maddə tanımıram ki, günəş şüasını özündə bu qədər saxlamış, yaşatmış olsun...
 

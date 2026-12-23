@@ -99,7 +99,7 @@ Söz tamama yetir, cöngənin yiyəsi işin nə yerdə olduğunu bilib çöngən
 
 Dediyimiz fikrə qayıdaq...
 
-Bizim özümüzə olan inamı sarsıtmaq istəyənlərsə heç şübhəsiz, bizi bizdən yaxşı tanıyırdı. Ona görə də hardan başlamağı, daha doğrusu, hardan yapışmağı, nə deməyi, nece deməyi yaxşı bilirdi. “...Bunlar köçərigəlmələrdi, hər yerə hardansa gəlmədilər...” “Bunu de,
+Bizim özümüzə olan inamı sarsıtmaq istəyənlərsə heç şübhəsiz, bizi bizdən yaxşı tanıyırdı. Ona görə də hardan başlamağı, daha doğrusu, hardan yapışmağı, nə deməyi, nece deməyi yaxşı bilirdi. “...Bunlar köçəri-gəlmələrdi, hər yerə hardansa gəlmədilər...” “Bunu de,
 
 dönə-dönə de, yorulma, usanma söylə, sən gəlməsən, de. De, bezdirənəcən de, yurdundan soyut, soyuyacaq. Özünün nəyi varsa, gözdən sal, dəyərsiz elə. Tarixini dəyiş, onun olub qarşına çıxan nə varsa tapdala, qır, dağıt, izini itir, özünə qayıda bilməsin. Elə et ki, həmişə başı qarışıq olsun, məsciddən çıxmasın, başı duadan ayılmasın. Mollası nə qədər çox olsa, o qədər yaxşıdı. Bütün imkanlarından-varından yoxunnan keç, elə elə ki, hər tində bir məscid olsun”. Yüzillər boyu üstüörtülü, açıq, gizli də olsa belə deyə-deyə müəyyən mənada bizi özümüzdən uzaqlaşdırmağı, kökümüzdən, soyumuzdan soyutmağı bacardılar.
 

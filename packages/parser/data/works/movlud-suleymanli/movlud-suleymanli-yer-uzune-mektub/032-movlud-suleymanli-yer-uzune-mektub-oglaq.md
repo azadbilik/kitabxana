@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Bir qarı quzularını çaya çıxartmışdı, yəni ağırlığınıyağırlığını yusun deyə, bilirdi ki, quzu tez-tez su səsi eşitməlidi, bu da el arası bir sınaqdı; deyərlər: quzunu çox yatırtsan övkə xəstəliyinə tutular. Ona görə də qarı quzularını çayın yaxasıyla aşağı-yuxarı gəzdirirdi. Quzuların içində bir oğlaq da, yəni keçi balası, vardı, birdən atdanıb düşməyə başladı. Qarı gülə-gülə dedi:
+Bir qarı quzularını çaya çıxartmışdı, yəni ağırlığını-yağırlığını yusun deyə, bilirdi ki, quzu tez-tez su səsi eşitməlidi, bu da el arası bir sınaqdı; deyərlər: quzunu çox yatırtsan övkə xəstəliyinə tutular. Ona görə də qarı quzularını çayın yaxasıyla aşağı-yuxarı gəzdirirdi. Quzuların içində bir oğlaq da, yəni keçi balası, vardı, birdən atdanıb düşməyə başladı. Qarı gülə-gülə dedi:
 
 -İndi suya düşəcək, nə tez başladı, bu?!
 

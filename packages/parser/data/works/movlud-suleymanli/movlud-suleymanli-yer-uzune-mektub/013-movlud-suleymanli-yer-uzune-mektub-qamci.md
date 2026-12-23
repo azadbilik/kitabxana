@@ -54,7 +54,7 @@ Kənd şortusunnan tanınar, qamçı şoldusunnan...
 
 Toy babasının əlindədi, qamçının səslənməsi və işarələriylə yallını idarə edir. Qamçıdan kəmənd kimi də istifadə etmək olur. Bu mənada qamçını ağaca dolayb atdanmaq mümkündü...)
 
-El arasında belə bir deyim də var: ellərə şoldu canım, yerə dəydim üzüldüm.. Deyilənlərə görə hürufilərəliallahılar üstlərində dəmir gəzdirmirdilər, ağac və qayışla silahlanardılar. Onların hər birinin çox qatlı qamçıları olurdu, ünvanlarını da yalnız özlərinin bilib anladıqları işarələrlə qamçı tağlarına həkk edirdilər. Tarixdən bildiyimiz kimi bu təriqət yarandığı gündən ruhanilər,- İslam dini mərkəzləri tərəfindən izlənilib. Ona görə də Hürufi dərvişləri yerlərdə təşkilatlanırdlar. Yerlərini də heç kəs bilməsin deyə birbirilərinə qamçılar vasitəsiylə ötürürdülər: təxminən belə, “bizi dib qotazın altıncı tağının qurtardığı yerdə arayın...”
+El arasında belə bir deyim də var: ellərə şoldu canım, yerə dəydim üzüldüm.. Deyilənlərə görə hürufilər-əliallahılar üstlərində dəmir gəzdirmirdilər, ağac və qayışla silahlanardılar. Onların hər birinin çox qatlı qamçıları olurdu, ünvanlarını da yalnız özlərinin bilib anladıqları işarələrlə qamçı tağlarına həkk edirdilər. Tarixdən bildiyimiz kimi bu təriqət yarandığı gündən ruhanilər,- İslam dini mərkəzləri tərəfindən izlənilib. Ona görə də Hürufi dərvişləri yerlərdə təşkilatlanırdlar. Yerlərini də heç kəs bilməsin deyə birbirilərinə qamçılar vasitəsiylə ötürürdülər: təxminən belə, “bizi dib qotazın altıncı tağının qurtardığı yerdə arayın...”
 
 Qamçının dib qotazı, yəni dib qatı hansısa bir dağı, bir yaylağı bildirirdi, hörülmüş, hörgüdə olan tağlarsa ora gedən yolu göstərirdi...Yəni bu gün lazımsız əşya kimi qavrayıb diqqət ayırmadığımız Qamçı ümum türk mədəniyətində,- düşüncəsində, yaşayışında önəmli yer tutub. Xalq yaradıcılığında bu gün də izi görünür. Haqqında çox sözlər deyilib...
 
@@ -74,7 +74,7 @@ Matraq...
 
 Hər iki növ qamçı at qamçıları sayılır...Qotazlı, qara qamçılar kimi uzun olmazlar. Atı çox incitməsin deyə şoldusu, yəni ucu enli yarpaq boyda qayışdan düzəlir.
 
-Toy qamçıları da olub. Bu növ qamçılar bəzəkdüzəyiylə seçilərdi, yağlanıb asılardı bir yerdən, toyu, toy babasını gözləyərdi...İndiki dillə desək, tamadaları. Qamçı yallıları deyilən yallılar Toy babasının əlindəki qamçılarla idarə olunardı.
+Toy qamçıları da olub. Bu növ qamçılar bəzək-düzəyiylə seçilərdi, yağlanıb asılardı bir yerdən, toyu, toy babasını gözləyərdi...İndiki dillə desək, tamadaları. Qamçı yallıları deyilən yallılar Toy babasının əlindəki qamçılarla idarə olunardı.
 
 Toy babası toya qamçısız gəlməzdi...Ona görə də belə bir deyim işlənərdi...
 

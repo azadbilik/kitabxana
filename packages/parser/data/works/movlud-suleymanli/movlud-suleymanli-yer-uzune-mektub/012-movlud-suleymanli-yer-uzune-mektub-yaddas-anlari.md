@@ -40,7 +40,7 @@ Bir dəmir barmaqlıqlar arasında yaşayıb, bir qazandan yeyənlər, bir yerd�
 
 qaldırıb daha uzaqlara baxırsan... heç vaxt görmədiyin, dəvə kimi adını belə bilmədiyin uzaqlar... Nə eləyəcəyini fikirləşirsən.
 
-Bütün bir xalqın Millət kimi formalaşmağı həmin andan başlayır. Qul olmayan, qanında köləlik hissini daşımayan xalqı sındırmaq mümkün deyil. İtayətdə yaşasa da ağalığınıöz həyət-bacasında, əkinindəsəpinində, ən azından adəd-ənənəsində göstərəcək...
+Bütün bir xalqın Millət kimi formalaşmağı həmin andan başlayır. Qul olmayan, qanında köləlik hissini daşımayan xalqı sındırmaq mümkün deyil. İtayətdə yaşasa da ağalığınıöz həyət-bacasında, əkinində-səpinində, ən azından adəd-ənənəsində göstərəcək...
 
 Bu mənada müxtəlif adlarla Sovet İttifaqında yaşayan türk xalqları, tayfa birləşmələri üzdə sınmış kimi görünsələr də, “dəvə belində özündən uzaqlaşsalar da” qanında-ruhunda gətirib çıxartdığı adət-ənənəsiylə hələ də özündəydi, azad idi. Yəni yenə ilxılarını otarırdı, atını sağırdı yenə, yenə kımız düzəldirdi. Sürülərin ardınca dolaşa-dolaşa keçmişini xatırlayırdı, dastanlarını oxuyurdu. Bunun özü əslində azad olmaq demək idi. Bu da gerçəkdir ki, Azadlıq bu cür varsa qazanıla bilər. “İki daşın arasında” sazını-sözünü qoruyan, əlindəki qamçının hardan gəldiyini kökünəcən bilən və hələ də ona bayatılar oxuyan, hələ də işığa, suya, ucalığa, yola, aydınlığa and içən Azərbaycan türkləri bunun fərqinə varmasalar da azad idilər. Yenə sazını çalıb sözünü oxuyurdu, yenə minilliklər boyu oldğu kimi, yayda yaylağa, qışda qışlağa Süleymanlı
 

@@ -24,7 +24,7 @@ ağacını “kəsmə, qarğışı qalır... kəssən də deynən, səni kəsmir
 
 Bütün bunlar bir yana, sazın anasıdı tut... sazın doğulduğu yerdi, sazın tellərində dil-dil ötəndi, tut ağacı...
 
-İndinin özündə də düzəltdiyi sazlarla ad-san qazanmış sazbənd Kövrək Murad qaçqınlıqdanköçgünlükdən sonra günlərin birində Şamaxı rayonunda yurd saldığım kənddəki qapımda günəqarşıda bitib boy vermiş tut ağacının güney üzünə baxıb:
+İndinin özündə də düzəltdiyi sazlarla ad-san qazanmış sazbənd Kövrək Murad qaçqınlıqdan-köçgünlükdən sonra günlərin birində Şamaxı rayonunda yurd saldığım kənddəki qapımda günəqarşıda bitib boy vermiş tut ağacının güney üzünə baxıb:
 
 -Tutun boyunda saz var, -dedi. -İnan ki, bətninnən sazın səsini eşidirəm. -Əlini ağacın gün döyən üzünə Süleymanlı
 

@@ -42,4 +42,4 @@ Beləcə, yurdun-yuvanın əslində “dayandığın”- doğulduğun yerdən ba
 
 Onu da bilirəm ki, artıq aramızda yaddaşsız, milliliyə, adət-ənənələrimizə xor baxan, kökündən, əslindən üz döndərmiş insanlarımız var, bəlkə də onların sayı düşündüklərimizdən də çoxdur, olsun... “İtik itiyi tapdırar”, deyiblər. Qərara aldım ki, hər halda tariximizlə,
 
-etnoqrafiq, mifiq, filoloji, fəlsəfi görüşlərimizləbaxışlarımızla bağlı yaşayıb yaratdıqlarımızı, yəni xalq yaradıcılığı adına bildiklərimi içə,-daxili aləmimizə yazılmış tariximiz hesab edib məktub kimi yazsam yaxşıdır; elə beləcə,
+etnoqrafiq, mifiq, filoloji, fəlsəfi görüşlərimizlə-baxışlarımızla bağlı yaşayıb yaratdıqlarımızı, yəni xalq yaradıcılığı adına bildiklərimi içə,-daxili aləmimizə yazılmış tariximiz hesab edib məktub kimi yazsam yaxşıdır; elə beləcə,

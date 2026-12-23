@@ -33,7 +33,7 @@ Mənim amacım bildiyim, anladığım qədərində yazılı tarixdən, kitab tar
 
 Yağışlı havada yer sürüşkən olur, ona görə də atın yerişini doğru-düzgün bilmək mümkün deyil. Yelli havada qoyun seçmək çətindi, külək əsir, qoyunu başqa görkəmə Süleymanlı
 
-salır, yel yunun arasına dolub qoyunu kök göstərir, olduğu kimi görünməyinə mane olur; səhv etməyə məhkumsan. Qaldı sonuncu anlayış... toyda qız bəyənmək. Heç bir qız, heç bir toyda təbii halında deyil, ola da bilməz. Bəzəkdüzəklər, işvələr, cilvələr onu gizlətməlidi. Ona görə də dədə-babadan toyda gördükləri qızı toysuz, toydan sonraların sınaqları gözləyir...
+salır, yel yunun arasına dolub qoyunu kök göstərir, olduğu kimi görünməyinə mane olur; səhv etməyə məhkumsan. Qaldı sonuncu anlayış... toyda qız bəyənmək. Heç bir qız, heç bir toyda təbii halında deyil, ola da bilməz. Bəzək-düzəklər, işvələr, cilvələr onu gizlətməlidi. Ona görə də dədə-babadan toyda gördükləri qızı toysuz, toydan sonraların sınaqları gözləyir...
 
 Birinci sınaq, bulaq başına oğlan evindən adam göndərilir; qızı suya gedəndə yox, sudan qayıdanda danışığa-söhbətə tutur, əgər qız çiynində səhəng yük altında dayanıb söhbətə qatılırsa bu kifayət eləyir ki ondan üz döndərilsin...Ən azı ona görə ki, çiynində sənək dayanıb qeybətə qoşulan qızdan gəlin olmaz.
 

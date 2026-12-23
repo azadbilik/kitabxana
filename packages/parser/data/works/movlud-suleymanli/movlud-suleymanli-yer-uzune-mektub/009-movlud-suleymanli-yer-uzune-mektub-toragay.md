@@ -44,13 +44,13 @@ Dədələr deyər ki, hansı dağın kökü var, böyüyür. Dağ bir yana, kök
 
 Köksüz qayalara “düşmə” deyərlər...
 
-Belə söyləyirlər ki, Ağrıdağın üstündə göl yeri varmış, hər ağrı çəkəndə bu göl yeri südlə dolarmış. Göylərin hansı qatındansa qanadlı atlar bura süd içməyə gələrlərmiş. Bu atların dörd gözləri, iki qanadları varmış. İki göz göyə baxmaqçün, iki göz yerə baxmaqçünmüş...Günlərin birində insanlar bundan xəbər tutur, süd gölündə tələ qururlar, qanadlı atları tələyə salıb tuturlar. İnsanları görən kimi atların qanadları quruyub çəkilir, gözlərinin ikisi,-göyə baxanlar soğulub gedir... Göyü görə bilmədikləri üçün də hardan gəldiklərini unudurlar... (“Koroğlu” dastanında Alı kişi də Qıratla Düratı belə böyüdürdü. Orda da insanın nəzərlərinəbaxışlrına görə atlar qanadlarını itirdi. Baxmayaraq göydən gəlməmişdi, sudan çıxmışdılar...)
+Belə söyləyirlər ki, Ağrıdağın üstündə göl yeri varmış, hər ağrı çəkəndə bu göl yeri südlə dolarmış. Göylərin hansı qatındansa qanadlı atlar bura süd içməyə gələrlərmiş. Bu atların dörd gözləri, iki qanadları varmış. İki göz göyə baxmaqçün, iki göz yerə baxmaqçünmüş...Günlərin birində insanlar bundan xəbər tutur, süd gölündə tələ qururlar, qanadlı atları tələyə salıb tuturlar. İnsanları görən kimi atların qanadları quruyub çəkilir, gözlərinin ikisi,-göyə baxanlar soğulub gedir... Göyü görə bilmədikləri üçün də hardan gəldiklərini unudurlar... (“Koroğlu” dastanında Alı kişi də Qıratla Düratı belə böyüdürdü. Orda da insanın nəzərlərinə-baxışlrına görə atlar qanadlarını itirdi. Baxmayaraq göydən gəlməmişdi, sudan çıxmışdılar...)
 
 ***
 
 Atalar ona görə deyiblər ki, qalan şey yoxdur, hər şey dəyişir, böyüməli olanlar böyüyür, kiçilməli olanlarsa kiçilir...
 
-Xalq da belədir, xalqın da köklüsü, köksüzü olur. Köksüz, əsilsiz-nəsilsiz xalq yaradıcı deyil, bu mənada heç nəyi olmaz; nə şəhəri olar, nə qalası, nə musiqisi, nə özünə məxsus adət-ənənəsi. Heç nəyi olmadığına görə də başqa xalqların yaratdıqlarına əl uzadır, oğurluq edir; musiqisindən götürür, geyimindən, yeməyindən, adətənənəsindən götürür. Baxmayaraq, millət kimi özünü göstərməkçin yalan-doğru, yazıb yaratdıqları da var. Əl uzadıb başqa xalqlardan götürdüklərinə də: -Bu mənəm, bütün bunlar mənimdi...! -deyə bilir.
+Xalq da belədir, xalqın da köklüsü, köksüzü olur. Köksüz, əsilsiz-nəsilsiz xalq yaradıcı deyil, bu mənada heç nəyi olmaz; nə şəhəri olar, nə qalası, nə musiqisi, nə özünə məxsus adət-ənənəsi. Heç nəyi olmadığına görə də başqa xalqların yaratdıqlarına əl uzadır, oğurluq edir; musiqisindən götürür, geyimindən, yeməyindən, adət-ənənəsindən götürür. Baxmayaraq, millət kimi özünü göstərməkçin yalan-doğru, yazıb yaratdıqları da var. Əl uzadıb başqa xalqlardan götürdüklərinə də: -Bu mənəm, bütün bunlar mənimdi...! -deyə bilir.
 
 Təəssüf ki, bu cür oğurluqları çox görmüşük, indinin özündə də tez-tez baışmıza gəlməkdədir.
 
@@ -72,7 +72,7 @@ Güngözəl başının dəstəsi qırx incəbelə dedi:
 
 -İndi çobanın yapıncısını soyunduracam, baxın...
 
-Qırx incəbel yeri-yerdən gülümsədilər...Güngözəl üzgözünün dumanını silib cilvələndi, yanaqları alışıb yandı, ala-seyrək buludlar vardı, qarşısından çəkildi, Güngözəlin baxışlarından od saçıldı. Çoban yapıncısını çıxardıb yanyörəsinə baxdı. Sonra başını qaldırdı, gördü Gün qızıl saçlı Süleymanlı
+Qırx incəbel yeri-yerdən gülümsədilər...Güngözəl üz-gözünün dumanını silib cilvələndi, yanaqları alışıb yandı, ala-seyrək buludlar vardı, qarşısından çəkildi, Güngözəlin baxışlarından od saçıldı. Çoban yapıncısını çıxardıb yanyörəsinə baxdı. Sonra başını qaldırdı, gördü Gün qızıl saçlı Süleymanlı
 
 bir gözəldi. Min könüldən bir könülə Güngözələ aşiq oldu... Güngözəl də Çobana vurulmuşdu, bunu qırx incəbel də bilirdi, artıq. Vaxt idi, Güngözəl qızıl tellərini yığıb qəmlənə-qəmlənə dağların ardına,-ayrılığa endi... Dan söküləndə Güngözəl yenə darana-darana, tellənə-tellənə dənizlərdən çıxdı, qırx incəbel də ardınca...Yenə dünyanı seyr eləyəndən sonra gəlib dağın ətəyində əyləndilər...Amma Güngözəl fikirliydi, ona görə də yerüzü qayğılı, hava qaş-qabaqlı, buludluydu. Çobanınsa nə gecəsi gecəydi, nə gündüzü gündüz. Buludların arasından sevdiyi Güngözəli arayırdı.
 
