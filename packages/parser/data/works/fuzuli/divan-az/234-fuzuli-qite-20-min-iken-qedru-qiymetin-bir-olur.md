@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 234
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2020%20-%20Min%20ik%C9%99n%20q%C9%99dr%C3%BC%20qiym%C9%99tin%20bir%20olur

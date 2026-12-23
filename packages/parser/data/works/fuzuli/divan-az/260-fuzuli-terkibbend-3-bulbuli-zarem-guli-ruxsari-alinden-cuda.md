@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 260
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%203%20B%C3%BClb%C3%BCli-zar%C9%99m%2C%20g%C3%BCli-r%C3%BCxsari-alind%C9%99n%20c%C3%BCda

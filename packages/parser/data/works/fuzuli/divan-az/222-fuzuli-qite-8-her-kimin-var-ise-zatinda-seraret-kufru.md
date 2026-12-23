@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 222
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%208%20-%20H%C9%99r%20kimin%20var%20is%C9%99%20zat%C4%B1nda%20%C5%9F%C9%99rar%C9%99t%20k%C3%BCfr%C3%BC

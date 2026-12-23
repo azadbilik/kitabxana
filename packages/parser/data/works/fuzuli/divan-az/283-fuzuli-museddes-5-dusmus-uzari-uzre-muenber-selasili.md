@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 283
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCs%C9%99dd%C9%99s%205%20D%C3%BC%C5%9Fm%C3%BC%C5%9F%20%C3%BCzar%C4%B1%20%C3%BCzr%C9%99%20m%C3%BC%C9%99nb%C9%99r%20s%C9%99lasili

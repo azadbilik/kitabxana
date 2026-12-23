@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 292
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%207%20P%C9%99ri%C5%9Fanhalin%20oldum%2C%20sormad%C4%B1n%20hali-p%C9%99ri%C5%9Fan%C4%B1m

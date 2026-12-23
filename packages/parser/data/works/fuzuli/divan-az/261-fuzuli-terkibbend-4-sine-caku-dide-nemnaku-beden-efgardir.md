@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 261
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%204%20Sin%C9%99%20%C3%A7ak%C3%BC%20did%C9%99%20n%C9%99mnak%C3%BC%20b%C9%99d%C9%99n%20%C9%99fgardir

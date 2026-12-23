@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 223
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%209%20-%20B%C9%99xil%20q%C4%B1lmasa%20c%C9%99m%20etdiyi%20dir%C9%99m%20s%C9%99rfin

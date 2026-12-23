@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 266
 sourceNote: >-
   https://az.wikisource.org/wiki/2%20N%C9%99%20m%C3%BClk%C3%BC%20mal%20m%C9%99n%C9%99%20%C3%A7%C9%99rx%20vers%C9%99%2C%20m%C9%99mnun%C9%99m

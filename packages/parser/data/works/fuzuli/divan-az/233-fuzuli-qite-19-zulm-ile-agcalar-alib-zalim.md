@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 233
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2019%20-%20Z%C3%BClm%20il%C9%99%20a%C4%9F%C3%A7alar%20al%C4%B1b%2C%20zalim

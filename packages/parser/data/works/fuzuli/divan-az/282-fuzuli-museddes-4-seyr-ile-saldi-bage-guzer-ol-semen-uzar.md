@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 282
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCs%C9%99dd%C9%99s%204%20Seyr%20il%C9%99%20sald%C4%B1%20ba%C4%9F%C9%99%20g%C3%BCz%C9%99r%20ol%20s%C9%99m%C9%99n%20%C3%BCzar

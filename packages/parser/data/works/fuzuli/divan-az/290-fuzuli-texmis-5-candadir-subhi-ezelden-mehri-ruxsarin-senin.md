@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 290
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%205%20Candad%C4%B1r%20s%C3%BCbhi-%C9%99z%C9%99ld%C9%99n%20mehri-r%C3%BCxsar%C4%B1n%20s%C9%99nin

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 264
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%207%20F%C9%99qr%20e%C5%9Fq%20i%C3%A7r%C9%99%2C%20F%C3%BCzuli%2C%20izz%C3%BC%20cahimdir%20m%C9%99nim

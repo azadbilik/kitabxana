@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 248
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2034%20-%20Ey%20k%C3%B6n%C3%BCl%2C%20m%C3%BCtl%C9%99q%20ibad%C9%99t%20q%C4%B1lmay%C4%B1b%2C%20%C3%B6mr%C3%BCn%20t%C9%99mam

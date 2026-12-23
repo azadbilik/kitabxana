@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 286
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%201%20Ta%20c%C3%BCnun%20r%C9%99xtin%20geyib%2C%20tutdum%20f%C9%99na%20m%C3%BClk%C3%BCn%20v%C9%99t%C9%99n

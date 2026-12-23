@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 228
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2014%20-%20G%C9%99lin%2C%20ey%20%C9%99hli-h%C9%99qiq%C9%99t%2C%20%C3%A7%C4%B1xal%C4%B1m%20al%C9%99md%C9%99n

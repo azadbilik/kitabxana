@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 272
 sourceNote: >-
   https://az.wikisource.org/wiki/8%20%C6%8Fg%C9%99r%C3%A7i%20bir%20ne%C3%A7%C9%99%20g%C3%BCn%20iqtizayi-al%C9%99mi-dun

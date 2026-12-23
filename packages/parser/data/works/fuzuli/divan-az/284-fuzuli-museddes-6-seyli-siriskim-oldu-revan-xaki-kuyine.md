@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 284
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCs%C9%99dd%C9%99s%206%20Seyli-siri%C5%9Fkim%20oldu%20r%C9%99van%20xaki-kuyin%C9%99

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 280
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCs%C9%99dd%C9%99s%202%20%C6%8Fymi%C5%9F%20hilali%20%C3%BCst%C3%BCn%C9%99%20t%C9%99rfi-k%C3%BClahini

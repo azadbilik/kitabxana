@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 289
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%204%20Ey%20h%C9%99rir%20i%C3%A7r%C9%99%20t%C9%99nin%2C%20m%C3%BCtl%C9%99q%20b%C3%BClur%20i%C3%A7r%C9%99%20g%C3%BClab

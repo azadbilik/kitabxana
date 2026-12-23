@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 230
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2016%20-%20H%C9%99mi%C5%9F%C9%99%20dustum%20oldur%2C%20der%C9%99m%20ki%2C%20mal%20verib

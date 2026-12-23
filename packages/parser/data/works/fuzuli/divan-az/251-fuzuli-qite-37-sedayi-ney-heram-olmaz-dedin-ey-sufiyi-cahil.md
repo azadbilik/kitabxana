@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 251
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2037%20-%20S%C9%99dayi-ney%20h%C9%99ram%20olmaz%2C%20dedin%2C%20ey%20sufiyi-cahil

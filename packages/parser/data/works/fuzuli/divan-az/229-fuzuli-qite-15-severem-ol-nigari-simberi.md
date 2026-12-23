@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 229
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2015%20-%20Sev%C9%99r%C9%99m%20ol%20nigari-simb%C9%99ri

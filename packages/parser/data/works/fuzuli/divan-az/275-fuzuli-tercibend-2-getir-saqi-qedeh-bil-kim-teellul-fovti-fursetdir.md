@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 275
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rcib%C9%99nd%202%20G%C9%99tir%2C%20saqi%2C%20q%C9%99d%C9%99h%2C%20bil%20kim%2C%20t%C9%99%C9%99ll%C3%BCl%20f%C3%B6vti-f%C3%BCrs%C9%99tdir

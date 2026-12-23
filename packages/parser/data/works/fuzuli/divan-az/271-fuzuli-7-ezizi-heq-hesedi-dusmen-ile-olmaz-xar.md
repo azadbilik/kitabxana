@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 271
 sourceNote: >-
   https://az.wikisource.org/wiki/7%20%C6%8Fzizi-h%C9%99q%20h%C9%99s%C9%99di-d%C3%BC%C5%9Fm%C9%99n%20il%C9%99%20olmaz%20xar

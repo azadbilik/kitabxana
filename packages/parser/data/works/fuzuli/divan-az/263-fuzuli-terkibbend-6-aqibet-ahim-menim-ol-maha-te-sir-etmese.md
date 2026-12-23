@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 263
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%206%20Aqib%C9%99t%20ahim%20m%C9%99nim%20ol%20maha%20t%C9%99%20sir%20etm%C9%99s%C9%99

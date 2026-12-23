@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 268
 sourceNote: >-
   https://az.wikisource.org/wiki/4%20Siri%C5%9Fkriz%20g%C3%BCl%C9%99ndaml%C9%99r%20h%C9%99vasil%C9%99

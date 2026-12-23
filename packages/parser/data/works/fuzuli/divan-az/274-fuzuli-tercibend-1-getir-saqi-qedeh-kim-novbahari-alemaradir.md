@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 274
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rcib%C9%99nd%201%20G%C9%99tir%2C%20saqi%2C%20q%C9%99d%C9%99h%20kim%2C%20n%C3%B6vbahari-al%C9%99marad%C4%B1r

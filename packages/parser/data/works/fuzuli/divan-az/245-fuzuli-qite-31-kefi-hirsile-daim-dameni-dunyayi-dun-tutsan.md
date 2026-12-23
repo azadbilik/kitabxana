@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 245
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2031%20-%20K%C9%99fi-hirsil%C9%99%20daim%20dam%C9%99ni-d%C3%BCnyayi-dun%20tutsan

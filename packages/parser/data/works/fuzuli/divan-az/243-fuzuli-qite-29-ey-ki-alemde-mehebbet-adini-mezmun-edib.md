@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 243
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2029%20-%20Ey%20ki%2C%20al%C9%99md%C9%99%20m%C9%99h%C9%99bb%C9%99t%20adini%20m%C9%99zmun%20edib

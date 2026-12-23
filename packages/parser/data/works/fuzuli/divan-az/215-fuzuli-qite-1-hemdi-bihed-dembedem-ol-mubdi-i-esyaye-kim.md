@@ -1,13 +1,12 @@
 ---
 slug: fuzuli-qite-1-hemdi-bihed-dembedem-ol-mubdi-i-esyaye-kim
 sourceId: wikisource-az-32301
-titleAz: Həmdi-bihəd dəmbədəm ol mübdi i - əşyayə kim
+titleAz: Həmdi-bihəd dəmbədəm ol mübdi’i-əşyayə kim
 authorSlug: fuzuli
 collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 215
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%201%20-%20H%C9%99mdi-bih%C9%99d%20d%C9%99mb%C9%99d%C9%99m%20ol%20m%C3%BCbdi%20i%20-%20%C9%99%C5%9Fyay%C9%99%20kim

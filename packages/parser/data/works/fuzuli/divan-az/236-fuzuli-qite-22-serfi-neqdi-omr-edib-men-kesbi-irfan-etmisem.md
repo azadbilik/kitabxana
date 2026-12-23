@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 236
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2022%20-%20S%C9%99rfi-n%C9%99qdi-%C3%B6mr%20edib%20m%C9%99n%20k%C9%99sbi-irfan%20etmi%C5%9F%C9%99m

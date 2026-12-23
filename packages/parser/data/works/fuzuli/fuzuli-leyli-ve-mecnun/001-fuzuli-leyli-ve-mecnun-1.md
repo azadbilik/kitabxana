@@ -16,8 +16,8 @@ previousSlugs:
 status: DRAFT
 ---
 Ey nəş'əti-hüsni-eşqə tə'sir qılan!
-Eşqifə binayi-kövni tə'mir qılan!
-Leyli səri-zülfini girehgir qılaü!
+Eşqilə binayi-kövni tə'mir qılan!
+Leyli səri-zülfini girehgir qılan!
 Məcnuni-həzin boynuna zəncir qılan!
 
 Tutsam tələbi-həqiqətə rahi-məcaz,

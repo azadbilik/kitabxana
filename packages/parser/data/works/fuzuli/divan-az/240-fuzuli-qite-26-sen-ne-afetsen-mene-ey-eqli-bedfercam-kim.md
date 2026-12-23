@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 240
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2026%20-%20S%C9%99n%20n%C9%99%20af%C9%99ts%C9%99n%20m%C9%99n%C9%99%2C%20ey%20%C9%99qli-b%C9%99df%C9%99rcam%20kim

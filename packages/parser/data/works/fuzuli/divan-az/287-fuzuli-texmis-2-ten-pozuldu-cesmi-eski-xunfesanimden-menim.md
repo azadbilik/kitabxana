@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 287
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%202%20T%C9%99n%20pozuldu%20%C3%A7e%C5%9Fmi-%C9%99%C5%9Fki-xunf%C9%99%C5%9Fanimd%C9%99n%20m%C9%99nim

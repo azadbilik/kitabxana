@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 254
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2040%20-%20Do%C4%9Fruluq%20il%C9%99%20ist%C9%99%20%C3%BCl%C3%BCvvi-m%C9%99qam%20kim

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 258
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%201%20M%C9%99n%20kim%C9%99m%3F-%20Bir%20bik%C9%99s%C3%BC%20bi%C3%A7ar%C9%99v%C3%BC%20bixaniman

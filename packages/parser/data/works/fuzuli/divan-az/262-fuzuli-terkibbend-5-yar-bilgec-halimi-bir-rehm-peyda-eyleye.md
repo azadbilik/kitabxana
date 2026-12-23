@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 262
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%205%20Yar%20bilg%C9%99c%20halimi%20bir%20r%C9%99hm%20peyda%20eyl%C9%99y%C9%99

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 293
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%208%20Hasilim%20b%C9%99rqi-h%C9%99vadisd%C9%99n%20m%C9%99lam%C9%99t%20da%C4%9F%C4%B1d%C4%B1r

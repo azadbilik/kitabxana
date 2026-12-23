@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 288
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99xmis%203%20Vay%2C%20y%C3%BCz%20min%20vay%20kim%2C%20dildard%C9%99n%20ayr%C4%B1lm%C4%B1%C5%9Fam

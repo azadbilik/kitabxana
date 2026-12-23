@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 259
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rkibb%C9%99nd%202%20Fari%C4%9F%20idim%20c%C3%BCml%C9%99%20al%C9%99md%C9%99n%2C%20bilir%20al%C9%99m%20m%C9%99ni

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 277
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rcib%C9%99nd%204%20G%C9%99tir%2C%20saqi%2C%20q%C9%99d%C9%99h%20kim%2C%20ey%C5%9F%20xo%C5%9Fdur%20g%C3%BCl%20z%C9%99manind%C9%99

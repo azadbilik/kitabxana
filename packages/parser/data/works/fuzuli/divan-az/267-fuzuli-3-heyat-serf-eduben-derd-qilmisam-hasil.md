@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 267
 sourceNote: >-
   https://az.wikisource.org/wiki/3%20H%C9%99yat%20s%C9%99rf%20ed%C3%BCb%C9%99n%2C%20d%C9%99rd%20q%C4%B1lm%C4%B1%C5%9Fam%20hasil

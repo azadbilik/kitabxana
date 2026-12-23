@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 241
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2027%20-%20Ey%20xac%C9%99%2C%20g%C9%99r%20qulundan%20o%C4%9Fulluq%20murad%20is%C9%99

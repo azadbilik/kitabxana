@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 250
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2036%20-%20Padi%C5%9Fahi-m%C3%BClk%2C%20dinar%C3%BC%20dir%C9%99m%20r%C3%BC%C5%9Fv%C9%99t%20verib

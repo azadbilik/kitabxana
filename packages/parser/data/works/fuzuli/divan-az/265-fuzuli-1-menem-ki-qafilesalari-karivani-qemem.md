@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 265
 sourceNote: >-
   https://az.wikisource.org/wiki/1%20M%C9%99n%C9%99m%20ki%2C%20qafil%C9%99salari-karivani-q%C9%99m%C9%99m

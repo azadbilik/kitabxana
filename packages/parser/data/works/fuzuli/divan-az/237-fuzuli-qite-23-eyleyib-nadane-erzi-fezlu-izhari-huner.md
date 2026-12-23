@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 237
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2023%20-%20Eyl%C9%99yib%20nadan%C9%99%20%C9%99rzi-f%C9%99zl%C3%BC%20izhari-h%C3%BCn%C9%99r

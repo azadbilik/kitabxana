@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 244
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2030%20-%20D%C9%99hr%20bir%20seylabd%C4%B1r%2C%20m%C3%BClh%C9%99q%20%C9%99d%C9%99m%20d%C9%99ryas%C4%B1na

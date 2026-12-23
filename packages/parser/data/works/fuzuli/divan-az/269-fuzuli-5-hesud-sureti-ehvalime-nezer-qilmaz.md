@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 269
 sourceNote: >-
   https://az.wikisource.org/wiki/5%20H%C9%99sud%20sur%C9%99ti-%C9%99hvalim%C9%99%20n%C9%99z%C9%99r%20q%C4%B1lmaz

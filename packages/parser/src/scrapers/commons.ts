@@ -113,7 +113,8 @@ export async function planCommonsArtworks(cfg: AuthorConfig): Promise<{ artworks
       if (NOT_ARTWORK.test(p.title)) { drop('coin, banknote or stamp'); continue; }
 
       // Commons' date template leaves machine markup after the readable date: "1671 date QS:P571,+1671…"
-      const date = text(meta.DateTimeOriginal?.value).split(/\s*date QS:/)[0].trim();
+      // Commons writes "16<sup>th</sup> century"; dropping the tags must not leave "16 th"
+      const date = text(meta.DateTimeOriginal?.value).split(/\s*date QS:/)[0].trim().replace(/(\d) (st|nd|rd|th)\b/g, '$1$2');
       // Years before the work existed are Hijri dates or shelfmarks, not the copy's date
       const years = [...date.matchAll(/\b(1[0-9]{3})\b/g)].map((m) => Number(m[1])).filter((y) => y >= (commons.earliest ?? 0));
       // "16 th century", "16th-century": the century's span

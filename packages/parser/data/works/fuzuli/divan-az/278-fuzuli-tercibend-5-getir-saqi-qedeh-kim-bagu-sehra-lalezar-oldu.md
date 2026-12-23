@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 278
 sourceNote: >-
   https://az.wikisource.org/wiki/T%C9%99rcib%C9%99nd%205%20G%C9%99tir%2C%20saqi%2C%20q%C9%99d%C9%99h%20kim%2C%20ba%C4%9F%C3%BC%20s%C9%99hra%20lal%C9%99zar%20oldu

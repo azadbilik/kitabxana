@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 231
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2017%20-%20Nec%C9%99%20bir%20n%C9%99fs%20t%C9%99m%C9%99nnas%C4%B1%20il%C9%99

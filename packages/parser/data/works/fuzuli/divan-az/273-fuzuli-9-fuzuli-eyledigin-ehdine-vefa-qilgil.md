@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 273
 sourceNote: >-
   https://az.wikisource.org/wiki/9%20F%C3%BCzuli%2C%20eyl%C9%99digin%20%C9%99hdin%C9%99%20v%C9%99fa%20q%C4%B1l%C4%9F%C4%B1l

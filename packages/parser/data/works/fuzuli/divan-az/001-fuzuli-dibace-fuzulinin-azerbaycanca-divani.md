@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
-year: 2024
 order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Diba%C3%A7%C9%99%20(F%C3%BCzulinin%20Az%C9%99rbaycanca%20Divan%C4%B1)

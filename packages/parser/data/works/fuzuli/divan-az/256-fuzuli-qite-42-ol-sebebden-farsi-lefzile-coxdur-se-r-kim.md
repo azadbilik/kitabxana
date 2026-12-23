@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 256
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2042%20-%20Ol%20s%C9%99b%C9%99bd%C9%99n%20farsi%20l%C9%99fzil%C9%99%20%C3%A7oxdur%20%C5%9Fe'r%20kim

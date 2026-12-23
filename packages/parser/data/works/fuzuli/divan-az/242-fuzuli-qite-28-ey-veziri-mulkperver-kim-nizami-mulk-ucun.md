@@ -7,7 +7,6 @@ collectionSlug: divan-az
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-year: 2024
 order: 242
 sourceNote: >-
   https://az.wikisource.org/wiki/Qit%C9%99%2028%20-%20Ey%20v%C9%99ziri-m%C3%BClkp%C9%99rv%C9%99r%20kim%2C%20nizami-m%C3%BClk%20%C3%BC%C3%A7%C3%BCn

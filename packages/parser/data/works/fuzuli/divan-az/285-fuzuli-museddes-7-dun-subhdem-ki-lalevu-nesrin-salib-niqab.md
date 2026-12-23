@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 285
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C3%BCs%C9%99dd%C9%99s%207%20D%C3%BCn%20s%C3%BCbhd%C9%99m%20ki%2C%20lal%C9%99v%C3%BC%20n%C9%99srin%20sal%C4%B1b%20niqab

@@ -8,7 +8,6 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: MURABBA
-year: 2024
 order: 270
 sourceNote: >-
   https://az.wikisource.org/wiki/6%20Xo%C5%9Fam%20ki%2C%20xameyi-t%C9%99qdiri-eyz%C9%99di-m%C3%BCt%C9%99al
