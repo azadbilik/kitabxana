@@ -58,7 +58,7 @@ export function WorkNavKeys({
     }
 
     function onClick(e: MouseEvent) {
-      if ((e.target as HTMLElement).closest('.work-nav a, .work-random a')) flag();
+      if ((e.target as HTMLElement).closest('.work-nav a, .next-up-nav a, .work-random a')) flag();
     }
 
     window.addEventListener('keydown', onKey);

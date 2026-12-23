@@ -1133,7 +1133,10 @@
 :root a.pager-step { background: var(--surf); }
 :root a.pager-num:hover,
 :root a.pager-step:hover { background: var(--surf-2); }
-:root .pager-num.active { background: var(--ink); }
+/* The page being read is marked as every chosen thing is: filled pomegranate */
+:root .pager-num.active { background: var(--pomeg-fill); color: #fff; }
+/* …and so is the chosen setting on the accessibility page */
+:root .a11y-option[aria-pressed='true'] { background: var(--pomeg-fill); border-color: transparent; color: #fff; }
 
 /* ── Home: the hero cards ───────────────────────────────────── */
 /* The poet card stays grey; the poem of the day sits on the accent's soft tint */
@@ -1491,6 +1494,9 @@
   white-space:   nowrap;
 }
 :root .next-up-prev:hover { color: var(--pomeg); }
+/* Before the end of a paged text, or at the end of a book, there is no card: the same row
+   of quiet links leads back, to the contents and on */
+:root .next-up-nav--links { margin-top: 1.5rem; }
 :root .next-up-prev bdi:lang(fa) { font-family: var(--font-arabic); }
 :root p.work-nav-hint { margin-top: 1rem; }
 

@@ -525,21 +525,25 @@ export default async function WorkPage({ params, searchParams }: Props) {
         <ArtworkGallery artworks={work.artworks} locale={locale} initial={4} heading={tGallery('this_passage')} />
       )}
 
-      {nextUp && (
-        <nav className="next-up-nav" aria-label={t('nav_label')}>
-          <Link href={navHref(nextUp)!} className="next-up" rel="next">
-            <span className="next-up-text">
-              <span className="next-up-label">
-                {collectionTitle ? t('next_in', { book: collectionTitle }) : t('next')}
+      {/* One way on under every text: the card for the next part once this one is read to its
+          end, and a row of links back, to the contents and (while pages remain) on */}
+      {(nav.prev || nav.next || work.collection) && (
+        <nav className={`next-up-nav${nextUp ? '' : ' next-up-nav--links'}`} aria-label={t('nav_label')}>
+          {nextUp && (
+            <Link href={navHref(nextUp)!} className="next-up" rel="next">
+              <span className="next-up-text">
+                <span className="next-up-label">
+                  {collectionTitle ? t('next_in', { book: collectionTitle }) : t('next')}
+                </span>
+                <span className="next-up-title">
+                  <bdi {...titleLang(navTitle(nextUp))}>{navTitle(nextUp)}</bdi>
+                </span>
               </span>
-              <span className="next-up-title">
-                <bdi {...titleLang(navTitle(nextUp))}>{navTitle(nextUp)}</bdi>
+              <span className="next-up-go">
+                {t('read_next')} <span aria-hidden="true">→</span>
               </span>
-            </span>
-            <span className="next-up-go">
-              {t('read_next')} <span aria-hidden="true">→</span>
-            </span>
-          </Link>
+            </Link>
+          )}
           <div className="next-up-foot">
             {nav.prev && (
               <Link prefetch={false} href={navHref(nav.prev)!} className="next-up-prev" rel="prev">
@@ -551,6 +555,13 @@ export default async function WorkPage({ params, searchParams }: Props) {
             {work.collection && (
               <Link prefetch={false} href={localePath(locale, `/collections/${work.collection.slug}`)} className="next-up-prev">
                 {t('book_contents')}
+              </Link>
+            )}
+            {!nextUp && nav.next && (
+              <Link prefetch={false} href={navHref(nav.next)!} className="next-up-prev" rel="next">
+                <span className="sr-only">{t('next')}: </span>
+                <bdi {...titleLang(navTitle(nav.next))}>{navTitle(nav.next)}</bdi>
+                <span aria-hidden="true"> →</span>
               </Link>
             )}
           </div>
@@ -571,26 +582,6 @@ export default async function WorkPage({ params, searchParams }: Props) {
 
       <p className="print-source">Kitabxana.az · {shareUrl}</p>
 
-      {!nextUp && (nav.prev || nav.next) && (
-        <nav className="work-nav" aria-label={t('nav_label')}>
-          {nav.prev ? (
-            <Link prefetch={false} href={navHref(nav.prev)!} className="work-nav-btn" rel="prev">
-              <span className="work-nav-dir">← {t('prev')}</span>
-              <span className="work-nav-title"><bdi {...titleLang(navTitle(nav.prev))}>{navTitle(nav.prev)}</bdi></span>
-            </Link>
-          ) : (
-            <span />
-          )}
-          {nav.next ? (
-            <Link prefetch={false} href={navHref(nav.next)!} className="work-nav-btn work-nav-btn--next" rel="next">
-              <span className="work-nav-dir">{t('next')} →</span>
-              <span className="work-nav-title"><bdi {...titleLang(navTitle(nav.next))}>{navTitle(nav.next)}</bdi></span>
-            </Link>
-          ) : (
-            <span />
-          )}
-        </nav>
-      )}
       {(nav.prev || nav.next) && <p className="work-nav-hint">{t('keys_hint')}</p>}
       {/* On a paged text the arrows turn its pages first, then move on to the next work */}
       <WorkNavKeys
