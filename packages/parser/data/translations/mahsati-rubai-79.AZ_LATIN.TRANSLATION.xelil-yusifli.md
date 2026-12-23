@@ -5,8 +5,7 @@ type: TRANSLATION
 scriptDirection: LTR
 translator: Xəlil Yusifli
 translatorNote: >-
-  Xəlil Yusifli tərcüməsi; Məhsəti Gəncəvi, Rübailər, Bakı, «Lider nəşriyyat», 2004
-  (1970-ci il nəşri əsasında).
+  Xəlil Yusifli tərcüməsi; Məhsəti Gəncəvi, Rübailər, Bakı, «Lider nəşriyyat», 2004 (1970-ci il nəşri əsasında). Farsca mətn Ganjoor-dandır; 3-cü misradakı yazı səhvi Təhiri Şahabın nəşri (Tehran, 1956) əsasında düzəldilib: «بر نطع وفا بیار شطرنج مراد».
 sourceNote: 'https://anl.az/el/m/mg_r.pdf'
 isDefault: true
 status: PUBLISHED

@@ -14,7 +14,7 @@ order: 186
 sourceNote: 'https://ganjoor.net/mahsati/divan/ghete/sh8'
 status: DRAFT
 ---
-شبی به طنز گفتم به خواجه پور خطیب
+شبی به طنز بگفتم به خواجه پور خطیب
 نُس فراخ چو بینی ز خشک و تر بفرست
 
 اگر ز علت پیری ز مردی افتادی
