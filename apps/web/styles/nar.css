@@ -191,9 +191,10 @@
   display:   flex;
   min-width: 0;
 }
-/* The search page has its own field, holding the query: a second, empty one above it only
-   asks which to use. The header keeps its place so nothing shifts. */
-:root:has(.search-page) .header-search { visibility: hidden; }
+/* The search page has its own field, holding the query, and the page for an unknown address
+   offers one too: a second, empty one above it only asks which to use. The header keeps its
+   place so nothing shifts. */
+:root:has(.search-page, .not-found-search) .header-search { visibility: hidden; }
 :root .header-search-input {
   flex:          1;
   min-width:     0;
