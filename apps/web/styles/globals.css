@@ -1430,31 +1430,8 @@ a.reading-version:hover { color: var(--ink); }
 .appearance-steps--grid .appearance-step:nth-child(3) { border-radius: 0 0 0 var(--radius); }
 .appearance-steps--grid .appearance-step:nth-child(4) { border-radius: 0 0 var(--radius) 0; }
 
-/* Prev / Next nav */
-.work-nav {
-  display:               grid;
-  grid-template-columns: 1fr 1fr;
-  gap:                   0.75rem;
-  padding-top:           1.25rem;
-  border-top:            1px solid var(--rule);
-  margin-top:            0.75rem;
-}
-.work-nav-btn {
-  padding:    0.75rem 1rem;
-  border:     1px solid var(--control);
-  background: var(--bg);
-  display:    block;
-  transition: background 0.12s;
-}
-.work-nav-btn:hover {
-  background: var(--ink);
-}
-.work-nav-btn:hover .work-nav-dir,
-.work-nav-btn:hover .work-nav-title { color: var(--bg); }
-.work-nav-btn--next { text-align: right; }
-.work-nav-title bdi:lang(fa) { font-family: var(--font-arabic); font-size: 0.95em; }
+/* The line under a text that names the arrow keys */
 .work-nav-hint {
-  grid-column: 1 / -1;
   text-align:  center;
   font-family: var(--font-ui);
   font-size:   0.8rem;
@@ -1462,22 +1439,6 @@ a.reading-version:hover { color: var(--ink); }
   margin:      0.25rem 0 0;
 }
 @media (hover: none), (pointer: coarse) { .work-nav-hint { display: none; } }
-.work-nav-dir {
-  display:        block;
-  font-family:    var(--font-ui);
-  font-size:      0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color:          var(--muted);
-  margin-bottom:  0.2rem;
-}
-.work-nav-title {
-  display:     block;
-  font-family: var(--font-serif);
-  font-size:   1.1rem;
-  color:       var(--ink);
-  line-height: 1.3;
-}
 
 .work-random {
   text-align:     center;
@@ -2036,7 +1997,6 @@ a.reading-version:hover { color: var(--ink); }
   .card-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work-list    { grid-template-columns: 1fr 1fr; }
 
-  .work-nav { grid-template-columns: 1fr; }
   .works-strip-grid { grid-template-columns: 1fr; }
   /* Stacked, the columns drop the side padding they had between them */
   .works-strip-col { padding: 0; }
@@ -2520,7 +2480,7 @@ a.gallery-hub:hover { text-decoration: underline; }
     --bg: #fff; --ink: #000; --muted: #444; --rule: #999; --pomeg: #000; --pomeg-dark: #000; --surf: #fff;
   }
   body { background: #fff; color: #000; font-size: 11pt; min-height: 0; }
-  .site-header, .footer, .skip-link, .ornament, .reading-toolbar, .appearance-anchor, .lang-tabs, .work-gloss, .tag-pills, .work-nav, .work-random, .more-works, .reading-progress, .reading-contents, .resume, .pager, .pager-status, nextjs-portal { display: none !important; }
+  .site-header, .footer, .skip-link, .ornament, .reading-toolbar, .appearance-anchor, .lang-tabs, .work-gloss, .tag-pills, .work-random, .more-works, .reading-progress, .reading-contents, .resume, .pager, .pager-status, nextjs-portal { display: none !important; }
   /* The breadcrumb names the author on paper; the title follows in full */
   .breadcrumb { justify-content: center; margin: 0 0 0.5rem; color: #000; }
   .breadcrumb-current, .breadcrumb-sep:has(+ .breadcrumb-current) { display: none; }

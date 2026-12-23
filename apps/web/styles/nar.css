@@ -568,23 +568,6 @@
 :root .provenance { font-size: 0.9rem; }
 :root .provenance-key { font-weight: 700; letter-spacing: 0.06em; }
 
-:root .work-nav {
-  border-top:  none;
-  padding-top: 0.5rem;
-  gap:         1rem;
-}
-:root .work-nav-btn {
-  border:        none;
-  border-radius: var(--radius-lg);
-  background:    var(--surf);
-  padding:       1rem 1.25rem;
-}
-:root .work-nav-btn:hover { background: var(--surf-2); }
-:root .work-nav-btn:hover .work-nav-dir { color: var(--muted); }
-:root .work-nav-btn:hover .work-nav-title { color: var(--pomeg); }
-:root .work-nav-dir { font-weight: 700; letter-spacing: 0.06em; }
-:root .work-nav-title { font-weight: 700; font-size: 1.05rem; }
-
 :root .more-works { border-top: none; margin-top: 3.5rem; padding-top: 0; }
 :root .more-works-title { font-size: 1.375rem; }
 :root .more-works-title a {
@@ -1032,8 +1015,7 @@
 
 /* Labels in sentence case, muted, untracked */
 :root .lang-label,
-:root .provenance-key,
-:root .work-nav-dir {
+:root .provenance-key {
   text-transform: none;
   letter-spacing: 0;
   font-size:      0.875rem;
