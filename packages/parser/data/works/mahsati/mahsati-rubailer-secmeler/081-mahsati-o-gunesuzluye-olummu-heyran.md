@@ -12,7 +12,7 @@ order: 81
 sourceNote: 'https://dl.nlai.ir/UI/2d9dfc5d-5e4d-48ff-aa0c-d725aa630f55/Catalogue.aspx'
 status: DRAFT
 ---
-[گر بر] رخ آن مهرگیا بازم عشق
+[  ]گر رخ آن مهرگیا بازم عشق
 گر بر سر آن زلف دوتا بازم عشق
 
 سر تا قدمت ز یکدیگر خوبترست
