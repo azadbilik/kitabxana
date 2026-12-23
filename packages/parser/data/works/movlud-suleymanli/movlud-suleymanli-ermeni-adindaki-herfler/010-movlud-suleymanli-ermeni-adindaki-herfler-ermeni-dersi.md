@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Apedin əkdiyi ağaclara adımızı yazanda
 
-yeniyetmə mız idi. Apedin xəbəri yoxdu, bıçağı götürüb bir- bir ağacın gövdəsinə adımızı qazırıq; yəni, erməninin əkdiyi ağacda adımız qalsın...
+yeniyetmə mız idi. Apedin xəbəri yoxdu, bıçağı götürüb bir-bir ağacın gövdəsinə adımızı qazırıq; yəni, erməninin əkdiyi ağacda adımız qalsın...
 
 -Bunnarı niyə bəzəmisən, a musurman? - Aped sinif rəhbərimızlə görüşüb bizi göstərdi.
 

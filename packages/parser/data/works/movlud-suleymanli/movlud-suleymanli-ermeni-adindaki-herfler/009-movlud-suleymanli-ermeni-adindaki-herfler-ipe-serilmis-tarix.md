@@ -134,7 +134,7 @@ Arıq kişi medallının nə demək istədiyini göydə tutdu:
 
 -Gəl bura, it çarıq yığan kimi sən də pul yığırsan...elə.- Aped vərəqin üzünü bizə sarı çevirdi. - Sən də gəl!
 
-Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs- səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, üz-gözünü turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, özü də bilmirdi niyə...
+Medallı qoltuq ağacına söykənib iri bir addım atdı, orden- medalları bütün küçə boyu səs-səsə verdi. Aped nə demək istəyirdisə bu səs ona xoş gəlmədi, üz-gözünü turşudub bir az gözlədi. Erməni tarixindən danışanda əsəbilik keçirirdi, özü də bilmirdi niyə...
 
 -Sən oxuya bilirsən ermənicə, həə?
 
@@ -202,7 +202,7 @@ Heç nə, Apedin dediyi o günki tarix dərsinin sonluğu at arabasında rayonun
 
 -Dərinin birinə üç vermədi, iki verdi, qoymadın heç olmasa ürəyimi boşaldam, sözümü deyəm. İşinə, gücünə bax axmaq erməninin, yerin altınnan eşib kitab çıxardıb. Yazıçısına bax, bunun... Qurani-kərimi gətirib gözünə soxaram, kafir!
 
-Medallı pərtdi, arvadın sözü tutmuşdu onu. Açıq qolları, açıq sinəsi gözlərinin qabağından getmirdi. Dinib danışmadan yola baxırdı, araba at yerişiylə yeriyir, təkərlərin ahəngi, nizamı altında orden, medalları zərif- zərif cingildəyirdi...
+Medallı pərtdi, arvadın sözü tutmuşdu onu. Açıq qolları, açıq sinəsi gözlərinin qabağından getmirdi. Dinib danışmadan yola baxırdı, araba at yerişiylə yeriyir, təkərlərin ahəngi, nizamı altında orden, medalları zərif-zərif cingildəyirdi...
 
 Arıq danışdıqca hirslənir:
 

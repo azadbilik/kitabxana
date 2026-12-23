@@ -54,7 +54,7 @@ Xalq da belədir, xalqın da köklüsü, köksüzü olur. Köksüz, əsilsiz-nə
 
 Təəssüf ki, bu cür oğurluqları çox görmüşük, indinin özündə də tez-tez baışmıza gəlməkdədir.
 
-Əsilli-nəcabətli, köklü Xalq yaradıcı xalqdır, yaratdıqlarıyla ətrafına güclü təsir edər, ab-hava yaratmağı bacarar, özünün olan heç nəyi başının üstə qaldırıb, - Mənəm, -demək ağlına belə gəlməz...Yaşayıb- yaratmaqla məşğul olar.
+Əsilli-nəcabətli, köklü Xalq yaradıcı xalqdır, yaratdıqlarıyla ətrafına güclü təsir edər, ab-hava yaratmağı bacarar, özünün olan heç nəyi başının üstə qaldırıb, - Mənəm, -demək ağlına belə gəlməz...Yaşayıb-yaratmaqla məşğul olar.
 
 ***
 

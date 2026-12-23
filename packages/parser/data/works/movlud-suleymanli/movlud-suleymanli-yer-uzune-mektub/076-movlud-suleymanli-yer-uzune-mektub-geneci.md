@@ -24,9 +24,7 @@ Bu mərasim dediyim kimi bir başa təbiət hadisəsinə,- yazın gəlməyinə, 
 
 Bu təəlim-mərasim necə başlayır?
 
-İlk öncə Şaman qarının üstünə minnətə gedilir, elin-obanın seçilmiş adamları (şahın, bəyin, xanın adamları da ola bilir) pay-ürüşlə QARININ qapısına gedib razılığını alırlar... sonra QARININ iştirakıyla təzə toyluların arasından cütlük seçilir. Ən çətin və əsas işlərdən biri bu seçimdi, QARI gərək seçimində yanılmasın. Ona görə də qarı cütlüyün yeddi arxa dönənindən, nəslindən-
-
-nəcabətindən başlayır; südünə, sümüyünə, qanınacan öyrənir.
+İlk öncə Şaman qarının üstünə minnətə gedilir, elin-obanın seçilmiş adamları (şahın, bəyin, xanın adamları da ola bilir) pay-ürüşlə QARININ qapısına gedib razılığını alırlar... sonra QARININ iştirakıyla təzə toyluların arasından cütlük seçilir. Ən çətin və əsas işlərdən biri bu seçimdi, QARI gərək seçimində yanılmasın. Ona görə də qarı cütlüyün yeddi arxa dönənindən, nəslindən-nəcabətindən başlayır; südünə, sümüyünə, qanınacan öyrənir.
 
 Gəlin Qarının göstərişiylə uşağa qalmalıdı, Qarının göstərişiylə oturub durmalı, Qarınım göstərişiylə yeyib içməlidi, boyundakı uşağın ilk anından səs eşitdirməlidi, laylalarla öz səsini duyurmalıdı...
 

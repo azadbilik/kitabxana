@@ -22,7 +22,7 @@ Bir də baxarsan dediyimiz belə bir yaz axşamlarında “buludlar qarın bağl
 
 Hava yağışlı keçəndə kənd uşaqları yığışıb Qodu bəzəyərdik, dingəli, toqqalı bir gəlincik düzəldərdik, öz geyim-gecimimizi də dəyişib gülünc eliyərdik, düşərdik qapı-qapı...İp götürüb qırx düyün vurardıq, hər qapıda bir düyün kəsib, deyərdik: -bax, mən kəsdim, sən də kəs. Sonra da başlayardıq oxumağa:
 
-Qodu- qodunu gördünmü,
+Qodu-qodunu gördünmü,
 
 Qoduya salam verdinmi?
 

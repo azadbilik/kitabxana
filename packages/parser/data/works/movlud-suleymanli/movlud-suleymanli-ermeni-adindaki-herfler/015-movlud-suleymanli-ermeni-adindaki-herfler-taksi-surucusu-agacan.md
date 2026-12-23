@@ -33,7 +33,7 @@ Maşının yerindən tərpənməyiylə sürücünün söyməyi bir oldu:
 
 “Kimi söyür görəsən ”, ağlıma özümnən başqa heç kəs gəlmədi, “ bu alçaq deyəsən məni söyür...” Dönüb baxdım. Uca, işləyib bərkiyib, daşlaşıb durmuş bədəni var, gözünün rəngini tapmaq çətindi, yanakı bir də baxdım, elə bil göyü daha çoxdu, daraq görməmiş sıx saçları məftil kimidi, pəncərədən vuran güclü külək də tərpədə bilmir...çənəsinin üstündə çapıq var, bıçaq yeri deyil, dırnaq yerinə oxşayır, kola-kosa ilişib, ya da arvad davasında cı rmaqlayı blar, deyə düşünürəm.
 
-Mənim ona fikir verdiyimi görüb hirsli- hiirsli yenə nəsə dedi, uzun-uzadı olduğuna görə dediyindən bir şey başa düşə bilmədim:
+Mənim ona fikir verdiyimi görüb hirsli-hiirsli yenə nəsə dedi, uzun-uzadı olduğuna görə dediyindən bir şey başa düşə bilmədim:
 
 – Yes hayeren lav çi gidem,- dedim,- uzumes ruseren xosenk.⁵
 
@@ -44,7 +44,7 @@ Mənim ona fikir verdiyimi görüb hirsli- hiirsli yenə nəsə dedi, uzun-uzad�
 Az qaldı, başını əllərində oynatdığı sükana vursun, biz sürətlə rayonnan çı xmaqdayıq, yolun qırağında kim var, ardımızca baxır, biri söyüyb əlini yelləyir, biri papağını qaldırır, uşaqları yoldan aralayırlar... Elə bu halla da döngəni burulduq, maşın torpaq yola çıxıb təzədən yola düzəldi, bir dəstə qaz uçuşub göylüyə səpələndi.
 
 Mənim heç nə vecimə deyil, lap hara istəyir
-çırpsın maşını, içimdən gülümsəyirəm, onu da bilirəm ki, gülməyim get- gedə daha çox bilinir, bəlkə də ona görə dəli olub. Düzənliyə çıxdıq, ətraf dövrəmə dağlardı. Dağları görüb elə qəribsədim ki, heç şəhərdə də bu hala düşməmişdim...
+çırpsın maşını, içimdən gülümsəyirəm, onu da bilirəm ki, gülməyim get-gedə daha çox bilinir, bəlkə də ona görə dəli olub. Düzənliyə çıxdıq, ətraf dövrəmə dağlardı. Dağları görüb elə qəribsədim ki, heç şəhərdə də bu hala düşməmişdim...
 
 Gözlənilmədən maşını saxladı:
 
@@ -136,7 +136,7 @@ Qollarını açıb üstümə gəldi, əlinə keçməmək üçün gərək qaçam,
 
 Kəndin uşaqları elə burdan atlarımızı sürüb çapa-çapa keçərdik, Dəvəuçana çatanda atın belindən suya atdanardıq. Bir dəfə mən düz atdanmadığımdan suya yox, lilə düşdüm, güclə dartıb çıxartdılar...Həə, orda camış batıran lil var.
 
-Yox, hücum eləsəm uduzaram, bir az da gözləyim. Qol-qola tutub bir-birimizi dartışdırırıq, bunun güləşdən heç xəbəri yoxmuş, eşşək kimi güclüdü amma. Nə isə, gözləməyə səbrim çatmadı, qollarını yana atıb arxasına keçmək istədim, alınmadı, necə oldusa, boynumu qoltuğunun altına salıb sıxdı, mən, o da belimdə əyilib ikiqat oldum, qulağımın dibində nəsə deyirdi, anlayası halda deyildim, mən onun ağırlığı altında qalmışdım, yarı bükülü, qanrılıb gözlərimi acanda onun üzünü gördüm, azacıq dikələ bilsəydim, başımdan aşağı sala bilərdim, boğula- boğula onu da fikirləşdim ki, bu niyə türkcəni osmanlı ləhcəsində danışır, dizlərim yerə dəyəndə özümə gəldim, gözlənilmədən saçlarından yapışıb belimi dikəltdim, o, başımın üstündən aşıb yerə dəydi. Özümə gəlməmiş qolumnan tutub fırladı, köynəyimin bir yanı əlində qaldı, mən Dəvəuçan yarğanın qaşınacan yumalandım, göylükdə daş varmış belim daşa dəydi. O, bu dirəşməyi gözləmədiyindən özündən çıxmışdı, qışqıra-qışqıra üstümə yüyrdü, çatan kimi ayaqlarımı qaldırdım, çiyinlərindən yapışıb başımın üstündən atdım, ikimiz də qucaqlaşmış halda dığarlanıb yarğan aşağı lilliyə yıxıldıq. Mən hələ havadaikən bilirdim ki, o mənim altımda qalacaq, çünki mənnən xeyli ağır idi...
+Yox, hücum eləsəm uduzaram, bir az da gözləyim. Qol-qola tutub bir-birimizi dartışdırırıq, bunun güləşdən heç xəbəri yoxmuş, eşşək kimi güclüdü amma. Nə isə, gözləməyə səbrim çatmadı, qollarını yana atıb arxasına keçmək istədim, alınmadı, necə oldusa, boynumu qoltuğunun altına salıb sıxdı, mən, o da belimdə əyilib ikiqat oldum, qulağımın dibində nəsə deyirdi, anlayası halda deyildim, mən onun ağırlığı altında qalmışdım, yarı bükülü, qanrılıb gözlərimi acanda onun üzünü gördüm, azacıq dikələ bilsəydim, başımdan aşağı sala bilərdim, boğula-boğula onu da fikirləşdim ki, bu niyə türkcəni osmanlı ləhcəsində danışır, dizlərim yerə dəyəndə özümə gəldim, gözlənilmədən saçlarından yapışıb belimi dikəltdim, o, başımın üstündən aşıb yerə dəydi. Özümə gəlməmiş qolumnan tutub fırladı, köynəyimin bir yanı əlində qaldı, mən Dəvəuçan yarğanın qaşınacan yumalandım, göylükdə daş varmış belim daşa dəydi. O, bu dirəşməyi gözləmədiyindən özündən çıxmışdı, qışqıra-qışqıra üstümə yüyrdü, çatan kimi ayaqlarımı qaldırdım, çiyinlərindən yapışıb başımın üstündən atdım, ikimiz də qucaqlaşmış halda dığarlanıb yarğan aşağı lilliyə yıxıldıq. Mən hələ havadaikən bilirdim ki, o mənim altımda qalacaq, çünki mənnən xeyli ağır idi...
 
 Alqış səsi gəldi, hardansa, əl çalırdılar. Yəqin qulağım səsə düşüb. Özüm arxası üstəyəm, yarıyacan lilə girmişəm. Dikəldim, erməni üzü üstə düşüb, qolundan tutub qaldırdım, üz-gözünəcən palçıq içindədi, mənə baxan kimi güldü, əlimi üzümə çəkdim, mən də o gündəyəm, doğrudan da alqış səsi hər tərəfi bürümüşdü, əməlli-başlıəl çalırdılar. Biz suyumuz süzülə-süzülə yarğandan çıxdıq, gurultulu alqışlar bir də qopdu. Yolboyu Orta körpünün üstünəcən maşınlar dayanıb, yaylaqdan gələn, yaylağa gedən “urra” qışqırırdılar, o biri maşındasa ermənini tanıyan oldu:
 
@@ -214,7 +214,7 @@ yüngülcə baş əyib:
 
 -Cox sağol, - dedi, - ana!
 
-Yuyulub tər-təmiz olmuş sarı rəngli taksi içi dolu yükmüş kimi ağır-ağır tərpəndi, qapıdan çıxa- çıxda dönüb baxdı, o yenə baxışlarıyla soruşurdu:
+Yuyulub tər-təmiz olmuş sarı rəngli taksi içi dolu yükmüş kimi ağır-ağır tərpəndi, qapıdan çıxa-çıxda dönüb baxdı, o yenə baxışlarıyla soruşurdu:
 
 “-Tıyeşo ulıbayeşsya...”
 

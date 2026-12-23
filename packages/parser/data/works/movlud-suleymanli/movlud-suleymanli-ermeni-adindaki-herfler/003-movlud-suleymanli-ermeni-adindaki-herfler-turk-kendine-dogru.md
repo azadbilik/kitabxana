@@ -17,7 +17,7 @@ status: DRAFT
 
 Siranuşun üzü pəncərəyədi, özü də bilmir yatıbmı, oyaqdımı...xəyalında Xan dəyirmanının novundan ayrılıb gələn arxın töküldüyü yerə tor bağlanıb, içində balıqlar çırpınır, Uğurluyla bir yerdə balıqları tordan çıxardırlar...on iki on üç yaşlarındadırlar...əllərində küyül-küyül balıqlar, gicitkanların arasında Uğurlunu öpür...beləcə, xeyli vaxtdı gözünün qabağından çəkilmir.
 
-Şalikogil susub akademikin məsləhətini gözləyirlər ki, türk kəndinə getməyin yolunu deyəcək. İt saxlayan Civan da qapını indi açdı, Ulubabyan onu görən kimi nə fikirləşdisə, gülümsədi...yanındakılar rahatlanıb bir- birinə baxdılar: “ tapdı, akademik...”
+Şalikogil susub akademikin məsləhətini gözləyirlər ki, türk kəndinə getməyin yolunu deyəcək. İt saxlayan Civan da qapını indi açdı, Ulubabyan onu görən kimi nə fikirləşdisə, gülümsədi...yanındakılar rahatlanıb bir-birinə baxdılar: “ tapdı, akademik...”
 
 -İt boğuşdurmağa gedirik...hazırsan, Civan? - akademik Ulubabyanın gözləri qırış-qırış olmuş sifətində muncuq kimi parıldadı.
 
@@ -37,7 +37,7 @@ Neçə gündü gediş-gəliş yoxdu, bir neçə yerdə rus- sovet əsgərlərini
 
 Şaxtaydı, soyuq maşının pəncərəsindən su kimi axır, hər şey buz bağlayırdı. Erməni kəndindən indicə çıxsalar da, qarı yarıb türk kəndinə keçə bilməzdilər, o səmtdən iliyə işləyən sazaq gəlirdi, maşının üzünü döndərdilər.
 
--Gedərik, birdən qayıdammarıq... türklər yavaşca- yavaşca dərimzi soyar, - dəriyığan Aped dedi, yanakı Ulubabyana baxdı. Ulubabyan bayaqdan gülümsəyirdi, Aped bir şey anlaya bilmədi, “...nəsə qurur yenə...”
+-Gedərik, birdən qayıdammarıq... türklər yavaşca-yavaşca dərimzi soyar, - dəriyığan Aped dedi, yanakı Ulubabyana baxdı. Ulubabyan bayaqdan gülümsəyirdi, Aped bir şey anlaya bilmədi, “...nəsə qurur yenə...”
 
 Yetmişinci illərin ortalarınacan at arabasıyla türk kəndlərinə düşüb dəri yığardı, indi rayon mərkəzində iri mağazası var. Arabasını söküb düz mağazanın həyətində saxlayır, təkərlərinin üstünə iri erməni hərfləriylə yazıb: “SKİZBUNK”, yəni, “başlanğıc”. Atı da bir az aralıda otlayır. Nə vaxt getsən, elə beləcə görərsən.
 
@@ -107,7 +107,7 @@ Aşıq Ayvazın sazı əlindəydi, astaca-astaca dınqıldadırdı.
 
 -“Kəsiləsi başın ikən kəsəllər sünnətini...”- Aşıq Ayvaz bunu deyib bir ayaq yuxarı qalxdı, ayağının altına nəsə qoydu, deyəsən.
 
-Əvvəl heç kəs heç nə anlayammadı, duruxub bir-birnə baxdılar, birdən medallı kişi elə güldü, qonum- qonşuda kim vardı, hamısı bayıra çıxdı.
+Əvvəl heç kəs heç nə anlayammadı, duruxub bir-birnə baxdılar, birdən medallı kişi elə güldü, qonum-qonşuda kim vardı, hamısı bayıra çıxdı.
 
 Kəndin görünən tərəfini gülüşmə bürümüşdü..
 
@@ -235,7 +235,7 @@ Səs arxadan gəlir, Aytəkin səsidi, səsi coddaşıb bir az. Çobanın oğlu 
 
 -Hə, müəllim, hardaydı bunnar bəs?
 
-Qara müəllim dönür, kəndin yeniyetmələridi, boy- boya veriblər, güllə gilizi kimidilər, biçimli, gücü içində, irəliyə tuşlanmış. Çoxdular, maşallah! Hamısı birdən soruşur:
+Qara müəllim dönür, kəndin yeniyetmələridi, boy-boya veriblər, güllə gilizi kimidilər, biçimli, gücü içində, irəliyə tuşlanmış. Çoxdular, maşallah! Hamısı birdən soruşur:
 
 -Hardaydılar?
 

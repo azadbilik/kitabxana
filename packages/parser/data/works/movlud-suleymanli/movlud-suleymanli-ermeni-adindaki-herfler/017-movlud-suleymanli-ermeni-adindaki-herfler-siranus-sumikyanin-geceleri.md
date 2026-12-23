@@ -62,7 +62,7 @@ ağrıyan tərəfində, durmadan danışır, ağzı işləyir, nəsə yeyir elə
 Şaliko onun boynunu qucaqlamaq istədi, o,
 başını çəkib üzünü pəncərə şüşəsinə söykədi...
 
-Uzaqdan türk kəndi göründü, kəndi görən kimi atasını xatırladı: “...Yox qızım, biz istədik- istəmədik türklərə nifrət etməliyik, yoxsa yer üzündə qalmarıq biz, yox olarıq, bizi yaşadan türklərə bəslədiyimiz
+Uzaqdan türk kəndi göründü, kəndi görən kimi atasını xatırladı: “...Yox qızım, biz istədik-istəmədik türklərə nifrət etməliyik, yoxsa yer üzündə qalmarıq biz, yox olarıq, bizi yaşadan türklərə bəslədiyimiz
 
 nifrətdi. Baxma ki, bizim türk dostumuz çoxdu,
 
@@ -119,7 +119,7 @@ gedəcəkdi. İndi evin küncündə oturub bunları fikirləşir, arada-bir içi
 
 xusundan harasa qaçıb çıxıb getmək istəyir. Əli heç yana çatmır: “... türk kəndində Ayişə arvad bir qızı sağaldıb bu xəstəlikdən....”
 
-Özünün də xəbəri olmadı, birdən-birə üzünü tavana tutub qışqırdı, əslində bu, çağırışdı, kimi çağırdığını bilməsə də çağırırdı. Öz səsini özü eşitmirdi, amma səsinin genişlənə- genişlənə yayıldığını hiss edirdi, ağrıları uzaqlaşdıqca özü də yox olur, arada yalnız səs qalır, əyilə-əyilə ağrılarını alıb aparan, sonsuzluğa qarışan səs...
+Özünün də xəbəri olmadı, birdən-birə üzünü tavana tutub qışqırdı, əslində bu, çağırışdı, kimi çağırdığını bilməsə də çağırırdı. Öz səsini özü eşitmirdi, amma səsinin genişlənə-genişlənə yayıldığını hiss edirdi, ağrıları uzaqlaşdıqca özü də yox olur, arada yalnız səs qalır, əyilə-əyilə ağrılarını alıb aparan, sonsuzluğa qarışan səs...
 
 Şalikonun qollarının arasında gözlərini açdı, bayaq özü öz caçlarını yolurmuş, indi üzü-gözü tükdü, əlləri bilmirdi hardadı, dartıb gətirdi, elə bil
 
@@ -639,7 +639,7 @@ Qapı açıqdı, üz-üzə palatanın çarpayıları görünür, yanakı uzanmı
 
 çallaşmış hörükləri Yekə Ayişənin hörüklərinə oxşayır, Siranuş dönüb palataya tərəf gedir: “...türkcə bilirmi, bu...?” düşüncəsində yekə Ayişənin səsini eşidir,
 
-ardınca özünün ağrıdan ulamağını xatırlaya- xatırlaya yaxınlaşır. Yekə Ayişə deyil, amma onu kimi balaca-balaca hörükləri olan yaşlı türk arvadıdı, gözləri
+ardınca özünün ağrıdan ulamağını xatırlaya-xatırlaya yaxınlaşır. Yekə Ayişə deyil, amma onu kimi balaca-balaca hörükləri olan yaşlı türk arvadıdı, gözləri
 
 yumulu olsa da yatmışa oxşamır, əyilib əlindən tutdu, arvad diksinib gözlərini açdı, başının üstündə geyimligecimli erməni qadınını görüb küncə çəkildi, uşaq kimi qorxub başını örtdü, örpəyini üzünə gətirib yamşandı:
 

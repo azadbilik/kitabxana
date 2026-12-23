@@ -60,7 +60,7 @@ basmışdılar...
 
 Amma uşaqlar məsələnin nə yerdə olduğunu o qədər də yaxşı anlamırlar; daşa yazı yazan kimdi, niyə yazır, mən niyə bu qədər hirslənmişəm...?
 
-Erməninin yazı yazdığı üç-dörd daşdı, poza- poza gəlirəm, toz-dumana qarışıb, vətənçün işlədiyimin havası çoşdurub məni. Gözucu baxdım ki, uşaqlar tamaşa eləyirlər, qıpçaq üzlü oğlum qürur içindədi. Bütün bunları dərindən duyub bir-iki külüng yenə
+Erməninin yazı yazdığı üç-dörd daşdı, poza-poza gəlirəm, toz-dumana qarışıb, vətənçün işlədiyimin havası çoşdurub məni. Gözucu baxdım ki, uşaqlar tamaşa eləyirlər, qıpçaq üzlü oğlum qürur içindədi. Bütün bunları dərindən duyub bir-iki külüng yenə
 
 endərdim:
 
@@ -110,7 +110,7 @@ sarışın, həmişə gülən, qılıqlı, nəinki hər kəsə yaxın, hamının
 
 Nə isə, gələcək nəslə demək istədiyim milliyə dərsi batdı, udquna-udquna külüngümə baxdım, canlıydı elə bil, bir göz gətirməyi qalmışdı... “Qarik atasına
 
-danışsa, dərsi mənə verəcəklər, erməni yalan olacaq, mən gerçək, Biləcər dağlarından qədim erməni yazısı tapılıb, onu millətçi azəri türkləri dağıdıblar...bütün dünya səs- səs verəcək...” Dırnağımın ucuna kimi
+danışsa, dərsi mənə verəcəklər, erməni yalan olacaq, mən gerçək, Biləcər dağlarından qədim erməni yazısı tapılıb, onu millətçi azəri türkləri dağıdıblar...bütün dünya səs-səs verəcək...” Dırnağımın ucuna kimi
 
 soyuyub buza döndüm.
 
@@ -291,7 +291,7 @@ qaçdı, atasını öpüb, nəsə dedi...
 
 -Dedim, narahat olma, türklərə mən sənnən də çox nifrət eləyirəm. Belə deyəndə hirsi soyuyur.
 
--Həə, mən də deyirəm, dodağının altında niyə gülümsədi, birdən- birə...
+-Həə, mən də deyirəm, dodağının altında niyə gülümsədi, birdən-birə...
 
 O vaxtdan bir-iki ay keçib, elə bir-iki aydı mayor Sevortyanın gözünə görünmürəm, heç görünmək də istəmirəm...
 

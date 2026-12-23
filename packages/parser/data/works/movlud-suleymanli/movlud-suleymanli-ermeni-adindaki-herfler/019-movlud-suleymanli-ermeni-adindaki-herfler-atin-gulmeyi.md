@@ -70,7 +70,7 @@ Ağbilənin yadında da elə beləcə qaldı, gülər üzlü at...
 ...Alapaça atdı, pəncərənin ağzında zəif-zəif
 közərən şamın işığında ötəri görünməyiylə yadda
 
-qaldı,- vallah atın üzü gülürdü, yiyəsini belinə alıb sevinə- sevinə gözdən itdi... - anası Yekə Aişəyə
+qaldı,- vallah atın üzü gülürdü, yiyəsini belinə alıb sevinə-sevinə gözdən itdi... - anası Yekə Aişəyə
 
 deyirdi. “Ana, vallah mən atın gülməyini gördüm...” Səhəri elə məktəbdən apardılar...
 
@@ -167,7 +167,7 @@ görünməkləri sərf eləyir...” bu isə mənim sözümdü, Ağbiləndən e�
 
 ...Universitetin sonuncu kursundayıq, artıq heç kəs bizi ayrı görmür, dərsdən çıaxan kimi bir-birmizi axtarırıq. Qrupumuzun qızları adımı dəyişib Kərəm qoyub... “Təzə Əsli Kərəm dastanı yazırlar...” dedilər, yoruldular, əllərini üzdülər mənnən.“ -Ermənilər millət kimi bir görünsələr də əslində ayrıdılar? Belə demək istiyirsən?!” - Seda başını qaldırmır, yəqin hirsindəndi.- Bu haqda fikirləşərəm, - deyir. - Amma sən də fikirini izah eləyərsən, bu cür ağzına gələnə oxşayır.
 
--Yaxşı mən izah eləyərəm, sən atana demə, hələ. Mayor Sevortyana, aləmi qatacaq bir- birinə.
+-Yaxşı mən izah eləyərəm, sən atana demə, hələ. Mayor Sevortyana, aləmi qatacaq bir-birinə.
 
 -Niyə, deyəcəm, qoy o da fikirləşsin...erməni
 
@@ -189,7 +189,7 @@ yaxınlıqda axtarmayın, uzaqlarda axtarın, uzaqlarda da yaxınlarınız var..
 
 Aşıq Ayvaz onun şerlərini oxuyardı, məclislərdə...
 
--İmirxanlının yazdıqlarını saza gətirə bilmirəm, - deyə- deyə Ağbilənin sözlərindən oxuyub yığnaqlar yola salırdı...
+-İmirxanlının yazdıqlarını saza gətirə bilmirəm, - deyə-deyə Ağbilənin sözlərindən oxuyub yığnaqlar yola salırdı...
 
 Yüz il oldu, səni sevdim yüz il mən,
 Çatammadım get, ardınca üzülməm...
@@ -212,7 +212,7 @@ tərəfdə...
 
 deyirlər, bilirsiz? Ermənisiz, deyin görək.
 
-Maşındakılar çiyinlərini çəkib bir- birinə baxdılar.
+Maşındakılar çiyinlərini çəkib bir-birinə baxdılar.
 
 -Bax, bu türk bilir, - Qaragin əlini Ağbilənə sarı uzatdı,- Laxloxuma, doğrudu, turki dığa?
 
@@ -242,7 +242,7 @@ nından bu yanına ayrıca bir canlıymış kimi qıvrıla-qıvrıla şüşə q�
 
 boğazına çəkdi... qan şoralandı, bir onu bildi ki, üzü-gözü qana bulandı... heç ağrı hiss eləmədi, fərəh
 
-içindəydi, hər şey yuxudan gəlirdi onsuz da, öz qanıöz içinə bağlanmış bağ kimi axıb gedir, onu da dadlı bir tam içində dartıb aparırdı. Yan-yörəsində əllər çoxdu, qana bələnə- bələnə qaynaşırdı... masanın qırağından hərə bir yana dağılmışdı, pəncərə sındı deyəsən, sonra güllə səsi gəldi, çiynindən də qan axmağa başladı,
+içindəydi, hər şey yuxudan gəlirdi onsuz da, öz qanıöz içinə bağlanmış bağ kimi axıb gedir, onu da dadlı bir tam içində dartıb aparırdı. Yan-yörəsində əllər çoxdu, qana bələnə-bələnə qaynaşırdı... masanın qırağından hərə bir yana dağılmışdı, pəncərə sındı deyəsən, sonra güllə səsi gəldi, çiynindən də qan axmağa başladı,
 
 amma bayaqdan axan qanın yanında bu heç. Şüşəni boğazına bir də sancdı...Bu arada onu da fikirləşdi ki, Qaraginin əli ağır deyil, dünən nə qədər vururdu
 

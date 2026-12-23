@@ -50,9 +50,7 @@ Elə də oldu, iyirmi ildən sonra Bakı Dövlət Universitetinə snədlərimi v
 
 Orta məktəbi qonşu kənddə bitirmişik, o vaxtlar məktəbin yataqxanası olmadığı üçün məktəbin özü bizə kənd evlərindən otaq kirələmişdi. Biz ağır daşlardan “ştanq” düzəltmişdik, elə torpaq döşəməli evin içində vaxt tapan kimi daş qaldırırdıq... Hansı çərşənbə axşamıydısa ev yiyəsi dedi: -Bala, daşı evdə saxlamayın, ağırlıqdı, il boyu ağırlığınnan çıxa bilmərik, üstümüzdə qalar, atın bayıra...
 
-Daşı bayıra daşıdıq, qaranlıq çökmüşdü. Qızlar, qadınlar qulaq falına çıxıblarmış. Mən qucağımda qara daş qapını açdım, qapımızı pusmağa gəımiş qonşu qızla üz-üzə çıxdım... Aradan əlli il keçib o gözəl yaraşıqlı qızın daşa dönmüş üzünü hələ də unuda bilmirəm. Ağlaya-
-
-ağlaya dediyi sözlər də qulaqlarımdan getmir:-Bəxtimə gəlmişdim, üzümə daş çıxdı...
+Daşı bayıra daşıdıq, qaranlıq çökmüşdü. Qızlar, qadınlar qulaq falına çıxıblarmış. Mən qucağımda qara daş qapını açdım, qapımızı pusmağa gəımiş qonşu qızla üz-üzə çıxdım... Aradan əlli il keçib o gözəl yaraşıqlı qızın daşa dönmüş üzünü hələ də unuda bilmirəm. Ağlaya-ağlaya dediyi sözlər də qulaqlarımdan getmir:-Bəxtimə gəlmişdim, üzümə daş çıxdı...
 
 ***
 

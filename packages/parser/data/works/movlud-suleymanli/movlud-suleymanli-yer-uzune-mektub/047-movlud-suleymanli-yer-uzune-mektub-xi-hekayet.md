@@ -48,7 +48,7 @@ Bir ev uşağı əlini pəncərədən çıxartmışdı. Ovcuna Yağış uşaqlar
 
 Bir əl hirslə uşağı çəkib pəncərəni bağladı. Uşağın ovcundakı Yağış uşaqlar asfalta dəyib parçalandılar, tez də bir-birindən yapışıb səkinin dibiylə axdılar.
 
-Bayaq təsbeh dənələrinə bənzəyən maşın qatarı yenə bir-birinin acığına, bəhsinə keçib getməkdəydilər. Şərqilər oxuya-oxuya asfalt yolu yuyan Yağış uşaqlarsa təkərlərin altında qalıb çığırışa- çığırışa qırağa dağılışırdı...
+Bayaq təsbeh dənələrinə bənzəyən maşın qatarı yenə bir-birinin acığına, bəhsinə keçib getməkdəydilər. Şərqilər oxuya-oxuya asfalt yolu yuyan Yağış uşaqlarsa təkərlərin altında qalıb çığırışa-çığırışa qırağa dağılışırdı...
 
 Uzun saçları kürəyini bürümüş qız qarşıdakı binaya tələsirdi. Yağış uşaqlar qızın saçlarına çəmənliyə tökülürmüş kimi tökülürdü.
 

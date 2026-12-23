@@ -160,9 +160,9 @@ başından ayağı nacan ayrılığı mızdı, ardımızca balıq kimi baxır, �
 
 Axır, ağzı ayrıq dərələrdə
 
-başını daşlara döyə- döyə...
+başını daşlara döyə-döyə...
 
-Axır, yadları - yağıları yuya- yuya.
+Axır, yadları - yağıları yuya-yuya.
 
 Biz də axdıq, xəcalət təri kimi
 İndi ruhumuz ulaşır orda...
@@ -232,7 +232,7 @@ Bir kərə qardaşımla vurdular məni, bir kərə dayımla
 öldüm, bir kəz əmimlə...
 Yedim qələmimi, uddum...
 
-Doğrayı ram içimi indi, qıyma- qıyma, qələmimlə.
+Doğrayı ram içimi indi, qıyma-qıyma, qələmimlə.
 
 Yedim qələmimi çeynədim, uddum...
 

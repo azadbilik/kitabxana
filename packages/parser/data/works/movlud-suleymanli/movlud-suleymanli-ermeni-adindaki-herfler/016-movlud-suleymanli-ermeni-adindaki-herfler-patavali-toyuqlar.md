@@ -91,7 +91,7 @@ yığışacaqlar...
 
 O gün “Azambur” restoranında papaqçı Aped dediklərinin arasına bunu da qatmışdı, gözlərini
 
-yumub başını silkələyə- silkələyə deyirdi:
+yumub başını silkələyə-silkələyə deyirdi:
 
 -Bunnar toyuğa da ayaqqabı geyindirib işə
 
@@ -116,9 +116,7 @@ yatmır, yəqin hamı işində-gücündə olduğu
 
 Təpəliklərin yaxası boyu öz səmtinə əyilə-əyilə gələn kənd yolunda heç nə, heç kəs olmasa da
 
-gözəgörünməz nəsə var. Bu “nəsə” haqda düşünə-
-
-düşünə yola çatıb dayandım. Təpəliklərin arasında gözdən itən yoldakı “nəsə” əslində kimlərinsə gəlməyi, kiminsə getməyidi. Belə bir sonuca - nəticəyə gəldim; hə, mən Bakısız darıxıram, bir az da dərinə getsəm, Seda üçün darıxmışıam, belə çıxır. Əgər boş yolda nəsə görürəm, hiss eləyirəmsə, deməli doğrudu, buralarda qala bilmərəm, çıxıb getməliyəm...
+gözəgörünməz nəsə var. Bu “nəsə” haqda düşünə-düşünə yola çatıb dayandım. Təpəliklərin arasında gözdən itən yoldakı “nəsə” əslində kimlərinsə gəlməyi, kiminsə getməyidi. Belə bir sonuca - nəticəyə gəldim; hə, mən Bakısız darıxıram, bir az da dərinə getsəm, Seda üçün darıxmışıam, belə çıxır. Əgər boş yolda nəsə görürəm, hiss eləyirəmsə, deməli doğrudu, buralarda qala bilmərəm, çıxıb getməliyəm...
 
 Evlərin arasından iki adam çıxdı, bir eşşəyi
 yedəkləyib gətirirdilər. Biri Dəmir kişidi, o birini

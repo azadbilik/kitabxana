@@ -18,7 +18,7 @@ Uşaq vaxtı, ən çox gözlədiyimiz, nənələrimizin-babalarımızın söylə
 
 “Çən qarısı həmişə çənə bürünüb gəlir, onun bürüncəyi çəndi, gəlir, bacamızdan baxır, buxarı başında əlini qızdıra-qızdıra sizi axtarır, deyir, görüm balacalar necədi, hardadılar, neynirlər? Sözə baxırlarmı, xalı toxuyurlarmı, dərs oxuyurlarmı? Bilirlərmi ki, quşa daş atmazlar, yola daş atmazlar. Quşun qanadına dəyər, yolun adamına dəyər...Çən qarısının ətəyi yayda sərin olur, qışda ilıq. Kim sözə baxır, kim dərs oxuyur, ətəyini onun üstünə salır ki, tez böyüsyn. Sözə baxmayanları, dərs oxumayanları, xalı toxumayanları, yola daş atanları, quşa daş atanları, çox yatanları ətəyinə büküb aparır, ilin bu başından o başına yumaq yumaqladar, kələf açdırar...
 
-Yel babası da sözə baxanları, dərs oxuyanları yel atına mindirib yarıdar- yarsıdar, sözə baxmayanlara
+Yel babası da sözə baxanları, dərs oxuyanları yel atına mindirib yarıdar-yarsıdar, sözə baxmayanlara
 
 püşkək təmizlədər, çör-çöp yığdırar...Bunların belə mahnısı da vardı, oxuyardıq:
 

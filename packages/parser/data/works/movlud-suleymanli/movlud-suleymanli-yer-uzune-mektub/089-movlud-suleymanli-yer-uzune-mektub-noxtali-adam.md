@@ -34,7 +34,7 @@ O vaxtdan sövdagərə noxtalı adam dedilər...
 
 ***
 
-“Quyruq donandan” sonra elin-obanın yaylaqdan enməyi də yaylağa qalxmağı kimi xalqın yaradıcılığı, toyu-düyünü, sazı-sözüylə müşayət olunardı, bəzənərdi: el gəlir, -deyərdilər, -bir yanında ağ-arxa sürüləri, bir yanında muraz üstə bulud- bulud atları, yelini paçasına sığmaz haçalı-paçalı ağartılı inəklər, toysin cöngələr, burnu halqalı buğalar, yayla motallarıyla, toyla yununnan Süleymanlı
+“Quyruq donandan” sonra elin-obanın yaylaqdan enməyi də yaylağa qalxmağı kimi xalqın yaradıcılığı, toyu-düyünü, sazı-sözüylə müşayət olunardı, bəzənərdi: el gəlir, -deyərdilər, -bir yanında ağ-arxa sürüləri, bir yanında muraz üstə bulud-bulud atları, yelini paçasına sığmaz haçalı-paçalı ağartılı inəklər, toysin cöngələr, burnu halqalı buğalar, yayla motallarıyla, toyla yununnan Süleymanlı
 
 toyluq kələfləriylə, kərə yağ qarınları, üzdü-üzsüz qurudları, qız hörüyü kimi hörülən yaylaq əvəliyi, kəklik otu-kək otlarıyla yaylaqdan enərdilər. El-oba zurnabalabanla yola çıxıb qarşılayardı...
 

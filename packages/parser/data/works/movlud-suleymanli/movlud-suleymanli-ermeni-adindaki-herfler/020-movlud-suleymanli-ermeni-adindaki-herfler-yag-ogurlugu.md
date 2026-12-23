@@ -124,7 +124,7 @@ oğurluq eləmə!
 
 ...Gecə dərinə endikcə erməni bir vedrə yağ qarışıq uzaqlaşıb gedir... Dəmir kişi əlindəki əsaya baxa-baxa qalıb, bilmir hara qoysun, özüylə aparıb gəzdirə
 
-bilməz, işlədə bilməz, elə bir adamın ağacını özünə əl ağacı eləyə bilməz...Kömək Allahdan, başını qaldırıb göyə baxır, taxta oturacağın yanında göyə dirək olmuş çinar ağacınl indi görür, “...onun əl ağacını qaldırım budağın birinnən asım...” deyir ürəyində, “...elə eliyim, əl çatmasın... əvvəl-axır görən olacaq, harda olsa o da gəlib çıxar, allahsız, yalançı köpəyoğlu, qoy ağacına baxıb atdana- atdana qalsın...” Bəs ağacdan necə
+bilməz, işlədə bilməz, elə bir adamın ağacını özünə əl ağacı eləyə bilməz...Kömək Allahdan, başını qaldırıb göyə baxır, taxta oturacağın yanında göyə dirək olmuş çinar ağacınl indi görür, “...onun əl ağacını qaldırım budağın birinnən asım...” deyir ürəyində, “...elə eliyim, əl çatmasın... əvvəl-axır görən olacaq, harda olsa o da gəlib çıxar, allahsız, yalançı köpəyoğlu, qoy ağacına baxıb atdana-atdana qalsın...” Bəs ağacdan necə
 
 assın? Həə, bunu fikirləşməyib...
 

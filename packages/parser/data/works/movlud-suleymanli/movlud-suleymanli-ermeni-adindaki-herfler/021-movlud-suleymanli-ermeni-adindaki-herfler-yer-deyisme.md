@@ -55,7 +55,7 @@ döndərib soruşuram:
 
 Seda bilir nə deyirəm; bağda bağçada, lap
 
-dərsarası görüşəndə ətimnən yapışıb sıxar, barmaqları da kəlbətin kimi, üzü- gözü gülüşlə dolu, eləcə tutub durar, gələn gedən də elə bilər, əlini üstümə qoyub... Beş-on dəqiqənin içində barmaqlarıyla iz sala- sala canımı dolaşar, zəng vurulan kimi:
+dərsarası görüşəndə ətimnən yapışıb sıxar, barmaqları da kəlbətin kimi, üzü- gözü gülüşlə dolu, eləcə tutub durar, gələn gedən də elə bilər, əlini üstümə qoyub... Beş-on dəqiqənin içində barmaqlarıyla iz sala-sala canımı dolaşar, zəng vurulan kimi:
 
 -İndi get, unut məni, görüm necə unudursan! - deyib gözdən itərdi...
 
@@ -107,7 +107,7 @@ tamaşa eləyirəm. Nə isə, qəribə hisslər içindəyəm, az qalıram əllə
 
 Gözlərinin içi dəyişib yenə, əllərini uzadıb məni gözləyir, mən gendən-genə işarə eləirəm ki,
 
-çimdikləmə, gülür... Sir- sifətinin ağlığı üzə çıxıb lap, ağappaqdı, tikilinin qədimliyindəndi yəqin...qədimlik fonunda.
+çimdikləmə, gülür... Sir-sifətinin ağlığı üzə çıxıb lap, ağappaqdı, tikilinin qədimliyindəndi yəqin...qədimlik fonunda.
 
 -Noldu sənə, üşüdün?
 
@@ -351,7 +351,7 @@ deməliyəm ki, Zori Balayan nədi deyirsiz, mənasız bir addı, tapdayın, ke�
 
 -Satqın ermənilərə ölüm!
 
-Hələ səsləri eşidilir. Bir ağızdan çıxırmış kimi çıxan hayqırtıları qarla örtülmüş dağların, dərələrin arasıyla böyüyb- böyüyb başımızın üstündən quş topası kimi keçir.
+Hələ səsləri eşidilir. Bir ağızdan çıxırmış kimi çıxan hayqırtıları qarla örtülmüş dağların, dərələrin arasıyla böyüyb-böyüyb başımızın üstündən quş topası kimi keçir.
 
 -Rədd olsun ermənilər!
 
@@ -365,7 +365,7 @@ doğrusu, belə gediş görməmişəm, ya ayağının altında qalmalısan, ya �
 
 ürəyimdə, az qaldım maşının içində ayağımın ucuna qalxam. - Xalq hara getdiyini bilməz, bilsə də su kimi bilər, altını hiss eləyər ancaq, hara yumşaqdı ora üz tutar. Bunlarsa addım başı düzlənən, getdikcə böyüyən, dartınıb bütün qırışlarını açmış, nizamlı, sevinməyi addımlarınnan yağan, xalq kimi çığır-bağırla yox, hayqırtlarla danışanlardı. Deməli millət...”
 
-Bu düşüncələr içində olarkən balaca təpəciyin o üzündən papaqları eyni ahəng altında bata-çıxa millət göründü, pal- paltarın altında tüküm biz- biz oldu, qalxım, atım özümü qucaqlarına... bütün bu
+Bu düşüncələr içində olarkən balaca təpəciyin o üzündən papaqları eyni ahəng altında bata-çıxa millət göründü, pal-paltarın altında tüküm biz-biz oldu, qalxım, atım özümü qucaqlarına... bütün bu
 
 duyğularıma, fikirlərimə görə hamısı gülümsəməlidi, hamısının üzündə gülüş, hamısı şən olmalıdı, amma hamını qaş-qabaq içində gördüm; yumruq rəngində, açıq havada olmayan adsız rəng...
 
@@ -508,7 +508,7 @@ Sənan da əl eləyir. -Gəl, çıxış elə...
 
 Uğultu kəndi başına götürüb, yumruqların
 
-səsi...qarlı, şaxtalı havada istilik yayaraq üstümüzdən keçib gedir. “Şeyx Sənan” a təşəkkür edə bilmədim...” byny ürəyimdə ağrıya- ağrıya fikirləşirəm... “...amma yazdığı əsər zəif idi...” redaktor soruşanda ki, “...Şeyx Sənanı niyə qışqırdırdın?” Elə beləcə dedim, “...
+səsi...qarlı, şaxtalı havada istilik yayaraq üstümüzdən keçib gedir. “Şeyx Sənan” a təşəkkür edə bilmədim...” byny ürəyimdə ağrıya-ağrıya fikirləşirəm... “...amma yazdığı əsər zəif idi...” redaktor soruşanda ki, “...Şeyx Sənanı niyə qışqırdırdın?” Elə beləcə dedim, “...
 
 istedadsız yazıdı, mövzusu da işlənib artıq, “Bahadur və Sona...” Redaktor üz- gözünü qırışdırıb
 
@@ -535,7 +535,7 @@ Aşıqlar demiş, Sedanın əli dəydikcə yaralarım göz-göz olub sulanır. A
 
 qoynuna girib uyuyuram. Maşın yola çıxanacan xeyli çətinlik çəkdi. Bütün bunları biz, - Sedayla mən, gözü yumulu izləyirik...
 
-Kəndin içində heç kəs gözə dəymir, heç it də yoxdu, elə bil yüz illərdi yiyəsizlikdi, pərdəli- pərdəsiz bütün pəncərələr bom-bozdu...“Yurd, milli yurd,
+Kəndin içində heç kəs gözə dəymir, heç it də yoxdu, elə bil yüz illərdi yiyəsizlikdi, pərdəli-pərdəsiz bütün pəncərələr bom-bozdu...“Yurd, milli yurd,
 
 yurdun qeyri millisi...” bu haqda fikirləşirəm: “...qeyri milli yurd olurmu? Qələyə erməni sözü deyil, başqa dildə adlanan yurdda min il belə yaşasan da sənin deyil...” dikəlmək istəyirəm, Seda ağrıdığımı zənn
 
@@ -543,7 +543,7 @@ eləyir:
 
 -Xalamgilin həyətinə sür... -deyir.
 
-Həyət qapısını yüz yerindən bağlayıblar. Ağzım ağrıya- ağrıya:
+Həyət qapısını yüz yerindən bağlayıblar. Ağzım ağrıya-ağrıya:
 
 -Bəlkə yoxdular, olsalar da erməni bu halında qapı açmaz, - deyirəm, - fikirləşmək lazımdı.
 
@@ -605,11 +605,9 @@ gedib, qalan bunlardı... sən bu yana bax, - Seda belə deyib eyvana vurulmuş 
 
 bapbalaca bığı var, boynunu döndərib yanakı düz gözümüzün içinə baxır, gülümsər üzü sığallı, baxışları ötkəmdi, kitablarda, qəzetlərdə görməyə adət etdiyimiz kommunist obrazı, bolşevik.
 
--Səhər qapıdan asmışdıq, indi bura gətirdik, ona görə bizə toxunmurlar... -deyir, Asmik, kövrələ-
+-Səhər qapıdan asmışdıq, indi bura gətirdik, ona görə bizə toxunmurlar... -deyir, Asmik, kövrələ-kövrələ.
 
-kövrələ.
-
-Həyətlə bir olmuş bu yad millətin arasında dilim gəlmədi soruşum ki, “...nə millətdi bu, kolxoz sədri...?” Böynumu Sedaya sarı uzadıb pərt- pərt başımı
+Həyətlə bir olmuş bu yad millətin arasında dilim gəlmədi soruşum ki, “...nə millətdi bu, kolxoz sədri...?” Böynumu Sedaya sarı uzadıb pərt-pərt başımı
 
 silkələdim. Seda da elə başıyla cavab verdi, yəni,
 “...sizlərdəndi...”
@@ -781,7 +779,7 @@ səmtdə olduğunu bilməkşün döyüldüyüm yeri tapam gərək. Dayanıb maş
 
 -Azadlıq! Azadlıq!
 
-Səs elə bil canımdan çıxdı, əllərimi başımın üstə qaldırıb silkələdim, heç kəs yoxdu, amma birdən- birə rahatlıq bürüyüb məni, elə bil doğma adamımı
+Səs elə bil canımdan çıxdı, əllərimi başımın üstə qaldırıb silkələdim, heç kəs yoxdu, amma birdən-birə rahatlıq bürüyüb məni, elə bil doğma adamımı
 
 görmüşəm.
 

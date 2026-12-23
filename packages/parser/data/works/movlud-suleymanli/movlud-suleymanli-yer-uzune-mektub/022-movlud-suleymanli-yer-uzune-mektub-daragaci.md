@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-1940-cı illərin sonlarına yaxın qonşuluğumuzdakı erməni kəndində erməni uşaqları balaca,-daha doğrusu oyuncaq bir darağacı qurub sazı darağacından asmışdılar...Mən uşaqdım, beş-altı yaşım olardı, yaxşı yadımdadı, bizim kəndin adamları bazara gedirdi, mən də anamla onların arasındaydım. Dara çəkilmiş sazı görəndə arvadlar ağlaşıb vay-şivən qopartdılar, kişilər əvvəl başlarını saldılar aşağı, sonra darağacına sarı getdilər ki, sazı açıb götürsünlər, erməni uşaqları hamımızı daşa basdı... Döngələrdən, pəncərələrdən, qapı diblərindən erməni böyükləri çıxıb gülə- gülə yaxınlaşdılar:
+1940-cı illərin sonlarına yaxın qonşuluğumuzdakı erməni kəndində erməni uşaqları balaca,-daha doğrusu oyuncaq bir darağacı qurub sazı darağacından asmışdılar...Mən uşaqdım, beş-altı yaşım olardı, yaxşı yadımdadı, bizim kəndin adamları bazara gedirdi, mən də anamla onların arasındaydım. Dara çəkilmiş sazı görəndə arvadlar ağlaşıb vay-şivən qopartdılar, kişilər əvvəl başlarını saldılar aşağı, sonra darağacına sarı getdilər ki, sazı açıb götürsünlər, erməni uşaqları hamımızı daşa basdı... Döngələrdən, pəncərələrdən, qapı diblərindən erməni böyükləri çıxıb gülə-gülə yaxınlaşdılar:
 
 -Zarafat eləyirlər, ay kirvə... -deyə-deyə uşaqları aralayıb apardılar.
 

@@ -32,7 +32,7 @@ Ancaq mən türkəm, yoldaş Nersesyan, sən nə qədər ermənisənsə mən də
 Biz anamın əl-ətəyinə yığışmışdıq, anam
 dinməz-söyləməz bizi qanadının altına alıb,
 
-tərpənmir, amma içindən- içindən titrəyir, anama sarmaşıb biz də titrəşirik, ailəmizin içindən hıçqırtı səsi gəlir. İki qardaşıq, böyüyü mənəm, balacası
+tərpənmir, amma içindən-içindən titrəyir, anama sarmaşıb biz də titrəşirik, ailəmizin içindən hıçqırtı səsi gəlir. İki qardaşıq, böyüyü mənəm, balacası
 
 üzünü anamın qarnına sıxıb. Atam bizə baxmır, üzü bizə olsa da elə bil görmür bizi...Atamın yoldaş
 

@@ -90,7 +90,7 @@ Budu, Ağ Təklə, Qara Təklə, Keşəli, Candar, Mığırlı, Daşdı Qullar, 
 
 Heredot da yazır, qelonı...”
 
-Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də öz milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı-bacadı. Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tükləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula- boğula nədənsə danışırlar, anlaya bilmirəm, kəndlərmizi gördüyümçün ürəyim kəpənəyə dönüb, qapı-qapı uçuram elə bil...
+Dolama yollarla dağlara qalxırıq. Yaşıllığa qərq olmuş dağətəyi kəndlər arxada qalır...Elə bil bayaqdan keçdiyimiz kəndlərin də öz milli geyimi var, baxan kimi tanıyırsan ki, bizim qapı-bacadı. Gənc ermənilər də, yəni Siranuşun şagirdləri də bir-birinin ardınca, kəndləri görən kimi tanıyır, ona görə də tükləri biz-biz olub, erməni kəndi axtarırlar, erməni izi, boğula-boğula nədənsə danışırlar, anlaya bilmirəm, kəndlərmizi gördüyümçün ürəyim kəpənəyə dönüb, qapı-qapı uçuram elə bil...
 
 Gürcüstan sərhədini çı xhaçı xdayıq, sonuncu kənd Saatlı kəndidi.
 

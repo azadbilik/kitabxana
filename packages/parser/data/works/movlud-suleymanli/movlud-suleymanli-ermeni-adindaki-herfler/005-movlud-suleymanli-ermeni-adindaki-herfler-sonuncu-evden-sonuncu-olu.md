@@ -27,7 +27,7 @@ Böyüklü-kiçikli hamı səsə sarı qaçdı.
 
 Kəndin səsidi, fərqi yoxdu, kim deyir...
 
-Artıq ev yox, eşik yox, arada qalan bir özləridi, qayıdıb- dönüb bir-birilərinin üstünə gəlirlər, daha möhkəm, daha qayım, el deyilən bir ağacdan, - el ağacından, -asılmış kimidilər, bu da onları sağ saxlayacaq, bunu hiss edirlər...Kəndin nə içi var, nə çölü, yalnız bu, bir-birini anlamaq, bir- birinə sığınmaq duyğusu qalıb, molla oxuyur, baş-başa verib dinləyirlər.
+Artıq ev yox, eşik yox, arada qalan bir özləridi, qayıdıb- dönüb bir-birilərinin üstünə gəlirlər, daha möhkəm, daha qayım, el deyilən bir ağacdan, - el ağacından, -asılmış kimidilər, bu da onları sağ saxlayacaq, bunu hiss edirlər...Kəndin nə içi var, nə çölü, yalnız bu, bir-birini anlamaq, bir-birinə sığınmaq duyğusu qalıb, molla oxuyur, baş-başa verib dinləyirlər.
 
 -Oğlunu çağırmaq lazım deyil, - Qarakəlləoğlu yanındakılara fikrini bildirir. - Bəlkə də bu gün Sayalı arvadı yox, kəndi dəfn edəcəyik...
 
@@ -37,7 +37,7 @@ Arvadlar səs-səsə verib ağlaşırdılar, əslində hərə özünü, bu gün 
 
 İndini fikirləşən yoxdu, daha doğrusu, indinin özü yoxdu, hər nə varsa sonra var, nə olacaqsa bir saat sonra, bir an sonra olacaq, qarşıda hələ kəndin ölməyi durur, ən ağırı budu, ağlamaq da olmur...Kişilər başlarını qaldıırmır, qaldırıb nə deyəcəklər... az-çox savadı olanlar fikirləşirlər ki, gör necə qurulub, necə işlənibsə, heç kəsin əli heç yana çatmır, əlini hara atırsan boşa çıxır.
 
--Belə şey olarmı heç, - Qarakəlləoğlu əllərini açıb stolun üstünə qoymuşdu, qaldırıb başının üstə silkələdi, - Canın sağ ola- ola evini-eşiyini qoruya bilmə...?
+-Belə şey olarmı heç, - Qarakəlləoğlu əllərini açıb stolun üstünə qoymuşdu, qaldırıb başının üstə silkələdi, - Canın sağ ola-ola evini-eşiyini qoruya bilmə...?
 
 Molla “Yasin” oxuyurdu, Qarakəlləoğlu belə deyəndə gözlərini yumdu, axıracan da açmadı.
 

@@ -76,7 +76,7 @@ Yer küpə,
 
 Yeriməz küpə.
 
-Min il qala çürüməz küpə... açması addır, dağa- daşa, insana verilən Ad. Ellər yuxarıda,
+Min il qala çürüməz küpə... açması addır, dağa-daşa, insana verilən Ad. Ellər yuxarıda,
 
 Sellər aşağıda,
 Su qurşaqda,

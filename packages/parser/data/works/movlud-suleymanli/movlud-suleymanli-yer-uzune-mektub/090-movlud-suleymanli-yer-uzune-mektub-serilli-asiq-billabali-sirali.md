@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Billabalı aşıq Şiralı haqqında yazmadan Ilk öncə Şəril- Şərur toponimi haqqında qənaətimi deyim və bir daha qeyd edim ki, mənim bu haqda bildiklərim əsasən xalq yaradıcılığına söykənən, min illiklər boyu yaddaşlarda saxlanılan, müəyyən bağlarla elmi anlayışlara gəlib çıxan fikirlərimdir; düşünürəm ki, “yanlışı olsa da yalanı olmaz”. El arasında deyərlər: “ Yazıda Şərurdu, dildə Şəril... Bütün bunları yüz ölçüb bir biçəndən sonra seçib araya gətirirəm, bu halda mənə yox, deyə bilərlər, amma çox istərdim ki, “yox”, deyənlər də yüz ölçüb bir biçsinlər, yalnız bu zaman biz çox yayğın, çox zəif işlənmiş toponomiya, etnoqrafiya elmimizə xeyirlər vermiş olarıq. Ona görə də xalq ifadəsiylə deyim: yanlış da bir naxışdır...
+Billabalı aşıq Şiralı haqqında yazmadan Ilk öncə Şəril-Şərur toponimi haqqında qənaətimi deyim və bir daha qeyd edim ki, mənim bu haqda bildiklərim əsasən xalq yaradıcılığına söykənən, min illiklər boyu yaddaşlarda saxlanılan, müəyyən bağlarla elmi anlayışlara gəlib çıxan fikirlərimdir; düşünürəm ki, “yanlışı olsa da yalanı olmaz”. El arasında deyərlər: “ Yazıda Şərurdu, dildə Şəril... Bütün bunları yüz ölçüb bir biçəndən sonra seçib araya gətirirəm, bu halda mənə yox, deyə bilərlər, amma çox istərdim ki, “yox”, deyənlər də yüz ölçüb bir biçsinlər, yalnız bu zaman biz çox yayğın, çox zəif işlənmiş toponomiya, etnoqrafiya elmimizə xeyirlər vermiş olarıq. Ona görə də xalq ifadəsiylə deyim: yanlış da bir naxışdır...
 
 Orxon yazılarının Tanyıquq kitabəsində deyilir: Göytürk Xaqanlığının,- imperatorluğunun əhalisinin əsasını oğuzlarla yanaşı Sir xalqı təşkil edirdi... Sir xalqı altı tayfa birliyindən ibarət idi. Uyğur, tunra, ediz, boku, bayırku, si. Bu altı qohum tayfanın hamısı bir yerdə Sir xalqı adlanırdı. (pof. Dr. Tələt Tekin. “Orhon yazıtları” səh.101. Ankara 1988. ) Mənə belə gəlir ki Şirvan bölgəsi Süleymanlı
 
@@ -24,7 +24,7 @@ Səbayıl dediyimiz yer adı da onun kimi. Bu toponim Sir xalqının bir-birinə
 
 Türk tarixçisi Tələt Təkin bəy əfəndi adını artıq qeyd etdiyimiz “Orhon yazıtları” əsərində yazır ki, ... “eki ediz kəlməsini Tomsen iki edizker şəklində oxumuş və bunu” cesurlar və soylular” deyə tərcümə etmişdir”.(yenə orada)
 
-Mənə elə gəlir ki, Eldəgiz, -Eldəgəz –Eldəniz kimi işlətdiyimiz X-X1 əsrdə mövcud olmuş Eldəgizlər dövlətinin adını da Sir xalqının ediz- edizker deyilən tayva birliyinin adında aramaq doğru olardı...Beləliklə. mənə elə gəlir, Şərur-Şəril yer adını da minillik tariximizdən keçən Sir yer adyla bir kökdən hesab etmək mümkündür...
+Mənə elə gəlir ki, Eldəgiz, -Eldəgəz –Eldəniz kimi işlətdiyimiz X-X1 əsrdə mövcud olmuş Eldəgizlər dövlətinin adını da Sir xalqının ediz-edizker deyilən tayva birliyinin adında aramaq doğru olardı...Beləliklə. mənə elə gəlir, Şərur-Şəril yer adını da minillik tariximizdən keçən Sir yer adyla bir kökdən hesab etmək mümkündür...
 
 ***
 

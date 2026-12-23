@@ -57,7 +57,7 @@ Yaşlıların, qocaların qoruduğu kəndin görünən tərəfində qarın rəng
 
 – Bilirsiz, baxanda rusun bir az gözü-könlü toxdu, arağını ver, nə deyirsən eləsin... Ayvaz, Vasil yadınızda yoxdu?..
 
-Kəndin içindən indicə gəlmiş kişi gələn kimi də sözün nədən getdiyini anladı, əlini ayazlı havada qara yol kimi burula- burula qalxan tüstüyə uzadıb:
+Kəndin içindən indicə gəlmiş kişi gələn kimi də sözün nədən getdiyini anladı, əlini ayazlı havada qara yol kimi burula-burula qalxan tüstüyə uzadıb:
 
 -Bütün işləri korlayan rusdu da elə, - dedi. -Erməni kimdi ki, russuz nəsə eləsin?!
 
@@ -103,7 +103,7 @@ Baş-başa vermişdilər.
 
 -Dəmir kişi, sənin gözün itidi, gör, gələn yoxdu ki...
 
-Dəmir kişi əl ağacını ocağa tutub o yan- bu yanına çevirə- çevirə qurudurdu, dikəlib yola baxdı, təzədən oturdu:
+Dəmir kişi əl ağacını ocağa tutub o yan-bu yanına çevirə-çevirə qurudurdu, dikəlib yola baxdı, təzədən oturdu:
 
 -Yoxdu heç nə.
 
@@ -251,7 +251,7 @@ Uşaq tüfəngin qundağını yerə qoymuşdu, bir boydaydılar, başını qald�
 
 -Həə, səs elə... - Evin tinindən beş-altı uşaq çıxıb sarışını araya almışdılar, Qarakəlləoğlu onları görüb yapıncısını çiyninə atdı. - Qorxmayın, - dedi, - yapıncıdan güllə keçmir, özüm düz üstlərinə gedəcəm!... -Bir-iki addım yola sarı getdi.
 
-Oğul-uşaq Qarakəlləoğlunun sözündən ruhlanmışdı, çığırışa- çığırışa kəndin görünən üzüylə ora-bura qaçırdılar...
+Oğul-uşaq Qarakəlləoğlunun sözündən ruhlanmışdı, çığırışa-çığırışa kəndin görünən üzüylə ora-bura qaçırdılar...
 
 Erməni maşınları yaxınlaşmaqdaydı...
 
@@ -315,7 +315,7 @@ Partkom camaatın arasından ermənilərə tərəf getdi:
 
 -Nə var burda, itimizmi yoxdu, gətirin boğuşdurun...-Dönüb əlini qaldırdı, - Xoş gəlmisiz, siz də xoş gəlmisiz, yoldaş Ulubabyan.
 
-Ulubabyan elə maşının içindən şlyapasını qaldırıb başına qoydu...Bu onun salam almağıydı. Özünü düzəldib maşından düşdü, elə bil yerə xalça döşəmişdilər, dayanıb sağına-soluna baxdı, kənd gördüyü kənd deyildi, uçub dağılmışa oxşadı, ürəyində, - həə,- dedi, - bax, bu yaxşıdı, damarı düşdü kəndin...İçi sevinmişdi, birdən- birə canlanıb gülümsəməyi də ona görəydi, amma kənd camaatı onun gülümsəməyinə aldandı yenə, uşaqdan-böyüyə hamı bir- iki addım ona tərəf gəldi.
+Ulubabyan elə maşının içindən şlyapasını qaldırıb başına qoydu...Bu onun salam almağıydı. Özünü düzəldib maşından düşdü, elə bil yerə xalça döşəmişdilər, dayanıb sağına-soluna baxdı, kənd gördüyü kənd deyildi, uçub dağılmışa oxşadı, ürəyində, - həə,- dedi, - bax, bu yaxşıdı, damarı düşdü kəndin...İçi sevinmişdi, birdən-birə canlanıb gülümsəməyi də ona görəydi, amma kənd camaatı onun gülümsəməyinə aldandı yenə, uşaqdan-böyüyə hamı bir- iki addım ona tərəf gəldi.
 
 Hava da isinmişdi, şaxta sınmışdı elə bil.
 
@@ -347,7 +347,7 @@ Sumikyan Şaliko Uğurluyla camaatdan xeyli aralıdaydılar, deyişə-deyişə u
 
 -Mən erməni xalqı üçün yaşayıram. Bilirsən ki, “Qrunk” erməni təşkilatının üzvüyəm, öldür deyər, öldürərəm, öl deyər, ölərəm...Başa düş, indi gəlmişəm deyəm ki, erməni yaraqlıları üstünüzə gələcək, qırılmamış çıxın kənddən...
 
-...İtlərin səsi birdən- birə kəndi başına götürdü, sarışın uşağın tüfəngi hasara söykənikliydi, ermənilər tərəfdən baxanda lüləsi görünürdü. Sarışın uşaq çal-çaxal bir itin yedəyindən tutub gözləyirdi. Arıq adam atın belindən əl elədi...Sarışın yşaq işarəni görüb həyət qapısını araladı. İt hara getdiyini bayaqdan bildiyindən, saxlamaq mümkün olmadı, sarışın uşağı qarın içiylə sürüyə-sürüyə yaxınlaşdı...
+...İtlərin səsi birdən-birə kəndi başına götürdü, sarışın uşağın tüfəngi hasara söykənikliydi, ermənilər tərəfdən baxanda lüləsi görünürdü. Sarışın uşaq çal-çaxal bir itin yedəyindən tutub gözləyirdi. Arıq adam atın belindən əl elədi...Sarışın yşaq işarəni görüb həyət qapısını araladı. İt hara getdiyini bayaqdan bildiyindən, saxlamaq mümkün olmadı, sarışın uşağı qarın içiylə sürüyə-sürüyə yaxınlaşdı...
 
 Artıq heç nə kəndin canına-qanına hopmuş qorxunu dağıda bilmir...
 
@@ -357,11 +357,11 @@ Artıq heç nə kəndin canına-qanına hopmuş qorxunu dağıda bilmir...
 
 -Gedin, onu içəri salın, yazıqdı... - Qarakəlləoğlunun səsiydi.
 
-...Nə el qalıb, nə oba, nə iç var, nə çöl, heç nə yoxmuş, heç nə bunların deyilmiş...odu, kəndin görünməz üzündəki min- min ilin qəbiristanlığı da öz ölüsüylə təzədən ölməlidi, erməni olan bizim qəbiristanlığı diri saxlayarmı ki, türkü xatırlatsın...Bir az o tərəfdə də bir qəbiristalıq var, onu da özümüz öldürmüşük... Üstü at heykəlləri, qoç hekəlləri...hələ qəbrüstü dəvə heykəli də var. Heykəllərin çoxunun başı yoxdu, hamısınıöz əlimizlə özümüz qırdıq, çöllərə düşüb qızıl axtaranda...
+...Nə el qalıb, nə oba, nə iç var, nə çöl, heç nə yoxmuş, heç nə bunların deyilmiş...odu, kəndin görünməz üzündəki min-min ilin qəbiristanlığı da öz ölüsüylə təzədən ölməlidi, erməni olan bizim qəbiristanlığı diri saxlayarmı ki, türkü xatırlatsın...Bir az o tərəfdə də bir qəbiristalıq var, onu da özümüz öldürmüşük... Üstü at heykəlləri, qoç hekəlləri...hələ qəbrüstü dəvə heykəli də var. Heykəllərin çoxunun başı yoxdu, hamısınıöz əlimizlə özümüz qırdıq, çöllərə düşüb qızıl axtaranda...
 
 “...Öz gözümlə gördüm, bir at heykəlinnən bir kilo qızıl çıxdı...” dəri yığan Aped kənd-kənd düşüb danışırdı...
 
-“...Biz də, əlimizdə külüng, daraşıb bütün Qafqaz boyu heykəl başımızı sındırırdıq ki, içindən qızıl çıxacaq...biz bununla tariximizi yeyirdik, eşidirsiz? Tarixsə həzm olunmur...Ona görə də indi tarixdən ögüyə- ögüyə, qusa-qusa danışırıq. Həmişə də belə olacaq, çünki, öz tariximizi özümüzə yedirdiblər...” Bu da İmirxanlının çıxışındandı, təxminən on il bunan qabaq kənd adamlarını başına yığmışdı, düzdü, elə o vaxt da heç kəs heç nə anlamadı, amma çox şey yadda qaldı.
+“...Biz də, əlimizdə külüng, daraşıb bütün Qafqaz boyu heykəl başımızı sındırırdıq ki, içindən qızıl çıxacaq...biz bununla tariximizi yeyirdik, eşidirsiz? Tarixsə həzm olunmur...Ona görə də indi tarixdən ögüyə-ögüyə, qusa-qusa danışırıq. Həmişə də belə olacaq, çünki, öz tariximizi özümüzə yedirdiblər...” Bu da İmirxanlının çıxışındandı, təxminən on il bunan qabaq kənd adamlarını başına yığmışdı, düzdü, elə o vaxt da heç kəs heç nə anlamadı, amma çox şey yadda qaldı.
 
 -Ağzına gələni danışır, - dedi Partkom yanındakılara.- Kəndə çaxnaşma salmaqdı fikri. Ya da öyrədib göndəriblər...
 
@@ -401,7 +401,7 @@ Ermənilərin gətirdiyi it özlərinə hürür, bilmirlər maşına necə apars
 
 -...Çi qarelya,³ - uzun arıq barmağını gənc ermənilərə sarı silkələyirdi, - Him hınaravor çe...!⁴
 
-Kənd onsuz da neçə gündü ayaq üstədi, avtomat silahları görüb dalğalandı, sarışın oğlanın tüfəngi hasara söykənmişdi, kimsə toxundu, qundağı yerə dəyən kimi açıldı...Bir anlığa bilmədilər səs hardan gəldi, yerdəki ermənilər səmt tapa bilmədikləri üçün kəndin adamlarına qarışdılar, maşının üstəkilər bağıra-bağıra avtomat silahla camaatın başı üstündən səs gələn trəfi atəşə tutdu, bir anın içində kəndin görünən üzündəki evlərin kirəmidləri, pəncərələri çilik- çilik oldu...
+Kənd onsuz da neçə gündü ayaq üstədi, avtomat silahları görüb dalğalandı, sarışın oğlanın tüfəngi hasara söykənmişdi, kimsə toxundu, qundağı yerə dəyən kimi açıldı...Bir anlığa bilmədilər səs hardan gəldi, yerdəki ermənilər səmt tapa bilmədikləri üçün kəndin adamlarına qarışdılar, maşının üstəkilər bağıra-bağıra avtomat silahla camaatın başı üstündən səs gələn trəfi atəşə tutdu, bir anın içində kəndin görünən üzündəki evlərin kirəmidləri, pəncərələri çilik-çilik oldu...
 
 ## Qeydlər
 

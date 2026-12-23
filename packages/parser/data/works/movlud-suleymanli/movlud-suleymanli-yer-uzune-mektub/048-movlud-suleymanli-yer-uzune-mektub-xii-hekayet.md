@@ -26,7 +26,7 @@ Axşam düşmüşdü. Sürülər arxaca axışır, çoban itlərinin dözüm da�
 
 Kökələr yağlanmaqda, karvanlar saxlanmaqdaydı; var-dövləti daşan, cibləri şişən vardı, halallar aldan keçirdi, haramlar əldən. Halalın gözündən, doğrunun üzündən uzaq, nə gedirdi bağdan gedirdi...
 
-Nə isə, bizim nağılımız Yalquzaqdandı...Görək bu getha- getdə ruzusunu, qismətini gözləyən Yalquzaq neynədi?
+Nə isə, bizim nağılımız Yalquzaqdandı...Görək bu getha-getdə ruzusunu, qismətini gözləyən Yalquzaq neynədi?
 
 Qorqud Dədə demiş, qaranqu düşmüş, qurdun bəxti oyanmışdı...
 

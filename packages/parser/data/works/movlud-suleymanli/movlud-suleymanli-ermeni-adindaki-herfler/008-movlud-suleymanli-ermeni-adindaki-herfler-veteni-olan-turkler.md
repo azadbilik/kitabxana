@@ -100,7 +100,7 @@ Bir azdan Ayvaz sazını çalacaq, Vasil quruddan dişləyib araqdan içəcək, 
 Ne uyezjay, qolubçik moy,
 Ne pokiday zemlyu radnuyu,
 Tam vstretyat tebya lyudi zlıye,
-İ skajut tı dlya nas çujoy, Ne uyezjay, qolubçik moy...- bayaq söyə-söyə güldürdüyü arvadları da oxuyub- oxuyub ağladacaq.
+İ skajut tı dlya nas çujoy, Ne uyezjay, qolubçik moy...- bayaq söyə-söyə güldürdüyü arvadları da oxuyub-oxuyub ağladacaq.
 
 Nə isə, bir neçə il qabaq dedilər, Vasil də getdi... Hə, baxıram, doğrudan da, yolun qırağı boyu bir rus qalmayıb, ermənilər dolub yaşayır. Azərbaycanlı, daha doğrusu, türk ev almır, almaz da. Evi tikdirər, necə ki, tikdiriblər... Quyuya su tökməklə dolmaz. Erməni ordan-burdan axıb gəlsə də, haranınsa hesabına artıb çoxalsa da, bütün yer-yurd boşluqları heç kəsin xəbəri olmadan azərbaycanlılarla tutulurdu, çünki onlar heç yandan gəlmirdi, öz evində çox idi, öz evindən çıxırdılar... Təxminən üç yüz il qabaq malağan rusları gələndə də burdaydılar, ona görə də ruslar yerli camaatın dilini bildilər, erməni dilini yox. Ermənilər də bir gün yığışıb Ayvaz Vasili saldılar təpiyin altına ki, bizim dili niyə bilmirsən, türkcə danışırsan:
 

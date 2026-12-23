@@ -66,7 +66,7 @@ Toyuq gözlərini o yandan belə dolandırıb yenə süzdürdü, bir anlığa bo
 
 Arvad elə bil toyuğu indi gördü, toyuq burcuda-burcuda özünə yer eşirdi.
 
--Bu yoluq bostanı eşəcək, -dedi, arvad, toyuğu ərinə göstərdi. -Sən atları yəhərlə mən bunun ayağının patavasını- papucunu geyindirim.
+-Bu yoluq bostanı eşəcək, -dedi, arvad, toyuğu ərinə göstərdi. -Sən atları yəhərlə mən bunun ayağının patavasını-papucunu geyindirim.
 
 Toyuq qorxusunda az qaldı uçub getsin, özünü orabura vurdu. Arvad qayım parçadan tikdiyi şapşapları gətirib bərkdən:
 

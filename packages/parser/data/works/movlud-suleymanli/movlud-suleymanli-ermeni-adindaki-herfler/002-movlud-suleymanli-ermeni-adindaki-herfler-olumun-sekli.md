@@ -15,7 +15,7 @@ status: DRAFT
 ---
 ...Bazarı qarış-qarış gəzib bir çanta toxum almışdı, çantada hər nə desən vardı, günəbaxan tumuna qədər...Bəlkə də yazağzı olduğundandı, toxumu bütün ruhuyla özü də hiss eləyirdi; qardaşı yanında olsaydı, deyərdi, torpağın kimi sən də cücərəcəksən...belə düşüncələr içində gəlib dayanacağa çatdı. Avtobusda adam çox idi, heç kəsə fikir vermədən qalxıb arada dayandı, çantasını da qoydu ayaqlarının arasına. Gözucu boylandı, hamısı ermənidi...içini otluq kimi ayaqladılar elə bil.
 
-“Qaraca müəllim düz deyirmiş, bizim bazara gedənnərimiz avtobusla getmirlər ki, atla gedib atla da gəlirlər...hələlik ona görə salamatlıqdı. Mən də gərək atla gələydim,”- fikirləşdi. Bizimkilərdən yalnız iki nəfərdi, kəndçiləri Arıqla arvadı qabaq sırada bir cüt dovşan kimi bir-birinə sığınıb döyükə- döyükə oturublar, gözləri böyüyüb nə boyda olub, heç bilmirlər hara baxırlar, ağzıbağlı bir dolu kisəni də aralarına alıb əllərini də üstünə qoyublar. Üz-gözlərini qırışdırıb, bürüşüb, sıxılıb elə oturublar ki, elə bil indicə harasa hoppanacaqlar. Hamısı narahatçılıqdan, qorxudandı. Yan-yörədəkilərin çoxu saqqallı gənc ermənilərdi, arada ayaqüstə dayanıblar...hamısı qurdalanır, dingildəyir, elə bil ayaqlarının altında nəsə var, əzirlər elə bil. “Siranuşun şagirdləri...”
+“Qaraca müəllim düz deyirmiş, bizim bazara gedənnərimiz avtobusla getmirlər ki, atla gedib atla da gəlirlər...hələlik ona görə salamatlıqdı. Mən də gərək atla gələydim,”- fikirləşdi. Bizimkilərdən yalnız iki nəfərdi, kəndçiləri Arıqla arvadı qabaq sırada bir cüt dovşan kimi bir-birinə sığınıb döyükə-döyükə oturublar, gözləri böyüyüb nə boyda olub, heç bilmirlər hara baxırlar, ağzıbağlı bir dolu kisəni də aralarına alıb əllərini də üstünə qoyublar. Üz-gözlərini qırışdırıb, bürüşüb, sıxılıb elə oturublar ki, elə bil indicə harasa hoppanacaqlar. Hamısı narahatçılıqdan, qorxudandı. Yan-yörədəkilərin çoxu saqqallı gənc ermənilərdi, arada ayaqüstə dayanıblar...hamısı qurdalanır, dingildəyir, elə bil ayaqlarının altında nəsə var, əzirlər elə bil. “Siranuşun şagirdləri...”
 
 Uğurlunun canından üşütmə keçdi, niyəsə düz göbəyinin üstündən sancı qalxdı, əlini ağrının üstə qoyub boylandı...
 
@@ -35,7 +35,7 @@ Aralığı tutmuşdular, yaxınlaşdılar, sıxlaşdılar, Uğurlu arada qalıb 
 
 Dinmədi, bir anın içində canını sızıltı bürüdü...bayaqkı sancı indi başında vururdu.
 
--Hə, - dedi, yenə ermənicəyə keçdi, bəlkə ermənicə bildiyinə görə bağışlayalar...-İnçe badahel?⁴ – səsi xırıltıyla doldu, elə bildi ağzı qandı, səsinin birdən- birə bu hala düşməyinə özü də məətəl qaldı.
+-Hə, - dedi, yenə ermənicəyə keçdi, bəlkə ermənicə bildiyinə görə bağışlayalar...-İnçe badahel?⁴ – səsi xırıltıyla doldu, elə bildi ağzı qandı, səsinin birdən-birə bu hala düşməyinə özü də məətəl qaldı.
 
 Balacaboy erməni aradan keçib üz- üzə durdu, Uğurlu onu indi görürdü, hardan çıxdığını bilmədi. Hamısı bayaqdan gülümsəyirdi, balaca boylu erməni də gülə-gülə şəkili aşağıdan yuxarı ona uzatdı:
 
@@ -63,7 +63,7 @@ Balaca boylu erməni yenə aralarında dayandı, bıçaq əlindəydi, tiyəsi ye
 
 Uğurlu ağlamaq istəyirdi, ağlayıb ağlayıb deyəcəydi bəlkə də, amma balacaboy erməni tələsdi, bayaqdan özünə yer tapmayan, tiyəsi göz gətirmiş bıçağı elə gözlənilmədən vurdu ki, Uğurlu elə bildi avtobus qarışıq suya girdilər, çünki, hər yan birdən-birə buza dönmüşdü...Əlini qarnının üstə qoyub sıxdı, yanındakı sırada oturmuş saqqallı da elə bunu gözləyirdi, qalxıb yerini ona verdi...
 
-Bir küncdə üzü pəncərəyə oturmuşdu, gülümsəyirdi, səs- səmir yoxdu, artıq. Erməni kəndində hamı tökülüb gedib, qabaq sıraların birində Arıqla arvadı qalıb, hələ də tərpənmirlər...Bayaq da avtobusdakı qorxunu adamdan çox heyvan kimi duyduqlarından heç nə fikirləşmirdilər. Arvad istədi dönüb baxsın, kişi öləzimiş səsiylə:
+Bir küncdə üzü pəncərəyə oturmuşdu, gülümsəyirdi, səs-səmir yoxdu, artıq. Erməni kəndində hamı tökülüb gedib, qabaq sıraların birində Arıqla arvadı qalıb, hələ də tərpənmirlər...Bayaq da avtobusdakı qorxunu adamdan çox heyvan kimi duyduqlarından heç nə fikirləşmirdilər. Arvad istədi dönüb baxsın, kişi öləzimiş səsiylə:
 
 -Baxma, - dedi.
 
@@ -79,7 +79,7 @@ Kənd arvadın səsinə axıb gəlməkdəydi. Qaranlıq enirdi artıq...Arıq av
 
 -Gəlin, ay camaat, - deyirdi, - gəlin, öldürdülər!
 
-Kişinin səsini heç kim tanımırdı, ayrı adam səsiydi, öskürə- öskürə qışqırırdı:
+Kişinin səsini heç kim tanımırdı, ayrı adam səsiydi, öskürə-öskürə qışqırırdı:
 
 -Heç nə bilməmişəm, yanımdaca öldürüblər! Aya, məni də siz öldürün.... – dediyi doğruydu, xəcalətindən ölmək istəyirdi, avtobusda donubmuş, donu indi açılırdı, bir-iki kərə özünü ora-bura vurdu, başını-gözünü yaraladı...
 

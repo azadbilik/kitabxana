@@ -19,7 +19,7 @@ status: DRAFT
 
 Dörd tərəf silsilə dağlardı, dağlardan o yana heç nə görünmür, görünən üzü Şirak ovalığıdı. İmirxanlının yozumuyla Şirak, çıraksirak Göytürk tayfalarının adıyla bağlıdı... Şöröy, Şoray, Saray, Şərur da deyilib, indi də deyilir.
 
-Dağların görünməyən üzü Ağbaba bölgəsidi, - Amasiya...Şirak- Sirak ovalığı oralara qədər uzanır. Sağa Gürcüstandı, axskasak türklərinin boş qalmış yurdlarıdı, indi ermənilər yaşayır, Axalkələkə qədər... Solda, dağların görünən üzü Çubuqlu yaylasıdı, o üzü Dərələyəzdi, islama qədərki daha doğrusu, bizim eradan əvvəlki yüz illiklərin tarixi abidələriylə dolu olan Dərələyəz...baxırsan, abidələrin çoxu ot gətirib, təpələrdən seçilmir, yam-yaşıldı, göyərib yerə-yurda qarışıb. Bəzilərinin də üstünü- başını ermənilər dəyişib özünə oxşadıb... Dərələyəzdən sola Vedibasarla birləşir; şidli-hun tayfalarının yurdlarıdı, gedir Naxçıvana çatır...İmirxanlı deyir, burda “basalaq- basarat” ərazi mənasındadı...
+Dağların görünməyən üzü Ağbaba bölgəsidi, - Amasiya...Şirak- Sirak ovalığı oralara qədər uzanır. Sağa Gürcüstandı, axskasak türklərinin boş qalmış yurdlarıdı, indi ermənilər yaşayır, Axalkələkə qədər... Solda, dağların görünən üzü Çubuqlu yaylasıdı, o üzü Dərələyəzdi, islama qədərki daha doğrusu, bizim eradan əvvəlki yüz illiklərin tarixi abidələriylə dolu olan Dərələyəz...baxırsan, abidələrin çoxu ot gətirib, təpələrdən seçilmir, yam-yaşıldı, göyərib yerə-yurda qarışıb. Bəzilərinin də üstünü- başını ermənilər dəyişib özünə oxşadıb... Dərələyəzdən sola Vedibasarla birləşir; şidli-hun tayfalarının yurdlarıdı, gedir Naxçıvana çatır...İmirxanlı deyir, burda “basalaq-basarat” ərazi mənasındadı...
 
 Arada Mığırlı-Muğ-Muğan, Maq - Maday elləri...O yan Anadolu torpaqlarıdı, el arasında “... o üz” deyilir; o üz... İçərilərdə Göyçədi, İravan xanlığıdı, yəni, Uluxanlı. Zəngəzurdu, Qaraqoyunlu, Qaramanlı, Candar ellərinin yurdlarıdı. Dağ Borçalıdı – Qaraxaç - Qarakas yaylaları. Qaraxaçın əslində Qarakas olduğu da İmirxanlının fikridi... Yəqin ki, indən belə də çox fikirlər olacaq, çoxları çox şey deyəcək, amma yaddaşlara vurulmuş damğa, yəni fakt odu ki, iyirminci əsrin iyirminci illərindən sonra bütün bu yurd yerlərinə Ermənistan adı verildi...
 
@@ -57,7 +57,7 @@ Bu, gənc İmirxanlını daha da coşdururdu:
 
 Kənd məətəl qalmışdı: “-nə deyir, əə, Sayanın yiyəsiz oğlu?!”
 
-Anası nə qədər dedi, a yetim, niyə qoymursan harda ölürəm- ölüm...camaatı başına yığıb nədi dediyin?
+Anası nə qədər dedi, a yetim, niyə qoymursan harda ölürəm-ölüm...camaatı başına yığıb nədi dediyin?
 
 Amma Partkomun sözü olmasın, mən də elə bil kəndə bunnan ötrü gəlirdim, elə bil hazırlayıb göndərirdilər... “Şpiyon”
 
@@ -85,11 +85,11 @@ Anası da, yıxıla-qalxa, qapı-qapı düşüb oğlunun məktubunu axtarırdı,
 
 -Bu məktub döyül, məni allatmayın, belə məktub olmaz, bu, əsgərlik kağızıdı...Booy, Allah mənə ölüm ver, uşağı davaya aparıblar, ay Partkom, ay camaat, ay el, sizə qurban olum, dava harda gedir? Haradı ora? Başınıza dönüm, görün neynirsiz!
 
-Xeyli vaxtdı beləcə, kəndin diliylə desək, sayıqlaya- sayıqlaya yaşayırdı. Sonra yatağa düşdü, “... oğlunun kürlüyünü eləyir ”, dedilər, yığışıb oğluna teleqram vurdular: “...sroçno priyezjay, mat tyajelo bolna...¹ ”
+Xeyli vaxtdı beləcə, kəndin diliylə desək, sayıqlaya-sayıqlaya yaşayırdı. Sonra yatağa düşdü, “... oğlunun kürlüyünü eləyir ”, dedilər, yığışıb oğluna teleqram vurdular: “...sroçno priyezjay, mat tyajelo bolna...¹ ”
 
 Gürcüstandan yola saldılar ki, ermənilərin əlinə keçməsin... Belə də oldu, unutmayaq, İmirxanlı teleqramı alan kimi, yəni min doqquz yüz yetmişinci illərin axırında Yerevana, ordan da Gürcüstan yoluyla kəndə gedəcək... o maraqlı səfərin şahidi olacağıq, yadımızda saxlayaq...
 
-İndisə min doqquz yüz səksən səkkizinci ilin yaz aylarındayıq... Narahatçılıq elə kəndə girməmişdən bilinir, səs- səmir yoxdu, İmirxanlının dediyi olmasın, öz evində də bağıra- bağıra danışan kənd adamlarının səsi eşidilmir... hamı başıaşağı harasa gedir, amma heç kim bilmir, hara gedir; qapı heyvanları da həmişəki kimi deyillər, bunun fərqinə varan olmasa da, it səsi gəlmir kənddən, nələr olacağını bəlkə də yiyələrindən yaxşı bilən qapı itləri içindən- içindən ulaşırlar. Kəndə gələn yollar düşüncələrdə məftil kimi dartınıb səs eləyir...
+İndisə min doqquz yüz səksən səkkizinci ilin yaz aylarındayıq... Narahatçılıq elə kəndə girməmişdən bilinir, səs-səmir yoxdu, İmirxanlının dediyi olmasın, öz evində də bağıra-bağıra danışan kənd adamlarının səsi eşidilmir... hamı başıaşağı harasa gedir, amma heç kim bilmir, hara gedir; qapı heyvanları da həmişəki kimi deyillər, bunun fərqinə varan olmasa da, it səsi gəlmir kənddən, nələr olacağını bəlkə də yiyələrindən yaxşı bilən qapı itləri içindən-içindən ulaşırlar. Kəndə gələn yollar düşüncələrdə məftil kimi dartınıb səs eləyir...
 
 Əli- ayağı tutan yığışıb gedib. Bu günlərdə sədr də getdi, ferma müdiri də, bir yerdə yığışdılar...Sədrin yerinə də elə ferma müdiri danışdı, idarənin eyvanına çıxıb əlini uzaqdan-uzağa kəndin üstündə gəzdirib dedi:
 
@@ -97,7 +97,7 @@ Gürcüstandan yola saldılar ki, ermənilərin əlinə keçməsin... Belə də 
 
 Hələlik salamatlıqdı, kənd elliklə işığı sönmüş kimi olsa da yerindədi, çoxunun ağlı kəsmir, inanmırlar ki, evi- eşiyi atıb çıxıb gedələr.
 
-Uğurlunun özü təzə evinə yenicə köçüb, öldürsələr də evdən çıxan deyil, camaat bilir bunu, iki mərtəbəli evdi, dişi-dırnağıyla, axır ki tikdi, qurtardı. Qardaşı İmirxanlı bu neçə ildə bir qəpik də göndərmədi, amma Uğurlu hamıya deyirdi ki, onun puluyla tikmişəm...Qaraca müəllim o gün evə baxıb- baxıb: “...-Sən də vaxt tapdın ev tikdirməyə...” dedi. Bunu bir neçə ay qabaq qarda boranda bir yığın erməniylə it boğuşdurmaq adına kəndə gəlmiş Şaliko Sumikyan da dedi, xeyli güldü, “...sən evi erməniyə tikirsən, ay kirvə, özüvə yox...” belə dedi, hələ yanaşı dayanıb Uğurluyla şəkil də çəkdirdi.
+Uğurlunun özü təzə evinə yenicə köçüb, öldürsələr də evdən çıxan deyil, camaat bilir bunu, iki mərtəbəli evdi, dişi-dırnağıyla, axır ki tikdi, qurtardı. Qardaşı İmirxanlı bu neçə ildə bir qəpik də göndərmədi, amma Uğurlu hamıya deyirdi ki, onun puluyla tikmişəm...Qaraca müəllim o gün evə baxıb-baxıb: “...-Sən də vaxt tapdın ev tikdirməyə...” dedi. Bunu bir neçə ay qabaq qarda boranda bir yığın erməniylə it boğuşdurmaq adına kəndə gəlmiş Şaliko Sumikyan da dedi, xeyli güldü, “...sən evi erməniyə tikirsən, ay kirvə, özüvə yox...” belə dedi, hələ yanaşı dayanıb Uğurluyla şəkil də çəkdirdi.
 
 -Şükür sənə, ay Allah...!
 

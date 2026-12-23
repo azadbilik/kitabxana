@@ -30,9 +30,7 @@ Yaylaq həyatında belə hadisələr çox olub. Bu cür dönük, satılmış itl
 
 70-ci illərin əvvəllərində yazdığım “Qaraca kişinin yaylaqları” hekayəsini bu mövzuya həsr etmişəm...
 
-Nə qədər yırtıcı olsa da eldə-obada qurda hörmət, sayqı azalmır. Ona görə ki, qurdun elədikləri açıq-
-
-açığınadı, mərdanədi. El-oba deyimindən də bilinir: “Qurd üzü mübarəkdi”, “Qurdla qiyamətə qaldı”, “Qurd anıldığı yerə gələr”, “Qurd əniyindən it olmaz, yenə qurdoğlu qurd olu...”, “Qurd kimi ağız-ağıza yatırlar...”
+Nə qədər yırtıcı olsa da eldə-obada qurda hörmət, sayqı azalmır. Ona görə ki, qurdun elədikləri açıq-açığınadı, mərdanədi. El-oba deyimindən də bilinir: “Qurd üzü mübarəkdi”, “Qurdla qiyamətə qaldı”, “Qurd anıldığı yerə gələr”, “Qurd əniyindən it olmaz, yenə qurdoğlu qurd olu...”, “Qurd kimi ağız-ağıza yatırlar...”
 
 Deyilənlərə görə bir ağ canavar Oğuz xana döyüş yolunu göstərərmiş, həmişə də qələbələrə apararmış...Əmir Teymur döyüşlərdə “qurd fəndi” işlədərmiş...Qurdun adını çəkməzlər, “ağzıyanmış” deyərlər...
 
@@ -50,7 +48,7 @@ deyiblər. Qorxuya çatır, Qorxulu qaraltı da özü bilə-bilə yıxılır, k�
 
 ***
 
-Yaylaq yerində alaçıqların çox zaman qapısı bacası açıq olur, ya da heç qapısı olmur. İt qaba- qaşığa baş vumasın deyə küçük vaxtından ağzını yandırırlar...
+Yaylaq yerində alaçıqların çox zaman qapısı bacası açıq olur, ya da heç qapısı olmur. İt qaba-qaşığa baş vumasın deyə küçük vaxtından ağzını yandırırlar...
 
 “Hələ ağzı yanmayıb” deyimi də təsadüfi yaranmayıb. Dediyim kimi, birinci dərs ayağındakı mahmıza baxıb küçüyü seçməkdi, ikinci dərs qazma həyatıdı, üçüncü qorxu dərsini qorxusunu keçirtmək... Sonra ağzını yandırmaq gəlir. Mis qabı odda qızdırıb, içinə yemək töküb alaçığın qapısı ağzına qoyurlar. Küçük özünü salıb yeməyi yeyəndə ağzını yandırır, zigildəyə-zingildəyə uzaqlaşır.
 

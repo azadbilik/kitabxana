@@ -31,7 +31,7 @@ Teymursa bircə kəlmə:
 
 Lap özümdən çıxdım:
 
--Sən buna elə belə baxırsan? Nolsun Türkiyədən gəlib, belə çıxır ki, əxlaqsızlığa gəlib Türkiyədən gələn? Bəyəm, Türkiyədən gələnin hamısı türkdü-üü? Sərhədlər də ona görə açılıb, həə? Harda görməmiş var, gəlsin Azərbaycana, düşsün arvad-uşağın dalınca. Lap olsun, əsil türk! Sən bilirsən ki, o əsil türk evlidi, Türkiyədə arvadı var, uşağı var, bunu bilə-bilə yanına salıb kənddə- kəsəkdə elçilik eləyirsən.
+-Sən buna elə belə baxırsan? Nolsun Türkiyədən gəlib, belə çıxır ki, əxlaqsızlığa gəlib Türkiyədən gələn? Bəyəm, Türkiyədən gələnin hamısı türkdü-üü? Sərhədlər də ona görə açılıb, həə? Harda görməmiş var, gəlsin Azərbaycana, düşsün arvad-uşağın dalınca. Lap olsun, əsil türk! Sən bilirsən ki, o əsil türk evlidi, Türkiyədə arvadı var, uşağı var, bunu bilə-bilə yanına salıb kənddə-kəsəkdə elçilik eləyirsən.
 
 Teymur üzülə-üzülə:
 
@@ -205,7 +205,7 @@ Arvadımı xatırladım, sonbeşiyə boylu olanda o da elə beləydi, innab ağa
 
 axşamacan otaqların arasında ayaqlarını haragəldi
 atır, qarnı böyüyəndən sonra üz-gözündən yığışdıra
-bilmədiyi təbəssüm, evin içində deyinə- deyinə
+bilmədiyi təbəssüm, evin içində deyinə-deyinə
 hərlənirdi. “Öz-özünə nə deyirdi görəsən?” Daha
 
 doğrusu, düşünürdüm ki, qarnındakını qoyub başqa nə haqda düşünmək olar...? Bir dəfə yanımdan keçəndə qulağımı ağzına sarı tutdum ki, görüm nə deyir. Heç nə demədi, sakitcə başımnan yapışıb qarnına sarı
@@ -406,13 +406,13 @@ Kəndin böyüyü-kiçiyi qorxusundan əvvəl bilmədi hara girsin, evdən çıx
 Teymurun səsi güclüydü, heç nə deməsə də
 anlaşılandı, içi doludu, daha çox deyilməmiş,
 
-işlənməmiş səslərlə dolu; yəni, bu səsin içində özünə gəlmək vardı, ona görə də ağızdan çıxan kimi sümüyə işlədi, min illiklər boyu bitgi toxumu kimi arta- arta yerin qatlarına kök atan kənd qəbrstanlığı da bu
+işlənməmiş səslərlə dolu; yəni, bu səsin içində özünə gəlmək vardı, ona görə də ağızdan çıxan kimi sümüyə işlədi, min illiklər boyu bitgi toxumu kimi arta-arta yerin qatlarına kök atan kənd qəbrstanlığı da bu
 
 səsdən sonra göz qabağına gəldi, gözə dəyən nə vardısa elə bil üstünün bir qatını götürdülər... Dərdlərin üstü açıldığına görə kənd qəbrstanlığı da ağlaşmaları,
 
 yuğları, hönkürtüləriylə təzədən xatırlandı... onsuz da ölənlər yadlarındaydı, özlərini gizlənmişlərə
 
-oxşadırdılar, başlarını guya harasa soxmuşdular... Min- min illər yaşı olan qəbristanlıq kəndin birdənbirə yadına düşdü. Amma axirət dünyasının varlığına inanmış olsaq ölənlərin goru çatdayırdı...
+oxşadırdılar, başlarını guya harasa soxmuşdular... Min-min illər yaşı olan qəbristanlıq kəndin birdənbirə yadına düşdü. Amma axirət dünyasının varlığına inanmış olsaq ölənlərin goru çatdayırdı...
 
 İmirxanlıTeymurun səsi də onu dedi, elə:
 
@@ -455,8 +455,7 @@ Katibə əlini yenə qarnının üstünə qoyub:
 
 -Eh, hanı məndə o baxt... -dedi.
 
-İndi innab gör, nə boyda olub, ağacı sulaya-
-sulaya:
+İndi innab gör, nə boyda olub, ağacı sulaya-sulaya:
 
 -Doğrudan da hər şey bir-birinə bağlıdı, - deyirəm öz-özümə. -Katibə də doğa bilmədi, bu da...
 
@@ -920,9 +919,9 @@ Teymurun atası bütün bunları bilmirdi, bimədiyi üçün də o vaxtlar yol b
 
 Əslində bütün bunlar arvadına eşitdirmək üçün idi.
 
--Nolar, ata-oğul ikiniz də birləşib sataşın mənə, erməni qızı da gəlib qulluq eləyər, erməniyə oxşadar sizi, onsuz da oxşuyursuz yavaş-yavaş. -Arvadı ağlaya- ağlaya evi-eşiyi qatıb –qarışdırardı. Sonra da götürüb qardaşına, yəni mənə, zəng edərdi. -Gəl, gör neynirsən, bunlar mənim axırıma çıxacaq...
+-Nolar, ata-oğul ikiniz də birləşib sataşın mənə, erməni qızı da gəlib qulluq eləyər, erməniyə oxşadar sizi, onsuz da oxşuyursuz yavaş-yavaş. -Arvadı ağlaya-ağlaya evi-eşiyi qatıb –qarışdırardı. Sonra da götürüb qardaşına, yəni mənə, zəng edərdi. -Gəl, gör neynirsən, bunlar mənim axırıma çıxacaq...
 
-Beləcə, dindən- dinə, donnan-dona keçə-keçə gəlib bu vaxta çıxmışıq... Budu, biri də bu yandan böyüyür, bacıoğlu Teymur...
+Beləcə, dindən-dinə, donnan-dona keçə-keçə gəlib bu vaxta çıxmışıq... Budu, biri də bu yandan böyüyür, bacıoğlu Teymur...
 
 Üzdən-gözdən aydın, başa düşülən olsa da ədəbiyyat müəllimi demiş, nə məssəbə qulluq elədyi bilinmir. Bilmək olmur, xristiyandı, yoxsa müsəlman... Ona görə də istədiyimi deyə bilmirəm yanında, istəyirəm milli olsun, qışqır-bağırnan yox, ürəkdən millətini istəyən olsun... baxma, bir nəfərnən də millət güclü ola bilir... Amma bu, tərsinə, millətdən danışanda heç eşitmək istəmir. Oturub-durub fikirləşirəm ki, milləti onun gözündən kim salıb görəsən... Səbəbini yaxşı bilsəm də fikrimdən çıxmır...
 
