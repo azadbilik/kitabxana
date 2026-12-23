@@ -382,7 +382,6 @@ export const MISSING: Missing[] = [
   { name: 'Mir Fəttah Marağayi', years: 'ö. 1761', era: 'khanates', branch: 'masnavi', note: '«Riyazül-fütuh», «Saqinamə»' },
   { name: 'Zari Ərəşi', years: 'XVIII əsr', era: 'khanates', branch: 'persian' },
   { name: 'Şakir Şirvani', years: 'XVIII əsr', era: 'khanates', branch: 'poetry', note: '«Əhvali-Şirvan»' },
-  { name: 'Arif Təbrizi', years: 'ö. 1805', era: 'khanates', branch: 'poetry' },
   { name: 'Nəşə Təbrizi', years: 'ö. 1775', era: 'khanates', branch: 'poetry' },
   { name: 'Fətəli xan (Şəki xanı)', years: 'ö. 1815', era: 'khanates', branch: 'poetry', note: '«Möhnəti» təxəllüsü' },
   { name: 'Mirzə Əbdürrəhim Qarabaği', years: '1794–1858', era: 'khanates', branch: 'persian', note: '«Əlil» təxəllüsü, farsca şeir' },
