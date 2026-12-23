@@ -1,13 +1,13 @@
 ---
 title: Layihə haqqında
-description: Kitabxana.az Azərbaycan ədəbi irsinin açıq onlayn kitabxanasıdır: orijinal mətnlər, tərcümələr və müəlliflər haqqında məlumat.
+description: Kitabxana.az Azərbaycan ədəbi irsinin açıq onlayn kitabxanasıdır: əsl mətnlər, tərcümələr və müəlliflər haqqında məlumat.
 ---
-Kitabxana.az Azərbaycan ədəbi irsinin açıq onlayn kitabxanasıdır. Burada şairlərin, yazıçıların və mütəfəkkirlərin əsərlərini orijinal dildə və tərcümədə oxumaq olar.
+Kitabxana.az Azərbaycan ədəbi irsinin açıq onlayn kitabxanasıdır. Burada şairlərin, yazıçıların və mütəfəkkirlərin əsərlərini əslində və tərcümədə oxumaq olar.
 
 ## Burada nə var
 
 - **Əsərlər.** Hər şeirin və hər fəslin öz səhifəsi var. Divanı və ya poemanı əvvəldən sona ardıcıl oxumaq olar.
-- **Orijinal və tərcümə yan-yana.** Azərbaycan, fars və ərəb dillərindəki mətnlər tərcümələri ilə birlikdə.
+- **Əsl mətn və tərcümə yan-yana.** Azərbaycan, fars və ərəb dillərindəki mətnlər tərcümələri ilə birlikdə.
 - **Müəlliflər.** Həyatı, dövrü və əsərlərinin siyahısı.
 
 ## Niyə

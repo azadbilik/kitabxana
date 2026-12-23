@@ -15,7 +15,7 @@ export function Footer() {
           Kitabxana<span className="logo-orn" aria-hidden="true">◆</span><em>AZ</em>
         </Link>
         <p className="footer-text">
-          {t('description')}
+          {t('footer')}
           <span className="footer-hub">
             {' · '}
             {t.rich('partOf', { link: (chunks) => <a href="https://azadbilik.org">{chunks}</a> })}

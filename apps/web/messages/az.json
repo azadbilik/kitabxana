@@ -4,6 +4,7 @@
     "title": "Kitabxana.az — Azərbaycan ədəbiyyatı: şeirlər, romanlar, hekayələr",
     "tagline": "◆  Şairlər  ·  Yazıçılar  ·  Filosoflar  ·  Əsərlər  ·  Tərcümələr  ◆",
     "description": "Azərbaycan ədəbiyyatının onlayn kitabxanası: klassik və müasir müəlliflərin şeirləri, hekayələri, romanları və pyesləri, tərcümələri ilə. Pulsuz oxuyun.",
+    "footer": "Azərbaycan ədəbiyyatının onlayn kitabxanası: klassik və müasir müəlliflərin şeirləri, hekayələri, romanları və pyesləri, tərcümələri ilə.",
     "partOf": "<link>Azad Bilik</link> layihəsi"
   },
   "home": {
@@ -13,12 +14,10 @@
     "centuries_label": "Əsrlər üzrə",
     "authors_label": "Müəlliflər",
     "all_authors": "Bütün müəlliflər →",
-    "recent_label": "Son əlavələr",
     "genres_label": "Janra görə",
-    "recent_works_label": "Son əlavə olunan əsərlər",
     "ghazals": "Qəzəllər",
     "poems": "Poemalar",
-    "coming_soon": "Tezliklə daha çox əsər əlavə olunacaq...",
+    "coming_soon": "Tezliklə daha çox əsər əlavə olunacaq…",
     "daily_label": "Günün şeiri",
     "read_full": "Tam oxu",
     "random_poem": "Təsadüfi şeir",
@@ -27,7 +26,7 @@
     "shelf_prose": "Romanlar və hekayələr",
     "shelf_drama": "Dram əsərləri",
     "see_all": "Hamısı",
-    "browse_label": "Kataloqa baxın",
+    "browse_label": "Mövzular, əsrlər və janrlar",
     "work_count": "{count, plural, one {# əsər} other {# əsər}}",
     "chapter_count": "{count, plural, one {# fəsil} other {# fəsil}}",
     "play_act": "{count, plural, one {# pərdə} other {# pərdə}}",
@@ -46,7 +45,6 @@
     "authors": "Müəlliflər",
     "works": "Əsərlər",
     "search": "Axtarış",
-    "blog": "Bloq",
     "contribute": "Təklif et",
     "skip": "Mətnə keç",
     "menu_label": "Əsas bölmələr",
@@ -65,17 +63,15 @@
   },
   "authors": {
     "intro": {
-      "POET": "Azərbaycan şeirinin min illik yolu bir siyahıda. Kitabxanadakı ən qədim şair XI əsrdə yaşamış Qətran Təbrizidir. Xaqani, Məhsəti və Nizami farsca yazıblar, Nəsimi və Füzuli isə ana dilində şeiri zirvəyə qaldırıblar. Qəzəl, qəsidə, rübai və məsnəvi ilə yanaşı, burada aşıq şeirini, satiranı və müasir lirikanı da oxuya bilərsiniz. Farsca əsərlərin bir çoxu Azərbaycan dilinə tərcüməsi ilə verilir.",
-      "WRITER": "Azərbaycan nəsri XIX əsrdə Abbasqulu ağa Bakıxanov və onun müasirləri ilə yeni mərhələyə keçdi. XX əsrin əvvəlində Cəlil Məmmədquluzadə və Əbdürrəhim bəy Haqverdiyev hekayəni gündəlik həyatın güzgüsünə çevirdilər. Məmməd Səid Ordubadi və Yusif Vəzir Çəmənzəminli tarixi romanlar yazdılar. Mir Cəlal, İsmayıl Şıxlı və Elçindən bugünkü yazıçılara qədər hekayə, povest və romanları fəsil-fəsil oxuya bilərsiniz.",
-      "PLAYWRIGHT": "Azərbaycan dramaturgiyası Mirzə Fətəli Axundzadənin 1850-ci illərdə yazdığı komediyalarla başlayır. Nəcəf bəy Vəzirov bu yolu davam etdirdi, Üzeyir Hacıbəyov musiqili komediyanı səhnəyə gətirdi, Hüseyn Cavid mənzum faciələr, Cəfər Cabbarlı isə yeni dövrün dramlarını yazdı. Bu siyahıda əsasən dramaturq kimi tanınan müəlliflər var. Haqverdiyevin, Məmmədquluzadənin, Elçinin və başqa yazıçıların pyeslərini <drama>Dram</drama> bölməsində tapa bilərsiniz."
+      "POET": "Kitabxanadakı ən qədim şair XI əsrdə yaşamış Qətran Təbrizidir. Xaqani, Məhsəti və Nizami farsca, Nəsimi və Füzuli isə həm də ana dilində yazıblar. Qəzəl, qəsidə, rübai və məsnəvi ilə yanaşı, burada aşıq şeirini, satiranı və müasir lirikanı da oxuya bilərsiniz. Farsca əsərlərin bir çoxu Azərbaycan dilinə tərcüməsi ilə verilir.",
+      "WRITER": "Azərbaycan nəsri XIX əsrdə Abbasqulu ağa Bakıxanov və onun müasirləri ilə yeni mərhələyə keçdi. XX əsrin əvvəlində Cəlil Məmmədquluzadə və Əbdürrəhim bəy Haqverdiyev gündəlik həyatdan hekayələr yazdılar. Məmməd Səid Ordubadi və Yusif Vəzir Çəmənzəminli tarixi romanlar yazdılar. Mir Cəlal, İsmayıl Şıxlı və Elçindən bugünkü yazıçılara qədər hekayə, povest və romanları fəsil-fəsil oxuya bilərsiniz.",
+      "PLAYWRIGHT": "Azərbaycan dramaturgiyası Mirzə Fətəli Axundzadənin 1850-ci illərdə yazdığı komediyalarla başlayır. Nəcəf bəy Vəzirov bu yolu davam etdirdi, Üzeyir Hacıbəyov musiqili komediyanı səhnəyə gətirdi, Hüseyn Cavid mənzum faciələr, Cəfər Cabbarlı isə 1920–30-cu illərin dramlarını yazdı. Bu siyahıda əsasən dramaturq kimi tanınan müəlliflər var. Haqverdiyevin, Məmmədquluzadənin, Elçinin və başqa yazıçıların pyeslərini <drama>Dram</drama> bölməsində tapa bilərsiniz."
     },
     "meta_title": "{works, select, poems {{name} — şeirləri{bio, select, yes { və həyatı} other {}}} works {{name} — əsərləri{bio, select, yes { və həyatı} other {}}} other {{name}}}",
     "title": "Müəlliflər",
-    "featured": "Həftənin müəllifi",
     "works_count": "{count} əsər",
     "born": "d.",
     "died": "ö.",
-    "circa": "təx.",
     "bio_only_az": "Bioqrafiya hələ yalnız azərbaycancadır.",
     "bio_read_az": "Azərbaycanca oxu",
     "no_results": "Heç nə tapılmadı",
@@ -112,9 +108,9 @@
       "13": "XIII əsrdə monqol yürüşləri bölgəni dağıtsa da, Elxanilər dövründə Marağa və Təbriz elm mərkəzlərinə çevrildi. Nəsirəddin Tusi 1259-cu ildə Marağa rəsədxanasını qurdu; onun «Əxlaqi-Nasiri» kitabı əxlaq fəlsəfəsinin klassik əsəridir. Şeyx Səfiəddin Ərdəbili Ərdəbildə sonralar Səfəvi dövlətini yaradacaq sufi təriqətinin başçısı idi. Mahmud Şəbüstərinin «Gülşəni-raz» poeması sufi fikrinin, Əvhədi Marağalının «Cami-Cəm»i isə öyüd poeziyasının tanınmış nümunələridir.",
       "14": "XIV əsrdə türkdilli divan poeziyası güclənir. Sivasın hökmdarı Qazi Bürhanəddin qəzəl və tuyuqlarını ana dilində yazdı. Fəzlullah Nəiminin yaratdığı hürufilik təliminin ən böyük şairi İmadəddin Nəsimi idi; o, Hələbdə edam olundu. Sufi şair Qasım Ənvar Sərabda doğulmuşdu, Qaraqoyunlu hökmdarı Cahanşah isə «Həqiqi» təxəllüsü ilə türkcə və farsca şeir yazırdı. Əbdülqadir Marağayi musiqi nəzəriyyəsinə dair risalələri ilə tanınır.",
       "15": "XV əsrin sonunda doğulmuş iki şair Azərbaycan dilində poeziyanı zirvəyə qaldırdı. Şah İsmayıl Xətai 1501-ci ildə Səfəvi dövlətini qurdu, ana dilində divan və «Dəhnamə» poemasını yazdı; Həbibi onun sarayında yaşayırdı. Məhəmməd Füzuli Bağdadda yaşadı və üç dildə yazdı; onun «Leyli və Məcnun»u (1536–1537) Azərbaycan ədəbiyyatının ən çox oxunan poemasıdır. Saz şeirinin ilk tanınmış ustadlarından Aşıq Qurbani və Miskin Abdal da bu dövrə aiddir.",
-      "16": "Bu siyahıda XVI əsrdə doğulmuş müəlliflər var. Saib Təbrizi İsfahanda yaşadı, Hindistanda da olmuş, «hind üslubu»nun ən böyük ustadlarından biri sayılır; əsasən farsca, bir qismini Azərbaycan dilində yazıb. Məsihi «Vərqa və Gülşa» məsnəvisinin müəllifidir. Sadıq bəy Əfşar həm rəssam, həm şair, həm də şairlər haqqında təzkirənin müəllifi idi. Aşıq Abbas Tufarqanlı isə «Abbas və Gülgəz» dastanının qəhrəmanı kimi xalq yaddaşında qalıb.",
+      "16": "Saib Təbrizi İsfahanda yaşadı, Hindistanda da olmuş, «hind üslubu»nun ən böyük ustadlarından biri sayılır; əsasən farsca, bir qismini Azərbaycan dilində yazıb. Məsihi «Vərqa və Gülşa» məsnəvisinin müəllifidir. Sadıq bəy Əfşar həm rəssam, həm şair, həm də şairlər haqqında təzkirənin müəllifi idi. Aşıq Abbas Tufarqanlı isə «Abbas və Gülgəz» dastanının qəhrəmanı kimi xalq yaddaşında qalıb.",
       "17": "XVII əsr saz şeirinin çiçəklənmə dövrüdür: qoşma, gəraylı, bayatı və təcnis aşıqların dilində kamilləşir. Sarı Aşığın bayatıları və Yaxşı haqqında rəvayət bu gün də dillər əzbəridir. Xəstə Qasım ustad aşıq kimi tanınır, Qaracaoğlan və Aşıq Ömər isə Anadoluda eyni ənənəni yaşadırdılar. Təsir Təbrizi və Nişat Şirvani kimi şairlər klassik qəzəl yolunu davam etdirirdilər.",
-      "18": "XVIII əsr xanlıqlar dövrüdür. Qarabağ xanının vəziri Molla Pənah Vaqif aşıq şeirinin qoşmasını yazılı ədəbiyyata gətirdi; dostu Molla Vəli Vidadi ilə şeirləşmələri məşhurdur. Aşıq Valeh və Ağ Aşıq saz şeirini davam etdirdilər. Əsrin sonunda doğulanlar yeni dövrü açdı: Abbasqulu ağa Bakıxanov həm tarixçi, həm şair idi, Qasım bəy Zakir satiraları, Mirzə Şəfi Vazeh isə Avropada da tanınan şeirləri ilə məşhurlaşdı."
+      "18": "XVIII əsr xanlıqlar dövrüdür. Qarabağ xanının vəziri Molla Pənah Vaqif aşıq şeirinin qoşmasını yazılı ədəbiyyata gətirdi; dostu Molla Vəli Vidadi ilə şeirləşmələri məşhurdur. Aşıq Valeh və Ağ Aşıq saz şeirini davam etdirdilər. Əsrin sonunda doğulanlar artıq XIX əsrin yazıçılarıdır: Abbasqulu ağa Bakıxanov həm tarixçi, həm şair idi, Qasım bəy Zakir satiraları, Mirzə Şəfi Vazeh isə Avropada da tanınan şeirləri ilə məşhurlaşdı."
     },
     "intro_more": {
       "PLAYWRIGHT": "Siyahıdakı başqa müəlliflərdən Süleyman Sani Axundov «Laçın yuvası» kimi dramları və uşaqlar üçün hekayələri, Sabit Rəhman komediyaları, İlyas Əfəndiyev isə lirik dramları ilə tanınır. Üzeyir Hacıbəyovun əsərləri arasında opera və operettalarının librettoları da var. Pyeslər burada pərdə-pərdə, şəkil-şəkil verilir: hər pərdəni ayrıca açıb oxumaq, yarımçıq qalan yerə sonra qayıtmaq olar."
@@ -131,11 +127,7 @@
   },
   "works": {
     "title": "Əsərlər",
-    "prev": "Əvvəlki",
     "next": "Növbəti",
-    "original": "Əsl mətn",
-    "translation": "Tərcümə",
-    "parallel": "Paralel",
     "list_description": "{heading}: {count} əsər — Azərbaycan ədəbiyyatının mətnləri, tərcümələri və paralel oxu.",
     "genre_label": "Janr",
     "form_label": "Şeir forması",
@@ -169,25 +161,12 @@
     "no_results_for": "«{q}» üzrə heç nə tapılmadı.",
     "no_results_hint": "Yazılışı yoxlayın və ya daha qısa söz yazın. «ə», «ş», «ı» hərfləri olmadan da axtarmaq olar.",
     "no_results_filtered": "Seçdiyiniz süzgəclərə uyğun əsər yoxdur.",
-    "placeholder": "Axtar: müəllif, əsər, söz...",
-    "results": "{count} nəticə",
-    "no_results": "Heç nə tapılmadı",
+    "placeholder": "Axtar: müəllif, əsər, söz…",
     "more": "Daha çox",
     "authors": "Müəlliflər"
   },
-  "common": {
-    "read_more": "Ətraflı",
-    "all": "Hamısı",
-    "century": "{n}-ci əsr",
-    "poem": "Şeir",
-    "prose": "Nəsr",
-    "play": "Dram",
-    "essay": "Esse",
-    "philosophy": "Fəlsəfə"
-  },
   "catalog": {
     "title": "Kataloq",
-    "label": "Bölmələr üzrə kataloq",
     "works": "Əsərlər",
     "works_unit": "əsər",
     "ghazals": "Qəzəllər",
@@ -229,7 +208,7 @@
     "label": "Yüklə",
     "epub": "EPUB — elektron kitab",
     "txt": "TXT — sadə mətn",
-    "note": "Orijinal mətn · ictimai mülkiyyət",
+    "note": "Əsl mətn · ictimai mülkiyyət",
     "work": "Bu əsəri yüklə",
     "collection": "Kitabı yüklə",
     "author": "Bütün əsərləri yüklə",
@@ -272,14 +251,13 @@
     "all_authors": "Bütün müəlliflər",
     "all_tags": "Bütün mövzular",
     "by_author": "{author}: {tag}",
-    "auto_note": "Teqlər açar sözlərə görə avtomatik verilib və redaktorlar tərəfindən dəqiqləşdirilir.",
-    "empty": "Bu teqlə hələ əsər yoxdur.",
+    "auto_note": "Mövzular açar sözlərə görə avtomatik verilib və redaktorlar tərəfindən dəqiqləşdirilir.",
+    "empty": "Bu mövzuda hələ əsər yoxdur.",
     "pages": "Səhifələr",
-    "work_tags": "Əsərin teqləri",
+    "work_tags": "Əsərin mövzuları",
     "authors_label": "Müəlliflər üzrə",
     "more_authors": "{count, plural, one {Daha # müəllif} other {Daha # müəllif}}",
-    "index_lead": "Şeirləri və hekayələri mövzuya görə oxuyun: sevgi və hicran, ilahi eşq, vətən, təbiət və bahar, ana və ata haqqında; qəmli, hikmətli və satirik əsərlər; uşaqlar üçün və qısa şeirlər, aşıq poeziyası; Novruz, Yeni il, 20 Yanvar və Xocalı kimi günlərə aid seçmələr. Bir mövzu seçin, ona aid əsərlər müəllifləri ilə birlikdə açılsın.",
-    "index_lead_more": "Dövrlər bölməsi əsərləri yarandıqları zamana görə toplayır: Səlcuq və Səfəvi dövrlərinin divan şeiri, aşıq poeziyası, XIX əsrin maarifçiləri və Sovet dövrü. «Oxucu və həcm» bölməsində uşaqlar üçün əsərlər, bir dəqiqədə oxunan qısa şeirlər və uzun poemalar ayrıca verilir."
+    "index_lead": "Əsərlər mövzuya, əhvala, oxucuya və dövrə görə. Bir mövzu seçin: ona aid əsərlər müəllifləri ilə birlikdə açılar."
   },
   "skin": {
     "gazette": "Qəzet görünüşü",
@@ -291,11 +269,11 @@
   "theme": {
     "light": "İşıqlı",
     "dark": "Qaranlıq",
-    "toggle": "Mövzunu dəyiş"
+    "toggle": "Qaranlıq və işıqlı arasında keç"
   },
   "contribute": {
     "title": "Material təklif et",
-    "intro": "Kitabxana.az birlikdə yaradılır. Əlinizdə olan mətnləri, tərcümələri və müəlliflər haqqında məlumatları göndərin. Redaktorlar yoxlayıb sayta əlavə edəcəklər.",
+    "intro": "Əlinizdə olan mətnləri, tərcümələri və müəlliflər haqqında məlumatları göndərin. Redaktorlar yoxlayıb sayta əlavə edəcəklər.",
     "kind_label": "Nə təklif edirsiniz?",
     "tab_work": "Əsər",
     "tab_translation": "Tərcümə",
@@ -309,7 +287,7 @@
     "author_suggest": "Müəllif təklif edin",
     "title_az": "Başlıq (azərbaycanca)",
     "title_ru": "Başlıq (rusca)",
-    "original_lang": "Orijinalın dili",
+    "original_lang": "Əslin dili",
     "genre": "Janr",
     "form": "Forma",
     "year": "İl",
@@ -344,7 +322,6 @@
     "success_again": "Daha birini göndər",
     "error_generic": "Göndərmək alınmadı. Sahələri yoxlayıb yenidən cəhd edin.",
     "error_rate": "Çox sayda göndəriş. Bir az sonra yenidən cəhd edin.",
-    "suggest_translation": "Tərcümə təklif et",
     "options": {
       "lang": {
         "AZ_LATIN": "Azərbaycanca (latın)",
@@ -399,11 +376,7 @@
     "next_in": "Növbəti · {book}",
     "read_next": "Oxu",
     "book_contents": "Kitabın mündəricatı",
-    "mode_label": "Mətn versiyası",
     "mode_translation": "Tərcümə",
-    "mode_parallel": "Paralel",
-    "mode_original": "Əsl mətn",
-    "lang_label": "Tərcümə dili",
     "version_label": "Tərcümə variantı",
     "original_suffix": "əsli",
     "no_translation": "Bu əsərin hələ tərcüməsi yoxdur.",
@@ -414,7 +387,7 @@
     "original_text": "Əsl mətn",
     "prev": "Əvvəlki",
     "next": "Növbəti",
-    "nav_label": "Kolleksiyada naviqasiya",
+    "nav_label": "Kitab üzrə keçid",
     "keys_hint": "← → düymələri ilə keçid, R — təsadüfi şeir",
     "numbered": "{form} № {n}",
     "section": "Hissə",
@@ -507,7 +480,7 @@
     "time_hm": "{h} saat {m} dəq",
     "time_left": "{time} qaldı",
     "book_time": "Oxu müddəti: {time}",
-    "contents": "Məzmun",
+    "contents": "Mündəricat",
     "resume": "Qaldığınız yerdən davam edin ({percent}%)",
     "resume_page": "Qaldığınız yerdən davam edin: səhifə {page} ({percent}%)",
     "page_of": "Səhifə {n} / {total}",
@@ -573,7 +546,7 @@
   "not_found": {
     "title": "Səhifə tapılmadı",
     "text": "Bu ünvanda səhifə yoxdur. Ola bilsin, köçürülüb, ya da ünvanda hərf səhvi var.",
-    "search_placeholder": "Axtardığınız əsər, müəllif, söz..."
+    "search_placeholder": "Axtardığınız əsər, müəllif, söz…"
   },
   "error": {
     "title": "Xəta baş verdi",
@@ -595,9 +568,8 @@
   },
   "book": {
     "about_author": "Müəllif haqqında",
-    "start": "Oxumağa başla",
     "opening": "Kitabın başlanğıcı",
-    "contents": "Məzmun",
+    "contents": "Mündəricat",
     "parts": "{count, plural, one {# əsər} other {# əsər}}",
     "home": "Ana səhifə",
     "books": "Kitablar",
@@ -651,7 +623,6 @@
     "book_READING": "Oxuyuram",
     "book_DONE": "Oxumuşam",
     "parts_read": "{done} / {total} oxunub",
-    "mark_read": "Oxunmuş kimi işarələ",
     "read_done": "Oxunub",
     "mark_read_named": "«{title}» oxunub kimi işarələ",
     "mark_unread_named": "«{title}» oxunmamış et",
@@ -747,7 +718,7 @@
     "footnote": "Saytda olan müəlliflər avtomatik yerləşdirilir; olmayanların siyahısı redaksiya seçimidir, tam biblioqrafiya deyil. İlk dövrlərin tarixləri təxminidir.",
     "no_texts": "mətnlər hələ yoxdur",
     "threads_title": "Əsrlərdən keçən əsərlər",
-    "threads_lead": "Bir mövzu, bir söhbət, bir ad: əsərdən əsərə, əsrdən əsrə. Xətti seçin, ağacda onun müəllifləri işarələnəcək.",
+    "threads_lead": "Bir mövzunun, bir söhbətin və ya bir adın əsrdən əsrə keçdiyi əsərlər. Xətti seçin, ağacda onun müəllifləri işarələnəcək.",
     "threads_walked": "{total} xətdən {n} xətti sona qədər oxumusunuz",
     "thread_progress": "Bu xətdən {total} əsərdən {n} əsəri oxumusunuz.",
     "thread_done": "Bu xətti sona qədər oxumusunuz.",

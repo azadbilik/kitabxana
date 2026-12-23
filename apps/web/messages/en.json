@@ -4,6 +4,7 @@
     "title": "Kitabxana.az — Azerbaijani literature: poems, novels, stories",
     "tagline": "◆  Poets  ·  Writers  ·  Philosophers  ·  Works  ·  Translations  ◆",
     "description": "An online library of Azerbaijani literature: poems, stories, novels and plays by classic and modern authors, with translations. Free to read.",
+    "footer": "An online library of Azerbaijani literature: poems, stories, novels and plays by classic and modern authors, with translations.",
     "partOf": "An <link>Azad Bilik</link> project"
   },
   "home": {
@@ -13,12 +14,10 @@
     "centuries_label": "By century",
     "authors_label": "Authors",
     "all_authors": "All authors →",
-    "recent_label": "Recent additions",
     "genres_label": "By genre",
-    "recent_works_label": "Recently added works",
     "ghazals": "Ghazals",
     "poems": "Poems",
-    "coming_soon": "More works will be added soon...",
+    "coming_soon": "More works will be added soon…",
     "daily_label": "Poem of the day",
     "read_full": "Read in full",
     "random_poem": "Random poem",
@@ -27,7 +26,7 @@
     "shelf_prose": "Novels and stories",
     "shelf_drama": "Plays",
     "see_all": "See all",
-    "browse_label": "Browse the catalogue",
+    "browse_label": "Themes, centuries and genres",
     "work_count": "{count, plural, one {# work} other {# works}}",
     "chapter_count": "{count, plural, one {# chapter} other {# chapters}}",
     "play_act": "{count, plural, one {# act} other {# acts}}",
@@ -46,7 +45,6 @@
     "authors": "Authors",
     "works": "Works",
     "search": "Search",
-    "blog": "Blog",
     "contribute": "Contribute",
     "skip": "Skip to content",
     "menu_label": "Main sections",
@@ -65,17 +63,15 @@
   },
   "authors": {
     "intro": {
-      "POET": "A thousand years of Azerbaijani poetry in one list. The earliest poet in the library is Qatran Tabrizi, who lived in the 11th century. Khaqani, Mahsati and Nizami wrote in Persian; Nasimi and Fuzuli brought poetry in Azerbaijani to its height. Alongside ghazals, qasidas, rubais and masnavis you will find ashig poetry, satire and modern lyric verse. Many of the Persian works come with an Azerbaijani translation.",
-      "WRITER": "Azerbaijani prose entered a new age in the 19th century with Abbasgulu agha Bakikhanov and his contemporaries. In the early 20th century Jalil Mammadguluzadeh and Abdurrahim bey Hagverdiyev made the short story a mirror of everyday life. Mammed Said Ordubadi and Yusif Vazir Chamanzaminli wrote historical novels. From Mir Jalal, Ismayil Shykhly and Elchin to the writers of today, you can read stories, novellas and novels chapter by chapter.",
-      "PLAYWRIGHT": "Azerbaijani drama begins with the comedies Mirza Fatali Akhundov wrote in the 1850s. Najaf bey Vazirov followed his lead, Uzeyir Hajibeyov brought musical comedy to the stage, Huseyn Javid wrote tragedies in verse, and Jafar Jabbarly wrote the dramas of a new age. This list holds authors known mainly as playwrights. Plays by Hagverdiyev, Mammadguluzadeh, Elchin and other writers are under <drama>Drama</drama>."
+      "POET": "The earliest poet in the library is Qatran Tabrizi, who lived in the 11th century. Khaqani, Mahsati and Nizami wrote in Persian; Nasimi and Fuzuli wrote in Azerbaijani as well. Alongside ghazals, qasidas, rubais and masnavis you will find ashig poetry, satire and modern lyric verse. Many of the Persian works come with an Azerbaijani translation.",
+      "WRITER": "Azerbaijani prose entered a new age in the 19th century with Abbasgulu agha Bakikhanov and his contemporaries. In the early 20th century Jalil Mammadguluzadeh and Abdurrahim bey Hagverdiyev wrote short stories of everyday life. Mammed Said Ordubadi and Yusif Vazir Chamanzaminli wrote historical novels. From Mir Jalal, Ismayil Shykhly and Elchin to the writers of today, you can read stories, novellas and novels chapter by chapter.",
+      "PLAYWRIGHT": "Azerbaijani drama begins with the comedies Mirza Fatali Akhundov wrote in the 1850s. Najaf bey Vazirov followed his lead, Uzeyir Hajibeyov brought musical comedy to the stage, Huseyn Javid wrote tragedies in verse, and Jafar Jabbarly wrote the dramas of the 1920s and 1930s. This list holds authors known mainly as playwrights. Plays by Hagverdiyev, Mammadguluzadeh, Elchin and other writers are under <drama>Drama</drama>."
     },
     "meta_title": "{works, select, poems {{name} — poems{bio, select, yes { and biography} other {}}} works {{name} — works{bio, select, yes { and biography} other {}}} other {{name}}}",
     "title": "Authors",
-    "featured": "Author of the Week",
     "works_count": "{count} works",
     "born": "b.",
     "died": "d.",
-    "circa": "c.",
     "bio_only_az": "The biography is only in Azerbaijani so far.",
     "bio_read_az": "Read it in Azerbaijani",
     "no_results": "No results found",
@@ -112,9 +108,9 @@
       "13": "In the 13th century the Mongol campaigns laid the region waste, yet under the Ilkhanids Maragha and Tabriz became centres of learning. Nasir al-Din Tusi founded the Maragha observatory in 1259; his «Akhlaq-i Nasiri» is a classic of ethics. Sheikh Safi al-Din Ardabili led the Sufi order at Ardabil from which the Safavid state would later grow. Mahmud Shabustari's poem «Gulshan-i Raz» is a landmark of Sufi thought, and Awhadi Maraghai's «Jam-i Jam» of didactic verse.",
       "14": "In the 14th century Turkic divan poetry gains strength. Qazi Burhan al-Din, ruler of Sivas, wrote his ghazals and tuyughs in his mother tongue. The greatest poet of Hurufism, the teaching of Fazlullah Naimi, was Imadaddin Nasimi, who was executed in Aleppo. The Sufi poet Qasim Anvar was born in Sarab, and the Qara Qoyunlu ruler Jahanshah wrote verse in Turkic and Persian under the name «Haqiqi». Abd al-Qadir Maraghi is known for his treatises on music theory.",
       "15": "Two poets born late in the 15th century brought poetry in Azerbaijani to its height. Shah Ismail Khatai founded the Safavid state in 1501 and wrote a divan and the poem «Dahnama» in his mother tongue; Habibi lived at his court. Muhammad Fuzuli lived in Baghdad and wrote in three languages; his «Layla and Majnun» (1536–1537) is the most widely read poem of Azerbaijani literature. Ashiq Qurbani and Miskin Abdal, among the first known masters of saz poetry, belong to the same time.",
-      "16": "This list holds authors born in the 16th century. Saib Tabrizi lived in Isfahan, spent years in India and is counted among the great masters of the «Indian style»; he wrote mostly in Persian and partly in Azerbaijani. Masihi is the author of the masnavi «Varqa and Gulsha». Sadiq bey Afshar was a painter, a poet and the compiler of a tazkira of poets. Ashiq Abbas Tufarqanli lives on in popular memory as the hero of the dastan «Abbas and Gulgaz».",
+      "16": "Saib Tabrizi lived in Isfahan, spent years in India and is counted among the great masters of the «Indian style»; he wrote mostly in Persian and partly in Azerbaijani. Masihi is the author of the masnavi «Varqa and Gulsha». Sadiq bey Afshar was a painter, a poet and the compiler of a tazkira of poets. Ashiq Abbas Tufarqanli lives on in popular memory as the hero of the dastan «Abbas and Gulgaz».",
       "17": "The 17th century is the flowering of saz poetry: the qoshma, garayli, bayati and tajnis are perfected by the ashiqs. Sari Ashiq's bayatis and the legend of Yakhshi are still known by heart. Khasta Qasim is remembered as a master ashiq, while Qarajaoghlan and Ashiq Omer carried the same tradition in Anatolia. Poets such as Tasir Tabrizi and Nishat Shirvani kept to the path of the classical ghazal.",
-      "18": "The 18th century is the age of the khanates. Molla Panah Vagif, vizier of the khan of Karabakh, brought the ashiq's qoshma into written literature; his exchanges of verse with his friend Molla Vali Vidadi are famous. Ashiq Valeh and Agh Ashiq carried on saz poetry. Those born late in the century opened a new age: Abbasgulu agha Bakikhanov was a historian as well as a poet, Qasim bey Zakir became known for his satires, and Mirza Shafi Vazeh for verse that was read in Europe too."
+      "18": "The 18th century is the age of the khanates. Molla Panah Vagif, vizier of the khan of Karabakh, brought the ashiq's qoshma into written literature; his exchanges of verse with his friend Molla Vali Vidadi are famous. Ashiq Valeh and Agh Ashiq carried on saz poetry. Those born late in the century belong to the 19th: Abbasgulu agha Bakikhanov was a historian as well as a poet, Qasim bey Zakir became known for his satires, and Mirza Shafi Vazeh for verse that was read in Europe too."
     },
     "intro_more": {
       "PLAYWRIGHT": "Among the others in the list, Suleyman Sani Akhundov is known for dramas such as «The Falcon's Nest» and for stories for children, Sabit Rahman for his comedies, and Ilyas Efendiyev for his lyrical dramas. Uzeyir Hajibeyov's works include the librettos of his operas and operettas. Plays are given here act by act and scene by scene: each act opens on its own, and you can come back to where you stopped."
@@ -131,11 +127,7 @@
   },
   "works": {
     "title": "Works",
-    "prev": "Previous",
     "next": "Next",
-    "original": "Original",
-    "translation": "Translation",
-    "parallel": "Parallel",
     "list_description": "{heading}: {count, plural, one {# work} other {# works}} of Azerbaijani literature — texts, translations and parallel reading.",
     "genre_label": "Genre",
     "form_label": "Verse form",
@@ -169,25 +161,12 @@
     "no_results_for": "Nothing found for “{q}”.",
     "no_results_hint": "Check the spelling or try a shorter word. You can also search without the letters ə, ş and ı.",
     "no_results_filtered": "No works match the filters you chose.",
-    "placeholder": "Search: author, work, word...",
-    "results": "{count} results",
-    "no_results": "No results found",
+    "placeholder": "Search: author, work, word…",
     "more": "Show more",
     "authors": "Authors"
   },
-  "common": {
-    "read_more": "Read more",
-    "all": "All",
-    "century": "{n}th century",
-    "poem": "Poetry",
-    "prose": "Prose",
-    "play": "Drama",
-    "essay": "Essay",
-    "philosophy": "Philosophy"
-  },
   "catalog": {
     "title": "Catalogue",
-    "label": "Catalogue by section",
     "works": "Works",
     "works_unit": "{count, plural, one {work} other {works}}",
     "ghazals": "Ghazals",
@@ -272,14 +251,13 @@
     "all_authors": "All authors",
     "all_tags": "All themes",
     "by_author": "{author}: {tag}",
-    "auto_note": "Tags are assigned automatically from keywords and refined by editors.",
-    "empty": "No works with this tag yet.",
+    "auto_note": "Themes are assigned automatically from keywords and refined by editors.",
+    "empty": "No works on this theme yet.",
     "pages": "Pages",
-    "work_tags": "Tags for this work",
+    "work_tags": "Themes of this work",
     "authors_label": "By author",
     "more_authors": "{count, plural, one {# more author} other {# more authors}}",
-    "index_lead": "Read poems and stories by topic: love and separation, divine love, homeland, nature and spring, mothers and fathers; sad, wise and satirical works; poems for children, short poems and ashiq poetry; selections for Novruz, the New Year, 20 January and Khojaly. Pick a topic to open its works together with their authors.",
-    "index_lead_more": "The Eras section gathers works by when they were written: the divan poetry of the Seljuk and Safavid ages, ashiq poetry, the 19th-century enlighteners and the Soviet years. Under Audience and length you will find works for children, short poems that take a minute to read, and long poems."
+    "index_lead": "Works by subject, mood, audience and era. Pick a theme to open its works together with their authors."
   },
   "skin": {
     "gazette": "Gazette look",
@@ -291,11 +269,11 @@
   "theme": {
     "light": "Light",
     "dark": "Dark",
-    "toggle": "Toggle theme"
+    "toggle": "Switch between light and dark"
   },
   "contribute": {
     "title": "Contribute",
-    "intro": "Kitabxana.az is built together. Send us texts, translations and information about authors. Editors will review them and add them to the site.",
+    "intro": "Send us texts, translations and information about authors. Editors will review them and add them to the site.",
     "kind_label": "What are you suggesting?",
     "tab_work": "Work",
     "tab_translation": "Translation",
@@ -344,7 +322,6 @@
     "success_again": "Send another",
     "error_generic": "Couldn't send. Please check the fields and try again.",
     "error_rate": "Too many submissions. Please try again a little later.",
-    "suggest_translation": "Suggest a translation",
     "options": {
       "lang": {
         "AZ_LATIN": "Azerbaijani (Latin)",
@@ -399,11 +376,7 @@
     "next_in": "Next in {book}",
     "read_next": "Read",
     "book_contents": "Contents of the book",
-    "mode_label": "Text version",
     "mode_translation": "Translation",
-    "mode_parallel": "Side by side",
-    "mode_original": "Original",
-    "lang_label": "Translation language",
     "version_label": "Translation version",
     "original_suffix": "original",
     "no_translation": "This work has no translation yet.",
@@ -414,7 +387,7 @@
     "original_text": "Original",
     "prev": "Previous",
     "next": "Next",
-    "nav_label": "Collection navigation",
+    "nav_label": "Book navigation",
     "keys_hint": "Use ← → keys to move, R for a random poem",
     "numbered": "{form} No. {n}",
     "section": "Part",
@@ -573,7 +546,7 @@
   "not_found": {
     "title": "Page not found",
     "text": "There is nothing at this address. The page may have moved, or the address may have a typo.",
-    "search_placeholder": "A work, an author, a word..."
+    "search_placeholder": "A work, an author, a word…"
   },
   "error": {
     "title": "Something went wrong",
@@ -595,7 +568,6 @@
   },
   "book": {
     "about_author": "About the author",
-    "start": "Start reading",
     "opening": "How it begins",
     "contents": "Contents",
     "parts": "{count, plural, one {# work} other {# works}}",
@@ -651,7 +623,6 @@
     "book_READING": "Reading",
     "book_DONE": "Read",
     "parts_read": "{done} of {total} read",
-    "mark_read": "Mark as read",
     "read_done": "Read",
     "mark_read_named": "Mark “{title}” as read",
     "mark_unread_named": "Mark “{title}” as unread",
@@ -747,7 +718,7 @@
     "footnote": "Authors on the site are placed automatically; the list of missing ones is an editorial selection, not a full bibliography. Dates for the early eras are approximate.",
     "no_texts": "no texts yet",
     "threads_title": "Works across the centuries",
-    "threads_lead": "One subject, one conversation, one name, followed from work to work and century to century. Pick a thread and its authors are marked on the tree.",
+    "threads_lead": "Works in which one subject, one conversation or one name passes from century to century. Pick a thread and its authors are marked on the tree.",
     "threads_walked": "Threads read to the end: {n} of {total}",
     "thread_progress": "You have read {n} of the {total} works on this thread.",
     "thread_done": "You have read this thread to the end.",
