@@ -1,7 +1,7 @@
 ---
 slug: natavan-qoyubdur-intizarinda-necin-gelmez-necin-gelmez
 sourceId: wikisource-az-15657
-titleAz: 'Qoyubdur intizarında, necin gəlməz, necin gəlməz'
+titleAz: 'Qoyubdur intizarında, neçin gəlməz, neçin gəlməz'
 authorSlug: natavan
 collectionSlug: natavan-qezeller
 originalLang: AZ_LATIN
@@ -13,44 +13,44 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Qoyubdur%20intizar%C4%B1nda%2C%20necin%20g%C9%99lm%C9%99z%2C%20necin%20g%C9%99lm%C9%99z
 status: DRAFT
 ---
-Qoyubdur intizarında, necin gəlməz, necin gəlməz?
-Həmişə ahu zarında, necin gəlməz, necin gəlməz?
+Qoyubdur intizarında, neçin gəlməz, neçin gəlməz?
+Həmişə ahü zarında, neçin gəlməz, neçin gəlməz?
 
 Üzüldüm karivanımdan, əl üzdüm xanimanımdan,
-Fələk incir fəğanımdan, necin gəlməz, necin gəlməz?
+Fələk incir fəğanımdan, neçin gəlməz, neçin gəlməz?
 
 Gedibdir qafiləsalar, olubdur gözlərim xunbar,
-Nə bir yaru nə bir qəmxar, necin gəlməz, necin gəlməz?
+Nə bir yarü nə bir qəmxar, neçin gəlməz, neçin gəlməz?
 
-Könüldə ahu zarını var, nə səbru nə qərarım var,
-Deməz bir dufikarım var, necin gəlməz, necin gəlməz?
+Könüldə ahü zarını var, nə səbrü nə qərarım var,
+Deməz bir düfikarım var, neçin gəlməz, neçin gəlməz?
 
-O zulfi-nərgisi-məstə konul coxdandı pabəstə,
-Məni hicran edib xəstə, necin gəlməz, necin gəlməz?
+O zülfi-nərgisi-məstə könül çoxdandı pabəstə,
+Məni hicran edib xəstə, neçin gəlməz, neçin gəlməz?
 
-Səri-kuyin gəzər konlum, guli-ruyin sevər könlüm,
-Vüsalın cün dilər könlüm, necin gəlməz, necin gəlməz?
+Səri-kuyin gəzər könlüm, güli-ruyin sevər könlüm,
+Vüsalın çün dilər könlüm, neçin gəlməz, neçin gəlməz?
 
-Alıbdir canımı hicran, olubdur gozlərim giryan,
-O məhvəş, nazənin canan, necin gəlməz, necin gəlməz?
+Alıbdir canımı hicran, olubdur gözlərim giryan,
+O məhvəş, nazənin canan, neçin gəlməz, neçin gəlməz?
 
-Mənə hicran məşəqqətdir, fərağin dərdu möhnətdir,
-Nigarım xeyli muddətdir, necin gəlməz, necin gəlməz?
+Mənə hicran məşəqqətdir, fərağin dərdü möhnətdir,
+Nigarım xeyli müddətdir, neçin gəlməz, neçin gəlməz?
 
-Əzizim, goz yaşım qandır, işim fəryadu əfqandır,
-O yarım harda mehmandır, necin gəlməz, necin gəlməz?
+Əzizim, göz yaşım qandır, işim fəryadü əfqandır,
+O yarım harda mehmandır, neçin gəlməz, neçin gəlməz?
 
-Yanar canım fərağından, tutar konlum sorağından
-Ki, cıxsın yar otağından, necin gəlməz, necin gəlməz?
+Yanar canım fərağından, tutar könlüm sorağından
+Ki, çıxsın yar otağından, neçin gəlməz, neçin gəlməz?
 
 Əlimdə ixtiyarım yox, gedib-səbri-qərarım yox,
-Yanımda gulzarım yox, necin gəlməz, necin gəlməz?
+Yanımda gülzarım yox, neçin gəlməz, neçin gəlməz?
 
 Səba, ol məhliqa dilbər, alıbdır canımı yeksər,
-Könül ancaq onu istər, necin gəlməz, necin gəlməz?
+Könül ancaq onu istər, neçin gəlməz, neçin gəlməz?
 
-Yetibdir ərş uzə dadım, tutub dunyanı fəryadım,
-Mənim ol sərvi-azadım necin gəlməz, necin gəlməz?
+Yetibdir ərş üzə dadım, tutub dünyanı fəryadım,
+Mənim ol sərvi-azadım neçin gəlməz, neçin gəlməz?
 
 Qalıbdır Natəvan nalan, gecə-gündüz olar giryan,
-Onun yox dərdinə dərman, necin gəlməz, necin gəlməz?
+Onun yox dərdinə dərman, neçin gəlməz, neçin gəlməz?

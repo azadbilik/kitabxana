@@ -14,18 +14,21 @@ sourceNote: >-
 status: DRAFT
 ---
 Nə yaxşı munis idi, heyf, nagəhan getdi,
-Məni bu möhnət əta qoydu firavan getdi
-Salax Rahim Elekberovdan ayrı baxarmı sərvə gözüm?
-Hilal tək qədimi eylədi kəman, getdi xaniman tərkin,
-Nə baxdı yarlərə, cəkdi olaman getdi.
+Məni bu möhnət əra qoydu əlaman getdi.
+
+O sərvi-nazdan ayrı baxarmı sərvə gözüm?
+Hilal tək qədimi eylədi kəman, getdi.
+
+Unutdu güllərini, qıldı xaniman tərkin,
+Nə baxdı yarlərə, çəkdi olaman getdi.
 
 Nə oldu ariz əya, bağiban, bu gülşəndə,
-Acılmadı bu bahar gulləri, xəzan getdi?
+Açılmadı bu bahar gülləri, xəzan getdi?
 
 Nə tapdı ləzzəti-işrət, nə gördü gülzarı,
 Bahar fəslində, yaran, bu növcavan getdi.
 
-Məni bu mohnət əra qoydu didəsi giryan,
+Məni bu möhnət əra qoydu didəsi giryan,
 Bəlayi-hicrə salıb, qoydu bağrı qan, getdi.
 
 Məzarın üstə gəlib əylənim dəmadəm, oğul,

@@ -1,7 +1,7 @@
 ---
 slug: natavan-zemane-saldi-eceb-mohnetu-melale-meni
 sourceId: wikisource-az-15654
-titleAz: Zəmanə saldi əcəb mohnətu məlalə məni
+titleAz: Zəmanə saldı əcəb möhnətü məlalə məni
 authorSlug: natavan
 collectionSlug: natavan-qezeller
 originalLang: AZ_LATIN
@@ -13,29 +13,29 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Z%C9%99man%C9%99%20saldi%20%C9%99c%C9%99b%20mohn%C9%99tu%20m%C9%99lal%C9%99%20m%C9%99ni
 status: DRAFT
 ---
-Zəmanə saldi əcəb mohnətu məlalə məni,
+Zəmanə saldı əcəb möhnətü məlalə məni,
 O mahrudən iraq verdi qəm zəvalə məni.
 
-Tukəndi tabu təvan, ey xudayi-ləmyəzəli!
+Tükəndi tabü təvan, ey xudayi-ləmyəzəli!
 Ya tez bu canımı al, ya yetir vüsalə məni!
 
 Sənə nə qədri dedim, rəhm qıl mənə, getmə!
 Gəl indi gör ki, fəraqın salıb nə halə məni!
 
-Nə vaxtadək qəmi-hicrində ahu zar cəkim?
-Tərəhhum eylə, gətir sən də bir xayalə məni!
+Nə vaxtadək qəmi-hicrində ahü zar çəkim?
+Tərəhhüm eylə, gətir sən də bir xayalə məni!
 
-Kəsildi səbru qərarım, fəraqə tabım yox,
-Rəvadı təngə gətirsin bu ahu nalə məni?
+Kəsildi səbrü qərarım, fəraqə tabım yox,
+Rəvadı təngə gətirsin bu ahü nalə məni?
 
 Alıbdı əqlimi sərdən, qərarımı dildən,
-Edib bəlayə fələk, gor necə həvalə məni.
+Edib bəlayə fələk, gör necə həvalə məni.
 
-Təəccubəm ki, necun rəhmə gəlmədin, zalım?!
+Təəccübəm ki, neçün rəhmə gəlmədin, zalım?!
 Fəraq oduna yaxıb salmısan bu halə məni.
 
-Nə yaxşı gunlər idi kim, səninlə munis idim,
+Nə yaxşı günlər idi kim, səninlə munis idim,
 Zəmanə indi edib sinə dağlı lalə məni.
 
-Vusalə yetməyibən zaru Natəvan qaldım,
+Vüsalə yetməyibən zarü Natəvan qaldım,
 Edib fələk yenə həsrət o məhcəmalə məni.

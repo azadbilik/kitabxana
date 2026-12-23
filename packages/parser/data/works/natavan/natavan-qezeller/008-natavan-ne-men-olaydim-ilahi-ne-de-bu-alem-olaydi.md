@@ -14,28 +14,28 @@ sourceNote: >-
 status: DRAFT
 ---
 Nə mən olaydım, ilahi, nə də bu aləm olaydı!
-Nə də bu aləm əra dil muqəyyədi-qəm olaydı!
+Nə də bu aləm əra dil müqəyyədi-qəm olaydı!
 
 Nə hicr atəşinə odlanıb yanaydı dilim ki,
-Nə eşqin icrə konul boylə şadu xurrəm olaydı!
+Nə eşqin içrə könül böylə şadü xürrəm olaydı!
 
-Nə sərv qəddin olaydı, nə bəsrətinlə gozum kur,
+Nə sərv qəddin olaydı, nə bəsrətinlə gözüm kur,
 Nə rüzgari-fəraqində qamətim xəm olaydı!
 
-Nə bəhr olaydı, nə umman, nə boylə goz yaşı cari,
-Nə gül üzündə, ilahi, bu nov-şəbnəm olaydı!
+Nə bəhr olaydı, nə ümman, nə boylə göz yaşı cari,
+Nə gül üzündə, ilahi, bu növ-şəbnəm olaydı!
 
-Nə gül olaydı, nə gülzari-gulşənin dəxi seyri,
-Nə xari-mohnəti-bülbül səninlə möhkəm olaydı!
+Nə gül olaydı, nə gülzari-gülşənin dəxi seyri,
+Nə xari-möhnəti-bülbül səninlə möhkəm olaydı!
 
 Nə Misr olaydı, nə Kənan, nə həzrəti-Yəqub,
 Nə xar olub qəmi-hicranda, qərqi-matəm olaydı!
 
-Nə cah olaydı, nə zindan, nə karvan guzəri,
-Nə Yusifi bu bəlada gorən bir adəm olaydı!
+Nə çah olaydı, nə zindan, nə karvan güzəri,
+Nə Yusifi bu bəlada görən bir adəm olaydı!
 
 Nə bəzm olaydı, nə bazari-Yusif əhvalı,
-Nə rəhguzərdə Züleyxa qəmlə həmdəm olaydı!
+Nə rəhgüzərdə Züleyxa qəmlə həmdəm olaydı!
 
-Nə ah olaydı, nə əfsus, nə parə-parə konul,
+Nə ah olaydı, nə əfsus, nə parə-parə könül,
 Nə Natəvanın, ilahi, həvəsi dəhrəm olaydı

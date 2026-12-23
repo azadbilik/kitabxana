@@ -17,25 +17,25 @@ Varımdı sinədə dərdü qəmi-nəhan, ölürəm,
 Fəda olum sənə, gəl eylə imtəhan, ölürəm.
 
 Fəraqdan gecələr yatmaram səbahə kimi,
-Xəyali-zulfunə bağlı gedibdir can, ölürəm.
+Xəyali-zülfünə bağlı gedibdir can, ölürəm.
 
-Bahari-husnun əra gör necə xəzanəm mən,
+Bahari-hüsnün əra gör necə xəzanəm mən,
 Bahar laləsi tək bağrım oldu qan, ölürəm.
 
-Vərəq-vərəq dilu can hicrin icrə odlaşdı,
+Vərəq-vərəq dilü can hicrin içrə odlaşdı,
 Misali-kəncəfə sədparə oldu can, ölürəm.
 
 O xaki-payini mən aşiyanə etmiş idim,
 Vətəndən ayrı düşüb indi laməkan, ölürəm.
 
-Dedin ki, cək əlini damənimdən, əl cəkdim,
-Tərəhhum eyləmədin axır, ey cavan, ölürəm.
+Dedin ki, çək əlini damənimdən, əl çəkdim,
+Tərəhhüm eyləmədin axır, ey cavan, ölürəm.
 
-Cəkirdim həsrətini, görmədim, xudahafiz!
-Olubdur indi işim naləvu fəğan, ölürəm.
+Çəkirdim həsrətini, görmədim, xudahafiz!
+Olubdur indi işim naləvü fəğan, ölürəm.
 
-Fəda o qamətinə kim, qəza nə xoş cəkmiş,
-Qədər bukub belimi, eyləyib kəman, ölürəm.
+Fəda o qamətinə kim, qəza nə xoş çəkmiş,
+Qədər büküb belimi, eyləyib kəman, ölürəm.
 
-Fəraqdan tukənib tabu taqətim, billah,
-Vüsalə yetməz əlim, zaru Natəvan ölürəm.
+Fəraqdan tükənib tabü taqətim, billah,
+Vüsalə yetməz əlim, zarü Natəvan ölürəm.

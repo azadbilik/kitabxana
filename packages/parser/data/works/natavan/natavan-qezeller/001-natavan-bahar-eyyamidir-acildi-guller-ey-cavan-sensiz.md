@@ -1,7 +1,7 @@
 ---
 slug: natavan-bahar-eyyamidir-acildi-guller-ey-cavan-sensiz
 sourceId: wikisource-az-15655
-titleAz: 'Bahar əyyamıdır, acıldı güllər, ey cavan sənsiz'
+titleAz: 'Bahar əyyamıdır, açıldı güllər, ey cavan sənsiz'
 authorSlug: natavan
 collectionSlug: natavan-qezeller
 originalLang: AZ_LATIN
@@ -15,6 +15,9 @@ status: DRAFT
 ---
 Bahar əyyamıdır, açıldı güllər, ey cavan sənsiz!
 Təəccübdür, nədən divanə olmaz Natəvan sənsiz?
+
+Şamadət eyləyir düşmən mənə hər dəm və hər saət,
+Mərəz artır dəmadəm, varə-varə, hər zaman sənsiz.
 
 Nə ümidim vüsalə, nə fəraqə tabü taqət həm,
 Gözümdə tirəvü tar oldu, billah, bu cahan sənsiz.
