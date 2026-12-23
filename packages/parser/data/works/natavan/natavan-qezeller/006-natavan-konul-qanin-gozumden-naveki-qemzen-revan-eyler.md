@@ -31,11 +31,11 @@ Bəla sərmənzilində gör nə qafil aşiyan eylər?
 Üzün dövründə zülfün küfrə bənzər, tutmuş imanı,
 Hərami xeylini kim böylə gəncə pasiban eylər?
 
-Səba zulfün nəsmin gər aparsa vadiyi-Cinə,
+Səba zülfün nəsimin gər aparsa vadiyi-Çinə,
 Xötən səhrasını mişkin edib ənbərfəşan eylər.
 
 Rəqibim görməsin bir nəşə, ya rəb, cami-işrətdən
-Ki, məndən bisəbəb ol şuxi məstü sərkiran eylər.
+Ki, məndən bisəbəb ol şuxi məstü sərgiran eylər.
 
 Deyirlər: dərdi-eşqin adəm öldürməz, - dürüstdür bu
 Və lakin əmr elər, mən kimi zarü Natəvan eylər.

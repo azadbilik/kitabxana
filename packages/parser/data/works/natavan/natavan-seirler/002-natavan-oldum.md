@@ -14,24 +14,24 @@ status: DRAFT
 Əya Nəvvab, valayi-süxəndan,
 Yetişdi naməniz dilşad oldum.
 Qəmü dərdim firavan idi, amma
-Behəmdüllah genun azad oldu.
+Behəmdüllah künun azad oldum.
 
-Sərasər şeiriniz öz ruyi-hikmət,
+Sərasər şeiriniz əz ruyi-hikmət,
 Qamu məzmunları mehrü məhəbbət,
 Möhübbə rəhmətü ədvanə zillət,
 Bu şirin ləhcəyə mötad oldum.
 
 Sizə lütfi-xuda olsun müraqib,
 Əta qılsun dəxi əla məratib.
-Yetə bədxahə gər, əşhabi-saqib,
+Yetə bədxahə gər, şihabi-saqib,
 Xərab olsam da gər, abad oldum.
 
 Qəmi-əyyamidən çox natəvanəm,
-Əliləm, naxoşam, afsordə canəm,
+Əliləm, naxoşam, əfsürdə canəm,
 Bu tətildən özüm də bədgümanəm.
 Məgər kuhi-qəmə Fərhad oldum.
 
 Unutma sən duadan Natəvanı,
-Əlilü naxoşu əfsordə canı,
-Cənabında səva yoxdur gümanı,
+Əlilü naxoşü əfsürdə canı,
+Cənabından səva yoxdur gümanı,
 Əgər yaddan çıxam bərbad oldum

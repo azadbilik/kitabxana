@@ -22,20 +22,20 @@ Nə gələ başıma, ol zülfi-mütərra gətirir.
 Gül üzün görmək əgər mümkün olaydı bir dəm,
 Hər zaman görmək onu nuri-mücəlla gətirir.
 
-Qaşü göz, novki-mücə fitnə üçün cəm olmuş,
-Ox atıb, tiğ cəkib, hər biri dəva gətirir.
+Qaşü göz, novki-müjə fitnə üçün cəm olmuş,
+Ox atıb, tiğ çəkib, hər biri dəva gətirir.
 
 Könlümü qarət edir eylə ki, tari-zülfün,
 Rumə, sanki həbəşi ləşgəri-yəğma gətirir.
 
-Naqənin varmı şüuru bula aşıq guyin,
+Naqənin varmı şüuru bula aşiq kuyin,
 Onu Məcnunə tərəf cəzbeyi-Leyla gətirir.
 
 Yusifin sanma, dübarə görə Yəqub üzün,
-Mehr bazarına gör getsə, Züleyxa gətirir.
+Mehr bazarına gər getsə, Züleyxa gətirir.
 
 Yusifi Misrdə gər aldı Züleyxa nəqdə,
 Nəqdi-can, aşiq olan, əldə mühəyya gətirir.
 
 Sidqi-qəlb ilə nisar etmiş idin can nəqdin,
-Natəvan, mücdə bu gün qətlinə fərman gətirir
+Natəvan, müjdə bu gün qətlinə fərman gətirir

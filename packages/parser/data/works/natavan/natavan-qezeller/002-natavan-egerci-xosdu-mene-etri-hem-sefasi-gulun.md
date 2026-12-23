@@ -16,26 +16,26 @@ status: DRAFT
 Əgərçi xoşdu mənə ətri, həm səfası gülün,
 Cəfası çoxdu, nə hasil ki, yox vəfası gülün.
 
-Cəfayi-xan görüb köçdü bağdən bülbül,
+Cəfayi-xarı görüb köçdü bağdən bülbül,
 Görən kim oldu bir gülşəndə aşinası gülün?
 
 Xəzanə meyl elədi, almadı vəfa nəzərə,
 Yetişdi bülbülə çox-çox qəmü cəfası gülün.
 
 Tökər sirişk əvəzində gözüm üzə al qan,
-Olubdu çünkü könül zarü mübtelası gülün.
+Olubdu çünkü könül zarü mübtəlası gülün.
 
-Yazılsa nöqtebenöqte, deyilsə hərfbeherf,
+Yazılsa nöqtəbənöqtə, deyilsə hərfbəhərf,
 Qurtarmaz həşrə qədər halü macərası gülün.
 
-Üzari-aline baxdıqca qan olur dillər,
-tiaVıij həddən aşır möhnətü bəlası gülün.
+Üzari-alinə baxdıqca qan olur dillər,
+İlahi, həddən aşır möhnətü bəlası gülün.
 
 Xəta yoluna düşüb bülbülə cəfa qıldı,
-Xətaya saldı özün.aqibət xətası gülün.
+Xətaya saldı özün aqibət xətası gülün.
 
-Cahanda zene qədər olmaz, ey könül, xəndan
-Ki, xuni-bülbül əgər olmasa ğezası gülün.
+Cahanda zərrə qədər olmaz, ey könül, xəndan
+Ki, xuni-bülbül əgər olmasa ğəzası gülün.
 
-Tutardı xuni-cigerden olaydı ger sirab
+Tutardı xuni-cigərdən olaydı gər sirab
 Günəş tək hər tərəfi, Natəvan, ziyası-gülün.

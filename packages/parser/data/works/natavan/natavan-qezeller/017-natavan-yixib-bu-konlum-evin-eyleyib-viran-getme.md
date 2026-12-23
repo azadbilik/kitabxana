@@ -25,20 +25,20 @@ Güman ki, təng ola bu canıma cahan, getmə!
 Boyun bəlasın alım, sərv tək yıxılma, oğul,
 Doyunca görməmişəm, getmə bir zaman, getmə!
 
-Çıxaydı kaş gözüm, görməyeydi hicranın,
+Çıxaydı kaş gözüm, görməyəydi hicranın,
 Ölüncə, bil, edərəm naləvü fəğan, getmə!
 
-Səbahədək oturub çəkmişəm cəfalerini,
-oyum bərabərisən indi, elaman, getme!
+Səbahədək oturub çəkmişəm cəfalərini,
+Boyum bərabərisən indi, əlaman, getmə!
 
-Yəqinen, əl çəkəcək dostü aşinalərdən,
-Kimi düşəcək çöllərə aman, getmə!
+Yəqinən, əl çəkəcək dostü aşinalərdən,
+Dəli kimi düşəcək çöllərə anan, getmə!
 
-Səninlə kim, açılıb qəlbimin şükufeleri,
-Ümvət eylə, əzizim, edib xəzan, getmə!
+Səninlə kim, açılıb qəlbimin şükufələri,
+Mürüvvət eylə, əzizim, edib xəzan, getmə!
 
 Di yumma gözlərini, qoy görüm doyunca səni,
-Özümə cari edib eşk, hem rəvan, getmə!
+Gözümdə cari edib əşk, həm rəvan, getmə!
 
-Tərehhüm eyle mənə, dərdü mehnətim çoxdur,
-Qoyub bu hicri-bela içrə Natəvan, getmə!
+Tərəhhüm eylə mənə, dərdü mehnətim çoxdur,
+Qoyub bu hicri-bəla içrə Natəvan, getmə!
