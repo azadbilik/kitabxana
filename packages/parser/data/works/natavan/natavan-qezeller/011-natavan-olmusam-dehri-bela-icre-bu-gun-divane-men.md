@@ -17,7 +17,7 @@ Olmuşam dəhri-bəla içrə bu gün divanə mən,
 Varmadım meyxanəyə, sındırmadım peymanə mən.
 
 Əhdlərdən keçmədim, peymanlər sındırmadım,
-Lacərəm bimehrlə tək, olmuşam əfsanə mən.
+Lacərəm bimehrlər tək, olmuşam əfsanə mən.
 
 Tərki-gülzar etmişəm, bülbül kimi mən, ey rəqib,
 Aqibət bir guşə içrə gəlmişəm əfqanə mən.
@@ -28,7 +28,7 @@ Hər tərəf seyr eylədim, düşdüm əcəb hicranə mən.
 Qəm yükün çəkməkdən, ey dil, bir dəm azad olmadım,
 Hərçi cəhd etdim, nə hasil, yetmədim cananə mən.
 
-Duş gördüm kim, gəlibsən gülbeyi-ehzanıma,
+Duş gördüm kim, gəlibsən külbeyi-ehzanıma,
 Ol zaman nəzr eylədim canü dilim qurbanə mən.
 
 Görməyim düşvardır, vallah, səni, bil, ey rəqib,
