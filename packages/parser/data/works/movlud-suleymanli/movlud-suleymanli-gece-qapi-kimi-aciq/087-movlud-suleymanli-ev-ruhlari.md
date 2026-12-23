@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1425-Gece_Qapi_Kimi-Ach-Movlud_Suleymanli-2011-142s.pdf#page=116
 status: DRAFT
 ---
-Tələbə vaxtı indiki Ermənistan ərazisindəki Qaraxaç (Qarakas) yaylalarından yazdığım yazını itirmişdim. İyirmi-iyirmibəşillik bir keçmişdən ürəyimə yazının nisgili sızırdı... İmkan düşdükcə axtarırdım. Axır ki uzun illərdən sonra tapdım. Xeyli vaxt keçmişdi, içimdə də, çölümdə də çox şeylər dəyişmişdi, amma yazıda toxunduğum dərd dəyişməmişdi; dərd dərddi, dərdin ağıqarası olmur, təzəsiköhnəsi olur...
+Tələbə vaxtı indiki Ermənistan ərazisindəki Qaraxaç (Qarakas) yaylalarından yazdığım yazını itirmişdim. İyirmi-iyirmibeşillik bir keçmişdən ürəyimə yazının nisgili sızırdı... İmkan düşdükcə axtarırdım. Axır ki uzun illərdən sonra tapdım. Xeyli vaxt keçmişdi, içimdə də, çölümdə də çox şeylər dəyişmişdi, amma yazıda toxunduğum dərd dəyişməmişdi; dərd dərddi, dərdin ağı-qarası olmur, təzəsi-köhnəsi olur...
 
 Bu köhnə dərdin bugünkü, yəni təzə havasından da çilədim bir az, bir də adını dəyişməli oldum. Əvvəlki adı “Evimiz haqda nağıl”dı.
 
@@ -24,13 +24,13 @@ Dərdin tanış gəlməyi necə olur?!
 Yəni dərd ağrısıyla yada düşər, dərdi ağrısıyla tanıyarlar. Bu ağrını da tanıdım, bu dərdin də kökü tanışdı. Ağlım kəsəndən bəri göynərtisini çox yaşamışam. Bu, yurd ağrısıdı.
 Ağrını içimizdə gəzdirə-gəzdirə qorxaqlıq deyim, kütlük, köləlik, ürək açıqlığı, yoxsa adicə, ah, deyim, ah, deyirəm... -Ah,- dedik, yurdlarımızı, torpaqlarımızı itirdik, yurdlar yağılara qaldı.
 
-Bizim xasiyyətimizdəxarakterimizdə köləlik çalarları yoxdu, kinsiz-hikkəsiz, nifrət etməyi, bicliyi, şeytanlığı, ara qarışdırmağı, alt-danaltdan birləşməyi, iş görməyi bacarmayan xalqıq. Nə dedilər, inandıq, hara dedilər, üz tutduq, “...yalan aparar, qaytarmaz...” Biz belə qayıtdıq. İtkilərimiz böyük, qazandıqlarımız az, əli boş, düşüncəsi qanlı...
+Bizim xasiyyətimizdə-xarakterimizdə köləlik çalarları yoxdu, kinsiz-hikkəsiz, nifrət etməyi, bicliyi, şeytanlığı, ara qarışdırmağı, altdan-altdan birləşməyi, iş görməyi bacarmayan xalqıq. Nə dedilər, inandıq, hara dedilər, üz tutduq, “...yalan aparar, qaytarmaz...” Biz belə qayıtdıq. İtkilərimiz böyük, qazandıqlarımız az, əli boş, düşüncəsi qanlı...
 
 Beləcə, 1967-ci ildə yazdığım yazını 1993-cü ildə “Ev ruhları” adıyla bir də işlədim, Sizə təqdim etməyi gərəkli bildim...
 
 Şəhərin uca binalarının arasında heç nə anlatmayan, heç nə deməyən bu səs-küyün içində yığılıb, sıxılıb bir qırıq olmuşam; kəndimizi xatırlayıram. Kəndimizin kişiləri bircə evlərinin görünüşündə-görkəmində gözlərimin önünə gəlir... Bu, mənim uşaqlıq xasiyyətimdi: evi yiyəsinə oxşadıram, hələ ayaqqabılarını da... Gerçəkdi hər halda, boş yerə deməyiblər ki, mal yiyəsinə oxşayar.
 
-Kəndimiz gözlərimin önündədi, darıxa-darıxa, rıxa, qəribşəyə evimizi xatırlayıram. Atam davaya gedib, qayıtmayıb. Atamın üzünü görməmişəm, ona görə də evimizi babama oxşadıram...
+Kəndimiz gözlərimin önündədi, darıxa-darıxa, qəribsəyə-qəribsəyə evimizi xatırlayıram. Atam davaya gedib, qayıtmayıb. Atamın üzünü görməmişəm, ona görə də evimizi babama oxşadıram...
 
 Babamın üzüylə üz gətirən, otu, çiçəyiylə söz gətirən, suyu, bulağıyla göz gətirən, kökü içimdən bitən yurdum. Ağ qarda – göy buzda itən yurdum, yumdum gözlərimi, səni gördüm... Dağların ucalığında, suların aydınlığında, yemlikdə, yarpızda qalan,
 
@@ -96,7 +96,7 @@ Hər cücə bir baş daşının
 yanında durub adam çağıracaydı...
 Hələlik dərə xəlvətdi, tülkülər bəy,
 Yurdda kölgələr qaynaşırdı.
-Soysoy olmuşdu, toy,
+Soy-soy olmuşdu, toy-toy,
 yel vururdu, yengələr oynaşırdı...
 Biz evimizlə tutduq ələ,
 – Ya lələ, – dedik,
@@ -116,7 +116,7 @@ luna. Bura qançanağı ...
 Ağrıdağdı...
 Qarakəlləoğlu qoyun otarırdı bizdən aralı,
 Qoyun deyildi otardığı, ağrılarıydı,
-Sərmişdi güneyə ağlıqaralı...
+Sərmişdi güneyə ağlı-qaralı...
 Evimiz onu səslədi:
 –Yurdun qaz örüşüymüş, Qarakəlləoğlu,
 yol azığın yoxmu?
@@ -332,7 +332,7 @@ Millət axı öz abrına bükülər.
 Abır da tarixdi, tarixi də bilmədikləri üçün onun-bunun gözünə kül üfürə-üfürə çırt atırdılar.
 Yenə var gücümlə qışqırdım...
 – Eheeeey...! Aslanların mahnısını bilən var-mı?!
-Gəlib əlimnənayağımnan yapışıb yelədilər. Yellədilər yellədilər, dayanıb yuxarı bax-dılar. Yuxarıdan səs gəldi:
+Gəlib əlimnən-ayağımnan yapışıb yellədilər. Yellədilər yellədilər, dayanıb yuxarı bax-dılar. Yuxarıdan səs gəldi:
 – Aparın, köpəklərə atın, çox aslan, aslan deyir, atın, deyin – Tanrı dağları köpəklərin qarnındadı, köpəklər yeyib Tanrı dağlarını, get axtar!
 Qanlı bir ağız yaddaşımda mahnı oxumağa başladı...
 
