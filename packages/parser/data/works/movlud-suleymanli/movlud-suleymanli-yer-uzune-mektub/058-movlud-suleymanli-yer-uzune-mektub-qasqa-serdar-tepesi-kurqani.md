@@ -48,23 +48,23 @@ Bununla belə klassik yaradıcılığımızda da ayrıca Azərbaycana aid əsər
 
 mənbələrdə adı çəkilib, vəssalam. Belə də olmalıydı; min illiklər boyu indiki biz, yəni müasir azərbaycan türkləri bir zamanların imperatorluqlarını idarə edən güc birləşmələrinin tərkib hissəsi idik, ara-sıra bu şəkildə də xatırlanırıq... Tarixin müxtəlif dövrlərində, hətta b.e. öncə minilliklərdə müstəqil dövlətlər kimi mövcud olmuşuq. Quttubilər, lullubilər, Midiya-Maday,
 
-Xəzər İmperatorluğu, Alban dövləti, Qafqaz sonuncu imperatorluğumuz olan Səfəvilər dövlətidir ki, bəzi tarixi qaynaqlarda adına Qızılbaş Midiyası və yaxud Kiçik Midiya da deyilib. Məqsədim bütün bunlar haqda yazmaq deyil. Yalnız onu qeyd etmək istərdim; bu qədər imperatorluqlardan indiyə çox az iz qalıb, daha doğrusu, o çağlardan qalan izləri itirməyə, məhv etməyə niyə məcbur olmuşuq...
+Manna, Atrapatena, Xəzər İmperatorluğu, Alban dövləti, Qafqaz Albaniyası... sonuncu imperatorluğumuz olan Səfəvilər dövlətidir ki, bəzi tarixi qaynaqlarda adına Qızılbaş Midiyası və yaxud Kiçik Midiya da deyilib. Məqsədim bütün bunlar haqda yazmaq deyil. Yalnız onu qeyd etmək istərdim; bu qədər imperatorluqlardan indiyə çox az iz qalıb, daha doğrusu, o çağlardan qalan izləri itirməyə, məhv etməyə niyə məcbur olmuşuq...
 
-Amma bir gerçəyi dərk etməliyik ki, bizi əhatə edən qonşu xalqların dünyagörüşündə, yaşam tərzində, danışdığı dildə, geydiyi geyimdə, yediyi yeməkdə özünü göstərən izimiz, dəyərlərimiz, bir sözlə Böyük təsirimiz düşünürəm ki, elə o çağların, islamdan öncəki zamanların təsiridir. Bunu bu gün qazandığımız Müstəqillik dövrümüzdə anlamalıyıq. Bu danılmaz faktdır ki, uzun yüzilliklər, minilliklər boyu islam dininin təsiri altında yaşadıq və yaşamaqdayıq. Təsir
+Amma bir gerçəyi dərk etməliyik ki, bizi əhatə edən qonşu xalqların dünyagörüşündə, yaşam tərzində, danışdığı dildə, geydiyi geyimdə, yediyi yeməkdə özünü göstərən izimiz, dəyərlərimiz, bir sözlə Böyük təsirimiz düşünürəm ki, elə o çağların, islamdan öncəki zamanların təsiridir. Bunu bu gün qanlar bahasına qazandığımız Müstəqillik dövrümüzdə anlamalıyıq. Bu danılmaz faktdır ki, uzun yüzilliklər, minilliklər boyu islam dininin təsiri altında yaşadıq və yaşamaqdayıq. Təsir
 
-yaşamaqla təsir etmək mümkün olsa da çətin məsələdir. Bu da faktdır!
+altda yaşamaqla təsir etmək mümkün olsa da çətin məsələdir. Bu da faktdır!
 
 Bu da faktdır ki, mübarək islam dinini anlayıb, sevib ruhumuzla itaət etsək də bilməliyik ki, biz bir xalq kimi iclam dininə qədər də yüksək səviyyələr yaşamışıq, istər siyasi, istər ictimai mənalarda, yaşayıb yaratmışıq, yaratdıqlarımızla istilalarda
 
-batmaqdan qorunub yad tapdağından sağ-əsən çıxmışıq...
+itib-batmaqdan qorunub yad tapdağından sağ-əsən çıxmışıq...
 
-Bu mövzu da yer üzünə yazılası çox vacib məktub-ki, hələ də yolunu gözləyir. Doğrudan da adına istila desək də MÜBARƏK İSLAM DİNİ TÜRK DÜNYASINA,-türk olaraq harda varıq ora, özüylə gətirdiyi tarixi yeniliklərlə bizi istədiyi şəkildə dəyişə-dəyişə yaşadı və indi də yaşamaqdadır. Yeniliklərsə köhnəliyi məhv etməsə, ayağını olanların xarabalıqları üzərinə qoymasa yaşamır. İslam dini istila kimi gəlsə də işıq, hava, su təki hamımızın ola bildi, çünki o da təbiyət hadisəsiydi, o da varlıqdan doğmuşdu, minilliklər boyu yaratdığımız mədəniyyət qatlarını da öz içinə alıb gücləndi, mahiyyətimizdə, mənamızda bizim üçün doğma olsa da özünə yad olan və yad görünən hər şeyi dəyişdi, düşüncəmizdən tutmuş adımıza, geyimimizəcən dəyişdi.
+Bu mövzu da yer üzünə yazılası çox vacib məktublardandır ki, hələ də yolunu gözləyir. Doğrudan da adına istila,-dini istila desək də MÜBARƏK İSLAM DİNİ TÜRK DÜNYASINA,-türk olaraq harda varıq ora, özüylə gətirdiyi tarixi yeniliklərlə bizi istədiyi şəkildə dəyişə-dəyişə yaşadı və indi də yaşamaqdadır. Yeniliklərsə köhnəliyi məhv etməsə, ayağını olanların xarabalıqları üzərinə qoymasa yaşamır. İslam dini istila kimi gəlsə də işıq, hava, su təki hamımızın ola bildi, çünki o da təbiyət hadisəsiydi, o da varlıqdan doğmuşdu, minilliklər boyu yaratdığımız mədəniyyət qatlarını da öz içinə alıb gücləndi, mahiyyətimizdə, mənamızda bizim üçün doğma olsa da özünə yad olan və yad görünən hər şeyi dəyişdi, düşüncəmizdən tutmuş adımıza, geyimimizəcən dəyişdi.
 
-Bütün bunlarla yanaşı dini baxışlarımız demək olar Tanrıçılığın əsaslarından o qədər də yayınmadı. Tanrıçılığın sağlam anlayışlarını, tanrıçılıqla bağlı inanclarını qoruyub saxladı. Tanrıya necə inanırdısa Allaha da elə inandı. Tanrıçılığa görə Su onun and yeriydi, Ucalıq and yeriydi; məsələn, uca dağlara tıapınmağı vardı, görəndə bağır basıb baş əyirdi. İslamı qəbul edəndən sonra isə əlini yzünə çəkib salavat çevirdi... Ona elə gəldi əslində heç nə dəyişməyib
+Bütün bunlarla yanaşı dini baxışlarımız demək olar ki, Tanrıçılığın əsaslarından o qədər də yayınmadı. Tanrıçılığın sağlam anlayışlarını, tanrıçılıqla bağlı inanclarını qoruyub saxladı. Tanrıya necə inanırdısa Allaha da elə inandı. Tanrıçılığa görə Su onun and yeriydi, Ucalıq and yeriydi; məsələn, uca dağlara tıapınmağı vardı, görəndə bağır basıb baş əyirdi. İslamı qəbul edəndən sonra isə əlini yzünə çəkib salavat çevirdi... Ona elə gəldi əslində heç nə dəyişməyib
 
-sadəcə adı dəyişib, vəssalam...Amma hər halda Tanrıyla Allahın arasında az da olsa fərq vardı, o fərqi
+YARADANIN sadəcə adı dəyişib, vəssalam...Amma hər halda Tanrıyla Allahın arasında az da olsa fərq vardı, o fərqi
 
-yox, ruhuyla hiss etdiyinə görə bütün bunları yaşada bildi, indi də yaşatmaqdadır...
+Xalq elmi izahlarla yox, ruhuyla hiss etdiyinə görə bütün bunları yaşada bildi, indi də yaşatmaqdadır...
 
 Ustad aşıq Hüseyn Saraclını da yuxarıda ona görə xatırladım...Məlumdur ki, vaxtın müəyyən vaxtlarında islam dini tərəfindən çalıb oxumaq, aşıqlıq eləmək qadağan olundu; dediyim fərq bu cür məsələlərdə, mənalardaydı. Bu fərqlərsə islam dininin kökündən-mahiyyətindən yox, bizi sevməyən hər hansı bir din xadimindən gəlirdi...
 

@@ -14,32 +14,32 @@ status: DRAFT
 ---
 Günlərin birində eşitdim ki, aşıq dostum evlənib, ayınnan-uyunnan da(şey-şüy)alıb getdim təzə ailənin “gördüsünə”. Xoş-beş, ordan-burdan, anrıdan-bəridən, hancarısan, necəsən? Gəlinin ayağı sayalı, başı dövlətli, dırnağı bərk olsun, qulluğu-zadı necədi, göntöy, söz
 
-Pah, dediyimə peşiman olmadımmı? “Dəli qızın dərdi varmış” dost dediyim Aşıq cumub sazı götürmədimi? Balaca daxmada özünə yr eləyib:
+qaytaran deyil ki? Pah, dediyimə peşiman olmadımmı? “Dəli qızın dərdi varmış” dost dediyim Aşıq cumub sazı götürmədimi? Balaca daxmada özünə yr eləyib:
 
-deyim, söznən deyə bilmərəm.
+-Qulaq as, -dedi, -saznan deyim, söznən deyə bilmərəm.
 
 Arvad aldım, bir ev qurdum özümə,
 Küllüklərin külü yağdı gözümə.
 On dörd put buğdanı verib özümə,
 Yeyib içər, yenə doymadım deyər.
 
-Dedim, əl saxla, ayıbdı, təzə gəlindi, eşidər, peşiman eləmə məni. Kimə deyirsən?! Saz sinəsində bir də dövran as, dedi, xəbərdən xəbərin yoxdu sənin:
+Dedim, əl saxla, ayıbdı, təzə gəlindi, eşidər, peşiman eləmə məni. Kimə deyirsən?! Saz sinəsində bir də dövran vurub,-Qulaq as, dedi, xəbərdən xəbərin yoxdu sənin:
 
-evə dirəkdi,
+Dedim allam, yıxıq evə dirəkdi,
 Nə biləydim bir açılmaz kələkdi.
 Hər öynədə yeddi qazan xörəkdi,
 Soruşsan neçədi, saymadım deyər.
 
-yaxşı qarşılamadın, qonağı gileylə qarşılamazlar.
+Dedim, -məni yaxşı qarşılamadın, qonağı gileylə qarşılamazlar.
 
-al cavabını:
+Dedi, -soruşmusan al cavabını:
 
 Duran kimi qonşularnan dalaşar,
-təki al qanına bulaşar.
-əl-ayağa dolaşar,
+Xoruz təki al qanına bulaşar.
+Qab-qacağı əl-ayağa dolaşar,
 Üç ay keçib hələ yumadım deyər.
 
-Çəkilib durdum qıraqda: “Özü bilən məsləhətdi, yəqin nece deyir elədi” fikirləşdim. Elə bu vaxt gəlin o biri otaqdan güllə kimi çıxdı, boynuma alım ki, hələ bu belə qorxmamışdım. İrəli yeriyib sazı ərinin əlindən alıb:-Qonaq qardaş, bir mənim də dərdimə qulaq as!
+Çəkilib durdum qıraqda: “Özü bilən məsləhətdi, yəqin nece deyir elədi” fikirləşdim. Elə bu vaxt gəlin o biri otaqdan güllə kimi çıxdı, boynuma alım ki, hələ bu vaxtacan belə qorxmamışdım. İrəli yeriyib sazı ərinin əlindən alıb:-Qonaq qardaş, -dedi, - bir mənim də dərdimə qulaq as!
 
 Cəhrə deyib bəyi-bəyir bəyirdim,
 Iyə, tağalağa, muma səyirdim.

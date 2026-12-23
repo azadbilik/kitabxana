@@ -17,7 +17,7 @@ Heyva nara bağlıdı.
 Viran qalmış mahnının
 Hamsı yara bağlıdı.
 
-dam üstədi,
+Damları dam üstədi,
 Qırğısı qol üstədi.
 
 Suya hardan gedim mən,

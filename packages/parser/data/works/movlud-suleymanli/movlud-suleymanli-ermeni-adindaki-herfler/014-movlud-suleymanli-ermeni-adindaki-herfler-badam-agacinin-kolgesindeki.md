@@ -15,17 +15,17 @@ status: DRAFT
 ---
 Ermənistanın bu ucqar dağ rayonunda akademik Balacahunlunu yenidən xatırladığıma görə yoruldum elə bil, yaddaşımda, düşüncəmdə hər şey bir-birinə qarışdı ... Onun kasıbçılıq yağan sirli görkəmini düşüncəmdən çıxara bilmədim...
 
-“ -...otuz yeddinci ildə türk dediyi
+“ -...otuz yeddinci ildə özünə türk dediyi
 
 atamı sürgün elədilər. – Balacahunlu badam ağacının dibində gözləri yaşara-yaşara deyirdi, - səhər tezdən aparmışdılar, axşamayaxın gətirdilər,
 
-sağ yer yox idi, qan içindəydi. Gözlüklü, yekəpər kişi:
+üz-gözündə sağ yer yox idi, qan içindəydi. Gözlüklü, yekəpər kişi:
 
 -Buyur görək, - dedi atama, - indi biz sənin ailənə nə deyək, türk ailəsi, yoxsa...?!
 
--Bu ailə də Şura hökümətinin ailələrindən biridi, azad azad vətəndaşlarıdı, necə istəyərsiz elə də deyərsiz, hansı millətin adını istəyərlər, o adı da götürərlər, sizin sağlığınıza da işlədərlər, -
+-Bu ailə də Şura hökümətinin ailələrindən biridi, azad ölkənin azad vətəndaşlarıdı, necə istəyərsiz elə də deyərsiz, hansı millətin adını istəyərlər, o adı da götürərlər, sizin sağlığınıza da işlədərlər, -
 
-qan içində gözlənilmədən qəh-qəhə çəkib güldü.-
+üzü-gözü qan içində gözlənilmədən qəh-qəhə çəkib güldü.-
 
 Ancaq mən türkəm, yoldaş Nersesyan, sən nə qədər ermənisənsə mən də o qədər türkəm!
 
@@ -34,13 +34,13 @@ dinməz-söyləməz bizi qanadının altına alıb,
 
 tərpənmir, amma içindən- içindən titrəyir, anama sarmaşıb biz də titrəşirik, ailəmizin içindən hıçqırtı səsi gəlir. İki qardaşıq, böyüyü mənəm, balacası
 
-anamın qarnına sıxıb. Atam bizə baxmır, bizə olsa da elə bil görmür bizi...Atamın yoldaş
+üzünü anamın qarnına sıxıb. Atam bizə baxmır, üzü bizə olsa da elə bil görmür bizi...Atamın yoldaş
 
 Nersesyan, dediyi erməni elə qışqırır, elə bil atamı yox, onu dı yürlər. Yaxınlaşıb çənəmin altından tutdu. Atam əllərini mənə doğru elə uzatdı ki, elə bil, qucağıma gəl, deyəcəydi:
 
 -Hə, o, azərbaycanlıdı, yoldaş Nersesyan, o, türk deyil... ola bilməz də heç, nə yaşı var ki, onun...türk olsun. - Atamın səsi dəyişmişdi, içi xırıltıyla
 
-doluydu, gözləri dikilib, demək istədiyini ifadə etdiyi get-ğedə böyüyür.
+doluydu, gözləri üzümə dikilib, demək istədiyini ifadə etdiyi get-ğedə böyüyür.
 
 Mən onu anlayıb:
 
@@ -56,20 +56,20 @@ danışmayacaq...Amma o gün, yəni, 1937- ci ilin payız aylarından birində a
 
 Nersesyanın əlindən yapışıb dodaqlarına
 
-sıxdı ...bununla da anasını, balaca qardaşını, bir də sürgündən, bəlkə də qurtardı ...
+sıxdı ...bununla da anasını, balaca qardaşını, bir də özünü sürgündən, bəlkə də ölümnən qurtardı ...
 
 Axırıncı kursun imtahanlarını verib universitet həyatıyla vidalaşırdıq. Akademik Balacahunlu o boyda tələbənin içindən bir məni bağına dəvət etdi. Bağ o qədər təntənəliydi ki, mən baxa- baxa
 
-qalmışdım. “Əgər Balacahunlunun belə imkanları varmışsa niyə belə sınıq, belə fağır aparır,” deyə düşündüm. Badam ağacının altında
+qalmışdım. “Əgər Balacahunlunun belə imkanları varmışsa niyə özünü belə sınıq, belə fağır aparır,” deyə düşündüm. Badam ağacının altında
 
-oturmuşduq, mən nlıq içindəydim, Balacahunlunun bu qanlı tarixcəsini dinləyəndən sonra lap
+üz-üzə oturmuşduq, mən çaşqınlıq içindəydim, Balacahunlunun bu qanlı tarixcəsini dinləyəndən sonra lap
 
-b qaldım:
+çaşıb qaldım:
 
 -Məni bağışlayın,-dedim,- müəllim!
 
 -Sən də məni bağışla... – dedi Balacahunlu, - bu beş ildə bir yerdə yol gedə bilmədim səninlə, şox şeyi düz deyirdin, mənim yazdığım tarix də
 
-bənzəyir, mən erməni əlinnən adamam,
-necəydiksə bu xalqın tarixini də o cür
+özümə bənzəyir, mən erməni əlinnən öpmüş adamam,
+özümüz necəydiksə bu xalqın tarixini də o cür
 yazdıq...”

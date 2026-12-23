@@ -34,42 +34,42 @@ Sağın qurtarandan sonra quzuçunu səsləyirlər. Niyəsə quzuçunu adıyla �
 
 Mindən çox sağmalı, yəni ana qoyunu olan sürünü becərmək, bəsləmək çətin-ağır sayılır, ən yaxşısı beş yüz sağmalı olan sürüdü. Bu sayı döndərmək, qatdamaq, becərmək asandı.
 
-Sağın qurtaranda Quzuçunu səsləyirlər. Quzuçu quzunu səsə gətirir; beş yüz ananın beş yüzdən balası bir-birinin səsinə qaçırlar. Gözləri ayaqlarının altını seçmədiyi nə qoyun, nə quzu bir-birini görmür, ancaq səsi tanıyırlar; hərə doğma səsinə doğru qaçır... Beləcə yaylaq diliylə desək, böyük tapışma (Türkiyə türkcəsində buluşma) anları
+Sağın qurtaranda Quzuçunu səsləyirlər. Quzuçu quzunu səsə gətirir; beş yüz ananın beş yüzdən çox balası bir-birinin səsinə qaçırlar. Gözləri ayaqlarının altını seçmədiyi nə qoyun, nə quzu bir-birini görmür, ancaq səsi tanıyırlar; hərə öz doğma səsinə doğru qaçır... Beləcə yaylaq diliylə desək, böyük tapışma (Türkiyə türkcəsində buluşma) anları
 
 yaşanır. Ana balanın, bala ananın səsini aramağa başlayır. Bu yaşıma qədər dünyanın heç bir
 
 yanında buna bənzər mənzərə görmədim. Bir daha görməyəcəyim duyğusu daha kədərlidir. Sürü -qoyun hər yerdə var, amma o yaylaqlar, o adətlər, o
 
-düzənlər ki, indi mən təsvirini verməyə şı ram, işğal altındadır. Ermənilər Rus-Sovet hərbi
+düzənlər ki, indi mən təsvirini verməyə çalışıram, işğal altındadır. Ermənilər Rus-Sovet hərbi
 
 qüvvələrinin köməyiylə ələ keçirti, indi Türkiyə
 sərhəddi boyu o yaylaqlarda rus hərbi düşərgəsi
 
 yerləşdirilib. Qrda heç kəs yaşamır; yaylaqlar da yaşamır, dağlar da yaşamır. Orda indi dağları dağ kimi görən yoxdur, daş-torpaq yığını kimi görən var. Dağlar ordakı lara ona görə lazımdır ki, arxasında gizlənsinlər, ya da ayaqlarının altına qoyub
 
-çıxsınlar ki, görsünlər, türklər hardadır... Beləcə, orda hər şey səssizlik içində qaldı, lal-kar. Yaylaqlar həyatını itirdi, bulaqlar adını ... Türklərin
+üstünə çıxsınlar ki, görsünlər, türklər hardadır... Beləcə, orda hər şey səssizlik içində qaldı, lal-kar. Yaylaqlar həyatını itirdi, bulaqlar adını ... Türklərin
 
-düşüncəsində, anlayışı nda gözdən axan yaş su olmadığı kimi, bulaqlardan axan da su deyil... Təbiətlə duranlar, təbiətlə istədiyi təki rəftar edənlər bu hissləri yaşamazlar.
+düşüncəsində, anlayışı nda gözdən axan yaş su olmadığı kimi, bulaqlardan axan da su deyil... Təbiətlə üzə duranlar, təbiətlə istədiyi təki rəftar edənlər bu hissləri yaşamazlar.
 
 ***
 
 Yaylaq həyatı haqqındakı söhbətimə
 
-qayıdıram.1950-ci illərə qədər yaylaqda heç nə dəyişməmişdi, min il bundan qabaq neceydisə eləydi. Minilliklər boyu quzular əmiş zamanı anasına tərəf nece qaçırdısa indi də elə qaçırdı ... Xalq arasında buna “sərdən sürmək” də deyilir. Sərdən sürmək beş yüz quzunun hamısının anasını tapmağıdı . Bu boyda səsin içində anasını
+qayıdıram.1950-ci illərə qədər yaylaqda heç nə dəyişməmişdi, üç min il bundan qabaq neceydisə eləydi. Minilliklər boyu quzular əmiş zamanı anasına tərəf nece qaçırdısa indi də elə qaçırdı ... Xalq arasında buna “sərdən sürmək” də deyilir. Sərdən sürmək beş yüz quzunun hamısının öz anasını tapmağıdı . Bu boyda səsin içində anasını
 
-tapmayanlar olur, Sərdənçi ananı balaya
+tapmayanlar çox olur, Sərdənçi ananı balaya
 
-qovuşdurana deyirlər. Quzular da qoyunlar da Sərdənçiyə bir-birini bulmayanda onun yanından ayrılmırlar; Sərdənçi onların hamısını bir-birinə qovuşdurur, bununla da ətrafa səssizlik kür, yaylağa bu səssizlik də böyük
+qovuşdurana deyirlər. Quzular da qoyunlar da Sərdənçiyə öyrəşdiyindən bir-birini bulmayanda onun yanından ayrılmırlar; Sərdənçi onların hamısını bir-birinə qovuşdurur, bununla da ətrafa səssizlik çökür, yaylağa çökən bu səssizlik də böyük
 
 qovuşmanın, -tapı şmanın yaratdığı mərhəmət, dinclik duyğusundan, yağışın yağıb kəsdiyi kimi təbiət hadisəsindən başqa bir şey deyil.
 
 Ustadlar deyər: Qoyunu nece sağırsan sağ, balasına süd saxlayacaq. obanlar bir-birinə bunu da deyərlər: Səhərdən deyirdin başım ağrıyır, sərdənə çıx, ağrın kəssin...
 
-Sərdəndən sonra dələmə tutmaq vaxtı gəlib r. Qoyun sağıldı qca südü süzüb palıd çəlləklərə doldururlar. Bu işi də ən Sərdənçi görür.
+Sərdəndən sonra dələmə tutmaq vaxtı gəlib çatır. Qoyun sağıldı qca südü süzüb palıd çəlləklərə doldururlar. Bu işi də ən çox Sərdənçi görür.
 
-obanların hazırladığı dələmə mayası olur: dəqiq yadımda qalmayıb, qoyunun qursağı yla hansı turşunusa qatıb düzəldirdilər, bununla da çəlləkdəki südü mayalayıb uyuyşmağa (məktubda “üyüşməyə” yazılmışdı ) qoyurlar...
+obanları n özünün hazırladığı dələmə mayası olur: dəqiq yadımda qalmayıb, qoyunun öz qursağı yla hansı turşunusa qatıb düzəldirdilər, bununla da çəlləkdəki südü mayalayıb uyuyşmağa (məktubda “üyüşməyə” yazılmışdı ) qoyurlar...
 
-Min-min illər qabaq bərə, bərəçi nə demək idisə indi də o demək idi. Sağın növləri; oyşar, çırtma sağım, təkməmə sağım indi də vardı . Dələməni indi də, yəni min ildən sonra da palıd çəlləkdə ağ yapıncıya büküb “qımqı nı ”yla yatırdırdı lır ki, uyuşsun:
+Min-min illər qabaq bərə, bərəçi nə demək idisə indi də o demək idi. Sağın növləri; oyşar, çırtma sağım, təkməmə sağım indi də vardı . Dələməni indi də, yəni üç min ildən sonra da palıd çəlləkdə ağ yapıncıya büküb “qımqı nı ”yla yatırdırdı lır ki, uyuşsun:
 
 Qum kimi quyrul, yat,
 Saman kimi soyrul, yat.
@@ -79,15 +79,15 @@ Sayaçı gəlib saya gəlib,
 Yel babası paya gəlib,
 Sən də gəl... Sən də gəl!
 
-Sayaçı da elə bu vaxt gəlib çıxır, elə gendən-genə oyununu oynamağa, -zarafata başlayır.
+Sayaçı da elə bu vaxt gəlib çıxır, elə gendən-genə öz oyununu oynamağa, -zarafata başlayır.
 
 -Gəl, dələmə ye, -deyirlər.
 
 Sayaçı :
 
--Yemirəm, -deyir, -sizin bərəkətin ac gedəcəm.
+-Yemirəm, -deyir, -sizin bərəkətin üstünnən ac gedəcəm.
 
--Niyə ac gedəcəksən? -deyir, Bilirlər ki, Sayaçı zarafat eləyir.
+-Niyə ac gedəcəksən? -deyir, çobanlar. Bilirlər ki, Sayaçı zarafat eləyir.
 
 -Heç nə bişirməmisiz, -deyir Sayaçı .
 
@@ -147,16 +147,16 @@ Kök qoyunlar həmişə sürüdən aralı yatar. Ona görə də canavar gələnd
 
 Bu hissləri-duyğuları “Erməni adındakı hərflər” romanında geniş, təfərrüatıyla işləmişəm. Indi daha uyğun, daha yaxın söz tapa bimədiyim üçün o zamanlar yazdığım “Yarpaqsızlıq” poyemasından bir parçanı diqqətinizə çatdırmaq istəyirəm.
 
-Kimə axır mız, görəsən?
+Kimə axır çayımız, görəsən?
 Görəsən, körpüsündən keçilirmi?
 Səhəng salını rmı,
 arat alınırmı görəsən...?
 Görəsən, suyu içilirmi?
 
 Əslində atıb getdiyimiz
-Ellərin səsini axır, mız...
+Ellərin səsini axır, çayımız...
 
-başından ayağı nacan ayrılığı mızdı, ardımızca balıq kimi baxır, mız.
+başından ayağı nacan ayrılığı mızdı, ardımızca balıq kimi baxır, çayımız.
 
 Axır, ağzı ayrıq dərələrdə
 
@@ -169,17 +169,17 @@ Biz də axdıq, xəcalət təri kimi
 
 Yuxularımız daşlara dolaşır orda...
 
-Göy gözlərini döyür quşlar, mat- məətəl...
+Göy üzündə gözlərini döyür quşlar, mat- məətəl...
 
 Daha dağlarıaşmı r yoxuşlar,
 qanrılıb geri baxır:
 
 -Gəəəl...!
 
-zünü qayadan atdı,
+Özünü qayadan atdı,
 yurdda qalan at da...
 
-Qızlarıyla qəsd etmiş
+Qızlarıyla özünə qəsd etmiş
 Gültəkin ana kimi...
 
 İtimiz anlamadığı ayrılığı yaşadı, boynunda zəncir,
@@ -189,54 +189,54 @@ sümük olana kimi...
 Daşlara qamçı kimi dəyir, bizsiz, Günəşin istisi.
 
 Hələ yurdun
-getmir heç yana,
+üstündədi, getmir heç yana,
 
 soyumuş ocaqların tüstüsü...
 
 İndi küləklərin ağzıyla
 
-yiyəsizlik, yalqızlıq ulayır, orda, gicitikanları bizi boyda olub dalayır, orda...
+yiyəsizlik, yalqızlıq ulayır, orda, gicitikanları bizi boyda olub öz-özünü dalayır, orda...
 
 Qayıtmağımız yaşayır içimizdə, qaranlıqlar boyu
 
 Ay süzən kimi...
 
-züm aşkara gülür,
+Üzüm aşkara gülür,
 
 fikrim oralarda gəzən kimi...
 
-ləziyir ocaq yerləri,
+Öləziyir ocaq yerləri,
 qaralır, sönür ovcumda,
 yanıgı
-iyi burnumun ucunda...
+ürəyimdədi, iyi burnumun ucunda...
 
 Bütün günahları yer
-yurdu itirməyi yox...
+örtər, yurdu itirməyi yox...
 Ayıbı mızı yer gizləməz,
 yurd bizsizdi,
 
 yerdən götürəni yox...
 
-Kimə axır görəsən mız...?
+Kimə axır görəsən çayımız...?
 
 Gecələri qara paltardı, bilirəm, içi boşluqlarla dolu...
 
 Eləcə uzana qalıb
 körpülərin qolu...
-Getməz yük,
+Getməz üstündəki yük,
 
 gözləri yurd yerlərindən böyük...
 
 Bir kərə qardaşımla vurdular məni, bir kərə dayımla
 
-bir kəz əmimlə...
+öldüm, bir kəz əmimlə...
 Yedim qələmimi, uddum...
 
 Doğrayı ram içimi indi, qıyma- qıyma, qələmimlə.
 
-Yedim qələmimi uddum...
+Yedim qələmimi çeynədim, uddum...
 
-zümü kafir bazarında adımı satarkən tutdum...
+Özümü kafir bazarında adımı satarkən tutdum...
 
 Elə bil əllərə geyiblər məni,
 əlcək kimiyəm...
@@ -245,19 +245,19 @@ böcək kimiyəm...
 
 ***
 
-Amma neynirsən elə, nə şəkildə deiyrsən de, bütün hallarda söz adamın içindəki tikanıçı xartmır; söz İnsan ovutmaq, oyalamaqdan başa bir şey deyilmiş. Xalq yaxşı deyir: “hey, eləməklə donuz darıdan çıxmaz”. Gərək ağac götürəsən. Min illiklər boyu belə olub, belə də olacaq, dözüm, səbr tələb olunur. Atalar deyib: “Düşmənimnən yüz il sonra hayıf aldım, elə bildim dünəndi”. Belə də deyir, “döyə bilmirsənsə düşmənini söymə, ayıf ala bilməzsən”. Bir də deyir: “Düşmənli evin uşağı tez böyüyər...” Bunlar xalqın yaratdığı dərsliklərdi; unutmayaq, bilək, fikir verək, düşünək, tez böyüyək...
+Amma neynirsən elə, nə şəkildə deiyrsən de, bütün hallarda söz adamın içindəki tikanıçı xartmır; söz İnsan üçün özünü ovutmaq, oyalamaqdan başa bir şey deyilmiş. Xalq özü yaxşı deyir: “hey, eləməklə donuz darıdan çıxmaz”. Gərək ağac götürəsən. Min illiklər boyu belə olub, belə də olacaq, dözüm, səbr tələb olunur. Atalar deyib: “Düşmənimnən yüz il sonra hayıf aldım, elə bildim dünəndi”. Belə də deyir, “döyə bilmirsənsə düşmənini söymə, ayıf ala bilməzsən”. Bir də deyir: “Düşmənli evin uşağı tez böyüyər...” Bunlar xalqın yaratdığı dərsliklərdi; unutmayaq, bilək, fikir verək, düşünək, tez böyüyək...
 
-Nə isə, bu qeydləri işləyəndə onu da düşündüm ki, bu günümüzdə, - indi, “çoban” sözü mənasıyla bir yerdə qəzaya uğramış halı ndadı . Yəni müasir həyatla uyğunlaşmayan, bu günün dərsliklərindən xəbərsiz, səliqə-sahmansız, çəngəl-bı çaqdan
+Nə isə, bu qeydləri işləyəndə onu da düşündüm ki, bu günümüzdə, - indi, “çoban” sözü öz mənasıyla bir yerdə qəzaya uğramış halı ndadı . Yəni müasir həyatla uyğunlaşmayan, bu günün dərsliklərindən xəbərsiz, səliqə-sahmansız, çəngəl-bı çaqdan
 
 avropalı kimi istifadə etməyi bacarmayan...Hardasa bir az da təhqir mənasında işlədilir. Nə səbəbə?
 
-Səbəb nədir? Mənim qənaətimə görə əsas səbəb bizim dəyişməyimizdir. Doğrudur, mühid daha başlıca rol oynayır, amma bilməliyik ki, mühit dəyişəndi, nəfəs dərdiyimiz hava tez-tez dəyişən
+Səbəb nədir? Mənim qənaətimə görə əsas səbəb bizim özümüzün dəyişməyimizdir. Doğrudur, mühid daha başlıca rol oynayır, amma bilməliyik ki, mühit dəyişəndi, nəfəs dərdiyimiz hava tez-tez dəyişən
 
-olduğu kimi cəmiyyətimiz də dəyişməlidir. Bu, vaxtla ayaqlaşmaq deməkdir; yəni gələcəyə addımlamaq. Gələcəyə oxşayaraq, kəndinə bənzəyərək
+olduğu kimi cəmiyyətimiz də dəyişməlidir. Bu, vaxtla ayaqlaşmaq deməkdir; yəni gələcəyə addımlamaq. Gələcəyə özünə oxşayaraq, kəndinə bənzəyərək
 
 getməsən gələcək dediyimiz bu təntənəli məkan heç cür sənin ola bilməz. Düzdür gedəcəksən, amma sən olaraq addımını qoymağa yer tapa bilməzsən,
 
-ancaq ayaqlar altında qərar tuta bilərsən. Başımıza gəlib hər halda, dünyanın gizli deyil ki,
+ancaq ayaqlar altında qərar tuta bilərsən. Başımıza gəlib hər halda, dünyanın özündən gizli deyil ki,
 
 baxın, fars kimi yaşamaqdayıq, rus kimi müəyyən zaman-məqamlar yaşamışıq, avropalı kimi də
 
@@ -265,7 +265,7 @@ yşaya bilərik, yaşayarıq, dünya dağılmayacaq.
 
 Amma avropalı kimi yaşamaq başqa şey deyil, elə avropalı kimi yaşmaqdır. Tarix göstərdi ki
 
-başqasına bənzəmək, başqasının yerişini yerimək yox olmaq deməkdir. Yaradıcı, istedadlı, güclü xalq assimilyasiyanı sevməz, yəni istəməz ki, kimisə
+başqasına bənzəmək, başqasının yerişini yerimək yox olmaq deməkdir. Yaradıcı, istedadlı, güclü xalq assimilyasiyanı sevməz, yəni istəməz ki, kimisə özünə
 
 oxşatsın. Bu prosesi alı b-aldatmaqla dövlət qurmuş, gücsüz, gerçək tarixdən yalanları yla keçən qısır xalqlar istəyər, bu yolda varı ndan-yoxundan belə keçməyə hazır olar.
 

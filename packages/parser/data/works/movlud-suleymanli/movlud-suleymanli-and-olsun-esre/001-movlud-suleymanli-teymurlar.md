@@ -964,17 +964,17 @@ eləmək olmaz,- dedim.- Fikirləşmək lazımdı . Əslində nolub, dünya yıx
 
 alan var...
 
-Başını qaldırıb dinməz-söyləməz baxdı . Gözləri göm-göydü, uşaqlığımı zıxatı rlayıb
+Başını qaldırıb dinməz-söyləməz üzümə baxdı . Gözləri göm-göydü, uşaqlığımı zıxatı rlayıb
 
-gəlməkdəydim ki, bacımın qışqırtısı evləri-eşı kləri bürüyüb kəndi başına götürdü. Hələlik elə belə,
+özümə gəlməkdəydim ki, bacımın qışqırtısı evləri-eşı kləri bürüyüb kəndi başına götürdü. Hələlik elə belə,
 
-qarasına qışqırırdı ... sonra da cırıb
+qarasına qışqırırdı ... sonra da üz-gözünü cırıb
 
 saçlarını yolacaqdı . Ona görə də mən onun əllərini tutub bağrıma basdım.
 
 -Heç kəsi belə tərbiyə etmək, belə yola gətirmək olmaz,- dedim, sakitcə, -Niyə qaraçılıq eləyirsən.
 
-zünü ələ al!-Aralanıb həyətdəki kötüyün
+Özünü ələ al!-Aralanıb həyətdəki kötüyün
 oturdum...
 
 “...Teymuru olduğu kimi heç kəs tanımır, nə atası tanıyır, nə anası; sadəcə tanımağa gücləri çatmır, düzü budu...Ona görə ki, yan-yörədəkilər kimi deyil, Teymur.
@@ -1068,7 +1068,7 @@ deyəcəksən, erməni qızınnan bir oğlum oldu, adını da Teymur qoyduq. İn
 
 bilər, mən bilmərəm?”
 
-Teleqramda başqa bir şey yoxdu, da yazılmayıb. Onu bilirəm ki, elə o ərəfələrdə alma qızdan da bir oğlu olub, onun da adını Teymur qoyublar, amma bunnan xəbəri varmı -
+Teleqramda başqa bir şey yoxdu, ünvan da yazılmayıb. Onu bilirəm ki, elə o ərəfələrdə alma qızdan da bir oğlu olub, onun da adını Teymur qoyublar, amma özünün bunnan xəbəri varmı -
 
 yoxmu, bəlli deyil?!
 
@@ -1082,7 +1082,7 @@ xanasının yanından keçəcəyik... Adicə, günün
 
 döyüb rəngini dəyişdirdiyi yüngül bir yol maşınıdı, gedənlərin heç biri bir-birini tanımır, hiss olunur ki, tanımaq da istəmirlər, ona görə də hərə bir tərəfə baxır...Sürücü belə deyil amma, hər şeylə maraqlanandı, bayaqdan yerində qurcalanır, bilmir aranı nece açsın, yerli yersiz hərəyə bir söz deyir, heç kəs dinmir. Kök adamdı, uşaq kimi küsüb incidiyi
 
-gözündən bilinir... Bu arada mənə elə gəlir ki, hamı yasa gedir. zümə sıxılıb gözlərimi yumuram...
+üz-gözündən bilinir... Bu arada mənə elə gəlir ki, hamı yasa gedir. Özümə sıxılıb gözlərimi yumuram...
 
 “...dayı, sən mənə şeir yazıb göndərmisən, yuxarısına da yazmısan, qoşma...heç bilmirəm, şeir nədi, qoşma
 
@@ -1314,9 +1314,9 @@ dedi.
 
 -Yox, susuz olmaz, eli-obanı saymasa da
 
-kəndçimizdi, qohumdu, quru qı rxsaq incidər, gör neçə ilin saqqalıdı, islat, sonra da sabunla...
+kəndçimizdi, qohumdu, quru qı rxsaq çox incidər, gör neçə ilin saqqalıdı, islat, sonra da sabunla...
 
-Balacaboy adam sərin suyla isladıb
+Balacaboy adam üzümü sərin suyla isladıb
 sabunladıqca doğrudan da rahatlaşırdım... Sıx,
 cod saqqalım səs eləyirdi. Bilmirdim bu səsi
 başqaları da eşidirmi.
