@@ -2240,17 +2240,17 @@ Sürüləri-naxırları qamçılaya-qamçılaya deyinirdilər. Arvadların nə i
 
 -Ay sizi geri qayıd olun, kafir uşağı, yurd salıb yurdda qalmayın, otumuzu, suyumuzu haram elədilər. Ona baxın bir, daşların başında qalıb uşaqlarımız.
 
-Elə bu vaxt Aman hündür bir qayanın başından Qurtan n ağanın köç yerinə sarı qışqırdı:
+Elə bu vaxt Aman hündür bir qayanın başından Qurtan ağanın köç yerinə sarı qışqırdı:
 
 -Ellə, ay Ellə, Ellaaa!
 
-Amanın səsi Qarakəllə qızlarını doğraya-doğraya dağlara-daşlara yayıldı. Qurtan n ağanın qızları bəzək-düzək şeyləri kimi Qarakəllələrin yaylaqları, çəmənliyilə oynayırdılar. Başlarını qaldırdılar. Ellə əlini yelləyib səs verdi.
+Amanın səsi Qarakəllə qızlarını doğraya-doğraya dağlara-daşlara yayıldı. Qurtan ağanın qızları bəzək-düzək şeyləri kimi Qarakəllələrin yaylaqları, çəmənliyilə oynayırdılar. Başlarını qaldırdılar. Ellə əlini yelləyib səs verdi.
 
 Qarakəllələrin gözünün qabağında Yumuq Aman qayadan-qayaya atdana-atdana Ellanın səsinə sarı yüyürdü. Yaranışından yiyəsinin yanıyla yüyürən qara ağızlı, göy itlər elə bunu gözləyirdi, yurdda nə qədər açığı vardı, Amanın ardınca qordu, bağçadakıların çoxu bağını qırıb Lemsə Qurtanın alaçıqlarına sarı götürüldülər. Lap çoxdan, ancaq həyətlərdən həyətlərə hürüşdüklərindən əvvəl bir-birinə qarışıb bir-biriylə boğuşdular, amma tez də anladılar ki, bu deyil - içlərinə dolub bağırlarını yaran acıq-kin hardansa başqa yerdən - buraların canlısına oxşamayan caydaq itlərin hürdüyü tərəfdən - gəlir. Amanı geridə qoyub qızların yanından keçdilər, özlərini Qurtan ağanın köçünə saldılar. Köç adamları özlərinə gəlməmiş balacalı-böyüklü caydaq itləri alaçıqlardan çıxartdılar, caydaq itlər qulun kimi qışqırıb qaçmağa yer axtardılar. Lemsə Qurtanın adamları ağaclı, tüfəngli itlərin üstünə düşdülər. Qarakəllələrin əli ağac tutanı, ayağı yer tutanı at tapan ata mindi, tapmayan yüyürdü.
 
 -Aya, gəldim hey, vurhaa! Çapaq çatdım, Çəmbər çatdım!
 
-Qarakəllə itləri yiyələrinin səsini eşidib ağaca, tüfəngə, qılınca çapırdılar. İki-üç yerdən tüfəng açıldı, Qarakəllələrin iki-üç iti zingildəyib yerə çökdü. Atlılar çatan kimi əllərinə keçəni budadı, Lemsə Qurtanın tüfəng atmağa macal tapmamış adamları dəstələnib bir yerə yığıldılar. İkisinin başı yarılmışdı, alaçığın qabağına uzanmışdı. Dəstə Qarakəllələrə təzədən tüfəng çəkdi. Lemsə Qurtan n qabağa çıxdı, dilmancına baxıb nəsə dedi, tüfəng çəkənlər əl saxladılar. Dilmanc bir-iki addım atlılara sarı gəldi:
+Qarakəllə itləri yiyələrinin səsini eşidib ağaca, tüfəngə, qılınca çapırdılar. İki-üç yerdən tüfəng açıldı, Qarakəllələrin iki-üç iti zingildəyib yerə çökdü. Atlılar çatan kimi əllərinə keçəni budadı, Lemsə Qurtanın tüfəng atmağa macal tapmamış adamları dəstələnib bir yerə yığıldılar. İkisinin başı yarılmışdı, alaçığın qabağına uzanmışdı. Dəstə Qarakəllələrə təzədən tüfəng çəkdi. Lemsə Qurtan qabağa çıxdı, dilmancına baxıb nəsə dedi, tüfəng çəkənlər əl saxladılar. Dilmanc bir-iki addım atlılara sarı gəldi:
 
 -Ağa deyir, bu, vurduqlarınızdan ölən olsa, başçınızı qazamata saldıracam, bir də sizin itlər belə eləsə, yurdunuzu topa tutduracam.
 

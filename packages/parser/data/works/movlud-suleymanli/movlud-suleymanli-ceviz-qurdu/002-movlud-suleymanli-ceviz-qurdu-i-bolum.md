@@ -500,7 +500,7 @@ Bu, indinin, bu günün söhbətidi, amma iyirmi-otuz il bundan qabaq sütül, c
 
 Anası yun didirdi. Başını qaldırıb oğluna baxdı. Birdən elə bildi, oğlu ağlayır. "Allah, sən məni öldür, gözümə niyə ağlar göründü uşaq". Saçlarının dibi alışıb yandı, yunu atıb başını qaşıdı.
 
-– G -Gözün ilk ovuna yox demək günahdı, bala. Amma o nəsilnən bizimki tutmayıb. Kimi deyirsən alım sənə.
+-Gözün ilk ovuna yox demək günahdı, bala. Amma o nəsilnən bizimki tutmayıb. Kimi deyirsən alım sənə.
 
 – Narınc pismi qızdı ki?
 

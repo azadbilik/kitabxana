@@ -84,7 +84,7 @@ Narınc başını qaldırıb:
 
 -Yenə itirdim, - dedi, - saldım uşağı.
 
--Eee, mən də deyirəm nolub, bu saat uşaq bizim m nəyimizə lazımdı.
+-Eee, mən də deyirəm nolub, bu saat uşaq bizim nəyimizə lazımdı.
 
 Qara kişi yoldan çıxıb evin daş döşənmiş hininə addadı, evin özülüylə dolana-dolana yaxınlaşdı, dünən axşam necə demişdisə, indi də eləcə:
 

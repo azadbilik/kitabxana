@@ -2756,7 +2756,7 @@ Qırx il bundan qabaqkı günlər bəs nəyə görə bu dar macalda yadına dü�
 
 -Yanıçar yadınızdadı, - dedi, birdən-birə, - Məsinin yadında olmaz, bəlkə Bahadurun yadında ola.
 
-Beş qardaşdılar, iki bacı. Qardaşlarının ikisi l öy ükdü, atası Balaş kimi boylu-buxunluydular. Sonra qızlardı, biri ərə getmişdi, biri nişanlıydı. Oğlanların üçü balacaydı, bu təyyar da onları göndərirdi atası. Bahadurun on yaşı, indi hamının "professor" dediyi İskəndərin səkkiz yaşı vardı, Məsi anasının qucağındaydı, Təbrizin Sakat meydanından azca aralıda evləri vardı. Atasıyla qardaşları boy-boya verib qapının ağzında dayanmışdılar:
+Beş qardaşdılar, iki bacı. Qardaşlarının ikisi böyükdü, atası Balaş kimi boylu-buxunluydular. Sonra qızlardı, biri ərə getmişdi, biri nişanlıydı. Oğlanların üçü balacaydı, bu təyyar da onları göndərirdi atası. Bahadurun on yaşı, indi hamının "professor" dediyi İskəndərin səkkiz yaşı vardı, Məsi anasının qucağındaydı, Təbrizin Sakat meydanından azca aralıda evləri vardı. Atasıyla qardaşları boy-boya verib qapının ağzında dayanmışdılar:
 
 -Atam da, babam da, Səttarxan döyüşlərində öldü, bizi də bilmək olmaz, - dedi Balaş, Məsini bir də bağrına basdı, - bunnar sağ olsun, siz sağ olun, - gülümsəyib uzun qollarını evinə sarı açıb elə bil qucaqlamaq istədi...
 

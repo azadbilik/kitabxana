@@ -138,7 +138,7 @@ Yurd uşaqları çığırışa-çığırışa atdanıb-düşürdülər.
 
 -Ağ Bəyim, ağlama, ağ Bəyim!
 
-U Ruf yolu darmadağın, ağ Bəyim!
+Uruf yolu darmadağın, ağ Bəyim!
 
 Qızıl qoçun qızılı,
 
