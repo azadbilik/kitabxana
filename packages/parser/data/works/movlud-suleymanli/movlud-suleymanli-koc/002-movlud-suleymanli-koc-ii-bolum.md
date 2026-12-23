@@ -44,7 +44,7 @@ Düzlər — düzənlər su kimi Dədənin canına hopurdu. Torpaq çəkirdi, ye
 
 -İzn ver, düşək, qoxuçiçəyi yığaq, Dədə. Qulağımızın tənəsi qoxulanmır.
 
--OlmaZ.
+-Olmaz.
 
 Alaçıqlardan yenə atlılar çıxdı. Köç adamları dartınıb özlərini düzəltdilər. Canlarıyla, qanlarıyla bellərindəki qılıncı, xəncəri duya-duya gözlədilər. Atlılar qaşa çıxıb, əl qaldırdılar:
 
