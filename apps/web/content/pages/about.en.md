@@ -12,7 +12,7 @@ Kitabxana.az is an open online library of Azerbaijani literary heritage. Here yo
 
 ## Why
 
-Nizami, Khaqani, Mahsati, Nasimi and Fuzuli wrote not only in Azerbaijani but also in Persian and Arabic. Many of these texts survive only in print editions or are scattered across different websites. Kitabxana.az brings them together in one place and keeps them free for everyone.
+Nizami, Khaqani and Mahsati wrote in Persian; Nasimi and Fuzuli wrote in Azerbaijani, Persian and Arabic. Many of these texts survive only in print editions or are scattered across different websites. Kitabxana.az brings them together in one place and keeps them free for everyone.
 
 ## Sources
 

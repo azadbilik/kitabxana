@@ -103,8 +103,16 @@ const GENERIC_TITLES = new Set(
   ].map((t) => t.toLocaleLowerCase('az')),
 );
 
+/**
+ * A book that is one poet's pages of an anthology is titled after the anthology («…»ndan,
+ * "from «…»"): every poet in it gets the same title (46 books for one Karabakh anthology),
+ * so it is as generic as «Şeirlər».
+ */
+const EXCERPT_TITLE = /^«[^»]+»n?d[aə]n$/u;
+
 export function isGenericTitle(title: string): boolean {
-  return GENERIC_TITLES.has(title.trim().toLocaleLowerCase('az'));
+  const t = title.trim();
+  return EXCERPT_TITLE.test(t) || GENERIC_TITLES.has(t.toLocaleLowerCase('az'));
 }
 
 interface Props {

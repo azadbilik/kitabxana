@@ -12,7 +12,7 @@ Kitabxana.az Azərbaycan ədəbi irsinin açıq onlayn kitabxanasıdır. Burada 
 
 ## Niyə
 
-Nizami, Xaqani, Məhsəti, Nəsimi və Füzuli təkcə Azərbaycan dilində deyil, fars və ərəb dillərində də yazıblar. Bu mətnlərin çoxu çap nəşrlərində qalıb və ya müxtəlif saytlara səpələnib. Kitabxana.az onları bir yerə toplayır və hər kəs üçün pulsuz saxlayır.
+Nizami, Xaqani və Məhsəti farsca, Nəsimi və Füzuli isə Azərbaycan, fars və ərəb dillərində yazıblar. Bu mətnlərin çoxu çap nəşrlərində qalıb və ya müxtəlif saytlara səpələnib. Kitabxana.az onları bir yerə toplayır və hər kəs üçün pulsuz saxlayır.
 
 ## Mənbələr
 

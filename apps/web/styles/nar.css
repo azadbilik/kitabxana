@@ -365,6 +365,34 @@
 :root .alpha-pill { padding: 0.35rem 0.25rem; min-width: 2.05rem; }
 :root .pill--century { min-width: 3rem; justify-content: center; }
 :root .filter-bar { gap: 0.5rem 2rem; }
+/* Each row of choices says what it chooses */
+:root .filter-group { display: flex; align-items: baseline; gap: 0.5rem 0.75rem; min-width: 0; }
+:root .filter-label { flex: none; font-family: var(--font-ui); font-size: 0.85rem; color: var(--muted); }
+:root .filter-count { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0.35rem 0 0; font-family: var(--font-ui); font-size: 0.85rem; color: var(--muted); }
+:root .filter-count a { color: var(--pomeg); }
+/* Phones: a row of choices is one line that slides sideways, so the list starts on the first
+   screen; the row fades where it runs on */
+@media (max-width: 600px) {
+  :root .filter-bar { flex-direction: column; flex-wrap: nowrap; gap: 0.5rem; }
+  :root .filter-group { align-items: center; }
+  :root .filter-group .chip-row {
+    flex: 1;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-inline-end: 1.5rem;
+    /* room for the focus ring, which the scroller would clip */
+    padding-block: 0.25rem;
+    margin-block: -0.25rem;
+    mask-image: linear-gradient(to left, transparent, #000 1.5rem);
+  }
+  :root .filter-group .chip-row::-webkit-scrollbar { display: none; }
+  :root .filter-group .chip-row > * { flex: none; }
+  :root .filter-group .pill { white-space: nowrap; }
+  :root .works-themes.filter-group { flex-wrap: wrap; }
+  :root .works-themes .works-themes-all { flex-basis: 100%; }
+}
 :root .pagination .pill {
   min-width:     2.5rem;
   height:        2.5rem;
@@ -498,6 +526,8 @@
   letter-spacing: -0.015em;
 }
 :root .work-heading-original { font-size: 1.25rem; }
+/* Whose work it is, under the title: a reader from a search lands here, not on the author */
+:root .work-author { margin: 0.5rem 0 0; }
 :root .work-header .meta-strip { font-size: 0.9rem; }
 :root .work-gloss summary { text-decoration-color: var(--control); }
 :root .work-gloss p { font-style: normal; }

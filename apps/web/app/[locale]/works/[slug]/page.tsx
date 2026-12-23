@@ -187,7 +187,10 @@ function incipitSource(work: any, locale: string): string {
 function headingFor(work: any, title: { text: string; original: string | null }, locale: string) {
   const numbered = work.genre === 'POEM' && (title.original || isNumberedTitle(title.text));
   const first = numbered ? incipit(incipitSource(work, locale)) : null;
-  return first ? { heading: first, number: title.text } : { heading: title.text, number: null };
+  // A first line standing as a title loses the comma or dash it ends on in the poem
+  return first
+    ? { heading: first.replace(/[\s,;:—–-]+$/u, ''), number: title.text }
+    : { heading: title.text, number: null };
 }
 
 async function titleHelpers(locale: string) {
@@ -431,6 +434,13 @@ export default async function WorkPage({ params, searchParams }: Props) {
         </h1>
         {title.original && !number && (
           <p className="work-heading-original" lang="fa" dir="rtl">{title.original}</p>
+        )}
+        {authorName && (
+          <p className="work-author">
+            <Link prefetch={false} className="book-author" href={localePath(locale, `/authors/${work.author.slug}`)}>
+              {authorName}
+            </Link>
+          </p>
         )}
         <div className="meta-strip">
           <span>{options(`genre.${work.genre}` as any)}</span>

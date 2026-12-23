@@ -146,13 +146,15 @@ export default async function WorksPage({ params, searchParams }: Props) {
   /** The list under other filters or another order, from page one */
   const href = (f: WorkFilters, change: Partial<View> = {}) => worksPath(locale, f, { ...view, page: undefined, ...change });
 
-  const [result, tags, t, tt, home] = await Promise.all([
+  const [result, tags, t, tt, home, ts] = await Promise.all([
     api.getWorks(worksQuery(locale, filters, view)) as Promise<WorksResponse>,
     api.getTags().catch(() => []),
     getTranslations({ locale, namespace: 'works' }),
     getTranslations({ locale, namespace: 'tags' }),
     getTranslations({ locale, namespace: 'home' }),
+    getTranslations({ locale, namespace: 'search' }),
   ]);
+  const narrowed = Boolean(filters.genre || filters.form || view.muddet || view.sort);
   const themes = tags.filter((tag) => tag.kind === 'THEME' && tag.works > 0);
   const sortLabel: Record<Sort, string> = { popular: t('sort_popular'), year: t('sort_year'), title: t('sort_title') };
   const pill = (active: boolean) => ({ className: `pill ${active ? 'active' : ''}`, 'aria-current': active ? ('true' as const) : undefined });
@@ -166,11 +168,20 @@ export default async function WorksPage({ params, searchParams }: Props) {
             <Link prefetch={false} href={href({ ...filters, author: undefined })}>← {tt('all_authors')}</Link>
           </p>
         )}
+        {/* How many works the choices below leave, and the way back to all of them */}
+        <p className="filter-count">
+          <span>{home('work_count', { count: result.meta.total })}</span>
+          {narrowed && (
+            <Link prefetch={false} href={href({ author: filters.author }, { muddet: undefined, sort: undefined })}>{ts('clear_filters')}</Link>
+          )}
+        </p>
       </header>
 
       <div className="filter-bar">
         {/* Genre and form replace each other (a form is a kind of poem); the author stays */}
-        <div className="chip-row" role="group" aria-label={t('genre_label')}>
+        <div className="filter-group">
+          <span className="filter-label" id="works-genre_label">{t('genre_label')}</span>
+          <div className="chip-row" role="group" aria-labelledby="works-genre_label">
           {GENRE_FILTERS.map((g) => (
             <Link prefetch={false}
               key={g}
@@ -180,9 +191,12 @@ export default async function WorksPage({ params, searchParams }: Props) {
               {labels.genre(g)}
             </Link>
           ))}
+          </div>
         </div>
 
-        <div className="chip-row" role="group" aria-label={t('form_label')}>
+        <div className="filter-group">
+          <span className="filter-label" id="works-form_label">{t('form_label')}</span>
+          <div className="chip-row" role="group" aria-labelledby="works-form_label">
           {FORM_FILTERS.map((f) => (
             <Link prefetch={false}
               key={f}
@@ -192,27 +206,35 @@ export default async function WorksPage({ params, searchParams }: Props) {
               {labels.form(f)}
             </Link>
           ))}
+          </div>
         </div>
 
-        <div className="chip-row" role="group" aria-label={t('time_label')}>
+        <div className="filter-group">
+          <span className="filter-label" id="works-time_label">{t('time_label')}</span>
+          <div className="chip-row" role="group" aria-labelledby="works-time_label">
           {(Object.keys(TIMES) as Time[]).map((time) => (
             <Link key={time} href={href(filters, { muddet: view.muddet === time ? undefined : time })} {...pill(view.muddet === time)} prefetch={false}>
               {t(`time_${time}`)}
             </Link>
           ))}
+          </div>
         </div>
 
-        <div className="chip-row" role="group" aria-label={t('sort_label')}>
+        <div className="filter-group">
+          <span className="filter-label" id="works-sort_label">{t('sort_label')}</span>
+          <div className="chip-row" role="group" aria-labelledby="works-sort_label">
           {SORTS.map((s) => (
             <Link key={s} href={href(filters, { sort: s === 'popular' ? undefined : s })} {...pill((view.sort ?? 'popular') === s)} prefetch={false}>
               {sortLabel[s]}
             </Link>
           ))}
+          </div>
         </div>
       </div>
 
       {themes.length > 0 && (
-        <div className="works-themes">
+        <div className="works-themes filter-group">
+          <span className="filter-label" aria-hidden="true">{tt('title')}</span>
           <TagPills tags={themes} locale={locale} label={tt('title')} />
           <Link prefetch={false} href={localePath(locale, `/tags`)} className="more works-themes-all">{tt('all_tags')} →</Link>
         </div>
