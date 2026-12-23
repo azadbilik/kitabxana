@@ -12,14 +12,22 @@ export interface Incipit {
 /** Opening lines of a work, tagged by the script actually present */
 export function IncipitLines({ incipit }: { incipit: Incipit }) {
   if (!incipit.lines.length) return null;
-  const arabic = isArabicScript(incipit.lines.join(' '));
   const tag = langTag[incipit.lang] ?? undefined;
-  // Some imports are tagged Arabic-script but hold a Latin transliteration
-  const lang = !arabic && ['AZ_ARABIC', 'FA', 'AR'].includes(incipit.lang) ? `${tag?.split('-')[0]}-Latn` : tag;
+  const attrs = (text: string) => {
+    const arabic = isArabicScript(text);
+    // Some imports are tagged Arabic-script but hold a Latin transliteration; a Latin-script
+    // work may open on an Arabic line (a prayer, a quoted verse)
+    const lang = arabic
+      ? scriptAttrs(text, incipit.lang).lang
+      : ['AZ_ARABIC', 'FA', 'AR'].includes(incipit.lang) ? `${tag?.split('-')[0]}-Latn` : tag;
+    return { lang, dir: arabic ? ('rtl' as const) : ('ltr' as const) };
+  };
+  // Lines in two scripts are each tagged and set their own way; otherwise the paragraph is
+  const mixed = new Set(incipit.lines.map((line) => isArabicScript(line))).size > 1;
   return (
-    <p className="incipit" lang={lang} dir={arabic ? 'rtl' : 'ltr'}>
+    <p className="incipit" {...(!mixed && attrs(incipit.lines.join(' ')))}>
       {incipit.lines.map((line, i) => (
-        <span key={i} className="incipit-line">{line}</span>
+        <span key={i} className="incipit-line" {...(mixed && attrs(line))}>{line}</span>
       ))}
     </p>
   );

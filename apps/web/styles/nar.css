@@ -191,6 +191,9 @@
   display:   flex;
   min-width: 0;
 }
+/* The search page has its own field, holding the query: a second, empty one above it only
+   asks which to use. The header keeps its place so nothing shifts. */
+:root:has(.search-page) .header-search { visibility: hidden; }
 :root .header-search-input {
   flex:          1;
   min-width:     0;
@@ -512,6 +515,13 @@
   font-size:  0.95rem;
   color:      var(--ink);
   opacity:    0.82;
+}
+/* Two Scripts Rule on cards: an Arabic-script first line in the Naskh face, a step larger than
+   the Latin one beside it (per line: a card may open on an Arabic line and go on in Latin) */
+:root .incipit-line:is(:lang(fa), :lang(ar), :lang(az-Arab)) {
+  font-family: var(--font-arabic);
+  font-size:   1.125rem;
+  line-height: 1.8;
 }
 :root .work-card-meta { font-size: 0.8rem; padding-top: 0.5rem; }
 
@@ -1370,6 +1380,12 @@
 :root .tag-authors-more[open] > .tag-authors-summary::after { transform: translateY(0.1em) rotate(225deg); }
 :root .tag-authors-more > ul { margin-top: 0.5rem; }
 
+/* Book contents read as a contents page: plain rows in the book's order, down one column and
+   then the next on a wide screen, not a grid of cards read across */
+:root .book-parts { display: block; columns: 2 24rem; column-gap: 2.5rem; }
+:root .book-part-row { break-inside: avoid; }
+:root .book-part { height: auto; min-height: 3rem; padding: 0.4rem 0.75rem; background: transparent; }
+:root .book-part:hover { background: var(--surf); }
 /* Book contents: a part's first line under its title, on one line */
 :root .book-part-text { flex: 1; }
 :root .book-part-incipit {

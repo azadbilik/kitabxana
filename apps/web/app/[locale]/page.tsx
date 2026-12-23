@@ -16,6 +16,7 @@ import { RefreshIcon } from '@/components/ui/RefreshIcon';
 import { authorsPath, worksPath } from '@/lib/facets';
 import { localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
+import { scriptAttrs } from '@/lib/script';
 
 export const dynamic = 'force-dynamic';
 
@@ -70,6 +71,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
   return pageMetadata({ locale, path: '', title: t('title'), description: t('description'), absoluteTitle: true });
 }
+
+/** A run of Arabic-script words inside a Latin or Cyrillic sentence */
+const ARABIC_RUN = /([\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+(?:[\s\u200c\u200d]+[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/u;
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -160,7 +164,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   // The drop cap only takes a letter: a bio opening on a year would split it
                   <p className={`featured-bio${/^\p{L}/u.test(bioSnippet) ? ' featured-bio--dropcap' : ''}`}>
                     <span className="featured-quote" aria-hidden="true">{'“'}</span>
-                    {bioSnippet}
+                    {/* A name in Arabic script is set apart, or the years after it read backwards */}
+                    {bioSnippet.split(ARABIC_RUN).map((part, i) =>
+                      i % 2 ? <bdi key={i} {...scriptAttrs(part)}>{part}</bdi> : part,
+                    )}
                   </p>
                 )}
                 {bioSnippet && <BioCredit sources={featured.bioSources} locale={locale} />}
