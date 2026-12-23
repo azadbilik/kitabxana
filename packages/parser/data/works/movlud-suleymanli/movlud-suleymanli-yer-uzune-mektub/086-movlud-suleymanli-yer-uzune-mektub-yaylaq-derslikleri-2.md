@@ -69,7 +69,7 @@ Sərdəndən sonra dələmə tutmaq vaxtı gəlib çatır. Qoyun sağıldı qca 
 
 obanları n özünün hazırladığı dələmə mayası olur: dəqiq yadımda qalmayıb, qoyunun öz qursağı yla hansı turşunusa qatıb düzəldirdilər, bununla da çəlləkdəki südü mayalayıb uyuyşmağa (məktubda “üyüşməyə” yazılmışdı ) qoyurlar...
 
-Min-min illər qabaq bərə, bərəçi nə demək idisə indi də o demək idi. Sağın növləri; oyşar, çırtma sağım, təkməmə sağım indi də vardı . Dələməni indi də, yəni üç min ildən sonra da palıd çəlləkdə ağ yapıncıya büküb “qımqı nı ”yla yatırdırdı lır ki, uyuşsun:
+Min-min illər qabaq bərə, bərəçi nə demək idisə indi də o demək idi. Sağın növləri; oyşar, çırtma sağım, təkməmə sağım indi də vardı . Dələməni indi də, yəni üç min ildən sonra da palıd çəlləkdə ağ yapıncıya büküb “qımqını”yla yatırdırdılır ki, uyuşsun:
 
 Qum kimi quyrul, yat,
 Saman kimi soyrul, yat.
@@ -247,9 +247,7 @@ böcək kimiyəm...
 
 Amma neynirsən elə, nə şəkildə deiyrsən de, bütün hallarda söz adamın içindəki tikanıçı xartmır; söz İnsan üçün özünü ovutmaq, oyalamaqdan başa bir şey deyilmiş. Xalq özü yaxşı deyir: “hey, eləməklə donuz darıdan çıxmaz”. Gərək ağac götürəsən. Min illiklər boyu belə olub, belə də olacaq, dözüm, səbr tələb olunur. Atalar deyib: “Düşmənimnən yüz il sonra hayıf aldım, elə bildim dünəndi”. Belə də deyir, “döyə bilmirsənsə düşmənini söymə, ayıf ala bilməzsən”. Bir də deyir: “Düşmənli evin uşağı tez böyüyər...” Bunlar xalqın yaratdığı dərsliklərdi; unutmayaq, bilək, fikir verək, düşünək, tez böyüyək...
 
-Nə isə, bu qeydləri işləyəndə onu da düşündüm ki, bu günümüzdə, - indi, “çoban” sözü öz mənasıyla bir yerdə qəzaya uğramış halı ndadı . Yəni müasir həyatla uyğunlaşmayan, bu günün dərsliklərindən xəbərsiz, səliqə-sahmansız, çəngəl-bı çaqdan
-
-avropalı kimi istifadə etməyi bacarmayan...Hardasa bir az da təhqir mənasında işlədilir. Nə səbəbə?
+Nə isə, bu qeydləri işləyəndə onu da düşündüm ki, bu günümüzdə, - indi, “çoban” sözü öz mənasıyla bir yerdə qəzaya uğramış halındadı. Yəni müasir həyatla uyğunlaşmayan, bu günün dərsliklərindən xəbərsiz, səliqə-sahmansız, çəngəl-bıçaqdan avropalı kimi istifadə etməyi bacarmayan...Hardasa bir az da təhqir mənasında işlədilir. Nə səbəbə?
 
 Səbəb nədir? Mənim qənaətimə görə əsas səbəb bizim özümüzün dəyişməyimizdir. Doğrudur, mühid daha başlıca rol oynayır, amma bilməliyik ki, mühit dəyişəndi, nəfəs dərdiyimiz hava tez-tez dəyişən
 
