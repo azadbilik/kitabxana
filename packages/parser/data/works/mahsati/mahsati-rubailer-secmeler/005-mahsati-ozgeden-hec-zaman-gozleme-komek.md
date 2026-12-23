@@ -12,7 +12,7 @@ order: 5
 sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
-ای دل تو ز خلق سفله یاری مطلب
+ای دل تو ز خلق سفله باری مطلب
 وز شاخ برهنه سایه داری مطلب
 
 عزت ز قناعت است و خواری ز طمع

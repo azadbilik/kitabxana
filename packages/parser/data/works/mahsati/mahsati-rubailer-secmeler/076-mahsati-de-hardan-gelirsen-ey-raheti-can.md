@@ -12,7 +12,7 @@ order: 76
 sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
-شاد آمدی از زلف معطر [?] آگه
+شاد آمدی ای زلف معطر آگه
 شکر ز لبت کوفته حیران [?] آگه
 
 در وقت صبوح از کجا می‌آئی

@@ -12,7 +12,7 @@ order: 75
 sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
-عمرت چو بنفشه خرد باقی باد
+عمرت چو غنچه خرد باقی باد
 عیشت همه با بتان اطلاقی باد
 
 هر سر که نه بر مراد و رای تو بود

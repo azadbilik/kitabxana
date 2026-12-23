@@ -12,7 +12,7 @@ order: 8
 sourceNote: 'https://dl.nlai.ir/UI/cbbf6489-7a52-4328-a914-ae7e11e2921a/Catalogue.aspx'
 status: DRAFT
 ---
-دنیا مثل چو کوزه زرین است
+دنیا بمثل چو کوزه زرین است
 که آب درو تلخ و گهی شیرین است
 
 تو غره مشو که عمر من چندین است
