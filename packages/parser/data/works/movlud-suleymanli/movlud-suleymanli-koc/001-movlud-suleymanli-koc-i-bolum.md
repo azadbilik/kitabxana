@@ -296,7 +296,7 @@ Bəkil onu qollarının üstünə aldı, dinməz-söyləməz yaşıllığın iç
 
 İmirin üzünə baxdı, gözləri yarıaçıq idi, astaca-astaca inildəyirdi.
 
-Təzədən otların üstünə qoydu. Göy üzü bölük-bölük buludlarla dolubboşalırdı. İmirin başı üstündə quşlar çığırışırdı. Bir az aralıdan çay keçirdi, suyu otlaqları, gülləri-çiçəkləri dirçəldə-dirçəldə göy üzündə quşların, yer üzündə atların, sürülərin, insanların səsini yuya-yuya axmaqdaydı. Bütün bunların hamısı bu dəfə İmirdən xəbərsiz idi. Yer üzünə zülmət çökmüşdü. Hürü qarı suya yalvara-yalvara çayın yaxasıyla gedirdi:
+Təzədən otların üstünə qoydu. Göy üzü bölük-bölük buludlarla dolub-boşalırdı. İmirin başı üstündə quşlar çığırışırdı. Bir az aralıdan çay keçirdi, suyu otlaqları, gülləri-çiçəkləri dirçəldə-dirçəldə göy üzündə quşların, yer üzündə atların, sürülərin, insanların səsini yuya-yuya axmaqdaydı. Bütün bunların hamısı bu dəfə İmirdən xəbərsiz idi. Yer üzünə zülmət çökmüşdü. Hürü qarı suya yalvara-yalvara çayın yaxasıyla gedirdi:
 
 -Kömək elə balama, ay bu suyun nuru!
 
@@ -658,7 +658,7 @@ Hələ heç kəs heç nə başa düşə bilmirdi. Arvadlar Sənəm xatının ba�
 
 -Ehe - heey - heey!
 
-Bu, özünü təzəcə tanımış on dörd yaşlı bir kişi səsiydi, ildırım kimi çaxıb selləri-suları addadı, dağlara-daşlara dəyib böyüyəböyüyə uzaqlaşdı. Qız paltarlı, enlikürəkli bir adamın on dörd il gizlətdiyi bir səs idi, Sənəm xatının gözlərindən, qulaqlarından enib sarı-sarı saçların dolaşığını açırdı. Sənəm xatın özünə gəldi, gördü qulaqları əllərdədi. Körpə səsi eşitdi. Neçə vaxt idi, bu səsi içində eşidirdi.
+Bu, özünü təzəcə tanımış on dörd yaşlı bir kişi səsiydi, ildırım kimi çaxıb selləri-suları addadı, dağlara-daşlara dəyib böyüyə-böyüyə uzaqlaşdı. Qız paltarlı, enlikürəkli bir adamın on dörd il gizlətdiyi bir səs idi, Sənəm xatının gözlərindən, qulaqlarından enib sarı-sarı saçların dolaşığını açırdı. Sənəm xatın özünə gəldi, gördü qulaqları əllərdədi. Körpə səsi eşitdi. Neçə vaxt idi, bu səsi içində eşidirdi.
 
 -Qarakəllə Göyüşün ekiz oğlu oldu, Göyüşün iki oğlu oldu!
 

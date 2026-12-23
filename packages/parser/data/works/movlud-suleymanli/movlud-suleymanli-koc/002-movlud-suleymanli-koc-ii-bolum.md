@@ -424,7 +424,7 @@ Rüzgar kimi qızıl yallı ilxısı,
 
 Aşdı, getdi, uca dağlar ardına.
 
-Qarakəllə ozanının oxuduğusa ayrılıqdanıdı. Oxuduğundan xəbəri vardımı, yoxdumu, başını sazın üstünə qoyub çalıbçağırırdı.
+Qarakəllə ozanının oxuduğusa ayrılıqdanıdı. Oxuduğundan xəbəri vardımı, yoxdumu, başını sazın üstünə qoyub çalıb-çağırırdı.
 
 Göycə-göycə azman dağlar itirdim,
 
@@ -1516,7 +1516,7 @@ Uğultu camaatı bürüdü, böyüyə-böyüyə obaya yayıldı. Bəkil yolun ya
 
 Alay Çəmənin əlindən tutub döndü, gəldikləri kimi də qayıdıb obadan çıxdılar.
 
-Bir vaxt yaşıl su kimi gəlib düzü-dünyanı basmış yaz ayları, su kimi də süzülə-süzülə dağlardan enirdi. Nə vaxtsa yaza qarışıb çıxıb getmək havası hələ də qanında qaynayan Qarakəllələri qəribsədə-qəribsədə bu ilin bu yazı da çəpərlərdən, qapıdan-bacadan aşıb gedirdi. Alayla Çəmən də yaşıllığa qarışıb gülünçiçəyin ardınca özlərinin də xəbəri olmadan gündoğana getdilər. Əyriqardan keçdilər, Qanıq yurdundan, Qoşqarlıdan keçdilər, qəbir daşlarını oxuya-oxuya uzaqlaşdılar.
+Bir vaxt yaşıl su kimi gəlib düzü-dünyanı basmış yaz ayları, su kimi də süzülə-süzülə dağlardan enirdi. Nə vaxtsa yaza qarışıb çıxıb getmək havası hələ də qanında qaynayan Qarakəllələri qəribsədə-qəribsədə bu ilin bu yazı da çəpərlərdən, qapıdan-bacadan aşıb gedirdi. Alayla Çəmən də yaşıllığa qarışıb gülün-çiçəyin ardınca özlərinin də xəbəri olmadan gündoğana getdilər. Əyriqardan keçdilər, Qanıq yurdundan, Qoşqarlıdan keçdilər, qəbir daşlarını oxuya-oxuya uzaqlaşdılar.
 
 -Bu sözləri niyə daşlara yazıblar, Alay?
 
@@ -1540,7 +1540,7 @@ Otuz ilin içində özlərinin xəbəri olmadan qohumluqdan, yaxşı qonşuluğa
 
 -Şeytandı, bu, bizlərdən deyil. Gəldi-gəlmədi itimiz qudurdu, atlarımız çərrədi, Beyrək kimi igidin yurdunu dağıtdı! Pozuluşduq Bəkil! Oğul sənindi, yolun sən ara!
 
-Uzun-uzadı yollara alışmış sürüləri yatmaqdan xəpənək olub "öpkə" ağrısı tapmışdı. Dağdağandan kəsilmiş köp ağacıyla döyübdöyüb inəklərin köpünü alırdılar. Atlar qulunc gətirmişdi, gündə beş kərə hürküdürdülər ki, quluncları açılsın. İtlər bir bağda qaldığından çox vaxt yiyəsini də tanımırdı, yayda yaylağa, qışda qışlağa gedən Arançı köçlərinə baxıb ulaşırdılar. Bütün bunları dərd kimi başa düşən Qarakəllələrin bircə özlərindən xəbərləri yox idi. Yatırdılar yanları ağrıyırdı, otururdular altları. Qonşudan uzağı görə bilmirdilər. Birinin inəyi doğurdu, o biri inəyini döyürdü ki, buzovunu niyə saldı. Birinin qoyunu beş yüz idi, birininki əlli. Əllisi olan qoyunlarını qovurdu ki, beş yüzə çatsın. Biri həyətini çəkirdi ki, o birisinin həyətinə yetişsin.
+Uzun-uzadı yollara alışmış sürüləri yatmaqdan xəpənək olub "öpkə" ağrısı tapmışdı. Dağdağandan kəsilmiş köp ağacıyla döyüb-döyüb inəklərin köpünü alırdılar. Atlar qulunc gətirmişdi, gündə beş kərə hürküdürdülər ki, quluncları açılsın. İtlər bir bağda qaldığından çox vaxt yiyəsini də tanımırdı, yayda yaylağa, qışda qışlağa gedən Arançı köçlərinə baxıb ulaşırdılar. Bütün bunları dərd kimi başa düşən Qarakəllələrin bircə özlərindən xəbərləri yox idi. Yatırdılar yanları ağrıyırdı, otururdular altları. Qonşudan uzağı görə bilmirdilər. Birinin inəyi doğurdu, o biri inəyini döyürdü ki, buzovunu niyə saldı. Birinin qoyunu beş yüz idi, birininki əlli. Əllisi olan qoyunlarını qovurdu ki, beş yüzə çatsın. Biri həyətini çəkirdi ki, o birisinin həyətinə yetişsin.
 
 Dünyanın beli uzunu indi də belə yol gedirdilər. Ayaqları yel yığmışdı, sızıldaşa-sızıldaşa ağrıyırdı, içlərini təzə sancılar dəlirdi, amma səbəbini bilmirdilər. Bilmirdilər ki, başqa dünyanın adamı bu dünyada rahat yaşaya bilməz. Yaşamaq üçün çox şey dəyişməlidi, çox şeylərini itirməlidirlər. Bir göz ki, ancaq qonşusuna baxmağa başlamışdı, uzağı görə bilməyəcəydi. Əlləri uzanırdı: Qonşu bostanına, qonşu sürüsünə, otuna, ələfinə, yaşayışına uzanırdı. Amma heç kəsin əli öz tamahına çata bilmirdi. Tamah əldən uzun olmuşdu. Ona görə də Alayın daşların üstündən oxuduğu yazılar çayların qırağında diz çöküb qıldığı dualar heç kəsə çatmırdı. Nağıllarımızda həm keçmişimiz, həm də gələcəyimiz olduğu kimi, Alayda da həm keçmiş yaşayırdı, həm də gələcək. Qarakəllələrin öz keçmişi özlərindən nə qədər uzaq idisə, gələcək də o qədər uzaq idi. Alaya da ona görə "Səy Alay" deyirdilər. Heç kim də Alaydan heç nə öyrənə bilmədi. Alayın oxuduğu yazılar ki, lal adam baxışları kimi daşlardanca lal-dinməz boylanırdı. Dədə deyərdi: alın yazımızdı, belə yazılıbmış. Yazıya pozu yoxdu.
 
@@ -1582,7 +1582,7 @@ Oralın gözünün qabağındaca Oğuzun varı-dövləti, qoyun-quzusu dama sı�
 
 -Nehrəsinə yarasa qonub, - dedi Oralın arvadı. -İnəklərin əmcəyinnən yağ damır, yatır üstə çıxıb. Mən sağıram, onun badyası dolur.
 
-Axşamçağıydı, mal-qoyun Qarakəllələri də düzdən-düzənlikdən, yaldan-yamacdan obaya yığıb arxaca doldu. Yamacları sinirəsinirə, kövşəyə-kövşəyə yatışdılar. Ora! qapısının ağzında oturub kinli-kinli qamçını yerə döyürdü. Arvadının sözləri də qamçı kimi açılırdı:
+Axşamçağıydı, mal-qoyun Qarakəllələri də düzdən-düzənlikdən, yaldan-yamacdan obaya yığıb arxaca doldu. Yamacları sinirə-sinirə, kövşəyə-kövşəyə yatışdılar. Ora! qapısının ağzında oturub kinli-kinli qamçını yerə döyürdü. Arvadının sözləri də qamçı kimi açılırdı:
 
 -Oğul-uşağını südnən-ayrannan çimizdirir, amma sənin əliyin içi qaz örüşü kimi quru alıb, nəyə əlini vurursan, qurudursan.
 
@@ -1638,7 +1638,7 @@ Bu, fəsillər kimi gizlin-gizlin, dəyişə-dəyişə Qarakəllələrin üstün
 
 Otuz il də keçdi. Bir vaxtlar günlərə qarışıb dünyanın üstüylə gedirdilər. Bir anın da qədri-qiyməti vardı. Bir anı itirdin, köçdən qalırdın. Amma arvadlar deyindi-deyindi, kişilərin də ağlı kəsdi. Atlardan endilər. Bu da dünyanın köçündən qalmayırdı. Vaxt da onlardan xəbərsiz obanın ətəyi ilə axan çay kimiydi. Gözlərinin qabağındaca axıb gedirdi. Bu otuz ilin keçdiyini də bilmədilər.
 
-Oraldan səs-səmir, xəbər-ətər yox idi. Amma Əyriqardakı malıatı artıb saysız-hesabsız olmuşdu. Oralın mal-qarasının daha gözünə tüpürən yox idi. Malın-atın tükü durulmuşdu. Oralın yiyəsiz qalmış sürüsünə qulluq eliyə-eliyə, becərə-becərə bu halallıq Qarakəllələri təmizləyir, təzədən birləşdirirdi. Oralın itləri təzədən hamını tanıdı. Qarakəllə camaatının bir-birindən uzaqlaşmağı da bu andanca başlamışdı. Qarakəllələr təzə qohumlar tapa-tapa, oğul-qız toyu eləyə-eləyə bir vaxtlar Ağ dəvənin belində Əyriqara gələn Dədədən xeyli uzaqlaşıb yüz illik bir yol keçmişdilər.
+Oraldan səs-səmir, xəbər-ətər yox idi. Amma Əyriqardakı malı-atı artıb saysız-hesabsız olmuşdu. Oralın mal-qarasının daha gözünə tüpürən yox idi. Malın-atın tükü durulmuşdu. Oralın yiyəsiz qalmış sürüsünə qulluq eliyə-eliyə, becərə-becərə bu halallıq Qarakəllələri təmizləyir, təzədən birləşdirirdi. Oralın itləri təzədən hamını tanıdı. Qarakəllə camaatının bir-birindən uzaqlaşmağı da bu andanca başlamışdı. Qarakəllələr təzə qohumlar tapa-tapa, oğul-qız toyu eləyə-eləyə bir vaxtlar Ağ dəvənin belində Əyriqara gələn Dədədən xeyli uzaqlaşıb yüz illik bir yol keçmişdilər.
 
 Bəkilin yüz yaşı vardı, Çiçək bəyimin doxsan. Oğulsuz-uşaqsız qarışmışdılar. İkisi də günəqarşıda oturmuşdu.
 
@@ -2164,7 +2164,7 @@ Atlılar yavaş-yavaş camaata göz gəzdirib getdilər. Qarakəllə evindən t�
 
 Obanın ağlı kəsənləri genəşiyə yığışdılar. Kiçik Bəkil:
 
--Gördüzmü, - dedi, - yağıdan da böyük yağı varmış. Yerimiziyurdumuzu satıblar. Bizim də bir ölməyimiz qalır. Neynəyək, birləşək, kürək-kürəyə verək, yerimizi qoruyaq.
+-Gördüzmü, - dedi, - yağıdan da böyük yağı varmış. Yerimizi-yurdumuzu satıblar. Bizim də bir ölməyimiz qalır. Neynəyək, birləşək, kürək-kürəyə verək, yerimizi qoruyaq.
 
 Dinən yox idi. Baş-başa verib düşünürdülər. Hərə daha çox öz evini, öz sürülərini düşünürdü. Bu da Əyriqarın yamaclarında birinə qarışmayan, böyük-böyük bölünüb otluyan sürülərin, əmiyədayıya hürən itlərin, evləri evlərdən ayıran çəpərlərin düşüncəsiydi. Çoxu artıq bilirdi neyliyəcək: "Qurtan ağa hökumət adamıdı, əlli qoyun verərəm, mənə toxunmaz". Bir-birinin ağzına tüpürüb lərmiş kimi çoxu elə bu fikirdəydi: "Ac qoyunum, sağ qoyunum". Baş-başa verib düşünüb-daşınsalar da, su kimi ətəklərdə dağılırdılar. Dağılıb yayındıqları üçün də dapdayaz idilər. Elə dayazlaşmışdılar ki, Lemsə Qurtan bu çaydan keçəcəydi, ayağının altı da islanmayacaqdı. Bir vaxtlar sirli-qorxulu, baş açılmaz bir göl kimi bütöv, bir-birinin içində olan Qarakəllələr öz gözləri görə-görə hərəsi bir yana axmışdı. Göldən birdən-birə açılan balaca bir dağ çayı yer üzü ilə tələsə-tələsə axdığı təki yaşamağa tələsdilər.
 
@@ -3234,7 +3234,7 @@ Qarının malının-atının sayı-hesabı itdi, artıq kəndə sığışmaz old
 
 -Böyük Nənəmizin ruhu üçün olsun, -dedi. Körpü saldırdı: - Qarakəllə qırğınında ölənlərin ruhu şad olsun, -dedi.
 
-Göyüş də arxacları, yurdları təmizləyə-təmizləyə böyüdü. Göyala gözlü, su kimi sağlam bir oğlan oldu.
+Göyüş də arxacları, yurdları təmizləyə-təmizləyə böyüdü. Göy-ala gözlü, su kimi sağlam bir oğlan oldu.
 
 Qarının dediyi ruzigar çalxandı, on gün tufan oldu, yağışdan dünya üzü gözünü aça bilmədi, sonra yellər əsdi, evlər-eşiklər daşkəsək altında qaldı. Quraqlıq düşdü, bir qarış dil çıxartdı torpaq. Dünyanı gənə basdı, biri Qoşqar evinə düşmədi.
 

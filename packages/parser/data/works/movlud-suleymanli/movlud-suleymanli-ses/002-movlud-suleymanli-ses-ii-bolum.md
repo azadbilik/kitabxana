@@ -328,7 +328,7 @@ Götürüb evə apardılar, dedilər, ürəyi gedib. Atlardan azca aralı yenə 
 
 Səlmi aradaydı, fikirləşib nəsə qururdu yenə. Kartofsatan yaxınlaşıb:
 
--Ürəyi gedən yaxşı şey idi, - dedi, Dəmirə baxdı, Dəmir gəndəngənə başını tərpətdi, "hə..." - amma hayıf ki, - Kartofsatan əlini ürəyinin üstünə qoydu. - Şəhərdə heç yaşayamaz, zirzə zirzəmidə gərək.
+-Ürəyi gedən yaxşı şey idi, - dedi, Dəmirə baxdı, Dəmir gendən-genə başını tərpətdi, "hə..." - amma hayıf ki, - Kartofsatan əlini ürəyinin üstünə qoydu. - Şəhərdə heç yaşayamaz, zirzə zirzəmidə gərək.
 
 Səlmi kök, dolu bədənli bir qızın qolundan tutub atlara sarı gətirdi, qız atların arasından keçib lap yaxınlaşdı, əlini belinə qoyub Kartofsatana baxdı.
 
@@ -1120,7 +1120,7 @@ Oğlanlar hamısı birdən əllərini bir-birinə sürtürdülər, sonra da idma
 
 -Uux, - eləyib özünü telefon köşkünə soxdu.
 
-Kartofsatanın da kefi özü demiş, ala buludda oynuyurdu, üzügözü gün düşmüş əkin yerinə oxşadı birdən-birə:
+Kartofsatanın da kefi özü demiş, ala buludda oynuyurdu, üzü-gözü gün düşmüş əkin yerinə oxşadı birdən-birə:
 
 -Bəlkə gələk yenə, ayınnı-uyunnu, paylı-ürüşdü, o dönəmki kimi, yığılaq dör başına... a Yumru!..
 
@@ -1582,7 +1582,7 @@ Nazlı yadına düşdü, başını tutub sakitcə:
 
 Beləcə qaranlıq qovuşur, gündüzdən dingildəyənə, sevinənə
 
-oxşayan altı mərtəbəli bu qədim binanın adamları gileylənəgileylənə kədərlənir, ağırlaşır, yan-yörədə özlərinin də xəbəri olmadan sıxıntılı hava yaradırdılar.
+oxşayan altı mərtəbəli bu qədim binanın adamları gileylənə-gileylənə kədərlənir, ağırlaşır, yan-yörədə özlərinin də xəbəri olmadan sıxıntılı hava yaradırdılar.
 
 Kələyin qeybdənmiş kimi eşitdiyi səslər bu pıçıltılardımı görəsən... Doğrudan da, əsl dualar elə bunlardı, bu gileylərdi, çən kimi, duman kimi üstünə gəlirdi hardansa...
 
@@ -2080,7 +2080,7 @@ Hamı boylandı, Hacının elə bil ürəyini çəkdilər.
 
 Hacı ona sarı getdi.
 
--Hacı, birinə də döydürsən özünü, ölənəcən bəsindi, - Tokayın səsiydi deyəsən, boyu-buxunu, geyimi-keçimi səsi də seçilirdi hayküyün içində.
+-Hacı, birinə də döydürsən özünü, ölənəcən bəsindi, - Tokayın səsiydi deyəsən, boyu-buxunu, geyimi-keçimi səsi də seçilirdi hay-küyün içində.
 
 -Ay camaat, çıxın, bayıra çıxın. - Neftçi Əsəd mərtəbələr sarı əllərini yelləyirdi. Kimsə dedi:
 

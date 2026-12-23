@@ -168,7 +168,7 @@ Sarı düyə doğa bilmirdi, başını yerə sürtə-sürtə böyürürdü.
 
 Elə bu vaxt kəndin başı üstündən molla Vəlinin səsi eşidildi.
 
-Dolu, qarayel səmtdən yer üzündəki bütün canlıların gözü görəgörə gəlirdi. Ona görə də bütün canlılar bir köynək balacalaşmışdı, gözlərini döyə-döyə dolunun gəlib keçməyini gözləyirdi. Dünyanı elə bil bir yanı üstə sıxırdılar. Dolu yaxınlaşdıqca bağır çatlayırdı.
+Dolu, qarayel səmtdən yer üzündəki bütün canlıların gözü görə-görə gəlirdi. Ona görə də bütün canlılar bir köynək balacalaşmışdı, gözlərini döyə-döyə dolunun gəlib keçməyini gözləyirdi. Dünyanı elə bil bir yanı üstə sıxırdılar. Dolu yaxınlaşdıqca bağır çatlayırdı.
 
 Molla Vəli hündür bir təpənin başına çıxıb üzü doluya qarşı zil səsiylə əzan çəkirdi ki, dolunu qaytarsın. Kənd müəllimləri məktəbin pəncərəsindən baxıb gülümsəyirdilər. Coğrafiya müəllimisə mollanı xəritədə göstərirmiş kimi çubuğunu uzadıb, uğunub getmişdi.
 
@@ -314,7 +314,7 @@ Oğlan sıçrayıb Əsmərin tərkinə mindi. Əvvəl əllərinə yer tapa bilm�
 
 Çöküb bir daşın dibində oturdu. Üz-gözü bayaqkından gözəl idi. Bu yəqin ki, ağlamağının səbəbini anlamadığındandı. Üzündə qüssə də vardı, sevincin, şadlığın içiylə axırdı. Amma Əsmər bir-birinə qarışmış bu qüssə, bu sevinc, bu göz yaşları üçün çox cavan idi. Bu quş səsiylə, su səsiylə dolu hava, təpəliklər, təpəliklərin arasındakı güllü-çiçəkli balaca düzənlik, uzaqdan təkcə yuxarısı görünən dağlar, Əsmər, yan-yörədəki irili-xırdalı daşlar, qayalar bir-birinə qovuşub, bir-birini tamamlayıb, bütöv bir mənzərə yaratmışdı. Əsmərin bu qüssəli, sevincli, şad görkəmi də daha çox bu mənzərəyə aid idi. Bürüşüb bir daşın dibindəcə oturmuşdu, gözə görünən nə vardısa elə bil hamısının, - bir-birinə qovuşub, bir-birini tamamlayan bütöv bir mənzərə yaratmış quş səsiylə, su səsiylə dolu havanın, bu balaca düzənliyin kökü, özəyi Əsmər idi. Hər şey Əsmərdən başlayırdı... Qalxıb ayaqyalın alın, başıaçıq, uzaqdan nöqtə boyda görünən at qaraltılarına tərəf qaçdı.
 
-Hər Hərdən-hərdən dən at öskürəyi eşidilirdi. Öskürən öz atlarıydı. Gözləri sulanmışdı. İçini vura-vura iştahasız-iştahasız ot qırpırdı. Yüyənləyib mindi. Minən kimi də elə bildi naxırçı oğlu tərkindədi. Tükləri biz-biz oldu, sürüşüb düşdü. Gözləri dolmuşdu. Üzündəgözündə bir-birinə qarışa-qarışa yenə bayaqkı qüssə, sevinc, ağlamaq havası dolaşdı. Yuxudaymış kimi heç nə anlamadan gözləri önündə qığılcım oynaşa-oynaşa atı yedəkləyib kəndə doğru getdi...
+Hər Hərdən-hərdən dən at öskürəyi eşidilirdi. Öskürən öz atlarıydı. Gözləri sulanmışdı. İçini vura-vura iştahasız-iştahasız ot qırpırdı. Yüyənləyib mindi. Minən kimi də elə bildi naxırçı oğlu tərkindədi. Tükləri biz-biz oldu, sürüşüb düşdü. Gözləri dolmuşdu. Üzündə-gözündə bir-birinə qarışa-qarışa yenə bayaqkı qüssə, sevinc, ağlamaq havası dolaşdı. Yuxudaymış kimi heç nə anlamadan gözləri önündə qığılcım oynaşa-oynaşa atı yedəkləyib kəndə doğru getdi...
 
 -Beli qırılmayacaq ha, minsən bu üzülmüşü, a qızım. - Biçinçilər biçindən qayıdırdılar.
 
@@ -410,7 +410,7 @@ qatılaşdı, isti düşdü. Kənddə kim vardı, kölgəlikdən çıxıb ata ta
 
 Kərtənkələlər atın qarnında buğlana-buğlana balacalaşdı, balacalaşdıqca da hərəsi öz balasına oxşadı. Bu odun, bu istinin içindən atdanıb, partdayıb çıxmaq istəyirdilər, tərpənə bilmirdilər, su kimi, işıq kimi bir bərabərdə, bir qaydada azala-azala qımıldaşırdılar.
 
-Atın içi dəlinirdi. Hardansa səs-küy eşidildi, at səsə sarı döndü. Batqın səslə kişnəyə-kişnəyə hay-küyün başına dolandı. Bu səsküyün içində bir doğma səs sap kimi çözələnirdi. Bu, Əsmərin anası Narıncın səsi idi:
+Atın içi dəlinirdi. Hardansa səs-küy eşidildi, at səsə sarı döndü. Batqın səslə kişnəyə-kişnəyə hay-küyün başına dolandı. Bu səs-küyün içində bir doğma səs sap kimi çözələnirdi. Bu, Əsmərin anası Narıncın səsi idi:
 
 -Alça, Alça!
 
@@ -666,7 +666,7 @@ O nəsildə də bunu eşidib təzə doğulan oğlan uşağının adını Xalıl 
 
 Bu elə bir vaxt idi ki, düşmənçilik su dibi kimi lillənib böyüyün-kiçiyin içinə çöküb paslana-paslana kin bağlayırdı.
 
-Birinci kərə evdən yaraqsız çıxan hər iki nəslin kişiləri elə bildilər çılpaqdılar, günəşli havada üşüyüb titrədilər. Uçunauçuna axşamacan özlərinə yer gəzdilər. Beləcə, payız gəldi. Xırman üstə hər iki nəslin ağsaqqalı bir-birinə salam verdi.
+Birinci kərə evdən yaraqsız çıxan hər iki nəslin kişiləri elə bildilər çılpaqdılar, günəşli havada üşüyüb titrədilər. Uçuna-uçuna axşamacan özlərinə yer gəzdilər. Beləcə, payız gəldi. Xırman üstə hər iki nəslin ağsaqqalı bir-birinə salam verdi.
 
 Düşmənçiliyin qanlı, sıxıntılı illəri iki nəslin ikisini də dəyişmişdi. Xalı! kökü bir vaxtlar saz düzəldərdi. Dünyanın o başından onların evlərinə saz almağa gələrdilər. Narıncın nəsli deyib-gülən idi. Amma Xalı! kökünün balacadan tutmuş böyüyəcən səsi gərləşdi, kəndin sözüylə desək "səslərinə qan sağıldı". Bu uzun illərin içində dünyaya gələn uşaqlar sazın asıldığı yerdə tüfəng gördülər. Narıncın nəslisə kənddə ən qaraqabaq oldu.
 
@@ -830,7 +830,7 @@ Qarı gülüb Narıncın başını sığalladı:
 
 Elçiləri yurdun qorxusu, xofu basmışdı, ayaqlarını sürüyürdülər.
 
--Sizinki təzədən yaşamaqdı. Bu vaxtacan nə olub, nələr olub, atın başınızdan, unudun. - Kənd soveti sədri belə deyib gendəngenə Narıncın atasına baxıb gülümsədi. Gərək qurban kəsəsiz ayağım altda, sizi barışdırmaq mənnən.
+-Sizinki təzədən yaşamaqdı. Bu vaxtacan nə olub, nələr olub, atın başınızdan, unudun. - Kənd soveti sədri belə deyib gendən-genə Narıncın atasına baxıb gülümsədi. Gərək qurban kəsəsiz ayağım altda, sizi barışdırmaq mənnən.
 
 Qabaqdakı ucaboylu, enlikürəkli adamı elə bil yoldan qaytarmışdılar. Elə bil harasa tələsirmiş, döndərib bura gətiriblər. Ona görə də yerində yarımçıqlıq vardı. Narınc onu görən kimi udqundu...
 

@@ -236,7 +236,7 @@ Gəlin uşaqların əlindən tutub arabadan düşdü. Üzü-gözü hələ də yu
 
 Kəndin körpüsü tikilmişdi, indi yol çəkilirdi. Bir vaxtlar Çapıq Komissarın Arıqoğluna dediyi körpüydü. O kənddəsə Ayaz ağanın bağlarını doğrayıb əkin eləmişdilər, camaat yığışıb torpaq becərirdi. Ağ aşığın aşıqlıq işi başından aşmışdı. Bir ayağı rayondaydı, çalıb-çağırırdı. Torpaq işinə çıxmağa vaxtı yox idi.
 
-Kənddə son vaxtlar ən çox poçtalyon Tanrıverdinin arvadının səsi eşidilirdi. Gündə azı üç dəfə oğlunun ardınca düşüb söyüb qarğıya-qarğıya Ayaz ağanın evinin yanından dartıb aparırdı. Kirpiyinəcən sarı-sulu gədəsə yenə qaçıb Ayaz ağanın evinin dibköşüyünü axtarırdı. Axtara-axtara illərin, ayların keçdiyindən, özünün də böyüyüb yekə oğlan olduğundan xəbəri yox idi.
+Kənddə son vaxtlar ən çox poçtalyon Tanrıverdinin arvadının səsi eşidilirdi. Gündə azı üç dəfə oğlunun ardınca düşüb söyüb qarğıya-qarğıya Ayaz ağanın evinin yanından dartıb aparırdı. Kirpiyinəcən sarı-sulu gədəsə yenə qaçıb Ayaz ağanın evinin dib-köşüyünü axtarırdı. Axtara-axtara illərin, ayların keçdiyindən, özünün də böyüyüb yekə oğlan olduğundan xəbəri yox idi.
 
 Xalı! gedib oxuyub qayıtmışdı, kənddə müəllim idi. Bir müddət Sarıcaya, - su gətir, - deyəndə də elə bil hayıf almaq, acıq çıxmaq üçün deyirdi. Yavaş-yavaş öyrəşdi - elə yaxşısı buymuş, - deyə beş-altı uşaq atası oldu...
 
@@ -424,7 +424,7 @@ Kişi başını aşağı saldı, iri addımlarla dönüb qapıya sarı getdi."
 
 Narıncın ürəyi çəkilirdi, xeyli nə istədiyini anlayammadı. Haradansa quzey, durğunluq, daha doğrusu, günsüzlük çoxusu gəlirdi. Qızlar bir-birinə söz ata-ata çuğundur dibi döyürdülər. Narıncı bürümüş qoxu da günsüzlük, quzey qoxusu deyildi, qızların əkib kətmənlədiyi tərlanın qoxusuydu.
 
-Yazın ilkiydi, onunçün də her şeydə boşalmaq, sökülüb-tökülmək, mək, çözələnmək havası vardı. Hava bulanmışdı. Göy üzünün dərinliklərindən neçə vaxtdı elə hey buludlar qaynayırdı. Yerdəngöydən ildən-ilə qalmış, xarlanmış qar qoxusu gəlirdi, bu qoxunu da kənddən bir az aralıdakı dərəni az qala yarıyacan doldurmuş sel gətirirdi. Bağlardakı, bağçalardakı ceviz ağaclarının içi ət kimi yumşalmaqdaydı. İlxıçı evinin bir otağını tikdirib düzəltdirmişdi. Bir otağın hələ üstü açıq idi. Bu çiskinli, dumanlı havada daşdan çəpər çəkirdi.
+Yazın ilkiydi, onunçün də her şeydə boşalmaq, sökülüb-tökülmək, mək, çözələnmək havası vardı. Hava bulanmışdı. Göy üzünün dərinliklərindən neçə vaxtdı elə hey buludlar qaynayırdı. Yerdən-göydən ildən-ilə qalmış, xarlanmış qar qoxusu gəlirdi, bu qoxunu da kənddən bir az aralıdakı dərəni az qala yarıyacan doldurmuş sel gətirirdi. Bağlardakı, bağçalardakı ceviz ağaclarının içi ət kimi yumşalmaqdaydı. İlxıçı evinin bir otağını tikdirib düzəltdirmişdi. Bir otağın hələ üstü açıq idi. Bu çiskinli, dumanlı havada daşdan çəpər çəkirdi.
 
 Dəmirçi dükanının bacası tüstülənirdi. Tüstünün qığılcımlı olmasından bilinirdi ki, dəmirçi körüyü işləyir.
 

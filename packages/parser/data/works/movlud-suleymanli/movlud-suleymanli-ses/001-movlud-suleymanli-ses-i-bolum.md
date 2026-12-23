@@ -1006,7 +1006,7 @@ Məleykə neçə gündü, həyətdəki balaca bağçada oturub aşağı-yuxarı 
 
 -Sus, ad çəkmə...
 
-Haley qala dibindən qayıdanda arvadlar yenə Məleykənin başına yığışmışdılar. Aşağılara artıq toran çökmüşdü, yuxarı mərtəbələrin pəncərələrində hələ də işıq oynayırdı. Haley Məleykəni səsindən tanıdı, arxası ona sarıydı, həyətin alaqaranlığında heç kəsin üzgözü seçilmirdi. "Elə bil əski yeyirəm, heç nəyin dadı qalmayıb..." Haley xeyli yadına sala bilmədi ki, üç-dörd ay bundan qabaq bu yoğun, xırıltılı, bişmiş səs sonra nə dedi. Pilləkənləri çıxa-çıxa xatırlamağa çalışırdı, gözlərini yumub qapısının ağzında dayandı.
+Haley qala dibindən qayıdanda arvadlar yenə Məleykənin başına yığışmışdılar. Aşağılara artıq toran çökmüşdü, yuxarı mərtəbələrin pəncərələrində hələ də işıq oynayırdı. Haley Məleykəni səsindən tanıdı, arxası ona sarıydı, həyətin alaqaranlığında heç kəsin üz-gözü seçilmirdi. "Elə bil əski yeyirəm, heç nəyin dadı qalmayıb..." Haley xeyli yadına sala bilmədi ki, üç-dörd ay bundan qabaq bu yoğun, xırıltılı, bişmiş səs sonra nə dedi. Pilləkənləri çıxa-çıxa xatırlamağa çalışırdı, gözlərini yumub qapısının ağzında dayandı.
 
 ...indi elə bil əski yeyirəm, vallah..." - arvadın ağzında nəsə vardı, ona görə də səsi az qalırdı partlasın. Trolleybusdakı çopur arvad Kələyin birdən yadına düşdü: "Həə, sumkasını açdı, qoydu ortalığa, hamı yol gedə-gedə sumkanın başına yığışdı ..." Dönüb qapının ağzından həyətdəki balaca bağçaya baxdı, Məleykə yenə əllərini dodaqlarının üstə qoyub:
 
@@ -1760,7 +1760,7 @@ Milisioner kişiyə ya sarı bir az da əyildi:
 
 -Nə deyirsən? Nə dedin? - Dönüb Tofiqə baxdı. - Nə dildə danışır bu? Gəl görüm! - Kartofsatanın qolundan tutub binanın altındakı tağlı qapıya tərəf dartdı.
 
-Qolumu burax, - dedi Kartofsatan, yuxuda görübmüş kimi üzgözü o qədər də yadında qalmayan yumru qızı xatırladı, damarları boyu qəribə bir istilik dolaşdı, başını qaldırıb olduğu evin pəncərəsini axtardı, onu da tapmadı. Rəngini itirib bozarmış əllərini havada oynada-oynada qapıya doğru getdi. - Mənim əllərim indicə torpaqdan çıxıb, bu əllərdi sizin dənciyinizi dolduran. Aparıb nəyimi əlimnən alacaqsan ki, belənci böyələklənibsən.
+Qolumu burax, - dedi Kartofsatan, yuxuda görübmüş kimi üz-gözü o qədər də yadında qalmayan yumru qızı xatırladı, damarları boyu qəribə bir istilik dolaşdı, başını qaldırıb olduğu evin pəncərəsini axtardı, onu da tapmadı. Rəngini itirib bozarmış əllərini havada oynada-oynada qapıya doğru getdi. - Mənim əllərim indicə torpaqdan çıxıb, bu əllərdi sizin dənciyinizi dolduran. Aparıb nəyimi əlimnən alacaqsan ki, belənci böyələklənibsən.
 
 -Gəl, sənin dilini bilən var orda, gəl, demoqoqluq eləmə. - Milisioner onu camaatın arasından keçirib qapıdan çıxartdı.
 
@@ -2036,7 +2036,7 @@ Sürücü onun enli kürəyinə, əzələli qollarına baxıb bu yaxın vaxtlard
 
 -Adın nədi?
 
-Sürücünün hirsindən rəngi dəyişdi, bir şey anlamadığından üzgözü qırış-qışır olmuşdu.
+Sürücünün hirsindən rəngi dəyişdi, bir şey anlamadığından üz-gözü qırış-qışır olmuşdu.
 
 -Nolub?
 
@@ -2812,7 +2812,7 @@ Qoca başını yerdən qaldırıb yanakı Səncərə baxdı:
 
 -Hə, bildim, yaxşı tanıyıram, dərin kökdü, amma incimə, qarışığı çox oldu.
 
--Kim qarışmadı ki, rəhmətliyin oğlu, sən özün araba oxşamırsan? - dönüb kişinin balaca, arıq, ağ saqqallı qaraşın üzünə baxdı. - Sizdən yenə keçən olacaq o taya? Varsa yerinyurdun de, tapım, addadım o taya.
+-Kim qarışmadı ki, rəhmətliyin oğlu, sən özün araba oxşamırsan? - dönüb kişinin balaca, arıq, ağ saqqallı qaraşın üzünə baxdı. - Sizdən yenə keçən olacaq o taya? Varsa yerin-yurdun de, tapım, addadım o taya.
 
 -Var, amma özləri tapacaq səni. Bəs sizdən, - Maday öyünən - addıyan varmı?
 
@@ -2832,7 +2832,7 @@ Doğrudan da, meşəliyi keçəndə dörd yanlarını kəsdilər, uşaqları gö
 
 Bir əsgər atı yedəkləyirdi, amma elə bil onların gözlədiyi səmtə yox, daşlı-kəsəkli yollarla o biri üzü görünməyən dağlara tərəf getdilər...
 
-O vaxt Səncər sərhəddən aralı oturub yollara - izlərə boylanaboylana boyana müştəri gözləyirdi ki, pulunu alsın, özünü də bu taya
+O vaxt Səncər sərhəddən aralı oturub yollara - izlərə boylana-boylana boyana müştəri gözləyirdi ki, pulunu alsın, özünü də bu taya
 
 addatsın. Daşların, qayaların arasında oturub, təkliyin, daha doğrusu, sərhədlərin qorxusundan özü də qiymətini artırmışdı. Bu dəfə çox pul istəyəcəkdi; deyəcəyi sözləri də fikirləşmişdi: "Addımımı güdüllər, qorxuludu, hər daşın dibində şahın bir adamı var, aldığımı da onlara verirəm. Sizə nə var, siz qaçıb canınızı qurtarırsınız, mən qalıram əllərində..."
 
@@ -3630,7 +3630,7 @@ Kamal üst-başını düzəldə-düzəldə gəlib pəncərədən bayıra öaxdı
 
 İkisi də eyni vaxtda Dəmiri xatırladı... Elə bu gün idi, Kamalın kabinetinin ayaqlığında elə dayanmışdı, elə bil əriyirdi, get-gedə Kamalın gözünün qabağında balacalaşmaqdaydı.
 
--Haley müəllimin küçəsini sildirdim, süpürtdürdüm, - dedi, üzgözü rəngdən-rəngə düşdü, - dedi, - pəncərəsinəcən yudurtdum.
+-Haley müəllimin küçəsini sildirdim, süpürtdürdüm, - dedi, üz-gözü rəngdən-rəngə düşdü, - dedi, - pəncərəsinəcən yudurtdum.
 
 -Bir şey öyrənə bildin?
 
