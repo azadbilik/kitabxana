@@ -16,7 +16,7 @@ status: DRAFT
 Hicran ilə kim, daməni-qəm dəstrəsimdir,
 Şadəm ki, xəyalın, gözəlim, həmnəfəsimdir.
 
-Gül ayrısı bir bülbuli-bimarü qəminəm,
+Gül ayrısı bir bülbüli-bimarü qəminəm,
 Əfğan ilə bu guşeyi-mehnət qəfəsimdir.
 
 Cismimdəki biman könül haləsi, guya,

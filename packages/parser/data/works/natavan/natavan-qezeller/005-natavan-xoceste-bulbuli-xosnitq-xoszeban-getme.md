@@ -28,7 +28,7 @@ Bir-iki dəm mənə ol bari həmzəban, getmə.
 Yeni nümüvv eləyən, sərvvəş, dayan bari,
 Sirişkimi qoy edim payinə rəvan, getmə!
 
-Mənə ki, guşeyi-cəşm ilə bir nəhan baxdın,
+Mənə ki, guşeyi-çeşm ilə bir nəhan baxdın,
 Tez öldürər məni bu möhnəti-nəhan, getmə!
 
 Düşə əyaqdən ol sərvi-qamətin, billah,

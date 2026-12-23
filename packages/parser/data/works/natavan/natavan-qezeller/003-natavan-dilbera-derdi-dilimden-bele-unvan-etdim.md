@@ -17,7 +17,7 @@ Dilbəra, dərdi-dilimdən belə ünvan etdim
 Ki, qəmi-hicrdə dil mülkünü viran etdim.
 
 Mümkün olmaz mənə vəslin bilirəm həşrə kimi,
-Ol səbab məskənimi guhi biyaban etdim.
+Ol səbəb məskənimi kuhi biyaban etdim.
 
 Eşq sultanı mənim qətlimə fərman gətirib,
 Etmədim tərki-vəfa, taəti fərman etdim.
