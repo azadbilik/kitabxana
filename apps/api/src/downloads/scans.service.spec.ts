@@ -77,6 +77,13 @@ describe('ScansService.forWork', () => {
     expect(scan).toMatchObject({ key: 'anl-10222', page: 32 });
   });
 
+  it('opens works from the Ganjoor and Lider imports at their 1957 page too', async () => {
+    expect(await scans.forWork({ sourceId: 'ganjoor-133794', sourceNote: 'https://ganjoor.net/mahasti/robaee/sh1' }))
+      .toMatchObject({ key: 'anl-10222', page: 9 });
+    expect(await scans.forWork({ sourceId: 'lider2004-mahsati-p101-24', sourceNote: null }))
+      .toMatchObject({ key: 'anl-10222', page: 18 });
+  });
+
   it('offers nothing without the file', async () => {
     expect(await scans.forWork({ sourceId: 'kxn-501-t1', sourceNote: null })).toBeNull();
     expect(

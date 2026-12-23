@@ -6,6 +6,7 @@ import * as os from 'node:os';
 import * as path from 'node:path';
 import { promisify } from 'node:util';
 import { PrismaService } from '../prisma/prisma.service';
+import { MAHSATI_1957 } from './first-printings';
 import { SCAN_STARTS, SCAN_TEXT_END } from './scan-starts';
 
 const run = promisify(execFile);
@@ -107,16 +108,11 @@ const STARTS: Record<string, number> = { ...SCAN_STARTS, ...KNOWN_STARTS };
 
 /**
  * A work's first printing, where its text was typed from a later reprint that has no scan here:
- * the scan of the first printing, opened at the work's PDF page. Məhsəti's rubais in Nigar
- * Rəfibəyli's translation were typed from «Seçmələr»; these four first appeared in the 1957
- * Azərnəşr «Рүбаиләр» (National Library 10222, one PDF page per spread).
+ * the scan of the first printing, opened at the work's PDF page
  */
-const FIRST_PRINTING: Record<string, { key: string; page: number }> = {
-  'archive-kss1-mahsati-t65': { key: 'anl-10222', page: 32 }, // Meyxanə önündə: No. 50, p. 60
-  'archive-kss1-mahsati-t73': { key: 'anl-10222', page: 41 }, // Acıqlanma: p. 78
-  'archive-kss1-mahsati-t79': { key: 'anl-10222', page: 48 }, // Dedim bir gəl: p. 92
-  'archive-kss1-mahsati-t91': { key: 'anl-10222', page: 66 }, // Camalına həsrət: p. 128
-};
+const FIRST_PRINTING: Record<string, { key: string; page: number }> = Object.fromEntries(
+  Object.entries(MAHSATI_1957).map(([sourceId, page]) => [sourceId, { key: 'anl-10222', page }]),
+);
 
 /**
  * The last page of a book's text, read off the scan by hand: what follows is notes, contents or
