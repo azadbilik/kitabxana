@@ -553,12 +553,12 @@ export default async function WorkPage({ params, searchParams }: Props) {
               </Link>
             )}
             {work.collection && (
-              <Link prefetch={false} href={localePath(locale, `/collections/${work.collection.slug}`)} className="next-up-prev">
+              <Link prefetch={false} href={localePath(locale, `/collections/${work.collection.slug}`)} className="next-up-prev next-up-contents">
                 {t('book_contents')}
               </Link>
             )}
             {!nextUp && nav.next && (
-              <Link prefetch={false} href={navHref(nav.next)!} className="next-up-prev" rel="next">
+              <Link prefetch={false} href={navHref(nav.next)!} className="next-up-prev next-up-onward" rel="next">
                 <span className="sr-only">{t('next')}: </span>
                 <bdi {...titleLang(navTitle(nav.next))}>{navTitle(nav.next)}</bdi>
                 <span aria-hidden="true"> →</span>

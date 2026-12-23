@@ -1479,6 +1479,12 @@
 /* Before the end of a paged text, or at the end of a book, there is no card: the same row
    of quiet links leads back, to the contents and on */
 :root .next-up-nav--links { margin-top: 1.5rem; }
+/* On a phone the three do not fit one line: back and on share the first, the contents sit under them */
+@media (max-width: 600px) {
+  :root .next-up-nav--links .next-up-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+  :root .next-up-nav--links .next-up-onward { grid-column: 2; text-align: right; }
+  :root .next-up-nav--links .next-up-contents { grid-column: 1 / -1; grid-row: 2; text-align: center; }
+}
 :root .next-up-prev bdi:lang(fa) { font-family: var(--font-arabic); }
 :root p.work-nav-hint { margin-top: 1rem; }
 
