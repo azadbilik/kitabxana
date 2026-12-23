@@ -1694,7 +1694,7 @@ Kimdisə elə camaatın arasından dilləndi:
 
 -Əşi, sən suda olanda, quruda çox şeylər olur, sənin xəbərin yoxdu.
 
-Tofiq gəndən-gənə:
+Tofiq gendən-genə:
 
 -A kişi,- dedi, yaxınlaşıb hələ də sargısıyla əlləşən Kartofsatanın köynəyindən dartdı. - Bura bax, bəlkə həyətə girəndə itə mırıldamısan, o da qapıb səni?!
 
