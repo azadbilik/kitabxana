@@ -19,6 +19,7 @@ export const GENERIC_TITLES = new Set(
     'Bağlamalar', 'Divan', 'Növhələr', 'Felyetonlar', 'Müsəddəslər', 'Pyeslər', 'Müstəzadlar',
     'Dodaqdəyməz təcnislər', 'Digər şeirlər', 'Digər', 'Təmsillər', 'Tərcibəndlər', 'Mənzum hekayələr',
     'Mürəbbelər', 'Satirik şeirlər', 'Povestlər', 'Xatirələr', 'Romanlar', 'Poema',
+    'Fars dilində divan: qəzəllər', 'Fars dilində divan: qəsidələr',
     // ru
     'Газели', 'Диван', 'Рубаи', 'Маснави', 'Мафрады', 'Тарджибанды', 'Другие стихотворения',
     'Отдельные стихотворения', 'Кыты', 'Касыды', 'Персидский диван: газели', 'Персидский диван: касыды',
