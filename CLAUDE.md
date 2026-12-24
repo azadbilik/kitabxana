@@ -22,6 +22,7 @@ pnpm check                      # typecheck every package (no build)
 pnpm --dir apps/api test        # API unit tests (vitest)
 pnpm --dir apps/web test        # web unit tests (vitest); `pnpm --dir apps/web lint` for ESLint
 pnpm --dir apps/api test        # API unit tests (vitest); CI runs both before building images
+TEST_DATABASE_URL=<a migrated database> pnpm --dir apps/api test .db.spec   # the API tests that need a real Postgres (the homepage catalog tiles, `works/catalog.db.spec.ts`): each runs in a transaction it rolls back; skipped without the variable, and CI runs them on the a11y fixture library
 pnpm --dir apps/web a11y [paths]   # axe-core (WCAG 2.2 A/AA) over every kind of page in a real browser, both themes, desktop and phone, high contrast too, and that no page is wider than a phone's screen (375px, and 320px at the largest text); BASE_URL picks the site (default http://localhost:3000). CI runs it through scripts/a11y-ci.sh on a fixture library (apps/api/prisma/seed-a11y.ts) and a violation stops the deploy; `pnpm --dir apps/web lint` carries jsx-a11y's recommended rules
 pnpm --dir apps/api rerender [--dry-run]   # re-render every stored bodyHtml (works, translations) through the sanitising renderer; run after changing common/utils/markdown.ts. In the API container: node dist/scripts/rerender.js
 node scripts/smoke.mjs          # check the live site: pages, sitemap, search, a download (BASE_URL overrides); .github/workflows/smoke.yml runs it daily and a failure emails
