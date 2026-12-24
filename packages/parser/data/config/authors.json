@@ -6096,6 +6096,7 @@
   },
   {
     "slug": "sururi",
+    "transcribed": [{"file": "sururi-divan.md", "archive": "sururi-divani", "sourceKey": "archive-sururi-divani", "sections": [{"first": "Qəsidə: Sanma hər şəb göstərir ey mah əxtər asiman", "collection": "sururi-qesideler", "titleAz": "Qəsidələr", "genre": "POEM", "layout": "verse"}, {"first": "Qəzəl: Təşnə olub dəmbədəm xuni-gözün çün qan ana", "collection": "sururi-qezeller", "titleAz": "Qəzəllər", "genre": "POEM", "layout": "verse"}, {"first": "Müxəmməs: Çün pərişan oldı ruxsarında zülfün tarəsi", "collection": "sururi-murebbeler", "titleAz": "Müxəmməs, mürəbbelər və müsəmmət", "genre": "POEM", "layout": "verse"}, {"first": "Qitələr", "collection": "sururi-qiteler", "titleAz": "Qitələr, lüğəzlər, müəmmalar, mətlələr və müfrədlər", "genre": "POEM", "layout": "verse"}, {"first": "Qəzəl: Ey sənəm zülfündə xalın daneyi-dami-bəla", "collection": "sururi-nisbet", "titleAz": "Süruriyə nisbət verilən qəzəllər", "genre": "POEM", "layout": "verse"}]}],
     "nameAz": "Süruri",
     "nameRu": "Сюрури",
     "nameEn": "Sururi",
