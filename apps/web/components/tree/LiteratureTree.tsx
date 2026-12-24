@@ -66,6 +66,17 @@ type Bough = TreeLayout['boughs'][number] & { name: string };
 
 const RAD = Math.PI / 180;
 
+/** A name as typed without its diacritics, for finding it */
+const FOLD: Record<string, string> = { ə: 'e', ı: 'i', i̇: 'i', ö: 'o', ü: 'u', ş: 's', ç: 'c', ğ: 'g', ё: 'е' };
+const fold = (s: string) => s.toLocaleLowerCase('az').replace(/i̇|[əıöüşçğё]/g, (c) => FOLD[c]).replace(/[’'`\-]/g, '');
+
+/** The reader asked for no motion, in the system or on /accessibility */
+const calm = () => document.documentElement.dataset.motion === 'reduce' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function Tick() {
+  return <svg className="lt-tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-6.5" /></svg>;
+}
+
 /** A smooth line through the points, in order (Catmull-Rom, as cubic curves) */
 function through(p: { x: number; y: number }[]) {
   let d = `M${p[0].x} ${p[0].y}`;
@@ -100,6 +111,9 @@ export function LiteratureTree({
   const [touch, setTouch] = useState(false);
   const [bough, setBough] = useState<string | null>(null);
   const [threadKey, setThreadKey] = useState<string | null>(null);
+  /** What the reader typed to find an author on the tree */
+  const [query, setQuery] = useState('');
+  const picks = useRef<HTMLDivElement>(null);
   /** Which side of the leaf its card opens on, so that it stays inside the window */
   const [side, setSide] = useState<'l' | 'c' | 'r'>('c');
   const svg = useRef<SVGSVGElement>(null);
@@ -140,6 +154,9 @@ export function LiteratureTree({
   }, [threads]);
   const pickThread = (key: string | null) => {
     setThreadKey(key);
+    setQuery('');
+    // The line is drawn in the picture above: bring as much of it into view as fits over the threads' names
+    if (key) picks.current?.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' });
     history.replaceState(null, '', key ? `#thread-${key}` : window.location.pathname + window.location.search);
   };
 
@@ -210,7 +227,43 @@ export function LiteratureTree({
     setSide(at < 0.3 ? 'l' : at > 0.7 ? 'r' : 'c');
   };
 
-  const dim = thread ? new Set(way) : null;
+  /** Leaves whose name holds what was typed, whatever the diacritics («nesimi» finds Nəsimi) */
+  const found = useMemo(() => {
+    const q = fold(query.trim());
+    if (q.length < 2) return null;
+    return leaves.flatMap((l, i) => (fold(l.name).includes(q) ? [i] : []));
+  }, [query, leaves]);
+  // On a phone the first leaf found may be off to the side: pan to it
+  useEffect(() => {
+    const el = stage.current;
+    if (!found?.length || !el || el.scrollWidth <= el.clientWidth) return;
+    const x = (leaves[found[0]].x / wood.w) * el.scrollWidth - el.clientWidth / 2;
+    el.scrollTo({ left: x, behavior: calm() ? 'auto' : 'smooth' });
+  }, [found, leaves, wood.w]);
+
+  const dim = found ? new Set(found) : thread ? new Set(way) : null;
+  /** Leaves named on the picture for now: a thread's authors, or the few a search found */
+  const called = found ? (found.length <= 14 ? found : []) : way;
+  /** Their names go to the right of the leaf, or to its left or above where the right is taken */
+  const calledAt = useMemo(() => {
+    const boxes: number[][] = [];
+    const out: { i: number; x: number; y: number; anchor: 'start' | 'end' | 'middle' }[] = [];
+    for (const i of called) {
+      const l = leaves[i];
+      if (l.label) continue;
+      const w = l.name.length * 6.6, gap = l.size * 0.5 + 4;
+      const tries = [
+        { x: l.x + gap, y: l.y + 4, anchor: 'start' as const, box: [l.x + gap, l.y - 8, l.x + gap + w, l.y + 6] },
+        { x: l.x - gap, y: l.y + 4, anchor: 'end' as const, box: [l.x - gap - w, l.y - 8, l.x - gap, l.y + 6] },
+        { x: l.x, y: l.y - gap - 2, anchor: 'middle' as const, box: [l.x - w / 2, l.y - gap - 14, l.x + w / 2, l.y - gap] },
+      ];
+      const fit = tries.find((c) => c.box[2] < wood.w && c.box[0] > 0 && !boxes.some((o) => c.box[0] < o[2] && c.box[2] > o[0] && c.box[1] < o[3] && c.box[3] > o[1])) ?? tries[0];
+      boxes.push(fit.box);
+      out.push({ i, x: fit.x, y: fit.y, anchor: fit.anchor });
+    }
+    return out;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [found, way, leaves]);
   const off = (l: TreeLeaf, i: number) => (dim ? !dim.has(i) : bough ? l.bough !== bough : false);
   const arcEnd = (r: number, a: number) => `${(wood.cx + r * Math.cos(a * RAD)).toFixed(1)} ${(wood.cy - r * Math.sin(a * RAD)).toFixed(1)}`;
 
@@ -238,7 +291,7 @@ export function LiteratureTree({
         {leaves.map((l, i) => {
           const read = l.id ? progress?.[l.id] : undefined;
           const state = read?.done ? ' rd' : read?.reading ? ' rg' : '';
-          const cls = `r${l.ring}${state}${off(l, i) ? ' off' : ''}`;
+          const cls = `r${l.ring}${state}${off(l, i) ? ' off' : dim ? ' hit' : ''}`;
           return l.fruit ? (
             <g key={i} className={`nar ${cls}`} transform={`translate(${l.x} ${l.y}) scale(${l.size})`}>
               <use href="#lt-leaf" className="nar-leaf" transform="translate(.1 -.86) rotate(-38) scale(1.25)" />
@@ -251,7 +304,7 @@ export function LiteratureTree({
           );
         })}
       </g>
-      {way.length > 1 && (
+      {!found && way.length > 1 && (
         <g className="lt-way" key={threadKey}>
           <path d={through(way.map((i) => leaves[i]))} pathLength={1} />
           {way.map((i) => <circle key={i} cx={leaves[i].x} cy={leaves[i].y} r={leaves[i].fruit ? leaves[i].size + 3.5 : 6} />)}
@@ -261,10 +314,8 @@ export function LiteratureTree({
         {leaves.map((l, i) => l.label && (
           <text key={i} x={l.label.x} y={l.label.y} textAnchor={l.label.anchor} className={off(l, i) ? 'off' : undefined}>{l.label.text}</text>
         ))}
-        {/* A thread names its authors who are not named already */}
-        {way.map((i) => !leaves[i].label && (
-          <text key={`w${i}`} x={leaves[i].x + 10} y={leaves[i].y + 4}>{leaves[i].name}</text>
-        ))}
+        {/* A thread, or a search, names its authors who are not named already */}
+        {calledAt.map((c) => <text key={`w${c.i}`} x={c.x} y={c.y} textAnchor={c.anchor}>{leaves[c.i].name}</text>)}
       </g>
       <g className="lt-boughs">
         {boughs.map((b) => {
@@ -285,7 +336,7 @@ export function LiteratureTree({
       </g>
     </>
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  ), [wood, leaves, boughs, progress, threadKey, bough, way]);
+  ), [wood, leaves, boughs, progress, threadKey, bough, way, found]);
 
   const hovered = tip != null ? leaves[tip] : null;
   const readIn = (th: TreeThread) => th.stops.filter((s) => stopState(s) === 'done').length;
@@ -301,24 +352,38 @@ export function LiteratureTree({
               ? t('stat_me', { read: fmt(totals.read), works: fmt(totals.works) })
               : t('stat_site', { authors: fmt(totals.authors), works: fmt(totals.works) })}
           </p>
+          <div className="lt-find">
+            <input type="search" className="search-input" value={query} aria-label={t('find')} placeholder={t('find')}
+              enterKeyHint="search" autoComplete="off" spellCheck={false}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => { if (e.key === 'Enter' && found?.length === 1) router.push(hrefOf(leaves[found[0]])); }} />
+            <p role="status">{found && t('found', { n: found.length })}</p>
+          </div>
         </header>
 
         <div className="lt-stage" ref={stage} {...(pans ? { tabIndex: 0, role: 'group', 'aria-label': t('title') } : {})}>
          <div className="lt-canvas">
           <svg ref={svg} className={`lt${hovered ? ' lt--over' : ''}`} viewBox={`0 0 ${wood.w} ${wood.h}`}
-            role="img" aria-label={t('picture_alt')} data-dim={thread || bough ? '' : undefined}
+            role="img" aria-label={t('picture_alt')} data-dim={found || thread || bough ? '' : undefined}
             onPointerMove={onMove} onPointerDown={onMove}
             onPointerLeave={(e) => e.pointerType === 'mouse' && setTip(null)}
             onClick={() => { if (!touch && hovered) router.push(hrefOf(hovered)); }}>
             <defs>
-              <path id="lt-leaf" d="M0 0C.3 -.3 .72 -.24 1 0C.72 .24 .3 .3 0 0Z" />
+              <g id="lt-leaf">
+                <path d="M0 0C.3 -.3 .72 -.24 1 0C.72 .24 .3 .3 0 0Z" />
+                <path className="lt-vein" d="M.1 0H.86" />
+              </g>
               <g id="lt-nar">
                 <path d="M-.3 .86L-.44 1.42L-.16 1.2L0 1.46L.16 1.2L.44 1.42L.3 .86Z" />
                 <ellipse rx="1.02" ry=".98" />
+                <path className="lt-shine" d="M-.62 -.3A.72 .72 0 0 1 -.18 -.68" />
               </g>
             </defs>
             {drawing}
-            {hovered && <circle className="lt-pick" cx={hovered.x} cy={hovered.y} r={hovered.size * (hovered.fruit ? 1.5 : 0.62) + 3} />}
+            {hovered && (hovered.fruit
+              ? <circle className="lt-pick" cx={hovered.x} cy={hovered.y + hovered.size * 0.2} r={hovered.size * 1.25 + 4} />
+              : <use href="#lt-leaf" className="lt-pick-leaf"
+                  transform={`translate(${hovered.x} ${hovered.y}) rotate(${hovered.rot}) scale(${hovered.size * 1.18}) translate(-.5 0)`} />)}
           </svg>
 
           {hovered && (
@@ -365,14 +430,14 @@ export function LiteratureTree({
         <section className="lt-threads" aria-labelledby="lt-threads-title">
           <h2 id="lt-threads-title">{t('threads_title')}</h2>
           <p className="lt-threads-lead">{t('threads_lead')}</p>
-          <div className="lt-thread-picks" role="group" aria-labelledby="lt-threads-title">
+          <div className="lt-thread-picks" ref={picks} role="group" aria-labelledby="lt-threads-title">
             {threads.map((th) => {
               const on = th.key === threadKey, n = signedIn ? readIn(th) : 0;
               return (
                 <button key={th.key} type="button" className={on ? 'pill active' : 'pill'} aria-pressed={on}
                   onClick={() => pickThread(on ? null : th.key)}>
                   {th.title}
-                  {n > 0 && <span className="lt-thread-n">{n === th.stops.length ? '✓' : `${n}/${th.stops.length}`}</span>}
+                  {n > 0 && <span className="lt-thread-n">{n === th.stops.length ? <Tick /> : `${n}/${th.stops.length}`}</span>}
                 </button>
               );
             })}
@@ -389,6 +454,7 @@ export function LiteratureTree({
                       <span className="lt-stop-body">
                         <Link prefetch={false} href={localePath(locale, s.href)} {...scriptAttrs(s.title)}>{s.title}</Link>
                         <span className="lt-stop-author">{s.author}</span>
+                        {st === 'done' && <Tick />}
                         {st && <span className="sr-only">{t(st === 'done' ? 'stop_done' : 'stop_reading')}</span>}
                         {s.note && <span className="lt-stop-note">{s.note}</span>}
                       </span>
@@ -408,7 +474,8 @@ export function LiteratureTree({
             <summary>
               <span className="lt-era-when">{e.when}</span>
               <span className="lt-era-title">{e.title}</span>
-              <span className="lt-era-n">{fmt(e.authors)}</span>
+              <span className="lt-era-n">{t('era_authors', { n: e.authors })}</span>
+              <svg className="lt-era-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
             </summary>
             <p className="lt-era-gist">
               {e.gist}

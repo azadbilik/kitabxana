@@ -707,7 +707,10 @@
     "stop_reading": "oxunur",
     "eras_title": "Dövrlər üzrə",
     "era_missing": "{n, plural, other {# müəllif və ya mətn hələ yoxdur.}}",
-    "footnote": "Saytda olan müəlliflər ağaca avtomatik yerləşdirilir; olmayanların siyahısı və narlar redaksiya seçimidir. İlk dövrlərin tarixləri təxminidir. Kimsə çatışmır?"
+    "footnote": "Saytda olan müəlliflər ağaca avtomatik yerləşdirilir; olmayanların siyahısı və narlar redaksiya seçimidir. İlk dövrlərin tarixləri təxminidir. Kimsə çatışmır?",
+    "find": "Müəllifi ağacda tapın",
+    "found": "{n, plural, =0 {Belə müəllif yoxdur} other {# müəllif tapıldı}}",
+    "era_authors": "{n} müəllif"
   },
   "labels": {
     "lang": {

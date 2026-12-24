@@ -18,12 +18,21 @@
 .lt-figure { margin: 0; position: relative; }
 .lt-head { padding: 2rem 0 0.5rem; max-width: 34rem; }
 .lt-head h1 {
-  font: 700 clamp(2.1rem, 5vw, 3.25rem)/1.05 var(--font-serif);
+  font: 700 clamp(2rem, 5vw, 3rem)/1.1 var(--font-serif);
   letter-spacing: -0.015em;
   margin: 0 0 0.9rem;
 }
 .lt-lead { color: var(--muted); font-size: 1rem; line-height: 1.55; margin: 0 0 0.9rem; text-wrap: pretty; }
-.lt-stat { font-size: 0.85rem; font-weight: 600; margin: 0; font-variant-numeric: tabular-nums; }
+.lt-stat { font-size: 0.875rem; font-weight: 600; margin: 0; font-variant-numeric: tabular-nums; }
+.lt-find { margin-top: 1.25rem; max-width: 14.5rem; }
+.lt-find .search-input { width: 100%; font-family: var(--font-ui); border-radius: var(--radius); }
+/* The field's own clear button, in the page's ink instead of the browser's blue */
+.lt-find input::-webkit-search-cancel-button {
+  -webkit-appearance: none; appearance: none; width: 1rem; height: 1rem; cursor: pointer; background: var(--muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 4l8 8M12 4l-8 8'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 4l8 8M12 4l-8 8'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.lt-find p { min-height: 1.2rem; margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
 /* Wide screens: the title sits in the empty corner beside the crown, and the whole tree fits the window */
 @media (min-width: 1100px) {
@@ -43,6 +52,10 @@
 .lt-wood .lt-twig { stroke: color-mix(in srgb, var(--ink) 72%, var(--bg)); }
 
 .lf { fill: var(--leaf); }
+/* The midrib: a hair of the page's colour down each leaf */
+.lt-vein { fill: none; stroke: var(--bg); stroke-width: 0.035; stroke-linecap: round; opacity: 0.6; }
+.lf.em .lt-vein, .lf.ms .lt-vein { stroke: none; }
+.lt-shine { fill: none; stroke: #fff; stroke-width: 0.13; stroke-linecap: round; opacity: 0.3; }
 .lf.t1 { fill: var(--leaf-1); }
 .lf.t2 { fill: var(--leaf-2); }
 /* An author with no texts yet: an outline. A name the site lacks: a dashed one */
@@ -64,43 +77,46 @@
 }
 .lt-boughs path { fill: none; }
 .lt-boughs text {
-  font: 500 10.5px var(--font-ui);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font: 500 12.5px var(--font-ui);
   fill: var(--muted);
   paint-order: stroke;
   stroke: var(--bg);
   stroke-width: 4px;
   stroke-linejoin: round;
-  cursor: default;
+  cursor: pointer;
 }
 .lt-boughs g:hover text, .lt-boughs g.on text { fill: var(--pomeg); }
 
 /* A bough or a thread is picked: the rest steps back */
-.lt-leaves > *, .lt-names text, .lt-wood, .lt-rings { transition: opacity 0.25s; }
+.lt-leaves > *, .lt-names text, .lt-wood, .lt-rings { transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
 .lt[data-dim] .off { opacity: 0.13; }
+/* What was found, or lies on the thread, in the accent */
+.lt[data-dim] .lf.hit:not(.ms):not(.em) { fill: var(--pomeg); }
+.lt[data-dim] .lf.hit.ms, .lt[data-dim] .lf.hit.em { stroke: var(--pomeg); }
 .lt[data-dim] .lt-wood { opacity: 0.3; }
 
 .lt-pick { fill: none; stroke: var(--pomeg); stroke-width: 1.5; pointer-events: none; }
+/* The leaf under the pointer, a little larger and in the accent */
+.lt-pick-leaf { fill: var(--pomeg); pointer-events: none; }
 
 /* A thread's way through the tree */
 .lt-way path {
   fill: none; stroke: var(--pomeg); stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round;
-  stroke-dasharray: 1; animation: lt-draw 1.4s ease-out backwards;
+  stroke-dasharray: 1; animation: lt-draw 1.4s cubic-bezier(0.16, 1, 0.3, 1) backwards;
 }
 .lt-way circle { fill: none; stroke: var(--pomeg); stroke-width: 1.75; }
 
 /* The tree grows when the page opens: limbs first, then the leaves ring by ring, the fruit last */
-.lt-limb { stroke-dasharray: 1; animation: lt-draw 0.9s ease-out backwards; }
-.lt-twig { animation: lt-in 0.5s 0.7s ease-out backwards; }
-.lt-leaves > * { animation: lt-in 0.45s ease-out backwards; }
+.lt-limb { stroke-dasharray: 1; animation: lt-draw 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.lt-twig { animation: lt-in 0.5s 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.lt-leaves > * { animation: lt-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 .lt-leaves > .r0 { animation-delay: 0.45s; } .lt-leaves > .r1 { animation-delay: 0.55s; }
 .lt-leaves > .r2 { animation-delay: 0.65s; } .lt-leaves > .r3 { animation-delay: 0.75s; }
 .lt-leaves > .r4 { animation-delay: 0.85s; } .lt-leaves > .r5 { animation-delay: 0.95s; }
 .lt-leaves > .r6 { animation-delay: 1.05s; } .lt-leaves > .r7 { animation-delay: 1.15s; }
 .lt-leaves > .r8 { animation-delay: 1.25s; } .lt-leaves > .r9 { animation-delay: 1.35s; }
 .lt-leaves > .nar { animation-delay: 1.5s; }
-.lt-names, .lt-boughs { animation: lt-in 0.5s 1.6s ease-out backwards; }
+.lt-names, .lt-boughs { animation: lt-in 0.5s 1.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 @keyframes lt-draw { from { stroke-dashoffset: 1; } }
 @keyframes lt-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
@@ -150,12 +166,18 @@
    sideways from the trunk: leaves large enough for a finger, names large enough to read */
 @media (max-width: 700px) {
   .lt-head { padding-top: 1.25rem; }
-  .lt-stage { margin-inline: -1.5rem; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .lt-find { max-width: none; }
+  .lt-stage {
+    margin-inline: -1.5rem; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+    /* Both edges fade: there is more tree to either side */
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.75rem, #000 calc(100% - 1.75rem), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 1.75rem, #000 calc(100% - 1.75rem), transparent);
+  }
   .lt-stage::-webkit-scrollbar { display: none; }
   .lt-canvas { width: 230%; }
   .lt { touch-action: auto; }
   .lt-names text { font-size: 14.5px; stroke-width: 4px; }
-  .lt-boughs text, .lt-rings text { font-size: 13px; }
+  .lt-boughs text, .lt-rings text { font-size: 14px; }
   .lt-tip { max-width: 15rem; }
 }
 
@@ -163,52 +185,58 @@
 .lt-threads, .lt-index { max-width: 54rem; margin: 3.5rem auto 0; }
 .lt-threads h2, .lt-index h2 { font: 700 1.5rem/1.2 var(--font-ui); letter-spacing: -0.015em; margin: 0 0 0.4rem; }
 .lt-threads-lead { color: var(--muted); font-size: 0.95rem; line-height: 1.55; margin: 0 0 1rem; max-width: 40rem; }
-.lt-thread-picks { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.lt-thread-picks .pill { font-size: 0.875rem; padding: 0.45rem 0.9rem; min-height: 2.25rem; cursor: pointer; }
-.lt-thread-n { margin-left: 0.4rem; opacity: 0.75; font-variant-numeric: tabular-nums; }
-.lt-thread { margin-top: 1.5rem; }
-.lt-thread-gist { font: 400 1.05rem/1.6 var(--font-serif); margin: 0 0 1rem; max-width: 40rem; }
+/* Room under the names, so that a picked thread can scroll them to the window's edge with the tree above */
+.lt-thread-picks { display: flex; flex-wrap: wrap; gap: 0.5rem; scroll-margin-bottom: 1.25rem; }
+.lt-thread-picks .pill { display: inline-flex; align-items: center; font-size: 0.875rem; padding: 0.5rem 0.95rem; min-height: 2.5rem; cursor: pointer; }
+.lt-thread-n { display: inline-flex; margin-left: 0.45rem; opacity: 0.8; font-variant-numeric: tabular-nums; }
+.lt-tick { width: 0.95em; height: 0.95em; flex: none; align-self: center; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.lt-thread { margin-top: 1.5rem; padding: 1.25rem 1.5rem 0.75rem; background: var(--surf); border-radius: var(--radius-lg); }
+.lt-thread-gist { font: 400 1.0625rem/1.6 var(--font-serif); margin: 0 0 0.75rem; max-width: 40rem; }
 .lt-thread ol { list-style: none; margin: 0; padding: 0; }
-.lt-thread li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0 1rem; padding: 0.6rem 0; border-top: 1px solid var(--rule); }
-.lt-stop-when { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
+.lt-thread li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0 1rem; padding: 0.55rem 0; }
+.lt-stop-when { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
 .lt-stop-body { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; }
 .lt-stop-body a { font: 600 1rem/1.4 var(--font-serif); color: var(--ink); text-decoration: none; }
 .lt-stop-body a:hover { color: var(--pomeg); text-decoration: underline; }
-.lt-stop-author { font-size: 0.85rem; color: var(--muted); }
-.lt-stop-note { flex-basis: 100%; font-size: 0.85rem; line-height: 1.5; color: var(--muted); }
-.lt-stop--done .lt-stop-when::after { content: ' ✓'; color: var(--green); }
-.lt-stop--reading .lt-stop-when::after { content: ' ·'; color: var(--green); font-weight: 700; }
+.lt-stop-author { font-size: 0.875rem; color: var(--muted); }
+.lt-stop-body .lt-tick { color: var(--green); }
+.lt-stop-note { flex-basis: 100%; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
 
-/* ── the same leaves as a list ───────────────────────── */
+/* ── the same leaves as a list: a row per era, grouped by its surface ── */
 .lt-index h2 { margin-bottom: 0.9rem; }
-.lt-index details { border-top: 1px solid var(--rule); }
-.lt-index details:last-of-type { border-bottom: 1px solid var(--rule); }
+.lt-index details { background: var(--surf); border-radius: var(--radius); margin-bottom: 0.375rem; padding: 0 1.25rem; }
 .lt-index summary {
-  display: grid; grid-template-columns: 7rem minmax(0, 1fr) auto; gap: 1rem; align-items: baseline;
-  padding: 0.8rem 0; cursor: pointer; list-style: none;
+  display: grid; grid-template-columns: 6.75rem minmax(0, 1fr) auto 1rem; gap: 1rem; align-items: baseline;
+  padding: 0.85rem 0; cursor: pointer; list-style: none;
 }
 .lt-index summary::-webkit-details-marker { display: none; }
-.lt-era-when { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.lt-era-title { font: 600 1.05rem/1.35 var(--font-serif); }
-.lt-index summary:hover .lt-era-title, .lt-index details[open] .lt-era-title { color: var(--pomeg); }
-.lt-era-n { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.lt-era-gist, .lt-branch { margin: 0 0 1rem 8rem; }
-.lt-era-gist { color: var(--muted); font-size: 0.9rem; line-height: 1.55; max-width: 38rem; }
+.lt-era-when { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lt-era-title { font: 600 1.0625rem/1.35 var(--font-serif); }
+.lt-index summary:hover .lt-era-title { color: var(--pomeg); }
+.lt-era-n { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lt-era-arrow { width: 1rem; height: 1rem; align-self: center; fill: none; stroke: var(--muted); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+.lt-index details[open] .lt-era-arrow { transform: rotate(180deg); }
+.lt-era-gist, .lt-branch { margin: 0 0 1rem 7.75rem; }
+.lt-index details[open] { padding-bottom: 0.5rem; }
+.lt-era-gist { color: var(--muted); font-size: 0.95rem; line-height: 1.55; max-width: 38rem; }
 .lt-branch h3 { font: 600 0.8rem/1.3 var(--font-ui); color: var(--muted); margin: 0 0 0.3rem; }
-.lt-branch ul { list-style: none; margin: 0; padding: 0; font-size: 0.925rem; line-height: 1.9; }
+.lt-branch ul { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; line-height: 1.9; }
 .lt-branch li { display: inline; }
 .lt-branch li:not(:last-child)::after { content: ' · '; color: var(--control); }
 .lt-branch a { color: var(--ink); text-decoration: none; }
 .lt-branch a:hover { color: var(--pomeg); text-decoration: underline; }
 .lt-branch a.lt-read { color: var(--green); }
-.lt-missing { color: var(--muted); border-bottom: 1px dashed var(--control); }
+.lt-missing { color: var(--muted); text-decoration: underline dashed var(--control); text-underline-offset: 0.25em; }
 .lt-years, .lt-note { font-size: 0.8rem; color: var(--muted); }
 @media (max-width: 700px) {
-  .lt-index summary { grid-template-columns: minmax(0, 1fr) auto; gap: 0 0.75rem; }
+  .lt-index details { padding: 0 1rem; }
+  .lt-index summary { grid-template-columns: minmax(0, 1fr) auto 1rem; gap: 0 0.75rem; }
   .lt-era-when { grid-column: 1 / -1; }
   .lt-era-gist, .lt-branch { margin-left: 0; }
+  .lt-thread { padding: 1rem 1rem 0.5rem; }
   .lt-thread li { grid-template-columns: 4.25rem minmax(0, 1fr); gap: 0 0.75rem; }
 }
+@media (prefers-reduced-motion: reduce) { .lt-era-arrow { transition: none; } }
 
 .lt-foot { max-width: 54rem; margin: 2rem auto 0; font-size: 0.8rem; line-height: 1.55; color: var(--muted); }
 .lt-foot a { color: var(--pomeg); text-decoration: underline; text-underline-offset: 0.2em; }
