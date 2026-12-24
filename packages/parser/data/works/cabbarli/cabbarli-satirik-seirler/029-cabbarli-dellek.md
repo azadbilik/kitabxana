@@ -14,7 +14,7 @@ sameTextAs:
 status: DRAFT
 ---
 ... nski küçədə Qarı nəvəsi Cuqqulu dəllək dükanını açıb, bir azdan
-sonra dəllək dükanı da səhvən dönüb olub qumarxana. Imdi əgər Cuqqulu
+sonra dəllək dükanı da səhvən dönüb olub qumarxana. İmdi əgər Cuqqulu
 qumar oynatmasa, şətəl pulu cibindən çıxacaq. Əgər oynatsa, dəlləkliyi
 yaddan çıxacaq. Odur ki, həmi qumar oynadır, həmi baş qırxır.
 Deməli, hər barədə də qırxır.
@@ -34,7 +34,7 @@ Daxmam vurub axır yekə kaşanəyə döndü.
 
 On beş il olar əvvəlki çəm ilə yoluram baş,
 Daim ac idim, tapmayır idim sulu bozbaş,
-Imdi çoxalıb pul, yeyirəm hər gecədə aş,
+İmdi çoxalıb pul, yeyirəm hər gecədə aş,
 Əvvəlcə qumarxanə açaydım dükanı kaş,
 Dəlləklik evim yıxdı ki, viranəyə döndü,
 Tikdim onu şimdi yekə kaşanəyə döndü.

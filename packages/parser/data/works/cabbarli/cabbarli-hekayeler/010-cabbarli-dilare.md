@@ -109,7 +109,7 @@ Doktorlar baxdılar.
 
 – Gec gəlmişdir. Sümüyü qırılmış, həm də ayağında qan kirlənmişdir. Əvvəldən gəlsəydi, sağala bilərdi. Amma indi xəstəxanada yatmalıdır, – dedilər.
 
-Iyirmi gündən sonra zavallı Bəşiri evə gətirib, kirli yorğan-döşəyə saldılar. Ayağı artıq bir o qədər ağrımırdı, çünki dizdən yuxarı qılçasını kəsmişdilər.
+İyirmi gündən sonra zavallı Bəşiri evə gətirib, kirli yorğan-döşəyə saldılar. Ayağı artıq bir o qədər ağrımırdı, çünki dizdən yuxarı qılçasını kəsmişdilər.
 
 Günəşin vərəmli tellərinə qarşı zavallı Bəşir ac uşağının, göz yaşlarına boğulmuş qadınının üzünə dinməz-söyləməz baxırdı. “Ox... bundan sonra bu zavallıların günü nə olacaqdır?” Bəşir utancaq gözlərini bir tərəfə qaçırtdı. Bu aralıq baxışları taxçada qoşa qoyulmuş çəkmələrə ilişdi. Birdən-birə nə isə xatırlayaraq, özünü saxlamayıb, hönkürtü ilə ağlamağa başladı...
 

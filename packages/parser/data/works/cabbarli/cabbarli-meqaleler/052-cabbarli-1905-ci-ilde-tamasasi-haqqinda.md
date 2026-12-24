@@ -33,7 +33,7 @@ Pyesin ruscaya tərcüməsi və Bakı İşçi Teatrosunda pyesin nə cür anlaş
 
 Baxşı obrazını mən seminarist, ziyalı şəklində vermişəm. İnqilabi hadisələr onu dəyişdirir, onu gah bu və gah digər inqilabi lagerə sövq edir. Axırda isə o terrorluq yoluna düşərək qubernatoru öldürür.
 
-Mən onu bir ortodoks bolşevik kimi verməmişəm. Bu terrorluq aktı hər hansı şəkildə verilmiş olsa da, tamaşaçıların hüsn-rəğbətini qazanacaqdır. Bakı Işçi Teatrosunun etdiyi kimi, bu terrorluq aktını daşnaklara tapşırmaq tarixi cəhətcə doğru olsa da, bədii cəhətcə doğru deyil və mürtəce əks-inqilabçı daşnak firqəsinə qarşı lazım olmayan təsir verəcəkdir.
+Mən onu bir ortodoks bolşevik kimi verməmişəm. Bu terrorluq aktı hər hansı şəkildə verilmiş olsa da, tamaşaçıların hüsn-rəğbətini qazanacaqdır. Bakı İşçi Teatrosunun etdiyi kimi, bu terrorluq aktını daşnaklara tapşırmaq tarixi cəhətcə doğru olsa da, bədii cəhətcə doğru deyil və mürtəce əks-inqilabçı daşnak firqəsinə qarşı lazım olmayan təsir verəcəkdir.
 
 Generalı gürcü etmək tarixçə doğru olsa da, bədii cəhətcə bir o qədər münasib deyildir. Çünki bədii əsər tarixi faktların adi fotoqrafı deyil və olmamalıdır. “1905- ci ildə” general rus çarizminin kolonizatorluğunu təmsil edən tipik bir simadır. O, Bakıda gürcü, Tiflisdə rus, Xarkovda daha başqa bir millətdən olmuşdur. İndiki halda gərək Hindistanda, gərək Avstraliyada, Misirdə və başqa koloniyalarda imperializmin başlıca siyasəti “vuruşdur və ağalıq apar” şüarı altında yürüdülür.
 

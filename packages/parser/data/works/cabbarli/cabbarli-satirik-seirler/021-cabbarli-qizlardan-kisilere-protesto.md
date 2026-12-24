@@ -50,14 +50,14 @@ Cövrü cəfavü ələmü möhnətə?
 Haydı, qadınlar, çataq hürriyyətə!
 Qalsa bu dövran, çətindir, çətin!
 
-Indi xəbərdar edirik ərləri,
+İndi xəbərdar edirik ərləri,
 O yekəqurşaq, yekə peysərləri,
 Xoşluq ilə açmasalar dərləri,
 Sağ qala dərban, çətindir, çətin!
 
 Özləri min yerdə çəkirlər səfa,
 Bizlər üçün günbəgün artır cəfa,
-Indi ki yoxdur kişilərdən vəfa,
+İndi ki yoxdur kişilərdən vəfa,
 Qaçmasaq ondan, çətindir, çətin!
 
 Söyləməsək biz də uruslar kimi:

@@ -90,7 +90,7 @@ Sıçraşıb xırda damcılar oynar;
 Uyuyur qumlar üstə ilbizlər;
 Orda gizlənqaç oynayır qızlar.
 Mey vurunca hava xəfifanə,
-Inlədikcə dəniz xəfifanə,
+İnlədikcə dəniz xəfifanə,
 Yerə aydan işıq saçıldıqca.
 Görünüşdən ürək açıldıqca,
 O mələk gözlərində bir sevda,
@@ -120,8 +120,8 @@ Yenə tutqun, haman yenə dalğın,
 Qara gözlər haman yenə süzülür,
 Al dodaqlar ara-sıra büzülür,
 Gülüyor, ağlıyor, deyil, bəlli,
-Inliyor, dinliyor çətin həlli!
-Iri, süzgün, qara kömür gözlər
+İnliyor, dinliyor çətin həlli!
+İri, süzgün, qara kömür gözlər
 Bu üfüqlərdə, ax, nələr gözlər?!
 Keçmişin bu işıqlı ulduzunun,
 Allah, Allah, bu gündoğuş qızının
@@ -166,7 +166,7 @@ Gecə ölgün sükut ilə yürüyor,
 Qız da əvvəlki hal ilə duruyor.
 8
 
-Iki yandan sümükləri çıxmış,
+İki yandan sümükləri çıxmış,
 Qırışıq sərt üzündə bir iffət;
 Boz qalın qaşlarilə örtülmüş
 Xırda dik gözlərində bir şəfqət.
@@ -194,8 +194,8 @@ Ad, san, el, tanrıdan olur məhrum.
 Görüyor qarşısında bir uçurum.
 Ölüyor, partlıyor, yenə seviyor.
 Yürüyor, inliyor, yenə yürüyor.
-Istəyir getməsin, ürək sürüyor;
-Istəyir sevməsin, könül seviyor!
+İstəyir getməsin, ürək sürüyor;
+İstəyir sevməsin, könül seviyor!
 
 9
 
@@ -224,7 +224,7 @@ Yürüyor Qantemir yenə irəli,
 Qorxduğu şeylərin yox heç əsəri;
 Yürüyor sevgi, başqa təkcə məal...
 Duruyor qız önündə sanki xəyal.
-Indi ay ağ buludcuğu devirib,
+İndi ay ağ buludcuğu devirib,
 İşığın sanki büsbütün çevirib,
 Töküyor sahilə gülümsəyərək,
 Sanki cənnət yaratmaq istəyərək,
@@ -342,14 +342,14 @@ Qantemir məmləkətdə bir dahi,
 Qantemir qəhrəmanlar öldürmüş,
 Diriliklər qılıncı soldurmuş,
 Ona tabe alovlu bir ölkə,
-Indi durmuş nasıl ki, bir kölgə;
+İndi durmuş nasıl ki, bir kölgə;
 Heç duyulmaz ki, işləyir nəfəsi;
 Arabir inləyir qırıntı səsi:
 – Durna! Yavrum, darılma, olma məlul.
 Sevmə bir başqasın, aman, mənim ol!
 Varlığın çeynər odlu bir qayğu,
 Ata bəklər maraqla qaytarğu.
-Indi sahildə səs-səmir əsla
+İndi sahildə səs-səmir əsla
 Eşidilməz, açun yatıb guya,
 Tərpənişsiz bütün hava durmuş,
 Batqıya doğru bir az yürümüş.
@@ -358,7 +358,7 @@ Uyumuş həp dəminki gənc qızlar
 Dinməz öz boynunu əyib güllər,
 Sanki bir şey maraqla pək dinlər.
 Bu sükutu yarar fəqət arabir
-Ilbiz oymaqları yaşıl təpələr;
+İlbiz oymaqları yaşıl təpələr;
 Öndə parlaq sularda incə, xəfif
 Bir şırıltıyla oynaşan ləpələr.
 Baxıyor Durna, sanki bir heykəl,
@@ -369,7 +369,7 @@ Süzüyor, kəndi bilmədən səbəbin;
 Yenə dalğın, haman yenə dalğın...
 Qantemir indi canlı bir heycan,
 Ildırım, od, alovlu bir vulkan.
-Inləyir tapdağında guya yer,
+İnləyir tapdağında guya yer,
 Parlayır gözlərində şimşəklər.
 Bu gözəllik sinirlərin yaxıyor;
 Sanki ac qurd şikar üçün baxıyor.
@@ -381,12 +381,12 @@ Mən həyatımda dürlü gün gördüm,
 Əymədim baş açunda bir nəfərə,
 Bir nəfər yox, bütün bəni-bəşərə.
 Oda girdim, ölümlə çarpışdım.
-Içmədim su, həmişə qan içdim
+İçmədim su, həmişə qan içdim
 Məni gördükdə handa bir əsgər,
 Qəhrəmanlar, igid-igid ərlər
 Titrəyirlərdi sanki bir yarpaq,
 Oynaşım qan, dəmir, çəlik, mızraq!..
-Ixtiyarəm deyib də, aldanma.
+İxtiyarəm deyib də, aldanma.
 Hələ pək güclüyəm, inan, Durna!
 Mənə odlar, sular, biyabanlar,
 Vəhşilər, arslanlar, insanlar –
@@ -427,7 +427,7 @@ Təxtü tacım, mənliyim, bu qəddim,
 Sərt, bükülməz qolum önündə bükük;
 Bax, bu mızraq, bu mən götür əz, tök!
 Qüvvətim, varlığım, dəmirli əlim.
-Iştə bir eşq ilahəsinə təslim.
+İştə bir eşq ilahəsinə təslim.
 Sən bu gün hökmdarsan, mən qul,
 Durna... yavrum! Fəqət... aman... mənim ol!
 Qantemir, Qantemir igid bir ər,
@@ -450,7 +450,7 @@ Bu qədər yalvarış nədir bu qıza...
 Baxıyor Durna bu kədərli üzə,
 Çeynəyir ruhun odlu bir dəhşət,
 Gülüyor heyətində bir əzəmət;
-Inliyor gözlərində yorğunluq,
+İnliyor gözlərində yorğunluq,
 Qaplamış kainatı susqunluq.
 
 13
@@ -471,18 +471,18 @@ Qara qaşlar çatıldı quş qanadı,
 Qara gözlərdə titrəyir sevgi;
 Nəfəsin çəkdi bir tərəddüdlə,
 Sanki vardır pək incə bir diləyi.
-Istəyir söyləsin... yumruq ağzın
+İstəyir söyləsin... yumruq ağzın
 Pək zərif bir şaqaq tək açdı.
 Dinməyir... ağlayır... tərəddüd edir.
 Gül dodaqdan, bax, iştə qan açdı.
 Susdu, guya ki, pək ağırdı sözü,
 Rəngi qaçdı, saraldı bət-bənizi.
-Istədi söyləsin, fəqət susdu.
+İstədi söyləsin, fəqət susdu.
 Küsdü, bilməm nədənsə, pək küsdü.
 Daldı bax, pək dərin xəyalə yenə,
 Düşüyor, kəsdirir o bilməm nə?
 Titrəyir, bax yenə qızardı üzü,
-Istəyir söyləsin dəminki sözü.
+İstəyir söyləsin dəminki sözü.
 Yenə susdu, baxışları süzülür,
 Daldı, bilməm nədənsə pək üzülür.
 Yenə küsdü, yaşardı həm də üzü,
@@ -493,7 +493,7 @@ Baxıyor, sanki seyr edir dənizi.
 Nədir, Allah, bu yavruda bu məlal!
 Bu tərəddüd, bu qəm, bu küskün hal!
 Aman Allah, nədir onun diləyi?
-Ilk baharın bu nazənin çiçəyi
+İlk baharın bu nazənin çiçəyi
 Yenə susmuş neçin tərəddüd edir?
 Kim bilir, o, həp nələr düşünür?
 Atasın istəyirmi qandırsın?
@@ -567,7 +567,7 @@ Eşidildikcə incə, dadlı səsi,
 Zənn edirsən ki, incə bir dilbər
 Sararaq bir kəmanı əllərini,
 Başdakı sevginin xəyalilə
-Inlədir aşiqanə tellərini.
+İnlədir aşiqanə tellərini.
 Söyləyir Durna – Qantemir, dinlə!
 Yaşamaq istəyirmisən mənlə!
 Seviyorsun yəqin ki, var xəbərim,
@@ -580,7 +580,7 @@ Görüyorsunuzmu, bax, bu ağ dənizi,
 Şüşə tək parlayır nasıl da üzü,
 Mənə təkdir bu göy sularda bir ev,
 Qaldır əvvəl bu yüksəyə, sonra sev.
-Istəyirsənmi boynunu qucayım,
+İstəyirsənmi boynunu qucayım,
 Mənə imkan ver, ilk əvvəl uçayım,
 Uçayım pək uzaq bu yerlərdən,
 Uçayım pək uzaq bəşərlərdən...
@@ -626,9 +626,9 @@ Məni bundan sonra düşünmə...
 Duyğusuz, uyğusuz yetim gecələr,
 Süslü dünya cəhənnəm olsa əgər,
 Yenə qarşımda başqa yox tədbir,
-Iki yol var, fəqət, nəhayət bil,
+İki yol var, fəqət, nəhayət bil,
 Həp ölümdür, ölüm, ölümdür, ölüm!
-Iştə, yavrum, bu son səfalı yolum...
+İştə, yavrum, bu son səfalı yolum...
 Məni səndən ayırdı bir tufan,
 Çarə yox, böylə istəmiş yaradan...
 Durna bir gül ki, açmadan soldu;
@@ -648,7 +648,7 @@ Qucuyor övzülün dəniz, quru yer,
 Öpüyor yüksək alnını göylər.
 Üstü görsənməyir dumanlarda,
 Sanki itmişdir asimanlarda;
-Ilk gülən, son ölən şüası bütün
+İlk gülən, son ölən şüası bütün
 Həp onundur doğan, batan günəşin.
 O gözəldir, o bir gəlin kimi şən,
 Baxıyor bir vüqar ilə gendən.
@@ -664,7 +664,7 @@ Birləşib pək uzaq dənizlərlə,
 Baxıyor sahilə gülümsəyərək,
 Eşqə vurğun kədərli gözlərlə
 Sanki öz saçlarilə fəxr edərək.
-Iştə son zirvəsində göylərdə
+İştə son zirvəsində göylərdə
 Duruyor, pək uzaq bəşərlər ona;
 Duruyor sanki bir sular pərisi,
 Duruyor bir vüqar ilə Durna.
@@ -687,7 +687,7 @@ Nazlı bir qız, ziyalı bir dilbər.
 Onu guya ki, süsləmiş, bəzəmiş
 Göylərin incə mənəviyyatı.
 Onu guya ki, sevgidən yaradıb
-Ilk baharın gülümsəyən səhəri.
+İlk baharın gülümsəyən səhəri.
 Onu guya ki, bilmədən doğurub
 Gülüşündən görünməyən Tanrı.
 Yox, burax, tanrı-manrı bilməm mən
@@ -700,7 +700,7 @@ Həp yarınçın sürüklənirkən sən,
 Umduğun şey nədir yarınlardan!
 Gələcəkçin nədir bu qayğı, bu hal?
 Həp gözəllik deyilmi bir ideal?
-Iştə hər kəscə etiraf edilir
+İştə hər kəscə etiraf edilir
 Ki, qadın canlı bir gözəllikdir.
 Həp təbiət edir pərəstiş ona,
 Hamısından gözəl, fəqət, Durna.
@@ -718,7 +718,7 @@ Hər kəsin şərt-ilahi tapmasıdır.
 17
 
 Üzüyor Qantemir düşündüyü bu,
-Inləyir sərt küləklərindən su.
+İnləyir sərt küləklərindən su.
 Bir qayıqla yaxınlaşıb yapıya,
 Bir buruq ip ilişdirib qapıya,
 Dırmanıb Qantemir, girir içəri.
@@ -736,7 +736,7 @@ Parlayan gözlərində eşq oynar.
 
 Əmrinə Durnanın boyun əyərək,
 Qantemir büsbütün əməl etmiş.
-Ikiillik əzabdan sonra
+İkiillik əzabdan sonra
 Su içində bu dik bina bitmiş;
 Toplamış ölkəsində hər nə ki var
 Bacarıqlı, dəyərli sənətkar.
@@ -744,11 +744,11 @@ Hamısından da çox çalışmış özü
 Eşqə təslim üçün coşan dənizi.
 Can çürütmüş, əzaba qatlanmış,
 Hər daşın göy yaşıyla islatmış.
-Iki il cansıxan uzun gecələr...
+İki il cansıxan uzun gecələr...
 Bir cəhənnəm otaq, yataq, hər yer.
-Iki il ayrılıqda çırpınaraq,
+İki il ayrılıqda çırpınaraq,
 Bəkləmişdir bu son günü naçar.
-Iştə son gün ki, bu bina bitmiş,
+İştə son gün ki, bu bina bitmiş,
 Yenə axşam mayis... sevimli bahar.
 Əyərək Durna həp qəzayə boyun,
 Gecələr, uyğusuz, gündüz tutqun,
@@ -780,12 +780,12 @@ Görür insanların keçinməsini,
 Günəşin son şüası sönməsini.
 Hərəkətlər də sustlaşır artıq,
 Bir sükutə batıb gedir aralıq,
-Indi dammış sükunət hər yerdə,
+İndi dammış sükunət hər yerdə,
 Eniyor kainata bir pərdə.
 Bir qaranlıq, ürək sıxan qaralıq,
 Daldı həp birdən uyquya varlıq.
 Yandı göylərdə göylərin çırağı,
-Indi ay doğdu, sanki qan çanağı.
+İndi ay doğdu, sanki qan çanağı.
 Durna artıq baxınmayır, dalmış.
 Bəkləməkdən vücudu sustalmış.
 Gözləyir göydə öz ərin – atasın,
@@ -795,11 +795,11 @@ Ruhu dalğın, vücudu həp dalğın.
 
 Qapını Qantemir açıb girdi,
 Durna diksindi, sıçrayıb durdu.
-Iki ildir görüşməmişlərdi,
+İki ildir görüşməmişlərdi,
 Hər baxış, san, bir incə xəncərdi...
 Qara gözlər dikildi Qantemirə,
 Sanki mızraq dayandı sərt dəmirə.
-Ilk əvvəl endi bir sürəkli sükut:
+İlk əvvəl endi bir sürəkli sükut:
 Ata məhbut, qız da həp məhbut...
 Qantemir sonra, uslu, çox qorxaq,
 Cansıxan bir sükutə son qoyaraq:
@@ -831,7 +831,7 @@ Səni sevmiş, vəfalısan sanmış.
 Onu hətta bu gün də... ah nə edim?
 Onu dünyaya bu gün dəyişməzkən...
 – Bircə sən, sən onun bərabərisən.
-– Izləyirkən sizi qızın atası,
+– İzləyirkən sizi qızın atası,
 Söylə, batrıldı Abşeron adası...
 Qantemir xatirat içində haman
 Çeynəyir sanki varlığın qaplan.
@@ -875,7 +875,7 @@ Bəşəriyyət həyatı son bulsun!
 Yenə ruhum qımıldamaz əsla!
 Yenə eşqimdə sabitəm, Durna!..
 Mən bu gün bir yabançı, sən bir qız,
-Iştə son gün, xatırla, verdin söz.
+İştə son gün, xatırla, verdin söz.
 İntixab et, önündə var iki yol:
 Ya bu gün öl və ya ki, təslim ol!
 – Andı qırmaq yaqışmayır türkə,
@@ -893,7 +893,7 @@ Sən... nədir eşq, duymadın heyhat!
 Boyun əymək bir ehtirasa fəqət,
 Kiçikləşmək deyilmi, təsdiq et!
 Bir zaman başqa bir ifadə ikən,
-Indi, sən... bax, bu daş, bu torpaqsan.
+İndi, sən... bax, bu daş, bu torpaqsan.
 Mən sənin eşqinin əsiriydim.
 “Səni sevdim!” xatırla, mən demədim.
 Doğru bir sevgi, bir gözəl sevda,
@@ -1003,7 +1003,7 @@ Bircə kim yox! Aman, yazıq Durna!
 21
 
 Daim ondan sonra bu ev məhzun,
-Indi ondan bu evciyəz küskün.
+İndi ondan bu evciyəz küskün.
 Dörd yanından onun sular qurumuş,
 Yüksək evlər bütün onu bürümüş.
 Dövrəsindən gurultular soyumaz,

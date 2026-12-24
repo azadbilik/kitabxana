@@ -15,7 +15,7 @@ status: DRAFT
 Sevgilim əhbabi məndən qət ediblər ülfəti,
 Həp cüyüşi-cəhli-təsxir eləmiş həqiqəti!..
 
-Ittihadi-mənəvi məhv oldu lövhi-əsrdən,
+İttihadi-mənəvi məhv oldu lövhi-əsrdən,
 Eyləmiş cəsusi-qəflət dərmiyan ziddiyyəti!
 
 Əşki-çeşmimdir buludlardan yağan əmtarlər,
@@ -25,7 +25,7 @@ Dudi-ahımdan dürər şəmsin şüai hiddəti!..
 Əqrablıq puç olub məhv eyləyir qövmiyyəti!.
 
 Vasif!.. Məqtudur həbl ələmiyyətən ittifaq,
-Iştə məfrud ittifaqın parlayan ülviyyəti!
+İştə məfrud ittifaqın parlayan ülviyyəti!
 İftixar əhli-aləm elmədir! Biz çox əcəb,
 Cəhlə qarşu tutmuşuq min şövq ilə ünsiyyəti
 

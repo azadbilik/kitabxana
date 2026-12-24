@@ -18,7 +18,7 @@ Yaz dedilər, yaz!
 Tapıldı rəngsaz,
 Verildi pul az,
 Yaz dedilər yaz!
-Indi buyur, lövhəyə bax,
+İndi buyur, lövhəyə bax,
 Sözlərin hamısı dalqabaq:
 “Parçaçı” olmuş “paçaçı”,
 “Bəzzaz” olub “baz”.

@@ -18,12 +18,12 @@ Bir qədri bu məktəbdən uzaq, sadəcə qızdır,
 Zalım qızı həs-hüs tanımaz, sanki öküzdür,
 Sındırdı, güvəc boşqabı guya ki, donuzdur,
 Hər nə desələr arvada, vallahı ki, düzdür.
-Insan deyil, oxşar hamı heyvana qadınlar;
+İnsan deyil, oxşar hamı heyvana qadınlar;
 Vallah, gətiriblər bizi lap cana qadınlar.
 
-Arvad nə? Uşaq, ər nədir? Insan dili bilməz;
+Arvad nə? Uşaq, ər nədir? İnsan dili bilməz;
 Paltarları hisdən qaralarsa, yenə silməz;
-Insan kimi dil bilsə əgər, böylə döyülməz;
+İnsan kimi dil bilsə əgər, böylə döyülməz;
 Yox fəhmü zəkası, yenə də ar edib ölməz
 İnsanlığın adabına biganə qadınlar;
 Çıxsın necə insan kimi meydanə qadınlar?!

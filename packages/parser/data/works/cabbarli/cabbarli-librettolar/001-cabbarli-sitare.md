@@ -111,7 +111,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Ey bacı, nədir belə bugunə nalə?*
 *Səbr et, eləmə belə bizi mükəddər.*
 *Mən ölməmişəm, hələ sağam ki, hala,*
-*Bax, durmuşam çun belə səddi-Isgəndər.*
+*Bax, durmuşam çun belə səddi-İsgəndər.*
 
 *Musiqi.*
 
@@ -344,8 +344,8 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 
 *Tapdıq istədiyinə nail olmadıqda Sitarədən intiqam almaq üçün gedib onun*
 *atasına deyir ki, Sitarə əxlaqsızlıq edir, mən ona göz olduğum üçün məni öz*
-*adamlarına döydürmüşdür. Hacı, oğlu Ismayılı göndərir ki, Sitarəni öldürüb, məcərini*
-*qana bulayaraq gətirsin. Ismayıl bacısı Sitarəni öldürmək üçün meşəyə gətirir.*
+*adamlarına döydürmüşdür. Hacı, oğlu İsmayılı göndərir ki, Sitarəni öldürüb, məcərini*
+*qana bulayaraq gətirsin. İsmayıl bacısı Sitarəni öldürmək üçün meşəyə gətirir.*
 
 *Sitarə*
 
@@ -380,7 +380,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 
 *Yoxdur sənə çarə, heç ağlama:*
 *Hökm eyləyib atam qətlin mənə.*
-*Indi gərək öldürəm səni mən,*
+*İndi gərək öldürəm səni mən,*
 *Gərəkdir cəza verəm mən sənə.*
 *Sitarə*
 
@@ -482,7 +482,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Burda insan dolanmayır,*
 *Bir zihəyat dayanmayır,*
 *Bu qız bura hardan gəlib,*
-*Insan onu qanmayır,*
+*İnsan onu qanmayır,*
 *Burda bir ov durmayır,*
 *Biz tapmışıq qız.*
 *Mənsur xan*
@@ -560,7 +560,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 
 *Aldın əlimdən mənim şikarımı,*
 *Gör nə cür səndən allam intiqamımı!*
-*İntiqam! Intiqam! Intiqam...*
+*İntiqam! İntiqam! İntiqam...*
 
 *Pərdə*
 
@@ -891,7 +891,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Layla dedim, yatasız,*
 *Qızılgülə batasız,*
 *Qızılgül yorğan olsun,*
-*Içində siz yatasız.*
+*İçində siz yatasız.*
 *Lay-la gələr ellərdən,*
 *Seçilməzsiz güllərdən,*
 *Allah sizi saxlasın*
@@ -920,7 +920,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 *Məlum ki, yatıbdı hamı, yoxdu bir səda,*
 *Bir çadıra edimmi nəzarə yavaş-yavaş?*
 *Yatmış hamı, dəxi mənə mümkündür hər bir iş,*
-*Indi girim sərayi-nigarə yavaş-yavaş.*
+*İndi girim sərayi-nigarə yavaş-yavaş.*
 *Vəz ir içəri girib uşaqların qolunu bağlayır...*
 *Bağlandı bunların qolu, indi onun qolun*
 *Bərk bağlamaq gərəkdir yavaş-yavaş...*
@@ -1259,7 +1259,7 @@ Pulum çox, dövlətim çox, qəmim yox, yaxşıdır halım.
 
 *Hər kimdi, düşübdür min bəlayə,*
 *Möhnət gətirir onu nəvayə;*
-*Incitmiş onu bu taleyi-şum,*
+*İncitmiş onu bu taleyi-şum,*
 *Etmə bizi söhbətinə məhrum.*
 
 *(Durub çağırır. Rast üstə oxuyur.)*

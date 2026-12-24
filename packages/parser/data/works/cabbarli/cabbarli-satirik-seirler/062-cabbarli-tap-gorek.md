@@ -87,7 +87,7 @@ Dayoş “kommunxoz” (davay),
 Çək yuxarı tramvay.
 Düzəlsə bunlar əgər
 Rahat olar işçilər.
-Indilik olsun təki
+İndilik olsun təki
 Bir döşəmə, bir səki.
 Bircə ayaq bassalar,
 Gəlib qulaq assalar,
@@ -98,7 +98,7 @@ Qələndər-a-qələndər!
 
 Bir küçəm var buxartana,
 Qələndər-a-qələndər!
-Işçi yaşar buxartana,
+İşçi yaşar buxartana,
 Qələndər-a-qələndər!
 Fayda görür buxartana
 Qələndər-a-qələndər!

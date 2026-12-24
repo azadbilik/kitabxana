@@ -21,10 +21,10 @@ Bədii-siyasi şura bu cəhəti nəzərdə tutmalı və diqqətinin çox hissəs
 
 Əvvəlcə Türk Akademik teatrosu repertuarı haqqında! Bizcə bu teatro gələcək ildən etibarən repertuar cəhətcə bir qədər cəsarətli olmalı və yalnız köhnə klassiklərlə kifayətlənməyərək müasir əsərləri dəxi repertuara daxil etməlidir. Misal üçün, “Lyubov Yarovaya”, “Şaxtyor”, “Qorod vetrov” pyeslərini göstərmək olar. Bu pyeslərin tamaşaçılar tərəfindən qəbul edilməyəcəyindən qorxmamalı və tamaşaçıları köhnə klassiklərin “Şıltaq qız”larından daha çox bir vətənpərvər pyeslər ilə tanış etməlidir. Bunun teatrodakı “akademikliyə” heç bir zərəri yoxdur, zira yüzillik tarixi olan Moskva Malıy teatrosu belə bir addımdan geri durmamış və indi “Kreçinskinin toyu”ndan daha çox vətənpərvər əsərlər oynayır.
 
-Türk Işçi teatrosunun vəziyyəti isə tamamilə başqadır. Bu teatro müasir inqilabi əsərlərin hamısını oynayır, fəqət orijinal əsərlər cəhətcə Akademik teatrosundan daha çox axsayır. Bunun isə səbəbləri aydındır. Teatronun maddi vəziyyəti ağır olduğundan orijinal əsər yazanları lazımi qədər təmin edə bilmir.
+Türk İşçi teatrosunun vəziyyəti isə tamamilə başqadır. Bu teatro müasir inqilabi əsərlərin hamısını oynayır, fəqət orijinal əsərlər cəhətcə Akademik teatrosundan daha çox axsayır. Bunun isə səbəbləri aydındır. Teatronun maddi vəziyyəti ağır olduğundan orijinal əsər yazanları lazımi qədər təmin edə bilmir.
 
-Fəqət hər iki teatro arasında pək əsassız bir prinsip vardır. Məsələn, madam ki, “Aydın” və yaxud “Sevil” pyesləri Akademik teatrosunda oynanır, Türk Işçi teatrosu bu pyeslərdən dərhal gözünü çəkir.
+Fəqət hər iki teatro arasında pək əsassız bir prinsip vardır. Məsələn, madam ki, “Aydın” və yaxud “Sevil” pyesləri Akademik teatrosunda oynanır, Türk İşçi teatrosu bu pyeslərdən dərhal gözünü çəkir.
 
-Halbuki Türk Işçi teatrosu tamaşaların çoxunu işçi dairələrində verdiyindən və Akademik teatrosu işçi dairələrinə qətiyyən getmədiyindən, Akademik teatrosunun orijinal əsərləri Türk İşçi teatrosu tərəfindən işçi dairələrində göstərilə bilər və göstərilməlidir. Zira bu pyeslər işçilər üçün “Notrdam kilsəsi” və “Hücum” pyeslərindən daha yaxın, daha faydalıdır.
+Halbuki Türk İşçi teatrosu tamaşaların çoxunu işçi dairələrində verdiyindən və Akademik teatrosu işçi dairələrinə qətiyyən getmədiyindən, Akademik teatrosunun orijinal əsərləri Türk İşçi teatrosu tərəfindən işçi dairələrində göstərilə bilər və göstərilməlidir. Zira bu pyeslər işçilər üçün “Notrdam kilsəsi” və “Hücum” pyeslərindən daha yaxın, daha faydalıdır.
 
 Bədii-siyasi şura bu cəhətlərə xüsusi diqqət verməlidir.

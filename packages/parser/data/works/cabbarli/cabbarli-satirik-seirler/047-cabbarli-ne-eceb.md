@@ -63,6 +63,6 @@ Deyilsə, ay Baba, bircə sual edim sizdən:
 Bununla bəlkə üzün millət ağ edir, nə əcəb?
 
 Baxanda yollara, məxluq tappatap yüyürür;
-Iki əlin də üzünə dayaq edir, nə əcəb?
+İki əlin də üzünə dayaq edir, nə əcəb?
 “Nicat” üçün nə isə kəşməkəşdədir məxluq.
 Qəribə, millətimiz ittifaq edir, nə əcəb?

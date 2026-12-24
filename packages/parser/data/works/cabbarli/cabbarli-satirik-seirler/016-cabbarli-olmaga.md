@@ -38,7 +38,7 @@ Maryanı bərk-bərk tutub, evdə ata həmdəmin,
 Çox-çox içib vodkanı gündə piyan olmağa,
 Bakılılar and içib şiri-jəyan olmağa.
 Mən də ki, and içmişəm bir də “Qəyur” olmayım.
-Indi ki, yoxdur yerim, göydə tüyur olmayım,
+İndi ki, yoxdur yerim, göydə tüyur olmayım,
 Səhni-səmadan düşüb əhli-qübur olmayım.
 Olmayıram mən qəyur, dərdə nişan olmağa,
 Mən oluram kəmşüur sahibi şan olmağa!

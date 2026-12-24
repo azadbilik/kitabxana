@@ -19,7 +19,7 @@ Qıl nəzər ətrafa, görərsən o dəm:
 Milləti-islam qoyun tək yatıb;
 Qarətü qətlə verib öz fikrini,
 Qeyrəti namusu kökündən atıb,
-Irzü həyavü ədəbin cümləsin
+İrzü həyavü ədəbin cümləsin
 Cifeyi dünyayə satıbdır, satıb.
 Böylə keçərsə əgər on səkkiz il,
 Millətimiz xar olacaq, yoxsa yox?
@@ -42,7 +42,7 @@ Söhbəti-millət unudulmuş tamam,
 Bir-birini söyməyə adət edib
 Qəztəçilər-məztəçilər sübhü şam.
 Kinü qərəzdir hara qılsan nəzər,
-Illər ilə... eylər davam,
+İllər ilə... eylər davam,
 Qəztəçisi kinli olan millətin
 Bəs özü qəddar olacaq, yoxsa yox?
 Bu yuxudan milləti-islamiyan

@@ -11,7 +11,7 @@ order: 64
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=158'
 status: DRAFT
 ---
-Olmuşdur Iran,
+Olmuşdur İran,
 Qaynar bir qazan.
 Nədir qaynaşan?
 Allahu-ələm.
@@ -23,11 +23,11 @@ Qacara lənət!
 
 Çıxmışdır əlan
 Sırtıq bir oğlan.
-Adı Irza xan,
+Adı İrza xan,
 Yaxşıdır, yaman?
 Allahu-ələm.
 
-Işə girişmiş,
+İşə girişmiş,
 Görmüş bir iş-miş,
 Əlində var şiş,
 Qələmdir, qəmiş?
@@ -68,7 +68,7 @@ Dostdur, ya düşman?
 Allahu-ələm.
 
 Bu bir oyundur,
-Iranda şahmat.
+İranda şahmat.
 Top hələ qalmış.
 Tünd yeriyir at.
 “Mat” olacaq “şah”?

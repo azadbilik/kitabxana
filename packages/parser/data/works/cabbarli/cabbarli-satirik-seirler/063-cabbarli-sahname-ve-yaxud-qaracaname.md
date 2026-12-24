@@ -13,13 +13,13 @@ status: DRAFT
 ---
 Ərrəhman... əlləməl-Quran,
 Xələqəl-insan... əlləməhül-bəyan.
-Indi ki, böylə oldu, sən də dayan,
+İndi ki, böylə oldu, sən də dayan,
 Söyləyim mən də bir kiçik dastan,
 Bəlli olsun, sonunda yaxşı, yaman.
 Qatışıb çünki cin-vəl insan,
 Fəbiəyyi alayi rəbbiküma tükəzziban.
 
-Vardı məşriq zəmində bir Iran,
+Vardı məşriq zəmində bir İran,
 Bir cədəlgah idi o xeyli zaman.
 Hər yerindən duran taxıb tacı,
 Keçirib kef içində bir dövran.
@@ -44,7 +44,7 @@ Oxusun hamısına şərikli azan,
 Fəbiəyyi alayi rəbbiküma tükəzziban.
 
 İxtiraətə meyl edənlər var,
-Bu cəhətdən də boş deyil Iran.
+Bu cəhətdən də boş deyil İran.
 Hazırlatdırıb bir qədər lüleyin,
 Etdirib valideyninə ehsan.
 Hələ bundan da yaxşı şeylər var:
@@ -64,7 +64,7 @@ Hər çuxurda beş-altı şahzadə,
 Hər samanlıqda bir yığın yekə xan.
 Müxtəsər, ölkədə çəyirtkə kimi
 Hər addımda nişanlı bir xuliqan.
-Işi yoğunlaşdı, indi sən söylə:
+İşi yoğunlaşdı, indi sən söylə:
 Nə çəkir rəncbər, yazıq dehqan?
 Hayana üz çevirsə, bir qamçı;
 Hayana üz çevirsə, ərrəhman.
@@ -105,7 +105,7 @@ Eyşi-işrət Parisdə qurşaqdan.
 Tökülür pul, saman kimi yayılır,
 Buna beş, o birinə otuz, doxsan.
 Hansı cib tab edər bu verhaverə,
-Istər olsun dəniz və ya ümman?
+İstər olsun dəniz və ya ümman?
 Bir də şah saldı öz əlin cibinə,
 Gördü bomboş, nə qaş, nə daş, nə filan,
 Nə əba var, nə don, qalıb üryan,
@@ -114,14 +114,14 @@ Axtarıb tapdı bir ucuzca duxan,
 Vurdu bir rumka nisyə, çıxdı piyan.
 Gəldi, mənzildə tapdı bir qəlyan,
 Azacıq fikrə getdi, tapdı haman,
-Dedi: “Ey sərsəm, ölməmiş Iran,
+Dedi: “Ey sərsəm, ölməmiş İran,
 Uçdu hamam, yerindədir gülxan.
 Satıram hər nə var iş olsa yaman,
-Olmasın qoy Iranda bir Həmədan.
+Olmasın qoy İranda bir Həmədan.
 Kəndlilər işləyir dalında palan”.
 Yazdı adres firəngcə doğru, yalan.
 Teleqram – Dan le-Pers, an Tehran;
-“Gəlirəm, ey əhaliyi-Iran!
+“Gəlirəm, ey əhaliyi-İran!
 Gör qalıbsa iranlılarda tuman,
 Köhnə pəncək, cilitgədən-zaddan,
 Göndərin, çünki qalmışam üryan.
@@ -130,23 +130,23 @@ Göndərin, çünki qalmışam üryan.
 Hamı dilbər baxışlı mamlı-matan.
 Göndərin pəşivaza təxti-rəvan,
 Qarşı çıxsın böyük, kiçik əyan.
-Yoxsa Iranı eylərəm viran”.
-Hər görən söyləyir ki: Ey Iran,
+Yoxsa İranı eylərəm viran”.
+Hər görən söyləyir ki: Ey İran,
 Fəbiəyyi alayi rəbbiküma tükəzziban.
 
 Bu xəbər çün yayıldı hər tərəfə,
-Işi öyrəndi rəncbər, dehqan.
+İşi öyrəndi rəncbər, dehqan.
 Dedilər: “Şaha verməyin zəhmət”.
 Qopdu hər yerdə bir böyük həyəcan.
-Ilk əvvəl saldı səs Azərbaycan.
+İlk əvvəl saldı səs Azərbaycan.
 Millət aldı ələ qılınc, qalxan.
-Dedi: “Iranda qalmayıbdı tuman,
-Deyil Iran da gördüyün Iran.
+Dedi: “İranda qalmayıbdı tuman,
+Deyil İran da gördüyün İran.
 Yaxşısı, qal Parisdə, aç şantan.
 Bu da xanlar, bu da axund, molla,
 Hara istərsən al apar, tulla!
 Al bu şahzadə, bu hərəmxana,
-Bir də artıq qarışma Irana”.
+Bir də artıq qarışma İrana”.
 Gördü əhvalı bəzmi məbusan
 Nəsli qacarə yazdı bir fərman.
 Oxudu altı-yeddi cüz Quran,
@@ -160,5 +160,5 @@ Yığdılar xeyli taxçadan-bacadan,
 Bəzisi tazə, bəzisi nimdaşt,
 Hər nə qacari varsa əldə olan.
 Dedilər: “Fatehə Məssələvat!..
-Həm Iraqa, həmən çerez Həmədan,
+Həm İraqa, həmən çerez Həmədan,
 Fəbiəyyi alayi rəbbiküma tükəzziban.

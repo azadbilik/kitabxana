@@ -23,7 +23,7 @@ Sən ki bilirsən, Baba, onların övsafını?!
 
 Gündə qumar oynayır, bilməz işin dalını;
 Baxtalayır arvadın sırğasını, şalını;
-Içkiyə sərf eyləyir yerdə qalan malını.
+İçkiyə sərf eyləyir yerdə qalan malını.
 Kim bizə bənd etdi bu həmşəri hambalını?
 Tanrı kəsibdir bizim ərlərin insafını;
 Sən ki bilirsən, Baba, onların övsafını?!

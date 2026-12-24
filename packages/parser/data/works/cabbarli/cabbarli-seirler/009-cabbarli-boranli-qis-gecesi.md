@@ -40,7 +40,7 @@ Vıyıldayır, bağırır, artırır da dəhşətini;
 Vurur, yıxır, dağıdır, sındırır, ucaldır səs,
 Bəşər vücuduna san göstərir ədavətini.
 Baxır ana çocuğa bir nigahi-həsrətlə,
-Inildəyir də onun hüzni-infialında.
+İnildəyir də onun hüzni-infialında.
 Ona baxıb düşünür, ondan ötrü çırpınıyor
 Onun xəyalı gəzir həp sönük xəyalında.
 Əvət, onu düşünür bu xərabədə anasız,
@@ -61,5 +61,5 @@ Uzatdı ol qadına, san: “Apar, bacım, saxla!” –
 Deyirdi, həp süzülən gözləri səmimanə.
 Qadın yenə uyudu... ah, şimdi pək rahət,
 Birər təbəssümi-şəfqət öpür dodaqlarını;
-Iztirabı onun, şimdi oxşayır ancaq
+İztirabı onun, şimdi oxşayır ancaq
 Birər piri-təsəlli soluq yanaqlarını.

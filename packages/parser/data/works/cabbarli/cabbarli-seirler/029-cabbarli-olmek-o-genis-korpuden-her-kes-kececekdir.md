@@ -14,7 +14,7 @@ status: DRAFT
 Ölmək! O geniş körpüdən hər kəs keçəcəkdir,
 Bir badə ki, ondan bütün aləm içəcəkdir!
 Hər süslü çiçək sonda saralmış quru yarpaq,
-Insan da nədir? Əvvəli torpaq, sonu torpaq!
+İnsan da nədir? Əvvəli torpaq, sonu torpaq!
 
 Aləm doğacaq, dirçələcək, məhv olacaqdır,
 Dünya boş ikən əvvəli, həp boş qalacaqdır.

@@ -63,7 +63,7 @@ Bərəkallah, bərəkallah, mərhəba, ay dağlılar!
 
 Məscidiniz bağlı, siçan oynar içində sərbəsər,
 Məscidə hər qədər baxdım: yoxdur insandan əsər,
-Məscidə getmək nədir? Insan olan kəs baş kəsər!
+Məscidə getmək nədir? İnsan olan kəs baş kəsər!
 Düz yolu tapmışsınız hər bir cəhətdən müxtəsər.
 Harda qaldı bəs çarıq, xırman, yaba, ay dağlılar?
 Bərəkallah, bərəkallah, mərhəba, ay dağlılar!

@@ -26,13 +26,13 @@ Biri bir iş görən kimi siz tez azan verirsiniz;
 Bu gözəl iş deyil, balam, molla, yavadan əl götür,
 Ay Baba, salma qalmağal, cövrü cəfadan əl götür!
 
-Iş o deyil bacarmayır Fatma ev içrə xidməti,
+İş o deyil bacarmayır Fatma ev içrə xidməti,
 Ondadır iş ki, Maryanın var bacısı, məlahəti,
 Heç kəs anlamır işin var belə gizli hikməti;
 Barı sən anla, ay Baba, bu ürəfadan əl götür,
 Anladın indi mətləbi, cövrü cəfadan əl götür!
 
-Intelligentlər hamısı qılmayır öz namazını,
+İntelligentlər hamısı qılmayır öz namazını,
 Bilməyir öz şəriətin, tanımayır da qazını
 Xalqa nə var ki, ay Baba, yırtır o öz boğazını;
 Bunlara bir nəsihət et, dadü nəvadan əl götür,

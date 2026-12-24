@@ -25,7 +25,7 @@ Olsun həram nuri-bəsər, əsri zövqdə
 Şəmi-zəifi bir yədi-beyza bilənlərə.
 
 Olmaz nəsib şagüli-qönçeyi-həyat
-Hər bir təbibi həzrəti Isa bilənlərə.
+Hər bir təbibi həzrəti İsa bilənlərə.
 
 Varkən həyatı guşeyi-zindan məkan olur
 Hər zövceyi-əzizi Züleyxa bilənlərə.

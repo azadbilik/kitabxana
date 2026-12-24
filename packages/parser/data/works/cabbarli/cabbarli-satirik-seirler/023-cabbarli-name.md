@@ -37,7 +37,7 @@ Toz tutarsa evdə Quran, mən bilim qoy, bir də sən,
 Layla çal, yatsın müsəlman, mən bilim qoy, bir də sən.
 
 Siğə təklif eylə xalqa, qoy hamı sevsin səni,
-Noxtala ha, mən biləndir, çək bir Iran ölkəni,
+Noxtala ha, mən biləndir, çək bir İran ölkəni,
 Kimdə gördün var fərasət, söylə bu olmuş yeni,
 Tez bir ad qoy – babidir de, lap cuhuddur, erməni
 Olsa da həqgu bir insan, mən bilim qoy, bir də sən,

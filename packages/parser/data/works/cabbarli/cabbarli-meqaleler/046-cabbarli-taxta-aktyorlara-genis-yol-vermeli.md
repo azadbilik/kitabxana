@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Bəbirli yoldaşın kukla teatrına kömək münasibətilə.
 
-Son zamanda Şuralar Ittifaqında teatr sənətinin yeni bir hissəsi geniş meydan açmağa başlamışdır. O da kukla (oyuncaq) teatrıdır.
+Son zamanda Şuralar İttifaqında teatr sənətinin yeni bir hissəsi geniş meydan açmağa başlamışdır. O da kukla (oyuncaq) teatrıdır.
 
 Əsasən, bu teatr yeni deyildir. Bu teatrın qədim bir tarixi vardır. Taxta aktyorlardan ibarət teatr həmən bütün məmləkətlərdə qədimdən bəri davam etməkdədir. 1904-cü ildə Misirdə aparılan qazıntılar əsnasında miladdan 16 əsr əvvələ aid kukla truppası tapılmışdır.
 
@@ -35,4 +35,4 @@ Bu teatrın yalnız Bakıda deyil, bütün Azərbaycan dairə və kəndlərində
 
 Bu teatrı qüvvətləndirmək, repertuarını canlandırmaq və artırmaq ilə ona teatrlarda və klublarda çıxışda bulunmaq üçün imkan vermək lazımdır.
 
-Birinci növbədə, Türk Bədaye Teatrı müdiriyyəti və kollektivi öz aktyorunun bu faydalı təşəbbüsünə kömək etməli və onu öz hamiliyinə almalıdır. Ali Siyasi Maarif Idarəsi, Bakı Xalq Maarif Şöbəsi bu işə fikir verməli və təşviqat məqsədi ilə istifadə etməlidir.
+Birinci növbədə, Türk Bədaye Teatrı müdiriyyəti və kollektivi öz aktyorunun bu faydalı təşəbbüsünə kömək etməli və onu öz hamiliyinə almalıdır. Ali Siyasi Maarif İdarəsi, Bakı Xalq Maarif Şöbəsi bu işə fikir verməli və təşviqat məqsədi ilə istifadə etməlidir.

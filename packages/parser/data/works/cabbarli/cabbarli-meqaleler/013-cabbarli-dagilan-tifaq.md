@@ -33,7 +33,7 @@ Xanım Lizina da yaxşı oynadı. Səriyyə Xanım türkcə yaxşı danışa bil
 
 Bununla heç olmazsa, Səriyyə Xanımın başmaqla evin yuxarı başına keçməsindən xilas olar və xalçaları təmiz saxlaya bilərik.
 
-Dəllək İmamverdi yaxşı idi. Imamverdinin oğlu rolunu Yunus nə qədər yaxşı oynadısa da, məəttəəssüfanə, kürkünü, çüxasını geymiş bir qızı andırırdı. Xüsusən qrimi qız qrimi idi.
+Dəllək İmamverdi yaxşı idi. İmamverdinin oğlu rolunu Yunus nə qədər yaxşı oynadısa da, məəttəəssüfanə, kürkünü, çüxasını geymiş bir qızı andırırdı. Xüsusən qrimi qız qrimi idi.
 
 Ovçular zəif idilər. Xüsusən, birinin diri bir adama: “Başına dönüm, səni kim öldürdü?” – deməsi, o qədər gülünc çıxdı ki, yazıq yaralının zəhmət çəkib yarada bildiyi təsiratı da pozdu.
 
@@ -41,7 +41,7 @@ Mirzə rolunda Kazım yaxşı idi. Nəcəfbəyin oğlu rolunda gənc aktyorları
 
 Bir il bundan əvvəl həmin gənc arqadaşımızın Xoristlər arasından ayrılıb, kiçik bir rolda birinci dəfə səhnəyə çıxması üzərinə ondan gələcəkdə bir çox şeylər gözlədiyimizi söyləmişdik.
 
-O vaxtdan bir il də keçməmiş bu gecə gənc aktyorumuz o vaxt yalnız bir ehtimal olaraq söylədiyimiz sözləri ehtimal dairəsindən çıxarıb, qaçılmaz bir həqiqət halına gətirdi. Indi isə biz səhnəmiz üçün gələcəkdə ondan müqtədir bir aktyor gözlədiyimizi cəsarətlə deyirik.
+O vaxtdan bir il də keçməmiş bu gecə gənc aktyorumuz o vaxt yalnız bir ehtimal olaraq söylədiyimiz sözləri ehtimal dairəsindən çıxarıb, qaçılmaz bir həqiqət halına gətirdi. İndi isə biz səhnəmiz üçün gələcəkdə ondan müqtədir bir aktyor gözlədiyimizi cəsarətlə deyirik.
 
 Bunlardan keçincə, onu da xatırladırıq ki, ölümcül yaralanmış bir adam bir saat qədər uzun bir vaxt bir verst üzərində dayana bilməz.
 

@@ -20,7 +20,7 @@ Siz, ey qara, ey vəhmli divarlar,
 Ey qara zəncir, ey ağır halqa, sən
 Çatla, neçin zülmə edirsən dəvam?
 Ey mələkəlmövt, gəl al canımı,
-Indi ki, zülm ədli təbah eyləyir.
+İndi ki, zülm ədli təbah eyləyir.
 Öldür, əvət, öldür, olum rahət, ah!
 Kimdir? O Hatif, nə xoş söyləyir:
 – Səbr elə, bəxtinlə bir az qıl mədar:

@@ -29,7 +29,7 @@ Bir tərəfdən Türk teatrının inkişafını gözü götürməyən çar höku
 
 Onun böyük xidmətlərindən biri o hesab edilməlidir ki, çarizm zorakılığının ən ağır günlərində Azərbaycanın şəhərlərini və hətta kəndlərini gəzir, onların qaranlıq həyatına teatr işığı aparırdı.
 
-O, 1913-14-cü illərdə çirkli, atılmış xalçadan pərdə düzəldərək, Zağam kəndində tamaşa göstərirdi – demək asandır. Azərbaycan hüdudu ilə kifayətlənməyib, o, Gürcüstanı, Dağıstanı, Türkmənistanı, Özbəkistanı, Tatarıstanı, Iranı və i.a. gəzərək hər yerdə dərnəklər təşkil etmiş, onlardan bəziləri indi də qalır və tamaşalar təşkil edirlər.
+O, 1913-14-cü illərdə çirkli, atılmış xalçadan pərdə düzəldərək, Zağam kəndində tamaşa göstərirdi – demək asandır. Azərbaycan hüdudu ilə kifayətlənməyib, o, Gürcüstanı, Dağıstanı, Türkmənistanı, Özbəkistanı, Tatarıstanı, İranı və i.a. gəzərək hər yerdə dərnəklər təşkil etmiş, onlardan bəziləri indi də qalır və tamaşalar təşkil edirlər.
 
 Bütün bu 20 ildə Sidqi vəziyyətlə əlaqədar gah aktyor, gah da teatr və dərnək təşkilatçısı işləmişdir.
 

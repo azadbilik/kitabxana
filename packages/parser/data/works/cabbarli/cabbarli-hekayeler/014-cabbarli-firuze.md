@@ -91,7 +91,7 @@ Sonra fantan vurar, öldürər.
 
 Ağa əllərini ölçərək acıqlandı:
 
-– Bir ildir işləyirsən, bir aləm pul qoymuşam. Indi iş bir az çətinə düşəndə qaçırsan. Quyunun asan yerlərində işləmisən, indi buraya kim girər?
+– Bir ildir işləyirsən, bir aləm pul qoymuşam. İndi iş bir az çətinə düşəndə qaçırsan. Quyunun asan yerlərində işləmisən, indi buraya kim girər?
 
 Ağa atama yanaşıb, üzünə şart bir şillə vurdu...
 
@@ -131,7 +131,7 @@ Mən ona yanaşdım və xəstəliyinə şübhə etdiyimi sezdirməmək üçün g
 
 – Yox... O... Onu hissiz bir halda çəkib çıxartdılar. Mən ona tərəf yüyürdüm. Gözləri açıqdı, amma üzü, xüsusən dodaqları gömgöy, dəniz kimi idi. Ağa kədərli bir əda ilə: – Öldü, – dedi. Birdən quyu guruldadı, qara neft quyudan şiddətlə fantan vurub, çarxı havaya sovurdu.
 
-– Ay can! – deyə ağa sevinərək, meyitdən uzaqlaşdı. Məni işçilər kənara çəkdilər. Tez qoyun kəsdilər. Ağa əmrlər verməyə başladı. Mən isə neft selləri altında yatan atamın yanına can atırdım. Işçilər mane olurdular. Nəhayət, ağanın əmri ilə işçilər atamın ayaqlarındın yapışıb kənara sürüdülər. Meyiti köhnə bir arabaya qoyub, üstünü cır-cındırla örtdülər və şəhərin kənarı ilə evimizə gətirdilər. Nəbzini yoxlarkən, məqsədimi anlayan Məmməd birdən sözünü kəsərək:
+– Ay can! – deyə ağa sevinərək, meyitdən uzaqlaşdı. Məni işçilər kənara çəkdilər. Tez qoyun kəsdilər. Ağa əmrlər verməyə başladı. Mən isə neft selləri altında yatan atamın yanına can atırdım. İşçilər mane olurdular. Nəhayət, ağanın əmri ilə işçilər atamın ayaqlarındın yapışıb kənara sürüdülər. Meyiti köhnə bir arabaya qoyub, üstünü cır-cındırla örtdülər və şəhərin kənarı ilə evimizə gətirdilər. Nəbzini yoxlarkən, məqsədimi anlayan Məmməd birdən sözünü kəsərək:
 
 – Doktor, əbəs yerə zəhmət çəkirsiniz. Mən qətiyyən xəstə deyiləm,
 
@@ -185,7 +185,7 @@ Məmməd birdən yerindən sıçradı, bir şey xatırladı və heç bir şey so
 
 – Əgər siz öz evinizi itirmişsinizsə, qayınatanızı, usta Səmədi tapa bilərsiniz, – deyə söhbəti təzələmək üçün ona müraciət etdim.
 
-– Onun yanına mədənlərə getmişdim, buruqlarda axtardım, soruşdum. Indi mədənlər əvvəlki kimi deyil, 28-ci ilə nisbətən belə dəyişmişdir. Neftə bulaşmış adamlara çox çətin rast gəlmək olur. Hamı tərtəmiz geyinib, elə bil ki, toya gedəcəkdir. Bir kranı və ya vinti burmaqla kompressorların və ya motorların işini nizama salırlar. Köhnə, tozlu yollar, arabalar və droklar da yox olmuşdur. Hər yerdə parlaq asfalt və sürətlə yürüyən maşınlar! Demək olar ki, bütün mədənlərə tramvay və dar dəmiryol xətti çəkilmişdir.
+– Onun yanına mədənlərə getmişdim, buruqlarda axtardım, soruşdum. İndi mədənlər əvvəlki kimi deyil, 28-ci ilə nisbətən belə dəyişmişdir. Neftə bulaşmış adamlara çox çətin rast gəlmək olur. Hamı tərtəmiz geyinib, elə bil ki, toya gedəcəkdir. Bir kranı və ya vinti burmaqla kompressorların və ya motorların işini nizama salırlar. Köhnə, tozlu yollar, arabalar və droklar da yox olmuşdur. Hər yerdə parlaq asfalt və sürətlə yürüyən maşınlar! Demək olar ki, bütün mədənlərə tramvay və dar dəmiryol xətti çəkilmişdir.
 
 – Demək, usta Səmədi tapmadınız? – deyə səbirsizliklə soruşdum.
 
@@ -203,7 +203,7 @@ Qapı döyüldü.
 
 – Girin, – dedim. Müsahibim papiros çəkməyə hazırlaşaraq, portsiqarını əlində tutmuşdu. Qapı açıldı. Firuzə ağ, təmiz doktor xalatında içəriyə girdi.
 
-– Alətləri şkafa qoyub bağladım. Gedirəm. Bu gün Aslan konservatoriyada çıxış edəcək. Mənim üçün bilet gətirmişdir. Indi Züleyxa da, Balaxanım xala da gələcək.
+– Alətləri şkafa qoyub bağladım. Gedirəm. Bu gün Aslan konservatoriyada çıxış edəcək. Mənim üçün bilet gətirmişdir. İndi Züleyxa da, Balaxanım xala da gələcək.
 
 Müsahibim Firuzəyə çox diqqətlə baxırdı. Lakin o hələ qızın yalnız arxasını görürdü. Buna baxmayaraq, Məmməd onu görmək və səsini eşitmək üçün sehrkar bir qüvvə ilə yerindən qalxır və boylanırdı. O, papirosu əlindən saldı və əyilib götürmək istərkən belə, Firuzədən gözlərini ayıra bilmədiyi üçün, əlindəki papirosları da dağıtdı.
 
@@ -225,7 +225,7 @@ Məmməd gözlərini geniş açıb, Firuzəyə dik baxaraq:
 
 – Anam haradadır? Züleyxa haradadır? – deyə soruşdu.
 
-– Bir yerdə yaşayırıq. Bizə pasyolkada mənzil veriblər. Indi gedərik, görərsən...
+– Bir yerdə yaşayırıq. Bizə pasyolkada mənzil veriblər. İndi gedərik, görərsən...
 
 – Sən məni evinizə aparacaqsan?..
 
@@ -261,7 +261,7 @@ Məmmədin yanında oturub:
 
 – “Bunlar” kimdir? – deyə soruşdum.
 
-– Bizimkilər də! Hələ dünən, mən gəldiyim gün buradan keçmişəm. Tanıdığım birmərtəbəli köhnə bir evi sökürdülər. Bu gün isə burada gözəl bir park salınmışdır, asfalt ağaclar, fantan... Bəlkə iki günün içində köhnə evi sökmək, yeri düzəltmək, hətta asfaltlamaq və ağac əkmək o qədər də təəccüblü deyildir. Təəccüblü orasıdır ki, dünən əkilən ağaclar, bu gün çiçəklənmişdir və təzə yarpaqları ilə gözləri oxşayır. Mən hələ dünən Quba meydanından keçdim. Burası, vaxtilə Şərq mədəniyyətsizliyinin ən nümunəvi bir mərkəzi idi. Burada daima nərildəyən dəvələr yığıncaq qurardı. Uzun və qısa saqqallı dəllallar o tərəfbu tərəfə yüyürərdi, dərvişlər dişsiz ilanlarını oynadaraq, imamın şücaətindən və sahibəzzamanın uzunqulağa suvar olaraq zühur edəcəyindən danışardı. Dünən isə nə gördüm... Bütün o şərq köhnəliyi aradan qaldırılmış, onun yerində təzə və təmiz bir bağ salınmışdır. Buradan yüzlərlə maşınlar, tramvaylar, avtobuslar ötüb keçir. Inqilabdan qabaq tiryək alveri və tiryək çəkməyə məxsus küçələri ilə məşhur olan birmərtəbəli Xanım karvansarası xarabalığı yerində yeddimərtəbəli böyük bir bina yüksəlmişdir.
+– Bizimkilər də! Hələ dünən, mən gəldiyim gün buradan keçmişəm. Tanıdığım birmərtəbəli köhnə bir evi sökürdülər. Bu gün isə burada gözəl bir park salınmışdır, asfalt ağaclar, fantan... Bəlkə iki günün içində köhnə evi sökmək, yeri düzəltmək, hətta asfaltlamaq və ağac əkmək o qədər də təəccüblü deyildir. Təəccüblü orasıdır ki, dünən əkilən ağaclar, bu gün çiçəklənmişdir və təzə yarpaqları ilə gözləri oxşayır. Mən hələ dünən Quba meydanından keçdim. Burası, vaxtilə Şərq mədəniyyətsizliyinin ən nümunəvi bir mərkəzi idi. Burada daima nərildəyən dəvələr yığıncaq qurardı. Uzun və qısa saqqallı dəllallar o tərəfbu tərəfə yüyürərdi, dərvişlər dişsiz ilanlarını oynadaraq, imamın şücaətindən və sahibəzzamanın uzunqulağa suvar olaraq zühur edəcəyindən danışardı. Dünən isə nə gördüm... Bütün o şərq köhnəliyi aradan qaldırılmış, onun yerində təzə və təmiz bir bağ salınmışdır. Buradan yüzlərlə maşınlar, tramvaylar, avtobuslar ötüb keçir. İnqilabdan qabaq tiryək alveri və tiryək çəkməyə məxsus küçələri ilə məşhur olan birmərtəbəli Xanım karvansarası xarabalığı yerində yeddimərtəbəli böyük bir bina yüksəlmişdir.
 
 Firuzə öz sevimli nəğməsini oxuyaraq, cəsarətlə maşını idarə edir və çoxmərtəbəli gözəl evləri bir-bir geridə buraxırdı.
 
@@ -409,6 +409,6 @@ Doğrusunu desək, mən qibtə edirdim. Mən Firuzəni qısqanırdım. Onların 
 
 Züleyxa piano çalarkən, Firuzə ilə Aslan parket üzərində süzərkən, balaca Əsgər güclə nənəsini oynamağa dartarkən, Məmməd yanımda oturdu və məsud bir hal ilə yavaşca:
 
-– Indi hər şey mənə aydındır, – dedi. – Bir baxın, doktor, köhnə Bakı nə idi, indi nə olmuşdur! Bu əvvəl nə idi, indi nə olmuşdur! Xam adam belə şeydən özünü itirməzmi? Siz isə mənim nəbzimi yoxlayırdınız. Iqtisadiyyatda inqilab, həyatda inqilab, məişətdə inqilab, insan şüurunda inqilab. Bu inqilab təbiətin köhnə qanunlarını belə dəyişdirir. Çılpaq, qumlu düzləri iki gün içərisində yaşıl, çiçəkli bir bağa döndərir. Onun sayəsində ölü qəbiristan belə canlanır, mədəniyyət və istirahət parkına çevrilir.
+– İndi hər şey mənə aydındır, – dedi. – Bir baxın, doktor, köhnə Bakı nə idi, indi nə olmuşdur! Bu əvvəl nə idi, indi nə olmuşdur! Xam adam belə şeydən özünü itirməzmi? Siz isə mənim nəbzimi yoxlayırdınız. İqtisadiyyatda inqilab, həyatda inqilab, məişətdə inqilab, insan şüurunda inqilab. Bu inqilab təbiətin köhnə qanunlarını belə dəyişdirir. Çılpaq, qumlu düzləri iki gün içərisində yaşıl, çiçəkli bir bağa döndərir. Onun sayəsində ölü qəbiristan belə canlanır, mədəniyyət və istirahət parkına çevrilir.
 
 Məmməd doğru deyirdi. Lakin mən ona məsləhət gördüm ki, sabahdan aynanın yerini dəyişsin.

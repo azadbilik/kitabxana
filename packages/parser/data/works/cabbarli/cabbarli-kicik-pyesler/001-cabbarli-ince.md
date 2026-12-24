@@ -22,7 +22,7 @@ status: DRAFT
 
 **Aslanbəy** (soldakı kiçik bir evi göstərərək). Budur qaçaq Aydəmirin daxması.
 
-**Valentinov**. Indi orda kim yaşayır?
+**Valentinov**. İndi orda kim yaşayır?
 
 **Aslanbəy**. Bir anası, bir də kiçik, beş yaşında qardaşı.
 
@@ -124,7 +124,7 @@ bir az düşün. Özün də bir ağacda qarpız kimisən.
 
 **Səlimqızı**. Nədir, sizə qurban olum? Buyursanız!
 
-**Zeynal** (çox acıqlı). Zəhər, boğma, dərd, azar. Mənim adım bu vaxtadək dildən-dilə dolaşır. 16 il hökumətin kəndxudası olmuşam. Qızım sizə tay deyil. Çiçək kimi qız saxlayıb böyütmüşəm. Sudan duru adı var. Ona-buna xəbər yayıb Incə belə, Aydəmirə də belə demək ayıbdır! Bəylər mənim kandarımı öpərkən, sizin kimi gədalar qoşulmaq?..
+**Zeynal** (çox acıqlı). Zəhər, boğma, dərd, azar. Mənim adım bu vaxtadək dildən-dilə dolaşır. 16 il hökumətin kəndxudası olmuşam. Qızım sizə tay deyil. Çiçək kimi qız saxlayıb böyütmüşəm. Sudan duru adı var. Ona-buna xəbər yayıb İncə belə, Aydəmirə də belə demək ayıbdır! Bəylər mənim kandarımı öpərkən, sizin kimi gədalar qoşulmaq?..
 
 **Səlimqızı**. Zeynal, vallah, biz heç yerdə İncə sözün...
 
@@ -188,7 +188,7 @@ Durna. Deyirlər ki, atan səni Aslanbəyə verəcək.
 
 Durna. İndi yazıq Aydəmirin halı görən nə olar?
 
-**İncə**. Mənim ona heç bir zaman söz verdiyim olmamış. Mən bir qızam, öz başına öldürsələr, elə bir şey etmərəm. Təkbətək də bir kəlmə söz bir-biri ilə kəsmədik. Ancaq gah sən, gah o birisi ondan mənə, məndən ona söyləmiş, iki dəfə çox uzaqdan gözlərimiz birbirinə sataşmış. O da baxmış, mən də bir az baxmışam. Sonra uşaq yaylığımı oğurlayıb Aydəmirə vermişdir. Uşaq könlüm heç fərqinə varmadı. O hər kəsdən dəyərli, igid, gözəl, sevimli. Fəqət atam bilmirəm kimdən eşitmiş, istəyirdi bütün evi uçursun. Inanmayır. Doğru bir şey bilərsə, inan məni para-para doğrayar.
+**İncə**. Mənim ona heç bir zaman söz verdiyim olmamış. Mən bir qızam, öz başına öldürsələr, elə bir şey etmərəm. Təkbətək də bir kəlmə söz bir-biri ilə kəsmədik. Ancaq gah sən, gah o birisi ondan mənə, məndən ona söyləmiş, iki dəfə çox uzaqdan gözlərimiz birbirinə sataşmış. O da baxmış, mən də bir az baxmışam. Sonra uşaq yaylığımı oğurlayıb Aydəmirə vermişdir. Uşaq könlüm heç fərqinə varmadı. O hər kəsdən dəyərli, igid, gözəl, sevimli. Fəqət atam bilmirəm kimdən eşitmiş, istəyirdi bütün evi uçursun. İnanmayır. Doğru bir şey bilərsə, inan məni para-para doğrayar.
 
 Durna. Yaxşı, əgər gəlmişsə, neyləsin?
 
@@ -222,7 +222,7 @@ Bir neçə ay bundan əvvəl uşaq mənim yaylığımı aparmışdı.... deyirl�
 
 ki... mən özüm də bilirdim ki, səndədir. Onu almaq istəyirəm. (Sükut)
 
-**Aydəmir**. Bəli. Incə, məndədir. Fəqət bil ki, Aydəmirin taleyini
+**Aydəmir**. Bəli. İncə, məndədir. Fəqət bil ki, Aydəmirin taleyini
 
 qara məzar daşlarına çevirdin. Bir sözlə Aydəmiri öldürdün. Allah özü
 
@@ -238,7 +238,7 @@ sözləri də xəyalıma gətirdim. Varlığımı sarsıtdı. Uşaq kimi qorxurd
 
 12 inan, mən, güllələrdən çəkinməyən, aslanlarla pəncələşən Aydəmir, bu bir fikrin qarşısında yarpaq kimi titrəyirdim.
 
-**İncə**. Aydəmir, dediklərin varlığımı sarsıdır. Mənə qalsa, bəlkə səni dünyalara dəyişməzdim. Allah özü ürəyimdən xəbərdar. Fəqət mənim ixtiyarım atamdır. Istəmirəm atam məndən incisin, mənim adım xalq içində ləkələnsin, söyülsün. Sən könlümə doğmasan, fəqət atam... Aydəmir... artıq burda dura bilmərəm.
+**İncə**. Aydəmir, dediklərin varlığımı sarsıdır. Mənə qalsa, bəlkə səni dünyalara dəyişməzdim. Allah özü ürəyimdən xəbərdar. Fəqət mənim ixtiyarım atamdır. İstəmirəm atam məndən incisin, mənim adım xalq içində ləkələnsin, söyülsün. Sən könlümə doğmasan, fəqət atam... Aydəmir... artıq burda dura bilmərəm.
 
 **Aydəmir**. Bəli, atan şübhəsiz ki, mənim kimi bir yoxsula, bir kimsəsiz zavallıya getməyini istəməz. Mən səninçin çarpışmadan çəkinməzdim. Fəqət sən... Budur, al! İstəmirəm sən mənimçin bir sıxıntı çəkəsən, sənin adın çəkilsin.
 
@@ -330,7 +330,7 @@ Valentinov, Dmitri, bir neçə əsgər səhnəyə çıxırlar.
 
 **Valentinov** (geriləyərək). Hə.... e.... e.... e, çox gözəl! Sizin
 
-belə doğru adam olmanız sizə zərər yetirməz. Istərsəniz...
+belə doğru adam olmanız sizə zərər yetirməz. İstərsəniz...
 
 **Aydəmir**. Artıq mənə fərqi yox... Fəqət onu... söz verdiniz...
 
@@ -344,7 +344,7 @@ azaddır.
 
 **İncə** (ürəyini bir şey əzirmiş kimi, çaşqın bir halda yerindən qımıldanmayaraq).Fəqət... yazıq... Mənim üçün sən özünü məhv etdin...
 
-**Valentinov**. Indi sizdən bir neçə söz soruşmalıyam. Şübhəsiz ki, doğru cavab verərsiniz, deyilmi?
+**Valentinov**. İndi sizdən bir neçə söz soruşmalıyam. Şübhəsiz ki, doğru cavab verərsiniz, deyilmi?
 
 **Aydəmir** (əvvəl İncəyə). Mənə artıq bütün dünya cəhənnəm. Mənim üçün ən qaranlıq bir məhbəsin yaşıl, azad bir çəməndən fərqi yoxdur. Sizi burda görməsinlər, gedin. (Valentinova.) Nə soruşsanız, söylərəm. Bağışlayın. (İncə çox mütəəssir, yerə mıxlanmış kimi durur.)
 
@@ -352,7 +352,7 @@ azaddır.
 
 **Dmitri**. Qaranlıqda yazı yazmaq...
 
-**Valentinov**. Yaxşı, sonra yazarsan. Indi söylə yaşın neçədir?
+**Valentinov**. Yaxşı, sonra yazarsan. İndi söylə yaşın neçədir?
 
 **Aydəmir**. 19.
 
@@ -546,7 +546,7 @@ mışdı, elə verdi Xoruzunu qoltuğuna... (Padnosları götürüb Dursuna veri
 
 **Tarverdi**. Allah ona oğul versin! Allah onu, dedi ki, Allah onu...
 
-**Aslanbəy**. Eybi yoxdur, Tarverdi. Keçən qışda gəldin məndən 3 pud tumluq buğda çəkdin apardın. Çarə yox, yazıqdır, verməsəm şumu qalar, dedim, qoca kişidir... Indi gərək xırman vaxtı 20 pud buğda çəkib gətirəsən.
+**Aslanbəy**. Eybi yoxdur, Tarverdi. Keçən qışda gəldin məndən 3 pud tumluq buğda çəkdin apardın. Çarə yox, yazıqdır, verməsəm şumu qalar, dedim, qoca kişidir... İndi gərək xırman vaxtı 20 pud buğda çəkib gətirəsən.
 
 **Tarverdi**. Allah qoysa... dedi ki, Allah versə... dedi ki, Allah heç bir bəndəsini o ki var, darda... qoymaz, dedi ki...
 
@@ -802,7 +802,7 @@ Durna. Dursun dayı, bizim ürəyimizdən qara qanlar axır, amma sən yenə zar
 
 **İncə**. Daşdəmir, mənə nə kömək edə bilərsən? Nə üçün mənim ürəyimi didirsən?
 
-**Dursun**. Mən olsaydım elərdim. Istəyirsiniz deyim necə. Ancaq bu şərt ilə ki, kimsə mənim sözümə baxmasın.
+**Dursun**. Mən olsaydım elərdim. İstəyirsiniz deyim necə. Ancaq bu şərt ilə ki, kimsə mənim sözümə baxmasın.
 
 **Səlimqızı**. Ay balam, Daşdəmir, gəl gedək. Aydəmirdən sonar bizə bircə sən baxırsan. Sonra gəlib görərlər...
 

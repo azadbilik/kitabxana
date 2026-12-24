@@ -33,7 +33,7 @@ Getmərəm mən məktəbə, məktəbdə nanım çıxsa da,
 Bulvarı qoy, dur yüyür hər gün bu viran məktəbə...
 Bir baxın, bu sözlərin heç dəxli vardır mətləbə?
 Bilmirəm hansı... bu məktəbi saldı dəbə?
-Indi var on beş yaşım, qoy məktəbə getsin bəbə!
+İndi var on beş yaşım, qoy məktəbə getsin bəbə!
 Getmərəm mən məktəbə, məktəbdə nanım çıxsa da,
 Çəkmərəm bulvardan əl, bulvarda canım çıxsa da!
 

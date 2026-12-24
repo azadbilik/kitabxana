@@ -33,7 +33,7 @@ Ağlını başına yığ, heç olma divanə, qızım!
 
 Evdə ol, çıxmaginən sən, bala, bir dəm eşiyə;
 Et təmiz, yaxşı süpür, diqqət elə ev-eşiyə;
-Inəyə yem veribsən, qulluq elə it-pişiyə;
+İnəyə yem veribsən, qulluq elə it-pişiyə;
 Bəsləyib, sonra sula, yaxşı bax heyvanə, qızım!
 
 Yaşın oldu on üç, ay qız, səni verrəm bir ərə,

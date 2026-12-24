@@ -53,7 +53,7 @@ Nəhayət, tənqidçi yazır: “Düşündükcə tələsik həyəcanların cəsa
 
 Gete deyir: “Hamletin üzərinə böyük bir iş qoyulmuş, təbiətən isə ona bu işi həyata keçirəcək bir qüvvə verilməmişdir. Şekspir burasını təsvir etmək istəmiş, bütün əsər də bunun üzərində qurulmuşdur. Bu xüsusda ən ilk mənbə sanılan (Kosric) isə deyir ki: Hamletdə o (Şekspir) xarici həyat təsiratını almanın əql mühakiməsilə məvazinəsi olması lüzumunu göstərmək istəmişdir. Hamletdə isə bu məvazinə pozulmuşdur.
 
-Onun həqiqi duyğuları, onun düşüncələri arasından keçincə öz boyasını itirib başqa bir rəng alır”. “İştə böylə bir adamı Şekspir öylə bir vəziyyətdə qoyur ki, tez və qəti hərəkət etməlidir”. Hamlet ölümdən qorxmur, lakin o, həssaslıqdan titrəyir. Sonsuz düşüncələr içərisində işi gecikdirir və ciddi hərəkət istedadını itirir. Ingilis münəqqidi Şəraşə də əsas etibarilə və bir az əlavə ilə bu fikrə şərikdir.
+Onun həqiqi duyğuları, onun düşüncələri arasından keçincə öz boyasını itirib başqa bir rəng alır”. “İştə böylə bir adamı Şekspir öylə bir vəziyyətdə qoyur ki, tez və qəti hərəkət etməlidir”. Hamlet ölümdən qorxmur, lakin o, həssaslıqdan titrəyir. Sonsuz düşüncələr içərisində işi gecikdirir və ciddi hərəkət istedadını itirir. İngilis münəqqidi Şəraşə də əsas etibarilə və bir az əlavə ilə bu fikrə şərikdir.
 
 Beləliklə, Hamlet duyğuları üzərində bir şey düşünür, sonra isə fikrini işə keçirə bilmir. Burasını tənqidçi yoldaş anlamırsa, biz nə edə bilərik?
 

@@ -19,7 +19,7 @@ Rejissor razı oldu.
 
 Şəhərə düşdük. Şəkildə çəkilməyə razı olan qızlar gözəl deyildi. Az-çox gözəl olan qızlar da razı olmurdu, daha doğrusu onları qoymurdular.
 
-Bizə bir adres verdilər, “orada gözəl bir qız yaşayır”, – dedilər. Getdik. Qapını döydük. Açdılar. Bu, mənim Gülər ilə ilk görüşüm idi. Ilk baxışda mənim diqqətimi özünə topladı. Bu, demək olar ki, faciəmizin başlanğıcı idi.
+Bizə bir adres verdilər, “orada gözəl bir qız yaşayır”, – dedilər. Getdik. Qapını döydük. Açdılar. Bu, mənim Gülər ilə ilk görüşüm idi. İlk baxışda mənim diqqətimi özünə topladı. Bu, demək olar ki, faciəmizin başlanğıcı idi.
 
 O zamanlar Gülər 16-17 yaşlarında idi. Gülər ortaboylu, incə və zərif yapılışlı bir qız idi. Daima qurnazcasına gülümsəyən iri, mavi gözləri vardı. Qısa, qıvrıq saçlarını açıq, ağ çiyinlərinə səpərək, qapı ağzında dayanmış və nazik al dodaqlarını bizə dikərək, bir kəlmə belə danışmadan baxırdı. Yoldaşım köhnə kino işçisi idi. O, gözlərini Gülərdən ayırmayaraq:
 
@@ -53,9 +53,9 @@ Tam bu aralıq Məryəm xanım içəridən gəldi. Onun üzündə, gözlərində
 
 – Ata evdə yoxdur, axşam soruşaram, sabah gələrsiniz, hər nə deyərsə, sizə deyərəm. Ya istərsəniz, özü ilə danışarsınız, – dedi və başını aşağı salaraq dayandı.
 
-Gülər bütün boyu ilə yüksəldi. Indi onda bir qətiyyət və bir vüqar duyulurdu.
+Gülər bütün boyu ilə yüksəldi. İndi onda bir qətiyyət və bir vüqar duyulurdu.
 
-– Istərsəniz mən gələrəm. Mən məktəbdə də xırda səhnəciklərdə oynamışam, – dedi, – o gəlməzsə, mən gələrəm, – deyə əlavə etdi və gülümsər gözlərini Məryəmdən qaçıraraq, cavab gözləyirmiş kimi, mənə dikdi.
+– İstərsəniz mən gələrəm. Mən məktəbdə də xırda səhnəciklərdə oynamışam, – dedi, – o gəlməzsə, mən gələrəm, – deyə əlavə etdi və gülümsər gözlərini Məryəmdən qaçıraraq, cavab gözləyirmiş kimi, mənə dikdi.
 
 – Yaxşı, sizi buraxarlarmı? Bəlkə sizin də atanız razı olmadı? – deyə mən soruşdum.
 
@@ -95,7 +95,7 @@ Gülər qapını açdı.
 
 Gözləri gülür, üzü əvvəlki kimi yumşaq və mehriban idi.
 
-– Buyurun, buyurun... – deyə qapıdan çəkilib yol verdi. Mən Gülərin belə şən olduğunu görüncə, sevincimdən qanad çalıb uçmaq istəyirdim. Bir də üzünə diqqətlə baxdım. O, dünənkindən daha gözəl görünürdü. Içəri girdik. Bizi 28 yaşlarında hündürboylu gənc bir oğlan qarşıladı. Yumşaq hərəkətli, siması və bütün görünüşü onun bir ziyalı olduğunu göstərirdi. Paltarı isə, tərsinə olaraq, işçi paltarı idi. Əynində ağır yarımpalto, ayaqlarında isə həddindən böyük və kobud uzunboğaz çəkmə vardı.
+– Buyurun, buyurun... – deyə qapıdan çəkilib yol verdi. Mən Gülərin belə şən olduğunu görüncə, sevincimdən qanad çalıb uçmaq istəyirdim. Bir də üzünə diqqətlə baxdım. O, dünənkindən daha gözəl görünürdü. İçəri girdik. Bizi 28 yaşlarında hündürboylu gənc bir oğlan qarşıladı. Yumşaq hərəkətli, siması və bütün görünüşü onun bir ziyalı olduğunu göstərirdi. Paltarı isə, tərsinə olaraq, işçi paltarı idi. Əynində ağır yarımpalto, ayaqlarında isə həddindən böyük və kobud uzunboğaz çəkmə vardı.
 
 – Tanış olun, – deyə Gülər əli ilə gənci göstərdi.
 
@@ -161,7 +161,7 @@ Mülayim bir baxışla ona baxan Kamal, birdən qaşlarını çatdı, baxışlar
 
 Hər üçümüz bir intizarla Gülərə baxır, cavab gözləyirdik. Gülər isə dinməz və hərəkətsiz oturmuşdu. Kamal yenidən əsəbiləşmiş, qaşları yenidən çatılmışdı.
 
-Nəhayət, Gülər yenidən başını qaldırdı. Zəif bir hərəkətlə qıvrıq saçlarını kürəklərinə atdı, iri mavi gözlərini qaldırdı. Ilk əvvəl Kamala baxdı. Onun çatılmış qaşlarını və iti baxışlarını görüncə, tez gözlərini döndərdi. Mən onun baxışlarını tutdum. Gülərin üzü qızarmış, incə dodaqları titrəyirdi. O məndən utanmış kimi, tez gözlərini qaçırtdı, yenidən başını aşağı salıb, baxışlarını yerə dikdi və bir kəlmə də danışmadı.
+Nəhayət, Gülər yenidən başını qaldırdı. Zəif bir hərəkətlə qıvrıq saçlarını kürəklərinə atdı, iri mavi gözlərini qaldırdı. İlk əvvəl Kamala baxdı. Onun çatılmış qaşlarını və iti baxışlarını görüncə, tez gözlərini döndərdi. Mən onun baxışlarını tutdum. Gülərin üzü qızarmış, incə dodaqları titrəyirdi. O məndən utanmış kimi, tez gözlərini qaçırtdı, yenidən başını aşağı salıb, baxışlarını yerə dikdi və bir kəlmə də danışmadı.
 
 Mən bilirdim ki, Gülər getmək istəyir, ancaq razılıq verməyə cəsarət etmir. Mən onu vəziyyətdən çıxarmaq üçün:
 
@@ -173,7 +173,7 @@ Bunu Kamal özü də görür və hiss edirdi. Odur ki, bu dəqiqədən etibarən
 
 Bilirmisiniz, anası razı olsa da, yenə başqa bir anası da vardır. O, razı olmaz.
 
-Indi artıq mən özüm duruxdum. Necə yəni ikinci anası? Bəzən adamın 2-3 və daha çox anası ola bilər. Kimsə deyə bilməz ki, filankəs mütləq mənim atamdır. Işin burasını ancaq anası bilər. Ancaq adamın bir neçə anası olacağını mən təsəvvür etmirdim.
+İndi artıq mən özüm duruxdum. Necə yəni ikinci anası? Bəzən adamın 2-3 və daha çox anası ola bilər. Kimsə deyə bilməz ki, filankəs mütləq mənim atamdır. İşin burasını ancaq anası bilər. Ancaq adamın bir neçə anası olacağını mən təsəvvür etmirdim.
 
 Birdən ağlıma bir şey gəldi. Kamal ikinci ana öz anasına demiş olmasın? Gülər başını aşağı salmış, qıvrıq saçları ağ köksünə tökülmüşdü. Kamal çəkmələrinin uclarını evin döşəməsinə döyüb, özü də nə etdiyini bilmirdi.
 
@@ -189,7 +189,7 @@ Artıq mən müvazinətimi itirdim. Bir rentgen kimi Kamalın varlığını iş�
 
 – Nənənizin neçə yaşı var?
 
-– Nə bilim, 70-80... Indi gəlin onu başa salın. Odur ki, deyirəm, dərdin yarısını bilirsiniz, yarısını yox, – deyə Kamal böyük bir ustalıqla sözünü sona vardırdı.
+– Nə bilim, 70-80... İndi gəlin onu başa salın. Odur ki, deyirəm, dərdin yarısını bilirsiniz, yarısını yox, – deyə Kamal böyük bir ustalıqla sözünü sona vardırdı.
 
 Artıq mən öz-özümü ələ ala bilmirdim.
 
@@ -203,13 +203,13 @@ gözlərini qaldırıb mənə baxır, yenə də baxışlarını məndən qaçır
 
 – Bilirsən, yoldaş, nə var? – deyə Kamal sərt bir deyişlə sözümü kəsdi: – Uzun danışmaq lazım deyil. Mən özüm firqəçiyəm, özüm də raboçi, bu da mənim çəkmələrim... – Burada Kamal sağ ayağının zorba çəkməsini qaldırıb, stol üstünə qoydu və Güləri göstərərək: – Bu mənim nişanlımdır, – dedi. – Mən öz arvadımı nə səhnəyə, nə kinoya, nə də başqa-başqa yerlərə buraxmaram, vəssalam, şüdtamam, qurtardı getdi.
 
-Kamal sözünü elə bir qətiyyətlə dedi ki, artıq danışmağa imkan qalmamışdı. Özü də sərt bir hərəkətlə ayağa durdu. Bu o deməkdi ki, məsələ bitmiş, qapı açıqdır, buyura bilərsiniz. Istər-istəməz biz də qalxdıq.
+Kamal sözünü elə bir qətiyyətlə dedi ki, artıq danışmağa imkan qalmamışdı. Özü də sərt bir hərəkətlə ayağa durdu. Bu o deməkdi ki, məsələ bitmiş, qapı açıqdır, buyura bilərsiniz. İstər-istəməz biz də qalxdıq.
 
 Ancaq Gülər əvvəlki kimi oturmuş və hərəkətsiz yerində qalmışdı. Mən son gedişdə onun üzünə baxdım. O yenə əvvəlki kimi titrəyir, yenə də xəzəl kimi sapsarı saralmışdı, solğun dodaqlarını gəmirirdi. Lakin o yenə də gözəldi. Belə əsəbilik ona bir az da yaraşırdı. Onun istəyini qırdılar. Onun bacarığını öldürdülər. Onu canlı həyatdan, vuruş səhnəsindən qaytarıb, dörd divar arasına qapadılar... Öldürdülər...
 
 Gülər son gedişdə gözlərini qaldırdı. Üzr istəyirmiş kimi, mənə baxdı. Mən onun baxışlarını tutdum. O isə utandığından uzun qara kirpiklərini endirib, iri gözlərinin mavi bəbəklərini örtdü.
 
-Sakit yay yağışı kimi gözündən qopan göz yaşları almaz daşları kimi yanaqlarından yuvarlanıb, ağ köksünə düşürdü... O yenə də gözəldi. Mən onu belə bir görüşdə obyektiv qarşısında saxlaya bilsəydim, adı bütün dünyada dildən-dilə gəzə bilərdi. Indi o artıq ölmüş, çürümüş sümüklərə, cənazələrə qoşulmuşdu. O bu vəziyyətdə də gözəldi.
+Sakit yay yağışı kimi gözündən qopan göz yaşları almaz daşları kimi yanaqlarından yuvarlanıb, ağ köksünə düşürdü... O yenə də gözəldi. Mən onu belə bir görüşdə obyektiv qarşısında saxlaya bilsəydim, adı bütün dünyada dildən-dilə gəzə bilərdi. İndi o artıq ölmüş, çürümüş sümüklərə, cənazələrə qoşulmuşdu. O bu vəziyyətdə də gözəldi.
 
 Ayrıldıq.
 

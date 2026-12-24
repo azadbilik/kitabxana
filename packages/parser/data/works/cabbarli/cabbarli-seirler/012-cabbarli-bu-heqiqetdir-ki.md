@@ -13,15 +13,15 @@ status: DRAFT
 ---
 Bu həqiqətdir ki, bir səslə edib aləm qəbul:
 Sarsıdar əflaki birlik, ittifaqın qüvvəti.
-Ittihad ərbabinə aləm müti olmuş müdam,
+İttihad ərbabinə aləm müti olmuş müdam,
 Müttəhim bir millətin daim ucalmış şöhrəti.
 
 Partlasın toplar, şrapnellər, tüfənglər, bombalar,
-Ittihadın qüvveyi-əzmi hər asan eyləməz.
+İttihadın qüvveyi-əzmi hər asan eyləməz.
 Partlasın odlar, alovlar, ildırımlar, şölələr,
-Ittihadın odu qəlbi zərrə suzan eyləməz.
+İttihadın odu qəlbi zərrə suzan eyləməz.
 
 Qələlər, bürclər, dəmirlər və möhkəm istehkamlar,
-Puç olar gər Ittihadın tiği etsə ictihad.
+Puç olar gər İttihadın tiği etsə ictihad.
 Arkadaşlar, varlığın millət istərsə saxlasın,
 Əlbəəl versin də, etsin ittihadi-ittihad.

@@ -25,10 +25,10 @@ Mən belə anlayırdım ki, hürriyyəti-nisvan bundan ibarətdir, məsələn: a
 oxuyar ədəb alar, uşaqlarına ədəb verər, kişiylə rəftar eləməyin tərzini öyrənər.
 Daha döyülməz, doktor-moktor olub, müslimələrə müalicə edər; uşaq saxlamağı
 öyrənib uşağa tiryək verə-verə daha çöpə döndərib öldürməz. Xülasə, belə işlərə
-mübaşirət edərlər. Bununla özləri də asudə olar, millət dəxi səadətə yetər. Indi
+mübaşirət edərlər. Bununla özləri də asudə olar, millət dəxi səadətə yetər. İndi
 görürəm, xeyr a... hürriyyəti-nisvan mən zənn etdiyim deyilmiş, bir ayrı şey imiş.
 ... Hürriyyət və təsəttüri-nisvan, ikisi də ondan ibarətmiş ki, arvad üz-gözünü,
-döşünü, sinəsini, əl-ayaqlarını... layıb bulvara, kluba, oyanbuyana çıxsın. Indi
+döşünü, sinəsini, əl-ayaqlarını... layıb bulvara, kluba, oyanbuyana çıxsın. İndi
 özüm də məəttəl qalmışam ki, biz hansı hürriyyətinisvandan istəyirdik. Əgər
 sözümü dəbbələyim, o vaxt mənə də bəzi intelligentlərimiz kimi məzhəbsiz
 deyəcəklər. Əgər dəbbələməyib desəm ki: hə, hələ yaxşı hürriyyəti-nisvandır, bu

@@ -212,7 +212,7 @@ Qı z. Sağ olunuz.
 
 oturunuz.
 
-**Ikinci** (girərək, qıza). Sizin kağızınız hazırdır. Sabah on beş günlük gedə bilərsiniz.
+**İkinci** (girərək, qıza). Sizin kağızınız hazırdır. Sabah on beş günlük gedə bilərsiniz.
 
 **Qız**. Bəs kontrol komisyonuna getmək?..
 

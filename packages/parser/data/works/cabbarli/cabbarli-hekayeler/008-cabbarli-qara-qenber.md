@@ -19,7 +19,7 @@ Qənbər görürdü ki, qulluq heç çətin şey deyildir. Xülasə, səhər bir
 
 Qara Qənbəri hamı qulluqçu kimi sevər, hörmət və ehtiram edərdi. Qara Qənbər də bunun əvəzində hamının üzünə gülərdi.
 
-Qara Qənbərin tanış və dostları da az degildi, özü də adlı-sanlı adamlar idi: hamı da bunu ora-bura qonaqlığa dartardı, böylə ki, Qara Qənbərin heç vaxtı çatmazdı. Hər evdə xanımlar buna söyləyərdi: Biz vallah hər şəxslə aşna, dostluq etmərik, amma nədənsə hər kəs bizimlə tanış olursa, heç qiyamətədək tanışlığı pozulmaz. Bu neçə ildə bizim evdə cürbəcür böyük qonaqlar olubdur. Ingilis, türk zabitləri, hamısı bizdən razı gediblər. Siz də bizim əziz qonağımızsınız, elə degilmi?..
+Qara Qənbərin tanış və dostları da az degildi, özü də adlı-sanlı adamlar idi: hamı da bunu ora-bura qonaqlığa dartardı, böylə ki, Qara Qənbərin heç vaxtı çatmazdı. Hər evdə xanımlar buna söyləyərdi: Biz vallah hər şəxslə aşna, dostluq etmərik, amma nədənsə hər kəs bizimlə tanış olursa, heç qiyamətədək tanışlığı pozulmaz. Bu neçə ildə bizim evdə cürbəcür böyük qonaqlar olubdur. İngilis, türk zabitləri, hamısı bizdən razı gediblər. Siz də bizim əziz qonağımızsınız, elə degilmi?..
 
 Qara Qənbərə o qədər qulluq göstərirdilər ki, o axırda bu işlərdən sərxoş kimi olurdu. Az qalırdı əqli uça. Qara Qənbərin əqli də az deyildi: hər kəs onunla bir neçə kəlmə qonuşurdu, onun təbii əql və zəkasına təəccüblük göstərirdi.
 
@@ -29,7 +29,7 @@ Köhnə yoldaşları və tanışları daha Qara Qənbəri tanıya bilmiyordular.
 
 Qara Qənbər hərdən bir tanış fələyə rast gələndə sir-sifətini turşudub şikayətlənərdi. “Vəzifəm çox ağırdır. Yoldaş, yorulmuşam, istəyirəm bu işdən çıxam, buraxmıyorlar... Fələlərlə bir dil ilə, qulluqçularla başqa dil ilə danışardı. Qara Qənbər böylə məsələlərdə böyük diplomat olmuşdu. Bununla da işi xod idi. Güzəranı da xoş keçirdi. Qara Qənbər paxıl degildi, öz qohumlarını da unutmazdı.
 
-– “NEP”dir hər kəs öz canının fikrindədir. Bən niyə başqalarından dala qalım? Bən də gərək özümə bir gün qazanam, ancaq inandığım adam lazım... Bu fikir eyləyib Qara Qənbər qardaşlarını və başqa qohumlarını bir yadına saldı. Onlar elə Qara Qənbərin kölgəsində yaşayırdılar. Imdi ona daha yaxın oldular və Qara Qənbərin sifarişlərini yerinə yetirməklə məşğul olurdular. Axırda mənfəətli qulluqlara da girərdilər. Qara Qənbərin bir fikrinə əməl olduqda tazədən onun başını başqa fikirlər çulğalayordu.
+– “NEP”dir hər kəs öz canının fikrindədir. Bən niyə başqalarından dala qalım? Bən də gərək özümə bir gün qazanam, ancaq inandığım adam lazım... Bu fikir eyləyib Qara Qənbər qardaşlarını və başqa qohumlarını bir yadına saldı. Onlar elə Qara Qənbərin kölgəsində yaşayırdılar. İmdi ona daha yaxın oldular və Qara Qənbərin sifarişlərini yerinə yetirməklə məşğul olurdular. Axırda mənfəətli qulluqlara da girərdilər. Qara Qənbərin bir fikrinə əməl olduqda tazədən onun başını başqa fikirlər çulğalayordu.
 
 Bən böyük mərtəbəyə sahibəm, qanacağım var, inteligent adamlarla günüm keçir, ancaq... bu arvad ilə bilmirəm nə edim.
 

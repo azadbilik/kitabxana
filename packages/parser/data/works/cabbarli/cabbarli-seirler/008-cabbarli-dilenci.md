@@ -26,7 +26,7 @@ Uçuq divarları zülmati aləmə bürünür.
 Baxınca, tələbi qəsavət basub könül bulanır,
 Bütün xərabəliği qar təvaf edib dolanır.
 Xərabə içrə qaranlıqda sənki var bir kəs,
-Inildəyor, yayılır, titrəyor çəkincə nəfəs.
+İnildəyor, yayılır, titrəyor çəkincə nəfəs.
 Bu bir zəif çocuqdur ki, xəstə, bidərman,
 Soyuq xərabədə yatmış, inildəyor hər an.
 Tikib gözün qapuya intizar ilən baxıyor,
@@ -60,7 +60,7 @@ Uşaq görüb atasın həm sevindi, açdı zəban.
 Dilənçilik qocalıqda kəsib amanın, ata.
 Bir az, bir az çörəgə varmı heç gümanın, ata.
 Ata! Acam, ölürəm məndə qalmayub taqət,
-Aman Ilahi, nə qəmgin, nə odlu bir halət,
+Aman İlahi, nə qəmgin, nə odlu bir halət,
 Ata öz oğlunu, öz yaş qucağına yıxdı,
 Soyuq yüzin uşağın öz dodağına sıxdı.
 Oğul! Oğul, nə deyim qəmli ruzigarımdan,
@@ -107,8 +107,8 @@ Qoca özün itirib qəmlər izdiyadından,
 Təbiət həp genə əl çəkmir iştidadından.
 Yürəkdə eylədi nəşət sönük xiyalətlər,
 Səmayə yüz çevirib başladı şikayətlər.
-Ilahi! Pir olanı xar edib əzərlərmi?
-Ilahi! Pir olanın taqətin kəsərlərmi?
+İlahi! Pir olanı xar edib əzərlərmi?
+İlahi! Pir olanın taqətin kəsərlərmi?
 Nə yummuşsan gözünü, dur ümidgahım oğul!
 Cahandəsə olacaqdın mənim pənahım oğul.
 Bu gün bütün bəşəriyyət yeganə bir cəllad,

@@ -37,7 +37,7 @@ Tövbə... ey mollanümalər, sizə ağ olmağıma,
 Qızı döyməkliyə, söyməkliyə verdiz fərman,
 Öldürün qızları, onlar ki, deyillər insan.
 Buna mən şəkk eləyib etməyir idim iman,
-Indi əlhəq qanıram, vardı sübutum əlan.
+İndi əlhəq qanıram, vardı sübutum əlan.
 Tövbə... ey mollanümalər, sizə ağ olmağıma,
 Çox təəssüf edirəm sizdən uzaq olmağıma.
 

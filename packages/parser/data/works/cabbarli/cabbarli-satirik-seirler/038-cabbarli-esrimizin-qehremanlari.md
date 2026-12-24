@@ -36,7 +36,7 @@ Evlər dağıdan zülfi-pərişanın üçün, mən.
 
 Hərçənd dilim ruscada hərdəm çaşır, amma
 Şəkk eyləmə müslüm deyiləm, zərrəcə əsla!..
-Mən erməniyəm, erməniyəm... ümməti-Isa.
+Mən erməniyəm, erməniyəm... ümməti-İsa.
 Ay Liza! Müsəlman deyiləm canın üçün, mən;
 Evlər dağıdan zülfi-pərişanın üçün, mən.
 Olsaydım əgər müslüm, olardım yekə balvan;
@@ -78,7 +78,7 @@ Onlar cəhənnəm, yüz o qədərini də alım. Təki
 Liza dübarədən mənə yar olsun. Bu halda Nəsirin qulağına süruşiğeybi kimi
 xəfif bir arvad səsi gəldi. Nəsir, Liza zənn edib dərhal qollarını açdı və: “Can,
 Liza, gəl!” – dedikdə, gördü qabağında bir sailə müsəlman arvadı dayanmışdır.
-Bunu görüncə: “Itil burdan, kafirin qızı!”– deyib üzünə bir şillə vurdu ki, səsindən
+Bunu görüncə: “İtil burdan, kafirin qızı!”– deyib üzünə bir şillə vurdu ki, səsindən
 az qalmışdı gavi-mahi kürreyiərziburaxıb daban alsın. Bu dəmdə Nəsir gördü ki,
 haman erməni bir yanda gəzir. Dərhal üzünü çevirib dedi:
 

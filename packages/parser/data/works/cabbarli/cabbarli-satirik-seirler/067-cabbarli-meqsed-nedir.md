@@ -13,7 +13,7 @@ status: DRAFT
 ---
 İrzaxan, anlat, sükutundan nədir son məqsədin?
 Aç nəhayət kartını, göstər bizə “nəqş”in, “bəd”in.
-Dörd yanında söylə bir Iranda “ali həzrətin”
+Dörd yanında söylə bir İranda “ali həzrətin”
 “Xəlvəti min tor qurulmaqdan” görüm məqsəd nədir?
 
 Biz yorulduq söyləməkdən, sən “sükut”dan doymadın.
@@ -22,14 +22,14 @@ Gər özün “zahir” özünçün “şah” deyə ad qoymadın,
 Gizli bu “vişlər burulmaqdan” görüm məqsəd nədir?
 
 “Şah” deyə dünyalara car çəkdi “dostun” Avropa.
-Səs salıb Iranda da min mürtəce ağbaş supa.
+Səs salıb İranda da min mürtəce ağbaş supa.
 Sən əgər razı deyilsən “toy” ola, həşrin qopa,
 Bəs bu “dəf-dunbul” vurulmaqdan görüm məqsəd nədir?
 
 “Yaxşılıq” umduq, “yamanlıq” səndən etdik iddia,
 Fal dedin, açdıq, noxud saydıq, nə istərsən daha?
 Hər şeyin var bundamı hər işdə var bir intiha;
-Istəyirsən söyləyək “mocib sükutəş bər rza”,
+İstəyirsən söyləyək “mocib sükutəş bər rza”,
 Yoxsa bu “dinməz” durulmaqdan görüm məqsəd nədir?
 Zurna var, dunbul desən var, yoxdur ancaq bir “dəm”in,
 Məqsədin şahlıqsa, qıncınma, nə lazım “çəm-xəm”in.
@@ -37,7 +37,7 @@ Hər tərəfdə bir “açar” beynində bir çox “sərsəm”in
 Ğırmağunvari “qorulmaqdan” görüm məqsəd nədir?
 
 Millətə elani-hərb etməkmi fikrin ya deyil?
-Söylə! “Millət! Iş budur istərsən ağla ya da gül!
+Söylə! “Millət! İş budur istərsən ağla ya da gül!
 Bir görək manqalda bir “şey” vardır; oddur, ya da kül,
 Gah kül olmaq, gah qor olmaqdan görüm məqsəd nədir?
 

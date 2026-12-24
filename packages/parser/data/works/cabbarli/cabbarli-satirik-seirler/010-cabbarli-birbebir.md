@@ -20,7 +20,7 @@ Mən bilirəm ki, bunların yazdığına nədir cəhət,
 Taki, bu molla yazığın boş qala yanı birbəbir.
 Qəzetçinin də arta ta qəzet alanı birbəbir.
 
-Indi bu molla da daha ağzın açıb şikayətə,
+İndi bu molla da daha ağzın açıb şikayətə,
 Zorba xitabələr yazıb, nəşr eləyib cəmaətə;
 Ondan əlavə məscidə kim ki, girə ibadətə,
 Söyləyir: adə, köhnələr, səbr yetib nəhayətə.
@@ -31,14 +31,14 @@ Qəzetçi bildiyi kimi tazələri yığışdırıb,
 Mollaların hücumunu dəf üçün hamısı durub.
 O vurub, molla qışqırıb, molla vurub, o qışqırıb,
 Qəzetçi molla yazığın ağzını lap ovuşdurub,
-Indi yazır əski qapı, əski dabanı birbəbir.
+İndi yazır əski qapı, əski dabanı birbəbir.
 .....................................
 
 Yaxşı baxanda qızlara qəzetçi bihesabdır;
 Mollanın isə məqsədi, fikri, plov kababdır.
 Əkşi, sənin də içdiyin hamı bilir şərabdır,
 Tiri gözündə görməyir, özgədə geysuyabdır.
-Indi, hərif, söyləyim yerdə qalanı birbəbir,
+İndi, hərif, söyləyim yerdə qalanı birbəbir,
 Xalqa yazan çərən-pərən, yalan-palanı birbəbir.
 
 Doğrudur, bu xalqa bəzi sözləri siz deyirsiniz,
@@ -46,4 +46,4 @@ Doğrudur, bu xalqa bəzi sözləri siz deyirsiniz,
 Leyk, hərif, söz özünüz əksinə eyləyirsiniz,
 Xalqa “oruc yemə” deyib, siz özünüz yeyirsiniz,
 Razımısan deyim hələ filan-filanı birbəbir,
-Indi, hərif, sən də de, varsa yalanı birbəbir.
+İndi, hərif, sən də de, varsa yalanı birbəbir.

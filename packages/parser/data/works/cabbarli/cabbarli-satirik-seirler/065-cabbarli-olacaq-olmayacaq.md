@@ -18,7 +18,7 @@ Düşünüb xeyli zaman, eylədi axırda xitab:
 Durma ey saqiyi-dilbər, mənə bir badə şərab!
 Bu nədir, ey dili-qafil! Yeyin, ol, eylə şitab,
 Nə yumubsan gözüvü fürsətə, ey xanəxərab!
-Bir də fürsət sənə Iranda nümayan olacaq?!
+Bir də fürsət sənə İranda nümayan olacaq?!
 Qəsəm Allaha, yəqin eyləmişəm, olmayacaq!
 
 Bu nədir, iş yetişib, sən itiribsən özünü,
@@ -31,7 +31,7 @@ Qəsəm Allaha, yəqin eyləmişəm, olmayacaq!
 
 Mənə şeytan deyir: İranda da hürriyyəti qur,
 Ən böyük rütbə nədir onda? Rəisi-cumhur.
-Iki ildən sonra da başladı millət: – Qur-qur.
+İki ildən sonra da başladı millət: – Qur-qur.
 Başqasın seçdi, mənə söylədi: – Sən rahat otur.
 Onda bu xəlq mənə bəndeyi-fərman olacaq?
 Qəsəm Allaha, yəqin eyləmişəm, olmayacaq!

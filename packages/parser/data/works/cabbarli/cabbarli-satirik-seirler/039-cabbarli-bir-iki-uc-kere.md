@@ -33,7 +33,7 @@ Ay Baba can, bir, iki, üç kərə.
 
 Mollanümalər yetib on milyona,
 Günbəgün artır, daha da bollanır,
-Hər nə ki Iranda xəkəndazçı var,
+Hər nə ki İranda xəkəndazçı var,
 Molla adıyla buraya yollanır.
 Milləti-biçarə qazandıqların
 Sərf eləyib mollaya, yoxsullanır.

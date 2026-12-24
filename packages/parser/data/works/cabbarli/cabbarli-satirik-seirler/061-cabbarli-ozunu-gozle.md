@@ -15,7 +15,7 @@ Aktyor düzgün keçinsə, iddialar fok gedər,
 Səhnə qalsa qalmağalsız, bu balalar fok gedər!
 
 Olmasın səksən blok, doxsan dolanbac, yüz oyun;
-Işdən iş çıxmaz ki, öyrən gəl, geyin, oyna, soyun;
+İşdən iş çıxmaz ki, öyrən gəl, geyin, oyna, soyun;
 Hər kəs uğraşsın iş ilə, qurd ilə gəzsin qoyun;
 Onda böhtanlar, yalanlar, iftiralar, fok gedər!
 

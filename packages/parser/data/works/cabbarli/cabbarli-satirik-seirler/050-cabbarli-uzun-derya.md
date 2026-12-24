@@ -116,7 +116,7 @@ Oldu cida huşdan;
 Qan damarıma donub,
 Düşdü daha cuşdən,
 San qaçırıb “Maryanı”
-Intelligent duşdən;
+İntelligent duşdən;
 Bircə bu üç kəlmə söz
 Çəkməyir əl guşdən:
 Mən qaçıram, sən də qaç!
@@ -204,7 +204,7 @@ Nəzər etdikdə yenə köhnə qapı, köhnə daban.
 
 Atılıb düşdüm o qədri ki, yoruldu ayağım,
 Heç nə yox, boş yerə manqalda yaxıldı papağım.
-Işi də əksinə gördükdə pozuldu damağım;
+İşi də əksinə gördükdə pozuldu damağım;
 Bunu görcək, ay Baba, gəldi mənim ağlamağım;
 Nə bilim ortaya çıxmışdır “Arus Vaskanyan”,
 Nəzər etdikdə, yenə köhnə qapı, köhnə daban.

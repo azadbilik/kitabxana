@@ -43,13 +43,13 @@ Həsən kişi düşündüyünü deyə bilmirdi.
 
 Həsən kişi, doğrudan da, pulu o qədər əhəmiyyətli bilmirdi. Ancaq bu dəfə özü əl-ayağının sarılı olduğunu hiss edirdi. Bu vaxtadək gələn elçilərə: “qızım oxuyur, vermərəm”, – deyirdi. Ancaq bu dəfə bir az dili dolaşırdı...
 
-Mirzə Kərim mədrəsədə oxumuş bir tələbə idi. Anası mərsiyəxan, atası da pirdə şeyx idi. Ancaq son zamanlar tələbəlik çox da işə keçmədiyi üçün, Kərim yekə ilmək papağı dəyişib, ikiüzlü bir papaq qoymuş, ləbbadəni yarıya kimi kəsib, pencək qayırmış, nəleyin yerinə məst geymiş, nəhayət, iyirmi ikinci ildə üçaylıq kurslara girmiş, Molla Kərim əvəzinə, Mirzə Kərim olub çıxmışdı. Kənd məktəbində dərs deyirdi. Fikrən də Mirzə Kərim ziyalılaşmışdı. Hər gün qəzetin ilk səhifəsindəki tarix və nömrəsindən başlayıb, son səhifəsindəki elanlara və sifarişlərə kimi oxuyurdu. Danışığında: “Islam millətinin cəhalətdə qalmasından, xaricilərin mədəniyyəti islamdan aldıqlarından və Quranda bütün elmlərə işarə olduğundan” uzun-uzadıya bəhs edirdi.
+Mirzə Kərim mədrəsədə oxumuş bir tələbə idi. Anası mərsiyəxan, atası da pirdə şeyx idi. Ancaq son zamanlar tələbəlik çox da işə keçmədiyi üçün, Kərim yekə ilmək papağı dəyişib, ikiüzlü bir papaq qoymuş, ləbbadəni yarıya kimi kəsib, pencək qayırmış, nəleyin yerinə məst geymiş, nəhayət, iyirmi ikinci ildə üçaylıq kurslara girmiş, Molla Kərim əvəzinə, Mirzə Kərim olub çıxmışdı. Kənd məktəbində dərs deyirdi. Fikrən də Mirzə Kərim ziyalılaşmışdı. Hər gün qəzetin ilk səhifəsindəki tarix və nömrəsindən başlayıb, son səhifəsindəki elanlara və sifarişlərə kimi oxuyurdu. Danışığında: “İslam millətinin cəhalətdə qalmasından, xaricilərin mədəniyyəti islamdan aldıqlarından və Quranda bütün elmlərə işarə olduğundan” uzun-uzadıya bəhs edirdi.
 
 Mirzə Kərim pis adam deyildi. Kasıblara əl tutandı. Həsən kişinin özünə az yaxşılıq etməmişdi. Hələ bildir Həsən kişinin xırı yandıqdan sonra, Mirzə Kərim yeddi yüz manat verib, onun üçün bir at-araba almışdı. Həsən kişi yarılığa işlədir və xırda-xırda pulunu Mirzə Kərimə doldururdu. Ancaq, nədənsə, bir neçə ay bundan əvvəl at qançır olub ölmüş, altı yüz manatı indi də Həsən kişinin üstündə qalmışdı. Mirzə Kərim isə, insafən, pul üçün Həsən kişini tələsdirmirdi; hətta yeni at alacağını söyləmişdi. Hələ son zamanlar Həsən kişini tez-tez çay içməyə çağırırdı. İnsafən, Mirzə Kərim yaxşı adamdı. Gözüaçıq adamdı.
 
 Ancaq Dilbəri ərə vermək Həsən kişinin bütün arzularını qırırdı. O da öz qızını böyük adam görmək, onunla fəxr etmək, hələ bəzilərinə acıq vermək istəyirdi...
 
-– Filani... Mirzə Kərim yaxşı adamdır. Ancaq mənim qızım oxuyur. Indiki vaxtda... avam insan ki var... heyvan kimi bir şeydir. Məsələn, mən. Mən əhd eləmişəm ki, qızım dərsini başa vurmayınca...
+– Filani... Mirzə Kərim yaxşı adamdır. Ancaq mənim qızım oxuyur. İndiki vaxtda... avam insan ki var... heyvan kimi bir şeydir. Məsələn, mən. Mən əhd eləmişəm ki, qızım dərsini başa vurmayınca...
 
 Burada kraxmallı bir kişi sözə qarışdı:
 
@@ -71,7 +71,7 @@ Dilbər, Mirzə Kərimin yarımləbbadəsini, ikiüzlü papağını nə isə ç�
 
 O gecə Həsən kişi də çörək yemədi. Ata-bala hər ikisi ayrılıqda düşünür və hər ikisi düşüncələrini Dilbərin dərsini davam etdirəcəyi ümidilə başlayır və nədənsə, Həsən kişinin ölmüş atı və altı yüz manat borcu ilə bitirdi... Ancaq Dilbər bunların hamısından başqa, daha bir şeylər düşünür və gizli ağlayırdı.
 
-Iş uzun sürmədi. Nişan gəldi: Dilbər üçün təzə paltar, üzük, qolbaq, hətta Həsən kişi üçün də atlas arxalıq gətirildi. Bir neçə gündən sonra “adamımızı verin” məsələsi qalxdı. “Məktəbə evimizdən də gedə bilər”, – dedilər.
+İş uzun sürmədi. Nişan gəldi: Dilbər üçün təzə paltar, üzük, qolbaq, hətta Həsən kişi üçün də atlas arxalıq gətirildi. Bir neçə gündən sonra “adamımızı verin” məsələsi qalxdı. “Məktəbə evimizdən də gedə bilər”, – dedilər.
 
 Qızın yaşı dekret yaşına çatmamışdı. Zaqs üçün o yandan-bu yandan kağız düzəldi. Axund kəbin kəsdi. Dilbər atası ilə, bacısı ilə və dilsiz-ağızsız anası ilə vidalaşıb ər evinə getdi.
 

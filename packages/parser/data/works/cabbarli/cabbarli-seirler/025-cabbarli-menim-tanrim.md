@@ -14,7 +14,7 @@ status: DRAFT
 Mən bir zaman öz-özümdən uzaxdım,
 Dün bir işıq buldum, ruhuma taxdım.
 Bütün əski tanrıları buraxdım,
-Indi artıq bir tanrım var – gözəllik!
+İndi artıq bir tanrım var – gözəllik!
 
 Bütün əski tanrılara darıldım,
 Həp məcazı sevgilərdən yoruldum.

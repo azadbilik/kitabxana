@@ -26,7 +26,7 @@ Xaliqin qüdrəti-bihəddinə əhsən, əhsən!
 Ah, yellər nə həzin, fikr elə, san ney çalınır,
 Hanı bəs qışdakı evlər uçuran qüdrətiniz?
 
-Indi gör əsməyinizdən nə gözəl zövq alınır!
+İndi gör əsməyinizdən nə gözəl zövq alınır!
 Unudulmuş o sudan qar yaradan hiddətiniz.
 
 Bağa bax, bostana bax, bağçaya bax, gülləri gör,

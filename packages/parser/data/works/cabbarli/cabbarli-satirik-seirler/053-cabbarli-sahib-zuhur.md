@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Evini Allah yıxsın, a Baba, Dum əməllərindən qabaq bizim evimizi sən yıxdın
 ki, elə dedin: “Qız gərək oxusun, qız gərək oxusun!”
-Indi yaxşıdır? Mən sənə demədim ki, o məktəblərdə oxumağın axırı, boynuna
+İndi yaxşıdır? Mən sənə demədim ki, o məktəblərdə oxumağın axırı, boynuna
 xaç salmaqla qurtaracaq! Mən ha dad elədim, sən elə dedin – yox... Nə baxırsan
 üzümə, yoxsa yenə demək istəyirsən? – yox? Daha yum ağzını, bax, bu da qəzet,
 bu da müsəlman qızı “Zavedenie Svyatoy Ninı” məktəbini tamam edib, bir qızıl
@@ -63,5 +63,5 @@ Elm təhsilin qıza peyğəmbər etmişdir haram;
 Bəzi sarsaqlar bunun əksin deyirlər sübhü şam.
 Qəztələr peyğəmbərə böhtan edirlər, bittəmam.
 Çox zaman çəkməz qiyamət, şübhəsiz eylər qiyam.
-Mən biləm, fərman alıb Israfil etsin nəfxi-sur;
+Mən biləm, fərman alıb İsrafil etsin nəfxi-sur;
 Vaxtdır, çox qalmayıb ta eyləsin sahib zühur.

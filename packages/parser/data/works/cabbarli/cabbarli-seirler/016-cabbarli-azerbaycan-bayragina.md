@@ -32,7 +32,7 @@ Yaşıl boya islamlığın sarsılmayan imanı,
 Ürəklərə dolmalı!
 Şu al boya azadlığın, təcəddüdün fərmanı,
 Mədəniyyət bulmalı.
-Səkkiz uclu şu yulduz da səkkiz hərli OD YURDU
+Səkkiz uclu şu yulduz da səkkiz hərfli OD YURDU
 Əsarətin gecəsindən fürsət bulmuş quş kibi,
 Səhərlərə uçmuşdur
 Şu hilal da türk bilgisi, düzgün sevgi nişanı,

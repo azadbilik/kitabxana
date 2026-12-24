@@ -26,11 +26,11 @@ Bir baxışla ağladıyor, bir baxışla güldürür;
 Gülümsərkən can veriyor, süzülərkən öldürür
 Kəcbaxıcı, evyıxıcı, canyaxıcı gözləri.
 
-Itirdiyin unutdurur, gördüyündən küsdürür,
+İtirdiyin unutdurur, gördüyündən küsdürür,
 Ən sarsılmaz ürəkləri yarpaq kimi əsdirir,
 Tutqun gecə, aydın günmü, görən necə kəsdirir
 Kəcbaxıcı, evyıxıcı, canyaxıcı gözləri.
 Mən istərdim şairləri, şeir ilahi qucurkən,
-Iki gözə səcdə edib oynaq dillər açırkən,
+İki gözə səcdə edib oynaq dillər açırkən,
 Görəydilər incə, xəfif təbəssümlər saçırkən,
 Kəcbaxıcı, evyıxıcı, canyaxıcı gözləri.

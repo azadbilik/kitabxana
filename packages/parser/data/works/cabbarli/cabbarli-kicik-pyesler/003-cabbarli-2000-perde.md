@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Əhvalat vaqe olur Bakıda, “Kommunist” qəzeti idarəsində. Səhər alaqaranlıqda. Pərdə açılınca səhnədə kimsə görünmür. Tərcüməçilər otağının açıq pəncərəsindən qatışıq bir taqım gurultular eşidilməkdədir.*
 
-**Səhnəarxasındansəslər**. Yaxşı alma! Yaxşı alma! Yablok Xoroşi! Taza kök, isti qutab! Ay uşaq, milis gəlir! Isti noxud! Adə, milis gəldi... (Bu qarışıq gurultular oyunun sonunadək mütəmadi davam edir).
+**Səhnəarxasındansəslər**. Yaxşı alma! Yaxşı alma! Yablok Xoroşi! Taza kök, isti qutab! Ay uşaq, milis gəlir! İsti noxud! Adə, milis gəldi... (Bu qarışıq gurultular oyunun sonunadək mütəmadi davam edir).
 
 *Bu aralıq geniş kürəkli bir tatar arvadı şotka və xəkəndaz ilə içəri girir və ağzında*
 *mızıldanaraq, otaqları süpürməyə başlayır. Ardınca çiynində süd*
@@ -116,7 +116,7 @@ Qadın. Ay qərdəş, burda kimə şikayət eləyirlər?
 
 Ca vadlı. Nə şikayət?
 
-Qadın. Mənim kişim gedib bir başqa arvad alıb. Indi...
+Qadın. Mənim kişim gedib bir başqa arvad alıb. İndi...
 
 Ca vadlı. Yaxşı, o biri otağa gediniz. Əməkçi şöbəsinə. Gəliniz göstərim...
 
@@ -340,7 +340,7 @@ Ca vadlı. Bu da otuz səhifə. Qaldıq gecəyə.
 
 **Əhməd**. Al pojalusta bunu da...
 
-**Cəfər**. Uşaqlar, durun gedək, Qədirə deyək pul versin, kabablayaq. Iş ciddiləşdi. Cavadlı, keç stolun altına.
+**Cəfər**. Uşaqlar, durun gedək, Qədirə deyək pul versin, kabablayaq. İş ciddiləşdi. Cavadlı, keç stolun altına.
 
 **Əsəd**. Deyək hələ sətr hesablarını versin də...
 

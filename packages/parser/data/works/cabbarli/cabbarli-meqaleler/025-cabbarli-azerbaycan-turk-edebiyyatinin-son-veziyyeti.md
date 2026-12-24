@@ -53,7 +53,7 @@ Sonralar əsil mərkəzdə İran mədəniyyəti sustlaşır, zəifləşirkən be
 
 Yalnız burada bir cəhət vardır ki, o da son vaxtlardakı ədəbiyyat Azərbaycandakı təqlidi həyatın təqlidlərini təqlid əvəzinə, onun əsl təqlidini bir orijinal kimi təsvir əvəzinə, tərsinə olaraq, İran ədəbiyyatının İran həyatını əks edən ədəbiyyatı təqlid etmiş və beləliklə də ümumi ədəbiyyat cərəyanında bir yapmalıq üz göstərmişdir.
 
-Getdikcə Azərbaycanda Iranın mədəni hakimiyyəti sustaldıqca siyasi hakimiyyəti də sustalır, siyasi hakimiyyət süqut edib Azərbaycanda İrandan ayrılmaq cərəyanı artdıqca mədəni təsir də xəfifləşib, ədəbiyyatın da türkcələşməsi cərəyanı qüvvətlənir.
+Getdikcə Azərbaycanda İranın mədəni hakimiyyəti sustaldıqca siyasi hakimiyyəti də sustalır, siyasi hakimiyyət süqut edib Azərbaycanda İrandan ayrılmaq cərəyanı artdıqca mədəni təsir də xəfifləşib, ədəbiyyatın da türkcələşməsi cərəyanı qüvvətlənir.
 
 Nadir şah və Ağaməmməd şahın əsgəri qüvvələri artıq Azərbaycanı büsbütün təslim etdirəmədiyi kimi fars mədəniyyətinin və xüsusilə ədəbiyyatının yapma parlaqlığı da Azərbaycan ədəbiyyatını büsbütün təslim etdirəmir və bu dövrün nəticəsi olaraq Vaqif və başqa bu kimi şairlər yetişirlər.
 

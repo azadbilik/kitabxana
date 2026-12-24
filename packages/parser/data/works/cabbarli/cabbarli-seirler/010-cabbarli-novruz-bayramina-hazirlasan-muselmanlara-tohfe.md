@@ -30,7 +30,7 @@ Ey vuran fəryad içində tarə mizrabi-səfa!
 Matəm içrə eyş olur?.. Yoxdurmu heç vicdanınız?!
 Hər tərəf mövci-həlakət üz tutub ixvaninə,
 Bunların halından, aya, kim xəbərdar olmalı?
-Ingilislərmi, firənglərmi və ya islamilər?
+İngilislərmi, firənglərmi və ya islamilər?
 Kim yanıb qardaş qəmində çox dilazan olmalı?
 
 Xaneyi-millət xərab olmaqda, imdad istəyir.

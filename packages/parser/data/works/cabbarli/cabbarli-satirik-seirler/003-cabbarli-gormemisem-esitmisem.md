@@ -14,7 +14,7 @@ status: DRAFT
 Xalq oturubdu bağçada badi-baharı gözləyir,
 Görməmişəm, eşitmişəm rahi-nigarı gözləyir.
 
-Intelligentlər alıb qoltuğuna nigarını,
+İntelligentlər alıb qoltuğuna nigarını,
 Seyr qılırlar bulvarı, həm də dəniz kənarını.
 Tez qayıdan kimi evə eyləyir öz naharını.
 Sonya xanımla əyləşib saqi-üzarı gözləyir,

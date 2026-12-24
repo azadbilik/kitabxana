@@ -37,7 +37,7 @@ Ona tapınmaya ellər qoşarmış,
 Bir çağ varmış, ölkəm azad yaşarmış,
 Bu yollarda izləri var ölkəmin.
 
-Ipəgindən qızlar çadra geyərlər,
+İpəgindən qızlar çadra geyərlər,
 Ölkələrin azad görmək dilərlər,
 Bu yerləri bütün ellər sevərlər,
 Yalnız bizdə gözləri var ölkəmin.

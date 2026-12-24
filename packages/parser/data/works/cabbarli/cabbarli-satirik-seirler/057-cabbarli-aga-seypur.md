@@ -20,7 +20,7 @@ Qamətdə bulunmaz ona bir kimsə bərabər,
 Rüstəmlər olur şəstinə heyran, ağa Şeypur!
 Fikr eylə, düşün, bul mənə dərman, ağa Şeypur!
 
-Insafa rəvadırmı bu cür nazlı, dilavər,
+İnsafa rəvadırmı bu cür nazlı, dilavər,
 Əsgər gedib olsun kişi bir tabvərə mütəhhər,
 Dün söylədi ruhani bizim molla Səməndər,
 Oğlun keçib on doqquzu olsun gərək əsgər,
@@ -28,7 +28,7 @@ Vardırmı belə şəxsdə vicdan, ağa Şeypur!
 Fikr eylə, düşün, tap mənə dərman, ağa Şeypur!
 
 Dutdum yaxasın, söylədim ay molla filani,
-Insafmı ki, əsgər verəsən böylə cəvanı?
+İnsafmı ki, əsgər verəsən böylə cəvanı?
 Əsgərligə yaz bir kasıb oğlun çıxa canı,
 Vallah dutaram, yırtaram əgnində əbanı,
 Az qaldı düzəldim yekə meydan, ağa Şeypur!
@@ -41,7 +41,7 @@ Vardı nə ölüm onda, nə düşmən, nə də əğyar,
 Hər gün qazanır, hər gecə şantan, ağa Şeypur!
 Fikr eylə, düşün, bul mənə dərman, ağa Şeypur!
 
-Imdi daha yox qırmızı şalvar, nə də şantan,
+İmdi daha yox qırmızı şalvar, nə də şantan,
 Var bircə tüfəng, güllə yağır əsgərə hər an,
 Bir böylə oda öz xələfin sövq edər insan?!
 Oğlum olub əvvəlki işindən də peşiman,

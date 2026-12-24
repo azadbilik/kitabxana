@@ -31,7 +31,7 @@ Eyləmə çox dadü-fəryadü-nəva “Mehtər Nəim”!
 Söyləmə bielmlikdən millətim oldu zəbun,
 Cəhli dağın tişeyi-fəryadi yetməz sərnigün
 Cəhli dağı bir quru şeydir: degildir Bisütun
-Istəyorsan xalidun yaz, fadxülun yaz, yədxülun!
+İstəyorsan xalidun yaz, fadxülun yaz, yədxülun!
 Eyləmə çox dadü-fəryadü-nəva “Mehtər Nəim”!
 Ümməti-islamı tutmaz heç Süratəlmüstəqim.
 

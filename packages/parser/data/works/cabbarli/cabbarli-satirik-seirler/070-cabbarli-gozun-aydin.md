@@ -13,17 +13,17 @@ status: DRAFT
 ---
 “Mus-Mus!” deyə, axır Rza xan Mustafalaşdı,
 Gizlin bəzənib çıxdı üzə, maskasın açdı;
-“Hürriyyət”i-Iran deyərək, tacə yanaşdı,
+“Hürriyyət”i-İran deyərək, tacə yanaşdı,
 El: “şahlığı yıx”, – söylədi; amma ki, o çaşdı,
-Dırmaşdı sənin təxtinə, Iran, gözü aydın!
+Dırmaşdı sənin təxtinə, İran, gözü aydın!
 
 Toplandı nümayəndələrin məclisi-amə,
 Sən başladığın işləri çatdırdı təmamə,
-Möhtacmış Iran on üçüncü bir imamə,
+Möhtacmış İran on üçüncü bir imamə,
 Qoydu yenə də köhnə tası köhnə hamamə,
 Fırlandı yenə köhnə dəyirman, gözün aydın!
 Əvvəldə dedim mən sizə bunlar bir oyundur,
-Işlər düzəlib getdi, çal, iranlı, toyundur.
+İşlər düzəlib getdi, çal, iranlı, toyundur.
 Məclis dedi: el bir sürü sağmalca qoyundur,
 Qalmış, deyəsən, bir neçə şalvar, di soyundur.
 Lazım deyil iranlıya yorğan, gözün aydın!
@@ -35,17 +35,17 @@ Dünya gülüyor sən də gül, iranlı, de hah-hah.
 Boş qalmadı axır qoca Tehran, gözün aydın!
 
 Keçmiş Rza “xan”, layla çal iranlıya, de “yat”
-Iranda demişdim sənə oynanmada şahmat;
+İranda demişdim sənə oynanmada şahmat;
 Var səndə piyadə düzülüb qarşıya top, at.
-Sən “şah” dedin Iranda, saqın söyləməsin “mat”,
+Sən “şah” dedin İranda, saqın söyləməsin “mat”,
 Olmazsan əgər sonda peşiman, gözün aydın!
 
-Hər il deyəsən Avropaya borcludur Iran,
-Bir köhnə Iran şahı və bir nargilə qəlyan.
-Borc verməyə tapdın, qoca Iran, yenə imkan.
+Hər il deyəsən Avropaya borcludur İran,
+Bir köhnə İran şahı və bir nargilə qəlyan.
+Borc verməyə tapdın, qoca İran, yenə imkan.
 Bir xan yetişib dadə, yazıq, tutdu qolundan,
 Etdi sənə hər müşkülü asan, gözün aydın!
 Toplandı nümayəndələrin məclisə doldu,
 Tapdı sənə insafilə dərman, gözün aydın!
 Boş qalmadı təxtin bir igid çıxdı bu yandan,
-Dırmaşdı sənin təxtinə Iran, gözün aydın!
+Dırmaşdı sənin təxtinə İran, gözün aydın!

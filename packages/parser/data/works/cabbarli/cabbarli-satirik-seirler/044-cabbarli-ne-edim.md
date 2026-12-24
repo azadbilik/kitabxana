@@ -52,5 +52,5 @@ Hər nə hasil edirəm, külfətə sərf eyləyirəm;
 Hər nə ki pul alıram, külfətim ilə yeyirəm;
 Əlli ildir hələ bu köhnə çuxanı geyirəm;
 Mənə bir yer veriniz hərçi deyib, söyləyirəm.
-Indi qəm çəkməyə də yoxdu amanım, nə edim?
+İndi qəm çəkməyə də yoxdu amanım, nə edim?
 Gəldi novruz, a mənim taqəti-canım, nə edim?

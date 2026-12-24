@@ -48,11 +48,11 @@ O sanki qaldırıyor bir dumanlı röyadan.
 Xayır, xayır! Yaşamaq! Bir vüsalədək yaşamaq!
 Deyir, qoşar yürəgim! Onda bir işıqlı xiyal.
 Bədən bulur yenə qüvvət, itər şu yorğunluq,
-Nədir əcəb bu ziya?.. Iştə şanlı bir ideal.
+Nədir əcəb bu ziya?.. İştə şanlı bir ideal.
 
 Deməm ki, gəl qucum! Hicran həyat ləzzətidir,
 Uzaq, Uzaq, gözüm! Ancaq məraqə yax bəni sən.
 Yaxınlığın genə heçlik, gülümsə göylərdən
-Yaşatmaq! Istəsən ancaq uzaq, uzaq bəndən!
+Yaşatmaq! İstəsən ancaq uzaq, uzaq bəndən!
 Nəsə? Budur yaşadan... rəf olunmayınca məraq,
 Könül deyor yaşamaq! Bir vüsaladək yaşamaq!

@@ -86,7 +86,7 @@ status: DRAFT
 *Eyləyir nalə*
 *Qəlbim bu halə,*
 *Yaş tökər bülbül,*
-*Inləyir lalə.*
+*İnləyir lalə.*
 *Ayrı saldılar yarı yardan.*
 
 *Şahsənəm*
@@ -255,7 +255,7 @@ status: DRAFT
 *Yurdum yaşıl düzənlər, oynağım göy çəmənlər;*
 *Eşitmişdim ölməz yarın dodağını əmənlər.*
 *Eşqə düşdüm, candan keçdim, ərənlər, ay ərənlər!*
-*Indi mən bir nazlı yarın sorağına gəlmişəm.*
+*İndi mən bir nazlı yarın sorağına gəlmişəm.*
 *Bir ovçuyam, ya ölləm, ov qaçırtsam əlimdən.*
 *Bir igidəm, bir gözəlin oylağına gəlmişəm;*
 *Oylağına, oylağına gəlmişəm.*
@@ -412,7 +412,7 @@ status: DRAFT
 *Aşıq Qərib*
 
 *Sevdiyimdən ayrı düşdüm sonsuz sevda yoluna,*
-*İllər keçdi, axır gəldim, çatdım Iran elinə.*
+*İllər keçdi, axır gəldim, çatdım İran elinə.*
 *Ay ağalar, bu dünyada dərdli könül nə gördü?*
 *Gənc yaşımda bir yar sevdim, fələk vurdu, ayırdı.*
 *Başda sevda, əldə sazım dolaşaram elləri.*
@@ -460,7 +460,7 @@ status: DRAFT
 *Var sərin qarpız,*
 *Sanki buzdur, buz.*
 *Pulun var, gəl apar!*
-*Içdən al qarpız!*
+*İçdən al qarpız!*
 *Kəs, bax, sonra al!*
 *Gəl, tər xiyar var!*
 *Diş vursan, bal axar.*
@@ -656,7 +656,7 @@ status: DRAFT
 
 *Ona?*
 
-*AşIqQər ib*
+*Aşıq Qərib*
 
 *Şahsənəmə.*
 

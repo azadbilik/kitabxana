@@ -22,7 +22,7 @@ Bilmiyorom ağlayımmı, gülümmü?
 
 Məhəbbət ölkəsi qəm diyarıdır.
 O ölkəni dolaşıram bilərək.
-Için-için eşq ürəymi yandırır.
+İçin-için eşq ürəymi yandırır.
 Yanıyoram sevinərək, gülərək
 Gözüm ağlar, dodaqlarım gülümsər,
 Bilmiyoram yaşayımmı, ölümmü?

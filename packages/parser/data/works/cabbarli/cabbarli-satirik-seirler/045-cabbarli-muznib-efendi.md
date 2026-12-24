@@ -22,7 +22,7 @@ Bir dərdə düşüb yox hələ dərmanı, a Müznib!
 
 Çalma “Dirilik”də bu qədər tarixi neylər,
 Tarix adamın halını pisdən də pis eylər.
-Ibrətsiz olan sərsəri tarixi nə eylər.
+İbrətsiz olan sərsəri tarixi nə eylər.
 Yaz küçə sözü, yaxşı roman, aşiqi şeylər.
 Məcnunluğa öyrət bu müsəlmanı, a Müznib!
 Əl çək, mən ölüm, at bu təmənnanı, a Müznib!

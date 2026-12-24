@@ -55,12 +55,12 @@ Pozma sən də iftixarın, aktyordur, aktyor;
 Başlama tənqidə karın, aktyordur, aktyor.
 Özgəni çəkmək qabaq, divanəlikdir, qıl nəzər!
 Çox da istedadı var, biganədir, bidərdsər;
-Istəyir tək oynayıb şöhrət qazansın simü zər;
+İstəyir tək oynayıb şöhrət qazansın simü zər;
 Bir onun tək oynayan olsa, alar qəlbin kədər;
 Qeyb edər şanü vüqarın, aktyordur, aktyor;
 Başlama tənqidə karın, aktyordur, aktyor.
 
-Istəyir məxluq ona təzim qılsın bihüdud;
+İstəyir məxluq ona təzim qılsın bihüdud;
 Saxlasın hər ehtiramın, söyləsin, nadir vücud;
 Zirəki meydana çəkmək heç ona etməz nümud;
 Mümkün olsa tapdalar, görsə birində var umud;

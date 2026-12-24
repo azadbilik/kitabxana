@@ -16,7 +16,7 @@ Təqdiri-qəza sanma ki, asandır, özün bil.
 
 Cəm oldu bütün mollanümalar hamı xoşnud;
 Hər nə Bakıda, Gəncədə olmuş ola mövcud;
-Istərlər hamı etməyə bir az səni məhdud;
+İstərlər hamı etməyə bir az səni məhdud;
 Bəzi götürüb balta, çomaq, bəzisi behbud.
 Zənn etmə ki, bu şəhrdə ehsandır, özün bil;
 Yox, yox, Baba can, qətlinə fərmandır, özün bil.

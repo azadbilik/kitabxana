@@ -11,7 +11,7 @@ sourceNote: 'https://anl.az/el/m/mg_r.pdf'
 isDefault: false
 status: PUBLISHED
 ---
-Mumkünsə, hamamçı camaat üçün
+Mümkünsə, hamamçı camaat üçün
 Hamam qızdırmasın, söyləyin bu gün,
 Mən səhər suyunu göz yaşlarımdan,
 Odunu qəlbimdən elərəm bütün.

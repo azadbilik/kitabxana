@@ -25,7 +25,7 @@ Hətta qızlardan bir neçəsi maraqlanmış, soruşmuş və cavab almayınca, k
 
 Ox, o fəlakətli gecə olmasaydı!
 
-Bu, on beş-on altı yaşlarında, ortaboylu, qara gözlü, uçqun yanaqlı, sarımtraq bənizli bir qızcığazdı. Altı-yeddi ay bundan əvvəl deyər, gülər, çalar, oynar şux bir afət idi. Ilk baxışda bir o qədər də gözəl görünmürdü. Lakin bir qədər diqqətlə baxdıqda onda başqa bir gözəllik görmək mümkündü... Baxışları altına düşən hər kəsi ildırım kimi sancan iri, qara gözləri, bu qara gözlər üstündəki incə, uzun qaşları, qanı axacaq qədər qırmızı, çiçək yarpaqları qədər zərif, incə və titrək dodaqları, hətta ağzının böyüklüyü və siması arasındakı incə bir tənasüb, – onu seyr edən hər bir kəsdə anlaşılmaz bir həyəcan oyadırdı.
+Bu, on beş-on altı yaşlarında, ortaboylu, qara gözlü, uçqun yanaqlı, sarımtraq bənizli bir qızcığazdı. Altı-yeddi ay bundan əvvəl deyər, gülər, çalar, oynar şux bir afət idi. İlk baxışda bir o qədər də gözəl görünmürdü. Lakin bir qədər diqqətlə baxdıqda onda başqa bir gözəllik görmək mümkündü... Baxışları altına düşən hər kəsi ildırım kimi sancan iri, qara gözləri, bu qara gözlər üstündəki incə, uzun qaşları, qanı axacaq qədər qırmızı, çiçək yarpaqları qədər zərif, incə və titrək dodaqları, hətta ağzının böyüklüyü və siması arasındakı incə bir tənasüb, – onu seyr edən hər bir kəsdə anlaşılmaz bir həyəcan oyadırdı.
 
 Xüsusilə, əlində bir çomaq, dünya malını təşkil edən iki keçisini dağdan endirərkən, dağınıq saçları, oynaq və şux görkəmi ilə elə ilahi bir heyət təşkil edirdi ki, bu gözəlliyə qarşı kimsə dayanmaz, pərəstiş etməyə bilməzdi.
 
@@ -221,7 +221,7 @@ Gülzar artıq sözünü demiş, sonu nə olacağını bir o qədər də düşü
 
 Bir an üçün hər ikisi susdu.
 
-– Istəsən, işin hamısını sənə söyləyə bilərəm. Nə edəcəksən, et. Yalnız sözlərimə inan, məni öldür. Ancaq bil ki, mən müqəssir deyiləm.
+– İstəsən, işin hamısını sənə söyləyə bilərəm. Nə edəcəksən, et. Yalnız sözlərimə inan, məni öldür. Ancaq bil ki, mən müqəssir deyiləm.
 
 Mənsur susurdu. Burada sonsuz bir dəhşətlə o fəlakətli gecəni bir neçə qırıqsökük cümlədə nağıl etdi. Sözləri irtibatsız və nizamsız olduğu üçün bəlkə məntiqsiz yerləri də var idi. Lakin söylənən sözlərdə elə bir səmimiyyət çırpınır, elə bir paklıq hiss edilirdi ki, istər-istəməz insanın inanması gəlirdi. Hər halda Mənsur inanmışdı. Çox uzun düşüncədən sonra:
 
@@ -229,13 +229,13 @@ Mənsur susurdu. Burada sonsuz bir dəhşətlə o fəlakətli gecəni bir neçə
 
 Mənsurun səsi sanki bir qədər yumşaldı.
 
-– Onlar nə edə bilərdilər? Qardaşımı sən ki bilirsən. Anama da artıq dərd verməkdən nə çıxardı? Indi mən olduğunu söylədim, mənə hər nə edəcəksən, et, qanımı sənə halal edirəm. Ancaq inan ki, mən günahkar deyiləm. And olsun yeri, göyü yaradan Allaha! Mənsur, and olsun bu altı aydan bəri mənim yeganə təsəllim olan bu Qurana ki, mən təqsirkar deyiləm.
+– Onlar nə edə bilərdilər? Qardaşımı sən ki bilirsən. Anama da artıq dərd verməkdən nə çıxardı? İndi mən olduğunu söylədim, mənə hər nə edəcəksən, et, qanımı sənə halal edirəm. Ancaq inan ki, mən günahkar deyiləm. And olsun yeri, göyü yaradan Allaha! Mənsur, and olsun bu altı aydan bəri mənim yeganə təsəllim olan bu Qurana ki, mən təqsirkar deyiləm.
 
 Gülzarın sözlərində çırpınan məyusluq, göz yaşlarındakı səmimiyyət bir iynə kimi Mənsurun fikrinə, zehninə, ruhuna, bütün varlığına sancıldı. Hətta “Yazıq nə etsin? Bu Allahın qəziyyəsidir, onun ki, burada taqsırı yoxdur. Gücsüz, köməksiz bir qız nə edə bilərdi? Nə üçün bir nəfər onun adına söz demir?” – kimi bəzi doğrultmalar da fikrindən keçir və eyni zamanda çox dərin düşüncələrə dalmış dururdu.
 
 Gülzar kiçicik əllərini irəli uzatmış, bir həyəcan içində nəticəni gözləyirdi. Ox, indi Mənsurun bir sözü onu nə qədər xoşbəxt edə bilər və ya əbədi bir yoxluğa yuvarlada bilərdi! Gülzarın bu dəqiqədə bütün taleyi, həyatı, səadəti ondan, onun bir kəlmə sözündən asılı idi.
 
-Sevinc və müdhiş fikirlər bir elektrik sürəti ilə bir-birini təqib edərək, zehnindən fırlayıb gedirdi. Hər halda Gülzar onun bütün iztirablarına şahid olan bu Quranın onu tək buraxmayacağına, kömək və himayə edəcəyinə, zəif bir inamla da olsa, inanırdı. Bu ümidin nəticəsi olaraq, Gülzarın başında xoşbəxt və sürəkli bir ümid parladı: “Indi Mənsur qollarını açacaq, – eybi yox, mən səni bağışlayıram, çünki inanıram ki, səndə taqsır yoxdur, – deyəcək və onu qucaqlayacaqdır”. Hətta bunu Mənsurun gözlərindən də oxumaq olurdu. Ancaq Gülzar bu halında bunun fərqinə varmırdı; həm də bu dəqiqədə belə şeylərlə sevinmənin vaxtı deyildi. Burada artıq xəyal, xülya deyil, ümid, arzu deyil, bir həqiqət olaraq ölüm-dirim məsələsi həll edilirdi ki, o da Mənsurun verəcəyi cavabdan, edəcəyi hərəkətdən asılı idi.
+Sevinc və müdhiş fikirlər bir elektrik sürəti ilə bir-birini təqib edərək, zehnindən fırlayıb gedirdi. Hər halda Gülzar onun bütün iztirablarına şahid olan bu Quranın onu tək buraxmayacağına, kömək və himayə edəcəyinə, zəif bir inamla da olsa, inanırdı. Bu ümidin nəticəsi olaraq, Gülzarın başında xoşbəxt və sürəkli bir ümid parladı: “İndi Mənsur qollarını açacaq, – eybi yox, mən səni bağışlayıram, çünki inanıram ki, səndə taqsır yoxdur, – deyəcək və onu qucaqlayacaqdır”. Hətta bunu Mənsurun gözlərindən də oxumaq olurdu. Ancaq Gülzar bu halında bunun fərqinə varmırdı; həm də bu dəqiqədə belə şeylərlə sevinmənin vaxtı deyildi. Burada artıq xəyal, xülya deyil, ümid, arzu deyil, bir həqiqət olaraq ölüm-dirim məsələsi həll edilirdi ki, o da Mənsurun verəcəyi cavabdan, edəcəyi hərəkətdən asılı idi.
 
 Mənsur düşünürdü. Sanki bu sözlərin doğruluğunu Gülzarın üzündə oxumaq istəyirmiş kimi, bıçaq kimi iti baxışlarını onun üzünə dikdi: önündə iki uçqun, süzgün göz gördü ki, məsum baxışlarında odlu bir fəryad inləyir, tam dərinliklərində bir doğruluq, bir səmimiyyət, bir paklıq, bir günahsızlıq gülümsəyirdi. Gülzarın iki damcı göz yaşı yuvarlanmış, solğun yanaqlarında durmuşdu; indi dodaqları hənuz əsəbi bir həyəcanla titrəyir və bütün bu həyəcanlarla, bütün bu solğunluqlarla Mənsur qarşısında pak və olduqca gözəl bir qız görürdü. Bu sevimli qızın məsum ruhuna toxunmaq, qəlbini qırmaq, incitmək, heç də insafdan deyildi. O, təbiətin azad qoynunda bəslənmiş bir çiçək idi ki, ruzigarın xəfif bir ağırlığından solacaq, töküləcək, məhv olub gedəcəkdi... Halbuki o, ən tutqun bir həyatı süslədə bilər, həyatın ən dərin qaranlıqlarını bir səadət şəfəqilə işıqlandıra bilərdi. Xüsusilə bu dəqiqədə Gülzar elə bir görünüş almışdı ki, ona kimsə acımaya bilməz. Eyni zamanda onun bu vəziyyəti ilə aldığı məhzun bir gözəlliyə qarşı kimsə pərəstiş etməyə bilməz, onu sevməyə bilməzdi. Bəli, Gülzar kim olursa olsun, indiki dəqiqəsində gözəl, sevimli, ən pak bir qızcığaz idi.
 
@@ -243,7 +243,7 @@ Mənsur bunları hiss edirdi, kim bilir, daha nə kimi doğrultmalar düşünmü
 
 – Tez olsanız! Daha bu nə oldu? Bitirmədinizmi? Xalq nigarandır axı! – deyə sözlər eşidildi.
 
-Danışan yengə idi. Burada Mənsurun birdən-birə çöhrəsi dəyişdi. Çox dərin bir yuxuda imiş kimi diksindi. Bütün düşüncələri alt-üst oldu, sanki yeni bir şeylər xatırladı: “Adətən, qızlar belə deyir, and içirlər”. O, çox eşitmişdi. O, başqalarına çox gülmüş, istehza etmişdi. “Bəlkə də o adam həmin kəndlilərdən biridir?.. Bəlkə də Gülzar yalan deyir?.. Bəlkə də tanıyır, demək istəmir?.. Bəlkə də bir neçə nəfərdirlər?.. Yəqin kənd içinə çıxarkən, ona baxıb gizlincə güləcəklər. Indi yengəyə nə söyləyəcəkdir?” Burasını heç düşünməmişdi. “Bəli, bu qız o qədər hiyləgərmiş ki, hər işi görmüş, eyni zamanda özünü pak qələmə vermişdir”. Bir dəqiqə də bilməm nə qədər taqsır onun fikrindən keçdi; nədənsə bir az əvvəl bunların heç birisi fikrinə gəlmirdi.
+Danışan yengə idi. Burada Mənsurun birdən-birə çöhrəsi dəyişdi. Çox dərin bir yuxuda imiş kimi diksindi. Bütün düşüncələri alt-üst oldu, sanki yeni bir şeylər xatırladı: “Adətən, qızlar belə deyir, and içirlər”. O, çox eşitmişdi. O, başqalarına çox gülmüş, istehza etmişdi. “Bəlkə də o adam həmin kəndlilərdən biridir?.. Bəlkə də Gülzar yalan deyir?.. Bəlkə də tanıyır, demək istəmir?.. Bəlkə də bir neçə nəfərdirlər?.. Yəqin kənd içinə çıxarkən, ona baxıb gizlincə güləcəklər. İndi yengəyə nə söyləyəcəkdir?” Burasını heç düşünməmişdi. “Bəli, bu qız o qədər hiyləgərmiş ki, hər işi görmüş, eyni zamanda özünü pak qələmə vermişdir”. Bir dəqiqə də bilməm nə qədər taqsır onun fikrindən keçdi; nədənsə bir az əvvəl bunların heç birisi fikrinə gəlmirdi.
 
 Gülzar ağlamaqdan danışmırdı. Son dəqiqə Mənsurun tərəddüdünü görüncə, ayaqlarına sərilib:
 
@@ -253,7 +253,7 @@ Mənsur, bəlkə də, qapı döyülüşünün təsiri altında:
 
 – Artıq qurban olasan əlindəki Qurana, mən sənə dəymərəm, – dedi.
 
-Gülzar sakit bir nəfəs çəkdi. Bir saniyədə kim bilir nə qədər böyük bir səadət yaşadı. Ikinci söz olmasaydı, sevincindən Mənsurun ayaqlarını, əllərini, üzünü öpəcək, ağlayacaq, kim bilir, daha nələr eləyəcəkdi. Doğrusunu bilmək istəsəniz, – heç bir şey etməyəcək, sevincindən, sadəcə bayılacaqdı. Lakin Mənsur sözünə davam edirdi:
+Gülzar sakit bir nəfəs çəkdi. Bir saniyədə kim bilir nə qədər böyük bir səadət yaşadı. İkinci söz olmasaydı, sevincindən Mənsurun ayaqlarını, əllərini, üzünü öpəcək, ağlayacaq, kim bilir, daha nələr eləyəcəkdi. Doğrusunu bilmək istəsəniz, – heç bir şey etməyəcək, sevincindən, sadəcə bayılacaqdı. Lakin Mənsur sözünə davam edirdi:
 
 – Mən sənə toxunmadım. Ancaq hansı yol ilə gəlmişsən, həmin o yol ilə də atanın evinə qayıt. Üzüqara, bir qız mənə gərək deyil.
 

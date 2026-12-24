@@ -112,7 +112,7 @@ Məmmədə li. Necə edə bilməyəcəyəm?
 
 Əbdülrəh im. Dünya ki, var, beş gündür. Mən deyirəm bu yaşayışın heç mənası yoxdur. Özüm də bu saat tanış yerə getmişdim, qonaq çağırmışdılar. Nə qədər yalvardılar ki, heç olmasa bir rumka da olsa iç, sən öləsən, dilimə də vurmadım. Axırda vur-tut bir butılka yarım araq içmişəm. Mən bu gecə işləyə bilməyəcəyəm.
 
-Əl iağa. Yaxşıdır də. Indi teleqramlar gələcək. Məmmədəli, bəs nə edək?
+Əl iağa. Yaxşıdır də. İndi teleqramlar gələcək. Məmmədəli, bəs nə edək?
 
 Məmmədə li. Ürəyini sıxma! Düzəldərik sənin üçün!
 

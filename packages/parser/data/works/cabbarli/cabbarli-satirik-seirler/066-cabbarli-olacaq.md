@@ -18,7 +18,7 @@ Ataraq xalqı, yapışsam belə möhkəm puldan,
 Soyulub xalq bütün çıxsa palandan, çuldan,
 Yenə də ölkədə bir şurişi-üsyan olacaq?
 Bəli, vallah olacaq!
-Indilik el mənə tapşırdı həyatın, əməlin,
+İndilik el mənə tapşırdı həyatın, əməlin,
 Tutalım mən də çıxartdım onun haqqından əlin,
 Müxtəsər böylə dağıtdım bu sədaqət təməlin,
 Saxladım bir neçə il ölkədə tacın əcəlin,
@@ -27,7 +27,7 @@ Məni şah etdiyinə sonda peşiman olacaq?
 Bəli, vallah olacaq!
 Nə deyir molla, seyid, bəy nə deyir, xan nə deyir?
 O tərəfdən görəsən kəndli nə, dehqan nə deyir?
-Görəsən şahlığıma büsbütün Iran nə deyir?
+Görəsən şahlığıma büsbütün İran nə deyir?
 Bunların hamsı keçib getsə də, vicdan nə deyir?
 Məni tarix söyəcək, məndə bu nöqsan olacaq?
 Bəli, vallah olacaq!

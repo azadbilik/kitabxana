@@ -15,7 +15,7 @@ Kaç yil oldu, mən sənin babində növbət bəklədim,
 Sən şərab içdin, a zalım, mənsə şərbət bəklədim.
 
 Xələti şahiyi izzü iftixarimlə geyib,
-Təxtini aldım əlindən şahi-Iranım deyib.
+Təxtini aldım əlindən şahi-İranım deyib.
 Sanma zülm etdim sənə, mən tacini qəsb eyləyib
 Bunca bil səndən, a zalım, mən məhəbbət bəklədim,
 Sən inayət qılmadın, bihudə şərbət bəklədim.
@@ -23,11 +23,11 @@ Sən inayət qılmadın, bihudə şərbət bəklədim.
 Heç maraq etmə, acıqlanma, bu dünyadır behi;
 Qalmaz əlbəttə mənə Tehran və Təbriz, Rəşt və Rey.
 Görmə çox başımda dursa zibü zinətlə bu şey.
-Mən sənin Irani-viranində türbət bəklədim,
+Mən sənin İrani-viranində türbət bəklədim,
 Sən şərab içdin, a zalım, mənsə şərbət bəklədim.
 
 Bir kəsə verməz aman, eyvah, bu çərxi-bivəfa,
 Hurilərlə sarmaşıb sən bəxtiyar ol daima.
-Mən də Iran içrə geysəm çoxmu bir süslü əba
+Mən də İran içrə geysəm çoxmu bir süslü əba
 Çünki tacü təxt üçün çox oldu qürbət bəklədim,
 Sən şərab içdin, a zalım, mənsə şərbət bəklədim.

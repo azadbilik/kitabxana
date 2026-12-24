@@ -11,10 +11,10 @@ order: 32
 sourceNote: 'https://web.archive.org/web/2020/http://anl.az/el/c/cc-e1.pdf#page=75'
 status: DRAFT
 ---
-*(ŞƏRQI)*
+*(ŞƏRQİ)*
 
 Tarixlərdə öksüz kimi göründük.
-Illər boyu qaralara büründük,
+İllər boyu qaralara büründük,
 Yetər artıq ayaqlarda süründük,
 Qalx, qalx, qalx düşkün dünya!
 
@@ -29,6 +29,6 @@ Dünya olsun azad ana qucağı,
 Qalx, qalx, qalx, düşkün dünya!
 
 Hər bir qanun azadlığa bir yağı,
-Insan oğlu olmuş insan tapdağı,
+İnsan oğlu olmuş insan tapdağı,
 Silkin, uçsun köləliyin torpağı,
 Qalx, qalx, qalx, düşkün dünya!
