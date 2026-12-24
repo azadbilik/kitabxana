@@ -37,7 +37,7 @@ Ta olmaya əşk üzdə məlum,
 Rüxsarına lö'lö idi mənzum.
 
 Rə'na başa sərpübən ləçəklər,
-Nazik belə sancıban ətəktər,
+Nazik belə sancıban ətəklər,
 
 Pərvanəsiz eyləməzdi şəm'in,
 Eylərdi diri-sirişk cəm'in.
@@ -52,7 +52,7 @@ Mənzuri-əazimü əali,
 Məqbuli-əkabiri-əhali.
 
 İdrakı büləndü hüsni dilkəş,
-Ətvan xücestə, siyrəti xoş.
+Ətvarı xücəstə, siyrəti xoş.
 
 Vermiş Həq onun olan muradın,
 Bəxt İbni Səlam qılmış adın.
@@ -67,12 +67,12 @@ Bir rahgüzərdə ol nigarə
 Uğraşdı vü qıldı bir nəzarə,
 
 Canü cigərində qalmadı tab,
-Mehv oldu, necə kim, odda simab.
+Məhv oldu, necə kim, odda simab.
 
 Tərk etdi əziməti-şikan,
 Gəldi evə, getdi ixtiyarı.
 
-Tərh etdi binayi-resmi-peyvənd,
+Tərh etdi binayi-rəsmi-peyvənd,
 Tədbir ilə buldu bir xirədmənd
 
 Kim, lütf ilə söz qılanda təqrir,
@@ -103,7 +103,7 @@ Məxzən-məxzən cəvahir açdı,
 Xərmən-xərmən nisar saçdı.
 
 Açdı dəri-gənci-gövhərü zər,
-Fəqr əhlini eydədi təvangər.
+Fəqr əhlini eylədi təvangər.
 
 Ol sərvin ayağı bağlı oldu,
-Azado ikən adağlı oldu.
+Azadə ikən adağlı oldu.

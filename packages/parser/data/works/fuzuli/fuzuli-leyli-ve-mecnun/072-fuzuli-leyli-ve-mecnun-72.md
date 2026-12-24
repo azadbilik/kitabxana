@@ -24,7 +24,7 @@ Tə'n etmə ki, cövhərin degil saf!
 Söz dairəsi degil bu əhval,
 İnsaf mənə kim, olmazam lal.
 
-Məndən təmə etmə fıkri-saib,
+Məndən təmə etmə fikri-saib,
 Əhvalımadır sözüm münasib.
 
 Azdır demə cövhəri-səfasın,
@@ -42,7 +42,7 @@ Eybi hünər ixtiyar qılma!
 Bihudə yetər, təərrüz eylə,
 Gər qadir isən, cəvab söylə!
 
-Tərk eylə təərrüzü inadi
+Tərk eylə təərrüzü inadı
 Kim, vadiyi-cəhldir bu vadi!
 
 Dəm xeyr sözündən ur dəmadəm,

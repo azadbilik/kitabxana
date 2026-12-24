@@ -44,7 +44,7 @@ Aşüftəvü xəstəhalü rəncur,
 Gahi çəkərəm şikənceyi-qəm,
 Gahi oluram bəlaya həmdəm.
 
-Tənha keçər oldu ruziganın,
+Tənha keçər oldu ruzigarım,
 Səhrada nə munisü nə yarım.
 
 Sən xud gözəlim, qəmim yeməzsən,
@@ -106,7 +106,7 @@ Gəlmişiz əcz ilə dad etməgə sultanimizə.
 ### Təmamiyi-süxən
 
 Bir ləhzə qılıb bu rəsmə fəryad,
-Suitaninə zülmi-eşqdan dad,
+Sultaninə zülmi-eşqdən dad,
 
 Zəncirini etdi parə-parə,
 Tutdu yenə xəlqdən kənarə.

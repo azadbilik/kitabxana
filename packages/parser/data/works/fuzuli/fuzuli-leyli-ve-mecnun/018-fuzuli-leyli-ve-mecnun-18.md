@@ -38,7 +38,7 @@ Yanar od olub, çəkib zəbanə,
 Ol gülrüxə dedi yanə-yanə:
 
 "K'ey şux! Nədir bu göftügulər,
-Qümaq sənə tə'nə eybculər?
+Qılmaq sənə tə'nə eybculər?
 
 Nəyçün özünə ziyan edirsən?
 Yaxşı adını yaman edirsən?
@@ -62,7 +62,7 @@ Mey gərçi səfa verir dimağə,
 Axdığı üçün düşər əyağə.
 
 Güzgü kimi qatı üzlü olma!
-Nərgis kimi xiyrə göziü olma!
+Nərgis kimi xiyrə gözlü olma!
 
 GÖzdən gərək olasan nihan sən,
 Ta demək ola sənə ki, cansən.
@@ -74,7 +74,7 @@ Lö'bət kimi öziinii bəzətmə,
 Rövzən kimi kuçələr gözətmə.
 
 Sağər kimi gəzməgi həram et,
-Nəğmə kimi pərdədə maqam et.
+Nəğmə kimi pərdədə məqam et.
 
 Sayə kimi hər yerə üz urma,
 Heç kimsə ilə oturma, durma!
@@ -110,7 +110,7 @@ Minbə'd gəl eylə tərki-məktəb,
 Bil əbcədini həmin cədü əb.
 
 Etmə qələm ilə məşqdən yad,
-Suzən tutü nəqş eylə bürtyad.
+Suzən tutü nəqş eylə bünyad.
 
 Ətfaldan eylə qət'i-ülfət,
 Həmraz yetər yanında lö'bət,
@@ -125,4 +125,4 @@ Gərçi adın ola dildə məzkur,
 Görmək səni ola qeyri-məqdur.
 
 Xoş ol ki, qızı həmişə gizlər,
-Xud gizli gərək həmişə qızlər".
+Xud gizli gərək həmişə qızlar".

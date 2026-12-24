@@ -69,5 +69,5 @@ Divanələr ehtiyacı yoxdur.
 Gəncü dürə eyləmə təfaxür!
 Bəsdir bizə gəncimizdəki dür!
 
-Laf ilə qılıncdane urmağıl dəm
-Kim, var qılıncımızğbizim həm!"
+Laf ilə qılıncdan urmağıl dəm
+Kim, var qılıncımız bizim həm!"

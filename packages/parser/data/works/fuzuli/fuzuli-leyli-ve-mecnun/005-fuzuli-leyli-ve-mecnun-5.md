@@ -15,7 +15,7 @@ order: 5
 sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=18'
 status: DRAFT
 ---
-Etmok gərək əhli-feyzi-biniş,
+Etmək gərək əhli-feyzi-biniş,
 Təhqiqi-vücudi-afəriniş.
 
 Bilmək gərək onu kim, cəvahir
@@ -58,28 +58,28 @@ Gər var isə mə'rifət məzaqi,
 Fani sənə bəs dəlili-baqi.
 
 Həqqa ki, həmin vücud birdir,
-Bir zatə vücud münbəsirdir
+Bir zatə vücud münhəsirdir
 
 Əksidir onun vücudi-əğyar,
 Mə'nidə yox, e'tibar ilə var.
 
-Var olani xəlq yox sanırlar,
-Yox varhğma aldanırlar.
+Var olanı xəlq yox sanırlar,
+Yox varlığına aldanırlar.
 
 Yoxdur bu vücudun e'tibari,
 Həq ayinədir, cahan qübari.
 
-Ey əq!, ədobə riayət eylə,
+Ey əql, ədəbə riayət eylə,
 Bu bilmək ilə kifayət eylə!
 
-Təhqiqi-sifaiə qane olğıl,
-Əndişeyi-zatə mane olğü!
+Təhqiqi-sifatə qane olğıl,
+Əndişeyi-zatə mane olğıl!
 
 Ol pərdəyə kimsə rah bulmaz,
 Təhqiq bil, onu bilmək olmaz.
 
 Gər yetsə idi bu sirrə idrak,
-Demozdi Rəsul "maərəfhak”
+Deməzdi Rəsul "maərəfhak”
 
 Xəlq oldu bu bəbri-heyrətə qərq,
 Ta xəlqdən ola Xaliqə fərq.

@@ -19,14 +19,14 @@ Xeyli-dədü dam onun sipahı.
 Ahunun alırdı mişki-bacın,
 Rubah səmurunun xəracin.
 
-Bir sarvar idi kərimü adil,
-Cumlə dedü damə adlı şamil.
+Bir sərvər idi kərimü adil,
+Cümlə dədü damə ədli şamil.
 
 Xuni-cigərindən ol vəfadar
 Xunxarları qılırdı xunxar.
 
-Xunabi-cigar töküb dəmadəm,
-Qılmazdi siba' rizqini kəm.
+Xunabi-cigər töküb dəmadəm,
+Qılmazdı siba' rizqini kəm.
 
 Dövründə dərəndələr olub ram,
 Tutmuşdu bir-birilə aram.
@@ -35,30 +35,30 @@ Gur olmuş idi pələngə həmraz,
 Gürg olmuş idi gəvəznə dəmsaz.
 
 Şir olmuş idi ənisi-nəxcir,
-Nəxcir əmərdi şirdan şir.
+Nəxcir əmərdi şirdən şir.
 
-Yaninda tutardi mur xana,
-Goz yaşindan yigardi dana.
+Yanında tutardı mur xanə,
+Göz yaşından yığardı danə.
 
 Gahi olub əşk seyli qaim,
-Seylaba gedordi min bəhaim.
+Seylaba gedərdi min bəhaim.
 
-Gah odunu tando tab edərdi,
-Min canavari kabab edərdi.
+Gah odunu təndə tab edərdi,
+Min canvəri kəbab edərdi.
 
-Bel olmuş idi alinda dırnaq,
-Yerdən sovurardi başa topraq.
+Bel olmuş idi əlində dırnaq,
+Yerdən sovurardı başa topraq.
 
-Muyinda qtibar olub fərahəm,
+Muyında qübar olub fərahəm,
 Əşk ilə çəkib zaman-zaman nəm,
 
-Abubara sabzazari oldu,
-Gulzari-cünun bahari oldu.
+Ahubərə səbzəzarı oldu,
+Gülzari-cünun bəharı oldu.
 
-Gor tutsa idi gəvəzn ilə xu,
-Axardi gözündən ol qədər su
+Gər tutsa idi gəvəzn ilə xu,
+Axardı gözündən ol qədər su
 
-K'ol sudan olurdu tazəvü tar,
+K'ol sudan olurdu tazəvü tər,
 Həm bərg verərdi şaxi, həm bər.
 
 Hər ləhzə alıb əlinə bir mar,

@@ -20,7 +20,7 @@ Tə'n etmə ki, çərx bivəfadır,
 Daim işi cövr ilə cəfadır.
 
 Şərh eylə mənə ki, çərx netdi?
-Ondan nə cofa zühura yetdi?
+Ondan nə cəfa zühura yetdi?
 
 Nən var idi kim, əlindən aldı,
 Nə mərtəbədən aşağı saldı?
@@ -52,7 +52,7 @@ Hübbi-vətən eylədin fəramuş,
 Kim saldı səni bu təng rahə,
 Qandan düşdün bu damgahə?
 
-Sən tərk qılıb ədəm diyarin,
+Sən tərk qılıb ədəm diyarın,
 Bulduqda vücud e'tibarin,
 
 Qılmışdı səninlə hikmətüllah,
@@ -70,7 +70,7 @@ Sərmayələrin təmam zaye.
 Heyranü mükəddərü tühidəst,
 Əhvalı xərabü rütbəsi pəst.
 
-Dönsən yenə gəldigİn raəqamə,
+Dönsən yenə gəldigin məqamə,
 Qabilmi düşərsən ehtiramə?
 
 Əlbəttə, zəlilü xar olursan,
@@ -89,10 +89,10 @@ Olma nigərani-səbzeyi-bəng,
 K'ayineyi1-dininə salır jəng!
 
 Dəf kimi köküsdə ləhv qoyma!
-Ney kirni həvayi-nəfsə uyma!
+Ney kimi həvayi-nəfsə uyma!
 
 Damani-təriqi-şər'i tutğıl!
 Hər nə ki, xilafi-şər' unutğıl!
 
-Təhqiqi-vəsüeyi-vüsul et!
-Təqlidi-şəriəti-Rəsül et!
+Təhqiqi-vəsileyi-vüsul et!
+Təqlidi-şəriəti-Rəsul et!

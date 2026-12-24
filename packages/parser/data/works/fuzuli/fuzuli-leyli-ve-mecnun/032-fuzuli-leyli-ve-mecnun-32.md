@@ -17,7 +17,7 @@ status: DRAFT
 Başı qaralı, ayağı bağlı!
 
 Gəl, olalı həmnəfəs mənü sən,
-Razi-dili-zarin eylə rövşən!
+Razi-dili-zarın eylə rövşən!
 
 Nə dərd səni nizar edibdir,
 Alüftəvü zərdü zar edibdir?

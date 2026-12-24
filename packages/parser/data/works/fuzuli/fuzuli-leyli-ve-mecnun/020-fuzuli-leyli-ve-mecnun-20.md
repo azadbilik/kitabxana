@@ -21,7 +21,7 @@ Vermişdi cəhanə feyzi-novruz,
 Salmışdı niqab çöhrədən gül,
 Çəkmişdi sürudi-nalə bülbül.
 
-Şəbnəm meyi-nabi ılə lalə
+Şəbnəm meyi-nabi ilə lalə
 Doldurmuş idi qızıl piyalə.
 
 Olmuşdu gül ilə səbzeyi-tər
@@ -34,7 +34,7 @@ Hər yan dedilər ki: "Ey bəlakəş!
 Gül çağıdır, olmagil müşəvvəş!
 
 Bu fəsldə adəmi gərək şad,
-Ənduhü bolavü qəmdən azad!
+Ənduhü bəlavü qəmdən azad!
 
 Çün əbr degilsən, olma giryan,
 Çün seyl degilsən, etmə əfğan!
@@ -55,12 +55,12 @@ Pakizə vücudə heyfdir qəm,
 Böylə dəxi qalmaya bu aləm,
 
 Şayəd açıla güli-muradın,
-Möhkem qıl əsasi-e'tiqadın!
+Möhkəm qıl əsasi-e'tiqadın!
 
 Seyr üzrə bu növbahar fəsli
 Şayəd buluna nigar vəsli".
 
-Məcmuni-həzin əyağa durdu,
+Məcnuni-həzin əyağa durdu,
 Səhralərə seyr üçün üz urdu.
 
 Giryan-giryan qılırdı seyran,
@@ -115,7 +115,7 @@ Leyli demə - bir yeganeyi-dəhr,
 Məcnun demə - bir fəsaneyi-şəhr.
 
 Leyli - çəməni-bəla nihalı,
-Məcnun - föləki-vəfa hilalı.
+Məcnun - fələki-vəfa hilalı.
 
 Leyli - məhi-asimani-həşmət,
 Məcnun - şəhi-kişvəri-məlamət.
@@ -225,7 +225,7 @@ Mən şiftəhalı qərq etdi.
 Olman məni-xəstə ilə həmdəm,
 Ta batmayasız bu suya siz həm.
 
-Mənrəngi-məlamətə boyandım,
+Mən rəngi-məlamətə boyandım,
 Sevdazədəlik oduna yandım.
 
 Əlbəttə, bu od ki, düşdü canə,
@@ -241,7 +241,7 @@ Sevda siyəh etdi ruzigarım,
 Eşq aldı inani-ixtiyarım.
 
 Mən bir quşam, uçdum aşiyandan,
-Mən qandanü meyfi-xanə qandan?!
+Mən qandanü meyli-xanə qandan?!
 
 Qılmın mənə ev hekayətin çox,
 Dəxi mənim onda getməgim yox!
@@ -270,7 +270,7 @@ Nə hüsn, nə eşq idi xəyalım.
 Sən vasiteyi-vücudim oldun,
 Sən manei-feyzi-cudim oldun!
 
-Uradun ki, mənimlə olasan şad,
+Umdun ki, mənimlə olasan şad,
 Dərda ki, ümidin oldu bərbad.
 
 Mən yox olubam, sən indi var ol!
@@ -302,7 +302,7 @@ Mənü səhrayi-vəhşət, mənzil etməm afiyət küncün,
 Təmərrüd, əql fərmanından etsəm, dustlar, billah,
 Məni rə'yimlə sanman, eşq sultaninə mə'murəm.
 
-Mənə kim tənə eylər, kiın nəsihət əhli-aləmdən,
+Mənə kim tənə eylər, kim nəsihət əhli-aləmdən,
 Xoşam ki, e'tibari-eşq ilə hər dildə məzkurəm.
 
 Bəlayi-eşqü dərdi-dust tərkin qılmazam, zahid,
@@ -312,7 +312,7 @@ Xəyali-çini-zülfü taqi-əbrusilə zövqüm gör,
 Sanasan həşmət ilə kəsriyəm, qədr ilə fəğfurəm.
 
 Qərəz bir ad imiş aləmdə, mən həm eylərəm bir ad,
-Bihəmdülah, Füzuli, rindü rüsvalıqda məşhurəm.
+Bihəmdillah, Füzuli, rindü rüsvalıqda məşhurəm.
 
 ### Təmamiyi-süxən
 
@@ -341,10 +341,10 @@ Dəryalərə yetsə ləm'əyi-tab,
 Səhralərə düşsə qətreyi-ab,
 
 Dəryalar olurdu cümlə səhra,
-Səhralər olurdu cümlə dərya.
+Səhralar olurdu cümlə dərya.
 
 Fəryad ilə doldurub bu deyri,
 Fəryadə gətirdi vəhşü teyri.
 
-Ərğanı yetirdi asimanə,
+Əfğanı yetirdi asimanə,
 Atəş salıb ah ilə cəhanə.

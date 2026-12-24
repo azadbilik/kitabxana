@@ -34,8 +34,8 @@ Asari-təcahül etdi izhar.
 Gülzar- itabə ab verdi,
 Giryan-giryan cəvab verdi:
 
-"K'ey, munisi -ruziganın ana!
-Dürci-düri-şahvanın ana!
+"K'ey, munisi -ruzigarım ana!
+Dürci-düri-şahvarım ana!
 
 Sözlər dersən ki, bilməzəm mən,
 Məzmununu fəhm qılmazam mən.
@@ -43,7 +43,7 @@ Məzmununu fəhm qılmazam mən.
 Dersən məşuqü eşqü aşiq,
 Mən sadəzəmir tifli-sadiq;
 
-Bilmən nədir ol bədisə məzmun?
+Bilmən nədir ol hadisə məzmun?
 Söylə, necə olmayım digərgun?
 
 Eşqin qılmazdı kimsə yadın,
@@ -65,7 +65,7 @@ Qanğı sözə e'tiqadım olsun?
 Sənə necə e'timadım olsun?
 
 Mən həm degiləm bu zacrə qail
-Kim, hərdəm olub çiraği-məhfü,
+Kim, hərdəm olub çiraği-məhfil,
 
 Nacinslər ilə həmdəm olam,
 Bir yerdə müqəyyədi-qəm olam.
@@ -73,7 +73,7 @@ Bir yerdə müqəyyədi-qəm olam.
 Hər didədən edə-edə pərhiz,
 Övqat keçə küduratamiz.
 
-Peyvəstə müəlüm eyləyib cövr,
+Peyvəstə müəllim eyləyib cövr,
 Gahi səbəq oxuda, gəhi dövr.
 
 Billah mənə həm bu idi məqsud,
@@ -89,7 +89,7 @@ Tərk etdi şikayətü itabi.
 Aşiqlikdən degildir agah
 
 Bihudədir ol qamu fəsanə
-Kim, aşiqdir filan fılanə.
+Kim, aşiqdir filan filanə.
 
 Çün vaqeə şək məhəlli oldu,
 Ol vaqeədən təsəlli oldu.
@@ -145,7 +145,7 @@ Ah idi həmnəfəsim, ah ki, ol həm axır
 Çıxdı ikrah qılıb külbeyi-əhzanımdan.
 
 Mən, nə hacət ki, qılam dağı-nihanım şərhin?
-Aqibət zahir olur çaki-giribanıradan.
+Aqibət zahir olur çaki-giribanımdan.
 
 Həq bilir, yar degil canü dilimdən qaib,
 Nola gər qaib isə dideyi-giryanımdan.
@@ -190,7 +190,7 @@ Billah nə yamandır aşinalıq,
 Gülzari-kəlam bağbani
 Böylə bəzəmiş bu bustani
 
-Kim, sərvi-riyazi-möhnotü dərd,
+Kim, sərvi-riyazi-möhnətü dərd,
 Sövdazədə Qeysi-dərdpərvərd
 
 Hər sübh gedərdi məktəbə şad,
@@ -250,7 +250,7 @@ Düş, ey əlif, istiqamətindən,
 Qəddi həvəsilə dəm urarsan,
 Ol getdi, əcəb ki, sən durarsan!
 
-Ey nun! Çü nihandır obruyi-yar,
+Ey nun! Çü nihandır əbruyi-yar,
 Sən dəxi nəzərdə durma, zinhar!
 
 Ey mim! Çü ağzı oldu qaib,
@@ -290,7 +290,7 @@ Axır niyə eylədin cüdalıq?
 İzhari-məhəbbət ilə pabəst?
 
 Axır nə üçün xumarə saldm,
-Bu möhnoti-intizarə saldın?
+Bu möhnəti-intizarə saldın?
 
 Saldın dili-zarə nari-firqət,
 Qıldın gözümü pür abi-həsrət!
@@ -301,8 +301,8 @@ Ahəng şəfəqtək asmanə.
 Yaşım suyu oldu varə-varə
 Bir bəhr ki, yox ona kənarə.
 
-Mən isəməzəm bu gündə həmdəm,
-Yanımdan itət xəyalını həm!
+Mən istəməzəm bu gündə həmdəm,
+Yanımdan ilət xəyalını həm!
 
 Olmaya düşüb xəyalın, ey məh,
 Oda yana, suya bata nagəh.
@@ -319,7 +319,7 @@ Mədhuşda e'tibar olmaz.
 Can oldu qəmin yolunda bərbad,
 Təşvişi-fənadən oldum azad.
 
-Göstərdi mənə qərain məzaqi
+Göstərdi mənə qəmin məzaqi
 Eyşi-əbədi, nişati-baqi.
 
 Gər gəlsə əcəl, mənim nəm ala?
@@ -361,7 +361,7 @@ Ol xəstə bu şe'ri etdi bünyad:
 ### Qəzəli-Məcnun
 
 Ey xoş ol günlər ki, mən həmraz idim canan ilə,
-Ne'məti-vəsün görüb, nazra çəkərdim can ilə.
+Ne'məti-vəslin görüb, nazın çəkərdim can ilə.
 
 Görməmişdi gülşəni-eyşim xəzani-təfriqə,
 Olmamışdı tirə əyyamım şəbi-hicran ilə.
@@ -372,7 +372,7 @@ Düşmənimdir, hiç bilmən netmişəm dövran ilə?
 Yetsə gər aşiqlərin əflakə əfgam, nə sud,
 Yetmək olmaz mahvəşlər vəslinə əfğan ilə.
 
-Yaşınb saxlardım eldən daği-hicranın, əgər
+Yaşırıb saxlardım eldən daği-hicranın, əgər
 Etmək olsaydı müdara dideyi-giryan ilə.
 
 Zövqdən dibaçə bağlandı kitabi-ömrümə,

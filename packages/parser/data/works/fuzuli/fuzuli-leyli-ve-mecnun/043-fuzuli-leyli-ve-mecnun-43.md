@@ -19,7 +19,7 @@ Novfəl ki, eşitdi bu cəvabı,
 Tərk eylədi şahidü şərabı,
 
 Cəm etdi sipahi-binəhayət,
-Çaldırdı nəfırü çəkdi rə'yət.
+Çaldırdı nəfirü çəkdi rə'yət.
 
 Ol qövm bəm oldular xəbərdar,
 Cəm eylədilər sipahi-xunxar.
@@ -28,7 +28,7 @@ Rəf oldu iki tərəfdən azərm,
 Həngameyi-rəzmi etdilər gərm.
 
 Bir sübh ki, qıldı xosrovi-Rum
-Şam əhünə Hind fəthini şum;
+Şam əhlinə Hind fəthini şum;
 
 Səyyarədən aldı mehr meydan,
 Çaldı qılıncın, götürdü qalxan,
@@ -40,7 +40,7 @@ Gərdun zirehini etdi parə,
 Bir-birinə durdular bərabər.
 
 Gəh nizə qılırdı cansitanlıq,
-Gəh navək edərdi xunfeşanlıq.
+Gəh navək edərdi xunfəşanlıq.
 
 Ol bənzər idi qədi-nigarə,
 Bu qəmzeyi-dilfiribi-yarə.
@@ -91,7 +91,7 @@ Biz can qılırız yolunda pamal,
 Sən düşmən üçün dilərsən iqbal?
 
 Əqlə bu iş eyləməz dəlalət,
-Gər aqil isən, nədİr bu halət?"
+Gər aqil isən, nədir bu halət?"
 
 Məcnun dedi: "Mən fədayi-yarəm,
 Vəslinə onun ümidvarəm.
@@ -141,7 +141,7 @@ Bir-birinə qondular müqabil.
 Həmdəmlərə razın açdı Növfəl
 Kim: "Müşküli-halımı qılın həl!
 
-Mən əşcə'i-əhti-ruzigarəm,
+Mən əşcə'i-əhli-ruzigarəm,
 Xurşidi-sipehri-karzarəm.
 
 Yox kimsədə tabi-tiği-tizim,

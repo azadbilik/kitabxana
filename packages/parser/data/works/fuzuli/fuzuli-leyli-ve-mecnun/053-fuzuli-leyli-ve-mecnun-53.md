@@ -35,7 +35,7 @@ Dün Leyli atası, ol siyəhdil,
 Ol mün'imi-süflə, piri-cahil
 
 Sərxeyli yanında dad edərdi,
-Məcnımi-həzini yad edərdi
+Məcnuni-həzini yad edərdi
 
 "Kim, bu dəli hökmə olmayıb ram,
 Xəlqə bizi eylər oldu bədnam.
@@ -44,10 +44,10 @@ Peyvəstə bizə yetər bəlası,
 Növfəl qəzəbindən et qiyası.
 
 Hər necə ki, təndə canı vardır,
-Namusumuza zıyanı vardır.
+Namusumuza ziyanı vardır.
 
 Çün məhz şər oldu zati-əf i,
-Vacib gorünür müdam dəfi.
+Vacib görünür müdam dəfi.
 
 Namus bizim degil, sənindir,
 Dəf eyləyə gör ki, düşmənindir."
@@ -64,13 +64,13 @@ Naçar özünü verib əzabə,
 Səhralara tutdu seyltək ru,
 Cəhd ilə yügürdü gəzdi hör su.
 
-Manzü-mənzil sirişki qanın,
+Mənzil-mənzil sirişki qanın,
 Rəhbər qılıb istədi nişanın.
 
 Çün gecəyə gündüz oldu təğyir,
 Oldu gecə zülməti cahangir.
 
-Rəf' oldu əlameyi-mənazü,
+Rəf' oldu əlameyi-mənazil,
 Ol pirə tərəddüd oldu müşkil.
 
 Sərgəştə gəzərkən eyləyib ah,
@@ -82,7 +82,7 @@ Ruz etdi ol od şəbi-siyahı.
 Sandı odu yandıran ərəbdir,
 Xeylü həşəm ol oda səbəbdir.
 
-Pervanə kimi üz urdu narə,
+Pərvanə kimi üz urdu narə,
 Çün yetdi vü eylədi nəzarə,
 
 Gördü ki, bu şö'lə bir nəfəsdir,
@@ -98,7 +98,7 @@ Nə mülk, nə mal cüstcusu.
 Nə ata, nə ana arizusu.
 
 Getmiş yelə bərgi-e'tibarı,
-Ol qalmışü marg intizarı.
+Ol qalmışü mərg intizarı.
 
 Ol pir çü gördü oğlu halın,
 Tökdü rüxi-zərdə əşki-alın.
@@ -106,13 +106,13 @@ Tökdü rüxi-zərdə əşki-alın.
 Yanında oturdu zarü qəmnak,
 Əl urdu ki, çöhrəsin edə pak.
 
-Ol şiftə açdı çeşmi-püməm,
+Ol şiftə açdı çeşmi-pürnəm,
 "Kimsən - dedi, - ey mənimlə həmdəm?
 
 Gər elçi isən, yetir pəyamın,
 Ver müjdəsin ol məhi-təmamın!
 
-V'ər yolçu isən, oturma qafıl,
+V'ər yolçu isən, oturma qafil,
 Əzm eylə, gözət bir özgə mənzil!"
 
 Ol pir təzərrö' etdi ağaz:
@@ -155,7 +155,7 @@ Səndən nə rəva bu macəralar,
 Sərmayeyi-eyb olan sədalar?
 
 Gər qafil idin, ol indi aqil,
-Səhraləra düşmə, gəzmə qafil!
+Səhralara düşmə, gəzmə qafil!
 
 Vəhşilər ilə nədir bu birlik,
 İnsan ilə xoş degilmi dirlik?
@@ -167,12 +167,12 @@ Rəhm et məni-zarü namuradə,
 Qoyma bu məşəqqətü bəladə.
 
 Kafurvəş oldu mişki-nabım,
-Bu sübhdə sənsən afitabıra!
+Bu sübhdə sənsən afitabım!
 
 Olmaq əlifim qərineyi-dal.
 Meylim sinə olmağınadır dal.
 
-Dövran sitəmib canə yetdim,
+Dövran sitəmilə canə yetdim,
 Mən özgə diyar əzmin etdim.
 
 Gəl, tapşırayım sənə məqamım,
@@ -271,7 +271,7 @@ Bir fikr elədi ki, ola aqil,
 Qət' edə səlasili-cünunu,
 Sövdasının olmaya zəbunu,
 
-Tərk eyləyə arizuyi-düdar,
+Tərk eyləyə arizuyi-dildar,
 Eşqə dəxi olmaya giriftar.
 
 Əmma yenə eşq şəhriyarı

@@ -31,5 +31,5 @@ Tənha səfər ixtiyar qıldı,
 Gündüz gözü yaşı hadiyi-rah,
 Gecə yolu şəm'i şö'leyi-ah.
 
-Gərdi-rehi-yari yad edərdi.
+Gərdi-rəhi-yari yad edərdi.
 Gəh otura, gəh dura gedərdi.

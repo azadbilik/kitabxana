@@ -27,10 +27,10 @@ Kim, fariğ edər qəmi-cahandan?
 Bir xabü xəyal imiş bu aləm,
 Bu xabü xəyala olma xürrəm!
 
-Əhvali-zemanə münqəlibdir,
+Əhvali-zəmanə münqəlibdir,
 Ondan xirəd əhli müctənibdir.
 
-Qəm matərain eyləyəndə bünyad,
+Qəm matəmin eyləyəndə bünyad,
 Neyyah bu növ çəkdi fəryad
 
 Kim, İbni Səlamı etdi gərdun
@@ -61,7 +61,7 @@ Dərdinə dəva bulunmaz oldu,
 Rəncinə şəfa bulunmaz oldu.
 
 Əndişeyi-ömrü oldu batil,
-Catı verdivü Həqqə oldu vasil.
+Canı verdivü Həqqə oldu vasil.
 
 Kimdir ki, gəlib cahana getməz?
 Kim kamil olur, o zavala yetməz?
@@ -120,14 +120,14 @@ Tutdu rəhi-dəşt Zeydi-qəmxar,
 Gördü ki, şikəstəhal Məcnun
 Durmuş dədü dam içində məhzun,
 
-Çün verdi səlara, qıldı e'lam
+Çün verdi səlam, qıldı e'lam
 Kim, İbni Səlama netdi əyyam.
 
 Verdi bu qəziyyədən bəşarət
 Kim: "Qıldı müarizin xəsarət.
 
 Dəhr İbni Səlamı qıldı pamal,
-Leyİi öz evinə döndü xoşhal.
+Leyli öz evinə döndü xoşhal.
 
 Məcnun çəkib ah, qıldı nalə,
 Əfgan edib ağladi bu halə.
@@ -173,8 +173,8 @@ Kim, göyər gördükdə şəm'in atəşi-suzaninə.
 Fani ol eşq içrə kim, bənzər fənası aşiqin
 Feyzi-cavid ilə Xızrın çeşmeyi-heyvaninə!
 
-Eşq dərdinin dovası qabili-dərman degil,
+Eşq dərdinin dəvası qabili-dərman degil,
 Tərki-can derlər bu dərdin mö'təbər dərmaninə.
 
-Hiç kim canan üçün can verraogo laf etməsin
-Kim, gəlibdir bu sifət ancaq Füzuli şaninə.
+Hiç kim canan üçün can verməgə laf etməsin
+Kim, gəlibdir bu sifət ancaq Füzuli şəninə.

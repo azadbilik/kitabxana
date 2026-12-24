@@ -17,13 +17,13 @@ previousSlugs:
 status: DRAFT
 ---
 Məcnun dedi: "Ey açan mənə raz,
-Lütfilə qılan məni sərəftaz,
+Lütfilə qılan məni sərəfraz,
 
 Kimsən? Mənə zahir eylə adın!
 Bu badiyədə nədir muradın?
 
 Can tazələnir fəsahətindən,
-Bü ləhceyi-pürməlahətindən.
+Bu ləhceyi-pürməlahətindən.
 
 Xülqi xoşü ləfzi canfəzasan,
 Böylə görünür ki, aşinasan.
@@ -47,7 +47,7 @@ Gəlmək, başım üzrə sayə salmaq.
 Əhvalından olurdum agah.
 
 Qəm könlümü etməsəydi bitab,
-Göz pərdəsi olmayaydi ximab,
+Göz pərdəsi olmayaydı xunab,
 
 Qəflət xələlindən ayrılardım,
 Əlbəttə, kim olduğun bilərdim.
@@ -83,7 +83,7 @@ Doldu meyi-işrət ilə camın.
 Müjdə ki, müyəssər oldu məqsud,
 Sövda ilə axır eylədin sud.
 
-Müjda ki, muradın oldu hasil,
+Müjdə ki, muradın oldu hasil,
 Məqsudə səni Həq etdi vasil.
 
 Leyli mənəm, arizuyi-canın,
@@ -143,7 +143,7 @@ Bülbül görüb eyləmək təğafül?
 Çox təcrübə etmişəm olur az:
 Mə'şuqinə aşiq eyləmək naz".
 
-Təqrib ilə ol büti-düara
+Təqrib ilə ol büti-dilara
 Bir türfə qəzəl həm etdi inşa:
 
 ### Bu qəzəl Leyli dilindəndir

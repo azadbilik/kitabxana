@@ -17,7 +17,7 @@ status: DRAFT
 Ayineyi-hüsni-e'tiqadım!
 
 Bir ləhzə mənə tərəhhüm eylə,
-Göftanm eşit, təkəllüm eylə!
+Göftarım eşit, təkəllüm eylə!
 
 Pərvayi-məni-şikəstəhal et,
 Əzmi-səfər eylədim, həlal et!
@@ -37,7 +37,7 @@ Kim, tutasan öldügümdə yasım!
 Hər ləhzə edib fəğanü zari,
 Toprağıma edəsən güzari.
 
-Təklifi-nişatü eyş qılmən
+Təklifi-nişatü eyş qılman
 Kim, sən deyəsən, "bu rəsmi bilmən".
 
 Fəryadü fəğandır əsli-matəm,

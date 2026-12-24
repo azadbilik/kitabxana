@@ -14,7 +14,7 @@ sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=44'
 status: DRAFT
 ---
 Dehqani-hədiqeyi-hekayət,
-Sərrafı-cəvahiri-rəvayət
+Sərrafi-cəvahiri-rəvayət
 
 Mə'ni çəmənində gül dikəndə,
 Söz riştesinə gühər çəkəndə
@@ -25,17 +25,17 @@ Gülrizligü gühərfəşanlıq
 Kim, xeyli-ərəbdə bir cəvanmərd,
 Cəm'iyyətü izzü cah ilə fərd,
 
-Müstəcnəi-cümleyi-fəzail
+Müstəcməi-cümleyi-fəzail
 Bulmuşdu rəyasəti-qəbail.
 
 Əmrinə ərəb mütjü münqad, Cəh
 Bəirə məqamı, gah Bağdad.
 
 Bir büq'ədə olmayıb qərarı,
-Gəzməldə keçərdi ruzigarı.
+Gəzməkdə keçərdi ruzigarı.
 
 Hər ləhzə urardı ol yeganə
-Sərçeşimələrə siyah xanə.
+Sərçeşmələrə siyah xanə.
 
 Seyr eylər idi sürüb tənə'üm,
 Gözlər izərə misali-mərdüm.
@@ -55,11 +55,11 @@ Bənzərd evinə lalə dağı.
 Gər qılsa onu tələf həvadis,
 Yox bir xələfi ki, ola varis.
 
-Fərzəndiz adəmi tələfdir,
+Fərzəndsiz adəmi tələfdir,
 Baqi edən adəmi xələfdir.
 
 Nəsl ilə olur bəqayi-insan,
-Nəzmi-reşərü nizami-dövran.
+Nəzmi-bəşərü nizami-dövran.
 
 Can cövhərinə bədəldir övlad;
 Övlad qoyan, qoyar həmin ad.
@@ -82,7 +82,7 @@ Ol piri-həmidətül-xəsail
 Fərzəndə olub həmişə talib,
 Təhsili-bəqayi-nəslə rağib,
 
-Çox mahüqa sənəmlər aldı,
+Çox mahliqa sənəmlər aldı,
 Çox türfə zəminə töxm saldı.
 
 Çox nəzrlər etdi hər məzarə,
@@ -158,7 +158,7 @@ Səndən dilərəm mədəd ki, daim
 Təmkinim ola sən ilə qaim.
 
 Bu bəzmdə kim, şərabı qandır,
-Saqi-cəlladi-biamaldır,
+Saqi-cəlladi-biamandır,
 
 Bir mey mənə sun ki, məstü mədhuş
 Daim özümü qılım fəramuş.
@@ -170,9 +170,9 @@ Aləm gözümə görünməyə hiç,
 Bu riştədə bulmayım xəmü piç".
 
 Dayə onu pak qıldı qandan,
-Qaldırdı bit tirə xakdandan.
+Qaldırdı bu tirə xakdandan.
 
-Qüslün verib abi-çeşrai-tərdən,
+Qüslün verib abi-çeşmi-tərdən,
 Süd yerinə verdi qan cigərdən.
 
 Əqvamü qəbaili olub şad,
@@ -200,7 +200,7 @@ Bir evdə məgər ki, bir pərivəş
 Ol tifli bəsi görüb müşəvvəş,
 
 Rəhm etdi, əlinə aldı bir dəm,
-Tİfl onu görüncə, oldu xürrəm.
+Tifl onu görüncə, oldu xürrəm.
 
 Hüsnünə baxıb qərar tutdu,
 Fəryadü fəğanını unutdu.
@@ -238,7 +238,7 @@ Ol mahi-növ oldu bədri-kamil.
 Gəldikcə meyi-vəfadan əyyam,
 Hər dövrdə sundu ona bir cam.
 
-Ta qıldı onu Eəmam sərməst,
+Ta qıldı onu təmam sərməst,
 Tədric ilə dami-eşqə pabəst.
 
 Çün sür'ət ilə dönüb zəmanə,

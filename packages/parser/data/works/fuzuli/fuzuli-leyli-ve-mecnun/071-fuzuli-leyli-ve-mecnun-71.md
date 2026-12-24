@@ -31,7 +31,7 @@ Rövzənləri mənfəzi-dəmi-sərd.
 Əlqissə, mürəttəb oldu bir bağ,
 Zər laləsi bağrı üzrə yüz dağ.
 
-Xuni-cigər abi-cuyban,
+Xuni-cigər abi-cuybarı,
 Növki-müjə əbri-növbəharı.
 
 Ol dəm ki, bu nüsxə oldu mərqum,

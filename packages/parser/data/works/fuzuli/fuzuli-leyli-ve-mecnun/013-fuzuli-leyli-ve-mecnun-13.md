@@ -37,11 +37,11 @@ Sazü məzəvü şərabü saqi.
 Peyvəstə ləbaləbü peyapey,
 Nuş eylər idim qədəh-qədəh mey.
 
-Zövq üzrə mey artınrdı zövqüm,
+Zövq üzrə mey artırırdı zövqüm,
 Şövq üzrə ziyad olurdu şövqüm.
 
 Ol bəzm idi afiyət bəharı,
-Mən bülbüli-zarü biqəran.
+Mən bülbüli-zarü biqərarı.
 
 Bir həddə irişdi nəş'eyi-cam
 Kim, qalmadı əhli-bəzmə aram.
@@ -64,14 +64,14 @@ Həm söz rəvişində dürfəşanlar.
 Kim eylər idi həqaiqi-raz,
 Şeyxidənü Əhmədidən ağaz.
 
-Kim söylər idi ögüb kelami,
-Övsafı-Cəliliyü Nizami.
+Kim söylər idi ögüb kəlami,
+Övsafi-Cəliliyü Nizami.
 
 Bilmişlər idi ki, hüsni-göftar
 Qədrim qədərincə məndə həm var.
 
 Çün var idi məstlikdə lafım,
-Ta anlana sidqimü xilafıra,
+Ta anlana sidqimü xilafım,
 
 Mən xəstəyi etdilər nişanə
 Bir rəng ilə tiri-imtəhanə.
@@ -85,7 +85,7 @@ Leyli-Məcnun əcəmdə çoxdur,
 Təqrirə gətir bu dastanı,
 Qıl tazə bu əski bustam".
 
-Bİldim, bu qəziyyə imtəhandır,
+Bildim, bu qəziyyə imtəhandır,
 Zira ki, bu bir bəlayi-candır.
 
 Sevdası dirazü bəhri kutah,
@@ -98,7 +98,7 @@ Nə badəsinə nişatdən rəng,
 Nə nəğməsinə fərəhdən ahəng.
 
 İdrakı verər xəyalə azar,
-Əfkan edər məlalı əfgar,
+Əfkarı edər məlalı əfgar,
 
 Olsaydı təvəccöhü münasib,
 Tövcihinə çox olurdu rağib.

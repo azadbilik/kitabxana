@@ -34,7 +34,7 @@ Gər aşiq isən, mənəm rəfiqin.
 Nalan qəmi-eşqi-yardansan,
 Sən dəxi bizim qatardansan.
 
-Mən kimi yox əidə ixtiyarın,
+Mən kimi yox əldə ixtiyarın,
 Bir özgə əlindədir məharın.
 
 Çün düşdü səninlə ittifaqım,
@@ -79,7 +79,7 @@ Zülmətdə misali-mahi-ənvər.
 Leyli sifətində gün çıxıb fərd,
 Cəmmazəyə çəkdi məhmili-zərd.
 
-Düşdü güzər ol səmənüzarə,
+Düşdü güzər ol səmənizarə,
 Məcnuni-həzin olan diyarə.
 
 Hər yan nigəran gəzərdi ol mah,
@@ -115,7 +115,7 @@ Rüxsarı şikəstə, qaməti xəm.
 Sən xarsan, ol əzizi-aləm,
 Sən bisərü pasan, ol müəzzəm."
 
-Məcnun dedi: "Əhü-eşq olur xar,
+Məcnun dedi: "Əhli-eşq olur xar,
 Hüsn əhlinədir səfa səzavar."
 
 Leyli dedi: "Ey bəhanəpərdaz!
@@ -128,7 +128,7 @@ Məcnunu deyərlər əhli-idrak,
 Əş'an lətiffi ləhcəsi pak.
 
 Səndə qanı ol ədayi-dilsuz,
-Əş'arü hekayəti-difəfruz?"
+Əş'arü hekayəti-diləfruz?"
 
 Məcnun dedi: "Əhli-hal olur lal,
 Bəsdir nəmi-əşk şahidi-hal.

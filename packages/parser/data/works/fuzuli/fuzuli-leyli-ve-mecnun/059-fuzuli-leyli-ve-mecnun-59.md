@@ -37,7 +37,7 @@ Könlündə idi bir Özgə fikri.
 Pünhani edərdi özgə yadın.
 
 Bu rəng ilə daim ol pərizad
-Eylardi fərağət ilə fəryad.
+Eylərdi fərağət ilə fəryad.
 
 Suzi-dilinə gətirməyib tab,
 Bir gecə dağıldı yarü əshab,
@@ -52,7 +52,7 @@ Tənha qalıb etdi naleyi-zar,
 Dərdü qəmə qıldı əczin izhar:
 
 "K'ey dərdü qəmi-zəmanə, billah,
-Olman bu gecə mətıimlə həmrah!
+Olman bu gecə mənimlə həmrah!
 
 Tənhalıq ilə mən eylərəm xu,
 Siz özgə müsahibə tutun ru!"
@@ -97,7 +97,7 @@ Ey sübh, sənin nə oldu halın,
 Dəm urmağa qalmamış məcalın?
 
 Könlün xoş isə, təbəssüm eylə!
-Mehrin var isə, tərəbhüm eylə!
+Mehrin var isə, tərəhhüm eylə!
 
 Fəryadıma həmdəm et xorusu,
 Avazıma qoş sədayi-kusu.
@@ -135,14 +135,14 @@ Taqətcə degil qəmü məlalət.
 Namusdan eyləsəm cüdalıq,
 Məcnun ilə qılsam aşinalıq,
 
-Qorxum bu ki, israət ola pamal,
+Qorxum bu ki, ismət ola pamal,
 Fərmana müvafiq olmaya hal.
 
 Qılsam bu həvada hifzi-namus,
 Mə'mureyi-vəslim ola məhrus.
 
 Qorxum bu ki, dudi-ahi-Məcnun
-Əhvalımı eylayə digərgun.
+Əhvalımı eyləyə digərgun.
 
 Sadiqlərin ahı mö'təbərdir,
 Ondan həzər etməmək xətərdir.
@@ -150,7 +150,7 @@ Ondan həzər etməmək xətərdir.
 Ol öylə, bu böylə neyləyim, vay!
 Bilmən məni-acizə nədir ray?
 
-Ya Rəb, mütəhəyyirəra məni-zar,
+Ya Rəb, mütəhəyyirəm məni-zar,
 Möhnətlərə olmuşam giriftar!
 
 Sərmənzili-əmnə rah bilmən,

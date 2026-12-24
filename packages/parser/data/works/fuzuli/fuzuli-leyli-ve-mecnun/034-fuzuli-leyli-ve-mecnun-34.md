@@ -20,7 +20,7 @@ Gəh zahir olan mənə qəmimtək'
 Gəh qaib ənisü həmdəmimtək!
 
 Şahiddir ona bu inqilabın
-Kim, aşiqisən bir afltabın!
+Kim, aşiqisən bir afitabın!
 
 Hicranı ilə nizar olubsan,
 Sərgəşteyi-ruzigar olubsan.
@@ -50,7 +50,7 @@ Eylərdi bir özgə növhə' ağaz:
 Xurşidə irişdi sayeyi-ömr!
 
 Dəmdir dəri-fürsət ola məsdud,
-Müşkül görünə boyani-məqsud.
+Müşkül görünə bəyani-məqsud.
 
 Dəmdir oyana yuxudan əğyar,
 Şərhi-qəmi-dərdim ola düşvar.

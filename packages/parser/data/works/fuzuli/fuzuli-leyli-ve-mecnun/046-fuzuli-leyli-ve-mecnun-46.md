@@ -27,7 +27,7 @@ Təprəndikcə çıxar fəğanın!
 Başdan-əyağa dəlik-dəlik tən,
 Könlündəki razı etdi rövşən.
 
-Ey muntəziri-nəzareyi-yar,
+Ey müntəziri-nəzareyi-yar,
 Nəzzareyi-yarə min gözün var!"
 
 Gəzmək həvəsilə xanə-xanə,
@@ -84,7 +84,7 @@ Bir xəyal olsa məgər gördügümüz, yoxsa nigar,
 Mütləqa xatirə gəlməz ki, gələ yanimizə.
 
 Yar mehmanımız oldu, gəlin, ey canü könül,
-Qılalım serf nəmiz var isə mehmanimizə!
+Qılalım sərf nəmiz var isə mehmanimizə!
 
 Dilbərin canə imiş qəsdi, Füzuli, gəl kim,
 Can verib dilbərə, minnət qoyalım canimizə.

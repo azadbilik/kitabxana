@@ -17,9 +17,9 @@ Eylərdi səbaya dərdin izhar:
 "K'ey badi-səba, dur indi, zinhar!
 
 El qafil ikən bu macəradən,
-Suitanə səna yetir gedadən.
+Sultanə səna yetir gedadən.
 
-Gör munisü qəmgüsan kimdir,
+Gör munisü qəmgüsarı kimdir,
 Bizdən ki usandı, yarı kimdir?
 
 Könlü kimin ilədir təsəlli,
@@ -32,7 +32,7 @@ Haqdır sənə bəndədən bu ikrah...
 Bir tazəvü tər bəhan gördün.
 
 Hala ki, əsiri-dami-dərdəm,
-Manəndi-xəzan zəifu zərdəm.
+Manəndi-xəzan zəifü zərdəm.
 
 Meyl eyləmisən məni-nizarə,
 Döndisə iradətin, nə çarə?

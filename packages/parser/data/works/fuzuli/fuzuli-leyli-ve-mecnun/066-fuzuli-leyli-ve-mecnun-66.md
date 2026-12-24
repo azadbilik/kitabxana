@@ -16,7 +16,7 @@ previousSlugs:
 status: DRAFT
 ---
 Şahənşəhi-mülki-möhnətü dərd,
-Yə'ni Məcnuni-dərdpərvənd
+Yə'ni Məcnuni-dərdpərvərd
 
 Bir pak idi ki, bu ərseyi-xak
 Onun kimi görməmişdi bir pak.
@@ -54,8 +54,8 @@ Görmüşdü məcazdan həqiqət.
 Ə'yana yox idi e'timadı,
 Nəqqaş idi nəqşdən muradı.
 
-Mövzun idi təb'İ-nüktədam,
-Hər nüktəde vaqifi-məanı.
+Mövzun idi təb'i-nüktədam,
+Hər nüktəde vaqifi-məani.
 
 Avazi idi bəsi mülayim,
 Üslubu dürüst, üsulu qaim.

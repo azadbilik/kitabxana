@@ -17,7 +17,7 @@ Məktəbdə onunla oldu həmdəm
 Bir neçə mələkmisal qız həm.
 
 Bir səf qız oturdu, bir səf oğlan,
-Cəm' oldu behiştə hurüqılman.
+Cəm' oldu behiştə hurü qılman.
 
 Oğlanlara qızlar olsalar yar,
 Eşqə bulunur rəvaci-bazar.
@@ -28,7 +28,7 @@ Oğlana satanda işvəvü naz
 Oğlan necə səbr pişə qılsın?
 Vər səbri həm olsa, nişə qılsın?
 
-Ol qızlar içində bir porizad
+Ol qızlar içində bir pərizad
 Qeys ilə məhəbbət etdi bünyad.
 
 Bir türfə sənəm ki, əqli-kamil

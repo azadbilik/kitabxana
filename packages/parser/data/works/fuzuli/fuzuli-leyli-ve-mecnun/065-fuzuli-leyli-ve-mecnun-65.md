@@ -26,13 +26,13 @@ Xoş mərtəbədir bu, barəkallah!
 Pakizə vücudi-xak imişsən.
 
 İnsaf həmin ola qənaət,
-Təskini-bəvaya istitaət.
+Təskini-həvaya istitaət.
 
 Eşqində riya güman edərdim,
 Ətvarını imtəhan edərdim.
 
 Əlminnətü lillah oldu mə'lum,
-Vəsl olduğu məşrəbində məznıum.
+Vəsl olduğu məşrəbində məzmum.
 
 Qəmnak idim, eylədin məni şad,
 Bu qeyd təəllüqündən azad.
@@ -44,7 +44,7 @@ Arayişi-zülfü xal edərdim,
 Peyvəstə munu xəyal edərdim
 
 Kim, sən tələbi-vüsal edərsən,
-Nəzzareyi-zülfii xal edərsən.
+Nəzzareyi-zülfü xal edərsən.
 
 Hala mənə rövşən oldu halın,
 Me'raci-həqiqəti-kəmalın.
@@ -73,7 +73,7 @@ Gördükdə rəvan qılam nisarın.
 Tövfiqü vüsalın edəm idrak,
 Əndişeyi-hicrdən olam pak.
 
-Hala ki, müyessər olamaz kam,
+Hala ki, müyəssər olamaz kam,
 Olmaq nə rəva arada bədnam?
 
 Nəsxi-xəti-e'tibar qıldım,
@@ -94,7 +94,7 @@ Qönçəsifəti tutuldu könlüm.
 Fərz oldu ki, tey qılam büsatım,
 Qət' edəm özümdən ixtilatım.
 
-Sitri-tətı edəm ədəm hicabın,
+Sitri-tən edəm ədəm hicabın,
 Rüxsara çəkəm fəna niqabın.
 
 Ta hüsni-rüxüm ki, istəməz yar,
@@ -141,7 +141,7 @@ Naqə ilə bir nəfər səbükxiz,
 Gördü ki, gəlir nəsimtək tiz.
 
 Bildi büti-gülrüxü səmənbuy
-Kim, özü üçündür ol təlcü puy.
+Kim, özü üçündür ol təkü puy.
 
 Bildi ki, rəqib bədgümandır,
 Ənduhi-dilü bəlayi-candır.
@@ -162,7 +162,7 @@ Tövfiqi-murada oldu xoşdil,
 Düşdü önə, qıldı əzmi-mənzil.
 
 Şəhbazı yetirdi aşiyana,
-Tapşırdı nihah bağibana.
+Tapşırdı nihalı bağibana.
 
 Məcnun yenə qaldı zarü məhcur,
 Həmsöhbəti marü həmdəmi mur.

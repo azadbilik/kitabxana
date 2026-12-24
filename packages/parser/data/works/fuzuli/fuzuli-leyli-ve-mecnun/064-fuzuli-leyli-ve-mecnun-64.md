@@ -26,7 +26,7 @@ Bir zərrəyə kim, vücud yoxdur,
 Ayinədən ona sud yoxdur.
 
 Ol gün ki, gözümdə var idi nur,
-Gözdən üzünü yaşırdm, ey hur!
+Gözdən üzünü yaşırdın, ey hur!
 
 Hala ki, nəzarən oldu müşkil,
 Durmaq nə üçün mənə müqabil?
@@ -91,7 +91,7 @@ Məcnun işi Leyliyə nə layiq?
 Məcnun mənəm, ey vəfalı dildar!
 Divanəliyə mənəm səzavar!
 
-Sən eyləmə halını digərgim,
+Sən eyləmə halını digərgun,
 Leyli nə rəva ki, ola məcnun?
 
 Qəmxarsan, ey büti-pəriru,
@@ -115,10 +115,10 @@ Tə'n əhlinin ağzın açma, zinhar!
 Çün mən rəhü rəsmi-eşq tutdum,
 Namus təriqini unutdum.
 
-Namusunu saxla hər xətəldən,
+Namusunu saxla hər xələldən,
 Sən əql ətegini qoyma əldən".
 
-Təqrib ilə oləsiri-məhcur
+Təqrib ilə ol əsiri-məhcur
 Bu nadirə şe'ri etdi məzkur:
 
 ### Bu qəzəl Məcnun dilindəndir

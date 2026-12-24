@@ -34,7 +34,7 @@ Rəhm etməzmi kişi bu halə?
 Səyyad, bu natəvanə qıyma!
 Qıl canına rəhm, canə qıyma!
 
-Səyyad, saqın, cəfayamandır!
+Səyyad, saqın, cəfa yamandır!
 Bilməzsənmi ki, qana qandır?
 
 Səyyad, mənə bağışla qanın!
@@ -70,7 +70,7 @@ Olğıl mənə dəşt rəhnümuni!
 Gəz bir neçə gün mənimlə həmrah,
 İnsan deyib etmə məndən ikrah!
 
-Yaşım kimi getmə çeşmi-tərdan,
+Yaşım kimi getmə çeşmi-tərdən,
 Kəsmə əyağın bu rəhgüzərdən!
 
 Sərçeşmeyi-çeşmim eylə mənzil,

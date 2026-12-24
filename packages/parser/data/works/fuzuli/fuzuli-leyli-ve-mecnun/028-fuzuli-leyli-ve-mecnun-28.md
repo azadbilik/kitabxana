@@ -23,7 +23,7 @@ Mün'im sifəti, libası faxir,
 Cibü bəğəli dolu cəvahir.
 
 Dərya qürban ona təzərrö'
-Eylerdi zəxirəsin təvəqqö'.
+Eylərdi zəxirəsin təvəqqö'.
 
 Səhra edibən ona təvəlla,
 Eylərdi məişətin təmənna.
@@ -47,7 +47,7 @@ Yüz şükr ki, yari-qar buldum,
 Gəzdim bu cəhanı yar buldum".
 
 Eşq odun ona həm etdi rövşən;
-"K'ey guşəmşini-pakdamən!
+"K'ey guşənişini-pakdamən!
 
 Suzi-cigərimdən oldun agah,
 Əhsənt, əhsənt, barəkallah!
@@ -67,14 +67,14 @@ Qəm daminə paybəst olubsan?
 Qan ilə dolubdurur kənarın,
 Nə güldən ola bu laləzarın?
 
-Bağrın gorürəm olubdurur su,
+Bağrın görürəm olubdurur su,
 Nə sərvqədin həvasıdır bu?
 
 Gəl, ağlayalım bu macərayə,
 Bir dəm qoşalım səda-sədayə!"
 
 Çün bir dəm onunla ağladı zar;
-Dərdi-dili-zann etdi izhar.
+Dərdi-dili-zarın etdi izhar.
 
 Əzm eylədi xaki-kuyi-yarə,
 Leylinin evi olan diyarə.

@@ -32,7 +32,7 @@ Haşa ki, bu mürği-tizrəftar
 Azad ola, mən qalanı giriftar.
 
 Gər var İsə qiymətin əda qıl,
-Ondan bunu damdən rəha qıl!
+Ondan bunu damdan rəha qıl!
 
 Əvvəl məni eylə qüssədən şad,
 Ondan bunu dami-qəmdən azad!"
@@ -59,7 +59,7 @@ Bu rəngi-libasi-nilfamın,
 Kim qıldı səni əsiri-matəm?
 
 Gər aşiq isən, sən ey cahangərd,
-Qaçma ki, mənəra səninlə həmdərd.
+Qaçma ki, mənəm səninlə həmdərd.
 
 Bir ləhzə mənimlə həmnişin ol,
 Gəncineyi-razimə əmin ol!

@@ -101,7 +101,7 @@ Mən qərqeyi-bəhri-şövqi-yarəm,
 Bərhəmzədeyi-qəmi-nigarəm,
 
 Ancaq səbəbi-qərarım oldur,
-Arami-dili-figanın oldur.
+Arami-dili-figarım oldur.
 
 Onunla edin bu dərdə mərhəm,
 Urman dəxi özgə kimsədən dəm.
@@ -109,10 +109,10 @@ Urman dəxi özgə kimsədən dəm.
 Dersiz mənə var dilrübalər,
 Leyli kimi çox pəriliqalər...
 
-Billah, deməniz bu hərfı zinhar!
+Billah, deməniz bu hərfi zinhar!
 Aləmdə bir ondan özgə kim var?
 
-Bülbül gül üçün qılanda nale,
+Bülbül gül üçün qılanda nalə,
 Dərdinə dəva olurmu lalə?
 
 Xosrov degiləm ki, mənə dilbər
@@ -136,7 +136,7 @@ Eşq məsti vaqifi-keyfiyyəti-dövran degü!
 Bilmiş ol kim, eşq səhrasında sərgərdan degil.
 
 Hər kim idrak eylər öz keyfiyyəti-halın, hənuz
-Düst rüxsarinə eyni-şövq ilə heyran degil.
+Dust rüxsarinə eyni-şövq ilə heyran degil.
 
 Canı canan ittihadı fariğ eylər cismdən,
 Cismdən agah olan can vasili-canan degil.

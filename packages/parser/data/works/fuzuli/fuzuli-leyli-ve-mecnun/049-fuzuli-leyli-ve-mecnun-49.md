@@ -61,7 +61,7 @@ Yüz yük gühəri-tərü zəri-xüşk.
 Kabini kəsildi nəqdi-canə.
 
 Leyli bu cəfadan oldu agah
-Kim, buldu bəhanna xəzan rah.
+Kim, buldu bəharına xəzan rah.
 
 Ümmidi-gözünə doldu topraq,
 Məqsudi-nihali tökdü yapraq.
@@ -70,7 +70,7 @@ Məqsudi-nihali tökdü yapraq.
 İdbarə mübəddəl oldu iqbal.
 
 Gül istər ikən sataşdı xarə,
-Nur istər ikən tutuşdn narə.
+Nur istər ikən tutuşdu narə.
 
 Əfğan ilə matəm etdi suri,
 Matəmkədə məhfili-süruri.
@@ -87,7 +87,7 @@ Gözdən gedirərdi sürməsin yaş.
 Geysusi çəkərdi şanədən sər,
 Bir bar idi gərdənində gövhər.
 
-Güzguyə kədər verərdi ahı,
+Güzgüyə kədər verərdi ahı,
 Zülmati-xət istəməzdi mahı.
 
 Pabusinə bulmayıb həna dəst,
@@ -280,13 +280,13 @@ Seylabdə san gedərdi xaşak.
 Çün yetdi hərəmsərayə ol mah,
 Dağıldı olan rəfiqü həmrah.
 
-Gül xəivəti oldu səhni-gülzar,
+Gül xəlvəti oldu səhni-gülzar,
 Dur oldu büsatdan xəsü xar.
 
 Bəxt İbni Səfamı etdi agah
 Kim, oldu sənə müsəlləm ol mah.
 
-Ol talibi-gövbəri-yeganə
+Ol talibi-gövhəri-yeganə
 Gövhər həvəsilə girdi kanə,
 
 Nə gördü? Niqab içində bir nur,
@@ -359,7 +359,7 @@ Bir neçə zaman təhəmmül eylə,
 Dərmanın elə, təvəkkül eylə!
 
 Ola ki, müyəssər ola məqsud,
-Səndən açıla bu babİ-məsdud.
+Səndən açıla bu babi-məsdud.
 
 Qət' ola zəbani-tə'ni-düşmən,
 Həm sən yetəsən murada, həm mən.''

@@ -43,7 +43,7 @@ Bimi-qəmü dərdü qüssədən dur.
 Xoşvəqtü nişatməndü dilşad,
 Əğyar təərrüzündən azad.
 
-Hər məhvəşə min fıriştəsurət
+Hər məhvəşə min firiştəsurət
 İxlas ilə olmuş əhli-xidmət.
 
 Sordu ki: "Bular nə mahlərdir?
@@ -65,7 +65,7 @@ Mənzilləri oldu baği-rizvan,
 Çakərləri oldu hurü qılman,
 
 Çün bunda riza verib qəzaya,
-Səbr eylədilər qərnü bəlaya,
+Səbr eylədilər qəmü bəlaya,
 
 Getdikdə cəhani-bivəfadan,
 Qurtuldular ol qəmü bəladan.
@@ -87,7 +87,7 @@ Rəhm eylə ki, sərxoşam ziyadə!
 Xoş qəflət ilə keçirdim əyyam,
 Bilmən ki, nolur işim sərəncam?
 
-Sənnayeyi-ömr getdi əldən,
+Sərmayeyi-ömr getdi əldən,
 Sud etmədim etdigim əməldən.
 
 Fəryad bu cövrdən ki, gərdun
@@ -150,7 +150,7 @@ Hikmətdə vəfadır etdigim cövr.
 Əmma, sən edən əməl xətadır
 Kim, piri-təriqətin həvadır.
 
-Şairtiyə iftixar edibsən,
+Şairliyə iftixar edibsən,
 Kizbi özünə şüar edibsən.
 
 Məcnun dedigin vücudi-kamil
@@ -189,7 +189,7 @@ Bu məsələdə nədir cəvabın?"
 ### Cəvabi-məsələ
 
 Ey tutiyi-bustani-göftar,
-Sərrafı-süxən, Füzuliyi-zar!
+Sərrafi-süxən, Füzuliyi-zar!
 
 Aldanma, əgər sipehri-laib,
 Tə'n itə sənə dedisə kazib.
@@ -203,7 +203,7 @@ Sözdür gühəri-xəzaneyi-dil,
 Can sözdür, əgər bilirsə insan,
 Sözdür ki, deyərlər, özgədir can.
 
-Bİllah, bu yamanmıdır ki, hala
+Billah, bu yamanmıdır ki, hala
 Əmvata söz ilə verdin əhya?
 
 Məcnun ilə Leyliyi qılıb yad,

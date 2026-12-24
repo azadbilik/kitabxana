@@ -33,7 +33,7 @@ Yə'ni məni biqərardəndir,
 Bir sahibi-izzü e'tibarə,
 Yə'ni Məcnuni-dilfigarə.
 
-Ey xakbüsati xarbastər,
+Ey xakbüsati xarbəstər,
 Kami-dili-təngü dideyi-tər!
 
 Hər tə'nə ki, eyləsən rəvadır,
@@ -64,7 +64,7 @@ Gər ibni Səlamə dilfüruzəm,
 Şəm'i-şəbü afitabi-ruzəm,
 
 Qanedir iraqdan ala bir nur,
-Mən ondanü məndətı ol ola dur.
+Mən ondanü məndən ol ola dur.
 
 Dur olsa görər furuğü tabım,
 Olduqda yaxın, çəkər əzabım.
@@ -94,7 +94,7 @@ Bir çeşmə yana olub rəvanə,
 Qüsli-bədən eylərəm bəhanə,
 
 Tənha oluram orada üryan,
-Muyı-sərim eylərəm pərişan,
+Muyi-sərim eylərəm pərişan,
 
 Ayinədə eylərəm nigahi,
 Halın görürəm sənin kəmahi.
@@ -140,17 +140,17 @@ Mə'lumun olur mənim qəmim həm:
 
 ### Bu mürəbbe' Leyli dilindəndir
 
-Giriban oldu rusvalıq əlilə çak, damən həm,
-Mənə rüsvahğımda dustlar tə'n etdi, düşmən həm.
+Giriban oldu rüsvalıq əlilə çak, damən həm,
+Mənə rüsvalığımda dustlar tə'n etdi, düşmən həm.
 Rəhi-eşq içrə can qıldım giriftari-bela, tən həm,
 Bu yetməzmi ki, bir dərd artırırsan dərdimə sən həm?
 
 Əgər tutsam qəmim eldən nihan, səbrü qərarım yox,
-Və gər şərhi-qəmi-pünhanım etsəm, qəmgüsanm yox,
-Əsiri-bəndi-zindanəm, əlimdə ixtiyanın yox,
+Və gər şərhi-qəmi-pünhanım etsəm, qəmgüsarım yox,
+Əsiri-bəndi-zindanəm, əlimdə ixtiyarım yox,
 Bu yetməzmi ki, bir dərd artırırsan dərdimə sən həm?
 
-Olubdur əşki-xunab ilə gülgun çöbreyi-zərdim,
+Olubdur əşki-xunab ilə gülgun çöhreyi-zərdim,
 Yanıbdır atəşi-hicranə cani-dərdpərvərdim,
 Cəfayi-çərxi-kəcrəftar əlindən var min dərdim,
 Bu yetməzmi ki, bir dərd artırırsan dərdimə sən həm?

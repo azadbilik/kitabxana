@@ -25,37 +25,37 @@ Gər can isə xaki-dərgəhindir,
 Vər əql isə saliki-rəhindir.
 
 Mən gülşəni-can içində xarəm,
-Ayineyİ-əqlə bir qübarəm.
+Ayineyi-əqlə bir qübarəm.
 
 Nəm var ki, laf edəm özümden,
-Məhv eylə məııi mənim gözümdən.
+Məhv eylə məni mənim gözümdən.
 
 Ol gün ki, yox idi məndə qüdrət,
 Qıldın mənə qeybətimdə rəğbət.
 
-Can verdinü sahibi-dil etdİn,
+Can verdinü sahibi-dil etdin,
 İdraki-ümurə qabil etdin.
 
 Gər səfheyi-surətə misalim
-Çokməzdi qəza, nolurdu haiim?
+Çəkməzdi qəza, nolurdu halım?
 
 Hala ki, həvaləgahi-cudəm,
-Məqbuli-səadəti-vücudəın,
+Məqbuli-səadəti-vücudəm,
 
 Yüz şükr ki, yox sənə xilafım,
-İnsafım var, var e'tirafim.
+İnsafım var, var e'tirafım.
 
 Öylə degiləm ki, bu aradə
 Sədd ola sülukim e'tiqadə;
 
-Hər lehzə əqidəm ola zail,
+Hər ləhzə əqidəm ola zail,
 Tövhidinə istəyəm dəlail.
 
 Rahi-tələbində biqərarəm,
 Əmma tələbimdə şermsarəm.
 
 Doğru yola getmədim' nə hasil?
-Bir mənzilə yetmədini' nə hasil?
+Bir mənzilə yetmədim nə hasil?
 
 Hər ərsədə hər əsər ki, gördüm,
 Sənsən deyib ol əsər, yügürdüm;
@@ -69,7 +69,7 @@ Mən əqldən istərəm dəlalət,
 Təhqiq yolunda əql netsin,
 Əmavü qərib qanda getsin?
 
-Tövfiq edəsən məgər rəfıqim,
+Tövfiq edəsən məgər rəfiqim,
 Ta səhl ola şiddəti-təriqim.
 
 Gör hirsimi, istəgincə ver kam,
@@ -82,7 +82,7 @@ Dünya nədirü təəllüqati?
 Əndişeyi-mövtdür həyati.
 
 Əmma deməzəm yalandır ol həm,
-Sermenzili-imtohandır ol həm.
+Sərmənzili-imtohandır ol həm.
 
 Billah ki, bu dilfirib mənzil
 Öylə mənə verdi rahəti-dil
@@ -97,7 +97,7 @@ Mən böylə qılırdım e'tibari
 Kim, bunda olur könül qərari;
 
 Bundan dəxi yey məqam olmaz,
-Zövqü bu yerin təmain olmaz.
+Zövqü bu yerin təmam olmaz.
 
 Əmma çü sənindürür bu göftar
 Kim, dünyadan özgə axirət var;
@@ -105,7 +105,7 @@ Kim, dünyadan özgə axirət var;
 Oldur ki, məqami-cavidandır,
 Kami-dilü rahəti-rəvandır.
 
-Göftanna e'tiqad qıldım,
+Göftarına e'tiqad qıldım,
 Ol yaxşıraq olduğunu bildim.
 
 Bildim bu imiş sənin muradın
@@ -120,7 +120,7 @@ Me'raci-kəmalə əzm qılmaq.
 Bu rahdən etmək olmaz ikrah,
 Xoş rahdurur sənə gedən rah.
 
-Əvvəldə çü lütffin oldu mə'lum,
+Əvvəldə çü lütfün oldu mə'lum,
 Axır günü də həm etmə məhrum!
 
 Çün yadi-vüsal edib rəvanım,

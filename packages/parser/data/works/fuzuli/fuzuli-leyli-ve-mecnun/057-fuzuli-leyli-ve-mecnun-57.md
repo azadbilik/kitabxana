@@ -33,7 +33,7 @@ Qaftanına tikdi dürri-məknun.
 Girdaba düşüb səfineyi-mah,
 Qıldı özünə Məcərrədən rah.
 
-Saçıldı Ütaridin rnidadı,
+Saçıldı Ütaridin midadı,
 Artırdı bu sefhəyə savadı.
 
 Zöhrə dağıdıb siyah geysu,
@@ -61,7 +61,7 @@ Gavi-fələk oldu gavi-ənbər,
 Doldurdu cahana ənbəri-tər.
 
 Cövza kəməri mürəssə oldu.
-Gərdun bədəni müfəmmə oldu.
+Gərdun bədəni müləmmə oldu.
 
 Xərçəng qılıb səhər yelin dəf',
 Xasiyyəti verdi zülmətə nəf.
@@ -73,7 +73,7 @@ Geysusinə verdi Sünbülə tab,
 Mişk üstünə tökdü ənbəri-nab.
 
 Mizanı edib fələk tərazu,
-Sərrafı-zəminə çəkdi lö'lu.
+Sərrafi-zəminə çəkdi lö'lu.
 
 Əqrəb buraxıb kəməndi-pürxəm,
 Divi-şəbə qıldı qeydi möhkəm.
@@ -129,7 +129,7 @@ Fehristi-rümuzi-asimani!
 Qəssami-məqasidü mətalib,
 Rəssami-münasibü məratib!
 
-Dərdi-düimin hesabı çoxdur,
+Dərdi-dilimin hesabı çoxdur,
 Səndən özgə dəbir yoxdur.
 
 Bir nameyə dərdimi rəqəm qıl,
@@ -163,7 +163,7 @@ Ta dusta həmnişin olam mən!"
 Nə Tir yetər ona, nə Bəhram.
 
 Tiğ ilə qələmdən oldu nomid,
-Tutdu rehi-barigahi-tövhid.
+Tutdu rəhi-barigahi-tövhid.
 
 Dərgaha tutub rüxi-niyazın,
 Mə'budinə ərzə qıldı razın:
@@ -175,9 +175,9 @@ Ey fərqi-əməl külahduzi,
 Sahibrəqəmi-bərati-ruzi!
 
 Rəhm et məni-zarü binəvayə,
-Dərdi-düimi yetir dəvayə!
+Dərdi-dilimi yetir dəvayə!
 
-Leyliyi sən eyfədin pərivəş
+Leyliyi sən eylədin pərivəş
 Kim, cana cəmah urdu atəş.
 
 Sən qıldın onu bəlayi-aləm,
@@ -229,7 +229,7 @@ Kim, kimsəyə ol olub müyəssər,
 Kimsə mənə olmaya bərabər.
 
 Görmək rüxün olmaz olsa məqdur,
-Xunbar gozümdə olmasın nur.
+Xunbar gözümdə olmasın nur.
 
 Zövqi-ələmi olursa nayab,
 Məcruh tənimdə olmasın tab.
@@ -237,7 +237,7 @@ Məcruh tənimdə olmasın tab.
 ### Bu qəzəl Məcnuni-həzin dilindəndir
 
 Ya Rəb, kəmali-mərtəbeyi-Mustəfa həqi!
-Sidqü səfayt-silsileyi-ənbiya həqi!
+Sidqü səfayi-silsileyi-ənbiya həqi!
 
 Səndən yetər vəlilərə tə'yidü iqtidar,
 Sən müqtədayi-aləm edən rəhnüma həqi!
@@ -252,7 +252,7 @@ Lütfündəki lətafəti-feyzü rəca həqi!
 Mə'şuqə aşiq etdiyi mehrü vəfa həqi!
 
 Leylidə zahir eylədigin feyzi-hüsn üçün,
-Məcnuna verdigin qəmü dərdü bəta həqi!
+Məcnuna verdigin qəmü dərdü bəla həqi!
 
 Fəqrü fəna səadəti lütf et Füzuliyə,
 Onda olan səadəti-fəqrü fəna həqi!
@@ -488,7 +488,7 @@ Aşiqligini həm etdin izhar.
 Aşiq der imiş mənə xəlayiq,
 Görmən buna həm özümü layiq.
 
-Mən naqisəm, ey harifi-qabü,
+Mən naqisəm, ey hərifi-qabil,
 Sənsən rəhi-eşq içində kamil.
 
 Təhsin ki, yeganeyi-zəmansan,

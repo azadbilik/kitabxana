@@ -37,7 +37,7 @@ Məcnundan olanda dur Leyli
 Kəsmişdi təəllüqün cahandan,
 Qət'i-nəzər eyləmişdi candan.
 
-Bir fösl ki, dəsti-qarəti-dey,
+Bir fəsl ki, dəsti-qarəti-dey,
 Gülzar büsatın eylədi tey,
 
 Matəmkədə oldu ərseyi-bağ,
@@ -49,7 +49,7 @@ Məcnun kimi şaxi-ərğəvan ur.
 Rənci-yərəqandan oldu əşcar
 Lərzanü zəifü zərdrüxsar.
 
-Söndü gülü laləniıı çırağı,
+Söndü gülü lalənin çırağı,
 Sərsər yeli zülmət etdi bağı.
 
 Gül bimi-təərrüzi-həvadan,

@@ -40,7 +40,7 @@ Suzi-cigərim kəbabdən sor.
 Tutsan əlini məni-fəqirin,
 Həqq ola həmişə dəstgirin.
 
-Mən şairi-Musiyi kəlamənı,
+Mən şairi-Musiyi kəlaməm,
 Sahirlərə mö'cüzi-təmaməm.
 
 Mən sahiri-Babili nəjadəm,

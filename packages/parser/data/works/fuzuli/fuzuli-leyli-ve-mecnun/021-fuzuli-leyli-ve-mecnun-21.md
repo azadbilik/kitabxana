@@ -28,7 +28,7 @@ Məcnun kimi etdi ahü nalə.
 Səhralərə tutdu seyltək üz,
 Vadilərə açdı çeşmətək göz,
 
-Çox aradı, gəzdi hər məkam,
+Çox aradı, gəzdi hər məkanı,
 Bulunmadı oğlunun nişanı.
 
 Ta aqibət ol şikəstəhali
@@ -92,7 +92,7 @@ Mən böylə kəmalə tutmazam guş,
 Leyli sözü söylə, yoxsa xamuş!"
 
 Dedi: "Mənəm atan, ey bəlakəş,
-Mən səngi-məlamətəm, sən aləş!"
+Mən səngi-məlamətəm, sən atəş!"
 
 Dedi: "Nədir, atə, yoxsa anə?
 Leyli gərək, özgədir fəsanə".
@@ -109,11 +109,11 @@ Lə'li tələbində dürfəşandır".
 Məcnun ki, eşitdi Leyli adın,
 Sandı ki, fələk verər muradın.
 
-"Lobbeyk" deyib ayağə durdu,
+"Ləbbeyk" deyib ayağə durdu,
 Ol Kə'beyi-məqsədə üz urdu.
 
 Pir ilə cəvani-dilşikəstə,
-Gəldi evə düfigarü xəstə.
+Gəldi evə dilfigarü xəstə.
 
 Başında həvayi-vəsli-Leyli,
 Nə ata qəmi, nə ana meyli.

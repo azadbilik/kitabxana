@@ -16,13 +16,13 @@ status: DRAFT
 Ey xameyi-sərkəşi-səbükxiz,
 Vəqt oldu ki, olasan gühərriz!
 
-Mon acizəmü bıı əmr müşkil,
+Mən acizəmü bu əmr müşkil,
 İmdad dəmidir, olma qafil!
 
-Asari-mürüvvət eyiə izhar,
-Bir təprən, əgər mürüwətİn var!
+Asari-mürüvvət eylə izhar,
+Bir təprən, əgər mürüvvətin var!
 
-Sən qıl hünori, mon alayım ad,
+Sən qıl hünəri, mən alayım ad,
 Sən çək ələmi, mən olayım şad.
 
 Çün nəxli-hədiqeyi-hünərsən,
@@ -38,12 +38,12 @@ Yetməzmi sənə əmiri-kamil,
 Sərdari-zəmanə, Veysi-adil?
 
 Ol bəhri-ətavü kani-əltaf
-Kim, şə'niııo gəldi ədlii insaf.
+Kim, şə'ninə gəldi ədlü insaf.
 
 Sərdari-müəzzəmü mükərrəm,
 Cananeyi-mülkü cani-aləm.
 
-Zatında ormn həmişə mövcud
+Zatında onun həmişə mövcud
 Elmü ədəbü şücaətü cud.
 
 Ədlindən əgər təraneyi-çəng
@@ -56,7 +56,7 @@ Hüsni-ədəb ilə eylə mö'tad,
 Yanında nə vəqt qılsalar yad,
 
 Ol sözü deməz ki, ola təkrar,
-Ta yetməyə sayəsmdə azar.
+Ta yetməyə sayəsində azar.
 
 Üslubi-şücaət üzrə mahir,
 Xurşidsifət cahanda zahir.
@@ -86,7 +86,7 @@ Ta ruzi-əbəd bunu məqam et,
 Bidəğdəğə işrəti-müdam et!
 
 Billah ki, degil yaman əsər bu,
-Gər adisə müddəa yetər bu.
+Gər ad isə müddəa yetər bu.
 
 Mən kim, sənə olmuşam sənaxan
 Sultan Veysə necə ki, Səlman.

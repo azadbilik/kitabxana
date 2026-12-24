@@ -15,7 +15,7 @@ order: 62
 sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=193'
 status: DRAFT
 ---
-Çün büdi kim olduğunu Leyli,
+Çün bildi kim olduğunu Leyli,
 Rüxsarına axdı əşk seyli,
 
 Giryan dedi: "Ey gözüm çırağı!
@@ -43,7 +43,7 @@ Dəryayi-təhəyyürə olub qərq,
 Əğyardan etmədim səni fərq.
 
 Mə'zur tut, ey sənəm, bu halım,
-Tə'n eyləmə, vermə infıalım.
+Tə'n eyləmə, vermə infialım.
 
 Sənsiz mən idim şikəstəxatir,
 Yüz şükr, sənə yetişdim axir.
@@ -57,7 +57,7 @@ Bəxtim yuxudan məgər oyandı?
 Ey dil ki, edərdin ahü nalə,
 Daim nigəran olub vüsalə,
 
-Ha, dövləti-vəslü zövqİ-didar!
+Ha, dövləti-vəslü zövqi-didar!
 Billah, dəxi etmə naləvü zar!
 
 Ey didə, töküb sirişki-gülgun
@@ -72,7 +72,7 @@ Görmək diləyib həmişə yarı,
 Yetdin ona, gəl, çıx indi təndən,
 Get yarə, kəs ixtilatı məndən".
 
-Dərdini deyirkən ol pənzad
+Dərdini deyirkən ol pərizad
 Suz ilə bu şe'ri etdi bünyad:
 
 ### Bu qəzəl Leyli dilindəndir
@@ -92,7 +92,7 @@ Kimdə gördü dərd kim, ol dərdə dərman etmədi?
 Səbr yoxdur mərdümi-aləmdə, vərnə ruzigar
 Qansı müşküldür ki, tədric ilə asan etmədi?
 
-Tutdu seylabi-dü çeşmim yerüzün, əmraa xoşa
+Tutdu seylabi-dü çeşmim yerüzün, əmma xoşa
 Kim, binasın səbrimin ol seyl viran etmədi.
 
 Eşq sövdasında sud etdin mətai-vəsldən,

@@ -73,7 +73,7 @@ Vəhşi nə bilir sənin məqamın?
 Həmcinslərindən istə kamın!
 
 Hal əhlisən, istə əhli-hali,
-Səbralərə düşmə laübali.
+Səhralara düşmə laübali.
 
 Dövlət diləsən, hümaden istə,
 Gənc istəsən, əjdəhadən istə!

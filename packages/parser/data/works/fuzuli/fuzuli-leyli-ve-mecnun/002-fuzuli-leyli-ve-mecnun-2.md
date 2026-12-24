@@ -23,7 +23,7 @@ Vəş-şükrü lisahibil-mərahim.
 Və hüvəl-əzəliyyü fil-bidayət,
 Və hüvəl-əbədiyyü fin-nəhayət.
 
-Qəd şaə bi-sünihi-bəyanülı,
+Qəd şaə bi-sünihi-bəyanüh,
 Ma əzəmə fil-bəqai-şənüh.
 
 Sübhanəllahi-zəhi Xudavənd,
@@ -35,8 +35,8 @@ Gövhərkeşi-silki-nəsli-Adəm.
 Sərrafi-cəvahiri-həqaiq,
 Kəşşafi-qəvamizü dəqaiq.
 
-Peydakoni-hər nəan ki, başəd,
-Ponhankoni-hər oyan ki, başəd.
+Peydakoni-hər nihan ki, başəd,
+Ponhankoni-hər əyan ki, başəd.
 
 Memari-binayi-afəriniş,
 Sirabkoni-riyazi-biniş.

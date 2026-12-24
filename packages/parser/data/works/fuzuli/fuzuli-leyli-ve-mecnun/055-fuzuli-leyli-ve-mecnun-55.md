@@ -109,7 +109,7 @@ Bir neçə gün olmadım rəfiqin.
 Feyzin mənə olmadı müyəssər,
 Sən xeyr dedin, mən eylədim şər.
 
-Cövr ilə sənə cöfalar etdim,
+Cövr ilə sənə cəfalar etdim,
 Yanlış vardım, xətalar etdim.
 
 Ey dövlətim, olma dur məndən!
@@ -139,7 +139,7 @@ Dünyada səni mən eylədim zar,
 Yaxdın məni atəşi-cəfaya!
 Saldın qəmü möhnətü bəlaya!
 
-Sən məyü-fəraqü rahət etdin,
+Sən meyli-fəraqü rahət etdin,
 Bir küncü tutub fərağət etdin!
 
 Kim eylədi həll müşkilatın?
@@ -171,22 +171,22 @@ Mə'şuq edər əhli-eşqi kamil.
 Olmaz isə eşq, hüsn olur xar,
 Eşq ilədir əhli-husna bazar.
 
-Məcnun idi sam'i-məclisafruz,
-Leyli ona atəşi-cigarsuz.
+Məcnun idi şəm'i-məclisəfruz,
+Leyli ona atəşi-cigərsuz.
 
 Məcnun idi cami-rahətəfza,
-Leyli ona badeyi-müsaffa.
+Leyli ona badeyi-müsəffa.
 
 Leylidən idi kamali-Məcnun,
 Hüsn ila olurdu eşqi əfzun.
 
-Macnundan idi cəmali-Leyli,
+Məcnundan idi cəmali-Leyli,
 Eşq idi edən camala meyli.
 
-Bir gün Macnuni-dilşikəstə
+Bir gün Məcnuni-dilşikəstə
 Səhrada gəzirdi zaru xəstə,
 
-Bir səhfədə gördü iki peykər,
+Bir səfhədə gördü iki peykər,
 Leyli Məcnun ilə müsavvar.
 
 Məhv eylədi nəqşi-dilsitanın,
@@ -198,7 +198,7 @@ Sordular ona həqiqəti-hal:
 Dedi: "Bizə birdürür həqiqət,
 Birlikdə yaraşmaz iki surət.
 
-Olmaq gərək ahli-danış agah
+Olmaq gərək əhli-danış agah
 Kim, biz ikilikdəniz munəzzəh".
 
 Sail dedi: "Bu degilmidir ar

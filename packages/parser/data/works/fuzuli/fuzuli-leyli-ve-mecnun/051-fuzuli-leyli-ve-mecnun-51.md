@@ -18,7 +18,7 @@ status: DRAFT
 "Dibaçeyi-namə nami-Mə'bud,
 Qəyyumü qədimü həyyü mövcud.
 
-Ol perdəkəşi-hicabi-əsrar
+Ol pərdəkeşi-hicabi-əsrar
 Kim, aləmi yoxdan eylədi var.
 
 Gün güzgüsün eyləyən mücəlla,
@@ -51,7 +51,7 @@ Kim, eylədin onda şəm' rövşən?
 İncitdimi dərdi-dil məzacın
 Kim, oldu təbibə ehtiyacın?
 
-Pəjmürdəmi oldu sərvi-dücu
+Pəjmürdəmi oldu sərvi-dilcu
 Kim, cəhdlə vermək İstədin su?
 
 Bədxahını etdi qəsdi-gülzar
@@ -102,7 +102,7 @@ Açılsa bir özgə yar iləndir.
 Əslində tikan çəkər əzabın,
 Fəslində həkim alır gülabın.
 
-Ey arizuyi-dili-figanın,
+Ey arizuyi-dili-figarım,
 Qəhri çoxü mehri az nigarım!
 
 Ey adı olan vəfada məzkur,
@@ -145,7 +145,7 @@ Bir özgəyə bağladın iradət,
 Hər kimə ki, baxdın, oldu məcnun.
 
 Mən kim, kəsəyin derəm səlamı,
-Səndən çakəyin bu intiqamı,
+Səndən çəkəyim bu intiqamı,
 
 Tutmaq dilərəm sənin kimi yar,
 Əmma əcəb, ər sənin kimi var?!
@@ -178,7 +178,7 @@ Məqsuduna yetdigin mübarək!
 Bu xeyr işi eyləyəndə bünyad,
 
 Çox zövq ilə çəkdim intizarı
-Kim, yad edesən məni-figan.
+Kim, yad edəsən məni-figan.
 
 Sən xud demədin ki, bir qulum var,
 Boynunda təriq ilə yolum var.
@@ -291,7 +291,7 @@ Nə nüsxeyi-Əmrü Zeyddir bu.
 Çün nameyə qaldı bir nəzarə,
 Can kisvətin etdi parə-parə.
 
-Ol feyzi bilib özünə iqbat,
+Ol feyzi bilib özünə iqbal,
 Göz mərdümünə buyurdu filhal
 
 Kim, dürr ala bəhri-çeşmi-tərdən,
@@ -307,4 +307,4 @@ Fəhm etdi məaniyü ibarət,
 Bildi nəyədir olan işarət.
 
 Canına qılıb itab tə'sir,
-Ol namə cəvabın etdi təhxir.
+Ol namə cəvabın etdi təhrir.

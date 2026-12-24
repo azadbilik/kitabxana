@@ -25,7 +25,7 @@ Sanma məni-zardən betərsən!
 Bəhs etmə mənimlə ruzi-hicran!
 
 Fəryad qılıb dəmi-səhərgah,
-Əflakə çəkəndə şö'leyİ-ah,
+Əflakə çəkəndə şö'leyi-ah,
 
 Seylabi-sirişk edəndə cari,
 Gəl gör məni-zari-biqərari!
@@ -76,7 +76,7 @@ Tut kim, xəsü xari-rəhgüzarəm,
 Torpaq kimi yolunda xarəm.
 
 Xurşudi-cəmalın, ey məhi-növ,
-Toprağa nola buraxsa pertöv?
+Toprağa nola buraxsa pərtöv?
 
 Barani-vüsalın, ey düri-nab,
 Qılsa xəsü xarı nola sirab?
@@ -111,8 +111,8 @@ Bir dəm mənə olsa idi hasil,
 Geysuyi-müsəlsəlü girehgir
 Boynumda gər olmasaydı zəncir,
 
-V'ə bağlamayaydı bəndi-xəlxal
-Qeyd ilə əyağımı məhü sal,
+V'ər bağlamayaydı bəndi-xəlxal
+Qeyd ilə ayağımı məhü sal,
 
 Eyb ilə çəkilməsəydi adım,
 Billah, bu idi həmin muradım

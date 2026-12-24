@@ -66,13 +66,13 @@ Məhbubü mey ilə bəsləyən can
 Sanma olur əhli-əqlü iman!
 
 Əqlimi olur müdam məstin?
-İmani olurmu bütpərəsin?
+İmani olurmu bütpərəstin?
 
 Şe'rə həvəs etmə kim, yamandır,
-Yaxşı deselər onu, yalandır!
+Yaxşı desələr onu, yalandır!
 
 Hala qıla gör kəmal hasil,
-Fövt etmə məcal, gəzmə qafıl!
+Fövt etmə məcal, gəzmə qafil!
 
 Ey baği-ümidimiz nihali,
 Qılma bizi nəng payimali!
@@ -80,23 +80,23 @@ Qılma bizi nəng payimali!
 Məhbub həm istəsən, kəm olmaz,
 Biz kim, səniniz, sənə qəm olmaz.
 
-Vardır bu həşəmdə rain qəbilə,
+Vardır bu həşəmdə min qəbilə,
 Hor taifə içrə min cəmilə.
 
 Bir-bir qılalım qamu sənə ərz,
 Yetsin yerinə bizə olan fərz.
 
-Bir sərvi-səhiqədii səmənbər T
-əzvicini edəlim müqərrər,
+Bir sərvi-səhiqədü səmənbər
+Təzvicini edəlim müqərrər,
 
-Tə'yin edəlİm sənə məhü sal,
+Tə'yin edəlim sənə məhü sal,
 Sərf eyləyə bildigincə əmval.
 
 Sən tutma həmin təriqi-vəhşət,
 Qət'i-nəsəb eyləmə əmanət!
 
-Bizdən bu nəsihəti qəbııl et!
-Hər ləhzo bizi, yetər məlul et!
+Bizdən bu nəsihəti qəbul et!
+Hər ləhzə bizi, yetər məlul et!
 
 Üşşaq sefahətin qılıb yad,
 Bu şe'ri nə xoş demiş bir ustad:
@@ -104,7 +104,7 @@ Bu şe'ri nə xoş demiş bir ustad:
 ### Qəzəli-ustad
 
 Can vermə qəmi-eşqə ki, eşq afəti-candır,
-Eşq afəti-can olduğu məşhuri-cabandır!
+Eşq afəti-can olduğu məşhuri-cahandır!
 
 Sud istəmə sövdayi-qəmi-eşqdə hərgiz
 Kim, hasili-sövdayi-qəmi-eşq ziyandır!
@@ -119,7 +119,7 @@ Eşq içrə əzab olduğun ondan bilirəm kim,
 Hər kimsə ki, aşiqdir, işi ahü fəğandır!
 
 Yad etmə qara gözlülərin mərdümi-çeşmin,
-Mərdüra deyib aldanma kim, içdikləri qandır!
+Mərdüm deyib aldanma kim, içdikləri qandır!
 
 Gər dersə Füzuli ld: "Gözəllərdə vəfa var",
 Aldanma ki, şair sözü, əlbəttə, yalandır.

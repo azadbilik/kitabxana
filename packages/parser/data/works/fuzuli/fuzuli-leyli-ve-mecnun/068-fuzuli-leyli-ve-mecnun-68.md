@@ -74,7 +74,7 @@ Faş etdi anayə gizli razın:
 Şəm'i-əməlim ziyası ana!
 
 Qəm gizləmək ilə canə yetdim,
-Ta mümkün idi, təhəramül etdim.
+Ta mümkün idi, təhəmmül etdim.
 
 Hala ki, müqərrər oldu getmək,
 Fərz oldu bu sirri zahir etmək.
@@ -94,7 +94,7 @@ Keçdi həvəsilə ruzigarım.
 Çox arizu eylədim cəmalın,
 Bir dəm görə bilmədim vüsalın.
 
-Hala gedirəm könüldə süzi,
+Hala gedirəm könüldə suzi,
 Əldən nə gəlir, bu idi ruzi.
 
 Ancaq degiləm məni-pərişan
@@ -125,7 +125,7 @@ Mən dari-bəqaya əzm edəndə,
 Dünyaya vida edib gedəndə,
 
 Mənsiz çəkib ahlar, fəğanlar
-Səhraləra düşdügün zamanlar
+Səhralara düşdügün zamanlar
 
 Düşsə yolun ol olan diyara,
 Ərzi-qəmim eylə ol figara.
@@ -172,17 +172,17 @@ Bismillah, əgər iradətin var!"
 Yad eylədi yari mehribanın,
 Vəsl arzusu ilə verdi canın.
 
-Kimdir ki, cabanda fani olmaz?
-Dövri-fələkin amani olmaz!
+Kimdir ki, cahanda fani olmaz?
+Dövri-fələkin amanı olmaz!
 
 Dünya yedi başlı əjdəhadır,
 Əndişeyi-ülfəti xətadır.
 
 Hər lütfünədir dəfinə min qəhr,
-Hər şəhdinədir qərinə min zəbr.
+Hər şəhdinədir qərinə min zəhr.
 
 Dövran üzərindədir zəmanə,
-Əlbəttə, galən gedər cəhanə.
+Əlbəttə, gələn gedər cəhanə.
 
 Ərbabi-zəmanəyə verib pənd,
 Bu şe'ri nə xoş demiş xirədmənd:

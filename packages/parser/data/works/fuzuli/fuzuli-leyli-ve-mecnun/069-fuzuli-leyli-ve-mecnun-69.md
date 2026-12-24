@@ -68,14 +68,14 @@ Tə'nə sözün etdi Zeydə bünyad:
 Netdim sənə qəsdi-canım etdin?!
 Qəsdi-dili-natəvanım etdin!
 
-Qıydın məni-zarii natəvana,
+Qıydın məni-zarü natəvana,
 Urdun sitəm atəşini cana.
 
 Zəhr idi məgər bu verdigin cam
 Kim, mərg pəyamın etdi e'lam?
 
 Bir murçəyə nədir bu kinə,
-Fulada döyərmi abiginə?
+Fulada dözərmi abiginə?
 
 Tə'siri-sitəmdən ictinab et,
 Barı bu günaha bir səvab et!
@@ -128,7 +128,7 @@ Həm sən içdin bu camı, mən həm.
 Məst etdi məgər səni bu badə
 Kim, bəzmdə durmadın ziyadə?
 
-Bir nadirə şərn' idin şəbəfruz,
+Bir nadirə şəm' idin şəbəfruz,
 Düşdü sənə zövqi-eşqdən suz,
 
 Bir neçə zaman əgərçi yandın,
@@ -143,7 +143,7 @@ Həmrahı qoyub gedərmi həmrah?
 Əflaka təfaxür eylə, ey xak
 Kim, oldu rəfiqin ol düri-pak!
 
-Zülflinə müariz olma, ey mar,
+Zülfinə müariz olma, ey mar,
 Kim, onda müqimdir dili-zar!
 
 Xalına təərrüz etmə, ey mur,
@@ -170,7 +170,7 @@ Qıl pərdeyi-e'tibarımı çak!
 Rəf et, nə isə arada hail,
 Eylə məni ol nigara vasil!
 
-Təklifİ-vüsal edər mənə yar,
+Təklifi-vüsal edər mənə yar,
 Bir xəlvətə kim, yoxdur əğyar.
 
 Mən getməmək eyləsəm, xətadır,
@@ -203,10 +203,10 @@ Fani olmaq istərəm, yə'ni bəlayi-dəhrdən
 Rahəti-cismi-zəifü cani-əfgar istərəm.
 
 Nola gər qılsam şəbi-hicran təmənnayi-əcəl,
-Neyləyim, çoxdur qəmim, dəf'inə qəraxar istərəm.
+Neyləyim, çoxdur qəmim, dəf'inə qəmxar istərəm.
 
 Çün bəqa bəzmindədir dildar, mən həm durmazam
-Bu fəna deyrində, bəzrai-vəsli-dildar istərəm.
+Bu fəna deyrində, bəzmi-vəsli-dildar istərəm.
 
 Ey Füzuli, istəməz kimsə rizasilə fəna,
 Mən ki, bundan özgə bilmən çarə, naçar istərəm.
@@ -234,13 +234,13 @@ Bu dairədir məqami-heyrət.
 Guya ki, əlində idi canı,
 Daim gözədirdi ol zəmanı,
 
-Çün dövr ilə yetdi ol zəmana,
+Çün dövr ilə yetdi ol zəmanə,
 Ondan bir icazət oldu cana.
 
 Hər necə ki, var idi nigarı,
 Aləmdə idi onun qərarı,
 
-Çün qıldı nigan tərki-aləm,
+Çün qıldı nigarı tərki-aləm,
 Bu aləmi tərk qıldı ol həm.
 
 Çün gördü bu halı Zeydi-qəmnak,
@@ -264,7 +264,7 @@ Dəfn etməgin etdilər müqərrər.
 Qüsl eyləyibən təni-nizarın,
 Dildarının açdılar məzarın.
 
-Qoydular onu həm ol mazara,
+Qoydular onu həm ol məzara,
 Qəmnak yetişdi qəmküsara.
 
 Ruh oldu fələkdə ruha həmraz,
@@ -273,8 +273,8 @@ Tən oldu tən ilə yerdə dəmsaz.
 Rəf oldu təəllüqati-hail,
 Mətlubuna talib oldu vasil.
 
-Bir bəzm iki şaha məhfıl oldu,
-Bir bürc iki maha mənzü oldu.
+Bir bəzm iki şaha məhfil oldu,
+Bir bürc iki maha mənzil oldu.
 
 Qəbr üstünə qoydular nişanə,
 Faş oldu bu macəra cəhanə.

@@ -30,7 +30,7 @@ Büt ziybli Zeynəb adlı yarə.
 Çəkmişdi məhəbbətin cəfasın,
 Görmüşdü məlamətin bəlasın.
 
-Ol aşiqi-müstəməndi-məhzum
+Ol aşiqi-müstəməndi-məhzun
 Eylərdi həmişə meyli-Məcnun,
 
 Söylərdi ona kəmali-eşqin,
@@ -57,7 +57,7 @@ Bitaqətü biqərar olubsan?!
 Əqrəbdə idi bu gün məgər mah,
 K'etdin bu yana əziməti-rah?
 
-Qandan bu küdurət oldu hasis?
+Qandan bu küdurət oldu hasil?
 Noldu səbəbi-məlaləti-dil?"
 
 Zeyd ol xəsi-xüşkə urdu atəş,
@@ -91,4 +91,4 @@ Xamə kimi yaş töküb dəmadəm,
 Namə kimi qamətin qılıb xəm,
 
 Yazdı alıban əlinə xamə,
-Dildarma bir itabnamə.
+Dildarına bir itabnamə.

@@ -40,7 +40,7 @@ Pünhan baxıban ol afitabə,
 Məcnun yenə gəldi bu xitabə:
 
 "K'ey xali-siyahı göz səvadı,
-Can arizusn, könül muradı!
+Can arizusu, könül muradı!
 
 Gər bağlı isə gözüm rəvadır;
 Sərçeşmeyi-ləcceyi-bəladır.

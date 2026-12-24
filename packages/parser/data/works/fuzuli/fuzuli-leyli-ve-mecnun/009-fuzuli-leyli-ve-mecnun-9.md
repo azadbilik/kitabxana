@@ -32,7 +32,7 @@ Sən ver badə, mən eyləyim nuş,
 Mən nəzm oxuyum, sən ona tut guş!
 
 Bir dövrdəyəm ki, nəzm olub xar,
-Əş'ar bulub kəsadi-os'ar.
+Əş'ar bulub kəsadi-əs'ar.
 
 Ol rütbədə qədri-nəzmdir dun
 Kim, küfr oxunur kəlami-mövzun.
@@ -53,7 +53,7 @@ Yoxdur bir mülk bu zamanda
 Kim, nəzm rəvacı ola onda:
 
 Nə Hind, nə Fars, nə Xorasan,
-Nə Rumü Əcərn, nə Şamü Şirvan.
+Nə Rumü Əcəm, nə Şamü Şirvan.
 
 Olsaydı birində bir süxənsənc,
 Əlbəttə, əyan olurdu ol gənc.
@@ -76,7 +76,7 @@ Biizzətü e'tibar ola nəzm,
 Mən müntəzirəm verəm rəvacın,
 Bimar isə, eyləyəm əlacın.
 
-Ol nəfyi-kemali-hikmət eylər,
+Ol nəfyi-kəmali-hikmət eylər,
 Lazım bilirəm xəsarət eylər.
 
 Tə'miri-xərabə qalibəm mən,
@@ -87,8 +87,8 @@ Tə'miri-xərabə qalibəm mən,
 Saqi, mədəd et ki, dərdməndəm!
 Qəm silsilesinə paybəndəm.
 
-Qem dəf inə cami-mey dəvadır,
-Tədbİri-qəm eyləmək rəvadır.
+Qəm dəf'inə cami-mey dəvadır,
+Tədbiri-qəm eyləmək rəvadır.
 
 Səndən nə inayət olsa vaqe,
 Fikr etmə ki, məndə ola zaye.
@@ -105,7 +105,7 @@ Bimunisü yarü qəmküsarəm.
 Ol bir neçə həmdəmi-müvafiq,
 Yə'ni şüərayi-dövri-sabiq
 
-Tədrİc ilə gəldilər cəhanə,
+Tədric ilə gəldilər cəhanə,
 Tə'zim ilə oldular rəvanə.
 
 Dövran oları müəzzəm etdi,
@@ -144,7 +144,7 @@ Zəbti-nəsəqi-kəlami-mövzun.
 Naçar tutub təriqi-namus,
 Rahətdən olub müdam mə'yus,
 
-Əhdi sözə üstüvar qıldıra,
+Əhdi sözə üstüvar qıldım,
 Əş'ar demək şüar qıldım.
 
 Çün xəlqə xilafi-müddəayəm,

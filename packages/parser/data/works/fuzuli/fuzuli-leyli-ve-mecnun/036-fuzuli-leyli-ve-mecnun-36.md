@@ -39,7 +39,7 @@ Pambıq yenilər ona dəmadəm.
 Səbzə gülə verdi mişk bacın,
 Gül səbzəyə mülkünün xəracın.
 
-Xoş rəng ilə yığdılar təcəmmüt,
+Xoş rəng ilə yığdılar təcəmmül,
 Firuzəvü lə'lü səbzəvü gül.
 
 Dərk eylədi qönçə rəmzü iyma,
@@ -82,7 +82,7 @@ Sərf etdi şükufətək dirəmlər,
 Cəm' eylədi nazənin sənəmlər,
 
 Səhrayə çıxardı ol nigarı,
-Qıldı gülə ərz növbahan,
+Qıldı gülə ərz növbaharı,
 
 Ta qüssəvü qəmdən ola azad,
 Bir dəm gülə, oynaya, ola şad.

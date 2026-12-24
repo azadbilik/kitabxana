@@ -16,7 +16,7 @@ previousSlugs:
 status: DRAFT
 ---
 Ey munisi-əhli-zövq yadın,
-Əbvabi-oraəl kilidi adın!
+Əbvabi-əməl kilidi adın!
 
 Ey gənci-əta tilismi ismin,
 Sən gənci-nihan, cahan tilismin!
@@ -61,7 +61,7 @@ Ey cümlə cahan sənə rizacu,
 Səndən xali, səninlə məmlu!
 
 Ey şəm'i-əzəl fitiləsuzi!
-Bəzmi-əbəd əncümənffiruzi!
+Bəzmi-əbəd əncümənfüruzi!
 
 Ey şirkü şərikdən münəzzəh,
 Sirri-əzəlü əbəddən agəh!
@@ -75,32 +75,32 @@ Nə şükr ola sün'ünə müqabil?
 Fitrət rəqəmin çəkən zamanda,
 Həqqa ki, bir əmri-"kün fəkanda";
 
-Höktn etdin ki, nə ola əhval,
-Nə vəz' ilə çizgİnə məhü sal.
+Hökm etdin ki, nə ola əhval,
+Nə vəz' ilə çizginə məhü sal.
 
 Dövran nə zamanda ola axir,
-Hər dövranda nə oia zahir.
+Hər dövranda nə ola zahir.
 
-Necə ola fərdi-ııosü-Adəm,
+Necə ola fərdi-nəsli-Adəm,
 Hər fərdi onun nə edə hər dəm.
 
-Əşyaya çox etmozəm təhəyyür,
-Səndəıı yanadır həmin təfəkkür.
+Əşyaya çox etməzəm təhəyyür,
+Səndən yanadır həmin təfəkkür.
 
 Əşya əcəb olmaz olsa zahir,
 Çün var sənin kimi məzahir,
 
-Ərama çü sənə qədimdir zat,
-İdrak sonə yetərmi, heyhat!
+Əmma çü sənə qədimdir zat,
+İdrak sənə yetərmi, heyhat!
 
 İdrakimizə kəmali-heyrət,
-Tövhidinə bəsdürür dəlalet.
+Tövhidinə bəsdürür dəlalət.
 
 Əndişeyi-zat qılmaq olmaz,
 Bilmək bu yetər ki, bilmək olmaz.
 
 Ol dəm ki, urub binayi-möhkəm,
-Çəkdin rəqəmİ-nizami-alom,
+Çəkdin rəqəmi-nizami-aləm,
 
 Həqqa ki, xoş intizam verdin,
 Arayişini təmam verdin.
@@ -112,7 +112,7 @@ Bir növ ilo eylədin mühəyya
 Kim, gəldi qüsurdan mübərra.
 
 Əşyadə əgərçi raz çoxdur,
-Ol kim ola razm onda yoxdur.
+Ol kim ola razın onda yoxdur.
 
 Əşya necə səndən olsun agah,
 Əlqüdrətü vəl-bəqaü lillah.1

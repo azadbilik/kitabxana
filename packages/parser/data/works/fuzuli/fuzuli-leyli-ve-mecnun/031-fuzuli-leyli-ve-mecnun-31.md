@@ -17,7 +17,7 @@ Saqi, mütəəllimi-xumarəm,
 Müştaqi-şərabi-xoşgüvarəm!
 
 Üftadəligim gör, etmə ehmal,
-Rəhm et, bir eyağ ilə əlira al!
+Rəhm et, bir eyağ ilə əlim al!
 
 İzhar qılıb səfayi-məşrəb,
 Bu bəzmi çü eylədin mürəttəb,
@@ -26,7 +26,7 @@ Bəzm əhlinə növbət ilə ver cam,
 Həm xas riayət eylə, həm am!
 
 Məcnunə həmin şərab tutma,
-Leyliyi kİ, əsldir unutma!
+Leyliyi ki, əsldir unutma!
 
 Dehqani-fəsihi-farsizad
 Bu gülşənə böylə dikdi şümşad
@@ -85,7 +85,7 @@ Gər riştəyə çəksələrdi gövhər,
 Ol dəxi çəkərdi eyləyib rəşk,
 Tari-bədəninə gövhəri-əşk.
 
-Məcnundan idi cürtuni əfzun,
+Məcnundan idi cünuni əfzun,
 "Leyli" deyənə deyərdi "Məcnun!"
 
 Dünlər ki, gedib yanından ol cəm',

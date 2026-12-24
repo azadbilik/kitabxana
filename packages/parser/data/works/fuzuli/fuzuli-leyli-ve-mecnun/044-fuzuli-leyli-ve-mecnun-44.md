@@ -16,7 +16,7 @@ sourceNote: 'https://anl.az/el/f/fm_e2.pdf#page=123'
 status: DRAFT
 ---
 Çün tiğ çəkib mübarizi-Rum,
-Şam əhlini etdi əmrə məbkum,
+Şam əhlini etdi əmrə məhkum,
 
 Fəth oldu sipahi-türkə mənsub,
 Oldu ərəbin sipahı məğlub.

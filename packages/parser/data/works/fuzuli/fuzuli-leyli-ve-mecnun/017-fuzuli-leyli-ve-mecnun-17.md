@@ -35,7 +35,7 @@ Zülfi sözü - zikri-həlqeyi-raz,
 Lə'li-ləbi - abi-çeşmeyi-naz.
 
 Dövri-məhi-ruyi - çeşmeyi nur,
-Xaki-kəfl-payi - sürmeyi-hur.
+Xaki-kəfi-payi - sürmeyi-hur.
 
 Bir qayət ilə şəmaili-xub
 Kim, Leyli olanda ona mətlub,
@@ -86,7 +86,7 @@ Eşq olduğu yerdə məxfi olmaz;
 Eşq içrə olan qərar bulmaz.
 
 Eşq atəşinə budur əlamət
-Kim, baş çəkə şö'leyi-malamət.
+Kim, baş çəkə şö'leyi-məlamət.
 
 Hüsn afəti-eşq olub dəmadəm,
 Gəldikcə İradət oldu möhkəm,
@@ -98,7 +98,7 @@ Qalmadı zəbanə tabi-göftar
 Kim, eyləyələr məhəbbət izhar.
 
 Keyfiyyəti-hali qılmağa faş
-Gətmişdi təkəllümə gözü qaş.
+Gəlmişdi təkəllümə gözü qaş.
 
 Eylərdi gözilə bu xitabı,
 Qaşilə verərdi ol cəvabı.
@@ -146,7 +146,7 @@ Yə'ni ki, xəta təvəhhüm edə,
 Ol gül açılıb təbəssüm edə,
 
 Göftarə gələ ki: "Bu, qələtdir,
-Tərk et ki, xilafı-rəsmi-xətdir!"
+Tərk et ki, xilafi-rəsmi-xətdir!"
 
 Ola səbəbi-təkəllümi-yar,
 Fəhm etməyə müddəayi əğyar.

@@ -30,16 +30,16 @@ Rəssami-qəvaidi-ədalət!
 Ey ərşnəvazü fərşpərvər,
 Dəftərdari-hesabi-məhşər!
 
-Sərdəftəri-ənbiyayi-mürsei,
-Onlara hənı axirü həm əvvəl!
+Sərdəftəri-ənbiyayi-mürsəl,
+Onlara həm axirü həm əvvəl!
 
 Ey vazei-istilahi-iman,
 Həqdən səbəbi-nüzuli-fürqan!
 
 Sənsən sultanü qeyr xeylin,
-Səndən özgə sənin tüfeyün.
+Səndən özgə sənin tüfeylin.
 
-Ey xəlvəti-qürbə şəm'i-məhfü,
+Ey xəlvəti-qürbə şəm'i-məhfil,
 Cibril tərəddüdünə mənzil!
 
 Həqq əmri səninlə xəlqə cari,
@@ -75,7 +75,7 @@ Kim, və'z qılıb təriqi-islam,
 Keyfiyyəti-halı rövşən etdin,
 Xeyrü şər işin müəyyən etdin.
 
-Əhvali-əvamİrü nəvahi,
+Əhvali-əvamirü nəvahi,
 Mə'lum elədin bizə kəmahi.
 
 Sən bildirdin ki, kimdir Allah,
@@ -102,7 +102,7 @@ Kim, feyzi-əvatifi-əmimin
 Asilərin olasan pənahi,
 Nomidlərin ümidgahi.
 
-Sənsən çü şəfıi-hər məasi,
+Sənsən çü şəfii-hər məasi,
 Nə qəm əgər olsa kimsə asi.
 
 Gər məndə ola təmam taət,
@@ -118,7 +118,7 @@ Fitrət yolunu müzəyyən etdi,
 Üzün şəmi ilə rövşən etdi.
 
 Ta gəlməgə rövşən ola rahin,
-Budur rəhü rəsmi padşahin.
+Budur rəhü rəsmi padşahın.
 
 Xabi-ədəm içrə şəxsi-aləm
 Görmüşdü vücuddən müqəddəm
@@ -126,10 +126,10 @@ Görmüşdü vücuddən müqəddəm
 Kim, ləm'eyi-nurdən bir əfsər
 Geymiş, vermiş özünə ziyvər.
 
-Bidar olanda ol yuxudən
+Bidar olanda ol yuxudan
 Getmişdi qərari arizudən.
 
-Çün istədi ol məııamə tə'bir,
+Çün istədi ol mənamə tə'bir,
 Səndən ona müjdə verdi təqdir.
 
 Dünyayə pəyami-feyzi-nurin,

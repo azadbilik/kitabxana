@@ -17,12 +17,12 @@ Saqi, nə idi bu cami-gülgun
 Kim, eylədi halımı digərgun?
 
 Sərməst olubam, sözüm həbadır,
-Hər lafki, eylərəm - xətadır.
+Hər laf ki, eylərəm - xətadır.
 
 Tə'siri salıb dimağə təşvir,
 Təşviri məcazım etdi təğyir.
 
-Mən qandanü lafı-hüsni-göftar
+Mən qandanü lafi-hüsni-göftar
 Kim, söz deməyə olan səzavar?
 
 Olsaydı mənim sözümdə bir hal,
@@ -44,7 +44,7 @@ Məxdumi-zəman, məlazi-əyyam.
 Şahənşəhi-Məkkevü Mədinə.
 
 Müstəlzəmi-həq, müxilli-batil,
-Sultani-muradboxşi-adil,
+Sultani-muradbəxşi-adil,
 
 Ərbabi-hünər ümidgahi,
 Türkü ərəbü əcəm pənahi.
@@ -52,7 +52,7 @@ Türkü ərəbü əcəm pənahi.
 Dərya kimi eyləyən dəmadəm
 Əndişeyi-qürbü bö'di-aləm.
 
-Lutfilə verən yaxına lö' lu,
+Lütfilə verən yaxına lö'lu,
 Əbrilə iraqə göndərən su,
 
 Lö'lösini eyləyən cahantab,
@@ -80,7 +80,7 @@ Gər qərbə çalarsa tiği-bürran,
 Gərdunə yetər şəfəq kimi qan.
 
 Dün çərx yana nigah qıldım,
-Nəzzareyi-İövhi-mah qıldım,
+Nəzzareyi-lövhi-mah qıldım,
 
 Gördüm bu xəti ki, xameyi-xur
 Ol lövhdə eyləmişdi məstur:

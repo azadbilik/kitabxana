@@ -16,7 +16,7 @@ status: DRAFT
 Ol sahibi-nəngü namü namus
 Döndü evə, gəldi xarü məyus.
 
-Məcnuna dedi ki: "Ey cəfakəş!
+Məcnuna dedi ki: "Ey cəfakeş!
 Hacət bitər, olmağıl müşəvvəş!
 
 Əql ilə açılır ol müəmma,
@@ -64,7 +64,7 @@ Bimarına istədi əlacın.
 Bimarına min təbibi-haziq
 Bir şərbət içirmədi müvafiq.
 
-Hər yerde ki, bildi bir nəzirgah,
+Hər yerde ki, bildi bir nəzərgah,
 Varıb ona oldu xaki-dərgah.
 
 Çox ol gotürüb dualar etdi,
@@ -73,7 +73,7 @@ Varıb ona oldu xaki-dərgah.
 Rə'yilə məlulun etməyə şad,
 Min pirdən almadı bir irşad.
 
-Çox sehr oxunub yazıldı tə'vid,
+Çox sehr oxunub yazıldı tə'viz,
 Çox məkrlərə tutuldu ümmid,
 
 Edilmədi heç birilə çarə,
@@ -88,5 +88,5 @@ Ola ki, Həq ola dəstgirin.
 Tövfi-hərəm olsa ona hasil,
 Sərgəştəlik ondan ola zail.
 
-Ursa Həcəri-mübarakə baş,
+Ursa Həcəri-mübarəkə baş,
 Yumşaya, əgər ola qara daş".

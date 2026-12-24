@@ -23,7 +23,7 @@ Cahan bir cism, onun hökmi-rəvani, filməsəl, candır.
 Onun Yə'cucdur bir yanivü bir yani insandır.
 
 Binayi-qədrdir mə'nidə ol ali imarət kim,
-Müqəməs taği-gərdun ol imarətdən bir eyvandır.
+Müqərnəs taği-gərdun ol imarətdən bir eyvandır.
 
 Müzəffər daima Sultan Süleyman xani-adildir
 Ki, hər kim tabeyi-fərmanı olmaz - namüsəlmandır.
@@ -38,7 +38,7 @@ Kəminə kimsəyə kəmtər ətasi hasili-dərya,
 Mühəqqər məclisə bəzli-həqiri bəhreyi-kandır.
 
 Vücudi-pak ilə Həq rəhmətidir aləmə nazil,
-İtaot əhlinə göstərdiyi ədl ilə ehsandır.
+İtaət əhlinə göstərdiyi ədl ilə ehsandır.
 
 Süleyman bargahidir yəqin heybətli dərgahi
 Kim, onda divlər tabe, pərilər bəndəfərmandır.
@@ -53,7 +53,7 @@ Səfərdə çəkmək üçün həşmətü iqbal osbabın,
 Ərabə ərş lövhi, ordusu gərduni-gərdandır.
 
 Zəmanində yetib cəm'iyyəti-əsbabə ariflər,
-Olub dərhənı həmin məhbublar zülft pərişandır.
+Olub dərhəm həmin məhbublar zülfi pərişandır.
 
 Xəlayiq sübhtək xəndan olub mehri-cəmalindən,
 Dili-suzan ilə dövründə ancaq şəm' giryandır.

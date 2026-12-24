@@ -46,7 +46,7 @@ Min-min göz açıbdır intizarə.
 Xoş ol ki, minib Büraqi xoşhal,
 Buldun dərəcati-izzü iqbal.
 
-Basdın ayağın bıs çar tağe,
+Basdın ayağın bu çar tağe,
 Çıxdın dərəcati-nöhrəvağə.
 
 Nə'leyninə sürtdü üz mehi-növ,
@@ -59,7 +59,7 @@ Nahidin edib füzun nişatın,
 Bəzmi-tərəb eylədin büsatın.
 
 İqbalın olub qərini-xurşid,
-Ögrətdi Məsihə resmi-təcrid.
+Ögrətdi Məsihə rəsmi-təcrid.
 
 Tiğində bulub nizam əyyam,
 Tə'limi-şücaət aldı Bəhram.
@@ -112,7 +112,7 @@ Ol vaqiədən zəmanə qafil.
 Qafilləri eylədin xəbərdar,
 Əsrari-nihani etdin izhar.
 
-Açdın dəri-ütifatü ən'am
+Açdın dəri-iltifatü ən'am
 Verdin gərəyincə har kəsə kam.
 
 Çün şəfqəti-amin oldu məqsum,
@@ -159,7 +159,7 @@ Bər çərx əgər nəhəd ze səri-iqtidar pa.
 Me'rac yafti to vü bər Tur şod Kəlim,
 Fərq əz to ta Kəlim ze ərşəstü ta səma.
 
-Abi-to bud k'atəşi-Nərarudra nişand,
+Abi-to bud k'atəşi-Nəmrudra nişand,
 Ruzi ke, kərde bud dər atəşi-Xəlil ca.
 
 İqrari-kaforist ze şər'i-to inhiraf,
@@ -183,10 +183,10 @@ Sən padişahi-mülksənü özgələr gəda.
 Carubi-gərdi-rəhgüzərin bali-Cəbrəil,
 Taqi-rəvaqü dərgəhin eyvani-kibriya.
 
-Darüşşəfayi-haşrdə bimari-mə'siyət
+Darüşşəfayi-həşrdə bimari-mə'siyət
 Şəhdi-şəfaətindən umar şərbəti-şəfa.
 
-Ey çaryari-kamilin ə'yani-nıülki-din,
+Ey çaryari-kamilin ə'yani-mülki-din,
 Ərbabi-sidqü mə'dələtü rifətü həya.
 
 Dövrün bu dörd fəsl ilə bir mö'tədil zaman,

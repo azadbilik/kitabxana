@@ -54,7 +54,7 @@ Kimə kim, dərdimi izhar qıldım, istəyib dərman,
 Özümdən həm betər bir dərdə onu mübtəla gördüm.
 
 Mükəddər xatirimdən qılmadı bir kimsə qəm dəfn,
-Sefadan dəm uran həmdəmləri əhli-riya gördüm.
+Səfadan dəm uran həmdəmləri əhli-riya gördüm.
 
 Əgər su damənin tutdum, rəvan döndərdi üz məndən,
 Və gər güzgüdən umdum sidq, əksi-müddəa gördüm.
@@ -62,7 +62,7 @@ Və gər güzgüdən umdum sidq, əksi-müddəa gördüm.
 Ayaq basdım dəri-ümmidə, sərgərdanlıq əl verdi,
 Hünər sərriştəsin tutdum, əlimdə əjdəha gördüm.
 
-Mənə göstərdi gərdun tirə bəxtim kövkebin yüz gəz,
+Mənə göstərdi gərdun tirə bəxtim kövkəbin yüz gəz,
 Məni-bədbəxt ona hər gah kim baxdım, qara gördüm.
 
 Fizuli, eyb qılma üz çevirsəm əhli-aləmdən,

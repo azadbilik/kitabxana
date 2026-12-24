@@ -31,7 +31,7 @@ Tə'zim şəraitin oda qıl,
 İxlasi dürüst edib dua qıl.
 
 Ola ki, qəbul ola niyazın,
-Həq şəfqəti ola çarəsazm.
+Həq şəfqəti ola çarəsazın.
 
 Bu yerdə qəbul olur dualər,
 Bu büq'ədə bəxş olur ətalər.
@@ -46,7 +46,7 @@ Suz ilə çəkib cigərdən avaz,
 Ərz etdi binayi-Kə'bəyə raz:
 
 "K'ey səqfi büləndü qədri ali,
-Mehrabi-əazirmü əalü
+Mehrabi-əazimü əalü
 
 Ey qibleyi-əhli-izzü iqbal,
 Rüxsari-zəminə ənbərin xal!
@@ -116,7 +116,7 @@ Yə'ni ki, çox bəlalərə qıl mübtəla məni!
 Olduqca mən, götürmə bəladən iradətim,
 Mən istərəm bəlanı, çü istər bəla məni!
 
-Təmkinimi faəlayi-məhəbbətdə qılma süst,
+Təmkinimi bəlayi-məhəbbətdə qılma süst,
 Ta dust tə'n edib deməyə bivəfa məni!
 
 Getdikcə hüsnün eylə ziyadə nigarımın,

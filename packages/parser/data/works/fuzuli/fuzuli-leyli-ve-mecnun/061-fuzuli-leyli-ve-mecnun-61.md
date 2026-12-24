@@ -25,7 +25,7 @@ Sərrişteyi-razdan açan tab!
 Sorma necə keçdi ruzigarın,
 Eşq içrə nə oldu hali-zarın?
 
-Düdar qəminmi söyləyim, ah,
+Dildar qəminmi söyləyim, ah,
 Ya pəndi-mühibbü tə'ni-bədxah?
 
 Çəkdim neçə gün cəfayi-məktəb,
@@ -35,7 +35,7 @@ Axır ki, çox oldu tə'ni-əğyar,
 Ayrıldı məni-şikəstədən yar.
 
 Faş oldu çü aləmə fəsanəm,
-Tədbirimə düşdü atəm, anəm.
+Tədbirimə düşdü atam, anəm.
 
 Gəh dəğdəğeyi-təbib gördüm,
 Gəh sə'y ilə Kə'bəyə yügürdüm.
@@ -56,7 +56,7 @@ Hər və'd ki, verdi doğru sandım.
 Halım betər etdi zə'fi-tale.
 
 Əlqissə, vücudum oldu bərbad,
-Bir ləhzə fələkdən olmadıra şad".
+Bir ləhzə fələkdən olmadım şad".
 
 Könlünə qılıb fəraq tə'sir,
 Bir türfə qəzəl həm etdi təqrir:
@@ -78,7 +78,7 @@ K'ol kim gördü kim, çaki-giriban etmədi?
 Fəqr mülkün tut, gər istərsən kəmali-səltənət
 Kim, mülkün fəthini fəğfurü xaqan etmədi.
 
-Tiği - bidad ilə hər dəra qanımı tökmək nədir?
+Tiği - bidad ilə hər dəm qanımı tökmək nədir?
 Ey fələk, hər kim dəm urdu eşqdən, qan etmədi.
 
 Əhdü peyman etdi yarım kim: "Səne yarəm", vəli,

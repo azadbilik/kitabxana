@@ -55,7 +55,7 @@ Olmuşdu dolub kəbab ilə xan,
 Cədyü Həməl ilə asimansan.
 
 Əmma, əcəb ər qıla xirədmənd,
-Ol xanları asimanə manond,
+Ol xanları asimanə manənd,
 
 Hər kim qərəzin bulurdu xandan,
 Bu mümkün olurmu asimandan?
@@ -96,7 +96,7 @@ Bir lə'l ki, layiq ola yoxdur.
 Bir lə'lin eşitmişəm sənin var
 Kim, lo'löümə odur səzavar.
 
-Lütf eylə, inayətü kəroə qıl!
+Lütf eylə, inayətü kərəm qıl!
 Ol lə'l ilə dürrü möhtərəm qıl!
 
 Qılsın gülü sərv sayəpərvər,
@@ -141,7 +141,7 @@ Yoxdurmu kənizə həm tərəhhüm?
 Div ilə pəri olurmu həmdəm?
 Olmaz, sözü açma əbsəm, əbsəm!
 
-Divanəyə zayc eyəmə rənc,
+Divanəyə zaye eyləmə rənc,
 Viranə gərək ona, nədir gənc?
 
 Tədbir ilə döndərib məzacın,
