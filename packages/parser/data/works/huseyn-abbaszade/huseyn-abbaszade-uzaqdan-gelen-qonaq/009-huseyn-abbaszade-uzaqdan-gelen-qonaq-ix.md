@@ -48,7 +48,7 @@ Göyün durulmasından hiss edilirdi ki, günün çıxmasına çox qalmayıb. Ax
 
 Ceyran bulağı Qarasellidən xeyli aralı idi. Burdan kəndə qədər on beş kilometr olardı; dərəli-təpəli, meşəli yol. Qurban kişi nəvələrini elə yerə gətirmişdi ki, ora ovçuların da ayaqları nadir hallarda dəyirdi. Bu yerləri, bu dar cığırları ondan başqa kənddə üç-dörd qoca tanıyırdı. Dağların təpəsinə kimi qalxan meşələrə hələ bir araba təkəri, at dırnağı dəyməmişdi. Bura təbiətin bakir guşələrindən biri idi.
 
-Qurban kişi xurcunun yanından qıraqları his çəkmİŞ qəhvədanı götürüb bulaqdan doldurdu. Ocağın gözündən iri gözlordən seçib bir küncə yığdı. Qəhvədanı onun üstünə qoydu. “Bir hovurdan uşaqlar oyanacaqlar, çay içib qızışarlar”.
+Qurban kişi xurcunun yanından qıraqları his çəkmiş qəhvədanı götürüb bulaqdan doldurdu. Ocağın gözündən iri gözlordən seçib bir küncə yığdı. Qəhvədanı onun üstünə qoydu. “Bir hovurdan uşaqlar oyanacaqlar, çay içib qızışarlar”.
 
 Hardasa, yaxında ağacdələn gecə mürgüsündən oyanıb dimdiyini işə saldı. “Taq-taq-taq-taq”. Elə bil meşə saatının kəfgiri o tərəf-bu tərəfə gedib səslənir, saniyələri sayır, səhərin açılmasını xəbər verirdi. Dan yerinin sökülməsini duyan quşlar ordan-burdan təkəm-seyrək civildəşirdi. Bu səslər getdikcə artırdı.
 

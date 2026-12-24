@@ -65,7 +65,7 @@ Kəndxudalar göndərib oğlilə çox and eylədi,
 Etmədi bir sud hərçənd əhd-peyvənd eylədi,
 Hacı Əbdülqadir ol dəm gör necə fənd eylədi,
 Tutdu onların təmamın, yerbəyer bənd eylədi,
-Verdi Ibrahim xana, tez saldılar zindanə bax.
+Verdi İbrahim xana, tez saldılar zindanə bax.
 
 Gör nələr gəldi o dəm, Hacı Məhəmməd başına,
 Tutdurub həm onu dəxi qoydu qəl’ə daşına,
@@ -95,7 +95,7 @@ Eylədi hər bir qoşun gəldikcə bir dürlü savaş,
 Hər tərəfdən qoydular can almağa meydanə baş,
 Keçdi müddət, düşdü xalqa eylə bir qəhti-məaş,
 Olmayıb bir böylə zillət mütləqa aləmdə faş,
-Gəlməyib böylə müsibət Rumə, ya Iranə bax.
+Gəlməyib böylə müsibət Rumə, ya İranə bax.
 
 Artdı qovğa üz verib hər ləhzə bir cəngü cidal,
 Elə kim gəlməz hesaba oldu məqtulü qital,

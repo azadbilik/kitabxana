@@ -90,7 +90,7 @@ Təbib nadanlığından iddia eylər ki, hər dərdə
 Səbəb pəhrizi pozmaqdır, bilər pəhrizi dərmani.
 
 Gözü doymaz hərisin dəhrdə, çünki həris insan
-Olarsa şahi-Iran, tutmaq istər mülki-Turani.
+Olarsa şahi-İran, tutmaq istər mülki-Turani.
 
 Tamahla odlanan bir qəlbin heç vaxt atəşi sönməz,
 Qızıldan ötrü şiddət kəsb edər hər ləhzə böhrani.
@@ -341,17 +341,17 @@ Gəlibsən lüt cəhanə, lüt edərsən tərk dünyani.
 Muradın hər iki dünyadə səbr ilə olar hasil,
 Çalış səbr eylə, tə’min eylə dünyani, həm üqbani.
 
-Iki dünya işi öhdəndədir, sən isə acizsən,
+İki dünya işi öhdəndədir, sən isə acizsən,
 Qəribə bir işə düşdün, çətindir məncə səhmani.
 
 Məgər Peyğəmbərin pak ruhu lütfən dadına çatsın,
-Iki dünyada tapsın hər çətinlik rahi-asani.
+İki dünyada tapsın hər çətinlik rahi-asani.
 
 Nəbidir, haşimidir, əbtəhi, ümmi və məkkidir,
 Əli din xəznəsinə bir açardır, mərhəmət kani.
 
-Yüz Ibrahim olubdur qəndili şəm’inə pərvanə,
-Üzü bir eydi-əkbərdir, yüz Ismayil qurbani.
+Yüz İbrahim olubdur qəndili şəm’inə pərvanə,
+Üzü bir eydi-əkbərdir, yüz İsmayil qurbani.
 
 Süleyman mülkünün son sahibidir xacəyi-Səlman,
 Onun Səlmaninə xidmətçi bilmişlər Süleymani.
@@ -371,13 +371,13 @@ Mən isə eylədim Bağdaddə təkmil ərkani.
 Füzuli kamiyab olmazdı öz sə’yilə bu işdə,
 Yaratdı onların ruhu onunçün böylə imkani.
 
-Ilahi, rəhm qıl avarə bir insanə aləmdə
+İlahi, rəhm qıl avarə bir insanə aləmdə
 Ki, ömrünü edib zaye, yazar bu hərzə-hədyani.
 
 Xeyr, hədyan deyil, aləm bilir qiymətlidir şe’rim,
 Odur dərya olan bu qəlbimin dürr ilə mərcani.
 
-Ilahi, könlümə hər elmdən pay ver, bilirsən ki,
+İlahi, könlümə hər elmdən pay ver, bilirsən ki,
 “Mənim könlüm müəllimdir, mənəm tifli-dəbistani”.
 
 Çıxardı təb’i kanindən polad bir nəzm Xaqani,
@@ -401,7 +401,7 @@ Ki, olsun mə’rifət əhli olan məclisdə cövlani.
 Yetər bunca cəmali gizli qaldı pərdə altında,
 Qoy olsun indi də ariflərin şəm’i-şəbistani.
 
-Onu Iran zəmindən Darül-ədli-Rumə göndərdim
+Onu İran zəmindən Darül-ədli-Rumə göndərdim
 Bu ümmid ilə kim, olsun əmin əllər nigəhbani.
 
 Ona tə’sir qılsın dövləti Sultan Süleymanın

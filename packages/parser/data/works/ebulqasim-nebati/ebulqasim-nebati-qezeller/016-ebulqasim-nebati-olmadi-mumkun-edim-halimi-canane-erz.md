@@ -38,4 +38,4 @@ Mətləi-şəmsi-züha, məzhəri-nuri-hüda,
 Fəxri-dili-Mürtəza, mənbəi-ürfanə ərz.
 
 Səhmi-şəbi-tardən olma, Nəbati, məxuf,
-Dadi-dilin etgilən sureyi-Imranə ərz.
+Dadi-dilin etgilən sureyi-İmranə ərz.

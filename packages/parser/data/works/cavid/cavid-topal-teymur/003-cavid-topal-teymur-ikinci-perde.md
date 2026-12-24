@@ -21,7 +21,7 @@ nerdən? (Ətrafa baqar, Olqayı görüncə qələmi bıraqır.) Ah, nə böyük
 Olqa. Sizi rahatsız etdim, deyilmi?
 Şair. Bil’əkis, şairləri rahatsız və müztərib edən bir şey varsa, o da gözəllərdən uzaq
 bulunmaqdır.
-Olqa. (əlindəki dəməti təqdim ilə). Iştə şu gülləri yalnız şair için topladım.
+Olqa. (əlindəki dəməti təqdim ilə). İştə şu gülləri yalnız şair için topladım.
 Şair. (alır). O halda şair son dərəcə bəxtiyardır. (Olqaya işarətlə.) Müsaidənizlə şu
 qədəhi təbiətin ən canlı şe’ri şərəfinə içmək istərim. (İçər).
 Olqa. Nuş olsun! Şu dəftərlər nə? Yoqsa yeni bir ilhammı var?
@@ -37,7 +37,7 @@ Olqa. Səbəbi böyük bir haqsızlıq.
 Olqa. Allah eşqinə, söyləyin, Orxan gerçəkdənmi Yıldırım mühibbi? Sizcə o,
 Teymura xəyanət edərmi?
 Şair. Hiç ümid etməm.
-Olqa. Iştə Orxanın xəyanəti hər ağızda söyləniyor. Ah, nə qadar böyük bir iftira, nə
+Olqa. İştə Orxanın xəyanəti hər ağızda söyləniyor. Ah, nə qadar böyük bir iftira, nə
 qadar fəna yanlış... Aman,  əfəndim, Teymur sizə qarşı böyük hörmət bəslər. Lütfən
 Orxanı müdafiə ediniz.
 Şair. Hiç təlaş etməyin, əlimdən gəldiyi qadar çalışırım.
@@ -62,13 +62,13 @@ qürur və əzəmətdir.
 Divanbəyi. Şair Kirmani böyük ruhşinasdır. O, pək gözəl biliyor ki, Teymur
 hökumətləri yıqar, məmləkətləri yaqar;  ən məğrur hökmdarları əzər,  ən  şücaətli
 qəhrəmanları qəhr edər, fəqət dəyərli  şair və ədiblərə, alim və fazil  şəxslərə qarşı da o
-nisbətdə hörmət və məhəbbət bəslər. Iştə Səmərqəndin evləri, misafirxanələri deyil, şəhər
+nisbətdə hörmət və məhəbbət bəslər. İştə Səmərqəndin evləri, misafirxanələri deyil, şəhər
 ətrafındakı köşklər və bağçalar belə uzaqdan gələn fən və sənayeyinəfisə ərbabına kafi
 gəlmiyor. Yalnız  Şərq devlətləri deyil, hətta Qərb hökumətləri də elçi və ticarət
 nümayəndələri göndərməkdən geri durmuyorlar.
 Teymur. Tüccar və sənətkarlara daha çoq sühulət və hörmət göstərməli. Çünki
 cihan, ancaq ticarət və sənaət sayəsində rifah bulur.
-Divanbəyi. Əvət dün Ispaniya səfiri də bu nöqtəni qeyd ediyordu və böyük
+Divanbəyi. Əvət dün İspaniya səfiri də bu nöqtəni qeyd ediyordu və böyük
 xaqanın fəzilət və məharətlərini saydıqca dili ağzına sığmıyordu.
 Teymur. Avropalıların dilləri başqa, yürəkləri daha başqadır. Hər halda
 məmləkətimiz arslanlar yurdu, qartallar yuvası olaraq qalmamalı. Bəlkə dünyada  ən
@@ -139,7 +139,7 @@ Dilşad . Elmas! Çocuqmu oldun, niçin kəndini üzüyorsun?
 Elmas. Ah, Orxan məhv oluyor, ona xain deniliyor...
 Dilşad . Xayır, o xain deyil. Ona hiç bir şey olmaz. Burada yalnız bir anlaşılmaz
 bir səbəb var.
-Elmas. Iştə bu anlaşılmaz səbəblər bəni bəhr ediyor.
+Elmas. İştə bu anlaşılmaz səbəblər bəni bəhr ediyor.
 Dilşad .  İnan, burada bir sirr var. Bən Teymuru eyi tanıyorum, o böylə qaranlıq
 bilməcələrdən pək xoşlanıyor. Sən Orxandan əmin ol və əsla düşünmə!..
 Elmas (ona sarılaraq). Ah, nəcib ruhlu Dilşad! Bən yalnız sana inanıyorum.

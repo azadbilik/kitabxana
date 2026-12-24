@@ -81,7 +81,7 @@ Hacı Nayib. (Şimrəliyə) Şimrəli, hacıların məsləhəti pis deyil. Durma
 
 Hacı Məhəmmədəli. Pəh, pəh, pəh! Maşallah olsun doktor cənablarının elminə; necə də ki, ərəblər deyiblər: zahir batinin
 
-ayinəsidir, eləcə doktorun zahirindən elm yağır. A kişi, bizim müsəlmanların yəni həkimləri də bir həkimdilər? Vallah, billah, and olsun getdiyim Imam Rzaya, heç baytal da deyillər. Həkim, bax, buna deyərlər ey! Amma heyf ki, deyəsən, bizim dili yaxşı bilmir.
+ayinəsidir, eləcə doktorun zahirindən elm yağır. A kişi, bizim müsəlmanların yəni həkimləri də bir həkimdilər? Vallah, billah, and olsun getdiyim İmam Rzaya, heç baytal da deyillər. Həkim, bax, buna deyərlər ey! Amma heyf ki, deyəsən, bizim dili yaxşı bilmir.
 
 Hacı Cəfər. Yəni, Hacı ağa, nə eybi var ki, bilmir?Hacı Xudaverdi. Yəni, Hacı ağa, bizim dildə nə mətləb var ki, onu bilsin
 
@@ -97,7 +97,7 @@ Hacı Nayib. Yəni Hacı Məhəmmədəli ağa, dili bilməkdə, ya bilməməkdə
 
 Hacı Məhəmmədəli (Hacı Nayibə). Xeyr, məni əfv buyurasınız, Hacı ağa! Həzrət Əşrəfin işi bir özgədir: o hakimdi, onun vəzifəsi ancaq əmr etməkdi, çığırıb bağırmaqdı ki, burada bir özgə dili bilmək əsla lazım deyil; amma həkim bir az bilsə, nə eybi var?
 
-Hacı Nayib. Bəli, hələ bu belə. Indi, hacılar keçək məsələnin o biri tərəfinə. Məlumdur ki, hər təşəbbüsat ki, məmləkətin abadlığı
+Hacı Nayib. Bəli, hələ bu belə. İndi, hacılar keçək məsələnin o biri tərəfinə. Məlumdur ki, hər təşəbbüsat ki, məmləkətin abadlığı
 
 yolunda başlanır, hökumət xəzinəsinə çox da ağırlıq düşməsin deyə, ağayani-tüccarın himmətinin vücudu ilə nəticəbəxş olur; buna binaən Həzrət Əşrəf dəlixananın təsisinin məsarifini siz cənabların öhdəsinə mühəvvəl edibdi ki, indi biz bu saat doktor həzrətlərinin müsvəddəsindən həmin binagüzarlığın məxaricini təxmin edə bilərik. (Əyilib doktorun kağızına baxır).
 
@@ -105,15 +105,15 @@ Doktor gah kağızları, gah lüğət kitablarını açır, Hacı Nayabə nişan
 
 Bəli, doktorun hesabı mövcibincə, əgər biz istəyək şəhərimizdə bir dəlixana təsis edək, onun ildə iyirmi min tümən məsarifi olacaq.
 
-Hacı Məhəmmədəli (təəccüblü). Iyirmi min tümən?
+Hacı Məhəmmədəli (təəccüblü). İyirmi min tümən?
 
 Hacı Nayib. Bəli, Hacı ağa.
 
-Hacı Xudaverdi (təəccüblü). Iyirmi min tümən?
+Hacı Xudaverdi (təəccüblü). İyirmi min tümən?
 
 Hacı Nayib. Bəli, Hacı ağa.
 
-Hacı Cəfər (təəccüblü). Iyirmi min tümən?
+Hacı Cəfər (təəccüblü). İyirmi min tümən?
 
 Hacı Nayib. Bəli, Hacı ağa.
 
@@ -121,11 +121,11 @@ Hacılar bir-birinə baxıb, başlarını bulayırlar.
 
 Hacı Məhəmmədəli (Hacı Nayibə). Hacı Nayib ağa, and verirəm səni səyyidüş-şühədaya, boşla getsin.
 
-Hacı Xudaverdi (Hacı Nayibə). Hacı Nayib ağa, and verirəm səni qərib Imam Rzaya, boşla getsin.
+Hacı Xudaverdi (Hacı Nayibə). Hacı Nayib ağa, and verirəm səni qərib İmam Rzaya, boşla getsin.
 
 Hacı Cəfər (Hacı Nayibə). Hacı Nayib ağa, and verirəm səni çəhardəh məsuma, boşla getsin.
 
-Hacı Məhəmmədəli (Hacı Nayibə). Ərz olsun Hacı Nayib ağanın hüzuri-mübarəkinə ki, o biçarə dəlilərin ağlını alan o gözə görünməyən pərvərdigari-aləmdir ki, öz yaratdığı bəndəyə lazım olan yerdə ağlı verir də, alır da. Bu bir məşiyyəti-yəzdanidir ki …. (Iki əlini yuxarı qalxızıb, gözlərini allaha tərəf axıdıb, bu halətdə olan vaxt Həzrət Əşrəf içəri qapıdan yavaşca başını çıxardıb çığırır).
+Hacı Məhəmmədəli (Hacı Nayibə). Ərz olsun Hacı Nayib ağanın hüzuri-mübarəkinə ki, o biçarə dəlilərin ağlını alan o gözə görünməyən pərvərdigari-aləmdir ki, öz yaratdığı bəndəyə lazım olan yerdə ağlı verir də, alır da. Bu bir məşiyyəti-yəzdanidir ki …. (İki əlini yuxarı qalxızıb, gözlərini allaha tərəf axıdıb, bu halətdə olan vaxt Həzrət Əşrəf içəri qapıdan yavaşca başını çıxardıb çığırır).
 
 Həzrət Əşrəf. Pul, pul!…. (Həzrət Əşrəf yenə yox olur. Hacılar xövfə düşürlər).
 
@@ -169,7 +169,7 @@ mücdə verilir şəhərimizin dəlilərinə, şəhərimizə bir həkim gəlib, 
 
 Hacı Məhəmmədəli (Hacı Nayibə). Hacı Nayib ağa, xub, bir sözümüz yoxdu; pulu bu saat düzəldərik. Amma and verirəm səni
 
-Imam Museyi-Kazimə, həkimi bir tövr başa sal, xərci azaltsın; yoxsa bizim şəhərimizdə o qədər çox dəli yoxdu ki, iyirmi min tümən onların müalicəsinə sərf olunsun.
+İmam Museyi-Kazimə, həkimi bir tövr başa sal, xərci azaltsın; yoxsa bizim şəhərimizdə o qədər çox dəli yoxdu ki, iyirmi min tümən onların müalicəsinə sərf olunsun.
 
 Hacı Cəfər. Xeyr, xeyr, o qədər dəli harada idi? Cəmisi beş-altı nəfər ancaq olar.
 
@@ -179,7 +179,7 @@ Hacı Xudaverdi. Biri o Farmasyon Rüstəmdi-nədi, biri odu, bir-ikisi də ola-
 
 Hacı Nayib (əyilib həkimin hesabına baxır). Burada əvvəl davaların xərci yazılıb, məsələn: psixikum-sulfirikum-bromatum, min tümən …. Nə bilim, çoxusunu oxuya bilmirəm.
 
-Içəri otaqdan həzrət Əşrəfin başı görsənir.
+İçəri otaqdan həzrət Əşrəfin başı görsənir.
 
 Həzrət Əşrəf (çığırır). Pul! Pul!
 
@@ -193,9 +193,9 @@ Hacı Nayib. Xeyir ola, Hacı Bağdad, bu nə qiylü qaldı?
 
 Hacı Bağdad (Hacı Nayibə). Hacı Nayib ağa, and verirəm səni o gözə görünməyən pərvərdigara, bizi bu mərəkədən xilas et.
 
-Hacı Nayib. Nə var, nə mərəkədi?Hacı Bağdad. Hacı ağa, bizim qiylü qal ilə işimiz yoxdu. Biz allahın fəqir və mömin bəndəsiyik. Mənim o bədbəxt dəli qardaşım Farmasyon Rüstəmin əlindən bilmirik hara baş götürüb qaçaq. Bu övrət (Ümmi Gülsümü göstərir), ayıb olmasın, haman dəli qardaşımın övrətidir. Indi bir-iki ay olar ki, mən onu müvafiq-şəri-ənvər özümə siğəsini oxudub, həlal eləmişəm.
+Hacı Nayib. Nə var, nə mərəkədi?Hacı Bağdad. Hacı ağa, bizim qiylü qal ilə işimiz yoxdu. Biz allahın fəqir və mömin bəndəsiyik. Mənim o bədbəxt dəli qardaşım Farmasyon Rüstəmin əlindən bilmirik hara baş götürüb qaçaq. Bu övrət (Ümmi Gülsümü göstərir), ayıb olmasın, haman dəli qardaşımın övrətidir. İndi bir-iki ay olar ki, mən onu müvafiq-şəri-ənvər özümə siğəsini oxudub, həlal eləmişəm.
 
-Siğəsini də Fazil Məhəmməd özü oxuyub. Çünki gərək məlumunuz ola ki, Fazil Məhəmməd özü keçən il elan eləmişdi ki, cəmi dəlilərin övrətləri ərlərindən boşdular və azaddılar. Indi haman dəli Rüstəm qardaşım bu saat gəlib yapışıb bu biçarə övrətin yaxasından ki, şəhərimizə həkim gəlib, mənə dava verəcək, ağlım başıma gələcək. Indi istəyir zornan övrəti götürüb aparsın. Aman günüdür, Hacı ağa,
+Siğəsini də Fazil Məhəmməd özü oxuyub. Çünki gərək məlumunuz ola ki, Fazil Məhəmməd özü keçən il elan eləmişdi ki, cəmi dəlilərin övrətləri ərlərindən boşdular və azaddılar. İndi haman dəli Rüstəm qardaşım bu saat gəlib yapışıb bu biçarə övrətin yaxasından ki, şəhərimizə həkim gəlib, mənə dava verəcək, ağlım başıma gələcək. İndi istəyir zornan övrəti götürüb aparsın. Aman günüdür, Hacı ağa,
 
 bizi dəli Rüstəmin şərindən xilas elə.
 

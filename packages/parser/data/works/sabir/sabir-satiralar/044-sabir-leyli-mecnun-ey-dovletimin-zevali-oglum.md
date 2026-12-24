@@ -80,9 +80,9 @@ Ey naxələfim, bu nə həvəsdir?!
 
 Çernil, qrafil, pero, qarandaş –
 
-Icad edəni olaydı şil, kaş!
+İcad edəni olaydı şil, kaş!
 
-Insaf eləməzmisən ki, yandım,
+İnsaf eləməzmisən ki, yandım,
 
 Puli nə əzab ilə qazandım!
 

@@ -29,7 +29,7 @@ Dərd etmə tum-çeşıaim, fermayi^m. hədardi.
 Hər kənddə yüz reiyyet, her bir bəyə nökerdi,
 Bakıya lazım olsa, dehqanlılar sağ olsun.
 
-Dərviş, molla, seyyİd, həm rövzəxan, rəmmal
+Dərviş, molla, seyyid, həm rövzəxan, rəmmal
 Minlərcə Naxçıvanda hər şəhr bunca timsal,
 Şirvanı üste qoysaq min şeyx cəm dərhal
 İranlı olmasın, qoy şirvanlılar sağ olsun.
@@ -47,7 +47,7 @@ Falabaxandı hər yan - cindar haydı-haydı,
 Şirvanlılar sağ olsun - iranlı olmasaydı,
 İranlı olmasaydı - imanlılar sağ olsun.
 
-Bir metlebİm də qaldı - iranlı satmaq üstə
+Bir metlebim də qaldı - iranlı satmaq üstə
 Yüz il tamam yatmaq - namusu atmaq üstə.
 Qardaş, nə söyləyirsən - divanesən, ya xəstə?
 Bax bir bizim diyara - molla medalperəstə,

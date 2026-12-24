@@ -184,7 +184,7 @@ Murtəza ayıtdı: "Ey Saleh [bən] təcavüz qıldum, əmma cəddi-alimiqdarind
 dəxi istid’ayi-əfv etmək gərək ki, seyyidi-ənbiya və əfzəli-xəlqi-Xudadır". Saleh
 giryan-giryan Həzrəti-Rəsul xidmətinə gəlüb ərzi-hal etdikdə Həzrəti-Rəsulullah
 buyurdu ki: "Bana şərti-İslamla mə’zirət məqbuldur; əmma Həsən və Hüseyn
-Həzrəti-Izəd möhtərəmləridür və anların izasindən əlbəttə Həzrəti-Həq mütəəzzi
+Həzrəti-İzəd möhtərəmləridür və anların izasindən əlbəttə Həzrəti-Həq mütəəzzi
 olmuşdur, istiğfar etmək gərək". Salehi-biçarə səhralara düşüb fəryadü fəğan
 edirdi ki. Şe’r:
 
@@ -804,7 +804,7 @@ vaqe’ oldusə, Həzrəti-Rəsula şikayət qılmayasan; ikinci ol ki, Həzrət
 Rəsulullaha səlamımı yetürəsən; üçüncü oldur ki, bəndən ol Həzrətə izhari-şükr
 edəsən". Fatimə Əlinin vəsiyyətlərin qəbul edüb mükalimə qılmaqda ikən nagah
 bir xüruşü qülqülə sədası gəldi. Həzrəti-Əli mütəvəccih olduqda gördü Həsən və
-Hüseyn "Va ummah va musibətah", deyüb fəryad edərək gəldilər. Iztirabla
+Hüseyn "Va ummah va musibətah", deyüb fəryad edərək gəldilər. İztirabla
 hücrə qapusinə gəlüb ayıtdı: "Ey cigərguşələr, bu nə halətdir?" Ayıtdılar: "Ey
 dəri-mədineyi-elmiRəsuli- Xuda və ey şiri-bişeyi-La-Fəta, validəmizlə vida’
 etməgə gəlmişüz". Həzrəti-Əli ayıtdı: "Ey nuri-didələr, nə bildinüz [ki,
@@ -877,13 +877,13 @@ və məcami’iə’layi-’ illiyin və xidməti-seyyidül-mürsəlin etdi. Tə
 qıldılar və Həzrəti-Murtəza bu müsibətdə bir mərsiyə inşa qıldı ki, bə’zi əbyatı
 budur. Şe’r:
 Li-kulli ictima’in min-xəlileyni firqətun,
-Fə-kullul-əza dunəl-fİraqi qəlilun.
+Fə-kullul-əza dunəl-firaqi qəlilun.
 Və innə iftftiqadi Fatimətə bə’də Əhmədin.
 Dəlilun ’əla ən-la-yədumə xəlilun.
 Əhməddən sonra Fatiməni də qeyb etməyim dostluğun davam etməməsinə
 dəlalət edir.
 
-Yə’ni hər ictimaə bir iftİraq müqərrərdür və hər bəla fəraqa nisbət
+Yə’ni hər ictimaə bir iftiraq müqərrərdür və hər bəla fəraqa nisbət
 mühəqqərdir və Həzrəti-Rəsuldan sonra Fatimə fövti dəlildür ana ki, heç
 cəmiyyətin dəvamı olmaz və heç ülfət səbat bulmaz. Şe’r:
 

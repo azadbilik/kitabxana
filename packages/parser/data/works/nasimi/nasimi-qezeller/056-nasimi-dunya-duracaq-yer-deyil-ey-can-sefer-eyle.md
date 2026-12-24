@@ -31,7 +31,7 @@ Düşdü saçının zülmətinə könlüm, ilahi,
 Çün hüsnünə xətm oldu bu gün dövri-məlahət,
 Ey fitnələrin xatəmi, şəqqül-qəmər eylə!
 
-Gər Musiyi-Imran kimi şol narə sataşdı,
+Gər Musiyi-İmran kimi şol narə sataşdı,
 Gəl, tabişini göstərü şərhi-şəcər eylə!
 
 Dünya evinin səltənəti beş gün imiş çün,

@@ -17,7 +17,7 @@ Vəslin əcəb nə candır kim, canımış bəhası,
 Üzün nə nurimiş gör kim, göz qıpar ziyası.
 
 Hər kim səni deməzsə rəhman sifətli həqsən,
-Itirmiş ol qaragün həqq ilə həqşünası.
+İtirmiş ol qaragün həqq ilə həqşünası.
 
 Nəqqaşı nəqş içində hüsnündə gördü zahir,
 Güzgüsünün üzündən hər kim gedirdi pası.

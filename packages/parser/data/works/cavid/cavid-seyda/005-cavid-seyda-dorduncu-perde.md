@@ -32,7 +32,7 @@ Mariya. Ah, bənim yeni doğmuş günəşim batdıqdan sonra, başqa günəşlə
 çıqmasında nə əhəmiyyət ola bilir!? (Gözləri yaşarmış olduğu halda). Ah, Roza, Roza,
 mələk Roza!
 
-Maks Müller (onun qolundan tutaraq). Gedəlim, Mariya, vaqt keçiyor. (Istirham
+Maks Müller (onun qolundan tutaraq). Gedəlim, Mariya, vaqt keçiyor. (İstirham
 və nəvazişlə). Haydı, qalq, Mariya!
 
 Mariya. Ah, bəni buracıqda, yavrucığazımın yanında bıraqıb getsən, daha
@@ -78,7 +78,7 @@ məzarçı odasından çıqar.
 
 Rəuf (məzarçıya). Arqadaş! Dünkü hərifi gördünmü?
 
-Məzarçı. Şıq bəyimi? Ixtiyarımı? Dağınıq saçlı dəliqanlıyımı? Hankisini
+Məzarçı. Şıq bəyimi? İxtiyarımı? Dağınıq saçlı dəliqanlıyımı? Hankisini
 soruyorsun?
 
 Məs’ud (Rəufa). Şu böylə ixtiyar kim imiş, əcəba?
@@ -99,7 +99,7 @@ Rəuf. Əvət, gedəlim, bəlkə şad bir xəbər duyarız.
 
 Məs’ud. Nə şad xəbər?
 
-Rəuf. Inqilab xəbəri...
+Rəuf. İnqilab xəbəri...
 
 Məs’ud. Nasıl inqilab?
 
@@ -194,7 +194,7 @@ gəbərməli, xainlər məhv olmalıdır.
 
 Əşrəf . Nə istiyorsun, yahu, bəndən nə istiyorsun?
 
-Şeyda (ikisinin arasına girər. Istehzalı və məcnunanə bir baqışla Musaya). Çılğın
+Şeyda (ikisinin arasına girər. İstehzalı və məcnunanə bir baqışla Musaya). Çılğın
 hərif, səndəmi şaşırdın! Bəxtiyarların ölməsində, talesizlərin
 yaşamasında nə mə’na var? İştə məhv olacaq bənim, bən...
 Anlıyormusun?!

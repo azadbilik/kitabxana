@@ -22,6 +22,6 @@ Yaşat onu ürəyində
 Yaşamaq və özgələri şad
 yaşatdırmaq
 Həyatın sirridi,
-ÖyrənmİŞəm bunu.
+Öyrənmişəm bunu.
 
 *9.10.1989, Edinburq*

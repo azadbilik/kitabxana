@@ -43,7 +43,7 @@ Ki nagəhan yola çıxdı hünərlə bir quzucuq,
 Bir ol quzuydu ki, dövran Həməl qoyub adını,
 Günəş çatanda ona başlayar zamani-bahar.
 
-Onun atası idi Ismayıl qurbanı
+Onun atası idi İsmayıl qurbanı
 Ki, töhfədir, deyə, göndərdi iyzədi-cəbbar.
 
 O müşk tək ki, lətafət alıbdı səhradə,
@@ -84,7 +84,7 @@ Fəqət ki, verməyə yoxdur olarda bir dinar.
 Gah üz tutub qaçışırlar da Bəsrə ölkəsinə,
 Cəzayirə eləyərlər hamısı gahi fərar.
 
-Inəkləri çox ağır yük daşırdı, axırda
+İnəkləri çox ağır yük daşırdı, axırda
 Qısır qalıb, baladan məhrum oldular naçar.
 
 Qoyun, quzu üzülübdür tamam bu təfriqədən,

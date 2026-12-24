@@ -17,7 +17,7 @@ Turq getmişdi Filip üstə Yunana,
 Döyüşlərdə aldatmaqdan yararlan.
 
 Afinada Turq nər kimi bağırdı,
-Iskəndəri vuruşmağa çağırdı,
+İskəndəri vuruşmağa çağırdı,
 Yolda durub Filip ona baxırdı,
 Döyüşlərdə aldatmaqdan yararlan.
 
@@ -31,7 +31,7 @@ Ya qarətlə xalqdan sərvət yığmağa,
 Bəlkə məndən yersiz əvəz çıxmağa,
 Döyüşlərdə aldatmaqdan yararlan.
 
-Indi Yunan yiyəsizdir, kralsız,
+İndi Yunan yiyəsizdir, kralsız,
 Yunan xalqı indi təkdir, macalsız,
 Afina da İskəndərsiz, Calalsız,
 Döyüşlərdə aldatmaqdan yararlan.
@@ -77,12 +77,12 @@ Yoxsa Qeysər, qurtarmazsan əlimdən,
 Döyüşlərdə aldatmaqdan yararlan.
 
 Qeysər dedi: – Yava-yava danışma,
-Iskəndərin işlərinə qarışma,
+İskəndərin işlərinə qarışma,
 Ölməmişdən çıx get, bizlə çarpışma,
 Döyüşlərdə aldatmaqdan yararlan.
 
 Şimşəkqılınc sıyrılanda qınından,
-Iki qancıl qaldı yerdə yanbayan,
+İki qancıl qaldı yerdə yanbayan,
 Qeysər aşdı, yaralandı alnından,
 Döyüşlərdə aldatmaqdan yararlan.
 
@@ -100,7 +100,7 @@ Döyüşlərdə aldatmaqdan yararlan.
 
 Turq gedirdi yardım etsin İrana,
 Ağır gündə doğma, özgə nə demək.
-Iskəndərlə vuruşmağa gedirdi,
+İskəndərlə vuruşmağa gedirdi,
 Ağır gündə doğma, özgə nə demək.
 
 Qeysər döndü, yürüş etdi bizucla,
@@ -193,7 +193,7 @@ Artıb İran Yarı Turan olacaq,
 Əbədidir ağla, sevin dünyası.
 
 Öldürdülər yenə Sərtüz babanı,
-Indi sənə tapşırıram dünyanı,
+İndi sənə tapşırıram dünyanı,
 Sərtüz sansın qoy xalq Turqər atanı,
 Əbədidir ağla, sevin dünyası.
 
@@ -237,7 +237,7 @@ Az qazanır, çox itirir tələsən.
 
 Gecikmişəm bu vuruşa deyəsən,
 Şimşəkatım, uç, küləklə, yürü sən,
-Iranlıya kömək, yardım olum mən,
+İranlıya kömək, yardım olum mən,
 Az qazanır, çox itirir tələsən.
 
 Tələsirdi Turqər qəsddən yürüşdə,
@@ -247,7 +247,7 @@ Az qazanır, çox itirir tələsən.
 
 ***
 
-Iskəndərdir, çapan toplum önündə,
+İskəndərdir, çapan toplum önündə,
 Ya ucalır, ya da ölür öndəki.
 Turqər deyir: – Kimsən gələn, nəçisən?!
 Ya ucalır, ya da ölür öndəki.
@@ -267,14 +267,14 @@ Afinada axtarırdım səni mən,
 Filip dedi, yürüşdəsən dünəndən,
 Ya ucalır, ya da ölür öndəki.
 
-Iskəndər:
+İskəndər:
 – Eşitmişəm, hörmətim var bu ada,
 Nə yaxşı ki biz görüşdük Turq ata,
 Ya ucalır, ya da ölür öndəki.
 
 Səni burda böyük xaqan edərəm,
 Səni yeni Atrepatan edərəm,
-Iranı da böyük Turan edərəm,
+İranı da böyük Turan edərəm,
 Ya ucalır, ya da ölür öndəki.
 
 Turq:
@@ -297,7 +297,7 @@ Qaytar onu lap indicə Turana,
 Yoxsa tamam batacaqsan al qana,
 – Ölməz heç nə yoxdur, bunu biləsən.
 
-Iskəndərin ala gözü qaynadı,
+İskəndərin ala gözü qaynadı,
 Lüt qılıncı başı üstə oynadı,
 Turqun qalxan tutan əli qanadı,
 – Ölməz heç nə yoxdur, bunu biləsən.
@@ -325,7 +325,7 @@ Səni qəbrə aparacaq o yara,
 – Ölməz heç nə yoxdur, bunu biləsən.
 
 Yardı keçdi Turq bir neçə sıranı,
-Iskəndərlə o saxladı aranı,
+İskəndərlə o saxladı aranı,
 O, susmaqda gördü deyən çaranı,
 – Ölməz heç nə yoxdur, bunu biləsən.
 
@@ -335,7 +335,7 @@ Döşdöşəydi ərən ərə, at ata,
 – Ölməz heç nə yoxdur, bunu biləsən.
 
 Üç gün çəkdi Sarkinuda bu döyüş,
-Iskəndəri susqun qoydu bu dönüş,
+İskəndəri susqun qoydu bu dönüş,
 Artdı hər gün geriləmə, tökülüş,
 – Ölməz heç nə yoxdur, bunu biləsən.
 

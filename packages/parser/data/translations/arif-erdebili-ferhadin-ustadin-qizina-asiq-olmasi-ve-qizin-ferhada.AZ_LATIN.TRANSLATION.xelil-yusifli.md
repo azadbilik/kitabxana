@@ -29,7 +29,7 @@ O cam ona elə etdi ki, əsər,
 Hər iki dünyadan oldu bixəbər.
 Bir kəsin saqisi olarsa canan,
 Çıxmazmı yadından hər iki «cahan
-De ki, bircə camdan necə bİŞdi xam,
+De ki, bircə camdan necə bişdi xam,
 Divanə bir başa bəs etdi bir cam.
 O meydan özünə biganə oldu,
 O meydan əbədi məstanə oldu.

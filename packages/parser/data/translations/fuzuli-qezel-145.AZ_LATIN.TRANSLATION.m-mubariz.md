@@ -15,7 +15,7 @@ Mələk ol sərvi-rəvanın qədinə salsa nəzər,
 Yaralı quş kimi göydən düşər, açmaz şəhpər.
 
 Ey günəş, örtmə üzün, görmə rəva şəm kimi,
-Iliyim hər gecə atəşdə yana sübhə qədər.
+İliyim hər gecə atəşdə yana sübhə qədər.
 
 Məclisin şəminə söz açma könül dərdindən,
 Sirrimiz qoyma ola xalq dilində əzbər.

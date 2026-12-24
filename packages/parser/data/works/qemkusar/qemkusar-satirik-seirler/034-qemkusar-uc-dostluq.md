@@ -56,7 +56,7 @@ Zehmetü möhnətü məşeqqet ilen.
 Üçünün də ağardı saqqalı,
 Yuna döndü yazıqlann yalı.
 Biri aciz, yazıq bir adəm idi,
-Cürətİ, həm cəsarəti kəm idi.
+Cürəti, həm cəsarəti kəm idi.
 Azca qalmışdı sinəçak olsun,
 Qorxudan partlasın, həlak olsun.
 Nə qədər verdilər ona təskin,
@@ -64,7 +64,7 @@ Olmadı sakit, etmədi təmkin.
 Çığınb, nerə sübhü şam elədi,
 Yeyib-içdiklərin haram elədi.
 Gördülər qaimayıbdır tab əsla,
-Yığışıb bir gün etdİlər şura;
+Yığışıb bir gün etdilər şura;
 Edələr nadziratelə təklif,
 Belke, bir növ İlən verib təxfıf,
 Bunların yerini dəyişdirsin,
@@ -72,7 +72,7 @@ Bəzi əşxas ilə görüşdürsün.
 Yazdılar bir ərizə surətini,
 Açdılar mətləbin həqiqətini.
 Şarh edib iziganə her üzünü,
-Dedİler lap sehihini, düzünü
+Dediler lap sehihini, düzünü
 Ki, bı'zə tənglik eyləyib təsir,
 Çox danşhqdır, olmuşuq diigir.
 Qalanın biz yeyenmirik çörəyin,
@@ -117,8 +117,8 @@ Hansı dinə, təriqətə yaraşar.
 Harda bir zülm boylə həddan aşar.
 Buraxaq qoy çıxıb dolansınlar,
 Kölgə yerlərdə daldalansınlar.
-Etməsİnlər məni de narahət,
-Vennəsİnlər başağnst, zəhmət.
+Etməsinlər məni de narahət,
+Vennəsinlər başağnst, zəhmət.
 İltimasım budur cənabmdan,
 Məni qurtar bunun əzabmdan.
 Bu erize prokrora getdi,
@@ -133,7 +133,7 @@ Ta ərizə gedib qəbul olsun,
 Bəlkə, bir mənfəət hüsul olsun.
 Biri bir gün dedi üzüm qaşınır,
 Çün keçibdir hənası, anlaşılır.
-Xəttİmiz yun kimi solubdu tamam,
+Xəttimiz yun kimi solubdu tamam,
 Olmuşuq çox kifir və biəndam,
 Bizə xəlq az qahb baxanda qusa,
 DÖnmüşük lap yehudiyə, urusa,
@@ -143,7 +143,7 @@ Qədəğən indi ki, deyil bu həna,
 Yoxdur əsla mümaniət də ona.
 Nə üçün boylə fürsəti itirək,
 Boş yere bu vəbalı biz götürək.
-Di gəlİn, saqqalımızı boyuyaq,
+Di gəlin, saqqalımızı boyuyaq,
 Bİr doynuca həna və rəng qoyaq.
 Üçü də bu sözü qəbul etdi,
 Bir kluçnik çağırdılar, getdi
@@ -158,7 +158,7 @@ Oldular bir otuz yaşmda cəvan.
 İndi boylum eşit prokurordan,
 Mən senə nəq! edim, biryol ordan.
 Prokuror ərzəni edib təsdiq,
-İstədi eyləsİn işi tədqiq.
+İstədi eyləsin işi tədqiq.
 Gəldi birbaş türməye girdi,
 Əwəla nadzirateli gördü.
 Bir klyuçnik de oldu çün lazim,
@@ -166,14 +166,14 @@ Bir klyuçnik de oldu çün lazim,
 Qapısın taki açdılar qəmirin,
 Qavzayıb halqasın, salıb dəmirin,
 Gördülər üç nəfər qarasaqqat,
-Bulan birdən etdi istİqbal.
-Üçü də diksinib çəkildi gerİ,
+Bulan birdən etdi istiqbal.
+Üçü də diksinib çəkildi geri,
 Sonra birden təpildilər içori,
 Diqqətilen doiandılar bir də,
 Qoca yox, gördülər həman yerdə
 Üçü də ortabab, cevan kişidi,
 Ucaboy, şəstli, pəhləvan kişidi.
-Nadzİratel görəndə bu halı,
+Nadziratel görəndə bu halı,
 Rəngi qaçdı, pozuldu əhvalı.
 Əlbəəl çaşdt, lap İtirdi özün,
 Dili çəpləşdi, anlamırdı sozün.
@@ -196,18 +196,18 @@ Baxçağm bunlara olub qəmnak,
 Gördü dustaqları bu halət ilen,
 Qeyzə gəldi, soruşdu hiddət ilən:
 “Hanj bəs sen nişan verən qocalar?
-Görsənən, burda ayn biclİk var.
+Görsənən, burda ayn biclik var.
 Buraxıbsan qaçıb günəhkan,
 Qatmısan yerlərinə bunları.
 Sən böyiik rüşvət almısan, şəksiz,
 Yoxsa olmazdı bu kələk hərgiz,
 İndi söz yox bunu danarsan sən,
-Sora təkİifıni qanarsan sən.
+Sora təkiifıni qanarsan sən.
 Yazaram, tez səni çıxartsınlar,
 İşe salstnlar, həbsə qatsınlar.
 Ola her nadziratelə ibrət,
 Ta aristanta qoymaya hörmət”.
-Qorxudan tİtrəyirdi zindanban,
+Qorxudan titrəyirdi zindanban,
 Yox idi nitqə onda tab-tevan.
 Nə qədər and içib, aman ctdi,
 Prokuror baxmayıb çıxıb getdi.

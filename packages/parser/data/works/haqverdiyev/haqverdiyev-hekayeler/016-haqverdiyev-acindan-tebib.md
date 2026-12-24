@@ -41,7 +41,7 @@ Oğlan kəmetinalığından dolayı bizdən üzr istəyib getdi alaçığa. Sonr
 
 Həkim gəldiyini eşidib köç əhli tamam bizim başımıza cəm oldu. Kərbəlayı Məhəmməd diqqətlə qocanın gözlərinə baxıb dedi:
 
-– Inşallah, tezlik ilə gözləri açılar; amma gərək bir qədər qara qoyun quyruğu olsun.
+– İnşallah, tezlik ilə gözləri açılar; amma gərək bir qədər qara qoyun quyruğu olsun.
 
 Cavan oğlan çobanı çağırıb buyurdu: bir qara erkək kəssin. Çoban getdi. Kərbəlayı Məhəmməd mənə dedi:
 
@@ -79,7 +79,7 @@ Elə bil dünyanı qocaya verdilər:
 
 Kərbəlayı Məhəmməd istədi getməsin. Qoca əl çəkməyib bizi apardı evinə və layiqincə qonaq elədi. Bir kök qoyun bağışladı və o gecə də evində qonaq saxladı.
 
-Axşam camaat başımıza cəm oldu. Hər kəs bir növ ilə Kərbəlayı Məhəmmədin həkimliyini tərif eləyirdi. Kərbəlayı də özünü çəkib əyləşib, Iranda padşahın anasının gözlərinə müalicə etdiyindən danışırdı.
+Axşam camaat başımıza cəm oldu. Hər kəs bir növ ilə Kərbəlayı Məhəmmədin həkimliyini tərif eləyirdi. Kərbəlayı də özünü çəkib əyləşib, İranda padşahın anasının gözlərinə müalicə etdiyindən danışırdı.
 
 Mən də onun danışıqlarını təsdiq edirdim. Çox söhbətdən sonra qocanın oğlu dedi:
 

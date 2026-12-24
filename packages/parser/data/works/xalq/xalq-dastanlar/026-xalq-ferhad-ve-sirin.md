@@ -1247,7 +1247,7 @@ Gülşanım Fərhaddan ayrı!
 
 Şirin Fərhaddan ayrı ağlayıb sızladığı kimi Fərhad da Beysütun dağında Şirini yadına salırdı, Fərhadın Şirinsiz səbri, qərarı kəsilmişdi. Külüngünü çəkib daşları yonur, qəsrin son daşlarını düzürdü. Fərhad öz-özünə fikir eyləyirdi ki, qəsr başa gələcək, o toy eyləyib Şəmistan padşahdan qızı alacaq, Şirini köçürüb bu qəsrə gətirəcək, onlar ömür, gün sürəcəklər.
 
-Fərhad Beysütun dağında Şirin qəsrini qurmaqda olsun eşit şahzadə Xosrovdan. Xosrov Fərhadı tələf eyləmək üçün çox fikirləşdi, düşündü, tədbir aradı. Ancaq xalq içində ona bir şey eyləyə bilmədi. Bir gün şahzadə Xosrovun yanına bir beyman qarı gəldİ, dedi:
+Fərhad Beysütun dağında Şirin qəsrini qurmaqda olsun eşit şahzadə Xosrovdan. Xosrov Fərhadı tələf eyləmək üçün çox fikirləşdi, düşündü, tədbir aradı. Ancaq xalq içində ona bir şey eyləyə bilmədi. Bir gün şahzadə Xosrovun yanına bir beyman qarı gəldi, dedi:
 
 – Şahzadə, mənə nə verərsən Fərhadı tələf edib öldürsəm?
 

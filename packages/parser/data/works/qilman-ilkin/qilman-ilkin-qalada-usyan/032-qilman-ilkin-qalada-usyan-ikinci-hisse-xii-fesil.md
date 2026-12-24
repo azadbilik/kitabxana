@@ -86,11 +86,11 @@ Siranuş xörəyi çəkib, stolun üstünə qoydu.
 
 Ayrapet stola oturdu. Qaşığı əlinə alıb, ağzına aparmaq istəyirdi ki, Kazaryan içəri girdi.
 
-– Axır ki, səni tapa bildim, – dedi və təklifsiz stolun dalına keçdi. Papağını çıxarıb, tərini sildi. Siranuş rəfdən ikinci boşqab da götürüb, Kazaryan üçün xörək çəkdi. O, qardaşının həmişə qonağı olduğunu bildiyi üçün xörək bİŞirəndə iki-üç pay artıq hazırlardı.
+– Axır ki, səni tapa bildim, – dedi və təklifsiz stolun dalına keçdi. Papağını çıxarıb, tərini sildi. Siranuş rəfdən ikinci boşqab da götürüb, Kazaryan üçün xörək çəkdi. O, qardaşının həmişə qonağı olduğunu bildiyi üçün xörək bişirəndə iki-üç pay artıq hazırlardı.
 
 Kazaryan onun üçün xörək çəkilməsinə etiraz eləmədi. Əksinə, lap vaxtında gəlib çıxdığını söylədi:
 
-– Siranuşun xarçosundan keçmə. İyİ, deyim ki, lap yeddi məhəlləyə gedir.
+– Siranuşun xarçosundan keçmə. İyi, deyim ki, lap yeddi məhəlləyə gedir.
 
 O, boşqabı qabağına çəkdi və iştahla yeməyə başladı. Xaçaturyans onun nə deyəcəyini gözləyirdi. Kazaryanın isə yeməkdən başı ayrılmırdı. Axırda Ayrapetin səbri tükəndi.
 
@@ -146,7 +146,7 @@ Kazaryanın sözlərindən Ayrapetin sifəti birdən-birə aydınlaşdı. Əhəm
 
 – Sən nə qəribə adamsan? Ağzımda deyirəm ki, Marqarita səhv eləməz, gəl mənə inan. Özüdür ki, var. O buradadır. Yəqin bir neçə gün qalıb gedəcəkdir.
 
-Xaçaturyans otaqda gəzİŞə-gəzİŞə əllərini ovuşdurdu. Başına parlaq fikir gəldiyi üçün oturub, xörəyini böyük iştahla yedi.
+Xaçaturyans otaqda gəzişə-gəzişə əllərini ovuşdurdu. Başına parlaq fikir gəldiyi üçün oturub, xörəyini böyük iştahla yedi.
 
 O, nələr düşündüyünü heç Kazaryana da açıb demədi. Dostu gedəndən sonra səliqə ilə geyindi. Adətən rəsmi görüşlərə getdiyi zaman özü ilə götürdüyü pensnesini də nazik pencəyinin üst cibinə qoydu. Hava qaralmışdı. Taytsın harada yaşadığını bildiyi üçün küçələri sürətlə burulub, yuxarı məhəllələrə qalxdı. Çoxdan bəri tanış olmaq arzusu ilə yaşadığı adamın yanına böyük bir sürprizlə gedirdi. Arabir keçdiyi küçələri xəlvət gördükdə əsasını əlində oynada-oynada fit də çalırdı. Xəyalında çox şeylər götür-qoy edir, özünü ilk dəfə tanış olacağı adama təqdim etmək üçün xəyalında altı-üstü bəzəkli sözləri seçirdi.
 

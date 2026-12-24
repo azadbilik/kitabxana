@@ -848,7 +848,7 @@ Mənim Qara Çobanım,
 Yenilməz qəhrəmanım
 Əl eylədi sapangə,
 Yer-göyü gətdi təngə.
-Yağının aşı bİŞdi,
+Yağının aşı bişdi,
 Kürkünə birə düşdü.
 İgid Çoban təkinə
 Nər kimi gərdi sinə.

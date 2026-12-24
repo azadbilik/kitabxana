@@ -32,7 +32,7 @@ Bir yandan təbiət qədər coşğun və sonsuz yaşama arzusu, o biri yandan da
 Nizami məlum fərziyyəsində sənətin qiyamətə qədər yaşayacağını söyləyir. Bu iddia orta əsr Şərq ədəbiyyatının klassik şəkilləri üçün mübaliğəli görünsə də, Nizaminin əsərləri üçün mübaliğəsiz həqiqətdir. Xüsusən formadan öncə məna güdən Nizamilik üçün ki, bütün nikbinliyi ilə “İskəndər güzgüsü”ndəki kimi İskəndər tablosunda əks etmiş və zərrə qədər əhəmiyyətini itirməmişdir.
 Nizami şairanə detallarla təsvir və peyğəmbəranə duyumlarla təsəvvür etdiyi ideal dünyanın əsas cizgilərini “İskəndərnamə”sində vermiş və ideal hökmdar tipini də İskəndərin simasında göstərmiş, böyük bir tablo yaratmışdır:
 
-Iskəndər tablosu!..
+İskəndər tablosu!..
 
 Bu, Nizaminin qüdrətli əli ilə işlənmiş möhtəşəm bir əsərdir. Bu əsərdə o, sənətkarlığının əsl qayəsi olan siyasi və sosial fikirlərinə yekun vurmuşdur.
 

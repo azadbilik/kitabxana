@@ -14,14 +14,14 @@ status: DRAFT
 ---
 Xaçpərast millətlərinin tökdükləri qan və verdikləri can bahasına
 olaraq.Rusiyədə hürriyyət ve azadltq günəşi parladı. İndi müsəlman
-qardaşlar da sairləri kimi bu işıqdan istifadə etiirlər. İndiyə kİmi qəsb
-olunmuş hüquqlarının Özlərinə qaytanlnıasma ö z vəkilləri vasitəsİlə
+qardaşlar da sairləri kimi bu işıqdan istifadə etiirlər. İndiyə kimi qəsb
+olunmuş hüquqlarının Özlərinə qaytanlnıasma ö z vəkilləri vasitəsilə
 Petroqraddakı İcraiyye Komitəsindən istəməkdədirlər. Odur ki, Qafqaz
 şeherlərinin haınısmdan və Türküstandan bu günlərdə öz ehtiyaclarına
 dair bir böyük layihə tərtib veriblər ki, məhəlli komitələrin
 təsdiqi ilə möhkəmlənib bu tezliklə tazə hökumətə pişnəhad olunsun.
 
-Əhalinin istədikləri bu qərar iledİr:
+Əhalinin istədikləri bu qərar iledir:
 
 Gəncədən. Gəncə camaatı xahiş edirlor ki, Cəngə müəllimlarinin
 təhti-nəzarətində bir qumarbaz cəmiyyəti təşkil edilib, bundan sonra
@@ -29,7 +29,7 @@ hər toyda, qonaqlıqda, məclislərdə və evlordə hər cür yığmcaq yerlər
 kamali-azadəlik və sərbəstlik ilə qıunarbazlığa məşğul olsunlar;
 daha keçənlər kimi əlli nəfər müəllim və kesəbə bir danşhq
 otaqda diz-dize dayayıb səhərə kimi çıraq vo paprus tüstüsüııden
-boğula-boğula çöməlib, bİr-birine söykonib, zəhmət və əziyyətlə
+boğula-boğula çöməlib, bir-birine söykonib, zəhmət və əziyyətlə
 bakara, vertuşka oynamasmlar.
 
 **İrəvandan.** İrəvan camaatı vaxtın ciddi və təhlükəli olduğunu
@@ -47,12 +47,12 @@ mərkəzi idarəyə və ya şöbələrə danos versin.
 
 **Şişə qələsindən.** Burada camaat ıki dəstə ohıb, iki cür təlebname
 tərtib veriblər. Bunİann bir dəstəsi şeyxi və o biri dəstəsi üsulidir.
-İstədikləri bütün-bütünə bir-birinə zidd mesəlelərdİr. Şeyxilər istədiklərine
+İstədikləri bütün-bütünə bir-birinə zidd mesəlelərdir. Şeyxilər istədiklərine
 üsulilər, üsulilərinkinə şeyxilər bəroks edirlər. Dedikləri
 neço maddədən ibarətdir. Bəzi rəvayətə görə, millət çörəkçi dükanlannın
 barəsində uzun-uzadı mübahisələr var və ağalardan bir parası
-o dükanların bağlanmasım lazım bilir, guya dövlətlİlərin xəyalı təzə
-hökumətə şİkayot verməkdir ki, onların bu iki-üç İldə min zəhmət
+o dükanların bağlanmasım lazım bilir, guya dövlətlilərin xəyalı təzə
+hökumətə şikayot verməkdir ki, onların bu iki-üç İldə min zəhmət
 və məşəqqətlə qazandıqları pullarım zor ilə əllərindən alıb una,
 buğdaya verib haman çörəkçi dükanlan vasitəsilə paylayırlar şeherin
 min iki yüz nəfər ac və yoxsul arvad-uşaqlanna, bu binevalann
@@ -64,7 +64,7 @@ yığıncaq yerlərində asudə qol-qıçlannı uzadıb xoruldaya-xoruldaya
 yatmağa və hər yer olursa olsun, dəstələrlə düzülüb namaz qtlmağa
 açıqdan-açığa izin verilsin.
 
-**Dərhənd və Qubadan.** Bu İkİ şəhərin əhalisi böyük şadyanalıq
+**Dərhənd və Qubadan.** Bu İki şəhərin əhalisi böyük şadyanalıq
 ile hürriyyəti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
 hazırlaşırlar, bunlann tələbləri qayət menidar və əhəmiyyətlidir.
 Camaat indiyə kımi matom günləri bu İki şəhərin her birisinden on
@@ -79,7 +79,7 @@ deyil. Ancaq bizə yetişən mövəssəq xəbərləre göre, bir cəridənin
 müdiri öz tərefındən Petroqrada məxsusi vəkil göndərmək istəyir
 ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsm:
 
-Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsİ
+Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsi
 istəyirsə, küçə söyüşləri ilə söyüb biabır etmeye.
 
 İkinci. Qərəzi-şəxsı və şəxsiyyətə aid məsəlelerlə, iftira və böhtanla
@@ -90,8 +90,8 @@ təpikləməyə.
 çıxartmağa haqlı və ixtıyarlı olsun.
 
 **Şamaxıdan.** Buranın hacılan öz tərəflerindən vəkil seçiblərki,
-irıdİyodək aldıqları yüzə altmış manat tənzİlİn onların xərclərinə
-kifayot etmədiyini taze hökumətə bəyan edİb, bundan sonra yüzə
+irıdiyodək aldıqları yüzə altmış manat tənzilin onların xərclərinə
+kifayot etmədiyini taze hökumətə bəyan edib, bundan sonra yüzə
 doxsan ilə tenzil almaqlarımn qərardadmı tosdiq elətdirsin.
 Moqalənin çox uzun olmağına görə qalan şəhərlərin tələbatını
 qoyduq sonraya.

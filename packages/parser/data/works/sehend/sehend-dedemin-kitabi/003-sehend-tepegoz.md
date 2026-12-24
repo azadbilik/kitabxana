@@ -97,7 +97,7 @@ Bu deylaqlar
 
 Vətənindən baş götürüb,
 Diyar-diyar
-GəzİŞirlər, dolanırlar.
+Gəzişirlər, dolanırlar.
 Sonra bizə
 Qaraları, kölələri
 "Azad" edən
@@ -786,7 +786,7 @@ Basıb dürtdü.
 – Hey qocalar!
 Bunu mənim
 
-İkindimə bİŞiriniz,
+İkindimə bişiriniz,
 Yeyim! – deyib yenə uydu.
 
 Dəli Busat xəncərilən

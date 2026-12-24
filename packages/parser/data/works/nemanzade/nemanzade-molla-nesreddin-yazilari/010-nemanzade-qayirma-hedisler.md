@@ -19,7 +19,7 @@ Biz keçən vaxtlarda bir dəfə bunu demişik ki, vaizlərimiz məscidlərdə s
 
 Bizim bu sözlərimizdən ötrü çox adam deyirdi ki, Molla Nəsrəddin yoldan çıxıb.
 
-İndi allaha şükür olsun ki, Bakı camaatı cənab Hacı Mirzə Əbutürab Axund oğlu mövlüd günü söylədiyi nitqu eşitdilər. Həmin nitqin surəti “Irşad”ın69-cu nömrənsində yazılıb. Hacı Mirzə Əbutürab həzrətləri haman qün buyurduğu sözlərin biri də budur ki, “müsəlmanın içinə nifaq və ayrılığı salan qayırma hədislərdir.”
+İndi allaha şükür olsun ki, Bakı camaatı cənab Hacı Mirzə Əbutürab Axund oğlu mövlüd günü söylədiyi nitqu eşitdilər. Həmin nitqin surəti “İrşad”ın69-cu nömrənsində yazılıb. Hacı Mirzə Əbutürab həzrətləri haman qün buyurduğu sözlərin biri də budur ki, “müsəlmanın içinə nifaq və ayrılığı salan qayırma hədislərdir.”
 
 Keçən vaxtlarda “Qapazlı” kəndində mənim bir əmim var ki, adı Hacı Nəzirqulu idi. Bu əmimin üç arvadı var idi. Mən uşaqlıqda ayda bir dəfə əmim gilə qonaq gedərdim və hər dəfə gedəndə görərdim ki, əmim təzə bir övrət siğə eləyib.
 

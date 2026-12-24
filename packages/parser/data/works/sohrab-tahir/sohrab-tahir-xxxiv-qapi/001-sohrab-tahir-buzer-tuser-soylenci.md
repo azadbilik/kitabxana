@@ -109,7 +109,7 @@ Kim güclüdür şahlıq yeri onundur.
 
 Keçən günlər, basıqlıqlar ötüşüb,
 O yaralar çapıqlaşıb, bitişib,
-Indi yeni döyüş günü yetişib,
+İndi yeni döyüş günü yetişib,
 Kim güclüdür şahlıq yeri onundur.
 
 Düşünürdü, daşınırdı o belə,
@@ -141,11 +141,11 @@ Yerdə nə var hər gün, hər an dəyişir.
 
 Düşünürdü, Turqər onu pisləyir,
 Yer üzünü barışığa səsləyir,
-Indi gedib o, Sərtüzü izləyir,
+İndi gedib o, Sərtüzü izləyir,
 Yerdə nə var hər gün, hər an dəyişir.
 
 Əkbitənə aman vermir Parsdiyar,
-Indi yeni Tusər adlı şahı var,
+İndi yeni Tusər adlı şahı var,
 Acıqana göz ol deyib atalar,
 Yerdə nə var hər gün, hər an dəyişir.
 
@@ -242,12 +242,12 @@ Kim nə bilir nə olacaq bir azdan.
 Dağ başında yandı bir-bir ocaqlar,
 Kim nə bilir nə olacaq bir azdan.
 
-Iran yürüş edir böyük Turana,
+İran yürüş edir böyük Turana,
 Bu səs çatır Qobuyerə, Arana,
 Bu səs çatır öncə Tunqər Alpana,
 Kim nə bilir nə olacaq bir azdan.
 
-Iyirmi min toplum çıxır qabağa,
+İyirmi min toplum çıxır qabağa,
 Qalxır Qurdər Uruyerdə ayağa,
 Silkələnmə, sazaq düşür torpağa,
 Kim nə bilir nə olacaq bir azdan.
@@ -263,9 +263,9 @@ Tusər deyir: – Tunqər yaxşı görüşdük,
 Vergi vermək istəkləri ötüşdü,
 Kim nə bilir nə olacaq bir azdan.
 
-Istəyirsən öncə bir az güləşək,
+İstəyirsən öncə bir az güləşək,
 Bir-birinə qol-qıç ataq, əlləşək,
-Istəyirsən dinc dil ilə dilləşək,
+İstəyirsən dinc dil ilə dilləşək,
 Kim nə bilir nə olacaq bir azdan.
 
 Tunqər dedi: – Öc almağa gəlmisən?
@@ -281,7 +281,7 @@ Kim nə bilir nə olacaq bir azdan.
 Tusər çapdı, Turqu vurdu arxadan,
 Tunc dəbilqə parçalandı ortadan,
 Qılınc sındı, o yapışdı baltadan,
-Iki ərən qalxıb durdu yanbayan,
+İki ərən qalxıb durdu yanbayan,
 Kim nə bilir nə olacaq bir azdan.
 
 Tusər vurdu, balta yardı tutağı,
@@ -363,11 +363,11 @@ Kim nə bilir nə olacaq bir azdan.
 ***
 
 Turan, İran, iki ölkə, iki yurd,
-Iki olmaq bir olmaqdan yaxşıdır.
+İki olmaq bir olmaqdan yaxşıdır.
 Hamı dedi, Turq, Tunq, Sərtüz söyləsin,
-Iki olmaq bir olmaqdan yaxşıdır.
+İki olmaq bir olmaqdan yaxşıdır.
 
 Besyar, Sona qaldı yenə Turanda,
 Üzüyanıq Turpar şahsa İranda,
 Tusər güldü, həm sevindi yalandan,
-Iki olmaq bir olmaqdan yaxşıdır.
+İki olmaq bir olmaqdan yaxşıdır.

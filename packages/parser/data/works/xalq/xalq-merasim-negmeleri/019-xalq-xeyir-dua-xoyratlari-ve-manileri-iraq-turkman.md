@@ -75,7 +75,7 @@ Bu qızın baxtı mənə.
 Başım üstə,
 Əlin qoy başım üstə.
 Canım uğruna qurban,
-Istirsən başım istə.
+İstirsən başım istə.
 
 Tanrı günah saymasın Birdə nələr,
 Mən gördüm birdə nələr.

@@ -34,10 +34,10 @@ Ona qurban dedim bu canü səri.
 
 Əliyyən Nağıdı aləmdə əla,
 Bir səri min dərdə olub mübtəla.
-Istəyirsən, müşgül işin həll ola,
+İstəyirsən, müşgül işin həll ola,
 Sidqi-dillə çağır Həsən Əsğəri.
 
 Mehdinin şəninə gəlibdi ayat,
-Isminə möminlər verir salavat.
+İsminə möminlər verir salavat.
 Yovmi-ərəsətdə etmə xəcalət,
 Yandırma odlara qul Ələsgəri!

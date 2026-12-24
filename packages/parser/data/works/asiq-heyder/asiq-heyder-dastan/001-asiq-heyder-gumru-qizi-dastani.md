@@ -434,7 +434,7 @@ Fikir ver sözünə, ixtilatına,
 Hər sözün sədəfdi, gövhərdi, Sərdar.
 
 Atəşin artdıqca, çıxmasın külün
-Inşallah, açılar o qızıl gülün.
+İnşallah, açılar o qızıl gülün.
 Əlbət çarəsi var hər bir müşkülün,
 Ağzın acı dadır, zəhərdi, Sərdar.
 
@@ -777,7 +777,7 @@ Haqqdan sənə olan olsun.
 
 Özün iblis, sözün saxta,
 Çıxmayasan heç vaxt taxta.
-Ibadət eyləsən çox da,
+İbadət eyləsən çox da,
 Nəsibin bir palan olsun.
 
 Sona, ümman ləpələnsin,
@@ -820,7 +820,7 @@ Axtardılar, tapmadılar Sonamı.
 
 Bu dünyada bezar oldum özümdən,
 Ah etdikcə, sel töküldü gözümdən.
-Iki əlim qalxmaz oldu dizimdən,
+İki əlim qalxmaz oldu dizimdən,
 Axtardılar, tapmadılar Sonamı.
 
 Atım yanaşmayır minik daşına,
@@ -1086,7 +1086,7 @@ Baxmadı gözümün qanlı yaşına!
 Müxənnət fələyin bu gərdişinə
 Qərib diyarlarda, çöllərdə qaldım!
 
-Itirdim ağ günü, qohum – qardaşı,
+İtirdim ağ günü, qohum – qardaşı,
 Əydim qamətimi, ağartdım başı.
 Gəzirəm tapmıram yarı – yoldaşı,
 Doğma evim yoxdu, ellərdə qaldım.
@@ -1148,7 +1148,7 @@ Yetim Tapdıq sazını kökləyib, aldı görək dübarə nə dedi:
 Ağbaba deyilən bir gözəl eldi,
 Hər yanı çəməndi, çiçəkdi, güldü.
 Böyüyü - kiçiyi çox əhli dildi,
-Indi bu vətənin adı qalıbdı!
+İndi bu vətənin adı qalıbdı!
 
 Ağbaba deyilən uzaqda qaldı,
 Tanrı verdiyini geriyə aldı.
@@ -1192,7 +1192,7 @@ Mədəd:
 Necə tanıyasan neçə il keçib
 Qəzanın qədəri qəlbimi seçib.
 Fələk ağ günümü ot kimi biçib,
-Istəsən dərdimi yay, Yetim Tapdıq.
+İstəsən dərdimi yay, Yetim Tapdıq.
 
 Yetim Tapdıq:
 Tanışlıq vermirsən, mat eləmisən,

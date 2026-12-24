@@ -20,7 +20,7 @@ Nə versən, özün ver öz xəzinəndən!
 Qüdrətin qəlbimdə bir həvəs oldu,
 Dünyam çiçəkləndi, xoş nəfəs oldu.
 Bir ömür yazmağa mənə bəs oldu:
-Bir zərrə vermİŞdin söz xəzinəndən.
+Bir zərrə vermişdin söz xəzinəndən.
 
 Zaman mal-dövləti büt kimi sevir,
 Acgözlük dövrüdür yaşanan dövr.

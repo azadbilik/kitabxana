@@ -16,7 +16,7 @@ Ol gün ki çıxdı Şişede meydana dördaşıq,
 Qoydu tamam evləri viranə dördaşıq.
 
 Qartın qumarı adət idi, gərçi köhnədən,
-Indi düşübdü dəb, vəli, hər yanə dördaşıq.
+İndi düşübdü dəb, vəli, hər yanə dördaşıq.
 Bağlarda, dağda, bərri-biyabanda, küçede,
 Yay, qış, payız, bahar gərək oynana dördaşıq.
 
@@ -43,5 +43,5 @@ Her yol atanda ruh verir, cana, dördaşıq.
 Sal, qarabağlı, başın aşağı, işində oi,
 Gəz dağda-daşda, atgila mərdanə, dördaşıq.
 Verməzlər indi min bela iradə bir qepek,
-Vacibdİr oynasın igid oğlana dordaşıq.
+Vacibdir oynasın igid oğlana dordaşıq.
 - “Molla Nəsrəddin", 16 mart 1917, N 6

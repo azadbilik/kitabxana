@@ -44,7 +44,7 @@ Götürsə gün camalından bulud kimi qəra zülfün,
 Sərasimə Züleyxa tək çıxar Yusif tamaşayə.
 
 Dodağilə yanağın küfrdür, vallahi, bənzətmək
-Ləbin ecazi-Isayə, yədin bəyzai-Musayə.
+Ləbin ecazi-İsayə, yədin bəyzai-Musayə.
 
 Qiyam eylər qiyamət qaməti-mövzuni baş çəksə.
 Niqab açsa, verir xiclət üzü cənətdə hurayə.

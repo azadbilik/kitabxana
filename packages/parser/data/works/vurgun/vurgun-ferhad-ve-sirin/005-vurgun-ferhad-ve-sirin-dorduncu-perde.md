@@ -96,7 +96,7 @@ Kaş düşməyəydiniz bu oyuna siz...
 Eyb etməz, olsa da bəxtim oyuncaq,
 Yoxdur xilqətimdə peşiman olmaq...
 Tale nə yazırsa, qoy yazsın mana,
-Mənə də süd vermİŞ igid bir ana.
+Mənə də süd vermiş igid bir ana.
 Başımda çaxsa da odlu şimşəklər,
 İnan ki, sonuncu nəfəsə qədər
 Qılınc vuracağam bu meydanda mən,

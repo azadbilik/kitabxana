@@ -51,7 +51,7 @@ Uşağın bu sözləri xaqanın xoşuna gedər, bir qızıl çıxarır.
 
 - Nəyə?
 
-- Istəməm, çünki anam məni çör-çöp yığmağa göndərmiş, bu qızılı götürsəm sorar ki, nərədən buldun? Şübhələnir də, sonra mənə acıqlanar.
+- İstəməm, çünki anam məni çör-çöp yığmağa göndərmiş, bu qızılı götürsəm sorar ki, nərədən buldun? Şübhələnir də, sonra mənə acıqlanar.
 
 - Oğlum, mən Şirvanın şahı xaqanam. Anana söylə ki, qızılı mənə xaqan verdi.
 
@@ -59,4 +59,4 @@ Uşaq təzim edər.
 
 - Şahım, oylə isə heç alamam, çünki padşah adama ehsan edər, bir qızıl verməz ki!.. Çox…çox… versin gərək! Anam da deyər ki, gərək sənə padşah çox versin, sən bu pulun qalanını nə yapdın?
 Kiçik bir uşaqda bu böyük istedadı görən xaqan uşağın oxursa, şübhəsiz, gələcəkdə böyük fazil bir şəxs olacağına əmin olduğu cəhətlə, uşağın atasını ehzar etdirib onun oxuma məsarifinə kəfil olacağını vəd ilə uşağın bir alim zatın təhti-tərbiyəsinə verilməsini vüzərayə əmr edər.
-Əvət, oxumaq bərəkəti sayəsindədir ki, məlhəmli dulğar Əli kişinin oğlu Şirvan şahlarının sərmayeyi təfaxüru olan “Xaqan” ləqəbini onlardan almağa kəsbi-ləyaqət edib. Xaqani Şirvani kimi bir şöhrəti-əbədiyə nail olur ki, bu gün bütün üdəba, şüəra və füzəla indində şayani-təqdir olmaqla biz şirvanlılar, xassə biz Şirvan şairləri onunla təfaxür etməkdə haqlı qalıyoruz. Iştə, oxumanın bəxş etdiyi fayda budur!
+Əvət, oxumaq bərəkəti sayəsindədir ki, məlhəmli dulğar Əli kişinin oğlu Şirvan şahlarının sərmayeyi təfaxüru olan “Xaqan” ləqəbini onlardan almağa kəsbi-ləyaqət edib. Xaqani Şirvani kimi bir şöhrəti-əbədiyə nail olur ki, bu gün bütün üdəba, şüəra və füzəla indində şayani-təqdir olmaqla biz şirvanlılar, xassə biz Şirvan şairləri onunla təfaxür etməkdə haqlı qalıyoruz. İştə, oxumanın bəxş etdiyi fayda budur!

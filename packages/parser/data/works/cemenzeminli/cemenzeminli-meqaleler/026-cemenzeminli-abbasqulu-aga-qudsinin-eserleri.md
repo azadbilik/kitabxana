@@ -17,7 +17,7 @@ status: DRAFT
 
 Qüdsinin yazdığı əsərlər aşağıda göstərilir:
 
-1) “Gülüstani-Irəm”. Farsca yazılmış bu əsər Şirvan və Dağıstanın tarixinə aiddir, ən qədim zamandan başlayaraq Gülüstan müahidəsinə (1813-cü il) qədər davam etdirilir. Ərəblərin Qafqaza hücum etdiyi zamana qədər (VII əsr) olan hissəsi şübhəsiz ki, bu gün elmi mənasını itirmişdir, sonrakı hissələrdə bilxassə Qüdsinin dövrü və ona yaxın zamanlara dair olduqca qiymətli material var.
+1) “Gülüstani-İrəm”. Farsca yazılmış bu əsər Şirvan və Dağıstanın tarixinə aiddir, ən qədim zamandan başlayaraq Gülüstan müahidəsinə (1813-cü il) qədər davam etdirilir. Ərəblərin Qafqaza hücum etdiyi zamana qədər (VII əsr) olan hissəsi şübhəsiz ki, bu gün elmi mənasını itirmişdir, sonrakı hissələrdə bilxassə Qüdsinin dövrü və ona yaxın zamanlara dair olduqca qiymətli material var.
 
 Bu əsər “Azərbaycanı öyrənən” cəmiyyət tərəfindən ruscaya tərcümə edilib, 1926-cı ildə Bakıda çap olunmuşdur.
 
@@ -33,7 +33,7 @@ Bu əsər “Azərbaycanı öyrənən” cəmiyyət tərəfindən ruscaya tərc�
 
 7) “Nəsihətnamə”. Türkcə yazılmış 102 nəsihətdən ibarətdir.
 
-8) “Əsrarül-mələkut”. Nücuma dair fars və ərəb dilində yazılmış bir əsərdir. Qüdsi hicrətin 1262-ci sənəsində Istanbuldan Məkkə ziyarətinə keçirkən bu əsərin ərəbcəsini Sultan Əbdül Məcidə təqdim etmişdir. Sonra bu kitab Həyatzadə Seyid Şərif tərəfindən türkcəyə tərcümə olunub, hicrin 1265-ci ilində “Əfkarül-cəbərut fi tərcümey“Əsrarül-mələküt” ünvanı ilə Istanbulda çap edilmişdir.
+8) “Əsrarül-mələkut”. Nücuma dair fars və ərəb dilində yazılmış bir əsərdir. Qüdsi hicrətin 1262-ci sənəsində İstanbuldan Məkkə ziyarətinə keçirkən bu əsərin ərəbcəsini Sultan Əbdül Məcidə təqdim etmişdir. Sonra bu kitab Həyatzadə Seyid Şərif tərəfindən türkcəyə tərcümə olunub, hicrin 1265-ci ilində “Əfkarül-cəbərut fi tərcümey“Əsrarül-mələküt” ünvanı ilə İstanbulda çap edilmişdir.
 
 9) “Coğrafiya”. Farsca yazılmış coğrafiya kitabıdır.
 
@@ -41,9 +41,9 @@ Bu əsər “Azərbaycanı öyrənən” cəmiyyət tərəfindən ruscaya tərc�
 
 11) “Miratül-cəmal”. Farsca şeirlər yazılmışdır.
 
-12) “Əsgəriyyə”. Türkcə yazılmışdır. Köçərlinin verdiyi məlumata görə bu əsər Vəzirov Mirzə Əbdülhəsən Ziyanın “Qəvaidi-Ziya”sında çap edilmişdir. “Qəvaidi- Ziya” vaxtilə Peterburqda çap edilmişdir. Lazerev 1866-cı ildə Moskvada çap etdirdiyi “Intixabil-təsanif türki lisanda” adlı əsərində Kazımbəy Vəzirovun əsərləri ilə bərabər Qüdsinin “Əsgəriyyə”sindən də bir parça dərc etmişdir.
+12) “Əsgəriyyə”. Türkcə yazılmışdır. Köçərlinin verdiyi məlumata görə bu əsər Vəzirov Mirzə Əbdülhəsən Ziyanın “Qəvaidi-Ziya”sında çap edilmişdir. “Qəvaidi- Ziya” vaxtilə Peterburqda çap edilmişdir. Lazerev 1866-cı ildə Moskvada çap etdirdiyi “İntixabil-təsanif türki lisanda” adlı əsərində Kazımbəy Vəzirovun əsərləri ilə bərabər Qüdsinin “Əsgəriyyə”sindən də bir parça dərc etmişdir.
 
-Bu əsərlərdən başqa Qüdsinin bir çox müxtəlif şeirləri və Krılovdan tərcüməsi var. “Gülüstani-Irəm”ə əlavə olaraq yazdığı avtobioqrafiyasından görürük ki, Qüdsi şeirlərini divan şəklinə salmaq fikrində imiş, lakin bu iş yarımçıq qalmışdır.
+Bu əsərlərdən başqa Qüdsinin bir çox müxtəlif şeirləri və Krılovdan tərcüməsi var. “Gülüstani-İrəm”ə əlavə olaraq yazdığı avtobioqrafiyasından görürük ki, Qüdsi şeirlərini divan şəklinə salmaq fikrində imiş, lakin bu iş yarımçıq qalmışdır.
 
 Qüdsinin əsərlərini toplayıb müfəssəl tərcümeyi-halı ilə birlikdə nəşr etmək Azərnəşrin borcudur.
 

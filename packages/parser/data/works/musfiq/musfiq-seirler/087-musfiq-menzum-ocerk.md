@@ -40,7 +40,7 @@ Həpsi əməkçidir, həpsi zərbəçi;
 Həpsinin maraqla çalxanır içi.
 Görüncə bunları köksüm qabardı,
 Duyğum qanadlandı, hissim qabardı,
-Istər yaşıl göylər, istər şəhərlər
+İstər yaşıl göylər, istər şəhərlər
 Durmadan irəli qoşsa da əgər,
 Yenə də mədəndə bir başqalıq var,
 Burda hərəkət var, qalabalıq var,

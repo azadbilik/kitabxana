@@ -79,7 +79,7 @@ Cörrum dağlarından Buğra çölünə -
 Hər tərəf batmışdı bahar gülünə.
 
 İraqa bir mehrab ola biləcək
-Gözəl Inhiraqın ətəyində tək,
+Gözəl İnhiraqın ətəyində tək,
 
 Qart daşdan tikilmiş bir kilsə vardı,
 Orda bir çox qoca keşiş yaşardı.
@@ -114,7 +114,7 @@ O daşın dölüdür bu Şəbdiz at da.
 Bugün nişan yoxdur o kəlisadan,
 Sanki sovruq atmış orda burulğan.
 
-Inhiraq adlanan daş qayadan sən
+İnhiraq adlanan daş qayadan sən
 Ayaqlara düşmüş bir baş görərsən.
 
 Gül rəngli dağlara saxlayıb yası,

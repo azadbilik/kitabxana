@@ -31,7 +31,7 @@ Fərq, ey qafil, edərsən məscidü meyxanəyi?
 Gəncü mə’mur eyləyən könlümdə yarın vəslidir,
 Vəsl ilə mə’muri buldum, neylərəm viranəyi?
 
-Istərəm çünkim bulunmaz saçının hər tarəsi,
+İstərəm çünkim bulunmaz saçının hər tarəsi,
 Gizləmişdir, qafil olma, zülfi-mişkəfşanəyi.
 
 Zülfünün sevdası irdi aşiqi-divanəyə,

@@ -23,10 +23,10 @@ Sun saqiya, kasən rəhiq, çal mütriba, eşq əzgüsün
 Kim, məst olan bu badədən qəltanü həm heyran gərək.
 
 Qalu bəladə can sana qılmışdı iqrar, ey sənəm,
-Imdi aramızda bizim şol əhdü şol peyman gərək.
+İmdi aramızda bizim şol əhdü şol peyman gərək.
 
 Şövqən tərani sirrini mən söyləyəydim, neyləyim,
-Məhrəm bu Turin sirinə Musa ibn Imran gərək.
+Məhrəm bu Turin sirinə Musa ibn İmran gərək.
 
 Hər kim vücudu şəhrini gəzdivü gördü şəhnəsiz,
 Yarğu anındır, ey sənəm, ol sahibi-divan gərək.

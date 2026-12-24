@@ -367,7 +367,7 @@ oxudum. Onda ağayi Həmzəyi-Səlyani buyurur ki, mələklər sallanarlar insan
 saqqalından.
 
 Səfər . Ağa! Bəlkə bu, arsız, qəmədiyəçi-zad oldu, yəni bığın, saqqalın
-qırxdİranlardan oldu. Onda hardan sallanarlar?
+qırxdiranlardan oldu. Onda hardan sallanarlar?
 
 Axund. Həqiqət, bu məsələ çox böyük məsələdir. Buna cavab verə bilmərəm, çünki bayaq ərz elədim: şəriət ki var, tük kimi bir şeydir. Bir az əydim, günahkar
 ollam. Bu sual gərək müctəhiddən soruşulsun.

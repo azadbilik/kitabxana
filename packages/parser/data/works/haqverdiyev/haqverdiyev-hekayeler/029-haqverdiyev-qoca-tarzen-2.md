@@ -17,7 +17,7 @@ Bahar fəsli təzəcə daxil olmuşdu. Qoca tarzən Cavadın arvadı müztərib 
 
 – Ay arvad, dörd aydır ki, mən xəstə yatıram və evin qapısından başımı dişarı çıxarmamışam, İndi bahardır, pəncərədən baxıram, görürəm bahar günəşinin işığı hər yeri tutubdur, ürəyim bərk darıxır, mənim paltarımı ver geyinim, gedim şəhər bağında bir az nəfəs alım, qayıdım evə. Bu neçə ayda bədənimə təmiz hava dəyməyib, bəlkə baharın istisi məni halətə gətirə.
 
-Arvad ərini geyİndirib qolundan yapışıb, pilləkəndən endirib qayıtdı.
+Arvad ərini geyindirib qolundan yapışıb, pilləkəndən endirib qayıtdı.
 
 İndi neçə saat idi ki, əri getmişdi. Gec gəldiyindən, arvad iztiraba düşüb vurnuxurdu.
 

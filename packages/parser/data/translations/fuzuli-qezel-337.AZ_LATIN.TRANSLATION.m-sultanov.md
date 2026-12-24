@@ -17,7 +17,7 @@ Ol zaman, ol ləhzədə canan qəmi candan çıxa.
 Vermə, saqi, mey mənə, qorxum budur ki, məst olam,
 Xalq içində sirri-ləli-dilbər ağzımdan çıxa.
 
-Istədim ta ki, sümükdən mən çəkim peykanını,
+İstədim ta ki, sümükdən mən çəkim peykanını,
 Ehtiyat etdim oxuyla həm ilik büryan çıxa.
 
 Gəl əyilmiş qəddimə rəhm eylə, ahımdan saqın,

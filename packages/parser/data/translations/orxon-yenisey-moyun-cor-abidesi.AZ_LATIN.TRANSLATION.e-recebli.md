@@ -66,7 +66,7 @@ status: DRAFT
 
 25. Müttəfiqindən adam gəldi. Karluklar müttəfiqlərinin yanına gəlmədi, - dedi. Adamları ilə qoşunu karluklara qarşı ................ Kem gözətçi ....... İrtış çayını Arkar başının (zirvəsinin) tuşunda Ər-kamışm altında salla keçdim. On birinci ayın on səkkizində yoluxdum (qarşılaşdım). Bolçu çaymda üç karluku
 
-26. orada dağıtdım. Orada yenə düşərgə saldım. Çik xalqını minliyim (alayım) sürərək gətirdi. ............... tsiz başı qalaçada yayladım, ibadətimi orada elədim. Çik xalqma tutuk verdim. Işbaraları, tarkanları orada təyin etdim..... orada ......... adam gəldi. Qazlıq gölündə
+26. orada dağıtdım. Orada yenə düşərgə saldım. Çik xalqını minliyim (alayım) sürərək gətirdi. ............... tsiz başı qalaçada yayladım, ibadətimi orada elədim. Çik xalqma tutuk verdim. İşbaraları, tarkanları orada təyin etdim..... orada ......... adam gəldi. Qazlıq gölündə
 
 27. dağda gördü. Yağı ................... deyib çağırdı. On beşində ...... Tayğan gölü sahilində toplaşdım. Avanqard dəstəni oraya göndərdim. Adamlar gəldi. Qara Yotalıq (çayını) keçib (onları təqib edən düşməni) gətirdilər. Mən (onlara) doğru yürüdüm ........... oldu. Karluklara
 

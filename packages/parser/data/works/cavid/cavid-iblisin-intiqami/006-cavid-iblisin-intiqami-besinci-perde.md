@@ -184,7 +184,7 @@ R ə’ n a. İstəməm, uf istəməm. Hiç bir nəvaziş istəməm. (Çıqıb g
 
 İk inciqarageyimli. Sənin hər parçan bir əldə olacaq.
 
-**Dördüncüqarageyimli**. Incitməyin, o təslim olacaq.
+**Dördüncüqarageyimli**. İncitməyin, o təslim olacaq.
 
 **Üçüncüqarageyimli**. Mərhəmət zəiflikdir.
 

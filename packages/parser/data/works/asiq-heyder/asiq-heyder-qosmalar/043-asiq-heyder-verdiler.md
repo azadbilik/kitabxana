@@ -23,7 +23,7 @@ Baba, məni bir nadana verdilər!
 
 Qoyun deyil, qoyunlara qatam mən,
 Öküz deyil, cələblərə çatam mən,
-Igid deyil sarılam mən, yatam mən,
+İgid deyil sarılam mən, yatam mən,
 Baba, məni bir nadana verdilər!
 
 Necə baxım, indi bu ev - eşiyə,

@@ -45,7 +45,7 @@ Dedi: "Uğurludur belə bir iqbal."
 Qeysər gördü gəlmiş qapıya baxtı,
 Təslim etdi ona tez tacü taxtı.
 
-Isəvi sevindi bundan o qədər,
+İsəvi sevindi bundan o qədər,
 Verdi ona qızı Məryəmi Qeysər.
 
 Şaha layiq toydan çox danışdılar,

@@ -19,7 +19,7 @@ Bu müyon, milyon insam yaratdın.
 Nolur lütfun ota şamil ki, mən də
 Sənin tək xəlq edim bir nazlı bəndə,
 Qəbul olsa mənim bu iltimasım,
-Dəxİ dünyada yox xofu hərasım” .
+Dəxi dünyada yox xofu hərasım” .
 
 Kəlimullaha oldu vəhy nazil,
 Böyük bir mərhəmət haqqında şamil.
@@ -41,7 +41,7 @@ Qazıb yerdən bir az torpaq çıxartdı,
 O torpağa bez-on kuzə su qatdı.
 
 Yoğurdu palçığı bir çəngə qapdı,
-Nasıl əmr olmuş idİ eylə yapdı.
+Nasıl əmr olmuş idi eylə yapdı.
 O palçıqdan düzüb bir heykəl etdi,
 O dəm Cəbrailə göydən vəhy yetdi,
 Gəlib ol heykələ nəfx etdi bir ruh,

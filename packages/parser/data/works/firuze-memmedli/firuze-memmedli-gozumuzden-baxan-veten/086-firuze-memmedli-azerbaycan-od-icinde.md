@@ -20,7 +20,7 @@ Düşmən elə düşmən oğlu düşməndi, qardaş.
 Min il yeyə çörəyini, içə suyunu,
 Ayağının altındaca qazar quyunu.
 Min hiyləsi, min fəsadı, min bir oyunu
-Bir qazanda qaynayandı, bİŞəndi, qardaş.
+Bir qazanda qaynayandı, bişəndi, qardaş.
 
 Gözündəcə yuyulandı, ütülənəndi,
 Gizli-gizli hərislənən, itilənəndi.

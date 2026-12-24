@@ -38,7 +38,7 @@ Güc veriblər qırğın ilə talana,
 Dəyişilir dünya özü bilmədən.
 
 Biri dedi: – Şair, heç də darıxma,
-Iran, Turan deyib belə qızıxma,
+İran, Turan deyib belə qızıxma,
 Güc gözləmə daha Turqər yazıqdan,
 Dəyişilir dünya özü bilmədən.
 

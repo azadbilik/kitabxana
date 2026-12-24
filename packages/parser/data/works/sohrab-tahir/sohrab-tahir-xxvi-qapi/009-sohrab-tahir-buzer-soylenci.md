@@ -129,7 +129,7 @@ O qaldırdı başı üstə Buzəri,
 Basar olar kim özünə inansa.
 
 Buzər dedi: – Yollan, qayıt Parselə,
-Işlə, ək, biç, ver elinlə əl-ələ,
+İşlə, ək, biç, ver elinlə əl-ələ,
 Sən özünü yorma, cırma bir belə,
 De, şah olmaq istəmirəm mən hələ,
 Basar olar kim özünə inansa.
@@ -183,7 +183,7 @@ Hamı sanır o güclüdür hamıdan.
 Ancaq Turpar alçaltmışdı atanı,
 Necə bir də gedim ona qatdanım,
 Bir də məndən üz döndərsə, odlanıb,
-Itildərəm, qaldıraram baltanı,
+İtildərəm, qaldıraram baltanı,
 Öldürərəm sarı dimdik çolpanı,
 Sağaldaram içimdəki yaranı,
 Hamı sanır o güclüdür hamıdan.

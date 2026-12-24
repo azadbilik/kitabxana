@@ -22,7 +22,7 @@ Mən buranın başbaşısı olmuşam,
 “Mənəm” mənəm deyən öndə durur özündən.
 
 Hörmətim var sənin kimi yaşlıya,
-Iran, Turan durub qarşı qarşıya,
+İran, Turan durub qarşı qarşıya,
 Gəl barışa, ya döyüşə başlayaq,
 “Mənəm” mənəm deyən öndə durur özündən.
 Tunq:
@@ -43,7 +43,7 @@ Tus bu işi, bicləməni qurubdur,
 
 Tunq eşidir bunu, düşür təşvişə,
 Bir qədər də mətəl qalır bu işə,
-Iyirmi min atlı çıxır yürüşə,
+İyirmi min atlı çıxır yürüşə,
 “Mənəm” mənəm deyən öndə durur özündən.
 
 Tunq yolüstü əmr eləyir, bax, belə:
@@ -212,7 +212,7 @@ Eşitdim ki Tusa zəfər çalmısan,
 
 Tunq bir dinclik duydu sanki özündə,
 Vəcdə gəldi arvadının sözündən,
-Iyləyərək öpdü onun üzündən,
+İyləyərək öpdü onun üzündən,
 Əri yedirt, sonra aç, de, sözünü.
 
 Arvadına açdı dedi çox sözü,

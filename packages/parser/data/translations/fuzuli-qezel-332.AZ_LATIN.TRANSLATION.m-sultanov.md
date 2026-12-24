@@ -27,7 +27,7 @@ Həzər et ahi-dilimdən, səni tanrı, bir də
 Yaralı qəlbimə, gəl, zəxmini təkrar eləmə!
 
 Yaşamaq bəs nə imiş, bunca deyirlər bica:
-Içmə mey, sən həvəsi-işrəti zinhar eləmə!
+İçmə mey, sən həvəsi-işrəti zinhar eləmə!
 
 Bircə yar istə, Füzuli, bu əziz ömründə,
 Hər vəfasız gözələ eşqini izhar eləmə!

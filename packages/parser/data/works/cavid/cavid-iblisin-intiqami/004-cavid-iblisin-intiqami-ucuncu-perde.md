@@ -15,7 +15,7 @@ status: DRAFT
 *qoltuqlar qoyulmuş. Hey’ət ə’zaları dürlü millətlərə mənsubdur. Yanlarda mühərrirlər*
 *və katiblər yerləşmiş. Ortadan sola doğru nümayəndələr oturmuşlar.*
 
-**Sədr** (ingiliz lordu ayağa qalqaraq). Həzərat! Mən Avropanın mərkəzində qurulan böyük sülh qurultayını açıq e’lan edirəm. Buraya hər dövlətdən nümayəndələr gəlmiş, hər kəsin mə’lumu olduğu üzrə son zamanlardakı müharibə qorqusu 1914-cü ilə görə daha ağır, daha dəhşətlidir. Biz sülh uğrunda yaqşı mübarizə etmək için millətlər məclisinə tə’sir göstərməliyik və beynəlxalq tərk-silah məqsədilə tərtib olunmuş plan əsasında hərəkət etməliyik. Imdi hörmətli Sovet nümayəndəsinə söz verilir.
+**Sədr** (ingiliz lordu ayağa qalqaraq). Həzərat! Mən Avropanın mərkəzində qurulan böyük sülh qurultayını açıq e’lan edirəm. Buraya hər dövlətdən nümayəndələr gəlmiş, hər kəsin mə’lumu olduğu üzrə son zamanlardakı müharibə qorqusu 1914-cü ilə görə daha ağır, daha dəhşətlidir. Biz sülh uğrunda yaqşı mübarizə etmək için millətlər məclisinə tə’sir göstərməliyik və beynəlxalq tərk-silah məqsədilə tərtib olunmuş plan əsasında hərəkət etməliyik. İmdi hörmətli Sovet nümayəndəsinə söz verilir.
 
 *Alqışlar.*
 

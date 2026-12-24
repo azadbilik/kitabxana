@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Könül xaki-rəhinlə birləşib, kuyin məkan etmiş,
-Iki üftadəni bu hal necə gör mehriban etmiş.
+İki üftadəni bu hal necə gör mehriban etmiş.
 
 Deyil kirpiklərimdə görsənərlər qanlı göz yaşı,
 Bu sinəmdən çıxan oddur, gözümdə aşiyan etmiş.

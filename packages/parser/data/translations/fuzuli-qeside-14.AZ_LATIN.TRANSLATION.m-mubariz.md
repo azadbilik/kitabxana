@@ -73,7 +73,7 @@ Ki, əqlü elmdən eşqin dəyərlidir göhəri,
 Məzaqi-eşq tələb etmə əql əsirindən,
 Nə anlayır yuxu sərməsti nəş’eyi-səhəri?
 
-Inanma əqlə, elə zənn qılma kim aqil,
+İnanma əqlə, elə zənn qılma kim aqil,
 Ağıl gözüylə görər zər dolu xəzinələri.
 
 O şey ki, əql üçün alidir, eşq üçün dundur,
@@ -99,7 +99,7 @@ Güli-həqiqətə məzhər qəbul qıl süvəri.
 Nəcəf fərəh gətirən bir səfalı gülşəndir
 Ki, sinəsinə basıb padişahi-bəhrü bəri.
 
-Itaəti hamıya fərzi heydəri-Səfdər
+İtaəti hamıya fərzi heydəri-Səfdər
 Ki, yox məqamini idrakə kimsənin hünəri.
 
 Onun sifatini insan necə əhatə edər?
@@ -193,7 +193,7 @@ Ki, kimlər ilə bu işdə yapışmışam kəməri.
 Bu yolda ilk qədəmi Katibi atıb, sonra,
 Onun iziylə nişan verdi Heyrəti-hünəri.
 
-Iki əsər var ikən yazdığım əbəsmi mənim
+İki əsər var ikən yazdığım əbəsmi mənim
 Ki, onların biri üz, astarı olar digəri.
 
 Birindən əskik isə, digərindən artıqdır,

@@ -15,7 +15,7 @@ Arif olan, bir od düşüb canıma,
 Əridib döndərir a yağa məni.
 Aşıq deyər, ay ağa,
 Yetiş dada, ay ağa,
-Illər xəstəsi canım,
+İllər xəstəsi canım,
 Yar gəldi, qalx ayağa!
 Ağa olan qulun salmaz nəzərdən,
 Salma nəzərindən, ay ağa məni!
@@ -30,9 +30,9 @@ Yetkin nar, tər sinayə.
 Bir gün də bükərlər ay ağa məni.
 
 Mənim yarım yaşıl geyib, incidir,
-Incə beldə gümüş kəmər, inci, dürr.
+İncə beldə gümüş kəmər, inci, dürr.
 Aşıq deyər, inci, dürr,
-Inci – mərcan, inci – dürr.
+İnci – mərcan, inci – dürr.
 Yaman övlad, bəd qonşu
 Qohum-qardaş incidir.
 Xəstə düşdüm, bu dərd məni incidir,

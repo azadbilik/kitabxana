@@ -23,7 +23,7 @@ status: DRAFT
 *olubsunuz, aya, qiyamətə nə sifətlə gəlib, günahlarınıza nə üzr gətirəcəksiniz? Huşunuzu*
 *başınıza cəm edin, tövbə qapısı həmişə açıqdır. Qorxun qiyamət əzabından, niyə sakit*
 *əyləşib etina etmirsiniz? Yoxsa günahlarınızın hesabının çoxluğu sizi mat edibdir?*
-*Qorxmayın, qorxmayın. Bir qətrə göz yaşı sizin cəmi günahlarınızı yuyub aparar. Isməu-*
+*Qorxmayın, qorxmayın. Bir qətrə göz yaşı sizin cəmi günahlarınızı yuyub aparar. İsməu-*
 *ifhəmu-ya əyyühəl-qafilun. Mən*
 
 bəka-öv əbka-öv təbaka vəcabət-ləhül-cənnət. Hər kəs ağlaya, ağlada və ya ağlayana özünü oxşada behişt ona vacibdir. Bunu mən deyirəm, mən molla ağa Fazil Dərbəndi deyirəm sizə, məhərrəm ayı yaxınlaşır, ağlayın, başınıza döyür... Sinələrinizi qara daşla əzin, başınıza saman tökün, hər nə günah etmiş olsanız, istər səğirə, istər kəbirə, hamısı bir anda bağışlanar. Baxın mənim ətrafımdakı möminlərə. (Ətrafdakılar dizləri üstə çöküb, ağlaşırlar). Budur məşhur tacir, dünyada nə arşını, nə tərəzisi düz olmayıb, peşəsi avam kəndlilərə çürük malı ikiqat qiymətə aldadıb satmaq olub, neçə yetimə qəyyum olub, mallarını yeyib... Amma, ey qəflətdə yatanlar! Ey imansızlar! Bilin, bircə dəqiqə aşura günü sidqi-dildən ağlamağına görə cəmi günahları bağışlanıb, özünə də mənimlə bir yerdə behiştdə məkan verilib. Budur, iyirmi sənə qalabəyilik etmiş. Budur, otuz il kəndxudalıq edən. Budur, məşhur qoçu ki, əlindən hesabsız qanlar tökülüb. Budur, məşhur şürbi ki, ildə on bir ay ayıq olmayıb. Bircə məhərrəm ayı içkini kənar qoyub, təziyədar olub... Görün bunları, ibrət edin. Bir bu qədər işləri görəndən sonra, yoxsa yenə inanmırsınız? Dürüst fikir edin, özünüzə, övladınıza yazığınız gəlsin. Bilin ki, bir qətrə göz yaşı nəinki sizin, hətta ata-babalarınızın da günahlarını yuyub aparır. (Ətrafdakılar yenə ağlayırlar.) Bunu mən deyirəm, mən Fazil Dərbəndi, mən bəka-öv əbka-öv təbaka vəcabət-ləhül-cənnət. Gedin, ey Allahın mömin bəndələri. (Gedir, camaat da dalınca.)
@@ -130,7 +130,7 @@ Qoca kişi. Bu da lazımdır?..
 
 **Molla Kazım**. Necə ona oxşayan? Müxtəsər elə, vaxtım yoxdur!
 
-**Cavanoğlan**. Qız deyil, gəlİndir. Ərinə artıq məhəbbəti olduğundan, mənə məhəl qoymur. Mən də od tutub yanıram.
+**Cavanoğlan**. Qız deyil, gəlindir. Ərinə artıq məhəbbəti olduğundan, mənə məhəl qoymur. Mən də od tutub yanıram.
 
 **Molla Kazım**. Oğlan, sənə nə düşüb özgənin əyalına təəşşüq
 
@@ -180,7 +180,7 @@ A bərəkallah, a bərəkallah.
 
 **Molla Cabbar**. Və əleyküsəssalam, ağayi Molla Qurban, sən də deyəsən bu lotuluqla meydana çıxıbsan, İndi də Dərvişlik edirsən.
 
-**Molla Qurban**. Nə etməli? Ilin on bir ayını bekarıq, çörək lazımdır. Arvad-uşağı ac saxlamaq olmaz, gərək əldə bir vəsilə olsun.
+**Molla Qurban**. Nə etməli? İlin on bir ayını bekarıq, çörək lazımdır. Arvad-uşağı ac saxlamaq olmaz, gərək əldə bir vəsilə olsun.
 
 **Molla Kazım**. A kişi, sənin peşən gözəl peşədir. (Molla Cabbarı göstərir.) Bu bədbəxt oğlu meymun oynatmaqla çörək qazanır.
 
@@ -242,11 +242,11 @@ Min neməti əlvan düzülüb qənşərimizdə,
 
 Sövdayi-plov, şuri-çığırtma sərimizdə.
 
-Əlyovm yenə sərvəti-saman da bizİmdir…
+Əlyovm yenə sərvəti-saman da bizimdir…
 
 Tacir də bizim, bəy də bizim, xan da bizimdir.
 
-Əyan da bizİmdir, fərman da bizİmdir.
+Əyan da bizimdir, fərman da bizimdir.
 
 Çün gəldi məhərrəm, yenə meydan da bizimdir.
 

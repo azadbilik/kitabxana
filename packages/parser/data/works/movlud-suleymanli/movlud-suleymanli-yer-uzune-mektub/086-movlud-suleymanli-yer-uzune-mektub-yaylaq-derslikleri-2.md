@@ -137,7 +137,7 @@ Bir biliciyə deyirlər, loğman qardaş. Deyir, loğman mən deyiləm, çoban y
 
 Belə bir ifadə var: bərəkət üstündən ac addamazlar. Ona görə də çobanlar arxacın yanından keçəni saxlayır.- Bərəkət üstündən ac addama.-deyir.
 
-Iti alaçığın ağzında yemləməzlər.
+İti alaçığın ağzında yemləməzlər.
 
 Bu dediklərimi bilməyən çobanlara əl çobanı deyərlər.
 
@@ -145,7 +145,7 @@ Kök qoyunlar həmişə sürüdən aralı yatar. Ona görə də canavar gələnd
 
 ***
 
-Bu hissləri-duyğuları “Erməni adındakı hərflər” romanında geniş, təfərrüatıyla işləmişəm. Indi daha uyğun, daha yaxın söz tapa bimədiyim üçün o zamanlar yazdığım “Yarpaqsızlıq” poyemasından bir parçanı diqqətinizə çatdırmaq istəyirəm.
+Bu hissləri-duyğuları “Erməni adındakı hərflər” romanında geniş, təfərrüatıyla işləmişəm. İndi daha uyğun, daha yaxın söz tapa bimədiyim üçün o zamanlar yazdığım “Yarpaqsızlıq” poyemasından bir parçanı diqqətinizə çatdırmaq istəyirəm.
 
 Kimə axır çayımız, görəsən?
 Görəsən, körpüsündən keçilirmi?

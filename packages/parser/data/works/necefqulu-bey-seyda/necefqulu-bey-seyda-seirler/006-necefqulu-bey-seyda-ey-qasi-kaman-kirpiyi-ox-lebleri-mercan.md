@@ -66,7 +66,7 @@ Vər indi icazə olalım ta sənə məhman.
 
 Tarü nəy ü bərbət çalınıb, dəf urula həm,
 
-Sərməst ola zahid Iəb-i məydən, ola xürrəm,
+Sərməst ola zahid İəb-i məydən, ola xürrəm,
 
 Saqi oluban məy vərəsən sən mənə hər dəm,
 

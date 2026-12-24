@@ -126,7 +126,7 @@ Gəl, ya da mən gəlim ağuşuna!»
 
 Muxtar dedi: «Əziz dayə, mənim qollarım zəncirli, ayaqlarım qandallıdır, bunların ağırlığından heç tərpənə bilmirəm. Mən necə onun yanına gedə bilərəm? Sən bizə yardım et, qoy o mənim yanıma düşsün, çünki mənim heç imkanım yoxdur».
 
-Dayə gəlib olanları qıza danışdı. Qız o saat dilləndi: «Dayə can, dayə can, durma, tələs, get, yaxşıca bax gör mən bacadan içəri düşə bilərəmmi?» Dayə çıxıb çox ehtiyatla bir möhkəm zənbil və bir də möhkəm ip tədarükü gördü. O, şahzadənin yanına gəlib dedi: «cİndi isə səbirli ol, gecə düşsün, hamı yatsın, mən də səni bacadan aşağıya düşürüm».
+Dayə gəlib olanları qıza danışdı. Qız o saat dilləndi: «Dayə can, dayə can, durma, tələs, get, yaxşıca bax gör mən bacadan içəri düşə bilərəmmi?» Dayə çıxıb çox ehtiyatla bir möhkəm zənbil və bir də möhkəm ip tədarükü gördü. O, şahzadənin yanına gəlib dedi: «cindi isə səbirli ol, gecə düşsün, hamı yatsın, mən də səni bacadan aşağıya düşürüm».
 
 Qız bütün gün ürəyinin qanını içə-içə gecənin düşməyini gözlədi. Elə ki gecə düşdü, dayə ilə qız qalanın başına qalxdılar. Dayə qızı zənbilə oturdub, ehmalca ipi boşaltmağa başladı və zənbil aşağıya düşdü. Muxtar şahzadənin onun yanına düşdüyünü görəndə həyəcandan dili tutuldu, huşunu itirdi. Bir az özünə gələndə Muxtar zəncirlərin, qandalların ağırlığına baxmayaraq, ayağa qalxıb şahzadənin qarşısında təzim etdi və dedi: «Ey sərv boylum, çinar qamət-lim, mənim vəziyyətimdən xəbərdarsan. Bilirsən ki, bir məhbusam və bilirsən ki, məhbusun halı, vəziyyəti bundan yaxşı ola bilməz, ona görə də məni məzur tut». Qız onun başını qucaqlayıb dedi: «Allaha şükürlər olsun ki, məni səninlə görüşdürməklə bəxtəvər etdi. De görüm, sən necə, xoşbəxtsənmi?»
 
@@ -244,7 +244,7 @@ Qız dedi: «Əsla, elə bir şeyi düşünmə! Məni bu dünyada Muxtardan baş
 
 Bundan sonra qız İslam dinini qəbul edib müsəlman oldu. Əbül-Əla buna çox sevinirdi.
 
-O, gəlinini də, nəvəsini də min bir nəvazişlə öpüb qucaqladı. Qız dedi: «cİndi isə mən yola düşüm. Oğlumu sənə əmanət qoyuram. Qoy o sənə mənimlə Muxtarı xatırlatsın. İndi sən məni müşayiət etmək üçün on yaxşı silahlanmış, fərasətli, çevik döyüşçü ver, özün isə ordunu hazır vəziyyətə gətir. Elə ola bilər ki, gecə hücuma keçməli olasan. Mənim işarəmi gözləyərsən».
+O, gəlinini də, nəvəsini də min bir nəvazişlə öpüb qucaqladı. Qız dedi: «cindi isə mən yola düşüm. Oğlumu sənə əmanət qoyuram. Qoy o sənə mənimlə Muxtarı xatırlatsın. İndi sən məni müşayiət etmək üçün on yaxşı silahlanmış, fərasətli, çevik döyüşçü ver, özün isə ordunu hazır vəziyyətə gətir. Elə ola bilər ki, gecə hücuma keçməli olasan. Mənim işarəmi gözləyərsən».
 
 Əbül-Əla həmin dəqiqə on cəngavərin hazır olmasını buyurdu. Qız da dayəsi ilə bir yerdə cəngavər paltarı geyinib, yaraqlanıb-yasaq-lanıb ata mindilər. Axşam qaranlığında, heç kəsin xəbəri olmadan, səssiz-səmirsiz, dayəsi və on cəngavərlə birlikdə yola düşdü. Onlar Xərəşnənin darvazalarına yaxınlaşdıqda qız cəngavərləri geri göndərdi, özü isə dayəsi ilə birlikdə şəhərə girdi. Kafirlər gələnlərin şahzadə ilə dayənin olduğunu bildikdə onları alqışlamağa başladılar. Adamlar bu şad xəbəri o saat Əbdül-Üzzaya çatdırdılar. Hökmdar bu xəbərə çox sevindi və o saat qızını qarşılamaq üçün yola çıxdı.
 

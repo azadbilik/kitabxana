@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Yıxdın könlüm şəhrini,
 Dad fələk, aman fələk!
-Içdim hicran zəhrini,
+İçdim hicran zəhrini,
 Zülm etdin yaman, fələk!
 
 Qara geyibdi sazım,

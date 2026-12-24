@@ -46,7 +46,7 @@ Tədbiri-qətli-Ali-Əba qıldun, ey fələk,
 Fikri-qələt, xəyali-xəta qıldun, ey fələk.
 Bərqi-səhabi-hadisədən tiğlər çəküb,
 Bir-bir həvaleyi-şühəda qıldun, ey fələk.
-Ismət hərəmsərasinə hörmət rəva ikən,
+İsmət hərəmsərasinə hörmət rəva ikən,
 Pamali-xəsmi-bisərü pa qıldun, ey fələk.
 Səhrayi-Kərbəlada olan təşnələblərə,
 Rigi-rəvan seyli-bəla qıldun, ey fələk.

@@ -30,7 +30,7 @@ Hələ gördüklərimin dörddə birin yazmayıram!
 Hələ mən dörddə birin yazmayıram, karına bax,
 Üstümə gündə söyürsən bu qədər, arına bax,
 Özün insaf elə, əfkarına, ətvarına bax!
-Istəmirsən yazam? Öz eybli kirdarına bax!
+İstəmirsən yazam? Öz eybli kirdarına bax!
 Kişi, sən eybini qan, mənlə əbəs cəng eləmə!
 Özünü, həm məni bu barədə diltəng eləmə!
 

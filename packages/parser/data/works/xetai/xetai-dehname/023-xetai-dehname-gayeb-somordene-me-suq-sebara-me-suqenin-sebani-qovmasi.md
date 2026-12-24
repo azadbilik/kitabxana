@@ -71,7 +71,7 @@ Səndən dolu əşgimə cuyistan.
 Çox söyləmə, ey yalançı göftar,
 Vardır bu dəmində buyi-murdar.
 Hər nikbət ağız ki, sözün açar,
-Iman gedərü firiştə qaçar.
+İman gedərü firiştə qaçar.
 Əsmə gəhi solda, gah sağda,
 Təzmə gəhi yolda, gah dağda.
 Mən səncələyin yalançı sürmən,

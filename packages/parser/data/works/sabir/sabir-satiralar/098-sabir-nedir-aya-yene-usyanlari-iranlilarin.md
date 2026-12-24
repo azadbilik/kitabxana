@@ -22,10 +22,10 @@ O yetim Məmdəlidən var yenə bir pis xəbərim;
 Belə derlər ki, qoyub təxti qaçıb taci-sərim,
 Sığınıb konsula xaqanları iranlıların,
 Dərhəqiqət pis imiş qanları iranlıların!
-Əhli-Iran bu qədər bişərəf olsun, nə üçün?
+Əhli-İran bu qədər bişərəf olsun, nə üçün?
 Düşməni-tərzi-ümuri-sələf olsun, nə üçün?
 Yeni Osmanlı2 kimi naxələf olsun, nə üçün?
-Bata, ya rəb, görüm Iranları iranlıların!
+Bata, ya rəb, görüm İranları iranlıların!
 Dərhəqiqət pis imiş qanları iranlıların!
 Üçcə il qoymadılar təxtdə rahət yaşasın,
 Bir doyunca çıxarıb kef, edib işrət yaşasın,

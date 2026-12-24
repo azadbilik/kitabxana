@@ -33,7 +33,7 @@ Qan fışqıran yarama
 Səpilən duz Kəlbəcər.
 
 Dağ çökdürən cəbrimsən,
-Can çəkİŞən səbrimsən,
+Can çəkişən səbrimsən,
 Qazılmamış qəbrimsən,
 Dərdimdə üz, Kəlbəcər.
 

@@ -69,7 +69,7 @@ Ulduza şəbih nəqşi, yeri göy kimi əxzər,
 Nəzzarəsi bəhhac.
 Tiri-nəzəri əhli-təmaşaya müqərrər,
 Hər butəsi amac.
-Içində onun şölə verə tələti-dilbər,
+İçində onun şölə verə tələti-dilbər,
 Tabəndeyi-vəhhac.
 Görən deyə bu mahdır, ol, çərxi-pürəxtər,
 Ya bəhri-pürəmvac.
@@ -119,7 +119,7 @@ Vəzir . Di get, mürəxxəssən!
 Hacı Salah baş vurub otaqdan çıxır, sonra tez Ziba xanım otağın o birisi qapısını
 bərk ikiəlli açıb çığıra-çığıra içəri girir, vəzir qorxub, səksənib geri baxır.
 
-Zibaxanım . Istəkli arvadına yaxası qızıl düyməli nimtənə buyurursan;
+Zibaxanım . İstəkli arvadına yaxası qızıl düyməli nimtənə buyurursan;
 barakallah sənin kişiliyinə!.. Deyəcəksən də ki, bacın onu
 Şölə xanıma sovqat göndərib, barakallah! Bacını mənə tanıdırsan?
 Sənin bacın xəsislikdən pəniri şüşəyə qoyuğ çöldən əppək batırır, elə
@@ -173,7 +173,7 @@ gedim xanın yanına, sonra qayıdıb gəlləm otağına, görüm necə eylərə
 (Ayağa durur, istir getsin, Ziba xanım girir içəri).
 Zibaxanım . Bu gün nahara, şama nə buyurursan, hazır etdirim?
 Vəzir . Zəhrimar, zəqqum! Sən mənə belə xörək yediribsən ki,
-bir ay da yeməsəm acımanam. (Istir gedə, otağın ortasında bir xəlbir
+bir ay da yeməsəm acımanam. (İstir gedə, otağın ortasında bir xəlbir
 düşmüş imiş, gözü qapıda, fikirli getdiyi yerdə ayağını xəlbirin sağanağının
 bir başına basır, o başı qalxıb taraq dəyir onun dizinə. Uf edib
 dizin tutur, əylənir, qaşqabağı tökülmüş, üzün arvadına tutub çığıraçığıra).
@@ -271,7 +271,7 @@ Pərdə salınır
 
 IKIMCI MƏCLIS
 
-Ikimci məclis Şölə xanımın otağında vaqe olur. Teymur ağa və Nisə xanım
+İkimci məclis Şölə xanımın otağında vaqe olur. Teymur ağa və Nisə xanım
 qabaq-qabağa ayaq üstə danışırlar.
 
 Teymur ağa. De görüm, bu işin çarəsi nədir? Bu nə xəyaldır ki,
@@ -311,7 +311,7 @@ düşsə, Mirzə Səlim bişək qabağa çıxacaq, atasın yerin tutacaq, indi b
 fikirdədir ki, xana desin, onu bu vilayətdən qovdursun.
 Teymur ağa. Onun ağzı deyil, mənim mirzəmi qovdura!
 Mənim atamın mərhəmətləri ona haram olsun ki, mənim haqqımda bir
-tövr bədniyyət olubdur! Inşallah taala onun tədbirlərinin hamısını
+tövr bədniyyət olubdur! İnşallah taala onun tədbirlərinin hamısını
 pozub öz mətləbimə çataram. Amma doğru deyirsən; hələ gərək vəzir
 bizim məhəbbətimizi anlamaya. Şölə xanım hardadır? Mənim ona bir
 para deyəsi sözüm var.
@@ -326,7 +326,7 @@ Zibaxanım . Ay ləçər, axır işi o yerə yetiribsən ki, mənim qaravaşım�
 söyüb mənim üstümə göndəribsən? Vəzir səni belə qudurdubdur?
 (Görür ki, otaqda heç kim yoxdur. O yana-bu yana baxıb söyləyir).
 Ax, hardadır bu dilaram çəngi? Evi yıxılsın Mirzə Həbib vəzirin
-ki, bizim axırımızı bu günə çıxartdı. (Istir geri dönsün, kişi sədası
+ki, bizim axırımızı bu günə çıxartdı. (İstir geri dönsün, kişi sədası
 eşidir, səksənir, əylənir). Vay, yad kişinin səsi gəlir! Vay, indicə qapıdan
 girəcəkdir, qapıdan çıxa bilmənəm, necə edim? (O yana-bu yana
 vurxunub girir pərdə dalısında gizlənir, sonra Teymur ağa ilə Şölə
@@ -378,7 +378,7 @@ Xacə Məsud baş vurub gedir.
 
 Şölə xanım. De görüm, başına nə qəziyyə gəlibdir? Amma olur
 ki, söyləməyi uzun çəkə, nə lazım zəhmət vermək!
-Vəzir . Xeyr, uzun çəkməz. Iş budur ki, mən bir neçə bəylər ilə
+Vəzir . Xeyr, uzun çəkməz. İş budur ki, mən bir neçə bəylər ilə
 xanın hüzurunda oturmuşduq. Teymur ağanın güclülüyündən söz
 düşdü. Hamı bəylər dedi ki, tamam Lənkəranda Teymur ağadan güclü
 bir kimsənə tapılmaz; xan da təsdiq elədi. Mən inkar etdim ki, Teymur
@@ -436,11 +436,11 @@ Vəzir . Ay ləçər, hələ sən bir özün mənə cavab ver ki, sən
 naməhrəm ilə bir pərdənin dalısında nə qayırırsan?
 Ziba xanım. Yaxşı, mən deyim. Arvadın Şölə xanım mənim
 qaravaşıma söymüşdü, mən gəlmişdim onun ilə dalaşam ki, niyə həddindən
-çıxır; ittifaqən onu otaqda görmədim. Istəyirdim geri qayıdam,
+çıxır; ittifaqən onu otaqda görmədim. İstəyirdim geri qayıdam,
 gördüm ki, qapı tərəfdən bir yad adam Şölə xanım ilə danışa-danışa
 gəlir. Girdim bu pərdənin dalısına, gizləndim; görüm olar nə qayracaqlar
 ki, sonra səni xəbərdar edim. Xüsusən ki, üzüaçıq yad adama
-görükə bilməzdim. Ittifaqən sən bura gələndə o adam da girdi pərdənin
+görükə bilməzdim. İttifaqən sən bura gələndə o adam da girdi pərdənin
 dalısına gizləndi.
 Vəzir . Niyə çıxıb o saat məni xəbərdar etmədin, əgər doğru
 deyirsən?
@@ -462,7 +462,7 @@ ilə bir yerdə görərdin, Ziba xanım bilirdi ki, mən bu gün hamama
 getdim; belə xəyal edib ki, mənim otağım xalidir, öz sevgilisini bura
 çağırıb istirmiş eyş-işrətə məşğul olsun; çünki bu gün sənin növbətin
 onun yanında olmaq səbəbilə sevgilisini öz otağına gətirə bilməzdi.
-Ittifaqən hamam suyu kəsilmək səbəbilə biz qəflətən geri qayıtdıq.
+İttifaqən hamam suyu kəsilmək səbəbilə biz qəflətən geri qayıtdıq.
 Ona binaən qaça bilməyib, hər ikisi giriblər bu pərdənin dalısına ki,
 bəlkə mən çölə-bayıra çıxan zamanda fürsət tapıb qaçsınlar. Doğru
 söz budur, əqlini başına yığ, bu bihəyanın məkrinə uyub, mənim haqqımda
@@ -470,7 +470,7 @@ nahaq bədgüman olma!
 Ziba xanım (Şölə xanıma çığıra-çığıra). Ay ləktə, bu necə sözdür
 ki, özündən qayrırsan? Öz işini mənim üstümə qoyursan? Vay,
 vay, mən özümü öldürrəm!..
-Şölə xanım. Ləktəsən də, ləçərsən də, kovulsan da! Istər
+Şölə xanım. Ləktəsən də, ləçərsən də, kovulsan da! İstər
 özünü öldür, istər qoy, sənin məkrü felin tamam Lənkəran xalqına
 məlumdur. Çığırmaq ilə özünü təmizə çıxara bilməzsən! Ərin gözü
 var, görür ki, bu iş sənin işindir, ya mənim işimdir?
@@ -485,7 +485,7 @@ yalançılığa sərf edibsən!
 Ziba xanım (acıqlı). Mən yalançıyam? Doğru danışan sənsən?
 Necə ki, söylədiyin nağıldan məlum oldu…
 
-Vəzir . Itil gözümün önündən, ləçər! (Ziba xanım otaqdan çıxır).
+Vəzir . İtil gözümün önündən, ləçər! (Ziba xanım otaqdan çıxır).
 Şölə doğru de, bu işdən xəbərin varmı?
 Şöləxanım . Mən hərgiz bu xüsusda təqsirli deyiləm!
 
@@ -493,7 +493,7 @@ Bu halda xacə Məsud əlində qəhvə fincanı daxil olub vəzirin dal tərəfi
 
 Xacə. Ağa, qəhvə buyurursunuzmu?
 Vəzir (geri dönüb, əlilə qəhvə fincanına vurub xacə Məsudun
-üstünə dağıdır). Itil cəhənnəmə, məlun! Bu hövsələmin dar vaxtında
+üstünə dağıdır). İtil cəhənnəmə, məlun! Bu hövsələmin dar vaxtında
 nə qəhvə içmək yeridir! Mən bu saat xan qulluğuna gedirəm.
 
 Xacə Məsud geri dönüb dağılan qəhvəni üstündən silə-silə.
@@ -540,7 +540,7 @@ Xa n . Kişi, de görüm, ərzin nədir?
 suvarmağa aparmışdım; birdən əlimdən qurtuldu, qaçdı. Bu kişi qabaqdan
 gəlirdi; çağırdım, a kişi, allah xatiri üçün bu atı qaytar. Əyilib yerdən
 bir daş götürüb ata sarı tulladı, daş atın sağ gözünə dəyib töküldü.
-Indi at məsrəfdən çıxıbdır; diyəsini istirəm, vermir; mənim ilə cəngü
+İndi at məsrəfdən çıxıbdır; diyəsini istirəm, vermir; mənim ilə cəngü
 cədəl edir.
 Xan (ikinci ərizəçiyə). A kişi, belədir?
 İkinci ərizəçi. Başına dönüm, belədir, amma mən qəsdən daş
@@ -575,7 +575,7 @@ sizin ədalətinizin bərəkətindədir.
 naxoş idi. Dedilər ki, bu kişi həkimdir. Getdim, üç tümən pul buna
 verib qardaşımın üstünə gətirdim. Bu ümid ki, qardaşımı sağaldacaqdır.
 Gələn kimi qardaşımdan qan aldı, Qanı kəsilən kimi qardaşım
-canın tapşırdı. Indi deyirəm, kişi, barı pulumu özümə qaytar. Pulumu
+canın tapşırdı. İndi deyirəm, kişi, barı pulumu özümə qaytar. Pulumu
 vermədiyi yetməz, hələ deyir ki, qan almasaydı dəxi pis olacaqdı; hələ
 genə məndən iddiası var. Dadıma yetiş, başına dönüm!
 Xan (ikimci ərizəçiyə). Cənab həkim, necə qan almasaydın dəxi
@@ -701,7 +701,7 @@ Bu halda xacə Məsud girir.
 Xacə Məsud. Nə olacaq! Vəzir xana ərz elədi, xan Teymur
 ağanı gətirib istirdi boğdursun. Teymur ağa tapança çəkib fərraşları
 dağıtdı, aralıqdan çıxdı. Xan dalısınca əlli adam buyurdu ki, hər yerdə
-tapsalar tutub qolu bağlı gətirsinlər ki, öldürsün. Indi tamam şəhəri və
+tapsalar tutub qolu bağlı gətirsinlər ki, öldürsün. İndi tamam şəhəri və
 evləri ondan ötrü axtarırlar.
 
 Nisə xanım qüssədən ah çəkir; bu halda qapı açılır. Teymur ağa içəri girir.
@@ -718,7 +718,7 @@ Xacə Məsud çıxır çölə.
 
 Teymur ağa. Sənin xəyalına gəlir ki, mən ölüm qorxusundan
 bu gün Nisə xanımı görməyə gəlməyəcəkdim? Bu başı qoymuşam
-onun uğrunda! Amma mən işsiz də gəlməmişəm. Istirəm, bu gecə
+onun uğrunda! Amma mən işsiz də gəlməmişəm. İstirəm, bu gecə
 Nisə xanımı götürüb qaçam. Dəxi bundan sonra onu burada qoymaq
 olmaz! Sənin ərin mənim ilə nəməkbəhəramlıq binasını qoyubdur;
 mən dəxi öz nişanlımı onun əlində qoyub, ondan sonra bura gəlibgedə
@@ -799,7 +799,7 @@ görüm, ana, mətləbin nədir?
 Pərixanım . A qadan alım, bir cüzvi mətləbdir. Getmişdim falçı
 Qurbana dua yazdırmağa ki, Allah sən qızım Şölə xanımdan bir oğlan
 kəramət eləsin. Falçı duanı yazıb buyurdu ki, gərək vəzirin başının üç
-ağırı buğda səməni qoyub füqəraya paylayasan. Indi gərək sənin başının
+ağırı buğda səməni qoyub füqəraya paylayasan. İndi gərək sənin başının
 üç ağırını tutam, səməni vaxtı keçir.
 Vəzir . Əcəb təklif edirsən, ana! Mənim başımı necə çəkib ağırını
 tutacaqsan, madam ki, başım bədənimdədir.
@@ -815,15 +815,15 @@ ki, deyiblər əməl elə, taki Allah Şölə xanımın arzusun bitirsin.
 Pərixanım . Bəli, qadan alım. Nisə xanım, badyanı qoy başına!
 Nisə xanım badyanı geydirir. Badya vəzirin qaşına qədər girib aşağı getmir. Nisə
 xanım zor edir.
-Vəzir . Ay aman, burnum əzildi! Nə qayırırsan, yavaş! (Iki əlli
+Vəzir . Ay aman, burnum əzildi! Nə qayırırsan, yavaş! (İki əlli
 badyanı qaldırır).
 Pərixanım (tez). A qız, o böyük badyanı gətir.
 
 Nisə xanım yüyürüb tez böyük badyanı gətirir.
 
 Vəzir . Ay ana, Allahı sevirsən, olmazmı bu iş özgə vaxta qala?
-Indi səninlə vacibi danışası mətləbim var.
-Pərixanım . Olmaz, vaxtı keçər, a qadan alım! Incimə, bir dəqiqəlik
+İndi səninlə vacibi danışası mətləbim var.
+Pərixanım . Olmaz, vaxtı keçər, a qadan alım! İncimə, bir dəqiqəlik
 işdir. Biz də səndən ötrü çalışırıq! (Ağlamaq halında). Bəs bu
 axır ömrümdə sən rəva görürsən ki, mən Şölə xanımın qucağında oğul
 görməyim ölüm? (Gözün yaşla doldurur, Nisə xanıma üzün tutur).
@@ -836,7 +836,7 @@ qapıya sarı ötürür. Teymur ağa qapıdan rədd olduqda Nisə xanım badyan�
 Vəzir . Ana, indi otur səninlə söz danışacağam.
 Pərixanım . Baş üstə, oğul!
 
-Istir otursun, bu halda həyətdə çox qalmaqal səsi gəlir. Bir dəqiqə çəkməmiş
+İstir otursun, bu halda həyətdə çox qalmaqal səsi gəlir. Bir dəqiqə çəkməmiş
 Teymur ağa əlində tapança otağa daxıl olur. Vəzir onu görən kimi başlayır titrəməyə.
 
 Teymur ağa. Mənim atamın yaxşılıqları sənə haram olsun!
@@ -859,7 +859,7 @@ mənim başımı apararsınız. Başım da asanlıqla ələ gəlməz! Bismillah,
 əgər hünəriniz var, ayaq irəli qoyun. (Tapançanı yuxarı qalxızır).
 Səməd bəy. Ağa, fərz elə ki, onun ilə öldürdün bir adamı; mənim
 ilə əlli cəzairçi var, buları ki, qırıb qurtara bilməzsən? Bu hərəkətlər
-nə lazımdır? Inanın ki, xan əhd edibdir sizə bir zad etməsin.
+nə lazımdır? İnanın ki, xan əhd edibdir sizə bir zad etməsin.
 Teymur ağa. Mənim hərgiz onun əhdinə etibarım yoxdur. O
 hansı əhdin üstündə durubdur ki, ona inanmaq olar? Söz odur ki, dedim.
 
@@ -868,7 +868,7 @@ süd qardaşı Riza ilə içəri girir.
 
 Səlim bəy. Səməd bəy, geri çəkil! Teymur ağa, başın sağ olsun!
 Əmin xan dərya üzündə seyrə çıxmışdı, qəflətən bərk külək əsib,
-lötgə çevrilib, xan dəryaya qərq olubdur. Indi xalq xanlıq imarətinin
+lötgə çevrilib, xan dəryaya qərq olubdur. İndi xalq xanlıq imarətinin
 ətrafına cəm olub özlərinə xan istirlər. Təşrif gətirin!
 
 Teymur ağa. Riza belədirmi?

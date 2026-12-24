@@ -306,7 +306,7 @@ adam kimi dodaqlarını tərpədir. Sonra salavat çevirib Quranı açıb oxuyur
 
 **Güləndam**. Qapılara niyə gedir? Qızıl kimi əlləri var, əlindən hər bir iş gəlir, işləyib özünü də dolandırar, uşağını da.
 
-**Sərəncam**. Cavan gəlİndir, o tək dolanamı bilər? Adına əlli min söz qoşarlar.
+**Sərəncam**. Cavan gəlindir, o tək dolanamı bilər? Adına əlli min söz qoşarlar.
 
 **Gülpəri**. Gülməmməd kişinin oğlu Mədəd onu bir vaxt istəyirdi. Fatmanisəni atası ona verməyib, Tarıquluya verdi. O gündən indiyədək Mədəd evlənməyir. Deyir, Fatmanisənin əri ölüncə subay oturacağam. Elə ki
 

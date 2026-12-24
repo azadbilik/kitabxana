@@ -27,7 +27,7 @@ Qazı anasını dinləyib mat-məəttəl qonaqlarının yanına keçir. O, süfr
 
 Qazı ortancıl qardaşa müraciət edir: «Bəs sən necə bildin ki, bu quzu it südü ilə bəslənmişdir?» Gənc cavab verdi: «Çox sadə, mən ətin ağ və qırmızı xətlərinin arasında sarı nəm pərdəni görən kimi başa düşdüm ki, bu quzu it südü ilə bəslənmişdir».
 
-Onda qazı kiçik qardaşdan soruşur: «cİndi sən de görüm, sən nədən başa düşdün ki, mən qeyri-qanuni doğulmuşam?» Kiçik qardaş cavab verdi: «Çox sadə, ancaq qeyri-qanuni doğulan adamlar qapı arxasında durub içəridəki söhbətləri dinləmək kimi nalayiq xislətə malik ola bilərlər. Sən isə bizim qarşımıza yeməkləri düzdürüb özün çıxdın ki, qapının arxasından bizim danışığımıza qulaq asasan».
+Onda qazı kiçik qardaşdan soruşur: «cindi sən de görüm, sən nədən başa düşdün ki, mən qeyri-qanuni doğulmuşam?» Kiçik qardaş cavab verdi: «Çox sadə, ancaq qeyri-qanuni doğulan adamlar qapı arxasında durub içəridəki söhbətləri dinləmək kimi nalayiq xislətə malik ola bilərlər. Sən isə bizim qarşımıza yeməkləri düzdürüb özün çıxdın ki, qapının arxasından bizim danışığımıza qulaq asasan».
 
 Qazı bu eşitdiklərinə məəttəl qalmışdır. Nəhayət, özünə gələndən sonra deyir: «Şahzadələr, indi buyurun görüm, təşrif gətirmə-yinizin səbəbi nədir? Deyin, sizə nə lazımdırsa, həll etməyə hazıram». Şahzadələr sözə başlayırlar: «Atamız bizə ölümündən qabaq üç min qızıl dinar vermişdir. Biz o pulları gizli bir yerdə torpağa basdırdıq. Bir müddət sonra pulları götürmək üçün basdırdığımız yerə yollandıq, amma qazanda gördük ki, min dinar əskikdir. Əgər oğru bunu etmişdirsə, niyə pulun hamısını götürməmişdir? Biz başa düşə bilmirik ki, bu nə işdir?»
 

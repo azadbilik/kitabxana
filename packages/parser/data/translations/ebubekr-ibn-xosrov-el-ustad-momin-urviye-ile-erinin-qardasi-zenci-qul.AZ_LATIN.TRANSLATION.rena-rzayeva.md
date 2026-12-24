@@ -143,7 +143,7 @@ Oğlan başa düşür ki, onun səyləri əbəsdir və qız öz fikrində israrl
 «Rədd etmə məni, yalvarıram,
 Yoxsa, ömürlük məhv olaram.
 
-Ey Ürviyə, gəl daşı ətəyindən tök, məni rədd edib, qəzəbləndirmə, mənim həyatımla oynama». Ürviyə bu sözləri qapının arxasından eşidib heç bir cavab vermir. Bu, oğlanı lap qəzəbləndirib özündən çıxarır və o deyir: «cİndi ki belə oldu, gör mən sənin başına nə oyunlar gətirirəm, gör mən səni el içində necə rüsvay edirəm.
+Ey Ürviyə, gəl daşı ətəyindən tök, məni rədd edib, qəzəbləndirmə, mənim həyatımla oynama». Ürviyə bu sözləri qapının arxasından eşidib heç bir cavab vermir. Bu, oğlanı lap qəzəbləndirib özündən çıxarır və o deyir: «cindi ki belə oldu, gör mən sənin başına nə oyunlar gətirirəm, gör mən səni el içində necə rüsvay edirəm.
 
 İndi ki oldu belə, xəlvətə çəkilərəm ki,
 

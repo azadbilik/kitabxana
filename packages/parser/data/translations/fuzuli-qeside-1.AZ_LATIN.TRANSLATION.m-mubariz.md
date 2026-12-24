@@ -93,7 +93,7 @@ Pərdə sübhün çöhrəsindən, nurə qərq olmaz fəza.
 Öylə sultan ki, kərəm gül şaxəsi fəqr əhlinə,
 Hər nəfəsdə yüz tükənməz ne’mət etmişdir əta.
 
-Iltifatilə geyinmiş fəqr sərvət paltarı,
+İltifatilə geyinmiş fəqr sərvət paltarı,
 Bir baxışla verdi gövhər qiyməti sadə daşa.
 
 Həq vəlisidir, vilayət təxtinin şahənşəhi,
@@ -140,7 +140,7 @@ Yoxdur həqq əmrinə tabe’likdən özgə müddəa.
 Hər qədər ki, rəhnümalıq etməmişdin Adəmə,
 Baş verərdi taətində Adəmin hər gün xəta.
 
-Indi çoxdandır Nəcəfdə iqtida etmiş sənə,
+İndi çoxdandır Nəcəfdə iqtida etmiş sənə,
 Taətində hər xəta kim var idi, qılmış qəza.
 
 Çıxdı müşriklik pasından şər’i-həqq ayinəsi,
@@ -199,7 +199,7 @@ Sanki xətti-üstüvadır, meyl qılmaz sağ-sola.
 Bu bəladən ol əlili-dərdimənd olsun rəha.
 
 Tutiyi-şəkkər şikəndir, vəsfini vird eyləmiş,
-Istəməz övsafını zağü zəğən etsin əda.
+İstəməz övsafını zağü zəğən etsin əda.
 
 Üns baği, qüds gülzarində bir bülbüldür o,
 Dar qəfəs küncündə layiqdirmi ki, məhbus ola?
@@ -222,7 +222,7 @@ Kim, edibdir hüsni-sə’yin həqqi batildən cida.
 Təb’imin tutisi dil açmış fəsahətlə mənim,
 Hüsn gülzarında kamımca edər şurü nəva.
 
-Istərəm vəsf eyləyim ancaq Əli övladini,
+İstərəm vəsf eyləyim ancaq Əli övladini,
 Etməyim biganə bir şəxsi təvəqqö’lə səna.
 
 Tövbə qıldıq ömrümüzdə kimsəni mədh etməyək,

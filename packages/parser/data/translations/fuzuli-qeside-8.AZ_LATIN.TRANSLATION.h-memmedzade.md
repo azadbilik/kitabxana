@@ -56,7 +56,7 @@ Yoxsa azğın düşmən haradan Mustəfa övladı ilə vuruşa tab gətirərdi?
 Düşmən fəsadın zühuru üzündən,
 
 Hərçənd ki, özünü təsbit etmək üçün Allahı dandı.
-Sənin möcüzünə bu yetər ki, indi ondan Iz qalmamış, fəna örtüyünə bürünmüşdür.
+Sənin möcüzünə bu yetər ki, indi ondan İz qalmamış, fəna örtüyünə bürünmüşdür.
 
 Sənin əlamətlərinin izləri,
 Əbədi olaraq varlığın əlindədir.

@@ -58,7 +58,7 @@ Ustadlar ustadnaməni iki yox, üç deyər, biz də deyək üç olsun, namərdl�
 
 Bü dünyada kamal nədi, var olan,
 Ağlı az olsa da başdı, deyərlər.
-Ixtiyarı xəlayiqə car olan,
+İxtiyarı xəlayiqə car olan,
 Adam cərgəsinə keçdi, deyərlər.
 
 Bayquş olub viranalıq eyləsə,
@@ -69,7 +69,7 @@ Ağzından cəvahir saçdı, deyərlər.
 Arayıban xiridarın tapgilan,
 Xüffət çəkib, namus-arın tapgilan,
 Aşıq Kamal bərabərin tapgilan,
-Indən sonra sənə yaşdı, deyərlər.
+İndən sonra sənə yaşdı, deyərlər.
 
 Dostlar, sizə haradan, kimdən xəbər verim, Tifarqanda1 Xoca Mayıl adlı bir adam var idi. Xoca Mayılın Abbas adlı çox ağıllı bir oğlu var idi.
 Bir gün Xoca Mayıl bərk xəstələndi, arvadını yanına çağırıb, vəsiyyət elədi:
@@ -101,8 +101,8 @@ Abbas dedi:
 Gedib Abbasa bir saz gətirdilər. Abbas sazı sinəsinə basıb, görək nə dedi:
 
 Ruzi-əl-məhşərdə mövlam eşqinə
-Içmişəm kövsərdən bir cami-ləziz.
-Iskəndər axtardı, tapıb içmədi,
+İçmişəm kövsərdən bir cami-ləziz.
+İskəndər axtardı, tapıb içmədi,
 Xızır içdi oldu cəvanü əziz.
 
 Mələklər geyinib sündüstə braq,
@@ -127,7 +127,7 @@ Düldülün sahibi, Qənbər ağası,
 Ana, mövlam mənə buta veribdi.
 
 Anası onun sözünün cavabında dedi:
-– Indi ki, belə oldu. Oğul, qulas as, birini də mən deyim.
+– İndi ki, belə oldu. Oğul, qulas as, birini də mən deyim.
 Aldı anası:
 
 Algilən duamı, duasız olma!
@@ -148,8 +148,8 @@ Aldı anası:
 
 Elə otur, elə dur, bəynişin olsun!
 Yediyin, içdiyin xoş nuşun olsun!
-Qərib Imam Rza yoldaşın olsun!
-Imamların həşt-çaharı bilincə.
+Qərib İmam Rza yoldaşın olsun!
+İmamların həşt-çaharı bilincə.
 
 Aldı Abbas:
 
@@ -188,7 +188,7 @@ Sana qurban şirin canım.
 Sidqin mövlaya bağladı.
 
 Xoca Mayıl Abbası tanıdı, o saat atdan yerə düşüb dedi:
-– Abbas, sən mənim qardaşım oğlusan. Mən sənin naxoş olmaq xəbərini eşitdim, Tifarqana gedirdim. Şükr Allaha, yaxşı olmusan. Indi gəl atı min, sən get Təbrizə, mən də sonra gələrəm.
+– Abbas, sən mənim qardaşım oğlusan. Mən sənin naxoş olmaq xəbərini eşitdim, Tifarqana gedirdim. Şükr Allaha, yaxşı olmusan. İndi gəl atı min, sən get Təbrizə, mən də sonra gələrəm.
 Abbas nə qədər dedi özün min, yaxşı deyil, sən məndən yaşlısan, kişi razı olmadı. Axırda Abbas atı mindi, yola düşdü. Az getdi, çox getdi, gedib Təbrizə çıxdı. Abbas baxıb gördü bir dəstə adam ağacla bir oğlanı döyür. Abbas atdan sıçrayıb yerə düşdü, dedi:
 – Bunu niyə döyürsünüz? Nə günahın sahıbıdı?
 Dedilər:
@@ -263,8 +263,8 @@ Abbas dedi:
 – Bir illik haqqını verim, mənimlə bu gecə bir yerə gedək.
 Çoban fikirləşdi ki, deyər yer qaz, qazaram, odun daşı, daşıyaram, ta mana nə eləyəcək? Dedi:
 – Yaxşı, razıyam. Burada dur, aparım bu qoyunu sahibinə tapşırım, sonra gəlim.
-Abbas razı oldu. Çoban aparıb şeyləri evdə qoydu. Iti, qoyunu yeyəsinə tapşırıb, Abbasın yanına qayıtdı, dedi:
-– Indi hara gedirsən gedək!
+Abbas razı oldu. Çoban aparıb şeyləri evdə qoydu. İti, qoyunu yeyəsinə tapşırıb, Abbasın yanına qayıtdı, dedi:
+– İndi hara gedirsən gedək!
 Abbas dedi:
 – Əyninə bir çuxa geydirəcəyəm. Başına bir papaq qoyacağam. Ayağına bir başmaq geydirəcəyəm. Belinə də bir qurşaq qurşayacağam.
 Sonra sana bir neçə söz öyrədib, Batmanqılıncın aşıqlarının yanına aparacağam. Özünə də altı toxlu haqq verəcəyəm. Soruşsalar, deyərsən aşıqam. Bax oyan-bu yan eləməzsən ha!..
@@ -326,14 +326,14 @@ Harada yerləşib, bərqərar oldu?
 Aldı Aşıq Abbas:
 
 Abbas deyər: kun cahanda ikidür,
-Iki yaqut, iki mərcan, iki dürr.
+İki yaqut, iki mərcan, iki dürr.
 Altı min altı yüz altmış ikidür,
 Behişt-əlada bərqərar oldu.
 
 Batmanqılınc göndərən adam işin axırını gözləyirdi. Çoban yavaşcalığnan əyilib, Şirvandosta dedi:
 – Bəs siz neçə toxluya bura gəlibsiz?
 Aşıqlar belə hesab elədilər ki, çoban onlardan “toxlu bağlaması” soruşur, dəydilər bir-birinə. Heç biri toxlu bağlamasını bilmədi. Qaçmağa yol axtardılar, ancaq mümkün edə bilmədilər. Aşıq Abbas Sənana dedi:
-– Indi, aşıq, mən sənnən bir neçə söz xəbər alacağam. Gərək cavab verəsən.
+– İndi, aşıq, mən sənnən bir neçə söz xəbər alacağam. Gərək cavab verəsən.
 Aşıq Sənan dedi:
 – Sənin ağzınnan süd iyi gəlir. Sən şir meydanında davam gətirə bilməzsən.
 Aşıq Abbas dedi:
@@ -365,7 +365,7 @@ Təqlid nədi müsəlmanlıq şərtiynən?
 Neçə təqlid Mustafaya bağlıdı?
 
 Durdum əlif-beydən dərsimi alım,
-Istəyirsən mən də sizə dov gəlim.
+İstəyirsən mən də sizə dov gəlim.
 Oturan alimlər, bir xəbər alın,
 Dörd kitabda neçə ayə bağlıdı?
 
@@ -391,11 +391,11 @@ Zahirdə, batində var isə gəlsin.
 
 Müsəlmanlar, siz düşməyin qiybətə,
 Qiybət edən özü düşər zillətə,
-Iskəndəri kim göndərdi zülmətə?
+İskəndəri kim göndərdi zülmətə?
 Hər kim ondan xəbərdar isə gəlsin!
 
 Qızıl gül açılıb xəndan içində,
-Innabı dodaqlar dəhan içində.
+İnnabı dodaqlar dəhan içində.
 Abbasam durmuşam meydan içində
 Hər kimin mənimlə var isə gəlsin!
 
@@ -425,7 +425,7 @@ Bunlar bir-birinə qoşulub, Batmanqılıncın yanına yola düşdülər. Yollar
 Abbas dedi:
 – Mən bu küçə ilə gedəcəyəm.
 Pəri xanım Abbasın gəlməyini eşitmişdi. Ora-bura vurnuxub, Abbası görməyə çalışırdı. Evinin eyvanında, bağında gəzib, Abbası gözləyirdi. Həmin gecə o, yuxuda görmüşdü ki, Abbas onun küçəsi ilə gələcək. Odu ki, tezdən yerindən durub bağa çıxmışdı. Çeşmənin başında oturub, əlləri qoynunda Abbası gözləyirdi.
-Indi eşit Abbasdan. Qulluqçular nə qədər əlləşdilərsə Abbası ayrı yolnan apara bilmədilər. Çar-naçar razı olub, Abbası Pəri xanımın küçəsi ilə apardılar. Abbas yolnan gedirdi, gözünü çevirib baxdı ki, Pəri xanım balasını itirmiş maral kimi, əllərini qoynuna, başını çiyninə qoyub, çeşmənin başında dayanıb. Abbas onu görən kimi ürəyi bitaqət olub, dayandı. Üzünü qulluqçulara tutub dedi:
+İndi eşit Abbasdan. Qulluqçular nə qədər əlləşdilərsə Abbası ayrı yolnan apara bilmədilər. Çar-naçar razı olub, Abbası Pəri xanımın küçəsi ilə apardılar. Abbas yolnan gedirdi, gözünü çevirib baxdı ki, Pəri xanım balasını itirmiş maral kimi, əllərini qoynuna, başını çiyninə qoyub, çeşmənin başında dayanıb. Abbas onu görən kimi ürəyi bitaqət olub, dayandı. Üzünü qulluqçulara tutub dedi:
 – Allahı sevərsiniz, qoyun bir neçə kəlmə oxuyum, sonra gedək.
 Qulluqçular ona acıqlanıb dedilər:
 – Adə, sən sarsaxlamısan, yoxsa nədi? Bura Pəri xanımın küçəsidi. Buradan, hələ bu vaxta kimi kişi xaylağı keçməyib. Tez ol, buradan uzaqlaş! Yoxsa Pəri xanım duyuq düşüb, səni də öldürər, bizi də.
@@ -449,7 +449,7 @@ Götür sürməni çək qaşına, gəlsin!
 Abbasın sözləri xoşuna gəlsin!
 Hurilər qızınnan sayılan Pərim!
 
-Pəri xanım özünü saxlaya bilməyib, Abbasın yanına yüyürdü. Iki aşıq-məşuq sarmaşıq kimi bir-birinin boynuna sarılıb, yarım saata kimi ayrılmadılar. Pəri xanım dedi:
+Pəri xanım özünü saxlaya bilməyib, Abbasın yanına yüyürdü. İki aşıq-məşuq sarmaşıq kimi bir-birinin boynuna sarılıb, yarım saata kimi ayrılmadılar. Pəri xanım dedi:
 – Abbas, mənim qardaşımın yanına gedirsən, nə badə, nə badə qardaşımdan qorxasan. O sana təpinəcək. Səni hədələyəcək. Sən heç keyfini pozma! Mən səninəm, sən də mənim! Bizi heç kəs bir-birimizdən ayıra bilməz. Nə soruşsalar düz cavab ver! Mənim qardaşım mərdimazar adam deyil. Sana heç zad eləməyəcək. Səni incitməyəcək.
 Abbas dedi:
 – Gülgəz, qorxma, yar yolunda ölmək toy-bayramdı. O aşıq xoşbəxtdi ki, yarın yolunda ölür.
@@ -534,7 +534,7 @@ Abbas baxdı ki, vəzir işi burur. Batmanqılınc da onun sözünnən çıxmır
 Özündən kiçiyi buyurma işə,
 Sözün yerə düşər, heç miqdar olmaz.
 Hər nə ki, iş tutsan öz əlinlə tut,
-Insan öz işində cəfakar olmaz.
+İnsan öz işində cəfakar olmaz.
 
 Özünnən böyüyün saxla yolunu!
 Düşən yerdə soruş ərzi-halını!
@@ -560,14 +560,14 @@ Sərraf olan seçər qiymətli daşı,
 Bir oğul atadan artırsa işi,
 Xalq içində ona tavar deyərlər.
 
-Iskəndər atlandı çıxdı zülmatdan,
+İskəndər atlandı çıxdı zülmatdan,
 Xızır peyğəmbər içdi abi-həyatdan,
 Bəhs düşdü iyiddən, qılıncdan, atdan,
 Sırfanı onlardan sivar deyərlər.
 
 Bir bağçanın əgər barı olmasa,
 Alması, heyvası, narı olmasa,
-Iyidin dünyada varı olmasa,
+İyidin dünyada varı olmasa,
 Xalq içində ona sərsər deyərlər.
 
 Tifarqanlı Abbas gecələr yatmaz,
@@ -597,10 +597,10 @@ Batmanqılınc dedi:
 – Aşıq, heç fikir eləmə! Qız sənindi. Mən Pərini sana verəcəyəm. Batmanqılınc vəzirin sözünə baxmayıb, bacısı Pərinin şirnisini Abbasla içdi. Yedilər, içdilər, çaldılar, oynadılar, kef elədilər. Vəzir də acıq eləyib, məclisdən çıxıb getdi. Bu gündən Pəri xanım Abbasın nişanlısı oldu. Amma ki, hələ Abbas Pəri xanımla bir yerdə olmurdu. Ayrı-ayrı otaqlarda olurdular. Abbas Məmməd bəyin yanında olurdu, Gülgəz Pəri də öz otağında.
 Günlərin bir günü Batmanqılınc uzaq bir səfərə çıxmalı oldu. Odu ki, Abbası yanına çağırıb dedi:
 – Abbas, mən uzaq səfərə gedirəm. Qalarsan elə burada. Gələnnən sonra toyunuzu eləyəcəyəm.
-Batmanqılınc Abbasla, adamlarla görüşüb, öpüşüb, çoxlu qoşunla səfərə çıxmaqda olsun, al xəbəri acıq eləyib gedən vəzirdən. Vəzir Pəri xanımı öz oğluna almaq fikrində idi. Işi belə görəndə gəzib dolandı, bir qarı tapdı, dedi:
+Batmanqılınc Abbasla, adamlarla görüşüb, öpüşüb, çoxlu qoşunla səfərə çıxmaqda olsun, al xəbəri acıq eləyib gedən vəzirdən. Vəzir Pəri xanımı öz oğluna almaq fikrində idi. İşi belə görəndə gəzib dolandı, bir qarı tapdı, dedi:
 – Səni dünya malından qəni eləyəcəyəm, Abbas ilə Pərinin arasını vur!
 Qarı əlini gözünün üstünə qoyub dedi:
-– Mənim əlimdən ancaq ara vuruşdurmaq gəlir. Ondan asan nə var ki? Istəyirsən günü sabah onların arasını vurum. Qarı tumanım çəkə-çəkə, burnunu silə-silə, düz Abbasın yanına gəlib, salamnan-kalamdan sonra dedi.
+– Mənim əlimdən ancaq ara vuruşdurmaq gəlir. Ondan asan nə var ki? İstəyirsən günü sabah onların arasını vurum. Qarı tumanım çəkə-çəkə, burnunu silə-silə, düz Abbasın yanına gəlib, salamnan-kalamdan sonra dedi.
 – Abbas, qərib ölkədə qız sevən oğlan onnan-bunnan soruşar, qızın halına-xasiyyətinə bələd olar, sonra nişanlanar. O Pəri xanımı sən nə ağılla aldın? Sənin beynini saz aparıb, adam tanımırsan.
 Abbas məəttəl qalıb dedi:
 – Axı nə olub, qarı nənə? De görək, nə var?
@@ -612,13 +612,13 @@ Qarı baxdı ki, onu öldürəcəklər, dedi:
 Ayağı topaldı, yəni sarsaq-sarsaq gəzmir. Tam məni niyə öldürürsən?
 Abbas gördü ki, qarı yaxşı danışdı, onun dediyini başa düşməyib.
 Ona çoxlu xələt verib, azad elədi. Qarı özünü tülkülüyə vurub dedi:
-– Abbas, bu yaxşılığın qabağında, mən səni Pəri ilə qaz damında görüşdürəcəyəm. Indi sən bunun əvəzində mənə nə verirsən?
+– Abbas, bu yaxşılığın qabağında, mən səni Pəri ilə qaz damında görüşdürəcəyəm. İndi sən bunun əvəzində mənə nə verirsən?
 Abbas dedi:
 – Nə istəsən verərəm.
 Qarı dedi:
 – Axşam, bizim evin qapısına gələrsən.
 Bəli, axşam oldu, axşamlarınız xeyirlə gəlsin! Abbas düz qarının qapısına getdi. Qarının bir sürü qazı var idi. Onun üçün qarı bir daxma tikdirmişdi. Abbası aparıb qaz damında qoydu. Qapını da kilidləyib, düz Pəri xanımın yanına gəldi. Qarı bir tumanını çəkib, bir də burnunu sildi, beş-altı dəfə burnunu çəkəndən sonra Pəri xanıma dedi:
-– Qadan alım, mənim xanım qızım, təkcə bir madar qızım var. Onu bu gün ərə köçürdürəm, başını bəzəyən yoxdu. Gedək onun başını bəzə! Inşallah, səni nişanlına köçürdəndə mən də sənin toyunda süzəsüzə oynaram. Pəri xanım qarının sözünü yerə salmadı. Onun dalına düşüb, düz qaz damına gəldi. Qapıdan içəri girib, gördü heç kəs yoxdu, məəttəl qalıb dedi:
+– Qadan alım, mənim xanım qızım, təkcə bir madar qızım var. Onu bu gün ərə köçürdürəm, başını bəzəyən yoxdu. Gedək onun başını bəzə! İnşallah, səni nişanlına köçürdəndə mən də sənin toyunda süzəsüzə oynaram. Pəri xanım qarının sözünü yerə salmadı. Onun dalına düşüb, düz qaz damına gəldi. Qapıdan içəri girib, gördü heç kəs yoxdu, məəttəl qalıb dedi:
 – Qarı nənə, toy evi belə olmaz. Hancarı bura sahabsızdır? Heç kəs yoxdu. Bura lap qaz damına oxşayır.
 Qarı dedi:
 – Qadan alım, darıxma! Qızım su gətirməyə gedib. Buyur içəridə əyləş, xanım adamsan, qızım sənin qulluğuna gələr.
@@ -647,7 +647,7 @@ Abbası yara yetirən,
 Kəbə, ziyarəti neylər?!
 
 Qarı qapıya gəlib qışqırdı:
-– Indi necəsiniz qışqırım ki, bütün Təbriz əhli bura tökülsün.
+– İndi necəsiniz qışqırım ki, bütün Təbriz əhli bura tökülsün.
 Abbas işi belə görəndə dedi:
 – Dayan, bir ağız deyim, sonra qışqırarsan.
 Aldı Abbas:
@@ -743,7 +743,7 @@ Mənim meylim sənnən belə ki, xoşdu,
 
 Gəlmə xoryat, yarı yolda qalarsan,
 Seyrağıb əlində zəlil olarsan,
-Iki dostu bir-birinnən salarsan.
+İki dostu bir-birinnən salarsan.
 Görüm haqq götürsün aradan səni!
 
 Gözəllər içində bəsli, bəllisən,
@@ -761,7 +761,7 @@ Göyü bilməm, yerin yeddi qatıyam,
 Şikəstə Abbasam, xərabatıyam,
 Könül, heç görmədim abadan səni.
 
-Indi də Əsmər acıq eləyib getmək istəyəndə Pəri xanım dedi:
+İndi də Əsmər acıq eləyib getmək istəyəndə Pəri xanım dedi:
 – Abbas, Əsməri qoyma getsin, ta sənnən küsməyəcəyəm.
 Abbas dedi:
 – Elə getsin, daş da dalınca. Mən heç nə deyə bilmərəm. Belə deyirəm sən inciyirsən, elə də deyirəm o inciyir. Pəri naəlac qalıb, on iki hörük saçlarınnan bir tel ayırıb, sinəsaz elədi, görək Əsməri nə cür geri qaytarır:
@@ -815,7 +815,7 @@ Günlərin bir günü şah Abbas böyük ziyafət vermişdi. Əyan-əşrafı ziy
 Sarı Xoca dedi:
 – Eybi yoxdu. Yalan olsa vurdur! Hələ bəlkə dediyimnən də bir az artıq gözəl olacaq. Sarı Xoca sözünü tamam eləyib, Dəli Becan, bir də Allahverdi xanla Təbrizə yol aldılar, mənzilbəmənzil gedib, Təbriz şəhərinə çıxdılar. Nər üçü Məhəmməd bəyin evinə gəldilər.
 Dəli Becan Pəri xanımın anasını çağırıb dedi:
-– Şah Abbasın əmridi, gərək Pəri xanımı Isfahana aparaq.
+– Şah Abbasın əmridi, gərək Pəri xanımı İsfahana aparaq.
 Arvad dedi:
 – Qadan alım, qızımın nişanlısı var.
 Becan dedi:
@@ -823,7 +823,7 @@ Becan dedi:
 Arvad dedi:
 – Aparırsan, apar, mənim gücüm yox, qoşunum yox. Onu deyim ki, oğlum bu qisası yerdə qoymayacaq. Arvad sözünü tamam elədi, zar-zar ağlayıb, gözlərinin yaşını tökdü.
 Bunlar burada qalsın, eşit Pəri xanımdan. Pəri xanım evdə oturub, Abbasın yolunu gözləyirdi. Kənizlərdən biri içəri girdi, dedi:
-– Bəs, bilmirsən, dəli Becan səni Isfahana Şah Abbasın hərəmxanasına aparmaq istəyir.
+– Bəs, bilmirsən, dəli Becan səni İsfahana Şah Abbasın hərəmxanasına aparmaq istəyir.
 Pəri xanım qəzəblənib dedi:
 – Məni heç kəs apara bilməz!
 Elə bu söhbətdə Dəli Becan dəstəsi ilə Pəri xanımın mənzilinə girdi. Pəri xanımı zorla evdən çıxardıb, kəcavəyə basdılar. Pəri xanım dedi:
@@ -835,14 +835,14 @@ Söyləgilən dalımızca gəlməsin.
 Nahaq qanı üstümüzə salmasın.
 
 Ay ağalar, bu dərd məndə qalınca,
-Incəlincə, saralınca, solunca,
+İncəlincə, saralınca, solunca,
 O mənimdi, mən onunam ölüncə,
 Mənnən qeyri özgələri almasın.
 
 Mən Pəriyəm, əlim yardan üzəli,
 Yazıq canım bu dərdnən tez ölü,
 Yetişsin dadıma Mürtəza Əli,
-Üz çevirib Isfahana gəlməsin.
+Üz çevirib İsfahana gəlməsin.
 
 Anası ağlaya-ağlaya özünü kəcavənin ayağına salıb dedi:
 – Bala, mən Abbası nə cür saxlaram? Yönü bəri olsa, ölsə də dalınca gələcək. O sənsiz dayana bilməz.
@@ -886,7 +886,7 @@ Abbas bu sözü eşidən kimi varından yox oldu. Göz yaşını abi-neysan kimi
 – Ədə, nə danışırsan? Bəs, Məhəmməd bəy gəlməyib? Vəzir harada idi?
 Qənbər dedi:
 – Evi yıxılmış, nə qoymusan, nə danışırsan? Vəzir özü onlara kömək elədi. Pərinin yerini göstərdi.
-Qənbər vəzirdən çox söz danışdı. Onun da kəcavə ilə Isfahana getdiyini ona xəbər verdi.
+Qənbər vəzirdən çox söz danışdı. Onun da kəcavə ilə İsfahana getdiyini ona xəbər verdi.
 Vəzirin hərəkəti Abbasa pis gəldi. Sazı götürüb, görək nə dedi:
 
 Bədövladı əzəl başdan tanıram,
@@ -904,7 +904,7 @@ Arxı qazın, suyu gəlsin dərinnən,
 El bir olsa, dağ oynadar yerinnən,
 Söz bir olsa, zərbi kərən sındırar.
 
-Qənbər Abbasa çox təsəlli verdisə də, olmadı. Abbasın gözləri yaşla doldu, gözlərini çevirib Isfahan tərəfə baxdı. Gördü dağları tamam çiskin, duman basıb. Aldı, görək nə dedi:
+Qənbər Abbasa çox təsəlli verdisə də, olmadı. Abbasın gözləri yaşla doldu, gözlərini çevirib İsfahan tərəfə baxdı. Gördü dağları tamam çiskin, duman basıb. Aldı, görək nə dedi:
 
 Duman, gəl get bu dağlardan,
 Dağlar təzə bar eyləsin.
@@ -918,7 +918,7 @@ Bir yannan el çar eyləsin.
 
 Abbas ağlar zarı-zarı,
 Getməz könlünün qubarı,
-Ilqarınnan dönən yarı
+İlqarınnan dönən yarı
 Tanrı tezbazar eyləsin.
 
 Söz tamam olan kimi dağlardan duman çəkildi. Yollara, dağlara gün doğdu. Ancaq Abbasın qəlbi açılmadı. Aldı, görək dübarə nə dedi:
@@ -929,7 +929,7 @@ Aşiq məşuqunu qəhrə yetirdi,
 Çəkdilər sinəmə dağı, getdilər.
 
 Malı, mülkü verib ağça aldılar,
-Ilqarı verdilər, buğça aldılar,
+İlqarı verdilər, buğça aldılar,
 Barı tərk etdilər, bağça aldılar,
 Pərişan qoydular bağı, getdilər.
 
@@ -948,7 +948,7 @@ Görüm açılmasın bu sabahları.
 
 Ay da qalxıb günortanın yerinə,
 Talib olan qulluq eylər pirinə,
-Iki sevgi yetsə biri-birinə,
+İki sevgi yetsə biri-birinə,
 Allaha xoş gedər bu sabahları.
 
 Abbas deyər: müsəllaya varmadım,
@@ -957,7 +957,7 @@ Xəzəl oldu, mən gülümü dərmədim,
 Dərdilər tökdülər bu sabahları.
 
 Qənbər ona təsəlli verib dedi:
-– Abbas, qardaş, qəm yemə! Gedib, gedib. Sən kimi deyirsən onu sana alarıq. Nə çox dünyada qız. Indi sən kirimişcə yerində otur! Pərinin fikrini tamam başından dağıt! Sən şah Abbasla oynaya bilməzsən. Onnan Məhəmməd bəy kimi pəhlivan bacara bilmir. Abbasın qəmi daha da artdı. Ona təsəlli-zad kar eləmirdi. Sazını götürüb, gözlərini sim, göz yaşını təzənə eləyib, görək nə dedi:
+– Abbas, qardaş, qəm yemə! Gedib, gedib. Sən kimi deyirsən onu sana alarıq. Nə çox dünyada qız. İndi sən kirimişcə yerində otur! Pərinin fikrini tamam başından dağıt! Sən şah Abbasla oynaya bilməzsən. Onnan Məhəmməd bəy kimi pəhlivan bacara bilmir. Abbasın qəmi daha da artdı. Ona təsəlli-zad kar eləmirdi. Sazını götürüb, gözlərini sim, göz yaşını təzənə eləyib, görək nə dedi:
 
 Dindirməynən, qan ağlaram,
 Artıbdı fərağım mənim.
@@ -986,7 +986,7 @@ Qəmə yoldaş olan könlüm!
 Yarım gedib obasınnan,
 Alım dərdi-bəlasınnan,
 Çərxi-fələk badasınnan
-Içib sərxoş olan könlüm!
+İçib sərxoş olan könlüm!
 
 Doymamışam göz-qaşınnan,
 Aləm yanır ataşımnan,
@@ -1003,7 +1003,7 @@ Arvad genə yalvardı, yapışdı, oğlunun göz yaşını yaylığı ilə sildi
 
 Mən olmuşam dərdü qəmin barkəşi,
 Qəmdən tikdirmişəm nə qalam indi.
-Istədim ki, yara bir namə yazım,
+İstədim ki, yara bir namə yazım,
 Nə mürəkkəb tapdım, nə qələm indi.
 
 Leyli Məcnun məskənini dağ etdi,
@@ -1012,7 +1012,7 @@ Fələk vurdu, ləşkərimi dağıtdı,
 Ləşkərim qalmadı, nə qalam indi.
 
 Bir ərzim var, mən də deyim şahana,
-Ilahiyə şükr eylərəm, şaha nə?
+İlahiyə şükr eylərəm, şaha nə?
 Qorxuram ki, nazlı yarı şah ana,
 Nə qovğayam indi, nə qalam indi.
 
@@ -1039,7 +1039,7 @@ Eynim yaşı qabdan-qaba süzüldü,
 Ağla, Abbas, əlin yardan üzüldü,
 Bu gün axır zaman olmuş, ay olmuş.
 
-Pəri xanımı zalımlar Isfahana aparanda o, xəli toxuyurdu. Xəlisini yarımçıq qoyub, əlində olan kələfi də yerə tullayıb getmişdi. Bir kağız da yazıb, anasına vermişdi ki, gələndə versin Abbasa. Pərinin anası elə bilirdi ki, qızın aparıldığını Abbas bilmir. Odu ki, onun fikrini dağıtmağa çalışdı, dedi:
+Pəri xanımı zalımlar İsfahana aparanda o, xəli toxuyurdu. Xəlisini yarımçıq qoyub, əlində olan kələfi də yerə tullayıb getmişdi. Bir kağız da yazıb, anasına vermişdi ki, gələndə versin Abbasa. Pərinin anası elə bilirdi ki, qızın aparıldığını Abbas bilmir. Odu ki, onun fikrini dağıtmağa çalışdı, dedi:
 – Abbas, başına dönüm, nə olub ki, belə rəngi-rufun solub?
 Abbas dedi:
 – Ana, tez Pəri xanımdan mana bir xəbər!
@@ -1089,7 +1089,7 @@ Qoyma, dəli Becan yarım apardı!
 
 Şah Abbas hökmilə naməni yazır,
 Qurub kəcavəni olubdu hazır,
-Isfahannan gəldi o zalım vəzir,
+İsfahannan gəldi o zalım vəzir,
 Qoyma, Dəli Becan yarım apardı!
 
 Mən Abbasam, heç vaxt söyləməm yalan,
@@ -1102,7 +1102,7 @@ Becan Pərinin nişanlısının Aşıq Abbas olduğunu eşitmişdi, amma görmə
 – Bu sirdən məni agah elə görüm, sən niyə bu aşığı görəndə ağladın?
 Pəri sirri gizlədə bilməyib dedi:
 – Becan, o gördüyün aşıq mənim sevgilimdi. Onun üçün ağladım. Becan elə Abbası çoxdan axtarırdı. Sarı Xoca ilə kənara çəkilib, söz bir yerə qoydular ki, Abbası quyuya salıb öldürsünlər. Tez bir yaxşı süfrə düzəltdilər. Abbası da çağırıb, dil-ağız eləyib dedilər:
-– Abbas, padşah əmridi. Sənin nişanlını aparırıq. Bizdə günah yoxdu. Sən heç qorxma. Biznən gedərsən. Şah Abbas rəhmkar bir adamdı. Sana baxıb, nişanlını özünə verər. Heç qəm etməginən. Indi gəl, sən hamımızdan cavansan, səni quyuya sallayaq, bir az su içək, sonra yola düzələk. Abbas bunların sözünə razı oldu. Onların kələyini bilmədi. Bəli, hamı quyunun başına gəldi. Kəndiri Abbasın belinə bağlayıb, quyuya saldılar. Bir xeyli su çəkənnən sonra kəndiri kəsdilər. Abbas quyuda qaldı. Pəri bunu görəndə dad-fəğan eləyib qışqırdı, ağladı, yalvardı ki, Abbası çıxartsınlar. Ancaq onun sözünə baxmadılar. Pəri xanım yüyürüb, quyunun başına gəldi.
+– Abbas, padşah əmridi. Sənin nişanlını aparırıq. Bizdə günah yoxdu. Sən heç qorxma. Biznən gedərsən. Şah Abbas rəhmkar bir adamdı. Sana baxıb, nişanlını özünə verər. Heç qəm etməginən. İndi gəl, sən hamımızdan cavansan, səni quyuya sallayaq, bir az su içək, sonra yola düzələk. Abbas bunların sözünə razı oldu. Onların kələyini bilmədi. Bəli, hamı quyunun başına gəldi. Kəndiri Abbasın belinə bağlayıb, quyuya saldılar. Bir xeyli su çəkənnən sonra kəndiri kəsdilər. Abbas quyuda qaldı. Pəri bunu görəndə dad-fəğan eləyib qışqırdı, ağladı, yalvardı ki, Abbası çıxartsınlar. Ancaq onun sözünə baxmadılar. Pəri xanım yüyürüb, quyunun başına gəldi.
 Becan baxdı ki, Pəri özünü quyuya atmaq istəyir. Tez onu tutdu.
 Güclə dartıb, kəcavəyə mindirmək istəyəndə Pəri dedi:
 – Becan, qoy heç olmazsa bir neçə söz deyim, sonra nə eləyirsən elə!
@@ -1122,7 +1122,7 @@ Oldum yar eşqinnən dəli, divana.
 Qəflə-qatır işlər ol Tifarqana,
 Ayırma Abbasdan, zülmdü mana.
 
-Becan onu sürüyə-sürüyə kəcavəyə mindirdi. Kəcavə yola düzəldi. Pəri başına döydü, şivən eylədi, tay haray hara çatacaq? Abbas əldən çıxmışdı. Başını yerə sövkəyib, ağlamağa başladı. Indi eşit Abbasdan!  Abbas qəflə-qatırın tappıltısınnan bildi ki, kəcavə yola düzəldi. Pəri getdi. Quyunun içərisində sazı sinəsinə basıb, görək nə dedi:
+Becan onu sürüyə-sürüyə kəcavəyə mindirdi. Kəcavə yola düzəldi. Pəri başına döydü, şivən eylədi, tay haray hara çatacaq? Abbas əldən çıxmışdı. Başını yerə sövkəyib, ağlamağa başladı. İndi eşit Abbasdan!  Abbas qəflə-qatırın tappıltısınnan bildi ki, kəcavə yola düzəldi. Pəri getdi. Quyunun içərisində sazı sinəsinə basıb, görək nə dedi:
 
 Ay ağalar, gedənə bax, gedənə,
 Məni gözü yaşlı qoyub, yar gedər,
@@ -1141,7 +1141,7 @@ Abbas ağlar, Pəri kimi yar gedər.
 
 Bunlar getməkdə olsun. Abbas da quyuda qalmaqda, al xəbəri quyunun sahibi Xoca Yəqubdan! Xoca Yəqub həmişə sübh namazını bu quyunun başında qılardı. Səhər tezdən genə də quyunun başına gəldi. Baxdı ki, kimsə quyunun ağzını möhkəm-möhkəm daşla qayırıb. Xoca Yəqub qaldı mat-məəttəl ki, görəsən bu necə olan işdi. Bir də Xoca Yəqub bir hənirti eşitdi.
 Diqqət eləyib, baxdı ki, səs quyudan gəlir.
-Xoca Yəqub əvvəl elə bildi ki, onu qara basır. Ya quyuda cin, şeytan var. Istədi durub qaça. Sonra özünə ürək-dirək verib diqqət elədi, gördü yox, bu hənirti adam hənirtisinə oxşayır.
+Xoca Yəqub əvvəl elə bildi ki, onu qara basır. Ya quyuda cin, şeytan var. İstədi durub qaça. Sonra özünə ürək-dirək verib diqqət elədi, gördü yox, bu hənirti adam hənirtisinə oxşayır.
 Səsləndi:
 – Quyudakı, kimsən?
 Abbas dedi:
@@ -1160,32 +1160,32 @@ Bu dəmdə Abbas ayıldı. Dörd tərəfə baxdı, göz gəzdirdi. Xoca Yəqubgi
 Kor olasan, ay gözlərim,
 Ağam görən hara getdi?
 Beşikdə ikən əntəri
-Iki bölən hara getdi?..
+İki bölən hara getdi?..
 
 Zülfüqarı çəkdi daşa,
 Bir cüt bulaq çıxdı qoşa.
 Əjdahanı başdan-başa
 Bölüb, soyan hara getdi?..
 
-Istərəm Şiri-xudanı,
+İstərəm Şiri-xudanı,
 Ağamı, Şahi-mərdanı;
 Mən Abbası, binəvanı,
 Ağlar qoyan hara getdi?..
 
 Xoca Yəqub sözdən bütün əhvalatı başa düşdü. Üstəlik onu da bildi ki, Abbas sevgilisinin dalınca gedir. Xoca Yəqub ona xeyir-dua verib dedi:
 – Aşıq, get! Yaxşı yol! Uğurlar olsun! Allah səni öz sevgilinə çatdırsın!
-Abbas Xoca Yəqubla görüşüb, Isfahana yol aldı. Bir müddət yol gedənnən sonra bərk yoruldu, qıçları heydən düşdü, üzüquylu düşüb yatdı. Aləmi-röyada gördü ki, bir adam ona deyir:
+Abbas Xoca Yəqubla görüşüb, İsfahana yol aldı. Bir müddət yol gedənnən sonra bərk yoruldu, qıçları heydən düşdü, üzüquylu düşüb yatdı. Aləmi-röyada gördü ki, bir adam ona deyir:
 – Abbas, qalx! Yatmaq vaxtı deyil!
 Abbas sərsəm yuxudan ayılıb, gördü göy əmmaməli, göy atlı bir adam onun yanında durub.
 Göy atlı dedi:
 – Abbas, bu atın rikabınnan yapış, gözlərini də yum! Havaxt desəm aç, onda açarsan.
 Abbas atın rikabınnan yapışıb, gözlərini bərk yumdu. Bir az sonra atlı dedi:
 – Abbas, gözlərini aç!
-Abbas gözlərini açdı, gördü Isfahan şəhərindədi. Yanında da heç kəs yoxdu. Çox fikirləşdi, bilmədi hara getsin. Gəzə-gəzə bir çayçıya rast gəldi. Çayçı baxıb gördü ki, bu elə bir gözəl oğlandı ki, yemə, içmə, xətti-xalına, gül camalına tamaşa elə! Özü də qərib adamdı. Dedi:
+Abbas gözlərini açdı, gördü İsfahan şəhərindədi. Yanında da heç kəs yoxdu. Çox fikirləşdi, bilmədi hara getsin. Gəzə-gəzə bir çayçıya rast gəldi. Çayçı baxıb gördü ki, bu elə bir gözəl oğlandı ki, yemə, içmə, xətti-xalına, gül camalına tamaşa elə! Özü də qərib adamdı. Dedi:
 – Oğlan, görürəm qəribsən. Gəlsən, mənim yanımda şəyird qalasan.
 Abbas dedi:
 – Qalaram, niyə qalmıram.
-Bəli, Abbas çayçıya şəyird qaldı. Burada üç-dörd gün şəyirdlik elədi. Abbas çayçıdan bütün əhvalatı öyrənib bildi ki, hələ Becan Gülgəz Pərini Isfahana gətirib çatdırmayıb. Abbas gözləməyə başladı.
+Bəli, Abbas çayçıya şəyird qaldı. Burada üç-dörd gün şəyirdlik elədi. Abbas çayçıdan bütün əhvalatı öyrənib bildi ki, hələ Becan Gülgəz Pərini İsfahana gətirib çatdırmayıb. Abbas gözləməyə başladı.
 Bəli, bir gün, beş gün, bir həftə, iki həftə, düz qırx gün keçdi. Qırx birinci gün şəhərdə şadyanalıq başladı. Abbas baxdı ki, hamı tamaşaya gedir. Gəldi çayçının yanına, dedi:
 – Əmi, biz də tamaşaya gedə bilərikmi?
 Çayçı dedi:
@@ -1224,11 +1224,11 @@ Becan dedi:
 Şah Abbas dedi:
 – Becan, bu nə sözdü? Necə nişanlı?
 Becan dedi:
-– Şah sağ olsun, Pərinin Abbas adlı bir nişanlısı var. O bizim dalımıza düşüb Xoca Yəqubun quyusunun başına gəlmişdi. Biz onu quyuya saldıq. Ağzına da elə bir daş qoyduq ki, qırx adam götürə bilməzdi. Indi gəlib burada görürəm ki, Abbas çayçının yanında şəyirddi. Özü də qırx gündü buradadı.
+– Şah sağ olsun, Pərinin Abbas adlı bir nişanlısı var. O bizim dalımıza düşüb Xoca Yəqubun quyusunun başına gəlmişdi. Biz onu quyuya saldıq. Ağzına da elə bir daş qoyduq ki, qırx adam götürə bilməzdi. İndi gəlib burada görürəm ki, Abbas çayçının yanında şəyirddi. Özü də qırx gündü buradadı.
 Şah əmr elədi Abbas ilə çayçını onun hüzuruna gətirdilər. Şah xəbər aldı:
 – Aşıq, bunlar səni Xoca Yəqubun quyusuna salmışdılar, bəs nə cür olub ki, orada ölməyib nicat tapmısan?
 Abbas dedi:
-– Şah, dilimlə desəm, dilim quruyar. Izn ver, sazla deyim.
+– Şah, dilimlə desəm, dilim quruyar. İzn ver, sazla deyim.
 Şah Abbas izn verdi. Aşıq Abbas sazı sinəsinə basıb, görək nə dedi:
 
 Qalmışdım qəri-zəmində,
@@ -1239,7 +1239,7 @@ Məhəmməd Mustafa gəldi.
 Dərin dəryaya dalmışdım,
 Könlu zülmata salmışdım,
 Hamıdan dalda qalmışdım,
-Dada Imamzada gəldi.
+Dada İmamzada gəldi.
 
 Özüm doğru, sözüm düzdü,
 Bədən birdi, yara yüzdü,
@@ -1247,7 +1247,7 @@ Abbas, üzün nurlu üzdü,
 Cəbrayıldan səda gəldi.
 
 Şah Abbas qəzəblənib dedi:
-– Ədə, nə Məhəmməd Mustafa, nə Imamzada, nə Cəbrayıl? Sən nə danışırsan? Səni bu saat içi zəhərnən dolu quyuya salım, qoy dediklərin gəlib qurtarsın, görək nə cür qurtaracaqlar.
+– Ədə, nə Məhəmməd Mustafa, nə İmamzada, nə Cəbrayıl? Sən nə danışırsan? Səni bu saat içi zəhərnən dolu quyuya salım, qoy dediklərin gəlib qurtarsın, görək nə cür qurtaracaqlar.
 Bu tədbir Sarı Xoca ilə Becana çox xoş gəldi. Yerbəyerdən dedilər:
 – Şah sağ olsun, tədbirin çox gözəl tədbirdi. Əmr et, əməl eləsinlər. Bunların bu hərəkətləri Aşıq Abbası yandırdı. Sazını döşünə basıb dedi:
 
@@ -1267,9 +1267,9 @@ Zülmkar padşaha din, iman nədi,
 Qoyubsan küfrnən, tac, adam oğlu!
 
 Aşıq Abbasın bu sözləri Şah Abbasın qəzəbini daha da artırdı. Ağzı köpükləndi. O saat hökm elədi, Aşıq Abbası zəhərlə dolu olan bir quyunun içinə saldılar. Çayçı Abbasın paltarını, sazını götürüb ağlayaağlaya evinə getməkdə olsun, indi eşit Pəri xanımnan. Pəri xanım başına-gözünə döydu, göz yaşını tökdü. Özünü öldürmək istədi. Şah Abbas onu hərəmxanasına göndərdi. Elə bil Pəri zindana düşdü. Axşam oldu, Şah Abbas durub Pərinin yanına getdi. Pərinin gözəlliyi Şah Abbası heyran eləmişdi. Baxdı ki, Pərlam doğrudan da heç bunun əlinə su tökməyə də yaramaz. Şah Pəri xanıma yaxınlaşmaq istədi. Pəri dedi:
-– Mənim sevgilimi zəhər quyusuna atıb öldürdün, bu öz yerində, ancaq onun qırxı çıxmamış, mənə səmt gəlsən özümü öldürəcəyəm. Şah Abbas gördü xeyr, əməl eləyəsi iş deyil, ona əl vursa özünü öldürəcək, ipə-sapa yatan adam deyil. Odu ki, razı oldu. Bunlar burada qalsın, sizə xəbəri verim Məhəmməd bəydən. Məhəmməd bəy səfərdən evlərinə gəlib gördü nə Abbas var, nə Pəri xanım. Anası bütün əhvalatı, mən sizə nağıl elədiyim kimi, ona nağıl elədi. Məhəmməd bəy çox qəmləndi. Bildi ki, bacısını Isfahana Şah Abbasın hərəmxanasına aparıblar, Abbas da onun dalınca gedib, özü də Şah Abbas Aşıq Abbası öldürəcək. Üç adam çağırtdırdı, biri ərəb, biri fars, biri də türk. Onlara dedi:
-– Qoçaqlarım, Isfahana gedərsiz. Aşıq Abbasın öldü-qaldısını öyrənərsiz, qayıdıb mənə xəbər verərsiz. Şah Abbasa qonaq olub deyərsiz bizə elə aşıq lazımdı ki, üç dildə söz deyə bilsin: ərəbcə, farsca, türkcə. Bunu Abbasdan başqa dünyada heç kəs bacarmaz. Onda Abbasın öldü-qaldısını şah sizə deyəcək.
-Məhəmməd bəy bunlara çoxlu pul verib, yola saldı. Bunlar yola düşüb, Isfahana tərəf getməyin binasın qoydular. Mənzilbəmənzil, teyyi-mənazil, az getdilər, üz getdilər, gedib Isfahana çıxdılar. Uzaq ölkə qasidi kimi, Şah Abbasın yanına gedib, xidmət məqamında dayandılar.
+– Mənim sevgilimi zəhər quyusuna atıb öldürdün, bu öz yerində, ancaq onun qırxı çıxmamış, mənə səmt gəlsən özümü öldürəcəyəm. Şah Abbas gördü xeyr, əməl eləyəsi iş deyil, ona əl vursa özünü öldürəcək, ipə-sapa yatan adam deyil. Odu ki, razı oldu. Bunlar burada qalsın, sizə xəbəri verim Məhəmməd bəydən. Məhəmməd bəy səfərdən evlərinə gəlib gördü nə Abbas var, nə Pəri xanım. Anası bütün əhvalatı, mən sizə nağıl elədiyim kimi, ona nağıl elədi. Məhəmməd bəy çox qəmləndi. Bildi ki, bacısını İsfahana Şah Abbasın hərəmxanasına aparıblar, Abbas da onun dalınca gedib, özü də Şah Abbas Aşıq Abbası öldürəcək. Üç adam çağırtdırdı, biri ərəb, biri fars, biri də türk. Onlara dedi:
+– Qoçaqlarım, İsfahana gedərsiz. Aşıq Abbasın öldü-qaldısını öyrənərsiz, qayıdıb mənə xəbər verərsiz. Şah Abbasa qonaq olub deyərsiz bizə elə aşıq lazımdı ki, üç dildə söz deyə bilsin: ərəbcə, farsca, türkcə. Bunu Abbasdan başqa dünyada heç kəs bacarmaz. Onda Abbasın öldü-qaldısını şah sizə deyəcək.
+Məhəmməd bəy bunlara çoxlu pul verib, yola saldı. Bunlar yola düşüb, İsfahana tərəf getməyin binasın qoydular. Mənzilbəmənzil, teyyi-mənazil, az getdilər, üz getdilər, gedib İsfahana çıxdılar. Uzaq ölkə qasidi kimi, Şah Abbasın yanına gedib, xidmət məqamında dayandılar.
 Şah Abbas onlardan soruşdu:
 – Nə məqsədə gəlmisiniz?
 Qasidlər dedilər:
@@ -1289,7 +1289,7 @@ Qonaqlar dedilər:
 – Sana bir kağız yazıb versək Gülgəz Pəriyə çatdıra bilərsənmi?
 Çayçı dedi:
 – Çatdıra bilərəm.
-Qonaqlar bir kağız yazıb, çayçı ilə Pəri xanıma göndərdilər ki, bilsin görək Aşıq Abbas ölüb, yoxsa hələ sağdı. Çayçı kağızı Pəri xanıma aparmaqda olsun, qulluğunuza Pəri xanımnan xəbər verim. Pəri xanımın yanında Bəyim adlı bir imanlı qarı var idi. Bu qarı çox rəhmdil bir arvad idi. Pəri xanım həmişə sözünü ona söyləyib, sirrini ona deyərdi. O da Pəri xanıma əlinnən gələn köməyi elərdi. Pəri xanım Bəyim qarı ilə oturub söhbət eləyirdi, bu vaxt çayçı kağızı gətirib ona verdi. Pəri xanım qarını da götürüb, gəzmək bəhanəsilə quyunun başına gəldi. Indi eşit Abbasdan. Abbas ölməmişdi. Qeybdən quyuda olan zəhər gülaba, Abbasın yeri də zərrin otağa dönmüşdü. Abbas gülab içində oturub, fikir dəryasına batmışdı, birdən Gülgəz Pərinin bir damla göz yaşı onun üzünə düşdü. Abbas dik sıçradı. Onun canı tir-tir əsdi, bu damla suyun yar gözünün yaşı olduğunu hiss etdi. O saat üzünü yuxarıya tutub, görək nə dedi:
+Qonaqlar bir kağız yazıb, çayçı ilə Pəri xanıma göndərdilər ki, bilsin görək Aşıq Abbas ölüb, yoxsa hələ sağdı. Çayçı kağızı Pəri xanıma aparmaqda olsun, qulluğunuza Pəri xanımnan xəbər verim. Pəri xanımın yanında Bəyim adlı bir imanlı qarı var idi. Bu qarı çox rəhmdil bir arvad idi. Pəri xanım həmişə sözünü ona söyləyib, sirrini ona deyərdi. O da Pəri xanıma əlinnən gələn köməyi elərdi. Pəri xanım Bəyim qarı ilə oturub söhbət eləyirdi, bu vaxt çayçı kağızı gətirib ona verdi. Pəri xanım qarını da götürüb, gəzmək bəhanəsilə quyunun başına gəldi. İndi eşit Abbasdan. Abbas ölməmişdi. Qeybdən quyuda olan zəhər gülaba, Abbasın yeri də zərrin otağa dönmüşdü. Abbas gülab içində oturub, fikir dəryasına batmışdı, birdən Gülgəz Pərinin bir damla göz yaşı onun üzünə düşdü. Abbas dik sıçradı. Onun canı tir-tir əsdi, bu damla suyun yar gözünün yaşı olduğunu hiss etdi. O saat üzünü yuxarıya tutub, görək nə dedi:
 
 Başına döndüyüm ala göz Pəri,
 Gahdan ağla, gahdan yada sal məni!
@@ -1306,7 +1306,7 @@ Alış eşq oduna, mənim kimi yan,
 Adım Aşıq Abbas, yerim Tifarqan,
 Gahdan ağla, gahdan yada sal məni!
 
-Bəyim qarı baxdı ki, Abbas sağdı, Pərinin gəlməyini də bildi. Indi əgər Pəri də başlayıb onunla danışsa, eşidib bilən olar, işin içindən iş çıxar. Odu ki, Pərini danışmağa qoymayıb dedi:
+Bəyim qarı baxdı ki, Abbas sağdı, Pərinin gəlməyini də bildi. İndi əgər Pəri də başlayıb onunla danışsa, eşidib bilən olar, işin içindən iş çıxar. Odu ki, Pərini danışmağa qoymayıb dedi:
 – Qızım, Abbasın sağlığını ki, bildin, bəsdi. Tay burada durmaq olmaz. Abbası orada saxlayan saxlayıb. Bilib, gələrlər. Abbası da öldürərlər, bizi də. Gəl çıxaq gedək! Pəri baxdı ki, Bəyim qarı ağıllı söz deyir. Durub onunla evə gəldi. Sonra Bəyim qarını göndərdi ki, gedib əhvalatı çayçıya xəbər versin. Bəyim qarı özünü tez çayçının evinə yetirib dedi:
 – Adamlara xəbər ver ki, Abbas hələ sağ-salamatdı.
 Adamlar bu xəbərdən çox şad oldular, ancaq nə qədər elədilər, çalışdılarsa, özlərini quyunun başına sala bilmədilər. Axırda naəlac qalıb, Məhəmməd bəyə xəbər vermək üçün geri, yola düşdülər. Aşıq Abbas üçün quyuda bir saat bir il keçirdi. Günlərin bir günü öz-özünə dedi:
@@ -1343,9 +1343,9 @@ Sən məni qoyubsan darda, gül, Pəri!
 Abbas gətirildi dar ayağına,
 O qulaş qolların sal ayağına,
 Qanınnan xına yax əl-ayağına,
-Indi mənim kimi mərdə gül, Pəri!
+İndi mənim kimi mərdə gül, Pəri!
 
-Pəri xanım baxdı ki, gülməyi Abbasın keyfinə toxunub. Tez Abbasın yanına gəldi. Iki aşiq-məşuq bir-birinin boynuna sarıldılar. Pəri xanım dedi:
+Pəri xanım baxdı ki, gülməyi Abbasın keyfinə toxunub. Tez Abbasın yanına gəldi. İki aşiq-məşuq bir-birinin boynuna sarıldılar. Pəri xanım dedi:
 – Abbas, mən sənin salamat qurtarmağına sevinib gülürdüm. Sən niyə incidin?
 Abbas dedi:
 – Elə bildim ki, rəqibə uyub, məni tərk eləmisən.
@@ -1367,7 +1367,7 @@ Kəsərlər dilini, aman, əl aman!..
 Hərdən sən Abbası yada salanda,
 Dindirib, söylədib, könlün alanda,
 Əbrişim saçların səcdə qılanda,
-Incidir belini, aman, əl aman!..
+İncidir belini, aman, əl aman!..
 
 Gülgəz Pəri dedi:
 – Abbas, heç qorxma! Yel də olub yanımnan ötə bilməzlər. Mən səninəm, sən də mənim. Abbas ilə Gülgəz Pəri bir-birindən ayrıldılar. Abbas tez çayçının evinə gəldi. Çayçı onun üzünnən-gözünnən öpüb, salamat qalmağına çox sevindi. Abbas Təbrizdən əhval soruşdu. Çayçı Təbrizdən gələn adamların əhvalatını ona söylədi. Çayçı Abbasa faxir libas geyindirib hamama apardı, qaytarıb evinə gətirdi. Dedi:
@@ -1411,7 +1411,7 @@ Yarı görüb naməhrəmlər içində.
 Becan dedi:
 – Şah sağ olsun, Sarı Xocadan başqa onun yanına kimsə gedə bilməz.
 Şah Abbas dedi:
-– Abbas, Sarı Xoca anadan doğma xonsadı. O həmişə arvadlar içərisində olur. Onu bil ki, bu vaxta kimi Pəri xanımın yanına heç kəs getməyib. O sənin yasını saxlayır. Ikincisinə qalan yerdə, Pəri xanımın sana nə dəxli var? Naməhrəm yanına gəldi, gəlmədi.
+– Abbas, Sarı Xoca anadan doğma xonsadı. O həmişə arvadlar içərisində olur. Onu bil ki, bu vaxta kimi Pəri xanımın yanına heç kəs getməyib. O sənin yasını saxlayır. İkincisinə qalan yerdə, Pəri xanımın sana nə dəxli var? Naməhrəm yanına gəldi, gəlmədi.
 Aşıq Abbas dedi:
 – Şah, gerisinə qulaq as!
 
@@ -1422,7 +1422,7 @@ Məlakəsən münəvvərlər içində.
 
 Aşıq Abbasın bu sözləri Şah Abbasın xoşuna gəlmədi. Abbası yanından qovdurdu. O gedəndən sonra Becanı çağırıb dedi:
 – Becan, nə olursa-olsun, mən bu gecə Aşıq Abbası öldürməliyəm. Axırı bu bizə əngəl olacaq. Sonra da Sarı Xocanı çağırıb dedi:
-– Xoca, evə əlvan fərş döşərsən. Altına da ağzı yuxarı zəhərli almas qılınclar qoyarsan. Abbas gəlib keçəndə parçalanıb ölər. Şər deməsən, xeyir gəlməz. Işdi, elə ki, ölmədi, keçdi, onda bir almaya süleymani zəhər daxil edib verərsən, ölüb başımızdan rədd olub gedər.
+– Xoca, evə əlvan fərş döşərsən. Altına da ağzı yuxarı zəhərli almas qılınclar qoyarsan. Abbas gəlib keçəndə parçalanıb ölər. Şər deməsən, xeyir gəlməz. İşdi, elə ki, ölmədi, keçdi, onda bir almaya süleymani zəhər daxil edib verərsən, ölüb başımızdan rədd olub gedər.
 Sarı Xoca şahın əmrini yerinə yetirdi, tapşırdıqlarını düzəltdi.
 Bəli, axşam oldu, Abbası toy-nağara ilə döşənmiş evə apardılar.
 Becan Abbasa dedi:
@@ -1564,16 +1564,16 @@ Axır apardılar dara, gəlmədi.
 Abbas deyər: bu ad yaman ad oldu,
 Cismim ataş, qoynum dolu od oldu.
 Mən dost dedim, dostlar mənnən yad oldu,
-Indi uzaq düşdü ara, gəlmədi.
+İndi uzaq düşdü ara, gəlmədi.
 
-Indi bunlar burada qalsın, sənə kimdən deyim, Şah Abbasdan. Şah Abbas vəzir-vəkili çağırıb dedi:
+İndi bunlar burada qalsın, sənə kimdən deyim, Şah Abbasdan. Şah Abbas vəzir-vəkili çağırıb dedi:
 – Abbas haqq aşığıdı, onun sevgilisini əlinnən alsaq bəlaya düşərik.
 Bütün sınaqlardan çıxdı. Onu öldürməyib, Pərini özünə verirəm, nə deyirsiniz?
 Dedilər:
 – Şah sağ olsun, hamımız razıyıq. Aşığı incitmək olmaz. Şah əmr elədi, Abbası gətirdilər. Şah Abbas ona dedi:
 – Aşıq, sevgilini özünə verirəm. Ya bizim ölkədə qal, ya da öz ölkənə get.
 Aşıq Abbas dedi:
-– Şah, mərhəmətin artıq olsun, Pərini mənə buta verən həmişə köməyimizdədi. Izn ver, biz gedək. Şah əmr elədi, Gülgəz Pərini çağırdılar. Gülgəz Pəri Abbasa tərəf gələndə Abbas elə bildi məclisə yeni gün doğdu. Özü də bu elə gündü ki, əsl günü batil eləyir. Abbas quş kimi pərvazlandı, aldı sazı sinəsinə, görək nə dedi:
+– Şah, mərhəmətin artıq olsun, Pərini mənə buta verən həmişə köməyimizdədi. İzn ver, biz gedək. Şah əmr elədi, Gülgəz Pərini çağırdılar. Gülgəz Pəri Abbasa tərəf gələndə Abbas elə bildi məclisə yeni gün doğdu. Özü də bu elə gündü ki, əsl günü batil eləyir. Abbas quş kimi pərvazlandı, aldı sazı sinəsinə, görək nə dedi:
 
 Könül, Məcnun kimi yayın dağlara,
 Əyil bu lalənin budağınnan öp!
@@ -1619,7 +1619,7 @@ Abbas Məhəmməd bəyə dedi:
 Göz gördü, könül sevdi,
 Sən tuti-zəbanı şirin.
 Gəzərlər, yoxdur tayın,
-Hələb, Isfahanı, şirin!
+Hələb, İsfahanı, şirin!
 Görmüşəm çox mahalı,
 Barabarın hanı, şirin?
 Bülbüləm gül eşqindən
@@ -1630,7 +1630,7 @@ Qəmzəsi qansan,
 Tazə cavansan;
 Qaşı kamansan;
 Kamandır qaşın,
-Incidir dişin,
+İncidir dişin,
 Yumrudur döşün,
 Xoşdur baxışın.
 
@@ -1647,7 +1647,7 @@ Aşırıbsan qəddi dala.
 
 Siyah tellisən,
 Tuti dillisən,
-Incə bellisən,
+İncə bellisən,
 Ləbi ballısan,
 Ləbləri gövhər,
 Sərvi-sənubər,

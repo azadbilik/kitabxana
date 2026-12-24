@@ -25,11 +25,11 @@ Məsələ dürüst aşkar olmaq üçün bu sətirləri şərh etmək lazım gəl
 
 ### “həyat” dövrü və onun qüsuru
 
-Yaponların Uzaq Şərqdə ruslara qələbə çaldıqları cəmi Asiyaya əcib bir təsir buraxdı: Əsrlərcə yuxuya getmiş qövmlər hərəkətə gəlib, ayılmağa başladılar. Islam aləmi də bu hərəkətə bac verib tərpəndi, gözlərini açdı, kəsalətli üzündə dirilik nişanələri göstərdi. Rusiya türkləri “maarif” deyə səsləndilər. Məktəb, mətbuat, xeyriyyə və maarif cəmiyyətləri ortalığa çıxdı.
+Yaponların Uzaq Şərqdə ruslara qələbə çaldıqları cəmi Asiyaya əcib bir təsir buraxdı: Əsrlərcə yuxuya getmiş qövmlər hərəkətə gəlib, ayılmağa başladılar. İslam aləmi də bu hərəkətə bac verib tərpəndi, gözlərini açdı, kəsalətli üzündə dirilik nişanələri göstərdi. Rusiya türkləri “maarif” deyə səsləndilər. Məktəb, mətbuat, xeyriyyə və maarif cəmiyyətləri ortalığa çıxdı.
 
 “Həyat” qəzeti də bu qızğın dövrdə Bakıda nəşrə başladı. Cəmi ərbabiqələmlərimiz [...] “Həyat”ın ətrafına toplandılar. Bu ciddi və tərəqqipərvər qəzet başa getmədi.
 
-“Həyat”ın bağlanmağına ümdə səbəb müştəri azlığı oldu. Müştəri azlığı da onun üçündü ki, əvvəla, Qafqazda savadlı adam az idi. Ikinci, savadlı olsaydı da, qəzet alıb oxumağa camaat öyrənməmişdi. Üçüncü, “Həyat” bir elə dildə yazırdı ki, onu ancaq pürsavad adamlar oxuyub, feyz ala bilirdilər. Xalq isə az savadla belə qəzetləri oxuya bilmirdi.
+“Həyat”ın bağlanmağına ümdə səbəb müştəri azlığı oldu. Müştəri azlığı da onun üçündü ki, əvvəla, Qafqazda savadlı adam az idi. İkinci, savadlı olsaydı da, qəzet alıb oxumağa camaat öyrənməmişdi. Üçüncü, “Həyat” bir elə dildə yazırdı ki, onu ancaq pürsavad adamlar oxuyub, feyz ala bilirdilər. Xalq isə az savadla belə qəzetləri oxuya bilmirdi.
 
 “Həyat” bağlandısa da, onun təsiri mətbuatımızda dərin izlər buraxdı. Qəzetlərimiz xalq malı olmayıb, bir ovuc ibarəbazlara qulluq eləməyə başladı. Əlibəy Hüseynzadənin istedadı, məlumatı və tərcümeyi- halı, gözübağlıca kimi oxucuların və ələlxüsus mühərrirliyə həvəslənənlərin ağıl və məsləklərinə qalib gəldi. Hamı bir ağızla onun dahiyi-əzim olmağını söyləyib inandılar. Mətbuatımızda təqlidçilik meydanı açıldı: qəliz ibarələr ortalığa çıxdı. Dilimiz təzədən məhv olmağa başladı... Hüseynzadənin dövlətindən ərəbləşmiş osmanlı dili “ədəbi”lik iddiasına düşdü. Mətbuatımız bilmərrə xalqdan ayrıldı. Nə xalq qəzetlərin dilini bildi, nə də qəzetlər xalqın. Biçarə camaatımız dərdləri dərmansız bir halda can vuruşdurmaqda qaldı.
 
@@ -60,7 +60,7 @@ Dil məsələsindən başqa bir xeyli səbəblər camaatımızı qəzet oxumaqda
 
 məqsəd millətə yol göstərməkdir. Şəxsi nifaq, şəxsi qovğa mətbuata dəxli olmayan işlərdən biridir. Heyfa ki, burada da yarımçılıq büruzə verildi. Qəzetlərimiz şəxsiqərəzə, behtan və iftiraya, söyüş və biədəbliyə vasitə oldu. Milli məsələlər yaddan çıxdı. Oxuculara dəxli olmayan, millətə baş ağrısından başqa bir şey bəxş etməyən sözlər və söhbətlər ortalığa çıxdı. Biçarə oxucular təngə gəldilər. Ümid bağlayıb, göz dikdikləri adamların da nə dərəcədə şəxsi-qərəz bə məsləksizliyə aludə olmalarını gördülər. Ciddi mətbuat nüfuzunu yavaş- yavaş itirməyə başladı [...].
 
-Bu dövrdən tutmuş indiyədək mətbuatımız axsamağa başlayır. Müqtədir yazıçılarımız fikirlərini bəyan etməyə lazımi bir qəzet və ya məcmuə tapmayıb, sükuta qərq olur, onların əvəzində ortalığa elmsiz, biliksiz adamlar çıxırlar. Məslək məsələsi bilmərrə itir, məqalələr daddan, gözəllikdən, mənadan uzaqlaşır. Hərə ilk öyrəncəyini qəzet idarəsinə aparır. Bir məsələ üstündə təkrar-təkrar danışılır. Birisi bir söz dedikdə bir ayrısı da haman sözü təkrar söyləyir. Oxucunun yeni fikirlərdən əsla xəbəri olmur. Budur, görürsən qəzet düşüb molla əlinəorucdan, namazdan, təharətdən söhbət açılıb, min il danışılıb, aləmin zəhləsini tökən söhbətlərin yenidən ortalığa çıxıb qəzet vasitəsilə bəyan olunmağı oxucunu zara gətirir. Insaniyyətin qazandığı hədsiz-hesabsız elm və fənnlər əvəzində, oxucuya növhələr, dini vəzlər və nə bilim nələr təqdim edirlər. Arif qismi mətbuatdan dəxi də nifrətlənir.
+Bu dövrdən tutmuş indiyədək mətbuatımız axsamağa başlayır. Müqtədir yazıçılarımız fikirlərini bəyan etməyə lazımi bir qəzet və ya məcmuə tapmayıb, sükuta qərq olur, onların əvəzində ortalığa elmsiz, biliksiz adamlar çıxırlar. Məslək məsələsi bilmərrə itir, məqalələr daddan, gözəllikdən, mənadan uzaqlaşır. Hərə ilk öyrəncəyini qəzet idarəsinə aparır. Bir məsələ üstündə təkrar-təkrar danışılır. Birisi bir söz dedikdə bir ayrısı da haman sözü təkrar söyləyir. Oxucunun yeni fikirlərdən əsla xəbəri olmur. Budur, görürsən qəzet düşüb molla əlinəorucdan, namazdan, təharətdən söhbət açılıb, min il danışılıb, aləmin zəhləsini tökən söhbətlərin yenidən ortalığa çıxıb qəzet vasitəsilə bəyan olunmağı oxucunu zara gətirir. İnsaniyyətin qazandığı hədsiz-hesabsız elm və fənnlər əvəzində, oxucuya növhələr, dini vəzlər və nə bilim nələr təqdim edirlər. Arif qismi mətbuatdan dəxi də nifrətlənir.
 
 Qəzet beləcə yavaş-yavaş qiymətdən düşməyə başladı. Orucov qardaşlarının qəzetləri hürrəndiş oxucuların məsləklərinə müvafiq idisə də, sabit bir proqrama tabe olmayıb, ehtiyacı dəf eləmirdi. Avropa mədəniyyətindən, onun məhsullarından yenə oxucularımız lazımi məlumat ala bilmirdilər. Qəzet başına gündə bir mühərrir dəvət olunduqda, qəzet sabit bir məslək təqib edə bilmirdi. Bu səbəbdən həmişə də bir dil işlənməyib, hər sərmühərrir qəzeti yeni bir dildə yazırdı. Bundan əlavə, çox vaxt sərmühərrirlər qəzetçiliyə lazımınca hazır olmadıqlarından, qəzeti oxuduqda bunun təcrübəsiz və biliksiz mühərrirlər tərəfindən qələmə alınmış olduğu gözə sıçrayırdı...
 
@@ -84,7 +84,7 @@ Belə olduqda məzhəkənəvisliyin təsiri ciddi mətbuat təsirindən artıq o
 
 ### Mətbuatımızdakı məvazinəsizliyin nəticəsi
 
-Məzhəkənəvislikdən yadigar olaraq bizə bir gülüş qaldı. Cəmi rişxəndimizi bu gülüşlə bəyan edirik. Istər haqq, istər nahaq rişxəndli gülüşümüz hər yerdə büruzə verilir. Heyfa ki, təkcə pisə rişxənd etmək əvəzində, yaxşını da pisə qatırıq gedir. Bu hal millətin hər bir sinfində müşahidə olunur və şiddətli nəticələr verməkdən qalmır. Köhnə yol gülünc olub itdi. Təzə bir yol göstərən də olmadı.
+Məzhəkənəvislikdən yadigar olaraq bizə bir gülüş qaldı. Cəmi rişxəndimizi bu gülüşlə bəyan edirik. İstər haqq, istər nahaq rişxəndli gülüşümüz hər yerdə büruzə verilir. Heyfa ki, təkcə pisə rişxənd etmək əvəzində, yaxşını da pisə qatırıq gedir. Bu hal millətin hər bir sinfində müşahidə olunur və şiddətli nəticələr verməkdən qalmır. Köhnə yol gülünc olub itdi. Təzə bir yol göstərən də olmadı.
 
 Həmişə rəhbərə möhtac olan qara xalq yolu bilmərrə itirdi. Adət və əxlaqlarına yerli və yersiz o qədər gülünmüş və əskikləri o qədər üzünə vurulmuş, təkrar olunmuşdu ki, zavallı xalq özünü bu həqarətdən saxlamaq üçün doğma adət və əxlaqını unutmağa, onlara xor baxmağa başlamışdı.
 
@@ -92,7 +92,7 @@ Bu surətlə mənliyimizdə əgərdən-əskikdən başqa bir şey, dəyərli və
 
 Milli bayramlarımız camaatımızın gözündə hüsnünü yox etdi. Xalq da dədəbabadan qalma gözəl bayramlarını şad bir halda keçirməyə qorxdu. Bəziləri hətta qələm götürüb, novruz bayramının canına düşdülər. Neçə əsrlər millətə xidmət edən, ona şadlıq və fərəh verən bir əziz günü şərafətdən salmaq istədilər. Halbuki, novruz şairanəliyi ilə əcnəbilərin də rəğbət və məhəbbətini qazanır. “Bahar bayramı” adı ilə cavanlarımız arasında günü-gündən tərəqqi eləyir. “Novruz”u yox eləmək meylində olan mühərrirlər bilmirəm millətə hansı bayramı verəcək idilər?
 
-Bundan əvvəl balalarımız milli oyunlarımızı oynardılar. Indi çoxusu utanıb, onlardan əl çəkir. “Südlü sümük”, “başıqovurma”, “cızıqdançıxma”, “leygələ” və bir çox başqa oyunlarımız var ki, uşaqların hərəkətinə, şadlığına səbəb olub, onları millilikdə sabit saxlayır.
+Bundan əvvəl balalarımız milli oyunlarımızı oynardılar. İndi çoxusu utanıb, onlardan əl çəkir. “Südlü sümük”, “başıqovurma”, “cızıqdançıxma”, “leygələ” və bir çox başqa oyunlarımız var ki, uşaqların hərəkətinə, şadlığına səbəb olub, onları millilikdə sabit saxlayır.
 
 Çox yerdə atalar oyunu bilmərrə balalar üçün lüzumsuz bilirlər. Yolu itirmiş yazıq atalar elə güman edirlər ki, uşaq sübhdən axşamadək kitab üstə otursa, çox bilik qazanar. Dəxi bunu bilmirlər ki, uşağı yormazlar, oxutduqda da dərs şeylərini oyuncaq şəklinə salarlar ki, uşağın həvəsi və meyli artsın. Bir hacı oğlunu mənim yanıma oxutmağa qoymuşdu. Yazıq hacı tez-tez yanıma şikayətə gələrdi ki, oğlum ağaca çıxır. Biçarə elə bilirdi ki, əcnəbi balaları ağaca çıxmırlar və ağaca dırmaşmaq da ədəbsizliyə dəlalət edir. Bir şagird məktəbdən xi-55
 
@@ -106,7 +106,7 @@ Məzhəkənəvislik sabit bir halda qalmayıb ifrata üz qoydu, millətimiz dəx
 
 ### “açıq söz” dövrü
 
-Rus-yapon müharibəsi bizə “Həyat” ilə “Irşad”ı bəxş etmiş idi. Böyük Avropa davası da “Açıq söz”ü vücuda gətirdi. Məsləksiz mətbuatdan inciyib kənara çəkilmiş mühərrirlərimiz yenə də qəzet başına toplandılar. Dərdlərimiz müzakirə olunur, halımızı təsvir edirlər.
+Rus-yapon müharibəsi bizə “Həyat” ilə “İrşad”ı bəxş etmiş idi. Böyük Avropa davası da “Açıq söz”ü vücuda gətirdi. Məsləksiz mətbuatdan inciyib kənara çəkilmiş mühərrirlərimiz yenə də qəzet başına toplandılar. Dərdlərimiz müzakirə olunur, halımızı təsvir edirlər.
 
 Yaxşı olardı ki, müqtədir, yazıçılarımızın “Açıq söz” başına toplanmaları ittifaqi olmayaydı. Bunlar himmət edib, həmişəlik olaraq bircə də olsa ləyaqətli bir qəzetin davamına çalışa idilər. Yazmalı dərdlərimiz çoxdur. Qara camaatımızı öyrətməlidir. Bunun üçün də artıq bilikli olmalıdır. Ala-yarımçıq xəbərlər, kəsikküsük biliklər camaatı yoldan çıxardır. Camaata bütün məlumat verməlidir. Bunun üçün də qəzetdə iştirak etmək üçün mütəxəssislər dəvət etməlidir.
 

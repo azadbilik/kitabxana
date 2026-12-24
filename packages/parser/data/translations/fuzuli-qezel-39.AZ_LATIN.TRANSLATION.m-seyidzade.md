@@ -27,7 +27,7 @@ Olsa da cismim əgər sevdayi-zülfündən zəif,
 Övci sevdadə hilaləm, sanma hərgiz kəm məni.
 
 Dağ çəkəydi qəlbimə, bir qan içən dilbər hanı?
-Incidir, ey həmnişin, bu xatiri-xürrəm məni.
+İncidir, ey həmnişin, bu xatiri-xürrəm məni.
 
 Naləmiz vardır, Füzuli, artırır çox dərdi-sər,
 Qoy bu hicran günləri yad etməsin həmdəm məni.

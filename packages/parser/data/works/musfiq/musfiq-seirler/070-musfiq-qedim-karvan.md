@@ -14,7 +14,7 @@ status: DRAFT
 Gündüzlər çəkilmiş, gecələr çökmüş,
 Buludlar qoynunda sanki bir gümüş,
 Dərili qanğuru yavrusudur ay.
-Iştə yol ucundan çıxdı bir alay.
+İştə yol ucundan çıxdı bir alay.
 Poslası ulduzlar olan bir karvan,
 İçdiyi sarı su, yediyi yavan.
 Sarvanlar uyqulu, dəvələr yorğun.
@@ -29,7 +29,7 @@ Rahatlıq bilmədən yürür bu karvan.
 – Karvan, bitməyəcək yollarla davan!
 Yürü, – deyir ona göydə buludlar,
 – Yürü, – deyir ona hər əsən ruzgar.
-Ilan nərələri: – yürü, – der ona,
+İlan nərələri: – yürü, – der ona,
 Sərablar çəkmədə onu qoynuna.
 Karvan, yazıq karvan, budur, su yoxdur,
 Bu çöldə dağların qoxusu yoxdur.

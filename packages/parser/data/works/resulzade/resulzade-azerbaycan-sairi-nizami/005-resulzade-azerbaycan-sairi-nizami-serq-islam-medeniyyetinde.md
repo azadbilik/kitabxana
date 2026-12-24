@@ -36,9 +36,9 @@ Memarlıq, kaşıkarlıq, nəqqaşlıq və gözəl yazı (xəttatlıq – kaliqr
 
 Təbrizdəki Göy məscidin  kaşıkarlıq sənəti baxımından qazandığı olduğu şöhrət, uçuntuları üzərində araşdırmalar aparan mütəxəssislər tərəfindən yekdilliklə təsdiq olunur. Naxçıvanda Azərbaycan Atabəylərinin tikdirdikləri Möminə xatun türbəsi  yüksək bir sənət abidəsir. Azərbaycan memarlarından S.A.Dadaşov və M.A.Hüseynovun “Bakı akropolu” adlandırdıqları, Şirvanşahlar zamanından qalma, “Şaşal”  üstündəki saraya aid binalardan ən məşhuru “Divanxana”nın ağ daş üzərində işlənmiş oymaları və tikilişindəki memarlıq özünəməxsusluğu zövq və sənət əhlini heyran qoymaqdadır.
 
-XIV əsrin şairi Arif Ərdəbili Şirvanda şah Axsitandan qalma bir qaladan bəhs edir ki, divarlarında qoyulmuş incə quruluşlu gözəl heykəllərdən fontan şəklində sular axırmış. Istər bunları, istərsə də Bakıdakı memarlıq abidələrini birnəfəsə təsvir edən şair “Fərhad oğulları”nın bu əsərlərinə tam bir heyrətini bildirir.
+XIV əsrin şairi Arif Ərdəbili Şirvanda şah Axsitandan qalma bir qaladan bəhs edir ki, divarlarında qoyulmuş incə quruluşlu gözəl heykəllərdən fontan şəklində sular axırmış. İstər bunları, istərsə də Bakıdakı memarlıq abidələrini birnəfəsə təsvir edən şair “Fərhad oğulları”nın bu əsərlərinə tam bir heyrətini bildirir.
 
-Iran rəssamlığının ən məşhur ustadı Kəmaləddin Behzadın müəllimi **Pir Seyid Əhməd** təbrizlidir. Bu şəxs elxanilərdən rəssamlıq və sənətkarlıqla yaxından maraqlanan Əbu Səidin zamanında yetişmiş **Əhməd Musa**, **Əmir Dövlətyar**, **Şəmsəddin**, **Pir Əhməd Baqi-Şimali** kimi məşhur Azərbaycan rəssam və nəqqaşlarındandır.  Teymurilərdən Hüseyn Bayqaranın zamanında Heratda Əlişir Nəvainin himayəsi və nəzarəti altında çalışmışdır. “Teymurilər dövrü miniatürçülüyü” adı ilə məşhur rəssamlıq məktəbinin meydana gəlməsində rolu olmuşdur.
+İran rəssamlığının ən məşhur ustadı Kəmaləddin Behzadın müəllimi **Pir Seyid Əhməd** təbrizlidir. Bu şəxs elxanilərdən rəssamlıq və sənətkarlıqla yaxından maraqlanan Əbu Səidin zamanında yetişmiş **Əhməd Musa**, **Əmir Dövlətyar**, **Şəmsəddin**, **Pir Əhməd Baqi-Şimali** kimi məşhur Azərbaycan rəssam və nəqqaşlarındandır.  Teymurilərdən Hüseyn Bayqaranın zamanında Heratda Əlişir Nəvainin himayəsi və nəzarəti altında çalışmışdır. “Teymurilər dövrü miniatürçülüyü” adı ilə məşhur rəssamlıq məktəbinin meydana gəlməsində rolu olmuşdur.
 
 Eyni məktəbin məlum ustadlarından qədim əlyazmalarını nəfis əsərləri ilə bəzəyən miniatürçülərdən **Ağa Mirək** də təbrizlidir.  Nəvainin zamanında Heratda çalışmış təbrizli məşhur rəssamlardan biri də **Sultan Məhəmməddir**. Bu şəxs sonradan oğlu Məhəmməd ilə birlikdə Səfəvilərin xidmətinə keçmişdir.  **Sultan Üveys Cəlayir** ilə oğlu **Sultan Əhməd** öz dövrlərinin görkəmli rəssamlarından olmuşlar.  **Əbdülbəy Təbrizi** rəssam Sultan Üveysin tələbəsi və onun oğlu Əhmədin ustadıdır ki, sonradan Teymur tərəfindən Səmərqəndə köçürülmüşdür. Azərbaycanlılardan nəqqaş **Xacə Qiyasəddin**, rəssamlar (**Kəmali**) və **Mirzə Əlinin** adları da tanınır. Elxanilər dövründə əvvəlcə daha çox çinlilər və uyğurların işi olan nəqqaşlıq və rəssamlıq sonradan azərbaycanlı türklərin əlinə keçmişdir.
 
@@ -52,7 +52,7 @@ Mücərrəd elmlərlə maddi sənətlər sahəsindən başqa, azərbaycanlılar�
 
 Sufizmin, şəxsiyyəti mübhəmliklər və mistik əfsanələrlə əhatə olunmuş piri və Cəlaləddin Ruminin ilham qaynağı olmuş **Şəms**, təbrizlidir.  Eyni məktəbin klassik sirlərini izah edən məşhur “Gülşəni-raz” müəllifi **Şeyx Mahmud** Azərbaycanın Şəbüstər qəsəbəsində doğulmuşdur.  Yenə sufilərin tanınmış şəxsiyyətlərindən hürufi təriqətinin məşhur banisi Şah **Fəzlullah Nəimi**  də azərbaycanlıdır. Xəlvətilərin tanınmış mürşidlərindən şirvanlı **Seyid Yəhya** Bakıda məscid, mədrəsə və dərgah sahibi olmuş və orada dəfn edilmişdir.
 
-Iranın məşhur didaktik şairi Sədi öz “Bustan”ında bakılı **Baba Kuhidən**   iqtibas etmişdir.
+İranın məşhur didaktik şairi Sədi öz “Bustan”ında bakılı **Baba Kuhidən**   iqtibas etmişdir.
 
 Eyni zamanda, şeyx Sədi dövrünün tanınmış mürşidlərindən **Şeyx Hümam Təbrizidən**  də faydalanmışdır.
 

@@ -18,7 +18,7 @@ Məni, ey göz yaşım, rüsvay qıldın xəlq arasında,
 Quru, artıq ki, dost-düşmən gözümdə görməsinlər nəm.
 
 Fələk, qəsdin budur, ayrı düşəm ayüzlü canandan
-Inadından götür əl, qoyma olsun eyşimiz matəm.
+İnadından götür əl, qoyma olsun eyşimiz matəm.
 
 Sizi, ey mərdümi-çeşmim, ürək qanımda gizlətdim
 Ki, qan olsun sizə hayil, mənə şəbxun vurarkən qəm.

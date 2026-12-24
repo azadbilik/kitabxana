@@ -15,7 +15,7 @@ status: DRAFT
 Bu baxışlar melalü hüzn saçar,
 Bu baxış dağidar edər ciyəri,
 Qəlbə min dürlü yesü matəm açar,
-Səndə gördükcə bu nigahlərİ.
+Səndə gördükcə bu nigahləri.
 
 Ah, ey nocavan, ki qəlbində
 Daima bəslədin həvayi-vətən.
@@ -25,7 +25,7 @@ Laləgun oldu qanlarınla kəfən.
 Əsəfa, vermədi əcəl möhlət,
 Görməyə şadikam millətini.
 Düşmənin vermədi sənə fıirsət,
-Etdi nabud fıkrü niyyətİni.
+Etdi nabud fıkrü niyyətini.
 
 tştə fikrindəki sübati-himam
 Verdi tərcih cahanə canani.

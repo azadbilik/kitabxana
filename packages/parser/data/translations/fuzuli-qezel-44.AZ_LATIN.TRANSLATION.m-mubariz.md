@@ -27,7 +27,7 @@ Eşqinlə ciyərlər oda yandı, külə döndü,
 Mehrin dəxi heç kimsəni xuninciyər etməz.
 
 Ey şuxi-cəfakar, vəfa eylə ki, heç kəs
-Incitməyi, öldürməyi zənni-hünər etməz.
+İncitməyi, öldürməyi zənni-hünər etməz.
 
 Tərk eylə bu aləmdə nə var, qorxma Füzuli!
 Təklik yolunun saliki xofi-xətər etməz.

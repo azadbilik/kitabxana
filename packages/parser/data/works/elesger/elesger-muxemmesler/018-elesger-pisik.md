@@ -29,7 +29,7 @@ Hər yanından açıb baca;
 Bez ilə irəftardı,
 Qumaş ilə düşüb ləcə;
 Harda görsə zər, ziba,
-Istifa, tirmə, alaca;
+İstifa, tirmə, alaca;
 Biləsən, nə hal kəsir
 Döşəyə, yorğana, pişik!
 
@@ -40,7 +40,7 @@ Gecələr çıxır aşkara;
 Çırağı yandıranda,
 Qaçır, soxulur divara;
 Dağıdıb quyuları,
-Indi daraşıb anbara;
+İndi daraşıb anbara;
 Müxtəsər, ruzumuzu
 Döndəribdi qana, pişik!
 
@@ -92,7 +92,7 @@ Xanım xələt bağışladı,
 Ələsgər yazdı dəftərə;
 Göndərərəm tüllablara,
 Məlum olsun hər şəhərə;
-Iyiddi, ölməyincə
+İyiddi, ölməyincə
 Arxasını qoymaz yerə.
 Pristav qubernata,
 Qubernat yazsın sərdərə;

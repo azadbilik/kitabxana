@@ -15,7 +15,7 @@ status: DRAFT
 
 Kiyev Rüstəmbəyin nəzərində olduqca dəyişilmişdi: əsgər libaslı adamların sayı bir qat daha artmışdı. Yorğun və düşgün soldatlarla bərabər, qadın bölükləri də gözə çarpırdı. Kerenski hökuməti ordunun ruhunu yüksəltmək üçün könüllü qadınları da əsgərliyə cəlb etmişdi.
 
-Ukrayna hökumətinin atdığı cəsarətli addımlar bütün şəhəri bir-birinə zidd iki qüvvəyə ayırmışdı. Şəhərin az bir hissəsi Ukrayna hərəkatını təsvib edirdi. Idarə və məktəblərin milliləşməyi haqqında yayılan şayiələr əksəriyyəti həyəcana belə gətirirdi. Tramvayda bir rus qadının o birinə: “Mən balalarımı boğaram da, Ukrayna milli məktəbinə vermərəm”, – deməsinin Rüstəmbəy şahidi olmuşdu.
+Ukrayna hökumətinin atdığı cəsarətli addımlar bütün şəhəri bir-birinə zidd iki qüvvəyə ayırmışdı. Şəhərin az bir hissəsi Ukrayna hərəkatını təsvib edirdi. İdarə və məktəblərin milliləşməyi haqqında yayılan şayiələr əksəriyyəti həyəcana belə gətirirdi. Tramvayda bir rus qadının o birinə: “Mən balalarımı boğaram da, Ukrayna milli məktəbinə vermərəm”, – deməsinin Rüstəmbəy şahidi olmuşdu.
 
 Ehtikar daha da şiddətlənmişdi: çocuqdan böyüyə hər kəs alıb satırdı.
 
@@ -45,7 +45,7 @@ Rüstəmbəy razı oldu:
 
 – Bilirsən, – dedi, – “Müsavat” proqramında iki təsir var: müqəddiməsi Ziya Göyalp fəlsəfəsi üzərində qurulmuş, mündərəcə də kadet proqramından alınmışdır. Bunun ikisi də bizim üçün əlverişli deyil.
 
-Ziya Göyalp “Islamlıq, müasirlik, türklük” – deyə meydana üç qanadlı şüar atmışdır. Bu, səfsətədən başqa bir şey deyildir. İslamlıq bir din olaraq, müasirliyə ziddir. Bundan başqa, siyasi bir firqə təşkilində dinə lüzum varmı? Məqsəd Azərbaycan muxtariyyəti isə, dini deyil, dövləti nöqteyi-nəzəri müdafiə etməliyik. Mündəricəyə gəldikdə “Müsavat”ın torpaq məsələsi həlli də məni məmnun etmir.
+Ziya Göyalp “İslamlıq, müasirlik, türklük” – deyə meydana üç qanadlı şüar atmışdır. Bu, səfsətədən başqa bir şey deyildir. İslamlıq bir din olaraq, müasirliyə ziddir. Bundan başqa, siyasi bir firqə təşkilində dinə lüzum varmı? Məqsəd Azərbaycan muxtariyyəti isə, dini deyil, dövləti nöqteyi-nəzəri müdafiə etməliyik. Mündəricəyə gəldikdə “Müsavat”ın torpaq məsələsi həlli də məni məmnun etmir.
 
 “Torpağı kəndli bəydən satın alacaqmış”, – deyilir. Bu, bəylərin faydası deməkdir. Torpaq məccani olaraq kəndlilərə verilməlidir.
 
@@ -81,7 +81,7 @@ Sözlərini bitirdikdən sonra Rüstəmbəy bir az düşünüb, Qulamrzaya müra
 
 – Cavanlardan bir neçəsi var: Həqqi, Əbdürrəhim, Həsənoğlu.
 
-Sonra bir-iki nəfər də var... Bilirsən, hərə bir tərəfə dağılmışdır. Bu qarışıqlıqda təzə tələbə də gözlənmir. Indi adama ehtiyac olduğu üçün çoxları Bakıda və qəzalarda işləyir.
+Sonra bir-iki nəfər də var... Bilirsən, hərə bir tərəfə dağılmışdır. Bu qarışıqlıqda təzə tələbə də gözlənmir. İndi adama ehtiyac olduğu üçün çoxları Bakıda və qəzalarda işləyir.
 
 – Zemlyaçestvo ki, fəaliyyət göstərmir.
 
@@ -259,7 +259,7 @@ Sonra iclas qapandı. Ayağa qalxdıqda bir də Rüstəmbəy dedi:
 
 **6**
 
-Komitə üzvləri təcrübəsiz, az məlumatlı, adi tələbələrdi. Kimisi təhsilini qurtarmaqda idi. Ictimai işlərlə heç biri məşğul olmamışdı, odur ki, bacarıqsız olduqları gözə çarpırdı. Bunların hərəsinin bir xüsusiyyəti vardı. Həqqi tənbəl və inad; Zeynal acıdilli; Müslüm safdil;
+Komitə üzvləri təcrübəsiz, az məlumatlı, adi tələbələrdi. Kimisi təhsilini qurtarmaqda idi. İctimai işlərlə heç biri məşğul olmamışdı, odur ki, bacarıqsız olduqları gözə çarpırdı. Bunların hərəsinin bir xüsusiyyəti vardı. Həqqi tənbəl və inad; Zeynal acıdilli; Müslüm safdil;
 
 Həsənoğlu isə şəxsi faydasını güdən, tacir ruhlu və qapalı ürəkli bir adamdı. Tühaf burasıdır ki, bunları bir-birinə bağlayan nə xüsusi dostluq vardı, nə də şəxsi həyat. Hərəsi bir şəhərdən gəlmiş, təsadüfən Kiyevdə görüşmüş və ruhən biri digərinə yabançı qalmışdı.
 
@@ -419,7 +419,7 @@ Son zaman pul qazanmaq asan olduğu üçün hər kəs tacirlik məşqindədir.
 
 Təsəvvür edirsənmi, Kiyevdə millətpərəstliyi ilə aramızda məşhur olan Şirin böyük sərvət sahibi olmuşdur. “Müsavat” sütunu sayılan bu adam Gəncə ərzaq komitəsinin şəkərini “daşbaş” eləməklə Tiflisdə özünə üçmərtəbəli ev almışdır. Təfsilata lüzum qalmır, zənn edirəm! Qumar və kef məclisləri həddən aşmışdır... Sədarət üstə baş yarılır...
 
-Bakı burjuaziyasının qudurğan cəmiyyətindən zəhləm getdiyini bilirsən. Odur ki, çirkə batmamaq üçün cəmiyyətdən uzaq qaçaraq, “Hümmət”ə qoşuldum. Tanıdıqlarından Səlman, Mir Cəfər və Əhməd də bizimlə işləyirlər. Indi öz orqanımız da var (göndərirəm...).
+Bakı burjuaziyasının qudurğan cəmiyyətindən zəhləm getdiyini bilirsən. Odur ki, çirkə batmamaq üçün cəmiyyətdən uzaq qaçaraq, “Hümmət”ə qoşuldum. Tanıdıqlarından Səlman, Mir Cəfər və Əhməd də bizimlə işləyirlər. İndi öz orqanımız da var (göndərirəm...).
 
 Yaz görüm, fikrin nədir? Türkcə bildiyin üçün, buraya gəlsən, böyük hörmət qazanarsan... Vəlibəy zəngin bir rus qadını ilə evləndi, gözün aydın olsun! Pərviz heç bir işə qarışmır, yalnız ticarət işinə baxır.
 
@@ -463,7 +463,7 @@ Orta yaşlı işçinin verdiyi xəbər dinlənildikdən sonra suallar verilir, m
 
 Çörək yeyilib qurtaranacan iyirmiyə qədər cürbəcür məsələyə baxıldı. Əvvəllər şura üzvlərinin təkliflərini heyrətlə dinləyən Rüstəmbəy sonra bu inqilabi üsullara alışdı.
 
-Ziyalılar mühitində böyüyən Rüstəmbəy inqilabdan doğan bu sərt, qaba, tühaf zarafatlı və söyüşcül adamlara alışmaq istəmədiyi halda, mühit onu yumşaltdı və alışdırdı. Inqilab sahəsinə atılanların əksəri ona səmimi və hüsni-niyyət sahibi kimi göründü.
+Ziyalılar mühitində böyüyən Rüstəmbəy inqilabdan doğan bu sərt, qaba, tühaf zarafatlı və söyüşcül adamlara alışmaq istəmədiyi halda, mühit onu yumşaltdı və alışdırdı. İnqilab sahəsinə atılanların əksəri ona səmimi və hüsni-niyyət sahibi kimi göründü.
 
 **11**
 
@@ -535,13 +535,13 @@ Rüstəmbəy hərbi şura adına olaraq xoş gəldin elədi:
 
 Rüstəmbəyin lətif söylənmiş nitqi Krım tatarlarına olduqca fəna təsir etdi. Onların gənc rəhbəri Seyid Məhəmməd söz alaraq, kinli bir sima ilə nitqə başladı:
 
-– Əfəndilər, – dedi, – bizi buraya ittihadi-islam, yaxud Turan məfkurəsi niyyəti ilə çağırdığınızı bilsəydik, heç də gəlməzdik. Bu məruf panislamizm və panturanizm naminə olaraq, bizim zavallı tatar bucaqlara atılıb unudulmuşdur. Ismayılbəy Qasprinski “dildə, işdə, fikirdə birlik” – deyə mövhum fikirlər peşincə qoşmuş da,”qara” tatarı, onun tarix və ənənəsini, dil və mədəniyyətini unutmuşdur. Krım tatar gəncliyi qiyam edərək bu “panlar” səfsətəsinə xitam verdi. Biz yalnız Krımın dərdlərini anlatmağa gəldik. Kimsə ilə əlaqəmiz yox və olmağını da istəmirik.
+– Əfəndilər, – dedi, – bizi buraya ittihadi-islam, yaxud Turan məfkurəsi niyyəti ilə çağırdığınızı bilsəydik, heç də gəlməzdik. Bu məruf panislamizm və panturanizm naminə olaraq, bizim zavallı tatar bucaqlara atılıb unudulmuşdur. İsmayılbəy Qasprinski “dildə, işdə, fikirdə birlik” – deyə mövhum fikirlər peşincə qoşmuş da,”qara” tatarı, onun tarix və ənənəsini, dil və mədəniyyətini unutmuşdur. Krım tatar gəncliyi qiyam edərək bu “panlar” səfsətəsinə xitam verdi. Biz yalnız Krımın dərdlərini anlatmağa gəldik. Kimsə ilə əlaqəmiz yox və olmağını da istəmirik.
 
 Seyid Məhəmməd sözlərini bitirər-bitirməz qalpağını əlinə alıb otağı tərk etdi. Başqa Krım vəkilləri də eyni hərəkəti yapdılar.
 
 Başda Rüstəmbəy olaraq, şura üzvləri bir müddət heyrətə dalıb qaldılar. Bir-birinin üzünə baxaraq, təəccüblərini ifadə etməyə söz belə tapa bilmədilər. Axırda kazanlılardan biri:
 
-– Bilirsiniz, – dedi, – Krım xalqının içində milli bir hərəkət vücuda gəlmişdir. Demokratik prinsiplər irəli sürən bu hərəkət murzalara zadəganlara dəhşətlə əleyhdardır. Ismayılbəy Qasprinski murza olduğu üçün tatar gəncliyinin nifrətinə səbəb olmuşdur. Gənclik “Tərcüman”ı bağlayıb, əvəzində “Millət” adlı qəzet çıxarır. Bu qəzet Krım tatarı ehtiyacından başqa bir şeydən bəhs etmir. Dili də bambaşqadır.
+– Bilirsiniz, – dedi, – Krım xalqının içində milli bir hərəkət vücuda gəlmişdir. Demokratik prinsiplər irəli sürən bu hərəkət murzalara zadəganlara dəhşətlə əleyhdardır. İsmayılbəy Qasprinski murza olduğu üçün tatar gəncliyinin nifrətinə səbəb olmuşdur. Gənclik “Tərcüman”ı bağlayıb, əvəzində “Millət” adlı qəzet çıxarır. Bu qəzet Krım tatarı ehtiyacından başqa bir şeydən bəhs etmir. Dili də bambaşqadır.
 
 Rüstəmbəy təhqir olunmuş bir səslə:
 
@@ -573,7 +573,7 @@ Gənc Azərbaycan vəkilləri vizitkada idilər. Şirin “Müsavat”ı, Vəlib
 
 Şirin xudpəsənd bir tonla Rüstəmbəyə:
 
-– Balam, – dedi, – burada niyə oturmusan? Gəl. Adama böyük ehtiyac var. Istəsən səni Gəncədə mətbuat işinə düzəldərəm. Qəzet çıxarmaq istəyirik, adamımız yoxdur.
+– Balam, – dedi, – burada niyə oturmusan? Gəl. Adama böyük ehtiyac var. İstəsən səni Gəncədə mətbuat işinə düzəldərəm. Qəzet çıxarmaq istəyirik, adamımız yoxdur.
 
 Rüstəmbəy gülümsündü və özünə inanan bir halda:
 
@@ -589,7 +589,7 @@ Vəkillər kürsülərə yerləşmişdilər. Arxa tərəfdəki yerlər sameinlə
 
 **15**
 
-Xalqlar nümayəndələri nitqlər söyləməyə davam edirdilər. Hər nitq mənsub olduğu xalqın istibdaddan çəkdiklərini, dərd və tələblərini müəssir bir dillə anladırdı. Ukraynalılar min altı yüz əlli dördüncü ildə Rusiya ilə bağladıqları ittifaq müahidəsinin ləğv edilməsini, gürcülər 1783 müahidəsinin pozulub Gürcüstanın əsarətə düşməsini, tatarlar istiqlaliyyətlərinin məhvini, xalqların sürgün edilməsini, zorla xristianlığa çevrilmələrini; yəhudilər heç bir haqqa malik olmayıb, istədikləri yerdə belə yaşaya bilmədiklərini söyləyərək, çar idarəsinə qarşı küfrlər yağdırırdılar. Inqilabdan doğan Kerenski hökuməti də hücumdan xilas ola bilmirdi, xalqlar muxtariyyətinə xor baxdığı üçün çar ilə bərabər söyülürdü.
+Xalqlar nümayəndələri nitqlər söyləməyə davam edirdilər. Hər nitq mənsub olduğu xalqın istibdaddan çəkdiklərini, dərd və tələblərini müəssir bir dillə anladırdı. Ukraynalılar min altı yüz əlli dördüncü ildə Rusiya ilə bağladıqları ittifaq müahidəsinin ləğv edilməsini, gürcülər 1783 müahidəsinin pozulub Gürcüstanın əsarətə düşməsini, tatarlar istiqlaliyyətlərinin məhvini, xalqların sürgün edilməsini, zorla xristianlığa çevrilmələrini; yəhudilər heç bir haqqa malik olmayıb, istədikləri yerdə belə yaşaya bilmədiklərini söyləyərək, çar idarəsinə qarşı küfrlər yağdırırdılar. İnqilabdan doğan Kerenski hökuməti də hücumdan xilas ola bilmirdi, xalqlar muxtariyyətinə xor baxdığı üçün çar ilə bərabər söyülürdü.
 
 Həyəcanlı dodaqlardan qopan hər bir nitq nalə və gizli göz yaşları saçırdı və hər bir vəkil də milli yaralarının sağalmasını Rusiyanın federativ şəkildə qurulmasında görürdü.
 
@@ -757,7 +757,7 @@ Rüstəmbəy hiddətdən titrəyən səslə:
 
 Qulamrza yenə şübhə edər kimi:
 
-– Kornilov bir olsa, dərd yarıdır. Indi hamısı Dona toplanırlar. Novoçerkasskda cənub-şərq federasiyası hökuməti belə düzəltmişlər.
+– Kornilov bir olsa, dərd yarıdır. İndi hamısı Dona toplanırlar. Novoçerkasskda cənub-şərq federasiyası hökuməti belə düzəltmişlər.
 
 Kazak süngüsünə söykənərək yenə bir fitnə çıxaracaqlar.
 
@@ -785,7 +785,7 @@ Rüstəmbəy Qulunun bu qədər sehrkar olduğuna heyrət edib dururdu. Bu adam 
 
 Xalq işlərinə özünü hazırlayan Rüstəmbəy bu məsələ ilə maraqlandı. Düşünüb daşındı. Axırda tühaf nəticələrə gəldi: inqilabın bəxş etdiyi demokratik üsuldan bir az soyumağa başladı. O öz-özünə belə mülahizələr yürüdürdü: “Xalqın əksəri İmran kimi savadsız və az savadlı, zahirə aldanan adamlardan ibarətdir. Bu adamlar çox gördüyü, çox eşitdiyi, dürüst bələd olduğu şəxsiyyətin nüfuzuna düşə bilməzlər.
 
-Nüfuz idraka sığmayan və zahirdən hərəkət edən bir amildir. Bu amil daim mahiyyətini dumanlar içində saxlamalıdır; çünki aydın şeylərin xalqa nüfuzu olmur. Quran, yaxud Incil aydın və hər kəsin anladığı bir dildə olsaydı, adi məktəb kitabı qədər hörmətsiz olardı. Müqəddəs deyilən kitablar məzmun yoxsulluqlarını geniş kütlənin bilmədiyi ərəb, slav, latın, qədim israil və sanskrit dillərində gizləyir...”
+Nüfuz idraka sığmayan və zahirdən hərəkət edən bir amildir. Bu amil daim mahiyyətini dumanlar içində saxlamalıdır; çünki aydın şeylərin xalqa nüfuzu olmur. Quran, yaxud İncil aydın və hər kəsin anladığı bir dildə olsaydı, adi məktəb kitabı qədər hörmətsiz olardı. Müqəddəs deyilən kitablar məzmun yoxsulluqlarını geniş kütlənin bilmədiyi ərəb, slav, latın, qədim israil və sanskrit dillərində gizləyir...”
 
 Rüstəmbəycə Qulunun bu nüfuz və müvəffəqiyyəti onun klinikada gizlənərək az görünməsi, az danışması və ehtiyacsız yaşamasında idi.
 
@@ -793,7 +793,7 @@ Bunun məsələsi Rüstəmbəyi arabir məşğul edib və bəzən belə qorxudur
 
 **20**
 
-Rüstəmbəy masanın üzərində bir məktub gördü. Götürdü – Musyadandı. Açdı. Ətir qoxuyurdu. Içində qara bantla bağlanmış bir çəngə baş tükü qoyulmuşdu. Məktubun bir tərəfinə darçını ləkə düşmüşdü. Rüstəmbəy tühaf bir hissimüqəddəmlə oxudu:
+Rüstəmbəy masanın üzərində bir məktub gördü. Götürdü – Musyadandı. Açdı. Ətir qoxuyurdu. İçində qara bantla bağlanmış bir çəngə baş tükü qoyulmuşdu. Məktubun bir tərəfinə darçını ləkə düşmüşdü. Rüstəmbəy tühaf bir hissimüqəddəmlə oxudu:
 
 “Əzizim!
 
@@ -909,7 +909,7 @@ Bu diplomat Sevastopolda yaşayır və arabir Kiyevə də gəlirmiş.
 
 Bir gün təsadüfən sabiq məktəb yoldaşlarından birinin evində bu diplomata rast gəldi. Diplomat rus zadəganına mənsub bir ailənin köhnə dostu imiş. Rüstəmbəyin türk olduğunu duyar-duymaz onu nəzakətlə əhatə etdi:
 
-– Sizlə görüşməm mənim üçün böyük bir həzzdir. Mən nəcib türk millətini çox sevirəm, – dedi. – Rus dövləti təşkilatında türk-tatarların böyük rolu olmuş. Indi, tarixi bu zamanda, bu rol bir qat daha artır...
+– Sizlə görüşməm mənim üçün böyük bir həzzdir. Mən nəcib türk millətini çox sevirəm, – dedi. – Rus dövləti təşkilatında türk-tatarların böyük rolu olmuş. İndi, tarixi bu zamanda, bu rol bir qat daha artır...
 
 – Diplomatın bu məalda başladığı nitq hal-hazırkı siyasi vəziyyətitəmsil etməyə başladı. Diplomat çar siyasətini tənqid edərək, Rusiyada müsəlmanların qədri bilinməməsini irəli sürdü, federasiyadan bəhs etdi. Xülasə, inqilab şüarlarına bulaşmış bir liberal sifəti ilə Rüstəmbəyin rəğbətini qazanmağa çalışdı. Nəhayət, müsəlmanların daim Rusiyaya sadiq olduqlarını qeyd etdi.
 
@@ -943,7 +943,7 @@ Bilirəm, indilik heç bir dəlil və sübut səni fikrindən daşındıra bilm�
 
 Liderini tanıtsam, zənn edirəm, firqənin əsil siması meydana çıxar.
 
-Qarayarov famili, yəqin ki, məlumundur. Vaxtilə “Russkoye slovo” qəzetində bunun “fəaliyyəti” yazılmışdır. “Çar istibdadından” qaçaraq İtanbulda “Ittihad və tərəqqi” qanadının altına sığınmış, siyasi bir vəzifə ilə İrana göndərilmiş, sonra Ərzurumdakı rus səfirinin vasitəsilə təkrar Qafqaza dönmüş bu adam bu gün “Rusiyada müsəlmanlıq” firqəsinə rəhbərlik edir. Məsələ bəlli oldumu? Çar casusu bu gün başqa bir rolla meydana çıxır.
+Qarayarov famili, yəqin ki, məlumundur. Vaxtilə “Russkoye slovo” qəzetində bunun “fəaliyyəti” yazılmışdır. “Çar istibdadından” qaçaraq İtanbulda “İttihad və tərəqqi” qanadının altına sığınmış, siyasi bir vəzifə ilə İrana göndərilmiş, sonra Ərzurumdakı rus səfirinin vasitəsilə təkrar Qafqaza dönmüş bu adam bu gün “Rusiyada müsəlmanlıq” firqəsinə rəhbərlik edir. Məsələ bəlli oldumu? Çar casusu bu gün başqa bir rolla meydana çıxır.
 
 “Rusiyada müsəlmanlığ”ın nüfuzlu üzvlərindən birisi də qoçu Şəmilbəydir. Bu adam yüzlərcə cinayət yapması ilə məşhurdur. Bu gün Şəmilbəy “vəhşi diviziya” zabitlərini başına toplayaraq, əsgəri qüvvə təşkili ilə məşğuldur.
 
@@ -991,7 +991,7 @@ Rada binasında “Xalqlar şurasına” təxsis olunmuş otaqda bir neçə üzv
 
 Gənc katib Rüstəmbəyə bir nüsxə təqdim etdi. Rüstəmbəyin üzü parladı:
 
-– Ah, nə səadət! – dedi. – Indi bir dəqiqə belə qaib etmədən milli mərkəzlərə göndərməlidir.
+– Ah, nə səadət! – dedi. – İndi bir dəqiqə belə qaib etmədən milli mərkəzlərə göndərməlidir.
 
 Katib itaətkar bir sima ilə:
 
@@ -1099,7 +1099,7 @@ Zabitin müsəlmanlığa keçməsi xəbəri bəzi üzvlərə böyük təsir yapd
 
 Yüzbaşı sözlərini bitirib:
 
-– Müsaidə ediniz, – dedi, – generalı gətirməyə gedim. Vaxtınızı çox almayacağıq. Inşallah, (zabit bu sözün ərəbcəsini əzbərləmişdi) çox görüşəcəyik.
+– Müsaidə ediniz, – dedi, – generalı gətirməyə gedim. Vaxtınızı çox almayacağıq. İnşallah, (zabit bu sözün ərəbcəsini əzbərləmişdi) çox görüşəcəyik.
 
 “Fuad” adı daşıyan bu zabit Baltik vilayəti almanlarındandı. Müharibənin ilk sənələrində Peterburqda xidmət edərmiş, “Astoriya” otelində yaşar və məşhur Klenmixel salonunun daimi ziyarətçilərindən imiş. Fuadbəy alman casus təşkilatları ilə əlaqədar olaraq, paytaxtın bütün siyasi məhafillərinə girər-çıxar və lazımi məlumatlar əldə edərmiş. Rasputinlə xüsusi bir dostluğu varmış və onu əyan qadınları məclislərinə təşyi edərmiş.
 
@@ -1157,7 +1157,7 @@ Rüstəmbəy yenə:
 
 – Özünü haraya aparmışlar?
 
-– Heç yerə. Otağında həbs ediblər. Tüfəngləri Qafqaza milli məqsədlə göndərdiyini söyləmiş də, aparmamışlar. Indi səni istəyir; sən buraxdırmalısan.
+– Heç yerə. Otağında həbs ediblər. Tüfəngləri Qafqaza milli məqsədlə göndərdiyini söyləmiş də, aparmamışlar. İndi səni istəyir; sən buraxdırmalısan.
 
 İmran Rüstəmbəyi otağından çıxarıb, faytona oturtdu. Bir neçə dəqiqədən sonra Cabbarın mənzilində idilər. İlk nəzərə çarpan tüfəngli bir Ukrayna soldatı oldu; otağın baş tərəfində qarovul çəkirdi. Kanapedə iki zabit əyləşmişdi. Cabbar həyəcanlı bir halda ayaq üstə durub, ağzından məntiqsiz və lüzumsuz sözlər tökürdü. Döşündəki darülfünun nişanını göstərərək:
 
@@ -1373,7 +1373,7 @@ Səhər ertə Qulamrza klinikada olacaq yığıncağı Rüstəmbəyə xəbər ve
 
 Rüstəmbəy bir az əsəbi:
 
-– Deməli, Qulu aramızda nifaq salmaq istəyir? – dedi. – Amma bacara bilməz. Əsil məsələ pul məsələsidir. O bizdə pul olduğunu zənn edir. Işin həqiqətini bilsə, bu intriqalara tənəzzül etməz... Hər halda hazırlanmalıyıq. Bu gün iclas çağır.
+– Deməli, Qulu aramızda nifaq salmaq istəyir? – dedi. – Amma bacara bilməz. Əsil məsələ pul məsələsidir. O bizdə pul olduğunu zənn edir. İşin həqiqətini bilsə, bu intriqalara tənəzzül etməz... Hər halda hazırlanmalıyıq. Bu gün iclas çağır.
 
 – Gedəcəyik?
 
@@ -1517,7 +1517,7 @@ Rüstəmbəy qəti:
 
 Rüstəmbəy gecə saat üçə qədər qədim yunan dövləti təşkilatına dair bir kitabın mütaliəsi ilə məşğul olmuşdu. Buna baxmayaraq, adəti üzrə sabah saat yeddidə oyandı. Özündə bir ruh əzikliyi və bədbini hisslər duydu. Dünyanı sanki ələmlər bürümüş, çıxacaq yollar qalmamışdı.
 
-Zəhərli şübhələr ruhunu bulandırmağa başladı. Gözləri çarpayısının yanındakı kitab və qəzetlərə sataşdı; axşam onlara bəslədiyi həvəs indi tühafına gəldi. Içində yaşadığı tarixi hadisələr, siniflərin, zümrələrin və fərdlərin siyasi sahədə çarpışmaları ona qəribə göründü.
+Zəhərli şübhələr ruhunu bulandırmağa başladı. Gözləri çarpayısının yanındakı kitab və qəzetlərə sataşdı; axşam onlara bəslədiyi həvəs indi tühafına gəldi. İçində yaşadığı tarixi hadisələr, siniflərin, zümrələrin və fərdlərin siyasi sahədə çarpışmaları ona qəribə göründü.
 
 O öz-özünə: “İnsan nə tühaf məxluqdur: sanki dünyada başqa işlər yoxmuş da, qanlı vuruşmalarda, mücadilə və çarpışmalarda istirahəti- qəlb arayırmış!.. Yox, bu doğru yol deyil; özünə tərəf dönməli, şəxsi səadət aramalıdır!..”
 
@@ -1669,7 +1669,7 @@ Rüstəmbəy iki gündü otağında oturub hadisələri pəncərəsindən seyr e
 
 Qapıdan başlarını dışarıya göstərməyə belə cəsarət etməyən bu adamlar bir saat sonra yeni xəbərlər söyləməyə başlayırdılar... Rüstəmbəy darıxırdı. Oxumağa həvəsi qalmamışdı. Otaq ona zindan kəsilmişdi.
 
-Axşama yaxın atışma bitdi. Iki gündən bəri evlərdə qapanan xalq küçələrə səpildi. Rüstəmbəy də çıxdı. Şəhərdə bolşeviklərin sakin olunması duyuldu.
+Axşama yaxın atışma bitdi. İki gündən bəri evlərdə qapanan xalq küçələrə səpildi. Rüstəmbəy də çıxdı. Şəhərdə bolşeviklərin sakin olunması duyuldu.
 
 Rüstəmbəy haman Qulamrzanın yanına qoşdu. Bəzi küçələrdə səngərlər yapılmışdı. Xalq qaynaşmada idi. Əlləri vedrəli su arayanlar, çörək dalınca qoşanlar ötüb keçmədə idi. Ara-sıra Ukrayna əsgərləri tərəfindən həbs olunmuş işçilər gözə çarpırdı. Sərt və inad baxışları ilə ətrafdakıları süzərək, güllələnməyə gedirdilər...
 
@@ -1739,7 +1739,7 @@ Müzakirə edib, Rüstəmbəyi nümayəndə seçdilər. Sonra kiçik məsələl�
 
 Toplar nərildəyir, arabir mərmilər partlayaraq, ətrafı titrədirdi. Rüstəmbəy bu ölüm saçan gurultunu eşitməz olmuşdu. Neçə günlük işsizlikdən o yenə dəruni aləminə dalaraq böhran keçirmədə idi. Tənhalıq hissi, ümidsizlik, acı şübhələr dumanlanaraq mənəvi üfüqlərdə dolaşmada idi. Varlığı aşağılara doğru sürükləyən bu duyğuya qarşı heç bir qüvvə təsəvvür edə bilmirdi.
 
-Otağı sabahdan axşama qədər dolaşıb, yorulub oturur; kitablarını birər-birər açır, qapayıb nifrətlə atır; çarpayının üzərində uzanır, düşünməyə çalışır. Nəbzinin vurmasını duyur, sayır. Daima eyni ritm, eyni çarpıntı onda tühaf mülahizələr oyadır: “Iştə həyat, iştə tarix, iştə əbədiyyət – daima eyni çarpıntı, təkərrür edək eyni ritm. Tarix-təkərrür dairəsində fırlanan əzəli və əbədi bir çarx; bu gün vaqe olan hadisələr təkrar-təkrar olmuş və təkrar-təkrar olacaq. İnsan, yeni deyə, bu hadisələrə qapılıb ölür, öldürür... Yox, bu hadisələr yeni deyil; İnsan aldanır...”
+Otağı sabahdan axşama qədər dolaşıb, yorulub oturur; kitablarını birər-birər açır, qapayıb nifrətlə atır; çarpayının üzərində uzanır, düşünməyə çalışır. Nəbzinin vurmasını duyur, sayır. Daima eyni ritm, eyni çarpıntı onda tühaf mülahizələr oyadır: “İştə həyat, iştə tarix, iştə əbədiyyət – daima eyni çarpıntı, təkərrür edək eyni ritm. Tarix-təkərrür dairəsində fırlanan əzəli və əbədi bir çarx; bu gün vaqe olan hadisələr təkrar-təkrar olmuş və təkrar-təkrar olacaq. İnsan, yeni deyə, bu hadisələrə qapılıb ölür, öldürür... Yox, bu hadisələr yeni deyil; İnsan aldanır...”
 
 Rüstəmbəy mülahizələrinə davam edərək, bəşər tarixinin məntiqsizliyinə qarşı üsyan edib, nisyan boşluqlarında gizlənməyə çalışırdı.
 
@@ -2105,7 +2105,7 @@ Buna baxmayaraq, Tapdıq yenə məhcub bir tövrlə onları yemək masasına də
 
 Yeməkdə qoca yəhudi ilə arvadı da iştirak etdi. Masanın üzərinə solğun və şilküt boşqablar, axsaq cəngəl-bıçaqlar düzülmüşdü. Quru balıq təmizlənib qoyulmuşdu. Qara çörəklə bərabər bir-iki də ağ bulka vardı. Samovar küncdə pıqqıldayırdı. Qadın təskinlik verərək:
 
-– Tapdıq Makarıç çox məhcub olur. O, qonağı çox sevər. Ancaq ət tapa bilmədi. Deyirəm, Tapdıq Makarıç, zərər yoxdur, yoldaş Lenin inqilab düzəltdi, bərabərlik elan etdi. Indi hamı müsavidir. Bundan sonra məmləkət üçün hamı çalışacaq, işlər düzələcək. Bilirsiniz, çar zamanı yaşamaq necə çətindi? Ətrafdakı yəhudilərin bu şəhərdə yaşamağa haqları yoxdu. Bir dəfə həkimə bir xəstə gətirmişdilər. Üç gün bizdə gizli yaşadı. Axırda polis duyub – sürdü və bizi də yüz manat cərimə etdi. Xəstə yəhudi yolda ölmüşdü. Nə zülmlər olurdu! İndi yoldaş
+– Tapdıq Makarıç çox məhcub olur. O, qonağı çox sevər. Ancaq ət tapa bilmədi. Deyirəm, Tapdıq Makarıç, zərər yoxdur, yoldaş Lenin inqilab düzəltdi, bərabərlik elan etdi. İndi hamı müsavidir. Bundan sonra məmləkət üçün hamı çalışacaq, işlər düzələcək. Bilirsiniz, çar zamanı yaşamaq necə çətindi? Ətrafdakı yəhudilərin bu şəhərdə yaşamağa haqları yoxdu. Bir dəfə həkimə bir xəstə gətirmişdilər. Üç gün bizdə gizli yaşadı. Axırda polis duyub – sürdü və bizi də yüz manat cərimə etdi. Xəstə yəhudi yolda ölmüşdü. Nə zülmlər olurdu! İndi yoldaş
 
 Lenin yəhudilərin İnsan haqqını qaytardı.
 
@@ -2325,7 +2325,7 @@ Musya ciddi bir halda:
 
 Musya ərklə:
 
-– Yenə də mi “görək”? Indi mənim sözlərimə qulaq asmalısınız.
+– Yenə də mi “görək”? İndi mənim sözlərimə qulaq asmalısınız.
 
 Mən həyatı sizdən yaxşı görürəm.
 

@@ -13,5 +13,5 @@ status: DRAFT
 ---
 Mən eşqin oğluyam, saflar safıyam,
 Öz şirin canımın nainsafıyam.
-Görürəm gözündə gizlənmiş qəmİ,
-Ayrılıq çəkmİŞəm, qəm sərrafıyam.
+Görürəm gözündə gizlənmiş qəmi,
+Ayrılıq çəkmişəm, qəm sərrafıyam.

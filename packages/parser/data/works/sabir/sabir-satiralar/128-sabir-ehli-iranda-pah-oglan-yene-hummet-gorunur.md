@@ -34,9 +34,9 @@ Qəlbdən, gözdən ona əşki-bəşaşət1 saçılır,
 
 Əhsənüllah ki, dəxi bizdə səadət görünür!
 
-İrəcək olsa əgər göz, nəzər Iran işinə,
+İrəcək olsa əgər göz, nəzər İran işinə,
 
-Xassə, Iranda olan kişvəri-Tehran işinə,
+Xassə, İranda olan kişvəri-Tehran işinə,
 
 Üləma fikrinə, bəy xahişinə, xan işinə,
 

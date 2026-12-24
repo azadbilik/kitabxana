@@ -246,7 +246,7 @@ Yaşasın Yusif şah!
 
 **Budaq**. Məslək uğrunda ölmək böyük şərəfdir!
 
-**Iasi** (qılıncını Budağa endirərək). Al, bu sənə şərəfli ölüm!
+**İasi** (qılıncını Budağa endirərək). Al, bu sənə şərəfli ölüm!
 
 *Budağı vurmaq istərkən Yusif şah onu öldürür.*
 

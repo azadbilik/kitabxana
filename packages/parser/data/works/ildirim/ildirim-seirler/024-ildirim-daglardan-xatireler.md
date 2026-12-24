@@ -34,7 +34,7 @@ Baxıb durduq tarixlərin torpağına, daşına,
 Qəlbi qırıq xərabələr min bir dastan oxurdu,
 Keçmişləri yad etdirən əfsanələr toxurdu.
 Bir vaxt vardı zövq alardı rəzalətdən, zülmdən,
-Indi bu yıxıq sütunlar xəbər verir ölümdən,
+İndi bu yıxıq sütunlar xəbər verir ölümdən,
 Nə xanların məclisləri, nə də şahlar divanı,
 Nə də haqqa qarşı çıxan “günahkarlar” divanı,
 Nə fəryadlar, iniltilər, nə zəncirli əsirlər,
@@ -59,7 +59,7 @@ Yorğun, ağır addımlarla bizdən uzaq qalmadı.
 Arxasından dərin dərə, sərin sular axardı,
 Ətəyindən iki Dərbənd bir-birinə baxardı.
 Dağ başına çıxanların ilişdikcə gözləri,
-Iki şəhri bir-birindən seçə bilər özləri.
+İki şəhri bir-birindən seçə bilər özləri.
 Gün batarkən bulaqlardan sərin sular içirdik,
 Ömrümüzdən bir gün belə incə, şaqraq keçirdik.
 Biz dönərkən axşam mavi kömləgini geyirdi,

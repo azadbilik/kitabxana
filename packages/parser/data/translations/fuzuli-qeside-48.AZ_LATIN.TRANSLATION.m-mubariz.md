@@ -34,13 +34,13 @@ Bir zaman ömrümü bihudə itirdim məni-zar.
 Mə’rifətlə baxaraq həqqi görüncə bildim
 Ki, ucuz əmtiədir, elmə tapılmaz bazar.
 
-Istərəm sərvətü miknət arayım aləmdə,
+İstərəm sərvətü miknət arayım aləmdə,
 Sırf nadanlığa sərf eyləyim ömrüm nə ki var.
 
 Pak zatım nə qədər yüksək idi dünyadən,
 Nə mələkdə, nə bəşərdə var idi məncə vüqar.
 
-Indi heyvanla cəmadatidən əskik oldum,
+İndi heyvanla cəmadatidən əskik oldum,
 Saldı bu halə məni qəlbi qara insanlar.
 
 Hər sözümdə var idi fəlsəfeyi-ruhani,
@@ -68,7 +68,7 @@ Var ümidim ki, Əli eşqi əlimdən tutaraq,
 Olacaq elmü əməlsiz məni-avarəyə yar.
 
 O imami ki, olub taəti xəlqə vacib,
-Inslə cin yaranmış ol şəhə xidmətkar.
+İnslə cin yaranmış ol şəhə xidmətkar.
 Şahlığın bayrağını rə’yi ilə yüksəltmiş,
 Yə’ni şə’ni ucalıq rəmzini qılmış izhar.
 
@@ -120,7 +120,7 @@ Bu qədər incini, lə’li mənə sən vermişsən,
 Yolunda sərf edərəm mən gər ola bəxtim yar,
 
 Hüsni-göftaridə mən varisiyəm Səlmanın,
-Hüsnü-şe’rimdə Iraqi-ərəb olmuş gülzar.
+Hüsnü-şe’rimdə İraqi-ərəb olmuş gülzar.
 
 Yoxsa Səlman qədər lütfi-əda məndə əgər,
 Qətrə ümman ilə bəhs etsə olar bimiqdar.

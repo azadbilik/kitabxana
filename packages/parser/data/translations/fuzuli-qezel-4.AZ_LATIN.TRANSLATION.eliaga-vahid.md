@@ -24,7 +24,7 @@ Olublar vəhyə sahib çoxları, hərgiz bu hörmətlə,
 Sənin tək barigahi-həqqə onlar olmamış məhrəm.
 
 Böyüksən, şöhrətin vəsf etməyə bir ölçümüz yoxdur,
-Yetişməz rütbənə dördüncü göydə Isiyi-Məryəm.
+Yetişməz rütbənə dördüncü göydə İsiyi-Məryəm.
 
 Ən alçaq mənzilət tabelərinçün baği-cənnətdir,
 Səni inkar edən kəslər cəhənnəmdə yanar möhkəm.

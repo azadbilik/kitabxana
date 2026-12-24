@@ -35,7 +35,7 @@ Navmud-düha ba’də navmil-leyli israfu.
 
 “Mən «abanı o qədər yedirtdim ki, qarnı şişdi. Əgər çölə çıxmasaydı, qarnı cırılardı /partlayardı/. Cabana de ki, qoy o öz işini bizə həvalə etsin. Gecə yuxusundan sonra səhər mürgüləmək artıq şeydir."
 
-Xəlil və onun tərəfdarları deyirlər ki, bu qətiyyən ola bilməz. maz. Kufəli Mufaddal Dəbi isə bunu mümkün saymışdır. “Iq- “Iqva”nın mənası budur: Əgər kəndirin düyünlərindən biri boşalsa, onda onu buraraq düzəldirlər: Buna görə də qafiyələrdən birinin qəsidənin başqa qafiyələrindən məcrinin hərəkələrinə görə fərqlənməsi hadisəsinə aqva, yəni qafiyələr arasında ixtilafın olması deyildir:
+Xəlil və onun tərəfdarları deyirlər ki, bu qətiyyən ola bilməz. maz. Kufəli Mufaddal Dəbi isə bunu mümkün saymışdır. “Iq- “İqva”nın mənası budur: Əgər kəndirin düyünlərindən biri boşalsa, onda onu buraraq düzəldirlər: Buna görə də qafiyələrdən birinin qəsidənin başqa qafiyələrindən məcrinin hərəkələrinə görə fərqlənməsi hadisəsinə aqva, yəni qafiyələr arasında ixtilafın olması deyildir:
 
 İKFƏ /arxası üstə çevirmə, çevirmə/- Bir qəsidədə ravi hərflərinin birbirindən fərqlənməsidir. Bu hadisə əksər vaxt tələffüzləri birbirinə yaxın olan hərflər arasında baş verir.Misalı şairin dediyi kimidir
 

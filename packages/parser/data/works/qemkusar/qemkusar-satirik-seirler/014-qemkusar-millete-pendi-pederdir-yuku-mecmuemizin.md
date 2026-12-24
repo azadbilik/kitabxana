@@ -26,7 +26,7 @@ Xətteyı-Qafqaz ara hər nə ki var köhnəperəst,
 Cib kəsib başda gezen, müftə yeyən, bənginməst,
 S əf çəkib cığ kimı durmuş hamı tiğı-bədəst,
 Göstərirlər bu yazıq Mollaya' bir zərb ilə şəst,
-Büksəler gər içİnə təmbəki mecmuəmizin,
+Büksəler gər içinə təmbəki mecmuəmizin,
 Haşalillah, doyişə məsleki məcmuəmizin.
 
 Əhli-Qurane ədəb qamçısıdır məşrebimiz,
@@ -36,10 +36,10 @@ Vursalar ombasına min zəki məcmuəmizin,
 Haq bilir düşməyəcək bir tükü məcmuəmizin.
 
 Ədəbə düşmən olub mollavü seyyid, nə ki var,
-Aldadıb mİlləti her ləhzə bular tapdadılar,
+Aldadıb milləti her ləhzə bular tapdadılar,
 İşbu din oğrulan ciblərinə doldurdular,
 İfTətü şərmü həyanı üzümüzdən yudular,
 İçsələr qanını yüz nəlbəki məcmuəmizin,
-Xaini susduracaq bir təki məcmuəmİzin.
+Xaini susduracaq bir təki məcmuəmizin.
 
 - “Molla Nəsrəddin", 29 yanvar 1914, N 3

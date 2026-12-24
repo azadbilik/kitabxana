@@ -60,7 +60,7 @@ status: DRAFT
 
 24. az xalqı çox (saylı) etdim. Başqa ölkədə (eldə), başqa xaqanlıqda yaxşılıq etdim. Dörd tərəfdəki xalqı hamılıqla tabe etdim, yağısız etdim, hamısı mənə tabe oldu. On yeddi yaşımda tanqutlara qarşı qoşun çəkdim. Tanqut xalqını pozdum<sup>1</sup>, oğlunu, qız-gəlinini, ilxısını, varını (dövlətini) onda aldım. On səkkiz yaşımda altı bağlı (vilayətli, qəbiləli) soğdaklara
 
-25. qarşı qoşun çəkdim, xalqı onda pozdum. Tabğaçlı Onq tutuk əlli minlik qoşunla gəldi. Iduk (Müqəddəs) başqa döyüşdüm. O qoşunu orada məhv etdim. İyirmi yaşımda basmıllar, ıdıkut qəbiləm mənim xalqım idi. Karvanlar (xərac karvanları) göndərməz deyə qoşun çəkdim, .... tabe etdim, çoxlu ... hərbi qənimət evə gətirdim. İyirmi iki yaşımda Tabğaça (Çinə)
+25. qarşı qoşun çəkdim, xalqı onda pozdum. Tabğaçlı Onq tutuk əlli minlik qoşunla gəldi. İduk (Müqəddəs) başqa döyüşdüm. O qoşunu orada məhv etdim. İyirmi yaşımda basmıllar, ıdıkut qəbiləm mənim xalqım idi. Karvanlar (xərac karvanları) göndərməz deyə qoşun çəkdim, .... tabe etdim, çoxlu ... hərbi qənimət evə gətirdim. İyirmi iki yaşımda Tabğaça (Çinə)
 
 26. qarşı qoşun çəkdim, xalqı onda pozdum. Çaça sənünün səksən minlik qoşunu ilə döyüşdüm. Qoşununu orada öldürdüm. İyirmi altı yaşımda çik xalqı qırğızlar ilə (birlikdə) yağı oldu. Kem (Yenisey) çayını keçərək çiklərə qarşı qoşun çəkdim. Örpəndə döyüşdüm. Qoşununu sancdım (nizədən keçirdim). Az xalqını öldürdüm, aldım, tabe etdim. İyirmi yeddi yaşımda qırğızlara qarşı qoşun çəkdim. Süngü batımı (süngü boyu qədər qalınlığı olan)
 

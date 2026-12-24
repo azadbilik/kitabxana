@@ -34,7 +34,7 @@ yönü bəri baxan dağların arxasına uçur.
 
 *Fit verilir, hamı əllərini işdən çəkir.*
 
-**Kamran**. Budur, iki ildir biz bu emalatxanada işləyirik. Bir dəfə də olsa mənim dilimdən Gövhərtacın adını eşidibsənmi? Mənim başımdakı xəyalət, mənə hər bir şeyi unudub. Mənim qərq olduğum dərya Xəzər dəryasından da dərİndir. Dörd ətrafına baxıb, nə xan, nə müctəhid, nə seyid, nə tacir və nə də zülm zəncirinə bağlı, zülmət dəryasına qərq olmuş dəhat əhlini və nə də çarşab altında, dörd divar arasında əsarətdə qalan ana-bacıları görürəm. Xəyalıma gəlir ki, bir gün olar bu gün mənim vətənimə də doğar.
+**Kamran**. Budur, iki ildir biz bu emalatxanada işləyirik. Bir dəfə də olsa mənim dilimdən Gövhərtacın adını eşidibsənmi? Mənim başımdakı xəyalət, mənə hər bir şeyi unudub. Mənim qərq olduğum dərya Xəzər dəryasından da dərindir. Dörd ətrafına baxıb, nə xan, nə müctəhid, nə seyid, nə tacir və nə də zülm zəncirinə bağlı, zülmət dəryasına qərq olmuş dəhat əhlini və nə də çarşab altında, dörd divar arasında əsarətdə qalan ana-bacıları görürəm. Xəyalıma gəlir ki, bir gün olar bu gün mənim vətənimə də doğar.
 
 **Müctəhid** Hacı Mirzə Əhməd ağanın dalınca İndi ulaq kimi anqıranlar onun eşşəyinin torpağını tutiya deyə gözlərinə çəkənlər onun əmmaməsini boynuna dolayıb küçələrdə sürüyərlər. Xudayar xanlar xalqın qisasından qaçmağa yer ararlar. Hacı kamyablar bilməzlər dövlətlərini götürüb hansı məmləkətə qaçsınlar.
 

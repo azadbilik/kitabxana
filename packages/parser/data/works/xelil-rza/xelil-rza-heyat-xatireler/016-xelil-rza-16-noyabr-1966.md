@@ -57,7 +57,7 @@ Məktubu fərəhlə oxuyur və imzasını yadda saxlamağa çalışıram:
 
 “Kommunist” qəzetinin bugünkü nömrəsini gözdən keçirirəm.
 
-– Yaşasın İdris Qasımov! Bax, jurnalist belə olar. Müvəqqəti olaraq redaktoru əvəz edir. Gör ədəbi materiallara nə geniş yer verir. Dünən Nərimanın “Əsir uşaq” poemasını vermİŞdi, bu gün Mirzə Şəfi haqqında iri həcmli bir məqala.
+– Yaşasın İdris Qasımov! Bax, jurnalist belə olar. Müvəqqəti olaraq redaktoru əvəz edir. Gör ədəbi materiallara nə geniş yer verir. Dünən Nərimanın “Əsir uşaq” poemasını vermişdi, bu gün Mirzə Şəfi haqqında iri həcmli bir məqala.
 
 – Əlinizlə min ev yıxıb ucaltdınız minarə!
 

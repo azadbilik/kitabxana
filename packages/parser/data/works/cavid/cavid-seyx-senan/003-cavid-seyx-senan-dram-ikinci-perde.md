@@ -15,7 +15,7 @@ status: DRAFT
 ---
 -I SƏHNƏ**
 
--Qafqasyada, şimdiki Tiflis civarında küçük bir dağ ətəyində mənzərəli bir yer... Bir tərəfdə Kür nəhri, digər tərəfdə dağa doğru ucu görünməz əyri bir cığır nəzərləri oqşar. Qarşıda iki-üç çadır görünür. Müridlərdən bir qaç kişi çadırlardan çıqaraq əllərində dəsti Kürdən su gətirir. Bahar mevsimi... Gürcü yortusu. Ikindi çağı... Qürubə qarşı... Şeyx Sən’an Şeyx Sədra ilə bərabər gəzinərək ötüşməkdə olan bülbülləri dinlər və şaşqın bir baqışla ətrafı tamaşa edər...*
+-Qafqasyada, şimdiki Tiflis civarında küçük bir dağ ətəyində mənzərəli bir yer... Bir tərəfdə Kür nəhri, digər tərəfdə dağa doğru ucu görünməz əyri bir cığır nəzərləri oqşar. Qarşıda iki-üç çadır görünür. Müridlərdən bir qaç kişi çadırlardan çıqaraq əllərində dəsti Kürdən su gətirir. Bahar mevsimi... Gürcü yortusu. İkindi çağı... Qürubə qarşı... Şeyx Sən’an Şeyx Sədra ilə bərabər gəzinərək ötüşməkdə olan bülbülləri dinlər və şaşqın bir baqışla ətrafı tamaşa edər...*
 
 Şeyx Sən’an
 
@@ -222,7 +222,7 @@ Həqiqət istərim, yalnız həqiqət!
 Yetər artıq şəriət, ya təriqət.
 Qulaq verməm bən əsla bir xitabə,
 Pərəstiş eyləməm hiç bir kitabə.
-Əvət, Qur’an, Zəbur, Incilü Tevrat
+Əvət, Qur’an, Zəbur, İncilü Tevrat
 Birər rö’ya ki, zor təfsiri, heyhat!
 Birər rö’ya bütün əlvahi-aləm,
 Birər əfsanə, cənnət, ya cəhənnəm.
@@ -682,7 +682,7 @@ Fəzlədir onca, dinləməz hərgiz.
 
 (papasın köksündəki xaça işarətlə)
 
-İştə Məryəmlə, ruhi-Isayə,
+İştə Məryəmlə, ruhi-İsayə,
 Şu böyük xaçə, həm kəlisayə,
 Əhd edib, bən yürəklə and içdim;
 İlk talib Xumar için hər kim,
@@ -1035,7 +1035,7 @@ Sus, çəkilməz bu dürlü istehza...
 
 Şeyx Sən’an
 
-Xayır, onsuz da həzrəti-Isa
+Xayır, onsuz da həzrəti-İsa
 Bizcə ən möhtərəm, böyük sima...
 
 Papas

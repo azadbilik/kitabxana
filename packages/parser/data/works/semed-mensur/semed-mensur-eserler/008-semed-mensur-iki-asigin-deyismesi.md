@@ -29,7 +29,7 @@ O kimdir ki, ayrılıb həmdəmindən
 Buna cavab verən aşıq var olsun!
 **Cavab**
 ° kəndlidir qan ağlayır qəmindən,
-Ispalkomdur heç düşməyir dəmindən,
+İspalkomdur heç düşməyir dəmindən,
 O Çagindir ayrılıb həmdəmindən
 Söz soran aşığa allah yar olsun!
 **Qoca aşıq**

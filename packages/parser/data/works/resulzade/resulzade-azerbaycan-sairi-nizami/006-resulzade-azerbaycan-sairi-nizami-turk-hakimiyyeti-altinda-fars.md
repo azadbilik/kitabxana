@@ -15,7 +15,7 @@ status: DRAFT
 ---
 XVII əsrdə fransız olmayan avropalı yazıçılar da əsərlərini fransızca yazmışlar. Ümumiyyətlə, bu dil o çağlarda Avropanın böyük bir hissəsində ümumi idarə, elm və ədəbiyyat dili olmuşdur.
 
-Islam Şərqində də biz, bu hadisənin bir bənzərini görürük: miladi X əsrlə XIII əsr arasında islam Şərqi üçün fars dili ümumi bir dövlət və ədəbiyyat dili olmuşdur. Iranlı, yəni fars olmayan müəlliflər belə elmi və ədəbi əsərlərini bu dildə yazmışlar. Zamanın bu tələbinə xüsusən türk ziyalıları uymuşlar. Bununla da onlardan qalan əsərlər, təbiidir ki, yazdıqları dilə görə İran və fars ədəbiyyatı xəzinəsinin malı olmuşdur.
+İslam Şərqində də biz, bu hadisənin bir bənzərini görürük: miladi X əsrlə XIII əsr arasında islam Şərqi üçün fars dili ümumi bir dövlət və ədəbiyyat dili olmuşdur. İranlı, yəni fars olmayan müəlliflər belə elmi və ədəbi əsərlərini bu dildə yazmışlar. Zamanın bu tələbinə xüsusən türk ziyalıları uymuşlar. Bununla da onlardan qalan əsərlər, təbiidir ki, yazdıqları dilə görə İran və fars ədəbiyyatı xəzinəsinin malı olmuşdur.
 
 “Encyclopedie de l’İslam”da, İran ədəbiyyatı haqqındakı məqaləsində Y.Bertels bu fikri əsas tutaraq belə ümumiləşdirmə vermişdir:
 
@@ -39,7 +39,7 @@ Dünyaca məşhur rübailərin müəllifi Ömər Xəyyam Səlcuqi Məlikşahın 
 
 Səlcuqilərdə və onların ardınca gələn atabəyliklərdə olduğu kimi, Çingizilərdə, Xarəzmşahlarda, Teymurilərdə də fars dili idarə, elm və ədəbiyyat dili olmuş, türk xaqan və sultanları fars ədəbiyyatına hamilik göstərmiş və yalnız hamiliklə kifayətlənməyib, bir çoxları farsca yazmışlar.
 
-Ədəbiyyatdan başqa, rəssamlıq sahəsində də İrana beynəlxalq şöhrəti təmin edən türk sülalələridir. Iran miniatürçülüyünün ən parlaq dövrü Teymurilərlə Şeybanilər zamanına təsadüf edir. Iran adına bağlanan bu sənət əslində Mavəraənnəhr ilə Xorasanda inkişaf etmişdir. Miniatürçülüyün ən məşhur ustadı Kəmaləddin Behzad Hüseyn Bayqaranın sarayında yetişmişdir.
+Ədəbiyyatdan başqa, rəssamlıq sahəsində də İrana beynəlxalq şöhrəti təmin edən türk sülalələridir. İran miniatürçülüyünün ən parlaq dövrü Teymurilərlə Şeybanilər zamanına təsadüf edir. İran adına bağlanan bu sənət əslində Mavəraənnəhr ilə Xorasanda inkişaf etmişdir. Miniatürçülüyün ən məşhur ustadı Kəmaləddin Behzad Hüseyn Bayqaranın sarayında yetişmişdir.
 
 Səfəvilər dövründə İsfahanın məşhur binalarını bəzəyən parlaq sənət Teymurilər dövründəki rəssamlığın bir davamı olmuşdur.
 
@@ -60,7 +60,7 @@ Beləliklə, türk hakimiyyəti altında yeni fars dili doğulur, fars mədəniy
 
 Yüzillər keçdikdən, türk köçəriləri yerləşdikdən və hərbi birləşmə həyatından çıxıb şəhərliləşdikdən sonra türk çadırı ilə obalarında yaşayan milli mədəniyyət kimi türk dilinin də saraylar və divanlarda yaşadılması barədə fikirləşilir.
 
-Islamiyyətin amansız düşməni kimi çıxış edən monqollar, ilk dövrlərdə, ərəbcə ilə yanaşı farscanı da qadağan edib, onun yerinə monqol və uyğur türk dilini qoyurlar. Elxanilərdən Qazan xanın dövründə monqollar İslamiyyəti qəbul etdikdə, fars dili yenidən işlənmək hüququ qazanırsa da, onunla yanaşı, türk dili də inkişaf edir və mövqeyini möhkəmləndirir.
+İslamiyyətin amansız düşməni kimi çıxış edən monqollar, ilk dövrlərdə, ərəbcə ilə yanaşı farscanı da qadağan edib, onun yerinə monqol və uyğur türk dilini qoyurlar. Elxanilərdən Qazan xanın dövründə monqollar İslamiyyəti qəbul etdikdə, fars dili yenidən işlənmək hüququ qazanırsa da, onunla yanaşı, türk dili də inkişaf edir və mövqeyini möhkəmləndirir.
 
 Teymur fütuhatından sonra və Teymurilərin təşəbbüsü ilə saraylar türkləşməyə başlayır. Nəticədə türk ziyalıları ilə hakim siniflər arasında, farsların klassik ədəbiyyatına bənzər klassik türk ədəbiyyatına qayğı göstərməyə bir ehtiyac yaranır.
 

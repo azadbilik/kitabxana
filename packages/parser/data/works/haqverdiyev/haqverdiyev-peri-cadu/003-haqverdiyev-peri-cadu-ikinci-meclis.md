@@ -52,7 +52,7 @@ Gətirdiyi pula bax. Görək, ay qoca qurd! Gələrəm kəndə sənin canın ü�
 
 **Şamamacadu** (eşikdən). Ay ev yiyəsi, ay ev yiyəsi!..
 
-**Hafizəxanım**. Bu kİmdir yenə? (Gedir qapıya.) Nə deyirsən, ay qarı?
+**Hafizəxanım**. Bu kimdir yenə? (Gedir qapıya.) Nə deyirsən, ay qarı?
 
 **Şamamacadu**. Qurbanın olum, ay xanım. Allah heç kəsi zəlil eləməsin, uşaqlar, tökülüb dalımca, məni daşlaya-daşlaya gətirib buraya salıblar. Başına dönüm, yorulmuşam, acam, bircə əl böyüklüyü mənə çörək ver, yeyim.
 
@@ -98,7 +98,7 @@ Gətirdiyi pula bax. Görək, ay qoca qurd! Gələrəm kəndə sənin canın ü�
 
 **Şamamacadu**. Gözəl xanım, neyləyirsən bəyi, bəy olacaq sənin yoldaşın, nə desən bir sözünə iki cavab verəcək. Mülkünü aparıb qumara uduzub, çaxıra verəcək, özünə aşna tutacaq. Amma sən eləsinə get ki, həm sənə ər olsun, həm qabağında əlində əli bağlı durub nökərçilik eləsin, həm darğan olsun mülkünü dolandırsın, bir qəpiyin də arada itməsin.
 
-**Hafizəxanım**. Sənin ürəyindəki kİmdir?
+**Hafizəxanım**. Sənin ürəyindəki kimdir?
 
 **Şamamacadu**. Mənim ürəyimdəki bir elə oğlandır ki, hər tükünü bir oğlana dəyişməzsən. Amma bir az kasıbdır.
 

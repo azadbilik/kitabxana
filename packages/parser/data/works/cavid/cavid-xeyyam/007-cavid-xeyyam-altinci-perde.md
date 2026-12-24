@@ -119,7 +119,7 @@ Yenidən parladı qarşımda həyat, Anırım keçmişi, lakin...
 Heyhat...
 
 *Taxt yzərində uzanır, uyquya dalar. Bu sırada pək ixtiyarlaşmış Müfti, qiyafətini*
-*dəyişmiş Naiblə bərabər Imamzadə ziyarətindən gəlirlər.*
+*dəyişmiş Naiblə bərabər İmamzadə ziyarətindən gəlirlər.*
 
 Müfti
 

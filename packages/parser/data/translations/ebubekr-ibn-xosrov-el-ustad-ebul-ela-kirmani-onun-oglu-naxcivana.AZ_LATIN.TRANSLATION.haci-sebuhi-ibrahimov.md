@@ -299,7 +299,7 @@ Bunu deyərək o, elə hönkürdü ki, az qaldı ki, göz yaşları onu boğsun.
 “İnan mənim bədbəxtliyimdən acı bədbəxtlik ola bilməz.
 Mənim bədbəxtliyim elədir ki, ruhu candan alır”.
 
-Qızdan aydın cavab almayan Əbi Lüla özü ona danışmağa başladı: “Ey qız mən Kirmandan bu yerlərə gözəllərdən-gözəl oğlumla və böyük işlər görməyə hazır olan çoxlu qoşunla gəlmişdim. İndi isə mən sənin qəm-qüssənin köməksiz və gücsüz bir əsiriyəm, özü qəm və iztirablar içərisindəyəm. Indi mənim nə oğlum, nə də xoşbəxtliyim vardır. Kədər məni didir, budur artıq üç ildir ki, mən acı gözyaşları tökür, kiminsə mənə oğlum haqqında xəbər verəcəyi ümidi ilə yaşayıram. Amma oğlum haqqında hələ indiyə qədər heç bir xəbər almamışam”.
+Qızdan aydın cavab almayan Əbi Lüla özü ona danışmağa başladı: “Ey qız mən Kirmandan bu yerlərə gözəllərdən-gözəl oğlumla və böyük işlər görməyə hazır olan çoxlu qoşunla gəlmişdim. İndi isə mən sənin qəm-qüssənin köməksiz və gücsüz bir əsiriyəm, özü qəm və iztirablar içərisindəyəm. İndi mənim nə oğlum, nə də xoşbəxtliyim vardır. Kədər məni didir, budur artıq üç ildir ki, mən acı gözyaşları tökür, kiminsə mənə oğlum haqqında xəbər verəcəyi ümidi ilə yaşayıram. Amma oğlum haqqında hələ indiyə qədər heç bir xəbər almamışam”.
 
 “Sənin oğlun harada əsrilikdədir?” – qız soruşdu. “O, Xaraşanın hökümdarı, dinsiz kavur Abdülüzzanın əlindədir”- Əbu Lüla cavab verdi. “Sənin oğlunun adı nədir?”-qız həyacanla soruşdu. “Onun adı Muxtardır” – o cavab verdi. Bunu eşidərək qız ucadan qışqırdı və huşunu itirdi. Özünə gələrək o dedi: “Heç vaxt heç herdə belə təsadüf olmamışdır!”
 

@@ -11,11 +11,11 @@ order: 30
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8F%C5%9Far'
 status: DRAFT
 ---
-Mixəklİ, hıllidir əcəb tərəklə aşı mollanm,
+Mixəkli, hıllidir əcəb tərəklə aşı mollanm,
 Tapılsa harda bir lotu olar həmaşı mollanın.
 
 Səri pilovda hər geca qoyar dərac, qırqavul,
-Səfa sürər soraq edən tapılsa harda bİrcə dul,
+Səfa sürər soraq edən tapılsa harda bircə dul,
 Hüzurə gündə bir kərə camaatı edər qəbul,
 Birin qəbul edən kimi birin qovar lədilvüsul,
 Təmayilati-nəfs ilə qızıbdı başı mollanın,
@@ -24,7 +24,7 @@ Həvadisi-zəmanədən hanı təlaşı moiiamn.
 Üruc edəndə minbərə ərəbcə vəzter deyər,
 Ədası, həm tekəllümü qlubi-nasi cəlb edar.
 Zibəs ki əbdi-bətndir hemişe mehman gedər,
-Hər ay başrnda bİr gecə camaatı qonaq edər.
+Hər ay başrnda bir gecə camaatı qonaq edər.
 Cavandı, qırxı keçmeyib hənuz yaşı mollamn,
 Fərəh verir qadmlara göz ilə qaşı mollanm.
 

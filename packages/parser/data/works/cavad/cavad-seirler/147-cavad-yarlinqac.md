@@ -26,7 +26,7 @@ Dedi: - Yuvam dağılmış,
 Üç gün olar qamım acdır...
 - Atan-anan nə olmuş?
 - Atam -anam vardı, məni ərkələrdi, istərdi
-Ikisi də gözlərinin bəbəyi tək bəslərdi.
+İkisi də gözlərinin bəbəyi tək bəslərdi.
 N ə etməli, keççən ayda töküldülər yağılar,
 Atamı da, anamı da göz önündə qırdılar.
 - Kim lər idi qıldıqsızlar?

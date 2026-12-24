@@ -83,7 +83,7 @@ Yaşa şuram, yaşa şuram, çox yaşa!
 
 **Hacı Bayram**. Sağ olsun, mən onu uşaq vaxtında görəndə dedim ki, bu uşağın gözlərindən kamal yağır, bunun gələcəyi yaxşı olacaq. Onun bir balaca qardaşı da var idi.
 
-**Qarovulçu**. Balaca qardaşı Imran oxuyub gəlib, İndi bizim maşıntraktor stansiyasına baxır.
+**Qarovulçu**. Balaca qardaşı İmran oxuyub gəlib, İndi bizim maşıntraktor stansiyasına baxır.
 
 **Hacı Bayram**. İsrafil dururmu?
 

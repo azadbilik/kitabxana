@@ -86,7 +86,7 @@ Sədri üstə yan verir.
 
 Bir başı var, bir ayağı,
 Gör neçə barmağı var;
-Iki qolu, bir boğazı,
+İki qolu, bir boğazı,
 Tək bircə dodağı var;
 Əyləşibdi bir məqamda,
 Hər yanda oylağı var;
@@ -460,7 +460,7 @@ Aldı Aşıq Ələsgər :
 Al çətirin, çıx səhraya,
 Sal sərinə sayə, gəz;
 Qədər sənlə gəzəcəkdir,
-Istər gir dəryaya gəz.
+İstər gir dəryaya gəz.
 Sakin əyləş sin içində,
 Həqiqətdən ayə gəz;
 Ağ eylə sinən aynasın
@@ -477,7 +477,7 @@ Addadar sandan, gədə!
 Aldı Aşıq Ələsgər :
 Ələsgərlə danışanda,
 Al əlinə saz, danış;
-Inci, səni istəyənlə,
+İnci, səni istəyənlə,
 Eylə ərki-naz, danış;
 Əyləşəndə ağır əyləş.
 Danışanda, az danış;

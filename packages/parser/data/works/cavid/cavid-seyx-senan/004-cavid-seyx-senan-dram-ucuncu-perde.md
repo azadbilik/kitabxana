@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 -I SƏHNƏ**
--Bir buçuq sənə sonra, son baharda mehtablı bir gecə... Səhnənin ucunda domuz yatırılmağa məxsus bir dam... Damın qapısı önündə 2-3 domuz yatmış, yan tərəfdə bir su dəstisi var. Içəriyi sönük bir işıq aydınlatır. Pək kənarda Xumarın odası gözə çarpar ki, pəncərəsindən saçılmaqda olan incə bir aydınlıqla nəzəri-diqqəti cəlb edər, ətraf ağaclıqdır. Serğo əlində şərab dəstisi, taxtadan yapılmış bir qədəh və 2-3 əkmək olduğu halda türkü çağıra-çağıra yarımsərxoş və laübali bir tevr ilə domuz damından çıqar.*
+-Bir buçuq sənə sonra, son baharda mehtablı bir gecə... Səhnənin ucunda domuz yatırılmağa məxsus bir dam... Damın qapısı önündə 2-3 domuz yatmış, yan tərəfdə bir su dəstisi var. İçəriyi sönük bir işıq aydınlatır. Pək kənarda Xumarın odası gözə çarpar ki, pəncərəsindən saçılmaqda olan incə bir aydınlıqla nəzəri-diqqəti cəlb edər, ətraf ağaclıqdır. Serğo əlində şərab dəstisi, taxtadan yapılmış bir qədəh və 2-3 əkmək olduğu halda türkü çağıra-çağıra yarımsərxoş və laübali bir tevr ilə domuz damından çıqar.*
 
 Serğo
 (göyə baqaraq)
@@ -197,8 +197,8 @@ Sən nə dersin, şu dərbədər Platon
 Serğo
 Simon!
 O bir insan ki, pək fürumayə...
-And içib Tanrı oğlu Isayə,
-Basmış Incilə əl, inan, verəcək...
+And içib Tanrı oğlu İsayə,
+Basmış İncilə əl, inan, verəcək...
 
 Simon
 Şu hərif pək inadçıdır gerçək,
@@ -534,7 +534,7 @@ Mədinədə  həsir ilə döşənmiş bir oda...  Ətrafda oturub dayanmaq için
 
 Şeyx Hadi
 Çoq şükür Rəbbi-zülcəlalimizə,
-Oldu qİsmət yenə Mədinə bizə.
+Oldu qismət yenə Mədinə bizə.
 (Pəncərələrdən birini açaraq)
 Nə müqəddəs havası var... hər an
 Nəfəs aldıqca qəşş olur insan.
@@ -627,7 +627,7 @@ Halı xeyli fəna,
 Yaşıyor canlı bir cənazə kibi.
 
 Şeyx Hadi
-Sən böyüksün, Ilahi, yarəbbi!
+Sən böyüksün, İlahi, yarəbbi!
 
 Şeyx Əbuzər
 Yeməz-içməz, zavallı pək düşgün...
@@ -663,7 +663,7 @@ Sağ qalan bir Əbülüla, bir bən...
 
 Hər üçü
 (böyük bir yə’s və heyrət içində ahəngi-məxsus ilə)
-“Inna-lillahi və inna-ileyhi raciun”.
+“İnna-lillahi və inna-ileyhi raciun”.
 
 Şeyx Əbülləhyə
 (dərin bir sükutdan sonra)
@@ -832,7 +832,7 @@ Domuz otlatmaq üzrə oldu çoban.
 (mə’nalı bir ahənglə)
 Böylə gördükdə, şübhəsiz, həpiniz,
 Ona nifrətlə duyğu bəslədiniz!
-(Istehzalı qəhqəhə ilə)
+(İstehzalı qəhqəhə ilə)
 Gəldiniz?.. Həm də Şeyx Sən’ansız!..
 Cümləniz bir cəsəd ki, həp cansız.
 Qaliba sizcə öylə bir ustad,

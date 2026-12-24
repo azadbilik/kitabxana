@@ -151,14 +151,14 @@ Keçmiş günlər öyüd dolu nağıldır.
 – Mən nağılam, iki ölkə nağılı,
 Keçmiş günlər öyüd dolu nağıldır.
 
-Iki dildə danışıram, yazıram,
+İki dildə danışıram, yazıram,
 Yazıda yox, bu yollarda azıram,
 Deyingənəm, ancaq burda susuram,
 Keçmiş günlər öyüd dolu nağıldır.
 
 Şairlikdən əl çək, deyir, anamgil,
 Minellisən, deyir mənə atamgil,
-Iki üzlü qruşam mən elə bil,
+İki üzlü qruşam mən elə bil,
 Keçmiş günlər öyüd dolu nağıldır.
 
 Bal dilim var, ancaq bu dil ikidir,
@@ -172,16 +172,16 @@ Həm sevirlər, həm də məndən bezirlər,
 Keçmiş günlər öyüd dolu nağıldır.
 
 Bir boyada, heydə iki torpağım,
-Ikisi də ata, ana qucağı,
+İkisi də ata, ana qucağı,
 Bura ata, ora ana oymağım,
-Iki gözüm, iki əlim, ayağım,
+İki gözüm, iki əlim, ayağım,
 Keçmiş günlər öyüd dolu nağıldır.
 
 Həm orada, həm burada qonağam,
-Iki yerə doğma deyil, yamağam,
+İki yerə doğma deyil, yamağam,
 Otdan uca qalxan vecsiz alağam,
-Iki ağzı iti olan bıçağam,
-Iki yeri birləşdirən sancağam,
+İki ağzı iti olan bıçağam,
+İki yeri birləşdirən sancağam,
 Keçmiş günlər öyüd dolu nağıldır.
 
 Atam orda, anam burda evlənib,

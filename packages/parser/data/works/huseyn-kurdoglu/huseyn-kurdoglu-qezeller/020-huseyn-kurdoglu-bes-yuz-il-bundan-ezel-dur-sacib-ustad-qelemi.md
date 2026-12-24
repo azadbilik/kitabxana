@@ -22,7 +22,7 @@ Qoca Mövlana Füzuli ucalıb Qaf dağı tək,
 Üç lisan ilə yazıb Kərbəla, Bağdad qələmi.
 
 Qaldırıb zirvələrə şerimizin bayrağını,
-Oğuzun nəğməsinə vermİŞ əcəb dad qələmi
+Oğuzun nəğməsinə vermiş əcəb dad qələmi
 
 Deyib eşqimlə gərək dünyanı qandan qoruyam,
 Sıyrılıb zağlı qılınc, etsə də fəryad qələmi.

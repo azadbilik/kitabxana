@@ -23,7 +23,7 @@ Gəh deyirsən: zülfünün sevdasına başım düşər.
 Gəh cəfasından şikayət eyləyərsən bütlərin.
 Onları hər yerdə rüsvay eyləyərsən, müxtəsər.
 
-Indi təqva damənindən gəl daha möhkəm yapış,
+İndi təqva damənindən gəl daha möhkəm yapış,
 Ömrünü kari-pərişan ilə gəl qılma hədər.
 
 Toxgöz ol, həm könlü tox ol, meyl qılma aləmə,

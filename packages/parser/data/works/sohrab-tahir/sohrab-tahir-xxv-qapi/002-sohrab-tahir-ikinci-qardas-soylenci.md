@@ -178,7 +178,7 @@ Yaxşılıq et, yaxşı yarım Tanrıdır.
 
 Nə gözəlsən, sərt sayaqsan Təbətel,
 Gözəllər də incə olur, sərt olur,
-Incə gülün çiçəkləri titrəkdir,
+İncə gülün çiçəkləri titrəkdir,
 Gözəllər də incə olur, sərt olur.
 
 Qar saxlayır zirvəsində dağların,

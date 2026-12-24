@@ -15,7 +15,7 @@ Həzar şükr ki, yar oldu ruzigarə qəza
 Ki, qalmamış onun islahə ehtiyaci daha.
 
 O kəs ki, eyb tutardı həmişə, xar oldu,
-Işində çəmxəm edən çərxin halı oldu fəna.
+İşində çəmxəm edən çərxin halı oldu fəna.
 
 Səadətin ətəyindən yapışdı yə’sin əli,
 Aman selində tamah atəşi tapıb mə’va.

@@ -80,7 +80,7 @@ Büküldü ağrıdan o aqil insan,
 Haman məktub kimi şah məktubundan.
 Yanıb qovrulurdu içində ürək,
 Bir günə düşdü ki, olmaz gün demək.
-Ancaq İran şahı vermİŞdi fərman,
+Ancaq İran şahı vermişdi fərman,
 Bir fayda verməzdi etsə də əfğan.
 Yaxşı hazırladı yola dostunu,
 Hörmüzün yanına göndərdi onu.

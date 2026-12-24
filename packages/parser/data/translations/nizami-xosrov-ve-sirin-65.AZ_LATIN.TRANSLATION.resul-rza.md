@@ -99,7 +99,7 @@ Bir kimsə bilmədi bu sirri ancaq.
 Bir il sonra qalxdı qulamlarıyla,
 İsfahan tərəfə düzəldi yola.
 
-Isfahana çatdı, düşərgə saldı,
+İsfahana çatdı, düşərgə saldı,
 Rumtək abad gördü, çox heyran qaldı.
 
 O yerin tayfası keyfcildi tamam,
@@ -204,7 +204,7 @@ Sümüyü şirindi, bir neyşəkərdi.
 İşrətdə düşsəydi atı çətinə,
 Azı otuz ağac sürərdi yenə.
 
-Içkini az içsə, yenə qırx batman
+İçkini az içsə, yenə qırx batman
 İçərdi bir gündə gülgün şərabdan.
 
 Sübh olanda qalxdı yerindən kəniz,
@@ -321,11 +321,11 @@ Demək, deşilməmiş o dürr əsla.
 Od kimi yananda şərq üfüqləri
 Su kimi tərk etdi Xosrov o yeri.
 
-Yığdı Isfahanın böyüklərini.
+Yığdı İsfahanın böyüklərini.
 Soruşdu onlardan o şux pərini.
 
-Isfahanın əhli ta bir ağızdan:
-"Ismətlidir, - dedi, - o afəti-can.
+İsfahanın əhli ta bir ağızdan:
+"İsmətlidir, - dedi, - o afəti-can.
 
 Öz tüngü içində qalmışdı Şəkər,
 Əl dəyməmiş güldür, inan, o dilbər.

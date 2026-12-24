@@ -44,7 +44,7 @@ status: DRAFT
 
 **Süleyman Salehbəy**. Əvət (birinci qız da o tabloya yanaşır).
 
-**İkinciqız**. Incə minarələr qürubdə nə gözəl görünür.
+**İkinciqız**. İncə minarələr qürubdə nə gözəl görünür.
 
 **Birinciqız**. Gözəl çəkilmişdir, böyük salona süs verəcək bir tablo... Əfəndim, bəs Bəhicə xanımın özü hanı?
 
@@ -222,7 +222,7 @@ Bunların danışığını maraqla dinləyən Xəndan əfəndi, birdən pərt ol
 
 **İbadulla** (ikinci qızın əlini əllərinə alaraq). Bəs nə durmuşuq?
 
-**İkinciqız** (Ibadullaya sıxılaraq). Bilməm ki.
+**İkinciqız** (İbadullaya sıxılaraq). Bilməm ki.
 
 **Xəndanəfəndi** (maraqla tamaşa edərək). Həriflər görən tez anlaşdılar. Ənfəs.
 
@@ -232,7 +232,7 @@ Bunların danışığını maraqla dinləyən Xəndan əfəndi, birdən pərt ol
 
 **Birinciqız** (ona sıxılaraq). Ah, bilsəniz nə məsudəm!
 
-**İkinciqız** (Ibadullaya). Prins, deməli burdan sonra bərabərcə əylənəcəyiz?
+**İkinciqız** (İbadullaya). Prins, deməli burdan sonra bərabərcə əylənəcəyiz?
 
 **İbadulla**. Təbii! Təbii!
 

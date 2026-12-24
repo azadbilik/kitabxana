@@ -144,7 +144,7 @@ Bən uymadım bu diyarın hər incə dilbərinə,
 
 Sanma oxşar xəyalı hər sevda.
 
-Ipəkli bir gecə məhtaba qarşı yıldızlar
+İpəkli bir gecə məhtaba qarşı yıldızlar
 
 Hiç unutmam, solub-sararmışdı,
 

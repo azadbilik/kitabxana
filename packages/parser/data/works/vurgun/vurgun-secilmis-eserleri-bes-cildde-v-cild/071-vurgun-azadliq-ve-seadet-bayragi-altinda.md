@@ -101,4 +101,4 @@ Hələ keçən əsrdə Azərbaycan xalqının böyük oğlu, müsəlman Şərqin
 
 “Ey vaizlər və alimlər, ey şarlatanlar, nə üçün siz yazıq camaatı Allah taalanın nemətlərindən məhrum edirsiniz? Nə üçün siz onların şadlığına zəhər qatırsınız? Nə üçün siz camaatı cəhənnəm əzabı ilə qorxudaraq, ona başqa xalqlarla əlaqə yaratmaq, elm və texnikanın nailiyyətlərini mənimsəmək imkanı vermirsiniz?”
 
-Uzaq keçmişdə dünya şeir aləminə Firdovsi və Xəyyam kimi dahilər vermİŞ olan İran Axundovun zamanında olduğu kimi indi də “mömin şeyx” əbası altında gizlənən şarlatanların əsas vətənidir. Bütün bunları görəndə adam demək istəyir: İran irticaçıları barı öz böyük babalarının xatirəsindən utanaydılar.
+Uzaq keçmişdə dünya şeir aləminə Firdovsi və Xəyyam kimi dahilər vermiş olan İran Axundovun zamanında olduğu kimi indi də “mömin şeyx” əbası altında gizlənən şarlatanların əsas vətənidir. Bütün bunları görəndə adam demək istəyir: İran irticaçıları barı öz böyük babalarının xatirəsindən utanaydılar.

@@ -33,7 +33,7 @@ Turxan bəy (acı-acı gülərək).  Əvət, Allah işidir! (Ciddi). Bən qomşu
 Nazlı . Baş üstünə, əfəndim...
 Maral (gələrək). Dəf’ oldumu?
 Nazlı . Əvət, getdi...
-Maral (Turxan bəyin çıqdığı qapıya yaqlaşaraq). Get-get, Allahın iki ayaqlı bəlası!.. Get ki, gözlərim o bürüşmüş, murdar yüzünü görməsin!.. Qulaqlarım o gönül bulandırıcı səsini eşitməsin (Qapıyı qapar). Ilahi!.. Bən nə günah işlədim ki, böylə
+Maral (Turxan bəyin çıqdığı qapıya yaqlaşaraq). Get-get, Allahın iki ayaqlı bəlası!.. Get ki, gözlərim o bürüşmüş, murdar yüzünü görməsin!.. Qulaqlarım o gönül bulandırıcı səsini eşitməsin (Qapıyı qapar). İlahi!.. Bən nə günah işlədim ki, böylə
 işgəncələr içində  məhv olub gedəyim!.. (Pəncərədən bağçaya baqaraq sinirli və mütəəssir). Ah, bəxtiyar Humay!
 Nazlı. Yaradana qurban olayım!.. Kimini ağladır, kimini güldürür. Bayram (dışarıdan bağırır). Nazlı bacı! Ay Nazlı bacı!..
 Nazlı (Marala). Səbirli ol, qızım, əlimizdən nə gəlir?! (Sağ qapıdan çıqar.) Maral (məndilini çıqarıb göz yaşını silmək istərkən bir rəsim düşər, dərhal yerdən alıb həsrətlə baqar, halı dəyişərək). Ah, Arslan! Sevgili Arslan! (Öpərək). Bir daha
@@ -123,7 +123,7 @@ Bayram (sol qapıdan tez içəri girib Turxan bəyə). Əfəndim,  şəhir hakim
 Turxan bəy. Pəki, baqalım bu nə diyor? (Baqıb dışarı çıqar. Bayram da arqasınca gedər. Nadir bəy sinirli və düşüncəli bir halda odada bir aşağı, bir yuqarı gəzinib durur. Bu sırada sağ qapı nazikanə vurulur).
 Nadir bəy . Kim o?
 Humay (bənzi uçmuş bir halda daxil olaraq). Nadir! Cəmil sizi görmək istiyor, bən də Turxan bəyi vida etməyə gəldim...
-Nadir bəy (şaşqın). Allah, Allah... Nə münasibətsiz hallar! (Qayət qızğın və sinirli). Xocalarımız  şöylə! Ixtiyarlarımız böylə!.. Gənclərimiz öylə!.. Insan düşündükcə qafası dönüyor... Hər tərəfə baqsan ya ifratdır, ya təfrit. Kimsə kimsəyi anlamıyor!.. Kimsə kimsəyi dinləmiyor!.. Nə vəhşilər kibi vəhşiyiz, nə mədənilər kibi mədəni!..
+Nadir bəy (şaşqın). Allah, Allah... Nə münasibətsiz hallar! (Qayət qızğın və sinirli). Xocalarımız  şöylə! İxtiyarlarımız böylə!.. Gənclərimiz öylə!.. İnsan düşündükcə qafası dönüyor... Hər tərəfə baqsan ya ifratdır, ya təfrit. Kimsə kimsəyi anlamıyor!.. Kimsə kimsəyi dinləmiyor!.. Nə vəhşilər kibi vəhşiyiz, nə mədənilər kibi mədəni!..
 Humay (məhzunanə).  Əvət, pək doğru,  əfəndim!.. Lakin nə yapmalı!?  (Sağ qapıdan çıqarlar).
 Maral incə, nimşəffaf bir  şal örtünmüş olduğu halda Nazlı ilə bərabər daxil olur.
 Böyük bir iztirab içində bir şey arar kibi baqınıb durur.

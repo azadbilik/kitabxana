@@ -23,7 +23,7 @@ Kənd idarəsi qırmızı bayraqla bəzənmiş. Xalq, cavan və qoca, idarənin 
 
 **Birincikəndli**. Ay Koroğlu, bir bəri gəl, sözüm var. Koroğlu (gəlir). Nə deyirsən?
 
-**Birincikəndli**. Bircə de görüm bu gələn adam kİmdir ki, onun gəlməyinə görə buraları belə bəzəyibsiniz? Bizi buraya nə üçün çağırıbsınız?
+**Birincikəndli**. Bircə de görüm bu gələn adam kimdir ki, onun gəlməyinə görə buraları belə bəzəyibsiniz? Bizi buraya nə üçün çağırıbsınız?
 
 **Koroğlu**. Bu yoldaş Bakıdan gəlibdir ki, təzə hökumətin qanununu camaata bildirsin və əlavə kənd şurası və idarəsi haqqında lazım olan qanunları camaata öyrətsin.
 
@@ -37,7 +37,7 @@ Kənd idarəsi qırmızı bayraqla bəzənmiş. Xalq, cavan və qoca, idarənin 
 
 **Birincikəndli**. Dayan, axırını gözləyək.
 
-*İdarənin qapısı açılır. Içəridən neçə nəfər həyətə çıxırlar. Sədarət*
+*İdarənin qapısı açılır. İçəridən neçə nəfər həyətə çıxırlar. Sədarət*
 *sandalyasında Koroğlu əyləşir, qalanları da iki tərəfdən əyləşirlər.*
 
 **Koroğlu** (ayağa durub, əl çalır). Yoldaşlar! (Hamı sakit olur.) Bu gün təzə hökumətimizin, Şura hökumətinin vəkilləri bizim kəndə təşrif gətiriblər. Onların, bizim İndiyədək bəylər, xanlar, dövlətli hacılar ayaqları altında tapdalanan kəndimizə gəlməklərini ürəkdən alqışlayıb deyirik: yaşasın Şura hökuməti! (Xalq əl çalır. Yoldaşlar qalxıb baş əyirlər.) İndi söz verilir yoldaş Cavadova.
@@ -115,7 +115,7 @@ da gərək camaat ayağından işləsinlər və Şura hökumətinə sədaqətlə
 
 **Cavadov**. Yoldaş müəllim! Balaları təmin eləyin ki, Şura hökuməti məktəblərdə mükəmməl təlim və savad verməsə, vəzifəsini ifa etməmiş olur.
 
-**Mirzə Həsən**. Bu mənim yəqinİmdir.
+**Mirzə Həsən**. Bu mənim yəqinimdir.
 
 **Biruşaq**. Biz məktəb uşaqları vəd edirik ki, yaxşı oxuyaq və bizim əziz atamız Lenin göstərən yolla həmişə düz gedək.
 
@@ -135,7 +135,7 @@ Uş aqlarınhamısı. Ura!.. Ura!..
 
 **Molla Vəli** (Hacı Novruza). İndi gördün ki, mən hər şeydən baxəbərəm? Camaatın noxtasını verəcəklər kor İsrafilin oğlu kimi itqurdun əlinə və arvadlarınızın hamısını da fahişə edəcəklər.
 
-**Hacı Novruz**. Gedək, Allah kərİmdir. Bunlar saydıqları dursun, görək fələk nə sayıbdır.
+**Hacı Novruz**. Gedək, Allah kərimdir. Bunlar saydıqları dursun, görək fələk nə sayıbdır.
 
 **Molla Vəli** (əllərini yuxarı qovzayır). Xudaya, pərvərdigara, özün yaratdığın bəndələrini şeytan şərindən mühafizə elə!
 

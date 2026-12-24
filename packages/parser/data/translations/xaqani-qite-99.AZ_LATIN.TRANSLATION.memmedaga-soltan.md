@@ -33,7 +33,7 @@ Yalandan başqa yox onlarda kamal.
 Kərəm ağacından qalmamış nihal.
 
 Söylə, ey Xorasan, Şəhabın hanı?
-Söylə, ey Isfahan, nə oldu Camal?
+Söylə, ey İsfahan, nə oldu Camal?
 
 Axtarsan bu yeddi iqlimi əgər,
 Tapmaq kərəm əhli olmuşdur mahal.

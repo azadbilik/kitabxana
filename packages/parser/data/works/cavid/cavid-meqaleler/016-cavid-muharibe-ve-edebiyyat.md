@@ -49,7 +49,7 @@ Avropa yolunu tanır-tanımaz, bir də fransız müqəllidliyi meydan aldı. Hə
 
 *“Açıq söz” 25 oktyabr 1915*
 
-İştə, türk-fars ədiblərinin kəndi millətinə, millətin əhvali-ruhiyyəsinə olan tə’sir Ingiltərədə, Fransada, İtaliyada, Almaniyada, Rusiyada və sair məmləkətlərdə də eyni dərəcədə şamil və hökmfərmadır.
+İştə, türk-fars ədiblərinin kəndi millətinə, millətin əhvali-ruhiyyəsinə olan tə’sir İngiltərədə, Fransada, İtaliyada, Almaniyada, Rusiyada və sair məmləkətlərdə də eyni dərəcədə şamil və hökmfərmadır.
 
 Məsəla ingilizləri alalım: onların ötədən bəri, cihangiranə bir əməl arqasınca qoşmaları, hər yerdə nüfuz qazanıb da hər ölkədə rol oynamaları, siyasi qüvvətlərə mədyun olduğu kibi, fəlsəfi, ədəbi tə’sirlərdən də varəstə deyildir.
 
@@ -73,7 +73,7 @@ Lakin eyi düşünülürsə Nitşe fəlsəfəsinin batini pək də zahirinə bə
 
 O, Tolstoyun düşündüyü nüqtəyə acı olmaqla bərabər, daha kəskin və həqiqi adımlarla iləriləmək istər: “Hər kəsin məqsudu bir, amma rivayət müxtəlif...”
 
-Rusiyada Nitşenin qareləri az deyildir. Rusiyanın məşhur ədiblərindən, mətin üsluba, dərin düşüncəyə malik olan Dostoyevski – o böyük dahi və ruhşünas belə Nitşe yolunu, Nitşe ideyasını daha əvvəl ortaya sürmüş. Şimdiki bərhəyat ədiblərdən Leonid Andreyevin faciələrində də az-çoq Nitşe ruhu görülməkdədir. Iştə bunun için Tolstoy Nitşeyə qızdığı kibi Andreyevə yazdığı bir məktubda diyor ki:
+Rusiyada Nitşenin qareləri az deyildir. Rusiyanın məşhur ədiblərindən, mətin üsluba, dərin düşüncəyə malik olan Dostoyevski – o böyük dahi və ruhşünas belə Nitşe yolunu, Nitşe ideyasını daha əvvəl ortaya sürmüş. Şimdiki bərhəyat ədiblərdən Leonid Andreyevin faciələrində də az-çoq Nitşe ruhu görülməkdədir. İştə bunun için Tolstoy Nitşeyə qızdığı kibi Andreyevə yazdığı bir məktubda diyor ki:
 
 “Leonid! Leonid! Sən bəni qorqutuyorsun, fəqət bən səndən qorqacaq deyilim!”
 

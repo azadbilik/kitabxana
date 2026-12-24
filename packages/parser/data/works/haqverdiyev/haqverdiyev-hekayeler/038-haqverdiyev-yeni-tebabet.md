@@ -27,11 +27,11 @@ Süfrə salındı, neçə növ şərbət süfrəyə düzüldü. Dalınca xuruşl
 
 – Buyuracaqsınız, axund.
 
-– Xeyr, yol sizİndir.
+– Xeyr, yol sizindir.
 
 – Bu şəhərdə ən möhtərəm şəxs bu halda sizsiniz, buyuracaqsınız.
 
-– Ərz edirəm ki, yol sizİndir.
+– Ərz edirəm ki, yol sizindir.
 
 – Gəldiyiniz Kərbəlaya and olsun ki, sizdən qabaq plova əlimi də uzatmaram.
 

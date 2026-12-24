@@ -9,7 +9,7 @@ sourceNote: 'https://www.kitabxana.net/files/books/file/1281430513.pdf#page=92'
 isDefault: true
 status: DRAFT
 ---
-Isanın naminə şəhid olan müqəddəslərin qaxımış cəsədləri olan yerdə, Tsri adlanan şəhərdə çoxlu əlmətdar hadisə və möcüzələr baş vermişdi. Ölkənin əhalisi bütpərəst olduğu üçün heç kəs bilmirdi ki,müqəddəs cəsədlət haradadır. Amma qızdırmaya tutulan xəstələr bir adət olaraq içində cəsədləri basdırılan kilsəyə gəlib oradan bir ovuc torpaq götürüb gedirdilər və bütpərəst olduqlarına baxmayaraq çoxu şəfa tapırdı. Lakin qəddar və itaətkar İran dini həmişəAllah kilsəsinin əleyhinə olub, bu yerlərdə çox fəal idi.
+İsanın naminə şəhid olan müqəddəslərin qaxımış cəsədləri olan yerdə, Tsri adlanan şəhərdə çoxlu əlmətdar hadisə və möcüzələr baş vermişdi. Ölkənin əhalisi bütpərəst olduğu üçün heç kəs bilmirdi ki,müqəddəs cəsədlət haradadır. Amma qızdırmaya tutulan xəstələr bir adət olaraq içində cəsədləri basdırılan kilsəyə gəlib oradan bir ovuc torpaq götürüb gedirdilər və bütpərəst olduqlarına baxmayaraq çoxu şəfa tapırdı. Lakin qəddar və itaətkar İran dini həmişəAllah kilsəsinin əleyhinə olub, bu yerlərdə çox fəal idi.
 
 Bir gün bir iranlı atəşpərəst kahini müqəddəs Zaxariyyanın cəsədi olan yerə gəlib, bu yeri murdarlamaq üçün onun üzərinə sidik salmaq istədi. Amma tumanının bağını açıb sidik kisəsini boşaldan kimi o, canını verib öldü.
 

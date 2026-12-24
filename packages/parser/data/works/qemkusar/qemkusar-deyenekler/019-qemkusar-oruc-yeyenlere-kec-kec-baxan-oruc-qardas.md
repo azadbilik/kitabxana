@@ -15,6 +15,6 @@ status: DRAFT
 Oruc yeyenlere kec-kec baxan, Onıc qardaş,
 Bİr azca hövsələ bas, səbr elə, danxma, yavaş,
 Beş-on gün ömriinü dünyadə zohmətile keçir,
-öləndə, qorxma, gedersen behİştə sən birbaş.
+öləndə, qorxma, gedersen behiştə sən birbaş.
 
 - “Molla Nəsrəddin", 24 avqust 1913, N 21

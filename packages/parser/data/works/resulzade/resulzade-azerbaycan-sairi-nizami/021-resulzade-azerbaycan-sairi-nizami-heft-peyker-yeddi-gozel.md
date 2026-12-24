@@ -27,13 +27,13 @@ Sasani padşahı Yəzdigürdün Bəhram adlı bir oğlu olur. Münəccimlərin t
 
 Münzər qonağı olan şahzadənin rahatlığını təmin etmək üçün hər cəhətdən qayğı göstərir. Məşhur Rum memarı Simnarı dəvət edərək İran şahzadəsi üçün xüsusi Xəvərnəq qəsrini tikdirir. Bu qəsr, şair təsvir etdiyinə görə, sənətin misilsiz bir nümunəsidir. Onun bütün dünyaya yayılmış bir qəribəliyi varmış: günün müxtəlif saatlarında günəş şüalarının dəyişən təsiri altında qəsr müxtəlif rənglərdə görünərmiş. Bu qəsrin dünyada tayı-bərabəri yoxdu və ola da bilməzdi: çünki başqa bir beləsini tikməsin deyə, Yəmən hökmdarı Xəvərnəqi tikmiş yunan memarını öldürtdürür.
 
-Iran şahzadəsi Yəməndə yaxşıca böyüyür, ova çıxır, “gur”  ovlamaqda məşhur olur. Bunun üçün ona Bəhram-Gur deyirlər. Bəhram-Gurun qəhrəmanlığı yalnız gur ovlamaqla məhdudlaşmır, ən yırtıcı heyvanları da məğlub edir. Qorxulu bir mağaraya girir, əsatiri əjdahanı öldürür və buradakı əfsanəvi xəzinələri əldə edir.
+İran şahzadəsi Yəməndə yaxşıca böyüyür, ova çıxır, “gur”  ovlamaqda məşhur olur. Bunun üçün ona Bəhram-Gur deyirlər. Bəhram-Gurun qəhrəmanlığı yalnız gur ovlamaqla məhdudlaşmır, ən yırtıcı heyvanları da məğlub edir. Qorxulu bir mağaraya girir, əsatiri əjdahanı öldürür və buradakı əfsanəvi xəzinələri əldə edir.
 
 Bir gün şahzadə Xəvərnəq qəsrinin bağlı otaqlarından birini açır. Bu əsrarəngiz otaqda sənətkar bir əl tərəfindən çəkilmiş bir tablo önündə heyran qalır. Burada özünü yeddi iqlimin şahzadələri arasında görür. Otağın açarını özündə saxlayır. Bəhram-Gur arabir dincəlmək üçün bu otağa gəlməyi adət edir.
 
 Yəzdikürdün ölüm xəbəri alınır. Bəhram-Gur İran taxtına çıxmaq üçün yola hazırlaşır. Birdən belə bir xəbər yetişir: İranın dövlət adamları yad bir məmləkətdə tərbiyə edilmiş, yurdundan uzaqda böyümüş bir gəncin İrana yaxşı bir padşah ola bilməyəcəyi üçün öz aralarında bir “piri-dana”nı  taxta çıxarmışlar.
 
-Bəhram ərəb dostlarından güclü bir ordu toplayaraq öz haqqını geri almaq üçün sərhədə yaxınlaşır. Irandan gəlmiş bir heyət onu qarşılayır. Heyət şahzadəyə yürüşdən əl çəkməsini və ölkəni qardaş qırğınına cəlb etməməsini təklif edir.
+Bəhram ərəb dostlarından güclü bir ordu toplayaraq öz haqqını geri almaq üçün sərhədə yaxınlaşır. İrandan gəlmiş bir heyət onu qarşılayır. Heyət şahzadəyə yürüşdən əl çəkməsini və ölkəni qardaş qırğınına cəlb etməməsini təklif edir.
 
 – Atanın günahıdır ki, səni yad tərbiyəsinə verdi, – deyirlər.
 

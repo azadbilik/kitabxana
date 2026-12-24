@@ -226,7 +226,7 @@ Məsmə bu hərəkəti, sükutu gözləməzdi. Oğluna baxa-baxa qalxdı! Bir d�
 
 Sözünü qurtarmamışdı ki, nənə sanki əvvəldən hazırladığı tapşırığı təkrar etdi:
 
-– Qız evinə köhnə şələ-küləynən getməzlər. Libasınızı sahmana salın, gələn, görən, baxan olacaq! Oğlan adamını elə yerdə başdan-ayağa süzürlər. Əsirgəməyin, elə geyinin görsünlər, sabah, Allah qoysa, go- Iinimiz özü durub-oturacaq, danışacaq. Elə geyinin, keçinin, sahmanlı lazımdır.
+– Qız evinə köhnə şələ-küləynən getməzlər. Libasınızı sahmana salın, gələn, görən, baxan olacaq! Oğlan adamını elə yerdə başdan-ayağa süzürlər. Əsirgəməyin, elə geyinin görsünlər, sabah, Allah qoysa, go- İinimiz özü durub-oturacaq, danışacaq. Elə geyinin, keçinin, sahmanlı lazımdır.
 
 – Ana, sən özün hazırsan?
 

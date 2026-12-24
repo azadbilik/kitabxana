@@ -46,4 +46,4 @@ AŞIQ HEYDƏR:
 Aşıq Heydər deyər yatdığım yerdə,
 Ərərnlər-ərəni üstümdə durdu.
 Nur dolu badəni əlimə verdi,
-Içdim tutdu odu bir qədər məni.
+İçdim tutdu odu bir qədər məni.

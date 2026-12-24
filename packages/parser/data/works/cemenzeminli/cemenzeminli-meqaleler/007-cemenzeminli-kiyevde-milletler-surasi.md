@@ -72,4 +72,4 @@ Konqresin nə vaxt çağrılması vaxtında məlum olacaq.
 
 Millətlər şurası Rusiyanın ətraf xalqlarının nicatını ancaq milli qoşunda və milli əsgəri təşkilatlarda görüb, təvəqqe edilir ki, millətlər qoşunları camaatı öz himayəsi altına alsın”.
 
-Bu müraciətnamənin surəti Ingiltərə, Fransa, Yaponiya, İtaliya, Şimali Amerika cümhuriyyəti səfirlərinə, şimal və Qafqaz cümhuriyyətlərinin baş komandalarına göndərildi.
+Bu müraciətnamənin surəti İngiltərə, Fransa, Yaponiya, İtaliya, Şimali Amerika cümhuriyyəti səfirlərinə, şimal və Qafqaz cümhuriyyətlərinin baş komandalarına göndərildi.

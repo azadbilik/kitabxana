@@ -28,7 +28,7 @@ Olann, həzər qıl, etmə üroyin kabab, varlı.
 Hamı sosyaiistler indi olann kömekləridir,
 Niyə, çün əkib-biçenlər olartn biləkləridir,
 Səni varlı eyleyen həm oların emekleridir,
-Puiu sən qucaqlayıbsan, o çəkİb əzab, varh,
+Puiu sən qucaqlayıbsan, o çəkib əzab, varh,
 
 Sənə düriü-dürlü nemət olar eyleyıb fərahim,
 Bu sayaq ilə ki, indi dəyişildi vəzi-alom,
@@ -42,10 +42,10 @@ Nədi səndə böylə bir zülm, bu cürə itab, varlı.
 
 Dexi bəsdir etdiyin cövrü sitəm, yetər, dübarə
 Seçilib qanşma xalqa, bir utan çəkil kənarə,
-Zibəs etdİyin cefalar hamını getirdi zarə,
+Zibəs etdiyin cefalar hamını getirdi zarə,
 Törədi bu niyyetindən belə inqilab, varlı.
 
-Sənİ sodri-meclis etsə, başına doluşsa əclaf,
+Səni sodri-meclis etsə, başına doluşsa əclaf,
 Özünü öyünmə, bəsdir, dexi vurma çox da boş laf,
 Bu qədər həyasız olma, elə İaməhalə insaf,
 Füqerada qalmayıbdır dəxi səbrü tab, varlı.

@@ -26,7 +26,7 @@ Neçə çəkiləsi dağ var dünyada.
 Demə ki ipini qoparan atsan,
 Bir gözə görünməz bağ var dünyada.
 
-Ilahi, bu bağın nəymiş nəsibi,
+İlahi, bu bağın nəymiş nəsibi,
 Yollarda gah ölü, gah diri olur.
 Dar ağaclarına ya edam ipi,
 Ya da ki, intihar kəndiri olur.

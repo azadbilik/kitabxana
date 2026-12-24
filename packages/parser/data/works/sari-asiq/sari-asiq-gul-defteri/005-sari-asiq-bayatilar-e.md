@@ -228,7 +228,7 @@ Canandan gələn yelə.
 
 Aşığam, sinə-sinə,
 Dostlardı sinə-sinə.
-Canana can vermİŞəm
+Canana can vermişəm
 Gərdənim sına-sına.
 
 Mən Aşıq, ətək ələ,

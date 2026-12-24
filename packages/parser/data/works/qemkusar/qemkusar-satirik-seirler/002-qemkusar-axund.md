@@ -15,10 +15,10 @@ Qoydun əmmamə başına, dandın həqiqəti,
 Alat-həcvü məsxərə qıldın şəriəti,
 Udvan olub ülumə, sevdin cəhaləti!
 Saldın əsarət altına biçarə miiləti,
-Dinİn fədayi-dirhəmü dinar edən axund,
+Dinin fədayi-dirhəmü dinar edən axund,
 Millətlər içrə mitlətini xar edən axund.
 
-Insaf elə, bu qədər yalan macəra demə,
+İnsaf elə, bu qədər yalan macəra demə,
 Peyğomberə, imama bu nov İftira demə,
 Mənbərdə hər cefəng sözü, qıl həya, demə,
 Hər bir yalanı həzrətə bilmə rəva, demə.

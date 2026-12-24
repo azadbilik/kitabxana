@@ -40,7 +40,7 @@ Qüdrətin asarı tutmuş zati-pakinlə bina.
 Mən sənə Loğman deyərdim tibb elmində, əgər
 Çarə bilsəydi ölüm dərdinə sən kimi o da.
 
-Gəlməz Isanın əlindən gördüyün hikmətli iş,
+Gəlməz İsanın əlindən gördüyün hikmətli iş,
 Hikmətinin qarşısında neyləyər tək bir dua?
 
 Dərdləri eylə sağaltdın ki, tapılmaz bir məriz,
@@ -78,7 +78,7 @@ Qüdrətinlə oldu təshih ləfzü mə’nadən xəta.
 Sərf qəlbində gərək bir zərrə illət qalmasın,
 Cümlə tərkibi rəvadır zə’fdən azad ola.
 
-Izzətü, iqbalü Rüknəddin olub ismin sənin,
+İzzətü, iqbalü Rüknəddin olub ismin sənin,
 Olmamışdır başqa rüknü ölkənin səndən səva.
 
 Yox səfayi-batinindən gizli bir hikmət sənin,
@@ -113,7 +113,7 @@ Ruhum az qalmışdır olsun xəstə cismimdən cüda.
 Bəxt səndən müjdə verdi bu pərişan könlümə,
 Səhhət ümmidi verib könlüm də xövfə intiha.
 
-Istərəm şərbət alam hikmət əlindən içməyə,
+İstərəm şərbət alam hikmət əlindən içməyə,
 Bir dəlildir səhhətin bərpasına bu iştəha.
 
 Söyləsən, dirilik suyundan eylərəm pəhriz mən,
@@ -125,7 +125,7 @@ Qoyma sarsıtsın vücudimi bu dərdi-bidəva.
 Sə’yü hümmətlə əlac eylə Füzuli dərdinə,
 Bir sənə qalmış ümidi xəstənin, bir Allaha.
 
-Istərəm Allahdan ömrün, izzətin, qədrin sənin
+İstərəm Allahdan ömrün, izzətin, qədrin sənin
 Bərqərar olsun cahan durduqca, ey sahib-səxa.
 
 Hər qədər göydən yağış yağdıqca yer məmnun qalar,

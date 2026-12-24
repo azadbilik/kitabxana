@@ -23,7 +23,7 @@ Cütçü batıb qan-tərə, yer şumlayır,
 Şumladığı tarlasını tumlayır.
 
 Olsa da artıq nə qədər zəhməti -
-Işləməyə var o qədər qeyrəti.
+İşləməyə var o qədər qeyrəti.
 
 Çünki bilir rahət əziyyətdədir,
 Şad yaşamaq səydə, qeyrətdədir.

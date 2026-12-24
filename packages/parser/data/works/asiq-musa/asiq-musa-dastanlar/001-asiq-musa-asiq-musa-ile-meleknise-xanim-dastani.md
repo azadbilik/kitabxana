@@ -401,7 +401,7 @@ Bir şam kimi yana-yana gəlmişəm.
 Doğru əhdə, düz peymana gəlmişəm.
 
 Mələknisə xanımın ciyəri od-tutub alışdı. Dedi:
-– Əyə, qırışmal, Osmanlıda mənim meydanıma çıxan bir igid tapılmadı. Indi sən kimsən, haranın acı-gicisən ki, mana əhddən-peymandan danışırsan?! Sənin arzunu ürəyində, murazını gözündə qoymaq mənə borc olsun. Aldı görək Mələknisə xanım nə dedi:
+– Əyə, qırışmal, Osmanlıda mənim meydanıma çıxan bir igid tapılmadı. İndi sən kimsən, haranın acı-gicisən ki, mana əhddən-peymandan danışırsan?! Sənin arzunu ürəyində, murazını gözündə qoymaq mənə borc olsun. Aldı görək Mələknisə xanım nə dedi:
 
 Bir de usanıbsan yoxsa canından?
 Bilirsənmi nə məkana gəlmisən?

@@ -100,7 +100,7 @@ Me hrixala. Qurbanım olum, vallah, səni heç kəs dünyada əmincə istəmir. 
 
 **Hacı Səmədağa**. Kəs səsini, məlun! And olsun Allahın birliyinə, bir il tamam bu otaqda Dustaq saxlaram, dilini kəsməyincə səni buradan buraxmaram. (Mirzəyə) Mirzə, sən dayanma, şirnini götür, düş yola! Özün də qabaqca get. Evin ağsaqqalısan. Mən də budur gəlirəm.
 
-**Mirzə Qoşunəli**.. Baş üstə (öz-özünə). Inşallah, hər iki tərəfin xoşhallığı ilə iş əmələ gəldi. (Gedir.)
+**Mirzə Qoşunəli**.. Baş üstə (öz-özünə). İnşallah, hər iki tərəfin xoşhallığı ilə iş əmələ gəldi. (Gedir.)
 
 **Hacı Səmədağa** (Fərhada tərəf). Kəsərəm sənin nəfəsini!
 

@@ -116,7 +116,7 @@ Xəbər verən yox idi. Biri deyirdi naxoşdur, biri deyirdi qaçıb. Kimisi dey
 
 İsmayıl bir ayağını götürüb o birisini qoyub, ətrafına baxınır, dinmirdi. Vaxtı ilə hamını "başa salan" İsmayıl, indi nitqdən düşmüşdü. Susurdu.
 
-– Ay Ismayıl, necə oldu bəs o arvad!
+– Ay İsmayıl, necə oldu bəs o arvad!
 
 – Nə arvad,əyə?
 

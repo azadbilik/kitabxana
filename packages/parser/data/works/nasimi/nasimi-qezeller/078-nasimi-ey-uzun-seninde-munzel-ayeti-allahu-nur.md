@@ -20,7 +20,7 @@ Ləblərin həqqinə gəldi nükteyi-maən-təhur.
 Məqsədi-əqsa camalındır, gözümdən getmə dur.
 
 Söyləyən hər natiqin dilində səndən özgə yox,
-Işləyən hər failin fe’lində sənsən biqüsur.
+İşləyən hər failin fe’lində sənsən biqüsur.
 
 Səndən özgə aradım, dəyyar yoxdur dünyada,
 Cümlə əşyada kəmahu eyləyən sənsən zühur.
@@ -38,4 +38,4 @@ Aləmi-ərvaha, ey dil mürğü, pərvaz eylə kim,
 Qalmadı bu aləmi-ünsürdə bir saət hüzur.
 
 Ey Nəsimi, surü e’cazi-Məsihadır sözün,
-Istimaından nola həyy olalar min-fi-qübur.
+İstimaından nola həyy olalar min-fi-qübur.

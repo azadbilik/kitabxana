@@ -20,7 +20,7 @@ Ləbin qatında ki, andan utandı abi-həyat,
 Şəkər sözün nə deyim, çün mükərrər olmuşdur.
 
 Dua ilən nə diləyim səninçün həqdən kim,
-Iki cahan sana həqdən müyəssər olmuşdur.
+İki cahan sana həqdən müyəssər olmuşdur.
 
 Kimin ki, könlü dilədi ayağını öpmək,
 Başını oynamaq ana müqərrər olmuşdur.

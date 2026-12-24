@@ -31,7 +31,7 @@ Adres: Naxçıvan
 
 Möhtərəm Məhəmmədəli!
 
-Lütfnamənizi aldım. Iltifatınıza təşəkkür edərim. Lakin və’d etmiş olduğunuz kitabçanın tə’xirindən yana cəzaya müstəhəqsiniz. Üzr və bəhanəniz yerində isə də, tənbəlliyinizi də inkar etməmək mümkün deyil. Nə isə, canın sağ olsun. Bu gün olmasın, bir həftə sonra, bir ay sonra olsun... Tiflisə aid uzun-uzadıya yazmaq arzu ediyorumsa da, məktəbimizin qarmaqarışıq işləri müsaidə etmiyor. Bir də tənbəllikdə bən də səndən geri qalmam. H.Minasazov həzrətlərinə səlam. Həmşirə və validə xanımlara, uşaqlara məxsus ərzi-ehtiram. Kitabçayı Paşadan istərim.
+Lütfnamənizi aldım. İltifatınıza təşəkkür edərim. Lakin və’d etmiş olduğunuz kitabçanın tə’xirindən yana cəzaya müstəhəqsiniz. Üzr və bəhanəniz yerində isə də, tənbəlliyinizi də inkar etməmək mümkün deyil. Nə isə, canın sağ olsun. Bu gün olmasın, bir həftə sonra, bir ay sonra olsun... Tiflisə aid uzun-uzadıya yazmaq arzu ediyorumsa da, məktəbimizin qarmaqarışıq işləri müsaidə etmiyor. Bir də tənbəllikdə bən də səndən geri qalmam. H.Minasazov həzrətlərinə səlam. Həmşirə və validə xanımlara, uşaqlara məxsus ərzi-ehtiram. Kitabçayı Paşadan istərim.
 
 *Hüseyn Cavid*
 
@@ -57,7 +57,7 @@ Məktubunda diyorsun ki, “ümidvarım, köhnə dostluğumuz, yaqınlığımız
 
 Əziz! Məktubunu Rzaya da oqudum. Bə’zi tə’birlərin bizi çoq güldürdü. O da bənim qədər sevindi, bənim qədər elektrikləndi. Yenə Rzanın təbiətindən bəhs etmişsin. Sana, bana qarşı olmasa da, inan, başqalarına qarşı haqsız deyil... Gözəl və müəttər bir gül dikənsiz olmadığı kibi, fəzilətli, müstəid bir insan da qüsursuz olamaz. Fəqət bu qüsur, bəncə sənətkaranə bir rəsmin ətrafında gözə çarpan ləkələr qədər təbii görülə bilir.
 
-Deyəsən çoq uzun getdim, ancaq burasını bilməlisin ki, ya bən, ya Rza hər nə zaman səmimi və ruhani bir söhbətdə bulunmuşsaq, o söhbət Əzizsiz keçməmiş, keçəməmiş və keçəməz də... Ehtimal ki, bu sözümü cunbulument (kompliment) hesab edərsin. Xayır, doğrusu da budur. Istərsən, qəlbinə sor, o sana söylər.
+Deyəsən çoq uzun getdim, ancaq burasını bilməlisin ki, ya bən, ya Rza hər nə zaman səmimi və ruhani bir söhbətdə bulunmuşsaq, o söhbət Əzizsiz keçməmiş, keçəməmiş və keçəməz də... Ehtimal ki, bu sözümü cunbulument (kompliment) hesab edərsin. Xayır, doğrusu da budur. İstərsən, qəlbinə sor, o sana söylər.
 
 Atanı təqdis ediyorsun – “böyük ruhlu qoca”... – deyə, ən səmimi hissiyyat ilə kəndisinə qarşı hörmət bəslədiyini söylüyorsun. Haqsız deyilsin, əzizim, çünki o, düşündüyündən daha böyük, daha alicənabdır. Hətta yalnız sən deyil, bən və bənim kibi Naxçıvan mühitində yetişmiş gənclər həp ona qarşı mə’nəviyyatca mədyuni-şükran olmalıdır, iştə bu qədər...
 
@@ -69,7 +69,7 @@ Evlənmək məsələsinə gəlincə: fəna şey deyil... şübhəsiz, kəskin bi
 
 Keçən sentyabrdan bəri hiç bir iş gördüyüm yoq, yalnız dərslər ilə məşğul oluyorum. Lakin bir ay var ki, mənsur olaraq “Şeyda” adlı bir faciə, sadə bir şey yazmağa başladım. Yazın narahat olmazsam, bəlkə yazar, bitiririm.
 
-Bədənim qüvvətcə fəna deyil, fəqət ciyərimdəki xəstəlik keçən yıla nisbətlə yarıya enmiş kibidir. Baqalım, sonu nə olur. Yazın hər halda tədavi etməliyim. Iştə onun için də, əfsus, çox əfsus ki, Naxçıvana gələmiyəcəyim. Sənin və Məşhədinin o ruhaşina söhbətlərindən uzaq olacağım. Ehtimal ki, Rza da gəlməz. Kəndisi sana kağız yazar.
+Bədənim qüvvətcə fəna deyil, fəqət ciyərimdəki xəstəlik keçən yıla nisbətlə yarıya enmiş kibidir. Baqalım, sonu nə olur. Yazın hər halda tədavi etməliyim. İştə onun için də, əfsus, çox əfsus ki, Naxçıvana gələmiyəcəyim. Sənin və Məşhədinin o ruhaşina söhbətlərindən uzaq olacağım. Ehtimal ki, Rza da gəlməz. Kəndisi sana kağız yazar.
 
 Pədəri-möhtərəminə, validən həmşirə xanıma səmimi ərziehtiram...
 
@@ -97,7 +97,7 @@ Bakı, 22 iyun, 1916
 
 Əzizim! Məktubunu aldım. Şahbəyim xanım tərəfindən yazılacaq məktubu yazıb idarəyə verdim. Məzkur məbləğ hənuz postadan alınmamış, şübhəsiz, alındıqda məktub ilə bərabər təb’ və e’lan edilir. Məşhədinin xəstəliyi bəni nə dərəcədə sıqdığını təsvir edəməm, qardaşım! Dəhşətli bir fəlakətdən qurtulduğum sırada böylə qorqunc bir xəbər bəni daha ziyadə dəhşətləndirdi.
 
-...Əziz! Ilk postadan Məşhədiyə dair qısaca bir məktubunu gözlərim, saqın, unutma. Məşhədiyə məxsusi ərzi-ehtiram...
+...Əziz! İlk postadan Məşhədiyə dair qısaca bir məktubunu gözlərim, saqın, unutma. Məşhədiyə məxsusi ərzi-ehtiram...
 
 Adres: Bakı, “Təbriz” mehmanxanası, otaq №21
 

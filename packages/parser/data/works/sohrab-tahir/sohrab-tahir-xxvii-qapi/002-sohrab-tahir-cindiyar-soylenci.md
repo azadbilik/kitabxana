@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Qardaşlaşıb Çindiyarla Mindiyar,
 Doğma kimi bax hər yandan qonşuna.
-Iki böyük ölkə durur yan-yana,
+İki böyük ölkə durur yan-yana,
 Doğma kimi bax hər yandan qonşuna.
 
 Qalıb Çinçay vuruşları arxada.

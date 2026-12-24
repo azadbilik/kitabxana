@@ -269,7 +269,7 @@ Yox idi nöqsanıvü mövcud idi.
 Namdarü şəhsüvarü şəhriyar,
 Kamiranü kamiyabü kamkar.
 
-Çox xəzinə vermİŞ idi həqq ana,
+Çox xəzinə vermiş idi həqq ana,
 Vahidü həqqi-əbəd mütləq ana.
 
 Kimsə bilməzdi hesabın malının,
@@ -1811,7 +1811,7 @@ Sən demişdin əql ilə məşhurdur,
 Biz də gördük fəhm ilə məzkurdur.
 
 Ancaq ola əqlü danış, fəhmü kar,
-Kim ana vermİŞ kərimü kirdigar.
+Kim ana vermiş kərimü kirdigar.
 
 Şişəyə sal görməsin kimsə anı,
 Ol səfihi nabikarü səndəni.
@@ -3247,7 +3247,7 @@ Zeyd aldı nameyi oldu rəvan,
 Nerdə ta Məcnuni-zarı natəvan.
 
 Gördü səhrada gəzər ba növhə zar,
-Həm yanında vəhşi bihəd bİŞümar.
+Həm yanında vəhşi bihəd bişümar.
 
 Vardı anın yanına, etdi səlam,
 Nameyi (həm) sundu ana, ey hümam,

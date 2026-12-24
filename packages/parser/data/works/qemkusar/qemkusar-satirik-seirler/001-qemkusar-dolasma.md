@@ -15,18 +15,18 @@ status: DRAFT
 Ey Molla dayı, gəl bu müsəlmanə dolaşma,
 İnsaf elo, hər sahibi-iymanə dolaşma.
 İmdi ki bizim əksərimiz şeyxidi, molla,
-Yazma olann eybinİ, her yane, dolaşma.
+Yazma olann eybini, her yane, dolaşma.
 Qazilərimiz gorçi süvar olmuş əvamə,
 Alimdilor, eim əhlinə, ürfanə dolaşma.
 Gor hacı baba darmadağTn qılsa Qubanı
-Baş qoşma, o cür alimİ-zişanə dolaşma.
+Baş qoşma, o cür alimi-zişanə dolaşma.
 Hor pirləri rişxəndə qoyub, məsxərə qılma,
 Cindarə inan, cin ilə şeytanə dolaşma.
 Məxluqi bu qədr eyləmə risva, həzər eylə,
-Bəsdİr bu qədər vaizü bəy, xanə dolaşma.
+Bəsdir bu qədər vaizü bəy, xanə dolaşma.
 Sən də əlsan bəy, yeyəsən müft-müsəlləm,
 Rəhm eyləməzsən rəncbərə, dehqanə, dolaşma.
-Xanlar kımi hərgah olasan sahibİ-dövlət,
+Xanlar kımi hərgah olasan sahibi-dövlət,
 Məğrun olusan, sərvəti-səmanə, dolaşma.
 Millət özü halvasını çaldı ağalarm,
 Sən ban çək əl, şah ilə sultane dolaşma.

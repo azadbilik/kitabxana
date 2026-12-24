@@ -22,7 +22,7 @@ Lakin sular altında
 Poladları doğramaqçın
 Məqsədə uğramaqçın,
 Su altında qaz alovu yaratmaq
-Insan üçün bu sadə bir oyuncaq.
+İnsan üçün bu sadə bir oyuncaq.
 Üzgüçülər əllərində fanar,
 Su altında odlar yanar
 Əfsanələr əfsanəsi...

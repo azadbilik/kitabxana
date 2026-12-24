@@ -30,7 +30,7 @@ Yad vilayətdə keçir övzavü əhvah ağır,
 Bascaq İrane ayaq molla və bəy, hakim sağır,
 01 səbəbdendirolublarbiqərar iranlılar.
 
-Ol zaman kim, bu danosbazlıq bİnasın qoydular,
+Ol zaman kim, bu danosbazlıq binasın qoydular,
 Milləti-biçareyi-nalanı yeksər soydular,
 Sanma kim zülm etdilersə lamməhala doydular,
 Daima qan-yaş tökür, büxtiyar, iranlılar.
@@ -42,7 +42,7 @@ Taki tapsınlar bu cür bir iqtidar iranlılar.
 
 Bəs ki binamusdur, bu zillətə tab eyləməz,
 ölmək ölmekdir, təfavüt yox, ölərsə neyləməz.
-Bitərəfdİr çünki her zülm olsa dinməz-söyləməz,
+Bitərəfdir çünki her zülm olsa dinməz-söyləməz,
 Düşməni hər ləhzədə yoxsa qovar iranlılar.
 
 Həzrəti valaları almış tamam on üç oyal,

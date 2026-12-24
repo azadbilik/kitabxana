@@ -150,7 +150,7 @@ Getdikcə il ildən ağır gəlir, dolanmaq çətinləşirdi. Covanni anasının
 
 Covanni anasının kəndə qayıdandan sonra başına nələr gəldiyini xatırladı...
 
-"...Kəndə gəldim, ətraf elə sakitlik idi ki... Bu sakitlikdən məni vahimə basdı. Partizan davası başlanandan kəndimizdə adam seyrəkləşmiş, kişi kişilərin çoxu dağlara çəkilmİŞdi. Ancaq heç vədə kəndimiz bugünkü kimi məzar sükutuna bürünməmişdi. Dayanıb qulaq verdim. Haradasa, yaxında qadın ağlayırdı.
+"...Kəndə gəldim, ətraf elə sakitlik idi ki... Bu sakitlikdən məni vahimə basdı. Partizan davası başlanandan kəndimizdə adam seyrəkləşmiş, kişi kişilərin çoxu dağlara çəkilmişdi. Ancaq heç vədə kəndimiz bugünkü kimi məzar sükutuna bürünməmişdi. Dayanıb qulaq verdim. Haradasa, yaxında qadın ağlayırdı.
 
 Vahiməm daha da gücləndi, küçə aşağı qaçmağa başladım, urayimə damdı ki, məni nəsə yeni bir bədbəxtlik gözləyir.
 
@@ -342,7 +342,7 @@ Qurban kişi qız nəvəsi Cavanşirlə bərabər həyətdə, Covanni ilə yana�
 
 Cavanların məclisi xeyli şən, səsli-küylü idi. Xurmayı papaqlı, qalife şalvarlı, uzunboğaz çəkməli, qalınbığlı oğlan sazını sinəsinə basıb aşıq havalarından göyçəgülü, kərəm şikəstəsi, yurdyeri, misri Koroğlu, dübeyti çalır, Aşıq Ələsgərin qoşmalarından şirin-şirin oxuyurdu. Onun gur səsi çox məlahətli idi, uzaqdan gələn qonaq aşığın çaldığı musiqiyə, oxuduğu mahnılara heyranlıqla qulaq asırdı.
 
-Covanni ona hamıdan artıq mehribanlıq göstərən ucaboylu, yaraşıqlı oğlanın bibisi oğlu olduğunu bilincə çox sevindi. Bunu da öyrəndi ki, onun da adı Cavanşirdir, orta məktəbi bitirib, Bakıya getmiş, universitetin kimya fakültəsinə ərizə vermİŞ, ikinci imtahanda kəsilib kor-peşman kəndə qayıtmışdı. Amma ümidini itirmirdi. Gündüzlər emalatxanada babası Qurban kişiyə kömək eləyir, axşamlar oxuyub bərk hazırlaşır ki, bu yay təzədən gedib kimya fakültəsinə girsin.
+Covanni ona hamıdan artıq mehribanlıq göstərən ucaboylu, yaraşıqlı oğlanın bibisi oğlu olduğunu bilincə çox sevindi. Bunu da öyrəndi ki, onun da adı Cavanşirdir, orta məktəbi bitirib, Bakıya getmiş, universitetin kimya fakültəsinə ərizə vermiş, ikinci imtahanda kəsilib kor-peşman kəndə qayıtmışdı. Amma ümidini itirmirdi. Gündüzlər emalatxanada babası Qurban kişiyə kömək eləyir, axşamlar oxuyub bərk hazırlaşır ki, bu yay təzədən gedib kimya fakültəsinə girsin.
 
 Cavanşir dayısıoğlu nun qabağındakı boşqaba o qədər kabab, çığırtma yığmışdı ki, Covanni yedikcə qurtarmırdı. Cavanşirin hörmətcilliyi, qayğıkeşliyi onun xoşuna gəlirdi. Elə bil onlar nə vaxtdan bəri idi ki, dostluq eləyirdilər.
 

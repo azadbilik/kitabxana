@@ -33,7 +33,7 @@ status: DRAFT
 
 **Qasımbəy**. Eybi yoxdur. Xoş gəlibsiniz, mənim əziz qonaqlarım. Bu mənzil sizin təzə mənzilinizdir. Ancaq sizlə mənim bircə şərtim var. Əgər o şərtə əməl edə bilsəniz, bu cəlalı həmişəlik sizə verəcəyəm, yox, əməl eləyə bilməsəniz, yenə qayıdacaqsınız öz komanıza.
 
-**Mahmud**. Buyur görək, nə şərtdir, bəlkə elə çətİndir ki, biz bacarası deyil.
+**Mahmud**. Buyur görək, nə şərtdir, bəlkə elə çətindir ki, biz bacarası deyil.
 
 **Qasımbəy**. Xeyr, mənim şərtim çox-çox asandır. Qulan asın: siz burada əyləşin, bu süfrənin kənarında, kefiniz istədikcə yeyin, için. Ancaq İndidən üç saat keçincə gərək ağzı örtülü qabı yerindən tərpətməyəsiniz və ağzını açıb içinə baxmayasınız. Çünki bu qabın içində bir şey var ki, onu siz gərək üç saat görməyəsiniz. Üç saatdan sonra qabın içindəkini sizə verəcəyəm. Mənim şərtim budur, əgər əmələ gətirdiniz, bu dövlət hamısı sizə qalasıdır, yoxsa...
 
@@ -215,7 +215,7 @@ Ba har. Görünür, sən mənim ölməyimi istəyirsən, mən də ölürəm. (Y�
 
 **Qasımbəy** (daxil olur). Necəsiniz, əzizlərim? Yaxşı keçindinizmi?
 
-**Mahmud**. Allah ömrünü uzun eləsin, ağa, çox yaxşı keçİndik.
+**Mahmud**. Allah ömrünü uzun eləsin, ağa, çox yaxşı keçindik.
 
 **Qasımbəy**. Qabla işiniz olmayıbdır?
 

@@ -41,7 +41,7 @@ Lö’löi-tərin var.
 Bir tazə cavan olsan, əzizim, işin işdir,
 Bu yaxşı rəvişdir;
 Hər kəs görə söylər: necə lə’li-şəkərin var,
-Incə kəmərin var.
+İncə kəmərin var.
 Əlbət yeyib-içmək, keyf çəkmək ola karın,
 Həm olmaya arın;
 Bunda biləsən yaxşıca fəthü zəfərin var,

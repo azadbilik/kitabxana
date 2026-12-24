@@ -154,13 +154,13 @@ Qəlbimin səsləri səsləndikcə,
 Səslənib könlüm həvəsləndikcə,
 Şu buludlar – şu qədəhlər kimi, baq,
 Şu buludluqlara etdikcə maraq,
-Istərim yaslanıb alçaqlara mən,
+İstərim yaslanıb alçaqlara mən,
 Mey sunaydım başı dik dağlara mən.
 
 Dinləyin, ey qoca, yüksək dağlar,
 Ey bu dağlarda əsən irmaqlar,
 Ey yaşıl sinəsi əngin dərələr,
-Içi sirlərlə daşan məşcərələr!
+İçi sirlərlə daşan məşcərələr!
 Mən baxarkən sizə bilməm uyumaq,
 Nazənin duyğularım sanki yumaq
 Kimi bir mehvərə səssiz sarılır,

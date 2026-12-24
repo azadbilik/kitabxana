@@ -349,7 +349,7 @@ Yekə imarətin darvazasının qabağında atlar dayandılar. Kərbəlayı Qası
 
 Nökər cavab verdi:
 
--    Ixtiyar sənındi, aga!
+-    İxtiyar sənındi, aga!
 
 Sonra bəy atdan yenib girdi həyətə və pilləkəni qalxıb girdi otağa. Bəyin qaravaşı bir qoca arvad çıxdı ağasının qabağına və dedi:
 

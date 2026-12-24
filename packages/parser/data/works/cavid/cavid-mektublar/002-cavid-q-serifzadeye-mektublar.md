@@ -79,7 +79,7 @@ Validəxanda iranlılıq nöqteyi-nəzərincə və qarşıda əcnəbilər sakin 
 
 Amma mədəniyyətimiz və təhsilimiz:
 
-Rəbiüs-saninin əvvəlindən bəndəniz dərs və təhsilə şüru edib gündə bir saət fransızca və iki saət də türk lisanında bə’zi ədəbiyyat və tarixə dair elmlərdən oxuyorum və üç-dört saət də gündə məzkur dərsləri hazırlamağa məşğul oluyorum. Əlhasil, başqa bir şüğl və iş yapmağa daha vaqtım olmıyor. Həftədə ancaq cümə günü ki, tə’til edib, istehmam və qeyri bir ləvazimatı ələ gətirib dört-beş saət də arqadaşlarımız qafqasyalıların məiyyətilə Boğaz içinə və bə’zi hissiyyat artıran yerlərə gedib bir nev təğyiri-hava ediyoruz və Validəxanında bir qaç Iran tələbələrilə şərakətən “Həblül-mətin” gətirdiriz və “İrşad” da Mirzə Abdullaha gəliyor. Qafqasın möhnətəngiz xəbərlərini oquduqda pərişanhal olmağı nəzərə alıb, bə’zi sıqıntıları rəf’ etmək için “Molla Nəsrəddin” əmiyə də yazdım ki, qış gecələrindən ötrü fəna deyil deyə, bir müddət Rusiyanın İstanbuldakı postasına yollasınlar.
+Rəbiüs-saninin əvvəlindən bəndəniz dərs və təhsilə şüru edib gündə bir saət fransızca və iki saət də türk lisanında bə’zi ədəbiyyat və tarixə dair elmlərdən oxuyorum və üç-dört saət də gündə məzkur dərsləri hazırlamağa məşğul oluyorum. Əlhasil, başqa bir şüğl və iş yapmağa daha vaqtım olmıyor. Həftədə ancaq cümə günü ki, tə’til edib, istehmam və qeyri bir ləvazimatı ələ gətirib dört-beş saət də arqadaşlarımız qafqasyalıların məiyyətilə Boğaz içinə və bə’zi hissiyyat artıran yerlərə gedib bir nev təğyiri-hava ediyoruz və Validəxanında bir qaç İran tələbələrilə şərakətən “Həblül-mətin” gətirdiriz və “İrşad” da Mirzə Abdullaha gəliyor. Qafqasın möhnətəngiz xəbərlərini oquduqda pərişanhal olmağı nəzərə alıb, bə’zi sıqıntıları rəf’ etmək için “Molla Nəsrəddin” əmiyə də yazdım ki, qış gecələrindən ötrü fəna deyil deyə, bir müddət Rusiyanın İstanbuldakı postasına yollasınlar.
 
 Müxtəsər, tuli kəlama mübtəla olmuyalım. Hər dürlü xaricə qəzetələrində olan əhvalatlardan hər gün mə’lumat alıyoruz və cümə günlərində də bə’zi qiraətxanalarda, gah-gah da Kütübxaneyi-ÜmumiyiOsmanidə bir qaç saət əyləşib, əhvali-daxiliyyəyi layiqincə mülahizə ediyoruz. Əlhasil, bekar və asudə bir vaxt bulamıyorum ki, həm zatialilərinizə, həm də əhbabdan bə’zisinə bər səbili-ixtisas və iradət ərizənigar olub, lüzumunca izhari-həyat edəyim. Ümidvarım ki, həpsi elm təhsilini başqa bir məhəbbət və məvəddətə tərcih verib, daini mə’füvv buyuralar. Miriş ağa der ki: “Söz çoq, vaqt yoq”. Nə yapalım?! Naxçıvanda təhsil edib məktəbdən qurtarandan sonra müddətlərcə fevt etdiyim fürsətlərin və vaqtların təlafiyi-mafatına burada çalışmalıyım. “Mala yədriku vəla yətrik külləhu”. Məzmununca mümkün olduğu qədər bə’zi əvalimi dərk edib anlamağa və lüzumunca aşina olmağa məcburum; keçdi cəhalət zamanı!.. Gəldi hürriyyət zamanı...
 
@@ -211,7 +211,7 @@ Artıq yenə kəndimizə, kəndi əhvalımıza dair qonuşalım.
 
 *Bən yuxu görmüş bir lalam, aləm isə... (farsca)*
 
-bəni şaşırtdı. Şu vəziyyətlə yaşamağı hiç bir surətdə, hiç bir zaman sevməm, sevəməm. Və sonra təcaribi-tüccariyyəmdən də bana çoq istifadələr olmuşdur. Ən birincisi isə hər şeyə, əvət, hər adi bir şeyə, hətta çürük soğan qabığına belə bir fiyat, bir qiymət vardır. Qiymətsiz bir şey olmaz. Olsa-olsa, Kuhkəmər seyidləri ilə Nəcəf mollalarının məzhəbində, məsləkində olur. Iştə bu qədər!..
+bəni şaşırtdı. Şu vəziyyətlə yaşamağı hiç bir surətdə, hiç bir zaman sevməm, sevəməm. Və sonra təcaribi-tüccariyyəmdən də bana çoq istifadələr olmuşdur. Ən birincisi isə hər şeyə, əvət, hər adi bir şeyə, hətta çürük soğan qabığına belə bir fiyat, bir qiymət vardır. Qiymətsiz bir şey olmaz. Olsa-olsa, Kuhkəmər seyidləri ilə Nəcəf mollalarının məzhəbində, məsləkində olur. İştə bu qədər!..
 
 Doğrusu, həm Hacı Rəsulun məktubunda, həm bənimkindəki əsəfamiz, sıqıntılı sözləriniz və “qələm inca rəsid sər beşikəst!..” kibi mərhəmətpərvərliyiniz mükəmməl bir makina (maşın) təzyiqilə bəni sıqdı, sıqdı və ruhumu, hissiyyatımı parça-parça etdi. Ciddən sizin bu qədər məhviyyətinizə mütəəssif oldum... Bən kəndim o qədər əczaizm bir hal ilə ianə tələbinə qalqışsam, buracıqda bilmədiyim və bildiyim osmanlılardan istədiyim qədər istianə edə bilirim, yə’ni dilənə bilirim.
 
@@ -271,7 +271,7 @@ Sonra kəndimizə dair də bir-iki sətir yazmaq istiyorum.
 
 Keçən gün də uğradım, yenə yoq... Fəqət məsəleyi-ətiqədən bütünbütün vaz keçmənizi təkrar rica edərim... Keçən gün Mirzə Məhəmmədəli xan cənabları ilə müfəssəl surətdə görüşdük. Zati-alilərinə pək ziyadə ərzi-ehtiram ediyorlar... Zeynalabdin Səfvətə gəlincə, onunla da iyirmi gün əvvəl öpüşdük, vidalaşdıq. O, şimdi Təbrizdə, təbii şimdiyə nə vəchlə olursa-olsun, bilmiş olursunuz.
 
-İstanbula dair hiç bir şey yazmaq istəmiyorum. İdareyi-ürfiyyə qalqmış, sükunət və əmniyyət hökmfərma, ciddiyyət və fəaliyyət azacıq görünməyə başlıyor. Ingiltərəyə hey’əti-məxsusə göndəriliyor. Zatən vüquati-hazirəyi siz bə bizimlə bərabər biliyorsunuz, yazmaq fəzlə...
+İstanbula dair hiç bir şey yazmaq istəmiyorum. İdareyi-ürfiyyə qalqmış, sükunət və əmniyyət hökmfərma, ciddiyyət və fəaliyyət azacıq görünməyə başlıyor. İngiltərəyə hey’əti-məxsusə göndəriliyor. Zatən vüquati-hazirəyi siz bə bizimlə bərabər biliyorsunuz, yazmaq fəzlə...
 
 Qaldı kəndim. Kəndimə dair sizə bir məsləhət etmək istiyordum. Öylə bir məsləhət ki, ən lüzumlu və əhəmiyyətlidir. Bən kəndim bə hər hal istədiyim kibi düşünüyorum.
 

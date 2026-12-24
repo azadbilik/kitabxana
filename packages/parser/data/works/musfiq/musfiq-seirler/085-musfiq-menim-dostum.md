@@ -210,7 +210,7 @@ Bu zaman uzaqdan nişan alıb da
 Atınca, vururdum bir yığın ördək.
 Lakin qaban ovu qorxuludur pək.
 Canım, indi nə var? Gecə-gündüz iş,
-Insan iş əlindən cəzana gəlmiş.
+İnsan iş əlindən cəzana gəlmiş.
 Baş, beyin yorulur. Hər yerdə iclas
 Çağrılır, qurulur hər yerdə iclas.
 İclasdan nə çıxar, iş gərək, canım!..

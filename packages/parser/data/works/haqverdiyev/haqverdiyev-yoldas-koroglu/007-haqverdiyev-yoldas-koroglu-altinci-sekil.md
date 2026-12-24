@@ -76,7 +76,7 @@ elə tək qoyunum gedibdir. Qalanını da hesaba gətirmirəm.
 
 **Hacı Novruz**. Sən, mən əlimizi yanımıza salıb oturanda, onun axırı olarmı?
 
-**Hacı Bayram**. Ay camaat, ahımınız dünya görmüş adamlarsınız. Bundan qabaq sərdarlar, qubernatorlar, naçalniklər görmüşük, hamısı böyük yarananlar. Adam baxanda bağrı yarılırdı. Onlar getdilər, müsavat hökuməti gəldi. İş başında bəylər, xanlar əyləşdilər ki, hər biri bir ocağın nəsli idi. İndi görün bizim hökumət kİmdir? Uçitel Mirzə Həsən, kor İsrafilin oğlu qotur Salman, adını da Koroğlu qoyub, mənim nökərim Əhməd. Bunlardan, canım, hökumət olmaz. Bir neçə gün ağalıq elərlər, sonra görərsən Nikolayın qoşunu daldan çıxdı, hamısını vurdu dağıtdı.
+**Hacı Bayram**. Ay camaat, ahımınız dünya görmüş adamlarsınız. Bundan qabaq sərdarlar, qubernatorlar, naçalniklər görmüşük, hamısı böyük yarananlar. Adam baxanda bağrı yarılırdı. Onlar getdilər, müsavat hökuməti gəldi. İş başında bəylər, xanlar əyləşdilər ki, hər biri bir ocağın nəsli idi. İndi görün bizim hökumət kimdir? Uçitel Mirzə Həsən, kor İsrafilin oğlu qotur Salman, adını da Koroğlu qoyub, mənim nökərim Əhməd. Bunlardan, canım, hökumət olmaz. Bir neçə gün ağalıq elərlər, sonra görərsən Nikolayın qoşunu daldan çıxdı, hamısını vurdu dağıtdı.
 
 **Hacı Novruz**. Deməli, sən bu yolda pul verməyəcəksən?
 

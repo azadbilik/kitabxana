@@ -14,4 +14,4 @@ status: DRAFT
 Doluxsunub əlləriylə üz tutar,
 Heç deməz ki, yarım mənə üz tutar.
 Ağ alnında oynar incə qırışlar,
-Sanaram ki, sərilmİŞ süd üz tutar.
+Sanaram ki, sərilmiş süd üz tutar.

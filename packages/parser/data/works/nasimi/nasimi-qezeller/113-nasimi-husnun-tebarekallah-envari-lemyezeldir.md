@@ -26,7 +26,7 @@ Cənnətdə gərçi həqdən balü mey oldu və’də,
 Lə’lin gərək mana kim, həm meyü həm əsəldir.
 
 Ey badeyi-səqahüm lə’li-ləbin şərabı,
-Ikrah edən bu meydən içdigi əkşi xəldir.
+İkrah edən bu meydən içdigi əkşi xəldir.
 
 Mehrin odunda şol kim, pak olmadıvü xalis,
 Qəlbi qəşidir anın, üzü qara zəğəldir.

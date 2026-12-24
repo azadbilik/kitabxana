@@ -45,7 +45,7 @@ Ağam kani-şücaətdi.
 “Kaf” – “kun” ilə tutub qərar,
 “Lam” – lal, necə hesab verər,
 “Mim” – möminə yol göstərər,
-Ismi-paki Məhəmməddi.
+İsmi-paki Məhəmməddi.
 
 “Nun” – nida eylər hər zaman,
 “He” – hamıya yetər fərman,

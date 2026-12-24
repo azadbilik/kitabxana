@@ -27,7 +27,7 @@ Məni səndən ayıranın başına,
 Görüm tari bir daş sala, bir belə.
 
 Şer, ile men səni qoymaram, zalım,
-Istəsən molladan hökmünü alım,
+İstəsən molladan hökmünü alım,
 Sən menim mülkümsən, sən mənim malım,
 Var əlimdə bir qəbalə, bir belə.
 

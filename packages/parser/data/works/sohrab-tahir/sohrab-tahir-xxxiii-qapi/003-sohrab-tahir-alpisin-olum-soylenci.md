@@ -50,7 +50,7 @@ Aldı bütün güclərimi əlimdən,
 
 Turq düşündü, bu da yeni oyundur,
 Bu bicləmə düyün üstən düyündür,
-Incəliklə sancaqlanmış bir dondur,
+İncəliklə sancaqlanmış bir dondur,
 Çağırsalar, get, heç nəyi gözləmə.
 
 Sərtüz, Turpar çapa-çapa gəldilər,
@@ -87,7 +87,7 @@ Pərt olarsan yarı yoldan qayıtsan.
 Dedi: – Məni danlamayın bir belə,
 Mən Başevdə düşəcəyəm əngələ,
 Turana yox, verin məni Parselə,
-Inanırlar onlar mənə çox hələ,
+İnanırlar onlar mənə çox hələ,
 Pərt olarsan yarı yoldan qayıtsan.
 
 Turpar dedi: – Sənə yaddır bu varlıq,
@@ -136,5 +136,5 @@ Acı sözlər dustaqlığa atıldı,
 Gözəl imiş, dadlı imiş yaşayış,
 Tanrıların evi imiş dolanış,
 Yaşmaq tutmur daha Turqda yaranış,
-Insanlarda artır dözüm, dayanış,
+İnsanlarda artır dözüm, dayanış,
 Ölür, ölmək istəyəndə tanrılar.

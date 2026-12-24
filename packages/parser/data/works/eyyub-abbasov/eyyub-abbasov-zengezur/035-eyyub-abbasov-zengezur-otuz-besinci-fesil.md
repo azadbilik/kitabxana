@@ -73,7 +73,7 @@ Karo kefini pozmadı. Əksinə, gülə-gülə:
 
 – Sən mənim olacaqsan, geci-tezi var, - deyə çarpayıda uzandı.
 
-Aşot Siranuşun pul kimi qızarmış halda otaqdan çıxdığını gördü. Ona heç bir söz demədən, Karonun yanına gəldi. Karo üzünü çevirib ona baxdı. Aşot irişə-irİŞə soruşdu:
+Aşot Siranuşun pul kimi qızarmış halda otaqdan çıxdığını gördü. Ona heç bir söz demədən, Karonun yanına gəldi. Karo üzünü çevirib ona baxdı. Aşot irişə-irişə soruşdu:
 
 – Karo Hamparsumyan ağa, danışdın?
 

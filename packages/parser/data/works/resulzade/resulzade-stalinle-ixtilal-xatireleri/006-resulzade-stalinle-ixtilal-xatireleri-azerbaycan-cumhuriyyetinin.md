@@ -30,7 +30,7 @@ edilə biləcək adi bir otağı deyildi. Bayağı bir mətbəx idi. Alt qatda g
 qaranlıq bir mətbəx otağı. Yeri asfalt olan bu otaqda yataq və ümumiyyətlə, mebel
 namına heç bir Şey yoxdu. Üstümüzə üzərimizdəki yay paltosunu çəkə bilsək də
 altımıza döŞəyəcək bir Şeyimiz yox idi.
-Ilk düŞüncəmiz quru asfalt üzərində yatmamaq üçün bir çarə aramaq idi.
+İlk düŞüncəmiz quru asfalt üzərində yatmamaq üçün bir çarə aramaq idi.
 Qaryola-filan (çarpayı) aramaq əbəsdi. Mən də, arkadaŞ Abbasqulu da çarlıq
 dövrünün həbsxanalarını boylamıŞ adamlar idik. O zaman da asfalt zəmin üzərinə
 yataqlarımızı sərər, eləcə yatardıq. Fəqət indi sərəcək yataq da yoxdu. Qardiyanlara
@@ -46,12 +46,12 @@ Cəlladlığı ilə hər tərəfə qorxu təlqin edən Pankratov kimi birisinin 
 bulunduğu “Osobı otdel” həbsxanasındakı müqəddəratımız hər kəsi əndiŞədə
 buraxır və mümkün olacaq hər cür fənalıqları önləmək üçün hər kəs əlindən gələn
 təsiri-icradan geri qalmırmıŞ.
-Mətbəxdə bulunduğumuz üçüncü və dördüncü günü idi. Ilk dəfə olaraq
+Mətbəxdə bulunduğumuz üçüncü və dördüncü günü idi. İlk dəfə olaraq
 xarici aləmlə bir növ təmas hasil oldu. Bizi tutulduğumuz yerdən Bakıya qədər
-ötürən birisi vardı. Ismini Zərgər deyə qeyd edəcəyim bu adam əskidən Bakının
-baŞ caddələrindən birində zərgər mağazası tutardı. Indi bolŞeviklərin özəl (xüsusi)
+ötürən birisi vardı. İsmini Zərgər deyə qeyd edəcəyim bu adam əskidən Bakının
+baŞ caddələrindən birində zərgər mağazası tutardı. İndi bolŞeviklərin özəl (xüsusi)
 iŞlərinə xidmət edən bir vəzifədədir. Ümumi əfkar onu “bolŞevik casusu” deyə
-tanıyır. Indi bu “casus” bizi mətbəxdə ziyarət edir. Məqsədi bizdən bir
+tanıyır. İndi bu “casus” bizi mətbəxdə ziyarət edir. Məqsədi bizdən bir
 “rekomendasiya” almaqdır. iəhərdə hər kəs onu bizə qarŞı pis rəftar etməklə
 ittiham edirmiŞ. Halbuki bizimlə nə qədər yaxŞı rəftar etdiyinə Şəxsən biz Şahidik.
 Həm də buraya bir neçə gün sonra sərbəst buraxılacağımızı muŞtuluqlamaq üçün
@@ -74,22 +74,22 @@ gətirilməsinə qərar vermiŞdir. Burada isə həyatı əmniyyət altındadır
 xüsusda əmin olmasını və həyəcana düŞməməsini tövsiyə edirik”.
 Bu xəbər mətbəxə gələn yeni “müsafir”lərin anlatdıqlarını təsdiq
 mahiyyətində idi. Əski Zərgərin əldə etmək istədiyi “hüsni-hal vəsiqəsi” də
-bununla bağlı olacaqdı. Sonralar öyrəndiyimə görə bu günlərdə Iran məŞrutə
+bununla bağlı olacaqdı. Sonralar öyrəndiyimə görə bu günlərdə İran məŞrutə
 hərəkatında mənimlə bərabər çalıŞdığım Heydər xan Əmioğlunun da böyük bir
 əlaqəsi olmuŞdur.
-Heydər xan Iranın ən yaxın tarixində mühüm rol oynamıŞ qafqazlılardan
-biridir. O, Iran məŞrutəçiləri arasında “Heydər xan Bombi” (Bombaçı Heydər xan)
+Heydər xan İranın ən yaxın tarixində mühüm rol oynamıŞ qafqazlılardan
+biridir. O, İran məŞrutəçiləri arasında “Heydər xan Bombi” (Bombaçı Heydər xan)
 deyə məŞhurdur. Vaxtilə Tehranda Qacarlardan Məhəmməd Əli Şahın baŞ naziri
 məŞhur irticaçı Əminüddövləni öldürən fədai Abbas ağaya bombanı verən o idi;
 bunun kimi Təbrizdə yenə məŞrutiyyət mücadilələri əsnasında Şah tərəfdarı,
 məŞhur irticaçı iücaüddövləni poçt ilə göndərdiyi bir “cəhənnəm makinası” ilə
 partladan da odur. Bir terrorist və bir inqilabçı olaraq onun mücahidlər üzərində
-dərin bir nüfuz və təsiri vardı. O zaman Iran inqilab hərəkatlarında Şah tərəfdarı
+dərin bir nüfuz və təsiri vardı. O zaman İran inqilab hərəkatlarında Şah tərəfdarı
 əski rejimlərə qarŞı mücadilədə yerli tərəqqipərvər və məŞrutiyyətçilərə yardım
 üçün gələn qafqazlı ünsürlərlə yaxından əlaqəsi olan bu Heydər xan indi Bakıda
-olur və baŞındakı bir qrup mücahidlərlə Iran hərəkatlarına iŞtirakla əlaqədar bəzi
+olur və baŞındakı bir qrup mücahidlərlə İran hərəkatlarına iŞtirakla əlaqədar bəzi
 kombinasiyalar düŞünürmüŞ. Mənim tutularaq Bakıya gətirildiyimi xəbər alınca,
-Irandakı məŞrutiyyət hərəkatı zamanı yaranmıŞ dostluq naminə həmən hərəkətə
+İrandakı məŞrutiyyət hərəkatı zamanı yaranmıŞ dostluq naminə həmən hərəkətə
 keçmiŞ, baŞda dr. Nəriman olmaq üzrə Sovet Azərbaycanının bütün nüfuzlu
 Şəxslərinə baŞ vuraraq, “Məmməd Əminin baŞından bir tük belə əskik
 olmamalıdır!” demiŞdi.
@@ -129,7 +129,7 @@ mərkəzi olan Bakıda neft qıtlığı üzündən qənaət olsun deyə adətən
 yandırılmaz). Bu yolun çox da yabançısı deyildim. Bir dəfə yenə bu koridorla
 Pankratovun hüzuruna aparılmıŞdım. Burada bir heyət məni istintaq etmiŞdi. Hiss
 etdim ki, yenə Pankratovun yanına aparılıram.
-Gəldik. Elə buradır. Iki həftə əvvəl istintaq edildiyim otaq. Gözətçi qapını
+Gəldik. Elə buradır. İki həftə əvvəl istintaq edildiyim otaq. Gözətçi qapını
 açdı. Girdim. Masanın arxasında ayaq üstə duran Pankratovun yanında uca boylu
 Qızıl Ordu uniformasında birisi mənə diqqətlə baxır.
 Zabit məni qarŞılamaq məqsədilə iki addım irəli gəldi, əlini uzadaraq:
@@ -207,10 +207,10 @@ bilməzsinizmi? - cavabını verdim.
 Stalin mənalı bir baxıŞla üzümə baxdı... Bu baxıŞda rus xalqının ruhiyyatını
 mən daha yaxŞı bilirəm, deyən ifadə vardı. Stalin bir ləhzə düŞündükdən sonra
 mövzunu dəyiŞdirdi.
-- YaxŞı, dedi, - olan olub, keçən keçib. Indi nə düŞünürsünüz, ondan
+- YaxŞı, dedi, - olan olub, keçən keçib. İndi nə düŞünürsünüz, ondan
 danıŞaq.
 - Sizin, - dedim, - burada Pankratovun bu masası baŞında bir heyət məni
-istintaq edirdi. Istintaqı idarə edən müstəntiq, fəhlədən yetiŞmə bir gənc idi.
+istintaq edirdi. İstintaqı idarə edən müstəntiq, fəhlədən yetiŞmə bir gənc idi.
 Məndən soruŞurdu.
 - Dağlarda dolaŞırdınız, orada yaxalandığınız zaman nə düŞünürdünüz? -
 deyə məndən cavab gözləyirdi. Ona:
@@ -271,7 +271,7 @@ Belə ha, demək bu gediŞ “xərclənmə” gediŞi deyilmiŞ!..
 
 **Xüsusi otaq**
 
-Iki-üç saat sonra gözətçi təkrar gəldi. “ƏŞyanızı yığın, yoldaŞ Pankratov Sizi
+İki-üç saat sonra gözətçi təkrar gəldi. “ƏŞyanızı yığın, yoldaŞ Pankratov Sizi
 münasib bir otağa köçürmək haqqında əmr verdi”, - deyir.
 Mətbəxdəki dostlarıma təkrar bir hüzn və əndiŞə gəlir. Bu hiylə olmasın
 deyə düŞündükləri üzlərinin ifadəsindən, gözlərinin baxıŞından bəllidir. Mən

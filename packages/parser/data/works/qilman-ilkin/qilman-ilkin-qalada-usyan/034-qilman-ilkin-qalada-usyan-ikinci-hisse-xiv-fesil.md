@@ -104,7 +104,7 @@ Məhəmməd özü ilə gətirdiyi bağlamanı göstərib Veysəl kişiyə dedi:
 
 – Bu mənim bacımdır, ona çatdırarsan... Adamları isə soyanın kim olduğunu mən sizə göstərərəm. Onu yerin dibindən də olsa tapıb çıxaracağam...
 
-O, qaranlıq həyətə çıxdı. Yenicə əsməyə başlayan xəfif küləkdən ağacların kəllələri tərpənirdi. Məhəmməd həyət qapısını açıb,  küçəyə çıxmaq istəyəndə yaxınlıqda bir-birinin dalınca iki güllə açıldı. Onun səsi sakit gecədə yatmış şəhərin üzərində ildırım kimi şaqqıldadı. Bunun ardınca boğuq hənirtilər eşidildi. Məhəmməd qapını örtüb, içəri tərəfdən arxasını ona dayadı. Güllə səsinə hövlnak içəridən çıxan Veysəl kİŞi özünü tez Məhəmmədə çatdırdı.
+O, qaranlıq həyətə çıxdı. Yenicə əsməyə başlayan xəfif küləkdən ağacların kəllələri tərpənirdi. Məhəmməd həyət qapısını açıb,  küçəyə çıxmaq istəyəndə yaxınlıqda bir-birinin dalınca iki güllə açıldı. Onun səsi sakit gecədə yatmış şəhərin üzərində ildırım kimi şaqqıldadı. Bunun ardınca boğuq hənirtilər eşidildi. Məhəmməd qapını örtüb, içəri tərəfdən arxasını ona dayadı. Güllə səsinə hövlnak içəridən çıxan Veysəl kişi özünü tez Məhəmmədə çatdırdı.
 
 – Gözlə, – dedi, – yəqin ki, soldatlardır, görəsən yenə nə fikirləri var. Belə qarışıqda göz-qulaq ol, dolaşa bilərsən. Gedək içəri. Məhəmməd içəri keçmək istəmədi. Veysəl kişiyə də dedi ki, evə keçib qapını bağlasın.
 

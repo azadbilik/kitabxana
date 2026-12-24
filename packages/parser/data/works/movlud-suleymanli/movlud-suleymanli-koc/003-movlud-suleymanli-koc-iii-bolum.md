@@ -330,7 +330,7 @@ Kişi Bəkili qucaqlamaqdan özünü güclə saxladı:
 
 -Oğul, bağışla, Qarakəllə kökünnən döyülsən? Olmasan da, bizi dost bil.
 
-Bəkil ürəyi uçmaq istəyənəcən yüngülləşdi. Başını qaldırdı, gözlərinəcən qan çəkmİŞdi, ona görə də gözlərində gilələnmiş göz yaşı qırmızıya çaldı. Səsi yüz yerindən titrəyə-titrəyə:
+Bəkil ürəyi uçmaq istəyənəcən yüngülləşdi. Başını qaldırdı, gözlərinəcən qan çəkmişdi, ona görə də gözlərində gilələnmiş göz yaşı qırmızıya çaldı. Səsi yüz yerindən titrəyə-titrəyə:
 
 -Qarakəllə Göyüşün oğluyam, -dedi.
 

@@ -38,7 +38,7 @@ Uğurellə Təbət lap yaxındır,
 Bizim toplum yarı-yarı qadındır,
 Yel də qapar yiyəsizdən nə gəldi.
 
-Ilk vuruşda Sayan ağır yaralı,
+İlk vuruşda Sayan ağır yaralı,
 Qan itirib, üzü, gözü saralıb,
 Tantan ondan çox-çox düşüb aralı,
 Yel də qapar yiyəsizdən nə gəldi.
@@ -57,7 +57,7 @@ Gözlərində sanki şimşək çaxırdı,
 Yel də qapar yiyəsizdən nə gəldi.
 
 Çinellilər eşitdilər Tunq gəlib,
-Ilk vuruşda acıqandan yüz ölü,
+İlk vuruşda acıqandan yüz ölü,
 Hamı Tunqu yenilməyən güc bilir,
 Bir qılıncla neçəsini tən bölür,
 “Qaçaq-qaçaq, gözü qanlı Tunq gəlir”,
@@ -90,10 +90,10 @@ Yel də qapar yiyəsizdən nə gəldi.
 Al, bu oxdur, bu biridir, bu dördü,
 Yüzbaşının döş-başını ox örtür,
 – Get, sonevdə danışarsan nə gördün,
-Indi dayan səni görüm yanpörtü,
+İndi dayan səni görüm yanpörtü,
 Yel də qapar yiyəsizdən nə gəldi.
 
-Iki yerə parçalanır yüzbaşı,
+İki yerə parçalanır yüzbaşı,
 Sonra yerdə dığırlanır boş başı,
 Sonra göydə lapdan bir səs dolaşır:
 “Qaçın bitdi Tunqla quldur savaşı”,

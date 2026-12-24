@@ -44,34 +44,34 @@ Sevgi birdən gəlir,-demə!, Yalandır.
 ***
 
 Ancaq Ağüz bilməyirdi Başevdə
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 Elçiçək də gizli onu sevirdi,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 O, Ağüzü hərdən gizli güdürdü,
 Gizlicədə hərdən mahnı ötürdü,
 Ova çıxıb yal-yamacda itirdi,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 Bəyənmişdi özlüyündə Ağüzü,
 Tək gəzirdi boylan-boylan dağ-düzü,
 Götür-qoyla arayırdı hər sözü,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 Deyirdilər, Elçiçəklə Minbaşı
 Yaman-yaman bir-birinə yaraşır,
 Öz sevgisi, öz yolu var hər yaşın,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 Eşitmişdi, inanmışdı bu sözə,
 Vurulmuşdu gizli-gizli Ağüzə,
 Çəkilmişdi üz-gözündən bər-bəzək,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 Bu sevginin önü varsa sonu yox,
 Bu sevginin yolu varsa yönü yox,
 Bu sevginin gecəsi çox, günü yox,
-Ilk sevginin güzgüsüdür soluqluq.
+İlk sevginin güzgüsüdür soluqluq.
 
 ***
 
@@ -156,10 +156,10 @@ Qızçiçəyəm, görünmürəm gözə mən,
 
 Mən Bacarın sevgisiyəm, sonası,
 Tuncər ilə Qarçiçəyin anası,
-Iki varlıq arasının durnası
+İki varlıq arasının durnası
 İkiləşmə, yıxar səni ikilik.
 
-Iki tanrı arasında tutuğam,
+İki tanrı arasında tutuğam,
 Alt, Üst yerin ikisindən qopuğam,
 Dolanışdan dolanışa atığam,
 İkiləşmə, yıxar səni ikilik.

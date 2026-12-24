@@ -58,7 +58,7 @@ Dedi: "Fərhad adlı bir cavan vardır,
 Usta mühəndisdir, bir sənətkardır.
 
 Həndəsə elmində xariqə saçar,
-"Məcəsti", Iqlidis sirrini açar.
+"Məcəsti", İqlidis sirrini açar.
 
 Biz Çində onunla yaşıd olmuşuq,
 Bir yerdə oxuyub yaşa dolmuşuq.
@@ -154,7 +154,7 @@ Dərdindən ah çəkdi orda bir kərə,
 Xəstə adam kimi yıxıldı yerə.
 
 Torpağın üstündə çox yuvarlandı,
-Ilantək qıvrıldı, alışdı, yandı.
+İlantək qıvrıldı, alışdı, yandı.
 
 Şirin gördü Fərhad oldu biqərar,
 Tordan uçmuş quştək onun qəlbi var.
@@ -163,7 +163,7 @@ Ona yenə sözlə elədi çara,
 Sözlə saldı onu yenidən tora.
 
 Dedi: "Qulaq as, ey bilici ustad!
-Istəyimi doğrult, məni eylə şad.
+İstəyimi doğrult, məni eylə şad.
 
 Bir eşit, gör nədir könlümdən keçən,
 Bu dərdli qəlbimə şadlıq gətir sən.

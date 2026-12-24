@@ -542,7 +542,7 @@ Bən əlimdən gələni yapdım, tədabiri-hərbiyyədə zənnimcə qusur etməd
 
 Rusiya ilə müharibəmiz ibtida Gürcüstanı himayə haqqı üzündən başladı İngilislər vasiteyi-müsalihə olub şu birinci müharibə Gülüstan əhdnaməsi ilə xitam buldu. Bu əhdnamə ilə Şirvan, Şəki, Gəncə, Qarabağ, Muğan, Talış əlimizdən getdi.
 
-Bundan sonra ağlımızı başımıza yığacağımıza, xəlifeyi-müslimin min Sultan Mahmud Osmaninin təcəddüdat və tənzi tənzimati-mülkxiyyəsindən sindən ibrət alaraq ümuri-daxiləmizin islahı ilə məşğul olacağımıza biz o zati-aliqədr ilə müharibəyə girİŞdik. Bu üzdən də Kürdüstan ilə İraqın qismi-ə’zəmini qaib etdik.
+Bundan sonra ağlımızı başımıza yığacağımıza, xəlifeyi-müslimin min Sultan Mahmud Osmaninin təcəddüdat və tənzi tənzimati-mülkxiyyəsindən sindən ibrət alaraq ümuri-daxiləmizin islahı ilə məşğul olacağımıza biz o zati-aliqədr ilə müharibəyə girişdik. Bu üzdən də Kürdüstan ilə İraqın qismi-ə’zəmini qaib etdik.
 
 Bu keşməkəşdən hənuz xilas olmuşduq ki, üləma və müctəhidimizmiz qələyani-təəssübə gəlib bizi ruslarla ikinci müharibəyə məcbur eylədi
 

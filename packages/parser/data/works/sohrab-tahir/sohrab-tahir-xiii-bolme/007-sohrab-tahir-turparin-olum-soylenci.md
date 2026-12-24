@@ -63,6 +63,6 @@ Son qoyaram, sonsuz yalan, böhtana,
 Dadsız, rəngsiz, iysiz, zəhər böhtandır.
 
 Böyüdərəm, nəvəm çatar şahlığa,
-Iran, Turan bir gün yetər şadlığa,
+İran, Turan bir gün yetər şadlığa,
 Şah bazarda ta qoyulmaz satdığa,
 Dadsız, rəngsiz, iysiz, zəhər böhtandır.

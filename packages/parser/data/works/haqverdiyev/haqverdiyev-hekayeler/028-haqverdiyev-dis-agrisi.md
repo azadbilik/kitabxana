@@ -33,7 +33,7 @@ Bir nəfər maraldan nağıl edirdilər. Ələhdəhü ələlravi-vəbalı nağı
 
 *Palçıqdan qayırmışlar, yaxşı qayırmışlar.*
 
-ki, o da fürsəti fövt eləməzdi. Iranda çox bikar gəzəndən sonra baxır, görür ki, siğəxanalar sahiblərinə çoxlu mənfəət verirlər. Ancaq onu dayandıran bir məsələ idi. Baxırdı hər siğəxanada bir nəfər müəllim, axund əyləşib, gələnlərə siğə oxuyur. Maral molla da deyildi. Sonra görür ki, burada mollalıq artıq gərək deyil. Tək bunu bilmək kifayətdir:
+ki, o da fürsəti fövt eləməzdi. İranda çox bikar gəzəndən sonra baxır, görür ki, siğəxanalar sahiblərinə çoxlu mənfəət verirlər. Ancaq onu dayandıran bir məsələ idi. Baxırdı hər siğəxanada bir nəfər müəllim, axund əyləşib, gələnlərə siğə oxuyur. Maral molla da deyildi. Sonra görür ki, burada mollalıq artıq gərək deyil. Tək bunu bilmək kifayətdir:
 
 “Müttətuhü nəfsi binəfsikə, – qəbiltu!”. Vəssalam. Bu sözlər deyiləndən sonra qız olur siğə eləməyə gələnin halalca malı.
 
@@ -45,9 +45,9 @@ Maral savadlı idi. Təbi-şeri də vardı.
 
 Bunun nəticəsi olaraq, küçələr yetimlərlə dolacaq. Cəhənnəmə dolsun. Yetimə nə var? Dəyirmanın navından salarsan, donquzluğundan diri çıxar. Yetimin üzü daşdan bərk olar. Burnunun fırtığını yeyib böyüyəcək.
 
-Bir neçə müddət maral bu işə məşğul oldu. Axırda İran polis adamlarının dəqiqədə bir yol gələnlərinin, “müftə” istifadə edənlərinin əllərindən təngə gəlib, siğəxananı bağlayıb, ağ əmmaməni ala-bəzək əmmaməyə döndərib mərsiyəxan sifəti ilə Qafqaza gəlir. Neçə il kəmalimüvəffəqiyyətlə rövzəxanlıq eləyir. Axırda doqquz yüz beşinci ilin inqilabı düşür. Hər yerdə mətbuat işləri başlayır genişlənməyə. Camaatın təvəccöhü yavaş-yavaş mollalardan dönür. Maral o saat bunun gələcəyini görür. Əmmaməni yerə qoyub ziyalılarla yaxınlaşıb əl qoyur qəzetlərə, zamanaya müvafiq əşar yazmağa. Bununla hüsni-rəğbət və şöhrət qazanır. Bir az keçir. Iran inqilabı başlanır. Səttar xan, Bağır xan, Yefrəm xan, nəmənə xan, nəstə xan... Maral başlayır patrontüfəng ticarətinə. Söz yox ki, burada da filan qədər para qazanır. Axır hökumət bunu tutub sürgün edir. Maral sürgündə də bikar durmur. Bir dənə baqqal dükanı açıb əyləşir.
+Bir neçə müddət maral bu işə məşğul oldu. Axırda İran polis adamlarının dəqiqədə bir yol gələnlərinin, “müftə” istifadə edənlərinin əllərindən təngə gəlib, siğəxananı bağlayıb, ağ əmmaməni ala-bəzək əmmaməyə döndərib mərsiyəxan sifəti ilə Qafqaza gəlir. Neçə il kəmalimüvəffəqiyyətlə rövzəxanlıq eləyir. Axırda doqquz yüz beşinci ilin inqilabı düşür. Hər yerdə mətbuat işləri başlayır genişlənməyə. Camaatın təvəccöhü yavaş-yavaş mollalardan dönür. Maral o saat bunun gələcəyini görür. Əmmaməni yerə qoyub ziyalılarla yaxınlaşıb əl qoyur qəzetlərə, zamanaya müvafiq əşar yazmağa. Bununla hüsni-rəğbət və şöhrət qazanır. Bir az keçir. İran inqilabı başlanır. Səttar xan, Bağır xan, Yefrəm xan, nəmənə xan, nəstə xan... Maral başlayır patrontüfəng ticarətinə. Söz yox ki, burada da filan qədər para qazanır. Axır hökumət bunu tutub sürgün edir. Maral sürgündə də bikar durmur. Bir dənə baqqal dükanı açıb əyləşir.
 
-On yeddinci ilin inqilabında vətənə qayıdıb hamını inandırır ki, o əsla ticarət etmirdi. Onun çalışmağı ancaq İran inqilabçılarına müavinət göstərmək idi. Irana göndərdiyi əslihə təşkilat malı idi və bunun üstündə də sürgün edilmişdi. Beləliklə, özünü menşeviklər partiyasına soxur. Sonra kələyinin üstü açılıb partiyadan qovurlar. Qafqazda qala
+On yeddinci ilin inqilabında vətənə qayıdıb hamını inandırır ki, o əsla ticarət etmirdi. Onun çalışmağı ancaq İran inqilabçılarına müavinət göstərmək idi. İrana göndərdiyi əslihə təşkilat malı idi və bunun üstündə də sürgün edilmişdi. Beləliklə, özünü menşeviklər partiyasına soxur. Sonra kələyinin üstü açılıb partiyadan qovurlar. Qafqazda qala
 
 *Ruhanilər kəbin və siğə etdikləri zaman bu duanı oxuyardılar.*
 
@@ -85,7 +85,7 @@ Bu xəbəri eşidib Hacı Rüstəm evi böyük oğluna tapşırıb birbaş Təz�
 
 Ərizə verib həm ev yeri, həm bağ yeri alıb qayıtdı vətənə. Burada satmalını satıb, aparmalını götürüb, köç-külfətini yığışdırıb köçdü Təzəşəhərə.
 
-O vaxtdan orada sakİndir; yaxşı dövlət qazanıb Məkkəyə gedib.
+O vaxtdan orada sakindir; yaxşı dövlət qazanıb Məkkəyə gedib.
 
 Mən görəndə yaşı həştadı addamışdı. Camaat arasında da böyük etibar sahibi idi.
 

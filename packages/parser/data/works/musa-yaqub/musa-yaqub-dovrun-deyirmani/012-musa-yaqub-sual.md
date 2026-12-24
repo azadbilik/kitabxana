@@ -12,14 +12,14 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1852-Dovrun_Deyirmani-Poemalar-Shiirler-Musa_Yaqub-Baki-2012-576s.pdf#page=213
 status: DRAFT
 ---
-Akademik Ibrahim Quliyev üçün
+Akademik İbrahim Quliyev üçün
 
 1940 - cı illər. Bolşevik qəzəbinə düçar olmuş
 Səid həkim də Sibirdə sürgün həyatı keçirir.
 Adəti üzrə, bu gün də köhnə radiosunu
 qurdalayır, lap uzaq ellərdən muğamat
 konsertini tutur. Muğam səsləndikcə Səid həkim
-kövrəlir, ağlayır. Yenə 5 yaşlı oğlu Ibrahim
+kövrəlir, ağlayır. Yenə 5 yaşlı oğlu İbrahim
 atasının üstünə atılır:
 
 – Ata! Niyə ağlayırsan? Heç olmasa bu dəfə

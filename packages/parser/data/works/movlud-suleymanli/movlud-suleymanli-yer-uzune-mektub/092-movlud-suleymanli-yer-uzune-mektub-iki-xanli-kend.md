@@ -16,9 +16,9 @@ status: DRAFT
 
 1971-ci il)
 
-Belə deyirlər ki, bir kəndin iki xanı varmış. Indi görün, nece olar iki xanlı kənd. Bu xanın birinin adı Usub ağaymış, birinin adı Cabbar xan. Qurd deyərlər, ağız-ağıza yatar, bunlar da elə göz-gözə yatarlarmış. Bir-birinin ağzından gözlərini çəkməzmiş ki, görsün kimin ağzından nə keçdi. Görənnən göz kirəsi, deyənnən söz kirəsi istəyərlərmiş. Kənddə deyərdilər: əkinnən gələn xeyir Cabbarnan Usubun, gedən kasıbın. Payları artıq düşdüyündən günlərin birində Usub ağa vurub Cabbarı Süleymanlı
+Belə deyirlər ki, bir kəndin iki xanı varmış. İndi görün, nece olar iki xanlı kənd. Bu xanın birinin adı Usub ağaymış, birinin adı Cabbar xan. Qurd deyərlər, ağız-ağıza yatar, bunlar da elə göz-gözə yatarlarmış. Bir-birinin ağzından gözlərini çəkməzmiş ki, görsün kimin ağzından nə keçdi. Görənnən göz kirəsi, deyənnən söz kirəsi istəyərlərmiş. Kənddə deyərdilər: əkinnən gələn xeyir Cabbarnan Usubun, gedən kasıbın. Payları artıq düşdüyündən günlərin birində Usub ağa vurub Cabbarı Süleymanlı
 
-öldürür... Cabbarın adamları yasa ağıçı aparmaq istəyirlər. Elə həmin kəndin də bir ağı deyəni varmış, gəlib onu yasa aparırlar. Ağıçı arvadın bir qısqanc əri varmış, toyda da qısqanarmış, yasda da. Kişinin həm də Usub ağadan da, Cabbar xandan da zəhləsi gedirmiş. Istəyir, gələnlərə yox desin, arvada izin verməsin. Yenə eldən-obadan ayıbdı, deyir, razılaşır. Amma arvadına tapşırır ki, dediklərinə fikir ver, artıq-əskik bir şey desən özünnən küs. Nə isə, arvadı ağıçı kimi, özü də elə belə, arvadın yanıyla, gedirlər Cabbar xanın yasına. Arvad başlayır ağı deməyə.
+öldürür... Cabbarın adamları yasa ağıçı aparmaq istəyirlər. Elə həmin kəndin də bir ağı deyəni varmış, gəlib onu yasa aparırlar. Ağıçı arvadın bir qısqanc əri varmış, toyda da qısqanarmış, yasda da. Kişinin həm də Usub ağadan da, Cabbar xandan da zəhləsi gedirmiş. İstəyir, gələnlərə yox desin, arvada izin verməsin. Yenə eldən-obadan ayıbdı, deyir, razılaşır. Amma arvadına tapşırır ki, dediklərinə fikir ver, artıq-əskik bir şey desən özünnən küs. Nə isə, arvadı ağıçı kimi, özü də elə belə, arvadın yanıyla, gedirlər Cabbar xanın yasına. Arvad başlayır ağı deməyə.
 
 Gül açıbdı, “Dəmilər” in çiçəyi,
 

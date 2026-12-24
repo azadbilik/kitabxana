@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Ey nazənin, ərin salam söylədi,
 Hayıfsan bisahib qalma, Sənəm, gəl.
-Inan sənsən bu ellərin gözəli,
+İnan sənsən bu ellərin gözəli,
 Məcnunu çöllərə salma, Sənəm, gəl.
 
 Bu bir gözəl tərlan kimin yarıdı,

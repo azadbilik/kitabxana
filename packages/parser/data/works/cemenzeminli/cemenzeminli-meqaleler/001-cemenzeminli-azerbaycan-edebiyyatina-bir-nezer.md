@@ -60,7 +60,7 @@ inkişaf etdiyini qeyd edir və Vaqifdən əvvəl Xətayi, Füzuli, Məsihi, Qö
 
 Professor Kize, Mirzə Kazım bəy tərəfindən 1851-ci ildə Peterburqda təb etdirilən mənsur “Dərbəndnamə” ilə Füzulinin mənzumələrini Azəri ədəbiyyatının ən qədim məhsulu iddia etməkdədir.
 
-Türk ədəbiyyatı alimlərindən Köprülüzadə Məhəmməd Fuad isə daha da qədim məhsullar arayır. Köprülüzadəcə, ilk Azəri şairi olmaq üzrə tanınan böyük mütəsəvvif Şeyx Izzəddin Pur Həsən Əsfərayidir ki, səkkizinci əsri-hiçrin ilk illərində yaşayıb, Dövlətşah bin Əlaəddövlə Bəxtşah əl-Qazi əl-Səmərqəndi bu zatın türkcə və farsca şeirlər yazdığını, divanının Azərbaycan və Rumda məşhur olduğunu və türkcədə “Həsənoğlu”, farsidə “Pur Həsən” təxəllüs etdiyini bildirir.
+Türk ədəbiyyatı alimlərindən Köprülüzadə Məhəmməd Fuad isə daha da qədim məhsullar arayır. Köprülüzadəcə, ilk Azəri şairi olmaq üzrə tanınan böyük mütəsəvvif Şeyx İzzəddin Pur Həsən Əsfərayidir ki, səkkizinci əsri-hiçrin ilk illərində yaşayıb, Dövlətşah bin Əlaəddövlə Bəxtşah əl-Qazi əl-Səmərqəndi bu zatın türkcə və farsca şeirlər yazdığını, divanının Azərbaycan və Rumda məşhur olduğunu və türkcədə “Həsənoğlu”, farsidə “Pur Həsən” təxəllüs etdiyini bildirir.
 
 Həsənoğludan sonra ən qədim şair Qazi Bürhanəddindir. Səkkizinci (miladi XIV) əsrin sonlarında yaşayan bu şair İran üsullu qəzəllər və rübailərdən başqa türkə məxsus “Tüyüğ”lar vücuda gətiribdir.
 
@@ -100,7 +100,7 @@ Bu yolları tədqiq etmək üçün Azərbaycana dair yazılanlara müraciət etm
 
 Osmanlı coğrafiyunu Katib Çələbi Azərbaycanı təsvir edərkən riçallarına dair yazır: “Bu iqlimə mənsub olan müşahirdən xaqani-kəbir Mənuçöhrə mənsub şair məşhur olub, beş yüz səksən ikidə vəfat etmişdir. “Fələki” şair; və Mövlana Kəmaləddin Məsud ki, kəlam və məntiq və həkimatdə fəridi-əsr idi, doqquz yüz beşdə vəfat etmişdir; Mövlana Nasirəddin ki, oğlu Ruma gəlmişdir; və Mövlana Rüknəddin ki, tibbdə yəd-tuli sahibi idi. Və Əbülüla Gənci, Şirvanda şairiməşhurdur. Və fiqhayi-şafiyədən təbəqat sahiba Tiflisidir; və “Qanuniədəb” sahibi dəxi ol bələdəyə nisbət olunur”.
 
-Fələki, Əbülüla və sairə Azərbaycana mənsub edirlərsə də, bunlara dair lazım dərəcədə məlumatımız yoxdur. Məhəmməd Mömin Fələki Xaqani ilə müasirdir. Ikisi də Gəncəli Əbülülanın şagirdi olublar və eyni zamanda Şirvan şahı Mənuçöhrün məddah şairlərindəndirlər.
+Fələki, Əbülüla və sairə Azərbaycana mənsub edirlərsə də, bunlara dair lazım dərəcədə məlumatımız yoxdur. Məhəmməd Mömin Fələki Xaqani ilə müasirdir. İkisi də Gəncəli Əbülülanın şagirdi olublar və eyni zamanda Şirvan şahı Mənuçöhrün məddah şairlərindəndirlər.
 
 Osmanlı səyyahı Övliya Çələbi on birinci əsr hicrinin ortasında Təbrizi gəzmiş və orada 78 ədəd divan sahibi “fəsih-ül-lisan”, bədüül-bəyan, əmləhüş-şüəra ərbabi-maarifi olduğunu xəbər verir. Zavri, Şabi, Saibi, Ədhəmi Cakəri, Cabi, Razi, divan Sahibi Seydi və Əhdi... kimi adlar sadalayır.
 
@@ -248,7 +248,7 @@ Milliyyət etibarilə Nəsiminin türki olduğunu rus müstəşriqlərindən Smi
 
 Etiqadatına gəlincə, Nəsimi “hürufi” təriqətinə mənsub idi. Bu təriqətin banisi Fəzlullah Hürufidir ki, nəzəriyyələrini “Cavidannamə” ünvanlı kitabçasında nəşr eyləyir.
 
-Nəsimi səmimi bir surətdə Fəzlullaha iradət yetirmişdi və onu “Sahibi-zaman” ədd eyləyir. Onun üçün Nəsiminin fəlsəfəsi Fəzlullahın fəlsəfəsi deməkdir. Istər türk, istər farsi divanlarında Nəsimi bu fikirlərdən ayrılmır:
+Nəsimi səmimi bir surətdə Fəzlullaha iradət yetirmişdi və onu “Sahibi-zaman” ədd eyləyir. Onun üçün Nəsiminin fəlsəfəsi Fəzlullahın fəlsəfəsi deməkdir. İstər türk, istər farsi divanlarında Nəsimi bu fikirlərdən ayrılmır:
 
 *...Səni-şahə qılur sücud əşya,*
 *Sənin ilə budur vücud əşya,*
@@ -308,7 +308,7 @@ Nəsimi ən böyük şairlərimizdən biridir. Əsərləriylə ədəbi məktəb 
 
 ### Xətayi
 
-Xatayi İranda bir müddət hökumət sürən Səfəvi sülaləsinin bani və birinci padşahı Şah Ismayılın təxəllüsidir. Xatayinin ulu babası ərdəbilli Şeyx Səfiəddin Əbu Ishaqdır. Onun oğlu Şeyx Musa, onun oğlu Şeyx Xacə Əli, onun oğlu Şeyx Ibrahim, onun da oğlu Şeyx Cüneyddir.
+Xatayi İranda bir müddət hökumət sürən Səfəvi sülaləsinin bani və birinci padşahı Şah İsmayılın təxəllüsidir. Xatayinin ulu babası ərdəbilli Şeyx Səfiəddin Əbu İshaqdır. Onun oğlu Şeyx Musa, onun oğlu Şeyx Xacə Əli, onun oğlu Şeyx İbrahim, onun da oğlu Şeyx Cüneyddir.
 
 Bu şeyxlər Ərdəbildə zəvayənişin olub, böyük hörmətə malik idilər və çox da müridləri var idi. Şeyx Cüneydin müridləri ol qədər artmışdı ki, Qaraqoyunlu Cahanşah əndişəyə düşüb, Şeyx Cüneydi məmləkətdən sürgün etdi. Şeyx Cüneyd Diyarbəkrə gedib, ora hökmdarı Uzun Həsən tərəfindən hüsni-qəbul gördü və bacısı Xədicəbəyim Ağa ilə evləndi. Bu izdivacdan Şeyx Heydər vücuda gəldi.
 
@@ -318,15 +318,15 @@ Oğlu Şeyx Heydər Uzun Həsənin qızı Aləmşahı aldı. Şeyx Heydər yanı
 
 Yəqub qoşun göndərib sərəskəri Əmir Süleyman və Şirvan şahı Fərrux Yəssar vasitələrilə Şeyx Heydəri Tabasaran adlı yerdə öldürtdü.
 
-Xətayi Şeyx Heydərin Aləmşahdan 892-də (miladi 1487) təvəllüd edən oğlu idi. 898-də (1492) qardaşı Sultan Əli Rüstəm Mirzə tərəfindən qətl olundu, Xətayi, Gilana qaçmışdı. Bir neçə il keçdi. Xətayi Gilandan çıxdı və atasının müridlərini cəm eyləyib 906-da (1500) Şirvana hücum etdi və Fərrux Yassarı öldürmək ilə atasının qisasını aldı. 907-də (1501) Şərur adlı məhəldə Əlvənd Mirzəni basıb, Təbriz taxtına oturdu. Bir neçə ilin müddətində Şah Ismayıl Xətayi məmləkətini o qədər genişləndirdi ki, Xorasandan Diyarbəkrə və Bağdaddan Dərbəndə qədər hökmü yeridi.
+Xətayi Şeyx Heydərin Aləmşahdan 892-də (miladi 1487) təvəllüd edən oğlu idi. 898-də (1492) qardaşı Sultan Əli Rüstəm Mirzə tərəfindən qətl olundu, Xətayi, Gilana qaçmışdı. Bir neçə il keçdi. Xətayi Gilandan çıxdı və atasının müridlərini cəm eyləyib 906-da (1500) Şirvana hücum etdi və Fərrux Yassarı öldürmək ilə atasının qisasını aldı. 907-də (1501) Şərur adlı məhəldə Əlvənd Mirzəni basıb, Təbriz taxtına oturdu. Bir neçə ilin müddətində Şah İsmayıl Xətayi məmləkətini o qədər genişləndirdi ki, Xorasandan Diyarbəkrə və Bağdaddan Dərbəndə qədər hökmü yeridi.
 
 Şah İsmayılın nüfuzu Anadoluda da artmağa başladı. Osmanlı sultanı Yavuz Səlim xan məmləkətinin təhlükəsini duyaraq Şah İsmayıla Müharibə açdı və Çaldıran adlı yerdə 920 (1514) tarixində osmanlılar Şah İsmayıla qələbə çaldılar. Bu davada şah iki yerdən yaralanaraq özünü atdan yerə atdı və osmanlı əsgərindən biri ona hücum etdikdə şahın mühiblərindən Mirzə Sultan Əli ismində birisi özünü əsgərin qarşısına verdi və əsir oldu.
 
-Xızr adlı bir ayrısı atını Şah Ismayıla verməklə onu ölümdən qurtardı.
+Xızr adlı bir ayrısı atını Şah İsmayıla verməklə onu ölümdən qurtardı.
 
 Şeyx İsmayıl Xətayi 930 (1524) sənəsində Sərabda vəfat etdi və nəşi Ərdəbilə gətirilib, atasının yanında dəfn olundu.
 
-38 yaşında vəfat edən Şah Ismayıl 24 illik səltənətində böyük cürət, mətanət və məmləkəti istedad göstərib. Böyük hökmdar Şah Ismayıl ilə böyük şair Xətayi arasında fərq azdır. Eyni mətanət və qüvvətli iman da şerini başdan-başa doldurur.
+38 yaşında vəfat edən Şah İsmayıl 24 illik səltənətində böyük cürət, mətanət və məmləkəti istedad göstərib. Böyük hökmdar Şah İsmayıl ilə böyük şair Xətayi arasında fərq azdır. Eyni mətanət və qüvvətli iman da şerini başdan-başa doldurur.
 
 *Biz əzəldən ta əbəd meydanə gəlmişlərdəniz,*
 *Şahi-mərdan eşqinə mərdanə gəlmişlərdəniz.*
@@ -411,10 +411,10 @@ Füzulinin şerə meyli uşaq vaxtından büruzə verilib. O zamanın münəvvə
 
 Füzuli şeri təqdir və təqdis edən bir şair olduğu üçün təhsilinin inkişafına qeyrət etdi və zamanına məxsus bəzi fənləri öyrəndi; Füzulinin qənaəti bu idi ki, elmsiz şeir əsası yox, divar kimidir.
 
-Hicrin 914 tarixində Şah Ismayıl Bağdadı aldıqda cavan Füzuli şaha “Bəngü badə” ünvanlı münazirəsini təqdim etmişdi. Bu əsərin müqəddiməsində şair Azərbaycan hökmdarını mədh edərək sonunda deyir:
+Hicrin 914 tarixində Şah İsmayıl Bağdadı aldıqda cavan Füzuli şaha “Bəngü badə” ünvanlı münazirəsini təqdim etmişdi. Bu əsərin müqəddiməsində şair Azərbaycan hökmdarını mədh edərək sonunda deyir:
 
 *Məclis əfruzi-bəzmgah Xəlil,*
-*Cəmi-əyyami – Şah Ismayıl,*
+*Cəmi-əyyami – Şah İsmayıl,*
 *Andan asudədir qənivü gəda,*
 *Xüldullahi – mülkə əbəda!*
 
@@ -453,9 +453,9 @@ Ey Füzuli, eşq mənin qılma nasehdən qəbul,
 
 Füzuli ilə Vaqif arasında iki əsr var. Heyfa ki, bugünki məlumatımıza istinadən iki şair arasında yetişən müəlliflərimizi təyin edə bilmirik. Onun üçün Füzulidən sonra Vaqif dövrünə keçmək məcburiyyətindəyik.
 
-Molla Pənah Vaqif əslən qazaxlı olub, Qarabağda yaşarmış, hicrətin 1176 tarixində Qarabağ hökmdarı Ibrahimxəlil xan Vaqifə sarayında eşikağası mənsəbi əta eləyib. O vaxtdan Vaqif, xanın ən yaxın adamlarından olub, əql və hüsn müamiləsi sayəsində xalq arasında da böyük şöhrət qazanıb. Vaqifin əfkariümumiyyədə məşğul etdiyi mövqeyini yaxşıca təsəvvür etmək üçün məruf bir məsəli xatırlamalıdır: o da budur: “Hər oxuyan Molla Pənah olmaz”.
+Molla Pənah Vaqif əslən qazaxlı olub, Qarabağda yaşarmış, hicrətin 1176 tarixində Qarabağ hökmdarı İbrahimxəlil xan Vaqifə sarayında eşikağası mənsəbi əta eləyib. O vaxtdan Vaqif, xanın ən yaxın adamlarından olub, əql və hüsn müamiləsi sayəsində xalq arasında da böyük şöhrət qazanıb. Vaqifin əfkariümumiyyədə məşğul etdiyi mövqeyini yaxşıca təsəvvür etmək üçün məruf bir məsəli xatırlamalıdır: o da budur: “Hər oxuyan Molla Pənah olmaz”.
 
-1212 tarixi hicridə (1797) Ağa Məhəmməd şah Qacar ikinci dəfə olaraq Qarabağa hücum etdi. Hökmdar Ibrahim xan Carü Balakənə qaçdı. Iran şahı Qarabağ paytaxtı Şuşanı zəbt etdikdə Vaqifi, oğlu Əli Ağanı və Türkiyəyə səfir təyin olunan Mirzəli Məhəmməd ağanı dustaq etdirdi. Həbsdəkilərin öldürülməsinə əmr verilmişdi. Mirzəli Məhəmməd ağa qətl olundu. Növbət Vaqif ilə oğluna gəlmədən əvvəl Ağa Məhəmməd şah öldürüldü. Ölümdən qurtaran Vaqif, dostu Vidadiyə belə yazır:
+1212 tarixi hicridə (1797) Ağa Məhəmməd şah Qacar ikinci dəfə olaraq Qarabağa hücum etdi. Hökmdar İbrahim xan Carü Balakənə qaçdı. İran şahı Qarabağ paytaxtı Şuşanı zəbt etdikdə Vaqifi, oğlu Əli Ağanı və Türkiyəyə səfir təyin olunan Mirzəli Məhəmməd ağanı dustaq etdirdi. Həbsdəkilərin öldürülməsinə əmr verilmişdi. Mirzəli Məhəmməd ağa qətl olundu. Növbət Vaqif ilə oğluna gəlmədən əvvəl Ağa Məhəmməd şah öldürüldü. Ölümdən qurtaran Vaqif, dostu Vidadiyə belə yazır:
 
 *Ey Vidadi, gərdişi-dövrani gəcrəftarə bax!*
 *Ruzigarə qıl tamaşa, karə bax, kirdarə bax!*
@@ -514,9 +514,9 @@ Eşqə dair mücərrəd şeirlərdən başqa Vaqifin həzliyələri var ki, lət
 
 ### Mirzə fətəli axundov
 
-Avropa ədəbi şəkilləri birinci Mirzə Fətəli Axundov vasitəsilə Azərbaycan ədəbiyyatına daxil olur. Axundov birinci türk və bəlkə ilk İslam tyatronəvislərindəndir. Vaxtilə Krımda müntəşir “Tərcüman” qəzetəsi sərmühərriri Ismayıl bəy Qasprinski Axundov haqqında yazmışdı: “Vəzirovlar, Qənizadələr, Ayaz Ishaqovlar, istərsə Qazımuradovlar, Sami bəylər, Kamal bəylər belə sənət nəqteyi-nəzərindən Mirzə Fətəliyə nisbətlə aşağı qalırlar. Hətta ən müstəid, ən müqtədir Osmanlı ədibi Əbdülhəq Həmid bəyin əsərlərində belə Fətəlinin “Mərdixəsis” və “Müsyo Jordan”ında olan təbiilik və səmimiyyət yoxdur. “Mərdi-xəsis”, yaxud qəhrəmanının ismiylə “Hacı Qara” nə qədər, nə qədər dadlı bir komediyadır”.
+Avropa ədəbi şəkilləri birinci Mirzə Fətəli Axundov vasitəsilə Azərbaycan ədəbiyyatına daxil olur. Axundov birinci türk və bəlkə ilk İslam tyatronəvislərindəndir. Vaxtilə Krımda müntəşir “Tərcüman” qəzetəsi sərmühərriri İsmayıl bəy Qasprinski Axundov haqqında yazmışdı: “Vəzirovlar, Qənizadələr, Ayaz İshaqovlar, istərsə Qazımuradovlar, Sami bəylər, Kamal bəylər belə sənət nəqteyi-nəzərindən Mirzə Fətəliyə nisbətlə aşağı qalırlar. Hətta ən müstəid, ən müqtədir Osmanlı ədibi Əbdülhəq Həmid bəyin əsərlərində belə Fətəlinin “Mərdixəsis” və “Müsyo Jordan”ında olan təbiilik və səmimiyyət yoxdur. “Mərdi-xəsis”, yaxud qəhrəmanının ismiylə “Hacı Qara” nə qədər, nə qədər dadlı bir komediyadır”.
 
-Köçərli Firudin bəy haqlı olaraq Mirzə Fətəlini “milli ədiblərimizin atası” deyə adlandırır. Çünki milliyyət hissi birinci dəfə olaraq bu ədibdə oyanmışdır və Intibahın dəlili olan “Kritiçizm”də Mirzə Fətəlinin əsərlərilə başlayır. Şair Zakir Axundov ilə bərabər tənqid dövrünün nəsr və nəzmdə baniləri sayılırlar. Bu dövr gələcək üçün yollar təmizləmiş, milli inkişaf üçün böyük sahələr hazırlamışdır.
+Köçərli Firudin bəy haqlı olaraq Mirzə Fətəlini “milli ədiblərimizin atası” deyə adlandırır. Çünki milliyyət hissi birinci dəfə olaraq bu ədibdə oyanmışdır və İntibahın dəlili olan “Kritiçizm”də Mirzə Fətəlinin əsərlərilə başlayır. Şair Zakir Axundov ilə bərabər tənqid dövrünün nəsr və nəzmdə baniləri sayılırlar. Bu dövr gələcək üçün yollar təmizləmiş, milli inkişaf üçün böyük sahələr hazırlamışdır.
 
 Zakir Mirzə Fətəliyə yazdığı məktubunda mühitini belə təsvir eyləyir:
 
@@ -536,7 +536,7 @@ Zakir Mirzə Fətəliyə yazdığı məktubunda mühitini belə təsvir eyləyir
 
 İIctimai həyatımızın qüsurlarını görüb, eynilə göstərən yazıçılarımızın ciddi və ən müqtədiri Mirzə Fətəli Axundovdur.
 
-Mirzə Fətəli miladi-Isanın 1811-ci ilində Nuxa şəhərində dünyaya gəlib. Altıyeddi yaşında yetim qalan Fətəlini dayısı Hacı Ələsgər himayə edib, tərbiyə və təliminə çalışıb. Türk, fars və ərəb dillərini öyrənən Fətəlini dayısı ruhani sinfinə daxil etmək istəyirmiş. Lakin, təhsili zamanı Gəncə şəhərində filosof Mirzə Şəfi ilə görüşüb tanış olduqda Fətəli fikrini dəyişir: Avropa mədəniyyəti ilə aşina olmaq istəyir.
+Mirzə Fətəli miladi-İsanın 1811-ci ilində Nuxa şəhərində dünyaya gəlib. Altıyeddi yaşında yetim qalan Fətəlini dayısı Hacı Ələsgər himayə edib, tərbiyə və təliminə çalışıb. Türk, fars və ərəb dillərini öyrənən Fətəlini dayısı ruhani sinfinə daxil etmək istəyirmiş. Lakin, təhsili zamanı Gəncə şəhərində filosof Mirzə Şəfi ilə görüşüb tanış olduqda Fətəli fikrini dəyişir: Avropa mədəniyyəti ilə aşina olmaq istəyir.
 
 Bu məqsəd ilə Axundov Nuxaya gəlib yeni gəşad olunmuş Rus nahiyə məktəbinə girir.
 
@@ -544,13 +544,13 @@ Bu məqsəd ilə Axundov Nuxaya gəlib yeni gəşad olunmuş Rus nahiyə məktə
 
 Xidmətindən asudə vaxtları Axundov rus kitablarının mütaliəsilə məşğul olarmış. Onu artıqlığınca maraqlandıran fəlsəfə, iqtisadi və siyasi elmlər idi. Ehtimal ki, Rus ədəbiyyatı təhti-təsirində Mirzə Fətəlinin tyatronəvisliyə olan meyli təyin etmişdir.
 
-1863 tarixində Mirzə Fətəli Istambula səyahət edib və islam əlifbasının təğyiri haqqında yazdığı əsərini Sədrəzəm Fuad Paşaya təqdim etmiş.
+1863 tarixində Mirzə Fətəli İstambula səyahət edib və islam əlifbasının təğyiri haqqında yazdığı əsərini Sədrəzəm Fuad Paşaya təqdim etmiş.
 
 Mirzə Fətəlinin vəfatı 1878-ci ildə şübatın 28-ci günündədir. Tiflisdə müsəlman qəbiristanında dəfn olunubdur.
 
 Mirzə Fətəli altı komediya yazıbdır:
 
-“Hekayəti-Molla Ibrahim Xəlil kimyagər”,
+“Hekayəti-Molla İbrahim Xəlil kimyagər”,
 
 “Hekayəti-Müsyo Jordan”,
 
@@ -601,7 +601,7 @@ Xalq arasında həmişə hörmətə malik Zakir bir də qocalıq vaxtı xilafi-q
 
 Bu məktubda ağsaqqal Zakirin nə qədər təhqir olunduğu səmimi bir dil ilə yazılıb. Zakir hicrətin 1271-ci ilində vəfat edibdir.
 
-Əsərlərini üç qismə ayırmaq olar: həzliyə və həcvlər, “erotik” şeirlər və klassik” qismi ki, Iran təsiri altında yazılıbdır. Zakiri tam mənası ilə milliləşdirən, bizim ağacın meyvəsi edən şeirlər onun həzliyə və həcvləridirlər. Azərbaycan təbiətinə məxsus zərafət, kinayə, kəlayə və bəzən acı rişxənd və köhnələri bəyənməyib, yeni bir şey axtarmaq... Bu nöqtələrdə Zakir bizim ilə həmruh və həmdərddir.
+Əsərlərini üç qismə ayırmaq olar: həzliyə və həcvlər, “erotik” şeirlər və klassik” qismi ki, İran təsiri altında yazılıbdır. Zakiri tam mənası ilə milliləşdirən, bizim ağacın meyvəsi edən şeirlər onun həzliyə və həcvləridirlər. Azərbaycan təbiətinə məxsus zərafət, kinayə, kəlayə və bəzən acı rişxənd və köhnələri bəyənməyib, yeni bir şey axtarmaq... Bu nöqtələrdə Zakir bizim ilə həmruh və həmdərddir.
 
 Sürgün həyatını dostu Mirzəyə anladıb, şikayət edərkən, orada da zərafət və lətifədən vaz keçmir. Milli şairimiz üçün acılıqda da bir məzəlik var.
 
@@ -637,7 +637,7 @@ Nəvanın bu şerinə Zakir cavab yazıbdır ki, daha da acı və rişxəndlidir
 *Haradan gəldi bular, eylədilər xəlqi xərab,*
 *Biri der müctəhidəm, biri müsəlləm qazi.*
 
-Zakirin ictimai həcv və zarafatyana yazılmış əsərlərindən başqa, ciddi şeirləri də çoxdur. Bunların bir qismi xalq ədəbiyyatını andıran bir tərzdə yazılıb, digərləri isə Iran ədəbiyyatı təhti-təsirindədirlər:
+Zakirin ictimai həcv və zarafatyana yazılmış əsərlərindən başqa, ciddi şeirləri də çoxdur. Bunların bir qismi xalq ədəbiyyatını andıran bir tərzdə yazılıb, digərləri isə İran ədəbiyyatı təhti-təsirindədirlər:
 
 ### Durnalara xitab
 
@@ -676,15 +676,15 @@ O vaxtlar Avarstana qaçan Dərbənd xanı ilə Məhəmmədkazım bəyin arasın
 
 Miladın 1820-ci ilində Məhəmmədəli bəy atasının yanına getdi. Hacıtərxan həyatı Məhəmmədəli bəyə əlverişli oldu: Şotlandlı bir misioner ilə tanış olub ingilis dilini ondan öyrəndi.
 
-Bədə o Məsəq (?) valisi yanında dilmanc olur. Ancaq 1836-cı ildən etibarən Məhəmmədəli bəy Darülfünun sahəsində çalışmağa müvəffəq olur: Qazan Darülfünununda türk, fars və ərəb ədəbiyyatı müəllimi təyin olunur. Çox çəkmir istedadı sayəsində “Ordinar professor” olur. Iştə bu zamandan başlayaraq Məhəmmədəli bəyin şöhrəti Avropada yayılır.
+Bədə o Məsəq (?) valisi yanında dilmanc olur. Ancaq 1836-cı ildən etibarən Məhəmmədəli bəy Darülfünun sahəsində çalışmağa müvəffəq olur: Qazan Darülfünununda türk, fars və ərəb ədəbiyyatı müəllimi təyin olunur. Çox çəkmir istedadı sayəsində “Ordinar professor” olur. İştə bu zamandan başlayaraq Məhəmmədəli bəyin şöhrəti Avropada yayılır.
 
 1849-da Peterburq Darülfünunun fars dili şöbəsinə müəllim təyin olunur və bu vəzifədə ömrünün axırınadək qalır. Vəfatı 1870-dədir.
 
-Məhəmmədəli bəyin məşhur əsərləri: “Əsbə-əs-siyar”, “Müxtəsər- ül vüqayat”, “Tədqiqati-Uyqur”, “Dərbəndnamə”, “Şərq sözləri – oxşar Rus sözləri”, “Müridiyun və Şamil”, “Islam tarixi”, “Bab və babilər”... Ən məşhur təlifi “Türktatar dillərinin qəvaidi”dir ki, Rus Ülum Akademiyası (Əncüməni-daneş) tərəfindən Demidov mükafatilə qarşılandı.
+Məhəmmədəli bəyin məşhur əsərləri: “Əsbə-əs-siyar”, “Müxtəsər- ül vüqayat”, “Tədqiqati-Uyqur”, “Dərbəndnamə”, “Şərq sözləri – oxşar Rus sözləri”, “Müridiyun və Şamil”, “İslam tarixi”, “Bab və babilər”... Ən məşhur təlifi “Türktatar dillərinin qəvaidi”dir ki, Rus Ülum Akademiyası (Əncüməni-daneş) tərəfindən Demidov mükafatilə qarşılandı.
 
 ### Şirvanlı seyid əzim
 
-Hacı Seyid Əzim Intibah dövrümüzdən bir az əvvəl yaşayan müqtədir şairlərimizdəndir. Bu şairin əsərləri şayani-diqqətdir. Heyfa ki, Azərbaycandakı qarışıqlıq Seyidin divanını əldə etməyə mane oldu. Seyid Əzimdən uzun-uzadıya bəhs etməmək risaləmiz üçün böyük qüsur da olsa, əlacsızlıqdan bu qüsuru ancaq ikinci təbimizdə düzəldə biləcəyik.
+Hacı Seyid Əzim İntibah dövrümüzdən bir az əvvəl yaşayan müqtədir şairlərimizdəndir. Bu şairin əsərləri şayani-diqqətdir. Heyfa ki, Azərbaycandakı qarışıqlıq Seyidin divanını əldə etməyə mane oldu. Seyid Əzimdən uzun-uzadıya bəhs etməmək risaləmiz üçün böyük qüsur da olsa, əlacsızlıqdan bu qüsuru ancaq ikinci təbimizdə düzəldə biləcəyik.
 
 Seyidin divanının bir hissəsi müəllifin rəsmi ilə bərabər Bakıda təbb olunubdur. Bir də Təbriz təbi var ki, daş basmasıdır.
 
@@ -697,9 +697,9 @@ Sabirin atası oğlunun bir-iki illik təhsilindən iktifa edərək, onu dükan�
 Bu vəqə Sabirin bir qəsidəsində bəyan olunur:
 
 *Mən Xəlilullahi-əsrəm, pədərim çün Azər,*
-*Səfər əz Babili-Şirvan künəm Inşallah.*
+*Səfər əz Babili-Şirvan künəm İnşallah.*
 *Gərçi u dəftəri-əşari-məra parə nəmud,*
-*Vəslə ba təbi-dürəfşan künən Inşallah.*
+*Vəslə ba təbi-dürəfşan künən İnşallah.*
 
 Sabir 23 yaşına qədər Şamaxıda qalıb və vaxtını növhə və mərsiyəguluq ilə keçirib, 23-də Xorasan ziyarətinə getmiş və neçə illər İran və Türkistanda xırda ticarət yapa-yapa səyahət eyləyibdir. Təbiidir ki, şeir ilə də məşğul olub və rişxənd oxlarını atmağında çəkinməyib:
 
@@ -838,7 +838,7 @@ Son dövrdə şeir ilə bərabər nəsrdə qüvvətlənməyə başladı: hekayə
 *Yaralandı yazıq, aşiq olalı.*
 *Bir dərinlikdə ki, hər düşən çıxmaz,*
 *Qurtulmaq istəyir, qanad yaramaz.*
-*Imdadına gələn ümidindən az...*
+*İmdadına gələn ümidindən az...*
 *Yaralıdır könlüm quşu, yaralı!*
 *Dost ararkən avçı çıxdı yoluna,*
 *Əzrayıl sağına, ölüm soluna...*
@@ -884,7 +884,7 @@ Son dövrdə şeir ilə bərabər nəsrdə qüvvətlənməyə başladı: hekayə
 
 2. Şirvanlı Fətulla
 
-Riyaziyun fazillərindən olub, Ikinci Sultan Murad xan dövri riçalındandır. Təhsilini Səmərqənddə ikmal edib. Müəllimləri Seyid Şərif və Əli Quşçu olublar. Birinci elmi-şəriə, ikinci elmi-riyaziyyə təlim edərmiş.
+Riyaziyun fazillərindən olub, İkinci Sultan Murad xan dövri riçalındandır. Təhsilini Səmərqənddə ikmal edib. Müəllimləri Seyid Şərif və Əli Quşçu olublar. Birinci elmi-şəriə, ikinci elmi-riyaziyyə təlim edərmiş.
 
 Şirvanlı Fətullanın vəfatı 857-ci (m. 1454) tarixdədir. Qəstəmoni şəhərində dəfn olunub. Başlıca təlifləri bunlardır: “Haşiyeyi-təlvih”, “Haşiyeyi-müvaqif”, “Şərhi-əşkali-təsis”, “Haşiyeyi-şərhi-çiğmini” və sairə.
 
@@ -894,11 +894,11 @@ Qurani-kərimə dair qırx iki bab üzərə mürəttib “Miftahün Nicat” mü
 
 3. Mahmud bin Məhəmməd Dilşad Şirvani.
 
-Hicrətin səkkizinci əsrinə mənsub olan fazil və həkimlərdəndir. Türkcə yazdığı iki əsəri Müğnisada Muradiyyə kitabxanasındadır: biri “Müxtəsər tibb”dir; on dörd babdan ibarətdir. O birisi “Kamalnamə” dir ki, üç kitabdan mürəkkəbdir və 841 (1437) sənəsində təlif olunub. “Töhfeyi-Muradi fi əsnafül-Cəvahir” adlı əsəri Ikinci Sultan xan namına yazılıbdır (Istanbulda “Muzeyi – humayun kitabxanası”ndadır).
+Hicrətin səkkizinci əsrinə mənsub olan fazil və həkimlərdəndir. Türkcə yazdığı iki əsəri Müğnisada Muradiyyə kitabxanasındadır: biri “Müxtəsər tibb”dir; on dörd babdan ibarətdir. O birisi “Kamalnamə” dir ki, üç kitabdan mürəkkəbdir və 841 (1437) sənəsində təlif olunub. “Töhfeyi-Muradi fi əsnafül-Cəvahir” adlı əsəri İkinci Sultan xan namına yazılıbdır (İstanbulda “Muzeyi – humayun kitabxanası”ndadır).
 
 Dilşad Şirvaninin bir də tərcüməsi var: “Tarixi-ibn Kəsir”.
 
-“Tarix”in bəzi hissələri Istanbulda, Şahzadə başındakı İbrahim paşa kitabxanasındadır.
+“Tarix”in bəzi hissələri İstanbulda, Şahzadə başındakı İbrahim paşa kitabxanasındadır.
 
 4. Yusif Ziyaəddin Məxdum
 
@@ -914,13 +914,13 @@ Nəqşibəndi ariflərindən olan bu zat Naxçıvanlıdır. Təhsilindən sonra 
 
 Bunlardan başqa, Şeyx Əkbərin “Füsus əl-hökm”ini və “TəfsiriQazi” yi təhşiyə eyləmişdir.
 
-Təsəvvüfə dair “Hidayətül-əxvan” ünvanilə əsəri, bir də “Risalətül-vücud” adlı risaləsi var (bu risalənin bir ədədi Istanbulda “NuriOsmaniyyə” kitabxanasındadır).
+Təsəvvüfə dair “Hidayətül-əxvan” ünvanilə əsəri, bir də “Risalətül-vücud” adlı risaləsi var (bu risalənin bir ədədi İstanbulda “NuriOsmaniyyə” kitabxanasındadır).
 
-Təftiri-şərifin 901 (1495) tarixində müəllifin öz əliylə yazılmış nüsxəsi Istanbulda Üçüncü Sultan Əhməd kitabxanasındadır (Əndəruni- humayun).
+Təftiri-şərifin 901 (1495) tarixində müəllifin öz əliylə yazılmış nüsxəsi İstanbulda Üçüncü Sultan Əhməd kitabxanasındadır (Əndəruni- humayun).
 
 6. Mühiəddin Məhəmməd Qarabaği
 
-Qanuni Sultan Süleyman dövri alimlərindəndir. İlk İstanbula gəldikdə Seyid Əlizadə müavin olubdur. Tədris ilə məşğul olurmuş. Bu məqsədlə Izniqə təyin ediblər və orada da 942 tarixində vəfat edibdir.
+Qanuni Sultan Süleyman dövri alimlərindəndir. İlk İstanbula gəldikdə Seyid Əlizadə müavin olubdur. Tədris ilə məşğul olurmuş. Bu məqsədlə İzniqə təyin ediblər və orada da 942 tarixində vəfat edibdir.
 
 Əsərləri 23 məqalə üzrə mürəttib mühaziratə dair “Calib əssürur” ilə Kəşşaf, Beyzəvi, Təlvih, Hidayə təliqatı və Şərhi-vüqayəyə aiddir. Cəlal Dəvvaninin “İsbatül-vacib” risaləsinə haşiyə yazıb və “Adabiİzdiyyə” yi şərh eyləyibdir.
 
@@ -948,7 +948,7 @@ Sultan Murad rabe dövri həkimlərindəndir. “Təşrihi-Əbdan və tərcüman
 
 11. Məhəmməd Əmin bin Sədrəddin Şirvani
 
-Bu fazilin təhsilinin ikmalı Istanbulda olubdur. 1036 (1626) tarixində vəfat edib və vəsiyyəti üzrə Üsküdarda dəfn olundu. Birinci Sultan Əhməd naminə əlli dörd fənndən bəhs edən “Fəvaidi-Xaqaniyyə” ni vücuda gətirdi. Bundan başqa da əsərləri var. Məsələn: “Təfsiri-Sureyi-Fəth”, “Haşiyeyi-şəri-Şəmsiyyə”, “Təaliqat əlatəfsiri-Beyzəvi”, “Şərhi Qəvaid-əl-əqail əl-Qəzali”, “Risalə fi təhqiq əl-məbda vəlməad” və sairə.
+Bu fazilin təhsilinin ikmalı İstanbulda olubdur. 1036 (1626) tarixində vəfat edib və vəsiyyəti üzrə Üsküdarda dəfn olundu. Birinci Sultan Əhməd naminə əlli dörd fənndən bəhs edən “Fəvaidi-Xaqaniyyə” ni vücuda gətirdi. Bundan başqa da əsərləri var. Məsələn: “Təfsiri-Sureyi-Fəth”, “Haşiyeyi-şəri-Şəmsiyyə”, “Təaliqat əlatəfsiri-Beyzəvi”, “Şərhi Qəvaid-əl-əqail əl-Qəzali”, “Risalə fi təhqiq əl-məbda vəlməad” və sairə.
 
 Şirvanlı Məhəmməd Əminin atası Sədrəddin də fazil bir zat olub “Əl-hikmətülmütəaliyyə” kimi əsərləri var.
 
@@ -961,14 +961,14 @@ Bir çox qeyri-mətbu əsərləri var. Bəzilərini aşağıda qeyd edirik:
 
 “Risaleyi-əqaid”, “Risalə fi bəyan ən-nəbəvat fəzl min əl-vilayət”, “Risalə fi bəyani-əqsamiz-zikr”, “Risaleyi-məcüzə fibəyan əlmüsafihə”, “Risaleyi-mərğubə fit-təsəvvüf”, “Risalə fit-təsliyə vət-tərziyə”, “Risalə fi bəyan fəzliyyət-üz-zikrəlxəfi əla-əl Cövhəri”, “Risalə fi isbat əs-sane”, “Risaleyi-müntəxəbə fi əaneyilləhfan fi məkayəd-əş şeytan”, “Risaleyi-inəfi əş-şirkə” və sairə.
 
-13. Yusif bin Ibrahim Şirvani
+13. Yusif bin İbrahim Şirvani
 
-Bu zat Mədineyi-münəvvərdə ixtiyari-mücavirət edərdi. Vəfatı 1134 (1721) tarixindədir. Iki cild “Miltəqi” şərhilə “Hədiyət-əs-səbih fi şərhi-müşkat-əl məsabih” ismində “Məsabihi-şərif” şərhi vardır.
+Bu zat Mədineyi-münəvvərdə ixtiyari-mücavirət edərdi. Vəfatı 1134 (1721) tarixindədir. İki cild “Miltəqi” şərhilə “Hədiyət-əs-səbih fi şərhi-müşkat-əl məsabih” ismində “Məsabihi-şərif” şərhi vardır.
 
 14. Əbu-Bəkr bin Rüstəm Şirvani
 
 Osmanlı dövlətinin dəftərdarlığı və sairə kimi xidmətində olmuşdur.
-1139 (1726/27) sənəsində Istanbulda vəfat etdi və Süleymaniyyə camei-şərifi yanında dəfn olundu. Əsərləri: “Malayəd-əl-ədib”, “Şərhi-tarixi-Vəssaf”dır. “Vəfiyat-əl-əyan”ın bir qismini də tərcümə etmişdir.
+1139 (1726/27) sənəsində İstanbulda vəfat etdi və Süleymaniyyə camei-şərifi yanında dəfn olundu. Əsərləri: “Malayəd-əl-ədib”, “Şərhi-tarixi-Vəssaf”dır. “Vəfiyat-əl-əyan”ın bir qismini də tərcümə etmişdir.
 
 15. Həmzə Nigari Qarabaği
 
@@ -984,11 +984,11 @@ Təb olunmuş əsərləri bunlardır: “Tərcümeyi-məqamati-həriri”, “Hi
 
 17. Şirvanlı Məhəmməd Xalis Əfəndi
 
-Bu zat təhsilini vətənində başlayıb, Amasiyada davam edən və İstanbulda ikmal etmiş məşhur Tikişli Yusif əfəndidən icazat aldı. Darüş-şəfqə müəssisələrindən və müəllimlərindən olubdur. İlk tədrisi Fateh zamei-şərifindədir. Yeni fənlərin tədris və mədrəsələrin islahı yolunda çox çalışmış bir zatdır. 1331-də (1912) Istanbulda vəfat etdi və Fateh camei – şərifi yanında dəfn olundu.
+Bu zat təhsilini vətənində başlayıb, Amasiyada davam edən və İstanbulda ikmal etmiş məşhur Tikişli Yusif əfəndidən icazat aldı. Darüş-şəfqə müəssisələrindən və müəllimlərindən olubdur. İlk tədrisi Fateh zamei-şərifindədir. Yeni fənlərin tədris və mədrəsələrin islahı yolunda çox çalışmış bir zatdır. 1331-də (1912) İstanbulda vəfat etdi və Fateh camei – şərifi yanında dəfn olundu.
 
 “Təlxis-ün-nəhv”, “Mizan əl-əzhan fi məntiq”, “Elmi-kəlam”,
 
-“Üsuli-əqaid” kimi əsərləri Istanbul Darüş-şəfqəsində tədris olunmaqdadır.
+“Üsuli-əqaid” kimi əsərləri İstanbul Darüş-şəfqəsində tədris olunmaqdadır.
 
 Hüseynzadə Əli Bəy
 
@@ -1002,14 +1002,14 @@ Bu iki təsir Əli bəyin Darülfünun həyatında ibrazə başlayıb. Burada Ə
 
 Əli bəyin bu dövrünü “Türk yurdu” gözəlcə anladır: “Əli bəyin İstanbul Tibbiyeyi-əsgəriyəsinə daxili oraya ciddi və rayihədar bir Avropa əvayimədəniyyəsinin əsməsi kibi oldu. Tibbiyi-əsgəriyyə Osmanlı məkatibi-aliyəsinin ən yüksəklərindən olmaqla bərabər, Avropa ali məktəblərinə nisbətən ürfaniümumi cəhətlə aşağı və ibtidai idi. Tələbəsinin çoxu Anadolu və Rumelinin uzaq və qaranlıq vilayətlərindən toplanmış bu məktəbdə Əli bəy bir fəcri-şimali kibi parladı.
 
-Bir Avropa gimnazi-klassikində təlim və tərbiyə görmüş olması Avropa mərkəz mədəniyəsindən biri olan Peterburqda Darülfünün tələbəliyi etmiş bulunması, Əli bəyi məlumati-ümumiyyəcə arkadaşlarından çox yüksək tuturdu. Əs-səneyiqədimə ilə ədəbiyyatına aşina olduqdan məadən, Alman, Rus və Ingiltərə ədiblərini xeyli mütaliə etmiş və Şərq ədəbiyyatına müstəşriqlər nöqteyi-nəzərindən vücuf peyda eyləmiş bulunuyordu, üstəsinə rəssam idi, kaman çaliyordu. Arkadaşlarının həman həpsi dövri-qədim üdəbasının ism və rəsmlərini ancaq küçük larosdan biliyorlardı; Rus əfkar və ədəbiyyatına qətiyyən biganə idilər, çoxunun gərb əfkar və ədəbiyyatına vüqufları da ancaq fransız qramer və lektorlarında höccələnən parçalara münhəsin qalmış idi. Əli bəy İstanbul məktəbi-tibbiyəsinə ğərb əfkarını, ğərb ədəbiyyatını, ğərb ürfan və mədəniyyətini, hasili gərbi tanımaqda professorlarından çox xidmət etdi. Arkadaşlarından Doktor Abdulla Cövdət bəy
+Bir Avropa gimnazi-klassikində təlim və tərbiyə görmüş olması Avropa mərkəz mədəniyəsindən biri olan Peterburqda Darülfünün tələbəliyi etmiş bulunması, Əli bəyi məlumati-ümumiyyəcə arkadaşlarından çox yüksək tuturdu. Əs-səneyiqədimə ilə ədəbiyyatına aşina olduqdan məadən, Alman, Rus və İngiltərə ədiblərini xeyli mütaliə etmiş və Şərq ədəbiyyatına müstəşriqlər nöqteyi-nəzərindən vücuf peyda eyləmiş bulunuyordu, üstəsinə rəssam idi, kaman çaliyordu. Arkadaşlarının həman həpsi dövri-qədim üdəbasının ism və rəsmlərini ancaq küçük larosdan biliyorlardı; Rus əfkar və ədəbiyyatına qətiyyən biganə idilər, çoxunun gərb əfkar və ədəbiyyatına vüqufları da ancaq fransız qramer və lektorlarında höccələnən parçalara münhəsin qalmış idi. Əli bəy İstanbul məktəbi-tibbiyəsinə ğərb əfkarını, ğərb ədəbiyyatını, ğərb ürfan və mədəniyyətini, hasili gərbi tanımaqda professorlarından çox xidmət etdi. Arkadaşlarından Doktor Abdulla Cövdət bəy
 Əli bəyin məktəbi-tibbiyyədəki təsirlərini şöylə nəql ediyor: “Əli bəy sakin və mütəfəkkir hamiylə əsrarəngiz vəzi-izlətpərvərisiylə üzərimizə bir... təsiri icra edirdi. Əvət, o bir Rəsülül-həq idi”. Əli bəy ülum sahəsində də arkadaşlarına yeni üfüqlər açıb göstərdi. O gəlincəyə qədər Məktəbi-tibbiyeyi-şahanənin xəbəri yox idi. Əli bəy Mendeleyev sistemini öyrətdi. Əli bəy Şərq ülum və ədəbiyyatından da başqa dürlü bəhs ediyordu. Məsələn, Sərfi-Şərq üsuliylə əzbərlədilək, yaxud səhvü bəlağət tədqiqatilə uğraşılan “Rubayati-Ömər Xəyyam” Almanlardan və Jukovskidən öyrəndiyi üsul ilə öylə təşrih və izah ediyordu ki, arkadaşları barmaqlarını isiriyorlardı. Abdulla Cövdət bəyin daha tələbə ikən nəşr etdiyi “Ramazan bağçası” ünvanlı bir məcmuədə Əli bəyin Ömər Xəyyama dair müstəşriqlərdən toplama məlumatı intişar etdi. Ə.H. imzasını daşıyan bu məqalə Əli bəyin ilk mətbu əsəridir.
 
 1895 tarixində Əli bəy doktor olub, İstanbulda Heydər Paşa xəstəxanasına təyin olunmuşdu. Rəsmi xidməti Əli bəyi mühərrirlikdən ayırmadı – Hötenin “Faust”unu tərcüməyi davam edirdi. Birinci parçaları “Məlumat” risaləsində “Salyani” imzasilə basıldı.
 
-Osmanlı-Yunan müharibəsində (1897) Doktor Əli bəy Tisaliyaya göndərilmişdi. Hərbdən sonra Istanbula gəlib, yenə Heydər Paşa xəstəxanasında qulluq edibdir. 1900 sənəsi müsabiqə imtəhanını qazanıb Əskəri-tibbiyyə məktəbində cildi və firəngi xəstəlikləri müəlliminə müavin təyin olundu. Lakin Əbdülhəmid dövrü onu rahat buraxmadı və Əli bəy Qafqaza qayıtmağa məcbur oldu.
+Osmanlı-Yunan müharibəsində (1897) Doktor Əli bəy Tisaliyaya göndərilmişdi. Hərbdən sonra İstanbula gəlib, yenə Heydər Paşa xəstəxanasında qulluq edibdir. 1900 sənəsi müsabiqə imtəhanını qazanıb Əskəri-tibbiyyə məktəbində cildi və firəngi xəstəlikləri müəlliminə müavin təyin olundu. Lakin Əbdülhəmid dövrü onu rahat buraxmadı və Əli bəy Qafqaza qayıtmağa məcbur oldu.
 
-1905-ci il tarixdə həziran ayında Hacı Zeynalabdin Tağıyev, Əli bəy, Əhməd bəy Ağayev və Əlimərdan bəy Topçubaşev “Həyat” qəzetəsini təsis etdilər. Iki il qədər müdirliyi Əli bəy öhdəsində idi.
+1905-ci il tarixdə həziran ayında Hacı Zeynalabdin Tağıyev, Əli bəy, Əhməd bəy Ağayev və Əlimərdan bəy Topçubaşev “Həyat” qəzetəsini təsis etdilər. İki il qədər müdirliyi Əli bəy öhdəsində idi.
 Türkliyə və hal-hazırdakı elmlərə dair mühüm məqalələri var idi.
 
 Millətin yaşaya bilməsi və tərəqqi etməsi üçün bir əsas olaraq “Türkləşmək, islamlaşmaq və avropalılaşmaq” lüzumunu iddia eyləmişdi.
@@ -1020,11 +1020,11 @@ Millətin yaşaya bilməsi və tərəqqi etməsi üçün bir əsas olaraq “Tü
 
 “Füyuzat” müdirinin haqqında “Türk yurdu”nun rəyi şayani-diqqətdir: “Füyuzat” məcmuəsinin baş mühərriri biltəb türkdür və türkçidir.
 
-“Füyuzat” qapandıqdan sonra Əli bəy “Irşad” (1908), “Tərəqqi” (1908) və “Həqiqət” (1909) qəzetlərində çalışdı. Məşhur əsəri olan “Siyasətfürüst” bu qəzetələrin təfriqə sütununda basılmışdı. Natəmam qalan bu əsərin fikir əsası Dantenin “Məzhəkeyi-ilahiyyə”sindən məlhəm İranın qüvveyi-xəyaliyəsinin bir tarixidir. Bunda Adəm atanın zühurundan bəri gəlib-keçən İran Kəsraləri, şahları, xanları, Əbu əs-səlatii Kəyumərsin hüzurunda rəsmi bir keçid yapırlar. Hal-hazıra məxsus bəzi adamlar da o Keçidirəsmə tamaşa edirlər. Hökmdarlar dünyada eylədikləri yaxşılıq və pisliyə görə behişti bir səadət və ya cəhənnəmi bir əzab içində qalırlar. “Siyasətfürüst”da Əli bəyin dini, əxlaqi, siyasi və milli fikirləri bəyan olunur.
+“Füyuzat” qapandıqdan sonra Əli bəy “İrşad” (1908), “Tərəqqi” (1908) və “Həqiqət” (1909) qəzetlərində çalışdı. Məşhur əsəri olan “Siyasətfürüst” bu qəzetələrin təfriqə sütununda basılmışdı. Natəmam qalan bu əsərin fikir əsası Dantenin “Məzhəkeyi-ilahiyyə”sindən məlhəm İranın qüvveyi-xəyaliyəsinin bir tarixidir. Bunda Adəm atanın zühurundan bəri gəlib-keçən İran Kəsraləri, şahları, xanları, Əbu əs-səlatii Kəyumərsin hüzurunda rəsmi bir keçid yapırlar. Hal-hazıra məxsus bəzi adamlar da o Keçidirəsmə tamaşa edirlər. Hökmdarlar dünyada eylədikləri yaxşılıq və pisliyə görə behişti bir səadət və ya cəhənnəmi bir əzab içində qalırlar. “Siyasətfürüst”da Əli bəyin dini, əxlaqi, siyasi və milli fikirləri bəyan olunur.
 
 Əli bəyin “Əbdi-qəlaf və məhfuzə” adlı bir hekayəsi də var. Mətbuatdan çəkildikdən sonra Əli bəy Hüseynzadə Bakıda “Səadət” məktəbində bir müddət müdirlik eyləmişdir.
 
-1910 tarixində Əli bəy Istanbula gəldi və müsabiqə imtəhanına girib, təkrar qazandı və Darülfünunun Tibb şöbəsində cildi və Firəngi xəstəliyin müdiriyyəti şefi oldu. Bir müddət sonra Məclisi-səhiyyə əzaliğəyə təyin olundu. Əli bəy “Türk Yurdu” məcmuəsinin müəssislərindəndir; “Türk ocağı” klubunun ağsaqqalları cərgəsinə seçildi. “İttihad və Tərəqqi” firqəsinin Üçüncü qurultayında məclisiümumi ezalığına intixab olundu.
+1910 tarixində Əli bəy İstanbula gəldi və müsabiqə imtəhanına girib, təkrar qazandı və Darülfünunun Tibb şöbəsində cildi və Firəngi xəstəliyin müdiriyyəti şefi oldu. Bir müddət sonra Məclisi-səhiyyə əzaliğəyə təyin olundu. Əli bəy “Türk Yurdu” məcmuəsinin müəssislərindəndir; “Türk ocağı” klubunun ağsaqqalları cərgəsinə seçildi. “İttihad və Tərəqqi” firqəsinin Üçüncü qurultayında məclisiümumi ezalığına intixab olundu.
 
 Son zamanlar Əli bəy çox oxuyur, heyfa ki, bir şey qələmə almayır.
 

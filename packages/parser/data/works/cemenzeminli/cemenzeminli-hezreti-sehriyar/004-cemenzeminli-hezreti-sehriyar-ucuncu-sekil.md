@@ -17,7 +17,7 @@ status: DRAFT
 *ortalıqda mərmər masalar və adi sandalyalar qoyulmuşdur. Kanapelərin arasında paltar asqıları var.*
 *Masaların üzərində məcmuə, qəzet görünür. Sağ tərəfdə iki saqqallı kişi şətrənc oynayır, sol tərəfdə bir*
 *zənci ilə gənc bir qız oturub qəhvə içirlər. Arabir zənci qızı qucaqlayıb öpür və bu hərəkətə kimsə*
-*əhəmiyyət verməyir. Bir-iki kokot oturub gənclərlə gözləşirlər. Bağır ilə Ibadulla nərdtaxta oynayırlar.*
+*əhəmiyyət verməyir. Bir-iki kokot oturub gənclərlə gözləşirlər. Bağır ilə İbadulla nərdtaxta oynayırlar.*
 *Qabaqlarında boş qəhvə stəkanları var. Hərdən bir oyundan aralanıb danışırlar. Tez-tez qapı açılır,*
 *qəhvəxanaya yeni adamlar – kişilər və qadınlar girir-çıxırlar. Kənarda bir qoca oturub yazır. Səs*
 *gəldikdə sinirlənərək başını qaldırır, öz-özünə mırıl-*
@@ -71,7 +71,7 @@ Bir kürd kralı çıxmış, Parisə doğru gəlməkdə imiş... Ah, karata ingi
 
 **İbadulla** (oyuna davam edərək). Xəndan əfəndi, yanı bu Kürdüstandan bir şey çıxar?
 
-**Xəndanəfəndi**. Kim bilir, bəradər, Bolqariyadan, Sırpdan, Romaniyadan... çıxmadımı? Həp bizim hesabımıza. Kiçildikcə kiçiliriz... Suriya, Fələstin, Ərəbistan, Iraq. Nələr verdik.
+**Xəndanəfəndi**. Kim bilir, bəradər, Bolqariyadan, Sırpdan, Romaniyadan... çıxmadımı? Həp bizim hesabımıza. Kiçildikcə kiçiliriz... Suriya, Fələstin, Ərəbistan, İraq. Nələr verdik.
 
 **İbadulla** (gülərək). Zərər yox, əfəndim, Kürdüstanı da verin canınız qurtarsın.
 
@@ -87,7 +87,7 @@ Bir kürd kralı çıxmış, Parisə doğru gəlməkdə imiş... Ah, karata ingi
 
 **İbadulla**. Buna baxmayaraq, kürdlərə də istiqlaliyyət vermək istəməyirsən.
 
-**Xəndanəfəndi**. Iştə bu olmaz. Bunlar həp ingilis oyunudur. Suriya, İraq müstəqilmi? Millətlərin müqəddəratı deyə bağırdılar.
+**Xəndanəfəndi**. İştə bu olmaz. Bunlar həp ingilis oyunudur. Suriya, İraq müstəqilmi? Millətlərin müqəddəratı deyə bağırdılar.
 
 Bizdən alıb, özlərinə müstəmləkə yapdılar. Kürdüstan da ayrılsa, böylə olacaq. Yox, əfəndim, diplomatların tatlı dilinə aldanmağa vaxtımız yoxdur.
 
@@ -132,7 +132,7 @@ Yəqin sən də mütəsərrifliyə çağırılacaqsan. Bizə də bir katiblik ye
 
 **Süleyman Salehbəy**. Verərəm.
 
-**Ibadulla**. Yaşa, yaşa! (Xəndana). Ənfəs, əfəndim, ənfəs!
+**İbadulla**. Yaşa, yaşa! (Xəndana). Ənfəs, əfəndim, ənfəs!
 
 **Xəndanəfəndi**. Ənfəs!
 
@@ -142,7 +142,7 @@ Biz neçün satmayalım?
 
 **İbadulla**. Bu bəlli, iş və bacarıq lazımdır.
 
-**Süleyman Salehbəy**. İkisi də bəndə. Istərsinizsə, iş verim.
+**Süleyman Salehbəy**. İkisi də bəndə. İstərsinizsə, iş verim.
 
 **Bağır**. Razıyıq. Xəndan əfəndinin fikrini soruşmalı.
 
@@ -176,13 +176,13 @@ Məsələni bildinmi? Müraciət edənin adını və adresini yazacaqsan...
 
 **Xəndanəfəndi**. Əfəndim, insan... tühaf oluyor.
 
-**Süleyman Salehbəy**. Tühaf olmazsan, alışarsan (ciddi). Oturun! (otururlar). Əfəndilər, Ibadullanın vəzifəsi sonra başlayacaq (cibindən pul çıxarıb İbadullaya verir). Şunu al kəndinə bir otaq kirala.
+**Süleyman Salehbəy**. Tühaf olmazsan, alışarsan (ciddi). Oturun! (otururlar). Əfəndilər, İbadullanın vəzifəsi sonra başlayacaq (cibindən pul çıxarıb İbadullaya verir). Şunu al kəndinə bir otaq kirala.
 
 İyi də bir əlbəsə yapdır.
 
 **İbadulla**. Yaşa! (pulu gizləyir).
 
-**Süleyman Salehbəy**. Əfəndilər, vəzifəniz bəlli. Zahirinizə böyük məna verməlisiniz. Ilk müvəffəqiyyətlər zahirdən çox asılıdır.
+**Süleyman Salehbəy**. Əfəndilər, vəzifəniz bəlli. Zahirinizə böyük məna verməlisiniz. İlk müvəffəqiyyətlər zahirdən çox asılıdır.
 
 **Xəndanəfəndi**. (ayağa qalxıb, səhnənin ön tərəfinə yanaşır və üzünü tamaşaçılara çevirərək) – Əfəndilər, vəzifəniz bəlli. Zahirinizə böyük məna verməlisiniz. İlk müvəffəqiyyətlər zahirdən çox asılıdır. (Sükut)... Ənfəs!
 

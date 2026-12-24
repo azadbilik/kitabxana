@@ -28,7 +28,7 @@ status: DRAFT
 
 **Nökər**. Ağa, dəxi niyə acığın tutur, aşpaz övrət göndərmişdi bazara, dolmadan ötrü kələm almağa.
 
-**Hacı Mehdi**. Yaxşı, bazara getməmişdən gəlib mənə deyə bilməzdin, heyvan? Kişi iki saatdır gəlib müntəzirdir. Itil gözümün qabağından!
+**Hacı Mehdi**. Yaxşı, bazara getməmişdən gəlib mənə deyə bilməzdin, heyvan? Kişi iki saatdır gəlib müntəzirdir. İtil gözümün qabağından!
 
 **Nökər** (öz-özünə söylənir). Erməniyə koxa dedilər, çuxasını özgəyə götürtdü. İndi buna da ağa dedilər, qudurdu.
 
@@ -92,7 +92,7 @@ status: DRAFT
 
 **Hacı Mehdi**. Ay rəhmətliyin oğlu, dəxi artıq söz lazım deyil, işini gör.
 
-**Mirzə Heydər**. (Gülpəriyə). Gülpəri, bilirsən, hacı istəyir qəssab Nəbinin qızı Güllünü alsın. Ondan ötrü səni çağırmışıq ki, gedəsən qəssab Nəbinin arvadının yanına elçiliyə. İndi hər nə deyəcəksən, nə tövr söz açacaqsan, o sənin işİndir. Onu sən yaxşı bilirsən. Elə ki işi qurtardın, hacı sənə bir yaxşı xələt verəcək.
+**Mirzə Heydər**. (Gülpəriyə). Gülpəri, bilirsən, hacı istəyir qəssab Nəbinin qızı Güllünü alsın. Ondan ötrü səni çağırmışıq ki, gedəsən qəssab Nəbinin arvadının yanına elçiliyə. İndi hər nə deyəcəksən, nə tövr söz açacaqsan, o sənin işindir. Onu sən yaxşı bilirsən. Elə ki işi qurtardın, hacı sənə bir yaxşı xələt verəcək.
 
 **Gülpəri**. Ay başına dönüm, qəssab Nəbinin arvadı bir lovğa şeydir, o heç İndiyə kimi gözəl-göyçək cavan oğlanları bəyənməyib, onlara qız verməyib. İndi mən ora getsəm, vallahi məni it ilən qovarlar. Deyərlər ki, ay kaftar, bizim qızımız qırmızı saqqallı, qoca kişinin tayıdır?! Hərçənd hacı dövlətlidir, amma genə qəssabın arvadı günü üstünə qız verməz.
 
@@ -146,9 +146,9 @@ status: DRAFT
 
 **Ələsgər**. Ay Hacı Mehdi, dəli olubsan nədir? Saqqalının ağ vaxtında bu nə işdir tutursan? Ağlın başından çıxıbdır, nədir? (Üzünü tutur Mirzə Heydərə) A kişi, sənin burada nə işin var? Çıxıb getsənə göbək yazmağın dalınca! Adam tapmayırsan başına ip salıb oynatmağa! Dur buradan, xəbis!
 
-**Mirzə Heydər**. Ay ağa Ələsgər, dəxi nə üçün acıqlanırsan? Mən öz başıma gəlməmişəm ki! Məni də çağİran var ki, gəlmişəm də!
+**Mirzə Heydər**. Ay ağa Ələsgər, dəxi nə üçün acıqlanırsan? Mən öz başıma gəlməmişəm ki! Məni də çağiran var ki, gəlmişəm də!
 
-**Ələsgər**. Çox danışıb səni bura çağİran, səninlə belə! Dur buradan!
+**Ələsgər**. Çox danışıb səni bura çağiran, səninlə belə! Dur buradan!
 
 *Mirzə istəyir dursun.*
 

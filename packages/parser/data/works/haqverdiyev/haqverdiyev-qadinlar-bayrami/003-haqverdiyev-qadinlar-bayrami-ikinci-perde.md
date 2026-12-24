@@ -83,7 +83,7 @@ Ah ılqadın. Səni boya-başa çıxasan, ay belə qız! Günü sabah ərizə ve
 *Hadi, Balakişi, Zaman gəlib səhnədən keçirlər. Zaman vəziyyəti*
 *görüb, qızını çağırır.*
 
-**Zaman**. Növrəstə, buraya gəl. (Növrəstə gəlir.) O danışdığın oğlan kİmdir?
+**Zaman**. Növrəstə, buraya gəl. (Növrəstə gəlir.) O danışdığın oğlan kimdir?
 
 **Növrəstə**. Salman əminin oğludur. Təzə müəllim gəlibdir.
 
@@ -109,7 +109,7 @@ Ah ılqadın. Səni boya-başa çıxasan, ay belə qız! Günü sabah ərizə ve
 *edə-edə mehriban gedirlər. Səhnənin sağ tərəfində bir dəstə pioner baraban çalaraq gəlib bir*
 *tərəfdən nizamla dayanırlar. Sol tərəfdən məktəb uşaqları – qızlar və oğlanlar qarışıq,*
 *qabaqlarında bir dəstə aşıq, əllərində bayraq, daxil olub bir tərəfdən dayanırlar. Bir dəstə*
-*kənd qadınları və kişilər də gəlib dayanırlar. Iki-üç dəqiqədən sonra iki nəfər kişi, bir nəfər*
+*kənd qadınları və kişilər də gəlib dayanırlar. İki-üç dəqiqədən sonra iki nəfər kişi, bir nəfər*
 *qadın çıxırlar. Dallarınca Cahan gəlib sədarətdə əyləşir. Cahanı gördükdə hər tərəfdən alqış*
 *qalxır.*
 

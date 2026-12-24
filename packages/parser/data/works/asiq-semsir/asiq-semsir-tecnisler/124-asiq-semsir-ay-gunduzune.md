@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Danma, a sirdaşım, Haqq sözü məndən,
-And vermİŞəm səni Ay gündüzünə.
+And vermişəm səni Ay gündüzünə.
 Soruşuram üstü örtülü səndən,
 Əsər yaxasına, ay gündüzünə.
 

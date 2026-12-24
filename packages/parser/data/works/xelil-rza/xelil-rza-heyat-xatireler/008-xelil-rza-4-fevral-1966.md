@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1672-Heyat_Heyat_Deye_Chirpinan_Konul-Xelil_Rza_Uluturk-Baki-2009-292s.pdf#page=38
 status: DRAFT
 ---
-Gec yatdığım və sübhəcən həyəcan keçirdiyim, düşündüyüm üçün səhər yuxudan gəl oyandım. Məni düşünduran fikirlərdən biri də bu idi ki, dünən “Qayınana” tamaşasından qayıdandan sonra Mirzə Cavadgilə baş çəkmİŞ və gözəl bir məclisdə süfrə üstünə gəlib çıxmışdım. Sən demə Yusifin on beş yaşı tamam olubmuş. Mən xəbərsiz, hədiyyəsiz. Ancaq on gün bundan qabaq Mirzə Cavad müəllim Rəfiqə müəllimə və əzizlərilə bərabər bizə nə qədər sevinc içində qırmızı xonça ilə gəlmişdilər! Balaca Rzanın dünyaya gəlişini təbrik etmək üçün Rəfiqə müəllimənin bİŞirdiyi qoğalların dadi damağımızdan hələ də getməyib.
+Gec yatdığım və sübhəcən həyəcan keçirdiyim, düşündüyüm üçün səhər yuxudan gəl oyandım. Məni düşünduran fikirlərdən biri də bu idi ki, dünən “Qayınana” tamaşasından qayıdandan sonra Mirzə Cavadgilə baş çəkmiş və gözəl bir məclisdə süfrə üstünə gəlib çıxmışdım. Sən demə Yusifin on beş yaşı tamam olubmuş. Mən xəbərsiz, hədiyyəsiz. Ancaq on gün bundan qabaq Mirzə Cavad müəllim Rəfiqə müəllimə və əzizlərilə bərabər bizə nə qədər sevinc içində qırmızı xonça ilə gəlmişdilər! Balaca Rzanın dünyaya gəlişini təbrik etmək üçün Rəfiqə müəllimənin bişirdiyi qoğalların dadi damağımızdan hələ də getməyib.
 
 Nə isə... Yusifi bu gün münasib bir hədiyyə ilə yad etmək fikri ilə evdən çıxdım. Şaxtadır. Narın qar yağır. Bakıda bu ilə birinci qar. Sahildə alma ağaclarının çiçək açdığı bir vaxtda yağan qar. Yenə gec deyil. Təki qar bol olsun!
 

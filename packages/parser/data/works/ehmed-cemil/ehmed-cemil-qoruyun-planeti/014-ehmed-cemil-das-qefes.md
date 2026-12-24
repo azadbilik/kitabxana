@@ -15,7 +15,7 @@ status: DRAFT
 
 Yox, o, Roma qullarına daşdan tikilmiş
 Barmaqlığı gün görməyən bir qəfəs deyil!
-Yox, o, orta əsrlərdə dara çəkilmİŞ
+Yox, o, orta əsrlərdə dara çəkilmiş
 Qiyamçılar sinəsindən qopan səs deyil!
 
 O qəfəsin hər sütunu bir dar ağacı,

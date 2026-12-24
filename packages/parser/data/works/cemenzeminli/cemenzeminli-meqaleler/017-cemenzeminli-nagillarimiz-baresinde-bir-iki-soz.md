@@ -19,7 +19,7 @@ Haqqın nahaqqa qələbə çalması bir bizdə deyil, başqa millətlərin nağ�
 
 Onlarda da haqq tərəfdarları yox olmur, fənahərəkətlilər özgələrə qurduqları tələyə düşüb məhv olurlar.
 
-Başqa nağıllarda gözə çarpan 3, 7, 40 rəqəmlərindən “Caçcı”da yalnız 3 və 40- a təsadüf edirik. Türküstanda və türk-tatarların təsiri olaraq rus nağıllarında rast gəldiyimiz 9 rəqəmini bizdə görmürük. Deməli, zərdüşti fəlsəfə və etiqadından doğma nağıllarımız yalnız dil etibarilə türkləşmişlər. Irqi rəqəmini nağıllarda işlədən Orta Asiya yalnız dilcə deyil, məzmunca da nağıllara təsir etmişdir.
+Başqa nağıllarda gözə çarpan 3, 7, 40 rəqəmlərindən “Caçcı”da yalnız 3 və 40- a təsadüf edirik. Türküstanda və türk-tatarların təsiri olaraq rus nağıllarında rast gəldiyimiz 9 rəqəmini bizdə görmürük. Deməli, zərdüşti fəlsəfə və etiqadından doğma nağıllarımız yalnız dil etibarilə türkləşmişlər. İrqi rəqəmini nağıllarda işlədən Orta Asiya yalnız dilcə deyil, məzmunca da nağıllara təsir etmişdir.
 
 Bizdə “biri varmış, biri yox imiş, allah var imiş, bəndəsi çox imiş”, – deyə zərdüşti etiqadına bir də islam sərlövhəsi əlavə olunur.
 Özbəklərin sərlövhəsi daha həyati və millidir: “Bar ikan, yok ikan, ac ikan, tox ikan, buru biqəval ikan, tülkü yasvıl ikan, gözkun falbil ikan, çomçok çakçı ikan, comalı azğiyu ikan, qaz çörpayçı ikan,
@@ -214,7 +214,7 @@ Caçcı dedi:
 
 Qarı qapıya təkan vurduqda başı əzilib yıxıldı. Caçcı qapını açıb çıxdı. Çomağı çəkdi qarını öldürməyə, qarı dedi:
 
-– Indi ki, məni öldürürsən, sənə bir şey öyrədim: Mənim qanımdan bir damcı aparıb, hər kəsin burnuna damızsan, dirilər.
+– İndi ki, məni öldürürsən, sənə bir şey öyrədim: Mənim qanımdan bir damcı aparıb, hər kəsin burnuna damızsan, dirilər.
 
 Caçcı qarını öldürdü. Qanından bir damcı aparıb padşahın qızının burnuna damızdı. Qız o saat asqırıb, ayıldı. Caçcı dedi ki, hamı ölmüşdü, bircə sənin ürəyin getmişdi, ayıldın.
 

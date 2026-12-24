@@ -113,7 +113,7 @@ YASƏMƏN gəlir. Diqqətlə Məryəmə baxır.
 
 **Yasəmən** — Məsələn... *(Pauza)*. Bu günlərdə qəribə bir informasiya verdik, oxucular şoka düşdü... Bəlkə də eşitmiş olarsan. Xəstəxanların birində qeyri-adi bir əməliyyat ediblər: bir nəfərin beynini başqa sına köçürüb lər.
 
-**Məryəm** — Bu məlumatı mən də eşitmİŞəm... Amma inanmağım gəlmir.
+**Məryəm** — Bu məlumatı mən də eşitmişəm... Amma inanmağım gəlmir.
 
 **Yasəmən** — Niyə ki?.. Əvvəllər ürək köçürülməsinə də inanmırdılar. Ancaq indi...
 

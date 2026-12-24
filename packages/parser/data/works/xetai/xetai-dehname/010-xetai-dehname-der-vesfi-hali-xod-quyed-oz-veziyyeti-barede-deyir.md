@@ -14,7 +14,7 @@ status: DRAFT
 Bu növ ilə iş kim, oldu bəd hal,
 Hər ruz mana keçirdi bir sal.
 Naləm gecələr olurdu yahu,
-Incəldi tənim misali-yek mu.
+İncəldi tənim misali-yek mu.
 Həm yox mana bir rəfiqü həmdəm
 Kim, eyləyə bu yaramə məhrəm.
 Həm səbrü qərarə taqətim yox,

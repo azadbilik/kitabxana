@@ -67,7 +67,7 @@ Salman. Qəm yemə, ata. Bir az keçər rahat olarsan. Bundan sonra sən evdə o
 
 **İsrafil**. Ay oğul, yuxu görürsən, nədi? Başı qapazlı fəqir-füqəra işmi apara bilər?
 
-**Salman**. Doğrudan da, bu işlər indiyə kimi çox adama yuxu kimi gəlirdi. Amma bu yolda işləyənlər də az deyildi. Işləyənləri öldürürdülər, Sibirə sürgün edirdilər. Onlar buna baxmayıb sözlərinin üstündə mərdi-mərdana dururdular və deyirdilər: füqəra milyonlarcadır, dövlətlilər minlərcə. Az çoxa ağalıq eləyə bilməz. Hökumət çoxun əlində olmalıdır. Bu yolda zəhmət çəkənlərin başında, canından keçən, ölümdən qorxmayan bir adam var ki, ona yoldaş Lenin deyirlər. Tamam Rusiyada bu saat işçi-kəndlilər onun sayəsində hökumətlik edirlər. İndi növbət bizə gəlir.
+**Salman**. Doğrudan da, bu işlər indiyə kimi çox adama yuxu kimi gəlirdi. Amma bu yolda işləyənlər də az deyildi. İşləyənləri öldürürdülər, Sibirə sürgün edirdilər. Onlar buna baxmayıb sözlərinin üstündə mərdi-mərdana dururdular və deyirdilər: füqəra milyonlarcadır, dövlətlilər minlərcə. Az çoxa ağalıq eləyə bilməz. Hökumət çoxun əlində olmalıdır. Bu yolda zəhmət çəkənlərin başında, canından keçən, ölümdən qorxmayan bir adam var ki, ona yoldaş Lenin deyirlər. Tamam Rusiyada bu saat işçi-kəndlilər onun sayəsində hökumətlik edirlər. İndi növbət bizə gəlir.
 
 **İsrafil**. Ay bala, sən bu işləri haradan bilirsən, bəs indiyədək niyə danışmırdın?
 
@@ -113,7 +113,7 @@ Salman. Hacı Bayramın evinə girmək bəd olmaz. Evi yaxşı evdir, kənd idar
 
 **İsrafil**. Bir belə ki, sən onu tərif eləyirsən, onu görüm dünya durduqca dursun.
 
-**Salman**. Necə tərif eləməyim? Mənim və yoldaşlarımın gözlərini açan, xalqı haqq yola çağİran o deyilmi?
+**Salman**. Necə tərif eləməyim? Mənim və yoldaşlarımın gözlərini açan, xalqı haqq yola çağiran o deyilmi?
 
 *Mirzə Həsən gəlir.*
 
@@ -135,7 +135,7 @@ dilənib külfət saxlayırdım. İndi daha böyüyübdür, bundan sonra da o
 
 qazansın məni dolandırsın.
 
-Mir zə Həsən. Sən elə eləmə, Israfil dayı. Mən sənin dilindən bir ərzihal yazaram, göndərərəm lazımi yerinə, sənin uşaqların böyüyüb səni saxlamağa qadir olunca, sənə məvacib kəsərlər. Uşaqların ikisini də göndər mənim yanıma dərs oxusunlar, savad alsınlar. Savadlandılarmı, hər biri bir iş sahibi olar. Sən də rahat yaşarsan.
+Mir zə Həsən. Sən elə eləmə, İsrafil dayı. Mən sənin dilindən bir ərzihal yazaram, göndərərəm lazımi yerinə, sənin uşaqların böyüyüb səni saxlamağa qadir olunca, sənə məvacib kəsərlər. Uşaqların ikisini də göndər mənim yanıma dərs oxusunlar, savad alsınlar. Savadlandılarmı, hər biri bir iş sahibi olar. Sən də rahat yaşarsan.
 
 **İsrafil**. İndi Salmanın gedib hacı Bayramın evində qulluq eləməsini məsləhət görmürsən?
 
@@ -145,7 +145,7 @@ M ir zəHəsən (bir qədər fikirdən sonra). Hələlik qoy getsin. (Salmana) E
 
 **İsrafil**. Mən bunu anlamadım, ay mirzə. Məni dürüst başa sal. Necə yəni onun malını əlindən alıb camaata verəcəklər?
 
-M ir zəHəsən. Burada başa düşməməli bir şey yoxdur. Hacı Bayram üçün dövlət, mal qazanan haman onun qapısındakı rəncbərlərdir, çobanlardır, naxırçılardır, kəndin kişiləri, arvadlarıdır. Bunlar zəhmət çəkiblər, zəhmətlərinin meyvəsini Hacı Bayram yeyib. İndi ona deyəcəklər ki, daha kifayət edər: mal zəhmət çəkənİndir, hazır üstündə oturub müftə yeyənlərin deyil. Odur ki, onun əlindəki camaat qazandığı malı alıb, camaatın özünə verəcəklər. İndi başa düşdünmü?
+M ir zəHəsən. Burada başa düşməməli bir şey yoxdur. Hacı Bayram üçün dövlət, mal qazanan haman onun qapısındakı rəncbərlərdir, çobanlardır, naxırçılardır, kəndin kişiləri, arvadlarıdır. Bunlar zəhmət çəkiblər, zəhmətlərinin meyvəsini Hacı Bayram yeyib. İndi ona deyəcəklər ki, daha kifayət edər: mal zəhmət çəkənindir, hazır üstündə oturub müftə yeyənlərin deyil. Odur ki, onun əlindəki camaat qazandığı malı alıb, camaatın özünə verəcəklər. İndi başa düşdünmü?
 
 **İsrafil**. Çox gözəl başa düşdüm. Bəs bunu İndiyədək niyə eləmirdilər?
 

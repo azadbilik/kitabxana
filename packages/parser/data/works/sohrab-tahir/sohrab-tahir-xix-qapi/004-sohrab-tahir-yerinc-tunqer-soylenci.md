@@ -98,7 +98,7 @@ Dağ köküslər, üstün, qızmış beyinlər,
 Cırıq-cırıq olur qalın geyimlər,
 Kim üstündür, bunu güləş göstərər.
 Biri beldən, biri qıçdan yapışır,
-Iki kəldir, iki qurddur, qarpışır,
+İki kəldir, iki qurddur, qarpışır,
 Bir yer üçün iki yerinc çarpışır,
 Kim üstündür, bunu güləş göstərər.
 

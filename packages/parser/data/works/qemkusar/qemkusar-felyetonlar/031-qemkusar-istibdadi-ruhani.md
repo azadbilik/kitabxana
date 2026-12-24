@@ -31,7 +31,7 @@ Onlardandamı azadsan?
 Sən eylə bilirsən ki, bundan sonra təqhd mesolosı də olmuyacaq?
 Yoxsa eylə bilirsən ki, Qubadakı Molla Hacı Baba, Qafqaydakı Hacı
 Molİa İsmayil axund, Gəncədəki Hacı Seyid Bağır ağa, Həştərxandakı
-lənkeranlı Molla Əbdülrəhim, Tiflisdəkİ Rüstəm Zal, İrəvandakı
+lənkeranlı Molla Əbdülrəhim, Tiflisdəki Rüstəm Zal, İrəvandakı
 şeyx Elektrik, Bakıdakı filan ağa, Şuşadakı Ağa Əbdürrəhim, Ordubaddakı
 Seyid Murtuza yatıblar nə kefin istodiyini eləyəsən ve hər
 kosi bəyənirsən ona təqlid eləyəsən, yainki bəqa bərmeiyyit qalasan?

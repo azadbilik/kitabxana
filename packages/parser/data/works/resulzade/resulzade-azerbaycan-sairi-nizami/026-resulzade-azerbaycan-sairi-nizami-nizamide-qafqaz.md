@@ -34,8 +34,8 @@ Azərbaycan şairinin yaradıcılığında Qafqazın tutduğu mühüm yeri xüsu
 
 Daranın məğlubiyyətindən sonra İran taxtına çıxan İskəndərin yanına Azərbaycandakı sərkərdənin göndərdiyi bir nəfər gəlir. Bu adam Ermənistanda atəşpərəstliyin hələ də davam etməsi xəbərini gətirir və təfsilatı danışaraq deyir: “Atəşpərəstlikdə qalmış ermənilər başqa bir padşaha tabe olurlar. Ermənilərin hakimləri Abxaziya (Nizamidə “Abxaz”) çarı Duvaliyə tərəfdardırlar – qədəhlərini onun sağlığına qaldırırlar, məmləkət xəracını ona ödəyirlər”. Bu təfsilatdan sonra azərbaycanlılar İskəndəri ayıq saxlamaq üçün bunu da əlavə edirlər: “qarşısı alınmazsa, tezliklə Azərbaycanı da bürüyər”.
 
-Bu xəbəri alan İskəndər dərhal Ermənistan üzərinə yeriyir. Bu hücumla məmləkəti alır, atəşpərəstlikdən orada bir əsər qoymur. Bundan sonra Abxaziyaya (Gürcüstan) basqın edir. Hadisədən xəbər tutan Duvali çarəni müqavimət göstərməkdə deyil, padşahın istiqbalına çıxmaqda görür. Iskəndər möhtərəm bir qonaq kimi Abxaziyada çox yaxşı qarşılanır. Bir müddət burada qalır. Nizaminin nəql etdiyi rəvayətə görə, Tiflis şəhərini tikdirir.
-Burada ikən İskəndər Bərdənin şöhrətini eşidir. Iskəndərin marağına səbəb olmuş bu “tərifi” Nizami bizə də təqdim edir. Bu təsvirə görə, Bərdə və onun ətrafının qışda cənnəti andıran bir mənzərəsi varmış: iyulda çəmənlər çiçəklərlə örtülümüş; qışın da bahar yeli kimi ilıq havası varmış, yaşıllıqlarla bürünmüş yer, İrəm bağında olduğu kimi, müşk qoxuyarmış; qızıl və sudan yoğrulmuş kimi, torpağı zəfəran əkinini xatırladarmış; Kür çayı da burdan keçirmiş. Bu yaşıl diyarda yaşayan insanlarda könül xoşluğundan başqa bir şey yoxmuş; hamısı şən və xoşbəxtmişlər.
+Bu xəbəri alan İskəndər dərhal Ermənistan üzərinə yeriyir. Bu hücumla məmləkəti alır, atəşpərəstlikdən orada bir əsər qoymur. Bundan sonra Abxaziyaya (Gürcüstan) basqın edir. Hadisədən xəbər tutan Duvali çarəni müqavimət göstərməkdə deyil, padşahın istiqbalına çıxmaqda görür. İskəndər möhtərəm bir qonaq kimi Abxaziyada çox yaxşı qarşılanır. Bir müddət burada qalır. Nizaminin nəql etdiyi rəvayətə görə, Tiflis şəhərini tikdirir.
+Burada ikən İskəndər Bərdənin şöhrətini eşidir. İskəndərin marağına səbəb olmuş bu “tərifi” Nizami bizə də təqdim edir. Bu təsvirə görə, Bərdə və onun ətrafının qışda cənnəti andıran bir mənzərəsi varmış: iyulda çəmənlər çiçəklərlə örtülümüş; qışın da bahar yeli kimi ilıq havası varmış, yaşıllıqlarla bürünmüş yer, İrəm bağında olduğu kimi, müşk qoxuyarmış; qızıl və sudan yoğrulmuş kimi, torpağı zəfəran əkinini xatırladarmış; Kür çayı da burdan keçirmiş. Bu yaşıl diyarda yaşayan insanlarda könül xoşluğundan başqa bir şey yoxmuş; hamısı şən və xoşbəxtmişlər.
 
 Bu “cənnət diyarın” sahibi Nüşabə adlı bir qadındır. Həyatını eyş-işrətlə keçirən bu qadın ağıl və tədbirilə tanınırmış.
 
@@ -43,11 +43,11 @@ Hökmdar Nüşabənin hökm sürdüyü Bərdə, qadınlar tərəfindən idarə o
 
 Nüşabə qadınlardan başqa heç kəsi yanına buraxmaz, kişilərə ehtiyac duymazmış. Sarayında “kədxuda”lardan geri qalmayan “kədbanu”ları varmış.
 
-Iskəndər ordusu ilə gəlib Bərdənin yaxınlığında düşərgə salır. Getdiyi hər yerdə yerli hökmdarlar tərəfindən qarşılanıb, əlinin öpülməsinə və itaət bildirilməsinə alışmış imperator, qadın padşahın onu qarşılamamasından heyrətə düşür. Nüşabə İskəndəri əsla qarşılamır, yalnız ordusu üçün ərzaq göndərməklə kifayətlənir.
+İskəndər ordusu ilə gəlib Bərdənin yaxınlığında düşərgə salır. Getdiyi hər yerdə yerli hökmdarlar tərəfindən qarşılanıb, əlinin öpülməsinə və itaət bildirilməsinə alışmış imperator, qadın padşahın onu qarşılamamasından heyrətə düşür. Nüşabə İskəndəri əsla qarşılamır, yalnız ordusu üçün ərzaq göndərməklə kifayətlənir.
 
 Bərdənin abadlığı, ədalətlə idarə olunduğu, əhalisinin rifah və əmniyyət içərisində yaşadığı, məmləkətdəki bolluq və gözəllik haqqında danışılan rəvayətləri eşitmiş İskəndər, bir də Nüşabənin ona qarşı göstərdiyi laqeydliyi gördükdə, bu “gözəllik diyarı”nı öz gözləri ilə görmək, öyrənib eşitdiklərini yoxlamaq qərarına gəlir: bir elçi sifətilə özü Nüşabənin sarayına yollanır.  Sarayda İskəndəri qeyri-adi  təntənə ilə qarşılayırlar. Dilbər saray gözəlləri min bir izzət və ehtiramla “elçi”ni qəbul salonuna aparırlar. Nəhayət, Nüşabə onu qəbul edir.
 
-“Elçi” ilə hökmdar arasında baş verən görüş səhnəsi gözlənilməzliklərlə dolu, son dərəcə həyəcanlı və maraqlıdır. Hər şeydən əvvəl, hökmdar qonağının hiyləsini alt-üst edir: onun bir “elçi” deyil, İskəndərin özü olduğunu üzünə vurur. Iskəndər isə bunu inkar etməyə başlayır.
+“Elçi” ilə hökmdar arasında baş verən görüş səhnəsi gözlənilməzliklərlə dolu, son dərəcə həyəcanlı və maraqlıdır. Hər şeydən əvvəl, hökmdar qonağının hiyləsini alt-üst edir: onun bir “elçi” deyil, İskəndərin özü olduğunu üzünə vurur. İskəndər isə bunu inkar etməyə başlayır.
 
 Bu barədə dialoq aşağıdakı şəkildə verilir:
 
@@ -63,7 +63,7 @@ Elçi (İskəndər) – Sənin gözündə böyüyəmsə də, əmin ol, İskənd�
 
 Nüşabə, xidmətçi qızlardan birinə padşahın şəkilləri olan ipək kolleksiyanı gətirməyi əmr edir. Gətirirlər. Kolleksiyanın bir guşəsini açır və İskəndərə: “bax!” – deyir.
 
-Iskəndər, Nüşabənin göstərdiyi guşəni açaraq öz şəklini görür; yaxalandığını başa düşür, fikrə dalır.
+İskəndər, Nüşabənin göstərdiyi guşəni açaraq öz şəklini görür; yaxalandığını başa düşür, fikrə dalır.
 
 Nüşabə: Narahat olma, məni də yad bilmə, özünə düşmən sayma! Zati-alini təqdir edənlərdənəm. Harda olur-olsun, qulluğa hazıram, nəqşini (şəklini – red.) sənə göstərməyim, vurduğum nəqşin (naxışın – red.) tutduğunu göstərmək üçündür; təsəvvür etdiyim bütün naxışlardan könlümə yatanı ancaq səninkidir. Tanrı sağlıq versin. Doğruluğuma özün şahid olacaqsan!
 
@@ -71,7 +71,7 @@ Daha bir çox maraqlı məqamlar və süni yeməklərdən ibarət süfrə kimi g
 
 Bundan sonra İskəndər Şirvan yolu ilə Dərbəndə gedir. Amma yola düşməzdən qabaq İskəndər bir müşavirə keçirir: bütün sərkərdələrini toplayaraq xalqlar arasında dostluq prinsipinə hörmətlə kraliça Nüşabənin sağlığına qədəh qaldırdıqdan sonra İskəndər bu sözləri deyir:
 
-“Əvvəlcə buradan geri dönüb Ruma getmək niyyətində idim. Indi fikrimi dəyişdim: bütün dünyanı görmək və tutmaq qərarına gəldim!”
+“Əvvəlcə buradan geri dönüb Ruma getmək niyyətində idim. İndi fikrimi dəyişdim: bütün dünyanı görmək və tutmaq qərarına gəldim!”
 
 Şair, nəzərdə tutulan bu səfərin keçiləcək ilk mərhələsini də bizə göstərir: Bütün dünyanı ələ keçirməyi planlaşdırmış İskəndər “öncə Elbrus dağına yol tapıb bu dağı aşacaq, düzənliyə çıxacaq; daha sonra qoşununu dəniz sahilinə çəkərək, bir həftə ərzində burada balıq və quş ovlayacaq, sonra isə baxacaq: “ürəyi nə istəsə və zaman nə göstərsə, elə edəcəkdir”.
 
@@ -83,9 +83,9 @@ Bu zaman Xəzranilər (“xəzraniyan”) İskəndərin yanına gələrək Qafqa
 
 Dərbənd səfəri və işləri bitdikdən sonra İskəndər İrana dönür. Daha sonra Hindistana səfər edir. Buradan da Çinə yollanır.
 
-Iskəndər Çində ikən ruslar Qafqaza soxulurlar. Bərdəni talan edib Nüşabəni əsir alırlar.
+İskəndər Çində ikən ruslar Qafqaza soxulurlar. Bərdəni talan edib Nüşabəni əsir alırlar.
 
-Iskəndərin ordusu ilə bərabər Çində olan Abxaziya hakimi Duvali Qafqazdan qaçıb yanına gələn birisindən hadisəni eşidir. Hadisəni bütün çılpaqlığı ilə İskəndərə ərz edir. Bu məlumatında Duvali deyir ki: “Ruslar hücum edərkən Dərbənd ətrafına gəlmiş, gəmilərlə dənizə çıxmış, sahillərə çoxlu əsgər çıxarmışlar; köhnə kinləri təzələmiş, oraları yerlə yeksan edib əllərinə nə keçibsə götürmüşlər. Anbarlarda nə yeyəcək, nə də geyəcək bir şey qoymamışlar. Xəzinəni qarət etmişlər, tacdakı almazları qopartmışlar, taxtdakı ipəkləri cırmışlar; Bərdə mülkünü tutmuş, bolluq içində olan bu şəhəri tamamilə qarət etmişlər; gördüyünüz o gözəllərdən birisini də sağ buraxmamışlar; nəhayət, Nüşabəni də əsir alıb özlərilə bərabər aparmışlar!”.
+İskəndərin ordusu ilə bərabər Çində olan Abxaziya hakimi Duvali Qafqazdan qaçıb yanına gələn birisindən hadisəni eşidir. Hadisəni bütün çılpaqlığı ilə İskəndərə ərz edir. Bu məlumatında Duvali deyir ki: “Ruslar hücum edərkən Dərbənd ətrafına gəlmiş, gəmilərlə dənizə çıxmış, sahillərə çoxlu əsgər çıxarmışlar; köhnə kinləri təzələmiş, oraları yerlə yeksan edib əllərinə nə keçibsə götürmüşlər. Anbarlarda nə yeyəcək, nə də geyəcək bir şey qoymamışlar. Xəzinəni qarət etmişlər, tacdakı almazları qopartmışlar, taxtdakı ipəkləri cırmışlar; Bərdə mülkünü tutmuş, bolluq içində olan bu şəhəri tamamilə qarət etmişlər; gördüyünüz o gözəllərdən birisini də sağ buraxmamışlar; nəhayət, Nüşabəni də əsir alıb özlərilə bərabər aparmışlar!”.
 Vəziyyəti bu cür izah etdikdən sonra Duvali, İskəndərdən yardım diləyir və dediklərinə bunları da əlavə edir:
 “Görəcəksiniz, bir azdan Rum və Xorasana da tamah salacaqlar”.
 
@@ -107,15 +107,15 @@ Nizami döyüşə başlamazdan əvvəl İskəndərin topladığı hərbi şurada
 
 Bu siyahını verdikdən sonra, şair daha çox təfsilatla baş ağrıtmamaq üçün; “Yunan, Firəng, Misir, Şam və adı çəkilməyən bir çox məmləkətləri” qeyd etməklə kifayətlənir.
 
-Iskəndər, “xalqlardan ibarət” bu yığıncaqda bir nitq söyləyir. Bu nitqində o, düşmənin qüvvət və cəsarətini qeyd etməklə bərabər, zəif cəhətlərini də göstərir. “Qüvvətləri cahilliklərindən irəli gələn rusların təbiətcə üstün gücünə silah və bilik sayəsində üstün gələcəyik” – deyir.
+İskəndər, “xalqlardan ibarət” bu yığıncaqda bir nitq söyləyir. Bu nitqində o, düşmənin qüvvət və cəsarətini qeyd etməklə bərabər, zəif cəhətlərini də göstərir. “Qüvvətləri cahilliklərindən irəli gələn rusların təbiətcə üstün gücünə silah və bilik sayəsində üstün gələcəyik” – deyir.
 
 Silahdaşlarına ruh və ümid vermək üçün İskəndər öz nitqində siyasi bir momentə də işarə edir. Çox mühüm olan həmin momenti qeyd etməyə bilmərik.
 
-Iskəndər rus ordusundan əsla qorxmadığını, “dağlardan axan sellərin müttəfiqlərə müsaid” olduğunu qeyd etməklə sözünü belə davam etdirir:
+İskəndər rus ordusundan əsla qorxmadığını, “dağlardan axan sellərin müttəfiqlərə müsaid” olduğunu qeyd etməklə sözünü belə davam etdirir:
 
 “Xəzər dağından  Çin dənizinə qədər bütün yerlər başdan-başa *türklərlə*  doludur. Türklərin rumlarla yaxınlığı olmasa və rumlulara ruslardan da artıq kin bəsləsələr də, buradakı türklərin oxları ilə rusları məğlub etmək çox mümkündür”.
 
-Iki ordu arasında təfsil və təsviri sözün uzanmasına səbəb ola biləcək çox qanlı döyüşlər başlayır. Altı-yeddi dəfə, dastanlardakı pəhləvan mübarizələri şəklində, həyəcanlı və qəhrəmancasına döyüşlərdən sonra, İskəndərin özü tərəfindən məğlub edilən “silah batmaz, güc yetməz və adama bənzəməz rus divi”nin məharətlə atılmış bir kəmənd vasitəsilə sürüklənib yerə salınması ilə başlanan “cəng-məğlube” (“meydan müharibəsi”), “vəhşi rusların” qaçması, Qıntalın əsir düşməsi və Qafqazın istiladan qurtulması ilə başa çatır.
+İki ordu arasında təfsil və təsviri sözün uzanmasına səbəb ola biləcək çox qanlı döyüşlər başlayır. Altı-yeddi dəfə, dastanlardakı pəhləvan mübarizələri şəklində, həyəcanlı və qəhrəmancasına döyüşlərdən sonra, İskəndərin özü tərəfindən məğlub edilən “silah batmaz, güc yetməz və adama bənzəməz rus divi”nin məharətlə atılmış bir kəmənd vasitəsilə sürüklənib yerə salınması ilə başlanan “cəng-məğlube” (“meydan müharibəsi”), “vəhşi rusların” qaçması, Qıntalın əsir düşməsi və Qafqazın istiladan qurtulması ilə başa çatır.
 
 Mədəni dünya ordusu qalib gəlir. Bu qələbənin əhəmiyyətini Nizami, rus sərkərdəsi Qıntalın “bu yerləri ələ keçirsək, aləmi məğlub edər, dünyanı tutar, cahana hökmranlıq edər, daim hökmdar olarıq” mənasını verən aşağıdakı sözlərilə ifadə etmiş olur:
 
@@ -129,14 +129,14 @@ Bu qələbə nəticəsində Nüşabə xilas olur və Abxaziya hakimi Duvali ilə
 
 Hər bir siyasi və hərbi zəfərini bir könül zəfərilə xoşbəxtləndirən İskəndər, ruslar üzərindəki bu parlaq qələbəsini də, döyüş zamanı gözlənilməz bir şəkildə “rus divi”nə qarşı qəhrəmanlıq göstərmiş olan “çinli bir türk gözəli”nin vüsalı ilə zinətləndirir.
 
-“Iskəndərnamə”nin müqəddiməsində Nizami “hər qapıdan topladığı bir dürr” (inci) ilə “gəlin kimi bəzəkli” bir ev qurduğunu söyləyir. O, hər şeydən öncə, “divarların möhkəm olmasına” əhəmiyyət vermişdir. Tarixi mövzu təməli üzərində ədəbiyyat binası tikən şair “təqəddüm və təəxxür”də (anaxronizmdə) eyib görməmiş; “doğru məqsədə dolanbac yollarla getmək iqtidarında olduğundan” bu cəhətdən ona güzəşt edilməsini istəmişdir. “Çünki, – demişdir, – bəzəkli nəzm dilində çox da doğruluq aramazlar”.
+“İskəndərnamə”nin müqəddiməsində Nizami “hər qapıdan topladığı bir dürr” (inci) ilə “gəlin kimi bəzəkli” bir ev qurduğunu söyləyir. O, hər şeydən öncə, “divarların möhkəm olmasına” əhəmiyyət vermişdir. Tarixi mövzu təməli üzərində ədəbiyyat binası tikən şair “təqəddüm və təəxxür”də (anaxronizmdə) eyib görməmiş; “doğru məqsədə dolanbac yollarla getmək iqtidarında olduğundan” bu cəhətdən ona güzəşt edilməsini istəmişdir. “Çünki, – demişdir, – bəzəkli nəzm dilində çox da doğruluq aramazlar”.
 
 Bu fikri bizim öyrəşdiyimiz müasir tərzdə söyləmiş olsaydı, Nizami, “ədəbiyyat riyaziyyat deyil, dəqiqlikdən çox, mübhəmlik və fantaziya tələb edir” – deyərdi.
 
 Nizaminin “bəzək” dediyi şeyə XIX əsrin filosofu Spenser “duz” demirmi?!.. İnsanlar doğrunu dada gətirmək üçün ona, duz qədər olsa da, yalan qatırlar. Nizami bu “duz”un, öz təbirincə desək, “bəzəyin” meyarını da verir: “doğruya bənzəyən yalan”. Belə bir yalanı o, “yalana bənzəyən doğrudan” üstün tutur. Deməli, XII əsrin mənzum romançısı ədəbi yaradıcılığı eynilə əsrimizin mənsur romançıları kimi anlayır.
 
 Kitabın sonunda üzərində daha ətraflı dayanacağımız Nizami sənətkarlığı mövzusu baxımından maraqlı olan bu müqəddimədən sonra şairin Qafqaz haqqında verdiyi məlumatların “bəzək və həqiqət” tərəflərini ayıra bilərik:
-Iskəndər Nizaminin idealizə etdiyi bir qəhrəmandır. Tarixçilər bu tarixi şəxsiyyətin Qafqaza gəlmədiyini söyləməkdə olsunlar; bu, Nizamini İskəndəri ədəbi bir surət olaraq, buralara gətirməkdən saxlaya bilməz. O, bu barədəki bütün müxtəlif rəvayətəri məmnuniyyətlə qəbul edir, çünki bu, şairə öz qəhrəmanlarının başını ürəkdən maraqlandığı rəvayət və hadisələrdən hörülmüş bir çələnglə “bəzəmək” imkanını verir.
+İskəndər Nizaminin idealizə etdiyi bir qəhrəmandır. Tarixçilər bu tarixi şəxsiyyətin Qafqaza gəlmədiyini söyləməkdə olsunlar; bu, Nizamini İskəndəri ədəbi bir surət olaraq, buralara gətirməkdən saxlaya bilməz. O, bu barədəki bütün müxtəlif rəvayətəri məmnuniyyətlə qəbul edir, çünki bu, şairə öz qəhrəmanlarının başını ürəkdən maraqlandığı rəvayət və hadisələrdən hörülmüş bir çələnglə “bəzəmək” imkanını verir.
 
 Nizami məhəbbətin, qadınlığın, gözəlliyin, ədalət, rifah və sayıqlığın aşiqidir. Canı qədər sevdiyi yurdunun bu barədə olan tarixi və əfsanəvi bütün xatirələrini də sevir və sənətində bu sevgisinin inikasına həvəslə yer verir. Dünya folkloru, tarixi və ədəbiyyatından ona məlum olan hər hansı gözəlliyi də öz sənət süzgəcindən keçirərək, sevdiyi Qafqaza gətirmək Nizami “bəzəkçiliyinin” özünəməxsusluqlarından biridir.
 

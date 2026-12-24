@@ -26,7 +26,7 @@ Payi-dar ölməkligə,bir payidar istər könül
 
 Künci ğəmdə bir nəfər yox mənlə həm avaz ola
 Az qalıbdır mürği-ruhum cismidən pərvaz ola
-Istə bu canım səri-kuyində payəndaz ola
+İstə bu canım səri-kuyində payəndaz ola
 Dut əlimdən,ğəm günümdə ğəmqusar istər könül
 
 Hər tərəf İskəndəri-dil abi-heyvan axtarır

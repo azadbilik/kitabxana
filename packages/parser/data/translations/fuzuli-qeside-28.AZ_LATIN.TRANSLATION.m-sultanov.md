@@ -68,7 +68,7 @@ Nizamə saldı cahanı onun qəvi qələmi,
 Savadi-naməsi etdi bu mülkü abadan.
 
 Onun nəzərləri etdi bu torpağı cənnət,
-Onunla oldu Hicazdan Iraq daha abadan.
+Onunla oldu Hicazdan İraq daha abadan.
 
 Onun ki, pənceyi-insafi və ədalət əli
 Ucaltdı məzlumu aləmdə, tutdu zalimə divan.
@@ -78,7 +78,7 @@ Onun məhabəti dörd ünsürə düşərsə, yəqin
 Fəsadü fitnəyə gər salsa bir nəzər, dərhal
 Fəsadü fitnə təbəddül edib çıxar aradan.
 
-Bu mülkə vermək üçün bir həyat Isa tək,
+Bu mülkə vermək üçün bir həyat İsa tək,
 Sehirli xaməsi min mö’cüz eyləyər hər an.
 
 Ədalətinlə bu dünya tapar nizam sənin,

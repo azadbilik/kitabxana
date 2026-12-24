@@ -20,7 +20,7 @@ Cari boğaza şərbət, sari-məzaqə şəkkər,
 Əksi-buxari-dolma, zilli-əmmameyi-sər,
 Dəryayi-iştəhayə olmaqda behcətavər,
 Hüzzar içində əsla yox bir fəqirü müztər,
-Iftar vəqtidir ha, ey vaizi-süxənvər!
+İftar vəqtidir ha, ey vaizi-süxənvər!
 İş başbilənsiz olmaz!
 Sərsüfrə sənsiz olmaz!
 Vəqti-ğəza ki, nəfsin cuş etdiyi zəmandır,
@@ -29,7 +29,7 @@ Bilcümlə ruzədarə həngami-əkli-nandır,
 Lakin o löqmələr həp ə’yanə şayəgandır,
 Hər su nəzər edərsən: bəydir, əmirü xandır,
 Fəqr əhlinə bu halət taqətgüdazi-candır,
-Iftar ləzzətəfza suri-səfanişandır,
+İftar ləzzətəfza suri-səfanişandır,
 Ey müstəhəq, darıxma, könlün əgərçi qandır!
 Miskin həzənsiz olmaz!
 Qəm, qüssə sənsiz olmaz!

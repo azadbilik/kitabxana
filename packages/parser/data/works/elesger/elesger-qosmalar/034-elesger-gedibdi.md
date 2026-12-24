@@ -26,7 +26,7 @@ Müddətdi, gözümdən olubdu iraq,
 Büllur buxaq, lalə yanaq, ay qabaq,
 Ala gözlü Səhnəbanım gedibdi.
 
-İş sana ağahdı, qadir Ilahi!
+İş sana ağahdı, qadir İlahi!
 Eşq əlindən itirmişəm irahı.
 Ələsgərəm, budu sözün kütahı:
 Yar gedəli din-imanım gedibdi.

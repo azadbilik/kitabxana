@@ -12,7 +12,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8421&pno=48'
 status: DRAFT
 ---
 *Şəhər küçəsi, axşam tərəfi, yağış havası. Şəhər əhalisindən iki nəfər: Əbdül İran*
-*libasında və Ismayıl. Hər biri bir daş üstündə əyləşib, söhbət edirlər.*
+*libasında və İsmayıl. Hər biri bir daş üstündə əyləşib, söhbət edirlər.*
 
 **Əbdül**. Bəli, ağa İsmayıl, doğru buyurursunuz, o şey ki insan özü özünə elər, aləm yığılsa ona eləyə bilməz. Budur, mən səkkiz ildən artıqdır ki, getmişəm İrana. İndi qayıdıb, nələr görürəm? Heç keçən ovzalar yoxdur. Mən burada neçə adamlar tanıyırdım ki, pulu kürəklə yığırdılar, amma İndi bir tümənə möhtacdırlar. Və yenə adamlar tanıyıram ki, bəylər qapısında qab-qaşıq yalayırdılar, İndi sövdəgəri məşhur olublar. Çox namərddir bu dünya, heç ona etibar eləmək olmaz. Cavadı ki, tanıyırsınız, mən buradan gedəndə onu nökər qoyub getmişəm, İndi gəlib sövdəgər görürəm.
 
@@ -46,7 +46,7 @@ status: DRAFT
 
 **İsmayıl**. Məəttəlləm, baba! Budur, iki ildir ki, onu Sibirə göndəriblər.
 
-**Əbdül**. Iki ildir ki, ya iki yüz ildir, bilmirəm. Xülasə, mən Kərimi Təbrizdə gördüm.
+**Əbdül**. İki ildir ki, ya iki yüz ildir, bilmirəm. Xülasə, mən Kərimi Təbrizdə gördüm.
 
 **İsmayıl**. Ay qardaş, Sibirdən qaçmaq ki, qeyri-mümkündür.
 
@@ -85,9 +85,9 @@ paybəndiəyal. İki balaca uşağı qalıb, amma Allah işini uvantsın. Onun q
 
 **İsmayıl**. Eşidirəm, eşidirəm. Allah, amandır, axşam tərəfi, yağış havası, bayquş da ulayır. Görəsən fəqirin başına yenə nə bəla gələcək. (Göy guruldayır.) Yağış yağır, dur gedək. Pərvərdigara, yaman günündən bəndəni mühafizə elə.
 
-**Əbdül**. Ilahi, amin. Gedirlər. Göy tez-tez guruldayır, ildırım şaxıyır, hava bərk tutulur. Bu halda Nəcəf bəy köhnə libasda, saqqalı, bığı ağarmış, beli əyilmiş, əlində içinə şey bükülmüş dəsmal gəlib dayanır.
+**Əbdül**. İlahi, amin. Gedirlər. Göy tez-tez guruldayır, ildırım şaxıyır, hava bərk tutulur. Bu halda Nəcəf bəy köhnə libasda, saqqalı, bığı ağarmış, beli əyilmiş, əlində içinə şey bükülmüş dəsmal gəlib dayanır.
 
-**Nəcəfbəy**. Tamaşa elə, dünya, gülün mənə camaat, görün nə gündə sizin aranızda Nəcəf gəzir. Mənim axırım gərək belə olaydı. O adamlar ki, mənəm-mənəm dedilər, hamısının axırı belə oldu. Pərvərdigara, məsləhət sənİndir. Evlər yıxmışam, yetim uşaqların gözlərinin yaşlarını tökdürmüşəm. Övrətlər başıaçıq, ayaqyalın müsəlləyə çıxıb, haqq-hü çəkib, üstümə nalə töküblər. Heç birinə qulaq verməmişəm, demişəm mənim kefim kök olsun, istər aləm tufana getsin. Bizim hamımız beləyik. Cəmi insan tayfası belədir. İstərik həmişə öz qardaşımızdan uca olaq. Ondan ötrü öz qardaşımızın ayağının üstünə çıxıb, başından basırıq. Amma demirik ki, qardaş başından basanın Allah da başından basar. Allahın divanını yada salmırıq, qiyaməti yada salmırıq... Vay!.. Odur, yenə gəlir... Nə istəyirsən məndən? Nə düşübsən dalıma?.. Elə Allah divanı yadıma düşəndə, gəlib gözümün qabağında durursan? (Sona xanımın heykəli ağ çadirşəbə bürünmüş, saçları döşünə tökülmüş, əllərini qabağa uzadıb, Nəcəf bəyə tərəf yeriyir, Nəcəf bəy dalın-dalın qaçır.) Nə istəyirsən məndən? Niyə əl çəkmirsən? Görürsən Allah məni nə günə salıb, sən yenə məni rahat qoymursan? (İkisi də itirlər. Bir azdan sonra Nəcəf bəy qayıdır dizi üstə çökür. Peydərpey ildırım şaxıyır və göy guruldayır.) Xudaya, pərvərdigara!
+**Nəcəfbəy**. Tamaşa elə, dünya, gülün mənə camaat, görün nə gündə sizin aranızda Nəcəf gəzir. Mənim axırım gərək belə olaydı. O adamlar ki, mənəm-mənəm dedilər, hamısının axırı belə oldu. Pərvərdigara, məsləhət sənindir. Evlər yıxmışam, yetim uşaqların gözlərinin yaşlarını tökdürmüşəm. Övrətlər başıaçıq, ayaqyalın müsəlləyə çıxıb, haqq-hü çəkib, üstümə nalə töküblər. Heç birinə qulaq verməmişəm, demişəm mənim kefim kök olsun, istər aləm tufana getsin. Bizim hamımız beləyik. Cəmi insan tayfası belədir. İstərik həmişə öz qardaşımızdan uca olaq. Ondan ötrü öz qardaşımızın ayağının üstünə çıxıb, başından basırıq. Amma demirik ki, qardaş başından basanın Allah da başından basar. Allahın divanını yada salmırıq, qiyaməti yada salmırıq... Vay!.. Odur, yenə gəlir... Nə istəyirsən məndən? Nə düşübsən dalıma?.. Elə Allah divanı yadıma düşəndə, gəlib gözümün qabağında durursan? (Sona xanımın heykəli ağ çadirşəbə bürünmüş, saçları döşünə tökülmüş, əllərini qabağa uzadıb, Nəcəf bəyə tərəf yeriyir, Nəcəf bəy dalın-dalın qaçır.) Nə istəyirsən məndən? Niyə əl çəkmirsən? Görürsən Allah məni nə günə salıb, sən yenə məni rahat qoymursan? (İkisi də itirlər. Bir azdan sonra Nəcəf bəy qayıdır dizi üstə çökür. Peydərpey ildırım şaxıyır və göy guruldayır.) Xudaya, pərvərdigara!
 
 Dərgahında günahdan savayı bir iş tutmamışam, amma İndi sidqlə əl götürmüşəm dərgahına, ümid əlimi naümid qaytarma. Xudaya! Bəsdir çəkdiyim əziyyət. Bilirəm, o dünyada mənim yerim cəhənnəmdir. Amma ikinci cəhənnəmi bu dünyada mənə çəkdirmə. Dağılın, qara buludlar! Kəsilin gurultular! Sakit olun, ildırımlar! Bəlkə mənim duam gedə xudavəndi-aləmə yetişə! Pərvərdigara, ucuz ölümünü məndən əsirgəmə. Xudaya, bilirəm qiyamət günü dərgahına üzüqara gələcəyəm, amma məni insan yanında üzüqara eləmə. Qiyamətdə hər nə tənbeh eləsən, hamısına layiqəm. (İldırım bərk şaxıyır, göy bərk guruldayır, Sona xanımın heykəli yenə Nəcəf bəyin gözünün qabağında durur.) Budur, yenə gəldi! Axır nə istəyirsən məndən, səni and verirəm səni yaradan Allaha! istədiyin nədir, de məndən əl çək?!
 

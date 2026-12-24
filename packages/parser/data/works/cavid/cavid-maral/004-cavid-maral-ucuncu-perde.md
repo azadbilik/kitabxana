@@ -92,7 +92,7 @@ Səltənət . Haydı, yavrum, sən get, şimdi biz də gəliyoruz... Humay məhz
 Nadir bəy. Doğrusu, Cəmilin bu halda bulunması bütün ailənizi mütəəssir etmiş desəm, xəta etməmiş olurum.
 Bəypolad. Onda şübhəmi var, əfəndim?
 Səltənət . Ah, hələ Humay! Hələ Humay!.. Zavallı qızcığaz xəstənin xəstəsi olmuş... Nə yediyi bəllidir, nə içdiyi... Bir çocuq belə yüzünə baqacaq olsa, biçarənin çəkdiyi əzabları, keçirdiyi sıqıntıları anlamaqda əsla güclük çəkməz. Hətta Cəmili bu halda görməmək için, xəstə yatalı bəri odasına girməyə belə cəsarət edəmiyor.
-Nadir bəy. Bu, təbii bir haldır. Insanlar arasında ülfət ziyadələşdikcə, şübhəsiz, könüldəki təəssürat və məhəbbət də o nisbətdə artmağa başlar.
+Nadir bəy. Bu, təbii bir haldır. İnsanlar arasında ülfət ziyadələşdikcə, şübhəsiz, könüldəki təəssürat və məhəbbət də o nisbətdə artmağa başlar.
 Cəmilbəy (sayıqlar). Of... Gəl!.. Gəl.. (Gülüşəbənzər bir tərzdə, arası kəsilməksizin). Ha-ha-ha-ha-ha-ha... Hər üçü Cəmilə doğru baqıb düşünürlər.
 Səltənət (qalqaraq Nadir bəyə). Bəlkə Cəmili rahatsız ediyoruz, əfəndim, daha eyisi, o biri odaya keçəlim.
 Nadir bəy . Nasıl istərsəniz...
@@ -149,7 +149,7 @@ Humay (yaralı və mərhəmətli). Off, aman, yarəbbi! (Cəmil bəyə).
 Cəmil! Qalq, südünü iç!
 Cəmilbəy. Ha?
 Humay. Cəmil!
-Cəmilbəy. Ha!.. (Deyə təkrar çevrilir, Humayı görür-görməz). Sənmi!? Humay, sənmisin?!. (Böhranlı). Ah, yıqdığın heykəli dikməyəmi gəldin? Yoqsa Isa kibi ölü diriltməkmi istiyorsun?! Haha-ha-ha-ha. Hiç ölü dirilirmi, ya?.. (Humayın  əlindəki
+Cəmilbəy. Ha!.. (Deyə təkrar çevrilir, Humayı görür-görməz). Sənmi!? Humay, sənmisin?!. (Böhranlı). Ah, yıqdığın heykəli dikməyəmi gəldin? Yoqsa İsa kibi ölü diriltməkmi istiyorsun?! Haha-ha-ha-ha. Hiç ölü dirilirmi, ya?.. (Humayın  əlindəki
 qədəh düşüb qırılır, daha da  şaşqınlaşır. Cəmil bəy təkrar qəhqəhə ilə gülərək). Humay! Hiç ölü dirilirmi, ya?!
 Humay (bir söz söyləmək istər kibi). Cəmil! Niçin...
 Cəmilbəy (bir Humaya, bir də qırılmış qədəhə baqaraq zəhrxəndə ilə). Zavallı qədəh!   İştə bənim qəlbim kibi parça-parça oldu! (Humay getmək istər, Cəmil təlaş ilə). Humay! Nerəyə? Nerəyə gediyorsun? Ah, bəndən yenəmi nifrət ediyorsun?
@@ -159,7 +159,7 @@ Cəmilbəy. Aman, getmə!.. Lazım deyil... Yalnız ver əllərini əməyim,  i�
 Humay (onu tutaraq). Cəmil! Niçin kəndini üzüyorsun?..
 Cəmilbəy (Humaya sarılır, əlini-qolunu öpərək, titrək və mə’sumanə bir ahənglə). Söylə, Humay, söylə! Şimdi bəni seviyorsun, deyilmi?
 Humay. Əvət, Cəmil, seviyorum.
-Səltənət (sofada). Böyüksün, Ilahi!
+Səltənət (sofada). Böyüksün, İlahi!
 -Bəypolad və Nadir bəy məmnunanə baqışırlar.*
 Cəmilbəy (böhranlı). Xayır, xayır, sən bəşər deyilsin, Humay!.. Ah! Sən  əcəlin pənceyi-qəhrində mələyən, fəlakət zəncirində inləyən bir  əsiri qurtarmaq için Allah tərəfindən göndərilmiş şəfqətli, mərhəmətli bir mələksin!.. (Hər ikisi məhzun və məmnun bir halda baqışırlar).
 Bəypolad (sofadakılara mə’nalı bir ahənglə). Haydı, gedəlim... Məhəbbət Humay ilə Cəmili birləşdirdi.

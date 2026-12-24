@@ -20,7 +20,7 @@ Var idi bir Mərakeş adlı diyar,
 Nə ərəb, cümləsi cəsur-qəyur,
 Kani merdanegivü bəhri-hünər.
 Hökm edardi o mülkə bir sultan,
-Adı Mövla Əzizİ-kəlpeysər.
+Adı Mövla Əzizi-kəlpeysər.
 Eylədi çünki zülm məxluqə,
 Üzünə ağ olub rəiyyətlər,
 Verdilər tac-təxti qardaşına,
@@ -33,7 +33,7 @@ Olmadı bir dəqiqə qəflətdə,
 Başladı eyşü nuşə şamü səhər.
 Yaraşar hökmdara kef çəksin,
 Nəyə lazımdı mal, gənc, gövhər.
-Necə mərhum Nesİreddİn şah,
+Necə mərhum Nesireddin şah,
 Neçə dəfə Firənga etdi səfər.
 Bu da bir kərrə getdi Parisə,
 Keçirib orada yaxşı, xoş günlər
@@ -44,10 +44,10 @@ Səltənətdən çıxır mənə nə səmər?
 Heyifdir, mən bu yaxşı günlertmi
 Keçirəm bu xərabə yerdə hədər.
 Qoy firənglər gəlib bu çöllərdə
-Eyləsİnlər ümuri-xəlqə nəzər”.
+Eyləsinlər ümuri-xəlqə nəzər”.
 Yığdı kür-küflətin yığışdırdı,
 Köçdü Parisə, tutdu orda məqərr.
-0 yedi, içdİ kaminə çatdı,
+0 yedi, içdi kaminə çatdı,
 Sən de ye, iç damağın olsun tər.
 
 - “Molla Nəsrəddin", 3 fevral 1913, N 4

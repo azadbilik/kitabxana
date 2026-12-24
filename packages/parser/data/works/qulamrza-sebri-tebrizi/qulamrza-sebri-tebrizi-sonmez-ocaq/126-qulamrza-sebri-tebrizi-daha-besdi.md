@@ -32,7 +32,7 @@ Daha bəsdi! Daha bəsdi
 Qoyun ana dilim azad olsun.
 Qoyun Azərbaycan qulluqdan
 xilas olsun, hürr olsun.
-Çox qurbanlar, vermİŞik bu yolda.
+Çox qurbanlar, vermişik bu yolda.
 Daha bəsdi!
 Daha bəsdi!
 

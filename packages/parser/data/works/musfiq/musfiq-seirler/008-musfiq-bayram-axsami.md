@@ -72,7 +72,7 @@ Yox bu gecə mən özümdən fərqliyim.
 
 Qarşımda bir kalendar…
 Baxmaqdayım, baxınmaqda haqlıyam.
-Istiyorum bir ruzgar
+İstiyorum bir ruzgar
 Pəncərəmdən əsə-əsə
 Bir nəfəsə,
 Bu gecəyi unudulmuş gecələrə çevirsin.
@@ -97,5 +97,5 @@ Odur ki mən sabahı bəkliyorum səbirsiz,
 Sabah məndən xəbərsiz
 Anlamıyor həycanımı, duyğumu;
 Zəncirləyib gözlərimdə uyqumu
-Içində bir yatağan qıvrılıb gərinmədə,
+İçində bir yatağan qıvrılıb gərinmədə,
 Xəyalən xəyalıma al şəfəqlər sinmədə.

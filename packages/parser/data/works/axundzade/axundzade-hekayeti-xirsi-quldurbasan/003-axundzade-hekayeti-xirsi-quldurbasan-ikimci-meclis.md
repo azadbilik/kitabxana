@@ -56,14 +56,14 @@ Tarverdi . Mən ki, sizi qoyub getmək istəmirəm. Mən sizin
 xeyriniz üçün deyirəm ki, geri dönək; Bəlkə yol adamı bizdən çox oldular,
 bəlkə bizim kimi qoçaq adamlar oldular; tükümüzü töküb qolqanadımızı
 qırarlar.
-Və l i . Quşdan qorxan darı əkməz. Indi bu fikirləri eləmək vaxtı
+Və l i . Quşdan qorxan darı əkməz. İndi bu fikirləri eləmək vaxtı
 deyil! Yoldan ötənləri gərək əyliyək. Sən də bizim ilə gərək bir yerdə
-olasan; yoxsa, görərsən! Istirsən sabah aləmi bizə güldürəsən? Ayaq geri
+olasan; yoxsa, görərsən! İstirsən sabah aləmi bizə güldürəsən? Ayaq geri
 qoysan, bütün tüfəngi sənə boşaldacağam. (Tüfəngi ona sarı çevirir).
 Tarverdi . Allahu əkbər, bizə qorxaq deməsinlər deyin, gərək
 özümüzü bəlaya salaq?! A qardaş, bircə qulaq as mənə, gör nə deyirəm;
 sən qoçaqlığı lap qələt anlayırsan, heç bilirsənmi qoçaqlıq, igidlik
-nədir? Igidlərin başçısı Koroğlu deyibdir ki, igidlik ondur, doqquzu
+nədir? İgidlərin başçısı Koroğlu deyibdir ki, igidlik ondur, doqquzu
 qaçmaqdır, birisi heç gözə görünməmək. Mən deyirəm ki, bu iki işin
 hansına əməl edirsiniz edin.
 Və l i . Bəsdir, çox vəz vermə! Görürsənmi yuxarıda bir zad qaralır?
@@ -210,8 +210,8 @@ Bayram. Ağa, bir sözümə qulaq as! Mən bu yaxınlıqda ov gəzirdim.
 Gördüm ki, bir çığırtı gəlir, yalvarır, kömək istəyir. Yüyürdüm
 yaxına, gördüm ki, bir ayı bir adamı boğur, tüfəng atıb ayını vurdum,
 yaraladım. Mən bundan başqa bir zad etməmişəm.
-Divanbəyi . Bəli, yaxşı danışırsan. Istəyirsən ki, bu sözlər ilə
-məni başdan çıxarasan? Iş aşikardır, sən tutulubsan təqsir vaqe olan
+Divanbəyi . Bəli, yaxşı danışırsan. İstəyirsən ki, bu sözlər ilə
+məni başdan çıxarasan? İş aşikardır, sən tutulubsan təqsir vaqe olan
 yerdə. Yaxşısı budur ki, yoldaşlarını mənə deyəsən!
 Bayram. Mən həqiqəti ərz elədim.
 Divanbəyi . Oğlan, mənim sənə yazığım gəlir. Görükür ki, bir

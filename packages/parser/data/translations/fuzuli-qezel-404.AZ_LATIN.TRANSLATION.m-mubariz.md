@@ -21,7 +21,7 @@ Düşdüm ol ləhzə gözündən hər zaman kim, söylədim:
 Guşeyi-çeşminlə də olsa, mənə bax gah-gah!
 
 Bir baxışla qəmli könlüm böylə səndən şad ikən,
-Incimə məndən, sənə etsəm əgər bir dəm nigah.
+İncimə məndən, sənə etsəm əgər bir dəm nigah.
 
 Gər əlinlə qəlbimin qanı tökülsə, qəm deyil,
 Mən sənə verdim o qəlbi, görmürəm səndə günah.

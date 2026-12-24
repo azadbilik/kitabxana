@@ -43,7 +43,7 @@ salırsan? Məgər öz canına yazığın gəlmir?
 
 **Sonaxanım**. Necə eləyim, ay Pəri, budur kişi qurşanıb qumara, bir azdan sonra görərsən olub-qalanın hamısını uduzub, qaldı lat-lüt. Uduzduğundan savayı, gələnə bağışlayır, gedənə bağışlayır. Mənim dilim yoxdur ki, qabağında bir söz deyim. Yalvarıram olmur, yapışıram olmur. Mənim də gücüm öz canıma gəlir, başıma vurmaqdan az qalıb gözlərimə qara su ensin. Səni görəndə könlüm açılır, gözlərimə şəfəq gəlir, dərdimi açıb deyirəm, ürəyim bir az yüngülləşir. Sən Allah, Pəri, tez-tez gəl-get mənim yanıma. Yoxsa Dustaq kimi qalmışam dörd divarın arasında, xiffət eləməkdən az qalıb canım çıxsın.
 
-**Pərixanım**. Qadan alım, heç canını üzmə, səbr elə, Allah kərİmdir. Kişinin bəlkə ağlı başına gəldi, qumarı qoydu yerə. Həmişə belə getməz, bir də baxıb görər ki, dahı oynamaq ona layiq deyil, oynasa abrısı gedər, qumarı qoyar yerə. Allah qoysa, yazın axır ayında havalar istilənər, bir yerdə gedərik ziyarətə. Qurban kəsərik, dua eləyərsən, Allah sənə cansağlığı verər. Ərinə də ağıl verər, şeytan yolunu buraxıb, Allah yoluna qayıdar.
+**Pərixanım**. Qadan alım, heç canını üzmə, səbr elə, Allah kərimdir. Kişinin bəlkə ağlı başına gəldi, qumarı qoydu yerə. Həmişə belə getməz, bir də baxıb görər ki, dahı oynamaq ona layiq deyil, oynasa abrısı gedər, qumarı qoyar yerə. Allah qoysa, yazın axır ayında havalar istilənər, bir yerdə gedərik ziyarətə. Qurban kəsərik, dua eləyərsən, Allah sənə cansağlığı verər. Ərinə də ağıl verər, şeytan yolunu buraxıb, Allah yoluna qayıdar.
 
 **Sonaxanım**. Vallah, Qurban olduğum Allahın da o qədər səbri var ki, nə həddi var, nə hesabı. Elə insan səbirsiz olar. Dünən gecə də bir yaman vaqiə görmüşəm, Allah məni onun xatasından savışdırsın.
 
@@ -163,6 +163,6 @@ Süleyman bəy. Heç, bir şey yoxdur. (Keçir o biri otağa, çöldən dəllək
 
 **Süleymanbəy**. Atasan, bu dəfə dinmədim, təvəqqe eləyirəm bir də mənə yaxın gəlməyəsən. Yoxsa bir də vursan əvəzində cavab elərəm.
 
-**Nəcəfbəy**. Eşşək, məlun! Sənin sözün də var ata qabağında danışmağa?! Bu saat itilərsən mənim gözümün qabağından və mənim evimdən gedib harada dolanacaqsan dolan. Mənim qapıma ayağın düşər, səni it ilən çıxardaram. Itil bu saat mənim evimdən! Bundan sonra mənim Süleyman adlı oğlum yoxdur. Çıx bu saat çölə! (Süleyman bəy çıxır) Cavad! (Cavad daxil olur.) Bu saat gədələrdən neçə nəfər götürüb gedərsən qaya başına. İmamverdinin qızını harada gizləyiblərsə tapıb, aparıb tapşırarsan atasına. Di bu saat, dayanma get. (Cavad çıxır, Nəcəf bəy xeyli vaxt mütəfəkkir gəzinir.) Kordu yurdum, kor, kor, kor... (Özünü yıxır kürsünün üstünə.)
+**Nəcəfbəy**. Eşşək, məlun! Sənin sözün də var ata qabağında danışmağa?! Bu saat itilərsən mənim gözümün qabağından və mənim evimdən gedib harada dolanacaqsan dolan. Mənim qapıma ayağın düşər, səni it ilən çıxardaram. İtil bu saat mənim evimdən! Bundan sonra mənim Süleyman adlı oğlum yoxdur. Çıx bu saat çölə! (Süleyman bəy çıxır) Cavad! (Cavad daxil olur.) Bu saat gədələrdən neçə nəfər götürüb gedərsən qaya başına. İmamverdinin qızını harada gizləyiblərsə tapıb, aparıb tapşırarsan atasına. Di bu saat, dayanma get. (Cavad çıxır, Nəcəf bəy xeyli vaxt mütəfəkkir gəzinir.) Kordu yurdum, kor, kor, kor... (Özünü yıxır kürsünün üstünə.)
 
 *Pərdə*

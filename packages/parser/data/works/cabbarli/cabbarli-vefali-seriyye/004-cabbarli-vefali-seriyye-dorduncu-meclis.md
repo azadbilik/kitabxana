@@ -191,7 +191,7 @@ Pristav . Sizin başınıza bir divan gətirim ki, özünüz mərhəba deyəsini
 Yoxsa siz ədalət qanununu unutmuşsunuz nədir?
 
 Məhərrəm (daxil olur). Hə… Əleyküməssalam… Mən sizə demədim ki,
-belə iş eləməyin Allahın bəlasına gələrsiniz? Indi gedin, hərənizin belinə on iki il
+belə iş eləməyin Allahın bəlasına gələrsiniz? İndi gedin, hərənizin belinə on iki il
 katorqa gələr, onda ağıllı olarsınız.
 
 Həmzə. Məhərrəm! Sən də gəl bizimlə gedək, çünki biz yaxşı urusi

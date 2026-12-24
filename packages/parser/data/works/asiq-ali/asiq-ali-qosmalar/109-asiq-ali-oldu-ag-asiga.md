@@ -32,7 +32,7 @@ Eşq əhlini heyran qoydu həvəsi.
 Əlindəydi fəzlin bəndi bərəsi
 Alimlə, Xotkarla yarışan oldu.
 
-Itirdim ümmanı, yoxdu damlası,
+İtirdim ümmanı, yoxdu damlası,
 Tükənməz, ölüncə tutaram yası.
 Sazımda qəmləndi hicran havası,
 Tale təqdirində pərişan oldu.

@@ -23,7 +23,7 @@ Vəchin sözünü dünyada bürhan dəxi bilməz.
 Lə’nət sözünü dünyada şeytan dəxi bilməz.
 
 Musa əzəli qıldı vücudimi əsa çün,
-Musa sözünü dünyada Imran dəxi bilməz.
+Musa sözünü dünyada İmran dəxi bilməz.
 
 Muşkil oluban çün bu sözü bilmədi kimsə,
 Müşkil sözünü dünyada asan dəxi bilməz.

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/users/bey-2016-1/0040-(02)iraq-turkmen_folkloru(2).pdf#page=258
 status: DRAFT
 ---
-Bir gün Mollanın qızına diləxçiliyə gəlillər. Ögdən bir inəkləri varıydı. Inəgin qarnı var deyə satanda bazarda tez aldılar. Çünki qarnı olduğuyçi, qarnında balası olduğuyçin.
+Bir gün Mollanın qızına diləxçiliyə gəlillər. Ögdən bir inəkləri varıydı. İnəgin qarnı var deyə satanda bazarda tez aldılar. Çünki qarnı olduğuyçi, qarnında balası olduğuyçin.
 
 Qızının diləxçiliyinə gələnlərə Molla deyir: Qızımın qarnında balası var.
 

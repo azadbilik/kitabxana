@@ -267,7 +267,7 @@ Bizə sevgi bağışlayan ürəkdir.
 Tan-tan sildi göz yaşını, ağladı,
 İki sevgi yaşayanlar yazıqdır.
 Dedi: – Səni çox sevirəm, Buzbulaq,
-Iki sevgi yaşayanlar yazıqdır.
+İki sevgi yaşayanlar yazıqdır.
 
 Sayan səni məndən də çox istəyir,
 Belə oğul az tapılar, mində bir,

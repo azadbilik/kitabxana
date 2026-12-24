@@ -83,7 +83,7 @@ arana taxıl sulamağa getmişdilər. Şəyatin yığınağına rast gəliblər.
 arabada gedirmişlər; bular axmaqlıq edib, araba sarı tüfəng atıblar
 ki, cinlər qorxub qaçsınlar. Gərək idi bismillah deyəydilər, cinlərin
 acığı tutub, çün hər şəklə dönə bilirlər, ayı şəklinə düşüb, buların
-üstünə tökülüb dişləyiblər. Indi bizim düşmənlərimiz bunu bir nağıl
+üstünə tökülüb dişləyiblər. İndi bizim düşmənlərimiz bunu bir nağıl
 qayırıb, cinlərin böyügünə Poq adını qoyub, səni başdan çızardırlar.
 
 Divanbəyi (acıqlanmış rus dilincə). A kişi, nə qozqurursan?
@@ -133,7 +133,7 @@ Namaz. Dörd çevrəmizdəki Əmirli tamam bizə düşməndir.
 Divanbəyi . A canım, aşağı düşən atlıların xəbərin mənə tatarlar
 verməyiblər, malağanlar söyləyiblər.
 Namaz. Malağanlar bizə hamıdan çox düşməndirlər. Həmişə
-bizim ilə oların arasında yer üstə, torpaq üstə cəngü cədəl olacaq. Indi
+bizim ilə oların arasında yer üstə, torpaq üstə cəngü cədəl olacaq. İndi
 məlum olur ki, belə ustalıq ilə söz qayırmaq, şeytanlıq eləmək oların
 işi imiş. Müsəlman başında belə şeytan fikri olmaz. Bundan sonra
 malağanlara tov tutmaq – baş üstə!
@@ -165,7 +165,7 @@ bilmirsən? Matvey, sən türkicə bilirsənmi?
 
 Kazak (qaim sövt ilə). Hərgiz bilmirəm, ağa!
 Divanbəyi . Kazaklardan bilən varmı?
-Kazak. Hərgiz bilən yoxdur. Iyirmi birinci nomerin fövcündən
+Kazak. Hərgiz bilən yoxdur. İyirmi birinci nomerin fövcündən
 kazak Sotnikov türkicə öyrənmək istir.
 Divanbəyi . Kəs səsini, çox lazımdır ki, o öyrənmək istir. (Üzün
 Nəcəfə tutub). A canım, ayı necə ədayi-şəhadət edə bilər?
@@ -173,7 +173,7 @@ Nəcəf. Biz ki, demirik, ağa! Siz özünüz ayını bizim ilə üzdəşdirməy
 gətirdiniz. Şəmsəddinin meşələrində ayı çox: hər kəs birini tuta
 bilər. Bundan lazım gəlməz ki, ayılar, meymunlar arabaya minib ölkələr
 gəzsinlər.
-Divanbəyi . Indi quldurları nişan verməyəcəksiniz?
+Divanbəyi . İndi quldurları nişan verməyəcəksiniz?
 Namaz. Ağa, necə, quldup var ki, nişan verək?
 Divanbəyi . Quldurların izi açılıbdır, mən oları tutmağa çarə
 taparam. Amma sizin üçün çox yaman keçəcək.
@@ -241,7 +241,7 @@ Dilmanc . Bəli, ağa, gedək!
 
 Bayram. Divanbəyi əcəb adam imiş. Amma bilmir ki, mən səninlə
 köhnə dostam.
-Kərim. Yəni bunu deməkdən qərəzin nədir? Istirsən ki, mən
+Kərim. Yəni bunu deməkdən qərəzin nədir? İstirsən ki, mən
 səni boşlayam qaçasan?
 Bayram. Xeyr, mən divanbəyiyə söz vermişəm, heç yerə qaçmanam.
 Ayrı mətləbim var.
@@ -263,13 +263,13 @@ gəlir.
 Bu halda Pərzad içəri girir. Zalxa uzaqdan pusur.
 Bayram. Ax, mənim maralım, mənim ceyranım! Bu sənsənmi
 gəlibsən! Qoy bir səni bağrıma basım! A başına dönüm, qoy bir
-doyunca səni görüm. Indi ki, səni gördüm, tamam dərd-qəmim yadımdan
+doyunca səni görüm. İndi ki, səni gördüm, tamam dərd-qəmim yadımdan
 çıxdı. A qadan alım, niyə ağlayırsan? A gözümün işığı, mənim
 sarıdan yoxsa qorxursan? Qorxma, haqq aşkar olar, mən qurtarram.
 Pərzad . Sən qurtaranadək iş işdən keçər. Niyə sən tutulubsan?
 Niyə sənə təqsirsiz bu müsibət üz veribdir?
 Bayram. Mənim başqa təqsirim yoxdur. Özgiyə quyu qazan özü
-düşər. Mən özgiyə quyu qazdım, özüm düşdüm. Indi sən istirsənmi ki,
+düşər. Mən özgiyə quyu qazdım, özüm düşdüm. İndi sən istirsənmi ki,
 mən özümü bədnam edib, çuğulçuluq adını üstümə götürüm? Tarverdini
 nişan verim?
 Pərzad . Nişan ver, mən ondan cana doymuşam!
@@ -280,7 +280,7 @@ Pərzad . Ax, Bayram, mənim dəxi bəxtəvər olmağım getdi. Qara
 gün çox yaxınlaşıbdır.
 Bayram. Bu nə deməkdir? Pərzad, nə söyləyirsən? Niyə ağlayırsan?
 De görüm, sən tarı, necə qara gün yaxınlaşıbdır?
-Pərzad . Iş-işdən keçibdir. Toy tədarükü hazır olubdur. Əmimin
+Pərzad . İş-işdən keçibdir. Toy tədarükü hazır olubdur. Əmimin
 buyruğunu mənə bildiriblər. Bir gündən sonra mənim toyum başlanacaq.
 Bayram (çığıırb). Səni Tarverdiyə verirlər? Allah, divan elə!
 Pərvərdigara, bu necə işdir?! Bu zalım məni hər tərəfdən bədbəxt

@@ -23,7 +23,7 @@ Camımı vurdu daşa çərx, məni qoydu xumar.
 Qəlbimi parələdi zülmlə eşqin tiği,
 Açmayanlar bu kitabı nə bilir onda nə var.
 
-Istəməz dil ki, şikayət edə məhrulərdən,
+İstəməz dil ki, şikayət edə məhrulərdən,
 Çünki mən istəmərəm dostlara olsun azar.
 
 Zəfdən bir sapa döndümsə, fələk çəkməz əlin,

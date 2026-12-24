@@ -169,7 +169,7 @@ Qaplan (məmnun bir tevrilə). Əvət, musiqi və şərqi uzaqdan daha xoş gəl
 (Altunsaç ilə bərabər bağçaya gedərlər).
 Yavuz (Ərtoğrula). Bana baq, sən Altunsaçla əyləniyorsun; fəqət bu xoş bir iş deyil, doğru gediş deyil və bu yolun sonu uçurumdur.
 Ərtoğrul. Nə olursa-olsun, artıq usandım. Şu çocuqca nazlar, şu mə’nasız ədalar insanı bıqdırıyor.
-Yavuz. Iştə bu da aranızdakı sevginin böyüklük və kəskinliyinə bir əlamət!.. Sən pək qısqanc və sinirlisin; eyni zamanda pək soyuqqanlı görünürsün, yaxud öylə görünmək istiyorsun. Halbuki çoq sürməz də bir gün quş uçurmuş, avı qaçırmış olursun. Əvət, arslanların saymazlığı şikarı tilkilərə qapdırır.
+Yavuz. İştə bu da aranızdakı sevginin böyüklük və kəskinliyinə bir əlamət!.. Sən pək qısqanc və sinirlisin; eyni zamanda pək soyuqqanlı görünürsün, yaxud öylə görünmək istiyorsun. Halbuki çoq sürməz də bir gün quş uçurmuş, avı qaçırmış olursun. Əvət, arslanların saymazlığı şikarı tilkilərə qapdırır.
 
 -Bu sırada kamanın səsi, Qaplanın şərqisi ətrafa dalğınlıq saçar.*
 
@@ -187,7 +187,7 @@ Qeyb oldu bəyaz, pənbə qızılgüllər içində...
 
 Yavuz. Dinliyormusun?
 Ərtoğrul. Əvət, dinliyorum.
-Yavuz (istehzalı təbəssümlə). Iştə gülbusələr, ipəkli rö’yalər; xülyalər və sevdalərdən bəhs ediliyor.
+Yavuz (istehzalı təbəssümlə). İştə gülbusələr, ipəkli rö’yalər; xülyalər və sevdalərdən bəhs ediliyor.
 Ərtoğrul (sinirli). Anlıyorum, əvət, anlıyorum.
 Yavuz. Yalnız anlamaq yetişməz, anlatmaq da lazım...
 Ərtoğrul. Kimə anlatayım, kimə!? Qaplan sayğısız bir odun parçası, Altunsaç da məğrur bir qaraquş yavrusu...
@@ -204,7 +204,7 @@ Qaplan. Sözlərini anlayamıyorum.
 Ərtoğrul (acı təbəssümlə). Burada anlaşılmaz bir şey yoq...
 Qaplan. Nə demək istədiyini bilsəydim...
 Ərtoğrul (birdən-birə hiddətlə). Ah, sən; pək sapqın, pək azğın bir hərifsin, sən xain bir xırsızsın, sən cani və qatilsin...
-Qaplan. Xırsızmı, qatilmi? (Istehzalı qəhqəhələrlə). Qaliba çıldırıyorsun.
+Qaplan. Xırsızmı, qatilmi? (İstehzalı qəhqəhələrlə). Qaliba çıldırıyorsun.
 Ərtoğrul (daha qızğın). Əvət, xırsız, həm də xain bir xırsızsın. Çünki bənim qayei-əməlimi, müqəddəs heykəlimi kirli əllərinlə qırıb parçalıyorsun, çünki Altunsaçın könlünü çalıyorsun. Əvət, sən qatil, həm də ən vəhşi bir qatilsin; çünki canavarca hərəkətlərinlə hər an qəlbimin birər parçasını gəmiriyorsun; beynimi yaqıb da köksümü didməyə çalışıyorsun.
 
 -Bu gurultuya içəridəkilər salona keçərlər.*
@@ -225,7 +225,7 @@ Altunsaç. Ərtoğrul! Sən hər şeyi qüruni-vüstada yaşar kibi düşünüyo
 Özdəmir. Fəqət sən!.. Sən də... dəlisin (qəhqəhə).
 Afət. Özdəmir! Nə söylüyorsun?
 İlcay. Oğlum, nə yapıyorsun?
-Xandəmir (Özdəmirə işarətlə, yarım sərxoş). Onda spirto sərsəmliyi, (Ərtoğrula) sən də gənclik sərxoşluğu var. O söylədiyini bilməz, səndə bilmədiyini söylərsin. Iştə Amerika şairlərindən məşhur Lev Tolstoy diyor ki: “Məhəbbət bir bəla şeydir, giriftar olmayan bilməz” (hər kəsdə qəhqəhə). Demək ki, Özdəmir Afətə, sən də Altunsaça o qadar vurulmuşsunuz ki, hər sözdən bir mə’na, hər hiçdən bir müəmma çıqarıyorsunuz.
+Xandəmir (Özdəmirə işarətlə, yarım sərxoş). Onda spirto sərsəmliyi, (Ərtoğrula) sən də gənclik sərxoşluğu var. O söylədiyini bilməz, səndə bilmədiyini söylərsin. İştə Amerika şairlərindən məşhur Lev Tolstoy diyor ki: “Məhəbbət bir bəla şeydir, giriftar olmayan bilməz” (hər kəsdə qəhqəhə). Demək ki, Özdəmir Afətə, sən də Altunsaça o qadar vurulmuşsunuz ki, hər sözdən bir mə’na, hər hiçdən bir müəmma çıqarıyorsunuz.
 Özdəmir (istehzalı və laübali qəhqəhələrlə). Pək doğru, əfəndim, pək doğru!.. (Qəhqəhə). Əvət, Amerika şairi Lev Tolstoy!.. Maarif müdiri Xandəmir!? (Qəhqəhə).
 İlcay (Xandəmirə). Aman, qardaşım, sən söylə, yoqsa bunlar qızışsa keyfimizə su qatarlar.
 Xandəmir. Hətta məhəbbət öylə bir alav ki, bir kərə insanın qəlbini sardımı ölüncəyə qadar sızladıb durur... Fars tarixşünaslarından Əbu Əli Sina diyor ki: “Bən hər, hər dərdə ilac buldum da, yalnız eşqə, məhəbbətə bir çarə bulamadım”.
@@ -261,7 +261,7 @@ Afət. Pəki, qalq, gedəlim də, içəlim.
 Altunsaç. Bən gətirsəm olmazmı?
 Özdəmir. Əsla! Sən yalnız Ərtoğrula içirməliydin (Qəhqəhə).
 Altunsaç. Əfsus ki, o, spirtolu içkiləri və içənləri görmək belə istəmiyor.
-Özdəmir (qəhqəhə). Iştə o da bir nev sofuluq, o da bir nev dəlilik. (Afətə) Haydı, gözəlim, bir qədəh şərab...
+Özdəmir (qəhqəhə). İştə o da bir nev sofuluq, o da bir nev dəlilik. (Afətə) Haydı, gözəlim, bir qədəh şərab...
 Afət. Pəki, gətirəyim, sən inadından vaz keçmiyəcəksin.
 
 -(Sağ odaya keçər)*
@@ -287,9 +287,9 @@ Doktor. Pək mühüm işim var.
 Özdəmir (içəridən). Doktor!.. Doktor Qaratay!..
 Xandəmir. Baq, iştə səni arıyorlar.
 Doktor. Xayır, əfəndim, getməliyim.
-Özdəmir (əlində konyak dolu büyücək bir qədəh gəlir). Doktor! Doktor Qaratay!.. Iştə bu da sənin şərəfinə...
+Özdəmir (əlində konyak dolu büyücək bir qədəh gəlir). Doktor! Doktor Qaratay!.. İştə bu da sənin şərəfinə...
 Doktor. Aman, nə yapıyorsun? Hiç bu qədəhlə konyak içilirmi? (mane olmaq istər).
-Özdəmir (zəif və acı qəhqəhə ilə). Içilir, əvət, içilir... var ol! (içər və qədəhi bir tərəfə ataraq). Ah!.. (deyə düşüverir).
+Özdəmir (zəif və acı qəhqəhə ilə). İçilir, əvət, içilir... var ol! (içər və qədəhi bir tərəfə ataraq). Ah!.. (deyə düşüverir).
 Xandəmir (içəriyə). Limon gətirin, limon!..
 Doktor (köksünü dinlər). Hiç bir şey lazım deyil, artıq keçmiş. İştə qəlb xəstəliyi zavallıyı bitirdi...
 Afət (əlində bir parça limon gəlir). Nə oldu? Bayıldımı?

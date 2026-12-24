@@ -79,13 +79,13 @@ Mirzə cavab verdi ki, hələ bir şey yazmayıb. Bu gecə yazıb, sübh aparıb
 
 Suraxanski dedi:
 
-– Mirzə Mahmud, sən qəzetdə məni söyəcəksən, ya tərif edəcəksən, sənin işİndir. Mən xatircəməm ki, sən məni söyə bilməyəcəksən... Çünki mən səsdə oxuyanı və mənim tək artisti İndiyədək dünya yaratmayıb. Hər kəs xahiş edərsə buyursun oxuşaq. Elə, sənin özündən xəbər alıram: kimin hünəri var mənim kimi oynasın? Hansı məşhur xanəndə, Qaryağdı oğlundan başlamış, mənim kimi zəngulə vura bilər? Söz yox ki, yazanda insafı arada görəcəksən. Mən heç vaxt sənə demərəm ki, məni tərif et! Belə təvəqqe ancaq mənə əskiklik gətirib mənim şənimə toxunar. Bura gəlməkdə mənim məramım başqa idi. Budur, bir ildir ki, məndən əlli manat əl borcu alıbsan. Bilmək istərdim ki, o pulu nə vaxt verəcəksən. Pul çox lazım olduğuna görə gəlib səni narahat elədim. Təvəqqe edirəm sabah düzəldib verəsən.
+– Mirzə Mahmud, sən qəzetdə məni söyəcəksən, ya tərif edəcəksən, sənin işindir. Mən xatircəməm ki, sən məni söyə bilməyəcəksən... Çünki mən səsdə oxuyanı və mənim tək artisti İndiyədək dünya yaratmayıb. Hər kəs xahiş edərsə buyursun oxuşaq. Elə, sənin özündən xəbər alıram: kimin hünəri var mənim kimi oynasın? Hansı məşhur xanəndə, Qaryağdı oğlundan başlamış, mənim kimi zəngulə vura bilər? Söz yox ki, yazanda insafı arada görəcəksən. Mən heç vaxt sənə demərəm ki, məni tərif et! Belə təvəqqe ancaq mənə əskiklik gətirib mənim şənimə toxunar. Bura gəlməkdə mənim məramım başqa idi. Budur, bir ildir ki, məndən əlli manat əl borcu alıbsan. Bilmək istərdim ki, o pulu nə vaxt verəcəksən. Pul çox lazım olduğuna görə gəlib səni narahat elədim. Təvəqqe edirəm sabah düzəldib verəsən.
 
 Mirzə Mahmud söz verdi ki, bir növ düzəldib versin. Suraxanski qalxıb əl verdi və dedi:
 
 – Xudahafiz, Mirzə Mahmud, dübarə təvəqqe edirəm çalışıb düzəldəsən, çox lazımdır. Yoxsa istəməzdim. Xudahafiz; o ki qaldı operetta, nə yazarsan özün bilərsən.
 
-Suraxanski getdi. Mirzə Mahmud çox sevİndi ki, sabah şənbədir, qəzetə çıxmayacaq, tənqidi bir növ dəyişdirmək mümkündür. Suraxanskinin də sözünə gülüb dedi: “Sən öləsən, bir il də məndən pul istəməyəcəksən.
+Suraxanski getdi. Mirzə Mahmud çox sevindi ki, sabah şənbədir, qəzetə çıxmayacaq, tənqidi bir növ dəyişdirmək mümkündür. Suraxanskinin də sözünə gülüb dedi: “Sən öləsən, bir il də məndən pul istəməyəcəksən.
 
 Hər dəfə mənə işin düşəndə bu borc məsələsini ortalığa salırsan”.
 
@@ -118,7 +118,7 @@ Artistlərdən camaatın diqqətini cəlb edən söz yox ki, səhnəmizin zinət
 *Di qoy, di qoy,*
 *Di qoy, məni yar öldürsün;*
 *Gözləri xumar öldürsün,*
-*Ixtiyarı var, öldürsün!..”*
+*İxtiyarı var, öldürsün!..”*
 
 Teatroya bir gurultu düşdü ki, az qaldı divarlar uçub tökülsün. Camaatdan baqqal Kərim, çaqqal Rəhim, saqqal Səlim o qədər əl vururdular ki, axırda hər üçünün ürəyi gedib yıxıldılar, onları faytona qoyub evlərinə apardılar.
 

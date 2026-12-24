@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Naxçıvan dumasma gər o kəsin düşdu işi,
-Çörəyi pİşdi, kefi kök, damağı təht oldu.
+Çörəyi pişdi, kefi kök, damağı təht oldu.
 Bir saathq İş üçün on gün olur avarə,
 Əgər axırda düzəltdi, daha xoşbəxt oldu.
 

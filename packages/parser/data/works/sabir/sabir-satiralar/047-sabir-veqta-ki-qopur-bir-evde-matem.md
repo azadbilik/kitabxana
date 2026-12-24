@@ -45,7 +45,7 @@ Ya rəb!.." çağırır zəlalət ilə;
 
 Sərsüfrədə dadlı-dadlı şərbət,
 
-Içdikcə qonaqlar əldə fincan,
+İçdikcə qonaqlar əldə fincan,
 
 Dərvazədə həsrətü nədamət,
 

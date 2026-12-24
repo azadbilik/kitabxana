@@ -14,7 +14,7 @@ status: DRAFT
 Qafqas… O gözəl yurd, o müəbbəd* vətənimdir,
 Mən hürr olaraq doğdum o zümrüd yaxasında.
 Dağlar beşiyim, geydiyi qarlar kəfənimdir,
-Illərlə, əsrlərlə sürünsəm də yasında,
+İllərlə, əsrlərlə sürünsəm də yasında,
 Ən sonda o, mütləq ki, mənimdir, o mənimdir!
 Qafqas… O yaşıl yurd, o müəbbəd vətənimdir…
 Qafqas… Onu mən görmədən ölsəm, ona dair

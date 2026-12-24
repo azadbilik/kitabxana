@@ -41,9 +41,9 @@ Dud qalxır, duman verir.
 
 Haydı kola, xinzir oğlu,
 Şindi durma qarşıda!
-Paşol, malçi! Idi, durak!
+Paşol, malçi! İdi, durak!
 Səni verrəm padsuda!
-Oxuram “Inna fətəhna”,
+Oxuram “İnna fətəhna”,
 Mətləb allam yuxuda;
 Şahi-Mərdan nökəriyəm,
 Dərsimi pünhan verir.

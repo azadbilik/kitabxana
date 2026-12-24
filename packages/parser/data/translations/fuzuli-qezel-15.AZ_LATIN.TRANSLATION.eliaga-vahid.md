@@ -30,4 +30,4 @@ O şirin ləbdən uzaq, dərd ilə bağrım yarılır,
 Kuhkəndən daha ol şivə füzun etdi məni.
 
 Eşq dərdi var əzəldən də, Füzuli, məndə,
-Indi sanma, fələk eşqinlə nigun etdi məni.
+İndi sanma, fələk eşqinlə nigun etdi məni.

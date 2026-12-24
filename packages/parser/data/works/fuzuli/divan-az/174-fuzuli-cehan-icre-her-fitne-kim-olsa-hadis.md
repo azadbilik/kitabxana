@@ -22,7 +22,7 @@ Dəqayiqdən ortayə salmış məbahis.
 Müvəhhidlərə qılma inkar, zahid,
 Meyi-vəhdəti sanma ümmül-xəbais.
 
-Iki didəsiz aləmə Yusifü sən,
+İki didəsiz aləmə Yusifü sən,
 Sizə yox cəhan içrə imkani-salis.
 
 Mənə cəm olur qanda kim, var bir qəm,

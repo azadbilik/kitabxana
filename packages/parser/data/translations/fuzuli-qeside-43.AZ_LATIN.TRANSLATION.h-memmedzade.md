@@ -17,7 +17,7 @@ Eşq olsun o kamil yaradana ki, iki aləm də,
 Onun cızmış olduğu kainatın əbədi naxışıdır.
 
 Əzəli sənətinin kamalı şanlı bir əkinçidir Ki, bədən tarlasında ruhum suyunu axıtmışdır.
-Illətsiz qüdrətinin fəzası bir dəniz kimidir Ki, ağıl gözü o dəryada sərgərdan bir qayıqdır.
+İllətsiz qüdrətinin fəzası bir dəniz kimidir Ki, ağıl gözü o dəryada sərgərdan bir qayıqdır.
 
 O şəxsin ruhuna min səlavat olsun.
 Ki, İnsanlar içindən o həzrətin seçilmişidir.
@@ -31,7 +31,7 @@ Vəli,valı, vala, adil ürəkli Əli,
 Dövri-fələyin nizamı,Yeri və zamanı nəzmə salan.
 Səltənət təxtinin şahı, İnsan və mələk imamı Ki, onun vəsfi, sözsüz, Allahın sifətləri kimidir.
 
-Indi onun möcüzələrindən bir rəvayət eşit Ki, onu eşitməklə könül və can təzələnir.
+İndi onun möcüzələrindən bir rəvayət eşit Ki, onu eşitməklə könül və can təzələnir.
 Deyirlər ki, o rəyi kafi olan imam elə ki,
 
 Mədinədən çıxıb Kufədə sakin oldu,
@@ -62,7 +62,7 @@ Vəfa fidanindən baş qaldırmış ilk qönçə idik,
 Sən şahın dərgahına töhfə üçün yaşa,
 
 Mənim açılmış şükufəmin baharı xəzan oldu.
-Iki özünə görə rəngi olan ləl idik,
+İki özünə görə rəngi olan ləl idik,
 
 Şahın xəzinəsinə sarı mədəndən yollanmışdıq.
 Hadisələr daşı mənə dəyib, beləcə sındırdı,
@@ -185,7 +185,7 @@ Allahın Rəsulunun ruhu, tanrının sirri sənsən,
 Hədisin əsli və Quranın mənası sənsən.
 
 İsiyi-Məryəmin ruh bağışlayan nəfəsinin yardımçısı,
-Musiyi-Imranın işıq saçan əlinə güc verən.
+Musiyi-İmranın işıq saçan əlinə güc verən.
 
 Sənin elminin məzhəri Allahdır və sən də onun məzhəri,
 Səni nadan adam Allahdan necə ayıra bilər?

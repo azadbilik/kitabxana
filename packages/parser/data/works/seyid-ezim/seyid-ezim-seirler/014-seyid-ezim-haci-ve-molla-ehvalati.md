@@ -26,7 +26,7 @@ Edibən qüsl, hazır etdi kəfən,
 Qazıb əhli-qübur içində məzar,
 Oldu mədfun qəbr-ara Bozlar.
 Verdi Bozlara yeddi gün heyrat,
-Istədi həqdən ona həsənat.
+İstədi həqdən ona həsənat.
 Hali olmuş bu halə bir molla,
 Çəkdi fəryad, qıldı vaveyla.
 Dedi: - Va milləta! Nədir bu xəta,

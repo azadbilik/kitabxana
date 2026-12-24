@@ -19,7 +19,7 @@ Səriyyə . Bədbəxt canım! Neçə illər idi ümid edirdim ki, gələcəkdə 
 Ey taleyi-bivəfa! Bumu illər ilə gözlədiyim həyat? Bumu illər ilə intizarı olduğum
 istiqbal? Bumu illər ilə həsrətini çəkdiyim səadət? Beləmi günləri mən xəyalımda
 bəsləyirdim? Ah! Azadə bir bülbül kimi həmişə güllər arasında gəzdiyim halda, indi gör qəza məni nələrə məhkum etmiş? Alçaq cinayətkarlar kimi məni həbsə
-salıb, nökəri də üstümə zindanban qoyublar. Ilahi! Bu qədər zülm rəvamı? Ey
+salıb, nökəri də üstümə zindanban qoyublar. İlahi! Bu qədər zülm rəvamı? Ey
 rəbbim! Yox! Yox! Mən dəxi bu zülmə tab edə bilmirəm. Hər nə tövr ilə olursa
 olsun, mən gərək bu gün Rüstəmi görüb, həmin zənciriəsarəti ya tar-mar edəm, ya özüm məhv olam. Mənim dəxi səbr etməyə taqətim qalmadı. Ax! Zalım kişilər!
 Ərlər! Məzlumə qadınlar! Qızlar! (Oturub yazandan sonra.) Səfər!.. Ay Səfər!..

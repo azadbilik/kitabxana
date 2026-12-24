@@ -718,7 +718,7 @@ Növbətçi
 
 Şu papas ermənidir, vaqtilə
 Ermənistanə daşırmış qurşun,
-Həm də Incil deyə!..
+Həm də İncil deyə!..
 
 Elxan
 
@@ -726,7 +726,7 @@ Elxan
 
 Ya!.. Eşq olsun,
 Nerədən aldın o hissiyyatı,
-Verdi Incilmi bu tə’limatı?
+Verdi İncilmi bu tə’limatı?
 
 Papas
 
@@ -772,7 +772,7 @@ Ya bu əmmaməli şeytan nə diyor?
 
 Növbətçi
 
-İngilis dəllalıdır, Iranda
+İngilis dəllalıdır, İranda
 Nəşri-əfkar ediyormuş...
 
 Elxan

@@ -50,8 +50,8 @@ Dustağı, gözlə, gözlə sən!
 
 İsmimdi Aşıq Ələsgər,
 Çox çəkirəm bu bəhsi:
-Incidənlər, incidəcək,
-Incidibsən hər kəsi.
+İncidənlər, incidəcək,
+İncidibsən hər kəsi.
 Çarxı-fələyin sitəmi,
 Ayrım-kürdün tənəsi
 Əridibdi ürəyimdən

@@ -441,7 +441,7 @@ Sanki qadın boşluğa - vakuuma düşür. Sonra astaca səslənməyə başlar y
 
 **Samit** — Nə?.. Hə, lap tutaq ki, adım Samitdir! Nə olsun ki?..
 
-Bütün bu dialoq zamanı və, ümumiyyətlə, əsər boyu aramsız “dirijorluq” edən Kişi ehmallıca Samitə yaxınlaşır, əlini onun başı üzərində yelləyir; sanki beləliklə onun itmİŞ yaddaşını “bərpa” edir. Samit qorxa-qorxa, acizanə halda başını yerə dikir, sanki o, “sehrli” əlin hərəkətlərinə tabe olur.
+Bütün bu dialoq zamanı və, ümumiyyətlə, əsər boyu aramsız “dirijorluq” edən Kişi ehmallıca Samitə yaxınlaşır, əlini onun başı üzərində yelləyir; sanki beləliklə onun itmiş yaddaşını “bərpa” edir. Samit qorxa-qorxa, acizanə halda başını yerə dikir, sanki o, “sehrli” əlin hərəkətlərinə tabe olur.
 
 **Şəhla** — Bəs mənim adım?..
 

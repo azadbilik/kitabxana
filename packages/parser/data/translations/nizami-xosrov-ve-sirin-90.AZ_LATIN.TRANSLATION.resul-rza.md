@@ -33,7 +33,7 @@ Xəbər göndərdi ki: "Bəsdir, içməsin."
 Dedi: "Bu gecəlik camı tərk elə,
 İşrət məclisini quraq mənimlə.
 
-Içkini sevirsən, Şirindən əl çək,
+İçkini sevirsən, Şirindən əl çək,
 İki sərxoşluğa dözməz bir ürək.
 
 Hər kəsin başını qızdırsa şərab,
@@ -118,7 +118,7 @@ Gəlintək göndərdi şahın yanına.
 Fərq elə bilərmi ayı buluddan?
 
 Pərdənin yanında qarı göründü,
-Ilantək qıvrıldı, sonra süründü.
+İlantək qıvrıldı, sonra süründü.
 
 O qədər arıqdı, sanki cansızdı,
 Ağzında dişi yox, üzü qansızdı.

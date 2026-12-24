@@ -18,11 +18,11 @@ Xətləri dümdüz eylər.
 
 Hansı saydı toplasaq,
 
-Ikini səkkiz eylər. (cavab 6)
+İkini səkkiz eylər. (cavab 6)
 
 Tək saylı olan nədi?
 Saylara dolan nədi?
-Iki birdən bir çıxsaq
+İki birdən bir çıxsaq
 
 Yerində qalan nədi? (cavab 1)
 
@@ -85,7 +85,7 @@ Bir quzu elə birdi,
 Min yoxlayaq, min sayaq.
 Arxaca gələndəsə,
 
-Iki baş, səkkiz ayaq. (cavab quzu və anası)
+İki baş, səkkiz ayaq. (cavab quzu və anası)
 
 On inəkdi, de görüm,
 Tövlədən niyə çıxdı?

@@ -33,7 +33,7 @@ Halal mayasına haram qatanlar.
 Yaxşı dostu mala-pula satanlar,
 Alçaqlar, nadanlar getdimi, getdi.
 
-Dövran namərdlərə vermİŞdi hörük,
+Dövran namərdlərə vermişdi hörük,
 Onları əritdi atəşli körük.
 Bir-bire qarışdı çox qəlbi çürük,
 Xoş gündə yatanlar getdimi, getdi.

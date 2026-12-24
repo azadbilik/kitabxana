@@ -16,7 +16,7 @@ status: DRAFT
 Təni-adəmi şərifəst be nani-adəmiyyət,
 Nə həmin kəmalü fəzləst nişani-adəmiyyət.
 
-Əgər adəmi be nitqəstü be ləhn sövti-dİlkeş,
+Əgər adəmi be nitqəstü be ləhn sövti-dilkeş,
 Çi məyaneyi-qramafon, çi məyani-adəmiyyət.
 
 Xörəşü plov, fisincan, xinikabi-qəndü fincan,

@@ -64,7 +64,7 @@ Ol bir neçə dilsizlərə töhmətdir bu,
 Də’vayə gərək ləhceyi-göftar ilə bəhs.
 
 Ey mehri-rüxün qədimü aləm hadis!
-Izhari-vücudə kəşfi-razin bais.
+İzhari-vücudə kəşfi-razin bais.
 Keçdim səri-kuyində iki aləmdən,
 Li beynə məqameyi məqamün salis.
 
@@ -284,7 +284,7 @@ Qeydi-qəmi-ruzigar bir illətdir,
 Ol illətə eşqdir təbibi-haziq.
 
 Ya mən bəsət əl-ərzə və əcr əl-əflak,
-Idraku kəmalihi kəmalül-idrak.
+İdraku kəmalihi kəmalül-idrak.
 Fil-ərzi və fis-səmai la rəbbə sivak,
 Ma nə’büdü ya vahidü, illah iyyak.
 

@@ -18,7 +18,7 @@ Qalmaram sağ, çünki hicrandan könül olmuş xilas,
 Məhv olar hər bir qığılcım ki, yanar oddan çıxa.
 
 Dərgəhində toz da görmək istəməz könlüm mənim,
-Istər ol Adəm olub, gər baği-rizvandan çıxa.
+İstər ol Adəm olub, gər baği-rizvandan çıxa.
 
 Tüstüdən hər göz yaşarsa bənzər ol bədbəxtə kim,
 Yaxmağa daim onu atəş bir hicrandan çıxa.

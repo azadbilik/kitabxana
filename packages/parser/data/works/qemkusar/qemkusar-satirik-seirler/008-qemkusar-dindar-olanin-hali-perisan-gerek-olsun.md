@@ -42,17 +42,17 @@ Sail-bekəfi-pariçeyi-nan gərok olsun.
 
 Çün pirdə, ocaqda göriinür koşfü keramat,
 Etsin oiarı şiə gərək ildə ziyarət,
-MÖqüf ola, heyhat, çətindİr belə adət,
+MÖqüf ola, heyhat, çətindir belə adət,
 Millət belə qəftətlərə qurban gerek olsun.
 
-Kənd-kəsəyə getsən bilİsən sureti-haiı,
+Kənd-kəsəyə getsən bilisən sureti-haiı,
 Qurtarmaz içindən oların cəngü cidalı,
 Hansı birinin bir kəro artıq düşə yalı,
 Dəva sahb öz qanino qöltan gərak olsun,
 
 Çoxiar öziine sonet edib qandırabatı,
 Təqdis eləyir İşbu müləvvəs hərəkatı,
-Olmaz olann hər ikİ dünyada nəcatı,
+Olmaz olann hər iki dünyada nəcatı,
 Həp bari-kəşu quli-biyaban gərek olsun.
 
 Sordari-Maku oğluna lazımdı toy etsin,
@@ -60,10 +60,10 @@ Yüz min tüməni bir toyunun xərcins getsin,
 Bu işrətinin söhbəti dünyaiara yetsin,
 Dağ-daş başa baş cümlə çıraqban gərek olsun.
 
-Konyak içilə su yerİnə bəzmi-sefadə,
+Konyak içilə su yerinə bəzmi-sefadə,
 Sərməst ola, şəniik eliyə atlı, piyadə,
-Məziumlarm gözlərinin əşkİ arade
-Axsm yero, bİr dalğalı ümman gərək olsun.
+Məziumlarm gözlərinin əşki arade
+Axsm yero, bir dalğalı ümman gərək olsun.
 
 Qafqazlı müsəlmanlarımız diqqətə calib,
 Fors etməyə, şrq gəzməyo olmuş haını talib,

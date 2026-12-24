@@ -23,7 +23,7 @@ Bu yolumdur mənim, eşqin yolunu sanma hədər.
 Necə hicr atəşinə yanmaya sevdalı könül,
 Vəslə göz dikmiş, onun vardı günahı nə qədər.
 
-Sanma dirlik suyun, Isa nəfəsin çox da hünər,
+Sanma dirlik suyun, İsa nəfəsin çox da hünər,
 Kim tökür göz yaşı dünyada odur canlı bəşər.
 
 Bu könül mülkü gərək qalmaya viranə, xərab,

@@ -35,16 +35,16 @@ O aliqədr, adil qəlbli sultan ki, xilqətdə,
 Onun zatilə fəxr etmiş bu aləmdə bəni-adəm,
 
 Məsiha dini ləğv oldu zühuri-nuri-pakindən,
-Tapılmazdı onun dövründə Isadən vuranlar dəm.
+Tapılmazdı onun dövründə İsadən vuranlar dəm.
 
 Onun can bəxş edən lütfü dirildər yüz Məsihani,
 Odur kim, söyləyirlər: ölməmiş sağdır Məsiha həm.
 
-Iki ağzıyla qan tökmüş qılıncı, işləmiş daim,
+İki ağzıyla qan tökmüş qılıncı, işləmiş daim,
 Vəli, mö’cüz üzündən başqa iş tutmuş özü ol dəm,
 
 Töküb müşriklərin qanini, həqqi eyləmiş zahir,
-Diriltmiş şər’i-həqqi, sanki olmuş Isiyi-Məryəm.
+Diriltmiş şər’i-həqqi, sanki olmuş İsiyi-Məryəm.
 
 Ağac zərbiylə ol dəm ki, qovuldu baği-cənnətdən,
 Onun dərgahinə ancaq sığındı həzrəti-Adəm,
@@ -82,7 +82,7 @@ Sənin zatında nöqsan yoxdur, hər bir elmə vaqifsən.
 Kəmalın vəsfini sözlə necə irad edər adəm?
 
 Gətirsən Düldülü cövlanə meydani-vilayətdə,
-Izin tapmaz, tozun görməz yüz Ibrahim, yüz Ədhəm.
+İzin tapmaz, tozun görməz yüz İbrahim, yüz Ədhəm.
 
 Mənim şəfqətli sultanim, bu hümmətlə rəva görmə
 Ki, qəddim bir kəsin minnət yükü altında olsun xəm.
@@ -93,7 +93,7 @@ Səxavət gözləsəm bir başqasından yansın imanım,
 Ətasi gənci-Qarun olsa da, sahib səxa-Hatəm.
 
 Füzuli daima istər qənaət eyləsin pişə,
-Ilahi, bəxş qıl taqət bu niyyətdə ona sən həm.
+İlahi, bəxş qıl taqət bu niyyətdə ona sən həm.
 
 Onun qəlbində şahi-övliyanın mehri möhkəmdir,
 Xilas et ehtiyac dərdindən, olsun hümməti möhkəm.

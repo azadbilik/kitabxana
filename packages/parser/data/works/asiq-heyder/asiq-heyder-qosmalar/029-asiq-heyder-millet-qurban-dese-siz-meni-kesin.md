@@ -45,5 +45,5 @@ Millət qurban desə, siz məni kəsin.
 
 Hicran yeksanıyam, qəm tarümarı,
 Sönübdü ömrümün çıl-çıraqları.
-Incitmə Heydəri, incitmə barı,
+İncitmə Heydəri, incitmə barı,
 Millət qurban desə, siz məni kəsin.

@@ -38,7 +38,7 @@ Bəhmən bu dalandan gedirdi, ancaq yarı canı qalmışdı Afətin yanında. Ha
 
 Bəhmən gedirdi, çünki getməyə bilməzdi. Qonşuların, ən ümdə ona analıq eləyən Güləndam nənənin üzünə necə baxardı? Deməzdi ki, bu nə işdir tutmusan?! Nə cavab verərdi?!
 
-...O gün Bəhmən Qəni kİŞi ilə vədələşdiyi kimi institutdan çıxıb ləngimədən məhəllələrinin aşağı tərəfindəki çayçıya gəldi. Gördü Qəni kİŞi göz qabağındakı stulların birində əyləşib intizarla qapıya sarı baxır. Günorta idi, müştəri ilə dolu idi çayxana. Təkcə küncdəki stolda bir boş yer vardı. Ora da xəfə 144, istidə oturmuşdular. Qəni kİŞi oğlanı görən kimi dik qalxdı. Üz-gözündən hiss edilirdi ki, qoca yanında boş stul olmamasından təəssüflənir. Stolun küncündə iki stəkan qoyulmuşdu. Biri çayla dolu idi, o biri boş. Bir dəm çaydanı da onun böyründə. Bunu Qəni kİŞi sifariş verib Bəhməni gözləyirdi.
+...O gün Bəhmən Qəni kişi ilə vədələşdiyi kimi institutdan çıxıb ləngimədən məhəllələrinin aşağı tərəfindəki çayçıya gəldi. Gördü Qəni kişi göz qabağındakı stulların birində əyləşib intizarla qapıya sarı baxır. Günorta idi, müştəri ilə dolu idi çayxana. Təkcə küncdəki stolda bir boş yer vardı. Ora da xəfə 144, istidə oturmuşdular. Qəni kişi oğlanı görən kimi dik qalxdı. Üz-gözündən hiss edilirdi ki, qoca yanında boş stul olmamasından təəssüflənir. Stolun küncündə iki stəkan qoyulmuşdu. Biri çayla dolu idi, o biri boş. Bir dəm çaydanı da onun böyründə. Bunu Qəni kişi sifariş verib Bəhməni gözləyirdi.
 
 Oğlan ayaq üstündə qalmışdı. Qoca bilmədi ki, nə eləsin, ora-bura boylandı. İki nəfərlik boş yer gözünə dəymədi. Peşman-peşman cibindən bir əzik manat çıxarıb dəm çaydanının böyrünə tulladı və camaata çay paylayan, başı ülgüclə təmiz qırxılmış oğlana him elədi ki, çayın haqqını verib gedir, götürsün. Bəhmənə qoşulub küçəyə çıxdı.
 
@@ -136,7 +136,7 @@ Bəhmən özünü qınaya-qınaya ürəyində deyirdi: “Əliqulu da qurtardı,
 
 Yəhya rayonda Bəhməngilin qonşuları idi. Bu kişinin boyu elə balaca idi ki, camaat lağla deyirdi. “Yeriyəndə Yəhyanın dabanı az qalır yambızına dəysin”. Pendir zavodunun sex rəisi işləyən bu Pota Yəhya bir gün özündən iki dəfə hündür olan paçtalyon Mülayim kişinin axırına çıxdı.
 
-Onda axşamüstü idi, Bəhmən yeddinci sinifdə oxuyurdu, məktəbdən gəlib evlərinin dalındakı açıqlıqda bir dəstə oğlanla futbol oynayırdı. Məhəllələrində yan-yana düzülən köhnə misgər, boyaqçı, pinəçi dükanlarını söküb küçəni təzəcə genişləndirmişdilər. Piyadaların da, maşınların da gedİŞ-gəlişi xeyli asanlaşmışdı, üstəlik uşaqlar üçün meydan açılmışdı oynamağa. Əllərinə girəvə düşən oğlanlar neçə gün idi ki, doyunca futbol oynayır, sanki ötən illərin əvəzini çıxırdılar.
+Onda axşamüstü idi, Bəhmən yeddinci sinifdə oxuyurdu, məktəbdən gəlib evlərinin dalındakı açıqlıqda bir dəstə oğlanla futbol oynayırdı. Məhəllələrində yan-yana düzülən köhnə misgər, boyaqçı, pinəçi dükanlarını söküb küçəni təzəcə genişləndirmişdilər. Piyadaların da, maşınların da gediş-gəlişi xeyli asanlaşmışdı, üstəlik uşaqlar üçün meydan açılmışdı oynamağa. Əllərinə girəvə düşən oğlanlar neçə gün idi ki, doyunca futbol oynayır, sanki ötən illərin əvəzini çıxırdılar.
 
 Köhnə dükanları uçurub, küçənin genişləndirilməsi bəzi məhəllə sakinlərinin xeyrinə olmuşdu. İcazə verilmişdi ki, onlar küçə barılarını bir-iki metr qabağa çəkib həyətlərini böyütsünlər. Və barılarını elə hörsünlər ki, küçənin ümumi divarı ilə tuş olsun, düz görünsün.
 

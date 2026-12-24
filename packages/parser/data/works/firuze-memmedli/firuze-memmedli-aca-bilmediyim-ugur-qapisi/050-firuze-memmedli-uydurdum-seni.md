@@ -17,7 +17,7 @@ status: DRAFT
 Səni mən uydurdum, mən yürgələdim,
 Böyüdüb, böyüdüb, şişirtdim özüm.
 Üstünü, başını süpürgələdim,
-Ağlını yoğurdum, bİŞirdim özüm.
+Ağlını yoğurdum, bişirdim özüm.
 
 Ovcumun içində kündələdiyim,
 Söz-söz, ilmə-ilmə incələdiyim,

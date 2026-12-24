@@ -29,7 +29,7 @@ status: DRAFT
 
 **Başhərəm**. Gətirsən də, gətirməsən də, sahibi-ixtiyarsan. Bizim nə sözümüz ola bilər?
 
-**Pərvizxan**. Mən sənə yenə deyirəm ki, xəyalına özgə fikir gəlməsin. (Əl çalır, qulam daxil olur.) Get, kənddən təzə gələn qızı buraya göndər. (Qulam baş əyib çıxır.) Onu sənin ixtiyarına verəcəyəm. Necə bir həyalı qız olduğunu görərsən. (Qız daxil olub qapıda dayanır.) Qorxma, yaxşı qız, yavuğa gəl. (Qız qısılaraq yavuğa gəlir.) Sən bu gündən bu xanımın qulluğunda olacaqsan. Onun gərək hər əmrinə sədaqətlə itaət eləyəsən. Anladınmı, yaxşı qız? (Qız başı ilə işarə edir. Xan baş hərəmə) Görürsən necə həyalı qızdır? İmdi özün bununla söhbət eləyə bilərsən. (Gedir. Ikinci hərəm daxil olur.)
+**Pərvizxan**. Mən sənə yenə deyirəm ki, xəyalına özgə fikir gəlməsin. (Əl çalır, qulam daxil olur.) Get, kənddən təzə gələn qızı buraya göndər. (Qulam baş əyib çıxır.) Onu sənin ixtiyarına verəcəyəm. Necə bir həyalı qız olduğunu görərsən. (Qız daxil olub qapıda dayanır.) Qorxma, yaxşı qız, yavuğa gəl. (Qız qısılaraq yavuğa gəlir.) Sən bu gündən bu xanımın qulluğunda olacaqsan. Onun gərək hər əmrinə sədaqətlə itaət eləyəsən. Anladınmı, yaxşı qız? (Qız başı ilə işarə edir. Xan baş hərəmə) Görürsən necə həyalı qızdır? İmdi özün bununla söhbət eləyə bilərsən. (Gedir. İkinci hərəm daxil olur.)
 
 **Başhərəm**. Ay qız, adın nədir?
 
@@ -47,7 +47,7 @@ status: DRAFT
 
 **Başhərəm**. Bacından, qardaşından nəyin var?
 
-**Gülsənəm**. Iki qardaşım var. Böyük qardaşımı xan bu səfər gələndə
+**Gülsənəm**. İki qardaşım var. Böyük qardaşımı xan bu səfər gələndə
 
 Rəhim xana satdı, apardılar. Bir balaca qardaşım var, o da evdə qaldı.
 
@@ -61,7 +61,7 @@ Rəhim xana satdı, apardılar. Bir balaca qardaşım var, o da evdə qaldı.
 
 **Başhərəm**. Çox gözəl. Di get qızım, kənizlərin içində otur. Çağıranda gələrsən. (Qız gedir. İkinci hərəmə). Bu işlərdən nə görürsən?
 
-**İkincihərəm**. Iş aydındır. On altı yaşında bir qız, həqiqət də, hamımızdan gözəl. Bir az keçəcək ki, hamımızın üstümüzdə böyüklük eləyəcək.
+**İkincihərəm**. İş aydındır. On altı yaşında bir qız, həqiqət də, hamımızdan gözəl. Bir az keçəcək ki, hamımızın üstümüzdə böyüklük eləyəcək.
 
 **Başhərəm**. Onda tədbir lazımdır.
 
@@ -101,7 +101,7 @@ Rəşidi xəlvət gətirt yanına, onunla bir növ mehriban söhbət elə, qaşg
 
 **İkincihərəm**. Yorulub yatıbdır.
 
-**Başhərəm**. Xub, mən Rəşidi bu saat buraya çağırtdırıb, onunla danışaram. (O biri qapını açıb xacəni çağırır. Xacə daxil olur.) Mənim üçün bir qəlyan gətir. Rəşidi də bu saat xəlvətcə mənim yanıma ötür. (Xacə gedir. Ikinci hərəmə). Sən xanın yatacaq otağının qapısında gizlən. Elə ki oyandığını gördün, mənə tez xəbər ver, Rəşidi qaçırdım.
+**Başhərəm**. Xub, mən Rəşidi bu saat buraya çağırtdırıb, onunla danışaram. (O biri qapını açıb xacəni çağırır. Xacə daxil olur.) Mənim üçün bir qəlyan gətir. Rəşidi də bu saat xəlvətcə mənim yanıma ötür. (Xacə gedir. İkinci hərəmə). Sən xanın yatacaq otağının qapısında gizlən. Elə ki oyandığını gördün, mənə tez xəbər ver, Rəşidi qaçırdım.
 
 **İkincihərəm**. Baş üstə, mən gedirəm. Gərək Rəşidlə elə bir şirin dillə danışasan ki, səndə ona məhəbbətin olduğuna dürüst inana.
 
@@ -190,7 +190,7 @@ Rəşid. Daha nə söz ola bilər?!
 
 Rəşid. Əmr elə, xanım, özümü suya qərq eləyim, bədənimi odlara atım, yandırım. Gözünün qabağında xəncəri ürəyimə çaxıb, qanımı sənin ayağının altına töküm.
 
-**Başhərəm**. Xeyr, mənim xahişim bunların heç birisi deyil. Xan kənddən təzə bir kəniz gətirib. Mən baxıram, o, cavan, məndən gözəl. Qorxuram bir azdan sonra xan onu bizim başımıza mİndirə. Əgər sənin ürəyində mənə məhəbbət varsa, gərək o qızın başını batırasan.
+**Başhərəm**. Xeyr, mənim xahişim bunların heç birisi deyil. Xan kənddən təzə bir kəniz gətirib. Mən baxıram, o, cavan, məndən gözəl. Qorxuram bir azdan sonra xan onu bizim başımıza mindirə. Əgər sənin ürəyində mənə məhəbbət varsa, gərək o qızın başını batırasan.
 
 Rəşid. Xanım, mənim öz canıma qüvvətim çatar. Onu da, necə ki, ərz elədim, sənin yolunda qoymağa hazıram. Ancaq mənə sən nahaq qan tökdürmə.
 
@@ -216,7 +216,7 @@ Rəşid. Qəbul elərəm, xanım, ancaq…
 
 **Pərvizxan**. Hamınız bir nəsildənsiniz, hamınız fahişəsiniz, hamınızı qılınca səkdirəcəyəm!
 
-**İkincihərəm**. Bizlərdən bir xata görsən, baş üstə. Bir dəfə çəkdirmə, iki dəfə, beş dəfə qılınca çəkdir. Mən çox sevİndim ki, sən doğru ilə əyrini gördün.
+**İkincihərəm**. Bizlərdən bir xata görsən, baş üstə. Bir dəfə çəkdirmə, iki dəfə, beş dəfə qılınca çəkdir. Mən çox sevindim ki, sən doğru ilə əyrini gördün.
 
 **Pərvizxan**. İmdi sabah görərsən ki, ona mən nə cəza verəcəyəm. Gərək onu sizin gözünüzün qabağında öz aşnası Rəşidə öldürdəm. Sonra Rəşidin bədənini iki parça eləyib, şəhərin darvazasına vurduram.
 

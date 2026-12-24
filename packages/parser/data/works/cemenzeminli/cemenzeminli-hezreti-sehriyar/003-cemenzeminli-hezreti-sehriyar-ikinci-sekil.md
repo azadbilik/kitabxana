@@ -48,7 +48,7 @@ Ha-ha-ha! Sonra, sən Fransızcayı mükəmməl də bilsən, mövqe alamazsan, �
 
 **Süleyman Salehbəy** (düşünərək). Kürd üsyanından başqa bir şey yoxdur...
 
-**Nauməfəndi** (gülərək). Bu azmı? Iştə bizə şu lazım.
+**Nauməfəndi** (gülərək). Bu azmı? İştə bizə şu lazım.
 
 **Süleyman Salehbəy**. Şəxsən bizə faydası varmı?
 
@@ -80,7 +80,7 @@ Ha-ha-ha! Sonra, sən Fransızcayı mükəmməl də bilsən, mövqe alamazsan, �
 
 **Süleyman Salehbəy** (gülərək). Ah, Naum əfəndi, fikrinə nələr gəlir.
 
-**Nauməfəndi** (ciddi). Iştə, Şanz-Elizedə Həzrəti-Şəhriyarın ətrafında dəbdəbəli bir hailə təşkil edərək işə başlayırız. Məsələ əfkari- ümumiyyəni ildırım qüvvəsi kimi qaplayıb, məqsədə varmaqdır.
+**Nauməfəndi** (ciddi). İştə, Şanz-Elizedə Həzrəti-Şəhriyarın ətrafında dəbdəbəli bir hailə təşkil edərək işə başlayırız. Məsələ əfkari- ümumiyyəni ildırım qüvvəsi kimi qaplayıb, məqsədə varmaqdır.
 
 Bir dəqiqə qaib etsək, iş pozular.
 
@@ -133,7 +133,7 @@ Bir də bir şeyi unutma, yoxsul olsan meyitin bir baş klinikə götürüləcə
 
 **Süleyman Salehbəy**. Naum əfəndi, bir şeyi anlaya bilməyirəm – paranın bu qədər qiyməti olan bir məmləkətdə neçün boş yerə istiqrazlar verirlər?
 
-**Nauməfəndi**. Əfəndim, Avropa üçün boş yer yoxdur – verilən istiqraz gec-tez hökumət vasitəsilə zəif bir hökumətin üzərinə yüklənəcək. Bunu bilməlisən. Sonra, avropalılar o qədər acgözdürlər ki, para qazanmaq üçün paranı qumar masasına atan kimi atırlar (sükut). Iştə, bu vəziyyətdən istifadə edəlim. (Sükut, səsini dəyişərək). Deməli, adamların var.
+**Nauməfəndi**. Əfəndim, Avropa üçün boş yer yoxdur – verilən istiqraz gec-tez hökumət vasitəsilə zəif bir hökumətin üzərinə yüklənəcək. Bunu bilməlisən. Sonra, avropalılar o qədər acgözdürlər ki, para qazanmaq üçün paranı qumar masasına atan kimi atırlar (sükut). İştə, bu vəziyyətdən istifadə edəlim. (Sükut, səsini dəyişərək). Deməli, adamların var.
 
 **Süleyman Salehbəy**. Var.
 
@@ -179,7 +179,7 @@ Qastonde - Mustaz (cibindən bir kağız çıxarıb oxuyur). “Bağdad. Kürd �
 
 Qastonde - Mustaz. Bu müsvəddəsidir. Təbii dəyişəcəyəm. Sabah bu “Maten” qəzetinə veriləcək.
 
-**Nauməfəndi**. Yaxşı olar ki, təqribən eyni mündəricədə bir teleqram da Istambuldan “Çikaqo tribun” qəzetinə verilə. Çünki bilirsən, bu məsələ ilə Ingiltərə kapitalı daha yaxından maraqlanır.
+**Nauməfəndi**. Yaxşı olar ki, təqribən eyni mündəricədə bir teleqram da İstambuldan “Çikaqo tribun” qəzetinə verilə. Çünki bilirsən, bu məsələ ilə İngiltərə kapitalı daha yaxından maraqlanır.
 
 Qastonde - Mustaz. Olar.
 

@@ -156,7 +156,7 @@ Var olsunlar el yolunda ölənlər,
 Ac gözlərə acı-acı gülənlər,
 Çətin işdən yapış ər ol, düyün aç.
 
-Istəyirsən sağ olasan, çox əlləş,
+İstəyirsən sağ olasan, çox əlləş,
 Dolanışı gözəlləşdir, gözəlləş,
 Gözəlliyin özlüyündə özəlləş,
 Çətin işdən yapış ər ol, düyün aç.

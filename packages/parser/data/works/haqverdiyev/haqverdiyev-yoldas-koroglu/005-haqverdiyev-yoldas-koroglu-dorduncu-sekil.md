@@ -71,7 +71,7 @@ MirzəHəsə nin özü ilə durub-otururlar.
 
 **Molla Vəli**. Mən moizə elərəm, nəsihət elərəm. Hamı yekdil, yekcəhət bu yolda qan tökməyə amadə olar.
 
-**Məşədi Əhməd**. Kərbəlayı Allahverdi doğru söz deyir, cavanlara bel bağlamaq çətİndir. Onlar bizim kimi ağsaqqalları, axund kimi alimləri buraxıb gedib Mirzə Həsən kimi boşboğazların sözünə baxacaqlar.
+**Məşədi Əhməd**. Kərbəlayı Allahverdi doğru söz deyir, cavanlara bel bağlamaq çətindir. Onlar bizim kimi ağsaqqalları, axund kimi alimləri buraxıb gedib Mirzə Həsən kimi boşboğazların sözünə baxacaqlar.
 
 **Molla** (Məşədi Əhmədə). Mirzə Həsənin haqqında fikir çəkməyi İndi özün öhdənə aldın.
 

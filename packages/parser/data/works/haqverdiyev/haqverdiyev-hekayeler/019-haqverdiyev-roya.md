@@ -97,7 +97,7 @@ Bu sözlə Süleyman əfəndi bağın ayağına tərəf yüyürmək istədi. Nə
 
 – Əfəndim, məni mehmanxanaya göndərin.
 
-Bu halda mənim acarlı dostum da bir tərəfdən çıxdı, bir fayton çağırıb, Süleyman əfəndini acarlı dostumla bir yerdə mİndirib yola saldım. Süleyman əfəndi getdi. Mən yenə qayıdıb öz yerimdə əyləşdim.
+Bu halda mənim acarlı dostum da bir tərəfdən çıxdı, bir fayton çağırıb, Süleyman əfəndini acarlı dostumla bir yerdə mindirib yola saldım. Süleyman əfəndi getdi. Mən yenə qayıdıb öz yerimdə əyləşdim.
 
 Evindən, külfətindən, oğlanlarından, mal və əmlakından əli çıxıb, Məcnun tək divanə olub, Yəqub tək “bala vay” naləsi ilə avara qalmış qoca bir kişinin xəyalı mənim bütün vücudumu işğal etdi. Axşamdan xeyli keçincə şəhərin bağlarını, küçələrini laənşüur dolandım. Hərçi səy edirdim, Süleyman əfəndinin axırkı haləti gözümün qabağından getməyirdi.
 

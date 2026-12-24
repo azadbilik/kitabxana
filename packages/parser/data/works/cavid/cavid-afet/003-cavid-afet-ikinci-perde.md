@@ -44,10 +44,10 @@ Yavuz. Hiç məraq etməyin, həpsi keçər gedər.
 İlcay. Lakin düşünməli, yavrum, böylə sərin havada sadə bir gömləklə bağçaya
 çıqılırmı? (Evə gedər).
 Yavuz. Bəncə bu hal, çocuqluq və dəlilikdir.
-Ərtoğrul. Əvət, çocuqluq və dəlilik!.. (Qəhqəhə). Çocuqluq və dəlilik! Iştə xatırlıyorum, bu sözlər bir ay əvvəl də qulaqlarımı tırmalamışdı... O gecə, əvət o gecə Altunsaç da bana çocuq diyordu; Özdəmir də dəli deyə gülüyordu.
+Ərtoğrul. Əvət, çocuqluq və dəlilik!.. (Qəhqəhə). Çocuqluq və dəlilik! İştə xatırlıyorum, bu sözlər bir ay əvvəl də qulaqlarımı tırmalamışdı... O gecə, əvət o gecə Altunsaç da bana çocuq diyordu; Özdəmir də dəli deyə gülüyordu.
 İlcay (əlində bir qalpaqla bir atqı “plaş” gəlir və hər ikisini Ərtoğrula verir). Al, quzum, hava pək sərin... Təkrar soyuq alırsın.
 Ərtoğrul (atqıyı alır, yarı bürünür, qalpağı sıra üzərinə atar). Bilməm, şu bahardan, şu lətif ruzigardan niçin bu qadar qorquyorsun? Ağacları, çiçəkləri süslüyən, quşları, kələbəkləri bəsləyən bahr yalnız insanamı, yalnız banamı düşman kəsiləcək!? Halbuki bənim vücudum bir çiçəkdən daha qaba, bir kələbəkdən daha qalındır.
-Yavuz (rəqsan və məğrur adımlarla gəlməkdə olan Altunsaçı Ərtoğrula göstərir. Yarım qəhqəhə ilə). Iştə çiçəkdən bəhs etdin də qarşımıza çıqdı.
+Yavuz (rəqsan və məğrur adımlarla gəlməkdə olan Altunsaçı Ərtoğrula göstərir. Yarım qəhqəhə ilə). İştə çiçəkdən bəhs etdin də qarşımıza çıqdı.
 Ərtoğrul (mə’nalı bir baqışla baqar). Əvət, həm də öylə bir çiçək ki, yürüyormu, qoşuyormu? Oynuyormu, uçuyormu? İnsan bir türlü fərq edəmiyor.
 Altunsaç (şux bir təbəssümlə). Gün aydın, əfəndilər (Təmənna edər).
 İlcay. Xoş gəldin, qızım səfa gəldin (Öpüşürlər).
@@ -67,7 +67,7 @@ Altunsaç (şux bir təbəssümlə). Pək tuhaf deyilmi, ya! Yenə əski hal, ye
 Altunsaç (pək ciddi). Xayır, sən bana gülüyorsun, bənimlə əyləniyorsun.
 Ərtoğrul. İştə bu da yeni bir iftira, yeni bir təhqir...
 Altunsaç (sarsılmış bir halda). Ah, niçin insaf etmiyorsun?
-Ərtoğrul. Insafmı? (Qəhqəhə). Zatən insaf və mərhəmət İsa ilə bərabər göyə çəkildi.
+Ərtoğrul. İnsafmı? (Qəhqəhə). Zatən insaf və mərhəmət İsa ilə bərabər göyə çəkildi.
 Altunsaç. Ah, yenə gülüyorsun.
 Ərtoğrul. Fəqət bu qəhqəhələr acı fəryadlardan başqa bir şey deyil.
 Altunsaç. Xayır, sən pək haqsız və pək məğrursun.
@@ -89,7 +89,7 @@ Yavuz. Sizi bəkliyoruz.
 Altunsaç (istehzalı təbəssümlə). Əvət, barışdıq, fəqət atəşlə pambığın barışması kibi...
 Ərtoğrul. Əvət, qavuşduq, fəqət kürreyi-ərzlə püsküllü yıldızın qavuşması kibi...
 İlcay (Altunsaçın əlindən tutar). Gəl, baqalım, niçin bizdən qaçıyorsun?
-Altunsaç (Ərtoğrula baqar, acı təbəssümlə). Bən qaçmıyorum, qaçırıyorlar (Içəri girərlər).
+Altunsaç (Ərtoğrula baqar, acı təbəssümlə). Bən qaçmıyorum, qaçırıyorlar (İçəri girərlər).
 Yavuz (Ərtoğrula). Bana baq. Altunsaç bir gövərçindir, əfsus ki, onu uçurmaq istiyorsun.
 Ərtoğrul. Məraq etmə, uçurmam.
 Yavuz. Düşün ki, o bir afətdir, halbuki atəşlə lətifə edilməz.
@@ -99,7 +99,7 @@ Yavuz. Xayır, o sərsəmdir, əlindən bir iş gəlməz; fəqət doktor Qaratay
 Yavuz. Həm də nasıl izləmək! Bir an belə kölgəsindən ayrıldığı yoq. Babası Xandəmir isə doktora qarşı pək lütfkar... Çünki o da kəndisi kibi macəracu, olduqca sərvət və şöhrət düşkünü...
 Alagöz qara geyinmiş olduğu halda əlində iki kitab gəlir.
 Ərtoğrul. Buyursunlar, əfəndim (Əl verdikdən sonra). Eyi ki, bizi də xatırlaya bildiniz.
-Alagöz. Inanız ki, hiç vaqtım yoq, yalnız xəstə olduğunuzu eşitdim də onunçin gəldim.
+Alagöz. İnanız ki, hiç vaqtım yoq, yalnız xəstə olduğunuzu eşitdim də onunçin gəldim.
 Ərtoğrul. Təşəkkür edərim.
 Yavuz. Lakin nədənsə əsla evinizdə bulunmuyorsunuz.
 Ərtoğrul. Əvət, bana da xidmətçi öylə söylədi.
@@ -158,7 +158,7 @@ sapqınlıqlarilə mə’sum, bütün azğınlıqlarilə mə’sumdurlar... Çü
 Doktor. Afət! Sən erkəkləri deyil, yalnız bəni təhqir ediyorsun.
 Afət (son dərəcə qızğın). Sus, artıq çıldırıyorum. Ah, sən təhqirə belə layiq deyilsin. Sən, sönük bir arzun için bəni qatil etdin, kəndi əlimlə qocamı zəhərlətdin; əməyilə bəsləndiyim bir biçarəyi məhv etdin. Ah, şimdi isə...
 Doktor (təlaş ilə). Aman, rica edərim, sus!
-Afət (acı bir təbəssümlə). Heyhat! Bən sussam da həqiqət susmaz. (Içəri girər, Xandəmir gəlir).
+Afət (acı bir təbəssümlə). Heyhat! Bən sussam da həqiqət susmaz. (İçəri girər, Xandəmir gəlir).
 Xandəmir. Niçin içəri girmiyorsun? Ərtoğrulu görə bildinmi?
 Doktor. Xayır, bən də şimdi gəldim.
 Ərtoğrul sərv ağaclarının arasında görünür, onları dinlər.

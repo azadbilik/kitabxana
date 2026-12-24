@@ -123,7 +123,7 @@ Bu qeyri-adi təzahürü qərəzkar müsəlman bu şəkildə təsvir edə bilər
 
 Bu arada təzahürdəki belə bir yenilik hər şeyə maraq göstərənlər kütləsini hər gün özünə cəlb edə bilərdi; onun ağzından eşidilən bəlağətli sözlər, heç şübhəsiz, hər şeyə maraq göstərən, hər şeyi öyrənmək istəyənlərin ağlını, düşüncəsini əsir etməli idi. Biz bilirik ki, onu əhatə edən yığnaq hər dəfə böyük bir vəcd içərisində dağılışırdı. Yalnız özünü dartan riyakarlar onun cəsarətli nitqlərindən heyrətlənsələr də, üzlərini çevirib gedirdilər.
 
-Müctəhidin qızının Zərrintac deyə adı bir qadın adı vardı; gözəlliyindən ağlını itirən pərəstişkarları ona müxtəlif adlar vermİŞdilər: əvvəlcə ona Bədrüd-Dücə (zülmət gecənin dolğun ayı) deyilirdi, sonra adına Şəmsüz-Züha (Günəş meridianda), bunun ardınca Qürrətül-Eyn (göz bəbəyi) deyildi. Bu ad bütün ömrü boyu qaldı və babilərin "Quran" kitabında xatırladılır; xalq arasında isə onun adı Tahirə – "pak", "təmiz" idi.
+Müctəhidin qızının Zərrintac deyə adı bir qadın adı vardı; gözəlliyindən ağlını itirən pərəstişkarları ona müxtəlif adlar vermişdilər: əvvəlcə ona Bədrüd-Dücə (zülmət gecənin dolğun ayı) deyilirdi, sonra adına Şəmsüz-Züha (Günəş meridianda), bunun ardınca Qürrətül-Eyn (göz bəbəyi) deyildi. Bu ad bütün ömrü boyu qaldı və babilərin "Quran" kitabında xatırladılır; xalq arasında isə onun adı Tahirə – "pak", "təmiz" idi.
 
 Babilərin, Qürrətül-Eynin müridlərinin sayı Qəzvində gündən-günə çoxalırdı. Nəhayət, bu şəhərin adlı-sanlı müctəhidlərindən biri, Qürrətül-Eynin qohumu bütün mümkün vasitələrlə onu bu bidətdən uzaqlaşdırmağa çalışdısa da, heç bir köməyi olmadı. Bu şəhərdə İslamın başçısı olan müctəhid bundan bərk hiddətləndi və Babı da, onun təlimini də açıq şəkildə lənətlədi. Lakin bu ona həyatı bahasına başa gəldi: müctəhid öz adətincə hava hələ işıqlaşmamış qaranlıqda məscidə gedərkən babilərdən üç nəfər ona hücum edərək öldürdülər.
 
@@ -379,7 +379,7 @@ Saylarının nə qədər olduğu bilinməyən babilər qaladan çıxaraq gözə 
 
 İstehkama dırmaşan üç nəfərdən biri, bu dəhşətli qırğının cərəyan etdiyi bütün müddət ərzində öz postunu müdafiə edən babini isə nə güllə, nə də qılınc tuturdu; ən sonda onu aldatma yolu ilə öldürdülər.
 
-Bu işdə şah qoşunları da xeyli itki vermİŞdilər.
+Bu işdə şah qoşunları da xeyli itki vermişdilər.
 
 ### XII. Babilərin son nəfərinədək aldadılaraq məhv edilməsi (1849-cu ilin iyul və avqustunda)
 
@@ -397,7 +397,7 @@ Mehdiqulu xan təkliflə razılaşdı, lakin ürəyində gizli saxladığı baş
 
 Bəlli deyil, bu şərt barədə tarixçinin yazdıqları həqiqətmidir, lakin deyilənə görə, buna bənzər bir şey olmuş, baş komandanın özü və məiyyəti tərəfindən imzalanmış, möhürlənmiş yazılı akt tərtib olunmuşdu. Bu barışığa xeyir-dua verdiyinin sübutu kimi, Mazandaran hakimi İranın saray adətinə uyğun olaraq yeni dostlarının başçısı üçün öz minik atlarından birini göndərmişdi. Bununla onu xəbərdar etmişdi ki, həm onun, həm də bütün məiyyəti və adamları üçün şah qoşunları düşərgəsinin yaxınlığındaqında xüsusi iqamət hazırdır.
 
-Ertəsi günün səhərində Hacı Məhəmmədəli tam silahlanmış müridləri ilə qaladan çıxdı; özü şəxsən onun üçün göndərilmİŞ boz atın belində idi, baş hərbi rəisləri
+Ertəsi günün səhərində Hacı Məhəmmədəli tam silahlanmış müridləri ilə qaladan çıxdı; özü şəxsən onun üçün göndərilmiş boz atın belində idi, baş hərbi rəisləri
 
 214 nəfərdən ibarət digər babilər isə siyirmə qılıncları üzənginin yanında tam nizamla hərəkət edirdilər.
 
@@ -533,7 +533,7 @@ Həmin səngərdə qəfildən gecə partlayış baş verdi. Şah qoşunlarının
 
 İkincisi, Molla Məhəmmədəli bundan bir az əvvəl Fərrux xanı qoşun dəstəsi ilə aldadıb şəhərə gətirmək üçün iki müridini göndərdi. Bu iki adam axşamdan bir az keçmiş “qaçmaqla canını qurtarmaq istəyənlər üçün” təyin olunmuş yolla sağsalamat şəhərdən çıxdılar və özlərini yalandan peşman kimi göstərərək Fərrux xanın yanına gəldilər.
 
-Babilərin daim şübhə etdikləri (buna görə onlar bu yaxınlarda Məhəmməd xanın etdiyi sülhsevər təklifi rədd etmişdilər) nəvaziş və qonaqpərvərlik timsalı ilə mühasirədə qalan digərlərini həvəsləndirmək məqsədilə Fərrux xan “qaçaqları” lütfkarlıq və ürək genişliyi ilə qəbul etdi. Xüsusi olaraq göndərilmİŞ bu adamlar öz rollarını əla oynayırdılar: həyatlarına, yollarını çəşdiqləri günə lənət oxuyur, qaniçən zülmkarın müridlərini itaətdə saxlayan qorxu və dəhşəti təsvir edir, ondan qisas alınmasını xahiş edirdilər.
+Babilərin daim şübhə etdikləri (buna görə onlar bu yaxınlarda Məhəmməd xanın etdiyi sülhsevər təklifi rədd etmişdilər) nəvaziş və qonaqpərvərlik timsalı ilə mühasirədə qalan digərlərini həvəsləndirmək məqsədilə Fərrux xan “qaçaqları” lütfkarlıq və ürək genişliyi ilə qəbul etdi. Xüsusi olaraq göndərilmiş bu adamlar öz rollarını əla oynayırdılar: həyatlarına, yollarını çəşdiqləri günə lənət oxuyur, qaniçən zülmkarın müridlərini itaətdə saxlayan qorxu və dəhşəti təsvir edir, ondan qisas alınmasını xahiş edirdilər.
 
 “Mühasirədə olanların hamısı, – onlar deyirdilər, – ilk fürsət düşən kimi zülmkardan üz döndərməyə hazırdırlar, lakin ailələri, uşaqları əl-qollarını bağlayır, ən əsası da, bilirlər ki, balaca bir şübhə doğursalar, özləri, arvaduşaqları üçün ölüm qaçılmazdır”.
 

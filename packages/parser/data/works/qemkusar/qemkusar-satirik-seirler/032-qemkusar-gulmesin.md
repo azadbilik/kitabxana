@@ -11,7 +11,7 @@ order: 32
 sourceNote: 'https://az.wikisource.org/wiki/G%C3%BClm%C9%99sin'
 status: DRAFT
 ---
-Gülmesin, hərgiz cahanda ruyİ-ürfan, gülmesin,
+Gülmesin, hərgiz cahanda ruyi-ürfan, gülmesin,
 Çıxmasm şəmsi-temoddun, əhli-vicdan gülməsin.
 
 Gülsün ol kəslər ki, dünyanı xerabistan sevər,
@@ -29,7 +29,7 @@ Olsun, olsun, qoy çox olsun, ruyi-dehqan güiməsin.
 Ey bizə fani cahanıo dövlətindən dəm vuran,
 İstəyirson bizlərə cənnətdə qılman gülməsin?
 
-Görsə bİr məzlumu çahi-zillət içrə can verir,
+Görsə bir məzlumu çahi-zillət içrə can verir,
 Olmaz əsla, zövq ilə molla badımcan gülməsin.
 
 - "Molla Nəsrəddin", 20 may 1914, N 18

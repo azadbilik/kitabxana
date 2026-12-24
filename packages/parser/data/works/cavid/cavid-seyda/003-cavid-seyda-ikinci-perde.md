@@ -182,7 +182,7 @@ Yarın bağçada uzun-uzadıya qonuşuruz.
 
 Birinci mürəttib . Azacıq otursana, nə əcələ ediyorsun?
 
-Şeyda. Otur, otur, baqalım nə yapıyorsunuz. Işlər nə yolda?
+Şeyda. Otur, otur, baqalım nə yapıyorsunuz. İşlər nə yolda?
 
 Məs’ud (arqadaşlarına işarətlə). Onu inqilabçılara sormalı...
 

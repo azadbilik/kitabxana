@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Bel%C9%99%20bir%20%C9%99srd%C9%99%20kim%20elmi-maarif%20g%C3%BCn%C9%99%C5%9Fi
 status: DRAFT
 ---
-Belə bir əsrdə kim elmİ-maarif günəşi
+Belə bir əsrdə kim elmi-maarif günəşi
 Çacib öz nurunu hər bir təbəqat üstündə.
 Döyüşürlər, söyüşürlor, küsüşürlər yenə də,
 Naxçıvan mollaları bəhsi-zəkat üstündə.

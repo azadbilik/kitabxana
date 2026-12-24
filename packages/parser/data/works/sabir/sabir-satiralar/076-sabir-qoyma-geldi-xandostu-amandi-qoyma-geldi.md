@@ -22,7 +22,7 @@ Allahı sevirsən, ər deyil bu!
 Didarı yamandı, qoyma, gəldi!
 Ol gün ki, adaxladız, utandım,
 Oğlandı, dediz, ərin, inandım,
-Ər boylə olurmuş?! Indi qandım;
+Ər boylə olurmuş?! İndi qandım;
 Xandostu, amandı, qoyma, gəldi!
 Kirdarı yamandı, qoyma, gəldi!
 Qorxdum, ay aman, yarıldı bağrım,

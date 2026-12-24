@@ -97,7 +97,7 @@ Salman. Mirzə Həsən belə deyir.
 
 **Rəhim**. Mirzə Həsən yaxşı oğlandır. Budur bir neçə ildir ki, onu buraya müəllim göndəriblər. Həmişə fəqir-füqəranın mənfəətinə çalışır.
 
-**Salman**. Rəhim, budur neçə aydır, mən axşamlar gedib Mirzə Həsəndən dərs alıram. Yaxşı yazıb-oxumaq öyrənmişəm. Onu İndiyədək atam da bilmirdi. Onu bil ki, bu günlərdə Azərbaycana təzə hökumət gələcək. Təzə qayda-qanun qoyacaq. Iş başında bundan sonra işçilər, kəndlilər olacaq. Bəylərin, xanların, kulakların yerlərini, mülklərini alıb camaata verəcəklər.
+**Salman**. Rəhim, budur neçə aydır, mən axşamlar gedib Mirzə Həsəndən dərs alıram. Yaxşı yazıb-oxumaq öyrənmişəm. Onu İndiyədək atam da bilmirdi. Onu bil ki, bu günlərdə Azərbaycana təzə hökumət gələcək. Təzə qayda-qanun qoyacaq. İş başında bundan sonra işçilər, kəndlilər olacaq. Bəylərin, xanların, kulakların yerlərini, mülklərini alıb camaata verəcəklər.
 
 **Rəhim**. Onu İndi hər yerdə danışırlar. Təzə hökumətin gəlməyini də camaat gecə-gündüz gözləyir. Odur ki, pristav da bir neçə gündür məlum deyil haraya gedib. Yüzbaşı da qaçıb gizlənibdir.
 

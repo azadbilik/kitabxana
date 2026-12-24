@@ -169,7 +169,7 @@ Qorxu, ürkü alıb, baxın, hər yanı,
 
 Turqər dedi: – Turpar, bura gəl, otur,
 Ata ola bilməz sənə hər qotur,
-Iki atan vardır sənin, doğrudur,
+İki atan vardır sənin, doğrudur,
 Bundan sonra mənəm atan, ay oğul,
 Əl qaldırma sən özündən böyüyə.
 

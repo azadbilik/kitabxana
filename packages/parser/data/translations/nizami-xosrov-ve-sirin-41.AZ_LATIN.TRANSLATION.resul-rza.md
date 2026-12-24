@@ -118,7 +118,7 @@ Deyiləm elə bir hünər göstərən
 Bir şir ovlayanla ayaqlaşam mən.
 
 Mənim nazım əsla səbəbsiz deyil,
-Istidə bal yemək zərərlidir, bil.
+İstidə bal yemək zərərlidir, bil.
 
 Bu qızğınlıq ötsə, olar mübarək
 Mənim də şəkərim şahın qənditək."
@@ -616,7 +616,7 @@ Bir zamanlar zülfün mənə kəmənddi,
 Söylədiyin hər söz şəkərdi, qənddi.
 
 İndi ki, ülfəti məndən kəsirsən,
-Icazəmi verdin, getməliyəm mən.
+İcazəmi verdin, getməliyəm mən.
 
 Mən çıxıb getməkdə qafil deyildim,
 Qonaqdım, təklifi vaxtında bildim.

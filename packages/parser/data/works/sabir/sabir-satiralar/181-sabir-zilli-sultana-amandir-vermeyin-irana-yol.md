@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Zilli-Sultana%2C%20amand%C4%B1r%2C%20verm%C9%99yin%20%C4%B0rana%20yol
 status: DRAFT
 ---
-Zilli-Sultana, amandır, verməyin Irana yol,
+Zilli-Sultana, amandır, verməyin İrana yol,
 Rəhm edin bir kərrə xəlqüllaha, Allah eşqinə!
-Işbu millət xainin mən, sən deyil, aləm tanır,
+İşbu millət xainin mən, sən deyil, aləm tanır,
 Yalxı xəlqüllah deyil, Allah satar şah eşqinə!

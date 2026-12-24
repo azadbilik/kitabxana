@@ -51,7 +51,7 @@ Möhtəşəm ticarət mərkəzi olan Şirvan (Şamaxı) memarlıq abidələri, b
 
 Gəncəyə qayıdaraq qeyd etmək lazımdır ki, Aranın keçmiş paytaxtı Bərdənin  dastanlar mənbəyi və mövzusu olan sərvət və var-dövlətinin varisi olan həmin şəhər o zamanın ən şöhrətli mərkəzlərindən biri idi. İstəxrinin verdiyi məlumata görə 1139-cu ildə baş vermiş zəlzələdə 300000-ə qədər əhali həlak olmuşdu. Bunu nəzərə alanda qədim Gəncənin nə qədər böyük mərkəz olduğu aydın olur.
 
-Həmdullah Qəzvininin verdiyi xəbərə görə, Gəncə Orta Asiyanın ən gözəl şəhərlərindən biri sayılırdı. Ibn əl-Əsir isə (XI əsrin tarixçisi) həmin yeri “Aran şəhərlərinin anası” adlandırmışdır. O dövrdəki Gəncənin sadəcə olaraq böyüklüyü və abadlığı haqqında deyil, etnik vəziyyəti haqqında da geniş məlumatımız var. 1170-ci illərdə Gəncənin bir böyük türklər (türkmən) şəhəri adlandırıldığını İbn Əzrəq öz əsərində qeyd etmişdir.
+Həmdullah Qəzvininin verdiyi xəbərə görə, Gəncə Orta Asiyanın ən gözəl şəhərlərindən biri sayılırdı. İbn əl-Əsir isə (XI əsrin tarixçisi) həmin yeri “Aran şəhərlərinin anası” adlandırmışdır. O dövrdəki Gəncənin sadəcə olaraq böyüklüyü və abadlığı haqqında deyil, etnik vəziyyəti haqqında da geniş məlumatımız var. 1170-ci illərdə Gəncənin bir böyük türklər (türkmən) şəhəri adlandırıldığını İbn Əzrəq öz əsərində qeyd etmişdir.
 
 Məşhur tarixçi Nəsəvi də həmin tarixdə Arran ilə Muğanda “türklərin (azərbaycanlıların) qarışqa kimi çox olduqlarını” yazmaqdadır.
 
@@ -72,7 +72,7 @@ XII əsrdə yalnız Azərbaycan deyil, bütün Qafqaz nisbi rifah içində yaşa
 
 Şirvanşah Axsitanın anası gürcü kralı IV Davidin qızı idi. Gürcü salnaməçilərinin dediklərinə görə Axsitanın ruslar əleyhinə qazandığı zəfərdə gürcülər bir müttəfiq sifəti ilə iştirak etmiş və həmin qələbənin şəriki olmuşlar.
 
-Iki ölkə arasında mədəniyyət sahəsində daha çox və böyük əlaqələr var idi. Yaxın Şərq mədəniyyəti təsiri altında olan Gürcüstan sarayında şairlərə göstərilən himayə Azərbaycanda mövcud olan ənənə və dəbə təqliddən irəli gəlirdi.  Tiflisdə kral David tərəfindən müsəlman şair və sufiləri üçün bir mədrəsə tikilmişdi. Tamarın özü şəxsən o zamankı Azərbaycanda himayə edilib yaranılan ədəbiyyatın xüsusi təsiri altında idi.
+İki ölkə arasında mədəniyyət sahəsində daha çox və böyük əlaqələr var idi. Yaxın Şərq mədəniyyəti təsiri altında olan Gürcüstan sarayında şairlərə göstərilən himayə Azərbaycanda mövcud olan ənənə və dəbə təqliddən irəli gəlirdi.  Tiflisdə kral David tərəfindən müsəlman şair və sufiləri üçün bir mədrəsə tikilmişdi. Tamarın özü şəxsən o zamankı Azərbaycanda himayə edilib yaranılan ədəbiyyatın xüsusi təsiri altında idi.
 
 Gürcüstanın böyük şairi Şota Rustaveli Yaxın Şərq mədəniyyəti ilə möhkəm əlaqələr və çarpaz düyünlərlə bağlı olub, Azərbaycanlı müasirlərindən və şəxsən Nizamidən ilham almışdır.  Qafqaz Qərb və Şərq mədəniyyətinin qarşılaşdığı bir keçid idi. XII yüzillikdə bu keçid hər iki mədəniyyətin qarşılıqlı təsirini bilavasitə duymuşdur. Əsərini gürcücə yazmış Şota Rustaveli məzmun və ideyalarını demək olar ki, bütünlüklə Şərqdən alaraq, xristian ikən müsəlmanlaşmışdır. Hətta onun müsəlman olduğu haqda bir çox rəvayətlər vardır. Fanatik keşiş və din xadimləri Şota Rustavelinin əsərləri “xristianlığa ziddir” deyə onu xristianlıq və kilsədən rədd etmişlər.  Halbuki Şirvanlı Xaqani ərəb və farsca yazmağına baxmayaraq, öz şerlərində xristian ideallarına və terminlərinə bolluca yer vermişdir. Müsəlman Qafqazı ilə xristian Qafqazı arasındakı bu qarşılıqlı ünsiyyəti biz, dövrünün ən böyük nümayəndəsi olan Nizamidə də görürük.
 

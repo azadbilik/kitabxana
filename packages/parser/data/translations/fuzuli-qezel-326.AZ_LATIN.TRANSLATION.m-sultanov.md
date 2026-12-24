@@ -14,7 +14,7 @@ status: PUBLISHED
 Ol ləli-süxənguyinə aşiq dili-zarım,
 Qoy bir kam alım indi o ləblərdən, a yarım!
 
-Istərdim o ləbdən eşidim bir söz, heyif ki,
+İstərdim o ləbdən eşidim bir söz, heyif ki,
 Sözçün dil açınca tükənir səbrü qərarım.
 
 Aç ağzını bir nitqə gəlib virdi-kəlam et!

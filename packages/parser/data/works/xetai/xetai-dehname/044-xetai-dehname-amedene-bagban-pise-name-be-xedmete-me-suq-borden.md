@@ -19,7 +19,7 @@ Gəlsin dedi munda yari-məşhur.
 Leyk etdi itabilən xitabi,
 Der anlamadımı dün cəvabi.
 Yüz qaralığilə vardı Namə,
-Irişmədigin bilirdi kamə.
+İrişmədigin bilirdi kamə.
 Çün gördü onu nigari-məhru,
 Der: – Yenə nə gəldin, ey əbəsgu?
 Heç söyləmədin alıb əlinə,

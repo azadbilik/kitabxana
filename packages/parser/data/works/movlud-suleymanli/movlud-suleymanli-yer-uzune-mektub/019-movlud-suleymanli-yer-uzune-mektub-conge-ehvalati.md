@@ -70,7 +70,7 @@ Gönünnən bir cüt çarıq,
 Tikəcək Nağı cöngənin.
 
 Bu çuludu, bu alığı,
-Itlərə bəsdi qalığı.
+İtlərə bəsdi qalığı.
 Dolanıb aranı, dağı,
 Yığılıb yağı cöngənin,
 

@@ -24,7 +24,7 @@ Bu yazıq millətə ordan baxdılar.
 “Od” etmədi, yağdı “atəş” başına,
 “Siyah” qondardılar “qara” qaşına.
 Alınır “dil”ləri “zəban” verilir,
-Ismarlanıb “baran”, “yağmur” kəsilir.
+İsmarlanıb “baran”, “yağmur” kəsilir.
 “Ağ”ları “bəyaz”a, “sarı”sı “zərd”
 Döndü. Can dayanmaz bu ağır dərdə.
 Dəyişdi hər şeyi, “bum ” oldu “bayquş” ,

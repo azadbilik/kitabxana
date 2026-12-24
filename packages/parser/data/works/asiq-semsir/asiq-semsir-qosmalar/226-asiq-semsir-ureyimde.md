@@ -25,7 +25,7 @@ Yuva qura bilməz sar ürəyimdə.
 
 Məndən uzaq düşüb könül həmdəmi,
 Zəhərdən acıdı ağzımın təmi.
-Gözlərin bəxş etdi mənə bu qəmİ,
+Gözlərin bəxş etdi mənə bu qəmi,
 Biryolluq yurd saldın, yar, ürəyimdə.
 
 Üzülüb qalıbdı meylim cananda,

@@ -16,7 +16,7 @@ Haıda düşür vur şitil İranlıya,
 Pampaca sal hər mitil iranlıya.
 
 Baxma ki, təbrizlidi, tehranltdl,
-Rəştlidi, qəzvinlidİ, zencanlıdı,
+Rəştlidi, qəzvinlidi, zencanlıdı,
 Eyle ki, gördün diridi, canhdı,
 Boynuna dırmaş, səril iranlıya.
 
@@ -27,12 +27,12 @@ Rəhm eləmə, zir-zibil iranlıya.
 
 Qılma nəzər onlara insan kimi,
 Bağrına basma oları can kimi,
-Hansı birİ çeşminə çarpan kimi,
+Hansı biri çeşminə çarpan kimi,
 Qeyz ilə söylə: itil, iranlıya.
 
 Qotxma, əzəldən kötəyə öyrənib,
 Hər yetən ovsarlayıb, axır minib,
-Qeyrətİnİn məşəli çoxdan sönüb,
+Qeyrətinin məşəli çoxdan sönüb,
 Bİrdi söyüş, yağh dil, iranlıya.
 
 Şiədi, dünyada cəlal istəməz,

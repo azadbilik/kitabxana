@@ -13,5 +13,5 @@ status: DRAFT
 ---
 Sevincim kədərə pay oldu getdi,
 Gözümün yaşları çay oldu getdi.
-Dağlar şair könlü vermİŞdi mənə,
+Dağlar şair könlü vermişdi mənə,
 Gəldi şəhərlərdə zay oldu, getdi.

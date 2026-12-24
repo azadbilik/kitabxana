@@ -14,7 +14,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Səni tarı  məndən  olma   mükəddər,
-Incitmə,  bu  dili-virani  sənsən.
+İncitmə,  bu  dili-virani  sənsən.
 Neylərəm  dünyanı,  əzizim,  sənsiz,
 Bilirəm  dərdimin  dərmanı  sənsən.
 

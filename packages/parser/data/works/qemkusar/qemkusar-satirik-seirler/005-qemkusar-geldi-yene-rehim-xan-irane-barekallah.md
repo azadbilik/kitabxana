@@ -26,18 +26,18 @@ Fikri budur ki, şahe olsun genə mülazim,
 Etmiş qesəm şu ehdü peymane, barəkallah!
 
 Gördü ki, parlamanda var başqa ciddü qeyrət
-Axırda verdİlər çün Eynüddövləyə vezarət,
-Gəldi bu da təpİlsin, qoysun binayi-qaret,
+Axırda verdilər çün Eynüddövləyə vezarət,
+Gəldi bu da təpilsin, qoysun binayi-qaret,
 Yar olsun ibn-ümmül-xaqanə, barəkallah!
 
-Bunlar kİ, getdi, dəydi çun bir-birinə İran,
+Bunlar ki, getdi, dəydi çun bir-birinə İran,
 Oldu bütün viiayət əhrar əlindo viran,
 Oldur ki, nail oidu, dilxahinə Rəhim xan,
-Müjdə yetİşdi Züli-Sültanə, barəkallah!
+Müjdə yetişdi Züli-Sültanə, barəkallah!
 
 Söz yox, gərəkdi çatsm məqsudinə süpəhdar,
 Oİsun cəri qitalə yeksər güruhi-əşrar,
-Ta belkə, Məmdəlinİ cəlb eyləsinlər təkrar,
+Ta belkə, Məmdəlini cəlb eyləsinlər təkrar,
 Gəlsin, özün yetirsin Tehranə, barəkallah!
 
 Yefrem gorəkdir İşdən çıxsm bütün kənarə,

@@ -518,7 +518,7 @@ Zaman qarışıqdır, getmə uzağa!
 
 **Fərhad**
 
-Əfv et, söz vermİŞəm, sözündən dönən
+Əfv et, söz vermişəm, sözündən dönən
 Hər insan oğluna ar olsun gərək!
 Bağlanan bir şərtdən çəkinsəm əgər,
 Eşqin qüdrətinə aciz deyərlər.

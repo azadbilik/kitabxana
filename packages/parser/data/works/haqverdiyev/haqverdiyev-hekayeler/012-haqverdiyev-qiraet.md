@@ -19,12 +19,12 @@ Bilirəm, bu sözləri oxuyan sual edəcək:
 
 – Məgər qarpız kəsmək də bir səliqə istər?
 
-Əlbəttə istər; böyük səliqə istər. Inanmayan, Məşədi Qulamın dükanına buyurub tamaşa etsin. Sizi inandarıram ki, əgər Məşədi qarpız kəsdiyi kimi diqqətlə ticarət etsəydi, İndi onun pulu əlli min deyildi,
+Əlbəttə istər; böyük səliqə istər. İnanmayan, Məşədi Qulamın dükanına buyurub tamaşa etsin. Sizi inandarıram ki, əgər Məşədi qarpız kəsdiyi kimi diqqətlə ticarət etsəydi, İndi onun pulu əlli min deyildi,
 
 *Sultan Əbdülhəmidə və Məmmədəli şaha işarədir.*
 *“Nataşanın yolunda qoyulmayan qızıl, cibdə gəzdirilən ağır yükdür”.*
 
-yüz əlli min idi. Əgər bu diqqəti namaza versəydi, yəqin cənnət vağzalında yetmiş min huri İndidən onun gəlməyinə mintəzir olardı. Bəli, Məşədi papağını və çuxasını mismardan asıb, başında araqçın, qolları çirməkli, bir əlində bıçaq, bir əlində qarpız, kəmali-ədəblə əyləşib qarpızı əlində dolandırdı. Qarpızın saplağı tərəfini dairə kəsib, sonra dörd bölüb yerə atdı. Qatıq parçalarının İkisi qara tərəfinə düşəndə Məşədi sevİndiyindən qarpızı və bıçağı yerə qoyub, İki şəhadət barmağını bir-birinə ilişdirib “oxay, yəqin barışacaq” deyib bərk şaqqıldatdı.
+yüz əlli min idi. Əgər bu diqqəti namaza versəydi, yəqin cənnət vağzalında yetmiş min huri İndidən onun gəlməyinə mintəzir olardı. Bəli, Məşədi papağını və çuxasını mismardan asıb, başında araqçın, qolları çirməkli, bir əlində bıçaq, bir əlində qarpız, kəmali-ədəblə əyləşib qarpızı əlində dolandırdı. Qarpızın saplağı tərəfini dairə kəsib, sonra dörd bölüb yerə atdı. Qatıq parçalarının İkisi qara tərəfinə düşəndə Məşədi sevindiyindən qarpızı və bıçağı yerə qoyub, İki şəhadət barmağını bir-birinə ilişdirib “oxay, yəqin barışacaq” deyib bərk şaqqıldatdı.
 
 Mən çox istərdim ki, mənim yazdıqlarımı oxuyanlar mənim özümə də bir az bələd olsunlar; ona görə özümü oxucularıma nişan vermək istəyirəm.
 
@@ -50,7 +50,7 @@ Uşaq kağızı məşədiyə verdi. Məşədi kağızı alıb açanda ətir qoxu
 
 – Get degilən: “Xaraşo!”
 
-Uşaq cəld dükandan çıxıb getdi. Məşədi təzədən nahara şüru etdi. Amma sevİndiyindən qarpızın parçaları boğazında qaldı. Axırda barmağını da qarpızla bir yerdə elə dişlədi ki, qanı axdı. Naharı qurtarıb keçdi dükanın dalına. Lüləyindən su töküb əlini yudu və silə-silə qayıtdı: çuxasını, papağını mismardan alıb geydi; çölə çıxdı və dükanın qapısını örtüb üz qoydu birbaş cavahirfiruş Manqasarın dükanına və gedərkən ahəstə zümzümə edib oxuyurdu:
+Uşaq cəld dükandan çıxıb getdi. Məşədi təzədən nahara şüru etdi. Amma sevindiyindən qarpızın parçaları boğazında qaldı. Axırda barmağını da qarpızla bir yerdə elə dişlədi ki, qanı axdı. Naharı qurtarıb keçdi dükanın dalına. Lüləyindən su töküb əlini yudu və silə-silə qayıtdı: çuxasını, papağını mismardan alıb geydi; çölə çıxdı və dükanın qapısını örtüb üz qoydu birbaş cavahirfiruş Manqasarın dükanına və gedərkən ahəstə zümzümə edib oxuyurdu:
 
 *“Pərişan türreyi-tərrar, gahi rast, gahi gəc,*
 *Tökülmüş qamətə oynar, gahi rast, gahi gəc!”*

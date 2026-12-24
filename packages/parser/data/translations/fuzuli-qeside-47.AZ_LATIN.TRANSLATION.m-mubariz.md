@@ -40,7 +40,7 @@ Bu hesabi çəkməyə meydanlara məhşər gəlib.
 Yan-yana evlər olan bir şəhrdir meydanları,
 Hər evi bir gəncdən tapmış zərü ziyvər gəlib.
 
-Ixtiyarında on iki xanə var hər dəstinin,
+İxtiyarında on iki xanə var hər dəstinin,
 Seyr edər meydani hər fərdi necə əxtər gəlib.
 
 Üç nəfər biganə daim onlara fərman verər

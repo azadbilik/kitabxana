@@ -57,7 +57,7 @@ Görünür, İran güclü təpmə ve zor görməyib, yoxsa nəinki oyanmaq, bir-
 
 Əgər həzrət İsa milləti ilə xoş keçinsəydi, onlann əqidəsinə toxunmasaydı, dar ağacından asılıb ölərdimi?
 
-Əgər həzrət Zəkəriyyə öz camaatına “beli-beli” deyib müdam etsəydi xızarlamb tələf olarmıdı? Əgər həkim Qaliley dünyanın hərləndiyini inkar edib xoş rəftar etsəydi, dırnaqlarından çəkilərdimİ? Əgər İbn Rüşd, İbn Sina mollaların və avamın ziddinə danışmasaydılar, təkfir olunannıdılar?
+Əgər həzrət Zəkəriyyə öz camaatına “beli-beli” deyib müdam etsəydi xızarlamb tələf olarmıdı? Əgər həkim Qaliley dünyanın hərləndiyini inkar edib xoş rəftar etsəydi, dırnaqlarından çəkilərdimi? Əgər İbn Rüşd, İbn Sina mollaların və avamın ziddinə danışmasaydılar, təkfir olunannıdılar?
 
 Əgər Midhət paşa ümumin fikrinə riayət etsəydi, zindanda köməksiz qalıb boğulardımı? Əgər Tolstoy öz əqidəsi üstə durmasaydı, kilsələrdən qovularmıdı? Dəxi hansı birini sayım!
 

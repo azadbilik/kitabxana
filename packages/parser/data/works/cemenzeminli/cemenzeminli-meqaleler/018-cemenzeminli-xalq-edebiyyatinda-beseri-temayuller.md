@@ -21,7 +21,7 @@ XI əsrə məxsus Əbdülqafar Əlmainin “Tarixi-Kaşğar”ından əxz edib y
 
 “Nemətullahi” təriqətini təsis edən Nemətullah Vəlinin də dəri fəqərəsi ilə Mahanda bir yer ələ gətirib məscid tikdirdiyi İran dərvişləri arasında mərufdur.
 
-Azərbaycanda da bu rəvayət dillərdə gəzir. Guya Sultan Məhəmməd Fateh Bizans imperatorluğundan dəri böyüklüyündə bir yer istəmiş, dərini doğrayıb, qayışını Istanbulun ətrafına çəkərək oranı zəbt etmişdir. Bu rəvayətin əsil mənbəyindən uzaqlaşıb, başqa-başqa irqə mənsub xalqlar arasında yayılması və mənimsənilməsi göz önündədir. Xalq ədəbiyyatını tədqiq edərkən mənbə məsələsindən bəhs olunduqda çətinliklərə rast gəlindiyi də bu səbəbdəndir. Müəllifi bəlli olmayan, zaman və məkana az tabe olan bir ədəbi məhsul tədqiq və tətəbbö çərçivəsinə də çətin sığır. Odur ki, bu sahədə yürüdülən rəy və təsəvvür də başqa-başqadır. Ümumiyyətlə, xalq ədəbiyyatı toplanır, müəyyən bir üsula salınıb nəşr olunur, tarixi tədqiqə gəldikdə məsələyə səthi olaraq yanaşılır. Çətinliklərə rəğmən xalq ədəbiyyatını tərif edən ovsafi nöqtələr var ki, sabit deyiləcək qədər qüvvətlidir. O da bunlardan ibarətdir:
+Azərbaycanda da bu rəvayət dillərdə gəzir. Guya Sultan Məhəmməd Fateh Bizans imperatorluğundan dəri böyüklüyündə bir yer istəmiş, dərini doğrayıb, qayışını İstanbulun ətrafına çəkərək oranı zəbt etmişdir. Bu rəvayətin əsil mənbəyindən uzaqlaşıb, başqa-başqa irqə mənsub xalqlar arasında yayılması və mənimsənilməsi göz önündədir. Xalq ədəbiyyatını tədqiq edərkən mənbə məsələsindən bəhs olunduqda çətinliklərə rast gəlindiyi də bu səbəbdəndir. Müəllifi bəlli olmayan, zaman və məkana az tabe olan bir ədəbi məhsul tədqiq və tətəbbö çərçivəsinə də çətin sığır. Odur ki, bu sahədə yürüdülən rəy və təsəvvür də başqa-başqadır. Ümumiyyətlə, xalq ədəbiyyatı toplanır, müəyyən bir üsula salınıb nəşr olunur, tarixi tədqiqə gəldikdə məsələyə səthi olaraq yanaşılır. Çətinliklərə rəğmən xalq ədəbiyyatını tərif edən ovsafi nöqtələr var ki, sabit deyiləcək qədər qüvvətlidir. O da bunlardan ibarətdir:
 
 1. Xalq ədəbiyyatı millilikdən fəzlə bəşəridir.
 
@@ -55,7 +55,7 @@ Dost-düşmən yaman gündə məlum olar – Druq poznayetsya v bede.
 
 Hər nə doğrarsan çanağına, o çıxar qaşığına, hər nə əkərsən onu biçərsən – Kak poseeşya, tak pojneş.
 
-Yağışdan çıxdıq, yağmura düşdük – Iz oqnya, da v polımya.
+Yağışdan çıxdıq, yağmura düşdük – İz oqnya, da v polımya.
 
 Qurd dərisini dəyişər, xasiyyətini dəyişməz – Volk kajdıy qod menyaet svoyu şubu, da obıçaya ne menyaet.
 

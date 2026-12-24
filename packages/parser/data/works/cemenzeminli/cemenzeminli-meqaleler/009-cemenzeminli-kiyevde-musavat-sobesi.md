@@ -41,7 +41,7 @@ Kiyev şöbəsi camaatımıza bilik vermək qəsdilə qərar qoydu ki, risaləl�
 
 4) Azərbaycan sərhədini türk dili işlənən dairələrdə görməli. Bu dairə təqriba Dərbənddən tutmuş Xəzər dənizinin cənubunadəkdir.
 
-5) Səy eyləməli ki, ədəmi-mərkəziyyət fikri Iran Azərbaycanında, Türküstanda, Başqırdıstanda, Qırğızıstanda və qeyri türklər içində də nəşr olunsun.
+5) Səy eyləməli ki, ədəmi-mərkəziyyət fikri İran Azərbaycanında, Türküstanda, Başqırdıstanda, Qırğızıstanda və qeyri türklər içində də nəşr olunsun.
 
 6) Azərbaycanda yaşayan erməni, gürcü, yəhudi, rus və qeyri millətlər ilə hüquqda müsavi olmalıdırlar.
 

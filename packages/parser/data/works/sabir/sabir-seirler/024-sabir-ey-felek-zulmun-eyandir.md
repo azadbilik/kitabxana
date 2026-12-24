@@ -20,7 +20,7 @@ Budur hali-müsəlman!
 Gərəkdir edə məhdud
 Öz övladını insan!
 Sən, əmma, hələ qanma!
-Inanmırsan, inanma!
+İnanmırsan, inanma!
 Fərəhlən əməlindən,
 Utanmırsan, utanma!…
 

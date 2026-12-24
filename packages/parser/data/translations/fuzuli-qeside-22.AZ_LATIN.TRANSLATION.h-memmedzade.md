@@ -46,7 +46,7 @@ Yükünü, dəvə qatarı kimi, Yeddi ulduz çəkmişdir.
 Kəsra hökmü büsatına Qeysərin şəklini çəkmiş.
 Diyarı bəzəmək üçün razılıq nəqqaşının qələmi,
 
-Dara ölkəsinin təxtinə Iskəndərin şəklini çəkdi.
+Dara ölkəsinin təxtinə İskəndərin şəklini çəkdi.
 Qələbə qartalı üfüqlər arasında olan ölkələri Öldürülmüş ov kimi yemləmək üçün qanadı altına almış.
 
 Nəyə rəğbət etdisə, ondan kam aldı,

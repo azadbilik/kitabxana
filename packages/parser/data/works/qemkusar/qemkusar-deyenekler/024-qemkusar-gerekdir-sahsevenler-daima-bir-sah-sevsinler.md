@@ -15,6 +15,6 @@ status: DRAFT
 Gərəkdir şahsevənlər daima bir şah sevsinlər,
 Nəinki binədayə rəhm edib, Allah sevsinlər.
 Deyirlər haqq ilə nəhaqqi onlar qanmayır əsla,
-Gerək bİr qandıran olsun, olub agah, sevsinlar.
+Gerək bir qandıran olsun, olub agah, sevsinlar.
 
 - “Molla Nəsrəddin", 25 dekabr 1917, N 26

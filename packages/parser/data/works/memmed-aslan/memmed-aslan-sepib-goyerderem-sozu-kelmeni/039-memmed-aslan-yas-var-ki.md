@@ -38,7 +38,7 @@ Vallah, özgə hesabdı bu:
 Yox saydığın nagah varmış.
 
 Qovğadadır xeyirlə şər,
-Ev yandırar, odda bİŞər.
+Ev yandırar, odda bişər.
 Nə yaxşı ki, gördü bəşər:
 Yerdə qalmaz min ah varmış.
 

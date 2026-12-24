@@ -107,7 +107,7 @@ Zaman içəri girəndə görür ki, tağın birindən yemiş sallanır, o biri t
 
 Lələ deyər: tağ ayır,
 Sən zülfünü tağ ayır.
-Irəli dur, a Yaxşı,
+İrəli dur, a Yaxşı,
 Gir bostana tağ ayır.
 
 Lələ qəhərlənib bir bayatı da çəkir:

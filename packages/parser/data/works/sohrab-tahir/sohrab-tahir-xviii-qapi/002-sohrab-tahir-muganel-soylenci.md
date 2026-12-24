@@ -23,7 +23,7 @@ Hər bir yerin başbiləni yerincdir.
 
 Geyinmişdi qız al-ipək, alxara,
 Gözəl saçlar, bir də qaşlar qap-qara,
-Iki daraq sancılmışdı saçlara,
+İki daraq sancılmışdı saçlara,
 Hər bir yerin başbiləni yerincdir.
 
 Qarayanız, dadlı-duzlu Dəmirqız,
@@ -70,7 +70,7 @@ Yanlış sevgi baş-gözü də dəyişər.
 
 Dedi: – Qardaş, olan olub keçibdir,
 Ana çoxdan dolanışdan köçübdür,
-Indi hərə öz yolunu seçibdir,
+İndi hərə öz yolunu seçibdir,
 Yanlış sevgi baş-gözü də dəyişər.
 
 Get Başevə, üst-başını dəyişdir,

@@ -19,7 +19,7 @@ daxilində beşinci gün Moskvada olmalı qatar indi ən azı on beş gün yol g
 
 **Dərbənd divarları nə üçün çəkilmişdir**
 
-Ilk stansiya olan Dərbənddə bir-iki gün qalmaq lazım gəlir. Stalin
+İlk stansiya olan Dərbənddə bir-iki gün qalmaq lazım gəlir. Stalin
 məiyyətilə bərabər Temirxan Şuraya (indi Buynaksk) gedəcək, orada Dağıstan sovet
 muxtariyyətinin təŞkili mərasimində iŞtirak edəcək. Onu müŞayiət edənlər arasında
 o zaman Moskvada intiŞar edən “Vostok” (iərq) jurnalının məŞhur müdir və
@@ -89,20 +89,20 @@ zamankı hadisələrdən xəbəri olanlar üçün maraqlı olması Şübhə doğ
 baxmayaraq, dünya əfkari-ümumisini çox o qədər də ilgiləndirməyən bu
 təfərrüatdan sərf-nəzər edərək, yolboyu edilən söhbətlərdə toxunulan mövzuların
 yalnız ən mühümlərini burada qeyd edəcəyəm.
-Stalin bir gün Irana qarŞı tətbiq edilən siyasət məsələlərinə toxundu.
-- Mən Bakıya gələndə, - dedi, - baxdım ki, bizimkilər Irana hücum planları
+Stalin bir gün İrana qarŞı tətbiq edilən siyasət məsələlərinə toxundu.
+- Mən Bakıya gələndə, - dedi, - baxdım ki, bizimkilər İrana hücum planları
 hazırlayırlar. Dərhal mane oldum (o zaman Azərbaycanın sovetləŞdirilməsindən
-sonra yerli bolŞeviklər Iranın Gilan vilayətinə hücum edərək Iran hökuməti ilə
+sonra yerli bolŞeviklər İranın Gilan vilayətinə hücum edərək İran hökuməti ilə
 ixtilafa düŞmüŞdülər).
 Nə üçün mane olduğunu belə izah etdi:
-- Iranı sovetləŞdirməyə baŞlamaq yanlıŞ bir hərəkətdir. Orada nəinki
+- İranı sovetləŞdirməyə baŞlamaq yanlıŞ bir hərəkətdir. Orada nəinki
 cümhuriyyət, konstitusiyalı bir monarxiya rejimini möhkəmləndirmək belə kifayət
 qədər mütərəqqi bir iŞdir. Sosializm və kommunizm prinsiplərini oralarda tətbiqə
 giriŞmək macəraçılıqdan baŞqa bir Şey deyildir, - dedi.
-- YaxŞı, Iran üçün təsbit etdiyiniz bu taktikanı niyə Azərbaycana tətbiq
+- YaxŞı, İran üçün təsbit etdiyiniz bu taktikanı niyə Azərbaycana tətbiq
 etmirsiniz, demirəm; çünki bilirəm burada Bakı kimi bir sənaye mərkəzi və
 proletariat hərəkatı vardır, deyəcəksiniz. Bəs Türküstan? Ona nə deyirsiniz;
-oradakı Şərait Irandakı Şəraitə bənzəmirmi? Niyə “Iran taktikasını” oraya tətbiq
+oradakı Şərait İrandakı Şəraitə bənzəmirmi? Niyə “İran taktikasını” oraya tətbiq
 etməyəsiniz? Stalin bir az düŞündü:
 - Necə də olsa, Türküstanda rus məktəblərindən çıxmıŞ ziyalılar var, - dedi.
 - Bu cavab heç də marksist bir izah olmadı, elə deyilmi? - deyə etiraz etdim.
@@ -127,26 +127,26 @@ ilə təmin edəcək bir hala gətirmək əzmindədir, - deyirdi.
 
 Dünya inqilabını qısır salan və dolayısı ilə müstəmləkə və
 yarımmüstəmləkə halında olan bütün millətlərin azadlıq və qurtuluŞlarına əngəl
-olan dünyada bir qüvvə varsa, o da Ingiltərə imperializm qüvvəsidir, - deyirdi.
+olan dünyada bir qüvvə varsa, o da İngiltərə imperializm qüvvəsidir, - deyirdi.
 Söhbət buraya gəlincə Stalinin səsi sərtləŞdi və intiqam qığılcımı saçan
 parlaq gözləri ilə uzağa baxaraq:
 - Mənim vicdanımda 59 ingilisin qanı vardır. Yumruğu bükülü əlini havaya
-qaldıraraq, bunları Şəxsən öz əlimlə öldürmüŞəm. Indi polkovnik Stoks deyilən bir
+qaldıraraq, bunları Şəxsən öz əlimlə öldürmüŞəm. İndi polkovnik Stoks deyilən bir
 əclaf var, o da bir əlimə keçsə, ürəyim of deməz, o saat gəbərdərəm, - deyir.
 Stalinin hiddət və nifrətlə andığı bu “əclafı” Şəxsən tanıyıram. Onunla 1911-
-ci ildə Tehranda tanıŞ olmuŞdum. O zaman orada “Irani-nou” qəzetinin baŞ
-redaktoru idim. Avropa üsulunda Iranda ilk dəfə olaraq təsis olunan bu gündəlik
+ci ildə Tehranda tanıŞ olmuŞdum. O zaman orada “İrani-nou” qəzetinin baŞ
+redaktoru idim. Avropa üsulunda İranda ilk dəfə olaraq təsis olunan bu gündəlik
 demokratik qəzet getdikcə artan rus nüfuzunun intriqaları ilə bağlanırdı. O
-günlərdə Amerikadan Iranın maliyyəsini islah məqsədi ilə gələn məŞhur Morqan
+günlərdə Amerikadan İranın maliyyəsini islah məqsədi ilə gələn məŞhur Morqan
 iusterlə etdiyim siyasi müsahibənin qəzetdə dərc edilməsinə görə Rusiya səfaratı
-məni Irandan xaricə atdırmaq üçün təŞəbbüs etmiŞdi. Dünya mətbuatı bizim
+məni İrandan xaricə atdırmaq üçün təŞəbbüs etmiŞdi. Dünya mətbuatı bizim
 müqəddəratımızla yaxından maraqlanırdı. O cümlədən Parisdən çıxan “Siyeql”
-qəzetinin Tehrana gəlmiŞ xüsusi redaktoru “Irani-nou” qəzeti ilə mənə həsr edilmiŞ
-böyük bir reportajdərc etmiŞdi. O zamankı Iran xarici iŞlər naziri yaxın dostum
-mərhum Hüseyn xan Nəvvab mənim Şərəfimə verdiyi axŞam yeməyinə indi Iran
+qəzetinin Tehrana gəlmiŞ xüsusi redaktoru “İrani-nou” qəzeti ilə mənə həsr edilmiŞ
+böyük bir reportajdərc etmiŞdi. O zamankı İran xarici iŞlər naziri yaxın dostum
+mərhum Hüseyn xan Nəvvab mənim Şərəfimə verdiyi axŞam yeməyinə indi İran
 senatının sədri olan digər dostum Seyid Həsən Tağızadə kimi Şəxslərlə birlikdə
 “Telmis” qəzetinin müxbiri ilə ingilis səfirliyinin hərbi attaŞesi Stoksu da dəvət
-etmiŞdi. Stoks Irandakı irtica qüvvələrini müdafiə edən Rusiya siyasətinin əzmkar
+etmiŞdi. Stoks İrandakı irtica qüvvələrini müdafiə edən Rusiya siyasətinin əzmkar
 müxalifətlərindəndi.
 Daha sonra Stoksla görüŞmüŞdük. Birinci dünya müharibəsində qalib gələn
 müttəfiqlər adından Azərbaycanda olan ingilis iŞğal qüvvələri komandanı general
@@ -162,16 +162,16 @@ münasibətlərinin bir-birindən radikal Şəkildə ayrıldıqlarını anladara
 - O zaman iki yırtıcı qarŞı-qarŞıya durmuŞdular; indi isə (bir
 müstəmləkəçiyə qarŞı bir xilaskar durur, deyəcəyini sezərək, sözünü tamamlamağa
 fürsət vermədən):
-- Indi isə iki xilaskar durur, - dedim.
+- İndi isə iki xilaskar durur, - dedim.
 Fəqət Allah bizi bu xilaskarlardan saxlasın, düŞmənlərlə biz özümüz
 bacararıq, anlamındakı rus zərb-məsəlini təkrar etdim.
 
 **İran haqqında xatirələrim**
 
-Söz dönüb-dolaŞıb yenə Iran üstünə gəlmiŞdi. Bu münasibətlə mən Irandakı
+Söz dönüb-dolaŞıb yenə İran üstünə gəlmiŞdi. Bu münasibətlə mən İrandakı
 məŞrutə hərəkatında iŞtirakımla bağlı orada gördüyüm hadisələrə toxunan
-xatirələrimi danıŞırdım; o cümlədən təxminən 1911-ci ildə Irandan sürgün
-edildikdən sonra Istanbulda Iran inqilabı haqqında təəssüratlarımın bir qismini nəŞr
+xatirələrimi danıŞırdım; o cümlədən təxminən 1911-ci ildə İrandan sürgün
+edildikdən sonra İstanbulda İran inqilabı haqqında təəssüratlarımın bir qismini nəŞr
 etdirdiyimi, digər qisminin isə nəŞr edilməmiŞ qaldığını söylədim.
 Stalin dərhal maraqlandı, bunları Moskvada nəŞr edək, bizim üçün çox
 maraqlı olar, - dedi.
@@ -192,7 +192,7 @@ bilmədi.
 Plexanovda görmüŞ olduğunu sonradan baŞa düŞdüm. Demə Mamed Saltan
 dediyi Şəxs Sultan Məhəmməd Fateh imiŞ.
 Rus çarlığının qurucusu olmaqla bərabər çar mütləqiyyətinin də ideoloqu
-sayılan MüdhiŞ Ivan (Ivan Qroznı) üçün Presvetov tərəfindən Sultan Məhəmməd
+sayılan MüdhiŞ İvan (İvan Qroznı) üçün Presvetov tərəfindən Sultan Məhəmməd
 Fatehin idarəsini xülasə edərək yazılmıŞ bir əsər vardır. Rus sosial-demokratlarının
 məŞhur ideoloqu Plexanov Rusiya tarixinə aid yazdığı əsərində bu kitabdan
 iqtibasla “Mamed Saltan”dan bəhs etməkdədir. Stalinin heç cür tanımadığı və
@@ -200,15 +200,15 @@ iqtibasla “Mamed Saltan”dan bəhs etməkdədir. Stalinin heç cür tanımad�
 
 **Müdhiş İvan bir idealdır**
 
-MüdhiŞ Ivan Stalinin dünyagörüŞündə çox kök salmıŞ, nümunəvi bir
+MüdhiŞ İvan Stalinin dünyagörüŞündə çox kök salmıŞ, nümunəvi bir
 simadır. O, bir dövlətin ancaq terrorun iŞləndiyi metodlarla yaradıla biləcəyinə
 inanır. Qurucu bir dövlət adamının ən təsirli istifadə etdiyi silah terrordur.
 Mərkəzdən qaçan qüvvələri bir mərkəz ətrafında birləŞdirmək üçün, onun fikrincə,
-Ivanın etdiklərindən baŞqa bir hərəkət qabil deyildir. Tarixin inkiŞaf amili xalq
+İvanın etdiklərindən baŞqa bir hərəkət qabil deyildir. Tarixin inkiŞaf amili xalq
 deyilən amorf kütlə deyil, inqilabçı əqəliyyət (azlıq) zümrəsidir. Bu zümrə
 məqsədə çatmaq üçün müəyyən bir plan qurar, kütləni bu plana uyğunlaŞdırmaq
 üçün onu zorlayar. Dünyanın bütün inqilabçıları belə etmiŞlər. Stalinə görə MüdhiŞ
-Ivan da bir növ inqilabçı idi.
+İvan da bir növ inqilabçı idi.
 Mən terrorun bir sistem olaraq faydalı olduğunu düŞmənin doğru
 olmayacağını izah etmək istədim. Fransa inqilabından bəzi misallar gətirməyə
 baŞladım.
@@ -234,7 +234,7 @@ komitə ilə yerli təŞkilatın iki nümayəndəsi sifəti ilə mənimlə Xomer
 görüŞlərimizi izah etdik. Bir həftə tamam mübahisə etdik. Bir neçə dəfə mən, bir
 neçə dəfə də Xomeriki öz tezislərimizi müdafiə etdik. Nəhayət, münaqiŞələrdən bir
 nəticə almaq lazım gəlirdi. Bir qərar layihəsini mən, bir qərar layihəsini də
-Xomeriki qələmə alaraq iclasa təqdim etdik. Iki qərar layihəsindən birini səs
+Xomeriki qələmə alaraq iclasa təqdim etdik. İki qərar layihəsindən birini səs
 çoxluğu ilə qəbul etməli idilər. Halbuki nə oldu. Müvəqqəti olaraq ikimizin də
 iclasdan bayıra çıxmamızı tələb etdilər. Bir az sonra iclas yenidən baŞlandı və bizi
 də çağırdılar. Nə qədər versələr bəyənərsiniz:
@@ -324,7 +324,7 @@ Stalinin söhbətlərində hələ o zaman sezilirdi. Rus onun üçün dünyanın
 olduğu kimi təbiətcə də ən məhsuldar bir milləti idi. Kənddə rast gəldiyi hamilə rus
 qadınının “on beŞ uŞağım var, on altıncısı da elə buradadır”, deyə böyük bir
 iftixarla qarnını göstərdiyini, bəhs etdiyi qadını təqlid edən bir jestlə canlandırırdı.
-Avropa kapitalistləri öz mədəniyyətlərini ya Ingiltərə və Fransa kimi
+Avropa kapitalistləri öz mədəniyyətlərini ya İngiltərə və Fransa kimi
 əllərinə keçirərək müstəmləkələrinə çevirdikləri ölkələr hesabına, ya da Almaniya
 kimi məğlubiyyətə uğratdığı Fransanı hərraca qoymaq surəti ilə təmin etmiŞlər.
 Sənayecə bu millətdən çox geri qalan Rusiyanı inkiŞaf etdirmək üçün daxili

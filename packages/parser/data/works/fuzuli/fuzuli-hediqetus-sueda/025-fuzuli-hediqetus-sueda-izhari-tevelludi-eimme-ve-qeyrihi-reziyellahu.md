@@ -30,7 +30,7 @@ vəfatı Səfər ayının on toquzuncu gecəsində, hicrətdən əlli yil keçdi
 müddəti-ömri-şərifləri qırx altı yil, altı
 ay və on beş gün idi. On altı nəfər övladı olub, on biri zükur və ol cümlədən
 məşhur olan Zeyd və Hüseyn və Təlhə və İsmail və Əbdullah və Həmzə və
-Əbdurrəhman və Ömər və Qasİmdir. Və’llahu ə’ləm.
+Əbdurrəhman və Ömər və Qasimdir. Və’llahu ə’ləm.
 
 Həzrəti-İmam Hüseyn üçüncü İmamdır. Viladəti-şərifi hicrətin dördüncü
 yilində və mürzi’əsi Ümmül-Fəzl idi, zövcəyi Əbbas bin Əbdülmüttəlib və
@@ -53,7 +53,7 @@ Həzrəti-İmam Cəfəri Sadiq altıncı İmamdır və viladəti-şərifi Mədin
 düşənbə günü Rəbiül-əvvəl ayının on yeddinci günündə, hicrətdən səksən yil
 keçdikdə. Və əksəri-ülumi-qəribə ana mənsubdur: cifri-əhmər, cifri-əbyəz və
 müshəfi-Fatimə kibi və cifricame’ kibi. Və yeddi övladı [olub] İsmail və
-Əbdullah, Musa və Ishaq, Məhəmməd və Əbbas və Əli. Və’llahu ə’ləm.
+Əbdullah, Musa və İshaq, Məhəmməd və Əbbas və Əli. Və’llahu ə’ləm.
 
 Həzrəti-İmam-Musa Kazim yeddinci İmamdır. Viladəti-şərifi-yekşənbə günü,
 hicrətdən yüz yigirmi yeddi yil keçdikdə Harunərrəşid həbsində vəfat etdi.

@@ -30,8 +30,8 @@ Movsul şəhəri, Çin ilə Maçinü Yəməndə,
 Gərçi gəzələr Rum, Ərəbistan, ələ düşməz.
 
 Əlqissə ki, yüz kafər ola, yüz də müsəlman
-Tövrat ilə Incil, Zəbur, ayəti-Quran,
-Tiflis, Irəvan, Şamü Cəbəl, cümlə Trabzan,
+Tövrat ilə İncil, Zəbur, ayəti-Quran,
+Tiflis, İrəvan, Şamü Cəbəl, cümlə Trabzan,
 Dərbənd, Quba, Bakı, Şamaxilə Sifahan,
 Yüz seyr oluna külli-Dağıstan ələ düşməz.
 

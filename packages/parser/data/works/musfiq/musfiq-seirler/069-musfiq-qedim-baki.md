@@ -26,7 +26,7 @@ Həyatı, görüşü
 pək əski
 bir Bakı.
 Başının ağası
-Ingilis darğası.
+İngilis darğası.
 Ey Murtuz, ey Nobel,
 Bir daha bağlamaz sənə bel
 buralar!

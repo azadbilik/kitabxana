@@ -409,7 +409,7 @@ Nəim
 Öylə ya, iştə birinci,
 İkinci, üçüncü rəis!
 
-Birinci, ikinci, üçüncü rəis və digər kibar qiyafətli misafirlər, yarım sərxoş bir halda, çıqmağa başlar. Çalğı taqımı da onları izlər. Ətrafdan səsə bir çoq qadın, erkək, çoluqçocuq toplaşır. Iki-üç qadın rəqs edər, hər kəs əl çalar. Rəqs bitdiyi sırada Peyğəmbər dalğın adımlarla bir tərəfdən çıqar.
+Birinci, ikinci, üçüncü rəis və digər kibar qiyafətli misafirlər, yarım sərxoş bir halda, çıqmağa başlar. Çalğı taqımı da onları izlər. Ətrafdan səsə bir çoq qadın, erkək, çoluqçocuq toplaşır. İki-üç qadın rəqs edər, hər kəs əl çalar. Rəqs bitdiyi sırada Peyğəmbər dalğın adımlarla bir tərəfdən çıqar.
 
 Birinci   rəis
 
@@ -443,7 +443,7 @@ Bir masal söylə, beş-on ayət oqu!
 (ixtiyarca və kosa)
 
 Gəl bir az söylə çoban Musadan,
-Babasız, göydə uçan Isadan!
+Babasız, göydə uçan İsadan!
 
 (istehzalı qəhqəhə)
 
@@ -755,7 +755,7 @@ Mələk
 
 Ey, Tanrı elçisi, mə’yus olma, dur!
 Ümidsizlik sana hiç yaraşmıyor.
-Inan, ümiddir qayələr qayəsi,
+İnan, ümiddir qayələr qayəsi,
 Acıdır ümidsizliyin meyvəsi.
 Ümidsiz bir insan, ümidsiz millət
 Səfil və bədbəxt olur ən nihayət.

@@ -45,7 +45,7 @@ Adətə, ürfə, rüsumə sataşırsan deyəsən?!
 Məzhəkə jurnalın əvvəl bizə, ibrətdi, dedin,
 Bir para şəxsə sataşdın, bu nəsihətdi, dedin,
 Bizi qatdın işə, bir növ’ zərafətdi, dedin,
-Indi amma dəxi ciddən savaşırsan deyəsən?!
+İndi amma dəxi ciddən savaşırsan deyəsən?!
 Adətə, ürfə, rüsumə sataşırsan deyəsən?!
 
 Şəxsi-islamın əgər biz qolunu bağlamışıq –

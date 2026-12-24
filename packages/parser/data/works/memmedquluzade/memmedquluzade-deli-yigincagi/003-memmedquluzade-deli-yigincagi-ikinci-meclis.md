@@ -13,9 +13,9 @@ sourceNote: >-
   https://az.wikisource.org/wiki/D%C9%99li%20y%C4%B1%C4%9F%C4%B1nca%C4%9F%C4%B1%2F%C4%B0kinci%20m%C9%99clis
 status: DRAFT
 ---
-Ikinci məclis vaqe olur Fazil Məhəmməd ibn Yəqubun evində. Oturub Fazilin övrəti Məşədi Zeynəb, başı aşağı, qəmgin; yanında beş-altı yaşında oğlu Heydər öz-özünə oxuyur. Uzaqdan küçə uşaqlarının qiylü qalı eşidilir və küçə qapısını daşa basırlar. Daxil olurlar dəli Molla Abbas və dəli övrəti Pırpız Sona. Bunları küçə uşaqları daşa basa-basa qovurlar içəri. Məşədi Zeynəb bunları görcək tez durur ayağa və yerdən başmaq tayını götürüb, atır dəlilərin üstə. Dəlilər ağlamsınırlar və bir tərəfdən küçə uşaqlarından qorxurlar, bir tərəfdən də Məşədi Zeynəbin başmaq atmağından özlərini qoruyurlar.
+İkinci məclis vaqe olur Fazil Məhəmməd ibn Yəqubun evində. Oturub Fazilin övrəti Məşədi Zeynəb, başı aşağı, qəmgin; yanında beş-altı yaşında oğlu Heydər öz-özünə oxuyur. Uzaqdan küçə uşaqlarının qiylü qalı eşidilir və küçə qapısını daşa basırlar. Daxil olurlar dəli Molla Abbas və dəli övrəti Pırpız Sona. Bunları küçə uşaqları daşa basa-basa qovurlar içəri. Məşədi Zeynəb bunları görcək tez durur ayağa və yerdən başmaq tayını götürüb, atır dəlilərin üstə. Dəlilər ağlamsınırlar və bir tərəfdən küçə uşaqlarından qorxurlar, bir tərəfdən də Məşədi Zeynəbin başmaq atmağından özlərini qoruyurlar.
 
-Məşədi Zeynəb (acıqlı). Itilin cəhənnəmə buradan!
+Məşədi Zeynəb (acıqlı). İtilin cəhənnəmə buradan!
 
 Pırpız Sona. Buy, buy, buna bax, sən allah! Biz niyə cəhənnəmə itilək? (Molla Abbasa) Molla Abbas, sən allah biz cəhənnəmə gedəcəyik? (istəyir ağlaya). Molla Abbas, sən allah qoyma məni cəhənnəmə aparsınlar; mən cəhənnəmdən qorxuram (qorxusundan titrəyir).
 
@@ -51,7 +51,7 @@ Pırpız Sona (Fazilə). Fazil dadaş, izin ver mən də oynuyum.
 
 Fazil [Məhəmməd] (acıqlı). Siz gərək mənnən zarafat eləməyəsiniz; mən Faziləm, mənə hörmət lazımdı. Tutax ki, mən izin verdim; siz mənim yanımda nə tövr cürət edib oynarsınız?
 
-Molla Abbas (guya bir şey tapıb). Buy, dadaş, vallah oynaram. Istəyirsən oynuyum? (əllərini qalxızır ki, oynasın).
+Molla Abbas (guya bir şey tapıb). Buy, dadaş, vallah oynaram. İstəyirsən oynuyum? (əllərini qalxızır ki, oynasın).
 
 Fazil (çığırır). Sarsaqlama!
 
@@ -93,7 +93,7 @@ Fazil [Məhəmməd] (mehriban). Qorxma, qızım, döymənəm; niyə döyüm? (ya
 
 [Pırpız] Sona. Axı mən sənin yanında oynadım, qorxuram acığın tuta.
 
-Fazil [Məhəmməd] Yox qızım, acığım tutmur. Istəyirsən genə oyna. (Sona əllarini qalxızır, istəyir oynasın, o tərəf-bu tərəfə baxıb, istəyir gedə çölə).
+Fazil [Məhəmməd] Yox qızım, acığım tutmur. İstəyirsən genə oyna. (Sona əllarini qalxızır, istəyir oynasın, o tərəf-bu tərəfə baxıb, istəyir gedə çölə).
 
 [Pırpız[ Sona. Qoy gedim Molla Abbası çağırım.
 
@@ -111,7 +111,7 @@ Fazil [Məhəmməd.] Qızım, sən dəlisən, onun üçün belə danışırsan.
 
 [Pırpız] Sona. Yox, Fazil dadaş, sən özün dəlisən, onun üçün belə danışırsan.
 
-Fazil [Məhəmməd.] (bir qədər fikirdən sonra). Nə deyim, qızım? Imama istəyirsən, imama get; amma axı sən ağıllanmasan, imam
+Fazil [Məhəmməd.] (bir qədər fikirdən sonra). Nə deyim, qızım? İmama istəyirsən, imama get; amma axı sən ağıllanmasan, imam
 
 səni bu surətdə qəbul eləməz.
 
@@ -141,7 +141,7 @@ Həkim Lalbyuz daxil olur, bir əlində mizanül-hərarə, o biri əlində yenə
 
 Fərraş Şimrəli (Fazilə). Həzrət Fazilə ərz olsun ki, bu cənab (həkimi nişan verir) məşhur professor Lalbyuzdur ki, dəlilərə elə bir dava verir ki, dəli üç gün çəkmir ki, şəfa tapır və sənin-mənim kimi ağlı başına gəlir.
 
-Fazil Məhəmməd. (ayağa durub, həkimə hörmət edir) Buyurun, əyləşiniz (üzünü fərraş Şimrəliyə tutub). Bəli, bəli cənab doktorun şəhərimizə təşrifini eşitmişəm. Bəndeyi-həqir Əmristan mütəxəssislərinin tibb elmində məharətlərinə şəkk və tərəddüdüm yoxdu və lakin ruh mərəzlərinin şəfası ki, bu alicənablar (həkimə işarə edir) öz öhdələrinə götürüblər,--elə bir müşkül əmrdir ki, bu barədə bir nəticəyə nail olmaqlarına mənim mütəəssifanə çox iştibahım var. Zira ki, həqq-təala özü buyurublar ki, qülir-ruhü min əmri-rəbbi. Hərçənd əmr ləfzinin keyfiyyət və mahiyyətinin mənasını bəyan buyurmayıblar, lihaza əql heyrətdə qalır və üqəlanın ixtilafı məhz bu barədədir ki, aya ruh cövhər qəbilindəndir ya ərəz və cövhər olduqda da aya mücərrəddir ya qeyri-mücərrəd. Çün həzrəti Imam Cəfər Sadiqdən rəvayətdir ki, zəmani ki, xudayi-təala öz bəndəsinin qəbzi-ruhini mələkül-mövtə həvalə elədi, buyurdu: çıxart bəndələrimin ruhunu, gətir mənim yanıma ki, mən onu rahət edim (başlayır ağlamağa, həkim təəccüb edir və yavaş-yavaş gedir Fazilin yanına) və onlara rəhmət bəxş edim. Ruhların hamısını mələkül-mövt gətirir xudayi-təalanın yanına (ağlayır, həkim gedir, əlini qoyur Fazilin alnına və üzünü fərraşa tutur və təəccüb edir).
+Fazil Məhəmməd. (ayağa durub, həkimə hörmət edir) Buyurun, əyləşiniz (üzünü fərraş Şimrəliyə tutub). Bəli, bəli cənab doktorun şəhərimizə təşrifini eşitmişəm. Bəndeyi-həqir Əmristan mütəxəssislərinin tibb elmində məharətlərinə şəkk və tərəddüdüm yoxdu və lakin ruh mərəzlərinin şəfası ki, bu alicənablar (həkimə işarə edir) öz öhdələrinə götürüblər,--elə bir müşkül əmrdir ki, bu barədə bir nəticəyə nail olmaqlarına mənim mütəəssifanə çox iştibahım var. Zira ki, həqq-təala özü buyurublar ki, qülir-ruhü min əmri-rəbbi. Hərçənd əmr ləfzinin keyfiyyət və mahiyyətinin mənasını bəyan buyurmayıblar, lihaza əql heyrətdə qalır və üqəlanın ixtilafı məhz bu barədədir ki, aya ruh cövhər qəbilindəndir ya ərəz və cövhər olduqda da aya mücərrəddir ya qeyri-mücərrəd. Çün həzrəti İmam Cəfər Sadiqdən rəvayətdir ki, zəmani ki, xudayi-təala öz bəndəsinin qəbzi-ruhini mələkül-mövtə həvalə elədi, buyurdu: çıxart bəndələrimin ruhunu, gətir mənim yanıma ki, mən onu rahət edim (başlayır ağlamağa, həkim təəccüb edir və yavaş-yavaş gedir Fazilin yanına) və onlara rəhmət bəxş edim. Ruhların hamısını mələkül-mövt gətirir xudayi-təalanın yanına (ağlayır, həkim gedir, əlini qoyur Fazilin alnına və üzünü fərraşa tutur və təəccüb edir).
 
 Molla Abbas (həkimə yalvarır). Ay həkim, mənim bu Fazil qardaşım dəlidi; ona bir dava ver, ağlı başına gəlsin.
 
@@ -155,7 +155,7 @@ Fərraş Şimrəli (həkimə). Cənab həkim, bizim şəhərin dəlilərinin bir
 
 Fərraş onu itələyib istəyir çıxartsın, həkim əllərini qalxızıb fərraşın qabağını kəsir.
 
-Fazil [Məhəmməd] (başını qalxızıb yuxarı). Xudaya, sən ərhəmərrahiminsən. (Həkimə). Ey həkim, and verirəm səni Isa və Məryəmə, əgər sənin ixtiyarında olan dava-dərmanlarda kəramət varsa, bu biçarə övrətə bir əlac elə ki, bəlkə bu qədər naməhrəm içində qol-qıçı açıq gəzmək məsiyyətindən xilas olub, nə qədər nəfəsi var, cənabınıza sənaxan olsun.
+Fazil [Məhəmməd] (başını qalxızıb yuxarı). Xudaya, sən ərhəmərrahiminsən. (Həkimə). Ey həkim, and verirəm səni İsa və Məryəmə, əgər sənin ixtiyarında olan dava-dərmanlarda kəramət varsa, bu biçarə övrətə bir əlac elə ki, bəlkə bu qədər naməhrəm içində qol-qıçı açıq gəzmək məsiyyətindən xilas olub, nə qədər nəfəsi var, cənabınıza sənaxan olsun.
 
 Doktor Sonanın qol-qıçına vəravürd edir və nəbzini əlinə alıb soruşur.
 

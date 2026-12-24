@@ -37,7 +37,7 @@ Tifli-məsum ikən günah etdin,
 Kəndi vicdanını təbah etdin.
 
 Niyə verdin fənayə doğruluğu,
-Irtikab eylədin bu oğruluğu?
+İrtikab eylədin bu oğruluğu?
 
 Hiç zənn etməm, özgənin mali
 Bizi zəngin qılıb, edə ali.
@@ -46,7 +46,7 @@ Yox, yox, oğlum, inan ki, xar oluruz!
 Ərzəli-əhli-ruzigar oluruz!
 
 Xain olsaq əgər bu dünadə,
-Irzü namusumuz gedər badə;
+İrzü namusumuz gedər badə;
 
 Gözümüz müntəhayi-zillətdən
 Baxamaz kimsəyə xəcalətdən;

@@ -15,7 +15,7 @@ status: DRAFT
 
 1. Bunlar nə vaxt Kərbəlayı-müəllayə və ya Məşhədi-müqəddəsə getməli olsalar, dövlət bunlara sualsız-cavabsız bilet versin ki, daha gizlin gedib, gülləyə düşüb Araz çayına qərq olmasınlar.
 
-2. Bunlar ürəkləri istədiyi kimi övrətlərinİ döyüb, söyüb öldürsələr də, dövlət bunların bu işinə müdaxilə edib, öz qul hökmündə olan övrətlərinin şikayətinə yetişməsin.
+2. Bunlar ürəkləri istədiyi kimi övrətlərini döyüb, söyüb öldürsələr də, dövlət bunların bu işinə müdaxilə edib, öz qul hökmündə olan övrətlərinin şikayətinə yetişməsin.
 3. Bunlar hər kəsi öldürələr və ya ölələr, ölən və öldürülən hər bir cür yara və nə tövr naxoşluq ilə ölürlərsə, dövlətin ixtiyarı olmasın bunların qarınlarını yırtmağa,
 4. Bunlar məhərrəmlikdə gecələr şaxsey dəstəsi tutub, baydax bəzəyib, toy çaldırıb, hansı məhəllədən hansı məhəlləyə cəlal ilə getsələr və aşura günü ağ köynək dəstəsi bütün şəhəri dolansa, dövlət tərəfindən əbədən mümaniət olunmasın.
 Vəssalam, Bu qedərcə hürriyyətə bunlar kifayət edirler, daha ayrı bir zad ilə işləri yoxdur.

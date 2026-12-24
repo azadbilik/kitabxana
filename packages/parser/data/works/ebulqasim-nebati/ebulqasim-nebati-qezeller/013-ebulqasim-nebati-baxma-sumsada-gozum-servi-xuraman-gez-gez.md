@@ -32,7 +32,7 @@ Nə bilir nazü nəzakət nədi hər göyçək olan,
 Hüsnü xoş, xülqü gözəl, bir ləbi-xəndan gəz-gəz.
 
 Getdi Şirinü Züleyxa, ələ gəlməz Leyli,
-Indi bu əsrdə kim, afəti dövran gəz-gəz.
+İndi bu əsrdə kim, afəti dövran gəz-gəz.
 
 Mümkün olmaz bu vəcahətdə gözəl dünyadə,
 Rüb’i-məskuni dolan, aləmi hər yan gəz-gəz.

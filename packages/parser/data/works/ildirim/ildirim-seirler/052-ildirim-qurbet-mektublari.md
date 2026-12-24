@@ -32,7 +32,7 @@ Hələ səndən xəbər yox,
 Harda mənim ipək, mavi məndilim?
 Hələ gələcək deyə,
 Boynumu əyə-əyə
-Illərlə göz yaşlarımı qurudan,
+İllərlə göz yaşlarımı qurudan,
 Qürbət qoxulu məndilimi qoxlaram.
 Mənim bircik bacım,
 Dinlə, sana anlatayım qürbəti,

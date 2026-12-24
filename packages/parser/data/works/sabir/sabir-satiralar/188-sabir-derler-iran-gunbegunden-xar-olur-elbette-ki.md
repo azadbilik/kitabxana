@@ -23,4 +23,4 @@ Kamiran mirzalərin təşviqidir ki, "bəst"də
 Söyləyir bunlar ki, şah Qacar ikən naib ona,
 Bizcə, həmnəsli olan Qacar olur, əlbəttə ki!
 Məndən olsa Məmdəli layiqlidir naibliyə, –
-Onda Iran bir gözəl gülzar (?) olur, əlbəttə ki!
+Onda İran bir gözəl gülzar (?) olur, əlbəttə ki!

@@ -533,7 +533,7 @@ Haydi, haydi çarpışalım.
 -Hər iki tərəf sərxoşca hərəkətlərlə çarpışırlar. Bir qısmı yaralanıb, digər qısmı səndələyir. Bu sırada bir yandan Gərşivəz, bir yandan Bəhram və Tus kəndi əskərləri ilə onlara qarışır, qavğa daha qızışır. Ən sonra Rüstəmlə Səyavüş gələr.*
 
 Rüstəm
-(məğrur və amİranə bir səslə bağırır)
+(məğrur və amiranə bir səslə bağırır)
 Bəhey! Durun, sayğısızlıq yetər!
 
 Səyavüş

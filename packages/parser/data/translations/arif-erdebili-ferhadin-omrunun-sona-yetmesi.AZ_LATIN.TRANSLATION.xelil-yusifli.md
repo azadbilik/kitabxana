@@ -95,7 +95,7 @@ Bu zaman Çin şahı çapmaqdaydı dağ,
 Hardadır Bisütun ona dedilər,
 Ona möhtərəmlər yol göstərdilər.
 Dedilər qəlbi şad Xosrov hökmran,
-Şirini Fərhada vermİŞdir çoxdan.
+Şirini Fərhada vermişdir çoxdan.
 Bir şərtlə; daşlarla döyüşə getsin,
 Dağın ortasından o, yol düzəltsin.
 Dağın ortasından yol çəksə əgər,

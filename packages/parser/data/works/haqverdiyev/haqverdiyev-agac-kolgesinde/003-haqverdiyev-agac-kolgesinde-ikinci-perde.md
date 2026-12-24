@@ -21,7 +21,7 @@ status: DRAFT
 
 **Gülməmməd**. Həftə bazarına. Axşam yüzbaşı hökm gətirmişdi ki, Bakıda təzə hökumət əmələ gəlib. Nə bilim, deyirlər ki, bəylərin yerlərini bütün alıb rəiyyətə paylayacaqlar. İndi həftə bazarına hökumət adamları gəlib. Camaatı oraya çağırırlar ki, təzə zakonu onlara xəbər versinlər. Bu xəbər gələn kimi uçitel Mirzə Kərim camaatı yığıb başına dedi: gərək kənddə bir nəfər başıpapaqlı qalmaya. Hamını da həftə bazarına apardı. Yüzbaşının da ayağına buxov vurub, tövləyə saldılar. Camaatdan ayağına gücü çatan, həmin saat piyada yola düşdü. Qalanı da adama bir at, iki adama bir at minib getdilər.
 
-**Mustafabəy**. Bəs bunu niyə mənə xəbər vermədin? Gülməmməd. O vədə sən yatmışdın. Oyatmağa cürət eləmədim. Bir də, bəy, xəbər verməyin nə faydası?! Buranın bəyi Mirzə Kərİmdir. Camaatın uşaqlarının başlarını tutub bir-bir kəsə, ondan inciməzlər.
+**Mustafabəy**. Bəs bunu niyə mənə xəbər vermədin? Gülməmməd. O vədə sən yatmışdın. Oyatmağa cürət eləmədim. Bir də, bəy, xəbər verməyin nə faydası?! Buranın bəyi Mirzə Kərimdir. Camaatın uşaqlarının başlarını tutub bir-bir kəsə, ondan inciməzlər.
 
 **Mustafabəy**. Mirzə Kərim də gedib?
 
@@ -63,7 +63,7 @@ status: DRAFT
 
 **Gülməmməd**. Özünü toxtaq saxla, budur, camaat qayıdır.
 
-**Mustafabəy** (həyəcanla gəzir). Yox, yaman yerdə axşamladıq. Hamısını eləyən o Mirzə Kərİmdir. (Cavan bir kəndli səhnədən keçir.) Ay gədə, bir dayan görüm.(Kəndli dayanıb əyri-əyri baxır.) Keçəndə niyə salam vermirsən? (Kəndli cavab verməyib keçərkən) A gədə bir dayan!
+**Mustafabəy** (həyəcanla gəzir). Yox, yaman yerdə axşamladıq. Hamısını eləyən o Mirzə Kərimdir. (Cavan bir kəndli səhnədən keçir.) Ay gədə, bir dayan görüm.(Kəndli dayanıb əyri-əyri baxır.) Keçəndə niyə salam vermirsən? (Kəndli cavab verməyib keçərkən) A gədə bir dayan!
 
 **Cavankəndli** (dayanır). Nə deyirsən?
 
@@ -71,7 +71,7 @@ status: DRAFT
 
 **Cavankəndli**. Həftəbazarından.
 
-**Mustafabəy**. O Bakıdan gələnlər kİmdir? Nə danışırdılar?
+**Mustafabəy**. O Bakıdan gələnlər kimdir? Nə danışırdılar?
 
 **Cavankəndli**. İndi vaxtım yoxdur, sonra deyərəm. (Gedir)
 

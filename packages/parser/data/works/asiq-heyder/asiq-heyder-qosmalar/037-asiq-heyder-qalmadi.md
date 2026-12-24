@@ -29,7 +29,7 @@ Kitabdan silindi, adı qalmadı.
 Vicudü cismimi alıbdi vərəm,
 Təpədən dırnağa kədərəm, qəməm.
 Öldü qoç Koroğlu,öldü xan Kərəm,
-Igidlərin bir qiymatı qalmadı.
+İgidlərin bir qiymatı qalmadı.
 
 Aşıq Heydər lal oldu, üzü gülmədi,
 Zər qədrini bizim Şura bilmədi,

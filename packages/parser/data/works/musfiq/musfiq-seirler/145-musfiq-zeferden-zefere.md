@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/Z%C9%99f%C9%99rd%C9%99n%20Z%C9%99f%C
 status: DRAFT
 ---
 Beşillik planı
-Iki il yarımda yerinə yetirdik.
+İki il yarımda yerinə yetirdik.
 Deməli, bitirdik.
 İşlərin qalanı
 Daha çox,

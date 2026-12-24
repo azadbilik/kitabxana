@@ -14,4 +14,4 @@ status: DRAFT
 Əl atdım, mirvari boynundan çıxdı,
 Köynək öz-özünə əynindən çıxdı.
 Sarı yarpaq üstə yazdığım şeir
-Nə vaxtdan itmİŞdi, qoynundan çıxdı.
+Nə vaxtdan itmişdi, qoynundan çıxdı.

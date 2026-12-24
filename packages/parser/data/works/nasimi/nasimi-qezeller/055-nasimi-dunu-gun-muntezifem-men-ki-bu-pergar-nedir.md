@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BCn%C3%BC%20g%C3%BCn%20m%C3%BCnt%C9%99zif%C9%99m%20m%C9%99n%20ki%2C%20bu%20p%C9%99rgar%20n%C9%99dir
 status: DRAFT
 ---
-Dünü gün müntəzİFəm mən ki, bu pərgar nədir?
+Dünü gün müntəzifəm mən ki, bu pərgar nədir?
 Künbədi-çərxi-fələk, gərdişi-dəwar nedir?
 Bu doquz-çərxi-müələq nədən oldu tərtib,
 Fələk altında dönən kövkəbi-səyyarə nədir?

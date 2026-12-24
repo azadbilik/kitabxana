@@ -31,9 +31,9 @@ bəy Ağpınar göndərmişdir. Xatirələrdə Stalinin və stalinizmin anatomiy
 açılması ilə yanaşı, əsrimizin ilk onillərində Azərbaycanda gedən çox maraqlı
 proseslər təsvir edilir. Onu çapa hazırlayarkən hər hansı izahat verməkdən
 çəkindik. Bizim işimiz Məmməd Əmin Rəsulzadənin üslubunu mümkün qədər
-saxlamaqla, geniş oxucu üçün rahat olsun deyə Istanbul ləhcəsinə xas sözlər və
+saxlamaqla, geniş oxucu üçün rahat olsun deyə İstanbul ləhcəsinə xas sözlər və
 ifadələrin (məs: nasıl, kəndi, şöylə, böylə), artıq arxaikləşmiş ərəb-fars
-tərkiblərinin qarşılığını verməkdən, eləcə də yenə Istanbul ləhcəsi üçün xarakterik
+tərkiblərinin qarşılığını verməkdən, eləcə də yenə İstanbul ləhcəsi üçün xarakterik
 olan fel sonluqlarını (məs: gəliyorum, gediyorum) dəyişdirməkdən ibarət
 olmuşdur.
 Məmməd Əminin üslubuna xələl gəlməsin deyə ara-sıra vacib qarşılıqlı

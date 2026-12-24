@@ -30,24 +30,24 @@ Can nisar etmişdilər meşrutenin qanununa,
 Filhəqiqət, çoxları qoltan olub öz xununa,
 Canü dildən işbu narə yandılar iranlılar.
 
-Eylə kİ, xaqani-mənfur eylədi əzmi-vətən,
+Eylə ki, xaqani-mənfur eylədi əzmi-vətən,
 Dövrünə cəm oldular türkman kimi zağu-zəğan,
 Dəfeyi-əvvəi Süpehdar oldu bir peymanşikən,
 İrticaya tazədən toplandılar iranlılar.
 
 Əncümənlər hər tərəfdə özgə btr şekl aldılar,
-Dövreyi-mənhusi-İstİbdadı yada saldılar,
+Dövreyi-mənhusi-İstibdadı yada saldılar,
 Vadiyi-cəhlü cəhalətdə hərasan qaldılar,
 Əhdü peymanı, hüququ dandılar iranlılar,
 
 Lövhəşaiiah, hanst bir nöqsanlarm tedad edim,
 Hansı bir nəğzi-vəfa etdikiərin İnşad edim,
-Min deyil, beş min deyİl, mən hansını dəryad edim,
+Min deyil, beş min deyil, mən hansını dəryad edim,
 Müxtəsor, bir heykəh-bicandılar iranlılar.
 
 Hər nə məclis qurdular, hər yerde şura etdilər,
 Bİr ətin, bir əkməgin taksində deva etdilər,
-Hər yerin hakimlərin bir bİsərüpa etdilər,
+Hər yerin hakimlərin bir bisərüpa etdilər,
 Onların hər məkrinə tovlandılar iranlılar,
 
 Aldı qanuni-əsası çünki duzdan-maliyat
@@ -57,11 +57,11 @@ Zülmdən istərdi tapsın məmİəkot bir az nəcat,
 
 Heç rəvadırmı əkinçi, ciftçi yeksər kam ala?
 Nazi-pərvər şahzadə küçələrdə ac qala,
-Müslümü gəbrü nəsarayə bərabər ədİ ola,
+Müslümü gəbrü nəsarayə bərabər ədi ola,
 Mərhaba olsun ki, qədrdandılar iranlılar.
 
 Altı min illik hökumət millətə əyməz boyun,
-Hcç görübsənmi, çobansız otlaya bilsİn qoyun?
+Hcç görübsənmi, çobansız otlaya bilsin qoyun?
 Düşdü meydanə beş-on dinsiz çıxartdı min oyun,
 Ol oyundan, ıştə, bağrı qandılar iranlılar.
 

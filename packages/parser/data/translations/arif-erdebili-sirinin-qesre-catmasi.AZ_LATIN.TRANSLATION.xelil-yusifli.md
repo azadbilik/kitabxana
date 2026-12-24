@@ -19,7 +19,7 @@ Onu əyan görsün qoy günəş kimi,
 Onun gözləriylə görsün aləmi.
 Əlbəttə, Xosrovdan belə yar olmaz,
 Ürək yandırandır, o, dildar olmaz.
-Dilini Məryəmə vermİŞdi girov,
+Dilini Məryəmə vermişdi girov,
 Qəlbi axtarırdı daim təzə ov.
 Fərhadın qəlbini Şirin qıranda,
 O da əldən verdi Şirini onda.

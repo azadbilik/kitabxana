@@ -16,7 +16,7 @@ Gözləmirdi bu döyüşü tanrılar.
 Gurlayırdı səslənc, gup-gup, nağara,
 Gözləmirdi bu döyüşü tanrılar.
 
-Iki yanda yüz min ər var lap azı,
+İki yanda yüz min ər var lap azı,
 Yaraqlılar yeyir quru yarpızı,
 Yalayırlar su yerinə daş-duzu,
 Gözləmirdi bu döyüşü tanrılar.

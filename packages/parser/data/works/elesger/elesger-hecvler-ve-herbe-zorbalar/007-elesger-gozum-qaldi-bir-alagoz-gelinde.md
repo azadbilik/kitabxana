@@ -25,5 +25,5 @@ Bimürvət, nainsaf, dilbilməz, yağı!
 
 Bəhəqqi-sureyi-ayeyi-Quran,
 Qırxına qalmasın azan, quduran!
-Atam Mirzə Tağı, sakini-Iran,
+Atam Mirzə Tağı, sakini-İran,
 Anam Göyçəlidi, öz adım Nağı.

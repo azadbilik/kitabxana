@@ -41,7 +41,7 @@ Savucbulaq üzərinə üç tərəfdən şiddətli hücum başlanmışdı, çar d
 
 Hamıdan qabaq Qoçəli xan Müvəffəqiddövlə sürətli bir surətdə Tatau çayını keçib şəhəri götürmək üzrə idi, lakin ətraf keçidləri tutmuş kürd atlıları Qoçəli xan dəstəsini şəhərin kənarında yaxalayıb şiddətli tüfəng atəşinə başladılar.
 
-Müvəffəqiddövlə kürdlərin qızğın tüfəng atəşlərinə baxmayıb, əlində siyirmə qılınc, dİrəli, irəlilə qışqıra-qışqıra atlının qabağında çapırdı. Lakin Müvəffəqiddövlənin ürəyindən dəyən bir güllə onu atdan yıxdı. Müvəffəqiddövlə öldükdən sonra onun atlıları arasında həyəcanlar başladı, bu həyəcan bir məğlubiyyətlə nəticələnməsin deyə Savucbulaq konsulluğuna namizəd olan bir rus zabiti öz atlı dəstəsi ilə hücuma başladı.
+Müvəffəqiddövlə kürdlərin qızğın tüfəng atəşlərinə baxmayıb, əlində siyirmə qılınc, dirəli, irəlilə qışqıra-qışqıra atlının qabağında çapırdı. Lakin Müvəffəqiddövlənin ürəyindən dəyən bir güllə onu atdan yıxdı. Müvəffəqiddövlə öldükdən sonra onun atlıları arasında həyəcanlar başladı, bu həyəcan bir məğlubiyyətlə nəticələnməsin deyə Savucbulaq konsulluğuna namizəd olan bir rus zabiti öz atlı dəstəsi ilə hücuma başladı.
 
 Hələ kürdlərin səngərlərinə yaxınlaşmadan rus zabitini vuruk atdan saldılar. Qarışıqlıq başlandı. Çardovlu atlısı Müvəffəqiddövlənin ölümünü görürkən Savucbulağa hücum etmək istəmədi, çünki onların kəndləri Savucbulaq hüdudunda olduğu üçün savucbulaqlıların intiqam alacağından qorxurdular. Bunlar Savucbulaq kürdlərinə öz qonşuluq sədaqətlərini göstərmək üçün Savucbulaq ətrafında yerləşmiş dörd yüz nəfər kürdlə birləşərək, öz silahlarını Hacı Səməd xana qarşı çevirdilər və mərkəzi açıq buraxaraq Hacım Səməd xana hücuma keçdilər.
 

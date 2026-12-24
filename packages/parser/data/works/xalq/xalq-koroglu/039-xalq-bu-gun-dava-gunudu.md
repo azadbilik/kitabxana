@@ -13,7 +13,7 @@ sourceNote: 'https://az.wikisource.org/wiki/Bu%20g%C3%BCn%20dava%20g%C3%BCn%C3%B
 status: DRAFT
 ---
 Dəlilərim, bu gün dava günüdü,
-Müxənnət öIkəsİ talanmaq gərək!
+Müxənnət öıkəsi talanmaq gərək!
 Qoç igidlər yarasından bəllənər,
 Şərbət tək qanına yalanmaq gərək!
 

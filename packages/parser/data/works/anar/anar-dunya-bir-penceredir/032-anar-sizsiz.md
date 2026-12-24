@@ -2259,7 +2259,7 @@ Evi tələsik səliqəyə salmaq lazımdır ki, hüzr əlamətləri qalmasın.
 
 Tezcə evi əvvəlki, həmişəki halına salırıq, amma vaxtımız çatmır, atamın kabinetini yığışdıra bilmirik. Qorxuruq ki, indicə bizi sorğu-suala tutacaq: niyə otağının qapısı bağlıdır, qabağına niyə divan qoymusunuz. Qorxuruq ki, divanı kənara çəkib kabinetinin qapısını açacaq, içəri girəcək və orada — öz sifətindən çıxarılmış maskasını görəcək.
 
-Bir müddət sonra atamı ikinci dəfə yuxuda gördüm. «Üzeyir Iaçıbəyov» filmini çəkməli olan əvvəlki operator atamın dəfn mərasimini də lentə almışdı. Bir gün studiyada bu materialı mənə göstərdi — o məş’üm günü sanki yenidən yaşadım: filarmoniya, matəm yolu, mitinq və tabutun içində atam — yüngül mey saçlarını tərpədir...
+Bir müddət sonra atamı ikinci dəfə yuxuda gördüm. «Üzeyir İaçıbəyov» filmini çəkməli olan əvvəlki operator atamın dəfn mərasimini də lentə almışdı. Bir gün studiyada bu materialı mənə göstərdi — o məş’üm günü sanki yenidən yaşadım: filarmoniya, matəm yolu, mitinq və tabutun içində atam — yüngül mey saçlarını tərpədir...
 
 Həmin gecə bütün bunları yuxuda gördüm, amma yuxuda bunların hamısı yalnız bir dolaşıqlıq, bir səhv idi. O tabuta qoyulmuşdusa da ölü deyildi, diriydi və bütün bu dəfi-filan da bir anlaşılmazlıq, vahiməli yuxuydu. Məni qara basırdı, indicə oyanacaqdım, duracaqdım, silkinib yuxudan çıxacaqdım və atamı sapsağlam salamat görəcəkdim... Oyanarkənsə onu yenidən itirirdim.
 

@@ -69,7 +69,7 @@ Ol şux anı yenə parə qılur,
 Ağ yüzini dəxi qarə qılur.
 Yalğuz mən olam, əgər qıla ədl,
 Tənha mən olam əgər qıla bəzl.
-Izzət kim, edər hücumi-kəsrət,
+İzzət kim, edər hücumi-kəsrət,
 Məqbuli-dua olur bu vəhdət.
 Dedim: – Kərəm etdin, ey müvafiq,
 Məhfuz olasan zi hər münafiq.

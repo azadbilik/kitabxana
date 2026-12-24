@@ -20,7 +20,7 @@ Təvazödür səfavü sidqilə əsbab igitlərdə.
 Nədən kim, olmayıbdır hiç kəs kəzzab, igitlərdə.
 
 Hücumi-ləşkəri-təklifi-yarani-Vəfadarə,
-Misali-səddi-Iskəndər gərəkdir tab igitlərdə.
+Misali-səddi-İskəndər gərəkdir tab igitlərdə.
 
 İgitlik iddiasın edənə layiq deyil yalan,
 Vəfasızlıq nisalərdə, deyildir bab igitlərdə.

@@ -140,7 +140,7 @@ xatırlayıb bayıra atıldı.
 
 İskəndər yanının adamlarıyla tağlı alaqapıdan çıxhaçıxdaydı,
 
-iti görüb ayaq saxladılar, it də iri, ala biləklərinə dİRənib həyətin
+iti görüb ayaq saxladılar, it də iri, ala biləklərinə dirənib həyətin
 
 ortasında, içinin hikkəsini ləhliyə-ləhliyə, quyruğu üstə şöngüyüb
 
@@ -1818,7 +1818,7 @@ SƏn bayaqdan pəncərədən göz qoyurdu, Kələyin evə gəldiyini görüb:
 
 -Hazırlaş, - dedi ərinə, - evinə gedək. Aparıb lap brilyant üzüyümü qoyacam.
 
--Ağlını yığ başına, - Rüfətin rəngi ağappaq ağardı, yazı stolunun yanından qanrılıb baxdı, elə bil bəd xəbər vermİŞdilər, arvadının əl çəkməyəcəyini, düzəlməyəcəyini yəqin eləyə-eləyə, - deyəcəksən, al bunu, məni xaricə göndər? - dedi.
+-Ağlını yığ başına, - Rüfətin rəngi ağappaq ağardı, yazı stolunun yanından qanrılıb baxdı, elə bil bəd xəbər vermişdilər, arvadının əl çəkməyəcəyini, düzəlməyəcəyini yəqin eləyə-eləyə, - deyəcəksən, al bunu, məni xaricə göndər? - dedi.
 
 -Həə, düz tapmısan. Bəs iş düzəldən necə düzəldir?
 
@@ -2132,7 +2132,7 @@ ağız hürüb qala divarları boyunca oğlana doğru götürüldü. O vaxt bala
 
 Sürücü kəmərini çıxardıb itin boğazına bağladı. İt onun yanına düşüb alaqapıyacan getdi. Qapıya çatanda dartınıb zingildədi, amma geri dönə bilmədi, "professor"un arıq, uzunsov üzünü, kök, yekəpər adamın qaldırdığı haçalı ağacı öz içindən görüb elə belə qarasına hürdü, sürücünün yedəyində qala divarlarına doğru yox, adət eləmədiyi tamam başqa bir səmtə getdi... "O divara qoyduqları yapışqan kimi qatı, kəskin iyli bağlama noldu görəsən? Binanın lap yuxarı qatlarından eşidilən, səsi, hara getdiyi, hardan gəldiyi bilinməyən ayaq səsləri, siçovul sürüsü kimi həyətin havasını qarışdıran pıçıltılar nəydi, görəsən?!"
 
-Sürücü iti maşının üstə qaldırıb taxta layduruna bağladı. Şəhərdən çıxanda günortadan keçmişdi. İt göy üzünün belə genişliyini, yanıb soluxmuş təpələri, istidən, bürküdən, daha doğrusu, ilğımdan mərtəbə-mərtəbə olmuş Aran kəndlərini bu vaxtacan öz içindən görürmüş kimi indi ona belə tanış gəlirdi hər şey. Sonra maşının içinə uzanıb başını qollarının üstə qoydu... Çopur Məleykə əllərini yelləyə-yelləyə nəsə deyirdi, atdığı sapılca bir deyil, beş deyil, yüzlərləydi. Çopur arvadın üzü nədənsə göyə çalırdı. Haçalı ağac hardasa, lap yuxarılarda başının üstüylə gedirdi. Sonra Hacının yanmış, köhnəlmİŞ, xırıltılı səsi gəldi, it zirzəmidəki yerini xatırladı, yaddaşının min illər qədər uzaq olan dərinliyində qala divarları boyu iki itlə oynadığı balaca, yağışlı, günlü yamacı gördü, yaddaşının uzaqlığından Qanıq, Paraq adını eşidə-eşidə uzun-uzadı uladı... Qalxıb zingildəyə-zingildəyə dartındı. Nəsə hiss elədi, havanı iylədi. Qoyun iyi gəlirdi. Sürücü səhər "Qanıq!" deyəndə olduğu kimi qoyun iyini hiss eləyəndə də anasını xatırladı. "Qanıq! Paraq!"
+Sürücü iti maşının üstə qaldırıb taxta layduruna bağladı. Şəhərdən çıxanda günortadan keçmişdi. İt göy üzünün belə genişliyini, yanıb soluxmuş təpələri, istidən, bürküdən, daha doğrusu, ilğımdan mərtəbə-mərtəbə olmuş Aran kəndlərini bu vaxtacan öz içindən görürmüş kimi indi ona belə tanış gəlirdi hər şey. Sonra maşının içinə uzanıb başını qollarının üstə qoydu... Çopur Məleykə əllərini yelləyə-yelləyə nəsə deyirdi, atdığı sapılca bir deyil, beş deyil, yüzlərləydi. Çopur arvadın üzü nədənsə göyə çalırdı. Haçalı ağac hardasa, lap yuxarılarda başının üstüylə gedirdi. Sonra Hacının yanmış, köhnəlmiş, xırıltılı səsi gəldi, it zirzəmidəki yerini xatırladı, yaddaşının min illər qədər uzaq olan dərinliyində qala divarları boyu iki itlə oynadığı balaca, yağışlı, günlü yamacı gördü, yaddaşının uzaqlığından Qanıq, Paraq adını eşidə-eşidə uzun-uzadı uladı... Qalxıb zingildəyə-zingildəyə dartındı. Nəsə hiss elədi, havanı iylədi. Qoyun iyi gəlirdi. Sürücü səhər "Qanıq!" deyəndə olduğu kimi qoyun iyini hiss eləyəndə də anasını xatırladı. "Qanıq! Paraq!"
 
 ...Uşağın səsi indi itin içindən gəlirdi. Uşağa çatmamış niyə boğuşdular, bəs, o itlər? Niyə bir-birin qana qərq elədilər? Onda balaca küçükdü: Ağqalaydı, Sak qalasıydı, Çənlibeldi, yoxsa Qız qalasıydı? Hansı qalaydısa dibinə sığınmışdı, hardansa bir əl uzandı, onu götürüb tumarlaya-tumarlaya harasa apardı...
 
@@ -2538,7 +2538,7 @@ Direktor dəstəyi götürən kimi:
 
 -Haley, Rəhimov gəlib, bir özünü sal yanına!
 
-İt yenə uladı. Küçədəmi gedİŞ-gəliş azalmışdı, axşama yaxın hava sərinləmişdi, ona görəydimi, ulartı bu dəfə daha aydın
+İt yenə uladı. Küçədəmi gediş-gəliş azalmışdı, axşama yaxın hava sərinləmişdi, ona görəydimi, ulartı bu dəfə daha aydın
 
 eşidildi; daşlara, divarlara, evlərə-eşiklərə hopa-hopa xeyli uzanıb, əriyib yox oldu.
 
@@ -2640,7 +2640,7 @@ Kişi də diqqətlə ona baxırdı.
 
 Məleykə yavaş-yavaş ona sarı gəldi, daxıla söykənib yaşına yaraşmayan, amma artıq qanına işləmiş, özünün olmuş bir cür ədayla gülümsədi.
 
--Bə niyə dəyişmisən belə, kökəlmisən, bordaqdaydın? - dedi Kartofsatan, sonra da gülümsədi. - Yaxşısan, yo-ox. Pazıdan verim, apar bİŞİR.
+-Bə niyə dəyişmisən belə, kökəlmisən, bordaqdaydın? - dedi Kartofsatan, sonra da gülümsədi. - Yaxşısan, yo-ox. Pazıdan verim, apar bişir.
 
 -Bu nədi satırsan? - Məleykə çuğundurun birini götürüb əlində oynatdı. - Kartofun yoxdu?
 
@@ -2686,7 +2686,7 @@ Arvadın birdən-birə rəngi dəyişdi, quruyub kişinin üzünə baxa-baxa qal
 
 Dəmir küçənin o başından əlini yellədi, bu başından su maşını çıxıb, küçəni sulaya-sulaya üzü yuxarı qalxdı. Küçənin o başından bu başınacan kim vardı, suyun sərinliyini duyub canlandı. Heç kim nə eləyirdisə onu eləmədi, yəni gedən dayandı, danışan susdu, söz-söhbətəcən yarımçıq qaldı. Şər qarışmışdı, şırnaqdan axan su maşının işığında bərq vururdu. İt də suyu canıyla hiss elədi, indi bildi ki, susuzdu, qalxıb gərnəşdi, gəlib-gedənlərə məhəl qoymadan ayaqlarını sürüyə-sürüyə ağacın dibinə göllənmiş suya sarı getdi. Suyu hələ xeyli uzaqdan, özünə-kökünə çatmamış hiss eləyən ağac başını salıb laqqıltıyla su içən iti də hiss elədi, kökü ayaqlar altında, - asfaltdan xeyli aşağılarda yığılıb açıldı.
 
-Əsər: İskəndərin oğlu yenə maşınla keçirdi, maşındakı qızın biri həmin qızdı ki, yenə ətrafda nə baş vermİŞdi, nə baş verəcəydisə hər şeyi unudub gözlərini yummuşdu, maqnitafonda türk şərqisini dinləyirdi: "dəyməz şu həyat o göz yaşlarına..."
+Əsər: İskəndərin oğlu yenə maşınla keçirdi, maşındakı qızın biri həmin qızdı ki, yenə ətrafda nə baş vermişdi, nə baş verəcəydisə hər şeyi unudub gözlərini yummuşdu, maqnitafonda türk şərqisini dinləyirdi: "dəyməz şu həyat o göz yaşlarına..."
 
 Oğlan düz su maşınının yanında dayandı, yüz cür bəzək-düzək vurulmuş tox-qırmızı rəngli maşın yan-yörədəkilərin içini, əsəblərini qazıya-qazıya yaş asfaltda sürüşüb dayandı, bir onluq çıxardıb pəncərədən su maşınının sürücüsünə sarı uzadıb yellədi:
 
@@ -2798,7 +2798,7 @@ Qızlar üzlərini döndərib hərəsi qoynundan balaca bir düyünçə çıxart
 
 -Səncəri razı salın, - dedi. - Balaş belə deyəndən sonra böyük oğlanların sıyrılmış xəncər tiyəsi kimi kəskin baxışları soyuyub yerə zilləndi...
 
-Bütün gecəni yol getdilər, işıqlaşan kimi ucu-bucağı görünməyən taxıl zəmisinin içində uşaqlı-böyüklü arxası üstə uzanıb göy üzünə baxa-baxa təzədən axşamın düşməsini gözləməyə başladılar. Balacalar elə gözləyə-gözləyə də yuxuya getdilər. Səncərlə yaşlı kİŞi yanaşı uzanmışdılar.
+Bütün gecəni yol getdilər, işıqlaşan kimi ucu-bucağı görünməyən taxıl zəmisinin içində uşaqlı-böyüklü arxası üstə uzanıb göy üzünə baxa-baxa təzədən axşamın düşməsini gözləməyə başladılar. Balacalar elə gözləyə-gözləyə də yuxuya getdilər. Səncərlə yaşlı kişi yanaşı uzanmışdılar.
 
 -Deyəsən, taxılı biçirlər axı, - qoca qulağını torpağa söykəyib, - bir sən də dinlə, - dedi.
 
@@ -2860,7 +2860,7 @@ Səncər təpələrin döşündən enib yenə qayaların arasında oturdu, öz k
 
 Amma düzü buydu ki, dünya yaranandan Səncər də ayrı-ayrı vaxtlarda ayrı-ayrı adlarla dörd kərədi şəhərin bu alatoranlığında, bu təpəliklərin arasında, həmin ələ bu daşın dibində otururdu...
 
-Birinci kərə üç min il bundan qabaq Böyük Midiya imperatorluğunun Atay adlı döyüşçüsü kimi ələ burdaca atının gözünə ox dəydi, at yerindəcə dolanıb-dolanıb şahə qalxdı. Ətəyi daşlara çırpıb özü də uçurumlardan yıxılanacan qaçdı. Dörd yan üç min il bundan qabaq necə vardısa eləcəydi, yəni heç nədə ələ bir dəyişiklik yox idi, yalnız iri, sal qayalar "quzulayıb", aşınbüşənib kiçilib daş olmuşdu, uzun yüz illiklərin axını, gedİŞi altında yellərin, sellərin əlində işlənib, yeyilib balacalaşmışdı. Araz çayının ordu aşıran vaxtıydı. Böyük Midiya ordusu Arpağın başçılığıyla üsyana qalxmış fars mehtərlərinin tərəfinə keçdi, qayıdıb yenidən Midiya üzərinə yeridi. Minlərlə midiyalı bunun necə vuruş olduğunu anlamadan özləri öz əlləriylə qırılıb döyüş meydanlarında qaldılar. Atdan yıxılıb daşlara dəymiş Atay qoşundan üzülüb ələ bu təpələrin arasındaca oturub olanları, olacaqları gözləməyə başladı...
+Birinci kərə üç min il bundan qabaq Böyük Midiya imperatorluğunun Atay adlı döyüşçüsü kimi ələ burdaca atının gözünə ox dəydi, at yerindəcə dolanıb-dolanıb şahə qalxdı. Ətəyi daşlara çırpıb özü də uçurumlardan yıxılanacan qaçdı. Dörd yan üç min il bundan qabaq necə vardısa eləcəydi, yəni heç nədə ələ bir dəyişiklik yox idi, yalnız iri, sal qayalar "quzulayıb", aşınbüşənib kiçilib daş olmuşdu, uzun yüz illiklərin axını, gedişi altında yellərin, sellərin əlində işlənib, yeyilib balacalaşmışdı. Araz çayının ordu aşıran vaxtıydı. Böyük Midiya ordusu Arpağın başçılığıyla üsyana qalxmış fars mehtərlərinin tərəfinə keçdi, qayıdıb yenidən Midiya üzərinə yeridi. Minlərlə midiyalı bunun necə vuruş olduğunu anlamadan özləri öz əlləriylə qırılıb döyüş meydanlarında qaldılar. Atdan yıxılıb daşlara dəymiş Atay qoşundan üzülüb ələ bu təpələrin arasındaca oturub olanları, olacaqları gözləməyə başladı...
 
 Bir də iki min beş yüz il sonra, yəni beş yüz il bundan qabaq Səfəvilər dövlətinin döyüşçüsü kimi Çaldıran vuruşunda yaralanıb bu qayaların arasında qaldı. Səhərin ələ bu cür alatoranlığıydı, gözlərini açdı, əvvəl heç nə yadına düşmədi, sonra başının üstünü kəsdirmiş göyümsov, ağzı qara, çaxal itini, bir az aralıda iştahasız-iştahasız ot qırpan, yəhəri dönmüş atını görəndə özünə gəldi, itini səslədi.
 
@@ -3100,7 +3100,7 @@ Buta xala üzünü döndərib Bahadura baxdı:
 
 -Halal adam var indi? Kimdi halal adam? Umbikədi bəlkə?
 
--Həə, Umbikədi, neynir ki, un alıb, çörək bİŞirib satır.
+-Həə, Umbikədi, neynir ki, un alıb, çörək bişirib satır.
 
 -Bə biz neynirik, biz də alıb satırıq daa. Niyə bizimki haram oldu. Bəlkə gedim tində durum, dilenim?!
 
@@ -3244,7 +3244,7 @@ Rüfət onun yanına uzandı. Stolüstü lampa öz dibinicə işıqlandırmışd
 
 – Kitabımnan nə alsam hamısını sənə verəcəm. Nə istəyirsən alarsan özünə.
 
-Kitabdan gələcək pulun duyğusu doğrudan da o qədər isti oldu ki, qızın gərilmİŞ əsəbləri yumşaldı, oğlanın sinəsinə qısılıb üzünü gizlətdi. Aradan nə qədər keçmişdi, özlərinin də xəbəri yox idi. Gecənin lap dərinliyindən kiminsə telefonu zəng çaldı.
+Kitabdan gələcək pulun duyğusu doğrudan da o qədər isti oldu ki, qızın gərilmiş əsəbləri yumşaldı, oğlanın sinəsinə qısılıb üzünü gizlətdi. Aradan nə qədər keçmişdi, özlərinin də xəbəri yox idi. Gecənin lap dərinliyindən kiminsə telefonu zəng çaldı.
 
 – Kələyin telefonudur, - dedi qız, "xaricə getmək" söhbəti ürəyindən yenə uğultu kimi keçdi, susub aşağıları, əslindəsə, gecənin dərinliklərini dinləməyə başladı....
 
@@ -3682,7 +3682,7 @@ Nə vaxt idi, bacısı Umbikə üzünü didə-didə ağlayıb deyirdi bu sözlə
 
 İskəndərin arvadı Nazlı Qəmərin gecə köynəyini geyib balkondan aşağı baxırdı, İskəndər qorxu içində oturub əlini telefonun üstə qoymuşdu. Nazlı başını qapıdan içəri salıb:
 
--Yandırır məni, - dedi, - bİŞİRƏM, allergiyam qalxacaq yenə! - Şişib əyİŞ-üyüş olmuş sir-sifəti gözlərinin qabağına gəldi.
+-Yandırır məni, - dedi, - bişirəm, allergiyam qalxacaq yenə! - Şişib əyiş-üyüş olmuş sir-sifəti gözlərinin qabağına gəldi.
 
 İskəndər qolundan yapışıb içəri çəkdi:
 
@@ -4056,7 +4056,7 @@ Rüfətin üzü-gözü qırış-qırış olmuşdu, bayaqdan ağaca söykənib ta
 
 -Başınıza dönüm, ay camaat, bunun qazancına baxın. Oğul böyütmədi, qız böyütmədi, görün nəyin yiyəsi oldu, saxlayıncına baxın, yığdığına baxın! - Pul kitabçasını, doğrudan da, murdar bir şeymiş kimi barmağının ucuyla bir küncündən yapışıb yuxarı qaldırdı. - Bunnan ötrü özünü əskik elədi, sonsuz bacım, yazıq bacım!
 
-Kişilərin, oğlanların çoxu Məleykəni xatırlayırdılar bayaqdan. Milisioner pəncərədən bayıra baxa-baxa yadına salmağa çalışırdı ki, axırıncı kərə nə vaxt idi gəlmİŞdi bu evə. Nə vaxtdısa, axşamdandı.
+Kişilərin, oğlanların çoxu Məleykəni xatırlayırdılar bayaqdan. Milisioner pəncərədən bayıra baxa-baxa yadına salmağa çalışırdı ki, axırıncı kərə nə vaxt idi gəlmişdi bu evə. Nə vaxtdısa, axşamdandı.
 
 -Bağlama gəlib yenə həyətə, - dedi, divanda oturdu. - Özü də deyillər sən gətirmiSən.
 

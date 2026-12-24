@@ -25,7 +25,7 @@ Ki, Musa söylər idi bər-səri-Tur.
 Sənin eşqində, ey Leylisifətli
 Ki, Məcnun olmuşam aləmdə məşhur.
 
-Çü Isa nöh fələk çərxinə çıxdım,
+Çü İsa nöh fələk çərxinə çıxdım,
 Cahanı sərtasər gördüm pür əz nur.
 
 Nəsiminin cahanda yarı sənsən

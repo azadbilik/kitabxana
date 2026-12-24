@@ -39,7 +39,7 @@ mülkədar, otuz beş yaşında
 
 Aşıq Cəfər – saz aşığı
 
-Iskəndərzadə – dairə icraiyyə komitəsi sədri
+İskəndərzadə – dairə icraiyyə komitəsi sədri
 
 MirzəSəməd – katib
 

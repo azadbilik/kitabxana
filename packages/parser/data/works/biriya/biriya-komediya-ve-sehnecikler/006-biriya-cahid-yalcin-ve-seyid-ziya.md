@@ -12,7 +12,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=189179&pno=168'
 status: DRAFT
 ---
 Yalçın deyir:
-Iştə bax, mister Ziya, illər boyu etdim təlaş,
+İştə bax, mister Ziya, illər boyu etdim təlaş,
 Min şükürlər aqibət, buldum sənin tək arkadaş.
 Bir zaman sadiq qul oldum qəlbdən almanlara,
 Görmədim, çıxdım müxalif düz gedən cəryanlara,

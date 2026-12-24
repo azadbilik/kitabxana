@@ -151,7 +151,7 @@ Vəli doğru fikr eylə ey namidar,
 
 Verərmi bu vaqiyə sənə ixtiyar.
 
-Ki, tərk edəsən xaki-Iranı sən.
+Ki, tərk edəsən xaki-İranı sən.
 
 Qala xari-sərgəştə əhli-vətən.
 

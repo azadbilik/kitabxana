@@ -126,7 +126,7 @@ Er məni. Ay xan, Qurbanın olum, məni balalarının başına pırlandır. Hər
 
 **Bədəl**. Aç görüm nə alıbsan. (Erməni qorxa-qorxa xurcunun açır.) Elə bu?
 
-Er məni. Bə nə olar, başına dönüm? Mənim də gücüm buna çatır. Elə bunu al, məni boşla gedim. Istəmirəm, qızımı cehizsiz də yola salaram.
+Er məni. Bə nə olar, başına dönüm? Mənim də gücüm buna çatır. Elə bunu al, məni boşla gedim. İstəmirəm, qızımı cehizsiz də yola salaram.
 
 **Bədəl**. Bu azdır, ay kirvə, bununla toy olmaz. (Çıxarıb pul verir.) Al bu beş qızılı, qayıt bazara, bir az da parçadan-zaddan al apar. Qızına əməlli toy elə.
 
@@ -148,7 +148,7 @@ Er məni. Bə nə olar, başına dönüm? Mənim də gücüm buna çatır. Elə 
 
 Er məni (gedə-gedə). Hər bazar günü sağa dua eləyəcəyəm.
 
-**Bədəl**. Get, nə qədər kefİndir dua elə.
+**Bədəl**. Get, nə qədər kefindir dua elə.
 
 *Erməni gedir. Abdulla xan iki nəfərlə daxil olur.*
 
@@ -233,7 +233,7 @@ kasıbçılığımızla məşğul olarıq.
 
 **Bədəl**. Bəh!.. Bəh!.. Nə gözəl qonaqlarımız gəlirlər! Bu böyüklükdə qurbanları hardan ovladınız?
 
-**Səfi**. Doğrusu, axır günlərdə biz sənin üzünə baxa bilmirik. Səni bikef gördükcə ürəyimiz qana dönürdü. Axır fikirləşdik ki, gedib buna bir yaxşı peşkəş gətirək, bəlkə kefi açıla. Gecə, xəlvət gedib girdik kəndə. Uşaqlardan bir neçə nəfər götürüb, gedib Mirzə İsmayılın yatdığı yerdə ağzını bərk bağlayıb, evindən çıxarıb çəkdik xanlıq dəyirmana. Orada qoyub, getdik Rəcəb kəndxudanın üstünə. Birbaş girdik evinə, “kimsən” deyib, qalxan kimi iki tərəfdən tüfəngi dayadıq qabırğasına. Səsini orada kəsdi. Onu da apardıq dəyirmana. Orada hər ikisinin qollarını qıs-qıvraq bağlayıb gətirdik qulluğuna. Bundan sonra bunların ixtiyarı sənin əlindədir. Istərsən öldür, istərsən dirilt.
+**Səfi**. Doğrusu, axır günlərdə biz sənin üzünə baxa bilmirik. Səni bikef gördükcə ürəyimiz qana dönürdü. Axır fikirləşdik ki, gedib buna bir yaxşı peşkəş gətirək, bəlkə kefi açıla. Gecə, xəlvət gedib girdik kəndə. Uşaqlardan bir neçə nəfər götürüb, gedib Mirzə İsmayılın yatdığı yerdə ağzını bərk bağlayıb, evindən çıxarıb çəkdik xanlıq dəyirmana. Orada qoyub, getdik Rəcəb kəndxudanın üstünə. Birbaş girdik evinə, “kimsən” deyib, qalxan kimi iki tərəfdən tüfəngi dayadıq qabırğasına. Səsini orada kəsdi. Onu da apardıq dəyirmana. Orada hər ikisinin qollarını qıs-qıvraq bağlayıb gətirdik qulluğuna. Bundan sonra bunların ixtiyarı sənin əlindədir. İstərsən öldür, istərsən dirilt.
 
 **Bədəl**. Çox razı oldum sizdən, qardaşlar. Belə qulluğa candan keçmək
 
@@ -259,7 +259,7 @@ deyərlər. Həqiqət, dəyərli peşkəş gətiribsiniz. (Mirzə İsmayıla) Mi
 
 **Qurban**, Bədəl. Mənim balalarımı yetim qoyma.
 
-**Bədəl**. Sən özün az balalar yetim qoymayıbsan. Sürüyün bunu buradan! (Rəcəb kəndxudanı sürüyüb aparırlar.) Mirzə Ismayıl, İmdi sənin axır sözün nədir?
+**Bədəl**. Sən özün az balalar yetim qoymayıbsan. Sürüyün bunu buradan! (Rəcəb kəndxudanı sürüyüb aparırlar.) Mirzə İsmayıl, İmdi sənin axır sözün nədir?
 
 **Mirzə İsmayıl**. Mənim bir sözüm yoxdur. Mənim ixtiyarım sənin əlindədir. Öldürmək, ya bağışlamaq səninlədir. (İki güllə səsi gəlir.) Xahiş elərsən, sənin yanında qalıb, sədaqətlə xidmət elərəm. Sənə bir savadlı adam lazımdır... Rəcəb kənxudanı aparanlar qayıdırlar.
 
@@ -271,13 +271,13 @@ deyərlər. Həqiqət, dəyərli peşkəş gətiribsiniz. (Mirzə İsmayıla) Mi
 
 **Qarovul**. Yuxarıdan bir nəfər atlı, tərkində bir qız, çaparaq buraya gəlir.
 
-**Bədəl**. Yəqin hər kəs isə, qız götürüb qaçıb, bizə pənahlanmağa gəlir, qoy gəlsin görək. (İki güllə atılır.) Bəli, Mirzə Ismayıl da təşrif apardı. İmdi növbət Pərviz xanındır. Qardaşlar, doğrudur, hər yerdə məni igid söyləyirlər, amma İndiyədək heç kəsin nə malına və nə canına qəsd eləməmişəm. Yanımda toyuq başı kəsiləndə üzümü kənara tutmuşam. Amma bu məlunların ölümü mənə ləzzət verir. Qaçaqlardan biri. Niyə, bir oymağın adamları deyilikmi? Səni kim tanımır?
+**Bədəl**. Yəqin hər kəs isə, qız götürüb qaçıb, bizə pənahlanmağa gəlir, qoy gəlsin görək. (İki güllə atılır.) Bəli, Mirzə İsmayıl da təşrif apardı. İmdi növbət Pərviz xanındır. Qardaşlar, doğrudur, hər yerdə məni igid söyləyirlər, amma İndiyədək heç kəsin nə malına və nə canına qəsd eləməmişəm. Yanımda toyuq başı kəsiləndə üzümü kənara tutmuşam. Amma bu məlunların ölümü mənə ləzzət verir. Qaçaqlardan biri. Niyə, bir oymağın adamları deyilikmi? Səni kim tanımır?
 
 *Rəşid, yanında Gülsənəm, daxil olur.*
 
 **Gülsənəm**. Ölümüm ayağının altında olsun, ay qardaş! Yüz şükürlər olsun ki, səni gəlib sağ-salamat tapdım. (Özünü Bədəlin üstünə atır.)
 
-**Bədəl** (onu qucaqlayır). Əziz bacım, xoş gəldin. Daha mənim bir qeydim qalmadı. Bəs bu səni gətirən oğlan kİmdir?
+**Bədəl** (onu qucaqlayır). Əziz bacım, xoş gəldin. Daha mənim bir qeydim qalmadı. Bəs bu səni gətirən oğlan kimdir?
 
 Rəşid. Mən Pərviz xanın pişxidmətlərindənəm. Adım Rəşiddir. Bu qızı gətirdilər xanın evinə. Baxdım ki, hərəmlər bunu, gözəlliyinə görə, öldürəcəklər. Doğrusu, mən özüm kəndli balasıyam, bir kəndli qızının mənim gözümün qabağında öldürülməsini namusum götürmədi. Bunu qapıda görüb dedim, bacı, sən buradan qaçmasan, səni öldürəcəklər. Gəl mən səni qaçırım. Qız razı oldu. Pərviz xanın atlarının bir yaxşısını yəhərləyib, minib, bunu da tərkimə alıb qaçdım. Hara qaçdığımı özüm də bilmirdim. Kəndbəkənd gəzib orada, burada gizləndik. Sonra sənin Rəhim xanın yanından yoldaşlarınla qaçdığın xəbəri yayıldı. Bu ağlayıb özünü öldürdü ki, gərək məni qardaşıma yetirəsən. Budur, mən də gətirdim.
 

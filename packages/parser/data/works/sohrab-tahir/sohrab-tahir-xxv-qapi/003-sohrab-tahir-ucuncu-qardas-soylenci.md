@@ -14,7 +14,7 @@ status: DRAFT
 Üç Ay keçdi, yoxa çıxdı Eldəbir,
 İş götürdün sona çatdır işini.
 Atı çapdı getdi uzaq Batıya,
-Iş götürdün sona çatdır işini.
+İş götürdün sona çatdır işini.
 
 Balasqeldə kəsdi Alpis yolunu,
 O yağdırdı üzərinə dolunu,

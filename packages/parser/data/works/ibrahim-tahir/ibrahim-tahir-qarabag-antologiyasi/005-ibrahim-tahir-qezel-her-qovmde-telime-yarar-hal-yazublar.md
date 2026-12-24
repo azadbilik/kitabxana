@@ -12,7 +12,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=928801&pno=488'
 status: DRAFT
 ---
 Hər qövmdə təlimə yarar hal yazublar,
-Islamidə ancaq hamıdan dal yazublar.
+İslamidə ancaq hamıdan dal yazublar.
 
 Tovsi ticarət yaraşur, ömr eylə ziyadə,
 Guya bizi də anlara həmmal yazublar.

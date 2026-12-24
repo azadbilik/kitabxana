@@ -19,7 +19,7 @@ Qurbanın ola bilsəm…
 
 Yenə yaşlar göründü o dalğın gözlərində,
 Bir qurbanmı gedən var o buz dənizlərində?
-Illər boyu bir bahar görməyən düzlərində,
+İllər boyu bir bahar görməyən düzlərində,
 Gül kimi açılsam da, gül kimi sola bilsəm,
 Mən sənin ola bilsəm…
 

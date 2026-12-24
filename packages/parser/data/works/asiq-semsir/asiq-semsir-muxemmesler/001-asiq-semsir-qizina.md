@@ -28,4 +28,4 @@ Olum qurban, sədəqəsi bircə canım var, qızına.
 Ziyalı mahi-taban, üzü qəmər üzdü onun,
 Qəzəbi payız gecəsi, kərəmi gündüzdü onun,
 Şəmşirəm, inanmışam, sözü doğru, düzdü onun,
-Möhkəm ola vəfasına, vermİŞəm ilqar qızına.
+Möhkəm ola vəfasına, vermişəm ilqar qızına.

@@ -117,7 +117,7 @@ Qapıdan çıxanda Müseyib xəbərdarlıq etdi:
 
 – Yaxşı...
 
-Qürbətin başdaşı qara polietilenə bükülmüşdü. Sonra da qırmızı bəylik yorğanına – dünən gedəndə Minarə gətirib vermİŞdi. Müseyib aralanandan sonra Səməndər gördü ki, arvadı, oğlu, qızları başdaşına tərəf yönəldilər. Anladı. Ürəklərini boşaltmalıydılar. Desəydi ki, özünüzü öldürməyin, ağlamaqla geri qaytarmayacaqsız haa... – yersiz olacaqdı. Qoy ürəklərini boşaltsınlar. O da yol aldı bağçaya sarı, ağacların altına tərəf.
+Qürbətin başdaşı qara polietilenə bükülmüşdü. Sonra da qırmızı bəylik yorğanına – dünən gedəndə Minarə gətirib vermişdi. Müseyib aralanandan sonra Səməndər gördü ki, arvadı, oğlu, qızları başdaşına tərəf yönəldilər. Anladı. Ürəklərini boşaltmalıydılar. Desəydi ki, özünüzü öldürməyin, ağlamaqla geri qaytarmayacaqsız haa... – yersiz olacaqdı. Qoy ürəklərini boşaltsınlar. O da yol aldı bağçaya sarı, ağacların altına tərəf.
 
 Minarə başdaşının örtüyünü çətinliklə olsa da dartıb çıxartdı, qardaşının üz-gözündən öpdü, dönədönə üzünü qabarıq barelyefinə sürtdü, ürəyi soyumadı. Əlləri ilə Qürbətin yanaqlarını, alnını, burnunu oxşadı. Yox, balam, Allah tərəfi usta Ağabala bu dəfə də Qürbəti “diriltmişdi”.
 
@@ -178,7 +178,7 @@ Cürbəcür, dadlı yeməklər mis qazanlardan "gəl-gəl" deyir, günortadan ge
 – Ə, apar o yana o donqili hökumət araqlarını – sən adı batmış Samvelin çəkdiyi tut arağından, qapazaltı elədiyimiz Arakelin zoğal arağından, Siranuşun bal kimi şərabından gətir, əgər kimdəsə qalıbsa, insaf edin, əə!
 Şadlıq evində elə bil restorandasan, sərbəst ola bilmirsən. Bapbalaca bir salon. Nə düz-əməlli "Yallı" oynamaq olur, nə qollarını açıb ayaqdan-başa, baş-dan-ayağa süzmək. Uşaqlara nə qədər demək olar sakit oturun? Ə, uşaq nədi, sakit otur nədi? Yazıqlar elə bil qəfəsə salınıblar... Bircə ortalıq səngisəydi, xeyir işi qurtarardıq. Dünyaya etibar yoxdur. Özü də bizim bu indiki dünyaya.
 
-Yəhya kişi bir də onda ayıldı ki, lələ köçüb, yurdu qalıb. Gözünə bir dənə də olsun heyvan dəymədi. Özünü o ki var asdı-kəsdi, qınadı. Çox fikir-xəyala cumub, gönü suya vermİŞdi. Əlindəki dəyənəklə enişaşağı yüyürdü.
+Yəhya kişi bir də onda ayıldı ki, lələ köçüb, yurdu qalıb. Gözünə bir dənə də olsun heyvan dəymədi. Özünü o ki var asdı-kəsdi, qınadı. Çox fikir-xəyala cumub, gönü suya vermişdi. Əlindəki dəyənəklə enişaşağı yüyürdü.
 
 Ermənilər yaşayan Ağcakəndlə azərbaycanlı kəndi Sirik arasında ta qədimdən şərikli örüş vardı. Ara qarışandan sonra həmin örüşə heç kim mal-qara salmırdı. Hər iki tərəf ehtiyatlanırdı. Örüş nə vaxtdı ki, xam qalmışdı. Buğum-buğum otlar, şirəli çəmənliklər, heyvan bir yana, adamları da tamahsılandırırdı. “Ay nə otarardım heyvanları burda!.. Axşama nağdı hər biri iki vedrə süd verər”. Heyvanlar bunu adamlardan daha yaxşı anladıqlarından özlərini toxumuşdular həmin yerə.
 
@@ -278,9 +278,9 @@ Avetis qızışmışdı. Yarı azərbaycanca, yarı ermənicə bağıra-bağıra
 
 – Turki şandığa! Biz adamıq. Adam olmayan sizlərsiz. Həmişə başımıza bəla olmusuz. İllər uzunu bizləri qapınızda işlətmisiz, evlərinizi tikmişik, qapı-pəncərələrinizi düzəltmişik, kəhrizlərinizi qazmışıq. Ən gözəl qızlarımızı əlimizdən alıb basmarlayıb aparmısınız, özümüz şişə-şişə qalmışıq. Daha bəsdir. Tarix boyu bizə etdiyiniz zülm zülmləri yüz yux qat, min qat özünüzə qaytaracağıq. Daha tək deyilik. Sizdən də, Türkiyədən də qorxmuruq. Tarix bizə şans yaradıb. Gərək sizin hamınızın kökünüzü kəsək ki, gələcək nəsillərimiz rahat yaşasınlar.
 
-Yerevandan gələn saqqallılardan biri avtomatı hərləyib Yəhya kİŞini vurmaq istədi, Avetis qoymadı. – Dedim axı, oğlu kənddə nüfuzlu adamdır. Atasının ölümünü eşitsə, gözləri qızar, üstümüzə gəlib hamımızı qırarlar. Onsuz da bəhanə axtarırlar. Qıcıqlandırmaq lazımdı deyil. Türk Türkləri tanımırsız? Baxaq görək nə ilə dəyişirik.
+Yerevandan gələn saqqallılardan biri avtomatı hərləyib Yəhya kişini vurmaq istədi, Avetis qoymadı. – Dedim axı, oğlu kənddə nüfuzlu adamdır. Atasının ölümünü eşitsə, gözləri qızar, üstümüzə gəlib hamımızı qırarlar. Onsuz da bəhanə axtarırlar. Qıcıqlandırmaq lazımdı deyil. Türk Türkləri tanımırsız? Baxaq görək nə ilə dəyişirik.
 
-Yəhya kİŞi xatadan qurtulduğunu hiss edib nəfəs dərdi. Yoox, bir cəm tapıb qaçmaq lazımdır. Qansız uşağının hər an gözü dönə bilər. Gör necə dəyişiblər. Hər dəfə üstümə qaçıb qucağıma atılan uşaq indi quldurun yekəsi olub. Dədəsindən çox, o mənim xətrimi istəyirdi.
+Yəhya kişi xatadan qurtulduğunu hiss edib nəfəs dərdi. Yoox, bir cəm tapıb qaçmaq lazımdır. Qansız uşağının hər an gözü dönə bilər. Gör necə dəyişiblər. Hər dəfə üstümə qaçıb qucağıma atılan uşaq indi quldurun yekəsi olub. Dədəsindən çox, o mənim xətrimi istəyirdi.
 
 Günortadan keçmişdi. Qollarını aça bilsəydi... Dartındı, vurnuxdu... baxışları ilə künc-bucağı axtardı, qollarını oynatdı, kəndir biləklərini göynətdi. Sürünə-sürünə qapıya yaxınlaşdı. Qapının arxasına iri lay dəmir söykəmişdilər, iki lafet təkəri dayamışdılar, xeyli dəmir-dümür tökmüşdülər. Taxta qapının arasından gözünü qıyıb baxdı ki, görsün bəlkə kök- --- nə tanışlarından birinə rast gəldi, haraylayıb desin ki, ayə, məssəbiniz olsun, açın buraxın məni, çıxım gedim evimə. Az qaldı gözü tökülsün; dayaq kimi o biri üzdən bərkidilən dəmirin bir ucu taxta qapının arasından içəri girmişdi. Qaranlıq olduğundan ucu iti tiyəni seçə bilməmişdi. Vaxtlı tərpəndi, yoxsa gözü töküləcəkdi. Qaşının altı azca çərtilmişdi, deyəsən, qanamışdı. Lənət şeytana! “Yaxşı qurtardım. Hansı yaxşılığımsa ovsanata düşdü”.
 
@@ -491,7 +491,7 @@ Gün yavaş-yavaş axşama tərəf əyilirdi. Kölgələr böyüyürdü. Kövş�
 
 üstündəydi. Küçənin başından ayağınacan cürbəcür xörəklərin ətri bir-birinə qarışmışdı.
 
-Birinci Minarə gördü. – Ay Allah, qardaşıma qurban olum, gəldi, – deyib onun qabağına yüyürdü. Ardınca da o biriləri. Səməndər evdə yoxuydu. Getmişdi birliyin həyətinə ki, görsün təzə xəbərdən-zaddan nə var. Çoxdandı kəndə söz vermİŞdilər ki, onlara iki tank verəcəklər. Verəcəklər deyəndə ki, camaat pul yığıb Gəncədə Şərbəkin diviziyasından alacaqdılar. Pullar da çoxdan yığılmışdı. Kəndə sudan, havadan, çörəkdən daha vacib iki tank idi. Təngə minib arxayın-arxayın “pozisiya”ları gəzmək, ermənilərin gizləndikləri səngərləri dəqiqləşdirmək daha asan olardı. Düzdü, qranatomyotla vurulmaq qorxusu da vardı, amma bu, bəxtəbəxt bir şey idi, bu riski qəbul edirdilər.
+Birinci Minarə gördü. – Ay Allah, qardaşıma qurban olum, gəldi, – deyib onun qabağına yüyürdü. Ardınca da o biriləri. Səməndər evdə yoxuydu. Getmişdi birliyin həyətinə ki, görsün təzə xəbərdən-zaddan nə var. Çoxdandı kəndə söz vermişdilər ki, onlara iki tank verəcəklər. Verəcəklər deyəndə ki, camaat pul yığıb Gəncədə Şərbəkin diviziyasından alacaqdılar. Pullar da çoxdan yığılmışdı. Kəndə sudan, havadan, çörəkdən daha vacib iki tank idi. Təngə minib arxayın-arxayın “pozisiya”ları gəzmək, ermənilərin gizləndikləri səngərləri dəqiqləşdirmək daha asan olardı. Düzdü, qranatomyotla vurulmaq qorxusu da vardı, amma bu, bəxtəbəxt bir şey idi, bu riski qəbul edirdilər.
 
 Yaxşı ki, Nübar bişmiş kündələri təndirdən çıxarıb dəstərxanın üstünə sərmişdi. Yoxsa bu öpüşmə, qucaqlaşma, Qürbətin yaxasından sallaşma çörəkləri yandırıb bada verərdi.
 
@@ -562,7 +562,7 @@ Hadisənin mahiyyətini biləndə hamı sarsıldı. Daha mübahisə yeri deyildi
 – Ara, neylayax, minaya düşüplər daa. Biz öldürməmişik ki...
 Dişləri bağırsaqlarını kəsə-kəsə aralanmışdılar.
 Ən dəhşətli hadisə qarşıda idi. Bütün kənd yığışıb şəhidlərini gözləyirdi. Ölüm-itimə hamı hazır idi. Camaat hər an bəd xəbər gələcəyinə özünü çoxdan hazırlamışdı. Amma müsibət burasındaydı ki, bütöv meyit yox idi. Cənazələrin qolunu, qıçını, başını necə müəyyənləşdirib tabuta qoyacaqdılar?
-Kəndin girəcəyində arvadlar üz-gözlərini cırıb, saçlarını yelə verirdilər. Kişilər nə qədər özlərini tox tutmağa çalışsalar da, səssiz göz yaşları durmadan axırdı. Ağlamırdılar, amma yana-yana inildəyirdilər. Baş vermİŞ faciəni düz-əməlli qanmayan xırda uşaqlar da valideynlərinə baxıb şivən qoparırdılar. Neçə ana bayılıb düzə sərilmişdi. Oğlanları kəşfiyyata getməyib kənddə qalanların anaları onların üzünə su vurur, başlarını qaldırıb dizlərinin üstünə qoyaraq ağı deyirdilər.
+Kəndin girəcəyində arvadlar üz-gözlərini cırıb, saçlarını yelə verirdilər. Kişilər nə qədər özlərini tox tutmağa çalışsalar da, səssiz göz yaşları durmadan axırdı. Ağlamırdılar, amma yana-yana inildəyirdilər. Baş vermiş faciəni düz-əməlli qanmayan xırda uşaqlar da valideynlərinə baxıb şivən qoparırdılar. Neçə ana bayılıb düzə sərilmişdi. Oğlanları kəşfiyyata getməyib kənddə qalanların anaları onların üzünə su vurur, başlarını qaldırıb dizlərinin üstünə qoyaraq ağı deyirdilər.
 
 ...İki maşın mərəkəyə yaxınlaşdı. Hərbi paltarlı bir polkovnik, çiyinlərində sanki dünyanın yükü varmış kimi, ikiqat əyilmiş halda ağır-ağır maşından endi, tərəddüdlə yığnağa nəzər salıb kişilərə yaxınlaşdı. Kəndin rəhbər işçilərini, ağsaqqallarını soruşdu. Onları başına cəm edib kənara çəkildi.
 
@@ -1091,7 +1091,7 @@ Məktəb yaşlı uşaqların əynində əcnəbi sözlər yazılmış köynəklə
 
 Səlahət ağlagəlməz bir mənzərəylə rastlaşmışdı... Onu birinci olaraq atası gördü. Kişi yəqin aralığa çıxırdı. Günortadan sonraydı. Yəqin həyətdə qurdalanıb, allahverəndən naharını edib, o da başqaları kimi yola-asfalta çıxacaqdı. Bu artıq bekar adamlar üçün bir qaydaya dönmüşdü. Kim əlli tərpənib bir budkadan-zaddan qaralıb özünə gün ağlamışdısa, işi xod gedirdi, dolanışığın yolunu tapmışdı. Qalanları da onların başına yığışıb gəlib-gedənlərə tamaşa edirdilər. Bəziləri ilə hətta salamlaşır, mehribancasına arabir zarafatlaşırdılar da. İmişlinin bütün vəzifəli və imkanlı adamlarının maşınlarını əzbərdən tanıyırdılar. Onlar tez-tez Cəbrayılın məsul şəxsləri ilə gəlib, onlara baş çəkir, ehtiyacları ilə maraqlanıb əllərindən gələn köməyi edirdilər. Beləcə həftələr, aylar ötürdü. Torpaqların alınması məsələsi isə uzanırdı. Minsk qrupu – tısbağa qrupu – (qaçqınların təzə ifadələrindən idi) yerində sayırdı.
 
-Ələşəndən-küləşəndən düzəldilmiş darvazanı Səməndər kİŞi itələyib həyətdən çıxmaq istəyirdi, darvaza isə dirənirdi. Səməndər kİŞi yenə cəhd elədi, darvaza yenə üzə durdu. Çox açılıb-örtüldüyündən təpənin simi qırılıb düşmüşdü, tapan boşalıb torpağa dirənirdi, itələyəndə yay kimi təzədən geri qanrılırdı, təpəni qaldırmaq lazım idi. Elə darvazanın üstündən qucaqlaşdılar:
+Ələşəndən-küləşəndən düzəldilmiş darvazanı Səməndər kişi itələyib həyətdən çıxmaq istəyirdi, darvaza isə dirənirdi. Səməndər kişi yenə cəhd elədi, darvaza yenə üzə durdu. Çox açılıb-örtüldüyündən təpənin simi qırılıb düşmüşdü, tapan boşalıb torpağa dirənirdi, itələyəndə yay kimi təzədən geri qanrılırdı, təpəni qaldırmaq lazım idi. Elə darvazanın üstündən qucaqlaşdılar:
 
 – Gəldin, oğul? Belimin dirəyi, qurtarıb gəldin?
 Səlahəti qəhər boğdu:
@@ -1202,7 +1202,7 @@ Kimsə dəmir qumqumanın qapağını açıb ona yaxınlaşdı. Həkim əlini qa
 
 Hamı rahat nəfəs aldı. Yaşayacaq! Allahın yazığı gəldi. Buna da şükür.
 
-Səlahəti tərxis edib evə göndərmişdilər. Mükafatını da vermİŞdilər: “İgidliyə görə” medalı. Əvvəlki canı qalmamışdı. Başı, qulağı küylə doluydu. Yadında qalan zərblə yerə çırpılmağıydı. Ayaq üstə çox dura bilmirdi: ya uzanırdı, ya da otururdu. Onun gəlişini sonsuz istəklə gözləyən ailəsi – Yox ee, Allaha şükür, sağ-salamat gəldi, bəsimizdi, neynək, – ürəkdən şükür eləyib, çox xoşnud olurdular. – Gözlədikləri arzuya çatmışdılar… Səlahət də bir bu budka aça, kabab bişirib» yoldan gəlib-gedənlərə sata bilərdi. “Bizim ailəyə qarğış olunub, nədi? Əlimizi pişik yeməyib ha? … Birindən bacarıqsız olsaq da, beşindən irəliyik. Amma… Bizi nə çox imtahana çəkirsən, pəvərdigara? Bircə bunu bilsəydim". Nübar başını qaldırıb intəhasız səmaya baxır, baxır... bir cavab almayıb daha da pərişan olurdu. Yenə təsəllini şirin xəyallara dalmaqda görərdi.
+Səlahəti tərxis edib evə göndərmişdilər. Mükafatını da vermişdilər: “İgidliyə görə” medalı. Əvvəlki canı qalmamışdı. Başı, qulağı küylə doluydu. Yadında qalan zərblə yerə çırpılmağıydı. Ayaq üstə çox dura bilmirdi: ya uzanırdı, ya da otururdu. Onun gəlişini sonsuz istəklə gözləyən ailəsi – Yox ee, Allaha şükür, sağ-salamat gəldi, bəsimizdi, neynək, – ürəkdən şükür eləyib, çox xoşnud olurdular. – Gözlədikləri arzuya çatmışdılar… Səlahət də bir bu budka aça, kabab bişirib» yoldan gəlib-gedənlərə sata bilərdi. “Bizim ailəyə qarğış olunub, nədi? Əlimizi pişik yeməyib ha? … Birindən bacarıqsız olsaq da, beşindən irəliyik. Amma… Bizi nə çox imtahana çəkirsən, pəvərdigara? Bircə bunu bilsəydim". Nübar başını qaldırıb intəhasız səmaya baxır, baxır... bir cavab almayıb daha da pərişan olurdu. Yenə təsəllini şirin xəyallara dalmaqda görərdi.
 
 "Lazım olan şeyləri evdə özümüz hazırlayarıq: əti doğrayarıq, göy-göyərtini təmizləyərik, lavaş bişirərik, İmişdililər demişkən, talaşka yığarıq manqal üçün, Camal da buyruqçuluq edər, bütün işlər yavaş-yavaş yoluna düşər. Özün bizə kömək ol, ay Allah!"
 
@@ -1310,7 +1310,7 @@ Bir axşam çağı övladlarının evdə olmadığını görüb Nübarı yanına
 
 Nübar yenə səksəndi. “Bu kişidən gör nə sözlər çıxır e!” Elə bil ürəyini oxudu. Əmin etmək üçün Səməndərin sözünün üstünü götürdü. – Nətəər olmalıdı ki... Bir can döyülükmü... Yoxsa, ora-bura ləlik olub, yox vaxtı təzə başdaşı düzəltdirəcəksən?
 
-Səməndər gözlərini yumub zarımışdı. Ağrıları şiddətlənmişdi. İllətini bilirdi. Bu xəstəliyin onu aparacağını anlamışdı. Səlahətin sınıq görkəmi kişini neçə yerindən çilik-çilik eləmişdi. Götürə bilmirdi. Tez ölüb bu xəcalətdən qurtulmaq istəyirdi. Onsuz da əsas arzusuna çatmışdı. Evi tikib ailəsinə təhvil vermİŞdi. Onları çöldə qoymamışdı. Dalınca heç kim söyməyəcəkdi. Rahat gedə bilərdi.
+Səməndər gözlərini yumub zarımışdı. Ağrıları şiddətlənmişdi. İllətini bilirdi. Bu xəstəliyin onu aparacağını anlamışdı. Səlahətin sınıq görkəmi kişini neçə yerindən çilik-çilik eləmişdi. Götürə bilmirdi. Tez ölüb bu xəcalətdən qurtulmaq istəyirdi. Onsuz da əsas arzusuna çatmışdı. Evi tikib ailəsinə təhvil vermişdi. Onları çöldə qoymamışdı. Dalınca heç kim söyməyəcəkdi. Rahat gedə bilərdi.
 
 Həyət-baca gül kimiydi. Sirkdə düşmən əlində inildəyən əziz-girami həyətləri də beləydi. İndi hiss edirdilər ki, bir vaxt əsl cənnətdə yaşayıblar, amma xəbərləri olmayıb. Evlərini xatırlayıb burada da ca-nı-dildən çalışırdılar. Həyətin künc-bucağında gül kolları əkmişdilər, bəzilərini xırda dibçəklərdə basdırmışdılar. Su sarıdan bəxtləri gətirmişdi, qonşu-dan su çəkmişdilər, suyu kanalizasiyaya axıdırdılar. Ona görə də təmizlik qaydasındaydı. Alababat bir hamam da quraşdırmışdılar. Əvvəllər tez-tez çimirdilər, tarçıxlarını götürürdülər, dəyişəklərini – köhnə də olsa tez-tez yuyurdular, çünki isti su vardı. Belə-belə, problemləri yoluna düşürdü, amma hökumət-dən, beynəlxalq təşkilatlardan aldıqları yardımlarla dolanmaq olmurdu, yenə də ailədən heç kim işləmir-di, əlavə qazanc olmadığından günləri yarıac-yarıtox ötürürdülər. Yenə də o qədər camaatın içində ən qarğanmış, ən bəxtsiz ailə onlar idi…
 

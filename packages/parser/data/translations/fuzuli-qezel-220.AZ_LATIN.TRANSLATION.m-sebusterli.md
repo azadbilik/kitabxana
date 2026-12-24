@@ -24,7 +24,7 @@ Rəqib öldükdə mən zövq etmərəm, qorxum budur, çünki
 Ölüm xaki-rəh olduqda tuta bir də o damani.
 
 Nəzər qılmaz mənə ta çırpınır son dəfə bu könlüm,
-Inanmışdır, olub qəlbim əsiri-çeşmi-fəttani.
+İnanmışdır, olub qəlbim əsiri-çeşmi-fəttani.
 
 Nə təkcə bir mənəm can vermişəm, ey gül, ayağında,
 Belə olmuş bütün aşiqlərin möhnətli payani.

@@ -94,7 +94,7 @@ Qoy bir qayanın başına çıxım, görüm gəlib-gedən varmı? (Çıxır qaya
 
 **Qurban**. Ay çoban, axır mən də o qarının toruna düşmüşəm.
 
-**Çoban**. Gör qaçıb qurtara bilərsənmi? Yoxsa bura sənin qəbrİndir.
+**Çoban**. Gör qaçıb qurtara bilərsənmi? Yoxsa bura sənin qəbrindir.
 
 **Qurban** (iztirabla). Mən haraya qaçım?
 
@@ -188,7 +188,7 @@ Qurbanı nə tövr gətirdin?
 
 **Şamamcadu**. Bəli, bu da bizim qulluğumuzun əvəzi.
 
-**Pəricadu**. Di yaxşı, çəkil cəhənnəmə gözümün qabağından! Hələ burada oturub bir üç gün də yanşaq it kimi hürəcək. Oğlana bir belə zəhməti çəkdirməyi bəs deyil, üç qana bais olduğu bəs deyil, danışır da. Itil!..
+**Pəricadu**. Di yaxşı, çəkil cəhənnəmə gözümün qabağından! Hələ burada oturub bir üç gün də yanşaq it kimi hürəcək. Oğlana bir belə zəhməti çəkdirməyi bəs deyil, üç qana bais olduğu bəs deyil, danışır da. İtil!..
 
 **Şamamacadu**. Gedirəm, üç qana bais olmuşam, yenə də qan elərəm. Onda bilərsən ki, Şamama cadu nə imiş. Deməyinən məni sənə əcinnə padşahı qulluqçu verib. Sən ki məni qulluqçuluqdan qovdun, gör halətini. (Gedir. Birinci əcinnə daxil olur, əlindəki bakalları qoyur süfrəyə.)
 

@@ -38,7 +38,7 @@ Keçmişini yaşatmış bu evə baxdı… baxdı…
 
 Qılınc kimi kəsici şaxtanın şiddətilə
 İştə çürük bir ağac cansız uzandı yerə.
-Içində bəslədiyi müvəbbəd qüdrətilə
+İçində bəslədiyi müvəbbəd qüdrətilə
 Bir quşsa qanad açdı ağ çadralı göylərə.
 
 Buram-buram qıvrılıb həmlə edincə ruzgar,

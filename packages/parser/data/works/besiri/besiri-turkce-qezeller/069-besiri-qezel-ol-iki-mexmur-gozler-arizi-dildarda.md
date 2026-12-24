@@ -12,7 +12,7 @@ sourceNote: 'https://archive.org/details/basiri-divan/page/n257'
 status: PUBLISHED
 ---
 Ol iki məxmur gözlər arizi-dildarda,
-Iki nərgisdir açılmış guşeyi-gülzarda.
+İki nərgisdir açılmış guşeyi-gülzarda.
 
 Çəkmə zəhmet, ey bizim viranamizdə gül tikan,
 Kim, bu möhnətxanədə gül daxı bitməz xardə.

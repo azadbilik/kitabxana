@@ -15,7 +15,7 @@ status: DRAFT
 ---
 NÜSRƏT
 
-Səkiz yıl sonra. Məkkədə baş rəisin evi, altın şamdanlarda rəngarəng mumlarla donatılmış, Mısır və Şam qumaşlarıyla süslənmiş, sandaliya və xalılarla göşənilmiş böyük bir qəbul odası... Sağda və solda birər qapı, qarşıda girilmək için basamaqlarla enilir geniş bir qapı və iki böyük pəncərə... Gecə... İştirak edən əşxasın sima və qiyafətlərində səkizyıllıq bir dəyişiklik gözə çarpar. Iki xidmətçi – qara qul – ötəyi-bəriyi düzəltərək qonuşurlar.
+Səkiz yıl sonra. Məkkədə baş rəisin evi, altın şamdanlarda rəngarəng mumlarla donatılmış, Mısır və Şam qumaşlarıyla süslənmiş, sandaliya və xalılarla göşənilmiş böyük bir qəbul odası... Sağda və solda birər qapı, qarşıda girilmək için basamaqlarla enilir geniş bir qapı və iki böyük pəncərə... Gecə... İştirak edən əşxasın sima və qiyafətlərində səkizyıllıq bir dəyişiklik gözə çarpar. İki xidmətçi – qara qul – ötəyi-bəriyi düzəltərək qonuşurlar.
 
 Birinci  xidmətçi
 
@@ -379,7 +379,7 @@ Güclüdür çünki, nə istərsə yapar.
 Ona hər gün gəliyor hey’ətlər,
 Yeni mə’budunu təqdis eylər.
 Bütpərəstlərmi fəqət? Hər yerdə
-Isəvilər də, yəhudilər də
+İsəvilər də, yəhudilər də
 Ona iman ilə ağuş açıyor,
 Kimi qorqub da təməllüq saçıyor.
 Onu ilk öncə küçük sandıq biz,

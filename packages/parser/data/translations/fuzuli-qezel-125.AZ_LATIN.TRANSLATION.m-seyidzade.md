@@ -17,7 +17,7 @@ Deyiləm körpə ki, mən aldanam asan, ey şeyx!
 Saxlama gəl məni ayüzlülərin eşqindən,
 Vurma yüz tənə mənə hər zaman, hər an, ey şeyx!
 
-Içirəmsə bu gözəl badəni mən gənclikdə,
+İçirəmsə bu gözəl badəni mən gənclikdə,
 Məsləhət görmüş onun gərdişi-dövran, ey şeyx!
 
 Oldu əhli-nəzərin qibləsi cananın üzü,

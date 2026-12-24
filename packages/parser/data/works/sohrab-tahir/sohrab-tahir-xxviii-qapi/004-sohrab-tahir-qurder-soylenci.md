@@ -380,7 +380,7 @@ Yarananlar dibdən ata, anadır.
 Seta dedi: – Bacı, yuxu bir yana,
 Görünür ki, gələcəkdir Qurd ana,
 Tanrı verib şahımıza cüt ana,
-Ikisi də doğma ana, süd ana,
+İkisi də doğma ana, süd ana,
 Torpaq ana, ölkə ana, yurd ana,
 Yarananlar dibdən ata, anadır.
 
@@ -840,7 +840,7 @@ Sən Üstyeri yenə Altyer bilibsən,
 Yaranışı iki yerə bölübsən,
 Sən neçə yol bu Üstyerdə ölübsən,
 Yaxşılığa ağlar-ağlar gülübsən,
-Içindəki öcü öclə silibsən,
+İçindəki öcü öclə silibsən,
 Nə səs gəlsə göydən tanrı səsidir.
 
 Mən yaradan, sən dağıdan, döş-döşə,

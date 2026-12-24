@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Ağüz dedi: – Çətinləşib yaşayış,
 Böyük ölkə dolandırmaq çətindir.
-Iş çoxalır, yem azalır ölkədə,
+İş çoxalır, yem azalır ölkədə,
 Böyük ölkə dolandırmaq çətindir.
 
 Buzboğaza çapar çatır bir aya,

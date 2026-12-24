@@ -214,7 +214,7 @@ Rza xan ayağa durdu. Vəzirlər də, qonaqlar da qalxdılar. O digər stolun ü
 
 Bu sözləri deyib, onların üzünə baxdı. Təbii ki, səfir onu anlayırdı. O, Rza xanın nə üçün belə etdiyini bilirdi. O, belə bir hərəkəti əvvəlcədən gözləyirdi. Rza xanın bircə sözdən sonra buna razılıq verəcəyi də ona məlum idi. O hələ əlini Sovetlər torpağının üstünə qoymuş Rza xana:
 
-– Amerika sizə hər cür köməyi vəd edir – dedi. – Onu da əlahəzrətə bildirməliyəm ki, departament Irandan bir milyon dollarlıq və təklif etdiyiniz qiymətə kişmiş, dəri, yun və tütün almağa icazə vermişdir.
+– Amerika sizə hər cür köməyi vəd edir – dedi. – Onu da əlahəzrətə bildirməliyəm ki, departament İrandan bir milyon dollarlıq və təklif etdiyiniz qiymətə kişmiş, dəri, yun və tütün almağa icazə vermişdir.
 
 O, kiçik bir pauzadan sonra Rza xanın üzünə baxdı. Oradakı qaranlıq cizgilər, çuxur qarışıqlar arasında bir razılıq əlaməti görərək, davam etdi.
 

@@ -23,6 +23,6 @@ Məni boğur bu ayrılıq, amandı.
 Türkün doğma yeri Qarsa gedəlim.
 
 Gün keçirib barı rahat ölməyə,
-Imkan olsun göz yaşımı silməyə.
+İmkan olsun göz yaşımı silməyə.
 Elə et ki, Nəsib kimsə bilməyə,
 Götür səri, yürü Qarsa gedəlim.

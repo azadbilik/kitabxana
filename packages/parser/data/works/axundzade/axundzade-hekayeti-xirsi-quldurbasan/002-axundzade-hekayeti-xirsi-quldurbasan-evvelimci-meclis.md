@@ -22,7 +22,7 @@ ona dikmiş.
 Bayram. Axır ki, bu palıd ağacının dibində mənə müyəssər oldu
 ki, səninlə görüşüb, danışıb ürəyimi boşaldam. Niyə geri baxırsan?
 Pərzad . Ay aman, qorxuram!
-Bayram. Qorxma, mən səni çox əyləmənəm. Indi Pərzad, mənə
+Bayram. Qorxma, mən səni çox əyləmənəm. İndi Pərzad, mənə
 de görüm, sən gedəcəksən Tarverdiyə, bu tata1 arvad olacaqsan, sonra
 qızlar içində güvənəcəksən ki, guya sənin də ərin var?
 Pərzad . Nə eləyim, əlimdən nə gəlir? Atam ölübdür, bir anam
@@ -57,7 +57,7 @@ Bayram. Mənə nəsib olmağın öz əlindədir, əgər istəsən.
 Pərzad . Necə öz əlimdədir?
 Bayram. Belə ki, mənə izin ver, səni götürüm qaçım.
 Pərzad . Hara?
-Bayram. Qarabağa, Irəvana, başqa uzaq yerə.
+Bayram. Qarabağa, İrəvana, başqa uzaq yerə.
 Pərzad (bir az fikir edib). Xeyr, anam razı olmaz. Anamın gözünün
 ağı-qarası bir mənəm. Məni uzaq aparsan, anamın günü qara olar.
 Bayram. Bəs qoy səni aparım mahalımızın o biri başına.
@@ -163,13 +163,13 @@ Bayram. Dürüsət anladınmı dediyim sözləri?
 Zalxa . Xatircəm ol!
 Bayram. Sonra hər nə olsa, mənə bildirərsən?
 Zalxa . Gedib divanbəyinə xəbər verəcəksən?
-Bayram. Yox, çuğulluq peşəsinin üstümə götürmənəm. Iş özü öz
+Bayram. Yox, çuğulluq peşəsinin üstümə götürmənəm. İş özü öz
 başına açılar. Ancaq mən istərəm xəbərdar olam, ürəyim bir az toxtiya.
-Zalxa . Çox yaxşı, sonra hər nə olsa, sənə bildirrəm. Indi gedirəm,
+Zalxa . Çox yaxşı, sonra hər nə olsa, sənə bildirrəm. İndi gedirəm,
 işim var, mal gələn vaxtdır.
 Bayram. Get, al bu yaylıq da sənə peşkəş olsun.
-Zalxa . Ba, nə yaxşı yaylıqdır! Içindəki nədir?
-Bayram. Içindəki kişmişdir; onu da ver uşaqlarına.
+Zalxa . Ba, nə yaxşı yaylıqdır! İçindəki nədir?
+Bayram. İçindəki kişmişdir; onu da ver uşaqlarına.
 Zalxa . A kişi, oğul sənin kimi olmaq gərək! Sənin qadan dəysin
 Tarverdinin böyrəyinə! Ömrümdə onun əlindən mən bir çürük alma da
 almamışam. Sağlıq ilə qal, muradına yetiş! (Gedir).
@@ -292,7 +292,7 @@ yoldaş ver, sonra gör ki, işimdir, ya yox?
 Namaz. Çünki əl çəkmirsən. Bəli Xatun oğlunu, Oruc Nəsib
 oğlunu çağırrıq apararsan.
 Tarverdi . Elə ikicəsini?
-Namaz. Ikisi bəsdir.
+Namaz. İkisi bəsdir.
 
 Tarverdi . Doğrudan bəsdir. Olsun. Di adam göndər, onları
 çağırsın!
@@ -306,7 +306,7 @@ Zalxa . Mən onu tanıyıram, o heç vaxt bu işə girişməz.
 Tarverdi . Mən girişmənəm? Görərsən, necə girişərəm! Get
 oları tez çağır, sonra məlum olar.
 Zalxa . Yaxşı gedirəm. (Üzün kənara tutb) Axmaq, hamı sözümüzə
-inandı. Inşallah gedəcək. (Gedir).
+inandı. İnşallah gedəcək. (Gedir).
 Namaz (ahəstə). Bax, Tarvedi, əgər bəxtin yar olsa, hər nə gətirsən
 gərək özün bərabəri mənə də pay verəsən ha! Ayıbdır məndən
 gizləmək! Gətirdiyiniz şeylərin başın batırmaq, izin itirmək mənim
@@ -320,14 +320,14 @@ nəvəsi deyilsən?
 Tarverdi . Namaz, sən allah onun işlərindən eşidibsən ki, nələr
 edibdir?
 Namaz. Necə eşitməmişəm? Səfər dayım onun dostu deyildi idi?
-Onun işlərin birbəbir mənə nağıl etməyibdirmi? Inşallah biz də olar
+Onun işlərin birbəbir mənə nağıl etməyibdirmi? İnşallah biz də olar
 kimi bir-birimizi sevəcəyik. Ümidim budur ki, əlinə düşən ovu məndən
 gizləməyəsən.
 Tarverdi . Olsun, təki bir para adamlar mənim haqqımda çürük
 sözlər danışmasınlar. Mən elə hamısını sənə verrəm, mən ki, pul, mal
 dərdində deyiləm.
 Namaz. Hamısını mənə verərsən? Vallah əcəb deyirsən! Barakallah!
-Indi bildim ki, damarında Əmiraslan qanı var. Vədini unutmayasan!
+İndi bildim ki, damarında Əmiraslan qanı var. Vədini unutmayasan!
 Tarverdi . A kişi, sən yoldaş ver, axırına bax!
 Namaz. Odur, yoldaşların gəlirlər.
 Bu halda Zalxa, Vəli Xatun oğlu və Oruc Nəsib oğlu daxil olurlar.
@@ -375,7 +375,7 @@ Namaz. Xeyr, nəməkbəhramlıq edirlər. Kiçik olan gərək böyüyün
 sözünə baxa!
 Və l i . Oruc, nə deyirsən? Gedəkmi?
 Oruc. Nə bilim, vallah, gedirsən, gedək!
-Və l i . A kişi, olar ki, bir at bahası əlimizə düşə. Iki ildir ki, at istəyirəm
+Və l i . A kişi, olar ki, bir at bahası əlimizə düşə. İki ildir ki, at istəyirəm
 alam, pul tapmıram.
 Namaz. Əlbəttə, at bahası da əlinizə düşər! Belə xeyirdən adam
 qaçarmı?

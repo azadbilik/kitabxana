@@ -108,7 +108,7 @@ Bu günəşdən işıq vaqeiyyətin
 İşığı, nədənsə, insana saçmaz.
 
 Uşaqların anamın dodaqlarından
-Dərin mənalı bir söz eşitmİŞəm:
+Dərin mənalı bir söz eşitmişəm:
 “Könül bir atdır hər minikdən yeyin”!
 Dəfələr bu “at”ı minib getmişəm.
 
@@ -1097,7 +1097,7 @@ Allahıma sığınıram!
 Tanrı-taala, Cəbrailə
 Hökm eylədi:
 – Hey Cəbrail, o quluma
-Qırx kİŞinin gücün verdim.
+Qırx kişinin gücün verdim.
 Allahının mədədilən
 İgid oğlan yağısını
 Başı üstə qovzayıban

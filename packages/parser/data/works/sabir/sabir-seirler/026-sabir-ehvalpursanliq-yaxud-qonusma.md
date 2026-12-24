@@ -28,7 +28,7 @@ Dinü-imanı danıb, yoldan azıbdır, babıdır!
 — Sənə kim nəql eylədi bu sözü?
 — Bilməm kim idi.
 — Öylə isə ona da min kərə lənət deməli!..
-Bu isə pəs o Iəinin də işi qullabıdır,
+Bu isə pəs o İəinin də işi qullabıdır,
 Dinü-imanı danıb, yoldan azıbdır, babıdır!
 — Dəxi bir başqa xəbər yoxmu?
 — Tanırsan Qəfəri?

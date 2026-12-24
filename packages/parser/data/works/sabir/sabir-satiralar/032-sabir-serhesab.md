@@ -45,9 +45,9 @@ Dinə sataşdı, qoymayın!
 Küfrə bulaşdı, qoymayın!
 
 Əqli, şüuri, fəhmi yox,
-Irzu həyadə səhmi yox,
+İrzu həyadə səhmi yox,
 Məzhəbi, dini, rəhmi yox,
-Işləri yaşdı, qoymayın!
+İşləri yaşdı, qoymayın!
 Lap danabaşdı, qoymayın!
 Qırıldı qaşdı, qoymayın!
 Gözdən uzaşdı, qoymayın!

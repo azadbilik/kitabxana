@@ -42,7 +42,7 @@ Sirrin açıqdı, bilməzsən,
 Hər şeyi öldürdün, ölməzsən,
 Yaxşılıq, düzlükdü ölən.
 
-Itiyyin haqq itiyiymiş,
+İtiyyin haqq itiyiymiş,
 Üzün şeytan ətəyiymiş,
 Doğru gülün dediyiymiş,
 Sən deyən yalanmış, yalan...

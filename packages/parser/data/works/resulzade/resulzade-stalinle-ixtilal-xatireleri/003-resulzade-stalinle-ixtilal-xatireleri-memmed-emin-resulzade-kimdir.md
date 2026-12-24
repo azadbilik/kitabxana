@@ -24,10 +24,10 @@ edən Milli Azərbaycan Mərkəzinə sədrlik etmişdir.
 Müsəlman dünyasının tanınmış bir mühərriri olan Rəsulzadə 1905-1908-ci
 illər arasında Bakıda intişar edən türkcə qəzetlərdə işləmiş; 1915-1917-ci illərdə
 yenə Bakıda məşhur “Açıq söz” qəzetini təsis və nəşr etmişdir. 1908-1911-ci illər
-arasında Tehranda Iran üçün ilk dəfə olaraq Avropa üsulunda gündəlik “Irani-nou”
+arasında Tehranda İran üçün ilk dəfə olaraq Avropa üsulunda gündəlik “İrani-nou”
 qəzetinin müdir və baş redaktorluğunu etmişdir (bu xüsusda bax: E.Brown. Nisfory
-literary of Persia. London). Istanbulda çıxan çeşidli türk qəzet və jurnallarında (o
-cümlədən “Türk yurdu”) çalışmış və 1923-cü ildən 1929-cu ilə qədər Istanbulda
+literary of Persia. London). İstanbulda çıxan çeşidli türk qəzet və jurnallarında (o
+cümlədən “Türk yurdu”) çalışmış və 1923-cü ildən 1929-cu ilə qədər İstanbulda
 nəşr olunan Azərbaycan jurnallarını idarə etmişdir.
 Qafqazlılar arasında tanınmış siyasət adamıdır: Mavərayi-Qafqaz seymində
 (1918) müsəlman fraksiyasına sədrlik etmiş, Maverayi-Qafqaz hökumətinin 1918-
@@ -39,11 +39,11 @@ siyasi həyata atılmış, 1903 və 1904-cü ildən etibarən çar rejimi əleyh
 fəaliyyətlərdə iştirak etmişdir. Özünün təşkil etdiyi azərbaycanlı gənc inqilabçılar
 dərnəyinə başçılıq etmişdir. Bu arada konspirasiya şərtləri içində Stalinlə təmasa
 girmiş və aralarında yaxşı münasibətlər təsis olunmuşdur. 1908-1910-cu illərdə
-Irandakı məşrutə hərəkatına qoşulmuş, burada Iran Demokrat Partiyasının Mərkəzi
+İrandakı məşrutə hərəkatına qoşulmuş, burada İran Demokrat Partiyasının Mərkəzi
 Komitəsinə daxil olmuş və bu partiyanın ideologiyasını həmin partiyanın lideri
-Seyid Həsən Tağızadə (Iran senatının sədri) ilə birlikdə işləmişdir.
-1910-cu ildə Iranda nüfuzu qüvvətlənən çar hökuməti səfarətinin tələb və
-təzyiqi ilə oranı tərklə Istanbula gəlmişdir. Burada Türkiyə siyasi cəmiyyətləri, o
+Seyid Həsən Tağızadə (İran senatının sədri) ilə birlikdə işləmişdir.
+1910-cu ildə İranda nüfuzu qüvvətlənən çar hökuməti səfarətinin tələb və
+təzyiqi ilə oranı tərklə İstanbula gəlmişdir. Burada Türkiyə siyasi cəmiyyətləri, o
 cümlədən Türk ocaqları ilə bərabər çalışmış; eyni zamanda buradan, Bakıda
 təşkilatlanmaqda olan gizli Azərbaycan fəaliyyətilə təması davam etdirmiş və
 1911-ci ildə “Müsavat” Partiyasının təsisini təşviq etmişdir.
@@ -72,19 +72,19 @@ etmişdir.
 Cümhuriyyənin rus bolşevikləri tərəfindən istilasından sonra (27 aprel
 1920) M.Ə.Rəsulzadə həbs olunur. Həbsdə ikən Stalin onu ziyarət edir. Nəticədə
 Moskvaya aparılır və orada iki il göz dustağı olur. 1922-ci ildə Fin körfəzi
-üzərindən qaçaraq Avropaya çıxır, oradan Istanbula gəlir və burada nəşriyyat və
+üzərindən qaçaraq Avropaya çıxır, oradan İstanbula gəlir və burada nəşriyyat və
 siyasi fəaliyyətini davam etdirir.
 Dövri və davamsız nəşriyyatla bolşevik siyasətini, xüsusən kommunistlərin
 şərq siyasətini ifşa edir. Sovet intriqaları ilə diplomatik demarşları nəticəsində
-Istanbulu tərkə məcbur qalınca o öz çalışmalarını Avropaya köçürür. Burada
+İstanbulu tərkə məcbur qalınca o öz çalışmalarını Avropaya köçürür. Burada
 “Promotey” cəmiyyətində (Rusiya məzlum millətlərinin birləşmiş cəbhəsi) və
 1934-cü ildə Qafqaz konfederasiyası paktını imzalayan Qafqaz Millətləri
 Birliyində çalışır. Rusiya məzlum millətlərinin müŞtərək orqanı olub Parisdə
 fransızca intişar edən “Promotey” jurnalında müntəzəm məqalələr dərc etdirir
 (1928-1939).
-Ikinci dünya müharibəsi onu dörd il yaşadığı Varşavada yaxalayır. Polşalı
+İkinci dünya müharibəsi onu dörd il yaşadığı Varşavada yaxalayır. Polşalı
 dostları ilə birlikdə Buxarestə gəlir. Almaniyanın Sovet Rusiyası ilə başlanan
-müharibəsi əsnasında Almaniya Xarici Işlər nümayəndəsi fon Şulenberqin (sonra
+müharibəsi əsnasında Almaniya Xarici İşlər nümayəndəsi fon Şulenberqin (sonra
 Hitlerə sui-qəsd hadisəsində iştirakına görə öldürülən) dəvəti ilə 1942-ci ildə
 qafqazlı digər millətlərin nümayəndələri ilə birlikdə Berlinə gəlir. Qafqazın və o
 cümlədən Azərbaycan cümhuriyyətinin müqəddəratı ətrafında müzakirələrə girişir
@@ -94,8 +94,8 @@ istəmədiyinə və milli qurtuluş hərakatının gərəkliyinə hörmətsiz ol
 gətirərək, Almaniya siyasəti haqqındakı mənfi düşüncələrini 5 avqust 1943-cü il
 tarixli bir memorandumda bəyan edərək Berlini tərklə Buxarestə qayıdır.
 1944-cü ildə bolşeviklər Buxarestə yaxınlaşınca hadisələr onu Qərbə
-çəkilməyə məcbur edir. Isveçrəyə getmək üçün viza almaq imkanında
-olmadığından Isveçrə sərhədinə yaxın Freyburq 1/B Şəhərinə gəldi. 1944-cü ilin
+çəkilməyə məcbur edir. İsveçrəyə getmək üçün viza almaq imkanında
+olmadığından İsveçrə sərhədinə yaxın Freyburq 1/B Şəhərinə gəldi. 1944-cü ilin
 oktyabr ayında bu Şəhər qorxunc hava hücumuna məruz qaldığından o, mərkəzi
 Almaniyaya sığınmağı məcbur etdi. 24 aprel 1945-ci ildə Amerika işğal
 məntəqəsində olur. Nəhayət, 1947-ci ilin sentyabrında Türkiyəyə gələ bilir və o

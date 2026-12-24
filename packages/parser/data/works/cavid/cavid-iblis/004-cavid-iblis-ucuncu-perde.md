@@ -59,7 +59,7 @@ Qülbənizdə su varmıdır əcəba?
 Vardır, əlbəttə, həm də xeyli sərin,
 Buyurun, bir qədər də rahət edin.
 
-İçəri girərlər. Ixtiyar su döküb verir. Xavərlə yaralı zabit bir guşəyə sıqılıb durur.
+İçəri girərlər. İxtiyar su döküb verir. Xavərlə yaralı zabit bir guşəyə sıqılıb durur.
 
 Birinci zabit
 
@@ -129,7 +129,7 @@ Yaralı zabit
 
 Nə tuhaf! Ta küçük yaşımdan bən
 Millətimçin zəfərlər özlərkən,
-Iştə tale! Bənim asılmam için,
+İştə tale! Bənim asılmam için,
 Şimdi siz hökm edərsiniz, lakin,
 Sizə bən vermək istəməm zəhmət...
 
@@ -665,7 +665,7 @@ Arif
 
 (vəhşi bir hücumla boğazından yaqalayıb boğar, İblisdə alçaq və məmnun bir qəhqəhə...)
 
-Al!.. Iştə... budur cavabın ancaq...
+Al!.. İştə... budur cavabın ancaq...
 
 Xavər iztirab və dəhşətlər içində əbədi bir şükutə varır. Arif üzərini həsirlə örtər, ufaq bir düşüncə və tərəddüddən sonra bodrumun qapağını açar.
 
@@ -847,6 +847,6 @@ Ah, ona var söylənəcək sözlərim...
 
 Yavrum! Aman, nazlı, mələk Xavərim...
 
-Qülbədəkilər pərişan və mütəəssir adımlarla çıqarlar. Ixtiyar şiddətlə ağlar və Xavərin dağınıq saçlarını qoqlayıb da titrək əllərilə oqşar, sönmüş gözlərini öpər, hərəkətsiz başını qolları arasına alır. Çılğınca baqışlarla göyə doğru baqmaqda dəvam edər. Eyni zamanda pərdə ağır-ağır enməyə başlar.
+Qülbədəkilər pərişan və mütəəssir adımlarla çıqarlar. İxtiyar şiddətlə ağlar və Xavərin dağınıq saçlarını qoqlayıb da titrək əllərilə oqşar, sönmüş gözlərini öpər, hərəkətsiz başını qolları arasına alır. Çılğınca baqışlarla göyə doğru baqmaqda dəvam edər. Eyni zamanda pərdə ağır-ağır enməyə başlar.
 
 Pərdə

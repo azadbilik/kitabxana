@@ -28,7 +28,7 @@ Kölgə kimi gəlir hərdən acıqan.
 
 Şamxat sənə şanşan verib yeməkdə,
 Sanki səni qurtarıbdır ölməkdən,
-Indi nədir suçun bura gəlməkdən,
+İndi nədir suçun bura gəlməkdən,
 Yaranışı iki yerə bölməkdən,
 Son ev üstə yeyib içib gülməkdən,
 Kölgə kimi gəlir hərdən acıqan.

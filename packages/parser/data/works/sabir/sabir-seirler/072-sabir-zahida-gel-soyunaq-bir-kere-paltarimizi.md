@@ -21,7 +21,7 @@ Hər kimin ağı qara isə utansın, a balam!
 Bəlkə illərcə yatanlar bir oyansın, a balam!
 
 Hələlik gəl unudaq, filməsəl, öz lafımızı,
-Iddiamızca açaq ayineyi-safımızı,
+İddiamızca açaq ayineyi-safımızı,
 Alaq ayinəyə qarşı bütün əsnafımızı,
 Göstərək onlara, insaf üçün, insafımızı,
 Hər kimin ağı qara isə utansın, a balam!

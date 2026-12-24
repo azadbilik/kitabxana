@@ -38,10 +38,10 @@ Aşıx Hüseyn yoluna davam etdi. Per-pencər yığan bir dəstəni də ötmək 
 -Aşıx qardaş, hardan gəlib hara gedirsən?
 Aşıx Hüseyn dedi:
 -Qızım, Şəmkir elinnən gəlib Naxçıvan şəhərinə gedirəm.
-Kalbalıxan namə yazıb. Ireyhanla deyişməyə çağırıb.
+Kalbalıxan namə yazıb. İreyhanla deyişməyə çağırıb.
 Qız dedi:
 -Xoş gəlibsiniz. Amma sənə bir qatar sözüm var. Deyəcəm, qabağın desən, keş get. Deməsən, gedib onnan deyişməyinə dəyməz.
-Aşıx Hüseyn şair idi. Bütün Şəmkir elində ad çıxarmışdı. Qızın bu sözü onu tutdu. Ürəyində dedi, buna bax, deyənsən elə Ireyhana deyərdin də. Amma fikrindən daşındı. Dedi: -Qızım, de görüm nə deyəcəhsən?
+Aşıx Hüseyn şair idi. Bütün Şəmkir elində ad çıxarmışdı. Qızın bu sözü onu tutdu. Ürəyində dedi, buna bax, deyənsən elə İreyhana deyərdin də. Amma fikrindən daşındı. Dedi: -Qızım, de görüm nə deyəcəhsən?
 Qız dedi:
 
 Aşıx bənəh bənəhdi,

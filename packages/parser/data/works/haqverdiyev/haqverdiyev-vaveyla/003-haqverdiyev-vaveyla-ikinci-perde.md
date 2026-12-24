@@ -69,7 +69,7 @@ Rəsul. Nə var, ay kərbəlayi, nə olub?
 
 **Kərbəlayı Qədim**. Məşədi Səlim çoxdan minarənin başındadır. Məgər səsini eşitmirsiniz?
 
-**Molla Kazım**. Həzərat, axır vaxtlarda bir para bidinlər çıxıblar ortalığa, camaatı da özləri kimi bidin eləmək istəyirlər. Deyirlər: oruc nahaq, namaz nahaqdır. İmam təziyəsi nahaqdır. Allah, filan yoxdur. İnsanı dolandıran havadır. Insanın Adəm əleyhissalamdan xəbəri yoxdur, hamı meymundan əmələ gəlibdir. Belə bidinlər haqq yoldan çıxıb camaatın da əqidəsini pozmaq istəyirlər. Mən hər il bu tərəflərə gəlirəm. İlbəil camaatın əqidəsinin gəldikcə pozğunluq tərəfinə getməyini müşahidə edirəm. Belə getsə, bütün camaat axırda bidin olub yoldan çıxacaqlar. Odur ki, xudavəndi-aləm belə möcüzələrlə o bidinlərin bətalətlərini sübut edir. İlahi, cəlalına şükür.
+**Molla Kazım**. Həzərat, axır vaxtlarda bir para bidinlər çıxıblar ortalığa, camaatı da özləri kimi bidin eləmək istəyirlər. Deyirlər: oruc nahaq, namaz nahaqdır. İmam təziyəsi nahaqdır. Allah, filan yoxdur. İnsanı dolandıran havadır. İnsanın Adəm əleyhissalamdan xəbəri yoxdur, hamı meymundan əmələ gəlibdir. Belə bidinlər haqq yoldan çıxıb camaatın da əqidəsini pozmaq istəyirlər. Mən hər il bu tərəflərə gəlirəm. İlbəil camaatın əqidəsinin gəldikcə pozğunluq tərəfinə getməyini müşahidə edirəm. Belə getsə, bütün camaat axırda bidin olub yoldan çıxacaqlar. Odur ki, xudavəndi-aləm belə möcüzələrlə o bidinlərin bətalətlərini sübut edir. İlahi, cəlalına şükür.
 
 **Hamı**. Xudaya, cəlalına şükür!
 

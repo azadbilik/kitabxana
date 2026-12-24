@@ -88,7 +88,7 @@ Getdi sanki öz kökündən ayrıldı,
 Sonda gedib o təkliyə sarıldı.
 
 Tək yaşadı, qaldı, günü qaraldı,
-Indi onun yerinc yeri Uraldı,
+İndi onun yerinc yeri Uraldı,
 Bax beləcə Ur kiçildi, saraldı,
 Bağlan elə, yarıtanrı olsan da.
 
@@ -545,7 +545,7 @@ Barışıqdan sonra gəlir deyişmək.
 ***
 
 Şamxat deyir: – Urər, böyük igidsən,
-Igid sevmək hər bir qızın borcudur.
+İgid sevmək hər bir qızın borcudur.
 Buğa inaq tanrısıydı, gəbərdi,
 İgid sevmək hər bir qızın borcudur.
 
@@ -587,7 +587,7 @@ Ancaq baxır görür Şanşan əriyib,
 Çoxdan qalıb ağ yaylıqda çürüyüb,
 Ancaq iyi el-obanı bürüyür,
 Kim iyləyir, iç acığı əriyir,
-Içdə, çöldə pislik nə var, kürüyür,
+İçdə, çöldə pislik nə var, kürüyür,
 
 İgid sevmək hər bir qızın borcudur.
 

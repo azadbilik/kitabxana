@@ -36,7 +36,7 @@ Xosrovi-adildilü, fərrüxfəru fərxəndə fal,
 Ol şəhənşahi-bülənd-əxtər şərəf ovcində bax,
 Əxtəri-iqbalı görməz zərrəcə eybi-vəbal.
 
-Izzü cahindən onun dövründə bu Hind ölkəsi
+İzzü cahindən onun dövründə bu Hind ölkəsi
 Bir səfa kəsb eyləmiş sanki gözəl ruyində xal.
 
 Pərtövi-cahü cəlali Hində vermişdir bəzək,
@@ -61,7 +61,7 @@ Sayəsində cümlə şahlar tə’zim etdi Məkkəyə,
 Əks olan şahlara verdi hümmətilə guşimal.
 
 Şahlara etdi təsəddüq xərcini müşkül, vəli
-Qoymadı mülki-Iraqda bir nəfər əhli-sual.
+Qoymadı mülki-İraqda bir nəfər əhli-sual.
 
 Qütbi-din sultan Nizamülmülk, o dərya qəlbə kim,
 Asiman bəndə olubdur gərdənində bir hilal.

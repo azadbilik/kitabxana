@@ -105,7 +105,7 @@ Karata kamalçılar eylə bir sürətlə hərəkət etdilər ki, şeyxlər qaç�
 
 **Xəndanəfəndi** (ima ilə). Naum əfəndi nərədədir?
 
-**Ibadulla**. Kürdlər qiyam etdi, ingilislər qazandı, biz də qiyam etdik, Naum əfəndi qazandı.
+**İbadulla**. Kürdlər qiyam etdi, ingilislər qazandı, biz də qiyam etdik, Naum əfəndi qazandı.
 
 **Xəndanəfəndi**. Bizimki qiyam deyil idi, dəccalın xürucu kimi bir şey idi... Ah, beş pərdəlik bir komediya yazmalı.
 
@@ -125,7 +125,7 @@ Karata kamalçılar eylə bir sürətlə hərəkət etdilər ki, şeyxlər qaç�
 
 **İbadulla**. Balam, evdə də tapılmayırsan...Öz aramızda, dünən gecə də evdə yatmamışsan.
 
-**Bağır** (gülümsəyərək). Iş var... sonra deyərəm.
+**Bağır** (gülümsəyərək). İş var... sonra deyərəm.
 
 **Xəndanəfəndi**. Yahu, para, para çıxan işdirmi?
 
@@ -177,13 +177,13 @@ Bu günlər Bəhicənin atelyesinə gələcək. Biz də hazır olub oraya getmə
 
 **Süleyman Salehbəy**. Nasıl istəsəm? Bu olur işmi?.. Ortalıqda çocuq məsələsi var, Yaxamı güc-bəla qurtarmışam.
 
-**Bağır** (gülümsünərək). Istəsən olar. Yəni müvəqqəti də olsa, çocuq mənimdir deyəməzsənmi? Bu Kürdüstan taxtından daha qolay, daha faydalıdır.
+**Bağır** (gülümsünərək). İstəsən olar. Yəni müvəqqəti də olsa, çocuq mənimdir deyəməzsənmi? Bu Kürdüstan taxtından daha qolay, daha faydalıdır.
 
 **Xəndanəfəndi** (Süleyman Salehbəyə). Ah, Salehciyim, o “Sarayi-Fatma” üçün insan hər bir şeydən keçər, zənnindəyəm.
 
 **İbadulla** (Xəndan əfəndiyə). Yaşa, şairim, ayılıbsan. Vur dəysin! (Əlini uzadır).
 
-**Xəndanəfəndi** (Ibadullanın əlinə vurur). Dəysin!
+**Xəndanəfəndi** (İbadullanın əlinə vurur). Dəysin!
 
 **Süleyman Salehbəy** (düşüncəli). Yahu, bir şey çıxmaz, ortalıqda bən kələyə düşərəm.
 
@@ -197,7 +197,7 @@ Bu günlər Bəhicənin atelyesinə gələcək. Biz də hazır olub oraya getmə
 
 Sonra sən gələrsən, təntənə ilə səni qarşılarız...
 
-**İbadulla** (Bağıra). Prins Bağır, – deyə vizit-kart hazırla, gələndə qapıdan göndərərsən... Istərsən, mən də sənin şəxsi katibin olaram.
+**İbadulla** (Bağıra). Prins Bağır, – deyə vizit-kart hazırla, gələndə qapıdan göndərərsən... İstərsən, mən də sənin şəxsi katibin olaram.
 
 **Bağır**. Çox gözəl. Təfsilatını sonra düşünərik. (Süleyman Salehbəyə).
 
@@ -217,7 +217,7 @@ Sonra sən gələrsən, təntənə ilə səni qarşılarız...
 
 **İbadulla** (ayağa qalxır). Sən öl, allah yetirir.
 
-**Xəndanəfəndi** (Ibadullaya). Bəradər, bu Paris bir sirr imiş ki, (qalxır) bən şimdiyə qədər nərədə imişəm?.. Türkiyədə keçirdiyim uzun illərə yazıq.
+**Xəndanəfəndi** (İbadullaya). Bəradər, bu Paris bir sirr imiş ki, (qalxır) bən şimdiyə qədər nərədə imişəm?.. Türkiyədə keçirdiyim uzun illərə yazıq.
 
 **İbadulla** (əlini Xəndanın çənəsinə qoyub oxuyur).
 

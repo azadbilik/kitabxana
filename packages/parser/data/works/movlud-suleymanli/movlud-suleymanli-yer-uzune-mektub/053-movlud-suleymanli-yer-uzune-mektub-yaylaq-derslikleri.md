@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Yarıyaşını çoxdan ötmüş bir ağsaqqaldan soruşdular:-Nə var, nə yox? Səhhətiniz necədi? Dedi: - Yaxınlar uzaq olub. Birlər iki olub. Ikilər də üç.
+Yarıyaşını çoxdan ötmüş bir ağsaqqaldan soruşdular:-Nə var, nə yox? Səhhətiniz necədi? Dedi: - Yaxınlar uzaq olub. Birlər iki olub. İkilər də üç.
 
 Ağsaqqalın nə demək istədiyini anlamaq üçün xeyli düşünməli olduq. Axır ki, tapdıq. Yəni qocalmışam, yaxınları seçə bilmirəm. Hər şeyi iki görürəm. Ayaqlarım da əlimdəki əsayla bir yerdə olub üç...
 

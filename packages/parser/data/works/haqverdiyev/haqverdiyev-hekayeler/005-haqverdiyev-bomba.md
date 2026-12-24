@@ -47,7 +47,7 @@ Kərbəlayi Zal bu keyfiyyəti görüb öz-özünə dedi: “Daha baxtımın uld
 
 – Dom Feyzulla bomba pirnesom.
 
-Patap Ivana xəbər elədi, İvan oqolodoçniyə, oqolodoçni pristava, pristav qala bəyinə, qala bəyi jandarmlar rəisinə. Yarım saatdan sonra usta Feyzullanın evinin qazaq, saldat, qorodovoy bürüdü.
+Patap İvana xəbər elədi, İvan oqolodoçniyə, oqolodoçni pristava, pristav qala bəyinə, qala bəyi jandarmlar rəisinə. Yarım saatdan sonra usta Feyzullanın evinin qazaq, saldat, qorodovoy bürüdü.
 
 Qapını döydülər.
 

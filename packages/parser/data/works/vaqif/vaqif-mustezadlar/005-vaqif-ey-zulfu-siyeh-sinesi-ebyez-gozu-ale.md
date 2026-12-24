@@ -51,7 +51,7 @@ Bərqi-üfüqündən ki, üzün bir çıxa nagah,
 Xurşidə bərabər,
 Salır özünü ziri-niqabə şəfəqü məh,
 Manəndeyi-əxtər.
-Insan ola bilməz bu sifət pak, münəzzəh,
+İnsan ola bilməz bu sifət pak, münəzzəh,
 Cəm olsa sərasər,
 Sən cinsi-mələksən yetişibsən bu kəmalə,
 Ya ruhi-rəvansan?

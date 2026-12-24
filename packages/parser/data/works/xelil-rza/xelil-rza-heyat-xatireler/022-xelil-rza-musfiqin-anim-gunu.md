@@ -239,7 +239,7 @@ Nə zaman istəsən əziz canımı
 Qumral gözlərinlə al sənə qurban!
 Sən Müşfiqin yanında qalginən sənə qurban!
 İstəsən bu canımı alginən sənə qurban
-GəlmİŞ hüzuruna bir qara dağlı
+Gəlmiş hüzuruna bir qara dağlı
 Bir qara qulundur, qolları bağlı
 
 Gəl çəkmə sinəmə sən hicran dağı

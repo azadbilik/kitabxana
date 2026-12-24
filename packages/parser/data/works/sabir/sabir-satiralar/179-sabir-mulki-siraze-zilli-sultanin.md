@@ -15,5 +15,5 @@ status: DRAFT
 ---
 Mülki-Şirazə Zilli-Sultanın
 Yenə hakimliyi müqərrər isə,
-Kim deməz ömrü bitdi Iranın –
+Kim deməz ömrü bitdi İranın –
 On min ildən daha müəmmər isə?!

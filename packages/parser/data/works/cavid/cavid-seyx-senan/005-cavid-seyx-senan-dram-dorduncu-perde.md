@@ -271,7 +271,7 @@ Oynaşır batinində şeytanlar.
 
 Papas
 (şaşqın və hiddətli)
-Ah, sus!.. Insan qılıqlı şeytan, sus!
+Ah, sus!.. İnsan qılıqlı şeytan, sus!
 
 Şeyx Sən’an
 Sanki bən susdum, öylədir əfsus.
@@ -628,7 +628,7 @@ Başqa bir kainatə əzm edərim.
 Enməyiz, enməyiz, xayır, yalınız
 Ərşi-ə’layə yüksəlib uçarız.
 Uçarız həqqə doğru bərqasa,
-Netəkim uçdu həzrəti-Isa.
+Netəkim uçdu həzrəti-İsa.
 
 Papas
 (hiddətlə, gürcülərə)

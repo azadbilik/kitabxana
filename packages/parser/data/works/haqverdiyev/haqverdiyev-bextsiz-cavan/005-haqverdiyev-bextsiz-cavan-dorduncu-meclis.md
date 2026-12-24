@@ -64,7 +64,7 @@ HacıSəmədağa özü istirahətlə əyləşib, rəiyyəti qapıda iki saat sax
 
 **Mehrixanım**. Ay oğul, nə qayırırsan? Adam da anasına belə sözlər deyərmi?
 
-**Fərhad**. Get, ərin səndən cavab gözləyir. (Sağ qapıdan ötürüb qayıdır.) Deyirlər ki, atasız adam yetim olmaz, anasız yetim qalar. Bu da ana...Ax! (Iki əli ilə başını tutub yıxılır kürsünün üstünə).
+**Fərhad**. Get, ərin səndən cavab gözləyir. (Sağ qapıdan ötürüb qayıdır.) Deyirlər ki, atasız adam yetim olmaz, anasız yetim qalar. Bu da ana...Ax! (İki əli ilə başını tutub yıxılır kürsünün üstünə).
 
 **Musa** (daxil olur). Fərhad! (Gəlir yaxına.) Fərhad, nə olub sənə?
 

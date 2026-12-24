@@ -27,7 +27,7 @@ Sübhə kimi işim gecələr ahü zar olub.
 Hər tarini görüncə düri-şahivar olub.
 
 Hər tük tənimdə min qəmə-dərdə dönüb bu gün,
-Irmiş vüsali-yarə könül qəmnisar olub.
+İrmiş vüsali-yarə könül qəmnisar olub.
 
 Təkcə Füzuli göz yaşı tökmür yolunda, yar,
 Hər kəs o sərv qəddi görüb, biqərar olub.

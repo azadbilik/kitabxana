@@ -131,7 +131,7 @@ Ziyarətgahım hərdəm rövzeyi-Xeyrənnisa olsun.
 Ziyarət eyləyim gahi Həsən qəbrini sidq ilə,
 Könül gəh qasidi-dərgahi-şahi-Kərbəla olsun.
 
-Əli Zeynül-Ibadü Bağirü Sadiq səfasındən,
+Əli Zeynül-İbadü Bağirü Sadiq səfasındən,
 Məqamım yüksəlib, can layiqi-qürbi-xuda olsun.
 
 Alım Bağdad şəhərindən səfayi-ətri-Musanı,
@@ -143,7 +143,7 @@ Nəsibim asitani-Əsgəridə həm səxa olsun.
 Ədalət bayrağı qaldırsa Mehdi bu cahan içrə,
 O bayraq sayəsində məskənim sübhü məsa olsun.
 
-Ilahi, sərfəraz eylə məni, daim, Füzuli tək
+İlahi, sərfəraz eylə məni, daim, Füzuli tək
 Ki, ruzimin kəfili əhli-beyti-Murtəza olsun.
 
 Əzəl gündə nəsibim oldu feyzi şahi-mərdanın,

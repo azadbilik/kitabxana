@@ -302,8 +302,8 @@ Göylərdə yüksəlmək dilər?..
 
 Ümum
 (uzaq üfüqlərə işarətlə)
-Yüksəldilər Isa kibi,
-Işgəncədən qurtuldular.
+Yüksəldilər İsa kibi,
+İşgəncədən qurtuldular.
 Ruhaşina rö’ya kibi,
 Qeyb oldular, qeyb oldular!
 Yüksəldilər, yüksəldilər,

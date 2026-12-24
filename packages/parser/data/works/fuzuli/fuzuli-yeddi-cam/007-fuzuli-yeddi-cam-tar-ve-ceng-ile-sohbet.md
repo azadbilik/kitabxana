@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Məclis quraraq bir gecə bir eyş sayağı,
 Nur səpmiş idi hər tərəfə badə çırağı.
-Içdikcə başım qızdı, ürək zövq ilə doldu,
+İçdikcə başım qızdı, ürək zövq ilə doldu,
 Bir xeyli zaman Tar ilə Çəng həmdəmim oldu.
 Sordum ona: “Ey zari-zəbun, söylə, nə çarə,
 Neyçin yenə dağ-daş əridir səndəki nalə?”

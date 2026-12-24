@@ -120,7 +120,7 @@ Səni kim görsə xəbərsiz vurulur.
 
 **Kastilyo** (əlilə onun omuzunu oqşayaraq). Bravo!.. Bravo!.. Haydı sən yavaş-yavaş yürü, mən də gəlirim.
 
-**Xalid** (başını oynadıb gülümsər). Əvət, məsələ mə’lum! (Qulağına) Iş vaqtı öpüş yasaqdır. Gecikmə, tez gəl! (Uzaqlaşır)
+**Xalid** (başını oynadıb gülümsər). Əvət, məsələ mə’lum! (Qulağına) İş vaqtı öpüş yasaqdır. Gecikmə, tez gəl! (Uzaqlaşır)
 
 **Kastilyo**. Bu saət əzizim, bu saət.
 
@@ -291,7 +291,7 @@ R ə’ n a. Bir parça əkmək olsaydı...
 
 İb lis (italyan tipli üçüncü şeytana). İmdi sən söylə!
 
-**Üçüncüşeytan**. Mən Italiyada girib çıqmamış bir yer bıraqmadım. Ordakı başçılar sizin iltifat və mükafatınıza layiq insanlardır. Onlar gecə-gündüz almanlarla bərabər tanklar, aeroplanlar, zəhərli qazlar, yaqıcı bombalar göndərib Ispaniya faşistlərinə yardım edirlər
+**Üçüncüşeytan**. Mən İtaliyada girib çıqmamış bir yer bıraqmadım. Ordakı başçılar sizin iltifat və mükafatınıza layiq insanlardır. Onlar gecə-gündüz almanlarla bərabər tanklar, aeroplanlar, zəhərli qazlar, yaqıcı bombalar göndərib İspaniya faşistlərinə yardım edirlər
 
 İb lis. Çoq gözəl. (İspanyol tipli dördüncü şeytana) Səndə nə xəbərlər var?
 
@@ -339,7 +339,7 @@ R ə’ n a. İstəməm. Mən mərhəmət dilənçisi deyilim.
 
 **Sima** da, mən də suçluyuq. Niçin düşünməyirsən? Bütün dünya əməkçiləri hər yerdən, hər diyardan buraya yeyəcək, geyəcək göndərirlər. Hər yandan yığın-yığın könüllülər kömək için aqışırlar. Yalnız bizmi bu yüksək duyğulardan məhrum olacayıq? Yalnız bizmi amansız qırğınlara seyrçi qalacayıq?
 
-**Sima** (kömləyinin qolunu yuqarı çəkərək sarılı yeri göstərir). Baqsana! Bu mənim qolum, o da Arifin əli!.. Iştə bizim mükafat! Qanlı faşistlərdən aldığımız mükafat!..
+**Sima** (kömləyinin qolunu yuqarı çəkərək sarılı yeri göstərir). Baqsana! Bu mənim qolum, o da Arifin əli!.. İştə bizim mükafat! Qanlı faşistlərdən aldığımız mükafat!..
 
 R ə’ n a (ah çəkər). Əvət hqlısınız, mən xain İblisə uydum. (İblisi göstərmək için arqaya baqaraq) O mənim yüksək duyğularımı zəhərlədi, həm də bir anda hiçliklərə gömülüb yoq oldu.
 
@@ -356,7 +356,7 @@ R ə’ n a. Təşəkkür edirəm.
 
 **Ema** (şəfqət bacılarilə bir yerdə tamaşaya çıqar, ən sonra gələnləri əlilə göstərir). Baqsana, o zabitlərlə gələn baş komandan general Miaxadır. (Yanındakılara) Dinləyəlim. Görünür, nitq söyləyəcək.
 
-**Miaxa** (kəskin və kinli ahəng ilə). Vətəndaşlar! İsyançı faşizm ordusu getdikcə azmağa başlayır. Gecə-gündüz vəhşi hücumlardan vaz keçmirlər. Inkvizisyon cəlladları kimi önlərinə gələni yaqıb-yıqmaqdan çəkinmirlər. Universitetlər, muzeylər, xəstəxanələr tiyatrolar top güllələrilə dağılır. Bütün mədəniyyət ocaqları alman və italyan bombalarilə yanıb külləri göylərə savrulur. Vaqtilə keçmiş ərəblər Tariq ibn Ziyad ordusilə bu ölkəyi sardılar. Lakin mevhumatçı papaslarquyruğunda sürünən xalqımızı tənbəllik və cəhalət uyqusundan diksindirdilər. Onların göstərişilə sən’ət və əkin işlərimiz ilərilədi. Tibb və fəlsəfə fakültələrimiz yüksəldi. Halbuki, imdiki mərakeşlilər faşistlərə uyaraq qadın və çocuq tanımayırlar. Yaqıb-yıqmaqdan başqa bir şey bilməyirlər.
+**Miaxa** (kəskin və kinli ahəng ilə). Vətəndaşlar! İsyançı faşizm ordusu getdikcə azmağa başlayır. Gecə-gündüz vəhşi hücumlardan vaz keçmirlər. İnkvizisyon cəlladları kimi önlərinə gələni yaqıb-yıqmaqdan çəkinmirlər. Universitetlər, muzeylər, xəstəxanələr tiyatrolar top güllələrilə dağılır. Bütün mədəniyyət ocaqları alman və italyan bombalarilə yanıb külləri göylərə savrulur. Vaqtilə keçmiş ərəblər Tariq ibn Ziyad ordusilə bu ölkəyi sardılar. Lakin mevhumatçı papaslarquyruğunda sürünən xalqımızı tənbəllik və cəhalət uyqusundan diksindirdilər. Onların göstərişilə sən’ət və əkin işlərimiz ilərilədi. Tibb və fəlsəfə fakültələrimiz yüksəldi. Halbuki, imdiki mərakeşlilər faşistlərə uyaraq qadın və çocuq tanımayırlar. Yaqıb-yıqmaqdan başqa bir şey bilməyirlər.
 
 **Tuncər**. Qəhr olsun oğrular, quldurlar!
 
@@ -381,7 +381,7 @@ R ə’ n a. Təşəkkür edirəm.
 *Bu sırada pulemyot və təyyarə səsləri eşidilir. Ətrafda bombalar patlar,*
 *alav dalğaları yüksəlir.*
 
-**Miaxa**. Vətəndaşlar! Erkək-qadın, sosialist-bitərəf, bütün cümhuriyyətçilər bilməlidir ki, mənim həlak olmuş ailəmin acı sərgüzəşti vətən fəlakətləri qarşısında hiçdir. Hər kəs ölkə müdafiəsi uğrunda, hüquq və hürriyyət yolunda birləşməli, Ispaniya faşizm məzarı olmalı, haydi, arş iləri!
+**Miaxa**. Vətəndaşlar! Erkək-qadın, sosialist-bitərəf, bütün cümhuriyyətçilər bilməlidir ki, mənim həlak olmuş ailəmin acı sərgüzəşti vətən fəlakətləri qarşısında hiçdir. Hər kəs ölkə müdafiəsi uğrunda, hüquq və hürriyyət yolunda birləşməli, İspaniya faşizm məzarı olmalı, haydi, arş iləri!
 
 **Camaat**. Ya zəfər, ya ölüm!
 
@@ -420,7 +420,7 @@ R ə’ n a. Təşəkkür edirəm.
 
 **Mərakeşli**. O kimdir?
 
-**Ispanyol** (əlilə göstərir). Baş komandan general Franko!
+**İspanyol** (əlilə göstərir). Baş komandan general Franko!
 
 **Franko** (gəlir). Qəhrəman silahdaşlar! Xalqı sosializmaya və kommunizmaya doğru sürükləyənlər əzildi. Tanrının yardımilə cümhuriyyətçilərə üstün gəldik. Ordumuzdakı almanlar və italyanlar böyük cəsarət göstərdilər. Yigit mərakeşlilər də qaplan kibi çarpışdılar.
 

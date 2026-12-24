@@ -26,7 +26,7 @@ Nefti var, qazı var, boranı, qarı var,
 Şənlədir zavodda, fabrikdə hər kəsi,
 Bakının buxtası, Tiflisin Zagesi.
 Sabunçu uğuldar, Riyonges guruldar,
-Istərim bunlarla çınlasın avazım,
+İstərim bunlarla çınlasın avazım,
 Qafqazım, Qafqazım, qazanclı Qafqazım.
 
 Meşələr, o ləpir görməyən meşələr,

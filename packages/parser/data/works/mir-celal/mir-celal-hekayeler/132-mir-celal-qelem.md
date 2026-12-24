@@ -20,7 +20,7 @@ Meşədəki ağaclar qələmin başına yığıldılar, ona "xoş gəldin" dedil
 
 Qələm dedi:
 
-– Mən məktəbdən gəlmişəm. Ivlüəllimlərlə, şagirdlərlə oturub-durmuşam. Meşədə mən dilsiz-ağızsız idim. Şəhərdə başıma dəmir papaq qoydular, mənə rəngbərəng sular içirtdilər, danışmağa başladım.
+– Mən məktəbdən gəlmişəm. İvlüəllimlərlə, şagirdlərlə oturub-durmuşam. Meşədə mən dilsiz-ağızsız idim. Şəhərdə başıma dəmir papaq qoydular, mənə rəngbərəng sular içirtdilər, danışmağa başladım.
 
 – Bizi də oralara qoyarlarmı? – deyə ondan soruşdular.
 

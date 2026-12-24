@@ -134,7 +134,7 @@ Səsdən, sözdən öncə ürək titrəyir.
 Deyib, «mənəm ölüm-dirim gücündə,
 Mənə doğru gəlin düz yol seçəndə,
 Duru olun işdə, əkin, biçində,
-Iki varlıq mənəm, mənim içimdə,
+İki varlıq mənəm, mənim içimdə,
 Yada salın məni yeyib içəndə,
 Döyüş vuruş keçir mənim ölçümdən,
 Mənəm baş-baş siz varlıqdan köçəndə,
@@ -304,7 +304,7 @@ Cırmaq-cırmaq yarır onun üzünü,
 Sözün gücü qılıncdan da itidir.
 
 Yaraqlılar bunu görüb sarsılır,
-Iki toplum bir- birinə qısılır,
+İki toplum bir- birinə qısılır,
 Turq önündə ikisi də basılır,
 Hamı sanki bir tanrədan asılı,
 Sözün gücü qılıncdan da itidir.

@@ -57,7 +57,7 @@ Umuzlarla, biləklərlə, ürəklərlə bərabər.
 
 Bu yarış,
 Bu axtarış
-Istiyor ki,
+İstiyor ki,
 Diyor ki,
 Könül dənizləri coşub qabarsın.
 Sağlamlaşıb şüuru hər işçinin,
@@ -81,4 +81,4 @@ Bizim yarış
 Nə deməkdir,
 Niçindir.
 Bu çırpınış, bu axtarış
-Ictimai cəmiyyəti sağlam qurmaq içindir.
+İctimai cəmiyyəti sağlam qurmaq içindir.

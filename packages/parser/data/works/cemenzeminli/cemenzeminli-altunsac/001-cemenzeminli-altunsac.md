@@ -18,7 +18,7 @@ Kinossenari
 *Yazın sonu. Boz, susuz səhra. Bəzi yerlərdə istidən qupquru qurumuş, cansız kolluq və tikanlar.*
 *Uzaqda yavaş-yavaş hərəkət edən dəvələr... Onların başı üzərində tutqun səma və qızmar-bəyaz*
 *buludların parçaları. Dərinlikdə, iki təpə arasında bir dəstə adam görünür... Torpaq işi gedir. Asta, zəif*
-*işləyirlər. Inşaatın rəisi, cavan mühəndis Qaplan, yanında üzü torlu və əlləri əlcəkli mühəndis Saryov.*
+*işləyirlər. İnşaatın rəisi, cavan mühəndis Qaplan, yanında üzü torlu və əlləri əlcəkli mühəndis Saryov.*
 *O, göz qabağına gətirdiyi ağcaqanadları qovurmuş kimi əllərini yellədir.*
 
 Qaplan. Mən elə fikirləşirdim ki, siz artıq birinci xətti qurtarmısınız. Müəyyən edilmiş vaxtı pozuruq. Mən Bakıda ayın axırına işi qurtaracağımıza söz vermişəm...
@@ -27,7 +27,7 @@ Saryov. Nə bacarırıq, edirik. Bellə çox uzağa getmək mümkün deyil!
 
 *Bu vaxt mühəndis Salman atın üstündə gəlir. O başdan-ayağa toz içindədir.*
 
-Salman. Mən bir neçə ekskavator tapa bilmişəm. Onları alanacan mənimki mənə dəydi. Indi işimiz həqiqətən irəli gedəcək.
+Salman. Mən bir neçə ekskavator tapa bilmişəm. Onları alanacan mənimki mənə dəydi. İndi işimiz həqiqətən irəli gedəcək.
 
 Qaplan. Bir neçə ekskavator? Bu, yaxşıdır... (pauza) Kürün səviyyəsi necədir? Rejimə nəzarət edirsinizmi?
 
@@ -167,7 +167,7 @@ Qaplan təhlükəli yerə tullanır. Mişka kisəyə görə tez-tez sahilə çı
 
 birdən onun həyəcanlı səsi eşidilir.
 
-Mişka. Ilan, ilan!.. Eh, lənətə gəlmiş zəhrimar!...
+Mişka. İlan, ilan!.. Eh, lənətə gəlmiş zəhrimar!...
 
 Qaplan (onun qışqırığına məhəl qoymayaraq çığırır). Tez olun kisə verin!
 
@@ -292,7 +292,7 @@ Qaplan. Qəm yemə, ana. Həsəni evləndirərik! Hər şey yaxşı olacaq!
 
 Qaplan. Siz niyə bekar oturmusunuz?
 
-Kəndlilər (ayağa qalxırlar). Iş yoxdur, ona görə də oturmuşuq. Deyirdiniz işçi yoxdur, bax, biz kolxozdan gəlmişik... Orada işi atmışıq, burada da heç bir şey yoxdur! Alətlər yoxdur, nədir? Kim çağırıb?
+Kəndlilər (ayağa qalxırlar). İş yoxdur, ona görə də oturmuşuq. Deyirdiniz işçi yoxdur, bax, biz kolxozdan gəlmişik... Orada işi atmışıq, burada da heç bir şey yoxdur! Alətlər yoxdur, nədir? Kim çağırıb?
 
 Səslər. Rəis Saryov!
 
@@ -302,7 +302,7 @@ Qaplan. Bir gəlin görək!
 *Axşamdır. Saryovun otağı. Salman onun yanındadır. Saryov pulverizator ilə mayeni tozlandıraraq*
 *ağcaqanadlarla mübarizə aparır.*
 
-Saryov (kinayə ilə). Nədir? Bu günkü incikliyinizin əvəzini çıxırsınız? Avam camaata görə Qaplan mənə öyüd-nəsihət verdi. Təzə xəbəri eşitmisiniz? Bu sizi maraqlandırar. Idarə layihənin hazırlanmasını bizim çox hörmətli Qaplana həvalə edib.
+Saryov (kinayə ilə). Nədir? Bu günkü incikliyinizin əvəzini çıxırsınız? Avam camaata görə Qaplan mənə öyüd-nəsihət verdi. Təzə xəbəri eşitmisiniz? Bu sizi maraqlandırar. İdarə layihənin hazırlanmasını bizim çox hörmətli Qaplana həvalə edib.
 
 Salman. Hə... Sizi incidiblər, yoldaş Saryov! Sizin çoxillik səriştəniz, sizin iş stajınız... başqa münasibətə layiq idi.
 
@@ -331,13 +331,13 @@ Abdullayev. Salamları var... iş gözləyirlər. Təfsilatı məktubdadır.
 
 Qaplan. Mən sizin yanınınza işlə əlaqədar gəlmişəm. Qalereyada iş necədir? Bu, məni narahat edir.
 
-Saryov. Hər şey necə lazımdır, eləcədir. Iş gedir.
+Saryov. Hər şey necə lazımdır, eləcədir. İş gedir.
 
 Qaplan. Sizi xəbərdar edirəm: mühəndis-Altunsaçın təcrübəsi göstərir ki, qrunt etibarlı deyil, bərkitmək lazımdır... Yoxsa...
 
 Salman. Mənə elə gəlir ki, inşaat materiallarını qənaətlə sərf etmək lazımdır. Qalereyanın özülü tab gətirər... Material fondu məhduddur.
 
-Tikinti yerində SES ön planda. Qaynar iş gedir. Altunsaç işlərə nəzər salır. Digər sahəyə keçir və Qaplanla görüşür. O, həyəcanlı və arxayındır. Işlər yaxşı gedir. Qaplan görüşdən məmnundur. O, qızın əlini möhkəm sıxaraq ona solğun gül verir.
+Tikinti yerində SES ön planda. Qaynar iş gedir. Altunsaç işlərə nəzər salır. Digər sahəyə keçir və Qaplanla görüşür. O, həyəcanlı və arxayındır. İşlər yaxşı gedir. Qaplan görüşdən məmnundur. O, qızın əlini möhkəm sıxaraq ona solğun gül verir.
 
 Altunsaç. Mən çox məmnunam. Burada güllər necə solğundur!
 
@@ -421,7 +421,7 @@ Salman. Sən bilirsən, Qaplan, mən səni müdafiə etdim. Həmişə də müdaf
 
 Qaplan (qəfil coşaraq, kəskin). Necə yəni “mən də türkəm, sən də türksən?” Sən bununla nə demək istəyirsən? Deməli, sən mənim layihəmin əleyhinəsən? Sən bunu mənə indi açıq deyirsən?
 
-Salman. Qışqırma. Məni sakit dinlə. Bu o deməkdir ki, biz, gənc mütəxəssislər, türklər, Ittifaq qarşısında biabır olmamalıyıq. Sən bir işə məftun olursan və mən səndə bu keyfiyyəti sevirəm. Ancaq məsləhət görürəm ki, bu hoqqanı buraxasan – o səni məhv edəcək, onu həyata keçirməyə çalışma. Bizim yazıq xalq boş yerə deməyib: “Çoxu istəyən azdan da olar”. Sənin layihənin mahiyyəti yoxdur.
+Salman. Qışqırma. Məni sakit dinlə. Bu o deməkdir ki, biz, gənc mütəxəssislər, türklər, İttifaq qarşısında biabır olmamalıyıq. Sən bir işə məftun olursan və mən səndə bu keyfiyyəti sevirəm. Ancaq məsləhət görürəm ki, bu hoqqanı buraxasan – o səni məhv edəcək, onu həyata keçirməyə çalışma. Bizim yazıq xalq boş yerə deməyib: “Çoxu istəyən azdan da olar”. Sənin layihənin mahiyyəti yoxdur.
 
 Qaplan (Salmana sınayıcı nəzərlərlə baxaraq). Bütün bunları necə başa düşək? Bunu sən, partiyaçı deyirsən: “Bizim yazıq xalq”? O, niyə yazıq olsun ki?
 

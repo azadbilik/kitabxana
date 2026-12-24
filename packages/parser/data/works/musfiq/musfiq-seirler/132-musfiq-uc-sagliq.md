@@ -132,7 +132,7 @@ Ellər gözəli də xofə düşmədən
 İçər çiçək kimi onun suyundan,
 Dünyada ləzzətli nə var ki, bundan?!
 Qopdu alqış, gurultu: – Yaşasın ərlər!
-Biri gülərək dedi: – Indi içərlər!
+Biri gülərək dedi: – İndi içərlər!
 Yaşasın sağlam ata, qüvvətli bağban!
 Yaşasın dünyadakı solmaz gülüstan!
 Qədəhlər cingildədi, tar dilə gəldi;

@@ -25,7 +25,7 @@ Qoca Kəbusey bir şeylər düşünür, gülümsəyirdi.
 
 – Ha-ha-ha!.. Mən belə, qırx il əvvəl başqa bir zövq, başqa bir nəşə duyurdum.
 
-– Elə, elə! Indi artıq qocaldıq, qüruba doğru gedirik. Bir gün olacaq ki, üfüq bizi arxasında gizləyəcək... Tühaf bir gərdiş: gəldik, getdik; gəlib getmişlər və... gələcəklər... gedəcəklər. İştə, əzəliyyət və əbədiyyət!
+– Elə, elə! İndi artıq qocaldıq, qüruba doğru gedirik. Bir gün olacaq ki, üfüq bizi arxasında gizləyəcək... Tühaf bir gərdiş: gəldik, getdik; gəlib getmişlər və... gələcəklər... gedəcəklər. İştə, əzəliyyət və əbədiyyət!
 
 Cürceys gülümsədi və hüznlü bir düşüncəyə dalan Kəbuseyi süzərək:
 
@@ -45,7 +45,7 @@ Sözlərindən maraqlanıb, qocaların ətrafına toplandıq. Müəllim bizi sü
 
 Gözlərini Kəbuseydən ayırmayan Cürceysin marağı bir az da artdı:
 
-– Ərən, gəldiyimə peşmanam: həyatımda ictimai işlərdən başqa bir şey tanımaz, mücərrəd fikirlərlə uğraşmazdım. Indi malik olduğum şəxsdən başqa məndə ayrı bir şəxs oyatdın. Onun suallarına cavab verməkdən acizəm.
+– Ərən, gəldiyimə peşmanam: həyatımda ictimai işlərdən başqa bir şey tanımaz, mücərrəd fikirlərlə uğraşmazdım. İndi malik olduğum şəxsdən başqa məndə ayrı bir şəxs oyatdın. Onun suallarına cavab verməkdən acizəm.
 
 – Oyananı uyut! Çəkilən hüdudu keçməyə İnsan müstəid deyil.
 
@@ -123,7 +123,7 @@ Filosofun çöplərinə gözü sataşan Ceyniz gülümsədi və qolumu sıxaraq:
 
 Mən gülməkdən özümü güclə saxladım. İlyus axırda gözlərini büsbütün yumdu və sözə başladı:
 
-– Vətəndaşlar, – dedi. – Bu masanın arxasında oturduğum ilk gündən əlli beş bahar keçir. Bu nə deməkdir? – Təbiətin əlli beş dəfə ölüb dirilməsi deməkdir. Ilin dəyişməsi qarşımızda yel vurarkən sönüb dirilən bir şamı andırdığı kimi, İnsan həyatı da əbədiyyət qarşısında belə bir şeydir. Biri sönər, o biri yanar. Fərdlər dəyişilir, lakin həyat baqi qalır...
+– Vətəndaşlar, – dedi. – Bu masanın arxasında oturduğum ilk gündən əlli beş bahar keçir. Bu nə deməkdir? – Təbiətin əlli beş dəfə ölüb dirilməsi deməkdir. İlin dəyişməsi qarşımızda yel vurarkən sönüb dirilən bir şamı andırdığı kimi, İnsan həyatı da əbədiyyət qarşısında belə bir şeydir. Biri sönər, o biri yanar. Fərdlər dəyişilir, lakin həyat baqi qalır...
 
 İştə, bu gün keçmişə qarışmaq istəyən baharlarımızdan birini yeni həyata əlavə edirik. Yaşasın keçmişlə gələcəyin arasında əbədi bir körpü təşkil edən gənclik!
 
@@ -366,7 +366,7 @@ Bu əsnada Ahənəsb mübahisəyə qarışdı:
 
 Qəbilə şurası bunların yeyəcək, geyəcək və bütün ehtiyaclarını təmin etmişdi.
 
-Əlillər evində Nimradın məktəbinə getdik. Idmanda gördüyümüz uşaqların hamısı burada idi.
+Əlillər evində Nimradın məktəbinə getdik. İdmanda gördüyümüz uşaqların hamısı burada idi.
 
 Nimrad öz məktəbi və təhsil üsulu haqqında izahat verdi:
 
@@ -394,7 +394,7 @@ Kəbusey gəncin alnından öpdü.
 
 – Nimraddan sonra Kavus dərsə başladı:
 
-– Musiqi, – dedi, – zəhməti nəşələndirmək üçündür. Həyat çətinlikləri qarşısında musiqi İnsanda ruh yüksəkliyi və mübarizə hissi oyadarsa, böyük bir amil olduğunu isbat edər. Iştə, musiqimizin məqsədi bu!
+– Musiqi, – dedi, – zəhməti nəşələndirmək üçündür. Həyat çətinlikləri qarşısında musiqi İnsanda ruh yüksəkliyi və mübarizə hissi oyadarsa, böyük bir amil olduğunu isbat edər. İştə, musiqimizin məqsədi bu!
 
 Kavus musiqi haqqında bəslədiyi fikirlərin doğruluğunu isbat etmək üçün çocuqlara bir neçə hava çaldırdı.
 
@@ -719,7 +719,7 @@ Mimrə işdən aralanmadı. Palçıqdan bir şey qayırmaqda idi. İki hordan<su
 
 Mimrə hiddətlə:
 
-– İş zamanı söhbət olmaz! – dedi və onun sözlərini kəsdi. Mimrənin sözləri haman bizi xəndəyə sövq etdi. Işə başladıq. Lakin yeməkdən sonra çalışmağa çox da həvəsimiz yox idi. Hamımızda bir süstlük vardı.
+– İş zamanı söhbət olmaz! – dedi və onun sözlərini kəsdi. Mimrənin sözləri haman bizi xəndəyə sövq etdi. İşə başladıq. Lakin yeməkdən sonra çalışmağa çox da həvəsimiz yox idi. Hamımızda bir süstlük vardı.
 
 Bir də Mimrə başımızın üstünü kəsdi. Palçıqlı əllərini belinə qoyub tamaşa edər-etməz sanki bizə qüvvət gəldi, əmək şərqimiz haman dilimizin ucundan töküldü.
 
@@ -838,7 +838,7 @@ Xalılar toxuduq, yataq yapdıq, palçıqdan qablar qayırıb kürələrdə biş
 
 Yazın ilk ayında ulus şurasının qərarına görə səfərə çıxmam icab etdi. İki aya qədər şimal tərəfdəki ölkələri gəzib dönməli idim.
 
-Umuzumdakı torbaya bir günlük azuqə qoydum, əlimə bir uzun əsa alıb, yola düşdüm. Ikinci axşam bir suyun kənarında qurulmuş çadırlara rast gəldim. Ətraf təpələrdə ilxı otlayır, xalq çadırların qarşısında çalıb oynayırdı. Yaxınlaşdıqda itlər hər tərəfdən üzərimə hücum etdi. Uzun geyimli və saçlarının uclarından gümüş parçaları sallanan qızlar yüyürüşərək itləri qovdular. İrəliləyib, ocağın üzərində asılan qazanın bir yanında oturdum. Qonaq olduğumu duyaraq, su gətirib ayaqlarımı yudular, yemək verdilər, sonra ağacın altında yatdım.
+Umuzumdakı torbaya bir günlük azuqə qoydum, əlimə bir uzun əsa alıb, yola düşdüm. İkinci axşam bir suyun kənarında qurulmuş çadırlara rast gəldim. Ətraf təpələrdə ilxı otlayır, xalq çadırların qarşısında çalıb oynayırdı. Yaxınlaşdıqda itlər hər tərəfdən üzərimə hücum etdi. Uzun geyimli və saçlarının uclarından gümüş parçaları sallanan qızlar yüyürüşərək itləri qovdular. İrəliləyib, ocağın üzərində asılan qazanın bir yanında oturdum. Qonaq olduğumu duyaraq, su gətirib ayaqlarımı yudular, yemək verdilər, sonra ağacın altında yatdım.
 
 Sabah erkən çadırlar yığıldı, ilxı toplanıb yükləndi, yola düşdülər.
 
@@ -1166,7 +1166,7 @@ Baş xatın taxtına yıxıldı. Gözləri yaşlı qızlar hər tərəfdən ona 
 
 O biri gün şahzadənin dəfn mərasimini keçirdik. Qullar iyirmi addım uzunu və iyirmi addım enliyində iki adam boyu bir yer qazdılar.
 
-Dibinə söyüd yarpaqları döşəndi. Şahzadənin çadırı bütün müxəlləfatı ilə buraya yerləşdirildi. Meyiti geyindirib, silahlarla bərabər yatağına uzatdılar, çadıra gətirdilər. Irəliki gün diz çökən on səkkiz qız Alpatay adlı çopur bir cəllad tərəfindən bir-bir boğulub öldürülmüşdü. Bunları da şahzadənin ətrafına düzdülər. Şahzadənin atı boğulub, çadırın qapısına bağlandı.
+Dibinə söyüd yarpaqları döşəndi. Şahzadənin çadırı bütün müxəlləfatı ilə buraya yerləşdirildi. Meyiti geyindirib, silahlarla bərabər yatağına uzatdılar, çadıra gətirdilər. İrəliki gün diz çökən on səkkiz qız Alpatay adlı çopur bir cəllad tərəfindən bir-bir boğulub öldürülmüşdü. Bunları da şahzadənin ətrafına düzdülər. Şahzadənin atı boğulub, çadırın qapısına bağlandı.
 
 Qəbir torpaqla örtülmədən əvvəl xaqan, onun hərəmi və dayə gəldi.
 
@@ -1284,7 +1284,7 @@ Xaqanın şiddətli əmrinə rəğmən Quzatay tapılmadı. Bir də ordunun qüv
 
 Təcili surətdə saraya çağırıldım. Xaqanın qəzəbi hədsizdi. Çadırda gəzinərək:
 
-– Qədər doğru imiş, – dedi. – Indi çarəsini göstər!
+– Qədər doğru imiş, – dedi. – İndi çarəsini göstər!
 
 Əlimi üzümə dayaq verərək fikrə daldım. Bir neçə dəqiqə cavab vermədim. Halımdan mütəəssir olaraq xaqan da sakit oldu, taxtına əyləşərək sükuti-qəlblə cavabımı gözlədi.
 
@@ -1486,7 +1486,7 @@ Bu sözlərdən sonra Okabay təkrar fikrə getdi. Birdən üzündə bir ümid p
 
 – Mənim ordum qədər qüvvətli ordusu varmı?
 
-– Indi yoxsa da bir ay sonra olacaq.
+– İndi yoxsa da bir ay sonra olacaq.
 
 – Haradan alacaq ki?..
 
@@ -1550,7 +1550,7 @@ Bu fikir Runca xatının ağlına batdısa da, təsvib etməkdə tərəddüd gö
 
 – Durmaq zamanı deyil! – dedim. – Qarşında Okabay kimi nüfuzlu bir sərkərdə var. Sabah Quzatayın ölüm xəbərini ordu bilərsə, hamısı
 
-Okabayın ətrafına toplanar. Iskitin təbiətən başıpozuqluğunu bilirsən.
+Okabayın ətrafına toplanar. İskitin təbiətən başıpozuqluğunu bilirsən.
 
 Bunları yalnız igid bir sərkərdə intizama sala bilər. Əgər nüfuzlu bir sərkərdə yox isə bir xaqan olmalı.
 
@@ -1880,7 +1880,7 @@ Onu özümə tərəf cəlb etdim, öpmək istədim, buraxmadı.
 
 – Həyat fikir eləməyə dəyməz! – deyə təsəlli vermək istədim.
 
-– Biləks, – dedi, – fikir lazımdır. Məni bu axşam buraya gətirən də o fikirdir. Intiqam hissi ilə dolu köksümü düşmən qafasında partlatmaq istəyirəm.
+– Biləks, – dedi, – fikir lazımdır. Məni bu axşam buraya gətirən də o fikirdir. İntiqam hissi ilə dolu köksümü düşmən qafasında partlatmaq istəyirəm.
 
 – Bu intiqam hissi məndə də var. Lakin coşqun qanımızı soyutduqdan sonra intiqam almalıyıq, yoxsa...
 
@@ -2027,7 +2027,7 @@ Heyət üzvləri ayağa qalxaraq məni bağırlarına basdılar.
 
 Sonra mənim təklifimə görə iskit məsələsi ətraflı surətdə müzakirə edildi. Onları yeni quruluşa öyrətmək üçün bir çox qərarlar çıxdı.
 
-İskitləri bir neçə qəbiləyə bölmək və aralarında qəbilələr ittifaqına mənsub adamlardan mütəşəkkil silahlı qüvvələr saxlamaq məsləhət görüldü. Iskit gənclərinin tərbiyə olunmasının böyük əhəmiyyəti ayrıca qeyd olundu.
+İskitləri bir neçə qəbiləyə bölmək və aralarında qəbilələr ittifaqına mənsub adamlardan mütəşəkkil silahlı qüvvələr saxlamaq məsləhət görüldü. İskit gənclərinin tərbiyə olunmasının böyük əhəmiyyəti ayrıca qeyd olundu.
 
 İskitləri cənuba atan şəraitin daimi olduğunu nəzərə alaraq dedim:
 
@@ -2049,7 +2049,7 @@ Bilsən, Çopo, hərbdən nə qədər bıqdım. Bütün ruhum laşə qoxuyur.
 
 – Sülh sözü Ərdicanı daima gülümsədir. Sülh məfhumu iskit zehniyyətinə yerləşən şey deyil, biz yıxar, yakar və dağıdarıq. Hərb bizim üçün qədərlənmişdir.
 
-– Ərdica, – dedim, – bir dəfə də olsa istirahət duyan bir adam müharibə arzusuna düşməz. Iskitlər istirahət görmədikləri üçün cəngavərdirlər.
+– Ərdica, – dedim, – bir dəfə də olsa istirahət duyan bir adam müharibə arzusuna düşməz. İskitlər istirahət görmədikləri üçün cəngavərdirlər.
 
 Bir də köçəri həyat nəticə etibarilə müharibə ilə qurtarar. Biz oturaq olduğumuz üçün hərb tərəfdarı deyilik.
 
@@ -2069,7 +2069,7 @@ Qapı açıldı. Ceyniz içəri girdi, gəldiyindən məmnun oldum. Hələ təkl
 
 – Çopo, səni fikirli görürəm, – dedi. – Yəqin Nuşanın dərdi səni darıxdırır.
 
-– Yox. Nuşanın dərdi unuduldu. Indi ürəyim başqa sənəmə tapınır.
+– Yox. Nuşanın dərdi unuduldu. İndi ürəyim başqa sənəmə tapınır.
 
 – Duydum... – Ərdica.
 
@@ -2093,7 +2093,7 @@ Mənalı baxışıma cavab olaraq:
 
 – “Qoç”la rabitəniz qüvvətlidirmi?
 
-– Qüvvətlidir. Iskit təhlükəsi bütün qəbilələri vahid bir şəklə saldı.
+– Qüvvətlidir. İskit təhlükəsi bütün qəbilələri vahid bir şəklə saldı.
 
 “Yel”dən yeni-yeni fikirlər doğduğu üçün ulusumuz bir məbəd şəkli almış, bütün qəbilələrin gəncləri ulusa gələrək quruluşumuz və təsərrüfatımızla aşina olmağı özlərinə borc bilirlər.
 
@@ -2194,7 +2194,7 @@ Yenə Milnir əlində qopuz meydana çıxdı və gözəl səslə oxudu.
 *Naçar, naçar, naçar, naçar.*
 *Milnir:*
 
-*Irəlidə barları var.*
+*İrəlidə barları var.*
 *Qızlar:*
 
 *Naçar, naçar, naçar, naçar.*
@@ -2239,7 +2239,7 @@ Sözümüz baqidir.
 
 – Çopo, əvvəl mən də başqaları kimi qəbilə həyatına zidd idim.
 
-Səfəri yaşayış, macəralar, saray təntənəsi hələ beynimi istila etmədə idi. Ilk zəhmət mənə yeni bir zehniyyət bağışladı. İndi keçmişin xəstə irsindən tamamilə xilas olmuş bir adamam, səadətimin hüdudu yoxdur.
+Səfəri yaşayış, macəralar, saray təntənəsi hələ beynimi istila etmədə idi. İlk zəhmət mənə yeni bir zehniyyət bağışladı. İndi keçmişin xəstə irsindən tamamilə xilas olmuş bir adamam, səadətimin hüdudu yoxdur.
 
 – Bu səadətin başlıca səbəbi mən olduğumdan özümü məsud zənn etməkdə haqlıyam, – dedim.
 

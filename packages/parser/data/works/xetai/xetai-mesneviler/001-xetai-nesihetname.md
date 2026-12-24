@@ -21,7 +21,7 @@ Təriqi-eşq içində müstəqim ol.
 Təfərrücəhli ol aləmdə sadiq,
 Təhəyyür şö’leyi-didarə aşiq.
 Hər iş kim, dutasan, eşq ilə dutgil,
-Iki sanmaqlığı, ey can, unutgil.
+İki sanmaqlığı, ey can, unutgil.
 Niyazmənd ol müdamyol içrə doğru
 Ki, surət təbdil edib olma oğru.
 Yəqin bil doğruluq dost qapusudur,
@@ -34,11 +34,11 @@ Qəbul olmaz niyazi, həm nəmazi.
 Bu cismi mə’rifət abində pak et.
 Ki, mənlik mənzilin məhv eylə daim,
 Ola gör eşq ilə xidmətdə qaim.
-Irə ta Fəzli-həqdən sana ən’am,
+İrə ta Fəzli-həqdən sana ən’am,
 Düşə qəlbinə rəhmət feyzi-ilham.
 Xəbərdar olasan həq canibindən,
 Çıxar zati-şərifin kibrü kindən.
-Irişə halinə eşqi-ilahi,
+İrişə halinə eşqi-ilahi,
 Ola canində daim dərdü ahi.
 Dilində fəthü dövlət ola yahu,
 Künüldə hikməti-yahu yamənhu.
@@ -53,7 +53,7 @@ Ki, misli yox onun zatinə həmta.
 Mübərradır xamudan şöylə hudur.
 Münəzzəhdir xamudan eyni-zati,
 Vəli hər şeydə zahir mö’cüzati.
-Ikilikdən bəridir zati-mütləq,
+İkilikdən bəridir zati-mütləq,
 Kəmali-qüdrətinə söylə səddəq.
 Özidir hər işə sərkarü me’mar,
 Bu rəmzi anlagil, ey əhli iqrar.
@@ -166,7 +166,7 @@ Təşəbböh eylə, ey can, xanədanə,
 Yolunda qalma onun cismü canə.
 Cəmali-Mustafayə ver səlavat,
 Olasan cümlədən sağü səlamət.
-Ibadətlər başıdır, ey qarındaş,
+İbadətlər başıdır, ey qarındaş,
 Səlavat eşq ilə gər ola yoldaş.
 Kimin eşqinə yaratdı cəhani,
 Budur eyni-ibadət tani ani.
@@ -209,7 +209,7 @@ Musa Kazım, Əli, Musa Rzayə,
 Rza vergil yəqin ali-əbayə.
 Təqiyyü ba Həqi şah əskəridən,
 Ola görgil imamlar gövhəridən.
-Irişdi və’deyi-əhdi-Məhəmməd,
+İrişdi və’deyi-əhdi-Məhəmməd,
 Zühur edə özün məhdi-Məhəmməd.
 Bu on iki imamə qıl e vallah.
 Əgər mö’ min isə yarıcın Allah.
@@ -234,7 +234,7 @@ Edərsən mundan axır seyran onda,
 Nə köşkü təxt yaparsan yə’ni munda?
 Yükün zülm isə arxandan buraxgil,
 Təfərrüc eyləyib didarə baxgil.
-Irəsən mənzilə oynayə, gülə
+İrəsən mənzilə oynayə, gülə
 Ki, şəklin bənzəyə gülşəndə gülə.
 Bu dünya möhnətin vəhdətə dəgşür,
 Özüni sidq ilə sən şaha dapşur.
@@ -258,7 +258,7 @@ Nə kim vardır bu surətdə göründi,
 Təcəlla şövqini munda gör indi.
 Ki, munda görmiyən can onda görməz,
 Qalur ol vəslini, cananə irməz.
-Bu vəchin təfsiri Tövratü Incil,
+Bu vəchin təfsiri Tövratü İncil,
 Edərlər oni fürqan əhli tə’vil.
 Şəriət və təriqət yollarıdır,
 Ki, mə’rifət, həqiqət hallarıdır.
@@ -303,7 +303,7 @@ Kimin ki, mə’ni içrə zati yoxdur,
 Çürükdür sözünün bünyadi yoxdur.
 Yəqin sidq aşiqin sərmayəsidir,
 Bu rəmzi bil ki, ol can ayəsidir.
-Iman əhli isən, ey can, vəleykin,
+İman əhli isən, ey can, vəleykin,
 Ki, cismü canü dildə dutmagil kin.
 Budur sözüm sana, məndən əmanət,
 
@@ -324,7 +324,7 @@ Kəmali-ismi-əsmasi həqiçün,
 Həm ol ismül-müsəmmasi həqiçün.
 Müsəlla, ərşü fərş naxış həqiçün,
 Həm ol gögdən enən yağış həqiçün,
-Imam Həsən şəhid canı həqiçün,
+İmam Həsən şəhid canı həqiçün,
 Tökülən şah Hüseyn qanı həqiçün,
 Ənəlhəq söyləyən Mənsur həqiçün,
 Şəhidlər üstə düşən nur həqiçün,

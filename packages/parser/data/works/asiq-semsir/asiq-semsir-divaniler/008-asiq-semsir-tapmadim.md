@@ -18,7 +18,7 @@ Qəvvas kimi dəryalarda nə zamandı üzürəm,
 Ləl axtardım çox dərində, qiymətli daş tapmadım.
 
 Mən aldandım xülyalara, uydun yağlı dillərə,
-İxtiyarım, külli-varım vermİŞəm bəd əllərə,
+İxtiyarım, külli-varım vermişəm bəd əllərə,
 Kimə gizli sirr dedimsə, açdı yayda ellərə,
 Xainləri qəlbi doğru, sirrə sirdaş tapmadım.
 

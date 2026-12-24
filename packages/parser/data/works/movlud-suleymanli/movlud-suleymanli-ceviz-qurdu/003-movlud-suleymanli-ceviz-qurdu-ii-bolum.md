@@ -102,7 +102,7 @@ Mustafayla bir yerdə keçib alaçığın qabağında kötüyün üstə oturdula
 
 Samovar avaza düşmüşdü, Narınc da gəlib oturdu, yaşmanıb mollaya baxdı.
 
--Hə, - dedi yenə, - Oğuz atanın doqquz yüz doxsan doqquz yaşı vardı, amma vardan-dövlətdən heç nəyi yox idi. Axır-axırda belə bir alaçıq düzəltdi ki, gün olanda başını gizlətsin. Günortadı, başı alaçıqda, özü bayırda, uzanıb dincəlirdi. Tanrı, - molla o yan-bu yana boylanıb tələsik salavat çevirdi, dodaqlarının ucunda ayrı şeylər pıçıldadı. Narınc da əlini üzünə çəkdi, əlini üzünə çəkib qurtaranacan da ürəyindən bir duyğu keçdi, - "Allah, qurbanın olum, mənə uşaq ver"... - Hə, Oğuz ata biclik bilməzdi, pislik bilməzdi, ona görə də bir qırıq uşaq da onu aldadırdı. Doqquz yüz doxsan doqquz il doqquz ay, doqquz gün keçəndə vaxt tamam oldu. Oğuz ata başını alaçıqdan çıxartdı ki, Əzrayıl yanında oturub, gülümsəyir. - Yatmışdınmı? - dedi Əzrayıl. -Yox, eləcə uzanmışdım. - GəlmİŞəm, - dedi Əzrayıl. - Görürəm, - Oğuz ata qanrılıb alaçığa baxdı, başını buladı, - hayıf. Əzrayıl dedi, - bu boyda ömür sürdün, bəs olmadı mı? - Yox, - dedi Oğuz ata, - onunçün eləmirəm, əmək çəkib alaçıq qurdum, əməyimə hayıfım gəldi... İndi, ay oğul, - molla öz evinə işarə elədi, - əmək çəkib iş görürük, nolsun?
+-Hə, - dedi yenə, - Oğuz atanın doqquz yüz doxsan doqquz yaşı vardı, amma vardan-dövlətdən heç nəyi yox idi. Axır-axırda belə bir alaçıq düzəltdi ki, gün olanda başını gizlətsin. Günortadı, başı alaçıqda, özü bayırda, uzanıb dincəlirdi. Tanrı, - molla o yan-bu yana boylanıb tələsik salavat çevirdi, dodaqlarının ucunda ayrı şeylər pıçıldadı. Narınc da əlini üzünə çəkdi, əlini üzünə çəkib qurtaranacan da ürəyindən bir duyğu keçdi, - "Allah, qurbanın olum, mənə uşaq ver"... - Hə, Oğuz ata biclik bilməzdi, pislik bilməzdi, ona görə də bir qırıq uşaq da onu aldadırdı. Doqquz yüz doxsan doqquz il doqquz ay, doqquz gün keçəndə vaxt tamam oldu. Oğuz ata başını alaçıqdan çıxartdı ki, Əzrayıl yanında oturub, gülümsəyir. - Yatmışdınmı? - dedi Əzrayıl. -Yox, eləcə uzanmışdım. - Gəlmişəm, - dedi Əzrayıl. - Görürəm, - Oğuz ata qanrılıb alaçığa baxdı, başını buladı, - hayıf. Əzrayıl dedi, - bu boyda ömür sürdün, bəs olmadı mı? - Yox, - dedi Oğuz ata, - onunçün eləmirəm, əmək çəkib alaçıq qurdum, əməyimə hayıfım gəldi... İndi, ay oğul, - molla öz evinə işarə elədi, - əmək çəkib iş görürük, nolsun?
 
 Narınc başını silkələyib gülümsədi:
 
@@ -404,7 +404,7 @@ Boynunu arabaya sarı uzatdı. Üzü bayaqdan gülürdü, boynunu arabaya sarı 
 
 Ərəb ədəbiyyatı
 
-İlxıçı əvvəl bilmədi Narınc nə deyir. Xeyli aralanandan sonra başa düşdü. Dönüb yolun tərsinə, üzü onlara sarı oturdu. Gülümsəyirdi. Papağını çıxardıb yanına qoydu. Narınc naxırçının arvadının ətəyindən çəkİŞdirdi:
+İlxıçı əvvəl bilmədi Narınc nə deyir. Xeyli aralanandan sonra başa düşdü. Dönüb yolun tərsinə, üzü onlara sarı oturdu. Gülümsəyirdi. Papağını çıxardıb yanına qoydu. Narınc naxırçının arvadının ətəyindən çəkişdirdi:
 
 -Soruş kimdi gələn, adı nədi?
 
@@ -552,7 +552,7 @@ Qalxıb toy damına getdilər. İdarənin qabağındakı balaca bağçada təzə
 
 -Əssəlamün-əleyküm!
 
-Toy damı uşaqla doluydu. Arı kimi səs-səsə vermİŞdilər. Coğrafiya müəllimi qapıya söykənmişdi. Molla Qaranı görən kimi papağını gözünə basıb pıqqıldadı. Molla dodağının altında:
+Toy damı uşaqla doluydu. Arı kimi səs-səsə vermişdilər. Coğrafiya müəllimi qapıya söykənmişdi. Molla Qaranı görən kimi papağını gözünə basıb pıqqıldadı. Molla dodağının altında:
 
 -Sırtıq köpəyoğlu, gülür yenə, - dedi.
 

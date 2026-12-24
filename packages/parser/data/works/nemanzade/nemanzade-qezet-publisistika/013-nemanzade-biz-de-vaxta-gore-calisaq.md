@@ -45,7 +45,7 @@ Düçari-niqməti təhzib qıldınız vaveyla.
 
 Bu qövm ikən, bu vətətıkən vəli nemətiniz.
 
-Devamİ-cəhl ilə zənn etməyin dəvam eylər.
+Devami-cəhl ilə zənn etməyin dəvam eylər.
 
 Nihayete iriyer ömri-biodalətiniz.
 

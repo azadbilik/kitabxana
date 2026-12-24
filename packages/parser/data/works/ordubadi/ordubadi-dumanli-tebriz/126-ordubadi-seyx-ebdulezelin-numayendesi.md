@@ -99,7 +99,7 @@ Daş qələmin və başqa dəsmalların içərisində olan yazılar bir-birinin 
 
 Mister Çarlz Vilyam Bağdadda mister Tomas ilə görüşmək üçün Təbrizdəki ingilis konsulundan göstəriş almışdı.
 
-Başqa bir vəsiqədə də Çarİz Vilyamın Təbrizdəki ingilis konsulxanasından para almadığı və «Rasta» vasitəsilə təmin ediləcəyi göstərilmişdi.
+Başqa bir vəsiqədə də Çariz Vilyamın Təbrizdəki ingilis konsulxanasından para almadığı və «Rasta» vasitəsilə təmin ediləcəyi göstərilmişdi.
 
 Dəsmallarda olan yazıları öyrəndikdən sonra, bütün vəsiqələri miss Hannanın evində yandırdıq.
 

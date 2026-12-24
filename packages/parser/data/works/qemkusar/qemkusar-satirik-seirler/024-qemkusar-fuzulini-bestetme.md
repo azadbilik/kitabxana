@@ -30,7 +30,7 @@ Molla olmaq belə bir qövmə böyük nemətdir.
 Ne rəva kim məni ondan çıxara zəfı-tənim” .
 
 Hansı bir şəhrə və ya kəndə ki düşdü güzərim,
-Olacaq gündə kababım, bİlirəm, simü zərim,
+Olacaq gündə kababım, bilirəm, simü zərim,
 Olmuyubdur əliboş övdət edəm bir səfərim,
 “Eşq sərgəştəsiyəm, seyli-sirişk içrə yerim,
 Bir hübabəm ki, havadan doludur pirəhənim” .

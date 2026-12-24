@@ -17,7 +17,7 @@ Bu görüşdən dolayı çox şad olub bağa girdik. Salamlaşdıqdan və əhval
 
 Dostumla neçə sənə idi görüşməmişdim.
 
-Ona görə keçmiş günlərdən, İndİki vəziyyətimizdən uzun-uzadı söhbət elədik. Dostum deyirdi:
+Ona görə keçmiş günlərdən, İndiki vəziyyətimizdən uzun-uzadı söhbət elədik. Dostum deyirdi:
 
 – Zəmanə çox adamın burnunu ovub, çox adamlara öz məqamlarını göstərib. Ciblərində pulu çox görüb allahlıq iddiası eləyənlər indi küçələrdə tülkü sifətində gəzirlər. Bir vaxtı mənim salamımı almayanlar, İndi özləri mənə qabaqca salam verirlər. insanlığı pulun çoxluğunda bilənlər, “bu adamın cibində bir qəpiyi yoxdur, onun ağzına baxmayın” deyənlər İndi görürlər ki, qüvvət pulda deyilmiş. Uşaqlarını xəlvət intibahnamə paylamaları üçün evdən qovan atalar İndi gəlib haman uşaqların kölgələrinə qısılırlar. Hərəkətlərindən qan qoxusu gələn qoçular indi quzuya dönüblər... Quru danışıqdan fayda çıxmaz. Dur, enək bağın ayağındakı meydançaya. Bir şüşə sərin su alıb ortalığa qoyub, söhbət vuraq... Bəlkə işin var idi, sənin işindən avara elədim? – İşim-mişim yoxdur bilmərrə, bu gün avarayam.
 

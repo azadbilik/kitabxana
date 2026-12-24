@@ -50,7 +50,7 @@ Lə’lin kimi yaşı alə dönmüş.
 Dür kimi sözün dutub qulağə,
 Düşmüş çü vəfan özü irağə.
 Belin təkidir zəif avaz,
-Işin təki halı müxtəlif saz.
+İşin təki halı müxtəlif saz.
 Gözü yüzünüzdə zəngulun tək,
 Pür lərzə vücudu mərğulun tək,
 Düşmüş zənəxin misali çahə,
@@ -60,7 +60,7 @@ Mehrin təki yox da həddi anın.
 Gözün təki cismi sayruluğda,
 Qaşın kimi taği ayruluğda.
 Güzgün tək özin dilər müqabil,
-Irməz çü rəqib rəncə qabil.
+İrməz çü rəqib rəncə qabil.
 Saçın təki başı payə düşmüş,
 Fəryad ilə çəngü nayə düşmüş.
 Alətləri mehr ola günüz tək,

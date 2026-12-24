@@ -17,7 +17,7 @@ Yarın cəfası cümlə vəfadır, cəfa degil,
 Yarım cəfa qılur deyən əhli-vəfa degil.
 
 Mə’şuqu hər nə qılsa rəvadır mühibbinə,
-Illa fəraq oduna yaxmaq rəva degil.
+İlla fəraq oduna yaxmaq rəva degil.
 
 Hər kimsənin ki, qibləsi, ey can, sən olmadın,
 Irağə düşdü Kə’bədən, əhli-səfa degil.

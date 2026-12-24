@@ -13,7 +13,7 @@ status: PUBLISHED
 Yenə də qapının torpağı havası başıma düşübdür,
 Hər nə varsa onda, mənə bu hava düşübdür.
 
-Mənim üçün ahü nalədən yaxşı nə ola bilər ki, indi Işim sənin kimi zalim gözələ düşübdür.
+Mənim üçün ahü nalədən yaxşı nə ola bilər ki, indi İşim sənin kimi zalim gözələ düşübdür.
 Nə üçün gözündən mənə sarı bir baxış olmur,
 
 Məgər İnsanlıq qaydası aradan gedibdir,

@@ -117,7 +117,7 @@ Daşdan üzərində var neçə surət,
 Misli yox cahanda, doğurur heyrət.
 Barının üstündə daşdan heykəl var,
 Baxsa Ərjəng ona heyrətdə qalar.
-EşitmİŞ ustadlar ustadlarından
+Eşitmiş ustadlar ustadlarından
 Qalmış bu, Fərhadın övladlarından.
 Bakı qalası da durub dəryada,
 Noşəhr qalası ki, dayanıb suda.

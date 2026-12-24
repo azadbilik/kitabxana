@@ -17,7 +17,7 @@ Coşaraq incə bir tərənnümlə,
 Sənə bir bax nə söylüyor, dinlə…
 Bu gün uğrunda çarpışan, vuruşan
 Yavrular, qönçələr, gözəl qızlar,
-Hərə bir yİldırım, yanar vulkan
+Hərə bir yildırım, yanar vulkan
 Kimi gurlar, coşar, çaxar, qaynar.
 Dərələr, dağlar, ölkələr aşıyor,
 Bir yığın odlu yavrular qoşuyor.

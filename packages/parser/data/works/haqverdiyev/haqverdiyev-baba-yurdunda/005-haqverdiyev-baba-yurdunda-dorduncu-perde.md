@@ -53,7 +53,7 @@ Dedim: ay yar, qadan mən allam,
 
 Dedi: səbr elə, zaman var, ay zalım,
 
-Dedim: ay gül, həmdəmin kİmdir?
+Dedim: ay gül, həmdəmin kimdir?
 
 Dedi: həmdəmim bülbüldür.
 

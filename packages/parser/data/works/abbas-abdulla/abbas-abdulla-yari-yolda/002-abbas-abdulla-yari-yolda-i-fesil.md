@@ -869,7 +869,7 @@ Canından keçməyi öyrətməlidi.
 Xalqın taleyini tapşırmaq olmaz
 Hər qarınquluya, hər yelbeyinə.
 Mən xalqa nökərəm adımdı knyaz,
-Kimi incitmİŞəm özün deyinən?
+Kimi incitmişəm özün deyinən?
 
 Ya Qurucu David, ya da Tamara
 Bu xalqı, Vətəni sevməyibdimi?

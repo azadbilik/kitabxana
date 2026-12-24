@@ -41,7 +41,7 @@ status: DRAFT
 
 12. A. Larde La formation du reurle grec.
 
-13. C. Nuart La Perse antique et la civilisation Iranienne.
+13. C. Nuart La Perse antique et la civilisation İranienne.
 
 14. Delaporte. La Mesorotamie (les civilisations babylonienne et assyrienne).
 

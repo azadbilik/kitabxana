@@ -74,7 +74,7 @@ Sərim qurbandı sərinə;
 Səxavətdə əla gördüm,
 Yazdım Hatəm dəftərinə;
 Şabaşa beşlik qızıllar
-Işlədi qəpik yerinə;
+İşlədi qəpik yerinə;
 Neçə mücrülər açıldı
 Sərrafın dükanı kimi.
 
@@ -117,7 +117,7 @@ O ki Məşədi Məhəmməddi,
 Bir nər oğlu nər kimidi.
 Qızılhacılı Allahverdi
 Maliki-Əjdər kimidi.
-Min yaşasın Ismayılı,
+Min yaşasın İsmayılı,
 Nərəsi Heydər kimidi;
 Xəşbulaqda meydan açdı
 Koroğlu meydanı kimi.

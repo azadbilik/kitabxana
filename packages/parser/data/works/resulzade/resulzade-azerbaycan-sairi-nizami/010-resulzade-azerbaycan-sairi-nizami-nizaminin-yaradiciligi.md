@@ -18,7 +18,7 @@ Nizami yalnız klassik İran ədəbiyyatında deyil, bütün dünya ədəbiyyat�
 Nizaməddin  ləqəbini daşıyan Nizamidə Şərqin bəlkə də heç bir şairinə nəsib olmayan bir fikir nizamı vardır. Bu nizam, başqa ifadəylə desək, bu sistem incəliklərinə varılarsa, ahəngdar bir ideologiya və dünyagörüşü sistemindən ibarətdir. Həmin sistem elə bir sistemdir ki, 800 il bundan əvvəl düşünülmüş olmasına baxmayaraq, yaşadığımız bu böhranlı günlərdə belə aktual deyiləcək qədər təzə və yenidir.
 
 Tədqiqatımızın sonuncu bölməsi bu sistemin ana xətlərini aydınlaşdırmağa həsr edilmişdir. Orada xülasələşdirilmiş fikir sistemi oxucuların görəcəyi kimi, bugünkü bəşəriyyətin susadığı “Nizami-aləm” (“dünya nizamı”) baxımından belə yeni və əbədi məsələləri ehtiva etməkdədir.
-*Insanlığın şərəfini biliyi sevməkdə, fərdin səadətini cəmiyyət üçün çalışmaqda görən, hissənin mənafeyini tamın salamatlığında axtaran şair dövləti ictimai ədalət qurmağa borclu bir varlıq kimi qəbul edir.*
+*İnsanlığın şərəfini biliyi sevməkdə, fərdin səadətini cəmiyyət üçün çalışmaqda görən, hissənin mənafeyini tamın salamatlığında axtaran şair dövləti ictimai ədalət qurmağa borclu bir varlıq kimi qəbul edir.*
 
 Millətlər və dövlətlərarası nizam və ahəngə gəlincə, bu, onun fikrincə, “millətlərin dillərini ancaq vasitəsiz anlamaq surətiylə təmin edilə bilər”.
 

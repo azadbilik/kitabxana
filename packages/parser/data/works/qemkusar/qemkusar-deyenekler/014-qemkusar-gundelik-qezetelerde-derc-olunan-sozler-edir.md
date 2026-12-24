@@ -15,6 +15,6 @@ status: DRAFT
 Gündəlik qəzetələrdə dərc olunan sözlər edir
 Hər tərəfdən hetərənlər-petərənlər elam,
 Mərhəbalar ki, həmişə Bakının her xəbəri
-Ya atışma, ya ölüm, ya da ki, sİrqətdi tamam,
+Ya atışma, ya ölüm, ya da ki, sirqətdi tamam,
 
 - “Molla Nəsrəddin", 13 yanvar 1913, N 1

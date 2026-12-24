@@ -17,7 +17,7 @@ Zühur eylədi cümlə əşyada həq,
 Qanı bir bəsirətli, açıqnəzər.
 
 Nəsimi kimi vahid ol yarilən,
-Ikilik sifətdən ikilik bitər.
+İkilik sifətdən ikilik bitər.
 
-Ikilikdə qalan əzazil olur,
+İkilikdə qalan əzazil olur,
 Mələksiyrət insan ol anı gidər.

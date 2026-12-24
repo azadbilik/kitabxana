@@ -36,7 +36,7 @@ Bir içim su içsən kifayət edər.
 Yağlı söz göndərdi Şirinə sovqat,
 Düşündü: yumşalar yağla o polad.
 
-Itaətkar gözəl aldı fərmanı,
+İtaətkar gözəl aldı fərmanı,
 Xəstələrtək qəbul etdi dərmanı.
 
 Düşünürdü: Xosrov gözləyər ədəb,

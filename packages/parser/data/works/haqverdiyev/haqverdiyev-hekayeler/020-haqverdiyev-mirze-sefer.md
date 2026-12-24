@@ -21,7 +21,7 @@ Mirzə Səfər bir şüşə qırmızı şərab alıb gəldi evə. Mirzəyə demi
 
 Şərabdan bir stəkan töküb içəndən sonra gördü gözləri qızarıb, daha şairliyinə şəkk ola bilməzdi.
 
-Stulda əyləşib, qarşısına bir vərəq kağız qoyub qələm götürdü, dörd, beş dəfə qələmi mürəkkəbə batırdıqdan sonra durub otaqda bir-İki baş gəzİndi. Hərçi fikir etdisə, şeri başlamaq mümkün olmadı. Bir stəkan da içdi. Beyni bir qədər də qızışdı. Əyləşib qələmi alıb gözəl xətlə yazdı:
+Stulda əyləşib, qarşısına bir vərəq kağız qoyub qələm götürdü, dörd, beş dəfə qələmi mürəkkəbə batırdıqdan sonra durub otaqda bir-İki baş gəzindi. Hərçi fikir etdisə, şeri başlamaq mümkün olmadı. Bir stəkan da içdi. Beyni bir qədər də qızışdı. Əyləşib qələmi alıb gözəl xətlə yazdı:
 
 Darvazamızı fələk vurubdu!
 
@@ -120,7 +120,7 @@ Mirzə Səfər kənddə ikən qızı Hacı Əbdüləzimin oğluna verdilər.
 
 Yuxarıda zikr etdiyimiz keyfiyyəti Mirzə özü nağıl edirdi.
 
-Mirzə Səfərlə biz tanış olanda, onun yaşı qırx beşlə əllinin arasında idi. Özü də qəza dəftərxanasına qulluq edərdi. Rusca savadı az olduğundan, ancaq işi mübəyyizlik idi. Iyirmi beş manat da maaşı vardı.
+Mirzə Səfərlə biz tanış olanda, onun yaşı qırx beşlə əllinin arasında idi. Özü də qəza dəftərxanasına qulluq edərdi. Rusca savadı az olduğundan, ancaq işi mübəyyizlik idi. İyirmi beş manat da maaşı vardı.
 
 Mirzəyə hər yerdə ehtiram göstərərdilər. Bununla belə, onun bircə nəfər həqiqi dostu var idi – saatsaz usta Zeynal. Mirzə hər gün nahardan sonra gedib, usta Zeynalın dükanında əyləşib onunla söhbət edərdi və söhbət əsnasında cibindən qozdan, fındıqdan, kişmişdən çıxarıb ortalığa tökərdi. Mirzənin cibləri çərəzdən boş olmazdı. Görürdünüz, yolla gedərkən dayanıb, cibindən bir qoz çıxarıb divarın daşına dayayıb, ağacının başı ilə sındırdı və yeyə-yeyə getdi.
 
@@ -196,11 +196,11 @@ Avam adamam.
 
 Belə-belə şeirlərdən ləzzət aparsın.
 
-Bir dəfə nə üstə isə naçalnİkin buna qəzəbi tutub dedi:
+Bir dəfə nə üstə isə naçalnikin buna qəzəbi tutub dedi:
 
 – Səfər! Papağını götür, buradan get!
 
-Mirzə Səfər qalxıb şax naçalnİkin sifətinə baxdı.
+Mirzə Səfər qalxıb şax naçalnikin sifətinə baxdı.
 
 – Cənab naçalnik, siz yəqin edin ki, mən buradan gedəsi olduqda, papağımı qoyub getməyəcəyəm.
 
@@ -219,7 +219,7 @@ Bir gün uşaqlar məktəbdən gəlib Mirzəyə xəbər verdilər ki, daha bu il
 
 Sabahı gün Mirzə naçalnikdən izn alıb məktəb müdirinin yanına getdi. Müdir dedi:
 
-– Mən kənardan gəlmiş bir adamam, başım ancaq məktəbin işlərinə məşğuldur. Uşaqların atalarının vəziyyətləri mənə məlum deyil, məlum olsa da, mənim əlimdən bir iş gəlməz, sizin oğlanlarınız hər İkisi yaxşı oxuyurlar. Onların məktəbdən çıxarılmalarına mən çox əfsus edirəm. Mən sizə məsləhət görürəm, gedib cəmiyyətin sədri Həsən ağa ilə görüşəsiniz. Iş onun əlindədir.
+– Mən kənardan gəlmiş bir adamam, başım ancaq məktəbin işlərinə məşğuldur. Uşaqların atalarının vəziyyətləri mənə məlum deyil, məlum olsa da, mənim əlimdən bir iş gəlməz, sizin oğlanlarınız hər İkisi yaxşı oxuyurlar. Onların məktəbdən çıxarılmalarına mən çox əfsus edirəm. Mən sizə məsləhət görürəm, gedib cəmiyyətin sədri Həsən ağa ilə görüşəsiniz. İş onun əlindədir.
 
 Məlum oldu ki, Mirzə Səfərin Həsən ağanın qohumu ilə rəftarı ağanın qulağına çatıb, o da qeyzlənib cəmiyyəti-xeyriyyə iclasında deyibdir ki, Mirzə Səfərin vəziyyəti mənə aydın məlumdur və uşaqlarını öz xərci ilə oxutmağa onda imkan var. İclasdan çıxanda üzvlərdən biri Həsən ağadan xəbər aldı:
 
@@ -261,7 +261,7 @@ Mirzə Səfər neçə dəqiqə usta Zeynalın üzünə baxıb birdən ayağa qal
 
 Usta Zeynal bunu eşitdikdə dəzgahın dalından qalxıb gəlib Mirzənin boynunu qucaqlayıb üzündən öpdü.
 
-– Mirzə, mən səni sınayırdım. İndi səndə olan istiqaməti-məcazi aydın görürəm. İndi görürəm ki, sən ağır günündə də gedib heç kəsin ayağına yıxılmazsan. Afərin sənə, Mirzə Səfər! Bu gündən sonra mən malımı, canımı sənin kimi dostun yolunda qoyaram. İndi gəl biz bir iş görək. Sənin məişətin ağır keçir, İndi bir az da ağırlaşacaq. Mən də ki, saatsazlığımla səndən çox qazanmıram. Gəl sənin uşaqlarının oxumasına şərik olaq. Oğlunun birinin xərcini sən çək, o birisininkini də mən çəkim. Ildə həştad manat sənin üçün ağır yükdür. Amma qırx manat döy-sındır düzəldərsən. Mənim də gücüm çatar.
+– Mirzə, mən səni sınayırdım. İndi səndə olan istiqaməti-məcazi aydın görürəm. İndi görürəm ki, sən ağır günündə də gedib heç kəsin ayağına yıxılmazsan. Afərin sənə, Mirzə Səfər! Bu gündən sonra mən malımı, canımı sənin kimi dostun yolunda qoyaram. İndi gəl biz bir iş görək. Sənin məişətin ağır keçir, İndi bir az da ağırlaşacaq. Mən də ki, saatsazlığımla səndən çox qazanmıram. Gəl sənin uşaqlarının oxumasına şərik olaq. Oğlunun birinin xərcini sən çək, o birisininkini də mən çəkim. İldə həştad manat sənin üçün ağır yükdür. Amma qırx manat döy-sındır düzəldərsən. Mənim də gücüm çatar.
 
 Mirzə Səfər usta Zeynalın boynunu qucaqlayıb, başladı üzündən öpməyə. Bir də usta Zeynal baxıb gördü ki, Mirzə Səfərin gözlərindən yaş axır.
 
@@ -315,7 +315,7 @@ Həsən ağa dedi:
 
 – Necə nə üçün? Məktəb qurtarıblar, ağsaqqala gərəkdirmi bir visit versinlər. Baxım görüm nəyə ləyaqətləri var, bir əməlli qulluğa qoyum işləsinlər, sən də bir qədər istirahət elə.
 
-– Ağa, qulluğa qoymaq fikrim yoxdur. Istəyirəm uşaqlarımı ali təhsil almış görüb, gözlərimi yumum.
+– Ağa, qulluğa qoymaq fikrim yoxdur. İstəyirəm uşaqlarımı ali təhsil almış görüb, gözlərimi yumum.
 
 – A kişi, sən bir kasıb adamsan, ali təhsil görmüş uşaqları sən neyləyirsən?
 

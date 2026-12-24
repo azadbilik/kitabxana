@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Şərh etsəm eşqini, tutar heyrət zəbanımı,
-Izhar edim necə sənə sirri-nəhanımı?
+İzhar edim necə sənə sirri-nəhanımı?
 
 Qəlbim yanırdı, vəslin ilə çarə istədim,
 Tezliklə, bilmədim, yaxacaq od bu canımı.

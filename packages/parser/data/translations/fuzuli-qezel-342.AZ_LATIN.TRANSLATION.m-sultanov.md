@@ -18,7 +18,7 @@ Fələk, əl çək bu adətdən, mənə gəl sən cəfa etmə,
 Mənə yox, canına rəhm et, yanarsan bərqi-ahimdə.
 
 Bu nə haldır ki, hər yanda o xurşidə yol axtardım,
-Itib bir kölgə tək qaldım mən öz bəxti-siyahimdə.
+İtib bir kölgə tək qaldım mən öz bəxti-siyahimdə.
 
 Təvaf etmək dilərdim yar kuyin zülməti-qəmdə,
 Könül, sən bir çıraq yandır mənim bu qəmli rahimdə.

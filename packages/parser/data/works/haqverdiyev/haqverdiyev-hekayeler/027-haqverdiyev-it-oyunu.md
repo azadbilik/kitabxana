@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Qapısı daldan bağlı bir otağın içində dörd nəfər hökumət çörəyi yeməyə məhkum olmuşlar əyləşmişdilər.
 
-Biri N qəzasının afət və bəlası, sabiq prokuror Ivanov idi. İkincisi haman qəzanın pristavı Əzrayıl bəy idi ki, onun adı ilə analar uşaqlarını qorxudurdular. İki nəfər bazarda dalaşanda bir-birinə deyirdi:
+Biri N qəzasının afət və bəlası, sabiq prokuror İvanov idi. İkincisi haman qəzanın pristavı Əzrayıl bəy idi ki, onun adı ilə analar uşaqlarını qorxudurdular. İki nəfər bazarda dalaşanda bir-birinə deyirdi:
 
 – Qardaşım, mənim canıma Əzrayıl bəy olmamısan? Nə istəyirsən məndən?
 
@@ -43,7 +43,7 @@ Quldurlar İkisi də pristavın sözünü təsdiq etdilər. Biri dedi:
 
 Pristav nağılına davam elədi:
 
-– Bəli, əlim, ayağım kəsildi, arvad kimi oldum. Istədim istefa verim.
+– Bəli, əlim, ayağım kəsildi, arvad kimi oldum. İstədim istefa verim.
 
 Sonra qəza özü mənim qolumdan tutdu.
 
@@ -53,7 +53,7 @@ Axır məni çağırıb yalvardı ki, onun itini tapım. Dedim: “Baş üstə, 
 
 İt tövlədə əyləşib istirahətlə hər gün ətdən, çörəkdən yeyirdi.
 
-Bir gün məyus bir halda prokurorun yanına gəlib xəbər verdim ki, bəs iti oğurlayan tapılıb. Yəqİndir ki, iti aparan odur. Amma əldə rəsmi dəlil yoxdur, hərçi təkid edirəm boynuna almır. And içir ki, itdən xəbərim yoxdur. Amma iti aparmağı yəqİndir.
+Bir gün məyus bir halda prokurorun yanına gəlib xəbər verdim ki, bəs iti oğurlayan tapılıb. Yəqindir ki, iti aparan odur. Amma əldə rəsmi dəlil yoxdur, hərçi təkid edirəm boynuna almır. And içir ki, itdən xəbərim yoxdur. Amma iti aparmağı yəqindir.
 
 Prokuror qeyzə gəlib birdən dedi:
 

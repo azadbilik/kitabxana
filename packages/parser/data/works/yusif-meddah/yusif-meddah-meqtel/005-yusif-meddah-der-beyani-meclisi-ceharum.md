@@ -170,7 +170,7 @@ Eylə Allah bəklədi kim bir xəyal
 Degmədi oxdan ana hərgiz məlal.
 Xaricilər yenə bir gün neylədi:
 Amir nəhs ol dəm bulara söylədi:
-Bən ayıtdım sizə: Ivmən cəng içün,
+Bən ayıtdım sizə: İvmən cəng içün,
 Tez yürümən bunlara ahəng içün.
 Tutmadunuz siz bənim sözüm hələ,
 Gördünürmü girsədünüz ələ?
@@ -180,7 +180,7 @@ Tiğ əlinə alır isə anlara
 Kim dura qarşu cahanda bunlara?
 Ya vəsiyyət tərk edərsə kim Hüseyn,
 Kim ana qarşu dura ba məkr ü kin?
-Ivmənüz kim xoşluq ilə ram ola,
+İvmənüz kim xoşluq ilə ram ola,
 Olmasın kim bu işimiz xam ola.
 Bunı danışı dururkən həm bular
 Kufədən qasid irişdi, gördülər.

@@ -33,7 +33,7 @@ Dilə düşdü divar bilən, daş bilən.
 Haqlı sözü eşitməsə başbilən,
 Gözdən mayıf, qulaqdan da kar qala.
 
-Deyilməmiş dil altında bİŞər söz,
+Deyilməmiş dil altında bişər söz,
 Deyilməsə ürəkləri deşər söz.
 Çeynəndikcə dəyərindən düşər söz,
 Söz deməmiş yar qaydına yar qala.

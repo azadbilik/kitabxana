@@ -17,7 +17,7 @@ status: DRAFT
 Əzm etdi Səba beşadkami
 Kim, tapdı o dilşikəstə kami.
 Sürdü atını rəvan rəvani,
-Istərdi kim, alə müjdəgani.
+İstərdi kim, alə müjdəgani.
 Çün gəldi, irişdi tərfi-bağə,
 Peyki-fərəh irdi bağü rağə.
 

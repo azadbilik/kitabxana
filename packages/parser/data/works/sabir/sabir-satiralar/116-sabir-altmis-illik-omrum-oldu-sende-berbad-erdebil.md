@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Altmış illik ömrüm oldu səndə bərbad, Ərdəbil!
 Bir də namərdəm əgər etsəm səni yad, Ərdəbil!
-Zənn edirdim mən bütün aləmdə Irandan səva,
+Zənn edirdim mən bütün aləmdə İrandan səva,
 Bir fərəhabad yer yoxdur o samandan səva,
 Övrət olmaz hüsndə Fatma, Tükəzbandan səva,
 Var imiş Rusiyyədə min-min pərizad, Ərdəbil!

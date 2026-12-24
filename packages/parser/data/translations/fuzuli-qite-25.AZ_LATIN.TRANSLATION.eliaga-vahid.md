@@ -15,7 +15,7 @@ Hifz edib nəfsi, bəlanı, düşməni dəf etməyə,
 Şah yüz minnət qoşundan dəmbədəm çəksin gərək.
 
 Bircə löqməyçün qənaət bilməyən müflis müdam,
-Itlərindən münimin min dürlü qəm çəksin gərək.
+İtlərindən münimin min dürlü qəm çəksin gərək.
 
 Fəqr mülkündə qənaət eyləyən biçarələr,
 Bir yemək, geyməkdən ötrü min ələm çəksin gərək.

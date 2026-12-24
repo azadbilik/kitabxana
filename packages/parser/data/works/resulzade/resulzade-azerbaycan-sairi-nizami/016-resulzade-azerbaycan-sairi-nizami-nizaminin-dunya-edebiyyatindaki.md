@@ -59,7 +59,7 @@ Bari nə bədəl, məgər həmin bar,
 Kari nə degər, məgər həmin kar.
 
 (Xəzinəni bəsləyən də, saçan da odur, bu iş onun boyuna biçilmişdir, əvəzini deyil, eynini veririk; başqa iş deyil, eyni işi görürəm).
-Iran klassiklərindən ən məşhuru Sədi Şirazi tanınmış “Bustan” əsərində Nizamidən çox ilhamlanaraq, ondan misallar, beyt və misralar iqtibas etmişdir:
+İran klassiklərindən ən məşhuru Sədi Şirazi tanınmış “Bustan” əsərində Nizamidən çox ilhamlanaraq, ondan misallar, beyt və misralar iqtibas etmişdir:
 
 Xerədməndan-e pişin rast qoftənd,
 Məra xod kaşki madər nəzadi.
@@ -256,7 +256,7 @@ Kim ol dəryağa salğay dürnü ta ləb.
 Kim ol gövhərdən alsa xalq hər dəm,
 Qüz ildə bulmağay mindən biri kəm.
 
-Imas asan bu meydan içrə durmaq,
+İmas asan bu meydan içrə durmaq,
 Nizami pəncəsinə pəncə urmaq.
 
 “Yeddi gözəl”ə nəzirə yazılmış “Səb’ə-yi səyyar”dən:
@@ -392,7 +392,7 @@ Nəzm tərzində - Nizami, mənada – Xacu imiş!”
 
 - deyən sultan Süleyman Qanuninin (“Mühibbi” – onun təxəllüsüdür) də örnəyidir.
 
-Istanbul universitetində uzun illər İran ədəbiyyatından dərs demiş Hüseyn Daniş yazır: “Şərqli və qərbli bütün tənqidçilər bir məsələdə yekdil və həmfikirdilər: “Nizami nəcib, müstəqil və vüqarlı bir dühaya malik olan şairdir”. Sonra o, davam edir: “Nizami yüksək bir dühanı sonsuz dərəcədə təmiz bir vicdanla birləşdirərək, fars ədəbiyyatı aləmində misilsiz və son dərəcədə yüksək bir yer tutmuşdur”.
+İstanbul universitetində uzun illər İran ədəbiyyatından dərs demiş Hüseyn Daniş yazır: “Şərqli və qərbli bütün tənqidçilər bir məsələdə yekdil və həmfikirdilər: “Nizami nəcib, müstəqil və vüqarlı bir dühaya malik olan şairdir”. Sonra o, davam edir: “Nizami yüksək bir dühanı sonsuz dərəcədə təmiz bir vicdanla birləşdirərək, fars ədəbiyyatı aləmində misilsiz və son dərəcədə yüksək bir yer tutmuşdur”.
 
 Ustad M.F.Körpülü V.Bartoldun “İslam mədəniyyəti tarixi” adlı kitabına yazdığı qeydlər arasında Nizami barədə demişdir ki, Nizami “İran və türk məsnəviçilərinin ən böyük ustadı, İranın ən böyük şairlərindən biridir və onun şerlərində olduqca təravətli türk sözlərinə də təsadüf edilir”.
 
@@ -438,7 +438,7 @@ Sözündəki sənətlə tutdu bütün cahanı,
 Şerdəki sehrinin oldu ağıl heyranı.
 
 Nəzmində təzələndi tarixin dastanı,
-Iskəndəri o etdi dünyanın qəhrəmanı.
+İskəndəri o etdi dünyanın qəhrəmanı.
 
 “Peyğəmbərdir!” – deyilsə, yerindədir; o cənab
 “Xəmsə” kimi gətirmiş vücuda çün bir kitab
@@ -465,7 +465,7 @@ Haqdan ona min rəhmət,
 Qərb tənqidçiləri İran ədəbiyyatı tarixində Nizaminin əhəmiyyətini layiqincə dərk və təsdiq edirlər ki, “onun əsərlərində İran epik ədəbiyyatı ilk dəfə olaraq ən yüksək nöqtəyə ucaldı”, çünki “lirik dil ilə əski dastan dili arasındakı uyuşmazlıq Nizaminin şerlərində aradan qalxmış və dastan dili bu dövrdə saray ədəbiyyatında axtarılan “zövqə” uymuşdur. Bundan əlavə, epopeya öz dastanlıq xarakterini itirərək, get-gedə daha artıq ruhi təhlil sahəsinə girmişdir; bunda da Nizami misli görülməmiş bir ustaddır”.
 Eyni mövzuya, yəni Nizami üslubuna toxunan alman tədqiqatçılarından Georq Yakob Nizamini (baxmayaraq ki, “onun Nöldeke və Şaks  kimi “tədqiqatçıları və təfsirçiləri yoxdur”) şairlikdə Firdovsidən yüksək tutmuşdur.
 
-Iran ədəbiyyatının heyranı, böyük alman şairi Höte külliyyatının “Das West-Ostlicher Diwan” adını daşıyan cildində İran ədəbiyyatının ustadlarını bir-bir incələyərək, özünə xas qavrayış və bilik qüdrəti ilə səciyyələndirib təqdim edərkən, belə yazmışdır: “Nizami yüksək düha sahibi, incə bir zəkadır. Firdovsi qəhrəmanlıq dastanlarına aid bütün mövzuların hamısını işləmiş olduğundan, o, (yəni Nizami) sevişən incə ruhların qarşılıqlı duyğularını öz şerinin mövzu və məzmunu etmiş, bir-birini sevən Xosrov ilə Şirini, Leyli ilə Məcnunu oxucularla tanış etmişdir; bunlar əvvəlcədən sezmə, qəza və qədər, təbiət (xarakter), alışqanlıq, istək və ehtiras təhrik və cazibəsi nəticəsində gerçəkdən yaxınlaşmaq (birləşmək) istəyirlər; lakin onlar bir böhran keçirərək inad, təsadüf, qəribə və qeyri-adi hadisələr və məcburiyyət üzündən bir-birindən uzaqlaşırlar; daha sonra taleyin qəribə hökmü nəticəsində onlar birləşirlərsə də, lakin bu və ya başqa surətlə yenidən bir-birindən ayrı düşürlər.
+İran ədəbiyyatının heyranı, böyük alman şairi Höte külliyyatının “Das West-Ostlicher Diwan” adını daşıyan cildində İran ədəbiyyatının ustadlarını bir-bir incələyərək, özünə xas qavrayış və bilik qüdrəti ilə səciyyələndirib təqdim edərkən, belə yazmışdır: “Nizami yüksək düha sahibi, incə bir zəkadır. Firdovsi qəhrəmanlıq dastanlarına aid bütün mövzuların hamısını işləmiş olduğundan, o, (yəni Nizami) sevişən incə ruhların qarşılıqlı duyğularını öz şerinin mövzu və məzmunu etmiş, bir-birini sevən Xosrov ilə Şirini, Leyli ilə Məcnunu oxucularla tanış etmişdir; bunlar əvvəlcədən sezmə, qəza və qədər, təbiət (xarakter), alışqanlıq, istək və ehtiras təhrik və cazibəsi nəticəsində gerçəkdən yaxınlaşmaq (birləşmək) istəyirlər; lakin onlar bir böhran keçirərək inad, təsadüf, qəribə və qeyri-adi hadisələr və məcburiyyət üzündən bir-birindən uzaqlaşırlar; daha sonra taleyin qəribə hökmü nəticəsində onlar birləşirlərsə də, lakin bu və ya başqa surətlə yenidən bir-birindən ayrı düşürlər.
 
 Bu mövzu və materialların işlənməsindən ideal bir daxili iğtişaşın yüksək həyəcanı doğulur, lakin heç bir yerdə bunun təmin olunduğunu görmürük. Gözəllik böyük, onun növləri isə sonsuzdur.
 
@@ -473,7 +473,7 @@ Bu mövzu və materialların işlənməsindən ideal bir daxili iğtişaşın y�
 
 Öz ətrafında tapdığı bütün eşq əfsanələri (legendaları) ilə yarı möcüzəli əfsanələri, Nizami coşqun bir şövqlə toplamışdır”.
 
-Dr.Vilhelm Baxer 1871-ci ildə çap etdiyi əsərində  İran klassiklərinin ən mühümlərini saydıqdan və bunların Avropada qismən tanınmış olduqlarını qeyd etdikdən sonra Nizaminin İran ədəbiyyatının böyük ustadları arasındakı müstəsna mövqeyi və Hötenin onun haqqında “yüksək bir dühaya malik incə bir zəka deməsinə baxmayaraq”, şairin “Almaniyada və bütün Avropada heç tanınmadığını” təəssüflə qeyd edir. Lakin Baxerin şikayət etdiyi bu vəziyyət sonralar dəyişmişdir. Iran ədəbiyyatı tarixinin elmi əsasını qurmaqla tanınan H.Ete 1887-ci ildə nəşr etdiyi əsərində  Nizami şerinin “əxlaqi yüksək məzmunundan, mətinlik və cəldiyindən, ifadəsindəki orijinallıqla təbiət təsvirindəki tablolarının əzəmətindən” bəhs edir. H.Ete qədim şərq əfsanəsindən istifadə olunaraq yazılmış Şillerin “Turandot”unun Nizaminin “Həft peykər”indəki rus şahzadəsinə bənzədiyini də qeyd edir.
+Dr.Vilhelm Baxer 1871-ci ildə çap etdiyi əsərində  İran klassiklərinin ən mühümlərini saydıqdan və bunların Avropada qismən tanınmış olduqlarını qeyd etdikdən sonra Nizaminin İran ədəbiyyatının böyük ustadları arasındakı müstəsna mövqeyi və Hötenin onun haqqında “yüksək bir dühaya malik incə bir zəka deməsinə baxmayaraq”, şairin “Almaniyada və bütün Avropada heç tanınmadığını” təəssüflə qeyd edir. Lakin Baxerin şikayət etdiyi bu vəziyyət sonralar dəyişmişdir. İran ədəbiyyatı tarixinin elmi əsasını qurmaqla tanınan H.Ete 1887-ci ildə nəşr etdiyi əsərində  Nizami şerinin “əxlaqi yüksək məzmunundan, mətinlik və cəldiyindən, ifadəsindəki orijinallıqla təbiət təsvirindəki tablolarının əzəmətindən” bəhs edir. H.Ete qədim şərq əfsanəsindən istifadə olunaraq yazılmış Şillerin “Turandot”unun Nizaminin “Həft peykər”indəki rus şahzadəsinə bənzədiyini də qeyd edir.
 
 Nizami haqqında son zamanlarda müxtəlif Avropa dillərində bir sıra monoqrafiyalar və tərcümələr çap edilib yazılmışdır. Bunların içərisində P.Horn, 1925-ci ildə Berlində nəşr etdiyi əsərində  Nizami şerinin misilsiz dolğunluğunu belə təsvir edir: “Qraf Şaks “Leyli və Məcnun” şairinin misilsiz həssaslığını alman dilində etdiyi nəfis tərcümələrində əks etdirə bilmişdir. Bu beytlərdə tərənnüm olunan sevginin Qərbi Avropanın orta əsrlər məhəbbət hekayələrinə bənzədiyi bilavasitə gözə çarpır; bu, yəni Qərbi Avropaya orta əsrlərdə məhəbbət hekayələri, şübhəsiz, Şərqdən gəlmiş və çox güman ki, həmin janr Qərbi Avropaya ərəb İspaniyası yolu ilə keçmişdir”. P.Horn da üslub baxımından Nizamini Firdovsidən üstün tutur və aralarındakı fərq “yerdən göyə qədərdir” – deyə öz fikrini tamamlayır. Alim ayrıca qeyd edir ki, Nizami iranlılar tərəfindən “mənzum roman sahəsində sevilən yeganə ustad”dır.
 
@@ -494,7 +494,7 @@ Fransızlardan Kollec de Frans professoru Barbye de Meynar Nizamini belə incəl
 
 Onun tərcümeyi-halı haqqında deyilmiş mübaliğə dolu nağıllardan vaz keçərək deməliyəm ki, Nizami haqqında məlumatlar bir-birindən fərqli iki şəxsiyyəti göstərir – bir yandan məddahlıq edən, saraylardan diqqət və iltifat gözləyən mükafat düşkünü,  o biri tərəfdən isə sufiliyin qəribə görüşlərini daşıyan sırf bir mistik. Bunu da qeyd etmək lazımdır ki, o çağdakı İran cəmiyyətini bürüyən təfəkkür cərəyanını əslində iki yerə bölən və bir-birinə bu qədər müxalif olan iki duyğu arasındakı ittifaqın əhəmiyyəti son zamanlarda ikiqat artmışdır. Eyni xarakteri biz Camidə, Əlişir Nəvaidə və tənəzzül dövrünün adlı-sanlı bütün nümayəndələrində də görürük. Bununla bərabər, Nizami özünü təqlid eyləyənlərin üzərində misilsiz bir yüksəkliyi mühafizə edərək, həm şəkil (forma), həm də vəzn baxımından daha orijinal və kamil bir şəxsiyyətdir. Nə istədiyinin bəlli olmadığı və ifadəsindəki dolaşıqlıq xoşa gəlməsə də, insan onun  hekayətçiliyindəki qüdrətə və ifadəsindəki cürbəcür imkanlara gerçəkdən heyran olur”.
 
-Turin universitetinin professoru İtalo Pittsi 1894-cü ildə “Fars poeziyasının tarixi” (“Storgia della poessia persiana”) adlı mötəbər bir əsər çap etdirmişdir. Iran ədəbiyyatını mövzular və dövrlər əsasında qruplaşdırıb incələyən müəllif, kitabını bütün şairlərin əsərlərindən tərcümə edilmiş nümunələrlə bəzəmişdir. Həmin kitabda o, fikir, sənət və həyatı üzərində ciddiyyət və təfsilatı ilə dayandığı Nizamidən mötəbər və seçilmiş parçalar vermişdir. O vaxta qədər Avropada İran ədəbiyyatı haqqında yazılmış bütün əsərləri tənqiddən keçirib incələyən Pittsi, İtaliya ədəbiyyatı ilə İran ədəbiyyatı arasında qiymətli qarşılaşdırmalar də aparmışdır. O cümlədən, müəllif Nizami ilə yeni İtalyan klassiklərindən Bokkaçonun əsərləri üzərində durmuşdur.
+Turin universitetinin professoru İtalo Pittsi 1894-cü ildə “Fars poeziyasının tarixi” (“Storgia della poessia persiana”) adlı mötəbər bir əsər çap etdirmişdir. İran ədəbiyyatını mövzular və dövrlər əsasında qruplaşdırıb incələyən müəllif, kitabını bütün şairlərin əsərlərindən tərcümə edilmiş nümunələrlə bəzəmişdir. Həmin kitabda o, fikir, sənət və həyatı üzərində ciddiyyət və təfsilatı ilə dayandığı Nizamidən mötəbər və seçilmiş parçalar vermişdir. O vaxta qədər Avropada İran ədəbiyyatı haqqında yazılmış bütün əsərləri tənqiddən keçirib incələyən Pittsi, İtaliya ədəbiyyatı ilə İran ədəbiyyatı arasında qiymətli qarşılaşdırmalar də aparmışdır. O cümlədən, müəllif Nizami ilə yeni İtalyan klassiklərindən Bokkaçonun əsərləri üzərində durmuşdur.
 
 Pittsi Nizaminin “Bəhram-Gür”u ilə Bokkaçonun “Ameto”su arasında dərin bir oxşarlıq görür. “Həft peykər” qəhrəmanı kimi, “Dekameron”un qəhrəmanı da yaxşı bir ovçudur. Bəhramın Ərəbistan səhralarındakı ovçuluğuna müqabil Ametonun da ormanlarda-meşələrdə vəhşi heyvanlar arasında gəzib qaçmağı vardır. Nizamidə olduğu kimi, Bokkaçoda da yeddi sarayda yaşayan yeddi gözəl Ametoya hər gecə eşq-məhəbbət haqqında bir nağıl danışır. Gəncəli şair kimi İtaliya şairi də hekayə söyləyən dilbərlər yaşadıqları qəsrləri yeddi rəngə boyamış və gözəllər həmin qəsrlərin rənginə uyğun paltar geymişlər.
 

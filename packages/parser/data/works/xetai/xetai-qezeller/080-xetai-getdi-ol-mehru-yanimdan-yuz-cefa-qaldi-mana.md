@@ -31,7 +31,7 @@ Dilbərin getdi, Xətai, sən nedirsən dünyanı?
 Hərdəm ğəmində naləvü ahim yetər mana,
 Dünya yüzündə ol yüzi-mahim yetər-mana.
 
-Isbat qılmışam ruxi-zərd, əşki-sürximi,
+İsbat qılmışam ruxi-zərd, əşki-sürximi,
 Dəviyi-eşqə böylə güvahim yetər mana.
 
 Aləm xəlayiqi mənə cümlə həsud ola.

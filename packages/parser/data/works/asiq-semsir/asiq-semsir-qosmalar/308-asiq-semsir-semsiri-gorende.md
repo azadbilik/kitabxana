@@ -25,7 +25,7 @@ Var getdi əlindən, oldun şil, topal,
 
 Miğmığı sancanda gözlərin şişər,
 Bulaqlar əlinə çətin yetişər.
-Dilin dəhanında od tutub bİŞər,
+Dilin dəhanında od tutub bişər,
 Alışıb yanarsan, ölərsənmi, hə?
 
 Gecikmədim, tez də dedim, baxmadın,

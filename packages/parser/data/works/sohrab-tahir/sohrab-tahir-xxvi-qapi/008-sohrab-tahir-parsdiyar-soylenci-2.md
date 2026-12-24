@@ -14,7 +14,7 @@ status: DRAFT
 Küsgün görkəm alıb Parsel, Parsdiyar,
 Tüstü olmur ac-yalavac yerlərdə,
 Qarın doyur, göz doymayır yeməkdən.
-Ildə üç yol, torpaq gərək əkilsin,
+İldə üç yol, torpaq gərək əkilsin,
 Qarın doyur, göz doymayır yeməkdən.
 
 Boş olanda səs çıxmayır çölməkdən,

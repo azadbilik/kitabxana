@@ -838,7 +838,7 @@ Dursun ağa, doğrudan da, gecənin birində xortduyub qapılarına gəldi, vuru
 
 -Diridi, dərdin alım, işıq məleykələrin oyun yeridi...
 
-Dəli Domrul sırıqlısına bükülüb buxarının qırağında oturmuşdu, saçı-saqqalı ağappaq idi. Bu evə gələn gündən başqa qapını açmadı, gecəli-gündüzlü bir gün ağladı, ağladıqca çox şeylər yadına düşdü. İyirmi il gözlərindən dammayan göz yaşları axıb-axıb Dəli Domrulun itmİŞ yaddaşını yuyurdu. Ağlayıb-ağlayıb elə buxarının qırağındaca yatdı. Üç gün, üç gecə ayılmadı. Yatanda saçı-saqqalı qaraydı, oyananda ağappaq oyandı. Hürü qarı başının üstündəydi. Damcı-damcı ona süd içirdirdi.
+Dəli Domrul sırıqlısına bükülüb buxarının qırağında oturmuşdu, saçı-saqqalı ağappaq idi. Bu evə gələn gündən başqa qapını açmadı, gecəli-gündüzlü bir gün ağladı, ağladıqca çox şeylər yadına düşdü. İyirmi il gözlərindən dammayan göz yaşları axıb-axıb Dəli Domrulun itmiş yaddaşını yuyurdu. Ağlayıb-ağlayıb elə buxarının qırağındaca yatdı. Üç gün, üç gecə ayılmadı. Yatanda saçı-saqqalı qaraydı, oyananda ağappaq oyandı. Hürü qarı başının üstündəydi. Damcı-damcı ona süd içirdirdi.
 
 -Yuxumda, -dedi, -anamı gördüm, Allaha şükür eləyirdi, gördüm balaca uşağam, anam mənə süd verir.
 
@@ -926,7 +926,7 @@ yana götürüldü. Sarac tüfəngi açana kimi Bəkil yetirdi, çiynindən
 
 yapışıb sıxdı. Çoxdandı sınıq görməyən barmaqları əti əzib zəli
 
-kimi sümüyə dİRəndi. Saracın çiyin sümüyünün çatladığını Bəkil
+kimi sümüyə dirəndi. Saracın çiyin sümüyünün çatladığını Bəkil
 
 barmaqlarının ucuyla eşitdi, çəkib atdan yerə saldı. Saracın bir əli
 
@@ -952,7 +952,7 @@ onun biləyindən yapışıb sıxdı, barmaqları ləzzətlə Saracın biləyini
 
 əzib əti sümüyə, sümüyü ətə qarışdırdı. Saracın gözləri qan
 
-çəkmİŞdi, dizinə dİRənib ayağa qalxdı:
+çəkmişdi, dizinə dirənib ayağa qalxdı:
 
 -Bu hayıfı qoymayacam səndə, atını öldürəcəm, evini
 

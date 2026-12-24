@@ -19,7 +19,7 @@ Dəxi  qurtarmardım  bir  dəm  mən  anda  mübtəlalıqdan.
 Bu  viranda  budur  adət  ki,  hər  kim  əhli-hal  olsa,
 Salır  yüz  piçü  tabə,  el  götürməz    bəd  ədalıqdan.
 
-Işi  dərdü  bəla  çəkmək  təmənnası  əbəs  xəlqin,
+İşi  dərdü  bəla  çəkmək  təmənnası  əbəs  xəlqin,
 Nə  qulluxdan  olur  xeyri,  nə  bir  nəfi  ağalıqdan.
 
 Aça  hər  kim  sədaqətlə  məhəbbət  bağının  babın,

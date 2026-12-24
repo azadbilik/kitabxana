@@ -71,7 +71,7 @@ Sevinərsən oğlun ata olanda,
 
 Sevinirəm, indi o da qızımdır,
 Yaxşı, pisi, nəyi varsa bizimdir,
-Ilk sevgisi batdı, getdi, gizlindir,
+İlk sevgisi batdı, getdi, gizlindir,
 Bu sevgisi daha doğru, düzgündür,
 Sevinərsən oğlun ata olanda,
 Öyünərsən qızın ana olanda.

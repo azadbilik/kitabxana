@@ -41,7 +41,7 @@ Bahar keçir, yaz dolanır;
 Süzür, gəlir səkə-səkə,
 Sanki, quba-qaz dolanır;
 Qaşında, kirpiyində
-Işvə, qəmzə, naz dolanır;
+İşvə, qəmzə, naz dolanır;
 Gözləri cəllada dönüb,
 Qəsd eləyir cana Mələk.
 

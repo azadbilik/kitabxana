@@ -60,7 +60,7 @@ Həyət səssiz idi. Heç kəs görünmürdü.
 
 – Ay ev yiyəsi! – deyə rus dilində qışqırdı.
 
-Səsə əyni xalatlı bir qadın çıxdı. Onun arxasınca o qədər də arıq olmayan bir kişinin sarı üzü, yarımdaz başı, bulanıq göy gözləri göründü. Onlar aynabəndin qapısını tamamilə açmamışdılar. Qadının bədəninin yalnız yarısı, kişinin isə təkcə başı görünürdü. Üzlərində xoşagəlməz bir ifadə vardı. Sanki bizi içəri buraxmamaq üçün qapının ağzında səngər qurmuşdular. Mən Rəfaelin bu evə bir neçə dəfə gəldiyini və içəri buraxılmadığını eşitmİŞdim. Ürəyimdə nifrət, hiddət şəlaləsi daşıb tökülməsinə baxmaya-raq, özümü təmkinli aparmağa çalışdım.
+Səsə əyni xalatlı bir qadın çıxdı. Onun arxasınca o qədər də arıq olmayan bir kişinin sarı üzü, yarımdaz başı, bulanıq göy gözləri göründü. Onlar aynabəndin qapısını tamamilə açmamışdılar. Qadının bədəninin yalnız yarısı, kişinin isə təkcə başı görünürdü. Üzlərində xoşagəlməz bir ifadə vardı. Sanki bizi içəri buraxmamaq üçün qapının ağzında səngər qurmuşdular. Mən Rəfaelin bu evə bir neçə dəfə gəldiyini və içəri buraxılmadığını eşitmişdim. Ürəyimdə nifrət, hiddət şəlaləsi daşıb tökülməsinə baxmaya-raq, özümü təmkinli aparmağa çalışdım.
 
 – Narahat etdiyimiz üçün bağışlayın, – dedim. – Biz yazıçıyıq. Vaxtilə sizin mənzildə yaşamış bir yazıçının xatirəsini yad etməyə gəlmişik. Sizin evdə Mikayıl Müşfiq yaşayıb. Bəlkə izn verəsiniz iki-üç dəqiqə baxaq mənzilə...
 

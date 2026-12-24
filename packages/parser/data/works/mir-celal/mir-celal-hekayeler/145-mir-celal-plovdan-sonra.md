@@ -40,7 +40,7 @@ Namazovun rəngi dəyişdi. Dediyinə peşman oldu. Ramiz də: "Heç nə lazım 
 
 Vallah, öz canım üçün düz deyirəm!
 
-Axırıncı zəng vurulana yaxın bir gödək, çalbaş kişi, bir də ortaboylu qoca qadın tələsik özlərini səkiyə yetirdilər. Iri bir bağlamanı ehtiyatla vaqona çıxarıb, Ramizin yerinə apardılar. Onların dalınca Ərknaz xanım da çıxdı. "Uşağın" kupesini, rahatlığını bir də yoxladı. Çox çəkmədi ki, axırıncı zəng çalındı, yola salanlar vaqondan düşdülər. Ramiz əvvəl kənardakılarla, sonra da valideyni ilə əl verdi, öpüşdü. Ərknaz xanım həyəcan keçirirdi:
+Axırıncı zəng vurulana yaxın bir gödək, çalbaş kişi, bir də ortaboylu qoca qadın tələsik özlərini səkiyə yetirdilər. İri bir bağlamanı ehtiyatla vaqona çıxarıb, Ramizin yerinə apardılar. Onların dalınca Ərknaz xanım da çıxdı. "Uşağın" kupesini, rahatlığını bir də yoxladı. Çox çəkmədi ki, axırıncı zəng çalındı, yola salanlar vaqondan düşdülər. Ramiz əvvəl kənardakılarla, sonra da valideyni ilə əl verdi, öpüşdü. Ərknaz xanım həyəcan keçirirdi:
 
 – Qadan alım, Ramiz, qalarsan, tez ol!
 

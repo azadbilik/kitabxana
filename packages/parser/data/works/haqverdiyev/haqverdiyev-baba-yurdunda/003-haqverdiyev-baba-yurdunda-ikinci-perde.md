@@ -59,9 +59,9 @@ status: DRAFT
 
 **Həsən**. Ağlama, qızım, ağanın məgər rəiyyətinə şəfaəti olmaz?
 
-**Gülnisə**. Istəmirəm, bağışlamasın, lazım deyil. (Hönkürərək evdən çıxır.)
+**Gülnisə**. İstəmirəm, bağışlamasın, lazım deyil. (Hönkürərək evdən çıxır.)
 
-**Həsən**. Bilmirəm bu yazıq qıza nə olub, dİndirirsən gözlərindən yaş tökülür.
+**Həsən**. Bilmirəm bu yazıq qıza nə olub, dindirirsən gözlərindən yaş tökülür.
 
 **Tubu**. İskəndər vurulandan bəri, elə günü budur. Nə qədər nəsihət eləyirəm, olmur. İmdi deyir atam məni xalam evinə aparsın. Sabahda-zadda onu apar qoy xalasının yanında, bir-iki ay orada qalsın, bəlkə fikri dağıla.
 

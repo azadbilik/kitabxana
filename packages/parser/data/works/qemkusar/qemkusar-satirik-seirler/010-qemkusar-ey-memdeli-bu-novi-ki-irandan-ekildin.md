@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Ey Məmdəli, bu növi ki, İrandan ekildin,
-Doydun, bilirəm, axır özün candan, əkİidin.
+Doydun, bilirəm, axır özün candan, əkiidin.
 
 Söz verdi sənə eylə ki, iik dəfə Süpehdar,
 Oldun o ləİnin hamı fikrinə xabərdar,
@@ -27,13 +27,13 @@ Oldu olann hər biri bir səmtə girizan,
 
 Rİsva elədin kondini əqtari-cahanda,
 Təşkil elədin xərgehini türfə məkanda,
-Dəva elodİn millət ilə bir neçə yanda,
+Dəva elodin millət ilə bir neçə yanda,
 Qaçdın Sarıdan, Damqanü Simanandan əkildin.
 
 Qan İçmək olub gərçi əzəldən sənə pişə,
 Getməzdi bu dövran belə kaminco həmişə,
 Vurdun nə qədər mümküıı idi milletə tişe,
-Tülkü kimi qaçdın, geııə meydandan ekildİn.
+Tülkü kimi qaçdın, geııə meydandan ekildin.
 
 Rüstəm sənə bu işdə verib gərçi cəsarət,
 Etməzlə doxi şah səni bir də rəiyyət,

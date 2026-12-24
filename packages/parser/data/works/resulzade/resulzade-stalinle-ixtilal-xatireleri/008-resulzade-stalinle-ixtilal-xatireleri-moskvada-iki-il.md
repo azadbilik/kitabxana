@@ -28,14 +28,14 @@ olurdu. Göz dustağı elə bu qədər olur.
 
 **Hərbi kommunizm dövrünün Moskvası**
 
-Iqamətgahımız müəyyən olunduqdan sonra zəruri formal iŞlər görülmüŞ,
+İqamətgahımız müəyyən olunduqdan sonra zəruri formal iŞlər görülmüŞ,
 bizə “Raboçaya knijka” - “IŞçi dəftəri” deyilən bir Şəhadətnamə verilmiŞdi. Bu
 dəftər sayəsində biz ümumi yemək yerlərindən birinə qeyd olunur, oradan Şorba ala
 bilirdik. Aldığımız bu Şorbanın Bakının “Osobı otdel” deyilən həbsxanasında
 aldığımız Şorbadan fərqi yox idi. Onun qədər bir bulanıq suya bənzər və eyni
 qoxunu verərdi. Bu bulaŞıq suyu almaq üçün sıraya durur, qapıdan içəri girərkən
 bir dəmir boŞqabla bir qaŞıq alır, böyük bir səbir və itaətlə ta böyük qazanın
-baŞında duran Şorbaçıya qədər gəlirdik. Itaətlə uzadılan boŞqaba bir çömçə Şorba
+baŞında duran Şorbaçıya qədər gəlirdik. İtaətlə uzadılan boŞqaba bir çömçə Şorba
 tökülüncə, sıradakı yerimizi eyni itaətlə gözləyən bir baŞqasına tərk edərdik. Bu
 mərasim günorta vaxtı hər gün təkrar olunurdu. Səhər və axŞam yeməklərini isə
 hamı kimi biz də öz imkanlarımızla hazırlamaq məcburiyyətində idik. Bu məqsədlə
@@ -45,7 +45,7 @@ Moskvanı ilk dəfə 1917-ci ilin mayında görmüŞdüm. Bu dəfəki isə
 Moskvaya ikinci gəliŞim idi. O zaman beŞ-on gün üçün Rusiyada müsəlman-türk
 ellərinin ən yaxın tarixində mühüm bir yeri olan Müsəlman qurultayında iŞtirak
 üçün gəlmiŞ olduğumdan, bu qurultayın müzakirələrinə dalmıŞ, Şəhəri görmək
-fürsəti çox da tapa bilməmiŞdim. Indi isə vaxtımız boldur. Moskvada qalmağı
+fürsəti çox da tapa bilməmiŞdim. İndi isə vaxtımız boldur. Moskvada qalmağı
 bizim üçün daha münasib görmüŞdülər.
 Ortodoks kilsəsinin sitayiŞinə nail olan əski Moskof çarlarının paytaxtında
 indi hər cür din və məbədləri inkar edən kommunist inqilabının liderləri
@@ -53,14 +53,14 @@ hökmrandır. iəhərin hər tərəfində ilk gözə çarpan Şey bu liderlərə
 fotoqrafiyalardır. Bunlar arasında Lenin və Trotskinin fotoqrafiyaları birinci sırada
 gəlir. Qəzetdəki məqalələr, xalqa xitab edən nitqlər, müxtəlif nəŞriyyatlarda çap
 olunan kliŞelər də ilk sırada bu iki liderə aiddir. Bunlardan sonra Zinovyev,
-Kamenev, Çiçerin, Radek, Tomski, Lunaçarski, Ioffe, Frunze və sairə kimi
+Kamenev, Çiçerin, Radek, Tomski, Lunaçarski, İoffe, Frunze və sairə kimi
 Şəxsiyyətlərin isim və fotoqrafiyalarına rast gəlmək olur. Adı az çəkilən, hələ
 fotoqrafiyasına adətən heç yerdə təsadüf olunmayan birisi varsa, o da Stalindir.
 Partiyanın baŞ katibi, Rabkin deyilən fəhlə-kəndli müfəttiŞi camaat arasında adətən
 tanınmır. Hələ tamamilə təŞəkkül etməmiŞ olan Millətlər Komissarlığından
 (Narkomnats) heç kimin xəbəri yoxdur.
-Ilk günlərdə hamının kiçik və adi gördüyü bu üç müəssisənin irəlidə bütün
-rəqiblərini ortadan qaldırmaq üçün MüdhiŞ Ivanı örnək bir hökmdar deyə idealizə
+İlk günlərdə hamının kiçik və adi gördüyü bu üç müəssisənin irəlidə bütün
+rəqiblərini ortadan qaldırmaq üçün MüdhiŞ İvanı örnək bir hökmdar deyə idealizə
 edən Stalinə diktatorluğunu təsisdə çox yaramıŞ olduğunu hadisələr bizə
 göstərmiŞdir.
 Ölümündən bir neçə il əvvəl qocaman büstünü Himalay dağlarında bir
@@ -98,7 +98,7 @@ edirlər”, - deyə Leninə xalq arasındakı əhval-ruhiyyəni çatdırırdı.
 ümidsizliyə düŞərək “nə edək?” - soruŞan gənclərə “Plexanova qayıtmalı” deyə
 cavab verirmiŞ (Plexanov rus menŞeviklərinin tanınmıŞ lideri idi).
 Peterburjets əvvəldən yaxŞı tanıdığı Bakının inqilabdan sonrakı əhvalı ilə
-maraqlanırdı. Inqilabın - oranın məiŞətində nə kimi təbəddülat gətirdiyini soruŞur,
+maraqlanırdı. İnqilabın - oranın məiŞətində nə kimi təbəddülat gətirdiyini soruŞur,
 ona lazım olan izahatı verirdik. Söhbət dönüb-dolaŞıb yoldaŞ Stalinin üstünə gəldi.
 Bizim müsahib:
 - O, - dedi, - xoŞniyyətli bir inqilabçı deyildir. Onun üçün baŞlıcası ideya
@@ -163,12 +163,12 @@ yaratdığını öyrənmək lazım idi; bu münasibətlə alınacaq tədbir və 
 əsasını doğru olaraq təsbit edə bilmək üçün bu informasiyalara böyük bir ehtiyac
 var idi.
 Məhəmməd Əliyə dedim ki:
-- YoldaŞ Stalinlə görüŞdüyümüz zaman Iran inqilabı haqqındakı
+- YoldaŞ Stalinlə görüŞdüyümüz zaman İran inqilabı haqqındakı
 xatirələrimdən bəhs etdiyim yadındadır. O, bunlara aid materialları dərhal dönüb,
-Bakıdan gətirməni istəmiŞdi. Mən iŞi sonraya saxladım. Indi əsl vaxtı gəldi.
+Bakıdan gətirməni istəmiŞdi. Mən iŞi sonraya saxladım. İndi əsl vaxtı gəldi.
 Qurultay nümayəndələri bu günlərdə Bakıya qayıdırlar; bir yolunu tapıb, onlarla
 birlikdə Bakıya getsən fəna olmaz, vəziyyəti öyrənmiŞ olarsan.
-Məhəmməd Əli Iran inqilabı haqqında materialları gətirmək üçün Bakıya
+Məhəmməd Əli İran inqilabı haqqında materialları gətirmək üçün Bakıya
 gedəcək deyə məsələni Berzanovskiyə açırıq. Məsələ onu da maraqlandırdığından
 (bazar günü olmasına baxmayaraq, məsələ təcili olduğundan) dərhal telefonla
 məsələni Stalinə ərz edir. Stalin dərhal “Məhəmməd Əli yola çıxsın” deyə əmr
@@ -176,7 +176,7 @@ edir. Nümayəndələr bir az sonra, o axŞam yola çıxacaqlarından Berzanovsk
 büroya qaçır, lazım olan kağızları hazırlayır və xüsusi olaraq qoŞdurduğu
 komissarlıq xizəyi ilə gələrək bizi də evdən götürür. Birlikdə stansiyaya gəlirik.
 GecikmiŞik. Nümayəndələri aparan qatar on dəqiqə əvvəl hərəkət edibmiŞ...
-Indi nə olacaq? - deyə Berzanovski böyük bir qüssə ilə stansiya Şefinə:
+İndi nə olacaq? - deyə Berzanovski böyük bir qüssə ilə stansiya Şefinə:
 - Bu necə ola bilər, yoldaŞ Stalin əmr edib, yoldaŞ Məhəmməd Əli bu
 qatarla gedəcəkdi?..
 Stansiya Şefi:
@@ -353,7 +353,7 @@ sizdən mənə yaxŞı bir tələbə olmaz!
 
 **Əfqanıstan səfarətini istiqbal**
 
-Qapım döyülür, “gəlin” - deyirəm. Içəri tanımadığım birisi girir.
+Qapım döyülür, “gəlin” - deyirəm. İçəri tanımadığım birisi girir.
 - Mən, - deyir, - Xarici IŞlər Komissarlığının məmurlarındanam. Stalin
 yoldaŞın tövsiyəsi ilə Çiçerin yoldaŞ məni Sizin yanınıza göndərdi.
 - Nə olub, xeyir ola?!
@@ -363,7 +363,7 @@ yoxmuŞ. YoldaŞ Stalin bu iŞ üçün yoldaŞ Çiçerinə Sizi tövsiyə etmiŞ
 lütfən öhdənizə götürün.
 - Təəssüflər olsun, edə bilmirəm.
 Sovet xariciyyə məmuru gözləmədiyi bu cavab qarŞısında özünü itirdi.
-Çiçerin və Stalinin ricalarından ibarət olan bir təklifi iərq Dilləri Institutunun bir
+Çiçerin və Stalinin ricalarından ibarət olan bir təklifi iərq Dilləri İnstitutunun bir
 müəllimi hansı cəsarətlə rədd edir, - deyə düŞündüyünü ifadə edən bir heyrətlə:
 - Niyə?! - deyir.
 Bu “niyə”nin cavabını səmimi olaraq vermək Bakıda “Osobı otdel”dəki
@@ -381,10 +381,10 @@ müzakirələrdə lütfən tərcümanlıq vəzifəsini qəbul etməyim üçün m
 zaman baŞqa, bu bir Şərəf iŞi sayıla bilərdi. BaŞqa cür bu iŞ olmaz. Məmur:
 - YaxŞı, eŞitdiklərimi ərz etmək üçün gedim, sonrasını fikirləŞərik, - dedi
 getdi.
-Bir neçə gün sonra Institutdayam. Sizi axtarırlar, dedilər. Baxdım bizim
+Bir neçə gün sonra İnstitutdayam. Sizi axtarırlar, dedilər. Baxdım bizim
 xarici iŞlər məmuru.
 - Qapıda Sizi avtomobiliniz gözləyir. Çiçerin yoldaŞ Sizi əfqan elçilərinin
-gəlməsi münasibəti ilə təŞkil ediləcək təntənəyə dəvət edir. Indi isə heyət üzvləri
+gəlməsi münasibəti ilə təŞkil ediləcək təntənəyə dəvət edir. İndi isə heyət üzvləri
 ilə öncədən tanıŞ olmaq məqsədi ilə dəvət olunmuŞ Şəxslərdən bir qismi ilə bərabər
 stansiyaya getməliyik.
 O anda məni bir narahatlıq bürüdü, “dilimin bəlasınamı düŞdüm?” - deyə
@@ -416,15 +416,15 @@ içimdən bir səs:
 Tez perrondan çıxıb, hərəkət etməkdə olan tramvaya minirəm. Məni
 təhdid edən “Şərəf”dən bu surətlə azad oluram.
 Səfarəti gətirən qatarın bir saata qədər gecikməsi məmurları müŞkül
-vəziyyətdən qurtarır. Institutdakı dosentlərdən birinin cəlb edilməsi ilə
+vəziyyətdən qurtarır. İnstitutdakı dosentlərdən birinin cəlb edilməsi ilə
 istiqbal mərasimi birtəhər baŞ tutur. Bunu öyrənincə mənim də narahatlığım
 bir az azalır.
-Ertəsi gün Institutdakı dostlar məni tələdən qaçıb qurtarmağım
+Ertəsi gün İnstitutdakı dostlar məni tələdən qaçıb qurtarmağım
 münasibəti ilə təbrik edirlər.
 
 **Müsəlman qəhətzədələrinə yardım cəmiyyəti**
 
-1921-ci ildə Idil (Volqa) çayı çevrəsində qorxunc bir qəhətlik və
+1921-ci ildə İdil (Volqa) çayı çevrəsində qorxunc bir qəhətlik və
 aclıq olmuŞdu. Buralarda öz əzizlərini yeyən insanların olması danıŞılırdı.
 Deyirdilər ki, qida maddəsi olan torpağı bölüŞdürə bilməmək üzündən
 kəndlilər silahlanaraq bir-birinin üstünə hücum çəkmiŞlər... Aclığın
@@ -448,7 +448,7 @@ Qeyd olunan bu münasibətdən həvəslənən Moskvadakı müsəlman ziyalılar�
 indi görəcəkləri iŞlərin planını çəkir; Müsəlman Komitəsi adından bütün islam
 dünyasına bəyannamələr yayaraq müsəlman qəhətzədələrinə yardım üçün
 müsəlman Şəfqəti naminə din qardaŞlarının riqqəti təhrik olunacaq və nəticədə
-Hindistan, Misir, Türkiyə, Iran, Əfqanıstan və sairə kimi məmləkətlərdən, Şübhəsiz
+Hindistan, Misir, Türkiyə, İran, Əfqanıstan və sairə kimi məmləkətlərdən, Şübhəsiz
 ki, böyük miqdarda ianələr gələcək, zavallı millətdaŞlarımızın bu surətlə olsun
 ələm və iztirabları bir az da olsun azalacaqmıŞ.
 Moskva müsəlman ziyalıları niyyətlərini mənə açdılar, mənim də bu
@@ -493,33 +493,33 @@ yaxın, sevdiyi və təqdir etdiyi Şəxslərdən idi. Məhəmməd Əli ilə ça
 bərabər aparılan mübarizə dövründə tanıŞ olmuŞdular. Çar polisinin təqibinə qarŞı
 Məhəmməd Əli onu müəyyən bir vaxt saxlamıŞdı. Bir-biri ilə sənlə danıŞırdılar.
 Dəvəti qəbul etdik. Təsbit olunan gün günorta vaxtı Kremlin bayır qapısındayıq.
-Məqsədimizi dedik. Gözətçi bizi baŞdan-ayağa süzdü. Içəri zəng etməyə çox da
+Məqsədimizi dedik. Gözətçi bizi baŞdan-ayağa süzdü. İçəri zəng etməyə çox da
 cəsarət etmir, tərəddüd edirdi. Kim bilir nə düŞünmüŞdü. Bu əsnada onu ta
-Istanbuldan tanıdığım Kamo peyda olur.
-Kamonu 1911-ci ildə Istanbulda çarizmdən qaçan bir mühacir həyatı
-yaŞayarkən görmüŞdüm. Bir gün Parisdən gəlmiŞ, Iran məŞrutə inqilabçılarından
+İstanbuldan tanıdığım Kamo peyda olur.
+Kamonu 1911-ci ildə İstanbulda çarizmdən qaçan bir mühacir həyatı
+yaŞayarkən görmüŞdüm. Bir gün Parisdən gəlmiŞ, İran məŞrutə inqilabçılarından
 birinin tövsiyənaməsini gətirmiŞdi. Yanında vaxtilə Stalinin Tiflisdə, Erivan
 meydanında qarət etdiyi dövlət pullarından 100 manatlıq bir əskinas vardı. Bu
 əskinası xırdalamaq istəyirdi. Ona Sirkəçidəki sərraflara dəyməyi məsləhət
-gördüm. Getdi pulu xırdalaya bildi. Niyyəti bir-iki gün Istanbulda qalmaq, sonra
+gördüm. Getdi pulu xırdalaya bildi. Niyyəti bir-iki gün İstanbulda qalmaq, sonra
 isə bir yol tapıb Qafqaza keçmək idi. Orada Türkiyə sərhədinə yaxın bir yerdə yurd
 salacaq, çarizm əleyhinə bir neçə terror aktı həyata keçirəcəkdi.
 Ertəsi gün qəzetlərdə bolqariyalı bir komitəçinin yaxalandığını oxudum.
 Qəzetlərdəki təsvirdən yaxalanan “bolqar”ın bizim Kamo olacağını təxmin etdim.
-Dərhal Ittihad və Tərəqqi mərkəzində tanıdığım yurddaŞım prof. Əli bəy
+Dərhal İttihad və Tərəqqi mərkəzində tanıdığım yurddaŞım prof. Əli bəy
 Hüseynzadənin yanına getdim. Məsələni danıŞdım. Yaxalanan adamın bolqar
 çetəçiliyi ilə əlaqəsi yoxdur, bu, Rusiya çarizmindən gizlənən, qaçan bir təŞkilata
 mənsubdur, - dedim. IŞə müdaxilə etməsini xahiŞ etdim.
-Iki gün sonra bizim Kamo gəldi. Onu gündüz həbsxanaya salmıŞ, gecələri
+İki gün sonra bizim Kamo gəldi. Onu gündüz həbsxanaya salmıŞ, gecələri
 hotelə gətirirlərmiŞ, yaxŞı da rəftar edirlərmiŞ. Rus konsulxanası da onu daim tələb
 edib dururmuŞ. Bu tələbi rədd etmiŞ və nəhayət, azad edərək, həmin anda
-Istanbuldan getməsini tələb etmiŞlər. o indi məmnun olub, təŞəkkür edir və yalnız
+İstanbuldan getməsini tələb etmiŞlər. o indi məmnun olub, təŞəkkür edir və yalnız
 bircə dərdinin olduğunu deyirdi:
 - Nə olar, bir təŞəbbüs də edin, bombalarımı da geri versinlər.
 - Bu artıq ağ olar, bombanı birtəhər taparsan, indilik hökumətin vəziyyətini
 pisləŞdirməmək üçün tezcə buradan çıx get, - dedim.
-Indi bu Kamo Kremlin qapısında bizə bələdçilik edir.
-Kamo dərhal telefonu götürdü. Içəri girmək icazəsini alaraq, bizi ta Stalinin
+İndi bu Kamo Kremlin qapısında bizə bələdçilik edir.
+Kamo dərhal telefonu götürdü. İçəri girmək icazəsini alaraq, bizi ta Stalinin
 aparatmanına qədər müŞayiət etdi.
 Stalin bizi yemək otağında qəbul etdi. Orconikidze də orada hazırdı.
 Masada çoxdan görmədiyimiz və heç bir tərəfdə tapılmayan ağ çörək, nəfis
@@ -538,11 +538,11 @@ kollektivin öz özəlliklərini müdafiəsi də təbii bir hadisədir, - dedim.
 - Yox, - dedi, - məsələ daha çox bəsitdir. Millətçilik deyilən hadisə yerli
 ziyalıların öz mənfəərlərini qısqanmaqdan baŞqa bir Şey deyildir, - dedi.
 Bu əsnada otağın birindən o birinə telefon baŞına keçən Kalinin (ozamankı
-Sovet Ittifaqı prezidenti) peyda oldu.ə Stalin dərhal ona:
+Sovet İttifaqı prezidenti) peyda oldu.ə Stalin dərhal ona:
 - YoldaŞ Kalinin, Azərbaycanı Azərbaycana birləŞdirmək istəmirsiniz?! –
 deyə xitab etdi. O isə dayanmadan əli ilə sərt bir jest edərək:
 - Yox, yox, istəmirəm, - dedi.
-Bu dialoq hər halda o vaxtlar Qafqaz Azərbaycanı kimi Iran Azərbaycanının
+Bu dialoq hər halda o vaxtlar Qafqaz Azərbaycanı kimi İran Azərbaycanının
 da sovetləŞdirilməsi planlarından bəhslə ortada dolaŞan söyləntilərin çox da
 səbəbsiz olmadığına bir dəlildi. Bu, dialoq məsələsinin hər necəsə Sovet yuxarı
 dairələrində müzakirə edilmiŞ olduğunu göstərirdi.
@@ -569,7 +569,7 @@ getməz!” təbirini təkrarlayaraq Stalinə “yeni iltifatı” üçün təŞ
 istəyirəm. Zahirdə məsləki, xasiyyəti müəyyən olan bir redaksiyaya daxil olub,
 batində baŞqa bir məqsəd güdmək əlimizdən gəlməz.
 Stalin bu cavabdan sonra Orconikidzeyə döndü:
-- Əcaib insandır bu Rəsulzadə. Idealizm ona mane olur. Aciz-aciz oturub
+- Əcaib insandır bu Rəsulzadə. İdealizm ona mane olur. Aciz-aciz oturub
 durur. Heç bir arzu, heç bir ehtiyac ərz etmir, - dedi.
 
 **Sensasiyalı hadisə**
@@ -735,8 +735,8 @@ bir igidlik içində yalın qılınc pulemyot atəŞinə hücum edərək Şəhid
 müncər olacaq faciələr cərəyan edərkən, dostu ilə müzakirə etmək üçün Rusiyaya
 dönməkdə idi.
 Ənvər paŞanın Türküstanda bolŞeviklər əleyhinə üsyan bayrağı qaldırdığı
-xəbərini Tiflisdə eŞidən Camal paŞa Iran yolu ilə təkrar Əfqanıstana getmək üzrə
-idi. 28 iyun tarixli “Izvestiya” qəzetinə göndərdiyi məktubunda paŞanın bu
+xəbərini Tiflisdə eŞidən Camal paŞa İran yolu ilə təkrar Əfqanıstana getmək üzrə
+idi. 28 iyun tarixli “İzvestiya” qəzetinə göndərdiyi məktubunda paŞanın bu
 hərəkatını “aləmi-islamın müttəhid cəbhəsində açılan bir rəxnə” deyə təsvir edirdi.
 Fəqət Camal paŞanın dostu Ənvər paŞanın macərasından bu Şəkildə üz
 döndərməsi bolŞeviklərin ona qarŞı əhəmiyyət və etimadını cəlb etmədi və Ənvər

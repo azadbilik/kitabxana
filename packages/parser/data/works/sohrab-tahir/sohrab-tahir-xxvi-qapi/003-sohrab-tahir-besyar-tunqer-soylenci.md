@@ -106,7 +106,7 @@ Heç bir işdə hamı səs- bir olanmaz.
 
 Tunq Ər dedi: – Dib daşımız barışdır,
 Baş yolumuz yürüş deyil, duruşdur,
-Ilk andımız qan qadadan qaçışdır,
+İlk andımız qan qadadan qaçışdır,
 Heç bir işdə hamı səs bir olanmaz.
 
 Dedi: – Baxın, Parsdiyar da ucalıb,

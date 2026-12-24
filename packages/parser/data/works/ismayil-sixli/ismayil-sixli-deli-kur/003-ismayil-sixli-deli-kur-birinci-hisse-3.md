@@ -48,7 +48,7 @@ Cahandar ağa hər şeyin sakit keçəcəyini, Zərnigarın bir az deyinib susac
 
 ... İndi o, qapıda hərlənir, içəri girməyə cəsarət etmirdi. Qorxurdu ki, qapını açan kimi yenə hay-küy düşəcək, kim bilir, bəlkə də əlindən bir xata da çıxacaqdır.
 
-Nəhayət, göyün üzünə ulduzlar səpələnib, hava tamam soyuyanda Cahandar ağa içəri girdi. Gözlədiyinin əksinə olaraq onu sükutla qar-şıladılar. Əksinə baxsan, heç onun qabağına çıxan olmadı. Şamxal evdən gedəndən sonra Zərnigar xanım küncün birinə çəkilib ağlayır, Salatın isə qorxusundan gözə görünmürdü. Yalnız Mələk evdə idi. O, taxtın ayaq tərəfİndə divara qısılıb oturmuşdıı.
+Nəhayət, göyün üzünə ulduzlar səpələnib, hava tamam soyuyanda Cahandar ağa içəri girdi. Gözlədiyinin əksinə olaraq onu sükutla qar-şıladılar. Əksinə baxsan, heç onun qabağına çıxan olmadı. Şamxal evdən gedəndən sonra Zərnigar xanım küncün birinə çəkilib ağlayır, Salatın isə qorxusundan gözə görünmürdü. Yalnız Mələk evdə idi. O, taxtın ayaq tərəfində divara qısılıb oturmuşdıı.
 
 Tavandan asılmış çırağın fitilini qaldıran olmadığından, otaq güclə işıqlanırdı. Bu zəif və solğun işıq onu daha da darıxdırdı. Əlini uzadıb fitili yuxarı çəkdi. Yalnız bu zaman dönüb Mələyə baxdı. Əli qoynunda dayanmış gəlin gözünü pəncərəyə zilləmişdi. Paltarı bir neçə yerdən cırılmışdı. Yanağında və alnında qara ləkələr vardı.
 

@@ -178,7 +178,7 @@ Qadın dönüb darvazaya tərəf addımladı. Qız da onun dalınca getdi. Ancaq
 
 – Mənə xəbər verdilər ki, bir qız gül dəstəsi ilə tez-tez Səlimin qəbri üstə gəlib ağlayır. Buna bir o qədər də inanmadım. Nəhayət, bu gün deyilənlərin doğru olub-olmadığını yoxlamağı qərara aldım. İndi görürəm ki, düz deyirlərmiş. Nəcibə yavaşca xəbər aldı:
 
-– Siz Əhmədlinin arvadısınız? Səsinizi telefonda çox eşitmİŞəm.
+– Siz Əhmədlinin arvadısınız? Səsinizi telefonda çox eşitmişəm.
 
 – Hə, mən onun arvadıyam. Bəs siz kimsiniz?
 

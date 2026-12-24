@@ -12,7 +12,7 @@ order: 7
 sourceNote: 'https://archive.org/details/basiri-divan/page/n194'
 status: PUBLISHED
 ---
-Iki surət xubdur həqdən mənə olsa nəsib,
+İki surət xubdur həqdən mənə olsa nəsib,
 Ol məhin üzünü görmək, görməmək ruyi-rəqib.
 
 Xali-mişkin, arizi-kafur üzrə sanasan,

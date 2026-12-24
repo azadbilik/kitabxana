@@ -26,7 +26,7 @@ Zarafatın, ya da felin var sənin.
 Kim dedi vəfadan əl götür, usan,
 Yoxsa sədaqəti ucuz tutursan.
 Becər, mübarəkdi bağı-gülüstan,
-Yüz bağdan dərilmİŞ gülün var sənin.
+Yüz bağdan dərilmiş gülün var sənin.
 
 Bizdən ayaq kəsibsənmi, de görüm,
 Ya Şəmşirdən küsübsənmi, de görüm.

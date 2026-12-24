@@ -14,7 +14,7 @@ status: PUBLISHED
 Şərəfi-xilqəti tapdıqda, eşitdim, Adəm
 Nazil oldu şərəfində: “vələqəd kərrəmna”.
 
-Izzətin görcək, ona qıldı mələklər səcdə,
+İzzətin görcək, ona qıldı mələklər səcdə,
 Etdi rahətlik ilə baği-behişti məva.
 
 Hər nə istərdi o, zəhmətsiz ona hasil idi,
@@ -26,7 +26,7 @@ Məkrlə oldu günah etməyinə rahnüma.
 Adəmin hiyləvü məkri yox idi qəlbində,
 Bir sədaqət görünürdü ona bu məkrü riya.
 
-Iqtizayi-kərəmi verdi muradın xəsmin,
+İqtizayi-kərəmi verdi muradın xəsmin,
 Hiyləgər düşməninə aldanaraq etdi xəta.
 
 Bu günahilə onu qovdu behiştdən Tanrı,

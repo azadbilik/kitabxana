@@ -55,7 +55,7 @@ Gördü gendən baxır qurda yapalaq,
 Eşələnir sıçramağa qurdsayaq,
 Qurd öləntək bala qurdu udacaq,
 Aldı, qaçdı bala qurdu o qıvraq,
-Ilk sevginin ilk beşiyi gözəldir.
+İlk sevginin ilk beşiyi gözəldir.
 
 Bunu gördü, dinclik tapdı qurd nədən,
 Silkələndi, güclə qalxdı yerindən,
@@ -70,7 +70,7 @@ Zingildədi, Qardanağla qarmaşdı,
 O bala qurd evdə artdı, böyüdü,
 Dümağ ilə, Qardanağla uyudu,
 Çoxu dedi. Bu qurd deyil, ayıdır,
-Ilk sevginin ilk beşiyi gözəldir.
+İlk sevginin ilk beşiyi gözəldir.
 
 Dümağ dedi: – Min atını, çap, oğul,
 Böyük baban Turqdur, onu tap, oğul,
@@ -243,7 +243,7 @@ Tək-təkinə at çapırsan haradan,
 Yoxsul kəndin varı-yoxu otlaqdır.
 
 – Mən Ureldən at çapıram Uryerə,
-Igid gərək iş axtara, iş görə,
+İgid gərək iş axtara, iş görə,
 Mən vurğunam bir də geniş Görgörə,
 Yoxsul kəndin varı-yoxu otlaqdır.
 

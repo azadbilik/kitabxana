@@ -17,7 +17,7 @@ Bakıda ümumi bir kitabxana açılmasını qəzetlərdə oxumuşduq.
 
 Sonra bu məsələ unudulmuş kimi göründü. Halbuki, kitabxananın bizim üçün o qədər əhəmiyyəti var ki, çoxdan bu yolda çalışmalıydıq. Kitabxana açmaq bir o qədər də çətin iş deyil, təşəbbüs olunsa, pulsuz belə bir çox kitablar toplamaq olar. Ümumi kitabxana fikri birinci olaraq Kiyev “Müsavat” komitəsini düşündürdü. İlyarım əqdəm komitə Bakıda ümumi kitabxana təsisinə qərar verdi və min çildə qədər kitab ələ gətirdi. Kitablar iqtisadi, siyasi, ictimai və başqa məsələlərə aiddi. Avropalıların islam və türk aləminə olan nəzəriyyələrinə dair bir çox kitablar var. Fikir bu idi ki, kitabxananın bir qismi islam məsələsinə sərf edilmiş və islama dair nə qədər əsərlər yazılıbsa, ələ gətirilsin. Təəssüf ki, inqilab bir çox maniələr təşkil etdi və kitabxanamız da Kiyevdə qaldı. Bakıya gətirə bilmədik. Bu gün bu məsələ yenə önümüzdədir. Gələcəkdə də bizdən əl çəkməyəcəkdir. Bu gün bu məsələnin həllinə çalışmalıdır.
 
-Milli işlərimizdə hər şeyi hökumətdən gözləməməlidir. Xüsusi təşəbbüslər də lazımdır. Bu barədə zəhmətkeş ziyalılar ittifaqı işə girişməlidir. “Ittifaq” bütün səyini kitabxana məsələsinə həsr etsə, böyük iş görər. Kömək üçün hökumətə müraciət olunsa, hökumət müzayiqə etməz, zənnindəyəm. Kitab ələ gətirmək üçün xaricdəki səfarətlərimizə və konsullarımıza müraciət edilsə, türk, fars, ərəb və Avropa dillərində qiymətli əsərlər ələ gətirmək olar.
+Milli işlərimizdə hər şeyi hökumətdən gözləməməlidir. Xüsusi təşəbbüslər də lazımdır. Bu barədə zəhmətkeş ziyalılar ittifaqı işə girişməlidir. “İttifaq” bütün səyini kitabxana məsələsinə həsr etsə, böyük iş görər. Kömək üçün hökumətə müraciət olunsa, hökumət müzayiqə etməz, zənnindəyəm. Kitab ələ gətirmək üçün xaricdəki səfarətlərimizə və konsullarımıza müraciət edilsə, türk, fars, ərəb və Avropa dillərində qiymətli əsərlər ələ gətirmək olar.
 
 Bunları deməyə lüzum yoxdur. Kitabxana açmağa meyl olsa, yolu da tapılar. Milli adamlar bulunmalı.
 
@@ -75,7 +75,7 @@ Müharibədən əvvəl bu əsərlərin təbi üçün Bakıda “Nəşri-maarif�
 
 Doğrudur, kağız yoxluğu hiss olunur, lakin bu, maniə təşkil edə bilməz. Nə qədər kağız baha olsa, milli kitabdan baha olmaz. Bizə kitab lazımdır ki, bizi həm özümüzə, həm də əcnəbilərə tanıtsın. Bu kitab da ədəbiyyat tariximizdir.
 
-Hal-hazırda Bakıda gözəl kitablar basdırmaq mümkün deyilsə, İstanbulda təb etdirmək olar. Istanbul səfarətimiz cəmi maarif məsələlərində maarif nəzarətimizə kömək etməyə hazır olduğu kimi, nəşriyyat işində də kömək edər.
+Hal-hazırda Bakıda gözəl kitablar basdırmaq mümkün deyilsə, İstanbulda təb etdirmək olar. İstanbul səfarətimiz cəmi maarif məsələlərində maarif nəzarətimizə kömək etməyə hazır olduğu kimi, nəşriyyat işində də kömək edər.
 
 ### V. hürufat məsələsi
 
@@ -85,7 +85,7 @@ Bizə oxumaq və yazmamıza bir çox vaxtlar sərf olunur. Axırda da lazımi n�
 
 Şərqin məktəblərində uşaqlar illər itirirlər. Oradan savadsız çıxırlar. Bais hürufat...
 
-Millətini sevən bir adam hürufatımızı görərək laqeyd qala bilməz. Bizim can nöqtəmiz. Burada bu hal çoxdan bəri millət xadimlərimizi düşündürməkdədir. Mirzə Fətəli Axundov hürufat məsələsini həll etmək üçün Istanbula səfər etdi; Tehrana layihə göndərdi. Heyfa ki, Mirzə Fətəlinin fikirlərini anlamadılar. O vaxtdan bu məsələ arabir meydana çıxdı.
+Millətini sevən bir adam hürufatımızı görərək laqeyd qala bilməz. Bizim can nöqtəmiz. Burada bu hal çoxdan bəri millət xadimlərimizi düşündürməkdədir. Mirzə Fətəli Axundov hürufat məsələsini həll etmək üçün İstanbula səfər etdi; Tehrana layihə göndərdi. Heyfa ki, Mirzə Fətəlinin fikirlərini anlamadılar. O vaxtdan bu məsələ arabir meydana çıxdı.
 
 Bu gün ölkəmizin və millətimizin müqəddəratı əlimizdə olduğu bir zaman hürufat məsələsi yenidən fikirləri məşğul eləyir. Bizim nazirimiz Xudadad bəy Məlikaslanov cənablarının təklifi Nazirlər Şurasında qəbul olunaraq hürufat islahı üçün çalışmağa başlanır. Bu yolda bir heyət işləyir.
 

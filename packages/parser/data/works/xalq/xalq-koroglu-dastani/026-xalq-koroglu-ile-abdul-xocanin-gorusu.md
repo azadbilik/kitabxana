@@ -30,7 +30,7 @@ Koroğlu fikirləşir ki, bəlkə bu səni qaçağa, quldura oxşadır, gəl ni�
 
 Dəlilərmə bildirərəm,
 Misri qılınc sildirərəm,
-Inan, səni öldürərəm,
+İnan, səni öldürərəm,
 Tök malını, get, bəzirgan!
 
 Abdul Xoca deyir, ay zalım, dəlilərin var, dəlilərim var, onların günahı nədir, özünlə özümdən danış.
@@ -64,7 +64,7 @@ Gəlməmişəm səndən ac olam gedəm.
 
 Abdul Xoca:
 Əcəm oğlu, həcvi- hədyan söyləmə,
-Indən belə sənə para vermərəm.
+İndən belə sənə para vermərəm.
 Almadın verdiymi, yekəlik satdın,
 Bu sözlərni min dinara vermərəm.
 
@@ -92,7 +92,7 @@ Tökərəm gözündən qanlı yaşını,
 Malı-dövlətimi, al qumaşımı
 Sənin kimi uşaqlara vermərəm.
 
-Söz tamam olur. Sazdan-sözdən heç nə hasil olmur. Əl atırlar silaha, qılınc, qalxan, toppuz, nizə şaqqaşaraq…, sanki göydə ildırım çaxırdı. Silahdan da bir şey hasil olmur. Atdan düşüb başlayırlar küşt tutmağa. Birinci dəfə Abdul Xoca Koroğlunu çəkir dizinin altına, qılıncını söykəyir sinəsinə, deyir "kəsirəm". Koroğlu deyir: "Ay zalım, igid basdığını kəsməz. Atalar üçədək deyiblər. Üçüncüdə yıxılsam özüm öz başımı kəsəcəm". Ikinci dəfə küştü tuturlar. Çox möhkəm helləşirlər. Bu dəfə də Abdul Xoca Koroğlunu yıxıb sinəsinə çökür, deyir, indi nə deyirsən. Koroğlu cavab verir ki, söz bayaqkıdı. Abdul Xoca yenə qalxır. O, necə deyərlər, qorxu cana kafıdı, fikirləşir ki, elə burda öləcəm, meyidim də ələ gəlməyəcək. Bu karvanın dırnağında tikə-tikə olacam. Bu əzrayıl cöngəsinin əlinə haradan düşdüm. Dəlilər nə bilirdi burdan karvan keçdi, yoxsa yox, gərək o pulu götürüb gedəydim. Çarəsiz qalıb Qıratın qulağına pıçıldayır ki, amandı, üçüncü güləşdə bunun əlindən məni sən qurtarasan. Elə də olur. Koroğlu güc-bəla ilə Abdul Xocanın əlindən dartılıb çıxır, atılır Qıratın belinə. Qırat iki dal ayaqları üstünə qalxıb ağzını geniş açıb, Çənlibelə tərəf elə götürülür ki, elə bil Çənlibeldə bala qoyub gəlib. Koroğlunun qarşısına Eyvaz çıxır. Eyvaz görür ki, heç Koroğluda Koroğluluq qalmayıb. Hirsindən dodaqları partlaq-partlaq olub, rəngi axşamdan yağmış qar kimi dümmağ ağarıb, bığları filin qulağı kimi sallanır. Soruşdu ki,ay baba, nə olubdu? "Təbil cəngi" havasında götürür görək Eyvaza nə cavab verir:
+Söz tamam olur. Sazdan-sözdən heç nə hasil olmur. Əl atırlar silaha, qılınc, qalxan, toppuz, nizə şaqqaşaraq…, sanki göydə ildırım çaxırdı. Silahdan da bir şey hasil olmur. Atdan düşüb başlayırlar küşt tutmağa. Birinci dəfə Abdul Xoca Koroğlunu çəkir dizinin altına, qılıncını söykəyir sinəsinə, deyir "kəsirəm". Koroğlu deyir: "Ay zalım, igid basdığını kəsməz. Atalar üçədək deyiblər. Üçüncüdə yıxılsam özüm öz başımı kəsəcəm". İkinci dəfə küştü tuturlar. Çox möhkəm helləşirlər. Bu dəfə də Abdul Xoca Koroğlunu yıxıb sinəsinə çökür, deyir, indi nə deyirsən. Koroğlu cavab verir ki, söz bayaqkıdı. Abdul Xoca yenə qalxır. O, necə deyərlər, qorxu cana kafıdı, fikirləşir ki, elə burda öləcəm, meyidim də ələ gəlməyəcək. Bu karvanın dırnağında tikə-tikə olacam. Bu əzrayıl cöngəsinin əlinə haradan düşdüm. Dəlilər nə bilirdi burdan karvan keçdi, yoxsa yox, gərək o pulu götürüb gedəydim. Çarəsiz qalıb Qıratın qulağına pıçıldayır ki, amandı, üçüncü güləşdə bunun əlindən məni sən qurtarasan. Elə də olur. Koroğlu güc-bəla ilə Abdul Xocanın əlindən dartılıb çıxır, atılır Qıratın belinə. Qırat iki dal ayaqları üstünə qalxıb ağzını geniş açıb, Çənlibelə tərəf elə götürülür ki, elə bil Çənlibeldə bala qoyub gəlib. Koroğlunun qarşısına Eyvaz çıxır. Eyvaz görür ki, heç Koroğluda Koroğluluq qalmayıb. Hirsindən dodaqları partlaq-partlaq olub, rəngi axşamdan yağmış qar kimi dümmağ ağarıb, bığları filin qulağı kimi sallanır. Soruşdu ki,ay baba, nə olubdu? "Təbil cəngi" havasında götürür görək Eyvaza nə cavab verir:
 
 Gəl sənə söyləyim, xan Eyvaz bala,
 Amandı, qoymayın, keçdi bəzirgan.
@@ -120,18 +120,18 @@ Qaçıb əlindən meydan almışam,
 Amandı, qoymayın, keçdı bəzirgan.
 
 Eyvazın əmri ilə yeddi min yeddi yüz yetmiş yeddi dəli barmaq sayı kimi müntəzir olur. Koroğlunun xahişi ilə döyüşsüz-davasız bəzirganın dəstəsi Çənlibeldə Koroğlunun hüzurunda hazır olur.
-Indi isə Abdul Xoca peşmançılıq çəkir. Fikirləşir ki, gərək karvanın yarısını bu qurd oğluna verəydim, bundan can qurtarmaq çətindi. Indi bizi əsir edib öldürücəklər. Amma görür ki, bu heç də düşmənçiliyə oxşamır. Eyvaz Abdul Xocanı dəstəsi ilə bərabər ziyafət məclisinə gətirir. Koroğlu ilə Abdul Xocanı başda əyləşdirirlər, sağlıqlarına şərab nuş edirlər. Bu zaman Nigar xanım dillənir:
+İndi isə Abdul Xoca peşmançılıq çəkir. Fikirləşir ki, gərək karvanın yarısını bu qurd oğluna verəydim, bundan can qurtarmaq çətindi. İndi bizi əsir edib öldürücəklər. Amma görür ki, bu heç də düşmənçiliyə oxşamır. Eyvaz Abdul Xocanı dəstəsi ilə bərabər ziyafət məclisinə gətirir. Koroğlu ilə Abdul Xocanı başda əyləşdirirlər, sağlıqlarına şərab nuş edirlər. Bu zaman Nigar xanım dillənir:
 - Koroğlu, sənin ömrun səfərlərdə keçib, indi hansı səfərlər səni gözləyir, hansı arzuların var?
 Koroğlu götürür "Misiri" havasına görək nə deyir:
 
 Yapdırram Qırata polad üzəngi,
 Uca dağ başında tutaram cəngi,
 Talaram Həbəşi, Hindi, Firəngi,
-Istanbulda qılınc çallam, inşallah.
+İstanbulda qılınc çallam, inşallah.
 
 Mən Qıratı bəsləmişəm qəhrində,
 Yar görmədim belə yarın təhrində,
-Cümə günü Istanbulun şəhrində
+Cümə günü İstanbulun şəhrində
 Xotyarı taxtından sallam, inşallah.
 
 Qarışmayın Koroğlunun işinə,

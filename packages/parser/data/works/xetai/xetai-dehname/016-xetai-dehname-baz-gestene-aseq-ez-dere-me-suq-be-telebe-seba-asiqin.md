@@ -76,7 +76,7 @@ Eylər damağı müəttər andan.
 Şax üstə şükufələr açırdı,
 Boyunu çiçəklərin saçırdı.
 Bürqə götürürdü ruyi-güldən.
-Isar qılurdu buyi-güldən.
+İsar qılurdu buyi-güldən.
 Çün bülbüli-aşiqi-xoş avaz
 Eylərdi çəməndə nəğmə ağaz.
 Dutmuş qulağın çiçəklər ana,
@@ -110,7 +110,7 @@ Səndən çıxadır fələk buxari.
 Olmaz vücudun çü ruh peyda.
 Manəndi-hüma yerin həvadır,
 Məcruhlərə dəmin dəvadır.
-Isayi-zəmanü xoş nəfəssən,
+İsayi-zəmanü xoş nəfəssən,
 Kim qalsa piyadə, sən fərəssən.
 Ey Xızra mədədçi hər aradə,
 Yetir bu fəqiri sən muradə.

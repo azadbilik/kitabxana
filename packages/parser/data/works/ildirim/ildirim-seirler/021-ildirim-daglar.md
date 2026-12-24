@@ -33,7 +33,7 @@ Yayılır şikəstə səsləri dağ-dağ,
 Nə söylər bu qərib dillər, a dağlar?..
 
 Zirvəndə oynayan ruzgarlar acı,
-Illərlə görünməz başının tacı,
+İllərlə görünməz başının tacı,
 Anlat ki, dərdinin nədir ilacı,
 Nədir bu dumandan tüllər, a dağlar?
 

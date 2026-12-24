@@ -18,9 +18,9 @@ Pristavın təcili Nuxaya getməsi, Taytsın Nikolayı öz yanına çağırması
 
 Tez onları axtarıb tapdı. Hər ikisi and içdi ki, onlar divar kimi dilsizdirlər. Bundan sonra o sakitləşdi. Ancaq bununla belə, sirrin kimin tərəfindən verildiyi haqda çox götür-qoy elədi. Belə nəticəya gəldi ki, Drujin qayıdan baş yəqin ki, tutulmuşdur. Axşamadək həyəcan içərisində vurnuxdu. Yalnız gecəyarısı öyrəndi ki, sirr Qaladan çıxmışdır. Bu məlumatı Arşak öz qohumu olan qorodovoydan öyrənə bilmişdi.
 
-Qəribə idi. O, inqilabçı soldatlardan çoxunu inanılmış və namuslu bilirdi. Bəs necə olub ki, bu sirri vermİŞdi?
+Qəribə idi. O, inqilabçı soldatlardan çoxunu inanılmış və namuslu bilirdi. Bəs necə olub ki, bu sirri vermişdi?
 
-Bəlkə Əziz kağızı səhvən başqa soldata vermİŞdir. Belə isə bəs niyə onun Viktora göndərdiyi məktub haqqında heç yerdə söhbət getmir? Yox, bu ola bilməzdi. Əziz Viktoru yaxşı tanıyırdı. Onun bu vaxtadək yanıldığını da olmamışdı.
+Bəlkə Əziz kağızı səhvən başqa soldata vermişdir. Belə isə bəs niyə onun Viktora göndərdiyi məktub haqqında heç yerdə söhbət getmir? Yox, bu ola bilməzdi. Əziz Viktoru yaxşı tanıyırdı. Onun bu vaxtadək yanıldığını da olmamışdı.
 
 İki gün belə keçdi. Nigarançılıq və həyəcan həm qışlarda soldatları, həm də Bəhram və yoldaşlarını gecəli-gündüzlü tərk etmədi. Üçüncü gündən başlayaraq şəhərdə yaranmış gərgin vəziyyət tədriclə mülayimləşdi. Deyildiyinə görə, pristav Nuxadan çox qəzəbli qayıtmışdı. Yerindən oynadılıb, Nuxaya getməsinə də guya təəssüflənirdi. Şəhərə silah gətirilməsi haqqında şayiə buraxan adamı tapsaydı, onu elə oradaca hülqumlardı, daha Nuxa pristavının yanında hörmətdən düşməzdi. Bir sözə, pristav Nuxadan qayıdandan sonra adamların başından silah haqqındakı bütün fikirləri vurub çıxardı və belə şayiə yayanın ünvanına ağır söyüşlər vurub çıxardı və belə şayiə yayanın ünvanına ağır söyüşlər yağdırdı. Hamıdan çox canfəşanlıq edən Tayts isə bu xəbərin yalan olduğuna təəssüfləndi, onun ümidləri boşa çıxmışdı.
 
@@ -66,7 +66,7 @@ Onların arasında xəyanətkar olduğunu o, yalnız Qriqori Romanova danışdı
 
 Qriqori Viktorun bu sözlər altında ona işarə vurduğunu güman edərək tutuldu. Yanaqları istiləşdi, burun pərələri qəzəbindən kövrəkləşərək çırpındı, ancaq danışa bilmədi. Viktor onun tutulduğunu, qızarıb rəngdən-rəngə düşdüyünü gördükdə ürəyini almağa çalışdı.
 
-– Sən güman eləyirsən ki, bunu sənin ünvanına deyirəm? Əgər belə düşünürsənsə, sənə eyib olsun. Mən səndən heç gözləməzdim. Ancaq bir dost kimi xəbər vermək istədim ki, silah gətirilməsi haqqında verdiyim xəbəri kimsə Dobrovolskiyə çatdırmışdır. O da pristava xəbər vermİŞ, şəhərdə hər şey bir-birinə dəymişdir. Heç bilirsənmi, onun ucbatından bizi də bayıra buraxmırlar mı? Buna nə deyəsən? Yerli sosial-demokrat nümayəndələri bizə tənə vurub, xəbər verirlər ki, aramızda casus vardır.
+– Sən güman eləyirsən ki, bunu sənin ünvanına deyirəm? Əgər belə düşünürsənsə, sənə eyib olsun. Mən səndən heç gözləməzdim. Ancaq bir dost kimi xəbər vermək istədim ki, silah gətirilməsi haqqında verdiyim xəbəri kimsə Dobrovolskiyə çatdırmışdır. O da pristava xəbər vermiş, şəhərdə hər şey bir-birinə dəymişdir. Heç bilirsənmi, onun ucbatından bizi də bayıra buraxmırlar mı? Buna nə deyəsən? Yerli sosial-demokrat nümayəndələri bizə tənə vurub, xəbər verirlər ki, aramızda casus vardır.
 
 Qriqori bu əhvalatı eşidən kimi tamam dəyişdi. Yavaşcadan təəccüblə dilləndi:
 
@@ -172,7 +172,7 @@ Vərəqələr soldatları inqilabi mübarizəyə çağırırdı. Bakı fəhləl�
 
 Həyətin içərisindəkiləri yığışdırdıqdan sonra Qasse əmr etdi ki, soldatların cibləri də axtarılsın. Bunu eşidənlərdən bəziləri ciblərindəki vərəqəni xəlvətcə çıxarıb yerə buraxırdı. Varlamov belə soldatları gördükcə çağırtdırıb sağ tərəfində saxlatdırırdı. Beş dəqiqənin içərisində onun sağ tərəfinə keçib durmuş soldatların sayı otuzu keçdi.
 
-Tələsmədən, ağır addımlarla onlara yaxınlaşan Dobrovolskini görən kimi Varlamov qabağa yeriyib, baş vermİŞ hadisə haqqında məlumat vermək istədi. Ancaq vərəqələri özbaşına buraxıb getməyi lazımdı bilmədi. Dobrovolski özü ona tərəf gəldi. Varlamov məlumat verdi. Onun sözlərini axıradək dinləməyə Dobrovolskının səbri çatmadı. Əyilib vərəqələrdən birini qaldırdı. Baxdı, sonra murdar bir şey təki barmağının ucu ilə yenə o birilərinin üstünə atdı. Varlamova yavaşcadan nə isə dedi. O da tez əlini cibinə ataraq kibrit çıxartdı və vərəqələri odladı. Soldatların gözləri qabağında kağızlar şölələnib külə döndü.
+Tələsmədən, ağır addımlarla onlara yaxınlaşan Dobrovolskini görən kimi Varlamov qabağa yeriyib, baş vermiş hadisə haqqında məlumat vermək istədi. Ancaq vərəqələri özbaşına buraxıb getməyi lazımdı bilmədi. Dobrovolski özü ona tərəf gəldi. Varlamov məlumat verdi. Onun sözlərini axıradək dinləməyə Dobrovolskının səbri çatmadı. Əyilib vərəqələrdən birini qaldırdı. Baxdı, sonra murdar bir şey təki barmağının ucu ilə yenə o birilərinin üstünə atdı. Varlamova yavaşcadan nə isə dedi. O da tez əlini cibinə ataraq kibrit çıxartdı və vərəqələri odladı. Soldatların gözləri qabağında kağızlar şölələnib külə döndü.
 
 Bir ovuc külə zillənmiş gözlərin hərəsində bir cür ifadə vardı. Bəzi gözlərə dərin bir kədər çökmüşdü. Bəzisi acı bir istehza ilə parıldayırdı. Bəzisində təəccüb doğuran anlaşılmaz bir məna cilvələnirdi: "O kağız parçalarından niyə belə qorxuya düşüblər? lər? Onlarda da dünyanı alt-üst eləyə biləcək sehrkar bir qüvvəmi var?" Bir para soldatlar isə bu mənzərəni çox laqeydliklə seyr edirdilər. Onlara, dünyanın başqa işləri kimi, bu alovlanıb heçə dönmüş vərəqələr də adi əyləncə tək göründü.
 

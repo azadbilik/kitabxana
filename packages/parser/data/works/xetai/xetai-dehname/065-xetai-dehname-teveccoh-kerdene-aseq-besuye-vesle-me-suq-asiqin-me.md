@@ -66,7 +66,7 @@ Gəh çeşmi misalı məstü məxmur.
 Gəh payinə döşəyib yüzümni,
 Gəh heyrət ilən görüb özümni.
 Gəh sinə qoyub bu sinəsinə,
-Ikram edər idi sinə-sinə.
+İkram edər idi sinə-sinə.
 Gəh zülfi təki öpüb ayağın,
 Dişlib çü məgəs gəhi dodağın,
 Gəh qucar idim belin kəmərvar,

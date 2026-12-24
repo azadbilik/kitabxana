@@ -189,7 +189,7 @@ REJİSSOR onlara yaxınlaşır.
 
 **Seyran** — Bəs rejissor kimdir?
 
-**Rejissor** — Məsələ belədir: əsərə quruluşu mən vermİŞəm, yə’ni özüməm rejissor...
+**Rejissor** — Məsələ belədir: əsərə quruluşu mən vermişəm, yə’ni özüməm rejissor...
 
 **Seyran** — Lap yaxşı!.. Elə isə başlaya bilərsiniz!..
 

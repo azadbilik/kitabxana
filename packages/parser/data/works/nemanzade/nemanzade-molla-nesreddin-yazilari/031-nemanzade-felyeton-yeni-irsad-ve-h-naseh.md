@@ -25,7 +25,7 @@ Hər kəsdən soruşuram ki, niyə müsəlman qardaşlar əlinə qələm alanda 
 
 – Müsəlman dər əsləş insan bud, ma xastim ki, müttəfiq, müttehid, sahibi-əql, elm və ədəbi eliyək. Əlif ki, əlaməti insaniyyət idi, əvvəlindən və ortasından atdıq, “nsən” oldu, yəni özgələr sual elədilər: nə sən? O səbəbə ä ki, elaməti-əql və şüur idi və iki nunlar ki, əlaməti-ittihad və tərəqqi idilər, yenə atdıq, yerində bir şey qalmadığından labüd, laəlac m ki, müxəbbətlik, s səfalət, / lallıq, m məzlumluq, a axmaqlıq və n ki, naümidlik əlamətləri idi, be yekcə cem kerdim, müsəlman şod, yəni müxobbət, səfih, lal, məzlum və axmaq dərhali-hazır və der zeman ayende…
 
-Allah Gəncə mədrəseyİ-nıhaniyyesinə bərəkət versin.
+Allah Gəncə mədrəseyi-nıhaniyyesinə bərəkət versin.
 
 Lağlağı
 

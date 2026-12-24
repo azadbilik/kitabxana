@@ -22,7 +22,7 @@ Pəncərə gözləri həsrət qalıb
 Bir mehriban baxışa.
 İndi oğul gəlib bu evə,
 Nəvə-nəticə axışıb,
-Indi bu evə sevinc dolub,
+İndi bu evə sevinc dolub,
 Otaqlar dar gəlir bu cevincə,
 Sevincdən çat-çat olub
 Divarları bu evin.

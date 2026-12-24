@@ -26,7 +26,7 @@ Gülümsünüb süsən dedi: “bəh” mənə.
 Məni el yetirib elə aşiqəm,
 Dərd bilənə, əhli-dilə aşiqəm.
 Bilirsənmi niyə gülə aşiqəm,
-Bunlar çoxdan vermİŞdilər beh mənə.
+Bunlar çoxdan vermişdilər beh mənə.
 
 Bu səbəbdən vurulmuşam çiçəyə,
 Torpağın qəhrini unudum niyə.

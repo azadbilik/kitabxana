@@ -12,7 +12,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8421&pno=282'
 status: DRAFT
 ---
 *Pərviz xanın kəndində. Amilin evi. Evin qabağında vaqe meydançada böyük izdiham.*
-*Xanın vəkili Mirzə Ismayıl balkonda əyləşib. Camaat dəstə-dəstə orada-burada toplaşıb*
+*Xanın vəkili Mirzə İsmayıl balkonda əyləşib. Camaat dəstə-dəstə orada-burada toplaşıb*
 *danışırlar. Bir kənarda bir qoca kəndli – Allahqulu ilə bir cavan kəndli söhbət edirlər.*
 
 **Cavankəndli**. Deyirlər, xan bu gün kəndə buyuracaq. Heç bilirsən, onun hər gəlməyindən rəiyyətə nə qədər ziyan toxunur? Onun da ki, öz rəiyyətinə yazığı gəlmir. Rəiyyət, deyəndə, ağanın övladıdır. Ağa da gərək öz övladına zülm etməsin.
@@ -83,7 +83,7 @@ status: DRAFT
 
 **Rəcəbkəndxuda**. Bəli, mirzə, hamı getdi. (Qoca və cavanı göstərir.) Bunlar da, budur, gedirlər.
 
-**Mirzə İsmayıl**. Onlarla nə söhbət eləyirdin? Sən də, füzul oğlu füzul, söhbət eləməyə vaxt tapıbsan? Bir adamın yaxasından yapışanda buraxmaq istəmirsən. (Kəndlilərə) Gedin, qardaşlar, dayanmayın. (Qoca və cavan gedirlər. Mirzə Ismayıl enir aşağıya.) De görüm onlarla nə danışırdın?
+**Mirzə İsmayıl**. Onlarla nə söhbət eləyirdin? Sən də, füzul oğlu füzul, söhbət eləməyə vaxt tapıbsan? Bir adamın yaxasından yapışanda buraxmaq istəmirsən. (Kəndlilərə) Gedin, qardaşlar, dayanmayın. (Qoca və cavan gedirlər. Mirzə İsmayıl enir aşağıya.) De görüm onlarla nə danışırdın?
 
 **Rəcəbkəndxuda**. Bir danışmaq yox idi. Bu Allahqulu kişi də bir dikbaşın biridir. Heç kəsdən dilini saxlamır. Onun dilini kəsib bir yaxşı tövbə vermək lazımdır.
 
@@ -130,7 +130,7 @@ status: DRAFT
 **Mirzə İsmayıl**. Tez ol, yüyür!
 
 *Rəcəb kəndxuda, Mirzə İsmayıl da onun dalınca gedirlər. Pərviz xan, yanında Mirzə*
-*Ismayıl, ətrafında kəndin ağsaqqalları və cavanları daxil olurlar.*
+*İsmayıl, ətrafında kəndin ağsaqqalları və cavanları daxil olurlar.*
 
 **Pərvizxan**. Camaat, sizin hamınızı xoş gördük!
 
@@ -184,7 +184,7 @@ status: DRAFT
 
 **Pərvizxan**. Mirzə, cavanların siyahısı hazırdırmı?
 
-**Mirzə İsmayıl**. Bəli, hazırdır. Igidlərdən on beş nəfər seçmələrinin adlarını siyahı eləmişəm.
+**Mirzə İsmayıl**. Bəli, hazırdır. İgidlərdən on beş nəfər seçmələrinin adlarını siyahı eləmişəm.
 
 **Pərvizxan**. Bilirsən bu nə üçündür?
 
@@ -215,7 +215,7 @@ uzadır.) Buyur, Qurban! (Xan siyahını alıb oxuyur.) Ancaq burada bir səhv v
 
 **Bədəl**. Xanın nökərinin adı Bədəldir.
 
-**Pərvizxan**. Afərin! Gözəl cavab verdin. Yəqin ki, mənim sadiq rəiyyətlərimdənsən. (Bədəl baş əyib bir söz demir.) Mirzə Ismayıl, bu oğlanı haraya lazım bilirsən göndər.
+**Pərvizxan**. Afərin! Gözəl cavab verdin. Yəqin ki, mənim sadiq rəiyyətlərimdənsən. (Bədəl baş əyib bir söz demir.) Mirzə İsmayıl, bu oğlanı haraya lazım bilirsən göndər.
 
 **Mirzə İsmayıl** (Rəcəbə). Rəcəb kəndxuda, siyahı ilə çağrılan cavanlar haradadırlar?
 
@@ -227,7 +227,7 @@ uzadır.) Buyur, Qurban! (Xan siyahını alıb oxuyur.) Ancaq burada bir səhv v
 
 **Pərvizxan**. Çox qaçaq oğlana oxşayır.
 
-**Mirzə İsmayıl**. Igidlikdə, qoçaqlıqda tayı, bərabəri yoxdur.
+**Mirzə İsmayıl**. İgidlikdə, qoçaqlıqda tayı, bərabəri yoxdur.
 
 **Pərvizxan**. Sifətindən, baxanda, qoçaqlıq yağır. Belə bir oğlanı yüz əlli qızıla vermək cəfadır.
 
@@ -281,7 +281,7 @@ uzadır.) Buyur, Qurban! (Xan siyahını alıb oxuyur.) Ancaq burada bir səhv v
 
 **Pərvizxan**. Əlbəttə, vacibdir.
 
-*Fərraş gəlib kənardan Mirzə Ismayıla başı ilə işarə edir.*
+*Fərraş gəlib kənardan Mirzə İsmayıla başı ilə işarə edir.*
 
 **Mirzə İsmayıl** (xana). Xan sağ olsun, qız hazırdır.
 

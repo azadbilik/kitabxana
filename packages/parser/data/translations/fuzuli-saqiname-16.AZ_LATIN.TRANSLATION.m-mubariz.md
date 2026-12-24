@@ -23,7 +23,7 @@ Ey könül, söz xəzinəsin açsan,
 Dinləyən şəxsi, gözlə, yormayasan.
 
 Bəs edər verdiyin bu inci-göhər,
-Inci də çox olanda qədri itər.
+İnci də çox olanda qədri itər.
 
 Söz demək şövqü var əgər səndə,
 Nə qədər inci var xəzinəndə.

@@ -23,20 +23,20 @@ Dalğacıqlar oynadıqca, Qara dəniz köpüyor.
 Bir fırtına müjdəsi var üfüqlərin gözündə,
 Qasırğalar rəqs etmədə göy dənizin üzündə.
 “Potyomkin”in polad döşü ağ köpüklər saçaraq,
-Irəlləyir göy suların bağrında yol açaraq…
-Irəlləyir… Səslənərkən sular ona qızıyor.
-Irəlləyir… Dalğaların hücumunu pozuyor,
-Irəlləyir… Güvənərək içindəki üsyana,
+İrəlləyir göy suların bağrında yol açaraq…
+İrəlləyir… Səslənərkən sular ona qızıyor.
+İrəlləyir… Dalğaların hücumunu pozuyor,
+İrəlləyir… Güvənərək içindəki üsyana,
 Döyüş gərmiş polad döşlər fırtınaya, tufana…
-Içindəki bəhriyunlar and içərək dərindən,
+İçindəki bəhriyunlar and içərək dərindən,
 Qoparmışlar o dik başlı leytenantı yerindən,
 Almış ələ “Potyomkin”in sükanını üsyankar
 Bəhriyunlar ilk olaraq o yırtıcı, canavar
 Leytenanta qızğın hücum atəşini açmışlar,
 Qara dəniz sularında dəli bir kin saçmışlar.
 O üsyankar “Potyomkin”in ilk açdığı al bayraq,
-Ilk olaraq “şaha” üsyan tellərini vuran o,
-Ilk olaraq vəhşiliyə köks gərib duran o,
+İlk olaraq “şaha” üsyan tellərini vuran o,
+İlk olaraq vəhşiliyə köks gərib duran o,
 O Qəhrəman “Patyomkin”in çəlik qəlbi döyünür,
 Qara dəniz onun ölməz qüruruyla öyünür,
 Almış onu köpük saçan dəli məğrur qoynuna,
@@ -124,7 +124,7 @@ Səlim xan gülümsədi: – Haydı, qoçaq marşalım,
 Al ordunu, çəkil get, can-başın sızlamadan.
 Sən özün qorx, yatdığın o qara gecələrdə
 Bax yastığın altına, yoxmu orda Səlim xan.
-Igid marşal, ormanda çox qurbanlar görmüşəm.
+İgid marşal, ormanda çox qurbanlar görmüşəm.
 Ki, onları yalnız bir qurd balası hürküdür.
 Çoxunu göz açınca dik alnından vurmuşam,
 Bu başımda gördüyün igid çeçen börküdür.
@@ -307,7 +307,7 @@ Tale üçün üfünləri
 Dolaşaraq getdilər…
 *** * ***
 Xoraçoy, Xoraçoy, dilbər Xoraçoy,
-Igid çeçenlərin doğma yuvası,
+İgid çeçenlərin doğma yuvası,
 Dağların qoynunda atmış göyə boy,
 Zəhmət sevənlərin yaşıl obası…
 Ətrafı dumanlı dağlarla mühat,

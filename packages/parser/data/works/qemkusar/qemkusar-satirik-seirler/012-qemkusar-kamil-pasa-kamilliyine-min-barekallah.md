@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Kamil%20pa%C5%9Fa%2C%20kamilliyin%C9%99%20min%20bar%C9%99kallah
 status: DRAFT
 ---
-Kamil paşa, kamİlliyinə min barəkallah,
+Kamil paşa, kamilliyinə min barəkallah,
 Etdin nə gözəl millətini xürrəmi xəndan.
 Tədbirlə, politkayla bütün, əşhədi billah,
 Dünyalan qıldm özünə valehü heyran.
@@ -20,7 +20,7 @@ Dünyalan qıldm özünə valehü heyran.
 Sədr əzəm olub boylə böyük rütbəyə çatdın,
 Jon türkləri qovdun, aradan daşlann atdm,
 Osmanlıların üzlərini bir sən ağartdm,
-Düşmənlərİ qoydun işinə matü hərasan.
+Düşmənləri qoydun işinə matü hərasan.
 
 Hərçəndi, beş-on qitə vilayət çıxıb əldən,
 Fəxr etmə, olar getmiş idi nızi-əzəldən,
@@ -33,7 +33,7 @@ Türkdənsə yavuqdur sənə avropalı min qat,
 Gir ingilisin bəstinə, qıl əhdinə peyman.
 
 Yunanhlara indi ki, mal oldn Salanik,
-Bolqarları da Ədİməyə qoy ola malik,
+Bolqarları da Ədiməyə qoy ola malik,
 Qoyma eləsin bir əhdi hərbə tedarik,
 Cınqır çəkənin məskənini etgilə zindan.
 
@@ -54,7 +54,7 @@ Beş gündü bu İşlər, yaşamaz boylə bu dövran.
 
 Axırda sədarətde genə sən qalacaqsan,
 Şövkət paşanın partfelin əldən alacaqsan,
-Öz dəstİni öz ardına bir-bir salacaqsan,
+Öz dəstini öz ardına bir-bir salacaqsan,
 Qəm çəkmə heç, Öz işlərinə olma peşiman.
 
 - “Molla Nəsrəddin", 20 yanvar 1913, N 2

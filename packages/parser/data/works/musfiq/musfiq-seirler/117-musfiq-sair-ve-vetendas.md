@@ -41,7 +41,7 @@ Zamanın ruhuna uzaq, yabançı,
 Bir qəmli quş kimi nə qədər acı!
 -Şair :* Neçin yabançıyam mən bu varlığa,
 Fikrimdə, hissimdə bu nə sükutdur?
-Içərim bənzəyir bir məzarlığa,
+İçərim bənzəyir bir məzarlığa,
 Gecələr ayazdır, gündüz buluddur.
 Neçin hər sevincdən, hər ixtilatdan
 Uzağam qaranlıq bir bucaq kimi.
@@ -141,7 +141,7 @@ Silib qəlbimdəki köhnə acını.
 Çoxlara qoşulmaq istədim mən də,
 Mühitim ruhumu şaşqın görəndə
 Tutub ətəyimdən çəkdi iləri.
-Indi ürəyimdə olan şeyləri
+İndi ürəyimdə olan şeyləri
 Məncə, birdən-birə atmaq çətindir;
 Bilmədən hər sözə yatmaq çətindir.
 Könül! Nə çətindir bu əhilləşmən

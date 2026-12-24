@@ -42,7 +42,7 @@ Daş götürüb çaqqalları qovladı,
 Yardımına qurdu, quşu hayladı,
 Ana ata doğuş ilə ölməzdir.
 
-Iri idi körpə, dolu, sümüklü,
+İri idi körpə, dolu, sümüklü,
 Çığır – bağır, küylü, ağır təpikli,
 Qadın görkəmliydi, kişi ilikli,
 Ana ata doğuş ilə ölməzdir.

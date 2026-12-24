@@ -204,18 +204,18 @@ Turan barış ölkəsidir, döyüş yox.
 
 ***
 
-Iki toplum arxasınca o baxdı,
+İki toplum arxasınca o baxdı,
 Neçəli ol, ancaq olma ikili.
 Düşdü atdan, o atını buraxdı,
 Neçəli ol, ancaq olma ikili.
 
 “Ata yurdum, ana yurdum ölkələr,
 Dörd yanında gəzib itən kölgələr,
-Iki yurddan mənə qaldı döngələr,
+İki yurddan mənə qaldı döngələr,
 Neçəli ol, ancaq olma ikili.
 
 Niyə belə günə qaldın, ay yazıq,
-Iki yanda həm kimsəsiz, həm artıq,
+İki yanda həm kimsəsiz, həm artıq,
 Yuxum gəlir, ört üstümü qaranlıq,
 Niyə belə günə qaldın, ay yazıq,
 Neçəli ol, ancaq olma ikili.
@@ -227,7 +227,7 @@ Gəz sən məni, iki yandan soruş sən,
 Neçəli ol, ancaq olma ikili.
 
 Anakaram, anam, atam vardı, yox,
-Iki ölkə Anakara dardı, yox,
+İki ölkə Anakara dardı, yox,
 Uzaq ölkə, təklik məni yordu, yox,
 Neçəli ol, ancaq olma ikili.
 
@@ -252,7 +252,7 @@ Neçəli ol, ancaq olma ikili”.
 
 Səs eşitdi gecə yarı Anakar,
 Sözdə, səsdə nə istəsən taparsan.
-Iniltiylə səsləyirdi kimsəni,
+İniltiylə səsləyirdi kimsəni,
 Sözdə, səsdə nə istəsən taparsan.
 
 Yaxınlaşdı, yaralıydı köküsdən,
@@ -327,7 +327,7 @@ Hormuz deyib: – Yim, yaranış sönükdür,
 Parçalanıb yer-yer, bölük-bölükdür,
 Yim, yer üzü doğru yoldan dönükdür,
 Mənim inam çağırışım böyükdür,
-Inam bizi sahmanlayan bilikdir,
+İnam bizi sahmanlayan bilikdir,
 Göstərişdən daha sərtdir tapşırıq.
 
 Sən qorxmursan döyüşlərdən, ərənsən,
@@ -398,7 +398,7 @@ Bax gör ondan nə deyirlər, qulaq ol,
 Ancaq bütün deyənlə ayaq ol,
 Vuruşlarda ən bilikli qoçaq ol,
 Ondan uca, ancaq öyləsayaq ol,
-Içə işıq, çölə qızıl suvaq ol,
+İçə işıq, çölə qızıl suvaq ol,
 Gördün hamı yatır, yatma, oyaq ol,
 Hara getsən Sərtüz, od ol, ocaq ol,
 Keçmiş bizə gələcəyi göstərir.

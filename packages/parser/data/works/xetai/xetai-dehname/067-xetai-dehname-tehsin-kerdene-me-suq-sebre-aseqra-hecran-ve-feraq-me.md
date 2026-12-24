@@ -122,7 +122,7 @@ Talib gecə buldu kamü mətlub.
 Ol fəxri-cahanü nuri-fürqan
 Həm gecə irişdi nəzdi-sübhan.
 Şəb çıxdı be kuyi-Tur Musa,
-Şəb axdı fələk yüzünə Isa.
+Şəb axdı fələk yüzünə İsa.
 Vəh, vəh ki, tükəndi və’deyi-vəsl,
 Göründü mana bu ruzi-biəsl.
 Üstümə lihafi eyləyib puş,
@@ -138,7 +138,7 @@ Qoşdu atını bu çərxi-gərdun.
 Göglər qədəmində rəqsə düşdü,
 Səyyarə şüayi nəqsə düşdü.
 Çin ləşgərini dağıtdı zülmət,
-Islam çərisini etdi də’vət.
+İslam çərisini etdi də’vət.
 Hər Müştəri boldu ana Zöhrə,
 Rəqs etdi bu bəzmə çərxi-möhrə.
 Gər gündüzə xəlq müştəriydi,

@@ -11,7 +11,7 @@ order: 123
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=261114&pno=302'
 status: DRAFT
 ---
-Təbrizdə başqa söhbət yox idi, bütün bazarlarda, məscidlərdə, camaat yığılan yerlərdə Sahibəzzəman Mehdinin zühur etdiyi söhbəti idi. İngilis-rus konsulxanaları tərəfindən düzəldilmiş bu macəra, İntizariyun firqəsinin xətti-hərəkətini doğrultmaq məqsədi ilə düzəldilmişdi, çünki onların İraqa cİntizariyunə adı altında göndərdikləri casus təşkilatının birinin fəaliyyəti eSahibəzzəman Qaiməl-Məhəmmədə:i zühur etdirməkdən ibarət olmalı idi. Nəhayət, onlar bu macəranı həyata keçirməyə başladılar.
+Təbrizdə başqa söhbət yox idi, bütün bazarlarda, məscidlərdə, camaat yığılan yerlərdə Sahibəzzəman Mehdinin zühur etdiyi söhbəti idi. İngilis-rus konsulxanaları tərəfindən düzəldilmiş bu macəra, İntizariyun firqəsinin xətti-hərəkətini doğrultmaq məqsədi ilə düzəldilmişdi, çünki onların İraqa cintizariyunə adı altında göndərdikləri casus təşkilatının birinin fəaliyyəti eSahibəzzəman Qaiməl-Məhəmmədə:i zühur etdirməkdən ibarət olmalı idi. Nəhayət, onlar bu macəranı həyata keçirməyə başladılar.
 
 15-ci ilin əvvəllərində İranda Rusiya dövlətinə qarşı alman-osmanlı təbliğatı ciddi bir şəkil almışdı. Osmanlıların bu təbliğatda iştirak etməsi rus və ingilis dövlətlərini dini macəralar törətməyə və İran xalqının şüurunu din və mövhumat ətrafında səfərbərlik etmək məcburiyyəti qarşısında qoymaqda idi.
 

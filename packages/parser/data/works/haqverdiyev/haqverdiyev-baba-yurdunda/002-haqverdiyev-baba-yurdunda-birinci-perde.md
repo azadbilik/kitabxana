@@ -82,7 +82,7 @@ gəlməyəcəyəm.
 
 **Cahangirağa**. Xocabəhmənlidə görəsən nə ittifaq olub? Qanzad düşməmiş ola. Olsaydı, biz bilərdik. Gərək ki, camaat zorla bəyin yerini əkib. Pristav da bəyin harayına gedib. Qayıdanda özündən soruşaram, nağıl elər.
 
-**Camaat** getdikcə xarablaşır. Gədə-güdəni dİndirmək də olmur. Namaz, bir buraya gəl. (Çəkir səhnənin qabağına.) Heç görürsən bu Həsən kişinin qızı
+**Camaat** getdikcə xarablaşır. Gədə-güdəni dindirmək də olmur. Namaz, bir buraya gəl. (Çəkir səhnənin qabağına.) Heç görürsən bu Həsən kişinin qızı
 
 **Gülnisə** nə maldır?! Dünyanın xəracına dəyər.
 
@@ -255,7 +255,7 @@ gedəndən sonra, çıxır eşiyə.
 
 **Həsən** (ağlaya-ağlaya daxil olur). Ay pristav ağa! Ay Cahangir ağa! Mənim evim yıxıldı, qolumun qüvvətini, köməyimi əlimdən aldılar. Cavan, lay divar tək oğlanı vurub yıxdılar yerə. Əgər ədalət varsa, gərək zalımı cəzasına çatdırasan!
 
-**Şahmarbəy**. Vurulan kİmdir?
+**Şahmarbəy**. Vurulan kimdir?
 
 **Həsən**. Başına dönüm, vurulan Səfi oğlu İskəndər, öldürən də bu zalım oğlu. (Sadığı göstərir.)
 

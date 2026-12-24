@@ -46,7 +46,7 @@ Təkluk çəkib saralmazdım, solmazdım,
 Özözündən küsmə çaşqın qalarsan.
 
 Sən dirilsən girrəm acıq qoynuna,
-Incitmişəm səni, allam boynuma,
+İncitmişəm səni, allam boynuma,
 Çox qan-qada işlərimdən yanıram,
 Özözündən küsmə çaşqın qalarsan.
 
@@ -527,6 +527,6 @@ Sən varınla insanlara gün yarat,
 Altyer, Üstyer, yaxındılar əzəldən.
 
 Qoca güldü, başa düşdü Turqəri,
-Iş axtardı, yardım gəzdi əlləri,
+İş axtardı, yardım gəzdi əlləri,
 Yeni gözlə gördü düzü çölləri,
 Altyer, Üstyer, yaxındılar əzəldən.

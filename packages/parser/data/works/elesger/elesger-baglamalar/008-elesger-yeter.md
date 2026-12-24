@@ -51,7 +51,7 @@ Hər kimə xişm ilə baxsa,
 Onun xörəyini deyim,
 Təşbehi quş yumurtası;
 Qarnında zikr eləyir,
-Insana yetişir səsi;
+İnsana yetişir səsi;
 Dilini ona vuranda,
 Çıxır bir üryan balası;
 Qanadı yox, quyruğu yox,

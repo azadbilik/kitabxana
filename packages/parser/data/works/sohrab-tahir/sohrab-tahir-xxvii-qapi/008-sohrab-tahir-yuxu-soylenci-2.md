@@ -99,7 +99,7 @@ Ey dənizdə enib qalxan dalğalar,
 
 Parsdiyarda endi yerə Şimşəkat,
 Yerdə ana südü iyi, dadı var.
-Iblis çıxdı qabağına Qurdərın,
+İblis çıxdı qabağına Qurdərın,
 Yerdə ana südü iyi, dadı var.
 
 Dedi: – Qurdər, bura yenə gəlmisən,
@@ -130,7 +130,7 @@ Yerdə ana südü iyi, dadı var.
 Kölgə olub addım-addım sürüşdü,
 Daryaş gəldi, Qurdər ilə görüşdü,
 Hər iki Ər qıvraqlandı, dəyişdi,
-Ikisi də qılınc çəkdi, döyüşdü,
+İkisi də qılınc çəkdi, döyüşdü,
 Yerdə ana südü iyi, dadı var.
 
 Daryaş dedi: – Mən İblisəm, Alpisəm,
@@ -292,8 +292,8 @@ Alpis, İblis susdu, səs-küy qalxmadı,
 Qan tökməklə ölkə artmaz, dolanmaz.
 
 Qoca Daryaş ilan kimi qıvrıldı,
-Içi- çölü, öcü göyə sovruldü,
-Içindəki tel damarlar qırıldı,
+İçi- çölü, öcü göyə sovruldü,
+İçindəki tel damarlar qırıldı,
 Öc odunda yandı, yandı qovruldu,
 Qan tökməklə ölkə artmaz, dolanmaz.
 

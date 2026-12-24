@@ -25,7 +25,7 @@ Bu iki şəxsiyyətin əsərlərilə yanaşı, milliyyətləri də hər cür ş�
 
 Ərəblərə görə, İbn-Sina ərəbdir, çünki əsərlərini ərəbcə yazmışdır. Farslara görə, başqa bir çox iranlı alimlər kimi əsərlərini ərəbcə yazsa da, İbn-Sina bir farsdır; hətta farsca şerləri belə vardır. Türklərə görə də, Türküstanın Əfşanə (Buxarada) kəndində doğulmuş Sina oğlu  bir türkdür; farsca şer yazması türk olması barədə iddianı rədd etmir, çünki ərəbcə yazmış farslar və türklər olduğu kimi, farsca yazmış türklər də az deyildir.
 
-Ibn-Sina haqqındakı bu anlaşılmazlıq, yubileyi keçirildiyi günlərdə İran, türk və ərəb mərkəzləri arasında ixtilafa səbəb olmuşdur.
+İbn-Sina haqqındakı bu anlaşılmazlıq, yubileyi keçirildiyi günlərdə İran, türk və ərəb mərkəzləri arasında ixtilafa səbəb olmuşdur.
 
 Nizamiyə həsr olunmuş bu qələm təcrübəsinə şairin 800-cü ildönümü münasibətilə girişilmişdir. Çox ehtimal ki, bu ildönümü sahibinin milliyyəti də bir sıra münaqişələrə səbəb olacaqdır və kitaba verdiyimiz “Azərbaycan şairi” adı onu “İran şairi” kimi tanıyanların bir qismində etiraz da olmasa, adət etdiklərinin pozulmasından doğan bir narahatlıq hissi doğuracaqdır.
 

@@ -44,7 +44,7 @@ Teymur. (son dərəcə kinli və qızğın bir ahənglə). Teymur - kəlbi-əqur
 Divanbəyi. Əvət, ehtimal ki, sərsəm və xasta imiş, yoqsa şu hədyan əqli başında olan bir zata yaraşmaz.
 Teymur. (çılğın).  Əvət, ehtimal ki! Ehtimal ki?! Lakin bana da Turğay oğlu Teymur derlər. Onu sərxoşluqdan ayıltmaq, sayğısız qafasını uslandırmaq pək qolay... Ah, Yıldırım, Yıldırım! Nə qadar dəhşətli olsan, Hindistanda avladığım qaplanlardan müdhiş deyilsin.
 Şair. (ətrafa). Əvət, qaplan yırtıcıların ən vəhşisidir, fəqət qaplanları parçalayacaq daha böyük vəhşilər var ki, o da insanlardır.
-Teymur. Qaraqoyunlu  əşirəti Isfahan civarında bizə şəbxun yapdılar, əskərlərimdən üç bin kişi öldürdülər. Kəllələrdən qüllələr yapdırdım. Zərər yoq, bir az sonra Yıldırım da bəni tanır. (Pək kinli və sinirli).. Ah, kəlbi-əqur! Kəlbi-əqur! Nə
+Teymur. Qaraqoyunlu  əşirəti İsfahan civarında bizə şəbxun yapdılar, əskərlərimdən üç bin kişi öldürdülər. Kəllələrdən qüllələr yapdırdım. Zərər yoq, bir az sonra Yıldırım da bəni tanır. (Pək kinli və sinirli).. Ah, kəlbi-əqur! Kəlbi-əqur! Nə
 həzyan... nə cəsarət!..
 Şair.  Əfsus ki, cəsurların həzyanı, həzyançıların cəsarəti qadar gülünc və mə’nasızdır.
 Teymur. O həzyanlar hiç... hərifdəki azğınlığa baq ki,  şimdi də bəni saymıyor, hərbə girişəcəyinə şikarə çıqıyor.
@@ -65,7 +65,7 @@ Teymur. Aqbuğa! Daha durmaq lazım deyil, ordu hücuma keçməli. Saqın Yıld�
 Aqbuğa. Xətti-hərəkətimiz nə yolda olacaq?
 Teymur. Onların sağ cinahı açıqdır.  İştə oradan bizim sol cinah mərkəzi  əhatə etməli. Onların sol cinahı isə pək zəif. Əminəm ki, bizə qarşı duramayıb çabuq pozulur. Haydı, arslanım! Cəsarət və mətanət!..
 Aqbuğa və Sobutay əskərcə təmənna edər, sür’ətli adımlarla gedərlər.
-Şair. (ətrafa). Qardaş qardaş qanı içiyor. Iştə siyasət və rəyasət bəlası!
+Şair. (ətrafa). Qardaş qardaş qanı içiyor. İştə siyasət və rəyasət bəlası!
 Teymur. Orxan gəlmədi, bu bəni pək düşündürüyor. Hər halda o, bu gün bizim tərəfə keçməliydi.
 Divanbəyi. Kim bilir, bəlkə keçmiş də bizimkilər tərəfindən yaqalanmış...
 Teymur. Hər tərəfə buyruq ver, ona ilişməsinlər. (Şair Kirmaniyə). Gəl, baqalım, şair! Sən də bir tərəfdə seyr et, müharibəyi yaqından tamaşa etmənin zevqi daha başqadır.
@@ -99,7 +99,7 @@ Elmas. Zərər yoq, gəl ye-iç, saqın, yaqanı bıraqacaq deyilim.
 Dəmirqaya. Nəmə lazım, hiç bıraqma! (Gedərlər). Bu sırada kənardan boru və çarpışma səsləri eşidilir.
 Birinci növbətçi . Demək müharibə qızışdı, iştə çarpışıb vuruşuyorlar.
 İkinci növbətçi . Əvət, gurultu getdikcə artıyor.
-Birinci növbətçi . Iştə, Orxan da Əmir ilə bərabər gəliyor.
+Birinci növbətçi . İştə, Orxan da Əmir ilə bərabər gəliyor.
 İkinci növbətçi . Görünür Dəmirqaya Elması aldatıyormuş.
 Kənardan eşidilən gürültü, çarpışma səsi azalır. Teymur , Divanbəyi , şair Kirmani və Orxan gəlirlər.
 Teymur. Söylə, Orxan, nə yapdın?
@@ -111,14 +111,14 @@ Orxan . Bursadakı işlər mə’lum. Hər ay xəbər yazıb göndərmişəm. So
 əskəri bizim tərəfdə, şimdicə təslim olurlar. Yalnız Rumeli sancak bəyləri, yeniçərilər və serb  əskərləri Yıldırım itaətində. Fəqət, orduda pozuqluq olunca, onlar da bir  şey yapamazlar, çabuq şaşırırlar.
 Elmas (Dəmirqaya ilə bərabər gəlir. Orxanı görüncə, şaşqın bir sevinclə). Ah, Orxan!.. Divan bəyi əlilə sükut işarəti verir. Elmas çəkilib bir tərəfdə durur.
 Teymur. (Orxana). Pək məmnun oldum; şimdi söylə baqalım, gözəl prenses nerdə?
-Orxan . Iştə qarşıda bəkliyor. Fəqət dəmin hüdudu keçərkən bizimkilər tərəfindən yaralanmış.
+Orxan . İştə qarşıda bəkliyor. Fəqət dəmin hüdudu keçərkən bizimkilər tərəfindən yaralanmış.
 Elmas (ətrafa). Əvət, bu da yeni bir hiylə.
 Teymur. Orxan! Sən bir  əskərsin, fəqət işlədiyin xəyanət bir  əskərə yaqışmaz. Əcəba xəbərsiz olaraq qızı qaçırmaq və bəni saymamaq böyük bir nankorluq deyilmi? Bunu yaparkən Teymurun hiddət və qəzəbini düşünmədinmi?
 Orxan susur.
 Niçin susdun, söylə?
 Orxan . Böyük xaqanın mərhəməti bənim qəbahətimdən daha böyükdür.
 Teymur. (sərt). Xayır, qəbahəti mə’zur görmək, fənalığı tərvic etməkdir.
-Birinci növbətçi (arqadaşına). Iştə Topal yenə çıldırıyor.
+Birinci növbətçi (arqadaşına). İştə Topal yenə çıldırıyor.
 Divanbəyi. (Teymura). Orxan gəncdir, yigitdir.
 Teymur. (kəskin). Xayır, böylə bir qəbahət için ən böyük cəza ölümdür.
 Elmas. Ah, ölümmü?
@@ -147,7 +147,7 @@ Olqa. (qırıq səslə, acı təbəssümlə). Hiç təlaş etmə... Elmas!.. (Qa
 Teymur. (növbətçilərə). Yardım edin!
 Olqayı qaldırırlar. Elmas çəkilir.  Ətrafda gurultu və çarpışma səsləri yüksəlir. Teymur Divan bəyiyə.
 Baq gör nə var?
-Divanbəyi. (yola baqar). Iştə, Sobutay gəliyor.
+Divanbəyi. (yola baqar). İştə, Sobutay gəliyor.
 Sobutay. (gəlir, əyilir). Böyük xaqana müjdələr.
 Teymur. Nə olmuş?
 Sobutay. Yıldırım ordusu bozuldu.
@@ -158,9 +158,9 @@ Sobutay. Onu hiç sormayınız! Yıldırım gerçəkdən böyük qəhrəman. Hə
 Teymur. (Divan bəyiyə). Əmr et, qaçanları qovmasınlar. Saqın, Yıldırıma bir şey olmasın. Həm də ehtiramda qüsur edilməsin.
 Divanbəyi. İtaət, xaqanım. (Sobutayla bərabər gedər).
 Şair. (ətrafa). Qəhrəmanlardakı fəzilət dəhşətləri qadar böyükdür.
-Teymur. (volta vurur, qızğın və sinirli). Kəlbi-əqur!.. Kəlbiəqur! Nə böyük cəsarət! Ah, məğrur!.. Idraksız! Teymurun təhəmmül və nəzakəti sənin kibi çoqlarını aldatmış. Lakin atəşli bir toqat həpsini sərxoşluqdan ayıltmış. (Çılğın). Yıldırım, ah, Yıldırım! Kəndini dev aynasında görüb də şımardın. Fəqət düşünmədin ki, sirkə nə qadar tünd olursa, qabı daha çabuq çatlar.
+Teymur. (volta vurur, qızğın və sinirli). Kəlbi-əqur!.. Kəlbiəqur! Nə böyük cəsarət! Ah, məğrur!.. İdraksız! Teymurun təhəmmül və nəzakəti sənin kibi çoqlarını aldatmış. Lakin atəşli bir toqat həpsini sərxoşluqdan ayıltmış. (Çılğın). Yıldırım, ah, Yıldırım! Kəndini dev aynasında görüb də şımardın. Fəqət düşünmədin ki, sirkə nə qadar tünd olursa, qabı daha çabuq çatlar.
 Şair. Əcəba böyük xaqanın bir-iki sözlə əsəbiləşməsi tuhaf deyilmi?
-Teymur.  İki sözmü? Iki sözmü? Ah,  şu həzyan zəhərli bir oq kibi rö’yada da beynimi dəliyor. Kəlbi-əqur! Kəlbi-əqur! Ah, nə sayğısızlıq! Xayır, böyük nəhrləri yataqlarından çıqaran, sarsılmaz və keçilməz dağları yaran Teymur hər acıyı unutur da,
+Teymur.  İki sözmü? İki sözmü? Ah,  şu həzyan zəhərli bir oq kibi rö’yada da beynimi dəliyor. Kəlbi-əqur! Kəlbi-əqur! Ah, nə sayğısızlıq! Xayır, böyük nəhrləri yataqlarından çıqaran, sarsılmaz və keçilməz dağları yaran Teymur hər acıyı unutur da,
 fəqət şu iki sözü əsla! Əsla!
 Şair. Hər-halda Yıldırım sənin can qardaşın, qan qardaşındır.
 Teymur. Əfsus ki, qardaş yarası daha acı, daha qorqunc olur.
@@ -175,7 +175,7 @@ Yıldırım. (məktubu alır, aşırı dərəcədə gözlərinə yaqlaşdırır 
 Teymur. İştə, bən şu məktubdakı sözlərinizi unutdum və sizi əfv etdim. Yalnız əfv etmək deyil, hətta məhəbbətinizi də qazanmaq istərim. Əvət, məhəbbətinizi də qazanmaq istərim. (Mə’nalı və məğrur bir tevr ilə şair Kirmaniyə baqar).  Əcəba, buna  şair nəsöylər?
 Şair. (səmimi və coşqun bir ahənglə). Məhəbbət! Məhəbbət!..  Əvət, bütün bəşəriyyəti xilas edəcək yalnız məhəbbətdir. Məhəbbətlə çırpınan bir çoban qəlbi, kin və ədavət püskürən bir sultan qafasından daha  şərəflidir. Əgər dünyanın  şanlı çarpışmaları, qanlı vuruşmaları nəticədə bir məhəbbət, fövqəlbəşər bir məhəbbət doğurmayacaqsa... bütün həyata, bütün kainata nifrətlər olsun.
 Teymur. Əcəba, məğrur Yıldırım nə düşünüyor?
-Yıldırım. Düşünəcək bir  şey yoq.  Əvət, sən qalibsin. Lakin bu qələbə türk əqvamını deyil, yalnız fürsət bəkləyən qomşu hökumətləri məmnun etdi. (Acı bir köküs keçirdikdən sonra, çoq mütəəssir və şiddətli). Ah, daha doğrusu, Islam aləmini başsız qoydu.
+Yıldırım. Düşünəcək bir  şey yoq.  Əvət, sən qalibsin. Lakin bu qələbə türk əqvamını deyil, yalnız fürsət bəkləyən qomşu hökumətləri məmnun etdi. (Acı bir köküs keçirdikdən sonra, çoq mütəəssir və şiddətli). Ah, daha doğrusu, İslam aləmini başsız qoydu.
 Teymur. (iki-üç adım aqsayaraq Yıldırıma doğru yürür, məğrur və gur bir səslə). Hiç məraq etmə, xaqanım! Sən kor bir abdal, bən də dəli bir topal! Əgər dünyanın zərrə qadar dəyəri olsaydı, yığın-yığın insanlara, ucu-bucağı yoq məmləkətlərə... sənin kibi bir kor, bənim kimi bir topal müsəllət olmazdı.
 Pərdə
 

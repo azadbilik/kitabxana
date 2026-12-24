@@ -46,7 +46,7 @@ Cəmi 20 olan bu məqalələri aşağıda xülasələşdiririk.
 
 **Birinci məqalə** “İnsani-kamil və tərkidünyalıq” haqqındadır. Atamız Adəm, Allahın bu buyruğundan çıxaraq günah iş gördüyü üçün cəzaya uğrayıb cənnətdən yer üzünə qovulmuşdur. Lakin o, öz günahını başa düşüb tövbə etdiyi üçün yerdə Allahın xəlifəsi təyin edilir. Nizami həmin hekayədən belə nəticə çıxarır: Allahdan qorxmaq və Ona mütləq surətdə tabe olmaq lazımdır. Belə olarsa, insan üçün heç bir təhlükə yoxdur, çünki “Allahdan yaxşılıqdan başqa bir şey gözləmək olmaz”. “Fəna olan bizik, Allah isə yaxşılığın elə özüdür”. Şairin dediyinə görə, “günahımızı başa düşüb Allaha sığınsaq, həmişə onun mərhəmət və lütfündə olacayıq”.
 
-**Ikinci məqalə** “Ədalət və insaf” haqqındadır. “Ədalət ağılı məmnun edən bir rəhbərdir. Məmləkət işləri yalnız ədalət sayəsində görülür. Ölkə yalnız onunla abad olur”.
+**İkinci məqalə** “Ədalət və insaf” haqqındadır. “Ədalət ağılı məmnun edən bir rəhbərdir. Məmləkət işləri yalnız ədalət sayəsində görülür. Ölkə yalnız onunla abad olur”.
 
 **Üçüncü məqalə** “Dünyanın dəyişən bir varlıq olduğu” haqqındadır. Fırlanan fələk çərxinin altında olan hər şey dəyişməyə və zavala məhkumdur. Yaşa dolan zaman bizimlə daima müxalifətdədir, o, bizimlə oynar, gah canlılara hakimlik edir, gah da bizi kuzə düzəldənlərə palçıq edir”.
 
@@ -57,7 +57,7 @@ Cəmi 20 olan bu məqalələri aşağıda xülasələşdiririk.
 
 **Yeddinci məqalə** “İnsanlıq şərəfi” haqqındadır. Bu şərəf insana yalnız o vaxt nəsib olur ki, o, öz ehtiras və həvəslərinə kölə deyil, hakim olur. Əsl insan nəfsini özünə tabe edəndir. “Həva və həvəsə uymaq – zalimlik, özünü tanımaq isə peyğəmbərlikdəndir”. “Çalışmaq və xalqa xidmət etmək – budur insanlığın şərəfi!”.
 
-**Səkkizinci məqalə** “Yaradılışın qədimliyi” haqqındadır. Insanlar yaranmamışdan əvvəl kainatın mövcud olduğunu, günəşin, ayın, ulduzların, mövsümlərin, gecələrin, gündüzlərin eyni nizam daxilində hərəkət etdiklərini özünə məxsus bəlağətlə təsvir etdikdən sonra şair bu köhnə dığırlanan fələyin altında yaxşılıqdan-kobudluqdan  hər nə varsa, hamısının bir-birindən rəng alıb-rəng verməkdə olduğunu bəyan edir. Varlıqdakı dialektikanın (təarüz) qədimliyinə bu şəkildə işarə etdikdən sonra, müdrik filosof insan övladını bu xətərli yolda qəflətə dalmaqdan qorxudaraq deyir: “bu yolda yatanın ya başı əldən gedər, ya da papağı”:
+**Səkkizinci məqalə** “Yaradılışın qədimliyi” haqqındadır. İnsanlar yaranmamışdan əvvəl kainatın mövcud olduğunu, günəşin, ayın, ulduzların, mövsümlərin, gecələrin, gündüzlərin eyni nizam daxilində hərəkət etdiklərini özünə məxsus bəlağətlə təsvir etdikdən sonra şair bu köhnə dığırlanan fələyin altında yaxşılıqdan-kobudluqdan  hər nə varsa, hamısının bir-birindən rəng alıb-rəng verməkdə olduğunu bəyan edir. Varlıqdakı dialektikanın (təarüz) qədimliyinə bu şəkildə işarə etdikdən sonra, müdrik filosof insan övladını bu xətərli yolda qəflətə dalmaqdan qorxudaraq deyir: “bu yolda yatanın ya başı əldən gedər, ya da papağı”:
 
 Hər ke dərin rah konəd xabqah,
 Ya sərəş əz dəst rəvəd, ya kolah!
@@ -92,7 +92,7 @@ yalnız qəlb agah ola bilər ki, vəfalı dost kimdir – red.)
 
 **On doqquzuncu məqalə** “Düşməndən çəkinmək” haqqındadır. Şairin bu xüsusdakı tövsiyəsi sadədir: Düşmənin böyüyü-kiçiyi olmaz; hətta kiçik düşmən daha təhlükəlidir. Əqrəb kiçik olduğu halda, əjdahadan daha qorxuludur; bunlardan ikincisi açıqda ikən, birincisi gizlidir. “Ən böyük qəflət – ən kiçik düşməndən qafil olmaqdır”.
 
-**Iyirminci məqalə** “Mütəəssiblərdən şikayət” haqqındadır. Hər yenilik nümayəndəsi və hər böyük sənətkar kimi Nizami də öz dövrünün mütəəssiblərindən çox əziyyət çəkmişdir. Şair deyir: “Dünyanın vəziyyətinə bax, gör onun başçıları, “adlı-sanlıları” kimdirlər?” Bu bir-iki bədnam, “adı batmış” başçılar istəyirlər ki, şairi sındırsınlar, lakin o, buna əhəmiyyət vermir, “çünki hilal halında olan şəxsiyyət sındırıldıqca böyüyərək” bədr (tam, bütün ay) olacağına əmindir.
+**İyirminci məqalə** “Mütəəssiblərdən şikayət” haqqındadır. Hər yenilik nümayəndəsi və hər böyük sənətkar kimi Nizami də öz dövrünün mütəəssiblərindən çox əziyyət çəkmişdir. Şair deyir: “Dünyanın vəziyyətinə bax, gör onun başçıları, “adlı-sanlıları” kimdirlər?” Bu bir-iki bədnam, “adı batmış” başçılar istəyirlər ki, şairi sındırsınlar, lakin o, buna əhəmiyyət vermir, “çünki hilal halında olan şəxsiyyət sındırıldıqca böyüyərək” bədr (tam, bütün ay) olacağına əmindir.
 
 - * *
 

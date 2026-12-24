@@ -64,7 +64,7 @@ Zərbəf salmışdılar ay üzlərinə.
 Ceyran göz, müşki xal, ay üz, gümüş əl.
 
 Hər bir sərv boylunun başındasa var
-Iraqlılar kimi gözəl çutqular.
+İraqlılar kimi gözəl çutqular.
 
 Köhlənlər belində qızlar gedirdi,
 Saçlarını sanki qamçı edirdi.

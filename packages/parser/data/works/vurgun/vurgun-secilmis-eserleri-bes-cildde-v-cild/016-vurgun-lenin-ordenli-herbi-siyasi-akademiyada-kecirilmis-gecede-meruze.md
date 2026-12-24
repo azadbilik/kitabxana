@@ -155,7 +155,7 @@ yüksək pillələrə qaldırmış, onun qarşısında yeni geniş inkişaf yolu
 
 açmışdır. M.F.Axundov öz bədii əsərlərində öz müasiri olan Azərbaycan
 
-ictimaiyyətinin həyat və yaşayışının ensiklopediyasını vermİŞ, öz fəlsəfi
+ictimaiyyətinin həyat və yaşayışının ensiklopediyasını vermiş, öz fəlsəfi
 
 əsərlərində o, orta əsr sxolastikasına, mövhumata, Allaha, Şərq despo-
 

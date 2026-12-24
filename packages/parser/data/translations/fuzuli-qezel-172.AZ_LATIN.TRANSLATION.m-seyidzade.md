@@ -27,7 +27,7 @@ Eşqi tərk etməliyik, çünki qəm içrə aşiq
 Olub avarə, gərək zəhməti hər yar çəkə.
 
 Aşiqə olsa müyəssər də əgər yarla görüş,
-Intizar ilə gərək həsrəti-diyar çəkə.
+İntizar ilə gərək həsrəti-diyar çəkə.
 
 Yarı əğyar ilə görmək – o da bir başqa bəla,
 Çarə yox, cövrü gərək aşiqi-dildar çəkə.

@@ -315,7 +315,7 @@ Rüstəmbəy Kiyevdəki həbsi xatırlayaraq:
 
 – Çingiz, – dedi, – siz həbs edildikdən sonra mən Kiyevi tərk etmişdim. Yəqin, bilirsən. Siz buraxılanda da mən orada yox idim.
 
-Qafqazda eşitdim, doğrusu çox da heyrət etdim; çünki əvvəl həbsinizə başqa rənglər verirdilər. Jandarm dustağı olduğunuz üçün vəkillər qəti bir söz deyə bilmirdilər. Qanunun üsuli-idarəyə qarşı maddələrinin tətbiqindən qorxurdular. Iş bu şəkildə olduğu bir halda necə oldu da sizi iki aydan sonra buraxıb, məktəbdən belə xaric etmədilər?
+Qafqazda eşitdim, doğrusu çox da heyrət etdim; çünki əvvəl həbsinizə başqa rənglər verirdilər. Jandarm dustağı olduğunuz üçün vəkillər qəti bir söz deyə bilmirdilər. Qanunun üsuli-idarəyə qarşı maddələrinin tətbiqindən qorxurdular. İş bu şəkildə olduğu bir halda necə oldu da sizi iki aydan sonra buraxıb, məktəbdən belə xaric etmədilər?
 
 Çingiz düşünərək bir-iki dəfə adəti üzrə gözlərini qırpıb:
 
@@ -629,7 +629,7 @@ Rüstəmbəy karkün bir səslə:
 
 Boris qətiyyətlə:
 
-– Heç də manqolu deyil. Ayırdım. Indiyə qədər manqo əlaməti görünmür. İstərsiniz gedək, baxaq.
+– Heç də manqolu deyil. Ayırdım. İndiyə qədər manqo əlaməti görünmür. İstərsiniz gedək, baxaq.
 
 Rüstəmbəy baytarın üzünə baxdı, baytar məsələni anlayıb:
 
@@ -1055,7 +1055,7 @@ Təqib etdikləri siyasət bəlli deyildir.
 
 Rüstəmbəy istehzalı təbəssümlə:
 
-– Bəlli deyil?.. Ingiltərə hərb nazirinin söylədiyi sözlər yadındadırmı?
+– Bəlli deyil?.. İngiltərə hərb nazirinin söylədiyi sözlər yadındadırmı?
 
 – Xeyr! Bizim cəbhədə qəzet gördüyümüz yoxdur ki!..
 
@@ -1151,9 +1151,9 @@ Rüstəmbəy bir də Rusiyada yaşayan 40 milyonluq türk-tatar xalqlarını gö
 
 Rüstəmbəy dayandı. Qaraqanadlı, xəşin bir kabus dırnağından qurtarmış kimi, asudə nəfəs alaraq, yoluna davam etdi.
 
-...1905 inqilabı bizə milli mətbuat, ana dili, qismən milli məktəb bəxş etdi. Inqilab sədası əsrlərdən bəri cəhldə boğulan xalqları maarif və mədəniyyət yoluna sövq etdi. Bu inqilab isə milli müqəddərat şüarı daşımalı; artıq mərkəziyyət idarəsi yox olub üsuli-idarə federasiya şəklinə çönməlidir...
+...1905 inqilabı bizə milli mətbuat, ana dili, qismən milli məktəb bəxş etdi. İnqilab sədası əsrlərdən bəri cəhldə boğulan xalqları maarif və mədəniyyət yoluna sövq etdi. Bu inqilab isə milli müqəddərat şüarı daşımalı; artıq mərkəziyyət idarəsi yox olub üsuli-idarə federasiya şəklinə çönməlidir...
 
-Rüstəmbəy uzun-uzadı mülahizələr yürütdü və keçmişə qarşı nifrətlər yağdırmaqda davam etdi. Indi cəbhə artıq onu maraqlandırmamağa başladı; o, milli sahə arayır, öz xalqına qarışmaq, onun dərd və nəşəsində iştirak etmək istəyirdi.
+Rüstəmbəy uzun-uzadı mülahizələr yürütdü və keçmişə qarşı nifrətlər yağdırmaqda davam etdi. İndi cəbhə artıq onu maraqlandırmamağa başladı; o, milli sahə arayır, öz xalqına qarışmaq, onun dərd və nəşəsində iştirak etmək istəyirdi.
 
 **26**
 
@@ -1269,7 +1269,7 @@ Zaqorin gümüş papiros qutusunu çıxarıb bir papiros yandırdı və yanıqla
 
 Bir neçə dəqiqə bu vəziyyətdə qalıb, sükutu yenə özü pozdu:
 
-– Sonra, – dedi, – Ingiltərədə hürriyyət yoxmu? – Orada hürriyyətlə bərabər bir kral da var. Bizdə hürriyyəti çarlığın ləğvində görürlər.
+– Sonra, – dedi, – İngiltərədə hürriyyət yoxmu? – Orada hürriyyətlə bərabər bir kral da var. Bizdə hürriyyəti çarlığın ləğvində görürlər.
 
 Halbuki bizim ölkə çarsız yaşaya bilməz! Mujikə bir qorxu lazımdır; onsuz o, ölkəni xaraba qoyar...
 
@@ -1339,7 +1339,7 @@ Vanya bir az içəriyə çəkilərək bölüyü xəbər aldı.
 
 Aslanbəy bığlarının uclarını şişləyərək:
 
-– İşlər xarabdır; işçilər qələyan içindədir. Işə çıxan yoxdur. Sabahdan-axşama qədər mitinqdədirlər.
+– İşlər xarabdır; işçilər qələyan içindədir. İşə çıxan yoxdur. Sabahdan-axşama qədər mitinqdədirlər.
 
 Vanya qəhqəhə çəkərək içindən güldü:
 
@@ -1415,7 +1415,7 @@ Rüstəmbəy gülümsədi, lakin bir şey söyləmədi.
 
 **33**
 
-Küçəyə çıxdıqda bahar havası onun atəş saçan üzünə sərinlər səpdi. Aramla addım ataraq yürüməyə başladı. Rüstəmbəy Tatyananı Vanyaya qısqandımı? – bilmirdi. Lakin onda bir neçə vaxtdan bəri doğan bədbin hisslər daha da dərinləşirdi. Aləm ona başqa bir şəkildə görünməyə başladı – vəfa, sədaqət, əhdpeyman kimi mənalar gülünc göründü... Onda tühaf ikilik baş verdi. Iki fikir, iki mülahizə, iki mühakimə bir-birilə çarpışmağa başladı... “Həyatda heç bir mənəvi amil yoxdur. Əsrlərin mədəniyyəti ibtidai cismaniyyətə bir hərf belə artırmamışdır.
+Küçəyə çıxdıqda bahar havası onun atəş saçan üzünə sərinlər səpdi. Aramla addım ataraq yürüməyə başladı. Rüstəmbəy Tatyananı Vanyaya qısqandımı? – bilmirdi. Lakin onda bir neçə vaxtdan bəri doğan bədbin hisslər daha da dərinləşirdi. Aləm ona başqa bir şəkildə görünməyə başladı – vəfa, sədaqət, əhdpeyman kimi mənalar gülünc göründü... Onda tühaf ikilik baş verdi. İki fikir, iki mülahizə, iki mühakimə bir-birilə çarpışmağa başladı... “Həyatda heç bir mənəvi amil yoxdur. Əsrlərin mədəniyyəti ibtidai cismaniyyətə bir hərf belə artırmamışdır.
 
 Ehtiras bütün çılpaqlığı ilə yaşayır və yaşayacaq... İnsan təbiətin quludur; libasına baxmayaraq, təbiət kimi çılpaq və vəhşidir...
 
@@ -1427,7 +1427,7 @@ Rüstəmbəy məktubu masanın üzərinə atdı və sonra bir az duruxub sandaly
 
 **34**
 
-Saat on birdə rənglənmiş bir qutuda Zaqorinin meyitini evdən çıxardılar. Əynində qara çərkəz libası, üzərində yabanı çiçəklər vardı. Tabuta Rüstəmbəy, Boris, baytar, bir də yanındakı nəfər yapışmışdı. Öndə gedən Zina ilə Jenya hönkürtü ilə ağlayırdılar. Arxa tərəfdən də tabutu bir neçə transport mehtəri təşyi edirdi. Şose yola çıxıb qarşıdakı döşə dikləndilər. İki kazak tərəfindən qazılmış qəbir hazırlandı. Tabutu qəbrin kənarına qoyub, hər kəs alnının tərini silməyə başladı. Rüstəmbəy son dəfə olaraq vida nəzəri ilə Zaqorini süzdü. Simasında tühaf bir hüzn vardı. Keçirdiyi son böhranlar üzünə təsir edib donmuşdu. Nədənsə bu sönmüş çöhrənin ifadəsi Rüstəmbəyə yabançı gəlmədi. Əvvəllər Zaqorinlə arasında olan məslək ayrılığı birdən silinib getdi. Indi Zaqorin onun gözündə bir qəhrəman, hərəkəti təqdir ediləcək bir bahadır kimi görünürdü. Yaş damlaları kirpikləri arasında titrədi. Rüstəmbəy eyni qənaətlə də nitqə başladı. O bir-birinə zidd iki aləm təsvir etdi. Birinin inqraza doğru sürüklənərək, ayrı-ayrı fərdləri də qədər macəralarına tərk etdiyini qeyd etdi. “Tarixdə yalnız nadir şəxsiyyətlər qədərə boyun əyməzlər” – dedi. “Biləks, özləri qədərin gedişini təyin edərlər. Zaqorin qədərə yol göstərmək qüvvəsinə qadir deyildisə də, qədər oyuncağı da olmaq istəmədi, o, mənsub olduğu cəmiyyətin şərəfini müdafiə edərək, əcəl kasəsini iftixarla boşaltdı”.
+Saat on birdə rənglənmiş bir qutuda Zaqorinin meyitini evdən çıxardılar. Əynində qara çərkəz libası, üzərində yabanı çiçəklər vardı. Tabuta Rüstəmbəy, Boris, baytar, bir də yanındakı nəfər yapışmışdı. Öndə gedən Zina ilə Jenya hönkürtü ilə ağlayırdılar. Arxa tərəfdən də tabutu bir neçə transport mehtəri təşyi edirdi. Şose yola çıxıb qarşıdakı döşə dikləndilər. İki kazak tərəfindən qazılmış qəbir hazırlandı. Tabutu qəbrin kənarına qoyub, hər kəs alnının tərini silməyə başladı. Rüstəmbəy son dəfə olaraq vida nəzəri ilə Zaqorini süzdü. Simasında tühaf bir hüzn vardı. Keçirdiyi son böhranlar üzünə təsir edib donmuşdu. Nədənsə bu sönmüş çöhrənin ifadəsi Rüstəmbəyə yabançı gəlmədi. Əvvəllər Zaqorinlə arasında olan məslək ayrılığı birdən silinib getdi. İndi Zaqorin onun gözündə bir qəhrəman, hərəkəti təqdir ediləcək bir bahadır kimi görünürdü. Yaş damlaları kirpikləri arasında titrədi. Rüstəmbəy eyni qənaətlə də nitqə başladı. O bir-birinə zidd iki aləm təsvir etdi. Birinin inqraza doğru sürüklənərək, ayrı-ayrı fərdləri də qədər macəralarına tərk etdiyini qeyd etdi. “Tarixdə yalnız nadir şəxsiyyətlər qədərə boyun əyməzlər” – dedi. “Biləks, özləri qədərin gedişini təyin edərlər. Zaqorin qədərə yol göstərmək qüvvəsinə qadir deyildisə də, qədər oyuncağı da olmaq istəmədi, o, mənsub olduğu cəmiyyətin şərəfini müdafiə edərək, əcəl kasəsini iftixarla boşaltdı”.
 
 Rüstəmbəyin nitqinin sonu mütəəssir şəkil aldı: “Bu tənha təpədə səni yalnız qərib olaraq tərk edir, kədərli yaşlarla qəbrini suvarırıq. Qoy üzərində bitən çiçəklər yorğun yolçulara ələmlərini bildirsin!”. Rüstəmbəyin son sözləri Jenyanı daha da kövrəltdi: seyhə çəkib, qəbrin yanına sərildi. Jenyanı qaldırıb qəbirdən uzaqlaşdırdılar. Tabutu qəbrə sallayıb torpaqla örtdülər. Baş tərəfində taxta bir xaç tikib, geri döndülər. Kimsə danışmırdı. Rüstəmbəylə yan-yana gedən Boris:
 
@@ -1447,7 +1447,7 @@ Sonra gəlib qan içində görmüşlər...
 
 **35**
 
-Çingiz Qafqazdan Rüstəmbəyə bir bağlı qəzet göndərmişdi. Burada türkcə “Yeni iqbal”, “Açıq söz”, “Sovqat”, iki ildən bəri toxdayıb yenidən nəşrə başlayan “Molla Nəsrəddin” və rusca “Kaspi” qəzeti vardı. Çoxdan bəri vətən mətbuatından məhrum olan Rüstəmbəy Çingizin töhfəsindən son dərəcə məmnun oldu. Axşam yatağına uzanıb şamın işığında bu qəzet və məcmuələri başdan-başa diqqətlə oxudu, nəticədə Qafqaz türklərinin mədəni və siyasi səviyyələrini aydın surətdə təsəvvür edərək, qeyri-məmnun bir hala gəldi. “Kaspi” qəzetinin “Iz jizni i pressı musulğman” sərlövhəli sütunlarında arnaut, ərəb, kürd, çin müsəlmanlarından bəhs açması onun sinirlərinə belə toxundu. Başqa-başqa ictimai, iqtisadi və siyasi şəraitdə yaşayan, ayrı-ayrı dillərdə danışan bir çox xalqların ittihadi-islam məfkurəsi ətrafına toplanılması Rüstəmbəyə olduqca süni göründü. Türkcə mətbuat da onu qane etmədi: bunlarda qəti bir yol, siyasi bir istiqamət yoxdu. Əksəri yıpranmış mövzularla məşğuldu. Ümum mətbuatın mündərəcəsi vaqe olan böyük hadisələrə uymurdu. Başlıca bəhs maarif və mədəniyyətə aid idi.
+Çingiz Qafqazdan Rüstəmbəyə bir bağlı qəzet göndərmişdi. Burada türkcə “Yeni iqbal”, “Açıq söz”, “Sovqat”, iki ildən bəri toxdayıb yenidən nəşrə başlayan “Molla Nəsrəddin” və rusca “Kaspi” qəzeti vardı. Çoxdan bəri vətən mətbuatından məhrum olan Rüstəmbəy Çingizin töhfəsindən son dərəcə məmnun oldu. Axşam yatağına uzanıb şamın işığında bu qəzet və məcmuələri başdan-başa diqqətlə oxudu, nəticədə Qafqaz türklərinin mədəni və siyasi səviyyələrini aydın surətdə təsəvvür edərək, qeyri-məmnun bir hala gəldi. “Kaspi” qəzetinin “İz jizni i pressı musulğman” sərlövhəli sütunlarında arnaut, ərəb, kürd, çin müsəlmanlarından bəhs açması onun sinirlərinə belə toxundu. Başqa-başqa ictimai, iqtisadi və siyasi şəraitdə yaşayan, ayrı-ayrı dillərdə danışan bir çox xalqların ittihadi-islam məfkurəsi ətrafına toplanılması Rüstəmbəyə olduqca süni göründü. Türkcə mətbuat da onu qane etmədi: bunlarda qəti bir yol, siyasi bir istiqamət yoxdu. Əksəri yıpranmış mövzularla məşğuldu. Ümum mətbuatın mündərəcəsi vaqe olan böyük hadisələrə uymurdu. Başlıca bəhs maarif və mədəniyyətə aid idi.
 
 “Cəmiyyəti-xeyriyyə”, “Nicat”, “Səfa”, “Nəşri-maarif” kimi Bakı cəmiyyətləri də həp eyni dairədə fəaliyyət göstərirdi. Fikirləri məşğul edən ən böyük hadisə yüz minlərcə müsəlmanın müharibədən zərər görməsi idi. Qars və Ərdəhan cəhətlərin “üsyan” edən müsəlmanları çar ordusu tərəfindən “təskin” edilərək, yüzlərcə kəndlər xaraba qoyulmuşdu; Ərzurum, Trabzon və istila olunmuş başqa Türkiyə torpaqları qırğınlar keçirib pərişan halda idi. Dul qadınlardan və yetim çocuqlardan ibarət qaçqın dalğası Gəncəyə qədər gəlmişdi. Bakı “Cəmiyyəti-xeyriyyəsi” bütün dalğın yerlərdə şöbələr açıb, zərər görən müsəlman əhalisinə yardımda bulunurdu. Türk gəncliyi var qüvvəsini bu sahədə sərf etmədə idi. Rüstəmbəy bu cür fəaliyyəti təsvib və ümumi mənada anlaşılan siyasətə yer qalmamasına təəssüf edirdi.
 
@@ -1485,7 +1485,7 @@ Vanya Nataşanı çağırıb yemək istədi. Nataşa gözlərini ova-ova gəldi:
 
 Vanya ehtiraslı bir nəzərlə onu təqib etdi və bir-iki dəfə yerində qurcuxdu; rəngi qaçmışdı, burnunun tənələri yellənirdi. Rüstəmbəy qəzetin o biri üzünü çevirdi: Qafqazda Zemstvo təşkilatı qurmaq üçün Tiflisdə olan ilk müşavirə xəbərləri gözlərinə çarpdı.
 
-Zərurətdə qalan çar hökumətinin bir hiyləsi deyə əhəmiyyət vermədi. “Toydan sonra nağara” – deyə qəzeti kənara atdı. “Çar düşdü, Zemstvo da öldü. Indi millətlərin müqəddəratı məsələsi meydana çıxır”, – dedi və sevincək bir sima ilə soyunub yatağına girdi.
+Zərurətdə qalan çar hökumətinin bir hiyləsi deyə əhəmiyyət vermədi. “Toydan sonra nağara” – deyə qəzeti kənara atdı. “Çar düşdü, Zemstvo da öldü. İndi millətlərin müqəddəratı məsələsi meydana çıxır”, – dedi və sevincək bir sima ilə soyunub yatağına girdi.
 
 **36**
 
@@ -1493,7 +1493,7 @@ Nataşa əlində qab içəri girdi. Onunla bərabər odekolon qoxusu da otağı 
 
 Vanya şəhvətəngiz bir nəzərlə onu süzərək, yeməyə başladı. Rüstəmbəyin yuxusuna mane olmamaq üçün danışmaqdan çəkindi.
 
-Rüstəmbəy gözlərini yummuşdusa da oyaqdı. Oxuduğu qəzetlərin təsirinə düşərək, həp vətəni ətrafında düşünüb gələcəyini təyin etməyə çalışırdı. Inqilabın törətdiyi hərc-mərclikdən bəzən məyus olurdusa da ümidini kəsmirdi. “Ta pərişan nə şəvəd kar bəsaman nərəsəd”<sup>6</sup> – deyə bu anarxiyadan böyük bir şey doğacağına inanırdı. Düşüncəsinin birinci sırasını təşkil edən öz vətəni və öz milləti idi: Rüstəmbəy islamiyyət məfkurəsi ilə əlaqədar deyildisə, Turan idealı daşıyanlardandı.
+Rüstəmbəy gözlərini yummuşdusa da oyaqdı. Oxuduğu qəzetlərin təsirinə düşərək, həp vətəni ətrafında düşünüb gələcəyini təyin etməyə çalışırdı. İnqilabın törətdiyi hərc-mərclikdən bəzən məyus olurdusa da ümidini kəsmirdi. “Ta pərişan nə şəvəd kar bəsaman nərəsəd”<sup>6</sup> – deyə bu anarxiyadan böyük bir şey doğacağına inanırdı. Düşüncəsinin birinci sırasını təşkil edən öz vətəni və öz milləti idi: Rüstəmbəy islamiyyət məfkurəsi ilə əlaqədar deyildisə, Turan idealı daşıyanlardandı.
 
 O, “Tərcüman” qəzeti məktəbinə mənsub olaraq, “dildə, işdə, fikirdə birlik” tərəfdarı idi. Odur ki, milli müqəddərat deyə düşündükdə Azərbaycanla bərabər Türküstan, Edil Boyu və Krımı da nəzərdə tuturdu...
 
@@ -1555,7 +1555,7 @@ Kəndə gedən yola çıxdı. Bir çox kişi və qadın şəhərə gəlirdi. Bun
 
 Rüstəmbəy bu dilfirib mənzərəni seyr edərkən, bir də arxadan qoluna bir əl yapışdığını duyub çöndü.
 
-– O, Svyatoslav Ivanoviç, – dedi, görüşdülər. Təqribən qırx yaşlarında olan qızartdaq saqqallı bu adam zabit paltarında idi. Frençinin sağ döşündə mavi xaçlı darülfünun nişanı vardı. Svyatoslav İvanoviç məruf bir senatorun oğlu olaraq zadəgana mənsubdu. Atasının sayəsində ön cəbhədə deyil, arxa tərəfdə xidmətə cəlb olunmuşdu. Bu da atası kimi olduqca mühafizəkar və inqilabın şiddətli əleyhdarı idi.
+– O, Svyatoslav İvanoviç, – dedi, görüşdülər. Təqribən qırx yaşlarında olan qızartdaq saqqallı bu adam zabit paltarında idi. Frençinin sağ döşündə mavi xaçlı darülfünun nişanı vardı. Svyatoslav İvanoviç məruf bir senatorun oğlu olaraq zadəgana mənsubdu. Atasının sayəsində ön cəbhədə deyil, arxa tərəfdə xidmətə cəlb olunmuşdu. Bu da atası kimi olduqca mühafizəkar və inqilabın şiddətli əleyhdarı idi.
 
 – Necə varsınız? – deyə Rüstəmbəy onun halını soruşdu.
 
@@ -1573,7 +1573,7 @@ Hər halda bir daha danışmamağı qət etmişəm. Biz kimik ki? Danışığım
 
 – Zatən hamımız məzun deyilmiyik? – deyə dodaqlarında tənəli təbəssüm oynatdı; – müharibə artıq uduzulmuş, indi əsarət zənciri önündə boyunlarımızı aşağı əyməliyik...
 
-Rüstəmbəy susmuşdu. Müsahibinə qarşı söz söyləməyə nə marağı, nə də iştahası vardı. Bunu Svyatoslav Ivanoviç duydu:
+Rüstəmbəy susmuşdu. Müsahibinə qarşı söz söyləməyə nə marağı, nə də iştahası vardı. Bunu Svyatoslav İvanoviç duydu:
 
 – Seyrəmi çıxmısınız, yoxsa müəyyən bir məqsədinizmi var? – deyə sordu.
 
@@ -1663,7 +1663,7 @@ Vanya otaqda gəzinirdi, tərəddüd içində idi. Evdə qalmaq niyyəti olmadı
 
 Vanya təkrar:
 
-– Rüstəmbəy, bu axşam gedək – məmnun dönəcəyinizə əmin ola bilərsiniz. Indi böyük iclaslarda bir soldat var, o rəyasət edir. Gözəl natiqdir. Özü də hazır adamdır. Deyirlər, müharibədən əvvəl Moskvada işçi olmuş və gizli təşkilatlarda iştirak etmişdir. Özü bolşevikdir və bir dərnəyi də var. Mən də ora yazılmaq istəyirəm...
+– Rüstəmbəy, bu axşam gedək – məmnun dönəcəyinizə əmin ola bilərsiniz. İndi böyük iclaslarda bir soldat var, o rəyasət edir. Gözəl natiqdir. Özü də hazır adamdır. Deyirlər, müharibədən əvvəl Moskvada işçi olmuş və gizli təşkilatlarda iştirak etmişdir. Özü bolşevikdir və bir dərnəyi də var. Mən də ora yazılmaq istəyirəm...
 
 Vanyanın sözləri Rüstəmbəyi qane etmirdi – o bu sözləri istehzalı təbəssümlə qarşılayırdısa da, Vanya danışığına davam edirdi:
 

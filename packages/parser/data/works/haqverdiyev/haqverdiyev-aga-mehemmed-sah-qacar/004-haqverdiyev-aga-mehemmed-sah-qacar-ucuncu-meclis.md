@@ -41,20 +41,20 @@ Sərkərdələr, elçilər, pişxidmət və qoşun adamları
 
 ### Əvvəlinci məclis
 
-*Tiflis. İkinci İraklinin bargahı. Irakli əyləşib səndəl üstündə, yanında sərkərdələr və*
+*Tiflis. İkinci İraklinin bargahı. İrakli əyləşib səndəl üstündə, yanında sərkərdələr və*
 *katib.*
 
 **İkinci İrakli**. Həzərat! Gürcüstanın başı üstündə qara buludlar oynaşır. Nadir şahın xacəsi Ağa Məhəmməd özünə şah adı qoyub, bizlə İbrahim xan Qarabaği arasında olan ittifaqnaməni bəhanə tutub, Qarabağa hücum edib. Mən də, necə ki sizə məlumdur, öz oğlum Aleksandrı qoşunla İbrahim xanın köməyinə göndərdim. Allahın köməyi ilə qoşun birləşib, Ağa Məhəmmədin hücumunu dəf ediblər. İndi Ağa Məhəmməd çəkilib oturub Xatun arxında və bizim əlimizə keçən kağıza görə, istəyir Qarabağın ətrafında bir qədər qoşun qoyub, bizim üstümüzə gəlsin. (Katibə) Tavad, Ağa Məhəmmədin qardaşı Əliquluya yazdığı kağızı oxu, camaat qulaq assın.
 
-**Tavad Amilaxvari** (oxuyur). Yazıb sənə məlum edirəm ki, hərçənd İran qoşununun hücumlarından Qarabağın camaatı və qoşunu bilmərrə zəifləşib, bain-həmə bu qış Qarabağda dava etməyəcəyəm. Süleyman xanı iyirmi min qoşunla burada qoyub, qalan qoşunumuzla özüm gedəcəyəm Tiflisə. Ona binaən, yazıb müqərrər edirəm ki, İrəvanın ətrafında dörd min qoşun qoyub, qalan qoşunu hazırda saxlayıb mənim hökmümə müntəzir olasan, ta hökm sənə çatan tək bilatəxir qoşunu mənə yetirərsən və əgər İrəvan xanı öz övrətini və oğlunu girov versə, Irəvandan bilmərrə qoşunu götürəsən.
+**Tavad Amilaxvari** (oxuyur). Yazıb sənə məlum edirəm ki, hərçənd İran qoşununun hücumlarından Qarabağın camaatı və qoşunu bilmərrə zəifləşib, bain-həmə bu qış Qarabağda dava etməyəcəyəm. Süleyman xanı iyirmi min qoşunla burada qoyub, qalan qoşunumuzla özüm gedəcəyəm Tiflisə. Ona binaən, yazıb müqərrər edirəm ki, İrəvanın ətrafında dörd min qoşun qoyub, qalan qoşunu hazırda saxlayıb mənim hökmümə müntəzir olasan, ta hökm sənə çatan tək bilatəxir qoşunu mənə yetirərsən və əgər İrəvan xanı öz övrətini və oğlunu girov versə, İrəvandan bilmərrə qoşunu götürəsən.
 
-**İkinci İrakli**. Bu kağız bu gün gərək bir mötəbər qasiddən göndərilə qraf Qudoviçə və bizə lazımdır qoşun tədarükündə olmaq. Tiflisin camaatına xəbər edərsiniz şəhərin ətrafının möhkəmlənməyi barəsində tədbir etsinlər. Ağa Məhəmməd Tehranda ikən Gürcüstan üstünə gəlmək fikrinə düşəndə mən əhvalatı bilib, knyaz Potyomkinə yazmışdım imperatriçədən təvəqqe etsin ki, lazım olan vaxt bizə üç min qoşun köməkliyi etsin. Bu barədə mənim övrətim də imperatriçənin özünə kağız yazıb. Imperatriçə təvəqqemizi qəbul edib, buyurubdur ki, kömək məsələsi barəsində dövlət şurası rəy versin. Dövlət şurası bu növ rəy verib. (Kağızı mizin üstündən götürüb verir katibə.) Oxu!
+**İkinci İrakli**. Bu kağız bu gün gərək bir mötəbər qasiddən göndərilə qraf Qudoviçə və bizə lazımdır qoşun tədarükündə olmaq. Tiflisin camaatına xəbər edərsiniz şəhərin ətrafının möhkəmlənməyi barəsində tədbir etsinlər. Ağa Məhəmməd Tehranda ikən Gürcüstan üstünə gəlmək fikrinə düşəndə mən əhvalatı bilib, knyaz Potyomkinə yazmışdım imperatriçədən təvəqqe etsin ki, lazım olan vaxt bizə üç min qoşun köməkliyi etsin. Bu barədə mənim övrətim də imperatriçənin özünə kağız yazıb. İmperatriçə təvəqqemizi qəbul edib, buyurubdur ki, kömək məsələsi barəsində dövlət şurası rəy versin. Dövlət şurası bu növ rəy verib. (Kağızı mizin üstündən götürüb verir katibə.) Oxu!
 
-**Tavad Amilaxvari** (oxuyur). Min yeddi yüz doxsan üçüncü ildə may ayının otuzunda dövləti-əliyyeyi-Rusiyanın şurası əlahəzrət imperatriçeyi-küll-Rusiyanın fərmanına itaət edib, Gürcüstan padşahı İkinci Iraklinin qoşun köməyi istəməyi barəsində məsləhət edib, bu növ qət etdi: Iraklinin Rusiya dövlətinin təht-himayəsində olmağına görə və Ağa Məhəmməd xanın gün-gündən güclənib Gürcüstan üstünə yeriməklə Rusiya dövlətinə ziddiyyət göstərməyinə görə, qraf Qudoviçə hökm olunsun ki, Ağa Məhəmməd xanın Gürcüstan üstünə gəlmək məramı yəqin olsa, İrakliyə kömək verməyi vədə etsin.
+**Tavad Amilaxvari** (oxuyur). Min yeddi yüz doxsan üçüncü ildə may ayının otuzunda dövləti-əliyyeyi-Rusiyanın şurası əlahəzrət imperatriçeyi-küll-Rusiyanın fərmanına itaət edib, Gürcüstan padşahı İkinci İraklinin qoşun köməyi istəməyi barəsində məsləhət edib, bu növ qət etdi: İraklinin Rusiya dövlətinin təht-himayəsində olmağına görə və Ağa Məhəmməd xanın gün-gündən güclənib Gürcüstan üstünə yeriməklə Rusiya dövlətinə ziddiyyət göstərməyinə görə, qraf Qudoviçə hökm olunsun ki, Ağa Məhəmməd xanın Gürcüstan üstünə gəlmək məramı yəqin olsa, İrakliyə kömək verməyi vədə etsin.
 
-**İkinci Irakli**. İndi həzərat, iş bu məqamdadır. Düşmən yaxınlaşıb. Necə ki, bizim əlimizə keçən kağızdan məlum oldu, payız düşən tək, yəni biriki həftədən sonra Tiflisə gələcək. Rusiya dövləti bişəkk kömək göndərəcək. Əlavə, İmeretiya padşahı Solomona mən yazmışam ki, Gürcüstanla onun arasında min yeddi yüz doxsanıncı ildə bağlanan ittifaqnaməyə görə, buraya qoşun göndərsin. Cavabında yazırdı ki, Tavad Zöhrab Sereteli güclü qoşunla rəvanə olub. Bu günlərdə, yaxud bu gün varid olar. Camaata məlum edin, onun istiqbalına çıxıb, artıq hörmət eləsinlər. (Gedir.)
+**İkinci İrakli**. İndi həzərat, iş bu məqamdadır. Düşmən yaxınlaşıb. Necə ki, bizim əlimizə keçən kağızdan məlum oldu, payız düşən tək, yəni biriki həftədən sonra Tiflisə gələcək. Rusiya dövləti bişəkk kömək göndərəcək. Əlavə, İmeretiya padşahı Solomona mən yazmışam ki, Gürcüstanla onun arasında min yeddi yüz doxsanıncı ildə bağlanan ittifaqnaməyə görə, buraya qoşun göndərsin. Cavabında yazırdı ki, Tavad Zöhrab Sereteli güclü qoşunla rəvanə olub. Bu günlərdə, yaxud bu gün varid olar. Camaata məlum edin, onun istiqbalına çıxıb, artıq hörmət eləsinlər. (Gedir.)
 
-Tavad Orbeliani (birinci sərkərdə). Heç ürək qısmaq lazım deyil, Allah kərİmdir. Qoy Ağa Məhəmməd Tiflisin yaxınlığına gəlsin, görərsən necə peşman edərlər... Gedim, padşahın əmrinə görə, şəhərdə binagüzarlıq edim. (Gedir.)
+Tavad Orbeliani (birinci sərkərdə). Heç ürək qısmaq lazım deyil, Allah kərimdir. Qoy Ağa Məhəmməd Tiflisin yaxınlığına gəlsin, görərsən necə peşman edərlər... Gedim, padşahın əmrinə görə, şəhərdə binagüzarlıq edim. (Gedir.)
 
 **Tavad Muxrani** (ikinci sərkərdə). Tiflis camaatı bu saat qızmış şirə dönüb, beş Ağa Məhəmməd xan gələ, qabağına çıxmağa hazırdırlar.
 
@@ -108,11 +108,11 @@ Tavad Orbeliani (birinci sərkərdə). Heç ürək qısmaq lazım deyil, Allah k
 
 **Sadıqxan**. Mürəxxəs olum...Vali sağ olsun! Qorxuram dalınızı söykədiyiniz şimal dağı buzdan olub məşriqdən çıxan günün hərarətinə davam etməyə.
 
-**İkinci Irakli** (ayağa qalxıb). Get, hər nə dedim öz şahına yetir. Xoş gəldin. (Elçi çıxır.) Siz Allah, bir rövşən dünyaya tamaşa edin. Dünənki xacə, Kərim xanın pişxidməti padşahlıq arzusuna düşüb Keyxosrov, Keykavus məsnədində əyləşib, Gürcüstan padşahının adını vali qoyub, ona hökm yazır, hökm!.. (Ağa Məhəmməd şahın kağızını cırır.) Tarmar olasan sən, ey çərxigərdun! Qara yas libasına dönsün sənin buludların! Gurultun cəlalları pozulmuş, şövkətlərindən düşmüş bədbəxt hökmranların ciyər sədalarına bənzəsin! Bərqin Tehranla Qarabağın arasında xacə istibdadından düzlərə dağılan yetimlərin ahının şöləsi olub, səni yandırıb puç etsin! Puç, puç!.. Ey insafsız, mürüvvətsiz fələk!.. Baranın minlərlə günahsız qırılmış balalar və qardaşlar üstündə tökülən anaların, bacıların göz yaşlarına dönsün! Ulduzlarının hər biri bir sağalmaz yara olub, sənin namərd bədənini əridib yox eləsin! İnsafa gəl, ey biinsaf fələk! Gözlərini bir aç, ey kor fələk! Gör dünyada nə qəhti-ədalət törədibsən! Rəva deyil ki, gədalar padşah mərtəbəsinə çatıb, padşahlara fərman yazalar! Bax, belə fərman, belə fərman! (Ağa Məhəmməd şahın kağızının parçalarını tapdalayır.)
+**İkinci İrakli** (ayağa qalxıb). Get, hər nə dedim öz şahına yetir. Xoş gəldin. (Elçi çıxır.) Siz Allah, bir rövşən dünyaya tamaşa edin. Dünənki xacə, Kərim xanın pişxidməti padşahlıq arzusuna düşüb Keyxosrov, Keykavus məsnədində əyləşib, Gürcüstan padşahının adını vali qoyub, ona hökm yazır, hökm!.. (Ağa Məhəmməd şahın kağızını cırır.) Tarmar olasan sən, ey çərxigərdun! Qara yas libasına dönsün sənin buludların! Gurultun cəlalları pozulmuş, şövkətlərindən düşmüş bədbəxt hökmranların ciyər sədalarına bənzəsin! Bərqin Tehranla Qarabağın arasında xacə istibdadından düzlərə dağılan yetimlərin ahının şöləsi olub, səni yandırıb puç etsin! Puç, puç!.. Ey insafsız, mürüvvətsiz fələk!.. Baranın minlərlə günahsız qırılmış balalar və qardaşlar üstündə tökülən anaların, bacıların göz yaşlarına dönsün! Ulduzlarının hər biri bir sağalmaz yara olub, sənin namərd bədənini əridib yox eləsin! İnsafa gəl, ey biinsaf fələk! Gözlərini bir aç, ey kor fələk! Gör dünyada nə qəhti-ədalət törədibsən! Rəva deyil ki, gədalar padşah mərtəbəsinə çatıb, padşahlara fərman yazalar! Bax, belə fərman, belə fərman! (Ağa Məhəmməd şahın kağızının parçalarını tapdalayır.)
 
 **Tavad Sereteli** (irəli yeriyir). Padşah sağ olsun, darıxdırmayın ürəyinizi, sizin bu səngərdə hirslənməyin sizə ziyanı var. Allah kərimdir, ümidini Allaha bağla.
 
-**İkinci Irakli**. Əlbəttə, Gürcüstanın Allahı böyükdür. Heç vədə qəbul etməz ki, Gürcüstanın övrətləri, uşaqları dübarə İran qoşununun qabağında pay-piyada qoyun sürüsü tək İsfəhana gedə. Mənim əvvəl ümidim Allahadır, sonra qoşuna. Öz oğlanlarımı və bir qoca canımı vətənə Qurban demişəm. Qeyrət yeridir, həzərat! Namus yeridir! Namus! Namus! (Bihalət yıxılır səndəlin üstünə.)
+**İkinci İrakli**. Əlbəttə, Gürcüstanın Allahı böyükdür. Heç vədə qəbul etməz ki, Gürcüstanın övrətləri, uşaqları dübarə İran qoşununun qabağında pay-piyada qoyun sürüsü tək İsfəhana gedə. Mənim əvvəl ümidim Allahadır, sonra qoşuna. Öz oğlanlarımı və bir qoca canımı vətənə Qurban demişəm. Qeyrət yeridir, həzərat! Namus yeridir! Namus! Namus! (Bihalət yıxılır səndəlin üstünə.)
 
 *Pərdə*
 
@@ -121,11 +121,11 @@ Tavad Orbeliani (birinci sərkərdə). Heç ürək qısmaq lazım deyil, Allah k
 *Tiflisin ətrafı. Pərdə qalxanda bərk top-tüfəng səsi gəlir. İkinci İrakli uca yerdə durub,*
 *yanında Tavad Amilaxvari, Tavad Maçabeli və üç ayrı sərkərdə.*
 
-**İkinci Irakli**. Qoşun şir tək dava eləyir. Tiflisin yolunu oğlum David kəsib və onun toplarının nərəsinin müqabilində Ağa Məhəmməd iki gətirdiyi qoşunca qoşun gətirsə, davam edə bilməz. Qoşunun yasarında Tavad Muxrani deyəsən acizlik göstərir. Bu saat bir adam getsin, ona yetirsin ki, möhkəm dursun. Sərkərdələrdən biri gedir.
+**İkinci İrakli**. Qoşun şir tək dava eləyir. Tiflisin yolunu oğlum David kəsib və onun toplarının nərəsinin müqabilində Ağa Məhəmməd iki gətirdiyi qoşunca qoşun gətirsə, davam edə bilməz. Qoşunun yasarında Tavad Muxrani deyəsən acizlik göstərir. Bu saat bir adam getsin, ona yetirsin ki, möhkəm dursun. Sərkərdələrdən biri gedir.
 
 **Tavad Amilaxvari**. Padşah sağ olsun, biz qoşunu üç dəstə etmişik. İranın qoşunu on dörd dəstə olub.
 
-**İkinci Irakli**. Gürcüstan qoşunu hamısı canından keçib. Canından
+**İkinci İrakli**. Gürcüstan qoşunu hamısı canından keçib. Canından
 
 keçmiş qoşunun müqabilində İran qoşunu hər neçə dəstə olsa,
 
@@ -133,21 +133,21 @@ davam edə bilməyəcək. Ələlxüsus Sereteli səkkiz min qoşunu ilə dalda d
 
 **Tavad Amilaxvari**. Padşah sağ olsun! Bir söz demək istəyirəm. Amma dilim gəlmir.
 
-**İkinci Irakli**. Nə olub? De görüm!
+**İkinci İrakli**. Nə olub? De görüm!
 
 **Tavad Amilaxvari**. Solomon padşah bizə xəyanət edib.
 
-**İkinci Irakli**. Necə, xəyanət?
+**İkinci İrakli**. Necə, xəyanət?
 
 **Tavad Amilaxvari**. Göndərdiyi qoşun cümlətanı iki min adammış.
 
 **Tavad Sereteli** qoşunu topa-topa edib düzlərə dağıdıb imiş ki, çox görünsün. Bu gecə özü də, qoşunu da çıxıb qaçıblar və yollarda da hər nə kənd-kəsək görüblər, hamısını soyub, xaraba qoyub ötüblər.
 
-**İkinci Irakli**. Ay namərd insan! Allah bu davadan məni salamat qurtarsın, əvəzində yaxşı qulluq edərəm. (Sərkərdəyə) Tavad Maçabeli, dayanma, min atını, çap qoşunun başından ayağına, hamıya ürək ver! Deginən ki, Gürcüstanın ümidi bir Allahadır, bir də öz gücünə. Qoşun ürəklə dava eləsin. (Maçabeli gedir.) Ey bivəfa Solomon!
+**İkinci İrakli**. Ay namərd insan! Allah bu davadan məni salamat qurtarsın, əvəzində yaxşı qulluq edərəm. (Sərkərdəyə) Tavad Maçabeli, dayanma, min atını, çap qoşunun başından ayağına, hamıya ürək ver! Deginən ki, Gürcüstanın ümidi bir Allahadır, bir də öz gücünə. Qoşun ürəklə dava eləsin. (Maçabeli gedir.) Ey bivəfa Solomon!
 
 **Tavad Amilaxvari**. Padşah sağ olsun, bir qoşunun qabağına bax, gör sənin nəvən Yuhan nə rəşadət göstərir. Bu rəşadətin axırı, inşallah, fəthdir.
 
-**İkinci Irakli** (ucadan). Qoçaq balam, möhkəm dur! Qorxma, Allahın əli bizim üstümüzdədir! Afərin, Yuhan! Tavad Amilaxvari! İranın üç bayrağı ələ keçdi, budur gətirirlər. Ay sənə Qurban olum, Yuhan! Amma qoşun, deyəsən, zor eləyir. Şahzadə Daviə bir atlı göndər, desin topların bir neçəsini dağın başına çəkib, İranlıları təngləşdirsin.
+**İkinci İrakli** (ucadan). Qoçaq balam, möhkəm dur! Qorxma, Allahın əli bizim üstümüzdədir! Afərin, Yuhan! Tavad Amilaxvari! İranın üç bayrağı ələ keçdi, budur gətirirlər. Ay sənə Qurban olum, Yuhan! Amma qoşun, deyəsən, zor eləyir. Şahzadə Daviə bir atlı göndər, desin topların bir neçəsini dağın başına çəkib, İranlıları təngləşdirsin.
 
 **Tavad Amilaxvari**. Padşah, dağın başına dürüst nəzər yetir. Şahzadə Davidin beş topu orada guruldayır.
 
@@ -155,15 +155,15 @@ davam edə bilməyəcək. Ələlxüsus Sereteli səkkiz min qoşunu ilə dalda d
 
 **Orbeliani** (bir nəfər qoşun əhli özünü yetirir). Padşah sağ olsun, evimiz yıxıldı. Ağa Məhəmməd xan tərəfindən hökm oldu, on iki min Mazandaran atlısı hücum elədi. Bir bax, gör qoşun necə pərakəndə olub dağılır.
 
-**İkinci Irakli** (ucadan). Ey mənim öz ziri-dəstimdən olan qoşun, nə durubsunuz? Vətən namusu əldən getdi! Vurun özünüzü qabağa! (Qılıncı çəkib enir.)
+**İkinci İrakli** (ucadan). Ey mənim öz ziri-dəstimdən olan qoşun, nə durubsunuz? Vətən namusu əldən getdi! Vurun özünüzü qabağa! (Qılıncı çəkib enir.)
 
 **Tavad Amilaxvari** (İraklini saxlayıb). Padşah sağ olsun, dayan! Doğrudur, qoşunumuz basıldı, padşahzadələr əhatə olunub, amma cəmi rəiyyət sənin rəşadətinə bələddir və hamı bilir ki, sən vətən, millət yolunda ölməyi xoşbəxtlik hesab edirsən. Bir belə bədbəxtliyin müqabilində ki, vətənə üz verib, sən də öz ölməyinlə vətənin qəmini artırma! Sənin vücudun vətənə, millətə lazımdır.
 
-**İkinci Irakli**. Millət əldən gedəndən sonra, mənim vücudumun qalmağının faydası yoxdur. (Özünü vurur qoşuna, sərkərdə dalınca.) Yuhan (gəlib təllin üstünə çıxır). Bəs babam necə oldu? Yoxsa onu da öldürdülər? Bu nədir görürəm? Deyəsən babamı İranlılar əhatə edib, tutmaq istəyirlər! Qoymaram tutalar! Gərək mənim üstümdə qalan üç yüz qoşun da yox ola ki, babam əsir ola! (Nərə vurur.) Ey mənim qardaşlarım! Padşah əsir olur, qoymayın! (Qılınc çəkir, təllin üstündən enib gedir, top-tüfəng səsi ucalır. Bir azdan sonra Yuhan Iraklini gətirir). Baba, yaralanmayıbsan ki?
+**İkinci İrakli**. Millət əldən gedəndən sonra, mənim vücudumun qalmağının faydası yoxdur. (Özünü vurur qoşuna, sərkərdə dalınca.) Yuhan (gəlib təllin üstünə çıxır). Bəs babam necə oldu? Yoxsa onu da öldürdülər? Bu nədir görürəm? Deyəsən babamı İranlılar əhatə edib, tutmaq istəyirlər! Qoymaram tutalar! Gərək mənim üstümdə qalan üç yüz qoşun da yox ola ki, babam əsir ola! (Nərə vurur.) Ey mənim qardaşlarım! Padşah əsir olur, qoymayın! (Qılınc çəkir, təllin üstündən enib gedir, top-tüfəng səsi ucalır. Bir azdan sonra Yuhan İraklini gətirir). Baba, yaralanmayıbsan ki?
 
-**İkinci Irakli**. Yox, bala, yaralanmamışam. Niyə qoymadın məni öldürələr, vətəni bu halətdə görməyim?! Yuhan. Yox, baba, nə qədər vətənin nəfəsi var, sən ona lazımsan!
+**İkinci İrakli**. Yox, bala, yaralanmamışam. Niyə qoymadın məni öldürələr, vətəni bu halətdə görməyim?! Yuhan. Yox, baba, nə qədər vətənin nəfəsi var, sən ona lazımsan!
 
-**İkinci Irakli**. Təbil vurun, qoşun çəkilsin! Davidə xəbər verin nahaq yerə güllələrini sərf etməsin. Topları götürsün, çəkilsin dağlara. Tiflis əhalisinin hamısına xəbər edin ki, durmayıb hər nə maehtacları var, götürüb şəhərdən çıxsınlar. Ax, namərd dünya! Namərd Solomon!
+**İkinci İrakli**. Təbil vurun, qoşun çəkilsin! Davidə xəbər verin nahaq yerə güllələrini sərf etməsin. Topları götürsün, çəkilsin dağlara. Tiflis əhalisinin hamısına xəbər edin ki, durmayıb hər nə maehtacları var, götürüb şəhərdən çıxsınlar. Ax, namərd dünya! Namərd Solomon!
 
 *Gedirlər.*
 
@@ -174,11 +174,11 @@ davam edə bilməyəcək. Ələlxüsus Sereteli səkkiz min qoşunu ilə dalda d
 
 **Sadıqxan**. Baş üstə, qibleyi-aləm!
 
-**Ağa Məhəmmədşah Qacar**. Ələ keçən əsirlərin hamısını itaətə gələn xanlara bağışlayacağam ki, satıb pullarını xəzinələrinə qoyub, mənim iltifatımı görsünlər. Qoşunun dal tərəfi salamatdır. Cəmi qoşunu, hər nə var, doldurun Tiflisə, dörd tərəfdən od vursunlar. Dayanma, Sadıq xan, get. (Sadıq xan gedir.) Qoy Irakli və cəmi Gürcüstan İranın qüdrətini görsünlər. Gərək İraklini bir halətə salam ki, gəlib mənim ayağıma sürünə. Gərək Gürcüstana bir divan tutam ki, onun ancaq bir adı dünyada qalsın. (Məclisi alov işığı tutur.) Gərək nağıllarda danışılsın ki, bəli, Gürcüstan adında keçmişdə bir vilayət var imiş. (Şeypur səsi gəlir.) Nə şeypurdur?
+**Ağa Məhəmmədşah Qacar**. Ələ keçən əsirlərin hamısını itaətə gələn xanlara bağışlayacağam ki, satıb pullarını xəzinələrinə qoyub, mənim iltifatımı görsünlər. Qoşunun dal tərəfi salamatdır. Cəmi qoşunu, hər nə var, doldurun Tiflisə, dörd tərəfdən od vursunlar. Dayanma, Sadıq xan, get. (Sadıq xan gedir.) Qoy İrakli və cəmi Gürcüstan İranın qüdrətini görsünlər. Gərək İraklini bir halətə salam ki, gəlib mənim ayağıma sürünə. Gərək Gürcüstana bir divan tutam ki, onun ancaq bir adı dünyada qalsın. (Məclisi alov işığı tutur.) Gərək nağıllarda danışılsın ki, bəli, Gürcüstan adında keçmişdə bir vilayət var imiş. (Şeypur səsi gəlir.) Nə şeypurdur?
 
 **Sərkərdə**. Qibleyi-aləm! Vali tərəfindən elçi gəlir.
 
-**Ağa Məhəmmədşah Qacar**. Qoşuna xəbər elə, elçiyə yol versin. (Sərkərdə gedir.) Yəqin, Irakli öz mənfəətini anlayıb, təbəiyyət etmək istəyir. Çox aqilanə iş görür. Həm öz canını qurtarır, həm camaatın canını.
+**Ağa Məhəmmədşah Qacar**. Qoşuna xəbər elə, elçiyə yol versin. (Sərkərdə gedir.) Yəqin, İrakli öz mənfəətini anlayıb, təbəiyyət etmək istəyir. Çox aqilanə iş görür. Həm öz canını qurtarır, həm camaatın canını.
 
 **Tavad Keyxosrov Aveliani** (elçi sifətində daxil olub, kağızı verir). Gürcüstan padşahı İkinci İrakli tərəfindən xidmətinizə məktubdur.
 
@@ -186,6 +186,6 @@ davam edə bilməyəcək. Ələlxüsus Sereteli səkkiz min qoşunu ilə dalda d
 
 **Gürcüstanelçisi**. Mən padşah tərəfindən sizə cavab verməyə vəkiləm. Padşah, namusuna və səltənətinə toxunan heç bir təklifi qəbul etməyəcək.
 
-**Ağa Məhəmmədşah Qacar**. Onda ixtiyar sahibidir. Gedə bilərsən. Xoş gəldin. (Elçi gedir) Elçini salamat ötürün, getsin. (İşıq artıb məclisi tutur.) Bəh, bəh, bəh!.. Nə gözəl çıraqbandır! Yan ey Gürcüstanın gözünün nuru, şairlər təbinin mayəsi, gözəl Tiflis! Yanginən, ta hurilərin gül çöhrəsinə bənzər şölən asimana bülənd olsun. Yanginən, ta afitabi-aləməfruz və cahangərd dastanını dünyanın hər qitəsinə yetirsin! Yanginən, ta buludlar səyyahları humaylar tamaşaya gəlsinlər! Sən də tamaşa et, ey uzaqdan almaz tək parıldayan Qaf dağı! Bu yanan sənin ürəyİndir! Tamaşa elə, ey qoca Şeyx Sənan! Gələcək zəmanələrdə ziyarətinə gələnlərə Tiflis macərasını nağıl elə! Qoy cəmi dünyada, yerlərdə, göylərdə zərb-dəsti Ağa Məhəmməd şah Qacar dillərdə söylənsin!
+**Ağa Məhəmmədşah Qacar**. Onda ixtiyar sahibidir. Gedə bilərsən. Xoş gəldin. (Elçi gedir) Elçini salamat ötürün, getsin. (İşıq artıb məclisi tutur.) Bəh, bəh, bəh!.. Nə gözəl çıraqbandır! Yan ey Gürcüstanın gözünün nuru, şairlər təbinin mayəsi, gözəl Tiflis! Yanginən, ta hurilərin gül çöhrəsinə bənzər şölən asimana bülənd olsun. Yanginən, ta afitabi-aləməfruz və cahangərd dastanını dünyanın hər qitəsinə yetirsin! Yanginən, ta buludlar səyyahları humaylar tamaşaya gəlsinlər! Sən də tamaşa et, ey uzaqdan almaz tək parıldayan Qaf dağı! Bu yanan sənin ürəyindir! Tamaşa elə, ey qoca Şeyx Sənan! Gələcək zəmanələrdə ziyarətinə gələnlərə Tiflis macərasını nağıl elə! Qoy cəmi dünyada, yerlərdə, göylərdə zərb-dəsti Ağa Məhəmməd şah Qacar dillərdə söylənsin!
 
 *Pərdə*

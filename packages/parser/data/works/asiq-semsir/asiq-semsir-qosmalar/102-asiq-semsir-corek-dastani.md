@@ -64,7 +64,7 @@ Məxluq üçün hər an qeydə qalırsan,
 Hər gələn hörmətli qonağı, çörək.
 
 Süfrələrin əziz neməti sənsən!
-Insanın dizinin taqəti sənsən!
+İnsanın dizinin taqəti sənsən!
 Dünyanın məhəbbət şərbəti sənsən!
 Urvata salırsan bal-yağı, çörək.
 

@@ -15,7 +15,7 @@ status: DRAFT
 Ahım ərşə bülənd olur,
 Yadıma sən düşəndə, yar.
 Qızıl gülün rəngi solur,
-Alov vurub bİŞəndə, yar.
+Alov vurub bişəndə, yar.
 
 Yollarında sinə gərdim,
 Dərmansızdı sənsiz dərdim:

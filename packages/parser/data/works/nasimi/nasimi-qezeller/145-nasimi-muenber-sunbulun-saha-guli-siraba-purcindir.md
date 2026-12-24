@@ -29,7 +29,7 @@ Müdəvvər nöqteyi-xalın gözümdən bir nəfəs getməz,
 Məgər kim, şol qara bənlər gözümdə nəqşi-pürçindir.
 
 Rüxün üzrə bənin şahanə hindudur, əcəb, yarəb,
-Yalançı oğrumu, yaxud Irəm bağında gülçindir?
+Yalançı oğrumu, yaxud İrəm bağında gülçindir?
 
 Göyərçintək şikar etdi məni ol nərgisi-fəttan,
 Yavuz gözdən iraq olsun ki, xoş türkanə laçindir.

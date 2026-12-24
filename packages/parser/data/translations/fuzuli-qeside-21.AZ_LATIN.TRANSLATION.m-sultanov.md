@@ -18,7 +18,7 @@ Aça şadlıq qapısın ta ki, kilid ilə hilal.
 Açıla əhli-dilin ruyinə bir babi-cəlal.
 
 Əməlin Xizri, məhəbbət çölünün təşnəsinə,
-Içirə dəsti-kəramati ilə abi-zülal.
+İçirə dəsti-kəramati ilə abi-zülal.
 
 Aça bu dövr təvəkkül yolunun aclarına,
 Müxtəlif ne’mət ilə dolmuş olan süfreyi-hal.
@@ -52,7 +52,7 @@ Dağılar nəzmi-fələk, nəcmi-səma, mah ilə sal,
 Olmasa eşqi onun, xəlqə nicat ümmidi yox,
 Düşmənin isə xilas olması bir əmri-məhal.
 
-Iki aləm qapısın açdı rəqibin üzünə,
+İki aləm qapısın açdı rəqibin üzünə,
 Kim qalıb düşməninin halına bir o minval.
 
 Lakin o, qeyzə gəlib düşməninə əl açsa,

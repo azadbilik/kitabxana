@@ -24,7 +24,7 @@ Bu gün Bəhmən institutdan evə gec gəlmişdi. Kitabxanadan dərslik almaq ü
 
 Bəhmən evə gələndə mənzillərinin qapısı bağlı idi. Güləndam xala harasa getmişdi. Onda da bir açar vardı. Oğlan qapını açanda gördü şüşəbənddə, lap göz qabağında iri bir səbət qoyulub, üstündə konvert. Konvertin yazı tərəfi yuxarıda idi. Bəhmən girvənkə qıfılı şüşəbəndin səkisinə qoyanda gözü öz adına sataşdı. Orada iki kəlmə yazılmışdı. “Bəhmənə çatacaq”. Anasının xəttini tanıdı. Bildi ki, evdən gəlib, tanış adamla yollayıblar. Əgər poçtla gəlsəydi, üstündə Güləndam xalanın ünvanı olardı. Görəsən kim gəlmişdi? Bəs o hara getmişdi. Bəhmən çox istərdi ki, evdə olaydı. Gələnlə görüşüb danışaydı. Rayonda nə var nə yox, anasıgil necə dolanırlar. Hər dəfə anası məktubda yazırdı: “Sağ–salamatıq, bizdən nigaran qalma”. Amma rayondan gələnlə görüşüb danışsaydı, ondan bir çox şey öyrənərdi. Bəhmən heç ömründə belə uzun müddət də evdən belə ayrılmamışdı, zarafat deyildi, ikinci ay idi ki, Bakıda idi. Düzdü, ikinci ay təzə başlamışdı, ancaq ona belə gəlirdi ki, lap çoxdan rayondan çıxıb. Bu müddətdə orda çox şey dəyişib, çox hadisələr olub, Bəhmənin ondan xəbəri yoxdur.
 
-Məktubu açıb oxudu. Səbətdəki həyətlərinin meyvələrindən idi. Anası onu qonşuları Yadulla kİŞi ilə göndərmişdi. Bəhmən onu yaxşı tanıyırdı. Yadulla alverçi idi. Bir ayağı Bakıda idi, o biri ayağı rayonda. Qonşulardan həyətlərinin meyvəsini ucuz qiymətə alır, gətirib şəhərdə ikiqatına satırdı.
+Məktubu açıb oxudu. Səbətdəki həyətlərinin meyvələrindən idi. Anası onu qonşuları Yadulla kişi ilə göndərmişdi. Bəhmən onu yaxşı tanıyırdı. Yadulla alverçi idi. Bir ayağı Bakıda idi, o biri ayağı rayonda. Qonşulardan həyətlərinin meyvəsini ucuz qiymətə alır, gətirib şəhərdə ikiqatına satırdı.
 
 Anası Bəhmənə həyətlərinin meyvələrindən pay göndərmişdi. Səbətin altı payız şaftalısı idi, üstdə üzüm düzülmüşdü, “əlvani” üzüm. “Əlvani”yə başqa yerlərdə “keçiməməsi” də deyirlər. Bəhmən bu meyvələrin ikisini də sevirdi. O, üzümdən bir salxım götürüb iştahla yedi. Hələ “əlvani” heç zaman Bəhmənə belə ləzzətli görünməmişdi. İlk dəfə idi ki, evlərindən uzaqda həyətlərinin meyvəsini yeyirdi. Rayonda olanda həmişə özü ağacdan dərirdi. Rəhmətlik atası “əlvani”ni barının qırağında bitmiş uca əbrişimə dırmaşdırmışdı. Üzüm dəyəndə Bəhmən ağaca dırmaşıb dərirdi.
 
@@ -32,7 +32,7 @@ Bəhmən iri şaftalıdan neçəsini yedi. Onlar da çox dadlı idi. Nənəsinin
 
 Danq, danq, danq...
 
-Neçə gün idi ki, Bəhmən Qəni kİŞinin çəkicinin səsini eşitmirdi. Bəlkə də qoca o evdə olmayan vaxtlarda işləyirdi. Qəni kİŞi oğlu Əliqulunun o gecəki pəstəhasından sonra həyət–bacada seyrək görünürdü. O, çox acı və biabırçı hadisə sanki bu bir neçə gündə Qəni kişinin qəddini əymiş, saqqalının çal tüklərini tamam ağartmışdı. Qoca həyət adamlarından qaçırdı. “Bilmirəm Allah nöş mənim canımı alıb bu işgəncədən biryolluq qurtarmır?..” Bəhmənin yadına Qəni kişinin o gün ürək ağrısı ilə dediyi bu sözlər düşdü. Bəlkə də ayrı ata olsaydı deyərdi ki, niyə Allah səni mənim əlimdən alıb, canımı bu işgəncədən biryolluq qurtarmır. Bəhmən fikirləşdi ki, Əliqulu nə qədər pis olsa da, Qəni kişi onu istəyir. Axı niyə də istəməsin. Belindən gələn yeganə oğludur, yazıq qoca neyləsin ki, belə qəddar və fərsiz çıxıb.
+Neçə gün idi ki, Bəhmən Qəni kişinin çəkicinin səsini eşitmirdi. Bəlkə də qoca o evdə olmayan vaxtlarda işləyirdi. Qəni kişi oğlu Əliqulunun o gecəki pəstəhasından sonra həyət–bacada seyrək görünürdü. O, çox acı və biabırçı hadisə sanki bu bir neçə gündə Qəni kişinin qəddini əymiş, saqqalının çal tüklərini tamam ağartmışdı. Qoca həyət adamlarından qaçırdı. “Bilmirəm Allah nöş mənim canımı alıb bu işgəncədən biryolluq qurtarmır?..” Bəhmənin yadına Qəni kişinin o gün ürək ağrısı ilə dediyi bu sözlər düşdü. Bəlkə də ayrı ata olsaydı deyərdi ki, niyə Allah səni mənim əlimdən alıb, canımı bu işgəncədən biryolluq qurtarmır. Bəhmən fikirləşdi ki, Əliqulu nə qədər pis olsa da, Qəni kişi onu istəyir. Axı niyə də istəməsin. Belindən gələn yeganə oğludur, yazıq qoca neyləsin ki, belə qəddar və fərsiz çıxıb.
 
 Danq, danq, danq...
 
@@ -96,7 +96,7 @@ Bəhmən salxımı səbətdəki üzümlərin üstünə atıb qapıya çıxdı, g
 
 – Bağışlayın, Şamil əmi, unutdum sizə gözaydınlığı verim. Həmişə evinizdə olasınız.
 
-– Sağ ol, oğlum. – Şamil əl boyda bir kağız bükülüsünü mizin üstünə qoydu. – Bunu Suriyadan Güləndam xala üçün almışam. Nə vaxt idi ki, söz vermİŞdim ona, rastıma çıxmırdı. Bu dəfə tapmışam.
+– Sağ ol, oğlum. – Şamil əl boyda bir kağız bükülüsünü mizin üstünə qoydu. – Bunu Suriyadan Güləndam xala üçün almışam. Nə vaxt idi ki, söz vermişdim ona, rastıma çıxmırdı. Bu dəfə tapmışam.
 
 – Güləndam nənə harda olsa, indilərdə gəlməlidir.
 

@@ -26,7 +26,7 @@ Olmazmı xəcil sərvi-xuramanını görgəc?
 Tərk etdi, sənin aşiqi-nalanını görgəc.
 
 Kafər ki, degil mö’tərifi-nari-cəhənnəm,
-Imanə gələr atəşi-hicranını görgəc.
+İmanə gələr atəşi-hicranını görgəc.
 
 Naziklik ilə qönçeyi-xəndanı edən yad,
 Etməzmi həya lə’li-dürəfşanını görgəc?

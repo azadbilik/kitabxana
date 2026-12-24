@@ -226,7 +226,7 @@ Yuyulub tər-təmiz olmuş sarı rəngli taksi içi dolu yükmüş kimi ağır-a
 
 ³ Cücəkəndə geditəm, (ermənicə)
 
-⁴ Mən ermənicə yaxşı bilmirəm. Istəyirsən rusca danışaq. (ermənicə)
+⁴ Mən ermənicə yaxşı bilmirəm. İstəyirsən rusca danışaq. (ermənicə)
 
 ⁵ Sən haralısan? (ermənicə)
 

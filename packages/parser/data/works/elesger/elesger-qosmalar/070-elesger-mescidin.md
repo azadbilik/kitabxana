@@ -19,7 +19,7 @@ Behiştin bağıdır dalı Məscidin.
 Ədalət zənciri çəkilib ərşdən,
 Hüseynalı xanı getsin behiştə,
 Pənah xan da gərək olsun bu işdə,
-Vurulub Irana teli Məscidin.
+Vurulub İrana teli Məscidin.
 
 Mərmərdən kərpici, çindən suvağı,
 Həzrət Xızıra badə verdi saqi,

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1482-Memmed_Aslan_Sechilmish_Eserleri-Baki-2006-161s.pdf#page=24
 status: DRAFT
 ---
-*Qoşqar ətrafında yaşayan ellər bu ulu dağa and içirlər: "Qoşqar haqqı!" Bu andı ilk dəfə Qoşqarın şair oğlu Bahadur Fərmanın dilindən eşitmİŞəm.*
+*Qoşqar ətrafında yaşayan ellər bu ulu dağa and içirlər: "Qoşqar haqqı!" Bu andı ilk dəfə Qoşqarın şair oğlu Bahadur Fərmanın dilindən eşitmişəm.*
 
 İnanmadım, and içdi: –
 Qoşqar haqqı, elədi!..

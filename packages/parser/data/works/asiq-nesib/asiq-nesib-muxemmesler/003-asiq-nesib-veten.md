@@ -16,7 +16,7 @@ Kömək yoxdu, arxa yoxdu, qalıb baxtı qara vətən,
 Xalıd paşanı çağırdı, almasın min yara vətən,
 Pul verdi o, silah aldı, yurd olmasın sara vətən,
 
-Igidlərə xəbər verdi, yeriyin ərlər, yeriyin,
+İgidlərə xəbər verdi, yeriyin ərlər, yeriyin,
 Tüfəngləri hərləyərək, göstərin hünər yeriyin,
 Düşmən görsə boyunuzu, daldaya sinər, yeriyin.
 Alovun odun ağzından, qoy çıxsın kənara vətən.

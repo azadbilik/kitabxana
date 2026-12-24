@@ -38,7 +38,7 @@ Fərvərdində səbzə libas geyini,
 Göydən yağan ağ neysana “can” desin.
 
 Aranda qalanlar meyl eylər bağa,
-Isti vurar, bürkü dolar otağa.
+İsti vurar, bürkü dolar otağa.
 Bəzənər gözəllər, çıxar yaylağa,
 Mənzilgahlar ol mehmana “can” desin.
 

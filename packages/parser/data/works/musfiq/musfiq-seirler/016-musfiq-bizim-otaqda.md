@@ -139,7 +139,7 @@ Məndən akademik olar. – Ələsgər
 Dinləyib Cəbini, boynunu bükdü,
 Üzünə bir sarı qızıllıq çökdü.
 – Nə var ki, yaz məni.
-– Iş onda deyil,
+– İş onda deyil,
 Sən özün iştirak etməlisən, bil,
 Bizim quruluşda, bizim gedişdə.
 – Yenə fəlsəfəyə başladın iştə,
@@ -152,6 +152,6 @@ Bunların içində fəqət birisi
 Baxıb durmadaydı səssiz kənardan,
 Ayrılmaq istərdi bu dalğalardan.
 Almışdı gözləri bir dərin baxış,
-Içində yatağan, dilində qarğış.
+İçində yatağan, dilində qarğış.
 Üzünü turşutdu, qaşını çatdı,
 “Eh!..” deyib yerində yıxıldı, yatdı.

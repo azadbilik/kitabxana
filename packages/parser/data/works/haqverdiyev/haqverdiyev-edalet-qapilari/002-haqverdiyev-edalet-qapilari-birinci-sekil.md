@@ -82,7 +82,7 @@ status: DRAFT
 
 **Padşahınqızı** (daxil olur). Ata, atlar çox əcəbdirlər.
 
-**Padşah**. Bəli, gözəl heyvanlardır. Onları bir nəfər Məkkədən gəlmiş tacir töhfə gətirib. Di gəl, qızım, əyləş. Inşallah, iki günədək salamata çıxarsan. Sabah sənin üçün bir gözəl tamaşa tərtib etdirəcəyəm ki, İndiyə qədər görməyibsən. Sənə təzə bina etdiyim ədalət qapılarını göstərəcəyəm.
+**Padşah**. Bəli, gözəl heyvanlardır. Onları bir nəfər Məkkədən gəlmiş tacir töhfə gətirib. Di gəl, qızım, əyləş. İnşallah, iki günədək salamata çıxarsan. Sabah sənin üçün bir gözəl tamaşa tərtib etdirəcəyəm ki, İndiyə qədər görməyibsən. Sənə təzə bina etdiyim ədalət qapılarını göstərəcəyəm.
 
 **Padşahınqızı**. Ax, eşitmişəm, eşitmişəm, istəmirəm. Nə gedərəm, nə tamaşa edərəm.
 

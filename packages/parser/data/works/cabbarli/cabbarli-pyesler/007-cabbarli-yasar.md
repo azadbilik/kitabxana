@@ -19,11 +19,11 @@ Yaşar
 Toğrul gənclər, injener-laborantlar
 Tanya
 Bel okurov – professor
-Ivanov – professor
+İvanov – professor
 Vasilyev – aspirant
 Medvedyev – aspirant
 İmamyar – kolxoza soxulmuş qolçomaq
-Niyaz – Imamyarın qardaşı, kolxozçu
+Niyaz – İmamyarın qardaşı, kolxozçu
 Yaqut – Niyazın qızı
 Nigar – Niyazın evində bir qız
 Nüsrət – kolxozçu, kənd soveti sədri

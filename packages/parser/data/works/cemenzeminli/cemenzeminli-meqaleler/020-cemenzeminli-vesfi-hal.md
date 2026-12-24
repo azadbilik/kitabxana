@@ -21,7 +21,7 @@ Məsələ ilə məşğul olmuş alimlər falaçma adətini ikiyə ayırırlar: b
 
 Bizim vəsfi-hal da hidromantiya qismindən olaraq Azərbaycanın bəzi nöqtələrində icra olunur. Badya başında söylənilən mahnıya gəldikdə, bu, bayatı deyə tanıdığımız dördmisralı xalq şeridir. Halbuki bayatı, ağı və vəsfi-halın bir-birinə bənzəyişi zahiridir. Ağı daima kədərli olduğu halda vəsfi-hal ümid verən, nəşə doğuran və mətanət bağışlayandır. Bunlar bir-birindən yalnız məzmunca ayrılır. Quruluş etibarilə bir-birindən ayrılmaz: üçü də dördmisralıdır, üçündə də birinci iki misradakı fikir son iki misradakı məqsədi qüvvətləndirmək üçündür. Buna paralelizm deyilir.
 
-Vəsfi-halların bəzilərində ən qədim etiqad və fəlsəfə izlərinə rast gəlirik. Bunların izahı üçün Yaxın Şərqin və bilxassə Iranın ən qədim dövrünü öyrənmək lazımdır. Fikrimizi izah etmək üçün bir vəsfi-hal alaq:
+Vəsfi-halların bəzilərində ən qədim etiqad və fəlsəfə izlərinə rast gəlirik. Bunların izahı üçün Yaxın Şərqin və bilxassə İranın ən qədim dövrünü öyrənmək lazımdır. Fikrimizi izah etmək üçün bir vəsfi-hal alaq:
 
 Ağ at gəlir enişdən
 
@@ -33,13 +33,13 @@ Heybədəki yemişdən.
 
 Zahirən baxdıqda birinci sətirlərlə sonuncu iki misra arasında heç bir rabitə və əlaqə görünmür. Halbuki, burada üzvi bir rabitə var: birinci misralardakı fikir həsrətində bulunan arzunu qüvvətləndirir və ümid verir. Burada işlənən ayrı-ayrı sözlərin belə böyük bir tarixi var.
 
-Bu gün belə bizdə yuxuda at görülsə, onu murada çatmaq sayırlar. Bu gün də bəziləri qapısına, ya dükanın kandarına bir at nalı salmaqla arzusuna çatmaq istəyir. Iran tarixində rast gəldiyimiz adların çoxunda əsb (at) sözü var. Məsələn: Gişdasb, Damasb, Camasb, Ardızasb, Farnasb, Ariasb və i. a. Sahilində yaşadığımız dənizin adında da “əsb” sözü var, bunlarda yaşayan “Qasb” xalqının adı ilə adlanmışdır. Qafqaz kəlməsində də eyni söz var: Əslində “Qafqasb” olmalıdır (Qasb dağı deməkdir...).
+Bu gün belə bizdə yuxuda at görülsə, onu murada çatmaq sayırlar. Bu gün də bəziləri qapısına, ya dükanın kandarına bir at nalı salmaqla arzusuna çatmaq istəyir. İran tarixində rast gəldiyimiz adların çoxunda əsb (at) sözü var. Məsələn: Gişdasb, Damasb, Camasb, Ardızasb, Farnasb, Ariasb və i. a. Sahilində yaşadığımız dənizin adında da “əsb” sözü var, bunlarda yaşayan “Qasb” xalqının adı ilə adlanmışdır. Qafqaz kəlməsində də eyni söz var: Əslində “Qafqasb” olmalıdır (Qasb dağı deməkdir...).
 
 Vəsfi-halda murad və arzu mənasına işlədilən at kəlməsinə bir “ağ” sifəti də qoşulmuşdur. “Ağgünlü” xoşbəxtə deyərlər. Vəsfi-haldakı “gümüş sinəbənd” də mənasız deyildir, xalq arasında bütün parlaq şeylər – gümüş, su, güzgü, nur xoşbəxtliyə və parlaq gələcəyə aiddir.
 
 Vəsfi-halda ifadə olunan əsil arzu məcazi olaraq “Heybədəki yemişdən” ibarətdir. Xalq şeri müəllifi bu arzunu bir sıra səadət rümuzları ilə əhatə etmişdir:
 
-Ikinci bir vəsfi-halı alaq:
+İkinci bir vəsfi-halı alaq:
 
 Güzgünü atdım bayıra,
 
@@ -51,7 +51,7 @@ Yığılın qohum-qardaş
 
 Yenə paralelizm: güzgünün şəfəqi çayırı nurlandıran kimi işlər də xeyrə dönür. Güzgü xoşbəxtlik rümuzudur. Gəlin köçürüldükdə, ya xonça aparanda həmişə ön tərəfdə güzgü aparırlar ki, bu da gəlinin xoşbəxt olmasını arzulamaqdır.
 
-Islamiyyət dövründə meydana çıxmış vəsfi-hallarda, təbiidir ki, Zərdüşt fikirlərilə bərabər müsəlman etiqadları da ifadə olunur. Ancaq vəsfi-halların xüsusiyyətini təşkil edən nikbinlik, ümid və səadət rümuzları yenə əsas olaraq qalır:
+İslamiyyət dövründə meydana çıxmış vəsfi-hallarda, təbiidir ki, Zərdüşt fikirlərilə bərabər müsəlman etiqadları da ifadə olunur. Ancaq vəsfi-halların xüsusiyyətini təşkil edən nikbinlik, ümid və səadət rümuzları yenə əsas olaraq qalır:
 
 Bu məscidi mən yapdım,
 

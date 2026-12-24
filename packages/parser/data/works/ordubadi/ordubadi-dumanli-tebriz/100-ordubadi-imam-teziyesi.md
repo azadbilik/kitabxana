@@ -43,7 +43,7 @@ Məşədi Kazım Hacı Səməd xanın şəklini də Ermənistandakı TƏSsamlara
 
 Məşədi Kazım ağa küçə qapısının başında təziyə əlaməti olaraq qara bayraq vurmuşdu. Qara bayrağın üstündə ağ xətlə bu şeir yazılmışdı:
 
-cİn Hüseyn kist ki, aləm həmə divaneyi-ust,
+cin Hüseyn kist ki, aləm həmə divaneyi-ust,
 
 Vinçi-şəmist ki, canha həmə pərvaneyi-ustə.)
 
@@ -233,7 +233,7 @@ Hacı Səməd xan öz məqsədini danışıb sakit oldu. Məndən cavab gözləy
 
 – Mən şəxsən bir firqə təşkilinə razı deyiləm, – dedim. Səməd xan isə mənim sözümü yarımçıq qoyaraq:
 
-– Xeyr, ağa, – dedi, – bu firqənin siyasətlə, filanla işi olmayacaqdır. Bu firqəni təşkil etməyi bəndə şəxsən özüm düşünmüşəm. Bu firqə dini bir firqədir, bunun təriqət əxlaqı ilə də əlaqəsi olmayacaqdır. Adını mən özüm düzəltmişəm, bu firqə ancaq Qaimül-Məhəmməd əleyhissəlamın zühurunun yaxınlaşmasına çalışacaqdır. Firqəyə öz məqsədinə müvafiq ad da qoymuşam. Adı cİntizariyun? firqəsidir, yəni həzrət Qaimül-Məhəmməd əleyhissəlamın zühurunun intizarını çəkən firqə.
+– Xeyr, ağa, – dedi, – bu firqənin siyasətlə, filanla işi olmayacaqdır. Bu firqəni təşkil etməyi bəndə şəxsən özüm düşünmüşəm. Bu firqə dini bir firqədir, bunun təriqət əxlaqı ilə də əlaqəsi olmayacaqdır. Adını mən özüm düzəltmişəm, bu firqə ancaq Qaimül-Məhəmməd əleyhissəlamın zühurunun yaxınlaşmasına çalışacaqdır. Firqəyə öz məqsədinə müvafiq ad da qoymuşam. Adı cintizariyun? firqəsidir, yəni həzrət Qaimül-Məhəmməd əleyhissəlamın zühurunun intizarını çəkən firqə.
 
 – Bu firqənin vəzifəsi nədən ibarət olacaqdır? – deyə mən soruşdum.
 

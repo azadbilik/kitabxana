@@ -14,7 +14,7 @@ status: PUBLISHED
 Qaşların sevdasına könlüm düşübdür müttəsil,
 Böylə bir sevdayə heç kəs dözməyə qadir deyil.
 
-Ixtiyarsız hər baxışla bu üzü qarə gözüm,
+İxtiyarsız hər baxışla bu üzü qarə gözüm,
 Eyləyir qarşında mən biçarəni xarü zəlil.
 
 Bütpərəstlik rəsmi olmazdı bu aləmdə, əgər

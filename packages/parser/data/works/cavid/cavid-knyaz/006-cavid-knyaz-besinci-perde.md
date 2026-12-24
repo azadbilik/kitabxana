@@ -246,7 +246,7 @@ Hilalə bənzədim dərd içə-içə,
 Taleyim dönüncə saydılar hiçə,
 Hər gün önümdə diz çökənlər bəni.
 
--Şiddətli alqış… Lena son iki misrayı təkrar edər, "ah" deyə bayğınca bir halda arqadakı sandaliyəyə oturur. Içəridən gələn bir xidmətçinin yardımı ilə qalqıb gedər. Kafedəki seyrçiləri acı bir sükut qaplar.*
+-Şiddətli alqış… Lena son iki misrayı təkrar edər, "ah" deyə bayğınca bir halda arqadakı sandaliyəyə oturur. İçəridən gələn bir xidmətçinin yardımı ilə qalqıb gedər. Kafedəki seyrçiləri acı bir sükut qaplar.*
 
 Anton
 (təlaşla qalqar)

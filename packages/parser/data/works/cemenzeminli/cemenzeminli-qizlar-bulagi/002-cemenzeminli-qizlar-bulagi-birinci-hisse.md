@@ -19,7 +19,7 @@ status: DRAFT
 
 Müəllimin gülər simasına qarşı cəsarət edib cavab vermədi. Kəbusey bir ağac kötüyünün üstündə oturub, otun üzərinə yığılan kərpicləri göstərərək:
 
-– Dərsinizi bu kərpiclərlə ikmal etməlisiniz, – dedi. – Xoruz qəbiləsinin bütün tarixi burada yazılmışdır. Bunu bilməlisiniz. Bu gördüyünüz güllü-çiçəkli qəbilə əvəzində burada boş bir çöl varmış. Burada qəbilə düzəldən, buranı abad edən midiyalı Cəməsb olmuşdur. Qəbilənin tarixi onun tərcümeyi-halından ibarətdir. Yazıları kərpiclərə özü həkk etmişdir. Indi Ceyniz oxur da, məzmununu bilərsiniz. Ancaq bunu əlavə etməliyəm ki, Cəməsb zərdüşti imiş. Lakin Zərdüştün bəzi qanunlarına etiraz etdiyi üçün vətənini tərk etmək məcburiyyətində qalmışdı.
+– Dərsinizi bu kərpiclərlə ikmal etməlisiniz, – dedi. – Xoruz qəbiləsinin bütün tarixi burada yazılmışdır. Bunu bilməlisiniz. Bu gördüyünüz güllü-çiçəkli qəbilə əvəzində burada boş bir çöl varmış. Burada qəbilə düzəldən, buranı abad edən midiyalı Cəməsb olmuşdur. Qəbilənin tarixi onun tərcümeyi-halından ibarətdir. Yazıları kərpiclərə özü həkk etmişdir. İndi Ceyniz oxur da, məzmununu bilərsiniz. Ancaq bunu əlavə etməliyəm ki, Cəməsb zərdüşti imiş. Lakin Zərdüştün bəzi qanunlarına etiraz etdiyi üçün vətənini tərk etmək məcburiyyətində qalmışdı.
 
 Bu sözlərdən sonra Kəbusey yoldaşım Ceynizi çağırdı və kərpicləri oxumasını rica etdi. Ceyniz ən yaxşı tələbələrindən hesab olunurdu; mixi xətti də gözəlcə oxuyurdu. Zatən müəllimin yazdıqlarını da həmişə kərpicə bu həkk edərdi.
 
@@ -376,7 +376,7 @@ Həyat daim diri və maddi bir qüvvədir. Maddə və həyat bir-birindən ayrı
 
 Yaşamaq özü-özlüyündə bir məqsəddir. Yaşamaq yalnız yaşamaq üçündür. Başqa məqsəd təqib etməz.
 
-Hər bir yaranan yaşamalıdır, lakin yaşamaq fərdi və xudbini deyil, ictimai olmalıdır. Fərd yaşarkən cəmiyyət içərisində yaşar və fərdi deyil, cəmiyyət faydasına çalışaraq yaşar. Çünki cəmiyyət ümumiyyət, fərd isə xüsusiyyət deməkdir. Cəmiyyət fərdlərdən qüvvətlidir... İnsanlar həyatın sadəcə məqsədini mürəkkəbləşdirir, dedim. Düz yolu buraxıb da, dolanbac yollar arayırlar. Bunu yapanlar adi İnsanlar deyil, ağıllılar, zəkalılardır. Piramidalar, dəbdəbəli saraylar, incə sənətlər yaradan misirlilər min bir qeyri-maddi şeylərə inanırlar. İnsanın yenidən eyni şəkildə dirilməsinə etiqad edirlər. Guya hər bir İnsanın bir də dublu<sup>19</sup> varmış... Israillilər xəşin bir Yekovu təsəvvür edərək onu yaradılışın ağası zənn edirlər. Həyat müvəqqəti bir imtahandan ibarət imiş.
+Hər bir yaranan yaşamalıdır, lakin yaşamaq fərdi və xudbini deyil, ictimai olmalıdır. Fərd yaşarkən cəmiyyət içərisində yaşar və fərdi deyil, cəmiyyət faydasına çalışaraq yaşar. Çünki cəmiyyət ümumiyyət, fərd isə xüsusiyyət deməkdir. Cəmiyyət fərdlərdən qüvvətlidir... İnsanlar həyatın sadəcə məqsədini mürəkkəbləşdirir, dedim. Düz yolu buraxıb da, dolanbac yollar arayırlar. Bunu yapanlar adi İnsanlar deyil, ağıllılar, zəkalılardır. Piramidalar, dəbdəbəli saraylar, incə sənətlər yaradan misirlilər min bir qeyri-maddi şeylərə inanırlar. İnsanın yenidən eyni şəkildə dirilməsinə etiqad edirlər. Guya hər bir İnsanın bir də dublu<sup>19</sup> varmış... İsraillilər xəşin bir Yekovu təsəvvür edərək onu yaradılışın ağası zənn edirlər. Həyat müvəqqəti bir imtahandan ibarət imiş.
 
 Bundan sonra məhkəmə olub da həyatda görünən əməllərə əcr veriləcəkmiş...
 
@@ -556,7 +556,7 @@ Sonsuz qarı darçından bir az qırıb, ağzına qoydu:
 
 – Oğullarım, – dedi, – sizdən çox razıyam. Əmdiyiniz süd halal olsun!
 
-Gedin, evlənin, xoşbəxt olun! “Xoruz”la “Qoç”un qan qardaşlığı baqi olsun! Iyirmi ildən bəri “Qoç”a bir çox övlad göndərdim. Onlara da salam söyləyin. Xoruz dostları olsun!
+Gedin, evlənin, xoşbəxt olun! “Xoruz”la “Qoç”un qan qardaşlığı baqi olsun! İyirmi ildən bəri “Qoç”a bir çox övlad göndərdim. Onlara da salam söyləyin. Xoruz dostları olsun!
 
 Yeyib içdik və yeməkdən sonra qarı döşəyin üstündə uzandı, biz də ətrafında oturduq. Oğul kimi əllərini oxşayır, kimi başını sığallayırdı.
 
@@ -681,7 +681,7 @@ Günəş ilk şüasını atanda yeddilərdən biri olan Daranın atı kişnədi.
 
 Dara Kəmbiz dövlətini ehya edərək əzəmət və dəbdəbə ilə yaşardı.
 
-Istəxrdə<sup>25</sup> əmsalı dünyada görünməmiş bir saray yapdırmaq fikrinə düşmüşdü. Ellin adalarından Xarizəmə qədər imtidad edən ölkədəki məmurları və ustaları toplatmışdı. Lakin Dara istədiyi sarayı
+İstəxrdə<sup>25</sup> əmsalı dünyada görünməmiş bir saray yapdırmaq fikrinə düşmüşdü. Ellin adalarından Xarizəmə qədər imtidad edən ölkədəki məmurları və ustaları toplatmışdı. Lakin Dara istədiyi sarayı
 
 Keynəssardan başqa kimsənin tikə bilməyəcəyi meydana çıxmışdı.
 
@@ -769,7 +769,7 @@ Günəşin altında heç bir şey baqi deyil! Keynəssar ölmədi – bürcün a
 
 Günəşin altında heç bir şey baqi deyil!
 
-Yalnız mətanət və mübarizə baqidir. Iştə, bu möhtəşəm məbəd Keynəssarın mətanət və mübarizəsinin məhsuludur. Özü də yapdığı bu məbədin altında dəfn olunmuşdur...
+Yalnız mətanət və mübarizə baqidir. İştə, bu möhtəşəm məbəd Keynəssarın mətanət və mübarizəsinin məhsuludur. Özü də yapdığı bu məbədin altında dəfn olunmuşdur...
 
 Günəşin altında heç bir şey baqi deyil!
 
@@ -799,7 +799,7 @@ Nərqaləddin adlı bir kişi Ninni adlı bir qıza elçi göndərib, onunla evl
 
 Babil qanununa görə, qız ərə getməzdən əvvəl bir əcnəbi ilə eşqbazlıq etmək haqqına malik idi. Ninni bundan istifadə etmək istədi.
 
-Bir gün axşam çağı geyinib, Istər<sup>29</sup> məbədinin yanına getdi. Eşq ilahəsi yolunda eşqbazlıq meylində olan qız və oğlanlar buraya toplanırdılar.
+Bir gün axşam çağı geyinib, İstər<sup>29</sup> məbədinin yanına getdi. Eşq ilahəsi yolunda eşqbazlıq meylində olan qız və oğlanlar buraya toplanırdılar.
 
 Ninni əlində bir pul tutaraq məbədin önündə gəzinməyə başladı.
 
@@ -825,7 +825,7 @@ Gecənin bir yarısı Ninni yataqdan qalxdı, geyinib getdi.
 
 Sənnaşərib də onun arxasınca çıxdı. Ninni gedib Fərat kənarında balaca bir evin qapısını döydü. Qapıya ucaboylu, irigözlü bir gənc çıxdı.
 
-Gənc: “Indiyə qədər haradasan?” – deyə Ninniyə acıqlandı, sonra Ninnini içəri buraxıb, qapını örtdü. Sənnaşərib yeriyib, qapının arasından içəri tamaşa etməyə başladı. İçəridən deyişmə səsi gəlirdi; gənc deyirdi:
+Gənc: “İndiyə qədər haradasan?” – deyə Ninniyə acıqlandı, sonra Ninnini içəri buraxıb, qapını örtdü. Sənnaşərib yeriyib, qapının arasından içəri tamaşa etməyə başladı. İçəridən deyişmə səsi gəlirdi; gənc deyirdi:
 
 – Gec gəlməkdə, görünür, məni sevmirsən.
 
@@ -1102,7 +1102,7 @@ Bir gecə yarısı “nə olur-olsun!” – deyə xanım bağçaya enmək cəsa
 
 Bir də... gözlərinə inanmadı: Mariqeri diz çökərək Sfinks heykəlinin üst səkisində oturan bir qızın ayaqlarını qucub, ibadətkar bir vəziyyət almışdı. Qız zənci qızı idi; titrək əlləri ilə Mariqerinin başına lotos yarpaqları tökürdü... Xanım nə yapacağını şaşırdı. Qısqanclıq əzabına tutularaq, geri döndü.
 
-Artıq xanım üçün saray əyləncələri, qayıq seyri, rəsmi qəbullar, taxt-tac nəşəsi... mənalarını qeyb etmişdi. Yatağından çıxmayaraq saralıb solurdu. Intiqam hissi ona rahatlıq vermirdi. Yaşlı on iki qadını birər-birər çağırıb, gizli-gizli danışır, məsləhətlər soruşurdu...
+Artıq xanım üçün saray əyləncələri, qayıq seyri, rəsmi qəbullar, taxt-tac nəşəsi... mənalarını qeyb etmişdi. Yatağından çıxmayaraq saralıb solurdu. İntiqam hissi ona rahatlıq vermirdi. Yaşlı on iki qadını birər-birər çağırıb, gizli-gizli danışır, məsləhətlər soruşurdu...
 
 Bir gün “Mariqeri sarayı murdarlamaq üçün heyvan bağçasına donuz buraxmış” – deyə şayiələr yayıldı. Firondan tutmuş son xədəməyə qədər hər kəs həyəcan içində idi. Mariqeri saraya çağırıldı, cəllad hazırlandı... Lakin Mariqeri tapılmadı: qaçmışdı.
 
@@ -1122,7 +1122,7 @@ Mariqeri zəhəri mətanətli bir təbəssümlə qarşıladı:
 
 – Heyvanları himayə edərək, İnsanları heyvan şəklinə salan bir həyatı məmnuniyyətlə tərk edirəm! – deyib, zəhəri başına çəkdi.
 
-Bu anda zənci qızı salonun ortasına sıçradı, qabda qalan zəhəri içib, Mariqeriyə sarıldı. Ikisi də birlikdə döşəmənin üzərinə yıxıldı”.
+Bu anda zənci qızı salonun ortasına sıçradı, qabda qalan zəhəri içib, Mariqeriyə sarıldı. İkisi də birlikdə döşəmənin üzərinə yıxıldı”.
 
 Ərən hekayəsini qurtarıb oturdu. Neylərin yanıqlı səsi hekayədən doğan təsiri bir qat daha dərinləşdirdi.
 
@@ -1132,11 +1132,11 @@ Altıncı pilləyə çıxmaq istədik, yenə ərən durub hekayəyə başladı:
 
 – “Hind diyarında bir kənd varmış. Bu kəndin xalqı buğda əkib, ipək saxlamaqla həyatlarını təmin edərmişlər. Bir il buğda əkilir, yağış olmur, xalq gündə üç dəfə duaya çıxıb, qurbanlar kəsib, allahlardan yardım gözləyirmişlər. Göylər, sanki inad edərək, xalqın duasını eşitməz olur. Brahmaya<sup>35</sup>müraciət edirlər. Brahma hamını müsəllaya çağırır. Kişi, qadın çoluq-çocuq evləri tərk edərək tarlaya doğru çıxır və duaya başlayırlar.
 
-– Aqni<sup>38</sup>Indira!<sup>33</sup>Ritu<sup>34</sup>! – sizi deyə gəldik. Parlaq və müəzzəm
+– Aqni<sup>38</sup>İndira!<sup>33</sup>Ritu<sup>34</sup>! – sizi deyə gəldik. Parlaq və müəzzəm
 
 Aqni, bizi himayə et!
 
-– Indira, ey mütləq padşah, yanımıza gəl, gəl də qurbanımızı qəbul et.
+– İndira, ey mütləq padşah, yanımıza gəl, gəl də qurbanımızı qəbul et.
 
 – Ritu, ey fəslin ümidi! Yardımını bizdən əsirgəmə!
 
@@ -1144,7 +1144,7 @@ Aqni, bizi himayə et!
 
 – Pak işıqlı Aqni, müğənnilərin səsi, şairlərin qəsidəsi həp sənə doğru yüksəlir! Gəl də, soma**piyaləsindən dad!
 
-– Indira, səni çağırırıq! İkiatlı altun arabana min, Marutu<sup>36</sup>da yanında oturt, gəl! Ey soma dostu, gəl də bizi şad et!
+– İndira, səni çağırırıq! İkiatlı altun arabana min, Marutu<sup>36</sup>da yanında oturt, gəl! Ey soma dostu, gəl də bizi şad et!
 
 – Zəngin və qəvi İndira, tarlalarımızı himayə et, yağışını əsirgəmə!..
 
@@ -1162,7 +1162,7 @@ Ananı unutma! Atandan yadigar olaraq, bir bazubənd qalmışdı, qoluna bağlam
 
 Çocuğun bağırtısı ananın seyhələrinə qarışdı. “Ana!” – deyə hayqıran körpəni su götürdü; qoca Qanqın kənarı göz yaşları ilə islandı...
 
-Iki gündən sonra çocuğun mindiyi ağac bir lilliyə çıxaraq dayandı.
+İki gündən sonra çocuğun mindiyi ağac bir lilliyə çıxaraq dayandı.
 
 Suya gələn bir qoca bunu görərək, çocuğu açıb kənara çıxartdı. Burada qırx çılpaq kişi oturmuşdu. Çocuğu aralarına alıb yedirib-içirdilər.
 
@@ -1212,7 +1212,7 @@ Nahar vaxtı fəqirlər durub yanlarındakı meşəyə gedib, hərəsi oradan bi
 
 Çocuq yenə qorxub ağladı. Fəqirlər haman döndülər, onun gözlərini silib, yenə sakit etdilər... Bu əsnada Ceyniz qolumu sıxaraq:
 
-– Bu ərən də bizi xam ələ salmış: adam da uçarmı? – deyə qulağıma pıçıldadı. Istehzalı təbəssümumü güclə gizlədim. Ərən nağılına davam edirdi:... Ay ötdü, il dolandı, çocuq fəqirlərin tühaf hərəkətlərinə alışdı. Fəqirlər də onu yapdıqları sehrin sirrinə vaqif etdilər... Qatama bir neçə il burada qalıb, tam bir sehr ustası oldu.
+– Bu ərən də bizi xam ələ salmış: adam da uçarmı? – deyə qulağıma pıçıldadı. İstehzalı təbəssümumü güclə gizlədim. Ərən nağılına davam edirdi:... Ay ötdü, il dolandı, çocuq fəqirlərin tühaf hərəkətlərinə alışdı. Fəqirlər də onu yapdıqları sehrin sirrinə vaqif etdilər... Qatama bir neçə il burada qalıb, tam bir sehr ustası oldu.
 
 Bir gün Qatama qolundakı bazubəndə baxaraq, anasını xatırladı. Dərdini fəqirlərə söyləyərək onları tərk etdi. Qanqın şimalına doğru yürüyərək hər yerdə sehr göstərib, yeməyini təmin edirdi. Nəhayət, gəlib bir kəndə çıxdı. Xalq fəqir gəlməsini duyaraq ətrafına toplandı.
 
@@ -1250,7 +1250,7 @@ Ziyafət vaxtına qədər bu vəzifəni də görə biləcəyini hesablayıb, Alq
 
 Bəzi Atina filosof, şair və həkimləri burada idi. Ziyafət başlandı. Əlvan yeməklər bitdikdən sonra allahlara və milli qəhrəmanlara dua oxundu. Sonra qonaqların başına çiçək çələnglər taxılıb, içkiyə başlandı.
 
-İncə vazlarda şərablar gətirildi. Içəri əlində setar†gözəl bir qız girdi. Zərif paltarı bütün vücudunu əks etdirirdi. Bunu mütəaqib gözəl üzlü, qəvi əndamlı gənc bir oğlan da gəldi. Oğlanın əlində ney var idi.
+İncə vazlarda şərablar gətirildi. İçəri əlində setar†gözəl bir qız girdi. Zərif paltarı bütün vücudunu əks etdirirdi. Bunu mütəaqib gözəl üzlü, qəvi əndamlı gənc bir oğlan da gəldi. Oğlanın əlində ney var idi.
 
 Çalğı və rəqs başlandı. Şərab nəşəsi musiqi ahənginə qarışaraq gənc çalğıçıların ətrafında cazibəli bir hayilə təşkil etdi; qonaqlar Erosdan<sup>39</sup>ilham almağa başladılar. başladılar. Anakreon məst bir halda yanındakı Fedrə:
 
@@ -1334,7 +1334,7 @@ Hər halda Qızlar bulağında özünə həyat yoldaşı seçərkən zahiri göz
 
 Eşq sönmüş də olsa onu alovlandırmağa çalış. Çünki İnsanın xəyalı olmazsa, həyat məhsulsuz bir səhraya dönər.
 
-İnsan, iradəsinə malik olmaq qüvvəsindən məhrum bir xilqətdir. Iradən mühit şəraitinə toxunub əzilərsə, məyus olma, cəmiyyətə sarıl da, şəraiti dəyişməyə çalış. Fərdi acizliyi yalnız cəmiyyət təsviyə edə bilər. Cəmiyyət faydasını həmişə öz fərdi faydandan üstün tut!..
+İnsan, iradəsinə malik olmaq qüvvəsindən məhrum bir xilqətdir. İradən mühit şəraitinə toxunub əzilərsə, məyus olma, cəmiyyətə sarıl da, şəraiti dəyişməyə çalış. Fərdi acizliyi yalnız cəmiyyət təsviyə edə bilər. Cəmiyyət faydasını həmişə öz fərdi faydandan üstün tut!..
 
 Atamın bu məaldakı nəsihətlərini anam başını tərpətməklə təsdiq edirdi. Bacım isə yalnız gülümsəmə ilə iktifa edirdi.
 
@@ -1388,7 +1388,7 @@ Atamın nəsihətlərini dinləyib, doğrusu, dərk edə bilmirdim. Ürəyimə q
 
 <sup>19</sup> Surəti, əkizi.
 
-<sup>20</sup> Perserolis - Qədim Pars paytaxtı; Istəxr.
+<sup>20</sup> Perserolis - Qədim Pars paytaxtı; İstəxr.
 
 <sup>21</sup> Podnos
 

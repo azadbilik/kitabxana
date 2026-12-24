@@ -56,7 +56,7 @@ status: DRAFT
 
 **Güldəstə** (Salmana). Sənin adın Koroğludur?
 
-**Salman**. Yox, Salmandır. Mahmud dayı mənim adımı Koroğlu qoydu. Mən, kor İsrafil kişinin oğluyam. Amma bu ad mənim xoşuma gəldi. Istəyirəm elə bundan sonra hamı mənə Koroğlu desin.
+**Salman**. Yox, Salmandır. Mahmud dayı mənim adımı Koroğlu qoydu. Mən, kor İsrafil kişinin oğluyam. Amma bu ad mənim xoşuma gəldi. İstəyirəm elə bundan sonra hamı mənə Koroğlu desin.
 
 **Güldəstə**. Mən də Koroğlu deyim?
 
@@ -160,7 +160,7 @@ Dünyamalı, biri Şeyxalı, biri Rəhim, biri də İsrafil oğlu Salman, hamın
 
 **Mirzə Həsən**. Çıx buraya, mənim yanıma. Bu sənin birinci çıxışın olsun.
 
-**Salman** (çıxır çarpayının üstünə). Camaat! Sizin aranızda Molla Vəli kimi ara qarışdİranlar var. Hampaların uşaqları, həmçinin oğru, dələduzlar var ki, ara qarışdırıb, ciblərini doldurmağa çalışacaqlar. Ona görə kəndin sakitliyini gərək kəndin cavanları öhdələrinə götürsünlər.
+**Salman** (çıxır çarpayının üstünə). Camaat! Sizin aranızda Molla Vəli kimi ara qarışdiranlar var. Hampaların uşaqları, həmçinin oğru, dələduzlar var ki, ara qarışdırıb, ciblərini doldurmağa çalışacaqlar. Ona görə kəndin sakitliyini gərək kəndin cavanları öhdələrinə götürsünlər.
 
 **Bircavanoğlan**. Mən hamı kənd cavanları tərəfindən söz verirəm ki, kənddə necə ki lazımdır, rahat və farağatlıq gözləniləcək.
 

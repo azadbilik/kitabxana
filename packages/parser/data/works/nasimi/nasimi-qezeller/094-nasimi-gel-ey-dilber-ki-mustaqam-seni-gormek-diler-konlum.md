@@ -43,7 +43,7 @@ Ki, vəslinlə müdam olmaq dilər şamü-səhər könlüm.
 Gəl ara könlümün için, gör, ey can kim, fəraqından,
 Nə acı qüssələr yudar, nə ağular içər könlüm.
 
-Iki aləm mana sənsiz gərəkməz, olmasın hərgiz,
+İki aləm mana sənsiz gərəkməz, olmasın hərgiz,
 Cahanın hasili sənsən, anı sənsiz nedər könlüm?
 
 Saçın zəncirini məndən fələk çün çəkdi, ayırdı,
@@ -53,7 +53,7 @@ Xəyalı sevdigim yarın gözümdən gərçi ayrılmaz,
 Camalın pərdəsiz görmək dilər açıqbəsər könlüm.
 
 Əzəldə surəti-rəhman üzün şə’nində gördüm çün,
-Ilahi surətin daim bu mə’nidən sevər könlüm.
+İlahi surətin daim bu mə’nidən sevər könlüm.
 
 Nəsimi yarını verməz cahanın varına, andan
 Keç, ey də’vaçı nadan kim, degildir ol qədər könlüm.

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 **Mühərrlrlərimiz**
 
-Şeyx Hüseynİn görsə Mirxaniyan “Bəyanül-həqqi”ni,
+Şeyx Hüseynin görsə Mirxaniyan “Bəyanül-həqqi”ni,
 Dİno golmiş guşəmizdən qət edər dığdığını.
 Barəkallah, afərin, almaz belə şərhi-cəmii,
 Düşməni üskat üçün yazmiş qoçaq bir çox dəiil.
@@ -26,7 +26,7 @@ O da bir Nuşaferin yazmtş yaman gözdən iraq,
 Yazmayıb göstərmiyəydi xəlqə məzlum naməsin.
 Mir Kərim eylər təəssüf daim öz tefsırinə,
 Olmadt biçara məzhər bir kəsin teqdirinə.
-Ruhi-Sədİnİ edİb də kəndinə nifrin xan,
+Ruhi-Sədini edib də kəndinə nifrin xan,
 Yazdı bir bax cürətə Rahildə şərhi-Gülüstan.
 Ərseyi-şıranı seyr eylər baxm bir tülküyə,
 Seyyidi-Zərgər çevirdi “Bustan”i-türküyə.

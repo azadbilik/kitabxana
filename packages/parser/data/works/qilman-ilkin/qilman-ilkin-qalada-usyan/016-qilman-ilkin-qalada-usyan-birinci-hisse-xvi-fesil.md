@@ -54,7 +54,7 @@ Denşik əyilib yavaşcadan onun qulağına pıçıldadı:
 
 Qasse sivri çənəsini ovuşduraraq fikrə getdi.
 
-– Onda feldfebelin yanına get; soldatlar üçün göndərilmİŞ pullardan on manat sənə versin. Maaşda qaytararam.
+– Onda feldfebelin yanına get; soldatlar üçün göndərilmiş pullardan on manat sənə versin. Maaşda qaytararam.
 
 Kapitan Qasse bu sözləri nə qədər yavaşdan deməyə cəhd ctdisə də, sözlər nizamnamə oxumaqla olan Smimovun qulağından yayına bilmədi. Denşik otaqdan çıxdı. Qasse zabitlərin oturduqları stola yaxınlaşdı və təntənə ilə dedi:
 

@@ -22,16 +22,16 @@ Qoyma getsin qabağa milləti, qaytar ani,
 
 Gedəsən, kim yazacaqdır bizə “Əşqü həvəsi”,
 Milləti-qemzədənin kim olacaq dadi-rəsi?
-Sən ki getdin, dəxi şır-şır kəsilir, mən biləsİ,
+Sən ki getdin, dəxi şır-şır kəsilir, mən biləsi,
 Bir qədər səbr elə, bir ləhzə dayan, dur, getmə!
 
 Getmə, etsən də iradə, səni qoymaz tsa bək,
-Serf edİbdir sənə, həm jumalma çoxlu əmək,
+Serf edibdir sənə, həm jumalma çoxlu əmək,
 Sən ki getdin, ədəbiyyat bütün öldu demək,
 Bu günahi eləmə, vaxtı yubandır, getmə!
 
 Başma cəm elə “Həqqi” kimi lıer naxəlefı,
-Ağzına hər nə gəlir, yazsm, itirsİn kələfi,
+Ağzına hər nə gəlir, yazsm, itirsin kələfi,
 Çap ele birbəbir eşari-qüruni-sələfi,
 Sənə dikmiş hamı gözlər, nigarandır, getmə!
 
@@ -41,7 +41,7 @@ Sənə, Həqqile Müzeffər olacaq yari-rəfiq,
 Tök ətəkdən bu daşı, gör nə zamandır, getmə!
 
 Kaş ola beş dənə Qafqazda sənin tək şair,
-Elmdə, fəzlü kəmalatü hünərdə mahİr,
+Elmdə, fəzlü kəmalatü hünərdə mahir,
 Heyf, boşdur əlimiz, sən ki gəlibsən hazır,
 Qoyma cahil qala bu milləti, qandır, gctmə!
 
@@ -51,7 +51,7 @@ Heyf, sed heyf, o gözəl müntəxabata, o sözə,
 Qal bize sadə ibretləri andır, getmə
 
 Bu sözü məndən eşit, sanma zərafet edirəm,
-Sone məftunəm, o məcmueni sənsiz nedİrəm?
+Sone məftunəm, o məcmueni sənsiz nedirəm?
 Yazığm bizlərə gəlsin, demə, hökmən gedirəm,
 Getmə, Xürrəm, mən ölüm, az məni yandır, getmə!
 

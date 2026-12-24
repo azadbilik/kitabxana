@@ -20,7 +20,7 @@ Sök aləmi, yandır;
 Xəlqin nəzərin cəlb elə qurşağə, qəbayə,
 Məclubi-üyun ol;
 Hər hiyləvü bicliklə gir, əlbəttə, əbayə,
-Imanə sütun ol;
+İmanə sütun ol;
 Sə’y eylə ki, saqqal uzanıb üç çərək olsun,
 Papaq ona nisbət;
 Qurşaq da, bilirsən ki, on arşın gərək olsun,
@@ -29,9 +29,9 @@ Qoyma yerə təsbihini, əl çəkmə duadən,
 Övrad oxu daim;
 Məclisdə çəkib dut özünü, ol nücəbadən,
 Söz söylə mülayim;
-Iştə geyinib məzhəbi, imanı büründün,
+İştə geyinib məzhəbi, imanı büründün,
 Pək möhtərəm oldun;
-Indi nəzəri-xəlqdə sən pak göründün,
+İndi nəzəri-xəlqdə sən pak göründün,
 Əhli-kərəm oldun;
 Başdan-ayağa əmnü əman oldu vücudun,
 Zöhd ilə bitişdin;

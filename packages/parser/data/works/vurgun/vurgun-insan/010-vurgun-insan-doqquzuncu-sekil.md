@@ -353,7 +353,7 @@ Nolar, çulu cırıq kəndliyəm mən də,
 **Eldar**
 
 Binələri çadır-çadır,
-Çox gəzmİŞəm özüm, dağlar.
+Çox gəzmişəm özüm, dağlar.
 Qüdrətini sizdən aldı
 Mənim sazım, sözüm, dağlar!
 Qayaları baş-başadır,

@@ -49,11 +49,11 @@ Döyüşlərdə çox ərəndən qabaqdır,
 
 Uğureldən aldı qırxmin yaraqlı,
 Dörd təkərli, önü tuncdan tutaqlı,
-Iki min də qoçaq, əli çomaqlı,
+İki min də qoçaq, əli çomaqlı,
 On min kişi Çinel – Minel sayaqlı,
 Əl çatmazdır ölkə böyük olanda.
 
-Iki dağcıq arasında durdular,
+İki dağcıq arasında durdular,
 Çox alaçıq, çoxlu evcik qurdular,
 Dörd bir yanda qazıb qazma vurdular,
 Əl çatmazdır ölkə böyük olanda.

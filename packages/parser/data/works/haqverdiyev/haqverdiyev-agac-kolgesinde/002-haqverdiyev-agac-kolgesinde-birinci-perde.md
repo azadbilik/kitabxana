@@ -30,7 +30,7 @@ status: DRAFT
 
 **Birincikəndli**. Ağa, çörəyimiz qurtarıb, bir az arpaya gəlmişik. Özün bilirsən, biçin vaxtına bir şey qalmayıb, xırman vaxtı gətirib verərik.
 
-**Mustafabəy**. Budur... Iki aydan sonra arpa döyəcəksiniz. İndi acından ölürsünüz. Nə qədər arpa lazımdır?
+**Mustafabəy**. Budur... İki aydan sonra arpa döyəcəksiniz. İndi acından ölürsünüz. Nə qədər arpa lazımdır?
 
 **Birincikəndli**. Adama yarım çuval olsa, bəsdir.
 
@@ -62,9 +62,9 @@ status: DRAFT
 
 **Mirzə Kərim**. Yalan-palandan sonra sənə söylərəm. Ancaq, bəy, yaxşı iş görmürsünüz. İndi bu saat Cəfərin oğlu gəlmişdi yanıma, deyir, bəy atamı o qədər döyübdür ki, atam ölür. Bəy, doğrusu, belə işlərin axırı xeyir olmaz.
 
-**Mustafabəy**. Mirzə Kərim, bu kəndin içində bircə ağıllı adam sənsən. Sən də bu cür danışanda mən təəccüb edirəm. Mən xərc çəkmişəm, pul tökmüşəm, qat-qat qabıq qoyub, kəhriz çıxartmışam. Camaatdan mən suyu müzayiqə etmirəm, gəlsinlər aparsınlar. Amma qaydası ilə, Allah buyuran yolla. Nəinki oğurluqla. Sən də, eşidirəm, camaata nəsihət etməkdən, onları başına yığıb hamısını da xarab eləyirsən. Budur, camaat tamam itaətdən çıxıb. Camaatı yığıb onlara qəzet oxuyursan, nə bilim, Rusiyədə bəyləri güllə qabağına qoyurlar, mülklərini alıb camaata verirlər, daha nə qayırırlar bilmirəm. Axır bunlar nəyə lazımdır? Nə qədər ki sən bu kəndə gəlməmişdin, camaat bundan yumşaq idi. İndi uşağı da dİndirmək olmur.
+**Mustafabəy**. Mirzə Kərim, bu kəndin içində bircə ağıllı adam sənsən. Sən də bu cür danışanda mən təəccüb edirəm. Mən xərc çəkmişəm, pul tökmüşəm, qat-qat qabıq qoyub, kəhriz çıxartmışam. Camaatdan mən suyu müzayiqə etmirəm, gəlsinlər aparsınlar. Amma qaydası ilə, Allah buyuran yolla. Nəinki oğurluqla. Sən də, eşidirəm, camaata nəsihət etməkdən, onları başına yığıb hamısını da xarab eləyirsən. Budur, camaat tamam itaətdən çıxıb. Camaatı yığıb onlara qəzet oxuyursan, nə bilim, Rusiyədə bəyləri güllə qabağına qoyurlar, mülklərini alıb camaata verirlər, daha nə qayırırlar bilmirəm. Axır bunlar nəyə lazımdır? Nə qədər ki sən bu kəndə gəlməmişdin, camaat bundan yumşaq idi. İndi uşağı da dindirmək olmur.
 
-**Mirzə Kərim**. Bəy, camaatın müəllimi mən deyiləm, vaxt özü müəllimdir, zəmanə özü müəllİmdir. Qaranlıqda qalanların, işıq arzusunda, əsarətdə, zindanda qalanların azadəlik arzusunda olmaları təbiidir. Dörd ətrafı işıq tutan zaman qapıları basıb camaatı işıqdan məhrum etməyin nəticəsi bu olar ki, təqazayi-vaxt o qapını açar və bağlayanı cəzasına yetirər. Bağışlayın, bəy, söhbət düşübdür, danışıram. Odur, Cəfər kişinin boğazına ip salıb sürütdüyübsən və özünü də o qədər döydürübsən ki, İndiyədək özünə gəlməyib. Bunun adını nə qoymaq olar? Məgər İndi xan əsridir? Camaatın ayağı Tiflisdə, Bakıda, Gəncədə. Hamısının gözləri açılıb, hamısı ayılıblar. Naçalniklərə, pristavlara, yasavula bel bağlamaq olmaz. Camaat qisası sel tək axarsa, onun qabağını almaq çətin olar. Siz İndi buyurdunuz ki, pul qoyub kəhriz çıxartmışam. Haradandır o pul? O pul rəiyyətlərin əziyyətinin nəticəsi
+**Mirzə Kərim**. Bəy, camaatın müəllimi mən deyiləm, vaxt özü müəllimdir, zəmanə özü müəllimdir. Qaranlıqda qalanların, işıq arzusunda, əsarətdə, zindanda qalanların azadəlik arzusunda olmaları təbiidir. Dörd ətrafı işıq tutan zaman qapıları basıb camaatı işıqdan məhrum etməyin nəticəsi bu olar ki, təqazayi-vaxt o qapını açar və bağlayanı cəzasına yetirər. Bağışlayın, bəy, söhbət düşübdür, danışıram. Odur, Cəfər kişinin boğazına ip salıb sürütdüyübsən və özünü də o qədər döydürübsən ki, İndiyədək özünə gəlməyib. Bunun adını nə qoymaq olar? Məgər İndi xan əsridir? Camaatın ayağı Tiflisdə, Bakıda, Gəncədə. Hamısının gözləri açılıb, hamısı ayılıblar. Naçalniklərə, pristavlara, yasavula bel bağlamaq olmaz. Camaat qisası sel tək axarsa, onun qabağını almaq çətin olar. Siz İndi buyurdunuz ki, pul qoyub kəhriz çıxartmışam. Haradandır o pul? O pul rəiyyətlərin əziyyətinin nəticəsi
 
 deyilmi? Buyurursunuz qat-qat qabıq qoymuşam. Xeyr, yalandır. Siz qabıq qoymamışsınız. O qabığı bu fəqir camaat qoyub. Siz ancaq fəhlənin başının üstünü zalım kimi kəsdirib, tamaşa eləyibsiniz. Kəhrizi çıxaran fəhlədir. Bunlar keçəndən sonra Cəfər kişi su oğurlayıb. Sənin oğlun ona suyu bir gecəlik satıb, pulunu alıb şəhərə kefə gedib. Bunu mən təhqiq etmişəm.
 
@@ -102,7 +102,7 @@ deyilmi? Buyurursunuz qat-qat qabıq qoymuşam. Xeyr, yalandır. Siz qabıq qoym
 
 **Mustafabəy**. Mən gərək bunların nəfəsini kəsim ki, ağılları başlarına gəlsin.
 
-**Ocaqverdi**. Mirzə Kərim, heç bir söz lazım deyil. Belə dövlətli bəy istəyən yerdə, mən çulucırıq verəcəyəm. Istər iyirmi dörd manat olmasın, yüz iyirmi dörd manat olsun. Bəy, sabah pulun çatar. Bir günün də müamiləsini gələrsən üstünə, hər nə qədər edərsə, alarsan. Mən kasıb babayam, budur, arpa aparıram, çörək eləyib yeyəcəyəm. Amma sənə plov lazımdır, üstündə yağlı əmlik əti olsun.
+**Ocaqverdi**. Mirzə Kərim, heç bir söz lazım deyil. Belə dövlətli bəy istəyən yerdə, mən çulucırıq verəcəyəm. İstər iyirmi dörd manat olmasın, yüz iyirmi dörd manat olsun. Bəy, sabah pulun çatar. Bir günün də müamiləsini gələrsən üstünə, hər nə qədər edərsə, alarsan. Mən kasıb babayam, budur, arpa aparıram, çörək eləyib yeyəcəyəm. Amma sənə plov lazımdır, üstündə yağlı əmlik əti olsun.
 
 **Mustafabəy** (hirsli). Di, sürün get. Gözünə girsin iyirmi dörd manat.
 
@@ -110,7 +110,7 @@ deyilmi? Buyurursunuz qat-qat qabıq qoymuşam. Xeyr, yalandır. Siz qabıq qoym
 
 *Camaat, dallarında torba, keçirlər.*
 
-**Mustafabəy**. Bihəya oğlu bihəyanın danışığına bax! Mirzə Kərim, bunlar hamısı sənin kələyİndir.
+**Mustafabəy**. Bihəya oğlu bihəyanın danışığına bax! Mirzə Kərim, bunlar hamısı sənin kələyindir.
 
 **Mirzə Kərim**. Xeyr, bəy, ciyər yananda nəfəs əvəzinə alov çıxar.
 

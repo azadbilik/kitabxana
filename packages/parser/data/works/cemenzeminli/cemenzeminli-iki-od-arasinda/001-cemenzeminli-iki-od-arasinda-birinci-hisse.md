@@ -22,7 +22,7 @@ status: DRAFT
 **
 
 *“Birincisi, Vaqif təxəllüslü mərhum Axund Molla Pənahdır ki, tədbirli və kamallı məşhur vəzir idi*
-*və Iranda, Rumda olduqca şöhrət tapmışdır. Onun türkcə yazdığı aşiqanə şeirləri indi də dillərdə*
+*və İranda, Rumda olduqca şöhrət tapmışdır. Onun türkcə yazdığı aşiqanə şeirləri indi də dillərdə*
 *əzbərdir”.*
 
 *Mirzə Camal*
@@ -36,7 +36,7 @@ Dan yeri sökülürdü. Bağrıqanın<sup>1</sup>arxasından başlayaraq göyün
 
 Bir şaqqıltı eşidildi: sarayın darvazası açıldı, orada qaraltılar səyrişdi, cəsarətsiz qırıq səslər gəldi. Çox çəkmədi ki, bir neçə adam içəridən dışarıya doğru səpildi, arxadan atlılar görünməyə başladı. Ci-
 
-*Iki od arasında” romanının bu nəşrində 1968, 1976, 1986, 2002-ci il nəşrləri əsərin əlyazması ilə tutuşdurulmuş, ideoloji-siyasi mülahizələrə görə əvvəlki nəşrlərdə yol verilmiş “təmizləmələr”, dəyişmələr aradan qaldırılmış və ixtisarlar bərpa edilmişdir (Red.).*
+*İki od arasında” romanının bu nəşrində 1968, 1976, 1986, 2002-ci il nəşrləri əsərin əlyazması ilə tutuşdurulmuş, ideoloji-siyasi mülahizələrə görə əvvəlki nəşrlərdə yol verilmiş “təmizləmələr”, dəyişmələr aradan qaldırılmış və ixtisarlar bərpa edilmişdir (Red.).*
 
 lovdarlar atların başından yapışıb, aramla yürüyür, nökərlər, zinpuşçular, məaflar<sup>2</sup> onları izləyirdilər. Qafilə bir az irəliləyib sağ tərəfə, qala qapısına doğru döndü. Bir-iki nökər yüyürərək şəhər qapısı keşikçilərinə xəbərə getdi. Dəmir qapıların sanballı qıfılları zırınqıltı ilə açıldı, ağır mandallar cəftələrdən çıxarıldı, bir dəqiqədə qapılar taybatay açıldı, qaranlıq tağlara gün çıxandan qızartdaq şəfəqlər düşdü. Qapının səkilərində bir sıra keşikçi durub, əllərini döşlərinə qoyaraq intizarla qafiləni gözləyirdi. Bunların içərisində yapıncılı ləzgi və qumuq, Cavanşir elinə mənsub sallaq bığlı, qolsuz kürklü atıcılar var idi. Qılınc və xəncərlərin gümüş qəbzələri, tüfənglərin bəndləri sönük parıltı saçırdı.
 
@@ -48,7 +48,7 @@ Qafilə yanaşdı. Keşikçilər artıq ikiqat olmuşdular, gözləri yerdən ba
 
 Qafilə qala qapısını çoxdan tərk etmişdi, lakin hələ də ikiqat qalmış keşikçilər razılıq etməkdə idilər.
 
-Yavaş-yavaş işıqlanırdı. Göydə bir bulud parçası belə yox idi; şərq tərəf kəsilmiş qarpız kimi qızarırdı. Indiyə qədər davam edən sükutu Şahnisə xanım pozdu; sol tərəfində atda gedən qızı Kiçikbəyimə dönərək:
+Yavaş-yavaş işıqlanırdı. Göydə bir bulud parçası belə yox idi; şərq tərəf kəsilmiş qarpız kimi qızarırdı. İndiyə qədər davam edən sükutu Şahnisə xanım pozdu; sol tərəfində atda gedən qızı Kiçikbəyimə dönərək:
 
 – Ay qara qız, – dedi, – deyəsən yorğunsan, bənizin qaçıb... Axşam sənə dedim ki, az oyna, az atıl-düş. Qulaq asmadın.
 
@@ -106,7 +106,7 @@ Kənizlər atdan düşüb Şahnisə xanımın qılçalarından yapışmışdıla
 
 Kiçikbəyim də atı cilovdara verib, Məmməd bəylə öndə yürüyür və kəsmə yollarla qayalardan sürüşərək aşağıya enirdi.
 
-Məmməd bəy on iki-on üç yaşında ala gözlü, qumral saçlı, geniş kökslü, şümal bir oğlandı. İbrahim xanın qardaşı Mehralı bəyin oğlu idi. İbrahim xan Irana zaval aparıldıqda Pənah xan qoşun çəkib Fətəli xanın dalınca getmişdi. Iran dövlətinin vəkili Kərim xan Zənd Pənah xan ilə birləşib Fətəli xanı basmış və İbrahim xanı əsarətdən qurtarmışdı.
+Məmməd bəy on iki-on üç yaşında ala gözlü, qumral saçlı, geniş kökslü, şümal bir oğlandı. İbrahim xanın qardaşı Mehralı bəyin oğlu idi. İbrahim xan İrana zaval aparıldıqda Pənah xan qoşun çəkib Fətəli xanın dalınca getmişdi. İran dövlətinin vəkili Kərim xan Zənd Pənah xan ilə birləşib Fətəli xanı basmış və İbrahim xanı əsarətdən qurtarmışdı.
 
 O aralıq Kərim xan fərman göndərib Mehralı bəyi Qarabağ xanı təyin etmişdi. Pənah xanı isə təcrübəli müşavir adı ilə Şiraza zaval aparmışdı.
 
@@ -116,7 +116,7 @@ Mehralı bəylə arasında səltənət davası düşür. İbrahim xan qaynı Ava
 
 Mehralı bəy isə qaçıb Quba xanına sığınmışdı. Oğlu Məmməd bəy atasının sarayında tərbiyə alıb böyüyürdü. İgid, kəskin təbiətli bir gənc idi. Kiçikbəyim ondan beş-altı yaş böyük də olsa, bir-biri ilə yoldaşcasına keçinir və igidlik meydanında bir-birindən geri qalmırdılar. Kiçikbəyim ana tərəfdən Şahsevənli Bədir xanın nəvəsi olduğu üçün, ana elinin bir çox xassələrini daşıyırdı: at minib cıdıra çıxmaq, tüfəng atmaq, qılınc oynatmaq onun üçün təbii bir ehtiyac kimi idi. Günün müəyyən hissəsini şəhərin ətrafını dolaşardı və həmişə də zavallı Şahnisə xanımı və lələsi Babanı özü ilə getməyə məcbur edərdi. Bu günkü bu seyr də onun nazı üçün yapılırdı: novruz münasibətilə axar su üstündən atılıb, çilləsini kəsdirəcəkdi.
 
-Çayın şırıltısı get-gedə daha aydın eşidilmədə idi. Nəhayət, iri qayaların və kolların arasından çayın özü də görünməyə başladı. İki dağın arasından çıxıb, yuvarlaq daşlara toxunaraq gurultu və nərilti ilə axırdı. Suyu hələ az idi. Dağlarda qar əriyəndə və yaz yağışları başlayanda bu dayaz çay ağzı köpüklü bir əjdahaya dönüb, bütün ətrafını xəşin pəncələrilə qaplayır, qayaları qoparır, iri ağacları kökündən çıxarır və igid tüfəngini oynadan kimi pəncəsində oynadır. Ah, bu çay coşarkən nə qanlar eləməmişdi! Indi qış onu gücdən salmışdı, nəriltisi belə cansız və ruhsuzdu.
+Çayın şırıltısı get-gedə daha aydın eşidilmədə idi. Nəhayət, iri qayaların və kolların arasından çayın özü də görünməyə başladı. İki dağın arasından çıxıb, yuvarlaq daşlara toxunaraq gurultu və nərilti ilə axırdı. Suyu hələ az idi. Dağlarda qar əriyəndə və yaz yağışları başlayanda bu dayaz çay ağzı köpüklü bir əjdahaya dönüb, bütün ətrafını xəşin pəncələrilə qaplayır, qayaları qoparır, iri ağacları kökündən çıxarır və igid tüfəngini oynadan kimi pəncəsində oynadır. Ah, bu çay coşarkən nə qanlar eləməmişdi! İndi qış onu gücdən salmışdı, nəriltisi belə cansız və ruhsuzdu.
 
 Atlılar hələ dolamaları enməmiş Məmməd bəylə Kiçikbəyim çaya çatmışdılar. Beş-altı evlik erməni kəndinin içindən keçib, daş körpünün üstünə çıxdılar. Qarşıda sağ tərəfdə göylərə yüksəlmiş çılpaq qayanın başına günəş zəfəran rəngi çəkmişdi.
 
@@ -154,7 +154,7 @@ Tut ağacının altında zərif kaşan xalçaları salınmış, məxmər döşə
 
 Bu sözlərdən sonra qayçı ilə ipliyi kəsdi. Əlavə olaraq xanımın barmaqlarını iki dəfə də çatdı, eyni sözləri oxuyub kəsdi və sonra kəsilmiş iplikləri bir əli ilə qaldırıb xanımın başının üstündə tutdu və o biri əli ilə bürüncdən qayrılmış, üzərində dualar həkk olunmuş “qırx açar camı” ilə bulaqdan bir az su götürüb iplik qırıntılarının üstündən axıtdı. Su xanımın başından aşağı süzələnərək onu bütün dərdlərini yuyub apardı. Dayə Kiçikbəyimin də çilləsini kəsdi, ona xoşbəxtlik dilədi, sonra südü ilə bəsləmiş olduğu bəyimin incə əllərini dodaqlarına basıb öpdükdə gözləri yaşardı...
 
-Günəşin zəfəranı işığı yavaş-yavaş qayanın yuxarılarından aşağa enir və endikcə də əvvəlki rəngini itirirdi. Indi çayın və çaydan dəyirmanlara ayrılan arxların kənarları əlvan geyimli qız-gəlinlərlə dolmuşdu.
+Günəşin zəfəranı işığı yavaş-yavaş qayanın yuxarılarından aşağa enir və endikcə də əvvəlki rəngini itirirdi. İndi çayın və çaydan dəyirmanlara ayrılan arxların kənarları əlvan geyimli qız-gəlinlərlə dolmuşdu.
 
 Xalq köhnə ildən qalma dərd və qəmlərini suya tökərək, axar su üstündən atlanır, çilləsini kəsdirirdi. Gülüşlər, seyhələr dağlara düşərək əks-səda doğururdu.
 
@@ -309,11 +309,11 @@ Yeni qonaqlar oturan kimi pişxidmət hazır oldu, bir dizini yerə qoyub çini 
 
 Vaqif ətirli Yəmən qəhvəsini içərək kallayını seyr edirdi. Otağı başdan-başa tutmuş, sumağı yerli, incə haşiyəli xalının ortasına ətrafı zəncirəli tirmə süfrə salınmış, üstünə qızıl və gümüş qablarda şirni, çərəz və şərbətlər düzülmüşdü; arasıra səməni otu, zərif güldanlarda bənövşə və novruz gülü, arandan göndərilmiş alça və şəftəli çiçəkləri qoyulmuşdu. Tam süfrənin üzərindən xas boya və zərlə işlənmiş tavandan büllurlarla parlayan bir çilçıraq asılmış, qəndillərinə sarı şamlar düzülmüşdü. Aşağı və yuxarı başda eyni şəkildə, yalnız bir az kiçik iki qəndil daha asılmışdı. Yan divarlardan birisində çargül<sup>17</sup> rəngin pəncərələr arasında zərli çərçivəli güzgülər vurulmuşdu; o birisində zərif naxışlı, əlvan qabartmalı taxçalar var idi. Taxçaların birində yaldızlı məlakə heykəlli bir firəng saatı, o birilərində sədəf işləməli incə mücrülər, yəhər-əsbablar, çini kasa və boşqablar və əlvan cildli
 
-qiymətli kitablar qoyulmuşdu. Taxtın arxası Kəşmir şalları, Iran xalıları altun və gümüşə tutulmuş silahlar: qalxan, qılınc, qəmə, zireh, dəbilqə, tüfəng və təklülələrlə bəzənmişdi. İran şahlarından, ətraf xanlıqlardan göndərilmiş bütün hədiyyələr buraya nəsb olunmuşdu.
+qiymətli kitablar qoyulmuşdu. Taxtın arxası Kəşmir şalları, İran xalıları altun və gümüşə tutulmuş silahlar: qalxan, qılınc, qəmə, zireh, dəbilqə, tüfəng və təklülələrlə bəzənmişdi. İran şahlarından, ətraf xanlıqlardan göndərilmiş bütün hədiyyələr buraya nəsb olunmuşdu.
 
-Xanlığın sülh və rifah içində yaşadığı bir zaman idi. Nadirin qanlı keşməkeşindən sonra Kərim xan Zənd Iranda asayişi bərpa etmişdi, hələlik oradan heç bir təhlükə gözlənmirdi. Nadirin Xorasana sürdürdüyü və İbrahim xanın mənsub olduğu Cavanşir, Otuz iki, Bəhmənli elləri çoxdan qayıdıb, Qarabağ torpağına, Kür ilə Araz arasındakı doğma yurdlarında yerləşmiş, əkin-biçini, maldarlıqla məşğul idilər.
+Xanlığın sülh və rifah içində yaşadığı bir zaman idi. Nadirin qanlı keşməkeşindən sonra Kərim xan Zənd İranda asayişi bərpa etmişdi, hələlik oradan heç bir təhlükə gözlənmirdi. Nadirin Xorasana sürdürdüyü və İbrahim xanın mənsub olduğu Cavanşir, Otuz iki, Bəhmənli elləri çoxdan qayıdıb, Qarabağ torpağına, Kür ilə Araz arasındakı doğma yurdlarında yerləşmiş, əkin-biçini, maldarlıqla məşğul idilər.
 
-Gürcüstan valisi İrakli<sup>18</sup>ilə dostluq davam edir; İrakli Qazax və Irəvanı idarə edirdi, İbrahim xanın isə hökmü Dağıstandan ta Təbrizə qədər yeriyirdi. Yalnız Quba hökmdarı Fətəli xan ona boyun əymək istəmir, Azərbaycanın şərq hissəsini – Bakını, Talışı öz nüfuzunda saxlayaraq, Qarabağa qarşı daimi bir düşmənçilik bəsləyirdi. Lakin Fətəli xan təhlükəsi İbrahim xan üçün əhəmiyyətli bir şey deyildi. Şişə qalası kimi ələ keçirilməsi qabil olmayan, uca barılar və bürclərlə əhatə olunan bir şəhərin hökmdarı Fətəli xandan qorxardımı? Bir işarəsi ilə Qaradağ,
+Gürcüstan valisi İrakli<sup>18</sup>ilə dostluq davam edir; İrakli Qazax və İrəvanı idarə edirdi, İbrahim xanın isə hökmü Dağıstandan ta Təbrizə qədər yeriyirdi. Yalnız Quba hökmdarı Fətəli xan ona boyun əymək istəmir, Azərbaycanın şərq hissəsini – Bakını, Talışı öz nüfuzunda saxlayaraq, Qarabağa qarşı daimi bir düşmənçilik bəsləyirdi. Lakin Fətəli xan təhlükəsi İbrahim xan üçün əhəmiyyətli bir şey deyildi. Şişə qalası kimi ələ keçirilməsi qabil olmayan, uca barılar və bürclərlə əhatə olunan bir şəhərin hökmdarı Fətəli xandan qorxardımı? Bir işarəsi ilə Qaradağ,
 
 Xoy, Naxçıvan, Şəki xanları köməyinə qoşulur; qaynı Ömər xan Avarıstandan on beş min igidlə tərpənir...
 
@@ -421,7 +421,7 @@ Bir az keçməmiş Baba at üstə gəlib çaparaq keçdi və keçərkən çaxmaq
 
 **5**
 
-Vaqif Qazağın Saatlı elindən idi. On səkkizinci əsrin əvvəllərində Qıraq Salahlı kəndində anadan olmuşdu. Atası qazaxlılar kimi əkin və heyvandarlıqla məşğul idi, lakin uzun illərdən bəri davam edən Osmanlı-İran müharibələri bu elin asayişini pozur, bütün əli silah tutanları sürükləyib götürürdü. Əvvəl Qazax Şəmsəddinlə bərabər Gəncə xanlığına daxil idi, sonra Gəncədə hökmdarlıq edən Ziyad uşaqları Nadirin iş başına gəlməsinə meyl göstərmədikləri üçün, Nadir Qazağı Gəncədən ayırıb Gürcüstan valiliyinə ilhaq etdi. Nadir şahın bütün səfərlərində Gürcüstan valisi Iraklı ilə bərabər qazaxlılar da iştirak etmiş və böyük igidlik göstərmişdilər. Lakin bu igidlik ağır qiymətə başa gəlirdi; xalq qırılır, ana yurdu viran qalırdı. Gürcüstana və Azərbaycana axın edən osmanlılar da bu torpaqları dəfələrlə tapdayıb keçmişdilər.
+Vaqif Qazağın Saatlı elindən idi. On səkkizinci əsrin əvvəllərində Qıraq Salahlı kəndində anadan olmuşdu. Atası qazaxlılar kimi əkin və heyvandarlıqla məşğul idi, lakin uzun illərdən bəri davam edən Osmanlı-İran müharibələri bu elin asayişini pozur, bütün əli silah tutanları sürükləyib götürürdü. Əvvəl Qazax Şəmsəddinlə bərabər Gəncə xanlığına daxil idi, sonra Gəncədə hökmdarlıq edən Ziyad uşaqları Nadirin iş başına gəlməsinə meyl göstərmədikləri üçün, Nadir Qazağı Gəncədən ayırıb Gürcüstan valiliyinə ilhaq etdi. Nadir şahın bütün səfərlərində Gürcüstan valisi İraklı ilə bərabər qazaxlılar da iştirak etmiş və böyük igidlik göstərmişdilər. Lakin bu igidlik ağır qiymətə başa gəlirdi; xalq qırılır, ana yurdu viran qalırdı. Gürcüstana və Azərbaycana axın edən osmanlılar da bu torpaqları dəfələrlə tapdayıb keçmişdilər.
 
 Təbiidir ki, xalq bu həyatdan təngə gəlmiş, çıxacaq yolu arayırdı. Qarabağ xanlığının təşkili və Şişənin 1754-də təsisi qazaxlılara bir ümid verdi. Böyük yollardan kənar dağ başında salınmış bir qala sayəsində sülhlə keçinmək istəyirdilər. Qazaxlıların Qarabağa köçməsi bu səbəblərdən irəli gəlirdi. Vaqif də Saatlı elinə mənsub olan on yeddi ailə ilə bərabər Şişəyə köçüb şəhərin Saatlı məhəlləsində yerləşmişdi.
 
@@ -601,7 +601,7 @@ Vaqif:
 
 – Əflatun musiqini ruha qida demişdir<sup>25</sup>...
 
-Musiqi dəstəsi çalğıya başladı. Vaqifin duyğuları dalğalanıb, məhzun və eyni zamanda nəşədən aşıb-daşan çöhrəsində ifadə olunmağa başladı. İncə qaşları qalxır. Gözləri süzülərək doyulmaz həyat həsrətləri saçırdı. Bu dəqiqələr o, nədənsə, şərq nağıllarındakı füsunkar şamı xatırladı. Könüldə dolaşan arzuları əmələ gətirmək üçün şamı yandırırsan, istədiyin o saat hasil olur. Indi o şam burada olaydı, sönük işığında cilvələnən sonaları, dadlı-ədalı dilbərləri seyr edəydi... Bakir xəndələr simlərin nalələrinə qarışaraq, yaralı qəlbdə əks-sədalar doğurur, ağ gərdənlərə sancılmış bənövşələr rayihəsilə damağı oxşayırdı.
+Musiqi dəstəsi çalğıya başladı. Vaqifin duyğuları dalğalanıb, məhzun və eyni zamanda nəşədən aşıb-daşan çöhrəsində ifadə olunmağa başladı. İncə qaşları qalxır. Gözləri süzülərək doyulmaz həyat həsrətləri saçırdı. Bu dəqiqələr o, nədənsə, şərq nağıllarındakı füsunkar şamı xatırladı. Könüldə dolaşan arzuları əmələ gətirmək üçün şamı yandırırsan, istədiyin o saat hasil olur. İndi o şam burada olaydı, sönük işığında cilvələnən sonaları, dadlı-ədalı dilbərləri seyr edəydi... Bakir xəndələr simlərin nalələrinə qarışaraq, yaralı qəlbdə əks-sədalar doğurur, ağ gərdənlərə sancılmış bənövşələr rayihəsilə damağı oxşayırdı.
 
 Musiqi və qadın meysiz, badəsiz də İnsan məst edir...
 
@@ -659,9 +659,9 @@ Ohan əsəbi bir halda:
 
 Ohan keşişin hirsindən dodaqları titrəyirdi. O susdu, lakin erməni rəhbərlərinin cinayətkar hərəkətlərini xatırladıqca odlanırdı. Ohan burunotusunu çəkib, bir az sakit olduqdan sonra erməni xalqına rəhbərlik etməyə qalxışanların tarixçəsini anlatdı. Bu tarixçə çox qanlı və ol-
 
-duqca məntiqsiz bir şey idi. Hələ XVII əsrin sonlarında “Oriy” adlı birisi macəra və zənginlik arxasınca qoşaraq özünü Avropaya salmış, uzun illər Italiyanı, Fransanı, Almaniyanı dolaşıb, cilddən-cildə girmişdi. XIV Luiyə xidmət edən kimi, Pfals qurfürstünə də yaxınlaşa bilmişdi; çeviklik və yaltaqlığı ilə bir müddətdə Vyana sarayına yaramışdı, rəcallara erməni üsyanı vədə verib, Karlovits sülh müahidəsini Vyananının faydasına olaraq çevirmək üçün rəsmi bir vəzifə ilə İstanbula belə getmişdi. Eyni zamanda Oriy Avropa ordularına sursat satıb, zəngin olmaq məqsədini də unutmamışdı. Macəra düşgünü Oriyə bu fəaliyyət az görünür. Bu dəfə o özünü Moskvaya birinci Petronun yanına verir. Böyük bir plan təqdim edir, qurfürstüna Şərqə gedib erməniləri qurtaracaq qoşununa yol istəyir. Buna razılıq göstərilməyir. Yenə erməni üsyanı vəd edilir; casusluq, bələdçilik kimi işlərə hazır olduğunu bildirir. Bu səfər ona Vartapet Minas adlı bir erməni ruhanisi də yoldaş çıxmışdı. Petronun Iran səfəri, Astrabad sahilində bir şəhər salmaq və Hindistana əl uzatmaq fikri vardı. Bu fikir onu çoxdan məşğul edir, lakin Osmanlı və Isveç dövlətləri ilə davam edən müharibə buna mane olurdu. Hər halda Oriy kimi Şərq dillərinə vaqif olan bir adamdan istifadə etmək Petronun cahangirliyinə əlverişli idi. Oriy bu vəziyyətdən lazımınca faydalandı: əvvəla, özünə miralaylıq rütbəsi verilməsini rica etdi; sonra İrana bir rəsmi heyət göndərilməsinə müvəffəq oldu. Petro şah Hüseynə bir məktub göndərib, İranda yaşayan ermənilərin vəziyyətinin yaxşılaşdırılmasını rica etdi. Bu, bəhanə idi. Əsl məsələ Iranı öyrənmək, onun maddi və mənəvi qüvvələrini bilmək, əsgərinin, qalalarının, yollarının vəziyyətinə bələd olmaq idi. Deməli, erməni xalqı bir sıra macəraçıların vasitəsilə atəşə soxulur, ortalıqda böyük imperialistlər məqsədlərinə çatırdılar.
+duqca məntiqsiz bir şey idi. Hələ XVII əsrin sonlarında “Oriy” adlı birisi macəra və zənginlik arxasınca qoşaraq özünü Avropaya salmış, uzun illər İtaliyanı, Fransanı, Almaniyanı dolaşıb, cilddən-cildə girmişdi. XIV Luiyə xidmət edən kimi, Pfals qurfürstünə də yaxınlaşa bilmişdi; çeviklik və yaltaqlığı ilə bir müddətdə Vyana sarayına yaramışdı, rəcallara erməni üsyanı vədə verib, Karlovits sülh müahidəsini Vyananının faydasına olaraq çevirmək üçün rəsmi bir vəzifə ilə İstanbula belə getmişdi. Eyni zamanda Oriy Avropa ordularına sursat satıb, zəngin olmaq məqsədini də unutmamışdı. Macəra düşgünü Oriyə bu fəaliyyət az görünür. Bu dəfə o özünü Moskvaya birinci Petronun yanına verir. Böyük bir plan təqdim edir, qurfürstüna Şərqə gedib erməniləri qurtaracaq qoşununa yol istəyir. Buna razılıq göstərilməyir. Yenə erməni üsyanı vəd edilir; casusluq, bələdçilik kimi işlərə hazır olduğunu bildirir. Bu səfər ona Vartapet Minas adlı bir erməni ruhanisi də yoldaş çıxmışdı. Petronun İran səfəri, Astrabad sahilində bir şəhər salmaq və Hindistana əl uzatmaq fikri vardı. Bu fikir onu çoxdan məşğul edir, lakin Osmanlı və İsveç dövlətləri ilə davam edən müharibə buna mane olurdu. Hər halda Oriy kimi Şərq dillərinə vaqif olan bir adamdan istifadə etmək Petronun cahangirliyinə əlverişli idi. Oriy bu vəziyyətdən lazımınca faydalandı: əvvəla, özünə miralaylıq rütbəsi verilməsini rica etdi; sonra İrana bir rəsmi heyət göndərilməsinə müvəffəq oldu. Petro şah Hüseynə bir məktub göndərib, İranda yaşayan ermənilərin vəziyyətinin yaxşılaşdırılmasını rica etdi. Bu, bəhanə idi. Əsl məsələ İranı öyrənmək, onun maddi və mənəvi qüvvələrini bilmək, əsgərinin, qalalarının, yollarının vəziyyətinə bələd olmaq idi. Deməli, erməni xalqı bir sıra macəraçıların vasitəsilə atəşə soxulur, ortalıqda böyük imperialistlər məqsədlərinə çatırdılar.
 
-Oriy heyəti Əjdərxan vasitəsilə İrana getdi, dönərkən Üçkilsəyə baş vurdu, erməni ruhanilərinə və məliklərinə dünyalarca vədə verib döndü. Petronu maraqlandıran məlumatlar alınmışdır, artıq İran səfərinə çıxmaq olardı. Petro bu səfəri yapdı və aldadılmış ermənilər də qonşuları ilə düşmənçilik edib, tamamilə çara bel bağladıqları yerdə, Petro Iranı və Qafqazı tərk edib çəkildi. Təbiidir ki, ermənilərin halı xarablaşdı, onlara qarşı böyük bir düşmənçilik vücuda gəldi...
+Oriy heyəti Əjdərxan vasitəsilə İrana getdi, dönərkən Üçkilsəyə baş vurdu, erməni ruhanilərinə və məliklərinə dünyalarca vədə verib döndü. Petronu maraqlandıran məlumatlar alınmışdır, artıq İran səfərinə çıxmaq olardı. Petro bu səfəri yapdı və aldadılmış ermənilər də qonşuları ilə düşmənçilik edib, tamamilə çara bel bağladıqları yerdə, Petro İranı və Qafqazı tərk edib çəkildi. Təbiidir ki, ermənilərin halı xarablaşdı, onlara qarşı böyük bir düşmənçilik vücuda gəldi...
 
 Uzaqdakıların xatirəsi üçün qonşularla düşmənçilik etmək təcrübəsi erməni xalqına baha oturmuşdu. Bunu Ohan gözəlcə bilir və heç vaxt xatirindən çıxarmayırdı. Hər dəfə erməni məsələsi danışılanda onun hirsindən dodaqları əsirdi.
 
@@ -793,7 +793,7 @@ Bir gün biçin vaxtı xanın sərkarı<sup>30</sup>kəndliləri topladı – el
 
 – Tanrı haqqı, gönünüzü soyduraram! – deyə təkrar bağırdı.
 
-Qolundan dartılanın biri də Səfər idi. Igidliyinə yaraşmayan bu hərəkətdən son dərəcə acıqlanıb:
+Qolundan dartılanın biri də Səfər idi. İgidliyinə yaraşmayan bu hərəkətdən son dərəcə acıqlanıb:
 
 – Yüzbaşı, – dedi, – sənin buğdana qalmamışıq. Bir az özünü yığışdır.
 
@@ -867,7 +867,7 @@ Kiçikbəyimə ərz etməli, o da atasının qulluğunda xahişmənd olsun. Ayr�
 
 Başını bir tərəfə əyib Vaqifi diqqətlə dinləyən Kazım razılıq elədi:
 
-– Başına dönüm, axund, məni dardan qurtararsan. Amma elə olmasın ki, xanın qəzəbinə tuş gəlim. Bilirsən, ilan vuran ala çatıdan qorxar, dəfələrlə tökülüb-dağılmışam. Indi Allahın mərhəməti və xanın sayəsində təzə-təzə uyuşub balalarımın ruzusunu çıxarıram. Bilmirəm, qismət bu Səfəri hardan gətirib çıxartdı. Deyir: Keçi can qeydindədir, qəssab da piy axtarır.
+– Başına dönüm, axund, məni dardan qurtararsan. Amma elə olmasın ki, xanın qəzəbinə tuş gəlim. Bilirsən, ilan vuran ala çatıdan qorxar, dəfələrlə tökülüb-dağılmışam. İndi Allahın mərhəməti və xanın sayəsində təzə-təzə uyuşub balalarımın ruzusunu çıxarıram. Bilmirəm, qismət bu Səfəri hardan gətirib çıxartdı. Deyir: Keçi can qeydindədir, qəssab da piy axtarır.
 
 Vaqif:
 
@@ -951,7 +951,7 @@ Kiçikbəyim utanıb, daha da qızardı və əlini Vaqifin əlindən qoparıb, q
 
 – Dağ keçisidir! Dağ keçisi! – deyə gülümsədi.
 
-Vaqif gələndə hava qaralmışdı. Indi göy birdən gurladı, şimşək çaxıb, əyri-üyrü parlaq xətlərlə buludu qılınc kimi kəsdi, gurultudan dağlar titrədi. Şahnisə xanım kəlmeyi-şəhadət deyə-deyə qaravaşı çağırdı.
+Vaqif gələndə hava qaralmışdı. İndi göy birdən gurladı, şimşək çaxıb, əyri-üyrü parlaq xətlərlə buludu qılınc kimi kəsdi, gurultudan dağlar titrədi. Şahnisə xanım kəlmeyi-şəhadət deyə-deyə qaravaşı çağırdı.
 
 Qaravaş həmən hazır oldu, pəncərənin millərini çıxarıb, aşağı endirdi. Otaq daha da qaranlıq oldu. Artıq yağış başlamışdı, qorxunc bir gurultu ilə pəncərəni qamçılayır, suyu içəri sıçradırdı. Qaravaş şam yandırıb gətirdi. Bir də göy hiddətlə gurladı, xanım yerindən dik atılaraq:
 
@@ -983,7 +983,7 @@ Vaqif düşündü:
 
 – Məncə, – dedi, – xanzadə qoşmaq lazım deyil. Kim bilir, nə ola bilər. Sabah Kərim xan başını yerə qoydu, yenə ölkə qarışacaq, hər şəhərdə bir xan baş qaldıracaq. Xanzadəni Tehrandan zaval apara bilərlər.
 
-Onda gərək Irandan nə əmr gəlsə, boyun əyək... xanlığa faydalı, ya qeyri faydalı.
+Onda gərək İrandan nə əmr gəlsə, boyun əyək... xanlığa faydalı, ya qeyri faydalı.
 
 Şahnisə xanım qorxulu sifətlə:
 
@@ -1079,9 +1079,9 @@ Məmməd bəy ayılarkən yanındakı Bəyimi göz yaşları axıdan gördü.
 
 Şaşdı. Ona həm acıyır, həm də bu göz yaşlarına qarşı nə cür davranacağını bilməyirdi.
 
-Kiçikbəyim doyunca ağlayıb kiridi. Incə, ipək dəsmalı ilə gözlərinin yaşını silib, yaş dəsmalı Məmməd bəyə uzatdı:
+Kiçikbəyim doyunca ağlayıb kiridi. İncə, ipək dəsmalı ilə gözlərinin yaşını silib, yaş dəsmalı Məmməd bəyə uzatdı:
 
-– Al, bunu saxla, mən yadına düşəndə onu bağrına basıb mənim iyimi alarsan... Indi dur get, mən də üzümü yuyub gəlirəm.
+– Al, bunu saxla, mən yadına düşəndə onu bağrına basıb mənim iyimi alarsan... İndi dur get, mən də üzümü yuyub gəlirəm.
 
 Məmməd bəy haman ayağa durdu və getmək istədikdə Bəyim onu dayandırdı:
 
@@ -1200,7 +1200,7 @@ Sonra də aşıq məclisi başlandı. Gülablı və Abdal aşıqları sədəfə 
 
 Onun qəlbində qəribə duyğular oyandı. Musiqi ona böyük olmaq, qəvi olmaq arzusu bağışlayırdı. Eyni zamanda başqa bir duyğu dalğalanaraq bu qəviliyi qırır, yerində acı, sönük bir kölgə qalırdı. Belə dəqiqələrdə Bəyim qalxıb oturduğu vəziyyəti dəyişir və köks ötürürdü.
 
-Oyunlar Bəyimi qismən bu kədərli vəziyyətdən qurtardı; oynaq “Uzundərə”, “Rəng”, “Innabı”, “Tərəkəmə”, “Ağabala rizayisi” kimi havalar məclisə bir nəşə gətirdi. Qarabağ gözəlləri oyuna girişdilər.
+Oyunlar Bəyimi qismən bu kədərli vəziyyətdən qurtardı; oynaq “Uzundərə”, “Rəng”, “İnnabı”, “Tərəkəmə”, “Ağabala rizayisi” kimi havalar məclisə bir nəşə gətirdi. Qarabağ gözəlləri oyuna girişdilər.
 
 Üstünə inci düzülmüş məxmər başmaqlar zərif xalıların üstündə quş kimi səkməyə başladı. Süzülən qara gözlər, incə hərəkətli ağ biləklər, nazlı barmaqlar hər kəsin nəzərini özünə cəlb etmədə idi. Bu nəfis rəqslərdə nə qədər gözəllik, nə qədər bakir hiss ifadələri vardı. Bir qız rəqsi bitirdikdə, o birisi onu əvəz edirdi, biri-birindən gözəl, biri-birindən cazibəli idi; hərəsinin də başqa bir əda, başqa bir oynayışı vardı.
 
@@ -1310,7 +1310,7 @@ Allahqulu istehza ilə:
 
 İbrahim xanın itaətindən çıxa! Bir qurd yolla keçirdi, gördü dağın başında bir quzu durub. Quzu qurdu görəcəyin ona söyməyə başladı.
 
-Qurd quzuya baxdı, baxdı, sonra dedi: “Ay quzu, bu cürət sənin deyil, o dalını dayadığın dağındır”. Indi, usta Allahqulu, Məmməd xan da belədir, dalında Quba xanı Fətəli durmuşdur. Fətəli durmasaydı, bu qələti eləməzdi. Məmməd xan bir daşdı, onu İbrahim xanın ayağının altına itələyib salan var...
+Qurd quzuya baxdı, baxdı, sonra dedi: “Ay quzu, bu cürət sənin deyil, o dalını dayadığın dağındır”. İndi, usta Allahqulu, Məmməd xan da belədir, dalında Quba xanı Fətəli durmuşdur. Fətəli durmasaydı, bu qələti eləməzdi. Məmməd xan bir daşdı, onu İbrahim xanın ayağının altına itələyib salan var...
 
 Qoşun dəstə-dəstə, pərakəndə bir halda gəlib keçirdi. Kiminin piltəli, kiminin çaxmaqlı tüfəngi vardı. Bir çoxları qədim geyimdə: qalxan, qılınclı və zirehli idi. Nizə, toppuz, mızraq və dəbilqələr günəşdə parıldayırdı. Zəmburək<sup>32</sup>bir neçə dəvə keçdi...
 
@@ -1320,7 +1320,7 @@ Allahqulu başını ehtiyatla tərpədə-tərpədə, yavaşca:
 
 Davaların hər üzünü görmüş Kazım istehzalı bir təbəssümlə:
 
-– Usta, bunlar yal davasıdır. Molla Nəsrəddin yatmışdı, gördü artırmada səsküy qopdu. Molla yorğanına bürünüb artırmaya çıxan kimi səs-küy kəsildi. Qayıtdı gəldi. Yorğanı yox idi. Arvadı soruşdu ki, a molla, o nə səs-küy idi? Dedi: arvad, bütün səs-küy mənim yorğanımın başında imiş: aldılar, dincəldilər... Indi, usta, dünyanın qilü-qalı yorğan üstədir. Indiyə qədər Gəncə İrakli xan ilə İbrahim xana bac verirdi.
+– Usta, bunlar yal davasıdır. Molla Nəsrəddin yatmışdı, gördü artırmada səsküy qopdu. Molla yorğanına bürünüb artırmaya çıxan kimi səs-küy kəsildi. Qayıtdı gəldi. Yorğanı yox idi. Arvadı soruşdu ki, a molla, o nə səs-küy idi? Dedi: arvad, bütün səs-küy mənim yorğanımın başında imiş: aldılar, dincəldilər... İndi, usta, dünyanın qilü-qalı yorğan üstədir. İndiyə qədər Gəncə İrakli xan ilə İbrahim xana bac verirdi.
 
 *İndi Məmməd xan şabalıda dönüb, yağ vermir...*
 *Qoşun keçib getdi, arxasınca da bir sürü uşaq və gözü yaşlı qadın toz qopararaq*
@@ -1380,7 +1380,7 @@ Bu əsnada ehmal ayaq səsi gəldi. Xəyala dalmış Səfər bu səsə əhəmiyy
 
 Lakin yaxınlaşan tappıltı onun qulaqlarını ayıltdı – kim isə alaçığa yaxınlaşırdı. Səfər gözünün ucu ilə qaranlığı seyr etdi. Bir adam gəlib, alaçığın yanında dayandı, ətrafa diqqətlə baxıb əyildi, yerdə nə isə axtarıb, özünə tərəf çəkməyə başladı. İçəridən boğunuq bir səs gəldi, acı bir fəryad duyuldu. Səfər cəld əlini mütəkkənin altına uzadıb, xəncərini götürdü və yatağından qaplan kimi sıçradı, onun bağırtısı
 
-ildırım kimi şaqqıldadı. Alaçığın yanındakı adam toz kimi sovrularaq qaranlıqda itdi. Səfər onu təqib eləmədi, qulağını alaçığın çətənlərinə söykəyib dinlədi. Içəridən hirsli səslər eşidilirdi. Miraxurun boğunuq səsi yavaş-yavaş aydınlaşırdı: o, arvadını hədələyir, məzəmmət edirdi. Incə, qumrov kimi cingildəyən qadın səsi isə ona hücum edir, töhmətləndirirdi...
+ildırım kimi şaqqıldadı. Alaçığın yanındakı adam toz kimi sovrularaq qaranlıqda itdi. Səfər onu təqib eləmədi, qulağını alaçığın çətənlərinə söykəyib dinlədi. İçəridən hirsli səslər eşidilirdi. Miraxurun boğunuq səsi yavaş-yavaş aydınlaşırdı: o, arvadını hədələyir, məzəmmət edirdi. İncə, qumrov kimi cingildəyən qadın səsi isə ona hücum edir, töhmətləndirirdi...
 
 Səfər gəlib yatağına uzandı. Bir-iki dəqiqədən sonra Miraxur içəridən çıxıb gəldi, mütəkkəsinə söykənmiş Səfərə tərəf əyilərək yavaşca:
 
@@ -1518,7 +1518,7 @@ Vaqif yüsur təsbehini aramla çevirərək:
 
 Qarabağ və Şirvan əhalisini sürüb Xorasana aparmadımı? Nə qədər adam tələf oldu...
 
-Araya sükut çökdü. Ikisi də yaxın keçmişdəki acı hadisələrin xatirəsinə daldı...Vuruşmalar, qan, yanğın. Aclıq, vəba... Fəlakətin həddihüdudu yox idi...
+Araya sükut çökdü. İkisi də yaxın keçmişdəki acı hadisələrin xatirəsinə daldı...Vuruşmalar, qan, yanğın. Aclıq, vəba... Fəlakətin həddihüdudu yox idi...
 
 İbrahim xan qalxıb, təkrar bardaş qurdu, ipək püştəni sol dirsəyinin altına çəkib söykəndi:
 
@@ -1745,9 +1745,9 @@ Al yaşıla bürünmüş Mədinə əlvan xalılar, pərdələr, rəflərdəki al
 
 Vaqifin İbrahim xanla məşvərət zamanı dediyi sözlər doğrulmaqda idi. Kərim xan Zəndin ölümündən sonra İranın hər tərəfindən dikələn xanlar taxt-səltənət üstə qan tökməyə başlamışdılar. Bunların içində ən qüvvətliləri Cəlayir türklərinə mənsub Qacar xanları idi.
 
-Qacarlar bütün türk ellərində sərkərdələri Qacar xanın adı ilə şöhrətlənib, əsrlərdən bəri Gəncə və Irəvan xanlıqları torpağında yaşardılar.
+Qacarlar bütün türk ellərində sərkərdələri Qacar xanın adı ilə şöhrətlənib, əsrlərdən bəri Gəncə və İrəvan xanlıqları torpağında yaşardılar.
 
-Birinci şah Abbas Gəncə civarından otuz min Qacar ailəsi götürüb, Astrabad və Xorasana köçmüşdü. Bu Qacarların sərkərdələri ötədən bəri Iran səltənətinə bir neçə dəfə əl atmışdı, lakin müvəffəq olmamışdılar.
+Birinci şah Abbas Gəncə civarından otuz min Qacar ailəsi götürüb, Astrabad və Xorasana köçmüşdü. Bu Qacarların sərkərdələri ötədən bəri İran səltənətinə bir neçə dəfə əl atmışdı, lakin müvəffəq olmamışdılar.
 
 Hələ Nadir öləndən sonra Məmmədhəsən xan Qacar uzun zaman Kərim xan Zənd ilə vuruşmuş, məqsədinə çatmadan ölmüşdü.
 
@@ -1755,7 +1755,7 @@ Kiçik ikən Adil şah Əfşar tərəfindən axtalanmış Ağa Məmməd də onun
 
 Murtuzaqulu xanı Gilan xanı Hidayətə kömək verib, Ağaməmməd xana qarşı sövq edirdi. Həhayət, Rusiya tələbini yerinə yetirmək məqsədilə qraf Voynoviçin komandanlığında Astarbad körfəzinə bir donanma göndərdi.
 
-Ağaməmmədin göstərişinə görə donanma gözəl qarşılandı, komanda və tayfaya qarşı xoş rəftar göstərilib, etimadlarını qazandıqdan sonra bir gün hamısını sahilə qonaq çağırıb əsir etdilər. Bir müddət ayaqlarında gündə zindanda yatdıqdan sonra Ağaməmməd “xəbər tutdu”, onları buraxdırıb, hörmətlə yanına çağırtdırdı: “Iran torpağında bir addım yer belə sizə verilməyəcək, bunu qəbul etsəniz, sizi azad edərəm” – deyə şərt qoydu. Qraf Voynoviç istər-istəməz razı olmağa məcbur idi. Buraxılan kimi donanmasına minib Iran sahilindən uzaqlaşdı...
+Ağaməmmədin göstərişinə görə donanma gözəl qarşılandı, komanda və tayfaya qarşı xoş rəftar göstərilib, etimadlarını qazandıqdan sonra bir gün hamısını sahilə qonaq çağırıb əsir etdilər. Bir müddət ayaqlarında gündə zindanda yatdıqdan sonra Ağaməmməd “xəbər tutdu”, onları buraxdırıb, hörmətlə yanına çağırtdırdı: “İran torpağında bir addım yer belə sizə verilməyəcək, bunu qəbul etsəniz, sizi azad edərəm” – deyə şərt qoydu. Qraf Voynoviç istər-istəməz razı olmağa məcbur idi. Buraxılan kimi donanmasına minib İran sahilindən uzaqlaşdı...
 
 Bu fövqəladə vəziyyətə dair sarayda bir iclas çağırıldı. İbrahim xan bütün ağaları və bəyləri yığmışdı. Mirzə Əliməmməd ağa öz gizli vəkilləri vasitəsilə aldığı xəbərləri söylədi və bu xəbərlərə bir dənə də olsa, şəxsi mülahizə əlavə etmədi. Məclis dərin bir sükutda idi; kimi təsbeh çevirir, kimi qəlyan çəkirdi. Mirzə Əliməmməd məruzəsini bitirmişdi, lakin kimsə danışmağa cəsarət etmədi. Xan ətrafındakılara göz gəzdirib, arabir:
 
@@ -1777,7 +1777,7 @@ Vaqifin fikirləri hər kəsin üzündə təsvib ifadəsi doğurdu, başların �
 
 Məmmədhəsən ağa gülümsünərək dedi:
 
-– Daha Axund Molla Pənah kimi cahandidə bir adamın sözündən sonra nə deyəcəyik! Hələ ki, Ağaməmməd xanın başı qarışıqdı; Şirazın və Isfahanın üstünə gedərkən, bəlkə də Murtuzqulu xan rusların köməyilə Astrabadı tutacaq. Hələ ki, bir şey məlum deyil.
+– Daha Axund Molla Pənah kimi cahandidə bir adamın sözündən sonra nə deyəcəyik! Hələ ki, Ağaməmməd xanın başı qarışıqdı; Şirazın və İsfahanın üstünə gedərkən, bəlkə də Murtuzqulu xan rusların köməyilə Astrabadı tutacaq. Hələ ki, bir şey məlum deyil.
 
 Yenə məclisi sükut bürüdü. Məmmədhəsən ağanın öskürəyi sükutu pozdu, o, dəsmalı ilə ağrını silib sakit olandan sonra: – Başqa nə xəbər var? – deyə soruşdu.
 
@@ -1926,7 +1926,7 @@ Yaz düşmüşdü. Küçələrin buzu əriyib, sel olaraq şırıltı ilə axır
 
 Dağların başında bulud qaynaşmağına baxmayaraq, hava isti idi. Beşaltı ay davam edən darıxdırıcı qışdan sonra hər kəs bir sevinc hiss edərək, artırmalarda, küçələrdə özlərini günəşə verirdi. Arvadlar yun daraqlarını daxmalardan havaya çıxarmışdılar.
 
-Miyandar* da adam göndərib gəncləri zorxanaya çağırmışdı: idman fəsli başlayırdı. Məmməd bəy Qasım ağa ilə gəldikdə, bir çox gəncləri orada gördü. Zorxana geniş bir dairə ətrafına taxta səkilər yapılmış, üstü taxtapuşla örtülü bir binadan ibarət idi. Idmançılar taxta səkilərdə paltarlarını soyunub, qısa meşin şalvar geyirdilər. Üç xınalı saqqal kişidən ibarət bir musiqi dəstəsi tar və kamançalarını kökləyirdi.
+Miyandar* da adam göndərib gəncləri zorxanaya çağırmışdı: idman fəsli başlayırdı. Məmməd bəy Qasım ağa ilə gəldikdə, bir çox gəncləri orada gördü. Zorxana geniş bir dairə ətrafına taxta səkilər yapılmış, üstü taxtapuşla örtülü bir binadan ibarət idi. İdmançılar taxta səkilərdə paltarlarını soyunub, qısa meşin şalvar geyirdilər. Üç xınalı saqqal kişidən ibarət bir musiqi dəstəsi tar və kamançalarını kökləyirdi.
 
 Uca boylu, şişkin əzələli, geniş kökslü miyandar hər kəsdən əvvəl aşağı dairəyə enib, əlində ucu qumrovlu bir ox tutaraq gəzinirdi. Yuxarıdan düşən işıq onun qırxıq başını işıldadırdı. Gənclər yavaş-yavaş səkilərdən enib gəlirdilər. Bir də miyandarın nərəsi eşidildi, qumrov cingildədi. O saat musiqi başladı. Miyandarın oxunun işarəsi ilə gənclər iki dəstə olub, iki-iki onun sağına və soluna düzüldülər. Ortalığa bir çox ağac millər düzülmüşdü. Miyandarın oxunun qumrovuna riayət edərək, gənclər bir-bir vərdənəyə bənzəyən, yalnız bir tərəfi nazik
 
@@ -2146,7 +2146,7 @@ Kimsə danışmırdı, sanki Məmməd bəyin kədəri hər kəsi zəhərləmişd
 
 Yalnız yüzbaşı bir xidmət göstərmək istəyir; əllərini tez-tez döşünə ataraq, üzündə yaltaq bir ifadə göstərirdi.
 
-– Ağa, – dedi, – sən ildə-əyyamda bir dəfə bura təşrif gətirirsən, onda da burdan bikef qayıdırsan – bu olmaz. Izn ver, bu saat atası ilə danışım.
+– Ağa, – dedi, – sən ildə-əyyamda bir dəfə bura təşrif gətirirsən, onda da burdan bikef qayıdırsan – bu olmaz. İzn ver, bu saat atası ilə danışım.
 
 Məmməd bəy onun üzünə dolğun bir nəzərlə baxdı. Yüzbaşı bu nəzərdən nə duydusa, əlləri döşündə yanı-yanı çəkilib getdi.
 
@@ -2308,11 +2308,11 @@ Vaqif xanın qəzəbini yumşaltmaq üçün tamamilə məsələyə dəxli olmaya
 
 Xan maraqlanan kimi oldu: hirsi o saat yatdı. Vaqif xanda olan dəyişikliyi sezərək, sözlərinin arasını kəsmədən nağıl eləməyə başladı:
 
-– Hələ hicrəti-xatəmələnbiyadan*min il qabaq bizim bu Qarabağda zərdüştilər yaşarmış. Turan elləri Dərbənddən, səddi-Iskəndərdən keçib, buraları yəğma edərmişlər. “Şahnamə”də rəvayət olunan IranTuran davası bizim Kür ilə Araz arasında vaqe olmuşdur... Bizim bu ölkənin başından çox qəribə qəziyyələr gəlib keçmişdir.
+– Hələ hicrəti-xatəmələnbiyadan*min il qabaq bizim bu Qarabağda zərdüştilər yaşarmış. Turan elləri Dərbənddən, səddi-İskəndərdən keçib, buraları yəğma edərmişlər. “Şahnamə”də rəvayət olunan İranTuran davası bizim Kür ilə Araz arasında vaqe olmuşdur... Bizim bu ölkənin başından çox qəribə qəziyyələr gəlib keçmişdir.
 
 Ağası bəy asudə nəfəs alaraq özünü düzəltdi, quru, lakin möhkəm döşünü irəli verərək söhbətə qarışdı:
 
-– Rəhmətlik Pənah xan Əfşar Fətəli xanın üstünə gedəndə, məlumi alinizdir ki, mən yaralanıb bir neçə vaxt Ərdəbildə yatdım. Bəylərbəyi məni bir dərviş zaviyəsinə tapşırmışdı. Orada pustnişin bir qoca şeyx var idi. Gecə-gündüz ibadətlə məşğul idi. Özü də həkimi-haziq idi: yaramı da yaxşı eliyən o oldu. Ibadətdən sonra yanıma gəlib döşəyimin yanında oturardı. O da bu qəziyyələri mənə demişdi. Onun dediyinə görə Aran böyük bir ölkə imiş, məqərrər-səltənəti†də Gəncədə imiş. Amma Allah bu gözəl ölkəyə ilanı qənim yaratmış imiş: gürzələr, əfilər bu yerdə qaynaşırmış...
+– Rəhmətlik Pənah xan Əfşar Fətəli xanın üstünə gedəndə, məlumi alinizdir ki, mən yaralanıb bir neçə vaxt Ərdəbildə yatdım. Bəylərbəyi məni bir dərviş zaviyəsinə tapşırmışdı. Orada pustnişin bir qoca şeyx var idi. Gecə-gündüz ibadətlə məşğul idi. Özü də həkimi-haziq idi: yaramı da yaxşı eliyən o oldu. İbadətdən sonra yanıma gəlib döşəyimin yanında oturardı. O da bu qəziyyələri mənə demişdi. Onun dediyinə görə Aran böyük bir ölkə imiş, məqərrər-səltənəti†də Gəncədə imiş. Amma Allah bu gözəl ölkəyə ilanı qənim yaratmış imiş: gürzələr, əfilər bu yerdə qaynaşırmış...
 
 İbrahim xan tamamilə sakit olub, maraqla soruşdu:
 
@@ -2374,7 +2374,7 @@ Xan uğunub getdi. Kələntərin gülməkdən gözləri yaşardı. Lətifələri
 
 <sup>17</sup> Dördkünc
 
-<sup>18</sup> II Irakli
+<sup>18</sup> II İrakli
 
 <sup>19</sup> Pənah xanın kəsdirdiyi pul
 

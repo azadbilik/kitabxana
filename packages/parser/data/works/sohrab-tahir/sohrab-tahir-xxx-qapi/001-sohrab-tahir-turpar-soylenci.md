@@ -412,7 +412,7 @@ Buna gorə bu gün bizə bayramdır,
 Turpar bunca yarıtanrı adamdır,
 Analardan başlamışdır yaranış.
 
-Iki toplum çəkildilər geriyə,
+İki toplum çəkildilər geriyə,
 Tanrım, nədir, ana çıxar bəriyə,
 Yanan, batan, ölən dönər diriyə,
 Çox anasız, köksüz nə var, çürüyər,

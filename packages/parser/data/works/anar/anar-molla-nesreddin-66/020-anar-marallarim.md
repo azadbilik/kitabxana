@@ -199,7 +199,7 @@ Lap böyük redaktor:
 
 Lap böyük redaktor bu yerdə bir pauza verdi. Ortancıl redaktor fürsətdən istifadə edib:
 
-— Iki, ıki, — dedi.
+— İki, ıki, — dedi.
 
 Lap böyük redaktor:
 
@@ -209,11 +209,11 @@ Lap böyük redaktor:
 
 — Hansı məsələyə?
 
-— Iki... yox,.. bir şey yoxdur, amma yenə də deyirəm, bəlkə... sində oturmaq məsələsinə.
+— İki... yox,.. bir şey yoxdur, amma yenə də deyirəm, bəlkə... sində oturmaq məsələsinə.
 
 — Nə var ki, burda?
 
-— Iki... yox,.. bir şey yoxdur, amma yenə də deyirəm, bəlkə... ıki, ıki... belə də... sonra söz-söhbət olmasın... ıki... deməsinlər bəs kölgə-filan... kölgəli cəhətlər — filan... kölgə... nə isə... ıki... belə... neçə deyim., belə də kölgə-filan... nə isə burda bir şey var e... belə... neçə... kölgə...
+— İki... yox,.. bir şey yoxdur, amma yenə də deyirəm, bəlkə... ıki, ıki... belə də... sonra söz-söhbət olmasın... ıki... deməsinlər bəs kölgə-filan... kölgəli cəhətlər — filan... kölgə... nə isə... ıki... belə... neçə deyim., belə də kölgə-filan... nə isə burda bir şey var e... belə... neçə... kölgə...
 
 Lap böyük redaktor fikrə getdi, sonra dedi:
 

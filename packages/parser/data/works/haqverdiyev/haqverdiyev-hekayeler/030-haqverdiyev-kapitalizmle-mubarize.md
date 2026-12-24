@@ -71,7 +71,7 @@ Narkomzdrav... Bir cavan oğlan masa dalında əyləşmiş, qabağında yığıl
 
 – Buyurmaq sizinlədir. Bircə mənə deyin görüm burada hamıdan böyük kimdir?
 
-– Böyük yoxdur. Iş başında əyləşən yoldaş var ki, o da narkomdur.
+– Böyük yoxdur. İş başında əyləşən yoldaş var ki, o da narkomdur.
 
 – Narkom... narkom... Xub, onu görmək olarmı?
 
@@ -225,7 +225,7 @@ Advokat Əlabbas bəy kabinetində əyləşib çay içirdi. Qapı döyüldü.
 
 Durub açıb, Qriqori Maksimiçi gördü.
 
-– Ay salaməleyküm. Siz hara, bura hara! Içəri buyurun görək. Nə əcəb siz də bizə gəlmişsiniz?
+– Ay salaməleyküm. Siz hara, bura hara! İçəri buyurun görək. Nə əcəb siz də bizə gəlmişsiniz?
 
 – Nə etməli, bəy dadaş, yük əyəndə daş qəribliyə düşər. Sizə vacib işim düşübdür.
 

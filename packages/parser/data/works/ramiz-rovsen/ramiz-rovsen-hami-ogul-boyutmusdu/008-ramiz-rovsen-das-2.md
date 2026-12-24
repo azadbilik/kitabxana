@@ -1136,7 +1136,7 @@ nı da eşitmədi. Səhər oyanıb yenə o dörd divarı hörməyə başlayanda,
 
 …Sabahısı da elə, birisi günü də, o birisi günü də… Və Müslüm axır ki, o dörd divarı hörüb başa çatdırdı.
 
-Amma bu damın altında o gəlinlə adam kimi qucaqlaşıb öpüşmək sən demə əmisi oğlunun qisməti deyilmİŞ.
+Amma bu damın altında o gəlinlə adam kimi qucaqlaşıb öpüşmək sən demə əmisi oğlunun qisməti deyilmiş.
 
 O yazığa da elə o yarımçıq dörd divarın arasında öz halalca arvadıyla "oğurluq" neylədisə, o qaldı…
 

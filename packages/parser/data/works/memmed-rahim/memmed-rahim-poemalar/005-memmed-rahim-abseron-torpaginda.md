@@ -679,7 +679,7 @@ Qabaqcıllığa yoldaşlarını;
 Görən deyir ki, dağ başlarını
 Bürüyür bəzən belə şəfəqlər…
 O danlaq hədər getməmiş demək,
-EtmİŞ Kamala yığıncaq əsər.
+Etmiş Kamala yığıncaq əsər.
 Göstəriş verir, alır məsləhət,
 Yadda saxlayır öz dəstəsini,
 Qazanır hər vaxt kim ki, dinləyir

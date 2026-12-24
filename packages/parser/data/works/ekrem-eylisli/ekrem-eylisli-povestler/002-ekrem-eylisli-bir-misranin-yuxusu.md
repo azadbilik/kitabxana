@@ -434,7 +434,7 @@ Amma bayaqkı sualı verən də, deyən, tərs adam idi.
 
 – Yox, bu olmadı, sən elə hər sözə bir bəhanə tapırsan.
 
-– Söz demək üçün də gərək adamın ağlı ola. – Bu yerdə Dəyyan kişi, mənalı-mənalı, Neymət Namazovun üzünə baxdı. – Savadı ola, havayı danışmağın nə mənası var?.. İndi mən bu məclisdə əyləşən savadlı yoldaşlara bir sual verəcəyəm. Xahiş eləyirəm, diqqətlə qulaq asasız: dünənki “Izvestiya” qəzetində...
+– Söz demək üçün də gərək adamın ağlı ola. – Bu yerdə Dəyyan kişi, mənalı-mənalı, Neymət Namazovun üzünə baxdı. – Savadı ola, havayı danışmağın nə mənası var?.. İndi mən bu məclisdə əyləşən savadlı yoldaşlara bir sual verəcəyəm. Xahiş eləyirəm, diqqətlə qulaq asasız: dünənki “İzvestiya” qəzetində...
 
 Və qəribədir, olduqca qəribədir, həştada yaxın yaşı olan bir adam ağsaqqala oxşamırdı, qətiyyən oxşamırdı. Hər halda Buzbulağın tarixində bu vücudda, bu baş-qulaqda ağsaqqal heç vaxt olmamışdı. Dəyyan kişi bir az hamam müdirinə oxşayırdı, bir az pensionerə oxşayırdı və bir azca da, deyəsən... Lənət şeytana, burasını heç deməsən yaxşıdır.
 

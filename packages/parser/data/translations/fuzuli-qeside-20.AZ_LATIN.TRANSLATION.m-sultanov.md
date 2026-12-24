@@ -21,7 +21,7 @@ Ey fələk sayəli, xoş üzlü, günəş seyrətli,
 Bu fələkdən bütün işlər sənə asan oldu.
 
 Bağdadın dövrəsinə xeymə qurarkən qoşunun
-Qorxudan əhli-Iraqın dili lərzan oldu.
+Qorxudan əhli-İraqın dili lərzan oldu.
 Sən günəş tək cahana nur səpərkən, bir bax,
 Düşmənin ləşkəri ulduz kimi pünhan oldu.
 

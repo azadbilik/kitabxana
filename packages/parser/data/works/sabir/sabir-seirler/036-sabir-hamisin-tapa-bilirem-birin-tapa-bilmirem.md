@@ -28,4 +28,4 @@ Fikirləşirəm ki, müxbir bu sözlərin yalandan yazıb imiş, yoxsa doğurdan
 Tapıram ki, doğurdan yazıb imiş.
 Fikirləşirəm ki, bu əməl yaxşı əməl [deyil] imiş, hətta hacı əminin xuşkə möminliyinə də yaraşan əməl deyil imiş.
 Fikirləşirəm ki, pəs Hacı əmi qapazı öz başına ilişdirməyib müxbirin başına neçün ilişdirdi və halonki bu əməli işləyən hacı əmi özü imiş, müxbirin təqsiri nə imiş? Əcəba, buralarını hərçi fikirləşirəm, tapa bilmirəm ki, tapa bilməyəcəyəm. Deyirəm, görəsən diqqət edim, bunu tapa biləcəyəmmi?
-Tapa bilsəm də Hacı əmini başa sala biləcəyəmmi? Amma, heyhat!.. Indi hər kəs bunu tapa bilsə və Hacı əmini də başa sala bilsə, buyursun, bu iş mənim işim deyil!..
+Tapa bilsəm də Hacı əmini başa sala biləcəyəmmi? Amma, heyhat!.. İndi hər kəs bunu tapa bilsə və Hacı əmini də başa sala bilsə, buyursun, bu iş mənim işim deyil!..

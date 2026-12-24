@@ -14,4 +14,4 @@ status: DRAFT
 Çəliyimi külək salır əlimdən,
 Yaxmacımı toyuq çalır əlimdən.
 Möhləti var, hesabı var dünyanın,
-Nə vermİŞsə bir-bir alır əlimdən.
+Nə vermişsə bir-bir alır əlimdən.

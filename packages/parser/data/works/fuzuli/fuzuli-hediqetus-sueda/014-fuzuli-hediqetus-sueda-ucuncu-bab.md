@@ -68,7 +68,7 @@ xətəri-infisaldan xali olmaz və iltiyami-ülfəti zərəri-infikakdən aman b
 Dünyaya gələn gedər zəruri,
 Müstəlzimi-qeybdür hüzuri.
 Dövri-fələkün qərarı olmaz,
-Iqbalının e’tibarı olmaz.
+İqbalının e’tibarı olmaz.
 Dutdun dutalım cəhanı yeksər,
 Manəndi-Cəmü Qubadü Qeysər.
 Nə sud çün aqibət gedərsən,
@@ -186,7 +186,7 @@ Hüseyn ayıtdı: "Ya Rəsulullah, nifrət degil, bəlkə təhərrüki-silsileyi
 
 Dilbərin üşşaqdan eyni-tələbdür nifrəti,
 Mən’dəndir mehri-tüğyani-məhəbbət şiddəti.
-Intifayi-nari-şövq eylər zülali-ittisal,
+İntifayi-nari-şövq eylər zülali-ittisal,
 Mən’ miqdarincədir mətluba talib rəğbəti.
 
 Məş’uq ki, aşiqdən ahəngi-güriz edər, atəşi-məhəbbət və bazaritələb tiz edər.
@@ -503,7 +503,7 @@ diltəng olub cəzə’ qılmayasan və müsabərətdən qeyr təriqə zahib olm
 "Ey Fatimə, ol vərəq mən idim, nəzərindən qeyb olsam gərək". Bu əsnada Həsən
 və Hüseyn hazır olub ayıtdılar: "Ey cəddi-büzürgvar, vaqiəmizdə gördük ki,
 havadə bir təxti-rəvan olub onun altında biz baş açuq yürürüz". Həzrəti-Rəsul
-ayıtdı: "Ey cigərguşələr, ol təxt mənim nə’şİmdir ki, siz gisuyi-müşkbar açıb
+ayıtdı: "Ey cigərguşələr, ol təxt mənim nə’şimdir ki, siz gisuyi-müşkbar açıb
 altında yürüyəsiz". Bu vaqi’ələrdən və tə’birlərdən Əhli-Beytin naləvü fəğanı bir
 qayətə yetdi ki, sədasın fələkdə mələk eşitdi. Şe’r:
 
@@ -538,7 +538,7 @@ Fatimə həm ol cəvabı verdi. Üçüncü növbət əşəddi-əsvatlə səda ye
 Həzrəti-Rəsul xəbərdar olub Fatimədən keyfiyyəti-halı sual etdi. Fatimə ayıtdı:
 "Ya Rəsulullah, bir mübrim ə’rabidür, rüxsəti-mülaqat istər, üzrlə məmnu olmaz
 və mə’zirət ana faidə qılmaz". Rəsulullah ayıtdı: "Ey Fatimə, bilirmisənol ə’rabi
-kİmdir". Fatimə ayıtdı: "Allahu və rəsuluhu ə’ləm". Həzrəti
+kimdir". Fatimə ayıtdı: "Allahu və rəsuluhu ə’ləm". Həzrəti
 Rəsulullah ayıtdı: "Ol qate’i-ləzzat və müfərriqi-cəmaat, yə’ni Mələkül-mövtdür,
 qəbzi-ruhum etməyə gəlmiş. Heç bab ana məsdud olmaz və heç kim dəf’inə çarə
 bulmaz. Rüxsətdən qərəz hörmətixanədani- nübüvvətdir, yoxsa ana nə ehtiyaciizzətü
@@ -571,7 +571,7 @@ Aya, ümməti-bivəfa sizə nə cəfalar qılalar və nə bəhanə ilə mütəə
 təkəllüm əsnasında biixtiyar giryan oldu. Ümmi Sələmə ayıtdı: "Ya Rəsulullah,
 səbəbi-giryə nədir?" Həzrəti-Rəsul
 ayıtdı: "Əynəma bəkəytü rəhmətən liumməti". Yə’ni giryan olduğum ümmətim
-üçündür, zira hüsni-ehtİmamla şərəfi-İslam bulmuşikən və qabili-qürbi-İlah
+üçündür, zira hüsni-ehtimamla şərəfi-İslam bulmuşikən və qabili-qürbi-İlah
 olmuşikən bəndən sonra İblis iğvasinə giriftar olalar və irtikabi-kəmali-mə’siyət
 qılalar. Həm anlara üqubəti-İlahi təvəccöh qıla və həm bənim sə’yim zaye’o la".
 
@@ -581,7 +581,7 @@ qılub əmanətləri təslim etdi. Həzrəti Əlidən nəqldir ki: "Həzrəti-R�
 bab elm tə’lim qıldı ki, hər birindən dəxi bana bin bab məftuh oldu".
 
 Əlqissə, Mələkül-mövt ə’rabi surətində qapuda durub icazət tələb edirdi.
-Aqibət, rüxsət hasil edüb, hücrəyə girüb dedi: "Əssəlamu əleykə əyyuhən-nəbiyyi". Həzrəti-Izəd səlamlar yetürüb qəbzi-ruh etməyə fərman etmişdir,
+Aqibət, rüxsət hasil edüb, hücrəyə girüb dedi: "Əssəlamu əleykə əyyuhən-nəbiyyi". Həzrəti-İzəd səlamlar yetürüb qəbzi-ruh etməyə fərman etmişdir,
 fərman nədür?" Həzrəti-Rəsul ayıtdı: "Ey Mələkül-mövt, bənim səndən bir
 hacətim var; bənim ruhum qəbz etmə, Cəbrail gəlməyincə". Mələkül-mövt ayıtdı:
 "Fərman sənindür". Bu hala müqarin Həzrəti-İzəd Rizvana buyurdu ki, behiştə

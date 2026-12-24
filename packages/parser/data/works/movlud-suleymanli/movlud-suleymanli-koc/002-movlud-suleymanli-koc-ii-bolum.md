@@ -34,7 +34,7 @@ Qoca fikrə getdi. Yüz illik bir ömür bir gün boyda gözlərinin önündən 
 
 -Göstər məni, deynən Dədəm ölməyə gedir, yer axtarırıq, harda ölsə, oralıyıq.
 
-Yaşlı kİŞilər gülümsüyüb başlarını aşağı saldılar. Qarılar silkələnə-silkələnə gülüb Dədəyə söz atdılar.
+Yaşlı kişilər gülümsüyüb başlarını aşağı saldılar. Qarılar silkələnə-silkələnə gülüb Dədəyə söz atdılar.
 
 -Kişi, səni evləndirmək istəyirik, sən də diri-diri basdırırsan özünü.
 
@@ -398,7 +398,7 @@ Turqut Beyrəyin kəmərindən tutub dartdı. Beyrək onun enli sinəsinə dəyi
 
 -Turqut, utanmaz oğul, çörəyimizi tapdalama.
 
-Turqut xəncərini yerinə saldı. Beyrəklə üz-üzə dayandı. Turqutun qan çəkmİŞ gözlərinə ağsaqqalın sözü hələ çatmamışdı. Ona görə də az qalırdı kirpiklərindən qan damsın.
+Turqut xəncərini yerinə saldı. Beyrəklə üz-üzə dayandı. Turqutun qan çəkmiş gözlərinə ağsaqqalın sözü hələ çatmamışdı. Ona görə də az qalırdı kirpiklərindən qan damsın.
 
 -Barış! İki güləşənin biri yıxılar.
 
@@ -1032,9 +1032,9 @@ kəsilmişdi, qazan asmışdılar. Yəhərli-yüyənli atlar meydanı dar
 
 görüb yerinə-yurduna sığışmırdı. Uzun-uzun yollar gedib
 
-ağırlığını tökmək istəyirdilər. Ona görə də Əyriqarı kİŞnərti
+ağırlığını tökmək istəyirdilər. Ona görə də Əyriqarı kişnərti
 
-bürümüşdü. Kişilər, oğlanlar kİŞnərtini eşidib qılınclarını,
+bürümüşdü. Kişilər, oğlanlar kişnərtini eşidib qılınclarını,
 
 oxlarını götürdülər. Ox atdılar, qılınc çaldılar. Alayın qılıncının
 
@@ -1094,7 +1094,7 @@ Qütlüğ başının atlılarıyla deyinə-deyinə uzaqlaşdı.
 
 -Düşün, atları buraxın.
 
-Qütlüğün özü də düşdü. Ağır tapqır atları dartına-dartına Qarakəllələrin ilxısına sarı getdi. Qarakəllələrin ayqırları sudan çıxırlarmış kimi silkələnib ilxıdan çıxdılar, oxrana-oxrana Qanıq evinin atlarını araya aldılar. Qoxulaşdılar, kürəklərinin qanad kimi gərilmİŞ əzələləri endi, dincəlib dayandılar. Qütlüğ ilxını tovlaya-tovlaya, qılıqlaya-qılıqlaya yaxınlaşdı, qaranlıqda ayqırlara baxıb gülümsədi.
+Qütlüğün özü də düşdü. Ağır tapqır atları dartına-dartına Qarakəllələrin ilxısına sarı getdi. Qarakəllələrin ayqırları sudan çıxırlarmış kimi silkələnib ilxıdan çıxdılar, oxrana-oxrana Qanıq evinin atlarını araya aldılar. Qoxulaşdılar, kürəklərinin qanad kimi gərilmiş əzələləri endi, dincəlib dayandılar. Qütlüğ ilxını tovlaya-tovlaya, qılıqlaya-qılıqlaya yaxınlaşdı, qaranlıqda ayqırlara baxıb gülümsədi.
 
 "Bu kimin üzüdü belə. Əlləri ağarır, duz verəcək yəqin. Yəqin tumarlamağa gəlib". Göy ayğır yad adamı təzəcə tanıyırdı ki, buruntaqlandı. Qanıq uşağı öz atları ilə ilxını beləcə aldadıb baş kəhər tutdular, çəkib araladılar. İlxı təzədən çaxnaşdı. İlxıçı qalxıb yedəkdə gedən atların ardınca qaçdı.
 
@@ -1210,7 +1210,7 @@ Bu səslə nə vaxtsa arvadını da səsləyəcəkdi: "Alagöz, çıx eşiyə.
 
 Evlərin birinin qapısı açıldı. Qütlüğün iri gövdəsi göründü,
 
-ardınca da boy-boya vermİŞ oğlanları. Tövləyə keçib atlandılar,
+ardınca da boy-boya vermiş oğlanları. Tövləyə keçib atlandılar,
 
 evlərdən başqa atlılar da çıxdı, yaraqlanıb-yasaqlanıb Beyrəyə sarı
 
@@ -1644,7 +1644,7 @@ Bəkilin yüz yaşı vardı, Çiçək bəyimin doxsan. Oğulsuz-uşaqsız qarı�
 
 -Alaya görə ölmürəm, -dedi Çiçək bəyim, -yoxsa elə indicə ölərəm. Ölümə nə var ki, yaxşı ölümü Tanrı çox görməsin bizə. Amma Alay gəlsin, sonra.
 
--İndi yetmiş yaşı var. O gedənnən damazlıq qoyunlarım bala saldı, dolum tutmadı, quzum qalmadı, Tanrıya acıq gedib, Alayı incitmİŞəm. Axşam yetim quzuları, doğar qoyunlara teliyəcəm. Yuxumda gördüm Alay deyir, Əyyam, bu yetim quzunu o qoyuna telə. Teliyəcəm, bəlkə gəldi.
+-İndi yetmiş yaşı var. O gedənnən damazlıq qoyunlarım bala saldı, dolum tutmadı, quzum qalmadı, Tanrıya acıq gedib, Alayı incitmişəm. Axşam yetim quzuları, doğar qoyunlara teliyəcəm. Yuxumda gördüm Alay deyir, Əyyam, bu yetim quzunu o qoyuna telə. Teliyəcəm, bəlkə gəldi.
 
 Çiçək bəyim yenə ağladı:
 
@@ -1990,7 +1990,7 @@ Alay uşaqdan bir də soruşdu:
 
 Alay arxalığını geyinib çıxdı. "Gərək tərləməsin, nənə deyirdi ölüm təri bir kərə gəlir, soyuyub elə üzündəcə qalır. Bu da tər döyül deyirdi, ötürə bilmədiyi nəfəsdi, ahdı, suya dönüb çıxır qalır üzündə. Necə tapdı dərmanını, Tanrı sənin işindi".
 
-Həyətə keçdi, qulplu qazanlar asılmışdı. Ardıcın ehsanını bİŞirirdilər. Gəlib Ardıcın ayaqlığında dayandı. Səhər sapsarı saralmış dərisi tərin altından yaz torpağı kimi buğlanırdı. Bircə gözlərində qalmış bir gilə işıq böyümüşdü. Üstündən qurşaq sallanan təki Ardıc bir topa alabəzək işığın içindəydi. Ardıc anadan bir də olurdu, dünya onu bu yaşında təzədən doğurdu. Alay Ardıcın atasına sarı döndü:
+Həyətə keçdi, qulplu qazanlar asılmışdı. Ardıcın ehsanını bişirirdilər. Gəlib Ardıcın ayaqlığında dayandı. Səhər sapsarı saralmış dərisi tərin altından yaz torpağı kimi buğlanırdı. Bircə gözlərində qalmış bir gilə işıq böyümüşdü. Üstündən qurşaq sallanan təki Ardıc bir topa alabəzək işığın içindəydi. Ardıc anadan bir də olurdu, dünya onu bu yaşında təzədən doğurdu. Alay Ardıcın atasına sarı döndü:
 
 -Gözün aydın, bala, oğlun ölmədi, dərmanını özü tapıb, öz əcəliylə ölsə, yer üzündə ən uzun ömür yaşayan olacaq.
 
@@ -2194,7 +2194,7 @@ Qarakəllələr ağaclarına söykənib dinməz-söyləməz tamaşa eləyirdilə
 
 Axşam genəşik elədilər, səhər bir yerə yığışa bilmədilər. Ov dərəsində güllə səsini eşidib qalınlıqlara çəkilən ceyranlar kimi xatanın sovuşub getməyini gözlüyürdülər.
 
-Qurtan ağanın köçü özünə yer elədi. Köçün adamları bir xeyli dağa-daşa, sonra da dağların qayalarına baxırmışlar kimi, Qarakəllələrlə baxdılar. Bir yerə yığışıb nə dedilər, nə demədilər, topların ağzını dağlara sarı döndərdilər. Bir az keçdi. Birdən, elə bil, göy guruldadı, döşdəki adamsız arxac, elə bil, yüz yerindən partladı. Tüstü dumanı qarışdı. Qarakəllələrin ilxısı hürküb qaralı-göylü üzüaşağı yelləndi, ildırım kimi Qurtan ağanın köçünün yanından keçdi. Bir dəstə qız çığırışa-çığırışa atların ardınca qaçışdılar. Qarakəllələr dirçəlib zəndlə qızlara baxdılar. Yumuq Aman bir-iki addım qabağa durdu. Topların atılması Qarakəllələrə nə deyirdisə, birdən-birə qızların görünməsi tamam ayrı şeyi dedi. Birinci kərəydi başları, topuqları açıq qız görürdülər. Ona görə də soyuq-soyuq dörd yana qorxu yayan topları, yerlərinin satılmasını unutmuşdular. Sevinirdilər. Qızların açıq-saçıq gülüşləri, səsləri işıq kimi içlərinə düşürdü. Gülüşə-gülüşə qayıdıb Qarakəllə kişilərinə sarı gəldilər. Ucaboylu, enlikürəkli, tökmə bədənli Qarakəllələr də qızlar üçün boy-boya vermİŞ dağlar, sıldırım qayalar kimi təzəydi. Çəkinmədən, gözə durub tamaşa eləyirdilər. Qarakəllə kişilərinin əlləri-qolları boşalmışdı. Hamısı gülümsəyirdi. Çoxu da elə bu gülüşə görə birinə elə oxşadılar ki, qızlar əvvəlcə onları bir-birindən ayıra bilmədilər. Yaşıla çalan gözləri saçaqlı papaqlarının altından günəşli çəmənlik kimi üzə gülürdü. Qarakəllə uşaqları bir düzüm bağ alması təki bir-birindən seçilməyə-seçilməyə qaynaşırdılar. Qızlar uşaqlardan birini tutub başına yığışdılar. Hərəsi bir tərəfdən uşağın buz parçası kimi sağlam, soyuq bədənini tumarlaya-tumarlaya öz dillərində nəsə deyirdi. Qızlardan biri gözlərini Yumuq Amana zilləyib, quruyub qalmışdı. Ağ bənizli, sarışın hörüklü, uca boylu qız idi. Havada, işıqda böyüyürmüş kimi incəydi. Qarakəllə qızları kimi şehə, yamaca, yaşıllığa, torpağa bənzəmirdi. Şəkil kimi tərpənməz dayanmışdı. Baxdı, baxdı, gözləri birdən-birə Qarakəllələrin toy yığnaqlarında gizli oğlanlara baxıb sevişən ərlik qızların gözləri kimi aydınlaşdı, dilmancsız çox-çox sözlər dedi. Alaçıqdan qızları çağırdılar. O, yerindən tərpənmədi, bir də çağırdılar:
+Qurtan ağanın köçü özünə yer elədi. Köçün adamları bir xeyli dağa-daşa, sonra da dağların qayalarına baxırmışlar kimi, Qarakəllələrlə baxdılar. Bir yerə yığışıb nə dedilər, nə demədilər, topların ağzını dağlara sarı döndərdilər. Bir az keçdi. Birdən, elə bil, göy guruldadı, döşdəki adamsız arxac, elə bil, yüz yerindən partladı. Tüstü dumanı qarışdı. Qarakəllələrin ilxısı hürküb qaralı-göylü üzüaşağı yelləndi, ildırım kimi Qurtan ağanın köçünün yanından keçdi. Bir dəstə qız çığırışa-çığırışa atların ardınca qaçışdılar. Qarakəllələr dirçəlib zəndlə qızlara baxdılar. Yumuq Aman bir-iki addım qabağa durdu. Topların atılması Qarakəllələrə nə deyirdisə, birdən-birə qızların görünməsi tamam ayrı şeyi dedi. Birinci kərəydi başları, topuqları açıq qız görürdülər. Ona görə də soyuq-soyuq dörd yana qorxu yayan topları, yerlərinin satılmasını unutmuşdular. Sevinirdilər. Qızların açıq-saçıq gülüşləri, səsləri işıq kimi içlərinə düşürdü. Gülüşə-gülüşə qayıdıb Qarakəllə kişilərinə sarı gəldilər. Ucaboylu, enlikürəkli, tökmə bədənli Qarakəllələr də qızlar üçün boy-boya vermiş dağlar, sıldırım qayalar kimi təzəydi. Çəkinmədən, gözə durub tamaşa eləyirdilər. Qarakəllə kişilərinin əlləri-qolları boşalmışdı. Hamısı gülümsəyirdi. Çoxu da elə bu gülüşə görə birinə elə oxşadılar ki, qızlar əvvəlcə onları bir-birindən ayıra bilmədilər. Yaşıla çalan gözləri saçaqlı papaqlarının altından günəşli çəmənlik kimi üzə gülürdü. Qarakəllə uşaqları bir düzüm bağ alması təki bir-birindən seçilməyə-seçilməyə qaynaşırdılar. Qızlar uşaqlardan birini tutub başına yığışdılar. Hərəsi bir tərəfdən uşağın buz parçası kimi sağlam, soyuq bədənini tumarlaya-tumarlaya öz dillərində nəsə deyirdi. Qızlardan biri gözlərini Yumuq Amana zilləyib, quruyub qalmışdı. Ağ bənizli, sarışın hörüklü, uca boylu qız idi. Havada, işıqda böyüyürmüş kimi incəydi. Qarakəllə qızları kimi şehə, yamaca, yaşıllığa, torpağa bənzəmirdi. Şəkil kimi tərpənməz dayanmışdı. Baxdı, baxdı, gözləri birdən-birə Qarakəllələrin toy yığnaqlarında gizli oğlanlara baxıb sevişən ərlik qızların gözləri kimi aydınlaşdı, dilmancsız çox-çox sözlər dedi. Alaçıqdan qızları çağırdılar. O, yerindən tərpənmədi, bir də çağırdılar:
 
 -Ellə.
 
@@ -2470,7 +2470,7 @@ Ellə başını qaldırıb atasına baxdı. Qurtan birdən-birə gördü ki, qı
 
 Qurtan saqqalını bir də dartışdırıb, başını aşağı saldı, dilinin ucunda bir də - Aaman, Aaman, -dedi. Adın belə gözəl səslənməsi Qurtan ağanı qorxutdu, qorxu içində alaçığın balaca qapısından yamac aşağı baxdı...
 
-Axşam tərəfi idi, Əyriqardan Qarakəllə ocaqlarının tüstüsü qalxırdı, atları kişnəyirdi, itləri hürürdü, yaylağın təmiz, ayazlı havasında Qarakəllə kİŞilərinin qışları yoğun, gur səsləri eşidilirdi. Qarakəllə kİŞilərinin səsi, Əyriqardan qalxan tüstülər, atların kişnərtisi, itlərin hürməsi -bütün bunlar dağlara, dağların başından enməkdə olan dumana, çiskinə, yaylaqlara, yaylaqların otuna, çiçəyinə o qədər uyğun idi, o qədər ayrılmaz idi ki, Qurtan ağa bunu duydu, ayağa qalxdı. Qorxdumu, nədisə alaçıqdan qırağa çıxa bilmədi.
+Axşam tərəfi idi, Əyriqardan Qarakəllə ocaqlarının tüstüsü qalxırdı, atları kişnəyirdi, itləri hürürdü, yaylağın təmiz, ayazlı havasında Qarakəllə kişilərinin qışları yoğun, gur səsləri eşidilirdi. Qarakəllə kişilərinin səsi, Əyriqardan qalxan tüstülər, atların kişnərtisi, itlərin hürməsi -bütün bunlar dağlara, dağların başından enməkdə olan dumana, çiskinə, yaylaqlara, yaylaqların otuna, çiçəyinə o qədər uyğun idi, o qədər ayrılmaz idi ki, Qurtan ağa bunu duydu, ayağa qalxdı. Qorxdumu, nədisə alaçıqdan qırağa çıxa bilmədi.
 
 Qurtanın ocaqları belə tüstülü deyildi, atları belə kişnəmirdi. Yaylağın soyuğuna dözə bilmədiyindən atları çullatmışdı. İtləri şəhər görmüş itlər idi, yaylaqların, yerin-göyün gen dünyasında özlərinə yer tapa bilmirdilər, heç biri də hürmürdü, işləri yaltaqlanmaq idi. Kişilərin səsi nazik, yumşaq idi. Yaylaqların, dağların bir görünüşünü də boy-buxunları, enli kürəkləri, üzgözlərinin rəngi ilə tamamlayan Qarakəllə kişi̇lərinin yanında Qurtan ağanın adamları sonradan düzəlmişə, qurulmuşa oxşayırdı. Qurtan ağanın adamları Qarakəllələr kimi dağlara, yaylaqlara, otlara, çiçəklərə qarşı bilmirdilər, bütün bunlardan uzaqdaydılar. Haraydısa, yaylaqların nurlu yağışlarından, ağ-ağ sularından, otların rəngindən, daşından, qayasından o taydaydılar. O tayda dayanıb dünyaya tamaşa eləyirdilər. Qarakəllələrdən bir adam lazımdı idi ki, Qurtan ağanın adamlarını otlarla, çiçəklərlə tanış eləsin. Qarakəllərçün ata minmək, qoyun otarmaq, yer əkmək, ot biçmək su içdikləri kimi, üzlərini yuduqları kimi bir şey idi. Qurtan ağanın adamları üçün yağış sudu, Qarakəllələr üçün isə yağış su deyildi. Bu, göz yaşına da su demək kimi bir şey olardı. Qarakəllələrin su, işıq, torpaq and yerləriydi. Bacı qardaş adına and içdiyi kimi, suya, işığa, torpağa and içirdilər.
 
@@ -2912,9 +2912,9 @@ Günortaüstü Qurtan ağa, Qanıq evindən kəsik qulaq Qütlüğün nəvələr
 
 Qarakəllə yurdunun adı kişiləri olmadığından bu sözlər heç kəsə dəymirdi, hamının başının üstündən keçib gedirdi. Günlü, günəşli havada yurda dolu yağırmış kimiydi. Varının-dövlətinin, malının-qoyununun ətəyinə, böyüdüb çəpərlədikləri həyətinin küncünə, qapı itlərinin səsinə sığınmış Qarakəllə kökünün uzaq-uzaq qohumları Qarakəllə kökünə qohum olduqlarını gizlədib,
 
-uzaq qohum olduqlarına sevinə-sevinə başlarını tərpədib razılıqlarını bildirirdilər. Qarakəllələrin sürüləri arvad umuduna qaldı. Qurdlar arxacılara çəhlim saldı. Göy ağızlı itləri yiyəsizləyib çeyillik kimi çürüməyə başladı. Kəhər kİŞnədən, at səyirdən, dağlara gözəlləmə oxuyan olmadı. Dərələrin qulağı batdı, dağlar aşılmaz, əlçatmaz göründü. Dağların döşündəki Qarakəllə arxacları illərdən-illərə yadda qalan Qarakəllə kİŞilərinin adı kimi saraldı, yaşıllandı, saraldı, yaşıllandı.
+uzaq qohum olduqlarına sevinə-sevinə başlarını tərpədib razılıqlarını bildirirdilər. Qarakəllələrin sürüləri arvad umuduna qaldı. Qurdlar arxacılara çəhlim saldı. Göy ağızlı itləri yiyəsizləyib çeyillik kimi çürüməyə başladı. Kəhər kişnədən, at səyirdən, dağlara gözəlləmə oxuyan olmadı. Dərələrin qulağı batdı, dağlar aşılmaz, əlçatmaz göründü. Dağların döşündəki Qarakəllə arxacları illərdən-illərə yadda qalan Qarakəllə kişilərinin adı kimi saraldı, yaşıllandı, saraldı, yaşıllandı.
 
-Sağ qalan Qarakəllə arvadları, qızları gülüşlərini, inəkləri südünü çəkdi, qoyunları yunun tökdü, havalı-havalı toysun ilxıları yağışlara, boranlara, yellərə qarışa-qarışa Əyriqarın dörd yanında çarx döydü. Birdən-birəcə iri yapıncılara sığmayan, dağlara qaya kimi yaraşan Qarakəllə kİŞiləri, oğlanları, yamaclara yamac çiçəyi kimi yaraşan qızları, bir vaxtlar Alay babanın axtardığı dərmanlıq çatan otu təki yox oldular.
+Sağ qalan Qarakəllə arvadları, qızları gülüşlərini, inəkləri südünü çəkdi, qoyunları yunun tökdü, havalı-havalı toysun ilxıları yağışlara, boranlara, yellərə qarışa-qarışa Əyriqarın dörd yanında çarx döydü. Birdən-birəcə iri yapıncılara sığmayan, dağlara qaya kimi yaraşan Qarakəllə kişiləri, oğlanları, yamaclara yamac çiçəyi kimi yaraşan qızları, bir vaxtlar Alay babanın axtardığı dərmanlıq çatan otu təki yox oldular.
 
 Qanıq yurdunun, Qurtan ağanın adamları Qarakəllə ilxılarına at saldılar, kəmənd atdılar, tuta bilmədilər. Kəhərlərin çoxu yiyəsizlikdən hürküb özlərini qayalardan atdılar, soyuğa dözə bilməyənlər soyuqdan öldü. Qışdan çıxanlar qış tükü gətirib qıllanmışdılar. Əmisiz, dayısız, qorxa-qorxa ürəksiz-ürəksiz böyüyən Qarakəllə uşaqları da o biri uşaqlara qarışıb dağların, yaylaqların döşündə öz atlarını görüb uzaqdan-uzağa qışqırışırdılar:
 
@@ -3096,7 +3096,7 @@ Təzə, pıtırğalı otlar bitmişdi, yeriyirdilər - ayaqlarından
 
 yapışırdı, dərirdilər - əllərindən. Yeri-yurdu bürüyüb üz verib
 
-komalara qədər gəlib çıxmışdı. Elə bil, hamının səsi su çəkmİŞdi,
+komalara qədər gəlib çıxmışdı. Elə bil, hamının səsi su çəkmişdi,
 
 kallaşıb ağırlaşmışdı. Sulu yerlərin otu çürüyürdü, susuz yerlərin
 

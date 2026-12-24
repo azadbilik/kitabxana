@@ -34,7 +34,7 @@ Molla İbrahimxəlil: (kəmali-yəsdə) Dəxi bundan artıq nə edəçəksiniz k
 
 Nuxulular: (heyrətlə) Ağa, biz sizin buyruğunuza görə gəldik; otuz gün bu gün tamamdır.
 
-Molla Ibrahimxəlil: Axı, mən demişdim ki, otuz gündən sonra. Bunun mənası budur ki, otuz gün ötürüb otuz birinci gündə gərək gələydiniz ki, iksir hazır olmuş və gümüş kürədən çıxmış olardı. Siz gəldiniz otuzuncu gündə, iksirin butədə qaynamaq vaxtında. Ax, ax, ax!
+Molla İbrahimxəlil: Axı, mən demişdim ki, otuz gündən sonra. Bunun mənası budur ki, otuz gün ötürüb otuz birinci gündə gərək gələydiniz ki, iksir hazır olmuş və gümüş kürədən çıxmış olardı. Siz gəldiniz otuzuncu gündə, iksirin butədə qaynamaq vaxtında. Ax, ax, ax!
 
 Nuxulular: Hələ ki, belə ittifaq düşübdür, biz bilməmişik. İndi bunun çarəsi nədir?
 Molla İbrahimxəlil: Dəxi əsla çarəsi yoxdur, nə iksir əmələ gələr, nə gümüş olar, məgərinki siz... Əlac münhəsirdir ancaq buna...
@@ -86,7 +86,7 @@ Sair nuxulular: (başların yuxarı qovzuyub) Uf, lənətə gələsiniz meymunla
 
 Molla İbrahimxəlil cəld butəyə bir zad tullayır ki, nuxulular başları yuxarı görmürlər. Bırdən butədən güllə kimi qığılcımlar sıçrayıb hər tərəfə dağılır, butə part edir. İksiri-mövhum barıt kimi havaya uçur. Od hər tərəfə səpələnir, tüstü havanı basır. Molla Həmid körüyün dalısından hövlnak gerı sıçrayır. Molla İbrahimxəlil ikiəlli saqqalının tükünü yolur; gah dizinə çırpır və gah fəryad edir.
 
-Molla Ibrahimxəlil: (nuxululara fəryad ilə) Evinizi allah yıxsın! Bu nə işdir etdiniz? Evinizi
+Molla İbrahimxəlil: (nuxululara fəryad ilə) Evinizi allah yıxsın! Bu nə işdir etdiniz? Evinizi
 allah yıxsın! Qapınız çırpılsın! (Başının tükünü yolur, dizinə çırpır.)
 
 Nuxulular: Ağa, sakit ol! Aram tut. Olacağa çarə yoxdur. İndi bizim təklifimiz nədir?

@@ -115,7 +115,7 @@ Ad dəyişir, insan adla dəyişmir.
 Tusər şahdı, “Ağ” da onun başbaşı,
 Addımladı şah onunla yanaşı,
 Turan, İran, Türklər, Farslar barışır,
-Iki kökdür, bir ağacda qarışıb,
+İki kökdür, bir ağacda qarışıb,
 Ad dəyişir, insan adla dəyişmir.
 
 Dinclik, düzlük, bolluq alır İranı,
@@ -152,7 +152,7 @@ Ad dəyişir, insan adla dəyişmir.
 
 ***
 
-Iran, Turan qardaşlaşdı, bir oldu,
+İran, Turan qardaşlaşdı, bir oldu,
 Bir olanda qanlı gözlər bərəlir.
 Qonaq gəldi Parsa Tunqər, Elçiçək,
 Bir olanda qanlı gözlər bərəlir.

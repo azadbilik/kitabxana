@@ -20,7 +20,7 @@ Qınaya bilmərəm öz ürəyimi,
 Ürəyim heç zaman yanılmamışdır.
 
 Bir körpə qaranquş qanadı kimi
-GərilmİŞ o qaşlar
+Gərilmiş o qaşlar
 mənə tanışdır.
 
 Hələ ilk çağında gənc baxtımızın

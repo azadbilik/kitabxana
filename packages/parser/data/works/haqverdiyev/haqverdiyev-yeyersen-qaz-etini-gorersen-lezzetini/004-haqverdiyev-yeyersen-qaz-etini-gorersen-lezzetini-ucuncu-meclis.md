@@ -20,9 +20,9 @@ status: DRAFT
 
 **Güllü**. Nə danışacağam, görürsən oturub öz günümə ağlayıram.
 
-**Hacı Mehdi**. Balam, qəzanın işi belədir. Bizilən deyil ki! Bir vaxt var idi ki, pulumuz da var idi, malımız da, yaxşı hörmətimiz də. Amma İndi fələyin beli sınsın, çərxi tərsinə döndü, düşdük kasıb olduq. Əlbəttə, Allah belə məsləhət görübmüş, eybi yoxdur, Allah kərİmdir. Bəlkə yenə gələcəkdə əlimizə pul gəldi. Kim bilir olacağı? Sən ancaq Allaha şükür elə. (Cibindən çubuq çıxardıb çəkir.)
+**Hacı Mehdi**. Balam, qəzanın işi belədir. Bizilən deyil ki! Bir vaxt var idi ki, pulumuz da var idi, malımız da, yaxşı hörmətimiz də. Amma İndi fələyin beli sınsın, çərxi tərsinə döndü, düşdük kasıb olduq. Əlbəttə, Allah belə məsləhət görübmüş, eybi yoxdur, Allah kərimdir. Bəlkə yenə gələcəkdə əlimizə pul gəldi. Kim bilir olacağı? Sən ancaq Allaha şükür elə. (Cibindən çubuq çıxardıb çəkir.)
 
-**Güllü**. Mən də bilirəm Allah kərİmdir. Sən acından ölmək ilə Allah kərimlikdən düşməyəcək. Hələ bircə gör, bir azca pulun varsa, bir-iki manat ver, bacılığım gələcək, bu günləri görüm ona nə bişirərəm.
+**Güllü**. Mən də bilirəm Allah kərimdir. Sən acından ölmək ilə Allah kərimlikdən düşməyəcək. Hələ bircə gör, bir azca pulun varsa, bir-iki manat ver, bacılığım gələcək, bu günləri görüm ona nə bişirərəm.
 
 **Hacı Mehdi**. Ay arvad, axır bu nə qonaqbazlıqdır? Gündə qonaq, gündə qonaq. Axır özün görürsən ki, mən lap dağılmışam, tərk olmuşam. Tanrının pendir-çörəyini də tapmayıram yeməyə. Ay biinsafın qızı biinsaf.
 
@@ -54,7 +54,7 @@ status: DRAFT
 
 **Məşədi İman**. Hacı özün yaxşı bilirsən ki, mən bir alış-verişçi babayam, sənətimiz alqı-satqıdır. Bu gün gərək gedəm yaylağa, kürdlərdən yağdan, yundan yığam. İndi, başına dönüm, hacı, əgər mümkün olsa, bizim o iyirmi manatı iltifat eləyəsən.
 
-**Hacı Mehdi**. Məşədi Iman, ola bilərmi ki, bir az səbr eləyəsən? Əlbəttə, on günədək hər tövr olsa sənin pulunu, özümdən-özgədən, tapıb verərəm.
+**Hacı Mehdi**. Məşədi İman, ola bilərmi ki, bir az səbr eləyəsən? Əlbəttə, on günədək hər tövr olsa sənin pulunu, özümdən-özgədən, tapıb verərəm.
 
 **Məşədi İman**. Xeyr, hacı, dayana bilmərəm, sabah günortaya yola düşəcəyəm. Yoldaşlarım sabah gedirlər, gərək mən də gedəm. Sözün doğrusu, mən dəxi artıq gözləyə bilmərəm. Nə qədər gözləmişəm, bəsdir. Bir ay deyil, iki ay deyil, üç ay deyil. Gör mən necə adamam ki, bu çanacan səbr eləmişəm. Əgər bir ayrı adam olsaydı, gəlib sənin qapının dabanını çıxartmışdı.
 
@@ -102,7 +102,7 @@ status: DRAFT
 
 **Hacı Mehdi**. Bəli, buyurunuz.
 
-**Nəbi**. Bu gün Güllü gəlib evə, ağlayır, deyir ki, mən orada dolana bilmirəm. Görünür korluq çəkir, ac qalır. Mən də, doğrusu, atayam, ürəyim qızıma yanır, yazığım gəlir və bilirəm də, siz bir az əli aşağı olmusunuz. Sənə də iki övrət saxlamaq çətİndir. Mənim qızım da, allaha şükür, sənin evində beş-altı ildir övrətlik edir. İndi ki uşağı-zadı da olmayıbdı, xahiş edirəm sizdən: gəl sən bu qızın talağını ver, aparım evimə, sənin də işin bəlkə bir az yüngülləşə.
+**Nəbi**. Bu gün Güllü gəlib evə, ağlayır, deyir ki, mən orada dolana bilmirəm. Görünür korluq çəkir, ac qalır. Mən də, doğrusu, atayam, ürəyim qızıma yanır, yazığım gəlir və bilirəm də, siz bir az əli aşağı olmusunuz. Sənə də iki övrət saxlamaq çətindir. Mənim qızım da, allaha şükür, sənin evində beş-altı ildir övrətlik edir. İndi ki uşağı-zadı da olmayıbdı, xahiş edirəm sizdən: gəl sən bu qızın talağını ver, aparım evimə, sənin də işin bəlkə bir az yüngülləşə.
 
 **Hacı Mehdi**. Ay ağa Nəbi, sən bu təklifi mənə eləmə. Çünki övrət boşamaq asan iş deyil. İndiyədək saxlamışam, yenə bir tövr səbr eləsin, bəlkə Allah yenə elə bir iş düzəltdi ki, əlimə pul saldım. Deyirlər vağzalda buğda bir az baha olub. Fikrim var ki, bir dövlətli adam ilə şərik olum. Pulu ondan, zəhməti məndən. Arpa, buğda aparam satam, bəlkə bir sayaq ola.
 

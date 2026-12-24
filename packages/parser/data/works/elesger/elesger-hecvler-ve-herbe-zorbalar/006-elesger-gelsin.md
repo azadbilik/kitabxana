@@ -24,5 +24,5 @@ Gətirməsin üzr-bəhana, gəlsin!
 
 Ələsgərəm, mən tutaram bu bəhsi
 Hardan çıxdı abi-həyat çeşməsi?
-Neçə fərddi “Ismi-əzəm” duası?
+Neçə fərddi “İsmi-əzəm” duası?
 Zikr eləsin, dildə nişana gəlsin!

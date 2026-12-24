@@ -145,7 +145,7 @@ Qoşun keçdikdən çox sonra qoşun komandanı Helmi bəy və siyası komandan 
 
 Mirzağa Bülluri bir az düşündükdən sonra cavab verdi:
 
-– Xalqımız cİrandostə və millətpərəst bir xalqdır, onların ruhun: təkan vermək lazımdır. Biz öz gətirdiyimiz qüvvənin dəyərli bi qüvvə olmadığına inanırıq. Bizim istinad etdiyimiz qüvvə daxildək qüvvədir, ellər, əşirətlər, istiqlaliyyət tərəfdarı olan bütün xanla bizim arxamızdadır. Səsimizə bütün İran səs verəcəkdir. Mən siz: söz verirəm ki, on günün içərisində Təbrizə əlli min atlı yığılacaqdır Ağa, biz yalnız Təbriz məsələsini yox, bütün İran, bəlkə, Qafqa: məsələsini qoymuşuq. Bu söz Ərkan paşanın dilindən eşitdiyim sözlərdir ki, sizə ərz edirəm. Mən sizə təəccüb edirəm, sizin bu hərəkata soyuqqanlı baxmağınıza heç bir məna verə bilmirəm. Halbuk siz İranın azadlığı uğrunda hamıdan artıq çalışmışsınız.
+– Xalqımız cirandostə və millətpərəst bir xalqdır, onların ruhun: təkan vermək lazımdır. Biz öz gətirdiyimiz qüvvənin dəyərli bi qüvvə olmadığına inanırıq. Bizim istinad etdiyimiz qüvvə daxildək qüvvədir, ellər, əşirətlər, istiqlaliyyət tərəfdarı olan bütün xanla bizim arxamızdadır. Səsimizə bütün İran səs verəcəkdir. Mən siz: söz verirəm ki, on günün içərisində Təbrizə əlli min atlı yığılacaqdır Ağa, biz yalnız Təbriz məsələsini yox, bütün İran, bəlkə, Qafqa: məsələsini qoymuşuq. Bu söz Ərkan paşanın dilindən eşitdiyim sözlərdir ki, sizə ərz edirəm. Mən sizə təəccüb edirəm, sizin bu hərəkata soyuqqanlı baxmağınıza heç bir məna verə bilmirəm. Halbuk siz İranın azadlığı uğrunda hamıdan artıq çalışmışsınız.
 
 Təbrizə yetişdik, mən öz fikrimi Bülluriyə deməli idim, buna görə də ona uzun danışmaq imkanı verməyib sözə başladım:
 

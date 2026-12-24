@@ -18,7 +18,7 @@ Bir odlu su ki, onda olur dərdin əlacı.
 Ver bol-bol içim, qoyma məni atəşə həsrət,
 Onsuz da başım dərdli olub, çəkmiş əziyyət.
 Ver atəşə bənzər o suyun xoş əməlindən
-Içdikcə sənə gizli qalan sirlər açım mən.
+İçdikcə sənə gizli qalan sirlər açım mən.
 Mey ver ki, o xoş ətirlərin üstümə saçsın,
 Yüz arzu xəzinəm üzümə qapısın açsın.
 Bir mey ki, onun rəngi qızıl, qırmızı qandır,
@@ -29,5 +29,5 @@ Ol gün ki, əzəl camını mən xəstəyə verdin,
 Açdın dilimi, canlı bir İnsana çevirdin.
 Gün yetdi, zaman çatdı, ürək, dil səsi gəldi,
 Qondu başıma cami-əzəl nəşəsi gəldi.
-Indi gəl otur, dinlə məni, dinlə dərindən,
+İndi gəl otur, dinlə məni, dinlə dərindən,
 Sirlər qapısın lay-lay açım dinlə, eşit sən!

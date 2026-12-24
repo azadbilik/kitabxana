@@ -21,7 +21,7 @@ Neçə məğrurları qərq etdin, a məğrur Xəzərim!
 Bəlkə sənsən deyirəm ərzin əzəl bəstəkarı,
 Gecə-gündüz köpürən nəğmələri gur Xəzərim.
 
-Şahlanan dalğalarında bəyaz atlar kİŞnər,
+Şahlanan dalğalarında bəyaz atlar kişnər,
 Yoxsa dəryaya düşüb ləşkəri-Teymur, Xəzərim?!
 
 Hansı aşiq yenə də yelkən açıb qoynunda,

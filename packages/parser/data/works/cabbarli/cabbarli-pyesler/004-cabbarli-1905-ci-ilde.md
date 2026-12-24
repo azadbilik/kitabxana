@@ -33,7 +33,7 @@ Allahverdi Əsri yan – Qarabağ kəndlisi (erməni)
 Nabat – onun arvadı
 Eyvaz – onun oğlu, inqilabçı-işçi
 Sona – Allahverdinin qızı
-Imam verdi – Qarabağ kəndlisi (azərbaycanlı)
+İmam verdi – Qarabağ kəndlisi (azərbaycanlı)
 Gülsün – onun arvadı*
 Baxşı – onun oğlu
 Volodya – inqilabçı-işçi

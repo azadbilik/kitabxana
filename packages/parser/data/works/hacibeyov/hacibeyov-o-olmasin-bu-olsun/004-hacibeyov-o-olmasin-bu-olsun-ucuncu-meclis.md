@@ -182,7 +182,7 @@ Həsənbəy (bərkdən). Ya ne pozvolyu, çtobı….
 *Əsgər, Rza tez durub bunların aralarına girirlər ki, aralaşdırsınlar.*
 
 Məşədi Qəzənfər. Bunların hamısı, görünür ki, mənim xəznəmin suyunun təsirindəndir.
-Məşədi Ibad (onlara). Bura bax, a!… Cəncəl eləmək neyçün? Kişinin hamamında iki saatdır ki, müftə çimibsiniz, hələ bir durub cəncəl də salırsınız? Eyibdir ki…. (Sükut; hamamçıya müraciətən). Məşədi Qəzənfər, sənin yadına gəlməz; çünki çox kiçikdin, mən ilk toy eləyəndə ki, mərhum Kərbəlayı Murtuzanın qızı, rəhmətlik Sonanı almışdım, toy həmin bu hamamda oldu. O zaman sənin oturduğun yerdə rəhmətlik sənin atan Məşədi Səməndər əyləşmişdi. Çıxanda durdum pul verməyə, dedi: ayıbdır ki…. Nə qədər eylədim, pul almadı, yalvardım-yaxardım, almadı ki, almadı…. Qərəz, rəhmətlik çox gözəl kişi idi….
+Məşədi İbad (onlara). Bura bax, a!… Cəncəl eləmək neyçün? Kişinin hamamında iki saatdır ki, müftə çimibsiniz, hələ bir durub cəncəl də salırsınız? Eyibdir ki…. (Sükut; hamamçıya müraciətən). Məşədi Qəzənfər, sənin yadına gəlməz; çünki çox kiçikdin, mən ilk toy eləyəndə ki, mərhum Kərbəlayı Murtuzanın qızı, rəhmətlik Sonanı almışdım, toy həmin bu hamamda oldu. O zaman sənin oturduğun yerdə rəhmətlik sənin atan Məşədi Səməndər əyləşmişdi. Çıxanda durdum pul verməyə, dedi: ayıbdır ki…. Nə qədər eylədim, pul almadı, yalvardım-yaxardım, almadı ki, almadı…. Qərəz, rəhmətlik çox gözəl kişi idi….
 
 *Hamı bir-bnrinə baxıb himləşir.*
 

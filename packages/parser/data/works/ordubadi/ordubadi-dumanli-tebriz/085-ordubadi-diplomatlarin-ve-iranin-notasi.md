@@ -141,7 +141,7 @@ Bu teleqram oxunduqdan sonra miss Hama İran xariciyyə nazirinin Rusiyanın Teh
 
 – Haman bu müxtirə məktubunda da, Tehran hökuməti mövcud olan əlaqəsizliyin nədən ibarət olduğunu izah etmişdir, – deyə məktubu oxudu.
 
-dİran xariciyyə naziri tərəfindən Rusiyanın Tehran səfiri Korostovtsevə
+diran xariciyyə naziri tərəfindən Rusiyanın Tehran səfiri Korostovtsevə
 
 12 iyun 1914-eü il
 

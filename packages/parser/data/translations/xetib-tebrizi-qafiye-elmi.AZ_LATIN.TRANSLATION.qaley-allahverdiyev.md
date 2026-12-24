@@ -282,7 +282,7 @@ Burada bə daxil, əlif təsis, ləm isə ravidir. Adətən insanın ağlına g�
 
 Onlar 6 olurlar: məcra, nəfəz, həzv, rəss, işbə və təvcih.
 
-MƏCRA /məcra, axın, yol, istiqamət, gedİŞ/- Ravi hərfinin hərəkəsi belə adlanır. O, ləm hərfinin kəsrəsi kimidir.Deyildiyi kimi:
+MƏCRA /məcra, axın, yol, istiqamət, gediş/- Ravi hərfinin hərəkəsi belə adlanır. O, ləm hərfinin kəsrəsi kimidir.Deyildiyi kimi:
 
 Qifa nəbki min zikrə həbibin və mənzili
 Dayan, sevgili cananı və yurdunu yada salıb ağlayaq.

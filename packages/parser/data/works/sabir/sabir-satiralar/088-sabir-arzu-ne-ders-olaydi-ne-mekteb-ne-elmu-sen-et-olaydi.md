@@ -31,7 +31,7 @@ Nə mətbəə, nə mühərrir və nə təbaət olaydı!
 Nə Şərq olaydı, nə Əqsayi-şərq, həm nə Japonya,
 Nə onların hünəri xəlqə dərsi-ibrət olaydı!
 Nə nəfxi “Sur”i-Cəhangir və nə Məlik-Mütəkəllim,
-Nə bə’zi kişvəri-Iranda bu ləcaçət olaydı!
+Nə bə’zi kişvəri-İranda bu ləcaçət olaydı!
 Nə Türkiyədə bu qanun-əsasi nəşr olunaydı,
 Nə biədəb yeni türklərdə bunca cür’ət olaydı!
 Nə xortlayaydı bu şəkl ilə “Molla Nəsrəddin”, ey kaş!

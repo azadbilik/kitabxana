@@ -33,14 +33,14 @@ Guşeyi-zindan sənə iştə məkan oldumu?
 
 Mən demədimmi sənə başda otur tac tək,
 Durma müqabil bəla tirinə amac tək,
-Istəmə hürriyyəti fə’leyi-möhtac tək3,
+İstəmə hürriyyəti fə’leyi-möhtac tək3,
 Balü pərin nagəhan tirə nişan oldumu?
 Şimdi sənə mən deyən mətləb əyan oldumu?!
 
 Mən demədimmi sənə girmə işə can ilən,
 Xovf elə, sallaşma çox bəylər ilən, xan ilən,
-Olmagilən həmrəviş məclisi-Iran ilən,
-Məclisi-Iranda bir şövkətü şan oldumu?
+Olmagilən həmrəviş məclisi-İran ilən,
+Məclisi-İranda bir şövkətü şan oldumu?
 Şimdi sənə mən deyən mətləb əyan oldumu?!
 
 Mən demədimmi sənə həzrəti-zişanları,

@@ -18,7 +18,7 @@ Yad edib şəmi-rüxün, istərəm atəşdə yanam,
 Səpmə su bu oda, ey dideyi-xunbar, bu gecə.
 
 Qətlimin vədəsini sübhə qoyub, sübhə kimi
-Intizar öldürəcəkdir məni, ey yar, bu gecə.
+İntizar öldürəcəkdir məni, ey yar, bu gecə.
 
 Kuyi-yarə, dayan, ey nalə ki, gizlin gedirəm,
 Məni rüsvayi-cahan eyləmə, zinhar, bu gecə.

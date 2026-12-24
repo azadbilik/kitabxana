@@ -106,7 +106,7 @@ Məni udan eniş nədi?..
 Dilimdəki qabarı aç!
 Açammazsan, gəzmə əlac!
 Arzularım ac-yalavac,
-Üstümə dağlar kİŞnədi!
+Üstümə dağlar kişnədi!
 
 Yurdum nədi, köçüm nədi?!
 Biləmmədim suçum nədi!

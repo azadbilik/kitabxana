@@ -17,7 +17,7 @@ Hali-dildən ola hər rəng ilə olsa xəbərin.
 Hərə bir can ola, ey kaş, bu qan qətrələri,
 Ola bir-bir sənə qurban bizə düşsə güzərin.
 
-Istərəm sən ova çıxdıqda şikarın mən olam,
+İstərəm sən ova çıxdıqda şikarın mən olam,
 Sənə olduqda fəda ta mənə düşsün nəzərin.
 
 Seyrə çıxsan edərəm xəlqi fəğanla məşğul,

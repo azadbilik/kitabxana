@@ -96,7 +96,7 @@ Yıldırım. Əvət, iştə Cücə bir dahi!
 Yıldırım. Sonra... Daha sonra?
 Cücə. Bən devlətimi təhəmmül və mürüvvətlə idarə etdim. Xəlqi ümid ilə qorqu arasında tutdum. Bir çoq nifaqlara rast gəldim, əziyyət və möhnətlər çəkdim, acı sözlər vətöhmətlər eşitdim. Fəqət bəni tənqid edən  şımarıq, qəlbi kor cahillərə əhəmiyyət belə vermədim. Yalnız çalışdım, təşəbbüs və fəaliyyətimlə hər kəsi susdurmağa müvəffəq oldum. Hər işdə vətəndaşlarımla müşavirə etdim. Xain və fitnəçi vükəlayı yanıma uğratmadım. Daima məiyyətimdə əsalət və  nəcabət,  əqil və  kəyasət aradım. Daima ordu və  rəiyyətin  əhvalını eyiləşdirməyə çalışdım.
 Yıldırım. Ya şu tökdüyün qanlara, şu qopardığın tufanlara nə mə’na verəlim?
-Cücə. Bən həqq və ədalət nümayəndəsiyim. Əgər bir məmləkətdə zülm və istibdad güclənirsə, kənardan baqıb duramam. Xəlqin əmniyyəti için zülmün kökünü qazımaq və o məmləkəti uslandırmaq istərim. Iştə buna görədir ki, Xorasana girdim, bütün Iranı
+Cücə. Bən həqq və ədalət nümayəndəsiyim. Əgər bir məmləkətdə zülm və istibdad güclənirsə, kənardan baqıb duramam. Xəlqin əmniyyəti için zülmün kökünü qazımaq və o məmləkəti uslandırmaq istərim. İştə buna görədir ki, Xorasana girdim, bütün İranı
 devirdim, Moskof tərəflərini sardım, Hindistana vardım. Əvət, bənim böyük Teymur... Bənim sarsılmaz imperator!.. Masqaralarda istehzalı qəhqəhələr.
 Nazim (ətrafa). Allah, allah!
 Əlipaşa. Dəhşət, dəhşət!
@@ -120,8 +120,8 @@ Nazim (rəqs bitdikdə rəqqasənin süzülüb getdiyini görüncə kəndini ala
 Yıldırım. (mültəfit olaraq gülər). Nə oluyorsun, yahu! Pəkmi xoşuna getdi?
 Nazim (niyazkar). Aman, sultanım, qüsurə baqmayınız.
 Meliça (yarımqəhqəhəylə). Zavallı adəta kəndindən keçmiş.
-Əlipaşa. Nə yapsın? Iştə ərəb ruhu, ərəb zevqi! Yalnız o deyil, bən belə bayıldım.
-Meliça. Ya, öyləmi? (Incə və nəş’əli qəhqəhədən sonra). Aman, doktor çağıralım.
+Əlipaşa. Nə yapsın? İştə ərəb ruhu, ərəb zevqi! Yalnız o deyil, bən belə bayıldım.
+Meliça. Ya, öyləmi? (İncə və nəş’əli qəhqəhədən sonra). Aman, doktor çağıralım.
 Yıldırım. Xayır, doktora hacət yoq, o getdiyi kibi Paşa həzrətləri ayıldı.
 Əlipaşa. Əvət, gerçəkdən öylədir. (Meliça qalqır.) Nə oldu, niçin qalqdınız?
 Meliça. Artıq gedirim.
@@ -146,7 +146,7 @@ Cücə (sırıtaraq Yıldırımın qucağına). O, dəlidir, sən də abdal! (Q�
 Yıldırım. Sus, ədəbsiz! O halda sən nə olursun?
 Cücə (sədri-ə’zəmə işarətlə). Bən də sənin quyruğunun quyruğu... (Qəhqəhə)
 Yıldırım. Pəki, sənin quyruğun?
-C ü cə (Nazimi göstərir). Iştə! Seyr edə bilirsiniz.
+C ü cə (Nazimi göstərir). İştə! Seyr edə bilirsiniz.
 (Qəhqəhə)
 Nazim (ətrafa). Allah, allah! Şu hərif çıldırmış. (Salonu tərk edər.)
 Yıldırım. Haydı, yetişir, dəf’ ol! Sən bu aqşam zəhərli bir dikən, sərsəm bir eşək arısı, quduz bir köpəksin.

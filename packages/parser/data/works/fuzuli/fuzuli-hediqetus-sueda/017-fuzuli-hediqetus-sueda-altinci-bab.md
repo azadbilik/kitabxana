@@ -252,7 +252,7 @@ müsalihə etmək müqərrər idi və əgər Yəzidlə İmam Həsən müqabilə 
 müqatilə etmək namüyəssər idi. Və hər birinün məqamı əzəldən müqəddər idi və
 bidayədən müqərrər.
 
-"Şəvahidün-Nübüvvət"də məsturdur ki, Həzrəti-Izəd Bəni-Ümməyə mülkin
+"Şəvahidün-Nübüvvət"də məsturdur ki, Həzrəti-İzəd Bəni-Ümməyə mülkin
 Həzrəti-Rəsula ərz etdikdə, Həzrəti-Rəsul gördü [əşrari-Bəni-Üməyyə] birbirinin
 əqəbincə minbərə çıxarlar. Bu halət ol Həzrətə düşvar gəlüb, mütəfəkkir
 olduqda təsliyeyi-xatir üçün sureyi-"İnna ə’təynakə’l-Kovsər" nüzul etdi ki,
@@ -425,7 +425,7 @@ Həzrətin rəngi-mübarəki zümürrüdfam olub, ətrafinda olan əhibbadan sua
 ki: "Rəngim nə gunədur?" Dedilər: "Səbzdür". Həzrəti-Hüseynə baxub ayıtdı:
 "Səddəqə Rəsulullah". Hüzzariməclis istifsari-məzmun etdikdə ayıtdı: "Cəddi-büzürgvarim
 bir gün buyurdu ki, rövzeyi-cinanda seyr edərkən əhli-aləmin birbir
-məqamların bana ərz etdilər. Iki qəsr gördüm, biri lə’ldən və biri
+məqamların bana ərz etdilər. İki qəsr gördüm, biri lə’ldən və biri
 zümürrüddən ki, şü’aləri afitabi-tabana tə’n edərdi. Rizvandan sual etdüm ki, bu
 qəsr kimlərə mənsubdur? Dedi: "Biri İmam Həsənün və biri İmam
 Hüseynindür". [Dedim] aya, ixtilafi-lövnə səbəb nədür? Rizvan xamuş olub bən

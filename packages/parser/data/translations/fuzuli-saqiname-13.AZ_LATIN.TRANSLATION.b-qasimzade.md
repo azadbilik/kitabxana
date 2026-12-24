@@ -20,7 +20,7 @@ Sirr sandığına xeyli onun oxşarı vardı.
 Qapısını əqil xəznədarı təkcə açardı.
 
 Bir lövh ki, basıb yar kimi öz bağrına bir baş,
-Işlərdi onun sinəsinə nəqşini nəqqaş.
+İşlərdi onun sinəsinə nəqşini nəqqaş.
 
 Həm bir gəmi ki, vardı içərisində gümüş, zər.
 Atmış yükünü sahilə coşqun, dəli yellər.

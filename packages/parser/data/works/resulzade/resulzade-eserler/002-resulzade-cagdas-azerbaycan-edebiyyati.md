@@ -15,9 +15,9 @@ status: DRAFT
 ---
 Bir neçə ay əvvəl Azərbaycanın mədəni ənənələrindən bəhs edərkən bu mövzunun bir hissəsinə toxunduq, orada XIX yüzillikdə Azərbaycan ədəbiyyatının keçdiyi mərhələləri göstərdik, onun 1905-ci il rus inqilabından sonrakı inkişaf mərhələsindəki şəxsiyyətlərini qeyd etdik və nəhayət, 1918-ci ildə milli Azərbaycan Respublikasının qurulması və istiqlalının elanına qədər baş verən ədəbi hadisələr üzərində dayandıq və söhbətimizi burada qurtardıq.
 
-Indi söhbətimizi həmin yerdən başlayacaq və sözü yaşadığımız günlərə keçirməyə səy edəcəyik. Bunu edərkən, dəmir pərdə arxasındakı hadisələrə aid qaynaqlardan kifayət qədər istifadə etmək üçün bütün imkanlara, təəssüf ki, malik olmadığımızı nəzərə almanızı da ayrıca rica edəcək, yol veriləcək nöqsanlar üçün öncədən üzr istəyəcəm.
+İndi söhbətimizi həmin yerdən başlayacaq və sözü yaşadığımız günlərə keçirməyə səy edəcəyik. Bunu edərkən, dəmir pərdə arxasındakı hadisələrə aid qaynaqlardan kifayət qədər istifadə etmək üçün bütün imkanlara, təəssüf ki, malik olmadığımızı nəzərə almanızı da ayrıca rica edəcək, yol veriləcək nöqsanlar üçün öncədən üzr istəyəcəm.
 
-Milli Azərbaycan Respublikasının qurulduğu 1917-ci və 1918-ci illərdə Azərbaycan xalqı tarixinin ən həyəcanlı günlərini yaşayırdı. Ədəbiyyat bu həyəcana tərcüman olur, milli istiqlal günlərinə yaxınlaşmanın şövq və sevinci içində yaşayır, böyük ümidini bütün həssaslığı ilə tərənnüm edirdi. Indi soyuq Sibirin uzaq tundralarında, sovet cəlladlarının vəhşi işgəncələrinə dəvam gətirməyərək, Vətən mücahidlərinin bəxtinə düşmüş əcəl camını içmiş şair Əliyusif hadisələrin inkişafını bu ilhamlı beytlərlə təsvir edirdi:
+Milli Azərbaycan Respublikasının qurulduğu 1917-ci və 1918-ci illərdə Azərbaycan xalqı tarixinin ən həyəcanlı günlərini yaşayırdı. Ədəbiyyat bu həyəcana tərcüman olur, milli istiqlal günlərinə yaxınlaşmanın şövq və sevinci içində yaşayır, böyük ümidini bütün həssaslığı ilə tərənnüm edirdi. İndi soyuq Sibirin uzaq tundralarında, sovet cəlladlarının vəhşi işgəncələrinə dəvam gətirməyərək, Vətən mücahidlərinin bəxtinə düşmüş əcəl camını içmiş şair Əliyusif hadisələrin inkişafını bu ilhamlı beytlərlə təsvir edirdi:
 
 Çox dolaşdım əski Şərqin ölü, hissiz yurdunu,
 Sübh olmuşdu, fəqət bir oyanan görmədim.
@@ -70,7 +70,7 @@ Həmin yazıçının “Anamın kitabı” adlı başqa bir əsəri də çox bö
 
 Süleyman bəy Axundzadənin “Laçın yuvası” adlı pyesi də eyni cür qarşılanmışdır. Əhvalat Qarabağda cərəyan edir. Azərbaycanlı gənc bir kommunist Qarabağın keçilməz meşələrindən birində yerləşən bəy qəsrini tutur. İnqilabçının nişanlısı olan qız ondan üz çevirir. Lakin ingilabçı uzun bir monoloqla qızı inandırmağa çalışır, inqilabın lazım olduğunu ona sübut etmək istəyir. “Yalnız bu yolla müsəlman məmləkətlər dünya imperializminin əlindən qurtulacaqlar” deyir.
 
-Pyesin sosial səbəbə deyil, sadəcə siyasi taktikaya dayanan bu inqilabçılığı qırmızı senzuraya çox da xoş gəlməmişdi. Bu senzuraya görə Azərbaycan öz qüvvələri ilə və ictimai-iqtisadi motivlərlə sovetləşmişdir. Halbuki “Laçın yuvası”nı tutan azərbaycanlı kommunist oranı sadəcə olaraq imperializmin Şərqdəki səngərini daha yaxşı yıxa bilmək üçün tutur. Inqilab məqsəd ikən burada vasitə kimi göstərilmişdir.
+Pyesin sosial səbəbə deyil, sadəcə siyasi taktikaya dayanan bu inqilabçılığı qırmızı senzuraya çox da xoş gəlməmişdi. Bu senzuraya görə Azərbaycan öz qüvvələri ilə və ictimai-iqtisadi motivlərlə sovetləşmişdir. Halbuki “Laçın yuvası”nı tutan azərbaycanlı kommunist oranı sadəcə olaraq imperializmin Şərqdəki səngərini daha yaxşı yıxa bilmək üçün tutur. İnqilab məqsəd ikən burada vasitə kimi göstərilmişdir.
 
 “Şeyx Sənan” müəllifi Hüseyn Cavid Azərbaycanın sovetləşdirilməsindən sonra bir çox mənzumələr yazır. Bunlardan mənsur “Topal Teymur” ilə mənzum “Peyğəmbər” sovet rəhbərlərini çox məşğul edir. Şairin bu iki əsəri oxucularda olduqca dərin təsir buraxır. Öncə oynanılmasına icazə verilən “Topal Teymur” tamaşaçıları həyəcana gətirir. Dövlət teatrında pyes bir neçə dəfə oynanır. Əhali türklüyün ümumi qəhrəman tipi Teymurləngdən fövqəladə dərəcədə məmnun və coşğun olur. Məsələni sonradan başa düşən bolşeviklər pyesin göstərilməsini qadağan edirlər. “Sovet çörəyini yediyi halda tarixin panturanist tiplərini idealizə etməyə cəsarət edən” şairə qarşı sovet tənqidçiləri atəş püskürürdülər. “Topal Teymur” müəllifinə uzun zaman hiddətlənmiş hökümətin şiddətli cəzalarına qatlanmaq lazım gəlir. Onu sıxışdırırlar, qəzet sütunlarında tənqid edirlər.
 
@@ -106,7 +106,7 @@ Cəbrailin bu təlqinlərinə uyan Peyğəmbər dəvətə başlayır:
 
 Ən kiçik zərrə, ən böyük aləm
 Tanrı eşqilə rəqs edib duruyor.
-Incə bir rəmzdir, o, çox mübhəm,
+İncə bir rəmzdir, o, çox mübhəm,
 Hər böyük qəlb o rəmz için vuruyor.
 Yüksələn haqqa yaxlaşır ancaq
 Onu duymaz sürüklənən həşərat.
@@ -146,7 +146,7 @@ Peyğəmbər qılıncı əlinə alaraq deyir:
 İndi sadəcə inandırmaq deyil, məcbur etmək silahına da malik olan Peyğəmbər bir əlində “Allahın kitabı”, o biri əlində isə polad bir qılınc aşağıdakı monoloqu söyləyir:
 
 Bu qılınc, bir də bu mənalı kitab!
-Iştə kafi sizə... Yox başqa xitab,
+İştə kafi sizə... Yox başqa xitab,
 Açar ancaq bu kitab el gözünü,
 Siləcəkdir bu qılınc zülm izini.
 Haq, vətən, zövqi-səadət, cənnət
@@ -215,7 +215,7 @@ Onlar, əvət, onlar sizi çeynətməyə kafi,
 Kafi, sizi qəhr etməyə, məhv etməyə kafi...
 Mən tərk edirəm sizləri əlan, nəmə lazım!
 Heçdən gələrək, heçliyə olmaqdayım azim.
-Iblis nədir?
+İblis nədir?
 - Cümlə xəyanətlərə bais!.. -
 Ya hər kəsə xain olan insan nədir?
 - İblis.
@@ -339,7 +339,7 @@ Görürsünüz ki, bu hekayədə sovet həyatı olduqca real bir şəkildə gös
 
 Sabit Rəhmanın öncə sovet təqdirini alıb, hökümət mətbuatında çap edilən bu romanı kimi H.Axundlunun “Kələfin ucu” adlı romanı da öncə eyni şəkildə təqdir olunub, dövlət tərəfindən nəşr edilir, mükafatlandırılır, sonradan “əks-inqilabçı və müsavatçı” ruhuyla zəhərlənmiş ideyalarla bulaşıq bir əsər kimi aradan götürülür. “Kələfin ucu”nda təsvir olunan qəhrəman bir kənd uşağı ikən Bakıya gəlmiş və burada inqilabçı proletar mühitində “əsil kommunist” olmaq əvəzinə “millətçilik” ruhuyla aşılanır. Bunu öncə hiss etməmiş sovet çekistləri sonra ayılırlar, əsəri də, müəllifi də aradan götürürlər.
 
-1937-ci il radələrində bütün sovetlərdə olduğu kimi, Azərbaycanda da şiddətli təmizləmələr oldu. Qətliam dövrü deyilən bu illərdə Azərbaycandakı mədəni qüvvələr əsaslı surətdə təmizləndi. Azərbaycanın sovetləşdirilməsində mühüm rolu olan yerli kommunistlərin belə boğazlandığı bu qanlı illərdə Hüseyn Cavid, Əhməd Cavad kimi milli şairlərin də məhv ediləcəyinə şübhə yox idi. Onları və onlara bənzəyənləri meydandan götürdülər. Sadəcə cismən öldürməklə kifayətlənməyib, təmsil etdikləri ədəbi cərəyana da yeni bir istiqamət vermək istədilər. Türklük və türkçülük ideologiyası qoxuyan duyğu və düşüncələr kimi “türk” termini də qadağan edildi. Ideologiyadakı kommunizm kimi, terminologiyada da sovetizm hakim olur. Bu terminlərin İslam və Avropa sistemindən rus sisteminə keçilməsi və Azərbaycan dilində olmayan sözlərin yerinə ərəbcədən, farscadan və hətta qeyri bir türk dilindən deyil, ancaq rusca kəlmələrin qoyulması deməkdi. Böyük bir “sovet milləti” yaradılırdı. Çoxdilli sovet elləri bu millətin yüksək mənafeyinə xidmət edəcək, kiçik millətlər böyük rus milləti ilə birləşərək yolunda yüksələcəkdi. Hakim ruh bu idi. 1939-cu ildə türk xalqlarına tətbiq olunan bu mədəniyyət siyasətinin qəlibi tapıldı. Ərəb hərfləri sistemindən vaxtilə latın hərfləri sisteminə keçirilmiş türk yazıları kirillisa deyilən rus hərfləri sisteminə keçdi. O gündən etibarən ideologiyada da sözdə sovet idealı deyilən “böyük rus milləti ilə birləşmək” əsnasında yürüdülür.
+1937-ci il radələrində bütün sovetlərdə olduğu kimi, Azərbaycanda da şiddətli təmizləmələr oldu. Qətliam dövrü deyilən bu illərdə Azərbaycandakı mədəni qüvvələr əsaslı surətdə təmizləndi. Azərbaycanın sovetləşdirilməsində mühüm rolu olan yerli kommunistlərin belə boğazlandığı bu qanlı illərdə Hüseyn Cavid, Əhməd Cavad kimi milli şairlərin də məhv ediləcəyinə şübhə yox idi. Onları və onlara bənzəyənləri meydandan götürdülər. Sadəcə cismən öldürməklə kifayətlənməyib, təmsil etdikləri ədəbi cərəyana da yeni bir istiqamət vermək istədilər. Türklük və türkçülük ideologiyası qoxuyan duyğu və düşüncələr kimi “türk” termini də qadağan edildi. İdeologiyadakı kommunizm kimi, terminologiyada da sovetizm hakim olur. Bu terminlərin İslam və Avropa sistemindən rus sisteminə keçilməsi və Azərbaycan dilində olmayan sözlərin yerinə ərəbcədən, farscadan və hətta qeyri bir türk dilindən deyil, ancaq rusca kəlmələrin qoyulması deməkdi. Böyük bir “sovet milləti” yaradılırdı. Çoxdilli sovet elləri bu millətin yüksək mənafeyinə xidmət edəcək, kiçik millətlər böyük rus milləti ilə birləşərək yolunda yüksələcəkdi. Hakim ruh bu idi. 1939-cu ildə türk xalqlarına tətbiq olunan bu mədəniyyət siyasətinin qəlibi tapıldı. Ərəb hərfləri sistemindən vaxtilə latın hərfləri sisteminə keçirilmiş türk yazıları kirillisa deyilən rus hərfləri sisteminə keçdi. O gündən etibarən ideologiyada da sözdə sovet idealı deyilən “böyük rus milləti ilə birləşmək” əsnasında yürüdülür.
 
 Bu dövrdən başlayaraq, azəri və ya Azərbaycan türkcəsi yox, Azərbaycan dili, milləti və ədəbiyyatı vardır. Millət və dinin birləşməsindən yaranan mədəni mühit yox, yalnız kommunist ideologiyası və sovet vətənpərvərliyi vardır. Məhəlli və milli dəyərlər yalnız bu “müştərək və böyük vətən”in mənfəətinə uyğun gəldikdə sayılır və sevilir, əks təqdirdə əzilir və öldürülürlər.
 
@@ -600,7 +600,7 @@ Bir zəhər sunsa da, əməl doğrudu
 Türklüyün qəlbinə vurduğun neştər.
 
 Qaldıqca ruslarda diyarım mənim
-Intiqam alacaq şüarım mənim!
+İntiqam alacaq şüarım mənim!
 
 Azəri oğluyam, adımda şan var,
 Damarlarımda zülmə hayqıran qan var:
@@ -661,7 +661,7 @@ Həyat meydanına partlayışlı günlərdə atılan və sovet istilasından qa�
 Mən torpağı atəşlə yoğrulan bir diyarın,
 Doğdum yad çəkmələrlə tapdanan yaxasında.
 Ömrümü udub keçən hər qışın, hər baharın,
-Içində mən ağlaram yalnız onun yasında.
+İçində mən ağlaram yalnız onun yasında.
 
 Basdığın hər torpağın qoy cənnət olsun yeri,
 Mən onu bircə anda adlayıb keçəcəyəm.

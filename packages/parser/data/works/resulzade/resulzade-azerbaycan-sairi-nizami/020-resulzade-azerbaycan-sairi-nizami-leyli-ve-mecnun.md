@@ -69,7 +69,7 @@ Bu hadisədən sonra insanlardan büsbütün üz döndərən Məcnun, qəbiləni
 
 Bu arada atası oğlunu tapır, bir daha öyüd verir, evə çağırır. Bu, onun oğlu ilə son görüşü olur.
 Məcnun atasının ölüm xəbərini alır. Məzarı üstünə gəlir, mərsiyyələr deyir. Yenidən çöllərə düşür.
-Məcnunun artıq insanlara heç bir bağlılığı qalmamışdır. Oturub-durduğu yalnız heyvanlardır. Çölün vəhşi heyvanları ona alışmışlar, onun dalınca düşüb hər cür təhlükədən qoruyurlar. Quşlar ondan hürkmür, üstünə kölgə salır, başına, çiyinlərinə qonurlar. Ilanlar-çayanlar belə ona xətər yetirməyib diqqət göstərirlər. Yalnız heyvanlar deyil, ağaclar da onunla danışır, həsbi-hal edirlər. Bütün kainat onunla dost və aşinadır. Göydəki ulduzlar da onu anlayan “müsahiblər”idir.
+Məcnunun artıq insanlara heç bir bağlılığı qalmamışdır. Oturub-durduğu yalnız heyvanlardır. Çölün vəhşi heyvanları ona alışmışlar, onun dalınca düşüb hər cür təhlükədən qoruyurlar. Quşlar ondan hürkmür, üstünə kölgə salır, başına, çiyinlərinə qonurlar. İlanlar-çayanlar belə ona xətər yetirməyib diqqət göstərirlər. Yalnız heyvanlar deyil, ağaclar da onunla danışır, həsbi-hal edirlər. Bütün kainat onunla dost və aşinadır. Göydəki ulduzlar da onu anlayan “müsahiblər”idir.
 
 Beləcə insanlardan və insani əlaqələrdən tamamilə uzaqlaşaraq özünü təbiətə vermiş, tam şəkildə təcrid olunmuş bir vəziyyətdə ikən Leylinin yanından qasid gəlir və ona bir məktub verir. Bu məktubda Leyli sözdə ərə getsə də, əslində Məcnuna sadiq qaldığını, könlünün daim onunla bir olduğunu bildirir.
 
@@ -79,7 +79,7 @@ Leyli fürsət tapıb Məcnunu axtarmağa başlayır. Bir çəmənlikdə olarkə
 
 Burada şair Məcnunu qəlbən anlayan iki hal əhli ilə tanış edir. Bunlardan biri bağdadlı Salamdır ki, başına gələn macəradan, eşqin nə olduğundan xəbəri vardır. Bu şəxs Məcnunun halını bilib onu ziyarət etmiş, dediyi şerləri yazıya alaraq Bağdada aparmış və ədiblər arasında yaymışdır. İkincisi də, əmisi qızı Zeynəbə aşiq ikən arzusuna yetməmiş Zeyddir ki, Məcnunla yaxınlaşaraq onu duymuş və ona ürəkdən xidmət etmişdir.
 
-Ibn Salam Leylidən muradını almadan xəstələnib ölür. Ərəb adətinə görə, dul qalmış Leyli hamıdan ayrılıb özü-özü ilə qalmaq imkanı əldə etmişdir. Leyli üzdə ölən ərinə, əslində isə sevdiyi yarından ayrı düşməsinə doyunca ağlayır.
+İbn Salam Leylidən muradını almadan xəstələnib ölür. Ərəb adətinə görə, dul qalmış Leyli hamıdan ayrılıb özü-özü ilə qalmaq imkanı əldə etmişdir. Leyli üzdə ölən ərinə, əslində isə sevdiyi yarından ayrı düşməsinə doyunca ağlayır.
 
 Nəhayət, Zeyd gəlib İbn Salamın öldüyünü Məcnuna xəbər verərək, indi azad olmuş Leylinin onu qovuşmağa çağırdığını yetirmişdir.
 
@@ -96,7 +96,7 @@ Bu qəmli hekayət belə qəmli bir ehtimalla sona yetir. Aşiq özündən ayrı
 Bu vəziyyətdə Məcnunun əhatəsində olan heyvanlar da dağılışıb təbiətlərinin tələb etdiyi səmtlərə üz tutmuşlar.
 
 Zeydin təşəbbüsü və qəbilə əhalisinin iştirakı ilə Məcnunu Leylinin yanında bir məzarda dəfn edirlər.
-Iki pak sevgilinin yan-yana duran məzarları ərəblər arasında ziyarətgaha çevrilir.
+İki pak sevgilinin yan-yana duran məzarları ərəblər arasında ziyarətgaha çevrilir.
 
 Az sonra Zeyd yuxusunda Məcnun ilə Leylini cənnətdə, gözəl bir qəsrdə, qol-qola, nəşə, sevinc və səadət içində görür.
 

@@ -65,10 +65,10 @@ Qütlüğ İnanc bunları dedikdən sonra ona bir qılınc endirdi. Bir qılınc
 
 Bu vəziyyəti görən məşhur şair Fazili Toğrulun ölümünə yazdığı bir rübaisində deyirdi:
 
-Imruz, Şəha, zəmaneyi-diltəngist,
+İmruz, Şəha, zəmaneyi-diltəngist,
 Firuzeyi-dəhr, hər zəman barəngist,
 Dey ədsəri-tö ta befələk yek kəz bud
-Imruz zisəri-ta bədənəş fərsəngist.
+İmruz zisəri-ta bədənəş fərsəngist.
 
 Müharibədə Sultan Toğrulun vəziri və nədimi Kəmaləddin şair də əsir götürülmüşdü. Onu Sultan Təkişin vəziri Nizamülmülk Məsudun yanına gətirdikdə Nizamülmülk dedi:
 

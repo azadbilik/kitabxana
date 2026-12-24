@@ -36,7 +36,7 @@ Atılmış tufanlar içinə bəlkə.
 Hər yerdə işçilər dalğalanaraq,
 Zəncirli həyata kəsilmiş asi,
 Şəhər olmuş bir inqilab yuvası,
-Işçilər içində bir həyəcan var,
+İşçilər içində bir həyəcan var,
 “Qara kütlələrin” sözünə qarşı
 Böyük milyonerlər narahat olmuş,
 Yerindən qopacaq sanki zavodlar,
@@ -68,7 +68,7 @@ Hər qoçu ayrıca bir qəhrəmandı.
 Böylə bir şəhərdə kim baş qaldırır,
 Polisdən xəbərsiz bir baş qaldırır.
 Kim deməz ki, çarın valisi oğru?
-Işçilər söylərkən:
+İşçilər söylərkən:
 Bumu çarın bizlərə
 Bəxş etdiyi “ədalət”,
 “Çəkilməz bu rəzalət,
@@ -100,7 +100,7 @@ Heç bir zərər görəməz.
 Onlar bütün zərəri
 Dövlətdən alacaqlar.
 Ancaq yenə ac qalan
-Işçilər olacaqlar...
+İşçilər olacaqlar...
 Arkadaşlar, durunuz,
 Başsızlıq etməyiniz.
 Bolşevik yolu doğru,

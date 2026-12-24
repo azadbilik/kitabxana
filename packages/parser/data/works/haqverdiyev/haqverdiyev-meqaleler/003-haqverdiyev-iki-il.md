@@ -15,7 +15,7 @@ status: DRAFT
 
 Övrətlər oxuyarlar: düşmənə xəbər olsun – hasil diləklər. Düşmən sevinir.
 
-Yerlərini qaranlıq istəyən qurdlar öz işlərinə təzədən məşğul olurlar; mollalar yenə həmin təkfir torbasının ağzını açıb küçələrdə təkfiri sel tək axıdır; məktəblər divarında bayquşlar, şəbpərələr yuva tİkiblər, qiraətxanalarımız Salarüddövlə qoşununun əlindən tar-mar olmuş kəndlərə bənzəyirlər, məclisi-xeyriyyələrimiz acından əriyib çöpə dönüblər!
+Yerlərini qaranlıq istəyən qurdlar öz işlərinə təzədən məşğul olurlar; mollalar yenə həmin təkfir torbasının ağzını açıb küçələrdə təkfiri sel tək axıdır; məktəblər divarında bayquşlar, şəbpərələr yuva tikiblər, qiraətxanalarımız Salarüddövlə qoşununun əlindən tar-mar olmuş kəndlərə bənzəyirlər, məclisi-xeyriyyələrimiz acından əriyib çöpə dönüblər!
 
 Millət balaları küçələri doldurub, hər küncdə biri durub sualla məşğuldurlar. Yer dəliklərinə qaçıb gizlənmiş siçanlar ortalığa çıxıb, hər biri bir alicənab olublar.
 
@@ -27,6 +27,6 @@ Söz yox, ölümdən heç kəs qurtarmayacaq. Amma millət xoşbəxtliyinə cidd
 
 İnsan çox davamlı olur: ata ölümünə, qardaş, oğul, qız ölümünə bir növ davam etmək mümkündür. Amma rəfiq ölümünə davam etmək çətindir. İki il keçib, bainhəmə hər bir “Molla Nəsrəddinin” nömrəsini açanda yəqin edirsən ki, “Hophopun” əşarını görəcəksən. Amma yox!
 
-İki ildir Sabir istəkli millətinə “Allah özü sənin fəryadına yetsin” deyib, həmişəlik gözlərini yumub və bircə dənə ciyərguşəsi olan balasını da bizə tapşırıb deyir: “Yaxşı saxla, səndə əmanətimdir”. Görəsən, aya, bir vaxt olacaqdırmı ki, Sabirə babı, laməzhəb adı qoyub, dərbədər salanların övladı öz ata-babalarının hərəkətindən xəcalət çəkəcəklər və bizdə də o insaf olacaqdırmı ki, Sabirin bizə tapşırdığı əmanətini atasına bərabər edək?! Yoxsa biz də millət bayquşlarını sevİndirib, Sabir yolunda ağdan qaraya əlimizi vurmayacağıq? Qoy bayquşlar ulaşsınlar, şəbpərələr dişlərini şaqqıldatsınlar. Mənim onlarla işim yoxdur. Amma millət xeyirxahlarını, Sabir adı gələndə gözləri yaşaranları çağırıb deyirəm: “Əl-ələ verin, qardaşlar, hümmət edin,
+İki ildir Sabir istəkli millətinə “Allah özü sənin fəryadına yetsin” deyib, həmişəlik gözlərini yumub və bircə dənə ciyərguşəsi olan balasını da bizə tapşırıb deyir: “Yaxşı saxla, səndə əmanətimdir”. Görəsən, aya, bir vaxt olacaqdırmı ki, Sabirə babı, laməzhəb adı qoyub, dərbədər salanların övladı öz ata-babalarının hərəkətindən xəcalət çəkəcəklər və bizdə də o insaf olacaqdırmı ki, Sabirin bizə tapşırdığı əmanətini atasına bərabər edək?! Yoxsa biz də millət bayquşlarını sevindirib, Sabir yolunda ağdan qaraya əlimizi vurmayacağıq? Qoy bayquşlar ulaşsınlar, şəbpərələr dişlərini şaqqıldatsınlar. Mənim onlarla işim yoxdur. Amma millət xeyirxahlarını, Sabir adı gələndə gözləri yaşaranları çağırıb deyirəm: “Əl-ələ verin, qardaşlar, hümmət edin,
 
 Sabirin bizə tapşırıb getdiyi əmanəti tərəqqi düşmənlərinin gözlərinə ox edək, asarını kəsəyənlərə xörək etməyək və onun əziz qəbrini Nizaminin, Firdovsinin qəbirlərinə döndərməyək. Namus yeridir, qardaşlar!”

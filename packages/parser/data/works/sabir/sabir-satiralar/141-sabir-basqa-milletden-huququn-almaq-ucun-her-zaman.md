@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Başqa millətdən hüququn almaq üçün hər zaman
 
-Inqilabiyyun, səlahiyyun, rəşadiyyun çıxar!
+İnqilabiyyun, səlahiyyun, rəşadiyyun çıxar!
 
 Bizdən isə satmağa namusü irzi-milləti
 

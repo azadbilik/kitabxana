@@ -31,7 +31,7 @@ Cövrü zülmün yetirib itmame,
 tşimiz pis getirib ilden-ilə.
 
 Kamil öldü, qəmimiz oldu məzid
-Ki, şükür eylər idİk vardı Həmİd.
+Ki, şükür eylər idik vardı Həmid.
 Bu da ölsə dəxi yox başqa ümid,
 Türklüyə onda gərək xətt çəkilə.
 

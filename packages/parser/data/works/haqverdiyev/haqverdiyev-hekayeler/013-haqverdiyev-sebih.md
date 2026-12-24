@@ -25,7 +25,7 @@ Cavab verib dedi:
 
 – Ayaq üstündə dura bilmirəm. Keyfiyyətim uzundur. Məni öz mənzilinə apar, orada söhbət edərik.
 
-Ağanı faytona mİndirib gətirdim evə, dedim samavar hazır etsinlər. Özümüz keçdik otağa. Ağa buyurdu ki, samavar yaxşı şeydir, amma mümkün olsa idi bir az başqa boğaz isladan verəydin, bəd olmazdı. Ərz etdim ki, bitədarükəm, inşallah gələn dəfə düzələr.
+Ağanı faytona mindirib gətirdim evə, dedim samavar hazır etsinlər. Özümüz keçdik otağa. Ağa buyurdu ki, samavar yaxşı şeydir, amma mümkün olsa idi bir az başqa boğaz isladan verəydin, bəd olmazdı. Ərz etdim ki, bitədarükəm, inşallah gələn dəfə düzələr.
 
 Ağa papiros çıxardıb, yandırıb, İki yanıqlı qullab vurandan sonra bir ah çəkib dedi:
 
@@ -37,7 +37,7 @@ Dedim:
 
 Ağa özünü yaxına verib bir öskürdü, sonra başladı hekayəti:
 
-– Ərz olsun sizin xidməti-şərifinizə, bu il bizim Ərdəbil şuluq olmağına binaən vaxtında özümü buraya yetirə bilmədim. Özünüzə məlumdur ki, mən də həmişə məhərrəm ayına bir ay qalmış Qafqaz məmləkətinə gəlirəm və vaxtında, oxumalı məscidləri müəyyən edirəm. Ona görə də Allah mömin qardaşlara bərəkət versin, ildə beş-on şahı qulbeçələrimə çörək pulu aparıram. Bu il məhərrəm ayına ancaq on gün qalmış Badkubəyə varid oldum. Təkyələri bir-bir gəzib, gördüm hər yerdə mərsiyəxan tutulub. Getdim Gəncəyə, olmadı. İstədim Irəvana, Naxçıvana tərəf gedim, məsləhət görmədilər; dedilər: “Gedərsən Molla Mahmud Çakərlə Şahtaxtılı oğlu o qədər vurarlar ki, bir belə də şişərsən”. Çox fikir edəndən sonra dedim: yenə Dəccalabad yaxşıdır. Oranın əhli həm mömİndirlər, həm mərsiyəxana ehtiram edirlər. Gəldim çıxdım Dəccalabada.
+– Ərz olsun sizin xidməti-şərifinizə, bu il bizim Ərdəbil şuluq olmağına binaən vaxtında özümü buraya yetirə bilmədim. Özünüzə məlumdur ki, mən də həmişə məhərrəm ayına bir ay qalmış Qafqaz məmləkətinə gəlirəm və vaxtında, oxumalı məscidləri müəyyən edirəm. Ona görə də Allah mömin qardaşlara bərəkət versin, ildə beş-on şahı qulbeçələrimə çörək pulu aparıram. Bu il məhərrəm ayına ancaq on gün qalmış Badkubəyə varid oldum. Təkyələri bir-bir gəzib, gördüm hər yerdə mərsiyəxan tutulub. Getdim Gəncəyə, olmadı. İstədim İrəvana, Naxçıvana tərəf gedim, məsləhət görmədilər; dedilər: “Gedərsən Molla Mahmud Çakərlə Şahtaxtılı oğlu o qədər vurarlar ki, bir belə də şişərsən”. Çox fikir edəndən sonra dedim: yenə Dəccalabad yaxşıdır. Oranın əhli həm mömindirlər, həm mərsiyəxana ehtiram edirlər. Gəldim çıxdım Dəccalabada.
 
 Məscidlərə getdim, mərsiyəxan hazır, təkyələrə getdim, həmçinin. Axtarıb bizim Molla Nəbiqulunu tapdım ki, çoxdan Dəccalabadda müqimdir. Ərbədildə arvadı ilə dalaşıb, dörd uşağı ilə qoyub gəlib. Dəccalabadda İki arvad alıb. Biri iranlı, o biri həmin yerli. Yaxşı oğlandır, allah öz pənahında saxlasın Dəccalabadda əmələyi-movtadan hesab olunur.
 

@@ -11,7 +11,7 @@ order: 31
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8426&pno=267'
 status: DRAFT
 ---
-Böyük poçt yolunun kənarında uca bir təllin üstündə vaqe, bir mərtəbəli, ağ daşdan yapılmış bina çaparların mənzili idi. Çaparların vəzifəsi dəmiryol moqifindən gəlib şəhərə və şəhərdən gəlib moqifə gedən poçtu müşayiət etmək idi. Çaparxananı idarə edən Rəhim bəy tamam qəzada “Gödək Rəhim bəy” adı ilə məşhur idi. Bu bir dünya görmüş, neçə illər polis idarələrində qədim murovlar, pristavlar, naçalniklər yanında xidmət etmiş şirİndil, zərif, gödək boylu, altmış sinnini ötürmüş bir kişi idi.
+Böyük poçt yolunun kənarında uca bir təllin üstündə vaqe, bir mərtəbəli, ağ daşdan yapılmış bina çaparların mənzili idi. Çaparların vəzifəsi dəmiryol moqifindən gəlib şəhərə və şəhərdən gəlib moqifə gedən poçtu müşayiət etmək idi. Çaparxananı idarə edən Rəhim bəy tamam qəzada “Gödək Rəhim bəy” adı ilə məşhur idi. Bu bir dünya görmüş, neçə illər polis idarələrində qədim murovlar, pristavlar, naçalniklər yanında xidmət etmiş şirindil, zərif, gödək boylu, altmış sinnini ötürmüş bir kişi idi.
 
 Poçt yolu ilə gəlib gedənlərin hər ehtiyaclarını Rəhim bəy kəmaliməmnuniyyətlə rəf edərdi. Qubernator həmişə deyərdi: “Poçt yolundakı çaparxanaların hər birində Rəhim bəy kimi mənim bir adamım olsa, yolda heç bir çapqın olmaz, qurd qoyunla otlar”.
 

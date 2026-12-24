@@ -14,7 +14,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1672-Heyat_Heyat_Deye_Chirpinan_Konul-Xelil_Rza_Uluturk-Baki-2009-292s.pdf#page=84
 status: DRAFT
 ---
-Mən, xalqımızın ləyaqətli övladı, görkəmli şairimiz MİKAYIL MÜŞFİQ haqqında sənədli povest yazmışam. Əsərdə böyük şairin qısa, mənalı həyat yolu, parlaq şəxsiyyəti, fikir və arzularındakı ucalıq, həmçinin qaynar poetik istedadı, bunun həyatdakı çeşmələri göstərilmİŞdir.
+Mən, xalqımızın ləyaqətli övladı, görkəmli şairimiz MİKAYIL MÜŞFİQ haqqında sənədli povest yazmışam. Əsərdə böyük şairin qısa, mənalı həyat yolu, parlaq şəxsiyyəti, fikir və arzularındakı ucalıq, həmçinin qaynar poetik istedadı, bunun həyatdakı çeşmələri göstərilmişdir.
 
 Xalqımız 1968-ci ildə öz sevimli şairinin 60 illiyini təntənə ilə qeyd etməyə hazırlaşır. Mənim xahişim budur ki, M. Müşfiq barədə yazdığım sənədli povesti, 1968-ci ildə çıxmasını nəzərdə tutduğum şeir kitabına mane olmamaq şərtilə plana daxil edəsiniz.
 

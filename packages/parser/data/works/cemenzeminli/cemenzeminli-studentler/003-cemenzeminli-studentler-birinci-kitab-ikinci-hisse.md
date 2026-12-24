@@ -183,7 +183,7 @@ Rüstəmbəy cəld:
 
 – Yaxşı olmuş, qalsaydı, kim bilir, daha nələr yazardı.
 
-– Bu Ştrausdur, sizin Isanın iç üzünü açıb tökür... Bağışlayın, bilmədim.
+– Bu Ştrausdur, sizin İsanın iç üzünü açıb tökür... Bağışlayın, bilmədim.
 
 – Lütfən, dini duyğularıma toxunmayın.
 
@@ -271,7 +271,7 @@ Xanım mehriban bir halda Rüstəmbəyin qoluna girib, başını onun çiyninə 
 
 Rüstəmbəy:
 
-– Mənə?.. Heç zad!.. Içimdəki ədalət səsi oyanıb, məni haqq yola dəvət edir.
+– Mənə?.. Heç zad!.. İçimdəki ədalət səsi oyanıb, məni haqq yola dəvət edir.
 
 Sofya xanımın heyrəti daha da artdı.
 
@@ -339,7 +339,7 @@ Rüstəmbəy Sofyanın əlini öz əlinə alaraq:
 
 – Axır, Rüstəmbəy məzəli bir oğlandır, həmişə danışar, gülər. İndi bikefdir.
 
-– O günü mən də aşxanada onu bikef gördüm. Əvvəllərdə yəhudi qızlarının gözəlliyindən danışıb əhsən deyərdi. Indi qadın adı çəkiləndə sükuta gedir.
+– O günü mən də aşxanada onu bikef gördüm. Əvvəllərdə yəhudi qızlarının gözəlliyindən danışıb əhsən deyərdi. İndi qadın adı çəkiləndə sükuta gedir.
 
 – Onda başqa bir hal var: Tövrat oxuya-oxuya peyğəmbərliyə çatacaq, ya da ki, Cəlal demişkən, dəli olub, çöllərə düşəcək. Xa-xa-xa!..
 
@@ -451,7 +451,7 @@ Səlman gözlüyünü düzəldərək, əli ilə xırda bığlarını tumarlayıb
 
 – Neçə ildir.
 
-– Belə de də!.. Içindəkilərdən bizə də söyləsənə!.. Səlman “Kapital” ı əlinə alıb vəcdlə:
+– Belə de də!.. İçindəkilərdən bizə də söyləsənə!.. Səlman “Kapital” ı əlinə alıb vəcdlə:
 
 – Bu kitab köhnə aləmi tamamilə yıxacaq, – dedi, – daşı daş üstə qoymayacaq...
 
@@ -537,7 +537,7 @@ Rüstəmbəy coşqun səslə:
 
 – Cənnət, cəhənnəm, mələklər, göylərin sadəlövh təsviri, təbiət qanununa zidd, yalan möcüzələr və qeyri... nağıl eləməklə qurtarmaz.
 
-Get, Tövrat, Incil, Quran və qeyri “müqəddəs” kitabları oxu, onda bilərsən!..
+Get, Tövrat, İncil, Quran və qeyri “müqəddəs” kitabları oxu, onda bilərsən!..
 
 **4**
 
@@ -561,7 +561,7 @@ Səlmanın məfrəşi ilə otağa daxil olması cəmiyyət üzvlərini heyrətl�
 
 Bir il də belə keçdi. Sonralar işlər bir az asanlığa döndü. Səlman şəhərə dürüst bələd olaraq dərs demək kimi pul qazanmaq yollarını yavaş-yavaş öyrəndi.
 
-Milyonerlər Bakısında bir boşqab sup həsrətində çırpınan Səlman özü kimi yoxsulların acınacaq halını daima düşünər və qurtuluş yolu arardı. Marks nəzəriyyəsi ilə tanış olar-olmaz “qurtuluş yolu” deyə bu nəzəriyyəyə sarıldı və həyatının sonuna qədər kapitalizmlə mübarizə edəcəyinə söz verdi. Iştə, bu günkü münaqişədəki səmimiyyəti bir dəfə haqq bilib sarıldığı məsləkin inikası idi.
+Milyonerlər Bakısında bir boşqab sup həsrətində çırpınan Səlman özü kimi yoxsulların acınacaq halını daima düşünər və qurtuluş yolu arardı. Marks nəzəriyyəsi ilə tanış olar-olmaz “qurtuluş yolu” deyə bu nəzəriyyəyə sarıldı və həyatının sonuna qədər kapitalizmlə mübarizə edəcəyinə söz verdi. İştə, bu günkü münaqişədəki səmimiyyəti bir dəfə haqq bilib sarıldığı məsləkin inikası idi.
 
 – Yoldaşlar, – dedi, – siz əsil məsələni bir kənarda buraxıb qol-qanaddan yapışırsınız. Sosializmdə xalqı qaranlıqda buraxacaq səbəblərin heç birisinə yer qalmayacaq.
 
@@ -707,7 +707,7 @@ Fatma xanım bu tanış təbəssümü ilə tələbələri qarşıladı.
 
 Birdən:
 
-– Bilirsiniz, – dedi, – başımız bərk qarışıqdır. Imtahanlar, cəmiyyət işi – hamısı bir-birinə qarışmışdır.
+– Bilirsiniz, – dedi, – başımız bərk qarışıqdır. İmtahanlar, cəmiyyət işi – hamısı bir-birinə qarışmışdır.
 
 – Bəhanə gətirməyin! İşsiz kimdir ki? – Hamının işi var, amma hərdənbir tanışınızı yad eləsəniz, pis olmaz.
 
@@ -1079,7 +1079,7 @@ Xəlil:
 
 Səlman cavabında:
 
-– Altı nəfər lazımdır. Bir sədr, katib, dörd də üzv. Indi üzvlüyə kimi namizəd göstərirsən?
+– Altı nəfər lazımdır. Bir sədr, katib, dörd də üzv. İndi üzvlüyə kimi namizəd göstərirsən?
 
 – Birinci Çingiz.
 
@@ -1109,7 +1109,7 @@ Tolstoy kimi mənəvi axtarış dövrü keçirir. Ruhunda “romantizm”lə “
 
 – Onda mənim namizədim yoxdur. Kimi istəyirsən yaz. Səlman razı oldu və cəld dedi:
 
-– Bu günlər hamınızı iclasa çağıracağam. Hazır ol. Moskva, Peterburq, Kazan, Odessa, Xarkov və başqa yerlərdəki türk tələbələrinin adreslərini öyrən. Indilik bu. Ehtiyatlı ol, dalınca gəzən adamları tanı, diqqət et.
+– Bu günlər hamınızı iclasa çağıracağam. Hazır ol. Moskva, Peterburq, Kazan, Odessa, Xarkov və başqa yerlərdəki türk tələbələrinin adreslərini öyrən. İndilik bu. Ehtiyatlı ol, dalınca gəzən adamları tanı, diqqət et.
 
 Səlman sözlərini qurtarıb, nə isə düşünürdü, bir də Xəlil onu fikirdən ayıltdı.
 
@@ -1189,7 +1189,7 @@ Təbiidir ki, “yüz gün yaraq-bir gün gərək” – bir gün vuruşma düş
 
 Mircəlal:
 
-– Hər gün gedərdik. Əvvəla, realni məktəb erməni məhəlləsində idi. Ikinci, bütün hökumət müəssisələri də orada idi. Erməni məhəlləsi şəhərin abad bir yeri idi. Türk hissəsi qaranlıq və xərabə bir halda idi. Odur ki, biz hər gün erməni hissəsinə gəzməyə gedərdik. Yayda hər axşam bulvarda olardıq.
+– Hər gün gedərdik. Əvvəla, realni məktəb erməni məhəlləsində idi. İkinci, bütün hökumət müəssisələri də orada idi. Erməni məhəlləsi şəhərin abad bir yeri idi. Türk hissəsi qaranlıq və xərabə bir halda idi. Odur ki, biz hər gün erməni hissəsinə gəzməyə gedərdik. Yayda hər axşam bulvarda olardıq.
 
 İsgəndər yenə sual verdi:
 
@@ -1635,7 +1635,7 @@ Qədəhlər qalxdı, çaqqaşdılar. “Allah sizi arzunuza çatdırsın”, –
 
 Bir balaca sakitlik düşdü, qonaqların başı yeməyə qarışdı. Səlman başını qaldırdı, tamadanın üzünə baxdı. Tamada onun diləyini duydu və işarə ilə izin verdi.
 
-Səlman ayaq üstə durdu. Iztirabdan titrəyən əli ilə qədəhini qaldırdı və bu halla bir neçə saniyə dayandı, fikirli baxışı ilə hamını dərin bir sükuta məcbur etdi. Sonra yavaşca qədəhini endirdi, masanın üstə qoydu və bir də ətrafı ciddi bir nəzərdən keçirərək başladı:
+Səlman ayaq üstə durdu. İztirabdan titrəyən əli ilə qədəhini qaldırdı və bu halla bir neçə saniyə dayandı, fikirli baxışı ilə hamını dərin bir sükuta məcbur etdi. Sonra yavaşca qədəhini endirdi, masanın üstə qoydu və bir də ətrafı ciddi bir nəzərdən keçirərək başladı:
 
 – Qaranlıq bir gecə idi. Xalq tamam yatmışdı. Təkcə bir gənc yuxudan oyanıb səhəri gözləyirdi. O tez-tez yatağından qalxır, intizarlı gözlərini şərq tərəfə döndərib, sübhün əlaməti olan dan ulduzunu axtarırdı. Lakin ulduzdan bir əsər görməyərək məyus bir halda yatağında uzanırdı. Yenə gözlərinə yuxu gəlmirdi. Yatmaqdan usanmışdı.
 
@@ -2253,7 +2253,7 @@ Bir-iki addım getməmiş tühaf bir mənzərəyə təsadüf etdi, sadə geyinmi
 
 Qızların birisi xanımı tanıdı:
 
-– Tosya, – dedi, – nə oldu? Istidənmi oldu?
+– Tosya, – dedi, – nə oldu? İstidənmi oldu?
 
 Tosyanın rəngsiz dodaqları qımıldadı:
 
@@ -2265,7 +2265,7 @@ Səhnədə şərq yuxusu göstərirdilər; canlı bir şəkil idi... Qürub, gö
 
 Paşa yavaş-yavaş yerindən qalxır. Bir də həzin səslə: “Gəl, gəl, gözəlim!” – deyə bayılır...
 
-Pərdə düşdü. Alqış salonu titrətdi. Indiyə qədər qapıda duran Rüstəmbəy tənəffüsdən istifadə edərək cəld içəri girdi və gülləri Sofya xanıma təqdim edib döndü.
+Pərdə düşdü. Alqış salonu titrətdi. İndiyə qədər qapıda duran Rüstəmbəy tənəffüsdən istifadə edərək cəld içəri girdi və gülləri Sofya xanıma təqdim edib döndü.
 
 **18**
 

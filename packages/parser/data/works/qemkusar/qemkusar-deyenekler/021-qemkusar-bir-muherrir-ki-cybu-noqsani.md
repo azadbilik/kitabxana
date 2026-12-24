@@ -12,12 +12,12 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20m%C3%BCh%C9%99rrir%20ki%2C%20cyb%C3%BC%20n%C3%B6qsan%C4%B1
 status: DRAFT
 ---
-Bir mürərrİr kİ, eybü nöqsam
+Bir mürərrir ki, eybü nöqsam
 Yazdığı cümləde pədid olsun,
 Qanmasın hər sozün həqiqətini,
 Anlamaq şəninə bəid olsun.
 Saxlasın Mir Müxammedin tərəfin,
-Canü dİIden ona mürid olsun.
+Canü diıden ona mürid olsun.
 Əcəba, böylə bir şəqavət ilə,
 Yaraşırmı, adı Səid olsun?!
 

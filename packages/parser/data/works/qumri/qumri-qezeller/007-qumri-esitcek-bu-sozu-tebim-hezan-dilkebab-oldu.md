@@ -24,6 +24,6 @@ Qoyarmı eşq şeyda bülbülü gülzardan keçsin?
 Keçər nazü nəimi-cavidandan aşiqi-sadiq,
 Və lakin müşkül işdir ləzzeti-didardən keçsin.
 Olar keçmək Bədəxşan ləlinin alafi-əlfindən,
-Çetindir aşiqə Iəli-ləbi-dildardan keçsin.
+Çetindir aşiqə İəli-ləbi-dildardan keçsin.
 Olub Qumridən ötrii rişteyi-can geysuyi-canan,
 Məgər candan keçib, ol türreyi-tərrardən keçsin?!

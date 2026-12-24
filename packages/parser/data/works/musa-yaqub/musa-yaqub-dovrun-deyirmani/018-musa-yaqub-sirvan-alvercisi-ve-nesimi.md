@@ -96,7 +96,7 @@ Vətəndədirlərsə nə dərdləri var,
 Həsrətsiz yaşarlar,
 qəmsiz yaşarlar.
 Bəlkə bilmək olmaz o yerlərdə sən,
-Imadəddin adlı bir gənc görəsən.
+İmadəddin adlı bir gənc görəsən.
 Onun cığırlarda izi qalıbmı?
 El-oba dilində sözü qalıbmı?..
 Döşdə maralların güzarı üçün,

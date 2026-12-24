@@ -61,7 +61,7 @@ Surət bir dəlildir ancaq mə’naya.
 Çalışma həqiqət rəmzini kəşfə,
 Bəhsilə açılmaz böylə müəmma.
 
-Ixtilaf azdırır həq yolçusunu,
+İxtilaf azdırır həq yolçusunu,
 Həqiqət görünür gözünə xülya.
 
 Hər dini həqiqət sansan, yəqin bil,
@@ -155,10 +155,10 @@ Nə rə’yi bilir ki, nədir intəha.
 Quru bir ad ilə o xoşdur ancaq
 Ki, şahlar şahıyam, ya da ki ağa.
 
-Ilahi, sahilsiz dəryadır lütfün,
+İlahi, sahilsiz dəryadır lütfün,
 Bitməz, tükənməzdir səndəki səxa.
 
-Ilahi, Peyğəmbər nuri eşqinə
+İlahi, Peyğəmbər nuri eşqinə
 Ki, ondan nur alır hər iki dünya.
 Ruhim süvar olub cövlan etdikcə,
 Bu meydan içində bədən atına.

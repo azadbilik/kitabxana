@@ -16,7 +16,7 @@ status: DRAFT
 ---
 Üzr etdim anınla pür mükafat,
 Ta ortada qalmaya münafat.
-Dedim: – Irəmi rikabın əz rah?
+Dedim: – İrəmi rikabın əz rah?
 “Nəsr” ayətin oxudu, “minəllah”.
 Dedim: – Yetəmi dəva nəsibi?
 Der: – Leytəni küntü min təbibi.

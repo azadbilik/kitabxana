@@ -26,7 +26,7 @@ CAVAN-QOCA
 – Onu görməzmi xuda, el niyə versin ona nan?!
 – Bivə övrətlərin əmri alınırmı nəzərə?
 – Canı çıxsın, o da getsin yenə bir tazə ərə!
-– Ittihad əmrinə dair danışırsızmı barı?
+– İttihad əmrinə dair danışırsızmı barı?
 – Danışır bir paramız2, leyk boğazdan yuxarı!
 – Sünniyü şiə təəssübləri ləğv oldumu ya?
 – Nə dedin? Küfr danışdın! Cıraram ağzını ha!..

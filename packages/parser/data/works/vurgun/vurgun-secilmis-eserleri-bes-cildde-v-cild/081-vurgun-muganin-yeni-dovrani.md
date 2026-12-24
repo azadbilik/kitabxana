@@ -75,7 +75,7 @@ boysuz və yöndəmsiz qarağat kollarından ibarət olan ucsuz-bucaqsız
 
 Lakin ... İNSAN DÜNƏNKİ İNSAN DEYİL, SƏN DƏ DÜNƏNGİ MUĞAN DEYİLSƏN!
 
-düzənlərin insan xəyalını yerdən küsdürmüş, insan qəlbini məngənə kimi sıxmış, şüura ağırlıq və kəsalət gətirmişdir. İndi isə haman düzlərdə sapsarı kəhrəba rəngli buğda zəmiləri, gömgöy mərci, yamyaşıl pambıq tarlaları üzə gülür. Onları seyr edən dünyagörmüş qocalarımızın bükülmüş beli yenidən düzəlir ağsaçlı, qarılarımızın zəif gözlərinə təzədən işıq gəlir. Mən bu qocaların dilindən eşitmİŞəm ki, “MUĞAN MUĞAN OLSA BİRİ ÜÇ ELƏR, MUĞAN TUFAN OLSA ÜÇÜ HEÇ ELƏR...”
+düzənlərin insan xəyalını yerdən küsdürmüş, insan qəlbini məngənə kimi sıxmış, şüura ağırlıq və kəsalət gətirmişdir. İndi isə haman düzlərdə sapsarı kəhrəba rəngli buğda zəmiləri, gömgöy mərci, yamyaşıl pambıq tarlaları üzə gülür. Onları seyr edən dünyagörmüş qocalarımızın bükülmüş beli yenidən düzəlir ağsaçlı, qarılarımızın zəif gözlərinə təzədən işıq gəlir. Mən bu qocaların dilindən eşitmişəm ki, “MUĞAN MUĞAN OLSA BİRİ ÜÇ ELƏR, MUĞAN TUFAN OLSA ÜÇÜ HEÇ ELƏR...”
 
 Doğrudan da, sən beləsən! Sənin bir üzü bahar, bir üzü qış olan bir xasiyyətin var. Sən gah lütfkar bir ana kimi mehriban olursan; xoşsifət və mülayim təbiətli insanlar kimi üzə gülürsən. Geniş ürəklər, səxavətli əllər kimi öz nemətlərini heç kəsdən əsirgəmirsən. Belə vaxtlarında sənin qışın da baharından seçilmir. Sənin qış Günəşin də xeyir xəbərlər carçısı kimi, öz kəhər atına minib kənd-kənd, oymaq-oymaq, qapı gəzir. “Bu il bolluqdur!” deyə, insanları sevindirir. Doğrudan da, “biri üç eləyirsən”... Nə olsun ki, sənin bir üzün də çox yamandır...
 

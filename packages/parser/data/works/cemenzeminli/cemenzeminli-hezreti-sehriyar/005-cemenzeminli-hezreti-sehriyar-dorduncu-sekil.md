@@ -61,7 +61,7 @@ Qastonde - Mustaz. Şərq dostu həsəbilə böyük məqsədiniz yolunda üzəri
 
 **Nauməfəndi** (kartı oxuyur). “Müsəlman qardaşlığı” cəmiyyətinin sədri, sabiq Əlcəzair istinaf məhkəməsinin fəxri üzvü, əsbəq “Əl mübarək” qəzetəsi müdiri müsyö Diyodone. (Qarsona). Buyursunlar (Qarson gedir. Naum əfəndi müsyö Diyodonenin qarşısına gedir).
 
-**Diyodone** (beli bükük, ağ baş, dolaşıq saqqallı, axsaq bir qoca içəri girir və kəko dil ilə danışır). – Bonjur, qardaş (Naum əfəndi ilə görüşür). Sevgili Islam əhkamı möcəbincə əzimət buyurmuş hökmdar qardaşımı ziyarət etməyi dini bir vəzifə bildim.
+**Diyodone** (beli bükük, ağ baş, dolaşıq saqqallı, axsaq bir qoca içəri girir və kəko dil ilə danışır). – Bonjur, qardaş (Naum əfəndi ilə görüşür). Sevgili İslam əhkamı möcəbincə əzimət buyurmuş hökmdar qardaşımı ziyarət etməyi dini bir vəzifə bildim.
 
 **Nauməfəndi**. Xoş gəlmişsiniz (Süleyman Salehbəyə). Həzrəti- Şəhriyar, müsaidə sadir buyurulsa, “Müsəlman qardaşlığı” cəmiyyətinin sədri, sabiq Əlcəzair istinaf məhkəməsinin fəxri üzvü və “Əl mübarək” qəzetinin əsbəq müdiri müsyö Diyodoneni zati-nəçabətlərinə təqdim edərəm.
 
@@ -154,11 +154,11 @@ Mollede - Valay. Yüksək məqsədinizə xidmət etmək böyük səadətdir.
 
 **Süleyman Salehbəy**. Əfəndim, bir az tələbəmiz var. Bundan sonra milli hökumətimiz Parisə bir çox gənc göndərəcəklər.
 
-Baxın, bunlar da (Bağırı, Ibadullanı və Xəndan əfəndini göstərir) kürddürlər.
+Baxın, bunlar da (Bağırı, İbadullanı və Xəndan əfəndini göstərir) kürddürlər.
 
 **Diyodone** (gözlüyünü çıxarıb, əlilə gözlərindən uzaqda tutub tələbələrə maraqla tamaşa edir, kəkələyərək). Ah, çox gözəl. Çox gözəl! Nə ilə məşğuldurlar?
 
-**Süleyman Salehbəy**. Bu, (Bağırı göstərir) ali iqtisad məktəbi qurtarmışdır. Bu, (Ibadullanı göstərir) siyasi məktəb məzunudur, bu da (Xəndanı göstərir) zabitdir. (Xəndan əfəndi özünü düzəldir). Hamısı yanımda xidmətdədir.
+**Süleyman Salehbəy**. Bu, (Bağırı göstərir) ali iqtisad məktəbi qurtarmışdır. Bu, (İbadullanı göstərir) siyasi məktəb məzunudur, bu da (Xəndanı göstərir) zabitdir. (Xəndan əfəndi özünü düzəldir). Hamısı yanımda xidmətdədir.
 
 **Diyodone** (kəkələyərək). Ah, nə gözəl! (Bağıra, İbadullaya və Xəndana). Cəmiyyətimizə təşrif buyurub, bizi şərəfyab ediniz. Ah, nə gözəl ayinlər yapırıq. Mərakeşdən xoş-sövt bir xətib gətirmişik: xütbəsilə Həzrəti-Məhəmmədin ruhunu şad edir. (Dəsmalını çıxarıb, gözlərini silir).
 

@@ -38,7 +38,7 @@ Deyir: – Gedək biz Alana baş çəkək,
 El çağırsa, dala baxma, get, tələs.
 
 Unutmuşuq biz Alanı büstbütün,
-Istəyirsən yola düşək lap bu gün,
+İstəyirsən yola düşək lap bu gün,
 Pay aparaq, sovqat, qızıl, onunçun,
 El çağırsa, dala baxma, get, tələs.
 

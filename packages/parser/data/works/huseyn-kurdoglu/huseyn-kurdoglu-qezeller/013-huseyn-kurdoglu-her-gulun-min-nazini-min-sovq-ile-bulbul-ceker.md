@@ -14,7 +14,7 @@ status: DRAFT
 Hər gülün min nazını min şövq ilə bülbül çəkər,
 Qönçədir güllər hələ, bülbül xəyalən gül çəkər.
 
-Qarğalar yem dərdi çəkmİŞ üç yüz il qar-qar ilə,
+Qarğalar yem dərdi çəkmiş üç yüz il qar-qar ilə,
 Şux gözəllər dərdini bülbül kimi aqil çəkər.
 
 Qönçədən gül çıxmamış, bülbül gileylənmiş səhər,

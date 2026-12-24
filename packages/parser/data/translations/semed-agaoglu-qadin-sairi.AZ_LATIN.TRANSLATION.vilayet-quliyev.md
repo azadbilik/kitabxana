@@ -13,7 +13,7 @@ Bütün həyatımı onlar verir de ben yaşarım, Kadınlar olmasa, öksüz qal�
 
 İncə, uzun boyu, skeletə bənzəyən sarı üzü, çiyinlərinə tökülən saçları ilə qələmindən çıxan bu misralara və şairlər üçün əski zamanlardan məqbul sayılan klassik görünüşə o qədər də uyğun gəlmirdi. Həyatı da, demək olar ki, başdanbaşa eşq, şeir və bunların ətrafında cərəyan edə biləcək çeşidli hadisələrlə keçdi. Bəlkə yüz dəfə aşiq oldu. Amma üç dəfə evləndi. Birinci arvadı ətli-canlı, sevimli, qarayanız bir xanımdı. İkinci ilə üçüncü isə zəriflikləri, incəlikləri ilə şairin özünə bənzəyirdilər. Uşaqları yalnız birinci və üçüncü xanımdan idi. Hamısı da ataları ilə dostluq edirdilər.
 
-Birinci xanımı şairi ruhunun dərinliklərinə qədər tanımışdı. Qəlbini də elə o dərinliklərdəki parıltılara vermİŞ, hətta gözləri qamaşmışdı. Fəqət şair dəlicəsinə sevən qadına səbir, sükunət, təvəkkül verəcək mistik ruh yerinə onu qısqanclıqlar, hiddət, qəzəb, darğınlıq, göz yaşları, hıçqırıqlar içərisində pərişan edən çox hərəkətli və hər şeyi öz hökmü altına alan xarakterə sahibdi. Bu səbəbdən üç uşaqdan sonra ayrıldılar. Daha doğrusu, şair evdən getdi.
+Birinci xanımı şairi ruhunun dərinliklərinə qədər tanımışdı. Qəlbini də elə o dərinliklərdəki parıltılara vermiş, hətta gözləri qamaşmışdı. Fəqət şair dəlicəsinə sevən qadına səbir, sükunət, təvəkkül verəcək mistik ruh yerinə onu qısqanclıqlar, hiddət, qəzəb, darğınlıq, göz yaşları, hıçqırıqlar içərisində pərişan edən çox hərəkətli və hər şeyi öz hökmü altına alan xarakterə sahibdi. Bu səbəbdən üç uşaqdan sonra ayrıldılar. Daha doğrusu, şair evdən getdi.
 
 İndi gözlərimin önündə canlanan mənzərəni həyəcanla seyr edirəm:
 

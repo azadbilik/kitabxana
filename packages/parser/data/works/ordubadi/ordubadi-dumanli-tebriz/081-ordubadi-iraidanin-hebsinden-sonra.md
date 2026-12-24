@@ -69,7 +69,7 @@ Mən konsulun dediyi sözlərin cavabını çox da yubandırmaq istəməyərək 
 
 Konsul bu sözümdən ruhlandı və arvadı Anna Semyonovnanı çağıraraq:
 
-– Baxnə tərbiyəli bir insandırİl – dedi. – O, bütün müqəddəratını bizə tapşırır və iradəmiz xaricində iş görməyəcəyini təkrar edir.
+– Baxnə tərbiyəli bir insandıril – dedi. – O, bütün müqəddəratını bizə tapşırır və iradəmiz xaricində iş görməyəcəyini təkrar edir.
 
 Mən sözümü davam etdirərək söylədim:
 
@@ -147,7 +147,7 @@ Bunların hamısı keçmişdir. Mən sizə bir neçə mühüm xəbər verməyi l
 
 İkinci demək istədiyim Ninanın kitabları arasından vəsiqə götürməyimdir, onu da bilirəm ki, bunun üçün də məni cəzalandırdınız. Əbülhəsənbəy, sizə və Ninaya and içirəm ki, mən haman vəsiqəni itirmişəm, onu Mahrunun götürdüyünü yəqin etdimsə də, o, inkar elədi. Hazırda mənim həbs edilməyimlə sizin sirləriniz dəfn edilmir, o sirlər Mahrunun əlinə keçmişdir. Siz hər halda onun da qeydinə qalmalısınız. O, çox şübhəli qadındır, siz ondan qorxun!
 
-Mən bu vəziyyətə düşəcəyimə heç də inanmırdım, məni bu vəziyyətə salan general-konsul oldu. Sizdən rica edirəm, Ninanın mənim günümə düşməməsinə çalışınİ
+Mən bu vəziyyətə düşəcəyimə heç də inanmırdım, məni bu vəziyyətə salan general-konsul oldu. Sizdən rica edirəm, Ninanın mənim günümə düşməməsinə çalışıni
 
 Siz mənə nəzarət üçün təyin etdiyiniz adamlara yazıb, onları inandırın. Mən o xəyanətlərimdən utanıram, bir də elə xəyanətlərə iqdam etməyəcəyəm, buna görə də onlar məni bir az azad buraxsınlar. Ninaya tapşırın ki, mənə kitab göndərsin.
 

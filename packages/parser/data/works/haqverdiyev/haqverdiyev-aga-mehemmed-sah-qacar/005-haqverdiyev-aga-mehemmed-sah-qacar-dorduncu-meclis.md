@@ -50,7 +50,7 @@ Hüseyn xan. Metsxetdən gətirdiyim dövlət mənə kifayətdir. Amma Metsxet k
 
 Hüseyn xan. Nə faciə? Nağıl elə görək.
 
-**Sadıqxan**. Şəhərin ətrafında gəzərkən yolum bir kəlisaya düşdü. Kəlisanın dörd ətrafı xaraba idi. Girdim həyətə. Həyət həmçinin boş, amma bir küncdə balaca daxmada gördüm bir qoca kişi yapıncı altında yatıb və yanında da qoca bir erməni əyləşib. Bunların bu xaraba yerdə olmaqları mənə çox təəccüb gəldi. Ermənidən sual elədim ki, burada nə qayırırsınız və bu yapıncı altında yatan kİmdir? Erməni bir dərin ah çəkib cavab verdi ki, bu şəxs bir böyük vücud idi. Qırx il bunun adı cəmi məşriqzəmində ehtiramla çəkilib. Ömrünün axırında buna bədbəxtlik üz verdi. Mülkünü, malını, rəiyyətini tarac elədilər. Oğlanları fəryadına yetişmədilər. Bu yapıncının altında yatan Gürcüstan padşahı İkinci İraklidir. Doğrusu, özümü saxlaya bilməyib, biixtiyar ağladım. Atın başını çöndərib yola düşdüm.
+**Sadıqxan**. Şəhərin ətrafında gəzərkən yolum bir kəlisaya düşdü. Kəlisanın dörd ətrafı xaraba idi. Girdim həyətə. Həyət həmçinin boş, amma bir küncdə balaca daxmada gördüm bir qoca kişi yapıncı altında yatıb və yanında da qoca bir erməni əyləşib. Bunların bu xaraba yerdə olmaqları mənə çox təəccüb gəldi. Ermənidən sual elədim ki, burada nə qayırırsınız və bu yapıncı altında yatan kimdir? Erməni bir dərin ah çəkib cavab verdi ki, bu şəxs bir böyük vücud idi. Qırx il bunun adı cəmi məşriqzəmində ehtiramla çəkilib. Ömrünün axırında buna bədbəxtlik üz verdi. Mülkünü, malını, rəiyyətini tarac elədilər. Oğlanları fəryadına yetişmədilər. Bu yapıncının altında yatan Gürcüstan padşahı İkinci İraklidir. Doğrusu, özümü saxlaya bilməyib, biixtiyar ağladım. Atın başını çöndərib yola düşdüm.
 
 **Mustafaxan**. Bəs niyə əsir eləmədin?
 
@@ -64,7 +64,7 @@ Hüseyn xan. Bu bir fikir deyil, şahın Sadıq xana o qədər məhəbbəti var 
 
 **Ağa Məhəmmədşah Qacar** (Hacı İbrahim xanla daxil olur). Hacı İbrahim xan! Belə deyirlər ki, Şirvan əhli mən göndərdiyim hakimi öldürüblər. Əlbəttə, o camaata gərək böyük tənbeh olsun, bir də bu cürəti eləməsinlər.
 
-**Hacı Ibrahimxan**. Hakim camaata çox zülm eləyirdi. Camaat da dada gəlib bu əməli tutub.
+**Hacı İbrahimxan**. Hakim camaata çox zülm eləyirdi. Camaat da dada gəlib bu əməli tutub.
 
 **Ağa Məhəmmədşah Qacar**. Mən ki o hakimi zülmünə görə əzl eləmişdim.
 
@@ -74,7 +74,7 @@ Hüseyn xan. Bu bir fikir deyil, şahın Sadıq xana o qədər məhəbbəti var 
 
 **Hacı İbrahimxan**. Bəli, Qurban.
 
-**Ağa Məhəmmədşah Qacar**. Mən təəccüb edirəm İbrahim xana. Bilmirəm o nəyə xatircəm olub, bizim qoşunumuzun müqabilində durub. Keçmişdə Gürcüstana, Irəvana ümid bağlayırdı. İndi fikri nədir? Nə olardı, o da sair xanlar tək beyət edib, itaətə gələydi və mən də onu öz yerində qoyardım. Məgər bilmir ki, mən Şuşanı alacağam? Məgər mənim divanımın sədası onun qulaqlarına çatmayıb?
+**Ağa Məhəmmədşah Qacar**. Mən təəccüb edirəm İbrahim xana. Bilmirəm o nəyə xatircəm olub, bizim qoşunumuzun müqabilində durub. Keçmişdə Gürcüstana, İrəvana ümid bağlayırdı. İndi fikri nədir? Nə olardı, o da sair xanlar tək beyət edib, itaətə gələydi və mən də onu öz yerində qoyardım. Məgər bilmir ki, mən Şuşanı alacağam? Məgər mənim divanımın sədası onun qulaqlarına çatmayıb?
 
 **Hacı İbrahimxan**. Qibleyi-aləm, onun yanında bir nəfər çox aqil şəxs var. Molla Pənah adlı, Vaqif təxəllüs. İbrahim xanın hər bir məsləhəti onunla olur. Xanın Şuşa qələsində möhkəm durmağına bais Molla Pənahdır. Həmin şəxsdir ki, qibleyi-aləmin göndərdiyi fərdə cavab yazmışdı:
 
@@ -159,7 +159,7 @@ Ağa Məhəmməd şah Qacar. Hacı İbrahim xan! Bu, Nadirin oğludur. Əgər Na
 
 **Sadıqxan** (daxil olur). Qibleyi-aləm, Süleyman xan tərəfindən hüzurialiyə məktubdur. (Kağızı verir.) Ağa Məhəmməd şah Qacar (kağıza baxıb). Hacı İbrahim xan! Sərkərdələri buraya çağır!
 
-**Hacı Ibrahimxan**. Qibleyi-aləm, rənginiz qaçdı, nə xəbərdir gələn?
+**Hacı İbrahimxan**. Qibleyi-aləm, rənginiz qaçdı, nə xəbərdir gələn?
 
 Ağa Məhəmməd şah Qacar. Bu saat bilərsən. Çıx sərkərdələri buraya çağır. (Hacı İbrahim xan çıxır.) Bu yaxşı olmadı.
 
@@ -167,7 +167,7 @@ Ağa Məhəmməd şah Qacar. Bu saat bilərsən. Çıx sərkərdələri buraya �
 
 **Ağa Məhəmmədşah Qacar**. Necə demir? Get deginən onun başının ətrafına xəmir yapışdırıb ortasına qurğuşun töksünlər. Onda yaqutun yerini yəqin deyər. (Fərraşbaşı çıxır, sərkərdələr və Hacı İbrahim xan daxil olurlar.) Camaat, Süleyman xandan kağız gəlib. (Kağızı verir Hacı İbrahim xana.) Hacı İbrahim xan, al bu kağızı oxu, sərkərdələr qulaq assınlar.
 
-**Hacı Ibrahimxan**. Məruzi-hüzuri-ali olsun ki, otuz beş min rus qoşunu general Valeriyan Zubovun təhti-rəyasətində Lənkəran və Badkubə qələlərini alıblar. Gəncə və Şamaxı həmçinin keçib Rusiyanın ixtiyarına. General Zubov əyləşib Muğanda, Azərbaycan üstünə yerimək xəyalındadır və Azərbaycanı təsxir edəndən sonra, Tehran üstünə gedəcək.
+**Hacı İbrahimxan**. Məruzi-hüzuri-ali olsun ki, otuz beş min rus qoşunu general Valeriyan Zubovun təhti-rəyasətində Lənkəran və Badkubə qələlərini alıblar. Gəncə və Şamaxı həmçinin keçib Rusiyanın ixtiyarına. General Zubov əyləşib Muğanda, Azərbaycan üstünə yerimək xəyalındadır və Azərbaycanı təsxir edəndən sonra, Tehran üstünə gedəcək.
 
 **Ağa Məhəmmədşah Qacar**. Həzərat! Kağızın məzmununu bildiniz. Rusiyanın qoşunu cürət edib İran torpağına ayaq qoyub. Amma mənim Rəşid qoşunum onun müqabilinə şir tək gedəcək. Ümidvaram ki, Allahın köməkliyi ilə bir az müddətdə Rusiya qoşununun İran torpağında bir nişanəsi də qalmaz.
 

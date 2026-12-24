@@ -19,7 +19,7 @@ Bu əmrə qol qoyan tez tapar nicat,
 Eylə etiqad.
 
 Şəhr aydı, bayram onun gülüdü,
-Iki ay bir-birinin müttəsilidi.
+İki ay bir-birinin müttəsilidi.
 Üç yüz altmış altı gün – bir ilidi,
 Səkkiz min yeddi yüz səksən dörd – saat,
 Gəl verim isnat.
@@ -32,7 +32,7 @@ Hərə öz diliylə eylədi fəryad,
 
 Neçə müddət qərq oldular tufana,
 Əmr etdi, kəbutər gəzdi hər yana,
-Iki yüz otuzda tapdı bir dənə,
+İki yüz otuzda tapdı bir dənə,
 Nuh üçün fəmində gətirdi sovqat,
 Qıldı ibadat.
 

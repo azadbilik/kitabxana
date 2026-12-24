@@ -11,7 +11,7 @@ order: 22
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0ki%20ildir%20vafat%20edib%20Sabir'
 status: DRAFT
 ---
-İki ildir vgfat edib Sabİr,
+İki ildir vgfat edib Sabir,
 Onu millət gözəlcə yad eliyib,
 Ruhunu hər cehətlə şad eliyib,
 Qılıb öz qədridanlığın zahir.
@@ -19,7 +19,7 @@ Qılıb öz qədridanlığın zahir.
 Neçə məktəb bina edib adına,
 Darülitamü darülecəzə açıb,
 Pulu bol-boi, kürur-kürur saçıb,
-Yetİşib min yetim-yesir dadma.
+Yetişib min yetim-yesir dadma.
 
 Özünün, oğlunun xüsusunda
 Göstərib başqa himmətü qeyrət,
@@ -46,9 +46,9 @@ Bizə lazımdı indi asayiş,
 Özü millət öz ixtiyarında,
 Eləyir hər ümuri-pirayiş.
 
-Göndərİb paytəxti-İranə,
+Göndərib paytəxti-İranə,
 Ərfəüddövləni vəzir olsun,
-Bütün Iran ona əsir olsun,
+Bütün İran ona əsir olsun,
 Rəhmət etsin Əmini-sultane.
 
 Çox yaşa, ey veziri-danışmənd,

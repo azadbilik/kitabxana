@@ -92,7 +92,7 @@ bundan Məkkəyə müraciət etdikdə ol müqərribi-dərgahi-mə’buda bəndə
 yetür və ərz et ki, Müsrim şəhadət verür ki, Xaliq fərdü bihəmtadır və sən anın
 peyğəmbərisən. Ey Əbu Talib, səndən mütəvəllid olan əzizə dəxi səlamım
 yetürüb ərz edəsən ki, sən dəxi vəsiyyi-peyğəmbərsən, netə ki, anda nübüvvət
-təmam ola, səndə vilayət ixtİmam bula". Əbu Talib ayıtdı: "Ey əziz, bu göftarın
+təmam ola, səndə vilayət ixtimam bula". Əbu Talib ayıtdı: "Ey əziz, bu göftarın
 həqiqətinə bir bəyan istərəm". Şeyx ayıtdı: "Bismillah". Əbu Talib
 müqabiləsində bir qurumuş dirəxti-ənar gördü, imtahan ilə ayıtdı: "Ey şeyx,
 istərəm ki, bu dirəxti-xüşkdən bərgü bar göstərəsən". Şeyx dərgahi-Mə’buda
@@ -304,7 +304,7 @@ Fərzdir kim, ola siğarü kübar,
 Maili-hübbi-Heydəri-Kərrar.
 Anın üçün demiş Rəsulullah,
 Həzrəti-Həqqə vali mən valah.
-Ey ki, lütfi-Ilaha talibsən,
+Ey ki, lütfi-İlaha talibsən,
 Ruzi-məhşər nəcatə rağibsən,
 Olma ol şahə düşməni-bədxah,
 Hədəfi-tiri-"adə mən ’adah".
@@ -358,7 +358,7 @@ ola. Sabah olduqda rayəti Murtəzaya verdi. Və bu dəxi bir rəvayətdir ki, h
 Taif, Həzrəti-Rəsul Əli bin Əbu Talibi hazır edüb zamani-təvil anınla
 müşavirət qıldı. Ləşkər mütəhəyyir qalub ayıtdılar: "Aya, sahibivəhyə nə
 ehtiyaci müşavirət?" Həzrəti-Rəsul vaqif olub ayıtdı: "Bən kəndu rə’yimlə ana
-şərhi-raz etməzəm. Həzrəti-Izzət təczi etmişdür".
+şərhi-raz etməzəm. Həzrəti-İzzət təczi etmişdür".
 
 Və bu xəbəri-səhih Kəsandə Tirmizi isnadilə mənquldur ki. Şe’r:
 
@@ -512,7 +512,7 @@ xəbərin Rəsula gətürmişdi.
 Və "Şəvahidün-Nübüvvət"də məsturdur ki, Həzrəti-Rəsul Murtəzaya xəbər
 verdi ki, hərb edəcəksən Mariqin cəmaətilə, yə’ni Xəvariclə. Və sərdarləri
 Zülşədil nam bir məl’un ola, püstani-nisa kibi sinəsində bir ləhmi-zaid ola. Və
-"Nüsəxi-Isfəhani" dəlailində əsnadidürüstlə Əbu Sə’id Xəzridən mənquldur ki.
+"Nüsəxi-İsfəhani" dəlailində əsnadidürüstlə Əbu Sə’id Xəzridən mənquldur ki.
 "Həzrəti-Rəsul xidmətində idim, qisməti-qənaimə məşğul idi. Bəni-Təmimdən
 Zülxuvəysərə nam bir kimsənə hissəsinə razı olmayub ayıtdı: "Ya Rəsulullah,
 riayəti-ədd qıl. Həzrəti-Rəsul buyurdu ki. "Bən ədl etməsəm, kim edər". Faruq
@@ -993,9 +993,9 @@ Qət’ən əsər bulmazlardı [və] məzarından vaqif olmazlardı. Rəvayətdi
 Həsən və Hüseyn Həzrəti-Əmiri dəfn edüb müraciət qıldıqda bir fəqirə sataşdılar
 ki, avazi-həzinlə fəğan edərdi; halın sorduqda ayıtdı: "Ey əzizlər, bən qəribiməhcuram,
 möhnətim çox,
-qəmxarım yox". Dedilər: "Bu övqatda qəmxarın kİmdi?" Dedi: "Bir il miqdarı
+qəmxarım yox". Dedilər: "Bu övqatda qəmxarın kimdi?" Dedi: "Bir il miqdarı
 idi ki, hər gün bu şəhərdən bir şəxs üzərimə gəlüb bənimlə müanisət qılub,
-cəmii-mayəhtacım hazır edüb gedərdi". Dedilər: "İsmi nədür?" Dedi: "Ismin
+cəmii-mayəhtacım hazır edüb gedərdi". Dedilər: "İsmi nədür?" Dedi: "İsmin
 sordum, cəvab verdi ki, bənim mərhəmətim rizayi-Həq içündür, şöhrət içün
 degil". Dedilər: "Surətü hey’əti nədür?" Dedi: "Bən ə’mayəm, əmma bu qədər
 bilürəm ki, iki gündür üzərimdən qədəm çəküb əhvalımdan nəzəri-iltifat diriğ

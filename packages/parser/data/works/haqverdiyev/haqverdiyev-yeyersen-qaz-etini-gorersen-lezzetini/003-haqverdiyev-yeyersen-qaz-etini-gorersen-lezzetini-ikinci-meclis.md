@@ -22,13 +22,13 @@ status: DRAFT
 
 Kərbəlayı Rəcəb çıxıb qabağıma, deyir bəs filani, arvadım naxoşdur, çox bədhaldır. Gedib rus həkimi gətirmişəm. Buyurub ki, qoymayın küy-kələk olsun. Mən evdə uşaqlara qədağan eləmişəm, səslərin çıxartmasınlar. Amma sənin evinin hay-küyü azarlının aramını kəsib. Allah xatirinə, əgər mümkün olsa, evdə deyinən az qışqırsınlar. Ay bihəyalar, ayıb deyilmi? Axır mən belə sözlər eşidəndə əriyib ölürəm. Ay eviniz yıxılsın, bir həyanız olsun, bir abrınız olsun. Yenə it olub düşmüsünüz biri-birinizin canına!
 
-**Sənəm**. Ay kişi, vallah mənim səsim çıxmayıb. Dünən balaca uşaq gedib Güllünün bir yumaq sapını anlamayıb götürüb, aparıb uşaqlar ilə at-at oynayırlarmış. Bir də gördüm, uşağa elə qarğış eləyir ki, yer-göy titrəyir. Deyir səni görüm bədəninə o yumaq boyda yara çıxsın. Mən də peşman oldum dedim: niyə uşağa qarğış eyləyirsən, gəl bir yumaq sapını verim. Elə onu dediyimi gördüm, özüm də peşman oldum. Elə bil ayıya dəyirmançı dedilər. Urus barıtı kimi elə partladı, Dəxi nə deyim? Hər nə ağzına gəldi dedi mənə. dəxi məndə təqsir var? Istəyirsən hər kəsdən soruş, mən də lam-cim oturdum yerimdə. Niyə işin həqiqətinə getməmiş məni söyürsən?
+**Sənəm**. Ay kişi, vallah mənim səsim çıxmayıb. Dünən balaca uşaq gedib Güllünün bir yumaq sapını anlamayıb götürüb, aparıb uşaqlar ilə at-at oynayırlarmış. Bir də gördüm, uşağa elə qarğış eləyir ki, yer-göy titrəyir. Deyir səni görüm bədəninə o yumaq boyda yara çıxsın. Mən də peşman oldum dedim: niyə uşağa qarğış eyləyirsən, gəl bir yumaq sapını verim. Elə onu dediyimi gördüm, özüm də peşman oldum. Elə bil ayıya dəyirmançı dedilər. Urus barıtı kimi elə partladı, Dəxi nə deyim? Hər nə ağzına gəldi dedi mənə. dəxi məndə təqsir var? İstəyirsən hər kəsdən soruş, mən də lam-cim oturdum yerimdə. Niyə işin həqiqətinə getməmiş məni söyürsən?
 
 **Hacı Mehdi**. Heç arvadın dilini bilmək olmaz! Birinə deyirsən günah səndədir, atır o birisinin boynuna. O birisinə deyirsən, o da həmçinin. Dəxi lap naçar qalmışam, bilmirəm nə tövr eləyim, başıma nə çarə qılım.
 
 **Sənəm**. Bircə de görüm bu səs-küy, dava, qalmaqal qabaqlar niyə yox idi?! Kefin qalxdı, getdin bu ağsaqqal vaxtında təzə arvad aldın, arvad-uşağın ola-ola. Bircə de görüm mən sənə nə eləmişdim? Məndə nə yamanlıq gördün ki, getdin mənim üstümə günü gətirdin? Həm özünü biabır elədin, həm də mənim günümü qara.
 
-**Hacı Mehdi**. Dəxi yaxşı, bəsdir danışdın. Itil cəhənnəmə, başımdan açıl, ovqatımı təlx eləmə. İndi hərə gəlib mənə bir nəsihətçi olacaq.
+**Hacı Mehdi**. Dəxi yaxşı, bəsdir danışdın. İtil cəhənnəmə, başımdan açıl, ovqatımı təlx eləmə. İndi hərə gəlib mənə bir nəsihətçi olacaq.
 
 **Sənəm**. Xeyr, Allah eləməsin mən sənə nəsihət eləyim. Dəxi acığın niyə tutur?
 
@@ -41,7 +41,7 @@ Kərbəlayı Rəcəb çıxıb qabağıma, deyir bəs filani, arvadım naxoşdur,
 
 **Mirzə Heydər**. Ay başına dönüm, xanım, hacı birdən gələr, məni burada görər, sonra dərimə saman təpər.
 
-**Güllü**. Qorxma, irəli gəl. Hacı çoxdan yatıb o yanda. Hacı elə bərk yatır ki, elə bil bir daşdır. Hərgah ayağına bir ip salıb sürüyəsən oyanmaz. Bəri gəl, qorxma. (Mirzə gəlir otağın ortasına) Bax, Mirzə, hərgah bu işdə mənə kömək eləsən, mən bilirəm ki, səni nə cür razı eləyəcəyəm. Bax, bir yaxşı tumanlıq Məşədi Imandan alıb arvadına bağışlayaram və özünü də hər tövr sənin razılığındır, elə razı edərəm.
+**Güllü**. Qorxma, irəli gəl. Hacı çoxdan yatıb o yanda. Hacı elə bərk yatır ki, elə bil bir daşdır. Hərgah ayağına bir ip salıb sürüyəsən oyanmaz. Bəri gəl, qorxma. (Mirzə gəlir otağın ortasına) Bax, Mirzə, hərgah bu işdə mənə kömək eləsən, mən bilirəm ki, səni nə cür razı eləyəcəyəm. Bax, bir yaxşı tumanlıq Məşədi İmandan alıb arvadına bağışlayaram və özünü də hər tövr sənin razılığındır, elə razı edərəm.
 
 **Mirzə Heydər**. Xanım, sənin sağlığın mənə puldan da, maldan da, bəlkə mənim canımdan da artıqdır. Nə buyurursan? Mənə sənin peşkəşin lazım deyil. Təki sən sağ ol, sənin işin düzəlsin, sonra hamısı yola gedər. İndi, xanım, başına dönüm, tez ol, hər tövr dua buyurursan de, yazım. Birdən hacı gələr, sonra mənim nəfəsimi kəsər.
 
@@ -116,7 +116,7 @@ Kərbəlayı Rəcəb çıxıb qabağıma, deyir bəs filani, arvadım naxoşdur,
 
 **Güllü**. Bu nədir, ay qardaş? (Mirzə və Sənəm qalxırlar ayağa) Ay bihəya, bu nə tac qurmaqdır?! Bu nə cadu yazdırmaqdır?!
 
-**Sənəm**. Bihəya sənsən! Həyasız, sənə nə? Sənə cadu yazdıran kİmdir? Mən mirzəyə tas qurdurmuşam. Balaca uşaq gecələr yatmır.
+**Sənəm**. Bihəya sənsən! Həyasız, sənə nə? Sənə cadu yazdıran kimdir? Mən mirzəyə tas qurdurmuşam. Balaca uşaq gecələr yatmır.
 
 **Güllü**. Yalansa balaca uşağın vayına oturum, ağlayım. Bihəya, niyə yalan deyirsən? Adam başına qəhətdir aldatmağa? Qapının dalında durub hamısını eşitmişəm! Bircə de görüm mən sənə neyləmişəm? Yerini dar eləmişəm, ya ərini əlindən almışam?
 

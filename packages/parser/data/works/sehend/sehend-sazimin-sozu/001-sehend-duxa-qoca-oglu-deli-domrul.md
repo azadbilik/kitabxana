@@ -284,7 +284,7 @@ Pusqulara sınıb, yatıb,
 Ox sıçradıb, tüfəng atıb.
 
 Dişi aslan bizim ana
-Əmzik vermİŞ nər oğluna,
+Əmzik vermiş nər oğluna,
 Xəmir yaymış, çörək yapmış,
 Qoyun sağmış, inək sağmış.
 Arxalanmış öz ərilə,

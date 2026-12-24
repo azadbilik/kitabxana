@@ -93,7 +93,7 @@ Balaqədəş, — neçə ki, həmişə teatr səhnəsində camaatın qabağında
 
 Hamı yavaşcadan bir səslə dedi:
 
-"Insallah, insallah!…."
+"İnsallah, insallah!…."
 
 Bir yarım saata qədər burada əyləşdik və axırı bu növ söhbətlərdən sonra bir-birimizə "inşallah" deyə-deyə ayrıldıq.
 

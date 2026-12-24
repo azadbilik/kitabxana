@@ -165,7 +165,7 @@ Hamilə qadın gözəlləşirsə oğlan, çirkinləşirsə qız olacağına inan
 
 Həyətdə soğan və samırsaq əkmək fəna hesab olunurmuş. Evdən köçüləcəyinə və evin dağılacağına inanırlarmış.
 
-Hər kim gündüz matal /nağıl/ danışarsa parasının pul /qəpik-quruş/ olacağına inanırlarmış. Inanırlarmış ki, həmin adam kasıblayacaq.
+Hər kim gündüz matal /nağıl/ danışarsa parasının pul /qəpik-quruş/ olacağına inanırlarmış. İnanırlarmış ki, həmin adam kasıblayacaq.
 
 Cümə günü yağış yağsa, şənbə günü havanın acılacağına inanırlar.
 

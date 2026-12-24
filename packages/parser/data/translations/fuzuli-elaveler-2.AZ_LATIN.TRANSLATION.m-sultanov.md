@@ -11,7 +11,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Vaxt oldu ki, şami-qəmi-hicran səhər olsun,
-Istək ağacı ta çiçək açsın səmər olsun.
+İstək ağacı ta çiçək açsın səmər olsun.
 Ümmid üfüqündən ucalan bir qəmər olsun,
 Zülmət gecədə nuri-səhər şö’ləvər olsun,
 Bəxt ulduzu nəsdən çıxaraq bixətər olsun,
@@ -67,7 +67,7 @@ Ta ruzi-cəza, dəhridə durduqca bu aləm,
 Heyhat, sənin tək yenə növ’i-bəşər olsun?!
 
 Şahım, sənin ilə düzəlib səfheyi-əyyam,
-Ilk dəf’ə səninlə yazılıbdır xəti-islam.
+İlk dəf’ə səninlə yazılıbdır xəti-islam.
 Əvvəlcə çəkilməzdi bu dindən azacıq nam,
 Şər’inlə sənin indi bu aləm tutub aram.
 Etmiş necə bədfitrət olanlar belə iqdam

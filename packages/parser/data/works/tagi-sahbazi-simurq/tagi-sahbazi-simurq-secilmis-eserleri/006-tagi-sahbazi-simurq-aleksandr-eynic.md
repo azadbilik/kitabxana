@@ -11,9 +11,9 @@ order: 6
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29146&pno=19'
 status: DRAFT
 ---
-İçində yaşadığımız ailənin tərtib vermİŞ olduğu ailə bayramında mən o tələbə ilə birinci dəfə olaraq görüşdüm.
+İçində yaşadığımız ailənin tərtib vermiş olduğu ailə bayramında mən o tələbə ilə birinci dəfə olaraq görüşdüm.
 
-"Aleksandr Eyniç" onun adı idi. Onun barəsində ev xanımının qızı iləricə mənə bir taqım məlumat vermİŞ və demişdi:
+"Aleksandr Eyniç" onun adı idi. Onun barəsində ev xanımının qızı iləricə mənə bir taqım məlumat vermiş və demişdi:
 
 – O da sizin kimi azərbaycanlıdır, ancaq adı sizin adınız kimi dil-sındıran deyil. Bizim adlar kimidir - Aleksandr Eyniç, sadə və asan!
 Mən cavabında:

@@ -58,7 +58,7 @@ Bizdə idi cümlə qazandıqları,
 Kim bize pul vermese bednam idi,
 Ax!.. necə kef çəkməli əyyam idi!
 
-Indi adamlar deyəsən cindilər,
+İndi adamlar deyəsən cindilər,
 Cin nədi, şeytan kimi bidindilər,
 Lap bizi ovsarladılar, mindilər,
 Ay keçən əyyam, olasan indilər!..

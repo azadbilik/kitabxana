@@ -12,7 +12,7 @@ order: 47
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=518660&pno=137'
 status: DRAFT
 ---
-Dolu kİŞnər,
-Buludlar dolu kİŞnər.
+Dolu kişnər,
+Buludlar dolu kişnər.
 Didərgin düşən elin
-Dalınca yolu kİŞnər.
+Dalınca yolu kişnər.

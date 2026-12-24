@@ -22,7 +22,7 @@ Ol peyk Səbanı qıldı azad,
 Aydır ki, əya şikəstə dər bənd,
 Laf edər idin zi danişü kar,
 Bala ilə zirdənəm xəbərdar.
-Isa nəfəsilə həmdəməm mən,
+İsa nəfəsilə həmdəməm mən,
 Hər türreyi-yarə məhrəməm mən.
 Afaqi-cahanda uraram laf,
 Olur səfərim zi Qaf ta Qaf.
@@ -77,7 +77,7 @@ Ol higrim əlidə dil əsirə.
 Çəkdi vəli cövri-binəhayət.
 Ğəm yükünə qıldı fil təki zur,
 Oldu ğəm ilən vücudu cün mur.
-Içdi yüküş ol fəraq zəhrin,
+İçdi yüküş ol fəraq zəhrin,
 Andan götürüm bu zəhr qəhrin.
 Zəxm etdi ana sinani-ğəmzəm,
 Lə’limdən edim o zəxmə mərhəm.

@@ -38,7 +38,7 @@ Məmməd gördü, “xına o xınadan deyil”, qılığ keçməyəcək, üzün�
 
 Axmaq oldum, niyə düşdüm felinə, Dana getdi, əlin qoydun belinə.
 
-Indi budu çatammıram dilinə
+İndi budu çatammıram dilinə
 
 Üz çevirrəm, qapılara düşərsən.
 

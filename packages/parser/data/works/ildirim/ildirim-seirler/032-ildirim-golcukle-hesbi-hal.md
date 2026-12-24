@@ -21,7 +21,7 @@ Eli, yurdu çalınmış bir qərib Qafqaslıyam,
 Zənn etmə ki, yoxsulam, Kürlüyəm, Arazlıyam,
 Bakıdan ayrılalı yaxın zamandır, Gölcük!
 
-Dolaşıb Türküstanı, Iranı addım-addım.
+Dolaşıb Türküstanı, İranı addım-addım.
 Qəlbimi oxşayacaq bir beldə bulamadım.
 Səndəmi əks edəcək bilməm ki, indi yadım,
 Könül özgə bir aşqa bəlkə düşmandır, Gölcük!

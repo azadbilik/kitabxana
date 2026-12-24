@@ -19,7 +19,7 @@ Camaatımız çox rahatdır. Nə yeni məktəbimiz var, ne de əski!
 
 Camaatımız mərhəmətlidir. Sənət məktəbinin bir xeyli xərcini çəkib erməni, yəhudi və gürcü ətfalım məccani oxutdurur.
 
-Camaatımız qənaətlidir. Öküz ve eşşək işlərindən qeyriləre baxmazlar. Bu səbəblə uyezdlərimİzdə bir  müsəlman dəmirçisi, yemənçisi bulunmaz. Amma kiçik bir köyde, məsələn, Azqurda müsəlmanların parası ilə keçinən beş böyük meyxana, altı qəhvəxana vardır. Bu hesabca qırx min cana bir üsulİ-cədid məktəbi düşdüyü halda, İyirmi evə bir meyxana ile iki qəhvəxana isabət edir.
+Camaatımız qənaətlidir. Öküz ve eşşək işlərindən qeyriləre baxmazlar. Bu səbəblə uyezdlərimizdə bir  müsəlman dəmirçisi, yemənçisi bulunmaz. Amma kiçik bir köyde, məsələn, Azqurda müsəlmanların parası ilə keçinən beş böyük meyxana, altı qəhvəxana vardır. Bu hesabca qırx min cana bir üsuli-cədid məktəbi düşdüyü halda, İyirmi evə bir meyxana ile iki qəhvəxana isabət edir.
 
 Maarifimiz də o dərəcədədir ki, dörd saatlıq yolu olan Qori darülmüellimində bizdən ancaq bir müsəlman var.
 

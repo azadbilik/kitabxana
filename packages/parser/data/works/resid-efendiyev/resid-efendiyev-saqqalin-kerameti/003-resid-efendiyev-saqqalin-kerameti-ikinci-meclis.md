@@ -128,7 +128,7 @@ Dadaş, Allah bağışlasın. Bunlar hamısı Allahın nemətidir. Ancaq bunu un
 
 **Əliqulu**
 
-Xeyr, axund, çarvadarın ixtiyarına, başın üçün, bir dam dolusu saman, bir tağar arpa... iki taya ot vermİŞəm. Bir ay yedisə, qurtarmaz. Bəs gedib bir də atlara baş çəkim. (*Çıxır.*)
+Xeyr, axund, çarvadarın ixtiyarına, başın üçün, bir dam dolusu saman, bir tağar arpa... iki taya ot vermişəm. Bir ay yedisə, qurtarmaz. Bəs gedib bir də atlara baş çəkim. (*Çıxır.*)
 
 **Usta Məhəmməd** (*qalxıb qapıya baxıb, içəriyə girir*)
 

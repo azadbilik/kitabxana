@@ -65,7 +65,7 @@ status: DRAFT
 
 **Birinciəcinnə**. Baş üstə, xanım.
 
-**Pəricadu**. Get. (Əcinnə gedir.) Yox, daha tab gətirə bilmədim. Gərək Qurbanı gətirdim. (Qurban və Niyaz gendən görünürlər.) Budu, gəlir. Ilahi, nə qəşəngdir! Ilahi, nə gözəldir! Bilmirəm bu daş tək ürəyimə nə olub? Hər gün deyəsən məni cəbrən gətirirlər buraya. Hər dəfə Qurbanın gözlərinə tamaşa etdikcə, az qalır ruhum bədənimdən çıxsın. Daş olmuş ürəyim, mürüvvətdən, insafdan uzaq ürəyim şam kimi əriyir. Ah, ay Qurban... Nə deyim, bircə səni bağrıma bassaydım, ondan sonra ölsəydim qəmim olmazdı.
+**Pəricadu**. Get. (Əcinnə gedir.) Yox, daha tab gətirə bilmədim. Gərək Qurbanı gətirdim. (Qurban və Niyaz gendən görünürlər.) Budu, gəlir. İlahi, nə qəşəngdir! İlahi, nə gözəldir! Bilmirəm bu daş tək ürəyimə nə olub? Hər gün deyəsən məni cəbrən gətirirlər buraya. Hər dəfə Qurbanın gözlərinə tamaşa etdikcə, az qalır ruhum bədənimdən çıxsın. Daş olmuş ürəyim, mürüvvətdən, insafdan uzaq ürəyim şam kimi əriyir. Ah, ay Qurban... Nə deyim, bircə səni bağrıma bassaydım, ondan sonra ölsəydim qəmim olmazdı.
 
 *Qurbanla Niyaz, əllərində balta və kəndir daxil olurlar. Pəri cadu*
 *gizlənir bir ağacın dalında.*
@@ -106,7 +106,7 @@ Kənanda gər olsaydın ey şux-dilara sən,
 
 ey şux-dilara sən.
 
-**Qurban**. Niyaz, mən ölüm, bircə qulaq ver... Oxay, az qalır adamın canını alsın. Qoy görüm o kİmdir. Belə insan səsi olmaz. (Yüyürür dala.)
+**Qurban**. Niyaz, mən ölüm, bircə qulaq ver... Oxay, az qalır adamın canını alsın. Qoy görüm o kimdir. Belə insan səsi olmaz. (Yüyürür dala.)
 
 **Niyaz**. A kişi, sarsaq olma, gəl odununu şələlə dalına, itil cəhənnəmə. Oxuyub eləyən nə qayırır.
 
@@ -140,7 +140,7 @@ ey şux-dilara sən.
 
 **Pəricadu**. Şamama qarı, bu gündən mən adam öldürməyi qoydum yerə. Bircə şikar mənə lazımdır. Gərək onu mənə gətirəsən. Ondan sonra hər nə xahiş etsən hazıram.
 
-**Şamamacadu**. Xanım, yoxsa Iblis buyuran kimi ürəyin bir adama yapışıb?
+**Şamamacadu**. Xanım, yoxsa İblis buyuran kimi ürəyin bir adama yapışıb?
 
 **Pəricadu**. Bəli, ürəyimə bir ox dəyib o tərəfindən çıxıb. Mənə əlac.
 

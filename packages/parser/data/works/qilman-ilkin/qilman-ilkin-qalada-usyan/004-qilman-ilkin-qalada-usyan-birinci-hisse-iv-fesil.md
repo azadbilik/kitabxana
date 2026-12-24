@@ -86,7 +86,7 @@ Denşik pəncələrini asta-asta basaraq otaqdan çıxdı. Hər tərəfə dilsiz
 
 Batalyon komandirinin Poqrebnuyku sıradan çıxarmasının səbəbini o, hələ də özünə aydınlaşdıra bilmirdi. Axı Poqrebnuykun tənbeh edilməsinə səbəb olacaq tutarlı bir əsas yoxdu. Soldatın raport verməməsi də, batalyon komandirinin onların arasında yaratdığı vahimədən əmələ gələn bir şeydi. Nəinki soldatların, hətta zabitlərin belə podpolkovniklə danışanda çox zaman, özlərini itirərək belə bir vəziyyətə düşmələri nadir hadisə deyildi. Bəzən heç bir səbəb olmadan, podpolkovnik kükrəyib bağırırdı. Xüsusilə, matros-soldatların kiçicik bir hərəkəti onu dərhal özündən çıxarırdı. Əslində bu, onlara cəza verdirmək üçün ancaq bir bəhanə idi. Bu gün də onların üzərində daimi bir nəzarətin olduğunu bütün batalyon qabağında nümayiş etdirmək üçün Poqrebnyuk cəza almışdı.
 
-O, gözlərini müqəddəs İsanın təsvirinə zilləyərək, baş vermİŞ hadisələr haqqında düşünərkən, qapı ağzında hənirti eşidildi. Smirnov tez gözlərini yumub, özünü yuxuluğa vurdu. Kimdisə, görünür ki, onun yanına gəlmək istəyirdi, ancaq Denşik onu içəri buraxmayaraq yavaşdan deyirdi:
+O, gözlərini müqəddəs İsanın təsvirinə zilləyərək, baş vermiş hadisələr haqqında düşünərkən, qapı ağzında hənirti eşidildi. Smirnov tez gözlərini yumub, özünü yuxuluğa vurdu. Kimdisə, görünür ki, onun yanına gəlmək istəyirdi, ancaq Denşik onu içəri buraxmayaraq yavaşdan deyirdi:
 
 – Cənab kapitan yenicə yuxuya gedibdir. Özünü yaxşı hiss etmir. Mümkünsə iki-üç saatdan sonra gəlin.
 

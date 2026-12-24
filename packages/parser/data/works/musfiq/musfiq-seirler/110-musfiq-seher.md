@@ -28,7 +28,7 @@ Göylərdə tərlana acıq verərkən,
 İstədiyin qədər havalan, bacım!
 Açıqdır arzuna asiman, bacım!
 Çıxmasın əlindən tutduğun sükan,
-Inqilab yavrusu, qəhrəman bacım!
+İnqilab yavrusu, qəhrəman bacım!
 Uç, qovuş göylərə, göylər sənindir,
 Sanma yalnız sənin Yer vətənindir.
 Bulud çəmən kimi, ulduzlar çiçək,
@@ -220,7 +220,7 @@ Bu haldan gözlərin işıqlanırdı,
 Deyirdin: “Özütək heç insan olmaz,
 Hayıf, tutması var yazığın bir az”.
 O, keçən günləri fəqət anırdı,
-Içərdən tutuşub qəlbi yanırdı.
+İçərdən tutuşub qəlbi yanırdı.
 O səni burovuz olduğun evdə
 Qulluqçu olsan da, xanım sanırdı.
 Neçin keçmişinə güldün bu yerdə?
@@ -264,7 +264,7 @@ Dönərsən, uçunca Qərbə, Şərqə sən,
 Sehribaz adilə oda yaxılan
 Gözəl çoban qızı Janna d’Arqa sən.
 Tarix şəninizi etməkdə təqdis,
-Ey Iskit elinin anası Tomris!
+Ey İskit elinin anası Tomris!
 Ah, Key Xosrov sizə yandan baxdısa,
 Gözəl oğlunuzu oda yaxdısa
 Onun da başını kəsib həmən siz,
@@ -363,7 +363,7 @@ Cahan bir bağçadır, insan ağacdır,
 Məhəbbətsə ona sudur, əlacdır.
 Düşün ki, ibtila, dünyada ancaq,
 İnsanı eyləmiş donuzdan alçaq,
-Insan məhəbbətə daim möhtacdır.
+İnsan məhəbbətə daim möhtacdır.
 Tək sanma cismani bir ehtiyacdır.
 Ürək bir qönçədir onun başında,
 Sevgi şən-şən ötən bir sindivacdır.
@@ -508,7 +508,7 @@ Bir üzün payızın qəm xəzəlindən.
 Ay, Səhər, Bəyləri niyə vurmadın?
 Neçin əsdi sənin qolun, qanadın?
 Neçin öldürmədin yağını, Səhər?!
-Içirmədin ona ağını, Səhər?!
+İçirmədin ona ağını, Səhər?!
 O, aldı ömrünü yenidən satın,
 Bu dönüş yolunda niyə axsadın?
 Bir bıçaq ağzına düşən quş kimi,
@@ -637,7 +637,7 @@ Dünyanı şənlətmiş, şənlədəcəksən!..
 Ey Səhər, qəm basar dünyamı sənsiz,
 Tükənər şairin ilhamı sənsiz.
 Ey Səhər, ey ana, ey gözəl qadın,
-Inan, özün qədər şirindir adın.
+İnan, özün qədər şirindir adın.
 Sürdülər o keçən əyyamı sənsiz,
 Pozuldu dünyanın nizamı sənsiz.
 Keçirmək olurmu, ey yaxşı yoldaş,
@@ -687,7 +687,7 @@ Bu şəhər Bakıdır, yaxşı bax, ay qız!
 Atsın baxışların qol-budaq, ay qız!
 Bir bax, nə möhtəşəm mənzərədir bu,
 Şərqə ilk açılan pəncərədir bu.
-Inqilab yurdudur bu ocaq, ay qız!
+İnqilab yurdudur bu ocaq, ay qız!
 Dünyanı eyləmiş çilçıraq, ay qız!
 O vermiş, o verir zor nəhənglərə
 Ehtişam, dəbdəbə, təmtəraq, ay qız!

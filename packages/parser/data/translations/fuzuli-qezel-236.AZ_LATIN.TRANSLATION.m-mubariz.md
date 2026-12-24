@@ -21,7 +21,7 @@ Göz yaşım qətrəsinə xor nə baxırsan, zahid,
 Ey qarışqa, saqın, ol qətrədi bir bəhri-əmiq.
 
 Göz yaşım ahım ilə məhkəməsində eşqin,
-Iki şahiddir, edər mən nə deyərsəm təsdiq.
+İki şahiddir, edər mən nə deyərsəm təsdiq.
 
 Gərək aşiq unuda hər şeyi bu aləmdə,
 Aləmə bağlılıq eşq əhlini etməz təşviq.

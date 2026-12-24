@@ -22,7 +22,7 @@ Nizami
 
 Klassik İran ədəbiyyatı deyildiyi kimi, yalnız farsların sərvəti deyildir. Bu, danışıq dilləri heç də fars dili olmayan müxtəlif millətlərin də iştirakı ilə yaradılmış müştərək bir ədəbiyyatdır. Bu müddəanı mövzuları baxımından mənalandırılan Nizami də bir daha təsdiq etməkdədir.
 
-Islamdan sonrakı İran ədəbiyyatı yalnız türk hökmdarları və sülalələrinin himayəsi ilə yaranmış ədəbiyyat deyildir; bu ədəbiyyatı vücuda gətirən tanınmış ustadlar arasında türk xalqlarından olan bir çox şair və mütəfəkkirlər də vardır.
+İslamdan sonrakı İran ədəbiyyatı yalnız türk hökmdarları və sülalələrinin himayəsi ilə yaranmış ədəbiyyat deyildir; bu ədəbiyyatı vücuda gətirən tanınmış ustadlar arasında türk xalqlarından olan bir çox şair və mütəfəkkirlər də vardır.
 
 Nizami doğulduğu yer (Gəncə) və “bülbüllük etdiyi bağ” (Azərbaycan Atabəyləri sülaləsi) baxımından azərbaycanlıdır. Azərbaycan artıq o dövrdə türklərlə məskun idi. Türkmənlərin Azərbaycanda yerləşməsi XI əsrdə başa çatmışdır.
 

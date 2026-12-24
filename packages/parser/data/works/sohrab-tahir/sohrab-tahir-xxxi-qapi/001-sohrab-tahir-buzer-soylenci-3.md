@@ -35,7 +35,7 @@ Onu qızıl nallar ilə nallaym,
 Oğlan qıza, qız oğlana oxşayar.
 
 Düşünürdü Buzər hər gün bax belə,
-Iki adam göndərmişdi Minelə,
+İki adam göndərmişdi Minelə,
 Ancaq Sona görünmürdü, yox hələ,
 Oğlan qıza, qız oğlana oxşayar.
 
@@ -80,7 +80,7 @@ Dedi: – Mənəm sən axtaran Sona, mən,
 Parsdiyara şah olmazsan bir də sən,
 Tərpənmirsən burda Buzər, yerindən,
 Daryaş öldü, o dirildi yenidən,
-Istəyirsən sən də diril, öl hərdən,
+İstəyirsən sən də diril, öl hərdən,
 Oğlan qıza, qız oğlana oxşayar.
 
 Buzər dedi: – Turpar sağdır, ay yazıq,
@@ -104,7 +104,7 @@ Oğlan qıza, qız oğlana oxşayar.
 
 ***
 
-Iki atlı lapdan durdu üz-üzə,
+İki atlı lapdan durdu üz-üzə,
 Tanrı gücü verib ölməz sevgiyə.
 Atlar durdu, biri birini tanıdı,
 Tanrı gücü verib ölməz sevgiyə.
@@ -192,12 +192,12 @@ Ağrı olub vergi elin döşündə,
 Bicləmədən tutuq bir iş düşəndə,
 Başçı gərək üzüyola olmaya.
 
-Indi ölkə dolandırmaq ağırdır,
+İndi ölkə dolandırmaq ağırdır,
 Ad qazanmaq yerinc üçün uğurdur,
 Uğursuz şah, yerinc, başçı sağırdır,
 Başçı gərək üzüyola olmaya.
 
-Indi gedin ananızla görüşün,
+İndi gedin ananızla görüşün,
 Çox işlər var, bollu, ondan soruşun,
 Siz qayıdın o anaya qarışın,
 Acıqan var üzüyola, barışın,

@@ -120,45 +120,45 @@ Evdə keçir oğlan hər bir sınaqdan.
 ***
 
 Atı çapdı, Qora qonaq getdi qız,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 Qor sevinclə anasına yan aldı,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Dedi: – Ana, bu gözələ yaxşı bax,
 Ağdanağdır onun adı, göygöz ağ,
 Sona dedi: – Xoş gəlmisən Ağdanağ,
 Oğlum Qorun bəyəndiyi ilk qonaq,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Besyar dedi: – Xoş gəlibdir bu qonaq,
 Qardanağın bacısıdır Ağdanağ,
 Xəbər tutsa o gələcək qaçaraq,
 Başbaşıdır bir ölkədə Qardanağ,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Qız utanır, oğlan üzlü olanda,
 Oğlan gülür, qızdan “həri” alanda,
 Sonra düşür öz yoluna qalan da,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Ancaq uşaq sevgisiydi bu, hələ,
 Baxçalarda sarmaşsa da gül gülə,
 Göy budaqlar versələr də əl ələ,
 Ancaq uşaq sevgisiydi bu, hələ,
 Görməmişdi sevənləri heç belə,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Uşaqda da sevgi olur, kal olur,
 Bulaq axır, damcı, damcı göl olur,
 Bu olmasa gül də yanır kül olur,
 Buna görə daş sevgisi lal olur,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Üç gün qalıb, dördüncü gün getdilər,
 Dağda, daşda, kolda-kosda itdilər,
 Güllər kimi üzü üzə sürtdülər,
 Gücə yatıb, gültək səhər bitdilər,
-Ilk görüşlə başlar oğlan sevgisi.
+İlk görüşlə başlar oğlan sevgisi.
 
 Yavaş-yavaş qardaş yaddan çıxırdı,
 İki sevgi günəşsayaq doğurdu,
@@ -209,8 +209,8 @@ Sən də bura dönəcəksən haçansa,
 Gəlin gərək dilə tuta baldızı.
 
 Buralıya xoşdur bura o yandan,
-Istəyirsən qal bizimlə İranda,
-Ikidamar doğulubsan Turanda,
+İstəyirsən qal bizimlə İranda,
+İkidamar doğulubsan Turanda,
 Gəlin gərək dilə tuta baldızı.
 
 – İkidamar, ikiağız qılıncam,

@@ -25,9 +25,9 @@ Bu maraqlı lətifə aydın göstərir ki, qədim Misirdə sehrbazlar və bu seh
 
 Kütləvi hipnoz və müxtəlif “möcüzələr” göstərmək ta qədimdən məlum olan adi bir şeydir; hind sehrbazları bunu xüsusilə bacarırmışlar və indi də bacarırlar.
 
-İranda küçə sehrbazları hələ də çoxdur. Azərbaycanda teatrdan və ümumiyyətlə, tamaşalardan bəhs edərkən bu barədə danışmamaq olmaz, çünki Azərbaycan, demək olar ki, XIX əsrin axırınadək İran mədəniyyətinin təsiri altında olmuşdur. Irandan gələn hər cür sehrbazlar, yalançı pəhləvanlar, şəbihgərdanlar, mütrüblər, dərvişlər, rövzəxanlar Azərbaycanda isti yuva tapır və özlərini əziz qonaq hiss edirdilər.
+İranda küçə sehrbazları hələ də çoxdur. Azərbaycanda teatrdan və ümumiyyətlə, tamaşalardan bəhs edərkən bu barədə danışmamaq olmaz, çünki Azərbaycan, demək olar ki, XIX əsrin axırınadək İran mədəniyyətinin təsiri altında olmuşdur. İrandan gələn hər cür sehrbazlar, yalançı pəhləvanlar, şəbihgərdanlar, mütrüblər, dərvişlər, rövzəxanlar Azərbaycanda isti yuva tapır və özlərini əziz qonaq hiss edirdilər.
 
-XX əsrin əvvəllərindən başlayaraq İran sehrbazlarının Azərbaycandan ayağı kəsildi; lakin İndiyədək Iranın şəhər və kənd meydanlarında onlar oyun çıxararaq tamaşaçıları öz sənətlərinə heyran qoyurlar. Hər bir oyun üçün onların məzəli sözləri vardır.
+XX əsrin əvvəllərindən başlayaraq İran sehrbazlarının Azərbaycandan ayağı kəsildi; lakin İndiyədək İranın şəhər və kənd meydanlarında onlar oyun çıxararaq tamaşaçıları öz sənətlərinə heyran qoyurlar. Hər bir oyun üçün onların məzəli sözləri vardır.
 
 Hər bir sehrbazın şagirdi olur; Avropa sehrbazlarından fərqli olaraq bu şagird oyunda iştirak etmir; onun vəzifəsi isə oyun zamanı dəf vurmaqdan və “dəm” tutmaqdan ibarətdir.
 
@@ -41,7 +41,7 @@ Azərbaycanda kəndirbazların çoxu ləzgilərdən olurdu. Sirk sənətinin ink
 
 Müxtəlif tamaşa formaları içərisində mütrüb oyunlarını da qeyd etməlidir. Qadın paltarı geyinən uzun saçlı bu oğlanlar böyük bayramlarda, toylarda, bəzən də meydançalarda və ya çayxanalarda rəqs edirdilər. Onlar tək olmurdular, yanlarınca “antreprenyorlar” gəzdirdilər ki, mütrüblər onlara bir kölə kimi tabe idilər.
 
-“Antreprenyor” mütrübləri mənəvi və fizİki mənada pozğunluğa öyrədirdi; şəhərləri gəzdirərək eyni zamanda həm “tamaşa” düzəldir, həm də uşaqla alver edib onları istismar edirdilər. İranda indi də mütrüblük çox yayılmışdır. Azərbaycanda mütrüblük sovetləşməyə qədər davam edərək Bakı avaraları və harın dövlətlilər tərəfindən geniş istifadə edilirdi. Kapitalizmin aradan qaldırılması, təbii, mütrüblüyü də aradan qaldırmış oldu. Sovet hökuməti uşaqları istismarın bu çirkin və biabırçı formasına son qoydu.
+“Antreprenyor” mütrübləri mənəvi və fiziki mənada pozğunluğa öyrədirdi; şəhərləri gəzdirərək eyni zamanda həm “tamaşa” düzəldir, həm də uşaqla alver edib onları istismar edirdilər. İranda indi də mütrüblük çox yayılmışdır. Azərbaycanda mütrüblük sovetləşməyə qədər davam edərək Bakı avaraları və harın dövlətlilər tərəfindən geniş istifadə edilirdi. Kapitalizmin aradan qaldırılması, təbii, mütrüblüyü də aradan qaldırmış oldu. Sovet hökuməti uşaqları istismarın bu çirkin və biabırçı formasına son qoydu.
 
 Meydanlarda və bazarlarda camaatın diqqətini dərvişlər də uzun müddət cəlb etmişlər. Onlar əvvəlcə yalnız Əli xəlifəni və onun nəvənəticələrini tərifləyirdilər; sonralar isə İmamların, padşahların, əfsanəvi qəhrəmanların və i.a. həyatından müxtəlif uydurmalar söyləyərək, öz peşələrinin hüdudlarını genişləndirmişdilər.
 
@@ -179,7 +179,7 @@ Aydındır ki, belə bir vəziyyətdə nə teatr, nə də dramaturgiya inkişaf 
 
 Maarif komissarlığı böyük bir enerji ilə əvvəllər milyonçu Tağıyevin xüsusi mülkü olan yanmış teatrı bərpa etdirməyə başladı. Dağıntı dövründə, mismar belə tapmaq çətin olduğu bir zamanda teatr bərpa edildi və “Azərbaycan Dövlət Dram Teatrı” adlandırıldı. Daima artist kadrları yaradıldı.
 
-On illərlə burjuaziya və pullu aristokratiyaya xidmət edən proletariatın malı oldu. Inqilabın ilk illərində kütlələri teatra cəlb etmək məqsədilə tamaşalar pulsuz verilirdi, biletlər həmkarlar ittifaqları vasitəsi ilə paylanırdı.
+On illərlə burjuaziya və pullu aristokratiyaya xidmət edən proletariatın malı oldu. İnqilabın ilk illərində kütlələri teatra cəlb etmək məqsədilə tamaşalar pulsuz verilirdi, biletlər həmkarlar ittifaqları vasitəsi ilə paylanırdı.
 
 Bəzi köhnə dramaturqları inqilab qəflətən yaxalamış oldu. Onlar bir zaman nədən və necə yazmağı bilmədi. Repertuar sanki ilişib yerində qaldı.
 

@@ -29,7 +29,7 @@ Bilməyən ol surəti, ərşi-məcid olmadı.
 Adı mələkdir anın, divi-pəlid olmadı.
 
 Səltənətin zövqünü arifə sor kim bilir,
-Ismi məlik, əbdüküm eşqə əbid olmadı.
+İsmi məlik, əbdüküm eşqə əbid olmadı.
 
 Kəşfü kəramətinə mənzələti-övliya,
 Bulmiyəsər, hər kim ol eşqə mürid olmadı.

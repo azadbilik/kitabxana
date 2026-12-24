@@ -155,7 +155,7 @@ buldu. Rəhmətullahi əleyh. Şe’r:
 
 Hər şəhidə göstərüb cənnətdə dövran mənzilin,
 Aldı ol mənzil təmənnasində könlündən qərar.
-Ismət əşcarın fəzayi-rövzədə ğərs etməgə,
+İsmət əşcarın fəzayi-rövzədə ğərs etməgə,
 Xakdani-dəhrdən bir-bir qopardı ruzigar.
 
 Andan sonra Əvn bin Əli ki, surətlə əhsəni-ərbabi-cəmal və sirətlə əkməli-əshabi-
@@ -499,7 +499,7 @@ Kim, səbrdir vəsileyi-rəhmət, bəla degil.
 
 Ey xəvatini-sərapərdeyi-sitrü ifaf, səbr edin və təhəmmül pişə qılun ki, bu
 səbrü təhəmmülün nəticəsi axirətdə rövzeyi-nə’im və dünyada Qiyamətədək
-ehtiramü tə’zİmdir. Zinhar, zinhar, bəndən sonra çaki-giriban edüb muyi-sər
+ehtiramü tə’zimdir. Zinhar, zinhar, bəndən sonra çaki-giriban edüb muyi-sər
 pərişan etməyəsüz ki, mövcibişəmatəti-ə’da olmaya. Əmma giryədən sizi mən’
 etməzəm, zira abidideyi-məzlum hədiqeyi-rəhməti sirab edər və seyli-əşkiqəribiməhmum
 ilə mir’ati-əməldən qübari-küdurət gedər". Pəs əsağiri-övladını
@@ -585,7 +585,7 @@ Ol bənəm kim, cəddi-pakimdir çiraği-ənbiya,
 Afitabi-övci-himmət, sərvi-baği-İstəfa.
 Ol bənəm kim, mə’dəni-dürri-vücudumdur Əli,
 Şahi-ərbabi-həqiqət, şəm’i-cəm’i-övliya.
-Ol bənəm kim, şəm’i-nuri-xilqətİmdir Fatimə,
+Ol bənəm kim, şəm’i-nuri-xilqətimdir Fatimə,
 Cövhəri-kani-şərəf, şəm’i-şəbistani-həya.
 Bən nihali-gülşəni-ədlü riyazi-ismətəm,
 Ey fəsad əhli, nədir bunca bana cövrü cəfa?
@@ -625,7 +625,7 @@ bir qübari-vəhmnak peyda olub aləmi tirə qıldı. Və ol halətdə bir şəx
 surəti-əcib zahir oldu ki, başı mərkəbə bənzəyib, ayaqları aslan ayaqlarına
 bənzərdi. Həzrəti-Sultani-Kərbəlanun mülaziəmtinə müşərrəf olub ayıtdı:
 "Əssəlamu əleykə və əla cəddikə və əla əbikə". Həzrəti-İmam cəvabi-[səlam]
-alub ayıtdı: "Ey nikbəxt, sən kimsən ki, bu tənhalıqda qərİbnəvazlıq edərsən?".
+alub ayıtdı: "Ey nikbəxt, sən kimsən ki, bu tənhalıqda qəribnəvazlıq edərsən?".
 Dedi: "Ya İbn-Rəsulullah, bən bu diyarda sakin olan pərilərin sərdarıyam və
 bana Zə’fəri-Cinn derlər. Və Həzrəti-Əli bin Əbi Talib ol zəmanda ki, Çahi-
 Beynəl-ələmeyndə zərbi-Zülfiqarla divləri müsəlman etdi, bənim babamı bu
@@ -868,10 +868,10 @@ dəxi ol səadəti bulayım".
 var idi ki, oturub qibləyə mütəvəccih olub nəmaza iştiğal etdi. Ol vəqt bir vəqt
 idi ki, sultani-sərapərdeyi-tarəmi-çarüm sihami-şüain xarü xaşaka urub, parəparə
 qılub və şəmşiri-şə’şəəsin kuhsara çalmaqdan sındurub zəvala mütəvəccih
-olmuşdu. Və xütəbayi-ümmət minbərə çıxub "Innə’llahə yə’muru bil-ədli və’l-
+olmuşdu. Və xütəbayi-ümmət minbərə çıxub "İnnə’llahə yə’muru bil-ədli və’l-
 ihsani və itai zi’l-qurba və yənha əni’l-fəhşai və’l-münkəri və’lbəğyi yə’izu kum
 lə’əlləkum təzəkkərun" moizəsin zalimlərə ilqa qılub və müəzzin minarələrdən
-"Innə’l-lahə və məlaikətəhu yusəllunə ə’lən-nəbiyyi" zəmzəməsin cəhana
+"İnnə’l-lahə və məlaikətəhu yusəllunə ə’lən-nəbiyyi" zəmzəməsin cəhana
 salmışdı. Filvaqe’, əgərçi ol vəqt aləmi-surətdə əhli-zəlalətin kövkəbi-iqbalları
 dərəceyi-rif’ətdə İbn Sə’d və sayir ümərayi-ləşkəri-Yezid bir-birinə təhniyeyizəfər
 verüb, ümidi-iltifatü ən’amla nişati-təmam bulub və Yezid və Übeydullahi-

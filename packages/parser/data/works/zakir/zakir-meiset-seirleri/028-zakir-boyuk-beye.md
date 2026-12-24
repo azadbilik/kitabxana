@@ -27,7 +27,7 @@ Birisi gəlmədi heç ovsanaya,
 Birin övrət paz yondrub hanaya,
 Birindən bir əcəb toxmaq olubdu.
 
-Dağılıb iqlimi-Iranə dönüb,
+Dağılıb iqlimi-İranə dönüb,
 Yıxılıb sərayi-viranə dönüb,
 Əyilib qaməti-piranə dönüb,
 Taməm paçələri çoynaq olubdu.

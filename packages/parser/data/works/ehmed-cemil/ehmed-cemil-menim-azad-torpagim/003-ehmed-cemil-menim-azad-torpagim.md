@@ -31,11 +31,11 @@ Ellərimiz olmayıb heç zaman belə xoşbəxt!
 
 Qurmaq, yaratmaq eşqi hələ ürəyimizdə
 İndikitək fərəhli, xoş ilhamlı olmayıb.
-Halal zəhmətlə bİŞən buğda çörəyimiz də
+Halal zəhmətlə bişən buğda çörəyimiz də
 Heç vaxt belə ətirli, belə tamlı olmayıb!
 
 Demə, çöllərdə yalnız xoş ətrini duymuşam
-BiçilmİŞ zəmilərin çalınmış göy otların,
+Biçilmiş zəmilərin çalınmış göy otların,
 Yox, ucqar kəndlərdə də hənirini duymuşam
 Salınan mədənlərin, tikilən zavodların.
 

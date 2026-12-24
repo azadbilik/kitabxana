@@ -153,7 +153,7 @@ Darıxmırsınız ki?
 
 **Gülya** — "Dayı", "əmi" bir az birtəhər çıxır...
 
-**Alxan** — Kənddə hamı mənə Alxan kİŞi deyir.
+**Alxan** — Kənddə hamı mənə Alxan kişi deyir.
 
 **Gülya** — Bəs atanızın adı nədir?
 
@@ -171,7 +171,7 @@ Darıxmırsınız ki?
 
 **Alxan** — Əksinə. Bu, böyük addır. Mən müəllim deyiləm, axı. Köhnə dəyirmançıyam.
 
-**Gülya** — Yaxşı, olsun elə Alxan... Yox, dilim yatmır. Alxan ki-şi... Qoy belə olsun... Hə, Alxan kİŞi, bax, hamam oradadır. Qaz mətbəxdədir. O da telefon... Balkona açılan qapı bağlıdır... O tərəfdəki də ayaq yoludur.
+**Gülya** — Yaxşı, olsun elə Alxan... Yox, dilim yatmır. Alxan ki-şi... Qoy belə olsun... Hə, Alxan kişi, bax, hamam oradadır. Qaz mətbəxdədir. O da telefon... Balkona açılan qapı bağlıdır... O tərəfdəki də ayaq yoludur.
 
 **Alxan** — Lazım olsa taparıq. Amma evin içində olması heç yaxşı deyil...
 

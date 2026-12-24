@@ -31,7 +31,7 @@ Amma sonra nə gördüm!!!
 
 Mən görəni heç bir kafir də görməsin, yazıqdı!
 
-Indİ mən görürəm ki, Gəncə müsəlmanları hər gecə gedirlər “sirk” tamaşasına və orada hər gecə yeddi-səkkiz yüz manat pul xərcləyirlər!
+Indi mən görürəm ki, Gəncə müsəlmanları hər gecə gedirlər “sirk” tamaşasına və orada hər gecə yeddi-səkkiz yüz manat pul xərcləyirlər!
 
 Pəs bu ne İşdi? Pəs niyə cəmiyyət sədrləri deyirlər: “Camaatımız kasıbdır, kimdən pul istəyək?” Yox, vallah, bunlar hamısı zarafata oxşayır. Əgər ki, siz düz adamsınız, niyə keçən İl bu qeder şövq ile “sirkə” getmirdiniz? Yoxsa elə bilirsiniz ki, bunun səbəbini Molla bilmir? İstəyirsiniz açım deyim!!! Ay görüm o “sirk”də oynayan san-saçlı urus qızlan nagəhan bəlaya düçar olsunlar! Onlan görüm yaman yara çıxartsınlar!
 

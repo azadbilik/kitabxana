@@ -320,7 +320,7 @@ Kişi dinməz-söyləməz soyunub yerinə girdi. Birdən-birə titrəmə tutmuş
 
 Narınc ayaqlarının ucunda qayıtdı, qız üzünü divara sarı döndərmişdi...
 
-"Qayaların arasından bir xıl it çıxdı. Hürüb eləmirdilər. Bir-birinin ardınca düşüb dabanbasaraq hara getdiklərini bilmədən yorturdular. Qız onları necə görürdü yadında deyildi. Başıaşağı qayadan sallanmışdımı, özümü göydəydi, itlərimi göydə görürdü, xatırlaya bilmirdi. Qara, sığallı, tumarlı bir it, itlərin arasından çıxdı, quyruğu üstə şöngüyüb qıza baxdı, baxdı, səssiz-səmirsiz dişlərini ağardıb irişdi. Qız bunu itin gülməyinə oxşatdı. Sonra it artıq gözdən itmİŞ itlərin ardınca getdi.
+"Qayaların arasından bir xıl it çıxdı. Hürüb eləmirdilər. Bir-birinin ardınca düşüb dabanbasaraq hara getdiklərini bilmədən yorturdular. Qız onları necə görürdü yadında deyildi. Başıaşağı qayadan sallanmışdımı, özümü göydəydi, itlərimi göydə görürdü, xatırlaya bilmirdi. Qara, sığallı, tumarlı bir it, itlərin arasından çıxdı, quyruğu üstə şöngüyüb qıza baxdı, baxdı, səssiz-səmirsiz dişlərini ağardıb irişdi. Qız bunu itin gülməyinə oxşatdı. Sonra it artıq gözdən itmiş itlərin ardınca getdi.
 
 Xan gülümsəyirdi. Qayanın üstündə oturub dizlərini qucaqlamışdı..."
 

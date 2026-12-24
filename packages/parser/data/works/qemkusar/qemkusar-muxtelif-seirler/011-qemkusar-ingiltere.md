@@ -17,13 +17,13 @@ Yoxsa bizlərdən çəkər axir damar İngiltərə.
 
 Əsrlərdəndir bu miliət Asiyada kök salıb,
 Hər yeri, hər ölkəni min fend-fel ile alıb.
-Aləmi bəıbad edibdİr, bircə Gurcüstan qalıb.
+Aləmi bəıbad edibdir, bircə Gurcüstan qalıb.
 İstəyir etsin onu da tar-mar İngiltərə.
 
-Çün gelən tək başlayıb hər millətİ iğva edir,
-Hər nə hİylə, hor nə fıtnə eyləyir ixfa edir.
-Hər zaman bir milləti bir növİ istisna edir,
-lstəyir Qafqaz dağılsın, aşkar, Ingiltərə.
+Çün gelən tək başlayıb hər milləti iğva edir,
+Hər nə hiylə, hor nə fıtnə eyləyir ixfa edir.
+Hər zaman bir milləti bir növi istisna edir,
+lstəyir Qafqaz dağılsın, aşkar, İngiltərə.
 
 Çün bular əmniyyətə, asayişə verməz riza,
 Bəs ki, bu vəzi edir daim siyasət iqtiza,

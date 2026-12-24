@@ -15,9 +15,9 @@ status: DRAFT
 
 Mirzə Cavad bərk yorulmuş, hıqqına-hıqqına qapıdan evinə daxil olub, əbasının altından bir yeşik çıxardıb qapının ağzına qoydu. Bir dəsmala da bağlı üç-dörd kitab pəncərənin taxtasının üstünə qoyub, özünü yıxdı ocağın qırağına. Arvad əlində toxuduğu corabı atıb, qalxdı ərinin başı altına bir mütəkkə qoydu. Mirzə başını mütəkkənin üstünə qoyub uzanmaqda olsun, biz də onun kim olduğunu nəql edək.
 
-Mirzə Cavad küçə mirzəsi idi. Böyük şəhərlərdə, məsələn, Tiflisdə, Bakıda, Irəvanda, Gəncədə onları görmək mümkündür. Bunları ya məscid darvazasının altında, ya meydanlarda, ya məhz küçələrdə görərsiniz. Bir xırda palaz salıb, qabaqlarında bir yeşik və yeşiyin üstündə İki-üç kitab, bir qələmdan, neçə varaq kağız,əyləşib müştəriyə müntəzirdirlər.
+Mirzə Cavad küçə mirzəsi idi. Böyük şəhərlərdə, məsələn, Tiflisdə, Bakıda, İrəvanda, Gəncədə onları görmək mümkündür. Bunları ya məscid darvazasının altında, ya meydanlarda, ya məhz küçələrdə görərsiniz. Bir xırda palaz salıb, qabaqlarında bir yeşik və yeşiyin üstündə İki-üç kitab, bir qələmdan, neçə varaq kağız,əyləşib müştəriyə müntəzirdirlər.
 
-Bu mirzələrin müştəriləri əksərən İran hambalları olar ki, gəlib vətənə kağız yazdırarlar. Şəhər əhalisindən də bunların yanlarına gəlib kağız yazdırarlar, istixarə etdirərlər, fala baxdırarlar, dua və cadu yazdırarlar... Irəvanda bir belə mirzənin hətta kəbin kəsdiyini görmüşəm.
+Bu mirzələrin müştəriləri əksərən İran hambalları olar ki, gəlib vətənə kağız yazdırarlar. Şəhər əhalisindən də bunların yanlarına gəlib kağız yazdırarlar, istixarə etdirərlər, fala baxdırarlar, dua və cadu yazdırarlar... İrəvanda bir belə mirzənin hətta kəbin kəsdiyini görmüşəm.
 
 Söz yoxdur ki, ticarətin mədaxilinin qədəri bağlıdır müştərinin azçoxluğuna. Həmçinin bu mirzənin də mədaxili gündə bir abbası ilə bir
 
@@ -53,7 +53,7 @@ Mirzə Cavad yerdən bir halətdə sıçradı ki, ev onun başına uçsa idi, be
 
 – A gədə, a zındıq oğlu zındıq!.. Gündə bir dəfə səni it kimi döyəcəklər, təqsir məndə olacaq?
 
-– Hə, gündə bir dəfə məni it kimi döyəcəklər, təqsir səndə olacaq. Həştad yaşın var, hanı sənin dövlətin? Tay-tuşlarının hərəsi bir kişi olub meydana çıxıblar. Sən elə yüz ildir, gözünü bir qələmdan ilə bir kitaba dİkibsən. Heç ölürsənmi? Sənin üstündə Nağının oğlu Musa gəldi milyoner oldu. Arabaçı Şəmsinin evinə Buxara əmiri qonaq gəlir. Hacı Zeynalabdin gündə İki şahıya çiynində palçıq daşıyırdı. İndi çiyninə palçıq tabağı əvəzinə yaranal poqonu taxır. Axır bunların hamısı sənin yoldaşlarındır. Sən niyə özünə bir gün ağlamayıbsan? Hanı sənin də buruqların, zavodların, beşmərtəbə evlərin?
+– Hə, gündə bir dəfə məni it kimi döyəcəklər, təqsir səndə olacaq. Həştad yaşın var, hanı sənin dövlətin? Tay-tuşlarının hərəsi bir kişi olub meydana çıxıblar. Sən elə yüz ildir, gözünü bir qələmdan ilə bir kitaba dikibsən. Heç ölürsənmi? Sənin üstündə Nağının oğlu Musa gəldi milyoner oldu. Arabaçı Şəmsinin evinə Buxara əmiri qonaq gəlir. Hacı Zeynalabdin gündə İki şahıya çiynində palçıq daşıyırdı. İndi çiyninə palçıq tabağı əvəzinə yaranal poqonu taxır. Axır bunların hamısı sənin yoldaşlarındır. Sən niyə özünə bir gün ağlamayıbsan? Hanı sənin də buruqların, zavodların, beşmərtəbə evlərin?
 
 Kişi dedi:
 
@@ -73,7 +73,7 @@ Bu söz Əhmədi tutdu; Əhməd bir dərin fikrə gedib, birdən guya yuxudan ay
 
 Bu sözü deyib, evdən çıxdı.
 
-Mirzə Cavadın kənddə atasından qalma bir xırda bağı və içində də bir somiəsi var idi. Istilər düşəndə arvadını götürüb gedib orada payızadək qalardı. Amma oğlu şəhərdən əl çəkməyib gecə-gündüz vaxtını bilyardxanalarda keçirərdi.
+Mirzə Cavadın kənddə atasından qalma bir xırda bağı və içində də bir somiəsi var idi. İstilər düşəndə arvadını götürüb gedib orada payızadək qalardı. Amma oğlu şəhərdən əl çəkməyib gecə-gündüz vaxtını bilyardxanalarda keçirərdi.
 
 Ata ilə oğul arasında yuxarıda zikr olunan söhbətdən bir-İki ay keçəndən sonra, Mirzə Cavad köçdü kəndə. Bu dəfə Əhməd də atası ilə getdi. Atası soruşdu:
 
@@ -159,7 +159,7 @@ Hər kəs baxıb həqiqətdə əncir ağacının dibində şamın yandığını 
 
 Əhməd dedi:
 
-– Ata! İndi gördün yer deşiyindən necə pul çıxar? İndi sən əyləş burada, nə qədər kefİndir istirahət elə. Gələn mədaxildən ayda əlli manat sənin məvacibin. Qalan pulların hamısı mənə çatacaq. İndi görüm Hacı Rəsul oğlu kimi adamlar qabağımda necə duracaqlar.
+– Ata! İndi gördün yer deşiyindən necə pul çıxar? İndi sən əyləş burada, nə qədər kefindir istirahət elə. Gələn mədaxildən ayda əlli manat sənin məvacibin. Qalan pulların hamısı mənə çatacaq. İndi görüm Hacı Rəsul oğlu kimi adamlar qabağımda necə duracaqlar.
 
 O gündən Şeyx Cavad piri şöhrət tapdı.
 

@@ -18,7 +18,7 @@ Hər saat, hər gün, hər ay, hər il olub eşqindən
 Həmdəmim qüssəvü qəm, ahü fəğan, dərdü məlal.
 
 Kamımın əksinə dövran dolanır, vəchi odur,
-Istərəm vəsldən hicranı, fəraqından vüsal.
+İstərəm vəsldən hicranı, fəraqından vüsal.
 
 Səndən heç vəqt mənə olmadı kamımca cəvab,
 Nə cəvabın olacaqdır bunu etdikdə sual?

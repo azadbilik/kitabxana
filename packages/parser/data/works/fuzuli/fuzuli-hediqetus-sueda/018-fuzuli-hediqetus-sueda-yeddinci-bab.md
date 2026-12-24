@@ -237,7 +237,7 @@ Seylabi-əşk axıtmaz idi çeşmi-çeşməsar.
 
 "Şəvahidün-nübüvvət"də məsturdur ki, Hüseyni-şəhid sinədən ta kəfi-pay
 şəbih idi Rəsulullaha və Həsən fərqdən ta sinə. "Sünəni-Termezi" də məzkurdur
-ki, Həzrəti-Rəsul buyurmuş ki, bən Hüseyndənəm və Hüseyn bəndən. Izədi
+ki, Həzrəti-Rəsul buyurmuş ki, bən Hüseyndənəm və Hüseyn bəndən. İzədi
 tə’ala sevsin anı ki, Hüseyn sevər".
 
 Rəvayətdir ki, bir gün Həzrəti-Rəsul səhabə ilə bir küçədə gedərkən cəm’iətfal
@@ -268,7 +268,7 @@ xakdür, andan ziyadə zinnəti-səhayifi-əflakdır. Həqqa ki, ismi-şərifi z
 misbahi-hüda ibarətilə yazılmışdur.
 
 Və İbnül-Həsən isnadi-Əbi-Əvaidlə nəql etmiş ki: "Həzrəti Rəsul buyurmuş
-ki, Həsən və Hüseyn iki güşvareyi-ərşdirlər və ol zəmanda ki, Həzrəti-Izzət
+ki, Həsən və Hüseyn iki güşvareyi-ərşdirlər və ol zəmanda ki, Həzrəti-İzzət
 behiştə[xəl’əti] xilqət verdi, [buyurdu ki,] sən məskəni-məsakin olsan gərək.
 Behişt zəbani-halla göftara gəldi ki, ya Rəb, səbəb nədür ki, bəni miskinlərə və
 dərvişlərə məskən edərsən? Nida gəldi ki, ey behişt, bu sə’adətə razı olmazmısan
@@ -489,7 +489,7 @@ olmayasan, zira qanda olsalar, bənim qəzəbim anlara mülhəq olur və hər bi
 rə’ylə süluk etsə, bəndən cəfayi-əməl bulur. Əmma Hüseyn bin Əli dəf’in lazım
 bilüb, qətl edüb, başın kəsüb bu canibə irsal edəsən. Nədən ki, ol afitabi-övci-şücaət
 və sipehri-vilayət dirəxşan olduqca
-bənim əxtəri-iqbalım ehtİraqdədir və dövləti-dünya anın mülazimətinə təriqi-müraciət
+bənim əxtəri-iqbalım ehtiraqdədir və dövləti-dünya anın mülazimətinə təriqi-müraciət
 bulduqca bana nisbət daireyi-nifaqdədür".
 
 Vəlid bin Ütbə ki, ol məktubun məzmununa ittila’ buldu və məfhumuna
@@ -749,7 +749,7 @@ məknunuz ki, təriqi-ittihad və
 caddeyi-e’tiqaddan təbliğ olunmuşdu, vasil olub məzmuninə ki, məhzi-izhari-
 xülüsi-təviyyət və kəmali-bəyani-sifayi-niyyət idi, ittila’ hasil olduqda,
 istid’anıza icabət lazım gəlüb, ol canibə əzimətimiz təsmim bulub, hala MüslimiƏqili
-ki, ə’qəli-əşrafi-BəniHaşim və ərşadi-cəm’i-əkabirü ə’azİmdir, kəndü
+ki, ə’qəli-əşrafi-BəniHaşim və ərşadi-cəm’i-əkabirü ə’azimdir, kəndü
 qibəlimdən ol canibə irsal etdüm. Gərəkdir ki, məqdəmi-şərifin müğtənəm bilüb,
 təriqi-mürafiqət və müvafiqətində dəqiqə diriğ etməyəsiz və canibi-şərifinizdən
 təsəlliyi-xatir bula. Yəqin ki, bənim təhriki-livayirif’ətim ol canibə anın nəsimi-əxbari-

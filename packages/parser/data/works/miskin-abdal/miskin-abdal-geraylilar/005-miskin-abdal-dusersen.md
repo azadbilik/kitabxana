@@ -23,6 +23,6 @@ Fikir eylə, sonra danış,
 Qəfil kəməndə düşərsən.
 
 Miskin Abdal, vəfadar ol,
-Ilqarında düz ilqar ol.
+İlqarında düz ilqar ol.
 Çətin günə şükürdar ol,
 Dönüb asanda düşərsən.

@@ -26,25 +26,25 @@ status: DRAFT
 
 **Şamil**. Salam, salam!.. Sərkərdələr toplanmışmı?
 
-**Isərkərdə**. Amol ilə Aslandan başqa hamı hazır.
+**İsərkərdə**. Amol ilə Aslandan başqa hamı hazır.
 
 **Zəhra** (tərəfə). Yazıq atamı deyir. Mən onların üzünə necə baxa biləcəyəm?
 
 **Şamil**. Sonuncu məclisdə bu gün gecə yarısı qalaya hücum etməyə qərar verildi. Bugünkü çağırışdan məqsəd hər kəsə öz vəzifəsini bildirməkdir. Biz dörd tərəfdən dağların, ağacların arasından yavaş-yavaş aşağı enəcəyik. Tüfəngləri keçələrə bürüyün ki, səsi olmasın. Açıqlığa çatdığımız zaman yumşaq otların arasına soxulub ilan kimi sürünərsiniz. Düşmən ovcunuzun içində olduğunu yəqin etdikdən sonra hücum edib, qurşunu dolu kimi yağdırarsınız və düşməni elə bir dəhşətə salarsınız ki, qaçıb gizlənməyə də yer tapmasın.
 
-**Isərkərdə**. Elə olsun, biz hazırıq!
+**İsərkərdə**. Elə olsun, biz hazırıq!
 
 **Hamısı**. Gecə yarısı.
 
 **Zəhra** (çıxaraq). Yox, o çox gecdir.
 
-**Isərkərdə**. Bu qız kimdir?
+**İsərkərdə**. Bu qız kimdir?
 
 II sərkərdə. Tanıyıram, Amolun qızı Zəhradır.
 
 **Hamısı**. Zəhradır?
 
-**Isərkərdə**. Demək, düşmənlərimizin dostu, məmləkətin xainidir.
+**İsərkərdə**. Demək, düşmənlərimizin dostu, məmləkətin xainidir.
 
 **Zəhra**. Doğrudur, mən o xain Zəhrayam.
 
@@ -52,13 +52,13 @@ Hamı sı. Lənət olsun sənə, xain!
 
 **Zəhra** (üzünü tutar). Səbr et, vətənimin bu həniz ilk salamıdır.
 
-**Isərkərdə**. Bu dağlara qayıtmağa necə cürət etdin? Bilmirsənmi Qaqri dağlarının ətəklərindən ta Abşeron yarımadasının sahillərinə qədər sənin kirli və namussuz adın ağızlarda dolaşacaq? Qızlar mahnılarında, çobanlar tütəklərində oxuyacaq. Dağlar, qayalar sənə lənət yağdıracaq.
+**İsərkərdə**. Bu dağlara qayıtmağa necə cürət etdin? Bilmirsənmi Qaqri dağlarının ətəklərindən ta Abşeron yarımadasının sahillərinə qədər sənin kirli və namussuz adın ağızlarda dolaşacaq? Qızlar mahnılarında, çobanlar tütəklərində oxuyacaq. Dağlar, qayalar sənə lənət yağdıracaq.
 
 **Zəhra**. Ah, lənət olsun mənə... gecə yarısı çox gecdir. O zaman Aslanın həyatı sönmüş olacaq.
 
 II sərkərdə. Məgər Aslan əsir düşmüş?
 
-**Isərkərdə**. Bu xainə nicat vermək üçün getmişdi.
+**İsərkərdə**. Bu xainə nicat vermək üçün getmişdi.
 
 **Zəhra**. O mənə nicat vermək istəyirdi, özü düşmənə əsir düşdü. Günəş qürub edincəyə qədər hücum etməliyiz.
 
@@ -70,7 +70,7 @@ II sərkərdə. Məgər Aslan əsir düşmüş?
 
 **Zəhra** (sıçrayıb üzünü tutur). Vay, bu, atamın səsidir.
 
-**Isərkərdə**. Öz atası ona inanmayır. Xain bir qıza inanmaq olmaz.
+**İsərkərdə**. Öz atası ona inanmayır. Xain bir qıza inanmaq olmaz.
 
 **Amol**. Onun fitnə sözlərinə inanmayın! O, xaindir.
 
@@ -92,7 +92,7 @@ II sərkərdə. Məgər Aslan əsir düşmüş?
 
 **Zəhra**. Of! (Şamilə) Mərhəmətli Şamil əfəndimiz, əmr et hücuma!
 
-**Isərkərdə**. Bu kurnaz göz yaşlarıyla bizi aldatmaqmı istəyir? Bu mütləq sənin sevgilinin qurduğu plandır. Tutun bu qızı!
+**İsərkərdə**. Bu kurnaz göz yaşlarıyla bizi aldatmaqmı istəyir? Bu mütləq sənin sevgilinin qurduğu plandır. Tutun bu qızı!
 
 **Şamil**. Zəhra!
 
@@ -108,7 +108,7 @@ II sərkərdə. Məgər Aslan əsir düşmüş?
 
 **Şamil**. Bayraqları gətirin! (Ləzgilər bayraqları gətirirlər) Zəhra, bu pak və ləkəsiz bayrağı sənin əlinə tapşırıram.
 
-**Isərkərdə**. O bizi fəlakətə aparır.
+**İsərkərdə**. O bizi fəlakətə aparır.
 
 **Şamil**. Yox, bu qız doğru deyir. Aslan ora getmədən əvvəl mənimlə görüşmüşdü. Əhvalatı bilirəm. O, əsir olub qayıtmadı. Amma
 

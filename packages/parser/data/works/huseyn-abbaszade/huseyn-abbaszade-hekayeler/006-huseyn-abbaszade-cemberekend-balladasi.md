@@ -14,7 +14,7 @@ status: DRAFT
 ---
 “Neftçilər” stansiyasından çıxan metro qatarı sürətlə şəhərin mərkəzinə doğru irəliləyirdi. Qapının böyründə, skamyada əyləşən ağ saqqallı, qəddi azacıq əyilmiş Zeynalabdin kişi dodaqaltı pıçıldadı: “Elə bil bu gün qatar ləng gedir, nədir?! Niyə də tələssin?! Necə gec oyanmışam!.. Bu gün oranı sökməyə başlasalar heç nə, it də getdi, ip də...”
 
-Bakının Çəmbərəkənd adlanan yerində dünyaya gəlmiş, bütün ömrünü orada yaşamış Zeynalabdin kişi on bir gün idi ki, doğma məhəlləsindən ayrı düşmüşdü. O özü ayrılmazdı, əgər oğlu, gəlini, bir də rayon icraiyyə komitəsinin sədri olmasaydı. On bir gün əvvəl 8-ci kilometr yaşayış sahəsində doqquz mərtəbəli yaraşıqlı binada dördotaqlı mənzil vermİŞdilər. Zeynalabdin Çəmbərəkənddən deyinə-deyinə, narazılıqla köçmüşdü, indi də narazı idi.
+Bakının Çəmbərəkənd adlanan yerində dünyaya gəlmiş, bütün ömrünü orada yaşamış Zeynalabdin kişi on bir gün idi ki, doğma məhəlləsindən ayrı düşmüşdü. O özü ayrılmazdı, əgər oğlu, gəlini, bir də rayon icraiyyə komitəsinin sədri olmasaydı. On bir gün əvvəl 8-ci kilometr yaşayış sahəsində doqquz mərtəbəli yaraşıqlı binada dördotaqlı mənzil vermişdilər. Zeynalabdin Çəmbərəkənddən deyinə-deyinə, narazılıqla köçmüşdü, indi də narazı idi.
 
 Şəhər əhalisinin çoxundan soruşsan ki, Çəmbərəkənd haradadır, cavab verə bilməz. Ancaq köhnə bakılılar yaxşı bilirlər ki, Dağüstü parkın aşağısındakı ki yastı-yapalaq evləri olan sahəyə qədimdən Çəmbərəkənd deyirdilər.
 

@@ -70,7 +70,7 @@ Ata burda çox eşitdi yozmalar,
 Şeirləri ələk-vələk olundu,
 Adı, sözü qadağaya alındı,
 Qəbr evi iki yerə bölündü,
-Iki yanda dustaqlığa salındı,
+İki yanda dustaqlığa salındı,
 Əbədidir hər yazılan baş daşı.
 
 Bir gün onun yazısını gördülər,

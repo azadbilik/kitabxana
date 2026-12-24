@@ -30,7 +30,7 @@ Axtar haqqı, səadəti gözəldi.
 
 Olmaz ətri payız düşən xəzəlin,
 Arasan, axtarsan axır, əzəlin,
-Biqeyrət kİŞinin, xain gözəlin,
+Biqeyrət kişinin, xain gözəlin,
 Bağlasan başına çatı – gözəldi.
 
 Tapsın bu dünyada hər kəs tayını,

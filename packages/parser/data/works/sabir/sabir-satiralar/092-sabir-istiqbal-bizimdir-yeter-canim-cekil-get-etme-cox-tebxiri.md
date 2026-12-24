@@ -17,7 +17,7 @@ Yetər, canım, çəkil get, etmə çox təbxiri-hürriyyət!
 Bizim qazqanda hərgiz oynamaz kəfkiri-hürriyyət!
 Hanı, dersən: “Girizandır vətəndən leyli-istibdad”?
 Məgər görməzmisən ətrafı tutmuş xeyli-istibdad?!
-Bu gün Iranı yeksər qaplamışdır seyli-istibdad,
+Bu gün İranı yeksər qaplamışdır seyli-istibdad,
 Yazıq ölçməkdədir xuni-cəhanı geyli-istibdad,
 Hələ Təbrizə də var iştəhayi-meyli-istibdad!
 Yetər, canım, çəkil get, etmə çox təbxiri-hürriyyət!
@@ -29,14 +29,14 @@ Bu gün həq söyləyən hər kəs olursa küfrə şayandır;
 Gözəl bir əsrdir: qəhti-şüurü əqlü vicdandır!
 Yetər, canım, çəkil get, etmə çox təbxiri-hürriyyət!
 Bizim qazqanda hərgiz oynamaz kəfkiri-hürriyyət!
-Mücahid qalxızıb, dersən, şükuhin mülki-Iranın, –
+Mücahid qalxızıb, dersən, şükuhin mülki-İranın, –
 Buna təmkin edərmi çakəranı şahi-zişanın?
 Buna razı olarmı qeyrəti, namusu ə’yanın?
 Bu yol bir şanlı qurbangahdır insafın, imanın!
 Nə iman vəqtidir?! Ancaq gözət xeyrin cibişdanın!
 Yetər, canım, çəkil get, etmə çox təbxiri-hürriyyət!
 Bizim qazqanda hərgiz oynamaz kəfkiri-hürriyyət!
-Əvət, “səhrayi-Iran doğrudan bir odlu meydandır”,
+Əvət, “səhrayi-İran doğrudan bir odlu meydandır”,
 Fəqət ol odlu meydanda duran bir şiri-ğürrandır,
 Vəli, min hiyləgər, tülkisifət hər yan nümayandır,
 Yatıb iranlılar, nagəh görərlər ölkə virandır,

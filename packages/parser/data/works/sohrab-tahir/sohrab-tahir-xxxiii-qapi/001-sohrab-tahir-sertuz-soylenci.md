@@ -18,7 +18,7 @@ Doğul bir də, gəl, keçmişi yenilət.
 
 Ahur onu bir də çəkdi sınağa,
 Dedi, “Daha son qoy qana, yarağa,
-Inam yarat, üztutduya, ocağa,
+İnam yarat, üztutduya, ocağa,
 Yardım elə təkə, aca, çolağa,
 Doğul bir də, gəl, keçmişi yenilət.
 
@@ -78,7 +78,7 @@ Yeni inam qancıl ola yamana,
 Böyüdükcə hamı gəzir yerini.
 
 Dillilərə dözüm verən inamdır,
-Inamsızlar ötüb gedən dumandır,
+İnamsızlar ötüb gedən dumandır,
 Arpa, buğda, mərci deyil, samandır,
 Böyüdükcə hamı gəzir yerini.
 
@@ -214,7 +214,7 @@ Oxuyurdu, verməyirdi o ara,
 Bir axtaran, bir yıxılan tapacaq.
 
 Turqər dərin düşüncəyə dalmışdı,
-Içi qat-qat öyüdlərlə dolmuşdu,
+İçi qat-qat öyüdlərlə dolmuşdu,
 Yonta idi, sanki donub qalmışdı,
 Bir axtaran, bir yıxılan tapacaq.
 
@@ -280,7 +280,7 @@ Gələn gətir, gedən götür, çəkinmə.
 Turqər dedi: – Çıxın çölə bağırın,
 Yüz varlını, yoxsul, küsgün, sağırı,
 Ordan, burdan ağırlardan ağırı,
-Iki günə oturağa çağırın,
+İki günə oturağa çağırın,
 Gələn gətir, gedən götür, çəkinmə.
 
 Sərtüz gəlib, tanrıları öyəcək,
@@ -295,7 +295,7 @@ Gələn gətir, gedən götür, çəkinmə.
 
 Çox yerlərdən gəldi sayın qonaqlar,
 Silkələndi yaxınlıqlar, uzaqlar,
-Iskit, uyğur, sak, pars, darvid, muğ, mağlar,
+İskit, uyğur, sak, pars, darvid, muğ, mağlar,
 Gələn gətir, gedən götür, çəkinmə.
 
 Sərtüz gəlib bizə, dedi, qonaqdır,
@@ -334,7 +334,7 @@ Tanrılaşar sözdə, işdə bir olan.
 Ölən, yoxsul, varlı gözdən keçilir,
 Gördükləri işlə qalxır kiçilir,
 Odev, Dincev gərəkliki seçilir,
-Işə görə ölməzliyi biçilir,
+İşə görə ölməzliyi biçilir,
 Tanrılaşar sözdə, işdə bir olan.
 
 Varlı gərək yardım edə yoxsula,
@@ -400,7 +400,7 @@ Tanrılaşar sözdə, işdə bir olan.
 
 Turan böyük Mindiyarın çevrəsi,
 Tanrılaşıb ikiliyin hərəsi,
-Iki ana, anaların nənəsi,
+İki ana, anaların nənəsi,
 Tanrılaşar sözdə, işdə bir olan.
 
 Turqər dedi: – Gün, il ötür, beciddir,

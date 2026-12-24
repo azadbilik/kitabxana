@@ -38,7 +38,7 @@ Sənə bəlkə bunlar zərafət gəlir?
 Qaç, oğlan! Qaç, at basdı! Millət gəlir!
 Buyur, qıl da dünyayə ətfi-nəzər,
 Müsəlman kimi kim olub bəxtəvər?!
-Bu Iran, o Türkiyə – həp bixətər,
+Bu İran, o Türkiyə – həp bixətər,
 Əvət, başla Fasdan Xətayə qədər,
 Baxıldıqca qəlbə məsərrət gəlir!..
 Qaç, oğlan! Qaç, at basdı! Millət gəlir!

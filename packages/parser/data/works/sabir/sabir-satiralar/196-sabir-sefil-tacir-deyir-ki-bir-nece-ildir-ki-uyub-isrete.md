@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Bir neçə ildir ki, uyub işrətə,
 Bilməmişəm əmri-ticarət nədir?
-Indi deyirlər, hacı, borcun da var...
+İndi deyirlər, hacı, borcun da var...
 Çox da var, ondan mənə xiffət nədir?
 Xiffəti qeyrətli edər, mən ki, hiç
 Bilməmişəm dəhrdə qeyrət nədir?!

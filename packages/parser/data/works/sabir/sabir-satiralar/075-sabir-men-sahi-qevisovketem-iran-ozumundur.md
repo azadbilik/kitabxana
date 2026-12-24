@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99n%20%C5%9Fahi-q%C9%99vi%C5%9F%C3%B6vk%C9%99t%C9%99m%2C%20Iran%20%C3%B6z%C3%BCm%C3%BCnd%C3%BCr!
 status: DRAFT
 ---
-Mən şahi-qəvişövkətəm, Iran özümündür!
+Mən şahi-qəvişövkətəm, İran özümündür!
 İran özümün, Rey, Təbəristan özümündür!
 Abad ola, ya qalsa da viran, özümündür!
 Qanuni-əsasi nədi, fərman özümündür!
@@ -45,10 +45,10 @@ Məxluq özümün, xəncəri-bürran özümündür!
 Təbrizlilərin kor idimi gözləri əvvəl,
 Bir yerdə keçirtdik gecə-gündüzləri əvvəl,
 Həqqimdə yox idi oların sözləri əvvəl,
-Şah etdilər Iranə məni özləri əvvəl,
+Şah etdilər İranə məni özləri əvvəl,
 İndi nə deyirlər dəxi, dövran özümündür!
 Qızlar özümündür, gözəl oğlan özümündür!
-Iranlı gərək ömr edə zillətdə həmişə,
+İranlı gərək ömr edə zillətdə həmişə,
 Nikbətdə, əsarətdə, məzəllətdə həmişə;
 İranlı gərək can verə qürbətdə həmişə!
 İranlı, itil, get yaxanı bitdə həmişə!

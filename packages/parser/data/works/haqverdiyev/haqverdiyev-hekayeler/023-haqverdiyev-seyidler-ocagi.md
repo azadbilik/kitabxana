@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Məlumdur ki, islam və xüsusən şiəyi-Əmirəlmöminin vilayətlərinin cəmi ehtiyacatını: istər xeyirdə, istər şərdə, rəf edən İrandır.
 
-Əgər Iran olmasa idi, bilmirəm, bu yazıq camaat haraya gedərdi. Şad günümüzdə Iran bizə mütrüblər, hoqqabazlar, kəndirbazlar, meymun oynadanlar, ayı oynadanlar göndərir.
+Əgər İran olmasa idi, bilmirəm, bu yazıq camaat haraya gedərdi. Şad günümüzdə İran bizə mütrüblər, hoqqabazlar, kəndirbazlar, meymun oynadanlar, ayı oynadanlar göndərir.
 
 Dini ehtiyaclarımızın rəfi üçün mahir vaizlər, risalələr, mərsiyəxanlar, seyidlər və dərvişlər göndərir. Xülasə, Allah abad eləsin və bəd nəzərdən mühafizə etsin, yaxşı vilayətdir.
 

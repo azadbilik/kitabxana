@@ -20,6 +20,6 @@ Sən mənə bir eşq oxudun, etdim bu eşqə səcdə,
 Səndən başqa almadım mən ilk bahardan bir müjdə,
 Sən könlümü zəncirləyən bağlarmısan, Tamara?
 Yadındamı mana sundun göy Borjomun suyunu,
-Ilk olaraq mən qucmuşdum o yüksələn boyunu,
+İlk olaraq mən qucmuşdum o yüksələn boyunu,
 Bir qəhrəman Şamil kimi güdsəm ölüm oyunu,
 Mana imanlı bir ümid bağlarmısan, Tamara?..

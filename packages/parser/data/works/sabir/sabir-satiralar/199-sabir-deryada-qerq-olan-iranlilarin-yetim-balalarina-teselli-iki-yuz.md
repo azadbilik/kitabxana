@@ -15,5 +15,5 @@ status: DRAFT
 ---
 İki yüz qərq olan iranlıların
 Qiymətin bildi əcəb konsulunuz!
-Istədi “Merkuri”dən yüz qırx min...
+İstədi “Merkuri”dən yüz qırx min...
 A yetimlər, sevinin, var pulunuz!..

@@ -32,7 +32,7 @@ Doğmamış torpaq, hava, su, atəş heç bir dövrdə,
 Bir belə fərzanə fərzəndi, belə fərxəndə zat.
 Hər bir elmə vaqif olmuş, hər sözü dərk eyləyər,
 Qəlbinə bəlli olar sözsüz də hər şey, hər bir ad.
-Istəsə təfriq edə gər birləşən ünsürləri,
+İstəsə təfriq edə gər birləşən ünsürləri,
 Bircə anda məhv olar rəbti, sübut eylər məvad.
 Odla su əmrilə bağlar ülfəti hər bir zaman,
 Dost olar bir ləhzədə, əlbir olar xak ilə bad.

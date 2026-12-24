@@ -74,7 +74,7 @@ Sair hərəkələr də böylə müxtəlif tələffüzlüdür. Bir ingilis çocu�
 
 Əvvəli və ortası bir səsdir. Şu “orta” kələməsində olduğu kimi, baş sözündəki səs də bu fəthə olub farsi (baş)dəki (əlif)dən fərqlidir, nə o qədər açıq, nə də o qədər məddlidir!
 
-Bunun üçündür ki: “Başimə zindan kəsilmİŞ gülşənində zövqi yox?” misrası əsil türk tələffüzü ilə oxunacaq olursa vəzndən saqit olur:
+Bunun üçündür ki: “Başimə zindan kəsilmiş gülşənində zövqi yox?” misrası əsil türk tələffüzü ilə oxunacaq olursa vəzndən saqit olur:
 
 Türkcədə əsla mədd yoxdur. Vəzn düz gəlmək üçün “başimə” imalə ilə oxunmalıdır! Burası fəthə birinciyə müşabeh olduğu halda, məhzən “ə” ədatını göstərmək üçün (ə) ilə yazılmışdır!.. Dilimizdə on ədəd hərəkə bulunur. Bunlardan beşi qalın, beşi də incədir. Haman cümləsinə məxsus işarətlər vardır. İşarəsini hənuz təyin etməyən hərəkə, bəzi türk şivələrində kəsrəyi-xətifi ilə fəthəyi-xəfifə arasında bulunan bir səsdir ki, “etmək”, “eləmək”, “getmək” felində olduğu kimi əksəriyyən (i) ilə yazılır. Madam ətfalə məxsus qiraət kitablarının islahı mətlubdur, sühulət olmaq üçün bu işarələr ələlxüsus “vavlar” üçün göstərilməli idi!
 

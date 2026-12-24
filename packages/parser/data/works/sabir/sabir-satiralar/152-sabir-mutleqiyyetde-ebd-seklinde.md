@@ -19,4 +19,4 @@ Mütəşəkkil olan nifaqü təzad
 
 Dövri-məşrutədə siyasət ilə
 
-Mülki-Iranə salmasınmı fəsad?
+Mülki-İranə salmasınmı fəsad?

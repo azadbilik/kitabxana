@@ -12,6 +12,6 @@ isDefault: true
 status: PUBLISHED
 ---
 Çox şükür, torpağım tapmışdır şərəf,
-Iqbal ətəyini tutdum hər tərəf.
-Iltifat görərsə hər kəs bir şahdan,
+İqbal ətəyini tutdum hər tərəf.
+İltifat görərsə hər kəs bir şahdan,
 Mənə nəzər saldı o şahi-Nəcəf.

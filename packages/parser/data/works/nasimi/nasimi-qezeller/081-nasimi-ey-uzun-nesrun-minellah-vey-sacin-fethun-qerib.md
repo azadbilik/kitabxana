@@ -32,7 +32,7 @@ Aşiqin əsrarını, həqqi bilən arif bilir,
 Aşina halın nə bilsin nəfsini bilməz qərib.
 
 Kim ki, sevdasından oldu sayru şəhla gözlərin,
-Şərbəti şirin ləbindir, Isəvi nitqin təbib.
+Şərbəti şirin ləbindir, İsəvi nitqin təbib.
 
 Xubların eşqindən, ey zahid, məni mən’ eyləmə,
 Çün mana eşq eyləmiş qismət günündə həq nəsib.

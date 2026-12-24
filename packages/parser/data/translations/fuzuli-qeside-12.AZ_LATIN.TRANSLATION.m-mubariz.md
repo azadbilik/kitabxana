@@ -87,7 +87,7 @@ Mənə ömrüm boyunca dərgəhi-valasi mənzildir.
 Qorunmaqçün Nəcəf dəryası tək bir sahilim vardır,
 Nə qəm kim, hadisə dəryasinin girdabi hayildir.
 
-Ilahi, hər qədər dünya durar dövran dövr eylər,
+İlahi, hər qədər dünya durar dövran dövr eylər,
 O dərgəhdə məni sabitqədəm qıl, qədrimi bildir.
 
 * * *

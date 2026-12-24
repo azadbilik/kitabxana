@@ -197,7 +197,7 @@ Sənin canın həlak oldu.
 
 Birdən Nisənin səsi xırp kəsildi, mahnı boğazında qırıldı, dalı gəlmədi...
 
-Sona gəncin ona uzatdığı vərəqi aldı. Incə bir təbəssüm dolaşan dodaqları tərpəndi, şair, gənc dostunun dililə deyirdi:
+Sona gəncin ona uzatdığı vərəqi aldı. İncə bir təbəssüm dolaşan dodaqları tərpəndi, şair, gənc dostunun dililə deyirdi:
 
 Yüz sərvi-xuraman ola, könlüm səni istər.
 

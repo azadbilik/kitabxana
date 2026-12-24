@@ -43,7 +43,7 @@ status: DRAFT
 
 **Birinciqadın**. Ay bacı, bu danışdığın əhvalatı öz gözünlə gördün?
 
-**İkinciqadın**. Yalan deyirəmsə, bu gözlərimin ikisi də bir gündə kor olsun. Istəyirsən bir gün gəl bizə, həmən Xanbacını çağırım, özü sənə nəql eləsin. Deyir gəlinimin üç il idi uşağı olmayırdı. Oğlum
+**İkinciqadın**. Yalan deyirəmsə, bu gözlərimin ikisi də bir gündə kor olsun. İstəyirsən bir gün gəl bizə, həmən Xanbacını çağırım, özü sənə nəql eləsin. Deyir gəlinimin üç il idi uşağı olmayırdı. Oğlum
 
 *Dən daşıyan qarışqaya əziyyət vermə, çünki onun canı var, can da şirindir.*
 
@@ -174,7 +174,7 @@ Amil. Xub. Xub, sakit ol.
 *söykənmiş, qəlyan çəkməkdədir. Neçə qədəm aralıq ağanın amili, qabağında dəftər və*
 *məktubat olaraq dizi üstündə ədəb ilə əyləşmiş.*
 
-**Amil**. Bəradəran Sərrafan vasitəsilə Marselyaya göndərilən xam ipək, qiyməti iyirmi beş min tümənin vüsulunu Ingiltərə bankı xəbər verir.
+**Amil**. Bəradəran Sərrafan vasitəsilə Marselyaya göndərilən xam ipək, qiyməti iyirmi beş min tümənin vüsulunu İngiltərə bankı xəbər verir.
 
 **Müctəhid**. Xub, gedib alıb haman bankda bizim hesabi-cariyəmizə yazdırarsan.
 
@@ -256,7 +256,7 @@ Müctəhid (başdan ayağa bir dəst ağ ipək libas geyinmiş daxil olur.
 
 Mən onlara ağılsız, qabiliyyətsiz, kamalsız deyə bilmərəm. Burada ayrı səbəb var. Deyin şəriət izin vermir.
 
-**Müctəhid**. Belə də var. Allahın əmrinə görə, arvadlar kişilərin məzrəidir, yəni əkin yerləridir və bu əkin yerlərinin məhsulu da övladdır. Qadınların vəzifəsi fəqət övlad doğmaq və ev saxlamaqdır. Onların camaat işlərinə qarışmaqları, kişilərtək bazarlarda, şəhərlərdə dolanacaqları nəinki xilafi-şər, hətta xilafi-əqldir. Siz avropalıların əqidələri başqadır. Ona görə sizi inandırmaq çətİndir. Qadın, necə ki ərz etdim, naqisüləql və zəif olar. Odur ki, kişilər ilə bir yerdə onların dolanması od ilə pambığın bir yerdə olması mislindədir. Bizim eşitdiyimizə görə, Avropada fahişəlik həddən aşmış və hamısına səbəb arvadların açıq gəzmələridir. Hətta deyirlər Avropa şəhərlərində xüsusi fahişəxanalar var.
+**Müctəhid**. Belə də var. Allahın əmrinə görə, arvadlar kişilərin məzrəidir, yəni əkin yerləridir və bu əkin yerlərinin məhsulu da övladdır. Qadınların vəzifəsi fəqət övlad doğmaq və ev saxlamaqdır. Onların camaat işlərinə qarışmaqları, kişilərtək bazarlarda, şəhərlərdə dolanacaqları nəinki xilafi-şər, hətta xilafi-əqldir. Siz avropalıların əqidələri başqadır. Ona görə sizi inandırmaq çətindir. Qadın, necə ki ərz etdim, naqisüləql və zəif olar. Odur ki, kişilər ilə bir yerdə onların dolanması od ilə pambığın bir yerdə olması mislindədir. Bizim eşitdiyimizə görə, Avropada fahişəlik həddən aşmış və hamısına səbəb arvadların açıq gəzmələridir. Hətta deyirlər Avropa şəhərlərində xüsusi fahişəxanalar var.
 
 **Səyyah**. Bağışlayın, cənab. Biz çox şəhərlər gəzib, çox adamlar ilə təmas etmişik. Gördüyümüz xanların, tacirlərin və sairlərinin hər birinin evində üçdən başlamış on-on ikiyədək və daha artıq Qadın görmüşük. Bu, fahişəxana deyil, nədir?
 

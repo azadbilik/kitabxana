@@ -388,7 +388,7 @@ Azadlıq möhrü var yenə kisəmdə.
 Biri gözü toxa, biri azada."
 
 Sonra ləl möhrünü şəkərə vurdu,
-Innabla, şəkərlə belə buyurdu:
+İnnabla, şəkərlə belə buyurdu:
 
 "Şah desə: sevirəm qəlbən onu mən,
 De ki: bir şey çıxmaz belə işvədən.
@@ -427,7 +427,7 @@ Vermiş olsa mənə ölüm fərmanı,
 De: yerində otur, uyma həvəsə!
 
 Ürəyi istəsə əgər ki, vüsal,
-Icazəm olmamış, söylə, sakit qal!"
+İcazəm olmamış, söylə, sakit qal!"
 
 Qadın xislətiylə belə bir qədər
 Təhdidli söz deyib göndərdi xəbər.

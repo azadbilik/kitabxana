@@ -13,13 +13,13 @@ status: DRAFT
 ---
 *İnqilabi şair Lahutiyə*
 Qasırğalar, boranlar, fırtınalar içində
-Illərlə dinlədik biz acıqlı harayları,
+İllərlə dinlədik biz acıqlı harayları,
 Dəmir atları çapdıq odların qucağına,
 Biz yıxdıq, biz devirdik o qanlı sarayları.
 O saraylar ki, orda qanlı peymanələrdə
-Içildi yoxsulların zəhərli göz yaşları,
+İçildi yoxsulların zəhərli göz yaşları,
 O saraylar ki, rəngi qızıl qanla boyanmış,
-Insan kəllələrindən yaranmışdır daşları.
+İnsan kəllələrindən yaranmışdır daşları.
 Biz vurarkən zərbəni cütbaşlı ağ qartala,
 Bir təkanla yıxıldı onu bəsləyən yuva.
 Mən bilirəm, sənin də qəlbində bir arzu var,
@@ -28,5 +28,5 @@ Ayırmış bir dünyanı ikiyə, bax bu dağlar,
 Bizdə bahar açılmış, o yeri boran almış.
 Mən bilirəm qoynunda qaynaşır uzaq ümman,
 Üsyanların içində keçər günlər və aylar,
-Mən bilirəm o titrək dodaqlarında Iran,
+Mən bilirəm o titrək dodaqlarında İran,
 Var onun da qoynunda yıxılmalı saraylar...

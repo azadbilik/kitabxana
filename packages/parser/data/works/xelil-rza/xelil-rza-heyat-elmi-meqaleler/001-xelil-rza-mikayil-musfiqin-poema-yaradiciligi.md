@@ -251,7 +251,7 @@ Yaranmışın sonu bircə nəfəsdir.
 ...Dönmüş kəhrəbaya sular xəzəldən,
 Əlində cam tutmuş rüzgar xəzəldən.
 
-Bu parçanın gözəlliyi yalnız onda deyil ki, “solğun gözələ dönmüş” təbiəti, “bir sarı şölədən seçilməyən yarpaqları”, tökülən xəzəldən kəhrəbaya dönmüş suları, yarpaqlardan əlində qızıl cam tutan rüzgarı, bir sözlə, xəzanın gözəlliyini tam dolğunluğu ilə nəzərdə canlandırır. Şairin təbiətə bəslədiyi incə və qaynar məhəbbət bütün bu təsvir vasitələrinə xüsusi bir cila vermİŞ, onları ürək sevinci ilə bəzəmişdir.
+Bu parçanın gözəlliyi yalnız onda deyil ki, “solğun gözələ dönmüş” təbiəti, “bir sarı şölədən seçilməyən yarpaqları”, tökülən xəzəldən kəhrəbaya dönmüş suları, yarpaqlardan əlində qızıl cam tutan rüzgarı, bir sözlə, xəzanın gözəlliyini tam dolğunluğu ilə nəzərdə canlandırır. Şairin təbiətə bəslədiyi incə və qaynar məhəbbət bütün bu təsvir vasitələrinə xüsusi bir cila vermiş, onları ürək sevinci ilə bəzəmişdir.
 
 Müşfiq obrazlı təfəkkürün qüdrəti ilə insanın müxtəlif şəraitdəki vəziyyətlərini, psixolojisini əks etdirməyi bacarır, rəssam kimi tablo yaradır. Bəylərin pəncəsindən qurtulub öz sevgilisi ilə meşədən qaçan Səhərin at üstündəki vəziyyətini təsəvvür etmək üçün bu bircə beyti oxumaq kifayətdir:
 

@@ -248,7 +248,7 @@ Ta gedincə, nuri-bəsər ağlarsan!
 
     -Vaqif**
 Əlindən kəndini aldıran fələk,
-Inəklərə buzov saldıran fələk,
+İnəklərə buzov saldıran fələk,
 Yarü yoldaşını öldürən fələk
 Məgər səni beylə qoyar, ağlarsan?
 
@@ -291,7 +291,7 @@ Könlünün şişəsi sınar, ağlarsan!
     -Vidadi**
 Uzaqdan bax, yaxşı fəhm et satirə,
 Bu iş baxmaz heç könülə, xatirə,
-Istər yüz il bu yollara qat zirə,
+İstər yüz il bu yollara qat zirə,
 Bir gün yanar canü ciyər, ağlarsan!
 
     -Vaqif**

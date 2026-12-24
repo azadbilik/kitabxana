@@ -92,7 +92,7 @@ Dükançı təəccübləndi:
 
 Dükan sahibi Taytsın söhbəti bu yerə gətirib çıxarmasından qorxuya düşdü. Onu birdən-birə qəribə bir hiss bürüdü:
 
-Soldatların əlindən baş vermİŞ xatalı bir işə görünür ki, onu da qatmaq istəyirlər. Bir həftə qabaq dükanına soldatın gəlməsini xəbər verməsinə peşman oldu. “Kaş deməyəydim. Deməsəydim, sorğu-sualların da axırı gəlib bu yerə də dirənməzdi!” İş işdən keçmişdi, dediyi sözü daha
+Soldatların əlindən baş vermiş xatalı bir işə görünür ki, onu da qatmaq istəyirlər. Bir həftə qabaq dükanına soldatın gəlməsini xəbər verməsinə peşman oldu. “Kaş deməyəydim. Deməsəydim, sorğu-sualların da axırı gəlib bu yerə də dirənməzdi!” İş işdən keçmişdi, dediyi sözü daha
 
 Dana bilməzdi. O öz dilindən xataya düşmüşdü.
 

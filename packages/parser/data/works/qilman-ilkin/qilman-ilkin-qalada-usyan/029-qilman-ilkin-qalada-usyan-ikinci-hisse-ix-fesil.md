@@ -34,7 +34,7 @@ Onlar yenicə döngələri burulub gözdən itmişdilər ki, Hacı Xeyri qısa q
 
 – Ada, siz and içmişsiniz ki, mənim axırıma çıxasınız? Hər şeydən qurtardınız, indi şüşələrə əl atdınız? Balam, nə istəyirsiniz?
 
-O, yumruqlarını havada qolaylayaraq, qəzəblə irəli hücum çəkirdi. Dükanın daşqalaq edilməsi səsinə hamıdan qabaq öz dükanından çıxıb baş vermİŞ hadisəni gözləri ilə görmüş yoğun qəssab, bədəninə uyğun səsini ucaltdı:
+O, yumruqlarını havada qolaylayaraq, qəzəblə irəli hücum çəkirdi. Dükanın daşqalaq edilməsi səsinə hamıdan qabaq öz dükanından çıxıb baş vermiş hadisəni gözləri ilə görmüş yoğun qəssab, bədəninə uyğun səsini ucaltdı:
 
 – Hacı, sən bunların üstünə nahaq qızırsan, – dedi, – insafla danış. Axı onlar olmasaydı, sənin karxanandan heç bir şey ələ gəlməyəcəkdi. Mən öz gözlərimlə gördüm, bu Araz oğlu sinəsini qabağa verib durdu. O daşlardan biri elə özünü də yerə sara bilərdi. Ancaq kişi oğlu qoymadı. Sözsüz bütöv adammış...
 

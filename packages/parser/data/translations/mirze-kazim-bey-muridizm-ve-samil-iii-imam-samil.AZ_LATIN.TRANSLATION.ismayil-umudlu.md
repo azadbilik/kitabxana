@@ -157,7 +157,7 @@ Həqiqətən də, necə yazmışdısa, elə də etmişdi. Ümumiyyətlə, o, bu 
 
 Bu kimi misallar Şamilə itaət etməyən dağlıları qorxuya salırdı və onları mühacirlər sırasına qəbul etməklə sevindirmək, bunun üçün indiki hakimiyyətdən nicat tapmalarına təkliflə Tabasaran, Qaraqaytaq və Rusiyaya tabe olan digər camaatların xırda mülkədarlarından və ruhani şəxslərindən tezliklə məktublar daxil olmağa başladı.
 
-Bizim Qafqaz qəhrəmanlarına qarşı bir sıra uğursuzluqlarına baxmayaraq, Şamilin qüvvəsi ildən-ilə artırdı. Xalqın gözündə mövqeyini qoruyub saxlamaq və onu möhkəmləndirmək üçün Şamil hələ səhnəyə çıxdığı ilk vaxtlarda Qafqazın hər yerində önəm verilən adi vasitəyə – qan qohumluğu əlaqələrinə üz tutdu. Bilmirəm, o əvvəlcə kiminlə evli idi, lakin iki qızını bütün Dağıstanda hörməti tutulan, keçmiş mürşidi Camaluddinin iki oğluna ərə vermİŞ, oğlu Qazi Məhəmmədi isə sonralar Daniyel bəyin qızı ilə evləndirmişdi.
+Bizim Qafqaz qəhrəmanlarına qarşı bir sıra uğursuzluqlarına baxmayaraq, Şamilin qüvvəsi ildən-ilə artırdı. Xalqın gözündə mövqeyini qoruyub saxlamaq və onu möhkəmləndirmək üçün Şamil hələ səhnəyə çıxdığı ilk vaxtlarda Qafqazın hər yerində önəm verilən adi vasitəyə – qan qohumluğu əlaqələrinə üz tutdu. Bilmirəm, o əvvəlcə kiminlə evli idi, lakin iki qızını bütün Dağıstanda hörməti tutulan, keçmiş mürşidi Camaluddinin iki oğluna ərə vermiş, oğlu Qazi Məhəmmədi isə sonralar Daniyel bəyin qızı ilə evləndirmişdi.
 
 Bizim qəzetlərdə yazırlar ki, o özü Camaluddinin qızı ilə evlənmişdi, lakin müsəlman qanunu onun qızlarının belə bir nikaha girməsinə izin vermir.
 
@@ -239,7 +239,7 @@ Mən məsələnin bu yerində söylədim ki, səhv etmirəm; əvvəlki çağlar�
 
 Mən təkrar etdim ki, Yerin Günəş ətrafında və ya əksinə fırlanmasının qətiyyən əhəmiyyəti yoxdur. Beləliklə, mən tədris edən imamı görürdüm. Dinləyicilərinin ona diqqət kəsilmələrinə baxmaq maraqlı idi. Mən kağız üzərində astronomik məsələni həll edən zaman maraq dolu gözlər və üzlər eyni ciddiliklə imama yönəlmişdi. Adama elə gəlirdi ki, Yerin hərəkətsizliyi haqqında Şamilin verdiyi izahlar zamanı onlardan heç biri heç gözlərini də qırpmadı.
 
-Mənə verilən ikinci sual fotoqrafiyaya dair idi. Bu ərəfədə ömürlərində ilk dəfə onların – Şamilin və məiyyətinin fotoşəkilləri çəkilmişdi. Sualı Qazi Məhəmməd vermİŞdi. Əvvəlcə o, avar dilində atasına, sonra onun içə icazəsi ilə mənə üz tutdu. Burada günaha batmaqdan heç söhbət belə gedə bilməzdi, "Quran"da fotoqrafiya haqqında müddəa yoxdur.
+Mənə verilən ikinci sual fotoqrafiyaya dair idi. Bu ərəfədə ömürlərində ilk dəfə onların – Şamilin və məiyyətinin fotoşəkilləri çəkilmişdi. Sualı Qazi Məhəmməd vermişdi. Əvvəlcə o, avar dilində atasına, sonra onun içə icazəsi ilə mənə üz tutdu. Burada günaha batmaqdan heç söhbət belə gedə bilməzdi, "Quran"da fotoqrafiya haqqında müddəa yoxdur.
 
 Optika və kimya qanunları haqqında bəzi anlayışların ilkin izahını vermədən bu məsələnin həlli mənim üçün çətin idi, lakin belə bir izahı bu elmlərin hələ işlənmədiyi dillərdə vermək də olmazdı.
 
@@ -255,7 +255,7 @@ Bütün bu suallar ərəblərdə elmü ru'at, bizdə isə "optika" adlanan elmə
 
 Şamilin oğlu hər dəfə belə bir qeydi eşidib təəccüblənirdi. "Necə yəni, bu qədər dərinliklərə varan və hər şeyi bilən Avropa alimləri hələ də müsəlman deyillər!"
 
-"Onlar elə hey bu təəccübü öz aralarında dilə gətirirdilər”, – deyə onlara baş çəkmİŞ adamlar mənə danışırdılar. Belə bir təzahür onların İslamın üstünlüyünə və gözəlliyinə dərindən inandıqlarını göstərsə də, hər halda, bu özəlliklə də təravətli və hər şeyə maraq göstərən ağıl, zəka üçün həqiqətin sərbəstliklə tədqiqinə doğru ilk addım ola bilərdi.
+"Onlar elə hey bu təəccübü öz aralarında dilə gətirirdilər”, – deyə onlara baş çəkmiş adamlar mənə danışırdılar. Belə bir təzahür onların İslamın üstünlüyünə və gözəlliyinə dərindən inandıqlarını göstərsə də, hər halda, bu özəlliklə də təravətli və hər şeyə maraq göstərən ağıl, zəka üçün həqiqətin sərbəstliklə tədqiqinə doğru ilk addım ola bilərdi.
 
 Əgər onlar səmimidirsə və maraqları həqiqəti öyrənməyə əsaslanırsa, özünə tez-tez belə bir sual verən adam beynində dolaşan iki cavabdan birini seçməli olacaqdır: "Onlar [avropalılar] o qədər kordurlar ki, həqiqəti görmürlər" və ya "Onlar, belə görünür ki, İslamı göylərə aparan həqiqi yol kimi tanımırlar və bizi çaşqın adamlar hesab edirlər".
 

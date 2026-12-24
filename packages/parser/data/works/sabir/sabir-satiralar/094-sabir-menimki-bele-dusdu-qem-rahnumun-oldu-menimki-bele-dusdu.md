@@ -62,7 +62,7 @@ Ayran özünündür!..
 Etdim qəsəm, amma özümü səhvdə sandım,
 Kamil paşalarçidə edən fikrə inandım,
 Baxdım sənə öz əhdimi, peymanımı dandım,
-Illərcə, zəmanlarca, bu gün dandığım andım,
+İllərcə, zəmanlarca, bu gün dandığım andım,
 Tarixi-qürun oldu, mənimki belə düşdü!
 “İqbal zəbun oldu, mənimki belə düşdü!”
 Sən, Məmdəli, qorxma!
@@ -79,7 +79,7 @@ Qaç, Məmdəli, durma!
 Məndən götür ibrət,
 Sülh eylə, qudurma!
 Vallah və billah,
-Insansan, inan, ah,
+İnsansan, inan, ah,
 Fərman gedər əldən,
 Saman gedər əldən,
 Yalnız nə ki, Tehran,

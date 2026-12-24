@@ -54,7 +54,7 @@ Bikar vaxtı camaatı məşğul edən simalardan biri də bu idi. Axundlar deyir
 
 Dördüncü tühəf – Əsəd dayı idi ki, camaat ona “molla Əsəd” deyərdi. Bu kişinin kökündən savadı yox idi. Hətta öz adını da yazmağı bacarmazdı. Bu adam risalə dəlisi idi. Təzə bir müctəhid çıxan kimi, onun risaləsini gətirib savadlılara oxudub əzbər edərdi. Sonra risaləni götürüb düşərdi şəhərə. Hər yerdə ki bir məclis tərtib olundu: toymu, vaymı, molla Əsədi orada görərdin. Camaat ortaya bir təharət, ya izaleyi-nəcasət məsələsi təfrih üçün salıb molla Əsədi çəkərdilər mübahisəyə. Molla Əsəd bir qeyzlə mübahisə edərdi ki, ağzından köpük daşardı və görərdin yerindən diz-dizi sürünüb gələrdi məclisin ortasına, orada qışqırmağa başlardı:
 
-– Ay bədbəxtlər, ay dünyadan bixəbərlər, məgər cəhənnəm əzabından qorxmursunuz? Inkir-minkir sualına nə cavab verəcəksiniz? Qiyamət sorğusualından diliniz tutulub cavab verə bilməyəcəksiniz. Cəhd edin vaxt var ikən səhviyyat, şəkkiyyatınızı öyrənin. Füruüddinə diqqət verin, yoxsa qiyamətdə peşmanlıq səmərə verməz.
+– Ay bədbəxtlər, ay dünyadan bixəbərlər, məgər cəhənnəm əzabından qorxmursunuz? İnkir-minkir sualına nə cavab verəcəksiniz? Qiyamət sorğusualından diliniz tutulub cavab verə bilməyəcəksiniz. Cəhd edin vaxt var ikən səhviyyat, şəkkiyyatınızı öyrənin. Füruüddinə diqqət verin, yoxsa qiyamətdə peşmanlıq səmərə verməz.
 
 Camaat başlarını bulayıb deyirdilər: “Allah sənin imanını kamil etsin, molla Əsəd dayı! Nə yaxşı bizim səhvimizi bizə öyrətdin”. Molla Əsəd dayı da bu sözləri ciddi hesab edib deyirdi: “Əmr bəmə”ruf və nəhy əz münkər hər bir müsəlmanın borcudur. Mən bu barədə danışmasam, məşğuli-zimmə olaram. Hər alim gərək bildiyini bilməyənlərə öyrətsin”.
 

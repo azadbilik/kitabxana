@@ -19,7 +19,7 @@ Ele ağzımı açdım deyim, hər yandan: “Sus, təzə müsəlman! Sus, mürt�
 
 Çarəsiz çəkildim kənara.
 
-Molla dayı, görəydin qoca fağır atamı, nə mədh, ne tərif edirdilər, deyəsən zəmanənin tek mücahidi, məmləkətin dirəyi, camaatın biləgi idi. Senin bəyənmədiyin arvadlar nə muğamlar, ne havalar oxuyurdular! Bunların medhiyyelərini eşitdikcə az qala özüm də atama şəkk gətirirdim. Halbuki doğrusunu demək lazım gəlsə, rəhmətlik atam Allahın ən yazıq, dilsiz, bisavad bir bəndəsi İdİ, öz şəhərindən savayı dünya bilməzdi, bozbaşdan özgə bir zad tanımazdı, saqqalına xına qoymaqdan qeyri əlindən bir şey gəlməzdi.
+Molla dayı, görəydin qoca fağır atamı, nə mədh, ne tərif edirdilər, deyəsən zəmanənin tek mücahidi, məmləkətin dirəyi, camaatın biləgi idi. Senin bəyənmədiyin arvadlar nə muğamlar, ne havalar oxuyurdular! Bunların medhiyyelərini eşitdikcə az qala özüm də atama şəkk gətirirdim. Halbuki doğrusunu demək lazım gəlsə, rəhmətlik atam Allahın ən yazıq, dilsiz, bisavad bir bəndəsi İdi, öz şəhərindən savayı dünya bilməzdi, bozbaşdan özgə bir zad tanımazdı, saqqalına xına qoymaqdan qeyri əlindən bir şey gəlməzdi.
 
 Ay molla, arvadların ağlaşma dərgahı, mollaların bu çay-xörək büsatı bir cür ötüşdü. Bir neçə yüz manatla rədd və dəf olundu. Bunlar da cəhənnəm, amma mənim sözüm bunlarda deyil, dərdim özgə dərddi. Bilmirəm, mənim evimi yaxın “dövr” büsatı sizin tərəflərdə de varmı?
 

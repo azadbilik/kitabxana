@@ -187,7 +187,7 @@ Eldə gərək başçı olsun, baş olsun.
 
 Qız Ağüzü görüb azca qımışdı,
 Gözü-başı bir-birinə qarışdı,
-Iki baxış üzləşərək tapışdı,
+İki baxış üzləşərək tapışdı,
 Eldə gərək başçı olsun, baş olsun.
 
 Ağüz dedi: – Baş əyirəm Sizə mən,

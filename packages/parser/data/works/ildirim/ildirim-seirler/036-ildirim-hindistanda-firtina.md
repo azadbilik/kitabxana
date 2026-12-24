@@ -30,7 +30,7 @@ O dənizin udduğu qan, sovurduğu qan…
 Fırtına var,
 Fırtına var,
 Parçalandı göy…
-Üfüqlərin yİldırımlar doldu qəlbinə,
+Üfüqlərin yildırımlar doldu qəlbinə,
 Qopacaqdı fırtınalar,
 İşdə yandı göy,
 Bu qudurmiuş qasırğalar nə istəyir, nə?

@@ -149,7 +149,7 @@ Nabat xanım əvvəlcə Rzabalanın anası və birinci arvadı yatan otağın qa
 
 Nabat xanım Rzabalanın otağının pəncərələrini qapamışdı, içəridə hər nə baş verirsə versin, eşikdəkilərin xəbəri olmayacaqdı.
 
-O, böyük lampaları yandırıb otağı işıqlandırdı. Əvvəlcə yazı stolunun üstündəki kağızlar yoxlandı, xBəlvayi-Təbrizə adlı balaca kitabçanın içərisindən 9-cu ildə əks-inqilabçı təşkilat sayılan dİslamiyyəə təşkilatına yazılmış iki məktubun qarası çıxdı.
+O, böyük lampaları yandırıb otağı işıqlandırdı. Əvvəlcə yazı stolunun üstündəki kağızlar yoxlandı, xBəlvayi-Təbrizə adlı balaca kitabçanın içərisindən 9-cu ildə əks-inqilabçı təşkilat sayılan dislamiyyəə təşkilatına yazılmış iki məktubun qarası çıxdı.
 
 Birinci məktub:
 
@@ -491,7 +491,7 @@ Rza.
 
 Rzabala başını aşağı salıb danışmırdı. Mən yenə də ona sual verdim:
 
-– Əks-inqilab təşkilatı olan cİslamiyyəə ilə də əlaqən var idimi?
+– Əks-inqilab təşkilatı olan cislamiyyəə ilə də əlaqən var idimi?
 
 – Bəli, var idi.
 

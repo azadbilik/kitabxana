@@ -61,7 +61,7 @@ Honər əz mən aşekara ço təravət əz cəvani”.
 Sən şerdən gözləmə şöhrət və nam
 Çünki Nizamidə o olmuş tamam.
 
-Məhəmməd Həzrətləri peyğəmbərlərin sonuncusu olduğu kimi, Nizami həzrətləri də şairlərin sonuncusudurmu? Islam dini qiyamət gününə qədər qalacağı kimi, şer də qiyamətə qədər Nizami üslubunu aşa biləcəkmi?!
+Məhəmməd Həzrətləri peyğəmbərlərin sonuncusu olduğu kimi, Nizami həzrətləri də şairlərin sonuncusudurmu? İslam dini qiyamət gününə qədər qalacağı kimi, şer də qiyamətə qədər Nizami üslubunu aşa biləcəkmi?!
 Deyəsən, belə də olacaqdır!
 
 Son əsəri olan “İskəndərnamə”də Nizami eynilə aşağıdakıları yazmışdır:

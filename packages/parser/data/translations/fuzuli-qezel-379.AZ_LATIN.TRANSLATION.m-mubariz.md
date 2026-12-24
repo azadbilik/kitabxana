@@ -23,7 +23,7 @@ Vasitə qıldıq fəğanü suzi-ahı, ya nəbi!
 Çünki sənsən ruzi-məhşərdə şəfaətçi bizə,
 Bak qalmaz ümmətin olsa günahı, ya nəbi!
 
-Istər olsun əmr, istər nəhy, hər hökmün sənin
+İstər olsun əmr, istər nəhy, hər hökmün sənin
 Həqqdir, heç kimsənin yox iştibahı, ya nəbi!
 
 Lütfünə ümmidvarıq, nə o naqis taətə,

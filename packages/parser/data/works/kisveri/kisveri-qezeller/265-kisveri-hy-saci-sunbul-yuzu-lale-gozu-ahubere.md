@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Hy saçı sünbül, yüzü lalə, gözü ahubərə,
 Boldu sənsiz nıziganm tirevü, bəxtim qərə.
-Xətti səbzindir Xızır, ləli-Iəbin abi-həyat,
+Xətti səbzindir Xızır, ləli-İəbin abi-həyat,
 Arizin xurşidi tabanü, dehamn pür zərə.
 Daneyi-xalın ile gül yüzünü gərsəm əgər,
 Xirməni-xurşidi bir co, baği-rizvan bir tərə.

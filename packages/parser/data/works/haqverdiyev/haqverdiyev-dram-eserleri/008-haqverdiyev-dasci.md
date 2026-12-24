@@ -137,5 +137,5 @@ Yaşıl məxmərlərə boyanmış Muğan...
 *Bir gün çıxar salar şövqün dünyaya,*
 *Yol verilməz heç bir cövrü-cəfaya,*
 *Onda çıxar səsim övci-səmayə.*
-*Işlə baltam, polad baltam, can baltam,*
+*İşlə baltam, polad baltam, can baltam,*
 *Aman baltam, sultan baltam, xan baltam.*

@@ -23,7 +23,7 @@ Nahaq işdi, dilək dilər
 Al çətirin, çıx səhraya,
 Sal sərinə saya, gəz;
 Qədər sənlə gəzəcəkdi,
-Istər gir dəryaya gəz.
+İstər gir dəryaya gəz.
 Sakin əyləş sin içində,
 Həqiqətdən ayə gəz;
 Ağ eylə sinən aynasın
@@ -31,7 +31,7 @@ Ağ eylə sinən aynasın
 
 Ələsgərlə danışanda,
 Al əlinə saz, danış.
-Inci, səni istəyənlə
+İnci, səni istəyənlə
 Eylə ərki-naz, danış.
 Əyləşəndə, ağır əyləş,
 Danışanda, az danış;

@@ -158,7 +158,7 @@ keçdikcə oğlun dəxi gördü bir zəxmlə ağuşteyi-xakü xun düşmüş. H�
 rəməq baqi olub, təzərrö’ etdi ki: “Ey madəri-mehriban, axır nəfəsdir, fərzəndimüstəməndini
 səadəti-didarla müşərrəf qıl”. Ol salehə ayıtdı: “Ey fərzənd, əgərçi
 atəşi-fəraqın cigərsuz və navəki-hicranın dilduzdur, əmma nedim, Həzrəti-
-Fatimə müntəziri-müraciətİmdir, sənə məşğul ola bilmən, mə’zur dut”. Andan
+Fatimə müntəziri-müraciətimdir, sənə məşğul ola bilmən, mə’zur dut”. Andan
 dəxi bu üzrlə ötüb mə’rəkeyi-qitala qədəm basdıqda ol məcalda yetdi ki, Həzrəti-
 Rəsul məğakdan çıxub sayeyiələmdən qərar dutmuşdu; pabusi-şərifinə müşərrəf
 olub, sitayişlər qılub, ayıtdı. Şe’r:

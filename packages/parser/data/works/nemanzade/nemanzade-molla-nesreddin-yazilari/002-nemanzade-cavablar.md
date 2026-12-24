@@ -25,7 +25,7 @@ Axısxadan:
 
 5- O cürə kitab ancaqAxsxa uyezdinin qəryelərində tapılar.6 – Müsəlman vaizlərinin qafil karxanalarından çıxır…
 
-7 – Iran xanlarından o cürə xasiyyət aldıqlarına səbəb.
+7 – İran xanlarından o cürə xasiyyət aldıqlarına səbəb.
 
 8 – Bu o sirdir ki, hava buludlu olduğu üçün mauzer naxoşluğu insana tez sataşar…
 

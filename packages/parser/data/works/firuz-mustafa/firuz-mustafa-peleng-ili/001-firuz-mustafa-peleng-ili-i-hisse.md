@@ -849,7 +849,7 @@ Hamı gülür. Tumaş gəlir; hiss olunur ki, bir qədər sərxoşdur.
 
 **Tumaş** — Məsələn, pələng hücum edər, hə?.. Qoy hücum etsin! Mən indi özümü pələngdən güclü hesab edirəm. Mənim yerimi ağ çadırda açarsan, Sevda!.. Mən öz arvadımla yatacağam.
 
-**Çınar** *(Türfəyə)* — Bir bu alçaq oğlu açlağa bax... Başqa vaxtlar dostluqdan, yoldaşlıqdan odlu-odlu danışır... Guya əliaçıqdır, xeyirxahdır, hamıya əl tutandır... Amma əslində acgözün, xəsisin biridir. Bina-mus, bİŞərəf, alçaq...
+**Çınar** *(Türfəyə)* — Bir bu alçaq oğlu açlağa bax... Başqa vaxtlar dostluqdan, yoldaşlıqdan odlu-odlu danışır... Guya əliaçıqdır, xeyirxahdır, hamıya əl tutandır... Amma əslində acgözün, xəsisin biridir. Bina-mus, bişərəf, alçaq...
 
 **Türfə** — Kimin barəsində danışırsan, Çınar?..
 

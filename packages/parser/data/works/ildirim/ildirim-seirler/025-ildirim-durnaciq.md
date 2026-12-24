@@ -15,7 +15,7 @@ Bu günlər mənim dərdim başdan aşqındı yenə,
 Diqqət etsəniz əgər siz çöhrəmin rənginə,
 Ən ağır bir kədərin duyacaqsız izini,
 Dərdim gətirir cuşa qəlbimin dənizini.
-Içimdəki tufanlar, fırtınalar, boralar.
+İçimdəki tufanlar, fırtınalar, boralar.
 Hər bir anda könlümü gah üzər, gah yaralar.
 Hər baxışdan qəlbimə saplanar dərin bir ox,
 Heyhat, yetim qəlbimin heç bir təsəllisi yox…

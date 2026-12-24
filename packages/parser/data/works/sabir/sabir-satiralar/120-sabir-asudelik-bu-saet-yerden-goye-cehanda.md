@@ -24,7 +24,7 @@ Tehranda, əncüməndə, kabnetdə, parlamanda,
 İşlər bütün həqiqət, sözlər bütün güvara,
 "Dərda ki, razi-pünhan xahəd şod aşikara".
 Dalma təfəkküratə, qare, ki işbu halət –
-Ya kimlərin gücündən Iranda etdi nəş’ət?
+Ya kimlərin gücündən İranda etdi nəş’ət?
 Əlyövm hər tərəfdən çarpır gözə şikayət,
 Hər kəsdə vəcdü şadi, hər yerdə əmnü rahət,
 Əhvali-daxiliyyə bilxeyrü vəssəlamət,

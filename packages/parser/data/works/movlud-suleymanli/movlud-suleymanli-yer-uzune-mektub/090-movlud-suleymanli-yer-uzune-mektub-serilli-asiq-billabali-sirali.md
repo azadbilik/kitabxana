@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/2011-her_konu/1148-And_Olsun_Esre-Movlud_Suleymanli-2016-910s.pdf#page=455
 status: DRAFT
 ---
-Billabalı aşıq Şiralı haqqında yazmadan Ilk öncə Şəril-Şərur toponimi haqqında qənaətimi deyim və bir daha qeyd edim ki, mənim bu haqda bildiklərim əsasən xalq yaradıcılığına söykənən, min illiklər boyu yaddaşlarda saxlanılan, müəyyən bağlarla elmi anlayışlara gəlib çıxan fikirlərimdir; düşünürəm ki, “yanlışı olsa da yalanı olmaz”. El arasında deyərlər: “ Yazıda Şərurdu, dildə Şəril... Bütün bunları yüz ölçüb bir biçəndən sonra seçib araya gətirirəm, bu halda mənə yox, deyə bilərlər, amma çox istərdim ki, “yox”, deyənlər də yüz ölçüb bir biçsinlər, yalnız bu zaman biz çox yayğın, çox zəif işlənmiş toponomiya, etnoqrafiya elmimizə xeyirlər vermiş olarıq. Ona görə də xalq ifadəsiylə deyim: yanlış da bir naxışdır...
+Billabalı aşıq Şiralı haqqında yazmadan İlk öncə Şəril-Şərur toponimi haqqında qənaətimi deyim və bir daha qeyd edim ki, mənim bu haqda bildiklərim əsasən xalq yaradıcılığına söykənən, min illiklər boyu yaddaşlarda saxlanılan, müəyyən bağlarla elmi anlayışlara gəlib çıxan fikirlərimdir; düşünürəm ki, “yanlışı olsa da yalanı olmaz”. El arasında deyərlər: “ Yazıda Şərurdu, dildə Şəril... Bütün bunları yüz ölçüb bir biçəndən sonra seçib araya gətirirəm, bu halda mənə yox, deyə bilərlər, amma çox istərdim ki, “yox”, deyənlər də yüz ölçüb bir biçsinlər, yalnız bu zaman biz çox yayğın, çox zəif işlənmiş toponomiya, etnoqrafiya elmimizə xeyirlər vermiş olarıq. Ona görə də xalq ifadəsiylə deyim: yanlış da bir naxışdır...
 
 Orxon yazılarının Tanyıquq kitabəsində deyilir: Göytürk Xaqanlığının,- imperatorluğunun əhalisinin əsasını oğuzlarla yanaşı Sir xalqı təşkil edirdi... Sir xalqı altı tayfa birliyindən ibarət idi. Uyğur, tunra, ediz, boku, bayırku, si. Bu altı qohum tayfanın hamısı bir yerdə Sir xalqı adlanırdı. (pof. Dr. Tələt Tekin. “Orhon yazıtları” səh.101. Ankara 1988. ) Mənə belə gəlir ki Şirvan bölgəsi Süleymanlı
 
@@ -42,13 +42,13 @@ Bəlkə də qar-çovğun haram eləyib, Bəlkə də düşübdü borana fərə.
 Kişi ürəyində dedi, “yoluqara kimi gəldim yenə aşığa rast oldum”... Şiralının aşıqlığı tutmuşdu, qarda-boranda meydan açmışdı.
 
 Kişi izin tutub düşüb sorağa,
-Indi Şəril əhli qalxar ayağa.
+İndi Şəril əhli qalxar ayağa.
 
 Boran döyə-döyə, qar yağa-yağa Bəlkə də addadı o yana fərə.
 
 “O yan” sözü deyiləndə Türkiyə nəzərdə tutulurdu; xüsusən Sovetlər birliyi dönəmində; heç kəs ürək eləyib “Tükiyə” sözünü elə belə açıq deyə bilməzdi, üstü örtülü “o tay”, “o üz” sözləriylə ifadə edərdi.
 
-Kişini od götürdü, -indi sənə elə söz deyərəm, dəymişin dura-dura kalın tökülər. Özün bənzəyirsən “o taya” keçənə. Sazı əlinnən alıb, yalın göndərərəm səni. Indi eşit gör, sözü nece deyirlər:
+Kişini od götürdü, -indi sənə elə söz deyərəm, dəymişin dura-dura kalın tökülər. Özün bənzəyirsən “o taya” keçənə. Sazı əlinnən alıb, yalın göndərərəm səni. İndi eşit gör, sözü nece deyirlər:
 
 Yəqin canın gəlib can ayağına,
 

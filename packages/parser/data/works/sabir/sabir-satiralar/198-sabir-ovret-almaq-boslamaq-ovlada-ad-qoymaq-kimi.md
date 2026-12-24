@@ -15,5 +15,5 @@ status: DRAFT
 ---
 Övrət almaq, boşlamaq, övlada ad qoymaq kimi
 Nəsnələrdən ücrət almaqçın Qazan mollaları
-Ittifaq etdisə də, lakin cənabət qüslünün
+İttifaq etdisə də, lakin cənabət qüslünün
 Muzdunu heyfa unutdu xatiri-valaları.

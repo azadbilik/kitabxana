@@ -21,7 +21,7 @@ status: DRAFT
 
 **Namaz**. Daha burada bir “necə” yeri yoxdur. Sən deyəndə bir qotur kəndlinin biri idin. Mən səni gətirib bu mərtəbəyə çıxartmışam. Cahangir ağa ilə bir süfrədə oturub xörək yeyirsən. İmdi sənin mənə badalaq qurmağının heç adı yoxdu. Mənim adım darğadır. Səndən qabaq ağanın sağ əli mən idim. Sən bu qapıya ayaq qoyandan bəri, mən bilmirəm mənim işimin adı nədir? Sən gəl mənimlə düz yola get. Yoxsa doğrudan dalaşarıq. Mənə də Namaz deyərlər. Özün yaxşı bilirsən ki, mən istədiyimi tikərəm və tikdiyimi də bir göz yumub açınca uçurdaram.
 
-**Həsən**. Namaz, sən nahaq yerə məndən inciyirsən. Sən öz işindəsən, mən öz işimdə. Mənim qabağıma bir ətək qızıl tökələr, mən istəmərəm ki, sənin əlindən darğalığı alıb mənə versinlər. Mən ağanın qayınatası olub, üstümə darğa adı qoyum? Bu heç mənə layiq deyil. Deyirsən, sən məni çörəyə yetiribsən? Mənim qızım olmasaydı, görüm məni necə çörəyə yetirərdin? Mən qızımın səbəbinə bu çörəyə çatmışam. Mənə minnət qoymağın nahaqdır. Get, atam, öz işində ol, mən səni dİndirib söylətmirəm.
+**Həsən**. Namaz, sən nahaq yerə məndən inciyirsən. Sən öz işindəsən, mən öz işimdə. Mənim qabağıma bir ətək qızıl tökələr, mən istəmərəm ki, sənin əlindən darğalığı alıb mənə versinlər. Mən ağanın qayınatası olub, üstümə darğa adı qoyum? Bu heç mənə layiq deyil. Deyirsən, sən məni çörəyə yetiribsən? Mənim qızım olmasaydı, görüm məni necə çörəyə yetirərdin? Mən qızımın səbəbinə bu çörəyə çatmışam. Mənə minnət qoymağın nahaqdır. Get, atam, öz işində ol, mən səni dindirib söylətmirəm.
 
 **Namaz**. Yaxşı danışmırsan. İmdiyədək ağa ilə işi olanların hamısı mənim yanıma gəlirdilər. İmdi isə heç məndən soruşan yoxdur ki, ayın neçəsidir. Yerindən qalxan birbaş sənin üstünə gəlir.
 
@@ -115,7 +115,7 @@ status: DRAFT
 
 **Həsən**. Axmaq qızı axmağın danışığına bax! A qız, Tanrına niyə təpik atırsan? Süd gölünün içinə düşüb üzürsən, yenə sənə azdır?
 
-**Gülnisə**. Istəmirəm bu süd gölünü. Ağaya ancaq mənim bu mürdəşir yumuş ağzım, burnum lazımdır. Mənimlə bir söz danışmaz. “Nə göyçək gözlərin var, nə qəşəng qaşların var, gərdənin mina kimidir. Boyun sərv ağacına oxşayır”. Bundan savayı bir söz eşitmirəm. Qulluqçular məni lağa qoyub gülürlər, məni gendən görəndə deyirlər: “Ora baxın, sərv ağacı gəlir”. Məgər belə günə davam eləmək asandır?
+**Gülnisə**. İstəmirəm bu süd gölünü. Ağaya ancaq mənim bu mürdəşir yumuş ağzım, burnum lazımdır. Mənimlə bir söz danışmaz. “Nə göyçək gözlərin var, nə qəşəng qaşların var, gərdənin mina kimidir. Boyun sərv ağacına oxşayır”. Bundan savayı bir söz eşitmirəm. Qulluqçular məni lağa qoyub gülürlər, məni gendən görəndə deyirlər: “Ora baxın, sərv ağacı gəlir”. Məgər belə günə davam eləmək asandır?
 
 **Tubu**. Odur ki, axmaqsan. Ağa səninlə nə dillə danışır, sən də onunla o dillə danış. Arvadın gərək qılığı olsun. Sənin qılığın yoxdur, kişinin də gözünə girə bilmirsən.
 
@@ -313,7 +313,7 @@ Hamı. Ura... Ura... ura!
 
 **Birincikəndli**. Yaxşı oldu, haqqında oldu. Yellə gələn sellə gedər.
 
-Tu b u (alovu görüb). Oy!.. Oy!.. Evinə od düşsün, a mənim evimi yandİran! Ay üstünüzə od tökülsün, evimi niyə yandırırsınız? A sizing ananız mələsin, evimi niyə yandırırsınız? (Həsənin boynuna bir yumruq vurur.) A başı daşlı, əməzək, bivec! Allah döysün səni! Evin yanır, ölü kimi niyə dayanıb baxırsan? Yüyür, bir təhər çək! Hər ikisi yüyürür.
+Tu b u (alovu görüb). Oy!.. Oy!.. Evinə od düşsün, a mənim evimi yandiran! Ay üstünüzə od tökülsün, evimi niyə yandırırsınız? A sizing ananız mələsin, evimi niyə yandırırsınız? (Həsənin boynuna bir yumruq vurur.) A başı daşlı, əməzək, bivec! Allah döysün səni! Evin yanır, ölü kimi niyə dayanıb baxırsan? Yüyür, bir təhər çək! Hər ikisi yüyürür.
 
 **Camaat** (dalınca). Ay qoymayın, getdilər ha! Alabaş, tut ha!..
 

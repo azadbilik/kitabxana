@@ -62,7 +62,7 @@ Yovşan dəstələrindən üçünü uşaqlara verdim ki, o biri otaqlarda yerbə
 
 Nə vaxtdı ki, uzanmışdım divanda, fikir, xəyal məni gəzdirirdi göz açdığım dar dalanda, qənbər döşənmiş küçəmizdə, hərdən boş bir şeyin üstündə sözlərimiz çəp gələndə küsüb tez də barışdığımız yoldaşlarımın arasında özümü göyün yeddinci qatında hiss edirdim. Gözlərimi açmaqdan çəkinirdim, mənə elə gəlirdi ki, gözlərimi açan kimi indi özümə də şirin nağıl kimi görünən o əlçatmaz aləmdən ayrılacağam...
 
-O gündən sonra mən səhərlər işə gedəndə neçə kərə yovşansatan cavan kİŞini şəhərin gur yerində əlində yovşan dəstəsi dayanan görsəm də yaxınlaşmadım, yaxşı bilirdim ki, məni görən kimi bor- «unu qaytaracaq. Mən ondan “şirvan”ın qalığını almaq istəmirdim.
+O gündən sonra mən səhərlər işə gedəndə neçə kərə yovşansatan cavan kişini şəhərin gur yerində əlində yovşan dəstəsi dayanan görsəm də yaxınlaşmadım, yaxşı bilirdim ki, məni görən kimi bor- «unu qaytaracaq. Mən ondan “şirvan”ın qalığını almaq istəmirdim.
 
 Bir neçə gün özümü ona göstərmədim. Uzaqdan baxıb keçdim. Ancaq bir gün küçədən keçəndə gördüm ki, yovşansatan yerindədi, neyçünsə başına xeyli adam yığışıb. Fikirləşdim ki, görəsən nolub? Maraqlanıb yaxına getdim. Dalda bir yerdə dayanıb tamaşa elədim. Yovşansatan əlində bir dəstə yovşan hansısa xarici ölkədən gəlmiş iki kişiyə yovşanın qədim, faydalı bitki olmasını izah eləyirdi. Qonaqları müşayiət eləyən gənc azərbaycanlı qız onun dediklərini ingilis- «əyə çevirirdi.
 

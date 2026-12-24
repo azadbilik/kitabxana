@@ -71,13 +71,13 @@ Rüstəmbəy gözlərini gəzdirərək otağa tamaşa edirdi – hər yer kir v�
 
 Səftər Veylabad tacirlərindən Bikef İbadın oğlu idi. Bikef İbad şəhərdə xeyrəşərə yaramayan, fərdi həyat sürən bir adamdı. Onun nə evdə, nə də dışarıda şad bir halını görən olmamışdı; gülmək məfhumu ona yabançı idi. Az danışar və yavaş danışar. Verilən salama belə yalnız dodaqlarının tərpənməsi ilə cavab verərdi. Ticarət üsulu da tühaf idi – kimsə ilə şərik olmanı sevməz, bankla əlaqədə bulunmaz və varidatını da özündən başqa kimsə bilməzdi. Arvadı və uşaqları belə onun işlərindən xəbərsizdi. Səftəri gimnaziyaya vermişdi, ondan heç bir şey əsirgəmirdi, lakin ticarətin sirlərinə vaqif etməkdən çəkinirdi.
 
-Bir gün Bikef Ibad iflas etdi. Borcluların əlindən şəhəri tərk etmək məcburiyyətində bulundu. Xokənddən xəbəri gəldi. Orada bir rus qadını ilə evləndiyi duyuldu. Veylabaddakı ailəsi başsız qaldı. Onlara məktub belə yazmamağa başladı.
+Bir gün Bikef İbad iflas etdi. Borcluların əlindən şəhəri tərk etmək məcburiyyətində bulundu. Xokənddən xəbəri gəldi. Orada bir rus qadını ilə evləndiyi duyuldu. Veylabaddakı ailəsi başsız qaldı. Onlara məktub belə yazmamağa başladı.
 
 Səftər gimnaziyanı bitirib, Kiyevə gəldi və əqrabalıq həsəbilə İmranın mağazasının arxasında yerləşdi. Bu dar otaqda Səftər, mağaza qarsonu və İmran dörd il bir yerdə yaşamışdılar. Əvvəllər çarpayıda İmran, pəncərənin önündəki batıq taxtda Səftər və döşəmənin üzərində də qarson yatardı. Bir il əvvəl İmran başqa bir mənzil tapıb çıxmış və çarpayı Səftərə qalmışdı...
 
 Səftər üzünün suyu süzələnərək içəri girdi və çarpayının başına atılmış kirli havlını götürüb qurulandı.
 
-– Balam, heç nişandan-zaddan almısanmı? – deyə qəhqəhə ilə güldü, – doktor Vəlibəy cəbhədən bir “Stanislav” gətirib lap döşünün ortasında gəzdirirdi. Ha-haha!.. Heç onu gəzdirməzlər ey!.. Onu biz görmüşük paradda-zadda taxarlar; bu həmişə döşünə taxırdı. İnqilabdan sonra gizlədi. Indi onun yerində bax, bu yekəlikdə (iki baş barmağı ilə şəhadət barmaqlarını uc-uca qoyaraq, bir dairə təşkil edib qaşlarını qaldırdı) bir qırmızı bant taxır. Rüstəmbəy:
+– Balam, heç nişandan-zaddan almısanmı? – deyə qəhqəhə ilə güldü, – doktor Vəlibəy cəbhədən bir “Stanislav” gətirib lap döşünün ortasında gəzdirirdi. Ha-haha!.. Heç onu gəzdirməzlər ey!.. Onu biz görmüşük paradda-zadda taxarlar; bu həmişə döşünə taxırdı. İnqilabdan sonra gizlədi. İndi onun yerində bax, bu yekəlikdə (iki baş barmağı ilə şəhadət barmaqlarını uc-uca qoyaraq, bir dairə təşkil edib qaşlarını qaldırdı) bir qırmızı bant taxır. Rüstəmbəy:
 
 – Vəlibəy buradadırmı? – deyə cəld soruşdu.
 
@@ -231,7 +231,7 @@ Mən əvvəl... necə dedin?
 
 – Məkruh.
 
-– Məkruh sosialist idim. Indi təşkilata gedib-gəlirəm; çıxışda bulunuram.
+– Məkruh sosialist idim. İndi təşkilata gedib-gəlirəm; çıxışda bulunuram.
 
 Bu lazımdır, sən də bir firqəyə mənsub olmalısan; bax da, məsləkinə görə bir firqə seç; çünki zemlyaçestvo dövrü artıq keçdi.
 
@@ -251,7 +251,7 @@ Ancaq kimlə gedəcəyi bəlli deyil.
 
 – Hə, Qulamrza yenə o arvadı saxlayırmı?
 
-– Yox, boşadı. Indi evlidir.
+– Yox, boşadı. İndi evlidir.
 
 – Nişanlısını gətirdi?
 
@@ -355,7 +355,7 @@ Vəlibəy yoğun bığlarını tumarlayaraq:
 
 Rüstəmbəy qayət ciddi:
 
-– Ay Vəlibəy, bax, sən həkimsən, sənətin var. Onu dərinləşdirməyə çalışacaqsan. Mən hüquqşünasam – vəkillikdən başqa, bir də xalqın ictimai işlərinə yaramalıyam. Federasiya fikri günü-gündən meydan almadadır. Indi federasiya əsaslarını bilirəmmi? – Yox! Qərbdə və Amerikada bir çox dövlətlər var. Bunların qanuni-əsasisindən, üsuli-idarələrindən xəbərim varmı? – Yox! Müxtəsərcə olaraq darülfünunda keçdik. Vəssalam... İndi bir müddət burada oturub, bunlarla məşğul olmaq icab edər. Bilgisiz olaraq millətə xidmət etmək olmaz.
+– Ay Vəlibəy, bax, sən həkimsən, sənətin var. Onu dərinləşdirməyə çalışacaqsan. Mən hüquqşünasam – vəkillikdən başqa, bir də xalqın ictimai işlərinə yaramalıyam. Federasiya fikri günü-gündən meydan almadadır. İndi federasiya əsaslarını bilirəmmi? – Yox! Qərbdə və Amerikada bir çox dövlətlər var. Bunların qanuni-əsasisindən, üsuli-idarələrindən xəbərim varmı? – Yox! Müxtəsərcə olaraq darülfünunda keçdik. Vəssalam... İndi bir müddət burada oturub, bunlarla məşğul olmaq icab edər. Bilgisiz olaraq millətə xidmət etmək olmaz.
 
 Bilgimiz də olmasa, xalq arasında heç bir nüfuzumuz ola bilməz.
 
@@ -449,7 +449,7 @@ Axşam Vəlibəy Rüstəmbəyi “Kupeçeskoye sobraniye” bağçasına dəvət
 
 Rüstəmbəylə Vəlibəy əvvəl açıq havadakı kinoya gedib, “Qriqori Rasputin” adlı şəklə tamaşa etdilər. Sonra bağçanın restoranına gəlib, çiçəklər arasındakı bir masaya yerləşdilər. Vəlibəy qarsonu çağırıb, yemək və içki ismarladı. Ağ örtülü masanın üzərinə əlvan məzələr düzüldü, araq qoyuldu. Vəlibəy özünəməxsus nəzakətlə qədəhləri doldurdu və Ömər Xəyyamın bir rübaisini söylərək, qədəhini qaldırdı:
 
-– Rüstəmbəy, – dedi, – xoş gəlmisən! Inqilabın nərələrə varacağını və bizi haraya sürükləyəcəyini hələ bilmirəm. Qoca fars “dəm qənimətəst”<sup>1</sup> deyər. İndi bu dəqiqələr də bir qazancdır. İçək, sağ olaq.
+– Rüstəmbəy, – dedi, – xoş gəlmisən! İnqilabın nərələrə varacağını və bizi haraya sürükləyəcəyini hələ bilmirəm. Qoca fars “dəm qənimətəst”<sup>1</sup> deyər. İndi bu dəqiqələr də bir qazancdır. İçək, sağ olaq.
 
 – Vəlibəy, sağ ol! – deyə Rüstəmbəy qədəhini Vəlibəyin qədəhinə vurub içdi.
 
@@ -661,7 +661,7 @@ Xəlil gülə-gülə:
 
 – Deyirlər, Cabbar şapalaq yeyib; amma nə olub!.. Mir Cəfərlə tanışlığım yoxsa da, görən kimi əlindən öpəcəyəm. Səftərin yenə qaşları yuxarılara doğru çəkildi, üzünün batığı bir az da dərinləşdi. Məxrəci gülüşlə:
 
-– O gündən bəri yoxdur. Indi, kim bilsin, haralarda sülənir, – dedi.
+– O gündən bəri yoxdur. İndi, kim bilsin, haralarda sülənir, – dedi.
 
 Xəlil səmimi səslə:
 
@@ -703,7 +703,7 @@ Bu əsnada iri çopur burunlu, qarasifət bir adam girib:
 
 Rüstəmbəy maraqlı gülüşlə:
 
-– Iran səfarətxanası katibliyi indi Səftərdədirmi?
+– İran səfarətxanası katibliyi indi Səftərdədirmi?
 
 – Bəli, – deyə İmran yenə istehza ilə ağzını bir balaca burdu:
 
@@ -803,7 +803,7 @@ Xəlil də gülərək:
 
 güldü.
 
-– Mən razıyam, zalım oğlu “əsgər” razı olmur. Ikisi də güldü.
+– Mən razıyam, zalım oğlu “əsgər” razı olmur. İkisi də güldü.
 
 Sonra Xəlil ciddi bir səslə:
 
@@ -1011,7 +1011,7 @@ Münaqişə uzandı, nəhayət Qulamrza ortaya başqa bir məsələ atmaqla söh
 
 **16**
 
-Rüstəmbəy məzuniyyətini bitirdikdən sonra bir ay da artıq Kiyevdə qaldı. Bu iki ayı, bir dəqiqə qaib etmədən, kitab və qəzetlərin mütaliəsi ilə keçirdi. Paytaxt qəzetlərindən başqa, Qafqaz mətbuatını da təqib etmədə idi. Kerenski hökuməti bütün idarəsizliyi ilə davam edir və hərc-mərclik geniş Rusiyanın bir başından tutmuş o biri başına qədər dalğalanırdı. Cəbhə get-gedə pozulur vətənpərvər nitqlər, çağırışlar artıq kimsəyə təsir etmirdi. Idarə ipi qırılıb hər vilayət, hər şəhər, bəlkə hər kənd özbaşına qalmışdı. Çörək, un, şəkər kartları ərzaq böhranının önünü ala bilmir; mağazalar və dükanlar qarşısındakı növbələr uzanmaqda idi. Ehtikar görülməyən bir şəkil almışdı. Hər şey alınıb satılır; məmləkətin şərəf və namusu belə müzaidə edilirdi.
+Rüstəmbəy məzuniyyətini bitirdikdən sonra bir ay da artıq Kiyevdə qaldı. Bu iki ayı, bir dəqiqə qaib etmədən, kitab və qəzetlərin mütaliəsi ilə keçirdi. Paytaxt qəzetlərindən başqa, Qafqaz mətbuatını da təqib etmədə idi. Kerenski hökuməti bütün idarəsizliyi ilə davam edir və hərc-mərclik geniş Rusiyanın bir başından tutmuş o biri başına qədər dalğalanırdı. Cəbhə get-gedə pozulur vətənpərvər nitqlər, çağırışlar artıq kimsəyə təsir etmirdi. İdarə ipi qırılıb hər vilayət, hər şəhər, bəlkə hər kənd özbaşına qalmışdı. Çörək, un, şəkər kartları ərzaq böhranının önünü ala bilmir; mağazalar və dükanlar qarşısındakı növbələr uzanmaqda idi. Ehtikar görülməyən bir şəkil almışdı. Hər şey alınıb satılır; məmləkətin şərəf və namusu belə müzaidə edilirdi.
 
 Bir tərəf yoxsulluq əziyyətinə davam edərkən, digər tərəf kef məclislərində pullar səpirdi. Xanımlar və qızlar üçün bir kilo şəkər umulmaz bir hədiyyə olaraq, ailələrdə nəşələr doğururdu. Əmtəə və ərzaq olduqca boldu; lakin zabitə nırxına boyun əyməyərək, gizli anbarlarda saxlanılırdı.
 
@@ -1019,9 +1019,9 @@ Kerenski hökuməti mərkəziyyət idarəsi platformasında duraraq, milli və t
 
 Qafqazda işlər hələ qeyri-müəyyəndi, buradakı millətlər hələ bir-biri ilə ümumi dil tapmamış, qəti siyasi istiqamət görünmürdü.
 
-Gürcülər menşeviklərin, ermənilər daşnaqların başına toplanan kimi görünürdülər. Türklərin vəziyyəti olduqca tühafdı: yeni zühur etmiş “Müsavat”ın xalq arasında kökü dərin deyildi. Sol və sağ məsləkli ziyalılar rəyasət qovğası ilə məşğuldu. Ziyalı qismi az, hazırlıqsız və daha doğrusu, məsləksizdi. Nüfuzlu milyonerlər və bütün zənginlər çar tərəfdarı idi. Əməkçilər və xırda ziyalıların bir qismi “Hümmət”in ətrafına toplanaraq, get-gedə qüvvət kəsb etmədə idi. İşçi hərəkatı genişlənir,tətillər sənaye məntəqələrini qaplamada idi. Kənd də sakit deyildi: üsyanlar, bəy evlərinin dağıdılması adi şəkil almışdı. Ruhani qismi də inqilabdan pay umaraq dini firqələr təşkilinə çalışırdı: Gəncədə “Firqeyi- Məhəmmədiyyə”, Şuşada “Ittihadiyyə”, Bakıda “Zühuriyyuni-Mehdiyyun” firqələri meydana çıxmışdı.
+Gürcülər menşeviklərin, ermənilər daşnaqların başına toplanan kimi görünürdülər. Türklərin vəziyyəti olduqca tühafdı: yeni zühur etmiş “Müsavat”ın xalq arasında kökü dərin deyildi. Sol və sağ məsləkli ziyalılar rəyasət qovğası ilə məşğuldu. Ziyalı qismi az, hazırlıqsız və daha doğrusu, məsləksizdi. Nüfuzlu milyonerlər və bütün zənginlər çar tərəfdarı idi. Əməkçilər və xırda ziyalıların bir qismi “Hümmət”in ətrafına toplanaraq, get-gedə qüvvət kəsb etmədə idi. İşçi hərəkatı genişlənir,tətillər sənaye məntəqələrini qaplamada idi. Kənd də sakit deyildi: üsyanlar, bəy evlərinin dağıdılması adi şəkil almışdı. Ruhani qismi də inqilabdan pay umaraq dini firqələr təşkilinə çalışırdı: Gəncədə “Firqeyi- Məhəmmədiyyə”, Şuşada “İttihadiyyə”, Bakıda “Zühuriyyuni-Mehdiyyun” firqələri meydana çıxmışdı.
 
-Çar zamanı Azərbaycandan əsgər alınmaması milli məfkurə daşıyanlar üçün çıxılmaz bir vəziyyət təşkil etmişdi. Hər bir millət öz əsgərlərini topladığı bir halda, Azərbaycan bu imkandan istifadə edə bilmirdi. Imperialist müharibəsi zamanı bəylərin təşəbbüsü ilə könüllülər toplanıb alman cəbhəsinə göndərilmişdi. “Vəhşi diviziya” adı ilə məruf olan bu könüllülər indi milliçilər üçün bir məfkurə olmuşdu.
+Çar zamanı Azərbaycandan əsgər alınmaması milli məfkurə daşıyanlar üçün çıxılmaz bir vəziyyət təşkil etmişdi. Hər bir millət öz əsgərlərini topladığı bir halda, Azərbaycan bu imkandan istifadə edə bilmirdi. İmperialist müharibəsi zamanı bəylərin təşəbbüsü ilə könüllülər toplanıb alman cəbhəsinə göndərilmişdi. “Vəhşi diviziya” adı ilə məruf olan bu könüllülər indi milliçilər üçün bir məfkurə olmuşdu.
 
 “Zərurət zamanı”nın istinadgahı deyə onlara böyük ümidlər bağlanırdı...
 
@@ -1057,7 +1057,7 @@ Rüstəmbəy bir az düşündü:
 
 – Toxta... bu gün meydana atılan firqələrin hamısının tədqiqi ilə məşğulam. Firqə xaricində işləməyimin mümkün olmadığını da bilirəm.
 
-Axırda yəqin ki, sipərlərdən birində silah arkadaşlığını öhdəmə alacağam. Indi isə...
+Axırda yəqin ki, sipərlərdən birində silah arkadaşlığını öhdəmə alacağam. İndi isə...
 
 – Yox, aşna, bu olmadı. Bax bu intelligent tərəddüdünü sevmirəm. Bizcə ya “hə”, ya “yox”; ya dost, ya düşmən: ikisinin ortası yoxdur! – son sözlərini Səlman sərt və qaba şəkildə söylədi.
 

@@ -146,7 +146,7 @@ Hacının bu danışığa qulaq asdığını görən Arşak da ona bərkdən cav
 
 O, Hacı tərəfə baxmadan deyinə-deyinə geri qayıtdı.
 
-O axşam dərzi Usub özünün his çəkmİŞ alçaq tavanlı dükanında Bəhramla Arşakı çox gözlədi. Qaş qaraldı. Küçələrdən adamların əl-ayağı yığışdı, lakin onların heç birindən xəbər çıxmadı. Qonşuluğundakı alverçilər də dükanlarının taxta qapılarını bağlayıb evlərinə getdilər. Sənətkarlar cərgəsində təkcə Usubun dükanının qapısı açıq idi. İçəridə göz-gözü görmədiyindən Usub lampanı yandırmağa məcbur oldu. Sonra fikirləşdi ki, dükanda ləngiməsi küçədən ötənləri şübhəyə sala bilər, ürəklərinə cürbəcür şeylər gələ  bilər: “Görəsən nə gözləməsi var...” Şübhəsi doğru çıxdı, onu tanıyanlardan biri Usubun belini donqarlaşdıraraq lampa işığında qurdalandığını gördükdə, qapı ağzında zarafatla dedi:
+O axşam dərzi Usub özünün his çəkmiş alçaq tavanlı dükanında Bəhramla Arşakı çox gözlədi. Qaş qaraldı. Küçələrdən adamların əl-ayağı yığışdı, lakin onların heç birindən xəbər çıxmadı. Qonşuluğundakı alverçilər də dükanlarının taxta qapılarını bağlayıb evlərinə getdilər. Sənətkarlar cərgəsində təkcə Usubun dükanının qapısı açıq idi. İçəridə göz-gözü görmədiyindən Usub lampanı yandırmağa məcbur oldu. Sonra fikirləşdi ki, dükanda ləngiməsi küçədən ötənləri şübhəyə sala bilər, ürəklərinə cürbəcür şeylər gələ  bilər: “Görəsən nə gözləməsi var...” Şübhəsi doğru çıxdı, onu tanıyanlardan biri Usubun belini donqarlaşdıraraq lampa işığında qurdalandığını gördükdə, qapı ağzında zarafatla dedi:
 
 – Usta Usub, deyəsən qazancını sayıb qurtara bilmirsən, hə? Lazımsa, köməyə gəlim?...
 

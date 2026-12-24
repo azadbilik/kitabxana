@@ -36,7 +36,7 @@ Bir zülmət göründü gözünə aləm.
 Xəstələndi üç ay Xosrov qorxudan.
 Gecələr yatmadı qəlbdə həyəcan.
 
-Iztirablarından bir gün qızaraq
+İztirablarından bir gün qızaraq
 Şirini çağırıb dedi: "Gedək, qalx!
 
 Xəznələri gəzək, görək dövləti,

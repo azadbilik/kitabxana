@@ -22,7 +22,7 @@ Ulduza şəbih nəqşi, yeri göy kimi əxzər,
 Nəzzarəsi bəhhac;
 Tiri-nəzəri-əhli-təmaşayə müqərrər,
 Hər butəsi amac;
-Içində onun şölə verə tələti-dilbər,
+İçində onun şölə verə tələti-dilbər,
 Ta bəndeyi-vəhhac;
 Görən deyə bu mahdır, ol çərxi-pürəxtər,
 Ya bəhri-pürəmvac;
@@ -55,7 +55,7 @@ Cəm olsa əgər bir yerə yüz cameyi-əkbər,
 Cümləsinə sərtac.
 
 Ol vaxt ki, şod hazirü mövcudü mühəyya,
-Inrəxti-dilaviz,
+İnrəxti-dilaviz,
 Bayəd ki, fürüstadə şəvəd zud bəinca
 Əz peyk səbükxiz,
 Əz bəhri-hüsuləş binişin, fikri bifərma
@@ -77,7 +77,7 @@ Ta anki bizayi pesəri ey Əbu-Cəfər
 
 Zahir ki, mənə tənü təərrüz yetən eylər,
 Yəni ki, flani,
-Imdən geri arayişi-əsbabi-zən eylər
+İmdən geri arayişi-əsbabi-zən eylər
 Tevri-Sefəhani,
 Bu bidəti nə ləzgi və nə şahsevən eylər
 Nə kürdi-Kolani,

@@ -165,7 +165,7 @@ Bayırda səs-küy, fit səsləri.
 
 **Polis** — Hamısı həyəcandandır.
 
-**Aktyor** *(rolda)* — Gör bir mən kimə ürək vermİŞəm, kimə inanmışam?.. Gör mən necə sadəlövh olmuşam, ilahi? Of-f-f...
+**Aktyor** *(rolda)* — Gör bir mən kimə ürək vermişəm, kimə inanmışam?.. Gör mən necə sadəlövh olmuşam, ilahi? Of-f-f...
 
 Şomu gəlir.
 
@@ -827,7 +827,7 @@ SEYRAN elə!.. Çıx get teatrdan! Son bayaqdan hamını bezdirib boğaza yığm
 
 **Qadın** — Siz onun ərini tanıyırsınız?..
 
-**Seyran** — Yox! Heç tanımaya da istəmirəm... Amma adını çoxdan eşitmİŞəm. O vaxt dostum əsgərliyə məktub göndərəndə yazmışdı ki,
+**Seyran** — Yox! Heç tanımaya da istəmirəm... Amma adını çoxdan eşitmişəm. O vaxt dostum əsgərliyə məktub göndərəndə yazmışdı ki,
 
 Tələt adlı dükançıya qoşulub qaçıb...
 

@@ -38,7 +38,7 @@ Yüz tə’nə qılurdum əhli-halə.
 Yanmıyan oda nə bilsün odi?
 Başdan çıxarur düşəndə dudi.
 Yə’qub oxurdu dər təəssüf
-“Inna əcəda berihi-Yusif”.
+“İnna əcəda berihi-Yusif”.
 Məcnun ögünə düşəndə Leyli,
 Gözdən axıdardı qanlu seyli.
 Fərhadə dəyəndə eşqi-Şirin,
@@ -80,7 +80,7 @@ Bağlarda nəsim ənbərəfşan,
 Sünbül təki mən könül pərişan.
 Gər dağda, əgər çəməndə idim,
 Heç bilməz idim ki, xandə idim.
-Işim gecə-gündüz ahü zari,
+İşim gecə-gündüz ahü zari,
 Dutmazdı dəli könül qərari.
 Nə fikri-yemək, nə xab dər çəşm,
 Xabim yerin aldı ab dər çeşm.

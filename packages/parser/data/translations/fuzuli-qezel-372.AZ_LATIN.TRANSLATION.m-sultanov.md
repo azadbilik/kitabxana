@@ -18,12 +18,12 @@ Gəl ürək bəstərinin həmdəmini xar eləmə.
 Yoluma tökmə tikan, gəl mənə azar eləmə.
 
 Çəkmə hörmətsiz onun zülfünü, ey məşşatə,
-Ilanın ağzına barmağı giriftar eləmə.
+İlanın ağzına barmağı giriftar eləmə.
 
 Qəm çölün seyr eləmək şivəsidir Məcnunun,
 Onu təqlid edərək sən belə rəftar eləmə.
 
-Iş pis olduqda, gülüm, qəlbə küdurət vermə,
+İş pis olduqda, gülüm, qəlbə küdurət vermə,
 Yüz fikir dağını sən sinəmə gəl bar eləmə.
 
 Ey qəza, sən gözəlin ruyinə xal qoyduqda,

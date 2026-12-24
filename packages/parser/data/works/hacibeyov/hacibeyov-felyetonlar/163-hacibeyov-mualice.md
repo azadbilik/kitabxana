@@ -40,7 +40,7 @@ Məşədi Millət. Heç çay içə bilirəm ki, vay!..
 
 Mirzə Mücahid. Gərək içə bilməyəsən... Hə, ürəyin xiyar istəməyirmi?
 
-Məşədi Millət. Istəyir!
+Məşədi Millət. İstəyir!
 
 Mirzə Mücahid. Gərək istəsin. Durduğun yerdə gözün qaralırmı?
 

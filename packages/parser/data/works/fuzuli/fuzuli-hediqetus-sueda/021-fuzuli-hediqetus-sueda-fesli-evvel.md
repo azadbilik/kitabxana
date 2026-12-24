@@ -260,7 +260,7 @@ Gərdi-xaki-rəhgüzarın tutiyayi-çeşmi-hur.
 Ya Əmirəlmö’minin, üsyana iqdam eylədim,
 Bilmədim ki, böylə tüğyan edə ərbabi-qürur.
 Bilmədim ki, dutmayub şəm’i-risalət hörmətin,
-Irtikabi-zülmü bidad edə qövmi-bişüur.
+İrtikabi-zülmü bidad edə qövmi-bişüur.
 Ya Şəfi’ülmüznibin, üzri-günahım qıl qəbul,
 Görmə caiz bünyeyi-ümmidə hirmandan fütur.
 
@@ -772,7 +772,7 @@ ne’məti-baqi dövləti-fanidən övladır. Əhli-Həq əgərçi məğlubdur s
 Olsa bina dideyi-idrak irfan əhlinə,
 Hasili-hər fe’lü nəf’i – hər əməl mə’lumdur.
 Demə Haman həşmət ilə keçdi, Harun fəqr ilə,
-Anı gör kim, şİmdi kim məmduhü kim məzmumdur.
+Anı gör kim, şimdi kim məmduhü kim məzmumdur.
 
 Səm’ani-bədbəxt Haşimi qabili-nəsihət görməyib, ana tiği-abdar həvalə
 qıldıqda Haşim anın tə’nəsin rədd edüb bir zərblə rişteyi-həyatın qət’ etdi. Əmma
@@ -921,7 +921,7 @@ iradətinə müttəlliqdir. Faris daxili-silsileyi-əhrar olub, mərdanə bir r�
 qıldı ki. Şe’r:
 
 Bənəm Faris ol türki-xəncərgüzar
-Ki, Bəhrama tiğİmdir ayinədar.
+Ki, Bəhrama tiğimdir ayinədar.
 Bana xidməti- xanədani-Rəsul,
 Yetər payeyi-rif’əti-iqtidar.
 Səadət rəfiqim olub, qılmışam.
@@ -1254,7 +1254,7 @@ Qiyamətə düşdü, mə’zur dutun. Şe’r:
 
 Zəmanə bir gül etdi sərvə peyvənd,
 Vəli sərv olmadı gül birlə xürsənd.
-Araya saldı firqət ehtİraqın,
+Araya saldı firqət ehtiraqın,
 Ana göstərdi ol sərvin fəraqın.
 Fələk bir riştəyə çəkdi iki dür,
 Kəsüb ol riştəyi tiği-təğəyyür,

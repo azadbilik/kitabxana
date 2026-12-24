@@ -15,7 +15,7 @@ status: PUBLISHED
 İki gecə arasında günəş iqamət edər.
 
 Könül qoşa ləbinə canımı demiş qurban,
-Iki əzizə bu bir can necə kifayət edər?
+İki əzizə bu bir can necə kifayət edər?
 
 Nə vəsli oldu müyəssər, nə əhdə etdi vəfa,
 O gül yenə mənə “bədbin” deyə məlamət edər.

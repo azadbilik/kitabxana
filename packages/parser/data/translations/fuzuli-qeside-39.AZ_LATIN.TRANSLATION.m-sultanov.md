@@ -86,7 +86,7 @@ Sənsən ol sərvi-xuraman ki, vücud bağında
 Əkməmişdir belə bir sərvi-xuramani ədəm.
 
 Ölkəni gülşənə döndərdi bu ədlin axir,
-Edəcək ölkəni bir cənnəti-gülzari-Irəm.
+Edəcək ölkəni bir cənnəti-gülzari-İrəm.
 
 Hər dil ilə danışıb incə fikirlər deyərək,
 Olmusan hər diləyə, hər ürəyə sən məhrəm.
@@ -96,7 +96,7 @@ Bir-birilə vuruşur bax ərəbü türkü əcəm!
 Sərvərim, söylə rəvamı belə bir xoş dəmdə,
 Etməsin çərx mənim qəlbimi şadü xürrəm?
 
-Rumdən bəhr çatır indi Iraqi-Ərəbə,
+Rumdən bəhr çatır indi İraqi-Ərəbə,
 Bəhrdən düşməyir amma bu dodaq üstünə nəm.
 
 Bu Füzuli nə füzulluq eləmiş ki, indi,

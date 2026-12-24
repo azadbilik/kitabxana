@@ -71,7 +71,7 @@ Tez inanan, tez aldanan, tez gedir.
 
 Dedi: – Tanrı, Tunqu qaytar Turana,
 Güc ver mənə batım Tusa, İrana,
-Iran gərək dönsün olsun virana,
+İran gərək dönsün olsun virana,
 Tez inanan, tez aldanan, tez gedir.
 Dedilər ki, İran yasa batıbdır,
 Tus şahlığı üzərindən atıbdır,

@@ -22,7 +22,7 @@ Sərasimə haləm, siyəh ruzigar,
 Yaxar qəlbimi ahi-atəşfəza,
 Bu yanğıyla mən talibi-rövşanəyəm.
 
-Işimdən cəzanə gəlibdir cahan,
+İşimdən cəzanə gəlibdir cahan,
 Mənə e’tibar etməz oldu zaman.
 Vəfasız yaranmış deyin asiman,
 Bu yüngül yürüşlü, ağır baş səma,
@@ -91,7 +91,7 @@ Füzuli səninlə alırdı nəfəs,
 Onun dərdinə bircə səndən dəva,
 Gəlincə çıxar can ki, hali fənayəm.
 
-Ilahi, özün ol ona pasiban,
+İlahi, özün ol ona pasiban,
 Ona ver bu yolda hər işdə aman.
 Ona qürbət eldə özün ol həyan,
 Kərəm süfrənə et onu mihiman.

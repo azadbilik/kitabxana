@@ -25,7 +25,7 @@ Baxma düşmən sözünə, lə’n elə bir şeytanə.
 Hanı zahid ki, gələ bir görə tərsa qızını,
 Özünü zəbt eliyə, tə’nə vura Sən’anə.
 
-Istərəm, ətləsü diba geyəsən qamətinə,
+İstərəm, ətləsü diba geyəsən qamətinə,
 Məst tavus kimi çətr urasan hər yanə.
 
 Belinə tirmə sarıb, ucların əfşan edəsən,

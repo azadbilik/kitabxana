@@ -18,7 +18,7 @@ Nadandı ki, nadandı ki, nadan, başa gəlməz.
 İldən-ilə, gündən-günə məğşuşlaşır işlər,
 Təğyir tapır, başqalaşır rahü rövüşlər,
 Hər yanə baxırsan qıcambdır bizə dişlər,
-Axırda bizi məhv edəcəkdİr bu yerişier,
+Axırda bizi məhv edəcəkdir bu yerişier,
 Millet olacaq qəflətə qurban, başa gəlməz.
 
 Gəzdim Bakt, Daşkondi, Orinburqu, Saman,
@@ -36,7 +36,7 @@ Bihoddidi zillət, belə xüsran başa geiməz.
 Gördüm təkəni, türkmanı, taciki, tatart,
 Qırğızlar, ovət, ləngə salıbdır bu qatan,
 özbəklər ile sartlan yad eyləmə ban,
-Pİs vəzidə, pİs gündə gedib gördüm olan,
+Pİs vəzidə, pis gündə gedib gördüm olan,
 Onlar gəlib olmaz dəxi insan, başa gəlməz.
 
 Mən bu səfərimdə hor üzün təcrübə etdim,
@@ -45,8 +45,8 @@ Gördüm hər işi, əslinə, həm fərinə yetdim,
 Xoşhal gedib hər yerə, bədhal qayıtdım,
 Bildim ki, bu cür eyb, bu nöqsan başa gəlməz.
 
-Hər yana baxırsan hamısı zirü zəbərdİr,
-Iran da, Buxara da bütün xak-bəsərdir,
+Hər yana baxırsan hamısı zirü zəbərdir,
+İran da, Buxara da bütün xak-bəsərdir,
 Osmanlı bulardan dəxi min kərrə betərdir,
 Her yerdə müselman deyilən qanlı-cigərdir,
 Bu qövmidə yoxdur sərü saman, başa gslməz.
@@ -58,7 +58,7 @@ Var yazmah gərçi daha çox başqa motalib,
 Lakin nə somər, min kərə yazsan, başa gəlməz.
 
 Bir parələri oğrudu, quldurdu təmami,
-Bir parələri də itirİb qürbü məqami,
+Bir parələri də itirib qürbü məqami,
 Bir parəsi bilmarre atıb nəngilə nami,
 ögrən bu sözü, saxla yadında bu kəlami;
 Dünya dağılıb, qopsa da tufan, başa gəlmoz.

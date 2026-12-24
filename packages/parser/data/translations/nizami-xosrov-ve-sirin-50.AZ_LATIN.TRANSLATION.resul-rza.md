@@ -102,7 +102,7 @@ Salar zöhrələri tora, zindana.
 "Kini-Səyavuşa" vuranda barmaq
 Səyavuş qanıyla dolurdu qulaq.
 
-"Kini-Irəc"inə açanda meydan
+"Kini-İrəc"inə açanda meydan
 Qisasa başlardı təzədən cahan.
 
 Səslənən zamanda o "Baği-Şirin"

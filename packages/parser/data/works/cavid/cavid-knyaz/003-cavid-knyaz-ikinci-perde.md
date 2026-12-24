@@ -53,7 +53,7 @@ Almışdır onu Tanrı behiştə.
 
 Lena
 Anton bana anlatdı ki, guya
-Cənnət yalan, əfsanədir Isa.
+Cənnət yalan, əfsanədir İsa.
 
 Marqo
 Hiç dinləmə, yavrum, onu ah, sus!

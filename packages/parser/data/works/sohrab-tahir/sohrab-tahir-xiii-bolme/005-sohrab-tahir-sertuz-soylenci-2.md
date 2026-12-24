@@ -24,7 +24,7 @@ Yazılardı düz adamın yarağı,
 Xeyirlə Şər hər söz başı vuruşur,
 Adamların hər işinə qarışır,
 Onlar tez-tez yaxalaşır, barışır,
-Ikilikdi bu dünyanın duruşu,
+İkilikdi bu dünyanın duruşu,
 Çətin işdir bu dünyanı düzəltmək.
 
 Şər Xeyirdən hər bir işdə güclüdür,
@@ -35,7 +35,7 @@ Yolu yaman kələ-kötür, tozludur,
 
 Düz adamın sakit olur ürəyi,
 Bilir axır gələcəkdir istəyi,
-Işlək olur Şərin dili, biləyi,
+İşlək olur Şərin dili, biləyi,
 Bilir bu cür gəlir baxtı, çörəyi,
 Çətin işdir bu dünyanı düzəltmək.
 
@@ -46,7 +46,7 @@ O gözləyir dünya nura boyana,
 
 Odur ki, tərs zirəng olur, düz aciz,
 Bunca daim vuruşurlar tərslə düz,
-Iki yerə bölünmüşük bunca biz,
+İki yerə bölünmüşük bunca biz,
 Çətin işdir bu dünyanı düzəltmək.
 
 Sərtüz yazır, bağlan böyük tanrıya,
@@ -65,41 +65,41 @@ Köməyinə tanrısını səsləyir,
 Qulaq asır Başev belə Sərtüzə,
 İnsanlarda güclü inam tanrıdır.
 O danışır, Başev baxır, qımışır,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
-Iti gözü, gur saqqalı, sərt üzü,
+İti gözü, gur saqqalı, sərt üzü,
 Yamsılayır tərs adamı, tərs düzü,
 Qulaq asır dediyinə tək özü,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
 İnammazın yolu tərsdir, dönümdür,
 Dönümlərin sonu yersiz ölümdür,
-Inammasan tanrı sənə qənimdir,
-Insanlarda güclü inam tanrıdır.
+İnammasan tanrı sənə qənimdir,
+İnsanlarda güclü inam tanrıdır.
 
 Məqsədinə çatır kim ki beciddir,
 Bütün yollar ona açıq-keçitdir,
 Yolda qalır kim ağırdır, kim kütdür,
 Amandadır kim ki bir az kobutdur,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
 Tunqər qulaq asır sanki Sərtüzə,
 Düşünür ki, nə verəcək bu bizə,
 Çöldən alır bizi soxur dəhlizə,
 Oturmuşuq, gör, kim ilə üz-üzə,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
 Sərtüz bunu duyur sanki, danışmır,
 O, Başevin işlərinə qatışmır,
 Bilir burda hələ inam çatışmır,
 Heç kəs onun ətəyindən yapışmır,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
 Turq yoxdursa, demək Sərtüz əfəldir,
 Turq Sərtüzə qol-qanaddır, təməldir,
 Yarıtanrı Turqa tanrı əzəldir,
 Sən varsansa mən də varam, məsəldir,
-Insanlarda güclü inam tanrıdır.
+İnsanlarda güclü inam tanrıdır.
 
 ***
 
@@ -111,7 +111,7 @@ Tanrılaşır sınıq ürək yamayan.
 Biri durur qəsddən salır hay-haray,
 – İnanmayın, -deyir-böyük Ahura,
 İnanmayın hər gözələ, çopura,
-Inanmırıq biz bu kəşfə, uğura,
+İnanmırıq biz bu kəşfə, uğura,
 İnanmayın bu möhtəşəm qotura,
 Tanrılaşır sınıq ürək yamayan.
 
@@ -268,7 +268,7 @@ Ocaq, dua sorağına getmədi,
 Yazmaq yersiz nə var pozmaq deməkdir.
 
 Mən Sərtüzəm, göndərişəm səmadan,
-Iki dəfə doğulmuşam anadan,
+İki dəfə doğulmuşam anadan,
 Bəlkə tanrı oldum mən də sonradan,
 Kömək elə özün məni yaradan,
 
@@ -462,7 +462,7 @@ Sərtüz:
 – Parsayerdə türklər farsdan çoxdular,
 Başçıları, işçiləri muğdular,
 Oturumda, başçılıqda sıxdılar,
-Işdə muğlar farslardan da çoxdular,
+İşdə muğlar farslardan da çoxdular,
 Yaxşı işlə, işdən adam qocalmaz.
 
 Parsa Başev, Parsel İran olubdur,

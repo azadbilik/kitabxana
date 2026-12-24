@@ -25,7 +25,7 @@ Xalq ədəbiyyatımızın tədqiqi yalnız bizim üçün deyil, bütün insaniyy
 
 Nağıl xalq ədəbiyyatının mühüm bir qismini təşkil eləyən hekayələrdir ki, çox vaxt zahirən xəyali göründüyü halda, dərin bir fəlsəfəyə
 
-*Türk və Iran mətbuatında münaqişəsi mövcib olan bu məsələlər haqqında mənim irəlidə çap*
+*Türk və İran mətbuatında münaqişəsi mövcib olan bu məsələlər haqqında mənim irəlidə çap*
 *olunacaq “Azərbaycan tarixinə mədxəl” kitabıma baxmalı (müəllif).*
 *Xalq nağılından yazdığım bu nağılı on beş il əvvəl Kiyev türk tələbələri basdırmışdı. İkinci təb*
 *olaraq yaxında “Bakı işçisi” kooperativ nəşriyyatı tərəfindən basılacaq (müəllif).*

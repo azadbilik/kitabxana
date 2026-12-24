@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=114
 status: DRAFT
 ---
-Nakəsin gəlİŞi nə yaman oldu,
+Nakəsin gəlişi nə yaman oldu,
 Mən dedim gəlsə də, uzağa gəlsin.
 Könlümün gülşəni saraldı, soldu,
 Lənət mərdimazar “qonağa” gəlsin.

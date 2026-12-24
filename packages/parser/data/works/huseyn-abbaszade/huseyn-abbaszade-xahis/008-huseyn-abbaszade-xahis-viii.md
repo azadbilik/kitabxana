@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/her_konu-2018/3204-1-Huseyn_Abbaszade-Sechilmish_Eserleri-1-Baki-2006-320s.pdf#page=121
 status: DRAFT
 ---
-Səhər idi. Bəhmən instituta tələsirdi. Dərsə gecikirdi. Güləndam nənə həmişəki təkin bu gün də onu vaxtında çağırıb oyatmışdı. Bəhmən hay vermİŞdi. Qarı arxayın olmuşdu ki, oğlan durub, zənbili götürüb getmişdi bazara. Bəhmən yenə yuxulamışdı. Bir də oyananda görmüşdü ki, birinci dərsin başlanmasına lap az qalıb. Hövlnak qalxıb geyinmişdi. Heç çay içməyə, üzünü qırxmağa macal eləməmişdi. Evdən ac çıxmağına zərər yox idi, tənəffüsdə institutun bufetindən buterbroddan-zaddan alıb yeyərdi. Ancaq üzü tüklü dərsə getməyi yaxşı deyildi, nə eləyə bilərdi.
+Səhər idi. Bəhmən instituta tələsirdi. Dərsə gecikirdi. Güləndam nənə həmişəki təkin bu gün də onu vaxtında çağırıb oyatmışdı. Bəhmən hay vermişdi. Qarı arxayın olmuşdu ki, oğlan durub, zənbili götürüb getmişdi bazara. Bəhmən yenə yuxulamışdı. Bir də oyananda görmüşdü ki, birinci dərsin başlanmasına lap az qalıb. Hövlnak qalxıb geyinmişdi. Heç çay içməyə, üzünü qırxmağa macal eləməmişdi. Evdən ac çıxmağına zərər yox idi, tənəffüsdə institutun bufetindən buterbroddan-zaddan alıb yeyərdi. Ancaq üzü tüklü dərsə getməyi yaxşı deyildi, nə eləyə bilərdi.
 
 Bəhmən şüşəbəndin qapısını bağlayanda gördü Şamil mənzilin qabağında köynəkcək qantellərlə səhər gimnastikası eləyir. Bəhmən onunla “sabahın xeyir”ləşib yeyin addımlarla həyətdən çıxdı. Fikirləşirdi ki, taksi tutub getsə özünü vaxtında dərsə çatdıra bilər. O, ovcunu tüklü çənəsində gəzdirə-gəzdirə dalandan çıxdı. Saqqalının ələ cod tükləri var idi ki, tikan kimi barmaqları dalayırdı, sanki çənəsini yox, kirpini sığallayırdı.
 

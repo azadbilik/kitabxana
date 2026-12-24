@@ -17,7 +17,7 @@ May ayının on birinci günü gündüzün saat on birdə Gəncə vağzalının 
 
 * * *
 
-Mədrəseyi-ruhaniyyə müdiri Axund Hüseyn Pişnamazzadə cənabları tərəfindən mərhumun ruhu üçün dua oqunub fatihə söyləndikdən sonra hər kəs birər həmdü surə oquyub, sonra namurad ədib və müəllimimizin tabuti-müəllası müəllimlərin və tələbə əfəndilərin yardımilə bir faytona qoyuldu. Mərhumun beş-üç qövm əqrəbasilə bərabər doctor Həsənbəy Ağayev, Bağbanlar məktəbinin naziri Həsənbəy, şəhər məktəbinin türkcə müəllimi Ismayılzadə Mirzə Hüseyn cənabları da bu hey’ətə daxil idi. Tabut faytona qoyulduqdan sonra hazırun kimi faytona, kimi tramvaya binib bir qədər yola dəvam etdilər. Şəhərə hənuz çoq məsafə var ikən, cənazəyi istiqbal edənlər həp tramvay (qonka) və faytonlardan enib cənazəyi ta mərhumun evlərinə qədər çiyinlərində gətirdilər. Söz yoq, şəhərə daxil olduqda ötədən-bəridən toplanmış adamlar da nəzərə çarpıyordu. Cənazəyə yardım etmək istiyorlardisə də, müəllimlər və tələbələrin yardımı onların zəhmətinə hacət bıraqmadı. Cənazə evlərinə daxil olur-olmaz şurüi-şivən sədası qulaqları çınlatmağa başladı. “Cavan oğul vay”, “namurad qardaş vay” səsləri, “qəyur yoldaş vay”, “nakam arqadaş” iniltiləri hər kəsi sızlatdı, hər kəsi ağlatdı. Bu sırada mədrəseyiruhaniyyənin mə’sum balaları qapının önündə məş’umlu bayatılardan oquyurlardı:
+Mədrəseyi-ruhaniyyə müdiri Axund Hüseyn Pişnamazzadə cənabları tərəfindən mərhumun ruhu üçün dua oqunub fatihə söyləndikdən sonra hər kəs birər həmdü surə oquyub, sonra namurad ədib və müəllimimizin tabuti-müəllası müəllimlərin və tələbə əfəndilərin yardımilə bir faytona qoyuldu. Mərhumun beş-üç qövm əqrəbasilə bərabər doctor Həsənbəy Ağayev, Bağbanlar məktəbinin naziri Həsənbəy, şəhər məktəbinin türkcə müəllimi İsmayılzadə Mirzə Hüseyn cənabları da bu hey’ətə daxil idi. Tabut faytona qoyulduqdan sonra hazırun kimi faytona, kimi tramvaya binib bir qədər yola dəvam etdilər. Şəhərə hənuz çoq məsafə var ikən, cənazəyi istiqbal edənlər həp tramvay (qonka) və faytonlardan enib cənazəyi ta mərhumun evlərinə qədər çiyinlərində gətirdilər. Söz yoq, şəhərə daxil olduqda ötədən-bəridən toplanmış adamlar da nəzərə çarpıyordu. Cənazəyə yardım etmək istiyorlardisə də, müəllimlər və tələbələrin yardımı onların zəhmətinə hacət bıraqmadı. Cənazə evlərinə daxil olur-olmaz şurüi-şivən sədası qulaqları çınlatmağa başladı. “Cavan oğul vay”, “namurad qardaş vay” səsləri, “qəyur yoldaş vay”, “nakam arqadaş” iniltiləri hər kəsi sızlatdı, hər kəsi ağlatdı. Bu sırada mədrəseyiruhaniyyənin mə’sum balaları qapının önündə məş’umlu bayatılardan oquyurlardı:
 
 Cavan öldün, dünyadan kam almadın,
 
@@ -47,7 +47,7 @@ Cənazə evdən məscidə qadar, yenə qaralar daşıyan tələbə və müəllim
 
 Məscid həyətində (havlısında) mədrəsə müdiri Pişnamazzadə və sair həzərat tərəfindən namaz qılınıb məzarıstana doğru hərəkət edilməyə başladı. Pək qarışıqlıq, nizamsızlıq olmasın deyə Əliəkbər bəy Rəfibəyovun və müəllim əfəndilərin təsvibi ilə Sisyanov şagirdləri əl-ələ verib cənazə ətrafında gedən müəllim və tələbələri ortaya aldılar. Tainki xaricdən cənazəyi təşyi edən, ya təşyi etmək həvəsində olan Gəncə cəmaati-islamiyyəsilə çocuqlar qarışmayaraq ayrı və müntəzəm bir surətdə yola dəvam etsinlər və çocuqlar da sıqıntı çəkməsinlər.
 
-Mə’lum ya! Bu gün cümə günüdür. Bütün müsəlman dükanları qapalıdır. Ehtimal ki, cənazəyi təşyi için qoşub gələn vətənpərəst dindaşların kəsrət və izdihamından sıqıntı çəkilir. Iştə bu səbəbdən ya nə, böylə bir qərar verilmişdi.
+Mə’lum ya! Bu gün cümə günüdür. Bütün müsəlman dükanları qapalıdır. Ehtimal ki, cənazəyi təşyi için qoşub gələn vətənpərəst dindaşların kəsrət və izdihamından sıqıntı çəkilir. İştə bu səbəbdən ya nə, böylə bir qərar verilmişdi.
 
 Lakin əfsus! Binlərcə əfsus ki, məsciddən məzarlığa qadar gördüyümüz əşxas yenə müəllimlər, yenə onların dört-beş yüzü mütəcaviz şagirdləri idi.
 
@@ -59,7 +59,7 @@ Mədrəseyi-ruhaniyyə şagirdanı yuqarıda yazılmış:
 
 İştə orada mərhum A.Suru dəfn etdilər. Yuqarıda məzkur məktəblərin nazir, müəllim və tələbəsindən maəda Gəncə şəhəri-əzimindən orada gözə çarpan zat yalnız Əliəkbər bəy Rəfibəyov, məxdumları doktor Xudadat bəy Rəfibəyov, doktor Həsən bəy Ağayev, doctor Fərrux bəy, məşhədi Əli ağa Rəfiyev, məşhədi Qasım ağa, Cavad bəy Cavarlinski, bir də beş-üç nəfər mərhumun qövm və əqrəbası idi. Məzkur Cavad bəy, Həsən bəy və Mirzə Hüseyn cənabları isə hey’ətimüəlliminə daxil deməkdir.
 
-Əvət cənazə dəfn edildi, təlqin verildi. Sonra Voronsov məktəbinin türkcə müəllimi Isi əfəndinin tə’limilə məzkur məktəb şagirdləri bu sözləri təğənni etməyə başladılar:
+Əvət cənazə dəfn edildi, təlqin verildi. Sonra Voronsov məktəbinin türkcə müəllimi İsi əfəndinin tə’limilə məzkur məktəb şagirdləri bu sözləri təğənni etməyə başladılar:
 
 Cümlə millətin ruhinin ruhi,
 

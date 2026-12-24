@@ -24,7 +24,7 @@ Can ilə vüslət olmayan dilbəri-qəmküsarına.
 Canü cahanı tərk edib istəmişəm vüsalını,
 Bülbüli-həsrət olmuşam cənnəti-gülüzarına,
 
-Ruzi-əzəldə könlümü vermİŞəm ol nigara mən,
+Ruzi-əzəldə könlümü vermişəm ol nigara mən,
 Yüzümü salmışam onun xaki-rəhi-qubarına.
 
 Ta məni eylədi qəmi mehri-rüxündə möhtəşəm,

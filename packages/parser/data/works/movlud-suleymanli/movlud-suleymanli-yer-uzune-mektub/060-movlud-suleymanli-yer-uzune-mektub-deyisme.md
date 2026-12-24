@@ -42,7 +42,7 @@ Qab-qacağı əl-ayağa dolaşar,
 Çəkilib durdum qıraqda: “Özü bilən məsləhətdi, yəqin nece deyir elədi” fikirləşdim. Elə bu vaxt gəlin o biri otaqdan güllə kimi çıxdı, boynuma alım ki, hələ bu vaxtacan belə qorxmamışdım. İrəli yeriyib sazı ərinin əlindən alıb:-Qonaq qardaş, -dedi, - bir mənim də dərdimə qulaq as!
 
 Cəhrə deyib bəyi-bəyir bəyirdim,
-Iyə, tağalağa, muma səyirdim.
+İyə, tağalağa, muma səyirdim.
 Üç ay keçdi, bircə cüt bağ əyirdim,
 Onda bildim bədnəzərə gəlmişəm.
 

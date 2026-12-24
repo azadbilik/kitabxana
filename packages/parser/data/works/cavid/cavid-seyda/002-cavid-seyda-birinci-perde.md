@@ -21,7 +21,7 @@ Rəuf. Şeyda! Yenə də düşünüyorsun?
 yapacağımı biləmiyorum.
 
 Rəuf (yarımqəhqəhə ilə). İştə gördünmü ya!.. Altı ay əvvəl sana nə söylədim?
-Mühərrirlik şaqa deyil a!.. Insan nə qadar qəhrəman olsa yenə ən nihayət yorulur,
+Mühərrirlik şaqa deyil a!.. İnsan nə qadar qəhrəman olsa yenə ən nihayət yorulur,
 bıqır, usanır. Hələ bizim kibi gənc mühərrirlər, adəta çıldıracaq dərəcədə əsəbiləşiyor.
 
 Şeyda. Xayır, Rəuf, xayır... Nə mühərrirliyin verdiyi yorğunluq, nə müdirin
@@ -178,7 +178,7 @@ azacıq sonra büsbütün eyiləşirim, həm də şu iztirablra vidayla əbədiy
 uymaqdan nə çıqar? Ah, sən nihayət kəndini xarab edəcəksin.
 
 Rəuf. Əvət, əzizim, hər işdə səbir və mətanət lazim... Hissiyyata qapılıb da hər şey
-için məraq edənlər təhlükəyi kəndi əlləri ilə də’vət etmiş olurlar. Inşallah, az bir
+için məraq edənlər təhlükəyi kəndi əlləri ilə də’vət etmiş olurlar. İnşallah, az bir
 zamanda sağalıb, eyiləşirsin, fəqət bir daha mətbəədə çalışmayacağına əminim.
 
 Yusif . Xayır, əfəndim, xayır... Hər ikiniz yanılıyorsunuz, yaxud öylə görünmək

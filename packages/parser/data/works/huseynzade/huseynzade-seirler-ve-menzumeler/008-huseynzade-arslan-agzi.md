@@ -46,7 +46,7 @@ Müharibə bizə bir əgləncədir,
 Yer, kök, dəniz bütün Tanrı qucağı!
 
 Süleyman Paşanın bir bərgüzarı,
-Bu yerləri türkə vermİŞdir Tanrı;
+Bu yerləri türkə vermişdir Tanrı;
 Ey düşmən, burası Turan qapısı,
 Təslim etməm sana bən anaxtarı!
 

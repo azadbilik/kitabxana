@@ -126,7 +126,7 @@ Qızacaq olsa; ölüm, fitnə saçar.
 Knyaz
 Jasmenin fitnəsi yoq, hiyləsi yoq,
 Bil’əkis, işvəsi çoq, nəş’əsi çoq.
-Incə bir köylü müəllim qızıdır,
+İncə bir köylü müəllim qızıdır,
 Qafqazın cilvəli bir yıldızıdır.
 
 Solomon
@@ -170,7 +170,7 @@ Varsın, olsun, məzəmiz işvə, əda!
 Solomon
 Badə xoşdur, ola saqi yalnız
 Nəş’ələr yavrusu şaqraq bir qız.
-Içəlim, baq, şu üfüqlər nə gözəl,
+İçəlim, baq, şu üfüqlər nə gözəl,
 Bizi həsrətlə süzər ay, yıldız.
 Jasmenin şərəfinə içərlər.
 Sağ olun, həp var olun!
@@ -197,7 +197,7 @@ Qoparıb köksümə taqardım səni.
 
 İncə səs
 Bən ağ bir güvərçin olsaydım, əngin,
-Irişilməz üfüqlərdə yaşardım.
+İrişilməz üfüqlərdə yaşardım.
 
 Qalın səs
 Bən bir şahin olub səni seyd için
@@ -229,7 +229,7 @@ Adam olmuş, dəyişib baş-qulağı,
 -Qafasını oynatıb gülər. Lena ilə Anton gələr. Anton qəhvə rəngli üst kömləyi geyinmiş, əlində kaman bulunur. Lena məktəbli qıyafətindədir.*
 
 Solomon
-Afərin! Iştə böyük iste’dad.
+Afərin! İştə böyük iste’dad.
 
 Jasmen
 Nə zərif, incə təzad…

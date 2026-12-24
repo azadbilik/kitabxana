@@ -32,7 +32,7 @@ Səp hər cürə toxumu yerə bir az.
 Ya bir yerə meyvədar ağac ək,
 Qurd və quşunu təmizlə tək-tək,
 Yay fəsli sula, nə qəhri var, çək,
-Məhsul olacaqdır onda, bİŞƏK
+Məhsul olacaqdır onda, bişək
 Yığ onu, apar bazarda qoy sat
 
 Ya bir yerə bostan ək baharda,

@@ -27,7 +27,7 @@ Düşünmürəm niyə gəh zahidəm, gəhi rindəm,
 Fələk mənə nə qədər gündə inqilab verir.
 
 Mey içməsəm mən əgər dərdü qüssədən ölərəm,
-Içəndə tənəyi-zahid mənə əzab verir.
+İçəndə tənəyi-zahid mənə əzab verir.
 
 Füzuli, şükr elə, çərxin əcəb qonaqlığı var:
 Şərabı göz qanıdır, qəlbdən kəbab verir.

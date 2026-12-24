@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Kirayə otaq tutduğum evin həyətində bir meynə vardı, iki göz istəyirdi ki, ona tamaşa eləsin. Kölgəli, qollu-budaqlı, ağ şənlik meynə. “Meynə” sözünü birinci dəfə burda, Bakıda eşitmişəm. Bizlərdə, rayon yerlərində üzüm ağacına tənək deyirlər. Elə kitablar da tənək yazırlar. Bəlkə də bizim Musabəyov qəsəbəsindəki həyətimizdə olan o gözəl ağacı sevdiyimə görə “meynə” sözü belə ürəyimə yatır?
 
-Dediyim o meynə bizim mənzillə yanaşı, birinci mərtəbədə, lap divarın dibində əkilmİŞdi. Amma bir qolu birinci mərtəbədə idi, o biri qolu üçüncü mərtəbədə. Onun yaşıl yarpaqlı budaqları qonşuluqdakı dörd mənzilin həyətə açılan eyvanına kölgə salmışdı. Üçüncü mərtəbədəki balkonda meynə daha gözəl görünürdü. Orda yaşı qırxı addamış, sir-sifətindən nur tökülən, saçlarına dən düşmüş dolu bir qadın yaşayırdı, adı da Mərziyə.
+Dediyim o meynə bizim mənzillə yanaşı, birinci mərtəbədə, lap divarın dibində əkilmişdi. Amma bir qolu birinci mərtəbədə idi, o biri qolu üçüncü mərtəbədə. Onun yaşıl yarpaqlı budaqları qonşuluqdakı dörd mənzilin həyətə açılan eyvanına kölgə salmışdı. Üçüncü mərtəbədəki balkonda meynə daha gözəl görünürdü. Orda yaşı qırxı addamış, sir-sifətindən nur tökülən, saçlarına dən düşmüş dolu bir qadın yaşayırdı, adı da Mərziyə.
 
 Mən bu həyətdə təzə adam idim. İki il idi ki, tibb institutunda oxuyurdum. Bu həyətdə uzaq qohumlarımızdan birinin mənzilində otaq tutmuşdum. Ev sahibindən eşitmişdim ki, əvvəllər Mərziyə xala tək deyilmiş, əri Xəzərdə, hansı neftdaşıyan tankerdəsə kapitan imiş. Ər-arvad çox mehriban dolanırlarmış. Sonra Mərziyə xalanın uşağı olmadığı üçün əri onu qoyub gedib, cavan bir qız alıb. Deyilənə görə, indi təzə arvadın iki uşağı var. O çağdan Mərziyə xala tək qalır.
 

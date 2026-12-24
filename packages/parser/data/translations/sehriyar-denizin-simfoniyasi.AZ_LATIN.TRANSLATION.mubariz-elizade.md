@@ -1344,7 +1344,7 @@ Gəlin yenə edək göylərə pərvaz,
 Zöhrə ilə olaq bəzən həmağuş,
 Uçsun sinəsində başımızdan huş.
 Gah əsən küləklə verək əl-ələ,
-Uçuşaq fəzada bİz güle-gülə.
+Uçuşaq fəzada biz güle-gülə.
 Nahidin sazıyla rəqsə gələrək,
 Vəhdət nəğməsini dildə vird edək.
 Ayın işığında titrəyib qalaq,

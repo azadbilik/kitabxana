@@ -17,7 +17,7 @@ Ey həbibim, dilbərim, vey sevgili yarım mənim,
 Vey dilaramım, nigarım, bəxti-bidarım mənim.
 
 Ey güləndamım, gülüm, vey bülbülüm gülzar ilən,
-Işrətim, eyşim, tərəbim, türfə əyyarım mənim.
+İşrətim, eyşim, tərəbim, türfə əyyarım mənim.
 
 Rahətim, ruhum, rəvanım, can içində sənmisən,
 Qüvvətim, püştüm, pənahım, sirrü əsrarım mənim.

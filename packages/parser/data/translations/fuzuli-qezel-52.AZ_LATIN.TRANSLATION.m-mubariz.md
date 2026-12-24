@@ -27,7 +27,7 @@ Qəmlə öldürsən məni izhar qılma kimsəyə,
 Qoy rəqibim bilməsin var məndə əfğan, ey təbib!
 
 Məqsədim açmaq deyildi dərdimi əsla sənə,
-Istədim pünhan edim, səndən nə pünhan, ey təbib!
+İstədim pünhan edim, səndən nə pünhan, ey təbib!
 
 Öldürüb yüz sən kimi bidərdi bu dərdim mənim,
 Gəl Füzuli dərdini sanma çox asan, ey təbib!

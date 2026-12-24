@@ -14,7 +14,7 @@ status: DRAFT
 Hər kəs dürüst statistika saxlaya ve yaxşı diqqət İlo hesab eləyə
 görər ki, hər il Tiflisə Bakıdan, Gəncədən, Şəkidən, Şirvandan, İrəvandan,
 Qarabağdan və sair Qafqaz şəhərlərindən yüz minlarlə cibləri
-dolu müsəlman qardaşlar gəlİb bİr neçə gün eyşi-işrətə məşğul
+dolu müsəlman qardaşlar gəlib bir neçə gün eyşi-işrətə məşğul
 olub soııra lat-liit zəvvari-imam Riza qahb. Kimisi borclu bir növ
 kəiək iiə əkilib, kimisi doxi teieqraf ilə evindən pul gətirdib düşdüyü
 mehmanxananın hesabmı kəsib ə!i qoynunda, boynu çiynində çıxıb
@@ -26,8 +26,8 @@ Bu müsəlman qardaşlann Tifliso səfərləri və bunlarm bu şəhəro
 şad gəlib qəmgin getmoləri neçə şoqqidən xaii olmur, ncçə səbəblər
 olur ki, bunları biixtiyar bu şəhərin səfərinə vadar vo məcbur cdir.
 Əgər bir parası şəfqət bacılanmn ziyarətlno gəlirlərso və bəzisi İraq
-dindən, məzhəbdən, naxçıvanhlar kimi mülklərİnİ “zemelni” banka
-zaloq qoymağa, bir çoxusu dəxi idareyi-ruhaniyyədon ınetrik şəhadətnaməsİ
+dindən, məzhəbdən, naxçıvanhlar kimi mülklərini “zemelni” banka
+zaloq qoymağa, bir çoxusu dəxi idareyi-ruhaniyyədon ınetrik şəhadətnaməsi
 çıxarimağa gəhrlor.
 
       -
@@ -35,14 +35,14 @@ Məsələn, bu müsəlman qardaş ki istəyir ya oğlunu, qızırn, yainki,
 qardaşını, bacısını rus şkolalarınm birisino qoysun, labüd gərək onun
 metriki ola. Yəni onun doğulmağına şəhadət oluna ki, filankəsin
 qızının bətnindən və fılankosın oğlunun sülbündən Axund Molla
-İmamverdi axundun kəsdiyi şəri kəbinİn movcibi ilə filan tarixdə
+İmamverdi axundun kəsdiyi şəri kəbinin movcibi ilə filan tarixdə
 fılan vücud dünyaya qədəm qoyubdur ki, özü əsil həlalzadə və nəsli
 dəxi böyük bir dudmanə mənsubdur. Çünki Rusiyada istər xristian
 olsun və ya qeyri-xristian kəbinsiz və saxlamadan doğulan uşağı bic
 və atasız adlandınb ona metrik vermək şiddətli surətdo qadağandır.
 
       -
-Mən çox-çox adamlar ilə görüşürəm və soruşuram ki, fİlan kəs'
+Mən çox-çox adamlar ilə görüşürəm və soruşuram ki, filan kəs'
 Nə əcəb, alverinizin şirin vaxtmda və başmızm qarışıq vədəsində
 Tiflisə qədəmi-rənce buyurubsunuz. Cavab verirlər ki, idareyiruhaniyyədə
 İşimiz var, gəlmişik metrik çıxardaq. Və çox vaxt rastıma
@@ -51,7 +51,7 @@ ki: “Qardaş! Sən Həzrət Abbas, sən Qərib İmam Riza, şeyxuüslam
 idarəsi haradadır, onu mənə bir nişan ver” , Və çoxları dəxi giiayə
 edirlər ki, keçən il ərizə verib idareyi-ruhaniyyədən metrik istədim,
 vaxtmda gəlıb çıxmadı, uşağım dərsdən qaldı. İndi labüd laəlac
-qalıb işlərimi üst-üstə toküb gslmişem kİ, bəlkə başıma burada bir
+qalıb işlərimi üst-üstə toküb gslmişem ki, bəlkə başıma burada bir
 əlac eyləyim.
 
       -
@@ -67,7 +67,7 @@ haqqında sui zənn edirmişəm. Məhz onlar düşünüblər ki, Qafqaz
 şəhərlərində kəsilən kəbinlərin çoxusu xilafı-şər olub onda nə qızın
 və nə oğlanın rəyi və rizası gözlənilmir. Ona görə onlardan doğulan
 uşaqları bic hesab eləyib metrik şəhadətnaməsi verməkdə ehtiyatlı
-və dİqqətli olurlar.
+və diqqətli olurlar.
 
       -
 Ve bir də böylə də ola bilər ki, necə ki Təbrizdə məşrutə

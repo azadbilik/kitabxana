@@ -27,7 +27,7 @@ O gedir ta görə Avropanın əhvalı nədir.
 
 "Naye-Fraye-Press" qəzetəsi deyir ki:
 
-Bizə pək doğru xəbərlər yetişir Irandan,
+Bizə pək doğru xəbərlər yetişir İrandan,
 Yazıyorlar ki, işin surəti, əşkalı nədir!
 İstəyir Məmdəli hürriyyətə bir zərbə vura,
 Yoxsa Avropada bica onun əşğalı nədir?!

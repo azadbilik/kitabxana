@@ -37,7 +37,7 @@ Cümşüd itaətli bir halda:
 
 – Allah rəhmət eləsin, nə rəhmətlik Pənah xandan, nə də səndən bir tikə də inciməyib.
 
-– Yaxşı, bəs bu məliklər məndən nə istəyir? Deyirlər ki, Dızaq məliyi Isa ruslara bel bağlayıb, alt-üst danışır. Bilmir ki, bir İsanı, on İsanı, yüz Isanı, – burada xanın səsi yüksəldi, – yox eləmək mənim əlimdə bir qurtum su içmək kimi bir şeydir!..
+– Yaxşı, bəs bu məliklər məndən nə istəyir? Deyirlər ki, Dızaq məliyi İsa ruslara bel bağlayıb, alt-üst danışır. Bilmir ki, bir İsanı, on İsanı, yüz İsanı, – burada xanın səsi yüksəldi, – yox eləmək mənim əlimdə bir qurtum su içmək kimi bir şeydir!..
 
 Cümşüd yavaş səslə:
 
@@ -276,7 +276,7 @@ Küçük Qaynarçadan sonra bir neçə il hazırlanıb, Qafqaz səfərinə başl
 
 Bu məsələ bəzi erməni təbəqələrində, xüsusilə məliklər və keşişlər arasında yeni bir ümid – xanların zülmündən qurtarmaq ümidi canlandırdı.
 
-Məliklər Iran padşahları tərəfindən erməni sığnaqlarına təyin olunmuş yüzbaşılar idi. Bu yüzbaşılar Iranda tez-tez baş verən qarışıqlıqdan istifadə edərək məliklik rütbəsinə irsi bir ünvan kimi baxmağa və kəndlini bir rəiyyət kimi istismar etməyə alışmışdılar. Odur ki, bir məliyi çıxarıb, yerinə bir ayrısını qoymaq, köhnə məliyi çörəkdən saldığı üçün, qilü-qal qoparır, milli məsələ meydana çıxır, müsəlman-erməni düşmənçiliyi körüklənməyə başlayırdı. Çar imperializminin Şərq siya-
+Məliklər İran padşahları tərəfindən erməni sığnaqlarına təyin olunmuş yüzbaşılar idi. Bu yüzbaşılar İranda tez-tez baş verən qarışıqlıqdan istifadə edərək məliklik rütbəsinə irsi bir ünvan kimi baxmağa və kəndlini bir rəiyyət kimi istismar etməyə alışmışdılar. Odur ki, bir məliyi çıxarıb, yerinə bir ayrısını qoymaq, köhnə məliyi çörəkdən saldığı üçün, qilü-qal qoparır, milli məsələ meydana çıxır, müsəlman-erməni düşmənçiliyi körüklənməyə başlayırdı. Çar imperializminin Şərq siya-
 
 səti də bu haldan bol-bol istifadə edir, məliklər və keşişlər vasitəsilə əməkçi erməni xalqını əlində vasitə edirdi. I Pyotrun Qafqaza gəlib getməsi Oriy və Vartapet Minasın vasitəsilə erməni xalqına böyük ümidlər verib, müsəlmanların üstünə qaldırması və nəticədə ermənilərin boşboşuna qırılması bəzi ermənilərə məsələyə ehtiyatla yanaşmaq duyğusu vermişdi. Çarların “xristianlıq mərhəmətinə” inanmayanlardan biri də Ohan keşişi idi.
 
@@ -344,7 +344,7 @@ Vaqif özünə məxsus qılıqla xanı sakit etdi. Ohandan məsələni təfsilat
 
 – Erməniləri qırsaq, urusun, əlinə bəhanə düşər, gəlib səni taxtdan salar, buraları da ermənilərə verər. Məsləhətlə iş görmək lazımdır.
 
-Onlar yazır, biz də yazaq, nə ki var bildirək. Görsün ki, haqq da, zor da bizim tərəfdədir. Urusun məqsədi Iranın qabağına bir qüvvət çıxarmaqdır.
+Onlar yazır, biz də yazaq, nə ki var bildirək. Görsün ki, haqq da, zor da bizim tərəfdədir. Urusun məqsədi İranın qabağına bir qüvvət çıxarmaqdır.
 
 Səni də Fətəli xan kimi ələ almaq istər... Urus bilmir ki, bir ovuc ermənidən kar çıxmaz? Erməni məliklərini və keşişlərini birə kimi canımıza salıb, bizi zara gətirir ki, öz tərəfinə çəksin... Mənim məsləhətim belədir: bir yaxşı kağız yazım, sənin xan övladı olub, iyirmi ildən bəri Qarabağ torpağında hökm sürdüyünü, nüfuzunu, gücünü bildirim, özü də... – Vaqif bir az duruxdu, sonra davam etdi: – Urus himayəsinə girməyə və bac da verməyə amadə olduğunu deyim. Bu kağız sabah hazır olar. Musa Soltana verərik aparıb, urus yaranalına verər, dilcavabı nə lazımsa deyib qayıdar. Vəssalam. Musa Soltan vüqarlı və qılıqlı bir adamdır, bu işi bacarar. Urusu erməni fitnəsindən uzaqlaşdırıb, işimizi görərik.
 
@@ -366,7 +366,7 @@ Vaqif saraydakı rəsmi otağına çəkilib, Yekaterinaya məktub yazmağa başl
 
 Tiflisə göndəriləcək iki tabor rus qoşunu ölkəni hər bir ehtimala qarşı müdafiə edəcəkdi.
 
-İbrahim xan bütün dövlət adamlarını, ağaları və bəyləri müşavirəyə çağırdı. Məsələ ətraflı müzakirə edildi. Kimi Irandan, kimi Osmanlıdan kömək istənilməsini irəli sürdü. Vəliəhd Məmmədhəsən ağa söz istəyib, yavaş səslə:
+İbrahim xan bütün dövlət adamlarını, ağaları və bəyləri müşavirəyə çağırdı. Məsələ ətraflı müzakirə edildi. Kimi İrandan, kimi Osmanlıdan kömək istənilməsini irəli sürdü. Vəliəhd Məmmədhəsən ağa söz istəyib, yavaş səslə:
 
 – Uruslarla anlaşmaq lazımdır, – dedi, – vəqta ki, özləri də buna müştaqdır: Apraqsun adlı birisini bura göndərdikləri mənzurinizdədir, – dedi, – böyük məmləkətdir, nizamlı qoşunu var.
 
@@ -392,7 +392,7 @@ Vaqifin son fikri məclisdəkilərin bəzisini həyəcana gətirdi: etirazlar ba
 
 – Günlərin bir günü – dedi, – bir padşah car çəkdirib, dedi ki, kim mənim eşşəyimə dil öyrətsə, ona bir kisə qızıl verrəm: öyrədə bilməsə başı cəllad əlindədir. Bir qoca kasıb kişi padşahın yanına gedib:
 
-“Mən öyrədərəm”, – dedi. Qızılları aldı, üç ay da möhlət istədi. Evə qayıdanda arvad kişinin üzünü danlamağa başladı: “A kişi, – dedi, – eşşək də dil öyrənərmi, üç ay gəlib keçəcək, padşah sənin başını vurduracaq, mən də ortalıqda qalacağam”. Kişi güldü: “Ay arvad, – dedi, – hələ üç ay möhlətim var, bu üç ayda ya padşah ölər, ya eşşək ölər, ya da ki mən”. Indi, ağalar, himayə deməklə himayəyə girmədik. Vaxt var, imkan var, baxarıq, məsləhətimiz nədir, onu elərik.
+“Mən öyrədərəm”, – dedi. Qızılları aldı, üç ay da möhlət istədi. Evə qayıdanda arvad kişinin üzünü danlamağa başladı: “A kişi, – dedi, – eşşək də dil öyrənərmi, üç ay gəlib keçəcək, padşah sənin başını vurduracaq, mən də ortalıqda qalacağam”. Kişi güldü: “Ay arvad, – dedi, – hələ üç ay möhlətim var, bu üç ayda ya padşah ölər, ya eşşək ölər, ya da ki mən”. İndi, ağalar, himayə deməklə himayəyə girmədik. Vaxt var, imkan var, baxarıq, məsləhətimiz nədir, onu elərik.
 
 Vaqifin fikri və lətifəsi hamının xoşuna gəldi. Xanın da kefi duruldu.: gülümsünərək neypuşu ağzından buraxmır və qəlyanın şüşəsində çəkilmiş qız rəsmilərinə baxıb düşünürdü. Birdən düşüncədən ayrılıb, məclisi gözdən keçirdi. Hamı gözünü onun ağzına dikmişdi. Xan bir qərara gəlmək lazım olduğunu duydu:
 
@@ -404,9 +404,9 @@ Xanın təklifini məclis sükut ilə təsvib etdi.
 
 **5**
 
-Payızın gözəl çağı idi. Ağaclar çiçək dəstəsi kimi sarı və qırmızı çalırdı. Yağış mövsümü hələ başlamamışdı. Istilər çəkilmişdi, lakin xoş bir ilıqlıq hələ havanı dolaşırdı. Əydəmli günəş uzun kölgələr salır, əlvan rəngli xəzəl xiyabanları bürüyüb, ayaq altında həzin xışıltı doğururdu.
+Payızın gözəl çağı idi. Ağaclar çiçək dəstəsi kimi sarı və qırmızı çalırdı. Yağış mövsümü hələ başlamamışdı. İstilər çəkilmişdi, lakin xoş bir ilıqlıq hələ havanı dolaşırdı. Əydəmli günəş uzun kölgələr salır, əlvan rəngli xəzəl xiyabanları bürüyüb, ayaq altında həzin xışıltı doğururdu.
 
-Ağabəyim bütün günü dayəsi Nazlı ilə saray bağını dolaşır, rəngli xəzəllərdən çələng toxuyur, dayəsinə min bir sual verirdi. Dayə də bütün sevgisini gözəl çocuğun ətrafına toplayıb, onunla bir yoldaş kimi rəftar edir və hər bir sualına öz biliyincə cavab verirdi. Nazlı savadlı deyildi, o şəhərdə kök salmış islam və Iran mədəniyyətindən xəbərsiz idi. Lakin o öz doğma el və ulusunun əsrlərdən qalma nağıllarını, əfsanə və dastanlarını bilirdi: türk əsatiri onun üçün təkzib olunmaz bir həqiqət kimi yığılıb, sinə dəftərində zəbt olunmuşdu. İştə, bu sinə dəftəri hər gün açılar, onun tükənməz səhifələri Ağabəyimin qarşısında varaqlanardı. Bu dəftər bütün təbii ərizələri izah edirdi: hərdən əjdaha aya dırmaşıb, onu boğmaq istəyir, bu əjdahanı qorxutmaq üçün camaat ona güllə atır, mis qab çalıb, səs salır ki, qaçsın – bu aytutulma idi. Hava bulud olanda göydəki mələklərdən biri altun atına minib, onu odlu qamçısı ilə vuraraq çapdıqda göy guruldayır, odlu qamçı havada oynayır. Quşların da qəziyyələri bu dəftərdə yazılmışdı: hüd-hüd<sup>5</sup>qız imiş, çayda çimirmiş, başını daradığı yerdə birdən qayınatası böyürdən çıxır. Qız utanıb, üzünü göyə tutur, deyir: “Ey tanrı, məni quş elə həyam özümdə qalsın”. Ulu tanrı onu quş edir – görürsən, darağı da başında durur.
+Ağabəyim bütün günü dayəsi Nazlı ilə saray bağını dolaşır, rəngli xəzəllərdən çələng toxuyur, dayəsinə min bir sual verirdi. Dayə də bütün sevgisini gözəl çocuğun ətrafına toplayıb, onunla bir yoldaş kimi rəftar edir və hər bir sualına öz biliyincə cavab verirdi. Nazlı savadlı deyildi, o şəhərdə kök salmış islam və İran mədəniyyətindən xəbərsiz idi. Lakin o öz doğma el və ulusunun əsrlərdən qalma nağıllarını, əfsanə və dastanlarını bilirdi: türk əsatiri onun üçün təkzib olunmaz bir həqiqət kimi yığılıb, sinə dəftərində zəbt olunmuşdu. İştə, bu sinə dəftəri hər gün açılar, onun tükənməz səhifələri Ağabəyimin qarşısında varaqlanardı. Bu dəftər bütün təbii ərizələri izah edirdi: hərdən əjdaha aya dırmaşıb, onu boğmaq istəyir, bu əjdahanı qorxutmaq üçün camaat ona güllə atır, mis qab çalıb, səs salır ki, qaçsın – bu aytutulma idi. Hava bulud olanda göydəki mələklərdən biri altun atına minib, onu odlu qamçısı ilə vuraraq çapdıqda göy guruldayır, odlu qamçı havada oynayır. Quşların da qəziyyələri bu dəftərdə yazılmışdı: hüd-hüd<sup>5</sup>qız imiş, çayda çimirmiş, başını daradığı yerdə birdən qayınatası böyürdən çıxır. Qız utanıb, üzünü göyə tutur, deyir: “Ey tanrı, məni quş elə həyam özümdə qalsın”. Ulu tanrı onu quş edir – görürsən, darağı da başında durur.
 
 İşdə, Ağabəyimi sabahdan axşama qədər əyləndirən parlaq əfsanələr. Bu əfsanələrdən sonra molla bacının anlaşılmaz çərəkəsi və Quranı çocuğa olduqca ağır görünürdü. Əlacı nə idi, oxuyub əzbərləyirdi.
 
@@ -496,17 +496,17 @@ Nazlı gözlərini ovuşdurdu, sonra dirsəklərilə Ağabəyimin yatağına sö
 
 – Biri varmış, biri yoxmuş, tanrı varmış, bəndəsi çox imiş, bu bəndələrin də içində Oğuz xan adında igid bir kişi varmış. Onun atının nalı yerə dəyəndə yer titrərmiş, kişnəyəndə göy guruldarmış. Oğuz belə Oğuz xan imiş. Günlərin bir günü Oğuz xan qoşunu ilə gəlib, Dəmirqapıya<sup>6</sup>çıxır. Oranın padşahı qapının dalından deyir: “Qoç başı, qoyun başı?” Oğuz xan: “Qoç başı!” – deyib bağırır, padşahın qorxusundan ürəyi gedir. Vəzir-vəkil tökülüb, padşahı ayıldırlar, deyirlər: “Padşah sağ olsun, sənə nə oldu? Padşah deyir: “Vəzirlərim, vəkillərim, bu
 
-Dəmirqapıya çox padşahlar gəlib, hamısından soruşmuşam: “Qoç başı, qoyun başı?” deyib: “Qoyun başı!” O saat başları Dəmirqapıya dəyib, sınıb, yerə düşüb. Indi bu: “Qoç başı” – deyir, bağırtısından da qapı titrəyir. “Bu adamda xata var”. Vəzir-vəkil məsləhət-məşvərət edib, qapını açıblar. Oğuz xan keçib içəri.
+Dəmirqapıya çox padşahlar gəlib, hamısından soruşmuşam: “Qoç başı, qoyun başı?” deyib: “Qoyun başı!” O saat başları Dəmirqapıya dəyib, sınıb, yerə düşüb. İndi bu: “Qoç başı” – deyir, bağırtısından da qapı titrəyir. “Bu adamda xata var”. Vəzir-vəkil məsləhət-məşvərət edib, qapını açıblar. Oğuz xan keçib içəri.
 
 Bəyim, sənə kimdən deyim – Oğuz xanın qızı Gültəkindən. Bu bir nazənin sənəm imiş ki, gündüz gün kimi, gecə ay kimi aləmə işıq salırmış.
 
-Özü də igid bir qız imiş, qız qoşununun sərkərdəsi imiş. Oğuz xan bir gün öz qızı ilə gəlib, Arana çıxır. Qoşununa deyir: “Qızlar, bura düzdür, heç yer görünməyir, mən istərdim burada bir təpə olsun, onun başından bütün Iran-Turan elləri görünsün. Əsgərlər Oğuz xana baş əyib, gedir, hərə bir ovuc torpaq gətirib, tökür, düzdə böyük bir təpə əmələ gəlir. Oğuz xan qızı Gültəkinlə təpənin üstünə çıxıb, dünyaya tamaşa etməyə başlayır.
+Özü də igid bir qız imiş, qız qoşununun sərkərdəsi imiş. Oğuz xan bir gün öz qızı ilə gəlib, Arana çıxır. Qoşununa deyir: “Qızlar, bura düzdür, heç yer görünməyir, mən istərdim burada bir təpə olsun, onun başından bütün İran-Turan elləri görünsün. Əsgərlər Oğuz xana baş əyib, gedir, hərə bir ovuc torpaq gətirib, tökür, düzdə böyük bir təpə əmələ gəlir. Oğuz xan qızı Gültəkinlə təpənin üstünə çıxıb, dünyaya tamaşa etməyə başlayır.
 
 İran padşahı bu zaman imarətində oturmuş imiş, bir də görür Aran torpağından bir gün doğdu, gözləri qamaşmağa başladı. Padşah vəzirvəkildən əhvalatı soruşur, deyirlər: “O gün deyil, Oğuz xanın qızı Gültəkindir: gündüz gün kimi, gecə ay kimi aləmə işıq salır”.
 
 Padşah barmağını dişləyir, deyir: “O qızı gərək mən alam”. Qoşununun hamısını yığıb gəlir Arana. Oğuz xan görür təpənin ətəyindəki elçi daşını bir adam döyür. Nökərini yollayır ki, bilsin kimdir. Deyirlər
 
-İran padşahı Gültəkinə elçi gəlib. Gültəkin bunu eşitcək qız qoşununu başına yığıb, Iran şahının qabağına çıxır, deyir: “Mənə elçi gələn kimdir?” İran padşahı qoşunu ilə qabağa çıxır. Gültəkin deyir: “Mən indiyə qədər dava meydanında yenilməmişəm, hansı igidə yenilsəm, mən onunam. Bu meydan, bu qılınc, buyur!”.
+İran padşahı Gültəkinə elçi gəlib. Gültəkin bunu eşitcək qız qoşununu başına yığıb, İran şahının qabağına çıxır, deyir: “Mənə elçi gələn kimdir?” İran padşahı qoşunu ilə qabağa çıxır. Gültəkin deyir: “Mən indiyə qədər dava meydanında yenilməmişəm, hansı igidə yenilsəm, mən onunam. Bu meydan, bu qılınc, buyur!”.
 
 Gültəkinlə İran padşahı arasında böyük bir döyüş olur. Gültəkin İran padşahını basır, qova-qova aparıb, Arazın o tayına tökür. Gültəkin yorunuq, arınıq qan tərin içində geri qayıdır. Axtarır, axtarır Oğuz xan oturan təpəni tapa bilmir. Axırda gəlib Bağrıqanın təpəsinə çıxıb oturur. Saçlarını açıb, dağ aşağı tökür, atasını yadına salıb ağlayır. Gültəkinin göz yaşları töküldüyü yerdə bənövşə bitir. O zamandan o dağın adı Bağrıqan qalmışdır, çünki orada ata dərdi çəkən Gültəkinin
 
@@ -530,7 +530,7 @@ Vaqif qırmızı yanaqlı, safdil bu gəncə ata məhəbbəti ifadə edən gözl
 
 Mehmandar təzə atlar hazırlatmışdı, Vaqif samur kürkünü geyib, yola düşdü, qoltuğu qələmkar boğçalı nökəri də onu təşyi etdi.
 
-Qışın ilk ayı idi. Tiflisi qar basmışdı. Buna baxmayaraq, rus qoşunu gəlib çıxmış və Tiflisə böyük fərəh vermişdi. Əhali artıq Iran boyunduruğundan və ləzgi hücumundan qurtarmış kimi görünürdü. Vaqif Tiflisin övzaini ilk əvvəl hamamda cansürtən Ocaqquludan öyrəndi.
+Qışın ilk ayı idi. Tiflisi qar basmışdı. Buna baxmayaraq, rus qoşunu gəlib çıxmış və Tiflisə böyük fərəh vermişdi. Əhali artıq İran boyunduruğundan və ləzgi hücumundan qurtarmış kimi görünürdü. Vaqif Tiflisin övzaini ilk əvvəl hamamda cansürtən Ocaqquludan öyrəndi.
 
 Ocaqqulu Vaqifi daş səkidə uzandırmışdı, sabun kisəni üfüləyərək onu ağ köpük içində gizlətmiş və iki əlini köpüyün içində uzadıb bədənini seğəlləyirdi.
 
@@ -546,9 +546,9 @@ Ocaqqulu şərq hadisələrinin içində böyümüş və bu hadisələrdən mü�
 
 Ocaqqulu çoxmənalı üzünü Vaqifə tutaraq:
 
-– Ağa, – dedi, – Tiflis pis deyil, inşallah, daha da yaxşı olar. Bir az qıtlıq çəkirik, Irandan karvan axır vaxtlar gəlmir. Qarı da ki, görürsən.
+– Ağa, – dedi, – Tiflis pis deyil, inşallah, daha da yaxşı olar. Bir az qıtlıq çəkirik, İrandan karvan axır vaxtlar gəlmir. Qarı da ki, görürsən.
 
-Cansürtən sözlərini bitirib, qəribə gülümsəmə ilə Vaqifi süzdü. Bu baxışda çox mülahizələr ifadə olunurdu: onu yalnız şərqdə yaşayan dünyagörmüş adamlar şərh edə bilərdi. Ocaqqulunun məramını sadə dilə çevirsək belə çıxırdı: “Tiflisdə həyat olduqca ağırdır, əhali zəruri şeylərdən belə məhrumdur, çünki Irandakı və Azərbaycandakı təxtsəltənət davası kasıbların həyatına zəhər qatır. Bəlkə irəlidə yaşayış yaxşılaşa, bu da ki, şübhəlidir.” O ki, qaldı, Ocaqqulunun “Qarı da ki, görürsən” – cümləsinə, bunun məsələyə dəxli yox idi: istibdad idarəsində yaşayan adamlar böylə cümlələri çox işlədər, buna “giriş yolu” deyərlər.
+Cansürtən sözlərini bitirib, qəribə gülümsəmə ilə Vaqifi süzdü. Bu baxışda çox mülahizələr ifadə olunurdu: onu yalnız şərqdə yaşayan dünyagörmüş adamlar şərh edə bilərdi. Ocaqqulunun məramını sadə dilə çevirsək belə çıxırdı: “Tiflisdə həyat olduqca ağırdır, əhali zəruri şeylərdən belə məhrumdur, çünki İrandakı və Azərbaycandakı təxtsəltənət davası kasıbların həyatına zəhər qatır. Bəlkə irəlidə yaşayış yaxşılaşa, bu da ki, şübhəlidir.” O ki, qaldı, Ocaqqulunun “Qarı da ki, görürsən” – cümləsinə, bunun məsələyə dəxli yox idi: istibdad idarəsində yaşayan adamlar böylə cümlələri çox işlədər, buna “giriş yolu” deyərlər.
 
 Vaqif məsələni anladı gülümsünərək:
 
@@ -574,7 +574,7 @@ Vaqifin gəldiyinin üçüncü günü nökər bir qoltuqçunun onunla görüşm�
 
 – Ağa, qoltuqçudur, ipək mal gətirib.
 
-Vaqif ehtiyat etdisə də, razılıq verdi. Içəri gürcü qiyafəli, hamar saqqallı bir adam girdi.
+Vaqif ehtiyat etdisə də, razılıq verdi. İçəri gürcü qiyafəli, hamar saqqallı bir adam girdi.
 
 – Müsaidə buyurulurmu, əfəndim həzrətləri? – dedikdə Vaqif bu adamın Rum diyarından olduğunu duydu.
 
@@ -660,7 +660,7 @@ Rəsmi qədəhlərdən sonra Vaqifə sözə verildi. Vaqif ayağa qalxdıqda, t�
 *Saxlasın onları öz hifz pənahında xuda!*
 *Hasil etsin nə qədər dildə təmənnaləri var!*
 
-Bu parçadakı “vali” sözü ən əvvəl İrakliyə xoş gəlmədi, çünki indi artıq İrakli Iranın dörd valisindən biri deyil, Rusiya himayəsinə girmiş müstəqil bir padşah idi. Burnaşov da məmnun qalmadı: Rusiya qoşununun dəbdəbə ilə Tiflisə girməsi, çariça Yekaterinanın dünyaya səs salmış əzəməti kiçik Qarabağ xanlığının rəsmi müməssilinin nəzərini belə cəlb etməmişdi. Burnaşov ilk dəfə olaraq şərq diplomatına, onun ehtiyatkarlığına rast gəlirdi. Təbii idi ki, Vaqif “vali” yerinə “padşah” desəydi, bu sözlə Irana qarşı olan əlaqəni pozmuş olardı: bu da ki, hələlik,
+Bu parçadakı “vali” sözü ən əvvəl İrakliyə xoş gəlmədi, çünki indi artıq İrakli İranın dörd valisindən biri deyil, Rusiya himayəsinə girmiş müstəqil bir padşah idi. Burnaşov da məmnun qalmadı: Rusiya qoşununun dəbdəbə ilə Tiflisə girməsi, çariça Yekaterinanın dünyaya səs salmış əzəməti kiçik Qarabağ xanlığının rəsmi müməssilinin nəzərini belə cəlb etməmişdi. Burnaşov ilk dəfə olaraq şərq diplomatına, onun ehtiyatkarlığına rast gəlirdi. Təbii idi ki, Vaqif “vali” yerinə “padşah” desəydi, bu sözlə İrana qarşı olan əlaqəni pozmuş olardı: bu da ki, hələlik,
 
 Qarabağ xanlığının faydasına toxunurdu.
 
@@ -677,8 +677,8 @@ Kilsədəki and mərasimindən daha çox oradakı bir gürcü dilbərinə vurulu
 *Etməyə din mülkünü yəğma kəlisadən çıxar!*
 
 *Vaqifəm, ta ki, gözüm onun sataşdı qaşına,*
-*Istədi mehrabü-mənbərdən xəyalim daşına!*
-*Indi bildim ki, nə gəlmiş Şeyx Sənan başına,*
+*İstədi mehrabü-mənbərdən xəyalim daşına!*
+*İndi bildim ki, nə gəlmiş Şeyx Sənan başına,*
 *Ya budur ki, Tiflisi qərq eylərəm göz yaşına,*
 *Ol sənəm vəsli mənimçün ya kəlisadən çıxar!..*
 
@@ -706,7 +706,7 @@ Vaqif bu sözləri dinləyir və şərqlilərə məxsus şübhə ilə Burnaşovu
 
 Burada Vaqif bir az dayanıb, ciddi bir baxışla Buranşovu süzdü və sonra İraklinin bağladığı müahidəyə işarə edərək, eyni şəraiti İbrahim Xəlil xanın da məqbul tutacağını sezdirdi.
 
-Burnaşov gülümsədi. Bu gülümsəmədə çar nümayəndəsinin bu şəraitə razı olmadığı aşkar göründü. Vaqif məsələni anladı, lakin özünü ona qoymadı: Iran hadisələrinə keçdi. İbrahim xanın İran taxtını əlinə alması kimi edilən təklifləri söylədi.
+Burnaşov gülümsədi. Bu gülümsəmədə çar nümayəndəsinin bu şəraitə razı olmadığı aşkar göründü. Vaqif məsələni anladı, lakin özünü ona qoymadı: İran hadisələrinə keçdi. İbrahim xanın İran taxtını əlinə alması kimi edilən təklifləri söylədi.
 
 Burnaşovun siması yavaş-yavaş sərtləşib, təkrar açıldı:
 
@@ -760,7 +760,7 @@ Xan maşanı yerə qoyub, üzünü sağ tərəfində oturmuş Mirzə Əliməmmə
 
 Mirzə Əliməmməd ağa itaətkar bir vəziyyət alaraq, əllərini dizlərinin üstünə qoydu:
 
-– O günkü xəbərdən başqa, təzə bir şey yoxdur: uruslar Ağaməmməd xana külli hədiyyələr və xələtlər göndərmişlər. Əvvəl tanımaq istəmirdilər, indi nə olubsa qılıqlanırlar. Əlimurad xan İsfahanda möhkəm oturub, Ağaməmməd xanı tanımaq istəməyir. Başbuğ Sadıq xanı müzməhəll edib, 18 oğlu ilə bərabər həlak ediblər. Tacirlərin gətirdiyi xəbərə görə, Firəngistan Isfahana elçi göndərib, danışıq aparır.
+– O günkü xəbərdən başqa, təzə bir şey yoxdur: uruslar Ağaməmməd xana külli hədiyyələr və xələtlər göndərmişlər. Əvvəl tanımaq istəmirdilər, indi nə olubsa qılıqlanırlar. Əlimurad xan İsfahanda möhkəm oturub, Ağaməmməd xanı tanımaq istəməyir. Başbuğ Sadıq xanı müzməhəll edib, 18 oğlu ilə bərabər həlak ediblər. Tacirlərin gətirdiyi xəbərə görə, Firəngistan İsfahana elçi göndərib, danışıq aparır.
 
 Vaqif bu söhbətləri dinləyib, təsbeh çevirir və düşünürdü. Mirzə Əliməmməd sözünü bitirdikdən sonra xan Vaqifin üzünə baxdı, bu işarə idi: Vaqifdən məsləhət soruşurdu. Vaqif dikəldi, gözləri dirçələrək od parlatmağa başladı:
 
@@ -770,7 +770,7 @@ Erməni məlikləri və keşişləri burda olanların üstünə beşini də art�
 
 – Vaqif duruxdu, nədənsə, buxarının kənarına düşmüş bir kösövü maşa ilə götürüb, alovun içinə atdı və sözlərinə davam etdi: – Tədbir işlətməliyik...
 
-İrakli bizdən çıxıb, urusun olub, özündən başqası yadına düşmür. Burnunu ovmaq üçün Gəncəni və Irəvanı onun əlindən çıxarmalıyıq.
+İrakli bizdən çıxıb, urusun olub, özündən başqası yadına düşmür. Burnunu ovmaq üçün Gəncəni və İrəvanı onun əlindən çıxarmalıyıq.
 
 Süleyman paşa ilə əlaqəyə girmək lazımdır. Ömər xan hücuma hazırlanmalıdır. Xanlığı əlindən alınmış Ağası xana kömək verməliyik Şamaxı xanı Məmmədhəsənin üstünə getsin; bilirsən ki, Fətəli xanın qızı Məmmədhəsənin oğlundadır, qohumluq vasitəsilə Fətəli xan Şirvanı idarə edir. Şəki xanı Hacı Əbdilqədir də dinc durmayır, o da Fətəli xanla əlbirdir. Buna qarşı da bir çarə tapmalı... Bu tədbirlər görülməsə, başımızı salamat saxlaya bilməyəcəyik.
 
@@ -790,11 +790,11 @@ Vaqif gülümsündü:
 
 Zor və hiylə! – gərdişi-dövranın bünövrəsi zor və hiylədə yoğrulmuşdur.
 
-Insafa sığmasa da, belədir! Hacı Əbdülqədirin öhdəsindən yenə yazıq Hüseyn xan Müştağın oğlu Məmmədhəsən xan gələ bilər.
+İnsafa sığmasa da, belədir! Hacı Əbdülqədirin öhdəsindən yenə yazıq Hüseyn xan Müştağın oğlu Məmmədhəsən xan gələ bilər.
 
 O vaxtdan bəri burada boş bekar gəzir. Sabah əmr elə, getsin Car tərəfdə qoşun tədarükünə düşsün.
 
-Vaqifin təklifi xanın xoşuna gəldi. Hacı Əbdilqədir xan Dardoqqazda qoşun toplarkən Şəki hökmdarı Hüseyn xan Müştaq oğlu Məmmədhəsən xanı Əbdilqədirin yanına göndərib, barışıq təklif etmişdi, o da qardaşı nəvəsi olan Məmmədhəsən xanı tutub, qolubağlı olaraq Şişəyə göndərmişdi ki, İbrahim xan onu tələf etsin. O vaxt Vaqifin məsləhətilə Məmmədhəsən xan öldürülmədi və Əbdilqədir xanı razı buraxmaq üçün Məmmədhəsən xanın köynəyi qana bulaşdırılıb, ona göndərilmişdi. Indi Vaqif vaxtilə sağ qalmasına səbəb olduğu Məmmədhəsən xandan istifadə etmək istəyirdi.
+Vaqifin təklifi xanın xoşuna gəldi. Hacı Əbdilqədir xan Dardoqqazda qoşun toplarkən Şəki hökmdarı Hüseyn xan Müştaq oğlu Məmmədhəsən xanı Əbdilqədirin yanına göndərib, barışıq təklif etmişdi, o da qardaşı nəvəsi olan Məmmədhəsən xanı tutub, qolubağlı olaraq Şişəyə göndərmişdi ki, İbrahim xan onu tələf etsin. O vaxt Vaqifin məsləhətilə Məmmədhəsən xan öldürülmədi və Əbdilqədir xanı razı buraxmaq üçün Məmmədhəsən xanın köynəyi qana bulaşdırılıb, ona göndərilmişdi. İndi Vaqif vaxtilə sağ qalmasına səbəb olduğu Məmmədhəsən xandan istifadə etmək istəyirdi.
 
 Müşavirə qürubdan bir-iki saat keçənə qədər davam etdi, Vaqif ilə Mirzə Əliməmməd xandan ayrıldılar. Xan buxarının kənarında tək qalaraq, yenə maşanı əlinə alıb, ocağı qurdalamağa başladı. Qaravaş yavaş addımlarla ona yanaşıb:
 
@@ -816,7 +816,7 @@ Qaravaş təzim etdi:
 
 Mən bu günə qalmışam? Mən Pənah xanın oğlu, Ərğun xan övladı?..
 
-Bütün Azərbaycan xanları mənim məsləhətimlə iş görsün, mən kafirə boyun əyim, qul olum? Fətəli qancıq, elə düşmənçilik! Qalsın sənnən mənimki... Əbdilqədir qoduq da ayaq qaldırır. Bunlar hamısı o dönük İraklinin işidir. Yedin Irəvandan və Gəncədən gələn tümənləri!..
+Bütün Azərbaycan xanları mənim məsləhətimlə iş görsün, mən kafirə boyun əyim, qul olum? Fətəli qancıq, elə düşmənçilik! Qalsın sənnən mənimki... Əbdilqədir qoduq da ayaq qaldırır. Bunlar hamısı o dönük İraklinin işidir. Yedin İrəvandan və Gəncədən gələn tümənləri!..
 
 Bu odun nə yaxşı yanır... Dəmirqaranın yaxşı közü olur. Bu yemişan da elə tüstü verir – nə istisi var, nə odu. Ah neyləyim, əlimdə imkan ola, Qurbanın külünü göyə sovuraram. Şəkinin yerində arpa əkdirərəm.
 
@@ -1020,7 +1020,7 @@ Mirzə Əliməmməd heyrətlə:
 
 Vaqif zarafatla:
 
-– Yəni İraklinin hərəkətindən də ağ oldu? Deyir öz işimi düzəldərəm, sizi də gözdən salaram. Bu da iyirmi illik dostluğun nəticəsi! İbrahim xan ona nə köməklər eləmədi?! Indi deyir, Qalanın qapısını aç, uruslar girsin, erməni məliklərini başınıza ağa tiksin...
+– Yəni İraklinin hərəkətindən də ağ oldu? Deyir öz işimi düzəldərəm, sizi də gözdən salaram. Bu da iyirmi illik dostluğun nəticəsi! İbrahim xan ona nə köməklər eləmədi?! İndi deyir, Qalanın qapısını aç, uruslar girsin, erməni məliklərini başınıza ağa tiksin...
 
 Mirzə Əliməmməd əlini buxarıda qızdıraraq:
 
@@ -1040,7 +1040,7 @@ Mirzə Əliməmməd:
 
 – Şərtlərimizi qəbul etməsələr, – dedi, – nə itiririk?
 
-– Heç nə! Biz məsələni uzatmalıyıq, görək bu işlərin axırı necə olur. Urusların gəlməsi bütün Iran və Osmanlı məmləkətini vəlvələyə salmışdır. Görmürsən, Süleyman Paşa nə yazır, deyir: “Urusun Tiflisə gəlməsi bir oddur ki, sizi də, bizi də yandıracaq”...
+– Heç nə! Biz məsələni uzatmalıyıq, görək bu işlərin axırı necə olur. Urusların gəlməsi bütün İran və Osmanlı məmləkətini vəlvələyə salmışdır. Görmürsən, Süleyman Paşa nə yazır, deyir: “Urusun Tiflisə gəlməsi bir oddur ki, sizi də, bizi də yandıracaq”...
 
 Vaqif sözlərini kəsib, güldü. Mirzə Əliməmməd heyrətlə ona baxaraq dedi:
 
@@ -1310,7 +1310,7 @@ Günorta əzanı verilməyə başladıqda, Tellinin süfrəsi salınmışdı, ç
 
 – Allahqulu! – deyə içini çəkdi.
 
-Pərizadın əri idi: neçə aydan bəri itib-batmışdı. Allahqulu uşaqlarını bağrına basıb ağladı. Sevinc yaşlarından sonra Allahqulunu həyətə aparıb, əl-üzünü yudurdub gətirdilər. Indi hamı süfrə başında oturub, şad bir halda yemək yeyirdi. Kazım kişi də arvadı ilə gəlib, çıxdı.
+Pərizadın əri idi: neçə aydan bəri itib-batmışdı. Allahqulu uşaqlarını bağrına basıb ağladı. Sevinc yaşlarından sonra Allahqulunu həyətə aparıb, əl-üzünü yudurdub gətirdilər. İndi hamı süfrə başında oturub, şad bir halda yemək yeyirdi. Kazım kişi də arvadı ilə gəlib, çıxdı.
 
 O, Allahqulunu görcək:
 
@@ -1340,7 +1340,7 @@ Ev də aldım. Əlimdəki pullara da bir az şey-mey alıb, bir karvana qoşuldu
 
 Allahqulu piyaləni dodaqlarına yapışdırıb, bir qurtum aldı, həyəcan keçirən bir adam kimi, bir az düşünüb, sözlərinə davam etdi:
 
-– Köpək uşaqları yaman şeylər imişlər: karvanı gülləyə basıb, qırdıqlarını qırıb, qırmadıqlarının da qollarını bağlayıb, qabaqlarına qatdılar. Karvanı da apardılar. Gəlib bir yerə çatdıq, alış-verişçilər həndəvərimizi aldı. Bizi bir tacir satın alıb apardı. Hamımızı bir daxmaya doldurub, qabağımıza da bir parça çörəklə su qoydular. O biri gün bizə atlılar qoşub, hara isə apardılar. Iki gün yol getdik. Bir də bir dəstə köçəri qabağımızı kəsdi, atışma düşdü. Gördük ara qarışıb, məzhəb itib, bir-birimizin qolunu açıb, “tu qara dabanımıza” deyib əkildik.
+– Köpək uşaqları yaman şeylər imişlər: karvanı gülləyə basıb, qırdıqlarını qırıb, qırmadıqlarının da qollarını bağlayıb, qabaqlarına qatdılar. Karvanı da apardılar. Gəlib bir yerə çatdıq, alış-verişçilər həndəvərimizi aldı. Bizi bir tacir satın alıb apardı. Hamımızı bir daxmaya doldurub, qabağımıza da bir parça çörəklə su qoydular. O biri gün bizə atlılar qoşub, hara isə apardılar. İki gün yol getdik. Bir də bir dəstə köçəri qabağımızı kəsdi, atışma düşdü. Gördük ara qarışıb, məzhəb itib, bir-birimizin qolunu açıb, “tu qara dabanımıza” deyib əkildik.
 
 Sonra bildim ki, bizi Rum torpağına aparırmışlar. Məxləs, bir neçə gün dağıdaşı ac-susuz dolanıb, bir düzə çıxdım. Gördüm köç gedir, dedim nə olur-olsun onların yanına gedəcəyəm. Getdim, demə bunlar da Qazaxdan Qarabağa köçürlər. Allah onlara kömək eləsin, onların kölgəsində gəlib çıxdım...
 
@@ -1356,7 +1356,7 @@ Allahqulu məyus bir halda:
 
 – Əh, Allah kəssin onların işini! Bir az qoşun gətiriblər, o da Tiflisdən çölə çıxmaq istəmir. Bir tərəfdən ləzgilər, o biri tərəfdən də Süleyman paşanın adamları Açıqbaşı dağıdırlar. It yiyəsini tanımır.
 
-Mən ordan çıxanda, dedilər ki, Ömər xan on beş min qoşunla Alazan çayını keçib. Tiflis camaatı qorxusundan tir-tir əsirdi. Valinin işi həmişə Qazax- Şəmşəddin elindən aşırdı. Indi onlar da qoşuna adam vermir, çox bərkə düşəndə, köçüb buralara gəlirlər... Məxləs, usta Kazım, dünya yaman qarışıb, tanrıya pənah!
+Mən ordan çıxanda, dedilər ki, Ömər xan on beş min qoşunla Alazan çayını keçib. Tiflis camaatı qorxusundan tir-tir əsirdi. Valinin işi həmişə Qazax- Şəmşəddin elindən aşırdı. İndi onlar da qoşuna adam vermir, çox bərkə düşəndə, köçüb buralara gəlirlər... Məxləs, usta Kazım, dünya yaman qarışıb, tanrıya pənah!
 
 Allahqulu piyalədəki quluncan çayını başına çəkib, yanıqlı bir halda piyaləni Telliyə uzatdı:
 
@@ -1511,7 +1511,7 @@ Mirzə Əliməmməd zoğalı çuxasının qolunu çiynindən arxaya atıb, ehtiy
 
 Vaqif gülümsədi:
 
-– Yaxşı, a mirzə, – “mirzə” sözünü Vaqif istehza ilə dedi: – Fətəli xanı yıxıb, rahat olmaq üçün Məmmədhəsən xanı Cara göndərdik, qoşun yığdı, Hacı Əbdilqədiri öldürüb, Şəkini aldı; Ağası xana kömək elədik, yenə Şirvana yiyələndi. Indi Şəkidən və Şirvandan gələn qoşun Fətəli xanı boğduğu bir zaman biz dönüb, Fətəlinin hiyləsinə allanırıq... – Vaqif mirzə Əliməmmədi bir az da diqqətlə süzüb, gülümsədi:
+– Yaxşı, a mirzə, – “mirzə” sözünü Vaqif istehza ilə dedi: – Fətəli xanı yıxıb, rahat olmaq üçün Məmmədhəsən xanı Cara göndərdik, qoşun yığdı, Hacı Əbdilqədiri öldürüb, Şəkini aldı; Ağası xana kömək elədik, yenə Şirvana yiyələndi. İndi Şəkidən və Şirvandan gələn qoşun Fətəli xanı boğduğu bir zaman biz dönüb, Fətəlinin hiyləsinə allanırıq... – Vaqif mirzə Əliməmmədi bir az da diqqətlə süzüb, gülümsədi:
 
 – Fətəli xan bizim köməyimizlə Ağası xanı və Məmmədhəsən xanı basar, sonra da... dönər bizə tərəf.
 
@@ -1545,7 +1545,7 @@ Vaqif ciddi bir səslə soruşdu:
 
 – İrakli elə bilirdi, urusa daldalanıb, bizi özünə rəiyyət edəcək.
 
-Sevdası tutmadı. Iravan da əlindən çıxdı. Indi oralarda da işlər başqa cürdür. Xoylu Əhməd xana Osmanlı padşahı sərəskərlik verib, mən də Əhməd xana qoşun göndərdim, Təbrizi alıb, Hidayət xanı əsir elədi...
+Sevdası tutmadı. İravan da əlindən çıxdı. İndi oralarda da işlər başqa cürdür. Xoylu Əhməd xana Osmanlı padşahı sərəskərlik verib, mən də Əhməd xana qoşun göndərdim, Təbrizi alıb, Hidayət xanı əsir elədi...
 
 Məclis sakit olub, məmnun bir halda yeməyə dalmış, ağız marçıltısından başqa bir şey eşidilmirdi. Vaqif plovu bitirib, dovğaya keçmişdi.
 
@@ -1661,7 +1661,7 @@ Bu faciəli xəbər dostları fikrə daldırdı. Bir az sonra Vidadi üzündə i
 
 Vidadi İran işləri ilə maraqlandı:
 
-– A Pənah, – dedi, – Irandan nə xəbər var? Elə vuruşmadır, deyilmi? Müsəlman qanı tökülür...
+– A Pənah, – dedi, – İrandan nə xəbər var? Elə vuruşmadır, deyilmi? Müsəlman qanı tökülür...
 
 Vidadi son cümləsini böyük bir iztirabla deyə bildi. Vaqif də eyni iztirabı duyaraq:
 
@@ -1669,7 +1669,7 @@ Vidadi son cümləsini böyük bir iztirabla deyə bildi. Vaqif də eyni iztirab
 
 Ağaməmməd xan da Tehranda, öz Qacar elinin yaxınlığındadır.
 
-Qardaşı Cəfərqulu xanı basıb, Astrabaddan qaçırtdı. İndi Quba xanı Fətəlinin yanındadır, urusun qanadının altına girmək istəyir. Deyirlər, Isfahana Ingilis çoxlu top-topxana göndərib... Xülasə, Molla Nəsrəddin demişkən, ölkə qarış-bulaşır.
+Qardaşı Cəfərqulu xanı basıb, Astrabaddan qaçırtdı. İndi Quba xanı Fətəlinin yanındadır, urusun qanadının altına girmək istəyir. Deyirlər, İsfahana İngilis çoxlu top-topxana göndərib... Xülasə, Molla Nəsrəddin demişkən, ölkə qarış-bulaşır.
 
 Vidadi heyrətlə dinləyib, dedi:
 
@@ -1888,7 +1888,7 @@ Nazlı bürcə baxıb heyrətlə:
 
 Ağabəyim çəkilib, ağacların arxasında daldalandı:
 
-– Dayə – dedi, – mən görəndə xırda idi. Indi lap dəyişilib.
+– Dayə – dedi, – mən görəndə xırda idi. İndi lap dəyişilib.
 
 – Bəs nə! Anasını öldürəndən bəri xanın gözünə görünə bilmirdi.
 
@@ -1936,7 +1936,7 @@ Mirzə Əliməmməd:
 
 Eşikağası cəld onun sözünü kəsdi:
 
-– Başından böyük qələt eləmişdi, cəzasını çəkdi. Yox, indi işlər başqa cürdür. Indi Hürü Peykər xanımı xanın yanına minnətçi salıb.
+– Başından böyük qələt eləmişdi, cəzasını çəkdi. Yox, indi işlər başqa cürdür. İndi Hürü Peykər xanımı xanın yanına minnətçi salıb.
 
 – Eşikağası susdu, sifətinə bir qürur gəldi: – Fətəli xanın büsatı, maşallah, özgədir: bu il Ərdəbili aldı, bütün Şahsevən xanları ona tabe oldu.
 

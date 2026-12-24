@@ -43,7 +43,7 @@ Olmusan mərhəmi-sərvi-çəməni-cahü cəlal.
 O vəfa Misrinə Yusif və səfa əhlinə fəxr,
 Asəfi-pakgühər, sərvəri-pakizəxisal.
 
-Indi çatmış elə bir dəm ki, o aliqədrə,
+İndi çatmış elə bir dəm ki, o aliqədrə,
 Lütfilə söylərsən ki, necədir məndəki hal.
 
 Yazasan gizli qalan sirrimi bir ağ kağıza,
@@ -55,7 +55,7 @@ Necə idi fələyin zülmlərindən əhval.
 Dilbərin zülfü əlimdəydi, könül məcnundu,
 Nəş’eyi-cam ilə başımda dolu zövqi-vüsal.
 
-Indi gör surəti-halım necə bərbad olmuş,
+İndi gör surəti-halım necə bərbad olmuş,
 Tutmuş ayinəmi bir qəm tozu, bir gərdi-zəval.
 Qaldım avarə bu səhradə, kimə üz tutaraq,
 Qəlbimin dərdin açım ki, dilim olmuşdur lal.

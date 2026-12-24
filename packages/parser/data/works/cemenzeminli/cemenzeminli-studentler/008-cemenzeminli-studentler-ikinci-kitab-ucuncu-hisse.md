@@ -13,7 +13,7 @@ status: DRAFT
 ---
 **1**
 
-Ternopola doğru yürüyən tren başdan-başa siyasi münaqişəyə qapılmışdı. Birinci sinifdən tutmuş üçüncü sinfə qədər – hər kəs qruplara ayrılıb, bəhs etmədə idi. Leninin nitqləri, “Pravda”nın məqalələri, bolşevik təbliğatı hər şeydən artıq beyinləri atəşləndirmişdi. Artıq müharibənin əvvəllərində süni olaraq coşdurulmuş vətən hissi sönmüşdü. Burjua qəzetlərinin təhrikinə baxmayaraq, “Son zəfərə qədər müharibə” şüarı da ölmüşdü. Kerenskinin cəbhədə hücuma keçilməsi əmri də əksəriyyət arasında təsir doğurmamışdı. Sülh və asayiş xəyallarda hökm sürən yeganə bir qüvvə idi. Inqilabdan razı olmayanlar üçün hələ vətən, boş da olsa bir məna ifadə edirdi. Bunlar müharibənin davamını, müttəfiqlər arasında imzalanan müahidələrə riayət edilməsini, zəif səslə də olsa, irəli sürürdülər. Komandan qismi isə olduqca bədbindi, ordunun hərbə müstəid olmasına inanmırdı.
+Ternopola doğru yürüyən tren başdan-başa siyasi münaqişəyə qapılmışdı. Birinci sinifdən tutmuş üçüncü sinfə qədər – hər kəs qruplara ayrılıb, bəhs etmədə idi. Leninin nitqləri, “Pravda”nın məqalələri, bolşevik təbliğatı hər şeydən artıq beyinləri atəşləndirmişdi. Artıq müharibənin əvvəllərində süni olaraq coşdurulmuş vətən hissi sönmüşdü. Burjua qəzetlərinin təhrikinə baxmayaraq, “Son zəfərə qədər müharibə” şüarı da ölmüşdü. Kerenskinin cəbhədə hücuma keçilməsi əmri də əksəriyyət arasında təsir doğurmamışdı. Sülh və asayiş xəyallarda hökm sürən yeganə bir qüvvə idi. İnqilabdan razı olmayanlar üçün hələ vətən, boş da olsa bir məna ifadə edirdi. Bunlar müharibənin davamını, müttəfiqlər arasında imzalanan müahidələrə riayət edilməsini, zəif səslə də olsa, irəli sürürdülər. Komandan qismi isə olduqca bədbindi, ordunun hərbə müstəid olmasına inanmırdı.
 
 Rüstəmbəylə birinci sinifdə əyləşən bir general deyirdi:
 
@@ -97,7 +97,7 @@ Rüstəmbəy böyük maraqla:
 
 Pleşşuk sevinclə:
 
-– Tez-tez...Indi iş adama yapışmır; hər kəsi mitinqdə, iclasda, kitabxanada, savad kursunda görərsiniz. Soldatlara dərs deyirlər. Onlara məruzə olur. Hamının gözlərini açmaq istəyirlər... Bilirsiniz, çar idarəsi və keşişlər xalqı qaranlıqda saxlamışdı, indi hürriyyətdir.
+– Tez-tez...İndi iş adama yapışmır; hər kəsi mitinqdə, iclasda, kitabxanada, savad kursunda görərsiniz. Soldatlara dərs deyirlər. Onlara məruzə olur. Hamının gözlərini açmaq istəyirlər... Bilirsiniz, çar idarəsi və keşişlər xalqı qaranlıqda saxlamışdı, indi hürriyyətdir.
 
 Brekin hamamın qapısında dayanması Pleşşukun sözlərini yarımçıq buraxdı. Rüstəmbəy camaşırını götürüb, zemstvo təşkilatı tərəfindən taxtadan yapılmış hamama getdi.
 
@@ -185,7 +185,7 @@ Rüstəmbəy:
 
 Mühəndis onun sözlərini eşitmirmiş kimi, donuq bir halda üzünə baxıb, cavab vermirdi. Rüstəmbəy təkrar ricada bulundu. Bir neçə saniyəlik sükutdan sonra mühəndisin rəngsiz dodaqları qımıldanmağa başladı:
 
-– Telefonu kəsmişlər, rabitəmiz qalmamışdır. Cəbhənin nərədə yarıldığını bilmirik... Istərsiniz çəkilin... Köçün! – deyə zəif səslə əlavə edib, Rüstəmbəyə əl vermədən ayrılıb getdi.
+– Telefonu kəsmişlər, rabitəmiz qalmamışdır. Cəbhənin nərədə yarıldığını bilmirik... İstərsiniz çəkilin... Köçün! – deyə zəif səslə əlavə edib, Rüstəmbəyə əl vermədən ayrılıb getdi.
 
 Rüstəmbəy qazalağı sabiq idarəsinə sürüb, Vanya ilə görüşdü:
 
@@ -243,7 +243,7 @@ Rüstəmbəy üzünü cəld yuyub:
 
 – Voronov, tövləyə get, söylə hazır olsunlar. Nataşa, südlə çörək! – deyə əmr verdi.
 
-Bir neçə dəqiqə sonra Rüstəmbəy Vanya və başqa əməkdaşlarla yemək otağına girdikdə, orada baş örtüləri qırmızı xaçlı iki qıza rast gəldi. Bunlar gecə yoldan qayıdanlardan imiş, tanış oldular. Qızların biri uzunboylu, qara kirpikli, buğdayı sifət; o biri isə ortaboylu, dolğun vücud, sarışındı. Iki qızın bir-biri ilə danışığından ucaboylunun adı
+Bir neçə dəqiqə sonra Rüstəmbəy Vanya və başqa əməkdaşlarla yemək otağına girdikdə, orada baş örtüləri qırmızı xaçlı iki qıza rast gəldi. Bunlar gecə yoldan qayıdanlardan imiş, tanış oldular. Qızların biri uzunboylu, qara kirpikli, buğdayı sifət; o biri isə ortaboylu, dolğun vücud, sarışındı. İki qızın bir-biri ilə danışığından ucaboylunun adı
 
 Musya olduğu bəlli oldu. Nədənsə bu ad Rüstəmbəyə çox xoş gəldi. Nataşa yemək verdi. Hər kəs iştaha ilə yeyərkən qızlar çəkinirdi. Rüstəmbəy yağ və çörək götürüb, onlara təklif etdi və Musyaya ayrıca bir iltifat göstərməsi hər kəsin nəzərini cəlb etdi.
 
@@ -293,7 +293,7 @@ Asudəliyə çıxaraq, Rüstəmbəy qazalağının sürətini azaltdı və xoş 
 
 Musya Rüstəmbəyin sözlərindən son dərəcə məmnun olaraq gülümsədi və sağ yanağında lətif çökək zühur etdi.
 
-Bir də, son araba karvandan qırılıb geridə qalmış – deyə xəbər gəldi. Rüstəmbəy, Vanya, Boris və bir neçə işçi piyada olaraq, xəndəklə yuxarı diklənməyə başladılar. Arabaya toxunulub, bir təkəri xəndəyə düşmüşdü. Boris üst tərəfə keçib yolla gələnləri qamçı ilə durdurmağa çalışdı. Şoseyə çaxnaşıq düşdü. Bir soldat arabasının qəflətən dayanması qəzaya səbəb oldu, arxadakı avtobus arabaya çarpıb onu xəndəyə sürüklədi. Boris özünü xəndəyin o biri tərəfindəki bostana atıb canını qurtardı. Bununla məsələ bitmədi, avtobus inersiyaya tabe olaraq, bir təkəri xəndəkdə olan arabanı da aşırdı. Atlar yıxılıb çapalamağa başladı. Hər tərəfdən söyüş və bağırtı qopdu. Vanya ilə Boris köməyə qoşdu. Arxadan Rüstəmbəy gəldi. Cəld atları açıb, bostana keçirdilər. Işçilər qənd və un kisələrini daşımağa başladılar. Nəhayət, oxu sınmış arabanı da böyük zəhmətlə sağ yola çıxara bildilər.
+Bir də, son araba karvandan qırılıb geridə qalmış – deyə xəbər gəldi. Rüstəmbəy, Vanya, Boris və bir neçə işçi piyada olaraq, xəndəklə yuxarı diklənməyə başladılar. Arabaya toxunulub, bir təkəri xəndəyə düşmüşdü. Boris üst tərəfə keçib yolla gələnləri qamçı ilə durdurmağa çalışdı. Şoseyə çaxnaşıq düşdü. Bir soldat arabasının qəflətən dayanması qəzaya səbəb oldu, arxadakı avtobus arabaya çarpıb onu xəndəyə sürüklədi. Boris özünü xəndəyin o biri tərəfindəki bostana atıb canını qurtardı. Bununla məsələ bitmədi, avtobus inersiyaya tabe olaraq, bir təkəri xəndəkdə olan arabanı da aşırdı. Atlar yıxılıb çapalamağa başladı. Hər tərəfdən söyüş və bağırtı qopdu. Vanya ilə Boris köməyə qoşdu. Arxadan Rüstəmbəy gəldi. Cəld atları açıb, bostana keçirdilər. İşçilər qənd və un kisələrini daşımağa başladılar. Nəhayət, oxu sınmış arabanı da böyük zəhmətlə sağ yola çıxara bildilər.
 
 Bu hadisə qadınlar üçün bir əyləncə oldu: hamı iki yolun ayrıcına toplanıb uzaqdan seyr edirdi. İşlərini müvəffəqiyyətlə bitirib geri dönən kişiləri qəhrəmanları qarşılayan kimi qarşıladılar. Rüstəmbəy Musyanın qoluna girib qazalağa mindi. Oxu sınmış arabanı və atları arxa tərəfə bağlayıb, yola düşdülər.
 
@@ -441,7 +441,7 @@ Boris gitaranı kökləyib çaldı. Vanya da şərqi söylədi.
 
 **11**
 
-Gənc əməkdaşlar məclisin axırına qədər davam edə bilməyib, birbir cərgədən çıxdılar. Bunların bəzisinin qolundan və qıçından yapışıb, otun üzərinə uzandırdılar. Içkidən özlərini qaib etmişdilər. Böyüklərdən Boris, Kasparyan və Zinadan başqa kimsə qalmadı. Zina da içmişdi: lakin mətin və nəşəli idi. Rüstəmbəy:
+Gənc əməkdaşlar məclisin axırına qədər davam edə bilməyib, birbir cərgədən çıxdılar. Bunların bəzisinin qolundan və qıçından yapışıb, otun üzərinə uzandırdılar. İçkidən özlərini qaib etmişdilər. Böyüklərdən Boris, Kasparyan və Zinadan başqa kimsə qalmadı. Zina da içmişdi: lakin mətin və nəşəli idi. Rüstəmbəy:
 
 – Məclisin sonunu Venusun pərəstişi ilə bitirəlim, – deyə təklif etdi. Qalxdılar, çiçəklər dərib, eşq ilahəsinin saçlarını, gərdənini və sinəsini bəzədilər. Sonra bir qız, bir oğlan əl-ələ tutaraq Venusun önündə diz çökdülər və sitayiş edər kimi baş əyib, bir-biri ilə öpüşdülər.
 
@@ -701,7 +701,7 @@ Ev sahibi söyləyəcəklərinin haqlı olduğunu duydurar bir tərzlə:
 
 Vanya bir az sərt:
 
-– Mujik acdır, mujik torpaqsızdır, mujik qazanır, ağalar yeyir – bu düzdürmü?.. Mujik onu əzən qanunu tapdalamağa haqlıdır; işçi onu boğan qanunu ləğv etməyə haqlıdır. Inqilabın tələbi budur!
+– Mujik acdır, mujik torpaqsızdır, mujik qazanır, ağalar yeyir – bu düzdürmü?.. Mujik onu əzən qanunu tapdalamağa haqlıdır; işçi onu boğan qanunu ləğv etməyə haqlıdır. İnqilabın tələbi budur!
 
 Ev sahibi qarşısındakının hansı məsləkə mənsub olduğunu duyaraq, bir az cəsarətsiz:
 
@@ -981,7 +981,7 @@ Rüstəmbəyə bu mövzu o qədər xoş gəldi ki, bu sahədə mülahizələr y�
 
 Gənc olduğumu idrak edən dəqiqələr özümü kainatın hakimi zənn edirəm...İnsan özünün baqi olmadığına inanarmı? Gündə yüz minlərlə ölülər belə görsəm, öləcəyimə qane ola bilmirəm. İnsan təbiəti tühaf bir zehniyyətə malikdir...
 
-Musya Rüstəmbəyin məntiqi, aydın və nikbin sözlərini dərin bir eşqlə dinləyirdi. Ikinci zəng vuruldu. Haman ikisi də hazır bir vəziyyət aldı. Rüstəmbəy sağ əlini irəli uzatmaq istəyirdi, Musya sıçrayıb onun boynunu qucaqladı və dodaqlarından öpdü. Sonra günah işləmiş kimi qaçıb vaqona çıxdı. Olesya içəri girər-girməz pəncərədə göründü.
+Musya Rüstəmbəyin məntiqi, aydın və nikbin sözlərini dərin bir eşqlə dinləyirdi. İkinci zəng vuruldu. Haman ikisi də hazır bir vəziyyət aldı. Rüstəmbəy sağ əlini irəli uzatmaq istəyirdi, Musya sıçrayıb onun boynunu qucaqladı və dodaqlarından öpdü. Sonra günah işləmiş kimi qaçıb vaqona çıxdı. Olesya içəri girər-girməz pəncərədə göründü.
 
 Musya isə bir az ləngidi. Üçüncü zəng vurulana yaxın başını pəncərədən çıxardı, gözləri yaşlı idi. Tez-tez çəkilir, arxada ağ dəsmalı ilə gözlərini silirdi.
 
@@ -1017,7 +1017,7 @@ Bu ehtiyac bilxassə bizdə çoxdur... Sonra Qafqaz xalqları arasında saziş y
 
 Kasparyan fikrə dalaraq:
 
-– Işlər elə dolaşdı ki, – dedi, – çıxacaq yolu belə görmürəm. İndi Türkiyə cəbhəsində də belə bir iş olsa, kim bilir, bədbəxt erməni milləti nələr çəkəcək? Halbuki nələrə ümid edirdik!..
+– İşlər elə dolaşdı ki, – dedi, – çıxacaq yolu belə görmürəm. İndi Türkiyə cəbhəsində də belə bir iş olsa, kim bilir, bədbəxt erməni milləti nələr çəkəcək? Halbuki nələrə ümid edirdik!..
 
 Rüstəmbəy səmimi bir səslə:
 

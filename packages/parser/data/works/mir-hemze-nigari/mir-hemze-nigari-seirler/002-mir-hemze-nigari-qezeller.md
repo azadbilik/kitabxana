@@ -76,7 +76,7 @@ Sığmaz buna lazım ey birader
 Vasf-ı Qarabağa özge defder
 
 Mevla vere ömrü bir zamanı
-Islam ile bir də görek anı
+İslam ile bir də görek anı
 
 Öp hakini feth et kelamı
 Toprağına bizden et selamı

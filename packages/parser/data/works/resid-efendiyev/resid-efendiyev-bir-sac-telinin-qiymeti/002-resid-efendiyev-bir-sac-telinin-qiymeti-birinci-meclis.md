@@ -40,7 +40,7 @@ Ona nə olubdur?
 
 **Şəfiqə**
 
-A Gözəl xala, dədəm qızdırmanın içində bir aydır yatır, başımız çıxmır. Pulumuz yox həkim gətirək, dərman alaq, yağıldan-yavandan bir şey bİŞirək yesin, sağalsın, ayağa dursun, bir kəsbə-zada getsin.
+A Gözəl xala, dədəm qızdırmanın içində bir aydır yatır, başımız çıxmır. Pulumuz yox həkim gətirək, dərman alaq, yağıldan-yavandan bir şey bişirək yesin, sağalsın, ayağa dursun, bir kəsbə-zada getsin.
 
 **Gözəl qarı**
 

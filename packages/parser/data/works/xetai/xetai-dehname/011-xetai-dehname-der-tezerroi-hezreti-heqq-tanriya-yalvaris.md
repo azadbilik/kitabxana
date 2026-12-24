@@ -15,7 +15,7 @@ status: DRAFT
 Dedim ki, əya kərimi-biçun,
 Qoyma məni sən bu halə məğbun.
 Bu eşqə məni düçar qıldın,
-Işimni fəğanü zar qıldın.
+İşimni fəğanü zar qıldın.
 Bu mur gəzərdi binəva tək,
 Eşq ağzına saldın əjdəha tək.
 Lütf eylə məni-fəqirə bari,

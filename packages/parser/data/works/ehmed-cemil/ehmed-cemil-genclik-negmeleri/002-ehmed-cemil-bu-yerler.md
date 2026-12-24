@@ -71,7 +71,7 @@ Onu öz qoynuna çəkə bilməmiş,
 Şahlar hüzurunda o əyilməmiş!
 Yoxsul daxmasına sığınıb qış, yaz,
 Demiş: «Şer, sənət pula satılmaz!»
-O vermİŞ könlünü vətənə, yurda,
+O vermiş könlünü vətənə, yurda,
 Sadə bir güzəran keçirmiş burda.
 
 Ey könül, gördüyün bu yer, bu diyar,

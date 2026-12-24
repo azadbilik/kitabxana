@@ -73,7 +73,7 @@ Ki, hər ildə iki-üç gün əməlim bərpadır.
 Sərvərim, xəstə Füzulini əzir dərdü ələm,
 Qəm kimi səndən uzaqdır o da, bil, rüsvadır.
 Can atır məclisinə çünki bilir, hər nəfəsin
-Qəlbinin dərdinə misli-nəfəsi-Isadır.
+Qəlbinin dərdinə misli-nəfəsi-İsadır.
 
 Var ümidim ki, cahan gülşənini süsləməyə,
 Ta ki, bu sünbülü nəsrinü səmən zibadır,

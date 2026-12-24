@@ -18,7 +18,7 @@ status: DRAFT
 
 **Sadıqbəy**. Nə xəbər olacaq?! Abdulla xan xanlıq qoruqda çadırlarını qurub əyləşib. Xanlığın hər yerindən də ona kömək gəlməkdədir.
 
-**Pərvizxan**. Mənim öz camaatım mənim üzümə ağ olub, düşmənimə kömək verir. Heydərxanlı atlıları gərək bu gün özlərini buraya yetirələr. Oradan da bir xəbər yoxdur. Mirzə İsmayıl, bilmirəm, hansı cəhənnəmə gedibdir. Budur, bir həftədir ondan kağız yoxdur. Hətta Abdulla xanın mənim üstümə yerimək xəbərini eşidən tək Mirzə Ismayılın üstünə çapar göndərmişəm. O da İndiyədək qayıtmayıb. Nə qədər fikir edirəmsə, bir şey anlaya bilmirəm. Çıx əmr ver, təzədən Heydərxanlıya bir çapar göndərsinlər. Bəlkə Abdulla xanla bizim danışığımız qurtarınca atlılar özlərini yetirələr.
+**Pərvizxan**. Mənim öz camaatım mənim üzümə ağ olub, düşmənimə kömək verir. Heydərxanlı atlıları gərək bu gün özlərini buraya yetirələr. Oradan da bir xəbər yoxdur. Mirzə İsmayıl, bilmirəm, hansı cəhənnəmə gedibdir. Budur, bir həftədir ondan kağız yoxdur. Hətta Abdulla xanın mənim üstümə yerimək xəbərini eşidən tək Mirzə İsmayılın üstünə çapar göndərmişəm. O da İndiyədək qayıtmayıb. Nə qədər fikir edirəmsə, bir şey anlaya bilmirəm. Çıx əmr ver, təzədən Heydərxanlıya bir çapar göndərsinlər. Bəlkə Abdulla xanla bizim danışığımız qurtarınca atlılar özlərini yetirələr.
 
 **Sadıqbəy**. Xan, Heydərxanlıya çapar göndərməyin faydası yoxdur, göndərsək də gedib gəlməyəcək.
 

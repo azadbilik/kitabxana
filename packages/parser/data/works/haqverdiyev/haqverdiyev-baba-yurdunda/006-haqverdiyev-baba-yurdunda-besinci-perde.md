@@ -66,9 +66,9 @@ status: DRAFT
 
 **İskəndərzadə**. Ərinin adın nədir?
 
-**Qadın**. Onu görüm adı batsın. Ramazan Ilyas oğlu.
+**Qadın**. Onu görüm adı batsın. Ramazan İlyas oğlu.
 
-**İskəndərzadə** (katibə). Yoldaş Mirzə Səməd, Çuxurkənd komitəsinə bir əmr yaz, sabah Ramazan Ilyas oğlunu buraya göndərsinlər. (Qadına) Məgər sənin ərinin gözləri kordur? O demirmi ki, mən bu balaca uşağı hara verirəm? Bundan nə arvad olacaqdır?
+**İskəndərzadə** (katibə). Yoldaş Mirzə Səməd, Çuxurkənd komitəsinə bir əmr yaz, sabah Ramazan İlyas oğlunu buraya göndərsinlər. (Qadına) Məgər sənin ərinin gözləri kordur? O demirmi ki, mən bu balaca uşağı hara verirəm? Bundan nə arvad olacaqdır?
 
 **Qadın**. Qurbanın olum, elə mənim də dediyim odur. Mən deyib, mən eşidirəm. Deyir qırxdır, biri əksik deyil. Deyir şəriətə baxsan, gərək qızı doqquz yaşında ərə verəsən. Bu qızın yaşı, deyir, az qalıb on bir olsun. Ərə verməsəm, məni cəhənnəm oduna yandırarlar.
 
@@ -118,7 +118,7 @@ Qoca. Ömrün uzun olsun. Sənə bu qoca canım Qurban. (Katibə) Mirzə, kağı
 
 **İskəndərzadə** (yazır). Di get, xatircəm ol. (Katibə) Mirzə Səməd, mirab gəlibdirmi?
 
-**Mirzə Səməd** (yazır). Bəli, gəlibdir. Iki nəfər çağırdığımız kəndlilər də gəliblər.
+**Mirzə Səməd** (yazır). Bəli, gəlibdir. İki nəfər çağırdığımız kəndlilər də gəliblər.
 
 **İskəndərzadə** (qapıdakı milis nəfərinə). Çıx, mirabı da, onunla bir yerdə çağırılan kəndliləri də buraya gətir. (Milisioner çıxır. Şikayətçiyə) Sən, yoldaş, dayanma, get evinə.
 

@@ -40,5 +40,5 @@ Bu hüsnə aşiq olmayanın adı oldu həcər.
 Qələndər ilə təcrid, fəna – üçü birdir,
 Nə qəm, bu üçünə aləm olursa zirü zəbər.
 
-Irişdi mö’cüzü həqqin Nəsimiyə çünkim,
+İrişdi mö’cüzü həqqin Nəsimiyə çünkim,
 Anın üçün ki, ana həq dedilər əhli-nəzər.

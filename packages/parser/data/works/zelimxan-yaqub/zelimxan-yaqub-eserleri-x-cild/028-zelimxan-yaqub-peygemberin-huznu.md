@@ -18,7 +18,7 @@ status: DRAFT
 dayanmazdın, yıxılardın”. Bu fikir böyük oğlu Qasimin
 vəfatı zamanı Peyğəmbərin dilindən səslənmişdir.
 (Saleh Suruç, “Peyğəmbərin həyatı”,
-Icild, səh.341)
+İcild, səh.341)
 
 Köməksiz qalanda
 . insan övladı

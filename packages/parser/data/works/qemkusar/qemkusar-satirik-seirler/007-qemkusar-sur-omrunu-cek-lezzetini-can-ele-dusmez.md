@@ -18,7 +18,7 @@ Heç bir belə gün, bir bele dovran ele düşmez.
 Yorğanını ört üstüne, get xomeyi-xabə,
 Dünyaya cəhət salma özün rəncü itabə,
 Bu cifə üçün kondini oxşatma kilabə,
-Fanİdi bu dünya, vəli, rizvan ələ düşməz.
+Fanidi bu dünya, vəli, rizvan ələ düşməz.
 
 Təşviş eləmə getsə hamı qovm qabağa,
 Sen yatgile, dincəl, ebəden durma ayağa,
@@ -61,7 +61,7 @@ Hər il boşasm arvadım, tazəsin alsın,
 Vicdanını seyr et, belə vicdan ələ düşməz.
 
 Menberdə oturt Mirzəli tek her pezevəngi,
-Vəzində desin mİn cürə əxbari-cəfəngi,
+Vəzində desin min cürə əxbari-cəfəngi,
 Qoy noql edə keyfiyyəti-sərbani-dəbəngi,
 Vallahi, bu cür mərdi-süxəndan ələ düşməz.
 
@@ -77,7 +77,7 @@ Min verməyə, yüz vermeye and içdilə bir-bir,
 
 Getsən qaçacaqlar,
 Tutsan danacaqlar,
-Müşkül dəxİ onlar
+Müşkül dəxi onlar
 Bir cem olacaqlar.
 Məscid də yanmçıq,
 Məktəb də yanmçıq

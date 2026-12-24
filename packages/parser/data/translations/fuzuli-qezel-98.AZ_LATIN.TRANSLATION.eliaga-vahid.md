@@ -15,7 +15,7 @@ Cismim içrə təkcə bu yüz zəxmi-bidərman deyil,
 Mən kimi yüz dağı var, kölgəm də biəfğan deyil.
 
 Qeyrdən göz örtərəm rüxsarin olmazsa, vəli
-Iynədir gözlərdəki kirpiklərim, müjgan deyil.
+İynədir gözlərdəki kirpiklərim, müjgan deyil.
 
 Bir ilan tək kömləyimdən bəs necə mən çıxmayım,
 Bir ilandır hər teli bu kömləyin, sapdan deyil.

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Ay həzərat, gəlin sizə söyləyim,
 Bu dünyanın xəyanatı çıxıbdı.
-Insaflar azalıb, mürvət gödəlib,
+İnsaflar azalıb, mürvət gödəlib,
 Qazıların mazarratı çıxıbdı.
 
 Əlimizi aparıbdı sərt ayaz,

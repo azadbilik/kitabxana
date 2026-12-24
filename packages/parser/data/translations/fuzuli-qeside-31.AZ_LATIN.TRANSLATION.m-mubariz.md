@@ -63,7 +63,7 @@ Müdam qəhrin edib cahili bəlayə düçar.
 Həmişə düşməninə feyzi-rahət oldu həram,
 Sənin yolunla gedənlər olub səadətə yar.
 
-Itaətindən o kəs ki, boyun qaçırdı sənin,
+İtaətindən o kəs ki, boyun qaçırdı sənin,
 Cəza verər ona qəhr ilə xaliqi-qəhhar.
 
 Ədalətindən olar bəhrəmənd o kəslər ki,

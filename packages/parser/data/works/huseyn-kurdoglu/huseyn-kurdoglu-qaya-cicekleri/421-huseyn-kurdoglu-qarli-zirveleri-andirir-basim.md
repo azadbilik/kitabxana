@@ -13,5 +13,5 @@ status: DRAFT
 ---
 Qarlı zirvələri andırır başım,
 Laçın çayları tək axır göz yaşım.
-Uzaq yaddaşımda bir at kİŞnədi,
+Uzaq yaddaşımda bir at kişnədi,
 Gördüm köhlən çapır on altı yaşım.

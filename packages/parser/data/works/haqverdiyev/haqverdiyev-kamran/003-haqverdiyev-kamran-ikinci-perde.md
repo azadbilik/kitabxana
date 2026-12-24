@@ -46,7 +46,7 @@ status: DRAFT
 
 **Kamran** (daxil olur). Əmi, Rusiya ticarət nümayəndəliyinin katibi sizi görmək istəyir.
 
-**Hacı Kamyab**. Buyursun, buyursun. O mənim həmişə əziz qonağımdır. (İkinci mirzəyə) Işinlə məşğul ol, kağızlara sonra baxarıq.
+**Hacı Kamyab**. Buyursun, buyursun. O mənim həmişə əziz qonağımdır. (İkinci mirzəyə) İşinlə məşğul ol, kağızlara sonra baxarıq.
 
 **Katib** (daxil olur). Salam.
 
@@ -80,9 +80,9 @@ status: DRAFT
 
 **Hacı Kamyab**. Doğrudur, biz Xudayar xan ilə danışıb qiymət kəsmişik.
 
-**Qocakəndli**. Ay Hacı, özün bir fikir elə, biz kasıb, ac məxluq. Hər batmanda bir qİran yarım bizim üçün böyük puldur. Sən gərək bizim ziyanımıza, nəinki ziyanımıza, evimizin yıxılmağına razı olmayasan.
+**Qocakəndli**. Ay Hacı, özün bir fikir elə, biz kasıb, ac məxluq. Hər batmanda bir qiran yarım bizim üçün böyük puldur. Sən gərək bizim ziyanımıza, nəinki ziyanımıza, evimizin yıxılmağına razı olmayasan.
 
-**Hacı Kamyab**. Sən dürüst fikir eləsən, yunun batmanının mənə neçəyə mal olmasını bilərsən. Siz malınızı kafirə satınca, öz müsəlman qardaşınıza bir qİran yarım ucuz satın, halal pul alın. Yeyib-içməyiniz də halal olsun. Onların pulları, hamısı araq-çaxırdan qazanılır.
+**Hacı Kamyab**. Sən dürüst fikir eləsən, yunun batmanının mənə neçəyə mal olmasını bilərsən. Siz malınızı kafirə satınca, öz müsəlman qardaşınıza bir qiran yarım ucuz satın, halal pul alın. Yeyib-içməyiniz də halal olsun. Onların pulları, hamısı araq-çaxırdan qazanılır.
 
 **Qocakəndli**. Ay hacı, onların haradan pul aldıqları bizə nə borcdur? Biz mal satıb, pul alırıq.
 
@@ -131,7 +131,7 @@ status: DRAFT
 
 **Gövhərtac**. Səni kim sındırıb? Kimin nə həddi var əminin qorxusundan sənə güldən ağır söz deyə bilə?
 
-**Kamran** Məni sındİran əmim özüdür. Sən mənə iki gül atdın, amma əmim bir ağır daş vurub, mənim ürəyimi sındırıb. Odur ki, gül qırılanda, bir çini qabın düşüb sınmağını mülahizə eləyəndə ağlamağım tutur.
+**Kamran** Məni sındiran əmim özüdür. Sən mənə iki gül atdın, amma əmim bir ağır daş vurub, mənim ürəyimi sındırıb. Odur ki, gül qırılanda, bir çini qabın düşüb sınmağını mülahizə eləyəndə ağlamağım tutur.
 
 **Gövhərtac**. Əmioğlu, sənin ürəyində bir dərdin var, mənə demək istəmirsən. Əgər atamdan inciyibsən, səbəbini de, mən onunla danışım.
 
@@ -243,7 +243,7 @@ Bibixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
 
 **Hacı Kamyab**. Kamran, get xan üçün abduğ gətir. Kamran çıxır.
 
-**Xudayarxan**. Hacı, bu oğlan kİmdir?
+**Xudayarxan**. Hacı, bu oğlan kimdir?
 
 **Hacı Kamyab**. Xan sağ olsun, bu mənim qardaşım İbrahimin oğludur.
 
@@ -327,7 +327,7 @@ Bibixatun (qızına). Ay qız, indiyədək uşaq idin, sənə söz demirdim.
 
 **Hacı Kamyab**. Nə buyurursunuz, xan! Mən nəkarəyəm sizə xəyanət edəm, aramızda da güftgu olsun. Ancaq bu pul adlanan şey hesab sevən bir şeydir.
 
-**Xudayarxan**. Xub, necə sənin xahişİndir. Mən buraya gələndə neçə nəfər mənim rəiyyətlərimdən qabağa çıxdılar. Gün əziyyət etdiyindən mən onları dayandırıb danışdırmadım. Baş əyib ötdülər. Onlar burayamı gəlmişdilər?
+**Xudayarxan**. Xub, necə sənin xahişindir. Mən buraya gələndə neçə nəfər mənim rəiyyətlərimdən qabağa çıxdılar. Gün əziyyət etdiyindən mən onları dayandırıb danışdırmadım. Baş əyib ötdülər. Onlar burayamı gəlmişdilər?
 
 **Hacı Kamyab**. Bəli, mənim yanıma gəlmişdilər.
 
@@ -385,7 +385,7 @@ Gövhərtac. Əmioğlu, axır bu gün sənin sifətin mənim xoşuma gəlməyir.
 
 **Kamran**. İndiyədək uşaq idim, insanların arasında olan fərqi düşünmürdüm. İndi böyüdükcə baxıb görürəm ki, dövlətli ilə kasıbın aralarında böyük fərq var. Məsələn, mənim əmim Hacı Kamyab pulunun hesabını bilməyir. Atam baqqal İbrahim borclarının hesabını dinarınadək bilir. Bunların hər biri bir sinif nümayəndələridir. Odur ki, onlarınkı bir-birilə tutmur. Mən burada, budur neçə ildir, məvacibsiz, müftə hambalam. Səbəbini sən yaxşı bilirsən. Bağban bir gül üçün yüz xarə xidmətkar olar. İndi sənə də baxıram, özümə də baxıram və bir böyük səhv içində olduğumu düşünürəm. Sən hara, mən hara?! Sən dövlətli, mən kasıb. Sən Hacı Kamyabın qızı, mən baqqal İbrahimin oğlu.
 
-**Gövhərtac**. Kamran, mən bilirəm sən nə deyirsən. Ancaq adətə qarşı da getmək çətİndir. Bizim ixtiyarımız hələlik ata-anamızın əlindədir. Bizi qaramal kimi ürəkləri istədikləri adamlara satırlar. Bizim əlimizdə ancaq bircə haqq qalıbdır. O da ölmək və ya yaşamaq haqqı. Bu haqqı bizim əlimizdən heç kəs almaz.
+**Gövhərtac**. Kamran, mən bilirəm sən nə deyirsən. Ancaq adətə qarşı da getmək çətindir. Bizim ixtiyarımız hələlik ata-anamızın əlindədir. Bizi qaramal kimi ürəkləri istədikləri adamlara satırlar. Bizim əlimizdə ancaq bircə haqq qalıbdır. O da ölmək və ya yaşamaq haqqı. Bu haqqı bizim əlimizdən heç kəs almaz.
 
 **Kamra**. Gövhərtac, mənim səndən xahişim budur: biz ayrıldıqmı, ya ayrılmadıqmı, ölüm söhbətini araya gətirmə.
 
@@ -399,7 +399,7 @@ Gövhərtac. Əmioğlu, axır bu gün sənin sifətin mənim xoşuma gəlməyir.
 
 **Kamran**. Əmi, yoxsa məni evindən qovursan?
 
-**Hacı Kamyab**. Bu nə sözdür, oğul, mənim evim sənin evin deyilmi? Yenə elə burada yaşayacaqsan, kontorda işləyəcəksən. İndiyədək uşaqdın. İndi sənə bir xırda məvacib də təyin elərəm. Bir müddət qulluq elərsən, sonra kontorun tamam ixtiyarını sənə tapşıraram. Səni Parisə, Londona, Istanbula göndərrəm və mənim, doğrudan da, oğlum olarsan.
+**Hacı Kamyab**. Bu nə sözdür, oğul, mənim evim sənin evin deyilmi? Yenə elə burada yaşayacaqsan, kontorda işləyəcəksən. İndiyədək uşaqdın. İndi sənə bir xırda məvacib də təyin elərəm. Bir müddət qulluq elərsən, sonra kontorun tamam ixtiyarını sənə tapşıraram. Səni Parisə, Londona, İstanbula göndərrəm və mənim, doğrudan da, oğlum olarsan.
 
 Kamran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, indi də itaətinizdə varam. Mən bu əndərundan çıxdıqdan sonra tamam bu evdən uzaqlaşacağam. Hətta bu evə gendən tamaşa etməyə mənim ürəyim davam gətirə bilməyəcək.
 
@@ -455,7 +455,7 @@ Kamran. Sözüm yoxdur, əmi, indiyədək əmrinizdən boyun qaçırmamışam, i
 
 **Hacı Kamyab**. Bu, nişandır. Xudayar xan bizim qızımızı oğluna istəməyə gəlmişdi. Mən də söz verdim.
 
-**Bibixatun**. Aldadırsan məni. Hanı səndə elə şüur?! Görəsən kİmdir, gətirib girov qoyubdur.
+**Bibixatun**. Aldadırsan məni. Hanı səndə elə şüur?! Görəsən kimdir, gətirib girov qoyubdur.
 
 **Hacı Kamyab**. Doğru deyirəm. Payız daxil olan kimi toyunu da eləyəcəyik. Bir az bundan qabaq Kamrana əndərunə girməyi qadağan etdim. O da deyəsən küsüb həmişəlik buradan getdi.
 

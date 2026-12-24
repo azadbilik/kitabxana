@@ -15,6 +15,6 @@ status: DRAFT
 Ətəbata çağınblar ki, Süpehdar gedib,
 Əvəzindən haımnın rövzədə züwar olsun.
 Pul verib şiələrin ta satm alsın qanını,
-Gəlsin Iranda otursun, daha xunxar olsun.
+Gəlsin İranda otursun, daha xunxar olsun.
 
 -Molla Nəsrəddin", 30 noyabr 1910, N 38

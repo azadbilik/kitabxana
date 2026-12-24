@@ -70,7 +70,7 @@ Bunuca deməyə müvəffəq oldum – müridlərin mırıltısı sözlərimə xi
 
 Mən yenə etiraz etdim. Başqa xalqların tərəqqi etməsindən, bizim geridə qalmamızdan bəhs edərək, məclisin bir hissəsini öz tərəfimə çevirə bildim.
 
-Bu vəqə əvvəl şəhərdə bir qələyan törətdi, sonra xalqın qulağı doldu. Indi artıq mənim məclislərdəki etirazlarım təbii kimi görünür.
+Bu vəqə əvvəl şəhərdə bir qələyan törətdi, sonra xalqın qulağı doldu. İndi artıq mənim məclislərdəki etirazlarım təbii kimi görünür.
 
 Yalnız anam mənimlə razılaşmaq istəmir.
 
@@ -93,7 +93,7 @@ Yalnız anam mənimlə razılaşmaq istəmir.
 
 ləri də döyünsün. Gedirəm. Müsəlmanların üzündən qurtaracağam. Anam mənə alt paltarı tikir. Sabah gedib özümə çamadan və başqa yol şeyləri alacağam.
 
-26 mayis. Yağışlıqdır, bazara gedə bilmədim. Dumandan göz-gözü görmür. Insan sıxıntıdan bağırmaq istəyir. Sabahdan kitablarımı toplayıb, sandığa qoydum ki, mən gedəndən sonra əl-ayağa dolaşmasın.
+26 mayis. Yağışlıqdır, bazara gedə bilmədim. Dumandan göz-gözü görmür. İnsan sıxıntıdan bağırmaq istəyir. Sabahdan kitablarımı toplayıb, sandığa qoydum ki, mən gedəndən sonra əl-ayağa dolaşmasın.
 Anam mənə baxaraq “ah” çəkirdi. Deyəsən gözləri də yaşarırdı.
 
 – Bala, – deyir, – kitablarını belə görəndə ürəyimə pis gəlir.
@@ -293,7 +293,7 @@ Yadımdadır, bir dəfə bir araba qayırıb qarda gizlicə sürüşdüm. Şalva
 
 * * *
 
-Bu axşam heç yerə getmirəm. Gülşəni dağılmış bülbül kimi pərişanam. Fəğan etmək istərdim, lakin fəğanımı dinləməyə müstəid bir adam varmı? Təkcəyəm, kimsəsizəm, fəğanım da təkcədir. Yeganə yoldaşım, bircə sirdaşım dəftərimdir. Indi pəjmürdə halımla onun qarşısında durmuşam. Kirpiklərim göz yaşlarımı saxlamağa acizdir. Budur, odlu bir damcı əlimin üstünə düşdü, o birisi dəftərimi islatdı. Ağlayıram, bəli acizəm, zəifəm. Bu göz yaşlarımdan bir düzüm yapıb səadət ilahəsinin gərdənindən assaydım da.
+Bu axşam heç yerə getmirəm. Gülşəni dağılmış bülbül kimi pərişanam. Fəğan etmək istərdim, lakin fəğanımı dinləməyə müstəid bir adam varmı? Təkcəyəm, kimsəsizəm, fəğanım da təkcədir. Yeganə yoldaşım, bircə sirdaşım dəftərimdir. İndi pəjmürdə halımla onun qarşısında durmuşam. Kirpiklərim göz yaşlarımı saxlamağa acizdir. Budur, odlu bir damcı əlimin üstünə düşdü, o birisi dəftərimi islatdı. Ağlayıram, bəli acizəm, zəifəm. Bu göz yaşlarımdan bir düzüm yapıb səadət ilahəsinin gərdənindən assaydım da.
 
 Ev pərişan, dava-dalaş, deyişmə, qarğış. Atam anamı döyür, anam da acığını qızlardan alır. Bu bədbəxt məxluqa qarşı yapılan zülmü gördükdə, insan dəli olmaq istəyir.
 
@@ -311,7 +311,7 @@ Belə söykənib bağçanı heyrətlə seyr edirdim. Ürəyim birdən sıxıldı
 
 * * *
 
-Tam bir il (əsrlərcə uzun sürən bir il) əvvəl idi. Sinanı ilk dəfə görmüşdüm. Uzun boyu, al yanağı, qara atlaz saçları, xoş baxışı hala gözlərimin qarşısında cilvələnir. Onu görməmişdən əvvəl yuxusuz gecələr bilməzdim, qəlbimi viran etdi. Ilk dəfə olaraq yeni həyat üçün ayıldım.
+Tam bir il (əsrlərcə uzun sürən bir il) əvvəl idi. Sinanı ilk dəfə görmüşdüm. Uzun boyu, al yanağı, qara atlaz saçları, xoş baxışı hala gözlərimin qarşısında cilvələnir. Onu görməmişdən əvvəl yuxusuz gecələr bilməzdim, qəlbimi viran etdi. İlk dəfə olaraq yeni həyat üçün ayıldım.
 
 Kefim yoxdur, yaza bilmirəm. Sonu sabaha qalsın.
 
@@ -346,9 +346,9 @@ Bunlar atamın həmişə dediyi sözlərdir. Bu sözləri çocuqluğumdan eşidi
 
 – Ədə, az ye, çörək qurtardı.
 
-Bu kimi ifadələrə qulaqlarımız alışmış. Bu sözlərin sayəsində cəsarətimiz qırılıb getmişdir. Ata-anamızdan bir əmr sadir olar deyə kirpiklərimizi qırpmağa belə cürət etməmişik. Indi iyirmi üç yaşım var (rəsmi kağızlarımda yaşım iyirmidir, bu doğru deyildir), həm də atamın nüfuzundan qurtara bilmirəm. Neçə gündür avamlığı ilə başıma ip salıb oynadır: şənbə günü tək səbir gəldi, səfərimə razı olmadı, dünən saat xoş deyilmiş, bu gün “bəni yumə”dir, nəhs gündür, sabah qəmər əqrəbdə olacaq... Müsəlman il uzunu saat xoşladır, fala baxdırır, qurana istixarə etdirir. Axırda da hamıdan geridə, kirli və vəhşi bir həyat keçirir. Bizim sadəliklə işimiz yoxdur, hər şey mürəkkəb və dolaşıqdır.
+Bu kimi ifadələrə qulaqlarımız alışmış. Bu sözlərin sayəsində cəsarətimiz qırılıb getmişdir. Ata-anamızdan bir əmr sadir olar deyə kirpiklərimizi qırpmağa belə cürət etməmişik. İndi iyirmi üç yaşım var (rəsmi kağızlarımda yaşım iyirmidir, bu doğru deyildir), həm də atamın nüfuzundan qurtara bilmirəm. Neçə gündür avamlığı ilə başıma ip salıb oynadır: şənbə günü tək səbir gəldi, səfərimə razı olmadı, dünən saat xoş deyilmiş, bu gün “bəni yumə”dir, nəhs gündür, sabah qəmər əqrəbdə olacaq... Müsəlman il uzunu saat xoşladır, fala baxdırır, qurana istixarə etdirir. Axırda da hamıdan geridə, kirli və vəhşi bir həyat keçirir. Bizim sadəliklə işimiz yoxdur, hər şey mürəkkəb və dolaşıqdır.
 
-Bircə ayların adına bax: Məhərrəm əl haram, Səfər əl müzəffər, Şəvval əl mükərrəm. Bircə adam adlarına bax: Məşədi Imamqulu, Kərbəlayı Ocaqverdi, Hacı Yaftıməli... Bircə adətlərə bax: məhərrəmlikdə xəncər götür, öz başını vur-yar qanın tökülsün, bədənini deşdir, dərindən qıfıl, güzgü, ox as... hər şey dolaşıq, hər şey ağıl şaşdıracaq qədər axmaqdır...
+Bircə ayların adına bax: Məhərrəm əl haram, Səfər əl müzəffər, Şəvval əl mükərrəm. Bircə adam adlarına bax: Məşədi İmamqulu, Kərbəlayı Ocaqverdi, Hacı Yaftıməli... Bircə adətlərə bax: məhərrəmlikdə xəncər götür, öz başını vur-yar qanın tökülsün, bədənini deşdir, dərindən qıfıl, güzgü, ox as... hər şey dolaşıq, hər şey ağıl şaşdıracaq qədər axmaqdır...
 
 Mən də bu çürük mühitin meyvəsiyəm. Qara suda bitmiş yarpız kimi, həm özümü, həm də başqasını acılayıram. Atam məndən dilgir, mühit məndən dilxor.
 
@@ -519,7 +519,7 @@ Bir neçə dəqiqə sükut içində keçirdik. Sonra Rəcəb:
 
 Xaçaturyan da onun üzvüdür. Xaçaturyan bizə leksiya oxuyacaq.
 
-– Bu yaxşı fikirdir, ancaq heyf ki, mən gedirəm. Istəyirsən, Mürsəli
+– Bu yaxşı fikirdir, ancaq heyf ki, mən gedirəm. İstəyirsən, Mürsəli
 
 cəlb et.
 
@@ -612,7 +612,7 @@ Lətif qızdır. Məni görcək başını çiyninə qoyub həsrətlə baxdı. N�
 
 * * *
 
-Bekarçılıqdır. Gündüzlər istidən evdən çölə çıxmaq mümkün deyil. Pəncərələrin dal qapılarını bağlayıb yazıram. Hər nə ağlıma gəlir onu kağızda qeyd eləyirəm. Istəyirəm məhəlli müsəlmanlara dair bir məqalə yazam, göndərəm qəzetə. Bir də deyirəm qoy qalsın. Buranın müsəlmanları ya Mərakeş müsəlmanları, fərq yoxdur. Hamısının azarı avamlıqdır. Məktəb lazımdır. Məktəb olmasa, fikirlər pasdan xilas ola bilməz. Bu nəsil gərək özbaşına qoyulsun, gələn nəslə tərbiyə və təlim verilməlidir. O böyüdükcə köhnə nəsil ölüb gedəcək və özü ilə də eyiblərini aparacaq. Ona görə bu nəsli tərpədib acıqlandırmamalı. Elə eləməli ki, övladlarını üsullu milli məktəbə göndərsinlər. Vəssalam. Yoxsa yüz min vəz eləyəsən, Kərbəlayı Əsəd dönüb avropalı olmayacaq. Köhnə adamları təzələmək həm o adamlara ziyandır, həm millətə.
+Bekarçılıqdır. Gündüzlər istidən evdən çölə çıxmaq mümkün deyil. Pəncərələrin dal qapılarını bağlayıb yazıram. Hər nə ağlıma gəlir onu kağızda qeyd eləyirəm. İstəyirəm məhəlli müsəlmanlara dair bir məqalə yazam, göndərəm qəzetə. Bir də deyirəm qoy qalsın. Buranın müsəlmanları ya Mərakeş müsəlmanları, fərq yoxdur. Hamısının azarı avamlıqdır. Məktəb lazımdır. Məktəb olmasa, fikirlər pasdan xilas ola bilməz. Bu nəsil gərək özbaşına qoyulsun, gələn nəslə tərbiyə və təlim verilməlidir. O böyüdükcə köhnə nəsil ölüb gedəcək və özü ilə də eyiblərini aparacaq. Ona görə bu nəsli tərpədib acıqlandırmamalı. Elə eləməli ki, övladlarını üsullu milli məktəbə göndərsinlər. Vəssalam. Yoxsa yüz min vəz eləyəsən, Kərbəlayı Əsəd dönüb avropalı olmayacaq. Köhnə adamları təzələmək həm o adamlara ziyandır, həm millətə.
 
 Burada bir şəxs var. Əvvəllər məşhur molla olub. 1905-ci il inqilabı bunu “ayıldıb”, indi şürbi olub düşür çöllərə. Bunun rəyincə avropalılıq və mədəniyyət ancaq şərab içib küçələrdə tərbiyəsiz əməl-
 
@@ -637,7 +637,7 @@ Xurmayı saçına abı lent bağlamışdı. Sarı, zərif çəkmələri vardı. 
 – Heyf, zəhmət çəkib oxumuşdu, əməyi zaye oldu. Kişilərin övladlarına əvvəlinci nəsihəti budur:
 
 *İctimaiyyətçilər*
-*Inqilabçılar*
+*İnqilabçılar*
 
 – Başını aşağı sal, öz işində ol. Padşahla padşahlıq eləmək olmaz.
 
@@ -715,17 +715,17 @@ Könlüm “Qaragözləri” yenidən şiddətlə istəməyə başladı.
 2 təmuz. Mən bazara çıxmayandan bəri çox işlər olub. Axşamçağı küçə ilə keçirdim. Gördüm uşaq-muşaqlar oturub “Qaragözlərin” evinin qabağında. Qulamı da burada gördüm. (Deməli Qulam “Qaragözlərilən” tanış olub). Xülasə təzim edib keçdim. Birdən Qulam məni çağırdı. Döndüm. Mən döndükdə “Qaragözlər” bacılığı ilə durub qaçdılar evlərinə. Qulam da məni çağıra-çağıra bir də başladı öyüd verməyə. Guya qızları mən qaçırmışam. Çünki tanış deyilmişəm. Pərt oldum. Acığım tutdu. Nə qədər fikirləşdim, özümdə heç bir təqsir görmədim. Bütün qəbahət Qulamda oldu. O məni çağırma-
 
 *“Qaragözlərin” iqamətgahı mənim üçün cənnət güşəsidir (müəllif)*
-*2 Iyul*
+*2 İyul*
 
 saydı, mən də geri dönməzdim. Geri döndüyüm üçün də qızlar pərakəndə düşdülər. Bu nə vəhşilik? Mən xortdan deyiləm ki, məndən qızlar qorxurlar?..
 
-3 təmuz. Dünəndən bəri çox dəyişilmişəm. “Qaragözlərin” məndən qorxub qaçması közlərimi açdı. Indiyə kimi onun yolunda çəkdiyim qüssələrimə heyfsilənirəm. Heyf ürəyimin sızıltılı həyəcanı, heyf közlərimin bakir yaşları. Bütün çəkdiklərim vəhşi bir qızcığaz üçün imiş.
+3 təmuz. Dünəndən bəri çox dəyişilmişəm. “Qaragözlərin” məndən qorxub qaçması közlərimi açdı. İndiyə kimi onun yolunda çəkdiyim qüssələrimə heyfsilənirəm. Heyf ürəyimin sızıltılı həyəcanı, heyf közlərimin bakir yaşları. Bütün çəkdiklərim vəhşi bir qızcığaz üçün imiş.
 
 Ayıldım. Ağlımın ürək hiyləsinə uğradığını duydum. İxtiyar və iqtidarım da ayıldı. Varlığımın dərin guşələrindən səslər eşidilir; ağıl qüvvəsini toplasın, ürək sərhəddinə çəkilsin. Bütün şiddətimlə əmr edirəm: nəfsim ağlıma tabe olmalıdır, gözlərim çocuq hərəkətindən əl çəkməlidir. Ayaqlarım arsız bir surətdə südəmər uşaqların dalınca yüyürməməlidir, Bədənimin cəmi əzası nizamını itirməyərək öz vəzifəsi ifasına məşğul olmalıdır. Bunlar olmalı.
 
 4 təmuz. Məsələ aydınlaşdı. O gündən rahatlıq görməyən Murad bu gün sakit oldu. Bir şagirdlə danışdım. Görünür ogünkü hərəkətimdə heç bir qəbahət yoxmuş. Ancaq mən “tatar” olduğumdan bir azca şübhəli imişəm. Sözün açığı: ləkəli imişəm.
 
-Mən belə güman etdim ki, mənə də adi nəzərlə baxılır. Çünki mən edadi şagirdiyəm. Ağlım və biliyim də qeyrilərindən əskik deyil. Amma yox – mən “tatar” imişəm. Mənim üçün din və millət bir o qədər də mənalı şeylərdən deyil. Millət və məzhəb ayrılığı olmayaraq bəşəri sevirəm. Insanlar arasında məncə fərq yoxdur. Ancaq qüsurum bu imiş ki, “tataram”.
+Mən belə güman etdim ki, mənə də adi nəzərlə baxılır. Çünki mən edadi şagirdiyəm. Ağlım və biliyim də qeyrilərindən əskik deyil. Amma yox – mən “tatar” imişəm. Mənim üçün din və millət bir o qədər də mənalı şeylərdən deyil. Millət və məzhəb ayrılığı olmayaraq bəşəri sevirəm. İnsanlar arasında məncə fərq yoxdur. Ancaq qüsurum bu imiş ki, “tataram”.
 
 Cavanam. Bakir paklığıma xələl yetişməyib. Bütün qız və arvadları bacı deyə, tanıyıram. Günahım yalnız budur ki, “tataram”.
 
@@ -896,7 +896,7 @@ Nə üçün göz yaşları tökdüm – anlamadım. Yaşlarımda sirri-ilahi duy
 Bu göz yaşlarında da sirri-ilahi yoxmu?
 
 25 təmuz. Kefim yoxdur.Mariyanın eşqi davam etmədədir. Dinmir, danışmır. Məni görcək özünü itirir. Amma halı çox gülüncdür. Əgər mən də
-Asiya qarşısında belə islanmış toyuğa bənzəyirəmsə, vay halıma. Mariya əvvəllər mənə çox xoş görünürdü. Indi nədənsə məndə acı bir təəssüf oyandırır. Biçarə qıza yazığım gəlir. Məncə arvad o qədər qürurlu olmalı ki, həmişə kişi onun dalınca sürünməlidir. Arvad kişiyə bəyani-eşq etdikdə və ya hissiyyatlarını ifrat büruzə verdikdə bütün hüsnünü qaib edir. Asiyanı sevirəm. Asiya mənə bir çox maneələrdən keçdikdən sonra qarşılıq göstərərsə, səadətli olaram. Amma eşqim möhkəmləşməmiş ürək qələsini təslim edərsə, dilbərliyini itirər.
+Asiya qarşısında belə islanmış toyuğa bənzəyirəmsə, vay halıma. Mariya əvvəllər mənə çox xoş görünürdü. İndi nədənsə məndə acı bir təəssüf oyandırır. Biçarə qıza yazığım gəlir. Məncə arvad o qədər qürurlu olmalı ki, həmişə kişi onun dalınca sürünməlidir. Arvad kişiyə bəyani-eşq etdikdə və ya hissiyyatlarını ifrat büruzə verdikdə bütün hüsnünü qaib edir. Asiyanı sevirəm. Asiya mənə bir çox maneələrdən keçdikdən sonra qarşılıq göstərərsə, səadətli olaram. Amma eşqim möhkəmləşməmiş ürək qələsini təslim edərsə, dilbərliyini itirər.
 Acizlik Mariyanı mənim gözümdən saldı.
 
 27 təmuz. Bir şey yoxdur.
@@ -1000,13 +1000,13 @@ Yenə fəna hərəkətləri ilə məni dilxor edəcəklər...
 
 Atam mollanın qulu, anam ocaq, dua və cadu düşkünü. Belə batil fikirlilərə mən tabe ola bilərəmmi? Bunların nüfuzu üzərimdə sabit qala bilərmi?..
 
-11 ağustos. Yenə ovqatım təlxdir. “Uşağın” ardınca gəzmək məsələsi yenə xalqı məşğul eləyir. Bəli, Asiya uşaqdır. Qəsdən onunla gəzirəm. Çünki onu sevirəm. Bunu bilməli. Amma anlayan yoxdur. Bazardan Asiya ilə keçdikdə hamı bizə dördgözlə baxır. Elə bil məni söyürlər, məni məzəmmət eləyirlər. Incinirəm, darılıram. Görəsən məni niyə qoymurlar öz ağlıma tabe olum?
+11 ağustos. Yenə ovqatım təlxdir. “Uşağın” ardınca gəzmək məsələsi yenə xalqı məşğul eləyir. Bəli, Asiya uşaqdır. Qəsdən onunla gəzirəm. Çünki onu sevirəm. Bunu bilməli. Amma anlayan yoxdur. Bazardan Asiya ilə keçdikdə hamı bizə dördgözlə baxır. Elə bil məni söyürlər, məni məzəmmət eləyirlər. İncinirəm, darılıram. Görəsən məni niyə qoymurlar öz ağlıma tabe olum?
 
 Bu barədə mübahisəyə kirişməyə hazıram. Asiyanın böyük bacısı da deyəsən mənə rişxənd gözü ilə baxır. Onunla da danışmağa hazıram.
 
 * * *
 
-Gecədir. Yata bilmirəm. Insafım mənə rahatlıq vermir. Asiyanın mənə tay olmamasına bəzi vaxt özüm də inanıram. Birdən özümə sual verirəm: həqiqi məhəbbət üçün yaş məsələsi mühümdür, mühüm deyil?
+Gecədir. Yata bilmirəm. İnsafım mənə rahatlıq vermir. Asiyanın mənə tay olmamasına bəzi vaxt özüm də inanıram. Birdən özümə sual verirəm: həqiqi məhəbbət üçün yaş məsələsi mühümdür, mühüm deyil?
 
 Mənfi cavab alıb sakit oluram. Min dəfə söylədim ki, Asiya ilə bir dağ çiçəyinin mənim yanımda fərqi yoxdur.
 

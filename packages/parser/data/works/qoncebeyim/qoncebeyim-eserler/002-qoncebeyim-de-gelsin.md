@@ -19,7 +19,7 @@ Ciyər oldu həzar parə, de gəlsin.
 
 Ərzi-halım yazdırmışam ərzədə,
 Qara bağrım yar zədədir, yar, zədə,
-Bir müddət də qaldıq Imammirzədə,
+Bir müddət də qaldıq İmammirzədə,
 Eylədi dərdimə çarə, de gəlsin.
 
 Aşiq olan məşuqəyə mirasdı,

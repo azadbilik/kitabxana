@@ -24,7 +24,7 @@ Marqo – Antonun anası, ağsaçlı, milli qıyafətdə, Knyazın xidmətçisi,
 Alman qadını – 45 yaşında.
 Sarışın alman qızı – Onun qızı, 19 yaşında.
 Birinciişçi
-Ikinci işçi
+İkinci işçi
 Köylü
 Kinto
 Xəfiyyə

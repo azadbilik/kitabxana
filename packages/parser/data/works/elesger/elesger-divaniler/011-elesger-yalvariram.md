@@ -24,7 +24,7 @@ Kəbədi qibləm mənim;
 Saldı şəhadət barmağın,
 Atdı dəri-Xeybəri;
 Hökm qıldı Zülfüqara,
-Iki böldü Əntəri.
+İki böldü Əntəri.
 Çəkəndə “Allahu-əkbər”,
 Qırdı min-min kafəri.
 Zəlillərin ümidvarı,

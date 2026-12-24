@@ -235,7 +235,7 @@ Hər bir işdə ölçü-biçi gərəkdir.
 
 Sən bizdənsən, biz də səndən, yaxşıdır,
 Minel, parsel bir-birinə qarşıdır,
-Indi burda yerinc çuqçubaşıdır,
+İndi burda yerinc çuqçubaşıdır,
 Hər bir işdə ölçü-biçi gərəkdir.
 Biz üç aydır ev-eşikdən ayrıyıq,
 Üç aydır ki, günü, ayı sayırıq,

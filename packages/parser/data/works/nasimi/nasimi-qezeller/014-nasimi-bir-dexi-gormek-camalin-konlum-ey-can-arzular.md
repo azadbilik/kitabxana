@@ -22,7 +22,7 @@ Qulluq etməklik tapunda hurü qılman arzular.
 Gər səni arzularam, ey canü cananım, nola,
 Təşneyi-vəslin, nigara, abi-heyvan arzular.
 
-Ta gülüstani-Irəm rüxsarını gördü gözüm,
+Ta gülüstani-İrəm rüxsarını gördü gözüm,
 Bülbüli-şeyda kimi hər dəm gülüstan arzular.
 
 Gördü tupi-qəbqəbi-simin, çövkan zülfünü,

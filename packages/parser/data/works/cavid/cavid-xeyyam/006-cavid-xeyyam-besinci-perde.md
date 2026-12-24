@@ -652,7 +652,7 @@ Amin!
 
 Xəlifə
 
-Əhli-Turanı, əhli-Iranı. Camaat
+Əhli-Turanı, əhli-İranı. Camaat
 
 Amin!
 
@@ -766,7 +766,7 @@ Xəlifə
 
 Yeni bir şəxsə bənziyor o adam. Məlikşah
 
-Öylə ya! Iştə, möhtərəm Xəyyam. Həccə getmişdi...
+Öylə ya! İştə, möhtərəm Xəyyam. Həccə getmişdi...
 
 Xəlifə
 

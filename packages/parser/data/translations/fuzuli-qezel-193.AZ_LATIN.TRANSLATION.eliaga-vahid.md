@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Səni görcək ürəyim yanmadı, xəndan oldu,
-Necə Ibrahimə od bağü gülüstan oldu.
+Necə İbrahimə od bağü gülüstan oldu.
 
 Sinəmin həbsinə düşdü qana dönmüş ürəyim,
 Zəhmi-peykanın onu tapmağa ünvan oldu.

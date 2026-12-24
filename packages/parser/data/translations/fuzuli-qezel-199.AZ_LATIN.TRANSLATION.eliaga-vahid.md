@@ -18,7 +18,7 @@ Dəbədəm zikri-ləbin virdi-zəban oldu mənə,
 Başqa bir şərbətin ağzımda, inan, ləzzəti yox.
 
 Badeyi-təlxin əgər saqisi gülçöhrə deyil,
-Imtahan olmuş o yüz dəfə, inan, ləzzəti yox.
+İmtahan olmuş o yüz dəfə, inan, ləzzəti yox.
 
 Vədeyi-vəsl verib, qoyma gözüm yollarda,
 Keçsə bir ömr, əzizim, nigaran, ləzzəti yox.

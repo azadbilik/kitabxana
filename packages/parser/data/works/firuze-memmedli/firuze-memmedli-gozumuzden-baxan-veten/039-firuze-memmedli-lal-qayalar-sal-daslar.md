@@ -23,7 +23,7 @@ Heç bilmirəm o dağlara nə düşüb, -
 Əsrlərin yurddaşına dönübdür.
 
 Daş dövründə daş olmadı insanı,
-Insanlaşma dünənimə gəlirdi.
+İnsanlaşma dünənimə gəlirdi.
 Daş dövrünün insanına inanıb,
 İnsan oldum, dişlədim öz əlimi.
 

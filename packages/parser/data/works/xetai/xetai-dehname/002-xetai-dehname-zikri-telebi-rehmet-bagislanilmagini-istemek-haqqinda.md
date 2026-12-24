@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Yarəb, bizə bağışla tövfiq,
 Nə rahi-məcazi, bil ki, təhqiq.
-Iman ilə qıl dilimni məqrun,
+İman ilə qıl dilimni məqrun,
 Zikrinlə sözümni eylə mövzun.
 Mən bəndeyi-acizəm, günəhkar,
 Olmadı işim becüz günəh kar.

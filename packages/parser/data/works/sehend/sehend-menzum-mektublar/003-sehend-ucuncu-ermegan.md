@@ -265,7 +265,7 @@ Yurdda odlar sönüb, ocaq qalmışdı.
 Ağaclar kəsilib odun olmuşdu,
 Yerdə neçə quru budaq qalmışdı.
 
-Dumanlar içində gözdən itmİŞdi,
+Dumanlar içində gözdən itmişdi,
 Başı Savalanın, başı Səhəndin,
 
 Ağ kürkün başına çəkib yatmışdı

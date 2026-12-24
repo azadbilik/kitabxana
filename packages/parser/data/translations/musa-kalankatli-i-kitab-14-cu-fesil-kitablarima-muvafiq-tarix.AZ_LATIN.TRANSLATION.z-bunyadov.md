@@ -21,7 +21,7 @@ Andoka gəlincə o, özünə və ölkəsinə qəsd edrək şahla bütün əlaqə
 
 Müharibınin sonunda qayıdan şah Şapur Mədainin xarabalarını görəndə bərk qəzəblənir və ordusuna əmr edir ki, Sünika hücuma keçsin və əhalisiylə heyvanlarını əsir etsin. Amma ordu Sünika çatanda orada heç bir şey əldə olunmadı. Ölkəni gəzəndə onlar altında Şalat kilsəsi gizlənmiş təpəyə rast gəldilər. Təpənin üzərinə çıxan zaman şiddətli zəlzələ başlandı və başda sərkərdə Atəşxuda olmaqla bütün İran ordusu tezliklə o yerləri tərk etdi.
 
-Oradan qayıdanda onlar Balaberdə hücum etdilər, amma mühasirədə olan süniklər qala divarlarından iri qaya parçalarını diyirlədərək iranlılardan çoxlu adam tələf etdilər. Iranlilar ikinci və üçüncü dəfə qalaya hücum etdilər. Lakin heç bir şeyə müvəffəq ola bilmədilər, yalnız yenə də döyüşçüləri qırıldı.
+Oradan qayıdanda onlar Balaberdə hücum etdilər, amma mühasirədə olan süniklər qala divarlarından iri qaya parçalarını diyirlədərək iranlılardan çoxlu adam tələf etdilər. İranlilar ikinci və üçüncü dəfə qalaya hücum etdilər. Lakin heç bir şeyə müvəffəq ola bilmədilər, yalnız yenə də döyüşçüləri qırıldı.
 
 Qəzəbə gəlmiş şah əmr etdi ki, hücumu gücləndirsinlər. Lakin şahım əyanları qabağında səcdə edərək yalvardılar ki, artıq qalaya hücuma keçməyə dəyməz və qalanın ətrafında olan yerləri viran etmək daha əlverişlidir.
 

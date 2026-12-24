@@ -27,7 +27,7 @@ Həmzad Qurban. Sən allah, Molla Abbas, bir az moizə elə qulaq asaq.Molla Abb
 
 Farmasyon Rüstəm (cəld durur ayağa və əllərini ölçə-ölçə). De, de, ay atam-anam sənə qurban olsun! Eləcə Ağayi-Məclisidən de!
 
-Molla Abbas. Bəli, ey mənim huş və zəkavət, əql və fərasət sahibi olan yoldaşlarım! Ərz olsun xidməti-şərifinizə ki, Ağayi-Fazil Məclisi öz "Ixtiyarat" kitabında belə rəvayət edir ki, (avaznan) əz həzrət imam Məhəmməd Baqir mənqul əst ki, hər kəs rəcəb ayının birinci günü iki min rükət namaz qıla və qabaqkı rükətdə iki min dəfə tövhid zikr edə və üç min dəfə "inna ənzəlna" oxuya və oxuyub qurtarana kimi üzü qibləyə dura, haman şəxs ayın axırına kimi qarın ağrısı görməz; vallahi görməz, billahi görməz.
+Molla Abbas. Bəli, ey mənim huş və zəkavət, əql və fərasət sahibi olan yoldaşlarım! Ərz olsun xidməti-şərifinizə ki, Ağayi-Fazil Məclisi öz "İxtiyarat" kitabında belə rəvayət edir ki, (avaznan) əz həzrət imam Məhəmməd Baqir mənqul əst ki, hər kəs rəcəb ayının birinci günü iki min rükət namaz qıla və qabaqkı rükətdə iki min dəfə tövhid zikr edə və üç min dəfə "inna ənzəlna" oxuya və oxuyub qurtarana kimi üzü qibləyə dura, haman şəxs ayın axırına kimi qarın ağrısı görməz; vallahi görməz, billahi görməz.
 
 Burada Farmasyon Rüstəm və Sərsəm Heydər qah-qah ilə gülürlər; Həmzad Qurbanvə Pırpız Sona ağlayırlar; Cinni Mustafa da dizlərini yerə döyür və çığırır. Bir neçə mömün əllərində təsbeh, ağlaya-ağlaya daxil olub soruşurlar: "biz də mərsiyəyə, ağlamağa gəlmişik. Ağlayın ey şiələr!".
 

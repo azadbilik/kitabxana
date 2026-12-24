@@ -139,7 +139,7 @@ Ha-ha-ha...
 
 **Xəndanəfəndi**. Maraq etmə, əfəndim, sərçə də bizdən yaxşıdır. O həmişə toxdur. Biz...
 
-**İbadulla** (Xəndan əfəndinin sözlərini kəsərək). Biz kor yapalaq, biz tənbəl şərqli. Biz hazırına öyrənən. Iş lazım, bacara bilmirik.
+**İbadulla** (Xəndan əfəndinin sözlərini kəsərək). Biz kor yapalaq, biz tənbəl şərqli. Biz hazırına öyrənən. İş lazım, bacara bilmirik.
 
 Acizik. Baxın Naum əfəndi nə işlər görür. Bakıda satmadığı neft yeri qalmadı. Misirdə bir milyoner ölmüşdü. Heç kimsəsi qalmamışdı. Bir qadın tapdı, bir çocuq düzəltdi, kağızlar qayırdı. Vəkil, məhkəmə... vur ha vur. Axırda kişiyə varis çıxıb, pulları aldılar.
 
@@ -179,7 +179,7 @@ Hərdən bir şeir yazarsan, qulaq asarıq. Biz pul tapaq, sən də nəmi pişiy
 
 **İbadulla** (gülərək). Hələ əzilməmişik. Yahu, acından ölürük.
 
-Otelçi əzir. Mədəmiz hər an, hər dəqiqə əzir... Daha əzilmək nəyə deyirsən? (O, çamadanı göstərir). Görürsənmi? Içində heç bir şey yoxdur ancaq mənim üçün o qədər ağırdır ki, bütün varlığımı, şərəfimi, namusumu əzir... Daha əzilmək nəyə deyirsən?.. (Qapı tıkkıldayır).
+Otelçi əzir. Mədəmiz hər an, hər dəqiqə əzir... Daha əzilmək nəyə deyirsən? (O, çamadanı göstərir). Görürsənmi? İçində heç bir şey yoxdur ancaq mənim üçün o qədər ağırdır ki, bütün varlığımı, şərəfimi, namusumu əzir... Daha əzilmək nəyə deyirsən?.. (Qapı tıkkıldayır).
 
 **Süleyman Salehbəy**. Girin!
 

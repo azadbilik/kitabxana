@@ -59,7 +59,7 @@ Bir xoş günə xeyli intizarəm,
 Vazehdi, qopar o gündə tufan.
 Qətən buna ümüdvarəm,
 Məsud olacaq o gündə Tehran.
-Işçi, füqəra, ədib, mühəndis,
+İşçi, füqəra, ədib, mühəndis,
 Doktor, üləma, zavallı, dehqan,
 Namuslu dəbir, vəkil, müdərris,
 Bahəm edəcək o gündə üsyan.

@@ -82,7 +82,7 @@ Məhəmməd adamların arasından çıxarkən Rəsinin arxasına baxa-baxa aşa�
 
 Ancaq Rəsi qabağına çıxan tək-tük adamların dalına keçdiyi üçün ona atəş açmaq xətalı idi. Güllə başqalarını da öldürə bilərdi. Məhəmməd gözlədi. Rəsi adamlardan aralanıb yolun ortasında tək qaçdıqda onu nişan aldı. Bir-birinin dalınca iki güllə açıldı. Yolda toz qopdu. Bir an sonra yolun enişində yerə sərələnmiş qaraltı göründü. Məhəmməd rahat nəfəs aldı. Ancaq o yenə bir dəqiqə durub gözlədi. Qaraltı tərpənmirdi. Camaatdan bəzisi Məhəmmədin amansızlığına təəccüb qaldı. Qocalar isə onun bu işini bəyəndilər.
 
-Rəsinin öldüyünü yəqin etdikdən sonra Məhəmməd toyxana meydançasına qayıtdı. Camaat gözləri qarşısında baş vermİŞ bu hadisədən hələ də özünə gəlməmişdi. Məhəmməd toy məclisinin sahibini qüssələndirməmək üçün zurnaçılara çığırdı:
+Rəsinin öldüyünü yəqin etdikdən sonra Məhəmməd toyxana meydançasına qayıtdı. Camaat gözləri qarşısında baş vermiş bu hadisədən hələ də özünə gəlməmişdi. Məhəmməd toy məclisinin sahibini qüssələndirməmək üçün zurnaçılara çığırdı:
 
 – Niyə dayanmışsınız? Toyxanaya keçin. Qoşazurna, başla!..
 

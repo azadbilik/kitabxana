@@ -33,7 +33,7 @@ Küçə qapılarının o birisindən Nəcəfül-Əşrəf çıxıb, dəlilərin �
 
 Nəcəfül-Əşrəf (həmişə əlində təsbeh, dodaqları dua vird edir). A kişi, genə bu bambılılar bilmirən xalqdan nə istəyirlər? (Övrətin qol-qıçını vəravürd edir və öz-özünə deyir). Allah şeytana lənət eləsin!
 
-Hacı Islam (həmişə əlində təsbeh, dodaqları dua vird edir, o biri qapıdan çıxır və dəlilərə çığırır). A kişi, bu məlun oğlu məlun genə buradadır? Bəs bunları aparacaqdılar dəlixanaya? Bəs burada nə qələt eləyirlər? (Övrətə vəravürd eləyir və öz-özünə deyir). Allah şeytana lənət eləsin!
+Hacı İslam (həmişə əlində təsbeh, dodaqları dua vird edir, o biri qapıdan çıxır və dəlilərə çığırır). A kişi, bu məlun oğlu məlun genə buradadır? Bəs bunları aparacaqdılar dəlixanaya? Bəs burada nə qələt eləyirlər? (Övrətə vəravürd eləyir və öz-özünə deyir). Allah şeytana lənət eləsin!
 
 Dəlilər başları aşağı təzim edirlər.
 
@@ -41,7 +41,7 @@ Məşədi Hacı (Molla Abbasa). Hə, sözün nədi, təbiət oğlu təbiət?
 
 Nəcəfül-Əşrəf (Molla Abbasa). Axı bir de görüm, nə deyirsən? Axı yəni deyirsən cəmi məxluqat öz başına yaranıb da? Yəni bunları yaradan yoxdur da? Yəni allah-zad yalandı da? (Bu sözləri deyə-deyə Nəcəfül-Əşrəf Molla Abbası çənəsinin altından yuxarı dümsükləyir).
 
-Hacı Islam (Molla Abbasa tərəf yumruğunu çəkib çığırır). Məlun oğlu məlun! And olsun allaha, şeytan deyir vur başı-gözü yarılsın (Övrətə tərəf vəravürd edir və özü-özünə) Allah şeytana lənət eləsin!
+Hacı İslam (Molla Abbasa tərəf yumruğunu çəkib çığırır). Məlun oğlu məlun! And olsun allaha, şeytan deyir vur başı-gözü yarılsın (Övrətə tərəf vəravürd edir və özü-özünə) Allah şeytana lənət eləsin!
 
 Dəlilər təzim edirlər.
 
@@ -81,11 +81,11 @@ Mömünlər (bunun, dalınca). Allah sənə lənət eləsin!
 
 Fərraş Şimrəli dəliləri tutub saxlayır, həkim də gəlib durur mömünlərin qabağında.
 
-Fərraş Şimrəli (dəlilərə). Dayanın, hara qaçırsınız? Iki saatdı sizi axtarıram. Bu saat sizi aparacağam dəlixanaya, orada ağlınız
+Fərraş Şimrəli (dəlilərə). Dayanın, hara qaçırsınız? İki saatdı sizi axtarıram. Bu saat sizi aparacağam dəlixanaya, orada ağlınız
 
 başınıza gələr və dəxi həzrətin tuman bağını məzhəkəyə qoymazsınız.
 
-Hacı Islam (fərraşa). Ay Şimrəli, allah sənə Kərbəla qismət eləsin, allah valideyninə rəhmət eləsin; bu dəlinin öhdəsindən bəlkə sən gələsən; yoxsa, vallahi, biabır olduq. Bir də bu məluna deyən gərək, axı sənin həzrətin tuman bağı ilə nə işin var? Qurban olum həzrətin tumanına da, tuman bağına da!
+Hacı İslam (fərraşa). Ay Şimrəli, allah sənə Kərbəla qismət eləsin, allah valideyninə rəhmət eləsin; bu dəlinin öhdəsindən bəlkə sən gələsən; yoxsa, vallahi, biabır olduq. Bir də bu məluna deyən gərək, axı sənin həzrətin tuman bağı ilə nə işin var? Qurban olum həzrətin tumanına da, tuman bağına da!
 
 Mömünlər (ağlaya-ağlaya). Tuman bağına qurban olum, ya seyyidüş-şühəda! (Başlarına döyürlər).
 

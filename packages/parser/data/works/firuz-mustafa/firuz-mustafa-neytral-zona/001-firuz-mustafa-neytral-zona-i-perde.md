@@ -83,7 +83,7 @@ VASİF ortada: - iki postun arasındakı “neytral zonada” dayanıb. Onun əl
 
 **1-ci Sərhədçi** — Bunun mənə bir dəxli var ki, sən nə ilə keçmisən o postu? *(Eyhamla)*. Bəlkə ayrı şeylə keçmisən. *(Barmaqlarını birbirinə sürtür)*. Hə?.. Hımm...
 
-**Vasif** — Nə? Yox! Qətiyyən! Mən sərhədi qayda-qanunla keçmİŞəm.
+**Vasif** — Nə? Yox! Qətiyyən! Mən sərhədi qayda-qanunla keçmişəm.
 
 **1-ci Sərhədçi** — “Qayda-qanunla”?.. Hə, aydındır.
 

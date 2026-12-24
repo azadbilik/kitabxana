@@ -473,7 +473,7 @@ Namərdlərin siyasəti
 Böldü bölgə-bölgə bizi.
 Biz ki, günəş ölkəsiydik
 Öldürdü bu kölgə bizi.
-Itirmişik, ötürmüşük
+İtirmişik, ötürmüşük
 Biz ölkəni, ölkə bizi.
 Yolumuzu azdıq, Vətən,
 Ey satılan, ey alınan

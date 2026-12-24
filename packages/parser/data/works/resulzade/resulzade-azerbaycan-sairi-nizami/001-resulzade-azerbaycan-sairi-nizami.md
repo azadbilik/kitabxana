@@ -15,7 +15,7 @@ status: DRAFT
 Şairlikdəki əsrar pərdəsi,
 Peyğəmbərliyindir bir kölgəsi.
 Tanrı hüzurunda sıra tutmuşlar;
-Ikinci şairlər, ilkin peyğəmbərlər.
+İkinci şairlər, ilkin peyğəmbərlər.
 
 *Nizami*
 

@@ -26,7 +26,7 @@ Qəm deyil, mən xəstəni, bil şövqi-qəmxar öldürər.
 Düşdüm hicran dərdinə, yoxdur ümidim vəslinə,
 Vəslinə çatsam, fərəh mən zarı naçar öldürər.
 
-Istəsəm vəslini, zülmüylə rəqibin tənəsi,
+İstəsəm vəslini, zülmüylə rəqibin tənəsi,
 Hicrinə dözsəm, qəmin bu canı bimar öldürər.
 
 Çarəsizlikdən, Füzuli, dözdüm hicran dərdinə,

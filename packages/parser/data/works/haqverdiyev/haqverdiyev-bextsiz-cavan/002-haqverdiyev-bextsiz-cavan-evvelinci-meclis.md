@@ -31,7 +31,7 @@ status: DRAFT
 
 **Mirzə Qoşunəli**. (qulaq asmayıb). Mən baxıram, özözlüyümdə fikir edirəm, deyirəm, bu səxavət hər kəsdə olsa, bir ildə çörəyə möhtac olar. Amma bunun?..
 
-**Kərbəlayı Bəndəli** (onun sözünü kəsir). A kişi, atını minib çapma, bağrım çatladı. Bir söylə görək, kİmdir bu ali-vücud?
+**Kərbəlayı Bəndəli** (onun sözünü kəsir). A kişi, atını minib çapma, bağrım çatladı. Bir söylə görək, kimdir bu ali-vücud?
 
 **Mirzə Qoşunəli**.. Oğlan, məgər mən sözü başlayanda sən anlamadın? Kİmdir bu vilayətdə o vücud ki, onda ərz elədiyim sifətlər olsun, bəqeyr əz HacıSəmədağa?
 
@@ -207,7 +207,7 @@ status: DRAFT
 
 **Hacı Səmədağa**. Afərin, mirzə, sədd afərin! Həqiqət gözəl tədbirdir. Xub, bəs mən ona kimin qızını istəyim?
 
-**Mirzə Qoşunəli**. Nə qədər fikir eləsən, Məcnun bəydən yaxşısının qızını tapmayacaqsan. Əvvəla onun qızı çox gözəldir və əlavə Məcnun bəy sənin müxlisİndir. Ayağından öpüb qızını verər.
+**Mirzə Qoşunəli**. Nə qədər fikir eləsən, Məcnun bəydən yaxşısının qızını tapmayacaqsan. Əvvəla onun qızı çox gözəldir və əlavə Məcnun bəy sənin müxlisindir. Ayağından öpüb qızını verər.
 
 **Hacı Səmədağa**. Sədd afərin, mirzə! Yediyin çörək sənə halal olsun. Mən bu gün-sabah Fərhadı göndərərəm kəndə və axşamı da Məcnun bəyin evinə elçi göndərərəm. Payız girməmiş də, inşallah, toyu elərəm. (Durur ayağa.) Çox sağ ol, mirzə. Məni qeyddən qurtardın.
 

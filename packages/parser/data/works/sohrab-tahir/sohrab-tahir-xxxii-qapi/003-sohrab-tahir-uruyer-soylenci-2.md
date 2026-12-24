@@ -24,7 +24,7 @@ Yerdəyişmə qıvraq edər adamı.
 
 Boylu sona sevinirdi, gülürdü,
 Sevincini turpar ilə bölürdü,
-Ilk sevgidir ilk körpəsi, bilirdi,
+İlk sevgidir ilk körpəsi, bilirdi,
 Yerdəyişmə qıvraq edər adamı.
 
 Tutulmuşdu o Şamxatı görəndən,

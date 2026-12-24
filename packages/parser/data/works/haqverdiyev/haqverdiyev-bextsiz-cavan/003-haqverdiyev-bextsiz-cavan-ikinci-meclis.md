@@ -163,12 +163,12 @@ Kəndə gedəcəksən, məhəl qoymayacaq, deməyəcək ki, ağa gəlib, gedim o
 
 **Hacı Səmədağa**. Bala, mən deyəni sən başa düşmürsən. Ta bir müddət bəylik eləməyincə bilməyəcəksən. Gedib bir para sarsaqsarsaq kitablar oxuyubsan, oturub danışırsan. O kitab yazanın heç biri nə bəydir, nə rəiyyət. Avara-avara adamlardır. Ancaq aralıq qarışdırırlar. Rəiyyət nədir, dövlət nədir, elm nədir, sənət nədir? Rəiyyət ki dövlətləndi, gərək bəy baş götürsün kənddən çıxsın.
 
-**Fərhad**. Əlbəttə, gərək çıxsın! Nə istəyir bəy bu yazıq rəiyyətdən? Açıq danışmaq istəyirəm, Allahın yerini kim sənə məxsus edibdir? Nə səbəbə yer sənin olsun? Niyə bəy öz zəhməti ilə çörək yeməsin? Məgər bu, insan sifətidir? Siz rəiyyətə heyvan deyirsiniz. Öz alnının təri ilə çörək qazanan heyvan deyil, bəlkə xalis bir insandır! Kifayətdir min illərlə camaatı əsir edib öz həmcinsiniz insanın qanını sorduğunuz! Hər kəs öz hüququnu tanısa yaxşıdır. Heç kimin ixtiyarı yoxdur desin ki, yer mənİmdir. Yer Allahındır və hər kəs gərək o yerdən aldığı mənfəətə tək özü sahiblik edə.
+**Fərhad**. Əlbəttə, gərək çıxsın! Nə istəyir bəy bu yazıq rəiyyətdən? Açıq danışmaq istəyirəm, Allahın yerini kim sənə məxsus edibdir? Nə səbəbə yer sənin olsun? Niyə bəy öz zəhməti ilə çörək yeməsin? Məgər bu, insan sifətidir? Siz rəiyyətə heyvan deyirsiniz. Öz alnının təri ilə çörək qazanan heyvan deyil, bəlkə xalis bir insandır! Kifayətdir min illərlə camaatı əsir edib öz həmcinsiniz insanın qanını sorduğunuz! Hər kəs öz hüququnu tanısa yaxşıdır. Heç kimin ixtiyarı yoxdur desin ki, yer mənimdir. Yer Allahındır və hər kəs gərək o yerdən aldığı mənfəətə tək özü sahiblik edə.
 
 **Hacı Səmədağa** (Mirzəyə). Vallah, bu uşaq deyəsən dəli olub. Gedib kənddə bir-iki belə söz danışsa, camaatı bilmərrə bizim üzümüzə durğuzacaq. Axırda da erməni Simonun oğlu kimi qollarını bağlayıb göndərəcəklər birbaş Sibirə. (Fərhada) Qurban ın olum, ağlını başına cəm elə, bu sözləri burada danışdın, keçər, daha gedib kənddə danışma! Nə eləyək, elə ki mən də öldüm, kəndə sahidik elədin onda özün bil. (Mirzəyə) Mirzə, dahı bunu danışdırmaq xatadır, gedək.
 
 Gedirlər.
 
-**Fərhad** (dallarınca). Gedin, gedin, bir vaxt olar, sizdən hesab istərlər. Bu dilləri onda danışarsınız. Hələ bir müddət isti otaqlarda, yumşaq yorğandöşəklərdə istirahət edin, amma sizi öz zəhmətləri ilə bəsləyənlər soyuqdan, acından qırılsınlar. Nainsaf zalımlar, bimürüvvət cəlladlar! Hələ dövran sizİndir. Amma bunu yəqin edin ki, buynuzsuz qoçun qisasını, buynuzlu qoçda qoymazlar! Batar sizin kimi xunxar cəlladlar!
+**Fərhad** (dallarınca). Gedin, gedin, bir vaxt olar, sizdən hesab istərlər. Bu dilləri onda danışarsınız. Hələ bir müddət isti otaqlarda, yumşaq yorğandöşəklərdə istirahət edin, amma sizi öz zəhmətləri ilə bəsləyənlər soyuqdan, acından qırılsınlar. Nainsaf zalımlar, bimürüvvət cəlladlar! Hələ dövran sizindir. Amma bunu yəqin edin ki, buynuzsuz qoçun qisasını, buynuzlu qoçda qoymazlar! Batar sizin kimi xunxar cəlladlar!
 
 *Pərdə*

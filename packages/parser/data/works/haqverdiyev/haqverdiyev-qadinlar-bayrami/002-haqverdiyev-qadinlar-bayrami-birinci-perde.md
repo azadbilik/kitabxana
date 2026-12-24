@@ -14,7 +14,7 @@ status: DRAFT
 *Əhvalat Azərbaycan kəndlərindən birində vaqe olur. Qolçomaq Zamanın*
 *evində kəndin hampalarından bir neçə nəfər əyləşmişlər.*
 
-**Zaman**. A kişilər, biz hamımız bu saat binamus olmuşuq! Bundan sonra biz adımızı kişi qoyub başımıza papaq geyib, el içinə çıxa bilməyəcəyik. Arvadları gətirib mİndiriblər bizim boynumuza. İmdi, odur, qudurublar, hərəsinin ağzından bir loğaz çıxır! Bu yazıqcığaz başı qapazlı, qoyun kimi arvadların hər biri qızmış şirə dönüb, düşüblər bizim canımıza! Üstlərinə əl qaldırsan, deyir, bu saat gedib şikayət elərəm, səni tutub qazamata salarlar!
+**Zaman**. A kişilər, biz hamımız bu saat binamus olmuşuq! Bundan sonra biz adımızı kişi qoyub başımıza papaq geyib, el içinə çıxa bilməyəcəyik. Arvadları gətirib mindiriblər bizim boynumuza. İmdi, odur, qudurublar, hərəsinin ağzından bir loğaz çıxır! Bu yazıqcığaz başı qapazlı, qoyun kimi arvadların hər biri qızmış şirə dönüb, düşüblər bizim canımıza! Üstlərinə əl qaldırsan, deyir, bu saat gedib şikayət elərəm, səni tutub qazamata salarlar!
 
 **Feyzi**. Canım, heç zad deyil, yəqin dünyanın axırıdır! Bundan qabaq toyuq xoruz kimi banlayanda başını kəsirdilər. İmdi toyuqlar hamısı xoruz olublar. Gərək İmdi də xoruzlar yumurta üstündə cücə çıxardalar.
 
@@ -24,7 +24,7 @@ Balakişi. Yumurta üstündə yatıb cücə çıxartmaq bu saat elə mənim peş
 
 **Zaman**. Yox, canım, buna bir təhər çəkmək lazımdır. Arvad cəhənnəm, pisdir, boşarsan gedər işinə. Bundan da yaman dərdimiz var. Arvadlara baxıb qızlarımız da pis öyrənirlər. İmdi qızların hərəsi qoltuğuna bir kitab vurubdur ki, dərs oxumağa gedirəm. Qızlarımız da oxudular, molla oldular, işimiz bitdi. Başlayacaqlar cavan oğlanlara kağız yazmağa, onda gəl eşşəyini palçıqdan çıxart da! Arvad, atanın gorunu sevirsən, arı, namusu yemisən, Allah əzabını versin, barı bu qızları rahat qoy, məni binamus eləmə! Deyir, axmaq danışma, köhnə fikirləri başından çıxart, qızla oğlanın nə təfavütü var? Qız da oğlan kimi insan deyilmi? O da istəməzmi ki, açıq gözlə dünya işığına baxsın? Bilmirəm mürtədin qızı bu dilləri haradan öyrənibdir? Məni belə danışığa basır ki, lap mat qalıb, cavab da verə bilmirəm.
 
-**Feyzi**. Bir gün arvadı çağırıb dedim, ya arvad, gəl əyri oturaq, düz danışaq. Sən bilmərrə abrı, həyanı qurşağına düyünləmisən. Mən də olmuşam binamus. Gündə bir qaçırsan sobranyalara, yığıncaqlara, nəmənəqomlara, adlarını da dilim tutmur. O günləri də deyir ki, gedib şurada kişilərin içində danışırmış. İmdi ki belədir, deyirəm, elə birdibli boşan get! Ondan sonra nə qələt eləyəcəksən, özün bilərsən. Deyir, çox danışma, boşanmaq lazım olsa, sənə deyərəm. Deyirəm, ay ala donquzun qızı, səni boşamaq ixtiyarı məndədir, ya yox? Deyir, onlar keçmiş ola! O sənin şəriətİndir. Deyirəm, arvad, şəriətə də şəkk gətirirsən? Deyir, bu şəriəti yazan hamısı kişilərdir, arvadlar yazsaydılar, belə yazmazdılar.
+**Feyzi**. Bir gün arvadı çağırıb dedim, ya arvad, gəl əyri oturaq, düz danışaq. Sən bilmərrə abrı, həyanı qurşağına düyünləmisən. Mən də olmuşam binamus. Gündə bir qaçırsan sobranyalara, yığıncaqlara, nəmənəqomlara, adlarını da dilim tutmur. O günləri də deyir ki, gedib şurada kişilərin içində danışırmış. İmdi ki belədir, deyirəm, elə birdibli boşan get! Ondan sonra nə qələt eləyəcəksən, özün bilərsən. Deyir, çox danışma, boşanmaq lazım olsa, sənə deyərəm. Deyirəm, ay ala donquzun qızı, səni boşamaq ixtiyarı məndədir, ya yox? Deyir, onlar keçmiş ola! O sənin şəriətindir. Deyirəm, arvad, şəriətə də şəkk gətirirsən? Deyir, bu şəriəti yazan hamısı kişilərdir, arvadlar yazsaydılar, belə yazmazdılar.
 
 **Zaman**. Qardaşlar, burada oturub boğaz yırtmaqdan fayda yoxdur. Durun, buradan hamımız gedək molla Xəlil axundun yanına. Yenə o bizdən ağıllıdır. Görək nə məsləhət görəcək. Bu tüstü bir bizim bacamızdan çıxmır, hamının bacasından çıxır.
 
@@ -50,7 +50,7 @@ Balakişi. Nə eyib elər, arvadınla da bir danış. Yəqin onun da bir sözü 
 
 **Hadi**. Eybi yoxdur, danış, sabah cavabına gələrəm.
 
-Balakişi. Inşallah, əliniz yaxşı yağa bulaşar. İmdi qalx, Zaman kişi, düş qabağa, gedək, görək axund bizə nə yol göstərəcək.
+Balakişi. İnşallah, əliniz yaxşı yağa bulaşar. İmdi qalx, Zaman kişi, düş qabağa, gedək, görək axund bizə nə yol göstərəcək.
 
 **Zaman**. Siz yavaş-yavaş gedin, mən də daldan gəlib sizə çataram. Qonaqlar bir-bir çıxırlar.
 

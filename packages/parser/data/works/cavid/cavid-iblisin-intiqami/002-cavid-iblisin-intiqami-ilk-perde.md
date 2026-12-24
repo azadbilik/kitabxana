@@ -122,7 +122,7 @@ Bağlanmadıq hiç bir yurda, hiç bir elə.
 
 İb lis. Söylə nə var, nə xəbər?
 
-**Dördüncüşeytan**. Ispaniya getdikcə qarışır. Hər könüldə kin və dəhşət, hər ağızda qan qoqusu var. Ölkə və xalq ikiyə bölünmüş. Bir yanda cümhuriyyətçilər ilə inqilabçılar, bir yanda faşizm generalları ilə qiyamçılar!.. (Öksürdükdən sonra) Lakin...
+**Dördüncüşeytan**. İspaniya getdikcə qarışır. Hər könüldə kin və dəhşət, hər ağızda qan qoqusu var. Ölkə və xalq ikiyə bölünmüş. Bir yanda cümhuriyyətçilər ilə inqilabçılar, bir yanda faşizm generalları ilə qiyamçılar!.. (Öksürdükdən sonra) Lakin...
 
 İb lis (qızğın). Lakin!.. Lakin!.. O nə deməkdir?
 
@@ -180,7 +180,7 @@ Oh, nə alçaq mühit, nə qorqunc əsr!.. Əcəba mədəniyyət maskasında giz
 
 **Arif**. Ah nə dəhşət!.. (Bayılıb havuz kənarındakı sıra üzərinə yıqılır)
 
-İb lis. Saqın, bir də həddini aşma! Imdi bayılsan bir də qiyamətdə ayılacaqsın. (Uzaqlaşır)
+İb lis. Saqın, bir də həddini aşma! İmdi bayılsan bir də qiyamətdə ayılacaqsın. (Uzaqlaşır)
 
 *Köşkdə həzin və şikayətli musiqi çalınır. Bu halda gözəl qiyafətli, munis baqışlı*
 *Sima izindən ayrılmayan tunc geyimli, yağız çöhrəli Tuncərlə bərabər ağaclıqdan*

@@ -29,7 +29,7 @@ Hay saldı: qoluma qolun toxundu,
 Bilmədim, gözlərim yatırdı, qoyma.
 
 Baxıram təhrinə biçdi, bədzatdı,
-İblis kimi bİŞmiş işə su qatdı.
+İblis kimi bişmiş işə su qatdı.
 Nağıldakı küpəgirən arvaddı,
 Şuma balıq əkdi, bitirdi qoyma.
 

@@ -80,13 +80,13 @@ Pəri sümükləri çıxmış quru əlini gözünün üstünə qoyub bir də diq
 
 Məhəmməd gülümsədi:
 
-– Xətəri yoxdur, Veysəl kİŞi. Nigaran qalma. Sirkə tünd olar, neylər? Öz qabını sındıra! İstəyir lap bir ləşkər gəlsin... Mənə nə istiliyi, nə sərinliyi?..
+– Xətəri yoxdur, Veysəl kişi. Nigaran qalma. Sirkə tünd olar, neylər? Öz qabını sındıra! İstəyir lap bir ləşkər gəlsin... Mənə nə istiliyi, nə sərinliyi?..
 
 – Elə demə, Məhəmməd. İgid gərək ehtiyatın əldən qoymaya! Məhəmmədin gözləri parıldadı.
 
-– Veysəl kİŞi, Məhəmməd sən deyən də deyil ha, çomağını özündən aralı qoysun. Quş quşluğuyla, bir gözü açıq yatır. O ki biz olaq. Veysəl süfrəyə əyləşdi. Pəri onlara çay süzdü. Araya yuxa, qatıq qoyuldu. Bir müddət heç biri dinmədi. Ər və arvad Məhəmmədin sakit sifətinə baxdıqca içəridən çəkir, təşvişə düşdüklərini üzə vururdular. Qorodovoylar hər bir dəqiqə bənd-bərəni kəsərək Məhəmmədin dalınca içəri soxula bilərdilər. Veysəlin üzüldüyü özü sərindən deyil, Məhəmməd üçün idi. Məhəmməd isə eşikdə havanın bozarmasına baxmayaraq, tələsmədən çay honuldadır, söhbət üstünə söhbət qatırdı.
+– Veysəl kişi, Məhəmməd sən deyən də deyil ha, çomağını özündən aralı qoysun. Quş quşluğuyla, bir gözü açıq yatır. O ki biz olaq. Veysəl süfrəyə əyləşdi. Pəri onlara çay süzdü. Araya yuxa, qatıq qoyuldu. Bir müddət heç biri dinmədi. Ər və arvad Məhəmmədin sakit sifətinə baxdıqca içəridən çəkir, təşvişə düşdüklərini üzə vururdular. Qorodovoylar hər bir dəqiqə bənd-bərəni kəsərək Məhəmmədin dalınca içəri soxula bilərdilər. Veysəlin üzüldüyü özü sərindən deyil, Məhəmməd üçün idi. Məhəmməd isə eşikdə havanın bozarmasına baxmayaraq, tələsmədən çay honuldadır, söhbət üstünə söhbət qatırdı.
 
-– Təzə nə xəbər var, Veysəl kİŞi? - deyə Məhəmməd sözünü əsl məqsəd üstünə gətirib çıxartdı. - Eşitdim ki, Çardaxlardan iki nəfər dustaq gətiriblər.
+– Təzə nə xəbər var, Veysəl kişi? - deyə Məhəmməd sözünü əsl məqsəd üstünə gətirib çıxartdı. - Eşitdim ki, Çardaxlardan iki nəfər dustaq gətiriblər.
 
 Veysəl sınayıcı nəzərlərlə altdan-yuxarı Məhəmmədi süzdü:
 

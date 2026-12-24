@@ -34,7 +34,7 @@ Elm əhli, deyirlər ki, alır dərsini səndən.
 Artıq yetişib vəqti bizə göstər ədalər,
 Gəl ayna kimi dünyanı sən, əks elə, göstər.
 
-Incə danışıqla bizə hər sirri bəyan et,
+İncə danışıqla bizə hər sirri bəyan et,
 Bu fani həyatın açaraq əslini öyrət!
 
 Gəl! Gəl ki, Firidunların o şadlıq ilindən,
@@ -91,7 +91,7 @@ Bir ərrə, bir od, bir də qılıncdan yedilər qəm.
 Dəf şəklinə düşdüm qurtarıb taki bir axşam,
 Surətlə, gözəlliklə üzüm aldı bir itmam.
 
-Indisə yetən hər avara, hər bir ədəbsiz,
+İndisə yetən hər avara, hər bir ədəbsiz,
 Silləylə vurur şamü səhər, həm də səbəbsiz.
 
 Bir an bu zamanın olaraq dərdinə qafil,

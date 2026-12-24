@@ -121,7 +121,7 @@ mülazimətində olmağa rüxsət ver ki, müfariqətə taqətim yoxdur". Şe’
 Əqlissə, iqtizayi-hökmi-qəza fəsxi-əzimətə riza verməyüb, Yusuf validibüzürgvar
 və həmşireyi-vəfadar ilə vida’ edüb ixvanicəfakarlə rəvan olduqda
 Yə’qub Rubilə ayıtdı: "Sən əkbəriövladımsan, Yusufu sana tapşırdum, səndən
-istərəm". Qaliba bu səhvdən ki, demədi Allaha tapşırdum, bunca fİraqə səzavar
+istərəm". Qaliba bu səhvdən ki, demədi Allaha tapşırdum, bunca firaqə səzavar
 oldu və bunca bəlalara istehqaq buldu. Şe’r:
 
 Hiç məqsudə dəstərəs bulmaz,
@@ -274,7 +274,7 @@ kibi qət’ etdilər və ol biçarəyi tənha buraxıb ol çahın üzərinə xa
 xaşak yığub üzərindən getdilər.
 
 Rəvayətdir ki, Yusuf qeyrdən qət’i-ümid edüb kəndüsin Vacibülvücudə
-təslim etdi və qayəti-dəhşətdən bihuş olduqda Həzrəti-Izzətdən Cəbrailə hökm
+təslim etdi və qayəti-dəhşətdən bihuş olduqda Həzrəti-İzzətdən Cəbrailə hökm
 oldu: "Ya Cəbrail, ədrik’əbdi.
 
 Filhal Cəbrail Yusufu götürüb qə’ri-çahə yetürdi və hüləli-behiştdən setribədən
@@ -432,7 +432,7 @@ xacələrün xatiri üçün bir dəm müqəyyəd olduğundan sonra səni itlaq e
 getdilər, Yusuf Malikə təzərrö’ etdi ki: "Ey Malik, lütf et, bəni bir dəxi xacələrim
 didarinə müşərrəf qıl". Malik ayıtdı: "Ey fəqir, bunca cəfadən sonra bu nə
 məhəbbətdir ki, səni anlara müştaq edər?" Yusuf ayıtdı: "Ey Malik, bunlar bənim
-məxdumlarİmdir, bunlardan cəfa gördükcə ülfətim ziyadə olur". Malik təəccüb
+məxdumlarimdir, bunlardan cəfa gördükcə ülfətim ziyadə olur". Malik təəccüb
 edüb avaz yetürdi ki: "Ey əşrafi-Kən’an, tə’cil etmən ki, bu bəndə bir dəxi
 didarınıza müşərrəf olmaq istər".
 Övladi-Yə’qub təvəqqüf edüb, Yusuf zəncirin sürüyüb anlara mülhəq oldu,
@@ -451,7 +451,7 @@ Səbrilə olur murad hasil.
 müvəkkil etdilər və mütəvəccihi-darülmülki-Misr olub məhmiliəzimət
 yürütdülər. Yusufu-biçarə hər mərhələdə cərəsvar fəğan qılub və hər mənzildə
 mütəhəyyir və bizəban qalub, ənva’i-küdurətlə gedərkən yolda məqabiri-Ali-
-Ishaqə güzarı düşüb, validəsi məzarın görüb, ixtiyarsız naqədən kəndusin
+İshaqə güzarı düşüb, validəsi məzarın görüb, ixtiyarsız naqədən kəndusin
 buraxub, ol qəbri qucaqluyub fəryad etdi: "Ya ümmah, mülahizə qıl ki, bəndələr
 kibi bey’ə girüb, sariqlər kibi zəncirə çəkilüb nə üqubətlərə giriftar olmuşam".
 Qəbrdən avaz gəldi ki: "Ya vələdah ya qürrətə əynah fəsbir innəllahə mə’əssabirin"
@@ -539,7 +539,7 @@ Gəh yetür bəndən ona peyğam, gəh ondan bana.
 
 Bir gün bir ə’rabiyi-şütürsəvar şəhərdən mütəvəccihi-səhra ikən, naqə anı
 buraxıb biixtiyar Yusufun zindaninə müqabil gəlüb lisani-hal ilə Yusufə səlam
-verüb ayıtdı: "Ey pəsəndideyi-Məliki-Cəlil və ey şükufeyi-Bəni-Israil,
+verüb ayıtdı: "Ey pəsəndideyi-Məliki-Cəlil və ey şükufeyi-Bəni-İsrail,
 Kən’andan Misrə gəldim və hala Misrdən Kən’ana gedirəm; Yə’quba peyğamın
 varmı?" Yusuf ki, Yə’qub adın və Kən’an zikrin istima’ etdi, fəryadü fəğanı
 asimana yetdi. Şe’r:

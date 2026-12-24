@@ -29,5 +29,5 @@ Bəsdir bu üzrümüz, bizə öz infialımız.
 Ver bir məcal, zikrin edək biz o dəmdə ki,
 Bir söz deməkliyə daha olmaz məcalımız.
 
-Izhari-üzrdür bu, Füzuli, günah üçün
+İzhari-üzrdür bu, Füzuli, günah üçün
 Yazmış saralmış üzdə onu əşki-alımız.

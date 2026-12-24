@@ -29,7 +29,7 @@ Tez geri dönüb, gördüm mənim Dəccalabad rəfiqlərimdəndir. Bir rezin bü
 
 – Bəs sən nə iş görürsən?
 
-– Iş də görmürəm, işsiz də deyiləm; qəza məni dolaşdırıb salıb buraya, bir neçə gündən sonra qaçacağam gözəlcə Dəccalabada.
+– İş də görmürəm, işsiz də deyiləm; qəza məni dolaşdırıb salıb buraya, bir neçə gündən sonra qaçacağam gözəlcə Dəccalabada.
 
 – Necə qəza dolaşdırıb?
 
@@ -99,11 +99,11 @@ Yoldaşım başladı:
 
 – Mənim, özün bilirsən, Dəccalabadda İki oğlum var, İki qızım. Bir gün zənnlə baxıb gördüm oğlanlarım da böyüyüblər, qızlarım da. Gərək oğlanları evləndirəm, qızları da ərə verəm. Amma cibimdə təzə ay çıxanda üzünə baxmağa bir gümüş pul yox. Uşaqların fikri məni aldı.
 
-Neçə gün divanə kimi gəzdim. Bir gün dolana-dolana gedib çıxdım haman sən gördüyün “Insafiyyə” mehmanxanasına. Yadındadırmı, bir dəfə oturub, söhbət etdiyimiz yerdə, kürsü altında dağıldı. Yıxıldın, böyrün əzildi, neçə gün ondan axsadın?
+Neçə gün divanə kimi gəzdim. Bir gün dolana-dolana gedib çıxdım haman sən gördüyün “İnsafiyyə” mehmanxanasına. Yadındadırmı, bir dəfə oturub, söhbət etdiyimiz yerdə, kürsü altında dağıldı. Yıxıldın, böyrün əzildi, neçə gün ondan axsadın?
 
 – Çox yaxşı yadımdadır, hələ burası da yadımdadır ki, kürsünün pulunu da məndən aldılar.
 
-– Bəli, getdim “Insafiyyə” mehmanxanasına. Oturub mehmanxana sahibi ilə söhbət edirdik. Bu halda beş-altı nəfər iranlı daxil oldular, nömrə istədilər. Bunların altısına bir nömrə verib, hamısından başburt istədilər. Müsafirlər başburtlarını bir-bir çıxartdılar, verdilər. Bir nəfəri də başburtu kontorçuya uzadıb dedi: “Sən Allah, yaxşı yerə qoy itməsin, özgənİndir”. Iranlılar getdilər mənzillərinə. Mən kantorçudan xəbər aldım ki, məgər özgə başburtu ilə də gəzmək olar? Dedi: “Iranda olar.
+– Bəli, getdim “İnsafiyyə” mehmanxanasına. Oturub mehmanxana sahibi ilə söhbət edirdik. Bu halda beş-altı nəfər iranlı daxil oldular, nömrə istədilər. Bunların altısına bir nömrə verib, hamısından başburt istədilər. Müsafirlər başburtlarını bir-bir çıxartdılar, verdilər. Bir nəfəri də başburtu kontorçuya uzadıb dedi: “Sən Allah, yaxşı yerə qoy itməsin, özgənindir”. İranlılar getdilər mənzillərinə. Mən kantorçudan xəbər aldım ki, məgər özgə başburtu ilə də gəzmək olar? Dedi: “İranda olar.
 
 Bu kişinin işi yəqin təcilə düşüb, yoldaşının başburtunu götürüb, gəlib. Yoldaşı da bir yerə getmək istəsə gedib bir neçə manat verib, bir ayrı başburt alıb, onunla hara lazımdır, yola düşəcək. Nə dəftərə baxmaq var, nə haralı olduğunun təhqiqi var; pul ki verdin, yazıb verirlər”.
 
@@ -141,7 +141,7 @@ Mən tez yüz manat çıxarıb verdim. Təvəqqe etdim ki, mənim üçün on əd
 
 Evə gəlib, oğlanlarıma xəbər etdim ki, mənim bir-İki aylıq Rusiyaya səfərim var və tapşırdım ki, evdən, eşikdən muğayat olsunlar.
 
-Xülasə, evi böyük oğluma tapşırıb mİndim paraxoda. Birbaş getdim Hacıtərxana, düşdüm mehmanxanaya.
+Xülasə, evi böyük oğluma tapşırıb mindim paraxoda. Birbaş getdim Hacıtərxana, düşdüm mehmanxanaya.
 
 Sübh getdim keşişin qulluğuna. Söylədim ki, mən İran əhliyəm, gəlmişəm qulluğunuza ki, mən pravoslavni məzhəbinə döndərəsiniz.
 

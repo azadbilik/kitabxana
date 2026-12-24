@@ -228,7 +228,7 @@ Xəttab oğlu
 
 İştə qəhrəman bir çocuq!
 Ərəbsin, eşq olsun sana!
-Inan, səndəki məğrurluq
+İnan, səndəki məğrurluq
 Ciddən xoş göründü bana!
 Lakin tutub öz əhdimi
 Bən məhv etməliyim onu.
@@ -672,7 +672,7 @@ Səni er-gec həlak edər isyan.
 
 (Yerdən bir avuc topraq alıb havaya savurur)
 
-Sən nəsin? Iştə bir avuc topraq!
+Sən nəsin? İştə bir avuc topraq!
 Baq, düşün! Kibri at, qüruru bıraq.
 Əyri yoldan çəkil, fəsadı unut!
 Əvət, ancaq düşün də haq yolu tut.
@@ -869,7 +869,7 @@ Xəttab oğlu
 
 Ah, ölüm! Onlara dəhşətli ölüm!..
 
-(Qapıyı çalmağa başlar. Içəridən gələn xoş ahəng bir qadın səsi diqqətini cəlb edər, durub dinlər)
+(Qapıyı çalmağa başlar. İçəridən gələn xoş ahəng bir qadın səsi diqqətini cəlb edər, durub dinlər)
 
 Eşidilən  səs
 
@@ -1172,7 +1172,7 @@ Sevgili, tatlı busələr.
 
 (boş məzardan çıqar, qorqunc və istehzalı qəhqəhələrlə)
 
-Busə, həp busə! Iştə şe’rü xəyal,
+Busə, həp busə! İştə şe’rü xəyal,
 Busə, həp busə! Daima bu sual?!
 Busə pək tatlıdır mələklər için,
 Sevgi xoşdur duyan yürəklər için.

@@ -46,10 +46,10 @@ Sənsən hər könülü ovlamaq, hər başa qəsd etmək, hər bədənəişgənc
 Vəfasızlıqla qəmzədən bir ox, işvədən qılınc, nazdan xəncər çəkibsən.
 O üzün fikri ilə, o boyun yadı ilə, o xəttin qoxusu ilə,
 
-Iztirabdan ürəyim oda, başım balışa, canım yastığa düşübdür.
+İztirabdan ürəyim oda, başım balışa, canım yastığa düşübdür.
 Fəraq gecəsində könüldən çıxan atəş ulduzu yandırdı,
 
-Indi onun qığılcımından ulduz əvəzinə göz bəzənmişdir.
+İndi onun qığılcımından ulduz əvəzinə göz bəzənmişdir.
 Üzünün şamından canıma od düşüb şölə çəkdi,
 
 Belə ki, göz yaşım qəmin şiddətindən daşıb başımdan keçdi.
@@ -62,9 +62,9 @@ Ahımın ildırımından bir qorla yaşıl göy dağılar.
 Qara saçlarının qaranlığından günüm gecədir,
 
 Eşqinin dərdindən gücsüzəm, çarə edənim yoxdur.
-Ümid edirəm Imam işimin düyününü açsın.
+Ümid edirəm İmam işimin düyününü açsın.
 
-Həqq olan Imam, mütləq vəli, Quran əmini, İnsanların seçilmişi,
+Həqq olan İmam, mütləq vəli, Quran əmini, İnsanların seçilmişi,
 Kişilərin əmiri, Xorasan şahı Əli Musa Rza Cəfər.
 
 Şanlı bir İnsan ki, əgər zatının binası varlığın əsası olmasaydı,

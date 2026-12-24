@@ -107,7 +107,7 @@ Nalbənd Paşa at ayağına mıx çaldıqda bunu görüb əlini saxlayır.
 
 Əhməd bəy çatır vağzala. Karvansaranın qabağında dayanan tək, karvansaraçı Qurbanov gəlib salam verib “xoş gəldin” deyəndən sonra Mahmud bəyin çeşməyini istəyir. Əhməd bəy bunu da başa salır ki, bu, Mahmud bəy tərəfindən yoldaşlıqda bir zarafatdır.
 
-Bir neçə gün Əhməd bəyi dİndirən olmur. Bir gecə yatdığı zaman, görür qapını bərk çırpırlar. Qapını açıb görürlər açıqkəndli Səməd yüzbaşıdır.
+Bir neçə gün Əhməd bəyi dindirən olmur. Bir gecə yatdığı zaman, görür qapını bərk çırpırlar. Qapını açıb görürlər açıqkəndli Səməd yüzbaşıdır.
 
 – Səməd yüzbaşı, bu gecəyarısı xeyirdimi?
 
@@ -127,7 +127,7 @@ Bir qədər də göftgudan sonra, Səməd yüzbaşını çağırırlar evin içi
 
 – Səməd yüzbaşı, məndə çeşmək, filan yoxdur. Bəlkə səhvən götürüb evdə qoymuş olam. Oğluma yazaram tapıb aparıb versin.
 
-Beləliklə bir növ onu sakit edib yola salırlar. Xülasə, Əhməd bəy Tiflisə gedir, çeşmək istəyirlər. Gəncəyə gedir, həmçinin, Bakıya, həmçinin. Axır labüd qalıb baş götürüb Türküstana qaçır. Burada İki il qalır. Daha Türküstanda onu dİndirən olmur. İki ildən sonra yenə qayıdar Qafqaza, şəhərə getməyib, Aclar kəndinə gedib Abbas bəyin evinə düşür.
+Beləliklə bir növ onu sakit edib yola salırlar. Xülasə, Əhməd bəy Tiflisə gedir, çeşmək istəyirlər. Gəncəyə gedir, həmçinin, Bakıya, həmçinin. Axır labüd qalıb baş götürüb Türküstana qaçır. Burada İki il qalır. Daha Türküstanda onu dindirən olmur. İki ildən sonra yenə qayıdar Qafqaza, şəhərə getməyib, Aclar kəndinə gedib Abbas bəyin evinə düşür.
 
 Qış gecələrinin birində Əhməd bəy və Abbas bəy buxarı kənarında əyləşib turac kababı yedikləri halda, görürlər qapı açıldı. Bir nəfər başı, gözü sarıqlı girdi içəri. Bu adam başlığını başından açınca tanımır.
 

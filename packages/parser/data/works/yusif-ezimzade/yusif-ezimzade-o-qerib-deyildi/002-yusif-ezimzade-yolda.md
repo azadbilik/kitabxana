@@ -598,7 +598,7 @@ O, mənim sözümü deyəsən eşitmədi, bəlkə də qulaq ardına vurdu. Fikri
 
 – Qardaşını deyirəm. Orda niyə qalsın axı? Düzdür, ora da sovet torpağıdır, orda da bizim qardaşlarımız, bacılarımız yaşayır. Ancaq, hər necə olsa, qərib yerdir. Gətir onu Bakıya, qoy doğma torpaqda yatsın, canı qızsın...
 
-Ax, insan qəlbi, insan qəlbi! Sənin böyüklüyünü, əzəmətini nə ilə ölçmək olar, nə ilə müqayisə eləmək olar?! Mən, qarşımda durub, dolmuş gözlərini üzümə zilləyən və öz doğma övladının həsrətini çəkirmiş kimi intizarla, səbirsizliklə məndən savab gözləyən bu qadına nə deyə bilərdim? Belə hallarda, adətən, adam cavab verməyə çətinlik çəkir, daha doğrusu, deməyə söz tapa bilmir. Çünki ürək sözlə yox, adamın qanından, canından, bütün varlığından süzülüb gələn hisslə dolu olur və bu hissləri büruzə verməyə cəhd eləyəndə öz gücsüzlüyünə heyfsilənməyə bilmirsən. Indi mən də belə bir vəziyyətdə idim. Nəhayət, bir təhər həyəcanımı boğub dedim:
+Ax, insan qəlbi, insan qəlbi! Sənin böyüklüyünü, əzəmətini nə ilə ölçmək olar, nə ilə müqayisə eləmək olar?! Mən, qarşımda durub, dolmuş gözlərini üzümə zilləyən və öz doğma övladının həsrətini çəkirmiş kimi intizarla, səbirsizliklə məndən savab gözləyən bu qadına nə deyə bilərdim? Belə hallarda, adətən, adam cavab verməyə çətinlik çəkir, daha doğrusu, deməyə söz tapa bilmir. Çünki ürək sözlə yox, adamın qanından, canından, bütün varlığından süzülüb gələn hisslə dolu olur və bu hissləri büruzə verməyə cəhd eləyəndə öz gücsüzlüyünə heyfsilənməyə bilmirsən. İndi mən də belə bir vəziyyətdə idim. Nəhayət, bir təhər həyəcanımı boğub dedim:
 
 – Əlbəttə, mən buna çalışaram.
 
@@ -834,7 +834,7 @@ Səkinin üstündə, otuzluq lampanın işığında əyləşən Gültəkinlə Fa
 
 – Gedək onların yanına, - deyə Nigar sükutu pozdu.
 
-– Yox. Istəmirəm.
+– Yox. İstəmirəm.
 
 Nigar danışmadı. Mən, göydə sayrışan ulduzlara baxıb yavaşca dedim:
 

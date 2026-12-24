@@ -17,7 +17,7 @@ Eşq odunda yanıb axırda külə döndüm mən.
 Kuyinin gülşəninin, gül üzünün həsrətiyəm,
 Könlümü açmaz, odur vəchi, nə gül, nə gülşən.
 
-Istərəm ölmək ilə qəmdən olam bəlkə xilas,
+İstərəm ölmək ilə qəmdən olam bəlkə xilas,
 Öldürərsə məni qəmdən, gəzib əğyar ilə sən.
 
 Bənzərəm vadiyi-eyməndə yanar bir ağaca,

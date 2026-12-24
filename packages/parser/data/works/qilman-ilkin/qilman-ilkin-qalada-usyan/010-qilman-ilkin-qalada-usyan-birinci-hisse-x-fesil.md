@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/her_konu-2018/2554-2-Qilman_Ilkin-Sechilmish_Eserleri-2-Baki-2006-408s.pdf#page=7
 status: DRAFT
 ---
-Poruçik Varlamov səkkizinci rotanın qışlalarından birində gecəyarısı baş vermİŞ hadisəni həmin saat podpolkovnikə xəbər vermək üçün onu yuxudan oyatmağa ürək eləmədi. Əhvalat isə sübhün gözü açılan kimi bütün batalyona yayılmışdı. Varlamov özünün şəxsi təşəbbüsü ilə üstü açılmış bu məsələni podpolkovnikə danışmaq üçün hələ Dobrovolski yatağından qalxmamış onun qəbul otağının qapısını kəsdirdi. Lakin podpolkovnik gecəki əhvalatdan müxtəsər də olsa xəbər tutmuşdu; Varlamovu görən kimi, sorğu-sualsız, birdən-birə kələfin ucundan yapışdı:
+Poruçik Varlamov səkkizinci rotanın qışlalarından birində gecəyarısı baş vermiş hadisəni həmin saat podpolkovnikə xəbər vermək üçün onu yuxudan oyatmağa ürək eləmədi. Əhvalat isə sübhün gözü açılan kimi bütün batalyona yayılmışdı. Varlamov özünün şəxsi təşəbbüsü ilə üstü açılmış bu məsələni podpolkovnikə danışmaq üçün hələ Dobrovolski yatağından qalxmamış onun qəbul otağının qapısını kəsdirdi. Lakin podpolkovnik gecəki əhvalatdan müxtəsər də olsa xəbər tutmuşdu; Varlamovu görən kimi, sorğu-sualsız, birdən-birə kələfin ucundan yapışdı:
 
 – Hə, poruçik, məlumat ver! – deyə kabinetinə keçdi, Varlamov da onun dalınca içəri girdi.
 

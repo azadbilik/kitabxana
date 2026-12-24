@@ -29,7 +29,7 @@ Ta gəlib eyləsin bu rəmzi bəyan.
 Oldu Bəhlul qarğı atə süvar,
 Səyrədə-səyrədə gəlib rəhvar.
 Etdilər ta ki macəranı bəyan,
-İkİ barmağını bu etdi əyan.
+İki barmağını bu etdi əyan.
 Görcək ol əl çəkildi dəryayə,
 Qaldılar mat bu müəmmayə.
 Dedi Bəhlulə şəh ki, ey dana,

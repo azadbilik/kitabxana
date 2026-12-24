@@ -30,7 +30,7 @@ Rozanın gözləri parıldadı.
 
 Qriqori çıxdı. Həyətdən köhnə taxta pilləkənlərlə Rozanın mənzilinə qalxdı.
 
-Kiçik otaq onun ilk dəfə gördüyü kimi idi: həmin ağır hava, həmin his çəkmİŞ divarlar. Çarpayının üstündə divara vurulmuş çılpaq qadın şəkillərinə də əl deyilməmişdi. Yenə də divardakı əlüzyuyandan tasa su damcılayırdı... Qriqori həyət tərəfə açılan pəncərənin pərdəsini azca aralayıb baxdı. Həyətdə heç kəs görünmürdü. Köhnə saatın zənciri az qala yerə dəyəcəkdi. Yaxınlaşıb onu yuxarı çəkdi. Çarpayının baş tərəfindəki çılpaq qadınların şəkillərinə baxdı. Bunların bəziləri jurnallardan kəsilmişdi, bəziləri isə foto idi. Qadınların gözəlliyinə söz ola bilməzdi. Çılpaq bədənləri sanki ağ mərmərdən yonulmuşdu. Qriqori həsrətlə onlara tamaşa edərkən birdən səsə geri qanrılıb baxdı. Roza idi. Onun otağa nə vaxt girdiyinə təəccüb qaldı. Roza qolları qoynunda ona baxır və gülümsəyirdi:
+Kiçik otaq onun ilk dəfə gördüyü kimi idi: həmin ağır hava, həmin his çəkmiş divarlar. Çarpayının üstündə divara vurulmuş çılpaq qadın şəkillərinə də əl deyilməmişdi. Yenə də divardakı əlüzyuyandan tasa su damcılayırdı... Qriqori həyət tərəfə açılan pəncərənin pərdəsini azca aralayıb baxdı. Həyətdə heç kəs görünmürdü. Köhnə saatın zənciri az qala yerə dəyəcəkdi. Yaxınlaşıb onu yuxarı çəkdi. Çarpayının baş tərəfindəki çılpaq qadınların şəkillərinə baxdı. Bunların bəziləri jurnallardan kəsilmişdi, bəziləri isə foto idi. Qadınların gözəlliyinə söz ola bilməzdi. Çılpaq bədənləri sanki ağ mərmərdən yonulmuşdu. Qriqori həsrətlə onlara tamaşa edərkən birdən səsə geri qanrılıb baxdı. Roza idi. Onun otağa nə vaxt girdiyinə təəccüb qaldı. Roza qolları qoynunda ona baxır və gülümsəyirdi:
 
 – Gözəldirlərmi? Xoşuna gəlirmi?
 

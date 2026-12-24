@@ -39,11 +39,11 @@ Nütfəsi, xilqəti, zatı gözəldi,
 İnan, bu sözlərim, bil, həqiqətdi.
 
 Nuri-irəhmətdən aldı dəstəmaz,
-Iki rəkət əda eylədi namaz.
+İki rəkət əda eylədi namaz.
 Üz tutdu dərgaha izd ilə niyaz:
 – Xudaya, tavaqqam səndən ümmətdi.
 
-Həbibullah mindi Irəfrəf atın,
+Həbibullah mindi İrəfrəf atın,
 Xaliqi-ləmyəzəl verdi baratın,
 Bizə vacib olan sövmü salatın,
 Üç hissəsin qoydu, birisin gətdi.

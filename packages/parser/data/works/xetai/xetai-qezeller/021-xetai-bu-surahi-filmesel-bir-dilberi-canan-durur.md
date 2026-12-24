@@ -31,7 +31,7 @@ Yoxsa, cənnət məclisində tubiyi-rizvan durur.
 Cami-Cəmşidi-Cəmin dövrani xətm oldu tamam
 Dövri-cam indi anındır kim, şəhi-dövran durur.
 
-Budur ol ayineyi Iskəndəri-gitinüma,
+Budur ol ayineyi İskəndəri-gitinüma,
 Munda rövşəndir cahanda hər nə kim, pünhan durur.
 
 Bu sürahidən məvali dolduranda dustkam,

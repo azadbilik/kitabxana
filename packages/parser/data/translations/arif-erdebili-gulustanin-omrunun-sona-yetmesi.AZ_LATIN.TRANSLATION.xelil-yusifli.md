@@ -91,7 +91,7 @@ Laləüz sənəmlər üz cıran oldu,
 Mişkinsaç gözəllər saçını yoldu.
 Ustad arvadının, bir də ustadın,
 Ahından qan olub gözü Fərhadın.
-GəlmİŞ səhər vaxtı aha-əfğana,
+Gəlmiş səhər vaxtı aha-əfğana,
 Quşlar, balıqlar da ağladı ona.
 Odur Gülüstanın dağından yaman,
 Qanlara qərq olub bağ ilə bustan.

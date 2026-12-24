@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Vaqe olur Hafizə xanımın evində. Əmrah və Sayad ev süpürürlər.*
 
-**Əmrah**. Eh, nökərçilik də bir kişilik deyil, ayda iki manat məvacib verirlər, onu da adama zəhrimardan pis eləyirlər. Vallah, hamballıq bunun yanında bir xanlıqdır. Gündüz get işlə, axşam da gəl bir yorğan qırağındanzaddan çək başına, xorhaxor nə qədər kefİndir yat. Bir adam da deyə bilməsin ki, ayağın yandı, geri çək.
+**Əmrah**. Eh, nökərçilik də bir kişilik deyil, ayda iki manat məvacib verirlər, onu da adama zəhrimardan pis eləyirlər. Vallah, hamballıq bunun yanında bir xanlıqdır. Gündüz get işlə, axşam da gəl bir yorğan qırağındanzaddan çək başına, xorhaxor nə qədər kefindir yat. Bir adam da deyə bilməsin ki, ayağın yandı, geri çək.
 
 **Sayad**. Boyunu yerə soxum sənin, utanmırsan da adını kişi qoyubsan.
 
@@ -63,7 +63,7 @@ status: DRAFT
 
 **Sayad**. Girəndə nə qayırıram?
 
-**Hafizəxanım**. Nə qayırıram? Canına dərd qayırırsan. O nə sürmədir gözünə çəkibsən? Itil buradan. (Sayad gedir, Əmraha.) Yaxına gəl, hara gedirsən?
+**Hafizəxanım**. Nə qayırıram? Canına dərd qayırırsan. O nə sürmədir gözünə çəkibsən? İtil buradan. (Sayad gedir, Əmraha.) Yaxına gəl, hara gedirsən?
 
 **Əmrah**. Ağam pul verib, gedirəm papiros almağa.
 

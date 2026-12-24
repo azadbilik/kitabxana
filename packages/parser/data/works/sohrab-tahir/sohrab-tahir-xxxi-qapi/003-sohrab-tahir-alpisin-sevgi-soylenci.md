@@ -135,7 +135,7 @@ Sevgi nədir, çoxu bunu dadmayıb,
 Dadan varsa istəyinə çatmayıb.
 
 Dedi: – Sənə toxunmuram, anan var,
-Ilk sevgimin şahlar şahı Sonan var,
+İlk sevgimin şahlar şahı Sonan var,
 Sevgi vardır, ona məntək yanan var,
 Sevgi nədir, çoxu bunu dadmayıb,
 Dadan varsa istəyinə çatmayıb.
@@ -156,7 +156,7 @@ Dadan varsa istəyinə çatmayıb.
 
 Alpis dedi: – Gəl oturaq danışaq,
 Bu Üstyerdə iki kişi barışaq,
-Istəyirsən lap vuruşaq, yarışaq,
+İstəyirsən lap vuruşaq, yarışaq,
 Biz Sonadan, kimi sevir, soruşaq,
 Üçlük quraq, biz Altyerə qarışaq,
 Sevgi nədir, çoxu bunu dadmayıb,
@@ -173,14 +173,14 @@ Dadan varsa istəyinə çatmayıb.
 – Sən Sonadan əl çək, o qız gəlindir,
 Bir könlü var, dənizlərdən dərindir,
 Sənə qarşı dəmir kimi sərindir,
-Ilk sevgimiz bizə dönməz kəbindir,
+İlk sevgimiz bizə dönməz kəbindir,
 Sevgi nədir, çoxu bunu dadmayıb,
 Dadan varsa istəyinə çatmayıb.
 
 Şimşəkquyruq gözdən itdi bir anda,
 Alpis güldü, həm ağladı yalandan,
 O yapışdı yenə yaxşı, yamandan,
-Istədi ki qıtlıq sala hər yanda,
+İstədi ki qıtlıq sala hər yanda,
 Sevgi onu süpürlədi yamanca,
 Sevgi nədir, çoxu bunu dadmayıb,
 Dadan varsa istəyinə çatmayıb.

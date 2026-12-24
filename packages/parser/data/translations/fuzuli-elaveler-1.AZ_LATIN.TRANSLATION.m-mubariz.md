@@ -237,7 +237,7 @@ Hər əsir qəlb onu azadlığa ünvan etmiş.
 Tərk qılmış onu həsrətlə yanan aşiqlər,
 Sanki quşlar, qış olub, tərki-gülüstan etmiş.
 
-Intizarini çəkənlər üzünə baxmaz onun,
+İntizarini çəkənlər üzünə baxmaz onun,
 Hali dildadələri hali pərişan etmiş,
 
 Qalmamış onda daha badeyi-qəflət əsəri,

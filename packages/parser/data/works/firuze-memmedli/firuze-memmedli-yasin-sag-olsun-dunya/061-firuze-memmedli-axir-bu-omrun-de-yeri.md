@@ -23,7 +23,7 @@ Bir dərdli-ələmli cehizlə gedir,
 Kiminlə alışı-verişiydi bu?!
 
 Çölündən qəlbinə axan qəm idi,
-Yanırdı, bİŞirdi qəm qazanında.
+Yanırdı, bişirdi qəm qazanında.
 Gözünü açırdı - dünya qan idi,
 Gözünü yumurdu şər qazanırdı.
 

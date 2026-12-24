@@ -16,7 +16,7 @@ status: DRAFT
 1906-cı ildə Şuşada uzun bir xəstəlik keçirmişdim. Bir gün Haşımbəy Vəzirov (bilaxirə “Tazə həyat” və “Səda” müdiri) məni yoxlamağa gələrkən, cibindən rəngli bir jurnal çıxarıb, xoş bir sevinclə mənə verdi. Bu “Molla Nəsrəddin”in ilk nömrəsi idi. Hər şeyi bəyənməyən, həsədə qapılan Haşımbəy bu dəfə olduqca məmnun idi. Xatırımdadır, məcmuəyə dair bir çox mədhiyyələr söylədi. Qara tüklü əllərilə məcmuəni vərəqləyərək başdan-başa oxudu, oxuduqca da hər bir sətri xoş qəhqəhəsi ilə canlandırdı.
 
 Səhhətim yerinə gələr-gəlməz işə başladım. Avropa xəritəsinin qarşısında durub, “Ah, Avropa, bir də səni nə vaxt görəcəyəm?” – deyən Müzəffərəddin şahın karikaturasını çəkib “Molla Nəsrəddin”ə göndərdim. Karikaturanın rəssam Şmerlinqin imzası ilə çıxması bir az məni dilgir etdi. Buna baxmayaraq Şuşada erməni-türk vuruşmasını körüklədən çar generalı Qoloşapova da bir karikatura
-çəkdim. Bu da senzura qurbanı oldu. Karikaturalarla bərabər kiçik məqalələr də yazmağa başladım. Lakin məqalələrim müvəffəqiyyət qazana bilmədi. Ilk təcrübələrin nəticə verməməsi məni işdən soyutmadı. Bir gün Qarabağ pir və ocaqlarını kəskin surətdə tənqid edən bir məktub da yazdım.
+çəkdim. Bu da senzura qurbanı oldu. Karikaturalarla bərabər kiçik məqalələr də yazmağa başladım. Lakin məqalələrim müvəffəqiyyət qazana bilmədi. İlk təcrübələrin nəticə verməməsi məni işdən soyutmadı. Bir gün Qarabağ pir və ocaqlarını kəskin surətdə tənqid edən bir məktub da yazdım.
 
 Məktub “Bakı realni məktəbinin altıncı sinfinin şagirdi Mir Yusif Vəzirov” imzası ilə nəşr olunmuşdu (“Molla Nəsrəddin”, № 37,1907). Belə açıq imzalı məqalənin nəşri müəllif üçün bir çox fəna nəticələr verə bilərdi: məktəbdən qovalar, təhqir edərdilər, öldürə də bilərdilər. Çox çəkmədi, bir neçə söyüş və təhqir məktubu aldım. Hacı Hacağa karvansarasında yaşayan qarabağlılar həyəcana gəldi... Bir neçə gün evdən çölə çıxmamaq məcburiyyətində bulundum. Nəhayət, “Tazə həyat” sütununda bir “İzahat” basdırıb, yavaş-yavaş meydana çıxmağa başladım.
 
@@ -30,7 +30,7 @@ Gülə-gülə:
 
 – Yazılarınızdan sizi çox yaşlı zənn edirdim, cavanmışsınız – dedi.
 
-Iş əsnasında gəlişi ətraflı görüşümüzə mane oldu. Məni evinə çağırdı. Bir axşam getdim, oturduq, axşamı Mirzə Cəlil ilə yaxından tanış oldum. Böyük ədəbi dövr yaradan, ictimai həyatımızda inqilablar törədən, 25 il populyar məcmuəyə rəhbərlik edən bu böyük sima mənə o qədər məhdud göründü ki, heyrətimdən çaşıb qaldım. Mənə onun söhbəti olduqca sıxıntılı, məlumatı çox az göründü:
+İş əsnasında gəlişi ətraflı görüşümüzə mane oldu. Məni evinə çağırdı. Bir axşam getdim, oturduq, axşamı Mirzə Cəlil ilə yaxından tanış oldum. Böyük ədəbi dövr yaradan, ictimai həyatımızda inqilablar törədən, 25 il populyar məcmuəyə rəhbərlik edən bu böyük sima mənə o qədər məhdud göründü ki, heyrətimdən çaşıb qaldım. Mənə onun söhbəti olduqca sıxıntılı, məlumatı çox az göründü:
 
 – Himm?.. Hə... Deməli, belə...
 

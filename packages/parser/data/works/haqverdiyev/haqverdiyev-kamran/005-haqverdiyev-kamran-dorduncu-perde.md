@@ -48,7 +48,7 @@ status: DRAFT
 
 **Müctəhid**. Sizin qızınız bu saat mənim hərəmxanamdadır. Lazım gələn məhəbbəti də ona göstərirlər. İndi mənim xahişim qızı Kamrana verməkdir və sizin də danışmağa haqqınız yoxdur.
 
-**Hacı Kamyab**. Cənab ağa, sizin xahişiniz mənim üçün əmrdir və sizin əmrinizdən də çıxmaq mənim üçün qəbahətdir. Sizə məlum olsun ki, neçə gün bundan əqdəm mən qızımı Xudayar xanın oğluna verməyə razı olmuşam. Siz çox gözəlcəsinə bilirsiniz, mənim cəmi sərvətimin səbəbi Xudayar xan ilə olan münasibətİmdir. Mən bu halda neçə kənd sahibiyəm, neçə əmlak sahibiyəm, hamısı Xudayar xanın dövlətindəndir. Belə olan surətdə mən sözümdən qaçamı bilərəm və qaçsam, bilirsiniz ki, Xudayar xan mənimlə ədavət başlayıb, tamam əmlakımı talan etdirəcək.
+**Hacı Kamyab**. Cənab ağa, sizin xahişiniz mənim üçün əmrdir və sizin əmrinizdən də çıxmaq mənim üçün qəbahətdir. Sizə məlum olsun ki, neçə gün bundan əqdəm mən qızımı Xudayar xanın oğluna verməyə razı olmuşam. Siz çox gözəlcəsinə bilirsiniz, mənim cəmi sərvətimin səbəbi Xudayar xan ilə olan münasibətimdir. Mən bu halda neçə kənd sahibiyəm, neçə əmlak sahibiyəm, hamısı Xudayar xanın dövlətindəndir. Belə olan surətdə mən sözümdən qaçamı bilərəm və qaçsam, bilirsiniz ki, Xudayar xan mənimlə ədavət başlayıb, tamam əmlakımı talan etdirəcək.
 
 **Müctəhid**. Mən Xudayar xana cavab verməyi öhdəmə alıram. Xudayar xan sənə bir çırtma vurmaz.
 
@@ -68,7 +68,7 @@ status: DRAFT
 
 **Müctəhid**. Hacı Kamyab, qeyziniz tutub, danışırsınız. Ancaq bir az keçəndən sonra qeyziniz soyuyacaq və Kamran sizə yenə köhnə qayda oğulluq edəcəkdir.
 
-**Hacı Kamyab**. Ağa, sizin əmrinizdən boyun qaçırmaq mənim üçün ölümdən bədtərdir. Ancaq namus ilə müdara etmək çətİndir. İzin veriniz rəfizəhmət edim. Xudahafiz. (İstəyir getsin.)
+**Hacı Kamyab**. Ağa, sizin əmrinizdən boyun qaçırmaq mənim üçün ölümdən bədtərdir. Ancaq namus ilə müdara etmək çətindir. İzin veriniz rəfizəhmət edim. Xudahafiz. (İstəyir getsin.)
 
 **Müctəhid**. Bir qədər dayanın. (Hacı Kamyab dayanır. Müctəhid bir qədər fikirdən sonra) Siz qızınızın nikahının Kamrana oxunmasınariza vermirsiniz?
 
@@ -119,7 +119,7 @@ status: DRAFT
 *Hacı Kamyabın evi. Bibixatun əyləşib, yanında iki kəniz. Xanım dinmir,*
 *danışmır, tez-tez “ox”, “ox” deyib, iki əlilə dizlərinə yumruq çırpır.*
 
-**Kəniz**. Xanım, sakit olun, Allah kərİmdir, özünüzə bir belə əziyyət verməyin.
+**Kəniz**. Xanım, sakit olun, Allah kərimdir, özünüzə bir belə əziyyət verməyin.
 
 **Bibixatun**. Xanımın dünyaya gəldiyi günə daş düşsün! Aman, aman, Allah, yandım! Allah, məni rüsvay eləyəni rüsvay elə! Allah, məni oda yandıranı cəhənnəm odunda yandır! Kamran, sənə əlimlə verdiyim çörək səni dizim-dizim süründürsün! Allah, belə bəlamı olar?! Allah, belə müsibətmi olar?! Bundan sonra mən xalq arasına çıxamı biləcəyəm? Ox, ox, yandım, Allah, yandım! Alışdım, Allah, alışdım! Kül mənim bu beyinsiz başıma! (İstəyir başına döysün, kənizlər qoymurlar.)
 
@@ -131,7 +131,7 @@ status: DRAFT
 
 **Kəniz**. Xanım, heç olmasa bircə fincan çay iç.
 
-**Bibixatun**. Içmirəm, apar, o yana, ləçər! Bundan sonra şəhərin itpişiyi də mənə güləcək. Hacı Rzanın arvadı bir ata minib, bir at da yedəyinə alıb, düşəcək şəhərin canına. Ona deyəcək: “Gördünüzmü Bibixatun necə xan qayınanası oldu”. Buna deyəcək: “Gördünüzmü Bibixatun necə xan qaynanası oldu”. Uşaqlar küçələrdə gülüşüb deyəcəklər: “Ora baxın, xan qayınanası gedir”. Dalımca daş atacaqlar. Başına daş düşsün, a belə xan qayınanası! (İstəyir başına yumruq vursun, qoymurlar.)
+**Bibixatun**. İçmirəm, apar, o yana, ləçər! Bundan sonra şəhərin itpişiyi də mənə güləcək. Hacı Rzanın arvadı bir ata minib, bir at da yedəyinə alıb, düşəcək şəhərin canına. Ona deyəcək: “Gördünüzmü Bibixatun necə xan qayınanası oldu”. Buna deyəcək: “Gördünüzmü Bibixatun necə xan qaynanası oldu”. Uşaqlar küçələrdə gülüşüb deyəcəklər: “Ora baxın, xan qayınanası gedir”. Dalımca daş atacaqlar. Başına daş düşsün, a belə xan qayınanası! (İstəyir başına yumruq vursun, qoymurlar.)
 
 **Hacı Kamyab** (daxil olur). Arvad, nə qiyamətdir?
 
@@ -141,7 +141,7 @@ status: DRAFT
 
 **Bibixatun**. Nə deyəcəksən? Bilirəm nə deyəcəksən. Deyəcəksən getdim qızın kəbinini kəsdirdim qotur Kamrana, götürüb apardı. Bundan sonra mən camaat içinə çıxa biləcəyəm? Bundan sonra mən Hacı Rzanın, Hacı Xudadadın bihəya arvadlarının üzlərinə baxa biləcəyəm? Bundan sonra...
 
-**Hacı Kamyab**. Ay canım, bircə dil qəfəsə sal, bircə aram ol, gör nə deyirəm. Kamrana qız verən kİmdir? Qız yiyəsi məgər dəlidir?
+**Hacı Kamyab**. Ay canım, bircə dil qəfəsə sal, bircə aram ol, gör nə deyirəm. Kamrana qız verən kimdir? Qız yiyəsi məgər dəlidir?
 
 **Bibixatun**. Sən çox da vermə. Bu biabırçılıqdan sonra Xudayar xanın oğlu sənin qızına yiyəmi duracaq?! Bir kor pişik kimi qalacaq ocağının qırağında. Axırda qotur Kamranı çağırıb, yalvarıb verəcəksən.
 
@@ -272,7 +272,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **Seyid Cabbar**. Hansı əmanətə xəyanət edibdir?
 
-**Birnəfərcavan**. Iki cavan vücud biri-birlərini sevib, ona pənah gətirirlər. O da onların biri-birlərinə yetirməyin əvəzində onları biri-birindən ayırıb, özü qıza sahib olub, oğlanı qovdurur. Eyib olsun ona.
+**Birnəfərcavan**. İki cavan vücud biri-birlərini sevib, ona pənah gətirirlər. O da onların biri-birlərinə yetirməyin əvəzində onları biri-birindən ayırıb, özü qıza sahib olub, oğlanı qovdurur. Eyib olsun ona.
 
 **Seyid Cabbar**. Bihəya, sən nə cürət edib burada müctəhid ağanın sözünü danışırsan?! Müctəhid ağa məgər sənin yoldaşındır? Qorxmayırsan burada sənin cəmdəyini yıxalar?
 
@@ -342,7 +342,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **Cavanlar**. Füqəranın.
 
-**Kamran**. İndi siz fikir eləyiniz. Bir belə günah əmələ bizim birimiz mürtəkib olsaq, deyərlər avamdır, hamildir. Bu sözləri müctəhidə demək olarmı? O, avam, cahil deyil, alİmdir. Cəmi ülumdan xəbərdardır. O bilir ki, şəriətdə onun yeri cəhənnəmdir. O ya cəhənnəm odunu özünə qəbul edir, yainki cəhənnəm odunun yoxluğunu yəqin edibdir. Vəxti ki, füqəraya məxsus iman malını mənimsəyib şərafətlə yeyib, kef çəkir və Allahın buyurduğunu pozur, yəqin ya boynuna günah götürür, yainki Allahın yoxluğunu öz elmilə təyin edibdir. Bunu görəndə mən yəqin edirəm ki, nə yuxarıda, nə aşağıda heç bir şey yoxdur. Məhz bu avam camaatı qoyun kimi soymaq üçün din büsatını üləma əlində bir alət qayırıbdır. Yəqin bilin ki, müctəhid Mirzə Əhməd ağa Allahın və cəhənnəm odunun varlığını etiqad etsə idi, bu əməlləri tutmazdır. O ki alimlikdə etiqad etmir, yəqin yoxdur.
+**Kamran**. İndi siz fikir eləyiniz. Bir belə günah əmələ bizim birimiz mürtəkib olsaq, deyərlər avamdır, hamildir. Bu sözləri müctəhidə demək olarmı? O, avam, cahil deyil, alimdir. Cəmi ülumdan xəbərdardır. O bilir ki, şəriətdə onun yeri cəhənnəmdir. O ya cəhənnəm odunu özünə qəbul edir, yainki cəhənnəm odunun yoxluğunu yəqin edibdir. Vəxti ki, füqəraya məxsus iman malını mənimsəyib şərafətlə yeyib, kef çəkir və Allahın buyurduğunu pozur, yəqin ya boynuna günah götürür, yainki Allahın yoxluğunu öz elmilə təyin edibdir. Bunu görəndə mən yəqin edirəm ki, nə yuxarıda, nə aşağıda heç bir şey yoxdur. Məhz bu avam camaatı qoyun kimi soymaq üçün din büsatını üləma əlində bir alət qayırıbdır. Yəqin bilin ki, müctəhid Mirzə Əhməd ağa Allahın və cəhənnəm odunun varlığını etiqad etsə idi, bu əməlləri tutmazdır. O ki alimlikdə etiqad etmir, yəqin yoxdur.
 
 **Cavanlarvəkəndlilər**. Doğrudur, qardaş, doğrudur.
 
@@ -358,7 +358,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **Kamran**. Ağa, görürsünüz, haqq söz təsir edir. Qabaqca sizin tərəfinizdə olanlar da, İndi fikrə gediblər.
 
-**Seyid Cabbar**. Görünür, bu camaat hamısı bidİndir. Mən burada qala bilmərəm və bu saat bu keyfiyyəti Hacı Mirzə Əhməd ağaya yetirərəm. (Gedir.)
+**Seyid Cabbar**. Görünür, bu camaat hamısı bidindir. Mən burada qala bilmərəm və bu saat bu keyfiyyəti Hacı Mirzə Əhməd ağaya yetirərəm. (Gedir.)
 
 **Kamran**. Buyura bilərsiniz, ağa. (Hamı gülüşür.) Di əyləşin qardaşlar çay içək, Kərbəlayı Qafar camaata çay ver.
 
@@ -410,7 +410,7 @@ Seyd əz peyi səyyad dəvidən məzə darəd.
 
 **İbrahim**. Ay bidin, belə sözləri danışıb mürtəd olma. Allah sənin əvəzinə mənim başıma daş salar.
 
-**Kamran**. Allah sənin başına niyə daş salsın? Allahın daşı olsa Hacı Kamyabın başına salar ki, Xudayar xanın mülkünü icarəyə götürüb əhalini kabab kimi şişəyə taxır. Allahın daşı varsa, müctəhid Hacı Mirzə Əhməd ağanın başına salar ki, neçə nəfər həqq və onun mayasına ziyan gətirən sözləri danışanların adlarını babı qoyub dara çəkdiribdir. Badkubədən gələn bir bədbəxti nə üçün dara çəkdirdi? O bədbəxt nə etmişdi? Onun sözü bu idi: yer əkinçinİndir, ağa nə üçün mədaxil aparsın? Məgər bu, babilikdir, məgər günahi-kəbirədir? Allah var isə, daşı var isə, bunların başına salsın, sənin başına niyə salır?
+**Kamran**. Allah sənin başına niyə daş salsın? Allahın daşı olsa Hacı Kamyabın başına salar ki, Xudayar xanın mülkünü icarəyə götürüb əhalini kabab kimi şişəyə taxır. Allahın daşı varsa, müctəhid Hacı Mirzə Əhməd ağanın başına salar ki, neçə nəfər həqq və onun mayasına ziyan gətirən sözləri danışanların adlarını babı qoyub dara çəkdiribdir. Badkubədən gələn bir bədbəxti nə üçün dara çəkdirdi? O bədbəxt nə etmişdi? Onun sözü bu idi: yer əkinçinindir, ağa nə üçün mədaxil aparsın? Məgər bu, babilikdir, məgər günahi-kəbirədir? Allah var isə, daşı var isə, bunların başına salsın, sənin başına niyə salır?
 
 **İbrahim**. Elə Allah daşın böyüyün mənim başıma salıbdır.
 

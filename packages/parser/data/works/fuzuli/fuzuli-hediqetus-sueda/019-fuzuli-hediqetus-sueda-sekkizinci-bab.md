@@ -343,7 +343,7 @@ Qoymayub yerdə nə’li-rəxş dəfin,
 Ərseyi-məhşər oldu ruyi-zəmin.
 Bəs ki, toprağa çərxi-kəcrəftar
 Xəlqin abi-həyatın etdi nisar.
-Içüb əczayi-xak abi-həyat,
+İçüb əczayi-xak abi-həyat,
 Dirilüb oldu qabili-hərəkat.
 Yer yüzündən qopub Süha manənd,
 Eylədi meyli-asimani-bülənd.
@@ -641,7 +641,7 @@ Səri-xunin asıldı hər tərəf dərvazeyi-Şama,
 Bəzəndi tükmeyi-lə’l ilə ol şəhrin giribanı.
 
 Andan sonra Übeydullahi-Ziyada bir namə irsal etdi ki: "Afərin sənə və
-iqdaminə və ehtİmaminə ki, cəm’i-əf’alın bana mərzivü müstəhsəndir. İmdi
+iqdaminə və ehtimaminə ki, cəm’i-əf’alın bana mərzivü müstəhsəndir. İmdi
 böylə istima’ olundu ki, Hüseyn bin Əli Hicazdan çıxub əziməti-İraq etmiş. Bu
 surət vaqe’ olduqda, kəmali-ehtiyat və nəhayəti-ehtirazla cəmi’i-türüqü şəvari’i
 məzbut edüb, əbvabi-fitnəyi

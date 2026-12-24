@@ -9,7 +9,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=142'
 isDefault: true
 status: DRAFT
 ---
-Yolun yarısında onunla qarşılaşdım. Məktubu verdim, oxudu, gülərək: “Mən də sizi gəlirdim. Haydı, birlikdə gedək”, – dedi. Atamla bir-birlərinə arada heç nə olmamış kimi sarmaşıb öpüşdülər. Amma dünən axşam bir hadisə baş vermİŞdi: İstanbul millət vəkili Ali Rza bəyin evində toplanmışdılar. Yeyib-içmişdilər. Qarşılıqlı zərafətləşmələr zamanı söhbət pəhləvanlıqdan, gücdən, qurşaq tutub güləşməkdən düşmüşdü. Atam onun hər gün bir az daha böyüyən göbəyinə işarə edərək: “Səni qarnından tutub yerə sərərəm”, – demişdi. O isə: “Mən heç səninlə güləşərəmmi, Əhməd bəy? Sənin öhdəndən oğlum gələr”, – cavabını vermİŞdi. Atam bu sözləri şəxsinə təhqir, həqarət saymışdı. Özü də təhqirə keçmişdi.
+Yolun yarısında onunla qarşılaşdım. Məktubu verdim, oxudu, gülərək: “Mən də sizi gəlirdim. Haydı, birlikdə gedək”, – dedi. Atamla bir-birlərinə arada heç nə olmamış kimi sarmaşıb öpüşdülər. Amma dünən axşam bir hadisə baş vermişdi: İstanbul millət vəkili Ali Rza bəyin evində toplanmışdılar. Yeyib-içmişdilər. Qarşılıqlı zərafətləşmələr zamanı söhbət pəhləvanlıqdan, gücdən, qurşaq tutub güləşməkdən düşmüşdü. Atam onun hər gün bir az daha böyüyən göbəyinə işarə edərək: “Səni qarnından tutub yerə sərərəm”, – demişdi. O isə: “Mən heç səninlə güləşərəmmi, Əhməd bəy? Sənin öhdəndən oğlum gələr”, – cavabını vermişdi. Atam bu sözləri şəxsinə təhqir, həqarət saymışdı. Özü də təhqirə keçmişdi.
 
 Hüseyn Rauf bəylə Atatürkün arasının dəydiyi, bəzi qəzetlər və qəzetçilər yazıları ilə siyasi həyatı şiddətlə qarışdırdıqları zaman əski Məclis baş katibi, yeni Kütahya millət vəkili həm Məclisdə, həm də Partiya qrupunda sərt nitqləri və natiqlik məharəti ilə özünü göstərməyə başlamışdı. Bu arada dövlət və hökumət formaları, bir sözlə, idarəçilik və rejimlər haqqındakı düşüncələri ilə də diqqəti çəkirdi.
 
@@ -147,7 +147,7 @@ Günün birində hökumətin yeddi naziri istefa verdi. Yaxud buna məcbur edild
 
 Amma əslinə baxılsa, böyük bir Anayasa məsələsi – Konstitusiya pozuntusu ortaya çıxmışdı.
 
-Hökumətin yeddi üzvü bir günün içində istefa vermİŞdi. Amma məsələyə Məclisdə aydınlıq gətirmədən örtbasdır etməyə çalışırdılar. İntriqalar indi də gündəlikdə dayanan yeni mövzudan nəşət alıb genişlənməyə başlamışdı. Amma bu çox çəkmədi. Bir neçə gün sonra məsələ Məclisin gündəliyinə çıxarıldı. Baş vəkil izahat verdi, istefa səbəblərini anlatdı. Və həmin dövrə qədər Böyük Millət Məclisinin tarixində misli-bərabərinə təsadüf olunmayan bir açıqlama ilə çıxış etdi:
+Hökumətin yeddi üzvü bir günün içində istefa vermişdi. Amma məsələyə Məclisdə aydınlıq gətirmədən örtbasdır etməyə çalışırdılar. İntriqalar indi də gündəlikdə dayanan yeni mövzudan nəşət alıb genişlənməyə başlamışdı. Amma bu çox çəkmədi. Bir neçə gün sonra məsələ Məclisin gündəliyinə çıxarıldı. Baş vəkil izahat verdi, istefa səbəblərini anlatdı. Və həmin dövrə qədər Böyük Millət Məclisinin tarixində misli-bərabərinə təsadüf olunmayan bir açıqlama ilə çıxış etdi:
 
 Dövlət başçısı ilə Baş vəkil arasında hadisələrə baxış fərqi var! Bunu bildirdikdən sonra da Məclisdən etimad istədi.
 

@@ -21,13 +21,13 @@ Xalq ədəbiyyatımız əsrlərin məhsulu olan kimi və minbir mədəni nüfuzl
 
 Xalqımızın təqdir etdiyi adətlərdən ən birincisi, heç şübhə yox ki, novruz bayramıdır. Bu bayram o qədər əziz tutulur ki, hətta “Mövludi- Nəbi” belə buna nisbətən yox mənziləsinə gəlir. Səbəbi aşkardır: Xalq özü yaratdığı bir adəti kənardan gələn və qılınc zoru ilə təlqin olunan bir etiqada tərcih edir. “Biz qılınc müsəlmanıyıq” deyən bir millətin islamiyyətə nə qədər yabançı olduğunu izah etməyə lüzum görülmür və əsrlərdən bəri bütün hücumlara rəğmən təntənə ilə keçirdiyi adət və ayinlərin də nədən irəli gəldiyi aydın bir məsələdir. Məqaləmizdən də məqsəd bu məsələni izah etməkdir.
 
-Bu günə qədər adət və ayinlərimiz tədqiq sahəsindən uzaqda qalmışdır. Az-çox novruz haqqında fikir yürüdülmüşsə də, tarix nəzərə alınmamış və məsələ mücərrəd mülahizələr şəklində durub qalmışdır. Şərq müəlliflərinin bu barədə verdiyi məlumat qarışıqdır və çox zaman məsələyə sami etiqadları qarışdırdıqlarından tarixi həqiqət ortada itir gedir. Məsələn, “Bürhani-qate”nin: “Cənab həq aləmi və Adəmi ol gündə (Novruz günü) xəlq elədi” deməsi bizə Tövratı andırır. Halbuki, qədim Azərbaycan və Iran Tövrat fəlsəfəsinə tamamilə yabançıdır.
+Bu günə qədər adət və ayinlərimiz tədqiq sahəsindən uzaqda qalmışdır. Az-çox novruz haqqında fikir yürüdülmüşsə də, tarix nəzərə alınmamış və məsələ mücərrəd mülahizələr şəklində durub qalmışdır. Şərq müəlliflərinin bu barədə verdiyi məlumat qarışıqdır və çox zaman məsələyə sami etiqadları qarışdırdıqlarından tarixi həqiqət ortada itir gedir. Məsələn, “Bürhani-qate”nin: “Cənab həq aləmi və Adəmi ol gündə (Novruz günü) xəlq elədi” deməsi bizə Tövratı andırır. Halbuki, qədim Azərbaycan və İran Tövrat fəlsəfəsinə tamamilə yabançıdır.
 
 *“Maarif və mədəniyyət”, 1926, № 9 (müəllif)*
 
 “Bürhani-qate” ikinci bir rəvayət də nağıl eləyir: “Cəmşid şah ki ərəblər Mətuşələh deyirlər, səlatini-Pişdadiyandan bir padşahi-məşhurdur, nami-əslisi Cəmdir, əqtabi-ərzi geşt eləyərək Azərbaycan vilayətinə gəlib, ol mövzeyi istehsan etməklə əmr elədi. Bir mürtəfe məhəldə Şərq canibinə doğru bir mürəssə təxti-ali qurdular, kəndisi dəxi əlbisəyi-şahanə geyib və başında mücövhər və müşşə tac ol təxt üzrə mülukanə keçib qərar elədi. Vəqta ki, günəş tülu edib, şəşəəsi ol tac-təxtə toxunduqda bütün ol həvalini qərğeyi-nur və ziya etməklə hər kəs bu keyfiyyəti təyəmmün və istisad edib, ziyadəsilə fərəhnak oldular və bu gün bir yovmimümtazdır deyə o günə “Novruz” ilə təsmiyə elədilər və pəhləvi lisanında şüapərtövə “şid” itlaq olunmaqla cəm ləfzinə izafə ilə ol padşaha Cəmşid dedilər və ol gün cəşni-əzim edib ondan sonra və hər sənə rəsmi – mərqumu icra elədilər”.
 
-“Bürhani-qate” və bütün Iran müəlliflərinin “Novruz”u Cəmşidə mənsub elədikləri tarixi həqiqətdən uzaq görünür. Bir kərə Cəm və mənsub olduğu Pişdadiyan sülaləsi və Firdovsinin qeyd etdiyi əksər adlar tarixi adlar gərək olmasınlar: Yunani-qədim müvərrixlərində başqa-başqa adlar göstərilir və Iran abidə və kitabələrinin son tədqiqi yunanların haqlı olduqlarını meydana çıxartdı. Ola bilər ki, sasanilər təşviq etdiyi kimi, onlardan əvvəlki sülalələrdən bir padşah “Novruz” a artıq əhəmiyyət vermiş, lakin bu adətin bir şəxsə isnad edilməsi məncə doğru deyil. Lakin “Novruz”un Azərbaycan mədəniyyəti məhsulu olduğuna qaneyəm. Buna zatən “Bürhani-qate” də işarə eləyir. Iran mədəniyyətini Midiya və bilxassə Azərbaycan yaratmış və Midiya səltənəti münqəriz olduqda bu mədəniyyət zərdüştiliklə bərabər Irana keçmiş və əsrlərcə pars səltənəti ilə yan-yana azərilər (muğlar) məmləkətin ruhani və mədəni həyatını idarə eləmişlər. “Novruz” və başqa adətlərimiz də o zamanlardan qalmadır.
+“Bürhani-qate” və bütün İran müəlliflərinin “Novruz”u Cəmşidə mənsub elədikləri tarixi həqiqətdən uzaq görünür. Bir kərə Cəm və mənsub olduğu Pişdadiyan sülaləsi və Firdovsinin qeyd etdiyi əksər adlar tarixi adlar gərək olmasınlar: Yunani-qədim müvərrixlərində başqa-başqa adlar göstərilir və İran abidə və kitabələrinin son tədqiqi yunanların haqlı olduqlarını meydana çıxartdı. Ola bilər ki, sasanilər təşviq etdiyi kimi, onlardan əvvəlki sülalələrdən bir padşah “Novruz” a artıq əhəmiyyət vermiş, lakin bu adətin bir şəxsə isnad edilməsi məncə doğru deyil. Lakin “Novruz”un Azərbaycan mədəniyyəti məhsulu olduğuna qaneyəm. Buna zatən “Bürhani-qate” də işarə eləyir. İran mədəniyyətini Midiya və bilxassə Azərbaycan yaratmış və Midiya səltənəti münqəriz olduqda bu mədəniyyət zərdüştiliklə bərabər İrana keçmiş və əsrlərcə pars səltənəti ilə yan-yana azərilər (muğlar) məmləkətin ruhani və mədəni həyatını idarə eləmişlər. “Novruz” və başqa adətlərimiz də o zamanlardan qalmadır.
 
 *Uca*
 *Canib – tərif*
@@ -55,7 +55,7 @@ Bu günə qədər adət və ayinlərimiz tədqiq sahəsindən uzaqda qalmışdı
 *olunur, o biri tərəfdən də qışa etiraz edilir. Birinci “fərvərdin” (mart) ayında, ikinci isə*
 *“azər” (noyabr) ayında icra olunur. Qədim Azərbaycanda il yazla başlardı və ayların adı belə*
 *idi: Fərvərdin, Urdibehişt, Xurdad, Tir, Murdad, Şəhrivər, Mehr, Aban, Azər, Dey, Bəhmən,*
-*Isfəndar. Hər ay otuz günə bölünmüşdü və hərəsinin ayrı- ayrı adı var idi. Ayın birinci günü*
+*İsfəndar. Hər ay otuz günə bölünmüşdü və hərəsinin ayrı- ayrı adı var idi. Ayın birinci günü*
 *“Hürmüzd” adlanırdı. “Fərvərdin”in ilk gününə isə “Novruz” deyilirdi. Deməli, “Novruz”*
 *ilin və yazın ilk günü deməkdir. Bu gün həyatın oyanmasının, qış kimi müzür düşmənin*
 *məğlub edilməsinin bayramıdır. “Novruz” bir rümuzdur: işıq, haqq və həqiqətin qələbəsi*
@@ -131,15 +131,15 @@ Azərbaycanlılar toran qovuşan vaxta “şər vaxtı” deyirlər. Zərdüşti
 
 Ənasiri-ərbəə deyilən bu dörd amil xalqımız arasında təqdis olunur. Bunların içində böyük bir qüdsiyyət daşıyan od və axar sudur. Ocağa və çırağa and içərlər, suyu murdarlamazlar. Novruza yaxın çərşənbələrdə sabah erkən axar su üstə çıxarlar, çillə kəsdirərlər və i.a. Qız ərə gedərkən onu ocağın başına dolandırarlar, çərşənbələrdə tonqal qalarlar.
 
-Bu adətlərin haralardan başlandığını izah etmək üçün bir az tarixə doğru dönməliyik. Qədim yunanın məşhur müvərrixi Herodot Iran adətlərini təsvir edərkən deyir: “Parslar günəşin, ayın, torpağın, odun, suyun və havanın şərəfinə qurbanlar gətirirlər... Onlar çaya tüpürməzlər və bövl etməzlər və kimsəni də bu hərəkətləri eləməyə buraxmazlar, çünki çayı təqdis edərlər.
+Bu adətlərin haralardan başlandığını izah etmək üçün bir az tarixə doğru dönməliyik. Qədim yunanın məşhur müvərrixi Herodot İran adətlərini təsvir edərkən deyir: “Parslar günəşin, ayın, torpağın, odun, suyun və havanın şərəfinə qurbanlar gətirirlər... Onlar çaya tüpürməzlər və bövl etməzlər və kimsəni də bu hərəkətləri eləməyə buraxmazlar, çünki çayı təqdis edərlər.
 
 Herodotun təqribən iki min beş yüz il bundan əvvəl təsvir etdiyi adət bu gün eynilə aramızda yaşayır: suya tüpürmək və bövl eləmək, odu murdarlamaq xalqımızca günah sayılan əməllərdəndir.
 
 Ənasiri-ərbəəyə qədim yunan fəlsəfəsində də təsadüf edirik. Empedoklun nəzəriyyəsincə yaradılışda baqi olan dörd amil var: od, su, hava, torpaq. Bunlar var idi, var və olacaq.
 
-Şübhəsiz ki, Empedokl fəlsəfəsini Irandan əxz etmişdir, çünki ondan əvvəl yaşayan Herodot bu fəlsəfəni Iranda kök salmış bir adət kimi təsvir edir.
+Şübhəsiz ki, Empedokl fəlsəfəsini İrandan əxz etmişdir, çünki ondan əvvəl yaşayan Herodot bu fəlsəfəni İranda kök salmış bir adət kimi təsvir edir.
 
-Irandan əvvəl də bu nəzəriyyə Kürlə Araz çaylarının arasında doğulmuş olacaq, çünki Midiya dövlətini inqiraza uğradan parslar, Midiya və Azərbaycanın din və ayinlərini və bütün mədəniyyətini iqtibas etdilər. Zərdüştiliyi Irana bəxş edən azərbaycanlılar (muğlar) Irandakı müəssisələri əsrlərcə idarə etmişlər. Hətta bəzən hökuməti də ələ almağa qalxışmışlarsa da, müvəffəq olmamışlar.
+İrandan əvvəl də bu nəzəriyyə Kürlə Araz çaylarının arasında doğulmuş olacaq, çünki Midiya dövlətini inqiraza uğradan parslar, Midiya və Azərbaycanın din və ayinlərini və bütün mədəniyyətini iqtibas etdilər. Zərdüştiliyi İrana bəxş edən azərbaycanlılar (muğlar) İrandakı müəssisələri əsrlərcə idarə etmişlər. Hətta bəzən hökuməti də ələ almağa qalxışmışlarsa da, müvəffəq olmamışlar.
 
 1927
 

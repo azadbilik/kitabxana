@@ -36,7 +36,7 @@ Nizamiyə görə, eşq cansızlara belə hakimdir. “Maqnit aşiq olmasaydı, e
 
 Varlığı eşqin məhsulu kimi qəbul edən şairin özü də ən böyük aşiqdir. Necə ki, “Xosrov və Şirin”dən götürdüyümüz yuxarıdakı fikirləri o, özünə aid bu sözlərlə bitirir: “Eşqsiz özümdə can görmədim; qəlbimi verdim, can aldım!”
 
-Insan vücudunun mühərriki – ürək bahasına alınan bu cana bərabər eşq, şübhəsiz, sözün geniş mənasında götürülür. Belə ki, “Leyli və Məcnun”da eşq barəsində aşağıdakı sözləri oxuyuruq:
+İnsan vücudunun mühərriki – ürək bahasına alınan bu cana bərabər eşq, şübhəsiz, sözün geniş mənasında götürülür. Belə ki, “Leyli və Məcnun”da eşq barəsində aşağıdakı sözləri oxuyuruq:
 
 Yüksələn nurun eşq aynasıdır,
 Şəhvət, əlbəttə, eşqin ayrısıdır.

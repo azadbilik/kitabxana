@@ -16,11 +16,11 @@ Nənə deyir: — Bu Nigar
 Gündə bir təzə oyun,
 Gündə bir iş çıxarır.
 Yox, deyirəm, nənə, yox!
-Buğda tök, hədik bİŞir,
+Buğda tök, hədik bişir,
 Balamız diş çıxarır..
 
 Nənə həvəsə gəldi,
-Nənə hədik bİŞirdi.
+Nənə hədik bişirdi.
 Gəldi Mələk nənəsi:
 —Ay qız, bu nə həşirdi?
 

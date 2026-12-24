@@ -19,10 +19,10 @@ status: DRAFT
 Bulandıvü daşdı, çayə döndü,
 Gəh suyəvü gəh həvayə döndü.
 Ol sərvi rəvan saru yeridi,
-Irişməgə yarə yürür idi.
+İrişməgə yarə yürür idi.
 Ol bağə irişdi hər neçük var,
 Etmişdi məqamin anda dildar.
-Istib yenə bağibani buldu,
+İstib yenə bağibani buldu,
 Bir cism idi ol ki, cani buldu.
 Dedi ki, həm ol fəqirü bimar
 Göndərdi məni sana digər bar.
@@ -66,7 +66,7 @@ Ta naqə bola səfərdə sirab.
 Həna xoş ola bu mən nigarə,
 Ta hər dəm əlim dutam nigarə.
 Çün hüsn iləyəm şəhi-Xorasan,
-Həm Xosrovi-mülkü təxti-Iran.
+Həm Xosrovi-mülkü təxti-İran.
 Mülkimdə gərəkdir abi-Ceyhun,
 Sürxab gərək kim, ola dəmgun.
 Şiraz şəhi mənəm, ləbim xəmr,

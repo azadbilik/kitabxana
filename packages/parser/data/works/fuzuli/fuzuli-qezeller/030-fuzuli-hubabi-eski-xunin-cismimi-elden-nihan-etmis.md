@@ -25,7 +25,7 @@ Təvafi-kuyin etmək qəsdinə teyyi-məkan etmiş.
 Səninlə də’viyi-hüsn etdigiçün mülki-hüsn içrə,
 Fələk tə’zir edib Leylini rüsvayi-cəhan etmiş.
 
-Məgər tərkibi-Isa xaki-kuyi-dərgəhindəndir
+Məgər tərkibi-İsa xaki-kuyi-dərgəhindəndir
 Ki, durmuş xakdən qədrilə əzmi-asiman etmiş.
 
 Gəzən peykanlarındır təndə, ya can bağinə eşqin

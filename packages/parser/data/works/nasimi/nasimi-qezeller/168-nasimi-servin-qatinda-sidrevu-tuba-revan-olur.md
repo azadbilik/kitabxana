@@ -16,10 +16,10 @@ status: DRAFT
 Sərvin qatında sidrəvü Tuba rəvan olur,
 Lə’lin şərabi-kövsərin içən rəvan olur.
 
-Isa ləbin vüsalına irdivü buldu can,
+İsa ləbin vüsalına irdivü buldu can,
 Hər kim ki, bildi ləmyəzəli, cavidan olur.
 
-Ey hürieynə bənzədən ol Isəvi dəmi,
+Ey hürieynə bənzədən ol İsəvi dəmi,
 Huri qaçan bu lütf ilə şirinzəban olur?
 
 Eşqin hədisini nə qədər canda gizlədim,

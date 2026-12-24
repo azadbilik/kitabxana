@@ -17,9 +17,9 @@ Qoydular dər həqiqət aləmi mat.
 Müftinin hörmətin tutub mənzur,
 Ora göndərdilər böyük bir zat.
 Məclisi dəfn, kəfh təşyidə
-Eyləsin ta kİ bir vücud isbat,
-Söyləsİn birbəbir onun mədhin
-Ki, edİb milletə nasıl xedemat.
+Eyləsin ta ki bir vücud isbat,
+Söyləsin birbəbir onun mədhin
+Ki, edib milletə nasıl xedemat.
 Bakının böylə-böylə möcüzünə,
 Zikr edin siz de dadiı bir salavat.
 

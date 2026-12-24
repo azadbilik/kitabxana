@@ -34,7 +34,7 @@ Qaçaram, bir dəm etmərəm ehmal.
 Lütf üzündən baxarkən arxamca,
 Ta olam kamyabi-bəzmi-vüsal.
 
-Ixtilatından onların qaçaram,
+İxtilatından onların qaçaram,
 Etmərəm öz vücudumu pamal.
 
 Olmamış başqa adət ömrümdə,

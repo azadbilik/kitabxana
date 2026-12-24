@@ -71,7 +71,7 @@ Sevindirmək şahı çox-çox çətindir.
 
 Çatan şahsa anasını tutmuşdu,
 Göz yaşını göz yaşına qatmışdı,
-Iki arzu biri-birinə çatmışdı,
+İki arzu biri-birinə çatmışdı,
 Sevindirmək şahı çox-çox çətindir.
 
 Eldəbirlə Turpar şaha baxırdı,

@@ -206,7 +206,7 @@ Yenə Babaşın başına hirs vurdu:
 
 Mahmud papirosa axırıncı qullab vurandan sonra kötüyü hirslə yerə atıb ayağı ilə əzişdirdi. O, Babaşla gəlməsinə peşman olmuşdu. Ancaq üzünə qayıda bilmirdi. Babaşın kiçik oğlunun sünnət toyunda az qala bütün kənd camaatı qabağında söz vermişdi ki, Köçərini məktəbə düzəltmək onun boynuna. İndi tüpürdüyünü yalasaydı, gərək kəndə qayıtmayaydı.
 
-Tarixdən imtahanın gedİŞi radio ilə verilirdi. Kiminsə adı çəkildi. Babaşgilin yanında durmuş oğlanlardan biri bərkdən o biri yoldaşlarını səslədi:
+Tarixdən imtahanın gedişi radio ilə verilirdi. Kiminsə adı çəkildi. Babaşgilin yanında durmuş oğlanlardan biri bərkdən o biri yoldaşlarını səslədi:
 
 – Ə, gəlin, “Çəyirtkə”ni çağırıblar.
 

@@ -17,7 +17,7 @@ Dilərsə canımı, gəl, vergil ehtiyacın onun.
 Dəlili-şəm’i-rüxü oldu hər kimə hadi,
 Əzəl səracla yandırdı Həq səracın onun.
 
-Yolunda sidq ilə hər kim bİŞirməz ətməyini,
+Yolunda sidq ilə hər kim bişirməz ətməyini,
 Əlindən aldı fələk rizqü nanü saçın onun.
 
 Cahanı küfr ilə imanə çəkdi zülfü rüxü,

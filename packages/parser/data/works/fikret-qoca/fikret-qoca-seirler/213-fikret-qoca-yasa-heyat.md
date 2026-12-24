@@ -44,7 +44,7 @@ aləmə yayılardımı
 bir dənə buğdanın səsi.
 Təzə xəbər eşitmək üçün
 dirilib cana gəlib həyat.
-Indi dilə tutmayın ki,
+İndi dilə tutmayın ki,
 qayıt, yat!
 
 Xeyri yoxdu,

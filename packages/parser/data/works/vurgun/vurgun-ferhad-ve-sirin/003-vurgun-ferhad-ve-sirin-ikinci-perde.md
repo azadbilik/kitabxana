@@ -315,7 +315,7 @@ Hansı məhəbbətdir sizi qəhr edən?
 
 **Xosrov**
 
-Bir sizə vermİŞəm öz qəlbimi mən!
+Bir sizə vermişəm öz qəlbimi mən!
 
 **Şirin**
 
@@ -395,7 +395,7 @@ Ancaq yaşamamış ürəyim mənim...
 **Məryəm** (*qəzəbli daxil olacaq*)
 
 Sən yalan deyirsən, böyük hökmdar,
-Eşqimə and içib vermİŞdin qərar,
+Eşqimə and içib vermişdin qərar,
 İnandım sözünə mən taleyi kəm,
 Lakin unutma ki, mən də Məryəməm –
 Bizans dövlətidir arxamda duran!
@@ -414,7 +414,7 @@ Nə var? Nə haraydır?
 Oğlundan utan!
 (*Şiruyəyə dönərək*)
 Ah, oğlum... görürsən neyləyir atan?
-Sənə süd vermİŞəm bu döşlərimdən,
+Sənə süd vermişəm bu döşlərimdən,
 Yuxusuz gecələr keçirmişəm mən,
 O ki gözlərimdə qoydu kamımı,
 Al ondan, özün al intiqamımı!..
@@ -678,7 +678,7 @@ Lakin oradadır hər dərdə çarə,
 
 **Vəzir** (*əlindəki məktubu göstərərək*)
 
-Böyük bir fəlakət baş vermİŞ, şahim,
+Böyük bir fəlakət baş vermiş, şahim,
 Söylə, əmrin nədir, ey qibləgahim?
 
 **Xosrov**

@@ -29,7 +29,7 @@ Dedim, yaran, nolur versəz mənə bir payi-hürriyyət!
 Sözüm xoş gəlməyib təhvildarə, söylədi: "Güm şo!
 Bədəsti kütəh əz nəxl məcu xurmayi-hürriyyət?
 
-Nəmidani ki, in dilbər bu gün məxsusi Iranəst,
+Nəmidani ki, in dilbər bu gün məxsusi İranəst,
 Tu xud naməhrəmi bər şahidi-zibayi-hürriyyət?"
 
 Kəmali-yə’s ilə məhrum olub, bir yanda əyləşdim;

@@ -12,12 +12,12 @@ sourceNote: 'https://az.wikisource.org/wiki/Senzur'
 status: DRAFT
 ---
 Ax bivəfa fəlek, sen nece qəddar və cəfakar İmişsən ve hemişe
-yarı yarından ayıran və sevgİlisini, istəküsini sevgilisindən kənar
+yarı yarından ayıran və sevgilisini, istəküsini sevgilisindən kənar
 eden imişsən!
 
-Hanı o günlər kİ, mən saatlarla senzur idarəsində əlim qoynumda,
+Hanı o günlər ki, mən saatlarla senzur idarəsində əlim qoynumda,
 boynum çiynimdo titrəyə-titrəyə müntəzir olurdum ki, öz sevgilimin
-mübarək üzünü görüb, öziimü onun qədəmlerİnə salıb, ərzibəndəçüiyimi
+mübarək üzünü görüb, öziimü onun qədəmlerinə salıb, ərzibəndəçüiyimi
 edim ki, bədbəxtanə genə divari qismət olmuyub,
 naümid ve məyus qayıdırdım.
 
@@ -32,7 +32,7 @@ yoxdursa, Öz mübarək admı bura yazıb məni balalannın başma çevirib
 mürəxxəs elə.
 
 Mənim bu ərzi-bəndəçilıyimi eşitcək o vücudi-mübarək ele
-qeyzo gəlib tapança kimi açıhrdı kİ, azca qahrdı mənim bağrım
+qeyzo gəlib tapança kimi açıhrdı ki, azca qahrdı mənim bağrım
 çatlasın və başlayırdı meni yuyub-arıdıb məzemmet eləməyə ki,
 “pəh, qoymazsan bir qedər yorğunluğumu alım, xəta elomirem ki,
 ayda yeddi-səkkiz yüz manat məvacib alıram, hələ gündə bir saat
@@ -41,8 +41,8 @@ naqafıl böyürdən çıxıb istəyirsən məni genə bu ağırlıqda zəhmotə
 salasan, Mən qol-mol çəko bilmərGm”.
 
 Axırda çox yalvanh-yaxarandan sonra bir az yumşahb vərəqələri
-götürüb əlinə, gözü baş səhifəyə sataşcaq top kimİ gurulduyurdu ki,
-pəh, bu nə şəkildi çəkmisən kİ, Təbrizdo fılan İmam Cümə minibdir
+götürüb əlinə, gözü baş səhifəyə sataşcaq top kimi gurulduyurdu ki,
+pəh, bu nə şəkildi çəkmisən ki, Təbrizdo fılan İmam Cümə minibdir
 eşşəyə, elə də iş olar? Hələ bəs bu nədi yazıbsan ki, Qarabağda
 bəylər builki cəmi pambıq mədaxillərini qumara uduzublar. Bu cür
 yalan-palanlara izin verə bilmərəm.
@@ -51,7 +51,7 @@ Mən biçarə genə ikiqat əyilib erz eylərdim ki, belə balalarma
 qurban olum, axı sən gərək baxasan ki, burada hökumətə və siyasətə
 zidd bir mətləb olmasm, daha başqa mətləblərin sənin aləminə ne
 dəxli var? Onda buyururdu ki, xeyr, mənim hökumət senzurluğundan
-başqa, Özümün şəxsi bİr senzurluğum da var ve başhyırdı ata kimi
+başqa, Özümün şəxsi bir senzurluğum da var ve başhyırdı ata kimi
 məsləhət eləmoyə ki, balam, sən hələ uşaqsan, öz xcyir-şərini biimirson,
 adam gərek dövlətliyə sataşmaya, çünki onlardan adama
 xeyir-mənfəet gəler, Adam gərək xan, bəyə sataşmaya. Çünki adaının
@@ -66,6 +66,6 @@ gerək adam öldürəne, yol kəsənə sataşmaya, çünki golər adamın
 gözlərimi berəldə-berəldə qalıb, hürüt-hürüt onun o gözel camalına
 tamaşa eləyib dinməz-söyləməz qulaq asırdım.
 
-Indi heyf olsun haman gözəl giinlorə...
+İndi heyf olsun haman gözəl giinlorə...
 
 - "Molla Nəsrəddin", 23 mart 1917. N 7

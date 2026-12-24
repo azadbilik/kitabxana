@@ -23,7 +23,7 @@ Yel vurdu qavun-qarpızı, bostan da qapandı!
 "Ülfət" kəsilib, toxdadı "Bürhani-tərəqqi",
 Məhv oldu "Həmiyyət", ədəbistan da qapandı!
 
-"Rəhbər" yorulub, yuxladı "Irşad"ü "Təkamül",
+"Rəhbər" yorulub, yuxladı "İrşad"ü "Təkamül",
 Aslanlara ox dəydi, neyistan da qapandı!
 
 Meydani-rəqabətdə bizim hümmətimizdən

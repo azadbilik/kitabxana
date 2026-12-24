@@ -50,7 +50,7 @@ Ya məni yandır və ya kəs başımı ey simbər.
 Badə getdikdə başı dirçəlsin, olsun xuncigər.
 
 Heyf kim, bir ləhzə könlüm qəmdən azad olmadı,
-Izlədi bu köhnə dünyada onu min fitnə, şər.
+İzlədi bu köhnə dünyada onu min fitnə, şər.
 
 Kütləşib artıq qılınc tək doğrayan kəskin dilim,
 Tə’n oxuna bihünərlər cismimi etmiş sipər.
@@ -105,7 +105,7 @@ Qarşına söz süfrəsi açsın öz imkanı qədər.
 Məqsədim könlümdəki dərdə təsəllidir mənim,
 Yoxsa verməzdim sənə bu sözlərimlə dərdi-sər.
 
-Istərəm ki, hər qədər dövri-fələk xidmətçisi,
+İstərəm ki, hər qədər dövri-fələk xidmətçisi,
 Hər gecə məclis düzəldib yandıra şamü səhər.
 
 Heç zaman bağlanmasın ehsan yolun bu dəhrdə,

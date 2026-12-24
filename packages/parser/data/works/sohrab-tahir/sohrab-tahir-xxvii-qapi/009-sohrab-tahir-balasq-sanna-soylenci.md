@@ -55,7 +55,7 @@ El içində qardaşlığı biz yayaq,
 Tanrı bizə ürək verib bu sayaq,
 Zoqquldayar, dəymə əsgi yaraya.
 
-Istəyirəm çox toplumu buraxım,
+İstəyirəm çox toplumu buraxım,
 Lap azaldım iti kəsən yarağı,
 Ölkələrə çatsın bunun sorağı,
 Tanrı olsun yurd, elatın dayağı,

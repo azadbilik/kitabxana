@@ -31,4 +31,4 @@ Yanında sözümün yoxdu kəsəri.
 Şəmşir bəs dərdini hayana desin,
 Hansı atəşlərdən yanana desin.
 Soruş əhvalımı pərvanə desin,
-Müsibət çəkmİŞəm, bil, müxtəsəri.
+Müsibət çəkmişəm, bil, müxtəsəri.

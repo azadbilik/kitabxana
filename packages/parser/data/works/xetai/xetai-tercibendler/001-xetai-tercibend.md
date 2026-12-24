@@ -86,7 +86,7 @@ Təkyeyi-fanidə bir qaç gün ki, mehman olmuşuz,
 Də’viyi-xam etməziz, rahi-təəyyün bulmuşuz,
 Ey bəradər eşq əsrarilə heyran olmuşuz,
 Der isən kim, dəhr pirindən nəsihət almışuz,
-Irişib feyzi-ilahi bizə, təslim olmuşuz,
+İrişib feyzi-ilahi bizə, təslim olmuşuz,
 Canü dil tərkin urub, meydani-eşqə gəlmişüz,
 Müftiyi-eşq öylə vermişdir bunun fitvasini:
 – Ya çək əl sərdən, ya gəl cinlətmə eşqin tasini.

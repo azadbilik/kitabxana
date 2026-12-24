@@ -23,7 +23,7 @@ Var qılıncında məgər abi-həyatın əsəri,
 Sənə qurban dedi bu canı könül, xoşhaləm,
 Çünki can cismim arasında əmanətdi həmən.
 
-Istərəm son qoyasan qəmlərimə tiğinlə,
+İstərəm son qoyasan qəmlərimə tiğinlə,
 Atasan qanlı dənizdə məni bir sahilə sən.
 
 Müşkülə düşdü işim, rəhm elə, çək xəncərini,

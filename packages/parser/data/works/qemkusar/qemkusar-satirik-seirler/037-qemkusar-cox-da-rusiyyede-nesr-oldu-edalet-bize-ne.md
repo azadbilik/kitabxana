@@ -26,7 +26,7 @@ Güdürük məhz ota üqbadə bizə hur, qüsur,
 Yoxsa dünyada aşıb-daşsa bu nemət, bizə nə?
 
 Etməyirsən sözümə bavər əgər, çıx o yana,
-Səfor et bir Irəvan səmtinə, get Naxçıvana,
+Səfor et bir İrəvan səmtinə, get Naxçıvana,
 Gör nə təzim eləyirlər orada çin taxana,
 Demə var orda egər min cürə bidət, bizə nə?
 
@@ -50,7 +50,7 @@ Yıxılır her biri bir səmtə görür orda nəfın,
 Şpiyonlar odu kim zərrəcə pozmur da kefin,
 Molla, xan çünki deyir batsa da millət, bizə nə?
 
-Güclünün dövrəsi keçdİ, ayıl, ey vəhşi əvam,
+Güclünün dövrəsi keçdi, ayıl, ey vəhşi əvam,
 Quyruğundan götür əl, bəsdir, az eyle ikram,
 İndi hər yerdə bərabərdi bütün xasile am,
 GÖzün aç, söyləmə bir de, a biqeyrət, bizə nə,

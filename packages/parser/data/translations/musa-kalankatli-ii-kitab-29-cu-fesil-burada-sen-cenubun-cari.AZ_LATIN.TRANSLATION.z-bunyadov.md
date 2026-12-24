@@ -35,6 +35,6 @@ Cavanşir yoluna davam edərək təmtəraqla Girdıman vilayətinə gəldi və �
 
 <sup>2</sup> İncil. Kövn, XVI, 12.
 
-<sup>3</sup> Incil. İoilin kitabı, II, 3.
+<sup>3</sup> İncil. İoilin kitabı, II, 3.
 
 <sup>4</sup> İncil.Zəbur, XXVIII, 121.

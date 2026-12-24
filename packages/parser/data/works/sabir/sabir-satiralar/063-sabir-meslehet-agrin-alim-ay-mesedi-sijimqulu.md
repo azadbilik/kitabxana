@@ -48,11 +48,11 @@ And verirəm mən səni imanına,
 Bağla həna rişinə, qıy canına,
 Bir, iki, üç övrəti düz yanına…
 Vermə zərər sərvətü samanına –
-Sən nə qəzet qan və nə də "Irşad" al!
+Sən nə qəzet qan və nə də "İrşad" al!
 Qoy babalın boynuma, get, arvad al!
 Fikr elə bir, kimdi bir arvad alan?
 Rus, yəhudi! – Deyil ərzim yalan.
-Ildə bir arvad alı mö’min olan,
+İldə bir arvad alı mö’min olan,
 Ləzzəti bir, feyzi də mindir, inan!
 Gəlməsə bir qız bu cürə, aldad al!
 Qoy babalın boynuma, get, arvad al!

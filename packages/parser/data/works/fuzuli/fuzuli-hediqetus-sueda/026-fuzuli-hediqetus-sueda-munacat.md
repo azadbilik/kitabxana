@@ -39,7 +39,7 @@ yəqumu’l-həşri və yunsəbu’lmizan" və ol xudavəndgari-səadətdəstgah
 və ol kamkari-məlayik-sipahin zilli-məkrəmətindən həmişə
 mütəmətte’ ola və həmvarə intifa’ bula. Ol sərvəri-xücəstəliqa və ol sərdari-sahibrə’yi-
 mülkara ki, bu nüsxeyi-dilpəzir anın hüsni-işarətişərifiylə siməti-təhrir
-bulmuş və anın lütfi-ehtİmamiylə müstə’idi-səadəti təstir olmuş, cəhandari ki,
+bulmuş və anın lütfi-ehtimamiylə müstə’idi-səadəti təstir olmuş, cəhandari ki,
 pirayeyi-hifzü hərasətlə hövzeyi-İraqi-Ərəb rəngi-nigaristani-Çin dutmuş və
 kəmali-hirzü himayəti büq’eyi-Bəğdadı qeyrəti-darül-İslam etmiş. Şe’r:
 
@@ -57,7 +57,7 @@ bu tərzi-məlaləfzayi-qəmənduz və bu nüsxeyicangüdazi-cigərsuz əhsəni-
 təkəllüfati-rəsmidən müərra və istiarati-bə’idə və əsca’i-qəribədən mübərra
 təmam oldu. Təvəqqe’ budur ki, füzəlayi-bəlağətpişə və füsəhayi-diqqət-əndişədən
 ki, binayi-tə’lifinə və tərhi-təsnifinə nəzəri-diqqət buraxdıqda
-islahixətasinə iqdamü ehtİmam edələr və mühərrirü müqərririn duayla yad edüb
+islahixətasinə iqdamü ehtimam edələr və mühərrirü müqərririn duayla yad edüb
 qəbuli-üzrlə hər nöqsanın təmam edələr. Şe’r:
 
 Hücumi-möhnəti-dövran məluli,

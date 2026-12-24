@@ -449,7 +449,7 @@ Ola ki fürsət bulına bunlara.
 Yazdı namə: «Ya Übeydullahi-dun,
 Farığ olub oturursun, vay, neçün?
 Kufə şəhrin aldılar, sən bixəbər,
-Işrətə məşğul olub şam ü səhər.
+İşrətə məşğul olub şam ü səhər.
 Hazır ol kim ol Hüseyni-bərgüzin
 Əzmi-Kufə eyləmiş, bilgil yəqin».
 Çün Übeydullaha namə dəgdi həm,

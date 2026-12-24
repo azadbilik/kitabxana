@@ -43,7 +43,7 @@ status: DRAFT
 
 **Hacı Kamyab**. Nə tapdınız, mirzə?
 
-**Mirzə Mehdi**. Xatircəm olun, xəstəliyi yoxdur. Nəbzi salamatdır. Hərarəti az, xırdaca ürək döyünməsi var, o da rəf olub gedər. Onun ümdə naxoşluğu yuxusuzluqdur. Iki gecə rahat yatsa, sağalıb oturacaqdır. Budur, dərman yazmışam. Gündə üç qaşıq verərsiniz içər. Bu dərman əlbəttə ona yuxu gətirəcəkdir. Əlavə, onu qoymayın artıq fikir edə. Ürəyi istəyən qızlardan, gəlinlərdən onun başına cəm edin, danışsınlar, gülsünlər, oynasınlar. Yenə deyirəm, təşviş etməyin, axırı xeyir olar. Iki gündən sonra yenə gələrəm. Xudahafiz.
+**Mirzə Mehdi**. Xatircəm olun, xəstəliyi yoxdur. Nəbzi salamatdır. Hərarəti az, xırdaca ürək döyünməsi var, o da rəf olub gedər. Onun ümdə naxoşluğu yuxusuzluqdur. İki gecə rahat yatsa, sağalıb oturacaqdır. Budur, dərman yazmışam. Gündə üç qaşıq verərsiniz içər. Bu dərman əlbəttə ona yuxu gətirəcəkdir. Əlavə, onu qoymayın artıq fikir edə. Ürəyi istəyən qızlardan, gəlinlərdən onun başına cəm edin, danışsınlar, gülsünlər, oynasınlar. Yenə deyirəm, təşviş etməyin, axırı xeyir olar. İki gündən sonra yenə gələrəm. Xudahafiz.
 
 **Hacı Kamyab**. Zəhmət çəkdiniz, mirzə. Məni xatircəm etdiniz. (Pul verir.)
 
@@ -65,7 +65,7 @@ status: DRAFT
 
 **Bibixatun**. Kamran mənə neyləyəcək? Atamı öldürməyib, anamı öldürməyib. Məni yandıran odur ki, mənim qızım heç anasının rüsvay olacağını fikrinə gətirmir. Qoy Hacı Rzanın arvadı hamamda məni təpikləsin, ancaq onun keyfi kök olsun.
 
-**Hacı Kamyab**. Ay arvad, burada eşq söhbəti yoxdur. Qızım Kamranı da görür, Xudayar xanın oğlunu da. Gövhərtac ilə Kamran bir yerdə böyüyüblər. Iki yoldaş biri-birindən ayrılanda, söz yox, xiffət edir. Bir neçə gün keçər, adət edib oturar yerində.
+**Hacı Kamyab**. Ay arvad, burada eşq söhbəti yoxdur. Qızım Kamranı da görür, Xudayar xanın oğlunu da. Gövhərtac ilə Kamran bir yerdə böyüyüblər. İki yoldaş biri-birindən ayrılanda, söz yox, xiffət edir. Bir neçə gün keçər, adət edib oturar yerində.
 
 **Bibixatun**. Sən belə bil. Mən də bildiyimi bilim... Get dərman hazırlat. Belə dərmanlardan çox hazırladacaqsan. (Qızının otağına tərəf gedir və gedə-gedə) Sənin hər iki dünyada üzün qara olsun, qız! Südüm gözündən gəlsin! (Gedir. Hacı Kamyab da çıxır.)
 
@@ -129,7 +129,7 @@ Mən xud yoxam, ol ki var, sənsən!
 
 **İbrahim**. Ay oğul, bilirsən nə var? İndi bu saat mən Hacı Kamyabın yanından gəlirəm. Özü məni çağırmışdı. Deyir: bilmirəm nə var ki, Kamran küsüb, çağırıram da gəlməyir. Deyir, mən ona məvacib kəsirdim və gəldikcə də mərtəbəsini artıracaq idim. İndi ki gəlmək istəmir, özü bilsin. Kamran, deyir, qoçaq, bacarıqlı, əlindən hər iş gələn bir oğlandır. Doğrusu, mənim namusum qəbul etməz ki, desinlər: Hacı Kamyabın qardaşı oğlu avara gəzir. Apar, – dedi, – bu iki min tüməni ver oğluna, əlində maya qayırıb ticarət etsin. Deyir: yəqinimdir ki, az keçməz Kamran adlı bir tacir olar. (Pul verir.)
 
-**Kamran**. Ata, apar bu saat o pulu ver hacı Kamyaba, qoysun dövlətinin üstünə. Buna haqqı-sükut, ağızyumma deyərlər. Mən onun nə iki min tüməninə və nə iki yüz min tüməninə möhtac deyiləm. Mənim başım da, möhkəm qollarım da var. Işlərəm, başımı saxlaram. Ver pulunu özünə, deyinən çox sağ olsun.
+**Kamran**. Ata, apar bu saat o pulu ver hacı Kamyaba, qoysun dövlətinin üstünə. Buna haqqı-sükut, ağızyumma deyərlər. Mən onun nə iki min tüməninə və nə iki yüz min tüməninə möhtac deyiləm. Mənim başım da, möhkəm qollarım da var. İşlərəm, başımı saxlaram. Ver pulunu özünə, deyinən çox sağ olsun.
 
 **Cahanbanu**. Ay bala, nə danışırsan? Sənin atan İbrahim ömründə iki min tümən görməyib. Niyə belə danışırsan?
 
@@ -161,7 +161,7 @@ Mən xud yoxam, ol ki var, sənsən!
 
 **Kamran** a ver, ya özünü ölmüş bil.
 
-**Fəramərz**. Qəribə təklifdir! Istəyirsən sabah gəlib Kamranı aparıb bassınlar həbsə?
+**Fəramərz**. Qəribə təklifdir! İstəyirsən sabah gəlib Kamranı aparıb bassınlar həbsə?
 
 **Xurşid**. Sən buyur, cənab Fəramərz!
 

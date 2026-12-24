@@ -17,7 +17,7 @@ Sinəmə basdın kamanı, qibtədən odlandı can.
 Oxla vur, öldür məni, rüsvalığımdan can qutar,
 Hər qədər cismimdə can var, eşqi tərk etməm, inan.
 
-Istərəm ki, mən öləndən sonra, sadiq dostlarım,
+İstərəm ki, mən öləndən sonra, sadiq dostlarım,
 Türbəmi etsin hədəf yar, oxlara qılsın nişan.
 
 Qanlı çeşmim dövrəsində səf çəkən kirpiklərim

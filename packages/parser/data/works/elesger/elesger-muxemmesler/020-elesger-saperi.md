@@ -52,7 +52,7 @@ Sərraf olsa bir telini
 Verməz külli-Qarabağa;
 Şəki, Şirvan, Şamaxı
 Olsun boyuna sadağa;
-Doqquz mahal Irəvan da
+Doqquz mahal İrəvan da
 Gözünə qurban, Şapəri!
 
 Bu gözəl peyda olub

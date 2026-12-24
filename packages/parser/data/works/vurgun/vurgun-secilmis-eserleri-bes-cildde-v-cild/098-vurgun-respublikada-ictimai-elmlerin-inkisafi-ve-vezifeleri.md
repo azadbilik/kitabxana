@@ -19,7 +19,7 @@ Elmlər Akademiyamızın 10 illiyi günündə biz onlara öz hədsiz tə bildiri
 
 Hər şeydən əvvəl, tarixçilərimizin hazırladığı və maketi keçən il müzakirə üçün nəşr edilən Azərbaycan tarixi dərsliyini qeyd etmək lazımdır. Şübhəsiz, dərsliyin hazırlanması ancaq respublikanın tam bir qrup tarixçisinin uzun illər boyu apardıqları böyük tədqiqat işi nəticəsində mümkün olmuşdur.
 
-Maketdə ilk dəfə olaraq Azərbaycanda məhsuldar qüvvələrin və ardıcıl olaraq dəyişən istehsal münasibətlərinin inkişaf tarixi öz əksini tapmış, xalq kütlələrinin tarixin həqiqi yaradıcısı kimi rolu geniş göstərilmİŞ, Azərbaycan xalqının istismarçılara qarşı apardığı sinfi mübarizə, onun əsrlər boyu xarici işğalçılara qarşı azadlıq mübarizəsi və s. tarixi prosesdə işıqlandırılmışdır. Bu mənada dərslik çox böyük tarixi materialı ümumiləşdirir.
+Maketdə ilk dəfə olaraq Azərbaycanda məhsuldar qüvvələrin və ardıcıl olaraq dəyişən istehsal münasibətlərinin inkişaf tarixi öz əksini tapmış, xalq kütlələrinin tarixin həqiqi yaradıcısı kimi rolu geniş göstərilmiş, Azərbaycan xalqının istismarçılara qarşı apardığı sinfi mübarizə, onun əsrlər boyu xarici işğalçılara qarşı azadlıq mübarizəsi və s. tarixi prosesdə işıqlandırılmışdır. Bu mənada dərslik çox böyük tarixi materialı ümumiləşdirir.
 
 Lakin maketdə bir sıra qüsurlar və dəqiq! olmayan cəhətlər də vardır. Qabaqda maketin yenidən işlənməsi və dərsliyin çapa hazırlanması kimi ciddi işlər durur.
 

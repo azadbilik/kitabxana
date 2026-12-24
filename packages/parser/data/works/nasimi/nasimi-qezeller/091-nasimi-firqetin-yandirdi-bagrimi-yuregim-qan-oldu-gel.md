@@ -19,7 +19,7 @@ Gəl ki, didarın bu sayru cana dərman oldu, gəl!
 Dünyanın nazü-nəimi, bağü-bustanı mana
 Sənsiz, ey sultani-xuban, bəndü zindan oldu, gəl!
 
-Istədi lə’lin fərağı canımı yaxmaq, vəli
+İstədi lə’lin fərağı canımı yaxmaq, vəli
 Şövqə yanmış cana vəslin abi-heyvan oldu, gəl!
 
 Ol könül ki, daima işi səninlə vəsl idi,

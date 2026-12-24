@@ -1047,8 +1047,8 @@ Fikri təbliğ için ahəngi-rübab.
 Edərim əski xurafata hücum,
 Yeni bir fəlsəfə izlər ruhum.
 Xalqı gördükcə səfalətdə həmən
-Içərək vaz keçərim kəndimdən.
-Içərim həp sevərək, sevməyərək,
+İçərək vaz keçərim kəndimdən.
+İçərim həp sevərək, sevməyərək,
 Uğramaz fikrimə keçmiş, gələcək.
 Avutur könlümü ancaq Sevda,
 Versə yalnız o verir ruha qida.

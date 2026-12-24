@@ -168,7 +168,7 @@ Sonra onu atasıyla görüşdürdülər...
 
 -Oğlun üzünə durur, budu yazdıqları.
 
-Atası ona baxıb hey gülürdü, amma çiyinləri ələ atdanırdı ki, elə bilirdin öskürür. Üz-gözünü saqqal basmışdı, dinib danışmadan elə hey gülürdü. Axırda Hacı da gülümsədi... Sarışın adam dayanıb tamaşa eləyirdi, birdən ona ələ gəldi ki, kİŞinin ağzı qanayıb, amma qanamamışdı, gözləri qızarmışdı, qan sağılmışdı diblərinə. Gülüb-gülüb üzünü divara çevirdi, yenə bayaqkı kimi çiyinləri tərpəndi.
+Atası ona baxıb hey gülürdü, amma çiyinləri ələ atdanırdı ki, elə bilirdin öskürür. Üz-gözünü saqqal basmışdı, dinib danışmadan elə hey gülürdü. Axırda Hacı da gülümsədi... Sarışın adam dayanıb tamaşa eləyirdi, birdən ona ələ gəldi ki, kişinin ağzı qanayıb, amma qanamamışdı, gözləri qızarmışdı, qan sağılmışdı diblərinə. Gülüb-gülüb üzünü divara çevirdi, yenə bayaqkı kimi çiyinləri tərpəndi.
 
 -Bəsdirin, - dedi, sarışın adam, - görüş qurtardı....
 
@@ -260,7 +260,7 @@ Dava başlayan kimi atasını sürgündən cəbhəyə göndərdilər, iki aydan 
 
 Bu bir anda keçirtdiyi duyğuların hikkəsi, kini yenə Hacının üz-gözündə qaynayırdı:
 
--Adın nədi, Daşdəmir, yumşalısan, yumşalı. Səni də yumşaldacam, Dəmir! - əllərini uzatdı, yumruqlarını sıxıb, dişlərini qıcaya-qıcaya yarə baxdı, elə bil doğrudan da ovcundan su damcılayırdı. - Sıxıb suyunu çıxardacam... - Əllərini Dəmirin gözlərinin qabağında bir barmağını göstərdi, tamam başqa, - quru, tox səsə, - evdəyəm, - dedi. - Gözləyəcəm səni. - Bir-iki addım aralanıb təzədən qanrıldı. - Bircə gün... Gəlməsən yuxarıya yazacam... - dedi, bir barmağını yenə qəribə şəkildə havada oynadıb eləcə də saxladı. Bu, "min manat" demək idi ki, Dəmir eləcə də başa düşdü, ürəyində babası Saray kİŞini söydü... "İmansız, dərin getmiş, ha basdırırıq, elə üzə çıxır..."
+-Adın nədi, Daşdəmir, yumşalısan, yumşalı. Səni də yumşaldacam, Dəmir! - əllərini uzatdı, yumruqlarını sıxıb, dişlərini qıcaya-qıcaya yarə baxdı, elə bil doğrudan da ovcundan su damcılayırdı. - Sıxıb suyunu çıxardacam... - Əllərini Dəmirin gözlərinin qabağında bir barmağını göstərdi, tamam başqa, - quru, tox səsə, - evdəyəm, - dedi. - Gözləyəcəm səni. - Bir-iki addım aralanıb təzədən qanrıldı. - Bircə gün... Gəlməsən yuxarıya yazacam... - dedi, bir barmağını yenə qəribə şəkildə havada oynadıb eləcə də saxladı. Bu, "min manat" demək idi ki, Dəmir eləcə də başa düşdü, ürəyində babası Saray kişini söydü... "İmansız, dərin getmiş, ha basdırırıq, elə üzə çıxır..."
 
 -Hacı-ıı!...
 
@@ -468,7 +468,7 @@ Dəmirin beş-altı yaşı vardı, babasının yanıyla biçinə getmişdi. Cava
 
 Tülkü balası ağzını ayırıb yenə səssiz-səmirsiz çır-çır çığırırdı.
 
-Kənddən xeyli aralı təpəliklər, bir az uzaqdasa boy-boya vermİŞ
+Kənddən xeyli aralı təpəliklər, bir az uzaqdasa boy-boya vermiş
 
 uca dağlardı. Ara-sıra sınaq təyyarələri şütüyür, dağların əl
 
@@ -894,11 +894,11 @@ Heyvanxanadakı canavarların yadına nə düşmüşdüsə ağız-ağıza verib 
 
 -Dedim aa, Zaur, bu it o itlərdən dögül.
 
-Qara canavarlar səs-səsə vermİŞdilər, özlərini görən yox idi, qəfəsin düz ortasında ağız-ağıza durub ulayırdılar, özləri görünmədikləri üçün səsləri qeybdən gələnə oxşayırdı... "Getdiii! Gəl, heeey!..." Yastıağız it, doğrudan, da əsəbiləşdi, elə dikəldi, elə bil pencəyi varmış, çiynindən stolun başına atdı, pəncələrini azacıq aralanmış şüşədən çıxardıb ağzından köpük daşa-daşa mırıldadı.
+Qara canavarlar səs-səsə vermişdilər, özlərini görən yox idi, qəfəsin düz ortasında ağız-ağıza durub ulayırdılar, özləri görünmədikləri üçün səsləri qeybdən gələnə oxşayırdı... "Getdiii! Gəl, heeey!..." Yastıağız it, doğrudan, da əsəbiləşdi, elə dikəldi, elə bil pencəyi varmış, çiynindən stolun başına atdı, pəncələrini azacıq aralanmış şüşədən çıxardıb ağzından köpük daşa-daşa mırıldadı.
 
 -Gördün? - dedi Zaurun atası.
 
-Dəmir səki işıqlarına, küçənin, evlərin səliqə sahmanına göz qoya-qoya üzü aşağı gedirdi, Zaurgili it qarışıq gördü, ayaq saxladı, it üzünü şüşəyə söykəmişdi, sürücü itin kolbasasından kəsib Zaura vermİŞdi, Zaur kolbasa yeyirdi...
+Dəmir səki işıqlarına, küçənin, evlərin səliqə sahmanına göz qoya-qoya üzü aşağı gedirdi, Zaurgili it qarışıq gördü, ayaq saxladı, it üzünü şüşəyə söykəmişdi, sürücü itin kolbasasından kəsib Zaura vermişdi, Zaur kolbasa yeyirdi...
 
 -Polsgidi haa, oğlum, ye. Bu it hər kalbasanı yeməz.
 
@@ -1252,7 +1252,7 @@ Susdular, bir anlığa elə kirimişlik oldu ki, elə bil Haley Vaxtın səsini 
 
 -Gedirsən?
 
--Yox, getmirəm, nə istəyirsiz onu eləyim. İstəyirsiz paltarınızı yuyum, xörəyinizi bİŞirim, sonra...
+-Yox, getmirəm, nə istəyirsiz onu eləyim. İstəyirsiz paltarınızı yuyum, xörəyinizi bişirim, sonra...
 
 -Yaxşı.
 
@@ -2672,7 +2672,7 @@ kimi göyərmiş daşları görünür indi. Ömrü boyu ağrı çəkib, ağrıma
 
 Bir dəri, bir sümük qalmış barmaqları kəlbətin kimiydi, getdikcə daha da sıxılırdı.
 
--Alın uşağı əlinnən, - dedi, Mola yan-yörəsinə baxdı. Atasından ötrü ürəyinin başı göynədi. Gör neçə ildi ölüb, bir dəfə də olsun yuxusuna girməyib, niyə görəsən, hamını yuxuda görüb, nənəsini, babasını, anasını, amma atası yuxusuna girməyib, küsüb yəqin... bunun nə qədər ağır olduğunu birdən-birə anladı, tükləri biz-biz oldu, əbədi bir ağırlıqdı bu, bu ağırlıqdan ölüb qurtarmaq olar yəqin, ölüm təmiz şeydi, haqdı, həll eləməlidi... bununla da gözlərinin qabağında yenə kəndir yelləndi, həmin sıyırtmalı, ilgəkli kəndir, sonra içindən asılıb yelləndi, ipək qarmağa taxdılar içini-içalatını, elə bil çəkisizliyə düşdü, "...aaxxx...." gözləri yumulu, əl havasına balkona çıxdı... "Bunnan yaxşı nola bilər ki, özün öz ayağınla ömrün sonuna gəlib çatasan, görəsən ki, yollar qurtarıb, heç nə yoxdu, xarabalıqmış elə bil... qızı var, olsa da göstərmirlər, "dəlidi, soruşan olsa da demə ki, onun qızıyam..." Belə öyrədiblər yəgin ki, ömrü boyu vəzifəsinnən-masasınnan, qalstukunnan asılı qalmış bir qardaşı vardı, o da yoxdu indi. "Sənin nazınnan çox oynamışam mən". Qardaşının son sözüdü... "Qalstukunnan asılı" qardaş... Bu söz, bu şəkildə niyə indi yadına düşüb, görəsən, boyun-boğazınnan xoş bir gizilti canına yayıldı, xirtdəyini sığadılar elə bil. Axşamnan ötmüşdü, şəhərin üstündə, işıqların əli çatmadığı yerdən gecənin qaranlığı sərinlik səpələyirdi aşağı, qaranlıq özü örpək kimi küçə işıqlarının üstünə sərilib qalmışdı yuxarıda. Başqa heç nə hiss eləyə bilmədi Haley, hər şey didilmişə, əllə düzəlmİŞə oxşayırdı, qaranlığın özü də... "Vallah, gəlib çıxdım mən, vallah burdan o yanası yoxdu...."
+-Alın uşağı əlinnən, - dedi, Mola yan-yörəsinə baxdı. Atasından ötrü ürəyinin başı göynədi. Gör neçə ildi ölüb, bir dəfə də olsun yuxusuna girməyib, niyə görəsən, hamını yuxuda görüb, nənəsini, babasını, anasını, amma atası yuxusuna girməyib, küsüb yəqin... bunun nə qədər ağır olduğunu birdən-birə anladı, tükləri biz-biz oldu, əbədi bir ağırlıqdı bu, bu ağırlıqdan ölüb qurtarmaq olar yəqin, ölüm təmiz şeydi, haqdı, həll eləməlidi... bununla da gözlərinin qabağında yenə kəndir yelləndi, həmin sıyırtmalı, ilgəkli kəndir, sonra içindən asılıb yelləndi, ipək qarmağa taxdılar içini-içalatını, elə bil çəkisizliyə düşdü, "...aaxxx...." gözləri yumulu, əl havasına balkona çıxdı... "Bunnan yaxşı nola bilər ki, özün öz ayağınla ömrün sonuna gəlib çatasan, görəsən ki, yollar qurtarıb, heç nə yoxdu, xarabalıqmış elə bil... qızı var, olsa da göstərmirlər, "dəlidi, soruşan olsa da demə ki, onun qızıyam..." Belə öyrədiblər yəgin ki, ömrü boyu vəzifəsinnən-masasınnan, qalstukunnan asılı qalmış bir qardaşı vardı, o da yoxdu indi. "Sənin nazınnan çox oynamışam mən". Qardaşının son sözüdü... "Qalstukunnan asılı" qardaş... Bu söz, bu şəkildə niyə indi yadına düşüb, görəsən, boyun-boğazınnan xoş bir gizilti canına yayıldı, xirtdəyini sığadılar elə bil. Axşamnan ötmüşdü, şəhərin üstündə, işıqların əli çatmadığı yerdən gecənin qaranlığı sərinlik səpələyirdi aşağı, qaranlıq özü örpək kimi küçə işıqlarının üstünə sərilib qalmışdı yuxarıda. Başqa heç nə hiss eləyə bilmədi Haley, hər şey didilmişə, əllə düzəlmişə oxşayırdı, qaranlığın özü də... "Vallah, gəlib çıxdım mən, vallah burdan o yanası yoxdu...."
 
 Nə yaxşı hər şey arxada qalmışdı, qarşıda gülüş kimi azad bir sonsuzluq vardı, vəssalam, duyğuya dönmək vardı qarşıda... İçindən uzun-uzadı səs keçdi, "gəl heeey..." Keçdi, yerində ağappaq yol qaldı, toplayıb, quraşdırıb, düzəltdiyi duaları xatırlaya-xatırlaya balkonun o başına getdi, bir topa kəndir balkonun küncündə qıvrılıb-quyrulub yatırdı. Nə vaxt almışdı yadında yoxdu: ağ, toxunma kəndirdi, elə buymuş gördüyü, içində yellənən buymuş elə, əyilib götürdü... "Ooxxx-ııxxx", oynaq sümüklərini dartıb-dartıb araladılar, arasından ağrılarını çıxartdılar, gün kalağayısı kimi ləzzət içində yelləndiyini özü də gördü hardansa, özü öz dodaqlarından gülüş kimi uçdu da, yayıldı, hər şey oldu, yəni bütöv... ömrü boyu hiss elədiyi sonsuzluqda duyğu şəklindəcə qaldı...
 

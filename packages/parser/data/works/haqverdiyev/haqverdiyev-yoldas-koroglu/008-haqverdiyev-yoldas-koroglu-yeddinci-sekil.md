@@ -112,7 +112,7 @@ yavuğa gəl.
 
 **Komandan**. Bu işləri törədən sənin moizələrin deyilmi?
 
-**Koroğlu**. Molla əmi, niyə birdən belə yazıq oldun? Hanı səndəki odlu dil? Bəs üsyançıların qabağında əlində yaşıl bayraq durub qışqİran kim idi? (Bayrağı göstərir.) Bu yaşıl bayraq kimin əlində idi?
+**Koroğlu**. Molla əmi, niyə birdən belə yazıq oldun? Hanı səndəki odlu dil? Bəs üsyançıların qabağında əlində yaşıl bayraq durub qışqiran kim idi? (Bayrağı göstərir.) Bu yaşıl bayraq kimin əlində idi?
 
 **Məşədi Əhməd**. Ay komandan, mən bilirəm bizi güllə qabağına qoyacaqsınız. Bizim ayrı tənbehimiz yoxdur. Bizim evimizi yıxan bu zalım
 

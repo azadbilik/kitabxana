@@ -77,7 +77,7 @@ Professor təsadüfi olaraq "Susma, danış, ay ana" şeirini tədqiqat obyekti 
 > ...Qəlbimdəki təlatümlər müthiş həyəcan zəngidi,
 > Duysan lərzəyə düşərsən, gidi dünya, gidi dünya...
 >
-> Ziddiyyətli gerçəkliyə münasibət özlüyündə mühəqqəq tənqidi fikrə gətirir. Bu tənqidin biçimləri, şübhəsiz, çeşidli olur, xüsusilə şeirdə. Bunu Hamlet İsaxanlı poeziyasında maraqla müşahidə etmək olur. Ictimai mövcudluqda müxtəlif fənalıqların fəallığı onu narahat edir. Həyata inamla birgə şübhəçilik çalarları daşıyan düşüncələrə qapılır:
+> Ziddiyyətli gerçəkliyə münasibət özlüyündə mühəqqəq tənqidi fikrə gətirir. Bu tənqidin biçimləri, şübhəsiz, çeşidli olur, xüsusilə şeirdə. Bunu Hamlet İsaxanlı poeziyasında maraqla müşahidə etmək olur. İctimai mövcudluqda müxtəlif fənalıqların fəallığı onu narahat edir. Həyata inamla birgə şübhəçilik çalarları daşıyan düşüncələrə qapılır:
 >
 > ...Haqqa sığınan döyülür,
 > Haqqı tapdayan öyülür,

@@ -185,7 +185,7 @@ Həm də altın saçı yaldız-yaldız."
 Güldü Azər, oturub daldı həmən,
 Fərq olunmazdı o bir heykəldən.
 Bitirib levhəyi yorğun rəssam:
-Qalq, əzizim! dedi qalq!.. Iştə tamam!..
+Qalq, əzizim! dedi qalq!.. İştə tamam!..
 Bir qadar aqça da ikram etdi.
 Süzdü Azər onu heyrətlə, dedi:
 – Arqadaş! Aqça niçindir əcəba!
@@ -194,7 +194,7 @@ ha, ha, ha!..
 Güldü, həp güldü… baqıb rəsmə dedi:
 "Nə Günəş!? Sanki baqır bir təpsi…
 Hələ gözlər!.. Şu bənim gözlərimin,
-Söylə, mə’nası nədir? Insaf için.
+Söylə, mə’nası nədir? İnsaf için.
 Bənziyor yapdığın Azər guya
 Buzlar üstündə şaşırmış çocuğa.
 Deyəcək yoq şu mübarək dənizə,
@@ -520,7 +520,7 @@ Sülh için uğraşıb çalışmışlar.
 Kimi "qan-qan!.." deyib də çıldıraraq,
 Sülhə düşman kəsildi, iştə məraq…
 Bizcə kim haqlı! Qan dökənlərmi?
-Imrənib sülhə, diz çökənlərmi?
+İmrənib sülhə, diz çökənlərmi?
 O nə? Həp dalğa keçdiniz… əcəba,
 Hanki xoş, hanki pək dikənli, qaba…
 Şübhə yoq, sülhə meyil edər hər kəs,
@@ -589,7 +589,7 @@ Dolğun öküzlər, inəklər bənzərdi gözlərdən iraq
 Şəhərlərdə dərisinə sığmayan əhli-sərvətə.
 
 İştə Qərbin şən göbəyi!.. Tren durdu, Azər endi,
-Pəncərələrdən fışqİran çiçəklərə pək imrəndi,
+Pəncərələrdən fışqiran çiçəklərə pək imrəndi,
 Hər səhnəyi süzüb gəzdi, az görüb də çoq öyrəndi,
 Məftun oldu gözlərdəki ciddiyyətə, nəzakətə.
 
@@ -649,7 +649,7 @@ Odur ancaq qavuşduran insanları məhəbbətə!
 Möhtəşəm bir salon… ahəngi-şətarətlə gülər:
 Badələr, zümzümələr, şə’şəələr, dəbdəbələr.
 Sanki elmasla donanmış hər yer,
-Iştə billur kürəciklər və sütunlarda dönər
+İştə billur kürəciklər və sütunlarda dönər
 Bir yığın rəng ilə nur;
 Çağlayanlar kürələrdən daşaraq,
 Süzülən gözləri oqşar və öpərkən… şaqraq,
@@ -816,7 +816,7 @@ Elza yeşil balkonunda
 Çiçəklərə gömülmüşdü,
 Aqşam qəribliyi onda
 Halə kibi örülmüşdü.
-Incə rüzgar qızın ipək
+İncə rüzgar qızın ipək
 Tellərilə əylənirkən,
 Bir ney kibi inləyərək,
 Gənc mülazim coşdu həmən:
@@ -881,7 +881,7 @@ Boyadılar yer yüzünü al qana.
 Hər tərəfdə ölüm dalğası vardı,
 Göydən dolu kibi qurşun yağardı.
 Ah, o zaman kinli bir səs bağırdı:
-"İsyan! Isyan! Isyan!" deyə hayqırdı.
+"İsyan! İsyan! İsyan!" deyə hayqırdı.
 O səs "hərbə qarşı hərb" istiyordu.
 "Qılıclardan oraq yapın!" diyordu.
 Elzanın babası, o coşqun rəssam
@@ -966,7 +966,7 @@ Müdirə yalvarıb diyor: "Yoq yerim,
 Ölsəm belə burda ölmək istərim".
 Şişman müdir aldırmıyordu əsla,
 O halda bir vəkil girdi ortaya.
-Dedilər ki: "Işçi nümayəndəsi!.."
+Dedilər ki: "İşçi nümayəndəsi!.."
 İxtiyarı açdı onun gəlməsi.
 O, pək "sol" tanınmış "sosyalist" ikən,
 Müdirə haq verib getdi bilmədən.

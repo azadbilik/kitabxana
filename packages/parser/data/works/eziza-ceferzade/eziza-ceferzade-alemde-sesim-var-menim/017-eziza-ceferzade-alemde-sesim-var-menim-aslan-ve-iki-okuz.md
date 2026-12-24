@@ -241,7 +241,7 @@ Seyid Əzim dostunun əlini üsulluca sıxıb dilləndi:
 
 – Belə şeylərə zarafat eləmə, Cavad, mabeynimizdəki dostluq haqqı
 
-Inciyərəm səndən.
+İnciyərəm səndən.
 
 O, Yetim Hüseynin şərbərtdardan alıb gətirdiyi şərbəti qurtum-qurtum içib Abdullaya döndü:
 
@@ -477,7 +477,7 @@ Müəllimin gizli işarəsilə növbətçi şagird yerindən sıçrayıb çıxd�
 
 Dövlət hesabında olan məktəbləri ziyarət eləyir. Hər bir kəm-kəsirini soruşub öyrənmək, gözü ilə görmək niyyətindədir ki, ianə verən cənabların yığıncağında hər bir məktəb və dərsxananın nəyə ehtiyacı olmağını cənab ağaların nəzərinə çatdıra bilsin.
 
-Müəllim taledən hədiyyə almış kimi bəxtiyarlıqla gülümsədi: "Şü-kür sənə, Xudaya! Dünyada nə yaxşı insanlar var... Öz dərdi-azarı yoxmuş kimi ölkə-ölkə gəzir, xalqın balalarının qeydinə qalır... Inşallah maarif yüksələcək! Şəksiz..."
+Müəllim taledən hədiyyə almış kimi bəxtiyarlıqla gülümsədi: "Şü-kür sənə, Xudaya! Dünyada nə yaxşı insanlar var... Öz dərdi-azarı yoxmuş kimi ölkə-ölkə gəzir, xalqın balalarının qeydinə qalır... İnşallah maarif yüksələcək! Şəksiz..."
 
 O bir daha yerindən qalxıb mülayim təbəssümlə popeçitelə təşəkkürünü bildirdi. Əlini sıxdı və dedi:
 

@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Haradan başıma düşdüsə sövdayi-Buxara,
-Yandırdı mənİ vezi-qemefzayı-Buxara.
+Yandırdı məni vezi-qemefzayı-Buxara.
 
 Hirslendim, acmdırn, özümü odlara yaxdım,
 Fövri götürüb, gözlərimə eynəyi taxdım,
@@ -26,16 +26,16 @@ Qanmaz olar aləmdə, əgər qansa da aləm,
 Şəkk etmə, gedib eyle tamaşayi-Buxara.
 
 Yetmiş yaşan on yaşar oğlanlara nabend,
-Qəlbin beçəbazlıqda eder cümləsİ xürsənd,
+Qəlbin beçəbazlıqda eder cümləsi xürsənd,
 Mütrübdü, ya mütrüb babası hər biri pürfənd,
 Məşğuldu eyş-işrətə hər bayi-Buxara.
 
-Bu esri-tərəqqİde hamı xürremi-xendan,
+Bu esri-tərəqqide hamı xürremi-xendan,
 Zilletdə, səfaletdə yaşar bircə müsəlman,
 İnsan demək olmaz olara, çün deyil insan,
 Şahiddi bu mətləbdə təqazayi-Buxara.
 
-Qazİləri hər məhkəmədə almada rüşvət,
+Qaziləri hər məhkəmədə almada rüşvət,
 Hükkam eləyib həpsi qan içməkliye adət,
 Mozlumdu, məflukdu hər yerdə rəiyyət,
 Bilməm necə təqrir eləyim, vay, Buxara!
@@ -50,15 +50,15 @@ Sağ idi Əhod xan, var ıdi başqa əvalim,
 Məhv oldu ədalət dəxi, başlandı məzaüm,
 Can çıxdı, fəqət qaldı həyulayi-Buxara.
 
-Vaxtında o mərhum elədİ her işə iqdam,
+Vaxtında o mərhum elədi her işə iqdam,
 Her şəhri gəzib tutmadı bir ölkədə aram,
 Əlhəq o kişi, qıldı uşaqbazlığın İtmam,
 Sürdü kefmi, söylədi oxqay, Buxara.
 
 Hər hansı çocuq olsa idi qarei-Quran
-Getseydİ əmirin yanına bir gecə pünhan,
+Getseydi əmirin yanına bir gecə pünhan,
 FÖvri ona bir pensiya eylərdilər ehsan,
-Xeyrat eleməkdə yox idi tayİ-Buxara.
+Xeyrat eleməkdə yox idi tayi-Buxara.
 
 Əfsus, o günlər ki, keçib bisəmər oldu,
 Fəryad, o cür naz ile nemət hədər oldu,

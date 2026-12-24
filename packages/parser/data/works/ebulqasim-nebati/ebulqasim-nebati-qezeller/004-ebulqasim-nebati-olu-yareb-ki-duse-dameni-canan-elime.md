@@ -59,7 +59,7 @@ Dəm çəkib, guşədə xamuş oturmum, neylim?
 Bixəbər, gör ki, düşüb gövhəri-Qur’an əlimə.
 
 Rudi-Nilə necə qərq eyləmərəm Fir’onu
-Ki, gəlib mö’cizeyi-Musiyi-Imran əlimə.
+Ki, gəlib mö’cizeyi-Musiyi-İmran əlimə.
 
 Hu çəkib, mərqədi-Məcnunə yetirrəm peyğam,
 Gələ gər dəmdəmeyi-tərfi–biyaban əlimə.

@@ -20,7 +20,7 @@ Qocaldıqca mərfət tapa, hal bilə.
 
 Ağıldan nöqsanlı, kamaldan azam,
 Haçan olsa, Göy Aşıqdan mən sazam.
-Istəyirəm, sana bir dastan yazam,
+İstəyirəm, sana bir dastan yazam,
 Qubernat eşidə, yaranal bilə.
 
 Yazıq Ələsgərəm, abdal olmuşam,

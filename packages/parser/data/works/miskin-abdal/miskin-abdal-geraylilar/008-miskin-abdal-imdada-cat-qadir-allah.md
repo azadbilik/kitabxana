@@ -13,16 +13,16 @@ sourceNote: 'https://az.wikisource.org/wiki/%C4%B0mdada%20%C3%A7at%2C%20qadir%20
 status: DRAFT
 ---
 Bu nə dərddi, nə bəladı,
-Imdada çat, qadir Allah!
+İmdada çat, qadir Allah!
 Yollarımı sellər aldı,
-Imdada çat, qadir Allah!
+İmdada çat, qadir Allah!
 
 Gözü yolda qalanım var,
 Dərdə, qəmə dolanım var.
 Çiçək kimi solanım var,
-Imdada çat, qadir Allah!
+İmdada çat, qadir Allah!
 
 Atam-anam yoxdu burda,
 Gejə-gündüz ahu-zarda.
 Abdal qaldı yaman darda,
-Imdada çat, qadir Allah!
+İmdada çat, qadir Allah!

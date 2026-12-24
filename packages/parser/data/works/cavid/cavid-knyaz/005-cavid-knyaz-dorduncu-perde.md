@@ -13,7 +13,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Knyaz%2FD%C3%B6rd%C3%BCnc%C3%BC%20p%C9%99rd%C9%99
 status: DRAFT
 ---
--İki yıl sonra, Berlində üst qatda, alman zevqinə uyğun süslü bir salon. Sağda, solda və qarşıda balkona açılır birər qapı. Balkon qapısının iki tərəfində birər böyük pəncərə… Balkon və pəncərələrin ətrafında rəngarəng çiçəklər gözləri oqşar. Sağ və sol divarlarda Şiller və Hötenin böyük rəsmləri asılmış. Solomon bir guşədə masa başında yazı ilə məşğuldur. Önündəki kitab və dəftərləri qarışdırıb bir qeyd yapar, həzİranın son günləri. Aqşam… Uzaq qomşuda pianoda lirik parçalar çalınar.*
+-İki yıl sonra, Berlində üst qatda, alman zevqinə uyğun süslü bir salon. Sağda, solda və qarşıda balkona açılır birər qapı. Balkon qapısının iki tərəfində birər böyük pəncərə… Balkon və pəncərələrin ətrafında rəngarəng çiçəklər gözləri oqşar. Sağ və sol divarlarda Şiller və Hötenin böyük rəsmləri asılmış. Solomon bir guşədə masa başında yazı ilə məşğuldur. Önündəki kitab və dəftərləri qarışdırıb bir qeyd yapar, həziranın son günləri. Aqşam… Uzaq qomşuda pianoda lirik parçalar çalınar.*
 
 -Knyaz alafranqa qıyafətdə olaraq balkonda ətrafı seyrə dalar. Salona keçib Solomona yaqlaşar.*
 
@@ -98,7 +98,7 @@ Berlinin gözləri alqışlar onu.
 (Şapkasını, bastonunu alar, çıqarkən Knyaza)
 Bana baq, Şakro sapıtmış da bir az,
 Ona zənnimcə inanmaq yaramaz.
-Onda Isayı satan Yuda kibi
+Onda İsayı satan Yuda kibi
 Bir baqış var ki, bilinməz səbəbi.
 
 Knyaz

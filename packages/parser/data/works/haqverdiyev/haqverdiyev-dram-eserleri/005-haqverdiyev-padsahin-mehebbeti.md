@@ -77,7 +77,7 @@ Tacül - üləma. Səid, görünür, sən Allahın ən bədbəxt və kor bəndə
 
 **Vəzir** (Səidə). Bilginən ki, Səid, padşah əmr etsə, səni bir anda yox edərlər. Amma gör, qibleyi-aləm necə rəhmdildir ki, istəmir sənin övrətini zorla alsın.
 
-**Səid**. Cənab vəzir! Ağayi Tacül-üləma! Padşahın mənim malıma, canıma ixtiyarı keçər. Mənim malımı zəbt etdirə bilər, öldürməyə, yandırmağa, dar ağacına çəkdirməyə muxtardır. Amma mənim namusuma heç kəsin əl atmasına haqqı yoxdur. Istər padşah ola, istər rəiyyət. Övrətə talaq vermək mənim ixtiyarımdadır. Mən də ölənə qədər talaq verməyəcəyəm.
+**Səid**. Cənab vəzir! Ağayi Tacül-üləma! Padşahın mənim malıma, canıma ixtiyarı keçər. Mənim malımı zəbt etdirə bilər, öldürməyə, yandırmağa, dar ağacına çəkdirməyə muxtardır. Amma mənim namusuma heç kəsin əl atmasına haqqı yoxdur. İstər padşah ola, istər rəiyyət. Övrətə talaq vermək mənim ixtiyarımdadır. Mən də ölənə qədər talaq verməyəcəyəm.
 
 Və zir. Sən bilginən ki, Səid, sənin övrətin bu saat buradadır. İndi ki sən öz inandında belə möhkəm durursan, övrətin həmişə burada qalacaq, özün də zindanda həmişəlik məhbus olub xörəyin duzlu su ilə quru çörək olacaq. Hər gecə də övrətin padşahın yatacaq otağına aparılmasını sənə göstərəcəklər. İndi ixtiyarın var.
 

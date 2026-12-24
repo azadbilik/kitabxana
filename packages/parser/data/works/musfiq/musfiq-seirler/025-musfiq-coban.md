@@ -281,7 +281,7 @@ Yuxarı qalxmaz, işlə!
 Haydı, boşboğaz, işlə!
 – Arqadaşlar, bu qansız,
 Bu daşürək, amansız
-Insanlar dinmədikcə,
+İnsanlar dinmədikcə,
 Zülmə təpinmədikcə,
 Özlərindən çıxırlar.
 – Söylənmə, hey ixtiyar,
@@ -383,7 +383,7 @@ Olmuş olursa hər kim
 El üzərində hakim,
 Sərkərdələr, əyanlar,
 Dərimizi soyanlar,
-Işləməyib yaşayan,
+İşləməyib yaşayan,
 Başında tac daşıyan
 Adamlarınsa ancaq
 Bir adı var: yalquzaq!
@@ -551,7 +551,7 @@ Dağlara ün salmağı.
     -Dəmirdaş**
 
 Xan daha gözəl bilir
-Incə-incə çalmağı.
+İncə-incə çalmağı.
 Xan daha gözəl bilir
 Dağlara ün salmağı.
 
@@ -721,7 +721,7 @@ Nə səhnələr keçirdi:
 Səbayeldə xanlığı,
 Bütün hökmranlığı.
 Hakim olub Arana,
-Daha sonra Irana
+Daha sonra İrana
 Ordusunu çəkəcək,
 Hər yerdə qan tökəcək,
 Hər yerdə hökm edəcək,
@@ -1031,7 +1031,7 @@ Düşəcək dildən-dilə.
 Gecə, səhərə yaxın
 Axın şəhərə yaxın.
 Ulduzlar sönür, sönür;
-Iki ürək döyünür.
+İki ürək döyünür.
 Toranlaşır batan ay.
 Uyquda sərxoş saray.
 

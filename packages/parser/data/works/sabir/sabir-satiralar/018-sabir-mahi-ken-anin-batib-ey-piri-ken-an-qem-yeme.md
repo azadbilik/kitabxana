@@ -37,9 +37,9 @@ Sən zəlil ol, eybi yox, qoy güclü çəksin ləzzəti,
 
 Qoy səni xar eyləsinlər xanü əyan, qəm yemə!
 
-Işlə, qoy qəddin bükülsün, işlə, annın tərləsin,
+İşlə, qoy qəddin bükülsün, işlə, annın tərləsin,
 
-Işlə, ac qal, ac bəhayimtək əyalın çərləsin,
+İşlə, ac qal, ac bəhayimtək əyalın çərləsin,
 
 Zülmdən fəryadü dadı qoy dilin əzbərləsin,
 

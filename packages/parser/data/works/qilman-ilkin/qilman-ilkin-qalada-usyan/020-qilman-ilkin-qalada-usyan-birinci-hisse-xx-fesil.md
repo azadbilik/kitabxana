@@ -100,7 +100,7 @@ Rəsi onların tərpənmədiyini gördükdə yenə üstlərinə çığırdı. La
 
 Yatmış meşə, dörd tərəflərini bürümüş hündür vələs və cökə ağacları, sanki bir-birinə dəyib səsləndi. Rəsi heç gözləmədiyi bu işdən özünü itirdi. Əvvəlcə qabağa şığıyıb Bəhramı bir göz qırpımında basmarlamaq, ağzını barmaqları ilə tıxamaq istədi. Ancaq nə isə fikirləşib yerindən tərpənmədi. “Kəs!” deyə Bəhramın üstünə çığırmaqla kifayətləndi.
 
-Araya sakitlik çökdü; bu arada Bəhram Rəsinin öz yoldaşına tərəf əyilərək onunla nə isə pıçıldaşdığını gördü. Hər iki qaçağın kölgəsi baş-başa çatılmışdı. Bəhram qaçaqların, onların haqqında qorxulu bir tədbir tökdüklərini hiss etdi və fürsəti əldən verməməyə çalışaraq təzədən çığırmaq istədi. Ancaq macal tapmadı; lap yaxınlıqda, ardıc pöhrəliyi arxasından sürəkli fit eşidildi. Səs kəsiləndən sonra onların yanında durmuş qaçaqlardan biri iki barmağını ağzına apararaq qırıq-qırıq filə cavab verdi. Bir azdan fit səsləri uzaqdan və yaxından, sağdan və soldan ağızbaağıza vermİŞ canavar ulaşması kimi, bir-birinə qarışdı. Sanki dörd tərəfdən dövrəyə alınmışdılar. Qoca cökə və göyrüş ağaclarının gövdələri arasından xışıltı eşidildi və getdikcə bu səs qüvvətləndi. Çox keçmədi ki, elə o tərəfdən iki-üç qaraltı qabağa çıxaraq sürətlə onlara yaxınlaşdı.
+Araya sakitlik çökdü; bu arada Bəhram Rəsinin öz yoldaşına tərəf əyilərək onunla nə isə pıçıldaşdığını gördü. Hər iki qaçağın kölgəsi baş-başa çatılmışdı. Bəhram qaçaqların, onların haqqında qorxulu bir tədbir tökdüklərini hiss etdi və fürsəti əldən verməməyə çalışaraq təzədən çığırmaq istədi. Ancaq macal tapmadı; lap yaxınlıqda, ardıc pöhrəliyi arxasından sürəkli fit eşidildi. Səs kəsiləndən sonra onların yanında durmuş qaçaqlardan biri iki barmağını ağzına apararaq qırıq-qırıq filə cavab verdi. Bir azdan fit səsləri uzaqdan və yaxından, sağdan və soldan ağızbaağıza vermiş canavar ulaşması kimi, bir-birinə qarışdı. Sanki dörd tərəfdən dövrəyə alınmışdılar. Qoca cökə və göyrüş ağaclarının gövdələri arasından xışıltı eşidildi və getdikcə bu səs qüvvətləndi. Çox keçmədi ki, elə o tərəfdən iki-üç qaraltı qabağa çıxaraq sürətlə onlara yaxınlaşdı.
 
 – Nə olmuşdur, bunlar kimdir? – deyə gələn qaçaqlardan biri öz məlahətli səsi ilə soruşdu.
 
@@ -156,7 +156,7 @@ Məhəmməd təəccüblə dönüb ona baxdı və qımışdı:
 
 – Padşah qulağının dibindədir ki, əli çatsın… üstəlik onu hələ bir taxtından da üzmək istəyir?!
 
-– Əlbəttə, o tək olsaydı, sən deyən haqq söz olardı. Birlik olsa – hə, bu başqa məsələ! Buradakılar çiyin-çiyinə verib dursalar, sonra başqa şəhərlərdəki soldatlar da onlara qoşulsalar, hey... ucu gedib lap Peterburqa dİRənər... Padşah gözün açınca... işdən keçmiş olacaqdır. El gücü, sel gücü deyərlər... Yoxsa, daldan güllə atmaqla iş aşmaz. Burda gərək öküz kimi dal-dala verəsən ki, canavarı buynuzuna keçirə biləsən.
+– Əlbəttə, o tək olsaydı, sən deyən haqq söz olardı. Birlik olsa – hə, bu başqa məsələ! Buradakılar çiyin-çiyinə verib dursalar, sonra başqa şəhərlərdəki soldatlar da onlara qoşulsalar, hey... ucu gedib lap Peterburqa dirənər... Padşah gözün açınca... işdən keçmiş olacaqdır. El gücü, sel gücü deyərlər... Yoxsa, daldan güllə atmaqla iş aşmaz. Burda gərək öküz kimi dal-dala verəsən ki, canavarı buynuzuna keçirə biləsən.
 
 – Bəs qoluna zəncir çalınandan sonra nə deyir? Sözünün üstündə durur? Yoxsa...
 

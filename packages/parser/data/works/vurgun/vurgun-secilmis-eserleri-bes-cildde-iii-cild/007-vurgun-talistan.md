@@ -165,7 +165,7 @@ Gözünə bir qara pərdə çəkilmiş…
 Bir qarnı yeməmiş qazandığından.
 Həyəti, qapısı, dalanı palçıq;
 Körpə uşaqların baldırı açıq,
-Titrəyə-tİtrəyə girmiş tonqara.
+Titrəyə-titrəyə girmiş tonqara.
 Onun gövdəsinə daraşan yara
 Təbibsiz, davasız simlər almışdır;
 Oğulsuz analar yasa batmışdır.

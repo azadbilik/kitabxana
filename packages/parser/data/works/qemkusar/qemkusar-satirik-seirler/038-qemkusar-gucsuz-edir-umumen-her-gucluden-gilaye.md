@@ -30,18 +30,18 @@ Heyran qalıbdır aləm yeksər bu macərayə.
 Bu işləri görən yox, kordrır tamam gozlər,
 Əntiqə bir vücuduq dünya üzündə bizlər,
 Meydanda əyrilərdir, çıxmış kənara düzlər.
-Cürətlənib deyən yox, çoxdursa gərçİ sözlər,
+Cürətlənib deyən yox, çoxdursa gərçi sözlər,
 Bir beş nəfər tapılmır versin səda sədayə.
 
-Mən bilmirəm ki, bais kimdİr bi qilü qalə,
+Mən bilmirəm ki, bais kimdir bi qilü qalə,
 Kımdir edir ümuri naehlinə həvalə,
 Zalimlərə bu əmrt kim eyləyib qəbalə?
 Aya tapılmayırmı, bir şəxs laməhalə,
-Izhari-mətləb etsin bir mətləb-aşinayə.
+İzhari-mətləb etsin bir mətləb-aşinayə.
 
 Yoxsa, bu vəzilən çox müşküldü gün keçirmək,
 Lazımdı himmət etmək, ziddiyyəti götürmək,
-Hürrİyyətin, çalışmaq, hər hökmünü yetirmək,
+Hürriyyətin, çalışmaq, hər hökmünü yetirmək,
 Hər əmri layiqincə əncamına yetirmək,
 Ta qoymamaq xana, bəyə, gədayə.
 
@@ -49,7 +49,7 @@ Aldanmayın bir növi, insaf edin, cəmaət,
 Huşyar olun, amandır, bəsdir bu qədər qəflət.
 Bir kəs ki İrticaya qırx il edibdi xidmət,
 Aya, olurmu onda hürriyyətə sədaqət?
-Etdikləri məzalim, yoxsa deyİl kifayət?
+Etdikləri məzalim, yoxsa deyil kifayət?
 
 Hər kəs açırsa ağzm, qövlü qərəzdi yeksər,
 Bir mətləb üstə hər ay bəhsi-ləcacət eylər,
@@ -60,7 +60,7 @@ Biganələr olar cəm bu dadə, bu harayə.
 Dünya olubdu yanğın, bir qətrə su tapılmır,
 Un yox, qəhətdi buğda, xalis çörək tapılmır,
 Kimdir desin soyulmur, kimdir desin çapılmır,
-Kİmdİr desin söyülmür, kimdir desin qapıfmtr?
+Kimdir desin söyülmür, kimdir desin qapıfmtr?
 Məzlum olursa aclar, çox xoşdur əğniyayə.
 
 Naəhlinə hər işlər çünki olub mühəwəl,
@@ -75,7 +75,7 @@ Bu seçki işlərində düz məsləki yeritmək,
 Candan yanan adamlar İş başına keçirmək,
 Bir növ sədd çəkmək bu nagəhan bolayə,
 
-Düşmənlər eyləyir bu işİerden İstifadə,
+Düşmənlər eyləyir bu işierden İstifadə,
 Səy eyleyirlər olsun fitnə-fəsad aradə,
 Şərh eylemok gərəkməz bu mətləbi ziyadə,
 Mən olmuşam bu günlər qail bu etiqadə,

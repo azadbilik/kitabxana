@@ -17,7 +17,7 @@ Qəmü möhnət füzun oldu,
 Səbəb boynu yoğun oldu!
 Əliflər döndü nun oldu,
 Səbəb boynu yoğun oldu!
-Nə üçün kişvəri-Iran
+Nə üçün kişvəri-İran
 Olur şəxsiyyətə qurban?
 Məgər bayquş sevir viran,
 Və ya tale’ zəbun oldu?

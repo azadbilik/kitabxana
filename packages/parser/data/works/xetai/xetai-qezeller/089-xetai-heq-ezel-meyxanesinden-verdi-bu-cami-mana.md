@@ -40,7 +40,7 @@ Təşnəyəm billah, dodağın şərbətin cam et mana.
 Çün könül xalin ucundan düşdü zülfin qeydinə,
 Bigünah öldürməgil hər ləhzə aram et mana.
 
-Istəmən zahirdə faş olmaq anınçun gözlərəm,
+İstəmən zahirdə faş olmaq anınçun gözlərəm,
 Mehri-eşqin razini, ey yar, ilham et mana.
 
 Bu Xətaidən götürgil möhnəti-hicranını,

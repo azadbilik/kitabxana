@@ -118,7 +118,7 @@ Kərbəladan xəbər yetürdilər. Şe’r:
 Hər qafilin ki, çeşmi bu matəmdə tər degil,
 Mütləq nihali-ömrü anın barvər degil.
 Hər didə kim, degil bu müsibətdə əşkbar,
-Məqbuli-təb’i-mərdümi-sahİbnəzər degil.
+Məqbuli-təb’i-mərdümi-sahibnəzər degil.
 
 Rəvayətdir ki, Həzrəti-Hüseyn şəhid olduqda filhal bir kəbutəri-kafurfam
 həvadan yenüb, pərü balın ol məzlumun qanıyla gülgun edüb, pərvaza gəlüb,
@@ -168,7 +168,7 @@ sonra Həzrəti-İmamın səri-sahibsəadətin Xəvli bin Yezid Əsbəhiyə təs
 ləşkərinin məqtulların cəm’ etdirüb, üzərlərinə nəmaz edüb dəfn etdirdi və
 şühədanun başların alub bədənlərinə iltifat etməyüb səhrada üryan bıraxdı. Və ol
 başları ləşkərinə təslim etdi ki, hər cəmaət miqdarincə Übeydullahi-Ziyaddan
-ən’amü ehsana müstəhəqq ola. Igirmi iki ədəd yəhudiyə on dört ədəd Bəni-
+ən’amü ehsana müstəhəqq ola. İgirmi iki ədəd yəhudiyə on dört ədəd Bəni-
 Təmimə, yeddi ədəd Bəni-Əsədə, beş ədəd Ərdəşirə və on iki ədəd BəniSəqifə
 verüb hökm etdi ki, hər taifə kəndü səfinə ol başlarla ziynət verüb Kufə şəhrinə
 girələr və xəvatini-hərəmsərayi-risalət üçün münasib hövdəclər mürəttəb qılub.
@@ -211,7 +211,7 @@ qıldıqları peykər də sərdəftəri-şühədadır.
 
 Qayəti-təvəhhümdən müztərib olduqda hatifdən nida gəldi ki, "Ey məsturə,
 sən bu bədbəxt günahına müaxiz olmazsan və bilmiş ol ki, hala bu tə’ziyətinə
-hasil olanların biri Məryəm binti-Imran, biri Asiyə,
+hasil olanların biri Məryəm binti-İmran, biri Asiyə,
 biri Xədicə və biri Fatimeyi-Zəhra idi. Ol övrəti-pakizəe’tiqad ol peykəri-mübarəki
 gərdi-meydandan müşkü gülabla yuyub və gisuyi-mübarəkin şanə
 qılub, bir pak yerdə qoyub, Xəvliyi-bədbəxti bidar edüb ayıtdı: "Ey bidövlət,
@@ -309,14 +309,14 @@ cərahətdən mə’lum etdi.
 
 Əlqissə, Übeydullahın məclisinə Əhli-Beyt hazır olduqda Zeynəb cümlədən
 müqəddəm məclisə qədəm dutdu. Übeydullah anın
-istiğnasından qəzəbnak olub ayıtdı: "Bu kİmdir ki, hənuz əsəri-tüğyan surəti-əhvalında
+istiğnasından qəzəbnak olub ayıtdı: "Bu kimdir ki, hənuz əsəri-tüğyan surəti-əhvalında
 məlhuz olunur?". Dedilər: "Bu, Zeynəbdir, həmşireyi-Hüseyn".
 
 Übeydullah ayıtdı: "Ey xatun, şükrü sipas ol mə’buda ki, sizi xassü amm içində
 rüsva qılub bütlanınızı zahir etdi və seyqəli-ianətilə mir’ati-mülkümüzdən zəngi-küdurət
 getdi". Zeynəb ayıtdı: "Kəzəbtə ya əduvə’llah". Ey kəzzab, sipasi-biqiyas
 ol Vacibülvücuda ki, bizim xanədanımızı şərəfi-nübüvvətlə müəzzəzü
-mükərrəm qılub. "Innəma yuridullahu li-yuzhibə ənkumu’r-ricsə əhlə’l-beyti"
+mükərrəm qılub. "İnnəma yuridullahu li-yuzhibə ənkumu’r-ricsə əhlə’l-beyti"
 itşarətiylə səadəti – "Və yutəhhirəkum təthirən" kəramət qıldı və bədxahımızın
 dideyi-bəsirətlərin ə’ma qılub, "Və ləhum əyminun la-yubsirunə biha və ləhum
 azanun la-yəsmə’unə biha" badiyəsində heyran edüb daireyi-heyrətə saldı".
@@ -350,7 +350,7 @@ Dərd əhli halını aləmdə dərd əhli bilür,
 Səndə yoxdur dərd, ey bidərd, sən mə’zursan.
 
 Übeydullah Zeynəbdən inhiraf edüb, Əliyyi-Zeynəlabidinə təvəccöh qılub
-ayıtdı: "Bu kİmdir?" Dedilər: "Əli bin Hüseyn". Dedi: "Əli bin Hüseyn məqtul
+ayıtdı: "Bu kimdir?" Dedilər: "Əli bin Hüseyn". Dedi: "Əli bin Hüseyn məqtul
 olduğu istima’ olundu". Dedilər: "O, ƏliiyiƏkbər idi". Həzrəti-İmam
 Zeynəlabidin mütəhəmmil olmayub ayıtdı: "Vəllahu innə ləhu mutalibən
 yövmə’l-qiyaməti". Ey Übeydullah, ol bənim bəradəri-buzurgvarım idi, ol
@@ -1024,7 +1024,7 @@ Rəvayətdir ki, qatili-Hüseyn bir atəşin tabut içrə müqəyyəd olub səla
 əğlalla təcəddüdlə mütəaqib olmaqdadır Qiyamətədək.
 
 Və "Sühüfi-Şərif"də isnadi-Rizaviyyədən nəqldir ki, Həzrəti Rəsul buyurmuş
-ki, Musa bin Imran, Haruni-Nəbi fövtündən sonra ruyi-təzərrö’ dərgahi-
+ki, Musa bin İmran, Haruni-Nəbi fövtündən sonra ruyi-təzərrö’ dərgahi-
 Vacibül-vücuda dutub Harun üçün rəhmət istid’a qıldı. Həzrəti-İzzətdən vəhy
 gəldi ki: "Ey Musa, əgər bəndən cəmi’ixəlq üçün rəhmət istid’a qılsan, qəbul
 edərəm. Əmma qatili-Hüseynin günahından təcavüz mümkün degil, anın
@@ -1095,7 +1095,7 @@ Olmadı məcmui-ətba’vü əyalından cüda.
 Səhldir ol qəm ki, düşdü bəhrə Nuhun zövrəqi,
 Görmədi dəryayi-xunab içrə girdabi-fəna.
 Səhldir kim, yetdi İbrahimə Nəmrud atəşi,
-Yetmədi bərqi-cəhansuzi-fİraqi-əqrəba.
+Yetmədi bərqi-cəhansuzi-firaqi-əqrəba.
 Səhldir kim, çəkdi bidadını Fir’onun Kəlim,
 Olmadı düşmən ana bir kafiri-mö’minnüma.
 Bitəkəllüf əql mizaniylə təhqiq etsələr,

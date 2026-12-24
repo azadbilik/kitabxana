@@ -43,14 +43,14 @@ Kim solavü kimi sağə durmuş.
 Kövkəblər içində mah nisbət.
 Şəhlər qamusu yanında nökər,
 Yusif yüzinə ğulami-kəmtər.
-Iskəndər ana bir ayinədir,
+İskəndər ana bir ayinədir,
 Darab qatında bəndə kirdar.
 Cəmşid anın piyalə giri,
 Cəm bəzmi-şərabının əsiri.
 Yüz qeysər ona ğulami-Rumi,
 Rüxsarı günəşmi, yoxsa rumi?
 Əngüştəridar ana Süleyman,
-Insanü pəri sözinə fərman.
+İnsanü pəri sözinə fərman.
 Bir zərrə yüzi qatında xurşid,
 Bir ləm’ə cəmal qatında Nahid.
 Peyvəstə qılur itabü nazi,

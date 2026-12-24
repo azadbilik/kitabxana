@@ -63,7 +63,7 @@ Belə fikir etmişəm, ay yoldaşlar.
 Sizin əqlüz bu barədə nə kəsir.
 Canişini Səid kəsildi Bəsir.
 
-Söhbəti yenə Müşfiqin üstünə gətirib çıxarırıq. mərtəbənin tinində gözəl kabab bİŞİrən, ətİ musiqi ahəngi ilə döyən, sarıköklü piti hazırlayan, bir abbasıya gözəl dağlı çörəyi satan Məşədi Haşimi, əlinə qonorar keçən ki-mi öz dostlarını bura gətirən Müşfiqi xatırlayırıq.
+Söhbəti yenə Müşfiqin üstünə gətirib çıxarırıq. mərtəbənin tinində gözəl kabab bişirən, əti musiqi ahəngi ilə döyən, sarıköklü piti hazırlayan, bir abbasıya gözəl dağlı çörəyi satan Məşədi Haşimi, əlinə qonorar keçən ki-mi öz dostlarını bura gətirən Müşfiqi xatırlayırıq.
 
 A gedə, gedə, müştəri,
 Getmə ora, gəl bəri.

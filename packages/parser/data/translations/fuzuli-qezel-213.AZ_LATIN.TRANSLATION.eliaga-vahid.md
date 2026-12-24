@@ -21,7 +21,7 @@ Yaş tökür kirpiklərimdən mərdümi-çeşmim, vəli
 Xortumilə bəhrdən bir şey azaldırmı məgəs?
 
 Öylə bir bikəsliyim vardır bu tənha guşədə,
-Istəməm olsun Məsiha da mənimlə həmnəfəs.
+İstəməm olsun Məsiha da mənimlə həmnəfəs.
 
 Ey könül, ömrüm qutardı, gəl keç ahü nalədən,
 Yol başa çatdıqda fəryad eyləməz hərgiz cərəs.

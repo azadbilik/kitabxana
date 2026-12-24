@@ -46,7 +46,7 @@ Bir sillə ilə hər şeyi dünyayə açandır.
 Gəzli işini öyrənəcəkdir sənə düşmən.
 
 Qanundan uzaq gəz, ona sirr açma, kənar dur,
-Izhar eləməkçin çün onun yüz dili vardır.
+İzhar eləməkçin çün onun yüz dili vardır.
 
 Bu firqə haram oldu bütün xalqa ki, onlar.
 Dünya bazarında hamı yolbilməz olurlar.

@@ -31,8 +31,8 @@ Anınçün tövqi-lə’nət zivəridir.
 Sədəfdir cümlə məxluqun vücudu,
 Vücudun ol sədəflər gövhəridir.
 
-Dəmi-Isa ölü dirildər, amma
-Dəmindən Xızr ilə Isa diridir.
+Dəmi-İsa ölü dirildər, amma
+Dəmindən Xızr ilə İsa diridir.
 
 Camalın mö’mini mö’minə mir’at
 Ki, daim mö’minin ol mənzəridir.

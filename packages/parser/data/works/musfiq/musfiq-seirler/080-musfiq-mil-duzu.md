@@ -14,7 +14,7 @@ status: DRAFT
 Bir düz ki, fərq etməz xəyalın gözü,
 Hər daşı bir çılpaq qərib öksüzü,
 Məlul çöhrəli bir dulu andırır;
-Insanın fikrini dumanlandırır.
+İnsanın fikrini dumanlandırır.
 Ey illər uzunu çiçəksiz, otsuz,
 Elçisiz, qonaqsız, kimsəsiz, yurdsuz,
 İlanlar yatağı olan Mil düzü!
@@ -31,7 +31,7 @@ Kimsə anlamamış faydanı sənin,
 Alan olmamışdır qadanı sənin.
 Odur ki, kədərin başından aşmış,
 Yazıq, bilməmişəm ürəklər daşmış.
-Insanlar nankormuş tarix boyunca,
+İnsanlar nankormuş tarix boyunca,
 Çalıb çağırdığın yoxdu doyunca.
 Dolanmış başına dönmüş fələklər,
 Əsmiş üzərindən çılğın küləklər.

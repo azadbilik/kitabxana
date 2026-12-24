@@ -61,7 +61,7 @@ Vurdu üç yol, üç yol Daryaş bəyirdi,
 Yer dəyişmə yaranışda yasadır.
 Daryaş aşdı, at yalından tutdu o,
 Toplumunu qabağına qatdı o,
-Iki günə Parsdiyara çatdı o,
+İki günə Parsdiyara çatdı o,
 Yer dəyişmə yaranışda yasadır.
 
 Dedi: – Qalsın bu iş, Alpis sağ olsun,

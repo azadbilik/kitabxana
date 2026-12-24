@@ -28,7 +28,7 @@ Olublar paşa, bilmirəm.
 
 “Böyükdü” gədə - güdələr,
 Bicdən, şeytandan ötələr.
-Istərlər məni didələr,
+İstərlər məni didələr,
 Dəyib - dolaşa bilmirəm.
 
 Aşıq idim, adım qalıb,

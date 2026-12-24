@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=80
 status: DRAFT
 ---
-Obanı gəzmİŞəm uşaq çağında,
+Obanı gəzmişəm uşaq çağında,
 Gözüm dolur el yadıma düşəndə.
 Bulud tək doluram qocalığımdan,
 Çəmən, çiçək, çöl yadıma düşəndə.

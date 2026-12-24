@@ -23,7 +23,7 @@ Düşər ol pərdə, gözüm düşsə camali-yarə.
 Aramızda mənim öz varlığım olmuşdur hicab,
 Göstər atəşli üzün, sal bu hicabi narə.
 
-Iltifat eylə, rəqibə bu qədər vermə könül,
+İltifat eylə, rəqibə bu qədər vermə könül,
 O bir itdir, onu bir daşla elə avarə.
 
 Rəhmsizliklə məni eyləmə gəl bunca xərab,

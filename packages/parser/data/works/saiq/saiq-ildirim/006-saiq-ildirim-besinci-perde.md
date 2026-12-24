@@ -207,7 +207,7 @@ Rüstəm. Ancaq onu da bu mühit adamlıqdan çıxarıb, tülkü edibdir.
 
 **Dursun** (Rüstəmə, astadan). Bunlar hamısı müəllimin öz tədbirləridir.
 
-**Iyasavul**. Bu necə oldu?
+**İyasavul**. Bu necə oldu?
 
 II yasavul. Bu nə sirrdir?
 

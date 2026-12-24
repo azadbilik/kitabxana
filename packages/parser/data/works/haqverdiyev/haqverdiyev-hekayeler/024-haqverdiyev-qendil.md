@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Bütün dağlar arasında İskəndər bəyin adı söylənirdi. İgidlikdə, at çapmaqda, düşmən bağrı yarmaqda tayı-bərabəri yox idi. Atı, qaramalı saysız idi.
 
-Qubernatordan tutmuş axırıncı pristavadək onun evinə gələrkən “hər barədə” razı gedərdi. Kimin Iskəndər bəyin əlindən hökumətə şikayət eləməyə cürəti vardı?
+Qubernatordan tutmuş axırıncı pristavadək onun evinə gələrkən “hər barədə” razı gedərdi. Kimin İskəndər bəyin əlindən hökumətə şikayət eləməyə cürəti vardı?
 
 İşdir, bu gün şikayət etsə, sabah özü güllələnib, malı qarət olub, evi odlanıb, qızları, arvadları dağlara çəkiləcək idi.
 
@@ -29,7 +29,7 @@ Bəy razı olmasa, evlənmək mümkün deyildi. Əmrdən boyun qaçıran özün�
 
 Kəndin camaatı hamısı maldarlıqla güzəran edir, heç kəs cürət edib kənara süd sata bilməzdi. Gərək südünü aparıb bəyin pendir zavoduna, bəyin təyin etdiyi qiymətdə verəydi. Kənd əhalisindən bir nəfər kənara bir kasa süd satsaydı, yəqin bəy öz adamları ilə gəlib onun qapısındakı qaramalın hamısını güllə ilə qıracaqdı.
 
-Beləliklə, İskəndər bəy dağlarda neçə müddət padşahlıq elədi. Atalar deyiblər: “Hər yoxuşun bir enişi olar”. Iskəndər bəyin də başındakı tacı həmişəlik durmayacaqdı.
+Beləliklə, İskəndər bəy dağlarda neçə müddət padşahlıq elədi. Atalar deyiblər: “Hər yoxuşun bir enişi olar”. İskəndər bəyin də başındakı tacı həmişəlik durmayacaqdı.
 
 Zəmanə dolandı. Şura hökuməti dağlara tərəf üz qoydu. İskəndər bəy partizan dəstələri və Qızıl Ordunu əlsiz-ayaqsız kəndlilər kimi hesab edib mümaniət göstərdi və neçə gün dağlardan ordunun başına od yağdırdı. Axır davam edə bilməyəcəyini düşünüb, evinin dəyərli xırda-parasını, atlarının yaxşılarını götürüb, yanındakı atlılar ilə birlikdə gecə vaxtı sərhədi addayıb qaçdı.
 
@@ -47,7 +47,7 @@ Qoca bir də onu qucaqlayıb kənara çəkildi. Cavanlar ordunun arasına doluş
 
 O biri gün sübh camaatı çağırıb bəyin evinin qabağına topladılar. Ordu ilə gəlmiş bir cavan oğlan çıxıb bir uzun nitq söylədikdən sonra dedi:
 
-– Yoldaşlar! Iskəndər bəyin tamam varı-dövləti sizin alnınızın təri ilə, əlinizin qabarı ilə düzəlibdir. O səbəbə, hökumət onun evində olan şeylərin hamısını camaata paylamağı qərara almış, hər kəs növbət ilə gəlib xahiş etdiyi şeylərdən apara bilər.
+– Yoldaşlar! İskəndər bəyin tamam varı-dövləti sizin alnınızın təri ilə, əlinizin qabarı ilə düzəlibdir. O səbəbə, hökumət onun evində olan şeylərin hamısını camaata paylamağı qərara almış, hər kəs növbət ilə gəlib xahiş etdiyi şeylərdən apara bilər.
 
 Camaat: “Yaşasın təzə hökumət” deyə qışqırdı.
 
@@ -75,7 +75,7 @@ Birdən qadın, sifəti qan kimi qızarmış, gözlərindən alov saçaraq,
 
 – Camaat! Bir il bundan qabaq mənim atam, İskəndər bəyə bir inək peşkəş gətirib məni ərə verməyə izin istədi. İskəndər bəy qulaq asıb dedi:
 
-– Mən eşitmişəm sənin qızın çox gözəldir. Mən necə izin verim ki, armudun yaxşısını ayı yesin? Elə gözəl qızı çirkli bir kəndli aparsın? Bu inək mənə lazım deyil; götürüb apararsan evinə. Bu gecə gərək qızını mənə qonaq göndərəsən; ondan sonra hər kəsə istəsən verə bilərsən. Atam yalvardı, yaxardı, ağladı, ayaqlarına süründü. Qulaq verməyib döyüb qovdu. Yazıq kişi məyus evə gəldi. Istədi məni götürüb uzaq kəndlərin birinə qaçırtsın, bəyin atlıları qapını kəsdirib atama imkan vermədilər. Gecə neçə nəfər gəlib atamın, anamın əl və ayaqlarını bağlayıb, yerə yıxıb, məni apardılar.
+– Mən eşitmişəm sənin qızın çox gözəldir. Mən necə izin verim ki, armudun yaxşısını ayı yesin? Elə gözəl qızı çirkli bir kəndli aparsın? Bu inək mənə lazım deyil; götürüb apararsan evinə. Bu gecə gərək qızını mənə qonaq göndərəsən; ondan sonra hər kəsə istəsən verə bilərsən. Atam yalvardı, yaxardı, ağladı, ayaqlarına süründü. Qulaq verməyib döyüb qovdu. Yazıq kişi məyus evə gəldi. İstədi məni götürüb uzaq kəndlərin birinə qaçırtsın, bəyin atlıları qapını kəsdirib atama imkan vermədilər. Gecə neçə nəfər gəlib atamın, anamın əl və ayaqlarını bağlayıb, yerə yıxıb, məni apardılar.
 
 Bəy məni həmin bu otağa çəkib yırtıcı canavar tək qucaqlayıb, çarpayının üstünə yıxdı. Mən nə qədər yalvardım, ağladım, əziz ölənlərinin goruna and verdim, heç zad ona əsər eləmədi. Bu qəndilin çıraqlarının beşi də yanıb evi gün kimi eləmişdi. Mən, gördükdə ki, bu canavarın əlindən qurtara bilməyəcəyəm, yalvarıb dedim: “İndi ki məni əldən qoymaq istəmirsən, barı mənim bircə təvəqqemi qəbul elə; bu çıraqları söndür”. Dedi olmaz, mən gərək bu çıraqların işığında səninlə istirahət eləyim...
 

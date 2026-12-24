@@ -448,7 +448,7 @@ Tufandan bir azca saf su üstündür.
 Xidmətim layiqdi bunlara, billah!
 
 Şah gördükdə vardır məndə qənaət,
-Istəyimə görə verdi vilayət.
+İstəyimə görə verdi vilayət.
 
 Dilimdə min dua, könlümdə hümmət,
 Hər gecə qazancım saysız var-dövlət.

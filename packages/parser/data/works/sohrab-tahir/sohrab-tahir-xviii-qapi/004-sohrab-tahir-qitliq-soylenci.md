@@ -157,7 +157,7 @@ Dedi: – Güc ver atçılığa, qamçıya,
 Hər ölkəyə yöndəm verən tanrıdır.
 
 Muğər sanki dəyişildi, qımışdı,
-Iki əlli Ağüzərdən yapışdı,
+İki əlli Ağüzərdən yapışdı,
 Sonra yorğun bir sevinclə danışdı,
 Hər ölkəyə yöndəm verən tanrıdır.
 

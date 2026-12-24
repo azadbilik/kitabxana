@@ -197,7 +197,7 @@ Bu talesiz nərlərə
 Ağla, qərənfil, ağla!
 
 Bu günahsız qanlara,
-Bu didilmİŞ canlara,
+Bu didilmiş canlara,
 Bu cansız cavanlara
 Ağla, qərənfil, ağla!
 

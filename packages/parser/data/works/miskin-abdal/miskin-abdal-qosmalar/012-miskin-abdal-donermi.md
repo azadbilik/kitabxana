@@ -23,6 +23,6 @@ Gedəcəyəm ayaq qalsa yalın da,
 Pir igidin çırağı da sönərmi?
 
 Miskin Abdal hanı zərdən libasın?
-Insan olan unudarmı obasın?
+İnsan olan unudarmı obasın?
 Yada salıb ulu-ulu babasın,
 Axır günü Göyçənin heç dönərmi?

@@ -294,7 +294,7 @@ Onun danışığı, bunun qiybəti.
 Deməyir Kərbəla müsibətindən,
 İndi insanların məhəbbətindən,
 Qəlbindən dəm vuran aşıq Duman var,
-Indi hər yığnaqda saz var, kaman var.
+İndi hər yığnaqda saz var, kaman var.
 El də duyur, görür özünü bunda,
 O, can çürütmüşdür sənət yolunda!
 Şeirdir ömrünün şirin laylası.
@@ -1044,7 +1044,7 @@ Döyüşlərdən çıxan bu saz qırılmaz!..
 Mənim saz dediyim o deyil fəqət,
 O, təhqir olunan bir mədəniyyət,
 Qırılan bir könül, dərdli bir xəyal,
-Insanın çəkdiyi dərin bir məlal,
+İnsanın çəkdiyi dərin bir məlal,
 Çeynənən bir şərəf, susan bir ağız,
 Ayrılan qurbanı – vərəmli bir qız,
 Bir ana şivəni, bir el qayğusu,

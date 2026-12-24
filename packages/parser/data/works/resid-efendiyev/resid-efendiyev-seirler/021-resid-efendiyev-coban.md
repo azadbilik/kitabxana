@@ -31,8 +31,8 @@ Meşəni basqın etdirib hər dəm,
 Qoydular pusquda neçə adəm.
 Alaçıqda nə tövr isə hər gün
 Davudun bişmişi ət idi bütün.
-Gah bozbaş bİŞirirdi, gah kabab,
-Gah dolma bİŞirirdi, gah qutab.
+Gah bozbaş bişirirdi, gah kabab,
+Gah dolma bişirirdi, gah qutab.
 Qurdu kənd əhli burda kərə görüb,
 Qurda lənət yağış kimi töküb,
 Aranırdı meşə, düzən, dağlar,

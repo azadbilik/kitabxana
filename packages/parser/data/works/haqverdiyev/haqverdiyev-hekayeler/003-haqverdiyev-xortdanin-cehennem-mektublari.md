@@ -33,13 +33,13 @@ Bəndeyi-həqirü fəqir, əqəlli-külli-bəndəgan müləqqəb be “Xortdan�
 
 *Guya şeytanın oğlu imiş*
 
-san? İnsan dünyanın cəmi yerlərini, dağlarını, meşələrini, dəryalarını ayaqları altına alıb gəzdi; yer üzündə insan ayağı dəyməmiş bir nöqtə qalmamış. Nə olar sən də onların acığına gedib cəhənnəmi səyahət eləyib, oradan bir xəbər gətirəsən?” Bu sədanı eşitdikdən sonra xəyalım hər yerdən danışdı. Ancaq bir tək cəhənnəm səfəri başımda qərar tutdu. Öz-özümə dedim: məgər mən Xristofor Kolumbdan əskik oğlanam; getdi Amerikanı açdı və ya Magellandan əskigəm ki, dünyanı dörd dəfə dolanıb, nə qədər bilinməz yerlər, cəzirələr tapdı. Doğrudur, yolda vəhşilər onu öldürüb bozbaş bişirdilər. Bu da onun öz taktikasıdır. Bir “ismi-əzəm” oxuyub onların gözlərinə üfürsəydi, hamısının gözləri tutulardı, o da yolu ilə düz çıxıb gedərdi. Kafir olduğundan ismi-əzəmi bilməyirdi. O idi ki, bəlaya uğradı. Və ya Vasqo de-Qamadan, ya Nansendən qalanam və ya Iskəndəri-Zülqərneynlə zülmata gedənlərdən aciz oğlanam və ya şeyxi-səyyahdan acizəm ki, illərlə zövrəqnişin olub Hind dəryasını səyahət edib və Avropaya İndi də məlum olmayan günbədidəvvarı tapıb, onun divarına mum yapışdırıb kimya duasını götürübdür.
+san? İnsan dünyanın cəmi yerlərini, dağlarını, meşələrini, dəryalarını ayaqları altına alıb gəzdi; yer üzündə insan ayağı dəyməmiş bir nöqtə qalmamış. Nə olar sən də onların acığına gedib cəhənnəmi səyahət eləyib, oradan bir xəbər gətirəsən?” Bu sədanı eşitdikdən sonra xəyalım hər yerdən danışdı. Ancaq bir tək cəhənnəm səfəri başımda qərar tutdu. Öz-özümə dedim: məgər mən Xristofor Kolumbdan əskik oğlanam; getdi Amerikanı açdı və ya Magellandan əskigəm ki, dünyanı dörd dəfə dolanıb, nə qədər bilinməz yerlər, cəzirələr tapdı. Doğrudur, yolda vəhşilər onu öldürüb bozbaş bişirdilər. Bu da onun öz taktikasıdır. Bir “ismi-əzəm” oxuyub onların gözlərinə üfürsəydi, hamısının gözləri tutulardı, o da yolu ilə düz çıxıb gedərdi. Kafir olduğundan ismi-əzəmi bilməyirdi. O idi ki, bəlaya uğradı. Və ya Vasqo de-Qamadan, ya Nansendən qalanam və ya İskəndəri-Zülqərneynlə zülmata gedənlərdən aciz oğlanam və ya şeyxi-səyyahdan acizəm ki, illərlə zövrəqnişin olub Hind dəryasını səyahət edib və Avropaya İndi də məlum olmayan günbədidəvvarı tapıb, onun divarına mum yapışdırıb kimya duasını götürübdür.
 
 Mən bu adamların heç birisindən geri qalan və heç birisindən aciz oğlan deyiləm. Gərək mən də gedib cəhənnəmi səyahət eləyib oradan xəbər gətirəm.
 
 Oraya İndiyədək milyonlarla adam gediblər. Çoxusu alim və savadlı adamlardır. Amma heç birindən bir xəbər yoxdur. Mən gedərəm də, xəbər gətirərəm də.
 
-Bu yerdə məni bir fikir götürdü: zəmani ki, mən diriyəm, necə cəhənnəmə gedə bilərəm? Insan gərək ölsün ki, cəhənnəmə getsin.
+Bu yerdə məni bir fikir götürdü: zəmani ki, mən diriyəm, necə cəhənnəmə gedə bilərəm? İnsan gərək ölsün ki, cəhənnəmə getsin.
 
 Doğrusu, əvvələn, ölməyə heç iştahım yox idi. İkincisi, ölüb gedən qayıtmaz. Hətta bu xüsusda bir məsəl də var.
 
@@ -298,7 +298,7 @@ Bu da mənim çox xoşuma gəldi.
 
 Gecəni bir növ keçirib, sübh gün çıxanda Ağdama tərəf yola düşdüm. Üçdörd saat yol gedəndən sonra bir böyük bazara yetişdik. Bu, Ağdam bazarı idi.
 
-Ağdam bazarı böyük bir meydançada vaqe çargül tİkilmiş, içərisi, çölü dükanlardan ibarət bir bazardır. Bazarın qabağı həmçinin bir açıq meydandır ki, burada bazar günləri adam əlindən tərpənmək mümkün olmur. Ətraf kəndlərdən mal alanlar, mal satanlar hamısı bu meydançaya cəm olurlar.
+Ağdam bazarı böyük bir meydançada vaqe çargül tikilmiş, içərisi, çölü dükanlardan ibarət bir bazardır. Bazarın qabağı həmçinin bir açıq meydandır ki, burada bazar günləri adam əlindən tərpənmək mümkün olmur. Ətraf kəndlərdən mal alanlar, mal satanlar hamısı bu meydançaya cəm olurlar.
 
 Bir yanda çuval-çuval buğda qoyulub. Bir yanda yağ, pendir. Bir yanda satlıq qoyun və qaramal. Bir tərəfdə arvadlar əyləşib qazanlarda ciyər qovurması qovururlar. Bir yanda görürsən dəllək bir nəfəri daş üstündə əyləşdirib başını qırxır.
 
@@ -405,7 +405,7 @@ Bir qədər gedib uzun bir hasara çatdıq. Hasar bir dağın başında “Qarqa
 *– Çox gözəl eşitmişəm və oxumuşam... Bu mənhus hasarın 1905-ci sənədə*
 *oynadığı rol cəmi dünyaya məlumdur. Bu, İki qonşu və qardaş milləti bölən bir*
 *səddir. Nə qədər bu hasar durub, buna baxan türklərin və ermənilərin yaraları*
-*təzələnəcək. Ixtiyar mənim əlimdə olsaydı, bu hasarı, qədim hasardan olmasına*
+*təzələnəcək. İxtiyar mənim əlimdə olsaydı, bu hasarı, qədim hasardan olmasına*
 *baxmayaraq, kökündən qazardım.*
 *Bəlkə bayquş kimi göz qabağında durub, keçmiş qanlı günləri baxanların*
 *yadına gətirməyə.*
@@ -456,7 +456,7 @@ Neçə vaxtdan sonra işin üstü açıldı. Həqiqətən bir seyid qızı haman
 
 Heç kəsə onun arvadının seyid qızı olduğu məlum deyilmiş. Sübh evdən çıxanda məşədi arvadına əmr eləyir ki, o, bazardan qayıdınca libassız əyləşsin. Bu da onun üçün imiş ki, məşədinin andı yalan olmasın. Bundan da sonra özgə bir mədaxil yolu tapdı.
 
-Birdən eşidir ki, filan kənddə filan sərvətdar mərhum olubdur. O saat atını minib gedib oraya. Içəri daxil olub, başlayır hönkürtü ilə ağlayıb başına vurmağa:
+Birdən eşidir ki, filan kənddə filan sərvətdar mərhum olubdur. O saat atını minib gedib oraya. İçəri daxil olub, başlayır hönkürtü ilə ağlayıb başına vurmağa:
 
 – Əlimdən gedən qardaşım vay! Ümidim vay! Belimin dayağı vay!..
 
@@ -474,7 +474,7 @@ Habelə...
 
 – Gərək mən söhbəti açmayaydım. İndi ki bir səhv elədim, gərək deyim, rəhmətliyin mənimlə bir xırdaca hesabı var. Keçmişdə mal apa-
 
-rıbdır, bir əlli manat qalıbdır. Mən bir söz demirəm, istəmirəm də. Istəyirsiniz mərhuma halal eləyim. Ancaq deyirəm ki, biləsiniz.
+rıbdır, bir əlli manat qalıbdır. Mən bir söz demirəm, istəmirəm də. İstəyirsiniz mərhuma halal eləyim. Ancaq deyirəm ki, biləsiniz.
 
 Mərhumun varisləri bir-birinin üzünə baxıb, ürəkləri yumşalmış hallarında ölülərini şüğlizimmə eləmək istəməyib pulları verirlər.
 
@@ -488,7 +488,7 @@ Cavabında məşədi deyir:
 
 Bir neçə gündən sonra görürsünüz varislər şübhədən çıxmaq üçün özləri gəlib azdan-çoxdan məşədiyə verib halallıq alırlar.
 
-Bu məşədinin peşəsi budur. İndİki dükanı boşdur, gedib ölü sahiblərindən pul istəyəndə deyir:
+Bu məşədinin peşəsi budur. İndiki dükanı boşdur, gedib ölü sahiblərindən pul istəyəndə deyir:
 
 – Parçanı mərhum mənim qonşumdan alıbdır. Yanında pul olmayıb, mən vermişəm.
 
@@ -496,7 +496,7 @@ Bu yaxında “Xocalı” adlanan bir kənd var. Bu günlərdə orada Hacı Zeyn
 
 “Xocalı” çayını və “Çaparxana”sını keçib bir səhraya çıxdıq. Yolun altında və üstündə nizamla düzülmüş “Tökmə təpələr” var idi.
 
-Məşədi Səttar nağıl etdi ki, bu təpələr də qədim hasardandır. Burada qədim zamanda Sultan Səlimlə Şah Ismayılın arasında böyük müharibələr olubdur.
+Məşədi Səttar nağıl etdi ki, bu təpələr də qədim hasardandır. Burada qədim zamanda Sultan Səlimlə Şah İsmayılın arasında böyük müharibələr olubdur.
 
 Bir az getmiş gördük ki, bir nəfər şəxs bir kürən atın belində yel kimi gəlir. Atın ayaqları guya yerə dəyməyirdi. Yaxınlaşıb, salam verib, güllə kimi ötüb keçdi.
 
@@ -516,7 +516,7 @@ Bir dəfə dost-aşnasına xəbər verdi ki, hamısı cümə günü ona, aşırm
 
 Axşam cəm olduq onun evinə. Adama bir-İki stəkan şirin çay içib bir qədər söhbət edəndən sonra hər İki adama bir məcməyi plov gəldi və hər məcməyidə İki ədəd kəklik ayaq-ayağa bağlanıb plovun üstündən aşırılmışdı. Aşırma plov bu imiş.
 
-Qalan dövlətinin də axırına Irandan gəlmiş bir dərviş daş atdı. Dərviş elmi-kimyada məharət yetirdiyinə bunu inandırıb və hər mədəni döndərib qızıl eləmək sirrini bildiyini söyləmişdi. Bu bədbəxt oğlu aldanıb dərvişi gətirib saldı evinə. Əlində olan mayanın hamısını kürədə yandırandan sonra, bir səhər durub dərvişi qaçmış gördü.
+Qalan dövlətinin də axırına İrandan gəlmiş bir dərviş daş atdı. Dərviş elmi-kimyada məharət yetirdiyinə bunu inandırıb və hər mədəni döndərib qızıl eləmək sirrini bildiyini söyləmişdi. Bu bədbəxt oğlu aldanıb dərvişi gətirib saldı evinə. Əlində olan mayanın hamısını kürədə yandırandan sonra, bir səhər durub dərvişi qaçmış gördü.
 
 İndi bunun Ağdamda bir xırdaca dükanı var, oturub alış-veriş eləyir. Hər nə qazansa dost-aşna yolunda xərc eləyir. Əgər bir nəfər onun axırıncı köynəyini istəyə, yəqin çıxardıb verər. İndi bundan sizə bir hekayə nağıl eləyim.
 
@@ -612,7 +612,7 @@ Faytonçunun haqqını verib, Məşədi Səttarla vidalaşıb, mirzənin dalınc
 
 – Buyurun, əyləşin. Yəqin yol sizi yorubdur. Samovar da hazırdır.
 
-Çay içmək mənim üçün bir azar olubdur. Sübhdən gecə yatıncaya qədər gərək mənim samovarım qaynasın. Içdiyim çayın hesabını da bilmirəm. Deyirlər çay nədir, say nədir.
+Çay içmək mənim üçün bir azar olubdur. Sübhdən gecə yatıncaya qədər gərək mənim samovarım qaynasın. İçdiyim çayın hesabını da bilmirəm. Deyirlər çay nədir, say nədir.
 
 Mirzə İki stəkan çay töküb birisini mənim qabağıma, birisini də əyləşib öz qabağına qoydu:
 
@@ -640,7 +640,7 @@ Səhər kitabları töküb dürüst baxaram, ümidvaram əlac tapıla.
 
 – Mirzə, siz çoxdanmı Qarabağdasınız?
 
-– Bəli, mən anadan burada olmuşam, ancaq atam Təbrizdən gəlmədir. O səbəbdən bizə Təbrizi deyirlər. Elə ki Məhəmməd şah vəfat elədi, Iranın qanununa binaən, təxti-səltənət naibüssəltənə fərmanfərmayi- məmləkəti- Azərbaycan nəvvab Bəhmən Mirzəyə keçdi. Bəhmən Mirzə atasının vəfatından xəbərdar olub, təntənə ilə Təbrizədən çıxıb Tehran tərəfə rəvan oldu. Təbrizlə Tehranın arasında xəbər gəldi ki, Nəsrəddin Mirzə təxtisəltənəti qəsb edib, qoşun da tamamilə onun tərəfinə keçibdir. Nəsrəddin Mirzə əmr veribdir ki, Bəhmən Mirzəni tutub qolu bağlı onun hüzuruna gətirsinlər və onun gözlərini çıxardacağına and içibdir. Bəhmən Mirzə əhvalatı eşitcək üstünə gələn adamlardan neçə nəfər və müqərrəblərini götürüb, qalanlarını dala qaytarıb üzünü Rusiya tərəfə çevirdi. Neçə vaxt at sürəndən sonra yetişdi “Fitilbörgə” və birbaş getdi imperator Birinci Nikolayın yanına. Nikolay onu artıq məhəbbətlə qəbul etdi, onun həmişəlik Rusiyada sakin olmağına icazə verdi və hər bir ildə ona otuz altı min rüblə maaş təyin
+– Bəli, mən anadan burada olmuşam, ancaq atam Təbrizdən gəlmədir. O səbəbdən bizə Təbrizi deyirlər. Elə ki Məhəmməd şah vəfat elədi, İranın qanununa binaən, təxti-səltənət naibüssəltənə fərmanfərmayi- məmləkəti- Azərbaycan nəvvab Bəhmən Mirzəyə keçdi. Bəhmən Mirzə atasının vəfatından xəbərdar olub, təntənə ilə Təbrizədən çıxıb Tehran tərəfə rəvan oldu. Təbrizlə Tehranın arasında xəbər gəldi ki, Nəsrəddin Mirzə təxtisəltənəti qəsb edib, qoşun da tamamilə onun tərəfinə keçibdir. Nəsrəddin Mirzə əmr veribdir ki, Bəhmən Mirzəni tutub qolu bağlı onun hüzuruna gətirsinlər və onun gözlərini çıxardacağına and içibdir. Bəhmən Mirzə əhvalatı eşitcək üstünə gələn adamlardan neçə nəfər və müqərrəblərini götürüb, qalanlarını dala qaytarıb üzünü Rusiya tərəfə çevirdi. Neçə vaxt at sürəndən sonra yetişdi “Fitilbörgə” və birbaş getdi imperator Birinci Nikolayın yanına. Nikolay onu artıq məhəbbətlə qəbul etdi, onun həmişəlik Rusiyada sakin olmağına icazə verdi və hər bir ildə ona otuz altı min rüblə maaş təyin
 
 edib, Rusiya şəhərlərindən birisini özü üçün məskən intixab etməsini təklif etdi. Həzrət-vala nəvvab bu Şuşa şəhərini məskən qəbul edib burada sakin oldu. Mənim mərhum atam da, Allah atanıza rəhmət eləsin, Bəhmən Mirzə ilə bahəm buraya gələnlərdən həzrət valanın katibi və rəmmalı olubdur. Atamdan mənə çox ziqiymət kitablar keçibdir və o kitabların cəhətincə mürəffəhülhal güzəran eləyirəm.
 
@@ -672,7 +672,7 @@ Mirzə dedi:
 
 İndi, ağa can, o nüsxə budur:
 
-1. Rübbisus – on misqal, 2. Əfüyun – on misqal, 3. Əfrəfyun – beş misqal, 4. Tiryak – dörd misqal, 5. Zəfəran – beş misqal, 6. Aqərqərha – beş misqal, 7. Zəncəfil – beş misqal, 8. Filfili-hİndi – üç misqal, 9. Əsəl – bəqədri-kifayə.
+1. Rübbisus – on misqal, 2. Əfüyun – on misqal, 3. Əfrəfyun – beş misqal, 4. Tiryak – dörd misqal, 5. Zəfəran – beş misqal, 6. Aqərqərha – beş misqal, 7. Zəncəfil – beş misqal, 8. Filfili-hindi – üç misqal, 9. Əsəl – bəqədri-kifayə.
 
 Bu dərmanı on gün istemal edəndən sonra qəbzi-ruh olub, gedib cəhənnəmi səyahət edə bilərsiniz. Bu əczanı alıb gətirərəm və onları həvəngdə döyərək lazım olan duaları oxuyaram.
 
@@ -706,7 +706,7 @@ xoşsevt azançı tapmayırsınız? Tiflisdə də azançı var. Həmişə azanı
 
 Mirzə bu sözü eşitcək ucadan bir salavat çevirib dedi:
 
-– Doğru buyurursunuz. Qarabağ xanəndə mədənidir. Buradan neçə nəfər adlı xanəndələr çıxıbdır. Məsələn, Hacı Hüsü, Məşədi Isi, Həsəncə, Qaryağdı oğlu və sairələri. Gözəl səs sahibi cavanlarımız yenə var. Ancaq dərd budur ki, cavanlarımızda islam ruhu qalmayıb. Bir nəfər namaz qılanı, oruc tutanı yoxdur. Hamısı Allahdan üz döndəriblər.
+– Doğru buyurursunuz. Qarabağ xanəndə mədənidir. Buradan neçə nəfər adlı xanəndələr çıxıbdır. Məsələn, Hacı Hüsü, Məşədi İsi, Həsəncə, Qaryağdı oğlu və sairələri. Gözəl səs sahibi cavanlarımız yenə var. Ancaq dərd budur ki, cavanlarımızda islam ruhu qalmayıb. Bir nəfər namaz qılanı, oruc tutanı yoxdur. Hamısı Allahdan üz döndəriblər.
 
 İndi kimə demək olar ki, sən qışın çilləsində, gecə yarısı get çıx minarənin başına, orada azan ver? Bunu, bu əyyamın cavanları qəbul edərlərmi? Amma bizim azançımız Hacı Tağı dindar bir adamdır.
 
@@ -718,7 +718,7 @@ Onun İndi yaşı həştaddan ötübdür. Bu həştad ilin altmışını azanç�
 
 – Üç manatla onun məişəti necə keçir?
 
-– Hacının özgə mədaxil yerləri də var. Birinci mədaxil hamamlardandır. Bizim hamamlar sizinkilərə oxşamıaz. Mən eşitmişəm, sizin hamamlarda qüsl üçün hovuz yoxdur. Divarlarda samovar qurnasına oxşar bir şey qoyubdurlar. Onun altında da çimən yəqin pak olmayacaq. Bizim hamamların Iran qaydası böyük hovuzları var ki, adına xəzinə deyirlər. Hər müsəlman hamamın içinə girdikdə gərək qabaqca xəzinəyə daxil olub orada bir neçə dəqiqə bədənini isitsin. Sonra çıxıb, canını kisələdəndən sonra dübarə hovuza daxil olub, qüsli-cənabət eləsin. Hər hamama vaxtına görə gündə otuz adamdan yüz adamadək gəlir. Arvad hamamları həftədə bir dəfə açıq olduğundan oraya neçə yüz arvad dolur. Hər bir xəzinəyə girib-çıxan yəqin orada bir qədər canının çirkindən qoyur. Hamam boşalıb gecə xəzinənin suyu durulandan sonra üzərində əl qalınlığında piy durur. Bu piyi suyun üzündən alıb təmizləmək lazımdır. Bu da azançı Hacı Tağının vəzifəsidir. Hər sübh azandan sonra hamamları gəzib hər yerdə xəzinənin üzünün piyini yığır. Şəhərdə yeddi-səkkiz hamam var. Hər birisindən gündə iki şahı pul alır. Bu da onun gün ruzusuna kifayət edir.
+– Hacının özgə mədaxil yerləri də var. Birinci mədaxil hamamlardandır. Bizim hamamlar sizinkilərə oxşamıaz. Mən eşitmişəm, sizin hamamlarda qüsl üçün hovuz yoxdur. Divarlarda samovar qurnasına oxşar bir şey qoyubdurlar. Onun altında da çimən yəqin pak olmayacaq. Bizim hamamların İran qaydası böyük hovuzları var ki, adına xəzinə deyirlər. Hər müsəlman hamamın içinə girdikdə gərək qabaqca xəzinəyə daxil olub orada bir neçə dəqiqə bədənini isitsin. Sonra çıxıb, canını kisələdəndən sonra dübarə hovuza daxil olub, qüsli-cənabət eləsin. Hər hamama vaxtına görə gündə otuz adamdan yüz adamadək gəlir. Arvad hamamları həftədə bir dəfə açıq olduğundan oraya neçə yüz arvad dolur. Hər bir xəzinəyə girib-çıxan yəqin orada bir qədər canının çirkindən qoyur. Hamam boşalıb gecə xəzinənin suyu durulandan sonra üzərində əl qalınlığında piy durur. Bu piyi suyun üzündən alıb təmizləmək lazımdır. Bu da azançı Hacı Tağının vəzifəsidir. Hər sübh azandan sonra hamamları gəzib hər yerdə xəzinənin üzünün piyini yığır. Şəhərdə yeddi-səkkiz hamam var. Hər birisindən gündə iki şahı pul alır. Bu da onun gün ruzusuna kifayət edir.
 
 Hacı Tağının ikinci maaş pulu budur: hacı şəhərin əhalisini səğirənkəbirən, ünasən-zükurən hamısını tanıyır. Odur ki, hər bir toya, təziyəyə, təkyəyə adam çağırmaq lazım olsa, bunu da Hacı Tağıya tapşırırlar.
 
@@ -810,7 +810,7 @@ Axund buyurdu:
 
 Səhranın günbatan tərəfindən gördüm bir şölə asimana bülənd olub, işığı hər yeri bürüyübdür. Üzümü şöləyə tərəf tutub getdim. Bir az gedəndən sonra məni cəhənnəmin istisi vurdu. Təəccüb burası idi ki, burnuma plov iyi gəldi. Yəqin etdim ki, cəhənnəmdə hamıdan çox yananlar plov yeyənlərdir.
 
-Isti gəldikcə artdı. Mən dayandım. Gördüm ki, hərarətin artıqlığından mənim üçün irəli getmək mümkün olmayacaqdır.
+İsti gəldikcə artdı. Mən dayandım. Gördüm ki, hərarətin artıqlığından mənim üçün irəli getmək mümkün olmayacaqdır.
 
 Birdən qulağıma bir səs gəldi:
 
@@ -915,7 +915,7 @@ Bilirəm oxucular inanmayacaqlar, deyəcəklər:
 
 Cəhənnəm nədir, tamaşası nə ola?
 
-Mən oxucularımı inandırmaq üçün bir neçə möhkəm and içməyə hazıram. Ancaq Qurana and içməyəcəyəm. Inanmazsınız; çünki müsəlman ki Qurana and içdi, yəqin edin ki, yalan deyir. Mənim andlarım möhkəm andlardır.
+Mən oxucularımı inandırmaq üçün bir neçə möhkəm and içməyə hazıram. Ancaq Qurana and içməyəcəyəm. İnanmazsınız; çünki müsəlman ki Qurana and içdi, yəqin edin ki, yalan deyir. Mənim andlarım möhkəm andlardır.
 
 And olsun Cəfərqulu xanın övladının ağızlarının tüpürcəyinə, and olsun Topal Seyidin barmağının qanına, and olsun deşikli ağaca, qazaq qəbrinə, Xəlifəli ocağına, cındırlı pirə, Cicim ocağına, öskürək pirinə, and olsun Xorasan mütəvəlli başçısının anbarından çıxan şərab küplərinə, İmam Cümənin buğda anbarına, Bala keşişin tasına, Mirzə Qoşunəli Təbrizinin çarıqlarına, dərviş Qırışmalqulunun dişsiz əfilərinə, yazdığım sözlərdə bir hərf qələt yoxdur; hamısı haqq sözlərdir.
 
@@ -1054,13 +1054,13 @@ Və yenə İki padşahlığın arasında sərhəd məsələsi vaqe olmuşdu. Dö
 
 Əlavə, qədim hakimlərdən birisi xəbər tutubdur ki, qonşu hakim, çox müharibədən sonra bir böyük padşaha təbiyyət edibdir. Hakim o saat atını minib birbaş çapıb, güclü padşahın sərkərdəsinin qulluğuna gələrək, ərz eləyibdir ki, əgər sənin padşahın mənə yaranallıq versə,
 
-*Iran-rus hökumətləri arasında 1828-ci ildə bağlanmış “Türkmənçay” müahidənaməsinə*
+*İran-rus hökumətləri arasında 1828-ci ildə bağlanmış “Türkmənçay” müahidənaməsinə*
 *işarədir. Bu xüsusda tarixdə bir şey yoxdur və ola da bilməz (Müəllif qeydi).*
-*Türküstan-Iran hüdudunu müəyyən etmək üçün Iran tərəfindən Mirzə Riza xan Daniş*
+*Türküstan-İran hüdudunu müəyyən etmək üçün İran tərəfindən Mirzə Riza xan Daniş*
 *göndərilmişdi. Bu şəxs Rusiya imperatoru tərəfindən əta olunmuş nişanlara susayıb Eşqabadın*
 *yaxınlığında vaqe “Firuzə” adlanan yaylağı iki quru dağa dəyişmişdi. Hərçənd rus hökuməti*
 *“Firuzə”nin əhalisini öz yerlərində qoymağı vəd etmişdisə də, müahidə hökumətlər tərəfindən*
-*imzalanandan sonra haman əhalinin yerlərini əllərindən alıb özlərini Irana sürgün elədi (Müəllif*
+*imzalanandan sonra haman əhalinin yerlərini əllərindən alıb özlərini İrana sürgün elədi (Müəllif*
 *qeydi).*
 
 mən öz məmləkətimi ona bağışlaram. Əlbəttə, yaranallıq o saat verilib və zəif hakimin mülkü müftə alınıbdır. Amma lənət yalançıya, deyilənə görə, hakim cənablarına yaranallıqdan savay İki stəkan şampanski də veriblər. Bu hakimi də təpəsi üstündə Veyl quyusuna salıblar.
@@ -1103,13 +1103,13 @@ Aman, xudaya! Molla Ağa Fazili-Dərbəndi qıl körpüdən uçandan sonra, bizi
 *həqiqətdir. Fazili-Dərbənd cəmi rövzəxanların mürşididir: minbərlərdə onun adı ehtiramla*
 *çəkilməkdədir. Fazili-Dərbəndi mövhumata dair neçə kitab yazmış. O cümlədən*
 *“Əsrarüşşuhəda” adlı kitabı on-on iki cilddən ibarətdir. Bu kitablar hamısı Kərbəla vəqəsinə*
-*aiddir. Ondan əlavə “Irşadülqülub”, “Məxzənülbüka” və “Xabnamə” adında üç kitab yazmış. Bu*
+*aiddir. Ondan əlavə “İrşadülqülub”, “Məxzənülbüka” və “Xabnamə” adında üç kitab yazmış. Bu*
 *kitabların ikisi mərsiyə kitablarıdır. Üçüncüsü isə Fazilin röyalarına havidir. Bu kitabda Fazil*
 *röyada gördüklərini həqiqət hesab edir və avam camaat da buna etiqad bağlayır. Məsələn,*
 *“Xabnamə”nin bir yerində deyir: mənim vətənim olan Dərbənddə bir yəhudi var idi. Bu şəxs*
 *həmişə şürbiliyə, fisq-fücurə məşğul idi. Yəhudi öldü. Gecə aləmi-röyada mən haman yəhudini*
 *behiştin qəsirlərinin birində görüb təəccüb etdim və onun behiştə nə növ düşməsini xəbər aldım.*
-*Yəhudi cavab verdi: Bir gün yol kənarında uzanmışdım. İttifaqən Imam Hüseyn zəvvarları gəlib*
+*Yəhudi cavab verdi: Bir gün yol kənarında uzanmışdım. İttifaqən İmam Hüseyn zəvvarları gəlib*
 *mənim yanımdan addadılar və onların atlarının ayaqları altından qalxan tozdan bir qədər mənim*
 *siftimə qondu. Odur ki, yəhudiliyimə, tutduğum əməllərə baxmayaraq məni behiştə gətirdilər və*
 *cəmi günahlarım xudavəndi-aləm tərəfindən əfv olundu (“Xabnamə”).*
@@ -1210,11 +1210,11 @@ Odabaşıdan soruşdum:
 
 Dedi:
 
-– Cəhənnəm əhli Iblisi arakəsməyə salıblar.
+– Cəhənnəm əhli İblisi arakəsməyə salıblar.
 
 Bunu eşidən kimi yüyürdüm və yazıq odabaşı da mənim dalımca tez-tez zəif ayaqlarını sürüməyə başladı.
 
-Yığıncağa yaxınlaşıb gördüm: Iblis ki, cəhənnəmin sədri-idarəsidir, bir uca taxtın üstünə çıxıb sağa və sola şıllaq atır. Cəhənnəm əhli onun ətrafını alıb, hər bir dillə ona föhş verir və cəhənnəmə düşməyində də onu müqəssir tutur.
+Yığıncağa yaxınlaşıb gördüm: İblis ki, cəhənnəmin sədri-idarəsidir, bir uca taxtın üstünə çıxıb sağa və sola şıllaq atır. Cəhənnəm əhli onun ətrafını alıb, hər bir dillə ona föhş verir və cəhənnəmə düşməyində də onu müqəssir tutur.
 
 Biri deyir:
 
@@ -1281,9 +1281,9 @@ Birisi deyir:
 
 – Mən özüm tibb elmində çox mahir bir şəxsəm. Və özüm də çox yaxşı bilirəm ki, insan qarnı torpağı əritməz. Bainhəmə, sən məlunun sözünə baxıb, anbarlardakı buğdanın yarısını torpaq edib, çörək bişirib satdım camaata.
 
-Birisi əlində bir varaq kağızı Iblisə göstərib deyir:
+Birisi əlində bir varaq kağızı İblisə göstərib deyir:
 
-– Ay Allahın lənəti sənə gəlsin, sən deyildinmi mənə dəğdəğə verən və mənə deyən ki, apar bu kağızı uyezd naçalnİki Vinokurova ver?
+– Ay Allahın lənəti sənə gəlsin, sən deyildinmi mənə dəğdəğə verən və mənə deyən ki, apar bu kağızı uyezd naçalniki Vinokurova ver?
 
 Mən də sənin sözünə baxıb aparıb verdim. İndi bu kağızı mənim boynumdan asıb, göndəriblər cəhənnəmə. Nə qədər özüm yanıram, bu kağıza
 
@@ -1401,29 +1401,29 @@ Vinokurov bu sözləri eşidən kimi qalxıb ayağını yerə bir cür çırpdı
 
 – And olsun Allaha, gərək onların hamısını birbaş Sibirə itirim. Kimin nə həddi var məndən şikayət yaza bilə? Bu da Saxsı qalası deyil ki, qulağım eşidə-eşidə məndən qoburnata şikayət edələr. Pajalusta, de görüm o məndən ərizə yazdıranlar hansılardı?
 
-Bəy ərizəni qoltuğundan çıxardıb qoydu naçalnİkin qulluğuna.
+Bəy ərizəni qoltuğundan çıxardıb qoydu naçalnikin qulluğuna.
 
 – İzvolte!
 
 Vinokurov sonra bəylərə nə elədi dursun kənarda. Amma haman ərizəni bəyin boynundan asıb cəhənnəmə göndəriblər.
 
-Cəhənnəm əhli qışqırdıqca Iblis şıllaq atırdı. Və hərəni bir cür başa salırdı ki, onda taqsır yoxdur və deyirdi:
+Cəhənnəm əhli qışqırdıqca İblis şıllaq atırdı. Və hərəni bir cür başa salırdı ki, onda taqsır yoxdur və deyirdi:
 
 – Ay camaat, məndən əl çəkin! Mənim yaxamı düşmənlərim bir dəfə sizin əlinizə veriblər. İndi hər bir dünyada törənən bəd əməli mən bədbəxtdən görürsünüz. Doğrudur, məndən yaxşı əməl baş verməz, amma yenə sizi inandırıram ki, dünyada baş verən bəd əməllərin çoxundan nə mənim xəbərim var, nə də mənim övladımın. Gedin öz içinizi axtarın, görün nə qədər şeytanlar taparsınız ki, mən onların əllərinə su tökməyə yaramaram. Budur ha! Birisi gəlir, baxın görün şeytan odur, yoxsa mən?
 
-Bu halda camaat arasından bir şəxs ayrılıb, Iblisə tərəf yeriyib söz demək istəyəndə Iblis qızardı.
+Bu halda camaat arasından bir şəxs ayrılıb, İblisə tərəf yeriyib söz demək istəyəndə İblis qızardı.
 
 Bu şəxs həmçinin Qocaqurd mahalının bəylərindən idi. Yoğun cüssəli, yoğun sifətli, qırmasaqqal, boynunun gödəkliyindən başı İki çiyinlərinin arasında gizlənmiş, çuxasının qolları əllərini örtmüş, şalvarının yuxarısı dar, aşağısı enli, yerişi və danışığı vüqar və təmkinli, amma söz demək istəyəndə ağzından zəhrimar axırdı və ilan dilinə oxşar bir dil çıxırdı. Bu şəxsin qəribə keyfiyyətləri var: mən ancaq birini nağıl edim.
 
-Neçə vaxt bundan əqdəm Qocaqurd mahalının naçalnİki mahalın dörd nəfər dikbaş, artıq-əskik danışanlarından İki yüz altı qazağın qabağına salıb, qovdurub atların ayaqlarının altında dörd nəfər taqsırsız biçarələri paymal etmişdi. Onlardan əlavə bir nəfər çox danışanın boğazına kəndir saldırıb, ucunu qazağın əlinə verib, o qədər süründürmüşdü ki, axırda yazığın İki gözü də yerindən pırtlamışdı.
+Neçə vaxt bundan əqdəm Qocaqurd mahalının naçalniki mahalın dörd nəfər dikbaş, artıq-əskik danışanlarından İki yüz altı qazağın qabağına salıb, qovdurub atların ayaqlarının altında dörd nəfər taqsırsız biçarələri paymal etmişdi. Onlardan əlavə bir nəfər çox danışanın boğazına kəndir saldırıb, ucunu qazağın əlinə verib, o qədər süründürmüşdü ki, axırda yazığın İki gözü də yerindən pırtlamışdı.
 
-Naçalnİkin bu hərəkəti tamam mahal əhlini həyəcana gətirdi. Bu əhvalatı hər yerdə, hər kənddə, hər evdə söyləyib naçalnikə nifrin edirdilər. Camaat bir neçə nəfər ağsaqqal intixab edib məsləhət üçün həmin bəyin yanına göndərdilər. Bəy camaat vəkillərinə üz tutub dedi:
+Naçalnikin bu hərəkəti tamam mahal əhlini həyəcana gətirdi. Bu əhvalatı hər yerdə, hər kənddə, hər evdə söyləyib naçalnikə nifrin edirdilər. Camaat bir neçə nəfər ağsaqqal intixab edib məsləhət üçün həmin bəyin yanına göndərdilər. Bəy camaat vəkillərinə üz tutub dedi:
 
 – Gedin evinizdə dinməz oturun. Bu sizə Allah tənbehidir. Allah bəndəsinin ləyaqətinə görə ona hökumət göndərər. Siz belə hökumətə layiqsiniz. Böyüyün hörmətini saxlamazsınız, bəy görəndə salam verməzsiniz, hökumət ərkanının dalınca artıq-əskik danışarsınız, nəticəsi də belə olar. Sizə naçalnik nə edibsə haqqı var. Gedin öz taytuşunuzu tapın. Ondan kömək istəyin. Mənim başımı ağrıtmayın.
 
 Camaat vəkilləri bəyin qulluğundan məyus evlərinə qayıtdılar.
 
-Vəkillər gedəndən neçə gün sonra, həmin bəy bir belə zülm edən naçalnİki yüzədək adamla evinə qonaq çağırıb, onunçun elə bir ziyafət düzəltdi ki, tamam Qocaqurd bəylərinin hamısı bir yerə yığışsaydılar bacarmazdılar.
+Vəkillər gedəndən neçə gün sonra, həmin bəy bir belə zülm edən naçalniki yüzədək adamla evinə qonaq çağırıb, onunçun elə bir ziyafət düzəltdi ki, tamam Qocaqurd bəylərinin hamısı bir yerə yığışsaydılar bacarmazdılar.
 
 Qocaqurd mahalının camaatı bəyin bu hərəkətini öz əleyhinə açıqaçığına bir ədavət sayıb sözü bir yerə qoydular ki, onu “bayquş” eləsinlər (Qocaqurd mahalında bir molla var “bayqota” “bayquş” deyir).
 
@@ -1497,7 +1497,7 @@ Cəhənnəm əhli qoçu görən tək əzabı yaddan çıxardıb:
 
 – Ay camaat, qoç döyüşdürəcəklər! – deyə qışqırıb qoça tərəf yüyürüşdülər.
 
-Iblis də bundan istifadə edib, quyruğunu qısmış, yavaşca sivişquluya dəm verdi.
+İblis də bundan istifadə edib, quyruğunu qısmış, yavaşca sivişquluya dəm verdi.
 
 Qoça tərəf gedənlərin lap qabağında bakılılar yüyürürdülər. Onlardan dal qarabağlılar, irəvanlılır, eşqabadlılar... Daha sanamağın mənası yoxdur. Xülasə, bir şamaxılılardan savay hamı getdi. Şamaxılılar bir yana çəkilib dedilər:
 
@@ -1717,7 +1717,7 @@ Hacıdan ayrılıb bir neçə qədəm getmişdim, gördüm bir nəfər şəxs m�
 
 Əgər mənə desəydilər ki, Hacı Molla Baba saqqalını qırxdırıbdır, inanardım; Bakı qoçuları and içiblər ki, adam öldürməsinlər, inanardım; cəmi Yaponiya əhalisi dönüb müsəlman olubdur, inanardım; yer üzündə bir rüşvətxor çinovnik yoxdur, inanardım; Purişkeviç bolşevik olub, inanardım, amma min nəfər əhli-iman and içsə idi ki, Dəsturovu cəhənnəmə göndərəcəklər, inanmazdım. Gözümlə görəndən sonra məndə daha şəkk yeri qalmadı. Dəsturov mənə həmişə qardaşoğlu deyərdi. Ona görə yaxınlaşıb dedim:
 
-– Əmi, nə əcəb siz də burdasınız? Halonki mollalar sizin adınızı çəkəndə “Illiyi-aramgah” deyirlər.
+– Əmi, nə əcəb siz də burdasınız? Halonki mollalar sizin adınızı çəkəndə “İlliyi-aramgah” deyirlər.
 
 Dəsturov cəhənnəmin külündən bir qədər götürüb, burnuna çəkib (dünyada burunotu çəkərdi) dedi:
 
@@ -1843,7 +1843,7 @@ Odabaşı dedi:
 
 – Gəl, bu yaxında bir kişi əyləşib. Görən tək tanıyacaqsan. Onun da halını görmək bəd olmaz.
 
-Odabaşının dalınca bir qədər gedəndən sonra oddan yapılmış bir böyük otağa daxil olduq. Otağın divarlarının uzunu kürələr tİkilmişdi. Hər kürənin qabağında bir nəfər əli kürəkli mələk dayanıb, kürəklə kürədən qızarılmış pullar çıxarıb, kürə ətrafında düzülmüş adamların qabaqlarına atırdı. Adamların başlarının üstündə, əllərində odlu taziyanə tutmuş taziyanə tutmuş mələklər onları döyüb, pulları saymağa məcbur edirdilər.
+Odabaşının dalınca bir qədər gedəndən sonra oddan yapılmış bir böyük otağa daxil olduq. Otağın divarlarının uzunu kürələr tikilmişdi. Hər kürənin qabağında bir nəfər əli kürəkli mələk dayanıb, kürəklə kürədən qızarılmış pullar çıxarıb, kürə ətrafında düzülmüş adamların qabaqlarına atırdı. Adamların başlarının üstündə, əllərində odlu taziyanə tutmuş taziyanə tutmuş mələklər onları döyüb, pulları saymağa məcbur edirdilər.
 
 Birdən bir səs eşitdim.
 
@@ -1857,7 +1857,7 @@ Odabaşı dedi:
 
 – Bu yer xəsislər yeridir və sənə göstərmək istədiyim də haman bu kişidir ki, görürsən.
 
-Hacı Bakıda bir məşhur kişi idi. Istər dövlətdə, istər xəsislikdə.
+Hacı Bakıda bir məşhur kişi idi. İstər dövlətdə, istər xəsislikdə.
 
 Neçə ədəd böyük imarətləri, gəmiləri, karvansaraları var idi. Bununla belə, gündə İki abbasıdan artıq xərc etməzdi. Yol uzaq olanda faytona minməzdi, çünki beş şahı fayton pulunu böyük xərc hesab edərdi.
 
@@ -2080,9 +2080,9 @@ Bizim qonşuluğumuzda İbrahim adında kasıbca bir baqqal olurdu. Bir yaxşı 
 
 Bunun gözünün ağı-qarası Fərman adından bircə oğlu var idi. Fərman gözəl, qoçaq, iş bacaran və şəhərin cavanları arasında sayılan, yoldaşlıqda möhkəm, dost yolunda var-yoxundan keçən və atası tək təmiz, pak qəlb bir oğlan idi.
 
-İbrahimin Hacı Kamyab adlı bir qardaşı var idi. Hacı Kamyab şəhərdə ən zəngin tacir sayılırdı. Onun ticarəti nəinki öz məmləkətində, hətta əcnəbi ölkələrdə də işləyirdi. Istanbulda, Bakıda, Tiflisdə, Batumda onun amilləri var idi. Rusiyanın hər şəhərinə onun malı işlərdi.
+İbrahimin Hacı Kamyab adlı bir qardaşı var idi. Hacı Kamyab şəhərdə ən zəngin tacir sayılırdı. Onun ticarəti nəinki öz məmləkətində, hətta əcnəbi ölkələrdə də işləyirdi. İstanbulda, Bakıda, Tiflisdə, Batumda onun amilləri var idi. Rusiyanın hər şəhərinə onun malı işlərdi.
 
-Ildə bir dəfə hacı özü səyahətə çıxıb, təftiş və bazarların tələbatına bələd olmaq üçün Rusiyanı, Türkiyəni gəzib qayıdardı. Həştaddan çox kəndi var idi. Bir böyük xalı, gəbə fabrİki var idi. Neçə yüz əmələ fabrİkində və kəndlərində işlərdi. Vaqonlar dolusu Hacı Kamyabın səbzəsi, kişmişi Rusiyaya gedərdi.
+İldə bir dəfə hacı özü səyahətə çıxıb, təftiş və bazarların tələbatına bələd olmaq üçün Rusiyanı, Türkiyəni gəzib qayıdardı. Həştaddan çox kəndi var idi. Bir böyük xalı, gəbə fabriki var idi. Neçə yüz əmələ fabrikində və kəndlərində işlərdi. Vaqonlar dolusu Hacı Kamyabın səbzəsi, kişmişi Rusiyaya gedərdi.
 
 Hacı Kamyabın qapısı hər gələn üçün açıq idi. Hər il məhərrəm ayının birindən onunadək İmam ehsanı verərdi. Şəhərin hamı tüccarı, üləma və saldatı onun ehsanında cəm olurdular. Aşura günündən başlamış İmamın qırxınadək təkyə saxlardı. Təkyələrində çay və qəndab sel kimi axardı. Bununla belə, Hacı Kamyab qardaşı İbrahimin əlini tutmaz idi; deyərdi: “İkimiz də bir atanın, bir ananın uşaqlarıyıq. Atamız İkimizə də bərabər irs qoyub gedib. Mən çalışıb qazanan kimi o da qazansın”.
 
@@ -2262,7 +2262,7 @@ Gövhərtacın anası yəqin ki, qızının xoşbəxt olmasını istəyirdi.
 *– Ata, doğrusu, mən bu namusu yeyə bilməyəcəyəm. Mən məgər Xudayar*
 *xanın oğlundan əskik oğlanam? Mənim namərd əmim onun nəyinə susadı?*
 *Dövlətinəmi? Məgər mənim əmimin dövləti azdır? Onun var-yox bircə qızı var.*
-*Insafı necə yol verir ki, mənim kimi, ona satın alma qul tək qulluq edən qardaşı*
+*İnsafı necə yol verir ki, mənim kimi, ona satın alma qul tək qulluq edən qardaşı*
 *oğlunu buraxıb, qızını xan oğluna verə? Və sonra özü də gedib, haman xan*
 *oğlunun qapısında əli bağlı durub, icazə verməyincə də içəri daxil olmağa cürət*
 *eləməyə.*
@@ -2411,7 +2411,7 @@ Fərman pulu alıb otağına getdi.
 
 * * *
 
-Sübh həkimbaşı Mirzə Mehdi evində əyləşib xəstələri qəbul edirdi. Içəri daxil olan Fərmanı görəndə təəccüb elədi. Fərman salamat, qüvvəli bir oğlan sayılırdı. Sifətində də heç mərəz nişanəsi görünmürdü.
+Sübh həkimbaşı Mirzə Mehdi evində əyləşib xəstələri qəbul edirdi. İçəri daxil olan Fərmanı görəndə təəccüb elədi. Fərman salamat, qüvvəli bir oğlan sayılırdı. Sifətində də heç mərəz nişanəsi görünmürdü.
 
 Həkimbaşı ona yanında yer göstərdi.
 
@@ -2491,7 +2491,7 @@ Qədim zaman gün çıxanda onu şeypur, təbil və sinclə istiqbal edirdilər.
 
 Bir qədər şəhərlərimizdən söyləyim:
 
-Bizim vətənin şəhərinə yaxınlaşanda böyük bir hasar və darvaza görəcəksiniz. Darvazalar gecələr bağlanır və sübhdən axşamadək açıqdır. Şəhərə daxil olanda qabaqca bir böyük meydan görəcəksiniz ki, ona ərk deyirlər. Bu meydana neçə ədəd şah Təhmasibdən qalmış toplar qoyublar və topların içində göyərçinlər yuva tİkiblər. Şəhərin ortasında bir meydança görəcəksiniz ki, adına “Səbzi meydan” deyirlər. Bunu güldən, çiçəkdən və ağacdan da görmək olur. Bu meydan əhalinin səyahət yeridir. Şəhərlərin küçələri İki cərgə quru divardan ibarətdir. Nə bir pəncərə, nə bir balkon küçəyə baxmaz. Əgər bunlar evlərin birində tapılsa, yəqin bilərsiniz ki, xarici evidir. Divarlarda xırdaca dəriçələr var. Hər qapıdan bir çəkic asılıb. Çəkiclə dəqqülbab edirsən. Elə ki qapı açıldı, daxıl olursunuz bir dəhlizə.
+Bizim vətənin şəhərinə yaxınlaşanda böyük bir hasar və darvaza görəcəksiniz. Darvazalar gecələr bağlanır və sübhdən axşamadək açıqdır. Şəhərə daxil olanda qabaqca bir böyük meydan görəcəksiniz ki, ona ərk deyirlər. Bu meydana neçə ədəd şah Təhmasibdən qalmış toplar qoyublar və topların içində göyərçinlər yuva tikiblər. Şəhərin ortasında bir meydança görəcəksiniz ki, adına “Səbzi meydan” deyirlər. Bunu güldən, çiçəkdən və ağacdan da görmək olur. Bu meydan əhalinin səyahət yeridir. Şəhərlərin küçələri İki cərgə quru divardan ibarətdir. Nə bir pəncərə, nə bir balkon küçəyə baxmaz. Əgər bunlar evlərin birində tapılsa, yəqin bilərsiniz ki, xarici evidir. Divarlarda xırdaca dəriçələr var. Hər qapıdan bir çəkic asılıb. Çəkiclə dəqqülbab edirsən. Elə ki qapı açıldı, daxıl olursunuz bir dəhlizə.
 
 Dəhlizin bir qapısı sağa və o birisi soladır. Kişilər qapıların birindən “birun”a keçir, qadınları o biri qapıdan “əndərun”a buraxırlar. Əndəruna ya biruna daxil olanda hər tərəfdə bir behişt görürsünüz. Burada hər bir sahibxana öz səliqəsini göstərir. Fəvvarələr, hovuzlar, dünyanın hər bir yerindən toxumu, ya ağacı gətirilmiş güllər, qəfəslərdə cürbəcür oxuyan quşlar, ağacların arasında tovuzlar rəngarəng qanadlarını açmış gəzinməkdədir. Xülasə, belə bir bağçaya girən daha bir də oradan çıxmaq istəməz. Əndərun bağçasında qadınlar və birunda kişilər rahat, asudə gəzib vaxt keçirirlər.
 
@@ -2559,7 +2559,7 @@ Hacının atası və babası həmçinin, nüfuz sahibi müctəhidlərdən olubla
 
 Ağanın xüsusi məvacibxor agentləri hər yeri dolanıb, belə xəbərləri buraxırdılar və avam xalq da bu agentlərin sözlərinə bavər edirdilər. Siz yəqin soruşacaqsınız ki, ağa bir belə pulu haradan alırdı ki, məcaviblə agentlər də saxlayırdı.
 
-Ağa heç kəsdən bir qran pul almaz idi. Onun özünün dövlətinin, sərvətinin, əmlakının nə həddi var idi, nə hesabı. Neçə yüz kənd ağanın əmrinə tabe idi. Şəhərdən on-on beş fərsəng kənara sağ-sol göz işlədikcə ağanın əmlakı idi. Ilxılarının, qoyun və qaramal sürülərinin hesabını bilən yox idi. Ağanın pambıq, ərzaq və xüşkəbar karvanının başı, ayağı məlum olmayırdı. Ağaya bərabər heç bir xan, heç bir mülkədar
+Ağa heç kəsdən bir qran pul almaz idi. Onun özünün dövlətinin, sərvətinin, əmlakının nə həddi var idi, nə hesabı. Neçə yüz kənd ağanın əmrinə tabe idi. Şəhərdən on-on beş fərsəng kənara sağ-sol göz işlədikcə ağanın əmlakı idi. İlxılarının, qoyun və qaramal sürülərinin hesabını bilən yox idi. Ağanın pambıq, ərzaq və xüşkəbar karvanının başı, ayağı məlum olmayırdı. Ağaya bərabər heç bir xan, heç bir mülkədar
 
 ola bilməz idi. Xudayar xan kimi dövlətli xanlar ağanın müqabilində heç hesab olunurdular.
 
@@ -2629,7 +2629,7 @@ Hacı Kamyab ədəblə dizi üstündə əyləşdi.
 
 – Bəli, qurbanın olum, düzdür. Nəinki hadisə, bir bədbəxtlik üz veribdir.
 
-Mənim bir bivec qardaşım və qardaşımın da bir avara oğlu var. Mənim də, özünüzə məlumdur ki, bir parça sizin duanızın bərəkətindən çörəyim var. Heç kəs çörəyinin dağılmasını istəməz. Mənim həmişə fikrim bu idi ki, qardaşım oğlunu döşümə çəkim və bircə nəfər, sizdən eyb olmasın, qızımı da ona verim. Hərçi səy elədim, qardaşım oğlunu avara yoldaşlarından və bisərüpa gəzməyindən çəkİndirə bilmədim. Axır labüd qalıb qızı Xudayar xanın oğluna namzəd elədim. İndi o bihəya qardaşım oğlu qızla nə vasitə ilə sözləşib bilmirəm, bir axşam onu götürüb gedibdir. Neçə gündür ki, axtarmamış yer qoymamışam. Qızla Fərman bir daş olub bir kor quyuya düşüblər.
+Mənim bir bivec qardaşım və qardaşımın da bir avara oğlu var. Mənim də, özünüzə məlumdur ki, bir parça sizin duanızın bərəkətindən çörəyim var. Heç kəs çörəyinin dağılmasını istəməz. Mənim həmişə fikrim bu idi ki, qardaşım oğlunu döşümə çəkim və bircə nəfər, sizdən eyb olmasın, qızımı da ona verim. Hərçi səy elədim, qardaşım oğlunu avara yoldaşlarından və bisərüpa gəzməyindən çəkindirə bilmədim. Axır labüd qalıb qızı Xudayar xanın oğluna namzəd elədim. İndi o bihəya qardaşım oğlu qızla nə vasitə ilə sözləşib bilmirəm, bir axşam onu götürüb gedibdir. Neçə gündür ki, axtarmamış yer qoymamışam. Qızla Fərman bir daş olub bir kor quyuya düşüblər.
 
 Ağa gülümsündü:
 
@@ -2747,7 +2747,7 @@ Bununla axşam qızı sakit edirdilər. Hətta Hacı Kamyabın, ağanın yanına
 
 Bir axşam qadınlar cəm olub, Gövhərtacın başına, əllərinə, ayaqlarına xına yaxdılar.
 
-Sübh ağanın bağçasında vaqe xüsusi hamama aparıb yuyundurdular. Sonra məşşatə gəlib onun qaşlarını hamarladı. O günü axşamadək qadınlar Gövhərtacın bəzək-düzəyinə məşğul oldular. Axşam bir dəstə toy libası geyİndirib başına bir qırmızı zərli cuna örtüb, iki nəfər qadının müşayiəti ilə başqa bir otağa keçirib, orada xeyir-dua verəndən sonra tək qoyub çıxdılar.
+Sübh ağanın bağçasında vaqe xüsusi hamama aparıb yuyundurdular. Sonra məşşatə gəlib onun qaşlarını hamarladı. O günü axşamadək qadınlar Gövhərtacın bəzək-düzəyinə məşğul oldular. Axşam bir dəstə toy libası geyindirib başına bir qırmızı zərli cuna örtüb, iki nəfər qadının müşayiəti ilə başqa bir otağa keçirib, orada xeyir-dua verəndən sonra tək qoyub çıxdılar.
 
 Qız tək otaqda əyləşib sevgilisini gözləyirdi. Ayaq səsi gələndə ürəyi döyünüb dedi:
 
@@ -2759,7 +2759,7 @@ Nəhayət, qapıdan daxil olan, Hacı Mirzə Əhməd ağa özü idi.
 
 Qız ağanın sözündən bir şey anlamayıb, ancaq onu xeyir-dua verməyə gəlmiş hesab etdi. Amma elə ki ağa əmmaməni çıxardıb, bir yana qoyub, əbanı da mismardan asıb, gözləri qızarmış, qıza tərəf hücum etdi, qız aldandığını duydu. Və bir dəfə ucadan qışqırıb yıxıldı.
 
-Hacı Mirzə Əhməd ağa təşvişə düşüb, cəld çıxıb, böyük arvadını səslədi. Istədi həkimbaşı Mirzə Mehdi üçün adam qaçırtsın, böyük arvad razı olmadı.
+Hacı Mirzə Əhməd ağa təşvişə düşüb, cəld çıxıb, böyük arvadını səslədi. İstədi həkimbaşı Mirzə Mehdi üçün adam qaçırtsın, böyük arvad razı olmadı.
 
 – Cavan qız uşağıdır. Belə şeylər çox olar. Bir-İki gün atılıb-düşüb yerində əyləşəcək.
 
@@ -2977,7 +2977,7 @@ Fərman cavabında dedi:
 
 – Ata, sən get deginən Fərman gəlibdir; çox xahiş eləyir ki, onun yanına gələsiniz. Mənim adımı eşidəndə gələcək. Sən get, ata!
 
-Mirzə Mehdi, həqiqət, gəldi. Içəri daxil olub, gendən Fərmanın sifətinə baxanda onda ölüm nişanəsini aydın gördü. Sonra gəlib, Fərmanın yastığının yanında əyləşib nəbzini tutdu:
+Mirzə Mehdi, həqiqət, gəldi. İçəri daxil olub, gendən Fərmanın sifətinə baxanda onda ölüm nişanəsini aydın gördü. Sonra gəlib, Fərmanın yastığının yanında əyləşib nəbzini tutdu:
 
 – Artıq azarın yoxdur. Qorxma, sənə özüm müalicə elərəm. Tezliklə sağalarsan!
 

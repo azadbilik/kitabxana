@@ -18,7 +18,7 @@ Rəhm elə gəl halıma, zülm eyləməkdən əl götür,
 Od tutarsan yoxsa kim, bu ahi-atəşbar ilə.
 
 Bərqi-ahimdən çıxan odlar əritmiş daşları,
-Incidir öz canın ol bimehr bu azar ilə.
+İncidir öz canın ol bimehr bu azar ilə.
 
 Mən kiməm ki, başıma düşsün o sərvin sayəsi,
 Kaş kuyində olaydım sayeyi-divar ilə.

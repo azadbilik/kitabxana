@@ -100,7 +100,7 @@ Anlamaz anlasın, qanmayan qansın,
 At sürməsin bu meydana, deyirəm.
 
 Aşıq Ələsgər
-Məşəd Isə gəldi səni görməyə,
+Məşəd İsə gəldi səni görməyə,
 Kimin nə həddi var, qəlbinə dəyə.
 Baş əymir sərdara, sultana, bəyə,
 Söylə görüm, o tərlana nə dedin?

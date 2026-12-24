@@ -28,7 +28,7 @@ Bir yol sevər sevə bilsə qız, oğlan.
 
 Alpis dedi: – O incədir çiçəkdən,
 Mən sevmişəm onu hələ bələkdə,
-Ilk sevgidir məndə doğub ürəkdən,
+İlk sevgidir məndə doğub ürəkdən,
 Bir yol sevər sevə bilsə qız, oğlan.
 
 Sən şor gözsən şah deyilsən, çalağan,
@@ -96,7 +96,7 @@ Gecə-gündüz mən oyaqdım, o oyaq,
 Güclü olur qızın gizli sevgisi.
 
 Olmuşları Sona bir-bir danışdı,
-Iki sevgi bir-birinə qatışdı,
+İki sevgi bir-birinə qatışdı,
 Güclü əllər bir birindən yapışdı,
 Güclü olur qızın gizli sevgisi.
 
@@ -129,7 +129,7 @@ Yaraqlılar yemək üstə ölüblər,
 Döyüş, barış çağı qoru yerini.
 
 Ancaq Daryaş Gücdəbirlə üzləşib,
-Iki ərən vuruşaraq sözləşib,
+İki ərən vuruşaraq sözləşib,
 Qılınc, toppuz gumbuldayıb, səsləşib,
 Döyüş, barış çağı qoru yerini.
 

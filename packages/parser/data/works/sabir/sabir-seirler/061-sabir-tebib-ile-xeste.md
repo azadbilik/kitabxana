@@ -25,7 +25,7 @@ Dedi: “Yanmış çörək yədim, doktur,
 Yediyim bir əlavə şey yoxdur”.
 
 Baxa qaldı təbib onun sözünə,
-Istədi bir dəva tökə gözünə.
+İstədi bir dəva tökə gözünə.
 
 Xəstə: “Mədəmdir ağrıyan, a gözüm,
 Yoxsa məfhumunuz deyilmi sözüm?”

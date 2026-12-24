@@ -24,7 +24,7 @@ Gül fidanı güllə zinət tapdı, sən paltar ilə,
 Bu libas içrə gözəllə çirkin oldu aşikar.
 
 Al donu əndamına hazırlamaqçün canımın
-Ipliyin qan ilə rəngin qıldı çərxi-kəcmədar.
+İpliyin qan ilə rəngin qıldı çərxi-kəcmədar.
 
 Hər yerə, ey gül, toxundurdun o gülgün daməni,
 Ol yeri mən qanlı göz yaşimlə etdim laləzar.

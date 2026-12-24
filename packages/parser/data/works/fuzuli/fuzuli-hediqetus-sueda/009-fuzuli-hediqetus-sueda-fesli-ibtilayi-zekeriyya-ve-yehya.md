@@ -170,7 +170,7 @@ və fələkin kəmalivəqahətin görün ki, Yəhya kibi salehün sərisəadətm
 bir facirə hədiyyə etmiş". Və Sə’d bin Cübeyr, Əbbasdan
 rəvayətdir ki: "Bir gün Həzrəti-Rəsulullah xəbəri-vaqieyi-Kərbəladan mütəəllim
 olub təfəkkür edərdi ki: Aya, ol qəriblərin intiqamın zalımlardan kim alur ola?
-Həzrəti-Izzətdən vəhy gəldi ki: "Ya Rəsulullah, Yəhya bin Zəkəriyya üçün
+Həzrəti-İzzətdən vəhy gəldi ki: "Ya Rəsulullah, Yəhya bin Zəkəriyya üçün
 yetmiş bin kafir siyasətə yetdi, sənin fərzəndiərcmindün üçün yetmiş bin [kafir
 40 siyasətə yetər]". Və bir rəvayət dəxi oldur ki, yetmiş kərrə yetmiş bin münafiq
 qətl olsa gərək.

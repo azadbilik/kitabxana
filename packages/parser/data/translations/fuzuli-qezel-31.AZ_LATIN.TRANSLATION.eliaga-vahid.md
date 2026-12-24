@@ -17,7 +17,7 @@ Qəbr əzabı verməz ol gülşəndəki məskən mənə.
 Saqi, mey ver, qəmdən öz nəfsimlə çarpışmaq yetər,
 Göstərə rahi-nicati bəlkə mey məndən mənə.
 
-Indi ki, dostum mənə risvalıq istər, çarə yox,
+İndi ki, dostum mənə risvalıq istər, çarə yox,
 Qoy olum risva, nə eylər təneyi-düşmən mənə.
 
 Yanmasın ruhum necə könlüm odundan, etməmiş

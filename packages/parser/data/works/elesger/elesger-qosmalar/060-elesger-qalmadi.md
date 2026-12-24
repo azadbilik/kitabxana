@@ -23,7 +23,7 @@ Ananov kağıza tütün bükənlər,
 Qurtardı tənbəki, saman qalmadı.
 
 Necoldu Serbiya, Çornuqoriya?!
-Əl-ayaq altında itdi Italya.
+Əl-ayaq altında itdi İtalya.
 German bir bom atdı, qan oldu dərya,
 Qırıldı, dünyada insan qalmadı.
 

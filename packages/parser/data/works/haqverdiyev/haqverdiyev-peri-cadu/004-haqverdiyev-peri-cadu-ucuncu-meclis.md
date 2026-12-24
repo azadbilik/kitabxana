@@ -86,7 +86,7 @@ Allah, bu kişi görəsən niyə belə gec gəldi? Heç İndiyədək belə ləng
 
 **Şamamacadu** (girir içəri, oturur). Ay, ay...Vay, bədənim heydən düşüb. Nə yaman zad imiş bu qocalıq. Allahın bu ucuzca ölümü də gəlib məni tapmır. Qadan alım, bu ev sənindir?
 
-**Qurban**. Hə, mənİmdir, neyləyirsən?
+**Qurban**. Hə, mənimdir, neyləyirsən?
 
 **Şamamacadu**. Heç, elə soruşuram. Allah abad eləsin. Bəs sən nə karın yiyəsisən?
 
@@ -174,13 +174,13 @@ Allah, bu kişi görəsən niyə belə gec gəldi? Heç İndiyədək belə ləng
 
 **Qurban**. Yaxşı, elə tutaq mən səninlə getdim. Hafizə xanım da mənə gəldi. Bəs mən bu külfəti neyləyim? Arvad çirkin isə də, hər nədir, bir dəfə keçib boğazıma. Əlində də bir uşağı var. Onları mən kimin ümidinə qoyum?
 
-**Şamamacadu**. Ay başına dönüm, gör nəyin fikrini çəkir. Elə bilirsən, odunçuluqda qalacaqsan? Belə bəy olacaqsan, cibin dolu olacaq pulla. Həmişə əlin pulla oynayacaq. Belə özün də kef çək, arvadına da nə qədər sənin kefİndir xərclik ver.
+**Şamamacadu**. Ay başına dönüm, gör nəyin fikrini çəkir. Elə bilirsən, odunçuluqda qalacaqsan? Belə bəy olacaqsan, cibin dolu olacaq pulla. Həmişə əlin pulla oynayacaq. Belə özün də kef çək, arvadına da nə qədər sənin kefindir xərclik ver.
 
 **Qurban**. İndi deyirsən gedək?
 
 **Şamamacadu**. Deyirəm, bir də üstündən.
 
-**Qurban** (çarığını geyir). Nə deyirəm, gedək deyirsən, gedək. Amma sonra yalan çıxa, vay halına. (Kənara.) Əgər doğru olsa, qanıram, heç Səlimə də bir söz deməz. Inşallah, deyəsən Allah duamı eşidib, mənə çörək yolu açır. Xanım da bir gözəlin birisidir. Mən elə çoxdan arzu edirdim ki, Hafizə xanım kimi bir arvadım olaydı. Allah, İndi əlbəttə, mənə baxıb. (Şamamaya) Di Zərnigar nənə, bu da mənim çarığım, gedirsən, dur gedək, görək mənim başıma nə qəzavü qədər gətirəcəksən.
+**Qurban** (çarığını geyir). Nə deyirəm, gedək deyirsən, gedək. Amma sonra yalan çıxa, vay halına. (Kənara.) Əgər doğru olsa, qanıram, heç Səlimə də bir söz deməz. İnşallah, deyəsən Allah duamı eşidib, mənə çörək yolu açır. Xanım da bir gözəlin birisidir. Mən elə çoxdan arzu edirdim ki, Hafizə xanım kimi bir arvadım olaydı. Allah, İndi əlbəttə, mənə baxıb. (Şamamaya) Di Zərnigar nənə, bu da mənim çarığım, gedirsən, dur gedək, görək mənim başıma nə qəzavü qədər gətirəcəksən.
 
 **Şamamacadu** (qalxır). Gedək, gözlərinə Qurban olum, gedək. Amma gərək əvvəlinci xələti mənə verəsən.
 

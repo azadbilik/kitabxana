@@ -36,7 +36,7 @@ Ceviz qurdu bu turşməzə qoxunu doyunca canına çəkib bir az da dırmaşdı,
 
 Naxırçının arvadı qonşu həyətdən boylandı:
 
--Yenə əhəng çək, ay Narınc. Mən üç dəfə çəkmİŞəm.
+-Yenə əhəng çək, ay Narınc. Mən üç dəfə çəkmişəm.
 
 Meh əsirdi, hava qoz ağacına, qurda, həyətdə otlayan toğlulara, Əsmərin anasına, evlərinə, ordan da o yana, - kəndin adamlarına, malına - atına, daşına, kəsəyinə dəyib göynəyə-göynəyə keçib gedirdi. Qurdun canı dartıldı. Göynəyə-göynəyə keçib gedən havanın, Əsmərin anasının, yaxınlıqdan axan çayın, həyətdə otlayan iki-üç toğlunun, ağacın gövdəsinə düzülüb hardan gəlib hara getdiyini bütün canlılardan gözəl bilən qarışqaların səsi qurdun burnunun ucundan tutmuş ayaqlarınacan dolaşdı. Qurd tövşüyə-tövşüyə altdan yuxarı baxdı, sazağa qarışıb, qopub gedən turşməzə qoxunun ardınca birnəfəsə ağacın başına dırmaşdı.
 
@@ -142,7 +142,7 @@ kəndin ortasında mərc gələn; Mustafa deyirdi, sarı düyə qısırdı, sən
 
 Oxuyub nolacaqsan? Pah... Mənə tanıtdırırsan özünü, patavası kirli?! Özün yaxşı bilirsən oxuyub nolacaq. Bu o demək deyil, onu demək istəyirsən ki, "mən səni daha oğluma alammaram. Şəhərə gedib gəlməklə şırtıya oxşadın. Oğlumun beli qırılsın, alsa səni." Sənin bayaqdan bütün hərəkətlərin bunları demək üçün idi... Noldu bə, sarı düyənin axırı. Bircə ay keçəndən sonra hamı gördü ki, düyə yelinləyir.
 
--Aya, dedin, ay camaat, mənim gözüm dörddü, bə bu sarısulu düyə haçan buğaya gəlib, mən bilməmişəm. Ay balaca kişi, çoxbilmİŞ çöl adamı...
+-Aya, dedin, ay camaat, mənim gözüm dörddü, bə bu sarısulu düyə haçan buğaya gəlib, mən bilməmişəm. Ay balaca kişi, çoxbilmiş çöl adamı...
 
 ... Əsmərlə anası sarı düyəni kəndin içiylə gətirirdilər.
 
@@ -340,7 +340,7 @@ Atası qapını açıb xeyli dörd yana boylandı. Gördü qazan asılıb, xoruz
 
 -Toyamı hazırlaşırsız, ay bu evin adamları?
 
--Qızımız diş çıxardıb, hədik bİŞirirəm.
+-Qızımız diş çıxardıb, hədik bişirirəm.
 
 -Doğrudan nolub?
 
@@ -1314,7 +1314,7 @@ Züyçünün dodaqları açılmırdı, bürüşüb, qırışıb, eləcə qalmı�
 
 Yelləmçək qapıdan bir az aralı ocaq çatmışdı, bağırsaq kababı çəkirdi. Balaca ocaqdan birdən-birə çox gur tüstü qalxdı, mağardakı camaatın gözünün qabağında burula-burula uçub göyə dirək oldu. Bir anın içindəcə qəribə bir uyğunluqla get-gedə bazara oxşayan toy evinə yığışmış camaat baş qaldırıb göyə baxdı.
 
--Yelləmçəkdimi orda kabab bİŞİRƏN?
+-Yelləmçəkdimi orda kabab bişirən?
 
 -Hə, - dedilər.
 
@@ -1970,7 +1970,7 @@ Arvad qalxıb həyət qapısına sarı getdi. Qaranlıqda başını qapıdan ç�
 
 -O yerini bilirdi.
 
--Mən də bilirəm. Qablarını yuyanda fikir vermİŞəm.
+-Mən də bilirəm. Qablarını yuyanda fikir vermişəm.
 
 Dalbadal evdən çıxdılar. Çəpərlərin dibiylə əyilə-əyilə getdilər. Yaxınlaşanda evin dörd yanından ayaq səsləri eşidildi. Baş-altı yerdən, beş-altı qaraltı, hərə bir yana qaçdı.
 
@@ -2308,7 +2308,7 @@ Ağ aşıq uşağa tərəf elə getdi ki, elə bil qaçırdı.
 
 -Yox, heç nə demədi.
 
-Ağ acığın görünüşü birdən-birəcə heykələ oxşadı. Elə bil elə-beləcə qalacaydı. Üzünün qırışları məftil kimi dartınıb» gərilmİŞdi. Saçları papağının altında biz-biz olmuşdu. Elə bil başında əl gəzirdi.
+Ağ acığın görünüşü birdən-birəcə heykələ oxşadı. Elə bil elə-beləcə qalacaydı. Üzünün qırışları məftil kimi dartınıb» gərilmişdi. Saçları papağının altında biz-biz olmuşdu. Elə bil başında əl gəzirdi.
 
 -Sazsız çağırıblarsa, apardılar məni!
 
@@ -2320,7 +2320,7 @@ Cütçü Kələyin bu sözündən sonra, Qarakəlləoğlu dönüb uşağa baxdı
 
 Ağ aşıq birdən-birə kövrəldi, gözlərinin içinəcən acışdı, burnunu çəkə-çəkə geri - xırmana qayıtdı.
 
-Külək bərkimİŞdi. Qatara düzülüb sovruq atırdılar. Külək də onlara qoşulub adam kimi iş görürdü.
+Külək bərkimişdi. Qatara düzülüb sovruq atırdılar. Külək də onlara qoşulub adam kimi iş görürdü.
 
 -Qələt eləyir poçtalyon da, Yelləmçək də, sazağın yağlı yerinə düşmüşük, atın görək, - cütçü Haley üzünü küləyə tutub taxılı göyə sovururdu, - ha, gəl, gözünə dönüm!
 
@@ -2790,7 +2790,7 @@ Yapıncıdanmı, dibinə sığındıqları dağdağan ağacındanmı, yoxsa oğl
 
 -Deyəllər ki, çöldə qalmışı gətirib.
 
-Qızın üzü gecənin bu qatı qaranlığında xeyli uzaqdan göründü. Gözlərini yumdu, ona görə də üzünün cizgilərini heç sezmək olmadı. Kir, tər, tütün qoxusu qarışmış kİŞi hənirtisinə təzədən gözlərini açdı.
+Qızın üzü gecənin bu qatı qaranlığında xeyli uzaqdan göründü. Gözlərini yumdu, ona görə də üzünün cizgilərini heç sezmək olmadı. Kir, tər, tütün qoxusu qarışmış kişi hənirtisinə təzədən gözlərini açdı.
 
 Oğlan elə bil təzəcə kül töküb od-ocaq yandırdığı yurdunda oturub fikrə getmişdi...
 
@@ -2950,7 +2950,7 @@ oğlan.
 
 Süfrə açıb dinməz-söyləməz süfrənin qırağında oturdular. Hər şey yerli-yerində, yerli-yataqlıydı, bir qarış yerdə yüzlərlə cücünün - həşəratın yurdu-yuvası vardı. Qızın gözünün qabağındakı çiçəyə arı qonmuşdu. Bütün bu otlar, çiçəklər, bu seyrək-seyrək bitmiş dağdağan, yovşan komalıqları, bir az aralıdakı bu çay, bu təpəliklər, ordan da o yana uca dağların başından bir boy qalxmış günəş kimi arı da buraların özününkü idi.
 
--Yeyək, - dedi oğlan, - sənin toyunda bİŞən yeməklərdi.
+-Yeyək, - dedi oğlan, - sənin toyunda bişən yeməklərdi.
 
 -O mənim toyum deyildi, bacımın toyu idi.
 

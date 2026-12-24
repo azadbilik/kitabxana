@@ -18,7 +18,7 @@ Bu sallanmış Araz içrə cəfakeş bir daş olsaydın.
 Qırardın bəndini şəksiz, aşardın dağlar üstündən,
 Əzabı gizli gözlərdə boğulmuş qan-yaş olsaydın.
 
-Nələr söylərdin heyrətlə başın çəkmİŞ müsibətdən,
+Nələr söylərdin heyrətlə başın çəkmiş müsibətdən,
 Bəyaz barmaqlar üstündən qalan bir daş-qaş olsaydın.
 
 Qalardın qeydinə sən də şirin canın, nübar eşqin,

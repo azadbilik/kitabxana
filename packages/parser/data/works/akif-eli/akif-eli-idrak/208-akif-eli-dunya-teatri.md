@@ -15,7 +15,7 @@ status: DRAFT
 
 - Fəvvarələr suyu yenidən havaya püskürə bilsin;
 
-- Işiqforlar rəngbərəng düz xətt boyunca yenidən aşağı-yuxarı şütüyə bilsin;
+- İşiqforlar rəngbərəng düz xətt boyunca yenidən aşağı-yuxarı şütüyə bilsin;
 
 - Maşınlar sürünə-sürünə yollara çıxa bilsin;
 

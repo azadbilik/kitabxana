@@ -27,7 +27,7 @@ Ox kimi yarın kaman qaşından atmışdır uzaq,
 Sındırar bilməm haçan bu gərdişi-dövran məni.
 
 Qəm deyil, canan yanında gər məni pislər rəqib,
-Imtahan etmiş vəfa rahində çün xuban məni.
+İmtahan etmiş vəfa rahində çün xuban məni.
 
 Ey Füzuli, dərdi-eşqim bir zaman pünhan idi,
 Qıldı rüsva xalq içində dideyi-giryan məni.

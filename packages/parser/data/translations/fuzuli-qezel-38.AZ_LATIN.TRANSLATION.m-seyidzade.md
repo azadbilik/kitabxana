@@ -34,5 +34,5 @@ Nə olar hali ki, səndən düşə hər kimsə cüda.
 
 Tərcüməsi: Səndəki gözəlliklər səndən əvvəl heç kəsdə görünməmişdir.
 Tərcüməsi: Şirkdən ikrah edirəm, kimsəni Allaha şərik etmirəm.
-Tərcüməsi: Işimi asanlaşdırana və mənə yol göstərənə necə tərif deməyim.
+Tərcüməsi: İşimi asanlaşdırana və mənə yol göstərənə necə tərif deməyim.
 Tərcüməsi: Allah məni həmişəlik onun yoldaşı etsin.

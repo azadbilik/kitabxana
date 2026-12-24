@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Parsdiyarın səsləncləri gurladı,
 Döyüşlərdə söz üstündür, güc üstün?
-Iran ola gərək bütün Darvidel,
+İran ola gərək bütün Darvidel,
 Döyüşlərdə söz üstündür, güc üstün?
 
 Tusər gizli düşünmüşdü bu toyu,
@@ -72,17 +72,17 @@ De, sən kimsən, sən nəçisən, ay oğlan,
 Öncə qız yox, oğlan qızdan utanır.
 
 Yarımüztut beş yüz, başda dəbilqə,
-Içlərində topal, çolaq, ələngə,
+İçlərində topal, çolaq, ələngə,
 Az danışan, çox düşünən, deyingən,
 Öncə qız yox, oğlan qızdan utanır.
 
-Iki qırış düyünləndi alnında,
+İki qırış düyünləndi alnında,
 Parlaq qılınc sıyrılandan qınından,
 Tusər gördü gözəl qızı yaxından,
 Öncə qız yox, oğlan qızdan utanır.
 
 Sanna vurdu, gözləmədi Tusəri,
-Iti idi qılıncının kəsəri,
+İti idi qılıncının kəsəri,
 Daha iti qadın ərki, təpəri,
 Öncə qız yox, oğlan qızdan utanır.
 

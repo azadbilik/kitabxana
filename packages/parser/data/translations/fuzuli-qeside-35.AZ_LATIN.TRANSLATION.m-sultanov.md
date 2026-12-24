@@ -119,7 +119,7 @@ Tapa bu xaki-tənim xaki-paki ilə vüsal.
 Əgərçi olmasa lütfün, mənim bu mənzildə
 Keçər həyatım ağır, hər işim olar pamal.
 
-Icazə vermə ki, mürği-dilim bu torpaqdan
+İcazə vermə ki, mürği-dilim bu torpaqdan
 Bir özgə torpağa ta açmaq istəyə pərü bal.
 
 O yerdə qala arizum, ümmidim,

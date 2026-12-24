@@ -20,7 +20,7 @@ Qəm yeməz aqil olanlar təlx keçsə ruzigar.
 Müddəti-hicran əgər ömrə bərabər olsa da,
 Vəsli-yarə müttəsil olmaq gərək ümmidvar.
 
-Intizarın gülşənin hər kim sularsa səbr ilə,
+İntizarın gülşənin hər kim sularsa səbr ilə,
 Qönçeyi-bəxti açar gül, ömrü eylər laləzar.
 
 Hər şüasında məhəbbət mehridən var yüz kəmənd,

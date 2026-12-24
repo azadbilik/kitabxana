@@ -91,7 +91,7 @@ inanırsan..."
 
 Dostoyevskinin "Dünyanı gözəllik xilas edəcək" fikrinin bəxtinə bu dəfə Leonun şeiri üçün epiqraf olmaq yazılmışdı; yaxşı ki, yazılmışdı, çünki məhz Leonun şeirindən sonra sitat edilməkdən döyənək olmuş fikir sanki özü xilas olur, yalnız fikir/düşüncə olmaqdan qurtarırdı.
 
-Leo Butnarunun ana dilimizdə iki kitabı nəşr olunub. Sonuncu "Mirvari şəhər" bizim üçün təkcə poetik məziyyətləri ilə deyil, həm kitabın əsas hissəsinin lalə İsmayılın orijinaldan tərcüməsində təqdim olunan, Azərbaycanla, vətənimizlə bağİl olan 32 şeirinin təqdimatıyla da əlamətdardır. Üstəgəl, kitab bilinqva nəşrdir, rumın dilini öyrənmək istəyən həmvətənlərimiz, Azərbaycan dilini öyrənmək istəyən rumınlar üçün əlverişli vəsait, ədəbiyyatşünaslar, tərcümə tədqiqatçıları üçün ciddi mənbədir.
+Leo Butnarunun ana dilimizdə iki kitabı nəşr olunub. Sonuncu "Mirvari şəhər" bizim üçün təkcə poetik məziyyətləri ilə deyil, həm kitabın əsas hissəsinin lalə İsmayılın orijinaldan tərcüməsində təqdim olunan, Azərbaycanla, vətənimizlə bağil olan 32 şeirinin təqdimatıyla da əlamətdardır. Üstəgəl, kitab bilinqva nəşrdir, rumın dilini öyrənmək istəyən həmvətənlərimiz, Azərbaycan dilini öyrənmək istəyən rumınlar üçün əlverişli vəsait, ədəbiyyatşünaslar, tərcümə tədqiqatçıları üçün ciddi mənbədir.
 
 Leo əsl Kolumb ehtirası ilə yeni coğrafiyanı, yeni insanları, xüsusən həmkarlarını, yeni temperamenti, yeni mətbəxi, flora və faunanı diqqətlə kəşf edir, mənalandırır, bir ayrı cür təklif edir.
 

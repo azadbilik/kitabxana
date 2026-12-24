@@ -33,7 +33,7 @@ Asivü  bədəməlü  rusiyəhü  xarəm  mən.
 Hər  nə  iş  tutdum  isə  bədü  bədhərəkat,
 Etmədim  şükri-həyat,  eyləmədim  fikri-məmat.
 Bu  dəni  dəhrdə  bihudə  keçirim  ovqat,
-Imdi    rəhlət  dəmidir,  qalmışam  avərəvü  mat.
+İmdi    rəhlət  dəmidir,  qalmışam  avərəvü  mat.
 Şərmsari-günəhəm,  ah,  əlim  bisovqat.
 Yetməgim  məqsədə  bu  vəch  ilə  heyhat,  heyhat.
 Rəhm  qıl,  bari-xudaya,  ki,  günahkaram  mən,
@@ -87,7 +87,7 @@ Asivü  bədəməlü  rusiyəhü  xaram  mən.
 Müxtəsər,  hər  nə  əməl  eylədim,  oldum  nadim,
 Hərs  qıldı  məni  hər  nakəsi-dunə  xadim,
 Nəfs  ucundan  nə  bəla  çəkdi  dili-bərbadim,
-Imdi  nə  bir  əməlim  eldə,  nə  var  bir  zadim,
+İmdi  nə  bir  əməlim  eldə,  nə  var  bir  zadim,
 Tapmadım  bir  kərəm  əhli  ki,  edə  imdadim,
 Sən  özün,  dadıma  yet,  barı  eşit  fəryadim,
 Rəhm qıl,  bari-xudaya,  ki,  günahkaram  mən.

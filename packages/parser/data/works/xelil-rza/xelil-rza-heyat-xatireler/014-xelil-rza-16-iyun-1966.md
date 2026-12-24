@@ -127,7 +127,7 @@ Bu kəlamı rəhbər tutan Ə.Cəfər öz düşməninin arvadını da, qızını
 
 – Yoldaşlarımızdan birini Akademiyada gördüm. O da həbsdən yenicə qayıtmışdı. "Yakello" lüğətini 500 manata satmaq fikrində idi. Mənim yalnız 400 manatım vardı. Vermədi. Tezliklə vəfat etdi.
 
-"Yakello" lüğəti ilə maraqlandığımı görən Ə.Cəfər bildirir ki, Yakello rus generalı olmuşdur. Bu kitabı 1910 ildə Daşkənddə yazmışdır. Ərəb, fars, rus, türk dillərini gözəl bilən Yakello bir səsli bütün şərhlərini vermİŞdir. Yakello lüğəti bəşər tarixində nadir lüğətlərdən sayılır.
+"Yakello" lüğəti ilə maraqlandığımı görən Ə.Cəfər bildirir ki, Yakello rus generalı olmuşdur. Bu kitabı 1910 ildə Daşkənddə yazmışdır. Ərəb, fars, rus, türk dillərini gözəl bilən Yakello bir səsli bütün şərhlərini vermişdir. Yakello lüğəti bəşər tarixində nadir lüğətlərdən sayılır.
 
 Dilbər xanım bizi süfrə başına dəvət edir.
 

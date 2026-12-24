@@ -18,7 +18,7 @@ status: DRAFT
 Dünyanın özü də bunca gözəlkən,
 Bəqanı Cənnətə saxladın nədən?
 
-**Insana müraciətindən:**
+**İnsana müraciətindən:**
 
 Sürən məlakəsi sənsən varlığın,
 Yol göstərmək işi ancaq Xaliqin!
@@ -31,7 +31,7 @@ Fəlsəfi düşüncələrində fərdi həyatın keçici olduğunu daim irəli s�
 
 Dindar və zahid olmasına baxmayaraq, həyatı sevən şair “dünya bu qədər gözəl ikən” Allahdan “əbədiliyi niyə cənnətə saxladın?” – deyə əzabla soruşur. Amma dərhal “hikmətdən sual yoxdur” hökmünü xatırlayıb “sən deyən yaxşıdır!” deyib təslim vəziyyəti alır.
 
-Idealist Nizaminin həyat sevgisi, eqoizmdən irəli gələn epikurist bir sevgi deyildir. Bu, onun bütün əsərlərindən qırmızı xətlə keçən alturist (özgəgüdər) əxlaq prinsipi ilə sıx surətdə bağlıdır.
+İdealist Nizaminin həyat sevgisi, eqoizmdən irəli gələn epikurist bir sevgi deyildir. Bu, onun bütün əsərlərindən qırmızı xətlə keçən alturist (özgəgüdər) əxlaq prinsipi ilə sıx surətdə bağlıdır.
 
 Nizami həyat gözəlliyinin ən böyük nəşəsini bir insanın başqalarına faydalı olmasında görür. Öz-özünü yüksəltmək, “nəfsini təmizləmək”, “başqalarının yox, öz eyiblərini görmək” şairin təkidlə təlqin etdiyi əxlaq prinsipləridir.
 
@@ -48,26 +48,26 @@ Doğrudur, bu yol çətindir, yoxuşludur; zindanlarla doludur. Amma unutmaq laz
 
 Nizamiyə görə, həyatı gözəlləşdirən ən böyük əsas yaxşılıq etməkdir. “Xalqa qarışmaq, xalqa faydalı olmaq – budur insanlığın əlaməti”.
 
-Ictimai varlıq olan insan, Nizamiyə görə, şərəfinin qiyməti ölçüyə gəlməyən bir məxluqdur.
+İctimai varlıq olan insan, Nizamiyə görə, şərəfinin qiyməti ölçüyə gəlməyən bir məxluqdur.
 
 Şairə görə, həqiqi insan təbiət qarşısında aciz və kainata tabe olan bir məxluq deyildir. Şairin “Həft peykər”də yazdığına görə, “göydəki ulduzlar insanın bir fəaliyyət vasitəsidir. Bütün çətinlikləri asanlaşdıran insandır. Səyyarələrə şamil edilən keyfiyyətlər, insanın onlarda təsəvvür etdiyi dəyərdən başqa bir şey deyildir”.  “Yer göyə, insan da firiştəyə (mələyə) bərabərdir”. “Əslinin haralı olduğunu bilən bir insan cəsədsiz də yaşayar”. Daha doğrusu, “can (ruh) ölməz, yalnız yerini dəyişər”.
 
-“Zamanın ilk mənzili yer, dünyanın son nəsli də insandır”.  Bu insan “özünü tanıdıqda, Allahı da tanıyar”.  Insan – sözün mənəvi və psixoloji mənası ilə bir insan – “iki aləmi özündə təmsil edən bir nurdur”.
+“Zamanın ilk mənzili yer, dünyanın son nəsli də insandır”.  Bu insan “özünü tanıdıqda, Allahı da tanıyar”.  İnsan – sözün mənəvi və psixoloji mənası ilə bir insan – “iki aləmi özündə təmsil edən bir nurdur”.
 
 Bu, Şərq sufilərinin “insani-kamil” dedikləri kamil insandır. Bu “kamil insan” anlayışı müasir alman məktəbinin “Üвermensch” dediyi üstün insana  bənzəyir.
 
-Insanın üstünü kimi, kamili də təbiət və ya Allahın bir vergisi olaraq meydana gəlir. Bu, zahirən “bir-birinə bənzəyən çoxlu daşlar” kimi isə də, həqiqətdə onlardan fərqlənən bir cövhər – Nizaminin təbirincə, bir ləldir.
+İnsanın üstünü kimi, kamili də təbiət və ya Allahın bir vergisi olaraq meydana gəlir. Bu, zahirən “bir-birinə bənzəyən çoxlu daşlar” kimi isə də, həqiqətdə onlardan fərqlənən bir cövhər – Nizaminin təbirincə, bir ləldir.
 
 Amma iki formul arasındakı oxşarlıqla bərabər, bunlardakı fərqə də diqqət etmək gərəkdir:
 
 “Üstün” sifəti “cövhərliliyin” mütləqliyini göstərdiyi halda, “kamil” anlayışı zəhmət ilə nəfs tərbiyəsinə, öz-özünü kamilləşdirməyə məlum bur yer ayırır. Hər insan, istəsə, kamilliyə yetişə bilər; yəni hər insan əsas etibarilə kamilləşə bilər.
 Nizami bizə bu kamilləşmənin yolunu da göstərməkdədir. Oğlu Məhəmmədə verdiyi nəsihətlərdə göstərdiyi üsulu belə ümumiləşdirmək olar:
 
-Insan müəyyən bilik və hünər (sənət) sahibi olmalıdır. Nəsəb insana ancaq uşaqlıqda yarayır: böyüdükdə fəzilətli oğlu olmaq kifayət etməz, çünki insan yalnız öz fəzilətinin övladı olmalıdır.
+İnsan müəyyən bilik və hünər (sənət) sahibi olmalıdır. Nəsəb insana ancaq uşaqlıqda yarayır: böyüdükdə fəzilətli oğlu olmaq kifayət etməz, çünki insan yalnız öz fəzilətinin övladı olmalıdır.
 
 Şair müəyyən bir sənət sahibi olmağı o sənətdə ustalıq və kamilliklə birlikdə qəbul edir. “Yalnız oxumaq kifayət deyil, oxunan hər vərəqi yaxşıca və tamamilə anlamaq gərəkdir”. “Öyrənməkdən usanmayan insan sudan inci, daşdan ləl çıxarar”.
 
-Insan istısı mələk olar; bunun üçün onun Xızır kimi özünü tanıması kifayətdir. Özünü tanıyan adam abi-həyatı (“dirilik suyunu” – red.) içmiş kimidir. “Abi-həyat” isə sözün həqiqi mənasında “yaşadan su” deyil, “ağıllı can ilə canlı ağıl” deməkdir.  Can bir çıraqdır ki, yağı ağıldır.
+İnsan istısı mələk olar; bunun üçün onun Xızır kimi özünü tanıması kifayətdir. Özünü tanıyan adam abi-həyatı (“dirilik suyunu” – red.) içmiş kimidir. “Abi-həyat” isə sözün həqiqi mənasında “yaşadan su” deyil, “ağıllı can ilə canlı ağıl” deməkdir.  Can bir çıraqdır ki, yağı ağıldır.
 
 Ağıl, Nizamiyə görə, Allahın yaratdığı ilk məxluqdur. Bu məxluqa yaradılışın gizli saxlanılan ilk sirrindən başqa, bütün məxluqların necə yaradıldıqlarını anlamaq feyzi və qüdrəti verilmişdir.
 

@@ -26,8 +26,8 @@ Olmadım razı dodağım tutsun eşqindən xəbər.
 Könlüm istər söyləyim “ya Rəb!”, necə “ya Rəb!” deyim,
 Zəfdən “ya Rəb!” deməkçün taqətim qalmış məgər?
 
-Istəməz qonsun tozum nəli-səməndinə mənim,
-Istəməz çatsın əlim damanına ol simibər.
+İstəməz qonsun tozum nəli-səməndinə mənim,
+İstəməz çatsın əlim damanına ol simibər.
 
 Ey Füzuli, meylə, məhbub ilə daim gün keçir,
 Səndə şirin dil, rəvan təb ilə var yüksək hünər.

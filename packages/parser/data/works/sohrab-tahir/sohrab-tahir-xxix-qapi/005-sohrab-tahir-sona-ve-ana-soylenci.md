@@ -137,7 +137,7 @@ Bil tanrıdan sonra gələn anadır.
 Qurdər dedi: – Mən hər şeyi bilmişəm,
 Buna görə yerincliyə gəlmişəm,
 Elə bilib Tunqər ki, mən ölmüşəm,
-Işi verib məndən də çox bilmişə,
+İşi verib məndən də çox bilmişə,
 Bil tanrıdan sonra gələn anadır.
 
 Ağsaqqallar gəldi, bu iş iç oldu,

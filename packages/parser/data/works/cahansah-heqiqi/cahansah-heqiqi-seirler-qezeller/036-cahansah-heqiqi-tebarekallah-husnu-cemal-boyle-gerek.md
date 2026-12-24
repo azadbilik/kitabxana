@@ -18,7 +18,7 @@ Bu hüsnü surətə həm xəttü xal böylə gərək.
 Əgərçi vəchinə təşbih qılmışam ayı,
 Vəli məlahət ilə bu kəmal böylə gərək.
 
-Bahari-vəslinə can vermİŞəm ze ruzi-əzəl,
+Bahari-vəslinə can vermişəm ze ruzi-əzəl,
 Səadəti-əbədə mülkü mal böylə gərək.
 
 Ləbin mizacını sormaqda istərəm Xızrı,

@@ -25,7 +25,7 @@ Bundan sonra bir başqa pərdə açdım,
 Bu qüssəni bitirmiş oldum; həmən
 “Yeddi gözəl” sarayına çəkdim yüyən.
 
-Indi şerin mən girdim meydanına
+İndi şerin mən girdim meydanına
 Təbil vurdum İskəndərin namına.
 
 Nizami

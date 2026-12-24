@@ -29,7 +29,7 @@ Olmuş bütün ərbabi-nəzər aşiqi-hüsnün,
 Təniri-üsyan eyləyir ərbabi-kamalat.
 
 Bir möhibəyi-lütfi xudasən ki, həqiqət,
-Insanlar edir zatın ilə fəxrü mübahat.
+İnsanlar edir zatın ilə fəxrü mübahat.
 
 Sərkəşləri həp taətə məcbur ediyorsan,
 Təsiri-nüfüzünla ərir sanki cəmadat.
@@ -41,7 +41,7 @@ Növi-bəşərə tərbiyə bəxş olduğun üçün -
 Gər dənsə səzadır sənə ümmul-ədəbiyyat.
 
 Sənsən füsəhayi-ərəbı eylədin ilzam,
-Izhar bəlağətlə, əya nuri-məqamat.
+İzhar bəlağətlə, əya nuri-məqamat.
 
 Vicdanü dili-Sabirə nəşr eylə füyuzin,
 Ta kim, bitə könlündə rəyahini-kəmalat.

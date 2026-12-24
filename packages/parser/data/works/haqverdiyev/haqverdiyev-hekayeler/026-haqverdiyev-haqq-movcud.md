@@ -171,7 +171,7 @@ Yeyib-içdikdən sonra cavanlar dağılırlar meşəyə bənövşə, sair çiç�
 
 Cavanlardan birisi meşənin qalın yerindən keçmək istədikdə ağacların arasından bir xorultu eşidir.
 
-Cavan, qabaqca güman edir ki, sürüdən ayrılmış donuzdur. Ağacların arasında dolaşıb, çıxmağa yol tapmır. Istəyir xorultuya tərəf getsin.
+Cavan, qabaqca güman edir ki, sürüdən ayrılmış donuzdur. Ağacların arasında dolaşıb, çıxmağa yol tapmır. İstəyir xorultuya tərəf getsin.
 
 Yenə ehtiyat edib yoldaşlarını səsləyir, yoldaşları cəm olurlar.
 

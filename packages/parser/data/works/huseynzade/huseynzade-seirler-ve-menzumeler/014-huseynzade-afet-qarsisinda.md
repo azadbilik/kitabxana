@@ -49,7 +49,7 @@ Təməl degildi sağlam.
 Suçlu istibdad devri
 Ondan mirasdır bu hal,
 Əsrlərcə göyləri
-EtmİŞ tamamən ehmal.
+Etmiş tamamən ehmal.
 Geotexnik tədqiqlər,
 Yapılmamış mazidə.
 Qurulmuşdur şəhərlər,

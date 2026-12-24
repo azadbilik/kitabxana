@@ -90,7 +90,7 @@ Yaqubu gülmək tutdu. Ürəyində Kənana güldü: "Xalq yaxşı deyib, dərgah
 
 – Sizin adınızı mən verməmişəm, yuxarıdan gələn təklifdir.
 
-– Yuxarıdakı yoldaşlardan da xahiş edərəm. Mənim elə vəzifələrdə tamahım yoxdur. Iş bacaran, həvəsli, təşkilatçı yoldaşları göstərmək olar!
+– Yuxarıdakı yoldaşlardan da xahiş edərəm. Mənim elə vəzifələrdə tamahım yoxdur. İş bacaran, həvəsli, təşkilatçı yoldaşları göstərmək olar!
 
 – E lə də sözünüzü nazirə bildirin, məndən təqdimat istəyirlər.
 

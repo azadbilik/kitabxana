@@ -38,7 +38,7 @@ Volqaboyu tatarlarının 1905-ci ilədək nə teatro, nə də repertuarları olm
 
 Tatar pyeslərinin arasında hərçənd ruscadan tərcümələr görünürlər, amma pyeslərin çoxu tatar həyatından yazılmışdır. Buna diqqət etməli və biz də belə etməliyik.
 
-Artıq xoş halda bilümum türk ədəbiyyatı və bilxüsusi türk teatrosu olmuşdur. Azərbaycan mərkəzdən uzaq olduğuna və müsəlman məmləkətləri Iran və Türkiyəyə yavuq olduğuna və az zaman bundan qabaq Rusiyaya mülhəqq olduğu üçün türklər və Volqaboyu tatarlar çəkdikləri qədər sıxıntı çəkməmişlər. Doğrudur, qəzetə və jurnal təb və nəşr etmək izni verilmirdi. Lakin kitab nəşr etmək heç olmazsa senzor izni ilə mümkün idi.
+Artıq xoş halda bilümum türk ədəbiyyatı və bilxüsusi türk teatrosu olmuşdur. Azərbaycan mərkəzdən uzaq olduğuna və müsəlman məmləkətləri İran və Türkiyəyə yavuq olduğuna və az zaman bundan qabaq Rusiyaya mülhəqq olduğu üçün türklər və Volqaboyu tatarlar çəkdikləri qədər sıxıntı çəkməmişlər. Doğrudur, qəzetə və jurnal təb və nəşr etmək izni verilmirdi. Lakin kitab nəşr etmək heç olmazsa senzor izni ilə mümkün idi.
 
 Məlumdur ki, əgər köhnə üsuli-idarə qalardısa və 1905-ci il inqilabı olmazdısa, türklər də tatarlar keçirən günləri keçirəcəklərdi. Türk teatrosu üçün 1905-ci ildən sonra çox işlər görüldüsə də, amma 1917-
 

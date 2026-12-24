@@ -15,7 +15,7 @@ Orda Orta Zamanın vəhşətindən yadigar,
 Qaranlıqlar içində qurulmuş bir “Cənnət” var.
 Bir cənnət ki, özəyi qanlı bir Kremlin
 Milyonla qafa udmuş təməlində yüksəlir.
-Ruh alıb Dəli Petro və bir müdhiş Ivandan,
+Ruh alıb Dəli Petro və bir müdhiş İvandan,
 Dünyanı yıxıb yaxmaq əməlində yüksəlir…
 Kremlin, onu sorun tarixin yaprağına,
 O ölüm qalasının nasıl qurulduğunu
@@ -95,7 +95,7 @@ Müqəddəs diləklərə qarşı durana lənət!!!
 Bir “cənnət” ki, saçdığı ölüm, verdiyi qayğı,
 Rəngi şəfəqdir, guya, saçdığı qana lənət!!
 Yox, yox, bu yol deyildir həyata dad verəcək,
-Insan hürriyyətinə ruh və qanad verəcək.
+İnsan hürriyyətinə ruh və qanad verəcək.
 Bir “cənnət” ki, zülmətin pərdəsini hörəcək,
 Onu qaranlıqlarda öylə qurana lənət!!
 Versəydi Tanrım mənə keçmişdən bir anımı,
@@ -110,8 +110,8 @@ Hardasan, ey Teymurun qüdrəti, gəl qoluma,
 Hürr bir dünya, hürr bir din, hürr bir Tanrı, hürr bir yol,
 Hürr bir həyat, hürr vicdan, hürr bir qafa, hürr bir qol,
 Hürr bir şeir, hürr bir eşq, hürr bir məskən, hürr əmək.
-Insan oğlunun əsil hürr cənnəti bu demək!
-Indi, böylə bir aləm, böylə bir dünya deyə,
+İnsan oğlunun əsil hürr cənnəti bu demək!
+İndi, böylə bir aləm, böylə bir dünya deyə,
 Hər kirli bir bucağa, bir su kimi axmalı.
 Küllərini ruzgara vermək üçün hədiyyə
 Hürr insanlıq uğrunda Kremli yaxmalı.

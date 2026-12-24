@@ -92,7 +92,7 @@ Qurban kişi heyrətlə soruşdu:
 
 Qurban kişi cibindən eynəyini çıxarıb taxdı, qolbağı gözünə yaxın gətirdi, o yan-bu yana çevirə-çevirə diqqətlə baxdı. Qocanın qırışlı gözləri parıldadı.
 
-Cavanşirin əlindən çıxıb, hə, o düzəldib. Bu naxışları ancaq Cavanşir vura bilərdi. Mən o zaman bunları təkcə oğluma öyrətmİŞdim. Onun dəsti-xəttidi. Cavanşir solaxay idi. Butaları çəpəki düzəldirdi. – Qoca öz-özü ilə danışırmış kimi pıçıldadı. – Yazıq uşaq, odun-alovun içində, uzaq İtaliya torpağında dədə-baba sənətini yaddan çıxarmayıb...
+Cavanşirin əlindən çıxıb, hə, o düzəldib. Bu naxışları ancaq Cavanşir vura bilərdi. Mən o zaman bunları təkcə oğluma öyrətmişdim. Onun dəsti-xəttidi. Cavanşir solaxay idi. Butaları çəpəki düzəldirdi. – Qoca öz-özü ilə danışırmış kimi pıçıldadı. – Yazıq uşaq, odun-alovun içində, uzaq İtaliya torpağında dədə-baba sənətini yaddan çıxarmayıb...
 
 Bu naxışlar ona görə Qurban kişiyə tanış gəldi ki, onu özü tapmış, ilk dəfə də özü işlətmişdi. O bu narın naxışlarla iki qolbaq da düzəltmişdi. Sonra görmüşdü ki, nəyisə çatmır, daha onlardan istifadə etməmişdi. Usta naxışları təkmilləşdirmək istəyirdi. Bu ara dava başlanmışdı, kişilər cəbhəyə getmişdi, kənddə qalan qocalar, xəstələr təsərrüfatla məşğul olmuşdular. Bəzək şeylərinə məhəl qoyan olmamışdı. Ancaq Qurban kişi davadan sonra bu naxışların düzümünü dəyişmiş, aralarına kəsik xətlər əlavə eləmişdi. Cavanşirin ondan xəbəri olmadığından Feliçe üçün düzəltdiyi qolbaqda həmin naxışların ilk növündən istifadə etmişdi.
 

@@ -33,7 +33,7 @@ Sonra bir övqat da “Təzə həyat”da müsəlmanlar başladılar “İrşad�
 
 Həqiqət mən çox qorxurdum.
 
-Qorxurdum ki, “İrşad”ın barəsində haray-dad eləyənlər qüssədən əriyib ölələr, qorxurdum ki, “İrşad”a pul verənlər cəmi var-yoxların verələr, “İrşad”a və özlərinə bir qəpik de saxlamayalar (ki mütrüb zad oynadanda şabaş verələr). Qorxurdum ki, qəzetlərdə o qədər “Irşad”ı tərifləyələr ki, əcnəbi millətlər müsəlmanların qezet-bazlığına mat və heyran qalalar.
+Qorxurdum ki, “İrşad”ın barəsində haray-dad eləyənlər qüssədən əriyib ölələr, qorxurdum ki, “İrşad”a pul verənlər cəmi var-yoxların verələr, “İrşad”a və özlərinə bir qəpik de saxlamayalar (ki mütrüb zad oynadanda şabaş verələr). Qorxurdum ki, qəzetlərdə o qədər “İrşad”ı tərifləyələr ki, əcnəbi millətlər müsəlmanların qezet-bazlığına mat və heyran qalalar.
 
 Vaqiən, mən çox qorxurdum.
 

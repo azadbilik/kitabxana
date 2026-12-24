@@ -16,15 +16,15 @@ Gələsən, dilbir edib xəlqə mətəl yazmıyalım,
 Tapalım kandimize başqa əməl, yazmıyalım.
 Atalım, boşluyalını, şerü qəzəl yazmıyalım,
 Hər kəsin öz ürəyi, hər nece istər etsin,
-Nəyİ xoşlarsa onun qoy dalısınca getsin.
+Nəyi xoşlarsa onun qoy dalısınca getsin.
 
-Sənlə mən ne edə bİHik bu qədər məxluqə,
+Sənlə mən ne edə bihik bu qədər məxluqə,
 Ya sözü ciddi yazaq, ya çevirek şuxluqə,
 Hey çalış, hey çabala, baxma vara, yoxluqə,
 Yazasan, yazmıyasan, bir kəsə təsir elemez,
 Çox soyuqdur bu dəmir, döyme ki, təğyir eləməz.
 
-Belə bir qövm ki, daim sənİ təhqir eliyir,
+Belə bir qövm ki, daim səni təhqir eliyir,
 Nə deyirsənsə onu tərsinə təbir eliyir,
 Axtarır cüzi bəhanə səni tekfır eliyir,
 Belə bir vəhşi cemaetle bacarmaqmı olar?
@@ -54,7 +54,7 @@ Dalımızca o qədər qarğış olub ah oldu,
 İrəvanda bir igid indi çıxıb meydanə,
 “Molla Nəsrəddin” i qoymur ki, gedə İrəvanə.
 
-Hansı məclisdə düşür bİzləri bədnam eliyir,
+Hansı məclisdə düşür bizləri bədnam eliyir,
 Jumala, kəndimizə nifrətin elam eliyir,
 İrəvan ehli ona çox böyük ıkram eliyir,
 Çünki qatildi, qoçaqdı, lotudu, şöhrəti var,

@@ -157,7 +157,7 @@ Nəriman Hacı Bayramı yola salıb, birbaş getdi Mirzə Hüseyn müəllimin ya
 
 – Allah sizdən razı olsun, ay camaat. Mən də qocalmışam. Yolları düz gedə bilmirəm. Bundan sonra oturaram evdə, siz də mənim iki oğlum məni ölənədək dolandırarsınız. Sizə artıq əziyyətim dəyməz. Çünki ölməyimə az qalıb. Daha heydən düşmüşəm.
 
-İsrafil kişinin məişəti təmin olunduqdan sonra kiçik oğlu Qəhrəman da bir peşə dalısına düşməyə məcbur oldu. Istədi rəncbərliyə getsin. Nəriman razı olmadı. Onu aparıb kəndin yuxarı başında işləyən dərzi Məmmədəliyə şagird verdi. Qəhrəman gündüzlər dərzinin dükanında işləyib, axşamlar qardaşı ilə bahəm gedib Mirzə Hüseyndən dərs oxuyurdu...
+İsrafil kişinin məişəti təmin olunduqdan sonra kiçik oğlu Qəhrəman da bir peşə dalısına düşməyə məcbur oldu. İstədi rəncbərliyə getsin. Nəriman razı olmadı. Onu aparıb kəndin yuxarı başında işləyən dərzi Məmmədəliyə şagird verdi. Qəhrəman gündüzlər dərzinin dükanında işləyib, axşamlar qardaşı ilə bahəm gedib Mirzə Hüseyndən dərs oxuyurdu...
 
 Nəriman inqilab tarixinə, inqilabın nə olduğuna Mirzə Hüseynin söhbətlərindən lazımınca bələdiyyət yetirmişdi. Fəqət Mirzə Hüseynin fiqrə üzvü olub, firqə yolunda işləməyindən xəbəri yox idi. Şəhərdən Mirzə Hüseynin yanına bəzi naməlum şəxslərin gəlib. Onunla xəlvət söhbətlər edib, bir gün, iki gün evində yatıb getdiklərini gördürdüsə də, heç əhəmiyyət vermirdi.
 
@@ -247,7 +247,7 @@ Güldəstə Nərimanın sözlərinə diqqətlə qulaq asırdı və qulaq asdığ
 
 Ancaq onu bacarıram ki, atam şəhərə gedəndə əlimə fürsət düşür, fəqirfüqəra qonşulara köməyim dəyir. Nökərlərin xörəyini bir qədər yaxşılaşdırıram.
 
-– Səndən hamı razıdır, Güldəstə. Ancaq məni bir əhvalatın fikri alıb. Sən özün bilirsən neçə vaxtdır, Mirzə Hüseyndən axşamlar gedib dərs oxuyuram. Mirzə Hüseynə Rusiyadan qəzetlər gəlir. Axır vaxt Rusiyada indiyədək misli görünməmiş vaqiələr keçməkdədir. Cəmi kəndlilər mülkədarların üzlərinə dururlar. Kəndlilər deyirlər: səbəb nədir ki, zəhməti biz çəkək, bizim zəhmətimizin faydasını bəy götürsün? Bəyin də, deyirlər, canı çıxsın, o da bizim kimi bir adamdır, gəlsin işləsin, çörək qazansın. Onlar deyirlər ki, yer əkinçinİndir. Bəy ki, əkinçilik eləmir. Yerdən mədaxil götürməyə haqqı yoxdur. Bəylərin mülkləri, imarətləri, hamısı, deyirlər, camaatın alnının təri ilə qazanılıb, vaxta ki, belədir, bu əmlak gərək hamısı bəyin əlindən alınıb camaata verilsin. Alınıb verilməyən surətdə camaat özü zorla əmlakı bəylərin, hampaların əlindən alacaq.
+– Səndən hamı razıdır, Güldəstə. Ancaq məni bir əhvalatın fikri alıb. Sən özün bilirsən neçə vaxtdır, Mirzə Hüseyndən axşamlar gedib dərs oxuyuram. Mirzə Hüseynə Rusiyadan qəzetlər gəlir. Axır vaxt Rusiyada indiyədək misli görünməmiş vaqiələr keçməkdədir. Cəmi kəndlilər mülkədarların üzlərinə dururlar. Kəndlilər deyirlər: səbəb nədir ki, zəhməti biz çəkək, bizim zəhmətimizin faydasını bəy götürsün? Bəyin də, deyirlər, canı çıxsın, o da bizim kimi bir adamdır, gəlsin işləsin, çörək qazansın. Onlar deyirlər ki, yer əkinçinindir. Bəy ki, əkinçilik eləmir. Yerdən mədaxil götürməyə haqqı yoxdur. Bəylərin mülkləri, imarətləri, hamısı, deyirlər, camaatın alnının təri ilə qazanılıb, vaxta ki, belədir, bu əmlak gərək hamısı bəyin əlindən alınıb camaata verilsin. Alınıb verilməyən surətdə camaat özü zorla əmlakı bəylərin, hampaların əlindən alacaq.
 
 Güldəstə birdən Nərimanın sözünü kəsib qışqırdı:
 

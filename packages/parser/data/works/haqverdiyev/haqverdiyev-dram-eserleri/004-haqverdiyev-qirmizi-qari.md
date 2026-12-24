@@ -17,7 +17,7 @@ Bir pərdədə (xəyalı)
 
 QırmızıqarıBirinciqarovulçu
 
-Padşahİkinciqarovulçu
+Padşahikinciqarovulçu
 
 VəzirRəqqasələr
 
@@ -49,7 +49,7 @@ Və zir. Bu ifritə neçə vaxtdır ki, şəhərin o yan-bu yanlarında görünm
 
 **Bargahəmələsi**. Üç ildir ki, görünməyirdi. Hamı onu ölmüş hesab edirdi. Nə hadisə eləmiş ola bilər? Padşahın canı səlamət, məmləkətdə əminasayiş. Vətən və padşah bədxahları hamısı dəstigir, möhkəm zəncirlərə vurulub. Kənar məmləkətlərdən heç bir afət gözlənmir. Nə ola bilər?
 
-Və zir. Beş il bundan qabaq gecələr Qırmızı qarı bargahın qabağında görünürdü. Az çəkmədi ki padşahın ən sevimli arvadı ficətən vəfat etdi. Iki il ondan sonra yenə qarını gecə vaxtı topxana meydanında görüblər. Sübh vəliəhdin şikarda atdan yıxılıb öldüyünün xəbərini gətirdilər. O vaxtdan qarı yox olmuş idi. İmdi yenə gəlib, padşahın bütün halını mütəğəyyir edib.
+Və zir. Beş il bundan qabaq gecələr Qırmızı qarı bargahın qabağında görünürdü. Az çəkmədi ki padşahın ən sevimli arvadı ficətən vəfat etdi. İki il ondan sonra yenə qarını gecə vaxtı topxana meydanında görüblər. Sübh vəliəhdin şikarda atdan yıxılıb öldüyünün xəbərini gətirdilər. O vaxtdan qarı yox olmuş idi. İmdi yenə gəlib, padşahın bütün halını mütəğəyyir edib.
 
 **Padşah** (daxil olur). Ox!.. O məlun yenə şəhərin küçə və eydanlarında peyda olur. Kİmdir məni onun şərindən xilas etsin?
 
@@ -63,7 +63,7 @@ Və zir. Padşahım, ehtiyat ediniz.
 
 **Padşah**. Nə ehtiyat edəcəyəm? Ancaq onu yenə görünməyi oğlumun və övrətimin ölümünü yadıma salıbdır. Halımı pis edir. Neçə gündür ki, qarı şəhərdə görünür?
 
-Və zir. Ilk dəfə, cümə günü məscidin minarəsinin birində azan çəkilən vaxt, qarı minarənin üstündə görünübdür. Neçə nəfər fərraş minarənin ayağında onun düşməyinə müntəzir olublar. Oradan qarı düşməyib, minarədən qeyb olubdur.
+Və zir. İlk dəfə, cümə günü məscidin minarəsinin birində azan çəkilən vaxt, qarı minarənin üstündə görünübdür. Neçə nəfər fərraş minarənin ayağında onun düşməyinə müntəzir olublar. Oradan qarı düşməyib, minarədən qeyb olubdur.
 
 **Padşah**. Yox, bu nümayişlər mənim xoşuma gəlməyir, əlac lazımdır. Ələlxüsus da mənim taxtımda görünmüş. Daha harada görünübdür?
 
@@ -100,7 +100,7 @@ Və zir. Qibleyi-aləm, bu qarı bir sahirədir. Məmləkətin sahirlərini bura
 *Vəzir çıxır, padşah zəncir parçasını alıb baxır. Bu halda Qırmızı qarı qapının*
 *ağzında peyda olur.*
 
-**Padşah**. Sənsən bu dünyanı qarışdİran məlun! (Qılıncı çəkib, yüyürür qarının üstünə.) Al, məlun!
+**Padşah**. Sənsən bu dünyanı qarışdiran məlun! (Qılıncı çəkib, yüyürür qarının üstünə.) Al, məlun!
 
 **Qarı** (əli ilə işarə edir). Dayan, nə sənin və nə də sən tək dünyadakı padşahların qılıncı mənə yara vura bilməz. Mən qırmızı tufan elçisiyəm. O tufan bu saatda Yer üzündə əsməkdədir. Onun qarşısında padşahlar taxtı davam gətirməyib, birbəbir sərnigun olmuşlar. İndi də qırmızı tufan sənin bargahına yaxınlaşmaqdadır. Bu gün, gün batanda sən də gün ilə batacaqsan! (Qarı gedir. Padşah onun dalınca çıxır, məyus qayıdır yerində əyləşir. Rəqqasələr daxil olurlar.)
 

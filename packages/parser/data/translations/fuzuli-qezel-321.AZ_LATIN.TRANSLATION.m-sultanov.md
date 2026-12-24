@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Qan içən dilbərimin şüğli cəfadır, bilirəm,
-Işi daim bu yazıq qəlbə cəzadır, bilirəm.
+İşi daim bu yazıq qəlbə cəzadır, bilirəm.
 
 Nə rəva zülmi-Züleyxanı soram Yusifdən,
 Biz vəfasızlarıq, o mərdi-vəfadır, bilirəm.

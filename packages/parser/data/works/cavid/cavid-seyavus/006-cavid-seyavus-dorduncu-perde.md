@@ -286,7 +286,7 @@ Altay
 Boğazlatdın acları.
 Quraqlıq bir yandan, sən də bir yandan,
 Xalqa yutturdunuz qan.
-Ölkə vİran oldu, çıraqlar söndü,
+Ölkə viran oldu, çıraqlar söndü,
 Evlər məzarə döndü.
 Vergi deyə hər gün bizi soydunuz,
 Yaman günə qoydunuz.

@@ -20,7 +20,7 @@ Badi-səbadan sünbülün kim, ayə düşmüş sayəsi,
 Aşüftə gördüm, ey sənəm, andan pərişan olmuşam.
 
 Abi-həyatın zövqünü mən ta ki, sordum ləblərin,
-Içirmiş ol meydən mana, mən abi-heyvan olmuşam.
+İçirmiş ol meydən mana, mən abi-heyvan olmuşam.
 
 Simin əlin dəstan ilə ta könlümü seyd eylədi,
 Hər dilə düşmüşdür adım, aləmdə dəstan olmuşam.
@@ -32,4 +32,4 @@ Kə’bə üzündür canıma, eşq ilə məscudam ana,
 Ey zülfü kafir, gör necə gerçək müsəlman olmuşam.
 
 Bəndə Nəsimi görəli nuri-xuda üzündə mən
-Indi şəhadət əhliyəm, çün əhli-iman olmuşam.
+İndi şəhadət əhliyəm, çün əhli-iman olmuşam.

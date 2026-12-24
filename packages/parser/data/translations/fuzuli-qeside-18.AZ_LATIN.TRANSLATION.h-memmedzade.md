@@ -62,7 +62,7 @@ Fələk gizli saxladığı lütfü qönçə kimi aşkara çıxartdı,
 Gizləməkdən usandı, haçanadək gizləsin.
 
 Mülkü bəzəməkdə və aləmi parlatmaqda gül fəslinin mütləqa,
-Iş bilən əmirinin gözəl tədbirinin xasiyyətləri var.
+İş bilən əmirinin gözəl tədbirinin xasiyyətləri var.
 
 Afərin o rəyi mübarək, səma rütbəli, mələk şanlıya Ki, hər bir ucadan şanı yüksəkdir.
 Əsrin yeganəsi, misilsiz Cəfər bəy ki, xilqətdə,
@@ -88,7 +88,7 @@ Yəni məşhur olan bir mətləbi söyləməyə lüzum yoxdur.
 Dünyada olan bütün xalqdan tərif sənə layiqdir çünki,
 Dünyada hər kəsin hər bir fəziləti varsa, o səndə var.
 
-Biliyi olan hər kəs bilir ki, sən Incə ağılda hər bir incə ağıllıdan üstünsən.
+Biliyi olan hər kəs bilir ki, sən İncə ağılda hər bir incə ağıllıdan üstünsən.
 Mələk İnsan surətində olmur, lakin hər kəs,
 
 Yəqin ki, sənin şənində bu gümandadır.

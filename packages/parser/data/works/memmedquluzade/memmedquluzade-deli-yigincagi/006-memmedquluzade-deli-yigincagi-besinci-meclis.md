@@ -33,7 +33,7 @@ ibarət olsun dəli kişilərin övrətlərinin sahibsiz qalmağından. Bir sur�
 
 Camaat. Lənət!
 
-Fazil Məhəmməd (ağlayır). Indi bir mülahizə buyurun görün, bir məmləkətə ki, yetmiş min mələk lənət oxuya, əlbəttə, orada dünya-aləm dərhəm-barhəm olacaq. Ey yer üzünün şiələri, bu gün cümə günüdür, yəni bina bərəvayəti-ibn Həsən Səid ibn Ömər Həsən
+Fazil Məhəmməd (ağlayır). İndi bir mülahizə buyurun görün, bir məmləkətə ki, yetmiş min mələk lənət oxuya, əlbəttə, orada dünya-aləm dərhəm-barhəm olacaq. Ey yer üzünün şiələri, bu gün cümə günüdür, yəni bina bərəvayəti-ibn Həsən Səid ibn Ömər Həsən
 
 qeyr vahid, qalə yəxrucü qiamüna əhlül-beyt yövmül-cümə…. Baxın məğrib tərəfinə: gün oradan tülü edir; baxın məşriq tərəfinə: gün oradan qürub edir. (başını qalxızıb göyə baxır. Camaat təəccüblü məqrib və məşriq tərəfə baxır).
 
@@ -161,7 +161,7 @@ Molla Abbas (Sonaya). Sona, get, get, mən sənə izin verdim. Səni aparan mən
 
 Fazil Sonanı zor ilə çəkir kəcavəyə tərəf, Sona çığırır. Dəlilər hücum edirlər Fazilin və möminlərin üstə. Fazil və camaat hamısı qorxub qaçır, dəlilər onları qovalayır. Molla Abbas Sonanı qucaqlayır və ətrafa baxıb görəndə ki, bir kəs yoxdur, dizi üstə düşüb, başlayır Sonanın əllərindən öpməyə və ona deyir:
 
-Neçə ildi özümü (öz üstünə baxır) bu hala salmışam ki, sən dəlilər içində tək qalmayasan! Yazığım sənə də, yazıq özümə də! Çünki dəxi bizim günümüz belə keçəcək və axırda da divarlar dibində can verəcəyik. Indi ki, getmədin, getmə, qoy o bacı-qardaşlar (əlini zəvvara tərəf tutur) o qayın-baldızlar əyləşsinlər kəcavələrə və yetmiş günün ərzində həzrətin qoşunundan ötəri yetmiş min övlad əmələ
+Neçə ildi özümü (öz üstünə baxır) bu hala salmışam ki, sən dəlilər içində tək qalmayasan! Yazığım sənə də, yazıq özümə də! Çünki dəxi bizim günümüz belə keçəcək və axırda da divarlar dibində can verəcəyik. İndi ki, getmədin, getmə, qoy o bacı-qardaşlar (əlini zəvvara tərəf tutur) o qayın-baldızlar əyləşsinlər kəcavələrə və yetmiş günün ərzində həzrətin qoşunundan ötəri yetmiş min övlad əmələ
 
 gətirsinlər və həzrətin düşmənini səğərin dib-bucağına vasil eləsinlər. Gedək biz də öz yoldaşlarımızın içində qalaq. Doğrudur, onlar, həzrətin zühuruna inanmırlar, həzrətin zühurunda mayallaq aşırlar, amma heç olmasa, səni də çimdikləmirlər. (Dəlilərə tərəf üzünü tutub çığırır: "Yoldaşlar!" Dəlilər gülə-gülə qayıdıb gəlirlər. Dəlilərə tərəf acıqlı). Nəyə gülürsünüz? Mən sizə min dəfə demişəm ki, əgər siz məni vaiz hesab eləyirsiniz, gərək mən vəz edən vaxt siz mənim moizəmə huş-guş ilə qulaq asasınız. (Dəlilər başlarını aşağı salıb dinmirlər. Molla Abbas bir qədər fikrə gedəndən sonra, bəlağət ilə deyir:) Hindistan hükəmasından bilmirəm hansıdı — adı yadımdan çıxıb, — kitabında yazır: vaxt olur ki, insanın qəlbi hər bir arzudan və meyldən xali olur, o vaxt qəlbdə bir növ xamuşluq əmələ gəlir. Bu xamuşluqda insana elə bir iti zehn üz verir ki, dünyanın yaxşı və yamanını həkimanə bir surətdə görə bilər. Allah şahiddir ki, bir belə xamuşluq, bir belə sakitlik bu dəqiqə mənim də qəlbimdədir. Onun üçün də indi mən həzrət sahibül-əsr vəzzəmanın xidmətinə müşərrəf olan bu camaatın (əlini zəvvara tərəf uzadır) hərəkətinə diqqət ilə tamaşa edib deyirəm: Vallah və billah biz "dəli yığıncağına" düşmüşük.
 

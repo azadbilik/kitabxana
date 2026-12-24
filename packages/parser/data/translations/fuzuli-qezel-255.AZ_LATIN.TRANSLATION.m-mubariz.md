@@ -21,7 +21,7 @@ Baxarkən surəti-nəqşinə Şirin ilə Fərhadın,
 Özümdən bir nişanə, səndən əksi-dilrüba gördüm.
 
 Dedim, bəlkə görəm gül cismini çaki-giribandan,
-Ipək köynək qədər əndamını həm basəfa gördüm.
+İpək köynək qədər əndamını həm basəfa gördüm.
 
 Dünən zülfün açırdın, mənsə durmuşdum tamaşayə,
 Onun hər həlqəsində yüz könüldür mübtəla, gördüm.

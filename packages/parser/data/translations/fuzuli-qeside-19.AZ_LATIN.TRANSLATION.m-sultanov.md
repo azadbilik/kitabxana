@@ -102,12 +102,12 @@ Həvavü su kimi işlər, qızıl qanə dönər meydan.
 Qılıncı doğrayar dərhal o bədxah düşmənin qəlbin,
 Rəqibin gözünə sivri tikan tək sancılar peykan.
 
-Quranda məclis ol sultan düşər baği-Irəm yadə,
+Quranda məclis ol sultan düşər baği-İrəm yadə,
 Qədəh bir səlsəbildir, saqisidir huriyü qılman.
 
 Firudin bəxtli bir şahsan, Səlim ayinli iqbalın,
 Sənin tə’rifin olmuşdur misali-Rüstəmi-dastan.
-Işin düz oldu, çünki düz olub hər söz və ilqarın,
+İşin düz oldu, çünki düz olub hər söz və ilqarın,
 Rəqibin əydi qamət, əyridir çün ondakı peyman.
 
 Günəş tək hər yerə saldın nəzər, nur aldı dünyanı,

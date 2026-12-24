@@ -153,7 +153,7 @@ yumşaq, sərin yelpiyilə
 tumarlanır.
 Burda həyat zərbəli,
 Burda həyat yarışda;
-Insanlar axtarışda.
+İnsanlar axtarışda.
 Günəş almış sanki bizi yedəyə...
 Heç qoyarmı canımıza
 soyuq dəyə.

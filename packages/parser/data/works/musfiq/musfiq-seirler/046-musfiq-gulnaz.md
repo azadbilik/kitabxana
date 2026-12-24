@@ -131,6 +131,6 @@ Bitirib sözlərin artıq Gülnaz,
 Annəsin süzdü dərindən o bir az,
 dedi:
 
-Istəyirsən yenə azacıq danışım.
+İstəyirsən yenə azacıq danışım.
 Dedi aninəsi:
 Bu sözündən, bala, çıxmaz ki, başım!

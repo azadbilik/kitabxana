@@ -28,7 +28,7 @@ Aqili-əsr ikən etdi məni divanə.
 Qorxma nirani-fəraqın şərərindən, ey gül,
 Sidqilən tut üzünü bircə şahi-Mərdanə.
 
-Ismi-ə’zəm deyilən ismi-Əlidir, billah,
+İsmi-ə’zəm deyilən ismi-Əlidir, billah,
 Gəzmə bica yerə Nəsnas kimi hər yanə.
 
 Etməz iqrar, Nəbati, bu sözə zahidi-dun,

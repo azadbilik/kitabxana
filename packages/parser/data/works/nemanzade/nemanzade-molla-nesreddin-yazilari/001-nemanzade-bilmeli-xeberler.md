@@ -13,7 +13,7 @@ sourceNote: >-
   https://omarfaig.info/bilmeli-xaberler-molla-nasreddin/
 status: DRAFT
 ---
-“Molla Nəsrəddin” nəzir edib məcmuəsini il başınadək göndərsin o şəxslərə kİ, bu aşağıda yazılan suallara cavab yazıb göndərə darəmizə:
+“Molla Nəsrəddin” nəzir edib məcmuəsini il başınadək göndərsin o şəxslərə ki, bu aşağıda yazılan suallara cavab yazıb göndərə darəmizə:
 
 1. O hansı şəhərdir ki, qlava divanxanasınm on iki nəfər müsəlman vəkilinin cümləsi bisavad və məhz biri ancaq hıqqana-hıqqana adını yaza bilir?
 

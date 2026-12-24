@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Mənim cahanda ki, bir yari-gülüzarım yox,
-Işim ki, yox, burada qalmağa qərarım yox.
+İşim ki, yox, burada qalmağa qərarım yox.
 
 Məni bir it yerinə qoymaz asitanında,
 Çıxım gedim gərək ordan ki, etibarım yox.

@@ -129,7 +129,7 @@ Yavuz. Halbuki kəndisi arzu etdi.
 Yavuz. Ah, sənin şu istiğnalı halların!..
 Ərtoğrul. Bilirmisin, əzizim, Alagöz gəzinmək için qalqmadı: uzaqdan Afəti gördü də çəkilmək istədi.
 Yavuz. Hanı ya, nerdə?
-Ərtoğrul. Iştə, Qaplan bəylə bərabər gəliyor, gedəlim artıq...
+Ərtoğrul. İştə, Qaplan bəylə bərabər gəliyor, gedəlim artıq...
 
 Bir tərəfə çəkilirlər. Afətlə Qaplan gəlir.
 
@@ -139,7 +139,7 @@ Afət. Əvət, gülüyorum, fəqət göz yaşlarilə bərabər; ağlıyorum, fə
 Qaplan. Niçin, ah niçin?
 Afət. Çünki bən hər qanunun xilafında yaratılmış bir məxluqum. Bənim hər sevincimdə bir fəlakət, hər fəlakətimdə bir bəxtiyarlıq var. Bən düşmanıma məftun olurum, sevgilimi cəllad kibi boğazlarım. Əvət, bən ağlarkən gülərim, gülərkən ağlarım.
 (Təkrar şən və şatır qəhqəhələrlə gülməyə başlar).
-Qaplan. Iştə, təbiətin də, gözəlliyin kibi müstəsna!..
+Qaplan. İştə, təbiətin də, gözəlliyin kibi müstəsna!..
 Afət. Söylə, allah eşqinə, söylə! Altunsaç doktora nişanlandı, öyləmi?
 Qaplan. Əvət.
 Afət. Bir ay sonra dügün yapılacaqmış, deyilmi?

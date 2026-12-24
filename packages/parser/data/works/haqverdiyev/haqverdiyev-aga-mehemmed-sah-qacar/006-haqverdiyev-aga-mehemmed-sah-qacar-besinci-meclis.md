@@ -42,7 +42,7 @@ Səfərəli
 
 **Hacı İbrahimxan**. Qibleyi-aləm, deyirlər Molla Pənah gecə vaqiə görüb, deyirmiş ki, məni Ağa Məhəmməd şah öldürə bilməyəcək. Ağa Məhəmməd şah Qacar. Nə eləyim, cümə axşamı olmayaydı, onun vaqiəsinin doğru olmağını ona sübut edəydim!.. Amma İbrahim xan ələ keçməsə, mən rahat ola bilməyəcəyəm.
 
-**Hacı Ibrahimxan**. Qibleyi-aləm, İbrahim xan quş da olsa iki min Rəşid atlının qabağından heç bir yana qaçıb qurtara bilməz.
+**Hacı İbrahimxan**. Qibleyi-aləm, İbrahim xan quş da olsa iki min Rəşid atlının qabağından heç bir yana qaçıb qurtara bilməz.
 
 **Ağa Məhəmmədşah Qacar**. Allah sən deyəni eləsin. Hacı, dəxi get, rahat ol. Məni tək qoy, yatmaq vaxtı yaxınlaşır. Şam namazı qılım. (Hacı çıxır, şah canamaz gətirib istəyir açsın. Bu halda Sadıq xan daxil olur). Nə var? Niyə gəldin.
 
@@ -94,7 +94,7 @@ AğaMəhəmmədşah Qacar (qəzəbli). Yalan deyirsən, namərbut!
 
 **Abbasbəy**. Qəzanın təqdirinə çarə yoxdur. Ağa Məhəmməd şah taxta əyləşəndən İndiyədək minlərcə bizdən artıq canları yox eləyib, İndi növbət bizə düşüb.
 
-**Səfərəli**. Bəli, əlac yoxdur, sən get bu gecəni öz övrət-uşağınla keçir. Mən də tək adamam, əyləşim, razü Niyaz eləyim. Bəlkə Allah keçmiş günahları bağışlaya. Bir də, Abbas bəy, doğrusu, Qarabağı bu halda görməkdənsə ölmək yaxşıdır. Ölkə vİran, evlərdə çörək yox, anaların döşünün südü quruyub. Ac qalmış südəmər balaların mələşməsindən yer, göy titrəyir. Xan başını götürüb diyarbədiyar düşüb. Bir diqqətlə baxırsanmı, Abbas bəy, bu böyüklükdə şəhərdə necə sakitlikdir. Küçələrdə bir zinəfəs tapılmır. Ancaq, bir havada nəş arzusunda gəzən kərkəslərdən savayı bir canlı görünmür. Günorta və axşam müəzzin səsindən savayı bir səs eşidilmir?! Heç diqqətlə bir əzan səsinə qulaq veribsənmi? O, əzan səsi deyil, ciyərlər naləsidir. Bu nədəndir? Ondandır ki, xalq qorxusundan çəkilib evinə, qapıları bağlayıb, külfətini yığıb başına, qara gününə ağlayır... Abbas bəy, axır, biz qarabağlıyıq, bunu gərək bizim namusumuz götürməsin.
+**Səfərəli**. Bəli, əlac yoxdur, sən get bu gecəni öz övrət-uşağınla keçir. Mən də tək adamam, əyləşim, razü Niyaz eləyim. Bəlkə Allah keçmiş günahları bağışlaya. Bir də, Abbas bəy, doğrusu, Qarabağı bu halda görməkdənsə ölmək yaxşıdır. Ölkə viran, evlərdə çörək yox, anaların döşünün südü quruyub. Ac qalmış südəmər balaların mələşməsindən yer, göy titrəyir. Xan başını götürüb diyarbədiyar düşüb. Bir diqqətlə baxırsanmı, Abbas bəy, bu böyüklükdə şəhərdə necə sakitlikdir. Küçələrdə bir zinəfəs tapılmır. Ancaq, bir havada nəş arzusunda gəzən kərkəslərdən savayı bir canlı görünmür. Günorta və axşam müəzzin səsindən savayı bir səs eşidilmir?! Heç diqqətlə bir əzan səsinə qulaq veribsənmi? O, əzan səsi deyil, ciyərlər naləsidir. Bu nədəndir? Ondandır ki, xalq qorxusundan çəkilib evinə, qapıları bağlayıb, külfətini yığıb başına, qara gününə ağlayır... Abbas bəy, axır, biz qarabağlıyıq, bunu gərək bizim namusumuz götürməsin.
 
 **Abbasbəy**. Bilirsən, Səfərəli, nə var? Niyə biz ölürük? Qoy şah ölsün. İranda yetimlərin, dul övrətlərin fəryadı ki, çıxıb göyə! Qoy, bir nəfs ölsün, bəlkə neçə min nəfs dirilə.
 
@@ -114,4 +114,4 @@ AğaMəhəmmədşah Qacar (qəzəbli). Yalan deyirsən, namərbut!
 
 *Pərdə*
 
-*Ey evi dağılmış, İranı vİran qoydun*
+*Ey evi dağılmış, İranı viran qoydun*

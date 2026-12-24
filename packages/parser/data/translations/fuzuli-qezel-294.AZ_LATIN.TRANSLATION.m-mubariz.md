@@ -15,7 +15,7 @@ Qəlbimin dərdini mən istəmirəm yarə yazam,
 Bilirəm ki, oxumaz, gər ona səd barə yazam.
 
 Kirpiyim misli-qələm, heyrət üzündən quruyar,
-Istəsəm vəsfin edib, ruyinə nəzzarə yazam.
+İstəsəm vəsfin edib, ruyinə nəzzarə yazam.
 
 Ayağın torpağı ilə qurula ol xəti kim,
 Qəlbimin qanı ilə səfheyi-rüxsarə yazam.
@@ -24,7 +24,7 @@ Qürbət eldə çürüdüm, ol xəti-mişkin gözəlim
 Demədi namə bir ol bikəsü biyarə yazam.
 
 Həşrədək od çıxacaq daşdan, əgər qəmlərimi
-Iki sözlə daşa mən bikəsü biçarə yazam.
+İki sözlə daşa mən bikəsü biçarə yazam.
 
 Unudar qisseyi-Fərhad ilə Məcnunu cahan,
 Möhnətü dərdi-dilim gər məni-avarə yazam.

@@ -39,7 +39,7 @@ Biz ruhların fəzasına,
 Könüllərin dəryasına
 Dalıb, dalıb tapmalıyız
 Yeni inci, yeni ulduz.
-Indi saya vadilərdən
+İndi saya vadilərdən
 Külək kimi əsməliyiz.
 Yeni yollar kəsməliyiz.
 Aranızda varsa yayan,
@@ -54,7 +54,7 @@ Bayağı söz oxumayın!
 Alçaq qumaş toxumayın! –
 Deyib qoca aşıq oturdu. Sıradan ilk dəfə orta yaşlı biri çıxdı. Üzünü məclisə tutub dedi:
 – Mənim nəğməm alnımızın qırışlarından tər kimi sızar, həyat bağçamızın arxlarından sərin sular kimi axar, sərhədsiz,
-azad torpaqlarımızda azad əməyin nəğməsini oxumaq mənə nəsib oldu. Bu bizim əzəliyyət və ədəbiyyət mahnımızdır. Insanıinsan mərtəbəsinə çıxaran da odur. Vaxtilə göz yaşlarımızı andıran sular, dərdimiz kimi qat-qat torpaqlar artıq öz əlimizdədir.Atalarımız becərdikləri bağçalara hasar söküklərindən həsrətlə baxardılar. İndi bu bağçaların bağbanı da, sahibi də bizik. Hər kəs öz əmək baharından istədiyi feyzi aparsın. Bizdə ancaq işləməyən dişləməz! Xoşdur təzə bir çiçəkdən gülab çəkər kimi dirilikdən kam almaq! Arzularımızın
+azad torpaqlarımızda azad əməyin nəğməsini oxumaq mənə nəsib oldu. Bu bizim əzəliyyət və ədəbiyyət mahnımızdır. İnsanıinsan mərtəbəsinə çıxaran da odur. Vaxtilə göz yaşlarımızı andıran sular, dərdimiz kimi qat-qat torpaqlar artıq öz əlimizdədir.Atalarımız becərdikləri bağçalara hasar söküklərindən həsrətlə baxardılar. İndi bu bağçaların bağbanı da, sahibi də bizik. Hər kəs öz əmək baharından istədiyi feyzi aparsın. Bizdə ancaq işləməyən dişləməz! Xoşdur təzə bir çiçəkdən gülab çəkər kimi dirilikdən kam almaq! Arzularımızın
 torpaqlarına gülə-gülə saçdığımız həvəs toxumlarının meyvəsini
 dadmaq ləzzətlərin ləzzətidir! Sonra sazını döşünə sıxdı, oxumağa başladı:
 Ellər, gəlin iş görəlim

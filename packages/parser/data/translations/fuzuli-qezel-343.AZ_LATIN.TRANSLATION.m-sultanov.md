@@ -18,7 +18,7 @@ Qandırmı damla-damla gözümdən axır müdam,
 Ya olmuş hər biri şərəri-atəşi dərun?
 
 Zikri-ləbinlə eyləmişəm çarə dərdimə,
-Insanı əfidən qoruyar, adətən, füsun.
+İnsanı əfidən qoruyar, adətən, füsun.
 
 Əqlim nə vaxtadək məni avara eyləsin,
 Zəncirə, istərəm ki, məni bənd edə cünun.

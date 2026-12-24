@@ -35,7 +35,7 @@ Ağabəyim ağa Fətəli şahın o qədər xoşuna getmişdi ki, ona hərəmdə 
 
 – Mən eylə yazmamışdım, yazmışdım ki, “Tehran cənnətə döndü, Yaddan çıxdı Qarabağ!”.
 
-İbrahim xan Qarabağın müqəddəratını Iran himayəsində təsəvvür etdiyi halda, Şimalda işlər tamamilə dəyişmişdi: rus ordusu bu dəfə ciddi olaraq Qafqazın istilasına başlamışdı. Sisyanov Gəncəni alıb dağıtmış, Cavad xanı öldürmüş və əhalini belə süngüdən keçirtmişdi.
+İbrahim xan Qarabağın müqəddəratını İran himayəsində təsəvvür etdiyi halda, Şimalda işlər tamamilə dəyişmişdi: rus ordusu bu dəfə ciddi olaraq Qafqazın istilasına başlamışdı. Sisyanov Gəncəni alıb dağıtmış, Cavad xanı öldürmüş və əhalini belə süngüdən keçirtmişdi.
 
 İbrahim xanı da rus himayəsinə girməyə çağırırdı. Mayor Lisaneviç Şişəyə gəlib, danışdıqdan sonra İbrahim xan Gəncənin yanındakı Quraq çayın qırağında Sisyanovla görüşüb, yapılmış müqavilə mevcibincə rus himayəsinə girdi (14 may 1805-ci il). Bu müqaviləyə görə Qarabağ xanı rus himayəsindən başqasına girməyir, qonşu dövlətlərlə rəsmi əlaqəni kəsir; Şişəyə gələcək rus qoşununa mənzil və sursat hazırlayır, ildə 8 min qızıl bac verir, Gəncə-Şişə yolunu qayırtdırır və böyük oğlundan olmuş oğlan nəvəsini Tiflisə zaval göndərir. Bunun əvəzində rus hökuməti Qarabağ xanlığına məxsus torpaqların xanda qalmasını və irsi olaraq övladlarına keçməsini təmin edir və xanlığın daxili işinə qarışmır. Xanlığı müdafiə etmək üçün də Şişə qalasına beş yüz əsgər və artilleriya göndərir.
 

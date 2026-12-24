@@ -77,7 +77,7 @@ Yarı sənin, yarı mənim etmisən,
 Fələk bizdən qan qoparır, tanrı can.
 
 Sənin qəsdin İran deyil, Turandır,
-Iran deyib oynamağın yalandır,
+İran deyib oynamağın yalandır,
 Ver geriyə, toplumunu dayandır,
 Fələk bizdən qan qoparır, tanrı can.
 
@@ -89,8 +89,8 @@ Fələk bizdən qan qoparır, tanrı can.
 
 – Bizə vuruş yaraşıqdır, vuruşaq,
 Bicləmədə, gücdə bir də yarışaq,
-Istəyisən vuruşmadan barışaq,
-Ikimiz də biz İrandan yapışaq,
+İstəyisən vuruşmadan barışaq,
+İkimiz də biz İrandan yapışaq,
 Fələk bizdən qan qoparır, tanrı can.
 
 – Bax, İrana təzə yiyə tapılıb,
@@ -99,8 +99,8 @@ Qapıları o tay bu tay çırpılıb,
 Ürəyinə iti xəncər sapılıb,
 Fələk bizdən qan qoparır, tanrı can.
 
-Iranı yox, sən Turanı güdürsən,
-Irana yox, sən Turana gedirsən,
+İranı yox, sən Turanı güdürsən,
+İrana yox, sən Turana gedirsən,
 Yağlı yalan içrə batıb, itirsən,
 Fələk bizdən qan qoparır, tanrı can.
 
@@ -122,7 +122,7 @@ Yaxalaşdı Balasqlarla Oğuzlar,
 Didişdilər boz qurdlarla quduzlar,
 Qandan doymur niyə qancıl adamlar.
 
-Ilk zərbədə Filip geri çəkildi,
+İlk zərbədə Filip geri çəkildi,
 Qan boynundan yaxasına töküldü,
 Son zərbədə onun beli büküldü,
 Bir də vurdu, dəmir döşlük söküldü,
@@ -237,7 +237,7 @@ Tus əl atdı kəhərinin yalına,
 Dalı üstə aşdı atın dalına,
 Neçə yüz min qancıl qovur bir qılınc.
 
-Iranlılar bunu gördü qıraqdan,
+İranlılar bunu gördü qıraqdan,
 Silkələnib bərk yapışdı yaraqdan,
 Vuruşdular, toz sovruldu torpaqdan,
 Neçə yüz min qancıl qovur bir qılınc.
@@ -257,7 +257,7 @@ Adam leşi burda dönüb hasara,
 Ana gəzir ölüsünü avara,
 Neçə yüz min qancıl qovur bir qılınc.
 
-Iniltilər səs deyildir, duadır,
+İniltilər səs deyildir, duadır,
 Bağırtılar dua deyil, əzadır,
 Üz-gözünü cırmaqlayan anadır,
 Neçə yüz min qancıl qovur bir qılınc.

@@ -35,7 +35,7 @@ Laninin yanında işləyən Qorki məşhur rus ədibi Korolenko ilə tanış olu
 
 Qorki o vaxt “Gözəl Fransa” sərlövhəli həcvində Fransaya müraciətlə deyir: “Böyük Fransa! Sən bir vaxt cəmi dünyanın mədəni pişivası idin; İndi sən öz qəbahətini düşünürsənmi? Sənin satqın əlin böyük bir məmləkətin hürriyyət yolunda sədd çəkdi. Əgər bu sədd bir günlük də olsa, sənin cinayətinin qədəri azalmaz. Amma sən hürriyyət yolundakı hərəkəti bir günlüyə dayandırmayıbsan. Sənin qızılın Rusiya xalqının təzədən qanının tökülməsinə səbəb olacaq. Qoy bu qan sənin həyasız və mənhus sifətinə həmişəlik bir xəcalət qızartısı olsun”.
 
-Amerikada olduğu zaman Maksim Qorki “Ana” adlı məşhur böyük hekayəni yazdı. 1906-cı ildə Italiyaya – Kapriyə gəlib orada sakin oldu. Burada Qorkinin Cenevrədə yaşamaqda olan Leninlə məktublaşması başlanır. Leninlə Qorkinin sıxı surətdə yavuqlaşmaları 1907-ci sənədə Londonda vaqe Rusiya sosial-demokratlar qurultayında oldu.
+Amerikada olduğu zaman Maksim Qorki “Ana” adlı məşhur böyük hekayəni yazdı. 1906-cı ildə İtaliyaya – Kapriyə gəlib orada sakin oldu. Burada Qorkinin Cenevrədə yaşamaqda olan Leninlə məktublaşması başlanır. Leninlə Qorkinin sıxı surətdə yavuqlaşmaları 1907-ci sənədə Londonda vaqe Rusiya sosial-demokratlar qurultayında oldu.
 
 1908-ci sənədə Qorki Kapridə rus işçilərindən təbliğatçılar yaratmaq üçün xüsusi bir məktəb açır.
 
@@ -47,11 +47,11 @@ Oktyabr inqilabında Qorki bolşeviklərlə birlikdə işləməkdən geri çəki
 
 İnqilabın axır illəri Qorkini kütlənin yaradıcılıq qabiliyyətinə inandırdı. Oktyabrın on illiyi münasibətilə yazdığı “Mənim salamım” sərlövhəli məqaləsində deyir: “Mənə belə gəlir ki, Şuralar İttifaqında insanlar zəhmətin məmləkət üçün əhəmiyyətini və onun hürriyyət və mədəniyyətə ən yaxın və ən möhkəm bir yol olmasını düşünüb işləməyə başlayırlar”. Sonra Rusiya işçisinə müraciətən deyir: “Yoldaş! Bil və inan ki, dünyada ən lazım bir vücudsan. Öz xırdaca işini görərək, sən həqiqətdə təzə bir dünya yaradırsan”.
 
-1922-ci ildə ciyər xəstəliyi şiddət etdiyindən dübarə Avropaya getməyə məcbur oldu. Hal-hazırda Italiyada olurkən vətəni ilə əlaqəni kəsmir, Şuralar İttifaqının yüzlərcə ədibləri ilə, kəndli və işçiləri ilə əlaqədədir. Şuralar İttifaqında çıxan qəzet və məcmuələrdə iştirak edir və şura həyatı ilə maraqlanmaqdadır.
+1922-ci ildə ciyər xəstəliyi şiddət etdiyindən dübarə Avropaya getməyə məcbur oldu. Hal-hazırda İtaliyada olurkən vətəni ilə əlaqəni kəsmir, Şuralar İttifaqının yüzlərcə ədibləri ilə, kəndli və işçiləri ilə əlaqədədir. Şuralar İttifaqında çıxan qəzet və məcmuələrdə iştirak edir və şura həyatı ilə maraqlanmaqdadır.
 
 Axır illərdə onun bir neçə bədii əsərləri meydana çıxıbdır: “Mənim darülfünunlarım”, “Artamonovların işi”, “Klim Samginin həyatı”, xırda hekayələri, Leninin, Tolstoyun və Krasinin bədii səciyyələri.
 
-Hali-hazırda Qorki Oktyabr inqilabı və Şuralar Ittifaqının axırıncı illəri xüsusunda bir kitab yazmağa hazırlaşır.
+Hali-hazırda Qorki Oktyabr inqilabı və Şuralar İttifaqının axırıncı illəri xüsusunda bir kitab yazmağa hazırlaşır.
 
 * * *
 
@@ -119,7 +119,7 @@ Bir neçə faktlar Qorkinin o zamanın carçısı olmasına dəlildir. Onun yaz�
 
 Qorkinin ədəbi fəaliyyəti ictimai çıxışları ilə bərabər gedirdi. Məsələn, 1901-ci sənədə, martın 4-də Peterburqda Qazan kilsəsinin qabağında tələbələr nümayişi və tələbələrin qazaqlar tərəfindən döyülmələri vaqe olur. Qorki bu vaqedən artıq dərəcədə həyəcana gəlib, ədiblər ittifaqının protestosunu imza etdi. Eyni zamanda “Jizn” məcmuəsində mart hadisəsinin təsiri altında yazılmış “Fırtına elçisi” çap olunur. Bu əsəri, həmçinin “Tərlan nəğməsi”ni bütün inqilabi Rusiya əzbərlədi.
 
-Çox vaxt, xüsusən əyalətlərdə onun “Meşşanlar” adlı əsərinin səhnələrdə oynanılması nümayişlərə səbəb olurdu. Əsərin qəhrəmanlarından birisi olan işçi Nil deyəndə ki, “hakimiyyət haqqı ancaq işçinİndir”, uca alqışlar səsi teatrı doldururdu. 1905-ci sənənin baharında Qorki Petropavlov qalasında dustaq olan vaxt “Novosti” qəzetində xarici məmləkətlər ədiblərinin Rusiya daxiliyyə vəzirinə protestləri dərc olunmuşdu. Bu protestdə ədiblər bir dillə deyirdilər: “Cəmi məmləkətlər bir səslə qışqırırlar: “Maksim Qorkiyə azadəlik! Onu öz işləməyinə, vətəninə və cəmi dünyaya qaytarınız! Bu xahiş bütün insaniyyətin xahişidir”. Fransa sosialist qəzeti “Humanite”, Almaniya burjuaziya qəzeti “Berliner takeblat” və sair Avropa qəzetlərində Avropanın məşhur fəalları tərəfindən protestlər çap olunmaqda idi.
+Çox vaxt, xüsusən əyalətlərdə onun “Meşşanlar” adlı əsərinin səhnələrdə oynanılması nümayişlərə səbəb olurdu. Əsərin qəhrəmanlarından birisi olan işçi Nil deyəndə ki, “hakimiyyət haqqı ancaq işçinindir”, uca alqışlar səsi teatrı doldururdu. 1905-ci sənənin baharında Qorki Petropavlov qalasında dustaq olan vaxt “Novosti” qəzetində xarici məmləkətlər ədiblərinin Rusiya daxiliyyə vəzirinə protestləri dərc olunmuşdu. Bu protestdə ədiblər bir dillə deyirdilər: “Cəmi məmləkətlər bir səslə qışqırırlar: “Maksim Qorkiyə azadəlik! Onu öz işləməyinə, vətəninə və cəmi dünyaya qaytarınız! Bu xahiş bütün insaniyyətin xahişidir”. Fransa sosialist qəzeti “Humanite”, Almaniya burjuaziya qəzeti “Berliner takeblat” və sair Avropa qəzetlərində Avropanın məşhur fəalları tərəfindən protestlər çap olunmaqda idi.
 
 O anda Maksim Qorkinin təəllüğü tamam dünyaya idi.
 
@@ -133,7 +133,7 @@ Romanın əsası Sormov işçilərinin həyatı, Nijni-Novqorod sosialdemokrat t
 
 Bu dövrdə Maksim Qorki bir neçə böyük əsər meydana atdı: “Okurov qəsəbəsi”, “Matvey Kojemyakin” və “Tövbə”. Bu əsərlərin İkisində qazaqların qaranlıq və naümid həyatını təsvir edir. Üçüncü əsərində o vaxtın ziyalıları arasında mütədavil olan “Allah axtarmaq” məsələsindən bəhs edir. Bu kitaba marksizm tənqidi, mənfi bir nəzərlə baxdı və Plexanov bu əsərin çıxmasından istifadə edərək, Allah axtaranlara möhkəm bir məzəmmət yazdı.
 
-Gördüyümüz kim, Rusiyada 1905-ci ildən sonra şiddətlənən irtica Maksim Qorkinin bədii yaradıcılığının bir qədər soyumasına səbəb oldu. Bununla belə, Qorki öz inqilabçılığında və bolşevikliyində baqi qaldı və necə ki, yuxarıda söylədik, Italiyada, Rusiyaya mübaliqlər yaratmaq üçün xüsusi marksizm məktəbi açdı. Valonov həbsini, hətta ölümü belə gözünün qabağına alaraq çox çətinliklə Rusiyadan 20 nəfər işçi nümayəndəsini çıxardıb, o məktəbə apardı. Məktəbdə Qorkidən əlavə Lunaçarski, Lyadov və sairləri dərs verirdilər.
+Gördüyümüz kim, Rusiyada 1905-ci ildən sonra şiddətlənən irtica Maksim Qorkinin bədii yaradıcılığının bir qədər soyumasına səbəb oldu. Bununla belə, Qorki öz inqilabçılığında və bolşevikliyində baqi qaldı və necə ki, yuxarıda söylədik, İtaliyada, Rusiyaya mübaliqlər yaratmaq üçün xüsusi marksizm məktəbi açdı. Valonov həbsini, hətta ölümü belə gözünün qabağına alaraq çox çətinliklə Rusiyadan 20 nəfər işçi nümayəndəsini çıxardıb, o məktəbə apardı. Məktəbdə Qorkidən əlavə Lunaçarski, Lyadov və sairləri dərs verirdilər.
 
 Qorkinin yaradıcılığının ikinci dövrünü belə xarakterizə etmək olar: irtica uzandıqca, onun bədii əsərlərində inqilabi məzmunlar azalır. İctimai fəaliyyəti aktiv və inqilabilikdə baqi qalırdı. Bu da cahangirlik müharibəsində aydın göründü. Bu vaxt Maksim Qorki “Letopis” namında bir beynəlmiləl məcmuə verməyə başladı. Bu məcmuə tamam irticaçı burjuaziyanın ədavətini onun üzərinə gücləndirdi.
 
@@ -143,4 +143,4 @@ Qorkinin üçüncü dövr fəaliyyəti haqqında danışıq bambaşqadır. İki 
 
 Maksim Qorki bizim hal-hazırda keçirdiyimiz həyatı öz bədii əsərlərində təsvir etməyibsə də, demək olmaz ki, o, Şuralar İttifaqının həyatı ilə maraqlanmayıb, ondan geri çəkilir. Biləks Şuralar ölkəsinin həyatı və inkişafı onun diqqətini günü-gündən artıq cəlb etməsinə dəlil çoxdur. Hər gün qəzetlərdə Qorkinin komsomollar, Qızıl Ordu, işçi müxbirləri və camaat fəalları ilə məktublaşması yazılır. Bu yaxın zamanda “Put rabselkora” məcmuəsində onun işçi müxbiri Sopelova yazdığı məktubu dərc olunmuşdu. Sopelov Qorkidən xəbər alır: “Nədən çox yazmalıdır? – yaxşılıqdan ya pislikdən?” Qorki yaxşılıqdan yazmağı pislikdən yazmaqdan yaxşı görüb deyir: “Biz pisliklərimizi çox yaxşı göstəririk və özümüzü də birəhmanə tənqid edirik”.
 
-Qorki Şuralar Ittifaqına gəlir. Milyonlarla gözlər onun yolundadır. Milyonlarla ağızlardan “xoş gəlibsən” sədası ucalacaq və böyük ədib hörmətlərlə qarşılanacaqdır.
+Qorki Şuralar İttifaqına gəlir. Milyonlarla gözlər onun yolundadır. Milyonlarla ağızlardan “xoş gəlibsən” sədası ucalacaq və böyük ədib hörmətlərlə qarşılanacaqdır.

@@ -16,7 +16,7 @@ Keçmişə bir salıb nəzər ibrət edək, əkinçilər.
 
 Gör necə möhtac olmuşuq qəndə, çaya, qumaşa biz,
 Il boyu həsrətik ətə, qayğanaq ilə aşa biz,
-Indi qənaət eylərik şor – pendirə, lavaşa biz.
+İndi qənaət eylərik şor – pendirə, lavaşa biz.
 Gəl danışaq bu barədə, söhbət edək, əkinçilər.
 
 Arvad – uşaq naxoşlayır, evdə yatır, fəğan edir,

@@ -121,7 +121,7 @@ gizlidən-gizliyə siyasi fəaliyyət də icra olunurdu. Çarlıq əleyhində gi
 sindikada katiblik vəzifəsini yapardı. Bir gün o, Kobranın bizimlə görüŞmək
 istədiyini xəbər verdi.*
 Bakı civarında olan Balaxanı petrol ocaqları məhəllərində bir fabrikanın
-iŞçilərinə məxsus evlərdən birində çox bəsit bir otaqda qarŞımıza zəif, üzgün və * Məlum olduğu üzrə “Koba” Iosif Vissarionoviç CuqaŞvilinin ilk istifadə etdiyi uydurma addır.
+iŞçilərinə məxsus evlərdən birində çox bəsit bir otaqda qarŞımıza zəif, üzgün və * Məlum olduğu üzrə “Koba” İosif Vissarionoviç CuqaŞvilinin ilk istifadə etdiyi uydurma addır.
 Qafqazda ikən bu adı götürmüŞdü; Stalin adını isə sonra, Rusiya daxilində çalıŞmağa baŞlarkən qəbul
 etmiŞdi. Yenə məlum olduğu üzrə “Koba” bir güclü romanından alınmıŞ çarlığa qarŞı mücadilə edən bir
 çete qəhrəmanının adıdır.
@@ -139,7 +139,7 @@ tərəfdarları ona görə bu sistemi kökündən yıxmalıdırlar. Millətləri
 xalqları zülm və istibdadı altında tutan çarlıq bu sistemə əsaslanmıŞdır. Çarlığın
 kökünü tamamilə kəsmək üçün bu mülkiyyət sistemi yıxılmalıdır. Belə dərin bir
 inqilaba ancaq mülkiyyətlə bağlı olmayan proletariat sinfi hazır olar. Çünki o heç
-bir Şeyə malik deyildir, onun malı ancaq iki əli ilə bir baŞıdır. Inqilab mövzusunda
+bir Şeyə malik deyildir, onun malı ancaq iki əli ilə bir baŞıdır. İnqilab mövzusunda
 yalnız proletariatın səmimiyyətinə inanmaq mümkündür. Marksistlərin məŞhur
 seçilmiŞ sinif nəzəriyyəsinə uydurulan bu formulu Stalin bir də praktikada
 rastladığı bariz bir misalla təsvir etdi. Mən, dedi, bir qrup iŞçilərlə konspirasiya
@@ -150,7 +150,7 @@ bir neçə dəfə qarŞılaŞsaq da, o adamı aramızda görmədim. Bir gün mar
 nə oldu bu yoldaŞ, dedim, niyə gəlmir, deyə soruŞdum. IŞçilər:
 - Koba yoldaŞ, siz bu adama etibar yoxdur, dediniz ha!.. Biz də onu dərhal
 təmizliyə verdik!.. dedilər.
-Ilk tanıŞ olduğu bizlərə “proletariat sədaqəti” haqqında anlatdığı bu
+İlk tanıŞ olduğu bizlərə “proletariat sədaqəti” haqqında anlatdığı bu
 əhvalatdan çıxarılacaq nəticə aydındır.
 
 **Kobanın Vışinskiyə bir təbliği**
@@ -225,13 +225,13 @@ bulunan bu quldur dəstələri arasında bolŞevik partiyası hesabına çalıŞ
 dəstənin də mövcudiyyətindən bəhs olunurdu. Bu çetenin baŞında isə Erivan
 meydanının qəhrəmanı (bu hadisə məŞhurdur) Şəxsən Kobanın bulunduğu sonradan
 öyrənilmiŞdi.
-Sonraları, Istanbulda eŞitdiyim bir rəvayəti bu söylədiklərimlə ilgili
+Sonraları, İstanbulda eŞitdiyim bir rəvayəti bu söylədiklərimlə ilgili
 olduğundan burada zikr edim:
 Sözü keçən dövrdə polisin acizliyini görən bəzi firmalar təhlükəsizliyini
 verdikləri dolğunca maaŞ müqabilində Bakının “qoçu” deyə məŞhur olan
 qoçaqlarına əmanət etmiŞdilər. O cümlədən məŞhur petrol Şirkəti Nobel bu
 məqsədlə H.M.-yev deyilən birisilə bağlaŞmıŞdı. Bu zat 1927-28-ci illərdə
-emiqrant ikən Istanbulda bir çoxlarına Bakıya aid xatirələri arasında Şayani-diqqət
+emiqrant ikən İstanbulda bir çoxlarına Bakıya aid xatirələri arasında Şayani-diqqət
 bir hekayə danıŞmıŞdı:
 BolŞevik partiyasının təhdid qolundan adı keçən firmanın neft alan Şöbəsinə
 bir məktub gəlir. Məktub 50 000 rublənin müəyyən gün və saatda gələcək
@@ -263,12 +263,12 @@ dedi.
 Nəticədə: “Necə olur-olsun, gəliri aramızda börüŞdürərik” təklifində
 bulundu.
 O dövrdə bu kimi kombinasiyalar adi iŞlərdəndi. Bunun heyrət ediləcək bir
-tərəfi yoxdu. Idarədəki yoldaŞlarla görüŞdüm. Hamısı çarlıq əleyhdarı adamlar
+tərəfi yoxdu. İdarədəki yoldaŞlarla görüŞdüm. Hamısı çarlıq əleyhdarı adamlar
 olduğundan təklifi iyi qarŞıladılar. Hərəkətə keçildi. Bağ gəzintisi baŞlandı.
 Bakının məŞhur vali bağçasında tərtib olunan bu bağ gəzintisi üç gün davam
 edəcəkdi. Gəzintinin ilk günü baŞarılı oldu. YaxŞı gəlir əldə edildi. Bu temp ilə
 davam edəcək olursa, gəzintinin tam bir gəlir verəcəyi hər dürlü Şübhənin xaricində
-idi. Ikinci gün də gəzinti eyni temp ilə davam etdi.
+idi. İkinci gün də gəzinti eyni temp ilə davam etdi.
 Bu arada Şərikimiz maliyyə komisyonu üzvlərindən Serebryakov mənə
 müraciət edir: “Kobanı tanıyırsan, onu Bayıl həbsxanasından (Bakının Bayıl burnu
 deyilən xəlicində üç tərəfi su olan bir həbsxana qalası ki, bir zaman mən də bunun
@@ -298,6 +298,6 @@ IŞin arxası var: Soyğunçuların bizzat bolŞeviklər partiyasına mənsub
 terroristlər olduğu qüvvətlə söylənilir.
 Lenin iŞ baŞına gəlincə çarlığın millətlərarası bütün borclarını ləğv etmiŞ
 ikən, 1903-cü ildə Rusiya Sosial-Demokrat Partiyasının konqresini finansə etmək
-üçün yapılan borcu dərhal ödəmiŞ, “Inqilab öz borcunu ödəyər!” deyə
+üçün yapılan borcu dərhal ödəmiŞ, “İnqilab öz borcunu ödəyər!” deyə
 lovğalanmıŞdı.
 Ya bizim 200 rublə...

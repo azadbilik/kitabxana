@@ -48,7 +48,7 @@ Dayanıb o giley heykəli kimi.
 Yıxılıb üstünə mən dəli kimi
 Ağlayam gərək...
 O tənha məzarı torpaqdan üzüb
-Ovcumun içİndə saxlayanı gərək.
+Ovcumun içində saxlayanı gərək.
 Şöhrətin üstünə yüyürdükcə mən
 İstəklər, arzular köçür könlümdən.
 Sevgi dumanına büründükcə mən

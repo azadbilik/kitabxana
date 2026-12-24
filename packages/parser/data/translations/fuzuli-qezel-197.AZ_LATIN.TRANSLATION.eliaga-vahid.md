@@ -20,7 +20,7 @@ Yatmamaq dərdi sənə məndən də çox eylər əsər.
 Qamətindən çəkmərəm, ey şəm, mən bir ləhzə göz,
 Odlu millər dideyi-giryanıma çəksən əgər.
 
-Intizarın çəkmişəm bir ömr, ta kim, bilmişəm,
+İntizarın çəkmişəm bir ömr, ta kim, bilmişəm,
 Əhli-eşqə mehri-ruyin bir zaman xəncər çəkər.
 
 Mən yaxamdan da qabaq yüz parə qıllam sinəmi,

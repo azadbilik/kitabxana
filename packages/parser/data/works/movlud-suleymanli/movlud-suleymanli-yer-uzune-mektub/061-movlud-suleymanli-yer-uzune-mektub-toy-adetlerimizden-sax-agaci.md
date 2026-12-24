@@ -65,7 +65,7 @@ b) Qızı ata evindən qızın qadın qohumları ağlaya-ağlaya yola salarlar.
 
 Kazaklarda qonşu oğlanlar bizdə olduğu kimi yolu kəsib bəy evindən “Torpaq basdı” istəyərlər. Bəyin boynuna salınmış yazmanı-şərfi oğurlamağa çalışarlar. Kürəkən yazmanı verməmək üçün pul-para xərcləyir....
 
-Bəy evinə çatanda qızı xalça üzərində aparırlar, çünki qızın ayağı ilk qədəmində bəy evinin həyətinə dəyməməlidir. Icəridə yanan bir ocağla üz-üzə qoyurlar, bu da Çin Türküstan türklərinə görə qızın ruh pərisinin oğlanın ruh pərisiylə tanışlığı üçündür.
+Bəy evinə çatanda qızı xalça üzərində aparırlar, çünki qızın ayağı ilk qədəmində bəy evinin həyətinə dəyməməlidir. İcəridə yanan bir ocağla üz-üzə qoyurlar, bu da Çin Türküstan türklərinə görə qızın ruh pərisinin oğlanın ruh pərisiylə tanışlığı üçündür.
 
 c) İndiyə qədər bir-birini görməmiş olan bu iki pəri birdən-birə sevişməzlər. Ona görə də qaynanayla qaynata azı üç gün gəlini görməməlidir ki, bu iki gəncin könül pəriləri isnişə bilsinlər.
 

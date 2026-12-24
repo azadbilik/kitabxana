@@ -37,7 +37,7 @@ O biri tərəfdən balaca kişi ilə İbrahim «Eyvayhay»ın evinə gedib çatd
 
 Günlərin birində İbrahimin anası yenə də aş bişirmişdi. Qazanı ocağın üstündən götürüb yerə qoyan kimi, İbrahim yadına düşdü, gözləri doldu və ərinə dedi: Apardın, balamı itirdin. İndi onu-bunu bilmirəm, dur ayağa, get, haradan olur olsun, tap, gətir, ürəyim onun üçün bir tikə olub.
 
-Kişİ durub çeşmənin yanına getdi, dedi: Eyvayhay!
+Kişi durub çeşmənin yanına getdi, dedi: Eyvayhay!
 Çeşmənin suyu tərpəndi, «Eyvayhay» sudan çıxdı. Kişi dedi: İbrahimin nənəsinin ürəyi uşağı üçün bir tikə olubdur. Burax, üç-dörd gün gəlsin evə, təzədən qaytararam.
 
 «Eyvayhay» getdi, İbrahimi gətirib, atasının əlinə tapşırdı. Dedi: Dörd gün başa çatan kimi qaytararsan.
@@ -69,14 +69,14 @@ Gəlib evə çatdılar. Neçə gün keçdi. Bir gün İbrahim atasına dedi: Də
 Kişi xoruzu bazara aparıb satdı, ayağının ipini də evə gətirdi. Evə gələn kimi İbrahimi evdə gördü.
 
 Sabah İbrahim dedi: Dədə, bu gün mən bir at olaram, yenə də atı aparıb satarsan. Amma noxtasını satmazsan, özünlə evə gətirərsən.
-Kişİ atı aparıb bazarda satdı, noxtasını da özüylə evə gətirdi. İbrahim yenə də evdə idi.
+Kişi atı aparıb bazarda satdı, noxtasını da özüylə evə gətirdi. İbrahim yenə də evdə idi.
 O biri gün İbrahim qoç şəklinə düşdü, atasına dedi: Dədə, məni apar sat, amma boynumun ipini satma, nə qədər pul versələr də, satmayasan ha!..
-Kişİ qoçu bazara apardı.
+Kişi qoçu bazara apardı.
 Bir tərəfdən də «Eyvayhay» neçə gün gözlədi, gördü İbrahim qayıtmadı, durbinlə baxdı, gördü İbrahim qoç şəklinə düşüb, atası onu satır. Tez özünü bazar başına çatdırdı, kişiyə dedi: Qoçu neçəyə verirsən?
-Kişİ dedi: Yüz tümənə.
-«Eyvayhay» yüz tümən sayıb verdi, qoçun ipindən tutub, aparmaq istədi. Kişİ dedi: Boynunun ipini satmıram.
+Kişi dedi: Yüz tümənə.
+«Eyvayhay» yüz tümən sayıb verdi, qoçun ipindən tutub, aparmaq istədi. Kişi dedi: Boynunun ipini satmıram.
 «Eyvayhay» dedi: Axı, mən ki, qoçu belə apara bilmərəm.
-Kişİ dedi: Özün bilərsən, ipi satlıq deyil.
+Kişi dedi: Özün bilərsən, ipi satlıq deyil.
 «Eyvayhay» yüz tümən də verib, dedi: Bir ipin qiyməti necədir ki, bu yüz tümən də ipin pulu.
 Onların başına toplaşmış adamlar da dedilər: Kişi doğru deyir. Qoçu ki, ipsiz apara bilməz. Biçarə bir tikə kəndirə yüz tümən pul verir, sən hələ naz da eləyirsən?
 Oyan-buyandan o qədər dinib danışdılar ki, kişinin başını apardılar. Axırda məcbur olub, ipi də satdı, kor-peşman evə qayıtdı, gördü İbrahim yoxdur.

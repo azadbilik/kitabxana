@@ -17,14 +17,14 @@ Deyirlər, qoynunda yabançı əl var!
 Baxıb üfüqlərə, uzaq yollara
 Ağıyormuş mavi gözlər, axşamlar!
 
-Ah, ey solğun yüzlü, dalğın Istanbul!
-Mavi gözləri, ipok bayğın Istanbul!
+Ah, ey solğun yüzlü, dalğın İstanbul!
+Mavi gözləri, ipok bayğın İstanbul!
 Bənim sevdiyim qız dünya gözəli,
 Ona bu dünyada eş yaranmamış!
 
 Deyirlər, könliinü fələk pozalı
 Sürməli telləri heç daranmamış!
-Ah, ey solğun yüzlü, dalğın Istanbul!
+Ah, ey solğun yüzlü, dalğın İstanbul!
 Mavi gözləri, ipək bayğın İstanbul!
 
 Qırıq dala qonmuş dün yavru bir quş,
@@ -40,7 +40,7 @@ Baxıyorkən qırıb rübab telinə!
 Uçuyorkən şerin sevdasında,
 Bir yılan sarılmış incə belinə!
 Ah, ey solğun yüzlü, dalğın İstanbul!
-Mavi gözləri, ipək bayğın Istanbul!
+Mavi gözləri, ipək bayğın İstanbul!
 
 Ey yolum üstündə yüksələn dağlar,
 Gizli sevda üçün çırpınan dəniz!
@@ -61,6 +61,6 @@ Yarəb, bilməzm idin qəlbimi sən də,
 Ki, qırdın sazım canlı telini?!
 Doğuyorkən yeni bir ümid bəndə,
 Neyçün məyus etdin Turan elini?!
-Ah, ey solğun yüzlü, dalğın Istanbul!
-Mavi gözləri, ipək bayğın Istanbul!
+Ah, ey solğun yüzlü, dalğın İstanbul!
+Mavi gözləri, ipək bayğın İstanbul!
 -Gəncə, 1919, 19 mart*

@@ -19,7 +19,7 @@ Ağıl başda deyil, ruh da bədəndə,
 Xəstə düşüb qürbət eldə yatıram.
 
 Həm Əliyəm, həm Vəliyəm, həm dəli,
-Işlərim ah – vayla getmir irəli.
+İşlərim ah – vayla getmir irəli.
 Vətəndi könlümün şeyrü, qəzəli,
 Aç mədahın, nə istəsən satıram.
 

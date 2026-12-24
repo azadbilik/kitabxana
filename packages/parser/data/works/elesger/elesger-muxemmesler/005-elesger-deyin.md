@@ -16,7 +16,7 @@ Yazmışam dastana, – deyin!
 Afərin, şəyirdlərim,
 Gedəndə hər yana deyin!
 Eşidib Göyçə mahalı,
-Külli-Irəvana deyin!
+Külli-İrəvana deyin!
 Addayın Şahtaxtından,
 Təbrizə, Tehrana deyin!
 Üz tutun Alosmana,
@@ -39,7 +39,7 @@ Soruşsalar: “Əcəm oğlu,
 Emin, Allah, paşa əfəndim,
 Get Gəncəbasana, – deyin!
 
-Gülüstani-Irəmə bənzər
+Gülüstani-İrəmə bənzər
 Yaylağının hər büsatı;
 Yönü qibləyə çeşmənin,
 Car olur abi-həyatı.
@@ -48,7 +48,7 @@ Naxış vurubdu xəyyatı.
 Samuğun, Qarasaqqalın
 Gəlibdi hər meyvəcatı;
 Evinin ətri-ənbəri
-Bənzər Irizvana, – deyin!
+Bənzər İrizvana, – deyin!
 
 Sərim qurbandı sərinə,
 Ay atanın nər balası;
@@ -111,7 +111,7 @@ Bezənhabezən yeridi;
 Verməyə düzən yeridi.
 Dəli Alı əl belində,
 Çiynində süzən yeridi.
-Ismayıl Mələk əl-mövt tək,
+İsmayıl Mələk əl-mövt tək,
 Candan can üzən yeridi;
 Dedi: “Brat, bajolüstə,
 Gəlməsin oğlana, – deyin!”

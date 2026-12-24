@@ -152,7 +152,7 @@ Yəqin ki, büt kimi fəğfur huşini itirər.
 Fələk üqabını şəhbazi-hökmün izlərkən,
 Üqab sanki açar sərçə seydinə şəhpər.
 
-Iki cəhanı xuda nüktə tək edib pamal,
+İki cəhanı xuda nüktə tək edib pamal,
 Adınla başladı ruzi-əzəldə çün dəftər.
 
 Adın gələndə düşər qorxu düşmənin canına,
@@ -162,7 +162,7 @@ Dəlilə hacəti yoxdur iki şeyin, çünki
 Dəlili onların afaqə bəllidir yeksər.
 
 Biri günəşdir, edər qərq aləmi nurə,
-Ikinci – silsilə ilə ötüb keçən illər.
+İkinci – silsilə ilə ötüb keçən illər.
 Ölüb dübarə dirilməkdə bircə mə’na var
 Ki, mehrü kinənin asarini biləydi bəşər,
 

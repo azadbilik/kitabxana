@@ -29,8 +29,8 @@ Güllü barmaq qaldıraraq,
 Xəritəyə baxmayaraq,
 – Moskvanın yanındadır.
 Əhməd deyir: – Xayır-xayır,
-Göycə gölü Italiyada...
-Içində vardır bir ada.
+Göycə gölü İtaliyada...
+İçində vardır bir ada.
 Demək bu da bilməyirdi,
 Bəbir dəxi əsnəyirdi.
 Müəllim də səslənərək,
@@ -65,7 +65,7 @@ Amma bu il tələbələr
 Uşaqlar oldu dörd dəstə.
 Kür qırağın gəzdi Sara;
 Bildi Kür axır Xəzərə.
-Güllü dəxi Iravana
+Güllü dəxi İravana
 Getmiş idi qana-qana.
 Bilirdi ki, Göycə gölü
 Nə yerdədir, bizim Güllü.

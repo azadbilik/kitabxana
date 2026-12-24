@@ -15,7 +15,7 @@ Mən bu diyarın şirin yalançılığına təəccüblənirdim. Öz balaca diyar
 
 Mənim dediyim sözlər həmin erməniyə bərk toxunmuşdu. O, tənəli tərzdə dedi: “Əlbəttə, sən oxumuş, görmüş bir adamsan, sənə sözüm yoxdur. Amma icazə ver bu yaşlı kişi sənə bir neçə söz desin: “Bəlkə də xristianlıq başqa ölkələrdə iki min il bundan qabaq yaranıb. Lakin Xristos işığını biz Qarabağlılara başqalarından üç min il qabaq göstərib. Beş dəqiqə sonra həmin adam, gözünü qırpmadan, mənə fransız generalı Muratın Şuşa ermənisi olduğunu söyləməyə başladı. Guyə o, Qarabağ adının şərəfini fransada yaymaq üçün uşaq yaşlarında Şuşadan Fransaya getmişdi.
 
-Mən Şuşada yol üstü bir daş körpünün üstündən faytonla keçərkən faytonçu körpünü mənə göstərib qürurla dedi ki, “Bax, bu körpünü Makedoniyalı İsgəndərİrana gedərkən tikdirmişdir. O, orada ölməz qəhrəmanlıqlar göstərmişdi”.
+Mən Şuşada yol üstü bir daş körpünün üstündən faytonla keçərkən faytonçu körpünü mənə göstərib qürurla dedi ki, “Bax, bu körpünü Makedoniyalı İsgəndərirana gedərkən tikdirmişdir. O, orada ölməz qəhrəmanlıqlar göstərmişdi”.
 
 Halbuki körpünün aşağı hissəsindəki daşın üstündə körpünün tikilmə ilinin tarixi “1897” il göstərilmişdi. Faytonçunun sözlərinin doğru olmadığını ona işarə edib həmin yazını ona göstərdim. O, da özünü o yerə qoymayıb cavab verdi: “Eh, ağa, ruslar bizim zəfərlərimizi qısqandıqları üçün o tarixi sonradan oraya həkk etmişlər”.
 

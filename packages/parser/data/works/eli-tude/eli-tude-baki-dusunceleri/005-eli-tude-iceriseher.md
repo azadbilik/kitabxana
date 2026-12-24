@@ -32,7 +32,7 @@ Hasarlar dalından baxmışdır çölə
 İçərişəhər.
 
 O alçaq daxmalar dözmüş tufana,
-Uca qəhrəmanlar vermİŞ cahana...
+Uca qəhrəmanlar vermiş cahana...
 Əlvan naxış salmış neçə dastana
 İçərişəhər.
 

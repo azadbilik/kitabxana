@@ -28,7 +28,7 @@ Orda ki, sənin kimi papasların dizinə
 Yüzlərlə bakirələr göz yaşları tökürlər.
 Müqəddəs mehrabların qan çilənmiş üzünə,
 Allahların naminə qızlar dizə çökürlər.
-Orda ki, bir zamanlar Allahın oğlu Isa
+Orda ki, bir zamanlar Allahın oğlu İsa
 "Müqəddəs" Məryəmlərin çəkərdi keşiyini.
 Papasların belindən gələn o bir çocuqlar
 Göz açınca çöllərdə görərdi beşiyini.

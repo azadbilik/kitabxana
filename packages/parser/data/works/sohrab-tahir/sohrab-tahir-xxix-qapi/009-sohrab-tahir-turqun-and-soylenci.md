@@ -140,13 +140,13 @@ Hamı gedir, qalır təkcə dolanış.
 O Mineli Atrapatan edəcək,
 Parsdiyarın Alpisliyi bitəcək,
 Yüz illiklər, minilliklər ötəcək,
-Inam getsə tanrılar da gedəcək,
+İnam getsə tanrılar da gedəcək,
 Sevgi itsə onda bəşər itəcək,
 Hər şey ölüb sonluğuna yetəcək,
 Sonra hər şey yeni üzdə bitəcək,
 Hamı gedir, qalır təkcə dolanış.
 
 Yerdə təkcə Turan, İran qalacaq,
-Ikisi də doğma qardaş olacaq,
+İkisi də doğma qardaş olacaq,
 Hormuz yenə böyük tanrı olacaq,
 Hamı gedir, qalır təkcə dolanış.

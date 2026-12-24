@@ -534,7 +534,7 @@ Burda sən zevq içində məst-xumar,
 Gurluyor hər tərəfdə, baq, toplar.
 Var ikən əldə qaçmaq imkanı,
 Savuşur həp hökumət ərkanı.
-Iştə fürsət!.. Nə varsa topla da qaç!
+İştə fürsət!.. Nə varsa topla da qaç!
 Qafil olsan qalırsın ac-yalavac.
 Yarın artıq öyündüyün sərvət,
 Sana yalnız qazandırır lə’nət.

@@ -256,7 +256,7 @@ Musa (tabançayı əlində sallayaraq). Dedim ya, gedəmiyəcəksiniz.
 
 Əşrəf . Musa! Aqlını başına topla, yoqsa...
 
-Mu s a . Ya! Yoqsa... (Istehzalı qəhqəhələr ilə gülər.)
+Mu s a . Ya! Yoqsa... (İstehzalı qəhqəhələr ilə gülər.)
 
 Əşrəf (əlini sür’ətlə cibinə soqaraq təhdidamiz). Musa!
 

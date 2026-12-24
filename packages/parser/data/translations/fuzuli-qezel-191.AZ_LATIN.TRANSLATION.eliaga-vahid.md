@@ -24,7 +24,7 @@ Eşq öz nurunu ancaq ürəyi pakə salar.
 Atəşi gizlədən aşiq onu xaşakə salar.
 
 Zəfimə etmə əcəb, varlığım aləmdə mənim
-Ixtilaf əhli-dilü sahibi-idrakə salar.
+İxtilaf əhli-dilü sahibi-idrakə salar.
 
 Ağlamaqdan mənə naseh verə bilməz təskin,
 Məgər o xaki-rəhin dideyi-nəmnakə salar.

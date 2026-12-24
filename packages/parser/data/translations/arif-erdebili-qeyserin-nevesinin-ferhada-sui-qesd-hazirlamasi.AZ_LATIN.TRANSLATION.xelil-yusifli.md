@@ -14,10 +14,10 @@ Bir nəfər var imiş qeysər nəslindən.
 Əsli Rum hakimi qeysərə bağlı,
 Qəlbinin əlindən o yerə bağlı!
 O bir cavan idi xoş günə həsrət,
-ÇəkmİŞ daş yonmaqda əzab-əziyyət.
+Çəkmiş daş yonmaqda əzab-əziyyət.
 Bir şagird olmuşdu o da ustada,
 Ad-san qazanmışdı Fərhad tək o da.
-Zəhmətlər çəkmİŞdi Gülüstan üçün,
+Zəhmətlər çəkmişdi Gülüstan üçün,
 Üzünü görməmiş doyunca bir gün.
 Ta Fərhad o şuxu aldı aradan,
 Fərhaddan bu işdə incidi yaman.

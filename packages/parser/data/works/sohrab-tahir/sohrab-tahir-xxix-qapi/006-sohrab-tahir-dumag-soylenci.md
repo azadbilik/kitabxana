@@ -107,7 +107,7 @@ Hər kəs gərək öz tayıla görüşə.
 Deyir: – Uryer tanrıların yeridir,
 Ordakılar sanki yarı diridir,
 Göydəkindən ora bir az bəridir,
-Işsizlikdir, adamları əridir,
+İşsizlikdir, adamları əridir,
 Hər kəs gərək öz tayıla görüşə.
 
 ***

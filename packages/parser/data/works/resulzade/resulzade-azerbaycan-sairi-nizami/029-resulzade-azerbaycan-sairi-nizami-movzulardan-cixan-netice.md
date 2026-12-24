@@ -57,7 +57,7 @@ Ruhən bu dərəcədə türk olan şairin, zamanındakı danışıq dili, şübh
 
 Mahmud Kaşğarinin “Divan-u luğat-it-türk”ündə bir kişi adı olan Toğrulun, həm də “min qaz öldürüb, bir dənəsini yeyən yırtıcı bir quş” demək olduğunu gördükdə, yalnız quş ilə sultan adları arasındakı cinasın mənasını deyil, eyni zamanda, ustadın türk dilinə nə dərəcədə vaqif olduğunu da öyrənirik. Nizami, türk olmaları bəlli olan tanrılardan bir süvariyə, xüsusi isim olaraq, Qarınca adını verir. Bu isim farsca qarşılığı olan “mur” sözü ilə bir cinas da yaradır.
 
-Iki dil arasınakı özünəməxsusluğa əsaslanan sənətindəki bu incəliklərə nəzər saldıqda, farsca yazan Nizaminin, türkcə danışdığını iddia edənlər heç də fantaziyaya uymuş sayıla bilməzlər.
+İki dil arasınakı özünəməxsusluğa əsaslanan sənətindəki bu incəliklərə nəzər saldıqda, farsca yazan Nizaminin, türkcə danışdığını iddia edənlər heç də fantaziyaya uymuş sayıla bilməzlər.
 
 Məqsədimiz təhlil edilmiş mövzulardan bir nəticə çıxarmaq idi; birdən özümüzü çəkilmə halında olan böyük sənət ümmanının məna sədəfləri ilə dolu dərinliklərinə dalmış gördük. Bu məna inciləri ilə dolu sənət sədəflərindən seçə bildiklərimizi toplayaraq, bir an əvvəl, özümüzü nəticə sahilinə atmağı lazım bildik; yoxsa mənimsənilməsi mümkün olmayan bu coşğun ümman, yeni qabarma dalğaları ilə bizi də, seçdiyimiz “nəticə sədəfləri”ni də alıb aparardı.
 

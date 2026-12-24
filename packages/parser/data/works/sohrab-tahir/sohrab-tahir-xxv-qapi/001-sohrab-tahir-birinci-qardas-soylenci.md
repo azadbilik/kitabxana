@@ -211,7 +211,7 @@ Gün altında qum çölündən ötdülər
 Ağ dəvələr axşamacan yortdular
 At, eşşəyi dalarınca dartdılar,
 Gecələri gündüzlərə qatdılar,
-Iki gunə satal yerə çatdılar,
+İki gunə satal yerə çatdılar,
 Tutuq oldun günün, üzün qaradır,
 
 Biri gəldi Eldəbiri dindirdi,
@@ -378,7 +378,7 @@ Düşüncə də, üz də, başda dəyişir.
 Bu görüşlə çox sevindi Nileli,
 Nil elliylə bağlaş oldu Minelli,
 Ağuş, Sara yaxın oldu, sevimli,
-Ikisi də gözəl, parlaq geyimli,
+İkisi də gözəl, parlaq geyimli,
 Şah olanda göz də, qaş da dəyişir.
 Düşüncə də, üz də, baş da dəyişir.
 

@@ -14,7 +14,7 @@ status: PUBLISHED
 Dərdini sinəmdə könlüm eylə bil can bəsləyir,
 Ol səbəbdəndir onu zövq ilə hər an bəsləyir.
 
-Indi məlum oldu ki, ancaq şikayət qılmağa
+İndi məlum oldu ki, ancaq şikayət qılmağa
 Bu sümükləri həmişə cismi-üryan bəsləyir.
 
 Lalə rəngli göz yaşım öz çeşmimin məhsuludur,

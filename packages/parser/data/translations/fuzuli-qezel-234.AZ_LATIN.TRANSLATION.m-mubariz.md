@@ -20,7 +20,7 @@ Yol taparsan, ola gər bəxt həvadar sənə.
 Göz yaşı boğdu bizi, ey dayanan sahildə,
 Bizi qurtar ki, desin xəlq xilaskar sənə.
 
-Istəyirsən yetəsən məqsədə, keç başdan sən,
+İstəyirsən yetəsən məqsədə, keç başdan sən,
 Yoxsa sevdalı başından yetər azar sənə.
 
 Eşqdən hasilimiz göz yaşı olmuş, aşiq,

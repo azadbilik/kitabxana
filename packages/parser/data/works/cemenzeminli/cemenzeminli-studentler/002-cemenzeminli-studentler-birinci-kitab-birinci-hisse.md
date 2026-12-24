@@ -247,7 +247,7 @@ Qonşu otaqdan ev xanımının səsi gəlirdi: qulluqçuya sifariş verməkdə i
 
 – Babiliklə əsla tanış deyiləm. Amma onların tarixini oxumaq lazımdır.
 
-Rüstəmbəy müxtəsərcə olaraq babilik və bəhailik barəsində Əliyə məlumat verdi. Iranın məzhəb mənbəyi olmağından bəhs etdi. Cəfəri təriqətlərdən danışdı.
+Rüstəmbəy müxtəsərcə olaraq babilik və bəhailik barəsində Əliyə məlumat verdi. İranın məzhəb mənbəyi olmağından bəhs etdi. Cəfəri təriqətlərdən danışdı.
 
 Əli Rüstəmbəyin sözlərini diqqətlə dinləyirdi. Arabir sual verir və öz rəyini bildirmək fürsətini də əldən qaçırmırdı. Birdən bəhailiyin artması barəsində soruşdu:
 
@@ -418,7 +418,7 @@ Belə-belə fikirlər Rüstəmbəyi artıqlığınca məşğul edirdi. Həllinə
 
 Rüstəmbəy bu sözləri fikrinə gətirdi. Təkrar-təkrar öz-özünə söyləndi, şərh elədi:
 
-– Möcüzə, – dedi, – yəni imtiyaz. Imtiyaz, yəni təbiət müvazinəsini pozmaq. Təbiət müvazinəsi pozulduqda əbədi qanunun sabitliyi sarsılır. Bu da ola bilməz; çünki əbədi qanunun sabitliyi Allahın ədalətinə dəlildir. Əbədi qanun qeyri-sabit olduqda Allahın ədaləti şübhə altına düşür.
+– Möcüzə, – dedi, – yəni imtiyaz. İmtiyaz, yəni təbiət müvazinəsini pozmaq. Təbiət müvazinəsi pozulduqda əbədi qanunun sabitliyi sarsılır. Bu da ola bilməz; çünki əbədi qanunun sabitliyi Allahın ədalətinə dəlildir. Əbədi qanun qeyri-sabit olduqda Allahın ədaləti şübhə altına düşür.
 
 Bu məsələni Rüstəmbəy həll olunmuş ədd edərək o birisinə keçdi.
 
@@ -446,7 +446,7 @@ Lakin iradəsi fikrinə tabe olmaqdan imtina etdi. Yeni bir qüvvə, dəhşətli
 
 – Fedya! Fedya! – deyə iztirabla ərini oyatdı. – Fedya. Naxoşlamışam, lampanı yandır. Qaranlıqdan qorxuram.
 
-Feodor Ivanoviç durdu, lampanı yandırdı:
+Feodor İvanoviç durdu, lampanı yandırdı:
 
 – Əzizim, nə olmuşdur? – dedi. – Yoxsa bu gün özünü soyuğa verdin?
 
@@ -454,13 +454,13 @@ Feodor Ivanoviç durdu, lampanı yandırdı:
 
 Sofya ərinin üzünə baxdı, gülümsündü və sonra onu qucaqlayıb başını sinəsinə söykədi.
 
-Feodor Ivanoviç arvadını bağrına basdı, başını sığalladı:
+Feodor İvanoviç arvadını bağrına basdı, başını sığalladı:
 
 – Heç zadın yoxdur, sevgilim, naz eləyirsən, – dedi.
 
 Sofya cavabında başını qaldırdı, xəstələrə məxsus bir nəzərlə ona baxdı. – Fedya, əzizim, bilsən səni necə istəyirəm.
 
-Feodor Ivanoviç arvadının sözündən məmnun bir halda, təbəssümlə:
+Feodor İvanoviç arvadının sözündən məmnun bir halda, təbəssümlə:
 
 – İnanıram, sevgilim, inanıram, – dedisə də kişi arvadının bu hərəkətini əsla başa düşmədi, bir məna da vermədi. Sofya sakit olan kimi lampanı söndürüb yuxuya getdi.
 
@@ -484,7 +484,7 @@ Rüstəmbəy də baş əydi:
 
 – Çox xoşdur, – dedi.
 
-Feodor Ivanoviç sarı və nazik bığlarını buraraq gülə-gülə:
+Feodor İvanoviç sarı və nazik bığlarını buraraq gülə-gülə:
 
 – Bu bazar axşamında necə olmuş da gəzməyə getməmişsiniz?
 
@@ -510,7 +510,7 @@ Girdi. Studenti yemək masasının kənarına dəvət etdilər. Oturdu.
 
 Masanın üstündə bir-iki kitab vardı. Sofya xanım onları yığışdırdı və ərinin üzünə baxa-baxa oturdu.
 
-Feodor Ivanoviç ağ dəsmalını çıxarıb, geniş alnını sildi, gözlərinin bulaqlarını təmizlədi və zarafatla dedi:
+Feodor İvanoviç ağ dəsmalını çıxarıb, geniş alnını sildi, gözlərinin bulaqlarını təmizlədi və zarafatla dedi:
 
 – Siz evdə oturdunuzsa, biz sinematoqrafa getdik, şəklə baxdıq.
 
@@ -530,7 +530,7 @@ Sofya xanım ciddi və təkidedici bir səslə:
 
 – Həmişə bu küçədə gəzmək adamı axırda təngə gətirər. Bir də küçədə əl-ayağa dolaşmaq bir az münasibətsiz çıxar.
 
-Feodor Ivanoviç gülə-gülə ayağa qalxdı və rişxəndedici bir sima ilə:
+Feodor İvanoviç gülə-gülə ayağa qalxdı və rişxəndedici bir sima ilə:
 
 – Rüstəmbəy, şəkil barəsində mənim zövcəmlə danışmayın; çünki o şəkil məftunudur; bilxassə komik şeyləri çox sevər. Məsələn, biri qaçır, biri qovur, ayaqları süd küpəsinə ilişir, süd dağılır, küçəni sel basır...
 
@@ -550,7 +550,7 @@ Feodor İvanoviç pəncərəyə tərəf gedib, oradan tütün qabını və çubu
 
 – Rüstəmbəy, – dedi, – mən qulluqda papiros çəkirəm, evdə çubuq. Çubuğun ayrı hüsnü var. Bununla belə, sizin papiros çəkmədiyinizə qibtə ilə baxıram. Sizdən əvvəl bu otaqda bir tələbə yaşayırdı, çox pinti idi: masanın üstü və otağın döşəməsi belə kül və papiros qırıntıları ilə dolardı. Bizim xanım, təbiidir ki, ondan heç də məmnun deyildi. Sizin təmizkarlığınızı isə çox bəyənir; mənə həmişə məmnuniyyətlə söylər.
 
-Feodor Ivanoviç sözünü bitirib, qəhqəhə ilə arvadının üzünə baxdı. Sofya xanım qızardı və həyəcanını gizlətmək üçün:
+Feodor İvanoviç sözünü bitirib, qəhqəhə ilə arvadının üzünə baxdı. Sofya xanım qızardı və həyəcanını gizlətmək üçün:
 
 – Rüstəmbəy, “Tayfunu” gördünüzmü? – deyə sordu.
 
@@ -558,7 +558,7 @@ Feodor Ivanoviç sözünü bitirib, qəhqəhə ilə arvadının üzünə baxdı.
 
 – Hələ görməmişəm, bu günlər gedəcəyəm.
 
-Feodor Ivanoviç qəti bir səslə:
+Feodor İvanoviç qəti bir səslə:
 
 – Çox gözəl pyesdir, görmənizi şiddətlə tövsiyə edirəm. Yaponların vətənpərvərliyi bizə örnək olmalıdır. Mənə pyesin bir yeri çox xoş gəldi: bir avropalı yapona bir sual verir: Necə oldu da az vaxtda olduqca tərəqqi etdiniz? – deyir. Yaponun cavabı çox maraqlıdır: “Dövlətimizin tərəfindən hər birimizin üzərinə qoyulan vəzifəni lazımınca yerinə yetirdik”, – deyir... Böyük sözdür!
 
@@ -568,11 +568,11 @@ Rüstəmbəy gülərək:
 
 Qulluqçu yemək gətirdi. Rüstəmbəyə də təklif etdilər, yemədi.
 
-Feodor Ivanoviç ağzındakı tikəni çeynəyərək:
+Feodor İvanoviç ağzındakı tikəni çeynəyərək:
 
 – Əzizim, hər şeydən əvvəl, vəzifə paylayanın nüfuzu olmalıdır. Bir axmağın biri başda oturduqda vəzifə qüdsiyyəti yada düşərmi?
 
-Feodor Ivanoviç ağzındakını udub qumrov səsi verən qəhqəhə ilə:
+Feodor İvanoviç ağzındakını udub qumrov səsi verən qəhqəhə ilə:
 
 – Bizdən heç ağlım bir şey kəsmir: bizimki “bəlkə”yə qalmışdır. Bəlkə işlərimiz düzələ, – dedi, təkrar qəhqəhəsinə davam etdi.
 
@@ -764,7 +764,7 @@ Rüstəmbəy gülümsündü:
 
 Sofya xanım cavab olaraq ciddi bir nəzərlə Rüstəmbəyin gözlərinə baxdı. Rüstəmbəy bir şey duymayaraq oynaq bir halda elektrik işığını söndürüb, yandırmağa başladı.
 
-Bir də duruxdu, fikrə getdi. Sonra üzünü Sofyaya döndərdi. Nəzərləri bir-birinə rast gəldi. Ikisi də fikir içində, ikisi də ciddi və müəmmalı idi.
+Bir də duruxdu, fikrə getdi. Sonra üzünü Sofyaya döndərdi. Nəzərləri bir-birinə rast gəldi. İkisi də fikir içində, ikisi də ciddi və müəmmalı idi.
 
 Rüstəmbəy xanıma yavıqlaşdı, dirsəyi ilə qapıya söykəndi, durdu.
 
@@ -1276,7 +1276,7 @@ Deyir: “Hansı kursdasan?” – Deyirəm: “Dördüncüdə”. – deyir:
 
 Rüstəmbəy Cəfərin sözünü kəsdi.
 
-– Dədəmi mən başa salmışam. Indi havaxt ki, qayıdıram, deyir:
+– Dədəmi mən başa salmışam. İndi havaxt ki, qayıdıram, deyir:
 
 “Qurtarmağa neçə imtahanın qalmışdır?” Arxayın eləmişəm ki, iki ilə qurtaracağam.
 
@@ -1336,7 +1336,7 @@ Rüstəmbəyə tərəf yönəldi.
 
 – “Roma hüququ”, bir də “Kilsə hüququ”. Sənin işlərin nə təhərdir?
 
-– Dünən kimyanı verdim. Indi hələ gəzirəm. Bir neçə gündən sonra yenə oxumağa başlayacağıq.
+– Dünən kimyanı verdim. İndi hələ gəzirəm. Bir neçə gündən sonra yenə oxumağa başlayacağıq.
 
 – Onda o biri imtahanın nə vaxt olar?
 
@@ -1364,7 +1364,7 @@ Rüstəmbəy qəti bir səslə:
 
 – Bilirsən, Çingiz, sən idarəni çağır, bir danışaq.
 
-– Mən bir şey demirəm. Gəlin danışaq. Indi mən tamamilə bikaram... Bununla elə bil iki tərəfin də mövzusu tükəndi; susdular...
+– Mən bir şey demirəm. Gəlin danışaq. İndi mən tamamilə bikaram... Bununla elə bil iki tərəfin də mövzusu tükəndi; susdular...
 
 Çingiz yuxudan oyandı. Rüstəmbəyi oyatmamaq üçün üsulluca durdusa da, olmadı – Rüstəmbəy də gözlərini açdı. Əvvəlcə səksəkəli qalxaraq, mənasız bir nəzərlə ətrafı süzdü, sonra dürüst ayıldı:
 
@@ -1482,7 +1482,7 @@ Cəlal bir də gülə-gülə:
 
 – Həmişə nə cür düşürsə, bij adamlar bununla dostluq eləyir.
 
-Qulunu bu qardaş hesab eləyirdi. Ikisi bir yerdə millətpərəstlik eləyirdilər.
+Qulunu bu qardaş hesab eləyirdi. İkisi bir yerdə millətpərəstlik eləyirdilər.
 
 Bircə o millətpərəstliyə bax. Xa-xa-xa.
 
@@ -1504,7 +1504,7 @@ bütün lotuluqlar onun dalında olur.
 
 – Məsələn?
 
-– Din və millət adı daşıyan cəmiyyət və müəssisələrimizi al – “İslamiyyə mehmanxanası”, “Islamiyyə limonadı”, “Milli papiros”... Bunlar lotuluq deyilmi? Tacir pul qazanıb, kef çəkmək üçün din və milləti əlində oyuncaq edir. Bakıda qoçular evlərində tələbə yurdu açır, hərəsi beş-on tələbəyə aylıq verir. Bu əxlaqsızlıqdır, yoxsa millətpərəstlik? Yoxsul gənclərin maddi vəziyyətindən istifadə edilərək, namusları ləkələnir... Bu rüsvayçılıqlara millətpərəstlik deyirlər...
+– Din və millət adı daşıyan cəmiyyət və müəssisələrimizi al – “İslamiyyə mehmanxanası”, “İslamiyyə limonadı”, “Milli papiros”... Bunlar lotuluq deyilmi? Tacir pul qazanıb, kef çəkmək üçün din və milləti əlində oyuncaq edir. Bakıda qoçular evlərində tələbə yurdu açır, hərəsi beş-on tələbəyə aylıq verir. Bu əxlaqsızlıqdır, yoxsa millətpərəstlik? Yoxsul gənclərin maddi vəziyyətindən istifadə edilərək, namusları ləkələnir... Bu rüsvayçılıqlara millətpərəstlik deyirlər...
 
 Söhbət qızışaraq Tağıyev-Behbudov məsələsinə keçdi. O zaman Bakı milyoneri Hacı Zeynalabdin Tağıyev mühəndis Lütfəlibəy Behbudovu gənc arvadına qısqanaraq, evinə çağırdıb döydürmüş, rüsvay etdirmişdi. Məhkəmə bu işə baxmış və bütün Rusiya qəzetləri məsələyə uzun sütunlar həsr etmişdi. Təbiidir ki, tələbələr məsələyə vaqif idilər, lakin işin iç tərəfi hər kəsə bəlli deyildi. Bu barədə Cəlal yoldaşlarına maraqlı şeylər anlatdı:
 
@@ -1700,7 +1700,7 @@ Yoxsa studentləri bölük-bölük etməkdən faydalı bir nəticə çıxmaz.
 
 – Həsən sükuta getmişdi. Rüstəmbəyin sözləri, az da olsa, ona əsər eləyirdi.
 
-Cəlal adi gülüşlə ayağa durdu. Imzalı kağızı götürüb, portfelin içinə qoydu və Həsənə dedi:
+Cəlal adi gülüşlə ayağa durdu. İmzalı kağızı götürüb, portfelin içinə qoydu və Həsənə dedi:
 
 – Bu kağızı götür apar evə, lazımın olar.
 
@@ -1752,7 +1752,7 @@ Ertəsi gün Həsən Qulunu görməyə getdi, evdə tapmadı. Oradan Anatomiya i
 
 Bunlar yeni seçkiyə yanaşmaq istəmirlər, özləri də müsamirəyə hazırlanırlar.
 
-– Zərər yoxdur. Indi biz gərək idarəyə qarşı propaqandamızda davam edək. Harada narazı varsa, başımıza toplayaq. Hər kəsi görsən tapşır üzvlük haqqı verməsin, bildinmi? Biz həqiqət tərəfdarı olmalıyıq.
+– Zərər yoxdur. İndi biz gərək idarəyə qarşı propaqandamızda davam edək. Harada narazı varsa, başımıza toplayaq. Hər kəsi görsən tapşır üzvlük haqqı verməsin, bildinmi? Biz həqiqət tərəfdarı olmalıyıq.
 
 İntixabın düz olmadığını hər kəs bilir. Teymurbəy kimi adamı kənarda buraxmaq olmaz. Bu, lazımlı adamdır. O, idarədə üzv olsaydı, işlər belə olmazdı. Bildinmi, gözüm, indi sən get, sonra görüşərik. Qulu Veylabad tacirlərindən Hacı Vəlinin oğlu idi. Hacı Vəli “kəsik mal satan” ləqəbi ilə şəhərdə məşhur idi, çünki ildə neçə dəfə Moskvaya gedərək, sövdəgər dükanlarında artıq qalmış çit və parçaları toplar, gətirərdi. Başqalarına nisbətən bir qədər ucuz satdığı üçün tədavülü də çox olardı. Hacı Vəli malik olduğu sərvəti yalnız parçaçılıqdan deyil, müamiləçilikdən və oğurluq mal alış-verişindən qazanmışdı.
 
@@ -1836,17 +1836,17 @@ Səlman da gülümsündü:
 
 – Neçə demirəm, deyirəm. Bir zaman kiçik risalə payladım. Sonra xahiş edənləri kursa çağırdım. Kimsə gəlmədi.
 
-– Mən hazıram. Istərsən bir neçə adam da yığaq, oxuyaq.
+– Mən hazıram. İstərsən bir neçə adam da yığaq, oxuyaq.
 
 – Yaxşı olar.
 
 – Nə vaxt başlayaq?
 
-– Istərsən bu axşam.
+– İstərsən bu axşam.
 
 – Harada?
 
-– Bizdə olmaz, tərəddüd altındayam. Istərsən sizə gəlim.
+– Bizdə olmaz, tərəddüd altındayam. İstərsən sizə gəlim.
 
 Həsən bir az düşündü, razı oldu. Aralandılar. Sonra Səlman ayaq saxladı:
 
@@ -2032,7 +2032,7 @@ Məclis sükuta getmişdi.
 
 Sədr:
 
-– Deməli, yoxdur. Indi Xəlilə cavab verirəm. Tədbir – bir vəkilə müraciət etməkdən ibarətdir.
+– Deməli, yoxdur. İndi Xəlilə cavab verirəm. Tədbir – bir vəkilə müraciət etməkdən ibarətdir.
 
 – Necə? – deyə Xəlil etiraz etdi. – Bu hələ tezdir. Hər halda bir neçə gün gözləməliyik. Bəlkə buraxacaqlar.
 
@@ -2056,7 +2056,7 @@ Sədr:
 
 – Onda məsələni səsə qoyuram. Hələlik tədbir görülməni təxirə salmaq tərəfdarları əllərini qaldırsın. Üzvlər əl qaldırdılar.
 
-– Qəbul olundu. Ikinci məsələ haqqında sualınız varmı?
+– Qəbul olundu. İkinci məsələ haqqında sualınız varmı?
 
 Şirin:
 

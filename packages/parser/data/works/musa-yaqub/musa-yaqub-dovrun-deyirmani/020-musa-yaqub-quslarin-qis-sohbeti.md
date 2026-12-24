@@ -44,7 +44,7 @@ Güldü bu boş sözünə:
 
 – Gör bu nə yelbeyindi,
 
-Indi xırman nə gəzir,
+İndi xırman nə gəzir,
 Xırman qar altındadır.
 Dən adını tutmuram,
 Saman qar altındadır.

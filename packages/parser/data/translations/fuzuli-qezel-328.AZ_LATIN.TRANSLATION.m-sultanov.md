@@ -14,7 +14,7 @@ status: PUBLISHED
 Cəhd ilə bağladım axırda qara zülfünə dil,
 Şükrülillah, onun itmək qəmi oldu batil.
 
-Istərəm varlığım, ey gül, qəminə sərf oluna,
+İstərəm varlığım, ey gül, qəminə sərf oluna,
 Olaraq məqsədə ancaq bu yol ilə nail.
 
 Çəkmərəm minnətini saqiyi-dövranın əbəs

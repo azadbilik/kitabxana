@@ -9,7 +9,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=208'
 isDefault: true
 status: DRAFT
 ---
-Hafizəmdə atamın kişi dostları arasında yer tapmış üzü şəfəq rəngli bir qadın canlanır. O illərdə də bu üz beləcə bəyaz idimi görəsən? Yoxsa saçlarının üstündən bərk-bərk bağlanmış qara yaylığı onu belə göstərirdi? Atamın kitabxanasından tez-tez götürüb baxdığım “İlahi komediya”nın rəsmli nəşrindəki qara tuşla çəkilmİŞ Beatrisə nə qədər bənzəyirdi! Sonra bu üzə tam uyğun, sinəsinin dərinliklərindən qopub gələn incə, amma canlı, kəlmələri bir-bir söyləyən təsirli 5951!
+Hafizəmdə atamın kişi dostları arasında yer tapmış üzü şəfəq rəngli bir qadın canlanır. O illərdə də bu üz beləcə bəyaz idimi görəsən? Yoxsa saçlarının üstündən bərk-bərk bağlanmış qara yaylığı onu belə göstərirdi? Atamın kitabxanasından tez-tez götürüb baxdığım “İlahi komediya”nın rəsmli nəşrindəki qara tuşla çəkilmiş Beatrisə nə qədər bənzəyirdi! Sonra bu üzə tam uyğun, sinəsinin dərinliklərindən qopub gələn incə, amma canlı, kəlmələri bir-bir söyləyən təsirli 5951!
 
 Uşaqlığımın uzaq sahillərində buraxdığım dostlarım var. Onlardan ikisi həmin xanımın oğulları idi. Molla Guranidəki evimizin bağçasında gizlənqaç oynadığımız günlər, yarıqaranlıq odun anbarında nəfəsimizi içimizə çəkib oturmağımız hələ də yadımdadır.
 

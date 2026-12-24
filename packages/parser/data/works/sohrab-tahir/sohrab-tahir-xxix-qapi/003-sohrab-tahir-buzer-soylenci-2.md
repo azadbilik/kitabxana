@@ -94,7 +94,7 @@ Bacılara yardım edir qapalı,
 Qollarından açır ipi, qandalı,
 İri gözlər hər gün boş yer axtarır.
 
-Iki bacı dustaqlıqdan qaçırlar,
+İki bacı dustaqlıqdan qaçırlar,
 Əkbitənə qoğru qanad açırlar,
 Ata minib yolda quştək uçurlar,
 İri gözlər hər gün boş yer axtarır.
@@ -314,7 +314,7 @@ Başçı var ki, öz- özünə inanmır.
 
 Qurdər incik, dodaq sallaq, üz sarı,
 Gəzir bir-bir sökük – salxaq yolları.
-Iki yandan sallaq qalıb qolları,
+İki yandan sallaq qalıb qolları,
 Başçı var ki, öz- özünə inanmır.
 
 Seta baxıb düşgünlüyü görürdü,

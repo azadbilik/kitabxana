@@ -257,7 +257,7 @@ Dirsə xana ağır gəlir.
 – Məndən hansı əskikliyi
 Gördünüz ki, məni bu cür
 Həqir sanduz?
-Məndən əskik kİŞiləri
+Məndən əskik kişiləri
 Ağ otağa, al otağa
 Qondurdunuz?!
 Qılıncımdan, ya süfrəmdən? –

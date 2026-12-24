@@ -18,7 +18,7 @@ Minərkən quş kimi çaparaq bir ata,
 Bir yola salındı ölkəmiz sərbəsər.
 
 İndi də "sürəkli iş günü" hər kəsi
-Ayırır yolundan Əhmədin, Isanın.
+Ayırır yolundan Əhmədin, İsanın.
 İşləyib canlara çarxların nəğməsi,
 Uçulur qübbəsi məscidin, kilsanın.
 

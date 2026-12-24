@@ -72,7 +72,7 @@ Gözlərində dünya sanki qaraldı,
 Ürək şişər söz qalarsa ürəkdə.
 
 Dedi: – Yaxşı, mənə bir ay möhlət ver,
-Işlərimə düz-əməlli qiymət ver,
+İşlərimə düz-əməlli qiymət ver,
 Mənə yaxşı vəzifə ver, şöhrət ver,
 Ürək şişər söz qalarsa ürəkdə.
 
@@ -93,7 +93,7 @@ Mən zəhərli ilan oldum doğrusu,
 Bunlar onun işləridir, qurqusu,
 Etirafla günah getməz, yuyulmaz.
 
-Indi deyir, get, Sərtüzü xəfələ,
+İndi deyir, get, Sərtüzü xəfələ,
 Ya da tapşır işi bir küt əfələ,
 Bir türkü tap, onu bərkdən hədələ,
 Etirafla günah getməz, yuyulmaz.
@@ -251,7 +251,7 @@ Turq əmr etdi: – Yansın hər gün ocaqlar!
 Gəlsin ora yaxın, uzaq qonaqlar,
 Sərtüzləşsin toplum, yaraq, dayaqlar,
 Dəyişilsin köhnə geyim, papaqlar,
-Itiləşsin ağır-ağır yaraqlar,
+İtiləşsin ağır-ağır yaraqlar,
 Şahla şahlıq gah ucalır gah enir.
 
 Turq əmr etdi: – On min inək kəsilsin!
@@ -270,7 +270,7 @@ Hər bir evin bər-bəzəyi qadındır.
 Turq söylədi: – Burda otur, ana ol,
 Sonanı da gətir, burda ana ol,
 Biz dib daşı olaq, sənsə bina ol,
-Iki ölkə arasında durna ol,
+İki ölkə arasında durna ol,
 Hər bir evin bər-bəzəyi qadındır.
 
 Besyar dedi: – Mənim könlüm sınıqdır,

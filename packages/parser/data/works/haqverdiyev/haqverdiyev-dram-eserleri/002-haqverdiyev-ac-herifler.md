@@ -73,7 +73,7 @@ Rza
 
 **Həsən**. Çortkəni bura gətir! Tez! (Zərbəli çox çirkli çotkə gətirib verir, yenə gedir.) Keçmişdən qalıb iki manat altı şahı üç qəpik, bugünkü də iki abbası. Cümlətani eyləyir iki manat on dörd şahı üç qəpik.
 
-**İbrahimbəy**. Iki manat on dörd şahı üç qəpik. Yəni iki manat yetmiş üç qəpik.
+**İbrahimbəy**. İki manat on dörd şahı üç qəpik. Yəni iki manat yetmiş üç qəpik.
 
 **Həsən**. Bəli, iki manat yetmiş üç qəpik.
 
@@ -264,7 +264,7 @@ Salman. Çörəyimizi yeyək, gedək şəhər bağına. Mənim qəzavüqədərim
 
 **Mirzə Mahmud**. Dürüst bax, bu, damardır, ya ki siçan quyruğu? Sən məni nə hesab eləyirsən? İndi mən düşünürəm ki, əhali arasında gündən-günə intişarı artan taunun, vəbanın, yatalağın və sair imrazi-misriyyənin səbəbi nədir. Hamısına bais sənin aşxanan tək mənbələrdir.
 
-**Həsən** (üzünü qonaqlara tutur). A sizə Qurban olum, bircə məni başa salın görüm, bu nə deyir? Itəm əgər bunun bir sözünü anlayıramsa.
+**Həsən** (üzünü qonaqlara tutur). A sizə Qurban olum, bircə məni başa salın görüm, bu nə deyir? İtəm əgər bunun bir sözünü anlayıramsa.
 
 **Mirzə Mahmud**. Əlbəttə anlamazsan və anlamamağın da təbiidir. Siz loqantaçılar fəqət öz mənafeyi-şəxsiyyətinizi təqib etməkdəsiniz. Odur ki, mənafeyinizə aid olan bəyanatı anlamırsınız. Sən məni tanıyırsan, ya yox?
 

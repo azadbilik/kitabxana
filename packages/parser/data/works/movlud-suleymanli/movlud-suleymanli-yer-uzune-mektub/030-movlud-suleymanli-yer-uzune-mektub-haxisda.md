@@ -22,7 +22,7 @@ Sən elə osan oğlan, haxışda...
 
 Araxcının badamı, haxışda,
 
-Igid allam qadanı, haxışda
+İgid allam qadanı, haxışda
 
 Qabaqca özüm qurban, haxışda,
 

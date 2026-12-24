@@ -453,7 +453,7 @@ Yanağı lə’l kibi şəkkər, ey can.
 Qəddi sərvidir, sənubər bil anın,
 Gözü nərgis, surəti çün gülüstan.
 
-Nə səbəbdən çəkmİŞəm zindanbənd,
+Nə səbəbdən çəkmişəm zindanbənd,
 Bən yedi il həbs içində, ya gəzənd.
 Padişahə ilətin bəndən səlam,
 Sorsun əhvalım bənim şahi-giram.

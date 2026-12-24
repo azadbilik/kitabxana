@@ -150,7 +150,7 @@ Yaxşı pissiz, düz yalansız keçinməz.
 
 Mən onları yaratmışam düpbədüz,
 Mən qoymuşam mən onları üzbəüz,
-Ikisi də ayıq-sayıq, itigöz,
+İkisi də ayıq-sayıq, itigöz,
 Yaxşı pissiz, düz yalansız keçinməz.
 Dəyişirəm min-min ildən bir onu,
 Gəl, bacarsan dəyişilmiş gör onu,
@@ -212,7 +212,7 @@ Hamı dibdə öz kökünə bağlıdır.
 
 Atam işdə qısmır olub, bərk olub,
 Qardaşları arasında tək olub,
-Içi dolu, ancaq əli çirk olub,
+İçi dolu, ancaq əli çirk olub,
 Hamı dibdə öz kökünə bağlıdır.
 
 Mən anadan doğulanda dəyişib,
@@ -304,7 +304,7 @@ Qanad da ver, ona doğru mən uçum,
 Hamı dibdə öz kökünə bağlıdır.
 
 Qaçdım gəldim mən dilənçi günündə,
-Indi Gülrüx durub sənin önündə,
+İndi Gülrüx durub sənin önündə,
 Brəhmənsən, tanrın vardır sənin də,
 Yaşamağa sevgim vardır mənim də.
 Doldu bundan yaşla mənim gözlərim,
@@ -388,7 +388,7 @@ Ondan olar – olmazını soruşum,
 Ya səninlə, ya onunla barışım,
 Gizli işlər gec- tez bir gün açılır.
 
-Indi otur, dalısını danışım,
+İndi otur, dalısını danışım,
 Necə olub işlər necə qarışıb,
 Gülrüx necə oğlan ilə barışıb,
 Gizli işlər gec- tez bir gün açılır.

@@ -44,7 +44,7 @@ Meliça (Olqa ilə bərabər gəlir). Ah, Olqa, Olqa! Sizin bana munis olmanız,
 Olqa. Fəqət bən... Bənim gönlümdəki sevinc daha böyük, daha dərindir.
 Meliça. Sən nə qadar nəcib isən (Orxana işarətlə), yoldaşın da bir o qadar qəhrəman və nəzakətlidir.
 Orxan . Təşəkkür edərim.
-Meliça (ətrafa diqqətlə). Iştə Yıldırım. Aman nə qadar halı pərişan...
+Meliça (ətrafa diqqətlə). İştə Yıldırım. Aman nə qadar halı pərişan...
 Olqa. Əvət, bu günlər əfəndimiz pək düşünüyor.
 Orxan . Nasıl düşünməsin?! Hiç Teymur ordusunun qabalığı çəkilir şeymi?
 Yıldırım. (gəlir, tə’zim edərlər. Yanındakı Nazim ağaya). Əli paşa nerdə? Çabuq buraya çağır. (Nazim  əyilir çıqar. Yıldırım sinirli). Ah, Teymur! Teymur! Bən sənin bu dərəcə sayğısız olduğuna inanmazdım. (Daha qızğın). Lağımlar vasitəsilə  kərastələri tutuşdurmaq, Sivas kibi bir qələyi yandırıb havaya savurmaq sənin həddinmi? Ah, əsirlərin, qələ mühafizələrinin qafasını kəsdirməkmi?  Ərtoğrul kibi bir evladı əlimdən almaqmı? Nə böyük cəsarət! Xayır, xayır... Bu dikənli zərbə, bu acı təhqir əsla unutulmaz. Ah, duyğusuz cəllad.
@@ -52,7 +52,7 @@ Orxan . Ehtimal ki, bu hərəkət onu saymadığın için bir ixtar, tə’bir c
 Bu sırada uzaqda aşiqanə bir ahənglə çoban qavalı-düdüyü çalınmağa başlar.
 Yıldırım. (çılğın). Nasıl? Bir ixtarmı, bir guşmalmı? Ah, nələr, eşidiyorum!
 Orxan . Əvət, ixlas və sədaqətim şu acı həqiqəti söyləməyə bəni məcbur ediyor.
-Yıldırım. Bən üzərimə gələn qocaman Səlib ordularını qəhr etdim. Fransa və Almaniya cəngavərlərini püskürtdüm. Lehistan, Avstriya və Italiya  əskərlərini bir hücumda əzdim. Hətta qorqusuz Jan kibi məşhur bir qəhrəmanı belə hiçə saydım. Şimdi Teymur kibi bir sərsərimi bəni qorqutacaq? Ah, kor olsun fələyin gözləri. Gör kimlər bana meydan oquyor.
+Yıldırım. Bən üzərimə gələn qocaman Səlib ordularını qəhr etdim. Fransa və Almaniya cəngavərlərini püskürtdüm. Lehistan, Avstriya və İtaliya  əskərlərini bir hücumda əzdim. Hətta qorqusuz Jan kibi məşhur bir qəhrəmanı belə hiçə saydım. Şimdi Teymur kibi bir sərsərimi bəni qorqutacaq? Ah, kor olsun fələyin gözləri. Gör kimlər bana meydan oquyor.
 Meliça. Aman, xaqanım! Kəndinizi pək üzüyorsunuz, vücudunuz bir qadar istirahətə möhtac.
 Yıldırım.  İstirahətmi!? Zəhərli dırnaqlar qəlbimi parçalarkən istirahətmi?
 (Çılğın). Ah, canavar! (Meliçaya.) Bizi yalnız bıraq. (Meliça Olqa ilə bərabər çəkilmək istərkən.) Söylə o çobanı susdursunlar.
@@ -132,7 +132,7 @@ Yıldırım. Buyura bilirsiniz. (Şeyx Buxari çıqar. Yıldırım istehzalı t�
 Orxan . Hər halda Şeyx bədxah bir şəxs deyil.
 Yıldırım. Nə olursa-olsun, bənim iradəm qətidir. (Qalqar). Bana baq, Orxan! Sən bu vəqtə qadar bizdən hörmət və məhəbbət gördün... və o sayədə Anadoluda yaşayan tatar-türkmən qəbilələrinə böyük nüfuzun var.
 Orxan . Əfəndimizin lütfündən.
-Yıldırım. Iştə onlara icrayi-tə’sir etməli. Yarın orduya səfərbərlik əmr edəcəyim. Baqalım Teymur bizə qarşı nə yapar? Fəqət saqın, vəzifəndə müsamihə etmə! (Çıqmaq üzrə bir neçə adım yürür).
+Yıldırım. İştə onlara icrayi-tə’sir etməli. Yarın orduya səfərbərlik əmr edəcəyim. Baqalım Teymur bizə qarşı nə yapar? Fəqət saqın, vəzifəndə müsamihə etmə! (Çıqmaq üzrə bir neçə adım yürür).
 Orxan . Bəncə vəzifə hər şeydən müqəddəsdir. Amirim uğrunda başdan keçməyə hazırım.
 Yıldırım. Haydı, arslanım, iş başına! Unutma ki, səni daha böyük rütbələr bəkliyor.  Əli paşa! Sən də məktubu elçiyə ver, bəndən son hədiyyə olaraq Teymura götürsün.
 Əlipaşa. Baş üstünə!

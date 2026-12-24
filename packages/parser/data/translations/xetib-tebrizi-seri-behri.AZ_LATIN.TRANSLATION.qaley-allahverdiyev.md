@@ -49,7 +49,7 @@ Ləstu ‘ələ hicrikə bis-sabir
 “Əmir qəbiləsi oğlanlarının bacısı Hind! Daha sənin hicrinə məndə səbr qalmayıb”.
 Birinci əruzun üçüncü zərbi aslamdır. “Əsləm”-təfilənin
 
-axırından aralı vətədin düşməsi hissəsidir. Onun əsli məf’ULA-tü idi, lAtü ondan düşdükdən sonra məf’U qalır və fə' lün-ə çevrilir. Onun vətədi bütünlüklə düşdükdə və beləliklə vətədsiz qaldıqda, kəsilmİŞ şeyə oxşayır, buna görə də əsləm /kəsik qulaq/ adlanır. Onun beyti
+axırından aralı vətədin düşməsi hissəsidir. Onun əsli məf’ULA-tü idi, lAtü ondan düşdükdən sonra məf’U qalır və fə' lün-ə çevrilir. Onun vətədi bütünlüklə düşdükdə və beləliklə vətədsiz qaldıqda, kəsilmiş şeyə oxşayır, buna görə də əsləm /kəsik qulaq/ adlanır. Onun beyti
 
 Qələt və ləm taqsid liqili-lxəna
 Məhlən fəqad əbləğtə ismə’i

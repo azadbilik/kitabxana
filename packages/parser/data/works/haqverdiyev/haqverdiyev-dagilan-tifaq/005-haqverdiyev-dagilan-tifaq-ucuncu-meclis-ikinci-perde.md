@@ -59,7 +59,7 @@ Cavad! (Cavad daxil olur.) Çıx bir tezcə məşədini geri qaytar. (Cavad çı
 
 **Cavad**. Heç, bir ovçu gəlib, Süleyman bəydən bir para əhvalat söyləyir.
 
-**Nəcəfbəy**. Ovçu kİmdir? Cəhənnəmə gəlib, gora gəlib, qov çıxsın getsin. Elə mənim dərdim-başım Süleyman bəy idi!..
+**Nəcəfbəy**. Ovçu kimdir? Cəhənnəmə gəlib, gora gəlib, qov çıxsın getsin. Elə mənim dərdim-başım Süleyman bəy idi!..
 
 **Cavad** (ciddi). Xeyr, bəy, özgə əhvalatdır, qapıya buyur.
 

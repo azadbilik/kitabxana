@@ -47,7 +47,7 @@ Sağnaq arasına soxulan Cəbi
 Atıldı cəbhəyə bir əsgər kibi.
 Mədəni bir böhran qorxusu aldı,
 Qorxu vücudlara zəlzələ saldı.
-Işçilər Cəbini qoymadılar tək,
+İşçilər Cəbini qoymadılar tək,
 Qoşdular ki, ona etsinlər kömək.
 Ürəklənib girir hamı buruğa,
 Kim heyran olmazdı bu coşğunluğa.
@@ -83,7 +83,7 @@ Bir başqası ona tutub üzünü:
 Qoyun bir az getsin
 rahatlıq etsin.
 Cəbini mən yaxşı təsvir etmədim,
-Incə nöqtələrə çox da getmədim.
+İncə nöqtələrə çox da getmədim.
 Parlaq zərbəçidir mədəndə Cəbi.
 Şadlanır hər işə gedəndə Cəbi.
 Ondan ibrət alır işdən qaçanlar,
@@ -104,7 +104,7 @@ Daim onun bizə ehtiyacı var,
 Bizim qüvvəmizə ehtiyacı var.
 Çarın quyruğudur onlar həmişə,
 Bu quyruqluq olmuş onlara peşə.
-Işçiyə nə vətən, nə millət vardır,
+İşçiyə nə vətən, nə millət vardır,
 Onlar bu sözlərlə bizi aldadır!
 Urus, türk, erməni – işçidir həpsi,
 Onlarsa yalandan ayrırlar bizi.
@@ -119,7 +119,7 @@ Cəbinin bu nitqi qeyd olunmuşdu,
 O zaman güvənib iş qüvvəsinə,
 Çoxu səs vermişdi onun səsinə.
 O çoxdan ayrılmış dağdan, arandan,
-Gəlmişdi Bakıya Cəbi Irandan.
+Gəlmişdi Bakıya Cəbi İrandan.
 Gəlmişdi, ordan da ayrılmamışdı,
 Əvvəlki qınından sıyrılmamışdı.
 Bir yandan işçiydi, bir yandan kəndli
@@ -130,7 +130,7 @@ Gördü sərbazların quldurluğunu,
 Yoxsulluq Bakıya qovladı onu.
 Keçmədi bir öylə müddət aradan
 Əl çəkdi büsbütün maldan-qaradan,
-Əl çəkdi, Irandan çıxdı nəhayət,
+Əl çəkdi, İrandan çıxdı nəhayət,
 Başını Bakıya yığdı nəhayət.
 O, bir gün parlaman önündə durmuş,
 Kimsəsizlər kimi boynunu burmuş
@@ -140,7 +140,7 @@ Bəzən dodaqaltı gülürdü, amma,
 Həyata uzaqdır, ölümə yaxın.
 Balkonda bir ovuc boynuyoğunlar,
 Hamsının çiynində zərli paqonlar
-Ilan dərisi tək işıldayırdı.
+İlan dərisi tək işıldayırdı.
 Həpsinin dişləri qıcırdayırdı.
 Parlaman üstündə üçrəngli bayraq
 Çarpırdı ruzgara dalğalanaraq:
@@ -225,12 +225,12 @@ Onsuz da iclasda danışan çoxdur.
 Mənim ancaq sizə bir-iki sözüm var:
 Əvvəla hər işdə sayıq olmalı,
 Onda yaxşılaşar mədənin halı.
-Işi özbaşına buraxmaq olmaz.
+İşi özbaşına buraxmaq olmaz.
 Plansız verilən rəqəmlər dolmaz!
 Ayıq olsaydınız fantan vurarkən
 Quyunun ağzını bağlayıb erkən,
 Bu qədər zəhmətə düşməzdik, gərək
-Işə əvvəlindən diqqət yetirmək.
+İşə əvvəlindən diqqət yetirmək.
 Bu zaman bir işçi girdi içəri,
 Baş-ayaq vururdu onun sözləri
 – Yoldaşlar, yenə də fantan var...

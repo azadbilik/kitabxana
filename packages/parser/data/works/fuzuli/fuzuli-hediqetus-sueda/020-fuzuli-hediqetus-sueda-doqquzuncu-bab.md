@@ -139,7 +139,7 @@ qılam. Səlah oldur ki, bu silsileyi-fitnəyi bir qeyr diyara çəkəm və toxm
 bir qeyr məzrə’əyə tökəm". Şe’r:
 
 Qanda kim eyləsəm məqam, bana
-Fitnə həmdəm, bəla mülazİmdir.
+Fitnə həmdəm, bəla mülazimdir.
 Hərəmi-Kə’bəni bəlalarla,
 Mübtəla eyləmək nə lazımdır.
 
@@ -150,7 +150,7 @@ Muxtardır. Yəqin ki, ol diyara sən varub qərar tutduqda ətrafü cəvanibdə
 müxlislər və mücahidlər cəm’ olurlar və sənə mü’avinət qılurlar". Hüseyn ayıtdı:
 "Ey Əbdullah, sənin kəmali-şəfqətini kəndü xüsusimdə mühəqqət bilurəm və
 kəlamın məhzi-nəsihət olduğuna mö’tərif oluram. Əmma nə çarə, qaidi-qəza
-zİmami-iradətimi canibi-İraqa çəkməkdədir. Nihanxaneyi-hikmət sirrinə yetmək
+zimami-iradətimi canibi-İraqa çəkməkdədir. Nihanxaneyi-hikmət sirrinə yetmək
 olmaz və iradəmi təqdirdən təcavuz etmək olmaz. Minbə’d bu xüsusda mübaliğə
 qılma və mane’ olma ki, bizə ’əyan olan əsrar sizə nihandır, netə ki, hikməti-
 xərqi-səfinə Musaya məxfi və Xızra əyandür. Və bən ol kimsənin varisi-elmiyəm
@@ -276,7 +276,7 @@ səadətixtitama ixtisasi-tam bulduqdan sonra mə’lum edələr ki,
 rəsuli-mö’təqidimdir, bu canibə irsali-rəsayil edüb məzmununda sizing surəti-ixlasü
 e’tiqadınızı ərz etməgin silsileyi-təvəccöhümüz ol canibə mütəhərrik olub
 və uqabi-həyati-rif’ətü iclalım ol ərsə həvasiylə
-balü pər açub, mütəvəccih olmuşam və ehtİmamla əzimət qılmışam. Ümmid ki,
+balü pər açub, mütəvəccih olmuşam və ehtimamla əzimət qılmışam. Ümmid ki,
 Həzrəti-İzzət tövfiqi-iqtisal müyəssər qıla və bu namə Bətnürrümmədən sizə
 infaz olundu, ta mə’lum ola".
 
@@ -312,7 +312,7 @@ bən nəqdi-can sərf etməgə şəhadət bazarına təvəccöh etmişəm, sən 
 malımdan həqqini alıb bəndən müfariqət ixtiyar et". Və bir rəvayət budur ki, ol
 övrət təlaq alub qarındaşiylə Kufəyə [getdi]. Və bir rəvayət budur ki, dedi: ey
 Züheyr, sən Hüseyn mülazimətin ixtiyar etdin isə, bən dəxi xatuni-Qiyamət
-xidmətin ixtiyar etdim. Ittifaqla Kərbəlaya gəldilər.
+xidmətin ixtiyar etdim. İttifaqla Kərbəlaya gəldilər.
 
 Çün Həzrəti-İmam Şüquq nam mənzilə nüzul etdi, Kufədən bir kimsənə gəlib
 xəbər verdi ki, Müslimi-Əqil və Hani bin Ürvəyi şəhid etdilər və başların Şama
@@ -514,7 +514,7 @@ Ziyaddan Hürrə bir namə gətürdilər məzmunu bu ki: "Ey Hürr, nə mənzild
 Hüseynə mülhəq olasan və mülaqat qılasan, gərəkdir ki, ana müvəkkil və
 müsəllət olasan, bu canibə gətürəsən". Hürr ol məktubu mütali’ə etdükdə
 Həzrəti-İmama göstərüb ayıtdı: "Ey nəqdi-Rəsulullahi-Haşimi, mülahizə qıl ki,
-sənin xüsusunda Übeydullahın nə miqdar ehtİmamı var. Və bən heyrətdəyəm ki,
+sənin xüsusunda Übeydullahın nə miqdar ehtimamı var. Və bən heyrətdəyəm ki,
 aya nə tədbir qılam? Əgər səni müaf etsəm, Übeydullahdan vəhm eylərəm və
 əgər sənə qəsd eyləsəm, Mə’budimdən xövf edərəm. Əmma Allah
 xövfü Übeydullah vəhminə qalibdir. Qələm olsun ol pənceyi-namübarək ki, sən
@@ -689,7 +689,7 @@ ləşkər çəküb andan Yezidin bey’ətin alasan. Və əgər qəbul etməzsə
 ətba’inin başların kəsib, bu canibə göndərib, bu xidməti kəndünə mövcibi-izdiyadi-
 rif’ət və baisi-təzayüdi-mənzilət biləsən".
 
-Ömər Sə’d ayıtdı: "Ey Übeydullah, bu bir əmri-əzİmdir və şüğlivəhimdir.
+Ömər Sə’d ayıtdı: "Ey Übeydullah, bu bir əmri-əzimdir və şüğlivəhimdir.
 Təfəkkürsüz və təəmmülsüz şüru etmək olmaz. Bana
 möhlət ver, mənzilimə müraciət qılub, övladü ətba’imlə məşvərət edüb, nə
 məsləhətə qərar verirlər isə, gəlib ərz edəyim". Rüxsət hasil edüb, geydigi

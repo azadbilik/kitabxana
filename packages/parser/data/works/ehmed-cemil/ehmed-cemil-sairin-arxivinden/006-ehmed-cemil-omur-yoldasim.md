@@ -38,7 +38,7 @@ Qızların dalınca qaça bilmədim,
 Duydum o mehriban qızındı könlüm.
 Mənimlə tuturdu sözü-söhbəti,
 Onda bir qəribə cazibə vardı.
-Bəlkə o vermİŞdi mənə cürəti.
+Bəlkə o vermişdi mənə cürəti.
 Tərəddüd eləsəm pıçıldayardı:
 —Qəlbimə nur axar sevinsən, gülsən.
 Ağlasan, inan ki, göz yaşınam mən!

@@ -29,7 +29,7 @@ Məndən sənə icz eyləmək olsun gecə-gündüz,
 Səndən mənə hey naz ki, haşa ola bilməz.
 
 Bəs ki, məni görcək mənə vəhşi kimi baxdın,
-Indi dəxi Məcnun mənə həmta ola bilməz.
+İndi dəxi Məcnun mənə həmta ola bilməz.
 
 Çox eşqə düşən aşiqi-biçarəni gördüm,
 Heç biri Nəbati kimi şeyda ola bilməz.

@@ -12,10 +12,10 @@ order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Topal%20Teymur%2FBirinci%20p%C9%99rd%C9%99'
 status: DRAFT
 ---
-Səmərqənddə, Əmir Teymur sarayında Şərq zevqinə uyğun süslü bir salon... Salonun içi Türküstan, Iran və Hindistan məfruşatilə döşənilmiş... Dört guşədə gümüşdən yapılmış birər qartal, ortada altın sütunlar, yaldızlı masalar və sandaliyələr... Qarşıda böyük bir pəncərə, pəncərədən görünən son dərəcə baqımlı və çiçəkli gözəl bir bağça nəzərləri oqşar. Olqa pəncərə önündə ətrafı seyrə dalmış görünür. Dışarıda əskəri marş çalınır.
+Səmərqənddə, Əmir Teymur sarayında Şərq zevqinə uyğun süslü bir salon... Salonun içi Türküstan, İran və Hindistan məfruşatilə döşənilmiş... Dört guşədə gümüşdən yapılmış birər qartal, ortada altın sütunlar, yaldızlı masalar və sandaliyələr... Qarşıda böyük bir pəncərə, pəncərədən görünən son dərəcə baqımlı və çiçəkli gözəl bir bağça nəzərləri oqşar. Olqa pəncərə önündə ətrafı seyrə dalmış görünür. Dışarıda əskəri marş çalınır.
 
 Orxan (Gəlir. Olqayı görür-görməz arqası sıra gələn Dəmirqayaya).
-İştə prenses Olqa!.. Iştə yeni açmış Moskof çiçəyi!..
+İştə prenses Olqa!.. İştə yeni açmış Moskof çiçəyi!..
 Dəmirqaya (daima laübali və qalın səslə). Tuhaf şey? Hiç insandan çiçəkmi olur? Moskof qızı desənə...
 Orxan . Ah, o çiçəkdən də lətifdir.
 Dəmirqaya. Tutalım ki, lətifdir. Nəmə lazım, bən qarışmam.
@@ -59,7 +59,7 @@ Olqa. Çünki gönül verdiyim bir qəlbə xəyanət etmiş olurum.
 Orxan (heyrətlə). Gönül verdiyin bir qəlbəmi?
 Olqa. (kəskin). Əvət.
 Orxan (onun əlini yaqalar, sarsılmış bir halda). Söylə, o nasıl qəlb, o kimin qəlbi imiş?
-Olqa. Xayır, söyləməm. (Ətrafa.) Iştə bu söz onu qısqandırmaq için kafi...
+Olqa. Xayır, söyləməm. (Ətrafa.) İştə bu söz onu qısqandırmaq için kafi...
 Orxan (qızğın). Söylə diyorum sana, o kim, bana qarşı çıqan o cəsarətli rəqib kimdir?
 Olqa. Səndən daha böyük, səndən daha qəhrəman...
 Orxan . Adını söylə!
@@ -81,7 +81,7 @@ Dəmirqaya. Gəl bəri, canım, nəmə lazım, bən qarışmam.
 Çəkilirlər.
 
 Orxan . Teymur son səfərində, Hindistana hücum edərkən Səmərqənd inzibatını gözətmək için bəni burada bıraqdı. Ehtimal ki, yenə qalırım, o zaman istədiyimiz kibi zevq və səfaya baqarız.
-Olqa. (ətrafa baqar). Iştə Topal gəliyor. Yarın aqşam səni çinarlı bağçada havuz kənarında bəklərim.
+Olqa. (ətrafa baqar). İştə Topal gəliyor. Yarın aqşam səni çinarlı bağçada havuz kənarında bəklərim.
 Orxan . Yaxşı... (Gedir).
 Olqa. (yalnız). Xeyr, Orxan bənimdir. Onu kimsəyə verməm. (Azacıq tərəddüd). Ah, fəqət Elmas, baş vəzirin qızı Elmas!.. O bəni pək düşündürüyor.
 
@@ -217,9 +217,9 @@ Teymur. Bəxtiyar şair! Səni sərməst edən tatlı xəyal, yalnız xoş bir t
 Bununla bərabər sən pək böyüksün, əvət, sənin kibi dəyərli simaların qədr və qiyməti
 anlaşılsaydı, bənim kibi topallar soldakı sıfır qadar mə’nasız qalırdı. Siz yarasalar
 ölkəsində, korlar məmləkətində parlayan bir günəşsiniz. Əfsus ki, insan adını daşıyan
-ikiayaqlı həşərat pək qaba və pək səfil bir şey... Iştə şu qaba və miskin həşəratı uslandırmaq için, onların pas tutmuş kirli vicdanlarını yıqamaq için yalnız Teymur qılıcı lazım... Əvət sevgili şair! Insanlar mərhəmət və məhəbbətdən ziyadə dəhşət və qüvvətə tapınırlar. (Aqbuğaya). Demək, ordu tamamilə hərbə hazır, öyləmi?
+ikiayaqlı həşərat pək qaba və pək səfil bir şey... İştə şu qaba və miskin həşəratı uslandırmaq için, onların pas tutmuş kirli vicdanlarını yıqamaq için yalnız Teymur qılıcı lazım... Əvət sevgili şair! İnsanlar mərhəmət və məhəbbətdən ziyadə dəhşət və qüvvətə tapınırlar. (Aqbuğaya). Demək, ordu tamamilə hərbə hazır, öyləmi?
 Aqbuğa. Əvət, həpsi bir fərd kibi əmrə müntəzirdir.
-Teymur. Iştə kafi...
+Teymur. İştə kafi...
 Şair. Şimdi nerəyə, əcəba?
 Teymur. Mısır və Şam üzərinə.
 Şair. Fəqət bu siyasəti əsla düşünəmiyorum.
@@ -277,7 +277,7 @@ Sobutay. Yalnız Qara Yusifi himayə etmiyor, hətta Bağdad Sultanı Əhməd
 Cəlayiri də ittihadə cəlb etmiş, həm də bizim əleyhimizə...
 Teymur. (acı qəhqəhəylə). Demək düşmanlarımız ilə itilaf yapıyor, bizi hiçə
 saymaq istiyor, öyləmi? (Başını məktubdan qaldıran Divan bəyiyə) Pəki nə yazıyor?
-Divanbəyi. Təkrarə nə hacət?! Iştə Sobutayın söylədiyi kibi: saymazlıq və
+Divanbəyi. Təkrarə nə hacət?! İştə Sobutayın söylədiyi kibi: saymazlıq və
 soğuqluq... Başqa laf yoq.
 Teymur. (kinli). Saymazlıq və soğuqluq... Nə gülünc həqarət! (Hiddətlə yerindən qalqar.) Ah, saymazlıq və soğuqluq... Nə böyük cəsarət!.. Bən ondan qardaşca məhəbbət bəklərkən iştə aldığım cəvab! Qara Yusiflə Əhməd Cəlayir bəni gözəl tanıyorlar, fəqət Yıldırım!.. Yıldırım isə şərab düşkünü... Zərər yoq, o da ayıldıqdan sonra tanır. Bən İrana
 ayaq basdım, ən böyük cəngavərlər qarşımda duramayıb Mazandaran çaqqalları kibi

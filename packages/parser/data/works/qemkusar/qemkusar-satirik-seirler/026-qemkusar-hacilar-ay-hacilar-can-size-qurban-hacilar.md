@@ -25,11 +25,11 @@ Qövmi-qüttali-ərəb verdi sizə vay, hacılar!
 Kəbedən sizləro vacibdi, əvət, hifzi-bədən,
 Etməyirsiz bədəni hifzi-müraat, nədən?
 Malü canı buraxırsız nədən, ey Kəbasevən,
-Kəbənİz düzmü, əgər ac yata övladi-vətən?
+Kəbəniz düzmü, əgər ac yata övladi-vətən?
 Hacılar, ay hactlar, ay evi viran hacılar,
 Gündə min dəfə içər aileniz qan, hacılar!
 
-Pah pür xöfv-xətər, qafİIə bir yarü müin,
+Pah pür xöfv-xətər, qafiıə bir yarü müin,
 Gömülüb rikə, sizi eyləyər ərab, kemin,
 Qorxulu bir səfərə razımıdır sahibi-din?
 Haşalillah, belə bir hökmü sanam fərzül-eyn.
@@ -38,7 +38,7 @@ Yer üzündən buları məhv edə sübhan, hacılar!
 
 Sizə ağlar dağınız, daşlarınız, gölleriniz,
 Bağlanıb qanə bələşmiş ip ilə qollarımz,
-Sodd olub rah-zananİ-ərəbə yollarmız,
+Sodd olub rah-zanani-ərəbə yollarmız,
 Baz edıb malınıza ağzmı konsullarmız.
 Sizi satmış bulara dövləti-İran, hacılar,
 Axçanızla dolacaq hər qəfə-şantan, hacılar!
@@ -53,7 +53,7 @@ Dəvələr halımza eyləyir əfğan, hacılar!
 Hərəmi-Kəbəyə sükkani-səma hacibdir,
 Kəbənin hökmü müsəlmanə, əvət, cazibdir,
 Məncə bu hökmü danan mürtəd, həm kazibdir,
-Kəbədən sİteyi-erham sizə vacibdir,
+Kəbədən siteyi-erham sizə vacibdir,
 Versəniz sileyi-ərhamə əgər nan, hacılar,
 Kəbəni lütf edəcəkdir sizə yəzdan, hacılar!
 

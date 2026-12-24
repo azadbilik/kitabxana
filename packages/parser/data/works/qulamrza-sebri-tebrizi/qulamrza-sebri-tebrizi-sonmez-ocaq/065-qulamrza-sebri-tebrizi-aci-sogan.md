@@ -25,7 +25,7 @@ Acı soğan yeyirəm.
 Soruram acı soğan
 yeməyinin səbəbini.
 – Neyləyim, - deyir, -
-Pul vermİŞəm.
+Pul vermişəm.
 Canım çıxsa da
 Gərək yeyəm.
 

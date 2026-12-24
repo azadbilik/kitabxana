@@ -105,7 +105,7 @@ Kəsmə suyunu
 Avqust ayında,
 Əncirdə, nərdə
 Bal yetişdirən,
-Qora bİŞİrən
+Qora bişirən
 Qumun layında
 Bircə damcı da
 Su qalmayanda!

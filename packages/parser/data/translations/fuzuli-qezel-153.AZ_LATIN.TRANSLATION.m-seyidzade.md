@@ -21,7 +21,7 @@ Dosta yamanlıq etməyin, dostluğu möhkəm iş bilin,
 Dostluq edəndə gündə siz, dostluğu pozmayın daha.
 
 Gözləməyin rəqibdən mehrü vəfanı, ummayın,
-Incitməsin rəqib üçün ta ki, vəfalı aşina.
+İncitməsin rəqib üçün ta ki, vəfalı aşina.
 
 Qəmzənizin oxu gərək xəstələrə nəsib ola,
 Fürsəti fövtə verməyin, eyləməyin siz heç xəta.

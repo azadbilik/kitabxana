@@ -100,7 +100,7 @@ Onlar indi də gizli fəaliyyətə keçiblər.
 
 – Görməmisən? Bəs o, haradan qaçdı? Bu qapıdan başqa bizdə küçəyə çıxmağa ayrı yol yoxdur. – İzolda gözündən yaş axıda-axıda əlavə etdi: – Bir də mağazadan küçəyə yol var. Oradan çıxıb qaça bilər.
 
-İzolda yuxarı qalxdı. Mən artırmanın sağ tərəfindən musiqi mağazasına gedən taxta pillələrlə aşağı endim. Avtomatımı hazır tutmuşdum. Taxtapuşların altına baxdım. Mağazada heç kəs yox idi. Qapının  kilidi içəridən bağlanmışdı. Qatil buradan qaçmamışdı. Artırmaya çıxdım. İzolda əlləri qoynunda gəzinirdi. Qızın göz yaşları kəsil-məmişdi. Keçirdiyi qorxudanmı, ya üz vermİŞ böyük itkidən doğan dərdin ağırlığındanmı o sıxılıb balacalanmışdı. İzolda məndən xəbər aldı:
+İzolda yuxarı qalxdı. Mən artırmanın sağ tərəfindən musiqi mağazasına gedən taxta pillələrlə aşağı endim. Avtomatımı hazır tutmuşdum. Taxtapuşların altına baxdım. Mağazada heç kəs yox idi. Qapının  kilidi içəridən bağlanmışdı. Qatil buradan qaçmamışdı. Artırmaya çıxdım. İzolda əlləri qoynunda gəzinirdi. Qızın göz yaşları kəsil-məmişdi. Keçirdiyi qorxudanmı, ya üz vermiş böyük itkidən doğan dərdin ağırlığındanmı o sıxılıb balacalanmışdı. İzolda məndən xəbər aldı:
 
 – Qatil orada yoxdur?
 
@@ -126,7 +126,7 @@ Mən mətbəxin sınıq pəncərəsindən ikimərtəbəli binaya yapışan birm�
 
 – Damda gizlənənə oxşayır.
 
-Bekergilin qonşu damına açılan pəncərəsinin hündürlüyü bir metrdən azca çox olardı. Mən səs-küy salmadan dama düşdüm. Üstü dəmirlə örtülü, yaşıl rəng çəkilmİŞ damda bir neçə kərpic baca ucalırdı. Mən maili şəkildə düzəldilmiş damdan yerə aşmayım deyə asta-asta yeriyir və bacaların dalına baxırdım. Burada gözümə dəyən olmadı. Geri qayıtmaq istəyəndə damın tininə vurulmuş üçkünc, hündür reklamın arxasındakı dayaq dirəklərinin arasında bozaran bir şey diqqətimi cəlb elədi. İrəli yeriyəndə gördüm ki, adamdır. O, bayaqdan məni izləyirmiş. Yaxınlaşdığımı görüb, amiranə səslə çığırdı:
+Bekergilin qonşu damına açılan pəncərəsinin hündürlüyü bir metrdən azca çox olardı. Mən səs-küy salmadan dama düşdüm. Üstü dəmirlə örtülü, yaşıl rəng çəkilmiş damda bir neçə kərpic baca ucalırdı. Mən maili şəkildə düzəldilmiş damdan yerə aşmayım deyə asta-asta yeriyir və bacaların dalına baxırdım. Burada gözümə dəyən olmadı. Geri qayıtmaq istəyəndə damın tininə vurulmuş üçkünc, hündür reklamın arxasındakı dayaq dirəklərinin arasında bozaran bir şey diqqətimi cəlb elədi. İrəli yeriyəndə gördüm ki, adamdır. O, bayaqdan məni izləyirmiş. Yaxınlaşdığımı görüb, amiranə səslə çığırdı:
 
 – Əgər sağ qalmaq istəyirsinizsə, geri qayıdın!
 

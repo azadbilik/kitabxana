@@ -20,7 +20,7 @@ Qaşın vəhyi bizə bürhan irişdi,
 Zəhi dövlət sana həqdən irişdi.
 
 Qaşınla kirpigin Turun dağında
-Necə bir Musiyi-Imran irişdi.
+Necə bir Musiyi-İmran irişdi.
 
 Aşiq öz dərdinə çün buldu dərman,
 Həzaran hikməti-Loğman irişdi.
@@ -31,5 +31,5 @@ Neçənin dərdinə dərman irişdi.
 Fənayi-mütləq oldum eşq içində,
 Əzəldən çün tənə ol can irişdi.
 
-Itirmə Misrini sən, ey Nəsimi,
+İtirmə Misrini sən, ey Nəsimi,
 Bu Misrə Yusifi-Kən’an irişdi.

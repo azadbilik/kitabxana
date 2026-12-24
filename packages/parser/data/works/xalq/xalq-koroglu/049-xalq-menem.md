@@ -19,7 +19,7 @@ Cidanı çidaya çaladan mənəm.
 
 Səynrdnb Qıratı, kirrəm meydana,
 Qızıb çəng elərəm mərdi-mərdana,
-Hoy-hoy ilə qılınç çəkİb düşmana,
+Hoy-hoy ilə qılınç çəkib düşmana,
 Leşi leş üstündə qaladan mənəm.
 
 Koroğluyam, mən qovğadan doymaram,

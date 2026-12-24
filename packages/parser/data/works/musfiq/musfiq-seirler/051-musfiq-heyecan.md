@@ -31,7 +31,7 @@ Buna xaricdə ürəklər bulanır.
 
 Göstərib iştə beşillik planı,
 Sarsıdıb yıxdı kökündən cahanı
-Işçilər – ölkəmizin işçiləri.
+İşçilər – ölkəmizin işçiləri.
 Çünki var bizdə mətanət kəsəri.
 Böyük işlərdə irəlilərkən biz,
 Hərlənir daxili düşmənlərimiz.

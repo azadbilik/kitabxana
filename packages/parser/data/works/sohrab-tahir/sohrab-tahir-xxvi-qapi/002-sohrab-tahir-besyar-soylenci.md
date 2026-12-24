@@ -35,7 +35,7 @@ El deyib ki, gücsüz olan bic olar
 
 Besyar qızın üzü yandı, alışdı,
 Göy gözləri ulduzlar tək sayrışdı,
-Içi, üzü bir birinə qarışdı,
+İçi, üzü bir birinə qarışdı,
 Sonra durub baş başıdan soruşdu,
 El deyib ki, gücsüz olan bic olar
 

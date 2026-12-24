@@ -774,9 +774,9 @@ Bu, səadət deyil də, zillətdir.
 Şeyx Kəbir
 
 Səni annən doğurdu Turanda,
-Yaşadın bir zaman da Iranda,
+Yaşadın bir zaman da İranda,
 Kəsbi-irfan için, fəzilət için
-Sonra Iranı tərk edib gəldin,
+Sonra İranı tərk edib gəldin,
 Ərəbistanı ixtiyar etdin.
 Gənc ikən kəsbi-iştihar etdin.
 Lakin ən son yerin, zəki Sən’an!
@@ -1256,7 +1256,7 @@ Tərk qılmış cihanı Şeyx Kəbir.
 İctihadilə bəlli bir ustad.
 Bizi on yıldır eyliyor irşad.
 Şimdi əzm eyliyor də Turanə,
-Keçəcək sonra xaki-Iranə.
+Keçəcək sonra xaki-İranə.
 Bu səfərdən məramı şeyximizin,
 
 Pək böyük, pək ağırdır, iştə bilin!

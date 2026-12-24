@@ -35,7 +35,7 @@ Nəyimə gərəkdi dünyanın varı?
 
 Yan qaçıram naxələfdən, xatadan,
 Baratımı pak almışam butadan!
-Sənətimi öyrənmİŞəm atadan,
+Sənətimi öyrənmişəm atadan,
 Şeirdən saldığı izə aşiqəm.
 
 Şəmşiri yetirib tale bu yaşa,

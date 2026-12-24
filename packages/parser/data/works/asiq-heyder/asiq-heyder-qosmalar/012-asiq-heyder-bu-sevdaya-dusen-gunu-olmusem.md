@@ -18,7 +18,7 @@ Bu sevdaya düşən günü ölmüşəm.
 Həkim cərrah bilməz dərdimə çarə,
 Bu sevdaya düşən günü ölmüşəm.
 
-Istədim ki, bağban olam, bir gülə,
+İstədim ki, bağban olam, bir gülə,
 Eşq atəşı vurdu, döndüm bülbülə.
 Sevda vücuduma saldı vəlvələ,
 Bu sevdaya düşən günü ölmüşəm.

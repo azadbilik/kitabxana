@@ -81,7 +81,7 @@ Mixail Moiseyeviç:
 
 — Raz oğovoreno s Axmedom Nazaroviçem — dedi — vot on i podpişet.
 
-Mixail Moiseyeviç qımışdı. Hər ikisi hər şeyi başa düşürdü. Mixail Moiseyeviç şübhəsiz Əhməd Nəzərin yaxın zamanda gedəcəyini bilirdi. Yəqin ki, yerinə Fuadın gələcəyini də eşitmişdi. Hər ikisi onu da çox közə! bilirdi ki, bu ərəfədə Fuad heç bir dolaşıq məsələyə müdaxilə etmək istə— mir. Eyni zamanda Əhməd Nəzər də belə köçəri ovqatında ikən ayağına məs’ul bir işin pərsəngini bağlayıb getmək istəmir. Ikki ay idi ki, həmin sənəd Mixail Moiseyeviç demişkən «ot-futbolivalos ot naçalnikə k zamu, ot zama k naçalniku».
+Mixail Moiseyeviç qımışdı. Hər ikisi hər şeyi başa düşürdü. Mixail Moiseyeviç şübhəsiz Əhməd Nəzərin yaxın zamanda gedəcəyini bilirdi. Yəqin ki, yerinə Fuadın gələcəyini də eşitmişdi. Hər ikisi onu da çox közə! bilirdi ki, bu ərəfədə Fuad heç bir dolaşıq məsələyə müdaxilə etmək istə— mir. Eyni zamanda Əhməd Nəzər də belə köçəri ovqatında ikən ayağına məs’ul bir işin pərsəngini bağlayıb getmək istəmir. İkki ay idi ki, həmin sənəd Mixail Moiseyeviç demişkən «ot-futbolivalos ot naçalnikə k zamu, ot zama k naçalniku».
 
 Telefon zəng çaldı. Saat ona iyirmi beş dəqiqə işləmişdi. Fuad «başlandı» deyə düşündü, dəstəyi götürdü:
 

@@ -21,9 +21,9 @@ Deyəsən yavaş-yavaş yadınıza düşür? Bir toy, bir ehsan Şeyx Şəbansı
 
 Şeyx Şəban gödək boylu, uzun saqqallı bir kişi idi. Baharda, yayda aba bürünərdi və qış fəslində çiyninə bir Xorasan kürkü salardı. Bir nəfər deyə bilməzdi ki, mən Şeyx Şəbanın saqqalının dibini zərrəcə ağarmış görmüşəm. Heç Şeyx Şəban elə adam deyil idi. Otuz il bir abada gəzməyi, qırx il bir kürkə bürünməyi qəbul edərdi, amma saqqalına rəng və hənadan korluq verməzdi.
 
-Rəng və hənanı da həmişə əttar Kərbəlayı Məqsuddan alardı. Hər adamın satdığı hənanı bəyənməzdi. Düşəndə də deyirdi ki, Kərbəlayı Məqsudun hənası cəmi Iranda tapılmaz! Gör nədir ki, qazı ağa özü də onun hənasını işlədir və dəlilinin də ki, müqabilində heç bir irad ola bilməz. Yemək tərəfindən, həmçinin, Şeyx Şəban özünə korluq verməzdi.
+Rəng və hənanı da həmişə əttar Kərbəlayı Məqsuddan alardı. Hər adamın satdığı hənanı bəyənməzdi. Düşəndə də deyirdi ki, Kərbəlayı Məqsudun hənası cəmi İranda tapılmaz! Gör nədir ki, qazı ağa özü də onun hənasını işlədir və dəlilinin də ki, müqabilində heç bir irad ola bilməz. Yemək tərəfindən, həmçinin, Şeyx Şəban özünə korluq verməzdi.
 
-Ilin çox hissəsini toylarda, ehsanlarda plov yeyərdi. Fəqət plov olmayan günü də hökmən gərək bir abbasılıq ət alıb göndərəydi evə, ta arvad axşam abiguşt bişirsin. Əti də Şeyx Şəban qəssabdan almazdı. Qəssabbaşı İmaməli ilə müştəri idi. Nisyə ət alıb əlinə pul keçdikcə hesablaşardı. Ondan əlavə, düşəndə axşamlar yemişdən, üzümdən, qarpızdan alıb özü abanın altında evə gətirərdi.
+İlin çox hissəsini toylarda, ehsanlarda plov yeyərdi. Fəqət plov olmayan günü də hökmən gərək bir abbasılıq ət alıb göndərəydi evə, ta arvad axşam abiguşt bişirsin. Əti də Şeyx Şəban qəssabdan almazdı. Qəssabbaşı İmaməli ilə müştəri idi. Nisyə ət alıb əlinə pul keçdikcə hesablaşardı. Ondan əlavə, düşəndə axşamlar yemişdən, üzümdən, qarpızdan alıb özü abanın altında evə gətirərdi.
 
 Şeyx Şəban belə Şeyx Şəban idi.
 
@@ -91,7 +91,7 @@ Mələk nənə əvvəl diz üstə çöküb, sonra ayağa dayanıb əziyyətlə q
 
 Baharın axır ayının gözəl gecələrinin biri idi. Şərqdən əsən nəsim, güllərin, çiçəklərin və ağacların yarpaqlarının arasında aşiq və məşuqlar ürəklərini cuşa gətirən bir məqamət bərpa etmiş idi. Göyün ulduzları da guya bir-biri ilə məhəbbətdən dəm vururdular. Bədirlənmiş Ay bunların arasında ahəstə-ahəstə məbhut gəzib dünyaya tamaşa edirdi. Bülbüllər yanıqlı nəğmələr ilə ürək dərdlərini güllərə söyləyirdilər. Şəhər yatmışdı. Tək bir şəhər pasbanlığı edən xoruzlar birbirlərinə oyaq olduqlarını xəbər verirdilər.
 
-Bu gecə İki nəfərin yuxusu gəlmirdi. Bunların biri başmaqçı Məşədi Məmmədvəlinin cavan qızı Gülsüm idi. O birisinin də kim olduğunu mən deməsəm də qarelər anlarlar. Gündüzdən Şəban ona xəbər göndərmişdi ki, gecə hazır olsun ki, gəlib onu aparacağam. Ona görə Gülsümün rəxtixabına guya od dolmuşdu. Ilan vurmuş tək qıvrılıraçılırdı və vədə olunmuş fitə müntəzir idi.
+Bu gecə İki nəfərin yuxusu gəlmirdi. Bunların biri başmaqçı Məşədi Məmmədvəlinin cavan qızı Gülsüm idi. O birisinin də kim olduğunu mən deməsəm də qarelər anlarlar. Gündüzdən Şəban ona xəbər göndərmişdi ki, gecə hazır olsun ki, gəlib onu aparacağam. Ona görə Gülsümün rəxtixabına guya od dolmuşdu. İlan vurmuş tək qıvrılıraçılırdı və vədə olunmuş fitə müntəzir idi.
 
 Qarelər soruşarlar ki: – Axır Gülsümü Şəban harada görmüşdü ki, ona belə təəşşüt etmişdi?
 
@@ -101,7 +101,7 @@ Məşədi Məmmədvəli həmişə Şəbana deyərdi:
 
 – Yaxşı başmaqçı ol, mən də qızımı sənə verim!
 
-Şəban qızarıb başını aşağı dİkib, bir söz deməzdi. Uşaqlıqdan bir məhəbbət toxumu bunların qəlbinə düşüb, gəldikcə kök atıb göyərməkdə idi. Gülsüm on yaşına çatandan sonra atası ona Şəban ilə görüşməyi qadağan etdi. O gündən Şəban onu görmürdü; amma bir an – gecə, gündüz yadından çıxarda bilmirdi. Gülsümün atasının onu Şəbana vermək fikri var idi; amma o gündən ki, Şəban başmaqçılığı unudub oğurluğa, qumara və sair bəd əməllərə qurşandı, Məşədi Məmmədvəli fikrini dəyişib deyirdi: – “Qızımı parça-parça edib itlərə ataram, amma Şəbana vermərəm”.
+Şəban qızarıb başını aşağı dikib, bir söz deməzdi. Uşaqlıqdan bir məhəbbət toxumu bunların qəlbinə düşüb, gəldikcə kök atıb göyərməkdə idi. Gülsüm on yaşına çatandan sonra atası ona Şəban ilə görüşməyi qadağan etdi. O gündən Şəban onu görmürdü; amma bir an – gecə, gündüz yadından çıxarda bilmirdi. Gülsümün atasının onu Şəbana vermək fikri var idi; amma o gündən ki, Şəban başmaqçılığı unudub oğurluğa, qumara və sair bəd əməllərə qurşandı, Məşədi Məmmədvəli fikrini dəyişib deyirdi: – “Qızımı parça-parça edib itlərə ataram, amma Şəbana vermərəm”.
 
 Gülsümə atasının bu qərarı belə təsir etmişdi ki, yazıq qız gündəngünə mum kimi əriməkdə idi. Məşədi Məmmədvəli də qızının naxoşluğunu səhl bilib ona əlindən gələn müalicəni edirdi. Şəban, ağıçı Mələk nənəni Gülsümün yanına göndərəndən qabaq özünə söz vermişdi ki, əgər Gülsüm bunun evində arvad olsa, o da bəd əməldən əl çəkib, ticarətə yapışacaq.
 
@@ -145,7 +145,7 @@ Cümə axşamı, müəyyən vaxtda Məşədi Məmmədvəli samavarı ağacın al
 
 Bu əsnada qazı, İki nəfər molla və neçə nəfər ağsaqqal təşrif gətirdilər. Gələn qonaqların arasında Şəban da görünürdü. Qonaqlar bir-bir salam verib əyləşdilər. Amma Şəban hamıdan dalda başını aşağı salmış dayandı. Qazı üzünü Məşədi Məmmədvəliyə tutub bir növ nitq söylədi:
 
-– Məşədi, müsəlman taifəsinin gözəl bir adəti var. Bir şəxs görürsən gedib bir ayrı şəxsi öldürür. Sonra haman qatil gəlib məqtulun evinə girəndə, onun təqsirindən keçirlər. Sən belə güman et ki, bu oğlan sənə çox əziz olan bir vücudun qatilidir. İndi biz onu sənin qulluğuna gətirmişik. Gərək bizim xatirimizi mülahizə edib bunun təqsirindən keçəsən. Doğrudur, bu çox qəbih əməl tutub. Sənin namına toxunub, amma sən özün də cavan olubsan və yaxşı bilirsən ki, cavan naqisül-əql olar; bundan əlavə gərək bunun cavanlığını mülahizə edib təqsirindən keçəsən. Ta bu, bu gündən sənə oğul olsun. Sənin qızın da bunun evindədir. Sənin və anasının həmişə korluğunu çəkir. Gərək ona da rəhm eləyəsən; məsəldir: “Insan, övladının ətini yesə də sümüklərini çölə atmaz”.
+– Məşədi, müsəlman taifəsinin gözəl bir adəti var. Bir şəxs görürsən gedib bir ayrı şəxsi öldürür. Sonra haman qatil gəlib məqtulun evinə girəndə, onun təqsirindən keçirlər. Sən belə güman et ki, bu oğlan sənə çox əziz olan bir vücudun qatilidir. İndi biz onu sənin qulluğuna gətirmişik. Gərək bizim xatirimizi mülahizə edib bunun təqsirindən keçəsən. Doğrudur, bu çox qəbih əməl tutub. Sənin namına toxunub, amma sən özün də cavan olubsan və yaxşı bilirsən ki, cavan naqisül-əql olar; bundan əlavə gərək bunun cavanlığını mülahizə edib təqsirindən keçəsən. Ta bu, bu gündən sənə oğul olsun. Sənin qızın da bunun evindədir. Sənin və anasının həmişə korluğunu çəkir. Gərək ona da rəhm eləyəsən; məsəldir: “İnsan, övladının ətini yesə də sümüklərini çölə atmaz”.
 
 Qalan qonaqlar da həmçinin Məşədi Məmmədvəlini səsə, küyə basıb Şəbanı çəkdilər ortaya. Şəban isə irəli gəlib qayınatasının əlindən öpdü, qonaqlar da Məşədi Məmmədvəlini Şəbanın üzündən öpməyə vadar etdilər.
 
@@ -171,7 +171,7 @@ Nazir bir ayrı otağa keçib Səlmanı da oraya çağırdı:
 
 – Bu nə sözdür? Məgər Arakelin dükanının yaran sənə məlumdur?
 
-– Bəli, məlumdur; təvəqqe edirəm ki, bu gecə gedib başmaqçı oğlu Şəbanın evini axtarasınız. Əgər Arakelin şeylərindən onun evində tapılmasa, cavabdehində mənəm. Istəyirsiniz siz qayıdınca mən buradan getməyim; əgər ərzim yalan çıxsa, mənim özümü dustaqxanaya göndərə bilərsiniz.
+– Bəli, məlumdur; təvəqqe edirəm ki, bu gecə gedib başmaqçı oğlu Şəbanın evini axtarasınız. Əgər Arakelin şeylərindən onun evində tapılmasa, cavabdehində mənəm. İstəyirsiniz siz qayıdınca mən buradan getməyim; əgər ərzim yalan çıxsa, mənim özümü dustaqxanaya göndərə bilərsiniz.
 
 Şəban yatmışdı. Gecənin yarısı darvazanın döyülmək səsi onu oyatdı. Durub çiyninə bir yapıncı salıb qapıya çıxdı.
 
@@ -213,7 +213,7 @@ Xalq çəkiləndən sonra plovu ortalığa qoyub Məşədi Məmmədvəli, Şəba
 
 Məşədi Məmmədvəli dedi:
 
-– Bala, Şəban, mənim sinnim yetmişdən addayıb. Gözlərim çoxdan xarab olub. Iş görə bilmirəm. Məni sən bu halda qoyub hara gedirsən? Mən bilirəm, sənin əlində mayan yoxdur. Yaxşı olar ki, hamımız bir evə yığılaq. Bu evi də sataq, əlində maya qayır, dolandır.
+– Bala, Şəban, mənim sinnim yetmişdən addayıb. Gözlərim çoxdan xarab olub. İş görə bilmirəm. Məni sən bu halda qoyub hara gedirsən? Mən bilirəm, sənin əlində mayan yoxdur. Yaxşı olar ki, hamımız bir evə yığılaq. Bu evi də sataq, əlində maya qayır, dolandır.
 
 Belə də elədilər. Şəban köçdü öz evinə və bir neçə gündən sonra Məşədi Məmmədvəlinin evini səkkiz yüz manata satdılar. Şəban yenə bir dükan açıb başladı gön alış-verişinə. Amma bu dəfə Şəbanın işi tərəqqi edə bilmirdi. Əvvələn, qocalmışdı, əlavə, ticarətdən on altı ilin müddətində yadırğamışdı və yeməyi, geyməyi, qonaqlığı çox dost tutduğundan, gündə İki manat qazananda üç manat xərc edirdi. Bu da ticarət qaydası deyildir:
 

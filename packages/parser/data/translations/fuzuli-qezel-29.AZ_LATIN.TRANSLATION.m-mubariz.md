@@ -21,7 +21,7 @@ Mərdümi-çeşmim də olsa, istəməm görsün gözüm,
 Sənsiz, ey göz mərdümü, aləm mənə lazım deyil.
 
 Saqiya, mey paylayanda camımı tök torpağa,
-Içmərəm mey, xatiri-xürrəm mənə lazım deyil.
+İçmərəm mey, xatiri-xürrəm mənə lazım deyil.
 
 Göz yaşım şadlıq büsatın sel kimi eylər xərab,
 Gül üzün yox, dideyi-pürnəm mənə lazım deyil.

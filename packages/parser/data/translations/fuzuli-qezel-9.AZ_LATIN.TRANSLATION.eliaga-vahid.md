@@ -26,7 +26,7 @@ Yanmasa hali-dili-zarimə, ey qaşı kəman!
 Dərdi-eşqinlə bütün aləm olub düşmənimiz,
 Bu səfayə həsəd etdi fələki-kəcdövran.
 
-Istəyirdim rəhi-eqşində sədaqətli olam,
+İstəyirdim rəhi-eqşində sədaqətli olam,
 Neyləyim, vermədi ömrüm bu təmənnadə aman.
 
 Eşq feyzilə yetib məqsədə, xoşbəxt olduq,

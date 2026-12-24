@@ -108,11 +108,11 @@ Dostumun sözləri məni xəyaldan ayırdı:
 
 – Bəli, mən bu qızın acı taleyini onunla rastlaşdığım ilk dəqiqələrdən hiss etmişdim.
 
-Onları bir də dörd gündən sonra gördüm. Bu dəfə əri çimərliyə özü ilə hava döşəyi də gətirmişdi. Mən sahilə yaxınlaşanda kİŞi hava döşəyində üzürdü. O, döşəkçənin üstündə uzanmışdı, Turan da onun həndəvərində hərlənirdi. Qıza yenə acıdım. Əri onu sanki öz hava döşəyinə bağlamışdı. Dayazda çimməyə alışmayan Turan bir azdan sudan çıxıb sahil qumsallığında uzandı. Çoxmu keçdi, azmı keçdi, bilmirəm. Birdən sahildən qopan səsə boylandım.
+Onları bir də dörd gündən sonra gördüm. Bu dəfə əri çimərliyə özü ilə hava döşəyi də gətirmişdi. Mən sahilə yaxınlaşanda kişi hava döşəyində üzürdü. O, döşəkçənin üstündə uzanmışdı, Turan da onun həndəvərində hərlənirdi. Qıza yenə acıdım. Əri onu sanki öz hava döşəyinə bağlamışdı. Dayazda çimməyə alışmayan Turan bir azdan sudan çıxıb sahil qumsallığında uzandı. Çoxmu keçdi, azmı keçdi, bilmirəm. Birdən sahildən qopan səsə boylandım.
 
 – Kişi köməyə çağırır, – deyə kimsə çağırırdı.
 
-Turan tərəfə baxdım, o da bu səsi eşitcək, hövlnak yerindən qalxı» dənizə cumdu. Hava döşəyi sahildən xeyli aralanmışdı. Görünür, kİŞi mürgü vurduğundan bunun fərqinə varmamışdı. Döşəyin üstündə uzandığı halda əl-qolunu oynada-oynada köməyə çağırırdı. Mən də özümü suya atdım. Çünki döşək dördüncü xəndəyə çatardısa, onu xilas etmək çox çətin olacaqdı. Qorxdum ki, Turan bu işin öhdəsindən gələ bilməyə. Qıza çatıb, onu geri qaytardım. “Siz qayıdın, – dedim. –
+Turan tərəfə baxdım, o da bu səsi eşitcək, hövlnak yerindən qalxı» dənizə cumdu. Hava döşəyi sahildən xeyli aralanmışdı. Görünür, kişi mürgü vurduğundan bunun fərqinə varmamışdı. Döşəyin üstündə uzandığı halda əl-qolunu oynada-oynada köməyə çağırırdı. Mən də özümü suya atdım. Çünki döşək dördüncü xəndəyə çatardısa, onu xilas etmək çox çətin olacaqdı. Qorxdum ki, Turan bu işin öhdəsindən gələ bilməyə. Qıza çatıb, onu geri qaytardım. “Siz qayıdın, – dedim. –
 
 Arxayın olun ki, mən ərinizi sağ-salamat sahilə çıxaracağam”. Özüm isə sürətlə irəli üzməyə başladım. KİŞinin səsi hələ də eşidilirdi: “Tez olun, tez olun”. Döşəyə yaxınlaşanda Turanı da yanımda gördüm.
 

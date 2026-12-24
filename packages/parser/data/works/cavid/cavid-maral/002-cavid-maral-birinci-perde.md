@@ -199,11 +199,11 @@ Bəypolad. Vəzifəm, rəsmi vəzifədir əfəndim, bir az daha geciksəm boynum
 Turxan bəy. Bu şura niçindir, əcəba?
 Bəypolad. Dəmiryol məsələsinə aiddir, əfəndim!
 Turxan bəy. Pəki, bu gəlib-getməkdən biz nə anladıq?!
-Bəypolad. Inşallah, yenə görüşürüz.
+Bəypolad. İnşallah, yenə görüşürüz.
 Bu sırada Bayram şaşqın bir halda daxil olur, yenə ətrafı gözdən keçirir, bir daha ciblərini yoqlar. Boş qədəhləri toplayıb götürmək üzrə ikən bir-ikisini düşürür.
 Turxan bəy. Nə olursun, bə!? Çıldırdınmı?!
 Bayram. Əfəndim, əfv edərsiniz... (Yaşarmış gözlərini silərək).
-Ah, bilməm çaldılarmı? Kəndimmi düşürdüm? Iki aylıq maaşım qoltuq cibimdə idi... (Hönkür-hönkür ağlayaraq). Getdi,  əvət, getdi... Bütün  əməyim hədər oldu, getdi...
+Ah, bilməm çaldılarmı? Kəndimmi düşürdüm? İki aylıq maaşım qoltuq cibimdə idi... (Hönkür-hönkür ağlayaraq). Getdi,  əvət, getdi... Bütün  əməyim hədər oldu, getdi...
 Bəypolad (kəskin və hiddətli bir tevr ilə Bayrama). Gəl buraya, oğlum!
 Bayram ona yaqlaşır və donuq bir vəziyyətlə baqıb dururkən Bəypolad sərt və atəşli bir sillə eşq edər, məclisdəkiləri dərin bir heyrət alır, Bayram da durduğu yerdə dona qalır.
 Bəypolad (Bayrama). Qeyb etdiyin para nə qadardi?

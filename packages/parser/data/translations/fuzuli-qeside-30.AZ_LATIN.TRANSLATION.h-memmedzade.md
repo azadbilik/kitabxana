@@ -23,7 +23,7 @@ Sənin türbən çevrəsindəkilər qəndil deyil, səni təvaf etmək üçün,
 Işıqlı könüllər sıraya düzülmüşlər.
 
 Sənin rəmzlərini alçaqlar dərk elə bilməzlər,
-Inci hara, tısbağanın üzgüçülüyü hara.
+İnci hara, tısbağanın üzgüçülüyü hara.
 
 Su Kövsərdən, ot behiştdən belə olsa,
 Bu su və o ot sənin Düldülün üçün gəlmişdir.
@@ -38,7 +38,7 @@ Adəm öz nəslindən səni seçdi,
 Atanın sevgisindən övladın nütfəsi bəlləndi.
 
 Sənin zatının sirrini tanımağa necə nail ola bilər O adam ki, “mən ərəfə” məzmunundan xəbəri olmaya?
-Istərəm gündə min kərə sənin təvafına çatam,
+İstərəm gündə min kərə sənin təvafına çatam,
 
 Çünki hər təvafda günahımın yükü yüngülləşir.
 Sümüyümün iliyi sənin sevginlə yoğrulmuşdur,

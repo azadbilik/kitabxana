@@ -138,7 +138,7 @@ Səltənət (məraqlı). Kimdən? Şahmardanmı?
 Bəypolad. Xayır, Şahmardan deyil, fəqət ona dairdir...
 Səltənət . Pəki, nə var? Nə olmuş?
 Bəypolad (kəskin və mə’nalı bir ahənglə). Şahmar bəy yeni sevmiş olduğu bir rus qızı için intihar etmiş!..
-Səltənət . Nə? Intiharmı?
+Səltənət . Nə? İntiharmı?
 Bəypolad (soğuqqanlı). Əvət!
 Səltənət (sinirli). Nişanlısı olduğu halda, öyləmi?
 Bəypolad. Əvət!

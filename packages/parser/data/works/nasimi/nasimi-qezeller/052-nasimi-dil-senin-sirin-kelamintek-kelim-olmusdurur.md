@@ -19,7 +19,7 @@ Can sana bir bəndeyi, əlbət qədim olmuşdurur.
 Müshəfi-hüsnündə şol hərfü xətü xalın sənin,
 Sətri-bismillahir-rəhmanir-rəhim olmuşdurur.
 
-Istivadan zülfünüz cənnətdə ey huriliqa,
+İstivadan zülfünüz cənnətdə ey huriliqa,
 Əhli-imana siratül-müstəqim olmuşdurur.
 
 Nəmdürür eynim bu sevdadan həmişə kim, nədən;

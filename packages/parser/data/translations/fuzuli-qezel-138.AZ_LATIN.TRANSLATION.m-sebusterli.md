@@ -17,7 +17,7 @@ Edər üftadələrindən bu qədər lütfünü kəm.
 Nə qədər möhnəti-zülfünlə əyilsin qəddim
 Nə qədər könlümü tənhalıq edə munisi-qəm.
 
-Istiqanlı həna rəngində deyildir nəfəsim,
+İstiqanlı həna rəngində deyildir nəfəsim,
 Rəhm edib ol sənəmin tutsun əlindən möhkəm.
 
 Ağlayır göydə mələklər mənə, yerlərdə bəşər,

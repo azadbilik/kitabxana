@@ -15,7 +15,7 @@ status: DRAFT
 *İçəridə daha geniş salon, masalar və dans yerləri var. Sol Masada ArifləRə ’ n a... Sağda alman,*
 *italyan və yapon nümayəndələri... Ortada ingiliz lordu yalnız oturmuşdur.*
 
-**Arif**. Nə məraqlı bir səyahət! Gör təsadüf bizi haralara gətirib çıqardı. Bir yandan Ispaniya faciələrini seyr etdik, bir yandan sülh qurultayını dinlədik. Imdi Isveçrənin parlaq salonlarındayıq. (İçəriyi göstərir) Baqsana, onların çoqu cəmiyyəti-əqvam ə’zalarıdır.
+**Arif**. Nə məraqlı bir səyahət! Gör təsadüf bizi haralara gətirib çıqardı. Bir yandan İspaniya faciələrini seyr etdik, bir yandan sülh qurultayını dinlədik. İmdi İsveçrənin parlaq salonlarındayıq. (İçəriyi göstərir) Baqsana, onların çoqu cəmiyyəti-əqvam ə’zalarıdır.
 
 R ə’ n a. Təəssüf ki, bu adamlar sülh için az iş görmüşlər.
 

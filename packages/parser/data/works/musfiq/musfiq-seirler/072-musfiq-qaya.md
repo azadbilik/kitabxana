@@ -112,7 +112,7 @@ Mənim teatroya çox marağım var!
 Böyük çarpışmalar, qızğın davalar
 İnsan sürdüyü ömrü andırır,
 Adamın qanını alovlandırır.
-Yenə keçən gecə "Iblis"ə getdim,
+Yenə keçən gecə "İblis"ə getdim,
 Bilsən nələr gördüm, nələr eşitdim!
 Orda bəyəndiyim bir yaxşı söz var:
 "Biz dağlara hökm edən krallar".
@@ -309,7 +309,7 @@ Parladı bıçaqlar, zağlı finkələr;
 "Aman, zalım!" – deyə düşdü bir nəfər.
 Bu vuruşanları aralayandı,
 Bıçaq sinəsinə heçdən dayandı.
-Indi məclisdə bir dərin hüzün var,
+İndi məclisdə bir dərin hüzün var,
 Fəqət sanmayınız barışacaqlar.
 Bunların acığı göylərə sığmaz.
 Polad da quşbazdır, Mişka da quşbaz.
@@ -353,7 +353,7 @@ O, bəzən özünü boğmaq istəyir,
 Xayır, ey küçələr kralı Qaya!
 Ey yorğun, qanadı yaralı Qaya!
 Bir dəfə əl çəkib sən keçmişindən,
-Islahat evində olan işindən
+İslahat evində olan işindən
 Bərk yapış, o səni hər düşüncədən,
 Əzabdan, qayğıdan və işgəncədən,
 Qurtarar. Bu gözəl, geniş dünyaya
@@ -536,7 +536,7 @@ Bu sonu uçrumlu, fəlakətli yol.
 (Əl verib küsküncə ayrılır.)
     -Biri**
 Ay canım, bəri gəl, o bir kənəkdir,
-Işi molla kimi vəz eyləməkdir.
+İşi molla kimi vəz eyləməkdir.
 Sən də ki, günahkar bir uşaq kimi…
 Əsirsən önündə bir yarpaq kimi,
     -Mişka**
@@ -570,7 +570,7 @@ Onlar oxudular, adam oldular,
 Bir kəhkəşan kimi cığır buldular.
 Oxucu, dediyim sanma xəyaldır,
 Buna qəhrəmanım Qaya misaldır.
-Indi gəncliyini keçirir Mişka,
+İndi gəncliyini keçirir Mişka,
 Zənnimcə yaşlıdır Qayadan bir az.
 Onun yolu başqa, bununku başqa,
 Biri tələbədir, digəri quşbaz.

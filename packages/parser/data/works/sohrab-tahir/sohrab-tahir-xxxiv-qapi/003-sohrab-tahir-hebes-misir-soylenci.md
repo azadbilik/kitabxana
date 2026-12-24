@@ -46,141 +46,141 @@ Tunq əl atsa bizə qarşı yarağa,
 Həbəşləri verrəm onda qabağa,
 
 Sonra Misri qaldıraram ayağa,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Üztut ollam “Aman” tanrı adına,
 Döyüşərəm onla addım addıma,
 Çağıraram Balasqeli yardıma,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunq çaparaq Çil-çilatı yormuşdu,
 Yolu üstə beş min Həbəş durmuşdu,
 Qabağına nə çıxmışdı, qırmışdı,
 Vurub çayı, gölü, çəni yarmışdı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Firon kəsdi qabağını Tunqərin,
 Ancaq nədən əsməkdəydi əlləri,
 Çıxdı Tunqun qabağına öndəri,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Dedi: – Qayıt,tez ol burdan geriyə,
 Firon deyir, əgər gəlsə bəriyə,
 Nil Turanı qabağından kürüyər,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunqər dedi: – Verin oğlum Çatanı,
 Yoxsa tutub yandıraram hər yanı,
 Mən saymaram sənin kimi qabanı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Bunu deyib Tunqər vurdu bizucu,
 Sora çəkdi qoşa tiyə qılıncı,
 Öndər qaldı at üstündə ölümcül,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Firon çıxdı irəliyə acıqlı,
 Bir az kobud, bir azcana qılıqlı,
 Üzü soyuq, gözü parlaq-işıqlı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Dedi: – Oğlun Çatan Nildə boğulub,
 Yeri-yurdu, ev-eşiyi dağılıb,
 O şəhərdə şahlıq yeri yığılıb,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunqər dedi: – Mənim oğlum dustaqdır,
 O, döyüşdə, Firon, səndən qoçaqdır,
 Sənin payın burda qandır, yaraqdır,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Yenə çıxdı irəliyə bir öndər,
 Dedi: – Gündə bir dil bilən biləndər,
 Çatan şahdan soraq tutsun birtəhər,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunqər daha gözləmədi, bağırdı,
 Toplumunu irəliyə çağırdı,
 Vurdu, öndər yerə yatdı, çığırdı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 – Hara qaçdı-dedi-tutun Fironu,
 O düzəldib bu yalanı, oyunu,
-Ipə keçsin gərək onin boyunu,
-Inam gücdür, ancaq o da azalır.
+İpə keçsin gərək onin boyunu,
+İnam gücdür, ancaq o da azalır.
 
-Iki toplum cumdu biri-birinə,
+İki toplum cumdu biri-birinə,
 Qan sıçradı üzə yağış yerinə,
 Qan laxtası döndü alın tərinə,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 “Vurun”-“qırın”, çığır-bağır, sızıltı,
 Son sızıltı, son söz, son səs, bağırtı,
 
 Yaralarda zoqquldayan gizilti,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunq sıranı qılınc ilə darayır,
 Vurur, qırır, yarır, yorur, arayır,
 Qalxır göyə acıqanın harayı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Bundan bir-bir, ondan isə yüz ölür,
 Çoxu qaçır, haray çəkir,”Turq gəlir”,
 “Döyüş bəsdir” səsləncləri yüksəlir,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Külək vurur, qanlı bığ, saç yellənir,
 Kəsik başlar, kəsik qollar hellənir,
 Dörd bir yanda ac qurd, tülkü sülənir,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Firon qaçır, tapılmayır izi də,
 Qaçır gedir, toplumu da, özü də,
 Nələr olur, gör, yüngülcə küsüdən,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 ***
 
 Firon yeni toplum qatır döyüşə,
 Yaraqlılar çatır sayda beş-beşə,
 Gəlir özü Tunqər ilə görüşə,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Deyir: – Qayıt, götür, apar Çatanı,
 Sən düşübsən, o qorusun Turanı,
 Bundan artıq pozma bizim aranı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Toplumundan çox qırılıb, az qalıb,
 Sən də dincəl, üzün-gözün saralıb,
 Üç bir yandan qaçan yolun daralıb,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunq bağırdı: – Bizimkilər, irəli!
 Beş öldürsün acıqandan hər dəli,
 Durun, yıxın qalsanız da təkəlli,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 O, dolaq ip atdı, tutdu Fironu,
 Keçdi ipə Firon şahın boyunu,
 Atdan yıxdı, o leş yeyən quzğunu,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Turq atanın səsi gəldi uzaqdan,
 Tunqər yardım gözləyirdi bayaqdan,
 Toplum yenə bərk yapışdı yaraqdan,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Tunq, Turq, bir də Şimşəkqılınc, Şimşəkat,
 Artdı yenə döyüş, vuruş, çathaçat,
 Topuğacan qanlı palçıq, bathabat,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 Acıqanın sıraları yarıldı,
 Atlar, qıçlar, qollar, başlar yoruldu,
 Basar, basıq bir-birindən ayrıldı,
-Inam gücdür, ancaq o da azalır.
+İnam gücdür, ancaq o da azalır.
 
 ***
 

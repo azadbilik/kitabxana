@@ -40,7 +40,7 @@ Bircə milçək tutan kimi hey sümürür, hey sorurlar?
 Yan-yanaşı ömür sürür halalzadə, haramzadə!
 
 – Doğrudanmı kərtənkələ ağrı verir ilanlara?
-– EşitmİŞəm, görməmişəm, gəl inanaq olanlara.
+– Eşitmişəm, görməmişəm, gəl inanaq olanlara.
 
 – Əmi, tutub ilanı sən bir bankaya salarsanmı?
 Ya spirtdə, ya spirtsiz mənim üçün saxlarsanmı?

@@ -20,7 +20,7 @@ Hardan o bilmiş ki, mən yarı cəfakər istərəm.
 Kimsə şərh etməz ona mən çəkdiyim möhnətləri,
 Ahü naləmdən məni duysun o dildar istərəm.
 
-Istəməzdim yar girsin bir kəsin röyasına,
+İstəməzdim yar girsin bir kəsin röyasına,
 Ağlaram sübhə qədər, çün xəlqi bidar istərəm.
 
 Qorxaraq, gəlməz xəcalətdən mənə sarı əcəl,

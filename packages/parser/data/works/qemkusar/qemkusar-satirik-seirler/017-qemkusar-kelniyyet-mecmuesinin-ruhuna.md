@@ -34,13 +34,13 @@ Dözməz beie tövhinlərə ərbabi-həmiyyət.
 
 Yetdin yetənə, yetməyənə bir təpik atdın,
 Vicdanını, imanını bircə pula satdm,
-Şeyxİ, qazım, xanı, bəyi bir-birə qatdın,
+Şeyxi, qazım, xanı, bəyi bir-birə qatdın,
 İcma eləyib qıldılar axır sənə nifrət.
 
 Tutdun yaxasından Bakımn həftede yazdm ,
-Milyonçu, zavodçu demədən2 beyninİ qazdm,
+Milyonçu, zavodçu demədən2 beynini qazdm,
 Uprava, qlasnı bağınb kefləri pozdun,
-Saldın Bakıya həftədə bir şuri-qİyamət.
+Saldın Bakıya həftədə bir şuri-qiyamət.
 
 Sancdın hamım, birbabir oldu səne bədxah,
 Çün qarğıya düşdün, səni tutdu belə, Allah.
@@ -49,10 +49,10 @@ Dindarlann batini göstərdi kəramət.
 
 Axır səni atdı bakulu, eylədi bayqot,
 Dəftı etmək üçün qazdı qəbir, sazladt tabut,
-Çıxdın puça, ömr eyləmədin, tapdı sənİ mövt,
-Bu xalq getirməz dilinə doğru, həqİqət.
+Çıxdın puça, ömr eyləmədin, tapdı səni mövt,
+Bu xalq getirməz dilinə doğru, həqiqət.
 
-Millət ki, alır feyzİni təsbihü qəbadən,
+Millət ki, alır feyzini təsbihü qəbadən,
 Millet ki, çəkir nəşənı nəleynü ridadən.
 Asudə tamamilə bu gün cunu cəradən,
 Göstərməyəcək qeyrətini, bir də ne qeyrət!

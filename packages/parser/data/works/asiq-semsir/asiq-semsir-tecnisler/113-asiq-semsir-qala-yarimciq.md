@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=159
 status: DRAFT
 ---
-Bir barı çəkmİŞəm sözdən, şeirdən,
+Bir barı çəkmişəm sözdən, şeirdən,
 Köməkdar ol, qoyma qala yarımçıq!
 Görüm deyərsənmi başa çatmasın,
 Qıyarsanmı belə qala – yarımçıq?

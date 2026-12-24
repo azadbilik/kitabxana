@@ -17,7 +17,7 @@ Dədəm, xoş gəldin, xoş gəldin!
 Bizi sevib sevindirdin,
 Dədəm, xoşgəldin, xoş gəldin!
 
-Iki can idik birləşdik,
+İki can idik birləşdik,
 Məhəbbət qapısın aşdıq,
 Şükür didara irişdik,
 Dədəm, xoş gəldin, xoş gəldin!

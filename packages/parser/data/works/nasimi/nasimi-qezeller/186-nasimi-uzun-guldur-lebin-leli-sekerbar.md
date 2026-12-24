@@ -20,7 +20,7 @@ Mən aşiq olmuşam şol xəttü xala,
 Əgər qanım tökərsən, əllərin var!
 
 Mənəm yardan cüda, ol yar məndən,
-Ilahi, olmasın hiç kimsə biyar!
+İlahi, olmasın hiç kimsə biyar!
 
 Ayağın torpağından tutiyatək,
 Həzaran müştəri vardır xəridar.

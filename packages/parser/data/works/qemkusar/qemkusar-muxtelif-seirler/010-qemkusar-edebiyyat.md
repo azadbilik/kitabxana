@@ -16,7 +16,7 @@ Bır hökumət tazə çıxmış, İsmi-Azərbaycan,
 Şəkli cümhuri, idarə üzvü yeksər bəylə xan.
 Heç görübsüzmü ki, olsun kəlləyə qurtdan çoban?
 Bir nəfər xalis rəiyyət kabinedə yoxdur, inan,
-Əlaman bu müstəbİdlərden, ilahi, əlaman!
+Əlaman bu müstəbidlərden, ilahi, əlaman!
 
 Hər şehərda xandır, eyandır keçib iş başına,
 Hər cəhətdən üz görür öz qövmu, öz qardaşma.
@@ -31,7 +31,7 @@ Bax nə cür bu zülmdən qan ağlayırlar hor zaman,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
 Nəql edim bir-bir seno mən hər yerin əhvalını,
-Kəndlinİn, rəncbər, əkinçİ, fəhlənin bil halını,
+Kəndlinin, rəncbər, əkinçi, fəhlənin bil halını,
 Bax, düşün, gör onların idbarmı, iqbalını,
 Qalma qəflət uyqusunda, dur, gözün aç, bir oyan!
 Əlaman bu müstobidlərdən, ilahi, əlaman!
@@ -46,11 +46,11 @@ Bəh, nə məbuslar kı, tann bədnəzərdən saxlasın,
 Qıymasm canlanna, hər şur-şerdən saxlasın,
 Qəlblərin sinsitməsin, qəmdan, kədordən saxlasın,
 Çünki millət onlara mərhuni-minnətdir hər an,
-Əlaman bu müstəbİdlərdən, ilahı, əlaman!
+Əlaman bu müstəbidlərdən, ilahı, əlaman!
 
 Var o cür məbus osla anlamaz besət nədir,
 Parlaman nə, üzv nə, bu vəz, bu halət nedir,
-Kimdi millet, kİmdİ dövlət, bu qedər bidət nədir,
+Kimdi millet, kimdi dövlət, bu qedər bidət nədir,
 Çünki onda ne fərasət var, nə təqriri-beyan,
 Əlaman bu müstəbidlərden, ilahi, elaman!
 
@@ -66,9 +66,9 @@ Kim bu bəylərdən səvay bu vəzidən xoşhal olur,
 Hər tərefden ərşə qalxıbdır bütün ahü fəğan,
 Əlaman bu müstəbidlərdən, İlahi, əlaman!
 
-Vardı min dinsİz-İmansız, hər biri milyon yeyib,
+Vardı min dinsiz-İmansız, hər biri milyon yeyib,
 Beş gün aqdəm lüt gəzərkən indi xəz paltun geyib,
-Doğrudur həqqən, keçonlər mətləbin lubbün deyİb,
+Doğrudur həqqən, keçonlər mətləbin lubbün deyib,
 İndi bülbüllər yerində qarğalar tutmuş məkan,
 Əlaman bu müstəbıdlərdən, ilahi, əlaman!
 
@@ -80,11 +80,11 @@ Köhnə İstibdad düşdü, parladı tərzi-cədid,
 
 Leyk, heyf olsun, üzü bir binəvanın gülmədi,
 MİUəti-cahil bu feyzin qürb-qədrin bilmədi,
-Fəhlənin bir kəs üzündən əşkİ-aluı silmədi,
+Fəhlənin bir kəs üzündən əşki-aluı silmədi,
 Canəverlər əl-qol açdı, oldu zaiımlar əyan,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
-İndİ getsən hər mahala hər yetən dad eyləyir,
+İndi getsən hər mahala hər yetən dad eyləyir,
 Dövreyi-mənhusi-istibdadı dəryad eyləyir,
 Bəs ki xanlar, bəs ki bəylər zülmü bidad eyləyir,
 Qalmayıbdır rencbərlərdə dəxi tabü təvan,
@@ -97,7 +97,7 @@ Qalmaz axırda bu cür bivaye millətdən nişan,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
 Çünki bu millət susayıb bir-birinin qanma,
-İndi fürsotdİr, düşüb qardaş qardaş canına,
+İndi fürsotdir, düşüb qardaş qardaş canına,
 Göziəri qızmış, qudurmuş, getmək olmaz yanına,
 Ol səbəbdəndir olur gündən-günə işlər yaman,
 Əlaman bu müstəbidlərden, ilahi, elaman!

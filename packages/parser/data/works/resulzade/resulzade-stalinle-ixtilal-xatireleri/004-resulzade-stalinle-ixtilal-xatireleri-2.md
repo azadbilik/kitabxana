@@ -19,7 +19,7 @@ pinəçi ailəsində doğulmuş oğlan Kremldə dünyanın ən böyük
 imperatorluğunun ən böyük diktatoru olaraq öldü” - deyə
 başlayır.
 Həqiqətən də bəşəriyyətin yaşadığı bütün dünya tarixində
-Iosif Vissarionoviç Cuqaçvili - Stalindən daha mütləq hökmdar
+İosif Vissarionoviç Cuqaçvili - Stalindən daha mütləq hökmdar
 yoxdur. Mühüm dərəcədə onun şəxsi fəaliyyətilə yaradılmış
 Sovet rejimindən daha totalitar bir rejim dünyada mövcud olmamışdır.
 Dövrümüzün tarixini yazanlar tarixin bu ən böyük müstəbidi haqqında
@@ -55,5 +55,5 @@ Moskvada iki il və Moskvadan qaçış fəsillərini ehtiva edən bu xatirələr
 tarixçilərin işinə yarayarsa, sərf edilən əmək boşa getməmiş olar qənaətindəyəm.
 Bu xatirələri Stalin həyatda ikən edilən bəzi təkliflərə rəğmən nəşr etmək
 istəməmişdim; çünki obyektiv olaraq nəql olunacaq hadisələrin bir qismi, bir
-baxımdan, qərəzli izaha yer qoya bilərdi. Indi isə bu ehtimal meydandan qalxmış,
+baxımdan, qərəzli izaha yer qoya bilərdi. İndi isə bu ehtimal meydandan qalxmış,
 Stalin artıq tarixə qarışmışdır.

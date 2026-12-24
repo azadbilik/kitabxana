@@ -28,7 +28,7 @@ Bahasına mücründəki dəyərli incini verdin.
 Təriqət əhlinə rəhbərlik etmək sənə yaraşar Ki, Saleh və Veys-Qərinlə həmqədəmsən.
 Sənin dağ kimi kürəyinin çulu zərbaf atlasdan,
 
-Ipin günəş kimi nur şüası saçmalıdır.
+İpin günəş kimi nur şüası saçmalıdır.
 Haçanadək diz çöküb fəryad edəcəksən,
 
 Məgər cüvəllağı fələyin zülmündən şikayət edirsən?
@@ -59,7 +59,7 @@ Bütün avaraların sənin lütfündən məskəni var.
 Mən də yıxılmışam, lütfən mənə sarı gəl,
 
 Mən də avarayam, naz edib məndən uzaq gəzmə.
-Dünən eşitdim Hicazdan Iraqa getmək əzmindəsən,
+Dünən eşitdim Hicazdan İraqa getmək əzmindəsən,
 
 Yenə də Zabuldan Yəmənə karvanı çəkirsən.
 Ta səadətli bir zamanda Yəsribi ziyarət edəsən,
@@ -70,7 +70,7 @@ Mən maaş qeydində qalıb, oranın qəmini çəkirəm Ləyəndə yanar şam ki
 O mülkə qədəm qoyduqda onun şükrünə ki,
 Qəza sənə oraya getmək gücü vermişdir.
 
-Istərəm mən ürəyi odlanmışın peyğamını Sünnət kimi deyil, vacibat kimi çatdırasan.
+İstərəm mən ürəyi odlanmışın peyğamını Sünnət kimi deyil, vacibat kimi çatdırasan.
 Mənim könül qəmimi Bəqidə yatanlara deyəsən,
 
 Mən xəstə tərəfindən üzünü Həsən dərgahına qoyasan.

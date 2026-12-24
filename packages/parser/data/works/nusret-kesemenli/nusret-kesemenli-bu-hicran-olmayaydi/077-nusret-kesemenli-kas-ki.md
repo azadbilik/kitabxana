@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Nələr, nələr yada düşdü,
-Xatİrələr oda düşdü,
+Xatirələr oda düşdü,
 O günlərdən qəlbimizə
 Qorxulu bir səda düşdü,
 Görməyəydim kaş ki, səni.

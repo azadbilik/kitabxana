@@ -60,7 +60,7 @@ Rəhm edüb apara könlünə yol.
 Allaha Səba qılıb təvəkkül,
 Yeridi rəvani bitəəllül.
 Görsətdi səlamü izzü ikram,
-Istərdi kəlamın edə e’lam.
+İstərdi kəlamın edə e’lam.
 Öpdü ədəb ilə asitani,
 Ol sərvi-səhi çü gördü ani,
 Sordu: – Nə gərək, e hərzə-mərzə,

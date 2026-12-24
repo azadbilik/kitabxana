@@ -26,7 +26,7 @@ Ey mana, mişkin saçından könlünü qurtar, deyən
 Qanğı qafildir, səlasildən çözər divanəsi.
 
 Çünki viran könlüm, ey can, məskən oldu eşqinə,
-Istəməz ayruğ imarət könlümün viranəsi.
+İstəməz ayruğ imarət könlümün viranəsi.
 
 Dilbərin lə’li əzəl bəzmində içirmiş mana
 Şol meyi kim, nöh fələkdir kəmtərin peymanəsi.

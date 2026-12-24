@@ -26,7 +26,7 @@ Pulu bacarmayan göndərsin çiti.
 Xaloğlu Qəfərdi gəllədar iti,
 Kem salın başına, getsin qoyuna.
 
-Sən niyə gəlmədin, bic Imamalı?!
+Sən niyə gəlmədin, bic İmamalı?!
 Dağıtdın ölkəni, yıxdın mahalı,
 Səni də aldatdı dünyanın malı,
 Zərər Qələndərin pencər payına.

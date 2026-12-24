@@ -22,7 +22,7 @@ Bilib etdiklərimə, bilməyib etdiklərimə!
 
 Cəmaət
 Sən ki, Avropada idin, niyə yorta-yügürə
-Cumdun Iranə, bu viranədə düşdün də girə?
+Cumdun İranə, bu viranədə düşdün də girə?
 Saldın axır öz əlinlə özünü ağzıbirə,
 Vec bitirməz sənə, dönmə dəxi daşə, dəmirə,
 Boş danışma, bura say qapdırıb aldıqlarını!
@@ -60,7 +60,7 @@ Cəmaət
 Əhli-İranı uşaqdır deyə saldız beşiyə
 Ki, məbada ayılıb ağlıya, durduz keşiyə,
 Ta ki, açdı gözün iranlı, soxulduz deşiyə,
-Iş çətinləşdi, daduş, yığdığını çək eşiyə!
+İş çətinləşdi, daduş, yığdığını çək eşiyə!
 Boş danışma, bura say asdırıb aldıqlarını!
 Basıb aldıqlarını, basdırıb aldıqlarını!
 

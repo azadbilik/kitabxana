@@ -187,7 +187,7 @@ Ancaq iki şəxsə acıyıb dövran,
 Birisi öləndir, biri olmayan.
 
 Günəş kimi od vur bu dünyaya sən,
-Isasız nə çıxar bu eşşəklərdən?
+İsasız nə çıxar bu eşşəklərdən?
 
 Beş günlük dünyada bir kimsə qalmaz,
 Sən də inciməzsən, səbr etsən bir az.
@@ -244,7 +244,7 @@ Qənaət edərək qurtardı qəmdən.
 Yaxınlaşmasan, heç çəkməzsən ziyan.
 
 Gördün ki, əlindən gəlməyir bir iş,
-Ilanı yad əllə tutmağa giriş!
+İlanı yad əllə tutmağa giriş!
 
 Zindana düşmüsən, qəm çəkmə, ey yar!
 Xəznəsən, xəznələr gizlində olar.

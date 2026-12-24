@@ -21,13 +21,13 @@ Kimisi dərs oxuyur, kimisi falaqqadan təzə çıxmış ayaqlarını ovuşdurub
 
 Biçarə Xəlil on beş yaşında yetim qalıb, bir xırda savadla məktəbi tərk edib anasına və bacısına çörək qazanmaq fikrinə düşdü.
 
-Xəlilin atasından bir balaca, İki otaqdan ibarət ev və iyirmi İki manat kağız pul qalmışdı. Bir neçə gün binəva uşaq çalışıb vuruşdu, amma heç yerdə özünə qulluq tapa bilmədi, axır anası görüb ki, kişidən qalan pulun çox yarısı xərclənib və halət bu günə keçsə, pulun qalanı da qurtarsa, elə acından öləsidir. Bir gün, cümə günü bir cüt mərdanə corab bazardan alıb, oğlunu yanına salıb getdi Mirzə Nəsibin evinə. Yazıq övrət Mirzə Nəsibin övrətinin yanına gəlib bu sözləri dedi: “Xanım, bu uşaq axundun dəstpərvərdəsidir. Necə il buna dərs verib, savad sahibi eləyib, İndi də axundun özünə məlumdur ki, bunun atası ölüb, heç bir şey də özündən sonra qoymayıb. Bir külfət gözünü dİkib bir balaca yetimə. Bu bir cüt corabı qoy axundun qabağına, mənim dilimcə ona yalvar, degilən Allah xatirinə İndiyədək bu uşağa ata olub, İndi buna rəhm edib bunu bir yerə nökərçiliyə də olsa versin ki, bəlkə ayda beş-altı manat məvacib alıb onunla özünü və yetim bacısını saxlasın”.
+Xəlilin atasından bir balaca, İki otaqdan ibarət ev və iyirmi İki manat kağız pul qalmışdı. Bir neçə gün binəva uşaq çalışıb vuruşdu, amma heç yerdə özünə qulluq tapa bilmədi, axır anası görüb ki, kişidən qalan pulun çox yarısı xərclənib və halət bu günə keçsə, pulun qalanı da qurtarsa, elə acından öləsidir. Bir gün, cümə günü bir cüt mərdanə corab bazardan alıb, oğlunu yanına salıb getdi Mirzə Nəsibin evinə. Yazıq övrət Mirzə Nəsibin övrətinin yanına gəlib bu sözləri dedi: “Xanım, bu uşaq axundun dəstpərvərdəsidir. Necə il buna dərs verib, savad sahibi eləyib, İndi də axundun özünə məlumdur ki, bunun atası ölüb, heç bir şey də özündən sonra qoymayıb. Bir külfət gözünü dikib bir balaca yetimə. Bu bir cüt corabı qoy axundun qabağına, mənim dilimcə ona yalvar, degilən Allah xatirinə İndiyədək bu uşağa ata olub, İndi buna rəhm edib bunu bir yerə nökərçiliyə də olsa versin ki, bəlkə ayda beş-altı manat məvacib alıb onunla özünü və yetim bacısını saxlasın”.
 
 Anasının bu sözləri heç Hacı Xəlilin yadından çıxmazdı, tez-tez busözləri övrətinə və aşnalarına deyərdi və həmişə də Mirzə Nəsibə rəhmət oxuyardı və deyərdi ki: “Mənim bir parça çörəyimin səbəbi o mərhum olub”.
 
 Mirzə Nəsib, Xəlilin anasının danışığını o biri otaqdan eşidirdi, qoca mirzəyə övrətin sözləri o qədər təsir etdi ki, gözündən biixtiyar yaş cari oldu. Hövlnak yerindən qalxıb övrətin otağına keçdi. Xəlilin anası üzünü örtüb küncə girdi və Xəlil də əlini döşünə qoyub, mollasına təzim edib ədəblə durdu. Mirzə Nəsib corabı qəbul etməyib, Xəlilin anasını xatircəm edib yola saldı və Xəlili özü ilə götürüb öz dostu Ağa Hüseyn xüşkəbarfüruşun yanına apardı.
 
-Ağa Hüseyn bir dövlətmənd şəxs idi. Iranla böyük xüşkəbər alışverişi
+Ağa Hüseyn bir dövlətmənd şəxs idi. İranla böyük xüşkəbər alışverişi
 
 edirdi. Amma bisavad olmağına görə həmişə bir yazı bilən adama möhtac idi. Mirzə Nəsib o qədri ki bacarırdı Xəlili Ağa Hüseynə tərif edib təvəqqe etdi ki, onu öz yanında saxlasın. Ağa Hüseyn öz dostunun təvəqqeini qəbul edib ayda altı manat məvacibə Xəlili dükanda qulluq etməyə qəbul etdi. Hətta ona çörək və ildə də bir libas verməyi həm boynuna götürdü.
 
@@ -39,13 +39,13 @@ Bir il qulluq edəndən sonra Ağa Hüseyn Xəlilin məvacibini on manat etdi. X
 
 Dörd il bu növlə Xəlil Ağa Hüseynə qulluq etdi və bu dörd ilin müddətində məvacibi otuz manata yetişmişdi. Bu məvacibə Xəlil nəinki ağayana dolanırdı, hətta bir-İki yüz manatadək də pul cəm edib Ağa Hüseynə tapşırığa vermişdi və Ağa Hüseyn hər mal alanda Xəlilin puluna əlahiddə mal alıb satıb mənfəətini onun pulunun üstünə qoyurdu.
 
-Bir gün Xəlil anasına xəbər gətirdi ki, bəs Ağa Hüseyn istəyir bunu özü ilə Iran səfərinə aparsın və İki gündən sonra yola düşəsidilər. Bu xəbər anasına və bacısına nə tövr təsir elədi, heç Hacı Xəlilin yadından çıxmaz idi. İki gün balasını gözündən qoymayan ana və qardaşından ayrılmaq istəməyən bacı xəlvətdə ağlayırdılar, amma Xəlilin yanında toxtaqlıq göstərib ona tədarük görürdülər.
+Bir gün Xəlil anasına xəbər gətirdi ki, bəs Ağa Hüseyn istəyir bunu özü ilə İran səfərinə aparsın və İki gündən sonra yola düşəsidilər. Bu xəbər anasına və bacısına nə tövr təsir elədi, heç Hacı Xəlilin yadından çıxmaz idi. İki gün balasını gözündən qoymayan ana və qardaşından ayrılmaq istəməyən bacı xəlvətdə ağlayırdılar, amma Xəlilin yanında toxtaqlıq göstərib ona tədarük görürdülər.
 
-Səfər günü Xəlil əmisi kəlləpəz Imanı gətirib evlərində həyan qoyub anası və bacısı ilə ağlaya-ağlaya vida etdi. Biçarə övrət Quran götürüb əziz oğlunu Quranın altından keçirib dalınca bir qab su atıb ağlaya-ağlaya mənzilə qayıtdı.
+Səfər günü Xəlil əmisi kəlləpəz İmanı gətirib evlərində həyan qoyub anası və bacısı ilə ağlaya-ağlaya vida etdi. Biçarə övrət Quran götürüb əziz oğlunu Quranın altından keçirib dalınca bir qab su atıb ağlaya-ağlaya mənzilə qayıtdı.
 
-Xəlil Ağa Hüseynlə bahəm varid oldular Iran torpağına. Ağa Hüseyn cəmi xüşbərə mərkəzlərini və alış-veriş yollarını ona göstərdi və axırda üzün ona tutub dedi:
+Xəlil Ağa Hüseynlə bahəm varid oldular İran torpağına. Ağa Hüseyn cəmi xüşbərə mərkəzlərini və alış-veriş yollarını ona göstərdi və axırda üzün ona tutub dedi:
 
-– Bala, mən səni buraya özüm üçün kömək gətirmişəm. Mən, budur, neçə ildir Irana səfər edirəm. Heç bir səfərdə köməyə ehtiyacım olmayıb, ancaq çünki sən həmişə qulluqçuluq etməyib axırda özün üçün bir alış-veriş etmək fikrinə düşəcəksən, ona görə mən istəyirəm ki, ticarətin hər bir yolunu və qaidəsini sənə öyrədim.
+– Bala, mən səni buraya özüm üçün kömək gətirmişəm. Mən, budur, neçə ildir İrana səfər edirəm. Heç bir səfərdə köməyə ehtiyacım olmayıb, ancaq çünki sən həmişə qulluqçuluq etməyib axırda özün üçün bir alış-veriş etmək fikrinə düşəcəksən, ona görə mən istəyirəm ki, ticarətin hər bir yolunu və qaidəsini sənə öyrədim.
 
 Xəlil, Ağa Hüseynin bu sözlərinə bilmədi nə tövr rizaməndlik etsin. İrana əvvəl viruddan Xəlilin zəkavəti, çapıqlığı, ayıqlığı Ağa Hüseyni təəccübə gətirdi. Ağa Hüseyn öz dəstpərvərdəsinin bu qabiliyyətini görüb, artıq xoşhal olub fəxr edirdi.
 
@@ -61,9 +61,9 @@ həm də ulaqları qazancına sataq.
 
 Ağa Hüseyn Xəlilin bu sözlərini eşidib, bir az böhtə gedib dedi:
 
-– Bala, bu maddə ki səndə var, inşallah gələcəkdə çox böyük sövdəgər olarsan. Gələn il dəxi mən gəlməyib səni Irana tək alış-verişə göndərəcəyəm. O il Ağa Hüseyn çox böyük nəf elədi və bu nəfi də Xəlilin ayağının sayəsindən hesab edirdi.
+– Bala, bu maddə ki səndə var, inşallah gələcəkdə çox böyük sövdəgər olarsan. Gələn il dəxi mən gəlməyib səni İrana tək alış-verişə göndərəcəyəm. O il Ağa Hüseyn çox böyük nəf elədi və bu nəfi də Xəlilin ayağının sayəsindən hesab edirdi.
 
-İkinci il Ağa Hüseyn Xəlilin əlinə böyük məbləğ verib, tək İrana göndərdi və bu səfərdə Xəlil yenə artıq diqqət və qabiliyyət göstərib, güclü mal alıb qayıtdı və o il Ağa Hüseynin nəfi keçən ildən artıq oldu. Xəlilin bu zəhmətinə görə Ağa Hüseyn o ilin mənfəətinin yarısını ona bağışladı. Bu ildən də sonra yenə Xəlil üç dəfə Iran səfərinə gedib, hər dəfə baqaidə xeyir edib qayıtdı.
+İkinci il Ağa Hüseyn Xəlilin əlinə böyük məbləğ verib, tək İrana göndərdi və bu səfərdə Xəlil yenə artıq diqqət və qabiliyyət göstərib, güclü mal alıb qayıtdı və o il Ağa Hüseynin nəfi keçən ildən artıq oldu. Xəlilin bu zəhmətinə görə Ağa Hüseyn o ilin mənfəətinin yarısını ona bağışladı. Bu ildən də sonra yenə Xəlil üç dəfə İran səfərinə gedib, hər dəfə baqaidə xeyir edib qayıtdı.
 
 Bir gün Ağa Hüseyn Xəlili çağırıb dedi:
 
@@ -81,7 +81,7 @@ Bundan sonra yeddi il Xəlil və Ağa Hüseyn bir yerdə alış-veriş etdilər.
 
 Ağa Hüseynin vəfatından sonra Xəlil ayrılmaq istədi, hesab çəkdilər. Xəlilin payına yetmiş İki min manat pul düşdü.
 
-Bu gündən Xəlil həm ev və həm alış-veriş sahibi olub, özü üçün məxsus bir dükan açıb başladı Iranla ticarəti. Bir neçə ildən sonra Xəlilin alış-verişi böyüdü və Xəlil Irandan başqa Buxara və İstanbulla əlaqə bağladı. Əlli yaşına yetişəndə Məkkeyi-mükərrəməni ziyarət edib hacı ləqəbi ilə müləqqəb oldu. Hacı Xəlil öz qabiliyyətinin, bacarığının və kəmalının səbəbinə şəhərdə, tacirlər arasında əvvəlinci şəxs hesab olurdu. Axirüləmr öləndə iki böyük evi və milyondan ziyada pulu var idi.
+Bu gündən Xəlil həm ev və həm alış-veriş sahibi olub, özü üçün məxsus bir dükan açıb başladı İranla ticarəti. Bir neçə ildən sonra Xəlilin alış-verişi böyüdü və Xəlil İrandan başqa Buxara və İstanbulla əlaqə bağladı. Əlli yaşına yetişəndə Məkkeyi-mükərrəməni ziyarət edib hacı ləqəbi ilə müləqqəb oldu. Hacı Xəlil öz qabiliyyətinin, bacarığının və kəmalının səbəbinə şəhərdə, tacirlər arasında əvvəlinci şəxs hesab olurdu. Axirüləmr öləndə iki böyük evi və milyondan ziyada pulu var idi.
 
 Hacının zikr olan günləri necə ki, ərz olundu, bir-bir gözünün qabağından keçirdi. Zamani ki, hacı öldüyünü hiss etdi, yerindən hövlnak gözün açıb, yastıqdan başını qovzayıb üzünü tutdu oğluna, dedi:
 
@@ -91,7 +91,7 @@ Hacının zikr olan günləri necə ki, ərz olundu, bir-bir gözünün qabağı
 
 – Oğul, mənim ömrümdə Allah mənə neçə oğul və qız verib, yenə məsləhət bilib əlimdən alıb. Mənim və bu yazıq ananın ümidi və gözünün axır dikəcəyi dünyada sən olubsan. Yüz zəhmətlə səni mən bu boya yetirmişəm, lazım olan tərbiyəti sənə vermişəm. Hərçənd işqoladan yarımçıq çıxıbsan, amma yenə heç olmasa sənin savadın və qabiliyyətin işqola qurtarmış adamların savadından və qabiliyyətindən az deyil idi. Bala, mənim ömrüm qurtarıb, ölürəm. Ona görə istəyirəm sənə bir neçə vəsiyyət eləyim. Mənim vəsiyyətim qoca, dünya görmüş və səni İki gözündən artıq istəyən ata vəsiyyətidir. Əgər əməl eləyəsən ziyan çəkməzsən.
 
-Əvvəl, bala, bu qoca anan ki, burada oturub, sənin çox zəhmətini çəkib, sənə süd verib, gündüzlər və gecələr gözlərini sənin gözlərinə dİkib və rahat olmuyub, nə yatmayıb, səni dizlərinin üstə bəsləyib, sənin barəndə cəmi analıq haqqını yerinə yetirib. İndi də ömrü keçib, əldən düşüb, sən də onu axır günündə gözdən qoymuyasan, həm mənim ruhum səndən razı olar, həm Allah. İkinci vəsiyyətim sənə budur: əgər yenə istəyəsən mənim ruhum səndən razı olsun, bu qoca Kərbəlayı Qulaməlidən muğayat ol. Çünki onun ömrü bu qapıda nökərçilikdə keçib. Bu kərbəlayı yaxşı kişidir, Allah bəndəsi, doğru, dürüst adamdır. Hörmətəlayiq kişidir. Necə ki mən onu İndiyə qədər saxlamışam, sən də onu elə saxla, Allah səndən razı olar.
+Əvvəl, bala, bu qoca anan ki, burada oturub, sənin çox zəhmətini çəkib, sənə süd verib, gündüzlər və gecələr gözlərini sənin gözlərinə dikib və rahat olmuyub, nə yatmayıb, səni dizlərinin üstə bəsləyib, sənin barəndə cəmi analıq haqqını yerinə yetirib. İndi də ömrü keçib, əldən düşüb, sən də onu axır günündə gözdən qoymuyasan, həm mənim ruhum səndən razı olar, həm Allah. İkinci vəsiyyətim sənə budur: əgər yenə istəyəsən mənim ruhum səndən razı olsun, bu qoca Kərbəlayı Qulaməlidən muğayat ol. Çünki onun ömrü bu qapıda nökərçilikdə keçib. Bu kərbəlayı yaxşı kişidir, Allah bəndəsi, doğru, dürüst adamdır. Hörmətəlayiq kişidir. Necə ki mən onu İndiyə qədər saxlamışam, sən də onu elə saxla, Allah səndən razı olar.
 
 Kərbəlayı Qulaməli hacının bu sözlərini eşidəndə uca sövt ilə hönkürüb bihal dizi üstə çökdü: “Ağa, Allah məni səndən sonra dünyada qoymasın” – deyib qışqırtı ilə ağladı. Hacı əli ilə ona işarə edib guya sakit ol, dedi və sonra yenə üzünü çöndərdi oğluna tərəf və söylədi: “Bala, mən həştad beş il dünyada ömr etmişəm. Bu tul ömrümdə çox vilayətlər gəzib cürbəcür adamlara rast gəlmişəm: deyirlər çox oxuyan çox bilməz, çox gəzən çox bilər. Ona görə bir neçə nəsihət də sənə eləyəcəyəm. Amma dürüst qulaq açıb, dürüst də qulağında saxlayasan. Əvvəla, bala, bu gündən ömrünün axırınadək sən bunu heç xəyalından
 çıxartma ki, müsəlmansan. Quranın və peyğəmbərin şəriətinin hökmlərinə həmişə itaət elə və bilgilən ki, bu itaətin axirət ruyi-səfidliyindən səvay, dünya xoşbəxtliyi də səninlə olar və Allahın əli və kölgəsi heç vaxt sənin üstündən kəm olmaz. Oğul, cavansan, cavanlığın səhv və xatası olar, çalış xəta etmə. Əgər, xudanəkərdə, səndən bir səhv baş versə, tövbə elə, həmişə səy elə heç kəsə sənin nə dilindən, nə əlindən və nə əməlindən ziyan dəyməsin. Bacar dünyada hamıya yaxşılıq elə, kömək istəyən və sənin pənahına qaçanı heç naümid qaytarma, çünki acizə, mərizə, yoxsula kömək eləmək yaxşı sifətlərin biridir.
@@ -188,7 +188,7 @@ Gah tərləyirdi, gah qızarırdı, gah saralırdı. Bilmirdi nə desin, nə cav
 
 Əkbər bilmərrə özün itirib, bixub şərabı xanımın əlindən alıb başına çəkdi.
 
-Məlumdur ki, hər bir günaha əvvəl qədəm qoymaq çətİndir.
+Məlumdur ki, hər bir günaha əvvəl qədəm qoymaq çətindir.
 
 Əkbər şərabı içəndən sonra o biri xanım ayağa durub xahiş etdi ki, onun sağlığına da içsin. Binəva Əkbər labüd qalıb ikinci piyaləni həm boşaltdı. Sonra Rüstəm, əlində piyalə, ayağa qalxıb dedi:
 
@@ -219,7 +219,7 @@ Binəva övrət xiffətindən naxoşluğa düşüb, bir neçə gün yatıb tanr�
 
 Bir-İki ay anasının vəfatından sonra Əkbər dükanı bağlayıb, evi kərbəlayı Qulaməliyə tapşırıb Rüstəmlə bir yerdə yola düşdü Moskva şəhərinə, bəzzaziyyə malı gətirib təzə mağaza qoymağa. Moskvadan yolları düşdü Peterburqa, oradan Berlinə, Berlindən Parisə. Bir ay sərasər Rüstəm Əkbəri Parisin işrətxanalarında gəzdirib öz gününə saldı və bu səyahət Əkbərə yüz min manatdan artığa durdu. Axır Parisdə bir gözəl (madam San Fua adlı) xanıma bənd olub, ildə iyirmi dörd min manata danışıb və qabaqca neçə min manatlıq libas və cavahirat alıb, özü ilə vətənə gətirib mehmanxanada mənzil verdi. Və başladı evin övzaını dəyişməyə. Otaqları Yevropa qaydasına salıb, baha qiymətlərə miz və sandallarla müzəyyən edib və madam San Fua üçün bir gözəl otaq hazırlayıb köçürtdü evinə və qoca Kərbəlayı Qulaməliyə yüz manat verib rədd etdi və əvəzinə bir aşpaz, bir lakey və madam üçün bir qız qulluqçusu baha qiymətə tutdu və sonra bir fayton, bir kareta və dörd rəs Orlovski at böyük məbləğə alıb madama peşkəş elədi.
 
-Madam San Fua Əkbərin canına bir yaman zəli olub başladı müdam onun qanını sormağa. Bir gün Əkbər evə peşkəşsiz gələndə axşamadək madam onu dİndirmirdi. Hər gecə Əkbərin evində qumar məclisi qurulub, otuz minlərlə pullar uduzulurdu və hər gecə də Rüstəm öz yoldaşları ilə Əkbərin evində qonaq idi. Əkbər ticarəti əldən buraxmışdı və işi ancaq eyş-işrət və qumar idi.
+Madam San Fua Əkbərin canına bir yaman zəli olub başladı müdam onun qanını sormağa. Bir gün Əkbər evə peşkəşsiz gələndə axşamadək madam onu dindirmirdi. Hər gecə Əkbərin evində qumar məclisi qurulub, otuz minlərlə pullar uduzulurdu və hər gecə də Rüstəm öz yoldaşları ilə Əkbərin evində qonaq idi. Əkbər ticarəti əldən buraxmışdı və işi ancaq eyş-işrət və qumar idi.
 
 Bir gün Əkbər ayılıb gördü ki, atasından qalan evlərin ikisi də girov qoyulub və cibində də pul qalmayıb. Hacı Xəlildən qalan dövlətin hamısı Yevropa səyahətinə, içkiyə, qumara, madamın məvacibinə və peşkəşlərinə gedib.
 

@@ -188,7 +188,7 @@ Covanni tərcüməni əlində yelləyə–yelləyə dedi:
 
 – İndi bildim Zemino xa–nüm bura niyə gəlmişdi?!
 
-Cavanşir irəli sıçrayıb Covanninin yaxasından yapışdı, sonra tez özünü ələ aldı. Onun qarşısında iki yol var idi, ya gərək qonağın hərəkətlərini birtəhər həzm eləyəydi, ya da ayaqları altına salıb yaxşıca əzİŞdirəydi. Əgər o, Covanni ilə dalaşsaydı, kənddə buna nə deyərdilər?! Qurban kişinin evinə uzaqdan gələn oğul nəvəsini qız nəvəsi döyüb! Bundan sonra gəl camaata əhvalatın necə olmasının başa sal görüm, necə salırsan. Deyilənə kim inanardı?! Bu bir yana qalsın. Beca yerə Zəminənin təmiz adı dillərə düşərdi.
+Cavanşir irəli sıçrayıb Covanninin yaxasından yapışdı, sonra tez özünü ələ aldı. Onun qarşısında iki yol var idi, ya gərək qonağın hərəkətlərini birtəhər həzm eləyəydi, ya da ayaqları altına salıb yaxşıca əzişdirəydi. Əgər o, Covanni ilə dalaşsaydı, kənddə buna nə deyərdilər?! Qurban kişinin evinə uzaqdan gələn oğul nəvəsini qız nəvəsi döyüb! Bundan sonra gəl camaata əhvalatın necə olmasının başa sal görüm, necə salırsan. Deyilənə kim inanardı?! Bu bir yana qalsın. Beca yerə Zəminənin təmiz adı dillərə düşərdi.
 
 Dayısı oğlunun xəbərdarlığından qanı qaralan Covanni eyvana qalxdı, gəlib şahmat taxtasının arxasında oturdu, oyun yarımçıq qalmışdı, fikirli–fikirli fiqurları oynatdı... “Cavanşiro nə əzazil imiş, hövsələdə lap bizim siciliyalılara oxşayır”.
 

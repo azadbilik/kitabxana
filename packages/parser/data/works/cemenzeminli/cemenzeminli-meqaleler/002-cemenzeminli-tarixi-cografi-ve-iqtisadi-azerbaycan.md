@@ -55,13 +55,13 @@ Məmləkətimizin adı “Azərbaykan”, “Azərabadqan”, “Azerbiycan”, 
 Tarixi-Təbəricə İranın ən böyük atəşgədələri Azərbaycanda imiş.
 Doğrudan da, Bakı civarında Suraxanə adlı yerdə əlai atəşpərəstlər məbədləri durur və içində yaşadığımız əsrin əvvəllərinə qədər bu atəşgədələr Hindistandan belə özünə ziyarətçilər dəvət edərmişlər.
 
-Azərbaycan qədim zamanlarda geniş bir ölkə imiş. Lakin sərhədi haqqındakı rəvayətlər müxtəlifdirlər. Tarixi-Tabəriyə görə “Həmədan həddinin ibtidasından ta Zəncana və Ohərə və axır Dərbəndi Xəzərə çıxınca bunlara Azərbaycan deyirlər. Səhayefül əxbarül-münəccimbaşi Azərbaycanın Aran və Ərməniyyə ilə müxtələt olduğunu qeyd edir və sərhədini böylə təsvir eləyir: “Şərqdə Deyləm və bəzi cəbəl şəhərləri; cənubda Iraq və bəzi cəzirə şəhərləri; qərbdə Ərməniyyə və bəzi Rume məmləkəti; şimalda Aran və Bəhri-Xəzərə müntəhi olur. Paytaxtları Ərdəbil, Şirvan və Təbriz imiş. Azərbaycana məxsus şəhərlər bunlar imiş: Xosrov, Səlmas, Cəzə Naxçıvan, Berdənc, Xoy Xoyənh, Urmiyyə, Marağa, Ucan, Məyanic; Mərənd, Muğan, Bərzənd, Bərdə, Sultaniyyə.
+Azərbaycan qədim zamanlarda geniş bir ölkə imiş. Lakin sərhədi haqqındakı rəvayətlər müxtəlifdirlər. Tarixi-Tabəriyə görə “Həmədan həddinin ibtidasından ta Zəncana və Ohərə və axır Dərbəndi Xəzərə çıxınca bunlara Azərbaycan deyirlər. Səhayefül əxbarül-münəccimbaşi Azərbaycanın Aran və Ərməniyyə ilə müxtələt olduğunu qeyd edir və sərhədini böylə təsvir eləyir: “Şərqdə Deyləm və bəzi cəbəl şəhərləri; cənubda İraq və bəzi cəzirə şəhərləri; qərbdə Ərməniyyə və bəzi Rume məmləkəti; şimalda Aran və Bəhri-Xəzərə müntəhi olur. Paytaxtları Ərdəbil, Şirvan və Təbriz imiş. Azərbaycana məxsus şəhərlər bunlar imiş: Xosrov, Səlmas, Cəzə Naxçıvan, Berdənc, Xoy Xoyənh, Urmiyyə, Marağa, Ucan, Məyanic; Mərənd, Muğan, Bərzənd, Bərdə, Sultaniyyə.
 
 *Təbəri min sənə əvvəl yaşamış mötəbər müvərrixlərdəndir. Bakı dənizinin*
 *Cənub sahilindəki Təbəristandan imiş. Vəfatı miladi 923 tarixindədir.*
 *2 Cəzə – Cənzə – Gəncə deməkdir.*
 
-Ərəb coğrafiyunları: Əl-Müqəddəsi, İbn Hövqəl, İsmail Əbu Əlfida da Azərbaycanın Ərməniyyə və Aran ilə müxtələt olduğunu iddia edirlər. Ibn Hövqəl deyir: “Ərməniyyə, Aran və Azərbaycanı bir ölkə zənn edirik. Doğrudan da onlar bir padşah tərəfindən idarə olunur”.
+Ərəb coğrafiyunları: Əl-Müqəddəsi, İbn Hövqəl, İsmail Əbu Əlfida da Azərbaycanın Ərməniyyə və Aran ilə müxtələt olduğunu iddia edirlər. İbn Hövqəl deyir: “Ərməniyyə, Aran və Azərbaycanı bir ölkə zənn edirik. Doğrudan da onlar bir padşah tərəfindən idarə olunur”.
 
 Yaqut Həməvi Azərbaycanın Bərdədən Ərzuruma qədər imtidad etdiyini “Möcəmül-büldan”ında yazır.
 
@@ -86,13 +86,13 @@ Hicrətin altıncı əsrində ibtida Aranda və sonra bütün Azərbaycanda Atab
 
 Eldəniz səlcuqilərdən Arslan şahın anası ilə evlənib, oğluna “Atabəy” olmuşdu.
 
-555-dən 567-yə qədər bütün hökumət əlində olduğu üçün “Atabəy- əzəm” ünvanı daşıdı. 563 tarixində Azərbaycan Atabəyinə vergi verməkdən boyun qaçıran Rey əmiri Inanca qarşı dava edib, mülkünü Azərbaycana ilhaq etdi.
+555-dən 567-yə qədər bütün hökumət əlində olduğu üçün “Atabəy- əzəm” ünvanı daşıdı. 563 tarixində Azərbaycan Atabəyinə vergi verməkdən boyun qaçıran Rey əmiri İnanca qarşı dava edib, mülkünü Azərbaycana ilhaq etdi.
 
 568 tarixində vəfat edən Eldənizin taxtına oğlu Cahan Pəhləvan Məhəmməd keçdi. 570 tarixində Cahan Pəhləvan Təbriz və Marağanı zəbt edib, Azərbaycana qaytardı.
 
 Cahan Pəhləvan 582-də vəfat etdi və yerinə qardaşı Qızıl Arslan Osman çıxdı. Qızıl Arslan Sultan Toğrul qiyamı ilə uzun-uzadıya uğraşdı və axırda təskin etdi. Lakin, rahat yaşayamadı; bir batini fədaisinin əlində öldü (587).
 
-Qızıl Arslanın vəfatından sonra Eldəniz sülaləsinin hümməti ilə toplanmış böyük Azərbaycan parçalandı: Iraqi-Əcəm Qütluğ Inanc tərəfindən əldə edildi. Təbriz taxtına Qızıl Arslanın qardaşı oğlu Atabəy Əbubəkr cülus elədi.
+Qızıl Arslanın vəfatından sonra Eldəniz sülaləsinin hümməti ilə toplanmış böyük Azərbaycan parçalandı: İraqi-Əcəm Qütluğ İnanc tərəfindən əldə edildi. Təbriz taxtına Qızıl Arslanın qardaşı oğlu Atabəy Əbubəkr cülus elədi.
 
 Atabəy Nüsrətəddin Əbubəkr Cahan Pəhləvan Aran və Azərbaycanda iyirmi il səltənət sürdü. Öldükdə yerinə keçən oğlu Atabəy Müzəffərəddin Özbək on beş sənə müstəqil Azərbaycanı idarə etdi.
 
@@ -104,11 +104,11 @@ Bakı dənizinin bir çox adı var. Ərəblər “Bəhri-Xəzər” deyə adland
 
 Bakı dənizi haqqında ən qədim və ən doğru xəbər məşhur Heredotdan öyrənilmişdir. Bakı dənizinin ətrafı torpaq ilə əhatə olduğunu
 
-Heredot bilirdi. Halbuki, miladi-Isadan üç əsr əvvəl Bakı dənizi Şimal
+Heredot bilirdi. Halbuki, miladi-İsadan üç əsr əvvəl Bakı dənizi Şimal
 
 *Səlcuq hökmdarlarının övladlarını tərbiyə edənlərə “Atabəy” ünvanı verilirdi.*
 
-dəryasının bir körfəzi zənn olunurdu. Bu batil fikir beş əsr davam etdi. Heredotun məlumatı İsgəndər səfəri də elmi bir şey meydana çıxarmadı. Filosof Ərəstunun şagirdi İsgəndər Zülqərneyn səfərə çıxdıqda özü ilə bərabər bir çox müvərrixlər və ərbabi-fənn götürmüşdü. Məqsəd – coğrafiya və təbii elmlərə dair məlumat toplamaq və vaqeələri yazmaq idi. Buna rəğmən İsgəndərin səfərləri haqqında əlimizdə dürüst xəbərlər yoxdur. Bakı dənizinin tədqiqi İsgəndəri məşğul edirdisə də, bu yolda bir şey yapılmanın imkanı bulunmadı. Birinci Selefəq Niqadur, bu məsələni Patruqla həvalə elədi. Patruqla Bakı dənizini ziyarət etdi, üç əsr Isadan əvvəl tədqiqi nəticəsində dənizin Şimal dəryası ilə bitişik olduğuna qənaət hasil etdi. Bu yanlış fikir yunan fənn aləmində Roma dövrünə qədər davam etdi.
+dəryasının bir körfəzi zənn olunurdu. Bu batil fikir beş əsr davam etdi. Heredotun məlumatı İsgəndər səfəri də elmi bir şey meydana çıxarmadı. Filosof Ərəstunun şagirdi İsgəndər Zülqərneyn səfərə çıxdıqda özü ilə bərabər bir çox müvərrixlər və ərbabi-fənn götürmüşdü. Məqsəd – coğrafiya və təbii elmlərə dair məlumat toplamaq və vaqeələri yazmaq idi. Buna rəğmən İsgəndərin səfərləri haqqında əlimizdə dürüst xəbərlər yoxdur. Bakı dənizinin tədqiqi İsgəndəri məşğul edirdisə də, bu yolda bir şey yapılmanın imkanı bulunmadı. Birinci Selefəq Niqadur, bu məsələni Patruqla həvalə elədi. Patruqla Bakı dənizini ziyarət etdi, üç əsr İsadan əvvəl tədqiqi nəticəsində dənizin Şimal dəryası ilə bitişik olduğuna qənaət hasil etdi. Bu yanlış fikir yunan fənn aləmində Roma dövrünə qədər davam etdi.
 
 Roma imperatoru Pompeyin Qafqaz səfəri bəzi coğrafi məlumatlar meydana çıxardı. Lakin Bakı dənizi haqqında yeni bir şey qeyd etmədi.
 
@@ -131,20 +131,20 @@ Qaya üzərində olduğundan xəndəyi yoxdur. Dəruni-qələdə torpaq örtül�
 
 Bu ribatdan yeddi ədəd böyük minarə görülməkdə idi. Üç həmmamı varsa da, “Mirzə xan” həmmamı qayət xoşdur. Çarşı və bazarı o qədər müzəyyən deyilir. Lakin Moskov sərhədi olduğundan Şahsevən, diz çökən əsgərləri vardır.
 
-Şirvan əyalətində başqaca xanlıqdır ki, üç min əsgər və on iki hakimi vardır. Başqaca qazisi və yeddi nahiyəsi vardır. Bir kaç kərə Moskov qazağı qarşı Idil nəhrindəki şaykələr ilə gəlib, Gilanı və Bakı nahiyələrini zəbt və qarət etmişdir. Çünki qarşı tərəfi üç yüz mildə Moskov diyarıdır. Hətta o sənə bu qələyi Özdəmirzadə fəth etmiş, içində osmanlılardan Qubad paşa hakim ikən əcəmin təşviqi ilə Moskov qazağı gəlib Bakı qələsini mühasirə etmişsə də, onlarla bərabər əcəmlər dəndan-itiğdən keçirilmişdir. Hala cəmikləri sahili-bəhrdə bir püşteyi-ali üzərində durur. Şəhərin havası sahilcədir. Çünki qəzalarında pirinç, kətan, bağ, bostan hasil olur. Lətif pənbəsi olur. Amma suyu neft yağı qoxar. Şəhər qürbündə yeddi yerdə neft mədənləri vardır ki, hər biri bir lövndür: sarı, qırmızı, qara ilax... Nahiyələrindən misgər, sədan, rinəb, nəvahisi-əhalisi şəmi-əsl, şəmi-rouğən yakmayıb, həp qara neft yağını çıraqda yakarlar. Xalqı qayət təndürüst və tənpərvərdirlər”.
+Şirvan əyalətində başqaca xanlıqdır ki, üç min əsgər və on iki hakimi vardır. Başqaca qazisi və yeddi nahiyəsi vardır. Bir kaç kərə Moskov qazağı qarşı İdil nəhrindəki şaykələr ilə gəlib, Gilanı və Bakı nahiyələrini zəbt və qarət etmişdir. Çünki qarşı tərəfi üç yüz mildə Moskov diyarıdır. Hətta o sənə bu qələyi Özdəmirzadə fəth etmiş, içində osmanlılardan Qubad paşa hakim ikən əcəmin təşviqi ilə Moskov qazağı gəlib Bakı qələsini mühasirə etmişsə də, onlarla bərabər əcəmlər dəndan-itiğdən keçirilmişdir. Hala cəmikləri sahili-bəhrdə bir püşteyi-ali üzərində durur. Şəhərin havası sahilcədir. Çünki qəzalarında pirinç, kətan, bağ, bostan hasil olur. Lətif pənbəsi olur. Amma suyu neft yağı qoxar. Şəhər qürbündə yeddi yerdə neft mədənləri vardır ki, hər biri bir lövndür: sarı, qırmızı, qara ilax... Nahiyələrindən misgər, sədan, rinəb, nəvahisi-əhalisi şəmi-əsl, şəmi-rouğən yakmayıb, həp qara neft yağını çıraqda yakarlar. Xalqı qayət təndürüst və tənpərvərdirlər”.
 
 Bakı Şirvanın yeganə əskələsi olduğu üçün əhəmiyyətli bir şəhər idi. Məmləkətim bütün ixracat və idxalatı Bakı vasitəsilə olurdu. Çin, Türküstan, Rusiya və İran karvanları həmişə mətaları ilə Bakıya gələrdilər. Rusiya tüccarları elçi rəpi qoyub, duz, neft, zafəran, ipək alardılar və əvəzində Bakıya samur, balıq dişi, sincab, bulğari telatin gətirirdilər. Çinin ipəyi ən qədim zamanlarda Bakı vasitəsilə qərbə gedərdi...
 
 Bakı Azərbaycan Cümhuriyyətinin paytaxtıdır. Hökumət məclisiməbusan və dövlətin böyük müəssisələri bu şəhərdədir. Azərbaycanlıların mədəni tarixində Bakının böyük rolu var: birinci qəzetəsi, birinci qız məktəbi, birinci milli teatrı, darülfünun, qiraətxana və kitabxana... bu şəhərdə təsis olunmuşdur.Bir çox cəmiyyət-xeyriyyələr, tüccari şirkətlər burdadır. Azəri sərmayədarlarının mərkəzi, Avropa təhsili görmüş əksər münəvvərlərimizin iqamətgahı Bakıdadır.
 
-Bakı Azərbaycanın maddi və mənəvi anasıdır. Məmləkətimizin hansı yerində fəlakət üz verərsə, xalq üzünü Bakıya çevirər və Bakı sevə-sevə köməyə gedər. Iyirmi sənə əvvəl Şamaxı zəlzələsində, on beş sənə müqəddəm Qarabağ aclığında, beş il bundan irəliki Qars və Ərdəhan qırğınında zərər görmüş müsəlmanlara Bakının böyük köməyi oldu.
+Bakı Azərbaycanın maddi və mənəvi anasıdır. Məmləkətimizin hansı yerində fəlakət üz verərsə, xalq üzünü Bakıya çevirər və Bakı sevə-sevə köməyə gedər. İyirmi sənə əvvəl Şamaxı zəlzələsində, on beş sənə müqəddəm Qarabağ aclığında, beş il bundan irəliki Qars və Ərdəhan qırğınında zərər görmüş müsəlmanlara Bakının böyük köməyi oldu.
 
 Bakı müqtədir müəllifimiz Abbasqulu Aqa “Qüdsi” və ilk artistimiz Hüseyn Ərəblinin vətənidir. Azəri coğrafiyunu Mövlana Əbdülrəşid bin Saleh Bakuyi də bu şəhərə mənsubdur).
 
 “Musavat” firqəsinin lideri və istiqlalımız yolunda mühüm rollar oynamış Məhəmməd Əmin Rəsulzadə də bakılıdır.
 
 *Azərbaycanda qiraətxana yalnız qəzetə oxunan müəssisəyə deyirlər. Qiraətxanalarda yemək,*
-*içmək və tütün çəkmək yasaqdır. Istanbulda “qiraətxana” bizdə “qəhvəxana” mənasında qollanılır.*
+*içmək və tütün çəkmək yasaqdır. İstanbulda “qiraətxana” bizdə “qəhvəxana” mənasında qollanılır.*
 *“Bakuyi” 15-ci əsr miladinin əvvəllərində yaşamışdır. Əsəri “Təlxisül-asar və əcayibül-mülk*
 *qəhhar” ərəbcə yazılıb.*
 *Mühərrir Məhəmməd Əmin Rəsulzadə haqqında “Mətbuatımızın tarixi” qismimizdə bəhs*
@@ -152,7 +152,7 @@ Bakı müqtədir müəllifimiz Abbasqulu Aqa “Qüdsi” və ilk artistimiz Hü
 
 ### Dərbənd
 
-Dərbəndin iki adı daha var: “Dəmir qanı” və “Babül-əbvab”. Rəvayətə görə bu şəhəri Iskəndər Zülqərneyn bina edib və məşhur “Səddi-Iskəndər” ilə şimaldan axıb gələn “yəcuc və məcuc”lardan cənubu mühafizə eləyibdir. Daha mötəbər qövl səddin Xosrov Nuşirəvan tərəfindən çəkildiyi və şəhərin də onun zamanında inşa olunmasıdır.
+Dərbəndin iki adı daha var: “Dəmir qanı” və “Babül-əbvab”. Rəvayətə görə bu şəhəri İskəndər Zülqərneyn bina edib və məşhur “Səddi-İskəndər” ilə şimaldan axıb gələn “yəcuc və məcuc”lardan cənubu mühafizə eləyibdir. Daha mötəbər qövl səddin Xosrov Nuşirəvan tərəfindən çəkildiyi və şəhərin də onun zamanında inşa olunmasıdır.
 
 “Tarixi-Təbəri” Dərbənd haqqında yazır: “Azərbaycan nəhayətində neçə yollar vardır ki, ondan Xəzər şəhərinə gedirlər. Bəz qəredən və bəz dəryadan gedildiyindən onların cümləsinə Dərbənd deyirlər və ərəbcə “bab” deyərlər və əvvəl cəmi yollara “əbvab” deyirlər.
 
@@ -245,7 +245,7 @@ Zəmini-məhsuldarında pirinç, pənbe, yeddi dürlü üzüm, abbasi və mələ
 
 Övliya Çələbinin rəvayətinə görə Şəkini Gürcüstanın Şuşalə məliklərindən Aleksandr bina edib. Ərəb coğrafiyunları “Şəki”, “Cahannüma”, isə “Nəxud” deyə şəhəri təsmiyə edirlər.
 
-Övliyanın rəvayəti belədir: “Aleksandr bina etmiş, andən Tağestan bəyinin zir idarəsinə keçmişdir. Sonra əcəmlərə keçmişsə də, Murad xan Salisin vəziri Lala Qara Mustafa paşa fəth edərək Lavənd xan oğlu Irkelad bəyə ehsan eləmişdir. Sonra Mustafa xanın cülusunda əcəmlərin əlinə düşmüşdür. Hala sultanlıqdır. Min miqdari əsgərə malikdir. Şirvan əyalətində bir puştə üzərində səngin bina bir qəleyirənadır.
+Övliyanın rəvayəti belədir: “Aleksandr bina etmiş, andən Tağestan bəyinin zir idarəsinə keçmişdir. Sonra əcəmlərə keçmişsə də, Murad xan Salisin vəziri Lala Qara Mustafa paşa fəth edərək Lavənd xan oğlu İrkelad bəyə ehsan eləmişdir. Sonra Mustafa xanın cülusunda əcəmlərin əlinə düşmüşdür. Hala sultanlıqdır. Min miqdari əsgərə malikdir. Şirvan əyalətində bir puştə üzərində səngin bina bir qəleyirənadır.
 
 Gəncə və Şirvan qapıları namilə iki qapısı var. Üç min xanə, yeddi mehrab çamei vardır. Çarşi içində Mirzə Əli bəy camei, qələdə Lağum oğlu Əhməd bəy və Murad xan Salis cameləri məşhurdurlar.
 
@@ -271,7 +271,7 @@ yəlik göydür. Pambıq, birinc, hərir ilə kar edirlər. Gəncənin at nəli,
 
 Behtər o sazənde təraz xoşi abu həva
 
-Gəncə pur gənc dər Aran, Sefahan dər Iraq,
+Gəncə pur gənc dər Aran, Sefahan dər İraq,
 
 Dər Xorasan Mərv-o digər Tus-o dər Rum Ağsəfa”.
 
@@ -411,7 +411,7 @@ Hal-hazırda Bərdə kiçik bir qəsəbədir. “İmamzadə” ismində ziyarət
 
 ### Qarabağ
 
-Hal-hazırkı Qarabağ Gəncə vilayətinin cənub hissəsindən ibarətdir. Rus istilasına qədər (1822) xanlıq imiş. Ümdə şəhəri Şuşadır. Nadir şahın vəfatı ilə doğan Iran ixtişaşı zamanı Pənah xan Cavanşir və Otuz iki nam ellərinin vasitəsilə Qarabağı əldə edib, Şuşa qələsini yapdırdı. Şuşa ədəbiyyatımızda “Şişə” adı ilə mərufdur. Ağa Məhəmməd şah Qacar bu şəhəri istila etmədən əvvəl Qarabağ hökmranı İbrahim Xəlil xana yazmışdı:
+Hal-hazırkı Qarabağ Gəncə vilayətinin cənub hissəsindən ibarətdir. Rus istilasına qədər (1822) xanlıq imiş. Ümdə şəhəri Şuşadır. Nadir şahın vəfatı ilə doğan İran ixtişaşı zamanı Pənah xan Cavanşir və Otuz iki nam ellərinin vasitəsilə Qarabağı əldə edib, Şuşa qələsini yapdırdı. Şuşa ədəbiyyatımızda “Şişə” adı ilə mərufdur. Ağa Məhəmməd şah Qacar bu şəhəri istila etmədən əvvəl Qarabağ hökmranı İbrahim Xəlil xana yazmışdı:
 
 “Zi məncənəqi-fələk səngi-fitnə mibarəd,
 
@@ -427,7 +427,7 @@ bu misraları göndərmişdi:
 
 Şair “Zakir” Şuşa ruhanilərinin hərəkətlərini zəmm edərkən yazır:
 
-*Qarabağ tarixinə dair “Qarabağnamə” adlı bir kitab Ibrahim xanın vəziri Mirzə Camal tərəfindən*
+*Qarabağ tarixinə dair “Qarabağnamə” adlı bir kitab İbrahim xanın vəziri Mirzə Camal tərəfindən*
 *yazılıb. Farsca yazılmış bu əsərin yeganə nüsxəsi cavan mühibblərimizdən*
 *Ağa oğlu Məhəmməd bəydədir.*
 
@@ -451,9 +451,9 @@ Firidun bəy Köçərli Şuşanı “şairlər yuvası” deyə adlandırır, ç
 
 Çuxur-Səd adlı bir ölkənin paytaxtı imiş. Övliya Çələbinin qövlünə görə 810 tarixində Teymurləngin sövdəgərlərindən Xacə xan Ləhicani ismində birisi təsadüfən bu ölkəyə gəlib çıxır və məhsuldar
 
-Şuşa şəhərində əlan “mələcə” armudları əmələ gəlir. bir yer olduğunu görüb, düyü əkmək ilə məşğul olur və bir kənd inşa edir. Sonra Şah Ismayıl o kəndin yerində qələ bina olunmasını Rəvanquluxan am vəzirinə əmr edir. Vəzir yeddi ildə bina etdiyi qələnin dını Rəvan qoyub. Ərəb çoğrafiyunları Dəbil adlı şəhərdən bəhs dirlər; Rəvanın yerində qədim bir şəhər imiş. İpək qumaşları ilə məşhur miş. Dəbil islam hökmranlarına tabe cameli, bağlı, bağçalı şəhər miş.
+Şuşa şəhərində əlan “mələcə” armudları əmələ gəlir. bir yer olduğunu görüb, düyü əkmək ilə məşğul olur və bir kənd inşa edir. Sonra Şah İsmayıl o kəndin yerində qələ bina olunmasını Rəvanquluxan am vəzirinə əmr edir. Vəzir yeddi ildə bina etdiyi qələnin dını Rəvan qoyub. Ərəb çoğrafiyunları Dəbil adlı şəhərdən bəhs dirlər; Rəvanın yerində qədim bir şəhər imiş. İpək qumaşları ilə məşhur miş. Dəbil islam hökmranlarına tabe cameli, bağlı, bağçalı şəhər miş.
 
-Osmanlı sultanı Muradxan Salis zamanında Fərhad paşa Rəvanı ldı. Hicrətin 1014 tarixində Şah Abbas yeddi ay mühasirədən sonra əvanı Irana ilhaq etdi. 1035- də sultan Muradxan hücum edib, Rəvanı lə gətirdi. Bir miqdar əsgər ilə Murtəza paşanı hakim təyin edib, uradxan məmləkətə qayıdır. Burdan istifadə edərək Şah Səfi qoşun toplayıb, Rəvanı istila etdi.
+Osmanlı sultanı Muradxan Salis zamanında Fərhad paşa Rəvanı ldı. Hicrətin 1014 tarixində Şah Abbas yeddi ay mühasirədən sonra əvanı İrana ilhaq etdi. 1035- də sultan Muradxan hücum edib, Rəvanı lə gətirdi. Bir miqdar əsgər ilə Murtəza paşanı hakim təyin edib, uradxan məmləkətə qayıdır. Burdan istifadə edərək Şah Səfi qoşun toplayıb, Rəvanı istila etdi.
 
 Övliya Çələbi Rəvanı belə təsvir eləyir: “Səneyi-1045 tarixindən bəri Rəvan dəsti-əcəmdə olub. Bu vəchlə məmur və abadan olmuşdur. Lakin qələsi yalın qat divar ilə məbna olduğundan hücumi-şədidə təhəmmül edəməz... Üç ədəd qüvvətli dəmir qapıları vardır. Təbriz qapısı cənuba açılır, meydan qapısı şimala açılır ki, buna yayla qapısı da deyərlər; Cövkan meydanı bu tərəfdədir. Biri də əcəmlərin “Dərvazeyipül” dedikləri körpü qapısıdır. Üç minə qədər qələ nəfəratı, uç min xan əsgəri, yeddi min əyalət əsgəri vardır. Burası bir qaç kərə xanlar xanlığı olmuşdur. Qazısı, mollası, şeyxi-şərifi, kələntəri, darğası, münşisi, yasavul ağası, qorucu başısı, eşik ağası, diz çökən ağası, yeddi mehmandar və şəhbəndərləri vardır. Şəhər içində iki min altmışa qədər torpaq örtülü ev vardır. Ən məmuru xan sarayıdır ki, Əmirgün xan məmur etmişdir. Bu saray qürbində sol tərəfdə şah zərbxanası vardır ki, abbası və bisi kəsilir. Yayla qapısından təşrə olan böyük varuşə əski şəhər deyərlər. Xan və cameli və çarşılı, bazarlı bir varuşdur. Körpü başında xan bağı vardır. Yenə orada came, xan, həmmam, çarşı çoxdur: adətən şəhərdir”.
 
@@ -461,7 +461,7 @@ Rəvan xanlığı Türkmənçay müahidəsi mucibincə İrandan alınıb Rusiyay
 
 ### Naxçıvan
 
-Bu şəhərin əsl adı “Nəqşe-cahan”dır. “Naxçıvan” və “Nəxşevan” “Nəqşecəhan”ın ərəbləşməsidir. Iran hökmdarı Qubad tərəfindən bina olunması rəvayət olunur. Övliya Çələbi Naxçıvan haqqında yazır: “Azərbaycan hüdudunda başqa xanlıqdır ki, xanı çox əsgərə malikdir. Etimadül-dövləsi, kələntəri, münşisi, darğası, diz çökən ağası, çikyiyən ağası vardır ki, bu əsnafın həp hökumətdə əlaqələri var. Qazisi, şeyxül-islamı dəxi vardır. Bu şəhəri zamani-qədimdə Şah Əfrasiyab bina etmişdir ki, hala əcdadının mədfun olduğu qübbələr nümayandır. Zamani dövətində Nəxşevan o dərəcə məmur və abadan imiş ki, dəştü səhrasında bir xətvə əraziyi-xaliyə yox imiş. Sonra moğol tayfası təməə düşüb, yer götürməz əsgərlərlə gəlib bu şəhərin nəqşe-cahanını pozaraq xarabüyəbab, qələsini münhədim edib, türab etmişlərdir. Sonra osmanlılardan Məhəmməd Salsi əsrində osmanlılar əlində ikən Şah Qümrah tərəfindən Zülfüqar xan gəlib, Nəxşivanı istila eləmişdir. Sonra Muradxan Rabe əsgəri gəlib, təbaniyəsi Məhəmməd Paşa buranı fəth etmişdir. Murad Rabedən sonra burası da məmur və abadan olmuşdur. On min iki yüz torpaq örtülü xanədani-əzimlərə arəstə, yetmiş ədəd came və ibadətxanələrlə pirastədir. Qırx məscidi, iyirmi mehman sarayı, yeddi gözəl hamamı, minə qədər dükanı var. İmarətinin əksəri gözəldir. Bağ və bağçası az olduğundan meyvəli ağacları azdır. Yeddi dürlü pambığı (zağı, zəfərani, ləli, xas, bəyaz), ğəlləsi, hüntəsi məmduhdur. Əhli-sənayesi məharətlidir. Qələmkarı Bəhrampuri, dəstəxan çitləri məşhuri-cahandır. Arpası pək qüvvətli və çoxdur. Bir ata qara arpanın dörd qiyəsi yetişir. Bostanlarında suluca qovun və qarpızı olur. Gözəlləri əbyəzəlyundur. Ərkəkləri zor zoviyəli tac, uzun sərbənd sarar, qələmkari pişək piş came geyərlər. Ayaqlarına əlvan keçə çaqışır, yaşıl, qırmızı, narıncı, turuncu papış geyərlər. Zənənləri sivri-sivri taqiyə geyib, üzərinə bəyaz azar boyanur, ayaqlarına əlvan cəzmə geyərlər. Gözəlləri qunaqun kəbudi kürkdən börki- İsfahan geyib, mirzayi delar əmsal xüraman və rəftar, zarafat və nəzakət göftar edərək xalq ilə hüsni-ülfət edərlər. Camaat kəsirəli qərib cameləri vardır ki, hər biri birər cənəti-firdous, xüldi-bərindir. Əz cümle cənabi Əhməd paşa camei, Fərhad paşa camei müzəyyən, münəqqəş, kaseyi-fəğfur və çinimina camələrdir. Neçəsinin qübbələri də çini ilə məsturdur. Istanbul tərzi otuz üç minarələri vardır. Əhməd paşa çamei kimidir. Cənabi həmmami qayət lətif, rövşənir. Amma dərü divarı kaşi çinidir. Fərşi sərapa bərqai, bəlğəmi, sumaği mərmərdir. Öylə münəvvər bir həmmamdır ki, cümlə camları büllur və nəcəf mövrandır. Qübbəsinin ortasında böyük bir hovuz var. Xülasə bu həmmami- xoşhavanın mədhində, lətafət və nəzafətin tövsifində həsən və səhban belə aciz olsa gərək, deyil ki, bu övliyayi-bərtəqsir... sövq-şahisində ənqən xacələr münim sövdəgərlər vardır. Hər biri gəncineyiQarunə malik, maldar tüccar zuetibardır. Xalqı eyş və işrət əhlidir. Bu şəhərin rəaya və bərayası dehqani lisanı üzrə qonuşurlar. Amma arif şairləri, nədim zərifləri zarafat və nəzakətlə pəhləvi və moğoli lisanından kəlimat edərlər ki, qədim lisanlardır”. Katib Çələbinin rəvayətinə görə Naxçıvanın qədimdən mətin bir hasarı var imiş. Hülaku xan oranı aldıqda xalqını qırdı və qalanı xarab elədi. Elxanilər də Naxçıvana malik idilər. Bunlar şəhəri Nəsir Tusinin təlimi ilə ala bildilər. Ağacdan toplar yapıb, içinə qurğuşun doldurub, mancanaq ilə şəhərə atdılar və bu vasitə ilə qalanı fəth etdilər.
+Bu şəhərin əsl adı “Nəqşe-cahan”dır. “Naxçıvan” və “Nəxşevan” “Nəqşecəhan”ın ərəbləşməsidir. İran hökmdarı Qubad tərəfindən bina olunması rəvayət olunur. Övliya Çələbi Naxçıvan haqqında yazır: “Azərbaycan hüdudunda başqa xanlıqdır ki, xanı çox əsgərə malikdir. Etimadül-dövləsi, kələntəri, münşisi, darğası, diz çökən ağası, çikyiyən ağası vardır ki, bu əsnafın həp hökumətdə əlaqələri var. Qazisi, şeyxül-islamı dəxi vardır. Bu şəhəri zamani-qədimdə Şah Əfrasiyab bina etmişdir ki, hala əcdadının mədfun olduğu qübbələr nümayandır. Zamani dövətində Nəxşevan o dərəcə məmur və abadan imiş ki, dəştü səhrasında bir xətvə əraziyi-xaliyə yox imiş. Sonra moğol tayfası təməə düşüb, yer götürməz əsgərlərlə gəlib bu şəhərin nəqşe-cahanını pozaraq xarabüyəbab, qələsini münhədim edib, türab etmişlərdir. Sonra osmanlılardan Məhəmməd Salsi əsrində osmanlılar əlində ikən Şah Qümrah tərəfindən Zülfüqar xan gəlib, Nəxşivanı istila eləmişdir. Sonra Muradxan Rabe əsgəri gəlib, təbaniyəsi Məhəmməd Paşa buranı fəth etmişdir. Murad Rabedən sonra burası da məmur və abadan olmuşdur. On min iki yüz torpaq örtülü xanədani-əzimlərə arəstə, yetmiş ədəd came və ibadətxanələrlə pirastədir. Qırx məscidi, iyirmi mehman sarayı, yeddi gözəl hamamı, minə qədər dükanı var. İmarətinin əksəri gözəldir. Bağ və bağçası az olduğundan meyvəli ağacları azdır. Yeddi dürlü pambığı (zağı, zəfərani, ləli, xas, bəyaz), ğəlləsi, hüntəsi məmduhdur. Əhli-sənayesi məharətlidir. Qələmkarı Bəhrampuri, dəstəxan çitləri məşhuri-cahandır. Arpası pək qüvvətli və çoxdur. Bir ata qara arpanın dörd qiyəsi yetişir. Bostanlarında suluca qovun və qarpızı olur. Gözəlləri əbyəzəlyundur. Ərkəkləri zor zoviyəli tac, uzun sərbənd sarar, qələmkari pişək piş came geyərlər. Ayaqlarına əlvan keçə çaqışır, yaşıl, qırmızı, narıncı, turuncu papış geyərlər. Zənənləri sivri-sivri taqiyə geyib, üzərinə bəyaz azar boyanur, ayaqlarına əlvan cəzmə geyərlər. Gözəlləri qunaqun kəbudi kürkdən börki- İsfahan geyib, mirzayi delar əmsal xüraman və rəftar, zarafat və nəzakət göftar edərək xalq ilə hüsni-ülfət edərlər. Camaat kəsirəli qərib cameləri vardır ki, hər biri birər cənəti-firdous, xüldi-bərindir. Əz cümle cənabi Əhməd paşa camei, Fərhad paşa camei müzəyyən, münəqqəş, kaseyi-fəğfur və çinimina camələrdir. Neçəsinin qübbələri də çini ilə məsturdur. İstanbul tərzi otuz üç minarələri vardır. Əhməd paşa çamei kimidir. Cənabi həmmami qayət lətif, rövşənir. Amma dərü divarı kaşi çinidir. Fərşi sərapa bərqai, bəlğəmi, sumaği mərmərdir. Öylə münəvvər bir həmmamdır ki, cümlə camları büllur və nəcəf mövrandır. Qübbəsinin ortasında böyük bir hovuz var. Xülasə bu həmmami- xoşhavanın mədhində, lətafət və nəzafətin tövsifində həsən və səhban belə aciz olsa gərək, deyil ki, bu övliyayi-bərtəqsir... sövq-şahisində ənqən xacələr münim sövdəgərlər vardır. Hər biri gəncineyiQarunə malik, maldar tüccar zuetibardır. Xalqı eyş və işrət əhlidir. Bu şəhərin rəaya və bərayası dehqani lisanı üzrə qonuşurlar. Amma arif şairləri, nədim zərifləri zarafat və nəzakətlə pəhləvi və moğoli lisanından kəlimat edərlər ki, qədim lisanlardır”. Katib Çələbinin rəvayətinə görə Naxçıvanın qədimdən mətin bir hasarı var imiş. Hülaku xan oranı aldıqda xalqını qırdı və qalanı xarab elədi. Elxanilər də Naxçıvana malik idilər. Bunlar şəhəri Nəsir Tusinin təlimi ilə ala bildilər. Ağacdan toplar yapıb, içinə qurğuşun doldurub, mancanaq ilə şəhərə atdılar və bu vasitə ilə qalanı fəth etdilər.
 
 Əmir Teymur Naxçıvanın abadanlığına çox çalışmışdır. Mirzə Şahruxun miyaşərti ilə şəhərə bir arx da çıxardılar. Azərbaycan Atabəylər hökumətini təsis edən Eldəniz xanın qəbri Naxçıvandadır.
 
@@ -477,9 +477,9 @@ Muğan bəzən müstəqil, bəzən Şirvana tabe bir halda idarə olunarmış. �
 
 ### Təbriz
 
-Monqolcada adına Tivris, dəri dilində Tivriz, dehqanidə Tabriz deyirlər. Əsli isə fars dilindəki Təbrizdir ki, “qızdırma tökən” mənasında imiş. Rəvayətə görə Təbrizi Harun-əl-Rəşidin xatunu Zibeyda 175 hicridə bina etdirdi. Iki yüz qırx dörd tarixində zəlzələdən xarab oldu və Əbbasiyandan mütəvəkkil xəlifə onu təkrar yapdırdı. 334-də böyük bir zəlzələdən Təbriz yenə dağıldı. Qazı Rügnəddin Xoyi “Məcmueyi-ərbab-ül-Məmalik” adlı kitabında deyir ki, münəccim Əbu Tahir Şirazi Təbrizin müəyyən bir gecədə xarab olmasını xəbər vermişdi. Şəhərin hakimləri əvvəl gecə xalqı səhraya çıxardılar və münəccimin hökmü doğru olub, şəhərin əksər hissəsi zəlzələdən xərab oldu. 435 tarixində Təbriz hakimi Əmir Rəvadi Əbu Tahir Şirazinin ixtiyarı ilə şəhəri bina etdirdi.
+Monqolcada adına Tivris, dəri dilində Tivriz, dehqanidə Tabriz deyirlər. Əsli isə fars dilindəki Təbrizdir ki, “qızdırma tökən” mənasında imiş. Rəvayətə görə Təbrizi Harun-əl-Rəşidin xatunu Zibeyda 175 hicridə bina etdirdi. İki yüz qırx dörd tarixində zəlzələdən xarab oldu və Əbbasiyandan mütəvəkkil xəlifə onu təkrar yapdırdı. 334-də böyük bir zəlzələdən Təbriz yenə dağıldı. Qazı Rügnəddin Xoyi “Məcmueyi-ərbab-ül-Məmalik” adlı kitabında deyir ki, münəccim Əbu Tahir Şirazi Təbrizin müəyyən bir gecədə xarab olmasını xəbər vermişdi. Şəhərin hakimləri əvvəl gecə xalqı səhraya çıxardılar və münəccimin hökmü doğru olub, şəhərin əksər hissəsi zəlzələdən xərab oldu. 435 tarixində Təbriz hakimi Əmir Rəvadi Əbu Tahir Şirazinin ixtiyarı ilə şəhəri bina etdirdi.
 
-Qədimdən Təbrizin barısı altı min qulac idi və on qapısı var idi, moğollar zamanı şəhər böyüməyə başladı və barının dişqarısında da evlər yapıldı. Qazan xan bu evlər xaricindən yeni bir divar çəkdirib, binaları, bağları Ləyankuh və Səncanı içəri aldı. Qazan xan hasarının dövrü iyirmi beş min qulac idi və altı yerdən darvazası var idi. Ucan, Şirvan, Sərdər, Duşam, Sərar, Dəvir, Təbrizin qərb cəhətində “Şam” nam yerdə Qazan xan bir şəhər bina etdi və orada özünə mədfən olmaq qəsdilə misalı Iranda olmayan bir gözəl imarət tikdirdi.
+Qədimdən Təbrizin barısı altı min qulac idi və on qapısı var idi, moğollar zamanı şəhər böyüməyə başladı və barının dişqarısında da evlər yapıldı. Qazan xan bu evlər xaricindən yeni bir divar çəkdirib, binaları, bağları Ləyankuh və Səncanı içəri aldı. Qazan xan hasarının dövrü iyirmi beş min qulac idi və altı yerdən darvazası var idi. Ucan, Şirvan, Sərdər, Duşam, Sərar, Dəvir, Təbrizin qərb cəhətində “Şam” nam yerdə Qazan xan bir şəhər bina etdi və orada özünə mədfən olmaq qəsdilə misalı İranda olmayan bir gözəl imarət tikdirdi.
 
 Təbrizin şərq tərəfində “Rəşid” və “Ləyan-kuh” adlı yerdə vəzir Səid xacə bir şəhər bina edib, adını “Rəşidi” qoydu. Bu şəhərdə bir çox gözəl və böyük imarətlər yapıldı. Vəzir Xacə Tacəddin Əli şah şəhərin qərb və cənub tərəfində “Niyar miyon” məhəlləsində əzim bir came bina etdi ki, səhni iki yüz əlli zira idi və eyvani- köhərindən böyük bir səfhəsi var idi. Osmanlı sultanı Murad xanın İran səfəri 1045, heyfa ki, Təbrizə böyük zərbə vurdu və o xariqüladə binalardan ancağ yıtğınlar qaldı.
 
@@ -497,20 +497,20 @@ mərmər ilə, divarları qaşani deyilən Zəlicə müşabih çini ilə məfru�
 
 Təbriz camelərinin övsafı şayani-diqqətdir. Ən qədimi Zibeydə xatun cameidir ki, qübbəsi və divarları kaşi minadan imiş. Mütəvəkkil Əliülla camei də qədim tərzdə kaşı çini ilə inşa olunmuşdur. Sultan şami-Qazan və şahi-İrani-zəmin şah Əmin cameləri də gözəl binalardan imiş. Şah Əmin camei bir minarəli, ziba hörməli, kaşı çini ilə arəste, ovcesər çəkmiş qübbələrlə pirastə, cümlə dər-divarı, bəyaz, məsiqli məhla xətai kağız ilədir. Əbyəz misal qələnmiş bir camei-zibadır ki, içinə girənin çıxacağı gəlməz İranda bu imarətə “Həşt behişt” deyirmişlər.
 
-Sultan Həsən camei Azərbaycan padşahlarından uzun Həsənin binasıdır. Əndərun və birunun dörd çevrəsi, qübbələri cümlə kastiyi-çin ilə bina olunmuşdur. Mehrab və mənbəri, müəzzinan məhfilli xırdakarlıq sənətinin bir nümuneyi-bibədəli olub, kimsə bərdəstərəsini qabil deyildir. Dörd tərəfində olan rovzənləri sənəti-həddadi üzrə olub, nəcəf daşları ilə sərapa təzyin və müşəşə qələnmişdir. Qəbalə qapısının cəvanib ərbəəsində olan qunaqun zihlər müqərnəs və eslimilər, kitabə və türüncələr kirişmə münəqqəş rumilərin hər biri səhər mübin mərtəbəsinə varmış, ustadi-qələmkar bu xüsuslarda yəd-tulasını köstərmişdir. Mehrabının iki tərəfində iki mövzun əsfərallun səngi parə vardır ki, hər biri bir Iran və Turan xəraci dəyər guya göhərbardır. Bu sütunların nəziri sair diyarlarda yoxdur.
+Sultan Həsən camei Azərbaycan padşahlarından uzun Həsənin binasıdır. Əndərun və birunun dörd çevrəsi, qübbələri cümlə kastiyi-çin ilə bina olunmuşdur. Mehrab və mənbəri, müəzzinan məhfilli xırdakarlıq sənətinin bir nümuneyi-bibədəli olub, kimsə bərdəstərəsini qabil deyildir. Dörd tərəfində olan rovzənləri sənəti-həddadi üzrə olub, nəcəf daşları ilə sərapa təzyin və müşəşə qələnmişdir. Qəbalə qapısının cəvanib ərbəəsində olan qunaqun zihlər müqərnəs və eslimilər, kitabə və türüncələr kirişmə münəqqəş rumilərin hər biri səhər mübin mərtəbəsinə varmış, ustadi-qələmkar bu xüsuslarda yəd-tulasını köstərmişdir. Mehrabının iki tərəfində iki mövzun əsfərallun səngi parə vardır ki, hər biri bir İran və Turan xəraci dəyər guya göhərbardır. Bu sütunların nəziri sair diyarlarda yoxdur.
 
-*“Səyahətnameyi-Ibn Bətutə”. Tərcüməsi, cildi əvvəl, səh. 253-254.*
+*“Səyahətnameyi-İbn Bətutə”. Tərcüməsi, cildi əvvəl, səh. 253-254.*
 *“Övliya Çələbinin səyahətnaməsi”, cild 2, səh. 249.*
 
 Əlyövm Təbriz əvvəlki gözəlliyini qayib edibsə də, xalq nəzərində əzəmətli bir mövqei vardır. Məruf məsələ görə “Aləm ilə Əcəm Təbrizə həsəd aparır, Təbriz də Parijə”.
 
-Hal-hazırda Təbriz İran Azərbaycanının paytaxtıdır. İran vəliəhdləri təxticülusdan əvvəl Təbrizdə iqamət edərlər. Təbriz Irana yenilik bəxş edən bir şəhərdir. Iran inqilabı buradan başladı və mürtəce Tehrana qələbə çaldı.
+Hal-hazırda Təbriz İran Azərbaycanının paytaxtıdır. İran vəliəhdləri təxticülusdan əvvəl Təbrizdə iqamət edərlər. Təbriz İrana yenilik bəxş edən bir şəhərdir. İran inqilabı buradan başladı və mürtəce Tehrana qələbə çaldı.
 
 Təbriz bir çox alim və fazillərin vətənidir. Son zamanlar Təbriz milli hərəkat mərkəzi oldu. Cənubi Azərbaycanın müstəqil yaşamasını təmin etmək üçün bir hökumət belə təşkil etdi. Milli hökumət “Azadıstan” namilə mərufdur.
 
 ### Ərdəbil
 
-Ərdəbil Azərbaycanın qədim paytaxtıdır. İslamdan əvvəl ölkəmizin mərkəzi burada imiş. Rəvayətə görə Ərdəbili Iran hökmdarı Firuz bina edərək “Bazane- Firuz” adlandırmışdı. Kitab Çələbi Keyxosrov Kayani binası olduğunu qeyd edir. Əbu Məsud deyir ki, Ərdəbil bin Ərmini bin Lənti bin Yunanə nisbət olunur.
+Ərdəbil Azərbaycanın qədim paytaxtıdır. İslamdan əvvəl ölkəmizin mərkəzi burada imiş. Rəvayətə görə Ərdəbili İran hökmdarı Firuz bina edərək “Bazane- Firuz” adlandırmışdı. Kitab Çələbi Keyxosrov Kayani binası olduğunu qeyd edir. Əbu Məsud deyir ki, Ərdəbil bin Ərmini bin Lənti bin Yunanə nisbət olunur.
 
 Ərdəbil haqqındakı tarixi məlumatımızı bir neçə qismə ayıra bilərik. Bizə ən qədim xəbərləri Əl-Müqəddəsi öyrədir. Doqquz yüz il əvvəl Azərbaycanın paytaxtı möhkəm bir qələyə malik imiş. Qələnin arxasında təpə üzərində bir came var imiş. Evlərin əksəri palçıqdan yapma imiş. Və çoxlu balkonları var imiş. Ərdəbil hamamları məşhur idi, şəhərin natəmizliyi haqqında Əl-Müqəddəsi çox şikayət edir; hətta oranı dünyanın nəcasət mənbəi deyə adlandırır. Xalqının insangirizliyi, xəsisliyi, nəsihətə qulaq verməməzliyi ərəb coğrafiyununun nəzərini cəlb eləyir. Buranın alim və aqil adamdan məhrum olduğu əlavə olunur.
 
@@ -542,7 +542,7 @@ Bu daşın sabit olduğu məhəllədən qaldırıldığı vaxt yerində əzim, �
 
 ### Marağa
 
-Azərbaycanın ilk təxtgahı Marağanın Huşənk şah tərəfindən bina olunduğu rəvayət olunur. Əməvilərdən Mərvan bin Məhamməd İslam ordusu ilə gəldikdə otlaq və çəmənlərin bəyənib, şəhəri təmir etdirdi. Sonra hasarını Ibn-Əbu-əl-Sac xərab etdi. Hulaku xanın Bağdad xəlifəsi Müstənsər Billah üzərinə xüruc zamanında şəhər təkrar dağılmışdı. Osmanlı sultanı Muradxan Rabein Iran səfəri əsnasında Marağa yenə xarab oldu. Üç əsr əvvəl Marağa min əsgərə malik bir sultanlıq idi. Yeddi min yüz altmış torpaq örtülü evləri, on bir camei, qırx xanı, altmış ədəd məscidi, qırx dərviş təkyəsi, on bir hamamı, üç min dükanı var imiş.
+Azərbaycanın ilk təxtgahı Marağanın Huşənk şah tərəfindən bina olunduğu rəvayət olunur. Əməvilərdən Mərvan bin Məhamməd İslam ordusu ilə gəldikdə otlaq və çəmənlərin bəyənib, şəhəri təmir etdirdi. Sonra hasarını İbn-Əbu-əl-Sac xərab etdi. Hulaku xanın Bağdad xəlifəsi Müstənsər Billah üzərinə xüruc zamanında şəhər təkrar dağılmışdı. Osmanlı sultanı Muradxan Rabein İran səfəri əsnasında Marağa yenə xarab oldu. Üç əsr əvvəl Marağa min əsgərə malik bir sultanlıq idi. Yeddi min yüz altmış torpaq örtülü evləri, on bir camei, qırx xanı, altmış ədəd məscidi, qırx dərviş təkyəsi, on bir hamamı, üç min dükanı var imiş.
 
 *“Əsanla daşa vur” demişdik, vurmuşdu, daşdan on iki bulaq fışqırmışdı.*
 *Övliyanın rəvayətinə görə Ərdəbil farəsi (kəsəyən) çox və pişiyi az bir şəhər*
@@ -577,7 +577,7 @@ Hülaku xan məsaləni anlayıb, rəsədxananın xərclərini ödədi.
 
 Qafqasiyada mütəşəkkil dövlətlərin iqtisadca ən qüvvətlisi, şübhəsiz ki, Azərbaycandır. Paytaxtımız Bakının neft mədənləri aləmşümuldur və bundan başqa ipək, pambıq və yun kimi məhsullarımız da az deyil. Bakı dənizinin balıq və kürüsü (xavyarı) böyük bir sərvət təşkil eləyir. Qarabağın (Zəngəzur) mis (baqer) mədənləri isə parlaq bir istiqbala malikdirlər.
 
-Azərbaycanın coğrafi mövqeyi iqtisadi cəhətlərə daha da həyat bəxş edir: Asiya ilə Avropa arasındakı tüccari yollardan biri də Azərbaycandan keçir. Türküstan və Iranın qərb ilə münasibətinin qolayı ancaq məmləkətimiz vasitəsilə ola bilər.
+Azərbaycanın coğrafi mövqeyi iqtisadi cəhətlərə daha da həyat bəxş edir: Asiya ilə Avropa arasındakı tüccari yollardan biri də Azərbaycandan keçir. Türküstan və İranın qərb ilə münasibətinin qolayı ancaq məmləkətimiz vasitəsilə ola bilər.
 
 Azərbaycan tüccar ruhlu və çalışqan bir xalqa malikdir. Ölkəmizin bütün ticarəti azəri türklərinin əlindədir. Bu mütəşəbbis və zəki millət milli istiqlalı sayəsində əcnəbi sərmayədarlar ilə rəqabət edəcək bir qüvvə təşkil etdi: bir çox milli fabrikalar açıldı, şirkətlər meydana gəldi.Qüvvətli bir imanla söyləyə bilərik ki, müstəqil Azərbaycanda milli idarə sayəsində iqtisadiyyatımız o dərəcələrə çıxacaq ki, millətimizin yüzdə doxsan beşi sərvət sahibi olacaq.
 
@@ -587,7 +587,7 @@ Azərbaycanın maddi sərvətində birincilik qazanan Bakı nefti qədim zamanda
 
 Övliya Çələbi Bakı mədənləri haqqında yazır: “Kimi ləbi-dəryada, kimi məskər nahiyyəsində yerdən qaynayaraq çıxar. Əsas ilicə suları kimi gölcük olub, neft yağı suların üzündə qaymaq bağlar durur. Neft başqaca amanat olub, sənəvi şaha yeddi min tümən axça gətirir. Neft əmininin adamları bu gölcəkizlərin içinə girib, gülcələrlə nefti birikdirərək keçə tulumlarına doldururlar.
 
-Sonra bunu tüccar alıb diyar-diyar götürürlər. Səkkiz rəngdə neft olur, lakin sarı neft qayət məqbuldur. Siyah (qara) neft şahlıqdır ki, əcəm diyarının Özbəkistan, Hindistan, Iraq, Gürcüstan, Dağıstan, Al-Osman sərhədlərindəki qələlərə bu qara nefti gətirib, ətraflarına çırağan edərlər. Əsgər üzərlərinə hücum etdikdə üzərlərinə və a aq altlarına neftli yorğan və köhnə əşya atıb, atəşbazlıq edərlər. Qələ və şəhər mühimmatı üçün lüzumludur. Hətta şah hüzurunda, dəri-dövlətlərində yanan məşəllər həp Bakı neftindəndir. Neftin gecəli-gündüzlü nigəhbanları var. Çünki atəş dəyərsə, əlanəhayə yanıb, sönmək bilməz. Onun üçün neft mədənlərinin kənarında dağlar kimi alınmış torpaq amadə durur. Neft mədəniyyətə bir şərarə isabət eləsə, həman cümlə rəaya və bəraya yetişib, üzərinə torpaq ataraq söndürürlər. Başqa əlacı yoxdur”.
+Sonra bunu tüccar alıb diyar-diyar götürürlər. Səkkiz rəngdə neft olur, lakin sarı neft qayət məqbuldur. Siyah (qara) neft şahlıqdır ki, əcəm diyarının Özbəkistan, Hindistan, İraq, Gürcüstan, Dağıstan, Al-Osman sərhədlərindəki qələlərə bu qara nefti gətirib, ətraflarına çırağan edərlər. Əsgər üzərlərinə hücum etdikdə üzərlərinə və a aq altlarına neftli yorğan və köhnə əşya atıb, atəşbazlıq edərlər. Qələ və şəhər mühimmatı üçün lüzumludur. Hətta şah hüzurunda, dəri-dövlətlərində yanan məşəllər həp Bakı neftindəndir. Neftin gecəli-gündüzlü nigəhbanları var. Çünki atəş dəyərsə, əlanəhayə yanıb, sönmək bilməz. Onun üçün neft mədənlərinin kənarında dağlar kimi alınmış torpaq amadə durur. Neft mədəniyyətə bir şərarə isabət eləsə, həman cümlə rəaya və bəraya yetişib, üzərinə torpaq ataraq söndürürlər. Başqa əlacı yoxdur”.
 
 Övliyanın nəql elədiyi neft tədarükü üsulu bəzi təfərrüatı ilə on doqquzuncu əsrin ortalarına qədər davam etmiş. Yalnız son əlli sənə zərfində “buruqlar” istemalı müvəffəqiyyət qazanmış. Bakı mədənləri birinci olaraq rus tüccarlarından Kukurev ismində birisi motor və borular vasitəsilə neft ixracını təcrübə etmiş və gözəl nəticələrə rast gəlmiş. O zamandan bəri buruq istemalı ümumiyyət qazanıb. Bakının ən məhsuldar mədənləri dörd nöqtədədir: Balaxanı, Sabunçu, Ramana və Bibiheybət. Bu nöqtələrdə mövcud mədənlər azəri kəndlərinin adı ilə təsmiyə olunmuşdur.
 
@@ -613,19 +613,19 @@ Rəvan xanlığı düşdükdən sonra mis mədənləri bir müddət unuduldu. An
 
 ### İpək
 
-Əvvəlcə Çində intişar bulmuş ipəkçilik beşinci əsr miladidə Orta Asiyaya və oradan Irana və Azərbaycana keçmiş. Min sənə əvvəl ipəkçilik Azərbaycanda mütərəqqi bir şəkil aldığını ərəb coğrafiyunlarından öyrənirik. Bərdənin ipək çarşafları, qaytanları o vaxtlar məşhur imiş. Görünür məhsulu ilə birincilik qazanan Şamaxı imiş; “Həft iqlim”in qövlünə görə, Şamaxı ildə iyirmi min yük ipək istehsal edirmiş. Bundan başqa, Şamaxı Azərbaycanın, bəlkə, bütün şərqin böyük bir ipək bazarı idi: Buxara, Iran və Türkiyə ipəyi də burada satılırdı.
+Əvvəlcə Çində intişar bulmuş ipəkçilik beşinci əsr miladidə Orta Asiyaya və oradan İrana və Azərbaycana keçmiş. Min sənə əvvəl ipəkçilik Azərbaycanda mütərəqqi bir şəkil aldığını ərəb coğrafiyunlarından öyrənirik. Bərdənin ipək çarşafları, qaytanları o vaxtlar məşhur imiş. Görünür məhsulu ilə birincilik qazanan Şamaxı imiş; “Həft iqlim”in qövlünə görə, Şamaxı ildə iyirmi min yük ipək istehsal edirmiş. Bundan başqa, Şamaxı Azərbaycanın, bəlkə, bütün şərqin böyük bir ipək bazarı idi: Buxara, İran və Türkiyə ipəyi də burada satılırdı.
 
-Şirvan şahı Fərrux Yəsar 1466 tarixində Moskvaya elçi təyin etdi və əvəzində üçüncü Ivan rəsmi müməssili ilə bərabər Şirvana tüccarlar göndərdi. Dördüncü Ivanın zamanında ticarət yoluna qoyulmuşdu və Azərbaycan ipəyi Idil çayı vasitəsilə Rusiyaya gedirdi. Böyük Petronun İran səfəri bu ticarətə geniş meydan verdi.
+Şirvan şahı Fərrux Yəsar 1466 tarixində Moskvaya elçi təyin etdi və əvəzində üçüncü İvan rəsmi müməssili ilə bərabər Şirvana tüccarlar göndərdi. Dördüncü İvanın zamanında ticarət yoluna qoyulmuşdu və Azərbaycan ipəyi İdil çayı vasitəsilə Rusiyaya gedirdi. Böyük Petronun İran səfəri bu ticarətə geniş meydan verdi.
 
 On doqquzuncu əsrin əvvəllərində Azərbaycan xanlıqlarının istiqlaliyyətinə xitam verən Rus hakimiyyəti ipəkçiliyə yeni dövr açdı.
 
-1802 tarixində ipəkçilik ilə aşna olmaq üçün Qafqasiyaya baron marşal Biberşteyn göndərilmişdi. 1823-də italiyalı Qustella MavərayiQafqasiyada istehsal olunan cümlə ipəyi gətirib yumaqlıq məqsədi ilə bir çarx inşası üçün hökumətdən icazə istədi. 1826 tarixində Qustellaya çarx üçün on illik imtiyaz verildi: pul və torpaq təxsis olundu. Tiflisdə yapılan bu çarxa məxsus barama (qoza) nümunə evləri inşa olundu və tut bağları salındı. 1827 tarixində Qribadbeno adlı bir əcnəbinin təşəbbüsü ilə bir cəmiyyət vücuda gəldi. Bu cəmiyyət otuz sənə müddətinə doqquz yüz iri tut bağları icarə etdi və ipək toplamaq imtiyazı aldı. Cəmiyyət Şəkidə bir çox ipəkçiliyə aid binalar yapdırdı, Avropa üsulu ilə çarxlar qurdu, məktəb açdı və mütəxəssis olaraq Italiyadan on iki əmələ ailəsi gətirtdi. Cəmiyyətin zamanında Şamaxıda sənəvi ipək məhsulu 13400 puta baliğ oldu.
+1802 tarixində ipəkçilik ilə aşna olmaq üçün Qafqasiyaya baron marşal Biberşteyn göndərilmişdi. 1823-də italiyalı Qustella MavərayiQafqasiyada istehsal olunan cümlə ipəyi gətirib yumaqlıq məqsədi ilə bir çarx inşası üçün hökumətdən icazə istədi. 1826 tarixində Qustellaya çarx üçün on illik imtiyaz verildi: pul və torpaq təxsis olundu. Tiflisdə yapılan bu çarxa məxsus barama (qoza) nümunə evləri inşa olundu və tut bağları salındı. 1827 tarixində Qribadbeno adlı bir əcnəbinin təşəbbüsü ilə bir cəmiyyət vücuda gəldi. Bu cəmiyyət otuz sənə müddətinə doqquz yüz iri tut bağları icarə etdi və ipək toplamaq imtiyazı aldı. Cəmiyyət Şəkidə bir çox ipəkçiliyə aid binalar yapdırdı, Avropa üsulu ilə çarxlar qurdu, məktəb açdı və mütəxəssis olaraq İtaliyadan on iki əmələ ailəsi gətirtdi. Cəmiyyətin zamanında Şamaxıda sənəvi ipək məhsulu 13400 puta baliğ oldu.
 
 On doqquzuncu əsrin ortalarında Fransa və İtaliyada barama qurdlarında xəstəliklər müşahidə olundu və ətraf məmləkətlərə də yayıldı. Bunun nəticəsi olaraq qərb ipəkçiləri nəzərlərini şərqə ətf etdilər. O zamanlar Azərbaycana da acentlər axını başladı. Qərbin ipək böhranı fiyatları yüksəltdi və hər kəs ipəkçi olmağa çalışdı. Nuxa şəhəri bir ipək mərkəzi oldu və əlli min putdan ziyadə ipək istehsal etməyə başladı. Lakin 1863-də böcək xəstəliyi Azərbaycana da sirayət elədi və nəticədə ipəkçilik bizdə də böhrana uğradı.
 
 Xəstəlik ilə mübarizə üçün Yaponiya toxumu gətirdilər və bununla işlər bir az sağlama çıxarıldı.
 
-1887-də Tiflisdə “Ipəkçilik istasiyonu” inşa olundu. Bu müəssisənin təşəbbüsü ilə ipəkçilik marağı xalq arasında yenə tərəqqi etməyə başladı. Hal-hazırda Qafqasiyada ipəkçilik ilə məşğul olan xalqın miqdarı iki milyondur. Sənədə 300 – 350 min put yaş barama (qoza) hasilatı var, əksəri Azərbaycanda yetişir. Azərbaycan ipəyinin bir hissəsi əlan məhəlli ehtiyac üçün sərf olunur:
+1887-də Tiflisdə “İpəkçilik istasiyonu” inşa olundu. Bu müəssisənin təşəbbüsü ilə ipəkçilik marağı xalq arasında yenə tərəqqi etməyə başladı. Hal-hazırda Qafqasiyada ipəkçilik ilə məşğul olan xalqın miqdarı iki milyondur. Sənədə 300 – 350 min put yaş barama (qoza) hasilatı var, əksəri Azərbaycanda yetişir. Azərbaycan ipəyinin bir hissəsi əlan məhəlli ehtiyac üçün sərf olunur:
 
 Darayi kələğayı, yaylıqlar kimi qumaş və baş örtükləri məşhurdur.
 
@@ -679,11 +679,11 @@ Başlıca məxəzlərim
 
 5. “Təqvimül-büldan”. Əbül Fida.
 
-6. “Səyahətnameyi-Ibn-Bətutə” Məhəmməd Şərif tərcüməsi.
+6. “Səyahətnameyi-İbn-Bətutə” Məhəmməd Şərif tərcüməsi.
 
 7. “Avropa və Rusiyada Şərqin tətəbbö tarixi”. Bartold.
 
-8. “Gülüstani-Irəm”. Abbasqulu ağa “Qüdsi”.
+8. “Gülüstani-İrəm”. Abbasqulu ağa “Qüdsi”.
 
 9. “Tarixi-Təbəri”.
 
@@ -695,7 +695,7 @@ Başlıca məxəzlərim
 
 13. Əhməd Cövdət. “Tarix”
 
-14. Neftçilər qurultayı şurasının kitabları. Iki cild. Bakı, 1916.
+14. Neftçilər qurultayı şurasının kitabları. İki cild. Bakı, 1916.
 
 15. “Vesğ Kafkaz”. 1916.
 
@@ -706,4 +706,4 @@ Başlıca məxəzlərim
 *Azərbaycanın son istiqlal dövrünə dair bir çox övraq, məsələn, iki sənəlik rusca “Azərbaycan”*
 *qəzeti kolleksiyonu, “Azərbaycan” cümhuriyyəti hökümətinin əkbari”, milli iqtisadımıza dair kitablar*
 *və məcmuələr: Qafqasiyada erməni-müsəlman vuruşmalarını təsvir edən vəsiqələr və sairə – mühafizə*
-*edilmək üçün Istambulda Süleymaniyyə nəzdində Qatanov kitabxanasına tərəfimizdən təslim verildi.*
+*edilmək üçün İstambulda Süleymaniyyə nəzdində Qatanov kitabxanasına tərəfimizdən təslim verildi.*

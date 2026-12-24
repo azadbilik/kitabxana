@@ -63,7 +63,7 @@ Həmrah özinə sayə qoymaz.
 Bu yerdə muradü halətin nə?
 Nerdənsənü əsli-millətin nə?
 Gər munda səni duyarsa ol mah,
-Işlər qıla sana, Allah, Allah!
+İşlər qıla sana, Allah, Allah!
 Ancaq nə səni sürür, məni həm,
 Hərgiz gəzəmi bu yerdə adəm?
 Munda nə muradü məqsudun var?
@@ -98,7 +98,7 @@ Eşqimə cəhan güvah boldu.
 Qalmadı qərarü xurdü xabım,
 Qan oldu axub gözümdən abım.
 Həq dərgəhinə niyaz qıldım,
-Ixlas ilə kəşfi-raz qıldım.
+İxlas ilə kəşfi-raz qıldım.
 Hatifdən eşitdi guşim avaz:
 – Bu razi-dilin ki, qıldın ağaz,
 Həzrətdə qəbul düşdü hali,

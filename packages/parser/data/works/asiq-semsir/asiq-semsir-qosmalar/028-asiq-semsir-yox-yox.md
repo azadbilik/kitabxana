@@ -18,7 +18,7 @@ Bir kəsə qalmayan dünyanın malı,
 Dağ Yunisin zəngin qızıl anbarı,
 Axır bir insana qaldımı, yox, yox.
 
-EşitmİŞəm İsgəndərin səddini,
+Eşitmişəm İsgəndərin səddini,
 Kəsmiş bu dağlardan quşlar rəddini.
 Fələk əyib səfər üstə qəddini –
 Yetişməyə kaman qaldımı, yox, yox.

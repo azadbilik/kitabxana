@@ -110,7 +110,7 @@ Sonra dağarcığından
 Aldı bir parça çörək,
 Əsərək, titrəyərək,
 Atdı ilana sarı.
-Ilan da ona sarı
+İlan da ona sarı
 Atdı böyük bir qızıl,
 Çolpanın parıl-parıl
 Yandı solğun gözləri;
@@ -226,7 +226,7 @@ Göyün işılqanları
 Ətrafı partladırdı,
 Onun qəlbi atırdı.
 Eldənizddən xəbər yox,
-Izindən bir əsər yox...
+İzindən bir əsər yox...
 
 Bu gücə qoca Çolpan
 Ruhunda cahan-cahan
@@ -237,7 +237,7 @@ Dərdilə Eldənizin
 Sinəsi qalxdı, endi,
 Gəzdi bir neçə kəndi.
 Eldənizdən xəbər yox,
-Izindən bir əsər yox...
+İzindən bir əsər yox...
 
 Dağ başında bir çoban:
 “yazıq, zavallı Çolpan

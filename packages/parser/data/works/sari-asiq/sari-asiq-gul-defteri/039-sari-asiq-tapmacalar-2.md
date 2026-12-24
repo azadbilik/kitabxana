@@ -28,10 +28,10 @@ Altda qulun əmər hey.
 (*Göy qurşağı, şimşək, yağış və torpaq*)
 
 6
-Anam aşı bİŞİRİR,
-Həm bozbaşı bİŞİRİR.
+Anam aşı bişirir,
+Həm bozbaşı bişirir.
 Aşıq bir hikmət görüb,
-Ayaq başı bİŞİRİR.
+Ayaq başı bişirir.
 (*Saman və buğda*)
 
 7

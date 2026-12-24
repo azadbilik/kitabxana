@@ -20,7 +20,7 @@ Kim ki, ulduzla gedə görməz o zülmətdə xətər.
 Qəlb varsa, əql varsa səndə, gözdən yaş axıt,
 Ağlayıb ah çəkməyənlər bir ağacdır bisəmər.
 
-Intihasız göy dənizdə bir hübabı andırar,
+İntihasız göy dənizdə bir hübabı andırar,
 Eşqi-cananla dolu bu könlümə salsan nəzər.
 
 Eşqə düşdün, qoy saralsın surətin, bu yaxşı rəng,

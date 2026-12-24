@@ -480,7 +480,7 @@ Dillən ay daşım, dillən
 
 O çıxdı yannan,
 
-Imannan, dinnən,
+İmannan, dinnən,
 
 Mən aldım dənnən.
 
@@ -502,7 +502,7 @@ Un götürən yenə baş barmağını qaldırıb havaya tutdu, sakitcə, avazsı
 
 Sən aldın dənnən,
 Mən aldım unnan,
-Imannan, dinnən;
+İmannan, dinnən;
 
 Nə çıxsın bunnan?...
 

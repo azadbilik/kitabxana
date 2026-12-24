@@ -102,7 +102,7 @@ Atlar aramla gedirdilər. Döngələrdə tək-tük adama rast gələn kimi səsl
 
 Bəhram pristav və Taytsın bu qonaqlıqla maraqlanmamasına təəccübləndi. “Xəbərləri olsaydı, yəqin ki, çoxdan hamını çağırıb, sorğu-suala başlamışdılar. Qoca Minasyan, görünür ki, qızının başım cəncələ salmamaq üçün bu qonaqlıq haqqında susmağı məsləhət bilmişdir”.
 
-Atlar, cilovları buraxıldığı üçün özbaşlarına bir döngədən çıxıb, o birinə girirdilər. Bəhram qonaqlıq sarıdan qismən sakitləşdiyindən Həsən kİŞidən onu dəmirçixanayadək aparmasını xahiş etdi. Faytonçu qamçını atların başı üstündə hərlətdi. Fayton silkələnib yerindən qopdu. Döngələrdən baş küçəyə, oradan da dəmirçixanaya tərəf buruldular.
+Atlar, cilovları buraxıldığı üçün özbaşlarına bir döngədən çıxıb, o birinə girirdilər. Bəhram qonaqlıq sarıdan qismən sakitləşdiyindən Həsən kişidən onu dəmirçixanayadək aparmasını xahiş etdi. Faytonçu qamçını atların başı üstündə hərlətdi. Fayton silkələnib yerindən qopdu. Döngələrdən baş küçəyə, oradan da dəmirçixanaya tərəf buruldular.
 
 O gün axşam Bəhram Lələnzarla görüşmək üçün havanın qaralmasını gözlədi. Küçə və döngələrdən adamların əl-ayağı yığışdıqda, Lələnzarın həyət qapısını yavaşcadan taqqıldatdı. İçəri keçəndən sonra Bəhram oturmaq istəmədi. Minasyanın qızı ilə Drujin haqqında eşitdiklərini Lələnzara xəbər verib, getməyə tələsdi.
 

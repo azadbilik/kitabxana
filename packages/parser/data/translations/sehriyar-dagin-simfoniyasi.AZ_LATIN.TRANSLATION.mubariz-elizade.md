@@ -927,7 +927,7 @@ Misri, Suriyanı, qədim Livanı,
 Firon ehramını, Nildə tufanı.
 O dərin dənizi görmüşdür gecə,
 Musa əsasıyla yanlır necə.
-Görmüş necə köçür Bənİ-İsrail,
+Görmüş necə köçür Bəni-İsrail,
 Qərq edir Fironu ordusilə Nil.
 Qeysər cəlalını, Dara namını,
 İskəndər aynası, Cəmşid camını.

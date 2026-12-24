@@ -37,7 +37,7 @@ salır, yel yunun arasına dolub qoyunu kök göstərir, olduğu kimi görünmə
 
 Birinci sınaq, bulaq başına oğlan evindən adam göndərilir; qızı suya gedəndə yox, sudan qayıdanda danışığa-söhbətə tutur, əgər qız çiynində səhəng yük altında dayanıb söhbətə qatılırsa bu kifayət eləyir ki ondan üz döndərilsin...Ən azı ona görə ki, çiynində sənək dayanıb qeybətə qoşulan qızdan gəlin olmaz.
 
-Ikinci sınaq, qız keçdiyi yola əşyalar atılır, əgər qız onların üstündən heç nə yoxmuş kimi keçib gedəcəksə üz döndərilir. Misal üçün gəlin süpürgəni evin baş tərəfində görüb götürüb yerinə qoymursa bu onun anlaqsız, səliqəsiz, pinti olmağını göstərmirmi...?!
+İkinci sınaq, qız keçdiyi yola əşyalar atılır, əgər qız onların üstündən heç nə yoxmuş kimi keçib gedəcəksə üz döndərilir. Misal üçün gəlin süpürgəni evin baş tərəfində görüb götürüb yerinə qoymursa bu onun anlaqsız, səliqəsiz, pinti olmağını göstərmirmi...?!
 
 Əlbəttə, deyəcəklər ki, indi səhəng əsri deyil, süpürgə vaxtı deyil, bu cür qız bəynmək artıq gülüncdü. Mən sayqılı, sayın oxucumdan təmkinli olmağı xahiş edirəm. Söhbət heç də səhəngdən getmir. Söhbət heçdə Süleymanlı
 

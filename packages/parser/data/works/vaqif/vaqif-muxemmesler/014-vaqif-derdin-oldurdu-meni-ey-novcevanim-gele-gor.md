@@ -32,7 +32,7 @@ Həsrətinlə oda yandı din-imanım, gələ gör!
 
 Mən səni görməkdən ötrü bari bir gəz, ey sənəm,
 Canımın hövlündən, aya, neyləyim heç bilmənəm,
-Dərdim artıb az qalıbdır ki, o Isayə dönəm,
+Dərdim artıb az qalıbdır ki, o İsayə dönəm,
 İstərəm gündə kəlisa qapısında əylənəm,
 Ey gülüm, ey nərgisim, sərvi-rəvanım, gələ gör!
 

@@ -14,7 +14,7 @@ status: DRAFT
 Nə qədər "xoş gəldi" qulaqlarıma
 Bir əfsanə qədər dadlı sözlərin...
 Duyduqca dərin,
-Dərin bİr yalan var bu sözdə, yalan!
+Dərin bir yalan var bu sözdə, yalan!
 Çılpaq çiyinləri günəşdə yanan
 Zəncirdəki zənci demozdi bunu!
 Deməzdi, inan!

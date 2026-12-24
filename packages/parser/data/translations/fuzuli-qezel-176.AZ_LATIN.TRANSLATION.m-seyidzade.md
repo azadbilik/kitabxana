@@ -24,7 +24,7 @@ Gözüm necə yuxuya getmək istəyir, ancaq
 Ona gözüm yaşının seyli rəhgüzər verməz.
 
 Xoş halına o kəsin, sən baxanda canı verir,
-Inildəməklə sənə bir də dərdi-sər verməz.
+İnildəməklə sənə bir də dərdi-sər verməz.
 
 Ümid edirdi könül vəslinin görə bəhərin,
 Ümidimin ağıcı, neyləyim, səmər verməz.

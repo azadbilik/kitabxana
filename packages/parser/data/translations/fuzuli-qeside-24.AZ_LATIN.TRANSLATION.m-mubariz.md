@@ -44,7 +44,7 @@ Açıldı bəhsi, uzun çəkdi bir gecə göftar,
 Sübut üçün hərə öz iddiasını dedilər,
 Birər dəlil ilə etsin kəmalını izhar.
 Biri dəmət tutaraq gül gətirdi cənnətdən,
-Ikinci töhfə gətirdi soyuqda xəlqə şərar.
+İkinci töhfə gətirdi soyuqda xəlqə şərar.
 
 Hamı bu bəhsdə Malik tərəfdə durdu, dedi:
 Cəhənnəmin odu cənnət gülünü eylədi xar.
@@ -100,7 +100,7 @@ Zəmanənin ələmindən xilas ola, necə kim
 Fəsadi-şirkdən əhbabi-Heydəri-Kərrar.
 
 O, dini-həqq səmasında mahi-tabandır,
-Imami-insü mələkdir, şəhi-səriri-vüqar.
+İmami-insü mələkdir, şəhi-səriri-vüqar.
 
 Odur müdam edən dərk hər kəsin işini,
 Odur həmişə və hər yerdə vaqifül-əsrar.

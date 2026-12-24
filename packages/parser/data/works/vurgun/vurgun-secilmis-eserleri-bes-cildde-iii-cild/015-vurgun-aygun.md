@@ -221,7 +221,7 @@ Mənim "hə" sözümə "yox" deməmişlər.
 Ölərdi mən ona öl desəm əgər...
 Çünki o doğrudan sevirdi məni,
 Budur, fədakarlıq, əsil bır insan!
-Indidən boş qoyub sən oz çənəni,
+İndidən boş qoyub sən oz çənəni,
 Mənə yerli-yersiz söz qaytarırsan.
 Aygün danışmadı... Alındı, ancaq,
 Bir qızartı gəldi yanaqlarına...

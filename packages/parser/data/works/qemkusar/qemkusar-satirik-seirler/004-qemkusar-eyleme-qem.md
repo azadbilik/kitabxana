@@ -14,7 +14,7 @@ status: DRAFT
 Eyləmə qəm, ey başı boş bambılı,
 Dümbəyi çal düşgilə meydanə sən
 Mütrübə, cindarə, meyə səp pulu,
-Sərf eləmə başqa bİr ehsanə sən.
+Sərf eləmə başqa bir ehsanə sən.
 
 Gündə həna bağlagilən yalına,
 Açma gözün, baxma bir az halma,
@@ -34,10 +34,10 @@ Görmə rəva elmi müsəlmanə sən.
 Başını qırxdırgilən, həm pak elə,
 Diqqət eylə, qoymagilən tük gələ,
 Salma bu dünyada özün əngələ,
-Dik gözünü cənnəti-rİzvanə sən.
+Dik gözünü cənnəti-rizvanə sən.
 
 Qız götürüb qaçmağı bil çox hünər,
-Dərdİn ola vermə tebıbə xəbər,
+Dərdin ola vermə tebıbə xəbər,
 İncimə üz versə qəzavü qedər,
 Eylə fəda canmı cananə sən.
 

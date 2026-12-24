@@ -120,7 +120,7 @@ Nuru ondan Cahangir barədə söz almaq məqsədilə manevr etməyə məcbur old
 
 – Bəli, şikəst Cahangiri.
 
-– Eh, mən də deyirəm, bu Cahangir kimdir. Mən onun şələşüləsini çoxdan vermİŞəm qoltuğuna. Evi almışam yerli-dibli. İndi ev mənim adımadır, Yaxşı, dincəldin? Hə indi də görüm harada görüşürük. Dediyindən belə çıxır ki, evi də, deyəsən, tanıyırsan. İstəyirsən evə gəl, ancaq vaxtını de, nə vaxt gələcəksən?
+– Eh, mən də deyirəm, bu Cahangir kimdir. Mən onun şələşüləsini çoxdan vermişəm qoltuğuna. Evi almışam yerli-dibli. İndi ev mənim adımadır, Yaxşı, dincəldin? Hə indi də görüm harada görüşürük. Dediyindən belə çıxır ki, evi də, deyəsən, tanıyırsan. İstəyirsən evə gəl, ancaq vaxtını de, nə vaxt gələcəksən?
 
 – İltifatın artıq olsun, xanım.
 

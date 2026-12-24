@@ -20,7 +20,7 @@ Nəfsini biləndir ki, yəqin rəbbini bildi,
 Həqdən bu məqamata irən bil ki, vəlidir.
 
 Nəfsini bilən bil ki, həqi bildi həqiqət,
-Inkarına bel bağlama kim, qövli-Əlidir.
+İnkarına bel bağlama kim, qövli-Əlidir.
 
 Ey üzü turuş xəl kimi zahid, meyə sun kim,
 Safi ləbinin dadlu şərabı əsəlidir.
@@ -31,7 +31,7 @@ Bul nəsnəyi dünyada ki, yarın bədəlidir.
 Endirmədi baş əhsəni-təqvimə əzazil,
 Anı buraxan lə’nətə, anın cədəlidir.
 
-Idrak edəməz surətini görməyən ə’ma,
+İdrak edəməz surətini görməyən ə’ma,
 Şol mə’niyi kim, hüsni-camalında cəlidir.
 
 Saf olmayan altun kimi mehrinlə cahanda,

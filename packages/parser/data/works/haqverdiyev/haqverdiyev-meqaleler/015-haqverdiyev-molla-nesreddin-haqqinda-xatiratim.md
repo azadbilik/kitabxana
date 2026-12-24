@@ -15,7 +15,7 @@ status: DRAFT
 
 Hesabsız hədə kağızlarına, föhşlərə, həcvlərə, maddi və “mənəvi” vədlərə etina etməyərək öz tutduğu məqsəddən, məsləkdən bir qədər geri durmamaqla Mirzə Cəlil öz azacıq dostları ilə birlikdə axırda qalib gəlib, həmişəlik bir ad və Azərbaycan ədəbiyyatında xüsusi bir çığır – “Molla Nəsrəddin” dövrü qoya bildi.
 
-Mirzə Cəlil zatən az danışan, böyük məclislərdən qaçan, yığıncaq xoşlamayan, təklik sevən bir şəxs idi. Bununla bahəm, düşmənlə də görüşüb bir az söhbət etdikdən sonra ürəyini ələ alıb, özünə şərik etməz idisə də, jurnal düşmənliyindən çəkİndirirdi.
+Mirzə Cəlil zatən az danışan, böyük məclislərdən qaçan, yığıncaq xoşlamayan, təklik sevən bir şəxs idi. Bununla bahəm, düşmənlə də görüşüb bir az söhbət etdikdən sonra ürəyini ələ alıb, özünə şərik etməz idisə də, jurnal düşmənliyindən çəkindirirdi.
 
 “Molla Nəsrəddin”in qüvvəli düşmənləri, məsələn, İrəvan və Naxçıvan xanları, ya Qarabağ, Gəncə bəyləri Tiflisə gedəndə jurnalın idarəsinə getməyi özlərinə borc hesab edirdilər və getməkdən məqsəd ancaq Mirzə Cəlilin o “murdar sifətini” görmək və sonra lazımi yerində onu məsxərə etmək idi. Nəhayət, bu xəyal ilə onun yanına gedib onunla bir qədər müsahibə etməkdən sonra başqa bir vəziyyətdə çıxırdılar. Və:
 
@@ -27,7 +27,7 @@ Mirzə Cəlil zatən az danışan, böyük məclislərdən qaçan, yığıncaq x
 
 Bu sözlər bir Qarabağda yox, Zaqafqaziyanın hər bir şəhərlərində deyilirdi. Mirzə Cəlil həmişə deyirdi:
 
-– Mən bu jurnalı Tiflisdə çıxartmayıb sair bir şəhərdə, məsələn, Bakıda, Irəvanda çıxarsa idim, yəqin birinci nömrədən sonra mənim idarəmi dağıdıb özümü də öldürərdilər. Tiflis, xüsusən, Davidovski küçə müsəlman məhəlləsindən uzaqdır, mənim qanımın arasına girmiş, ancaq burada bir növ jurnal çıxartmaq mümkündür.
+– Mən bu jurnalı Tiflisdə çıxartmayıb sair bir şəhərdə, məsələn, Bakıda, İrəvanda çıxarsa idim, yəqin birinci nömrədən sonra mənim idarəmi dağıdıb özümü də öldürərdilər. Tiflis, xüsusən, Davidovski küçə müsəlman məhəlləsindən uzaqdır, mənim qanımın arasına girmiş, ancaq burada bir növ jurnal çıxartmaq mümkündür.
 
 “Molla Nəsrəddin”in birinci nömrəsi Şuşada neçə adamın hüsnitəvəccöhünü də qazandı. Şuşa ziyalılarından advokat Həsənəlibəy Sarıcalı birinci abunə yazılıb, “Molla Nəsrəddin”ə “Mirzə Qoşunəli Təbrizi” təxəllüsü ilə məqalələr yazıb göndərməyə başladı və “Molla Nəsrəddin” in intişarı yolunda da lazımi səydən geri durmadı. O kişi həmişə deyirdi:
 
@@ -63,7 +63,7 @@ Bu yerdə Mirzə Cəlil üzünü bizə tutub dedi:
 
 Belə də oldu. Birinci felyetonu mən başlayıb mozalanı Bakıya kimi gətirdim, Bakıdan Məşhədə onu Səlman Mümtaz apardı. İrəvan və Naxçıvan tərəflərində Qurbanəli Şərifzadə gəzdirdi. Beləliklə, “Mozalanbəyin səyahətnaməsi” ortalığa çıxdı.
 
-“Molla Nəsrəddin” jurnalı getdikcə özünə hər bir şəhərdə dostlar qazanmağa nail oldu. Hər yerdən ona məqalələr, xırda xəbərlər gəlməyə başladı. Şamaxıdan, Göyçaydan, Nuxadan, Gəncədən, Qarabağdan, Vladiqafqazdan, hətta Irandan da məqalələr gəlirdi. Get-gedə “Molla Nəsrəddin” şöhrət və nüfuz qazanıb düşmənlərini iztiraba saldı.
+“Molla Nəsrəddin” jurnalı getdikcə özünə hər bir şəhərdə dostlar qazanmağa nail oldu. Hər yerdən ona məqalələr, xırda xəbərlər gəlməyə başladı. Şamaxıdan, Göyçaydan, Nuxadan, Gəncədən, Qarabağdan, Vladiqafqazdan, hətta İrandan da məqalələr gəlirdi. Get-gedə “Molla Nəsrəddin” şöhrət və nüfuz qazanıb düşmənlərini iztiraba saldı.
 
 1907-ci sənədə “Molla Nəsrəddin” qadın azadlığı məsələsini ortalığa atdı. Bu məsələ Zaqafqaziya xalqını iki hissəyə böldü, bir yanda hürriyyətpərvər ziyalılar, o biri tərəfdə mollalar, mollanümalar, sərvətdarlar və bunlara yaltaqlıq edən “ziyalılar”. Deməli, bu yerdə iki cəbhə əmələ gəldi. Bir cəbhənin başında “Molla Nəsrəddin”, o biri cəbhənin başında “Tazə həyat” qəzeti ki, Hacı Zeynalabdin Tağıyevin xərcində nəşr olunurdu. “Şəlalə” məcmuəsi və “İşıq” məcmuəsi.
 

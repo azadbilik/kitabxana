@@ -12,11 +12,11 @@ sourceNote: 'https://az.wikisource.org/wiki/L%C9%99zgi'
 status: DRAFT
 ---
 Nə gözə! bir işdi, ya Reb, bu işe dayana ləzgi,
-Asa xəncərin, həmişə, o sayaq dolana ləzgİ.
+Asa xəncərin, həmişə, o sayaq dolana ləzgi.
 
 Basa yayda, qışda daim başına o qılh börkü,
 Düzə vəznəni kefıncə, geyə əyninə o, kürkü,
-Olub indİ çünki dünyahamı işdə hərki-hərki,
+Olub indi çünki dünyahamı işdə hərki-hərki,
 Niyə milli paltanndan erinə, utana ləzgi?
 
 Neçə ildi dincəlibdir, yatıb istirahət ilə,
@@ -37,12 +37,12 @@ Yeri var təfaxür etsin elə pəhləvanə lezgi.
 Necə bizdə şiə, sünnü həməvaxt edir refaqət,
 Oların İçində də var, dəxi başqa bir sədaqət,
 Heməvaxt avarlar eylər qumuğa böyük məhəbbət,
-O məhebbetin ucundan gərək arxalana ləzgİ.
+O məhebbetin ucundan gərək arxalana ləzgi.
 
 Hamı birbezin qırağıdır, şükür, bizim müsəlman,
 Ya tatar, ya laz, ya inquş, asetin, ya sart, ya türkman,
 Sevinir, gülür ürəkdən otan görəndə insan.
-Yaşa, gəlməyib sənin tək bİr igİd cəhanə, ləzgi.
+Yaşa, gəlməyib sənin tək bir igid cəhanə, ləzgi.
 
 Yaşamaqlığın cahanda necə gör tapıbdı fəndin,
 Hara bağlasan durandtr, dəxi qırmaz öz kəmendin,

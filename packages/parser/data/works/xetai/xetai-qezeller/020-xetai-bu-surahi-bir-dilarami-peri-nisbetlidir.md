@@ -26,7 +26,7 @@ Təxti-simin üstə oturmuş Süleyman hökm üçün,
 Əldə bir zərrin əyağ əngüştəri nisbətlidir.
 
 Hər tərəfdən görünür yüzündə yüzlü surəti,
-Filməsəl ayineyi-Iskəndəri nisbətlidir.
+Filməsəl ayineyi-İskəndəri nisbətlidir.
 
 Sidqilən bel bağlamış, durmuş fütuhi rəzm üçün,
 Ğazilər yanında anun ləşgəri nisbətlidir.

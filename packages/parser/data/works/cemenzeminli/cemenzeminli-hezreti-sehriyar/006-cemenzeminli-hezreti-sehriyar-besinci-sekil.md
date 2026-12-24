@@ -68,7 +68,7 @@ Xərabə Türkiyədə batıb, qalmışız, dünyadan xəbərimiz yoxdur. Böyük
 
 **Süleyman Salehbəy**. Təşəkkür edirəm (təxtdə əyləşir).
 
-**Nauməfəndi** (Ibadullaya). Xariciyyə naziri həzrətləri, hərəm dairəsinə buyurun.
+**Nauməfəndi** (İbadullaya). Xariciyyə naziri həzrətləri, hərəm dairəsinə buyurun.
 
 **İbadulla**. Mersi! (Keçib yerdə qadınların arasında yerləşir).
 
@@ -106,7 +106,7 @@ Qastonde - Mustaz. Mersi! (Yerləşir).
 
 **İbadulla** (qədəhi doldurub qaldırır). Xəndan əfəndi, sənin sağlığına!
 
-**Nauməfəndi** (Ibadullaya). Zati-dövlətləri, kərəm buyurun. (İbadulla qulaq asır). Əvvəla, qədəhləri doldurun. (Doldururlar. Salehbəyinkini çocuq doldurur). Allahdan sonra bu nemətləri bizə inayət buyuran bir zati-əqdəs var. Içəlim Həzrəti- Şəhriyarın şərəfinə (Salehbəyə).
+**Nauməfəndi** (İbadullaya). Zati-dövlətləri, kərəm buyurun. (İbadulla qulaq asır). Əvvəla, qədəhləri doldurun. (Doldururlar. Salehbəyinkini çocuq doldurur). Allahdan sonra bu nemətləri bizə inayət buyuran bir zati-əqdəs var. İçəlim Həzrəti- Şəhriyarın şərəfinə (Salehbəyə).
 
 Padşahım, bin yaşa!
 
@@ -134,7 +134,7 @@ Padşahım, bin yaşa!
 
 **Janet**. Çox sevər, boynumdakı bu incini də o bağışlamışdır.
 
-**Ibadulla** (Bağıra). Bağır, necəsən?
+**İbadulla** (Bağıra). Bağır, necəsən?
 
 **Bağır**. Dəm alıram.
 
@@ -164,7 +164,7 @@ Ağıl irməz bir adamdır. Yaşasın!
 
 **Xəndanəfəndi**. Şair də içir.
 
-**Ibadulla**. Yaşasın şair! Xəndan əfəndi, deyəsən, dirçəlirsən.
+**İbadulla**. Yaşasın şair! Xəndan əfəndi, deyəsən, dirçəlirsən.
 
 **Xəndanəfəndi**. Yavaş-yavaş.
 

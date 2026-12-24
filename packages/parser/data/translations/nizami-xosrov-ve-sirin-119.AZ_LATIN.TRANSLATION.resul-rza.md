@@ -321,13 +321,13 @@ Axtardığım dəndir, üyütdüyüm dən.
 Mən bir şimşəyəm ki, gülüb buludda,
 Su içində ikən məhv olar odda
 
-Ilandan dad etmə, ey xəznə ürək!
+İlandan dad etmə, ey xəznə ürək!
 İlansız olarmı xəznə, de görək?
 
 Tovuzlar behiştdən çıxanda kənar,
 Qapıçı olarlar orda ilanlar.
 
-Ilanla tovuzun bir ağası var.
+İlanla tovuzun bir ağası var.
 Odur hər ikisi xallı olurlar.
 
 Atası bir hindli, anası türkkən,

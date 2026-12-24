@@ -97,7 +97,7 @@ yan çar Nikolay rus xalqının milli qürurunu tapdalayırdı. Bu həmin adamd�
 
 Bütün bunlara görə Puşkin mütləqiyyət quruluşuna nifrət edir, onu öz əsərlərində amansızlıqla ifşa edir, Rusiyanın və o zamankı Avropanın padşahlarını amansız və rəhmsiz qanunlar qoyduqları üçün rüsvay edirdi.
 
-Biz “Azadlıq” şerində şairin müstəbid hökmdarlara qarşı çevrilmİŞ qəzəbli misralarını oxuyuruq.
+Biz “Azadlıq” şerində şairin müstəbid hökmdarlara qarşı çevrilmiş qəzəbli misralarını oxuyuruq.
 
 Puşkin dünyagörüşünün müəyyənləşməsində, onun yaradıcılıq üslubunun və estetik baxışlarının yaranmasında və inkişafında dekabristlərin mütləqiyyətə qarşı mübarizəsi çox böyük rol oynamışdır. Puşkinin dekabristlər təşkilatına mənsub olduğu haqqında tarix bizə heç bir sənəd qoyub getməmişdir. Lakin Puşkin dekabristlərin məfkurə dostu idi; onun bütün düşüncə, duyğu və baxışları dekabristlər hərəkatı və mübarizəsi ilə bağlı idi. Cəsarətlə demək olar ki, dekabristlər hərəkatı olmasaydı, Puşkin yaradıcılığında bu qədər dərin ideyalılıq, ictimai mövzu bolluğu ola bilməzdi, şairin yaradıcılığı bu qədər aktiv və təsirli şəkil ala bilməzdi, belə bir ictimai əhəmiyyət zirvəsinə qalxa bilməzdi.
 

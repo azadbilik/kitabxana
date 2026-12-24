@@ -24,7 +24,7 @@ Genə şərm eyloməz, söylor: mənim giryan olan könlüm.
 Rəvadır gər desə: ey tııtmayan bir məsləki qaim,
 Olub aiudə dünya mahna, xulqan olan köntüm.
 
-Münəzzəh adəmiyyətdən, mübərra hüsnİ-sirətdən,
+Münəzzəh adəmiyyətdən, mübərra hüsni-sirətdən,
 Kəlami ləğv, qövlü hərzəvü bədyan olan könlüm.
 
 Danosbazlıqdan xalqı tovluyub hər şəklə düşməkdə,

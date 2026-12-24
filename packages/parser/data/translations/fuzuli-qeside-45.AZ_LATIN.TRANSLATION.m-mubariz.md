@@ -24,7 +24,7 @@ Qoymamış rəftarü nazın, şiyvə həm qəmzən sənin:
 Təndə can, başda ağıl, qəlbimdə tab, canda təvan.
 
 Rəngü rüxsarınla zülfü kakilindən borc alıb:
-Iy bənövşə, tab sünbül, ətr gül, rəng ərğəvan.
+İy bənövşə, tab sünbül, ətr gül, rəng ərğəvan.
 
 Xəttü rəftarü dişinlə ləblərinə rəşk edər:
 Müşk Çində, sərv bağda, dür dənizdə, lə’li-kan.
@@ -33,7 +33,7 @@ Olmamış lə’li-ləbin, ağzın, saçın, qəddin kimi
 Lə’l şirin, dürc xəndan, müşk tər, sərvi-rəvan.
 
 Rəhm qıl kim, dağü dərdü zülmü cövründən olub
-Iş-peşəm fəryadü nalə, həmdəmim ahü fəğan.
+İş-peşəm fəryadü nalə, həmdəmim ahü fəğan.
 
 Çıxdı canım, başda, gözdə, qəlbdə, canda durur,
 Qəm haman, sevda haman, möhnət haman, həsrət haman.
@@ -49,19 +49,19 @@ Göz işıq, qəlbim fərəh, ruhim qida, cismim təvan.
 
 Yaxa xəttü xalü rüxsarü gözünü ol şəhin
 Damü divarü qapı, kəndarına sürtdün bir an.
-Kim, zühurilə Iraqü, Çində, Rumü Farsdə
+Kim, zühurilə İraqü, Çində, Rumü Farsdə
 Alçalı Xaqan, Qübadü Qeysərü Nuşirəvan.
 
 Lütfü, elmi həm səxası, helmidir peyğəmbərin,
 Ram olub vəhşilə quş, aram tapmış insü can.
 
-Sirri-fürqanındadır Tövratü Incülü Zəbur,
+Sirri-fürqanındadır Tövratü İncülü Zəbur,
 Cəm olub ol nüsxədə cahü cəlalü qədrü şan.
 
 Sərvəri, sərdari, sədri, seyyidi insanların,
 Mərkəzi-qütbi-cahandır, nüqteyi-dövri-zəman.
 
-Ismü rəsminə, süfatü zatinə mədyun olub,
+İsmü rəsminə, süfatü zatinə mədyun olub,
 Əvvəl, axır, aşikar, gizlin o şahın bigüman.
 
 Üç məvalid, iki aləm, on üqul, səkkiz behişt,
@@ -70,7 +70,7 @@ Yeddi ulduz, altı səmt, dörd təb’, doqquz asiman.
 Ədlü ünsürdən, fələkdən nəfsdən əvvəl gəlib
 Tutdu ərşü kürsiyü lövhü qələm üstə məkan.
 
-Cəbrəili, Rəfrəfi, Mikaili, Israfili
+Cəbrəili, Rəfrəfi, Mikaili, İsrafili
 Etdi meyli, mehri, zövqi, şövqi yolçu hər zaman.
 
 Aləmi-lahutü nasutu, cəhanı, göyləri
@@ -86,7 +86,7 @@ Tapdı meylü təb’ü rə’yinə mizacından nizam,
 E’tidal ilə keçər yay, qış, bahar ilə xəzan.
 
 Feyzü lütfü xeyrü hüsnündən onun hasil olar:
-Istilik, şaxta, quraqlıqla rütubət eyni an.
+İstilik, şaxta, quraqlıqla rütubət eyni an.
 Zülmü, cövrü, büğzu kini məhv qılmaq istəsə,
 Dərk edər vəhşilər ədlü, mərhəmət, əmnü aman.
 
@@ -102,11 +102,11 @@ Ruh verər, nəş’ə verər, asudə eylər, kamran.
 Münhəsirdir təl’ətü xülqinə, lütfü qəlbinə:
 Sürət hüsnü, xülq lütfü, incə qəlb, şirin zəban.
 
-Açdı Musayə, Xəlilə, Isəvü Davud üçün
+Açdı Musayə, Xəlilə, İsəvü Davud üçün
 Lütfü ehsanü kərəm lütf ilə bir süfrə haman.
 
-Izzəti, qədri, məqamı, e’tibarı bəzminə,
-Adəmi, Idrisi, Nuhi, Xizri etdi mihman.
+İzzəti, qədri, məqamı, e’tibarı bəzminə,
+Adəmi, İdrisi, Nuhi, Xizri etdi mihman.
 
 Sevgini, tə’zimi, lütfü, ülfəti, qəlbə səfa,
 Büğzü, kini, nifrəti, ikrahidir cismə ziyan.

@@ -173,7 +173,7 @@ Bu dağlarda gözüm qaldı
 Bir maralın buxağında.
     -XI**
 Nə deməkdir bu aldanış!
-Işdən danış, gücdən danış,
+İşdən danış, gücdən danış,
 Çağır yeni mahnı, şair!
 Çırpınmalı el səsində,
 Elin köküs qəfəsində

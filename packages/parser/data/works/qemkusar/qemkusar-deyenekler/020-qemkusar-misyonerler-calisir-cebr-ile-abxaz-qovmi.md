@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Misyonerlər çalışır cəbr ilə Abxaz qövmi
-Eyləsinlər hamısı dini-məsihanİ qəbul.
+Eyləsinlər hamısı dini-məsihani qəbul.
 Qılmasınlar dəxi qanuni-şerietlə namaz,
 Etməsinlər ölünü dəfn bəayini-rəsul.
 

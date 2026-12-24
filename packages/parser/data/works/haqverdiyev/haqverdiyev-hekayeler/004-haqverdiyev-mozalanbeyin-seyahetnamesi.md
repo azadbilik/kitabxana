@@ -11,7 +11,7 @@ order: 4
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8426&pno=126'
 status: DRAFT
 ---
-Bizim möhtərəm mühərririmiz Mozalan bir neçə vaxt bundan əqdəm Qafqaz səyahətinin fikrinə düşmüşdü, istəyirdi ki, Qafqazın bir para mərkəzlərini səyahət edib gördüyündən və eşitdiyindən yazıb “Səyahətnameyi-İbrahimbəy” kimi bir kitab düzəldib millət üçün yadigar qoysun. Mozalanın bu xəyalını biz də çox bəyəndik, çünki həqiqətdə Qafqaz müsəlmanları öz vətənlərinə bələd deyillər və onlar üçün Mozalantək bir mücahid böyük qənimətdir. Gedib hər bir yeri səyahət edər, məsələn, Gəncənin hamamlarından, Şəkinin pirlərindən, əfəndilərindən, qiraətxanasından, Bakının qoçularından, müsəlman teatrını təkfir edənlərdən, Qarabağın dağılan qəmisələrindən (komissiya), bəylərin danoslarından, hacıların əhli-iman olmaqlarından, axundların camaatın doğru sözünə cavab tapmayıb qaçıb kəndlərdə, hücrələrdə guşənişin olmaqlarından, Naxçıvanın camaat belini inək beli hesab edib dağıdan sağsağanından, Irəvanın xanlarının millətpərəstliyindən, Şamaxının, Kürdəmirin, Göyçayın, Ağdamın... nələrindən yazar, özü bilər, xülasə, fəxrimizə layiq adətlərimizdən, axır çərşənbədə odlara düşüb özlərini millətə qurban edənlərimizdən, çeşömarəm be to mən nam be nam, bunların hamısın, yazıb bir yadigar qoyar, biz də oxuyub özümüzü başıuca hesab edərik.
+Bizim möhtərəm mühərririmiz Mozalan bir neçə vaxt bundan əqdəm Qafqaz səyahətinin fikrinə düşmüşdü, istəyirdi ki, Qafqazın bir para mərkəzlərini səyahət edib gördüyündən və eşitdiyindən yazıb “Səyahətnameyi-İbrahimbəy” kimi bir kitab düzəldib millət üçün yadigar qoysun. Mozalanın bu xəyalını biz də çox bəyəndik, çünki həqiqətdə Qafqaz müsəlmanları öz vətənlərinə bələd deyillər və onlar üçün Mozalantək bir mücahid böyük qənimətdir. Gedib hər bir yeri səyahət edər, məsələn, Gəncənin hamamlarından, Şəkinin pirlərindən, əfəndilərindən, qiraətxanasından, Bakının qoçularından, müsəlman teatrını təkfir edənlərdən, Qarabağın dağılan qəmisələrindən (komissiya), bəylərin danoslarından, hacıların əhli-iman olmaqlarından, axundların camaatın doğru sözünə cavab tapmayıb qaçıb kəndlərdə, hücrələrdə guşənişin olmaqlarından, Naxçıvanın camaat belini inək beli hesab edib dağıdan sağsağanından, İrəvanın xanlarının millətpərəstliyindən, Şamaxının, Kürdəmirin, Göyçayın, Ağdamın... nələrindən yazar, özü bilər, xülasə, fəxrimizə layiq adətlərimizdən, axır çərşənbədə odlara düşüb özlərini millətə qurban edənlərimizdən, çeşömarəm be to mən nam be nam, bunların hamısın, yazıb bir yadigar qoyar, biz də oxuyub özümüzü başıuca hesab edərik.
 
 Mozalanın yol xərcliyi idarədən düzəldi, ancaq ona bir bəylik kağızı lazım oldu ki, şəhərləri gəzəndə camaat ona ehtiram göstərsin, bəy olmayanda ki, nə hörməti?
 
@@ -109,11 +109,11 @@ Dedi:
 
 Mehmanxanaların adını bilib, çəkilib kənarda bir stəkan çay istəyib əyləşdim. Təzə aşnam da aldığı qəzetəni qatlayıb qoltuq cibinə qoyub, gedib bir kürsü üstündə əyləşdi. Bir azdan sonra rəfiq başladı xoruldamağa. Bunun belə xorultusundan yəqin etdim ki, qoynundakı çılpaq xanımlar hamısı onun vaqiəsinə giriblər.
 
-Xülasə, sübh açıldı, nasilşİki oyadıb dedim:
+Xülasə, sübh açıldı, nasilşiki oyadıb dedim:
 
 – Şeyləri götür, apar faytona.
 
-Genə nasilşik şeyləri götürüb qabağa düşdü. Mən də onun dalınca. İçdiyim çayın pulunu verib, çıxdım çölə və mənimlə də bərabər bir neçə nəfər çıxdı. Vağzalın qapısında çoxlu fayton dayanıb minik gözləyirdilər. Faytonçuların bir hissəsi müsəlman idi, bir hissəsi erməni. Ermənilər müsəlman faytonuna əyləşmirdilər, müsəlmanlar da erməni faytonlarına, mənim də nasilşİkim “fayton” – deyib qışqıranda br erməni faytonu yerindən tərpənmədi. Bir qoca qırmızısaqqal müsəlman faytonu sürüb, gəlib mənim qabağımda durdu. Nasilşik şeyləri faytona qoyub altı şahı məndən zəhmət haqqı alıb “spasibo”, yəni “çox razıyam”, ya “çox sağ ol” – deyib papağını başından çıxarıb, yenə təzədən başına qoyub getdi. Mən də əyləşdim faytona. Qoca kişi atların cilovunu üç
+Genə nasilşik şeyləri götürüb qabağa düşdü. Mən də onun dalınca. İçdiyim çayın pulunu verib, çıxdım çölə və mənimlə də bərabər bir neçə nəfər çıxdı. Vağzalın qapısında çoxlu fayton dayanıb minik gözləyirdilər. Faytonçuların bir hissəsi müsəlman idi, bir hissəsi erməni. Ermənilər müsəlman faytonuna əyləşmirdilər, müsəlmanlar da erməni faytonlarına, mənim də nasilşikim “fayton” – deyib qışqıranda br erməni faytonu yerindən tərpənmədi. Bir qoca qırmızısaqqal müsəlman faytonu sürüb, gəlib mənim qabağımda durdu. Nasilşik şeyləri faytona qoyub altı şahı məndən zəhmət haqqı alıb “spasibo”, yəni “çox razıyam”, ya “çox sağ ol” – deyib papağını başından çıxarıb, yenə təzədən başına qoyub getdi. Mən də əyləşdim faytona. Qoca kişi atların cilovunu üç
 
 *dəfə bərk dartıb sonra qamçı ilə İki dəfə atlara, bir dəfə də mənim başıma vurub yola*
 *düşdü.*
@@ -190,7 +190,7 @@ Mənzilə qayıdantək mehmanxana nökəri daxil olub paşpurt istədi. O saat t
 
 Gördüm deyirlər:
 
-– Içəri girməyə izin var?
+– İçəri girməyə izin var?
 
 Dedim:
 
@@ -250,7 +250,7 @@ Dedim:
 
 – Sən elə məsələlərə əl uzatma, ancaq bunu bilginən ki, bu saat bəyəm, özüm də çox nəcib.
 
-*Kufə Ərəb Iraqının məşhur şəhərlərindən olmuş, Fərat çayı qollarından*
+*Kufə Ərəb İraqının məşhur şəhərlərindən olmuş, Fərat çayı qollarından*
 *birinin üzərində idi. İndi bir kənd vəziyyətindədir.*
 *Şam – Suriyənin köhnə adı. Bunun mərkəzi olan Dəməşq şəhəri bu adla adlanırdı. Burada*
 *“Kufə hara, Şam hara” məfhumu bir şəxsin gözlənilməyən yerdə görünməsi mənasında işlənir.*
@@ -349,7 +349,7 @@ Dedi:
 *məni götürdü. Öz-özümə deyirdim: “A kişi, bu bəyliyin nə ağır vəzifələri var imiş,*
 *bilsəydim, əslən özümü dolaşdırmazdım”. Bu xəyalətlə axırı yuxuladım.*
 *Bu gün cümə günü olduğuna görə Şah Abbas məscidinə getdim. Məscidin*
-*ətrafında çoxlu hücrələr gördüm. Bunların yarısı təzə tİkilmiş idi. O biri yarısı köhnə*
+*ətrafında çoxlu hücrələr gördüm. Bunların yarısı təzə tikilmiş idi. O biri yarısı köhnə*
 *zamandan qalma idi. Bir nəfərdən xəbər aldım ki, bu təzə hücrələr nə üçündür?*
 *Dedi:*
 *– Deyəsən qəribsən, bilmirsən?*
@@ -358,7 +358,7 @@ Dedi:
 *Dedi:*
 *– A başına dönüm, din-məzhəb aradan çıxıbdır. Ata-babamız qoyan qaydanı*
 
-buraxıblar, İndi buranı tİkiblər, adını da “məktəbi-ürfan” qoyublar, deyirlər gərək uşaqlarınızı gətirəsiniz, burada oxusunlar. Heç görünübdürmü ki, uşaq stul üstə oturub dərs oxusun?
+buraxıblar, İndi buranı tikiblər, adını da “məktəbi-ürfan” qoyublar, deyirlər gərək uşaqlarınızı gətirəsiniz, burada oxusunlar. Heç görünübdürmü ki, uşaq stul üstə oturub dərs oxusun?
 
 *Düyməli*
 
@@ -541,7 +541,7 @@ Soruşdum:
 
 Dedi:
 
-– Sənin canın üçün, əlinə düşdünmü, üç günün içində səni ya Məkkəyə göndərəcək, ya Kərbəlaya, ya Xorasana. Elə ki, eşidib birisinin əlinə bir az pul keçib, məsələn, bağ meyvəsi satıb, ya irs alıb, o saat gəlib ona İki min məzəmmət eyləyib göndərəcək ziyarətə. Ziyarətə gedənləri aparıb ötürür, kimisini vağzaladək, kimisini - dövlətlilərdən Bakıyadək, ya Batumadək. Iyirmi beş manatdan, əlli-yüz manata qədər çavuşluq həqqi alır. Neçə adamı bu növ ziyarətə göndərib. İndi bu adamların çoxusu gəliblər, çörəyə möhtacdırlar, amma Hacı Seyid Ağa Bala İmamlıda çayın kənarında İki mərtəbə barigah tikdirib.
+– Sənin canın üçün, əlinə düşdünmü, üç günün içində səni ya Məkkəyə göndərəcək, ya Kərbəlaya, ya Xorasana. Elə ki, eşidib birisinin əlinə bir az pul keçib, məsələn, bağ meyvəsi satıb, ya irs alıb, o saat gəlib ona İki min məzəmmət eyləyib göndərəcək ziyarətə. Ziyarətə gedənləri aparıb ötürür, kimisini vağzaladək, kimisini - dövlətlilərdən Bakıyadək, ya Batumadək. İyirmi beş manatdan, əlli-yüz manata qədər çavuşluq həqqi alır. Neçə adamı bu növ ziyarətə göndərib. İndi bu adamların çoxusu gəliblər, çörəyə möhtacdırlar, amma Hacı Seyid Ağa Bala İmamlıda çayın kənarında İki mərtəbə barigah tikdirib.
 
 Həqiqət, fikir elədim ki, bu adam xatalı adamdır, amma öz-özümə də qət elədim ki, bir gedim təklikdə onu görüm, çünki xatircəm idim ki, mən özüm xahiş etməsəm, məni yüz Hacı Seyid Ağa Bala ziyarətə göndərə bilməz. Məşədi Həsənə dedim:
 
@@ -565,7 +565,7 @@ Axırda gedib Çeralovun gürcü saxlayan təmiz nömrələrində çimib qayıtd
 
 Gəncəni artıq gəzməyi lazım bilmədim. Hər yerdə əxz elədiyim bu oldu: yağış bərk yağanda müsəlman hissəsində nəinki piyada, dəvə ilə də gəzmək mümkün deyil. Evlər taxtapuşsuz olmağına görə hamısının içində yağışdan sonra qurbağalar quruldayır, bununla belə, küçələrə elektrik işığı çəkirlər. Mən təəccüb ilə dedim ki, sair yerlərdə şəhəri aşağıdan yuxarı abad edirlər, yəni əvvəl küçələr, sonra evlərin taxtapuşları, axırda elektrik. Amma burada işlər tərsinədir. Yuxarıdan aşağı abad edirlər.
 
-Təəccüb etməyin ki, molla əmi, bu məktubu sizə Bakıdan yazıram. Öz xudsərliyimin ucundan bəlayə düşmüşəm: axı mən niyə Məşədi Həsən tək aqil şəxsin sözü qulaq asmadım? Axı mənim nə işim var idi Hacı Seyid Ağa Balanın evində? “Arığın qoruğda nə işi var, vuralar qılçasına?” Xülasə, iş işdən keçib. İndi gəlmişəm, “Islamiyyə” nömrələrində, dizlərimi qucaqlayıb fikrə getmişəm. Deyirəm: Ay Allah, Iranın bu şuriş vaxtında görəsən başıma nə müsibətlər gələcək, qayıdıb genə bir Tiflisi görəcəyəmmi? Axı mən hara, Xorasan hara? Sözüm yoxdur, Xorasan bir müqəddəs yerdir, ancaq ora mənim tək qəzet-qüzet yazan yeri deyil. Bir də fikir etdim ki, Qafqazın şəhərlərindən ildə yeddi min yeddi yüz yetmiş yeddi qumarbaz Xorasana gedir, hətta Qarabağdan məşhur lotu Qulu da gedib məşədi olub gəlib, genə toylarda lotuluğunu eyləyir. Məşhur mərhum xanəndə Hacı Hüsü də Məkkədən gələndən sonra əlinə qaval alıb xanəndəlik eləyirdi. Bu fikirdən sonra dedim: “Məgər qəzet yazan lotudan pisdir, niyə Xorasana gedə bilməz?” İndi bu xəyal ilə özümü sakit etmişəm. Sizin üçün də təfavüt eləməz: İrandan da bir az səya-
+Təəccüb etməyin ki, molla əmi, bu məktubu sizə Bakıdan yazıram. Öz xudsərliyimin ucundan bəlayə düşmüşəm: axı mən niyə Məşədi Həsən tək aqil şəxsin sözü qulaq asmadım? Axı mənim nə işim var idi Hacı Seyid Ağa Balanın evində? “Arığın qoruğda nə işi var, vuralar qılçasına?” Xülasə, iş işdən keçib. İndi gəlmişəm, “İslamiyyə” nömrələrində, dizlərimi qucaqlayıb fikrə getmişəm. Deyirəm: Ay Allah, İranın bu şuriş vaxtında görəsən başıma nə müsibətlər gələcək, qayıdıb genə bir Tiflisi görəcəyəmmi? Axı mən hara, Xorasan hara? Sözüm yoxdur, Xorasan bir müqəddəs yerdir, ancaq ora mənim tək qəzet-qüzet yazan yeri deyil. Bir də fikir etdim ki, Qafqazın şəhərlərindən ildə yeddi min yeddi yüz yetmiş yeddi qumarbaz Xorasana gedir, hətta Qarabağdan məşhur lotu Qulu da gedib məşədi olub gəlib, genə toylarda lotuluğunu eyləyir. Məşhur mərhum xanəndə Hacı Hüsü də Məkkədən gələndən sonra əlinə qaval alıb xanəndəlik eləyirdi. Bu fikirdən sonra dedim: “Məgər qəzet yazan lotudan pisdir, niyə Xorasana gedə bilməz?” İndi bu xəyal ilə özümü sakit etmişəm. Sizin üçün də təfavüt eləməz: İrandan da bir az səya-
 
 *“Molla Nəsrəddin”ə işarədir*
 *Özbaşınalıq, heç kəsin sözünə qulaq asmamaq.*
@@ -598,7 +598,7 @@ Dedi:
 
 Buyurdu:
 
-– Inşallah məşədi olarsınız, bəs Gəncəyə nə əcəb buyurubsunuz?
+– İnşallah məşədi olarsınız, bəs Gəncəyə nə əcəb buyurubsunuz?
 
 Dedim:
 
@@ -606,7 +606,7 @@ Dedim:
 
 Hacı buyurdu:
 
-– Dəxi gözəl, indi ki səyahətdir, bir Xorasana da səyahət edin, Iranı da görün, həm də öz müsəlmanlıq təklifinizdən çıxın, mən özüm sizi gərək yola salam.
+– Dəxi gözəl, indi ki səyahətdir, bir Xorasana da səyahət edin, İranı da görün, həm də öz müsəlmanlıq təklifinizdən çıxın, mən özüm sizi gərək yola salam.
 
 Mən istədim bir az danışam, hacı durdu çıxdı, bir azdan sonra genə qayıtdı. Dalınca bir oğlan iki stəkan lətif çay gətirdi, yanında neçə növ mürəbbə. Çay içəndən sonra hacı xahiş etdi ki, mən ona keçmiş səyahətlərimdən nəql edim və buyurdu ki, mən səyahətnamə oxumağa çox bəndəm, ancaq “Molla Nəsrəddin”nin yazısını gözüm əməlli seçməyir, ona görə oxuya bilmirəm.
 
@@ -634,7 +634,7 @@ Dedim:
 
 – Ay ağa, axır bu bir günün işi deyil, gərək zaqraniçni paşpurt çıxardım, bu da bir-İki həftə möhlət istəyir. Mən necə sabah gedə bilərəm?
 
-Bu növ istədim ağanın əlindən yaxamı qurtaram, olmadı. Cibindən bir Iran paşpurtu çıxarıb dedi:
+Bu növ istədim ağanın əlindən yaxamı qurtaram, olmadı. Cibindən bir İran paşpurtu çıxarıb dedi:
 
 – Buyur, zaqraniçni paşpurtun biri iyirmi manata düzəlir, amma bunu mən dörd manata kirayəsinə götürmüşəm. Dörd manat verib özünüz ilə apararsınız, ancaq qayıdanda gətirib mənə verərsiniz. Mən də sahibinə verrəm.
 

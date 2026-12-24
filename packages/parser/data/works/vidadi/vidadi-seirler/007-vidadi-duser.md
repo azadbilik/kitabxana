@@ -35,5 +35,5 @@ Mənim tək bivanə gədayə düşər.
 
 İntizarın mən çəkərəm peyvəstə,
 Könül pərişandır, xatir şikəstə,
-Istər vüsalını Vidadi xəstə,
+İstər vüsalını Vidadi xəstə,
 Üz xakə fərş eylər, duayə düşər.

@@ -25,7 +25,7 @@ Yardan gələn  bəladır  bu.
 
 Səri-kuyinin  həmdəmi,
 Nə  dərdi   var,  nə  də  qəmi,
-Istəməz  gülli-aləmi,
+İstəməz  gülli-aləmi,
 Özgə  zövqü  səfadır  bu.
 
 Ağzını dərdimə  dərman,

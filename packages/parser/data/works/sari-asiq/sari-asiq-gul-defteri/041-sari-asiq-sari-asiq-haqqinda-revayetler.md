@@ -140,7 +140,7 @@ Yay olanda Yaxşı qardaşıgillə dağa gedir. Aşıq da deyir ki, gedim arana 
 
 Qoyun biz,
 Qurd siz olun, qoyun biz,
-Allah vermİŞ bostandı,
+Allah vermiş bostandı,
 Doldurmuşuq qoyun biz.(*qoyun-qoltuq*)
 
 Aşıq da deyir ki:
@@ -277,4 +277,4 @@ Verana bağlar gördüm,
 Dəli deyiləm bağ salam.
 
 Sarı Aşığın Həkəri çayının sağ sahilində Güləbird
-kəndindəki qəbrinin 1933-cü ildə çəkilmİŞ şəkli
+kəndindəki qəbrinin 1933-cü ildə çəkilmiş şəkli
