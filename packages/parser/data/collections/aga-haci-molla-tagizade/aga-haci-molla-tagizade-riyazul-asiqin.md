@@ -1,11 +1,11 @@
 ---
-slug: molla-aga-bixud-riyazul-asiqin
+slug: aga-haci-molla-tagizade-riyazul-asiqin
 titleAz: «Riyazül-aşiqin»dən
-authorSlug: molla-aga-bixud
+authorSlug: aga-haci-molla-tagizade
 genre: POEM
 originalLang: AZ_LATIN
 year: 1995
-order: 1
+order: 4
 status: DRAFT
 ---
 

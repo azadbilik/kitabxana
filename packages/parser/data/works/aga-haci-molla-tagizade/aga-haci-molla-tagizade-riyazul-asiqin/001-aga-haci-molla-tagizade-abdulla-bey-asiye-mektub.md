@@ -1,9 +1,11 @@
 ---
-slug: molla-aga-bixud-abdulla-bey-asiye-mektub
+slug: aga-haci-molla-tagizade-abdulla-bey-asiye-mektub
+previousSlugs:
+  - molla-aga-bixud-abdulla-bey-asiye-mektub
 sourceId: anl-36108-molla-aga-bixud-t1
 titleAz: Abdulla bəy Asiyə məktub
-authorSlug: molla-aga-bixud
-collectionSlug: molla-aga-bixud-riyazul-asiqin
+authorSlug: aga-haci-molla-tagizade
+collectionSlug: aga-haci-molla-tagizade-riyazul-asiqin
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
