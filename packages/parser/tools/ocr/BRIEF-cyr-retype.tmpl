@@ -1,0 +1,19 @@
+# Retype a Sultan Məcid Qənizadə text (Azerbaijani Cyrillic print) into modern Latin Azerbaijani
+
+The book is printed in the Azerbaijani Cyrillic alphabet (ә ғ ҝ ҹ ј һ ө ү ы). You type given scan pages in today's Latin alphabet, as a modern edition would print the same words letter for letter: ә→ə, ғ→ğ, ҝ→g, ҹ→c, ч→ç, ј→y, һ→h, ө→ö, ү→ü, ы→ı, х→x, г→q (and g where the word has g: ҝ is g, г is q/ğ by the word), е at the start of a word is e (this is the 1958+ alphabet; ye- is written је-). Keep the author's own spellings and dialect forms (1900s texts): only change the alphabet. Apostrophes (e’tibar, mə’na) as ’. Russian sentences printed in Russian stay in Cyrillic, exactly as printed.
+
+Your batch: scan pages FROM–TO (given in your task). Images: ~/kitabxana-scans/anl-img/IMGDIR/pNNN.jpg (one printed page each, cut with a little overlap at the fold so line ends are whole). A machine draft of each page is in ~/kitabxana-scans/rID/draft/pNNN.txt (already in Latin letters, with ⟦a|b⟧ where two engines disagreed); use it only as a help: the scan decides every word. Open EVERY page image of your range (MANDATORY) and read it whole; report how many you opened.
+
+Output: ONE file ~/kitabxana-scans/rID/out/text.md, the pages in order, each starting with a line `@@ NNN` (the scan page number), in this markup (it is how the site's plays are written):
+
+- Play title: `# Title` (only where the title page is in your range), the subtitle line in italics: `*Beş məclisli məzhəkə*`.
+- Cast list heading and act/scene headings: `### Məclis əhli`, `### Birinci məclis`, `### Pərdə …` as printed (normal case, not letter-spaced).
+- Speaker: on its own line in bold, the name as printed but not letter-spaced (`**Molla Fətəli**`); a stage note right after the name goes on the same line in italics: `**Fatma** (*arvadlara sarı*)`. The speech follows on the next line(s) as its own paragraph.
+- Stage directions printed apart (smaller type, between speeches): their own paragraph in italics `*…*`. Stage notes inside a speech: `(*…*)` in place.
+- Cast list entries: one italic paragraph each.
+- Footnotes: put the mark as `<sup>1</sup>` where printed and the footnote text at the end of that page as a paragraph starting `<sup>1</sup> `.
+- A speech or paragraph running over a page break: end the page where the print ends and start the next page's text after its `@@ NNN` line with `>>` (e.g. `>>davamı…`) so they can be joined.
+- Leave out page numbers, running heads, library stamps.
+- Blank line between paragraphs.
+
+Reply with one line: pages opened, anything unreadable (page + where), anything odd (missing text, repeated pages).
