@@ -26,7 +26,7 @@ Böyük bir mərhəmət haqqında şamil.
 Dedi: “Verdim sənə hər ixtiyan,
 N& istərson elo, hökmündii cari.
 Yuğur, insana oxşar bir şəkil yap,
-Düzəlt her bir yerin İnsan kimi Iap.
+Düzəlt her bir yerin İnsan kimi lap.
 Vİcudu, cemdeyi, çiyni, qulağı,
 Qoiu, dirsəktəri, boynu, buxağı,
 Başı, beyni, qıçı, qamı sərasər

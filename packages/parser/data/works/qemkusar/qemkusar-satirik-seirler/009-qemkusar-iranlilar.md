@@ -52,7 +52,7 @@ Onların hər məkrinə tovlandılar iranlılar,
 
 Aldı qanuni-əsası çünki duzdan-maliyat
 Mülkədara, rancbərə bəxş etdi bir tərzi-həyat,
-Zülmdən istərdi tapsın məmİəkot bir az nəcat,
+Zülmdən istərdi tapsın məmləkət bir az nəcat,
 01 səbəbdən məhvinə davrandılar iranlılar.
 
 Heç rəvadırmı əkinçi, ciftçi yeksər kam ala?

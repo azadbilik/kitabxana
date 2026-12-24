@@ -242,7 +242,7 @@ səbrü təhəmmül və ey ənqayi-Qafi-təslimü təvəkkül, vəqt oldu ki, b�
 dəxi ələməfrazi-aləmi-ülvi olam və ələmi-ahı əlameyi-ülüvvi-iqtidar edüb aləmiüqbaya
 təvəccöh qılam".
 
-Həzrəti-İmam giryan olub ayıtdı: "Ey Əbbas, sən əlameyi-əskəriİslam idin.
+Həzrəti-İmam giryan olub ayıtdı: "Ey Əbbas, sən əlameyi-əskəri-İslam idin.
 Hala ki, ləşkər badiyeyi-fənadan mülki-bəqaya əzimətirihlət qıldı, sana dəxi ol
 diyara ələm çəkmək münasib oldu. Əmma sana nəsihətim budur ki, meydana
 gəldikdə bu zalimlərə təcdidi-hüccət təriqiylə nəsihət verəsən".
@@ -457,7 +457,7 @@ rəvan olub, "ya Əli, ya Əli"-deyib, hər tərəf gəzüb fəryad edərkən na
 canibdən sədayi-"Ya əbətah" istima’ edüb ol canibə rəvan oldu, əmma əsərin
 görmədi. Və səbəb ol idi ki, Mən’ə bin Mürruyi-həramzadə şahzadəyə zəxm
 urluqda bişüur olub, mərkəb biixtirar anı meydandan çıxarub, bir səhraya
-bıraxmışdı. Həzrətiİmam şahzadə təfəhhüsündə ikən gördü ki, mərkəbi-birakib
+bıraxmışdı. Həzrəti-İmam şahzadə təfəhhüsündə ikən gördü ki, mərkəbi-birakib
 mütəvəccihi-xeyməgah oldu. Cameyi-səbrü təhəmmül çak edüb mərkəbi tutmaq
 istədi. Mərkəb fərar etdikdə Həzrəti-İmamı ol mənzilə ilətdi ki, şəhzadə düşmüş
 idi. Həzrəti-İmam gördü ki, şəhzadə aludeyi-xakü xun olub, hənuz həyatından bir
@@ -620,7 +620,7 @@ tirbaran edin. Bir qayətdə tirbaran etdilər ki, həva pəriüqabdan məmlüv 
 kəsrəti-peykani-hücumi-ammi-siham şüaiafitabdan ol mahi-övci-rif’ətə bir
 sipəri-ahənin oldu və ol gülzariismətin ətrafın qələbeyi-navək xaristani-cəfa
 qıldı. Əmma hirzihimayəti-Rəbbani hisni-hifz olub, ol padşaha zərər yetmədi.
-Həzrətiİmam ol halı görüb qəlbi-sipaha həmlə qılmaq tədarükündə ikən nagah
+Həzrəti-İmam ol halı görüb qəlbi-sipaha həmlə qılmaq tədarükündə ikən nagah
 bir qübari-vəhmnak peyda olub aləmi tirə qıldı. Və ol halətdə bir şəxsi-mühib və
 surəti-əcib zahir oldu ki, başı mərkəbə bənzəyib, ayaqları aslan ayaqlarına
 bənzərdi. Həzrəti-Sultani-Kərbəlanun mülaziəmtinə müşərrəf olub ayıtdı:
@@ -789,7 +789,7 @@ edərsən?". Ol bədbəxt infial olub gerü döndükdə Şimribədbəxt piyadəl
 buyurdu ki, ətrafü cəvanibin dutub tirbaran edələr. Yenə şahzadə bir həmlə qılub,
 anların səfin sındırub bir mövze’də qərar dutdu. Rəvayətdir ki, ol bədbəxtlərdən
 bə’zi mübaşiri-qətliHüseyn olub, bə’zi mütəvəccihi-nəhbi-Əhli-Beyt oldular.
-Həzrətiİmam ol halətdən vaqif olub ayıtdı: "Ey Ali-Əbu Süfyan, tutalım ki, sizdə
+Həzrəti-İmam ol halətdən vaqif olub ayıtdı: "Ey Ali-Əbu Süfyan, tutalım ki, sizdə
 iman əsəri yoxdur, barı, qaideyi-namusi-cahiliyyəti ki, lazimeyicibilliyyətinizdir,
 tərk etmək nə münasibdir ki, qəsdi-əvrat edərsiz? Əgər məqsudiniz bənim qətlim
 isə, ol müddəa bəndən müyəssərdir". Şimri-məl’un ayıtdı: "Ey Hüseyn, bu
@@ -876,7 +876,7 @@ salmışdı. Filvaqe’, əgərçi ol vəqt aləmi-surətdə əhli-zəlalətin k
 dərəceyi-rif’ətdə İbn Sə’d və sayir ümərayi-ləşkəri-Yezid bir-birinə təhniyeyizəfər
 verüb, ümidi-iltifatü ən’amla nişati-təmam bulub və Yezid və Übeydullahi-
 Ziyad məsnədi-hökumətlərində məcalisi-tərəb tərtib edüb nazü nuşla məşğuli-
-eyşü tərəb olmuşlardı və Əhli-Beytiİmamın nəvayibü əhzanı kəmala yetüb
+eyşü tərəb olmuşlardı və Əhli-Beyti-İmamın nəvayibü əhzanı kəmala yetüb
 Hüseyn və sayir şühəda aludeyi-xakü xun, dəşti-Kərbəlada mərkəblər paymalı
 olub, mütəhhərati-hərəmsərayi-nübüvvət riqqəti-qəlblə küştələrin parəparə
 bərabərlərində görüb və başları üzrə mücərrəd tiğlər müşahidə qılub iztirabitəmamla
@@ -899,7 +899,7 @@ Xeyr olur məhsul xeyr əhlinə, şər əhlinə şər.
 qaldırmağa möhlət verməyüb şərbəti-şəhadət içirdi.
 
 "İnna lillahi və inna ileyhi raci’un". Bu halətdə qülqülə səvame’imələkuta
-düşüb və xətayiri-cəbərut vəlvəleyi-məlai-ə’ladan dolub, çün padişahi-məsnədiİmamət
+düşüb və xətayiri-cəbərut vəlvəleyi-məlai-ə’ladan dolub, çün padişahi-məsnədi-imamət
 aləmi-surətdən aləmi-mə’naya intiqal etdi, əhli-aləmi-surət ol dağifəraqa
 səbr etməyüb, ittifaqla iztirab edüb, micməreyi-gərduni-gərdan qüsurinigari-
 əflaka atəş urub məlayik pərü balın atəşi-fəraqa yaxdı və şö’bədə-bazi-surət-xaneyi-təbiət

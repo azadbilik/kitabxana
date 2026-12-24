@@ -217,15 +217,15 @@ Nə diyari-laməkanəm, hələ ləngü ləngü ləngəm!
 
 *Hamı meydana tamaşa edir.*
 
-**Iadam** (qorxa-qorxa, yavaşca). Xəbərin var?
+**I adam** (qorxa-qorxa, yavaşca). Xəbərin var?
 
 II adam. Nədən?
 
-**Iadam**. Deyirlər, Şah Abbas taxtından əl çəkibdir.
+**I adam**. Deyirlər, Şah Abbas taxtından əl çəkibdir.
 
 lI adam (qorxa-qorxa). Sus! Nə danışırsan, kişi? Başımızı qana salarsan...
 
-**Iadam**. Bütün şəhər danışır.
+**I adam**. Bütün şəhər danışır.
 
 II adam. Yum ağzını, eşitsələr dərimizə saman təpərlər. (Qolundan tutur, danışa-danışa gedirlər)
 

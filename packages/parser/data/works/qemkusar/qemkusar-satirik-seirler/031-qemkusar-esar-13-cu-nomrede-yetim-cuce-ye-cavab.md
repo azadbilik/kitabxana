@@ -15,7 +15,7 @@ status: DRAFT
 **Al gəldi**
 
 Bir para axmaq-uxmaq çünkü qahblar bikar,
-Pəs indi neyləsinİər onunçun yazıllar əşar.
+Pəs indi neyləsinlər onunçun yazıllar əşar.
 Amma nə söyləyirlər bir bax nə söz, ne iqrar,
 İrane mərhəbaler, iranlılar sağ olsun.
 

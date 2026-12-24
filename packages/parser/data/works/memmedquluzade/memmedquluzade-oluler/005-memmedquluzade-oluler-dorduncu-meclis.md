@@ -161,7 +161,7 @@ Mir Bağır ağa (başıaşağı). Baş üstə, baş üstə. Deyərəm, əlbətt
 
 Çıtmıq səsi gəlir və sazəndə çalıb oxumağı eşidilir.
 
-Mir Bağır ağa (təəccüblü başını qalxızıb, Fatma xan Ima). Əmidostu, bu nə xəbərdi?
+Mir Bağır ağa (təəccüblü başını qalxızıb, Fatma xanıma). Əmidostu, bu nə xəbərdi?
 
 Kərbəlayı Fatmaxanım. (arvadlara). Bir də, vallah, billah, hər kəs hər nə desə, yalandı. Hər kəsin alnına nə yazılıbsa, elə də olacaq. Yoxsa kimin ağlına gələrdi bizim Nazlı şeyx kimi adama qismət olacaq.
 

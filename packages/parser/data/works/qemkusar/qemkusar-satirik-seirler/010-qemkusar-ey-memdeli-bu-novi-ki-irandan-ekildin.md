@@ -16,7 +16,7 @@ Ey Məmdəli, bu növi ki, İrandan ekildin,
 Doydun, bilirəm, axır özün candan, əkiidin.
 
 Söz verdi sənə eylə ki, iik dəfə Süpehdar,
-Oldun o ləİnin hamı fikrinə xabərdar,
+Oldun o ləinin hamı fikrinə xabərdar,
 Düşdün yenidən səltənətin fikrinə, təkrar
 Məşruta verən neməti-ehsandan əkildm,
 

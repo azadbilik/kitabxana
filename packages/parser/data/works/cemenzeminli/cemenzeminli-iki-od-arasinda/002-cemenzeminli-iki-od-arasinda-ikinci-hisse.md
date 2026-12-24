@@ -1354,7 +1354,7 @@ Axı topu-topxanası, zoru, var.
 
 Allahqulu məyus bir halda:
 
-– Əh, Allah kəssin onların işini! Bir az qoşun gətiriblər, o da Tiflisdən çölə çıxmaq istəmir. Bir tərəfdən ləzgilər, o biri tərəfdən də Süleyman paşanın adamları Açıqbaşı dağıdırlar. It yiyəsini tanımır.
+– Əh, Allah kəssin onların işini! Bir az qoşun gətiriblər, o da Tiflisdən çölə çıxmaq istəmir. Bir tərəfdən ləzgilər, o biri tərəfdən də Süleyman paşanın adamları Açıqbaşı dağıdırlar. İt yiyəsini tanımır.
 
 Mən ordan çıxanda, dedilər ki, Ömər xan on beş min qoşunla Alazan çayını keçib. Tiflis camaatı qorxusundan tir-tir əsirdi. Valinin işi həmişə Qazax- Şəmşəddin elindən aşırdı. İndi onlar da qoşuna adam vermir, çox bərkə düşəndə, köçüb buralara gəlirlər... Məxləs, usta Kazım, dünya yaman qarışıb, tanrıya pənah!
 

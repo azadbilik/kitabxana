@@ -11,4 +11,4 @@ order: 14
 sourceNote: 'https://www.kitabxana.net/book.php?id=428'
 status: DRAFT
 ---
-Bir tülkü hinə girmişdi. It toyuqların səs-küyünü eşitdi və hürməyə başladı. Tülkü itin qorxusundan meşəyə qaçdı. O, quyruğu ilə qarın üstündə qalan izini süpürürdü ki, it gəlib onu tapmasın.
+Bir tülkü hinə girmişdi. İt toyuqların səs-küyünü eşitdi və hürməyə başladı. Tülkü itin qorxusundan meşəyə qaçdı. O, quyruğu ilə qarın üstündə qalan izini süpürürdü ki, it gəlib onu tapmasın.

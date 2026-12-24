@@ -489,7 +489,7 @@ Xəyyam
 
 Pərdə
 
-### Iı səhnə
+### II səhnə
 
 *Bağdadda xəlifə Müqtədibillah sarayında bir salon. Birinci qulam nevbət bəklər.*
 *Əbu Şüca dalğın bir halda düşünər.*

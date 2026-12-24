@@ -394,7 +394,7 @@ mənzilinə getdikcə şahzadə bidar olub Zeynəbə ayıtdı: "Ey həmşireyi-�
 vaqi’əmdə gördüm cəddimi, bana izhari-iştiyaq etdi. Bir miqdar su ver ki,
 atəşifəraqa təskin verəyim". Zeynəb ol kuzənin möhrün açub İmam əlinə
 verdikdə, Həzrəti-İmam ol kuzədən bir cür’ə nuş etdikdə əlmasi-sudə əczayi-cigərindən
-rişteyi-rabitəyi qət’ edüb parə-parə qıldı. Həzrətiİmam ayıtdı: "Ah, bu
+rişteyi-rabitəyi qət’ edüb parə-parə qıldı. Həzrəti-İmam ayıtdı: "Ah, bu
 nə şərbəti-nasazgardı ki, dərunimə atəş buraxdı və bu nə cür’eyi-naxoşgüvardı ki,
 canü cigərim yaxdı". Həm ol saət Həzrəti-Hüseyni hazır edüb ayıtdı: "Ey
 bəradəri-əziz. Şe’r:

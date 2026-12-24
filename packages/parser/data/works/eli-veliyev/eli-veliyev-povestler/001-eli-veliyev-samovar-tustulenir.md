@@ -1170,7 +1170,7 @@ Alverçilərin, bəylərin, mollaların “müəllim fabrikası” adı qoyduqla
 
 Bizə dərs verənlərin hamısı keçmişdə Qori seminariyasını qurtar-miş ziyalılar idi. Kurs müdavimləri savadca müxtəlif idilər. Mən də savadlılardan və çalışqanlardan sayılırdım. Zehinli olduğum üçün müəllimlərin də, yoldaşlarımın da rəğbətini qazanmışdım.
 
-Məşədi Salman dayımın bacısı oğlu da həftədə iki dəfə bizə rus diİndən dərs deyirdi. Zəhmli idi. Ancaq biliyinə söz yox idi. Boy-buxunca nümunə ola bilən oğlanlardan idi. Güldüyünü görmədim, həmişə bikef olur, qaşqabağı açılmırdı. “Yəqin Diləfruzun xiffətini eləyir, sövdəgər nahaq yerə fürsəti əldən verib, bu gözəllikdə oğlanı buraxdı” deyib hey düşünürdüm. “Qız getməyəndən sonra ata yazıq nə eləsin. Könülə güc yoxdur” sözlərini deyib sövdagərə haqq verirdi.
+Məşədi Salman dayımın bacısı oğlu da həftədə iki dəfə bizə rus dilindən dərs deyirdi. Zəhmli idi. Ancaq biliyinə söz yox idi. Boy-buxunca nümunə ola bilən oğlanlardan idi. Güldüyünü görmədim, həmişə bikef olur, qaşqabağı açılmırdı. “Yəqin Diləfruzun xiffətini eləyir, sövdəgər nahaq yerə fürsəti əldən verib, bu gözəllikdə oğlanı buraxdı” deyib hey düşünürdüm. “Qız getməyəndən sonra ata yazıq nə eləsin. Könülə güc yoxdur” sözlərini deyib sövdagərə haqq verirdi.
 
 Yadımdan çıxmamış yazım ki, Bakıda Şura hökuməti qurulması Məşədi Salman dayını (öz sözü ilə desək) “açmadı”.
 

@@ -20,7 +20,7 @@ Diri olduqca libasım budur, ölsəm, kefənim” .
 Aldadıb xəlqi bütün, kendime qıldım mayil,
 Ərşeyi-mənbəre çıxcaq sölərem latayil,
 Siğəsiz gün keçirib olmaram əsla qafıl,
-“Cam canan diİəmiş, verməmək olmaz, ey dil,
+“Cam canan diləmiş, verməmək olmaz, ey dil,
 Nə niza eyliyəlim, ol ne sənindir, ne menim” .
 
 Ffara getdimsə məne göstərilən hörmətdir,

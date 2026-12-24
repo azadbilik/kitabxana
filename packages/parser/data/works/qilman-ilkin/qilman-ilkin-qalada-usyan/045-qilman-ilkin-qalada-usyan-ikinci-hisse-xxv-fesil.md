@@ -124,7 +124,7 @@ Demeşko təqib edildiyini ona xəbər verən kimi, ev yiyəsi təşvişə düş
 
 – Haraya gedirsən? Küçədə səni görən kimi tutacaqlar. Birdən onun gözləri soldanın qolundan süzülən qana sataşdı.
 
-– Səndən su kimi qan axır. Belə halda heç yana gedə bilməyəİçəri keçək, yaranı sarı.
+– Səndən su kimi qan axır. Belə halda heç yana gedə bilməyə İçəri keçək, yaranı sarı.
 
 Demeşko keçmək istəmədi, ev sahibi təkid etdi. Demeşko, nəhayət, məcbur olub evə girdi.
 

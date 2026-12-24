@@ -80,7 +80,7 @@ Bağlıdır hökminə şimşək, ildırım, yağmur, bulud,
 Su, külək, torpaq, oda ol şah olmuş hökmran.
 
 Şərqdə, qərbdə, şimal ilə cənubda hər nə var,
-Il və ay, gündüz, gecə quldur o sultanə, inan.
+İl və ay, gündüz, gecə quldur o sultanə, inan.
 
 Tapdı meylü təb’ü rə’yinə mizacından nizam,
 E’tidal ilə keçər yay, qış, bahar ilə xəzan.

@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/M%C3%BCx%C9%99mm%C9%99s%C3%A7il%C9%9
 status: DRAFT
 ---
 Molla dayı, işbu müxəmməsçiler,
-Yazmadılar şövqə gəlib şeİrlər.
+Yazmadılar şövqə gəlib şeirlər.
 Görsə bu əşarı Füzuli əgar,
 Məncə, onun qailinə həcv edər.
 Şeir yükündən düzülüb qafılə,

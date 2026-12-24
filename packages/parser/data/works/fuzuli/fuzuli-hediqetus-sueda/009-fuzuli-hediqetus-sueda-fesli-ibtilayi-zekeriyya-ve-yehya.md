@@ -136,7 +136,7 @@ Zəkəriyya əhvalın istifsar etdikdə, İblis Zəkəriyyanın guşeyiridasın 
 ayıtdı: "Mətlubunuz bu dirəxt içindədür". Kafirlər Zəkəriyyanı dirəxtdən
 çıxarmaq tədarükündə ikən İblis ayıtdı: "Ey qövm, əgər qərəzünüz anın qətlidir,
 dirəxt içində müyəssər olur". Və anlara ikibaşlu bıçqu tə’lif edüb tə’lim etdi.
-Rəvayətdir ki, küffar Zəkəriyyanın fərqi-mübarəkinə ərrə qoyduqda Həzrətiİzzətdən
+Rəvayətdir ki, küffar Zəkəriyyanın fərqi-mübarəkinə ərrə qoyduqda Həzrəti-İzzətdən
 nida gəldi ki: "Ey Zəkəriyya, bu hökm [i-müta’] bənümdür, əgər
 mütəəllim olacaq olsan, ismin cərideyi-nübüvvətdən məhv olmaq müqərrərdür".
 Şe’r:

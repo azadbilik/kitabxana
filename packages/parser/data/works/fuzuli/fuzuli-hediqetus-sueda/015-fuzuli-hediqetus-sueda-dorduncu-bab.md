@@ -63,7 +63,7 @@ mütəvəllid olmuş ki, Həzrəti-Rəsulun Xədiceyi-Kübradan
 altı övladı olub, ikisi zükur: biri Qasim ki, Həzrəti-Rəsul anın ismilə
 mükənna idi və biri Əbdullah ki, təyyibü tahir deməklə mə’ruf idi. Və bənatimütəhhəratın
 biri Zeynəb və biri Ruqiyyə və biri Ümm Gülsüm və biri Fatimə
-idi. Və cəmi’i-övladı zəmaniİslamda mütəvəllid olub cümləsindən əsğər Fatimə
+idi. Və cəmi’i-övladı zəmani-İslamda mütəvəllid olub cümləsindən əsğər Fatimə
 idi və məcmu’i-əyyami- həyatində aləmi-bəqaya intiqal edüb təcərrö’i-zəhrifəraqi
 Zəhradan qeyrə nəsib olmadı. Fatimə viladətində ixtilafi-rəvayət çoxdur.
 Bə’zi derlər ki, vaqieyi-Fildən iyirmi beş il keçdikdə mütəvəllid oldu. Şeyx
@@ -402,7 +402,7 @@ Və bir rəvayət dəxi oldur ki, Həzrət dua qılub buyurdu ki, "Cəm’ə All
 beynəkuma və əs’ədəkuma və barəkə əleykuma və əxrəcə minkuma kəsirən
 təyyibən". Və kitabi-"Mənaqibi-Xarəzmi"də məzkurdur ki, Cəbrail Həzrəti-
 Rəsulun xidmətinə gəlib behiştdən bir miqdar sünbül və qərənfil gətirüb ayıtdı:
-"Ya Rəsulullah, Həzrətiİzəd buyurdu ki, səhni-behişt müzəyyən olub və nihali-
+"Ya Rəsulullah, Həzrəti-İzəd buyurdu ki, səhni-behişt müzəyyən olub və nihali-
 Tuba bara gəlüb və məlikə ərzi-əsma günü Adəm xətib olduğu mənzildə cəm’
 olalar və hurü qılman məcmə’i-sur mürəttəb qılalar; və Rahil nam firiştə ki,
 hicabi-bargahi-rübubiyyətdən və ə’yani-dərgahiüluhiyyətdəndür, nurdan minbər

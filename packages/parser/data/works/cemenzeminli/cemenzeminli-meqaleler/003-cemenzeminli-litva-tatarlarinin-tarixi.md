@@ -35,7 +35,7 @@ Zatən türk-tatar qövmlərinin cəngavərliyindən bir çox hökmranlar istifa
 
 1558 sənəsində Sultan Süleymanın vəziri Rüstəm paşa üçün bir Litvanya tatarı tərəfindən yazılmış “Risaleyi-tatarlar” adlı kitabçada bir Canı bəyin xatirəsi var. Litvanya tatarlarının rəvayətinə görə, Canı bəy islama sadiq və ehkamının naşiri olduğu üçün bir kaç dəfə Lehistana hücum ctmiş və bir çox müsəlmanı orada tərk etmiş. Canı bəyin səfərinə dair Polonya tarixində də söylənilir. 1343 sənəsində tatar hücumuna qarşı Böyük Kazimir çıxmış, Livlin altında onlara qələbə çalmışdır. Canı bəyin başqa hücumlarına dair tarixdə bir əsər görünməyir.
 
-### Iı. knyaz vitovt zamanı
+### II. knyaz vitovt zamanı
 
 Litvanya tatarları üçün ən parlaq bir dövr Şimali Avropanın müqtədir hökmdarlarından böyük knyaz Vitovtun dövrüdür. Cəsurluğu, təcrübəsi və zəkiliyi ilə Vitovt bütün qonşu dövlətləri qorxu altında saxlayırdı. Otuz səkkiz sənə arası kəsilməyən yardığı qanlı müharibələr ilə Rus məmləkəti, Altun Ordu işlərinə müdaxilə və təsir edirdi. Hərblərdən zəfərlər qazanaraq Vitovt səltənətini Şərq dənizindən (Baltik olmalı) Qara dənizə və Poloniyadan Uzaq Şərqə doğru yürütdü. Osmanlı sultanı dördüncü Muradın müvərrixi Becəvi yazdığı “Osmanlı milli tarixi”ndə (1520-1630) tatarların Litvanyaya böyük miqdarda köçmələrinə Vitovtun cülusu zamanına isnad verir. Bu xəbərin doğruluğunda şübhə yeri qalmayır. Çünki Becəvi bütün əsərlərində mötəbər mənbələrdən istifadə etmiş.
 
@@ -71,7 +71,7 @@ Litvanyanın o zamanlar cənub hüdudu Qara dəniz idi. Şimdiki Odessa yerində
 
 İşdə yuxarıda zikr olunan siyasi müamiləyə Kral Vitovt ilə tatarlar arasında zühur edən dostluq sayəsində Litvanyada müsəlmanların get-gedə artmasına meydan verilirdi.
 
-### Iıı. lıtvanyada tatar axınının
+### III. lıtvanyada tatar axınının
 
 ### Sonrakı davamı
 
@@ -92,7 +92,7 @@ Bu hücuma qarşı Litvanya tatarları tarixi bir sənəd şəhadətilə dindaş
 
 Knyaz Konstantin Avstriyski Vistovsçi altında tatar qüvvələrini pozdu və əsirlərə Vulinda Ostruq şəhərində yer verdi. Şimdi Ostruqda “Tatarskaya ulitsa” deyilən məhəllə var. Knyaz Ostrojski zamanı tatarlar Podelesis, Loq nəhrinin sol kənarında, indiki Poloniyada sakin idilər. Bu yerlərdə indi də tatarlar var. Ostro ski Vulin və Ukraynada tatarları oturtmuşdu. Lakin bunlardan hal-hazırda bir əsər görünməyir. 1659 sənəsi Qanuni-əsası Vulin və Ukrayna tatarlarını yad edir: “Kral Kazimir onların əvvəlki haqlarını tanıdı. Sonra Ukrayna və Vulen tatarları dilləri ilə dinlərini də qeyd etdilər, qaldı yalnız Litvanya və Poloniya tatarları. İştə Litvanya tatarları, yuxarıda söylənildiyi kibi, əvvəla müttəfiq tatar əsgərlərindən və maaş ilə xidmətdə bulunanlardan; ikinci, əsirlərdən və Kral Vitovt dəvət etdigi uluslardan; üçüncü, tatar ölkələrindən, daxili qarışıqlıqlardan bezmiş mühacirlərdən vücuda gəldilər.
 
-### Iv. litvanya tatarlarının üçüncü sıqızmund
+### IV. litvanya tatarlarının üçüncü sıqızmund
 
 ### Ulusundan əvvəlki halları
 
@@ -191,7 +191,7 @@ Lublinsk - 130
 
 iştə on doqquzuncu əsr məlumatına binaən Litvanya tatarının miqdarı təqribən beş min səksəndir. Təbiidir ki, son vaxtlar bu rəqəm bir az daha düşdü. Avropa müharibəsi işləri büsbütün dəyişdirdi.
 
-### Ix. litvanya tatarlarının
+### IX. litvanya tatarlarının
 
 ### Məişətinə dair
 

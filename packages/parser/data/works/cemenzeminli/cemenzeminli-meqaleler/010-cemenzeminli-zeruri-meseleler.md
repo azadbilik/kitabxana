@@ -21,7 +21,7 @@ Hazırda bir neçə alay düzəlib qurtarıb. Böylə olan surətdə yaxşı olm
 
 Xahiş olunardı ki, “Müsavat”ın mərkəzi idarəsi tatar alayları barəsində Kazan hərbi şurası ilə yazışa idi. Miralay Yaqubovski özlüyündə razılıq göstərdi və söz verdi ki, bu məsələni hərbi şuraya həll üçün təqdim etsin. Hər halda, bu, düzələn və mənfəətli məsələdir. Ancaq çalışılmalıdır.
 
-### Iı. ukrayna və biz
+### II. ukrayna və biz
 
 Ukrayna gözümüzün qabağında işə başlayıb, bir neçə ayın içində cümhuriyyət elan edib, oturdu yerində. Bu əhvalatları biz gendən eşidib geninə yetişmədik. Qəzetələrimiz də bu barədə oxucularına lazımi məlumatı verə bilmədi. Rus qəzetlərindən kəsik-kəsIk xəbərlər dərc eyləyib, məsələyə özgələrin nöqteyi-nəzərindən baxdıq. İş böyləmim gərək olaydı? Əlbəttə, yox! Ukrayna məsələsinin bir ucu da bizə toxunurdu. Biz də məhkum deyilən millətik, biz də Rusiyada cövrücəfa görmüşük, bizim də axır nicatımız muxtariyyətdədir...
 
@@ -35,7 +35,7 @@ Mən məktəbə zidd deyiləm. Məktəb nicat yoludur. Lakin bu saatın məqsəd
 
 Çünki bu saat zəfər burada deyil, zəfər muxtariyyətimizi feli bir surətdə ortalığa çıxarmaqdadır. Muxtariyyət ki, oldu, orada milli mədəniyyət və maarif də olacaq, yox, hərgah fürsətdən mənfəətbərdar olmayıb, məqamı boşlarsaq, onda köhnə zamanlar tək maarifimiz də əldən gedər...
 
-### Iıı. milli şərqi
+### III. milli şərqi
 
 Zənnimcə, milli nəğmə də (milli qiymən) zəruri məsələlər cərgəsinə gələ bilər. Səbəbisə məlumdur. Bunu bizim köhnə fəallarımız da beləcə düşünmüşdülər. Zərdablı Həsən bəy “Milli nəğmələr” məcmuəsini əmələ gətirmişdi. Lakin ümurət qazanan bir şərqi imdiyədək ortalığa çıxmadı. Şərqisiz də bizim siyasi coşğunluğumuz və milliliyimiz ortalığa çıxmır. Hər bir millətin özünəməxsus bir milli nəğməsi var. O nəğmə oxunduqda millət fərdlərinin ruhu ucalır. Mübarizə edib öz xalqını mühafizə etmək xahişi artır. Bizimsə bu nəğməmiz yoxdur.
 Odur ki, milli sərxoşluğumuz və nəşəmiz də yoxdur. Düşməni yıxmaq üçün də milli sərxoşluq lazımdır.

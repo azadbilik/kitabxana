@@ -9,7 +9,7 @@ sourceNote: 'https://www.kitabxana.net/files/books/file/1281430513.pdf#page=147'
 isDefault: true
 status: DRAFT
 ---
-Vaxtiləİran şahı Kiruşun dövründə Qüds şəhərinin 70 ilik əsarəti bitən kimi, mömin imperator Flavi İrakli dövründə Qüdsün bu səfərki əsarəti də bitəndə Allah məğrur İran şahı Böyük Xosrovu ziyarər edib onu ona görə danladı ki, o, uzun müddət qələbələr çalaraq paytaxtı Roma olan imperator Avqustun ölkəsi ilə birlikdə Fələstinin parlaq şəhəri olan Qüdsi də dağıdıb talan edirdi.
+Vaxtilə İran şahı Kiruşun dövründə Qüds şəhərinin 70 ilik əsarəti bitən kimi, mömin imperator Flavi İrakli dövründə Qüdsün bu səfərki əsarəti də bitəndə Allah məğrur İran şahı Böyük Xosrovu ziyarər edib onu ona görə danladı ki, o, uzun müddət qələbələr çalaraq paytaxtı Roma olan imperator Avqustun ölkəsi ilə birlikdə Fələstinin parlaq şəhəri olan Qüdsi də dağıdıb talan edirdi.
 
 Xosrov şah görəndə ki, Yunan (Bizans) imperatoru ilə başladığı müharibə onun qərbə yürüşə gedən ordusunun Xorsan adlı sərkərdəsi sayəsində müvəffəqiyyətlə davam edir, o, öz sərkərdəsinə, onun döyüşlərə yaxşı hazırlıq görüb, bu döyüşlərdə fars hiylələrini işlədib qələbə çalmasına görə ona, müxtəlif şərəfli və dəbdəbəli adlar adlar verdi. Onu gah Rəzmi Ozan, gah da Şəhrivaraz çağırırdı.
 

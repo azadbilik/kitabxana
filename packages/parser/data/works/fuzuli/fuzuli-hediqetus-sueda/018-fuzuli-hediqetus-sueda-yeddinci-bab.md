@@ -124,7 +124,7 @@ xələfi-salehə və ol bənim cigərguşəmdür, ənqəirb mütəvəllid olur, 
 olursan.
 
 Rəvayətdir ki, əyyami-tüfuliyyətdə bir gün Həzrəti-Rəsul ol mə’sumu
-kənarinə alub, yüzün yüzünə sürüb, şəhzadəyə təqazayiİraqət zahir olub
+kənarinə alub, yüzün yüzünə sürüb, şəhzadəyə təqazayi-iraqət zahir olub
 qətəratindən bir rəşhə Həzrəti-Rəsulun daməni-’ismətinə irişdi. Ümmül-Fəzl ol
 vaqi’ədən əsəri-infi’al peyda qılub ol məzlumu ünflə Həzrəti-Rəsulun kənarindən
 aldı bir növ’lə ki, təb’inaziki münzəcir olub giryan oldu. Həzrəti-Rəsul ayıtdı:
@@ -182,7 +182,7 @@ hərəkətlərin bana nisbət tərkiədəb mülahizə qılma ki, bən bunların
 xidmətkariyəm.
 
 Və çox vaqe’ olmuşdur ki, Həzrəti-Fatimə təhəccüd nəmazından sonra
-mütəvəccihi-xab olub, bunlar ağazi-giryə qıldıqda, Həzrətiİzzətdən bana fərman
+mütəvəccihi-xab olub, bunlar ağazi-giryə qıldıqda, Həzrəti-İzzətdən bana fərman
 yetübdür ki, bunların gəhvarələrin təprətüb giryələrinə təskin verəm, ta Fatimə
 bidar olmaya və müjdeyi-sədasın bunların səm’i-mübarəklərinə bən yetürmişəm
 və hala kənarıma çıxub astinü giribanıma əl ursalar, əcəb olmaz, əmma
@@ -309,7 +309,7 @@ mənsubdur. Zira bir gün əşrafi-Qüreyşlə bir maidə üzrə hazır ikən bi
 xidmətkari bir zərfi-məmlüv məclisə gətirürkən əlləri titrəyüb, ol tə’ami-gərm
 şahzadənün fərqi-mübarəkinə töküldükdə, Həzrəti-İmam tə’diblə xidmətkara
 baxdıqda xidmətkar təvəhhüm edüb zəbaninə bu cari oldu: "Əl-kaziminə’lqəyzə".
-Həzrətiİmam təbəssüm edüb ayıtdı: "Kəzmu qəyzin" etdim".
+Həzrəti-İmam təbəssüm edüb ayıtdı: "Kəzmu qəyzin" etdim".
 Xidmətkar ayıtdı: "Vəl-afinə əni’-nas". Həzrəti-İmam ayıtdı: "Əfv qıldım".
 Xidmətkar ayıtdı: "Vəllahü yuhibbul-muhsinin". Həzrəti İmam ayıtdı: "Səni
 malımdan azad etdüm və mə’işətin kəndü zimmətimə lazım qıldum". Hüzzariməclis
@@ -686,7 +686,7 @@ ki, Həzrəti-Hüseyn Yezidin bey’ətindən imtina’ edüb, Mədinədən Mək
 təşrif buyurub, ə’vanü ənsar cəm’ etməkdədir.
 
 Kufədə olan həvadarlar Süleyman Xüzai hücrəsinə cəm’ olub bu səlahı
-gördülər ki, təriqi-mü’avinətü müzahirət məsluk edüb, Həzrətiİmama ərzisədaqət
+gördülər ki, təriqi-mü’avinətü müzahirət məsluk edüb, Həzrəti-İmama ərzisədaqət
 qılalar və anın rikabi-hümayununda dərəcatinəcati- dünyavü axirət
 bulalar. Əkabirü əşraf Kufədən yetmiş nəfər mö’təmid kimsənələr Müseyib və
 Rifa’ə bin Sədad və Həbib bin Müzahir və Məhəmməd bin Əş’əs Şüreyh Qazi

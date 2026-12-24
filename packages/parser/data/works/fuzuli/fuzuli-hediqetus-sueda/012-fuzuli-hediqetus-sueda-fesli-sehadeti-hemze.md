@@ -32,7 +32,7 @@ halı görüb biixtiyar mənzillərindən münhərif olub, Əbdullah mən’ etd
 olmayub qarətə mütəvəccih olmağın küffar ol məmərri xali görüb və ləşkəri
 qarətə məşğul bulub, ol məmərrə mütəvəccih olub, Əbdullahı bə’zi əshabla şəhid
 edüb, ləşkər əqəbindən çıxub həmlə qıldılar. Lacərəm əsəri-müxalifəti-
-HəzrətiRəsul mövcibi-təfriqeyi-ləşkər olub, küffar təğəllüb edüb, ləşkəriİslam üç
+HəzrətiRəsul mövcibi-təfriqeyi-ləşkər olub, küffar təğəllüb edüb, ləşkəri-İslam üç
 qism oldu. Bir qismi Mədinə canibinə fərar etdi və bir qismi Əli və Sə’d və
 Təlhə kibi Həzrəti-Rəsul mülazimətində qaldı və bir qismi dərəceyi-şəhadət
 buldu. “Rövzətül-əhbab”da məsturdur ki, ləşkəri-İslam həzimət edüb Həzrəti-

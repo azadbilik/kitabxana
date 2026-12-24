@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/M%C9%99hk%C9%99meyi-%C3%BCrfiyy%C9%9
 status: DRAFT
 ---
 Dünən bizi qara və günahkar stulunun üstündə əyləşdirib mühakimə
-edirdilər ki, sız niyə bu namuslu, ədəbİİ, ismətii, əxlaqlı millətinizin
+edirdilər ki, sız niyə bu namuslu, ədəbli, ismətii, əxlaqlı millətinizin
 exlaqını pozğunlaşdınrsıntz? Və yene siz hər bir pis və insana
 yaraşmayan hərəkətləri Öz müqəddəs din qardaşlannıza isnad verirsiniz?..
 Həqiqetde biz günahkar və üzüqara olduğumuza görə deməyə

@@ -67,7 +67,7 @@ Rusiyada qeyri millətlər özünə muxtariyyət düzəldən kimi bizim müsəlm
 
 Ona görə çalışmalı ki, vaxt ikən muxtariyyət qazanılsın.
 
-### Iı. məhəlli muxtariyyət
+### II. məhəlli muxtariyyət
 
 Muxtariyyət iki cürdür. Birinə mədəni muxtariyyət və o birinə məhəlli muxtariyyət deyirlər. Mədəni muxtariyyət özgə millətlər ilə qarışıq olub özünə məxsus əlahiddə toprağa malik olmayan millətlərə əlverişlidir. Edilboyu tatarlar ruslar ilə qarışıq olduqlarına görə özlərinə milli və mədəni muxtariyyət istəyirlər. Bunların xahişi budur ki, dil, din və adətlərinə mane olunmasın. Şəxsi hürriyyətləri təmin olunsun.
 
@@ -79,7 +79,7 @@ Məhəlli muxtariyyət torpağa malik olub, bir millətdən ibarət olanlara əl
 
 Biz, Azərbaycan türkləri, bir millətdən ibarət olub, geniş bir torpağa malik olduğumuz üçün muxtariyyət binası qurmaq istəyirik. Ölkəmizin sərhədi Dərbənd şəhərindən tutmuş Osmanlı məmləkətinə qədər və Batumdan tutmuş Xəzər (Kaspi) dənizinin qiblə tərəflərinədəkdir. Paytaxtımız Bakı şəhəri olacaq. Çünki, bu şəhər bizə həmişə yol göstərib və bizə kömək əli uzadıb. Bakı şəhərində millət məclisi qurulacaq və bu məclisə Azərbaycanın hər bir guşəsindən camaat vəkilləri göndəriləcək. Vəkillər o məclisdə camaatın dərdlərini və diləklərini bildirəcək və ona görə əlaclar ediləcək. Millət məclisi Azərbaycanımız üçün qanunlar yazacaq, biz də ona əməl edəcəyik. Millət məclisinin buyruqlarını yerinə yetirmək üçün milli hökumətimiz olacaq. Millətə lazım olan tədbirləri millət vəkilləri tökəcəklər və əmələ gətirmək üçün milli hökumətə veriləcək. Milli hökumətimiz bizim malımızı, canımızı, namusumuzu hifz eləmək üçün var qüvvəsilə çalışacaq.
 
-### Iıı. muxtariyyət bizə nə verəcək?
+### III. muxtariyyət bizə nə verəcək?
 
 Rusiya bu saat alt-üst olur. Başsızlıq o qədər artıb ki, sabaha sağ çıxmağa ümid yoxdur. Azərbaycan da Rusiya kimidir. Bir tərəfdən rus soldatları camaatımıza qorxu çəkdirir, o biri tərəfdən də camaatın özü dinc durmur; bir-birinin canına düşüb, həlak eləyir. Qamçı gücü ilə tərbiyə almış camaat qamçıdan xilas olan kimi qəfəsdən çıxan bir yırtıcıya bənzəyir. Ölkə nizama salınmalıdır. Köhnə rus hökuməti öldü. Təzəsi yoxdur. Olsa da ondan bizə bir o qədər fayda olmayacaq. Çünki, “tat dilini tat anlar”. Bizim milli və dini ehtiyaclarımızı özümüzdən başqa özgəsi düşünə bilməz. Böylə olduqda cəmi məsələlərimizin həllini millət məclisindən gözləməli. Ən əvvəl millət məclisinin borcudur ki, ölkəmizi dərəbəylik bəlasından qurtarsın. Çünki bu nizamsızlıq uzun çəksə, camaatımız tərk olub gedər. Ümid budur ki, muxtariyyətimiz başa gələn kimi, milli qoşunumuz vasitəsilə Azərbaycanda əmin-amanlıq hasil olar.
 
@@ -87,7 +87,7 @@ Topraq məsələsi də həllini muxtariyyətdən gözləyir. Kəndçi və əkin�
 
 Bu müstəbidlər muxtariyyətimizin gücü ilə ortalıqdan götürüləcək. Xülasə, hər kəsin nə dərdi var, əlacını millət məclisindən gözləsin. İndiyə kimi ana dilində məktəb açdıqda rus hökumətindən qorxurduq. Çünki rus hökumətinin fikri bu idi ki, bizi dinimizdən, dilimizdən, dədə- baba adətlərimizdən geri salsın. İndi allaha şükür, səy eləyirlər ki, Azərbaycanın özünün hökuməti olsun. Bu hökumətin də çox adamları müsəlman olduğu üçün, hər bir məsələmiz özümüzün xahişi ilə əmələ gələcək. Deməli, camaata o ki lazımdır, ana dilində məktəblər açılacaq. Oxumaq xərci ucuz olduğu üçün, hamı oxuyub, yazmaq bilib, elm öyrənəcək. Elmi olan millət dünyada asanlıqla yaşaya bilər. Bizim də cəmi fikrimiz budur ki, nəcib millətimiz özgələrə möhtac olmayıb, rahat dolansın. Dünya beş gündür. Bu dünyada bolluq, salamatlıq ilə ömür eləməlidir. Öylə eləməlidir ki, dirilik, xoşbəxtlik olsun. Bunun da nicatı muxtariyyətimizdədir.
 
-### Iv. muxtarıyyətə layıqık
+### IV. muxtarıyyətə layıqık
 
 Yüz il olur ki, biz türklər rus qılıncı zorilə Rusiyaya tabe olmuşuq. Amma bu yüz ildə bəzi barədən istiqlaliyyətimizi əsla unutmadıq. Məsəla, bir xeyli rus dəftərxana və məhkəməsini tanımaq belə istəmədik. Aramızda baş verən çox işlərdə məsləhət yerimiz həmişə ağsaqqallar olurlar. Ağsaqqallar qanlıları barışdırırlar; bir-birindən incimiş ər-arvad arasında barışıq yaradırlar; iki adamın biri bir hadisədən zərər gördükdə zərəri təqsirkardan alınıb zərərdidəyə verilir. Böylə adətlər aramızda hökmdür. Rusiyada sud gördüyü işi bizlərdə qazı və ağsaqqallar görürlər.
 

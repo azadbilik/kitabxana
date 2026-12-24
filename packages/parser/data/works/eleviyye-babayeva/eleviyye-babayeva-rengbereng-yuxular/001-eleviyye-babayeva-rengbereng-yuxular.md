@@ -3534,7 +3534,7 @@ Bir neçə gündən sonra məni "Yazıçı" nəşriyatına çağırdılar. İki 
 
 Dedi:
 
-– hə, gəlmisən? - qovluğa işarə edib yenə üz-gözünü yıqdı. - Bəyənmədim. heç roman da deyil. Sən burda 38 dəfə "dilini nırçıllatdı" işlətmisən, Fəsillərdən biri isə bəla başlayır: "Olub, olmaİb". Bu, rus dilindən kəlmədir: "Bılo, ne bılo!" Lap hərfi tərcümədir.
+– hə, gəlmisən? - qovluğa işarə edib yenə üz-gözünü yıqdı. - Bəyənmədim. heç roman da deyil. Sən burda 38 dəfə "dilini nırçıllatdı" işlətmisən, Fəsillərdən biri isə bəla başlayır: "Olub, olmayıb". Bu, rus dilindən kəlmədir: "Bılo, ne bılo!" Lap hərfi tərcümədir.
 
 Güldüm:
 

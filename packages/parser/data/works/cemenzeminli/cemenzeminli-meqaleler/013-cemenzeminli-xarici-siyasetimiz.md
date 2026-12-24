@@ -35,7 +35,7 @@ Bu hallar mədəniyyətimizin qüvvətliliyinə dəlildir. İndiyə kimi biz mə
 
 Böyük türk irqinə mənsub olduğumuz üçün türk idarəsinin ədalətini saxladıq. Bu gün vətənimizdəki xırda millətlər bizim ilə bərabər yaşamadadırlar; bunların hüququ heç bir qanun ilə təhdid olunmayıb və olunmayacaqdır. Ədalət hökmranlığını daimi surətdə təmin etməyə çalışacaqdır.
 
-### Iı. beynəlmiləl əlaqə
+### II. beynəlmiləl əlaqə
 
 Avropa mədəniyyəti yer üzünə yayıldıqca millətlər arasında sırf bir mədəni yavuqluq ehtiyacı duyuldu. Bu yavuqluq insanların bir-birindən asılı olduğunu qarşı ehtiyac və qarşı fayda məsələsini doğurdu. Millətlər və dövlətlər bir-biri ilə əlaqələrini qanuni şəklə salmağa çalışdılar.
 
@@ -59,7 +59,7 @@ Təbiidir ki, sağlam bir vücuda malik, ədalətli bir idarəsi, məclisiməbus
 
 Ölkəmizin sərvəti çoxdur. Faydalanmaq istəyən dövlətlər bizə əl uzatsınlar, müahidə yapaq. Bizim də bir çox ehtiyacımız var. Bunları da dəf etmək üçün xaricə müraciət edəcəyik.
 
-### Iıı. elçilər göndərməlidir
+### III. elçilər göndərməlidir
 
 Beynəlmiləl münasibətdə bulunmaq üçün dövlətlər bir-birinə elçilər (səfirlər) göndərirlər. Bu adət qədimdən var idi. Vestfal sülhündən sonra ümumiyyət qazandı. Elçi onu göndərən məmləkətin bütün hakimiyyətini təmsil etdiyi üçün əhəmiyyəti çox böyükdür. Onun üçün elçinin hörmət və hüququ da böyükdür. Onu tutmaq, axtarmaq kimi həqarətamiz şeylər yasaqdır. Çünki elçiyə qarşı bəslənən hisslər elçi təmsil etdiyi dövlətə qarşı sanılır. Elçi göndərmək məmləkətin istiqlaliyyətini göstərir. Doğrudur, nimmüstəqil məmləkətlərin də elçi göndərməsi tarixdə görünmədədir. Məsələ, köhnə Bolqariya Türkiyədən asılı olduğu halda, səfir göndərmək hüququna malik idi. Bu günkü İran, Çin və Siyam dövlətləri elçi göndərirlər. Deməli, elçi göndərmək mədəni və qeyri-mədəni millətlər arasında adətdir.
 
@@ -75,7 +75,7 @@ Azərbaycan hələ bir çox yerlərə elçi və konsul göndərməyib. Halbuki, 
 
 Xaricdə olan təbəələrimizin çoxu dil bilmir və vətənə qayıtmaq üçün izni bilmir nərədən alsın. Onun üçun xırda məmurlar çəngəlinə duşüb, böyük rüşvətlər vermək məcburiyyətində bulunur. Elçilər və konsullar göndərməklə həm vətənimizi tanıdarıq, həm də təbəələrimizin zəhmətlərini azaldarıq. Bundan başqa, bir ticarət məsələsi də var. Konsul təyin olmasa, ticarət genişlənməz. Çünki bazarın övzaini xəbər verən, milli ticarəti himayə edən konsul olur. Konsul olmasa, ticarət kor və başsız olar. Məsəla, İstanbul bazarından xəbərsiz bir çox azərbaycanlılar oraya neft gətirdilər. Qrek tüccarı bunu eşidərək, sindikat yapdılar və Qafqaz neftini almamağa qərar verdilər. Təbiidir ki, böyləliklə, malı qiymətdən saldılar.
 
-### Iv. istanbul səfarəti
+### IV. istanbul səfarəti
 
 Beynəlmiləl hüquq tarixi göstərir ki, bir məmləkət yaşamaq üçün özunü yaşatmalıdır və dışqarıdan təsdiq gözləməməlidir.
 
@@ -205,7 +205,7 @@ Bunlar bunu göstərir ki, iki millət arasında sıxı bir rabitə var. Dostluq
 
 Erməni rəhbərləri bizə əl uzatmalıdırlar, kin-küdurəti buraxıb, doğru yola gəlməlidirlər. Və əmin olmalıdırlar ki, erməni dərd və istəyini avropalılardan tez başa düşərik.
 
-### Ix. gürcüstan və biz
+### IX. gürcüstan və biz
 
 Gürcüstan ilə dostluğumuz ən təbii bir haldır. Şimalda rus qorxusu və cənubda ola biləcək intriqalar gürcülər ilə azərbaycanlıları kip dostluğa məcbur edir. İki müstəqil dövlət üçün də hər işlərinə təcavüz edən qüvvələrə qarşı bir hazırlıq lazımdır. Bu dövlətlər hücum üçün deyil, müdafiə məqsədilə birləşdilər və əqd yapdılar. Bu əqdin sabit qalacağına əminik.
 

@@ -331,7 +331,7 @@ kəndüsin ələmdara yetürdi. Ələmi nigunsar etməkdə ikən Şimri-bədbəx
 ləşkərinə nə’rəurdu ki, ey namərdlər, bir mübarizdən aciz olmaq nədir?
 Ləşkər hər canibdən qülüvv qılub, ol namuradı ortaya alub, nagah Qisvar bin
 Kinanə bir zəxmi-mühlik urub, Hürr dəxi ana bir zəxm urub, ikisi dəxi
-mərkəbdən cüda olub, Hürr nə’rə urdu ki: "Ya İbn Rəsulullah, ədrikni". Həzrətiİmam
+mərkəbdən cüda olub, Hürr nə’rə urdu ki: "Ya İbn Rəsulullah, ədrikni". Həzrəti-İmam
 biixtiyar meydana girüb, Hürrü ol zalimlər arasından alub ləşkərinə
 yetürdi və mərkəbindən enüb, başın dizi üzərinə alub, astini-mübarəkiylə
 rüxsarından xakü xun pak edüb dua qılırkən Hürr anın rayiheyi-canbəxşindən
@@ -548,7 +548,7 @@ Təngnayi-dərdi-zindan, dari-dünya dar olur.
 
 İbn Sə’d ləşkərin iztirabın görüb, təvəhhüm edüb nəzəri-siyasətlə baxdıqda
 səfi-ləşkərdə Übeydullahi-Ziyadın iki məmlükü hazır idi: biri Salim deməklə
-mə’ruf, biri Yəsar deməklə mövsuf. İttifaqlaə ahəngi-meydan etdilər. Həzrətiİmam
+mə’ruf, biri Yəsar deməklə mövsuf. İttifaqlaə ahəngi-meydan etdilər. Həzrəti-İmam
 ləşkərindən Bərirlə Həbib bin Müzahirə qeyrəti-şücaət qalib olub rüxsətimeydan
 tələb etdikdə Həzrəti-İmam rüsxət verməyüb, Əbdullah bin Öməri-Kəlbi
 rikabihümayuninə yüz sürüb icazəti-meydan istədikdə Həzrəti-İmam buyurdu ki,
@@ -1175,7 +1175,7 @@ anın meydanına irsal edüb, Yusif bin Əhcar ol Şahzadənin əlindən şərb�
 təcərrö’ qıldı. Ana mütə’aqib Tariq bin Əbdullah həm ol şərbətdən nəsib aldı.
 Ana mütə’aqib Bədrəki-pəlid gəlüb həm ol sağərdən mütəcərre’ oldu. Axirul-əmr
 şəhzadənin vəhmi-tiği əbvabi-təvəccöhi-ə’dayı məsdud edüb, kəndü ol ləşkəri-bikərana
-həmlə qılub, on iki mübariz dəxi yıxub, Həzrətiİmam xidmətinə
+həmlə qılub, on iki mübariz dəxi yıxub, Həzrəti-İmam xidmətinə
 müraciət qılub, nə’rə urdu ki: "Ey əmmi-büzürgvar, "Əl-’ətəş, əl-’ətəş".
 Həzrəti-İmam buyurdu ki: "Ey nuri-didə, dəmidir ki, zülali-Kövsərdən ruhirəvanın
 sirab olur".

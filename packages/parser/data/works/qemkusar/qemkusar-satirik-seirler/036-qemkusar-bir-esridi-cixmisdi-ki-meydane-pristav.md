@@ -36,7 +36,7 @@ Axşamə kimi müftə yeyib, müftə gəzirdi,
 Hər şəhridə meyxanəbəmeyxanə pristav.
 Hər yerdə qumar olsa İdi, üzv idi orda,
 Saxlardı Özü, bəlkə, qumarxanə pristav,
-Daİm eləytb batıli haqq, haqqı da batiı,
+Daim eləytb batıli haqq, haqqı da batiı,
 Etməzsə, olardı de göriim ta nə pristav?
 Saxlardı bütün oğnınu, qulduria qaçağı,
 Yoldaş idi her çapqına, talanə pristav.

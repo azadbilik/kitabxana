@@ -31,7 +31,7 @@ HacıQara – sövdagər
 
 DərvişMəstəlişah – cadugəri-məşhur
 
-MollaİbrahimXəlil – kimyagər
+Molla İbrahim Xəlil – kimyagər
 
 **Nökər** – Mirzə Fətəlinin evində
 

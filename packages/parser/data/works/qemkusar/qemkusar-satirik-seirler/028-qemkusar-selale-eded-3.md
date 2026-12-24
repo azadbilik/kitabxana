@@ -46,7 +46,7 @@ Heyf, boşdur əlimiz, sən ki gəlibsən hazır,
 Qoyma cahil qala bu milləti, qandır, gctmə!
 
 Sən ki getdin, deməli, vay bizim halimizə,
-Kimdi yazsın o gözəl şeİrləri bir də bizə?
+Kimdi yazsın o gözəl şeirləri bir də bizə?
 Heyf, sed heyf, o gözəl müntəxabata, o sözə,
 Qal bize sadə ibretləri andır, getmə
 

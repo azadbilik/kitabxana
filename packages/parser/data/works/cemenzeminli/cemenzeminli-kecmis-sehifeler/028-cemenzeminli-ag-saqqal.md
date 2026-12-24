@@ -69,13 +69,13 @@ Alıpaşa ağa bu sözləri dedikcə, səsində acı bir məğlubiyyət və kudu
 
 Gülsüm qarı pilləkəndən enib, gedə-gedə belə xəyal edirdi: «yuxum çin oldu: qızı lap alıb, qurtarmışam... ağ saqqal da nə deyəcək ki, o da razı olacaq...»
 
-Qarı dadlı-dadlı xəyallar edə-edə həyətə enmişdi, bir də pilləkənin altından iri göydəli bir it sıçrayıb, qarını basmarladı. Qarı qışqırmağa başladı. It onun paltarlarını didik-didik edib, yerə tökdü. Biçara arvad nə qədər səs-küy saldısa, haraya bir kəs gəlmədi. Axırda naəlac qalıb, bir təhər itdən xilas olub, özünü çörək təndirinə soxdu və dəmir saçı başına çəkdi. It yetirib, arvadın əllərinin dərisini tamam dişləri ilə soyub, tökdü.
+Qarı dadlı-dadlı xəyallar edə-edə həyətə enmişdi, bir də pilləkənin altından iri göydəli bir it sıçrayıb, qarını basmarladı. Qarı qışqırmağa başladı. İt onun paltarlarını didik-didik edib, yerə tökdü. Biçara arvad nə qədər səs-küy saldısa, haraya bir kəs gəlmədi. Axırda naəlac qalıb, bir təhər itdən xilas olub, özünü çörək təndirinə soxdu və dəmir saçı başına çəkdi. İt yetirib, arvadın əllərinin dərisini tamam dişləri ilə soyub, tökdü.
 
 Alıpaşa ağa balkona çıxıb çığırdı:
 
 – Ay uşaq iti bağlıyın!
 
-It bağlandı. Gülsüm qarını qanına bələşmiş təndirdən çıxardılar. Ağa rişxəndanə bir təbəssüm ilə üzünü qarıya döndərib dedi:
+İt bağlandı. Gülsüm qarını qanına bələşmiş təndirdən çıxardılar. Ağa rişxəndanə bir təbəssüm ilə üzünü qarıya döndərib dedi:
 
 – Bacı, qızı verməyə görünür ki, «ağ saqqal» razı deyil imiş.
 

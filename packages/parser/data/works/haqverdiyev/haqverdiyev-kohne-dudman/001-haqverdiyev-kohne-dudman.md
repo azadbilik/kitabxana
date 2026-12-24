@@ -16,7 +16,7 @@ Dörd pərdədə
 ### İştirak edənlər
 
 *Pərvizxan – böyük mülkədar*
-*Mirzəİsmayıl – xanın vəkili*
+*Mirzə İsmayıl – xanın vəkili*
 *Sadıqbəy – xanın yaxın köməkçisi*
 *Rəcəbkəndxuda – kəndxuda*
 *Xanınqızı*

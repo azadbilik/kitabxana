@@ -28,7 +28,7 @@ Təbiət arvadları xəlq edəndə bunlara böyük bir vəzifə verib: insanlar�
 
 Analar böyük vəzifələrini ifa etdikdə heç bir əvəz almaq fikrində olmurlar. Çünki əvəz adi insan arasında, xüsusi işlərdə olar. Analıq isəb xüsusilikdən çox uzaqdır. Analıq o qədər ucadır ki, öz-özlüyündə elə bir müvəffəqiyyətdir ki, ona nail olmağa biz kişilər layiq olmamışıq. Bu imtiyaz təkcə arvadlara verilib.
 
-### Iı. analıq hissi müqəddəsdir
+### II. analıq hissi müqəddəsdir
 
 Qədim yaponlar bir xeyli allahlara etiqad edirdilər. Bu allahların başçılığı arvad əlində idi, adına Amatərasu deyirdilər. Amatərasu Günəş ilahəsidir (...) Dürüst fikir etdikdə bu etiqadda dərin bir fəlsəfə olmağını düşünürük: dünyaya Günəş işıq və istilik bağışlayıb dirilik verən kimi, arvad da insaniyyətə belə xidmətdə bulunur. Amatərasu allahlar cərgəsində olub onlarla əlahiddə bir əlaqədə bulunan kimi arvad da uca vəzifəsi ilə allaha yavıqlaşır. Onun uca məqsədinin əmələ gəlməsinə xidmət edir. Belə olduqda arvadların xilqətində bir müqəddəslik olmağı aşkardır. Bu müqəddəsliyə qədim almanlar da etiqad edirdilər. Bu səbəbdəndir ki, qədim almanlar bir iş başladıqda arvadlarla məsləhət və məşvərətdə bulunurdular (...)
 
@@ -40,7 +40,7 @@ Arvadlarımız yaranışlarının müqəddəsliyinə gözəlcə inanırlar. Hər
 
 Bunlardan savayı ana südündə bir hikmət olmağına camaatımız etiqad eləyir. Analar övladlarına acıqlandıqda deyirlər: “Südüm səni tutsun”, “Südümdə varsa, sənə göstərsin”, “Südüm burnunun deşiklərindən gəlsin”.
 
-### Iıı. arvadlara hörmət etməlidir
+### III. arvadlara hörmət etməlidir
 
 Arvadlar xilqətdə əziz olub böyük bir vəzifəyə malik olduqda, onlara əziyyət etmək günahdır. Arvadı döymək, onu söymək xilqətə çirkin hərəkətlər isnad vermək kimidir. Haqqın dostunu məyus etmək onun özünü incitmək deməkdir. İnsaniyyət nöqteyi-nəzərindən də baxsaq, arvadı döymək insafsız işlərdən biridir. Əsrimiz tərəqqi əsridir, adam döymək zamanı çoxdan keçib gedib. İndi ancaq vəhşi qövmlər arasında mövcuddur. Hərgah mədənilik adı qazanmaq istəyiriksə, belə çirkin hərəkətlərdən gərək əl götürək. Arvada da hörmət etmək hər bir kişiyə vacibdir. Küçədə qabaq-qabağa gəldikdə arvada ehtiram ilə yol verməlidir, tramvayda və ya konkada arvadlar ayaq üstə qalsa, gərək kişilər durub yerlərini onlara versinlər...
 
@@ -48,7 +48,7 @@ Belə-belə adətlər avropalılar və amerikalılar arasında mövcuddur. Məs�
 
 Bu minvalla nəcib kişilər qayıqları arvadlara və uşaqlara verib özləri ölüm şərbətini mərdliklə içdilər (...)
 
-### Iv. arvada ixtiyar verməlidir
+### IV. arvada ixtiyar verməlidir
 
 Arvadlarımızın ixtiyarsız bir parça şey mənziləsində olmadıqlarını qabaqda nağıl eləmişdik. Bu barədə burada müfəssəl danışmağın lüzumu yoxdur. Ancaq bunu deyəcəyəm ki, arvadlara ixtiyar verməməyə, onları ağlı naqis bilib özümüzə qul kimi tabe eləməyə heç bir haqqımız yoxdur. Bunsuz insanın diriliyi bir qəpiyə dəyməz. Arvada ağlı az demək də böyük səhvlərdən biridir. Avropalılar da axır vaxtadək bu məsələ ilə məşğul idilər, hükəma arvadın beynini ölçüb-biçməyə, tərəziyə qoyub çəkməyə vaxtını sərf eləyibdir. Bu minval ilə isbat edirdilər ki, arvadın ağlı kişininkindən azdır. Təcrübə isə əksinə göstərdi. Arvadlardan bir xeyli istedadlı ədiblər, rəssamlar, heykəltəraşlar, professorlar, həkimlər və qeyriləri əmələ gəldikdə “naqislik” məsələsi öz-özünə məhv olub getdi. Bizim təzədən bu barədə danışmağımız boş işlərdən biridir. Yaxşısı budur ki, arvadların üstündən bu töhməti vaxt ikən götürək. Bunlara xüsusi tərbiyə verilsə, bunlar üçün ləyaqətli məktəblər bina olunsa, kişilərə yol göstərməyə qadir olarlar. İndilikdə Qafqazda bir neçə xanımlarımız əmələ gəlib ki, istedad və elmləri sayəsində “naqislik” ləkəsini arvadların adından silib təmizləməkdədirlər. Möhtərəmə Həmidə xanım Cavanşir öz mülkünü dolandırmaqda, abad eləməkdə qeyri-zəmindar bəylərimizdən geri durmur. Bəlkə onlardan artıq karkün olub, istedadda, qabiliyyətdə hamını mütəhəyyir qoyub.
 
@@ -133,7 +133,7 @@ Orada həyati məsələlərə diqqət etməlidir. Köhnə arvadlar üçdör biş
 
 Köhnə arvadlar belə biədəb paltarlar geyirlər ki, tərpənəndə həm döşləri, həm qarnı, həm də topuqları görünür. Bunlar ona qənaət edirlər ki, üzlərini gizlədirlər. Əsil həyalı yerləri isə göz qabağında qalır. Təzə qızlarımız biçin və tikiş öyrənməlidirlər ki, təzə libaslarlaavamlığın abırsızlığından xilas olaq. Təzə məktəblərimiz əl işlərinə və hanaya da diqqət yetirsələr, sənətin arvadlar arasında tərəqqi etməyinə bais olarlar. Sənət arvadlar üçün vacibdir. Əvvəl evi bəzəməkdən ötrü, ikinci, qızların cehizinə. Sənətin ümdə mənfəəti budur ki, arvadları özgələrə möhtac olmaqdan qurtarır. Bir qız çirkin olub ərə getmədikdə özgə çörəyinə möhtac olur. Ata, ana həmişə qızları ilə yaşayıb qalmırlar ki, onları özləri bəsləsin. Sənət belə yazıq və kimsəsiz qızları çətinlikdən xilas edir: öz əli öz başı olur, namusunu da gözləməyə qadir ola bilir.
 
-### Ix. anasız uşaqlar
+### IX. anasız uşaqlar
 
 Uşağa adamlıq şəkli verən tərbiyə olur, yaxşı tərbiyə olmasa, bunlar insana məxsus hərəkətlərini itirib heyvana yavıqlaşırlar. Tarixdə bir xeyli uşaq adı var ki, dağlarda, daşlarda anasız böyüyüb adamlıqlarını bilmərrə məhv ediblər. Məsələn: nağıl eləyirlər ki, 1657-ci ildə Qrudna vilayətində litvalı bir uşağı ayıların əlindən alıblar. Uşaq meşədə bunlarla ömür keçirirmiş. Uşağı gətirirlər Varşava şəhərinə, ad qoyurlar və xaç çəkdirib xristianlığı qəbul etdirirlər. Uşağın sifətindən görünürmüş ki, təqribən onun on iki yaşı var. Başının ağ və uzun tükləri var imiş. Barmaqları uzun imiş. Alnı ortabab, səsi də ayı səsinə oxşayırmış. Uşaq yeriyəndə dördayaqlı heyvan kimi əyilib əlləri ilə də gedirmiş. Bir çox zəhmətdən sonra buna ayaq üstə yerimək öyrədirlər. Uşaq danışa bilmirmiş, ancaq hərdənbir ayı səsinə bənzər bir səs çıxardırmış. Onun üzü və əlləri şırımlarla dolu imiş. Görünür ki, ayılarla cırmaqlaşırmış. Bu anasız uşaq tamam heyvanların dolanışığını götürübmüş. Paltar geymək istəmirmiş. Yediyi ya ot olurmuş, ya çiy ət. Sonralar böyük bir əziyyətlə uşağa bişmiş yeməyi və insan kimi danışmaq öyrədirlər.
 

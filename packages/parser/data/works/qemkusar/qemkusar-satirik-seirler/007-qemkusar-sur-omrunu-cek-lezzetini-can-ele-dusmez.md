@@ -28,7 +28,7 @@ Mövhum ilə məmlüv olan əzhan ələ duşməz.
 Arifləri hər bazmidə təhqir elə yeksər,
 Alimləri hər halidə qtl xarü mükəddər,
 ö z ıneylini, öz rəğbətini cahilə göstər,
-Serveqt oİ, aman, qoyma ki, nadan ələ düşmaz.
+Serveqt ol, aman, qoyma ki, nadan ələ düşmaz.
 
 Ezaz etə, ikram elə her mollanümaye,
 Təqlid elə hər başı sanqlı cühəlayə.

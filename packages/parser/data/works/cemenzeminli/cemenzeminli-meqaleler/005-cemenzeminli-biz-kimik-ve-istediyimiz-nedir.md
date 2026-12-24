@@ -37,13 +37,13 @@ Türk ədəmi-mərkəziyyət firqəsi “Müsavat”ın əsl məqsədi də bunda
 
 Ola bilər ki, öz ixtiyarımız öz əlimizə düşdükdə ədalətsizlik baş versin. Ədalətsizliyi yox etmək üçün Azərbaycan hakimiyyəti gərək xalqın öz istədiyi adamların əlinə keçsin. Ta ki, milli idarə xalqın xahişi ilə olub camaatın hər bir sinfinin ehtiyacını nəzərə alsın. “Musavat” ın ümdə istədiyi budur ki, ümumxalq imtiyazlı siniflərin keyfi-nəşəsinə qurban olmasın. Deməli, biz müsavatçıların bu saat iki fikri var: biri Azərbaycanın xarici işlərinə dairdir, digəri də daxili işlərinə.
 
-### Iı. xarici məsələ
+### II. xarici məsələ
 
 Azərbaycan hakimiyyəti əlimizə düşdükdə vətənimiz müstəqil bir şəkil alır. Üç amil – millət, ölkə və hakimiyyət bir yerdə toplanır.
 
 Azərbaycan istiqlaliyyətini təmin etmək üçün cəmi qüvvət və qüdrətimizi meydana çıxartmalıdır. Bu yolda nə qədər fədakarlıq lazım olsa, göstərməliyik. Bir tərəfdən beynəlmiləl konqreslərdə haqlarımızı bildirməliyik və milli tələblərimizdə israr etməliyik: o biri tərəfdən istiqlaliyyətimizin davamına çalışmalıyıq; məmləkəti müstəqil yaşatmalıyıq. Yəni daxili və xarici işlərimizdə asudə yaşamalıyıq.
 
-### Iıı. daxili məsələlər
+### III. daxili məsələlər
 
 Daxili işlərdə Azərbaycan büsbütün asudə olacaq. Ona heç kəsin qarışmasına imkan verilməyəcək. Ölkəmiz millət vəkilləri yazdığı qanun ilə dolanacaq. Çünki millətin çoxu kənd əhli əkinçidən ibarətdir və kəndçi zəhmətkeş olduğundan qanunlarımız zəhmətkeşlərin tərəfini saxlayacaq.
 
@@ -55,7 +55,7 @@ Bizim “Müsavat”ın istədiyi budur ki, evə girmək və axtarış bilmərr�
 
 Köhnə rus hökuməti etiqad üstə insanları dəstə-dəstə Sibirə göndərirdi. Etiqad gərək azad olsun. “La gərah fi ələddin” ayəsinin hokum bilxassə siyasi etiqadlara tətbiq olunmalıdır. Etiqad azadlığından azərbaycanlılar hüquqlarını itirməzlər. Çünki bizim qanunlar bitərəf olub məmləkətimizdə etiqadların heç birinə təzyiq etməyəcək, kimsənin dininə təriz olunmayacaq. Çünki din insan ilə Allahın əlaqəsinə dair bir şeydir. Din bir müqəddəs yoldur ki, insanın gizli sirlərini, dua və diləklərini Allah hüzuruna aparır. Bu yolu hərə özünə bir növ təsəvvür eliyor. Din bir aləmdir ki, oraya dünya qanunlarının qarışmağı lazımsızdır. Allah ilə insanın arasına girmək insanın azadlığına xətər yetirir. Ona görə Azərbaycanda etiqad və inamlara zor olmayacaq: hər kəs hansı məbədə üz döndərəcək döndərsin. Bizə onun sadiq vətən xadimi olması lazımdır. Köhnə hökumət zamanında xalq bir yerdə toplanıb dərdini danışmaq üçün də gərək izn alaydı. Bizim istədiyimiz budur ki, cəmaət yığıncağı da azad olsun. Xalqın keyfi istədiyi zaman yığıncaq qurub, istər evdə, meydanda və ya küçədə, bağda hər nə məsələsi var müzakirəyə qoya bilər.
 
-### Iv. iqtisadi işlər
+### IV. iqtisadi işlər
 
 Köhnə hökumət bizdən keyfi istədiyi təhər vergi alırdı. Bir vergi bu idi ki, açıq-açığına alırdı. Məsələn, kağız göndərirdi ki, bir bu qədər borcun var ver. Bir vergi də bu idi; örtülü alınırdı, bizim xəbərimiz olmurdu. Məsələn, yapon davasınadək kibritin (ispiçka) qutusu bir qəpik idi. Davadan sonra ikisi üç qəpik oldu. Bunun səbəbi bu idi ki, hökumət kibrit qutusuna yarım qəpik xərc artırdı. Deməli, camaat bir qutu kibrit aldıqda hökumətə yarım qəpik vergi verirdi. Böylə örtülü vergi çox idi. Çox şeyin bahalaşmasının səbəbi burada idi. Və bahalığın ağırlığı da həmişə kasıb və füqəraların üstünə düşürdü. Çünki çox qazanclı, dövlətli ilə yoxsul, kasıb bir qərarda vergi verirdilər.
 
@@ -160,7 +160,7 @@ Dil məsələsinə gəldikdə, əlbəttə Azərbaycan məktəblərində işlən�
 
 Bizim dil (türk dili) dövləti dil olduğundan, əlbəttə, onu bilmək cəmi azərbaycanlılara vacibdir.
 
-### Ix. axırkı sözlərim
+### IX. axırkı sözlərim
 
 Firqəmiz “Müsavat”ın məqsədlərini nəql eyləyib qurtardım. Hər kəs ki, bizim yuxarıda yazılan fikirlərə şərikdir, bizim cərgəyə keçməlidir: yəni “Müsavat” firqəsinə yazılmalıdır. Öylə ki, bizim fikirli adamların sayı artdı, onda biz fikirlərimizi tamamilə əmələ gətirə biləcəyik. Ümidimiz budur ki, bundan məqsədlərimizə çataq.
 

@@ -232,7 +232,7 @@ kərratla görmüşəm ki, Həzrəti-Rəsulullah bu qəsəbə ilə mütəərriz 
 dəndanı mülsəmi-təqbili-ehtiram etdigin!". Hüzzari-məclis anın kəlimatindən
 mütəəssir olub fəğana başladılar. Übeydullahi-bədbəxt qəzəbnak olub ayıtdı: "Ey
 Ərqəm, əgər hörməti-kibəri-sinn olmasaydı, sənə siyasət edərdim". Əlqissə,
-Ərqəmi məclisdən çıxarub buyurdu ki, Həzrətiİmamın başın yenə sayir
+Ərqəmi məclisdən çıxarub buyurdu ki, Həzrəti-İmamın başın yenə sayir
 şühədanun başlarına mülhət edüb cəmiyyətlə şəhrə gətirələr.
 
 Rəvayətdir ki, Ömər Sə’d şühədanın başların alub, bədənlərin buraxub
@@ -462,7 +462,7 @@ Lə’lə rəngü laleyi-siraba tabü maha nur.
 etdim". Şirin azad olduqda Şəhrbanu ana bir xəl’əti-faxir geydirdi ki, xəzaneyiabavü
 əcdaddan ana irslə yetmişdi. Həzrəti-İmam ayıtdı: "Ey şəhzadə, nə vaqe’
 oldu ki, Şirin hüsniiltifatınla sayir cariyələrdən mümtaz oldu?". Şəhrbanu ayıtdı:
-"Ey şəhzadə, sayir cariyələr bənim azadımdı, Şirin sənin azadındır". Həzrətiİmam
+"Ey şəhzadə, sayir cariyələr bənim azadımdı, Şirin sənin azadındır". Həzrəti-İmam
 ana dua qıldı. Və hala Şirin Şəhrbanunun kisvətin pirayələrdən müərra
 görüb, ədna əlbisə ilə mülahizə qılmağın mütəhəmmil olmayub təzərrö’ etdi ki,
 ey məxdumə, bana rüxsət ver ki, bu qəl’əyə girüb, bə’zi pirayələrim verüb, ola
@@ -1131,7 +1131,7 @@ pirahəndə yüz yetmiş zəxmitiğü tir olub, filhal ol bədbəxt əbrəs olub
 dünyadan getdi. Əsvəd bin Hənzələ şəmşirin təsərrüf etdi. Cüzama
 giriftar olub ol illətlə fövt oldu. Malik bin Yəsar cövşənlərin təsərrüf etdi.
 Xiffəti-əql peyda qılub, məsru’ olub küçələrə düşdu. Aqibət tifllər daşıyla həlak
-oldu. "Şəhvahid"də məsturdur ki, Şimri-lə’in bir miqdar əşrəfi Həzrətiİmamın
+oldu. "Şəhvahid"də məsturdur ki, Şimri-lə’in bir miqdar əşrəfi Həzrəti-İmamın
 rüxutindən çıxarub nəhb etmişdi. Bə’zisin hilyə edüb, övladına vermək da’iyəsin
 qıldıqda ol tila mə’dum olub, Şimr ol halətə şəkk gətirüb, zərgəri kəndü hüzurinə
 hazır edüb ol tilanun bə’zisin butəyə qoyduqda təmam mə’dum oldu. Rəvayətdir

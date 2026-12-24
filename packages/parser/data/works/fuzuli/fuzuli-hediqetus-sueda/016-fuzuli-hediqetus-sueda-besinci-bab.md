@@ -861,7 +861,7 @@ buldum və dairei-ələmdən azad oldum.
 ki: "Qutilə Əmirulmu’minin".
 
 Əhli-Kufə siğarü kibar mütəvəccihi-məscid olub və Həsən və Hüseyn ittila’
-bulub cameyi-çak və dideyi-nəmnakla hazır olduqda, gördülər qəndili-mehrabiİmamət
+bulub cameyi-çak və dideyi-nəmnakla hazır olduqda, gördülər qəndili-mehrabi-imamət
 səngi-bidadla şikəst bulmuş və nihali-nəxlistani-vilayət sərsəri-cəfa ilə
 paymal olmuş. Səri-niyaz qədəmi-mübarikinə qoyub fəğanə başladılar. Və
 Həzrəti-Əmir dəmbədəm fərqi-mübarəkindən xunabəyi alub, rüxsari-lətif və

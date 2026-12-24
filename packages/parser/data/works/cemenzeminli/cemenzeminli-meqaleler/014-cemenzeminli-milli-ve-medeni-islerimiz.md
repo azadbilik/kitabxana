@@ -29,7 +29,7 @@ Bu günlərdə bu sətirləri yazana bir qədər keçmiş yazıçılarımıza da
 
 Hərgah milli fikrimizə, milli sözümüzə meydan verilmək istəyiriksə, tezliklə ümumi kitabxana açmalıdır.
 
-### Iı. nəşriyyat cəmiyyəti
+### II. nəşriyyat cəmiyyəti
 
 Xalq üçün asan dildə faydalı kitablar nəşr etmək üçun özgə millətlərdə nəşriyyat cəmiyyətləri var. Bu cəmiyyətlər ucuz qiymətə millətə gözəl kitablar verirlər.
 
@@ -46,7 +46,7 @@ Hansı yolda qənaət olunsa, nəşriyyat üçün gərək qənaət olunmasın. �
 
 Pəs sərmayə üçün çalışmalıyıq və onu əhali əlinə verməliyik.
 
-### Iıı. milli məcmuə
+### III. milli məcmuə
 
 Bizdə heç vədə milli məcmuə təb olunmayıb desək, səhv etmərik. Nə “Fyuzat”, nə “Şəlalə”, nə sonra çıxan məcmuələr milli olmuşdur. “Fyüzat” yolu itirdiyi üçün müaqibləri də onu təqlid etmişlər. Hankı məcmuə çıxmağa başlarsa, Hindistan və Misir camilərinin təsvirini qeyd edərək, ümumislam aləminə aid şeylər yazar.
 
@@ -59,7 +59,7 @@ Yazmalı min şey var. Bizdə yeni-yeni qüvvələr və istedadlı cavanlar çı
 
 Milli məcmuədə əksər səhifələr Azərbaycana həsr olunmalı və sonra bütün aləmi-islama və Avropa mədəniyyətinə. Millətimizin təbii tərbiyə və başqa məsələlərə ehtiyacı var. Amma bu yolda heç bir şey yazılmadı. Yazmalı, yazdırmalı, tərcümə etməli. Yeni şeylər vücudə gətirməlidir. Yeni şey də onda olar ki, əvvəlcə ərəb və fars aləmini təsvir etməkdən daşınıb, türk aləmini və bilxassə Azərbaycanı təsvir edək.
 
-### Iv. köçərlinin əsərləri
+### IV. köçərlinin əsərləri
 
 Hər bir insanın mahiyyəti və məzmunu onun fikri və işi ilə bəlli olan kimi, millətin də bütün istedadı və qabiliyyəti, qüvveyi-fikriyyə və xəyaliyyəsi onun ədəbiyyatında bəyan olunur. Bir milləti öyrənmək üçün onun tarixi ilə bərabər ədəbiyyatını da öyrənirlər. Millətin, mənəvi həyatı geniş bir surətdə xalq ədəbiyyatında inikas eyləyir. Burada şəxsiyyət yox, bütün millət görünür. Yazılı ədəbiyyatsa ayrı-ayrı şəxsiyyətlərin nə dərəcədə xalq ümumiyyətindən ucalmasını göstərir. İstər xalq, istər şəxs ədəbi məhsulları ilə bütün millətin ruhunu və o ruhun incə meyl və hərəkətlərini təsvir eləyir. İşdə bizi özümüzə tanıdan və başqalarına zinətli bir şəkil də təqdim edən ədəbiyyatımız olacaq.
 

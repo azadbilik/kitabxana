@@ -63,7 +63,7 @@ Söhbətimiz davam edir. Bu zaman otağa sifətcə atasına bənzəyən cavan bi
 – ğlum Elçindir,-deyə İsmayıl müəllim onu bizimlə tanış edir.
 
 – Tanıyırıq. Bilirik ki, SSRİ-nin 50 illiyi adına Xarici Dillər
-İnstitutunda oxuyur. Ikursda. Orijinaldan tərcümələr edir. Onun ingilis dilindən tərcümə etdiyi hekayələr "Azərbaycan gəncləri" qəzetində, "Ulduz" jurnalında çap olunub.
+İnstitutunda oxuyur. I kursda. Orijinaldan tərcümələr edir. Onun ingilis dilindən tərcümə etdiyi hekayələr "Azərbaycan gəncləri" qəzetində, "Ulduz" jurnalında çap olunub.
 
 İsmayıl müəllim deyir:
 

@@ -20,7 +20,7 @@ müşərrəf olub, Həzrət anın xüsusunda buyurmuş ki, “Əşbəhtə xulqi 
 Filvaqe’, bu nihayəti-tə’zimdür. Rəvayətdir ki, hicrətin səkkizinci ilində
 HəzrətiRəsul Cə’fəri Mürhil Ğəssani hərbinə irsal etdi və Mutə mənzilində
 küffara mülhəq olub ləşkəri-İslam üç bin mücahid və ləşkəri-Mürhil yüz bin
-müfsid olub qayət kəsrətdə idi. Əmma sipahi-zəfərpənahiİslam kəsrəti-sipahiə’dadan
+müfsid olub qayət kəsrətdə idi. Əmma sipahi-zəfərpənahi-İslam kəsrəti-sipahiə’dadan
 əndişə qılmayub, bünyadi-müqatilə qıldılar. Əsnayi-müqatilədə Zeyd
 bin Haris ələmdari-sipah idi, şəhid olub, Cə’fər kəndü rayəti-nüsrətayəti əlinə
 alub və hücumi-küffar mərkəbin səqət edüb, piyada qalub, fəsəqəyi-füccar fürsət

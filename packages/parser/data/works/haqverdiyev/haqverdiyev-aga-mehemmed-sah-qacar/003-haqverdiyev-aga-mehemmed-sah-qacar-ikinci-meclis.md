@@ -19,7 +19,7 @@ Cəfərquluxan
 
 **Əliquluxan** }onun qardaşları
 
-Hacıİbrahimxan – vəzir
+Hacı İbrahim xan – vəzir
 
 MirzəCəfərxan – eşik ağası
 

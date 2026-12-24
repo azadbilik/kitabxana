@@ -18,7 +18,7 @@ Cahil ola, vəhşi və nadan ola,
 Qəm yemə, sabr et, bu da, yahu, keçər.
 
 Daireyi-əqlü ədəbdən konar
-Əmri müsəiman edə daİm şüar,
+Əmri müsəiman edə daim şüar,
 Olmaya bir kimsədə namusü ar,
 Qəm yemə, tab et, bu da, yahu, keçər.
 

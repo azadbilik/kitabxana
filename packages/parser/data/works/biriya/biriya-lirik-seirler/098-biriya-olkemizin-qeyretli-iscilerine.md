@@ -15,7 +15,7 @@ Seçki zamanıdır, gəlin hümmət edək, əkinçilər.
 Keçmişə bir salıb nəzər ibrət edək, əkinçilər.
 
 Gör necə möhtac olmuşuq qəndə, çaya, qumaşa biz,
-Il boyu həsrətik ətə, qayğanaq ilə aşa biz,
+İl boyu həsrətik ətə, qayğanaq ilə aşa biz,
 İndi qənaət eylərik şor – pendirə, lavaşa biz.
 Gəl danışaq bu barədə, söhbət edək, əkinçilər.
 

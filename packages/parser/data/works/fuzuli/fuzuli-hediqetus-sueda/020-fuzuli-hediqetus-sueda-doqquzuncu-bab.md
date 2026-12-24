@@ -287,7 +287,7 @@ kimsənələrinə tapşurub məsun və məzbut etmişdi. Qeys bin Məşhər ki, 
 məktubi-şərifin Kufə ə’yanına yetürmək qəsdinə iste’calla gedərdi,
 Qadisiyyə mülkünə yetdikdə İttifaqən ol məqamın hifzinə mə’mur olan Həsən
 bin Təmim mə’lum edüb, ol məzlumu dutub Übeydullahi-Ziyada irsal etdikdə
-Übeydullahi-Ziyad ol bigünahı şəhid etdi. Əmma Həzrətiİmam mənazilü mərahil
+Übeydullahi-Ziyad ol bigünahı şəhid etdi. Əmma Həzrəti-İmam mənazilü mərahil
 qət’ edüb gəlirkən Dürud nam mənzilə yetdikdə gördülər bir xeymə qurulmuş və
 bir sərapərdə urulmuş. Həqiqəti-halın sual etdikdə dedilər: "Züheyr bin Qeys
 Nəhai Məkkədən gəlüb mülkinə gedər". Həzrəti-İmam bir xidmətkar irsal edib
@@ -356,7 +356,7 @@ cəvanibdən təmə’i-dövləti-dünyaçün cəm’ olanlar güruh-güruh pər
 meydani-vəfada sabitqədəm olanlar qaldılar. Ol mənzildən dəxi rehlət edüb,
 Bənilmüqatilə gəldikdə bir sərapərdə gördülər ki, qurulmuş. Həqiqətin sual
 etdükdə dedilər: "Əbdüllah bin Hürrindür". Və Həzrəti-İmam İbn Həccacı ki,
-anın qəbiləsindən idi, mütalibətinə irsal etdi. İcabət qılmayub, Həzrətiİmam
+anın qəbiləsindən idi, mütalibətinə irsal etdi. İcabət qılmayub, Həzrəti-İmam
 bizzat anın mənzilinə təşrif buyurub ana təklifi-rəfaqət qıldı. Əbdullah bin Hürr
 ayıtdı: "Ya İmam, Yezidin ləşkəri çoxdur və sənin xidmətində olanlar şərzimeyiqəlil
 olub anlarınla tabi-müqavimətləri yoxdur. Qalib oldur ki, məğlub olalar və
@@ -833,7 +833,7 @@ göndərmişəm, müsahibət içün göndərməmişəm. Bilirəm ki, sən bu əm
 Ömər Sə’d ol namədən mütəəssir olub, ol cəfakari-bədkirdarın atəşi-fəsadı
 Übeydullahın dəmi-sərdindən zəbanə çəküb, müharibə və müqatiləyə yekcəhət
 olub, pərdeyi-mühabavü müvasa aradan götürdü. Rəvayətdir ki, Məhərrəmin
-səkkizinci günündə ləşkəriİslamda asari-tə’əttüş zahir olub ol, çeşmeyi-həyata
+səkkizinci günündə ləşkəri-İslamda asari-tə’əttüş zahir olub ol, çeşmeyi-həyata
 ərz olunduqda ol Həzrət işarət etdi, bir mövze’i həfr etdilər. Bir çeşmeyi-zülal
 çıxub cəmi’i-ləşkər sirab olduqdan sonra yenə pünhan oldu və bu xəbər dəxi
 Übeydullaha irişib, ol zalım təhdidlə Ömər Sə’də e’lam etdi ki: "İstima’ olunur
@@ -911,7 +911,7 @@ müqəddəm kəndüni atəşi-dünyaya yaqdın". Hüseyn ayıtdı: "Kəzəbtə y
 Müslimi-Əvsəcə ayıtdı: "Ya İbn Rəsulullah, icazətin olsa, bir xədəngizəhrəşikafla
 bu məl’una duzəxi göstərmək olur". Hüseyn ayıtdı: "Ya Müslim,
 istəməm ki, bənim ləşkərimdən ibtidayi-hərb ola. Əmma təmaşa qıl ki, bu
-məl’un qəhriİlahiyə necə giriftar olur?" Pəs, ol saliki-rahi-həqiqət yüzün
+məl’un qəhri-İlahiyə necə giriftar olur?" Pəs, ol saliki-rahi-həqiqət yüzün
 dərgahibiniyaza dutub ayıtdı: "Əllahummə cirrəhu ilən-nar", yə’ni "İlahi, bu
 məl’unu silsileyi-üqubətlə atəşi-suzanə çək". Filhal "Də’vətü’lməzlumi
 mustəcabətun" müqtəzasincə ol məl’unun mərkəbi ixtiyarsız anı alub, Həzrəti İmamın

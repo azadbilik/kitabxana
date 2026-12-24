@@ -46,7 +46,7 @@ bir nəfər ilə qərəzi və ya bir dəyintiliyi olsa, dinməz-söyləməz ya
 mərkəzi idarəyə və ya şöbələrə danos versin.
 
 **Şişə qələsindən.** Burada camaat ıki dəstə ohıb, iki cür təlebname
-tərtib veriblər. Bunİann bir dəstəsi şeyxi və o biri dəstəsi üsulidir.
+tərtib veriblər. Bunların bir dəstəsi şeyxi və o biri dəstəsi üsulidir.
 İstədikləri bütün-bütünə bir-birinə zidd mesəlelərdir. Şeyxilər istədiklərine
 üsulilər, üsulilərinkinə şeyxilər bəroks edirlər. Dedikləri
 neço maddədən ibarətdir. Bəzi rəvayətə görə, millət çörəkçi dükanlannın

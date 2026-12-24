@@ -15,11 +15,11 @@ status: DRAFT
 ---
 Keyfiyyəti-şəhadət oldur ki, çün məsafi-Bədrdə sipahi-İslam və ləşkəri-küffar
 müqabilə qıldılar, sipahi-küffar doqquz yüz əlli mübariz və ləşkəri-İslam üç yüz
-mücahid olub və təmamiyi-ləşkəriİslamdə yetmiş mərkəb və altı zireh və səkkiz
+mücahid olub və təmamiyi-ləşkəri-İslamdə yetmiş mərkəb və altı zireh və səkkiz
 şəmşirdən qeyr yoxdi.
 
 İki canibdən səflər mürəttəb olduqda səfi-küffardan üç kimsənə meydana
-çıxdı: biri Ütbə bin Rəbi’ə, biri Şəybə bin Rəbi’ə, biri Vəlid bin Ütbə. Və ləşkəriİslamdan
+çıxdı: biri Ütbə bin Rəbi’ə, biri Şəybə bin Rəbi’ə, biri Vəlid bin Ütbə. Və ləşkəri-İslamdan
 dəxi üç mübarizi-ənsari onlara müqabil oldular. Küffar mübarizləri
 ənsar mücahidlərindən sual etdilər ku: Siz nə tayifədənsiz? Dedilər: “Ənsardan”.
 Nida qıldılar ki: “Ey Məhəmməd, bizim ənsarla ədavətimiz yoxdur, bizə

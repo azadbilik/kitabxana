@@ -922,7 +922,7 @@ Təftiri-şərifin 901 (1495) tarixində müəllifin öz əliylə yazılmış n�
 
 Qanuni Sultan Süleyman dövri alimlərindəndir. İlk İstanbula gəldikdə Seyid Əlizadə müavin olubdur. Tədris ilə məşğul olurmuş. Bu məqsədlə İzniqə təyin ediblər və orada da 942 tarixində vəfat edibdir.
 
-Əsərləri 23 məqalə üzrə mürəttib mühaziratə dair “Calib əssürur” ilə Kəşşaf, Beyzəvi, Təlvih, Hidayə təliqatı və Şərhi-vüqayəyə aiddir. Cəlal Dəvvaninin “İsbatül-vacib” risaləsinə haşiyə yazıb və “Adabiİzdiyyə” yi şərh eyləyibdir.
+Əsərləri 23 məqalə üzrə mürəttib mühaziratə dair “Calib əssürur” ilə Kəşşaf, Beyzəvi, Təlvih, Hidayə təliqatı və Şərhi-vüqayəyə aiddir. Cəlal Dəvvaninin “İsbatül-vacib” risaləsinə haşiyə yazıb və “Adabi-İzdiyyə” yi şərh eyləyibdir.
 
 7. Azəri İbrahim Çələbi
 

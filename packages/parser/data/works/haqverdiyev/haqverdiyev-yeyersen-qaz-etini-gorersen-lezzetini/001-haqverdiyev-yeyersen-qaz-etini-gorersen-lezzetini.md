@@ -29,7 +29,7 @@ HacıMehdi – Osmanlı davasında bir qədər qazanıb, 50 yaşında
 
 **Mirzə Heydər** – cadugər, 40 yaşında
 
-Məşədiİman – sövdəgər, 40 yaşında
+Məşədi İman – sövdəgər, 40 yaşında
 
 **Gülpəri** – qoca arvad, elçi, 50 yaşında
 

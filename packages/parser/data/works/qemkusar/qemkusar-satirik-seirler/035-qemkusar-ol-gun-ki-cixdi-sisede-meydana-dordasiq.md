@@ -21,7 +21,7 @@ Bağlarda, dağda, bərri-biyabanda, küçede,
 Yay, qış, payız, bahar gərək oynana dördaşıq.
 
 Dörd-beş yaşmda köıpə çocuq, yüzyaşar qoca,
-Daİm atırlar alçıya, toxana dördaşıq.
+Daim atırlar alçıya, toxana dördaşıq.
 Sən qanmasan ki, bu oyunun var nə aləmi,
 Ləzzət verir nə növ ilə insana dördaştq.
 

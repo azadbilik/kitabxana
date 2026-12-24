@@ -12,7 +12,7 @@ isDefault: true
 status: PUBLISHED
 ---
 Gəlmək imkanım olardı kuyinə, qoymur rəqib,
-It hürüb fəryad edər hər yerdə görsə bir qərib.
+İt hürüb fəryad edər hər yerdə görsə bir qərib.
 
 Vəslə mayildir könül, ancaq çətin bir işdi bu,
 Süfreyi-vəsli onun dərd əhlinə olmaz nəsib.

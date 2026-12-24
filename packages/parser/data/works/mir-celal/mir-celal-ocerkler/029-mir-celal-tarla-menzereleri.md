@@ -33,7 +33,7 @@ Briqadir Bəndər ətəyi pambıq ilə dolu ikinci bir qızı göstərərək dey
 
 Nazlı da yeddiilliyi qurtarıb. Nazlı da on nəfərlik manqaya başçılıq edir. 12 hektar yeri becərib, hektardan 35 sentner verməyi öhdəsinə almışdır. Nazlı hələ ayın 9-da kolxozda ilk dəfə qələbə raportunu vermişdir. İndi isə o, manqa üzvləri ilə şərtləşərək 15 ton əlavə pambıq vermək əzmindədir. Bacısı Tahirə, manqa üzvləri Məmləkət Əzizova, Atlas Məmmədova və başqaları öz ustalarının bir sözünü iki eləməzlər. İstəməzlər ki, ustaları "yar-yoldaşlardan" geri qala.
 
-Nazlı irigözlü, güİəşqabaq, zirək bir qızdır. Kolxoz sədri fəal işinə görə Nazlıya təşəkkür edəndə o, utandığından pul kimi qızarır, üzünü yana çevirir və deyir:
+Nazlı irigözlü, güləşqabaq, zirək bir qızdır. Kolxoz sədri fəal işinə görə Nazlıya təşəkkür edəndə o, utandığından pul kimi qızarır, üzünü yana çevirir və deyir:
 
 – Borcumuzdur, ay Allahverdi əmi, öz işimiz deyilmi?! Borcumuzdu!..
 

@@ -496,7 +496,7 @@ Nə öc al kimsədən, nə əz, nə əzil,
 Nə qan iç, uf!.. Nə qanlı göz yaşı sil!
 
 -Birinci tamaşaçı*
-Bu, fəqət şaİranə bir xülya!..
+Bu, fəqət şairanə bir xülya!..
 Ruha uyğun sevimli bir rö’ya!..
 
 -İkinci tamaşaçı*
@@ -762,7 +762,7 @@ Satılır burda qızlar azadə,
 Həm təbii bir iş qadar sadə.
 Ana bir yanda titrəyib bəklər."
 Mədəniyyətdə çırpınan vəhşət
-Daha yaldızlı, şaİranə, əvət.
+Daha yaldızlı, şairanə, əvət.
 Burda öz istəgilə cariyələr
 Sana şaqraqca ninnilər söylər.
 Bir qəfəs xoşdur, altın olsun da,

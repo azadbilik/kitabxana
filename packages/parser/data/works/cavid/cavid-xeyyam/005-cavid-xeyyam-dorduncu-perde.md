@@ -131,7 +131,7 @@ Olacaq rəhbərimiz məstü xərab.
 
 Pərdə
 
-### Iı səhnə
+### II səhnə
 
 *Son dərəcə süslü və şairanə bir oda... Ortada ufaq və yuvarlaq masalar və sandalyalar. Ətrafda*
 *nimtaxtalar üzərində səccadələr, balışlar və döşəklər. Masa üzərində şərab dəstiləri, qədəhlər və*
@@ -764,7 +764,7 @@ Cami-Cəm olsun bizə ən son pənah!
 
 Pərdə
 
-### Iıı səhnə
+### III səhnə
 
 *Sevda odasında geyinmiş olaraq taxtın üzərində uyumaqdadır. Aqşam mumlar yaqılmış.*
 *Sabbah Əbu Tahirlə bərabər avçı qiyafətində gəlirlər.*

@@ -191,7 +191,7 @@ Söyləyib atalar bu vəsiyyəti, bu vəsiyyəti.
 
 Həsənxan--
 
-İbrahim xan, yügür bu saətdəİlxını hazır etdir əlbəttə.
+İbrahim xan, yügür bu saətdə ilxını hazır etdir əlbəttə.
 İlxıdan bir at gərək seçəsən,
 Söyləsin aləm afərin, əhsən!
 Görməmiş olsun oylə at insan.

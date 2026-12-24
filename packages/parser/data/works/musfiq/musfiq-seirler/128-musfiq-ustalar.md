@@ -17,6 +17,6 @@ Bir diyarın bayramı.
 Maşın yapan,
 Kağız kəsən,
 Hesab çəkən,
-Ip əyirən,
+İp əyirən,
 Əkin əkən
 Cansız dəmir ustaların bayramı!

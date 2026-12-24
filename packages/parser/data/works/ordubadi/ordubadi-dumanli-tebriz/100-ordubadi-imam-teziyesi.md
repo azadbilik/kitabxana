@@ -133,7 +133,7 @@ Xüsusən general-konsul salonun təntənəsini, xidmət edənlərin təmizliyin
 
 Konsul bu son sözlərini təkrar olaraq Hacı Səməd xana və yanındakı mütərcimlərinə də dedi:
 
-– Mən bir çox ziyalı iranlılarla tanışam. Şərq aristokratiyasının mədəni səviyyəsini çox gözəl bilirəm. Lakin cənab Əbülhəsənbəy bunların heç birisinə bənzəməz, çünki mənim tanış olduğum bir çox iranİılar vardır ki, tərəqqi və mədəniyyəti dinsizlikdə axtarır. Əbülhəsənbəyə gəldikdə, o öz rəftarında, səliqəsində tərəqqi və mədəniyyətin ancaq dini əsaslar üzərində qurulmasına qail olduğunu göstərmişdir. Biz çalışıb, Əbülhəsənbəy kimi adamları İran ziyalı və İran aristokratları üçün nümunə göstərməliyik. Biz xalqa deməliyik ki, tərəqqi və mədəniyyət yalnız dini əsaslar üzərində inkişaf edə bilər.
+– Mən bir çox ziyalı iranlılarla tanışam. Şərq aristokratiyasının mədəni səviyyəsini çox gözəl bilirəm. Lakin cənab Əbülhəsənbəy bunların heç birisinə bənzəməz, çünki mənim tanış olduğum bir çox iranlılar vardır ki, tərəqqi və mədəniyyəti dinsizlikdə axtarır. Əbülhəsənbəyə gəldikdə, o öz rəftarında, səliqəsində tərəqqi və mədəniyyətin ancaq dini əsaslar üzərində qurulmasına qail olduğunu göstərmişdir. Biz çalışıb, Əbülhəsənbəy kimi adamları İran ziyalı və İran aristokratları üçün nümunə göstərməliyik. Biz xalqa deməliyik ki, tərəqqi və mədəniyyət yalnız dini əsaslar üzərində inkişaf edə bilər.
 
 Onlar bu cür söhbətlərlə salonu dolaşdılar, sonra da salonun artırmasında qoyulan dəyirmi mizin yanında düzülmüş kürsülərdə oturdular. Rəşidülmülk də gəlib bunların yanında oturdu. Mizin üzərində hər cürə siqarlar və papiroslar qoyulmuşdu. Hələlik məclisə qəlyan verilməmişdi. Hacı Səməd xan özündən icazə gözlənildiyini hiss edərək:
 

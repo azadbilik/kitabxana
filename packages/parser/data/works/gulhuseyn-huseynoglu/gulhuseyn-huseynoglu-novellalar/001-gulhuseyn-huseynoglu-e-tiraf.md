@@ -78,7 +78,7 @@ O, Füzuli sənətinin ecazkar qüdrəti ilə elə bil hamımızı əfsunlamış
 
 Onu da deyim ki, yeni şagirdimin qəzəli məharətlə oxuması məni lap çaşdırmışdı. Axı o qəzəli mən heç onun kimi oxuya bilmirdim. Bu nədir? Mən ki özümü fənnini yaxşı bilən müəllim hesab edirdim, bəs onda bu nə idi? Bəlkə mən öz üzərimdə daha işləmirəm? Bəlkə ilk müvəffəqiyyətlər başımı gicəlləndirmişdir?! Əgər belə deyilsə, niyə şagird qəzəli məndən yaxşı oxusun?.
 
-İmtahanı necə başa vurduğumu bilmirəm. Evə gələn kimi otağıma qapandım. Füzulinin divanını axtarıb tapdım, mə’lum qəzəli oxumağa başladım. Öz-özümə məəttəl qalmışdım. Heç onunku kimi çıxmırdı. Mənə nə olmuşdur? Düşünürəm... Qəzəlin əruzun həzəc bəhrinin birinci növündə yazıldığını tə’yin edirəm: məfaİlün, məfaİlün, məfaİlün...
+İmtahanı necə başa vurduğumu bilmirəm. Evə gələn kimi otağıma qapandım. Füzulinin divanını axtarıb tapdım, mə’lum qəzəli oxumağa başladım. Öz-özümə məəttəl qalmışdım. Heç onunku kimi çıxmırdı. Mənə nə olmuşdur? Düşünürəm... Qəzəlin əruzun həzəc bəhrinin birinci növündə yazıldığını tə’yin edirəm: məfailün, məfailün, məfailün...
 
 Sonra aramla, həmin ölçüyə uyğun bir ahənglə oxuyuram, yenə nəsə çatışmır. Onun oxumağı hara, mənimki hara?! Lakin inadımdan dönmürəm, misranı misra dalınca təkrar edirəm... Xülasə, başınızı nə ağrıdım, qəzəli ancaq onun kimi oxuya bildiyimə nail olandan sonra paltarlı-paltarlı çarpayıya uzandım. Nə vaxt yuxuya getdiyimi bilmədim.
 

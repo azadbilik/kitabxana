@@ -66,7 +66,7 @@ Aslan bəyi diqqətlə dinləyən Qasım bəy gülümsəyərək:
 
 Bu sözlərdən sonra Aslan bəyin bütün ümidləri qırıldı. O, anladı ki, Qasım bəy öz fəhlələrindən, xüsusilə Arazdan it kimi qorxur. Qasım bəyin dedikləri elə Aslan bəyin özünü də az qorxuya salmamışdı. Bu məsələ ətrafında danışmağı artıq bildiyindən Aslan bəy söhbətin mövzusunu dəyişdi, bir qədər neft ticarətindən danışdıqdan sonra çox pərt halda xudahafizləşib getdi.
 
-### Iı
+### II
 
 Varis atasının tapşırığı ilə ayrı-ayrı buruqları yoxlamaq, neft istehsalı işlərini qaydaya salmaq məqsədi ilə kəndə, mədənlərə gəlmişdi. Vəziyyəti öyrəndikdən sonra şəhərə dönmək istədi. Yolda gedərkən bibisi Humayın bir ay əvvəl ona: “Daha bizi yaddan çıxarmısınız” – deyə etdiyi şikayəti xatırlayaraq, onu görmək üçün yolunu dəyişdi. Bu vaxt qonşu qapıdan çarşaba bürünmüş bir qız çıxdı. Qız Varisi görən kimi üzünü gizlədib, iti addımlarla yeyin-yeyin getdi. Varis qızın təmiz al yanağını, iri qara gözlərini, qara, sıx kirpiklərini görə bilmiş və o saat ona məftun olmuşdu. Heyrətlə: “Bu kimdir? Kənddə belə gözəl qız!” – deyə ayağını saxladı. Qız gözdən itincəyə qədər onun arxasınca baxdıqdan sonra bibisinin yanına gəldi. Humayla görüşdülər. Bibisinin uzun-uzadı şikayətindən Varis qızı tamam unutmuşdu. Birdən onu xatırlayaraq, əhvalatı bibisinə danışdı. Humay gülüb:
 

@@ -50,7 +50,7 @@ YusifSərrac
 *Dərviş*
 *Fərraşbaşı*
 *Tiryəkkeş*
-*Iadam*
+*I adam*
 *II adam*
 *III adam*
 *IV adam*

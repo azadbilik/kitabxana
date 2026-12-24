@@ -147,9 +147,9 @@ Kilsə üçün ianə toplamağa başlayırlar. Bakıda toplanan 200.000 manat ia
 
 hacı Zeynalabdin isə öz bildiyini deyir: «Ya poddannıy Russko imperii».
 
-Iıı Aleksandr vağzaldan keçib meydana enir və karetaya otur. Atlar hərəkətə gəlir. Vağzalda imperatoru duz-çörəklə qarşılayan üç nəfərin (h. Zeynalabdin Tağıyev başda olmaqla) oturduğu kareta imperatorun karetasının ardınca gedirdi.
+III Aleksandr vağzaldan keçib meydana enir və karetaya otur. Atlar hərəkətə gəlir. Vağzalda imperatoru duz-çörəklə qarşılayan üç nəfərin (h. Zeynalabdin Tağıyev başda olmaqla) oturduğu kareta imperatorun karetasının ardınca gedirdi.
 
-Iıı Aleksandrın şəhərdən keçmə mərasiminin şahidi olmuş bakılı dülgər Mütəllib kişi maraqla nəql edirdi: «Padşahın gəlməyinə üç gün qalmış carçılar küçələrə düşüb çar çəkə şəhər əhlinə xəbər verirdilər ki, ə'lahəzrət şəhərimizə varid olacaq.
+III Aleksandrın şəhərdən keçmə mərasiminin şahidi olmuş bakılı dülgər Mütəllib kişi maraqla nəql edirdi: «Padşahın gəlməyinə üç gün qalmış carçılar küçələrə düşüb çar çəkə şəhər əhlinə xəbər verirdilər ki, ə'lahəzrət şəhərimizə varid olacaq.
 
 Vaxt çatanda, camaat səhər tezdən çarın keçəcəyi Balaxanı (Füzuli) küçəsinə, Quba (Füzuli) meydanına və Bazar (Hüsü Hacıyev) küçəsinə gəlir. O vaxt həmin küçələr birmərtəbəli binalarla əhatə olunmuşdu. Vağzaldan ta keçmiş müsəlman qəbiristanına qədər yolboyu küçələrə, meydana xalı-xalçalar döşəmişdilər. O ta|-bu tay alçaq binaların damlarında qara çıraqlar qoymuşdular, hamısı da yanırdı. hər iki tərəfdə səkilərin qırağında əsgərlər durub, tüfəngləri hazır saxlamışdılar. Camaat isə əsgərlərin arxasında — qabaqda ruslar, arxada qeyri-millətlər dayanıb həyəcanla, maraqla çarın gəlməyini gözləyirdilər. Bir də gördük ki, uzaqdan padşahın qızıl-gümüşlə bəzənmiş karetası gəlir. Quba meydanına səmt götürüb; karetanı daldan atlı kazaklar, yanlardan jandarmlar müşayiət edirdilər. Camaat da arxada yeriyirdi. Birdən bir qoca müsəlman kişi, əlində də məş’əl, mühafizə dəstələrinə baxmayıb, karetanın qabağına atıldı, başladı meydan tərəfə qaçmağa. İmperatoru müşayiət edən kazaklar atlarını məhmizləyib, kişini bir anda araya alıb tutdular.
 
