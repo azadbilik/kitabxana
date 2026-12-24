@@ -24,7 +24,7 @@ Vilayət dürlərinin mə’dənidir övliya bürci,
 Əya sultani-ali-himmətü sərdari-adildil
 Ki, sənsən gövhəri-insafü dürri-mə’dələt kani.
 
-Müştərrəf eylədi zati-şərifin xaki-Bağdadi,
+Müşərrəf eylədi zati-şərifin xaki-Bağdadi,
 İmarət qıldı rə’yi-gəncbəxşin mülki-virani.
 
 Səfa tapdı visali-məqdəmindən yenlə can baği,
@@ -94,7 +94,7 @@ Fədayi-cövhəri-cismi-lətifi bəhrivü kani.
 Ki, Cibrili-əmindir xəlvəti-vəhdətdə dərbani.
 
 Nədir dünyavü üqba bi-rizayi-Mürtəza billah,
-Nə ol baqi gərək sidq əhlinə, mültəq, nə bu fani.
+Nə ol baqi gərək sidq əhlinə, mütləq, nə bu fani.
 
 Müdam ol kim, bu dərgahin qamu sadatü xüddamin
 Sərasər cəm’i-xatir qıldın ol cəm’i-pərişani.

@@ -73,7 +73,7 @@ Qəzatək zəmirinə izhar daim,
 Həm əf’ali-mütqən, həm ə’mali-mübrəm.
 
 Qədərtək vüqufinə inşa həmişə
-Həm əşkali-müğlət, həm əsrari-mübhəm.
+Həm əşkali-müğləq, həm əsrari-mübhəm.
 
 Hökumətşiara, vilayətpənaha
 Ki, cahi-hökumət sənədir müsəlləm.
@@ -94,7 +94,7 @@ Zəmin paybusinlə bir qədr bulmuş
 Kim, ol qədrə qadir deyil asiman həm.
 
 Şəha, sənsən ol gövhəri-dürci-hikmət
-Ki, səndəndir əhbəttə hər dərdə bir əm.
+Ki, səndəndir əlbəttə hər dərdə bir əm.
 
 Nə dilriş kim zəxm tək açdı ağzın
 Sənə ərzi-hal etməyə, tapdı mərhəm.

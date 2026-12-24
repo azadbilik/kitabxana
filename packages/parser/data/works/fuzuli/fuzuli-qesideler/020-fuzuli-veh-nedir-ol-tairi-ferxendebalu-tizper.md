@@ -40,7 +40,7 @@ Sayılır pəhlulərinin üstüxani zə’fdən,
 Böylə zə’f ilən ağır yüklər çəkər, eylər hünər.
 
 Yerdə gəzməz vəhştək, amma yürür ondan rəvan,
-Göydə üçmaz teyrtək, amma uçar ondan betər.
+Göydə uçmaz teyrtək, amma uçar ondan betər.
 
 Gər bükülmüşdür qədi, eyb eyləmən, bir pirdir,
 Nuh dövründən verər bir-bir, sual etsən, xəbər.

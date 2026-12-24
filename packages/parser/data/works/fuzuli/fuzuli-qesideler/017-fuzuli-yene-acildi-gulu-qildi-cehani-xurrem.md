@@ -69,7 +69,7 @@ Olmuş onunla bu bünyadi-lətafət möhkəm.
 Ol sərəfraz kim, onun kimi bir fərrüx rüx
 Payeyi-qədrə qədəm basmadı ondan əqdəm.
 
-Ondan aldı əzəmət əmri-vəsarət, guya
+Ondan aldı əzəmət əmri-vəzarət, guya
 Hökm üçün şimdi Süleymanə verildi xatəm.
 
 Ona xətm oldu rəhü rəsmi-hökumət, guya
@@ -90,7 +90,7 @@ Səri-ərbabi-səxa, sərvəri-pakizəşiyəm.
 Gər səbadən xəbəri-ədlin eşitsə, edəməz
 Şəm’ pərvanəyə mütləq diri olduqca sitəm.
 
-Mülk nəzminjə əgər hökmünə olsa vaqif,
+Mülk nəzmində əgər hökmünə olsa vaqif,
 Zülfi-məhbubi həva eyləyə bilməz dərhəm.
 
 E’tidal istəsə ərkani-mizacə ədli,

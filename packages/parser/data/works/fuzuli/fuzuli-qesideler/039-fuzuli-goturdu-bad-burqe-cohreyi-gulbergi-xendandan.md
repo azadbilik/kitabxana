@@ -60,8 +60,8 @@ Bəhari-aləmara sünbülü nəsrinü reyhandan.
 Budur kim, rövzeyi-Darüssəlami eylədi məmnun
 Sərəfrazi-səadətmənd lütfü ədlü ehsandan.
 
-Nizami-mük İbrahim bəg, ol paksiyrət kim,
-Təqazayi-təfəvvür eyləmiş əfradi-insandan.
+Nizami-mülk İbrahim bəg, ol paksiyrət kim,
+Təqazayi-təfəvvüq eyləmiş əfradi-insandan.
 
 Sərəfrazi zəkitəb’i, fələkrə’yü mələksiyrət,
 Münəzzəhdir kəmali-nisbəti əmsalü əqrandan.

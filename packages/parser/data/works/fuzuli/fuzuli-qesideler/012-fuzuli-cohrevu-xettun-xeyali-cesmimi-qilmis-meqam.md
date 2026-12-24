@@ -104,7 +104,7 @@ Qılmasınlar mən’inə əhli-Cəzayir ehtimam.
 Yel buraxdı Hind dəryasinə əzmindən xəbər,
 Titrədi dərya, məhabət Hind sübhin qıldı şam.
 
-Qıldı Qütbül-Mülki təhrikin yerində müntərif.
+Qıldı Qütbül-Mülki təhrikin yerində münhərif.
 Getdi xövfünlə Nizamül-Mülk mülkündən nizam.
 
 Vəhmi-tiğin eylədi əhli-Firəngi zərdrəng,

@@ -16,7 +16,7 @@ Səfheyi-çöhreyi-al üzrə səvadi-xəti-yar,
 Dili-pürxünimin ayinəsinə saldı qübar.
 
 Ey üzarü xətinə ənbərü kafur qulam,
-Dəmdədəm səfheyi-kafurə xətin ənbərbar.
+Dəmbədəm səfheyi-kafurə xətin ənbərbar.
 
 Xəti-səbz ilə füzun oldu lətafət rüxinə,
 Kim görübdür verə ayinəyə rövnəq jəngar?

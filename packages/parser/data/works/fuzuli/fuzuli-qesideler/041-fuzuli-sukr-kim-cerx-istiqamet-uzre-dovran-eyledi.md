@@ -56,7 +56,7 @@ Hər yana qaldırdı rə’yət bir əmiri-namidar,
 Hər yana səf bağladı bir sərvəri-Cəmşidcah,
 
 Dutdu səf-səf yer üzün ləşkər süturi-xət kimi,
-Ol xətin məzmüni istiqlali-hökmi-padişah.
+Ol xətin məzmuni istiqlali-hökmi-padişah.
 
 Etmək olmaz böylə ləşkər cəm’ini tədbir ilə,
 Yarü yavər olmasa tövfiqü tə’yidi-ilah.
@@ -104,7 +104,7 @@ Pir irşadiylə xoşdur hər əməldə ehtimam.
 Büq’ə-büq’ə qıldı teyy mə’mureyi-məhrusəyi
 Aldı feyzi-fəthi-mülk içün duayi-xasü am.
 
-Yetdi ol sərhəddə kim, ağazi-mülki-xəzmdir,
+Yetdi ol sərhəddə kim, ağazi-mülki-xəsmdir,
 Girdi ol meydanə kim, hökm onda olmuşdur təmam.
 
 Gəldi ol mənzildə ruzi-eyd kaxi-payinə,
@@ -114,7 +114,7 @@ Yeddi əxtərdən fələk düzdü onunçün bir qətar
 Kim, çəkər səhrada əsbabi-sipahin sübhü şam.
 
 Hiç şək yox kim, bu nüsrət nüsrəti-islamdır,
-Padişahın mülkünə isbati-isehkamdır.
+Padişahın mülkünə isbati-istehkamdır.
 
 ### 5
 

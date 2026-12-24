@@ -28,7 +28,7 @@ Səhifeyi-çəmənə yazdı xameyi-səbzə,
 Xəti-dəlayili-isbati-İyzədi-cəbbar.
 
 Məzahiri-əsəri-rəhmət etdi hər tərəfi
-Kəmali-qüdrəti-Həq fənzuru üluc-əbsar.
+Kəmali-qüdrəti-Həq fənzuru ülül-əbsar.
 
 Görünsə xəlq rizasi zəmanədən, nə əcəb,
 Zəmanə surəti-iqbalə oldu ayinədar.
@@ -69,13 +69,13 @@ Siyasətində səvabi-mühacirü ənsar.
 Səlah əhlinə helmilə valiyi-müşfiq,
 Fəsad dəf’inə ədlilə hakimi-qəhhar.
 
-Vücüdi-kamilinə padşahi-aləmdən
+Vücudi-kamilinə padşahi-aləmdən
 Sirayət eyləmiş asari-səltənət nə ki var.
 
 Cəhanfüruzi görən ol məhi-təmami bilir
 Ki, afitabi-cahantabdəndir ol ənvar.
 
-Əya buludnəzər afitabi-övci-hünər
+Əya büləndnəzər afitabi-övci-hünər
 Ki, rəsmdir sənə hüsni-xəsailü ətvar,
 
 Kəmali-mə’dələti verdi istiqaməti-mülk,

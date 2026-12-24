@@ -27,7 +27,7 @@ Degil əlaməti-fəsli-rəbi’ qövsi-qüzeh,
 Mükəmməl olmağa əsbabi-eyş bitənqiz,
 Müyəssər olmağa alati-bəzm binöqsan,
 
-Səhabü seyl ilə irsal oldundu gülzarə
+Səhabü seyl ilə irsal olundu gülzarə
 Qamu zəxireyi-bəhrü qamu dəfineyi-kan.
 
 Təmamiyi-bərəkatın zəmin qılıb məbzul,
@@ -40,7 +40,7 @@ Yığıldı nəstərənü susənü gülü lalə,
 Dərildi nərgisü nəsrinü sünbülü reyhan.
 
 Nəfiri-seylə həmavaz olub nəqareyi-rə’d,
-Qılub misari-müqərrər cəvahirin baran,
+Qılub nisari-müqərrər cəvahirin baran,
 
 Çəməndə eylədilər tifli-qönçəyi sünnət,
 Saçıldı gülşənə gül-gül cərahətindən qan.
@@ -64,7 +64,7 @@ Mübarək ola bu surü süruri-bəzmi-huzur
 Kim, oldu cümleyi-xəlqi-cəhanə feyzrəsan.
 
 Nişatü eyşinin övsafi tutdu afaqi,
-Səfafü zövqünün avazəsiylə doldu cəhan.
+Səfavü zövqünün avazəsiylə doldu cəhan.
 
 Sipehr qıldı bu bəzmi-nişatə bəzli-səfa,
 Məlaik oldu bu surü sürurə fatihəxan

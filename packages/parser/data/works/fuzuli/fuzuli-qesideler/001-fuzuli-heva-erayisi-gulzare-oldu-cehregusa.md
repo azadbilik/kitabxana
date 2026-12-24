@@ -267,7 +267,7 @@ Bir iztirabü əzab içrəyəm məni-rüsva
 Kim, ol əzabi məgər iqtizayi-ədl verə
 Əzabi-ruzi-cəza münkirinə ruzi-cəza.
 
-Əgərçi qüssə dutar rüzi şəb giribanım,
+Əgərçi qüssə dutar ruzü şəb giribanım,
 Əlimdən eyləmən ümmid damənini rəha.
 
 Müqimi-hücreyi-şövqəm fəzayi-qürbündən,

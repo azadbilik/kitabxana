@@ -64,7 +64,7 @@ Qətrəyi müddət ilən müttəsili-bəhr qılır,
 Zərrəyi vasili-xurşidi-dirəxşan eylər.
 
 Leyk qayətdə təəccüb qılıram ki, nə üçün
-Məni-məhrümi həmin xəsteyi-hirman eylər.
+Məni-məhrumi həmin xəsteyi-hirman eylər.
 
 Qeyrə ehsani çoxü lütfi yüküş, leyk mənə
 Sitəmi vafirü bidadi firavan eylər.
@@ -120,7 +120,7 @@ Tövsəni-fikrətilən çərxdə cövlan eylər.
 Meyl edər xidmətinə dövləti-tövfiq tapıb
 Kim ki, həqdən tələbi-rütbeyi-irfan eylər.
 
-Sən məqam etmədigin mə’bədə abidərdən
+Sən məqam etmədigin mə’bədə abidlərdən
 Kim ki, mə’vayi-məlayik desə, böhtan eylər.
 
 Salmasa səbhə özün daireyi-məclisinə,

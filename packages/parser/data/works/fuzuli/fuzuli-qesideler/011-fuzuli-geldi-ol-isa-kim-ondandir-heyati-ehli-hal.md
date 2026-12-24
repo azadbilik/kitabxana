@@ -85,13 +85,13 @@ Sərhədi-Hindistan açdın, sənə yüz afərin!
 Rum rüxsarına xeyli ziynət artırdı bu xal.
 
 Gər sənə düşmən müqabil durmadiysə, vəchi var,
-Oldürür xəffaşü sənsən afitabi-bizəval.
+Ol durur xəffaşü sənsən afitabi-bizəval.
 
 Fəth yüz vermiş sənə hər qanda kim əzm eyləsən,
 Hiç kəsdən surətə gəlməz xilafi-imtisal.
 
 Ləşkərin əzm etsə bir saətdə eylər tarimar,
-Hər nə tədbirü təəssül qılsa xəsmin mahü sal.
+Hər nə tədbirü təəmmül qılsa xəsmin mahü sal.
 
 Seyr qılsan himmətin sərfinə doymaz bir nəzər,
 Qılsa ə’da cümlə ömrün sərfi-zəbti-mülki mal.

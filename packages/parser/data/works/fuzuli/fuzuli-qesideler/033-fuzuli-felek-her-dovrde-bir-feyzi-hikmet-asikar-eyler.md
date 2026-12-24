@@ -34,7 +34,7 @@ Mücəlla eyləyib ayineyi-təb’in küdurətdən,
 Qılıb xürrəm, verib lütfi-təbiət laləzar eylər.
 
 Verir hər xəstəyə əlbəttə dövrani-fələk dərman,
-Vəli bir qaç zaman bimari-dərdi intixar eylər.
+Vəli bir qaç zaman bimari-dərdi intizar eylər.
 
 Qılır hər namuradi aqibət məqsudinə vasil,
 Vəli bir neçə müddət zilli-hirman ilə zar eylər.

@@ -152,14 +152,14 @@ Qəni oldur ki, mütləqa nəfsi
 
 ### 20
 
-Gər diiərsən səvab, qılğıl dur
+Gər dilərsən səvab, qılğıl dur
 Güli-ehsanı xari-minnətdən.
 Feyzi-ehsam minnət eylər məhv,
 Saxla ol hasili bu afətdən.
 
 ### 21
 
-Mali-dünyaya meyl qilma kim, ol
+Mali-dünyaya meyl qılma kim, ol
 Qabili-nəqs olan bizaətdir.
 Adəmizadəyə tükənməz mal
 Nəqdi-gəncineyi-qənaətdir.
@@ -194,7 +194,7 @@ Qılmaz, əlbəttə, şükri-Xaliq həm.
 
 ### 26
 
-Ey olan vaqifl-dəqaiqi-din,
+Ey olan vaqifi-dəqaiqi-din,
 Etmə hisni-cəsəddə həbsi-ülum.
 Müstəiddinə olmağıl mane',
 Müstəhəqqini etməgil məhrum.
@@ -208,7 +208,7 @@ Xülqdən xəlqə ola nəf 'i füzun.
 
 ### 28
 
-Gər dilərsoıı inayəti-Həqdən
+Gər dilərsən inayəti-Həqdən
 Şəm'i-islaminə ziyad ola nur,
 Demə bir söz ki, ola qeyri-müfid,
 Tutma bir iş ki, ola qeyri-zərur.
@@ -267,7 +267,7 @@ Tərki-ifrati-ixtilat eylə.
 Gər tutarsan təriqi-əhli-vəfa,
 Peşə et və'dəyə vəfa qılmaq.
 Qərzdir və'də etdigin nəsnə,
-Fərzdir qərzini eda qılmaq.
+Fərzdir qərzini əda qılmaq.
 
 ### 37
 

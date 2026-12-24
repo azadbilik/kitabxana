@@ -21,14 +21,14 @@ Qasidi aməd mühibbani-qədimü'l əhdra,
 
 Bəhri-təcdidi-səfa peyğami-əz əhbab dad.2
 
-Mücəddədən cəvahiri-nükati-şekvəəngizi-inayətməzmun və zəvahiri-lüğati-şikayətamizi-şəfqətməkmunun ədvieyi-ətibba kibi təlxtə'm və rahətfəza və peymaneyi-səhba kimi cigərsuz və dilgüşa ki, əvaniyi-nəzm və nəsrə mövzu' və əyyadi-həddü həsrə mövdu' olunub təriqi-tə'dibi-ərbabi-qəflət və səbili-tənbihi-əshabi-heyrət-dən irsal olunmuş. İsal olunduqda can istiqbali-idraki-dəqaiqinə azim və cinan istehsali əsrari-həqaiqinə cazim olub, mütaliə və müşahidə-dən sonra dideyi-can məfhumundan mənzərəi-canan qılub məşami-cinani mərqumundan istişmami-rayihəyi-canan etdi. Əmma əksəri-hikayəti şikayətnümunə və övfəri-kitabəti kinayətgunə olmağın qəzali-xəyal mərati' və mərabia'i-işarati şərifində həmləi-şahini-şika-yətdən lərzən və tairi-xatir səhari və bərari ibarəti-lətifindən sədməi-üqabi itabdən gürizan olub, lisani-hal və zəbani-məal ilə tərənnüm və təkəllüm etdilər ki:
+Mücəddədən cəvahiri-nükati-şekvəəngizi-inayətməzmun və zəvahiri-lüğati-şikayətamizi-şəfqətməkmunun ədvieyi-ətibba kibi təlxtə'm və rahətfəza və peymaneyi-səhba kimi cigərsuz və dilgüşa ki, əvaniyi-nəzm və nəsrə mövzu' və əyyadi-həddü həsrə mövdu' olunub təriqi-tə'dibi-ərbabi-qəflət və səbili-tənbihi-əshabi-heyrət-dən irsal olunmuş. İsal olunduqda can istiqbali-idraki-dəqaiqinə azim və cinan istehsali əsrari-həqaiqinə cazim olub, mütaliə və müşahidə-dən sonra dideyi-can məfhumundan mənzərəi-canan qılub məşami-cinani mərqumundan istişmami-rayiheyi-canan etdi. Əmma əksəri-hikayəti şikayətnümunə və övfəri-kitabəti kinayətgunə olmağın qəzali-xəyal mərati' və mərabia'i-işarati şərifində həmləi-şahini-şikayətdən lərzan və tairi-xatir səhari və bərari ibarəti-lətifindən sədməi-üqabi itabdən gürizan olub, lisani-hal və zəbani-məal ilə tərənnüm və təkəllüm etdilər ki:
 
 ### Beyt:
 
 Çe bəd kərdim, ya Rəb, əz çe ru rəncidə yar əz ma,
 Çe vaqe şod, çera bər daşt çeşmi-e'ribar əz ma.1
 
-Həmana bir qaç gün insidadi-türüqi-tərəddüd manei-irsal və izbari-təvəddüd inqita'i-sübuli-təsadür və təvarüd qət'i-isali-asari-təfəqqüd olmaqla qübarsudi-sineyi-mir'ati-zəmirinizə rəngi-küdurət yetirib surəti-məhəbbət məhv olmuş və sərsəri-fəsad e'tiqadi-gülşəni-xatiri-münirinizə xələl verüb, rəngi-gülbərgi-məvəddət solmuş.
+Həmana bir qaç gün insidadi-türüqi-tərəddüd manei-irsal və izhari-təvəddüd inqita'i-sübuli-təsadür və təvarüd qət'i-isali-asari-təfəqqüd olmaqla qübarsudi-sineyi-mir'ati-zəmirinizə rəngi-küdurət yetirib surəti-məhəbbət məhv olmuş və sərsəri-fəsad e'tiqadi-gülşəni-xatiri-münirinizə xələl verüb, rəngi-gülbərgi-məvəddət solmuş.
 
 Məkon-məkon ki, nikuməhzəran çenin nəkonənd.2
 

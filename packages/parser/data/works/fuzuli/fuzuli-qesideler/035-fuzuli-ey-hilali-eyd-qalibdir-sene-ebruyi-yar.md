@@ -61,7 +61,7 @@ Vər sən etsəydin qəbuli-minnəti-Nuşirəvan.
 Eyləməzdi hiç kim Büzürcmehrə e’tibar.
 
 Məhzi-şər’ olmuş əfakəllah vücudi-kamilin
-Feyzi-təsvirü hədisü fiqhdən leylü nəhar.
+Feyzi-təfsirü hədisü fiqhdən leylü nəhar.
 
-Səfheyi-mehri-rüxündür mövdiyi-muri-nəbi,
+Səfheyi-mehri-rüxündür mövdiyi-nuri-nəbi,
 Çar təb’i-kamilin mə’vayi-mehri-çariyar.

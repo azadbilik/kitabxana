@@ -94,7 +94,7 @@ Fələkdir öylə məhkumun ki, xurşidi qılır hazir,
 Əgər yarı gecə bəzmində lazim olsa izhari.
 
 Rəvandır öylə fərmanın ki, gər seylabə hökm etsə,
-Xilafi-təb’i-əsfəldən olur ə’layə rəfkari.
+Xilafi-təb’i-əsfəldən olur ə’layə rəftari.
 
 Əgər qılsan inayət vər ihanət ixtiyar etsən,
 Qılır təbdilə qabil lütfü qəhrin murivü mari.

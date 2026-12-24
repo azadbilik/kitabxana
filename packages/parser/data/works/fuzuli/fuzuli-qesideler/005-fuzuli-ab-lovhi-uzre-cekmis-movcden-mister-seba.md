@@ -72,7 +72,7 @@ Qılmaq içün tutiyayi-dideyi-əbhər səba.
 Atəşi-bidad ilə aləm yanar, gər qılmasa
 Ədlini şaye’, gəzib hər dəm yedi kişvər səba.
 
-Olduğiçün düzdtək pünhan girüb güşənlərə
+Olduğiçün düzdtək pünhan girüb gülşənlərə
 Bisəbəb rəxti-gülü nəsrinə qarətgər səba,
 
 Öz günahinə şəfaət istəyib, fəryad edib

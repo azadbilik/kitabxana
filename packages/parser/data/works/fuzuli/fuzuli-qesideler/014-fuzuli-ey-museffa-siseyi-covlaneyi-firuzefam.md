@@ -21,7 +21,7 @@ Dürci-dürri-mə’rifət, me’yari-idraki-təmam.
 Pərdədari-düxtəri-raz, dayeyi-bintül-inəb,
 Məhrəmi-sultani-mey, mətbui-əbnayi-giram
 
-Əl dutub, düşmüşləri bir-bir əyağə duğruzan,
+Əl dutub, düşmüşləri bir-bir əyağə durğuzan,
 Sərf edən varın könüllər açmağa hər sübhü şam.
 
 Nazənin dilbər kimi əhbabə qanlar yudduran,

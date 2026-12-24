@@ -55,7 +55,7 @@ Ol imami-dinü dünya kim, onun düşmənliyi
 Müşrikin dininə vü dünyasına nöqsan olur.
 
 Daş olur aslan, əgər qəhr ilə qılsa bir nəzər,
-Hökm qılsa, düsmənin qəsdinə daş aslan olur.
+Hökm qılsa, düşmənin qəsdinə daş aslan olur.
 
 Zərreyi mehri-rüxündən tapsa pərtöv asiman,
 Asiman üzrə tamam əncüm məhi-taban olur.

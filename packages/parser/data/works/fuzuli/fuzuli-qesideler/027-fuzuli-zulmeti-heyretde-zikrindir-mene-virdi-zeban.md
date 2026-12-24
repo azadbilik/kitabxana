@@ -69,7 +69,7 @@ Tabe’i-fərmani əqli-pirü bəxti-növcəvan.
 Səfvəti-ixlasi ol miqdar kim, qəhr eyləsə,
 Xatiri-bədxahə qəhrindən xütur etməz ziyan.
 
-Ey şükufi-rif’ətin pirayeyi-gülzari-dəhr,
+Ey şükuhi-rif’ətin pirayeyi-gülzari-dəhr,
 Vey nizami-rə’fətin arayişi-mülki-cəhan!
 
 Bimi-qəhrin xanümani-xəsmə bərqi-xanəsuz,

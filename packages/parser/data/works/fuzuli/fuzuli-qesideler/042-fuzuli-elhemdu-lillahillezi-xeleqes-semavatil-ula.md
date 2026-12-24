@@ -49,7 +49,7 @@ Nilufəri-xoşsurətə, gör kim verir abü həva.
 Gər olmasan mədhuştək, baxsan bir əhli-huştək,
 Həqqa ki, bərzənguş tək, təsbihxandır hər giya.
 
-Şah oldu minbər yeksərə, çıxdı kinufə minbərə,
+Şah oldu minbər yeksərə, çıxdı şükufə minbərə,
 Səlvat edər Peyğəmbərə, səllüəla xeyrülvəra.
 
 Səhni-çəməndə ərğəvan, hər bərgini etmiş zəban,

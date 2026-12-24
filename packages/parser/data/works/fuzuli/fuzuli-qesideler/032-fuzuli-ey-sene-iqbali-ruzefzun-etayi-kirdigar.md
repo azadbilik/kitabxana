@@ -22,7 +22,7 @@ Qürbi-dərgahi-xilafət şövqi cazibdir sana,
 Eylər isən nola təğyiri-məkan biixtiyar.
 
 Ədl bir məqbul taətdir ki, qalmaz əcrsiz,
-Adilin əlbəttə qədrin artırır Rərvərdigar.
+Adilin əlbəttə qədrin artırır Pərvərdigar.
 
 Gərçi təhrikin sənin hikmət təqazasiylədir,
 Qanda əzm etsən olur səndən münəvvər ol diyar.

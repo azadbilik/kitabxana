@@ -94,9 +94,9 @@ Xoşdur ol kim, ola hər yan binihayət daği-dil.
 ### 17. Qayabək.
 
 Necə bir batsın bəla peykanı bağrım qanına.
-Necə bir tiksın məm dilbər oxu peykanına.
+Necə bir tiksin məm dilbər oxu peykanına.
 
-### 18. Xurşİd.
+### 18. Xurşid.
 
 Cövr rəsmin yenə ol mahvəş İzhar etdi,
 Dili-nalanımızı dərdə giriftar etdi.
@@ -141,10 +141,10 @@ Xoş olur sinə yadı ilə müdam.
 
 ### 26. Mühyi.
 
-Mühitı-eşqə qəvvas olalı can,
+Mühiti-eşqə qəvvas olalı can,
 Özünü eylədi xak ilə yeksan.
 
-### 27. Xeləf.
+### 27. Xələf.
 
 Gərçi qıldın cana cövri-bihədi,
 Səndən, ey xurşid, yüz döndərmədi.

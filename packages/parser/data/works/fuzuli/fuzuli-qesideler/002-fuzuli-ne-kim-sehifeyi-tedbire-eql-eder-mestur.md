@@ -27,7 +27,7 @@ Olur bürudətə mayil təbayei-məhrur.
 Füsürdə zahid əgər aşiqi-cigərsuzə
 Rəfaqət etsə yüz il zülmətinə düşməz nur.
 
-Saqınma bir arada ixlilat qılmaq ilən,
+Saqınma bir arada ixtilat qılmaq ilən,
 Dutar mizaci-qərənfil təbiəti-kafur.
 
 Xoşam ki, eşq ilə risvayi-xasü aməm mən,

@@ -15,15 +15,15 @@ status: DRAFT
 
 Əgər bu təriqeyi-mərziyyə nəhci-istimrar bulmasaydı və bu adəti-mə'hudə müstəmir olmasaydı, bəqayi-süvəri-növiyyə və əfradi-şəxsiyyə zərurət ehtimalı bulmaz idi. Və silsileyi-nizama istehkam müyəssər olmaz idi.
 
-Bu bahri-niligun min mövc hər saət əyan eylər,
+Bu bəhri-niligun min mövc hər saət əyan eylər,
 Ülul-ebsara bir-bir kəşfi-əsrari-nihan eylər.
 
-Bəşaşət çehreyi-ruzəfzun və əsəri-sürur, əhaliyi izzü e'tibardan xasü əvama bu məzmun vazeh olmuş və vəziü şərif bu surətə ittila' bulmuş ki, iradeyi-qüdrəti-baliğeyi-rəbbani və məşiyyəti-hikməti-kamileyi-sübham müstəd'iyi-istidaməti-rəvaci-şəriət və müstəziyyi-istiqaməti-mülkü millət olub, xəlvətsərayi-fəzilətdə mücəddədən bir şəm'i-füruzan münəvvər etmiş ki, pərtövi-zühurindən ləməati-feyzi-ruhani cəmi'i-afaqa yetmiş.
+Bəşaşət çehreyi-ruzəfzun və əsəri-sürur, əhaliyi izzü e'tibardan xasü əvama bu məzmun vazeh olmuş və vəziü şərif bu surətə ittila' bulmuş ki, iradeyi-qüdrəti-baliğeyi-rəbbani və məşiyyəti-hikməti-kamileyi-sübhani müstəd'iyi-istidaməti-rəvaci-şəriət və müstəziyyi-istiqaməti-mülkü millət olub, xəlvətsərayi-fəzilətdə mücəddədən bir şəm'i-füruzan münəvvər etmiş ki, pərtövi-zühurindən ləməati-feyzi-ruhani cəmi'i-afaqa yetmiş.
 
 Yenə gülzari-cahan xürrəmü xəndan olmuş,
 Bir gül açılmışü afaq gülüstan olmuş.
 
-Mücmələn bu hekayət kinayətdir ondan və bu rəmzü iyma işarətdir ona kim, təkmili-əsbabi-hüsuli-qayəti-izzü iqbal və tətmimi-aləti-vüsuli-dərəceyi-kəmal təriqjla bəzrəti-mexdumi-ələl-itlaq “əlləzi faqəhü külli raən fil-afaqi”, yə'ni əqza-qüzatül-raüslümin ələl-izzü vəl-iqbali vəddin rəfəəl-lahü mədarice iclalihi ə'la şə'nə iqbalihi.1 Divani-inayəti-əzəli və müqimi-ətiyyati-ləmzəyəlidən mövhibeyi-fərzəndi-dilbənd və ətiyyəyi-xələfi-salehi-səadətmənd birlə sərəfraz olmuşlar. Və dəryayi-arizudə bədriqeyi-tövfiq birlə gövhəri-məqsuda dəstrəs bulmuşlar.
+Mücmələn bu hekayət kinayətdir ondan və bu rəmzü iyma işarətdir ona kim, təkmili-əsbabi-hüsuli-qayəti-izzü iqbal və tətmimi-aləti-vüsuli-dərəceyi-kəmal təriqilə həzrəti-mexdumi-ələl-itlaq “əlləzi faqəhü külli raən fil-afaqi”, yə'ni əqza-qüzatül-müslümin ələl-izzü vəl-iqbali vəddin rəfəəl-lahü mədarice iclalihi ə'la şə'nə iqbalihi.1 Divani-inayəti-əzəli və müqimi-ətiyyati-ləmzəyəlidən mövhibeyi-fərzəndi-dilbənd və ətiyyəyi-xələfi-salehi-səadətmənd birlə sərəfraz olmuşlar. Və dəryayi-arizudə bədriqeyi-tövfiq birlə gövhəri-məqsuda dəstrəs bulmuşlar.
 
 ### Nəzmi-tarix
 
@@ -50,7 +50,7 @@ Fərazi-təxti-istiqlali-təmkin,
 Müyəssər did əsbabi-bəqara,
 Bə dəst avərd əsli müddəara.
 
-Füruzan gəst əz dövlət çirağəş,
+Füruzan gəşt əz dövlət çirağəş,
 Zi gülbərgi müəttər şod dimağəş,
 
 Dirəxti-niyyəti-u şod bərumənd,

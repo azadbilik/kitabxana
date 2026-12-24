@@ -72,7 +72,7 @@ Ki, elmidir qamu əşyayə vaqifi-əsrar.
 Ümid var ki, bir şəmmeyi-inayət ilən,
 Mücəddədən verə lütfi təsəlliyi-məni-zar.
 
-Rəayətimi rücü’ edə pak nütfəsinə,
+Rəayətimi rücu’ edə pak nütfəsinə,
 Yeganə Seyyidi-ərşasitanü kuhvüqar.
 
 Məhi-sipehri-səyadət Kəmuneyi-sani
@@ -82,7 +82,7 @@ Büləndmərtəbəi kim, ülüvvi-qədrindən
 Hərimi-dərgəhinə Cəbrəil bulmaz bar.
 
 Əya, büləndnəzər, mahi-afitabəsər
-Ki, rə’yi-pakin iləndir mürüri-dəhrə mədar!
+Ki, rə’yi-pakin iləndir müruri-dəhrə mədar!
 
 Səfayi-məşrəbinə e’timad eyləyübən,
 Bir-iki nüktə bəyan eyliyim məni-əfgar.

@@ -133,7 +133,7 @@ Bərgi-gül gəzdirməz oldu məhmili-badi-səba,
 Həddi yox kim, çəkdirə badi-səbayə bar gül.
 
 Sərsəri-qəhri-cəhansuzindən agah olalı,
-Açmaz oldu busitani-fineyi-əşrar gül.
+Açmaz oldu busitani-fitneyi-əşrar gül.
 
 Xəlvəti-lütfünədir nuri-dili-mö’min çirağ,
 Gülşəni-qəhrinədir daği-dili-küffar gül.

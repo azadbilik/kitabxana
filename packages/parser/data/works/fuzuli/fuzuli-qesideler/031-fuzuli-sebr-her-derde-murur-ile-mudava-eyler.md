@@ -79,7 +79,7 @@ Artırıb surəti-halinə kəmali-mə’ni,
 Surəti mə’ni ilə cümlədən ə’la eylər.
 
 Mücməla həzrəti-paşayi-fələkqədr kimi,
-Aləməfruz qılır, məmləkəttara eylər.
+Aləməfruz qılır, məmləkətara eylər.
 
 Ol zəki-təb’ ki, divani-xilafət hökmün
 Rüb’i-məskunə onun diqqəti icra eylər.

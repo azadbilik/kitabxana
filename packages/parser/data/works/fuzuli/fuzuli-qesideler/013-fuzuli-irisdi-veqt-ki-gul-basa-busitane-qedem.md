@@ -45,7 +45,7 @@ Güli-bəhari-ədalət, nihali-gülşəni-cud,
 Məhi-sipehri-əyalət Əyas paşa kim,
 Əsasi-mülkdür əndişəsilə müstəhkəm.
 
-Bülənqədr cənabi ki, rə’yi-rövşəninə,
+Büləndqədr cənabi ki, rə’yi-rövşəninə,
 Degil dəqayiqi-adabi-səltənət mübhəm.
 
 Müşərrəf eyləməmiş bir onun kimi kamil,
