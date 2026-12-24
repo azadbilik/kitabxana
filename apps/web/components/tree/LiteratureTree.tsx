@@ -100,7 +100,20 @@ export function LiteratureTree({
   const [touch, setTouch] = useState(false);
   const [bough, setBough] = useState<string | null>(null);
   const [threadKey, setThreadKey] = useState<string | null>(null);
+  /** Which side of the leaf its card opens on, so that it stays inside the window */
+  const [side, setSide] = useState<'l' | 'c' | 'r'>('c');
   const svg = useRef<SVGSVGElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
+  /** The picture pans (a phone): the keyboard must be able to reach and move it */
+  const [pans, setPans] = useState(false);
+
+  // On a phone the tree is wider than the screen and pans sideways: start at the trunk
+  useEffect(() => {
+    const el = stage.current;
+    if (!el || el.scrollWidth <= el.clientWidth) return;
+    el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+    setPans(true);
+  }, []);
 
   const marks = useMarks();
   useLoadMarks(signedIn, useMemo(() => {
@@ -193,6 +206,8 @@ export function LiteratureTree({
   const onMove = (e: PointerEvent) => {
     setTouch(e.pointerType !== 'mouse');
     setTip(nearest(e));
+    const at = e.clientX / window.innerWidth;
+    setSide(at < 0.3 ? 'l' : at > 0.7 ? 'r' : 'c');
   };
 
   const dim = thread ? new Set(way) : null;
@@ -288,7 +303,8 @@ export function LiteratureTree({
           </p>
         </header>
 
-        <div className="lt-stage">
+        <div className="lt-stage" ref={stage} {...(pans ? { tabIndex: 0, role: 'group', 'aria-label': t('title') } : {})}>
+         <div className="lt-canvas">
           <svg ref={svg} className={`lt${hovered ? ' lt--over' : ''}`} viewBox={`0 0 ${wood.w} ${wood.h}`}
             role="img" aria-label={t('picture_alt')} data-dim={thread || bough ? '' : undefined}
             onPointerMove={onMove} onPointerDown={onMove}
@@ -307,7 +323,7 @@ export function LiteratureTree({
 
           {hovered && (
             <div className="lt-tip" data-touch={touch || undefined}
-              data-h={hovered.x < wood.w * 0.16 ? 'l' : hovered.x > wood.w * 0.84 ? 'r' : 'c'}
+              data-h={side}
               data-v={hovered.y < wood.h * 0.2 ? 'b' : 'a'}
               style={{ left: `${(hovered.x / wood.w) * 100}%`, top: `${(hovered.y / wood.h) * 100}%` }}>
               <b {...azAttrs(hovered.name)}>{hovered.name}</b>
@@ -330,6 +346,7 @@ export function LiteratureTree({
               )}
             </div>
           )}
+         </div>
         </div>
 
         <figcaption className="lt-legend">
