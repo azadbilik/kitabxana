@@ -3557,7 +3557,7 @@
       ]
     },
     "collections": [],
-    "transcribed": [{"file": "cahansah-heqiqi-seirler.md", "bibid": 39901, "skip": ["Ağzını qönçeyi-xəndan dedilər, gerçəkmiş", "Yarəb, nə nur imiş ki, məni yaxdı narına"], "sections": [{"first": "Yarın qəmində bulmadı bir bisəfa səfa", "collection": "cahansah-heqiqi-seirler-qezeller", "titleAz": "Şeirlər: qəzəllər", "genre": "POEM", "layout": "verse"}, {"first": "Ey mələk mülkündə vəchin afitab", "collection": "cahansah-heqiqi-seirler-rubailer", "titleAz": "Şeirlər: rübailər", "genre": "POEM", "layout": "verse"}]}]
+    "transcribed": [{"file": "cahansah-heqiqi-seirler.md", "bibid": 39901, "skip": ["Ağzını qönçeyi-xəndan dedilər, gerçəkmiş", "Yarəb, nə nur imiş ki, məni yaxdı narına"], "sections": [{"first": "Yarın qəmində bulmadı bir bisəfa səfa", "collection": "cahansah-heqiqi-seirler-qezeller", "titleAz": "Şeirlər: qəzəllər", "genre": "POEM", "layout": "verse"}, {"first": "Ey mələk mülkündə vəchin afitab", "collection": "cahansah-heqiqi-seirler-rubailer", "titleAz": "Şeirlər: rübailər", "genre": "POEM", "layout": "verse"}]}, {"file": "cahansah-heqiqi-farsca-divan.md", "archive": "DivanEMirzaJahanshahHaqiqiFarsiTurki", "sourceKey": "archive-heqiqi-divan-fa", "sections": [{"first": "Başlanğıc {fa}", "collection": "cahansah-heqiqi-farsca-mesnevi", "titleAz": "Farsca məsnəvi", "genre": "POEM", "layout": "verse"}, {"first": "Müstəzad {fa}", "collection": "cahansah-heqiqi-farsca-qezeller", "titleAz": "Farsca müstəzad və qəzəllər", "genre": "POEM", "layout": "verse"}]}]
   },
   {
     "slug": "sadiq-bey-efsar",
