@@ -1,105 +1,137 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useMemo, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useAccount } from '@/components/account/AccountProvider';
 import { accountFetch } from '@/lib/account';
 import { localePath } from '@/lib/i18n';
-import { azAttrs } from '@/lib/script';
-import { BRANCHES, type BranchKey } from '@/lib/canon';
-import { useLoadMarks } from '@/lib/library';
-import { Threads, threadIds, type TreeThread } from './Threads';
+import { azAttrs, scriptAttrs } from '@/lib/script';
+import { useLoadMarks, useMarks } from '@/lib/library';
+import type { LeafOut, TreeLayout } from '@/lib/tree-layout';
 
-export type Leaf =
-  | { kind: 'author'; id: string; slug: string; name: string; years: string; works: number; gap?: string; sort: number }
-  | { kind: 'missing'; name: string; years: string; note?: string; sort: number };
+export interface TreeLeaf extends Omit<LeafOut, 'label'> {
+  /** A name the site does not have yet */
+  missing: boolean;
+  /** Drawn as a pomegranate */
+  fruit: boolean;
+  id?: string;
+  slug?: string;
+  name: string;
+  years: string;
+  works: number;
+  /** What is still missing of the author, or a missing author's key work */
+  note?: string;
+  era: string;
+  /** The bough it is drawn on, and the kind of writing (or line) named with it */
+  bough: string;
+  kind: string;
+  label?: { x: number; y: number; anchor: 'start' | 'end' | 'middle'; text: string };
+}
 
 export interface TreeEra {
   key: string;
   when: string;
   title: string;
   gist: string;
-  /** A parallel line (emigration, the south): in the tree, not in the strip of eras */
-  side: boolean;
-  branches: { key: BranchKey; leaves: Leaf[] }[];
+  authors: number;
+  missing: number;
+  /** Leaves by index into the tree's leaves */
+  branches: { key: string; name: string; leaves: number[] }[];
+}
+
+export interface TreeThreadStop {
+  id: string;
+  kind: 'work' | 'book';
+  href: string;
+  title: string;
+  author: string;
+  authorSlug: string;
+  /** The date as shown: «1536», «XIV əsr», «~1920» */
+  when: string;
+  note?: string;
+}
+
+export interface TreeThread {
+  key: string;
+  title: string;
+  gist: string;
+  stops: TreeThreadStop[];
 }
 
 type Progress = Record<string, { done: number; reading: number }>;
-type Filter = 'all' | 'read' | 'unread' | 'missing';
+type Wood = Omit<TreeLayout, 'leaves' | 'boughs'>;
+type Bough = TreeLayout['boughs'][number] & { name: string };
 
-/** Long branches (the «El şairləri» village poets) open folded */
-const FOLD_AT = 24;
+const RAD = Math.PI / 180;
 
-function Ring({ part }: { part: number }) {
-  // r = 7 → circumference 43.98
-  const c = 43.98;
-  return (
-    <svg className="leaf-ring" viewBox="0 0 18 18" aria-hidden="true">
-      <circle cx="9" cy="9" r="7" className="leaf-ring-track" />
-      {part > 0 && (
-        <circle cx="9" cy="9" r="7" className="leaf-ring-fill"
-          strokeDasharray={`${Math.max(part * c, 2.5)} ${c}`} transform="rotate(-90 9 9)" />
-      )}
-      {part >= 1 && <path d="M5.6 9.2l2.2 2.2 4.6-4.8" className="leaf-ring-check" />}
-    </svg>
-  );
+/** A smooth line through the points, in order (Catmull-Rom, as cubic curves) */
+function through(p: { x: number; y: number }[]) {
+  let d = `M${p[0].x} ${p[0].y}`;
+  for (let i = 0; i < p.length - 1; i++) {
+    const a = p[Math.max(0, i - 1)], b = p[i], c = p[i + 1], e = p[Math.min(p.length - 1, i + 2)];
+    const r = (n: number) => Math.round(n * 10) / 10;
+    d += `C${r(b.x + (c.x - a.x) / 6)} ${r(b.y + (c.y - a.y) / 6)} ${r(c.x - (e.x - b.x) / 6)} ${r(c.y - (e.y - b.y) / 6)} ${c.x} ${c.y}`;
+  }
+  return d;
 }
 
-/**
- * Where "suggest a source" on a missing leaf leads: the contribute form, blank, on the fitting tab.
- * An author the site has, or a «Title» on its own, wants a work; any other missing name an author.
- */
-function offerHref(locale: string, l: Leaf) {
-  const work = l.kind === 'author' || /^«.+»$/.test(l.name);
-  return `${localePath(locale, '/contribute')}?type=${work ? 'work' : 'author'}`;
-}
-
-/** Shown on hover or keyboard focus of a missing leaf (always, small, on touch screens) */
-function Offer({ href, name }: { href: string; name: string }) {
-  const t = useTranslations('tree');
-  return (
-    <Link prefetch={false} href={href} className="leaf-offer" aria-label={t('offer_for', { name })}>
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" /></svg>
-      <span>{t('suggest_btn')}</span>
-    </Link>
-  );
-}
-
-export function LiteratureTree({ eras, threads }: { eras: TreeEra[]; threads: TreeThread[] }) {
+export function LiteratureTree({
+  wood, boughs, kinds, leaves, eras, threads,
+}: {
+  wood: Wood;
+  /** The boughs named on the drawing */
+  boughs: Bough[];
+  kinds: Record<string, string>;
+  leaves: TreeLeaf[];
+  eras: TreeEra[];
+  threads: TreeThread[];
+}) {
   const t = useTranslations('tree');
   const ta = useTranslations('authors');
   const locale = useLocale();
-  const lang = (locale === 'ru' || locale === 'en' ? locale : 'az') as 'az' | 'ru' | 'en';
+  const router = useRouter();
   const { status, requireSignIn } = useAccount();
+  const signedIn = status === 'signed-in';
   const [progress, setProgress] = useState<Progress | null>(null);
-  const [filter, setFilter] = useState<Filter>('all');
-  const [open, setOpen] = useState<Record<string, boolean>>({});
-  // The first thread opens by default; #thread-<key> opens another
-  const [thread, setThread] = useState<string | null>(threads[0]?.key ?? null);
-  useLoadMarks(status === 'signed-in', useMemo(() => threadIds(threads), [threads]));
+  /** The leaf under the pointer, and whether a finger put it there */
+  const [tip, setTip] = useState<number | null>(null);
+  const [touch, setTouch] = useState(false);
+  const [bough, setBough] = useState<string | null>(null);
+  const [threadKey, setThreadKey] = useState<string | null>(null);
+  const svg = useRef<SVGSVGElement>(null);
 
+  const marks = useMarks();
+  useLoadMarks(signedIn, useMemo(() => {
+    const stops = threads.flatMap((th) => th.stops);
+    return {
+      workIds: stops.filter((s) => s.kind === 'work').map((s) => s.id),
+      collectionIds: stops.filter((s) => s.kind === 'book').map((s) => s.id),
+    };
+  }, [threads]));
+  const stopState = (s: TreeThreadStop) => {
+    const st = s.kind === 'work' ? marks.works[s.id]?.status : marks.books[s.id]?.status;
+    return st === 'DONE' ? 'done' : st === 'READING' ? 'reading' : null;
+  };
+
+  // #thread-<key> opens a thread
   useEffect(() => {
     const fromHash = () => {
       const m = window.location.hash.match(/^#thread-(.+)$/);
-      if (m && threads.some((th) => th.key === m[1])) setThread(m[1]);
+      if (m && threads.some((th) => th.key === m[1])) setThreadKey(m[1]);
     };
     fromHash();
     window.addEventListener('hashchange', fromHash);
     return () => window.removeEventListener('hashchange', fromHash);
   }, [threads]);
-
   const pickThread = (key: string | null) => {
-    setThread(key);
+    setThreadKey(key);
     history.replaceState(null, '', key ? `#thread-${key}` : window.location.pathname + window.location.search);
   };
-  const onThread = useMemo(
-    () => new Set(threads.find((th) => th.key === thread)?.stops.map((s) => s.authorSlug) ?? []),
-    [threads, thread],
-  );
 
   useEffect(() => {
-    if (status !== 'signed-in') {
+    if (!signedIn) {
       setProgress(null);
       return;
     }
@@ -108,191 +140,290 @@ export function LiteratureTree({ eras, threads }: { eras: TreeEra[]; threads: Tr
     return () => {
       live = false;
     };
-  }, [status]);
+  }, [signedIn]);
 
-  const me = progress != null;
   // Grouped by hand: Node's and the browser's ICU disagree on az/ru separators, which breaks hydration
-  const fmt = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, lang === 'en' ? ',' : '\u00a0');
+  const fmt = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, locale === 'en' ? ',' : '\u00a0');
+  const readOf = (l: TreeLeaf) => (l.id && progress?.[l.id] ? Math.min(progress[l.id].done, l.works) : 0);
 
-  // Totals for the summary and each era's ring
-  const stats = useMemo(() => {
-    const per: Record<string, { works: number; read: number; authors: number; started: number; missing: number }> = {};
-    const all = { works: 0, read: 0, authors: 0, started: 0, missing: 0 };
-    for (const e of eras) {
-      const s = { works: 0, read: 0, authors: 0, started: 0, missing: 0 };
-      for (const b of e.branches) for (const l of b.leaves) {
-        if (l.kind === 'missing') { s.missing++; continue; }
-        s.works += l.works;
-        s.authors++;
-        const p = progress?.[l.id];
-        if (p) {
-          s.read += Math.min(p.done, l.works);
-          if (p.done + p.reading > 0) s.started++;
-        }
-      }
-      per[e.key] = s;
-      (Object.keys(all) as (keyof typeof all)[]).forEach((k) => (all[k] += s[k]));
+  const totals = useMemo(() => {
+    let authors = 0, works = 0, read = 0;
+    for (const l of leaves) {
+      if (l.missing) continue;
+      authors++;
+      works += l.works;
+      if (l.id && progress?.[l.id]) read += Math.min(progress[l.id].done, l.works);
     }
-    return { per, all };
-  }, [eras, progress]);
+    return { authors, works, read };
+  }, [leaves, progress]);
 
-  const visible = (l: Leaf) => {
-    if (filter === 'all') return true;
-    if (filter === 'missing') return l.kind === 'missing' || !!l.gap || !l.works;
-    if (l.kind === 'missing') return false;
-    const p = progress?.[l.id];
-    const touched = !!p && p.done + p.reading > 0;
-    return filter === 'read' ? touched : !touched;
+  const thread = threads.find((th) => th.key === threadKey) ?? null;
+  const bySlug = useMemo(() => new Map(leaves.flatMap((l, i) => (l.slug ? [[l.slug, i] as const] : []))), [leaves]);
+  /** The thread's way through the tree: its authors' leaves, in the order of its stops */
+  const way = useMemo(() => {
+    const at: number[] = [];
+    for (const s of thread?.stops ?? []) {
+      const i = bySlug.get(s.authorSlug);
+      if (i != null && at[at.length - 1] !== i) at.push(i);
+    }
+    return at;
+  }, [thread, bySlug]);
+
+  /**
+   * Where "suggest a source" for a missing name leads: the contribute form, on the fitting tab.
+   * A «Title» on its own wants a work, any other missing name an author.
+   */
+  const hrefOf = (l: TreeLeaf) => l.missing
+    ? `${localePath(locale, '/contribute')}?type=${/^«.+»$/.test(l.name) ? 'work' : 'author'}`
+    : localePath(locale, `/authors/${l.slug}`);
+
+  // ── the pointer finds the nearest leaf, so a narrow leaf (or a phone's finger) need not hit it exactly ──
+  const nearest = (e: PointerEvent) => {
+    const box = svg.current!.getBoundingClientRect();
+    const k = wood.w / box.width;
+    const x = (e.clientX - box.left) * k, y = (e.clientY - box.top) * k;
+    let best: number | null = null, bestD = Infinity;
+    for (let i = 0; i < leaves.length; i++) {
+      const l = leaves[i];
+      const d = Math.hypot(l.x - x, l.y - y);
+      if (d < bestD && d < Math.max(l.size * 0.8, 14 * k)) { bestD = d; best = i; }
+    }
+    return best;
+  };
+  const onMove = (e: PointerEvent) => {
+    setTouch(e.pointerType !== 'mouse');
+    setTip(nearest(e));
   };
 
-  const filters: Filter[] = me ? ['all', 'read', 'unread', 'missing'] : ['all', 'missing'];
-  const share = (n: number, d: number) => (d ? n / d : 0);
+  const dim = thread ? new Set(way) : null;
+  const off = (l: TreeLeaf, i: number) => (dim ? !dim.has(i) : bough ? l.bough !== bough : false);
+  const arcEnd = (r: number, a: number) => `${(wood.cx + r * Math.cos(a * RAD)).toFixed(1)} ${(wood.cy - r * Math.sin(a * RAD)).toFixed(1)}`;
+
+  // The drawing is rebuilt only when what it shows changes, not on every move of the pointer
+  const drawing = useMemo(() => (
+    <>
+      <g className="lt-rings">
+        {wood.rings.map((r) => {
+          const [x, y] = arcEnd(r.r, wood.span[0] + 6).split(' ');
+          return (
+            <g key={r.year}>
+              <path d={`M${arcEnd(r.r, wood.span[0])}A${r.r} ${r.r} 0 1 1 ${arcEnd(r.r, wood.span[1])}`} />
+              <text x={x} y={y} dy="12" textAnchor="middle">{r.year}</text>
+            </g>
+          );
+        })}
+      </g>
+      <g className="lt-wood">
+        {wood.roots.map((r) => <path key={r.d} d={r.d} strokeWidth={r.w} />)}
+        <path className="lt-trunk" d={wood.trunk} />
+        {wood.twigs.map((tw) => <path key={tw.w} className="lt-twig" d={tw.d} strokeWidth={tw.w} />)}
+        {wood.limbs.map((lm) => <path key={lm.d} className="lt-limb" d={lm.d} strokeWidth={lm.w} pathLength={1} />)}
+      </g>
+      <g className="lt-leaves">
+        {leaves.map((l, i) => {
+          const read = l.id ? progress?.[l.id] : undefined;
+          const state = read?.done ? ' rd' : read?.reading ? ' rg' : '';
+          const cls = `r${l.ring}${state}${off(l, i) ? ' off' : ''}`;
+          return l.fruit ? (
+            <g key={i} className={`nar ${cls}`} transform={`translate(${l.x} ${l.y}) scale(${l.size})`}>
+              <use href="#lt-leaf" className="nar-leaf" transform="translate(.1 -.86) rotate(-38) scale(1.25)" />
+              <use href="#lt-nar" />
+            </g>
+          ) : (
+            <use key={i} href="#lt-leaf"
+              className={`lf t${l.tone}${l.missing ? ' ms' : l.works ? '' : ' em'} ${cls}`}
+              transform={`translate(${l.x} ${l.y}) rotate(${l.rot}) scale(${l.size}) translate(-.5 0)`} />
+          );
+        })}
+      </g>
+      {way.length > 1 && (
+        <g className="lt-way" key={threadKey}>
+          <path d={through(way.map((i) => leaves[i]))} pathLength={1} />
+          {way.map((i) => <circle key={i} cx={leaves[i].x} cy={leaves[i].y} r={leaves[i].fruit ? leaves[i].size + 3.5 : 6} />)}
+        </g>
+      )}
+      <g className="lt-names">
+        {leaves.map((l, i) => l.label && (
+          <text key={i} x={l.label.x} y={l.label.y} textAnchor={l.label.anchor} className={off(l, i) ? 'off' : undefined}>{l.label.text}</text>
+        ))}
+        {/* A thread names its authors who are not named already */}
+        {way.map((i) => !leaves[i].label && (
+          <text key={`w${i}`} x={leaves[i].x + 10} y={leaves[i].y + 4}>{leaves[i].name}</text>
+        ))}
+      </g>
+      <g className="lt-boughs">
+        {boughs.map((b) => {
+          const r = b.r + 13;
+          // Read left to right over the top of the crown, and along the underside below it
+          const under = b.angle < 0 || b.angle > 180;
+          const a0 = b.angle + (under ? -32 : 32), a1 = b.angle + (under ? 32 : -32);
+          return (
+            <g key={b.key} className={bough === b.key ? 'on' : undefined}
+              onPointerEnter={(e) => e.pointerType === 'mouse' && setBough(b.key)}
+              onPointerLeave={(e) => e.pointerType === 'mouse' && setBough(null)}
+              onClick={() => setBough((now) => (now === b.key ? null : b.key))}>
+              <path id={`lt-b-${b.key}`} d={`M${arcEnd(r, a0)}A${r} ${r} 0 0 ${under ? 0 : 1} ${arcEnd(r, a1)}`} />
+              <text dy={under ? 9 : 0}><textPath href={`#lt-b-${b.key}`} startOffset="50%" textAnchor="middle">{b.name}</textPath></text>
+            </g>
+          );
+        })}
+      </g>
+    </>
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  ), [wood, leaves, boughs, progress, threadKey, bough, way]);
+
+  const hovered = tip != null ? leaves[tip] : null;
+  const readIn = (th: TreeThread) => th.stops.filter((s) => stopState(s) === 'done').length;
 
   return (
     <>
-      <header className="tree-hero">
-        <div className="tree-hero-text">
-          <p className="tree-eyebrow">{t('eyebrow')}</p>
+      <figure className="lt-figure">
+        <header className="lt-head">
           <h1>{t('title')}</h1>
-          <p className="tree-lead">{t('lead')}</p>
+          <p className="lt-lead">{t('lead')}</p>
+          <p className="lt-stat" aria-live="polite">
+            {progress
+              ? t('stat_me', { read: fmt(totals.read), works: fmt(totals.works) })
+              : t('stat_site', { authors: fmt(totals.authors), works: fmt(totals.works) })}
+          </p>
+        </header>
+
+        <div className="lt-stage">
+          <svg ref={svg} className={`lt${hovered ? ' lt--over' : ''}`} viewBox={`0 0 ${wood.w} ${wood.h}`}
+            role="img" aria-label={t('picture_alt')} data-dim={thread || bough ? '' : undefined}
+            onPointerMove={onMove} onPointerDown={onMove}
+            onPointerLeave={(e) => e.pointerType === 'mouse' && setTip(null)}
+            onClick={() => { if (!touch && hovered) router.push(hrefOf(hovered)); }}>
+            <defs>
+              <path id="lt-leaf" d="M0 0C.3 -.3 .72 -.24 1 0C.72 .24 .3 .3 0 0Z" />
+              <g id="lt-nar">
+                <path d="M-.3 .86L-.44 1.42L-.16 1.2L0 1.46L.16 1.2L.44 1.42L.3 .86Z" />
+                <ellipse rx="1.02" ry=".98" />
+              </g>
+            </defs>
+            {drawing}
+            {hovered && <circle className="lt-pick" cx={hovered.x} cy={hovered.y} r={hovered.size * (hovered.fruit ? 1.5 : 0.62) + 3} />}
+          </svg>
+
+          {hovered && (
+            <div className="lt-tip" data-touch={touch || undefined}
+              data-h={hovered.x < wood.w * 0.16 ? 'l' : hovered.x > wood.w * 0.84 ? 'r' : 'c'}
+              data-v={hovered.y < wood.h * 0.2 ? 'b' : 'a'}
+              style={{ left: `${(hovered.x / wood.w) * 100}%`, top: `${(hovered.y / wood.h) * 100}%` }}>
+              <b {...azAttrs(hovered.name)}>{hovered.name}</b>
+              <span>{[hovered.years, kinds[hovered.kind]].filter(Boolean).join(' · ')}</span>
+              <span className={hovered.missing || !hovered.works ? 'lt-tip-none' : undefined}>
+                {hovered.missing ? t('legend_missing')
+                  : !hovered.works ? t('no_texts')
+                  : readOf(hovered) ? t('tip_read', { read: fmt(readOf(hovered)), works: fmt(hovered.works) })
+                  : ta('works_count', { count: hovered.works })}
+              </span>
+              {hovered.note && (
+                <span className="lt-tip-note">
+                  {!hovered.missing && <>{t('gap_label')} </>}<bdi {...azAttrs(hovered.note)}>{hovered.note}</bdi>
+                </span>
+              )}
+              {touch && (
+                <Link prefetch={false} href={hrefOf(hovered)} className="lt-tip-go">
+                  {hovered.missing ? t('suggest_btn') : t('open_author')}
+                </Link>
+              )}
+            </div>
+          )}
         </div>
 
-        <aside className="tree-me" aria-live="polite">
-          {me ? (
-            <>
-              <div className="tree-me-figure">
-                <Ring part={share(stats.all.read, stats.all.works)} />
-                <div>
-                  <b>{fmt(stats.all.read)}</b>
-                  <span>{t('works_read', { total: fmt(stats.all.works) })}</span>
-                </div>
-              </div>
-              <p className="tree-me-line">
-                {t('authors_started', { n: fmt(stats.all.started), total: fmt(stats.all.authors) })}
-              </p>
-            </>
-          ) : (
-            <>
-              <p className="tree-me-title">{t('guest_title')}</p>
-              <p className="tree-me-line">{t('guest_text')}</p>
-              {status === 'guest' && (
-                <button type="button" className="btn btn-primary btn-lg tree-me-btn" onClick={() => requireSignIn()}>
-                  {t('sign_in')}
+        <figcaption className="lt-legend">
+          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf" transform="scale(18)" /></svg>{t('legend_leaf')}</span>
+          <span><svg viewBox="-9 -9 18 22" aria-hidden="true"><use href="#lt-nar" className="nar" transform="scale(7.5)" /></svg>{t('legend_fruit')}</span>
+          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf ms" transform="scale(18)" /></svg>{t('legend_missing')}</span>
+          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf rd" transform="scale(18)" /></svg>
+            {status === 'guest'
+              ? <button type="button" className="lt-signin" onClick={() => requireSignIn()}>{t('legend_read_guest')}</button>
+              : t('legend_read')}
+          </span>
+        </figcaption>
+      </figure>
+
+      {threads.length > 0 && (
+        <section className="lt-threads" aria-labelledby="lt-threads-title">
+          <h2 id="lt-threads-title">{t('threads_title')}</h2>
+          <p className="lt-threads-lead">{t('threads_lead')}</p>
+          <div className="lt-thread-picks" role="group" aria-labelledby="lt-threads-title">
+            {threads.map((th) => {
+              const on = th.key === threadKey, n = signedIn ? readIn(th) : 0;
+              return (
+                <button key={th.key} type="button" className={on ? 'pill active' : 'pill'} aria-pressed={on}
+                  onClick={() => pickThread(on ? null : th.key)}>
+                  {th.title}
+                  {n > 0 && <span className="lt-thread-n">{n === th.stops.length ? '✓' : `${n}/${th.stops.length}`}</span>}
                 </button>
-              )}
-            </>
-          )}
-        </aside>
-      </header>
-
-      {/* The rings: one band per era, sized by what the site holds, filled by what this reader has read */}
-      <nav className="tree-rings" aria-label={t('eras_label')}>
-        {eras.filter((e) => !e.side).map((e) => {
-          const s = stats.per[e.key];
-          const fill = me ? share(s.read, s.works) : share(s.authors, s.authors + s.missing);
-          return (
-            <a key={e.key} href={`#${e.key}`} className="tree-ring" style={{ flexGrow: Math.max(1, Math.log2(s.works + s.missing * 20 + 2)) }}>
-              <span className="tree-ring-bar"><i style={{ transform: `scaleX(${Math.round(fill * 100) / 100})` }} /></span>
-              <span className="tree-ring-when">{e.when.replace(' — ', '–')}</span>
-            </a>
-          );
-        })}
-      </nav>
-      <p className="tree-rings-note">{me ? t('rings_me') : t('rings_guest')}</p>
-
-      {threads.length > 0 && <Threads threads={threads} active={thread} onSelect={pickThread} signedIn={status === 'signed-in'} />}
-
-      <div className="tree-filters" role="group" aria-label={t('filter_label')}>
-        {filters.map((f) => (
-          <button key={f} type="button" className={filter === f ? 'pill active' : 'pill'} aria-pressed={filter === f} onClick={() => setFilter(f)}>
-            {t(`filter_${f}`)}
-          </button>
-        ))}
-        <span className="tree-legend">
-          <span><i className="lg lg-site" />{t('legend_site')}</span>
-          <span><i className="lg lg-missing" />{t('legend_missing')}</span>
-        </span>
-      </div>
-
-      <ol className="tree">
-        {eras.map((e) => {
-          const s = stats.per[e.key];
-          const branches = e.branches
-            .map((b) => ({ ...b, shown: b.leaves.filter(visible) }))
-            .filter((b) => b.shown.length);
-          return (
-            <li key={e.key} id={e.key} className="tree-era">
-              <div className="tree-era-when">{e.when}</div>
-              <div className="tree-era-body">
-                <h2>{e.title}</h2>
-                <p className="tree-era-gist">{e.gist}</p>
-                <p className="tree-era-count">
-                  {me
-                    ? t('era_me', { read: fmt(s.read), works: fmt(s.works) })
-                    : t('era_site', { authors: fmt(s.authors), works: fmt(s.works) })}
-                  {s.missing > 0 && <> · <span className="tree-era-missing">{t('era_missing', { n: s.missing })}</span></>}
-                </p>
-                {branches.length === 0 && <p className="tree-empty">{t('empty')}</p>}
-                {branches.map((b) => {
-                  const id = `${e.key}:${b.key}`;
-                  const folded = b.shown.length > FOLD_AT && !open[id];
-                  const leaves = folded ? b.shown.slice(0, FOLD_AT) : b.shown;
+              );
+            })}
+          </div>
+          {thread && (
+            <div className="lt-thread" id={`thread-${thread.key}`}>
+              <p className="lt-thread-gist">{thread.gist}</p>
+              <ol>
+                {thread.stops.map((s) => {
+                  const st = stopState(s);
                   return (
-                    <section key={b.key} className="tree-branch">
-                      <h3>{BRANCHES[b.key][lang]}</h3>
-                      <ul className="tree-leaves">
-                        {leaves.map((l) => l.kind === 'author' ? (
-                          <li key={l.id} className={`leaf${l.gap ? ' leaf--gap' : ''}${l.works ? '' : ' leaf--empty'}${onThread.has(l.slug) ? ' leaf--thread' : ''}`}>
-                            <Link prefetch={false} href={localePath(locale, `/authors/${l.slug}`)} className="leaf-link">
-                              {l.works ? <Ring part={share(Math.min(progress?.[l.id]?.done ?? 0, l.works), l.works)} /> : <span className="leaf-ghost" aria-hidden="true" />}
-                              <span className="leaf-name">{l.name}</span>
-                              {onThread.has(l.slug) && <span className="sr-only">{t('leaf_on_thread')}</span>}
-                              {l.years && <span className="leaf-years" {...azAttrs(l.years)}>{l.years}</span>}
-                              <span className="leaf-count">
-                                {!l.works ? t('no_texts') : me && progress?.[l.id]?.done ? `${fmt(Math.min(progress[l.id].done, l.works))}/${fmt(l.works)}` : (
-                                  // Seen as a number, heard with its unit («111 əsər»)
-                                  <>
-                                    <span aria-hidden="true">{fmt(l.works)}</span>
-                                    <span className="sr-only">{ta('works_count', { count: l.works })}</span>
-                                  </>
-                                )}
-                              </span>
-                            </Link>
-                            {l.gap && <p className="leaf-gap"><span>{t('gap_label')}</span> <bdi {...azAttrs(l.gap)}>{l.gap}</bdi></p>}
-                            {(l.gap || !l.works) && <Offer href={offerHref(locale, l)} name={l.name} />}
-                          </li>
-                        ) : (
-                          <li key={l.name} className="leaf leaf--missing">
-                            <span className="leaf-link">
-                              <span className="leaf-ghost" aria-hidden="true" />
-                              <span className="leaf-name">{l.name}</span>
-                              {l.years && <span className="leaf-years" {...azAttrs(l.years)}>{l.years}</span>}
-                            </span>
-                            {l.note && <p className="leaf-gap" {...azAttrs(l.note)}>{l.note}</p>}
-                            <span className="sr-only">{t('legend_missing')}</span>
-                            <Offer href={offerHref(locale, l)} name={l.name} />
-                          </li>
-                        ))}
-                      </ul>
-                      {b.shown.length > FOLD_AT && (
-                        <button type="button" className="tree-more" aria-expanded={!folded} onClick={() => setOpen((o) => ({ ...o, [id]: !o[id] }))}>
-                          {folded ? t('more', { n: b.shown.length - FOLD_AT }) : t('less')}
-                        </button>
-                      )}
-                    </section>
+                    <li key={s.id} className={st ? `lt-stop--${st}` : undefined}>
+                      <span className="lt-stop-when">{s.when}</span>
+                      <span className="lt-stop-body">
+                        <Link prefetch={false} href={localePath(locale, s.href)} {...scriptAttrs(s.title)}>{s.title}</Link>
+                        <span className="lt-stop-author">{s.author}</span>
+                        {st && <span className="sr-only">{t(st === 'done' ? 'stop_done' : 'stop_reading')}</span>}
+                        {s.note && <span className="lt-stop-note">{s.note}</span>}
+                      </span>
+                    </li>
                   );
                 })}
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+              </ol>
+            </div>
+          )}
+        </section>
+      )}
 
-      <section className="tree-suggest">
-        <h2>{t('suggest_title')}</h2>
-        <p>{t('suggest_text')}</p>
-        <Link prefetch={false} href={localePath(locale, '/contribute')} className="btn btn-primary btn-lg">{t('suggest_btn')}</Link>
+      <section className="lt-index" aria-labelledby="lt-index-title">
+        <h2 id="lt-index-title">{t('eras_title')}</h2>
+        {eras.map((e) => (
+          <details key={e.key} id={e.key}>
+            <summary>
+              <span className="lt-era-when">{e.when}</span>
+              <span className="lt-era-title">{e.title}</span>
+              <span className="lt-era-n">{fmt(e.authors)}</span>
+            </summary>
+            <p className="lt-era-gist">
+              {e.gist}
+              {e.missing > 0 && <> <span className="lt-era-missing">{t('era_missing', { n: e.missing })}</span></>}
+            </p>
+            {e.branches.map((b) => (
+              <div key={b.key} className="lt-branch">
+                <h3>{b.name}</h3>
+                <ul>
+                  {b.leaves.map((i) => {
+                    const l = leaves[i];
+                    return (
+                      <li key={i}>
+                        {l.missing
+                          ? <span className="lt-missing" {...azAttrs(l.name)}>{l.name}<span className="sr-only"> ({t('legend_missing')})</span></span>
+                          : <Link prefetch={false} href={hrefOf(l)} className={readOf(l) ? 'lt-read' : undefined}>{l.name}</Link>}
+                        {l.years && <span className="lt-years" {...azAttrs(l.years)}> {l.years}</span>}
+                        {l.note && <span className="lt-note"> ({!l.missing && <>{t('gap_label')} </>}<bdi {...azAttrs(l.note)}>{l.note}</bdi>)</span>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </details>
+        ))}
       </section>
+
+      <p className="lt-foot">
+        {t('footnote')}{' '}
+        <Link prefetch={false} href={localePath(locale, '/contribute')}>{t('suggest_btn')}</Link>
+      </p>
     </>
   );
 }

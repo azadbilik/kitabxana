@@ -2,11 +2,14 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { pageMetadata } from '@/lib/seo';
 import { api } from '@/lib/api';
-import { BRANCH_ORDER, ERAS, GAPS, MISSING, floruit, placeAuthor, type TreeAuthor } from '@/lib/canon';
+import {
+  BOUGH_ORDER, BRANCH_ORDER, BRANCHES, ERAS, FRUITS, GAPS, MISSING, boughName, boughOf, drawnYear, floruit, placeAuthor,
+  type BoughKey, type TreeAuthor,
+} from '@/lib/canon';
 import { THREADS } from '@/lib/threads';
+import { layoutTree } from '@/lib/tree-layout';
 import { PageMessages } from '@/components/i18n/PageMessages';
-import { LiteratureTree, type TreeEra, type Leaf } from '@/components/tree/LiteratureTree';
-import type { TreeThread } from '@/components/tree/Threads';
+import { LiteratureTree, type TreeEra, type TreeLeaf, type TreeThread } from '@/components/tree/LiteratureTree';
 import '@/styles/tree.css';
 
 export const revalidate = 600;
@@ -53,7 +56,6 @@ function sortYear(years: string | undefined): number {
 export default async function TreePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const l = lang(locale);
-  const t = await getTranslations({ locale, namespace: 'tree' });
   const authors = await api.getAuthorTree();
   const stops = THREADS.flatMap((th) => th.stops);
   const brief = await api.getBrief(
@@ -61,35 +63,51 @@ export default async function TreePage({ params }: { params: Promise<{ locale: s
     stops.flatMap((s) => (s.book ? [s.book] : [])),
   ).catch(() => ({ works: [], books: [] }));
 
-  const buckets = new Map<string, Map<string, Leaf[]>>();
-  const put = (era: string, branch: string, leaf: Leaf) => {
-    if (!buckets.has(era)) buckets.set(era, new Map());
-    const b = buckets.get(era)!;
-    if (!b.has(branch)) b.set(branch, []);
-    b.get(branch)!.push(leaf);
-  };
-
+  // Every leaf of the tree: the site's authors, then the names it lacks
+  type Draft = Omit<TreeLeaf, 'x' | 'y' | 'rot' | 'size' | 'tone' | 'ring' | 'label'> & { key: string; year: number; sort: number; branch: string };
+  const drafts: Draft[] = [];
   for (const a of authors) {
     const { era, branch } = placeAuthor(a);
-    const name = (l === 'ru' && a.nameRu) || (l === 'en' && a.nameEn) || a.nameAz;
-    put(era, branch, {
-      kind: 'author', id: a.id, slug: a.slug, name, years: lifeYears(a, l), works: a.works,
-      gap: GAPS[a.slug], sort: floruit(a) ?? 9999,
+    const year = floruit(a);
+    drafts.push({
+      key: a.slug, id: a.id, slug: a.slug, missing: false, fruit: a.slug in FRUITS,
+      name: (l === 'ru' && a.nameRu) || (l === 'en' && a.nameEn) || a.nameAz,
+      years: lifeYears(a, l), works: a.works, note: GAPS[a.slug],
+      era, branch, ...boughOf(era, branch),
+      year: drawnYear(era, branch, year, a.slug), sort: year ?? 9999,
     });
   }
   for (const m of MISSING) {
-    put(m.era, m.branch, { kind: 'missing', name: m.name, years: m.years ?? '', note: m.note, sort: sortYear(m.years) + 35 });
+    const sort = sortYear(m.years) + 35;
+    drafts.push({
+      key: `m:${m.name}`, missing: true, fruit: false, name: m.name, years: m.years ?? '', works: 0, note: m.note,
+      era: m.era, branch: m.branch, ...boughOf(m.era, m.branch),
+      year: drawnYear(m.era, m.branch, sort > 9000 ? null : sort, m.name), sort,
+    });
   }
 
-  const eras: TreeEra[] = ERAS.filter((e) => buckets.has(e.key)).map((e) => {
-    const b = buckets.get(e.key)!;
-    return {
-      key: e.key, when: e.when, title: e.title[l], gist: e.gist[l], side: e.until == null && e.key !== 'independence',
-      branches: BRANCH_ORDER.filter((k) => b.has(k)).map((k) => ({
-        key: k,
-        leaves: b.get(k)!.sort((x, y) => x.sort - y.sort || x.name.localeCompare(y.name, 'az')),
-      })),
-    };
+  const drawing = layoutTree(
+    drafts.map((d) => ({ key: d.key, bough: d.bough, year: d.year, works: d.works, fruit: d.fruit, label: d.slug ? FRUITS[d.slug]?.[l] : undefined })),
+    BOUGH_ORDER,
+  );
+  const leaves: TreeLeaf[] = drafts.map(({ key, year, sort, branch, ...d }, i) => {
+    const { label, ...at } = drawing.leaves[i];
+    return { ...d, ...at, label: label && { ...label, text: FRUITS[d.slug!][l] } };
+  });
+
+  // The same leaves as a list, era by era
+  const eras: TreeEra[] = ERAS.flatMap((e) => {
+    const mine = drafts.map((d, i) => ({ d, i })).filter((x) => x.d.era === e.key);
+    if (!mine.length) return [];
+    return [{
+      key: e.key, when: e.when, title: e.title[l], gist: e.gist[l],
+      authors: mine.filter((x) => !x.d.missing).length,
+      missing: mine.filter((x) => x.d.missing).length,
+      branches: BRANCH_ORDER.flatMap((k) => {
+        const of = mine.filter((x) => x.d.branch === k).sort((x, y) => x.d.sort - y.d.sort || x.d.name.localeCompare(y.d.name, 'az'));
+        return of.length ? [{ key: k, name: BRANCHES[k][l], leaves: of.map((x) => x.i) }] : [];
+      }),
+    }];
   });
 
   // A thread keeps the stops the site publishes, and is shown with three or more
@@ -110,19 +128,25 @@ export default async function TreePage({ params }: { params: Promise<{ locale: s
         title: (l === 'ru' && item.titleRu) || (l === 'en' && item.titleEn) || item.titleAz,
         author: a ? (l === 'ru' && a.nameRu) || (l === 'en' && a.nameEn) || a.nameAz : '',
         authorSlug: a?.slug ?? '',
-        year: s.year,
         when: whenLabel(s, l),
         note: s.note?.[l],
       }];
     }),
   })).filter((th) => th.stops.length >= 3);
 
+  const { leaves: _, boughs, ...wood } = drawing;
   return (
     <div className="container page-content tree-page">
       <PageMessages of="tree">
-        <LiteratureTree eras={eras} threads={threads} />
+        <LiteratureTree
+          wood={wood}
+          boughs={boughs.filter((b) => b.n >= 10).map((b) => ({ ...b, name: boughName(b.key as BoughKey)[l] }))}
+          kinds={Object.fromEntries([...BRANCH_ORDER, 'emigration' as const, 'south' as const].map((k) => [k, boughName(k)[l]]))}
+          leaves={leaves}
+          eras={eras}
+          threads={threads}
+        />
       </PageMessages>
-      <p className="tree-foot">{t('footnote')}</p>
     </div>
   );
 }

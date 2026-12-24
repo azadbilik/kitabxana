@@ -504,3 +504,101 @@ export function placeAuthor(a: TreeAuthor): { era: EraKey; branch: BranchKey } {
   }
   return { era, branch };
 }
+
+// ── the drawing ─────────────────────────────────────────────────────────────
+
+/** A bough of the drawn tree: a kind of writing, or one of the two lines that run beside the eras */
+export type BoughKey = BranchKey | 'emigration' | 'south';
+
+/** Boughs from the crown's left to its right: the spoken word, the old languages, verse, prose, abroad */
+export const BOUGH_ORDER: BoughKey[] = [
+  'elsairleri', 'asiq', 'folk', 'arabic', 'persian', 'masnavi', 'poetry', 'satire', 'prose', 'south', 'emigration',
+];
+
+/** Branches too small for a bough of their own grow on a neighbour's */
+const GRAFT: Partial<Record<BranchKey, BoughKey>> = { monuments: 'folk', chronicles: 'prose', children: 'prose', russian: 'prose' };
+
+/** The bough a leaf is drawn on, and the kind of writing named beside it */
+export function boughOf(era: EraKey, branch: BranchKey): { bough: BoughKey; kind: BoughKey } {
+  if (era === 'emigration' || era === 'south') return { bough: era, kind: era };
+  return { bough: GRAFT[branch] ?? branch, kind: branch };
+}
+
+/** Bough names as written on the drawing, where the branch's own name is too long for it */
+const BOUGH_SHORT: Partial<Record<BoughKey, L>> = {
+  elsairleri: { az: 'El şairləri', ru: 'Народные поэты', en: 'Village poets' },
+  masnavi: { az: 'Məsnəvi', ru: 'Месневи', en: 'Masnavi' },
+  emigration: { az: 'Mühacirət', ru: 'Эмиграция', en: 'Emigration' },
+  south: { az: 'Cənub', ru: 'Юг', en: 'The South' },
+};
+export const boughName = (b: BoughKey): L => BOUGH_SHORT[b] ?? BRANCHES[b as BranchKey];
+
+/**
+ * The tree's pomegranates: authors drawn as fruit and named on the picture. An editorial choice of
+ * the names a reader looks for first, like the rest of this file; the name is the one set beside
+ * the fruit.
+ */
+export const FRUITS: Record<string, L> = {
+  xalq: { az: 'Xalq ədəbiyyatı', ru: 'Фольклор', en: 'Folklore' },
+  qatran: { az: 'Qətran', ru: 'Гатран', en: 'Qatran' },
+  mahsati: { az: 'Məhsəti', ru: 'Мехсети', en: 'Mahsati' },
+  xaqani: { az: 'Xaqani', ru: 'Хагани', en: 'Khaqani' },
+  nizami: { az: 'Nizami', ru: 'Низами', en: 'Nizami' },
+  ovhadi: { az: 'Əvhədi', ru: 'Авхади', en: 'Awhadi' },
+  'izzeddin-hasanoglu': { az: 'Həsənoğlu', ru: 'Гасаноглы', en: 'Hasanoghlu' },
+  burhaneddin: { az: 'Qazi Bürhanəddin', ru: 'Кади Бурханеддин', en: 'Qazi Burhaneddin' },
+  nasimi: { az: 'Nəsimi', ru: 'Насими', en: 'Nasimi' },
+  xetai: { az: 'Xətai', ru: 'Хатаи', en: 'Khatai' },
+  fuzuli: { az: 'Füzuli', ru: 'Физули', en: 'Fuzuli' },
+  qurbani: { az: 'Qurbani', ru: 'Гурбани', en: 'Qurbani' },
+  saib: { az: 'Saib', ru: 'Саиб', en: 'Saib' },
+  vidadi: { az: 'Vidadi', ru: 'Видади', en: 'Vidadi' },
+  vaqif: { az: 'Vaqif', ru: 'Вагиф', en: 'Vagif' },
+  zakir: { az: 'Zakir', ru: 'Закир', en: 'Zakir' },
+  bakixanov: { az: 'Bakıxanov', ru: 'Бакиханов', en: 'Bakikhanov' },
+  axundzade: { az: 'Axundzadə', ru: 'Ахундзаде', en: 'Akhundzade' },
+  natavan: { az: 'Natəvan', ru: 'Натаван', en: 'Natavan' },
+  'seyid-ezim': { az: 'Seyid Əzim', ru: 'Сеид Азим', en: 'Seyid Azim' },
+  elesger: { az: 'Aşıq Ələsgər', ru: 'Ашуг Алескер', en: 'Ashiq Alasgar' },
+  sabir: { az: 'Sabir', ru: 'Сабир', en: 'Sabir' },
+  memmedquluzade: { az: 'Mirzə Cəlil', ru: 'Мирза Джалил', en: 'Mirza Jalil' },
+  hadi: { az: 'Hadi', ru: 'Хади', en: 'Hadi' },
+  saiq: { az: 'Şaiq', ru: 'Шаиг', en: 'Shaiq' },
+  cavid: { az: 'Cavid', ru: 'Джавид', en: 'Javid' },
+  hacibeyov: { az: 'Hacıbəyov', ru: 'Гаджибеков', en: 'Hajibeyov' },
+  cavad: { az: 'Əhməd Cavad', ru: 'Ахмед Джавад', en: 'Ahmad Javad' },
+  vahid: { az: 'Vahid', ru: 'Вахид', en: 'Vahid' },
+  cabbarli: { az: 'Cabbarlı', ru: 'Джаббарлы', en: 'Jabbarli' },
+  ordubadi: { az: 'Ordubadi', ru: 'Ордубади', en: 'Ordubadi' },
+  sehriyar: { az: 'Şəhriyar', ru: 'Шахрияр', en: 'Shahriyar' },
+  vurgun: { az: 'Vurğun', ru: 'Вургун', en: 'Vurgun' },
+  musfiq: { az: 'Müşfiq', ru: 'Мушфиг', en: 'Mushfiq' },
+  'mir-celal': { az: 'Mir Cəlal', ru: 'Мир Джалал', en: 'Mir Jalal' },
+  'resul-rza': { az: 'Rəsul Rza', ru: 'Расул Рза', en: 'Rasul Rza' },
+  'bextiyar-vahabzade': { az: 'Vahabzadə', ru: 'Вагабзаде', en: 'Vahabzade' },
+  'memmed-araz': { az: 'Məmməd Araz', ru: 'Мамед Араз', en: 'Mammad Araz' },
+  anar: { az: 'Anar', ru: 'Анар', en: 'Anar' },
+  elcin: { az: 'Elçin', ru: 'Эльчин', en: 'Elchin' },
+  'ramiz-rovsen': { az: 'Ramiz Rövşən', ru: 'Рамиз Ровшан', en: 'Ramiz Rovshan' },
+};
+
+function seed(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return (h >>> 0) / 4294967296;
+}
+
+/**
+ * The year a leaf is drawn at. It is the given year where that falls inside the leaf's era; a leaf
+ * placed in an era by hand, or with no year, sits somewhere inside the era (the same place every
+ * time). The undated «El şairləri» are spread over the two and a half centuries the anthology covers.
+ */
+export function drawnYear(era: EraKey, branch: BranchKey, year: number | null, key: string): number {
+  if (year == null && branch === 'elsairleri') return 1620 + seed(key) * 270;
+  if (era === 'emigration' || era === 'south') return Math.min(2015, Math.max(1900, year ?? 1930 + seed(key) * 50));
+  const at = ERAS.findIndex((e) => e.key === era);
+  const from = ERAS.slice(0, at).reverse().find((e) => e.until != null)?.until ?? 600;
+  const until = ERAS[at].until ?? 2026;
+  if (year != null && year >= from && year < until) return year;
+  return from + (0.15 + 0.7 * seed(key)) * (until - from);
+}
