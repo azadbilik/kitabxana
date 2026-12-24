@@ -823,21 +823,37 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
   }
 
   /**
-   * Published counts for the homepage catalog: works by form and genre, authors by type. A book
-   * that is one work in parts (Collection.isWhole) counts once, as the works list it links to shows it
+   * Published counts for the homepage catalog: works by form and genre, authors by type. Each
+   * count is the total of the works list its tile opens (books=whole): what readers can see
+   * (VISIBLE_WORK), and a book that is one work in parts (Collection.isWhole) once, under the form
+   * and genre of its first part (the rule of wholeBooks in whole-books.ts)
    */
   async catalog() {
     const pub = { status: 'PUBLISHED' as const };
     const [counts, authors] = await Promise.all([
       // One row per form, one per genre and the total; GROUPING() says which kind a row is
       this.prisma.$queryRaw<{ form: string | null; genre: string | null; byForm: boolean; byGenre: boolean; n: number }[]>`
-        SELECT w.form::text AS form, w.genre::text AS genre,
-               GROUPING(w.form) = 0 AS "byForm", GROUPING(w.genre) = 0 AS "byGenre",
-               (COUNT(*) FILTER (WHERE c."isWhole" IS NOT TRUE) + COUNT(DISTINCT c.id) FILTER (WHERE c."isWhole"))::int AS n
-        FROM "Work" w
-        LEFT JOIN "Collection" c ON c.id = w."collectionId"
-        WHERE w.status = 'PUBLISHED'
-        GROUP BY GROUPING SETS ((w.form), (w.genre), ())`,
+        WITH visible AS (
+          SELECT w.id, w.form, w.genre, w."order", w."collectionId", c."isWhole" IS TRUE AS whole
+          FROM "Work" w
+          JOIN "Author" a ON a.id = w."authorId"
+          LEFT JOIN "Collection" c ON c.id = w."collectionId"
+          WHERE w.status = 'PUBLISHED' AND a.status = 'PUBLISHED'
+        ),
+        counted AS (
+          SELECT form, genre FROM visible WHERE NOT whole
+          UNION ALL
+          SELECT form, genre FROM (
+            SELECT DISTINCT ON ("collectionId") form, genre
+            FROM visible
+            WHERE whole
+            ORDER BY "collectionId", "order" ASC NULLS LAST, id COLLATE "C" ASC
+          ) first_parts
+        )
+        SELECT form::text AS form, genre::text AS genre,
+               GROUPING(form) = 0 AS "byForm", GROUPING(genre) = 0 AS "byGenre", COUNT(*)::int AS n
+        FROM counted
+        GROUP BY GROUPING SETS ((form), (genre), ())`,
       // Only authors with published works: empty duplicate records don't count
       this.prisma.author.findMany({
         where: { ...pub, works: { some: pub } },
