@@ -8,6 +8,7 @@ import { OfflineReading } from '@/components/layout/OfflineReading';
 import { A11yBoot } from '@/components/a11y/A11yBoot';
 import { PageChange } from '@/components/a11y/PageChange';
 import { AccountProvider } from '@/components/account/AccountProvider';
+import { NavProgress } from '@/components/layout/NavProgress';
 import { COMMON_MESSAGES, pickMessages } from '@/lib/client-messages';
 import { api } from '@/lib/api';
 
@@ -42,6 +43,7 @@ export default async function LocaleLayout({
     <NextIntlClientProvider messages={messages} locale={locale}>
       <AccountProvider providers={providers}>
         <SkipLink label={t('skip')} />
+        <NavProgress />
         <Header />
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer />

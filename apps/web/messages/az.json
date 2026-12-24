@@ -705,12 +705,14 @@
     "threads_lead": "Bir mövzunun, bir söhbətin və ya bir adın əsrdən əsrə keçdiyi əsərlər. Xətti seçin: ağacda onun yolu çəkiləcək.",
     "stop_done": "oxunub",
     "stop_reading": "oxunur",
-    "eras_title": "Dövrlər üzrə",
+    "eras_title": "Dövrlər",
     "era_missing": "{n, plural, other {# müəllif və ya mətn hələ yoxdur.}}",
     "footnote": "Saytda olan müəlliflər ağaca avtomatik yerləşdirilir; olmayanların siyahısı və narlar redaksiya seçimidir. İlk dövrlərin tarixləri təxminidir. Kimsə çatışmır?",
     "find": "Müəllifi ağacda tapın",
     "found": "{n, plural, =0 {Belə müəllif yoxdur} other {# müəllif tapıldı}}",
-    "era_authors": "{n} müəllif"
+    "era_authors": "{n} müəllif",
+    "eras_lead": "Dövrü seçin: ağacda onun halqası işıqlanacaq, müəllifləri isə burada açılacaq.",
+    "opening": "Açılır…"
   },
   "labels": {
     "lang": {

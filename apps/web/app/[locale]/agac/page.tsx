@@ -101,6 +101,7 @@ export default async function TreePage({ params }: { params: Promise<{ locale: s
     if (!mine.length) return [];
     return [{
       key: e.key, when: e.when, title: e.title[l], gist: e.gist[l],
+      ring: e.until != null || e.key === 'independence' ? ERAS.filter((x) => x.until != null || x.key === 'independence').indexOf(e) : undefined,
       authors: mine.filter((x) => !x.d.missing).length,
       missing: mine.filter((x) => x.d.missing).length,
       branches: BRANCH_ORDER.flatMap((k) => {
@@ -109,6 +110,9 @@ export default async function TreePage({ params }: { params: Promise<{ locale: s
       }),
     }];
   });
+
+  // The two lines that run beside the eras come after them
+  eras.sort((a, b) => Number(a.ring == null) - Number(b.ring == null));
 
   // A thread keeps the stops the site publishes, and is shown with three or more
   const works = new Map(brief.works.map((w) => [w.slug, w]));

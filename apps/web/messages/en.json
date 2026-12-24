@@ -705,12 +705,14 @@
     "threads_lead": "Works in which one subject, one conversation or one name passes from century to century. Pick a thread and its way is drawn through the tree.",
     "stop_done": "read",
     "stop_reading": "reading",
-    "eras_title": "By era",
+    "eras_title": "Eras",
     "era_missing": "{n, plural, one {# author or text is still missing.} other {# authors or texts are still missing.}}",
     "footnote": "Authors on the site are placed on the tree automatically; the missing names and the pomegranates are an editorial choice. Dates for the early eras are approximate. Someone missing?",
     "find": "Find an author on the tree",
     "found": "{n, plural, =0 {No such author} one {# author found} other {# authors found}}",
-    "era_authors": "{n, plural, one {# author} other {# authors}}"
+    "era_authors": "{n, plural, one {# author} other {# authors}}",
+    "eras_lead": "Pick an era: its ring lights up on the tree and its authors open here.",
+    "opening": "Opening…"
   },
   "labels": {
     "lang": {

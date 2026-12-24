@@ -37,7 +37,9 @@
 /* Wide screens: the title sits in the empty corner beside the crown, and the whole tree fits the window */
 @media (min-width: 1100px) {
   .lt-head { position: absolute; z-index: 1; top: 0; left: 0; width: 24%; min-width: 17rem; padding-top: 2.5rem; }
-  .lt-stage { max-width: max(52rem, calc((100vh - 7.5rem) * 1.29)); margin-inline: auto; }
+  /* …with the strip of eras under it */
+  .lt-stage { max-width: max(50rem, calc((100vh - 11.5rem) * 1.29)); margin-inline: auto; }
+  .lt-legend { flex-direction: column; align-items: flex-start; }
 }
 
 .lt-canvas { position: relative; }
@@ -46,6 +48,10 @@
 
 .lt-rings path { fill: none; stroke: var(--control); stroke-width: 1; stroke-dasharray: 0.5 6; stroke-linecap: round; opacity: 0.55; }
 .lt-rings text { font: 500 10.5px var(--font-ui); fill: var(--muted); font-variant-numeric: tabular-nums; }
+/* The picked era: its ring tinted from edge to edge, its two years in the accent */
+.lt-band { fill: var(--tint); animation: lt-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.lt-rings .on path { stroke: var(--pomeg); opacity: 0.9; }
+.lt-rings .on text { fill: var(--pomeg); font-weight: 700; }
 
 .lt-wood path { fill: none; stroke: var(--wood); stroke-linecap: round; }
 .lt-wood .lt-trunk { fill: var(--wood); stroke: none; }
@@ -120,7 +126,7 @@
 @keyframes lt-draw { from { stroke-dashoffset: 1; } }
 @keyframes lt-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .lt-limb, .lt-twig, .lt-leaves > *, .lt-names, .lt-boughs, .lt-way path { animation: none; }
+  .lt-limb, .lt-twig, .lt-leaves > *, .lt-names, .lt-boughs, .lt-way path, .lt-band { animation: none; }
 }
 
 /* ── the name under the pointer ──────────────────────── */
@@ -150,13 +156,14 @@
 .lt-tip b { font: 700 0.95rem/1.3 var(--font-serif); color: var(--ink); }
 .lt-tip-none { font-style: italic; }
 .lt-tip-note { font-size: 0.75rem; }
+.lt-tip-going { color: var(--pomeg); font-weight: 600; }
 .lt-tip[data-touch] { pointer-events: auto; }
 .lt-tip-go { margin-top: 0.3rem; font-weight: 600; color: var(--pomeg); min-height: 1.75rem; display: flex; align-items: center; }
 
 /* ── what the marks mean ─────────────────────────────── */
 .lt-legend {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.5rem;
-  margin-top: 0.75rem; font-size: 0.8rem; color: var(--muted);
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem;
+  margin: 0.9rem 0 0; font-size: 0.8rem; color: var(--muted);
 }
 .lt-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .lt-legend svg { width: 1.25rem; height: 0.9rem; overflow: visible; }
@@ -182,8 +189,8 @@
 }
 
 /* ── threads ─────────────────────────────────────────── */
-.lt-threads, .lt-index { max-width: 54rem; margin: 3.5rem auto 0; }
-.lt-threads h2, .lt-index h2 { font: 700 1.5rem/1.2 var(--font-ui); letter-spacing: -0.015em; margin: 0 0 0.4rem; }
+.lt-threads { max-width: 64rem; margin: 3.5rem auto 0; }
+.lt-threads h2, .lt-eras h2 { font: 700 1.5rem/1.2 var(--font-ui); letter-spacing: -0.015em; margin: 0 0 0.4rem; }
 .lt-threads-lead { color: var(--muted); font-size: 0.95rem; line-height: 1.55; margin: 0 0 1rem; max-width: 40rem; }
 /* Room under the names, so that a picked thread can scroll them to the window's edge with the tree above */
 .lt-thread-picks { display: flex; flex-wrap: wrap; gap: 0.5rem; scroll-margin-bottom: 1.25rem; }
@@ -202,41 +209,47 @@
 .lt-stop-body .lt-tick { color: var(--green); }
 .lt-stop-note { flex-basis: 100%; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
 
-/* ── the same leaves as a list: a row per era, grouped by its surface ── */
-.lt-index h2 { margin-bottom: 0.9rem; }
-.lt-index details { background: var(--surf); border-radius: var(--radius); margin-bottom: 0.375rem; padding: 0 1.25rem; }
-.lt-index summary {
-  display: grid; grid-template-columns: 6.75rem minmax(0, 1fr) auto 1rem; gap: 1rem; align-items: baseline;
-  padding: 0.85rem 0; cursor: pointer; list-style: none;
+/* ── time: a strip of eras, and the picked era's authors ── */
+.lt-eras { max-width: 64rem; margin: 0.5rem auto 0; }
+.lt-eras h2 { margin: 0 0 0.75rem; }
+.lt-era-bar { display: flex; gap: 2px; padding: 3px; background: var(--surf); border-radius: var(--radius); }
+.lt-era-bar button {
+  flex: 1 1 0; min-width: 0; min-height: 2.75rem; padding: 0.4rem 0.25rem;
+  font: 500 0.75rem/1.2 var(--font-ui); font-variant-numeric: tabular-nums; white-space: nowrap;
+  color: var(--ink); background: none; border: 0; border-radius: 9px; cursor: pointer;
+  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.lt-index summary::-webkit-details-marker { display: none; }
-.lt-era-when { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.lt-era-title { font: 600 1.0625rem/1.35 var(--font-serif); }
-.lt-index summary:hover .lt-era-title { color: var(--pomeg); }
-.lt-era-n { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.lt-era-arrow { width: 1rem; height: 1rem; align-self: center; fill: none; stroke: var(--muted); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
-.lt-index details[open] .lt-era-arrow { transform: rotate(180deg); }
-.lt-era-gist, .lt-branch { margin: 0 0 1rem 7.75rem; }
-.lt-index details[open] { padding-bottom: 0.5rem; }
-.lt-era-gist { color: var(--muted); font-size: 0.95rem; line-height: 1.55; max-width: 38rem; }
-.lt-branch h3 { font: 600 0.8rem/1.3 var(--font-ui); color: var(--muted); margin: 0 0 0.3rem; }
-.lt-branch ul { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; line-height: 1.9; }
-.lt-branch li { display: inline; }
-.lt-branch li:not(:last-child)::after { content: ' · '; color: var(--control); }
-.lt-branch a { color: var(--ink); text-decoration: none; }
-.lt-branch a:hover { color: var(--pomeg); text-decoration: underline; }
-.lt-branch a.lt-read { color: var(--green); }
+.lt-era-bar button:hover { background: var(--surf-2); }
+.lt-era-bar button.on { background: var(--pomeg-fill, var(--pomeg)); color: #fff; }
+/* The two lines that run beside the eras stand a little apart */
+.lt-era-bar button[data-side] { flex: 0 0 auto; padding-inline: 0.7rem; }
+.lt-era-bar button[data-side]:first-of-type, .lt-era-bar button:not([data-side]) + button[data-side] { margin-left: 0.5rem; }
+.lt-era-cap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; min-height: 1.9rem; margin: 1rem 0 0; font-size: 0.875rem; color: var(--muted); }
+.lt-era-cap b { font: 700 1.375rem/1.25 var(--font-serif); color: var(--ink); }
+.lt-era { margin-top: 0.5rem; }
+.lt-era-gist { margin: 0 0 1.75rem; max-width: 40rem; font-size: 1rem; line-height: 1.55; color: var(--muted); }
+.lt-branch { margin-bottom: 1.75rem; }
+.lt-branch h3 { font: 600 0.8rem/1.3 var(--font-ui); color: var(--muted); margin: 0 0 0.5rem; }
+/* Names down columns, each with its years at the column's far edge */
+.lt-branch ul { list-style: none; margin: 0; padding: 0; columns: 3 15rem; column-gap: 2.5rem; }
+.lt-branch li { break-inside: avoid; padding: 0.28rem 0; }
+.lt-row { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+.lt-row a, .lt-missing { font-size: 0.95rem; line-height: 1.35; }
+.lt-row a { color: var(--ink); text-decoration: none; }
+.lt-row a:hover { color: var(--pomeg); text-decoration: underline; text-underline-offset: 0.2em; }
+.lt-row a.lt-read { color: var(--green); }
 .lt-missing { color: var(--muted); text-decoration: underline dashed var(--control); text-underline-offset: 0.25em; }
-.lt-years, .lt-note { font-size: 0.8rem; color: var(--muted); }
+.lt-years { flex: none; font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lt-note { display: block; margin-top: 0.1rem; font-size: 0.75rem; line-height: 1.4; color: var(--muted); }
 @media (max-width: 700px) {
-  .lt-index details { padding: 0 1rem; }
-  .lt-index summary { grid-template-columns: minmax(0, 1fr) auto 1rem; gap: 0 0.75rem; }
-  .lt-era-when { grid-column: 1 / -1; }
-  .lt-era-gist, .lt-branch { margin-left: 0; }
+  /* The strip pans, like the tree */
+  .lt-era-bar { overflow-x: auto; scrollbar-width: none; margin-inline: -1.5rem; padding-inline: 1.5rem; border-radius: 0; background: none; gap: 0.375rem; }
+  .lt-era-bar::-webkit-scrollbar { display: none; }
+  .lt-era-bar button, .lt-era-bar button[data-side] { flex: none; background: var(--surf); border-radius: var(--radius); padding-inline: 0.9rem; font-size: 0.8rem; }
+  .lt-era-bar button.on { background: var(--pomeg-fill, var(--pomeg)); }
   .lt-thread { padding: 1rem 1rem 0.5rem; }
   .lt-thread li { grid-template-columns: 4.25rem minmax(0, 1fr); gap: 0 0.75rem; }
 }
-@media (prefers-reduced-motion: reduce) { .lt-era-arrow { transition: none; } }
 
-.lt-foot { max-width: 54rem; margin: 2rem auto 0; font-size: 0.8rem; line-height: 1.55; color: var(--muted); }
+.lt-foot { max-width: 64rem; margin: 2rem auto 0; font-size: 0.8rem; line-height: 1.55; color: var(--muted); }
 .lt-foot a { color: var(--pomeg); text-decoration: underline; text-underline-offset: 0.2em; }

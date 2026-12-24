@@ -50,6 +50,9 @@ export interface TreeLayout {
   trunk: string;
   roots: { d: string; w: number }[];
   rings: { year: number; r: number }[];
+  /** Where the crown begins and ends, from the fork */
+  r0: number;
+  r1: number;
   /** Where each bough's name goes: its angle (degrees, 90 = straight up) and the radius of its tip */
   boughs: { key: string; angle: number; r: number; n: number }[];
   /** Crown span in degrees, left end and right end */
@@ -374,6 +377,7 @@ export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
     twigs: twig.map((t, i) => ({ d: t.join(''), w: [0.7, 1.1, 1.6][i] })).filter((t) => t.d),
     trunk, roots,
     rings: RING_YEARS.map((year, i) => ({ year, r: r2(edge[i + 1]) })),
+    r0: R0, r1: R + 14,
     boughs,
     span: [A_LEFT, A_RIGHT],
   };

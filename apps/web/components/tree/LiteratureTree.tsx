@@ -10,6 +10,7 @@ import { localePath } from '@/lib/i18n';
 import { azAttrs, scriptAttrs } from '@/lib/script';
 import { useLoadMarks, useMarks } from '@/lib/library';
 import type { LeafOut, TreeLayout } from '@/lib/tree-layout';
+import { startNav } from '@/components/layout/NavProgress';
 
 export interface TreeLeaf extends Omit<LeafOut, 'label'> {
   /** A name the site does not have yet */
@@ -35,6 +36,8 @@ export interface TreeEra {
   when: string;
   title: string;
   gist: string;
+  /** Its growth ring, counted from the trunk; none for the lines that run beside the eras */
+  ring?: number;
   authors: number;
   missing: number;
   /** Leaves by index into the tree's leaves */
@@ -113,6 +116,11 @@ export function LiteratureTree({
   const [threadKey, setThreadKey] = useState<string | null>(null);
   /** What the reader typed to find an author on the tree */
   const [query, setQuery] = useState('');
+  /** The era picked, and the one the pointer is on in the strip of eras */
+  const [eraKey, setEraKey] = useState<string | null>(null);
+  const [eraPeek, setEraPeek] = useState<string | null>(null);
+  /** The leaf whose page is being opened */
+  const [going, setGoing] = useState<number | null>(null);
   const picks = useRef<HTMLDivElement>(null);
   /** Which side of the leaf its card opens on, so that it stays inside the window */
   const [side, setSide] = useState<'l' | 'c' | 'r'>('c');
@@ -155,6 +163,7 @@ export function LiteratureTree({
   const pickThread = (key: string | null) => {
     setThreadKey(key);
     setQuery('');
+    setEraKey(null);
     // The line is drawn in the picture above: bring as much of it into view as fits over the threads' names
     if (key) picks.current?.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' });
     history.replaceState(null, '', key ? `#thread-${key}` : window.location.pathname + window.location.search);
@@ -264,17 +273,31 @@ export function LiteratureTree({
     return out;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [found, way, leaves]);
-  const off = (l: TreeLeaf, i: number) => (dim ? !dim.has(i) : bough ? l.bough !== bough : false);
+  const era = eras.find((e) => e.key === (eraPeek ?? eraKey)) ?? null;
+  // An era lights the leaves drawn in its ring; a line beside the eras lights its own leaves
+  const off = (l: TreeLeaf, i: number) => (dim ? !dim.has(i) : era ? (era.ring != null ? l.ring !== era.ring : l.era !== era.key) : bough ? l.bough !== bough : false);
+  const open = (i: number) => {
+    setGoing(i);
+    startNav();
+    router.push(hrefOf(leaves[i]));
+  };
   const arcEnd = (r: number, a: number) => `${(wood.cx + r * Math.cos(a * RAD)).toFixed(1)} ${(wood.cy - r * Math.sin(a * RAD)).toFixed(1)}`;
 
   // The drawing is rebuilt only when what it shows changes, not on every move of the pointer
   const drawing = useMemo(() => (
     <>
+      {era?.ring != null && !dim && (() => {
+        // The era's ring, from the trunk side of it to the tip side
+        const k = era.ring, r0 = k ? wood.rings[k - 1].r : wood.r0, r1 = k < wood.rings.length ? wood.rings[k].r : wood.r1;
+        return (
+          <path className="lt-band" d={`M${arcEnd(r1, wood.span[0])}A${r1} ${r1} 0 1 1 ${arcEnd(r1, wood.span[1])}L${arcEnd(r0, wood.span[1])}A${r0} ${r0} 0 1 0 ${arcEnd(r0, wood.span[0])}Z`} />
+        );
+      })()}
       <g className="lt-rings">
-        {wood.rings.map((r) => {
+        {wood.rings.map((r, ri) => {
           const [x, y] = arcEnd(r.r, wood.span[0] + 6).split(' ');
           return (
-            <g key={r.year}>
+            <g key={r.year} className={era?.ring != null && !dim && (ri === era.ring || ri === era.ring - 1) ? 'on' : undefined}>
               <path d={`M${arcEnd(r.r, wood.span[0])}A${r.r} ${r.r} 0 1 1 ${arcEnd(r.r, wood.span[1])}`} />
               <text x={x} y={y} dy="12" textAnchor="middle">{r.year}</text>
             </g>
@@ -336,7 +359,7 @@ export function LiteratureTree({
       </g>
     </>
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  ), [wood, leaves, boughs, progress, threadKey, bough, way, found]);
+  ), [wood, leaves, boughs, progress, threadKey, bough, way, found, era]);
 
   const hovered = tip != null ? leaves[tip] : null;
   const readIn = (th: TreeThread) => th.stops.filter((s) => stopState(s) === 'done').length;
@@ -356,18 +379,28 @@ export function LiteratureTree({
             <input type="search" className="search-input" value={query} aria-label={t('find')} placeholder={t('find')}
               enterKeyHint="search" autoComplete="off" spellCheck={false}
               onChange={(e) => setQuery(e.target.value)}
-              onKeyDown={(e) => { if (e.key === 'Enter' && found?.length === 1) router.push(hrefOf(leaves[found[0]])); }} />
+              onKeyDown={(e) => { if (e.key === 'Enter' && found?.length === 1) open(found[0]); }} />
             <p role="status">{found && t('found', { n: found.length })}</p>
           </div>
+        <p className="lt-legend">
+      <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf" transform="scale(18)" /></svg>{t('legend_leaf')}</span>
+      <span><svg viewBox="-9 -9 18 22" aria-hidden="true"><use href="#lt-nar" className="nar" transform="scale(7.5)" /></svg>{t('legend_fruit')}</span>
+      <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf ms" transform="scale(18)" /></svg>{t('legend_missing')}</span>
+      <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf rd" transform="scale(18)" /></svg>
+        {status === 'guest'
+          ? <button type="button" className="lt-signin" onClick={() => requireSignIn()}>{t('legend_read_guest')}</button>
+          : t('legend_read')}
+      </span>
+    </p>
         </header>
 
         <div className="lt-stage" ref={stage} {...(pans ? { tabIndex: 0, role: 'group', 'aria-label': t('title') } : {})}>
          <div className="lt-canvas">
           <svg ref={svg} className={`lt${hovered ? ' lt--over' : ''}`} viewBox={`0 0 ${wood.w} ${wood.h}`}
-            role="img" aria-label={t('picture_alt')} data-dim={found || thread || bough ? '' : undefined}
+            role="img" aria-label={t('picture_alt')} data-dim={found || thread || era || bough ? '' : undefined}
             onPointerMove={onMove} onPointerDown={onMove}
             onPointerLeave={(e) => e.pointerType === 'mouse' && setTip(null)}
-            onClick={() => { if (!touch && hovered) router.push(hrefOf(hovered)); }}>
+            onClick={() => { if (!touch && tip != null) open(tip); }}>
             <defs>
               <g id="lt-leaf">
                 <path d="M0 0C.3 -.3 .72 -.24 1 0C.72 .24 .3 .3 0 0Z" />
@@ -399,6 +432,7 @@ export function LiteratureTree({
                   : readOf(hovered) ? t('tip_read', { read: fmt(readOf(hovered)), works: fmt(hovered.works) })
                   : ta('works_count', { count: hovered.works })}
               </span>
+              {going === tip && <span className="lt-tip-going">{t('opening')}</span>}
               {hovered.note && (
                 <span className="lt-tip-note">
                   {!hovered.missing && <>{t('gap_label')} </>}<bdi {...azAttrs(hovered.note)}>{hovered.note}</bdi>
@@ -414,17 +448,56 @@ export function LiteratureTree({
          </div>
         </div>
 
-        <figcaption className="lt-legend">
-          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf" transform="scale(18)" /></svg>{t('legend_leaf')}</span>
-          <span><svg viewBox="-9 -9 18 22" aria-hidden="true"><use href="#lt-nar" className="nar" transform="scale(7.5)" /></svg>{t('legend_fruit')}</span>
-          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf ms" transform="scale(18)" /></svg>{t('legend_missing')}</span>
-          <span><svg viewBox="-1 -6 20 12" aria-hidden="true"><use href="#lt-leaf" className="lf rd" transform="scale(18)" /></svg>
-            {status === 'guest'
-              ? <button type="button" className="lt-signin" onClick={() => requireSignIn()}>{t('legend_read_guest')}</button>
-              : t('legend_read')}
-          </span>
-        </figcaption>
       </figure>
+
+      {/* Time: an era picked here lights its ring on the tree and lists its authors */}
+      <section className="lt-eras" aria-labelledby="lt-eras-title">
+        <h2 id="lt-eras-title" className="sr-only">{t('eras_title')}</h2>
+        <div className="lt-era-bar" role="group" aria-labelledby="lt-eras-title" onPointerLeave={() => setEraPeek(null)}>
+          {eras.map((e) => (
+            <button key={e.key} type="button" className={e.key === eraKey ? 'on' : undefined} aria-pressed={e.key === eraKey}
+              aria-controls={`era-${e.key}`} data-side={e.ring == null || undefined}
+              onPointerEnter={(ev) => ev.pointerType === 'mouse' && setEraPeek(e.key)}
+              onClick={() => { setQuery(''); setEraKey((now) => (now === e.key ? null : e.key)); }}>
+              {e.ring == null ? kinds[e.key] : e.when.replace(/^— /, '–').replace(' — ', '–')}
+            </button>
+          ))}
+        </div>
+        <p className="lt-era-cap">
+          {era
+            ? <><b>{era.title}</b> <span>{t('era_authors', { n: era.authors })}</span></>
+            : <span>{t('eras_lead')}</span>}
+        </p>
+        {eras.map((e) => (
+          <div key={e.key} id={`era-${e.key}`} className="lt-era" hidden={e.key !== eraKey || (eraPeek != null && eraPeek !== eraKey)}>
+            <p className="lt-era-gist">
+              {e.gist}
+              {e.missing > 0 && <> {t('era_missing', { n: e.missing })}</>}
+            </p>
+            {e.branches.map((b) => (
+              <div key={b.key} className="lt-branch">
+                <h3>{b.name}</h3>
+                <ul>
+                  {b.leaves.map((i) => {
+                    const l = leaves[i];
+                    return (
+                      <li key={i}>
+                        <span className="lt-row">
+                          {l.missing
+                            ? <span className="lt-missing" {...azAttrs(l.name)}>{l.name}<span className="sr-only"> ({t('legend_missing')})</span></span>
+                            : <Link prefetch={false} href={hrefOf(l)} className={readOf(l) ? 'lt-read' : undefined}>{l.name}</Link>}
+                          {l.years && <span className="lt-years" {...azAttrs(l.years)}>{l.years}</span>}
+                        </span>
+                        {l.note && <span className="lt-note">{!l.missing && <>{t('gap_label')} </>}<bdi {...azAttrs(l.note)}>{l.note}</bdi></span>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </div>
+        ))}
+      </section>
 
       {threads.length > 0 && (
         <section className="lt-threads" aria-labelledby="lt-threads-title">
@@ -466,43 +539,6 @@ export function LiteratureTree({
           )}
         </section>
       )}
-
-      <section className="lt-index" aria-labelledby="lt-index-title">
-        <h2 id="lt-index-title">{t('eras_title')}</h2>
-        {eras.map((e) => (
-          <details key={e.key} id={e.key}>
-            <summary>
-              <span className="lt-era-when">{e.when}</span>
-              <span className="lt-era-title">{e.title}</span>
-              <span className="lt-era-n">{t('era_authors', { n: e.authors })}</span>
-              <svg className="lt-era-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
-            </summary>
-            <p className="lt-era-gist">
-              {e.gist}
-              {e.missing > 0 && <> <span className="lt-era-missing">{t('era_missing', { n: e.missing })}</span></>}
-            </p>
-            {e.branches.map((b) => (
-              <div key={b.key} className="lt-branch">
-                <h3>{b.name}</h3>
-                <ul>
-                  {b.leaves.map((i) => {
-                    const l = leaves[i];
-                    return (
-                      <li key={i}>
-                        {l.missing
-                          ? <span className="lt-missing" {...azAttrs(l.name)}>{l.name}<span className="sr-only"> ({t('legend_missing')})</span></span>
-                          : <Link prefetch={false} href={hrefOf(l)} className={readOf(l) ? 'lt-read' : undefined}>{l.name}</Link>}
-                        {l.years && <span className="lt-years" {...azAttrs(l.years)}> {l.years}</span>}
-                        {l.note && <span className="lt-note"> ({!l.missing && <>{t('gap_label')} </>}<bdi {...azAttrs(l.note)}>{l.note}</bdi>)</span>}
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            ))}
-          </details>
-        ))}
-      </section>
 
       <p className="lt-foot">
         {t('footnote')}{' '}

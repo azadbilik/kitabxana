@@ -3321,3 +3321,18 @@ html[data-signed-in] .home-mine--pending { min-height: 15rem; margin-top: 2.75re
   padding-left:    0.3rem;
   padding-right:   0.3rem;
 }
+
+/* ── The next page is loading (components/layout/NavProgress.tsx) ── */
+.nav-progress {
+  position: fixed; inset: 0 0 auto 0; z-index: 1000; height: 3px;
+  background: var(--pomeg); pointer-events: none;
+  transform-origin: left; transform: scaleX(0); opacity: 0;
+}
+/* It runs fast at first and slows, never quite arriving until the page does */
+.nav-progress[data-state='on'] { opacity: 1; transform: scaleX(0.92); transition: transform 14s cubic-bezier(0.05, 0.85, 0.1, 1); }
+.nav-progress[data-state='done'] { opacity: 0; transform: scaleX(1); transition: transform 0.2s ease-out, opacity 0.25s 0.15s; }
+@media (prefers-reduced-motion: reduce) {
+  .nav-progress[data-state='on'] { transform: scaleX(1); transition: none; opacity: 0.75; }
+  .nav-progress[data-state='done'] { transition: none; }
+}
+:root[data-motion='reduce'] .nav-progress[data-state='on'] { transform: scaleX(1); opacity: 0.75; }
