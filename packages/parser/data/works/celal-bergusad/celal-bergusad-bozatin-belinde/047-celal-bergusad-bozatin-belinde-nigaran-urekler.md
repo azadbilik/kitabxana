@@ -31,7 +31,7 @@ Elə ki qış küləkləri bu yerlərdə ulayıb dişlərini qıcadı, palıd on
 
 Araz qığıldandı. Gözəl məzəmmətli nəzərlə gəlininə baxıb başını yellədi:
 
-– Hə... Görürsən, bədnəzərə inanmayanda elə olar də? Dünən gördün uşaq necə göyərmişdi?! Vallah, qorxuram bu tifili dəli eləyəsiniz. Ay gəlin, oğul ki var, düşmən toxmağıdır. O, Misir karvanı kimi qırx ildə bir gələr...
+– Hə... Görürsən, bədnəzərə inanmayanda elə olar də! Dünən gördün uşaq necə göyərmişdi?! Vallah, qorxuram bu tifili dəli eləyəsiniz. Ay gəlin, oğul ki var, düşmən toxmağıdır. O, Misir karvanı kimi qırx ildə bir gələr...
 
 Həcər körpəni əmizdirməyə başladı.
 

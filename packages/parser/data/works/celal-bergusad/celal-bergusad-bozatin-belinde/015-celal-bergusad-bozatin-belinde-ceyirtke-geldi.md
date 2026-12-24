@@ -147,7 +147,7 @@ Topal atını irəli çapdı:
 
 Koxa üzünün qanını silməyi belə unutmuşdu. O, atını Kərbəlayı Cəfərin dalınca səyirtdi.
 
-– Tez olun, tez olun! Afət çəyirtkəsi kişinin zəmisini apardı!..
+– Tez olun, tez olun! Afat çəyirtkəsi kişinin zəmisini apardı!..
 
 Camaat çalğı ilə çəyirtkənin üstünə tökülüşdü...
 

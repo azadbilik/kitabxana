@@ -55,13 +55,13 @@ Mehdi yolun kənarından çoxlu üzərrik yolub atın boynundan asdı. İri bir 
 
 ¹ Adəti tərkitmək xəstəliyə səbəb olar.
 
-– Həmişə belə olmayacaq! Vaxt gələr biz də bir gün görərik. Xam öküz qızıl düyəyə pal vurdu. Toyuqlar çükküldaşdılar. Alo oğlunu səslədi:
+– Həmişə belə olmayacaq! Vaxt gələr biz də bir gün görərik. Xam öküz qızıl düyəyə pal vurdu. Toyuqlar çükküldəşdilər. Alo oğlunu səslədi:
 
 – Ə, Mehdi, sıçra min o öküzün belinə! Deyəsən, o yenə azğınlaşıb. Mehdi quş təki öküzün belinə qondu. Öküz sonçuqladısa da Mehdini yıxa bilmədi.
 
 – Oğul, cınqırını çıxarma, heyvan xamdı, səsdən ürkür... Bax, elə kirimişcə otur. Xam öküz dilini bir qarış çıxartmışdı. Ağzından köpük axırdı. Alo da bunu istəyirdi.
 
-– Bax, belə zərb zəyərəkdən yağ çıxarar! ...Mollunun köçü Atrizi meşəsini keçib Çayzəminin kənarına düşmüşdü. Alokil də gəlib özlərini köçə yetirdilər. Gövdəsini mamır basmış hündür palıd, vələs, fısdıq, ulas ağacları meşəni çətirləmişdi. Çayzəminin kənarı ilə çır alma, armud, fındıq, alça, zoğal ağacları sıralanırdı. Meşə çayla birləşib günəşin odunu xeyli söndürmüşdü. Əlçatmaz budaqlarda alabaxtalar quruldaşırdı. Adamın beynini deşən cırcıramalar sanki xəstəlikdən təzəcə durmuşdu. Həcər gövdəsi yanmış qoca bir palıd ağacının kölgəsində samovar odlayırdı. Ağzından alov püskurən samovar buğlanır, yerində dinkildəyir, sanki yeriməyə ayaq axtarırdı. Uzun köç yolundan sonra aran adamları Çayzəminin sərin meşəsində iştah açmışdı. Ağac qaşıqların səsi gəlirdi. Ovduğun, doğramacın başqa ləzzəti vardı. Camaat şirin yemək-içməkdə olduğundan naxır sürüyə, sürü naxıra qarışmışdı. Çay boyu dağlara qalxan elatın dəvə karvanları, ilxıları, qoyun-quzu sürüləri hey daşdanırdı. Yad köpəklər bir-birini dəridən çıxarır, ağız deyəni qulaq eşitmirdi. Ayaqyalın, başıaçıq uşaqlar əllərində çomaq hay-küylə itlərin üstünə atılırdılar:
+– Bax, belə zərb zəyərəkdən yağ çıxarar! ...Mollunun köçü Atrizi meşəsini keçib Çayzəminin kənarına düşmüşdü. Alogil də gəlib özlərini köçə yetirdilər. Gövdəsini mamır basmış hündür palıd, vələs, fısdıq, ulas ağacları meşəni çətirləmişdi. Çayzəminin kənarı ilə çır alma, armud, fındıq, alça, zoğal ağacları sıralanırdı. Meşə çayla birləşib günəşin odunu xeyli söndürmüşdü. Əlçatmaz budaqlarda alabaxtalar quruldaşırdı. Adamın beynini deşən cırcıramalar sanki xəstəlikdən təzəcə durmuşdu. Həcər gövdəsi yanmış qoca bir palıd ağacının kölgəsində samovar odlayırdı. Ağzından alov püskurən samovar buğlanır, yerində dinkildəyir, sanki yeriməyə ayaq axtarırdı. Uzun köç yolundan sonra aran adamları Çayzəminin sərin meşəsində iştah açmışdı. Ağac qaşıqların səsi gəlirdi. Ovduğun, doğramacın başqa ləzzəti vardı. Camaat şirin yemək-içməkdə olduğundan naxır sürüyə, sürü naxıra qarışmışdı. Çay boyu dağlara qalxan elatın dəvə karvanları, ilxıları, qoyun-quzu sürüləri hey daşdanırdı. Yad köpəklər bir-birini dəridən çıxarır, ağız deyəni qulaq eşitmirdi. Ayaqyalın, başıaçıq uşaqlar əllərində çomaq hay-küylə itlərin üstünə atılırdılar:
 
 – Ə, Çəmbəri çağır, iti boğar!
 

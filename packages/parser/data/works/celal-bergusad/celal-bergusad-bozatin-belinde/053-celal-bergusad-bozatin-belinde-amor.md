@@ -11,7 +11,7 @@ order: 53
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Məhəbbət latınca «Amor» la işarə olunur. Deməli, məhəbbətdən ölüm əmələ gəlir. Bundan əlavə, əndişələr, açılar, düzəxlər, ağır vicdan əzabları da onun yavrusudur».
+«Məhəbbət latınca «Amor»la işarə olunur. Deməli, məhəbbətdən ölüm əmələ gəlir. Bundan əlavə, əndişələr, açılar, düzəxlər, ağır vicdan əzabları da onun yavrusudur».
 
 Stendal.
 

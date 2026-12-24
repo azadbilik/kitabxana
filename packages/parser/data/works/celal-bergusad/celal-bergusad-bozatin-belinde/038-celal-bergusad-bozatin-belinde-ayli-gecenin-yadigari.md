@@ -71,6 +71,6 @@ Həcər Nəbinin sualına cavab vermədi, bir-bir çiçək dərib Nəbinin qara 
 
 – Nəbi, Araz, Araz...
 
-– Neçə?! Qızın yanağındakı qara xal sanki alışdı, yara-yaraşıqlı dodaqlarında həyalı bir təbəssüm oynadı.
+– Necə?! Qızın yanağındakı qara xal sanki alışdı, yaraşıqlı dodaqlarında həyalı bir təbəssüm oynadı.
 
 – Anamın nədənsə Araz adından xoşu gəlirdi! Qaçaq Nəbi qızın ürəyindən keçən əsil fikri başa düşmüşdü. Lakin onun bu gecə qönçə təki tez açılmasını istəmirdi. Hər an təhlükə gözlənilirdi.
