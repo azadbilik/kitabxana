@@ -1,5 +1,6 @@
 'use client';
 
+import { Fragment } from 'react';
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
 import { useTranslations } from 'next-intl';
@@ -34,6 +35,7 @@ export function Pager({ page, pages, place }: Props) {
     const query = next.toString();
     return `${pathname}${query ? `?${query}` : ''}#text`;
   };
+  const far = (n: number) => Math.abs(n - page) === 2 && n !== 1 && n !== pages;
   const percent = Math.round(((page - 1) / pages) * 100);
 
   if (place === 'top') {
@@ -64,15 +66,20 @@ export function Pager({ page, pages, place }: Props) {
           ) : n === page ? (
             <span key={n} className="pager-num active" aria-current="page">{n}</span>
           ) : (
-            <Link prefetch={false}
-              key={n}
-              // Two away from the current page: dropped on a phone, so the row fits one line
-              className={`pager-num${Math.abs(n - page) === 2 && n !== 1 && n !== pages ? ' pager-num--far' : ''}`}
-              href={href(n)}
-              aria-label={t('page_n', { n })}
-            >
-              {n}
-            </Link>
+            <Fragment key={n}>
+              <Link prefetch={false}
+                // Two away from the current page: dropped on a phone, so the row fits one line
+                className={`pager-num${far(n) ? ' pager-num--far' : ''}`}
+                href={href(n)}
+                aria-label={t('page_n', { n })}
+              >
+                {n}
+              </Link>
+              {/* Dropped next to the first or the last page, it would leave «1 2 4»: the phone gets the mark of a gap */}
+              {far(n) && (n < page ? n - 1 === 1 : n + 1 === pages) && (
+                <span className="pager-gap pager-gap--far" aria-hidden="true">…</span>
+              )}
+            </Fragment>
           ),
         )}
         {page < pages ? (

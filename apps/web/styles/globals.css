@@ -877,7 +877,8 @@ a.pager-step:hover { background: var(--surf); color: var(--pomeg); }
 .pager-num.active { background: var(--pomeg); color: var(--bg); font-weight: 600; }
 .pager-gap { color: var(--muted); padding: 0 0.15rem; }
 @media (pointer: coarse) { .pager-num, .pager-step { min-width: 2.75rem; height: 2.75rem; } }
-@media (max-width: 480px) { .pager-num--far { display: none; } .pager-numbers { gap: 0; } }
+.pager-gap--far { display: none; }
+@media (max-width: 480px) { .pager-num--far { display: none; } .pager-gap--far { display: inline; } .pager-numbers { gap: 0; } }
 
 /* Folded long texts: the first lines, fading out, then "Read on" */
 .is-folded {

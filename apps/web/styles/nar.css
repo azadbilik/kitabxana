@@ -1475,6 +1475,10 @@
   white-space:   nowrap;
 }
 :root .next-up-prev:hover { color: var(--pomeg); }
+/* The way on keeps its arrow when the title is cut short: the title gives way, the arrow does not */
+:root .next-up-onward { display: flex; justify-content: flex-end; min-width: 0; }
+:root .next-up-onward bdi { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+:root .next-up-onward > span[aria-hidden] { flex: none; white-space: pre; }
 /* Before the end of a paged text, or at the end of a book, there is no card: the same row
    of quiet links leads back, to the contents and on */
 :root .next-up-nav--links { margin-top: 1.5rem; }
