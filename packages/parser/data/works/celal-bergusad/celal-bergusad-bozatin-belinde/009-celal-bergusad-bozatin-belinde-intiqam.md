@@ -51,9 +51,9 @@ Xanalı Gözəlin sözünü yerə salmadı. Gözəl uşaqları yatmış bilib, q
 
 – Bıy, bıy!.. balıqçılar bizə sarı gəlirlər!
 
-– Yox, balıq tuturlar. Ay seyrək buludların arasında diyirlənirdi. Ara-bir ulduz axırdı. Böcəklər səs-səsə vermişdi. Həkəri isə gecə nəğməsini oxuyurdu. Uşaqlar bostana çatanda Nəbi geri çevrildi:
+– Yox, balıq tuturlar. Ay seyrək buludların arasında diyirlənirdi. Arabir ulduz axırdı. Böcəklər səs-səsə vermişdi. Həkəri isə gecə nəğməsini oxuyurdu. Uşaqlar bostana çatanda Nəbi geri çevrildi:
 
-– Gəlin ayağımıza sarmaşıq dolayaq, yoxsa izimizi tanıyarlar. Uşaqlar razılaşdılar. Tağlar bir-birinə qarışmışdı. Bostandan çiçək ətri gəlirdi. Tağların arası yumruğ boyda alabəzək qarpız və tüklü xıralarla dolu idi. Uşaqlar bostanın bu başından düşüb, yola-yola o başından çıxdılar. Bitili, salamat taq qalmadı. Bu vaxt «Çənbər» zəvzəyib Kərbəlayı Cəfəri yuxusundan vaxtsız qaldırmışdı. O, alt paltarında eşiyə çıxıb bostana tərəf baxırdı. Ürəyinə nə isə dammışdı... Balıqçıların məş’əli hələ də yanırdı:
+– Gəlin ayağımıza sarmaşıq dolayaq, yoxsa izimizi tanıyarlar. Uşaqlar razılaşdılar. Tağlar bir-birinə qarışmışdı. Bostandan çiçək ətri gəlirdi. Tağların arası yumruq boyda alabəzək qarpız və tüklü xıralarla dolu idi. Uşaqlar bostanın bu başından düşüb, yola-yola o başından çıxdılar. Bitili, salamat taq qalmadı. Bu vaxt «Çənbər» zəvzəyib Kərbəlayı Cəfəri yuxusundan vaxtsız qaldırmışdı. O, alt paltarında eşiyə çıxıb bostana tərəf baxırdı. Ürəyinə nə isə dammışdı... Balıqçıların məş’əli hələ də yanırdı:
 
 – Lopanı bəri tut!..
 
@@ -61,7 +61,7 @@ Xanalı Gözəlin sözünü yerə salmadı. Gözəl uşaqları yatmış bilib, q
 
 – Pah atonnan, bir erkəkçən əti vardı. Kərbəlayı Cəfər bir az toxtadı: «Deyirəm axı, bu it niyə hürür. Axşamdan bəri tutatutdur. Bu zalım uşaqları heç yorulmurlar. Bir belə də o yan-bu yana qaçmaq olar?! Durmağına durmuşam, çətin ki, atam, gedim görüm çardaq hazırdırmı? Ora gərək sabahdan bostançı göndərəm». Nəbigil həyətə girəndə iydənin altında heykələ dönmüş Gözəli gördülər. Yazıq arvadın qorxudan çənəsi kilidlənmişdi. O, handan-hana nəfəs çəkə bildi:
 
-Ay allah... bəs siz yatmamışdınız?! Başıma xexeyir, gecənin bu vaxtı hardan gəlirsiniz?! Vallah, daha məndə ürək qalmayıb.
+Ay allah... bəs siz yatmamışdınız?! Başıma xeyir, gecənin bu vaxtı hardan gəlirsiniz?! Vallah, daha məndə ürək qalmayıb.
 
 Uşaqlar qaçıb bir yorğanın altına doldular. Daha haray salmaq lazım deyildi. Gözəl qorxusundan uşaqların yanında uzanıb özünü yuxululuğa vurdu. Yorğanın altında üç balaca ürəyin döyüntüsü aydın eşi-eşidilirdi. Sanki bu ürəklər deyirdi: «Bax, düşməndən belə intiqam alarlar!»
 

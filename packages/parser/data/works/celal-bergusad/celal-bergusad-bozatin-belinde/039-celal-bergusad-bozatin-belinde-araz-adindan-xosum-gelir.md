@@ -27,11 +27,11 @@ Araz, Araz, xan Araz, Soltan Araz, xan Araz. Mənim gözüm səndədir, Gəl el�
 
 – Mən səni də, Arazı da sevirəm.
 
-Həcərin dodaqlarına elə bil qızıl gül ləçəyi yayapışdırmışdılar. Bu ləçəklərdə yatan şirin pıçıltılar oyanmışdı. Göydəki ulduzlar sanki öz odunu Həcərin gözlərindən alırdı.
+Həcərin dodaqlarına elə bil qızıl gül ləçəyi yapışdırmışdılar. Bu ləçəklərdə yatan şirin pıçıltılar oyanmışdı. Göydəki ulduzlar sanki öz odunu Həcərin gözlərindən alırdı.
 
 – Nəbi, dedim ki, Araz adından xoşum gəlir.
 
-– Elə isə, əzizim, qoy bu ad bizə bu aylı gecədən yadigar qalsın. Həcər hərdən barmaqlarını şanalayıb Nəbinin alalnını örtən qara saçlarını geri darayırdı. Birdən qızın gözləri oğlanın sağ qaşının üstündəki dərin cəçapığa sataşdı. Nəbinin saçlarını qarışdırıb çapığı örtdü. Belə bir unudulmaz gecədə keçmişin yaralarına baxmağın nə mə'nası!..
+– Elə isə, əzizim, qoy bu ad bizə bu aylı gecədən yadigar qalsın. Həcər hərdən barmaqlarını şanalayıb Nəbinin alnını örtən qara saçlarını geri darayırdı. Birdən qızın gözləri oğlanın sağ qaşının üstündəki dərin cəçapığa sataşdı. Nəbinin saçlarını qarışdırıb çapığı örtdü. Belə bir unudulmaz gecədə keçmişin yaralarına baxmağın nə mə'nası!..
 
 – Bax belə, gözünü açma!
 
@@ -45,7 +45,7 @@ Həcərin dodaqlarına elə bil qızıl gül ləçəyi yayapışdırmışdılar.
 
 – Bəs necə, ananın yerinə mən olsaydım, sənin adını Zöhrə qoyardım. O zaman mən Tahir olardım, sən də Zöhrə. Aşıq Ələsgər toy məclislərində «Tahir və Zöhrə» dastanını oxuyardı.
 
-– Nə bilirsən, Nəbi, vaxt gələr bizə də dastan qoqoşarlar.—Həcər bu sözü elə sadəlövhlüklə dedi ki, özünü də gülmək tutdu.—«Nəbi-Həcər» dastanı! Gör necə də yaraşır!..
+– Nə bilirsən, Nəbi, vaxt gələr bizə də dastan qoşarlar.—Həcər bu sözü elə sadəlövhlüklə dedi ki, özünü də gülmək tutdu.—«Nəbi-Həcər» dastanı! Gör necə də yaraşır!..
 
 – Ora bax, əzizim, gör sənin bəxt ulduzun neçə şölələnir!
 
@@ -69,7 +69,7 @@ Zarafatlar Araz təki minbir hava çalırdı. Bu havalara qulaq asmaq neçə də
 
 – Səndən yaxşı münəccim olar, Həcər. Mənim ulduzumu yamanca tanıdın. Anam mənə dönə-dönə tapşırıb ki, oğul, harda olsan, öz bəxt ulduzunu itirmə. Bacın Səkinənin ulduzunu da yadında saxla. Bax, görürsən o mənim ulduzumun yanındakı Səkinəninkidir. Onu da mənə anam göstərib.
 
-Aynalı sahibinin böyründə «dinçəlirdi». Sanki o, Qaroun dərəsində, Yazı və Gəyən düzlərindəki atışma zamanı odlanmış ağzının yarasını sağaldırdı. Nəbinin xəncəri də, tapançası da tüfənginin yanına atılmışdı.
+Aynalı sahibinin böyründə «dincəlirdi». Sanki o, Qaroun dərəsində, Yazı və Gəyən düzlərindəki atışma zamanı odlanmış ağzının yarasını sağaldırdı. Nəbinin xəncəri də, tapançası da tüfənginin yanına atılmışdı.
 
 Bozat yenə qulağını əvvəlki kimi şəkləyib fınxırdı, elə bil ağaran el yolunda kimi isə qaralamışdı. Deyirlər atın gözü qartal gözündən də iti olur. O, lap uzaqdan gələn ən kiçik qaraltını belə insandan tez seçir. Bu hiss Bozatda daha güclü idi.
 
@@ -91,7 +91,7 @@ Qızın gözləri ulduz təki axırdı. Hərdən elə bil səmada burulğana dü
 
 – O dərviş əhvalatı necə qurtardı?
 
-– Eh, Həcər, onları gəl bu axşam yadıma salma... Kərbəlayı Çəfərkil mənə çox tor qurublar... O dərviş əhvalatı da sonuncu torlarıdır, baş tutmadı. İstə- İstəyirlər ki, sünni-şiə davası salalar. Sünni kəndlərinə şayiə yayıblar ki, bəs Nəbi İrandan Mahruzduya kələn dərvişləri öldürüb, qoymur sünnilərə qəsidə oxusun. Camaat indi ayılıb, onlar daha nə Kərbəlayı Cəfərə inanırlar, nə də ki, Molla Əhmədə. Külək nadinc körpələr təki ocaqda tüstülənən kesövlə oynayırdı. Kösövü üfürüb gəh seyrəlmiş qızıl dişlərini parıldadır, gəh da tüstüsünü saqqız təki istədiyi səmtə uzadırdı. Meşəyə bahar havası doldurmuşdu. Budaqlar yelləndikcə sevgililərin üstünə sənki ətir çilənirdi. Qızın koftası, tumanı şehdən islanmışdı. Ceyranlı çul əvvəlki yerində deyildi. Elə bil ərke-yun bir uşaq buradakı «yataq» şeylərinin hərəsini bir tərəfə atmışdı. Təzəbəyin əlləri artıq gəlinin incə belində gəzirdi. Bu anda səmadakı ulduzlardan biri axdı. Sanki kiminsə göyün sinəsinə atdığı bir qızıl ox yerə doğru şığıyırdı. Ulduzun yolunda qalan qızartı bir anda avazıyıb görünməz oldu. Həcər həyəcanlandı:
+– Eh, Həcər, onları gəl bu axşam yadıma salma... Kərbəlayı Cəfərkil mənə çox tor qurublar... O dərviş əhvalatı da sonuncu torlarıdır, baş tutmadı. İstə- İstəyirlər ki, sünni-şiə davası salalar. Sünni kəndlərinə şayiə yayıblar ki, bəs Nəbi İrandan Mahruzduya kələn dərvişləri öldürüb, qoymur sünnilərə qəsidə oxusun. Camaat indi ayılıb, onlar daha nə Kərbəlayı Cəfərə inanırlar, nə də ki, Molla Əhmədə. Külək nadinc körpələr təki ocaqda tüstülənən kesövlə oynayırdı. Kösövü üfürüb gəh seyrəlmiş qızıl dişlərini parıldadır, gəh da tüstüsünü saqqız təki istədiyi səmtə uzadırdı. Meşəyə bahar havası doldurmuşdu. Budaqlar yelləndikcə sevgililərin üstünə sənki ətir çilənirdi. Qızın koftası, tumanı şehdən islanmışdı. Ceyranlı çul əvvəlki yerində deyildi. Elə bil ərke-yun bir uşaq buradakı «yataq» şeylərinin hərəsini bir tərəfə atmışdı. Təzəbəyin əlləri artıq gəlinin incə belində gəzirdi. Bu anda səmadakı ulduzlardan biri axdı. Sanki kiminsə göyün sinəsinə atdığı bir qızıl ox yerə doğru şığıyırdı. Ulduzun yolunda qalan qızartı bir anda avazıyıb görünməz oldu. Həcər həyəcanlandı:
 
 – Nəbi, gördün?
 

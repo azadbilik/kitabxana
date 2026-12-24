@@ -13,7 +13,7 @@ status: DRAFT
 ---
 «Kim qorxmuşsa o, yarımməğlub olmuşdur». Suvorov.
 
-Əsgəran qalasından keçən yolda dördatlı bir fayton göründü. Bu zınqırovlu fayton Şuşaya tərəf yol almışdı. İpçin nallanmış ağ köhlənlər ayaqlarını şappıldadır, təkərləri dəyirman pəri təki fırladırdı. Faytonu on nəfərlik kiçik bir süvari dəstəsi müşayiət edirdi. Yumşaq fayton Şuşanın dəvə boynu təki əyri yollarında silkələnir, dalğaların başında oyoynayan balıqçı qayığı kimi atılıb-düşürdü.
+Əsgəran qalasından keçən yolda dördatlı bir fayton göründü. Bu zınqırovlu fayton Şuşaya tərəf yol almışdı. İpçin nallanmış ağ köhlənlər ayaqlarını şappıldadır, təkərləri dəyirman pəri təki fırladırdı. Faytonu on nəfərlik kiçik bir süvari dəstəsi müşayiət edirdi. Yumşaq fayton Şuşanın dəvə boynu təki əyri yollarında silkələnir, dalğaların başında oynayan balıqçı qayığı kimi atılıb-düşürdü.
 
 Faytonçu şişman, qırmızısifət, donqarburun, küm-rəh bir qoca idi. Qurşağına bir «Kafkaz» qəzeti sancmışdı. O, çal papağını yuxusuzluqdan qızaran domba gözlərinin üstünə endirib tez-tez cilovu tərpədirdi. Arabir uzun şallağını havada oynadırdı,
 
@@ -45,4 +45,4 @@ Naçalnik, keçən il Süsən meşəsində o quldurların-rın nəfəsini yamanc
 
 – Ağalar, ona da Çovuş Kərbəlayı Pirverdi deyərlər. Neçə dəfə gedib Tiflisə, Şeyxül-İslamın yanına. Gör o kafirlərin başına nə oyun açacaq! Söhbət yenə Qaçaq Nəbidən düşmüşdü. Bəylər Gəncədən çıxandan bəri yol boyu qaçaqlara tələ qururdular. Danışmaqdan Kərbəlayı Cəfərin çənəsində ney qalma-qalmamışdı. O, hər sözü ilə özünü yenə Səlim bəyin gözünə soxmağa can atırdı:
 
-– Naçalnik, eşitdin də, dünən Gəncə qubernatoru bütün bəylərin yanında nə dedi? Dedi ki, Kərbəlayı, o quldur Nəbini tutan kimi padşahdan xahiş edəcəyəm sənə bir qızıl xaç da göndərsin. Səlim bəy dinmədi. Kərbəlayı Cəfər qeyzlə sinəsini irəli qabartdı. Medalları bir-birinə dəyib çinkildədi. Səlim bəy qımışdı.
+– Naçalnik, eşitdin də, dünən Gəncə qubernatoru bütün bəylərin yanında nə dedi? Dedi ki, Kərbəlayı, o quldur Nəbini tutan kimi padşahdan xahiş edəcəyəm sənə bir qızıl xaç da göndərsin. Səlim bəy dinmədi. Kərbəlayı Cəfər qeyzlə sinəsini irəli qabartdı. Medalları bir-birinə dəyib cingildədi. Səlim bəy qımışdı.

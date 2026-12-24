@@ -15,7 +15,7 @@ status: DRAFT
 
 «Qüvvəsiz ədalət şikəstdir». Paskal.
 
-Günəşin qürub göylərində qırılıb qalan sarı saçları hələ də işıldayırdı. Hava qaşqabağını tökmüşdü. Çalpapaq dağlardan qovulmuş qara buludlar getgedə Yazının üstündə sıxlaşırdı. Şimşək çaxdıqca göy alışır, Qaroun dərəsi üşütməli qoca kimi titrəyirdi. Tufan pəncəsinə keçən zərif çiçəkləri qoparıb uzaqlara qaçırırdı. Tərəkəmə dəyələrinin kəmərini soyundurub gecələri havada uçurur, alaçıqların cubuğlarını qoparırdı. Dənini başına yığan dəniz zəmilər torpağa laylay yatır, Bala]-Bala qalxırdı. Sel get-gedə bağ-bostanlara cumur, bəndləri-bərələri dağıdır, Həkəri və Bərgüşad çaylarını coşdururdu.
+Günəşin qürub göylərində qırılıb qalan sarı saçları hələ də işıldayırdı. Hava qaşqabağını tökmüşdü. Çalpapaq dağlardan qovulmuş qara buludlar getgedə Yazının üstündə sıxlaşırdı. Şimşək çaxdıqca göy alışır, Qaroun dərəsi üşütməli qoca kimi titrəyirdi. Tufan pəncəsinə keçən zərif çiçəkləri qoparıb uzaqlara qaçırırdı. Tərəkəmə dəyələrinin kəmərini soyundurub gecələri havada uçurur, alaçıqların çubuqlarını qoparırdı. Dənini başına yığan dəniz zəmilər torpağa laylay yatır, Bala]-Bala qalxırdı. Sel get-gedə bağ-bostanlara cumur, bəndləri-bərələri dağıdır, Həkəri və Bərgüşad çaylarını coşdururdu.
 
 Sel kəndin ucqar daxmalarını daha bərk qapazlayırdı. Nəbigilin evi də qorxu altında idi. İri dolular bacadan tökülüb onların ocağını söndürmüşdü. Damda zəif çıraq yanırdı. Alo sevinclə yatağında uzə-nı» bacadan xırıldayan buludlara baxırdı.
 
@@ -23,7 +23,7 @@ Sel kəndin ucqar daxmalarını daha bərk qapazlayırdı. Nəbigilin evi də qo
 
 Gözəl yorğanı ərinin sinəsinə çəkib gülə-gülə dedi:
 
-– Üstünü ört, a kişi, tufandır... Görürsən də, bizim də allahımız var. Elə Be deyirdin ki, hər şey bitdi, tifaqımız dağıldı. Səlim bəy Həcəri sabah Şuşaya aparacaqdı, bəs nə oldu? O şam ki haxdan yanır, bad ilə sönməz. Deyirdin, Topal Mehdikili Sibirə göndərəcək, Nəbini də tutub asacaq. Bəs nə oldu, hə? Allah bizim tərəfimizdədir, a kişi, bizim! Buynuzlu qoçun qisası buynuzsuzda qalmaz. Allah mən deyəni eləsin, ala keçini qurban kəsdirib ətini yeddi evə paylayacağam.
+– Üstünü ört, a kişi, tufandır... Görürsən də, bizim də allahımız var. Elə Be deyirdin ki, hər şey bitdi, tifaqımız dağıldı. Səlim bəy Həcəri sabah Şuşaya aparacaqdı, bəs nə oldu? O şam ki haxdan yanır, bad ilə sönməz. Deyirdin, Topal Mehdigili Sibirə göndərəcək, Nəbini də tutub asacaq. Bəs nə oldu, hə? Allah bizim tərəfimizdədir, a kişi, bizim! Buynuzlu qoçun qisası buynuzsuzda qalmaz. Allah mən deyəni eləsin, ala keçini qurban kəsdirib ətini yeddi evə paylayacağam.
 
 – Qurban kəs, ay arvad, bu tufan bizim xeyrimizədir. Şimşək arabir damın bacası üstündə çaxmaq cəlırdı.
 
@@ -47,9 +47,9 @@ Yoxsa səsim indi kordan gəlirdi. Səlim bəyin bu tufanını görməmiş öls�
 
 – Eybi yoxdur, kirvə, səni gördüm ağrım-zadım yadımdan çıxdı. Otur. Nə yaxşı gəldin, ay bala, uşaqlardan nə xəbər...
 
-– Alo kibrə, hamısı sağ-salamatdır, nigaran qalma. Sağ olsun Həcəri, o olmasaydı, Topal bizi bu mahaldan ilim-ilim itirmişdi. Karapet getməyə tələsirdi. Gecə ikən Həcərin samanlıqda gizlətdiyi silahları, patrondaşları qaçağlara çatdırmalı idi. Dostları Nəbini Papaqlı qayada gözləyəcəkdilər. Bu tufanlı gecədə hər bir dətiğə qaçaqlar üçün qiymətli idi. Karapet Alonun əlini sıxıb ayağa qalxdı.
+– Alo kibrə, hamısı sağ-salamatdır, nigaran qalma. Sağ olsun Həcəri, o olmasaydı, Topal bizi bu mahaldan ilim-ilim itirmişdi. Karapet getməyə tələsirdi. Gecə ikən Həcərin samanlıqda gizlətdiyi silahları, patrondaşları qaçaqlara çatdırmalı idi. Dostları Nəbini Papaqlı qayada gözləyəcəkdilər. Bu tufanlı gecədə hər bir dətiğə qaçaqlar üçün qiymətli idi. Karapet Alonun əlini sıxıb ayağa qalxdı.
 
-– Kibrə, məni gözləyirlər, sonra hamısını sənə dadanışaram. Alo istədi yatağından qalxıb qonağını yola salsın. Lakin Karapet onun qolundan yapışıb üsulluca oturtdu:
+– Kibrə, məni gözləyirlər, sonra hamısını sənə danışaram. Alo istədi yatağından qalxıb qonağını yola salsın. Lakin Karapet onun qolundan yapışıb üsulluca oturtdu:
 
 – Xəstəsən. Alo kibrə, sən məzhəb, tərpənmə.
 

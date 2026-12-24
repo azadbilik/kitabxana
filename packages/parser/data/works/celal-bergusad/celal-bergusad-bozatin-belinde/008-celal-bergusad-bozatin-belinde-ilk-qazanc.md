@@ -23,7 +23,7 @@ status: DRAFT
 
 – Şişi ver mənə görüm. Uşaqlar əllərində çıraq həyət-bacaları dolaşır, qalın çəpərlərdə mürgüləyən sərçələri işıqla çaşdırıb oradaca şişə keçirirdilər. Quşların civil-tısı onları külüşdürürdü. Kərbəlayı Cəfərin oğlu Əbil də onların arasında idi. O bağıra-bağıra yenə kiminsə sərçəsini əlindən alırdı:
 
-– Ver, mən görmüşəm! Ver deyirəm sənə!.. Sərçələr uçuşub Nəbikilin həyətindəki iydəyə doluşurdu. «Qoymaram bizim həyətdə sizi tutalar». Nəbi perikən sərçələrə baxa-baxa yolağaya tərəf getdi:
+– Ver, mən görmüşəm! Ver deyirəm sənə!.. Sərçələr uçuşub Nəbigilin həyətindəki iydəyə doluşurdu. «Qoymaram bizim həyətdə sizi tutalar». Nəbi perikən sərçələrə baxa-baxa yolağaya tərəf getdi:
 
 – Kimsən?
 
@@ -33,7 +33,7 @@ status: DRAFT
 
 – Oğul, elə səni axtarırdım. Bizim dana gəlib çıxmayıb axı... Əgər gətirməmisənsə gedim Molla Əhmədə bir qurdağzı bağladım, canavar dananı yeyər.
 
-– İsmayıl dayı, vallah, mən sizin dananı əlimlə gətirmişəm. Bəlkə Kərbəlayı Cəfərkilin buzovlarına qarışıb? Bayaq Əbilkilin darvazasının ağzında gördüm. Odur ey, Əbil çəpərdən sərçə tutur, ondan xəbər al.
+– İsmayıl dayı, vallah, mən sizin dananı əlimlə gətirmişəm. Bəlkə Kərbəlayı Cəfərkilin buzovlarına qarışıb? Bayaq Əbilgilin darvazasının ağzında gördüm. Odur ey, Əbil çəpərdən sərçə tutur, ondan xəbər al.
 
 – Səni xeyir xəbər olasan, oğul. Qorxdum ki, dana qurd-quşa rast gələ. Ay bala, bəs Məhərrəm hardadır ki, dana-buzovu sən otarırsan? Atan nə əcəb bir o qədər heyvanı sənə ümid olub?
 
@@ -65,11 +65,11 @@ Sahibkar icazə vermir. Kişinin öz malıdır, bilmək istəyir ki, qazancı n�
 
 – Oğlum, görünür, anan qazanı yaxşı yumayıb. Sənin südünə heç kəs su qatmaz, camaatımız halal camaatdır. Yolağada bir neçə qaraltı göründü. Nəbi sevincək atasına baxdı:
 
-– Ata, gəldilər! Arvadlar Alonu dövrəyə aldılar. Beli zənci tükü kimi qıvrılmış ağbirçək bir qarı sərnici Ələyə təri» deyirdi:
+– Ata, gəldilər! Arvadlar Alonu dövrəyə aldılar. Beli zənci tükü kimi qıvrılmış ağbircək bir qarı sərnici Ələyə təri» deyirdi:
 
 Bura bir bax, oğlumun canı haqqı, «Dumanın» olan südü budur. Bizim «Duman» bu gün-sabah quruda-çaq. Allaha and olsun, yelinində nə vardı hamısını çırtdım, balasına heç bir damcı da süd saxlamadım. Alo başını yırğaladı:
 
-– Ayıbdır, ay bacı, kim sənə deyir az süd kətirmisən? Nə qədərdir—allah bərəkət versin, tök qazana. İl quraqlıq keçir, çöldə ot var ki, süd ola?! Qarı sərnici boşaltdı.
+– Ayıbdır, ay bacı, kim sənə deyir az süd gətirmisən? Nə qədərdir—allah bərəkət versin, tök qazana. İl quraqlıq keçir, çöldə ot var ki, süd ola?! Qarı sərnici boşaltdı.
 
 – Nə bilim, dedim, ürəyinizə başqa şey gələr. Bi- Bizim ev haram mal götürmür. O biri arvadlar isə gətirdikləri südü Aloya kostərməyə utandılar.
 
@@ -81,7 +81,7 @@ Bura bir bax, oğlumun canı haqqı, «Dumanın» olan südü budur. Bizim «Dum
 
 – Ata, mənə bir dayça al. Özü də boz olsun. Əbilin boz dayçası kimi. Minib onunla çəpişim.
 
-– Ay oğul!, axı, iki qazan suda dayça verməzlər. Böyuyarsan, onda sənə qaçağan bir at alaram. Əbili də ötərsən. Hələlik bu qazancından atan bir yol gen ala-çaq, sənə qızqaytaran çarıq tikəcək. Naxırçıya əsas çarıq lazımdı. Südün qalanını da yağ elətdirib veverəçəyəm arpaya. Maşallah, daha yekə oğlansan. Mən qoçalıram, bundan sonra ailəni Məhərrəmlə sən dolandıracaqsan. Mehdi hələ körpədir, üç yaşı var. Səkinə də ki, qız xeylağıdır... Yağ satmağa səni də özümlə Xocahan bazarına aparacağam. Sənə fındıq alacağam, noxud alacağam, kişmiş alacağam, tökərsən cibinə, yeyərsən. İndi, oğul!, ayaq üstə durma, yorğunsan, get evə, gör anan sənə nə bişirib. Nəbi atasından təzəcə aralanmışdı ki, Kərbəlayı Cəfərin uzun, qara eybəcər qaraltısını gördü: «Bu, bizim həyətdə nə qayırır?» Kərbəlayı Cəfər, gecə özündən də bədheybət görünən qarağac kötüyünün arxasında dayanmışdı. O, Nəbini kinli nəzərlərlə süzdü: «Ədəbsizin forsuna bax, siçan olmamış dağarcıq dibi yırtır! İndidən şeytançılığa başlayıb. Bu boyu ilə bizə qara yaxır. Mən önün atası ilə danışaram. Hörmət elədikcə adamın başına çıxırlar!» Nəbi evə getdi. Kərbəlayı isə ayağını çəkə-çəkə dadamın üstünə qalxdı. Alo ağasının gəldiyini görüb baş endirdi:
+– Ay oğul!, axı, iki qazan suda dayça verməzlər. Böyuyarsan, onda sənə qaçağan bir at alaram. Əbili də ötərsən. Hələlik bu qazancından atan bir yol gen ala-çaq, sənə qızqaytaran çarıq tikəcək. Naxırçıya əsas çarıq lazımdı. Südün qalanını da yağ elətdirib veverəçəyəm arpaya. Maşallah, daha yekə oğlansan. Mən qocalıram, bundan sonra ailəni Məhərrəmlə sən dolandıracaqsan. Mehdi hələ körpədir, üç yaşı var. Səkinə də ki, qız xeylağıdır... Yağ satmağa səni də özümlə Xocahan bazarına aparacağam. Sənə fındıq alacağam, noxud alacağam, kişmiş alacağam, tökərsən cibinə, yeyərsən. İndi, oğul!, ayaq üstə durma, yorğunsan, get evə, gör anan sənə nə bişirib. Nəbi atasından təzəcə aralanmışdı ki, Kərbəlayı Cəfərin uzun, qara eybəcər qaraltısını gördü: «Bu, bizim həyətdə nə qayırır?» Kərbəlayı Cəfər, gecə özündən də bədheybət görünən qarağac kötüyünün arxasında dayanmışdı. O, Nəbini kinli nəzərlərlə süzdü: «Ədəbsizin forsuna bax, siçan olmamış dağarcıq dibi yırtır! İndidən şeytançılığa başlayıb. Bu boyu ilə bizə qara yaxır. Mən önün atası ilə danışaram. Hörmət elədikcə adamın başına çıxırlar!» Nəbi evə getdi. Kərbəlayı isə ayağını çəkə-çəkə dadamın üstünə qalxdı. Alo ağasının gəldiyini görüb baş endirdi:
 
 – Xoş gördük, Kərbəlayı, necəsiniz? Kərbəlayı Cəfər sir-sifətini zəhərləyib qızıl kəmərindən asılmış xəncərini hirslə yana itələdi və qanlı-qanlı Aloya baxdı:
 
@@ -123,7 +123,7 @@ Alo qəddini düzəltdi:
 
 – Nəbini deyirsiniz?
 
-– hə, hə, onu deyirəm. İndi bura gələndə qabağım-dan keçdi. Atası yerdə kişiyəm, heç saqqala salam da vermədi. Zənnim məni aldadıb. Nəbini ağıllı, fərasətli, başıaşağı uşaq bilirdim. Hələ onu nökər kötürmək istəyirdim, sənə də demişdim. Amma indi qoymaram qapıdan içəri girsin.
+– hə, hə, onu deyirəm. İndi bura gələndə qabağımdan keçdi. Atası yerdə kişiyəm, heç saqqala salam da vermədi. Zənnim məni aldadıb. Nəbini ağıllı, fərasətli, başıaşağı uşaq bilirdim. Hələ onu nökər götürmək istəyirdim, sənə də demişdim. Amma indi qoymaram qapıdan içəri girsin.
 
 – Kərbəlayı, uşaqların canı haqqı, mənim bu işdən xəbərim yoxdur. Nəyə inanırsan and içim ki, mənim oğlum Nəbi Əbilə oğru deyə bilməz. Onun ağzı nədir elə söz danışsın.
 

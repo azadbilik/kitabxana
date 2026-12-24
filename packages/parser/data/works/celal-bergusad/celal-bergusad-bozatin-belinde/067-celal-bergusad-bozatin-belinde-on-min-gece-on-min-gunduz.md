@@ -25,4 +25,4 @@ On min gündüz... on min gecə... Bax beləcə... Şair xalqım nəğmə qoşdu
 
 Bozatım davada pələngdir, pələng! Qızılquş baxışlı, gözləri qəşəng, Belimdə qılıncım, çiynimdə tüfəng, Bozatım, yeri ha, aman günüdür. Həcərin dustaqda yaman günüdür.
 
-On min gündüz... on min gecə... Bax beləcə... Qələm çalıb, yaydım elə hünərini qaçaqların! Son fəsildə, son cümlədə nə gizlədim oxuçumdan, qələmim də ələm olub yas saxladı matəminə qaçaqların!
+On min gündüz... on min gecə... Bax beləcə... Qələm çalıb, yaydım elə hünərini qaçaqların! Son fəsildə, son cümlədə nə gizlədim oxucumdan, qələmim də ələm olub yas saxladı matəminə qaçaqların!

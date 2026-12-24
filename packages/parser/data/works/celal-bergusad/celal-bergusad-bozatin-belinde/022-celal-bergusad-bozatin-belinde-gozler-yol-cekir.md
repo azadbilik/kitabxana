@@ -31,7 +31,7 @@ Hacabud dəvənin belində yırğalanan qoca neftçi Mollu kəndinə çatmamış
 
 – A kişi, burnunu sonra silərsən, əlli ol, cürdəyi silələ gərək.
 
-– Dayı, adından çıxmasın ha, haqqını tökdüm cuvala. Beş girvənkə də mənim qabıma ölçəcəksən. Neft tuluqları boşaldıqca dəvəçi onları bir-birinin üstə çipləyirdi.
+– Dayı, adından çıxmasın ha, haqqını tökdüm çuvala. Beş girvənkə də mənim qabıma ölçəcəksən. Neft tuluqları boşaldıqca dəvəçi onları bir-birinin üstə çipləyirdi.
 
 – Basabas salmayın, yaxşı ağ nöyüt bu qalan tuluq-dadı. Qoca bir qarı Narcanın yoğun, tüklü biləyindən yapışıb silkələdi:
 
@@ -87,13 +87,13 @@ Hacabud dəvənin belində yırğalanan qoca neftçi Mollu kəndinə çatmamış
 
 – Qızım, neçə gündür Aloynan İsmayıl dəmir çarıq geyib düşüb bu Zəngəzur mahalının canına. O rus dostu var ha, Vasili, ona baş çəkiblər, Şahhüseynkilə gediblər, Ələkbərdən xəbər alıblar, yolda qaraçı Lotu Kərimdən soruşublar. Uşaqları gördüm deyən olmadı.
 
-– Gözəl xala, qaçaq elə olar də... Qaçaq gəlib deyəcək ki, mən burdayam?! Neçə dəfə gəlmişəm sizə, Səkinəni bu evdə görə bilmirəm. Elə deyirsən, qonşuda xal-cə toxuyur, nə bilim, bəlkə oduna gedib, o ki qaldı ğaçaq ola. Heç qorxub eləmə.
+– Gözəl xala, qaçaq elə olar də... Qaçaq gəlib deyəcək ki, mən burdayam?! Neçə dəfə gəlmişəm sizə, Səkinəni bu evdə görə bilmirəm. Elə deyirsən, qonşuda xal-cə toxuyur, nə bilim, bəlkə oduna gedib, o ki qaldı qaçaq ola. Heç qorxub eləmə.
 
 – Allah ağzından eşitsin. Vallah, evdə tək dayana bilmirəm. Ürəyim partlayır... Molla Əhməd namazını qılmış olar. Deyirəm, gedib ona bir istixarə elətdirim, ağlın nə kəsir?
 
 – Nə olar.
 
-Həcər saxsı çırağın gözünə dolan qara «munçuqları» çöplə arıtladı, çırağın işığı gücləndi.
+Həcər saxsı çırağın gözünə dolan qara «muncuqları» çöplə arıtladı, çırağın işığı gücləndi.
 
 – Səni işıqlığa çıxasan, qızım. Allah mən deyəni eləsin, mənim də öz muradım var...
 
@@ -109,13 +109,13 @@ Molla Əhməd canamazını təzəcə yığışdırırdı. O, ayağa qalxıb uzun
 
 – Gəl, ay allahın bəndəsi. Xoruz Gözəlin qoltuğunda qığqıldayanda mollanın alıcı gözləri eynəyin altından civə təki işıldamağa başladı: «Deyəsən, lap yekəsindəndir». O, dirəkdən asdığı çırağı götürüb onu xalçanın üstündəki qur’- anın yanına qoydu. Yerini təzədən rahatladı. Gözəl kəlağayısını çənəsindəki çapığın üstünə çəkdi:
 
-– Molla, kəlmişəm bir istixarə elətdirəm; uşaqlardan bərk nigaranam. Molla boğazını bir neçə dəfə arıtdı:
+– Molla, gəlmişəm bir istixarə elətdirəm; uşaqlardan bərk nigaranam. Molla boğazını bir neçə dəfə arıtdı:
 
-– Darıxma, ay allahın fəqir bəndəsi. Qur’ana bəxım görüm. Molla gürzə başına bənzər barmağını qarmağarışıq şıq yazılı bir sətirin üstündə saxlayıb sallaq dodağlarını dönə-dönə səssizcə tərpətdi, qur’anı yavaşca büküb eynəyinin üstündən Gözələ heyrətlə baxdı:
+– Darıxma, ay allahın fəqir bəndəsi. Qur’ana bəxım görüm. Molla gürzə başına bənzər barmağını qarmaqarışıq şıq yazılı bir sətirin üstündə saxlayıb sallaq dodaqlarını dönə-dönə səssizcə tərpətdi, qur’anı yavaşca büküb eynəyinin üstündən Gözələ heyrətlə baxdı:
 
 – Ey allahın bəndəsi, bir az özünü ələ al, səbirli ol, hər şeyin başı səbirdir. Qulağın məndə olsun, sənə bir əhvalat danışım. Günlərin birində bir axund səhrayi-biyabanla gedirmiş. Yolda bir çobana rast olur. Çoban soruşur ki, ay kişi, hardan gəlib, hara gedirsən? Deyir ki, axundluğu qurtarmışam, gedirəm evə. Çoban soruşur ki, indi ki axundluğu qurtarmısan, sənə bir sual verəcəyəm. De görüm, allahın neçə adı var? Axund deyir ki, allahın bir adı var. Çoban gülür:
 
-«Bilmədin, səndən axund olmaz. Gəl mənə bir ay qoyun otar, sənə öyrədim ki, allahın necə adı var». Axundun əlacı kəsilir, başlayır çobana qoyun ötər-otarmağa. Bir ay keçəndən sonra çobandan soruşur ki, əllə-hin necə adı var? Çoban deyir ki, allahın üç adı var. Biri səbirdir, biri şükürdür o biri də zikrdir. Axund gəlir evlərinə, görür ki, arvadının yanında bir oğlan yatıb. İstəyir arvadı öldürsün. Fikirləşir ki, axı, çoban mənə dedi allahın bir adı səbirdir. Səbir eləyim görüm bu nə əhvalatdır. Arvadı durğuzur, görüşürlər... Hesablayıb görürlər ki, uşaq axundun özününküdür. Axund sevinir: «Nə yaxşı səbir eləyib arvadımı öldürmədim». İndi, Gözəl bacı, görürəm, yaman səbirsizsən, bir az səbirli olmaq lazımdır. Allahın bir adı da zikr-dir. Zikr də odur ki, gərək namaz qılasan, dua oxutdu, xumsi-zəkat verəsən, pirdə çıraq andırasan. Gözəl gördü ki, Molla Əhməd sözü saqqıza döndərəçək, odur ki, soruşdu:
+«Bilmədin, səndən axund olmaz. Gəl mənə bir ay qoyun otar, sənə öyrədim ki, allahın necə adı var». Axundun əlacı kəsilir, başlayır çobana qoyun ötər-otarmağa. Bir ay keçəndən sonra çobandan soruşur ki, əllə-hin necə adı var? Çoban deyir ki, allahın üç adı var. Biri səbirdir, biri şükürdür o biri də zikrdir. Axund gəlir evlərinə, görür ki, arvadının yanında bir oğlan yatıb. İstəyir arvadı öldürsün. Fikirləşir ki, axı, çoban mənə dedi allahın bir adı səbirdir. Səbir eləyim görüm bu nə əhvalatdır. Arvadı durğuzur, görüşürlər... Hesablayıb görürlər ki, uşaq axundun özününküdür. Axund sevinir: «Nə yaxşı səbir eləyib arvadımı öldürmədim». İndi, Gözəl bacı, görürəm, yaman səbirsizsən, bir az səbirli olmaq lazımdır. Allahın bir adı da zikr-dir. Zikr də odur ki, gərək namaz qılasan, dua oxutdu, xumsi-zəkat verəsən, pirdə çıraq andırasan. Gözəl gördü ki, Molla Əhməd sözü saqqıza döndərəcək, odur ki, soruşdu:
 
 – Molla, başına dönüm, istixarə hə göstərdi?
 

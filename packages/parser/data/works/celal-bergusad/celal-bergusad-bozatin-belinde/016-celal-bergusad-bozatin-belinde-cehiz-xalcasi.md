@@ -21,7 +21,7 @@ Həcər belə gözəllərə bənzəmirdi. Elçiləri çoxa!-dıqca Şirvanın na
 
 – Ay Xanalı, nə’olar, qoy bu «gəlinciyim» bircə kecə də bizdə qalsın. Yaman işli-güclü qızdır. Heç bilirsən necə dükcə sarıyır, yun darayır, cəhrə əyirir?! Hələ xalası ona xalça toxumaq da öyrədəcək. Maşallah, bizim Səkinədən yaxşı ilmə vurur.
 
-Xanalı min bəhanə gətirib sevinə-sevinə qızını aparardı. Bu «gəlinçik» hələ o vaxtlar xalça toxuya-toxuya Gözəl xalanın söylədiyi nağıllara qulaq asmaq-dan yorulmazdı. Həcər o zaman «gəlincik» sözünün mənasını anlamırdı. Qıza elə gəlirdi ki, o, doğrudan da Gözəl xalanın oyuncaq üçün düzəltdiyi «gəlinciyi-dir». Ancaq bu qız sonralar elə qeyri-adi bir «gəlincik» oldu ki, igidlər bir-birinin üstünə qoşun çəkməli oldular. Tacirlər onun toxuduğu xalçanın sorağı ilə gəzdilər.
+Xanalı min bəhanə gətirib sevinə-sevinə qızını aparardı. Bu «gəlinçik» hələ o vaxtlar xalça toxuya-toxuya Gözəl xalanın söylədiyi nağıllara qulaq asmaqdan yorulmazdı. Həcər o zaman «gəlincik» sözünün mənasını anlamırdı. Qıza elə gəlirdi ki, o, doğrudan da Gözəl xalanın oyuncaq üçün düzəltdiyi «gəlinciyi-dir». Ancaq bu qız sonralar elə qeyri-adi bir «gəlincik» oldu ki, igidlər bir-birinin üstünə qoşun çəkməli oldular. Tacirlər onun toxuduğu xalçanın sorağı ilə gəzdilər.
 
 ...Xocahan bazarı pətək kimi qaynayırdı. Tərəkəmə atlıları dəmirçixananın qabağında balıq çilləkəni təki bir yerə yığışmışdılar. Çəkiclər zindanları cingildədirdi. Səs-küydə söhbət edənlər bir-birini güclə eşidirdilər. Topalın nəməri elə bil kar adamlarla danışırdı:
 
@@ -37,7 +37,7 @@ Xanalı min bəhanə gətirib sevinə-sevinə qızını aparardı. Bu «gəlinç
 
 Nökərbaşı ilə nalbənd arasında hərdən mübahisə düşürdü. Nökərbaşı gödək, kobud, başsız mıxları ğırağə atırdı. Nalbənd isə onları götürüb hirsli-hirsli saydığı mıxlara qarışdırırdı...
 
-– A kişi, mənimlə oynama! Köçəköçdür, tərəkəmə-dən hey almışam. Gör hələ nə qədər gözləyən var?! Səni yaxşı tanıyıram, at milçəyi təki yapışdın qopmayırsan, Nökərlərə de, atları çəksinlər qabağa...
+– A kişi, mənimlə oynama! Köçəköçdür, tərəkəmədən hey almışam. Gör hələ nə qədər gözləyən var?! Səni yaxşı tanıyıram, at milçəyi təki yapışdın qopmayırsan, Nökərlərə de, atları çəksinlər qabağa...
 
 – 9, uşaqlar, atları bura gətirin!
 
@@ -49,13 +49,13 @@ Atın ayağını qaldıranda az qaldı nalbəndin üstünə yıxılsın. Nalbən
 
 – Qorxma, Kərbəlayıya deyərsən ki, atları bu qədər qarana! saxlamaq olmaz. Daş heyvanın dırnağının mayasını yeyib, yonmaq olmur. O günü Nəbinin Bozatını nalladım, maşallah, atın dırnaqları elə bil poladdan tökülüb. Vallah, Nəbinin yerinə mən olsam, onun palını qızıldan kəsdirərəm.
 
-– Ay rəhmətliyin oğlu, Kərbəlayı Cəfərə Nəbinin atını tə’rifləmək olar?! Gündə qoç təki döyüşürlər. Mehtərlər başlarına haranın daşını salsın?! Elə gün olur ki, dərə-təpədə əlli atın nal-mıxı birdən tögülür. Nəbiyə nə var ki, gecə-gündüz Bozatın nazı ilə oynayır.
+– Ay rəhmətliyin oğlu, Kərbəlayı Cəfərə Nəbinin atını tə’rifləmək olar?! Gündə qoç təki döyüşürlər. Mehtərlər başlarına haranın daşını salsın?! Elə gün olur ki, dərə-təpədə əlli atın nal-mıxı birdən tökülür. Nəbiyə nə var ki, gecə-gündüz Bozatın nazı ilə oynayır.
 
 Tərəkəmə atlıları Kərbəlayı Cəfərin qarasına deyinirdilər. «Belə də iş olar, Xocahan bazarında da hamı Topala işləyir».
 
 Şagirdlər nal-mıx kəsir, nalbəndlər at nallayırdılar. Beş nəfər qolu qüvvətli dəmirçi isə Kərbəlayı Cəfərin kavahınlarını, baltalarını, oraqlarını, çinlərini, düsərlərini, kərkilərini, dəhrələrini odlu kürədən çıxarıb zindanın üzərində döyəcləyir, sonra həmin yaraqları ağac təknədəki paslı suya salıb ağızlarını bərkidirdilər. Təknədəki su tərəkəmə atlılarinin qəzəbi təki pıqqıldayırdı.
 
-Bazarın tən ortasında isə şirin xalça alveri kedirdi. Beli qurşaqlı, qızılısaqqal tacirlər əllərində arşın yerə sərilmiş xəlilərin ərtafında fırfıraya dönmüşdülər.
+Bazarın tən ortasında isə şirin xalça alveri gedirdi. Beli qurşaqlı, qızılısaqqal tacirlər əllərində arşın yerə sərilmiş xəlilərin ərtafında fırfıraya dönmüşdülər.
 
 – Gəlin, ə’'ya Xanlıq xalçası burdadır.
 
@@ -65,7 +65,7 @@ Bazarın tən ortasında isə şirin xalça alveri kedirdi. Beli qurşaqlı, qı
 
 Bazarın baş tərəfində qoyun-keçi satırdılar, adam özünü arxacda hiss edirdi. Miz iyi bazarı bürümüşdü. Qaysı satan kim, havalı satan kim, alça satan kim... Səbətlərə daraşan arılar qəribə havalar çalırdı. Düyü taylarına baxanda adamın gözü qaralırdı. Heç kəs düyüyə yaxın düşmürdü. Alıcılar darının, çovdarın, arpanın üstündə tərəzinin bağını qırırdılar. Bazarın baş tərəfində—dəvələr yatan düzə çoxlu adam toplaşmışdı. At sərrafları burada cıdıra çıxmışdılar. Satlıq atları» burunları hörüyə dönmüşdü.
 
-– A kişi, az tə'riflə, bu madyan sinəkirdi, görmür-sən nəfəsi çatmır?!
+– A kişi, az tə'riflə, bu madyan sinəkirdi, görmürsən nəfəsi çatmır?!
 
 – Vallah, billah, sinəgir deyil. Heyvanın ağzını dağa dirəyəndə belə olar də.
 
@@ -95,9 +95,9 @@ Xanalı Karapetə tərs-tərs baxıb əlini ona sarı yumruqladı:
 
 – Atan raxmat...
 
-«Bu ermənilərə üz verəndə astar da istəyirlər. Kecan bazar Qarababalı hampa Sərkisin nökəri Arakel də saqqız təki yapışmışdı yaxamdan: «A kibrə, sən məsəp, bu çömçəni çatdır keçəl Kərimə». Vallah, Hərbə-yayı Cəfər bilsə, yenə məni xoruza yüklər... Nahaq bu dığanın yanına düşdüm. Gör matahını necə tə’rifləyir ey! Mən burda ənbərbu düyüsünü sata bilmirəm, buna bax, elə bil quş dimdiyində bir-bir gətirib, dərmana içində bir kimrik tapmazsan. Alo da düyü torpağını yaxşı vurub. Elə bil düyü şüşədi, adamın üzünə külür». Xanalı əl atıb çuvaldan bir ovuc düyü götürdü.
+«Bu ermənilərə üz verəndə astar da istəyirlər. Kecan bazar Qarababalı hampa Sərkisin nökəri Arakel də saqqız təki yapışmışdı yaxamdan: «A kibrə, sən məsəp, bu çömçəni çatdır keçəl Kərimə». Vallah, Hərbə-yayı Cəfər bilsə, yenə məni xoruza yüklər... Nahaq bu dığanın yanına düşdüm. Gör matahını necə tə’rifləyir ey! Mən burda ənbərbu düyüsünü sata bilmirəm, buna bax, elə bil quş dimdiyində bir-bir gətirib, dərmana içində bir kimrik tapmazsan. Alo da düyü torpağını yaxşı vurub. Elə bil düyü şüşədi, adamın üzünə gülür». Xanalı əl atıb çuvaldan bir ovuc düyü götürdü.
 
-– Gəl ey müştəri, yoxdu qabaq dişləri. Ucuz verə-verəcəyəm, gəl apar!.. «Deyəsən, o cavan tacir mənə sarı kəlir! Tez gəl görüm. Camaat süpürgənin üstə necə dava salır ey...» Xanalı düyünü çuvala atıb əlini çırpdı. Dəmir arşınını qırmızı qurşağına keçirmiş qaqarasaqqal tacir qaz kimi yan basabasa Xanalıya yaxınlaşıb salamsız-kəlamsız soruşdu:
+– Gəl ey müştəri, yoxdu qabaq dişləri. Ucuz verə-verəcəyəm, gəl apar!.. «Deyəsən, o cavan tacir mənə sarı kəlir! Tez gəl görüm. Camaat süpürgənin üstə necə dava salır ey...» Xanalı düyünü çuvala atıb əlini çırpdı. Dəmir arşınını qırmızı qurşağına keçirmiş qarasaqqal tacir qaz kimi yan basabasa Xanalıya yaxınlaşıb salamsız-kəlamsız soruşdu:
 
 – Mollu Xanalı sənsən?
 
@@ -123,7 +123,7 @@ Xanalı Karapetə tərs-tərs baxıb əlini ona sarı yumruqladı:
 
 – Tacir ağa, xeyir ola, neynirsən xalçaya baxıb? Tacir arşınını ətli peysərinə vura-vura irişdi:
 
-– Lə'nət şərə, mən molla deyiləm, ölü üstünə gedəm. Mənimki alıb-satmaqdır. Özüm də dünyanın bütün bazarlarında alışveriş eləyirəm. Parisdən tutmuş Londona kimi Avropanın bütün şəhəri əlimdədir. O şəhərlərdən qız-gəlinlərə əntiqə daş-qaşlar tapıb kətirirəm. O şəhərlərə də Təbriz, türkmən, Xanlıq xalçaları alıb aparıram. İstəyirəm sizdəki xalçanın çeşnisinə baxam. Deyirlər, əntiqə şeydir. Xoşuma gəlsə, o çeşindən yüz dənə xalça toxutduracağam. Avropada bizim xalçaların üstündə baş yarırlar. Tacir qızıl toqqasından asdığı hörümçək toruna bənzər qara xrom kisəsinin ağzını açdı. Oradan bir ovuc gümüş pul çıxarıb bir-bir Xanalının ovcuna saydı.
+– Lə'nət şərə, mən molla deyiləm, ölü üstünə gedəm. Mənimki alıb-satmaqdır. Özüm də dünyanın bütün bazarlarında alışveriş eləyirəm. Parisdən tutmuş Londona kimi Avropanın bütün şəhəri əlimdədir. O şəhərlərdən qız-gəlinlərə əntiqə daş-qaşlar tapıb gətirirəm. O şəhərlərə də Təbriz, türkmən, Xanlıq xalçaları alıb aparıram. İstəyirəm sizdəki xalçanın çeşnisinə baxam. Deyirlər, əntiqə şeydir. Xoşuma gəlsə, o çeşindən yüz dənə xalça toxutduracağam. Avropada bizim xalçaların üstündə baş yarırlar. Tacir qızıl toqqasından asdığı hörümçək toruna bənzər qara xrom kisəsinin ağzını açdı. Oradan bir ovuc gümüş pul çıxarıb bir-bir Xanalının ovcuna saydı.
 
 – Al, bu bir şahı, bu iki şahı, bu üç şahı... Say gör düzdür? Görürsən də, Xocahan bazarında heç kəs düyüyə baxmır. Çəyirtkə bu il Araz qırağında zəmi qoymayıb. Deyirlər, Qıraxtində diş qurtdamağa bircə çöp də yoxdur. Həkəri, Bərdküşad camaatı bazara o qədər ənbərbu düyüsü töküb ki... hamısı da taxıla dəyişir. Məni sənə allah göydən yetirdi... Görürsən, odur ey, bizim nökərlər bazar başında dəvələrin yükünü tuturlar. Di yubanma, onlara de, gəlib düyünü çəkib apar-aparsınlar. Mən də bu günlərdə arvad-uşağı göndərəcəyəm Çəmənyurd yaylağına. Elə yaxşı oldu dost düyüsü aldım. Xanalı tələm-tələsik pulları saydı. Düzdür, tacir bir yerdən düyünü bazar qiymətindən çox ucuz kögötürmüşdü, lakin Xanalı narazı qalmamışdı. Kişinin alverdə səriştəsi yox idi. O, yer şumlamağa, taxıl becərməyə, çəltik əkməyə adət etmişdi. «Gedək, salamat yaylağa çıxaq, orda pulla taxıl taparam, arandan bu boyda yolu yük eləyib aparmağım da özümə qalar». Həcərin xalçası hələ hanada idi, bu gün-sabah kəsəcəkdi. Tacir xalçaya baxanda sevincdən gözləri dörd oldu. Lakin özünü o yola qoymadı. Koramala bənzər ətli barmağını naxışlara sürtə-sürtə sallaq dodaqlarını büzdü:
 

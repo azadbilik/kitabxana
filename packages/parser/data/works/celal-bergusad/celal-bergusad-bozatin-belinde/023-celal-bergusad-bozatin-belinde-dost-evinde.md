@@ -53,7 +53,7 @@ Kinikor Alokilə gələndə Gözəl torbaya bir ovuc düyü, bir ovuc məş, bir
 
 Alo bu xəbəri eşidən kimi bostanda müştərisi yepiçə qaralmış iri xunu qarpızları, şirinliyindən çatlamış alabəzək qovunları dərib xurcuna yığardı. Gecənin birində qovun-qarpız yüklü ulağı qabağına qatıb kirvəsikilə yola düşərdi.
 
-Bu iki ailə arasında ayrıseçkilik olmazdı. İkiüç günlük keçilməz dağ yollarına, neçə deyərlər, dos-luq körpüsü salmışdılar. Gecənin bir aləmində körərdin ki, Kinikor kirvə ulağın yükünü dostunun qapı-qapısında düşürdü.
+Bu iki ailə arasında ayrıseçkilik olmazdı. İkiüç günlük keçilməz dağ yollarına, neçə deyərlər, dos-luq körpüsü salmışdılar. Gecənin bir aləmində görərdin ki, Kinikor kirvə ulağın yükünü dostunun qapı-qapısında düşürdü.
 
 Ay kibrə, deyirlər bu il taxılınız qıt olub, uşaqlara bir az azuqə gətirmişəm.
 
@@ -61,7 +61,7 @@ Kinikor kirvə dünyadan köçəndən sonra da bu iki ailənin mehribanlığı a
 
 ...Arfenik Ələyə balaca bir süfrə açdı. Yavaş, soyutma yumurta, kartof, soğan, duz, bir də zira çayı... Alo elə iştah açmışdı ki!..
 
-– Arfenik bacı, evin ağadan, doyunca yedim. Düzü, bərk açmışdım, neçə gündü yoldayam. Eh... balaca küzəran düzəltmişdim. Kərbəlayı Cəfərin görüm evini allah dağıtsın! Yaylaqda Nəbiyə şər atdı...
+– Arfenik bacı, evin ağadan, doyunca yedim. Düzü, bərk açmışdım, neçə gündü yoldayam. Eh... balaca güzəran düzəltmişdim. Kərbəlayı Cəfərin görüm evini allah dağıtsın! Yaylaqda Nəbiyə şər atdı...
 
 – Alo kibrə, hamısından xəbərdaram. Hə, məzhəb haqqı, mən də sınamışam, həmişə kasıbın saçı qızan-də kündəsi qurtarar. Bizim də dolanacağımız elə Kini-kor ilə getdi. İndi tövləmizə baxasan, dördayaqlıdan bir pişiyimiz də yoxdur. Karapet də gedib özgənin döv-latını saxlayırdı... Nəbiyə görə balası ölmüş Kabla Çapar onu hampaya şeytanladı. İndi cüt, şəpə, yaba satıb başını kirləyir.
 
@@ -73,7 +73,7 @@ Arfenik kövrəlmişdi. Alo onun sözünü kəsmirdi.
 
 Çırağın alovu göz qırpa-qırpa əyilir, düzəlir, titrəyir, içəridəki kölgələri oynadırdı. Arfenik maşa ilə hey ocağı qarışdırırdı.
 
-– Məzhəb haqqı, Alo kibrə, demək yaxşı deyil, bu qor kimi olmuşam. Naxçıvan mahal naçalniki Slavçinski neçə dəfə xəlvəti evimizə soxulub... Yaxşı ki, uşaqları tapa bilmədi. Karapet Nəbikili bizim tövlədəki mağarada gizlətmişdi. Oranı sən görmüsən, e’tibarlı yerdi... Karapetin qardaşı yoxdur, təkdir sığınıb sizin uşaqlara. Neynək, Nəbi də, Mehdi də, Məhərrəm də olsunlar onun qardaşları. Qoy olsunlar dörd qardaş.
+– Məzhəb haqqı, Alo kibrə, demək yaxşı deyil, bu qor kimi olmuşam. Naxçıvan mahal naçalniki Slavçinski neçə dəfə xəlvəti evimizə soxulub... Yaxşı ki, uşaqları tapa bilmədi. Karapet Nəbigili bizim tövlədəki mağarada gizlətmişdi. Oranı sən görmüsən, e’tibarlı yerdi... Karapetin qardaşı yoxdur, təkdir sığınıb sizin uşaqlara. Neynək, Nəbi də, Mehdi də, Məhərrəm də olsunlar onun qardaşları. Qoy olsunlar dörd qardaş.
 
 – Nə deyirəm, allah qayım-qədim eləsin. Bircə qaçaq olub eldən-obadan uzaq düşməsinlər. Gəlib əkində-bi-çində bizə kömək eləsinlər, ev-eşik sahibi olsunlar. Qaçaqlığın axırı yoxdur. İranlı qaçaq Qara Nəbini eşitmisən də?.. Camaat onun ölümünü istəyir. Zalım oğlu goru da soyur, şili də.
 

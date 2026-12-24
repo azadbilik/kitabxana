@@ -31,7 +31,7 @@ Kəndin uçuq-sökük komaları qatı qaranlıq içində can verirdi. Torpağa q
 
 – A qız, qaç Cavad xana xəbər ver qoy atlansınlar! Mənim kürənimi də yəhərlətsin! Qız qızıl kəmər qucmuş incə belini xanın hüzüründə iki qatladı:
 
-– Bəçeşm, ağa! Əhməd xandan çox Kərbəlayı Cəfər havalanmışdı. O, ha patrondaşını yoxlayır, gah tüfənginin çax-çaxmağını şaqqıldadır, gah da xəncərinin dəstəyini sısıxırdı:
+– Bəçeşm, ağa! Əhməd xandan çox Kərbəlayı Cəfər havalanmışdı. O, ha patrondaşını yoxlayır, gah tüfənginin çax-çaxmağını şaqqıldadır, gah da xəncərinin dəstəyini sıxırdı:
 
 – Əbilin canı haqqı, o quldurların hansı əlimə keçsə, kürəyinə qaynar samavar şəlləyərəm! Mən heç kəsə öz atababa torpağımı nəzir deməmişəm!
 
@@ -45,7 +45,7 @@ Kəndin uçuq-sökük komaları qatı qaranlıq içində can verirdi. Torpağa q
 
 – Xan sağ olsun, onu kim bilər. O zalım balası gecə quşudur, gecə quşu!..
 
-– Əgər yatıblarsa, işləri bitdi! Əhməd xan arxası üzülməyən gücünə qürrələnirdi. Lakin ehtiyatı əldən buraxmırdı, karvansaraya isə səssiz girmək mümkün deyildi. Gecənin sakitliyində hər şey xəbərçilərə dönmüşdü. Lap Qarasu çayının özü də səsini ucaltmışdı. Çör-çöplər elə şıqqıldayırdı ki... Gecə quşları qəribə civilti ilə alçaqdan uçuşurdu. İlbizlər öz mahnıları ilə qaranlığı yenə doldurmuşdu. Bə’zi itlər hürə-hürə pişikləri qovub ağaca dırmaşdırırdı. Əgər xan fürsət tapsaydı, tərpənən, dil açan canlıları tutub nəfəsini kəsərdi. Əhməd xan əlində tüfəng yəhərdə oturmuşdu. O, döyüşə hazır vəziyyətdə idi. Qulağının biri karvansarada-rada, o biri isə dostu Kərbəlayı Çəfərdə idi.
+– Əgər yatıblarsa, işləri bitdi! Əhməd xan arxası üzülməyən gücünə qürrələnirdi. Lakin ehtiyatı əldən buraxmırdı, karvansaraya isə səssiz girmək mümkün deyildi. Gecənin sakitliyində hər şey xəbərçilərə dönmüşdü. Lap Qarasu çayının özü də səsini ucaltmışdı. Çör-çöplər elə şıqqıldayırdı ki... Gecə quşları qəribə civilti ilə alçaqdan uçuşurdu. İlbizlər öz mahnıları ilə qaranlığı yenə doldurmuşdu. Bə’zi itlər hürə-hürə pişikləri qovub ağaca dırmaşdırırdı. Əgər xan fürsət tapsaydı, tərpənən, dil açan canlıları tutub nəfəsini kəsərdi. Əhməd xan əlində tüfəng yəhərdə oturmuşdu. O, döyüşə hazır vəziyyətdə idi. Qulağının biri karvansarada-rada, o biri isə dostu Kərbəlayı Cəfərdə idi.
 
 – Xan sağ olsun, o quldur ayıq olsa, bizə əl verməyəcək. Eytiyatlı olmalıyıq. Əhməd xanın kürəni Kərbəlayı Cəfərin köhləninin qulağını dişlədi. Sahibləri davakar atlarının cilovunu yığdılar. Əhməd xan hiddətlə pıçıldadı:
 
@@ -83,7 +83,7 @@ Orda-burda iri qayalardan ağ tüstü qalxırdı, sanki kimsə qayaların üstü
 
 – Açın qollarımı, namərdlər!..
 
-– Azğınlar, arvad-uşağnan nə işiniz var?! Qaçaq Nəbi quyunun dibindən anasının, arvadının fəryadını güclə eşidirdi. O, qəfəsə salınmış pələng təki vurnuxurdu: «Ax... Əhməd xan, əlbət əlimə keçərsən! Oğlunu sinəsinə sıxıb quyudan çıxmaq istədi, lakin vəziyyəti ağır görüb bu fikrindən daşındı; quyulan çıxsaydı, düşmənləri oğlunun da, özünün də başını əzərdilər. Başının üstünü qəfildən alan bu ölümdən qaçıb qurtarmaq lazım idi. Əhməd xanla Cavad xan bir tərəfdən, tacir hacı Fərəcoğlu ilə Kərbəlayı Cəfər də o biri tərəfdən əllərində qılınc quyunun ağağzını kəsdirmişdilər. Xan bağırırdı:
+– Azğınlar, arvad-uşağnan nə işiniz var?! Qaçaq Nəbi quyunun dibindən anasının, arvadının fəryadını güclə eşidirdi. O, qəfəsə salınmış pələng təki vurnuxurdu: «Ax... Əhməd xan, əlbət əlimə keçərsən! Oğlunu sinəsinə sıxıb quyudan çıxmaq istədi, lakin vəziyyəti ağır görüb bu fikrindən daşındı; quyulan çıxsaydı, düşmənləri oğlunun da, özünün də başını əzərdilər. Başının üstünü qəfildən alan bu ölümdən qaçıb qurtarmaq lazım idi. Əhməd xanla Cavad xan bir tərəfdən, tacir hacı Fərəcoğlu ilə Kərbəlayı Cəfər də o biri tərəfdən əllərində qılınc quyunun ağzını kəsdirmişdilər. Xan bağırırdı:
 
 – Te yolun quldurmaşını daşqalaq eləyin! Nəbi lağıma çəkildi. Uşaq sanki təhlükəni hiss etmişdi, daha ağlamırdı. Ata oğlunun əlindəki gül-dəni də alıb tanançasını doldurdu: «Bircə bu gülləyə gümanım gəlir!»
 
@@ -95,7 +95,7 @@ Orda-burda iri qayalardan ağ tüstü qalxırdı, sanki kimsə qayaların üstü
 
 – Düşməndən belə intiqam alarlar! Mənim torpağımı zorla əkənin anasını bax belə ağladaram, belə! Sən idin mənim ev-eşiyimi odlayan?! Əhməd xan qalalar fəth edən sərkərdələr təki özünü çəkmişdi. Sərbazlar quyuya od tökürdülər. Qaçaq Nəbi vəziyəti təhlükəli görüb bir balasının xatirinə quyudan çıxmağı qərara aldı:
 
-– Dayanın!.. Qaçaq Nəbi oğlunu yapıncısına büküb onu od alalmış quyudan çox çətinliklə salamat çıxartdı. Əhməd xan tacir hacı Fərəcoğlu ilə məsləhətləşdi:
+– Dayanın!.. Qaçaq Nəbi oğlunu yapıncısına büküb onu od almış quyudan çox çətinliklə salamat çıxartdı. Əhməd xan tacir hacı Fərəcoğlu ilə məsləhətləşdi:
 
 – Onu diri-diri tutub şahənşaha peşkəş aparacağam. qam. Qoy başına döndüyüm şah özü o quldurun dərisinə saman təpdirsin! Nəbinin alnındakı çapıqdan qan sızırdı. Tacir hacı Fərəcoğlu ilə Kərbəlayı Cəfərə elə bil dünyanı bağışlamışdılar. Əhməd xanın çör gözləri kinayəli gülüşlə dolmuşdu:
 

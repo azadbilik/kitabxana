@@ -13,7 +13,7 @@ status: DRAFT
 ---
 «Sən dostunu mənə göstər, bilim ki, sən neçə adamsan». Azərbaycan xalq məsəli.
 
-Yerölçən Vasili Bortsov bə'zən aylarla Korusa dönməzdi, günləri Zəngəzur dağlarında, kövşənlərində keçirdi. Nəbi də onun kimi. Bu «çöl quşları»nın ilk tanışlığı belə olmuşdur: bahar yenə Yazının boz tornağına çiçəklərdən naxış vurub —Həcər xalçaya nəxış vuran təki. Qoyun-quzu sürüləri yenə yamaclara səpələnib. Nəbi fikirlidir. Tütəyini toqqasına sancıb. Gözü qarakürə qoyundadır, bir də onun körpəsində. Quzu əsir, yumşaq dırnaqlarını torpağa güclə dirəyir, qalxmaq istəyir, bacarmır. Qarakürə dili ilə balasının başını darayır. Zəhmli bir çalağan lap, alçaqdan uçur, kölgəsindən qarakürə hürkür.
+Yerölçən Vasili Bortsov bə'zən aylarla Gorusa dönməzdi, günləri Zəngəzur dağlarında, kövşənlərində keçirdi. Nəbi də onun kimi. Bu «çöl quşları»nın ilk tanışlığı belə olmuşdur: bahar yenə Yazının boz tornağına çiçəklərdən naxış vurub —Həcər xalçaya nəxış vuran təki. Qoyun-quzu sürüləri yenə yamaclara səpələnib. Nəbi fikirlidir. Tütəyini toqqasına sancıb. Gözü qarakürə qoyundadır, bir də onun körpəsində. Quzu əsir, yumşaq dırnaqlarını torpağa güclə dirəyir, qalxmaq istəyir, bacarmır. Qarakürə dili ilə balasının başını darayır. Zəhmli bir çalağan lap, alçaqdan uçur, kölgəsindən qarakürə hürkür.
 
 Mamır yaşmaqlı iri bir qayanın dibində ocaq yeri qaralır. Dörd yana ütülmüş sünbüllər səpələnib. Bir az əvvəl Nəbi həmin ocaqda həm kətəməz bişirmiş, həm də sütül ütmüşdü.
 
@@ -67,7 +67,7 @@ Vasili başını qaldırıb gözlərini təəccüblə Nəbiyə zillədi. Çoban�
 
 – Qaçağan ata oxşayır. Çölçünün də atı olmadı, heç nə!.. O Dəmir də mənimkidir. Gör, Bozatla neçə iyləşirlər ey...
 
-– Belədir də, qardaş, insan dilləşə-dilləşə, heyvan iyləşə-iyləşə... Nəbi eşitmişdi ki, Vasili Bortsov yer ölçəndə çox vaxt yoxsulların tərəfini saxlayır. O, ilk baxışdan Nəbinin xoşuna gəlmişdi. Sarışın sifəti həmişə qayğılı olardı. Özü də səliqəli geyinərdi. Bə’zi rus cavanları təki bığ buraxmağa, çənəsində bir topa saqqal saxlamağa adət etmişdi. Çölçü olduğuna görə uzunboğaz çəkməsini dizlərinə qədər qaldırar, dar şalvar geyər, qara quzu dərisindən tikdirdiyi gödəkçəsini çiy nından yerə qoymazdı. Belindəki qoşa kəməri, çiynindəki tüfəngi onu ovçuya oxşadardı. Qoca, Vasilinin bütün şeylərini iri bir qayanın kölgəsinə yığmışdı. Özü isə ağacına söykənib, demisini közərdirdi. Vasili bağlamasını açdı. Qəribə bir aparat cıxarı», ora-burasını nizamladı, Nəbini hədəfə aldı.
+– Belədir də, qardaş, insan dilləşə-dilləşə, heyvan iyləşə-iyləşə... Nəbi eşitmişdi ki, Vasili Bortsov yer ölçəndə çox vaxt yoxsulların tərəfini saxlayır. O, ilk baxışdan Nəbinin xoşuna gəlmişdi. Sarışın sifəti həmişə qayğılı olardı. Özü də səliqəli geyinərdi. Bə’zi rus cavanları təki bığ buraxmağa, çənəsində bir topa saqqal saxlamağa adət etmişdi. Çölçü olduğuna görə uzunboğaz çəkməsini dizlərinə qədər qaldırar, dar şalvar geyər, qara quzu dərisindən tikdirdiyi gödəkçəsini çiy nından yerə qoymazdı. Belindəki qoşa kəməri, çiynindəki tüfəngi onu ovçuya oxşadardı. Qoca, Vasilinin bütün şeylərini iri bir qayanın kölgəsinə yığmışdı. Özü isə ağacına söykənib, demisini közərdirdi. Vasili bağlamasını açdı. Qəribə bir aparat çıxarı», ora-burasını nizamladı, Nəbini hədəfə aldı.
 
 – Tərpənmə, qardaş. Nəbinin dodaqları qaçdı:
 
@@ -103,7 +103,7 @@ Nu... yaqşi.
 
 – Düz deyirsən, dostum, musiqi başqa aləmdir. İskandar Zülqərneyin buynuzunu da bütün dünyaya yayan bu qamış tütək olmuşdur... Mən bu tütəkdən təzəsini düzəldərəm. Bunu sən götür. Qoy yadigar olsun. Vasili sevincək tütəyi alıb diqqətlə baxdı, baxdı... Dodağına yaxınlaşdırdı, çalmaq istədi, bacarmadı.
 
-– Al, qardaş, yalın dilini anası bilər. Tütəyin ahı zəmilərin xışıltısına qarışdı. Elə bil kimsə vaxtı ilə millətin bütün kədərini, dərdini bu qamış tütəyə doldurubmuş. Zəmilər də, xınalı qayalar da, çiçəkləyən torpaq da sanki dilə gəlib Nəbiyə deyirdi: «Bu ağır kədəri əritməkdə sən tək deyilsən, indi sənin məslək dostun var, böyük arxan var!» Vasili fikirləşirdi: «Bəs mən nə bağışlayım ki, dostumun ürəyinçən olsun?» Axı onun nəyi vardı Ayna- Aynalıdan başqa! O, cəld tüfəngini çiynindən aşırıb şəstlə Nəbiyə uzatdı:
+– Al, qardaş, yalın dilini anası bilər. Tütəyin ahı zəmilərin xışıltısına qarışdı. Elə bil kimsə vaxtı ilə millətin bütün kədərini, dərdini bu qamış tütəyə doldurubmuş. Zəmilər də, xınalı qayalar da, çiçəkləyən torpaq da sanki dilə gəlib Nəbiyə deyirdi: «Bu ağır kədəri əritməkdə sən tək deyilsən, indi sənin məslək dostun var, böyük arxan var!» Vasili fikirləşirdi: «Bəs mən nə bağışlayım ki, dostumun ürəyincən olsun?» Axı onun nəyi vardı Ayna- Aynalıdan başqa! O, cəld tüfəngini çiynindən aşırıb şəstlə Nəbiyə uzatdı:
 
 – Al, qardaş, gərəyin olar.
 

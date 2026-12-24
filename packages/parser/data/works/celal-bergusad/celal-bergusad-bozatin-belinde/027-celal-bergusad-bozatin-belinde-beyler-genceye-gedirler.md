@@ -21,13 +21,13 @@ Torpağa ilmə vuran körpə zəmilər, orda-burda qaralan ocaq yerləri, kösö
 
 – ...
 
-– Səninləyəm, bir bu yerlərə baxsana! Çopur Məmməd bəyi daxili bir qorxu bürümüşdü. O, Topalla olan mübahisəsini «Qanlı düz»də təzələmək istəmirdi. Atının cilovunu buraxıb, gözünə qor dolan adamlar təki kirpiklərini tez-tez çalırdı. Kərbəlayı-nı isə elə bil zəhərləmişdilər. Hərdən qamçısını köhləninin sağrısına şappıldadıb dostunun heyfi-ni ondan alırdı. Yolun kənarında bir neçə keçəl quzğun öldürülmüş heyvanın ətini didişdirirdi. Bəylər quzğunların bəy-ründən keçəndə burunlarını dəsmalla tutub atlarını məhmizlədilər. Topal dözməyib söhbəti yenə təzələdi:
+– Səninləyəm, bir bu yerlərə baxsana! Çopur Məmməd bəyi daxili bir qorxu bürümüşdü. O, Topalla olan mübahisəsini «Qanlı düz»də təzələmək istəmirdi. Atının cilovunu buraxıb, gözünə qor dolan adamlar təki kirpiklərini tez-tez çalırdı. Kərbəlayını isə elə bil zəhərləmişdilər. Hərdən qamçısını köhləninin sağrısına şappıldadıb dostunun heyfini ondan alırdı. Yolun kənarında bir neçə keçəl quzğun öldürülmüş heyvanın ətini didişdirirdi. Bəylər quzğunların bəy-ründən keçəndə burunlarını dəsmalla tutub atlarını məhmizlədilər. Topal dözməyib söhbəti yenə təzələdi:
 
 – Məmməd bəy, bilirsən ki, mən sənə arxayınam. Səlim bəy də bu işi sənə tapşırıb, gərək mənə əməlli-başlı kömək eləyəsən.
 
 – Nə kömək, Kərbəlayı ?—deyə Çopur dostuna çəpəki baxdı.—Mənim əlimdən nə gəlir—hamısını eləmişəm, yenə eləyəcəyəm! Dedin, Mehdini tut—tutduq. Dedin Karapeti tut—tutduq. Dedin Məhərrəmi tut— onu da tutduq. Neçə vaxtdır onları dilsiz heyvan kimi salmısan kahaya. Sənə ki, bunun üstündə bir söz deyən yoxdur! Alonu da həftə səkkiz, mən doqquz göndərirsən biyara.
 
-Canı bərkdir, ölmür, görünür, adı allahın siyahısından çıxıb, yoxsa, çoxdan kəbərmişdi.
+Canı bərkdir, ölmür, görünür, adı allahın siyahısından çıxıb, yoxsa, çoxdan gəbərmişdi.
 
 – Məmməd 62, bunlar öz yerində... mən səndən dünyalar qədər razıyam. Qaldı o urus gədəsi Vasqadır, nədir, istəmirəm o kafir murdar ayağını bir də mənim torpağıma bassın! Çopurun yaralı qolu sancdı. O, alt dodağını dişləri arasına alıb, gözlərini yumdu.
 
@@ -41,7 +41,7 @@ Canı bərkdir, ölmür, görünür, adı allahın siyahısından çıxıb, yoxs
 
 – Yox, ağa.
 
-– Kəs səsini, küçük! Bir həftədir burda dümələnirsiniz! Balam, qoruqçuluq eləyə bilmirsiniz, çıxın kedin xarabanıza da. Gərək Alonun düyəsini, zəmiyə düşanda güllə ilə mən vuraydım?! Bəs siz harda ölmüşdünüz?
+– Kəs səsini, küçük! Bir həftədir burda dümələnirsiniz! Balam, qoruqçuluq eləyə bilmirsiniz, çıxın gedin xarabanıza da. Gərək Alonun düyəsini, zəmiyə düşanda güllə ilə mən vuraydım?! Bəs siz harda ölmüşdünüz?
 
 Nökər mızıldandı:
 
@@ -83,7 +83,7 @@ Heybənin yanında qovun tumları koma-koma göyərmişdi.
 
 – Məmməd bəy, bundan sonra Kərbəlayı Cəfər şikayət eləsə, gəlməyəcəyəm. Axırda saqqız ağacına da möhür vurdurdu.
 
-– Öz işindir, biz də sənə «zəhmət» vermərik. Nökərlər yerlərindən tərpənməyib mübahisəyə qulaq verirdilər. Kərbəlayı Cəfəri elə bil təndirdən cıxarmışdılar. Çopurun isə sir-sifətində qan qalmamışdı, arabir şikəst qolu əsirdi. Ələkbər saqqızın dibində daşdan qalaq qururdu. Nökərlərin əlacı olsaydı qalağı Kəpəz dağına döndərərdilər. Kərbəlayı Cəfər Ələkbərin üstünə yeriyib təpiklə onun peysərindən vurdu. Ələkbər yerə sərildi. Topal qalağı ayaqları ilə uçurub dağıtdı. Kərbəlayı Cəfər qanını qaşığa qoymuşdu. Vasili heç bir şey olmayıbmış kimi, soyuqqanlılıqla xəritəsini çantasına qoydu. Ələkbəri aradan çıxarmaq lazım idi, yoxsa Kərbəlayı yerölçənin heyfini ondan alardı.
+– Öz işindir, biz də sənə «zəhmət» vermərik. Nökərlər yerlərindən tərpənməyib mübahisəyə qulaq verirdilər. Kərbəlayı Cəfəri elə bil təndirdən çıxarmışdılar. Çopurun isə sir-sifətində qan qalmamışdı, arabir şikəst qolu əsirdi. Ələkbər saqqızın dibində daşdan qalaq qururdu. Nökərlərin əlacı olsaydı qalağı Kəpəz dağına döndərərdilər. Kərbəlayı Cəfər Ələkbərin üstünə yeriyib təpiklə onun peysərindən vurdu. Ələkbər yerə sərildi. Topal qalağı ayaqları ilə uçurub dağıtdı. Kərbəlayı Cəfər qanını qaşığa qoymuşdu. Vasili heç bir şey olmayıbmış kimi, soyuqqanlılıqla xəritəsini çantasına qoydu. Ələkbəri aradan çıxarmaq lazım idi, yoxsa Kərbəlayı yerölçənin heyfini ondan alardı.
 
 – Ələkpər, atını min gedək, vaxtdır. Ələkbər atların cilovunu budaqdan açdı. Atlandılar. Vasili sakit səslə dedi:
 

@@ -25,7 +25,7 @@ Həcər xanım atın başını həyətində üç gözlü hündür çardaq olan k
 
 – Özün bilən məsləhətdir. Sən bu yerlərin adamlarına məndən yaxşı bələdsən.
 
-Şeyx yaşadığı əsri boğazlayıb dizlərinin altına qoymuşdu. Lakin dağ təkəsindən cəld, qamçıya bənzər bu qocaya heç kəs altmış beş-yetmiş yaş verməzdi. Kitab təki yığcam bədənində igidlərin gücü gizlənmişdi. Ətsiz üzü, enli alnı, ağıllı gözləri həmişə qayğılı görünərdi. Qəribə qaşları vardı. Elə bil kimsə ağ, yoğun bir sapı gözlərinin bulağından başlayıb gözünün üstü ilə qulağınaçan çəkmişdi. Şeyx həmişə sağ-qalını qırqovul qanadıtək qızardıb qurşağacan uzə-dardı. Dodağına düşmüş noxud boyda ziyilini bircə dəfə görən adam onu əlli ildən sonra belə tanıya bilərdi.
+Şeyx yaşadığı əsri boğazlayıb dizlərinin altına qoymuşdu. Lakin dağ təkəsindən cəld, qamçıya bənzər bu qocaya heç kəs altmış beş-yetmiş yaş verməzdi. Kitab təki yığcam bədənində igidlərin gücü gizlənmişdi. Ətsiz üzü, enli alnı, ağıllı gözləri həmişə qayğılı görünərdi. Qəribə qaşları vardı. Elə bil kimsə ağ, yoğun bir sapı gözlərinin bulağından başlayıb gözünün üstü ilə qulağınacan çəkmişdi. Şeyx həmişə sağ-qalını qırqovul qanadıtək qızardıb qurşağacan uzə-dardı. Dodağına düşmüş noxud boyda ziyilini bircə dəfə görən adam onu əlli ildən sonra belə tanıya bilərdi.
 
 Şeyx itlərin səsini eşitcək özünü alt tuman-göynəkdə eyvana atdı. Bu zaman Həcərgil atdan təzəcə düş-muşdu.
 

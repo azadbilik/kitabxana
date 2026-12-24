@@ -15,9 +15,9 @@ status: DRAFT
 
 Bəylərin başı söhbətə qarışmışdı. Birdən iri bir dovşan özünü yolun üst tərəfindən faytonun təkərlərinə atdı. Qara, sallaqqulaq bir tula dovşanın dalınça cumdu. Atlar ürkdü. Təkərlər əldə səkkiz yazdı. Qoca bu dəfə də cəld tərpəndi; əgər cilovu yığmasaydı, bəylər Xanalının ala öküzü kimi dağdan uçardı. Kərbəlayı Cəfər hamının əvəzindən faytonçunu danla-yirdi:
 
-– Qurbağaköz köpək oğlu! Səndən gözüm su içmir. Sən Qaçaq Nəbinin çasususan! Faytonçu susmaqla canını qurtardı. Dovşanı təkcə tula qovmurdu. Onun arxasınca birçəklərinə xına qoymuş hündür, çalpapaq bir ovçu da düşmüşdü. Ovçunun əlcəkli əlinin üstündə qızılquş vardı. Arabir tüfəngini dovşana tərəf tuşlayıb var gücü ilə qışqırırdı:
+– Qurbağaköz köpək oğlu! Səndən gözüm su içmir. Sən Qaçaq Nəbinin çasususan! Faytonçu susmaqla canını qurtardı. Dovşanı təkcə tula qovmurdu. Onun arxasınca bircəklərinə xına qoymuş hündür, çalpapaq bir ovçu da düşmüşdü. Ovçunun əlcəkli əlinin üstündə qızılquş vardı. Arabir tüfəngini dovşana tərəf tuşlayıb var gücü ilə qışqırırdı:
 
-– A Qumaş, tut! A Qumaş, qoyma! Tula dovşanı qovub faytonun qabağına çıxartdı. Güllə açıldı. Əldən düşmüş dovşan gah yolun altına, gah da üstünə diyirlənirdi. Yazıq heyvan canını tulanın iti dişlərindən, qızılquşun neştər çaynaqlarından, çalpapaq ovçunun alışan gözlərindən xilas etmək istəyirdi. Faytondakılar elə bil maraqlı bir tamaşaya baxırdılar. Səlim bəy tapançanı qoburundan çıxarıb ayaqa çəkdi.
+– A Qumaş, tut! A Qumaş, qoyma! Tula dovşanı qovub faytonun qabağına çıxartdı. Güllə açıldı. Əldən düşmüş dovşan gah yolun altına, gah da üstünə diyirlənirdi. Yazıq heyvan canını tulanın iti dişlərindən, qızılquşun neştər caynaqlarından, çalpapaq ovçunun alışan gözlərindən xilas etmək istəyirdi. Faytondakılar elə bil maraqlı bir tamaşaya baxırdılar. Səlim bəy tapançanı qoburundan çıxarıb ayağa çəkdi.
 
 – Ağalar, bu dovşan, deyəsən, bizimlə gizlənpaç oynayır.
 
@@ -25,7 +25,7 @@ Bəylərin başı söhbətə qarışmışdı. Birdən iri bir dovşan özünü y
 
 – Afərin, naçalnik, afərin!
 
-– Əşi, sən əsil ovçuymuşsan ki!.. Dovşanın tükü sovruldu. Yazıq heyvan güllə acıyanda özünü bir boy atıb xilas olmaq istədisə də bacarmadı. Qumaş onu göydə iti dişlərinə keçirmişdi. Qızılquş dərhal şığıdı, ovu tuladan alıb məğrurməğrur sahibinin çiyninə qondu. Çalpapaq ovçu faytondakıların gözünə görünməmək üçün dərəyə tərəf «ötürüldü. Bu hadisə elə gözlənilməz oldu ki... Dostlarının gülümsər gözləri qırpılmadan Səlim bəyə baxırdı. Elə bil buludların arasında güclə közərən günəşdən işıq alırdılar. Səlim bəy isə tapançasının lüləsini üfürüb təmizləməklə məşqul idi.
+– Əşi, sən əsil ovçuymuşsan ki!.. Dovşanın tükü sovruldu. Yazıq heyvan güllə acıyanda özünü bir boy atıb xilas olmaq istədisə də bacarmadı. Qumaş onu göydə iti dişlərinə keçirmişdi. Qızılquş dərhal şığıdı, ovu tuladan alıb məğrur-məğrur sahibinin çiyninə qondu. Çalpapaq ovçu faytondakıların gözünə görünməmək üçün dərəyə tərəf «ötürüldü. Bu hadisə elə gözlənilməz oldu ki... Dostlarının gülümsər gözləri qırpılmadan Səlim bəyə baxırdı. Elə bil buludların arasında güclə közərən günəşdən işıq alırdılar. Səlim bəy isə tapançasının lüləsini üfürüb təmizləməklə məşqul idi.
 
 Kərbəlayı Cəfər əlini Səlim bəyin zərli epoletinin üstünə qoyub gülümsədi:
 
@@ -61,7 +61,7 @@ Kərbəlayı Cəfər:
 
 Səlim bəy xəncərini yana itələyib yerini faytonda rahladı, gözlərini Şuşanın dolaylarında gəzdirdi.
 
-– Ağalar, Qaçaq Nəbi özünə böyük dəstə düzəldib. Tumaslı Allahverdi, Telli Qara, Tunc Vəli, gəncəli İsmayıl, mollu Kərim, Xıdır, Karapet... nə bilim kimlər, kimlər... Deyirlər Nəbinin dəstəsində iyirmi beş qaçaq var. hələ eşitdiyimə görə başkəndli hüseyn də o quldurun dəstəsinə qoşulmaq istəyir. Demək, düşmən güclüdür. Buna görə də qubernator həzrətlərin-dən bu dəfə beş yüz kazak almışam. Gərək biz qubernatorun e’timadını doğruldaq. Bir əlimizdə silah, o biri əlimizdə qur’an... başqa çıxış yolumuz yoxdur.
+– Ağalar, Qaçaq Nəbi özünə böyük dəstə düzəldib. Tumaslı Allahverdi, Telli Qara, Tunc Vəli, gəncəli İsmayıl, mollu Kərim, Xıdır, Karapet... nə bilim kimlər, kimlər... Deyirlər Nəbinin dəstəsində iyirmi beş qaçaq var. hələ eşitdiyimə görə başkəndli hüseyn də o quldurun dəstəsinə qoşulmaq istəyir. Demək, düşmən güclüdür. Buna görə də qubernator həzrətlərindən bu dəfə beş yüz kazak almışam. Gərək biz qubernatorun e’timadını doğruldaq. Bir əlimizdə silah, o biri əlimizdə qur’an... başqa çıxış yolumuz yoxdur.
 
 Elə bu zaman qatı dumanın içindən sir-sifəti qızarmış, qurdköz bir çapar çıxdı. O, bəd xəbər aparan adama oxşayırdı. Səlim bəyi tanıyan kimi cilovu yıqdı. Faytonçu dərhal atların başını yolun kənarı-
 

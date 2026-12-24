@@ -41,7 +41,7 @@ Ay allah, hardasan? Topal xəstənin başına bir şallaq ilişdirdi:
 
 – Ay Gözəl, ciyərim od tutub... mənə bir qurtum su.
 
-– Su olmaz! Gözəl damın dirəyindən asdığı balaca ağ torbanı aldı. Torbadan bir ovuc kəklikotu götürüb ocaqda qaynayan qulpu sınıq qara aftafaya atdı... Alonun sifəti qarlı çöllərə oxşayırdı, o, küclə udqunurdu. Ben olsaydı pərəvana keçirdiyi orağı qapıb bəylərin boynunu üzərdi. Gözəlin hıçqırığını eşidən-də ona sanki haradansa qüvvə kəldi. Yerin içində oturub yanındakı küpələrdən birini götürdü:
+– Su olmaz! Gözəl damın dirəyindən asdığı balaca ağ torbanı aldı. Torbadan bir ovuc kəklikotu götürüb ocaqda qaynayan qulpu sınıq qara aftafaya atdı... Alonun sifəti qarlı çöllərə oxşayırdı, o, küclə udqunurdu. Ben olsaydı pərəvana keçirdiyi orağı qapıb bəylərin boynunu üzərdi. Gözəlin hıçqırığını eşidəndə ona sanki haradansa qüvvə kəldi. Yerin içində oturub yanındakı küpələrdən birini götürdü:
 
 – Çıxın evimdən, azğınlar! Arvadı niyə itələyib ocağa yıxırsınız?! Bizi yiyəsiz görmüsünüz?! İlan ulduz görməyincə ölməz! Qoy Nəbi gəlib çıxsın... Kərbəlayı Cəfər Alonun qulağından tutub dartdı:
 

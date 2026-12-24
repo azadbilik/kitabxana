@@ -11,7 +11,7 @@ order: 14
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«İnsan təbiətdən mərhəmət gözləməməlidir, istədiyini ondan almalıdır». Miçurin. Təbiət qəribədir: hərdən mehriban ana kimi elə rəhmdil, elə səxavətli olur ki, ona namərd deməyə adamın dili gəlmir. Heç bilmirsən yoxsullara qənim kəsilən boranı, şaxtanı nə vaxt qovdu. Heç bilmirsən onun yerini güllü-çiçəkli bahara nə vaxt verdi. Heç bilmirsən göylərdəki sehrli buludları qabağına qatıb tarlalara nə vaxt gətirdi; onların mərçanlarını oğurlayıb yaşıl zəmilərə, əlvan düzlərə, bərəkətli bağlara nə vaxt səpdi, kəndlinin qabarlı əlləri təki çat-çat olmuş səhralara nə vaxt can verdi.
+«İnsan təbiətdən mərhəmət gözləməməlidir, istədiyini ondan almalıdır». Miçurin. Təbiət qəribədir: hərdən mehriban ana kimi elə rəhmdil, elə səxavətli olur ki, ona namərd deməyə adamın dili gəlmir. Heç bilmirsən yoxsullara qənim kəsilən boranı, şaxtanı nə vaxt qovdu. Heç bilmirsən onun yerini güllü-çiçəkli bahara nə vaxt verdi. Heç bilmirsən göylərdəki sehrli buludları qabağına qatıb tarlalara nə vaxt gətirdi; onların mərcanlarını oğurlayıb yaşıl zəmilərə, əlvan düzlərə, bərəkətli bağlara nə vaxt səpdi, kəndlinin qabarlı əlləri təki çat-çat olmuş səhralara nə vaxt can verdi.
 
 Təbiət nədənsə bu il Mollu camaatının başına tərs oyun açırdı. O, qışda qılıncını Kərbəlayı Cəfər təki siyirib yoxsulların mal-qarasının başını kəsmişdi. Yazda isə gözlərinin yaşını qurutmamışdı. Elə ki zəmilər sünbülləndi, göydən bir damcı da düşmədi, yaşıl örpəyi yanmış dərə-təpələrin daşı üzə çıxır, arpa, buğda, darı zəmiləri qovrulurdu. Göyün üzünə bulud gələndə el-oba sevinirdi:
 
@@ -29,7 +29,7 @@ Molla Əhmədin isə bayramı idi. Qırmızı qurşağı belinə gəlmirdi. Peys
 
 Gözəl də, Alo da evlərində qab-qaçaq qoymamışdı. Məcməyidən başqa su tutan nə ki qab vardı, hamısını aparıb Daşlı düzdəki arpa zəmilərinin böyrünə düzmüşdülər. Kərbəlayi Cəfər isə arpa, buğda, darı zəmilərinin dörd böyründə gölməçələr düzəltdirmişdi. Tuluq yüklü dəvələr, qatırlar, atlar gecə-gündüz bu gölməçələrə hey su daşıyırdı.
 
-Mollu camaatı «oyun» qalmamışdı çıxartmasın. Hər axşam-səhər çayın qırağında eşşək başı yuyan cavanların hay-küyü eşidilirdi. Nəbi qoyunları suata gətirəndə tay-tuşlarının bu qəribə oyunlarına külürdü:
+Mollu camaatı «oyun» qalmamışdı çıxartmasın. Hər axşam-səhər çayın qırağında eşşək başı yuyan cavanların hay-küyü eşidilirdi. Nəbi qoyunları suata gətirəndə tay-tuşlarının bu qəribə oyunlarına gülürdü:
 
 – Ədə, özünüzə iş tapın... Eşşək başı yumaqla heç yağış yağdırmaq olar?! Əgər bu mümkün olsaydı, keçən il Molla Əhməd öz bağ-bostanını yandırmazdı, qara eşşəyinin başını yuyub yağış yağdırardı.
 
@@ -41,7 +41,7 @@ Bir neçə gün bundan əvvəl: «Mən anamın ilkiyəm, ağzı qara tülküyəm
 
 Qoduya qaymaq gərək, Qablara yaymaq gərək, Qodu gün çıxarmasa Gözlərin oymaq gərək!
 
-Həyətlərə bölük-bölük yarıçılpaq uşaqlar tökülüşmüşdülər. Onlar arvadları qodu ilə hədələyir, toyuğ, yumurta, yağ almayınca əl çəkmirdilər.
+Həyətlərə bölük-bölük yarıçılpaq uşaqlar tökülüşmüşdülər. Onlar arvadları qodu ilə hədələyir, toyuq, yumurta, yağ almayınca əl çəkmirdilər.
 
 Çatma, çatma, çatmaya, Çatma yerə batmaya.
 
@@ -63,7 +63,7 @@ Nəbi Bozatı birbaş nəyətə sürdü. Atı tövləyə çəkib, axuru yonca il
 
 Kərbəlayı ağzında demi sürahıya söykənib gözaltı Nəbiyə baxırdı. İsmayıl Nəbi ilə dərdləşirdi. Kərim də onların yanında dayanmışdı. İsmayıl deyirdi:
 
-– Oğul!, Molla Əhməd bizi yaman qorxudub. Gah deyir ki, il siçan üstündə təhvil olub, göydən bəla kələçək; gah da deyir ki, Dəccal gəlib dünyanı dağıda-çağ! Sahibi-əzzaman zühur edəcək... Deyəsən, mollanın sözü düz çıxır. Sel-su olan-qalan dirriyimizi də əli-əlimizdən alır. Allah axırını xeyir eləsin... Gəlmişik Kərbəlayı Cəfərə diləyə.
+– Oğul!, Molla Əhməd bizi yaman qorxudub. Gah deyir ki, il siçan üstündə təhvil olub, göydən bəla gələcək; gah da deyir ki, Dəccal gəlib dünyanı dağıda-çağ! Sahibi-əzzaman zühur edəcək... Deyəsən, mollanın sözü düz çıxır. Sel-su olan-qalan dirriyimizi də əli-əlimizdən alır. Allah axırını xeyir eləsin... Gəlmişik Kərbəlayı Cəfərə diləyə.
 
 – Taxıla?
 
@@ -79,7 +79,7 @@ Kərbəlayı əda ilə zəli qaşlarını dartdı:
 
 – Görürsünüz də, kəsməklə işi yoxdur. Molla Əhməd yaxşı deyir ki, dünyanın axırıdır. Dəccal gəlib ələmi yerlə-yeksan edəcək!—Kərbəlayı demisini çallaşmış-mış bığlarında gəzdirə-gəzdirə sözünə davam etdi:— Ərənlər üçəcən deyib, demək, qodudan kar aşmadı. Bircə qalıb keçəl başı düymək, onu da düyün görək axırı necə olacaq. Əməlisaleh adam olsanız, allah bəlkə üzünüzə baxdı. Camaat bir ağızdan dedi:
 
-– Allah ağzından eşitsin, Kərbəlayı!.. Bir az tataxıl ver, aparıb üyüdək. Kənddə hələ peşqurd eləyən yoxdur. Kərbəlayı «taxıl» sözünü eşidəndə bozardı:
+– Allah ağzından eşitsin, Kərbəlayı!.. Bir az taxıl ver, aparıb üyüdək. Kənddə hələ peşqurd eləyən yoxdur. Kərbəlayı «taxıl» sözünü eşidəndə bozardı:
 
 – Camaat, bunun hamısının günahı sizin özünüzdədir. Ağanın üzünə qayıdanda belə olar də! Görün bu lüt Alonun oğlu məndən nə istəyir?!—Kərbəlayı bir az hikkələnib demisini silkələdi.—Ə, bala, az mənnən qaşıq döyüşdür! Qışda tövlədə it əvəzinə qurd saxla-dinmirəm! Otumu yetim-yütümə paylayırsan— dinmirəm! Qoyun-quzumu daşbaşa salırsan—dinmirəm. Bayaq da qışlaqda... İsmayıl, başını aşağı salıb dodaqaltı pıçıldadı: «Yəqin, məni deyir ha!..» heç kəsin dinmədiyin görən Kərbəlayı bir az da qızışdı:
 

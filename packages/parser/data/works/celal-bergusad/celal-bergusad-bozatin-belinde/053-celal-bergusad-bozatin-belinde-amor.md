@@ -45,19 +45,19 @@ Qoca dərviş onların narazılığını hiss edib tez çənə» Əlidən, həzr
 
 Çıqqırını çıxaran yox idi. Dodaqlar şirinliyindən partlayan qovun təki açıla qalmışdı. Ağaran dişlər qovun tumuna oxşayırdı.
 
-Qoca dərviş səsinin gur yerinə salıb təbərzinini yeyenə başının üstünə qaldırdı: «Yahu!.. Ya Əli!.. Əli yolunda!» deyə-deyə haraya bir reyhan yarpağı payladı.
+Qoca dərviş səsinin gur yerinə salıb təbərzinini yenə başının üstünə qaldırdı: «Yahu!.. Ya Əli!.. Əli yolunda!» deyə-deyə haraya bir reyhan yarpağı payladı.
 
-Kimin cibində nə vardısa... Kimin gümanı nəyə kəgəlirdisə... Kimin səxavəti nəyə çatırdısa... Mis pullar dərvişin kəşkülündə cingildəyirdi. Dərviş getdikçə şirnikirdi, elə bil toruna qızıl balıq düşmüşdü. Təzə-təzə əfsanələr danışırdı. Hərdən əfsanənin şişirin yerində dayanıb yenə camaata reyhan paylayırdı...
+Kimin cibində nə vardısa... Kimin gümanı nəyə kəgəlirdisə... Kimin səxavəti nəyə çatırdısa... Mis pullar dərvişin kəşkülündə cingildəyirdi. Dərviş getdikçə şirnikirdi, elə bil toruna qızıl balıq düşmüşdü. Təzə-təzə əfsanələr danışırdı. Hərdən əfsanənin şirin yerində dayanıb yenə camaata reyhan paylayırdı...
 
 Cavad xan atını düz dərvişlərin yanına sürdü. Xan oğluna yenə fikir verən olmadı. Dərviş müsəlmanların-rın başını elə qarışdırmışdı ki, onları «cənnət aləmindən» məngənə ilə də qoparmaq çətin idi. Cavad xan istədi dərvişlərə acıqlansın. Lakin axşamkı kögörüşün xatirinə 0, heç kəsin nəş’əsini pozmaq istəmədi:
 
 «Müsəlmanın tənbəli dərviş, rusunku keşiş olar. Qoy nə qədər Əlidən deyir desin. Əlbət axşam rədd ölüb çıxıb gedərlər».
 
-Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona səssiz bir yerdə axşamı gözləmək lazım idi. Çəpərlərə qonan sərçələr belə xan oğlunu əsəbiləşdirirdi. Bir neçə həllac isə ərbablardan bibirinin həyətində qalib salırdı. Qol-qılçadan qüvvətli cavanlar oxa sarınmış çiy qəlibi «puf-puf» eləyə-elə- həyətin bu başından o başına təpirdilər. Həllac-lardan ikisi də eyvanda yun atırdı. Yay-oxun çinkiltisi Cavad xanın başına düşmüşdü. Onun imkanı olsaydı, əvvəlcə çəpərlərdə civildəşən sərçələri qırər, sonra isə hallacların oxunu alıb başlarını qar-qarpız təki partladardı. Xan oğlunun düşməni bu gün səs salanlar idi. «Bu uşaqlar niyə atılıb-düşürlər?!» Bir neçə ayaqyalın, başıaçıq uşaq yoxsul bir evin sasarı palçıqla təzəcə suvanmış eyvanında oynayırdı. Uşaqlar bir ayaqlarının üstündə eyvanın bu başından o başına səkirdilər.
+Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona səssiz bir yerdə axşamı gözləmək lazım idi. Çəpərlərə qonan sərçələr belə xan oğlunu əsəbiləşdirirdi. Bir neçə həllac isə ərbablardan birinin həyətində qalib salırdı. Qol-qılçadan qüvvətli cavanlar oxa sarınmış çiy qəlibi «puf-puf» eləyə-elə- həyətin bu başından o başına təpirdilər. Həllac-lardan ikisi də eyvanda yun atırdı. Yay-oxun cingiltisi Cavad xanın başına düşmüşdü. Onun imkanı olsaydı, əvvəlcə çəpərlərdə civildəşən sərçələri qırər, sonra isə hallacların oxunu alıb başlarını qar-qarpız təki partladardı. Xan oğlunun düşməni bu gün səs salanlar idi. «Bu uşaqlar niyə atılıb-düşürlər?!» Bir neçə ayaqyalın, başıaçıq uşaq yoxsul bir evin sarı palçıqla təzəcə suvanmış eyvanında oynayırdı. Uşaqlar bir ayaqlarının üstündə eyvanın bu başından o başına səkirdilər.
 
 – Ay vurun, başmaq yırtılsın!
 
-– Başmaq alan sağ olsun! Ağzı əjdaha ağzına bənzəyən komaların damlarında adamlar görünürdü. Sanki saqqallı uşaqlar üstü qaqamışla döşənmiş damlardan sərçə balası düşürürdülər. Amma onların dərdi başqa idi. Axşamkı güclü külək damların köhnə qamışını süpürüb həyət-bacalara rə səpələmişdi. Ev sahibləri damlarına təzə qamış döşəyirdilər. Buludlar Qaradağın başında ox atan gündən yoxsul öz qara gününü qablamışdı. Xan oğlunun onlara da açığı tuturdu: «Elə bil bayquşdular, çıxıblar damın üstünə». Yenə kişilər, yenə səs-küy salan uşaqlar, yenə qızlar-gəlinlər... Yenə kəndin avara cavanları... Bir dəstə adam ilan oynadan sofunun başına yığışmışdı. Üzgözünü çal tük örtmüş körükburun, axsaq sofu böyründən-dən asdığı ağac qutudan qara ilanları bir-bir çıxarib ovsunlayır, sonra şərf təki boyun-boğazına dolayırdı. Uşaqlar bir-birinə sığınıb sofunun boynuna sarılan ilanlara tamaşa edirdilər.
+– Başmaq alan sağ olsun! Ağzı əjdaha ağzına bənzəyən komaların damlarında adamlar görünürdü. Sanki saqqallı uşaqlar üstü qamışla döşənmiş damlardan sərçə balası düşürürdülər. Amma onların dərdi başqa idi. Axşamkı güclü külək damların köhnə qamışını süpürüb həyət-bacalara rə səpələmişdi. Ev sahibləri damlarına təzə qamış döşəyirdilər. Buludlar Qaradağın başında ox atan gündən yoxsul öz qara gününü qablamışdı. Xan oğlunun onlara da açığı tuturdu: «Elə bil bayquşdular, çıxıblar damın üstünə». Yenə kişilər, yenə səs-küy salan uşaqlar, yenə qızlar-gəlinlər... Yenə kəndin avara cavanları... Bir dəstə adam ilan oynadan sofunun başına yığışmışdı. Üzgözünü çal tük örtmüş körükburun, axsaq sofu böyründən-dən asdığı ağac qutudan qara ilanları bir-bir çıxarib ovsunlayır, sonra şərf təki boyun-boğazına dolayırdı. Uşaqlar bir-birinə sığınıb sofunun boynuna sarılan ilanlara tamaşa edirdilər.
 
 – Birdən kişini vurar ha!..
 
@@ -65,7 +65,7 @@ Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona 
 
 – Ey allahın heyvanı, tərpənmə! Yoxsa səni daşa döndərərəm! Sofu qara ilanlardan birini körük burnuna salıb başını ağzından çıxartdı. İlan haça dilini çıxarıb yalmandı, sanki uşaqlardan imdad istəyirdi. Bu əyləncə hamını əfsunlamışdı. Baxanlara elə gəlirdi ki, yuxu görürlər. Xan oğlu sofunun yanından keçərkən dabanı ilə atının böyrünü «isitdi».
 
-– Mazandaranda eşşək az idi, biri də komi ilə gəldi. Kənddən xeyli aralı, sarı yelpiçləri seyrəlmiş ağacların arasında xan evinin qırmızı taxtapuşları görünürdü. Kəndin girəcəyindəki hündür, sarı yarğanlarda tülkü yuvasına bənzər çoxlu külfələr gözə dəyirdi. Qoca bir qarı qara çarşaba bürünmüş bir uşaqı yerin altından keçirirdi. Qarının yanında cavan bir gəlin durmuşdu. Gəlinin yalnız işıldayan gözləri körünürdü. At külfədən çıxan əliuşaqlı qarını görcək qulaqlarını şəklədi. Xan oğlu şallağını qarıya silkələdi:
+– Mazandaranda eşşək az idi, biri də komi ilə gəldi. Kənddən xeyli aralı, sarı yelpiçləri seyrəlmiş ağacların arasında xan evinin qırmızı taxtapuşları görünürdü. Kəndin girəcəyindəki hündür, sarı yarğanlarda tülkü yuvasına bənzər çoxlu külfələr gözə dəyirdi. Qoca bir qarı qara çarşaba bürünmüş bir uşaqı yerin altından keçirirdi. Qarının yanında cavan bir gəlin durmuşdu. Gəlinin yalnız işıldayan gözləri görünürdü. At külfədən çıxan əliuşaqlı qarını görcək qulaqlarını şəklədi. Xan oğlu şallağını qarıya silkələdi:
 
 – Cadugün, çıx yoldan! At az qala məni yıxmışdı! Çarşablı qarı uşağı taxta sinəsinə sıxıb yalvardı:
 
@@ -75,7 +75,7 @@ Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona 
 
 – Ay su pəriləri, bir nəzir verin, bəxtinizi açım.
 
-– Vallah, heç nəyimiz yoxdur; təzək yıqmaqdan kəlirik.
+– Vallah, heç nəyimiz yoxdur; təzək yıqmaqdan gəlirik.
 
 – Saqqız istəyirsən? Çoxlu saqqız tutmuşuq.
 
@@ -83,7 +83,7 @@ Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona 
 
 – Neynək, oqlum çeynəyər. Saqqızı verin bəri, falı-niza baxım. Birdən Cavad xan böyürdən çıxdı. Qızların hərəsi bir tərəfə qaçdı. Kəndə üz tutdular. Sanki kəklik qaraquş görmüşdü. «Aman allah, bu şorgöz hardan kəlir?» Qarı özünü sındırmayıb xan oğlunun qabağını Ərəbzəngi təki kəsdi:
 
-– Ey gözündən şeytan, ürəyindən düz oğlan, əlini ver bura görüm...—Qarı Cavad xanın ətli, isti əlini qurumuş ovcuna aldı.—Cavan oğlan, sənin bu Qaradağ mahalında düşmənin çoxdur. Bir dəfə ölüb ölümdən qayıtmısan... İranın qızları sənin dərdindən dəli-divanə olublar. Sən isə heç kəsi bəyənmirsən... Tə’rifdən xan oğlunun çil sifəti xınaya döndü, do-dağları çəkişdi, yaraşıqlı bığlarının altından ağappaq, nizamlı dişləri göründü: «Bu nə bilici qarıdır, hamısını düz deyir!» Falçı sanki dilotu yemişdi. Bir az bundan əvvəl bir çeynəm saqqıza fala baxan qarı indi yağlı bir müştəri tapdığına sevinirdi:
+– Ey gözündən şeytan, ürəyindən düz oğlan, əlini ver bura görüm...—Qarı Cavad xanın ətli, isti əlini qurumuş ovcuna aldı.—Cavan oğlan, sənin bu Qaradağ mahalında düşmənin çoxdur. Bir dəfə ölüb ölümdən qayıtmısan... İranın qızları sənin dərdindən dəli-divanə olublar. Sən isə heç kəsi bəyənmirsən... Tə’rifdən xan oğlunun çil sifəti xınaya döndü, dodaqları çəkişdi, yaraşıqlı bığlarının altından ağappaq, nizamlı dişləri göründü: «Bu nə bilici qarıdır, hamısını düz deyir!» Falçı sanki dilotu yemişdi. Bir az bundan əvvəl bir çeynəm saqqıza fala baxan qarı indi yağlı bir müştəri tapdığına sevinirdi:
 
 – Cavan oğlan, sənin meylin xallı bir mələkdədir. İşin düyünə düşə bilər. O mələk sənə naz satır. Bu qoca xalana bir nəzir ver, düyünü açsın. Xan oğlu-əlini şəstlə kisəsinə saldı. Qarının çuxura düşmüş alıcı gözləri çivəyə döndü. Dişsiz ağzı eymə ağzı kimi özündən xəbərsiz açıldı. Cavad xan gülə-gülə qızıl onluğu qarının xirtdəyinə tulladı. Qarı az qaldı qızılı udsun. Tez qabar atmış qara, ətsiz barmaqlarını xirtdəyinə salıb, gözləri yaşarmış halda, onluq qızılı güclə çıxartdı. Pulu tumanın lifəsindən asdığı ağzı büzməli xrom kisəsinə atdı.
 
@@ -109,7 +109,7 @@ Qaçaq Nəbiyə mahnı qoşan Lotu Kərimi deyirəm. Qarının dodaqları torba 
 
 – Gözəl xala, lax yumurtanı sahibinin başında sındırarlar. Kənddə çıraqlar sönmüşdü. Cənub səmasının ulduzları da sanki yoxa çıxmışdı. Kəndin səssizliyindən adam qorxurdu. Nə dərvişin səsi gəlirdi, nə sofunun, nə də həllacın. Gecə elə bil bütün gündüzkü hay-küyü min arşın quyuya doldurub ağzına iri bir dəyirman dadaşı aşırmışdı. Səssizlik xan oğlunu sevindirir. O, hiyləgərlikdə atasından dərs almışdı. Hətəmin həyətinə nizəli sərbazlardan yenə çəpər çəkdirmişdi. Onların əlindən xilas olmaq çətin idi. Həcərgil qaçmağa fürsət gözləyirdi. Görüş vaxtına az qalırdı. Həcər xanım ud ağacı dönmüşdü; söyüdün altında səssizcə gəzişir, yində bir-birinə zidd hökmlər çıxarırdı: «Kaş kəlmə... Yox, qoy gəlsin». Qaradağ tərəfdən axıb gələn tala-tala buludlar göyün üzünü tutmuşdu. Təzə dil açan beçələrin hanı eşidilirdi. Arabir küçük zingildəyirdi. Söyüdün alçaq budaqları arxın suyuna sallanmışdı. Payız küləyi budaqlarda olub-qalan yarpaqları heysiz saplağından üzüb sulara atırdı. Xan oğlu atdan düşməmiş qızıl zəncirli qızıl saatını xüsusi bir əda ilə döş cibindən çıxarıb gözünə yaxınlaşdırdı. Fosforlu saat sanki ulduzlu cənub səması idi, alışıb yanırdı. Qızıl əqrəblər elə bil kiçicik ulduzların gözü qabağında öpüşmüşdü. Xan oğlu Həcər xanıma sarı əyilib təntənəli surətdə saatını ona göstərdi:
 
-– Bura bax, xanım qız, gör bu əqrəblər neçə də quçaqlaşıblar. İndi biz də onlar kimi... Həcər xanımın nifrətli baxışı xəncərə dönsə də xan oğlunun dilini gecənin qaranlığında ködəldə bilmədi; o qızıl qaşlı yəhərdə şahanə bir görkəm alıb çox sevdiyi aşiqanə sözləri yenə də oxumağa başladı:
+– Bura bax, xanım qız, gör bu əqrəblər neçə də qucaqlaşıblar. İndi biz də onlar kimi... Həcər xanımın nifrətli baxışı xəncərə dönsə də xan oğlunun dilini gecənin qaranlığında ködəldə bilmədi; o qızıl qaşlı yəhərdə şahanə bir görkəm alıb çox sevdiyi aşiqanə sözləri yenə də oxumağa başladı:
 
 – Əgər an torke şirazi... Həcər xanım bir neçə addım geri çəkilib söyüdün budağı ilə özünü pərdələdi. Əlini qoynuna salıb tapançasını ayağa çəkdi. Xan oğlu atdan enmək istərkən Hə-çar xanım zəhmli bir səslə dilləndi:
 

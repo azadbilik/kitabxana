@@ -61,7 +61,7 @@ Bu vaxt doqqazdan nökərin səsi gəldi. O, kimi isə asıb kəsirdi:
 
 – Yox, ağa, qardaşları da yanında idi.
 
-– Xub... xub!.. demək küçük kimi həvirləşiblər də!.. O çinniyə elə qulaqburması verim ki, bir də belə qələtləri eləməsin!—Koxa, xəncəri belinə bağladı. Tüfənkini də götürdü.—Dəli şeytan deyir ki, bu güllənin hamısını sirişt elə o bayquşközün kəlləsinə, axırı nə olar olar!— Nökər titrəyirdi. Koxa ona acıqlandı:—Ə, ələm ağacı deyilsən ki! Qaç mənim atımı tövlədən çək həyətə! Nökərlərə də de ki, atlansınlar. Ya allah bizə verər, ya da o bayquşköz köpək oğluna. Camaat tezdən namaz qılıb allaha dua oxuyanda o da yezid təki su kəsir, şər işə qurşanır...
+– Xub... xub!.. demək küçük kimi həvirləşiblər də!.. O çinniyə elə qulaqburması verim ki, bir də belə qələtləri eləməsin!—Koxa, xəncəri belinə bağladı. Tüfəngini də götürdü.—Dəli şeytan deyir ki, bu güllənin hamısını sirişt elə o bayquşközün kəlləsinə, axırı nə olar olar!— Nökər titrəyirdi. Koxa ona acıqlandı:—Ə, ələm ağacı deyilsən ki! Qaç mənim atımı tövlədən çək həyətə! Nökərlərə də de ki, atlansınlar. Ya allah bizə verər, ya da o bayquşköz köpək oğluna. Camaat tezdən namaz qılıb allaha dua oxuyanda o da yezid təki su kəsir, şər işə qurşanır...
 
 Koxa atını kəndin arası ilə dəlicəsinə məhmizləyirdi. Həyət-bacada eşələnən toyuqlar qaqqıldaşıb pırıltı ilə uçuşurdu. Çəpərlərin dibində çömbəlmiş uşaqlar qorxudan əlləri ilə üzlərini tuturdular. Atın ayaqlarından qopan toz uşaqların üz-gözünü bürüyürdü.
 
@@ -117,15 +117,15 @@ Burdayam, koxa! Koxa Kərbəlayı heydərin dişsiz, tumköz, eynəkli mirzəsi 
 
 Koxa Kərbəlayı Heydərin səsi kəndi başına götürmüşdü.
 
-– Xub!.. Xub!.. Mənim nökərimi deyənin, suyumu kəsənin əlini kəsərəm!.. Ə... boyunuza qamış ölçüm, tez olun bərəni bağlayın! Nökərlər suyu arxa döndərir, Şahhüseyn qardaşları isə baha. Bel davasına keçəndə heç kəsi tanımaq olmurdu. Hamı qan, su, palçıq içində idi. Təsadüfə bir bax! Həcər xanım elə bu zaman beş atlı ilə böyürdən çıxdı. O gəlibmiş Şahhüseynkilə, eşidib bağda dava var, Bozatı 'birbaşa səyirdib bura. Qardaşlar Həcər xanımı görcək daha da ürəkləndi-lər:
+– Xub!.. Xub!.. Mənim nökərimi deyənin, suyumu kəsənin əlini kəsərəm!.. Ə... boyunuza qamış ölçüm, tez olun bərəni bağlayın! Nökərlər suyu arxa döndərir, Şahhüseyn qardaşları isə baha. Bel davasına keçəndə heç kəsi tanımaq olmurdu. Hamı qan, su, palçıq içində idi. Təsadüfə bir bax! Həcər xanım elə bu zaman beş atlı ilə böyürdən çıxdı. O gəlibmiş Şahhüseynkilə, eşidib bağda dava var, Bozatı 'birbaşa səyirdib bura. Qardaşlar Həcər xanımı görcək daha da ürəkləndilər:
 
 – Çıxın bağdan, yezidlər!
 
 – Su bircə sizindi?!
 
-– Arx qazan bizik, su da bizim olmalıdır! Həcər xanım atdan düşüb araya girdi və bir ağbirçək təki davanı yatırtmaq istədi. Lakin koxa Kərbalayı Heydər düşməninin qabağında əyilmək, özünü gücsüz göstərmək istəmir, yenə qan-qan deyirdi:
+– Arx qazan bizik, su da bizim olmalıdır! Həcər xanım atdan düşüb araya girdi və bir ağbircək təki davanı yatırtmaq istədi. Lakin koxa Kərbalayı Heydər düşməninin qabağında əyilmək, özünü gücsüz göstərmək istəmir, yenə qan-qan deyirdi:
 
-– Məni o bayquşköz köpək oğlu arxa bassın?! Mən ona göstərərəm! Belə durun qabağımdan! Koxa çuxasının altında gizlətdiyi xəncərini qınından çıxarıb Şahhüseynin üstünə şığıdı. Həcər xanım gördü ki, ağbirçəkliklə dava yatmayacaq, koxanın biləyindən möhkəmcə yapışıb acıqlandı:
+– Məni o bayquşköz köpək oğlu arxa bassın?! Mən ona göstərərəm! Belə durun qabağımdan! Koxa çuxasının altında gizlətdiyi xəncərini qınından çıxarıb Şahhüseynin üstünə şığıdı. Həcər xanım gördü ki, ağbircəkliklə dava yatmayacaq, koxanın biləyindən möhkəmcə yapışıb acıqlandı:
 
 – Qoca, xəncəri at yerə! Özün də rədd ol bağdan çıx! Yoxsa axırı yaxşı olmaz!
 

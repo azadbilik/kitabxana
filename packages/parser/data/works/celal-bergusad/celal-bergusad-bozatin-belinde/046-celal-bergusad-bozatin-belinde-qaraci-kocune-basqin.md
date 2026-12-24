@@ -25,7 +25,7 @@ Cütçü baba cüt əkər, Toxumunu yolda tökər...
 
 A kişi, toxumu tökdün, ac qalarsan! Cütünü götür, oğurlayarlar! Uşaqlar elə ürəkdən gülüşürdülər ki... Hər qaraçı çadırının ağzından on-on beş at quyruğu asılmışdı. Obada adam qaynaşırdı, amma bekar dayanan yox idi. Üz-gözü qovun qaxına dönmüş sivrimə bənzər quru bir qarı çadırın qabağında köşə çəkirdi. Elə bil qarı bu səs-küyü eşitmirdi. İri yumaq boyda bir ayı potası qarının başına dolanırdı. O, gəh köşəni qarışdırır, gah da boynundakı nazik zəncirə ora-bura sürüyüb onun-bunun nun əl-ayağına dolaşırdı. Birdən pota köşəni dartdı. Qarı hirsləndi, yerdən deyinə-deyinə bir ovuc çınqıl götürüb potanın üstünə tulladı:
 
-– Ey, «Səlim», köşəni bura ver, yoxsa durub səni xubunca kötəklərəm! Ayı balası şitəndi. Qarı yerdən iri bir daş qaqapı» ona atdı:
+– Ey, «Səlim», köşəni bura ver, yoxsa durub səni xubunca kötəklərəm! Ayı balası şitəndi. Qarı yerdən iri bir daş qapı» ona atdı:
 
 – Ay şeytan, məni incidirsən?! Sənin bu gün, deyəsən, ölümün gəlib. Gərək iki şadara toxuyaydım, heç köşəsini də çəkib qurtarmamışam. Görən işimin üstünə bu gün hansı mərdüməzar çıxıb? Dağdağana qonan qarğalar qarıldaşırdı. Qarı onlara baxıb donquldandı: «Bunlar da vaxt tapdılar!» Əldən düşmüş «cütçü» yorğun halda yerə uzanıb dinçini alırdı. Elə bil Topal Kərbəlayı Cəfərin Yazıdakı bütün torpağını o əkmişdi. Qaraçı ayağını ayının başına qoyub Qaçaq Nəbidən deyirdi: Nəbinin sədası düşdü hər yana, Naçalnik, pristav oldu an-]ana, Həcəri addatdı Nəbi İrana. Deyirlər keçibdir İrana Nəbi, Qonaqdır orada ellərə Nəbi. Qarı oğlana acıqlandı:
 
@@ -61,7 +61,7 @@ A kişi, toxumu tökdün, ac qalarsan! Cütünü götür, oğurlayarlar! Uşaqla
 
 – Bəli, bəy. Səlim bəy kinayə ilə gülümsündü:
 
-– Ay zalım, nə yaman səsin varmış. Sən şuşalı xanəndə hacı küsüdən də yaxşı oxuyursan... Qaraçı işin düyünə düşə biləcəyini anlayıb ududqundu:
+– Ay zalım, nə yaman səsin varmış. Sən şuşalı xanəndə hacı küsüdən də yaxşı oxuyursan... Qaraçı işin düyünə düşə biləcəyini anlayıb udqundu:
 
 – Nə bilim, bəy... Səlim bəy başını əyib Çopurun qulağına xısıldadı-dadı: «Məmməd bəy, belə həyasızlara həddini bildirmək lazımdır! Tez olun bu məddahların ev-eşiyini axtarın, silah tapsanız, hamısını həbs edəcəyəm! Bunlar qaraçı deyil, quldurdular!»
 
@@ -75,13 +75,13 @@ Onların qarıltısı qaraçıların şivəninə qarışdı. Səlim bəy qaraç�
 
 – De görüm bundan sonra da o qulduru tə’rifləyəcəksən?
 
-– Bəy, mənim çörəyim ordan çıxır. Bir də Qaçaq Nəbinin mahnılarını təkcə mən oxumuram ha, bütün el-oba oxuyur. Aşıqlar oxuyur, xanəndələr oxuyur. Neynəsinlər, Qaçaq Nəbidən oxumayanda camaat adama bir qara qəpik də vermir. Heç bilirsən Qaçaq Nəbidən deyən-də el ona neçə qulaq asır?!—Lotu Kərim qaraçılara məxsus inadkarlıqla qavalını qızarmış qulağına söykədi.—İstəyirsən oxuyum, siz də qulaq asın.
+– Bəy, mənim çörəyim ordan çıxır. Bir də Qaçaq Nəbinin mahnılarını təkcə mən oxumuram ha, bütün el-oba oxuyur. Aşıqlar oxuyur, xanəndələr oxuyur. Neynəsinlər, Qaçaq Nəbidən oxumayanda camaat adama bir qara qəpik də vermir. Heç bilirsən Qaçaq Nəbidən deyəndə el ona neçə qulaq asır?!—Lotu Kərim qaraçılara məxsus inadkarlıqla qavalını qızarmış qulağına söykədi.—İstəyirsən oxuyum, siz də qulaq asın.
 
 – Oxu, qaraçı padşahı, oxu görək!—Səlim bəy yarı-zarafat-yarıciddi icazə verdi Belə getsə, Aşıq Ələsgərin çörəyini əlindən alacaqsan. Lap Şuşanın adlı-sanlı xanəndələrinin də... ha... ha... Əgər bu dəfə də hacı hüsü kimi oxusan, sənə qiymətli bir hədiyyə verəcəyəm. Uşaqlar qaratikan və qaramıx çəpərlərinin dibinə doluşub heyrətlə qaraçılara baxırdılar:
 
 – Bu əclaf bəylər hardan gəlib çıxdılar?
 
-– Rədd olub getsələr, «cütçüyə» bir də tamaşa edərik. Məmməd bəyin zəhmli səsi az qala qarının qulağının pərdəsini yırtaçağdı:
+– Rədd olub getsələr, «cütçüyə» bir də tamaşa edərik. Məmməd bəyin zəhmli səsi az qala qarının qulağının pərdəsini yırtacaqdı:
 
 – Küp qarısı, bu qədər at quyruğunu neynirsən?
 

@@ -17,7 +17,7 @@ status: DRAFT
 
 – Kərbəlayı, tərəkəmə atlılarıdır, onlar da bizə bəla kəsiblər.
 
-– Ax!.. Köpək uşaqlarını it kimi qıracağam! Heyf, Nəbini qaçırdıq.—Topal atının belinə sıçradı.—Tez olun arxamca gəlin, Nəbikil harda olsalar, gərək tutaq! Qayalara dəyən güllələr iri çarpanaqlar qoparıb vıyıltı ilə hara gəldi çovuyurdu. Ala Mahmud bəy atının cilovunu döndərib qorxa-qorxa dedi:
+– Ax!.. Köpək uşaqlarını it kimi qıracağam! Heyf, Nəbini qaçırdıq.—Topal atının belinə sıçradı.—Tez olun arxamca gəlin, Nəbigil harda olsalar, gərək tutaq! Qayalara dəyən güllələr iri çarpanaqlar qoparıb vıyıltı ilə hara gəldi çovuyurdu. Ala Mahmud bəy atının cilovunu döndərib qorxa-qorxa dedi:
 
 – Kərbəlayı, tərəkəmə atlıları qabağımızı kəsiblər!
 
@@ -45,7 +45,7 @@ Qaçaqlar hazır dayanmışdılar. Durbin şal aparan atlıları çəkib Nəbini
 
 – Qoy dərəyə ensinlər!
 
-Aynalı açılanda atlıların ikisi də yəhərdən aşdı. Birinin ayağı üzəngiyə ilişmişdi. At onu sürüyə-sürüyə dərə aşağı aparırdı. O biri isə yerdə sərili qalmışdı. Külək qırmızı şalı onun əlindən üfürüb alır, göyə qaldırır, Nəbiyə tərəf uçururdu. Çənki çalınır, nağara kumbuldayır, nallar cingildəyirdi. Atlılar qıy vururdular. Sanki onlar Yazıda yarımçıq qalmış cıdırı Gəyən düzündə davam etdirirdilər.
+Aynalı açılanda atlıların ikisi də yəhərdən aşdı. Birinin ayağı üzəngiyə ilişmişdi. At onu sürüyə-sürüyə dərə aşağı aparırdı. O biri isə yerdə sərili qalmışdı. Külək qırmızı şalı onun əlindən üfürüb alır, göyə qaldırır, Nəbiyə tərəf uçururdu. Çənki çalınır, nağara gumbuldayır, nallar cingildəyirdi. Atlılar qıy vururdular. Sanki onlar Yazıda yarımçıq qalmış cıdırı Gəyən düzündə davam etdirirdilər.
 
 Atlılar pöhrəliyə yaxınlaşmaqda idilər. Karapet istədi atəş açsın, Nəbi qolundan yapışdı:
 
@@ -77,4 +77,4 @@ Nəbi Səlim bəyi diri tutdu. Qaçaqlar bəyin bığının bir tayını və Kü
 
 – Quldur oğlu, mən canavar kimi dağlarda yaşamağa adət etməmişəm, mən Səlim bəyəm! Dedim ki, biz yenə görüşəcəyik! Bu, sənə baha oturacaq! At qırxılmış quyruğunu çaldıqca Səlim bəyin sifəti min rəngə düşürdü. Nəbi isə qəsdən kinayəli nəzərlərini ondan çəkmir, bəyə əzab verirdi. Karapet Səlim bəyin atına bir qamçı ilişdirdi. At quyruğunu qısıb şıllaq atdı. Səlim bəy az qaldı yıxılsın. Qaçaqlar kulüşdülər.
 
-– Atı da özü kimi nadinçdir!.. ...Gəyən düzü susmuşdu. Səlim bəy quyruğu qırxılmış Kürəninin belində qara nöqtə kimi görünürdü. Kərbəlayı Cəfərin atlıları yenidən nizamlanıb bəyin dörd bəyründə nidaya dönmüşdülər. Qaçaqlar isə gözə dəymirdilər. Onlar şeh təki hiss olunmadan hara isə çəkilmişdilər.
+– Atı da özü kimi nadincdir!.. ...Gəyən düzü susmuşdu. Səlim bəy quyruğu qırxılmış Kürəninin belində qara nöqtə kimi görünürdü. Kərbəlayı Cəfərin atlıları yenidən nizamlanıb bəyin dörd bəyründə nidaya dönmüşdülər. Qaçaqlar isə gözə dəymirdilər. Onlar şeh təki hiss olunmadan hara isə çəkilmişdilər.

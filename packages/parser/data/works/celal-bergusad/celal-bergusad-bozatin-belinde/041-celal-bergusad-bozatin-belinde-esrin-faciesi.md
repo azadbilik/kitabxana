@@ -21,7 +21,7 @@ Həcər atlıları görəndə dikəldi, tüfəngini ayağa çəkdi: «Yox, burda
 
 Atlılardan biri təkə kimi qabağı çəkirdi. O, əlindəki uzun saplı yaşıl bayrağı başının üstünə qaldırmışdı. Arabir dabanı ile atın böyrünü «deşirdi». Mədi qardaşının əl-ayaq tərpətmədiyinə dözməyib dilləndi:
 
-– Nəbi, nəyi gözləyirik? İcazə ver onların qabaqını kəsək. Az qalıblar bizə çatsınlar. Nəbi arxayın səslə:
+– Nəbi, nəyi gözləyirik? İcazə ver onların qabağını kəsək. Az qalıblar bizə çatsınlar. Nəbi arxayın səslə:
 
 – Mehdi,— dedi,— biz burdayıq. Sən qaçıb Karapet-la Məhərrəmə xəbər ver. Dəstəni götürüb gələnlərin arxasına keçin, qoymayın bir nəfər də qaçsın. Görək bunlar kimdilər, hara gedirlər?
 
@@ -31,7 +31,7 @@ Həcər bir az bundan əhval tüfənginə dirənib qəddini düzəldən halsız 
 
 – Nəbi, bunlar, değin, Səlim bəyin adamlarıdır...
 
-– Əzizim, sən heç narahat olma, Mehdikil indi çoxdan onların arxasını kəsiblər. Gələnlərin sayına baxma. Kəən düzündə nece üz atlı vardı, axırı nə oldu?
+– Əzizim, sən heç narahat olma, Mehdigil indi çoxdan onların arxasını kəsiblər. Gələnlərin sayına baxma. Kəən düzündə nece üz atlı vardı, axırı nə oldu?
 
 Nəbi toxtaq danışığı ilə Həcərin həyəcanını yatırtdı.
 
@@ -81,7 +81,7 @@ Dəvəçilərin dediklərini özlərindən başqa heç kəs eşitmirdi. Onlar Ç
 
 – Necə məsləhətdir elə də et. Mehdiyə bir işarə... O, bəbir təki sıçrayıb Çovuşunşun yaxasından yapışdı, onu çəkib yəhərdən yerə sərdi:
 
-– Mumla, qoca kaftar! Bu da bizə şər atdığın dedeyil! Dərvişi biz öldürmüşük?! Sünniləri bizim üstü-muza qaldıran sənsən, sən!.. Mehdi ocaqdakı kösövü qapıb Çovuş Kərbəlayı Pirverdinin təzəcə həna qoyulmuş qırmızı saqqalına bəsdi. Yanıq iyi ətrafa yayıldı. Elə bil kimsə keçi gəl-ləsi ütürdü. Qoca zəvvarlardan biri hirslə irəli yeridi. O, qaçağları söyüb, yaşıl bayrağı ayaq altından qaldırdı, Hiddətli baxışlar yenə qaçaqları hədələyirdi. Əgər qorxmasaydılar, Nəbigili ac canavar təki parçalayar-dılar. Çovuş Kərbəlayı Pirverdinin bağırtısından qulaq tutulurdu. Onun əçanb səsi meşəni də, meşədəkiləri də oyatmışdı. Onun ütülmüş qara sifəti təzəcə aşa qoyulmuş camış gönündən də eybəcər görünürdü. Emma-məsi əl-ayaq altında qalmışdı. Mehdi əmmaməyə bir təpik ilişdirdi. Əmmamə top kimi qalxıb palıdın alçaq budağına ilişdi. Araya ağsaqqallar kirməsəydilər. Mehdi Çovuşu boğub öldürəcəkdi. Çovuş nəfəsini kürəyindən alırdı. O, çiynini palıda söykəyib ütülmüş çənəsini, sir-sifətini ovuşdurur, çaylaq daşına bənzər kəlləsini yoxlayırdı. Əmgəyində çoxlu çapıqlar ağarırdı, görünür, qatildən nişanə qalmışdı. Küpəşi yoldan döndərmək olardı, zəvvarları yox! Qaçaq Nəbi onları buraxdı. Lakin əmr etdi ki, dəvələrin yükünü açsınlar. Çovuş əllərini Nəbiyə tərəf uzatdı, sədəqə istəyən dilənçilər təki sızıldadı:
+– Mumla, qoca kaftar! Bu da bizə şər atdığın deyil! Dərvişi biz öldürmüşük?! Sünniləri bizim üstü-muza qaldıran sənsən, sən!.. Mehdi ocaqdakı kösövü qapıb Çovuş Kərbəlayı Pirverdinin təzəcə həna qoyulmuş qırmızı saqqalına bəsdi. Yanıq iyi ətrafa yayıldı. Elə bil kimsə keçi gəl-ləsi ütürdü. Qoca zəvvarlardan biri hirslə irəli yeridi. O, qaçaqları söyüb, yaşıl bayrağı ayaq altından qaldırdı, Hiddətli baxışlar yenə qaçaqları hədələyirdi. Əgər qorxmasaydılar, Nəbigili ac canavar təki parçalayar-dılar. Çovuş Kərbəlayı Pirverdinin bağırtısından qulaq tutulurdu. Onun əçanb səsi meşəni də, meşədəkiləri də oyatmışdı. Onun ütülmüş qara sifəti təzəcə aşa qoyulmuş camış gönündən də eybəcər görünürdü. Emma-məsi əl-ayaq altında qalmışdı. Mehdi əmmaməyə bir təpik ilişdirdi. Əmmamə top kimi qalxıb palıdın alçaq budağına ilişdi. Araya ağsaqqallar kirməsəydilər. Mehdi Çovuşu boğub öldürəcəkdi. Çovuş nəfəsini kürəyindən alırdı. O, çiynini palıda söykəyib ütülmüş çənəsini, sir-sifətini ovuşdurur, çaylaq daşına bənzər kəlləsini yoxlayırdı. Əmgəyində çoxlu çapıqlar ağarırdı, görünür, qatildən nişanə qalmışdı. Küpəşi yoldan döndərmək olardı, zəvvarları yox! Qaçaq Nəbi onları buraxdı. Lakin əmr etdi ki, dəvələrin yükünü açsınlar. Çovuş əllərini Nəbiyə tərəf uzatdı, sədəqə istəyən dilənçilər təki sızıldadı:
 
 – Başına dönüm, Nəbi, öz dayın rəhmətlik İldi-rimin da «əmanəti» burdadır. Anan verdi ki, onu da Kərbəlaya aparım.
 
@@ -97,7 +97,7 @@ Dəvəçilərin dediklərini özlərindən başqa heç kəs eşitmirdi. Onlar Ç
 
 «Bizə də kömək edin!.. Sağlığımızda nər biri miz bir aləmə sığmırdıq. İndi isə Çovuş Kərbəlayı Pirverdi bizim hərəmizi bir kiçik xurcuna ırıb dəvə ilə kim bilir hara aparır». Qaçaqlar yükləri açıb düşürdüklərinə peşman olmuşdular. Sanki hər dəvə yükündən min insan baş qaldırmışdı: aç insanlar!.. Üsyankar insanlar!.. Elə bil İsmayıl da onların arasında idi. Əlində dəhrə Kərbəlayı Cəfərin, Məmməd bəyin, Ala Mahmud bəyin, Səlim bəyin üstünə yery|irdi: «Cənablar, biz heç hara getməyəcəyik! Öldü var, döndü yoxdur! Torpağı biz yenidən böləcəyik, aç qılınca çapar!»
 
-Qaçaq Nəbi bayaqdan sinəsinə enmiş başını qaldırdı, qəddini düzəltdi. Qaçaqlar da onun yanında çərkələndilər. Lakin kəmərin kəlağayısının ucu Bəla də gözündə idi.
+Qaçaq Nəbi bayaqdan sinəsinə enmiş başını qaldırdı, qəddini düzəltdi. Qaçaqlar da onun yanında cərgələndilər. Lakin kəmərin kəlağayısının ucu Bəla də gözündə idi.
 
 – Dəvələri yükləyin! — deye Nəbi qəzəb və təəssüflə dilləndi. — Qoca kaftar, bu əmanətləri hardan gətirmisən, ora da qaytararsan, hamısını atababa adəti mizlə dəfn edərsən. Eşidirsənmi nə deyirəm, atababa adəti mizlə! Bir də Pər «əmanət» üçün kimdən nə qədər pul almısan, hamısını sahibinə verərsən!
 

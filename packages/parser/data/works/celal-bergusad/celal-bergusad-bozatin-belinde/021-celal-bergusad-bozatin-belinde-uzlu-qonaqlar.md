@@ -19,7 +19,7 @@ status: DRAFT
 
 – Çörək itirən köpək oğlu! Adamın atasını belə yandırarlar ey! Siz qardaşımı tutmağa gəlmişdiniz?! İsmayılla Alo araya girməsəydi, Nəbi yasavulları çoxdan cəhənnəmə göndərmişdi. Gözəl oğlunu küclə saxlayırdı:
 
-– Başına dönüm, Nəbi, daha onlarla işin olmasın! Qoy rədd olub getsinlər! Nəbi yasavulları dirəyə sarıyıb silahlarını aldı, atlarının isə birini qardaşı Məhərrəmə, o birini Mehdiyə verdi. Səhər açılanda Mollu kəndinə pıçapıç düşdü. həhərənin ağzından bir söz eşidilirdi:
+– Başına dönüm, Nəbi, daha onlarla işin olmasın! Qoy rədd olub getsinlər! Nəbi yasavulları dirəyə sarıyıb silahlarını aldı, atlarının isə birini qardaşı Məhərrəmə, o birini Mehdiyə verdi. Səhər açılanda Mollu kəndinə pıçapıç düşdü. hərənin ağzından bir söz eşidilirdi:
 
 – Yaxşısı budur ki. Kərbəlayı Cəfər indidən gəlməşəhadətini Molla Əhmədə oxutdursun.
 
@@ -51,9 +51,9 @@ Xoş gəlmisiniz, ağalar, bu kasıb komamız sizə qurbandır.
 
 – Vallah, koxa, sevindiyimdən bilmirəm nə edim... Naçalnik hələ məni yaxşı tanımır. Sağlıq olsun, onun toyunda bir at oynadım ki, Zəngəzur tamaşasına çıxın.
 
-– Özüm ölüm, Şuşaya pərdəbağını mən aparmasam, bağrım çatlayar,—deyə koxa sinəsinə döydü.—Görək kiin atı Şuşaya birinci çatacaq.
+– Özüm ölüm, Şuşaya pərdəbağını mən aparmasam, bağrım çatlayar,—deyə koxa sinəsinə döydü.—Görək kimin atı Şuşaya birinci çatacaq.
 
-– Mənim ilxımda o qədər boğulmamış xam ürkə var ki, çoxu da «Tufan»ın cinsindəndir. Əbilin canı haqqı, naçalnikin toyunda hamısını yəhərləyib verəçəəm kəndin cavanlarına, özüm də qoşulaçağam onlara. Həcərin qardaşı Lətif də qonaqların arasında idi. Xanalı qaş-gözü ilə oğluna işarə etdi: «Sənin burda işin yoxdur. Get, atları rahatla». Lətif könülsüz halda atları bir-bir tövləyə çəkdi.
+– Mənim ilxımda o qədər boğulmamış xam ürkə var ki, çoxu da «Tufan»ın cinsindəndir. Əbilin canı haqqı, naçalnikin toyunda hamısını yəhərləyib verəcəyəm kəndin cavanlarına, özüm də qoşulacağam onlara. Həcərin qardaşı Lətif də qonaqların arasında idi. Xanalı qaş-gözü ilə oğluna işarə etdi: «Sənin burda işin yoxdur. Get, atları rahatla». Lətif könülsüz halda atları bir-bir tövləyə çəkdi.
 
 – Ə, atlar tərlidir, birdən arpa verərsən ha!.. Lətif atasının sözünü eşitməməzliyə vurdu. Gər-əlayi Cəfər qazdan ayıq idi. O, Xanalını ərkyana məzəmmət etdi:
 
@@ -63,17 +63,17 @@ Xoş gəlmisiniz, ağalar, bu kasıb komamız sizə qurbandır.
 
 Həcər bulaqdan qayıdarkən Səlim bəy onu yenə göz süzgəcindən keçirdi: «Ala Mahmud bəy düz deyirmiş. Bu xallı qız lap dağ çiçəyinə oxşayır».
 
-Həcər səhəngi eyvana qoydu. «Atam bu qonaqlara nə üçün bu qədər iltifat göstərir? Məmmədi də erkək kətirməyə göndərib. Görəsən, bunlar kimdir? Özləri də toydan-nişandan danışırlar... Yaxşı, mən bu qonaqların aşına elə zəhər qataram ki, dadı ömür-billah damaqlarından getməz. Tərli ata arpa...» Həcər gülüm-sundu.
+Həcər səhəngi eyvana qoydu. «Atam bu qonaqlara nə üçün bu qədər iltifat göstərir? Məmmədi də erkək gətirməyə göndərib. Görəsən, bunlar kimdir? Özləri də toydan-nişandan danışırlar... Yaxşı, mən bu qonaqların aşına elə zəhər qataram ki, dadı ömür-billah damaqlarından getməz. Tərli ata arpa...» Həcər gülüm-sundu.
 
-Xanalıkildə belə qonaqlıq olmamışdı. Qonşu arvadlar Həcərin anasına köməyə gəlmişdilər. Düyü arıtlayan kim, çolpa təmizləyən kim, su kətirən kim... Məmməd həyətdə erkək soyurdu. Lətif isə qonaqların qulluğunda idi. Həcər samovarı odlayırdı. Səlim bəy oğrun-oğrun Həcərə baxırdı. Qızın uzun, qara hörükləri hərdən açıq topuğuna dolaşırdı. Gümüş kəmər sonun belini bərk-bərk qucmuşdu.
+Xanalıkildə belə qonaqlıq olmamışdı. Qonşu arvadlar Həcərin anasına köməyə gəlmişdilər. Düyü arıtlayan kim, çolpa təmizləyən kim, su gətirən kim... Məmməd həyətdə erkək soyurdu. Lətif isə qonaqların qulluğunda idi. Həcər samovarı odlayırdı. Səlim bəy oğrun-oğrun Həcərə baxırdı. Qızın uzun, qara hörükləri hərdən açıq topuğuna dolaşırdı. Gümüş kəmər sonun belini bərk-bərk qucmuşdu.
 
 Topal çəkməsinin ucu ilə Səlim bəyin ayağını yavaşca basdı: «Burada bir az ehtiyatlı hərəkət elə, özünü nə qədər ağır aparsan, hörmətin bir o qədər artıq olar».
 
-Səlim bəy təzə vəzifəsinə, keyim-keçiminə, zərli-poqonlarına qürrələnib özünü bərk dartırdı. «Görəsən, bu qiyafədə Həcərin xoşuna gəldimmi?» O, doğrudan da cazibəli bir libasda idi. Qızıl vəznəli ağ çuxasının üstündə par-par yanan enli qızıl toqqası, qızıl qıplı xəncəri hamının gözünü almışdı. Başına qaragül dərisindən papaq qoymuş, ayağına qırmızı xromdan uzunboğaz çəkmə geymişdi. İri, qonur gözləri sıx sarı kirpikləri altında közərirdi. Qaranquş qanadına bənzər qızılı bığları bəyin sarışın sifətinə yaxşı yaraşırdı. Qonaqların arasında o, uca boyu ilə hamıdan seçilirdi. Sivri burnu bir balaca sola meyl etmə-saydı heç kəs onda eyib tapmazdı. Deyildiyinə görə. İrandan qaçaq mal gətirən quldurlar Xudafərin görpüsündə onun burnunu əzib bu kökə salmışdılar. Buna Səlim bəy qətiyyən heyfsilənmirdi, çünki bu «nişanədən» sonra Gənçə qubernatoru onun vəzifəsini böyüdüb Gorus qəzasına naçalnik göndərmişdi. Bu böyüklükdə qəzada kim cəsarət edib naçalnikin burnunda eyib axtara bilərdi?! Səlim bəy qızıl müştüyünü tüstülədir və hərdən gözlərini Həcərə sarı işıldadırdı.
+Səlim bəy təzə vəzifəsinə, keyim-keçiminə, zərli-poqonlarına qürrələnib özünü bərk dartırdı. «Görəsən, bu qiyafədə Həcərin xoşuna gəldimmi?» O, doğrudan da cazibəli bir libasda idi. Qızıl vəznəli ağ çuxasının üstündə par-par yanan enli qızıl toqqası, qızıl qıplı xəncəri hamının gözünü almışdı. Başına qaragül dərisindən papaq qoymuş, ayağına qırmızı xromdan uzunboğaz çəkmə geymişdi. İri, qonur gözləri sıx sarı kirpikləri altında közərirdi. Qaranquş qanadına bənzər qızılı bığları bəyin sarışın sifətinə yaxşı yaraşırdı. Qonaqların arasında o, uca boyu ilə hamıdan seçilirdi. Sivri burnu bir balaca sola meyl etmə-saydı heç kəs onda eyib tapmazdı. Deyildiyinə görə. İrandan qaçaq mal gətirən quldurlar Xudafərin körpüsündə onun burnunu əzib bu kökə salmışdılar. Buna Səlim bəy qətiyyən heyfsilənmirdi, çünki bu «nişanədən» sonra Gənçə qubernatoru onun vəzifəsini böyüdüb Gorus qəzasına naçalnik göndərmişdi. Bu böyüklükdə qəzada kim cəsarət edib naçalnikin burnunda eyib axtara bilərdi?! Səlim bəy qızıl müştüyünü tüstülədir və hərdən gözlərini Həcərə sarı işıldadırdı.
 
 Məmməd bəy yaşına uyğun olmayan bir qiyafədə idi. Əllini haxlasa da Səlim bəy təki şux geyinib, sir-sifətini «zövqlə» təraş etdirmiş, çal şeşə bığlarını qqara kişmişlə itiləyib təkə buynuzuna döndərmiş və palaz qulaqlarınaçan uzatmışdı. Adam ona baxanda əti çimçişirdi. Uşaq vaxtı çiçək çıxardanda sir-sifəti şadaraya dönmüşdü. Tərli çopurları işıldayırdı.
 
-O, dəsmalı ilə çopurlarını, boyun-boğazını quruladı, sonra papağını çıxarıb birçəyinin yapıxmış ççal tüklərini dala oturtdu. Bəy dübək daşına bənzər uzunsov kəlləsinin ortasını elə qırxdırmışdı ki, elə bil ordan bir zol gen çıxartmışdılar. Əmgəyində görünən dərin çapıq yerləri şaxsey-vaxsey günlərindən nişanə qalmışdı. Məmməd bəy eybəcər başını papağı ilə gizlədib bağçaya tərəf addımladı:
+O, dəsmalı ilə çopurlarını, boyun-boğazını quruladı, sonra papağını çıxarıb bircəyinin yapıxmış ççal tüklərini dala oturtdu. Bəy dübək daşına bənzər uzunsov kəlləsinin ortasını elə qırxdırmışdı ki, elə bil ordan bir zol gen çıxartmışdılar. Əmgəyində görünən dərin çapıq yerləri şaxsey-vaxsey günlərindən nişanə qalmışdı. Məmməd bəy eybəcər başını papağı ilə gizlədib bağçaya tərəf addımladı:
 
 – Ağalar, buyurun, süfrə bizi gözləyir! Ev sahibi inciyər.
 
@@ -111,11 +111,11 @@ Kərbəlayı Cəfər dərhal hazırcavablıq etdi:
 
 – Məmməd bəy, onu qıraxtili Nərçənin beş haça* bud pərinə də vermərəm.
 
-– Afərin, Kərbəlayı Cəfər, lap sövdəgər imişsən. Əgər tacir hacı Fərəcoğlu bilsə ki sövdakarlıqda belə səriştən var, səni şagird aparar. Səlim bəy Təbrizdə dostu tacir hacı Fərəcoğlu ilə görüşəndə bu toqqanı o bağışlayıb. Əşi, o günü peşman oldum, dededim ki, naçalnik, nə qiyamət toqqan var. O da həmin dəqiqə çıxarıb bağladı belimə. Hamı bir ağızdan:
+– Afərin, Kərbəlayı Cəfər, lap sövdəgər imişsən. Əgər tacir hacı Fərəcoğlu bilsə ki sövdakarlıqda belə səriştən var, səni şagird aparar. Səlim bəy Təbrizdə dostu tacir hacı Fərəcoğlu ilə görüşəndə bu toqqanı o bağışlayıb. Əşi, o günü peşman oldum, dedim ki, naçalnik, nə qiyamət toqqan var. O da həmin dəqiqə çıxarıb bağladı belimə. Hamı bir ağızdan:
 
 – Afərin, naçalnik, afərin! Ağacların sıxlığından bağçanın o başı görünmürdü. Məmməd manqalın yanında əyləşib ət doğrayırdı. Həcər anası ilə sahil tikələri şişə çəkirdi. Qonaqlar onları görmürdülər. Qəsdən bərkdən danı-danışırdılar ki, dediklərini ev sahibləri eşitsinlər. Həcər isə öz işini görmüşdü, indi yalnız Nəbi barədə fikirləşirdi. Lətif atlara bir də ot aparanda gözlərinə inanmadı. Səlim bəyin Qaşqası yerə sərilmişdi: «Buna nə oldu?! Bu arpanı...» Lətif qorxu içində bağçaya cumdu:
 
-– Ata, Qaşqa partlamaya düşüb! Məclisə elə bil soyuq su ələndi. Qonaqlar şaşqın halda ayağa qalxdılar. Qaşqa tövlənin ağzında can veverirdi. Xanalı dizlərinə döyürdü: «Bu nə işdi düşdüm! Ax... o tacir köpək oğlunun adı çəkiləndə bildim ki, bir ziyanlıq olacaq!» Xanalı Qaşqanın burnunu bizlə deşik-deşik elədi. Qara qan torpaqda laxtalandı.
+– Ata, Qaşqa partlamaya düşüb! Məclisə elə bil soyuq su ələndi. Qonaqlar şaşqın halda ayağa qalxdılar. Qaşqa tövlənin ağzında can verirdi. Xanalı dizlərinə döyürdü: «Bu nə işdi düşdüm! Ax... o tacir köpək oğlunun adı çəkiləndə bildim ki, bir ziyanlıq olacaq!» Xanalı Qaşqanın burnunu bizlə deşik-deşik elədi. Qara qan torpaqda laxtalandı.
 
 – Atı çapmaq lazımdır!—deyə Kərbəlayı Cəfər Qaşqanın noxtasından tutub muşqurdu. At yerindən küclə qalxıb silkələndi. Koxa Ala Mahmud bəy atı xeyli çapdı. Lakin bunun da köməyi olmadı. Qaşqa yenidən həyətdə tirləndi. Kərbəlayı Cəfərin sifəti qəzəbdən əyilmişdi. Məmməd bəyin hər çopurunda bir qara ilan yatırdı. Qalayçı Osman koxanın ala boynunu elə bil kürədən təzəcə çıxarmışdı. Səlim bəy başını aşağı salıb tövlənin qabağında var-gəl edir, arabir qızıl müştüyünə taxdığı papirosunu tüstülədirdi. Kərbəlayı Cəfər ona toxtaqlıq verirdi:
 

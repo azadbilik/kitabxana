@@ -27,7 +27,7 @@ Mehdi istədi qardaşı arvadının halını soruşsun, lakin Həcərə tərəf 
 
 Mehdi nəfəsini dərməmiş geri döndü, gözdən itdi. Nəbi təzə kalinin qolundan tutub halını soruşdu:
 
-– Necəsən, əzizim? Təzə gəlin ayağının yanındakı qaçarı yəhərə, çeyranlı çula kövrələ-kövrələ nəzər yetirib ürəkdən bir ah çəkdi. Sanki burada çox qiymətli daş-qaşlarını itirmişdi, indi gözləri ilə həmin sərvəti axtarırdı. Ancaq nahaq yerə. Dünyada onu geri qaytaran olmamışdı...
+– Necəsən, əzizim? Təzə gəlin ayağının yanındakı qaçarı yəhərə, ceyranlı çula kövrələ-kövrələ nəzər yetirib ürəkdən bir ah çəkdi. Sanki burada çox qiymətli daş-qaşlarını itirmişdi, indi gözləri ilə həmin sərvəti axtarırdı. Ancaq nahaq yerə. Dünyada onu geri qaytaran olmamışdı...
 
 – Həcər, niyə dinmirsən?
 
@@ -45,17 +45,17 @@ Mehdi nəfəsini dərməmiş geri döndü, gözdən itdi. Nəbi təzə kalinin q
 
 Kosa, yastıburun, qoca sarban nərin ovsarından gözmuncuğu təki asılmışdı.
 
-– Ay igid, amanın bir günüdür, sən inandığın, bizi o qaçaqların əlinə salma! Yazığın, burax çıxıb gedək! Kərbəla yolu haqqı, biz tacir-zad deyilik, kirəkeşik, savab iş görürük. Burax, yolumuz çox uzaqdı. Mehdi tüfəngin qundağı ilə qocanı itələdi. Nər balaca başını silkələyib sallaq dodağını şappıldatdı və əyri boynunu xeyli dikəltdi. Yastıburun dəvəçi nərin boynundan asıla qaldı və kilsə zəngi kimi çinkildəməyə başladı:
+– Ay igid, amanın bir günüdür, sən inandığın, bizi o qaçaqların əlinə salma! Yazığın, burax çıxıb gedək! Kərbəla yolu haqqı, biz tacir-zad deyilik, kirəkeşik, savab iş görürük. Burax, yolumuz çox uzaqdı. Mehdi tüfəngin qundağı ilə qocanı itələdi. Nər balaca başını silkələyib sallaq dodağını şappıldatdı və əyri boynunu xeyli dikəltdi. Yastıburun dəvəçi nərin boynundan asıla qaldı və kilsə zəngi kimi cingildəməyə başladı:
 
 – Ay igid, sən o Kərbəla yolu, bizi qaçaqların kino vermə. Kosa dəvəçinin ayağı yerə dəyəndə o özünü küclə düzəldə bildi. Mehdi bu dəfə onun armud saplağına bənzər nazik boynundan yapışıb silkələdi:
 
-– A kişi, zırıldama, get də! Mən adam buraxan deyiləm. Nəbiyə deyərsiniz. Odur, sizi gözləyir, tez olun. «Nəbi» sözünü eşidəndə hamı cınqırını içinə çəkdi. Narların birinin ayağı çalaya düşdü, ovsar tarıma çəkildi, az qaldı qırılsın. Sarbanların başına dəvələrin sallaq dodaqlarından ağ köpük tökülürdü, qara, motal papaqlarının üstünə sanki qar yağmışdı. Nəbi dəvəçiləri süzdü. Sonra narların yükünə diqqət yetirdi. Dəvələrin belindən o qədər heybə, xurcun, bağlama asılmışdı ki, saymaqla qurtaran deyildi. Yük-dən köhnə qəbiristanlıq iyi gəlirdi.
+– A kişi, zırıldama, get də! Mən adam buraxan deyiləm. Nəbiyə deyərsiniz. Odur, sizi gözləyir, tez olun. «Nəbi» sözünü eşidəndə hamı cınqırını içinə çəkdi. Narların birinin ayağı çalaya düşdü, ovsar tarıma çəkildi, az qaldı qırılsın. Sarbanların başına dəvələrin sallaq dodaqlarından ağ köpük tökülürdü, qara, motal papaqlarının üstünə sanki qar yağmışdı. Nəbi dəvəçiləri süzdü. Sonra narların yükünə diqqət yetirdi. Dəvələrin belindən o qədər heybə, xurcun, bağlama asılmışdı ki, saymaqla qurtaran deyildi. Yükdən köhnə qəbiristanlıq iyi gəlirdi.
 
 – Əmican, hara adamısınız? Yastıburun, kosa, qoca dəvəçi əlini tüksüz boğazına aparıb kaman təki inildəməyə başladı:
 
 – Qurbanın olum, Qıraxtin adamıyıq.—O, Nəbinin səsindəki mehribanlıqdan ürəklənib yoldaşlarının da adından danışmağa başladı: —Vallah, biz ziyanlı adam deyilik. Bu cavan oğlan, görünür...—başı ilə böyründə dayanmış Mehdiyə işarə etdi.—...bizi yaxşı tanımayıb. Qolsuz Əbülfəzl Abbas haqqı, biz tacir-zad deyilik... Kirəkeşliklə külfətimizi dolandırı-rıq. Dəvələr heç kəsi saymır, bəylərin bekar xanımları təki «saqqız» çeynəyir, arabir kamana dönmüş boyunlarını silkələyib zınqırovlarını cingildədirdi. Həcərin sifəti bir balaca açılmışdı. Çənəsini tüfəngin lələsinə dayayıb söhbətə qulaq asırdı. «Mehdi bu dəvəçiləri nahaq gətirib, fağır adamlara oxşayırlar. Bu kosa dəvəçini haradasa görmüşəm».
 
-Təzə gəlinin gözləri birdən ovsarların üstünü bəzəyən şeytan şəkilli ağ düymələrə sataşdı: «Nə gözəl muncuqları var! Nəbiyə deyəcəyəm ki, o taya addayanda Təbriz bazarından mənə də belə muncuq alsın. Ağ munçuq mənə yaman yaraşır. Həmişə Nəbinin bacısı Səkinə deyərdi ki, ay qız, Həcər, muncuq sənin boyun-boğazında ulduza dönür! Səkinə hər şeyə fikir verir, hər şeydən başı çıxır. Deyirdi ki, gərək dərinin özündə parlaqlıq olsun ki, muncuq da gözəl görünsün.—Həcər barmağı ilə boynundakı qırmızı muncuqları yoxladı.—Bunları mənə qaynanam Gözəl bağışlayıb. Üç sap da ağ muncuq alıb asacağam böyrünə. Ağla qırmızı mənə elə yaraşır ki!..»
+Təzə gəlinin gözləri birdən ovsarların üstünü bəzəyən şeytan şəkilli ağ düymələrə sataşdı: «Nə gözəl muncuqları var! Nəbiyə deyəcəyəm ki, o taya addayanda Təbriz bazarından mənə də belə muncuq alsın. Ağ muncuq mənə yaman yaraşır. Həmişə Nəbinin bacısı Səkinə deyərdi ki, ay qız, Həcər, muncuq sənin boyun-boğazında ulduza dönür! Səkinə hər şeyə fikir verir, hər şeydən başı çıxır. Deyirdi ki, gərək dərinin özündə parlaqlıq olsun ki, muncuq da gözəl görünsün.—Həcər barmağı ilə boynundakı qırmızı muncuqları yoxladı.—Bunları mənə qaynanam Gözəl bağışlayıb. Üç sap da ağ muncuq alıb asacağam böyrünə. Ağla qırmızı mənə elə yaraşır ki!..»
 
 Sarbanlar hərdən dərdlərini unudub, tüfənginə fikirli halda söykənən təzə gəlinin barəsində biri-bi-rilə dərdi-dil edirdilər:
 

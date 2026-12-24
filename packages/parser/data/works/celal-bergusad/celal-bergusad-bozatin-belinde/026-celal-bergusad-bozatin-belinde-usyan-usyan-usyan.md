@@ -67,7 +67,7 @@ Qəzyandan Yazıya gələn yolda iki silahlı atlı göründü. Atlılar İsmay�
 
 – İlana zəhər verən kərtənkələ, mənim torpağımı sən əkirsən?! Alo, bəyin üsünə dartınırdı:
 
-– Mən əkmişəm, əkəcəyəm də! Torpaq davası Həkəri və Bərgüşad çayları təki yatağını aşıb Yazını ağzına almışdı. Gözlərdəki qığılcımlar yeri-göyü yandırırdı. Kəndlilər əlləri-nə keçən bəyləri kötəkləyirdilər:
+– Mən əkmişəm, əkəcəyəm də! Torpaq davası Həkəri və Bərgüşad çayları təki yatağını aşıb Yazını ağzına almışdı. Gözlərdəki qığılcımlar yeri-göyü yandırırdı. Kəndlilər əllərinə keçən bəyləri kötəkləyirdilər:
 
 – Torpağı allah bir sizə verməyib!
 
@@ -79,7 +79,7 @@ Qəzyandan Yazıya gələn yolda iki silahlı atlı göründü. Atlılar İsmay�
 
 – Söz soruşuram!
 
-– Qazamata! Onları Sibirə köndərəcəyəm!
+– Qazamata! Onları Sibirə göndərəcəyəm!
 
 – Günahları nədir?
 
@@ -111,6 +111,6 @@ Qəzyandan Yazıya gələn yolda iki silahlı atlı göründü. Atlılar İsmay�
 
 Arxım dəhnədən uçub, Bellilər, arxa nara!.. Varsansa, allah, gəl köməyə!.. Gözəl ona toxtaqlıq verirdi:
 
-– Zəhra, düşmən eşidir, bir az özünü ələ al, allaha asi olma! Vallah, bu gecə ələ qarmaqarışıq yuxu görmüşdüm ki... Neyləyim, Nəbi sözümə baxmadı. Yuxuda görmüşdüm ki, qardaşım İldırımın toyudur. Eh, o yazığı da bax, belə torpaq üstündə vurub öldürdülər. bibizimki belə gəlib, Zəhra, ağlama, bacım! İsmayıl Nəbinin qolları arasında canını tapşırırdı. Arvadlar ərlərinə qoşulub əllərində yaba, dəhrə, düsər yenidən bəylərin üstünə tökülmüşdülər... Yazı düzünə düşən qığılcım axşama yaxın güclə söndürüldü. Bəylər zolaq-zolaq əkilmiş təzə şum yerlərinə toxum əvəzinə saysızhesabsız güllə səpmişdilər. Orda-burda isti, sarı kilizlər işıldayırdı. Bağrı dilimlənmiş torpaq da, xına yaşmaqlı sərt qayalar da, bu müsibəti aləmə yayan dəli küləklər də elə bil bir tikə çörək üstündə şil-küt edilmiş günahsız insanlara yas saxlayırdı. Günəş qaralanda İsmayılın cənazəsini məzara sal-salladılar... Həcər dolmuş gözlərini titrəyən barmağı ilə silib bir ovuc torpaq götürdü:
+– Zəhra, düşmən eşidir, bir az özünü ələ al, allaha asi olma! Vallah, bu gecə ələ qarmaqarışıq yuxu görmüşdüm ki... Neyləyim, Nəbi sözümə baxmadı. Yuxuda görmüşdüm ki, qardaşım İldırımın toyudur. Eh, o yazığı da bax, belə torpaq üstündə vurub öldürdülər. bizimki belə gəlib, Zəhra, ağlama, bacım! İsmayıl Nəbinin qolları arasında canını tapşırırdı. Arvadlar ərlərinə qoşulub əllərində yaba, dəhrə, düsər yenidən bəylərin üstünə tökülmüşdülər... Yazı düzünə düşən qığılcım axşama yaxın güclə söndürüldü. Bəylər zolaq-zolaq əkilmiş təzə şum yerlərinə toxum əvəzinə saysızhesabsız güllə səpmişdilər. Orda-burda isti, sarı kilizlər işıldayırdı. Bağrı dilimlənmiş torpaq da, xına yaşmaqlı sərt qayalar da, bu müsibəti aləmə yayan dəli küləklər də elə bil bir tikə çörək üstündə şil-küt edilmiş günahsız insanlara yas saxlayırdı. Günəş qaralanda İsmayılın cənazəsini məzara sal-salladılar... Həcər dolmuş gözlərini titrəyən barmağı ilə silib bir ovuc torpaq götürdü:
 
 – İsmayıl əmi bir ovuc torpağın qurbanı oldu, — dedi və onu torpaq üstündə qurban gedən mücahidin qəbrinə səpdi. Qəbrin üstündə qaratikan döşədilər. Balaca bir sal daş mərhumun yastığı oldu... Gecə aləmi qara boyaq qazanına salanda məzarın üstündə bir cüt tonqal şö'lələndi. Tonqalı mərhumun arvadı Zəhra yandırmışdı. Məzardan qalxan alov keçənin qatı qaranlığına işıq saçırdı...

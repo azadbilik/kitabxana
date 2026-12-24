@@ -43,7 +43,7 @@ Vallah, görcək sözümdür. Mənə köhlən bir at tap. Elə bir at ki, sənin
 
 – Bəs nə vaxt?
 
-– Lap bu yaxınlarda. Mehdikili həbsdən qurtaran kimi. Mey söyüdün saçlarına sığal çəkirdi. Yarpaqların arasından boylanan ay sevgililərin üzündə kölgələr oynadırdı. Nəbi qızın gümüş kəmərindən yapışıb ayağını yerdən üzdü.
+– Lap bu yaxınlarda. Mehdigili həbsdən qurtaran kimi. Mey söyüdün saçlarına sığal çəkirdi. Yarpaqların arasından boylanan ay sevgililərin üzündə kölgələr oynadırdı. Nəbi qızın gümüş kəmərindən yapışıb ayağını yerdən üzdü.
 
 – Bax, budaqda otur! Həcər şıltaqçasına ayaqlarını tərpədir, zərif barmaqlarını Nəbinin qara saçlarında şanalayırdı. Nəbi isə eşqli gözlərini qızın sevinclə işıqlanan nurlu, şö’ləli üzündən çəkmirdi: Mən aşiq baxdı yarım, Bəxtimin taxtı yarım. Üzündə göz izi var, Sənə kim baxdı, yarım.
 

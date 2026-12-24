@@ -49,7 +49,7 @@ Səni gözləyirik.
 
 – Kərbəlayı, mənim qızımın gəlin getməli vaxtı deyil! Uşaqdı, hələ ağzından süd iyi gəlir. Kərbəlayı qəlyanını divardakı qövsi-qüzehli xalçaya tuşlayıb şaqqanaq çəkdi:
 
-– Ay rəhmətliyin oğlu, mənə yox da, onu toxuyanın nəyi uşaqdı? Həcərin xalçasının sorağı az qalıb Firənkistana gedib çıxsın. Tacir hacı Fərəcoğlu bunun üstündə hələ də mənlə küsülüdür. Sən də başlamısan «qızımın ağzından hələ süd iyi gəlir».—Kərbəlayı əlini xoruz qanadı kimi qızarmış saqqalına toxundurdu.—Bax, bu mən ölüm, Xanalı, düzünü de görüm, Həcərin anasını sən götürüb qaçanda neçə yaşı vardı? Xanalı papağını başına qoyub yumruğunu düyünlə-di: «Ax... bu tacir köpək oğlunun adı gələndə başımdan tüstü çıxır! Gərək yenə bir ziyanım olsun». Kərbəlayı Cəfərin acıqlı baxışları onun hirsini basıb yatırtdı:
+– Ay rəhmətliyin oğlu, mənə yox da, onu toxuyanın nəyi uşaqdı? Həcərin xalçasının sorağı az qalıb Firənkistana gedib çıxsın. Tacir hacı Fərəcoğlu bunun üstündə hələ də mənlə küsülüdür. Sən də başlamısan «qızımın ağzından hələ süd iyi gəlir».—Kərbəlayı əlini xoruz qanadı kimi qızarmış saqqalına toxundurdu.—Bax, bu mən ölüm, Xanalı, düzünü de görüm, Həcərin anasını sən götürüb qaçanda neçə yaşı vardı? Xanalı papağını başına qoyub yumruğunu düyünlədi: «Ax... bu tacir köpək oğlunun adı gələndə başımdan tüstü çıxır! Gərək yenə bir ziyanım olsun». Kərbəlayı Cəfərin acıqlı baxışları onun hirsini basıb yatırtdı:
 
 – On dörd yaşı. Amma, Ballı tez böyümüşdü.
 
@@ -69,7 +69,7 @@ Güllü dərədə.
 
 – Ay Xanalı, yaylıma mal aparan uşaqların səsini eşidirsən? Səhər açılır ey, niyə ağzına su almısan? Kərbəlayının «ağzına su almısan» ifadəsi Xanalı yenə ikibaşlı göründü. «Sürümü hansı örüşə yayım?»
 
-– A kişi, qız nə qədər ağıllı-kamallı olursa-ol-sun, evdə qalanda ailənin başına əskiklik gətirər!— deyə Kərbəlayı Cəfər yerində silkələndi.— Gərək hamısını açıb deyəm?! Eşitməmisən oğlanın ağlı başında, qızın ağlı gözündə olar? Biri qızını başdan çıxarıb qaçırtdı, onda neyləyəcəksən, vurub öldürəcəksən?! Qızın evdə qalıb un çuvalına tay olmayacaq ki!.. Nəbinin daha heç kəslə işi yoxdur, başını aşağı salıb gedir elin qoynuna. Həsən ağanın adamları ilə də barışdırdıq, qurtarıb getdi... «Allah mübarək eləsin» deyəkmi? Onu da bil ki, şirni içməmiş evdən getməyəcəyik. Xanalı canavardan qorxan quzu kimi dili tutulmuşdu. Gözləri bərələ qalmışdı. Kişi bir neçə dəfə udqunub təpimiş dodaqlarını küclə araladı:
+– A kişi, qız nə qədər ağıllı-kamallı olursa-olsun, evdə qalanda ailənin başına əskiklik gətirər!— deyə Kərbəlayı Cəfər yerində silkələndi.— Gərək hamısını açıb deyəm?! Eşitməmisən oğlanın ağlı başında, qızın ağlı gözündə olar? Biri qızını başdan çıxarıb qaçırtdı, onda neyləyəcəksən, vurub öldürəcəksən?! Qızın evdə qalıb un çuvalına tay olmayacaq ki!.. Nəbinin daha heç kəslə işi yoxdur, başını aşağı salıb gedir elin qoynuna. Həsən ağanın adamları ilə də barışdırdıq, qurtarıb getdi... «Allah mübarək eləsin» deyəkmi? Onu da bil ki, şirni içməmiş evdən getməyəcəyik. Xanalı canavardan qorxan quzu kimi dili tutulmuşdu. Gözləri bərələ qalmışdı. Kişi bir neçə dəfə udqunub təpimiş dodaqlarını küclə araladı:
 
 – Kərbəlayı, mən sizin sözünüzü neçə yerə sala bilərəm?! İnanın, lap oğlanlarımın başına gəlsəniz əsirgəmərəm. Amma...
 
@@ -81,6 +81,6 @@ Bayaqdan bəri fürsət gözləyən İsmayıl kişi işin korlanacağından qorx
 
 – Vallah, nə deyim... Qızın dərdi birsə, ərə gedəndən sonra min olur. Kərbəlayı istəyir Həcərin başını kəsib itə atsın, istəyir Nəbiyə versin. Amma...—Xanalı udqundu və çiyinlərini qısdı:—Amma, Kərbəlayı, bilmirəm Alo bizim dədə-baba adətimizlə qabağa çıxa biləcəkmi? Alonun üzünə elə bil tərs sillə vurdular:
 
-– Bu nə sözdür, ay qonşu?! Keçini keçi ayağından, qoyunu qoyun! Nəbi çoban adamdır. Səlim bəy deyil ki, bu böyüklükdə Zəngəzur qəzası əlində ola, ya da tacir Hacı Fərəcoğlu deyil ki, Ərəseydən vurub Firənkistandan çıxa. Xanalının sifəti yenə tutuldu: «Yenə o bəduğur tacirin adını çəkdilər!»
+– Bu nə sözdür, ay qonşu?! Keçini keçi ayağından, qoyunu qoyun! Nəbi çoban adamdır. Səlim bəy deyil ki, bu böyüklükdə Zəngəzur qəzası əlində ola, ya da tacir Hacı Fərəcoğlu deyil ki, Ərəseydən vurub Firəngistandan çıxa. Xanalının sifəti yenə tutuldu: «Yenə o bəduğur tacirin adını çəkdilər!»
 
 – Elə şey yoxdur, Alo, açığı, mən Kərbəlayının xatirinə bu işə qol qoyuram. Bu şərtlə ki, toyu dədə-baba qaydası ilə eləyəcəyik. Şərti şumda kəsək ki, xırmanda yabalaşmayaq. Bu başdan deyirəm: otuz beş erkək gətirəcəksiniz—bax bu bir,—Xanalı şəhadət barmağını qatladı,—iyirmi kəviz düyü gətirəcəksiniz— bax bu iki, on pud qənd gətirəcəksiniz—bax bu üç, yüz kirvənkə çay gətirəcəksiniz—bax bu da dörd... hələ motal pendiri demirəm, qohum-əqrəbanın da hərəsinə bir xələt. Elçilər heyrətlə bir-birinin üzünə baxdılar. Bütün bunlar dəryada balıq sövdəsi idi. Kərbəlayı Cəfər bu dəfə cınqırını belə çıxartmadı: «Arifə bir işarə...» Guya belə «xırda-para» işlərə qarışmağı mə’nasız sayırdı.

@@ -11,9 +11,9 @@ order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Spartak:—Lə'nət olsun o adama ki, onun toxumundan iki nəsil—quldarlar ha qullar nəsli törəmişdir». Rafaello Çovanyoli. Həkəri keçidləri dağıdır, sahildəki ağacları köklü-köməcli qoparırdı. Ağacların nazik, sarı kökləri yarğanlarda tar simləri kimi qıvrılmışdı. Bulanıq çay irilixırdalı daşları döyüşdürüb xırıldada-xırıldada Araza sürüyürdü. Axan kötüklər gah yox olur, gah da üzə çıxırdı. Şax-budağı barla dolu alma, armud, ərik, alça ağacları axıb gedirdi. Gözəl qanrılıb gəldiyi çığıra baxdı: «Allah, sən bir atlı yetir!» Nəbi anasının kürəyində hələ də uyuyurdu. Onun balaca ayaqları şəlləkdən bayıra çıxmış. boynu yana əyilmişdi. Ətrafını qamış basmış çığırda əvvəlcə bir cüt qulaq, sonra atın qaşqası göründü. Gözəlin sevincdən dodaqları titrədi: «Mən köməyimi də, ruzumu da həmişə allahdan istəmişəm...» Atlı Həkəriyə çatanda cilovu yığdı. Qaşqa madyanın yanında özünə oxşayan bir qulun da var idi. Qulun sanki fürsət gözləyirmiş, o, boğazındakı zınqırovu cingildədə-cingildədə anasının yelinini sortuğlamağa başladı. Atın üstündə qırmızı qotazlı iri bir heybə də körünürdü. Heybənin içində nə isə kiçik bir şey var idi.
+«Spartak:—Lə'nət olsun o adama ki, onun toxumundan iki nəsil—quldarlar ha qullar nəsli törəmişdir». Rafaello Çovanyoli. Həkəri keçidləri dağıdır, sahildəki ağacları köklü-köməcli qoparırdı. Ağacların nazik, sarı kökləri yarğanlarda tar simləri kimi qıvrılmışdı. Bulanıq çay irilixırdalı daşları döyüşdürüb xırıldada-xırıldada Araza sürüyürdü. Axan kötüklər gah yox olur, gah da üzə çıxırdı. Şax-budağı barla dolu alma, armud, ərik, alça ağacları axıb gedirdi. Gözəl qanrılıb gəldiyi çığıra baxdı: «Allah, sən bir atlı yetir!» Nəbi anasının kürəyində hələ də uyuyurdu. Onun balaca ayaqları şəlləkdən bayıra çıxmış. boynu yana əyilmişdi. Ətrafını qamış basmış çığırda əvvəlcə bir cüt qulaq, sonra atın qaşqası göründü. Gözəlin sevincdən dodaqları titrədi: «Mən köməyimi də, ruzumu da həmişə allahdan istəmişəm...» Atlı Həkəriyə çatanda cilovu yığdı. Qaşqa madyanın yanında özünə oxşayan bir qulun da var idi. Qulun sanki fürsət gözləyirmiş, o, boğazındakı zınqırovu cingildədə-cingildədə anasının yelinini sortuğlamağa başladı. Atın üstündə qırmızı qotazlı iri bir heybə də görünürdü. Heybənin içində nə isə kiçik bir şey var idi.
 
-«Yaxşı ki, yükü azdır». Balaca süvari lap kişi kimi oturmuşdu. Özündən yekə qara papağı onu çobana oxoxşadırdı. Uzunsov ağ sifətini sarı tük basmışdı. Sağ qulağının dibində qoz boyda şiş vardı. Gözəlin narahat baxışları oğlanı dilə gətirdi:
+«Yaxşı ki, yükü azdır». Balaca süvari lap kişi kimi oturmuşdu. Özündən yekə qara papağı onu çobana oxşadırdı. Uzunsov ağ sifətini sarı tük basmışdı. Sağ qulağının dibində qoz boyda şiş vardı. Gözəlin narahat baxışları oğlanı dilə gətirdi:
 
 – Xala, o taya addamaq istəyirsən?
 
@@ -37,7 +37,7 @@ Gözəlin tutqun sifəti işıqlandı. O, şəlləyini bərkidib oğlanın tərk
 
 – Mən də Həmzəliyə dəyib bir azdan qayıdacağam, rastlaşsaq—yenə addadaram.
 
-– Sağ ol, ay bala, sən get, yolundan qalma. Qaşqa madyan yerə mıxlanmışdı. Qulun dümsük vururdu. Gözəl şəlləyini açdı. Arxın köbəsinə söykənib oğlunu döşünə saldı. Nəbi gözlərini çırpa-çırpa külümsəyirdi. O bilmirdi ki, həyatda gülmək hamı üçün deyildir. Bilmirdi ki, mühit həm zəhər kimi acı, həm nabat kimi şirindir. Bilmirdi ki, həyatın qasırğaları təbiəti bəzəyən qönçələri, zərif çiçəkləri, ətirli külləri, qanadı bərkiməmiş qartal balalarını məhv edir. Anaları körpəsiz qoyur, gözü yaşlı qoyur.
+– Sağ ol, ay bala, sən get, yolundan qalma. Qaşqa madyan yerə mıxlanmışdı. Qulun dümsük vururdu. Gözəl şəlləyini açdı. Arxın köbəsinə söykənib oğlunu döşünə saldı. Nəbi gözlərini çırpa-çırpa gülümsəyirdi. O bilmirdi ki, həyatda gülmək hamı üçün deyildir. Bilmirdi ki, mühit həm zəhər kimi acı, həm nabat kimi şirindir. Bilmirdi ki, həyatın qasırğaları təbiəti bəzəyən qönçələri, zərif çiçəkləri, ətirli külləri, qanadı bərkiməmiş qartal balalarını məhv edir. Anaları körpəsiz qoyur, gözü yaşlı qoyur.
 
 Ananın yarı canı evdə qalmışdı. «Görəsən, Alo uşaqların yeməyini verdimi? Onları Zəhraya tapşırdımı? Zəhranın da o qədər işi var ki! Eh, niyə də qaldı susuz».
 
@@ -63,7 +63,7 @@ Gözəl dodaqlarını Nəbinin yumşaq üzünə toxundurdu. Sonra hələ də at�
 
 – Sağ ol, xala, indicə yemişəm.
 
-Oğlan başı ilə xudahafizləşib atına bir çubuq vurdu. Qulun boynundakı zınqırovu cinkildədib anasının ardınca götürüldü.
+Oğlan başı ilə xudahafizləşib atına bir çubuq vurdu. Qulun boynundakı zınqırovu cingildədib anasının ardınca götürüldü.
 
 Günəş sanki üfüqdə nəhəng boyaq qazanları asmışdı. O, buludları gah qırmızı, gah ağ, gah da qara rənglərə salırdı. Gözəl tağ atıb yollar boyu yayılan ağçiçəkli böyürtkən kollarının kölgəsi ilə gedir, uşağı günəşdən qoruyurdu. «Sağlıq olsun, quyruq doğandan sonra gəlib burdan uşaqlara böyürtkən dərəcəyəm».
 
@@ -79,7 +79,7 @@ Günəş sanki üfüqdə nəhəng boyaq qazanları asmışdı. O, buludları gah
 
 Gözəl ora getdi, uşağı qucağına alıb oturdu. Gör-panin altını-üstünü dəyişdi. Cunasının ucu ilə onun boyun-boğazını quruladı. «Açmısan? Sənə anan indi süd verəcək».
 
-Günəş lap Gözəlin başı üzərində dayanmışdı. hər şeyi qarsıb andırırdı. Saqqızın kölgəsi o yana süründükçə Gözəl də yerini dəyişir, oğlunu istidən qoruyurdu. Uşaq ananın döşünü sıxcalayıb dodağını bübuyurdu. «Südüm qurtarıb, mənim balam, tezdən dilimə bir şey vurmamışam. Gedək evimizə, uşaqlardan da nigaranam».
+Günəş lap Gözəlin başı üzərində dayanmışdı. hər şeyi qarsıb andırırdı. Saqqızın kölgəsi o yana süründükcə Gözəl də yerini dəyişir, oğlunu istidən qoruyurdu. Uşaq ananın döşünü sıxcalayıb dodağını bübuyurdu. «Südüm qurtarıb, mənim balam, tezdən dilimə bir şey vurmamışam. Gedək evimizə, uşaqlardan da nigaranam».
 
 Gözəl oğlunu yenə dalına şəllədi. Boz qəzil çatı-sının arasına yığdığı başağı isə qoltuğuna vurdu... Ələkbər çayın qırağında dayanmışdı.
 
@@ -99,7 +99,7 @@ Ağır yükünü itirən at qov təki yüngül uşağı sahilə çıxarır. «M�
 
 – Ay haray... gəlin!.. Ay haray... köməyə!.. «Eşidən yoxdur. Elə bil kənd batıb, hamı qırılıb!..»
 
-Həkəri çinarı sanki e’dama aparır. Çinar yenə məqrurdur. Çinar cilova çatanda bərk silkələndi. Sanki ilahi bir əl çinarın kökündən yapışdı, onu aşağıya, yerin təkinə dartdı... «Dayan!»
+Həkəri çinarı sanki e’dama aparır. Çinar yenə məğrurdur. Çinar cilova çatanda bərk silkələndi. Sanki ilahi bir əl çinarın kökündən yapışdı, onu aşağıya, yerin təkinə dartdı... «Dayan!»
 
 Dalğalar Gözəli çinara tərəf qovur...
 

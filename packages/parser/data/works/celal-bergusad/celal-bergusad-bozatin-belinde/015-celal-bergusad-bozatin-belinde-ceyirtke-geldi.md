@@ -21,11 +21,11 @@ Kərbəlayı Cəfərin iri, qırmızı darvazası taybatay açılmışdı. Həy�
 
 – Başına dönüm, pərsəng yadından çıxdı.
 
-– Sən ki, xəsis deyilsən. Qonaqpərəstlikdə ad cıxarmısan. Balaca pərsəng nədi ona danışırsankərbaşı böyürdəki bıçağı tərəzinin gözünə tulladı.— İndi razısan? İsmayılın gözləri tərəzidə qalmışdı.
+– Sən ki, xəsis deyilsən. Qonaqpərəstlikdə ad çıxarmısan. Balaca pərsəng nədi ona danışırsankərbaşı böyürdəki bıçağı tərəzinin gözünə tulladı.— İndi razısan? İsmayılın gözləri tərəzidə qalmışdı.
 
-– Hə, iki kəviz1 çəkdim, apar, sağlıqla ye! Kərbəlayı Cəfər koxa Ala Mahmud bəylə tutun kölkəsində, ağac taxtın üstündə əyləşmişdi. Kərbəlayı hərdən boğazını nökərbaşıya tərəf uzadıb, onu səsləyirdi:
+– Hə, iki kəviz1 çəkdim, apar, sağlıqla ye! Kərbəlayı Cəfər koxa Ala Mahmud bəylə tutun kölgəsində, ağac taxtın üstündə əyləşmişdi. Kərbəlayı hərdən boğazını nökərbaşıya tərəf uzadıb, onu səsləyirdi:
 
-– A gədə, pərsəng yaddan çıxmasın ha!.. Mənim evim haram götürmür! Nökərbaşı tozlu, uzun kirpiklərini çala-çala tataxıl çəkirdi:
+– A gədə, pərsəng yaddan çıxmasın ha!.. Mənim evim haram götürmür! Nökərbaşı tozlu, uzun kirpiklərini çala-çala taxıl çəkirdi:
 
 – Arxayın ol, ağa. Kərbəlayı Cəfər cibindən siyahını çıxarıb İsmə-yılın adının qabağına bir cəm işarəsi qoydu:
 
@@ -45,7 +45,7 @@ Kərbəlayı Cəfərin iri, qırmızı darvazası taybatay açılmışdı. Həy�
 
 – Kərbəlayı, əgər onun ağzına İstambul qıfılı vurmasam ha, qoy onda bu bərəkət mənə qənim olsun! Bu ona çox baha oturacaq!
 
-¹ İki pud bir kəvizdir. Bir pud qırx kirvənkədir. Qırx kirvənkə on altı kilogramdır.
+¹ İki pud bir kəvizdir. Bir pud qırx girvənkədir. Qırx kirvənkə on altı kilogramdır.
 
 Kərbəlayı Cəfər loxmasını udub yenə nökərbaşıya acıqlandı:
 
@@ -125,7 +125,7 @@ Budaqların arasından süzülən gün işığı taxtın üstünü naxışlamı�
 
 – Mənim tənbəkini verəcəksən?!
 
-Nəbi bəylərin üstünə cummaq istədi. Həcər onun qoqoyundan yapışdı...
+Nəbi bəylərin üstünə cummaq istədi. Həcər onun qoyundan yapışdı...
 
 Bu anda günəşin qabağı tutuldu, Yazı düzünə qara»- lıq çökdü: Araz tərəfdən çəyirtkə gəlirdi. Yer-göy uğuldayırdı. Camaatı vahimə basmışdı.
 
@@ -167,7 +167,7 @@ Murad quşları çəyirtkələrin üstünə cumub onları dimdiyi ilə, qanadı 
 
 – Gördünüz o gözəgörünməzi? Murad quşu istədim, yox yerdən yetirdi. Tez olun qabların suyunu dəyişin. Murad quşu gərək pak suda çimsin. Bu quşlar mundarlıq götürmürlər.
 
-Həcər dolu səhənklərin suyunu iri teştlərə boşaldırdı-dirdi. Zəhra arvad isə əri İsmayılla su tuluqlarını başqa qab-qaçaqlara axıdırdı. Alo da xəstə-xəstə cəcamaata qarışmışdı. Nəbi çalğı ilə çəyirtkələri qıqırırdı.
+Həcər dolu səhənglərin suyunu iri teştlərə boşaldırdı-dirdi. Zəhra arvad isə əri İsmayılla su tuluqlarını başqa qab-qaçaqlara axıdırdı. Alo da xəstə-xəstə cəcamaata qarışmışdı. Nəbi çalğı ilə çəyirtkələri qırırdı.
 
 – Bax, sizi belə öldürrəm!..
 
@@ -183,6 +183,6 @@ Murad quşları özlərini su ilə dolu qablara atırdılar. Quşlar adamdan he�
 
 – Neçə bəyəm?
 
-– O günü məndən təvəqqe edirdi ki, Həcərin toxuduqu xalçanı ona göstərim. Düzü, mənim Xanalıynan bir o qədər yaxınlığım yoxdur.
+– O günü məndən təvəqqe edirdi ki, Həcərin toxuduğu xalçanı ona göstərim. Düzü, mənim Xanalıynan bir o qədər yaxınlığım yoxdur.
 
 – Əşşi, bu tacir tayfası nə sırtıq olarmış!... Neçə dəfə Xocahan bazarında məni yaxalayıb ki, Xana-linin qızının xalçasını al ver mənə, çeşnisini kötürtdürüm. Mən də dedim ki, tacir ağa, golib özün bax-sən yaxşıdır. Mən xalça alveri eləyənəm?! ...Günəş dağların arxasında can verirdi. hava qaraldıqca Kərbəlayının taxıl quyusunun başı yenə yoxsul kəndlilərlə dolurdu...

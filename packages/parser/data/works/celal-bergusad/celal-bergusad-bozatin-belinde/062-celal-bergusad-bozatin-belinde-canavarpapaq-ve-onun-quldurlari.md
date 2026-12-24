@@ -17,7 +17,7 @@ Təbiətin gözləri didədən düşürdü. Axşamın qara ləçəyi hiss olunma
 
 Kəpəzin mavi gözü sayılan Çilli çəməni qaranlıq çoxdan oğurlamışdı. Lakin hərdən çəmənin gözündən alov qalxırdı. Qonur ayı dərisinin üstündə yarıçılpaq, qulağı qızıl sırğalı bir məxluq uzanmışdı. O, gözlərini qırpmadan qarşısında yanan ocağa baxırdı. Onun əynində bircə şalvar vardı. Bu qabana oxşayan adamın tüklü sinəsində xəncər çapığı görünürdü. Çapıq yerinə əl girsəydi gizlənərdi. Sol çiynində isə şahı boyda güllə yeri qalmışdı. Yastı monqol gözlərindən qığılcım yağırdı.
 
-– Ocaq da qaralır, bu it uşaqları bəs harda qaldılar?!—O, yerindən qalxmadan ocağa bir yarmaça atdı. Göz dağılanda ətrafa çoxlu qığılcım səpələndi. Qığılcımlardan bir neçəsi quldurbaşının tüklü sinəsi-nə düşüb cızıldadı. Ocağın dörd böyrü çubuqdan qayrılmış yanıq şişlər, dişə çəkilmiş quru qabırğa-lar, bomboş qalmış iri qovurma qazanları, bir-biri-nə qısılmış yağ, pendir, şor motalları ilə dolu idi. Ocaq dilimləndikçə quldurbaşının açıb böyrünə qoyduğu kəmərdəki sarı güllələr işıldayır, dürbininin şüşəsi parıldayır, tüfəngin lüləsi göz qamaşdırırdı. Quldurbaşını bu meşənin içində saxlayan da həmin silahlar idi. O, bu silahların gücü ilə bir çox baş kəsmiş, bir çox fağırların tikəsini boğazından çıxarmışdı.
+– Ocaq da qaralır, bu it uşaqları bəs harda qaldılar?!—O, yerindən qalxmadan ocağa bir yarmaça atdı. Göz dağılanda ətrafa çoxlu qığılcım səpələndi. Qığılcımlardan bir neçəsi quldurbaşının tüklü sinəsinə düşüb cızıldadı. Ocağın dörd böyrü çubuqdan qayrılmış yanıq şişlər, dişə çəkilmiş quru qabırğalar, bomboş qalmış iri qovurma qazanları, bir-birinə qısılmış yağ, pendir, şor motalları ilə dolu idi. Ocaq dilimləndikçə quldurbaşının açıb böyrünə qoyduğu kəmərdəki sarı güllələr işıldayır, dürbininin şüşəsi parıldayır, tüfəngin lüləsi göz qamaşdırırdı. Quldurbaşını bu meşənin içində saxlayan da həmin silahlar idi. O, bu silahların gücü ilə bir çox baş kəsmiş, bir çox fağırların tikəsini boğazından çıxarmışdı.
 
 Quldurbaşı darıxırdı. O, baxışlarını ocaqdan çəkmədən sallaq bığlarını eşib qulaqlarına sarımaq-la vaxtını öldürməyə çalışır, lakin onu bu «əyləncə» də yorurdu. Elə bil qotura tutulmuşdu—hərdən qıllı canını üstündə uzandığı ayı dərisinin cod tüklərinə sürtür, hərdən də xəncərinin dəstəyi ilə qaşına-qaşına ürəyində Qaçaq Nəbini hədələyirdi: «Qaçaq Nəbi kimdir? Qorxaq tülkünün biri! O gün Ərzə qayada dalımca asıb-kəsirmiş. Buna bax, mən ölüm! O axmaq elə bilir ki, mən də ona Topalam. Mən ona nə Səlim barəm, nə də Əhməd xan! Mənə iranlı Çanavarpapaq quldur Qara Nəbi deyərlər. Mən qurd ürəyi yemişəm, qurd! Özüm də dam. Kimin atını aparıram, kimin öküzünü könnəyirəm... sənə nə?! Kimin vurub dişlərini ovcuna tökürəm... sənə nə?! Naçalniksən?! Axmağa bir bax, Ərzə qayada oturub ağzını dağıdır. Get arvadının dərdini çək. Səlim bəy güllə ilə sinəsini deşdi... Mən ki, indi sənə toxunmuram. İranda Əhməd xan Səlim bəyin tapşırığı ilə tacir hacı Fərəcoğlundan min onluq qızıl alıb mənə verirdi ki, sənin təpənə bir güllə ilişdirim. Əlimə keçmədin! Keçsəydin, atanı çoxdan yandırmış-dım. Yox, aşna, daha səninlə gərək haqq-hesabı çürüdəm. Kərbəlayı Cəfər bir ətək qızıl pulla məni əliyandım axtarır. Harda olsam, gəlib məni tapacaq. Mən sənin düşmənlərindən qızılları qoparıb günlərin birində kəlləni qatıq kimi dağıdacağam!»
 
@@ -31,7 +31,7 @@ Ocağın işığında palıdın koğuşu aydın görünürdü. Qurdlar qoğuşun
 
 – Xoş gördük, igidlər!
 
-Quldurbaşı elə bil palıdın içini yeyib, onu quru-dan bu eybəcər qurdlara qibtə edirdi.
+Quldurbaşı elə bil palıdın içini yeyib, onu qurudan bu eybəcər qurdlara qibtə edirdi.
 
 «Mən ki, bunlardan böyüyəm. Bəs onda niyə Qaçaq Nəbinin başını yeyə bilməyim?! Niyə o, Ərzə qayada oturub məni hədələsin?! Niyə, niyə? Ona gücüm çatmaz?! Yox, mən o ağalardan qızılları hökmən alacağam! Dedim ki, alacağam! Onlara kişi kimi söz vermişəm. Qaçaq Nəbini cəhənnəmə göndərəndən sonra Arazın bütün Yolları mənim üzümə açıq olacaq. İstədiyim. kimi qaçaq malı gətirib satacağam. Eh, elə bilirlər ki, mən kefimdən quldur olmuşam. Daha demirlər ki, bu zəmanədə baş dolandırmaq çətindir. Mərdi qova-qova namərd edirlər. Qaçaq Nəbi tacirlərə qənim kəsilib. O, İranda tacir hacı Fərəcoğlunun başına nə oyun açdı?! Bir vaxt o məni də onun gününə sala bilərdi. Ona görə də taçirliyi buraxıb, qurşandım quldurluğa.— Balaca bir göz ocaqdan sıçrayıb qurdurbaşının tüklü sifətinə yapışdı.—Eh, bu zəhrimar məndən nə istəyir?!» Quldurbaşı gözü cəld götürüb ocağa atdı və üzünü ovxaladı.
 
@@ -41,7 +41,7 @@ Atlar yeyib doyandan sonra bir-birinə yaxınlaşıb iyləşməyə başladı. Bi
 
 Qara Nəbi qımıldandı. Nəş'əli monqol gözünü atlara zillədi:
 
-– hə, qalx görək!.. Madyan kişnədi, «əliuzunluq» edən yabının sinəsi-nə bir «sillə» ilişdirdi. Quldurbaşı pərt oldu. Hirsli-hirsli ayağa qalxıb canavar dərisindən tikdirdiyi zəhmli papağını başına keçirtdi, sonra isə bütün yarağını çılpaq bədənindən asdı. «Hava, deyəsən, işıqlanır. Gedim görüm uşaqlar necə oldu. Bu xaraba Kəpəzin yolunu elə bil kimsə bağlayıb, dünəndən bəri nə bir gələn var, nə bir gedən.—Quldurbaşı atlara yaxınlaşanda hənirti eşitdi.—Yəqin, Kərbəlayı Cəfər-di, məni axtarır».
+– hə, qalx görək!.. Madyan kişnədi, «əliuzunluq» edən yabının sinəsinə bir «sillə» ilişdirdi. Quldurbaşı pərt oldu. Hirsli-hirsli ayağa qalxıb canavar dərisindən tikdirdiyi zəhmli papağını başına keçirtdi, sonra isə bütün yarağını çılpaq bədənindən asdı. «Hava, deyəsən, işıqlanır. Gedim görüm uşaqlar necə oldu. Bu xaraba Kəpəzin yolunu elə bil kimsə bağlayıb, dünəndən bəri nə bir gələn var, nə bir gedən.—Quldurbaşı atlara yaxınlaşanda hənirti eşitdi.—Yəqin, Kərbəlayı Cəfərdi, məni axtarır».
 
 – Kimsən?
 
@@ -159,7 +159,7 @@ Atın tərkində iri bir xurcun vardı. Quldurbaşı oğlanın yaxasından yapı
 
 – Hım... hansı bazardan?
 
-– Korusdan.
+– Gorusdan.
 
 – Bunları almaqda olmaya xeyir işin var, hə?
 
@@ -185,7 +185,7 @@ Qoca bir qarı gəlirdi. Belində ağır dağarcıq vardı. Əlindəki əsanın 
 
 – Pəh-pəh! Axtardığım ar idi, yetirdi-kar. Bu kaftar hardan gəlib çıxdı?! Lap əcinnəyə oxşayır. Gecə yuxuma kirsə qorxaram.
 
-Qarı heç bir şey eşitmirdi. Çilik qılçalarını zorla ata-ata sürünürdü. Ağ saçları süzülmüş cunadan pırtlaşıb çıxmışdı. Yeridikcə yamaqlı tumanı qıl-qılçalarına dolaşırdı. Qabarlı yalın ayaqlarını çox ehtiyatla atırdı. Tale onun səksən il bundan əvvəlki çiyələk yanaqlarını soldurmuş, totuq sifətini qıqırışdırmış, nurlu gözlərinin işığını almış, quqlarını batırmışdı. Qarı bu yollara bələd olduğundan əsasını taqqıldada-taqqıldada, fəhmlə irəliləyirdi: «Kürcülüyə hələ çox qalır. Şirnuxunu keçəcəyəm, yəm, sonra Məzrədir, ordan da enəcəyəm Novluya. Novluya ki endim, elə bil evimizdəyəm. Bircə o kasıb komama çatsaydım, sümüyüm dinçələrdi. Neçə gündür obalarda-Dam. Sağ olsun yenə tərəkəmə camaatı,yaman əliaçıq adamları var. O xoşdil kalinin allah balasını saxlasın. Mənə dedi: «Dua elə, Həcər xanım tez sağalsın, sənə haçımənəbax parçasından on taxta bir dizlik də bağışlayacağam. Bu güllü yaylığı sənə muştuluq verirəm-rəm. Ayağın yaman yüngül imiş. Deyirlər Həcər xanım daha üzü bəridir». Allah Həcər xanımı da saxlasın, Qaçaq Nəbini də, onların sayəsində bizə də paydan-zaddan versinlər, dolanaq. O tərəkəmə xanımı dedi ki, el arana enəndə bir də gələrsən, sənə bir şor motalı da verəcəyəm. Allah onlara ver dedikcə versin, iki-üç həftənin azuqəsini ırmışam».
+Qarı heç bir şey eşitmirdi. Çilik qılçalarını zorla ata-ata sürünürdü. Ağ saçları süzülmüş cunadan pırtlaşıb çıxmışdı. Yeridikcə yamaqlı tumanı qıl-qılçalarına dolaşırdı. Qabarlı yalın ayaqlarını çox ehtiyatla atırdı. Tale onun səksən il bundan əvvəlki çiyələk yanaqlarını soldurmuş, totuq sifətini qıqırışdırmış, nurlu gözlərinin işığını almış, quqlarını batırmışdı. Qarı bu yollara bələd olduğundan əsasını taqqıldada-taqqıldada, fəhmlə irəliləyirdi: «Kürcülüyə hələ çox qalır. Şirnuxunu keçəcəyəm, yəm, sonra Məzrədir, ordan da enəcəyəm Novluya. Novluya ki endim, elə bil evimizdəyəm. Bircə o kasıb komama çatsaydım, sümüyüm dincələrdi. Neçə gündür obalarda-Dam. Sağ olsun yenə tərəkəmə camaatı,yaman əliaçıq adamları var. O xoşdil kalinin allah balasını saxlasın. Mənə dedi: «Dua elə, Həcər xanım tez sağalsın, sənə haçımənəbax parçasından on taxta bir dizlik də bağışlayacağam. Bu güllü yaylığı sənə muştuluq verirəm-rəm. Ayağın yaman yüngül imiş. Deyirlər Həcər xanım daha üzü bəridir». Allah Həcər xanımı da saxlasın, Qaçaq Nəbini də, onların sayəsində bizə də paydan-zaddan versinlər, dolanaq. O tərəkəmə xanımı dedi ki, el arana enəndə bir də gələrsən, sənə bir şor motalı da verəcəyəm. Allah onlara ver dedikcə versin, iki-üç həftənin azuqəsini ırmışam».
 
 Qarı birdən yolun ortasında qaban kimi qıllı bir şeyə toxundu, tez özünü yığışdırıb əlindəki əsa ilə yan-yörəsini qorudu.
 
@@ -199,7 +199,7 @@ Qəzil çatı açılan kimi ağzı bağlı dolu dağarcıq yolun altına diyirl�
 
 – Deyirlər Zəngəzurun dilənçilərində olan pul heç ingilis padşahında da yoxdur. Görək bu beyman ölmü-şun nəyi var.
 
-Kisədən beş-on qara pul çıxdı, bir də üçkünc, üstünün tükləri getmiş məxmər örtüklü bir dua, yanında da közmuncuğu. Quldurbaşı pulları götürdü, dua ilə gözmuncuğunu isə qarının pırtlaşıq saçlı başına tulladı.
+Kisədən beş-on qara pul çıxdı, bir də üçkünc, üstünün tükləri getmiş məxmər örtüklü bir dua, yanında da gözmuncuğu. Quldurbaşı pulları götürdü, dua ilə gözmuncuğunu isə qarının pırtlaşıq saçlı başına tulladı.
 
 – Al, gorbagor olmuş, canını bu dünyanın zülmündən yaxşı qurtardım. Bu dua səni bəlkə cənnətə apardı, bizim onsuz da hər iki dünyada yerimiz cəhənnəmdir.
 
@@ -211,4 +211,4 @@ Kəpəz tərəfdən at kişnərtisi eşidildi. Quldurlar suallı nəzərlərlə 
 
 – Bozatdı! Yəqin, Qaçaq Nəbi bizi axtarır. Gedək, ya allah onlara verər, ya bizə!
 
-Qarışqalar və quşlar yola tökülüşdülər. İti çaynaqlar, qara dimdiklər işə düşdü. Ölmüş dilənçinin azuqəsi talan edilirdi. İki koryapalaq uçub gəldi, qaqarının pırtlaşıq ağ saçlı başına qondu...
+Qarışqalar və quşlar yola tökülüşdülər. İti çaynaqlar, qara dimdiklər işə düşdü. Ölmüş dilənçinin azuqəsi talan edilirdi. İki koryapalaq uçub gəldi, qarının pırtlaşıq ağ saçlı başına qondu...

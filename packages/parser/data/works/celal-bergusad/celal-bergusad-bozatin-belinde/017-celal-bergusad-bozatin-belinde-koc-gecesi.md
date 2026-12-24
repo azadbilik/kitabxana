@@ -35,7 +35,7 @@ Camaat dağa köçür:
 
 «— heyf, dəvələr, yola düşüb...» ...Kəndin qanıq itləri tacirin atını qovub obadan uzaqlaşdırdı. Xanalı tacirin arxasınca nifrətlə baxdı: «Get, quzğun köpək oqlu! Ölmüş eşşək axtarır nalını söksün. Allah səni də vurub, sənin madyanını da!» ya bir öküz vermişəm bəs deyil, hələ gedib ona nökərçilik də eləyəcəyəm?! «Kərbəlayı Cəfər bu qızın üstündə mənə o qədər tə'nə vurub ki... haqqı da var. Bircə bunu ağıllı bir yerə köçürə bilsəydim... Kərbəlayı xəbər tutsa ki Ələyə öküz vermişəm, yenə abrımı ətəyimə bukəcək».
 
-«Kərbəlayı da bizim əzrayılımızdır!—Həcər Nəbikilin yolağasının ağzından ötərkən həyətə boylandı.—O hələ gəlməyib. Görünür, Topalla yenə aralarında-da nə isə olub. Könlü olsa idi dil tapıb çoxdan gəl-gəlmişdi... Bir də mənə nə olub onun fikrini çəkirəm? Onsuz da biz bir-birimizi danışdırmırıq... Belə söz olar o deyir?! Deyir ki, gəl götürüb səni qaçım. Yox! Mən el içində atamın papağını yerə vura bilmərəm!»
+«Kərbəlayı da bizim əzrayılımızdır!—Həcər Nəbigilin yolağasının ağzından ötərkən həyətə boylandı.—O hələ gəlməyib. Görünür, Topalla yenə aralarında-da nə isə olub. Könlü olsa idi dil tapıb çoxdan gəl-gəlmişdi... Bir də mənə nə olub onun fikrini çəkirəm? Onsuz da biz bir-birimizi danışdırmırıq... Belə söz olar o deyir?! Deyir ki, gəl götürüb səni qaçım. Yox! Mən el içində atamın papağını yerə vura bilmərəm!»
 
 Alokilin həyəti... ağılda iki ala keçi, üç oğlaq, bir də yanı balalı bir qızıl düyə kövşək çalır. Ağcaqanadlar heyvanların dincliyini əllərindən alıb. Alo dolu məfrəşin üstündə əyləşib ağız-burnuna dolan mığmığaları qova-qova qəlyan çəkir... Kişi bayaqdan öküzlə xırraşır. Öküzün üstünə bu vaxtacan yük qoyul-mayı». Əməlli-başlı alığı da yoxdur. Alo hardan biləydi ki, Xanalının bu köçəköçdə ürəyi yumşalıb ona öküz verəcək?!
 
@@ -47,7 +47,7 @@ Kimsəsiz obada qurğuşun ağırlıqlı bir sükut!.. Böcəklər yenə öz qə
 
 – A kişi, mən səni belə bilmirdim. Sən nə yaman kəmhövsələ adamsan?! Bir hövsələni bassana! Doqquz ay ananın qarnında necə dayanmısan? Darıxma, harda olsa indi Nəbi gəlib çıxar. Mehdi öküzün buynuzuna çatı bağlayıb onu çubuqlaya-çubuqlaya yenə yükün yanına gətirdi:
 
-– Ata, qağam sifariş eləyib ki, Atrizində sürünü Məhərrəmə tapşırıb gələcəyəm sizi köçürəm. Darıxma, vallah, bir də görəcəyik ki, böyürdən çıxdı. Səkinə hindəki toyuqları bir-bir tutub lələklərini, quyruqlarını dibdən qayçılayır, ayaqlarını qırmızı əski ilə bağlayırdı. «Öküzü ürkütmə!—Toyuqların başını qanadının altına qoydu.—Bax, belə... Səsinizi çıxarmayın. Atam başınızı üzər». Alo hələ də demisini tüstülədirdi. «Görürsən bu dağa! heyvan mənim başıma nə oyun açır?!» Qabqacağı həyət-bacaya səpələmiş öküz böyürüb qəzəbli baxışları ilə dirəyə söykənmiş Alonu daha da hövsələdən çıxartdı. Kişi acı tüstüsünü acgözlüklə sinəsinə cəgirdi. Bu saat dünyada Alonun bu dağa! öküzdən qorxulu düşməni yox idi. Heyvan onun gözünə Kərbəlayı Cəfərdən də bədheybət görünürdü. Gözəl eyvanda oturub uzun qıyıqla cehiz xurcununu közəyirdi; öküz nəştər buynuzu ilə onu bir neçə yerdən dağıtmışdı. Xurcun istər-istəməz Gözəlin gəlin gəldiyi illəri yadına salmışdı: «Bəxtəvər günlərim vardı. Bu xurcunu elə həvəslə toxuyardım ki...» Mehdi öküzü qarağac kötüyünə bağlayıb, çomağına söykənmişdi. Xam öküz böyürüb çatını qırdı. «Hara qaçırsan?!»—Mehdi çomağı ilə heyvanın qabağını kəsdi. Həyətlərdəki hacıleylək yuvasına bənzəyən çardaqlar bomboş idi. Kərbəlayı Cəfərin talvarında gecələyən cuvarlar sübhdən oyanmışdılar. Kimsə Topalın kölgəsini qılınclayırdı:
+– Ata, qağam sifariş eləyib ki, Atrizində sürünü Məhərrəmə tapşırıb gələcəyəm sizi köçürəm. Darıxma, vallah, bir də görəcəyik ki, böyürdən çıxdı. Səkinə hindəki toyuqları bir-bir tutub lələklərini, quyruqlarını dibdən qayçılayır, ayaqlarını qırmızı əski ilə bağlayırdı. «Öküzü ürkütmə!—Toyuqların başını qanadının altına qoydu.—Bax, belə... Səsinizi çıxarmayın. Atam başınızı üzər». Alo hələ də demisini tüstülədirdi. «Görürsən bu dağa! heyvan mənim başıma nə oyun açır?!» Qabqacağı həyət-bacaya səpələmiş öküz böyürüb qəzəbli baxışları ilə dirəyə söykənmiş Alonu daha da hövsələdən çıxartdı. Kişi acı tüstüsünü acgözlüklə sinəsinə çəkirdi. Bu saat dünyada Alonun bu dağa! öküzdən qorxulu düşməni yox idi. Heyvan onun gözünə Kərbəlayı Cəfərdən də bədheybət görünürdü. Gözəl eyvanda oturub uzun qıyıqla cehiz xurcununu közəyirdi; öküz nəştər buynuzu ilə onu bir neçə yerdən dağıtmışdı. Xurcun istər-istəməz Gözəlin gəlin gəldiyi illəri yadına salmışdı: «Bəxtəvər günlərim vardı. Bu xurcunu elə həvəslə toxuyardım ki...» Mehdi öküzü qarağac kötüyünə bağlayıb, çomağına söykənmişdi. Xam öküz böyürüb çatını qırdı. «Hara qaçırsan?!»—Mehdi çomağı ilə heyvanın qabağını kəsdi. Həyətlərdəki hacıleylək yuvasına bənzəyən çardaqlar bomboş idi. Kərbəlayı Cəfərin talvarında gecələyən cuvarlar sübhdən oyanmışdılar. Kimsə Topalın kölgəsini qılınclayırdı:
 
 – Allah onu vurub! Onun bağına ay su verdim ha!..
 
@@ -65,13 +65,13 @@ Başqa bir çüvar da müsahibinin sözünə qüvvət verirdi:
 
 – Yəqin, məni çox gözləmisən, ana! Gözəl yaşmağı ilə çənəsinin çapığını qapadı:
 
-– Çox, oğul, çox!.. Nəbi çəyirtkə gələn günün sabahısı qabaqbinə ilə Atrizi yaylağına getmişdi. Gözəl neçə həftə idi ki, oğlunu görmürdü. Ana sevinclə oğlunun saçını qarış: «Boyuna qurban olum, ay bala». Gözəlin barmaqları Aynalının lüləsinə toxundu, oğlunun gümüş qınlı xənçərində gəzdi.
+– Çox, oğul, çox!.. Nəbi çəyirtkə gələn günün sabahısı qabaqbinə ilə Atrizi yaylağına getmişdi. Gözəl neçə həftə idi ki, oğlunu görmürdü. Ana sevinclə oğlunun saçını qarış: «Boyuna qurban olum, ay bala». Gözəlin barmaqları Aynalının lüləsinə toxundu, oğlunun gümüş qınlı xəncərində gəzdi.
 
 – Oğul, harda qalmışdın?
 
 – Can ana, Topal qoymurdu kələm. Deyirdi, gecə vaxtı yolda oğru, əyri çox olur, mərçanlılar sürünü çəkib apararlar. Topalı küclə razı salmışam. Sürünü tapşırdım Məhərrəmə, oğurlatmasa yaxşıdır.
 
-– Oğurlatmaz, bala, nigaran qalma... Atan lap dəli olub, yaxşı oldu gəlib çıxdın. Tez ol, kömək elə, heyvanları yüklə, kənddən çıxaq. Qurd-quş bizi basıb yedi. Nəbi hamı ilə görüşdü. Alabaş sahibinin əl-aya-ğına dolaşdı. Anası Nəbinin qulağına dedi:
+– Oğurlatmaz, bala, nigaran qalma... Atan lap dəli olub, yaxşı oldu gəlib çıxdın. Tez ol, kömək elə, heyvanları yüklə, kənddən çıxaq. Qurd-quş bizi basıb yedi. Nəbi hamı ilə görüşdü. Alabaş sahibinin əl-ayağına dolaşdı. Anası Nəbinin qulağına dedi:
 
 – Oğul, bu dağa! öküzü Həcər göndərib. Yoxsa bu köçhaköçdə Xanalının heç yadına da düşməzdik. rapet Xanalını bazarda görüb, şana verib ki, çatdır Nəbiyə. Xanalı şananı hirslə həyətə elə atdı ki, qaldı şana sına...
 

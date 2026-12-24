@@ -17,7 +17,7 @@ status: DRAFT
 
 – Kərəblayı, bu dəfə səni də, oğlunu da qubernator həzrətlərinin yanına özüm aparacağam... Deyəcəyəm ki, cənab qubernator, Qafqaza vəlvələ salan o quldur Nəbini tutan bax, bu kişilərdir.
 
-– Naçalnik, dost yolunda mən başımı müzayiqə elə-məram. Atalı-balalı ölümə də desəniz hazırıq! Bir yanda toy, bir yanda atışma. Səlim bəy bilmirdi hansında iştirak etsin. Şərur, Naxçıvan, Şuşa, Korus qəzalarından gələn toy atlılarının sayı-hesabı yox idi. Təzəbəyin qohumları, yaxın adamları, dostları hələ toydan iki-üç gün qabaq özlərini Mollu kəndinə çatdırmışdılar. Hamısı da cıdırda iştirak edəcək, sonra gəlini Şuşa qalasına aparacaqdılar. Araz qırağından tərpənib yaylaqlara tələsən tərəkəmə camaatı neçə gün idi ki, Yazıda yataq salmışdı. Qoyun-quzu sürüləri at ilxılarına, at ilxıları naxırlara qarışmışdı. Əbil bəy bir neçə atlı ilə köçərilərin komalarını, alaçıqlarını uçurur, mal-qarasını qovub dərələrə tökürdü.
+– Naçalnik, dost yolunda mən başımı müzayiqə elə-məram. Atalı-balalı ölümə də desəniz hazırıq! Bir yanda toy, bir yanda atışma. Səlim bəy bilmirdi hansında iştirak etsin. Şərur, Naxçıvan, Şuşa, Gorus qəzalarından gələn toy atlılarının sayı-hesabı yox idi. Təzəbəyin qohumları, yaxın adamları, dostları hələ toydan iki-üç gün qabaq özlərini Mollu kəndinə çatdırmışdılar. Hamısı da cıdırda iştirak edəcək, sonra gəlini Şuşa qalasına aparacaqdılar. Araz qırağından tərpənib yaylaqlara tələsən tərəkəmə camaatı neçə gün idi ki, Yazıda yataq salmışdı. Qoyun-quzu sürüləri at ilxılarına, at ilxıları naxırlara qarışmışdı. Əbil bəy bir neçə atlı ilə köçərilərin komalarını, alaçıqlarını uçurur, mal-qarasını qovub dərələrə tökürdü.
 
 – Tez olun, buraları boşaldın, cıdıra çıxacağıq, əl-ayaq altında qalarsınız! Bir yandan bəylər, o biri yandan qara buludların gurultusu elat camaatının başını qatmışdı. Çobanlar sürüləri selovlardan qovub uzaqlaşdırırdılar.
 
@@ -39,7 +39,7 @@ Alaçıqların anından boylanan tərəkəmə arvadları yaşmaqlarını burunla
 
 – Ora bax, ora!
 
-– İndicə dəyəçəklər qərə! Yazıda bu vaxtacan belə cıdır görünməmişdi. Çav-Cavanlar Səlim bəyə hörmət naminə daha böyük qoçaqlıq, igidlik göstərməyə can atırdılar. Mollu kəndində o toy olmazdı ki, Nəbi iştirak etmasın. O, həmişə Bozatla cıdıra çıxardı. «Kim məmənimlə çapışmaq istəyir, buyursun!» O vaxt söhbət ançaq Bozatdan gedərdi.
+– İndicə dəyəçəklər qərə! Yazıda bu vaxtacan belə cıdır görünməmişdi. Çav-Cavanlar Səlim bəyə hörmət naminə daha böyük qoçaqlıq, igidlik göstərməyə can atırdılar. Mollu kəndində o toy olmazdı ki, Nəbi iştirak etmasın. O, həmişə Bozatla cıdıra çıxardı. «Kim mənimlə çapışmaq istəyir, buyursun!» O vaxt söhbət ançaq Bozatdan gedərdi.
 
 – Ədə, o at deyil, tərlandır!
 
@@ -53,7 +53,7 @@ Alaçıqların anından boylanan tərəkəmə arvadları yaşmaqlarını burunla
 
 – Gəlin papaq üstə nişan qoyaq. Görək kim vurur! O zaman dağlılar arasında bu, igidlik sayılırdı. Neçə-neçə günahsız cavan belə «qoçaqlığın» qurbanı olardı. Bir dəfə Həcərin qardaşı Lətifin toyunda cavanlar belə şərt qoydular: «Kim yüz addımlıqda nişan qoyulmuş fərə yumurtasını birinci güllədə vursa, oğlan evindən bir əzəmi çuxa alacaq». Nəbi hamıdan qabaq irəli çıxdı:
 
-– Kim istəyirsə, buyursun meydana! Cavanlar bir-birinin üzünə baxıb susdular. Əbil bəy haçadil atını meydanda süzdürdü. Əbil bəyin gül-gülləsi boşa çıxdı. Nəbi yumurtanı atın qaçarağında nişan aldı. Aynalı açılanda yumurta Xanalının papapağının üstündən yoxa çıxıb Topalın üzünə yapışdı. Cavanlar pıqqıldaşdılar:
+– Kim istəyirsə, buyursun meydana! Cavanlar bir-birinin üzünə baxıb susdular. Əbil bəy haçadil atını meydanda süzdürdü. Əbil bəyin gül-gülləsi boşa çıxdı. Nəbi yumurtanı atın qaçarağında nişan aldı. Aynalı açılanda yumurta Xanalının papağının üstündən yoxa çıxıb Topalın üzünə yapışdı. Cavanlar pıqqıldaşdılar:
 
 – Sağ ol, Nəbi!
 
@@ -77,6 +77,6 @@ Mən xotkar qızıyam, Nigardır adım, Şahlara, xanlara məhəl qoymadım. Bir
 
 Elə ki Koroğlu naməni alıb əhvalatdan hali oldu, mehtəri çağırıb dedi:
 
-– Qıratı yəhərlə, mən İstambula gedəsi oldum... Xanımlar isə Həcəri zərə tutulmuş qızıl qotazlı pərdənin dalında bəzəyirdilər. Aşıq Ələsgər elə bil onun ürəyindən xəbər verirdi. «Hardasan, mənim Nəbim, Bozatı yəhərlə, gəl çıx, məni sabah aparacaqlar». həçarın qara saçları qızılı rəngə çalır, dırnaqları kəklik dırnağı təki qızarırdı. O, qaş-daşlar içində alovlanırdı. Ətrafına düzülmüş xonçalarda rəngə-rəng şamlar şö’lələnirdi. Şamlar sanki əriyib xonçaya yox, qızın ürəyinin başına tökülürdü. Yanağındakı qara xal göz rənginə düşmüşdü. Gəlini bəzəyən xanımlar gülüşür, yenkə yenə öz zarafatından qalmırdı:
+– Qıratı yəhərlə, mən İstambula gedəsi oldum... Xanımlar isə Həcəri zərə tutulmuş qızıl qotazlı pərdənin dalında bəzəyirdilər. Aşıq Ələsgər elə bil onun ürəyindən xəbər verirdi. «Hardasan, mənim Nəbim, Bozatı yəhərlə, gəl çıx, məni sabah aparacaqlar». həçarın qara saçları qızılı rəngə çalır, dırnaqları kəklik dırnağı təki qızarırdı. O, qaş-daşlar içində alovlanırdı. Ətrafına düzülmüş xonçalarda rəngə-rəng şamlar şö’lələnirdi. Şamlar sanki əriyib xonçaya yox, qızın ürəyinin başına tökülürdü. Yanağındakı qara xal göz rənginə düşmüşdü. Gəlini bəzəyən xanımlar gülüşür, yengə yenə öz zarafatından qalmırdı:
 
-– Ay qəşəng qız, sözümə qulaq as, gecə yatanda, hə... hə... nə deyirəm yadında saxla. Sazəndələr çalır, qız-gəlinlər qol götürüb sındı-sındırırdılar. «Bu yengə nə danışır?.. Mənə nə olub?! Elə bil oda düşmüşəm». Boynuna dolanan mirvarilər, barmaqlarında yanan brilyant üzüklər, belindəki qızıl kəmər, paltarına düzülən qızıl pullar sanki alov idi, alışıb Həcəri yandırırdı. «Mənə bu qızıl buxovlar gərək deyil!» Həcər üstündəki qaş-daşları dartıb qoqopartdı, yengənin başına çırpdı...
+– Ay qəşəng qız, sözümə qulaq as, gecə yatanda, hə... hə... nə deyirəm yadında saxla. Sazəndələr çalır, qız-gəlinlər qol götürüb sındı-sındırırdılar. «Bu yengə nə danışır?.. Mənə nə olub?! Elə bil oda düşmüşəm». Boynuna dolanan mirvarilər, barmaqlarında yanan brilyant üzüklər, belindəki qızıl kəmər, paltarına düzülən qızıl pullar sanki alov idi, alışıb Həcəri yandırırdı. «Mənə bu qızıl buxovlar gərək deyil!» Həcər üstündəki qaş-daşları dartıb qopartdı, yengənin başına çırpdı...

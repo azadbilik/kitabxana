@@ -11,7 +11,7 @@ order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Tərəkəmənin davası, ya it üstündə olar, ya ot üstündə». Azarbaycan xalq məsəli. İl şaftalı ağacı təki neçə de tez qoçalarmış! Nəbi bir səhər durub gördü ki, Kərbəlayının ot tayaları atasının başı təki ağarıb. Dağlar qar, düzlər qar, obalar qar! Mollunun alçaq miskin komaları çürümüş göbələyə bənzəyirdi. Hər yandan qarın xışıltısı eşidilməkdə idi; qoca, cavan deyinə-deyinə evlərin üstünü kürüyürdü.
+«Tərəkəmənin davası, ya it üstündə olar, ya ot üstündə». Azarbaycan xalq məsəli. İl şaftalı ağacı təki neçə de tez qocalarmış! Nəbi bir səhər durub gördü ki, Kərbəlayının ot tayaları atasının başı təki ağarıb. Dağlar qar, düzlər qar, obalar qar! Mollunun alçaq miskin komaları çürümüş göbələyə bənzəyirdi. Hər yandan qarın xışıltısı eşidilməkdə idi; qoca, cavan deyinə-deyinə evlərin üstünü kürüyürdü.
 
 – Bu qar deyil, bəladır, bəla!
 
@@ -25,7 +25,7 @@ Zəhrimar heç kəsmək bilir ki!.. Mal-qaramız tövlədə acından batır!
 
 – Bala, sən zəhmət çəkmə, bir az qızınım, özüm açaram.
 
-– İsmayıl dayı, zəhməti yoxdur... Bəs niyə belə ködək çatı gətirmisən?
+– İsmayıl dayı, zəhməti yoxdur... Bəs niyə belə gödək çatı gətirmisən?
 
 – Oğul, elə bunun arası tutunca ot versən bəsimdir. İnəyim acından ölür. Allah səni min budaq eləsin.
 
@@ -43,9 +43,9 @@ Kərbəlayı Cəfər özünü bir az yığışdırıb irəli yeridi:
 
 – Bircə bu oyun qalmışdı çıxarmayasan?! De körüm mənim otumu kimə vermisən?! Nəbi heç bir şey olmayıbmış kimi çiyinlərini çəkdi:
 
-– Ağa, mən çoban adamam, qoyun güdürəm, məndən sosoruş ki, heyvanı qurda vermisən, ya yox? Mən iki yerə bölünə bilmərəm ki!..
+– Ağa, mən çoban adamam, qoyun güdürəm, məndən soruş ki, heyvanı qurda vermisən, ya yox? Mən iki yerə bölünə bilmərəm ki!..
 
-– ho, ho, ho... Böyük adamın oğlusan, iki yerə böluna bilməzsən?! Sənin dabbaqda gönünə bələdəm! Sən zinanın çöhərisən! Sən dayın İldırım təki kölə qəqələmə sançansan! Elə bilirsən keçmiş iştəklərin yaadımdan çıxıb?! Otun oğurlanmasında da sənin əlin var. Yoxsa heç kəs cəsarət edib mənim bir çöpümə əl vura bilməz.
+– ho, ho, ho... Böyük adamın oğlusan, iki yerə böluna bilməzsən?! Sənin dabbaqda gönünə bələdəm! Sən zinanın çöhərisən! Sən dayın İldırım təki kölə qələmə sançansan! Elə bilirsən keçmiş iştəklərin yaadımdan çıxıb?! Otun oğurlanmasında da sənin əlin var. Yoxsa heç kəs cəsarət edib mənim bir çöpümə əl vura bilməz.
 
 – Ağa, de görüm hansı iştəkləri çıxarmışam?
 

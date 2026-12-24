@@ -55,7 +55,7 @@ Bu həyət-bacanın çəpərini bir az da böyüt, elə olsun cavanlar yallı ge
 
 Xanalı təzə bəyin bu qədər lovğa olduğunu bilmirdi. Bəy ilk dəfə elçiliyə gələndə ədəbərkanla danı-şib özünü çox nəzakətli göstərmişdi. «Görünür, bəy balası belə ərköyün olar,—Xanalı öz-özünə təsəlli verməyə başladı.—Bir də ki, cavandır, böyük rütbəsi var. Kim onun yerinə olsa, heç mənimlə bir kəlmə də kəsməz».
 
-Səlim bəy cibindən hörümçəyə bənzər iri bir xrom kisə çıxartdı. Kisəni əlində çinkildədib Xanalıya uzatdı:
+Səlim bəy cibindən hörümçəyə bənzər iri bir xrom kisə çıxartdı. Kisəni əlində cingildədib Xanalıya uzatdı:
 
 – A kişi, Molla Əhmədin haqqı da burdadır, ona beş qızıl onluq verərsən. Bəsindirmi? Bir damcı mürəkkəb korlayacaq... Mollaya deyərsən axşam qızın kəbinini kəssin, bəlkə heç özüm gəlmədim. Kərbəlayı mənim əvəzimdən zamın durar.
 

@@ -71,7 +71,7 @@ Müstəntiq Beçarov Səlim bəyə baxıb öskürdü və başını yelləyə-yel
 
 – Bu zəhrimar kağız-kuğuzun tozu məni lap öldürdü. Əyə... əyə... Yaxşı, naçalnik, zəhmət olmasa, Həcərlə atasının aktını imzalamısansa, ver tikim işə.
 
-Səlim bəy qızıl müştüyünü ağzının bir küncünə veverib stolun siyirtməsindən ətəyi qarışıq imzalarla zəncirlənmiş qoşa möhürlü iki akt çıxardı.
+Səlim bəy qızıl müştüyünü ağzının bir küncünə verib stolun siyirtməsindən ətəyi qarışıq imzalarla zəncirlənmiş qoşa möhürlü iki akt çıxardı.
 
 – Al, cənab müstəntiq. İkisini də imzalamışam. hara istəyirsən tik... Kərbəlayı Xanalının da cinayəti böyükdür. Qızı ilə Çəmənyurd davasında on beş kazak yaralayıb, dörd bəy öldürüb. Məmməd bəylə Ala Mahmud bəyin sağ qalmalarına da ümid azdır.
 
@@ -85,7 +85,7 @@ O, tövşüyən tərli atını pəncərənin altında saxla-yib sərt və məğr
 
 – Al, cənab naçalnik, bu məktub sənə çatacaq! Qaça. Nəbi göndərib!
 
-Səlim bəy bu anda özünü qəfəsi dağıdıb çıxmış yayaralı pələngin pəncəsində hiss etdi. Lakin dəmir barmaqlıqlar arasından zillənən bir cüt alovlu göz onu toxtatdı. Bəy barmağını tətikdə saxlayan Mehdini gözləri ilə qanlı-qanlı hədələdi və heç bir təhlükə gözləmirmiş kimi laqeydliklə zərfi açdı:
+Səlim bəy bu anda özünü qəfəsi dağıdıb çıxmış yaralı pələngin pəncəsində hiss etdi. Lakin dəmir barmaqlıqlar arasından zillənən bir cüt alovlu göz onu toxtatdı. Bəy barmağını tətikdə saxlayan Mehdini gözləri ilə qanlı-qanlı hədələdi və heç bir təhlükə gözləmirmiş kimi laqeydliklə zərfi açdı:
 
 «Çatacaq əfətli Səlimə!»
 
@@ -105,7 +105,7 @@ Naçalnik, Qaçaq Nəbi nə yazıb? Səlim bəy hirsli-hirsli cavab verdi:
 
 Naçalnik, mənim günahım nədir?
 
-– Günahın, günahın... kağız-kuğuzun içində eşələnmək! O boyda İrəvan quberniyasının baş müstəntiqisən. Mən məktubu oxuyunca qulduru qaçırtdın! Beçarov arıq çiyinlərini qısdı—Səlim bəyin hədələri xoşuna gəlməmişdi. Onun kabinetindən tez çıxıb getmək istəyirdi. Odur ki, Qaçaq Nəbi barəsində xəbərlər, məqalələr dərc olunmuş, Rusiyada çıxan «Novoe vremya», «Peterburqskie vedomosti» «Nijeqorodskiy listok» və sair qəzet-jurnalları bir qovluğa, Tiflis-də nəşr olunan «Mşaq», «Kavkaz» və «Tiflisskiy listok» qəzet-jurnallarını isə başqa qovluğa doldururdu. Qovluqları möhkəm bağlayıb qapının ağzına yıqdı. Səlim bəy qızıl müştüyünü tüstülədə-tüstülədə ayı dərisi döşənmiş kabinetində yenə var-gəl edirdi. «Axmaq quldurun cəsarətinə bir bax! Günün günorta çağı mənə ultimatum göndərir. Mən onnun arvadını... Yox, fikirləşib ağıllı hökm çıxarmalıyam. Atam hə-mişa deyir ki, ağıllı padşahlar hirslənəndə heç vaxt fərman vermirlər». Beçarov qovluqları həyətdə dayanmış faytona daşıyırdı. Səlim bəy isə çay gətirtdirib hirsini bir balaca soyutmuşdu. Artıq o, «fərman verməyə» tələsmirdi. Stolun üstündəki balaca zəngi yavaşca çinkildədi» gözətçini çağırdı. Qapı açılanda sarıbıq, yekapar, zəhmli bir kazakın başı içəri soxuldu.
+– Günahın, günahın... kağız-kuğuzun içində eşələnmək! O boyda İrəvan quberniyasının baş müstəntiqisən. Mən məktubu oxuyunca qulduru qaçırtdın! Beçarov arıq çiyinlərini qısdı—Səlim bəyin hədələri xoşuna gəlməmişdi. Onun kabinetindən tez çıxıb getmək istəyirdi. Odur ki, Qaçaq Nəbi barəsində xəbərlər, məqalələr dərc olunmuş, Rusiyada çıxan «Novoe vremya», «Peterburqskie vedomosti» «Nijeqorodskiy listok» və sair qəzet-jurnalları bir qovluğa, Tiflisdə nəşr olunan «Mşaq», «Kavkaz» və «Tiflisskiy listok» qəzet-jurnallarını isə başqa qovluğa doldururdu. Qovluqları möhkəm bağlayıb qapının ağzına yıqdı. Səlim bəy qızıl müştüyünü tüstülədə-tüstülədə ayı dərisi döşənmiş kabinetində yenə var-gəl edirdi. «Axmaq quldurun cəsarətinə bir bax! Günün günorta çağı mənə ultimatum göndərir. Mən onnun arvadını... Yox, fikirləşib ağıllı hökm çıxarmalıyam. Atam həmişə deyir ki, ağıllı padşahlar hirslənəndə heç vaxt fərman vermirlər». Beçarov qovluqları həyətdə dayanmış faytona daşıyırdı. Səlim bəy isə çay gətirtdirib hirsini bir balaca soyutmuşdu. Artıq o, «fərman verməyə» tələsmirdi. Stolun üstündəki balaca zəngi yavaşca cingildədi» gözətçini çağırdı. Qapı açılanda sarıbıq, yekapar, zəhmli bir kazakın başı içəri soxuldu.
 
 – Əmrinizə hazıram, cənab naçalnik!
 
@@ -165,7 +165,7 @@ Kabinetdə vıyıldayan güllələr tavandan asılmış otuzluq lampanın şüş
 
 Dombagöz qoca faytonçu heç bir söz eşitmirmiş kimi atları qamçıladı: «Mən bu dərdləşən ağaların birini yaxşı tanıyıram. Vaxtı ilə onu dostları ilə Gəncədən Şuşaya gətirmişəm... Yol boyu hey Qaçaq Nəbini asıb-kəsirdilər. Şuşaya çatar-çatmaz qabağımıza dovşan çıxdı... Qorxmasaydım, Səlim bəyi bu dəfə Tiflisə apararkən o yollarda uçurub öldürərdim. Ərzə qaya davasında o mənim qohumum gəncəli İsmayılın başına müsibət açıb. Özü təki əzazil, nainsaf adam yoxdur. O zaman girə pulumu da vermədilər. Ah, qurban olum Qaçaq Nəbiyə! Bir az bundan əvvəl onun başına elə bir oyun açdı ki, anasının toyu yadına düşdü. Ada-Adamın atasını belə yandırarlar! Qaçaq Nəbi Gorus qəza-mətinin qapısını da çıxarıb apardı. Səlim bəy gərək bundan sonra başına arvad ləçəyi bağlaya. Bir vaxt ikicanlı qadını qovurdu. İndi isə yumurta yükü apa-aparır».
 
-Fayton daş döşənmiş ensiz yollarla çalxalana-çalxalana irəliləyirdi. Mırıqdiş qayalar arxada ğa!- qa.lmışdı. Min simli saçaq-saçaq şəlalələr axşamın səssizliyində daha aydın çağlayırdı. Səma tala-tala çiçək açmışdı; ulduzlar göylərin ala-tala buludları arasından göz-göz işıldayırdı. Bərgüşad və həkəri obalarından əsən isti aran mehi yollara barıt qoqoxusu yayırdı. Aşağıda, lap aşağıda köpüklü dağ çayanın hər iki sahilinə sığınmış Gorus şəhərinin işıqları qorxa-qorxa göz qırpırdı. Qazamat qaranlıqlar içərisində itib-batmışdı. Fayton artıq köhnə Gorusun qaşından çoxdan aşmışdı. Lakin faytondakıların danışmağa həvəsi yox idi. Yalnız dombagöz qoca faytonçu qamçısını şən-şən başı üzərində fır-fırladırdı. O, sanki canlı adam yox, çovuş Kərbəlayı Pirverdi təki «əmanət» aparırdı.
+Fayton daş döşənmiş ensiz yollarla çalxalana-çalxalana irəliləyirdi. Mırıqdiş qayalar arxada ğa!- qa.lmışdı. Min simli saçaq-saçaq şəlalələr axşamın səssizliyində daha aydın çağlayırdı. Səma tala-tala çiçək açmışdı; ulduzlar göylərin ala-tala buludları arasından göz-göz işıldayırdı. Bərgüşad və həkəri obalarından əsən isti aran mehi yollara barıt qoxusu yayırdı. Aşağıda, lap aşağıda köpüklü dağ çayanın hər iki sahilinə sığınmış Gorus şəhərinin işıqları qorxa-qorxa göz qırpırdı. Qazamat qaranlıqlar içərisində itib-batmışdı. Fayton artıq köhnə Gorusun qaşından çoxdan aşmışdı. Lakin faytondakıların danışmağa həvəsi yox idi. Yalnız dombagöz qoca faytonçu qamçısını şən-şən başı üzərində fır-fırladırdı. O, sanki canlı adam yox, çovuş Kərbəlayı Pirverdi təki «əmanət» aparırdı.
 
 – Dəyə!.. Dəha!..
 
