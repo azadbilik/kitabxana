@@ -13,7 +13,7 @@ status: DRAFT
 ---
 «Bə'zi bədbəxtliklər var ki, böyük bir səadətin başlanğıcıdır». M. S. Ordubadi. Elçilər Xanalıkilin həyətinə toplaşmışdılar. Kərbəlayı Cəfər xaç nişanlı sinəsini qabardıb demisini tüstülədirdi. «Yox, naçalniki bir küncə çəkib deyəcəyəm, yoxsa...»
 
-Ala Mahmud bəy səma itə dönmüşdü. Boğazını qapıya tərəf uzadıb Səlim bəyin çıxmasını gözləyirdi. Birdən qapı açıldı. Səlim bəy «qayınatası» ilə eyvanda göründü. İncik halda Ala Mahmud bəyi səslədi:
+Ala Mahmud bəy səmə itə dönmüşdü. Boğazını qapıya tərəf uzadıb Səlim bəyin çıxmasını gözləyirdi. Birdən qapı açıldı. Səlim bəy «qayınatası» ilə eyvanda göründü. İncik halda Ala Mahmud bəyi səslədi:
 
 – Koxa, zəhmət olmasa, deyin bizim atları tez gətirsinlər, tələsirik. Atları həyətə çəkdilər. Qohum-əqrəba Xanalının başına yığışıb onu məzəmmət edirdi:
 
@@ -29,31 +29,31 @@ Ala Mahmud bəy səma itə dönmüşdü. Boğazını qapıya tərəf uzadıb Sə
 
 – De görüm, ürəkdən barışırıqmı? Kin-küdurəti unut getsin. Səlim bəy çiyinlərini atdı:
 
-– Bu nə sözdür, Kərbəlayı! Görünür, koxa mənim dediklərimi sənə düz çatdırmayıb. Topal alt dodağını dişləri arasına aldı. «Oğrunun yadına nahaq daş salıram...» Səlim bəy ərklə əlini «qayınatasının» çiyininə qoydu:
+– Bu nə sözdür, Kərbəlayı! Görünür, koxa mənim dediklərimi sənə düz çatdırmayıb. Topal alt dodağını dişləri arasına aldı. «Oğrunun yadına nahaq daş salıram...» Səlim bəy ərklə əlini «qayınatasının» çiyninə qoydu:
 
 – Xanalı kişi, biz toyu atababa adətimizlə eləyəcəyik. Anamın arzusu var: deyir ki, gərək dəm-dəsgahlı toy vurduraq.
 
-«Qayınata» yenə susurdu. O, «kürəkəninə» qorxa-qorxa nəzər salıb kirpiklərini bir neçə dəfə çaldı, udqundu: «Bəy, balaca kənddir, hamı əmioğlu, dayıoğlu... bir ehda toy, o biri evdə vay... neçə olar?..» Topal, Xanalının fikrini tutulmuş sifətindən oxuyurdu. Odur ki, tez söhbətə qarışdı:
+«Qayınata» yenə susurdu. O, «kürəkəninə» qorxa-qorxa nəzər salıb kirpiklərini bir neçə dəfə çaldı, udqundu: «Bəy, balaca kənddir, hamı əmioğlu, dayıoğlu... bir evdə toy, o biri evdə vay... necə olar?..» Topal, Xanalının fikrini tutulmuş sifətindən oxuyurdu. Odur ki, tez söhbətə qarışdı:
 
 – Xanalı, naçalnik səninlədir axı!.. Dəryada kəmin batıb nədi?! Sən çoban-çoluqla yox, bəylə qohum olursan.
 
 Səlim bəy şallağının qızıl sapını «qayınatasının» papağına söykədi:
 
-– A kişi, sən gərək bu motal papağını gündə yüz dəfə göyə atıb-tutasan. Deyəsən, toyu bizə qadağan etmək istəyirsən, hə? Bayaqdan bəri susan Xanalı kilidlənmiş ağzını küclə açdı:
+– A kişi, sən gərək bu motal papağını gündə yüz dəfə göyə atıb-tutasan. Deyəsən, toyu bizə qadağan etmək istəyirsən, hə? Bayaqdan bəri susan Xanalı kilidlənmiş ağzını güclə açdı:
 
 – Bəy, qadağan etməyə haqqım yoxdur, amma...
 
-– Amma-zad qoyma! Göyçəli Aşıq Ələsgər neçə gün sizin bu Molluda dəsgah açacaq. Qarabağın ən şöhrətli xanəndəsi hacı hüsünü də toya çağırmışam. Özü də əvvəlcə qız toyu sənin bu həyətində olacaq, oğlan toyu isə Şuşa qalasında—bizim öz malikanəmizdə olacaq. Bütün dost-tanışlara xəbər vermişik. Xanalı qorxurdu ki, Nəbi qızının toyunu yasa döndərər. «Bunu bəyə desəm, hirslənəcək. Mən nə edim, qalmışam odla su arasında». Leylək qaqqanağı söhbəti kəsdi. Namı göyə baxdı. Uzun bir qara ilan leyləyin caynağında lent kimi parıldayırdı... İlan qıvrılıb leyləyi çalmaq istəyirdi, leylək isə uca-uca ilanın başını dimdikləyirdi. Səmada həyəcan vardı. Leyləklərin hamısı göyə qalxmışdı. Xanalı «kürəkəninin» istehzalı baxışlarına dözməyib leyləyə tamaşa edirdi: «Mö'cüzədir! Davadalaş göyə də çıxıb...» Leyləklər gözdən uzaq düşdülər. Bəy səsini bir balaca tündləşdirdi:
+– Amma-zad qoyma! Göyçəli Aşıq Ələsgər neçə gün sizin bu Molluda dəsgah açacaq. Qarabağın ən şöhrətli xanəndəsi Hacı Hüsünü də toya çağırmışam. Özü də əvvəlcə qız toyu sənin bu həyətində olacaq, oğlan toyu isə Şuşa qalasında—bizim öz malikanəmizdə olacaq. Bütün dost-tanışlara xəbər vermişik. Xanalı qorxurdu ki, Nəbi qızının toyunu yasa döndərər. «Bunu bəyə desəm, hirslənəcək. Mən nə edim, qalmışam odla su arasında». Leylək qaqqanağı söhbəti kəsdi. Hamı göyə baxdı. Uzun bir qara ilan leyləyin caynağında lent kimi parıldayırdı... İlan qıvrılıb leyləyi çalmaq istəyirdi, leylək isə uça-uça ilanın başını dimdikləyirdi. Səmada həyəcan vardı. Leyləklərin hamısı göyə qalxmışdı. Xanalı «kürəkəninin» istehzalı baxışlarına dözməyib leyləyə tamaşa edirdi: «Mö'cüzədir! Davadalaş göyə də çıxıb...» Leyləklər gözdən uzaq düşdülər. Bəy səsini bir balaca tündləşdirdi:
 
-– A kişi, huşun harda qalıb? Səndən söz soruşuruq!... Xanalı gördü ki, susmaq əsəbilik gətirir, könül-süz-könülsüz dilləndi:
+– A kişi, huşun harda qalıb? Səndən söz soruşuruq!... Xanalı gördü ki, susmaq əsəbilik gətirir, könülsüz-könülsüz dilləndi:
 
-– Nə deyirəm, bəy... Səlim bəy qızıl müştüyünə taxdığı papirosunu közərdə-közərdə şallağını ərkyana Xanalının çiyininə deyəçlədi:
+– Nə deyirəm, bəy... Səlim bəy qızıl müştüyünə taxdığı papirosunu közərdə-közərdə şallağını ərkyana Xanalının çiyninə döyəclədi:
 
-– Bu, başqa məsələ, indi xoşuma gəldin. Kərbəlayı düz buyurur, sən bəyzadələrlə qohum olursan, qaçaq-qul-durla yox. Toysuz da gəlin aparmaq olar?!—O, şallağını qızıl toqqasına keçirib sarışın bığlarına tumar çəkdi.—Bura bax, Xanalı kişi, möhkəm hazırlaş, möhkəm! Dost-düşmən var. Gedirəm Gorusa, sənin o xallı qızına əməlli-başlı toy xərci göndərəcəyəm.
+– Bu, başqa məsələ, indi xoşuma gəldin. Kərbəlayı düz buyurur, sən bəyzadələrlə qohum olursan, qaçaq-quldurla yox. Toysuz da gəlin aparmaq olar?!—O, şallağını qızıl toqqasına keçirib sarışın bığlarına tumar çəkdi.—Bura bax, Xanalı kişi, möhkəm hazırlaş, möhkəm! Dost-düşmən var. Gedirəm Gorusa, sənin o xallı qızına əməlli-başlı toy xərci göndərəcəyəm.
 
 Bu həyət-bacanın çəpərini bir az da böyüt, elə olsun cavanlar yallı gedə bilsinlər...
 
-Xanalı təzə bəyin bu qədər lovğa olduğunu bilmirdi. Bəy ilk dəfə elçiliyə gələndə ədəbərkanla danı-şib özünü çox nəzakətli göstərmişdi. «Görünür, bəy balası belə ərköyün olar,—Xanalı öz-özünə təsəlli verməyə başladı.—Bir də ki, cavandır, böyük rütbəsi var. Kim onun yerinə olsa, heç mənimlə bir kəlmə də kəsməz».
+Xanalı təzə bəyin bu qədər lovğa olduğunu bilmirdi. Bəy ilk dəfə elçiliyə gələndə ədəbərkanla danışıb özünü çox nəzakətli göstərmişdi. «Görünür, bəy balası belə ərköyün olar,—Xanalı öz-özünə təsəlli verməyə başladı.—Bir də ki, cavandır, böyük rütbəsi var. Kim onun yerinə olsa, heç mənimlə bir kəlmə də kəsməz».
 
 Səlim bəy cibindən hörümçəyə bənzər iri bir xrom kisə çıxartdı. Kisəni əlində cingildədib Xanalıya uzatdı:
 
@@ -63,7 +63,7 @@ Xanalı qızıl kisəsini ovcunda sıxmışdı. Elə bil bütün Zəngəzur onun
 
 – Əlbəttə, zamın duraram, naçalnik. O nə sözdür, bu mənim üçün böyük şərəfdir!
 
-Qızıl kisəsi Xanalının ağlını uçurmuşdu. Xəyalan zəvvarlara qoşulmuşdu. Atı qumlu səhrada yorulub... Düşür, şeylərini dalına alır... O, Kərbəladan qayıdanda Yazıda təzə torpaq eşqinə düşür.
+Qızıl kisəsi Xanalının ağlını uçurmuşdu. Xəyalən zəvvarlara qoşulmuşdu. Atı qumlu səhrada yorulub... Düşür, şeylərini dalına alır... O, Kərbəladan qayıdanda Yazıda təzə torpaq eşqinə düşür.
 
 – Demək, danışdıq, Xanalı kişi!
 
@@ -75,7 +75,7 @@ Təzə bəy dam sözünü eşitcək ciddiləşdi:
 
 – Dama?! Bəyin xanımını dama salmağa necə cəsarət etmisən?
 
-Lətiflə Məhəmməd qonaqların atlarını yəhərləyib həyət qapısında saxlamışdılar. Elçilər bir-bir Xanalı ilə görüşdülər. Səlim bəy Kürənin cilovunu buraxdı. Həyət-bacanı toz boğdu. Xanalı qızıl kisəsini cibinə qoyub əli ilə tozu qova-qova eyvana tərəf addımladı: «Evdə bir sayım görüm nə qədərdir. Qurban oldu qum o Kərbəlaya gedib-gələ bilsəydim... Topalın da, Molla Əhmədin də dannağından qurtarardım».
+Lətiflə Məhəmməd qonaqların atlarını yəhərləyib həyət qapısında saxlamışdılar. Elçilər bir-bir Xanalı ilə görüşdülər. Səlim bəy Kürənin cilovunu buraxdı. Həyət-bacanı toz boğdu. Xanalı qızıl kisəsini cibinə qoyub əli ilə tozu qova-qova eyvana tərəf addımladı: «Evdə bir sayım görüm nə qədərdir. Qurban oldu ğum o Kərbəlaya gedib-gələ bilsəydim... Topalın da, Molla Əhmədin də dannağından qurtarardım».
 
 Xanalının həyəti yüklü dəvələri tutmurdu. Üz-gözlərini tük basmış şələpapaq, arıq nökərlər haçabud narları xıxlayıb yatırdır, iri, boz yun çuvalları tələm-tələsik açırdılar. Qan-tər basmış dəvələr ağır yükün altında yerə çöküb nərildəyirdi.
 
@@ -83,7 +83,7 @@ Xanalının həyəti yüklü dəvələri tutmurdu. Üz-gözlərini tük basmış
 
 Mollunu yenə pıçıltı titrədirdi. Suya gedən səhəngli qızlar, gəlinlər bəhanə ilə yollarını Gilin məhəlləsindən salıb çəpərdən həyətə boylanırdılar.
 
-– A qız, a qız, bu nədir?! Bir bela də toy xərci olar?!
+– A qız, a qız, bu nədir?! Bir belə də toy xərci olar?!
 
 – Sürüyə bax ey, elə bil Kərbəlayı Cəfər dağa köçür!
 
@@ -91,15 +91,15 @@ Mollunu yenə pıçıltı titrədirdi. Suya gedən səhəngli qızlar, gəlinlə
 
 – Kimə veriblər, ay qız?
 
-– Zəngəzurun naçalnikinə, adı da Səlim bəydir. Deyirlər qarabağlıdır, özü də yaman varlı nəsildən dir.
+– Zəngəzurun naçalnikinə, adı da Səlim bəydir. Deyirlər qarabağlıdır, özü də yaman varlı nəsildəndir.
 
 – Bəs Nəbi?!
 
 – Eh, Nəbi bu toyda bir tufan qoparsın ki, gəl görəsən!
 
-– Xanalı da közə dəymir!
+– Xanalı da gözə dəymir!
 
-– Xanalı xəcalətdən həyət-bacaya çıxa bilir ki!.. Tösmərək, saqqallı qoca nökərbaşı tayları yerbəyer eləyəndən sonra evə girdi. Xanalı xalçanın üstündə bardaş qurub çay içirdi. Nökər ədəblə baş əyib Xana uzun bir siyahı göstərdi:
+– Xanalı xəcalətdən həyət-bacaya çıxa bilir ki!.. Tösmərək, saqqallı qoca nökərbaşı tayları yerbəyer eləyəndən sonra evə girdi. Xanalı xalçanın üstündə bardaş qurub çay içirdi. Nökər ədəblə baş əyib Xanalıya uzun bir siyahı göstərdi:
 
 – Ağa, toy xərcini bura yazıblar. Mən deyim, siz də haqq-hesabını bilin, bəlkə bəy soruşub-elədi.
 

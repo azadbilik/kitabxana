@@ -15,7 +15,7 @@ status: DRAFT
 
 – Məmməd bəy, görəsən, bu dərədən bizi gülləyə tutan kimdir?
 
-– Kərbəlayı, tərəkəmə atlılarıdır, onlar da bizə bəla kəsiblər.
+– Kərbəlayı, tərəkəmə atlılarıdır, onlar da bizə bəla kəsiliblər.
 
 – Ax!.. Köpək uşaqlarını it kimi qıracağam! Heyf, Nəbini qaçırdıq.—Topal atının belinə sıçradı.—Tez olun arxamca gəlin, Nəbigil harda olsalar, gərək tutaq! Qayalara dəyən güllələr iri çarpanaqlar qoparıb vıyıltı ilə hara gəldi çovuyurdu. Ala Mahmud bəy atının cilovunu döndərib qorxa-qorxa dedi:
 
@@ -37,7 +37,7 @@ Kərbəlayı Cəfər atına acı bir qamçı çəkib qabağa cumdu.
 
 – Kərbəlayı, hara deyirsən gedək. Topal atını muşqurdu.
 
-– Qaçaqlar kəsə yolla gediblər. Bəylər Nəbigilin izinə düşdülər. Toy atlıları Həcəri ordu kimi müşayiət edirdilər. Qara zurnanın, qoşa nağaranın səsi Gəyən düzünü oynadırdı. Cavanlar yol boyu gah at çapır, gah da nişan alırdılar. Güllələr Dağtumasın qayalarını dəlik-deşik etmişdi. Göylər ləkəsiz, yollar təmiz, hava küləksiz... Çiçəkli Gəyən düzü tufandan yenicə çıxıb. Üfüq Həcərin boyun-boğazı kimi odlanmışdı. Nəbigil toy atlılarını İncə kəhrizin yanında haxladı. Kəhrizin ətrafını yaşıl pöhrəlik bürümüşdü. Qaçaqlar atlarını pöhrəlikdə gizlədib özlərini qayaların dalına verdilər. Qabaqda dəvə karvanı qatarlanmışdı. Şələpapaq sarbanlar al qumaşa bürünmüş narların üstündə yırğalanırdılar. haçabud mayalar nərildəyə-nərildəyə zınqırovlarını çalır, yovşan iyi hopmuş Gəyən düzü ilə asta-asta irəliləyirdi. Dəvələrin birinin üstünə Həcərin cehiz xalçası sərilmişdi. Xalçadakı şəkillər təkçə tacir hacı Fərəcoğlunu yox, çox sarbanları dilə gətirmiş di. Sarbanlar yol boyu bu xalçadan danışırdılar.
+– Qaçaqlar kəsə yolla gediblər. Bəylər Nəbigilin izinə düşdülər. Toy atlıları Həcəri ordu kimi müşayiət edirdilər. Qara zurnanın, qoşa nağaranın səsi Gəyən düzünü oynadırdı. Cavanlar yol boyu gah at çapır, gah da nişan alırdılar. Güllələr Dağtumasın qayalarını dəlik-deşik etmişdi. Göylər ləkəsiz, yollar təmiz, hava küləksiz... Çiçəkli Gəyən düzü tufandan yenicə çıxıb. Üfüq Həcərin boyun-boğazı kimi odlanmışdı. Nəbigil toy atlılarını İncə kəhrizin yanında haxladı. Kəhrizin ətrafını yaşıl pöhrəlik bürümüşdü. Qaçaqlar atlarını pöhrəlikdə gizlədib özlərini qayaların dalına verdilər. Qabaqda dəvə karvanı qatarlanmışdı. Şələpapaq sarbanlar al qumaşa bürünmüş narların üstündə yırğalanırdılar. haçabud mayalar nərildəyə-nərildəyə zınqırovlarını çalır, yovşan iyi hopmuş Gəyən düzü ilə asta-asta irəliləyirdi. Dəvələrin birinin üstünə Həcərin cehiz xalçası sərilmişdi. Xalçadakı şəkillər təkçə tacir hacı Fərəcoğlunu yox, çox sarbanları dilə gətirmişdi. Sarbanlar yol boyu bu xalçadan danışırdılar.
 
 Qabaqda iki atlı çapırdı. Şuşaya—bəy evinə müjdə aparırdılar. Çaparlardan birinin əlində qırmızı şal var idi. Kim ötdü dərhal şalı rəqibindən alırdı. Gəlinin gəlməsini birinci xəbər verən adam xələt alacaqdı.
 
@@ -63,15 +63,15 @@ Kərbəlayı Cəfərkil özlərini yetirdilər. Ürəklənən bəylər yenidən 
 
 Nəbi Səlim bəyi diri tutdu. Qaçaqlar bəyin bığının bir tayını və Kürəninin quyruğunu dibdən qayçıladılar.
 
-– Tez ol min atına, yoldaşların getdi, çata bilməsən. Nəbi Səlim bəyi qırxıq atına tərsinə mindirdi.
+– Tez ol min atına, yoldaşların getdi, çata bilməzsən. Nəbi Səlim bəyi qırxıq atına tərsinə mindirdi.
 
-– Ha... ha.. ha..: cənab bəy, eşitdiyimə görə məni toya yallı oynamağa də‘vət etmisən. Buyur, gəlmişəm. Birlikdə oynaya bilərik. Gərək bağışlayasan, təzəbəyin toyunda bundan artıq oynamağı bacarmıram.
+– Ha... ha.. ha..: cənab bəy, eşitdiyimə görə məni toya yallı oynamağa də’vət etmisən. Buyur, gəlmişəm. Birlikdə oynaya bilərik. Gərək bağışlayasan, təzəbəyin toyunda bundan artıq oynamağı bacarmıram.
 
 – Bu sənə baha oturacaq, Nəbi! Biz yenə görüşəcəyik! Bu, namərdlik oldu, qəfildən üstümüzə basqın etdiniz! Nəbi soyuqqanlılıqla dilləndi:
 
-– Cənab bəy, kaş belə «görüşümüz» çox olaydı. Biz də gəlib sənin toyunu əməlli-başlı edəydik... İndiki kimi—qəfil! Onu da bil ki, biz bəyin yox, xanımın dəvətilə gəlmişik. Həcər irəli yeridi. O, biləklərindəki, boyun-boğazındakı, belindəki qızıl zəncirləri qırıb Səlim bəyin başına çırpdı:
+– Cənab bəy, kaş belə «görüşümüz» çox olaydı. Biz də gəlib sənin toyunu əməlli-başlı edəydik... İndiki kimi—qəfil! Onu da bil ki, biz bəyin yox, xanımın də’vətilə gəlmişik. Həcər irəli yeridi. O, biləklərindəki, boyun-boğazındakı, belindəki qızıl zəncirləri qırıb Səlim bəyin başına çırpdı:
 
-– Al, cənab bəy, Nəbini bu toya mən özüm dəvət etmişəm, bu toy onun olmalıdır! Cehiz aparan dəvə karvanı yolun ayrıcında qalmışdı. Sarbanlar «bu gözlənilməz toydan sonra» bilmirdilər nərlərin başını geri döndərsinlər, yoxsa yollarına davam etsinlər. Qaçaqlar Səlim bəyə sataşır, onu hirsləndirirdilər. Bəy atın üstündə bağlı əl-qolunu dartışdırıb ağzına gələni söyürdü...
+– Al, cənab bəy, Nəbini bu toya mən özüm də’vət etmişəm, bu toy onun olmalıdır! Cehiz aparan dəvə karvanı yolun ayrıcında qalmışdı. Sarbanlar «bu gözlənilməz toydan sonra» bilmirdilər nərlərin başını geri döndərsinlər, yoxsa yollarına davam etsinlər. Qaçaqlar Səlim bəyə sataşır, onu hirsləndirirdilər. Bəy atın üstündə bağlı əl-qolunu dartışdırıb ağzına gələni söyürdü...
 
 – Ə, Mehdi, təzəbəyin xətrinə dəyməyin, açın onun qollarını. O, bu dağlarda at oynatmağı yenicə öyrənir.
 

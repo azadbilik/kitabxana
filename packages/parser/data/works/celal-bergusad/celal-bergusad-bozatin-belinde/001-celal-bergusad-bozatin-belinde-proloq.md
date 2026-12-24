@@ -19,7 +19,7 @@ Belə xalq qəhrəmanına və onun özündən qoçaq can sirdaşına bəstələn
 
 **Birinci hissə**
 
-Ətrafını qaratikan kolları çəpərlənmiş balaca cığırla Yazıya tərəf bir neçə çiyni tüfəngli tərəkəmə atlısı gedirdi. Sübhün alaqaranlığında adama elə gəlirdi ki, onlar başlarına papaq əvəzinə iri qoyun dərisi keçiriblər. Aşlı camış gönündən təzəcə tikilmiş qızqaytaran çarıqlarının burnu islanmış uzun, qara çuxalarının ətəkləri altından küclə görünürdü. Atlar tez-tez büdrəyirdi; axşamkı sel cığırları yuyub, daşların üstünü açmışdı.
+Ətrafını qaratikan kolları çəpərləmiş balaca cığırla Yazıya tərəf bir neçə çiyni tüfəngli tərəkəmə atlısı gedirdi. Sübhün alaqaranlığında adama elə gəlirdi ki, onlar başlarına papaq əvəzinə iri qoyun dərisi keçiriblər. Aşlı camış gönündən təzəcə tikilmiş qızqaytaran çarıqlarının burnu islanmış uzun, qara çuxalarının ətəkləri altından güclə görünürdü. Atlar tez-tez büdrəyirdi; axşamkı sel cığırları yuyub, daşların üstünü açmışdı.
 
 Atlılardan biri gözünü qıyıb üfüqə baxdı. «Bu səhər nə vaxt açılacaq?! Görəsən, bizim tərəkəmə camaatı tufandan necə qurtardı? Qoyun-quzunu sel aparmasa yaxşıdır. Hələ göydən qara buludlar çəkilməyib».
 
@@ -37,17 +37,17 @@ Tufan sanki Gözəlin yun əlçimlərini cəhrənin böyründən aparıb tərək
 
 Atlılar Qaroun dərəsinə tərəf buruldular. Sınmış sarı simə bənzər qıvrım bir cığır onları dərə yuxarı hara isə çəkib aparırdı. Seldən bulanmış Bərgüşad dərdli analartək inləyir, söhbəti uzanan yolçuları elə bil duyuq salırdı: «Ey, hara gedirsiniz? Sağ-solunuza yaxşı baxın! Yolunuzu «qara ilanlar» kəsmişdir!»
 
-«Sarı sim» dərənin boğazında qırıldı. Atlılar çaşıb qaldılar: «hara gedək?»—«Bu sel yolları nə kü-nə salıb?!»
+«Sarı sim» dərənin boğazında qırıldı. Atlılar çaşıb qaldılar: «Hara gedək?»—«Bu sel yolları nə günə salıb?!»
 
 Yolçular, «sarı simin» ucunu axtarırdılar. Qaratikan kollarının hər biri qanıq çoban köpəyinə dönüb qəzəblə onların üst-başlarını çırmaqlayırdı: «Eh, papağımda tük qalmadı!»—«Görün tikan mənim üz-gözümü nə kökə salıb?!»—«Vay, dizimə elə bil neştər batırdılar!»
 
-Atlılar deyinə-deyinə, birtəhər qaratikanlıqdan çıxdılar. Cığır yenə görünmürdü. «Sarı sim» suça ilantək xına yaşmaqlı qayaların dibinə dolanmışdı. Yolçular sıldırımlığa çatanda, Qaroun dərəsinin «şeşə qulaqları» daha bərk cingildəməyə başladı. Bu cingilti daşların arxasında pusquda duran bəylərin canına qorxu salırdı. Tərəkəmə atlılarının bundan xəbəri yux idi. Yolu tapdıqlarına görə sevinirdilər. Onlardan ən cavanı əlini qulağının dibinə aparıb, bu kimsəsiz dərədə elə bil səsini sınayırdı:
+Atlılar deyinə-deyinə, birtəhər qaratikanlıqdan çıxdılar. Cığır yenə görünmürdü. «Sarı sim» suça ilantək xına yaşmaqlı qayaların dibinə dolanmışdı. Yolçular sıldırımlığa çatanda, Qaroun dərəsinin «şeşə qulaqları» daha bərk cingildəməyə başladı. Bu cingilti daşların arxasında pusquda duran bəylərin canına qorxu salırdı. Tərəkəmə atlılarının bundan xəbəri yox idi. Yolu tapdıqlarına görə sevinirdilər. Onlardan ən cavanı əlini qulağının dibinə aparıb, bu kimsəsiz dərədə elə bil səsini sınayırdı:
 
 Nəbinin bığları eşmə-eşmədir, Papağı güllədən deşmə-deşmədir. Nəbinin Bozatın heç at keçmədi, Deyirlər, mahalda qaçaqdır Nəbi, Həcəri özündən qoçaqdır Nəbi.
 
 – Taq!.. Tuq!.. Taq!.. Qəfildən atılan güllələr mahnını qırdı. Atlılar təəccüblə bir-birinin üzünə baxdılar. «Yəqin, Qaçaq Nəbidir, Səlim bəyin dəstəsi ilə atışır»—«O günkü kimi yenə davaya düşməsə yaxşıdır. Bərgüşad bəylərində insaf adlı şey yoxdur. Qaçaq Nəbidən qorxuları olmasaydı, bizi bu il də qoymazdılar Yazıya düşək»—«Atlara dəyin, gedək obaya. Sürülərdən yaman nigaranam».
 
-Qorxuya düşən atlılar qaş-gözlə danışıb atəş açılan səmtə bir neçə güllə boşaltdılar. Cavab aldıqları üçün irəli getməyə cəsarət etmədilər. «Qaçmaq lazımdır!» Atlar arabir nazik cığırlarda bud-rəyir, fınxıra-fınxıra Yazıya qalxırdı. Birdən kolların arasından bir necə lülə göründü:
+Qorxuya düşən atlılar qaş-gözlə danışıb atəş açılan səmtə bir neçə güllə boşaltdılar. Cavab aldıqları üçün irəli getməyə cəsarət etmədilər. «Qaçmaq lazımdır!» Atlar arabir nazik cığırlarda büdrəyir, fınxıra-fınxıra Yazıya qalxırdı. Birdən kolların arasından bir neçə lülə göründü:
 
 – Ey... yekəpapaq tərəkəmə kişiləri, kimə güllə atırdınız?! Rədd olub bu gün Yazıdan köçün! Yoxsa olan-qalan qoyunlarınızı da alarıq!
 
@@ -55,21 +55,21 @@ Yolçular ucuz ölümdən güclə qaçıb qurtardılar. Atışma isə şiddətl�
 
 Dünən günortaüstü gözlənilmədən qopan tufan bəyləri qovub Qaroun dərəsindəki kahaya doldurmuşdu. Yasavullardan bir neçəsi hələ də Qartal yuvasının dövrəsində keşik çəkirdi. Bəylər isə kahada tüfənglərinə söykənib gümüş zəncirli demilərini fısqırda-fısqırda öz «şücaətlərindən» dəm vururdular.
 
-– Bu qaçaq köpək oğlunu da cəhənnəmə belə vasil elədik!—deyə topal Kərbəlayı Cəfər sinəsini erkək hinduşqa təki qabardıb medallarını cingildətdi.— Gorbagorun oğlu özü ilə gör neçə sel-su ҡgətirib?! Bu tufan onunkudur. Camaatın ayağı daha Ərzə qayadan yığışar...
+– Bu qaçaq köpək oğlunu da cəhənnəmə belə vasil elədik!—deyə topal Kərbəlayı Cəfər sinəsini erkək hinduşqa təki qabardıb medallarını cingildətdi.— Gorbagorun oğlu özü ilə gör neçə sel-su gətirib?! Bu tufan onunkudur. Camaatın ayağı daha Ərzə qayadan yığışar...
 
 – O mənə keçəl deyib?—Ala Mahmud bəy irəli yeriyib əlini bərk-bərk döşünə döydü:—O qulduru, bax, bu lələşin gəbərdib! Məmməd bəy çopurunu sıxlaşdırıb burnunu çəkdi, Ala Mahmud bəyə çəpəki nəzər salıb amiranə görkəm aldı:
 
 – Adə, özünüzü az öyün, mənim kimi atan hələ anasından olmayıb. Qaçaq Nəbini, bax, mənim bu tufan-kim susdurdu! Yəqin, bu dəfə də müstəntiq Beçarova danos verəcəksiniz ki, Məmməd bəy heç atışmada da olmayıb. Söhbətdən alınan Kərbəlayı Cəfər narazı halda başını yırğaladı:
 
-– Sizə daha heç sözüm yoxdur. O günü də Araz qırağındakı atışmada general Skalona deyirdiniz ki, cənab general, iranlı Çanavarpapaq Qara Nəbini belə vurduq, Qara Nəbini belə yıxdıq. Söz çıxartdınız ki, meyitini də Araz aparıb. Axırda Çanavarpapaq Qara Nəbi xortladı. General Skalon «Von otsyuda!» deyib sizi nökər təki kabinetindən qovdu. Bütün İran mahalında da biabır oldunuz. Əhməd xan Təbrizdən Səlim bəyə xəbər göndərdi ki, gözdə-qulaqda olun, Çanavarpapaq Qara Nəbi bu günlərdə Xudafərin körpüsündən yenə qaçaq mal addadaçaq... ha... ha... ha... Ayıbdır, adam dil pəhlivanı olmaz. Yəqin, bu dəfə də naçalnik Səlim bəyin yanında özünüzdən basıb lovğa-lovğa deyəcəksiniz: Qaçaq Nəbini belə vurduq! Ay utanmazlar, ay nadürüstlər, axırıncı gülləni kim atdı? Mən atmadım?! Ondan sonra o quldurun nəfəsi kəsildi də... Ala Mahmud bəylə Məmməd bəy qulaqardına vurub incik halda kahanın ağzından göyə baxırdılar. Səma bərk tutulmuşdu. Yağış ara vermirdi. Dərələri sel başına götürmüşdü. Kərbəlayı Cəfər yenə rişxəndlə qəhqəhə çəkdi:
+– Sizə daha heç sözüm yoxdur. O günü də Araz qırağındakı atışmada general Skalona deyirdiniz ki, cənab general, iranlı Çanavarpapaq Qara Nəbini belə vurduq, Qara Nəbini belə yıxdıq. Söz çıxartdınız ki, meyitini də Araz aparıb. Axırda Çanavarpapaq Qara Nəbi xortladı. General Skalon «Von otsyuda!» deyib sizi nökər təki kabinetindən qovdu. Bütün İran mahalında da biabır oldunuz. Əhməd xan Təbrizdən Səlim bəyə xəbər göndərdi ki, gözdə-qulaqda olun, Çanavarpapaq Qara Nəbi bu günlərdə Xudafərin körpüsündən yenə qaçaq mal addadacaq... ha... ha... ha... Ayıbdır, adam dil pəhlivanı olmaz. Yəqin, bu dəfə də naçalnik Səlim bəyin yanında özünüzdən basıb lovğa-lovğa deyəcəksiniz: Qaçaq Nəbini belə vurduq! Ay utanmazlar, ay nadürüstlər, axırıncı gülləni kim atdı? Mən atmadım?! Ondan sonra o quldurun nəfəsi kəsildi də... Ala Mahmud bəylə Məmməd bəy qulaqardına vurub incik halda kahanın ağzından göyə baxırdılar. Səma bərk tutulmuşdu. Yağış ara vermirdi. Dərələri sel başına götürmüşdü. Kərbəlayı Cəfər yenə rişxəndlə qəhqəhə çəkdi:
 
-– ha... ha... ha... Məmməd bəy, niyə dinmirsiniz?!—
+– Ha... ha... ha... Məmməd bəy, niyə dinmirsiniz?!—
 
 Topalın qırmızı sifəti qan rəngini aldı.—Bəhanə ilə göyə baxmayın, mənə baxın, o Qaçaq Nəbini susduran, bax, bu—ağanızın nökəri Kərbəlayi Cəfər oldu!— O, yumruğunu sinəsinə elə vurdu ki, az qaldı medalları qırılıb düşsün.
 
-Ertəsi gün hava ayazımışdı. Bəylər qaçaqları da, tərəkəmə atlılarını da geri oturdandan sonra quzğun kimi yenə Nəbinin gizləndiyi qayanın başını kəsdirmişdilər. Gecə keşik çəkən yasavulların hamısı çüçayə dönmüşdü. Onlar ocaq qalayıb üst-başlarını qurudurdular.
+Ertəsi gün hava ayazımışdı. Bəylər qaçaqları da, tərəkəmə atlılarını da geri oturdandan sonra quzğun kimi yenə Nəbinin gizləndiyi qayanın başını kəsdirmişdilər. Gecə keşik çəkən yasavulların hamısı cücəyə dönmüşdü. Onlar ocaq qalayıb üst-başlarını qurudurdular.
 
-– Ə, Tuta, Qartal yuvasından səs-səmir eşitməmiş-ki deyə Kərbəlayı Cəfər qoca yasavuldan soruşdu.—Yuvaya salladığımız sicimi tərpədib eləyən olmayıb ki?
+– Ə, Tuğay, Qartal yuvasından səs-səmir eşitməmişsiniz ki?—deyə Kərbəlayı Cəfər qoca yasavuldan soruşdu.—Yuvaya salladığımız sicimi tərpədib eləyən olmayıb ki?
 
 Tuğay belini şəstlə düzəldib kirpiksiz domba göz-gözlərini işıldatdı:
 
@@ -89,7 +89,7 @@ Kərbəlayı Cəfər qırmızı sifətini ovuşdurub hiyləgər gözlərini qıy
 
 – Qoçaq, o sicimi bağla belinə, düş o heyvanın meyidini yuvadan çıxart. Oğlan atasının onu belə ağır bir işə buyurmağından ürəklənib sicimin ucunu belinə bağladı. Kərbəlayı Cəfər xəncərini oğluna verdi. Keşikçilərə əmr etdi ki, ipi bərk tutsunlar. Onlar ayaqlarını qayaya dirəyib Əbil bəyi ehtiyatla Qartal yuvasına sallamağa başladılar. Əbil bəy gününü ovda keçirmişdi. Hənirti almağa alışmış qulaqları darı dəlirdi. Yuvaya xeyli qalmış şaqqıltı eşitdi. O, xəncərinin dəstəyini sıxıb özünü yığışdırdı. Kərbəlayı Cəfər arabir oğlunu səs-layıb qızışdırırdı:
 
-– Ay qoçaq, tez ol o gorbagor oqlu nun başını bağla ipə çəkək! Dostları Kərbəlayı Cəfərin bu cür çapfəşanlıqından pərt olmuşdular. Hətta bə’zisi Qaçaq Nəbinin bu dəfə ölümünü istəmirdi. Nəbi isə yaxşı bilirdi ki, düşmənləri onu nəinki bu əlçatmaz Qartal yuvasında, lap yerin yeddi qatında da axtararlar. Necə gün idi kirpik çalmırdı. Xəncəri ilə yuvanı çapıb böyütmüş, özü üçün balaca bir səngər düzəltmişdi. Çarpanaq daşlar barmaqlarının ucunu didib dağıtmışdı. O, minbir əziyyətlə mehriban qonşularına—balaca qartal balalarına da yanında sığınacaq hazırlamışdı. Güllə səsindən devikən ana qartal Əbil bəyin yuvaya endiyini görüb Para saldı. Haradansa balalarına yem gətirən ata qartal da seyrək buludların arasında göründü. Onlar sanki dost-düşmənini tanımışdı; hərdən qıy vura-vura qanadlarını Əbil bəyə toxundurur, hərdən də caynaqları ilə onun sir-sifətini cırıb keçirdilər. Əbil bəy xəncərini havada oynadıb baş-keyunu küclə qoruyurdu. Bəylər quşları vurmağa qorxurdular; güllə Əbil bəyə dəyə bilərdi. Qaçaq Nəbi Əbil bəyin hənirtisini eşidirdi. «Onu qəfil boğazlayacağam!» Nalə uşaq vaxtlarında Nəbi öz hünərini Əbil bəyə göstərmişdi... Əbil bəy qayadan yuvaya qırxayaq təki enirdi. Qaçaq Nəbi qayada bitmiş alça kolunun arxasına sınmışdı. Əbil bəy Qartal yuvasına düşər-düşməz Nəbi onu xırt-dakladı. Bəyin gözləri kəlləsinə çıxdı:
+– Ay qoçaq, tez ol o gorbagor oğlunun başını bağla ipə çəkək! Dostları Kərbəlayı Cəfərin bu cür çapfəşanlıqından pərt olmuşdular. Hətta bə’zisi Qaçaq Nəbinin bu dəfə ölümünü istəmirdi. Nəbi isə yaxşı bilirdi ki, düşmənləri onu nəinki bu əlçatmaz Qartal yuvasında, lap yerin yeddi qatında da axtararlar. Necə gün idi kirpik çalmırdı. Xəncəri ilə yuvanı çapıb böyütmüş, özü üçün balaca bir səngər düzəltmişdi. Çarpanaq daşlar barmaqlarının ucunu didib dağıtmışdı. O, minbir əziyyətlə mehriban qonşularına—balaca qartal balalarına da yanında sığınacaq hazırlamışdı. Güllə səsindən devikən ana qartal Əbil bəyin yuvaya endiyini görüb haray saldı. Haradansa balalarına yem gətirən ata qartal da seyrək buludların arasında göründü. Onlar sanki dost-düşmənini tanımışdı; hərdən qıy vura-vura qanadlarını Əbil bəyə toxundurur, hərdən də caynaqları ilə onun sir-sifətini cırıb keçirdilər. Əbil bəy xəncərini havada oynadıb baş-gözünü güclə qoruyurdu. Bəylər quşları vurmağa qorxurdular; güllə Əbil bəyə dəyə bilərdi. Qaçaq Nəbi Əbil bəyin hənirtisini eşidirdi. «Onu qəfil boğazlayacağam!» Hələ uşaq vaxtlarında Nəbi öz hünərini Əbil bəyə göstərmişdi... Əbil bəy qayadan yuvaya qırxayaq təki enirdi. Qaçaq Nəbi qayada bitmiş alça kolunun arxasına sinmişdi. Əbil bəy Qartal yuvasına düşər-düşməz Nəbi onu xırt-dakladı. Bəyin gözləri kəlləsinə çıxdı:
 
 Buraxxx.. Bur... axxx!.. Əbil bəyin xəncəri qayaya dəyib cingildədi və Bərgüşadın sularına sancılıb görünməz oldu. Nəbi Əbil bəyin uçunduğunu görüb xirtdəyini buraxdı:
 

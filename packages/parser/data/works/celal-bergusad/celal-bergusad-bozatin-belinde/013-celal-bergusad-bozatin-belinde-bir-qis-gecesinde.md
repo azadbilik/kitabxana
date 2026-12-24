@@ -11,7 +11,7 @@ order: 13
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Tərəkəmənin davası, ya it üstündə olar, ya ot üstündə». Azarbaycan xalq məsəli. İl şaftalı ağacı təki neçə de tez qocalarmış! Nəbi bir səhər durub gördü ki, Kərbəlayının ot tayaları atasının başı təki ağarıb. Dağlar qar, düzlər qar, obalar qar! Mollunun alçaq miskin komaları çürümüş göbələyə bənzəyirdi. Hər yandan qarın xışıltısı eşidilməkdə idi; qoca, cavan deyinə-deyinə evlərin üstünü kürüyürdü.
+«Tərəkəmənin davası ya it üstündə olar, ya ot üstündə». Azərbaycan xalq məsəli. İl şaftalı ağacı təki neçə de tez qocalarmış! Nəbi bir səhər durub gördü ki, Kərbəlayının ot tayaları atasının başı təki ağarıb. Dağlar qar, düzlər qar, obalar qar! Mollunun alçaq miskin komaları çürümüş göbələyə bənzəyirdi. Hər yandan qarın xışıltısı eşidilməkdə idi; qoca, cavan deyinə-deyinə evlərin üstünü kürüyürdü.
 
 – Bu qar deyil, bəladır, bəla!
 
@@ -21,7 +21,7 @@ Zəhrimar heç kəsmək bilir ki!.. Mal-qaramız tövlədə acından batır!
 
 – Kimsən?
 
-– Mənəm, oğul... Nəbi İsmayıl kişinin tutqun səsini tanıdı. Taxçadakı saxsı çırağı yandırıb qapını açdı. İçəri qar töküldü. Qoyun iyi buğa qarışıb bayıra axdı. İsmə yıl kişinin lopa bığları sırsıra bağlamışdı. Çənəsi çənəsini sındırırdı. Çuxası şaxtadan taxtaya dönmüşdü. O, papağının qarını çırpanda sürü hürküşüb tövlənin küncünə yığıldı. Çırağın işığında qoyunların gözləri zümrüd təki yanırdı. Nəbi titrəyən qonağını başdan-ayağa gözdən keçirib onun belinə doladığı qəzil çatını açmaq istədi.
+– Mənəm, oğul... Nəbi İsmayıl kişinin tutqun səsini tanıdı. Taxçadakı saxsı çırağı yandırıb qapını açdı. İçəri qar töküldü. Qoyun iyi buğa qarışıb bayıra axdı. İsmayıl kişinin lopa bığları sırsıra bağlamışdı. Çənəsi çənəsini sındırırdı. Çuxası şaxtadan taxtaya dönmüşdü. O, papağının qarını çırpanda sürü hürküşüb tövlənin küncünə yığıldı. Çırağın işığında qoyunların gözləri zümrüd təki yanırdı. Nəbi titrəyən qonağını başdan-ayağa gözdən keçirib onun belinə doladığı qəzil çatını açmaq istədi.
 
 – Bala, sən zəhmət çəkmə, bir az qızınım, özüm açaram.
 
@@ -33,11 +33,11 @@ Zəhrimar heç kəsmək bilir ki!.. Mal-qaramız tövlədə acından batır!
 
 – Di, İsmayıl dayı, tez ol, gəlib-eləyən olar.
 
-– Gedək, oğul, gedək. Görüm, gözəgörünməz allah səni eldən əskik eləməsin. Boynumda çox haqqın var. Allah qoysa bu ildən atanla ortaq olacağam. Zəhra xalan səndən yaman razılıq eləyir. Deyir ki, Nəbi dana-buzova gedəndə bizdən qəti süd almazdı. Torpağı sanı yaşayasan, rəhmətlik dayına, İldırıma çəkmisən... Nəbi qayıdanda tövlədə tappıltı eşitdi. «Nə olub görəsən?» Çıraq sönmüşdü. Tövlə qaranlıq idi, yalnız bacadan işıq gəlirdi. Qoyunlar küncə təpilmişdi. Sürünün içində bir cüt göz yanırdı. Nəbini təəccüb bürüdü. «Bu nə işdir? Canavardır! Ağzı yanmışa bir bax! hiyləgər gör özünü hara soxub?! Sənin atanı yandıraram, kafir!» Nəbi tüfəng atsaydı qoyunlara xətər yetirərdi. O, əlində çomaq canavarın üstünə yeridi. Vəhşi dişlərini qıcayıb çobanın başına atıldı. Nəbi onun boğa-zindan göydə yapışdı. Vəhşi istədi xilas olsun, bacarmadı. Qüvvətli çoban əlləri onun boğazını məngənə kimi sıxırdı. Sürü hələ də çalxalanırdı...
+– Gedək, oğul, gedək. Görüm, gözəgörünməz allah səni eldən əskik eləməsin. Boynumda çox haqqın var. Allah qoysa bu ildən atanla ortaq olacağam. Zəhra xalan səndən yaman razılıq eləyir. Deyir ki, Nəbi dana-buzova gedəndə bizdən qəti süd almazdı. Torpağı sanı yaşayasan, rəhmətlik dayına, İldırıma çəkmisən... Nəbi qayıdanda tövlədə tappıltı eşitdi. «Nə olub görəsən?» Çıraq sönmüşdü. Tövlə qaranlıq idi, yalnız bacadan işıq gəlirdi. Qoyunlar küncə təpilmişdi. Sürünün içində bir cüt göz yanırdı. Nəbini təəccüb bürüdü. «Bu nə işdir? Canavardır! Ağzı yanmışa bir bax! Hiyləgər gör özünü hara soxub?! Sənin atanı yandıraram, kafir!» Nəbi tüfəng atsaydı qoyunlara xətər yetirərdi. O, əlində çomaq canavarın üstünə yeridi. Vəhşi dişlərini qıcayıb çobanın başına atıldı. Nəbi onun boğa-zindan göydə yapışdı. Vəhşi istədi xilas olsun, bacarmadı. Qüvvətli çoban əlləri onun boğazını məngənə kimi sıxırdı. Sürü hələ də çalxalanırdı...
 
-– Canın əlimdədir, kafir! Qar səhərəcən yağıb, ləpiri örtdü. Kərbəlayı Cəfər nədənsə bu axşam yaxşı yata bilməmişdi. O, ağzında demi tülküdurmazdan yan basabasa ot tayalarının ətrafında dolaşır, nişan qoyduğu yerlərə diqqətlə baxırdı: «Yenə ot aparıblar! Bəs oğrunun izi hanı?» O donquldada-donquldada tövləyə cumdu. Dizlərini deyan xəncərini hirslə yana itələdi. «Nahaq qoyunu qurda tapşırmışam! Yazı düzündə otumu aparan kəndli-yarə o rus gədəsi ilə qəhmər çıxdığı bəs deyil, indi də gecələr xəlvəti hamam suyu ilə özünə dost tutur. Belə də iş olar?! Köpək oğlunu küçük təki qovacağam!» Kərbəlayı qapını təpiklə açanda canavarın ölüsünü keruh dalı-dalı yeridi.
+– Canın əlimdədir, kafir! Qar səhərəcən yağıb, ləpiri örtdü. Kərbəlayı Cəfər nədənsə bu axşam yaxşı yata bilməmişdi. O, ağzında demi tülküdurmazdan yan basabasa ot tayalarının ətrafında dolaşır, nişan qoyduğu yerlərə diqqətlə baxırdı: «Yenə ot aparıblar! Bəs oğrunun izi hanı?» O donquldada-donquldada tövləyə cumdu. Dizlərini döyən xəncərini hirslə yana itələdi. «Nahaq qoyunu qurda tapşırmışam! Yazı düzündə otumu aparan kəndlilərə o rus gədəsi ilə qəhmər çıxdığı bəs deyil, indi də gecələr xəlvəti hamam suyu ilə özünə dost tutur. Belə də iş olar?! Köpək oğlunu küçük təki qovacağam!» Kərbəlayı qapını təpiklə açanda canavarın ölüsünü görüb dalı-dalı yeridi.
 
-– Bıy... bu nədir? Kərbəlayı Cəfər qəribə vəziyyətə düşmüşdü: gözlərinin qarası itmiş, zəliyə bənzər qaşları pırt-pırtlaşmış, təzəcə xoruz qanadına döndərdiyi seyrək sağ-qalı kirpiyə dönmüşdü. Nəbi hay dodağı səyriyən ağasına, hay da dişləri ağaran canavara baxıb gülürdü...
+– Bıy... bu nədir? Kərbəlayı Cəfər qəribə vəziyyətə düşmüşdü: gözlərinin qarası itmiş, zəliyə bənzər qaşları pırt-pırtlaşmış, təzəcə xoruz qanadına döndərdiyi seyrək saqqalı kirpiyə dönmüşdü. Nəbi gah dodağı səyriyən ağasına, gah da dişləri ağaran canavara baxıb gülürdü...
 
 Kərbəlayı Cəfər özünü bir az yığışdırıb irəli yeridi:
 
@@ -45,11 +45,11 @@ Kərbəlayı Cəfər özünü bir az yığışdırıb irəli yeridi:
 
 – Ağa, mən çoban adamam, qoyun güdürəm, məndən soruş ki, heyvanı qurda vermisən, ya yox? Mən iki yerə bölünə bilmərəm ki!..
 
-– ho, ho, ho... Böyük adamın oğlusan, iki yerə böluna bilməzsən?! Sənin dabbaqda gönünə bələdəm! Sən zinanın çöhərisən! Sən dayın İldırım təki kölə qələmə sançansan! Elə bilirsən keçmiş iştəklərin yaadımdan çıxıb?! Otun oğurlanmasında da sənin əlin var. Yoxsa heç kəs cəsarət edib mənim bir çöpümə əl vura bilməz.
+– Ho, ho, ho... Böyük adamın oğlusan, iki yerə bölünə bilməzsən?! Sənin dabbaqda gönünə bələdəm! Sən zinanın çöhərisən! Sən dayın İldırım təki kölə qələmə sançansan! Elə bilirsən keçmiş iştəklərin yadımdan çıxıb?! Otun oğurlanmasında da sənin əlin var. Yoxsa heç kəs cəsarət edib mənim bir çöpümə əl vura bilməz.
 
 – Ağa, de görüm hansı iştəkləri çıxarmışam?
 
-– Hansı iştəklər?.. Ə, küçük, sən mənim «Gözəl-axan» yerimdəki bostanımı yolduğun yadından çıxıb?.. Yoxsa bir qazan südün üstündə nə pəstəha çıxartdığın da yadında deyil?
+– Hansı iştəklər?.. Ə, küçük, sən mənim «Gözəl-axan» yerimdəki bostanımı yolduğun yadından çıxıb?.. Yoxsa bir qazan südün üstündə nə pəstaha çıxartdığın da yadında deyil?
 
 – Ağa, dəyirmanın yaman tozlayır ha!.. Köhnə palan içi tökməyin mə’nası yoxdur.
 
@@ -57,14 +57,16 @@ Kərbəlayı Cəfər özünü bir az yığışdırıb irəli yeridi:
 
 – Ağa, bu tezdən, deyəsən, bal yemisən. Məni şər-ləmə. Qoyunların sanlı qoz təki yerindədir. İnanmır-sən gəl sayaq.
 
-– Lap qurandan don geysən də, sənə inanmaram! Elə bilirsən saymayacağam?! Tez ol qoyunları tök həyətə. Özün də dur qapının ağzında. Yadındadırmı, iki quzunun üstündə on ilin çobanı Kərimin şələ-şüləsini neçə verdim dalına?! Atama lə’nət, əgər bircə davarım əskik olsa, səni də iti qovan kimi qovacağam! Nəbi erkəci və bir neçə qoyunu qabağına qatıb töv-tövlədən çıxartdı. Sürü onların dalınca daşlanmağa başladı. O, çomağını qapıdan keçən qoyunlara toxundura-toxundura oxuyurdu:
+– Lap qur'andan don geysən də, sənə inanmaram! Elə bilirsən saymayacağam?! Tez ol qoyunları tök həyətə. Özün də dur qapının ağzında. Yadındadırmı, iki quzunun üstündə on ilin çobanı Kərimin şələ-şüləsini neçə verdim dalına?! Atama lə’nət, əgər bircə davarım əskik olsa, səni də iti qovan kimi qovacağam! Nəbi erkəci və bir neçə qoyunu qabağına qatıb tövlədən çıxartdı. Sürü onların dalınca daşlanmağa başladı. O, çomağını qapıdan keçən qoyunlara toxundura-toxundura oxuyurdu:
 
 – Alakərə tayın gördüm... Əbrəşkürə tayın getdi... Sarıkürə tayın görmək gərək.. Qızılkürə tayın gəlsin... Çoban iki yüz əlli qoyunu birnəfəsə saydı. Onun gözəl hafizəsi vardı. Otardığı qoyunların hamısını rəngindən, nişanından tanıyırdı. Bilirdi ki, sürüdə neçə alakərə, neçə qarakürə, neçə əbrəşkərə, neçə sarı-kürə var.
 
 – Kərbəlayı, bayaqdan darını kola tökürdün. İndi ürəyin yerinə gəldi?
 
-– Başından yekə danışma! Bayaq dedim ki, daha mən sənə inanmıram! Sən şeytana papış tikirsən. İndi sən deyəndə ki «alakərə tayın getdi», mən nə bilim hara getdi! Rus gədəsi Vasqanın qarnına, yoxsa erməni dığası Karapetin gödəninə, ya da Başkəndin dəlisi Şahhüseyinin dümbəyinə... Dağ boyda yonca tayalarım gözümün qabağında əriyir, amma bilmirəm öz heyvanlarımın qarnına gedir, yoxsa camaatın. Sürü həyətə dağılmışdı. Qarı yalayır, atılıb-düşürdü. Şaxtadır, tez ol sürünü yığ tövləyə! Gəl ot apar, görmürsən heyvanlar acından qar yeyir?!
+– Başından yekə danışma! Bayaq dedim ki, daha mən sənə inanmıram! Sən şeytana papış tikirsən. İndi sən deyəndə ki «alakərə tayın getdi», mən nə bilim hara getdi! Rus gədəsi Vasqanın qarnına, yoxsa erməni dığası Karapetin gödəninə, ya da Başkəndin dəlisi Şahhüseyinin dümbəyinə... Dağ boyda yonca tayalarım gözümün qabağında əriyir, amma bilmirəm öz heyvanlarımın qarnına gedir, yoxsa camaatın. Sürü həyətə dağılmışdı. Qarı yalayır, atılıb-düşürdü.
 
-– Kərbəlayı, insafın olsun, aç heyvan belə oynamaz. Qoyun deyər «qarnımı döyür, qara basdır».
+– Şaxtadır, tez ol sürünü yığ tövləyə! Gəl ot apar, görmürsən heyvanlar acından qar yeyir?!
+
+– Kərbəlayı, insafın olsun, aç heyvan belə oynamaz. Qoyun deyər «qarnımı doyur, qara basdır».
 
 – Yetim İsmayıl təki az mövzə oxu, dedim sürünü yığ tövləyə, vəssəlam! Bir azdan gəlib özüm sayacağam!..

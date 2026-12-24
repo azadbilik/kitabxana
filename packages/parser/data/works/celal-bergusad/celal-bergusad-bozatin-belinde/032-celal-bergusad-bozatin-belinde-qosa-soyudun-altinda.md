@@ -17,9 +17,9 @@ M. S. Ordubadi.
 
 Bahar... güllü-çiçəkli bahar! Ətirli bahar! Baharın tez gəlişi qara qəlblərə od salmışdı.
 
-«Qışda Nəbini tuta bilmədik. Bundan sonra o qulduru tora neçə salacağıq?!» Səlim bəy Zəngəzurun bütün keçidlərində «zəncirli köpəklər» bağlamışdı. Slavçinski Araza gedən yollarda «cələ» qurmuşdu. Kərbəlayı Cəfərlə Məmməd bəy isə öz «tələlərini» Süsən meşəsinə aparmışdı: «Bu quldur köpək oğlunu tutmayınca bizə dinclik yoxdur». Nəbi Qaroun dərəsindəki qartal yuvasında daldalanırdı. Bəylər isə onu lap uzaqlarda axtarırdılar. Kimin ağlına gələrdi ki, Nəbi hərdən bu yuvadan «uçub» sevimli Həcəri ilə görüşə çıxır. ...Lal bir yaz gecəsi idi. Bir cüt kölgə dəyirmanın yanındakı qoşa söyüdün altından bağa tərəf sürü-nurdu.
+«Qışda Nəbini tuta bilmədik. Bundan sonra o qulduru tora neçə salacağıq?!» Səlim bəy Zəngəzurun bütün keçidlərində «zəncirli köpəklər» bağlamışdı. Slavçinski Araza gedən yollarda «cələ» qurmuşdu. Kərbəlayı Cəfərlə Məmməd bəy isə öz «tələlərini» Süsən meşəsinə aparmışdı: «Bu quldur köpək oğlunu tutmayınca bizə dinclik yoxdur». Nəbi Qaroun dərəsindəki qartal yuvasında daldalanırdı. Bəylər isə onu lap uzaqlarda axtarırdılar. Kimin ağlına gələrdi ki, Nəbi hərdən bu yuvadan «uçub» sevimli Həcəri ilə görüşə çıxır. ...Lal bir yaz gecəsi idi. Bir cüt kölgə dəyirmanın yanındakı qoşa söyüdün altından bağa tərəf sürünürdü.
 
-– Hə, niyə tutuldun? Leylək neçə oldu?—deyə Nəbi qızın çiyinlərindən yapışdı.—Danış, hamısını daniş, çox maraqlı əfsanədir. Həcər başını Nəbinin sinəsində cərgələnən soyuq güllələrə söykədi.
+– Hə, niyə tutuldun? Leylək necə oldu?—deyə Nəbi qızın çiyinlərindən yapışdı.—Danış, hamısını danış, çox maraqlı əfsanədir. Həcər başını Nəbinin sinəsində cərgələnən soyuq güllələrə söykədi.
 
 – Leylək səndən də vəfalı çıxdı... Sabah tezdən qayıtdı yuvasına... Bəsdir məni tək qoyduğun. Quş quşluğuynan özünü təndirə atır, amma tənha yaşamaq istəmir... Payızda sənə üzüm saxlamışdım, o da quşlara, arılara qismət oldu. Sən qaçaq düşəndən bəri elə ağlım çaşıb. Yarpaqla danışıram, çinarla söhbət edirəm, dərdimi xınalı qayaya deyirəm.
 
@@ -29,29 +29,29 @@ Bahar... güllü-çiçəkli bahar! Ətirli bahar! Baharın tez gəlişi qara qə
 
 – ...
 
-– Səlim bəy atama deyib ki, bu dəfə də elçilərimə «hə» deməsən, qızını qaçıracağıq... Topal xarabasının yerində təzə ev tikdirir. Ala Mahmud bəyin də başına hava gəlib. Deyirlər, Molla Əhməd o günü tas qurur-muş. Çopurun yarası hələ də işləyir...
+– Səlim bəy atama deyib ki, bu dəfə də elçilərimə «hə» deməsən, qızını qaçıracağıq... Topal xarabasının yerində təzə ev tikdirir. Ala Mahmud bəyin də başına hava gəlib. Deyirlər, Molla Əhməd o günü tas qururmuş. Çopurun yarası hələ də işləyir...
 
 – Həcər, səndə bir aləm xəbər varmış... De görüm səni hara apara bilərəm?
 
 – Qartal yuvasına. Haradansa at kişnərtisi eşidildi. Qız başını qaldırıb barmağını dodağına apardı:
 
-– Ssss!.. deyəsən, bizi axtarırlar. Nəbi qızı özünə tərəf çəkdi. Ətirli nəfəslər birinə qarışdı... Yaxınlıqda İsa-Musa quşu oxuyurdu: «—İsa, tap- Musa, yox». Kölgələr birləşir, ikiyə bölünürdü. Həcər pıçıldayırdı:
+– Ssss!.. deyəsən, bizi axtarırlar. Nəbi qızı özünə tərəf çəkdi. Ətirli nəfəslər bir-birinə qarışdı... Yaxınlıqda İsa-Musa quşu oxuyurdu: «—İsa, tapdın?»—«—Musa, yox». Kölgələr birləşir, ikiyə bölünürdü. Həcər pıçıldayırdı:
 
 Vallah, görcək sözümdür. Mənə köhlən bir at tap. Elə bir at ki, sənin Boz tərlanınla ayaqlaşa bilsin...
 
-– Əzizim, dedim ki, Bozat savalan kimi səni tərkimə alıb dağlara qaçıracağam.
+– Əzizim, dedim ki, Bozat sağalan kimi səni tərkimə alıb dağlara qaçıracağam.
 
 – Bəs nə vaxt?
 
-– Lap bu yaxınlarda. Mehdigili həbsdən qurtaran kimi. Mey söyüdün saçlarına sığal çəkirdi. Yarpaqların arasından boylanan ay sevgililərin üzündə kölgələr oynadırdı. Nəbi qızın gümüş kəmərindən yapışıb ayağını yerdən üzdü.
+– Lap bu yaxınlarda. Mehdigili həbsdən qurtaran kimi. Meh söyüdün saçlarına sığal çəkirdi. Yarpaqların arasından boylanan ay sevgililərin üzündə kölgələr oynadırdı. Nəbi qızın gümüş kəmərindən yapışıb ayağını yerdən üzdü.
 
 – Bax, budaqda otur! Həcər şıltaqçasına ayaqlarını tərpədir, zərif barmaqlarını Nəbinin qara saçlarında şanalayırdı. Nəbi isə eşqli gözlərini qızın sevinclə işıqlanan nurlu, şö’ləli üzündən çəkmirdi: Mən aşiq baxdı yarım, Bəxtimin taxtı yarım. Üzündə göz izi var, Sənə kim baxdı, yarım.
 
 – Mənim?! Mənim?!—Həcər coşqun bir dəçəlliklə Nəbinin saçlarını üz-gözünə yaydı:— Bax, belə olarsan, sən, bir də mənə sataşma. Nəbiyə də bu lazım idi; o, qızı budaqdan çiçək təki üzdü. Həcər uçunurdu. Mən aşiq qanlı gül, Qanlı—sevin, qanlı—gül. Yemiş bülbül bağrını, Çıxmış ağzı qanlı gül.
 
-– hə, necədi? Xoşuna gəlirsə yenə oxuyum. Həcər başını sevgilisinin sinəsinə qoydu:
+– Hə, necədi? Xoşuna gəlirsə yenə oxuyum. Həcər başını sevgilisinin sinəsinə qoydu:
 
-– Oxu, Nəbi, oxu, səhərəcən oxu... İsa-Musa quşlarının səsi indi lap yahından eşi-eşidilirdi. həkəri gümüş seli kimi görünürdü. Həcər balaca bir söyüd şaxı qırıb Nəbinin kəmərinə sancdı.
+– Oxu, Nəbi, oxu, səhərəcən oxu... İsa-Musa quşlarının səsi indi lap yaxından eşidilirdi. Həkəri gümüş seli kimi görünürdü. Həcər balaca bir söyüd şaxı qırıb Nəbinin kəmərinə sancdı.
 
 – Demək belə... səni böyük işlər gözləyir.
 
@@ -71,7 +71,7 @@ Vəzir yox, şahzadə olacaqsan, dağlar şahzadəsi! Qız ürpəşdi, Nəbiyə 
 
 – Fikrin hardadır, Nəbi?
 
-– Heç, elə-belə... Bu dəyirmanda o qədər ağnağaz eləmişəm ki. Anam başağı deyən kimi deyərdi: «Tez qaç dəyirmana, küflət açdı...» Onlar çox dərdləşdilər. Qız başını aşağı salıb uzun hörüklərini barmağına sarıyırdı.
+– Heç, elə-belə... Bu dəyirmanda o qədər ağnağaz eləmişəm ki. Anam başağı döyən kimi deyərdi: «Tez qaç dəyirmana, küflət açdı...» Onlar çox dərdləşdilər. Qız başını aşağı salıb uzun hörüklərini barmağına sarıyırdı.
 
 – Mən getdim, Nəbi, gecdir.
 

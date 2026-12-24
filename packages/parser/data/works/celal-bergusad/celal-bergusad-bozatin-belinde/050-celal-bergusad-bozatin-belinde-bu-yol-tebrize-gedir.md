@@ -17,9 +17,9 @@ Atlı sərbazlar qılınclarını başlarının üzərinə qaldırıb gizli-gizl
 
 – Ey, Şeytanlı dərənin qulduru, ayax götür. Yoxsa atın ayağının altında qalarsan! Axşamüstü Təbrizdə olmalıyıq.
 
-Qaçaq Nəbi xan oğlunun sözünü eşitməməzliyə vurdu, əvvəlki yerişlə yeridi. Anası onu bu halda görsəydi tanımazdı, sanki qalayçı Osman bu balaca dağ qartalının adını məcməyiyə yazandan sonra onun özünü də kürəyə atmışdı, körpə qartal o vaxtdan kürədə gözə-rirdi.
+Qaçaq Nəbi xan oğlunun sözünü eşitməməzliyə vurdu, əvvəlki yerişlə yeridi. Anası onu bu halda görsəydi tanımazdı, sanki qalayçı Osman bu balaca dağ qartalının adını məcməyiyə yazandan sonra onun özünü də kürəyə atmışdı, körpə qartal o vaxtdan kürədə gözərirdi.
 
-Nəbiyə elə gəlirdi ki, Şeytanlı dərədə uçurulan bütün qayaları onun çiyninə aşırmışlar. Qurumuş dodaqları Bərgüşadın, həkərinin sel düşən dərələri təki dilimlənmiş, üz-gözü pöşələnmiş, boyun-boğazı sönmüş kösövə dönmüşdü.
+Nəbiyə elə gəlirdi ki, Şeytanlı dərədə uçurulan bütün qayaları onun çiyninə aşırmışlar. Qurumuş dodaqları Bərgüşadın, Həkərinin sel düşən dərələri təki dilimlənmiş, üz-gözü pöşələnmiş, boyun-boğazı sönmüş kösövə dönmüşdü.
 
 Dəvə ürküçlərinə oxşayan bozumtul təpələr... Bu təpələrin döşündə ağlı-bozlu qoyun-quzu sürüləri... Sürülər çaylaq daşı təki yollaraçan axışıb. Orda-burda torpağa qısılmış qərib köçəri komaları gözə dəyir. Çəpərli komalardan zəncirli köpəklər atılıb çıxır. Sərbazlar köpəkləri gülləyə basırlar. Yaralı itlər zingildəyib həyətə qaçır. Çobanlar həşir qoparıb Əhməd xanı qarqıyırlar:
 
@@ -31,7 +31,7 @@ Dəvə ürküçlərinə oxşayan bozumtul təpələr... Bu təpələrin döşün
 
 – Rədd olun, səfehlər! Yoxsa sizə də güllə dəyər! Qorxulu yollar artıq uzaqda qalmışdı, Təbrizin bağ-bağatı görünürdü. Topal, Çovuş Kərbəlayı Pirverdi təki özünü yəhərdə qurudub Əhməd xanın başına yaltaq dili ilə sığal çəkirdi:
 
-– Xan sağ olsun, bizim naçalnik Səlim bəy bu işdə Sizə bel bağlamaqda haqlı imiş... Aslan davasına nə-ləng tab gətirə bilməz, hi... hi... hi... Əhməd xanın qara eybəcər dodaqları büzüşdü, gözləri bir az da qıyıldı. Demisi ilə saralmış sallaq bığlarını sığallaya-sığallaya seyrəlmiş dişlərini göstərdi:
+– Xan sağ olsun, bizim naçalnik Səlim bəy bu işdə Sizə bel bağlamaqda haqlı imiş... Aslan davasına nələng tab gətirə bilməz, hi... hi... hi... Əhməd xanın qara eybəcər dodaqları büzüşdü, gözləri bir az da qıyıldı. Demisi ilə saralmış sallaq bığlarını sığallaya-sığallaya seyrəlmiş dişlərini göstərdi:
 
 – Kərbəlayı, artıq qanı heç vaxt damarda saxlamaq olmaz! Qaçaq Nəbinin axırı keç-tez belə olmalı idi... Gərək Səlim bəyə xəbər göndərəydin. Onlar bizdən bərk nigarandırlar.
 
@@ -39,11 +39,11 @@ Dəvə ürküçlərinə oxşayan bozumtul təpələr... Bu təpələrin döşün
 
 – Səhv etmişik?
 
-– Yox ey... xan sağ olsun, səhv etmişik deyəndə ki... Hə, sözüm onda deyil... Deyirəm ki, gərək Həcər xanımı da Qaçaq Nəbi ilə birlikdə Təbriz qazamatına aparaydıq. Bozatı da, Aynalını da Həcər xanımdan alsaydıq, yaxşı Olmazdımı? Qorxuram ki... Hə, şər deməsən, xeyir Gəlməz. Həcər xanım dəvə kimi kinlidir; fürsət tapıb sizə xətər ətirə bilər.
+– Yox ey... xan sağ olsun, səhv etmişik deyəndə ki... Hə, sözüm onda deyil... Deyirəm ki, gərək Həcər xanımı da Qaçaq Nəbi ilə birlikdə Təbriz qazamatına aparaydıq. Bozatı da, Aynalını da Həcər xanımdan alsaydıq, yaxşı olmazdımı? Qorxuram ki... Hə, şər deməsən, xeyir gəlməz. Həcər xanım dəvə kimi kinlidir; fürsət tapıb sizə xətər yetirə bilər.
 
-– Necə? Arvad... Xətər?!—xanın ətli sifətindəki qırışlar dolaşdı. O, Narazı halda başını silkələdi: — Yox, Kərbəlayı, Mən bunu eləyə bilmərəm!
+– Necə? Arvad... Xətər?!—Xanın ətli sifətindəki qırışlar dolaşdı. O, narazı halda başını silkələdi:—Yox, Kərbəlayı, mən bunu eləyə bilmərəm!
 
-Əhməd xanın ürəyində Topala acığı tutmuşdu: «Bu kişi nə danışır? Necə olsa biz müsəlmanıq, adətimiz var. Əgər Gözəl qılıncımın qabağına ləçək atmasaydı, Onun oğlunu da, nəvəsini də gözünün qabağında tikətikə doğrayacaqdım... İndi əliuşaqlı arvadı dustaq eləyib silahını, atını almaq?! Qaradağ camaatı mənə nə deyər? Deməzlər ki, Əhməd xan başı ləçəkli arvada baş qoşur? Bu heç kişilikdəndi?! Yox, yox!.. Onsuz da Kərbəlayı Cəfər Bozatı güllə ilə vurub. Çolaq at nəyimə lazımdır? Bir də ki, arvada baş qoşan kişi elə arvad olar...»
+Əhməd xanın ürəyində Topala acığı tutmuşdu: «Bu kişi nə danışır? Necə olsa biz müsəlmanıq, adətimiz var. Əgər Gözəl qılıncımın qabağına ləçək atmasaydı, onun oğlunu da, nəvəsini də gözünün qabağında tikə-tikə doğrayacaqdım... İndi əliuşaqlı arvadı dustaq eləyib silahını, atını almaq?! Qaradağ camaatı mənə nə deyər? Deməzlər ki, Əhməd xan başı ləçəkli arvada baş qoşur? Bu heç kişilikdəndi?! Yox, yox!.. Onsuz da Kərbəlayı Cəfər Bozatı güllə ilə vurub. Çolaq at nəyimə lazımdır? Bir də ki, arvada baş qoşan kişi elə arvad olar...»
 
 Kərbəlayı Cəfər xanın ürəyindən keçən fikirləri onun hələ də düyünü açılmamış qaşlarından oxuyurdu. Bu tələsiklikdə xana tə’sir edəsi söz axtarsa da, tapa bilmədi.
 
@@ -51,23 +51,23 @@ Kərbəlayı Cəfər xanın ürəyindən keçən fikirləri onun hələ də düy
 
 Xan cavab verməyib demisi ilə sallaq bığlarını oynatmağa başladı, ürəyində vurnuxdurdu ki, bu Həcər yə’ni belə qorxuludur?! Elə isə mən onu göz dustağı kimi saxlayaram.
 
-Təbrizin tozlu yolları başa çatırdı. Qaçaq Nəbinin dizlərindəki qüvvə hələ tükənməmişdi. O, diri-diri yeriyir, hərdən də nec kəsin hiss edə bilməyəcəyi bir nəzərlə ətrafa göz yetirirdi. «Görəsən, bizim igidlər harda qaldılar? Onlar sağ qalıblarsa, hökmən gələrlər. Bəs mənim Arazım hardadır? Mənim qoçaq Haça-rimin halı necədir? Mənim cəfakeş anam sağdırmı? Mənim Mehdim, Karapetim, Tunc həlim, Telli Qaram, gəncəli İsmayılım, Allahverdim neçə oldu? Bozatım, Aynalım kimdə qaldı? Bozat axsayırdı. Ox... vəfalı tərlanım! Sən döyüşdə yaralandığını hiss etdirmir-din... İgidlər belə edər... Kaş mənim Boz tərlanım yenə qəzyanlı Ələkbərin arvadı Gilənin əlinə düşəydi... Gilə loğmandan da çox bilir...»
+Təbrizin tozlu yolları başa çatırdı. Qaçaq Nəbinin dizlərindəki qüvvə hələ tükənməmişdi. O, diri-diri yeriyir, hərdən də heç kəsin hiss edə bilməyəcəyi bir nəzərlə ətrafa göz yetirirdi. «Görəsən, bizim igidlər harda qaldılar? Onlar sağ qalıblarsa, hökmən gələrlər. Bəs mənim Arazım hardadır? Mənim qoçaq Həcərimin halı necədir? Mənim cəfakeş anam sağdırmı? Mənim Mehdim, Karapetim, Tunc Vəlim, Telli Qaram, gəncəli İsmayılım, Allahverdim necə oldu? Bozatım, Aynalım kimdə qaldı? Bozat axsayırdı. Ox... vəfalı tərlanım! Sən döyüşdə yaralandığını hiss etdirmirdin... İgidlər belə edər... Kaş mənim Boz tərlanım yenə qəzyanlı Ələkbərin arvadı Gilənin əlinə düşəydi... Gilə loğmandan da çox bilir...»
 
-İnsan qəribə məxluqdur. Tənhalıq üz verəndə, ən ağır dəqiqələrdə keçmişini gözlərinin önünə gətirir. Şirin və acı xatirələrini yada salmaqla kədərini unudur. Yaşamaq eşqinə, mübarizə eşqinə, intiqam eşqinə öz-özünə ürək verir. Təbrizin alçaq, palçıq hasarlı, bağ-bağatlı həyətləri, dar küçələri, soluxmuş meydançaları, birmərtəbəli evləri... Bütün bunların hamısını Qaçaq Nəbi elə bil güzgüdə görürdü. Yarpaqları seyrəlmiş qara və çinarların zirvələrinə düşmüş gün işığı saralırdı. Ağacların arasından qədim İmamzadə məscidi görünürdü. haradasa at kişnədi, Qaçaq Nəbi cəld geri baxdı: «Onlardır—Mehdikildir!.. Qoşun çoxdur, fikirləşib ağıllı iş tutsalar yaxşıdır...» Qaçaqlar köhlənlərini xanış qoşununa tərəf çapırdılar. Mehdi öz dəstəsini arxasınca səslədi:
+İnsan qəribə məxluqdur. Tənhalıq üz verəndə, ən ağır dəqiqələrdə keçmişini gözlərinin önünə gətirir. Şirin və acı xatirələrini yada salmaqla kədərini unudur. Yaşamaq eşqinə, mübarizə eşqinə, intiqam eşqinə öz-özünə ürək verir. Təbrizin alçaq, palçıq hasarlı, bağ-bağatlı həyətləri, dar küçələri, soluxmuş meydançaları, birmərtəbəli evləri... Bütün bunların hamısını Qaçaq Nəbi elə bil güzgüdə görürdü. Yarpaqları seyrəlmiş qarağac və çinarların zirvələrinə düşmüş gün işığı saralırdı. Ağacların arasından qədim İmamzadə məscidi görünürdü. Haradasa at kişnədi, Qaçaq Nəbi cəld geri baxdı:—«Onlardır—Mehdigildir!.. Qoşun çoxdur, fikirləşib ağıllı iş tutsalar yaxşıdır...» Qaçaqlar köhlənlərini xanın qoşununa tərəf çapırdılar. Mehdi öz dəstəsini arxasınca səslədi:
 
 – Tutun Əhməd xanı!
 
-– Qoymayın şəhərə kirələr! Qaçaqlar qoşuna təpildilər. Atışma başlandı. Əhməd xanın sərbazları Qaçaq Nəbini aradan çox çətinliklə çıxartdılar. Mehdi şil-küt edilmiş balaca dəstəsi ilə qardaşını Əhməd xanın əlindən neçə qurtara bilərdi? Şəhərə soxulub hücumu davam etdirmək ağılsızlıq olmazdımı? Gələçək vuruşlar üçün qalan qüvvələri qoruyub saxlamaq lazım idi. Mehdi köpüklü səkil köhləninin cilovunu yığıb inildədi:
+– Qoymayın şəhərə girələr! Qaçaqlar qoşuna təpildilər. Atışma başlandı. Əhməd xanın sərbazları Qaçaq Nəbini aradan çox çətinliklə çıxartdılar. Mehdi şil-küt edilmiş balaca dəstəsi ilə qardaşını Əhməd xanın əlindən neçə qurtara bilərdi? Şəhərə soxulub hücumu davam etdirmək ağılsızlıq olmazdımı? Gələçək vuruşlar üçün qalan qüvvələri qoruyub saxlamaq lazım idi. Mehdi köpüklü səkil köhləninin cilovunu yığıb inildədi:
 
-– Dostum, Karapet, o çör mənim qardaşımı yaman apardı.
+– Dostum, Karapet, o çer mənim qardaşımı yaman apardı.
 
 – Gecikdik, qardaşım, gecikdik, qoşun girdi şəhərə. İndi nə edə bilərik?
 
-– Yox, mən heç vaxt qoymaram qardaşım zindanda çürüsün. Necə olursa-olsun onu qazamatdan qurtarma! Qoşun Təbrizin küçələrinə dolanda böyük bir səs-küy qopdu. Şəhərin bütün məhəllələrinə xəbər yayıldı:
+– Yox, mən heç vaxt qoymaram qardaşım zindanda çürüsün. Necə olursa-olsun onu qazamatdan qurtarmalıyıq! Qoşun Təbrizin küçələrinə dolanda böyük bir səs-küy qopdu. Şəhərin bütün məhəllələrinə xəbər yayıldı:
 
 – Deyirlər, Qaçaq Nəbini gətirirlər!
 
-– Gedək görək necə adamdır. Təbrizin Çərəndab, Gəcil, Surxab, Şeşgilan, Dəvəçi, Bağmeşə, Qarağac məhəllələrində adam qalmamışdı, ayağı yer tutanların hamısı Qaçaq Nəbini görməyə tələsirdi. lum yatağında inildəyən xəstələr belə son qüvvəsini toplayıb pəncərələrdən küçəyə boylanırdılar:
+– Gedək görək necə adamdır. Təbrizin Çərəndab, Gəcil, Surxab, Şeşgilan, Dəvəçi, Bağmeşə, Qarağac məhəllələrində adam qalmamışdı, ayağı yer tutanların hamısı Qaçaq Nəbini görməyə tələsirdi. Ölüm yatağında inildəyən xəstələr belə son qüvvəsini toplayıb pəncərələrdən küçəyə boylanırdılar:
 
 – Heyf!.. Görə bilmədim!
 
@@ -79,7 +79,7 @@ Təbrizin tozlu yolları başa çatırdı. Qaçaq Nəbinin dizlərindəki qüvv�
 
 – Zalım oğlu elə bil qala bürcüdür! Heç adam ona qıyar?! Əhməd xanın insafı kəsilsin!
 
-– Yerişindən əsil qaçağa oxşayır; gör heç-xanı vecinə alır?!
+– Yerişindən əsil qaçağa oxşayır; gör heç xanı vecinə alır?!
 
 – Ay qızlar, görəsən, onun anası var?
 
@@ -99,23 +99,23 @@ Təbrizin tozlu yolları başa çatırdı. Qaçaq Nəbinin dizlərindəki qüvv�
 
 – Bə necə.., soyacaqlar də. Təbrizin ürəyi döyünürdü, bərk döyünürdü. Lakin
 
-«əzaları» hərəkətsiz qalmışdı: dəmirçi, misgər, nalbənd dükanlarındakı körüklər gen varaqlı, Gen cildli nəhəng muzey kitabları təki qapanmışdı. Çəkiclərin, zindanların səsi indi ürəklərdə idi. İynələrini yaxalarına sancan dərzilər, üst-başları yamaqlı başmaqçılar qoşunun arxasınca həsrətlə baxırdılar. Qalib, gecə salan hallaçların da yay-oxlarının «dili kəsilmişdi». Baqqal, xırdavat dükanlarının ağzı qıfıllı idi. Ayaqyalın, başıaçıq uşaqlar hay-küylə qoşunun arxasınca qaçışırdılar. Ağaclara dırmaşanlar da vardı. Pəncərələrdən neçə narahat göz Qaçaq Nəbini yola salırdı. hərə bu ölməz şahinin barəsində bir söz danışır, hərə onun haqqında bir əfsanə uydururdu. Ancaq onların hamısı deyirdi ki. Qaçaq Nəbi yoxsulların tərəfdarıdır, ərbabın, xanın, tacirin düşmənidir. Deyirdilər ki, Qaçaq Nəbi Qafqazdan İrana keçəndən sonra Təbriz, Salmas, Maku, Qaradağ və Ərdəbil mahallarını gəzib. Deyirdilər ki, hər yerdə o, yoxsullarla söhbət edib, onların dərdinə-oduna şərik olub. Deyirdilər ki, 0, xan torpaqlarını silah gücü ilə yoxsullara paylayıb. Deyirdilər ki, Qaçaq Nəbi tacir hacı Fərəcoğlunun mal-dövlətini talan eləyib, ona görə də şah Qaçaq Nəbini tutdurub.
+«əzaları» hərəkətsiz qalmışdı: dəmirçi, misgər, nalbənd dükanlarındakı körüklər gön varaqlı, gön cildli nəhəng muzey kitabları təki qapanmışdı. Çəkiclərin, zindanların səsi indi ürəklərdə idi. İynələrini yaxalarına sancan dərzilər, üst-başları yamaqlı başmaqçılar qoşunun arxasınca həsrətlə baxırdılar. Qəlib, keçə salan hallaçların da yay-oxlarının «dili kəsilmişdi». Baqqal, xırdavat dükanlarının ağzı qıfıllı idi. Ayaqyalın, başıaçıq uşaqlar hay-küylə qoşunun arxasınca qaçışırdılar. Ağaclara dırmaşanlar da vardı. Pəncərələrdən neçə narahat göz Qaçaq Nəbini yola salırdı. Hərə bu ölməz şahinin barəsində bir söz danışır, hərə onun haqqında bir əfsanə uydururdu. Ancaq onların hamısı deyirdi ki, Qaçaq Nəbi yoxsulların tərəfdarıdır, ərbabın, xanın, tacirin düşmənidir. Deyirdilər ki, Qaçaq Nəbi Qafqazdan İrana keçəndən sonra Təbriz, Salmas, Maku, Qaradağ və Ərdəbil mahallarını gəzib. Deyirdilər ki, hər yerdə o, yoxsullarla söhbət edib, onların dərdinə-oduna şərik olub. Deyirdilər ki, o, xan torpaqlarını silah gücü ilə yoxsullara paylayıb. Deyirdilər ki, Qaçaq Nəbi tacir hacı Fərəcoğlunun mal-dövlətini talan eləyib, ona görə də şah Qaçaq Nəbini tutdurub.
 
 – A... cu! A... cu!
 
-– hə... ayaq götür, gedirlər.
+– Hə... ayaq götür, gedirlər.
 
-– Ay çar dəymiş, tərpən də! Başı çalmalı qoca seyidlər mindikləri həmədan eşşəklərini bizləyir, qoşunun qabağınca addımlayan Qaçaq Nəbiyə baxmağa tələsirdilər.
+– Ay çər dəymiş, tərpən də! Başı çalmalı qoca seyidlər mindikləri həmədan eşşəklərini bizləyir, qoşunun qabağınca addımlayan Qaçaq Nəbiyə baxmağa tələsirdilər.
 
-– Ey! Yoldan çıxın! İki qırmızısaqqal tacir bazarın qabağında daya-nı» əllərindəki kəhrəba təsbehi şaqqıldada-şaqqıldada Qaçaq Nəbinin kölgəsini qılınclayırdı:
+– Ey! Yoldan çıxın! İki qırmızısaqqal tacir bazarın qabağında dayanıb əllərindəki kəhrəba təsbehi şaqqıldada-şaqqıldada Qaçaq Nəbinin kölgəsini qılınclayırdı:
 
-– Babam, görürsən də, qızılla o quldurun başını neçə yedilər!
+– Babam, görürsən də, qızılla o quldurun başını necə yedilər!
 
-– Bə neçə, şahla şahlıq etmək olar?!
+– Bə necə, şahla şahlıq etmək olar?!
 
 – Babam, tacir hacı Fərəcoğlu o quldurun başına on min onluq qızıl qoyub. Bəxtəvər Əhməd xan! Görəsən, o qədər qızılı neyləyəcək?
 
-– Hat o kafiri mən tutaydım. Onda mən şahdan da varlı olardım.
+– Kaş o kafiri mən tutaydım. Onda mən şahdan da varlı olardım.
 
 – Deyirlər bizim Qara Nəbi də quldurun başını vurmaq istəyirmiş... Min onluq qızıl onun əlindən çıxdı.
 

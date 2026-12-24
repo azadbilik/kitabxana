@@ -13,11 +13,11 @@ status: DRAFT
 ---
 **İkinci hissə**
 
-«Məhəbbət mütləq həkimdir, ona çarlar da, sərkərdələr də... göydə mələklər də səcdə etməyə məcburdur».
+«Məhəbbət mütləq hakimdir, ona çarlar da, sərkərdələr də... göydə mələklər də səcdə etməyə məcburdur».
 
 Valter Skott.
 
-Gözlər gülüşlü... üzlər gülüşlü... xəyallar gülüşlü... Bu gülüş sanki yanırdı. kəmərində cərgələnən sarı güllələr kimi!.. Alışırdı — gümüş qınlı xəncəri kimi!.. Qız ceyranlı çulun üstündə uzanıb yəhərə dirsəklənən oğlanı ovsunlayırdı. Yaşıllıqda ilmələnmiş çiçəklər sanki oğlana həsəd aparır, deyirdilər: «Ey oğlan, niyə bizi görmürsən? İnsafın hardadır! Bir vaxt bizi dərib sevgilinin telindən asardın. Bəs indi niyə unudulmuşuq?» Oğlan isə heç bir şeyi görmək, eşitmək istəmirdi, sinədəki bir cüt tər qönçəni qoxlayır, hey qoxlayırdı...
+Gözlər gülüşlü... üzlər gülüşlü... xəyallar gülüşlü... Bu gülüş sanki yanırdı. Yanırdı—kəmərində cərgələnən sarı güllələr kimi!.. Alışırdı — gümüş qınlı xəncəri kimi!.. Qız ceyranlı çulun üstündə uzanıb yəhərə dirsəklənən oğlanı ovsunlayırdı. Yaşıllıqda ilmələnmiş çiçəklər sanki oğlana həsəd aparır, deyirdilər: «Ey oğlan, niyə bizi görmürsən? İnsafın hardadır! Bir vaxt bizi dərib sevgilinin telindən asardın. Bəs indi niyə unudulmuşuq?» Oğlan isə heç bir şeyi görmək, eşitmək istəmirdi, sinədəki bir cüt tər qönçəni qoxlayır, hey qoxlayırdı...
 
 Palıd ağacının altında yanan ocaq hərdən dilimlənib şö'lələndikdə Nəbi Həcərin yanağındakı xalı daha aydın görürdü. «Kaş belə axşamların sonu olmayaydı... Görəsən, bu yaşıl otların arasında işıldayan nədir? Bəlkə, Səlim bəyin başına çırpdığım daş-qaşlardır? Bəlkə kimsə o qızıl zəncirləri—o qızıl kəməndləri qəsdən bu çəmənə atmışdır?.. Bəlkə, bununla mənə açıq vermək istəyirlər?.. Yox, bu tər otların arasında işıldayan qaş-daşlar deyil, gecə böcəkləridir. Nəbi ona «çoban çırağı» deyərdi. İnsaflı böcəklər, siz hardan bildiniz ki, mənim bu gəlinlik axşamımda şam yandıranım yoxdur? Mən bəy xanımı deyiləm, qaçaq gəliniyəm. Kimdir bu ucqar Süsən meşəsində mənə canı yanan, mənim belimi bağlayan, mənə taxt quran, mənə gərdək asan... Şam yandıranım, xeyir-dua verənim də yoxdur. Yaxşı ki, Araz lap yaxından axır. Elə bil kimsə Arazın sarı simini mənim üçün kökləyib. Bəlkə Araz bilir ki, mənim toy gecəmdir, çalıb-oxuyanım yoxdur, müğənniliyi boynuna alıb? Oxu, mənim Arazım! Qoy səsin mənim qəmimi dağıtsın!»
 
@@ -35,7 +35,9 @@ Araz üstə, buz üstə, Kabab yanar göz üstə. Qoy məni öldürsünlər, Bir
 
 – Sözüm qurtarıb, Nəbi, nə danışım?
 
-– Həcərim, mənsiz keçirdiyin günlərdən danış. Qartal yuvasında olanda heç yadına düşürdümmü? Həcər Nəbinin sualına cavab vermədi, bir-bir çiçək dərib Nəbinin qara saçaqlı papağına səpdi. Papa-qın üstünə elə bil kəpənək köçü düşdü...
+– Həcərim, mənsiz keçirdiyin günlərdən danış. Qartal yuvasında olanda heç yadına düşürdümmü?
+
+Həcər Nəbinin sualına cavab vermədi, bir-bir çiçək dərib Nəbinin qara saçaqlı papağına səpdi. Papağın üstünə elə bil kəpənək köçü düşdü...
 
 – Bu ceyranlı çul niyə bir yerdə durmur?—Qız əli ilə altlarına sərdikləri qotazlı şirəçini hamarladı.
 
@@ -49,7 +51,7 @@ Araz üstə, buz üstə, Kabab yanar göz üstə. Qoy məni öldürsünlər, Bir
 
 – Nə yaman tələsirsən!..
 
-Əzizim, bu dəmirlər səni incitmirmi? Qız «nə aman tələsirsən» ifadəsini dilindən qaçırdığına peşman oldu. İndi sevgililər Süsən meşəsində özlərini quş təki azad ho qayğısız hiss edirdilər. Onlara elə gəlirdi hi, zərif bir külək hər ikisini göylərin qucağına dolmuş ulduzlara uçura bilər. Bozat çəmənlikdə otlayırdı. Hərdən balaca qulaqlarını şəkləyib qarşıda ağaran meşə yollarına Xır, ayaqlarını yerə döyüb astadan fınxırırdı. Həcər Bozatın hərəkətlərindən bir az təşvişə düşmüşdü. «Yəqin Səlim bəy bizi yenə izləyir, yoxsa Bozat belə eləməz. Gərək bəy Gəyən düzündəki döyüşdən sonra özünü inçitməyəydi...» İsa-Musa quşları hara qoparmışdı. Bu quşlar da qızı narahat edirdi... Gecə yarı olanda Araz tərəfdən yüngül, yumşaq, sərin bir meh əsdi. «Çoban çıraqları» daha da çoxaldı. Budaqlar yırğalandı, yarpaqlar incə-incə xışıldadı. Ocaqdakı kösövlər sönməmişdi, qızıl dişlərini hələ də parıldadırdı. Lal, dilli baxışlar gözlərə yenə dinclik vermirdi.
+Əzizim, bu dəmirlər səni incitmirmi? Qız «nə yaman tələsirsən» ifadəsini dilindən qaçırdığına peşman oldu. İndi sevgililər Süsən meşəsində özlərini quş təki azad və qayğısız hiss edirdilər. Onlara elə gəlirdi ki, zərif bir külək hər ikisini göylərin qucağına dolmuş ulduzlara uçura bilər. Bozat çəmənlikdə otlayırdı. Hərdən balaca qulaqlarını şəkləyib qarşıda ağaran meşə yollarına baxır, ayaqlarını yerə döyüb astadan fınxırırdı. Həcər Bozatın hərəkətlərindən bir az təşvişə düşmüşdü. «Yəqin Səlim bəy bizi yenə izləyir, yoxsa Bozat belə eləməz. Gərək bəy Gəyən düzündəki döyüşdən sonra özünü inçitməyəydi...» İsa-Musa quşları haray qoparmışdı. Bu quşlar da qızı narahat edirdi... Gecə yarı olanda Araz tərəfdən yüngül, yumşaq, sərin bir meh əsdi. «Çoban çıraqları» daha da çoxaldı. Budaqlar yırğalandı, yarpaqlar incə-incə xışıldadı. Ocaqdakı kösövlər sönməmişdi, qızıl dişlərini hələ də parıldadırdı. Lal, dilli baxışlar gözlərə yenə dinclik vermirdi.
 
 – Yatağımız xoşuna gəlirmi, Həcər?
 
@@ -59,7 +61,7 @@ Araz üstə, buz üstə, Kabab yanar göz üstə. Qoy məni öldürsünlər, Bir
 
 – Sən indi bu yerlərin şahzadəsisən.
 
-– Sən isə şahı, qaçaq hökumətinin şahı! Arabir sərhədçilər atəş açırdılar. Sanki sərhəddi keçmək fikrində olanların yadına salırdılar ki, oyağıq, ay Qaçaq Nəbi, sən öz dəstənlə Arazdan daha o taya addaya bilməzsən! Arazın ləpələri ağappaq göyərçin qanadları təki sahildəki qayalara qonurdu. Qızın baxışları bu qəribə mənzərədə qalmışdı. Birdən o, Nəbiyə tərəf çevrildi ha kələğayısının ucu ilə onun gözlərini örtdü.
+– Sən isə şahı, qaçaq hökumətinin şahı! Arabir sərhədçilər atəş açırdılar. Sanki sərhəddi keçmək fikrində olanların yadına salırdılar ki, oyağıq, ay Qaçaq Nəbi, sən öz dəstənlə Arazdan daha o taya addaya bilməzsən! Arazın ləpələri ağappaq göyərçin qanadları təki sahildəki qayalara qonurdu. Qızın baxışları bu qəribə mənzərədə qalmışdı. Birdən o, Nəbiyə tərəf çevrildi və kələğayısının ucu ilə onun gözlərini örtdü.
 
 – Bax, belə yaxşıdır. Nəbi qızın uçunan əlindən tutdu:
 

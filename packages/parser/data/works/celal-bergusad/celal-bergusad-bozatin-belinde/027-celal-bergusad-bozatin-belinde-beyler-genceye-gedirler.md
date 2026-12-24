@@ -25,19 +25,19 @@ Torpağa ilmə vuran körpə zəmilər, orda-burda qaralan ocaq yerləri, kösö
 
 – Məmməd bəy, bilirsən ki, mən sənə arxayınam. Səlim bəy də bu işi sənə tapşırıb, gərək mənə əməlli-başlı kömək eləyəsən.
 
-– Nə kömək, Kərbəlayı ?—deyə Çopur dostuna çəpəki baxdı.—Mənim əlimdən nə gəlir—hamısını eləmişəm, yenə eləyəcəyəm! Dedin, Mehdini tut—tutduq. Dedin Karapeti tut—tutduq. Dedin Məhərrəmi tut— onu da tutduq. Neçə vaxtdır onları dilsiz heyvan kimi salmısan kahaya. Sənə ki, bunun üstündə bir söz deyən yoxdur! Alonu da həftə səkkiz, mən doqquz göndərirsən biyara.
+– Nə kömək, Kərbəlayı?—deyə Çopur dostuna çəpəki baxdı.—Mənim əlimdən nə gəlir—hamısını eləmişəm, yenə eləyəcəyəm! Dedin, Mehdini tut—tutduq. Dedin Karapeti tut—tutduq. Dedin Məhərrəmi tut— onu da tutduq. Neçə vaxtdır onları dilsiz heyvan kimi salmısan kahaya. Sənə ki, bunun üstündə bir söz deyən yoxdur! Alonu da həftə səkkiz, mən doqquz göndərirsən biyara.
 
 Canı bərkdir, ölmür, görünür, adı allahın siyahısından çıxıb, yoxsa, çoxdan gəbərmişdi.
 
-– Məmməd 62, bunlar öz yerində... mən səndən dünyalar qədər razıyam. Qaldı o urus gədəsi Vasqadır, nədir, istəmirəm o kafir murdar ayağını bir də mənim torpağıma bassın! Çopurun yaralı qolu sancdı. O, alt dodağını dişləri arasına alıb, gözlərini yumdu.
+– Məmməd bəy, bunlar öz yerində... mən səndən dünyalar qədər razıyam. Qaldı o urus gədəsi Vasqadır, nədir, istəmirəm o kafir murdar ayağını bir də mənim torpağıma bassın! Çopurun yaralı qolu sancdı. O, alt dodağını dişləri arasına alıb, gözlərini yumdu.
 
 – Kərbəlayı, birini bilirsən, birini yox.
 
-– O nə sözdür, bəy, namısından xəbərim var.
+– O nə sözdür, bəy, hamısından xəbərim var.
 
-– Xəbərin var, bəs niyə mübahisə eləyirsən? Eşitmədin Səlim bəy bizi yanına çağıranda nə dedi?! Dedi ki, Kərbəlayı Cəfər yerölçən Vasili Bortsovdan böyük bir şikayət yazıb. Bu həngamədən sonra mən Vasilini neçə geri qaytara bilərəm?! Bilirsən ki, Vasilidən başqa da Zəngəzurda yerölçən yoxdur. Yoxsa naçalnik onun şələ-küləsini çoxdan dalına şəlləmişdi. Qoy Vasili yeri ölçsün, üzgördülük eləsə, biz durmuşuq. Kərbəlayı Cəfər tutarlı cavab tapa bilmədiyi üçün üz-gözünü büzüşdürdü. Atlar fınxıra-fınxıra cilovu gəmirir, sahiblərini quş kimi aparırdı. Topalın gözü zəmilərdə qalmışdı. «Bunlar mənim atababa yerimdir. Gör nə gözəl göyərib?! Bunu mən başqasına necə verim?! Ölərəm, ancaq bir qarış torpağımdan keçmərəm!» Saqqız ağacının yanında iki nökər zəmi çəpərləyirdi. Başları qarışdığından bəylərin gəldiklərini belə görmürdülər. Onlar hənirti duyub cəld geri qanrıldılar. «Ağamız gəldi..» Yabaları əllərinə alıb atlılara tərəf yüyürdülər... Kərbəlayı Cəfər yəhərdən enərkən ayağı üzəngiyə ilişdi. Nökər atın cilovundan yapışıb, ağasının çəkməsini üzəngidən küclə çıxardı. Kərbəlayı Cəfər nökərə acıqlandı:
+– Xəbərin var, bəs niyə mübahisə eləyirsən? Eşitmədin Səlim bəy bizi yanına çağıranda nə dedi?! Dedi ki, Kərbəlayı Cəfər yerölçən Vasili Bortsovdan böyük bir şikayət yazıb. Bu həngamədən sonra mən Vasilini necə geri qaytara bilərəm?! Bilirsən ki, Vasilidən başqa da Zəngəzurda yerölçən yoxdur. Yoxsa naçalnik onun şələ-küləsini çoxdan dalına şəlləmişdi. Qoy Vasili yeri ölçsün, üzgördülük eləsə, biz durmuşuq. Kərbəlayı Cəfər tutarlı cavab tapa bilmədiyi üçün üz-gözünü büzüşdürdü. Atlar fınxıra-fınxıra cilovu gəmirir, sahiblərini quş kimi aparırdı. Topalın gözü zəmilərdə qalmışdı. «Bunlar mənim atababa yerimdir. Gör nə gözəl göyərib?! Bunu mən başqasına necə verim?! Ölərəm, ancaq bir qarış torpağımdan keçmərəm!» Saqqız ağacının yanında iki nökər zəmi çəpərləyirdi. Başları qarışdığından bəylərin gəldiklərini belə görmürdülər. Onlar hənirti duyub cəld geri qanrıldılar. «Ağamız gəldi!..» Yabaları əllərinə alıb atlılara tərəf yüyürdülər... Kərbəlayı Cəfər yəhərdən enərkən ayağı üzəngiyə ilişdi. Nökər atın cilovundan yapışıb, ağasının çəkməsini üzəngidən küclə çıxardı. Kərbəlayı Cəfər nökərə acıqlandı:
 
-– Bilmirəm sizin kimi müqəvvaya niyə çörək verirəm-rəm! Hələ çəpəri qurtarmamısınız?!
+– Bilmirəm sizin kimi müqəvvaya niyə çörək verirəm! Hələ çəpəri qurtarmamısınız?!
 
 – Yox, ağa.
 
@@ -47,7 +47,7 @@ Nökər mızıldandı:
 
 – Ağa, bağışla, biz zəmi çəpərləyirdik.
 
-– Zəmi çəpərləyirdik, zəmi çəpərləyirdik!..—Kərbəlayı nökərin ağzını əyib əkinə tərəf addımladı.— Vallah, bilmirəm bu lütlər məndən nə istəyir? Çörək verirsən axırda sənə düşmən çıxırlar.—Hirsdən Kərbəlayının başı əsirdi.—Gələndə baxmışam, zəmilərdə heyvan sağ-istahat qoymayıb. Deyəsən, özüm gəlib bu nökərlərin yerinə mal güdəcəyəm! Məmməd bəy Yazıya gəlməyinə peşman olmuşdu. Onun şikəst qolu sancırdı. Nökərlər bəylərin atlarını yaxındakı sinədə hörüklədilər. «Bu qudurmuş it hardan gəlib çıxdı?!»—«Zəmini görəsən niyə gəzirlər, xeyir ola?!» Hər iki nökər yabanın sapını çənəsinin altına verib mat-mat ağalarına baxırdı. Kərbəlayı Cəfər hərdən çəkməsinin burnu ilə gözünə dəyən siçan deşiklərini qapayır, hərdən də nökərlərin qarasına deyinirdi:
+– Zəmi çəpərləyirdik, zəmi çəpərləyirdik!..—Kərbəlayı nökərin ağzını əyib əkinə tərəf addımladı.— Vallah, bilmirəm bu lütlər məndən nə istəyir? Çörək verirsən—axırda sənə düşmən çıxırlar.—Hirsdən Kərbəlayının başı əsirdi.—Gələndə baxmışam, zəmilərdə heyvan sağ-istahat qoymayıb. Deyəsən, özüm gəlib bu nökərlərin yerinə mal güdəcəyəm! Məmməd bəy Yazıya gəlməyinə peşman olmuşdu. Onun şikəst qolu sancırdı. Nökərlər bəylərin atlarını yaxındakı sinədə hörüklədilər. «Bu qudurmuş it hardan gəlib çıxdı?!»—«Zəmini görəsən niyə gəzirlər, xeyir ola?!» Hər iki nökər yabanın sapını çənəsinin altına verib mat-mat ağalarına baxırdı. Kərbəlayı Cəfər hərdən çəkməsinin burnu ilə gözünə dəyən siçan deşiklərini qapayır, hərdən də nökərlərin qarasına deyinirdi:
 
 – Məmməd bəy, zəmanə yaman korlanıb, nökərlərin üzü bülöv daşına dönüb. Gözünü bir balaca üstlərindən çəkirsən, yanlarını verirlər yerə. Gərək şallaq həmişə bu gədələrin başında şappıldaya.
 
@@ -65,17 +65,17 @@ Nökər mızıldandı:
 
 Heybənin yanında qovun tumları koma-koma göyərmişdi.
 
-«Bu, Nəbinin heybəsinə oxşayır. Odur... bu heybədən o qədər çörək çıxarıb mənə verib ki!» Vasili istədi əyilib heybəni ərdən qaldırsın. Lakin yaxınlaşan bəyləri görüb fikrindən daşındı. Vasiligil salam verib atlarının cilovunu saqqızın budağına bağla-bağladılar. Kərbəlayı Cəfər sazaq təki bir baxışla Vasilini kəsdi. Məmməd bəy isə başını heç kəsin hiss edə bilməyəcəyi bir tərzdə tərpədib «xoşgəldin» elədi. Nəkərlər bir-birinə baxıb qaş-gözlə danışırdılar.
+«Bu, Nəbinin heybəsinə oxşayır. Odur... bu heybədən o qədər çörək çıxarıb mənə verib ki!» Vasili istədi əyilib heybəni yerdən qaldırsın. Lakin yaxınlaşan bəyləri görüb fikrindən daşındı. Vasiligil salam verib atlarının cilovunu saqqızın budağına bağladılar. Kərbəlayı Cəfər sazaq təki bir baxışla Vasilini kəsdi. Məmməd bəy isə başını heç kəsin hiss edə bilməyəcəyi bir tərzdə tərpədib «xoşgəldin» elədi. Nökərlər bir-birinə baxıb qaş-gözlə danışırdılar.
 
-«Kərbəlayı ilan təki gör neçə fısıldayır?..»—«İndi Vasili onun ovqatına soğan çırtacaq». Torpaq mübahisəsi başlandı. «Bu Qoçdaşdan o yana mənimdir «Sənin deyil!»—«Sən mənim atababa tor-torpağımı məndən yaxşı tanıyacaqsan?!»—«Bəli, xəritə var, sənəd var. Bu yer başqasınındır». Topal, yerölçənlə xeyli çənə vurdu. Kərbəlayı Cəfərin dediyinə görə Yazıdakı bütün zəmi ərləri onun ata-babasının olub. Vasili mübahisəni kəsmək üçün çiynindən asdığı xrom çantasından balaca bir xəritə çıxartdı. «Sərhəd saqqızın yanından başlayır. Keçmişdə burda iki saqqız ağacı varmış, birini kəsiblər». Vasili zəmini, yastananı, təpələri bir yerölçən gözü ilə nəzərdən keçirdi. Sonra xəritədəki işarələrə baxdı. «Hər şey aydındır». dır». O, böyründə dayanmış köməkçisinə üz tutdu:
+«Kərbəlayı ilan təki gör necə fısıldayır?..»—«İndi Vasili onun ovqatına soğan çırtacaq». Torpaq mübahisəsi başlandı. «Bu Qoçdaşdan o yana mənimdir!»—«Sənin deyil!»—«Sən mənim atababa torpağımı məndən yaxşı tanıyacaqsan?!»—«Bəli, xəritə var, sənəd var. Bu yer başqasınındır». Topal, yerölçənlə xeyli çənə vurdu. Kərbəlayı Cəfərin dediyinə görə Yazıdakı bütün zəmi yerləri onun ata-babasının olub. Vasili mübahisəni kəsmək üçün çiynindən asdığı xrom çantasından balaca bir xəritə çıxartdı. «Sərhəd saqqızın yanından başlayır. Keçmişdə burda iki saqqız ağacı varmış, birini kəsiblər». Vasili zəmini, yastananı, təpələri bir yerölçən gözü ilə nəzərdən keçirdi. Sonra xəritədəki işarələrə baxdı. «Hər şey aydındır». O, böyründə dayanmış köməkçisinə üz tutdu:
 
-– Ələkpər, mərzin birini bax buradan qoyarsan. Kərbəlayı Cəfərin zəmisinin arası o saqqız ağacın-dadır. Saqqızdan o tərəfə İsmayılındır.—Yerölçən Topala tərəf qanrıldı.—Yaxşı olar ki, hərə bundan sonra öz ərinin arasını tanısın! Gündə naçalnikə bir şikayət ərizəsi yazmağın mə'nası yoxdur. Ələkbər mərzə daş qoyanda Kərbəlayı Cəfər qora atılmış qarğıdalı təki partladı:
+– Ələkpər, mərzin birini bax buradan qoyarsan. Kərbəlayı Cəfərin zəmisinin arası o saqqız ağacın-dadır. Saqqızdan o tərəfə İsmayılındır.—Yerölçən Topala tərəf qanrıldı.—Yaxşı olar ki, hərə bundan sonra öz yerinin arasını tanısın! Gündə naçalnikə bir şikayət ərizəsi yazmağın mə'nası yoxdur. Ələkbər mərzə daş qoyanda Kərbəlayı Cəfər qora atılmış qarğıdalı təki partladı:
 
 – Ə, köpək oğlu, nə qayırırsan?
 
 – Kərbəlayı, mən qulluq adamıyam. Kərbəlayı Cəfər hövsələdən çıxdı. O, yerölçənin üstünə yeriyib əllərini yumruqladı.
 
-– Ə, Sarı Vasqa, səni Fitilbörkdən bura kim çağırtdırıb? Ə, qoduq, sən nə Bağla mənim atababa torpağımı kəsib gorbagor olmuşa verirsən? O Qoçdaş mənim ulu babamdandır. Sərhəd—o Qoçdaşdır. Burda mən zəmi əkəndə heç sən anadan olmamışdın. Vasili belə hədə-qorxuya alışmışdı. Kərbəlayının söyüşünə məhəl qoymayıb xəritədə işarələr etmək lə məşğul idi. «Deyəsən, köpək oğlu urusun qanı artıqdır!»— Topal xəncərini siyirib, Vasilinin üstünə cummaq istərkən Məmməd bəy arxadan onu qucaqladı, qollarını tutdu.
+– Ə, Sarı Vasqa, səni Fitilbörkdən bura kim çağırtdırıb? Ə, qoduq, sən nə haqla mənim atababa torpağımı kəsib gorbagor olmuşa verirsən? O Qoçdaş mənim ulu babamdandır. Sərhəd—o Qoçdaşdır. Burda mən zəmi əkəndə heç sən anadan olmamışdın. Vasili belə hədə-qorxuya alışmışdı. Kərbəlayının söyüşünə məhəl qoymayıb xəritədə işarələr etməklə məşğul idi. «Deyəsən, köpək oğlu urusun qanı artıqdır!»— Topal xəncərini siyirib, Vasilinin üstünə cummaq istərkən Məmməd bəy arxadan onu qucaqladı, qollarını tutdu.
 
 – Kərbəlayı, Kərbəlayı... biz axı belə danışmamışdıq. Topal dartındı:
 
@@ -87,7 +87,7 @@ Heybənin yanında qovun tumları koma-koma göyərmişdi.
 
 – Ələkpər, atını min gedək, vaxtdır. Ələkbər atların cilovunu budaqdan açdı. Atlandılar. Vasili sakit səslə dedi:
 
-– Məmməd bəy, mən bura sənin xətrinə gəlmişdim. Axırda bizi belə yola saldınız. Yaxşı, baxarıq. Kərbəlayı Cəfər çox eləsə, o biri yerlərinə də mərz qoydu-aram. Bilirsən ki, rus çarı təzə torpaq qanununa qol çəkib. Yelizavetpol quberniyasında biz hər adama altı sot torpaq verməliyik. Çopur dinmədi. Kərbəlayı Cəfər yenə irəli cumdu:
+– Məmməd bəy, mən bura sənin xətrinə gəlmişdim. Axırda bizi belə yola saldınız. Yaxşı, baxarıq. Kərbəlayı Cəfər çox eləsə, o biri yerlərinə də mərz qoyduraram. Bilirsən ki, rus çarı təzə torpaq qanununa qol çəkib. Yelizavetpol quberniyasında biz hər adama altı sot torpaq verməliyik. Çopur dinmədi. Kərbəlayı Cəfər yenə irəli cumdu:
 
 – Ədə, rədd ol gözümün qabağından, az çərənlə! Mən çar-mar tanımıram! Mənim yerimə mərz qoydurana bir bax! Səninlə qubernatorun yanında danışacağam! Yerölçən atına dəydi.
 
@@ -97,8 +97,8 @@ Heybənin yanında qovun tumları koma-koma göyərmişdi.
 
 – Gördüm, Kərbəlayı, gördüm, daha səni qınamıram. Bir az səbirli ol, Gəncəyə gedib qubarnatorun yanında hamısını ayırd eləyərik. Kərbəlayı Cəfər qalağa qoyulmuş daşları bir-bir götürüb tulladı Sonra üzünü atların yanında heykəl kimi dayanmış nökərlərinə tutdu:
 
-– Boynunuza xam ip tutum! Orda oyuq kimi nə dayanmısınız?! O yerölçənin çənəsini bilmirdiniz?! Ələkbərin dişlərini qarnına gərək mən tökəydim?! Bu sizin işinizdir, sizin! Nökərlə nökər dalaşar, bəylə bəy. Bayaqdan heç toyuğu kimi gözünüzü döyürsünüz! Gəlib o əlinizdəki yabanı soxaram gözünüzə. Gəlin bu qalağı burdan dağıdın! ...Bəylər suyu süzülə-süzülə getdilər. Nökərlər isə çoxlu iri daş gətirib qalağı dağa döndərdilər.
+– Boynunuza xam ip tutum! Orda oyuq kimi nə dayanmısınız?! O yerölçənin çənəsini əzə bilmirdiniz?! Ələkbərin dişlərini qarnına gərək mən tökəydim?! Bu sizin işinizdir, sizin! Nökərlə nökər dalaşar, bəylə bəy. Bayaqdan köç toyuğu kimi gözünüzü döyürsünüz! Gəlib o əlinizdəki yabanı soxaram gözünüzə. Gəlin bu qalağı burdan dağıdın! ...Bəylər suyu süzülə-süzülə getdilər. Nökərlər isə çoxlu iri daş gətirib qalağı dağa döndərdilər.
 
 – Bax, Kərbəlayı, biz qalağı belə dağıdırıq.
 
-– Qoy hamı bilsin ki, bu qalağdan o yana yetim
+– Qoy hamı bilsin ki, bu qalaqdan o yana yetim İsmayılındır.
