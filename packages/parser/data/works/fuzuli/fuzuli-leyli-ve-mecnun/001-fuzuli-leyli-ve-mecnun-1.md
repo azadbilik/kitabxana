@@ -21,11 +21,11 @@ Leyli səri-zülfini girehgir qılan!
 Məcnuni-həzin boynuna zəncir qılan!
 
 Tutsam tələbi-həqiqətə rahi-məcaz,
-Əfsanə bəhanəsilə orz etsəm raz,
-Leyli səbəbilə vəsfm etsəm ağaz,
-Məcnun dili ilə etsənı izhari-niyaz.
+Əfsanə bəhanəsilə ərz etsəm raz,
+Leyli səbəbilə vəsfin etsəm ağaz,
+Məcnun dili ilə etsəm izhari-niyaz.
 
 Lütf ilə şəbi-ümidimi ruz eylə!
-İqbalımı tövfıq ilə fıruz eylə!
+İqbalımı tövfiq ilə firuz eylə!
 Leyli kimi ləfzimi diləfruz eylə!
 Məcnun kimi nəzmimi cigərsuz eylə!
