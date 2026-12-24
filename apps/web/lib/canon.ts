@@ -260,6 +260,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'mesedi-huseyn-sail': { era: 'enlightenment', branch: 'poetry' },
   'talib-bey-vezirov': { era: 'enlightenment', branch: 'poetry' },
   'molla-aga-bixud': { era: 'enlightenment', branch: 'poetry' },
+  'mehemmed-bagir-xalxali': { era: 'enlightenment', branch: 'poetry' },
   'mirze-eli-asiq': { era: 'enlightenment', branch: 'poetry' },
   'kerbelayi-elekber-safi': { era: 'enlightenment', branch: 'poetry' },
   'xosrov-bey-poladov': { era: 'enlightenment', branch: 'poetry' },
