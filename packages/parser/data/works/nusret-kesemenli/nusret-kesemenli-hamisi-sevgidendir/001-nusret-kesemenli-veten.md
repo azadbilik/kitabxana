@@ -21,7 +21,7 @@ Dəli Kürünü sevdim, Vətən!
 
 Burnu titrəyən dovşanını,
 Bənövşəni, yovşanını,
-Qoruqda mələyən çeyranını,
+Qoruqda mələyən ceyranını,
 Sünbülünü, reyhanını,
 Bahar müjdəli qaranquşunu,
 Anaların
