@@ -55,7 +55,7 @@ export class QueryCollectionsDto {
   @IsBoolean()
   sets?: boolean;
 
-  @ApiPropertyOptional({ description: 'At most one collection per author, for varied shelves' })
+  @ApiPropertyOptional({ description: "At most one collection per author and one of the books that are one anthology's pages, for varied shelves" })
   @IsOptional()
   @Transform(({ value }) => value === true || value === 'true' || value === '1')
   @IsBoolean()

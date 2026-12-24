@@ -10,6 +10,7 @@ import { withoutFootnoteMarks } from '../common/utils/footnotes';
 import { publishedArtworks } from '../common/utils/artwork';
 import { ScansService } from '../downloads/scans.service';
 import { withPlayParts, playParts } from './parts';
+import { oneOfEachAnthology, VARIED_READS, VARIED_WINDOW } from './variety';
 
 /** A play's cast list is headed so; its first real paragraph comes after it */
 const CAST_LIST = /^(iştirak ed|oyuncular|rollar|məclis əhli|əhvalatda iştirak|şəxslər|действующие лица)/i;
@@ -201,19 +202,35 @@ export class CollectionsService {
 
     if (query.sets && !query.onePerAuthor) return this.findAllInSets(where, orderBy, page, limit, skip, take);
 
-    const [data, total] = await Promise.all([
+    const read = (from: number, count: number) =>
       this.prisma.collection.findMany({
         where,
         orderBy,
-        skip,
-        take,
+        skip: from,
+        take: count,
         ...(query.onePerAuthor && { distinct: ['authorId'] as Prisma.CollectionScalarFieldEnum[] }),
         select: LISTED,
-      }),
+      });
+    const [first, total] = await Promise.all([
+      read(skip, query.onePerAuthor ? take * VARIED_WINDOW : take),
       query.onePerAuthor
         ? this.prisma.collection.groupBy({ by: ['authorId'], where }).then((g) => g.length)
         : this.prisma.collection.count({ where }),
     ]);
+
+    // A varied shelf reads on until it is full: one anthology can be a hundred books in a row
+    let data = first;
+    if (query.onePerAuthor) {
+      const found = [...first];
+      let last = first.length;
+      data = oneOfEachAnthology(found, take);
+      for (let more = 1; data.length < take && last === take * VARIED_WINDOW && more < VARIED_READS; more++) {
+        const next = await read(skip + found.length, take * VARIED_WINDOW);
+        last = next.length;
+        found.push(...next);
+        data = oneOfEachAnthology(found, take);
+      }
+    }
 
     // One book per author can't fold a set, but a volume still stands for its edition
     const setOf = query.sets ? await this.volumeSets([...new Set(data.map((c) => c.author.slug))]) : undefined;
