@@ -349,7 +349,6 @@ export const GAPS: Record<string, string> = {
   talibov: '«Kitabi-Əhməd»in I cildi',
   'zeynalabdin-sirvani': '«Riyazüs-siyahət» səyahətnaməsi',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
-  besiri: 'Farsca şeirləri',
   'xetib-tebrizi': 'Ərəbcə «Kitab əl-kafi»; Əbu Təmmam və Mütənəbbi şərhləri',
   'baba-kuhi': 'Ərəbcə sufi əsərləri («Əxbar əl-arifin», «Bidayət hal əl-Həllac»); farsca divanın müəllifliyi şübhəlidir',
   vazeh: 'Şeirlərin çoxu',

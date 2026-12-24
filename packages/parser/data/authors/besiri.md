@@ -9,6 +9,7 @@ type: POET
 period: XV–XVI əsr
 writingLangs:
   - AZ_ARABIC
+  - FA
 wikidataId: Q31305132
 status: PUBLISHED
 bioRu: >-
