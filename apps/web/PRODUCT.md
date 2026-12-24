@@ -67,4 +67,4 @@ Kitabxana.az is a non-commercial portal for Azerbaijani literary and cultural he
 
 ## Accessibility & Inclusion
 
-WCAG 2.1 AA is the floor: contrast, full keyboard operation and screen-reader support, plus correct `lang` and `dir` on mixed-language and mixed-direction content.
+WCAG 2.2 AA is the floor: contrast, full keyboard operation and screen-reader support, plus correct `lang` and `dir` on mixed-language and mixed-direction content.

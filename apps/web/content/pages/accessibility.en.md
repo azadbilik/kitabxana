@@ -2,7 +2,7 @@
 title: Accessibility
 description: How Kitabxana.az works with a keyboard, a screen reader, large text and high contrast; what does not work yet; where to write.
 ---
-Kitabxana.az is meant to be read by everyone. The measure we hold the site to is WCAG 2.1, level AA. The settings above change the whole site for you; this page says what else is there, and what is not there yet.
+Kitabxana.az is meant to be read by everyone. The measure we hold the site to is WCAG 2.2, level AA. The settings above change the whole site for you; this page says what else is there, and what is not there yet.
 
 ## What works
 

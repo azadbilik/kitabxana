@@ -2,7 +2,7 @@
 title: Əlçatanlıq
 description: Kitabxana.az klaviatura, ekran oxuyucusu, iri mətn və yüksək kontrastla necə işləyir; hələ nə işləmir; hara yazmaq olar.
 ---
-Kitabxana.az hər kəsin oxuya bilməsi üçündür. Saytı ölçdüyümüz meyar WCAG 2.1, AA səviyyəsidir. Yuxarıdakı ayarlar bütün saytı sizin üçün dəyişir; bu səhifə isə başqa nələrin olduğunu və hələ nələrin olmadığını deyir.
+Kitabxana.az hər kəsin oxuya bilməsi üçündür. Saytı ölçdüyümüz meyar WCAG 2.2, AA səviyyəsidir. Yuxarıdakı ayarlar bütün saytı sizin üçün dəyişir; bu səhifə isə başqa nələrin olduğunu və hələ nələrin olmadığını deyir.
 
 ## Nə işləyir
 
