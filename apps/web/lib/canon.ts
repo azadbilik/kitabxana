@@ -346,7 +346,6 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
 /** What is still missing of an author the site has: titles, shown after "Not yet on the site" */
 export const GAPS: Record<string, string> = {
   talibov: '«Kitabi-Əhməd»in I cildi',
-  'zeynalabdin-sirvani': '«Riyazüs-səyahət»in ikinci yarısı (Zabildən sonra)',
   'ehmedi-tebrizi': '«Yusif və Züleyxa»',
   'xetib-tebrizi': 'Ərəbcə «Kitab əl-kafi»; Əbu Təmmam və Mütənəbbi şərhləri',
   'baba-kuhi': 'Ərəbcə sufi əsərləri («Əxbar əl-arifin», «Bidayət hal əl-Həllac»); farsca divanın müəllifliyi şübhəlidir',
