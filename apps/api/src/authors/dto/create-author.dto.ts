@@ -49,6 +49,12 @@ export class CreateAuthorDto {
   @IsBoolean()
   diedYearApprox?: boolean;
 
+  /** The author died before this year; for when no death year is known */
+  @ApiPropertyOptional()
+  @IsOptional()
+  @IsInt()
+  diedBefore?: number;
+
   @ApiPropertyOptional()
   @IsOptional()
   @IsString()

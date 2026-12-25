@@ -73,6 +73,8 @@ export interface AuthorSummary {
   bornYearApprox: boolean;
   diedYear: number | null;
   diedYearApprox: boolean;
+  /** Died before this year, when no death year is known */
+  diedBefore?: number | null;
   type: AuthorType;
   /** Other kinds: the author is in those lists too */
   otherTypes: AuthorType[];
@@ -93,6 +95,8 @@ export interface AuthorDetail {
   bornYearApprox: boolean;
   diedYear: number | null;
   diedYearApprox: boolean;
+  /** Died before this year, when no death year is known */
+  diedBefore?: number | null;
   type: AuthorType;
   /** Other kinds: the author is in those lists too */
   otherTypes: AuthorType[];

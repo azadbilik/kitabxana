@@ -378,6 +378,8 @@ export interface AuthorPage extends AuthorBrief {
   id: string;
   bornYearApprox: boolean;
   diedYearApprox: boolean;
+  /** Died before this year, when no death year is known (decides downloads, see isPublicDomain) */
+  diedBefore?: number | null;
   bornPlace: string | null;
   diedPlace: string | null;
   writingLangs: string[];

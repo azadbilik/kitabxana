@@ -331,7 +331,7 @@ export class CollectionsService {
       where: { slug, status: 'PUBLISHED', author: { status: 'PUBLISHED' } },
       include: {
         author: {
-          select: { slug: true, nameAz: true, nameRu: true, nameEn: true, bornYear: true, diedYear: true, period: true, wikidataId: true, portraitUrl: true, bioAz: lang === 'az', bioRu: lang === 'ru', bioEn: lang === 'en' },
+          select: { slug: true, nameAz: true, nameRu: true, nameEn: true, bornYear: true, diedYear: true, diedBefore: true, period: true, wikidataId: true, portraitUrl: true, bioAz: lang === 'az', bioRu: lang === 'ru', bioEn: lang === 'en' },
         },
         works: {
           where: { status: 'PUBLISHED' },

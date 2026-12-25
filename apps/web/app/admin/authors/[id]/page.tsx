@@ -23,6 +23,7 @@ export default function EditAuthorPage() {
     bornYearApprox: false,
     diedYear: '',
     diedYearApprox: false,
+    diedBefore: '',
     bornPlace: '',
     diedPlace: '',
     bioAz: '',
@@ -61,6 +62,7 @@ export default function EditAuthorPage() {
           bornYearApprox: data.bornYearApprox ?? false,
           diedYear: data.diedYear != null ? String(data.diedYear) : '',
           diedYearApprox: data.diedYearApprox ?? false,
+          diedBefore: data.diedBefore != null ? String(data.diedBefore) : '',
           bornPlace: data.bornPlace ?? '',
           diedPlace: data.diedPlace ?? '',
           bioAz: data.bioAz ?? '',
@@ -100,6 +102,7 @@ export default function EditAuthorPage() {
       bornYearApprox: form.bornYearApprox,
       diedYear: form.diedYear ? Number(form.diedYear) : undefined,
       diedYearApprox: form.diedYearApprox,
+      diedBefore: form.diedBefore ? Number(form.diedBefore) : undefined,
       bornPlace: form.bornPlace || undefined,
       diedPlace: form.diedPlace || undefined,
       bioAz: form.bioAz || undefined,
@@ -228,6 +231,10 @@ export default function EditAuthorPage() {
                 <input type="checkbox" checked={form.diedYearApprox} onChange={(e) => update('diedYearApprox', e.target.checked)} />
                 Təxmini vəfat
               </label>
+            </div>
+            <div className="adm-field">
+              <label className="adm-label" htmlFor="adm-authors-id-died-before">Bu ildən əvvəl vəfat edib (vəfat ili məlum deyilsə)</label>
+              <input id="adm-authors-id-died-before" className="adm-input" type="number" value={form.diedBefore} onChange={(e) => update('diedBefore', e.target.value)} />
             </div>
             <div className="adm-field">
               <label className="adm-label" htmlFor="adm-authors-id-9">Doğum yeri</label>
