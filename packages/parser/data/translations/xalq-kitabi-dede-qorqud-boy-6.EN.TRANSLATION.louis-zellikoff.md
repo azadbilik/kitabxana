@@ -448,9 +448,48 @@ To arouse you is my duty;
 To go into battle, your prowess to show—
 That is your duty."
 
-Here Kanturali raised his brows and saw that Seljan-Khatun had galloped off, spear in hand. He kissed the earth, saying: …
+Here Kanturali raised his brows and saw that Seljan-Khatun had galloped off, spear in hand. He kissed the earth, saying:
 
-*[Page 552 of the book is too faded in the only available scan to be read; the text resumes on page 553.]*
+"Inspired with our faith, we place our trust in the words of our Prophet,
+And God the All-Highest has granted our wishes in his secret halls."
+
+He washed his face and hands in clear water from a stream, bent his lily-white brow to the earth and, bowing twice, performed his prayer; then he mounted his horse, praised Mohammed, blessed be his name, and spurring his steed, rode forth to meet the black-robed infidels.
+
+Seljan-Khatun spurred her horse and overtook Kanturali, who said: "My fairest, whither are you hurrying?" And she answered:
+
+"O Prince of jigits, if but the head be whole
+Will not a headgear for this head be found?
+These infidels are many.
+We will join them in battle and fight against them;
+If one of us two in this battle must die—
+So let it be;
+And he of us who from this battle comes through,
+Be it you, be it me,
+Let him haste and return to our tent."
+
+And, spurring her steed, Seljan-Khatun rushed into the fray, causing grievous loss to the foe.
+
+Those who fled, she pursued not;
+Those who begged quarter—she slew not.
+
+Thinking that the enemy was routed, she rode back to the tent, her bared sword dripping with blood. But Kanturali was nowhere to be seen.
+
+Meanwhile, Kanturali's mother and father had arrived; They saw a maiden holding a bloodstained sword, but no sign of their son. They asked her if she knew where he was—let us see, O my Khan, what they said:
+
+Kanturali's mother said:
+
+"Oh tell me, my daughter, my fair maiden, say,
+When early this morning you rose from your bed,
+Did you bid your servants to bear off my son,
+Did you bid your servants my son to behead
+Before he could open his handsome dark eyes?
+Did you make him groan and with mournful cries say,
+Where are you, mother? Where, father, are you?
+I can see you, but no sign of my son,
+No sign of my Bey; say, what have you done?
+O tell me the truth and say where is my son!
+My heart grieves me sorely; say one word, but one!
+And on my poor head may all your sorrows fall."
 
 And here Seljan-Khatun understood that these were her father-in-law and mother-in-law. Pointing her horsewhip to the tent, she said:
 
