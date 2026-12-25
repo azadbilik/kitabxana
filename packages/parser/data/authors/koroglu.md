@@ -18,11 +18,15 @@ bioEn: >-
   century). The figure of Koroghlu exists in the folklore of many Turkic
   peoples.
 bioSources:
+  ru:
+    wiki: az
+    title: "Koroğlu"
   az:
     wiki: az
     title: Koroğlu
   en:
     wiki: az
     title: Koroğlu
+bioRu: "**Кёроглы** — народный герой, присутствующий в легендах тюрок Алтая, Турции, Туркменистана, Азербайджана (приблизительно II половина XVI века). Образ Кёроглы существует в фольклоре многих тюркских народов."
 ---
 **Koroğlu** — Altay, Türkiyə, Türkmənistan, Azərbaycan türklərinin əfsanələrində iştirak edən xalq qəhrəmanı (təqribən XVI əsrin II yarısı). Türk xalqlarının bir çoxunun folklorunda Koroğlu obrazı mövcuddur.

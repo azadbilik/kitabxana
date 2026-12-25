@@ -18,6 +18,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%BD%D0%B3%D0%B8%D0%B7_%D0%93%D1%83%D1%81%D0%B5%D0%B9%D0%BD%D0%BE%D0%B2_2017_(cropped).jpg
 portraitCredit: 'Дикобраз19, 2017 · CC BY-SA 4.0'
+bioEn: "**Chingiz Hasan oghlu Huseynov** was a prose writer, critic, literary scholar and translator, a member of the Azerbaijan Writers' Union from 1959, Doctor of Philological Sciences (1979), professor (1980) and Honoured Art Worker of the Azerbaijan SSR (1989).\n\nHis works have been translated into the languages of the peoples of the former USSR and of foreign countries. He is also seriously engaged in literary translation. He has visited Turkey, Belgium, England, France and other countries."
 ---
 **Çingiz Həsən oğlu Hüseynov** — nasir, tənqidçi, ədəbiyyatşünas, tərcüməçi, 1959-cu ildən Azərbaycan Yazıçılar Birliyinin üzvü, filologiya elmləri doktoru (1979), professor (1980), Azərbaycan SSR əməkdar incəsənət xadimi (1989).
 

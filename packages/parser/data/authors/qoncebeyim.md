@@ -15,5 +15,6 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nakhchivan_Azeri_beysha.jpg/330px-Nakhchivan_Azeri_beysha.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Nakhchivan_Azeri_beysha.jpg'
 portraitCredit: 'Dmitri Yermakov, 1917 · Public domain'
+bioEn: "**Gonchabeyim**, or **Gonchabeyim Nakhchivanskaya** — Azerbaijani woman poet from the family of the Nakhchivan khans. She is the daughter of Ehsan Khan, the last khan of Nakhchivan."
 ---
 **Qönçəbəyim** və ya **Qönçəbəyim Naxçıvanskaya** — Naxçıvan xanları ailəsindən olan Azərbaycan şairəsi. Naxçıvanın sonuncu xanı olan Ehsan xanın qızıdır.

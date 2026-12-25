@@ -25,12 +25,16 @@ bioEn: >-
   of which were published during his lifetime, or even recorded, were performed
   by locals in songs.
 bioSources:
+  ru:
+    wiki: az
+    title: "Əbülqasim Nəbati"
   az:
     wiki: az
     title: Əbülqasim Nəbati
   en:
     wiki: en
     title: Abulgasim Nabati
+bioRu: "**Сеид Абулькасим Набати** — представитель литературы Южного Азербайджана XIX века. О его жизни и творчестве есть различные противоречивые мнения.\n\nНабати умер в 1873 году в Уштибине и был похоронен там на сельском кладбище."
 ---
 **Seyid Əbülqasim Nəbati** — XIX əsr Cənubi Azərbaycan ədəbiyyatının nümayəndəsi. Həyat və yaradıcılığı ilə bağlı müxtəlif ziddiyyətli fikirlər var.
 

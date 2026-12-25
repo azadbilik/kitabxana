@@ -15,6 +15,7 @@ bioRu: "**Бани́н** (при рождении — **Умм эль-Бану́
 portraitUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/dd/Banin.jpg'
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Banin.jpg'
 portraitCredit: 'Unknown author, 1931 · Public domain'
+bioEn: "**Ummulbanu** (in some sources **Umm-El-Banu**) **Mirza gizi Asadullayeva** (pen name: **Banine**) was a French writer of Azerbaijani origin, a memoirist and model, a representative of 20th-century Azerbaijani émigré literature.\n\nAfter power passed into the hands of the Bolsheviks in 1920, the family was forced to leave Azerbaijan. Their place of emigration was France. The fifteen-year-old girl rushed about in search of work: model, saleswoman, secretary, translator. Acquaintance with democratic values, a passion for the world of French art, contact with famous Russian émigrés: Bunin, Tolstoy, Chaliapin."
 ---
 **Ümmülbanu** (bəzi mənbələrdə **Ümm-Əl-Banu**) **Mirzə qızı Əsədullayeva** (təxəllüsü: **Banin**; — Azərbaycan əsilli fransız yazıçı, memuarçı, model, XX əsr Azərbaycan mühacirət ədəbiyyatı nümayəndəsi .
 

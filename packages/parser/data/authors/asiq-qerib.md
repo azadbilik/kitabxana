@@ -20,12 +20,16 @@ bioEn: >-
   girl's family demands a large amount of goods and wealth for her to marry
   Garib. To reach his beloved, Garib lives for a long time in a foreign land.
 bioSources:
+  ru:
+    wiki: az
+    title: "Aşıq Qərib"
   az:
     wiki: az
     title: Aşıq Qərib
   en:
     wiki: az
     title: Aşıq Qərib
+bioRu: "**Ашуг Гариб** — ашуг, поэт\n\nИз сказания об Ашуге Гарибе известно, что он сын тебризского купца. После смерти отца, будучи молодым и неопытным, он теряет всё своё состояние. Оставив мать и сестру одних, он отправляется в Тифлис торговать. Во сне ему даётся бута, и он находит девушку, увиденную во сне. Однако семья девушки требует за брак с Гарибом огромное богатство. Чтобы соединиться с любимой, Гариб долгое время живёт на чужбине."
 ---
 **Aşıq Qərib**	— aşıq, şair
 

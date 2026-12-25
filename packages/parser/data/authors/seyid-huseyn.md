@@ -23,6 +23,7 @@ bioRu: >-
 portraitUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/57/Seyid_Huseyn_Sadig.jpg'
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Seyid_Huseyn_Sadig.jpg'
 portraitCredit: 'Unknown author, 1919 · Public domain'
+bioEn: "**Seyid Huseyn Sadiq** (full name: *Huseyn Mir Kazim oghlu Sadiqzadeh*) — writer, critic, teacher, victim of the Stalinist purges.\n\nHe studied for nearly four years, first at a mullah school and then at the Russian-Tatar school headed by Mahmud bey Mahmudbeyov, one of the prominent figures of education of his time. He thoroughly mastered the Azerbaijani, Russian and Persian languages."
 ---
 **Seyid Hüseyn Sadiq** (tam adı: *Hüseyn Mir Kazım oğlu Sadıqzadə*) — yazıçı, tənqidçi, pedaqoq, Stalin repressiyalarının qurbanı.
 

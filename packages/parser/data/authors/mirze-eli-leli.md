@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mirza_Ali_Khan_La%27li.jpg/330px-Mirza_Ali_Khan_La%27li.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Mirza_Ali_Khan_La%27li.jpg'
 portraitCredit: 'Unknown author, 1907 · Public domain'
+bioEn: "**Mirza Ali Lali**, or **Mirza Alikhan Iravani**, was an Azerbaijani poet and physician.\n\nLali's wise sayings were known by heart and turned into proverbs. The poet-physician also wrote a number of invectives. He received the title “Shams ul-Hukama” for treating and curing one of his patients at the time when Mozaffar al-Din Shah was crown prince in Tabriz, and in addition he was also given a post."
 ---
 **Mirzə Əli Ləli** və ya **Mirzə Əlixan İrəvani** — azərbaycanlı şair, həkim.
 

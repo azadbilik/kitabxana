@@ -18,6 +18,7 @@ portraitSource: 'https://commons.wikimedia.org/wiki/File:Memo_bey_Memai,_Azerbai
 portraitCredit: >-
   The photography is made in late 1800s and it is kept in the Baku Institute of
   Ma, 2020 · CC BY-SA 4.0
+bioEn: "**Mohammad bey Haji Ahmad bey oghlu (Memo bey Memai)** was a poet.\n\nThe poet died in Shusha in 1918."
 ---
 **Məhəmməd bəy Hacı Əhməd bəy oğlu (Məmo bəy Məmai)** — şair.
 

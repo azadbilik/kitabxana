@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/R%C9%99him_b%C9%99y_Mirz%C9%99yev.jpg/330px-R%C9%99him_b%C9%99y_Mirz%C9%99yev.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:R%C9%99him_b%C9%99y_Mirz%C9%99yev.jpg'
 portraitCredit: 'Unknown author, 1880s · Public domain'
+bioEn: "**Mirza Rahim Fana** was a well-known Azerbaijani poet and one of its public figures.\n\nRahim bey Fana served in the household of Khurshidbanu Natavan, famous by the name Khan Gizi (the Khan's Daughter). In 1864, on the initiative of Mirza Rahim Fana, the literary circle *Majlis-i Uns* was founded in Shusha. Later he became one of the leaders of the circle. His valuable memoirs of the *Majlis-i Uns* were printed as a supplement in the two-volume work *Azerbaijani Literature*. Samples of his poems were published in the periodical press before the revolution: in the works *Tazkira-yi Navvab* and *Riyaz al-Ashiqayn*. Mirza Rahim Fana, who had a great interest in history and literature, wrote a work titled *Tarikh-i Jadid-i Garabagh*. Dubrovsky, the chief of the Shusha district, dismissed Mirza Rahim's brother, Mirza Karim, from his post."
 ---
 **Mirzə Rəhim Fəna** — Azərbaycanın tanınmış şairi va ictimai xadimlərindən biri.
 

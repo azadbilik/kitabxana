@@ -34,6 +34,7 @@ bioRu: >-
   средств. Он также широко использовал аллюзии, преувеличения и гиперболы в
   своих стихах, чтобы углубить художественную мысль, выразить её точнее и
   сильнее.
+bioEn: "**Sadi Sani Garabaghi** — Azerbaijani poet of the 19th century.\n\nHe wrote in the classical style, in Azerbaijani and Persian, but only a part of his literary legacy has survived."
 ---
 **Sədi Sani Qarabaği** — XIX əsr Azərbaycan şairi.
 

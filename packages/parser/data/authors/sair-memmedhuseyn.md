@@ -16,12 +16,16 @@ bioEn: >-
   oglu; 1800–1880, in Dashkand, Nor Bayazet district) was a 19th-century
   Azerbaijani poet.
 bioSources:
+  ru:
+    wiki: az
+    title: "Şair Məmmədhüseyn"
   az:
     wiki: az
     title: Şair Məmmədhüseyn
   en:
     wiki: en
     title: Mammad Huseyn
+bioRu: "**Шаир Мамедгусейн** — ашуг и поэт, живший в XIX веке.\n\nНоврузов Мамедгусейн Гасан оглы родился в 1800 году в селе Дашкенд Гёйчинского округа. Он не получил никакого образования. Старший брат поэта Али 8 лет получал духовное образование в Ардебиле и Исфахане. Отец Мамедгусейна, хотя и был плотником, всем существом был привязан к ашугскому искусству. И в том, что Мамедгусейн стал поэтом, влияние отца было немалым."
 ---
 **Şair Məmmədhüseyn** — XIX əsrdə yaşamış aşıq, şair.
 

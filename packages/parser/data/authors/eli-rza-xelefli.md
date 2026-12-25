@@ -14,6 +14,7 @@ bioEn: "Ali Rza Khalafli (b. 1953), Azerbaijani poet, journalist and editor of t
 portraitUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/Eli-rza-xelefli.jpg'
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Eli-rza-xelefli.jpg'
 portraitCredit: 'Murvet076, 2016 · CC BY-SA 4.0'
+bioRu: "**Али Рза Халафлы** (*Азизли Алирза Зал оглы*) — азербайджанский поэт и писатель, главный редактор газеты «Кредо».\n\nС начала 1980-х годов работает в печати. В 1980–1993 годах работал на различных должностях в районной газете. Был специальным корреспондентом, корреспондентом отдела, заведующим отделом и заместителем редактора в газетах «Худаферин», «Гоша ганад», «Карабах» и «Хаят»."
 ---
 **Əli Rza Xələfli** (*Əzizli Əlirza Zal oğlu*) — Azərbaycan şairi və yazıçısı, "Kredo" qəzetinin baş redaktoru.
 

@@ -20,12 +20,16 @@ bioEn: >-
   Ələsgər. He began writing poetry at a young age and quickly became famous
   among the people as a master ashik.
 bioSources:
+  ru:
+    wiki: az
+    title: "Növrəs İman"
   az:
     wiki: az
     title: Növrəs İman
   en:
     wiki: az
     title: Növrəs İman
+bioRu: "**Новрес Иман** — азербайджанский поэт-мастер, ашуг.\n\nВ 1930 году Иман заболел нервной болезнью и в 1932 году пропал без вести. С этого времени никаких сведений о нём не поступало. Новрес Иман — один из самых даровитых поэтов-ашугов, взращённых литературной школой Ашуга Алескера. Он начал писать стихи с юных лет и вскоре прославился в народе как ашуг-мастер."
 ---
 **Növrəs İman** — Azərbaycanlı ustad şair, aşıq.
 

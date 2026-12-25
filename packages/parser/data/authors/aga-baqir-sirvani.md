@@ -20,6 +20,7 @@ bioEn: >-
   with the refrain «Yavaş-yavaş» (Slowly, slowly). Salman Mümtaz collected his
   poems and published them in 1928 as book 15 of the series «Azərbaycan
   ədəbiyyatı» (Azerbaijani Literature).
+bioRu: "**Ага Багир Ширвани** — азербайджанский поэт XII века хиджры (XVIII века по христианскому летоисчислению). Родился в Ширване, стихи писал под псевдонимом «Багир», то есть под собственным именем.\n\nВ молодые годы воспитывался на Насими, один из его мухаммасов — назире на газель Насими. Как пишет Салман Мумтаз, Диде, Фатех и Гасим-бек Закир находились под его влиянием; они писали назире на его газель с редифом «Яваш-яваш». Его стихи собрал Салман Мумтаз и в 1928 году издал их как 15-ю книгу серии «Азербайджанская литература»."
 ---
 **Ağa Baqir Şirvani** — hicri XII (miladi XVIII) əsr Azərbaycan şairi. Şirvanda doğulub, şeirlərini öz adı olan «Baqir» təxəllüsü ilə yazıb.
 

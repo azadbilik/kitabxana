@@ -18,6 +18,7 @@ bioRu: >-
 
   После окончания вуза начал работать младшим научным сотрудником в Институте
   Ближнего и Среднего Востока Академии Наук Азербайджанской ССР.
+bioEn: "**Hajizade Alibala Gudrat oghlu** was a writer, a member of the Azerbaijan Writers' Union from 1962.\n\nHe then again worked as a senior research fellow at the Institute of the Peoples of the Near and Middle East of the Azerbaijan Academy of Sciences (now the Institute of Oriental Studies) (from 1976) and until the end of his life worked in the Iranian philology department of that institute. In 1994–96 he was editor-in-chief of the magazine *Nizami*. His first story, “My Teacher”, was published in 1956 in the almanac *The Voice of Youth*, issued by Ushaggancnashr. After that he appeared from time to time in the periodical press. He died in October 2009."
 ---
 **Hacızadə Əlibala Qüdrət oğlu** — yazıçı, 1962-ci ildən Azərbaycan Yazıçılar Birliyinin üzvü.
 

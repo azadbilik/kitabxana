@@ -11,6 +11,7 @@ writingLangs:
 wikidataId: Q616949
 status: DRAFT
 bioRu: "**Рамиз Мамедали оглы Ровшан**\_— азербайджанский поэт, писатель, эссеист, кинодраматург, переводчик. Народный поэт Азербайджана (2019).\n\nРодился 15 декабря 1946 года в селе Амираджаны."
+bioEn: "**Rovshan Ramiz Mammadali oghlu** — poet, writer, essayist, film screenwriter, translator, member of the Azerbaijan Writers' Union (1981). People's Poet of the Republic of Azerbaijan (2019), recipient of the individual stipend of the President of the Republic of Azerbaijan (2025).\n\nMany feature and documentary films have been made from Ramiz Rovshan's scripts. His poems and short stories have been translated and published in a number of republics of the former USSR, as well as in the USA, Germany, Great Britain, France, Poland, Bulgaria, Turkey and Iran. Ramiz Rovshan is the author of the words of the anthem of the Musavat Party adopted in 1997."
 ---
 **Rövşən Ramiz Məmmədəli oğlu** — şair, yazıçı, esseist, kinossenarist, tərcüməçi, Azərbaycan Yazıçılar Birliyinin üzvü (1981). Azərbaycan Respublikasının Xalq şairi (2019), Azərbaycan Respublikası Prezidentinin fərdi təqaüdçüsü (2025).
 

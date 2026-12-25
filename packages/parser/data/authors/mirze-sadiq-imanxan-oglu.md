@@ -9,6 +9,9 @@ writingLangs:
   - AZ_ARABIC
   - FA
 status: DRAFT
+nameRu: "Мирза Садыг Иманхан оглу"
+bioRu: "**Мирза Садыг Иманхан оглы** (в стихах — Садиг; ок. 1812 – 1893) — шушинский поэт и ханенде.\n\nМир Мохсун Навваб в «Тезкире-йи Навваб» в джумада ас-сани 1309 года (январь 1892) пишет: он из города Шуша, владеет персидской грамотой, лет ему примерно под восемьдесят. В молодости был ханенде; ныне живёт при дворе Хуршидбану Натаван, дочери Мехдикулу-хана, благодаря её щедрости. Иногда слагает стихи. Согласно помете, позднее добавленной Наввабом, он скончался в месяце джумада ас-сани 1310 года (январь 1893)."
+bioEn: "**Mirza Sadig Imankhan oghlu** (Sadig in his poems; c. 1812 – 1893) was a poet and khananda (mugham singer) of Shusha.\n\nMir Mohsun Navvab writes in the *Tazkira-yi Navvab* in Jumada al-Thani 1309 (January 1892): he is from the town of Shusha, is literate in Persian and is close to about eighty years old. In his youth he was a khananda; now he lives at the court of Khurshidbanu Natavan, daughter of Mehdigulu khan, thanks to her generosity. He sometimes composes poetry. According to a note Navvab added later, he died in the month of Jumada al-Thani 1310 (January 1893)."
 ---
 **Mirzə Sadıq İmanxan oğlu** (şeirlərində Sadiq; təqr. 1812 – 1893) — Şuşa şairi və xanəndəsi.
 

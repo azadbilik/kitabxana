@@ -22,12 +22,16 @@ bioEn: >-
   Turkmens and local Turks lived together in Akhalkalaki, while Akhaltsikhe was
   settled mainly by local Turks.
 bioSources:
+  ru:
+    wiki: az
+    title: "Axısqalı Xəstə Hasan"
   az:
     wiki: az
     title: Axısqalı Xəstə Hasan
   en:
     wiki: az
     title: Axısqalı Xəstə Hasan
+bioRu: "**Хесте Гасан из Ахыски** — известный ашуг и поэт, заложивший основу чылдыро-ахыскинской ашугской школы. Мастер, проведший большую часть жизни в селе Лебис, создал стихи и дастаны, известные в Анатолии и на Кавказе.(Ахалкалаки)\n\nХесте Гасан был народным поэтом терекемцев.. До русской оккупации терекемцы и местные тюрки жили в Ахалкалаки вместе, а Ахалцихе был населён в основном местными тюрками."
 ---
 **Axısqalı Xəstə Hasan** — Çıldır-Axıska aşıq məktəbinin təməlini qoyan məşhur aşıq və şairdir. Ömrünün çoxunu Lebis kəndində keçirən sənətkar, Anadolu və Qafqazda tanınan şeirlər və dastanlar yaratmışdır.(Axalkalaki)
 

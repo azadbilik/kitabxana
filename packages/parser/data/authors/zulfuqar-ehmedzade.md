@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Zulfugar_Ahmedzade.jpg/330px-Zulfugar_Ahmedzade.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Zulfugar_Ahmedzade.jpg'
 portraitCredit: Unknown author · Public domain
+bioEn: "**Zulfugar Ahmad oghlu Ahmadzade** — Azerbaijani poet, publicist, translator and public and political figure. Editor of the newspaper *Sia Tolysh*.\n\nIn 1918 he was a member of the Hummat organisation. In 1920–1922 he was chairman of the Executive Committee in the village of Gosmalyan of the Lerik district (Zuvand), and in 1922–1923 head of the Land Department in the Lankaran uezd. In 1923–1925 he was head of the Lankaran Education Department, and worked in the executive committees of Lachin in 1925–1926, of Zagatala in 1926–1928 and of Aghdam in 1928–1929. In 1929–1930 he was appointed director of the Lankaran District Pedagogical Technical School. In 1930 he was summoned to the Central Committee and appointed chairman of the Astara District Executive Committee. The first creation of a Talysh alphabet in the Latin script is connected with his name."
 ---
 **Zülfüqar Əhməd oğlu Əhmədzadə** — Azərbaycan şairi, publisist, tərcüməçi və ictimai-siyasi xadim. "Sıə tolış" qəzetinin redaktoru.
 

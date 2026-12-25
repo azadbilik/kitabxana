@@ -12,5 +12,6 @@ writingLangs:
   - AZ_ARABIC
 status: DRAFT
 bioEn: '**Ashiq Jamal** — Azerbaijani ashik.'
+bioRu: "**Ашуг Джамал** — азербайджанский ашуг."
 ---
 **Aşıq Camal** — Azərbaycan aşığı.

@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ahmet_Agaoglu.jpg/330px-Ahmet_Agaoglu.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Ahmet_Agaoglu.jpg'
 portraitCredit: 'Unknown author, 1939 · Public domain'
+bioEn: "**Ahmad bey Hasan bey oghlu Aghaoghlu**, or **Ahmad bey Aghayev**, or **Ahmet Akif Ağaoğlu**, was a public and political figure of Azerbaijan and Turkey, a thinker, publicist, educator, writer, Turkologist and the founder of liberal Kemalism.\n\nAfter studying in France he returned and in 1896 opened the first library and reading room in Shusha. In 1897 he came to Baku at the invitation of H. Z. Taghiyev and wrote articles for the newspaper *Kaspiy*. He also, together with A. Huseynzade, edited the newspaper *Hayat*, and was editor-in-chief of the newspapers *Irshad*, *Taraqqi*, *Progres*, *Tarjuman-i Haqiqat*, *Hakimiyyat-i Milliyya* and *Akhin*."
 ---
 **Əhməd bəy Həsən bəy oğlu Ağaoğlu** və ya **Əhməd bəy Ağayev** və ya **Əhməd Akif Ağaoğlu** — Azərbaycan və Türkiyə ictimai-siyasi xadimi, mütəfəkkir, publisist, pedaqoq, yazıçı, türkoloq və liberal Kamalizmin banisi.
 

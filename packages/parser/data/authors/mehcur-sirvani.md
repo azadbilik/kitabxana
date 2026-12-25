@@ -19,6 +19,7 @@ bioRu: >-
   назидательной и дидактической форме, воспевались верность и мужество. Сильное
   присутствие сказочно-эпических элементов свидетельствует о том, что на поэта
   оказал влияние фольклор.
+bioEn: "**Mahjur Shirvani** was an Azerbaijani poet.\n\nFiridun bey Kocharli published his tarjiband with the radif “Gal, vagtidir” in his work *Materials of Azerbaijani Literature*."
 ---
 **Məhcur Şirvani** — Azərbaycan şairi.
 

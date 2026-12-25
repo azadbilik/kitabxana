@@ -13,11 +13,15 @@ writingLangs:
 status: DRAFT
 bioEn: '**Ashiq Musa** (1795–1840. 1830–1912) — Azerbaijani ashik of the 19th century.'
 bioSources:
+  ru:
+    wiki: az
+    title: "Aşıq Musa"
   az:
     wiki: az
     title: Aşıq Musa
   en:
     wiki: az
     title: Aşıq Musa
+bioRu: "**Ашуг Муса** (1795–1840. 1830–1912) — азербайджанский ашуг XIX века."
 ---
 **Aşıq Musa** (1795–1840. 1830–1912) — XIX əsr Azərbaycan aşığı.

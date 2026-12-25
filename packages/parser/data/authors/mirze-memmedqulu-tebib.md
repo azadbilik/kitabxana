@@ -10,6 +10,9 @@ writingLangs:
   - FA
 wikidataId: Q12842094
 status: DRAFT
+nameRu: "Мирза Мамедгулу Табиб"
+bioRu: "**Мирза Мамедгулу-бек Молла Гасан-бек оглы Гаибов** — поэт, врач.\n\nУ Мирзы Мамедгулу-бека были сыновья по имени Масум-бек и Джавад-бек."
+bioEn: "**Mirza Mammadgulu bey Molla Hasan bey oghlu Gayibov** was a poet and physician.\n\nMirza Mammadgulu bey had sons named Masum bey and Javad bey."
 ---
 **Mirzə Məmmədqulu bəy Molla Həsən bəy oğlu Qayıbov** — şair, həkim.
 

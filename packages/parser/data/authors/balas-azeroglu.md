@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Poet_from_azerbaijan.jpg/330px-Poet_from_azerbaijan.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Poet_from_azerbaijan.jpg'
 portraitCredit: 'Logoritma5, 2014 · CC BY-SA 3.0'
+bioEn: "**Balash Azeroghlu**, or **Balash Abizade**, was an Azerbaijani poet, playwright, literary scholar and translator, People's Poet of the Azerbaijan SSR and a participant in the 21 Azer movement.\n\nIn the period of the Azerbaijan National Government he was a deputy of the Azerbaijan National Assembly, editor of the newspaper *Jovdat*, deputy chairman of the Azerbaijan State Committee for Radio Broadcasting and a member of the board of the “Society of Writers and Poets”. After the fall of the Azerbaijan National Government he moved to Baku."
 ---
 **Balaş Azəroğlu** və ya **Balaş Abızadə** — Azərbaycan şairi, dramaturq, ədəbiyyatşünas və tərcüməçi. Azərbaycan SSR xalq şairi və 21 Azər hərəkatının iştirakçısı.
 

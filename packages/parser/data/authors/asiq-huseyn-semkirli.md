@@ -22,12 +22,16 @@ bioEn: >-
   taxes unjustly collected from villagers and the poor under tsarist rule.
   However, the words of this poem have not survived to the present day.
 bioSources:
+  ru:
+    wiki: az
+    title: "Aşıq Hüseyn Şəmkirli"
   az:
     wiki: az
     title: Aşıq Hüseyn Şəmkirli
   en:
     wiki: az
     title: Aşıq Hüseyn Şəmkirli
+bioRu: "**Ашуг Гусейн Шамкирли** — ашуг, поэт.\n\nАшуг Гусейн известен тем, что шёл против мулл, а также стихотворением «Динме вер» и сказкой «Рейхан». Его стихи о муллах и сказку «Рейхан» Вели Хулуфлу записал из уст армянского ашуга Авака из Чардахлы и распространил как образец фольклора. Стихотворение «Динме вер» было произведением, критиковавшим налоги, несправедливо собиравшиеся с крестьян и бедняков в период царской власти. Однако слова этого стихотворения не дошли до наших дней."
 ---
 **Aşıq Hüseyn Şəmkirli** — aşıq, şair.
 

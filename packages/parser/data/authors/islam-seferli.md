@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stamps_of_Azerbaijan%2C_2013-1085.jpg/330px-Stamps_of_Azerbaijan%2C_2013-1085.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2013-1085.jpg'
 portraitCredit: 'Post of Azerbaijan/Azermarka, 2013 · Public domain'
+bioEn: "**Safarli Islam Ahmad oghlu** was a poet and playwright, a translator and Honoured Art Worker of the Azerbaijan SSR (1973).\n\nIslam Safarli also achieved great success as a playwright. *The Eye Doctor*, *A Mother's Heart*, *The Crossroads*, *Good and Evil*, *The Legend of Dadagunash* and others were staged at various times in different regions and won the favour of audiences."
 ---
 **Səfərli İslam Əhməd oğlu** — şair-dramaturq, tərcüməçi, Azərbaycan SSR əməkdar incəsənət xadimi (1973).
 

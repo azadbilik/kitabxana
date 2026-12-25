@@ -16,6 +16,7 @@ bioRu: >-
   губерния, Российская империя — 1894, Шуша, Шушинский уезд, Елизаветпольская
   губерния, Российская империя) — азербайджанский поэт и каллиграф XIX века,
   член литературного общества *«Меджлиси-фарамушан»*.
+bioEn: "**Mirza Ismail Mashadi Gasim oghlu Hajili-Javanshir** was a poet, calligrapher and member of the *Majlis-i Faramushan* literary society that was active in Shusha.\n\nMirza Ismail Mahzun died in 1894. He had a son named Alasgar."
 ---
 **Mirzə İsmayıl Məşədi Qasım oğlu Hacılı-Cavanşir** — şair, xəttat, Şuşada fəaliyyət göstərən Məclisi-Fəramuşan ədəbi cəmiyyətinin üzvü.
 

@@ -25,6 +25,7 @@ bioRu: >-
   поскольку это мешает его образованию, он вскоре уходит. Каждый день после
   школы Агададаш, занятый другой работой, не терял время. Проводя свободное
   время за чтением, глубже изучал классиков Востока.
+bioEn: "**Aghadadash Muniri** was an Azerbaijani poet, a representative of the Majmaush-shuara literary circle.\n\nSome of the writings of the poet, who took the pen name “Muniri” from the word “Munir” (an Arabic word meaning “light”), were published in the press before and after the revolution (*Dirilik*, 1916; the book *Turkcha gazallar*, 1917; *Adabi parchalar*, 1926, and others)."
 ---
 **Ağadadaş Müniri** — azərbaycanlı şair, "Məcməüş-şüəra" ədəbi məclisinin nümayəndəsi.
 

@@ -29,12 +29,16 @@ bioEn: >-
   his rivals. It has been surmised Falaki died soon after his release as a
   result of the stress he had endured there.
 bioSources:
+  ru:
+    wiki: az
+    title: "Fələki Şirvani"
   az:
     wiki: az
     title: Fələki Şirvani
   en:
     wiki: en
     title: Falaki Shirvani
+bioRu: "С идейно-философскими исканиями поэзии Фелеки Ширвани, имеющей большое значение и как исторический источник благодаря отражению в ней ряда исторических фактов и событий своего времени, переплетаются порождённые общественно-историческими событиями мотивы жалобы на гнёт и мучения эпохи и протеста против несправедливости. Это особенно заметно в стихах, входящих в его цикл «Хабсийе» и написанных под этим названием.\n\nНикто не помощник мне в моей беде,\nЧто делать, судьба мне не подруга.\nУбили меня терпение и ожидание,\nЧто же мне делать, как не ждать?"
 ---
 Dövrünün bir sıra tarixi fakt və hadisələrini özündə əks etdirməsi ilə həm də tarixi mənbə kimi böyük əhəmiyyətə malik olan Fələki Şirvaninin poeziyasının ideya-fəlsəfi axtarışlarına ictimai-tarixi hadisələrdən doğan dövranın cövr-cəfasından şikayət və haqsızlıqlara qarşı etiraz motivləri də qarışır. Bu hal onun "Həbsiyyə" silsiləsinə daxil olan və həmin ad altında yazdığı şeirlərdə daha qabarıq nəzərə çarpır.
 

@@ -17,6 +17,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:M%C9%99din%C9%99_G%C3%BClg%C3%BCn_g%C9%99nclik_ill%C9%99rind%C9%99.jpg
 portraitCredit: 'Unknown author, 1940s · Public domain'
+bioEn: "**Madina Gulgun**, or **Madina Alakbarzade**, was an Azerbaijani poet, a member of the USSR Writers' Union and Honoured Art Worker of the Azerbaijan SSR.\n\nShe was a member of the “Anti-Fascist” organisation and of the Azerbaijani Democratic Party. She took part in the “21 Azar” movement. Her first poems were published in the newspapers *“Khavar-e Now”, “Vatan Yolunda” and “Azerbaijan”*. In the period of the Azerbaijan National Government she was a special correspondent in the editorial office of the newspaper *Azerbaijan* and an actress at the Tabriz Drama Theatre."
 ---
 **Mədinə Gülgün** və ya **Mədinə Ələkbərzadə** — Azərbaycan şairəsi, SSRİ Yazıçılar İttifaqının üzvü, Azərbaycan SSR əməkdar incəsənət xadimi.
 

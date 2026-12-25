@@ -21,12 +21,16 @@ bioEn: >-
   he was dismissed from a post in the royal library in 1596, and he spent his
   final years focused on his own writing before his death in Isfahan in 1610.
 bioSources:
+  ru:
+    wiki: az
+    title: "Sadıq bəy Əfşar"
   az:
     wiki: az
     title: Sadıq bəy Əfşar
   en:
     wiki: en
     title: Sadiqi Beg
+bioRu: "**Садык-бек Садыки** — военачальник, составитель тезкире, поэт, художник-миниатюрист.\n\nСадиг-бек Садиги, живший и творивший во второй половине XVI — начале XVII века, принадлежит к тюрко-огузскому племени худабандалу, которое, когда к власти пришёл Шах Исмаил I, по собственной воле прибыло из Шама, чтобы присоединиться к нему. В начале своего куллията Садиг-бек сообщил сведения о своём племени худабандалу."
 ---
 **Sadıq bəy Sadiqi** — sərkərdə, təzkirəçi, şair, miniatür rəssam.
 

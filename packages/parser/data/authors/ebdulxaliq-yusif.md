@@ -17,6 +17,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:Yusif_Mirz%C9%99_%C6%8Fbd%C3%BClxal%C4%B1q_Yaqub_o%C4%9Flu_(1921).jpg
 portraitCredit: 'Unknown author, 1921 · CC BY-SA 4.0'
+bioEn: "**Abdulkhalig Yusifi**, **Mirza Abdulkhalig Yusif**, was an Azerbaijani poet, one of the active members of the Majmaush-shuara literary circle in Baku.\n\nA small divan of his has survived, consisting of love ghazals written under the influence of Fuzuli and other masters."
 ---
 **Əbdülxalıq Yusifi**, **Mirzə Əbdülxalıq Yusif** — Azərbaycan şairi. Bakıda "Məcməüş-şüəra" məclisinin fəal üzvlərindən biri.
 

@@ -24,6 +24,7 @@ bioRu: >-
   саванны Судана, тропические леса Индии, острова Индийского океана, он пересёк
   горные хребты Гиндукуш, Загрос, Сулеймановы горы, Памир и другие области Азии
   и Африки.
+bioEn: "**Haji Zayn al-Abidin ibn Akhund Iskandar Shirvani**, **Mast Ali Shah**, — Azerbaijani traveller, geographer, historian, ethnographer, philosopher and poet, was in the 19th century a pir of the Ni'matullahi order. His real name is Haji Zayn al-Abidin ibn Akhund Iskandar Shirvani\n\nIn his work Shirvani does not divide his travels into parts. N. Karamov, however, distinguishes three main journeys of his. The route of his first journey is shown as follows: Baghdad, Iraq-i Ajam, Gilan, Shirvan, Mughan, Talysh, South Azerbaijan, Khorasan, Herat, Zabul, Punjab, the Indian islands, the Deccan, Bengal, Gujarat; from the islands in the Indian Ocean the traveller, passing through Sind and Multan, reached Kashmir and Muzaffarabad by mountain roads, then went by the Kabul road to Tataristan, from there to Turan and by the Badakhshan mountains to Khorasan, and finally came by the \"Iran road\" to Fars."
 ---
 **Hacı Zeynalabdin ibn Axund İskəndər Şirvani**, **Məst Əli Şah**, — azərbaycanlı səyyah, coğrafiyaçı, tarixçi, etnoqraf, filosof və şair, XIX-cu ərsdə Nemətullahi təriqətinin piri idi. Əsl adı isə Hacı Zeynalabdin ibn Axund İskəndər Şirvani-dir
 

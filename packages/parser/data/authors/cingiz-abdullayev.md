@@ -16,6 +16,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:V_Bak%C4%B1_Beyn%C9%99lxalq_Kitab_S%C9%99rgi-Yarmarkas%C4%B1_15.jpg
 portraitCredit: 'Tərxan Paşazadə, 2017 · CC BY-SA 4.0'
+bioEn: "**Chingiz Akif oghlu Abdullayev** is an Azerbaijani writer of detective fiction, prose writer and publicist, People's Writer of the Republic of Azerbaijan (2005), first secretary (deputy) of the Writers' Union of the Azerbaijan SSR from 1989 and of the Azerbaijan Writers' Union from 1991, and Doctor of Law (1991).\n\nOn 13 April 2024 he was placed in intensive care."
 ---
 **Çingiz Akif oğlu Abdullayev** — Azərbaycan detektiv yazıçısı, nasir, publisist, Azərbaycan Respublikasının xalq yazıçısı (2005), 1989-cu ildən Azərbaycan SSR Yazıçılar İttifaqının, 1991-ci ildən isə Azərbaycan Yazıçılar Birliyinin birinci katibi (müavini), hüquq elmləri doktoru (1991).
 

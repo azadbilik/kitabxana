@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mehdikulikhan.jpg/330px-Mehdikulikhan.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Mehdikulikhan.jpg'
 portraitCredit: Unknown author · Public domain
+bioEn: "**Mehdigulu khan Vafa, or Mehdigulu khan Usmiyev**, was an Azerbaijani military figure and poet.\n\nHe was a lieutenant colonel of the Tsarist army and wrote poetry under the pen name “Vafa”."
 ---
 **Mehdiqulu xan Vəfa və ya Mehdiqulu xan Usmiyev** — Azərbaycan hərbi xadimi və şairi.
 

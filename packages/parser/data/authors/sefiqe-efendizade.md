@@ -33,12 +33,6 @@ bioRu: >-
 portraitUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Shafiga_Afandizade.jpg'
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Shafiga_Afandizade.jpg'
 portraitCredit: 'Unknown author, 1919 · Public domain'
+bioEn: "**Shafiga Afandizade** (full name: *Shafiga Mahammadamin gizi Afandizade*) — one of Azerbaijan's first women of the enlightenment, teacher, publicist, writer."
 ---
 **Şəfiqə Əfəndizadə** (tam adı: *Şəfiqə Məhəmmədəmin qızı Əfəndizadə*) — Azərbaycanın ilk maarifpərvər qadınlarından biri, pedaqoq, publisist, yazıçı.
-
-**Şəkil qalereyası**
-Fayl:Участницы I Всероссийского съезда мусульманских женщин. 29 апреля 1917 г.jpg|Ümumrusiya Müsəlman Qadınları Qurultayı iştirakçıları arasında, Kazan, 29 aprel 1917-ci il
-Fayl:Editorial staff of the newspaper "Azerbaijan" (1919).jpg|"Azərbaycan" qəzetinin redaksiya heyətində. Soldan əyləşən 3-cü Şəfiqə Əfəndizadə. Bakı, 1919-cu il
-Fayl:Azərbaycan parlamentinin işçiləri.jpg|AXC Parlamentinin işçiləri arasında. Soldan orta cərgədə 3-cü Şəfiqə Əfəndizadə. Bakı, 1919-cu il
-Fayl:Redaction of the magazine Woman of the East.png|"Şərq qadını" jurnalının (№ 10 (12), 1924) redaksiya heyətində. Soldan əyləşən 3-cü Şəfiqə Əfəndizadə. Bakı, 1923-cü il
-Fayl:Hüseynzadə Əli b., Köprülüzadə M.F. Bakıda müəllim və tələbələrlə 1926.jpg|Birinci Türkoloji Qurultayı zamanı Bakıya gəlmiş Əli bəy Hüseynzadə və Fuad Köprülü ilə. Soldan əyləşən 2-ci Şəfiqə Əfəndizadə. Bakı, 1926-cı il

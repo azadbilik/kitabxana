@@ -18,6 +18,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:Abd_al-Qadir_al-Maraghi_at_the_court_of_Khalil_Sultan_(1405-1406).jpg
 portraitCredit: '1409-1447 artist, 1409 · Public domain'
+bioEn: "**Abd al-Qadir al-Maraghi**, or **Abd al-Qadir Maraghi**, was a great scholar of the Azerbaijani Turks. Although al-Maraghi's mother tongue was Azerbaijani, he wrote fewer works in this language and wrote more in Persian. The presentation of Abd al-Qadir al-Maraghi as the founder of Ottoman Turkish music takes its origin from the oral traditions of the Ottoman musicians of the period. Mahmud Maraghi, a descendant of his, was a musician at the court of Sultan Suleiman the Lawgiver.\n\nAbd al-Qadir ibn Ghaybi al-Hafiz al-Maraghi was born in the middle of the 14th century in the city of Maragha, considered one of the famous centres of science and culture of Azerbaijan."
 ---
 **Əbdülqadir Marağayi** və ya **Əbdülqadir Maraği** — Azərbaycan türklərindən olan böyük alim. Marağayinin ana dilinin Azərbaycan dili olmasına baxmayaraq, bu dildə daha az əsər yazmış, daha çox farsca yazmışdır. Əbdülqadir Marağayinin Osmanlı türk musiqinin qurucusu kimi verilməsi mənşəyini dövrün Osmanlı musiqiçilərinin şifahi ənənələrindən götürür. Onun nəslindən gələn Mahmud Marağayi Sultan Süleyman Qanuni sarayında musiqiçi olmuşdur.
 

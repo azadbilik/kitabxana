@@ -11,6 +11,8 @@ writingLangs:
   - AZ_ARABIC
 wikidataId: Q8009762
 status: DRAFT
+bioRu: "**Мирза Гасан-бек Алы юзбаши оглы Карабаги** — поэт.\n\nМирза Гасан-бек Алы юзбаши оглы родился в 1841 году в городе Шуша. Начальное образование получил у отца. Затем продолжил образование в медресе. Поскольку был грамотным, носил звание мирзы. Занимался торговлей. Он скончался в 1904 году."
+bioEn: "**Mirza Hasan bey Ali yuzbashi oghlu Garabaghi** was a poet.\n\nMirza Hasan bey Ali yuzbashi oghlu was born in the town of Shusha in 1841. He received his primary education from his father. Then he continued his education at a madrasa. Because he was literate, he bore the title of mirza. He was engaged in trade. He died in 1904."
 ---
 **Mirzə Həsən bəy Alı yüzbaşı oğlu Qarabaği** — şair.
 

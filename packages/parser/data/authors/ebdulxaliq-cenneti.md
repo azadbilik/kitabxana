@@ -14,6 +14,9 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:C%C9%99nn%C9%99ti_Mirz%C9%99_%C6%8Fbd%C3%BClxaliq_%C6%8Fbd%C3%BClqafar_o%C4%9Flu.jpg
 portraitCredit: Unknown author · CC BY-SA 4.0
+nameRu: "Абдулхалыг Дженнети"
+bioRu: "**Абдулхалыг Гафарзаде, или Абдулхалыг Дженнети** (1855–1931) — азербайджанский поэт, просветитель, один из тех, кто создал мост между классической поэзией и реалистическим и романтическим течениями и выдвинул идею поэтического туранизма.\n\nБыл одним из деятельных членов действовавшего в Баку литературного меджлиса «Меджмауш-шуара» и одновременно одним из азербайджанцев-просветителей, объединявшихся вокруг журнала «Фиюзат». Писал стихи и газели в классическом стиле на азербайджанском и персидском языках. Он является также автором поэм «Девичья башня», «Меч и перо»."
+bioEn: "**Abdulkhalyg Gafarzade, or Abdulkhalyg Jannati** (1855–1931), was an Azerbaijani poet and enlightener, one of those who built a bridge between classical poetry and the realist and romantic currents and put forward the idea of poetic Turanism.\n\nHe was one of the active members of the Majmaush-shuara literary circle operating in Baku, and at the same time one of the enlightener Azerbaijanis who united around the magazine *Fuyuzat*. He wrote poems and ghazals in the classical style in Azerbaijani and Persian. He is also the author of the narrative poems *The Maiden Tower* and *The Sword and the Pen*."
 ---
 **Əbdülxalıq Qafarzadə və ya Əbdülxalıq Cənnəti** (1855–1931) — Azərbaycan şairi, maarifçi, klassik şeirlə realist və romantik cərəyanlar arasında körpü yaradan, poetik turançılıq ideyasını irəli sürən şəxslərdən biri.
 

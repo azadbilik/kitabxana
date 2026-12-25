@@ -9,6 +9,9 @@ writingLangs:
   - AZ_LATIN
 wikidataId: Q16416039
 status: DRAFT
+nameRu: "Эльдар Бахыш"
+bioRu: "**Агаев Эльдар Бахыш оглы (Эльдар Бахыш)** — поэт, член Союза писателей Азербайджана (1981).\n\n1. Пушкин А. С. Цветок, Желание, К Морфею (стихи). «Баку», 1987, 6 февраля, с. 4.\n1. Рождественский Р. Зал ожидания (стихи). «Азербайджан гянджляри», 1972, 14 сентября, с. 3.\n1. Шукшин В. До третьих петухов (повесть). «Азербайджан», 1979, № 9, с. 55–98."
+bioEn: "**Agayev Eldar Bakhish oghlu (Eldar Bakhish)** was a poet, a member of the Azerbaijan Writers' Union (1981).\n\n1. Pushkin A. S. *The Flower*, *The Wish*, *To Morpheus* (poems). *Baki*, 1987, 6 February, p. 4.\n1. Rozhdestvensky R. *The Waiting Room* (poems). *Azerbaijan Ganjlari*, 1972, 14 September, p. 3.\n1. Shukshin V. *Before the Cock Crows Thrice* (novella). *Azerbaijan*, 1979, No. 9, pp. 55–98."
 ---
 **Ağayev Eldar Baxış oğlu (Eldar Baxış)** — şair, Azərbaycan Yazıçılar Birliyinin üzvü (1981).
 

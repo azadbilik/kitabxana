@@ -17,6 +17,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:A%C5%9F%C4%B1q_H%C3%BCseyn_Cavan_-_(1).jpg
 portraitCredit: Unknown author · Public domain
+bioEn: "**Ashig Huseyn Javan**, or **Huseyn Aliyev**, was a poet and ashiq, a participant in the 21 Azer movement. He was a member of the Azerbaijan Democratic Party and of the Azerbaijan Writers' Union and Honoured Culture Worker of Azerbaijan (1967).\n\nIn 1946 he was awarded the “21 Azer” medal by the Azerbaijan National Government for taking part in the national-democratic movement, and for his work in the field of the arts he was awarded the Order of the “Badge of Honour” by the USSR."
 ---
 **Aşıq Hüseyn Cavan** və ya **Hüseyn Əliyev** — şair, aşıq, 21 Azər hərəkatının iştirakçısı. Azərbaycan Demokrat Partiyasının, Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycanın əməkdar mədəniyyət işçisi (1967).
 

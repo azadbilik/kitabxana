@@ -16,7 +16,6 @@ bioRu: >-
   губерния, Российская империя — 1910, Баку, Бакинская губерния, Российская
   империя) — азербайджанский поэт XIX века, член литературного общества
   *«Бейтус-сафа»*.
+bioEn: "**Aghababa Mashadi Abdulla oghlu Zuhuri** (born 6 January 1849; Shamakhi, Shamakhi uezd, Baku Governorate, Russian Empire – died 1910; Baku, Baku Governorate, Russian Empire) was an Azerbaijani poet of the 19th century and a member of Beytus-safa, a well-known literary society of the period."
 ---
 **Ağababa Məşədi Abdulla oğlu Zühuri** (d. 6 yanvar 1849; Şamaxı, Şamaxı uyezdi, Bakı quberniyası, Rus imperiyası - ö. 1910; Bakı, Bakı quberniyası, Rus imperiyası) — XIX əsrdə yaşamış Azərbaycan şairi, dönəmin məşhur ədəbi cəmiyyəti olan Beytüs-səfanın üzvü.
-
-Firudin bəy Köçərli onun barədə bunları yazmışdır:

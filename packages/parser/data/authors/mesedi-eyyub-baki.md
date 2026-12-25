@@ -22,6 +22,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:M%C9%99%C5%9F%C9%99di_%C6%8Fyyub_Baki_(1866%E2%80%931909).jpg
 portraitCredit: Unknown author · CC BY-SA 4.0
+bioEn: "**Sadigov Mashhadi Ayyub Haji Sadig oghlu (Mashhadi Ayyub Baki)** was an Azerbaijani poet.\n\nMashhadi Ayyub was married to Balish khanum Vazirova, daughter of Mehdi bey."
 ---
 **Sadıqov Məşədi Əyyub Hacı Sadıq oğlu (Məşədi Əyyub Baki)** — Azərbaycan şairi.
 

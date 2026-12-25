@@ -19,6 +19,7 @@ bioRu: >-
 
   Вагиф Баятлы Одер родился 1 октября 1948 года в селе Бёюк-Марджанлы,
   Джебраильский район, Азербайджанская ССР.
+bioEn: "**Jabrayilov Vagif Isib oghlu** (Vagif Bayatly Oder) — poet, translator, member of the Azerbaijan Writers' Union (1981), Honoured Art Worker of the Republic of Azerbaijan (2019).\n\n1. *Under a Lonely Star*. Baku: Yazichi, 1982, 55 pp.\n1. *All Loves Will Be Forgotten*. Baku: Yazichi, 1986, 110 pp.\n1. *To Love Until Death Is Too Little*. Baku: Yazichi, 1990, 126 pp.\n1. *The Funniest Dead Man*.\n1. *With a Perfectly Round Love*"
 ---
 **Cəbrayılov Vaqif İsib oğlu** (Vaqif Bayatlı Odər) — şair, tərcüməçi, Azərbaycan Yazıçılar Birliyinin üzvü (1981), Azərbaycan Respublikasının Əməkdar incəsənət xadimi (2019).
 

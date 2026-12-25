@@ -11,6 +11,9 @@ writingLangs:
   - FA
 wikidataId: Q12839747
 status: DRAFT
+nameRu: "Фатали-бек Хали"
+bioRu: "**Фатали-бек Хали Гянджеви** — поэт, брат Джавад-хана.\n\nФатали-бек Хали Гянджеви родился в городе Гяндже. Получил превосходное дворцовое образование. Писал стихи под псевдонимом Хали. Фатали-бек после смерти Джавад-хана боролся против войск царской России. Он умер в 1825 году в Тебризе."
+bioEn: "**Fatali bey Hali Ganjavi** was a poet and the brother of Javad Khan.\n\nFatali bey Hali Ganjavi was born in the city of Ganja. He had received an excellent palace education. He wrote poetry under the pen name Hali. After the death of Javad Khan, Fatali bey fought against the troops of Tsarist Russia. He died in Tabriz in 1825."
 ---
 **Fətəli bəy Hali-Gəncəvi** — şair, Cavad xanın qardaşı.
 

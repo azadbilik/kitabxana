@@ -16,6 +16,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:A%C4%9Fdam_Mu%C4%9Fam_M%C9%99rk%C9%99zinin_a%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1_40.jpg
 portraitCredit: 'Presidential Press and Information Office, 2025 · CC BY 4.0'
+bioEn: "**Agil Mahammad oghlu Abbas** is an Azerbaijani statesman, writer and journalist, a member of the Milli Majlis of the Republic of Azerbaijan of the 3rd, 4th, 5th, 6th and 7th convocations.\n\nAfter the Azad Vatan Party was founded, its chairman Akif Naghi invited the deputy Agil Abbas to join the party, but Agil Abbas stated that he did not wish to be represented in any party."
 ---
 **Aqil Məhəmməd oğlu Abbas** — azərbaycanlı dövlət xadimi, yazıçı, jurnalist, Azərbaycan Respublikasının Milli Məclisinin III, IV, V,VI və VII çağırış üzvü.
 

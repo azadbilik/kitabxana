@@ -18,6 +18,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:N%C9%99c%C9%99fqulu_b%C9%99y_%C5%9Eeyda_(V%C9%99liyev).png
 portraitCredit: Unknown author · Public domain
+bioEn: "**Najafgulu bey Sheyda** (full name: *Najafgulu bey Mirza Mahammadhasan bey oghlu Valiyev*) — Azerbaijani poet.\n\nNajafgulu bey married Imarat khanim. He had two daughters, Zuleykha khanim and Saltanat khanim, and two sons, Mahammadhasan bey and Javad bey."
 ---
 **Nəcəfqulu bəy Şeyda** (tam adı: *Nəcəfqulu bəy Mirzə Məhəmmədhəsən bəy oğlu Vəliyev*) — azərbaycanlı şair.
 

@@ -21,6 +21,7 @@ bioRu: >-
   Родилась 29 декабря 1921 года в городе Баку. После окончания школы № 25
   поступила в Театральный техникум, затем в двухлетний Педагогический Институт.
   В 1942—1944 годах работала учительницей в деревне Чапарлы Ахсуинского района.
+bioEn: "**Jafarzade Aziza Mammad gizi** was a writer, literary scholar, public figure, Doctor of Philological Sciences, professor and a member of the Azerbaijan Writers' Union from 1946.\n\nOn 4 September 2003, in the 82nd year of her life, Aziza Jafarzade passed into the presence of the Almighty after a long and serious illness, and in accordance with her will she was buried in the same graveyard as her parents, husband and brothers in the village of Taghili in the Hajigabul district."
 ---
 **Cəfərzadə Əzizə Məmməd qızı** — yazıçı, ədəbiyyatşünas, ictimai xadim, filologiya elmləri doktoru, professor, 1946-cı ildən Azərbaycan Yazıçılar Birliyinin üzvü.
 

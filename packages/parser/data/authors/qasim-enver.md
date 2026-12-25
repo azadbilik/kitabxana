@@ -23,13 +23,17 @@ bioEn: >-
   (honorific title) of Qasim-i Anvar (Persian: قاسم انوار; 1356 – 1433) was a
   Sufi mystic, poet, and a leading da'i (preacher) of the Safavid order.
 bioSources:
+  ru:
+    wiki: az
+    title: "Şah Qasım Ənvar"
   az:
     wiki: az
     title: Şah Qasım Ənvar
   en:
     wiki: en
     title: Qasim-i Anvar
+bioRu: "**Шах Касим Анвар** (1356-1434) — выдающийся поэт и суфийский философ.\n\nКасими Анвар был похоронен в селе, где скончался. Улугбек воздвиг над его могилой величественный мавзолей, и этот памятник стал местом паломничества деятелей науки, философии и литературы."
 ---
 **Şah Qasım Ənvar** (1356-1434) - görkəmli şair və sufi filosof.
 
-Qasimi Ənvar həmin kənddə vəfat etmiş və orada dəfn olunmuşdur.28 Uluqbəy onun qəbri üzərində əzəmətli türbə tikdirdi və bu abidə elm, fəlsəfə, ədəbiyyat xadimlərinin ziyarət obyektinə çevrildi.
+Qasimi Ənvar vəfat etdiyi kənddə dəfn olunmuşdur. Uluqbəy onun qəbri üzərində əzəmətli türbə tikdirdi və bu abidə elm, fəlsəfə, ədəbiyyat xadimlərinin ziyarət obyektinə çevrildi.

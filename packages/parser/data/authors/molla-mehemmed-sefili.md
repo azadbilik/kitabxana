@@ -25,12 +25,16 @@ bioEn: >-
   was also a scholar, and in 1937 he was exiled from his homeland together with
   the ashik.
 bioSources:
+  ru:
+    wiki: az
+    title: "Ahıskalı aşıq Səfili"
   az:
     wiki: az
     title: Ahıskalı aşıq Səfili
   en:
     wiki: az
     title: Ahıskalı aşıq Səfili
+bioRu: "**Ашуг Молла Мухаммед Сафили из Ахыски** — ашуг из турок Ахыски, писавший стихи под прозваниями «Молла», «Джиндар» и «Сафили».\n\nСемья ашуга Сафили принадлежала к знатному сословию Кобляна. Его отец Юсиф возлагал большие надежды на сына Мухаммеда, с юных лет писавшего стихи, и всерьёз интересовался его образованием. Его дядя Молла Максут был известным в крае учёным. Шурин ашуга Сафили Молла Шамшат тоже был учёным, и в 1937 году он вместе с ашугом был сослан с родины."
 ---
 **Axısqalı Aşıq Molla Məhəmməd Səfili** — şeirlərini "Molla", "Cindar" və "Səfili" ləqəbi ilə yazmış Axısqa türkü aşıq.
 

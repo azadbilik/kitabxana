@@ -17,6 +17,7 @@ portraitUrl: >-
 portraitSource: >-
   https://commons.wikimedia.org/wiki/File:M%C9%99h%C9%99mm%C9%99d_Ta%C4%9F%C4%B1_Sidqi.png
 portraitCredit: 'Unknown author, 1900 · Public domain'
+bioEn: "**Mammad Taghi Sidgi** (full name: *Safarov Mahammad Taghi Karbalayi Safar oghlu*) — Azerbaijani enlightener, teacher, poet, publicist, great thinker, schoolmaster, literary scholar, philosopher and geographer.\n\nMammad Taghi Sidgi's ideas of enlightenment, his literary work and his scholarly and pedagogical works are an important event of the enlightenment movement and of enlightenment-realist literature of the late 19th and early 20th centuries. His ideas and many-sided activity resonated not only across Azerbaijan but also in the Caucasus, Turkey and Iran, and had a serious influence on national development. Mammad Taghi Sidgi was an enlightened intellectual of broad outlook possessing universal scholarly knowledge."
 ---
 **Məhəmməd Tağı Sidqi** (tam adı: *Səfərov Məhəmməd Tağı Kərbəlayi Səfər oğlu*)  — Azərbaycan maarifçisi, pedaqoq, şair, publisist, böyük mütəfəkkir, müəllim, ədəbiyyatşünas, filosof və coğrafiyaşünas.
 

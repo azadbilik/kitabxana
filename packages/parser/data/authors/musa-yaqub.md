@@ -18,6 +18,7 @@ bioRu: >-
 
   Работал редактором газеты «Зяхмяткеш», которая издавалась в Исмаиллинском
   районе.
+bioEn: "**Yagubov Musavat Safimammad oghlu** (*Musa Yagub*) — Azerbaijani poet, member of the Azerbaijan Writers' Union (1970), deputy of the Milli Majlis (1995–2000), People's Poet of the Republic of Azerbaijan (2019).\n\nHe began his literary work in 1957 with the narrative poem *Two Hearts, Two Worlds*, published in the newspaper *Azerbaijan*. He took part in the days of Soviet literature in Moldova, the days of Azerbaijani literature in Ukraine and Uzbekistan, and other all-Union events. He was a member of the bureau of the Ismayilli District Committee of the Communist Party of Azerbaijan and chairman of the standing commission on trade and consumer services of the district Soviet of People's Deputies (1979–?). He was elected a deputy of the Ismayilli District Soviet of People's Deputies. He was awarded the prize named after M. F. Akhundov. Musa Yagub suffered from Parkinson's disease."
 ---
 **Yaqubov Müsavat Səfiməmməd oğlu** (*Musa Yaqub*) — Azərbaycan şairi, Azərbaycan Yazıçılar Birliyinin üzvü (1970), Milli Məclisin deputatı (1995–2000), Azərbaycan Respublikasının Xalq şairi (2019).
 

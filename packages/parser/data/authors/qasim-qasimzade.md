@@ -16,6 +16,7 @@ portraitUrl: >-
   https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Qas%C4%B1m_Qas%C4%B1mzad%C9%99.jpg/330px-Qas%C4%B1m_Qas%C4%B1mzad%C9%99.jpg
 portraitSource: 'https://commons.wikimedia.org/wiki/File:Qas%C4%B1m_Qas%C4%B1mzad%C9%99.jpg'
 portraitCredit: 'Unknown author, 1940s · Public domain'
+bioEn: "**Gasym Khansuvar oghlu Gasymzade** — poet, critic, literary scholar, translator, member of the Union of Writers of Azerbaijan from 1950, laureate of the State Prize of the Azerbaijan SSR (1984), Doctor of Philological Sciences (1985), corresponding member of the Azerbaijan National Academy of Creativity (1991).\n\nAfter graduating from the Shaki Pedagogical Technical School, he worked as a secondary-school teacher in Kalbajar and as a methodologist at the Yevlakh district department of public education."
 ---
 **Qasım Xansuvar oğlu Qasımzadə** — şair, tənqidçi, ədəbiyyatşünas, tərcüməçi, 1950-ci ildən Azərbaycan Yazıçılar İttifaqının üzvü, Azərbaycan SSR Dövlət mükafatı laureatı (1984), filologiya elmləri doktoru (1985), Azərbaycan Milli Yaradıcılıq Akademiyasının müxbir üzvü (1991).
 

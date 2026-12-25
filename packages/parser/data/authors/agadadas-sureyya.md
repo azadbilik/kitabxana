@@ -16,6 +16,7 @@ bioRu: >-
   Российская империя — 1900, Баку, Бакинский уезд, Бакинская губерния,
   Российская империя) — азербайджанский поэт XIX века, член литературного
   общества *«Маджмауш-шуара»*.
+bioEn: "**Aghadadash Sureyya** was an Azerbaijani poet of the 19th century.\n\nAll the documents of the circle and the poems that the poets read and discussed are said to have been kept in his house. They were later lost."
 ---
 **Ağadadaş Sürəyya** — XIX əsr Azərbaycan şairi.
 
