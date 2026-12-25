@@ -4,6 +4,8 @@ nameAz: "Mirrəhim Əliəsgərli"
 nameRu: "Миррагим Алиасгарли"
 nameEn: "Mirrahim Aliasgarli"
 bornYear: 1918
+diedYear: 1945
+diedYearApprox: true
 type: POET
 period: "XX əsr"
 writingLangs:

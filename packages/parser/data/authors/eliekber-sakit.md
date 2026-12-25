@@ -3,6 +3,8 @@ slug: eliekber-sakit
 nameAz: "Əliəkbər Sakit"
 nameRu: "Алиакбар Сакит"
 nameEn: "Aliakbar Sakit"
+diedYear: 1945
+diedYearApprox: true
 type: POET
 period: "XX əsr"
 writingLangs:

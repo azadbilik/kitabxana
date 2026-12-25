@@ -4,6 +4,8 @@ nameAz: "Əminağa Arif"
 nameRu: "Аминага Ариф"
 nameEn: "Aminagha Arif"
 bornYear: 1920
+diedYear: 1945
+diedYearApprox: true
 type: POET
 period: "XX əsr"
 writingLangs:

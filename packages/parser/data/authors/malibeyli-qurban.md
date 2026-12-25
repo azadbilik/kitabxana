@@ -4,6 +4,7 @@ nameAz: Mələkballı Qurban
 nameRu: Курбан из Мелекбаллы
 nameEn: Qurban of Malakballi
 wikidataId: Q12842684
+diedYear: 1865
 type: POET
 writingLangs:
   - AZ_ARABIC

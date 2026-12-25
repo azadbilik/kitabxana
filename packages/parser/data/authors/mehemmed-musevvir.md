@@ -3,6 +3,7 @@ slug: mehemmed-musevvir
 nameAz: "Məhəmməd Müsəvvir"
 nameRu: "Магаммад Мусаввир"
 nameEn: "Mahammad Musavvir"
+diedYear: 1901
 type: POET
 period: "XIX–XX əsr"
 writingLangs:

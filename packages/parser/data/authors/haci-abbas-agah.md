@@ -3,6 +3,7 @@ slug: haci-abbas-agah
 nameAz: Hacı Abbas Agah
 nameRu: Гаджи Аббас Агах
 nameEn: Haji Abbas Agah
+diedYear: 1892
 type: POET
 period: XIX əsr
 writingLangs:

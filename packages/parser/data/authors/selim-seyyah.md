@@ -4,6 +4,7 @@ nameAz: "Səlim Səyyah"
 nameRu: "Салим Сайяг"
 nameEn: "Salim Sayyah"
 bornYear: 1869
+diedYear: 1943
 type: POET
 period: "XIX əsr"
 writingLangs:

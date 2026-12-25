@@ -6,6 +6,8 @@ nameRu: Молла Мухаммед Сафили
 nameEn: Molla Mohammad Safili
 bornYear: 1870
 bornYearApprox: true
+diedYear: 1939
+diedYearApprox: true
 type: POET
 period: XIX-XX əsr
 writingLangs:
