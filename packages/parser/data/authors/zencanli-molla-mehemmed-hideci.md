@@ -3,7 +3,10 @@ slug: zencanli-molla-mehemmed-hideci
 nameAz: Zəncanlı Molla Məhəmməd Hidəci
 nameRu: Молла Мухаммед Хиджи из Зенджана
 nameEn: Molla Mohammad Hidaji of Zanjan
-diedBefore: 1956
+bornYear: 1853
+bornYearApprox: true
+diedYear: 1928
+diedYearApprox: true
 type: POET
 writingLangs:
   - AZ_ARABIC

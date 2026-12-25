@@ -3,7 +3,8 @@ slug: ilisulu-molla-cume
 nameAz: İlisulu Molla Cümə
 nameRu: Молла Джума из Илису
 nameEn: Molla Cuma of Ilisu
-diedBefore: 1956
+bornYear: 1859
+diedYear: 1920
 type: POET
 writingLangs:
   - AZ_ARABIC
