@@ -313,6 +313,9 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   besiri: { era: 'safavid', branch: 'poetry' },
   'xetib-tebrizi': { era: 'golden', branch: 'arabic' },
   'baba-kuhi': { era: 'golden', branch: 'persian' },
+  'musa-sehevat': { era: 'early', branch: 'arabic' },
+  'ismayil-ibn-yesar': { era: 'early', branch: 'arabic' },
+  'mehemmed-ibn-beis': { era: 'early', branch: 'arabic' },
   'terzi-efsar': { era: 'safavid', branch: 'poetry' },
   'gulhuseyn-huseynoglu': { era: 'thaw', branch: 'prose' },
   'eleviyye-babayeva': { era: 'soviet', branch: 'prose' },
@@ -365,8 +368,6 @@ export interface Missing {
 /** Authors and texts not on the site at all. Merged from an editorial pass over the standard histories. */
 export const MISSING: Missing[] = [
   // early
-  { name: 'Musa Şəhəvat', years: 'ö. ~790', era: 'early', branch: 'arabic' },
-  { name: 'İsmail ibn Yasar', years: 'ö. ~750', era: 'early', branch: 'arabic' },
   // golden
   { name: 'Zülfüqar Şirvani', years: '1191–1290', era: 'golden', branch: 'persian' },
   // sufi
@@ -385,7 +386,6 @@ export const MISSING: Missing[] = [
   { name: 'Seymur Baycan', years: 'd. 1977', era: 'independence', branch: 'prose' },
   { name: 'Aqşin Yeniseyli', years: '', era: 'independence', branch: 'poetry' },
   // Second pass (2026-11-18): each name checked on its own az.wikipedia page
-  { name: 'Məhəmməd ibn Bəis', years: 'IX əsr', era: 'early', branch: 'arabic', note: '«Mütəvəkkilə qəsidə»' },
   { name: 'Hüseyn Təbrizi', years: 'XI əsr', era: 'golden', branch: 'arabic' },
   { name: 'Məsud ibn Namdar', years: 'XI–XII əsr', era: 'golden', branch: 'persian' },
   { name: 'Fərrux Şirvani', years: '1125–1176', era: 'golden', branch: 'persian' },
