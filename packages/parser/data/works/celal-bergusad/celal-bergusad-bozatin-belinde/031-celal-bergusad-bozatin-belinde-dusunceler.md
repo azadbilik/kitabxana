@@ -41,10 +41,10 @@ Külək saralmış budaqları tərpətdikcə elə bil qızın başına saysızhe
 
 ¹ Burada kəşfiyyatçı mə'nasındadır.
 
-– Neçə olursa-olsun qaçıb qurtarmalıyıq. Gizləndiyimiz köhnə dəyirmandan Həkəri çayına bir çığır gedirdi. Çay daşdığından o taya keçmək olmazdı. Nəbi çaya gedən çığırı kəsməyi unutmuşdu.
+– Neçə olursa-olsun qaçıb qurtarmalıyıq. Gizləndiyimiz köhnə dəyirmandan Həkəri çayına bir cığır gedirdi. Çay daşdığından o taya keçmək olmazdı. Nəbi çaya gedən cığırı kəsməyi unutmuşdu.
 
 Qabağa düşüb dəstəni arxamca səslədim. Ayın işığında ot tayaları ağarışırdı. Biz qamışları xışıldada-xışıldada qayaya doğru qaçırdıq.
 
 Çayın böyründə ayaq saxladıq. Nəbigil az qalmışdı bizi tutsun. Adama tayadan bir bağ ot çəkib özümüzü Həkəri çayına atdıq... Ot bizi batmağa qoymurdu. Nəbigil sahildə dayanıb bizə tamaşa edirdi. Hamısı pərt olmuşdu. Uşaqlıq, uşaqlıq!.. O zaman sərçə kimi nadinc idik. Topalın bostanını bircə gecədə yolub viran eləmişdik. O, indi də oğrusunu axtarır...»
 
-Düşüncələr qızın həyəcanını bir balaca azaltsa da lakin onu tamamilə sakit edə bilməmişdi. Hava Həcərin qəlbi təki gah açılır, gah bulanırdı. Şimşək sanki qövsü-qüzehin ilkəyini doğrayıb Həcərin üstünə səpələyirdi. Muncuqlanan damcılar qızın gözü qabağında arğaclanırdı. O, xalça toxuyarkən belə arğaclara o qədər gözəl naxışlar vurmuşdu ki! Bu naxışlar arasında sanki o, Nəbini axtarırdı. Həcərin qara gözləri donmuş çeşməyə bənzəyirdi. Kirpikləri qovuşduqca elə bil buz sınır, çeşmə kilə-kilə yanağına axırdı. Bu qoşa çeşmələr hey dolub, boşalırdı.
+Düşüncələr qızın həyəcanını bir balaca azaltsa da lakin onu tamamilə sakit edə bilməmişdi. Hava Həcərin qəlbi təki gah açılır, gah bulanırdı. Şimşək sanki qövsü-qüzehin ilgəyini doğrayıb Həcərin üstünə səpələyirdi. Muncuqlanan damcılar qızın gözü qabağında arğaclanırdı. O, xalça toxuyarkən belə arğaclara o qədər gözəl naxışlar vurmuşdu ki! Bu naxışlar arasında sanki o, Nəbini axtarırdı. Həcərin qara gözləri donmuş çeşməyə bənzəyirdi. Kirpikləri qovuşduqca elə bil buz sınır, çeşmə gilə-gilə yanağına axırdı. Bu qoşa çeşmələr hey dolub, boşalırdı.

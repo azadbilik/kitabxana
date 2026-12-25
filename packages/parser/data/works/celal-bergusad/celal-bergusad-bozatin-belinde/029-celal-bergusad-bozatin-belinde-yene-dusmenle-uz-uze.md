@@ -57,12 +57,12 @@ status: DRAFT
 
 – Sus dedim, başından yekə danışma! Elə bu zaman həyətdən səs eşidildi. Gələn Qaçaq Nəbi idi. O, atını eyvanın dirəyinə bağlayıb qapını açdı:
 
-– Ax, yaramaz!.. Kərbəlayı Cəfər yaralı qaban təki bağırıb xəncəri Nəbiyə ox kimi atdı. Nəbi cəld başını yana əydi. Xənçər qapıya sancıldı.
+– Ax, yaramaz!.. Kərbəlayı Cəfər yaralı qaban təki bağırıb xəncəri Nəbiyə ox kimi atdı. Nəbi cəld başını yana əydi. Xəncər qapıya sancıldı.
 
 «Bu mənə əl qaldırıb?! Bu mənə keçəl deyib?!»—Ala Mahmud bəy əlində xəncər Nəbinin üstünə cumdu. Keçikmişdi, Aynalı onun kəlləsinə tuşlanmışdı.
 
 – At yerə!..
 
-– Oğul, sən allah, evə qan salma! Gözəl ləçəyini oğlunun qabağına atmasaydı, Nəbi onların ikisini də «o dünyaya» göndərərdi. Alo sevinçindənmi, yoxsa qorxudanmı bayılmışdı. Qaçaq Nəbi Kərbəlayı Cəfərlə Ala Mahmud bəyin boğazına kəndir keçirib onları keçilərin yanında bağladı.
+– Oğul, sən allah, evə qan salma! Gözəl ləçəyini oğlunun qabağına atmasaydı, Nəbi onların ikisini də «o dünyaya» göndərərdi. Alo sevincindənmi, yoxsa qorxudanmı bayılmışdı. Qaçaq Nəbi Kərbəlayı Cəfərlə Ala Mahmud bəyin boğazına kəndir keçirib onları keçilərin yanında bağladı.
 
 – Sizin yeriniz buradır, alçaqlar! Nəbi həmin gecə biyara aparılan kəndliləri dağıtdı. Kərbəlayı Cəfərin malikanəsinə od vurdu... Ay buludların arasından sıyrılıb çıxdıqca ətraf aydınlaşırdı. Qaçaq Nəbi Topdaşdan aşarkən geri qanrılıb həsrətlə doğma kəndlərinə baxdı. Həcərkilin həyətindən səs-küy gəlirdi. Evlərinin işığı sönmüşdü. Camaat yenə çığırışır, itlər ağız-ağıza verib ulaşır, qoyun-quzu mələşirdi. Arabir güllə atılırdı. Qaranlıqda Kərbəlayı Cəfərin ikimərtəbəli malikanəsi çırtaçırt alovlanırdı. Ev yandıqca Nəbinin odlanan qəlbinə sanki Çəmənyurdun sərin bulaqları axırdı. Bozat başını qaldırıb sahibinin köksünə söykəmişdi. Nəbi cilovu Qaroun dərəsinə döndərəndə əli atın gümüşü yalına toxundu: «Bu isti nədi?! Qan! Kaş güllə mənə dəyəydi!..»

@@ -73,7 +73,7 @@ Kərbəlayı Cəfər loxmasını udub yenə nökərbaşıya acıqlandı:
 
 – Onu yaxşı tanıyırsan?
 
-– Səndən artıq olmasın, lap yaxın dostumdur. Kecan payız mənə qonaq gəlmişdi. Möhkəm yeyib-içdik. Sonra dedi ki, çıxaq bir ova. Gəyəndə çoxlu ceyran olur. Özünün də Qaşqa bir atı var. Qızılquş ona çata bilmirdi. Bozat nədir onun yanında! Xülasə, beş çeyran vurdu... Səlim bəy subaydır, özü də nəsilli-nəcabətli yerdən qız axtarır. Deyir ki, koxa, bax, mən belə ovçuyam. Deyirlər kürd qızları atıb-tutan dəliqanlı oğlanları sevirlər. Mən də dedim ki, əşi, bizim Kür-dustan mahalında o qədər ceyran təki qızlar var ki! Hansını istəyirsən ovla. Dedi, Koxa, sən nə məzəli adamsan... Xülasə, Kərbəlayı, pristav Səlim bəy dost olmalı adamdır. Kərbəlayının gözləri işıldadı.
+– Səndən artıq olmasın, lap yaxın dostumdur. Keçən payız mənə qonaq gəlmişdi. Möhkəm yeyib-içdik. Sonra dedi ki, çıxaq bir ova. Gəyəndə çoxlu ceyran olur. Özünün də Qaşqa bir atı var. Qızılquş ona çata bilmirdi. Bozat nədir onun yanında! Xülasə, beş çeyran vurdu... Səlim bəy subaydır, özü də nəsilli-nəcabətli yerdən qız axtarır. Deyir ki, koxa, bax, mən belə ovçuyam. Deyirlər kürd qızları atıb-tutan dəliqanlı oğlanları sevirlər. Mən də dedim ki, əşi, bizim Kür-dustan mahalında o qədər ceyran təki qızlar var ki! Hansını istəyirsən ovla. Dedi, Koxa, sən nə məzəli adamsan... Xülasə, Kərbəlayı, pristav Səlim bəy dost olmalı adamdır. Kərbəlayının gözləri işıldadı.
 
 – Koxa, mən ölüm. Səlim bəyi bu günlərdə gətir bizə. Elçisi mən özüm olacağam.
 

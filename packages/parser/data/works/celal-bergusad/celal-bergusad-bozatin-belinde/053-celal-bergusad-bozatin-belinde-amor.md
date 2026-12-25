@@ -47,9 +47,9 @@ Qoca dərviş onların narazılığını hiss edib tez cənab Əlidən, həzrət
 
 Qoca dərviş səsinin gur yerinə salıb təbərzinini yenə başının üstünə qaldırdı: «Yahu!.. Ya Əli!.. Əli yolunda!» deyə-deyə hərəyə bir reyhan yarpağı payladı.
 
-Kimin cibində nə vardısa... Kimin gümanı nəyə kəlirdisə... Kimin səxavəti nəyə çatırdısa... Mis pullar dərvişin kəşkülündə cingildəyirdi. Dərviş getdikçə şirnikirdi, elə bil toruna qızıl balıq düşmüşdü. Təzə-təzə əfsanələr danışırdı. Hərdən əfsanənin şirin yerində dayanıb yenə camaata reyhan paylayırdı...
+Kimin cibində nə vardısa... Kimin gümanı nəyə gəlirdisə... Kimin səxavəti nəyə çatırdısa... Mis pullar dərvişin kəşkülündə cingildəyirdi. Dərviş getdikçə şirnikirdi, elə bil toruna qızıl balıq düşmüşdü. Təzə-təzə əfsanələr danışırdı. Hərdən əfsanənin şirin yerində dayanıb yenə camaata reyhan paylayırdı...
 
-Cavad xan atını düz dərvişlərin yanına sürdü. Xan oğluna yenə fikir verən olmadı. Dərviş müsəlmanların-rın başını elə qarışdırmışdı ki, onları «cənnət aləmindən» məngənə ilə də qoparmaq çətin idi. Cavad xan istədi dərvişlərə acıqlansın. Lakin axşamkı körüşün xatirinə o, heç kəsin nəş’əsini pozmaq istəmədi:
+Cavad xan atını düz dərvişlərin yanına sürdü. Xan oğluna yenə fikir verən olmadı. Dərviş müsəlmanların-rın başını elə qarışdırmışdı ki, onları «cənnət aləmindən» məngənə ilə də qoparmaq çətin idi. Cavad xan istədi dərvişlərə acıqlansın. Lakin axşamkı görüşün xatirinə o, heç kəsin nəş’əsini pozmaq istəmədi:
 
 «Müsəlmanın tənbəli dərviş, rusunku keşiş olar. Qoy nə qədər Əlidən deyir desin. Əlbət axşam rədd olub çıxıb gedərlər».
 
@@ -85,7 +85,7 @@ Xan oğlu köhləninin başını öz evlərinə tərəf döndərdi. Bu saat ona 
 
 – Ey gözündən şeytan, ürəyindən düz oğlan, əlini ver bura görüm...—Qarı Cavad xanın ətli, isti əlini qurumuş ovcuna aldı.—Cavan oğlan, sənin bu Qaradağ mahalında düşmənin çoxdur. Bir dəfə ölüb ölümdən qayıtmısan... İranın qızları sənin dərdindən dəli-divanə olublar. Sən isə heç kəsi bəyənmirsən... Tə’rifdən xan oğlunun çil sifəti xınaya döndü, dodaqları çəkişdi, yaraşıqlı bığlarının altından ağappaq, nizamlı dişləri göründü: «Bu nə bilici qarıdır, hamısını düz deyir!» Falçı sanki dilotu yemişdi. Bir az bundan əvvəl bir çeynəm saqqıza fala baxan qarı indi yağlı bir müştəri tapdığına sevinirdi:
 
-– Cavan oğlan, sənin meylin xallı bir mələkdədir. İşin düyünə düşə bilər. O mələk sənə naz satır. Bu qoca xalana bir nəzir ver, düyünü açsın. Xan oğlu əlini şəstlə kisəsinə saldı. Qarının çuxura düşmüş alıcı gözləri çivəyə döndü. Dişsiz ağzı eymə ağzı kimi özündən xəbərsiz açıldı. Cavad xan gülə-gülə qızıl onluğu qarının xirtdəyinə tulladı. Qarı az qaldı qızılı udsun. Tez qabar atmış qara, ətsiz barmaqlarını xirtdəyinə salıb, gözləri yaşarmış halda, onluq qızılı güclə çıxartdı. Pulu tumanın lifəsindən asdığı ağzı büzməli xrom kisəsinə atdı.
+– Cavan oğlan, sənin meylin xallı bir mələkdədir. İşin düyünə düşə bilər. O mələk sənə naz satır. Bu qoca xalana bir nəzir ver, düyünü açsın. Xan oğlu əlini şəstlə kisəsinə saldı. Qarının çuxura düşmüş alıcı gözləri civəyə döndü. Dişsiz ağzı eymə ağzı kimi özündən xəbərsiz açıldı. Cavad xan gülə-gülə qızıl onluğu qarının xirtdəyinə tulladı. Qarı az qaldı qızılı udsun. Tez qabar atmış qara, ətsiz barmaqlarını xirtdəyinə salıb, gözləri yaşarmış halda, onluq qızılı güclə çıxartdı. Pulu tumanın lifəsindən asdığı ağzı büzməli xrom kisəsinə atdı.
 
 – Cavan oğlan, sənin qara çuxan oyaqdı, allah səni ata-anana çox görməsin.—Qarı xan oğlunu doyunca tə’riflədi:—Sən çox əliaçıq oğlansan. Özünün də ürəyin bu əlimdəki güzgü kimi təmizdir. Hər şeyi hər yerdə danışma. Üzünə gülüb, çörəyini yeyənlər sənə quyu qazır. Kərimin canı haqqı, düz sözümdür.
 

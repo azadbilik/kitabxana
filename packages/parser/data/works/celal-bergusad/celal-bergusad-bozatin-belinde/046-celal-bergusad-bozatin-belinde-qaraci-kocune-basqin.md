@@ -71,7 +71,7 @@ Cütçü baba cüt əkər, Toxumunu yolda tökər...
 
 Onların qarıltısı qaraçıların şivəninə qarışdı. Səlim bəy qaraçı Kərimin qulağından yapışıb onu yuxarı qaldırdı:
 
-– Ə, lotu, bəs səni Zəngəzurdan qovmamışdılar?! Ağac köbələyi təki yenə hardan çıxdın?! Əgər silah tapsaq, səni boğazından asacağam! Sən qaraçı niyə olursan, quldurbaşısan! Kərim qızarmış qulağını Səlim bəyin əlindən güclə xilas etdi:
+– Ə, lotu, bəs səni Zəngəzurdan qovmamışdılar?! Ağac göbələyi təki yenə hardan çıxdın?! Əgər silah tapsaq, səni boğazından asacağam! Sən qaraçı niyə olursan, quldurbaşısan! Kərim qızarmış qulağını Səlim bəyin əlindən güclə xilas etdi:
 
 – Bəy, mən quldurbaşı deyiləm. Çalıb-oxuyuram, bir də ki, sənətimiz camaata xəlbir, şadara qayırıb satmaqdır; ələk, saçaq satmaqdır. Bundan başqa bizim özgə bir peşəmiz yoxdur.
 

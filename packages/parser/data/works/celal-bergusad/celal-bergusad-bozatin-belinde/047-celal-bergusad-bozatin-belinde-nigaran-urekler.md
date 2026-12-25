@@ -35,11 +35,11 @@ Araz qığıldandı. Gözəl məzəmmətli nəzərlə gəlininə baxıb başın�
 
 Həcər körpəni əmizdirməyə başladı.
 
-– Narahat olma, Gözəl xala, nəvən açıbmış. Gör səsini necə kəsdi!.. Axşam qanadlarını ətrafa gərir... Palıdın kölkəsi hiss olunmadan itir... Üfüqdə kənd uşaqları sanki çərşənbə tonqalı qalayır... Bu tonqal ağ buludların ətəyini qızardır. Cənub mehi Qarasu çayı boyu özü ilə xoş bir sərinlik gətirir. Ağacın qızılı yarpaqları əsir, çay sanki öz kövrək və incə nəğməsini körpənin nəfəsinə, kirpiyinə damcı-damcı axıdır. Çox keçmir ki, göylərin şamları yanır. Ay da çıxır. Həcər xanım palıda söykənib, tüfəngini silib parıldatmaqla vaxtı xırdalayır. Gözəl isə ayaqlarını soyunub dağ çayına salmışdır. Palıdın çayda daranan qarğıdalı saçaqlarına oxşar kökləri onun yalın ayaqlarına toxunur: «Gör bu tellər ayağımı necə oxşayır! Su da sərindir. Bir az toxtadım».
+– Narahat olma, Gözəl xala, nəvən açıbmış. Gör səsini necə kəsdi!.. Axşam qanadlarını ətrafa gərir... Palıdın kölgəsi hiss olunmadan itir... Üfüqdə kənd uşaqları sanki çərşənbə tonqalı qalayır... Bu tonqal ağ buludların ətəyini qızardır. Cənub mehi Qarasu çayı boyu özü ilə xoş bir sərinlik gətirir. Ağacın qızılı yarpaqları əsir, çay sanki öz kövrək və incə nəğməsini körpənin nəfəsinə, kirpiyinə damcı-damcı axıdır. Çox keçmir ki, göylərin şamları yanır. Ay da çıxır. Həcər xanım palıda söykənib, tüfəngini silib parıldatmaqla vaxtı xırdalayır. Gözəl isə ayaqlarını soyunub dağ çayına salmışdır. Palıdın çayda daranan qarğıdalı saçaqlarına oxşar kökləri onun yalın ayaqlarına toxunur: «Gör bu tellər ayağımı necə oxşayır! Su da sərindir. Bir az toxtadım».
 
 Su Gözəlin ayağına sarı bir qaratikan kolu axıdırdı. Kolun üstündə bir atlı qarışqa bir xallı kəpənəklə əlbəyaxa idi. Kəpənək zərif qanadlarını hara gəldi çırpır, canını amansız «ovçudan» xilas etmək istəyirdi.
 
-Gözəl əlini uzadıb kolu tutdu: «Bu yazığın günahı nədir? Nəbi bizim bu Araz boyda olanda Həmzəli gövşəninə başaq yığmağa gedirdim... Yolda bir ilan qurbağanı diri-diri bu cür yeyirdi. Heyif ki, qurbağanı xilas edə bilmədim. Yazığın fəryadı hərdən qulağıma gəlir... Bu qarışqaya ki gücüm çatar...»
+Gözəl əlini uzadıb kolu tutdu: «Bu yazığın günahı nədir? Nəbi bizim bu Araz boyda olanda Həmzəli kövşəninə başaq yığmağa gedirdim... Yolda bir ilan qurbağanı diri-diri bu cür yeyirdi. Heyif ki, qurbağanı xilas edə bilmədim. Yazığın fəryadı hərdən qulağıma gəlir... Bu qarışqaya ki gücüm çatar...»
 
 Gözəl heydən düşmüş kəpənəyi qarışqanın ağzından ehtiyatla aldı.
 

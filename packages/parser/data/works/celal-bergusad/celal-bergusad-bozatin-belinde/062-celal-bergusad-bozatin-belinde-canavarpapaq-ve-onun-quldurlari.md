@@ -49,7 +49,7 @@ Qara Nəbi qımıldandı. Nəş'əli monqol gözünü atlara zillədi:
 
 – Ay küçük, gələndə bir işarə eləməzlər?! Kərbəlayı Cəfər gəlib çıxmayıb ki?
 
-– Yox, hələ kəlməyib... Onlar birlikdə yola sarı endilər. Quldurbaşı hirslənmişdi:
+– Yox, hələ gəlməyib... Onlar birlikdə yola sarı endilər. Quldurbaşı hirslənmişdi:
 
 – Hansı cəhənnəmdə itib-batmısınız? Mən sizə at küdənəm?! Bilmirsiniz acam?! İki kartof yemişəm, onun üstündəyəm. De görüm tora bir şey sala bilmisiz, ya yox?
 
@@ -181,7 +181,7 @@ Atın tərkində iri bir xurcun vardı. Quldurbaşı oğlanın yaxasından yapı
 
 Qoca bir qarı gəlirdi. Belində ağır dağarcıq vardı. Əlindəki əsanın köməyilə özündən böyük yük götürən qarışqalar təki dirənə-dirənə addımlayırdı. Quldurbaşını yenə gülmək tutdu:
 
-– Pəh-pəh! Axtardığım yar idi, yetirdi pərvərdikar. Bu kaftar hardan gəlib çıxdı?! Lap əcinnəyə oxşayır. Gecə yuxuma girsə qorxaram.
+– Pəh-pəh! Axtardığım yar idi, yetirdi pərvərdigar. Bu kaftar hardan gəlib çıxdı?! Lap əcinnəyə oxşayır. Gecə yuxuma girsə qorxaram.
 
 Qarı heç bir şey eşitmirdi. Çilik qılçalarını zorla ata-ata sürünürdü. Ağ saçları süzülmüş cunadan pırtlaşıb çıxmışdı. Yeridikcə yamaqlı tumanı qıl-qılçalarına dolaşırdı. Qabarlı yalın ayaqlarını çox ehtiyatla atırdı. Tale onun səksən il bundan əvvəlki çiyələk yanaqlarını soldurmuş, totuq sifətini qıqırışdırmış, nurlu gözlərinin işığını almış, qulaqlarını batırmışdı. Qarı bu yollara bələd olduğundan əsasını taqqıldada-taqqıldada, fəhmlə irəliləyirdi: «Gürcülüyə hələ çox qalır. Şirnuxunu keçəcəyəm, sonra Məzrədir, ordan da enəcəyəm Novluya. Novluya ki endim, elə bil evimizdəyəm. Bircə o kasıb komama çatsaydım, sümüyüm dincələrdi. Neçə gündür obalarda-Dam. Sağ olsun yenə tərəkəmə camaatı, yaman əliaçıq adamları var. O xoşdil gəlinin allah balasını saxlasın. Mənə dedi: «Dua elə, Həcər xanım tez sağalsın, sənə haçımənəbax parçasından on taxta bir dizlik də bağışlayacağam. Bu güllü yaylığı sənə muştuluq verirəm. Ayağın yaman yüngül imiş. Deyirlər Həcər xanım daha üzü bəridir». Allah Həcər xanımı da saxlasın, Qaçaq Nəbini də, onların sayəsində bizə də paydan-zaddan versinlər, dolanaq. O tərəkəmə xanımı dedi ki, el arana enəndə bir də gələrsən, sənə bir şor motalı da verəcəyəm. Allah onlara ver dedikcə versin, iki-üç həftənin azuqəsini yığmışam».
 
@@ -209,4 +209,4 @@ Kəpəz tərəfdən at kişnərtisi eşidildi. Quldurlar suallı nəzərlərlə 
 
 – Bozatdı! Yəqin, Qaçaq Nəbi bizi axtarır. Gedək, ya allah onlara verər, ya bizə!
 
-Qarışqalar və quşlar yola tökülüşdülər. İti çaynaqlar, qara dimdiklər işə düşdü. Ölmüş dilənçinin azuqəsi talan edilirdi. İki koryapalaq uçub gəldi, qarının pırtlaşıq ağ saçlı başına qondu...
+Qarışqalar və quşlar yola tökülüşdülər. İti caynaqlar, qara dimdiklər işə düşdü. Ölmüş dilənçinin azuqəsi talan edilirdi. İki koryapalaq uçub gəldi, qarının pırtlaşıq ağ saçlı başına qondu...

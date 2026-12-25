@@ -113,7 +113,7 @@ Molla Əhməd canamazını təzəcə yığışdırırdı. O, ayağa qalxıb uzun
 
 – Molla, gəlmişəm bir istixarə elətdirəm; uşaqlardan bərk nigaranam. Molla boğazını bir neçə dəfə arıtdı:
 
-– Darıxma, ay allahın fəqir bəndəsi. Qur’ana bəxım görüm. Molla gürzə başına bənzər barmağını qarmaqarışıq yazılı bir sətirin üstündə saxlayıb sallaq dodaqlarını dönə-dönə səssizcə tərpətdi, qur’anı yavaşca büküb eynəyinin üstündən Gözələ heyrətlə baxdı:
+– Darıxma, ay allahın fəqir bəndəsi. Qur’ana baxım görüm. Molla gürzə başına bənzər barmağını qarmaqarışıq yazılı bir sətirin üstündə saxlayıb sallaq dodaqlarını dönə-dönə səssizcə tərpətdi, qur’anı yavaşca büküb eynəyinin üstündən Gözələ heyrətlə baxdı:
 
 – Ey allahın bəndəsi, bir az özünü ələ al, səbirli ol, hər şeyin başı səbirdir. Qulağın məndə olsun, sənə bir əhvalat danışım. Günlərin birində bir axund səhrayi-biyabanla gedirmiş. Yolda bir çobana rast olur. Çoban soruşur ki, ay kişi, hardan gəlib, hara gedirsən? Deyir ki, axundluğu qurtarmışam, gedirəm evə. Çoban soruşur ki, indi ki axundluğu qurtarmısan, sənə bir sual verəcəyəm. De görüm, allahın neçə adı var? Axund deyir ki, allahın bir adı var. Çoban gülür:
 

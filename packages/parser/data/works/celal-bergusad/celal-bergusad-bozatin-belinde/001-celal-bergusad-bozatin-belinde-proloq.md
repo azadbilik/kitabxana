@@ -83,7 +83,7 @@ Məmməd bəylə Ala Mahmud bəy özlərini yenə karlığa vurdular. «Bu kişi
 
 – Ə, eşitdiniz?!—deyə Kərbəlayı Cəfər Məmməd bəyin üstünə yeridi.—Deyəsən, xeyir salmır, ona görə dinmirsiniz, hə?...
 
-– Eşitdik, ay Kərbəlayı Cəfər, eşitdik. Az özünü öy,—deyə Məmməd bəy alça yemiş uşaq təki üz-gözünü turşutdu. Onun çopurları lap sıxlaşdı.—Sən vurmusən, sən! Daha bizdən əl çəksənə! Paxıllıq eləmirik, bu dəfə yenə medalı sən alarsan. Neyləyək, bizim hələ padşahdan bir nişanımız da yoxdur. Allaha şükür, sən ikisini İldırımı öldürəndən sonra alıb asmısan çuxanın yaxasından ki, hamı görsün, birini də indi asarsan onun böyründən, olar üç.
+– Eşitdik, ay Kərbəlayı Cəfər, eşitdik. Az özünü öy,—deyə Məmməd bəy alça yemiş uşaq təki üz-gözünü turşutdu. Onun çopurları lap sıxlaşdı.—Sən vurmusan, sən! Daha bizdən əl çəksənə! Paxıllıq eləmirik, bu dəfə yenə medalı sən alarsan. Neyləyək, bizim hələ padşahdan bir nişanımız da yoxdur. Allaha şükür, sən ikisini İldırımı öldürəndən sonra alıb asmısan çuxanın yaxasından ki, hamı görsün, birini də indi asarsan onun böyründən, olar üç.
 
 Kərbəlayı Cəfər qırmızı sifətini ovuşdurub hiyləgər gözlərini qıydı: «Düşmən ocaq başındadır, mən də onu Qartal yuvasında axtarıram». O, hirsli-hirsli qızıl toqqasından asdığı xəncərini siyirib keşikçilərin böyründə dayanmış oğlunu çağırdı:
 

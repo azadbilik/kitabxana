@@ -73,7 +73,7 @@ Səlim bəy təzə vəzifəsinə, keyim-keçiminə, zərli-poqonlarına qürrəl
 
 Məmməd bəy yaşına uyğun olmayan bir qiyafədə idi. Əllini haxlasa da Səlim bəy təki şux geyinib, sir-sifətini «zövqlə» təraş etdirmiş, çal şeşə bığlarını qara kişmişlə itiləyib təkə buynuzuna döndərmiş və palaz qulaqlarınaçan uzatmışdı. Adam ona baxanda əti çimçişirdi. Uşaq vaxtı çiçək çıxardanda sir-sifəti şadaraya dönmüşdü. Tərli çopurları işıldayırdı.
 
-O, dəsmalı ilə çopurlarını, boyun-boğazını quruladı, sonra papağını çıxarıb bircəyinin yapıxmış çal tüklərini dala oturtdu. Bəy dübək daşına bənzər uzunsov kəlləsinin ortasını elə qırxdırmışdı ki, elə bil ordan bir zol gön çıxartmışdılar. Əmgəyində görünən dərin çapıq yerləri şaxsey-vaxsey günlərindən nişanə qalmışdı. Məmməd bəy eybəcər başını papağı ilə gizlədib bağçaya tərəf addımladı:
+O, dəsmalı ilə çopurlarını, boyun-boğazını quruladı, sonra papağını çıxarıb birçəyinin yapıxmış çal tüklərini dala oturtdu. Bəy dübək daşına bənzər uzunsov kəlləsinin ortasını elə qırxdırmışdı ki, elə bil ordan bir zol gön çıxartmışdılar. Əmgəyində görünən dərin çapıq yerləri şaxsey-vaxsey günlərindən nişanə qalmışdı. Məmməd bəy eybəcər başını papağı ilə gizlədib bağçaya tərəf addımladı:
 
 – Ağalar, buyurun, süfrə bizi gözləyir! Ev sahibi inciyər.
 

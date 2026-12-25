@@ -65,7 +65,7 @@ Sahibkar icazə vermir. Kişinin öz malıdır, bilmək istəyir ki, qazancı n�
 
 – Oğlum, görünür, anan qazanı yaxşı yumayıb. Sənin südünə heç kəs su qatmaz, camaatımız halal camaatdır. Yolağada bir neçə qaraltı göründü. Nəbi sevincək atasına baxdı:
 
-– Ata, gəldilər! Arvadlar Alonu dövrəyə aldılar. Beli zənci tükü kimi qıvrılmış ağbircək bir qarı sərnici Aloya göstərib deyirdi:
+– Ata, gəldilər! Arvadlar Alonu dövrəyə aldılar. Beli zənci tükü kimi qıvrılmış ağbirçək bir qarı sərnici Aloya göstərib deyirdi:
 
 Bura bir bax, oğlumun canı haqqı, «Dumanın» olan südü budur. Bizim «Duman» bu gün-sabah qurudacaq. Allaha and olsun, yelinində nə vardı hamısını çırtdım, balasına heç bir damcı da süd saxlamadım. Alo başını yırğaladı:
 

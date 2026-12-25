@@ -49,11 +49,11 @@ Qoca dilində dua camaatın arasında yoxa çıxdı. Şalvarının dizləri süz
 
 – Fikir eləmə, ay əmi, hər şey düzələr.—Sonra o, əlini cibinə salıb beş onluq qızıl çıxartdı:—Al bu onluqları, get özünə öküz al. Qaldı o Çanavarpapaqla biz özümüz hesablaşarıq. O əclaf bizim qaçaqların adı ilə çox işlər görür. Kişi qızılı alıb ovcunda sıxdı. O, elə bil yuxu görürdü. Xəyalında birdən-birə şirin arzular cücərdi—ovcundakı qızılla gah torpaq, gah öküz, gah da at almağa başladı... Qızını da köçürürdü... Qaçaqlardan bir neçəsi alaçıqların qabağında şikayətə gələnlərlə söhbət edirdi. Karapet nə isə əlini ölçə-ölçə danışır, arabir Topalın adını çəkirdi:
 
-– Nəbi kirvə and içib, lap Karbalayı Çapar qubernatorun ağzına girsə də onu dişlərinin arasından çı-xardacağ! O, haranın tulasıdır Gözəl xalanın kürəyinə qaynar samavar şəlləyə?! Qaçaq Nəbi Karapeti çağırdı:
+– Nəbi kirvə and içib, lap Kərbəlayı Çapar qubernatorun ağzına girsə də onu dişlərinin arasından çı-xardacağ! O, haranın tulasıdır Gözəl xalanın kürəyinə qaynar samavar şəlləyə?! Qaçaq Nəbi Karapeti çağırdı:
 
 – Ey, dostum, o quldur Qara Nəbi bu kişinin öküzünü könnəyib; ona karlı bir yük atı bağışlayın, qoyun aparıb qaçaqların sağlığına işlətsin.
 
-– Baş usta, Nəbi! Karbalayı Çaparın yük atlarından birini verərəm aparar. Gəl əmi, gəl bura, kedak ata bax, gör bayanırsanmı? Yastısifət, kürən bir kişi ağ dəsmallı başını Qaçaq Nəbinin qarşısında əydi:
+– Baş usta, Nəbi! Kərbəlayı Çaparın yük atlarından birini verərəm aparar. Gəl əmi, gəl bura, Gedək ata bax, gör bayanırsanmı? Yastısifət, kürən bir kişi ağ dəsmallı başını Qaçaq Nəbinin qarşısında əydi:
 
 – Nəbi qardaş, mən Başkənddən gəlmişəm.
 
@@ -75,7 +75,7 @@ Qoca dilində dua camaatın arasında yoxa çıxdı. Şalvarının dizləri süz
 
 – A kiş!.. Qanadı sınmışlar, heyvanın ətini neçə didir?!
 
-– Heç qorxuları-zadı yoxdur, lap sırtıq koxalara dönüblər. Saf və sərin dağ mehi tər çiçəklərin, yaşıl otların saçlarına incə-incə daraq çəkirdi. Bənövşənin, kəklikotunun, qantəpərin, dağ nanəsinin ətri duyulurdu. Lalələr ağzını qızıl piyalələr təki açmışdı. Arılar lalələrin qara tacında zümzümə edirdi. Ağ və qızil güllərin kəpənək qanadından seçilməyən zərif ləçəkləri mehdən titrəyirdi. Göz dinçəldən bu qəşəng mənzərədən Qaçaq Nəbi xəbərsiz idi. «Gör nə qədər şikayətə gələn var. Gərək bunların hamısına əncam çəkəm». Qaçaq Nəbinin əlaçı olsaydı, min yerə bölünər, hər bir ərizənin ardınca özü gedərdi.
+– Heç qorxuları-zadı yoxdur, lap sırtıq koxalara dönüblər. Saf və sərin dağ mehi tər çiçəklərin, yaşıl otların saçlarına incə-incə daraq çəkirdi. Bənövşənin, kəklikotunun, qantəpərin, dağ nanəsinin ətri duyulurdu. Lalələr ağzını qızıl piyalələr təki açmışdı. Arılar lalələrin qara tacında zümzümə edirdi. Ağ və qızıl güllərin kəpənək qanadından seçilməyən zərif ləçəkləri mehdən titrəyirdi. Göz dincəldən bu qəşəng mənzərədən Qaçaq Nəbi xəbərsiz idi. «Gör nə qədər şikayətə gələn var. Gərək bunların hamısına əncam çəkəm». Qaçaq Nəbinin əlaçı olsaydı, min yerə bölünər, hər bir ərizənin ardınca özü gedərdi.
 
 – Ax... tacir köpək oğlu!..
 
@@ -91,7 +91,7 @@ Tacir tayfası belədir: müştərilərini aldatmasa ölər. Al bu kağızı ver
 
 – Tanıyıram.
 
-– Qızım, allah onun bəlasını versin. Görüm getdiyi Kərbəla ona qənim olsun. Keçən qış məndən üç manat qızıl pul alıb ki, rəhmətlik atam Cümşüdün əmanətini aparsın Kərbəlaya. Sonra zəvvarlardan eşitdim ki, səhrayi-biyabanın birində çovuşun atı yorulub, mənim atamın əmanətini atıb yolun ortasına. Qızım, bəs belə də müsəlmançılıq olar?! Kimə dərdimi deyirəm, ağzımdan vurur. Lap Tiflisə Şeyxül-İslamın yanına getmişəm. Şeyx məni göndərib Zəngəzur qazısının yanına. Getmişəm qazının yanına, o da dedi ki, get dərdini Molla Əhmədə de, Molla da mənim ağzımı boza verdi. Dedi ki, a kişi, sən dünyagörmüş adamsan, mən çovuşa bir söz deyə bilmərəm; şahidin, sübutun yoxdur, bəlkə çovuş Kərbəlayı Pirverdiyə şər atırsan. İşi divana salsan, səni basarlar qoduğluğa. Get fas-farağat otur yerində, çovuşu dilə-dişə salma...
+– Qızım, allah onun bəlasını versin. Görüm getdiyi Kərbəla ona qənim olsun. Keçən qış məndən üç manat qızıl pul alıb ki, rəhmətlik atam Cümşüdün əmanətini aparsın Kərbəlaya. Sonra zəvvarlardan eşitdim ki, səhrayi-biyabanın birində çovuşun atı yorulub, mənim atamın əmanətini atıb yolun ortasına. Qızım, bəs belə də müsəlmançılıq olar?! Kimə dərdimi deyirəm, ağzımdan vurur. Lap Tiflisə Şeyxül-İslamın yanına getmişəm. Şeyx məni göndərib Zəngəzur qazısının yanına. Getmişəm qazının yanına, o da dedi ki, get dərdini Molla Əhmədə de, Molla da mənim ağzımı boza verdi. Dedi ki, a kişi, sən dünyagörmüş adamsan, mən çovuşa bir söz deyə bilmərəm; şahidin, sübutun yoxdur, bəlkə çovuş Kərbəlayı Pirverdiyə şər atırsan. İşi divana salsan, səni basarlar qoduqluğa. Get fas-farağat otur yerində, çovuşu dilə-dişə salma...
 
 – Əmican, indi çovuş hardadır?
 

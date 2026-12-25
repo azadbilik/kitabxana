@@ -89,13 +89,13 @@ Xanalı Karapetə tərs-tərs baxıb əlini ona sarı yumruqladı:
 
 – Ay dığa, boğazının yoğun yerinə salmısan, bəsdi də, baş-qulağımız getdi!
 
-– Xanalı kibrə, ara bazardı da. Asma mənim səsimi Topal Kabla Capar almayıb ki?—Karapet yadına nə düşdüsə satdığı şanalardan birini seçib Xanalıya uzatdı:—A kibrə, zəxmət olmasa bunu ver Nəbiyə. Keçən bazar özü istəyib. Asma deyərsən gələ bilmayacaq. Malı getmir. Dağda görüşərik. Xanalı hirsli-hirsli əlini yaxında bağladığı atına uzatdı:
+– Xanalı kibrə, ara bazardı da. Asma mənim səsimi Topal Kabla Çapar almayıb ki?—Karapet yadına nə düşdüsə satdığı şanalardan birini seçib Xanalıya uzatdı:—A kibrə, zəxmət olmasa bunu ver Nəbiyə. Keçən bazar özü istəyib. Asma deyərsən gələ bilmayacaq. Malı getmir. Dağda görüşərik. Xanalı hirsli-hirsli əlini yaxında bağladığı atına uzatdı:
 
 – Apar şananı sanc atın alığına.
 
 – Atan rəxmət...
 
-«Bu ermənilərə üz verəndə astar da istəyirlər. Kecan bazar Qarababalı hampa Sərkisin nökəri Arakel də saqqız təki yapışmışdı yaxamdan: «A kibrə, sən məsəp, bu çömçəni çatdır keçəl Kərimə». Vallah, Kərbəlayı Cəfər bilsə, yenə məni xoruza yüklər... Nahaq bu dığanın yanına düşdüm. Gör matahını necə tə’rifləyir ey! Mən burda ənbərbu düyüsünü sata bilmirəm, buna bax, elə bil quş dimdiyində bir-bir gətirib, dərmana içində bir kimrik tapmazsan. Alo da düyü torpağını yaxşı vurub. Elə bil düyü şüşədi, adamın üzünə gülür». Xanalı əl atıb çuvaldan bir ovuc düyü götürdü.
+«Bu ermənilərə üz verəndə astar da istəyirlər. Keçən bazar Qarababalı hampa Sərkisin nökəri Arakel də saqqız təki yapışmışdı yaxamdan: «A kibrə, sən məsəp, bu çömçəni çatdır keçəl Kərimə». Vallah, Kərbəlayı Cəfər bilsə, yenə məni xoruza yüklər... Nahaq bu dığanın yanına düşdüm. Gör matahını necə tə’rifləyir ey! Mən burda ənbərbu düyüsünü sata bilmirəm, buna bax, elə bil quş dimdiyində bir-bir gətirib, dərmana içində bir kimrik tapmazsan. Alo da düyü torpağını yaxşı vurub. Elə bil düyü şüşədi, adamın üzünə gülür». Xanalı əl atıb çuvaldan bir ovuc düyü götürdü.
 
 – Gəl ey müştəri, yoxdu qabaq dişləri. Ucuz verəcəyəm, gəl apar!.. «Deyəsən, o cavan tacir mənə sarı kəlir! Tez gəl görüm. Camaat süpürgənin üstə necə dava salır ey...» Xanalı düyünü çuvala atıb əlini çırpdı. Dəmir arşınını qırmızı qurşağına keçirmiş qarasaqqal tacir qaz kimi yan basabasa Xanalıya yaxınlaşıb salamsız-kəlamsız soruşdu:
 

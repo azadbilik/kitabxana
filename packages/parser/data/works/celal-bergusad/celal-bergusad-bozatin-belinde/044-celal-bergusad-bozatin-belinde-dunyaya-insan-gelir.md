@@ -11,7 +11,7 @@ order: 44
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Əgər mətin olmaqla bir şey dəyişdirmək mümkünsə, təsəvvür edə biləcəyin qədər möhkəməm... Son həddə çatan fələkətin axırı xoşbəxtliklə qurtarmalıdır».
+«Əgər mətin olmaqla bir şey dəyişdirmək mümkünsə, təsəvvür edə biləcəyin qədər möhkəməm... Son həddə çatan fəlakətin axırı xoşbəxtliklə qurtarmalıdır».
 
 Nazim Hikmət.
 
@@ -225,4 +225,4 @@ Həcərin at üstündə azad olduğunu görən kimi bağırdı və iki əl ilə 
 
 – Vallah, qoç kəsməsən, inciyərik.
 
-– Qoç nədi, addayaq İrana, orda böyük dəsgah açacağam. Tez olun atlanın, balaca süvari səfərə çıxmaq istəyir. Sübh gözlərini açanda qaçaqlar çayı keçirdilər. Həcərin atı lap qabaqda gedirdi. «Balaca qaçaq» qucağında mışıldayırdı. Həcər ağrılarını, əzab-əziyyətlərini unutmuşdu. Ana nəvaziş dolu gözlərini körpəsinin balaca sifətindən çəkmirdi. Körpə anasının nəzərində şehdən sırğa taxan dağ çiçəyi idi, anasının köksündə çırpınan bir aslan ürəyi idi, anasının qucağında—yalçın qayalarda yuva tikən bir qartal balası idi. Dəstə Qaradağın daşlı-qayalı sinəsi ilə Bəzz qalasına sarı gedirdi. Selin uçurduğu yollarla... Gürşad düşmüş dağlarla... Duman basmış ellərlə... Qalaya cadar-cadar olmuş kəndli əlinə bənzər çığırlar qalxırdı. Bu çığırlara hərdən qartal kölgələri düşürdü...
+– Qoç nədi, addayaq İrana, orda böyük dəsgah açacağam. Tez olun atlanın, balaca süvari səfərə çıxmaq istəyir. Sübh gözlərini açanda qaçaqlar çayı keçirdilər. Həcərin atı lap qabaqda gedirdi. «Balaca qaçaq» qucağında mışıldayırdı. Həcər ağrılarını, əzab-əziyyətlərini unutmuşdu. Ana nəvaziş dolu gözlərini körpəsinin balaca sifətindən çəkmirdi. Körpə anasının nəzərində şehdən sırğa taxan dağ çiçəyi idi, anasının köksündə çırpınan bir aslan ürəyi idi, anasının qucağında—yalçın qayalarda yuva tikən bir qartal balası idi. Dəstə Qaradağın daşlı-qayalı sinəsi ilə Bəzz qalasına sarı gedirdi. Selin uçurduğu yollarla... Gürşad düşmüş dağlarla... Duman basmış ellərlə... Qalaya cadar-cadar olmuş kəndli əlinə bənzər cığırlar qalxırdı. Bu cığırlara hərdən qartal kölgələri düşürdü...

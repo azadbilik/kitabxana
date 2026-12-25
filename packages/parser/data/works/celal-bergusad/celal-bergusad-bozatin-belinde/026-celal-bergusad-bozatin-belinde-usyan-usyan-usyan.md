@@ -27,13 +27,13 @@ Qəzyandan Yazıya gələn yolda iki silahlı atlı göründü. Atlılar İsmay�
 
 – Sizə kimdir dil verən, göstərin onun dilini kürəyindən çıxaraq! Molluda ayağı yer tutmayan qarılar belə, ulağa minib Yazıya çıxmışdılar. Həcər arvadları, gəlinləri, qızları başına toplamışdı. Daş, kəsək, ağac... kimin əlinə nə keçmişdisə, götürmüşdü.
 
-– Bacılar, Nəbi burdadır, qorxmayın! Vurun azqınları! Nəbi dövrəsinə göz gəzdirdi. Atası Alonun, qardaşı Mehdinin, Məhərrəmin qəzəbli baxışlarını gördü. Arxasında nər kimi dayanmış qoca İsmayılı gördü, igid Lətifi gördü, Məmmədi gördü, Ələkbəri gördü, Kərimi gördü. Gözləri sevgilisi Həcərə sataşanda coşub Bozatın cilovunu yenidən bəylərin üstünə buraxdı:
+– Bacılar, Nəbi burdadır, qorxmayın! Vurun azğınları! Nəbi dövrəsinə göz gəzdirdi. Atası Alonun, qardaşı Mehdinin, Məhərrəmin qəzəbli baxışlarını gördü. Arxasında nər kimi dayanmış qoca İsmayılı gördü, igid Lətifi gördü, Məmmədi gördü, Ələkbəri gördü, Kərimi gördü. Gözləri sevgilisi Həcərə sataşanda coşub Bozatın cilovunu yenidən bəylərin üstünə buraxdı:
 
-– Arxamca! Kəndlilər əllərində yaba, düsər, ling, boyunduruq bəylərin üstünə düşdülər. Bəylər belə sarsıdıcı müqavimətə rast gələcəklərini gözləmirdilər. ...Ordu-burda tonqallar alovlanırdı. Alovun qırmızı dilləri qara buludların ətəyini qarsırdı. Bəylər, yasavullar, koxalar vəhşi ovçular təki öküzləri, kəlləri, çönkələri güllə ilə vurur, boyunduruq cütləri çilik-çilik edib tonqallara tökürdülər. Həcər əlində dəhrə bəylərin qabağını kəsmişdi:
+– Arxamca! Kəndlilər əllərində yaba, düsər, ling, boyunduruq bəylərin üstünə düşdülər. Bəylər belə sarsıdıcı müqavimətə rast gələcəklərini gözləmirdilər. ...Ordu-burda tonqallar alovlanırdı. Alovun qırmızı dilləri qara buludların ətəyini qarsırdı. Bəylər, yasavullar, koxalar vəhşi ovçular təki öküzləri, kəlləri, cöngələri güllə ilə vurur, boyunduruq cütləri çilik-çilik edib tonqallara tökürdülər. Həcər əlində dəhrə bəylərin qabağını kəsmişdi:
 
 – Nainsaflar, çıxın Yazıdan!
 
-– Keçin atın qabağından! Bura arvad-uşaq yeri deyil!—Ala Mahmud bəy qundaqla Həcəri geri oturtmaq istəyirdi:—Xanalının qızına bir bax! Dəli Nəbiyə qoşulub üsyan qaldırır! Dedim ki, keç qabaqdan, yoxsa sənin üçün yaxşı olmaz! Məmməd bəykil Nəbini dövrələyib kəməndlə diri tutmaq istəyirdilər. Xanalı atını qabağa buraxıb qızını şalaqla susdurmaq istədi. Nəbi dərhal Aynalısını üzünə aldı.
+– Keçin atın qabağından! Bura arvad-uşaq yeri deyil!—Ala Mahmud bəy qundaqla Həcəri geri oturtmaq istəyirdi:—Xanalının qızına bir bax! Dəli Nəbiyə qoşulub üsyan qaldırır! Dedim ki, keç qabaqdan, yoxsa sənin üçün yaxşı olmaz! Məmməd bəygil Nəbini dövrələyib kəməndlə diri tutmaq istəyirdilər. Xanalı atını qabağa buraxıb qızını şalaqla susdurmaq istədi. Nəbi dərhal Aynalısını üzünə aldı.
 
 – Nankor! Xanalının atı kişnəyib yerə sərildi. Bəylər daha da qəzəbləndilər...
 

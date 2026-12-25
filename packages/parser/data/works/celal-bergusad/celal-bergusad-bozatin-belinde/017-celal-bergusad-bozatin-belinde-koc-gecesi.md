@@ -11,7 +11,7 @@ order: 17
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=231230&pno=0'
 status: DRAFT
 ---
-«Ayrılıq böyük məhəbbətləri daha da qüvvətləndirir, natamam olanları isə öldürüb məhv edir». Rəşad Nuri Küntəkin.
+«Ayrılıq böyük məhəbbətləri daha da qüvvətləndirir, natamam olanları isə öldürüb məhv edir». Rəşad Nuri Güntəkin.
 
 Camaat dağa köçür:
 
@@ -25,7 +25,7 @@ Camaat dağa köçür:
 
 – Ata, sən Lətifin canı, get, Alo dayıya kömək elə.
 
-– Qız, çox danışma. Dedim, atın başını çək! Aloya bir öküz vermişəm bəs deyil, hələ gedib ona nökərçilik də eləyəcəyəm?! «Kərbəlayı Cəfər bu qızın üstündə mənə o qədər tə'nə vurub ki... haqqı da var. Bircə bunu ağıllı bir yerə köçürə bilsəydim... Kərbəlayı xəbər tutsa ki Aloya öküz vermişəm, yenə abrımı ətəyimə bukəcək».
+– Qız, çox danışma. Dedim, atın başını çək! Aloya bir öküz vermişəm bəs deyil, hələ gedib ona nökərçilik də eləyəcəyəm?! «Kərbəlayı Cəfər bu qızın üstündə mənə o qədər tə'nə vurub ki... haqqı da var. Bircə bunu ağıllı bir yerə köçürə bilsəydim... Kərbəlayı xəbər tutsa ki Aloya öküz vermişəm, yenə abrımı ətəyimə bükəcək».
 
 «Kərbəlayı da bizim əzrayılımızdır!—Həcər Nəbigilin yolağasının ağzından ötərkən həyətə boylandı.—O hələ gəlməyib. Görünür, Topalla yenə aralarında-da nə isə olub. Könlü olsa idi dil tapıb çoxdan gəl-gəlmişdi... Bir də mənə nə olub onun fikrini çəkirəm? Onsuz da biz bir-birimizi danışdırmırıq... Belə söz olar o deyir?! Deyir ki, gəl götürüb səni qaçım. Yox! Mən el içində atamın papağını yerə vura bilmərəm!»
 

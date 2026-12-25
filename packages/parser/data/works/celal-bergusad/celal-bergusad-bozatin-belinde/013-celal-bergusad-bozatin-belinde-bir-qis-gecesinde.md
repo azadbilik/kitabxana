@@ -17,7 +17,7 @@ status: DRAFT
 
 Zəhrimar heç kəsmək bilir ki!.. Mal-qaramız tövlədə acından batır!
 
-– Allah Kərbəlayı Cəfərin evini yıxsın. Qoydu ki, vaxtında ot-alaf toplayaq?! Kol-kosun içindən çənkə-çənkə yolduğumuz otu da şallaq zoruna tutub əlimizdən aldı. Yazıq Nəbi az qalmışdı bizim üstümüzdə xətaya düşə. Qış bərk gəldiyindən aç köpəklərin bayramı idi. Hər gün tövlələrdən neçə-neçə mal çəmdəyini sürüyüb dərəyə tökürdülər. Yalğuzaqların qorxusundan Yazı düzündən keçmək olmurdu. Həkəri də, Bərgüşad da buzlaşmışdı. Dəyirmanlar işləmədiyi üçün qız-gəlinlər kirkirə işlədirdilər. Kərbəlayı Cəfərin isə Araz aşığından, Kür topuğundan idi. Hələ taxıl quyularına əl vurulmamışdı. Anbarları unla dolu, ilxılarının, sürülərinin, mal-qarasının isə yeri isti, otu da bol idi. Nəbi axşamlar tövlədə, sürünün yanında qalırdı. Bir dəfə gecəyarı qapı yavaşca döyüldü.
+– Allah Kərbəlayı Cəfərin evini yıxsın. Qoydu ki, vaxtında ot-alaf toplayaq?! Kol-kosun içindən çəngə-çəngə yolduğumuz otu da şallaq zoruna tutub əlimizdən aldı. Yazıq Nəbi az qalmışdı bizim üstümüzdə xətaya düşə. Qış bərk gəldiyindən aç köpəklərin bayramı idi. Hər gün tövlələrdən neçə-neçə mal cəmdəyini sürüyüb dərəyə tökürdülər. Yalğuzaqların qorxusundan Yazı düzündən keçmək olmurdu. Həkəri də, Bərgüşad da buzlaşmışdı. Dəyirmanlar işləmədiyi üçün qız-gəlinlər kirkirə işlədirdilər. Kərbəlayı Cəfərin isə Araz aşığından, Kür topuğundan idi. Hələ taxıl quyularına əl vurulmamışdı. Anbarları unla dolu, ilxılarının, sürülərinin, mal-qarasının isə yeri isti, otu da bol idi. Nəbi axşamlar tövlədə, sürünün yanında qalırdı. Bir dəfə gecəyarı qapı yavaşca döyüldü.
 
 – Kimsən?
 

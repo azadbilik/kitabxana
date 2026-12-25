@@ -17,7 +17,7 @@ status: DRAFT
 
 Bəylərin başı söhbətə qarışmışdı. Birdən iri bir dovşan özünü yolun üst tərəfindən faytonun təkərlərinə atdı. Qara, sallaqqulaq bir tula dovşanın dalınca cumdu. Atlar ürkdü. Təkərlər yolda səkkiz yazdı. Qoca bu dəfə də cəld tərpəndi; əgər cilovu yığmasaydı, bəylər Xanalının ala öküzü kimi dağdan uçardı. Kərbəlayı Cəfər hamının əvəzindən faytonçunu danla-yirdi:
 
-– Qurbağaköz köpək oğlu! Səndən gözüm su içmir. Sən Qaçaq Nəbinin casususan! Faytonçu susmaqla canını qurtardı. Dovşanı təkcə tula qovmurdu. Onun arxasınca bircəklərinə xına qoymuş hündür, çalpapaq bir ovçu da düşmüşdü. Ovçunun əlcəkli əlinin üstündə qızılquş vardı. Arabir tüfəngini dovşana tərəf tuşlayıb var gücü ilə qışqırırdı:
+– Qurbağaköz köpək oğlu! Səndən gözüm su içmir. Sən Qaçaq Nəbinin casususan! Faytonçu susmaqla canını qurtardı. Dovşanı təkcə tula qovmurdu. Onun arxasınca birçəklərinə xına qoymuş hündür, çalpapaq bir ovçu da düşmüşdü. Ovçunun əlcəkli əlinin üstündə qızılquş vardı. Arabir tüfəngini dovşana tərəf tuşlayıb var gücü ilə qışqırırdı:
 
 – A Qumaş, tut! A Qumaş, qoyma! Tula dovşanı qovub faytonun qabağına çıxartdı. Güllə açıldı. Əldən düşmüş dovşan gah yolun altına, gah da üstünə diyirlənirdi. Yazıq heyvan canını tulanın iti dişlərindən, qızılquşun neştər caynaqlarından, çalpapaq ovçunun alışan gözlərindən xilas etmək istəyirdi. Faytondakılar elə bil maraqlı bir tamaşaya baxırdılar. Səlim bəy tapançanı qoburundan çıxarıb ayağa çəkdi.
 

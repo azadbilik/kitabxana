@@ -123,7 +123,7 @@ Sərbaz xanın bir də əmr verməsini gözləmədi; çardağın üçüncü göz
 
 – Allah, sən bizi bu bəladan xilas elə! Şeyx paslı zənciri hirslə dartıb qırdı. Arvad-uşaq haraya gəldi. Hərə bir çalğı götürdü. Yanğın söndürüldü. Əhməd xanın atlıları qəbiristanlığın içi ilə Qaradağa qalxırdı. Elə bil qaranlıq xanın qəzəbindən qorxub dağın boğazına sığınmışdı. Araza tərəf gedən yol isə get-gedə ağarırdı. Gözləri orda-burda olan xan özünü danlayırdı: «Eh, mənim kəlləm, mənim kəlləm!.. O vaxt Kərbəlayı Cəfərin sözünə qulaq assaydım, başıma heç belə müsibət gəlməzdi».
 
-Başdaşları xanın gözünə sataşanda vəhimələnirdi. Sanki hər başdaşı bir adama çevrilir, Həcər xanımın atlılarına dönür, xanın üstünə hücum çəkirdi. Qəbiristanlığın qurtaracağında üstü çır-çındırla dolu alçaq bir nar kolu vardı. Kolun dibinə çoxlu daş qalaqlanmışdı. Xanın atı qulaqlarını qoşaladı:
+Başdaşları xanın gözünə sataşanda vahimələnirdi. Sanki hər başdaşı bir adama çevrilir, Həcər xanımın atlılarına dönür, xanın üstünə hücum çəkirdi. Qəbiristanlığın qurtaracağında üstü cır-cındırla dolu alçaq bir nar kolu vardı. Kolun dibinə çoxlu daş qalaqlanmışdı. Xanın atı qulaqlarını qoşaladı:
 
 – Vurun o cadukunu! Sərbazlar çaşıb qalmışdılar. Heç kəs atəş açmadı. Xan batıq ovurdunu gəmirdi: «Demək, məni də qara basırmış! Mən—Əhməd xan... sayaqlayıram! Pirə cadukün deyirəm. O qatilin ərinin burun-qulağını kəsib ovcuna qoymasam, ürəyim soyumaz, dünyadan nakam gedərəm!..»
 

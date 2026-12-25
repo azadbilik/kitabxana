@@ -105,7 +105,7 @@ Atasından soruş. Alo gülümsəyib qıyığı saplamağa başladı.
 
 – Ay qız, qalayçı səninlədir. Körpə yuxudan yarımçıq durduğu üçün şıltaqlıq edirdi. Gözəl onu qucağına alıb yırğalaya-yırğalaya oxşayırdı:
 
-– Kış... kış... yat, oğlum. A kişi, oğlunun adını məndən niyə soruşursan?.. Ləzgi qardaş, bu körpənin adı Nəbidir. Özü də ad qoyanda Molla Əhmədə kitaba baxdırmışam. Dedi ki, Nəbi—ərəbcə allahın elçisi deməkdir. Yaxşı addır, onu qoyun, böyüyəndə kəndimizin cavanlarının elçiliyini eləyər. Ləzgi güldüyü üçün qolu boşaldı, onun qoltuğundakı qazan məcməyiyə dəyib cingildədi. Uşaq bu səsə elə çığırdı ki, sanki ətindən ət kəsdilər. Qalayçı peşman oldu: «Kaş gülməyədim, yazıq görpəni yaman ağlatdım». O, Gözələ yaxınlaşıb uşağı ovundurmaq istədi. Körpənin qəribə baxışları qonağı heyrətə gətirdi. O, hisli barmağını körpənin burnuna toxundurdu:
+– Kış... kış... yat, oğlum. A kişi, oğlunun adını məndən niyə soruşursan?.. Ləzgi qardaş, bu körpənin adı Nəbidir. Özü də ad qoyanda Molla Əhmədə kitaba baxdırmışam. Dedi ki, Nəbi—ərəbcə allahın elçisi deməkdir. Yaxşı addır, onu qoyun, böyüyəndə kəndimizin cavanlarının elçiliyini eləyər. Ləzgi güldüyü üçün qolu boşaldı, onun qoltuğundakı qazan məcməyiyə dəyib cingildədi. Uşaq bu səsə elə çığırdı ki, sanki ətindən ət kəsdilər. Qalayçı peşman oldu: «Kaş gülməyədim, yazıq körpəni yaman ağlatdım». O, Gözələ yaxınlaşıb uşağı ovundurmaq istədi. Körpənin qəribə baxışları qonağı heyrətə gətirdi. O, hisli barmağını körpənin burnuna toxundurdu:
 
 – Bu ki igiddir! Sizin yerinizə mən olsam, onun adını Hacımurad qoyaram. Qoy sizin körpə də böyüyəndə ona oxşasın. Gözəl sadəlövhlüklə soruşdu:
 

@@ -17,7 +17,7 @@ Atlı sərbazlar qılınclarını başlarının üzərinə qaldırıb gizli-gizl
 
 – Ey, Şeytanlı dərənin qulduru, ayax götür. Yoxsa atın ayağının altında qalarsan! Axşamüstü Təbrizdə olmalıyıq.
 
-Qaçaq Nəbi xan oğlunun sözünü eşitməməzliyə vurdu, əvvəlki yerişlə yeridi. Anası onu bu halda görsəydi tanımazdı, sanki qalayçı Osman bu balaca dağ qartalının adını məcməyiyə yazandan sonra onun özünü də kürəyə atmışdı, körpə qartal o vaxtdan kürədə gözərirdi.
+Qaçaq Nəbi xan oğlunun sözünü eşitməməzliyə vurdu, əvvəlki yerişlə yeridi. Anası onu bu halda görsəydi tanımazdı, sanki qalayçı Osman bu balaca dağ qartalının adını məcməyiyə yazandan sonra onun özünü də kürəyə atmışdı, körpə qartal o vaxtdan kürədə közərirdi.
 
 Nəbiyə elə gəlirdi ki, Şeytanlı dərədə uçurulan bütün qayaları onun çiyninə aşırmışlar. Qurumuş dodaqları Bərgüşadın, Həkərinin sel düşən dərələri təki dilimlənmiş, üz-gözü pöşələnmiş, boyun-boğazı sönmüş kösövə dönmüşdü.
 

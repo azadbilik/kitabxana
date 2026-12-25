@@ -21,7 +21,7 @@ status: DRAFT
 
 – Bəli, Kərbəlayı, dünyada yaxşılıq heç zaman itməz.
 
-– Atan oldu behiştlik. Alo ilə İsmayılın gözü yenə söhbət edənlərdə idi. Onlar hər bir eyhama, işarəyə fikir verirdilər. Həçər hərdən gəlib boş stəkanlara çay süzürdü. Bu vaxt elçilər söhbəti dəyişirdilər. Qızın ürəyində atasına açığı tutmuşdu: «Bu kişi elçiləri niyə belə soyuq qarşılayır? Heç demir ki, bir şey bişirin. Qonağa nə qədər çay verərlər?!» Elçiliyə Kərbəlayı Cəfər kimi hörmətli bir adamın kəlməsi qızı bir balaca toxtadırdı: «Yox, Kərbəlayının sözünü atam yerə salmaz. Deyirlər, onun padşahdan medalı var».
+– Atan oldu behiştlik. Alo ilə İsmayılın gözü yenə söhbət edənlərdə idi. Onlar hər bir eyhama, işarəyə fikir verirdilər. Həcər hərdən gəlib boş stəkanlara çay süzürdü. Bu vaxt elçilər söhbəti dəyişirdilər. Qızın ürəyində atasına açığı tutmuşdu: «Bu kişi elçiləri niyə belə soyuq qarşılayır? Heç demir ki, bir şey bişirin. Qonağa nə qədər çay verərlər?!» Elçiliyə Kərbəlayı Cəfər kimi hörmətli bir adamın kəlməsi qızı bir balaca toxtadırdı: «Yox, Kərbəlayının sözünü atam yerə salmaz. Deyirlər, onun padşahdan medalı var».
 
 Aralığa ağır bir sükut çökdü. Çənələr kilidləndi.
 
@@ -49,7 +49,7 @@ Aralığa ağır bir sükut çökdü. Çənələr kilidləndi.
 
 – Kərbəlayı, mənim qızımın gəlin getməli vaxtı deyil! Uşaqdı, hələ ağzından süd iyi gəlir. Kərbəlayı qəlyanını divardakı qövsi-qüzehli xalçaya tuşlayıb şaqqanaq çəkdi:
 
-– Ay rəhmətliyin oğlu, mənə yox da, onu toxuyanın nəyi uşaqdı? Həcərin xalçasının sorağı az qalıb Firənkistana gedib çıxsın. Tacir Hacı Fərəcoğlu bunun üstündə hələ də mənlə küsülüdür. Sən də başlamısan «qızımın ağzından hələ süd iyi gəlir».—Kərbəlayı əlini xoruz qanadı kimi qızarmış saqqalına toxundurdu.—Bax, bu mən ölüm, Xanalı, düzünü de görüm, Həcərin anasını sən götürüb qaçanda neçə yaşı vardı? Xanalı papağını başına qoyub yumruğunu düyünlədi: «Ax... bu tacir köpək oğlunun adı gələndə başımdan tüstü çıxır! Gərək yenə bir ziyanım olsun». Kərbəlayı Cəfərin acıqlı baxışları onun hirsini basıb yatırtdı:
+– Ay rəhmətliyin oğlu, mənə yox da, onu toxuyanın nəyi uşaqdı? Həcərin xalçasının sorağı az qalıb Firəngistana gedib çıxsın. Tacir Hacı Fərəcoğlu bunun üstündə hələ də mənlə küsülüdür. Sən də başlamısan «qızımın ağzından hələ süd iyi gəlir».—Kərbəlayı əlini xoruz qanadı kimi qızarmış saqqalına toxundurdu.—Bax, bu mən ölüm, Xanalı, düzünü de görüm, Həcərin anasını sən götürüb qaçanda neçə yaşı vardı? Xanalı papağını başına qoyub yumruğunu düyünlədi: «Ax... bu tacir köpək oğlunun adı gələndə başımdan tüstü çıxır! Gərək yenə bir ziyanım olsun». Kərbəlayı Cəfərin acıqlı baxışları onun hirsini basıb yatırtdı:
 
 – On dörd yaşı. Amma, Ballı tez böyümüşdü.
 

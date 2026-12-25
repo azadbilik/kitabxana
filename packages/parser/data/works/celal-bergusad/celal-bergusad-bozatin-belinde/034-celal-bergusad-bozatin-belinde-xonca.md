@@ -43,7 +43,7 @@ status: DRAFT
 
 – Qoşa qarısınlar!
 
-– Allah mübarək eləsin! Özlərini güzgüdə görən xanımlar fürsət tapıb qızıl zınqrovlu sırğalarının böyründə qıvrılan bala bircəklərini nizama salırdılar.
+– Allah mübarək eləsin! Özlərini güzgüdə görən xanımlar fürsət tapıb qızıl zınqrovlu sırğalarının böyründə qıvrılan bala birçəklərini nizama salırdılar.
 
 «— Mənə nə olub, lap gəlindən də gözələm».
 

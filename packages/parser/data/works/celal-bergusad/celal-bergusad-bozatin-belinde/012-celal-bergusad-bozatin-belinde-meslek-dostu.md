@@ -23,11 +23,11 @@ Sürüdən xeyli aralı qızıl saçaqlı zəmilər xışıldayır. Mərzlər ad
 
 Alabaş bir yerdə dayanmır. Sürünü ürküdən çala-qanın kölgəsini qovur. Arabir kölgə ilə birlikdə qaratikan kollarına soxulur, hürür...
 
-– Amican, ağacı bir az yana, yana...
+– Əmican, ağacı bir az yana, yana...
 
 «Bu səs hardan gəlir?! Nəbi qalxır. İki adamın yer ölçdüyünü görür. Ucaboy, arıq, üz-gözünü tük basmış bir qoca əlindəki alabəzək ağacı gah sağ, gah da sol yanında dik tutur. Həsir papaqlı, sarışın oğlan isə belini yaya döndərə-döndərə, dəniz rəngli gözünü qıya-qıya nazik qılçalar üzərində qurduğu aparatını ala ağaca tuşlayır.
 
-– Amican, bir az sağa. Bax, belə yaxşı, yaxşı...
+– Əmican, bir az sağa. Bax, belə yaxşı, yaxşı...
 
 Alabaş düşməninin kölgəsini kolluqda itirib yerölçənlərə cumur. Nəbi itə acıqlanır:
 
@@ -81,7 +81,7 @@ Vasili başını qaldırıb gözlərini təəccüblə Nəbiyə zillədi. Çoban�
 
 «Belə də silah olar?! Nişankahında ayna da var!» ...Dostların söhbəti daşqın sellər kimi hər tərəfə şaxələndi.
 
-– Dostum, rus mujiklərinin də vəziyyəti ağırdır. Onlar da sizinkilər təki bir ovuc torpağın əsiridirlər. Hamısı axışıb Qafqaza, Krıma gəlir. Yol çəkirlər, körpü salırlar, əzab-əziyyətlə çörək qazanırlar. Rus kəndliləri zülmə dözə bilmirlər. Bıçaq daha sümuyə dirənib. Yeri düşəndə tüfənglərini qapıb mülkədarın üstünə düşürlər, malikanələrinə od vururlar, yandırırlar, mal-dövlətlərini talan eləyirlər. Belə olanda mülkədar da güzəştə getməyə məcbur olur. — Vasili başı ilə tüfənginə işarə etdi: – Son məqamda əsas məsələni silah həll edir. Ondan möhkəm yapışmaq lazımdır! Nəbi mamırlı qayaya dirsəklənmişdi, dinib-da nışmırdı. Hərdən başını tərpədirdi. O, qonağına çörək təklif etməyi belə unutmuşdu. Əli çantasına toxunmasaydı bəlkə də heç yadına düşməzdi.
+– Dostum, rus mujiklərinin də vəziyyəti ağırdır. Onlar da sizinkilər təki bir ovuc torpağın əsiridirlər. Hamısı axışıb Qafqaza, Krıma gəlir. Yol çəkirlər, körpü salırlar, əzab-əziyyətlə çörək qazanırlar. Rus kəndliləri zülmə dözə bilmirlər. Bıçaq daha sümüyə dirənib. Yeri düşəndə tüfənglərini qapıb mülkədarın üstünə düşürlər, malikanələrinə od vururlar, yandırırlar, mal-dövlətlərini talan eləyirlər. Belə olanda mülkədar da güzəştə getməyə məcbur olur. — Vasili başı ilə tüfənginə işarə etdi: – Son məqamda əsas məsələni silah həll edir. Ondan möhkəm yapışmaq lazımdır! Nəbi mamırlı qayaya dirsəklənmişdi, dinib-da nışmırdı. Hərdən başını tərpədirdi. O, qonağına çörək təklif etməyi belə unutmuşdu. Əli çantasına toxunmasaydı bəlkə də heç yadına düşməzdi.
 
 – Ay, ay, huşuma bir bax, başımız qarışıb söh-bata, yemək yaddan çıxıb. Dostum, sənə indi yaxşı bir süd doğraması verəcəyəm. Heç bilirsən necə dadlı olur?! Çobana qoyun otarmaq sərfəlidir. Kətəməzi, südü həmişə bol olur.
 

@@ -33,7 +33,7 @@ Mehdi nəfəsini dərməmiş geri döndü, gözdən itdi. Nəbi təzə gəlinin 
 
 – ...
 
-– İstəyirsən səni buradan Arfenik kirvəkilə aparim... ora e’tibarlıdır. Arfenik kirvə yaxşı nağıllar bilir, qoymaz darıxasan. Mən də tez-tez gəlib sənə baş çəkərəm. Həcər dalğın halda Nəbinin çiyninə söykəndi. Sonra özünü onun köksünə sıxdı, üzünə baxdı. Baxışlarında bir sual oxundu: «Məni sən özündən niyə qovursan, niyə?»
+– İstəyirsən səni buradan Arfenik kirvəkilə aparım... ora e’tibarlıdır. Arfenik kirvə yaxşı nağıllar bilir, qoymaz darıxasan. Mən də tez-tez gəlib sənə baş çəkərəm. Həcər dalğın halda Nəbinin çiyninə söykəndi. Sonra özünü onun köksünə sıxdı, üzünə baxdı. Baxışlarında bir sual oxundu: «Məni sən özündən niyə qovursan, niyə?»
 
 – Yanımda igid olsun, kol dibi evim olsun!.. Zınqrov səsləri sakitliyi pozmuşdu. Əyriboyun, sallaqdodaq, yekəqarın «səhra gəmiləri» nərildəyə-nərildəyə Həcərkilə tərəf qalxırdı. «Bunlar da gəlməyə vaxt tapıblar»,—Həcər qorxurdu ki, təzə ayaq açan körpələr təki yıxılsın. Karvan yaxınlaşdıqca onun həyəcanı artırdı: «Torpaq ayağımın altından niyə qaçır?» Nəbi isə nərləri saymaqla məşğul idi. «Beş... on... on beş... iyirmi... iyirmi beş... İyirmi beş yüklü dəvə, beş də dəvəçi! Qoy görək tacir Hacı Fərəcoğlu İrana nə aparır! Ay şələpapaq dəvəçilər, tez gəlin görək yükünüzdə nə var». Dəvəçilərdən biri kosa idi. Yastı burnunu tez-tez çəkirdi. Qalan dəvəçilərin isə üzünü saqqal basmışdı, bircə gözləri görünürdü. Yun şaldan tikilmiş qotazlı şalvarları yeridikcə xışıldayırdı. Sarbanlar nərlərin ovsarından yapışıb ayaqlarını könülsüz halda atır, hərdən dayanıb onların boyunlarının dalını kəsən Mehdiyə yalvarırdılar:
 
@@ -111,7 +111,7 @@ Sanki hər ağıza bir qıfıl vurulmuşdu. Bircə kosanın dili açıq idi. O, 
 
 – Canım haqqı, düz sözümdür. Bax o gözəl də Həcər xanımdır. Deyirlər ərindən də qoçaqdır, özü də mollulu Xanalının qızıdır. Çovuş Kərbəlayı Pirverdi o gün deyirdi ki, Xanalı da Kərbəlaya ziyarətə getmək istəyir, gərək o da gələn zəvvarların içində olsun. Dəvəçilərin qaş-gözlə, eyhamla, pıç-pıçla danışmaları Nəbinin xoşuna gəlmirdi. Bunu hiss edən Mehdi qoca Nərçənin qulağından tutub bir balaca silkələdi:
 
-– Ey, kosa, səndən söz soruşurlar, öz aranızda az xosunlaşın. De görək narların yükü hansı taçirindir? Kosanın qulağı qızışdı. Elə bu anda qarşıdakı açıq təpədə bir dəstə atlı göründü. Dəstənin dalı üzülmürdü. Atlıların böyrünçə saya gəlməyən çoxlu piyada addımlayırdı. Yolçular hərdən bir-birinin üstünə yıxılırdı:
+– Ey, kosa, səndən söz soruşurlar, öz aranızda az xosunlaşın. De görək narların yükü hansı taçirindir? Kosanın qulağı qızışdı. Elə bu anda qarşıdakı açıq təpədə bir dəstə atlı göründü. Dəstənin dalı üzülmürdü. Atlıların böyrüncə saya gəlməyən çoxlu piyada addımlayırdı. Yolçular hərdən bir-birinin üstünə yıxılırdı:
 
 – Rəhmətliyin oğlu, yolnan düz yeri də!
 
