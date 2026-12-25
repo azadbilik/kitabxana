@@ -712,7 +712,8 @@
     "found": "{n, plural, =0 {Belə müəllif yoxdur} other {# müəllif tapıldı}}",
     "era_authors": "{n} müəllif",
     "eras_lead": "Dövrü seçin: ağacda onun halqası işıqlanacaq, müəllifləri isə burada açılacaq.",
-    "opening": "Açılır…"
+    "opening": "Açılır…",
+    "missing_key": "<m>Altı qırıq xətli ad</m>: müəllif saytda hələ yoxdur."
   },
   "labels": {
     "lang": {

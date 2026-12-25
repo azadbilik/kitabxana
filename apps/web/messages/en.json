@@ -712,7 +712,8 @@
     "found": "{n, plural, =0 {No such author} one {# author found} other {# authors found}}",
     "era_authors": "{n, plural, one {# author} other {# authors}}",
     "eras_lead": "Pick an era: its ring lights up on the tree and its authors open here.",
-    "opening": "Opening…"
+    "opening": "Opening…",
+    "missing_key": "<m>A name with a dashed underline</m>: the author is not on the site yet."
   },
   "labels": {
     "lang": {

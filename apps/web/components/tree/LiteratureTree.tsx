@@ -474,6 +474,9 @@ export function LiteratureTree({
               {e.gist}
               {e.missing > 0 && <> {t('era_missing', { n: e.missing })}</>}
             </p>
+            {e.branches.some((br) => br.leaves.some((i) => leaves[i].missing)) && (
+              <p className="lt-era-key">{t.rich('missing_key', { m: (c) => <span className="lt-missing">{c}</span> })}</p>
+            )}
             {e.branches.map((b) => (
               <div key={b.key} className="lt-branch">
                 <h3>{b.name}</h3>
@@ -484,7 +487,7 @@ export function LiteratureTree({
                       <li key={i}>
                         <span className="lt-row">
                           {l.missing
-                            ? <span className="lt-missing" {...azAttrs(l.name)}>{l.name}<span className="sr-only"> ({t('legend_missing')})</span></span>
+                            ? <span className="lt-missing" title={t('legend_missing')} {...azAttrs(l.name)}>{l.name}<span className="sr-only"> ({t('legend_missing')})</span></span>
                             : <Link prefetch={false} href={hrefOf(l)} className={readOf(l) ? 'lt-read' : undefined}>{l.name}</Link>}
                           {l.years && <span className="lt-years" {...azAttrs(l.years)}>{l.years}</span>}
                         </span>
