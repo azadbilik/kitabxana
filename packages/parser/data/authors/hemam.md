@@ -24,8 +24,17 @@ bioEn: >-
   figures, such as Rashid al-Din Hamadani. Humam died at the age of 78, and was
   buried in the Sorkhab district of Tabriz.
 bioSources:
+  az:
+    wiki: az
+    title: "Hümam Təbrizi"
+  ru:
+    wiki: en
+    title: "Humam-i Tabrizi"
   en:
     wiki: en
     title: Humam-i Tabrizi
+bioRu: "**Ходжа Хумамуддин Табризи** (1238/39–1314/15) — суфийский поэт эпохи Ильханов. Большую часть жизни провёл в Тебризе, где при покровительстве семьи Джувейни основал ханаку. После казни своего покровителя Шамсуддина Джувейни в 1284 году нашёл поддержку у других государственных деятелей, в том числе у Рашидуддина Хамадани. Умер в возрасте 78 лет, похоронен в тебризском квартале Сурхаб.\n\nПисал на персидском, отчасти на арабском. Большинство его стихов — газели, по стилю близкие к газелям его современника Саади Ширази; ему принадлежат также два маснави."
 ---
+**Xacə Hümaməddin Təbrizi** (1238/39–1314/15) — Elxanilər dövrünün sufi şairi. Ömrünün çoxunu Təbrizdə keçirib, Cüveynilər ailəsinin himayəsi ilə şəhərdə xanəgah qurub. Himayədarı Şəmsəddin Cüveyni 1284-cü ildə edam ediləndən sonra Rəşidəddin Həmədani kimi dövlət adamlarından dəstək görüb. 78 yaşında vəfat edib, Təbrizin Sürxab məhəlləsində dəfn olunub.
 
+Farsca, qismən də ərəbcə yazıb. Şeirlərinin çoxu qəzəldir və üslubca müasiri Sədi Şirazinin qəzəllərinə yaxındır; iki məsnəvisi də var.

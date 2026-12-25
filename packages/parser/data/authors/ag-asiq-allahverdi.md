@@ -27,6 +27,9 @@ bioEn: >-
   Kichik Mazra, and won over all of them. In addition, he was the teacher of the
   well-known Ashik Ali Gyzylvenkli.
 bioSources:
+  az:
+    wiki: ru
+    title: "Аг Ашуг Аллахверди"
   ru:
     wiki: ru
     title: Аг Ашуг Аллахверди
@@ -34,4 +37,4 @@ bioSources:
     wiki: ru
     title: Аг Ашуг Аллахверди
 ---
-
+**Ağ Aşıq Allahverdi** — Azərbaycan aşığı və şairi, Aşıq Alının ustadı. Əsasən Şərur-Dərələyəzdə aşıqlıq edib. Göyçə ağsaqqallarının söylədiyinə görə, Naxçıvan, İrəvan, Göyçə, Kəlbəcər, Qazax, Şəmkir və başqa yerlərdə toylar aparıb, tanınmış aşıqlarla deyişib.

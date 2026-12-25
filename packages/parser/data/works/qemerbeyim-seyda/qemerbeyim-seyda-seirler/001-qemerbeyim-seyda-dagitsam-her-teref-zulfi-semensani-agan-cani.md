@@ -14,19 +14,19 @@ sourceNote: >-
 status: DRAFT
 ---
 Dağıtsam hər tərəf zülfi-səmənsanı, ağan canı,
-Giriftar eyləıəm sen kimi Zibanı, ağan canı.
+Giriftar eylərəm sən kimi Zibanı, ağan canı.
 
 Əgər olsan gözəllikdə bərabər mahi-tabanə,
 Sənə xurşid olan ruyim olar mane, ağan canı.
 
 Sənin tək yüz ola Ziba, mənim bir muyimə çatmaz,
-Cemalım Yusifi-Misri edib fani, ağan canı
+Cəmalım Yusifi-Misri edib fani, ağan canı.
 
-Məlahət gülşənində bir güləm qönçə libasmda,
-Açılsam gər tutar qovğa bu dünyam, ağan canı.
+Məlahət gülşənində bir güləm qönçə libasında,
+Açılsam gər tutar qovğa bu dünyanı, ağan canı.
 
-Lətafət mülkünün sultaniyəm, sen kimi Zibalər,
+Lətafət mülkünün sultaniyəm, sən kimi Zibalər,
 Kənizi-mətbeximdir, et tamaşanı, ağan canı.
 
-Ləbi şəkər, sözü şirin bu Şeyda tək hərifın var,
-Əgər mümkün ola tərk et bu sevdam, ağan canı.
+Ləbi şəkər, sözü şirin bu Şeyda tək hərifin var,
+Əgər mümkün ola tərk et bu sevdanı, ağan canı.

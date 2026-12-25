@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 
 export interface BioSource {
   /** Wikipedia language edition the text comes from */
-  wiki: 'az' | 'ru' | 'en';
+  wiki: 'az' | 'ru' | 'en' | 'fa';
   /** Article title in that edition */
   title: string;
 }
