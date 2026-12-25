@@ -34,5 +34,8 @@ bioSources:
   en:
     wiki: en
     title: Aşıq Ümer
+portraitUrl: "https://kitabxana.az/portraits/asiq-omer.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:%D0%84%D0%B2%D0%BF%D0%B0%D1%82%D0%BE%D1%80%D1%96%D1%8F.jpg"
+portraitCredit: "Vlad2003, 2007, cropped · CC BY-SA 3.0"
 ---
 **Aşıq Ömər** — türk aşığı.

@@ -25,6 +25,9 @@ bioSources:
   az:
     wiki: az
     title: Nəsirəddin Tusi
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nasir_al-Din_Tusi.jpg/330px-Nasir_al-Din_Tusi.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Nasir_al-Din_Tusi.jpg"
+portraitCredit: "Post of Iran · Public domain"
 ---
 **Nəsirəddin Tusi** (tam adı: *Xacə Nəsirəddin Əbu Cəfər Məhəmməd ibn Məhəmməd ibn Həsən Tusi*) — Azərbaycan və İran filosofu, astronom, riyaziyyatçı, tarixçi, maliyyəçi, ilahiyyatçı və hüquqşünas, dövlət xadimi. Alimin yaradıcılığı ensiklopedik səciyyə daşıyır. Əsasən Marağada yaşamış və fəaliyyət göstərmişdir.
 

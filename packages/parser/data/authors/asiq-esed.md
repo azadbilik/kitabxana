@@ -38,6 +38,9 @@ bioSources:
   en:
     wiki: az
     title: Aşıq Əsəd
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ashik_Asad.png/330px-Ashik_Asad.png"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Ashik_Asad.png"
+portraitCredit: "Unknown photographer, before 1938 · Public domain"
 ---
 **Aşıq Əsəd** (*Rzayev Əsəd Əhməd oğlu*) — ustad aşıq, Azərbaycan Yazıçılar Birliyinin üzvü.
 

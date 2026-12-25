@@ -25,6 +25,9 @@ bioSources:
   az:
     wiki: az
     title: Bəhmənyar
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%C4%B0smailiyye_palace_Bust_of_Bahmanyar_Al-Azerbaijani.JPG/330px-%C4%B0smailiyye_palace_Bust_of_Bahmanyar_Al-Azerbaijani.JPG"
+portraitSource: "https://commons.wikimedia.org/wiki/File:%C4%B0smailiyye_palace_Bust_of_Bahmanyar_Al-Azerbaijani.JPG"
+portraitCredit: "Urek Meniashvili, 2013 · CC BY-SA 3.0"
 ---
 **Əbülhəsən Bəhmənyar ibn Mərzban əl-Azərbaycani** — Şərq peripatetizminin nümayəndələrindən biri, Azərbaycan fəlsəfi məktəbinin banisi, İbn Sinanın şagirdi. Doğum yeri naməlum olan filosof mənbələrdə bir qayda olaraq *"əl-Azərbaycani"* kimi xatırlanır və Azərbaycandan olması vurğulanır. Şagirdi Zəhirəddin əl-Beyhəqi filosofun Azərbaycandan olmasını xüsusilə qeyd edir. Bəzi mənbələr onun əvvəllər zərdüşt olduğunu, daha sonra İslamı qəbul edib Müsəlman olduğunu qeyd edirlər. Bəhmənyar Azərbaycani əksər şərq peripatetikləri kimi öz əsərlərini ərəb dilində yazmışdır. Təkcə Azərbaycanda deyil, ümumilikdə Şərq fəlsəfəsi tarixində yaradıcılığı böyük əhəmiyyətə malik olan filosof həm də yetişdirdiyi dəyərli alimlərlə öz məktəbini yaratmışdır.
 

@@ -27,6 +27,9 @@ bioSources:
   en:
     wiki: en
     title: Nigar Rafibeyli
+portraitUrl: "https://kitabxana.az/portraits/nigar-refibeyli.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2013-1088.jpg"
+portraitCredit: "Post of Azerbaijan/Azermarka, 2013, cropped · Public domain"
 ---
 **Nigar Xudadat qızı Rəfibəyli** — azərbaycanlı şair, tərcüməçi, 1934-cü ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycan SSR xalq şairəsi (1981), Azərbaycan SSR əməkdar mədəniyyət işçisi (1967).
 

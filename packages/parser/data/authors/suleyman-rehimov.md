@@ -41,6 +41,9 @@ bioSources:
   en:
     wiki: en
     title: Suleyman Rahimov
+portraitUrl: "https://kitabxana.az/portraits/suleyman-rehimov.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Azerbaijani_poets,_writers_and_literary_critics_in_1938.jpg"
+portraitCredit: "Unknown photographer, 1938, cropped from a group photograph · Public domain"
 ---
 **Süleyman Hüseyn oğlu Rəhimov** — Azərbaycan-sovet yazıçısı, nasiri, siyasətçisi, 1938-ci ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycan SSR xalq yazıçısı (1960), Sosialist Əməyi Qəhrəmanı (1975).
 

@@ -48,6 +48,9 @@ bioSources:
   en:
     wiki: az
     title: Nişat Şirvani
+portraitUrl: "https://kitabxana.az/portraits/nisat-sirvani.jpg"
+portraitSource: "https://az.wikipedia.org/wiki/Fayl:Ni%C5%9Fat_%C5%9Eirvaninin_%C5%9Eamax%C4%B1dak%C4%B1_barelyefi.jpg"
+portraitCredit: "Interfase, 2015, cropped · Public domain"
 ---
 Ağaməsihlə onun həməsr olduğu əşarından görünür. Məlum olduğuna görə, hər iki şair ömürlərinin çoxunu başqa diyar və ölkələrdə səyyahlıqla keçiriblər və səyahət etdikləri vilayətlərin əksəri İran məmləkətində olan vilayətlər olubdur və İran şüəra və ürəfasından təhsili-kəmalat etmişlər.
 

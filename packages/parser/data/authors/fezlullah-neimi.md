@@ -13,6 +13,9 @@ wikidataId: Q254739
 status: DRAFT
 bioRu: "**Фазлуллах Наими** (Астрабади; около 1340 — 1394) — основатель хуруфизма, учитель Насими, казнён близ Нахчывана. Его «Джавиданнаме» написана на персидском языке. Пока на сайте есть первые пятнадцать глав в турецком переводе (Кемаль Кемалоглу по переводу Фериштезаде 1430 года); азербайджанский текст будет добавлен позже."
 bioEn: "Fazlallah Astarabadi, known as Naimi (c. 1340–1394), founder of Hurufism and teacher of Nasimi, executed near Nakhchivan. His «Javidannama» was written in Persian. For now the site has its first fifteen chapters in Turkish (Kemal Kemaloğlu's version of Firishtazade's 1430 Turkish translation); the Azerbaijani text is still to come."
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nizami_ad%C4%B1na_%C6%8Fd%C9%99biyyat_Muzeyinin_binas%C4%B1n%C4%B1n_p%C9%99nc%C9%99r%C9%99sind%C9%99_F%C9%99zlullah_N%C9%99imi_r%C9%99smi_%281%29.JPG/330px-Nizami_ad%C4%B1na_%C6%8Fd%C9%99biyyat_Muzeyinin_binas%C4%B1n%C4%B1n_p%C9%99nc%C9%99r%C9%99sind%C9%99_F%C9%99zlullah_N%C9%99imi_r%C9%99smi_%281%29.JPG"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Nizami_ad%C4%B1na_%C6%8Fd%C9%99biyyat_Muzeyinin_binas%C4%B1n%C4%B1n_p%C9%99nc%C9%99r%C9%99sind%C9%99_F%C9%99zlullah_N%C9%99imi_r%C9%99smi_(1).JPG"
+portraitCredit: "Samral, 2015 · CC BY-SA 4.0"
 ---
 **Fəzlullah ibn Əbi Məhəmməd Nəimi Təbrizi** — Hürufilik təriqətinin əsasını qoymuş sufi alim, şair, filosof.
 

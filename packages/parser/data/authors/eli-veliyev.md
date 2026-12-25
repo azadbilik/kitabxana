@@ -26,6 +26,9 @@ bioSources:
   en:
     wiki: en
     title: Ali Valiyev
+portraitUrl: "https://kitabxana.az/portraits/eli-veliyev.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Azerbaijani_poets,_writers_and_literary_critics_in_1938.jpg"
+portraitCredit: "Unknown photographer, 1938, cropped from a group photograph · Public domain"
 ---
 **Əli Qara oğlu Vəliyev** — nasir, Azərbaycan Yazıçılar Birliyinin üzvü (1937), Azərbaycan SSR xalq yazıçısı (1974), M.F.Axundov adına mükafat laureatı (1958).
 

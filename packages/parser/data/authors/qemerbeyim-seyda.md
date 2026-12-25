@@ -23,5 +23,8 @@ bioSources:
   en:
     wiki: en
     title: "Gamar Sheyda"
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gamar_Sheyda.jpg/330px-Gamar_Sheyda.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Gamar_Sheyda.jpg"
+portraitCredit: "Unknown photographer, before 1933 · Public domain"
 ---
 **Qəmərbəyim Şeyda** (Qəmərnisə bəyim Ata xan qızı Əbraxanova, 1881 – 15 aprel 1933) — Azərbaycan şairəsi və dramaturqu. Şuşada doğulub.

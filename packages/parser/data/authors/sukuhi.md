@@ -34,6 +34,9 @@ bioSources:
   en:
     wiki: az
     title: Mirzə Mehdi Şükuhi
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/az/thumb/3/31/Mirz%C9%99_Mehdi_%C5%9E%C3%BCkuhi.JPG/330px-Mirz%C9%99_Mehdi_%C5%9E%C3%BCkuhi.JPG"
+portraitSource: "https://az.wikipedia.org/wiki/Fayl:Mirz%C9%99_Mehdi_%C5%9E%C3%BCkuhi.JPG"
+portraitCredit: "Unknown artist · Public domain"
 ---
 **Mirzə Mehdi Şükuhi**—XIX əsr Azərbaycan şairi.
 

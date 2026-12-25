@@ -41,6 +41,9 @@ bioSources:
   en:
     wiki: en
     title: Izzeddin Hasanoghlu
+portraitUrl: "https://kitabxana.az/portraits/izzeddin-hasanoglu.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:%C4%B0zz%C9%99ddin_H%C9%99s%C9%99no%C4%9Flu.jpg"
+portraitCredit: "가웨인, 2026, cropped · CC0"
 ---
 **İzzəddin Həsənoğlu** — XIII–XIV əsrlərdə yaşayıb, yaratmış, azərbaycanca və farsca şeirlər yazmış sufi şair.
 

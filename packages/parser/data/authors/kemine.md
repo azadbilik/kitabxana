@@ -31,6 +31,9 @@ bioSources:
   en:
     wiki: en
     title: Fatma Khanum Kamina
+portraitUrl: "https://upload.wikimedia.org/wikipedia/az/e/ee/Fatma_xan%C4%B1m_K%C9%99min%C9%99.jpg"
+portraitSource: "https://az.wikipedia.org/wiki/Fayl:Fatma_xan%C4%B1m_K%C9%99min%C9%99.jpg"
+portraitCredit: "Unknown photographer · Public domain"
 ---
 **Fatma xanım Kəminə** — azərbaycanlı şairə. XIX əsr qadın aşıqlarındandır.
 

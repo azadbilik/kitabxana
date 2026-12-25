@@ -22,6 +22,9 @@ bioSources:
     wiki: en
     title: Mirza Abdul'Rahim Talibov Tabrizi
 bioRu: "**Абдуррахим-бек Талыбов** (1834, Тебриз — 1911, Темир-Хан-Шура) — писатель-просветитель и публицист, родившийся в Тебризе. Произведения писал на персидском языке; «Масалик аль-мухсинин» (1905) — одна из самых известных его книг."
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mirza-Abdul-Rahim-Talibov-Tabrizi_%28cropped%29.jpg/330px-Mirza-Abdul-Rahim-Talibov-Tabrizi_%28cropped%29.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Mirza-Abdul-Rahim-Talibov-Tabrizi_(cropped).jpg"
+portraitCredit: "Unknown photographer · Public domain"
 ---
 
 

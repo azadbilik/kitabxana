@@ -27,6 +27,9 @@ bioSources:
   en:
     wiki: en
     title: Mammad Araz
+portraitUrl: "https://kitabxana.az/portraits/memmed-araz.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2013-1119.jpg"
+portraitCredit: "Post of Azerbaijan/Azermarka, 2013, cropped · Public domain"
 ---
 **Məmməd Araz** (doğum adı: **Məmməd İnfil oğlu İbrahimov**) — Azərbaycan şairi, tərcüməçi, publisist, 1957-ci ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycan Respublikasının xalq şairi (1991), "İstiqlal" ordeni laureatı.
 

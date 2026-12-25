@@ -29,6 +29,9 @@ bioSources:
   ru:
     wiki: ru
     title: Яхья ас-Сухраварди
+portraitUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Shahab_al-Din_Suhrawardi.jpg/330px-Shahab_al-Din_Suhrawardi.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Shahab_al-Din_Suhrawardi.jpg"
+portraitCredit: "Unknown artist · Public domain"
 ---
 **Şihabəddin Yəhya Sührəvərdi** — XII əsr İran (fars) və Azərbaycan filosofu, sufi, İşraqilik fəlsəfi məktəbinin banisi. İslam mistisizminin ən mühüm nümayəndələrindən biri olan Sührəvərdi eyni zamanda *"Şeyx əl-Məqtul"* və *"Şeyx əl-İşraq"* ləqəbləriylə də tanınmışdır.
 

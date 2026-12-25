@@ -47,6 +47,9 @@ bioSources:
   en:
     wiki: en
     title: Qatran Tabrizi
+portraitUrl: "https://kitabxana.az/portraits/qatran.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7%D0%B8_%D0%93%D0%B0%D1%82%D1%80%D0%B0%D0%BD_(%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82).jpg"
+portraitCredit: "N. Mishurov, USSR envelope, 1985, cropped · Public domain"
 ---
 XI əsrdə yaşamış Qətran Təbrizinin (1012–1081) ana dili fars dili olmuşdur. Onun bizə gəlib çatmış "Divan"ı əsas etibarilə dövrün hökmdarlarına yazılmış mədhiyyə-qəsidələrdən ibarətdir. Bizə gəlib çatmamış əsərləri arasına "Təfasir fil-lüğətil-fürs" (Fars dilinin izahlı lüğəti), "Qövsnamə" (və ya Quşnamə) və "Vamiq və Əzra" əsərləri daxildir.
 

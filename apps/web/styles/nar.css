@@ -1204,6 +1204,8 @@
   display:       block;
   border-radius: 50%;
   object-fit:    cover;
+  /* Heads sit in the upper half of a tall picture; a crop from the middle cuts them */
+  object-position: 50% 20%;
   background:    var(--surf-2);
 }
 :root .author-portrait-img--lg { width: 9rem; height: 9rem; }

@@ -28,6 +28,9 @@ bioSources:
   en:
     wiki: en
     title: Ilyas Afandiyev
+portraitUrl: "https://kitabxana.az/portraits/ilyas-efendiyev.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2014-1157.jpg"
+portraitCredit: "Post of Azerbaijan/Azermarka, 2014, cropped · Public domain"
 ---
 **İlyas Məhəmməd oğlu Əfəndiyev** — nasir, dramaturq, 1940-cı ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycan SSR xalq yazıçısı (1979), Azərbaycan SSR Dövlət mükafatı laureatı (1972).
 

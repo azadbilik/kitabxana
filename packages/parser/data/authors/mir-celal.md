@@ -27,6 +27,9 @@ bioSources:
   en:
     wiki: en
     title: Mir Jalal Pashayev
+portraitUrl: "https://kitabxana.az/portraits/mir-celal.jpg"
+portraitSource: "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2008-847.jpg"
+portraitCredit: "Kh. Mirzoyev/Azermarka, 2008, cropped · Public domain"
 ---
 **Mir Cəlal** — yazıçı, ədəbiyyatşünas, filologiya elmləri doktoru (1947), professor (1948), 1934-cü ildən Azərbaycan Yazıçılar Birliyinin üzvü, Azərbaycan SSR əməkdar elm xadimi (1969), laureatı (1968).
 
