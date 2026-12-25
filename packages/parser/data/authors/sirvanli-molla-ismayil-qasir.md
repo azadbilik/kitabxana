@@ -3,7 +3,8 @@ slug: sirvanli-molla-ismayil-qasir
 nameAz: Şirvanlı Molla İsmayıl Qasır
 nameRu: Молла Исмаил Касир из Ширвана
 nameEn: Molla Ismayil Qasir of Shirvan
-diedBefore: 1956
+bornYear: 1805
+diedYear: 1900
 type: POET
 writingLangs:
   - AZ_ARABIC
