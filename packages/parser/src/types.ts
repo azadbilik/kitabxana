@@ -75,6 +75,8 @@ export interface AuthorFrontmatter {
   bornYearApprox?: boolean;
   diedYear?: number;
   diedYearApprox?: boolean;
+  /** Died before this year, when no death year is known (see isPublicDomain) */
+  diedBefore?: number;
   bornPlace?: string;
   diedPlace?: string;
   type: AuthorType;
@@ -178,6 +180,8 @@ export interface ScrapedAuthor {
   bornYearApprox?: boolean;
   diedYear?: number;
   diedYearApprox?: boolean;
+  /** Died before this year, when no death year is known (see isPublicDomain) */
+  diedBefore?: number;
   bornPlace?: string;
   diedPlace?: string;
   type: AuthorType;

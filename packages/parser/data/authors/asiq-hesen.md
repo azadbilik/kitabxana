@@ -3,6 +3,7 @@ slug: asiq-hesen
 nameAz: "Aşıq Həsən"
 nameRu: "Ашыг Гасан"
 nameEn: "Ashyg Hasan"
+diedBefore: 1901
 type: POET
 period: "XIX əsr"
 writingLangs:

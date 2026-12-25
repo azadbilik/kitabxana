@@ -3,6 +3,7 @@ slug: elimehemmed-fena
 nameAz: "Əliməhəmməd Fəna"
 nameRu: "Алимагаммад Фана"
 nameEn: "Alimahammad Fana"
+diedBefore: 1956
 type: POET
 period: "XIX–XX əsr"
 writingLangs:

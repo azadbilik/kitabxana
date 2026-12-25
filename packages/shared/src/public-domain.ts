@@ -3,6 +3,11 @@
  * is offered only for authors in the public domain by life + 70: protection runs to the
  * end of the 70th year after death, so in 2026 an author who died in 1955 or earlier is free.
  *
+ * Where the sources give no death year but do say the author died before some year ("lived in
+ * the 19th century", "did not live to see 1956"), `diedBefore` holds that year and the author
+ * counts as having died in the year before it. Only the parser's files carry it so far, so it
+ * opens a text to the dataset export, not to the site's downloads.
+ *
  * Without a death year an author is public domain only when nobody could still be under
  * copyright: born at least MAX_LIFESPAN + 70 years before the current year, or, with no
  * birth year either, active (per the `period`, e.g. "XV-XVI əsr") in a century that ended
@@ -16,6 +21,8 @@ export const MAX_LIFESPAN_YEARS = 110;
 export interface AuthorLifespan {
   bornYear?: number | null;
   diedYear?: number | null;
+  /** The author died before this year; used when no death year is known */
+  diedBefore?: number | null;
   /** Centuries in Roman numerals, e.g. "XIX əsr" or "XV-XVI əsr" */
   period?: string | null;
 }
@@ -40,6 +47,7 @@ export function latestCentury(period: string | null | undefined): number | null 
 
 export function isPublicDomain(author: AuthorLifespan, year = new Date().getFullYear()): boolean {
   if (author.diedYear != null) return author.diedYear + COPYRIGHT_TERM_YEARS < year;
+  if (author.diedBefore != null) return author.diedBefore - 1 + COPYRIGHT_TERM_YEARS < year;
   const margin = MAX_LIFESPAN_YEARS + COPYRIGHT_TERM_YEARS;
   if (author.bornYear != null) return author.bornYear + margin < year;
   const century = latestCentury(author.period);

@@ -4,6 +4,7 @@ wikidataId: Q12842426
 nameAz: Mücrüm Kərim
 nameRu: Мюджрюм Керим
 nameEn: Mujrim Karim
+diedBefore: 1901
 type: POET
 period: XIX əsr
 writingLangs:

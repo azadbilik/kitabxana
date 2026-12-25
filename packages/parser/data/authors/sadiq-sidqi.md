@@ -4,6 +4,7 @@ nameAz: "Sadıq Sidqi"
 nameRu: "Садыг Сидги"
 nameEn: "Sadyg Sidgi"
 bornYear: 1857
+diedBefore: 1956
 type: POET
 period: "XIX–XX əsr"
 writingLangs:

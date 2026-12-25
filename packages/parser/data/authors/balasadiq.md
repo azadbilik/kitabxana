@@ -3,6 +3,7 @@ slug: balasadiq
 nameAz: "Balasadıq"
 nameRu: "Баласадыг"
 nameEn: "Balasadyg"
+diedBefore: 1901
 type: POET
 period: "XIX əsr"
 writingLangs:

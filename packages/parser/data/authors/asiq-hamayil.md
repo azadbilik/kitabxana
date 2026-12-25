@@ -3,6 +3,7 @@ slug: asiq-hamayil
 nameAz: Aşıq Hamayıl
 nameRu: Ашуг Гамайыл
 nameEn: Ashiq Hamayil
+diedBefore: 1956
 type: POET
 period: XIX əsr
 writingLangs:

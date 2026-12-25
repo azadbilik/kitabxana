@@ -3,6 +3,7 @@ slug: musa-qemli
 nameAz: "Musa Qəmli"
 nameRu: "Муса Гамли"
 nameEn: "Musa Gamli"
+diedBefore: 1951
 type: POET
 period: "XIX–XX əsr"
 writingLangs:

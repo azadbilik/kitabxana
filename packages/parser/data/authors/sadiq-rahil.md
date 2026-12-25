@@ -3,6 +3,7 @@ slug: sadiq-rahil
 nameAz: "Sadıq Rahil"
 nameRu: "Садыг Рагил"
 nameEn: "Sadyg Rahil"
+diedBefore: 1956
 type: POET
 period: "XIX–XX əsr"
 writingLangs:

@@ -3,6 +3,7 @@ slug: curmi
 nameAz: "Cürmi"
 nameRu: "Джурми"
 nameEn: "Jurmi"
+diedBefore: 1956
 type: POET
 period: "XIX əsr"
 writingLangs:

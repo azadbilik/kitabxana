@@ -4,6 +4,7 @@ wikidataId: Q16366518
 nameAz: Dəllək Murad
 nameRu: Дяллак Мурад
 nameEn: Dallak Murad
+diedBefore: 1801
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -14,7 +14,7 @@ import { sourceKey, type TranscribedBook } from './scrape-transcribed';
  * The rule is stricter than the site's: the site shows texts it may not republish, this only
  * takes what anyone may reuse.
  * - Originals: the author is public domain by life + 70 (isPublicDomain, the rule the site's
- *   downloads use). Translation-only works (empty body) are skipped.
+ *   downloads use; an author file's `diedBefore` counts here, though the site does not read it). Translation-only works (empty body) are skipped.
  * - Translations: only by translators listed in data/config/translators-pd.json with a death
  *   year that passes the same rule. Translators' dates are not in the translation files, and most
  *   translators are modern, so a translation is out unless someone checked it in.
@@ -331,6 +331,7 @@ export const exportDatasetCommand = new Command('export-dataset')
           born_year_approx: !!a.bornYearApprox,
           died_year: a.diedYear ?? null,
           died_year_approx: !!a.diedYearApprox,
+          died_before: a.diedBefore ?? null,
           type: a.type ?? null,
           period: a.period ?? null,
           writing_langs: a.writingLangs ?? [],

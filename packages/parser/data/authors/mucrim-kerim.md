@@ -3,6 +3,7 @@ slug: mucrim-kerim
 nameAz: Vardanlı Mücrim Kərim
 nameRu: Муджрим Керим из Вардана
 nameEn: Mujrim Karim of Vardan
+diedBefore: 1901
 type: POET
 period: XIX əsr
 wikidataId: Q8009236

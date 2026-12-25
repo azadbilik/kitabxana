@@ -4,6 +4,7 @@ wikidataId: Q111416286
 nameAz: Ləzgi Əhməd
 nameRu: Лезги Ахмед
 nameEn: Lezgi Ahmed
+diedBefore: 1801
 type: POET
 writingLangs:
   - AZ_ARABIC

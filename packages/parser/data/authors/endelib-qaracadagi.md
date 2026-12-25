@@ -4,6 +4,7 @@ wikidataId: Q8007693
 nameAz: Əndəlib Qaracadaği
 nameRu: Андалиб Караджадаги
 nameEn: Andalib Garajadaghi
+diedBefore: 1901
 type: POET
 period: XVIII-XIX əsr
 writingLangs:

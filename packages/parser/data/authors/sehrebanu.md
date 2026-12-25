@@ -3,6 +3,7 @@ slug: sehrebanu
 nameAz: "Şəhrəbanu"
 nameRu: "Шаграбану"
 nameEn: "Shahrabanu"
+diedBefore: 1956
 type: POET
 period: "XIX əsr"
 writingLangs:
