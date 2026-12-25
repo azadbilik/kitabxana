@@ -55,7 +55,8 @@ export async function getLabels(locale: string): Promise<Labels> {
     langIn: pick(LANGS, labels, 'lang_in'),
     lifeYears: (a) => {
       const born = a.bornYear ? `${a.bornYearApprox ? '~' : ''}${a.bornYear}` : null;
-      const died = a.diedYear ? `${a.diedYearApprox ? '~' : ''}${a.diedYear}` : null;
+      // Both years rough: one tilde stands for the pair («~1790 — 1848», not «~1790 — ~1848»)
+      const died = a.diedYear ? `${a.diedYearApprox && !(a.bornYear && a.bornYearApprox) ? '~' : ''}${a.diedYear}` : null;
       if (born && died) return `${born} — ${died}`;
       if (born) return `${authors('born')} ${born}`;
       if (died) return `${authors('died')} ${died}`;

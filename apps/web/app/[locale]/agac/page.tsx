@@ -24,7 +24,8 @@ const lang = (locale: string) => (locale === 'ru' || locale === 'en' ? locale : 
 
 function lifeYears(a: TreeAuthor, l: 'az' | 'ru' | 'en') {
   const b = a.bornYear ? `${a.bornYearApprox ? '~' : ''}${a.bornYear}` : '';
-  const d = a.diedYear ? `${a.diedYearApprox ? '~' : ''}${a.diedYear}` : '';
+  // Both years rough: one tilde stands for the pair
+  const d = a.diedYear ? `${a.diedYearApprox && !(a.bornYear && a.bornYearApprox) ? '~' : ''}${a.diedYear}` : '';
   if (b && d) return `${b}–${d}`;
   if (b) return `${{ az: 'd.', ru: 'род.', en: 'b.' }[l]} ${b}`;
   if (d) return `${{ az: 'ö.', ru: 'ум.', en: 'd.' }[l]} ${d}`;
