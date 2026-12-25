@@ -3,6 +3,7 @@ slug: qayibi-el-sairi
 nameAz: Qayıbi
 nameRu: Гаиби
 nameEn: Qayibi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: mehemmedeli-bey-mecruh
 nameAz: Qaradonlu Məhəmmədəli bəy Məcruh
 nameRu: Мухаммедали бек Маджрух из Карадонлу
 nameEn: Mohammadali bey Majrukh of Qaradonlu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

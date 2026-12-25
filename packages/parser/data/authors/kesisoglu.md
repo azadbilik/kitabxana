@@ -3,6 +3,7 @@ slug: kesisoglu
 nameAz: Keşişoğlu
 nameRu: Кешишоглу
 nameEn: Keshishoghlu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

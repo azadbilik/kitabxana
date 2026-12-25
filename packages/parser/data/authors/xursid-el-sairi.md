@@ -3,6 +3,7 @@ slug: xursid-el-sairi
 nameAz: Xurşid
 nameRu: Хуршид
 nameEn: Khurshid
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

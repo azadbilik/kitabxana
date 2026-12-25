@@ -3,6 +3,7 @@ slug: kerem
 nameAz: Kərəm
 nameRu: Керем
 nameEn: Karam
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

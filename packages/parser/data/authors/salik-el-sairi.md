@@ -3,6 +3,7 @@ slug: salik-el-sairi
 nameAz: Salik
 nameRu: Салик
 nameEn: Salik
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: mahtab-xanim
 nameAz: Mahtab xanım Şəkili
 nameRu: Махтаб-ханум Шекинская
 nameEn: Mahtab khanum of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

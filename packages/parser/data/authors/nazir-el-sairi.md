@@ -3,6 +3,7 @@ slug: nazir-el-sairi
 nameAz: Nazir
 nameRu: Назир
 nameEn: Nazir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

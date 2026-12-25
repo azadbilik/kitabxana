@@ -3,6 +3,7 @@ slug: semed-efendi-mehzun
 nameAz: Dəhnəli Səməd əfəndi Məhzun
 nameRu: Самед эфенди Махзун из Дахны
 nameEn: Samad efendi Mahzun of Dahna
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

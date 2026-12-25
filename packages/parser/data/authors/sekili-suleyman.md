@@ -3,6 +3,7 @@ slug: sekili-suleyman
 nameAz: Şəkili Süleyman
 nameRu: Сулейман из Шеки
 nameEn: Suleyman of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

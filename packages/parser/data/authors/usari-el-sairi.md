@@ -3,6 +3,7 @@ slug: usari-el-sairi
 nameAz: Üşarı
 nameRu: Ушары
 nameEn: Ushari
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

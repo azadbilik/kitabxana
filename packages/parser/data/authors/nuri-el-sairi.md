@@ -3,6 +3,7 @@ slug: nuri-el-sairi
 nameAz: Nuri
 nameRu: Нури
 nameEn: Nuri
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

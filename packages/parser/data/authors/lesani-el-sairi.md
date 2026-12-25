@@ -3,6 +3,7 @@ slug: lesani-el-sairi
 nameAz: Ləsani
 nameRu: Лесани
 nameEn: Lasani
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

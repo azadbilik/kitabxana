@@ -3,6 +3,7 @@ slug: letif-qas
 nameAz: Şəkili Lətif Naqqaş
 nameRu: Латиф Наггаш из Шеки
 nameEn: Latif Naqqash of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

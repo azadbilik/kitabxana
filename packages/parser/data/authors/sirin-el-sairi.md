@@ -3,6 +3,7 @@ slug: sirin-el-sairi
 nameAz: Şirin
 nameRu: Ширин
 nameEn: Shirin
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: salahli-eli-aga-alem
 nameAz: Salahlı Əli ağa Aləm
 nameRu: Али ага Алям из Салахлы
 nameEn: Ali Agha Alam of Salahli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

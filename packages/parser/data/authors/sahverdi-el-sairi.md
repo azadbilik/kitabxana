@@ -3,6 +3,7 @@ slug: sahverdi-el-sairi
 nameAz: Şahverdi
 nameRu: Шахверди
 nameEn: Shahverdi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

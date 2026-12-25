@@ -3,6 +3,7 @@ slug: balamli-memi
 nameAz: Balamlı Məmi
 nameRu: Мами из Баламлы
 nameEn: Mami of Balamli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

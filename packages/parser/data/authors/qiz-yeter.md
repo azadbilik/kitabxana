@@ -3,6 +3,7 @@ slug: qiz-yeter
 nameAz: Qız Yetər
 nameRu: Гыз Етер
 nameEn: Qiz Yetar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

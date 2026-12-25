@@ -3,6 +3,7 @@ slug: xanlar-xani
 nameAz: Xanlar Xanı
 nameRu: Ханлар Ханы
 nameEn: Khanlar Khani
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

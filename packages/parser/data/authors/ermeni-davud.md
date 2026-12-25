@@ -3,6 +3,7 @@ slug: ermeni-davud
 nameAz: Erməni Davud
 nameRu: Эрмени Давуд
 nameEn: Armenian Davud
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

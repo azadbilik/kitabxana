@@ -3,6 +3,7 @@ slug: xiyaxli-ebdi
 nameAz: Xıyaxlı Əbdi
 nameRu: Абди из Хыяха
 nameEn: Abdi of Khiyakh
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

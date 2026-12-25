@@ -3,6 +3,7 @@ slug: cakirli-abdulla
 nameAz: Cakırlı Abdulla
 nameRu: Абдулла из Джакырлы
 nameEn: Abdulla of Cakirli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

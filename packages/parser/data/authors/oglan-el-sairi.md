@@ -3,6 +3,7 @@ slug: oglan-el-sairi
 nameAz: Oğlan
 nameRu: Оглан
 nameEn: Oghlan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

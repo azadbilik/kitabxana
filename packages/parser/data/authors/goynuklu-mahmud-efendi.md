@@ -3,6 +3,7 @@ slug: goynuklu-mahmud-efendi
 nameAz: Göynüklü Mahmud əfəndi
 nameRu: Махмуд эфенди из Гёйнюка
 nameEn: Mahmud Efendi of Goynuk
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

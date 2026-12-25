@@ -3,6 +3,7 @@ slug: keliberli-asiq-eli
 nameAz: Kəlibərli Aşıq Əli
 nameRu: Ашуг Али из Келибера
 nameEn: Ashiq Ali of Kalibar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

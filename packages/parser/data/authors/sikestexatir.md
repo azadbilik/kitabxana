@@ -3,6 +3,7 @@ slug: sikestexatir
 nameAz: Şikəstəxatir
 nameRu: Шикестехатир
 nameEn: Shikastakhatir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

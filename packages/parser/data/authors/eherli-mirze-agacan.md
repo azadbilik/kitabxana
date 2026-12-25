@@ -3,6 +3,7 @@ slug: eherli-mirze-agacan
 nameAz: Əhərli Mirzə Ağacan
 nameRu: Мирза Агаджан из Ахара
 nameEn: Mirza Aghajan of Ahar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

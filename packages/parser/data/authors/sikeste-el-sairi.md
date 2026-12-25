@@ -3,6 +3,7 @@ slug: sikeste-el-sairi
 nameAz: Şikəstə
 nameRu: Шикесте
 nameEn: Shikasta
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

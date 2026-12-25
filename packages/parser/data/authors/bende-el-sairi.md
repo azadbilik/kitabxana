@@ -3,6 +3,7 @@ slug: bende-el-sairi
 nameAz: Bəndə
 nameRu: Бенде
 nameEn: Banda
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

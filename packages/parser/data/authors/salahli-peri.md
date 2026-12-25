@@ -3,6 +3,7 @@ slug: salahli-peri
 nameAz: Salahlı Ağ Qız Oğlu Pəri
 nameRu: 'Пери, сын Аг Гыз, из Салахлы'
 nameEn: Peri Ag Qiz Oglu of Salahli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

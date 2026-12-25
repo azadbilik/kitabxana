@@ -3,6 +3,7 @@ slug: kemter-el-sairi
 nameAz: Kəmtər
 nameRu: Кемтер
 nameEn: Kamtar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: sekili-osman-bicare
 nameAz: Şəkili Osman Biçarə
 nameRu: Осман (Бичаре) из Шеки
 nameEn: Osman Bicara of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

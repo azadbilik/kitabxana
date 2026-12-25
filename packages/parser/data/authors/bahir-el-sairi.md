@@ -3,6 +3,7 @@ slug: bahir-el-sairi
 nameAz: Bahir
 nameRu: Бахир
 nameEn: Bahir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

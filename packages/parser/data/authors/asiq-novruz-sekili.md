@@ -3,6 +3,7 @@ slug: asiq-novruz-sekili
 nameAz: Şəkili Aşıq Novruz
 nameRu: Ашуг Новруз из Шеки
 nameEn: Ashiq Novruz of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

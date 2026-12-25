@@ -3,6 +3,7 @@ slug: talib-el-sairi
 nameAz: Talib
 nameRu: Талиб
 nameEn: Talib
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: asiqli-aslan
 nameAz: Aşıqlı Aslan
 nameRu: Ашыглы Аслан
 nameEn: Ashiqli Aslan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

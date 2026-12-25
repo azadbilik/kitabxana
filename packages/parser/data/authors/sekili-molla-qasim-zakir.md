@@ -3,6 +3,7 @@ slug: sekili-molla-qasim-zakir
 nameAz: Şəkili Molla Qasım Zakir
 nameRu: Молла Гасым Закир из Шеки
 nameEn: Molla Qasim Zakir of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

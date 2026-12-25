@@ -3,6 +3,7 @@ slug: feqir-el-sairi
 nameAz: Fəqir
 nameRu: Факир
 nameEn: Faqir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

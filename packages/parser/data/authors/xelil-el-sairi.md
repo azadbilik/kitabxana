@@ -3,6 +3,7 @@ slug: xelil-el-sairi
 nameAz: Xəlil
 nameRu: Халил
 nameEn: Khalil
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

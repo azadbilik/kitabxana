@@ -3,6 +3,7 @@ slug: polad-el-sairi
 nameAz: Polad
 nameRu: Полад
 nameEn: Polad
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

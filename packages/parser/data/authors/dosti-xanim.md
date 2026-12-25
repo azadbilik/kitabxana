@@ -3,6 +3,7 @@ slug: dosti-xanim
 nameAz: Dosti xanım
 nameRu: Дости-ханум
 nameEn: Dosti khanum
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: sah-semed
 nameAz: Şah Səməd
 nameRu: Шах Самед
 nameEn: Shah Samad
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

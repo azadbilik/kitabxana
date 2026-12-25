@@ -3,6 +3,7 @@ slug: hapitli-molla-kazim
 nameAz: Hapıtlı Molla Kazım
 nameRu: Молла Казым из Хапыта
 nameEn: Molla Kazim of Hapit
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

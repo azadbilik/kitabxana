@@ -3,6 +3,7 @@ slug: derdli-mehemmed
 nameAz: Dərdli Məhəmməd
 nameRu: Дердли Мухаммед
 nameEn: Dardli Mohammad
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

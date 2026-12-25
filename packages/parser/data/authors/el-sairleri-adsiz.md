@@ -3,6 +3,7 @@ slug: el-sairleri-adsiz
 nameAz: Adsız el şairləri
 nameRu: Безымянные народные поэты
 nameEn: Anonymous folk poets
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: sekili-lele
 nameAz: Şəkili Lələ
 nameRu: Лела из Шеки
 nameEn: Lala of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

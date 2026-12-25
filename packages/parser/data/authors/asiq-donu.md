@@ -3,6 +3,7 @@ slug: asiq-donu
 nameAz: Aşıq Dönü
 nameRu: Ашуг Дёню
 nameEn: Ashiq Donu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

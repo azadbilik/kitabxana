@@ -3,6 +3,7 @@ slug: mehmani-el-sairi
 nameAz: Mehmani
 nameRu: Мехмани
 nameEn: Mehmani
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

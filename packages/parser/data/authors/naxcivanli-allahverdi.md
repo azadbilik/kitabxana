@@ -3,6 +3,7 @@ slug: naxcivanli-allahverdi
 nameAz: Naxçıvanlı Allahverdi
 nameRu: Аллахверди из Нахичевани
 nameEn: Allahverdi of Nakhchivan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: aslan-el-sairi
 nameAz: Aslan
 nameRu: Аслан
 nameEn: Aslan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

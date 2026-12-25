@@ -3,6 +3,7 @@ slug: resul-dulger
 nameAz: Şəkili Rəsul (Dülgər)
 nameRu: Расул (Дюльгер) из Шеки
 nameEn: Rasul (Dulgar) of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

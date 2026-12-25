@@ -3,6 +3,7 @@ slug: koycek-el-sairi
 nameAz: Köyçək
 nameRu: Кёйчек
 nameEn: Koycak
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

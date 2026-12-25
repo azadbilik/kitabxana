@@ -3,6 +3,7 @@ slug: seydayi-el-sairi
 nameAz: Şeydayi
 nameRu: Шейдаи
 nameEn: Sheydayi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

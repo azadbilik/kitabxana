@@ -3,6 +3,7 @@ slug: muskurlu-mustafa
 nameAz: Muskurlu Mustafa
 nameRu: Мустафа из Мускура
 nameEn: Mustafa of Muskur
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

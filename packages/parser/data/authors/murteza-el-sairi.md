@@ -3,6 +3,7 @@ slug: murteza-el-sairi
 nameAz: Mürtəza
 nameRu: Муртаза
 nameEn: Murtaza
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

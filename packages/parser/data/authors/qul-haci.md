@@ -3,6 +3,7 @@ slug: qul-haci
 nameAz: Qul Hacı
 nameRu: Гул Гаджи
 nameEn: Qul Haji
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

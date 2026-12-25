@@ -3,6 +3,7 @@ slug: ibrahim-bey-xelili
 nameAz: İbrahim bəy Xəlili
 nameRu: Ибрагим бек Хелили
 nameEn: Ibrahim Bey Khalili
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

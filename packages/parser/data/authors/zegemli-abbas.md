@@ -3,6 +3,7 @@ slug: zegemli-abbas
 nameAz: Zəgəmli Abbas
 nameRu: Аббас из Загема
 nameEn: Abbas of Zagam
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

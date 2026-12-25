@@ -3,6 +3,7 @@ slug: muznib-el-sairi
 nameAz: Müznib
 nameRu: Мюзниб
 nameEn: Muznib
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

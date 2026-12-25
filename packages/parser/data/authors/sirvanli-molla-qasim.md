@@ -3,6 +3,7 @@ slug: sirvanli-molla-qasim
 nameAz: Şirvanlı Molla Qasım
 nameRu: Молла Гасым из Ширвана
 nameEn: Molla Qasim of Shirvan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: muhterem-el-sairi
 nameAz: Mühtərəm
 nameRu: Мухтарам
 nameEn: Muhtaram
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

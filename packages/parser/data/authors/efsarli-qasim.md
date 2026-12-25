@@ -3,6 +3,7 @@ slug: efsarli-qasim
 nameAz: Əfşarlı Əfşar Qasım
 nameRu: Гасым Афшар из Афшара
 nameEn: Afshar Qasim of Afshar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

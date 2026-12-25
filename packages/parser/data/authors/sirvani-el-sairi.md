@@ -3,6 +3,7 @@ slug: sirvani-el-sairi
 nameAz: Şirvani
 nameRu: Ширвани
 nameEn: Shirvani
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

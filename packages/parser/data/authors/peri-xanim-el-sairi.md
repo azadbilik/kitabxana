@@ -3,6 +3,7 @@ slug: peri-xanim-el-sairi
 nameAz: Pəri xanım
 nameRu: Пери ханым
 nameEn: Peri Khanim
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

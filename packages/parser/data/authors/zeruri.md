@@ -3,6 +3,7 @@ slug: zeruri
 nameAz: Zəruri
 nameRu: Зарури
 nameEn: Zaruri
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

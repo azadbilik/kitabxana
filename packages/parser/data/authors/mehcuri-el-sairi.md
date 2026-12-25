@@ -3,6 +3,7 @@ slug: mehcuri-el-sairi
 nameAz: Məhcuri
 nameRu: Мехджури
 nameEn: Mahjuri
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

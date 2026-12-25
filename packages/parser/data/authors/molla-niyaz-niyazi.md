@@ -3,6 +3,7 @@ slug: molla-niyaz-niyazi
 nameAz: Ərəşli Molla Niyaz Niyazi
 nameRu: Молла Ниаз Ниязи из Эреша
 nameEn: Molla Niyaz Niyazi of Arash
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

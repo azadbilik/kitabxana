@@ -3,6 +3,7 @@ slug: picaqcili-qedir-efendi
 nameAz: Piçaqçılı Qədir Əfəndi
 nameRu: Кадир эфенди из Пичагчи
 nameEn: Qadir efendi of Pichaqchi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: eli-el-sairi
 nameAz: Əli
 nameRu: Али
 nameEn: Ali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

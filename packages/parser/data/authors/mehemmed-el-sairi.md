@@ -3,6 +3,7 @@ slug: mehemmed-el-sairi
 nameAz: Məhəmməd
 nameRu: Мухаммед
 nameEn: Mohammad
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

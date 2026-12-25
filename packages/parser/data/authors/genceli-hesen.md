@@ -3,6 +3,7 @@ slug: genceli-hesen
 nameAz: Gəncəli Həsən
 nameRu: Хасан из Гянджи
 nameEn: Hasan of Ganja
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

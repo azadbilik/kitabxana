@@ -3,6 +3,7 @@ slug: musqulu-ibrahim
 nameAz: Musqulu İbrahim
 nameRu: Ибрагим из Мускула
 nameEn: Ibrahim of Musqul
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

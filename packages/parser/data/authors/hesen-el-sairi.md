@@ -3,6 +3,7 @@ slug: hesen-el-sairi
 nameAz: Həsən
 nameRu: Хасан
 nameEn: Hasan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

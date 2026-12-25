@@ -3,6 +3,7 @@ slug: derbendli-agabey
 nameAz: Dərbəndli Ağabəy
 nameRu: Агабей из Дербента
 nameEn: Aghabey of Derbent
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

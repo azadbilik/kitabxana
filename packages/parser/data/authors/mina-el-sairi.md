@@ -3,6 +3,7 @@ slug: mina-el-sairi
 nameAz: Mina
 nameRu: Мина
 nameEn: Mina
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

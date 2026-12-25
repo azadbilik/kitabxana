@@ -3,6 +3,7 @@ slug: leyli-xanim
 nameAz: Leyli xanım
 nameRu: Лейли-ханум
 nameEn: Leyli khanum
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

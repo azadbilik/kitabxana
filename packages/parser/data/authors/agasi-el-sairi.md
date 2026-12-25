@@ -3,6 +3,7 @@ slug: agasi-el-sairi
 nameAz: Ağası
 nameRu: Агасы
 nameEn: Agasi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: hamidi-el-sairi
 nameAz: Hamidi
 nameRu: Хамиди
 nameEn: Hamidi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

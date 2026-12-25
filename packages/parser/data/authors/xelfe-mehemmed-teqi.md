@@ -3,6 +3,7 @@ slug: xelfe-mehemmed-teqi
 nameAz: Xəlfə Məhəmməd Təqi
 nameRu: Хелфе Мухаммед Тахи
 nameEn: Khalfa Mohammad Taghi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

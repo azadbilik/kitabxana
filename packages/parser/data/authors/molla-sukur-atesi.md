@@ -3,6 +3,7 @@ slug: molla-sukur-atesi
 nameAz: Cavanşirli Molla Şükür (Atəşi)
 nameRu: Молла Шукюр (Атеши) из Джаваншира
 nameEn: Molla Shukur (Atashi) of Javanshir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

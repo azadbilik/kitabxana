@@ -3,6 +3,7 @@ slug: vesfi-el-sairi
 nameAz: Vəsfi
 nameRu: Васфи
 nameEn: Vasfi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: govheri-el-sairi
 nameAz: Gövhəri
 nameRu: Гёвхери
 nameEn: Govhari
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

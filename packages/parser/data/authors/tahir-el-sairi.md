@@ -3,6 +3,7 @@ slug: tahir-el-sairi
 nameAz: Tahir
 nameRu: Тахир
 nameEn: Tahir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

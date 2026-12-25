@@ -3,6 +3,7 @@ slug: katibi-el-sairi
 nameAz: Katibi
 nameRu: Катиби
 nameEn: Katibi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

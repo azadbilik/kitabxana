@@ -3,6 +3,7 @@ slug: asiq-oglu
 nameAz: Aşıq oğlu
 nameRu: Ашуг оглы
 nameEn: Ashiq Oglu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

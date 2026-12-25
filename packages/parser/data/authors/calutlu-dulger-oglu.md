@@ -3,6 +3,7 @@ slug: calutlu-dulger-oglu
 nameAz: Calutlu Dülgər oğlu
 nameRu: Дюльгер оглы из Джалута
 nameEn: Dulgar Oglu of Calut
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

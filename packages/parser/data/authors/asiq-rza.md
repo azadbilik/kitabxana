@@ -3,6 +3,7 @@ slug: asiq-rza
 nameAz: Aşıq Rza
 nameRu: Ашуг Рза
 nameEn: Ashiq Rza
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

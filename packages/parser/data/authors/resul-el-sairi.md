@@ -3,6 +3,7 @@ slug: resul-el-sairi
 nameAz: Rəsul
 nameRu: Расул
 nameEn: Rasul
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

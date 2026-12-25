@@ -3,6 +3,7 @@ slug: kebirli-molla-heyder
 nameAz: Kəbirli Molla Heydər
 nameRu: Молла Гейдар из Кябира
 nameEn: Molla Heydar of Kabir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

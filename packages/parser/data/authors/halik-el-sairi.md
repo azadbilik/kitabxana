@@ -3,6 +3,7 @@ slug: halik-el-sairi
 nameAz: Halik
 nameRu: Халик
 nameEn: Halik
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

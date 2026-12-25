@@ -3,6 +3,7 @@ slug: heyderoglu-qurban-bey
 nameAz: Heydəroğlu Qurban Bəy
 nameRu: Курбан бек Гейдар оглы
 nameEn: Qurban bey Heydaroghlu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

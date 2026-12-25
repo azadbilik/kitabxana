@@ -3,6 +3,7 @@ slug: begim-xanim
 nameAz: Bəgim xanım
 nameRu: Бегим ханум
 nameEn: Begim Khanim
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

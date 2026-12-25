@@ -3,6 +3,7 @@ slug: xeste-eli
 nameAz: Xəstə Əli
 nameRu: Хасте Али
 nameEn: Khasta Ali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

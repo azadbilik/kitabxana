@@ -3,6 +3,7 @@ slug: bayatli-abbas
 nameAz: Bayatlı Abbas
 nameRu: Аббас из Баята
 nameEn: Abbas of Bayat
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

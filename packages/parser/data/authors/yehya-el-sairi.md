@@ -3,6 +3,7 @@ slug: yehya-el-sairi
 nameAz: Yəhya
 nameRu: Яхья
 nameEn: Yahya
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

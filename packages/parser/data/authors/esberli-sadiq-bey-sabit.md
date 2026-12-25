@@ -3,6 +3,7 @@ slug: esberli-sadiq-bey-sabit
 nameAz: Əsbərli Sadıq bəy Sabit
 nameRu: Садых бек Сабит из Эсбера
 nameEn: Sadiq Bey Sabit of Asbarli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

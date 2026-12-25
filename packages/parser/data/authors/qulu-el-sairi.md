@@ -3,6 +3,7 @@ slug: qulu-el-sairi
 nameAz: Qulu
 nameRu: Гулу
 nameEn: Qulu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

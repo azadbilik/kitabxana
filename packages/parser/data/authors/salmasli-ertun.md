@@ -3,6 +3,7 @@ slug: salmasli-ertun
 nameAz: Salmaslı Ərtun
 nameRu: Эртун из Салмаса
 nameEn: Ertun of Salmas
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

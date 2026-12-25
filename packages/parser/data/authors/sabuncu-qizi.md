@@ -3,6 +3,7 @@ slug: sabuncu-qizi
 nameAz: Sabunçu qızı
 nameRu: Сабунчу гызы
 nameEn: Sabunchu qizi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

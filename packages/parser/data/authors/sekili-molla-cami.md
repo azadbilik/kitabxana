@@ -3,6 +3,7 @@ slug: sekili-molla-cami
 nameAz: Şəkili Molla Cami
 nameRu: Молла Джами из Шеки
 nameEn: Molla Jami of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: meskin-hesen
 nameAz: Məskin Həsən
 nameRu: Мескин Хасан
 nameEn: Maskin Hasan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

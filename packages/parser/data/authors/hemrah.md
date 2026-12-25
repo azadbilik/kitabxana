@@ -3,6 +3,7 @@ slug: hemrah
 nameAz: Həmrah
 nameRu: Хамрах
 nameEn: Hamrah
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

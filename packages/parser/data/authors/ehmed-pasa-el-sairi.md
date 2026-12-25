@@ -3,6 +3,7 @@ slug: ehmed-pasa-el-sairi
 nameAz: Əhməd Paşa
 nameRu: Ахмед Паша
 nameEn: Ahmed Pasha
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

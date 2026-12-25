@@ -3,6 +3,7 @@ slug: abbas-el-sairi
 nameAz: Abbas
 nameRu: Аббас
 nameEn: Abbas
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

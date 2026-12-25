@@ -3,6 +3,7 @@ slug: emir-el-sairi
 nameAz: Əmir
 nameRu: Амир
 nameEn: Amir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

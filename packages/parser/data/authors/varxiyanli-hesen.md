@@ -3,6 +3,7 @@ slug: varxiyanli-hesen
 nameAz: Varxiyanlı Həsən
 nameRu: Хасан из Вархиана
 nameEn: Hasan of Varkhiyan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

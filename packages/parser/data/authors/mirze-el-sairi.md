@@ -3,6 +3,7 @@ slug: mirze-el-sairi
 nameAz: Mirzə
 nameRu: Мирза
 nameEn: Mirza
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

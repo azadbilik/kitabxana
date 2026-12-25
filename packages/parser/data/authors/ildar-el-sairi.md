@@ -3,6 +3,7 @@ slug: ildar-el-sairi
 nameAz: İldar
 nameRu: Илдар
 nameEn: Ildar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

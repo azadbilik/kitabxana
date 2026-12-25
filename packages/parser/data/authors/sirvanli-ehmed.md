@@ -3,6 +3,7 @@ slug: sirvanli-ehmed
 nameAz: Şirvanlı Əhməd
 nameRu: Ахмед из Ширвана
 nameEn: Ahmed of Shirvan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

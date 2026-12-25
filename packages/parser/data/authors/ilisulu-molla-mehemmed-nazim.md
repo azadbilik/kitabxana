@@ -3,6 +3,7 @@ slug: ilisulu-molla-mehemmed-nazim
 nameAz: İlisulu Molla Məhəmməd Nazim
 nameRu: Молла Мухаммед Назим из Илису
 nameEn: Molla Mohammad Nazim of Ilisu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

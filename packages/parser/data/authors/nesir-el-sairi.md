@@ -3,6 +3,7 @@ slug: nesir-el-sairi
 nameAz: Nəsir
 nameRu: Насир
 nameEn: Nasir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

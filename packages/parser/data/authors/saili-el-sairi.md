@@ -3,6 +3,7 @@ slug: saili-el-sairi
 nameAz: Saili
 nameRu: Саили
 nameEn: Saili
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

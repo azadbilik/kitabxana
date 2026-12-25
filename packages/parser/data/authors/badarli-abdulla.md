@@ -3,6 +3,7 @@ slug: badarli-abdulla
 nameAz: Badarlı Abdulla
 nameRu: Абдулла из Бадара
 nameEn: Abdulla of Badar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

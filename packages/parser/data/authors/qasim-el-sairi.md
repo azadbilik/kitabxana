@@ -3,6 +3,7 @@ slug: qasim-el-sairi
 nameAz: Qasım
 nameRu: Гасым
 nameEn: Qasim
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

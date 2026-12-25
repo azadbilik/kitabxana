@@ -3,6 +3,7 @@ slug: cadirli-abdulla-efendi
 nameAz: Çadırlı Abdulla əfəndi
 nameRu: Абдулла эфенди из Чадыра
 nameEn: Abdulla efendi of Chadir
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

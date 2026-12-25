@@ -3,6 +3,7 @@ slug: deli-beyir
 nameAz: Şəkili Dəli Bəyir
 nameRu: Дели Бейир из Шеки
 nameEn: Deli Beyir of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

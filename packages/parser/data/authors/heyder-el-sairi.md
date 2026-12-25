@@ -3,6 +3,7 @@ slug: heyder-el-sairi
 nameAz: Heydər
 nameRu: Гейдар
 nameEn: Heydar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

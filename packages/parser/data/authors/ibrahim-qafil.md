@@ -3,6 +3,7 @@ slug: ibrahim-qafil
 nameAz: Qovurqalı İbrahim Qafil
 nameRu: Ибрагим Гафил из Говурга
 nameEn: Ibrahim Ghafil of Qovurqa
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

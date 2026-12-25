@@ -3,6 +3,7 @@ slug: bulbul-el-sairi
 nameAz: Bülbül
 nameRu: Бюльбюль
 nameEn: Bulbul
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

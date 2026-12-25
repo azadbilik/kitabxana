@@ -3,6 +3,7 @@ slug: meskin-el-sairi
 nameAz: Məskin
 nameRu: Мескин
 nameEn: Maskin
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

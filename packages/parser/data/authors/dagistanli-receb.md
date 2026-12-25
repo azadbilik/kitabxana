@@ -3,6 +3,7 @@ slug: dagistanli-receb
 nameAz: Dağıstanlı Rəcəb
 nameRu: Раджаб из Дагестана
 nameEn: Rajab of Dagestan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

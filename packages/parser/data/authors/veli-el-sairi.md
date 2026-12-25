@@ -3,6 +3,7 @@ slug: veli-el-sairi
 nameAz: Vəli
 nameRu: Вали
 nameEn: Vali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

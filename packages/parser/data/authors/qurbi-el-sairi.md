@@ -3,6 +3,7 @@ slug: qurbi-el-sairi
 nameAz: Qurbi
 nameRu: Курби
 nameEn: Qurbi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

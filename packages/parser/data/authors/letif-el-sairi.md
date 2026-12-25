@@ -3,6 +3,7 @@ slug: letif-el-sairi
 nameAz: Lətif
 nameRu: Латиф
 nameEn: Latif
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

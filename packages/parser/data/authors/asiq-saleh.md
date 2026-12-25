@@ -3,6 +3,7 @@ slug: asiq-saleh
 nameAz: Aşıq Saleh Şirvani
 nameRu: Ашуг Салех Ширвани
 nameEn: Ashiq Saleh of Shirvan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

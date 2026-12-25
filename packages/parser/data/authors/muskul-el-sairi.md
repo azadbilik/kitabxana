@@ -3,6 +3,7 @@ slug: muskul-el-sairi
 nameAz: Müşkül
 nameRu: Мюшкюль
 nameEn: Mushkul
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

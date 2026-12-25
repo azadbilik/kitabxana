@@ -3,6 +3,7 @@ slug: rza-el-sairi
 nameAz: Rza
 nameRu: Реза
 nameEn: Rza
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

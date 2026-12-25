@@ -3,6 +3,7 @@ slug: sefereli-el-sairi
 nameAz: Səfərəli
 nameRu: Сафарали
 nameEn: Safarali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

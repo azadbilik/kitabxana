@@ -3,6 +3,7 @@ slug: sirvanli-molla-esedulla-faiq
 nameAz: Şirvanlı Molla Əsədulla Faiq
 nameRu: Молла Асадулла Фаиг из Ширвана
 nameEn: Molla Asadulla Faiq of Shirvan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

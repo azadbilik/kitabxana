@@ -3,6 +3,7 @@ slug: baba-remzi
 nameAz: Təbrizli Baba (Rəmzi)
 nameRu: Баба (Рамзи) из Тебриза
 nameEn: Baba (Ramzi) of Tabriz
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

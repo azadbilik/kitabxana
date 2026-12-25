@@ -3,6 +3,7 @@ slug: qiyasli-molla-abdulla
 nameAz: Qiyaslı Molla Abdulla
 nameRu: Молла Абдулла из Киясли
 nameEn: Molla Abdulla of Qiyasli
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

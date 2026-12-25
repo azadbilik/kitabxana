@@ -3,6 +3,7 @@ slug: alagozlu
 nameAz: Alagözlü
 nameRu: Алагёзлю
 nameEn: Alagozlu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

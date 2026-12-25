@@ -3,6 +3,7 @@ slug: mustaqi-el-sairi
 nameAz: Müştaqi
 nameRu: Муштаги
 nameEn: Mushtaqi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

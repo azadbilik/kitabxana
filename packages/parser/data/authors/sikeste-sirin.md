@@ -3,6 +3,7 @@ slug: sikeste-sirin
 nameAz: Şikəstə Şirin
 nameRu: Шикесте Ширин
 nameEn: Shikasta Shirin
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

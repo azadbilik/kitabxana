@@ -3,6 +3,7 @@ slug: zabit-el-sairi
 nameAz: Zabit
 nameRu: Забит
 nameEn: Zabit
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

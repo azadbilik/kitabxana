@@ -3,6 +3,7 @@ slug: meqsud-el-sairi
 nameAz: Məqsud
 nameRu: Максуд
 nameEn: Maqsud
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

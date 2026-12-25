@@ -3,6 +3,7 @@ slug: eresli-covri
 nameAz: Ərəşli Cövri
 nameRu: Джеври из Ереша
 nameEn: Jovri of Arash
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

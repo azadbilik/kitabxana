@@ -3,6 +3,7 @@ slug: qemnak
 nameAz: Şəkili Hüseyn Qəmnak
 nameRu: Гусейн Гамнак из Шеки
 nameEn: Huseyn Gamnak of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: suride
 nameAz: Şuridə
 nameRu: Шуриде
 nameEn: Shuride
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

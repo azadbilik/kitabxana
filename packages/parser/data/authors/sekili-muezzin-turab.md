@@ -3,6 +3,7 @@ slug: sekili-muezzin-turab
 nameAz: Şəkili Müəzzin Turab
 nameRu: Муэдзин Тураб из Шеки
 nameEn: Muezzin Turab of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

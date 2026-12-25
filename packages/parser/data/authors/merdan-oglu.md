@@ -3,6 +3,7 @@ slug: merdan-oglu
 nameAz: Mərdan oğlu
 nameRu: Мардан оглы
 nameEn: Mardan Oglu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: molla-kerim-kesfi
 nameAz: Vardanlı Molla Kərim Kəşfi
 nameRu: Молла Керим Кешфи из Вардана
 nameEn: Molla Karim Kashfi of Vardan
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

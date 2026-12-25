@@ -3,6 +3,7 @@ slug: melali-el-sairi
 nameAz: Məlali
 nameRu: Мелали
 nameEn: Malali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

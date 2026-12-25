@@ -3,6 +3,7 @@ slug: sekili-mustafa-aga-suxi
 nameAz: Şəkili Mustafa ağa Şuxi
 nameRu: Мустафа ага Шухи из Шеки
 nameEn: Mustafa Agha Shukhi of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

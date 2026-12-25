@@ -3,6 +3,7 @@ slug: molla-ehmed-faiz
 nameAz: Dərbəndli Molla Əhməd Faiz
 nameRu: Молла Ахмед Фаиз из Дербента
 nameEn: Molla Ahmed Faiz of Derbent
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

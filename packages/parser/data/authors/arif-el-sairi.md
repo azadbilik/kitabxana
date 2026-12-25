@@ -3,6 +3,7 @@ slug: arif-el-sairi
 nameAz: Arif
 nameRu: Ариф
 nameEn: Arif
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

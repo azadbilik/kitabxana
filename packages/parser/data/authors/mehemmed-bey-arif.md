@@ -3,6 +3,7 @@ slug: mehemmed-bey-arif
 nameAz: Qarabağlı Məhəmməd bəy Arif
 nameRu: Мухаммед бек Ариф из Карабаха
 nameEn: Mohammad bey Arif of Karabakh
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

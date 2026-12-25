@@ -3,6 +3,7 @@ slug: qazaxli-ebdurrehman-aga
 nameAz: Qazaxlı Əbdürrəhman ağa Şair
 nameRu: Абдуррахман ага Шаир из Казаха
 nameEn: Abdurrahman Agha Shair of Qazakh
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

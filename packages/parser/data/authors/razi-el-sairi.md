@@ -3,6 +3,7 @@ slug: razi-el-sairi
 nameAz: Razi
 nameRu: Рази
 nameEn: Razi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

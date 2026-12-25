@@ -3,6 +3,7 @@ slug: molla-yusif-raci
 nameAz: Şah Balutlu Molla Yusif (Raci)
 nameRu: Молла Юсиф (Раджи) из Шах-Балута
 nameEn: Molla Yusif (Raji) of Shah Balut
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

@@ -3,6 +3,7 @@ slug: xelife-aciz
 nameAz: Qırxbulaqlı Xəlifə Məhəmməd Aciz
 nameRu: Халифа Мухаммед Аджиз из Гырхбулага
 nameEn: Khalifa Mohammad Aciz of Qirxbulaq
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

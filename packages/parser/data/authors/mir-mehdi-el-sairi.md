@@ -3,6 +3,7 @@ slug: mir-mehdi-el-sairi
 nameAz: Mir Mehdi
 nameRu: Мир Мехди
 nameEn: Mir Mehdi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

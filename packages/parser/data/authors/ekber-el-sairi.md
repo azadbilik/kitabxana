@@ -3,6 +3,7 @@ slug: ekber-el-sairi
 nameAz: Əkbər
 nameRu: Акбар
 nameEn: Akbar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

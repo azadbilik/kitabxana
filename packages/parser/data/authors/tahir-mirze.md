@@ -3,6 +3,7 @@ slug: tahir-mirze
 nameAz: Tahir Mirzə
 nameRu: Тахир Мирза
 nameEn: Tahir Mirza
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

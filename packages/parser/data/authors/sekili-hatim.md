@@ -3,6 +3,7 @@ slug: sekili-hatim
 nameAz: Şəkili Hatim
 nameRu: Хатим из Шеки
 nameEn: Hatim of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

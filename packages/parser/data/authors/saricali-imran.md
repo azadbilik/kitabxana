@@ -3,6 +3,7 @@ slug: saricali-imran
 nameAz: Sarıcalı İmran
 nameRu: Имран из Сарыджа
 nameEn: Imran of Sarijali
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

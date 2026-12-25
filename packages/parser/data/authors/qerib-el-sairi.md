@@ -3,6 +3,7 @@ slug: qerib-el-sairi
 nameAz: Qərib
 nameRu: Гариб
 nameEn: Gharib
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

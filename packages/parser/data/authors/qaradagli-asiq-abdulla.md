@@ -3,6 +3,7 @@ slug: qaradagli-asiq-abdulla
 nameAz: Qaradağlı Aşıq Abdulla
 nameRu: Ашуг Абдулла из Карадага
 nameEn: Ashiq Abdulla of Qaradagh
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

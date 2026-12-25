@@ -3,6 +3,7 @@ slug: xan-cobani
 nameAz: Xan Çobanı
 nameRu: Хан Чобаны
 nameEn: Khan Chobani
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

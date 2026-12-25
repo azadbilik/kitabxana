@@ -3,6 +3,7 @@ slug: mexlis-el-sairi
 nameAz: Məxlis
 nameRu: Мехлис
 nameEn: Makhlis
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

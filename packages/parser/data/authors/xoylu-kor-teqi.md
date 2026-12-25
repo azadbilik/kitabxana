@@ -3,6 +3,7 @@ slug: xoylu-kor-teqi
 nameAz: Xoylu Kor Təqi
 nameRu: Кор Тахи из Хоя
 nameEn: Kor Taghi of Khoy
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

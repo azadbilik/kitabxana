@@ -3,6 +3,7 @@ slug: zeif-el-sairi
 nameAz: Zəif
 nameRu: Заиф
 nameEn: Zaif
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

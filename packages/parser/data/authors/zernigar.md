@@ -3,6 +3,7 @@ slug: zernigar
 nameAz: Zərnigar Dərbəndi
 nameRu: Зарнигяр Дербенди
 nameEn: Zarnigar of Derbent
+diedBefore: 1956
 type: POET
 period: XIX əsr
 writingLangs:

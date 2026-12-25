@@ -3,6 +3,7 @@ slug: menzur-el-sairi
 nameAz: Mənzur
 nameRu: Мензур
 nameEn: Manzur
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

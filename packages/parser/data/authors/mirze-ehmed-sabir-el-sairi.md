@@ -3,6 +3,7 @@ slug: mirze-ehmed-sabir-el-sairi
 nameAz: Qarabağlı Mirzə Əhməd Sabir
 nameRu: Мирза Ахмед Сабир из Карабаха
 nameEn: Mirza Ahmad Sabir of Karabakh
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

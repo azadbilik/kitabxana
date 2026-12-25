@@ -3,6 +3,7 @@ slug: niyaz-el-sairi
 nameAz: Niyaz
 nameRu: Ниязи
 nameEn: Niyaz
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

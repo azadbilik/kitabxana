@@ -3,6 +3,7 @@ slug: memi-el-sairi
 nameAz: Məmi
 nameRu: Мами
 nameEn: Mami
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

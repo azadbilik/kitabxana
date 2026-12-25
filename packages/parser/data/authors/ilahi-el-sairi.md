@@ -3,6 +3,7 @@ slug: ilahi-el-sairi
 nameAz: İlahi
 nameRu: Илахи
 nameEn: Ilahi
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

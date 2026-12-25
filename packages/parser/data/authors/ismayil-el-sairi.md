@@ -3,6 +3,7 @@ slug: ismayil-el-sairi
 nameAz: İsmayıl
 nameRu: Исмаил
 nameEn: Ismayil
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

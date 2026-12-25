@@ -3,6 +3,7 @@ slug: zaman-el-sairi
 nameAz: Zaman
 nameRu: Заман
 nameEn: Zaman
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

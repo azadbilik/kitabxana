@@ -3,6 +3,7 @@ slug: hamid-el-sairi
 nameAz: Hamid
 nameRu: Хамид
 nameEn: Hamid
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

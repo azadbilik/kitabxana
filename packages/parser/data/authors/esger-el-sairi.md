@@ -3,6 +3,7 @@ slug: esger-el-sairi
 nameAz: Əsgər
 nameRu: Аскер
 nameEn: Asgar
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

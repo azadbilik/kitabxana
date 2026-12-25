@@ -3,6 +3,7 @@ slug: feyzullah-el-sairi
 nameAz: Feyzullah
 nameRu: Фейзуллах
 nameEn: Feyzullah
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

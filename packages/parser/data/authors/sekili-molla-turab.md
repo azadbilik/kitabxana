@@ -3,6 +3,7 @@ slug: sekili-molla-turab
 nameAz: Şəkili Molla Turab Bərci
 nameRu: Молла Тураб (Берджи) из Шеки
 nameEn: Molla Turab Barji of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

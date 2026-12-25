@@ -3,6 +3,7 @@ slug: zohrebanu
 nameAz: Zöhrəbanu
 nameRu: Зохрабану
 nameEn: Zohrabanu
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

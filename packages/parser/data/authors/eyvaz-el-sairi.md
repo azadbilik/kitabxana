@@ -3,6 +3,7 @@ slug: eyvaz-el-sairi
 nameAz: Əyvaz
 nameRu: Айваз
 nameEn: Ayvaz
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

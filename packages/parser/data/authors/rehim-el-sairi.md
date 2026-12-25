@@ -3,6 +3,7 @@ slug: rehim-el-sairi
 nameAz: Rəhim
 nameRu: Рахим
 nameEn: Rahim
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

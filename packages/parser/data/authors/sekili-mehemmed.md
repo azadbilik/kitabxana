@@ -3,6 +3,7 @@ slug: sekili-mehemmed
 nameAz: Şəkili Məhəmməd
 nameRu: Мухаммед из Шеки
 nameEn: Mohammad of Shaki
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC

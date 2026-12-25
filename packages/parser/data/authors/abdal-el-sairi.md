@@ -3,6 +3,7 @@ slug: abdal-el-sairi
 nameAz: Abdal
 nameRu: Абдал
 nameEn: Abdal
+diedBefore: 1956
 type: POET
 writingLangs:
   - AZ_ARABIC
