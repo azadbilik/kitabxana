@@ -205,8 +205,11 @@ for t in "${CONTENT_TABLES[@]}"; do
   q+="select '$t ' || count(*) || ' ' || coalesce(md5(string_agg(md5((to_jsonb(t) - 'viewCount')::text), '' order by md5((to_jsonb(t) - 'viewCount')::text))), '-') from public.\"$t\" t;"
 done
 q+="select 'Translation.body ' || coalesce(md5(string_agg(id||body, '' order by id)), '-') from public.\"Translation\";"
-loc=$(psql "$L" -At -c "$q")
-tun=$(target -At -c "$q")
+# One core only: with parallel workers this check took both of the live server's cores, and
+# pages answered in 7 to 14 seconds while it ran
+q="set max_parallel_workers_per_gather = 0;$q"
+loc=$(psql "$L" -At -c "$q" | grep -v '^SET$')
+tun=$(target -At -c "$q" | grep -v '^SET$')
 if [ "$loc" = "$tun" ]; then
   echo "$tun" | cut -d' ' -f1,2 | tr '\n' ';'; echo
   echo "MATCH"
