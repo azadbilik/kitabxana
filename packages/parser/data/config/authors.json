@@ -5701,26 +5701,6 @@
     "collections": []
   },
   {
-    "slug": "mirze-sadiq-piran",
-    "nameAz": "Mirzə Sadıq Piran",
-    "nameRu": "Мирза Садиг Пиран",
-    "nameEn": "Mirza Sadig Piran",
-    "type": "POET",
-    "period": "XIX əsr",
-    "writingLangs": [
-      "AZ_ARABIC"
-    ],
-    "wikipedia": {
-      "az": "Mirzə Sadıq Piran",
-      "ru": "Мирза Садиг Пиран"
-    },
-    "wikidata": "Q16370282",
-    "wikisource": {
-      "az": "Mirzə Sadıq Piran"
-    },
-    "collections": []
-  },
-  {
     "slug": "mirze-saleh-tebrizi",
     "nameAz": "Mirzə Saleh Təbrizi",
     "nameRu": "Мирза Салех Тебризи",
@@ -6805,7 +6785,7 @@
   {"slug": "semed-bey-vezirov", "nameAz": "Səməd bəy Vəzirov", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "collections": [], "transcribed": [{"file": "semed-bey-vezirov-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-semed-bey-vezirov", "sections": [{"first": "Fənaya cavab (Ey piri-xəstədil, belə bitaqət ağlama)", "collection": "semed-bey-vezirov-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "axund-mirze-celal", "nameAz": "Axund Mirzə Cəlal", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "collections": []},
   {"slug": "huseyn-aga-hidayet-oglu", "nameAz": "Hüseyn ağa Hidayət ağa oğlu Cavanşir", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "collections": [], "transcribed": [{"file": "huseyn-aga-hidayet-oglu-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-huseyn-aga-hidayet-oglu", "sections": [{"first": "Həbsxanadan (Zindani-eşqdə yenə ol qarə tellərin)", "collection": "huseyn-aga-hidayet-oglu-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
-  {"slug": "mirze-sadiq-imanxan-oglu", "nameAz": "Mirzə Sadıq İmanxan oğlu", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "collections": [], "transcribed": [{"file": "mirze-sadiq-imanxan-oglu-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-mirze-sadiq-imanxan-oglu", "sections": [{"first": "Qəzəl (Qəmi-deydən oldu fariq, yenə çıxdı yaza zülfün)", "collection": "mirze-sadiq-imanxan-oglu-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
+  {"slug": "mirze-sadiq-imanxan-oglu", "nameAz": "Mirzə Sadıq İmanxan oğlu Piran", "nameRu": "Мирза Садыг Иманхан оглы Пиран", "nameEn": "Mirza Sadig Imankhan oghlu Piran", "wikipedia": {"az": "Mirzə Sadıq Piran", "ru": "Мирза Садиг Пиран"}, "wikidata": "Q16370282", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "collections": [], "transcribed": [{"file": "mirze-sadiq-imanxan-oglu-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-mirze-sadiq-imanxan-oglu", "sections": [{"first": "Qəzəl (Qəmi-deydən oldu fariq, yenə çıxdı yaza zülfün)", "collection": "mirze-sadiq-imanxan-oglu-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "mustafa-bey-behbudov", "nameAz": "Mustafa bəy Behbudov", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "collections": [], "transcribed": [{"file": "mustafa-bey-behbudov-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-mustafa-bey-behbudov", "sections": [{"first": "Qəzəl (Qoymaz bu gündə zar məni yar, yar ola)", "collection": "mustafa-bey-behbudov-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "ebdussemed-bey-asiq", "nameAz": "Əbdüssəməd bəy Aşiq", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC"], "collections": [], "transcribed": [{"file": "ebdussemed-bey-asiq-qarabag-antologiyasi.md", "bibid": 928801, "sourceKey": "anl-928801-ebdussemed-bey-asiq", "sections": [{"first": "Qəzəl (Qara gözlülərə möhtac olur könlüm qocaldıqca)", "collection": "ebdussemed-bey-asiq-qarabag-antologiyasi", "titleAz": "«XIX əsr Qarabağ şairlərinin şeir antologiyası»ndan", "genre": "POEM", "layout": "verse"}]}, {"file": "ebdussemed-bey-asiq-tezkireyi-nevvab.md", "bibid": 613511, "sourceKey": "anl-613511-ebdussemed-bey-asiq", "sections": [{"first": "Qəzəl (Əla, ey dildə sakin, didədən məstur olan yarım)", "collection": "ebdussemed-bey-asiq-tezkireyi-nevvab", "titleAz": "Təzkireyi-Nəvvab", "genre": "POEM", "layout": "verse"}]}]},
   {"slug": "ismayil-bey-daruge", "transcribed": [{"file": "ismayil-bey-daruge-qarabag-antologiyasi.md", "bibid": 928801, "sourceKey": "anl-928801-ismayil-bey-daruge", "sections": [{"first": "Qəzəl (Yüz dərdlər davasıdır ol qarə tellərin)", "collection": "ismayil-bey-daruge-qarabag-antologiyasi", "titleAz": "«XIX əsr Qarabağ şairlərinin şeir antologiyası»ndan", "genre": "POEM", "layout": "verse"}]}], "nameAz": "İsmayıl bəy Daruğə", "type": "POET", "period": "XIX əsr", "writingLangs": ["AZ_ARABIC", "FA"], "collections": []},

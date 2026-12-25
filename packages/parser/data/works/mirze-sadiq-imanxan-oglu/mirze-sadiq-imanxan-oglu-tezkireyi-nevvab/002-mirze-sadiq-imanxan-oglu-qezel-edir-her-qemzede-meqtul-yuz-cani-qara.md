@@ -1,5 +1,7 @@
 ---
 slug: mirze-sadiq-imanxan-oglu-qezel-edir-her-qemzede-meqtul-yuz-cani-qara
+previousSlugs:
+  - mirze-sadiq-piran-eder-her-qemzeden-meqtul-yuz-cani-qara-gozler
 sourceId: anl-613511-mirze-sadiq-imanxan-oglu-t2
 titleAz: Qəzəl (Edir hər qəmzədə məqtul yüz canı qara gözlər)
 authorSlug: mirze-sadiq-imanxan-oglu
