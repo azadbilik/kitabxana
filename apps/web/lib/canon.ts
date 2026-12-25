@@ -350,7 +350,7 @@ export const GAPS: Record<string, string> = {
   'baba-kuhi': 'Ərəbcə sufi əsərləri («Əxbar əl-arifin», «Bidayət hal əl-Həllac»); farsca divanın müəllifliyi şübhəlidir',
   vazeh: 'Şeirlərin çoxu',
   'seyyad-aran': '«Soyuq Günəş»',
-  qenizade: 'Əsərlərin çoxu',
+  qenizade: '«Qurban bayramı» hekayəsi, «Xor-xor» məzhəkəsi',
 };
 
 export interface Missing {
