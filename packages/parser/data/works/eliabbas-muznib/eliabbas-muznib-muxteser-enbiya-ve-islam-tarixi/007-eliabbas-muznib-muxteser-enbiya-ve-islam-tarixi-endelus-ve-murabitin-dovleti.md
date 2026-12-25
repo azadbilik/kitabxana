@@ -21,14 +21,14 @@ Yusif bin Taşfinin vəfatından sonra Əndəlus dövləti daha da zəifləşdi.
 
 ## Mürabitin hökmdarları
 
-| № | Hökmdarlar | Cüluslarının tarixi | Hökumətlərinin müddəti | Vəfatları tarixi |
-| --- | --- | --- | --- | --- |
-| 1 | Yəhya bin Ömər | 440 | 7 il | 447 |
-| 2 | Əbu Bəkir bin Ömər | 447 | 31 | 478 |
-| 3 | Yusif bin Taşfin | 478 | 23 | 500 |
-| 4 | Əli bin Yusif | 500 | 37 | 537 |
-| 5 | Taşfin bin Əli | 537 | 3 | 539 |
-| 6 | İshaq bin Əli | 539 | 1 | 540 |
+*Hökmdarlar – Cüluslarının tarixi – Hökumətlərinin müddəti – Vəfatları tarixi*
+
+1\. Yəhya bin Ömər – 440 – 7 il – 447
+2\. Əbu Bəkir bin Ömər – 447 – 31 – 478
+3\. Yusif bin Taşfin – 478 – 23 – 500
+4\. Əli bin Yusif – 500 – 37 – 537
+5\. Taşfin bin Əli – 537 – 3 – 539
+6\. İshaq bin Əli – 539 – 1 – 540
 
 ## Müvəhhidin dövləti və əndəlus
 
@@ -38,18 +38,18 @@ Bu arada Məhəmməd bin Abdulla vəfat etdi, yerinə müridlərindən Əbdülm�
 
 ## Müvəhhidin hökmdarları
 
-| № | Hökmdarlar | Cüluslarının tarixi | Hökumətlərinin müddəti | Vəfatları tarixi |
-| --- | --- | --- | --- | --- |
-| 1 | Əbdülmömin bin Əli | 535 | 23 il | 558 |
-| 2 | Yusif bin Əbdülmömin | 558 | 23 il | 580 |
-| 3 | Yəqub bin Yusif | 580 | 15 il | 595 |
-| 4 | Məhəmməd Nasir bin Yəqub | 595 | 16 il | 610 |
-| 5 | Yusif Müstənsir bin Məhəmməd | 610 | 11 il | 620 |
-| 6 | Əbdülvahid Müstəfi bin Məhəmməd | 620 | 1 il 8 ay | 621 |
-| 7 | Abdulla Adil bin Yəqub | 621 | 3 ay | 621 |
-| 8 | Yəhya Müstəfi bin Məhəmməd Nasir | 621 | 1 il 4 ay | 622 |
-| 9 | İdris Məmun bin Yusif | 622 | 15 il | 637 |
-| 10 | Əbdül Vahid Rəşid bin İdris | 637 | 1 il | 638 |
-| 11 | Əli Mötəzid bin İdris | 638 | 18 il | 646 |
-| 12 | Əbu Hifəs Ömər Murtəza bin Yusif | 646 | 19 il | 665 |
-| 13 | Əbu Dəbus Vasiq | 665 | 3 il | 668 |
+*Hökmdarlar – Cüluslarının tarixi – Hökumətlərinin müddəti – Vəfatları tarixi*
+
+1\. Əbdülmömin bin Əli – 535 – 23 il – 558
+2\. Yusif bin Əbdülmömin – 558 – 23 il – 580
+3\. Yəqub bin Yusif – 580 – 15 il – 595
+4\. Məhəmməd Nasir bin Yəqub – 595 – 16 il – 610
+5\. Yusif Müstənsir bin Məhəmməd – 610 – 11 il – 620
+6\. Əbdülvahid Müstəfi bin Məhəmməd – 620 – 1 il 8 ay – 621
+7\. Abdulla Adil bin Yəqub – 621 – 3 ay – 621
+8\. Yəhya Müstəfi bin Məhəmməd Nasir – 621 – 1 il 4 ay – 622
+9\. İdris Məmun bin Yusif – 622 – 15 il – 637
+10\. Əbdül Vahid Rəşid bin İdris – 637 – 1 il – 638
+11\. Əli Mötəzid bin İdris – 638 – 18 il – 646
+12\. Əbu Hifəs Ömər Murtəza bin Yusif – 646 – 19 il – 665
+13\. Əbu Dəbus Vasiq – 665 – 3 il – 668

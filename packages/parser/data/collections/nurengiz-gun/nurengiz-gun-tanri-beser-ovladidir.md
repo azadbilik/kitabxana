@@ -7,3 +7,5 @@ originalLang: AZ_LATIN
 order: 3
 status: DRAFT
 ---
+
+Nurəngiz Günün 1979-cu ildə yazdığı povest, «Ulduz» jurnalının 2019-cu il 10-cu nömrəsindən.

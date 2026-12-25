@@ -75,45 +75,45 @@ Müstəsim 15 il 8 ay hakimiyyət sürdü. Vəfatında 47 yaşında idi.
 
 ## Abbasilər sülaləsi
 
-| № | Adları | Cülus tarixləri | Xilafət müddətləri | Yaşları |
-| --- | --- | --- | --- | --- |
-| 1 | Abdulla Səffah | 132 | 4 il 8 ay | 30 |
-| 2 | Əbu Cəfər Mənsur | 136 | 22 | 63 |
-| 3 | Məhəmməd Mehdi | 158 | 12 | 33 |
-| 4 | Musa Hadi | 169 | 1 il 2 ay | 25 |
-| 5 | Harun ər-Rəşid | 170 | 23 | 45 |
-| 6 | Məhəmməd Əmin | 193 | 5 | 28 |
-| 7 | Məmun | 198 | 26 | 48 |
-| 8 | Mötəsimbillah Məhəmməd | 218 | 9 | 48 |
-| 9 | Vasiqbillah Harun | 227 | 5 il 9 ay | 32 |
-| 10 | Mütəvəkkil Əliullah Cəfər | 232 | 15 | 40 |
-| 11 | Müntəsirbillah Məhəmməd | 247 | 6 ay | 24 |
-| 12 | Müstəinbillah Əhməd | 248 | 3 il 9 ay | 31 |
-| 13 | Mötəəzzbillah Məhəmməd | 252 | 3 il | 23 |
-| 14 | Möhtədibillah Məhəmməd | 255 | 11 ay | 38 |
-| 15 | Mötəmid Əliullah Əhməd | 256 | 23 | 50 |
-| 16 | Mötəzidbillah Əhməd | 279 | 9 il 9 ay yarım | 35 |
-| 17 | Müktəfibillah Əli | 289 | 6 il 7 ay | 33 |
-| 18 | Müqtədirbillah Cəfər | 295 | 24 il 11 ay | 32 |
-| 19 | Qahirbillah Məhəmməd | 320 | 9 il | 52 |
-| 20 | Razibillah Məhəmməd | 322 | 6 il 10 ay | 32 |
-| 21 | Müqtəfibillah İbrahim | 329 | 4 | 55 |
-| 22 | Müstəkfibillah Abdulla | 333 | 1 il yarım | 46 |
-| 23 | Mətibillah Fəzl | 334 | 29 il 5 ay | 63 |
-| 24 | Taibillah Əbdülkərim | 363 | 18 | – |
-| 25 | Qadirbillah Əhməd | 381 | 41 il 8 ay | 86 |
-| 26 | Qaim Biəmrullah Abdulla | 422 | 44 il yarım | 76 |
-| 27 | Müqtədi Biəmrullah Abdulla | 467 | 19 il 5 ay | 38 |
-| 28 | Müstəhzirbillah Əhməd | 487 | 25 | 44 |
-| 29 | Müstərşidbillah Fəzl | 512 | 17 il 2 ay | 43 |
-| 30 | Raşidbillah Mənsur | 529 | 1 il 11 gün | 43 |
-| 31 | Müqtəfi Laəmrullah Məhəmməd | 530 | 25 | 66 |
-| 32 | Müstəncidbillah Yusif | 555 | 11 | 48 |
-| 33 | Müstəzi Binurullah Həsən | 566 | 9 | 39 |
-| 34 | Nasirəddinbillah Əhməd | 575 | 47 | 69 |
-| 35 | Zahir Biəmrullah Məhəmməd | 622 | 9 ay yarım | 52 |
-| 36 | Müstənsirbillah Mənsur | 623 | 16 il 11 ay | 51 |
-| 37 | Müstəsimbillah Abdulla | 640 | 15 il 8 ay | 47 |
+*Adları – Cülus tarixləri – Xilafət müddətləri – Yaşları*
+
+1\. Abdulla Səffah – 132 – 4 il 8 ay – 30
+2\. Əbu Cəfər Mənsur – 136 – 22 – 63
+3\. Məhəmməd Mehdi – 158 – 12 – 33
+4\. Musa Hadi – 169 – 1 il 2 ay – 25
+5\. Harun ər-Rəşid – 170 – 23 – 45
+6\. Məhəmməd Əmin – 193 – 5 – 28
+7\. Məmun – 198 – 26 – 48
+8\. Mötəsimbillah Məhəmməd – 218 – 9 – 48
+9\. Vasiqbillah Harun – 227 – 5 il 9 ay – 32
+10\. Mütəvəkkil Əliullah Cəfər – 232 – 15 – 40
+11\. Müntəsirbillah Məhəmməd – 247 – 6 ay – 24
+12\. Müstəinbillah Əhməd – 248 – 3 il 9 ay – 31
+13\. Mötəəzzbillah Məhəmməd – 252 – 3 il – 23
+14\. Möhtədibillah Məhəmməd – 255 – 11 ay – 38
+15\. Mötəmid Əliullah Əhməd – 256 – 23 – 50
+16\. Mötəzidbillah Əhməd – 279 – 9 il 9 ay yarım – 35
+17\. Müktəfibillah Əli – 289 – 6 il 7 ay – 33
+18\. Müqtədirbillah Cəfər – 295 – 24 il 11 ay – 32
+19\. Qahirbillah Məhəmməd – 320 – 9 il – 52
+20\. Razibillah Məhəmməd – 322 – 6 il 10 ay – 32
+21\. Müqtəfibillah İbrahim – 329 – 4 – 55
+22\. Müstəkfibillah Abdulla – 333 – 1 il yarım – 46
+23\. Mətibillah Fəzl – 334 – 29 il 5 ay – 63
+24\. Taibillah Əbdülkərim – 363 – 18 – (göstərilməyib)
+25\. Qadirbillah Əhməd – 381 – 41 il 8 ay – 86
+26\. Qaim Biəmrullah Abdulla – 422 – 44 il yarım – 76
+27\. Müqtədi Biəmrullah Abdulla – 467 – 19 il 5 ay – 38
+28\. Müstəhzirbillah Əhməd – 487 – 25 – 44
+29\. Müstərşidbillah Fəzl – 512 – 17 il 2 ay – 43
+30\. Raşidbillah Mənsur – 529 – 1 il 11 gün – 43
+31\. Müqtəfi Laəmrullah Məhəmməd – 530 – 25 – 66
+32\. Müstəncidbillah Yusif – 555 – 11 – 48
+33\. Müstəzi Binurullah Həsən – 566 – 9 – 39
+34\. Nasirəddinbillah Əhməd – 575 – 47 – 69
+35\. Zahir Biəmrullah Məhəmməd – 622 – 9 ay yarım – 52
+36\. Müstənsirbillah Mənsur – 623 – 16 il 11 ay – 51
+37\. Müstəsimbillah Abdulla – 640 – 15 il 8 ay – 47
 
 ## Abbasilərin Misir şöbəsi
 

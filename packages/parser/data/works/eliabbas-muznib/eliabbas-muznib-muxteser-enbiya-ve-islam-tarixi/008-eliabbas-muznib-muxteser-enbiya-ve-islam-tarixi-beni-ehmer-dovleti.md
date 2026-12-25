@@ -57,25 +57,25 @@ Yaramaz bir məqsəd üçün bir-birini qıran, güclü düşmən qabağında bi
 
 ## Bəni-Əhmər sülaləsi
 
-| № | Hökmdarlar | Cüluslarının tarixi | Hökumətlərinin müddəti |
-| --- | --- | --- | --- |
-| 1 | Əbu Abdulla Məhəmməd bin Əhməd | Hicri 633 | 38 il |
-| 2 | Birinci Məhəmmədin oğlu İkinci Məhəmməd | 681 | 29 il |
-| 3 | İkinci Məhəmmədin oğlu Üçüncü Məhəmməd | 700 | 9 il |
-| 4 | İkinci Məhəmmədin oğlu Nasir | 708 | 6 il |
-| 5 | Əbu Vəlid İsmayıl | 714 | 12 il |
-| 6 | İsmayılın oğlu Dördüncü Məhəmməd | 726 | 8 il |
-| 7 | İsmayılın oğlu Əbül-Hüccac Yusif | 733 | 22 il |
-| 8 | Yusifin oğlu Beşinci Məhəmməd | 755, 763 | 27 il |
-| 9 | Yusifin oğlu İsmayıl | 760 | 3 il |
-| 10 | Beşinci Məhəmmədin oğlu İkinci Yusif | 794 | 6 il |
-| 11 | İkinci Yusifin oğlu Altıncı Məhəmməd | 799 | 12 il |
-| 12 | İkinci Yusifin oğlu Üçüncü Yusif | 811 | 15 il |
-| 13 | Yusifin oğlu Məhəmməd Nasir Yasseri | 826 | 9 il |
-| 14 | Məhəmməd ibn Səğir | – | – |
-| 15 | Dördüncü Yusif | 835 | 14 il |
-| 16 | Osman İxnəfin oğlu Məhəmməd | 849 | 10 il |
-| 17 | İsmayıl oğlu Məhəmməd | 859 | 12 il |
-| 18 | Məhəmmədin oğlu Əbülhəsən Əli | 871 | 18 il |
-| 19 | Əbu Abdulla Zağal | 889 | – |
-| 20 | Əbu Abdulla Səğir | 889 | 10 il |
+*Hökmdarlar – Cüluslarının tarixi – Hökumətlərinin müddəti*
+
+1\. Əbu Abdulla Məhəmməd bin Əhməd – Hicri 633 – 38 il
+2\. Birinci Məhəmmədin oğlu İkinci Məhəmməd – 681 – 29 il
+3\. İkinci Məhəmmədin oğlu Üçüncü Məhəmməd – 700 – 9 il
+4\. İkinci Məhəmmədin oğlu Nasir – 708 – 6 il
+5\. Əbu Vəlid İsmayıl – 714 – 12 il
+6\. İsmayılın oğlu Dördüncü Məhəmməd – 726 – 8 il
+7\. İsmayılın oğlu Əbül-Hüccac Yusif – 733 – 22 il
+8\. Yusifin oğlu Beşinci Məhəmməd – 755, 763 – 27 il
+9\. Yusifin oğlu İsmayıl – 760 – 3 il
+10\. Beşinci Məhəmmədin oğlu İkinci Yusif – 794 – 6 il
+11\. İkinci Yusifin oğlu Altıncı Məhəmməd – 799 – 12 il
+12\. İkinci Yusifin oğlu Üçüncü Yusif – 811 – 15 il
+13\. Yusifin oğlu Məhəmməd Nasir Yasseri – 826 – 9 il
+14\. Məhəmməd ibn Səğir – (göstərilməyib) – (göstərilməyib)
+15\. Dördüncü Yusif – 835 – 14 il
+16\. Osman İxnəfin oğlu Məhəmməd – 849 – 10 il
+17\. İsmayıl oğlu Məhəmməd – 859 – 12 il
+18\. Məhəmmədin oğlu Əbülhəsən Əli – 871 – 18 il
+19\. Əbu Abdulla Zağal – 889 – (göstərilməyib)
+20\. Əbu Abdulla Səğir – 889 – 10 il

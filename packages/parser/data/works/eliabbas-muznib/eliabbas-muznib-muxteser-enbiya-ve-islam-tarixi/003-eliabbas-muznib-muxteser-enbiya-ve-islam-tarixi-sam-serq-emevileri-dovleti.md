@@ -51,22 +51,22 @@ Hişamın zamanında Anadoluda Battal Qazi adlı bir qəhrəman rumlar ilə vuru
 
 **Əməvilər sülaləsinin qalanı.** Hişamdan sonra İkinci Vəlid bir il, Üçüncü Yezid beş ay, İbrahim 2 ay. İkinci Mərvan beş ay hökumət sürdülərsə, bacarıqsız və eyş-işrətə mail olduqlarına görə əzəmətli Əməvi dövlətini düzəlməyəcək bir hala gətirdilər. Bunlardan sonra xilafət Abbasilər əlinə keçdi.
 
-| № | Adları | Cülus tarixləri | Səltənət müddəti | Yaşları |
-| --- | --- | --- | --- | --- |
-| 1 | Müaviyə bin Əbu Süfyan | 41 hicri | 19 | 75 |
-| 2 | Yezid ibn Müaviyə | 61 | 4 | 39 |
-| 3 | İkinci Müaviyə | 64 | 40 gün | 21 |
-| 4 | Mərvan bin Hakim | 64 | 1 | 60 |
-| 5 | Əbdülməlik bin Mərvan | 65 | 21 | 60 |
-| 6 | Birinci əl-Vəlid | 86 | 10 | 46 |
-| 7 | Süleyman bin Əbdülməlik | 96 | 3 | 45 |
-| 8 | Ömər bin Əbdüləziz | 99 | 21 | 39 |
-| 9 | İkinci Yezid bin Əbdülməlik | 101 | 2 | 40 |
-| 10 | Hişam bin Əbdülməlik | 105 | 4 | 53 |
-| 11 | İkinci Yezidin oğlu İkinci Vəlid | 125 | 20 | 40 |
-| 12 | Birinci Vəlidin oğlu Üçüncü Yezid | 126 | 1 | 40 |
-| 13 | Birinci Vəlidin oğlu İbrahim | 127 | 5 ay | 38 |
-| 14 | İkinci Mərvan | 127 | 70 gün | 62 |
+*Adları – Cülus tarixləri – Səltənət müddəti – Yaşları*
+
+1\. Müaviyə bin Əbu Süfyan – 41 hicri – 19 – 75
+2\. Yezid ibn Müaviyə – 61 – 4 – 39
+3\. İkinci Müaviyə – 64 – 40 gün – 21
+4\. Mərvan bin Hakim – 64 – 1 – 60
+5\. Əbdülməlik bin Mərvan – 65 – 21 – 60
+6\. Birinci əl-Vəlid – 86 – 10 – 46
+7\. Süleyman bin Əbdülməlik – 96 – 3 – 45
+8\. Ömər bin Əbdüləziz – 99 – 21 – 39
+9\. İkinci Yezid bin Əbdülməlik – 101 – 2 – 40
+10\. Hişam bin Əbdülməlik – 105 – 4 – 53
+11\. İkinci Yezidin oğlu İkinci Vəlid – 125 – 20 – 40
+12\. Birinci Vəlidin oğlu Üçüncü Yezid – 126 – 1 – 40
+13\. Birinci Vəlidin oğlu İbrahim – 127 – 5 ay – 38
+14\. İkinci Mərvan – 127 – 70 gün – 62
 
 **Əməvilər haqqında bir xülasə.** Əməvilər 91 il hökumətlərindən Ali-Rəsula böyük zülmlər etdilər. Xüsusən müsəlmanların ürəyini parçalayan Kərbəla vaqiəsi qiyamətə qədər unudulmayacaqdır. Məkkə və Mədinə kimi müqəddəs şəhərləri yandırıb dağıtdılar. Bununla bərabər, onların islam hökumətinin qüvvətlənməsinə, islam məmləkətinin böyüməsinə də böyük xidmətləri oldu.
 
