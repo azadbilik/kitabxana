@@ -59,6 +59,6 @@ Literary texts, translations and artwork metadata imported into Kitabxana.az.
 
 ## Reuse
 
-The classical works are in the public domain. Some 20th-century authors, translations and source-site compilations may still be protected. Check the original source's terms before reusing any text.
+The classical works are in the public domain. Some 20th-century authors, translations and source-site compilations may still be protected. Check the original source's terms before reusing any text. [CONTENT.md](../../../CONTENT.md) sets out what may be reused, with two caveats: authors treated as public domain without a known death year, and texts that may count as folklore under Azerbaijani law.
 
 If you hold rights to anything here and want it removed, open an issue.
