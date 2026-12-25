@@ -8,6 +8,12 @@ describe('incipitLines', () => {
     expect(incipitLines('', false)).toEqual([]);
   });
 
+  it('drops emphasis marks and escapes inside a line', () => {
+    expect(incipitLines('**Nuhun tufanı.** Su basdı\n*Bakı, 1912*', false)).toEqual(['Nuhun tufanı. Su basdı', 'Bakı, 1912']);
+    expect(incipitLines('1\\. Birinci\n– Duxarxanda\\* biri var idi', false)).toEqual(['1. Birinci', '– Duxarxanda biri var idi']);
+    expect(incipitLines('**\nsətir', false)).toEqual(['sətir']);
+  });
+
   it('shortens a paragraph at a word', () => {
     const [line] = incipitLines('söz '.repeat(200), false)!;
     expect(line.length).toBeLessThanOrEqual(241);

@@ -5,11 +5,20 @@ export const HEAD_CHARS = 2000;
 /** Cards show a line on one row, cut by its width; a prose "line" is a paragraph of any length */
 const LINE_CHARS = 240;
 
-/** Opening lines of a poem. Some imports put a blank line after every verse, so blanks are skipped. */
+/**
+ * Opening lines of a poem, as plain text: emphasis marks (`**Title.** Text`) and the backslashes
+ * of escaped ones (`1\.`) go. Some imports put a blank line after every verse, so blanks are skipped.
+ */
 export function excerpt(body: string, max = 4) {
   return withoutFootnoteMarks(body)
     .split('\n')
-    .map((line) => line.replace(/^[#>*\s-]+/, '').trim())
+    .map((line) =>
+      line
+        .replace(/^[#>*\s-]+/, '')
+        .replace(/\\(?=[^\p{L}\p{N}\s])/gu, '')
+        .replace(/\*/g, '')
+        .trim(),
+    )
     .filter(Boolean)
     .slice(0, max);
 }
