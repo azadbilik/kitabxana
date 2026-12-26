@@ -10,6 +10,8 @@ genre: POEM
 order: 8
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=693511&pno=11'
 status: DRAFT
+previousSlugs:
+  - tofiq-mutellibov-oxuyur-bu-negmeni-2
 ---
 *(Düşərgə lövhələrindən)*
 

@@ -11,6 +11,8 @@ order: 7
 sourceNote: >-
   https://az.wikisource.org/wiki/Qa%C3%A7ma%20m%C9%99nd%C9%99n%2C%20qa%C3%A7ma%20av%C3%A7%C4%B1%20deyil%C9%99m
 status: DRAFT
+previousSlugs:
+  - xetai-icmisem-bir-dolu-olmusam-ayiq
 ---
 İçmişəm bir dolu, olmuşam ayıq,
 Düşmüşəm dağlara, olmuşam geyik,

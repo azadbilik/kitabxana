@@ -1,6 +1,6 @@
 ---
 slug: novres-iman-evezinde-2
-sourceId: wikisource-az-15223
+sourceId: wikisource-az-15223-novres-iman
 titleAz: Əvəzində
 authorSlug: novres-iman
 collectionSlug: novres-iman-deysimeler
@@ -11,6 +11,8 @@ order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/%C6%8Fv%C9%99zind%C9%99%20(N%C3%B6vr%C9%99s%20%C4%B0man%20-%20Usta%20Abdulla)
 status: DRAFT
+sameTextAs:
+  - usta-abdulla-evezinde
 ---
 **Növrəs İman:**
 Ya mənim adımı, ya öz adını,

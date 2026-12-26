@@ -14,6 +14,8 @@ form: GHAZAL
 order: 578
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh579'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-650
 ---
 از کجی ناخنه دیده انور گردی
 راست شو راست که سرو لب کوثر گردی

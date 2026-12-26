@@ -14,6 +14,8 @@ form: GHAZAL
 order: 553
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh554'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-625
 ---
 زبان شانه را از حرف زلفش کی توان بستن؟
 پریشان گوی را نتوان ز غمازی زبان بستن

@@ -11,6 +11,8 @@ order: 5
 sourceNote: >-
   https://az.wikisource.org/wiki/N%C9%99di%20ad%C4%B1%20(dodaqd%C9%99ym%C9%99z%20t%C9%99cnis)
 status: DRAFT
+previousSlugs:
+  - elesger-nedi-adi-tecnis
 ---
 Şəriətlə təriqəti seçənlər,
 Təriqətlə həqiqətin nədi adı?

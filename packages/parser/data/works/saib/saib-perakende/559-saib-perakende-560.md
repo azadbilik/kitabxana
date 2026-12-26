@@ -14,6 +14,8 @@ form: GHAZAL
 order: 559
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh560'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-631
 ---
 به فکر از عقده افلاک نتوان کرد سر بیرون
 چرا در بیضه آرد مرغ زیرک بال و پر بیرون؟

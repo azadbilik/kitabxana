@@ -11,6 +11,8 @@ order: 16
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=35
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-qoymayin-2
 ---
 Meşələr, qoymayın itsin bulaqlar,
 Çeşmələr pozulsun, çaylar pozulsun.

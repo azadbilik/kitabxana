@@ -10,6 +10,7 @@ genre: POEM
 order: 62
 sourceNote: 'https://az.wikisource.org/wiki/Xuraman-xuraman'
 status: DRAFT
+hold: "Wrong text: the Wikisource page carries the text of «Pənbə çarşaf» (cavid-penbe-carsaf); this poem's own text is still to be found"
 ---
 Pənbə, şəffaf, ipəkli bir çarşaf,
 Lərzişi-səfvətilə hər saət

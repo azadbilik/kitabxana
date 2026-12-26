@@ -12,6 +12,7 @@ order: 8
 sourceNote: >-
   https://az.wikisource.org/wiki/Az%C9%99rbaycan%20%C9%99d%C9%99biyyat%C4%B1%20(F.K%C3%B6%C3%A7%C9%99rli%2C%20I%20cild)%2F%C5%9Eirvan%20v%C9%99%20%C5%9Eamax%C4%B1
 status: DRAFT
+hold: "Wrong text: the Wikisource page carries the text of the chapter on Nizami; this chapter's own text is still to be found"
 ---
 Şeyx Nizami böyük şairlərdən birisi olub. Onun kimi fəsih, rəvantəb və şirinzəban şair dünya üzünə az gəlibdir. Heç bir şair o lətafət və zəriflikdə söz deməyibdir. Onun cümləyə məşhur olan "Xəmsə"si ki, ona "Pənc gənc" dəxi deyilir, bimisil və binəzir əsərlərdir ki, həqiqətdə xəzinə malıdır. Bəzi rəvayətə görə, Nizami Qum şəhərində təvəllüd edib nəşvü nüma tapdıqdan sonra Gəncəyə gəlibdir və burada ömrünün axırına kimi qalıbdır. Amma səhihi budur ki, onun ata-babası Qumdan Gəncəyə gələn zaman Nizami hənuz dünya səraçəsinə ayaq basmamışdı və ol gövhəri-pakın təvəllüdü Gəncədə hicrətin 520-ci sənəsində vaqe olmuşdur.
 

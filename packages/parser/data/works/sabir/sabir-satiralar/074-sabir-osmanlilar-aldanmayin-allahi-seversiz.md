@@ -12,6 +12,7 @@ order: 74
 sourceNote: >-
   https://az.wikisource.org/wiki/Osmanl%C4%B1lar%2C%20aldanmay%C4%B1n%2C%20Allah%C4%B1%20sev%C9%99rsiz!
 status: DRAFT
+hold: "Wrong text: the Wikisource page «Osmanlılar, aldanmayın, Allahı sevərsiz!» carries the title and text of «Təşəkkür» (sabir-tesekkur-mollalar-taleimiz-oldu-eceb-yar-bu-gun); this poem's own text is still to be found"
 ---
 Mollalar, taleimiz oldu əcəb yar bu gün!
 Misyonerlər də bizə çıxdı həvadar bu gün!

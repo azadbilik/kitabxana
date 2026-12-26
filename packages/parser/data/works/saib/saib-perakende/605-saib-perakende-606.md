@@ -14,6 +14,8 @@ form: GHAZAL
 order: 605
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh606'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-677
 ---
 نیست هر آیینه را تاب رخ گلرنگ او
 هم مگر آیینه سازند از دل چون سنگ او

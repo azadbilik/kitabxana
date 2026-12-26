@@ -14,6 +14,8 @@ form: GHAZAL
 order: 571
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh572'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-643
 ---
 پا چو مجنون جمع اگر در دامن صحرا کنی
 می توانی رام لیلی را ز استغنا کنی

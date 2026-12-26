@@ -14,6 +14,8 @@ form: GHAZAL
 order: 555
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh556'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-627
 ---
 کجا طی راه حق با جان غافل می توان کردن؟
 به پای خفته کی قطع منازل می توان کردن؟

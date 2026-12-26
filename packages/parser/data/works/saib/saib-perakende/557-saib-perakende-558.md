@@ -14,6 +14,8 @@ form: GHAZAL
 order: 557
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh558'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-629
 ---
 بیا ای عشق جان پای در گل را به راه افکن
 ز آه سردی آتش در دلم چون صبحگاه افکن

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 560
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh561'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-632
 ---
 راز عشق از دل بی تاب نیاید بیرون
 گل از آتش، شکر از آب نیاید بیرون

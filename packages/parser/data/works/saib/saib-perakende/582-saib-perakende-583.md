@@ -13,6 +13,8 @@ genre: POEM
 order: 582
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/motefarreghat/sh583'
 status: DRAFT
+previousSlugs:
+  - saib-perakende-654
 ---
 ز چهره تو چو خوشید نور می بارد
 اگر تو در دل شبها ستاره بار شوی
