@@ -527,6 +527,7 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
             // Decide whether downloads are offered (isPublicDomain)
             bornYear: true,
             diedYear: true,
+            diedBefore: true,
             period: true,
           },
         },

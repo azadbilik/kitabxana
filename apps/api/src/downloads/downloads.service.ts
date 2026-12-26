@@ -12,7 +12,7 @@ export interface DownloadFile {
   body: Buffer;
 }
 
-const AUTHOR_FIELDS = { slug: true, nameAz: true, bornYear: true, diedYear: true, period: true, status: true } as const;
+const AUTHOR_FIELDS = { slug: true, nameAz: true, bornYear: true, diedYear: true, diedBefore: true, period: true, status: true } as const;
 const WORK_FIELDS = {
   slug: true,
   titleAz: true,
@@ -25,7 +25,7 @@ const RTL: Language[] = RTL_LANGUAGES;
 /** Published works whose original is in the library: one kept only in translation has no file */
 const HAS_ORIGINAL = { status: 'PUBLISHED', NOT: { body: '' } } as const;
 
-type AuthorRow = { slug: string; nameAz: string; bornYear: number | null; diedYear: number | null; period: string | null; status: string };
+type AuthorRow = { slug: string; nameAz: string; bornYear: number | null; diedYear: number | null; diedBefore: number | null; period: string | null; status: string };
 type WorkRow = { slug: string; titleAz: string; titleFa: string | null; originalLang: Language; body: string; bodyHtml: string | null };
 
 /** ASCII-only file name stem: slugs are already ASCII, this just guards the header */
@@ -65,7 +65,9 @@ export class DownloadsService {
   private rightsNote(a: AuthorRow) {
     return a.diedYear != null
       ? `İctimai mülkiyyət (müəllifin vəfat ili: ${a.diedYear}). Public domain (author died ${a.diedYear}). Original text only.`
-      : 'İctimai mülkiyyət. Public domain. Original text only.';
+      : a.diedBefore != null
+        ? `İctimai mülkiyyət (müəllif ${a.diedBefore}-ci ildən əvvəl vəfat edib). Public domain (author died before ${a.diedBefore}). Original text only.`
+        : 'İctimai mülkiyyət. Public domain. Original text only.';
   }
 
   private bookWork(w: WorkRow): BookWork {

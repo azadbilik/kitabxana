@@ -97,6 +97,7 @@ export class AuthorsService {
       bornYearApprox: true,
       diedYear: true,
       diedYearApprox: true,
+      diedBefore: true,
       type: true,
       otherTypes: true,
       period: true,
@@ -396,7 +397,7 @@ export function kindsOf(type: AuthorType): AuthorType[] {
 }
 
 const AUTHOR_FIELDS = [
-  'nameAz', 'nameRu', 'nameFa', 'nameEn', 'bornYear', 'bornYearApprox', 'diedYear', 'diedYearApprox', 'bornPlace', 'diedPlace',
+  'nameAz', 'nameRu', 'nameFa', 'nameEn', 'bornYear', 'bornYearApprox', 'diedYear', 'diedYearApprox', 'diedBefore', 'bornPlace', 'diedPlace',
   'type', 'otherTypes', 'period', 'writingLangs', 'bioAz', 'bioRu', 'bioEn', 'portraitUrl', 'status',
 ] as const satisfies readonly (keyof CreateAuthorDto)[];
 
