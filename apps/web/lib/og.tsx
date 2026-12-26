@@ -36,6 +36,18 @@ async function loadFonts() {
 
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
 
+const ARABIC = /[\p{Script=Arabic}\p{Script_Extensions=Arabic}]/u;
+const ARABIC_RUN = /[\p{Script=Arabic}\p{Script_Extensions=Arabic}]+(?:\s+[\p{Script=Arabic}\p{Script_Extensions=Arabic}]+)*/gu;
+
+/**
+ * Arabic letters crash the card renderer halfway through the answer, whatever the language
+ * around them ("Heyran Donboli (Persian: حیران دنبلی)"), so a card never gets any: a line
+ * with them is left out, a title or label loses only the Arabic words.
+ */
+export const drawableLines = (lines: string[]) => lines.filter((l) => !ARABIC.test(l));
+export const drawable = (s: string) =>
+  ARABIC.test(s) ? s.replace(ARABIC_RUN, '').replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').trim() : s;
+
 const PORTRAIT_TYPES = ['image/jpeg', 'image/png', 'image/gif'];
 
 /**
@@ -67,9 +79,12 @@ interface Card {
 }
 
 /** 1200×630 share card: the masthead, a title in Literata, opening lines on a grey panel */
-export async function ogCard({ eyebrow, title, subtitle, lines = [], portrait }: Card) {
+export async function ogCard({ portrait, lines = [], ...card }: Card) {
+  const title = drawable(card.title) || 'Kitabxana.az';
+  const eyebrow = card.eyebrow && drawable(card.eyebrow);
+  const subtitle = card.subtitle && drawable(card.subtitle);
   // A portrait takes a third of the width, so text wraps and clips sooner
-  const shown = lines.slice(0, 3).map((l) => clip(l, portrait ? 40 : 70));
+  const shown = drawableLines(lines).slice(0, 3).map((l) => clip(l, portrait ? 40 : 70));
   const long = portrait ? [30, 16] : [45, 25];
   const titleSize = title.length > long[0] ? 52 : title.length > long[1] ? 66 : 80;
 

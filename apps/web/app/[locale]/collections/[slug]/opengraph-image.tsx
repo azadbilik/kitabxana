@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { bookCount } from '@/lib/books';
-import { api } from '@/lib/api';
+import { api, notFoundOn404 } from '@/lib/api';
 import { localized } from '@/lib/locale';
 import { plainLines } from '@/lib/seo';
 import { ogCard, ogContentType, ogSize, portraitData } from '@/lib/og';
@@ -14,7 +14,7 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
   const { locale, slug } = await params;
   const t = await getTranslations({ locale, namespace: 'tags' });
   const home = await getTranslations({ locale, namespace: 'home' });
-  const collection = (await api.getCollection(slug)) as any;
+  const collection = (await api.getCollection(slug).catch(notFoundOn404)) as any;
   const description = plainLines(localized(collection, 'description', locale)).join(' ').split(/(?<=\.)\s/)[0];
   const count = collection.contents?.total ?? collection.works.length;
   const year = collection.year ? `${collection.yearApprox ? '~' : ''}${collection.year}` : null;

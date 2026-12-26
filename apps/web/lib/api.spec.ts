@@ -100,3 +100,22 @@ describe('a read whose connection fails', () => {
     expect(fetched).toHaveBeenCalledTimes(1);
   });
 });
+
+describe('a work asked for by an old or unknown slug', () => {
+  const error = async (current: unknown) => {
+    vi.resetModules();
+    vi.stubGlobal('fetch', vi.fn(async (url: string) =>
+      String(url).endsWith('/works/old') || !current ? answer({}, 404) : answer(current)));
+    const { getWorkOrRedirect } = await import('./api');
+    return getWorkOrRedirect('old', 'ru', '/opengraph-image').catch((e) => e.digest as string);
+  };
+  afterEach(() => void vi.unstubAllGlobals());
+
+  it('sends a renamed work’s share image to the new address', async () => {
+    expect(await error({ slug: 'new' })).toMatch(/^NEXT_REDIRECT;.*;\/ru\/works\/new\/opengraph-image;308;/);
+  });
+
+  it('answers 404 when there is no such work', async () => {
+    expect(await error(null)).toBe('NEXT_HTTP_ERROR_FALLBACK;404');
+  });
+});

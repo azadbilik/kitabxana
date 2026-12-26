@@ -1,4 +1,4 @@
-import { api } from '@/lib/api';
+import { api, notFoundOn404 } from '@/lib/api';
 import { localized, ownField, periodLabel } from '@/lib/locale';
 import { plainLines, yearRange } from '@/lib/seo';
 import { ogCard, ogContentType, ogSize, portraitData } from '@/lib/og';
@@ -9,7 +9,7 @@ export const alt = 'Kitabxana.az';
 
 export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
-  const author = await api.getAuthorPage(slug);
+  const author = await api.getAuthorPage(slug).catch(notFoundOn404);
   const firstSentence = plainLines(ownField(author, 'bio', locale)).join(' ').split(/(?<=\.)\s/)[0];
 
   return ogCard({
