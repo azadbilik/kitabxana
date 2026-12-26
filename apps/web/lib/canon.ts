@@ -315,6 +315,8 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'baba-kuhi': { era: 'golden', branch: 'persian' },
   'musa-sehevat': { era: 'early', branch: 'arabic' },
   'qivami-gencevi': { era: 'golden', branch: 'persian' },
+  'zulfuqar-sirvani': { era: 'golden', branch: 'persian' },
+  'sultan-yaqub': { era: 'sufi', branch: 'poetry' },
   'ismayil-ibn-yesar': { era: 'early', branch: 'arabic' },
   'mehemmed-ibn-beis': { era: 'early', branch: 'arabic' },
   'terzi-efsar': { era: 'safavid', branch: 'poetry' },
@@ -370,7 +372,6 @@ export interface Missing {
 export const MISSING: Missing[] = [
   // early
   // golden
-  { name: 'Zülfüqar Şirvani', years: '1191–1290', era: 'golden', branch: 'persian' },
   // sufi
   // safavid
   { name: 'Sultan Məhəmməd', years: 'XVI əsr', era: 'safavid', branch: 'poetry' },
@@ -392,7 +393,6 @@ export const MISSING: Missing[] = [
   { name: 'Fərrux Şirvani', years: '1125–1176', era: 'golden', branch: 'persian' },
   { name: 'Cəmali Təbrizi', years: '1402–1427', era: 'sufi', branch: 'masnavi', note: 'Nizaminə cavab «Xəmsə»' },
   { name: 'Əşrəf Marağayi', years: 'XV əsr', era: 'sufi', branch: 'poetry', note: '«Mənhəc əl-əbrar»' },
-  { name: 'Sultan Yaqub', years: 'ö. 1490', era: 'sufi', branch: 'poetry' },
   { name: 'Qəribi', years: 'XV–XVI əsr', era: 'safavid', branch: 'poetry' },
   { name: 'Yusif ibn Məhəmmədcan Qarabaği', years: '1532–1591', era: 'safavid', branch: 'persian', note: '«Həft cinan»' },
   { name: 'İbrahim mirzə Cahi', years: '1540–1577', era: 'safavid', branch: 'poetry', note: 'Cami «Həft övrəng» əlyazması' },
