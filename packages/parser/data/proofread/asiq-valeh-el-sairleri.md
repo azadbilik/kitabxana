@@ -53,3 +53,22 @@ Valeh, inan, sək rəqibdir, bədənsən,
 Könül bərq almadın xaldan, bədənsən,
 Nə qədər ki can çıxmayıb, bədənsən,
 Kəsilməz dərindən nə alım indi
+
+@@ 181
+
+# Sanbur
+
+Əsriyib-əsriyib, kükrəyib axan,
+Ağzı ağ köpüklü divanə Sanbur,
+Atanın, ananın bircə oğluyam,
+Qıyma gələn sən mehmana, Sanbur
+
+Qanlı-qanlı qayalardan çıxarsan,
+Şaqqalanıb hər dərədən axarsan,
+Yerindən tərpənəndə evlər yıxarsan,
+Baxmazsan heç yaxşı-yamana, Sanbur
+
+Valeh deyir: bulaqlardan gözün var,
+Güclüsən sən, qüvvətli də sözün var,
+Nə çox şaqqaların, nə çox izin var,
+Neçəsin vermisən ziyana, Sanbur
