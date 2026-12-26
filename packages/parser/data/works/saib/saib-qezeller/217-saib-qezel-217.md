@@ -14,6 +14,8 @@ form: GHAZAL
 order: 217
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh217'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-78
 ---
 نیست از داغ جنون پروا دل غم پیشه را
 دیده شیرست کرم شبچراغ این بیشه را

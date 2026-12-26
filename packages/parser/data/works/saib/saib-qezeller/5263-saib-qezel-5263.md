@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5263
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5263'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-389
 ---
 تا چند گرد کعبه بگردم به بوی دل
 تا کی به سینه سنگ زنم ز آرزوی دل

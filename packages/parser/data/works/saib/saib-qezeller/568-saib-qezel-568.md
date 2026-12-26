@@ -14,6 +14,8 @@ form: GHAZAL
 order: 568
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh568'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-98
 ---
 گرد اندوه پذیرد ز طرب سینه ما
 سبزی بخت شود زنگ بر آیینه ما

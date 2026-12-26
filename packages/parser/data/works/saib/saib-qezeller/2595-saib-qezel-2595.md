@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2595
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2595'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-280
 ---
 کو جنون تا خاک بازیگاه طفلانم کنند
 رو به هر جانب که آرم سنگبارانم کنند

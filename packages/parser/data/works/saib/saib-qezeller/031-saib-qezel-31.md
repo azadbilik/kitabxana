@@ -14,6 +14,8 @@ form: GHAZAL
 order: 31
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh31'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-82
 ---
 نیست ممکن رام‌کردن چشمِ جادوی ترا
 سایه می‌بوسد زمین از دور، آهوی ترا

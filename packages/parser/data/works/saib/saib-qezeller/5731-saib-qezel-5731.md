@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5731
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5731'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-398
 ---
 ز خال گوشه ابروی یار می ترسم
 ازین ستاره دنباله دار می ترسم

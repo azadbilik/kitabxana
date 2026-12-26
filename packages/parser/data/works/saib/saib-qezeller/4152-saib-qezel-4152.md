@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4152
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4152'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-315
 ---
 عشاق سر به جیب نه آسان کشیده اند
 جان داده اند و سر به گریبان کشیده اند

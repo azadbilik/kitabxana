@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5911
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5911'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-402
 ---
 کو بخت که در میکده با یار نشینم؟
 در ماتم غمهای جگر خوار نشینم

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5844
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5844'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-393
 ---
 ما هوش خود به باده گلرنگ داده ایم
 گردن چو شیشه بر خط ساغر نهاده ایم

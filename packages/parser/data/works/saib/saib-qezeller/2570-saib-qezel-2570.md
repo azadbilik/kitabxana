@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2570
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2570'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-339
 ---
 تا خدنگ غمزه بال و پرفشانی می‌کند
 خون ما افسردگان رقص روانی می‌کند

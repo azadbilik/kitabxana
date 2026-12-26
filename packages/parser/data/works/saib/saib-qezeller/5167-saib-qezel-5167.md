@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5167
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5167'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-387
 ---
 معنی ز لفظ جوهر خود را عیان کند
 زان چهره لطیف مکن مو به یک طرف

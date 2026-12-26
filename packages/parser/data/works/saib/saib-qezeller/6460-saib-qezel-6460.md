@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6460
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6460'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-421
 ---
 می خورد خون فراغت تشنه آزار تو
 دست از دست مسیحا می کشد بیمار تو

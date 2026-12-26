@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3999
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3999'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-253
 ---
 چنان که گل به سر شاخسار می‌آید
 به پای خود سر عاشق به دار می‌آید

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4970
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4970'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-368
 ---
 برتو دوزخ شده از کثرت عصیان آتش
 ورنه در چشم خلیل است گلستان آتش

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 587
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh587'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-53
 ---
 به شاهراه توکل بود سفر ما را
 یکی است توشه و زنار بر کمر ما را

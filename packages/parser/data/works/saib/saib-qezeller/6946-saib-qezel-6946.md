@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6946
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6946'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-432
 ---
 دل را اگر چه نیست ز دلدار آگهی
 دلدار را بود ز دل زار آگهی

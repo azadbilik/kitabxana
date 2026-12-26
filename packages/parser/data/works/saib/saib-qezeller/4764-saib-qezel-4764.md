@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4764
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4764'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-360
 ---
 حسنش از خط عالمی زیرو زبر دارد هنوز
 سینه چاکان چون قلم درهرگذر داردهنوز

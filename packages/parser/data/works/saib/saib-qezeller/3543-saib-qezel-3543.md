@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3543
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3543'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-282
 ---
 یاد رویش نه چراغی است که خاموش کنند
 نمکی نیست لب او که فراموش کنند

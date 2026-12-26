@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5022
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5022'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-381
 ---
 گذشته است ز تعریف،قد رعنایش
 الف کشد به زمین سرو پیش بالایش

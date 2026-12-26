@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3431
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3431'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-251
 ---
 پیر گردیدی و کشت املت زرد نشد
 بوی کافور شنیدی و دلت سرد نشد

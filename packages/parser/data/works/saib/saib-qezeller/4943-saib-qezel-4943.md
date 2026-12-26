@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4943
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4943'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-383
 ---
 چسان دل رانگه دارد کسی از چشم قتالش ؟
 که گیراتر ز شاهین است مژگان سبکبالش

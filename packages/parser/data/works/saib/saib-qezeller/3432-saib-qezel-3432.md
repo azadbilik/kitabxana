@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3432
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3432'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-247
 ---
 صاف با ما دل آن شعله بیباک نشد
 سوخت پروانه ما و ز گنه پاک نشد

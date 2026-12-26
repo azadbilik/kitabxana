@@ -14,6 +14,8 @@ form: GHAZAL
 order: 526
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh526'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-100
 ---
 آنچنان عشق تو بدخوی برآورد مرا
 که تسلی به دو عالم نتوان کرد مرا

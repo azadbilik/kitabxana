@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6874
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6874'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-433
 ---
 تو قدر درد و غم جاودان چه می دانی؟
 حضور عافیت رایگان چه می دانی؟

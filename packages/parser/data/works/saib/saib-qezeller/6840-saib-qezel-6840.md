@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6840
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6840'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-436
 ---
 غنچه را راه در آن چاک گریبان ندهی
 به کف طفل نوآموز گلستان ندهی

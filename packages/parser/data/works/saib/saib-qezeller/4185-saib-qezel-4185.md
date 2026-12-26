@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4185
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4185'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-299
 ---
 مست است وخنده بر من مهجور می کند
 کان نمک ببین چه به ناسور می کند

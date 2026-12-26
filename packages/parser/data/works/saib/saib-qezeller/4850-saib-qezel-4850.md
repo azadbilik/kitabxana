@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4850
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4850'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-367
 ---
 از ناکسان وفا نشنیده است هیچ کس
 بوی گل از گیا نشنیده است هیچ کس

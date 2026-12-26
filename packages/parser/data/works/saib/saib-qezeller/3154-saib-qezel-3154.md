@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3154
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3154'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-320
 ---
 چه شد قدر مرا گر چرخِ دون‌پرور نمی‌داند؟
 صدف از ساده‌لوحی قیمت گوهر نمی‌داند

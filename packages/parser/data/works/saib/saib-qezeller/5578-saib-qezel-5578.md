@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5578
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5578'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-391
 ---
 سیه مست جنونم وادی و منزل نمی دانم
 کنار دشت را از دامن محمل نمی دانم

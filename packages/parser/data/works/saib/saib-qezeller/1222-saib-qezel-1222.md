@@ -14,6 +14,8 @@ form: GHAZAL
 order: 1222
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh1222'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-146
 ---
 وقت آن کس خوش که با مینای می خرم نشست
 تا میسر بود در بزم جهان بی غم نشست

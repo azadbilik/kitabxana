@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4261
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4261'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-252
 ---
 آنجا که خنده لعل ترا پرده در شود
 طوطی چو مغز پسته در شکر شود

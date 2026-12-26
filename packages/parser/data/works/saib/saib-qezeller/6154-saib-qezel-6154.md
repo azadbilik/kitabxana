@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6154
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6154'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-413
 ---
 کی سخن خام از لب فرزانه می آید برون؟
 باده چون شد پخته از میخانه می آید برون
