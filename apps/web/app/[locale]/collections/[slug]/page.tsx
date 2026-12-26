@@ -297,7 +297,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
       <ArtworkGallery
         artworks={(collection.artworks ?? []).slice(0, GALLERY_FIRST)}
         total={(collection.artworks ?? []).length}
-        moreFrom={`/collections/${encodeURIComponent(slug)}/artworks`}
+        moreOf={{ type: 'collections', slug }}
         locale={locale}
         initial={6}
         galleryHref={galleryPoemHref(slug, locale) ?? undefined}

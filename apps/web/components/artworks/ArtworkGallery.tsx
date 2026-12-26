@@ -31,8 +31,11 @@ interface Props {
   artworks: Artwork[];
   /** How many there are in all, when `artworks` is only the start */
   total?: number;
-  /** API path that returns the whole list */
-  moreFrom?: string;
+  /**
+   * Whose list to ask the API for on "show all". Not its path: props are written into the page's
+   * HTML, and Google took /authors/<slug>/artworks there for a page of ours (hundreds of 404s)
+   */
+  moreOf?: { type: 'authors' | 'collections'; slug: string };
   locale: string;
   /** Name the poem each artwork illustrates (author page); a collection page already says it */
   showCollection?: boolean;
@@ -76,7 +79,7 @@ const plainTitle = (title: string) => title.replace(/^"([^"]+)",?/, '$1,').repla
 /** Museums' titles are in English; the miniatures' own, from Azad Bilik's catalogues, in Azerbaijani */
 const titleLang = (title: string) => azAttrs(title).lang ?? 'en';
 
-export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showCollection = false, initial, heading, galleryHref }: Props) {
+export function ArtworkGallery({ artworks: first, total, moreOf, locale, showCollection = false, initial, heading, galleryHref }: Props) {
   const t = useTranslations('gallery');
   const [expanded, setExpanded] = useState(false);
   const [all, setAll] = useState<Artwork[] | null>(null);
@@ -85,14 +88,14 @@ export function ArtworkGallery({ artworks: first, total, moreFrom, locale, showC
   const [whole, setWhole] = useState<ReadonlySet<string>>(new Set());
   const artworks = all ?? first;
   const count = Math.max(total ?? 0, artworks.length);
-  const partial = !all && count > first.length && Boolean(moreFrom);
+  const partial = !all && count > first.length;
 
   // The whole list arrives on the first "show all"; a failed fetch still opens what is here
   const toggle = async () => {
-    if (!expanded && partial) {
+    if (!expanded && partial && moreOf) {
       setLoading(true);
       try {
-        const res = await fetch(`${API}${moreFrom}`);
+        const res = await fetch(`${API}/${moreOf.type}/${encodeURIComponent(moreOf.slug)}/artworks`);
         if (res.ok) setAll((await res.json()) as Artwork[]);
       } catch {
         /* keep the first ones */
