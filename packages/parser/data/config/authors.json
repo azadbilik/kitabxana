@@ -6865,5 +6865,9 @@
   {"slug": "mensur-tebrizi", "nameAz": "Mənsur Təbrizi", "nameRu": "Мансур Табризи", "nameEn": "Mansur Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "iskafi-zencani", "nameAz": "İskafi Zəncani", "nameRu": "Искафи Зенджани", "nameEn": "Iskafi Zanjani", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "xettat-nizami-tebrizi", "nameAz": "Xəttat Nizami Təbrizi", "nameRu": "Хаттат Низами Табризи", "nameEn": "Khattat Nizami Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
-  {"slug": "omer-genci", "nameAz": "Ömər Gənci", "nameRu": "Омар Гянджи", "nameEn": "Omar Ganji", "type": "POET", "period": "XII əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []}
+  {"slug": "omer-genci", "nameAz": "Ömər Gənci", "nameRu": "Омар Гянджи", "nameEn": "Omar Ganji", "type": "POET", "period": "XII əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "huseyn-tebrizi", "nameAz": "Hüseyn Təbrizi", "nameRu": "Хусейн Табризи", "nameEn": "Husayn Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "hilal-zencani", "nameAz": "Hilal Zəncani", "nameRu": "Хилал Зенджани", "nameEn": "Hilal Zanjani", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "eli-tebrizi", "nameAz": "Əli Təbrizi", "nameRu": "Али Табризи", "nameEn": "Ali Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "xetibi-urmevi", "nameAz": "Xətibi Urməvi", "nameRu": "Хатиби Урмави", "nameEn": "Khatibi Urmavi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []}
 ]

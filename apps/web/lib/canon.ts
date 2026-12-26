@@ -136,6 +136,10 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'iskafi-zencani': { era: 'golden', branch: 'arabic' },
   'xettat-nizami-tebrizi': { era: 'golden', branch: 'arabic' },
   'omer-genci': { era: 'golden', branch: 'arabic' },
+  'huseyn-tebrizi': { era: 'golden', branch: 'arabic' },
+  'hilal-zencani': { era: 'golden', branch: 'arabic' },
+  'eli-tebrizi': { era: 'golden', branch: 'arabic' },
+  'xetibi-urmevi': { era: 'golden', branch: 'arabic' },
   'sah-abbas-i': { era: 'safavid', branch: 'poetry' },
   'sah-abbas-ii': { era: 'safavid', branch: 'poetry' },
   'el-sairleri-adsiz': { era: 'khanates', branch: 'elsairleri' },
@@ -415,7 +419,6 @@ export const MISSING: Missing[] = [
   { name: 'Seymur Baycan', years: 'd. 1977', era: 'independence', branch: 'prose' },
   { name: 'Aqşin Yeniseyli', years: '', era: 'independence', branch: 'poetry' },
   // Second pass (2026-11-18): each name checked on its own az.wikipedia page
-  { name: 'Hüseyn Təbrizi', years: 'XI əsr', era: 'golden', branch: 'arabic' },
   { name: 'Fərrux Şirvani', years: '1125–1176', era: 'golden', branch: 'persian' },
   { name: 'Cəmali Təbrizi', years: '1402–1427', era: 'sufi', branch: 'masnavi', note: 'Nizaminə cavab «Xəmsə»' },
   { name: 'Əşrəf Marağayi', years: 'XV əsr', era: 'sufi', branch: 'poetry', note: '«Mənhəc əl-əbrar»' },
