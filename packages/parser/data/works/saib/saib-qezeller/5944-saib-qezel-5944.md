@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5944
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5944'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-403
 ---
 مکش ز حسرت تیغ خودم که تاب ندارم
 ز هیچ چشمه دیگر امید آب ندارم

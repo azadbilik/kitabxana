@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5754
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5754'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-411
 ---
 چو عکس چهره خود در پیاله می بینم
 خزان در آینه برگ لاله می بینم

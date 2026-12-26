@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6509
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6509'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-425
 ---
 چشم را خیره کند پرتو زیبایی تو
 من و از دور تماشای تماشایی تو

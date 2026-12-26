@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5721
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5721'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-410
 ---
 چو خامه معنی نازک در آستین دارم
 چرا ز سرزنش تیغ دل غمین دارم

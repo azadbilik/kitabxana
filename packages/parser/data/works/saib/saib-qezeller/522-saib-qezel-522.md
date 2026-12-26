@@ -14,6 +14,8 @@ form: GHAZAL
 order: 522
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh522'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-79
 ---
 رنگی از لاله عذاران جهان نیست مرا
 بهره جز داغ ازین لاله ستان نیست مرا

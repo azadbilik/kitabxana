@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6971
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6971'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-437
 ---
 مکن ای بی وفا ناآشنایی
 در آتش سوخت گل از بی وفایی

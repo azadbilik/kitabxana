@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3434
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3434'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-309
 ---
 چند جان سختی ما سنگ ره ما باشد؟
 صدف ما گره خاطر دریا باشد

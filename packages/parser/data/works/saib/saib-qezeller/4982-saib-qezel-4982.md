@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4982
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4982'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-371
 ---
 داغدار از عرق شرم شود نسرینش
 آب گردد ز اشارت بدن سیمینش

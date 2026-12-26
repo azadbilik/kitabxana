@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5282
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5282'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-401
 ---
 گر چنین شویَد غبار زهد از دل باده‌ام
 بادبان کشتی می می‌شود سجاده‌ام

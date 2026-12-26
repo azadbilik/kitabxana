@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5047
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5047'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-382
 ---
 هرجا نمی خرند متاعت گران مباش
 پرواز گیر و خار و خس آشیان مباش

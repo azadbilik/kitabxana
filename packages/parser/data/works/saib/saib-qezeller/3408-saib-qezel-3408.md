@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3408
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3408'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-329
 ---
 گریه ابری است که از دامن دل می خیزد
 آه گردی است که از رفتن دل می خیزد

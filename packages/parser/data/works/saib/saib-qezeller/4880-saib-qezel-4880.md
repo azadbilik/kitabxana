@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4880
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4880'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-369
 ---
 شمع بر خاک شهیدان گر نباشد گو مباش
 لاله در کوه بدخشان گر نباشد گو مباش

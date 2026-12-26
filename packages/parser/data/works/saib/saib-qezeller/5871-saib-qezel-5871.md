@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5871
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5871'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-408
 ---
 ما خنده را به مردم بیغم گذاشتیم
 گل را به شوخ چشمی شبنم گذاشتیم

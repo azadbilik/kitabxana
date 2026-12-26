@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4326
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4326'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-288
 ---
 تا کی درین جهان مکرر به سر کنید
 خود را به یک پیاله جهان دگر کنید

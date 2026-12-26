@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4697
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4697'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-356
 ---
 ربوده خواب مرا حسن بی مثال دگر
 گران چو خواب به چشمم بودخیال دگر

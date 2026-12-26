@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2107
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2107'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-138
 ---
 ماهی که ز پرتو به جهان شور درانداخت
 پیش رخت از هاله مکرر سپر انداخت

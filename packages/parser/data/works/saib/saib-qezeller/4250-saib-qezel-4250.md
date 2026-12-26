@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4250
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4250'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-215
 ---
 می در پیاله کن که گل و لاله می رود
 این کاروان چو شعله جواله می رود

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6429
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6429'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-414
 ---
 ای دل به خرابات حقیقت گذری کن
 خود را به دو پیمانه جهان دگری کن

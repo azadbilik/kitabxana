@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6896
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6896'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-428
 ---
 در خاک و خون کشید مرا ترک‌زاده‌ای
 مژگان به نازبالش دل تکیه داده‌ای

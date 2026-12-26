@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3363
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3363'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-262
 ---
 آن که منع من مخمور ز صهبا می‌کرد
 لب میگون تو را کاش تماشا می‌کرد

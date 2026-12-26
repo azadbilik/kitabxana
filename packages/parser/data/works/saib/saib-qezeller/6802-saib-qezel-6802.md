@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6802
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6802'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-427
 ---
 دلربایانه دگر بر سر ناز آمده‌ای
 از دل من چه به جا مانده که باز آمده‌ای

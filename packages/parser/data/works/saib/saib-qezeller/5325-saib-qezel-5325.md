@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5325
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5325'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-400
 ---
 گفتگوی عشق را من در میان انداختم
 طرح جوهر من به شمشیر زبان انداختم

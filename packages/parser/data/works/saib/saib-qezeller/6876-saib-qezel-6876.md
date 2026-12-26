@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6876
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6876'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-431
 ---
 ز من مدار توقع سخن از انجمنی
 که نیست باعث گفتار چشم خوش سخنی

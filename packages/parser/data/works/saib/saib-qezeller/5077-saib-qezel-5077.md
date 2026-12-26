@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5077
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5077'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-373
 ---
 از صحبت افسرده روانان به حذر باش
 جویای جگر سوختگان همچو شرر باش

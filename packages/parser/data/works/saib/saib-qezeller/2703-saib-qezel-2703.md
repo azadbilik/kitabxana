@@ -14,6 +14,8 @@ form: GHAZAL
 order: 2703
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh2703'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-349
 ---
 می‌شود عارف خجل نادان چو ملزم می‌شود
 می‌کشد ناموس عالم هرکه آدم می‌شود

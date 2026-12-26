@@ -14,6 +14,8 @@ form: GHAZAL
 order: 10
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh10'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-88
 ---
 گرچه جان ما به ظاهر هست از جانان جدا
 موج را نتوان شمرد از بحر بی پایان جدا

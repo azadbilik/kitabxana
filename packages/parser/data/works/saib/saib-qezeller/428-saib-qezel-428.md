@@ -14,6 +14,8 @@ form: GHAZAL
 order: 428
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh428'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-84
 ---
 طلایی شد چمن ساقی بگردان جام زرین را
 بکش بر روی اوراق خزان دست نگارین را

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 4518
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh4518'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-286
 ---
 رنگ خط برلعل جانان ریختند
 خار در پیراهن جان ریختند

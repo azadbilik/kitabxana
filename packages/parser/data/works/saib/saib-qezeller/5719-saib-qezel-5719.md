@@ -14,6 +14,8 @@ form: GHAZAL
 order: 5719
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh5719'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-395
 ---
 چگونه درد خود از مردمان نهان دارم
 که از شکستگی رنگ ترجمان دارم

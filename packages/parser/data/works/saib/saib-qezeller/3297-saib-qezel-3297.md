@@ -14,6 +14,8 @@ form: GHAZAL
 order: 3297
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh3297'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-324
 ---
 آه عشاق سیه‌روز اثرها دارد
 شب این طایفه در پرده سحرها دارد

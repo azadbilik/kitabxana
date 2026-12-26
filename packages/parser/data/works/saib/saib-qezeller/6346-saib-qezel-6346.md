@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6346
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6346'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-417
 ---
 زمین به لرزه درآید ز دل تپیدن من
 شود سپهر زمین گیر از آرمیدن من

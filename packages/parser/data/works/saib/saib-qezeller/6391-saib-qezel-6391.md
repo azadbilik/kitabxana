@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6391
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6391'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-419
 ---
 همچشم آبله است دل اشکبار من
 در پرده دل است گره نوبهار من

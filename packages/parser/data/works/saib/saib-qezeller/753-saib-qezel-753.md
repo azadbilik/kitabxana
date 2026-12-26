@@ -14,6 +14,8 @@ form: GHAZAL
 order: 753
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh753'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-101
 ---
 چون شعله سر مکش ز دل سینه تاب ما
 کز سوز عشق، اشک ندارد کباب ما

@@ -14,6 +14,8 @@ form: GHAZAL
 order: 6979
 sourceNote: 'https://ganjoor.net/saeb/divan-saeb/ghazalkasa/sh6979'
 status: DRAFT
+previousSlugs:
+  - saib-azerbaycanca-qezel-434
 ---
 تلخ منشین شراب اگر داری
 شور کم کن کباب اگر داری
