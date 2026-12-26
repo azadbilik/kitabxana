@@ -6869,5 +6869,6 @@
   {"slug": "huseyn-tebrizi", "nameAz": "Hüseyn Təbrizi", "nameRu": "Хусейн Табризи", "nameEn": "Husayn Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "hilal-zencani", "nameAz": "Hilal Zəncani", "nameRu": "Хилал Зенджани", "nameEn": "Hilal Zanjani", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "eli-tebrizi", "nameAz": "Əli Təbrizi", "nameRu": "Али Табризи", "nameEn": "Ali Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
-  {"slug": "xetibi-urmevi", "nameAz": "Xətibi Urməvi", "nameRu": "Хатиби Урмави", "nameEn": "Khatibi Urmavi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []}
+  {"slug": "xetibi-urmevi", "nameAz": "Xətibi Urməvi", "nameRu": "Хатиби Урмави", "nameEn": "Khatibi Urmavi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "esref-maragayi", "nameAz": "Əşrəf Marağayi", "nameRu": "Ашраф Мараги", "nameEn": "Ashraf Maraghi", "type": "POET", "period": "XV əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []}
 ]

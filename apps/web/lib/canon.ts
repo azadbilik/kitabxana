@@ -140,6 +140,7 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'hilal-zencani': { era: 'golden', branch: 'arabic' },
   'eli-tebrizi': { era: 'golden', branch: 'arabic' },
   'xetibi-urmevi': { era: 'golden', branch: 'arabic' },
+  'esref-maragayi': { era: 'sufi', branch: 'poetry' },
   'sah-abbas-i': { era: 'safavid', branch: 'poetry' },
   'sah-abbas-ii': { era: 'safavid', branch: 'poetry' },
   'el-sairleri-adsiz': { era: 'khanates', branch: 'elsairleri' },
@@ -421,7 +422,6 @@ export const MISSING: Missing[] = [
   // Second pass (2026-11-18): each name checked on its own az.wikipedia page
   { name: 'Fərrux Şirvani', years: '1125–1176', era: 'golden', branch: 'persian' },
   { name: 'Cəmali Təbrizi', years: '1402–1427', era: 'sufi', branch: 'masnavi', note: 'Nizaminə cavab «Xəmsə»' },
-  { name: 'Əşrəf Marağayi', years: 'XV əsr', era: 'sufi', branch: 'poetry', note: '«Mənhəc əl-əbrar»' },
   { name: 'Yusif ibn Məhəmmədcan Qarabaği', years: '1532–1591', era: 'safavid', branch: 'persian', note: '«Həft cinan»' },
   { name: 'Kövsəri', years: 'XVI–XVII əsr', era: 'safavid', branch: 'masnavi', note: '«Şirin və Fərhad»' },
   { name: 'Səfiqulu bəy Şamlu', years: 'XVII əsr', era: 'safavid', branch: 'poetry' },
