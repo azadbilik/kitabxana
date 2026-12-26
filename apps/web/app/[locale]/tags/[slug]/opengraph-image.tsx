@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { api } from '@/lib/api';
+import { api, notFoundOn404 } from '@/lib/api';
 import { localized } from '@/lib/locale';
 import { ogCard, ogContentType, ogSize } from '@/lib/og';
 
@@ -11,7 +11,7 @@ export const alt = 'Kitabxana.az';
 export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
   const t = await getTranslations({ locale, namespace: 'tags' });
-  const tag = await api.getTag(slug);
+  const tag = await api.getTag(slug).catch(notFoundOn404);
   const authors = [...tag.authors].sort((a, b) => b.works - a.works).slice(0, 3);
 
   return ogCard({

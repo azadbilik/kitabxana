@@ -1,4 +1,4 @@
-import { api } from '@/lib/api';
+import { getWorkOrRedirect } from '@/lib/api';
 import { localized } from '@/lib/locale';
 import { plainLines } from '@/lib/seo';
 import { ogCard, ogContentType, ogSize, portraitData } from '@/lib/og';
@@ -21,7 +21,7 @@ function previewLines(work: any, locale: string): string[] {
 
 export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
-  const work = (await api.getWork(slug)) as any;
+  const work = (await getWorkOrRedirect(slug, locale, '/opengraph-image')) as any;
   const collection = work.collection ? localized(work.collection, 'title', locale) : null;
 
   const lines = work.genre === 'PROSE' ? [] : previewLines(work, locale);
