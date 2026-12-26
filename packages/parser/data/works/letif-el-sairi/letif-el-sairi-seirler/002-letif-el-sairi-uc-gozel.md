@@ -7,7 +7,7 @@ collectionSlug: letif-el-sairi-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-order: 1
+order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---

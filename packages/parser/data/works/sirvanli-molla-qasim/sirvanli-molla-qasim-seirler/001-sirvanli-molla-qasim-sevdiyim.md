@@ -1,9 +1,11 @@
 ---
-slug: qasim-el-sairi-sevdiyim
+slug: sirvanli-molla-qasim-sevdiyim
+previousSlugs:
+  - qasim-el-sairi-sevdiyim
 sourceId: halle-35518-qasim-el-sairi-t1
 titleAz: Sevdiyim
-authorSlug: qasim-el-sairi
-collectionSlug: qasim-el-sairi-seirler
+authorSlug: sirvanli-molla-qasim
+collectionSlug: sirvanli-molla-qasim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM

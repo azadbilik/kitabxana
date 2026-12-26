@@ -1,14 +1,16 @@
 ---
-slug: mahtab-xanim-sokuldu
-sourceId: halle-35518-mahtab-xanim-t2
+slug: mah-xanim-sokuldu
+previousSlugs:
+  - mahtab-xanim-sokuldu
+sourceId: halle-35518-mah-xanim-t1
 titleAz: Söküldü
-authorSlug: mahtab-xanim
-collectionSlug: mahtab-xanim-seirler
+authorSlug: mah-xanim
+collectionSlug: mah-xanim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: QOSMA
-order: 2
+order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---

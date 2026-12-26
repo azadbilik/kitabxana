@@ -7,7 +7,7 @@ collectionSlug: sirvanli-molla-qasim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-order: 2
+order: 4
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---

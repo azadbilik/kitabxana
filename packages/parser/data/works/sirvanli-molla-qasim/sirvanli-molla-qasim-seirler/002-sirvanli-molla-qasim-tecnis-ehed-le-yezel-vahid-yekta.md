@@ -1,9 +1,11 @@
 ---
-slug: qasim-el-sairi-tecnis-ehed-le-yezel-vahid-yekta
+slug: sirvanli-molla-qasim-tecnis-ehed-le-yezel-vahid-yekta
+previousSlugs:
+  - qasim-el-sairi-tecnis-ehed-le-yezel-vahid-yekta
 sourceId: halle-35518-qasim-el-sairi-t2
 titleAz: 'Təcnis: Əhəd, lə yəzəl, vahid, yəkta'
-authorSlug: qasim-el-sairi
-collectionSlug: qasim-el-sairi-seirler
+authorSlug: sirvanli-molla-qasim
+collectionSlug: sirvanli-molla-qasim-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM

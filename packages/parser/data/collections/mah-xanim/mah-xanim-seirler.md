@@ -1,7 +1,7 @@
 ---
-slug: qasim-el-sairi-seirler
+slug: mah-xanim-seirler
 titleAz: Şeirlər
-authorSlug: qasim-el-sairi
+authorSlug: mah-xanim
 genre: POEM
 originalLang: AZ_LATIN
 order: 1
