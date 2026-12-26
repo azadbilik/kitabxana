@@ -7,6 +7,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useAccount } from '@/components/account/AccountProvider';
 import { accountFetch } from '@/lib/account';
 import { localePath } from '@/lib/i18n';
+import { contributePath } from '@/lib/contribute';
 import { azAttrs, scriptAttrs } from '@/lib/script';
 import { useLoadMarks, useMarks } from '@/lib/library';
 import type { LeafOut, TreeLayout } from '@/lib/tree-layout';
@@ -213,7 +214,7 @@ export function LiteratureTree({
    * A «Title» on its own wants a work, any other missing name an author.
    */
   const hrefOf = (l: TreeLeaf) => l.missing
-    ? `${localePath(locale, '/contribute')}?type=${/^«.+»$/.test(l.name) ? 'work' : 'author'}`
+    ? contributePath(locale, { kind: /^«.+»$/.test(l.name) ? 'work' : 'author' })
     : localePath(locale, `/authors/${l.slug}`);
 
   // ── the pointer finds the nearest leaf, so a narrow leaf (or a phone's finger) need not hit it exactly ──

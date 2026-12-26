@@ -5,13 +5,12 @@ import { loadPage } from '@/lib/content';
 import { localized } from '@/lib/locale';
 import { pageMetadata } from '@/lib/seo';
 import { PageMessages } from '@/components/i18n/PageMessages';
-import { ContributeForm, type AuthorOption, type WorkOption } from '@/components/contribute/ContributeForm';
+import { ContributeForm, type AuthorOption } from '@/components/contribute/ContributeForm';
 
 export const dynamic = 'force-dynamic';
 
 interface Props {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ type?: string; work?: string }>;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -21,27 +20,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({ locale, path: '/contribute', title: t('title'), description: t('intro') });
 }
 
-export default async function ContributePage({ params, searchParams }: Props) {
+export default async function ContributePage({ params }: Props) {
   const { locale } = await params;
-  const { type, work: workSlug } = await searchParams;
-  const [t, guide] = await Promise.all([
+  // The tab and work a link asks for follow a # (lib/contribute.ts) and are read by the form:
+  // the page is the same for every link, so the edge keeps one copy
+  const [t, guide, authorsRes] = await Promise.all([
     getTranslations({ locale, namespace: 'contribute' }),
     loadPage('contribute-guide', locale),
-  ]);
-
-  // "Suggest a translation" links from a work page arrive with ?type=translation&work=<slug>
-  const [authorsRes, work] = await Promise.all([
     api.getAuthors(new URLSearchParams({ limit: '100' })) as Promise<{ data: any[] }>,
-    workSlug ? (api.getWork(workSlug).catch(() => null) as Promise<any>) : null,
   ]);
 
   const authors: AuthorOption[] = authorsRes.data
     .map((a) => ({ id: a.id, slug: a.slug, name: localized(a, 'name', locale) ?? a.nameAz }))
     .sort((a, b) => a.name.localeCompare(b.name, locale));
-
-  const initialWork: WorkOption | null = work
-    ? { id: work.id, title: localized(work, 'title', locale) ?? work.titleAz, authorName: localized(work.author, 'name', locale) ?? work.author.nameAz }
-    : null;
 
   return (
     <div className="container page-content">
@@ -56,11 +47,7 @@ export default async function ContributePage({ params, searchParams }: Props) {
           <div className="page-prose" dangerouslySetInnerHTML={{ __html: guide.html }} />
         </details>
         <PageMessages of="contribute">
-          <ContributeForm
-            authors={authors}
-            initialKind={type === 'translation' || initialWork ? 'TRANSLATION' : type === 'author' ? 'AUTHOR' : 'WORK'}
-            initialWork={initialWork}
-          />
+          <ContributeForm authors={authors} />
         </PageMessages>
       </div>
     </div>

@@ -4,6 +4,7 @@ import { ComponentProps, ReactNode, useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { api, ApiError, PublicSubmission } from '@/lib/api';
 import { reducedMotion } from '@/lib/a11y';
+import { parseContributeHash } from '@/lib/contribute';
 import { localized } from '@/lib/locale';
 
 type Kind = PublicSubmission['type'];
@@ -18,6 +19,15 @@ export interface WorkOption {
   id: string;
   title: string;
   authorName: string;
+}
+
+/** A work of the API as the form shows it */
+function workOption(w: any, locale: string): WorkOption {
+  return {
+    id: w.id,
+    title: localized(w, 'title', locale) ?? w.titleAz,
+    authorName: localized(w.author, 'name', locale) ?? w.author.nameAz,
+  };
 }
 
 const ORIGINAL_LANGS = ['AZ_LATIN', 'AZ_ARABIC', 'FA', 'AR', 'TR', 'RU'];
@@ -81,13 +91,7 @@ function WorkPicker({ authors, value, onChange }: {
     const timer = setTimeout(async () => {
       const res = (await api.getWorks(params).catch(() => null)) as { data: any[] } | null;
       if (cancelled) return;
-      setResults(
-        (res?.data ?? []).map((w) => ({
-          id: w.id,
-          title: localized(w, 'title', locale) ?? w.titleAz,
-          authorName: localized(w.author, 'name', locale) ?? w.author.nameAz,
-        })),
-      );
+      setResults((res?.data ?? []).map((w) => workOption(w, locale)));
     }, 250);
     return () => {
       cancelled = true;
@@ -140,18 +144,36 @@ function WorkPicker({ authors, value, onChange }: {
   );
 }
 
-export function ContributeForm({ authors, initialKind = 'WORK', initialWork = null }: {
-  authors: AuthorOption[];
-  initialKind?: Kind;
-  initialWork?: WorkOption | null;
-}) {
+export function ContributeForm({ authors }: { authors: AuthorOption[] }) {
   const t = useTranslations('contribute');
-  const [kind, setKind] = useState<Kind>(initialKind);
+  const locale = useLocale();
+  const [kind, setKind] = useState<Kind>('WORK');
   const [genre, setGenre] = useState('POEM');
-  const [work, setWork] = useState<WorkOption | null>(initialWork);
+  const [work, setWork] = useState<WorkOption | null>(null);
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  // A link may name the tab and the work ("Suggest a translation" on a work page): lib/contribute.ts
+  useEffect(() => {
+    let latest = 0;
+    const open = async () => {
+      const target = parseContributeHash(window.location.hash);
+      if (!target) return;
+      const mine = ++latest;
+      setKind(target.kind.toUpperCase() as Kind);
+      if (!target.work) return;
+      const found = await api.getWork(encodeURIComponent(target.work)).catch(() => null);
+      // Not found: the picker is there. Already picked one meanwhile: theirs stays
+      if (found && mine === latest) setWork((chosen) => chosen ?? workOption(found, locale));
+    };
+    open();
+    window.addEventListener('hashchange', open);
+    return () => {
+      latest = -1;
+      window.removeEventListener('hashchange', open);
+    };
+  }, [locale]);
 
   const onSubmit: ComponentProps<'form'>['onSubmit'] = async (e) => {
     e.preventDefault();

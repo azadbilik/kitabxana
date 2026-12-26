@@ -2,6 +2,7 @@ import createMiddleware from 'next-intl/middleware';
 import { NextResponse, type NextRequest } from 'next/server';
 import { locales, defaultLocale, localePath, splitLocale } from './lib/i18n';
 import { checkFacetPath, legacyRedirect } from './lib/facets';
+import { legacyContributeRedirect } from './lib/contribute';
 
 const intl = createMiddleware({
   locales,
@@ -51,9 +52,10 @@ async function checkFilterPath(req: NextRequest) {
   return NextResponse.rewrite(new URL(`/${check.locale}/_not-found`, req.url));
 }
 
-/** Old query-string filter URLs (and raw ?f=) get a 308 to their readable path */
-function redirectLegacyFilters(req: NextRequest) {
-  const target = legacyRedirect(req.nextUrl.pathname, req.nextUrl.searchParams);
+/** Old query-string URLs get a 308: filters (and raw ?f=) to their readable path, the contribute form's to its one page */
+function redirectLegacyQueries(req: NextRequest) {
+  const { pathname, searchParams } = req.nextUrl;
+  const target = legacyRedirect(pathname, searchParams) ?? legacyContributeRedirect(pathname, searchParams);
   if (!target) return null;
   return NextResponse.redirect(new URL(target, process.env.SITE_URL ?? req.url), 308);
 }
@@ -81,7 +83,7 @@ export default async function middleware(req: NextRequest) {
   }
   return (
     dropDefaultPrefix(req) ??
-    redirectLegacyFilters(req) ??
+    redirectLegacyQueries(req) ??
     (await checkFilterPath(req)) ??
     withoutLocaleCookie(req, intl(req))
   );

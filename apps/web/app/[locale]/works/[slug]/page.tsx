@@ -35,6 +35,7 @@ import {
   sourceInfo,
 } from '@/lib/verse';
 import { localePath } from '@/lib/i18n';
+import { contributePath } from '@/lib/contribute';
 import { scriptAttrs } from '@/lib/script';
 import { bookSet } from '@/lib/book-set';
 import { volumeOf } from '@/lib/volume-sets';
@@ -492,7 +493,7 @@ export default async function WorkPage({ params, searchParams }: Props) {
           scriptDirection={work.scriptDirection}
           genre={work.genre}
           source={sourceInfo(work.sourceNote)}
-          suggestHref={localePath(locale, `/contribute?type=translation&work=${encodeURIComponent(slug)}`)}
+          suggestHref={contributePath(locale, { kind: 'translation', work: slug })}
           slug={slug}
           workId={work.id}
           sections={pagedHere ? sections : []}
