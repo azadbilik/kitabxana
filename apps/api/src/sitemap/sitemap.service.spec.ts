@@ -8,7 +8,12 @@ function service() {
   const prisma = {
     $transaction: (reads: Promise<unknown>[]) => Promise.all(reads),
     author: { findMany: findMany([{ slug: 'a', updatedAt, _count: { works: 0 } }]) },
-    collection: { findMany: findMany([]) },
+    collection: {
+      findMany: findMany([
+        { slug: 'titled', updatedAt, titleRu: 'Поэмы', titleEn: 'Poems' },
+        { slug: 'untitled', updatedAt, titleRu: null, titleEn: '' },
+      ]),
+    },
     work: {
       findMany: findMany([
         { id: '1', slug: 'translated', updatedAt, originalLang: 'AZ_LATIN' },
@@ -34,6 +39,14 @@ describe('sitemap entries', () => {
       { slug: 'plain', updatedAt, locales: ['az'] },
     ]);
     expect(authors).toEqual([{ slug: 'a', updatedAt, works: false }]);
+  });
+
+  it('lists a book only in the languages it has a title in: its page is noindex in the others', async () => {
+    const { collections } = await service().sitemap.entries();
+    expect(collections).toEqual([
+      { slug: 'titled', updatedAt, locales: ['az', 'ru', 'en'] },
+      { slug: 'untitled', updatedAt, locales: ['az'] },
+    ]);
   });
 
   it('never nests translations in the works read: it would bind one variable per work', async () => {

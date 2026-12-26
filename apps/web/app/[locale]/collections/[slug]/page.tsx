@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
+import { bookLocales } from '@irs-az/shared';
 import { api, notFoundOn404 } from '@/lib/api';
 import { localized, periodLabel } from '@/lib/locale';
 import { bookPageTitle, breadcrumbLd, pageMetadata, publisherLd, sameAs, SITE_URL } from '@/lib/seo';
@@ -16,7 +17,7 @@ import { Shelf } from '@/components/works/Shelf';
 import { BookActions } from '@/components/library/BookActions';
 import { BookContents } from '@/components/library/BookContents';
 import { bookCount, setShelfBook, shelfBook, titledIn } from '@/lib/books';
-import { defaultLocale, localePath, locales } from '@/lib/i18n';
+import { localePath } from '@/lib/i18n';
 import { formatReadingTime, readingMinutes } from '@/lib/reading-time';
 import { getLabels, partTitle } from '@/lib/labels';
 import { scriptAttrs, textAttrs } from '@/lib/script';
@@ -33,15 +34,6 @@ interface Props {
 /** The page of a long book's contents (?c=2): the API gives books of over 600 parts 300 at a time */
 const contentsNo = (c: string | undefined) => Math.min(Math.max(Number.parseInt(c ?? '1', 10) || 1, 1), 1000);
 
-/**
- * Locales whose shelves list this book: Azerbaijani always, Russian and English only with a
- * title in that language (see titledIn). The other variants still open, but stay out of
- * hreflang and the index.
- */
-function titledLocales(collection: { titleRu?: string | null; titleEn?: string | null }): string[] {
-  return locales.filter((l) => l === defaultLocale || (l === 'ru' ? collection.titleRu : collection.titleEn));
-}
-
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const { c } = await searchParams;
@@ -49,7 +41,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const title = localized(collection, 'title', locale) ?? collection.titleAz;
   const authorName = localized(collection.author, 'name', locale);
   const firstWorks = collection.works.slice(0, 5).map((w: any) => localized(w, 'title', locale)).join(', ');
-  const listed = titledLocales(collection);
+  const listed: string[] = bookLocales(collection);
 
   return pageMetadata({
     locale,

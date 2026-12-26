@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { workLocales } from '@irs-az/shared';
+import { bookLocales, workLocales } from '@irs-az/shared';
 import { PrismaService } from '../prisma/prisma.service';
 
 const select = { slug: true, updatedAt: true } as const;
@@ -33,7 +33,10 @@ export class SitemapService {
         where: published,
         select: { ...select, _count: { select: { works: { where: published } } } },
       }),
-      this.prisma.collection.findMany({ where: byPublishedAuthor, select }),
+      this.prisma.collection.findMany({
+        where: byPublishedAuthor,
+        select: { ...select, titleRu: true, titleEn: true },
+      }),
       this.prisma.work.findMany({
         where: byPublishedAuthor,
         select: { ...select, id: true, originalLang: true },
@@ -55,7 +58,8 @@ export class SitemapService {
     return {
       // `works`: whether the author's filtered works page exists
       authors: authors.map(({ _count, ...a }) => ({ ...a, works: _count.works > 0 })),
-      collections,
+      // Each book lists the locales it has a title in: its page is noindex in the others
+      collections: collections.map(({ titleRu, titleEn, ...c }) => ({ ...c, locales: bookLocales({ titleRu, titleEn }) })),
       // Each work lists the locales whose page has text in that language
       works: works.map(({ id, originalLang, ...w }) => ({
         ...w,

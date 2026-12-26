@@ -13,3 +13,12 @@ export function workLocales(originalLang: string, translationLangs: Iterable<str
     | 'en'
   )[];
 }
+
+/**
+ * The UI locales in which a book's page is listed, for its hreflang, the sitemap and IndexNow:
+ * Azerbaijani always, Russian and English only with a title in that language. The other
+ * variants still open, but are noindex.
+ */
+export function bookLocales(book: { titleRu?: string | null; titleEn?: string | null }): ('az' | 'ru' | 'en')[] {
+  return ['az', ...(book.titleRu ? ['ru' as const] : []), ...(book.titleEn ? ['en' as const] : [])];
+}
