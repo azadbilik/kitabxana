@@ -6,7 +6,8 @@
 #   4. stop the old one (SIGTERM: both apps finish their open requests first) and remove it.
 # While both run, Docker's DNS answers the service name with both, and Caddy retries a request
 # whose connection fails (lb_try_duration in the Caddyfile), so no request meets an empty name.
-# If the new container never gets healthy it is removed and the old one keeps serving; exit 1.
+# If the new container never gets healthy, or the new web answers none of the pages in step 3, it is
+# removed and the old one keeps serving; exit 1.
 #
 # Usage (in /opt/irs-az, after `docker compose pull`): sh rollout.sh api
 set -eu
@@ -55,13 +56,16 @@ echo "$svc: healthy after ${waited}s"
 
 # A new container starts with nothing in memory, and the deploy empties the edge cache: the first
 # reader of each page would wait for all of it (2.9 s for /works). Ask for the busiest pages here,
-# while the old container still serves. A page that fails is only reported
+# while the old container still serves. A page that fails is only reported, unless web answers none
+# of them: its healthcheck asks only for /robots.txt, so it can be healthy with every page timing
+# out (2026-12-26)
 case "$svc" in
   api) warm='http://localhost:4000/api/works?sort=popular&books=whole&incipit=az&limit=30 http://localhost:4000/api/tags http://localhost:4000/api/works/catalog' ;;
   web) warm=$(for p in / /works /authors /collections /tags; do for l in "" /ru /en; do echo "http://localhost:3000$l${p%/}"; done; done | tr '\n' ' ') ;;
   *) warm='' ;;
 esac
 if [ -n "$warm" ]; then
+  rc=0
   docker exec "$new" node -e '
     (async () => {
       const start = Date.now(); let ok = 0;
@@ -71,7 +75,16 @@ if [ -n "$warm" ]; then
         if (r.status === 200) { await r.text(); ok++; } else console.log("warm-up: " + u + " " + r.status);
       }
       console.log("warmed " + ok + " of " + urls.length + " in " + (Date.now() - start) + " ms");
-    })()' "$warm" || echo "$svc: warm-up failed, going on" >&2
+      if (ok === 0) process.exitCode = 3;
+    })()' "$warm" || rc=$?
+  if [ "$rc" -eq 3 ] && [ "$svc" = web ]; then
+    echo "$svc: the new container answered none of the warm-up pages; keeping the old one" >&2
+    docker logs --tail 50 "$new" >&2 || true
+    docker rm -f "$new" > /dev/null
+    exit 1
+  elif [ "$rc" -ne 0 ]; then
+    echo "$svc: warm-up failed, going on" >&2
+  fi
 fi
 echo "$svc: stopping the old container"
 
