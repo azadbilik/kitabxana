@@ -5,9 +5,9 @@ title: >-
   Khamsah-i Niẓāmī, Walters Ms. W.608
 collectionSlug: nizami-heft-peyker
 workSlug: nizami-yeddi-gozel-13
-objectDate: Mid Rabīʿ II 971 AH / 1563 CE
-yearStart: 1563
-yearEnd: 1563
+objectDate: 13th century AH / 19th CE (manuscript copied 971 AH / 1563 CE)
+yearStart: 1800
+yearEnd: 1899
 imageUrl: >-
   https://thedigitalwalters.org/Data/WaltersManuscripts/W608/data/W.608/sap/W608_000350_sap.jpg
 imageSmallUrl: https://azadbilik.org/qalereya/thumbs/walters-W608-174b.jpg
