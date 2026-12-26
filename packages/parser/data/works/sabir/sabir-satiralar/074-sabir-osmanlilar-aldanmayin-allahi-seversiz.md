@@ -1,7 +1,7 @@
 ---
 slug: sabir-osmanlilar-aldanmayin-allahi-seversiz
 sourceId: wikisource-az-30458
-titleAz: 'Təşəkkür ("Mollalar, taleimiz oldu əcəb yar bu gün!")'
+titleAz: 'Osmanlılar, aldanmayın, Allahı sevərsiz!'
 authorSlug: sabir
 collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN
@@ -9,42 +9,48 @@ scriptDirection: LTR
 genre: POEM
 year: 1908
 order: 74
-sourceNote: >-
-  https://az.wikisource.org/wiki/Osmanl%C4%B1lar%2C%20aldanmay%C4%B1n%2C%20Allah%C4%B1%20sev%C9%99rsiz!
+sourceNote: 'http://sabirfondu.org/sabirmuseum_dw_up/kitablar/Mirz%C9%99_%C6%8Fl%C9%99kb%C9%99r_Sabir_Hophopnam%C9%99-Bak%C4%B1_2012.pdf'
 status: DRAFT
-hold: "Wrong text: the Wikisource page «Osmanlılar, aldanmayın, Allahı sevərsiz!» carries the title and text of «Təşəkkür» (sabir-tesekkur-mollalar-taleimiz-oldu-eceb-yar-bu-gun); this poem's own text is still to be found"
 ---
-Mollalar, taleimiz oldu əcəb yar bu gün!
-Misyonerlər də bizə çıxdı həvadar bu gün!
-O ki, məktəbləri məhv etmək idi niyyətimiz,
-Yox idi əldə və lakin ona bir qüdrətimiz,
-Məktəb artdıqca azalmaqda idi hörmətimiz,
-O açıldıqca qapanmaqda idi sən’ətimiz,
-Günbəgün zaid olurdu qəmimiz, möhnətimiz,
-Arqadaşlar, sevinin oldu rəva hacətimiz!
-Qəmimiz bitdi, fərəh oldu nümudar bu gün!
-Misyonerlər də bizə çıxdı həvadar bu gün!
-Misyonerlər, o gözəl fikrli ərbabi-düha
-San-Peterburqda etmişlər əcəb bir şura
-Ki, müsəlmanlar açan bunca məkatib nə rəva, –
-Oxudub həndəsə, tə’lim edələr coğrafiya,
-Hikmətü hey’ətü tarix ilə elmi-əşya,
-Bu işə bizdə təhəmmül ola bilməz əsla!
-Çalışın, hümmət edək dəf’inə zinhar bu gün!
-Misyonerlər də bizə çıxdı həvadar bu gün!
-Misyonerlər bu gözəl əmrə edərkən iqdam
-Biz neçin lal oturub, eyləməyək bəhsə dəvam?
-Xassə bu elmlərin biz üləmayi-islam
-Etmişik bir kərə təhsilini islamə həram,
-Bunları bilməz ikən biz, niyə övladi-əvam
-Oxuyub, adəm olub, eyləsin ağazi-kəlam?
-Şimdi fürsət var ikən görməli bir kar bu gün!
-Misyonerlər də bizə çıxdı həvadar bu gün!
-Misyonerlər, görüm Allah sizə ehsan eləsin,
-Biz kimi, sizləri də daxili-iman eləsin,
-Qoymadız çünki müsəlmanları tüğyan eləsin,
-Yeni məktəbləri Allah özü viran eləsin!
-Uçurub dam-daşını, xak ilə yeksan eləsin!
-İndi qoy məktəb açanlar gedib əfğan eləsin!..
-Qalsın hər yerdə müəllimləri bikar bu gün!
-Misyonerlər də bizə çıxdı həvadar bu gün!
+Osmanlılar, aldanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!
+Şad olmayın, ey sevgili millət vükəlasi,
+Osmanlıda cari ola qanuni-əsasi!
+Qanuni-əsasi demə, iranlı əzasi,
+İranlıların başlarının qanlı bəlasi,
+Oğlanları ölmüş analar matəmi, yasi,
+Derlərsə sizə var bu işin sonra səfasi, –
+Aldanmayın, aldanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!
+Əvvəlcə verirlər sizə hürriyyəti-əfkar.
+Yə’ni danışıb fikrinizi eyləyin izhar;
+Vəqta ki, danışdız, vüzəra oldu xəbərdar,
+Mütləq görəcəklər ki, cibişdanə zərər var;
+Hər fənn ilə olsa qovacaqlar sizi naçar.
+Çünki bu yığıncaqda olur həqqiniz inkar,
+Yaxşı budu toplanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!
+Girəm ki, təərrüzlər edib də vüzərayə
+Bir növ ilə öz fikrinizi soxduz arayə,
+Ta çatdı xəbər bir para müfsid üləmayə.
+Mirzə Əli Əkbərlər əlin açdı duayə,
+Təkfir oxu, lə’nət topu dəydi ürəfayə,
+Varmı elə bir şəxs edə əhrarı viqayə?
+Bu əmri əbəs sanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!
+Ya liləcəb, osmanlılar, aya, nə qanırsız?
+Qanuni-əsasi verilib ya inanırsız?
+Mir Haşimü Fəzlüllahınız yoxmu sanırsız?
+Əksik deyil onlar, vəli, sizlər nə tanırsız!
+Bir gün tanıyıb onları labüd usanırsız,
+Ancaq usanırsızsa da, qanə boyanırsız!
+Qansızları gic qanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!
+Bir vəqtdə bizlər də olub xürrəmü xəndan.
+Sandıq ki, veriblər bizə hürriyyəti-vicdan,
+Şükr etdik, adamcıllar olub daxili-insan.
+Övladımızı saxlamadıq xanədə pünhan.
+Hac Mirzə Həsən qırx lotuya verdi bir oğlan,
+Bu mollanümalər desələr: bizdə var iman,
+Yox, yox, ona tovlanmayın, Allahı sevərsiz!
+İranlı kimi yanmayın, Allahı sevərsiz!..
