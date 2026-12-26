@@ -10,6 +10,7 @@ type: POET
 period: XVII əsr
 writingLangs:
   - FA
+  - AZ_ARABIC
 status: DRAFT
 bioEn: >-
   **Majzub Tabrizi** — poet.

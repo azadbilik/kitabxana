@@ -8,6 +8,7 @@ type: POET
 period: XVII əsr
 writingLangs:
   - FA
+  - AZ_ARABIC
 wikidataId: Q6406845
 status: PUBLISHED
 bioRu: >-
