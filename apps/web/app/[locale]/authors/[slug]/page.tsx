@@ -223,7 +223,7 @@ export default async function AuthorPage({ params }: Props) {
       <ArtworkGallery
         artworks={author.artworks as Artwork[]}
         total={author.artworksCount}
-        moreFrom={`/authors/${encodeURIComponent(slug)}/artworks`}
+        moreOf={{ type: 'authors', slug }}
         locale={locale}
         showCollection
         initial={6}
