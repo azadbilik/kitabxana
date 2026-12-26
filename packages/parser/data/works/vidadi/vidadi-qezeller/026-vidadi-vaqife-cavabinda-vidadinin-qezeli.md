@@ -1,17 +1,21 @@
 ---
-slug: vaqif-vaqife-cavabinda-vidadinin-qezeli
+slug: vidadi-vaqife-cavabinda-vidadinin-qezeli
+previousSlugs:
+  - vaqif-vaqife-cavabinda-vidadinin-qezeli
 sourceId: wikisource-az-30257
 titleAz: Vaqifə cavabında Vidadinin qəzəli
-authorSlug: vaqif
-collectionSlug: vaqif-qezeller
+authorSlug: vidadi
+collectionSlug: vidadi-qezeller
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 form: GHAZAL
-order: 6
+order: 26
 sourceNote: >-
   https://az.wikisource.org/wiki/Vaqif%C9%99%20cavab%C4%B1nda%20Vidadinin%20q%C9%99z%C9%99li
 status: DRAFT
+sameTextAs:
+  - vaqif-her-seher-bad-eser-arizi-canane-deyer
 ---
 Hər səhər bad əsər ki, arizi-cananə dəyər,
 Toxunar sərvə gəhi, gah gülüstanə dəyər.

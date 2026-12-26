@@ -12,6 +12,8 @@ order: 2
 sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99r%20s%C9%99h%C9%99r%20bad%20%C9%99s%C9%99r%2C%20ar%C4%B1z%C4%B1-canan%C9%99%20d%C9%99y%C9%99r
 status: DRAFT
+sameTextAs:
+  - vidadi-vaqife-cavabinda-vidadinin-qezeli
 ---
 Hər səhər bad əsər, arizi-cananə dəyər,
 Toxunur sərvə gəhi, gah gülüstanə dəyər.
