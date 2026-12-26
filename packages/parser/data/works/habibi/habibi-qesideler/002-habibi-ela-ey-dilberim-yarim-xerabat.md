@@ -1,7 +1,7 @@
 ---
 slug: habibi-ela-ey-dilberim-yarim-xerabat
 sourceId: wikisource-az-16918
-titleAz: Müavin mana ol Sübhan olursa
+titleAz: 'Əla, ey dilbərim, yarım, xərabat'
 authorSlug: habibi
 collectionSlug: habibi-qesideler
 originalLang: AZ_LATIN

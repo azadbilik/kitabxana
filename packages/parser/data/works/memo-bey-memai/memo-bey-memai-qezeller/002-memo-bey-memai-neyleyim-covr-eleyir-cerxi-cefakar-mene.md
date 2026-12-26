@@ -1,7 +1,7 @@
 ---
 slug: memo-bey-memai-neyleyim-covr-eleyir-cerxi-cefakar-mene
 sourceId: wikisource-az-15607
-titleAz: 'Ey gözüm nuri, qarari-düi-ürfan, getmə'
+titleAz: 'Neyləyim, cövr eləyir çərxi-cəfakar mənə'
 authorSlug: memo-bey-memai
 collectionSlug: memo-bey-memai-qezeller
 originalLang: AZ_LATIN

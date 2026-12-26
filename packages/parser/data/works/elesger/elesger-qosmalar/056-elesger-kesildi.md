@@ -1,7 +1,7 @@
 ---
 slug: elesger-kesildi
 sourceId: wikisource-az-16778
-titleAz: Çəkmiyə
+titleAz: Kəsildi
 authorSlug: elesger
 collectionSlug: elesger-qosmalar
 originalLang: AZ_LATIN

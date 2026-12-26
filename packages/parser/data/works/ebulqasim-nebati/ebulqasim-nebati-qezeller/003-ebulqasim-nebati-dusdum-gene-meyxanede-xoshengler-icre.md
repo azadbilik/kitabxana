@@ -1,7 +1,7 @@
 ---
 slug: ebulqasim-nebati-dusdum-gene-meyxanede-xoshengler-icre
 sourceId: wikisource-az-22695
-titleAz: 'Nə olmuş, bilmirəm, yarəb, hanı bir bülbüli-şeyda'
+titleAz: Düşdüm genə meyxanədə xoşhənglər içrə
 authorSlug: ebulqasim-nebati
 collectionSlug: ebulqasim-nebati-qezeller
 originalLang: AZ_LATIN

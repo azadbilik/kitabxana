@@ -1,7 +1,7 @@
 ---
 slug: vaqif-vaqife-cavabinda-vidadinin-qezeli
 sourceId: wikisource-az-30257
-titleAz: Təzkireyi-Nəvvab
+titleAz: Vaqifə cavabında Vidadinin qəzəli
 authorSlug: vaqif
 collectionSlug: vaqif-qezeller
 originalLang: AZ_LATIN

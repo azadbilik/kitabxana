@@ -1,7 +1,7 @@
 ---
 slug: vaqif-merhum-vaqifin-qezeli
 sourceId: wikisource-az-30256
-titleAz: Təzkireyi-Nəvvab
+titleAz: Mərhum Vaqifin qəzəli
 authorSlug: vaqif
 collectionSlug: vaqif-qezeller
 originalLang: AZ_LATIN

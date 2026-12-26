@@ -1,7 +1,7 @@
 ---
 slug: vaqif-vaqifin-vidadiye-cavabi
 sourceId: wikisource-az-30334
-titleAz: Təzkireyi-Nəvvab
+titleAz: Vaqifin Vidadiyə cavabı
 authorSlug: vaqif
 collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN

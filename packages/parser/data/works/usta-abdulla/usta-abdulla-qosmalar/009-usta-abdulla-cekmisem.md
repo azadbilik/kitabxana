@@ -1,7 +1,7 @@
 ---
 slug: usta-abdulla-cekmisem
 sourceId: wikisource-az-15234
-titleAz: Çəkə bilməz
+titleAz: Çəkmişəm
 authorSlug: usta-abdulla
 collectionSlug: usta-abdulla-qosmalar
 originalLang: AZ_LATIN

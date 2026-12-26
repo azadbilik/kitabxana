@@ -1,7 +1,7 @@
 ---
 slug: vaqif-qurbaniyam-men
 sourceId: wikisource-az-32336
-titleAz: Vaxtı deyil
+titleAz: Qurbanıyam mən
 authorSlug: vaqif
 collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN

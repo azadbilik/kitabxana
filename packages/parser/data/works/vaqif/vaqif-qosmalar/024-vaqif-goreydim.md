@@ -1,7 +1,7 @@
 ---
 slug: vaqif-goreydim
 sourceId: wikisource-az-32324
-titleAz: Həsrətindəyəm
+titleAz: Görəydim
 authorSlug: vaqif
 collectionSlug: vaqif-qosmalar
 originalLang: AZ_LATIN

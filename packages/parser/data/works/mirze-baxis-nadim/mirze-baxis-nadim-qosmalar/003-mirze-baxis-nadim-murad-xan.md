@@ -1,7 +1,7 @@
 ---
 slug: mirze-baxis-nadim-murad-xan
 sourceId: wikisource-az-28604
-titleAz: Mənimçün
+titleAz: Murad xan
 authorSlug: mirze-baxis-nadim
 collectionSlug: mirze-baxis-nadim-qosmalar
 originalLang: AZ_LATIN

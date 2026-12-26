@@ -1,7 +1,7 @@
 ---
 slug: sabir-istiqbal-bizimdir-yeter-canim-cekil-get-etme-cox-tebxiri
 sourceId: wikisource-az-30529
-titleAz: Qəmü möhnət füzun oldu
+titleAz: 'İstiqbal bizimdir ("Yetər, canım, çəkil get, etmə çox təbxiri-hürriyyət!")'
 authorSlug: sabir
 collectionSlug: sabir-satiralar
 originalLang: AZ_LATIN

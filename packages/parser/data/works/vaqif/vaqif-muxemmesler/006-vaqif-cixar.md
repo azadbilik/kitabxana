@@ -1,7 +1,7 @@
 ---
 slug: vaqif-cixar
 sourceId: wikisource-az-30335
-titleAz: Təzkireyi-Nəvvab
+titleAz: Çıxar
 authorSlug: vaqif
 collectionSlug: vaqif-muxemmesler
 originalLang: AZ_LATIN

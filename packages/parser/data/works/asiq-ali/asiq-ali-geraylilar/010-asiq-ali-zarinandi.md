@@ -1,7 +1,7 @@
 ---
 slug: asiq-ali-zarinandi
 sourceId: wikisource-az-23966
-titleAz: Etibarınandı
+titleAz: Zarınandı
 authorSlug: asiq-ali
 collectionSlug: asiq-ali-geraylilar
 originalLang: AZ_LATIN
