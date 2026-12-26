@@ -6859,5 +6859,11 @@
   {"slug": "hamidi", "nameAz": "Hamidi", "nameRu": "Хамиди", "nameEn": "Hamidi", "type": "POET", "period": "XV əsr", "writingLangs": ["FA", "AZ_ARABIC"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "hidayet", "nameAz": "Hidayət", "nameRu": "Хидаят", "nameEn": "Hidayat", "type": "POET", "period": "XV əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "wikidata": "Q105728530", "collections": []},
   {"slug": "xelife-tebrizi", "nameAz": "Xəlifə Təbrizi", "nameRu": "Халифе Табризи", "nameEn": "Khalifa Tabrizi", "type": "POET", "period": "XVI əsr", "writingLangs": ["AZ_ARABIC", "FA"], "wikipedia": {}, "wikidata": null, "collections": []},
-  {"slug": "sahi", "nameAz": "Şahi", "nameRu": "Шахи", "nameEn": "Shahi", "type": "POET", "period": "XV–XVI əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "wikidata": null, "collections": []}
+  {"slug": "sahi", "nameAz": "Şahi", "nameRu": "Шахи", "nameEn": "Shahi", "type": "POET", "period": "XV–XVI əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "mesud-ibn-namdar", "nameAz": "Məsud ibn Namdar", "nameRu": "Масуд ибн Намдар", "nameEn": "Masud ibn Namdar", "type": "POET", "period": "XI–XII əsr", "writingLangs": ["AR"], "wikipedia": {"az": "Məsud ibn Namdar"}, "wikidata": "Q6785642", "collections": []},
+  {"slug": "devdek", "nameAz": "Dəvdək", "nameRu": "Давтак Кертог", "nameEn": "Davtak Kertogh", "type": "POET", "period": "VII əsr", "writingLangs": ["XCL"], "wikipedia": {}, "wikidata": "Q4153677", "collections": []},
+  {"slug": "mensur-tebrizi", "nameAz": "Mənsur Təbrizi", "nameRu": "Мансур Табризи", "nameEn": "Mansur Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "iskafi-zencani", "nameAz": "İskafi Zəncani", "nameRu": "Искафи Зенджани", "nameEn": "Iskafi Zanjani", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "xettat-nizami-tebrizi", "nameAz": "Xəttat Nizami Təbrizi", "nameRu": "Хаттат Низами Табризи", "nameEn": "Khattat Nizami Tabrizi", "type": "POET", "period": "XI əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "omer-genci", "nameAz": "Ömər Gənci", "nameRu": "Омар Гянджи", "nameEn": "Omar Ganji", "type": "POET", "period": "XII əsr", "writingLangs": ["AR"], "wikipedia": {}, "wikidata": null, "collections": []}
 ]
