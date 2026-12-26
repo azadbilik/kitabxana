@@ -11,6 +11,8 @@ order: 114
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=245
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-payiz-isigi-2
 ---
 (Qızım Yaqut üçün)
 

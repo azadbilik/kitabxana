@@ -12,6 +12,8 @@ order: 122
 sourceNote: >-
   https://az.wikisource.org/wiki/Sonya%2C%20ey%20dilb%C9%99ri-pakiz%C9%99%20%C9%99da!
 status: DRAFT
+previousSlugs:
+  - sabir-benzetme
 ---
 Sonya, ey dilbəri-pakizə əda!
 Sənə bu Naqdı bəyin canı fəda!

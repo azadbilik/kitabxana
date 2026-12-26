@@ -11,6 +11,8 @@ order: 4
 sourceNote: >-
   https://az.wikisource.org/wiki/D%C3%BCnyada%20(N%C9%99c%C9%99f%20%C6%8Flim%C9%99rdanl%C4%B1)
 status: DRAFT
+previousSlugs:
+  - asiq-necef-elimerdanli-dunyada-3
 ---
 Varlıya dost olub,kasıba gülmə,
 Çox da havalanıb,coşma dünyada.

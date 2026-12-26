@@ -11,6 +11,8 @@ order: 178
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=382
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-olub-2
 ---
 Gözəl sənətçimiz hörmətli
 Laləzar xanım üçün.

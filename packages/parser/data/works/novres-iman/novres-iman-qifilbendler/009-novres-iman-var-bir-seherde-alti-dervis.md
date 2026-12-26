@@ -11,6 +11,8 @@ order: 9
 sourceNote: >-
   https://az.wikisource.org/wiki/Var%20(Bir%20%C5%9F%C9%99h%C9%99rd%C9%99%20alt%C4%B1%20d%C9%99rvi%C5%9F)
 status: DRAFT
+previousSlugs:
+  - novres-iman-var-2
 ---
 Bir şəhərdə altı dərviş,
 Onun pak əsası var;

@@ -10,6 +10,8 @@ genre: PROSE
 order: 171
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8488&pno=308'
 status: DRAFT
+previousSlugs:
+  - hacibeyov-muselmanin-hali
 ---
 Müsəlmanların halı
 

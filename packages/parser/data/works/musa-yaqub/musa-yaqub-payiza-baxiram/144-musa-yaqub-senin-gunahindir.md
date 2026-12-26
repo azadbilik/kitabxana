@@ -12,6 +12,8 @@ order: 144
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=319
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-senin-gunahindir-2
 ---
 Mənim ürəyimdə qərib, çox qərib
 Bir sevgi nağlımın telləri ağlar.

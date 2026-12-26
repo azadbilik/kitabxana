@@ -11,6 +11,8 @@ order: 57
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=114
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-sapi-ozumuzden-olan-baltalar
 ---
 Xalq yazıçımız İ.Şıxlıya
 

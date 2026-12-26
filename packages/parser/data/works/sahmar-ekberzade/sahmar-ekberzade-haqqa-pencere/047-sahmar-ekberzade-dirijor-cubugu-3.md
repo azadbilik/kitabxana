@@ -11,6 +11,9 @@ year: 1978
 order: 47
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24965&pno=77'
 status: DRAFT
+previousSlugs:
+  - sahmar-ekberzade-dirijor-cubugu-2
+  - sahmar-ekberzade-dirijor-cubugu
 ---
 *Maestro Niyaziyə*
 

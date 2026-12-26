@@ -11,6 +11,8 @@ form: MASNAVI
 order: 37
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8446&pno=49'
 status: DRAFT
+previousSlugs:
+  - seyid-ezim-isgender-dovrunde-iki-hekim
 ---
 Vardı İskəndər əsri iki həkim,
 Mülki-Yunanda, vacibüt-təkrim.

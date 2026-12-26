@@ -10,6 +10,8 @@ genre: POEM
 order: 93
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24965&pno=142'
 status: DRAFT
+previousSlugs:
+  - sahmar-ekberzade-ay-beyim-xala
 ---
 Tufandım, bir əsim yelə dönmüşəm,
 Suları səngiyən selə dönmüşəm,

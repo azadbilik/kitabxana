@@ -10,6 +10,8 @@ genre: POEM
 order: 11
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=693511&pno=14'
 status: DRAFT
+previousSlugs:
+  - tofiq-mutellibov-baharli-olsun
 ---
 Ağaclarda ağ çiçək,
 Çəmən çiçək, bağ çiçək.

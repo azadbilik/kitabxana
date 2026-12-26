@@ -11,6 +11,8 @@ order: 35
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1442-1-Nebi_Xezri-1-Sechilmish_Eserleri-Baki-2004-248s.pdf#page=58
 status: DRAFT
+previousSlugs:
+  - nebi-xezri-iller-karvanim-2
 ---
 Gedir aram-aram
 öz qatarıyla,

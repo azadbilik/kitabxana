@@ -11,6 +11,8 @@ order: 123
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=273
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-tamasa
 ---
 Baxın mikrafonda o titrəyişə
 Məddahlar yenə də düşdülər işə

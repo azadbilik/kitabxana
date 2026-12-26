@@ -10,6 +10,8 @@ genre: PROSE
 order: 87
 sourceNote: 'https://www.kitabxana.net/files/books/file/1259951834.pdf#page=111'
 status: DRAFT
+previousSlugs:
+  - memmedquluzade-poct-xerci-2
 ---
 Məcmuəmizin 12-ci nömrəsində yazmışdıq ki, poçtxana məcmüəmizin bir nüsxəsini Bakıdan kənara göndərməyə iki milyon yarım istəyir, “Yeni yol” qəzetinə iki milyon istəyir.
 

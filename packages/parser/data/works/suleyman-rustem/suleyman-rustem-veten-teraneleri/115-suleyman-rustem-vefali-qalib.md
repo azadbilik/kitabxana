@@ -11,6 +11,8 @@ form: GHAZAL
 order: 115
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8533&pno=59'
 status: DRAFT
+previousSlugs:
+  - suleyman-rustem-vefali-qalib-2
 ---
 Yenə könlüm quşu xəyala dalıb
 Başımın üstünü dumanlar alıb.

@@ -11,6 +11,8 @@ year: 1978
 order: 25
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24965&pno=51'
 status: DRAFT
+previousSlugs:
+  - sahmar-ekberzade-xarici-gomrukxanada
 ---
 Vətənə gedirəm, məni yubatma,
 Bir az əlli tərpən, gəzdiyini gəz.

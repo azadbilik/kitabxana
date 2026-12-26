@@ -11,6 +11,8 @@ order: 68
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=138
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-qalib-4
 ---
 Bədəndə bir güllə qəlpəsi kimi
 Könlümdə bir kədər qırılıb qalıb.

@@ -11,6 +11,8 @@ form: QOSMA
 order: 16
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8230&pno=81'
 status: DRAFT
+previousSlugs:
+  - zakir-qosma-qadir-allah-sebeb-salib-araye
 ---
 Qadir Allah səbəb salıb araya,
 Sevdiyim, ixtilat qatmaq çağıdı.

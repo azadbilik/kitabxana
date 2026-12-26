@@ -11,6 +11,7 @@ order: 26
 sourceNote: >-
   https://turuz.com/storage/her_konu-2019-7/6427-Indi_Bildim_Naghildi-Musa_Yaqub-2017-697--.pdf#page=250
 status: DRAFT
+hold: "Carries the text of musa-yaqub-samaxi-yolundaki-turk-mezarina under another title; to be checked against the book: either the same poem printed twice or this title's own text is missing"
 ---
 Şamaxı yolundakı türk əsgərin məzarına
 

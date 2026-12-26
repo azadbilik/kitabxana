@@ -10,6 +10,7 @@ genre: POEM
 order: 5
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8466&pno=43'
 status: DRAFT
+hold: "Carries the text of zeynal-cabbarzade-guller under another title; to be checked against the book: either the same poem printed twice or this title's own text is missing"
 ---
 Sən təbiətə bax
 Sarı, qırmızı, ağ,

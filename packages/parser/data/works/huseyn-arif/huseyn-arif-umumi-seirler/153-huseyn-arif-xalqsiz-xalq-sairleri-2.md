@@ -11,6 +11,8 @@ order: 153
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=105
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-xalqsiz-xalq-sairleri
 ---
 Bir həyat şairi var,
 Bir də, vaxt şairləri.

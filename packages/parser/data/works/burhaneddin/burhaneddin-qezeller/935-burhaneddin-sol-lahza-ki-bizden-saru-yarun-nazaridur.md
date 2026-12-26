@@ -13,6 +13,8 @@ sourceNote: >-
   Divan, G 934: Latin-script transcription of the Old Anatolian Turkic text
   (Sanal-Kitap.com) https://archive.org/details/KadBurhaneddinDivan
 status: DRAFT
+previousSlugs:
+  - burhaneddin-sol-lahza-ki-bizden-saru-yarun-nazaridur-2
 ---
 Şol lahza ki bizden saru yârun nazarıdur
 Câna ne mahal ola ki bir ma-hazarıdur

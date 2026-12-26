@@ -12,6 +12,8 @@ order: 50
 sourceNote: >-
   https://az.wikisource.org/wiki/M%C9%99nmi%20qocalm%C4%B1%C5%9Fam%2C%20ya%20z%C9%99man%C9%99mi
 status: DRAFT
+previousSlugs:
+  - xalq-zemanemi
 ---
 Titrəyir əllərim, tor görür gözüm,
 Mənmi qocalmışam, ya zəmanəmi?

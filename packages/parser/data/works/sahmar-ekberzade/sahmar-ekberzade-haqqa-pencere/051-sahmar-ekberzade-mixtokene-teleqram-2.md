@@ -11,6 +11,8 @@ year: 1978
 order: 51
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24965&pno=83'
 status: DRAFT
+previousSlugs:
+  - sahmar-ekberzade-mixtokene-teleqram
 ---
 *Laçınlı Şahverdi dədəyə*
 

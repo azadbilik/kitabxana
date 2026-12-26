@@ -11,6 +11,9 @@ order: 115
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=247
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-buynuza-qar-yagir
+  - musa-yaqub-buynuza-qar-yagir-4
 ---
 Nəhəng ağ xəyaldır Babadağ baxır,
 Buynuza qar yağır

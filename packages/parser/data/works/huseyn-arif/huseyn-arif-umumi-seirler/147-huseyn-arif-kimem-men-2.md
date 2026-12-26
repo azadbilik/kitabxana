@@ -11,6 +11,8 @@ order: 147
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=102
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-kimem-men
 ---
 Bir binayam, kərpicləri sökülmüş,
 Bir çələngəm, çiçəkləri bükülmüş,

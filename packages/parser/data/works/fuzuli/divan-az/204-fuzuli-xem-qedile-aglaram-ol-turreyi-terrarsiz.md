@@ -12,6 +12,8 @@ order: 204
 sourceNote: >-
   https://az.wikisource.org/wiki/X%C9%99m%20q%C9%99dil%C9%99%20a%C4%9Flaram%20ol%20t%C3%BCrreyi-t%C9%99rrars%C4%B1z
 status: DRAFT
+previousSlugs:
+  - fuzuli-xem-qedile-agilaram-ol-turreyi-terrarsiz
 ---
 Xəm qədilə ağlaram ol türreyi-tərrarsız,
 

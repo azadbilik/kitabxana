@@ -11,6 +11,8 @@ order: 108
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1852-Dovrun_Deyirmani-Poemalar-Shiirler-Musa_Yaqub-Baki-2012-576s.pdf#page=534
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-qalib-3
 ---
 Fısdıq koğuşunda arılar öldü,
 Pətəksiz, cırsayaq meşəmiz qalıb.

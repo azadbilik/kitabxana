@@ -11,6 +11,8 @@ form: GERAYLI
 order: 16
 sourceNote: 'https://az.wikisource.org/wiki/Meydandan%20m%C9%99ni'
 status: DRAFT
+previousSlugs:
+  - xalq-meni
 ---
 Yagı duşmanın hərbəsi
 Qaçırtmaz meydandan məni.

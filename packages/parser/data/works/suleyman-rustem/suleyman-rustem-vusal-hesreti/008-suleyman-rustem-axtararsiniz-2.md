@@ -10,6 +10,8 @@ genre: POEM
 order: 8
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8537&pno=9'
 status: DRAFT
+previousSlugs:
+  - suleyman-rustem-axtararsiniz
 ---
 Bir gün yadınıza düşərsəm, məni,
 Bu doğma ellərdə axtararsınız.

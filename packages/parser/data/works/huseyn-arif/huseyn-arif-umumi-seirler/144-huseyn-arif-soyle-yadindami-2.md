@@ -12,6 +12,8 @@ order: 144
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=101
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-soyle-yadindami
 ---
 Söylə yadındamı o axşam çağı?..
 Dinməyən mən oldum, dinən sən oldun.

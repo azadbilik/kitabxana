@@ -11,6 +11,8 @@ form: MASNAVI
 order: 39
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8446&pno=51'
 status: DRAFT
+previousSlugs:
+  - seyid-ezim-xeyirsoylemezin-hekayesi
 ---
 Vardı bir xeyrsöyləməz nadan,
 Dilinə xeyr gəlməyib bir an.

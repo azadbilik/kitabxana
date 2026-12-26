@@ -11,6 +11,8 @@ order: 116
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1852-Dovrun_Deyirmani-Poemalar-Shiirler-Musa_Yaqub-Baki-2012-576s.pdf#page=548
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-pay-bolgusu-2
 ---
 Yüz təşnələbi qəhr ola xadimi - dövlət,
 Verməz bir içim su ta almaya dərya.

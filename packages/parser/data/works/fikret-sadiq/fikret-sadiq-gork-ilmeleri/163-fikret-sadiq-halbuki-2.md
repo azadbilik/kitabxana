@@ -11,6 +11,8 @@ year: 2007
 order: 163
 sourceNote: 'https://www.kitabxana.net/files/books/file/1342959014.pdf#page=60'
 status: DRAFT
+previousSlugs:
+  - fikret-sadiq-halbuki
 ---
 Nə olsun çaylar dolub, çaylar dolub nə olsun.
 Halbuki, meşə solub, meşə solub halbuki.

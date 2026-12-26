@@ -11,6 +11,8 @@ order: 19
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=52
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-isterem-2
 ---
 Yaz fəsli daşları sellər aşanda,
 Göllər çalxalanıb, çaylar daşanda,

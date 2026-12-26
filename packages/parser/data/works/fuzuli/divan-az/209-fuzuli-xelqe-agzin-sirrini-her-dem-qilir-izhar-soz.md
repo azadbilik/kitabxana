@@ -12,6 +12,8 @@ order: 209
 sourceNote: >-
   https://az.wikisource.org/wiki/X%C9%99lq%C9%99%20a%C4%9Fz%C4%B1n%20sirrini%20h%C9%99r%20d%C9%99m%20q%C4%B1l%C4%B1r%20izhar%20s%C3%B6z
 status: DRAFT
+previousSlugs:
+  - fuzuli-xelqe-agizin-sirrini-her-dem-qilir-izhar-soz
 ---
 Xəlqə ağzın sirrini hər dəm qılır izhar söz,
 

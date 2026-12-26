@@ -10,6 +10,7 @@ genre: POEM
 order: 176
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=693511&pno=156'
 status: DRAFT
+hold: "Carries the text of tofiq-mutellibov-nenemin-nagillari under another title; to be checked against the book: either the same poem printed twice or this title's own text is missing"
 ---
 Nənəmin gözəl
 Nağılları var.

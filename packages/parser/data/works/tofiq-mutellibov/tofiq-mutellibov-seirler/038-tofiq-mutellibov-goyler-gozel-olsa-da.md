@@ -10,6 +10,8 @@ genre: POEM
 order: 38
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=693511&pno=42'
 status: DRAFT
+previousSlugs:
+  - tofiq-mutellibov-goyler-gozel-olsa-da-2
 ---
 – Dinlə, mehriban bacım,
 Nələr keçir qəlbimdən.

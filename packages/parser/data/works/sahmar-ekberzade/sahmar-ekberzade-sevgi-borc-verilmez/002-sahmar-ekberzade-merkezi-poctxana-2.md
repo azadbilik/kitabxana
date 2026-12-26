@@ -11,6 +11,8 @@ year: 1977
 order: 2
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=186635&pno=6'
 status: DRAFT
+previousSlugs:
+  - sahmar-ekberzade-merkezi-poctxana
 ---
 Mərkəzi poçtxana, əlac et yenə,
 Havayı düşməyib, buraya yönüm.

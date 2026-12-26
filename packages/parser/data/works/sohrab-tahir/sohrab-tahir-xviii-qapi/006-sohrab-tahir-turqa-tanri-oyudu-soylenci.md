@@ -10,6 +10,8 @@ genre: POEM
 order: 6
 sourceNote: 'https://www.kitabxana.net/files/books/file/1472114998.pdf#page=332'
 status: DRAFT
+previousSlugs:
+  - sohrab-tahir-turqa-tanri-oyudu
 ---
 Yer üzünə bir də Zərdüşt gələcək,
 O, tanrının oğlu, tanrı yoludur.

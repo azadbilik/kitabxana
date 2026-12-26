@@ -12,6 +12,8 @@ order: 257
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1494-Ashiq_Shemshir-Sechilmish_Eserleri-Baki-2006-400s.pdf#page=94
 status: DRAFT
+previousSlugs:
+  - asiq-semsir-daglar-5
 ---
 Dönürsən cənnətə, bağı-behiştə,
 Bahar sənə qonaq gələndə, dağlar.

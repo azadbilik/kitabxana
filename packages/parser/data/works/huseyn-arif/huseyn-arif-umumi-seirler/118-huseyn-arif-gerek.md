@@ -12,6 +12,8 @@ order: 118
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1439-Huseyn_Arif-Sechilmish_Eserleri-Baki-2004-224s.pdf#page=87
 status: DRAFT
+previousSlugs:
+  - huseyn-arif-gerek-2
 ---
 Həyatı dərindən duymaqdan ötrü
 Min oddan, alovdan keçəsən, gərək

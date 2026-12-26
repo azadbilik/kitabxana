@@ -11,6 +11,8 @@ year: 1966
 order: 64
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=3971&pno=164'
 status: DRAFT
+previousSlugs:
+  - eliaga-kurcayli-ana-nagillari
 ---
 Gözümdən yuxumu qovaraq hər gün
 Nağıl danışardı anam mənimçün.

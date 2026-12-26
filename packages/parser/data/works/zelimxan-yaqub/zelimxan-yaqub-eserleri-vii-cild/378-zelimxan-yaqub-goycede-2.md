@@ -11,6 +11,8 @@ order: 378
 sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(07)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=401
 status: DRAFT
+previousSlugs:
+  - zelimxan-yaqub-goycede
 ---
 Könlüm saz eşqinə yaşıl tağ atdı,
 Köküm Borçalıda, özüm Göyçədə.

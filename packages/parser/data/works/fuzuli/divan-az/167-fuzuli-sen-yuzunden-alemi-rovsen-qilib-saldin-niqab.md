@@ -12,6 +12,8 @@ order: 167
 sourceNote: >-
   https://az.wikisource.org/wiki/S%C9%99n%20y%C3%BCz%C3%BCnd%C9%99n%20al%C9%99mi%20r%C3%B6v%C5%9F%C9%99n%20q%C4%B1l%C4%B1b%20sald%C4%B1n%20niqab
 status: DRAFT
+previousSlugs:
+  - fuzuli-sen-uzunden-alemi-rovsen-qilib-saldin-niqab
 ---
 Sən yüzündən aləmi rövşən qılıb saldın niqab,
 Yazıya. salsın bu gündən böylə nurin afitab.

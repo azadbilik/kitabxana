@@ -10,6 +10,8 @@ genre: PROSE
 order: 10
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8440&pno=214'
 status: DRAFT
+previousSlugs:
+  - cavid-hesbi-hal-5-h-cavid
 ---
 5
 

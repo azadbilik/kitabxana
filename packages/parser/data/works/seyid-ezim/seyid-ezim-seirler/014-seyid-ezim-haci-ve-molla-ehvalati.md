@@ -12,6 +12,8 @@ order: 14
 sourceNote: >-
   https://az.wikisource.org/wiki/Hac%C4%B1%20v%C9%99%20molla%20%C9%99hvalat%C4%B1
 status: DRAFT
+previousSlugs:
+  - seyid-ezim-haci-ve-molla-ehvalati-kopeye-ehsan
 ---
 Var idi Şahsevəndə bir hacı,
 Şahsevənlər təmam möhtaci.

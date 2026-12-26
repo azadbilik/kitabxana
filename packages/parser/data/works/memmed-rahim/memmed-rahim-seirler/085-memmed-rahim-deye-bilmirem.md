@@ -11,6 +11,8 @@ order: 85
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1474-1-Memmed_Rahim-1-Sechilmish_Eserleri-Baki-2006-272s.pdf#page=66
 status: DRAFT
+previousSlugs:
+  - memmed-rahim-deye-bilmirem-2
 ---
 Deyirəm ki, səni gördüyüm zaman
 Üstünə gül-çiçək səpəcəyəm mən.

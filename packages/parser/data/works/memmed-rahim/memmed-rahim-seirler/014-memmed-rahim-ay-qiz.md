@@ -13,6 +13,8 @@ order: 14
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1474-1-Memmed_Rahim-1-Sechilmish_Eserleri-Baki-2006-272s.pdf#page=18
 status: DRAFT
+previousSlugs:
+  - memmed-rahim-ay-qiz-2
 ---
 Sən bir açılmalı təzə qönçəsən
 Mən sənin yarpağın olaydım, ay qız!

@@ -12,6 +12,8 @@ order: 1
 sourceNote: >-
   https://az.wikisource.org/wiki/Bir%20nigar%C4%B1%20ist%C9%99r%C9%99m%20al%C9%99ml%C9%99rin%20%C9%99las%C4%B1d%C4%B1r
 status: DRAFT
+previousSlugs:
+  - nevvab-cunki-bu-sovdayi-kamili-gulruxan-sovdasidir
 ---
 Bir nigarı istərəm aləmlərin əlasıdır,
 Ruzgarın bağı içrə novgüli-rənasıdır,

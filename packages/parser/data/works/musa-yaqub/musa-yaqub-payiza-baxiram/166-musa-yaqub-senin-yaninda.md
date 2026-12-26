@@ -11,6 +11,8 @@ order: 166
 sourceNote: >-
   https://turuz.com/storage/shiir-2018/1855-Payiza_Baxiram-Musa_Yaqub-2010-386s.pdf#page=363
 status: DRAFT
+previousSlugs:
+  - musa-yaqub-senin-yaninda-2
 ---
 Sənin əlin su paylayan, mən yaddan çıxan,
 Şüşəbənddə dibçək kimi yağışa baxan -

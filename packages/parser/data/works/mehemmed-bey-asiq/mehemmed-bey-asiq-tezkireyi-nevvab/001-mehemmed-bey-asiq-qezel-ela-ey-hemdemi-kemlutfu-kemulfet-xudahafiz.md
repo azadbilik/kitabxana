@@ -11,6 +11,8 @@ form: GHAZAL
 order: 1
 sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=613511&pno=84'
 status: PUBLISHED
+previousSlugs:
+  - mehemmed-bey-asiq-mirze-hesen-vezirova
 ---
 Əla, ey həmdəmi-kəmlütfü kəmülfət, xudahafiz,
 Ğəmin həmrahi-candır, canə yüz minnət, xudahafiz.
