@@ -61,7 +61,7 @@ export class IndexNowService implements OnApplicationBootstrap, OnApplicationShu
       for (const l of locales) out[`${this.site}${localePath(l, path)}`] = new Date(updatedAt).toISOString();
     };
     for (const a of authors) add(`/authors/${a.slug}`, a.updatedAt);
-    for (const c of collections) add(`/collections/${c.slug}`, c.updatedAt);
+    for (const c of collections) add(`/collections/${c.slug}`, c.updatedAt, c.locales);
     for (const w of works) add(`/works/${w.slug}`, w.updatedAt, w.locales);
     return out;
   }

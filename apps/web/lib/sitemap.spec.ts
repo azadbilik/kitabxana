@@ -1,9 +1,10 @@
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('@/lib/api', () => ({ api: {} }));
+const getSitemap = vi.hoisted(() => vi.fn());
+vi.mock('@/lib/api', () => ({ api: { getSitemap } }));
 vi.mock('@/lib/seo', () => ({ SITE_URL: 'https://kitabxana.az' }));
 
-import { indexXml, urlsetXml } from './sitemap';
+import { indexXml, sectionEntries, urlsetXml } from './sitemap';
 
 describe('urlsetXml', () => {
   it('lists one URL per locale with hreflang siblings, Azerbaijani unprefixed', () => {
@@ -20,6 +21,15 @@ describe('urlsetXml', () => {
   });
   it('escapes XML', () => {
     expect(urlsetXml([{ path: '/tags/a&b' }])).toContain('a&amp;b');
+  });
+});
+
+describe('sectionEntries', () => {
+  it('lists a book only where the API says it has a title', async () => {
+    getSitemap.mockResolvedValue({ collections: [{ slug: 'b', updatedAt: '2026-12-26', locales: ['az', 'ru'] }] });
+    const xml = urlsetXml((await sectionEntries('collections'))!);
+    expect(xml.match(/<url>/g)).toHaveLength(2);
+    expect(xml).not.toContain('/en/collections/b');
   });
 });
 

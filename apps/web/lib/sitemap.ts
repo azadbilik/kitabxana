@@ -54,7 +54,7 @@ export async function sectionEntries(name: string): Promise<Entry[] | null> {
     ]);
   }
   if (name === 'collections') {
-    return data.collections.map((c) => ({ path: `/collections/${c.slug}`, lastModified: c.updatedAt }));
+    return data.collections.map((c) => ({ path: `/collections/${c.slug}`, lastModified: c.updatedAt, locales: c.locales }));
   }
   const chunk = name.match(/^works-(\d+)$/);
   if (chunk) {

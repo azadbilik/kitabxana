@@ -474,7 +474,8 @@ interface SitemapEntry {
 interface SitemapEntries {
   /** `works`: the author has published works (absent from an older API: assume so) */
   authors: (SitemapEntry & { works?: boolean })[];
-  collections: SitemapEntry[];
+  /** `locales`: where the book has a title in that language (absent from an older API: all) */
+  collections: (SitemapEntry & { locales?: string[] })[];
   /** `locales`: where the page has text in that language (absent from an older API: all) */
   works: (SitemapEntry & { locales?: string[] })[];
   blog: SitemapEntry[];
