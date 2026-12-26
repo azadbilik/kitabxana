@@ -43,7 +43,7 @@ On the server, in `/opt/irs-az`:
 
 Run the **CI / Deploy** workflow (Actions tab, or `gh workflow run deploy.yml`). It copies the compose file, Caddyfile, backup.sh and rollout.sh, pulls the images and starts everything; migrations run on API start.
 
-Later deploys have no downtime: `rollout.sh` starts each app's new container next to the old one and stops the old one once the new one is healthy, and Caddy retries a request whose connection fails for up to 30 s. A new image that never gets healthy is removed, the old container keeps serving and the job fails. The app containers' numbers therefore change on every deploy (`irs-az-api-2`, `-3`, …): reach them with `docker compose exec api`, never by container name.
+Later deploys have no downtime: `rollout.sh` starts each app's new container next to the old one and stops the old one once the new one is healthy, and Caddy retries a request whose connection fails for up to 30 s. A new image that never gets healthy, or a new web container that answers none of the warm-up pages, is removed, the old container keeps serving and the job fails. The app containers' numbers therefore change on every deploy (`irs-az-api-2`, `-3`, …): reach them with `docker compose exec api`, never by container name.
 
 Copy the live database in full (users and reader data included) before the tunnel connects, then reindex search:
 
