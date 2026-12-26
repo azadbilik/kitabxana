@@ -6849,5 +6849,7 @@
   {"slug": "movci-eheri", "nameAz": "Mövci Əhəri", "nameRu": "Мовджи Ахари", "nameEn": "Movji Ahari", "type": "POET", "period": "XVII əsr", "writingLangs": ["AZ_ARABIC"], "collections": []},
   {"slug": "vehid-qezvini", "nameAz": "Vəhid Qəzvini", "nameRu": "Вахид Казвини", "nameEn": "Vahid Qazvini", "type": "POET", "period": "XVII əsr", "writingLangs": ["FA", "AZ_ARABIC"], "wikipedia": {"az": "Məhəmməd Tahir Vəhid Qəzvini"}, "wikidata": "Q4116564", "collections": []},
   {"slug": "sah-abbas-i", "nameAz": "I Şah Abbas", "nameRu": "Шах Аббас I", "nameEn": "Shah Abbas I", "type": "POET", "period": "XVI–XVII əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "I Abbas"}, "wikidata": "Q171349", "collections": []},
-  {"slug": "sah-abbas-ii", "nameAz": "II Şah Abbas", "nameRu": "Шах Аббас II", "nameEn": "Shah Abbas II", "type": "POET", "period": "XVII əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "II Abbas"}, "wikidata": "Q287081", "collections": []}
+  {"slug": "sah-abbas-ii", "nameAz": "II Şah Abbas", "nameRu": "Шах Аббас II", "nameEn": "Shah Abbas II", "type": "POET", "period": "XVII əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "II Abbas"}, "wikidata": "Q287081", "collections": []},
+  {"slug": "ibrahim-mirze-cahi", "nameAz": "İbrahim mirzə Cahi", "nameRu": "Ибрагим-мирза Джахи", "nameEn": "Ibrahim Mirza Jahi", "type": "POET", "period": "XVI əsr", "writingLangs": ["FA", "AZ_ARABIC"], "wikipedia": {"az": "İbrahim mirzə Cahi"}, "wikidata": "Q5956963", "collections": []},
+  {"slug": "qeribi", "nameAz": "Qəribi", "nameRu": "Гариби", "nameEn": "Gharibi", "type": "POET", "period": "XVI əsr", "writingLangs": ["AZ_ARABIC"], "wikipedia": {"az": "Qəribi"}, "wikidata": "Q111133612", "collections": []}
 ]
