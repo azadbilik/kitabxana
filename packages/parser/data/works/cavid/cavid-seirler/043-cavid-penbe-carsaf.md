@@ -10,6 +10,8 @@ genre: POEM
 order: 43
 sourceNote: 'https://az.wikisource.org/wiki/P%C9%99nb%C9%99%20%C3%A7ar%C5%9Faf'
 status: DRAFT
+previousSlugs:
+  - cavid-xuraman-xuraman
 ---
 Pənbə, şəffaf, ipəkli bir çarşaf,
 Lərzişi-səfvətilə hər saət
