@@ -40,7 +40,7 @@ Odə çox xoş yazasan göndərrəm baş üstə
 Bir yüz almada qoydun sən onun kaş üstə
 
 Elə alma ola çun çehreyi-huran-behişt,
-Qazə çəkmiş yeki cənnətdəki qaş üstə
+Qazə çəkmiş yeki cənnətdəki nəqqaş üstə
 
 Gər qəbul olsa əzizim bu rəcamız səndən,
 Göndər "Ağdaş"da "Abbas ağa" qardaş üstə

@@ -1,70 +1,70 @@
 @@ 126
 
-# Vənd
+# Vənənd
 
-Səfheyi-mülk cahanda xalə bənzərdir Vənd,
-Basəfalıqda behişt ilə bərabərdir Vənd
+Səfheyi-mülk cahanda xalə bənzərdir Vənənd,
+Basəfalıqda behişt ilə bərabərdir Vənənd
 
 Məscidi bimisl, meydanı, çinarı binəzir,
-Suyunun hər cur'əsi bir abi-kövsərdir Vənd
+Suyunun hər cur'əsi bir abi-kövsərdir Vənənd
 
 Sərvlər çərx yerinə baş çəkibdir bağ ara,
-Dörd tərəf nəxl ü sənəvbər bid ü ərərdir Vənd
+Dörd tərəf nəxl ü sənəvbər bid ü ərərdir Vənənd
 
 Xoş havadır, basəfadır, xasə fərvərdin ayı,
-Zülfi-məhbuban kimi daim müənbərdir Vənd
+Zülfi-məhbuban kimi daim müənbərdir Vənənd
 
 Gər qələm əhli kitabə yazsa ilqayi-qüra,
-Şəhərlərdən cümlə məclisdə müsəddərdir Vənd
+Şəhərlərdən cümlə məclisdə müsəddərdir Vənənd
 
 Əhli-xibrət gər tapubsa kimya əfsanədir,
-Sərbəsər başdan ayağ kükürdi-əhmərdir Vənd
+Sərbəsər başdan ayağ kükürdi-əhmərdir Vənənd
 
 Səhni-gülzarı dolub gülhayi-rəngarəngilə,
-Nət'i-minakərdi, ya dükani-zərgərdir Vənd
+Nət'i-minakərdi, ya dükani-zərgərdir Vənənd
 
 @@ 127
 
 Nəğmeyi-hüdhüd çinar üstündə tutmuş aləmi,
-Elə şurəngizdir guya ki məhşərdir Vənd
+Elə şurəngizdir guya ki məhşərdir Vənənd
 
 Bülbülün şurunu gör, bir yanda qumru naləsin,
-Gülşən içrə fil-misl çun cəşni-qeysərdir Vənd
+Gülşən içrə fil-misl çun cəşni-qeysərdir Vənənd
 
 Kim deyil kim görə keyhan içrə bu Əlbürzdən,
-Buqübeysin başına bir tərfə əfsərdir Vənd
+Buqübeysin başına bir tərfə əfsərdir Vənənd
 
 Hər nəsimi-can fəza gəlsə gəlir bu ölkədən,
-Şeş cəhət xuldi-bərin tək ruhpərvərdir Vənd
+Şeş cəhət xuldi-bərin tək ruhpərvərdir Vənənd
 
 Saf zərdir, söyləsən vəsfin qəzəl söylə yazıb,
-Dağ-daşdan səs gələr bundan da bərtərdir Vənd
+Dağ-daşdan səs gələr bundan da bərtərdir Vənənd
 
 Bir qələt sözdür "Gülüstani-İrəm" tərifdə,
-Aç gözün, qıl bir nəzər, gör hansı dilbərdir Vənd
+Aç gözün, qıl bir nəzər, gör hansı dilbərdir Vənənd
 
 Saqiya, sən görməyibsən şol "Gülalə çeşmə"sin,
-Bir qədəh doldur, sərapa qənd ü şəkərdir Vənd
+Bir qədəh doldur, sərapa qənd ü şəkərdir Vənənd
 
 Səhni-gülzara qədəm qoy, gör gülüstan nəkhətin,
-Mahrular bəzmi tək daim münəvvərdir Vənd
+Mahrular bəzmi tək daim münəvvərdir Vənənd
 
 "Asiya" seyri "Müsəlla" seyrinə vermiş şikəst,
-Deməsin "Xacə" ki "Rükn-abad"a bənzərdir Vənd
+Deməsin "Xacə" ki "Rükn-abad"a bənzərdir Vənənd
 
 Dər-i gunagun ilə ləbrizdir damani-küh,
-Ləli-mərcan kanı çun dəryayi-əxzərdir Vənd
+Ləli-mərcan kanı çun dəryayi-əxzərdir Vənənd
 
 @@ 128
 
 Xoş məkandır, lik səd əfsus yox bir əhli-dil,
-Bu səbəbdən ruz u şəb daim məkdurdur Vənd
+Bu səbəbdən ruz u şəb daim məkdurdur Vənənd
 
 Dərd çox, həmdərd yox, mənzil savux, bir şuğl yox,
-Qış qatı mu'nis tapılmaz, səslərim kərdir Vənd
+Qış qatı mu'nis tapılmaz, səslərim kərdir Vənənd
 
 Xürdədanlar Qüdsiyə irad çox tutmasun,
-Çünki əvvəldən ona məskən müqərrərdir Vənd
+Çünki əvvəldən ona məskən müqərrərdir Vənənd
 
 # Qəzəl: Nə bədxudur gözəllər hər kimi gördükdə nişlər
 

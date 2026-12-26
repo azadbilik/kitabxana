@@ -12,7 +12,7 @@ Eşqin sevdasından qaynıyıb daşaq,
 Yeri nazlım, gəl bir doğru danışaq,
 Aramızda heç olmasın yalan yar
 
-Məskin deyirsən, tək səlatin olmaz,
+Miskin deyirsən, tək səlatin olmaz,
 Səni görən saralıban heç solmaz,
 Yüz min gözəl gəlsə dərdimi bilməz,
 Sən özün gəlməsən dərdə salan yar
@@ -37,7 +37,7 @@ Gözdən axan qanlı yaşım bilmədin,
 Sağlığımda yar yanıma gəlmədin,
 Qəbrim üstə var, qadasın aldığım
 
-Məskin deyir vəfa görmədim səndə,
+Miskin deyir vəfa görmədim səndə,
 Ağlım aldın, can qoymadın bədəndə,
 Can titrəşər qərar tutmaz bu təndə,
 Pirildayıb uçar, qadasın aldığım

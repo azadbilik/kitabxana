@@ -15,4 +15,4 @@ Kişilər həyasız nə yaman olur
 Şah düşə qürbətə, olur bir gədə,
 Sahibim peyğəmbər o da Məkkədə,
 Mənim təki qana qərqdir ölkədə,
-Məxlisi, həvasız nə yaman olur
+Müxlisi, həvasız nə yaman olur

@@ -12,7 +12,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Aləm, səndən mən bir xəbər alayım,
+Alim, səndən mən bir xəbər alayım,
 Cənnətin çırağı nə içindədir?
 Nədən piltə dutdu, nədən yağlandı,
 Kim almış dəstinə, nə içindədir?

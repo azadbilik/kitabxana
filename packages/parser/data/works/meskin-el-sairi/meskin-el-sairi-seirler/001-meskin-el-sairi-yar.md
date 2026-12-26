@@ -21,7 +21,7 @@ Eşqin sevdasından qaynıyıb daşaq,
 Yeri nazlım, gəl bir doğru danışaq,
 Aramızda heç olmasın yalan yar
 
-Məskin deyirsən, tək səlatin olmaz,
+Miskin deyirsən, tək səlatin olmaz,
 Səni görən saralıban heç solmaz,
 Yüz min gözəl gəlsə dərdimi bilməz,
 Sən özün gəlməsən dərdə salan yar

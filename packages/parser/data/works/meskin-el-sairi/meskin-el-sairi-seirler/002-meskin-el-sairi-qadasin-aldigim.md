@@ -27,7 +27,7 @@ Gözdən axan qanlı yaşım bilmədin,
 Sağlığımda yar yanıma gəlmədin,
 Qəbrim üstə var, qadasın aldığım
 
-Məskin deyir vəfa görmədim səndə,
+Miskin deyir vəfa görmədim səndə,
 Ağlım aldın, can qoymadın bədəndə,
 Can titrəşər qərar tutmaz bu təndə,
 Pirildayıb uçar, qadasın aldığım

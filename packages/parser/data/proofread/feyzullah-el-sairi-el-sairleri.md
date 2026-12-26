@@ -2,7 +2,7 @@
 
 # Sual
 
-Aləm, səndən mən bir xəbər alayım,
+Alim, səndən mən bir xəbər alayım,
 Cənnətin çırağı nə içindədir?
 Nədən piltə dutdu, nədən yağlandı,
 Kim almış dəstinə, nə içindədir?

@@ -661,7 +661,7 @@ Yuyub podnosu pak eyliyibən, stəkanın nəlbəkisin həm siləsən, həm düz�
 Qaşığı dəst ilə yeksər, aralıqda ola qənddən şəkər, doldurasan stəkana çay, tökəsən ki içəsən, gah baxasan tərəfə, müsahibə, o dəm əylişəsən, nəşəli söhbət eyləyəsən, eşq ilə, məhəbbətlə, müvəddətlə verə əqlə səfa, ruha ziya, ola müəddəb.
 Vəli naçaram, özüm pul yox, alam bircə samovar, ürəyim çox əcəb istər, ola evimizə zivər.
 İndi Qara Aftafada qaynadıram su, edir çayımı bəd.
-Bu qərarla budu baisi, nə qədər çox da qazansam, alur çay əlimdən, əlimi uzdi eylərəm, çəkirəm ah dilimdən, kənə borcu düşübən eyləmişəm məskəni çöllər, tələbkar gəlir eylər könlüm, vətən istər, iki aləmdə kənə dərdinə bu ğəm didənin ümidi o Mövlayi-cahana, verə bir kərinə rövnəq, kənara çıxa zövrəq, edə işrətə mülhəq.
+Bu qərarla budu baisi, nə qədər çox da qazansam, alur çay əlimdən, əlimi uzdi eylərəm, çəkirəm ah dilimdən, kənə borclu düşübən eyləmişəm məskəni çöllər, tələbkar gəlir eylər könlüm, vətən istər, iki aləmdə kənə dərdinə bu ğəm didənin ümidi o Mövlayi-cahana, verə bir kərinə rövnəq, kənara çıxa zövrəq, edə işrətə mülhəq.
 Əsədullah, Yədullah, Əlini çağırır dadına yet hər səhər və şəb.
 
 @@ 199

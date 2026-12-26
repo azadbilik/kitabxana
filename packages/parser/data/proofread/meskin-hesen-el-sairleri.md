@@ -24,5 +24,5 @@ Mürşid və müridin kamkar olur
 
 Xuluslu qəlb ilən elə ibadət,
 Qafil olanlara göstər hidayət,
-Bu Məskin Həsənə qıl sən şəfaət,
+Bu Miskin Həsənə qıl sən şəfaət,
 Yəqin düşmənləri şərmsar olur
