@@ -32,6 +32,6 @@ Alubdur səbrimi oğru nigahın,
 Məlul biçarə qaldım aradə
 
 Şəhbazi-aləm şahi-binişan,
-Füqəra-vü binəva dərdinə dərman,
+Fəqir ü binəva dərdinə dərman,
 Kərimin cani yolunda qurban,
-Xuluş niyyətim oldu ziyadə
+Xulus niyyətim oldu ziyadə

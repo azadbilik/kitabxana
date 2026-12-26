@@ -12,7 +12,7 @@ order: 10
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Yüz gər mənə canan ola, könlüm səni istər,
+Yüz kəz mənə canan ola, könlüm səni istər,
 Yüz afəti-dövran ola, könlüm səni istər
 
 Yüz gərdəni şümşad ola, yüz qaməti ərər,
@@ -21,7 +21,7 @@ Yüz sərvi-xuramən ola, könlüm səni istər
 Yüz xalları fülfül, yüzü gül, kakili sünbül,
 Yüz zülfü pərişan ola, könlüm səni istər
 
-Yüz küyü behişt, üzü pəri, xuyi-mələk,
+Yüz küyü behişt, üzü pəri, xuyi-məlaik,
 Yüz huri-qılman ola, könlüm səni istər
 
 Yüz misl Züleyxa, çəmənara gülü-həmra,
@@ -36,7 +36,7 @@ Yüz tutiyi-xəndan ola, könlüm səni istər
 Yüz Çərkəs, Qaytaq, Fərəng, Çin və Maçin,
 Yüz gəbr müsəlman ola, könlüm səni istər
 
-Yüz gülşən-gül, badeyi-mül, saqiyi-qəlfəl,
+Yüz gülşən-gül, badeyi-mül, saqiyi-qülqül,
 Yüz gözləri məstan ola, könlüm səni istər
 
 Yüz bülbüli-giryan və pərişan pur əfğan,

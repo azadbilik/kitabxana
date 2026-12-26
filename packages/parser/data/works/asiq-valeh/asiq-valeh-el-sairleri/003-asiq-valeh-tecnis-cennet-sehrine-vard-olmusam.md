@@ -25,4 +25,4 @@ Nə mənə ram oldu, nə alım indi
 Valeh, inan, sək rəqibdir, bədənsən,
 Könül bərq almadın xaldan, bədənsən,
 Nə qədər ki can çıxmayıb, bədənsən,
-Kəsilməz dərikdən nə alım indi
+Kəsilməz dərindən nə alım indi

@@ -12,7 +12,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Və nə xurşid sifət bəzmsəradır Məşkat,
+Vəh, nə xurşid sifət bəzmsəradır Məşkat,
 Sərbəsər məhfil-ara bəzli-ziyadır Məşkat
 
 Hər dəni-zadələrin yaxması anı nə rəva,

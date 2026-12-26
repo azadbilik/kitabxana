@@ -25,15 +25,15 @@ Bu ordui-müəllada müinin olmadı bir kəs,
 Yaratmışdır mənim tək kim səni bikəs Xuda, tülkü.
 
 Qara boz ala atlar düşmüş ardınca aman verməz,
-Əzəldən çox gəlibdir mən kimi bəxti qara tülkü.
+Əzəldən çox gəlibdir mən kimi bəxtin qara tülkü.
 
 Düşər əlbəttə girdabi-bəlayə qərq olur bişək,
 Gər olmazsa bu kəştidə hünərvər naxuda, tülkü.
 
-Tökülüb atlar ardınca, qaçaqdır çün aman verməz,
-Yeddinci göylərə çatdı səndən bir səda, tülkü.
+Töküldü atlar ardınca, qaçaqdır çün aman verməz,
+Yeddinci göylərə ta yetdi səndən bir səda, tülkü.
 
-O surax əmin içrə oturaydın sən, ey möhtal,
+O surax əmin içrə otursaydın sən, ey möhtal,
 Təəddi eyləməzdi canına sui-qəza, tülkü.
 
 Əcəb heyvani-la yə'ləm olub qaçdın biyabana,

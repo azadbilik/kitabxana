@@ -26,7 +26,7 @@ Tərki-libas olub tən-i-üryan gəlir keçər.
 Qalmaz çəməndə bülbül ü gülşəndə lalələr,
 Saqi əlində saqər-i-zərrin piyalələr,
 Mütribdə qüvvət, qissə, bülbüldə nalələr,
-Şəbnəm köçər, gül üzrə qonar yeni xaralar,
+Şəbnəm köçər, gül üzrə qonar yeni xarələr,
 Fərxəndə qönçə, nəxli-xəraman gəlir keçər.
 
 Bu zal dəhrə uyma ki, ümmül-fəsaddır,
@@ -36,7 +36,7 @@ Bil bağlama bu dəhrə ki, bi-etimaddır,
 Gər ömr istərsən həzaran gəlir keçər.
 
 Etdim güzar, gördüm o sədd-i-Sikəndəri,
-Gətirdim xəyalə quvvəti-bazu-yi-Heydəri,
+Gətdim xəyalə quvvəti-bazu-yi-Heydəri,
 Bir zərb-i-Zülfüqar ilə fəth etdi Xeybəri,
 Gördük (Zəruri) şah-gəda və qələndəri,
 Ol Rüstəm ilə Sam-ü-Nəriman gəlir keçər.

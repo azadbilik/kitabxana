@@ -48,10 +48,10 @@ Sərvi-xuramandır,
 Qədi şümşadı
 
 Saleh, hələ gəl,
-Çəkdim imkan,
-Hüsni-mələk,
-Zibi-fələk,
-Bir gümüş bilək,
-Qönçə çiçək,
-Bir tərlan tülək,
+Çəkdim əməyin,
+Hüsni-mələyin,
+Zibi-fələyin,
+Bir gümüş biləyin,
+Qönçə çiçəyin,
+Bir tərlan tüləyin,
 Mənəm səyyadı

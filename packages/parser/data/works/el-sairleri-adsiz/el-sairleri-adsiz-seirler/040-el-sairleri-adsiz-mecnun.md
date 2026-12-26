@@ -21,9 +21,9 @@ Yüz çevirib o dərgaha,
 Ərzini eyləyib padşaha,
 Yüz min hacət qılan Məcnun.
 
-Nofəl padşah ləşkərin göndərdi,
+Nofəl padşah ləşkərin gətirdi,
 Özün ol Qeysə yetirdi,
-Zeydin xəbərin göndərdi,
+Zeydin xəbərin gətirdi,
 Hanı qədər bilən Məcnun.
 
 Oxudum surəyi-kəlam,

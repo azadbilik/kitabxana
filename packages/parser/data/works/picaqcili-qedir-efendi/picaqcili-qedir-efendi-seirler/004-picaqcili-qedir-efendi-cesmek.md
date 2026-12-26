@@ -21,7 +21,7 @@ Ahuyi-məqsədi eylərdi xoş amac gözüm
 Misli-İskəndər olub abdan indi məhrum,
 Zülməti-xızrə açan nur ilə minhac gözüm
 
-Elə zülmətə dönübdür nəzərimdə dünya,
+Elə zülmatə dönübdür nəzərimdə dünya,
 Göstərür rəngdə kafuri mənə zac gözüm
 
 Az qalur seçməyə axır gecəni gündüzdən,
@@ -31,7 +31,7 @@ Ruyi-xubani əgər eyni ilə görsə yəqin,
 Bu təmaşadan olur şövqlə bəhhac gözüm
 
 Xətti-Quranı və ya etsə qiraət bişək,
-Çıxar əflaka eylər seyr ilə merac gözüm
+Çıxar əflaka edər seyr ilə merac gözüm
 
 Çarə qıl eynəyə, bu şərt mənim sənmədə,
 Gəl sən ol baisi, bəlkə ola vəhhac gözüm

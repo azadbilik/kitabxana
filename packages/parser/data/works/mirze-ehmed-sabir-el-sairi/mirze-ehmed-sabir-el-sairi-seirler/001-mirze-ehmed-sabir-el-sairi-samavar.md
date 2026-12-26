@@ -47,7 +47,7 @@ Nəki bu çayı içən kimsənə çox sürət edə,
 Tökübən nəlbəkiyə qəndi də həm sərqət edə,
 Dəhrdə çox tapılır bir belə nadan, samavar.
 
-Çaynikin başında sənə sən gül-hamra kimidir,
+Çayniki başda sənə sən gül-hamra kimidir,
 Stəkan-nəlbəkisi lölö-lala kimidir,
 Mehrba səndsən, istəbrəq-dibə kimidir,
 Qaşıq çay biyaz-yədi-bəyza kimidir,

@@ -20,7 +20,7 @@ Zikrdən qafil olub qəlbinə çox vermə sürura,
 İndi ki pak bilib qəndi cənab qazı,
 Qoyma hərgiz simavarın kəsilə suzu-güdazı,
 Ola ərbabi-tələb bir iki il möhlətə razı,
-Almasan vicka oğlan nədi müstəqbəl-ü mazi,
+Alma sən vecinə oğlan nədi müstəqbəl-ü mazi,
 Qorxma, axırda qoyarlar sənə qistən və şühura
 
 İndi ki iş belə düşdü, du soxul qənd ilə çaya,

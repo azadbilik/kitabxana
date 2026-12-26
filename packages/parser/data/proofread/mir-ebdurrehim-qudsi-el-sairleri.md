@@ -8,13 +8,13 @@ Basəfalıqda behişt ilə bərabərdir Vənənd
 Məscidi bimisl, meydanı, çinarı binəzir,
 Suyunun hər cur'əsi bir abi-kövsərdir Vənənd
 
-Sərvlər çərx yerinə baş çəkibdir bağ ara,
+Sərvlər çərxi-bərinə baş çəkibdir bağ ara,
 Dörd tərəf nəxl ü sənəvbər bid ü ərərdir Vənənd
 
 Xoş havadır, basəfadır, xasə fərvərdin ayı,
 Zülfi-məhbuban kimi daim müənbərdir Vənənd
 
-Gər qələm əhli kitabə yazsa ilqayi-qüra,
+Gər qələm əhli kitabə yazsa əlqabin qüra,
 Şəhərlərdən cümlə məclisdə müsəddərdir Vənənd
 
 Əhli-xibrət gər tapubsa kimya əfsanədir,
@@ -37,7 +37,7 @@ Buqübeysin başına bir tərfə əfsərdir Vənənd
 Hər nəsimi-can fəza gəlsə gəlir bu ölkədən,
 Şeş cəhət xuldi-bərin tək ruhpərvərdir Vənənd
 
-Saf zərdir, söyləsən vəsfin qəzəl söylə yazıb,
+Saf zərdir, söyləsən vəsfin qızıl suyla yazıb,
 Dağ-daşdan səs gələr bundan da bərtərdir Vənənd
 
 Bir qələt sözdür "Gülüstani-İrəm" tərifdə,
@@ -58,12 +58,12 @@ Ləli-mərcan kanı çun dəryayi-əxzərdir Vənənd
 @@ 128
 
 Xoş məkandır, lik səd əfsus yox bir əhli-dil,
-Bu səbəbdən ruz u şəb daim məkdurdur Vənənd
+Bu səbəbdən ruz u şəb daim mükəddərdir Vənənd
 
 Dərd çox, həmdərd yox, mənzil savux, bir şuğl yox,
 Qış qatı mu'nis tapılmaz, səslərim kərdir Vənənd
 
-Xürdədanlar Qüdsiyə irad çox tutmasun,
+Xürdədanlar Qüdsiyə iradlar çox tutmasun,
 Çünki əvvəldən ona məskən müqərrərdir Vənənd
 
 # Qəzəl: Nə bədxudur gözəllər hər kimi gördükdə nişlər
@@ -84,10 +84,10 @@ Dedim sübhin dəmidir bu, ya çak giribandır?
 Nigin hər qədər pürqiymət dedi olsa gümüşlər
 
 Məni ağuşünə çək, pir sərmaxurd hicranam,
-Hər ol yer gərm ü sərd olsa olsalar orda qışlər
+Hər ol yer gərm ü sərd olsa uluslar anda qışlər
 
 Şikayət etmə Qüdsi xubrular cövr ü zülmündən,
-Fəqət hər çənd ola altun gənə axır çəkişlər
+Fütat hər çənd ola altun gənə axır çəkişlər
 
 @@ 129
 
@@ -96,10 +96,10 @@ Fəqət hər çənd ola altun gənə axır çəkişlər
 Şanənin qəsdi nədir çəkməz əlin birçəkdən,
 Mən kimi aşiq olub zülfə məgər görcəkdən
 
-Mah-ruyin görəli güzgü heyrandı sənə,
-Göz götürməz gözüm çirkin olan göyçəkdən
+Mah-ruyin görəli ayinə heyrandı sənə,
+Göz götürməz gözəlim çirkin olan göyçəkdən
 
-Olsa hər pərdə şəkər, pişə yığıncaq eylər,
+Olsa hər yerdə şəkər, pişə yığıncaq eylər,
 Aşiqin mah-ruxəm kim dəki bir milçəkdən
 
 Şuxluq ilə dedim: can sənə qurbandı baxın,
@@ -114,7 +114,7 @@ Ki tikər, ki dağıdar, çəkməz əlin o kəcəkdən
 Əqrəb zülfünü könlüm görəli nalə çəkər,
 Ki məgər kəsb eyləyib bu sifəti çəkçəkdən
 
-İstədim yarə deyim dərdi, gəlib kir oldum,
+İstədim yarə deyim dərdi, gülugir oldum,
 Olsa hər loxma böyük keçməz imiş dilçəkdən
 
 Çeşmi-mestin qərəzi Qüdsiyə sancılmaqdır,

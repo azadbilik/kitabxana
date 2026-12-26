@@ -30,7 +30,7 @@ Nazım mənəm deyib özünü sanma,
 Hakimə inanma, durma, dayanma
 
 Sən əmanət sirri demə arvada,
-Əlbəttə dəxi o da deyər bir yada
+Əlbəttə də ki o da deyər bir yada
 
 Xərif olan əqlin necə olmuşdu,
 Şeytan sənin bəs qəlbinə dolmuşdu
@@ -41,5 +41,5 @@ Sən yolurdun quşun pərü balını
 Bu dünyaya neçə-neçə gəlib can,
 Ədalətdə bu xan kimi olmaz xan
 
-Bundan belə yüz sürt xak payinə,
+Mundan belə yüz sürt xak payinə,
 Yəqin bil ki çörək yoxdur xainə

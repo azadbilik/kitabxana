@@ -19,9 +19,9 @@ Bulud kimi kəsər zülfün.
 Edəndə hökmünü cari,
 Çapar qıpçaq və tatarı,
 Öldürür min dil əfkarı,
-Hər tellərindən əsər zülfün.
+Hər telindən asar zülfün.
 
-Deməm zülf canandır,
+Demənəm zülf canandır,
 Yəqin bir rişteyi-candır,
 Və ya bir dəstə reyhandır,
 Gül yüzündə əsər zülfün.
@@ -29,4 +29,4 @@ Gül yüzündə əsər zülfün.
 Acizi yetirdi cana,
 Elədi dəli divanə,
 Salur çah-zənəxdana,
-İçər qanım sorar zülfün.
+İçər qanım susar zülfün.

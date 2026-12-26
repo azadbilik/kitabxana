@@ -16,9 +16,9 @@ Nalım kimi ah u zarı tapmadım,
 Gəzdim bu dünyanı sərbəsər təmam,
 Sinəm kimi dağdarı tapmadım.
 
-Sənətdir mənim qanlar ağlamaq,
+Sənətimdir mənim qanlar ağlamaq,
 Qövm u qardaşa qara bağlamaq,
-Dərd u qəm çərisin sinədə saxlamaq,
+Dərd u qəm çərisin sanda saxlamaq,
 Mənim kimi qəm sərdarı tapmadım.
 
 Ağlaya-ağlaya yıxdım evimi,

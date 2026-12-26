@@ -11,9 +11,6 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Yardan ver bir xəbər,
-Dildardan ver bir xəbər.
-
 Ey könül, dəryayi-eşq ol, tutma dünyadan xəbər,
 Arif oldur bilməyə məcmu əşyadan xəbər,
 Tutmaya xurşiddən nəcm və Süreyyadan xəbər,
@@ -22,7 +19,7 @@ Zövq ilə təcrid edən bilməzmi İsadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Yandırır ahım mənim, etmən quruyla yaşa fərq,
+Yandırır ahım mənim, etməz quruyla yaşa fərq,
 Ola bilməz heç bir ahım kimi göylərdə bərq,
 Zahid şəyyad dəndir aşiqə bu rəngi-zərq,
 Düşsə gər girdabi-əşkimdə olur yüz Nuh qərq,
@@ -38,7 +35,7 @@ Heç vəch ilə gerü gəlməz bu qovğadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Pərtəvi-nuri-təcəlladan görən şeyda olur,
+Pərtəvi-nuri-təcəllanı görən şeyda olur,
 Yandırar pərvanə cismin gərdi-xakipa olur,
 Aşiq divanələr tək aləmə rüsva olur,
 Kimə kim məhrəm fəsübhanəllazi isra olur,
@@ -64,21 +61,21 @@ Dildardan ver bir xəbər.
 
 Taki ol gündən həvayi-eşqə peyvəst olmuşam,
 Qorxmazam mən Rüstəm, qəmdə zəbərdəst olmuşam,
-Bir pəri gisuyi-müşkinə pabəst olmuşam,
+Bir pəri gisuyi-müşkininə pabəst olmuşam,
 Badə, cami-xəyali-yardan məst olmuşam,
-Haqq bilir ki bilmərəm imruz-fərdadan xəbər
+Haqq bilir ki bilməzəm imruz-fərdadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
 Dönmənəm eşqin yolundan taki ömrüm vardır,
 Kafirəm inkar qılsam, etdiyim iqrardır,
-Çünki eşqin badəsi aşiqə qəmxardır,
+Çünki eşqin badəsi aşiqlərə qəmxardır,
 Sevdiyim tərsa qızı, bağladığım zünnardır,
 Büt-pərəstəm, söylərəm ancaq kilisadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Aləmi kamil qılar adabi-bəhsilə cidal,
+Aləmi kamil qılar adabi-bəhsilə cədəl,
 Ola müstəsna, əcəb olmaz bu zikri-bibədəl,
 Mən fəqir dərsi-məktəbxanəm çün fil-məsəl,
 Saleha, dünyada qılgil qövlü-Qurana əməl,

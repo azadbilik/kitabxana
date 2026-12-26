@@ -25,7 +25,7 @@ Neliyim, yoxdur əlacım, gənə qoy həcv eliyim,
 Çünki ovqatımıza doğradı soğan Mişdi
 
 Türkə məsəldi deyirlər: yetişəndə əcəli,
-Dolaşır çöp-çobana bir nadan Mişdi
+Dolaşır çubi-çobana büzi-nadan Mişdi
 
 Sübh tezdən götürəndə əlinə carubı,
 Sanasan Şimr yığıbdır ələ peykan Mişdi
@@ -33,7 +33,7 @@ Sanasan Şimr yığıbdır ələ peykan Mişdi
 Qoltuğunda dağarı, önlüqə ilə yönələr,
 Elə bil qarətə üz döndərib ədvan Mişdi
 
-Zərbə tab edə bilməz, görə Rüstəm ki gələr,
+Zərbinə tab edə bilməz, görə Rüstəm ki gələr,
 Əldə gürzi, çuvəcə, təhnəsi qalxan Mişdi
 
 Yalayıb ard dəyirmanı, əcəb səmri misən,
@@ -48,7 +48,7 @@ Tükürübdür üzünə şah Xorasan Mişdi
 Ləqəbi Şimr, adı Əbdullah, iki dəfə gəlib,
 Birisi Kərb-ü bəlaya, biri Alan Mişdi
 
-O imamın özünün qatili bu şiə sənin,
+O imamın özünün qatili bu şiəsinin,
 Buna şahiddi qamu dinçi nalan Mişdi
 
 Sənə bir sikkə vuram həcv ilə tə həşrə kimi,

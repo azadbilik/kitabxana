@@ -11,7 +11,7 @@ order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Pirsahat çaydan keçdim,
+Pirsahat çayından keçdim,
 Çay üstə üç gözəl gördüm,
 Birindən su alıb içdim,
 Çay üstə üç gözəl gördüm

@@ -33,6 +33,6 @@ Razı deyiləm baxmasın
 Özgə cəmalə gözlərin
 
 Zülfün məni ac eylədi,
-Küydən xaric eylədi,
+Kuyindən ixrac eylədi,
 Məhəmmədi möhtac eylədi
 Əqlə kamalə gözlərin

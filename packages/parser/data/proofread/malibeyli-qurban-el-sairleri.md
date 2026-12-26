@@ -24,10 +24,10 @@ Nə əcəb əhmər gül lalə yanağın gördüm,
 Nə əcəb cənnət içində belə bağın gördüm,
 Nə əcəb fürsətlə xəlvət otağın gördüm,
 Nə əcəb dişləməli, öpməli çağın gördüm,
-Nə əcəb eyləyib ələ məni yarı bu qızın
+Nə əcəb eyləyib Allah məni yarı bu qızın
 
 Nə əcəb söhbəti var xürdə-məqalat nə əcəb,
-Nə əcəb dərd dilə verdi kifayət nə əcəb,
+Nə əcəb dərd dilə verdi kifayat nə əcəb,
 Nə əcəb düşmüş imiş nəqşi-xəyalat nə əcəb,
 Nə əcəb istər imiş busə vüsalat nə əcəb,
 Nə əcəb Qurbana rast gəldi bazarı bu qızın
@@ -38,7 +38,7 @@ Nə əcəb Qurbana rast gəldi bazarı bu qızın
 
 Əndüh-bəla artdı gənə qəhri-qəzadən,
 Qəm-qüssə çəkib ləşkərini gəldi havadən,
-Vurdu sinəmə həm ox ü həm təyğ ü ciyadən,
+Vurdu sinəmə həm ox ü həm təyğ ü cidadən,
 Bu ləşkəri-qəm gəldi mənə hicri-fənadən,
 Düşdüm ki cüda huri misal qaşı qaradən
 
@@ -83,9 +83,9 @@ Təşnənin sirabinə bu dəm şərabın vəqtidir
 @@ 142
 
 Fürsəti fovt etmək olmaz, gözlüyür ağyarlər,
-Anların bədgörlərindən ictinabın vəqtidir
+Anların bədgulərindən ictinabın vəqtidir
 
-Dərd ü qəm əndühümün dərmanını istəsəm sual,
+Dərd ü qəm əndühümün dərmanını etsəm sual,
 İltifatın var isə səndən cavabın vəqtidir
 
 Qurbanın könlündə dağı-firqətin dəftər tutub,
@@ -96,7 +96,7 @@ Qurbanın könlündə dağı-firqətin dəftər tutub,
 Məcnun olub səhralara düşmüşəm,
 Zeydsən Leylinin sorağını gör,
 Dağdan dağa səng-i xarə çəkmişəm,
-Şikəstə əndamın sorağını gör
+Şikəstə əndamım sorağını gör
 
 Hicran gəldi, ver, sevdiyim, bostana,
 Qoynun içi əcəb dönüb bostana,

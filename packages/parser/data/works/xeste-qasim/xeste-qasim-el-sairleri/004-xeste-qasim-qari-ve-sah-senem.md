@@ -19,21 +19,21 @@ Elçi bəylər gəldi, sənəm, nə dirsən?
 
 — Şah Sənəm:
 Otağından durdun, gəldin yanıma,
-Qarı, mən Luluni nə dindirirsən?
+Qarı, mən Lulini nə dindirirsən?
 Yanar odları vurdun canıma,
-Qarı, mən Luluni nə dindirirsən?
+Qarı, mən Lulini nə dindirirsən?
 
 — Qarı:
 Həyətiniz hasarlıdı, bağlıdı,
 Sinəm başı düyünlüdü, dağlıdı,
-Özgə deyil, doğma əmimin oğludu,
+Özgə deyil, doğma əmin oğludu,
 Elçi bəylər gəldi, sənəm, nə dirsən?
 
 — Şah Sənəm:
 Atama diyin, mərdanə dursun,
 Gələn elçilərin boynunu vursun,
 Məni verir Aşıq Qəribə versin,
-Köpək, mən Luluni nə dindirirsən?
+Köpək, mən Lulini nə dindirirsən?
 
 — Qarı:
 Sən aşan yollar qarlı dağ olsun,

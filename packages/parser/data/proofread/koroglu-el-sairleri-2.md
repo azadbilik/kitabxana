@@ -14,7 +14,7 @@ Mən bir yarın iqrarına gəlmişəm
 
 Mövla ismi bil əzbərdir dilimdə,
 Zərrəcə qəm gəlməz mənə ölümdə,
-Başım ətəyimdə, qılınc biləyimdə,
+Başım ətəyimdə, qılınc belimdə,
 Görmək üçün didarına gəlmişəm
 
 Qoç igidin bu tövr olur iqrarı,

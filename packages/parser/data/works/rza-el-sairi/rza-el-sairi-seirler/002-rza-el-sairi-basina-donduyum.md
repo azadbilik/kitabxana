@@ -18,7 +18,7 @@ Yetir mənə əl, başına döndüyüm
 
 Rüsva qıldı məni sövdayi-eşqin,
 Eşqin dəryası daşqındır, daşqın,
-Kələğayı gəlgər tikmə araşqın,
+Kələğayı gülgəz tikmə araşqın,
 İncə belə şal, başına döndüyüm
 
 Bir sifariş yollamışdı yar mənə,

@@ -19,7 +19,7 @@ Gül yüzündə sünbüli-pürpeyçü-tabın gəldi gül,
 Qəmzə güldür, işvə gül, naz ü itabın gəldi gül,
 Nitq güldür, səvt gül, həm izdirabın gəldi gül
 
-Gül zi-xəndan gəldi müjgan, çeşmi-xumarında gül,
+Gül zənəxdan gəldi müjgan, çeşmi-xumarında gül,
 Qaş güldür, diş güldür, rəng ü ruxsarında gül,
 Həm ləbin gül, qəbqəbin gül, ziyi-ənvarında gül,
 Cəbhə güldür, sinə gül, qoynunda gül, narında gül,

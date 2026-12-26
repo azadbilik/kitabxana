@@ -18,7 +18,7 @@ Yarpağı solmamış gül istər könül.
 
 İnci mərcan düzüb dişə dodağa,
 Canım qurban, başım ona sadağa,
-Yusif-Kənanə verim qədağa,
+Yusif-Kənanə verərəm qədağa,
 Üçcə gün yanağında xal istər könül.
 
 Eşqim kitabını almaz nəzərə,

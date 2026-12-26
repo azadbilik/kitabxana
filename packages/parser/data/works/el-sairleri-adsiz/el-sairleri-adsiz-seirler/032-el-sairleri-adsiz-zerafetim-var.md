@@ -22,7 +22,7 @@ Lütf ilə əta qıl, tutdum günahı,
 Kəmtər qulamınam, zəlalətim var.
 
 Məzur tut sözüm, ey şux dildar,
-Əcixlanıb mənə çox vermə azar,
+Acıxlanıb mənə çox vermə azar,
 Bu sirrə agah olmamış əğyar,
 Əfv et təqsirim, bəşaşətim var.
 

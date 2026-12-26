@@ -15,10 +15,10 @@ status: DRAFT
 Şanənin qəsdi nədir çəkməz əlin birçəkdən,
 Mən kimi aşiq olub zülfə məgər görcəkdən
 
-Mah-ruyin görəli güzgü heyrandı sənə,
-Göz götürməz gözüm çirkin olan göyçəkdən
+Mah-ruyin görəli ayinə heyrandı sənə,
+Göz götürməz gözəlim çirkin olan göyçəkdən
 
-Olsa hər pərdə şəkər, pişə yığıncaq eylər,
+Olsa hər yerdə şəkər, pişə yığıncaq eylər,
 Aşiqin mah-ruxəm kim dəki bir milçəkdən
 
 Şuxluq ilə dedim: can sənə qurbandı baxın,
@@ -33,7 +33,7 @@ Ki tikər, ki dağıdar, çəkməz əlin o kəcəkdən
 Əqrəb zülfünü könlüm görəli nalə çəkər,
 Ki məgər kəsb eyləyib bu sifəti çəkçəkdən
 
-İstədim yarə deyim dərdi, gəlib kir oldum,
+İstədim yarə deyim dərdi, gülugir oldum,
 Olsa hər loxma böyük keçməz imiş dilçəkdən
 
 Çeşmi-mestin qərəzi Qüdsiyə sancılmaqdır,

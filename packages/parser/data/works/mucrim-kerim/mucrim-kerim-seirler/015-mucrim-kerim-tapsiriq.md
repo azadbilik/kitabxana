@@ -11,7 +11,7 @@ order: 15
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Dilə qafil olma zikri-xudadən,
+Dila qafil olma zikri-xudadən,
 Ruzü şəb mədhini etgilən imla,
 Bil udur Mövla
 
@@ -21,7 +21,7 @@ Kafirdir əsla
 
 Əsli kafir olan bilməz Allahı,
 Kor olur gözləri görməz şahrahı,
-Xub mehbub yar etmiş Rəsulullahı,
+Xub mehbub yaratmış Rəsulullahı,
 Cəmalında pərtovi-nuri-təcəlla,
 Cümlədən əla
 
@@ -37,7 +37,7 @@ Dönər başına misli-mülazım,
 Necə ki dolanır çərxi-müəlla,
 Yox dilimdə lə
 
-La gətirmən Təqi şahə mən,
+La gətirmən Təqi, Nəqi şahə mən,
 Ol Həsən Əskəri qibləgahə mən,
 Mehdi yüzün gördüm, gəldim rahə mən,
 Mücrim Kərim dəftər oldu mücəlla,

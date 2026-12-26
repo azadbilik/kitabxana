@@ -24,11 +24,11 @@ Sufi Məhəmmədə çox ziyan oldu
 
 Çox ziyandı zamanənin gərdişi,
 Necə oldu bizim bəylərin işi,
-Bir yerə dökürdü çomağın başı,
+Bir yerə dökürdü çomağın beşi,
 Dünən Mamaylıda çox tufan oldu
 
 Tufan oldu zülmü bizim Ağdaşın,
-Füqəra-füqəra saxlayırdı başın,
+Fəqir-füqəra saxlayırdı başın,
 Məhəmmədəli rusa verdi qardaşın,
 Özü də bazarda yağ satan oldu
 
@@ -62,17 +62,17 @@ Hacı Həmid qaçdı, o qaçan oldu
 Qaçan Kazım kövənmişdi dağına,
 Getdi girdi Pirhəsənin bağına,
 Mən hazıram sizin bulaq otağına,
-Bilmərəm bu işlər bəs haçan oldu
+Bilmənəm bu işlər bəs haçan oldu
 
 Haçan gəlib ruznamədə bu çilə,
 Nə qalıbdı yazə bu gündən belə,
-Qomlağlı Cəbrayıl tilsimə hələ,
+Qomlağlı Cəbrayıl tələsmə hələ,
 Demə ki qar yağdı, iş yaman oldu
 
 Yaman oldu talеh, iş döndü bədə,
 Niyyətim var idi bu il Məkkədə,
 Mürid Məhəmməd diyür gedək Məşhədə,
-Pasportsuz getməyim biimkan oldu
+Başburtsuz getməyim biimkan oldu
 
 # Gül
 
@@ -86,7 +86,7 @@ Nitq güldür, səvt gül, həm izdirabın gəldi gül
 
 @@ 101
 
-Gül zi-xəndan gəldi müjgan, çeşmi-xumarında gül,
+Gül zənəxdan gəldi müjgan, çeşmi-xumarında gül,
 Qaş güldür, diş güldür, rəng ü ruxsarında gül,
 Həm ləbin gül, qəbqəbin gül, ziyi-ənvarında gül,
 Cəbhə güldür, sinə gül, qoynunda gül, narında gül,
@@ -133,7 +133,7 @@ Bişübhə mənim eşqdə dildar imsən sən
 
 Hər baxışı bir ahu, mənim canım alıbdır,
 Şəfqət nəzəri könlümü sevdaya salıbdır,
-Hayva kimi hicr içrə burnum saralıbdır,
+Hayva kimi hicr içrə bu rəngim saralıbdır,
 Qəm çəkə-çəkə dəxi gözüm yolda qalıbdır,
 Ey talei-bərbad,
 Mən əmrinə münqad,
@@ -163,7 +163,7 @@ Gözüm açıbın görməyə didar imsən sən
 
 @@ 103
 
-Zülfün görüb nərgis sünbül xəcil oldu,
+Zülfün görübən nərgis sünbül xəcil oldu,
 Lalə ruxuna baxdı o dəm gül xəcil oldu,
 Bu narin olan səvtinə bülbül xəcil oldu,
 Şad olmayıbın hicrinə bu dil xəcil oldu,
@@ -182,29 +182,29 @@ Sinəsi, gərdəni, ruyi ha budağ,
 Məşabihi zülm olundu ha belə,
 Varmı bunun bir sıhhəti naçarə,
 Bu məqamda nə təkllər acanan,
-Dad eylərəm mən də vay aman harayı
+Dad eylərəm mən də vay aman haray
 
 Bundan əqdəm həzrətinə hayandım,
 İndi düşüb atəşinə hayandım,
 Qəbul elə şəhadətim hayandım,
 Təşnə idim, onda biryan hayandım,
 O zamanda səni dilbər hayandım,
-Cəfa əlindən əlim oldu ha belə,
+Cövr əlindən əlim oldu ha belə,
 On səkkiz min aləmlərə naçarə,
 Varmı görək otuz ildən acanan,
-Dad eylərəm mən də vay aman harayı
+Dad eylərəm mən də vay aman haray
 
 @@ 104
 
-A nazin saz sinəmin neyi var,
+A nazənin saz sinəmin neyi var,
 Tirxar muğilanda neyi var,
 Bu fanada kimin oldu neyi var,
 Müxalifin dəxi bizdə neyi var,
 Səg rəqibin o məkanda neyi var,
 Kim diriltdi bunu bari ha belə,
-Nə yamandı car evlə nə naçarə,
+Nə yamandı car evlənə naçarə,
 Cövr elədi sənə bunda acanan,
-Dad eylərəm mən də vay aman harayı
+Dad eylərəm mən də vay aman haray
 
 Bivəfanı bivəfayə cümnə,
 Biiqrarın özü nədi cümnə,
@@ -214,7 +214,7 @@ Lənət olsun zəvalimin cümnə,
 Cəvabir dirsal məhd yenə ha belə,
 Yar qatlanə bilqa dəbiyə naçarə,
 Mübaliğə dil sənindir acanan,
-Dad eylərəm mən də vay aman harayı
+Dad eylərəm mən də vay aman haray
 
 Çərxi-fələk üstümüzə qəmələr,
 Yar yoluna ha tökülmüş qəmələr,
@@ -224,7 +224,7 @@ Ay filanı nədir bu qəmqəmələr,
 Abdullanın işi oldu ha belə,
 Ey mudəbbir bu siyaqə naçarə,
 Aman oldum, insafa gəl, acanan,
-Dad eylərəm mən də vay aman harayı
+Dad eylərəm mən də vay aman haray
 
 @@ 105
 
@@ -248,7 +248,7 @@ Sadığı şair edib rast qılıb meydanı
 Sadına mücəmə kəsr ilə nun zəm olunə,
 Bir xəbər alasız onda nədir dərmanı
 
-Birdə Mahmud dinur Şəkili lüdəçi çıxmışdır,
+Birdə Mahmud dinur Şəkilidə çıxmışdır,
 Bircə əksükdür onun arpa ilə samanı
 
 İki qırxın yerinə başına bir cim qoysaq,
@@ -266,10 +266,10 @@ Birdə Ağdaşda bir qəryədə var Molla Rəsul,
 Laf edib o da çalurmuş dedilər zurnanı
 
 Ayağın başına qoysaq oradan xəzf etsək,
-Kim dökür, kim düşünə gərdirə bu heyvanı
+Kim dökür, kim düşünə gəzdirə bu heyvanı
 
 Birdə Xaçmazlı Məhəmmədbək Ağa var Koxa,
-Yola gəlsin yanıma bir görüm o mollanı
+Yolla gəlsin yanıma bir görüm o mollanı
 
 Basıbın bağlayırmış o da beş bağlamadan,
 Danışurmuş dedilər laf-güzaf hədyanı
@@ -298,7 +298,7 @@ Birdə var Molla Əli Şəmsvadə vəznşünas,
 Mən eşitdim ki o da şeir deyir pünhani
 
 Xeyl babət danişvər şeşrək üçün verdim ona,
-Körpü kəndini Qəxay alpavtahi qazyani
+Körpü kəndini Qəxay Alpavutı qazyani
 
 Birdə bir Molla Həmid Qoşaqovaqda törüyüb,
 Mə'rifətdən dəm urub qurdalayır çox ani
@@ -310,7 +310,7 @@ Mən bunları necə gör aləmə rüsva edərəm,
 Necə ki taifeyi-şiə ....... bi
 
 Daxi qoydu yerə şairliği bu Abdulla,
-Birdə minbəd danışmaz söz uzanı
+Birdə minbəd danışmaz süxən uzanı
 
 # Yar oldun
 
@@ -337,7 +337,7 @@ Bir yarə can ver ki sənə yar olsun,
 Sən ki gedib özgələrə yar oldun
 
 Qəm çəkməkdən canım üzüldü billah,
-Dilbəri görsə gər diyin siz Allah,
+Dilbəri görsəniz diyin siz Allah,
 Neylmişdi sənə fəqir Abdulla,
 Ağyarə gül olub ona xar oldun
 
@@ -355,7 +355,7 @@ Başlamış gör nə Nişabur nəva qovğani
 
 Rişteyi-nəzmdə silk ilə gövhər silsiləsin,
 Nə gözəl mədhə yetürmüş bu çayı çaydani,
-Bir əvariz yetməz Çin, Xəta və Xutənə,
+Bir əvariz yetəməz Çin, Xəta və Xutənə,
 Əcəli yetmiş olanın budu gül dərmani
 
 İstəkan içrə bu gülgunə şəraba nə diyim,
@@ -365,23 +365,23 @@ Fərəhi-badeyi-əhmərdən eşit imkani
 
 Təmi-kövsər, qədəhi sətxi-fələk podnosa,
 İntizamında səma əncümidir fincani,
-Tutiya məlbəqəsilə əməl kühli-bəsər,
+Tutiya məlvəqəsilə əməl kühli-bəsər,
 Çeşmini rövşən və şayistə qılar əmani
 
 @@ 109
 
 Xabi-qəflət ki ləinin əsəri nəhsidir,
 Cür'əyi-vahidəsi racim olur şeytani,
-Cameyi-çaynın qəndil çü dəryayi-mühit,
+Cameyi-çaynik qəndil çü dəryayi-mühit,
 Gün doğar bəhrdə san bərq urar nurani
 
 Nöldü kim zəngü küdurətlə pəlid oldu könül,
-Saqiya sun bizə bir camı ruhani,
-Güzər et, bitə gətir, bəzmə samovarı qur,
+Saqiya sun bizə bir cami-meyi-ruhani,
+Güzər et, bitə gətir, bəzmdə samovarı qur,
 Sən olasan bu əziz Əli Ağanın cani
 
 Atəşi yax, kömürə qoy, oxusun, cəm etsin,
-Qırx iki şöbədə ol otuz iki nəğməti,
+Qırx iki şöbədə ol otuz iki nəğmati,
 Ver qulaq söhbətinə gör necə nazik danışur,
 Öyrənübdir nəsq zəmzəməyi-yunani
 
@@ -397,8 +397,8 @@ Rövzeyi-təbimi sirab qılıb barani
 
 Qəfli kəşf ilə Həzarpişədən al qənd Fərəng,
 Təmin azdırmaya gər bu şəkər İrani,
-Limu bu dəfədə xoş yad dəxi sərşir gərək,
-Dərübin qətrələrin əyz edə əlvani
+Limu bu dəfədə xoş ya dəxi sərşir gərək,
+Dərübin qətrələrin əbyəz edə əlvani
 
 Sürübin dudi-duxan etməli əflaki duman,
 Sayəban ta ola sərdə fələyin eyvani
@@ -408,9 +408,9 @@ Sayəban ta ola sərdə fələyin eyvani
 Çəkmə qəm dəhrdə boş gün ömürdən ötrü,
 Çünki mən xeyl vəfasız görürəm dünyani,
 Çıxdı maya batırıb nicələrin axırına,
-Çörə ki möhtac edib çastqeyi Şirvani
+Çörə ki möhtac edib castqeyi Şirvani
 
-Bəzilər tapmadı bir nüsxə şəkər yerinə,
+Bəzilər tapmadı bir nəsneyi-şəkər yerinə,
 Yenə saldılar işə qeysi zibib xurmani,
 Mərhəba Molla Süleymanın evi abadan,
 Qəndi duşab çayı Kərdəçöyü reyhani
@@ -420,7 +420,7 @@ Axırı qəhvəyə düzdü Hacı Mollaoğlu,
 Qırx buğun, arı otu qaynadıb, ey keyf görən,
 Üstə adam çıxacaq başına çək yorğanı
 
-Naxınçılıq ilə buna dadanaq düşünək,
+Naxunəkçilik ilə buna dadanaq düşünək,
 Əhdəsindən gələ bəlkə o qəza rəbbani,
 Yoxsa rəd etməyi mümkün deyil ol müftəxürək,
 İt əlindən dəxi kim ala bilir həlvani

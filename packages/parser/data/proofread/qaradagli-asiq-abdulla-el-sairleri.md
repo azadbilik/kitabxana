@@ -5,7 +5,7 @@
 Gözüm görcək səni istər kamalə,
 Bürqeyin üzündən dağıdar Yaxşı,
 Fələk qoymaz kimsə yetsin kamalə,
-Baxma bu kəc-rövişin dağıdır Yaxşı,
+Baxma bu kəc-rövün dağıdır Yaxşı,
 Ərzi-halım sənə əyandı qərəz.
 
 Aşiq olub məşuqənə yanar,
@@ -25,12 +25,12 @@ Bildik ki istəməz əyandı qərəz.
 
 Çeşmim yaşın sunalara gəl dim,
 Bicəhət mən nazlı yara gəl dim,
-Mən istərdim pünhan pərdə gəl dim,
+Mən istərdim pünhan yerdə gəl dim,
 Ol nədir dişin tək dağıdır Yaxşı,
 Lam-u-bi altından əyandı qərəz.
 
 Şad olubdur bilib aləm gəldikin,
 Cəmalın görməsinə aləm gəldikin,
 Düş ovanda açıl aləm gəldikin,
-Olmaz bu Məsəlin tək dağıdır Yaxşı,
+Olmaz bu Mislin tək dağıdır Yaxşı,
 Hilalın seyrinə əyandı qərəz.

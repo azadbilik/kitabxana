@@ -2,13 +2,13 @@
 
 # Fələk
 
-Əlindən eylərəm kimə şikayət,
+Əlindən eyləyim kimə şikayət,
 Axır məni xar etdin fələk,
 Ruzgarı bu xaneyi-dünyani,
 Xülasə başıma dar etdin fələk
 
 Görüm xarab olsun belə dövrani,
-Dar etdi başıma bu gün dünyani,
+Dar etdi başıma bu gen dünyani,
 Mehnət firaqi, dərdi-hicrani,
 Hər tərəf üstümə car etdin fələk
 
@@ -17,7 +17,7 @@ Ağuşi-xak etdi ol səmənbəri,
 Urdun cigərimdən zəxmi-şəşpəri,
 Olunca mənimlə var etdin fələk
 
-Eyşü işrətimi etdin fani,
+Eyşü işrətimi eylədin fani,
 Endirdin üstümə bəhri-Ümmani,
 Həlqeyi-zülfilə çeşmi-şəhlani,
 Sakini-xaneyi-mar etdin fələk

@@ -55,21 +55,21 @@ Hicran xəstəsiyəm, yüzün görməyə
 İllər ilən ah-ü-zarım var mənim
 
 — Qız:
-Çox danışma, oğlan, həddin tanı
+Çox danışma, oğlan, həddini tanı
 Bu məkanda bir divanım var mənim
 Gətirdim axundı, alqılan məni
 Şəkərdən də şirin canım var mənim
 
 — Əhməd Paşa:
 Dərdim çoxdur, kimə gedim dərmana
-Bu könlümdə olma sitəmkar mənə
+Bu günümdə olma sitəmkar mənə
 Özü birdir, adı min bir kimsənə
 İrişəsən, intizarım var mənim
 
 — Qız:
 Nə hərzə söylərsən, ey əcəm oğlu
 İllər ilə həbs eylərəm buxovlu
-Kəsdirərəm başın, al qolu bağlı
+Kəsdirərəm başını, əl-qolu bağlı
 Görmürsənmi sərdən kanım var mənim
 
 — Əhməd Paşa:
@@ -113,7 +113,7 @@ Söylə görüm, oğlan, dilbərin kimdir
 İsmim xəbər alsan, Əhməd Paşadır
 İnanmaram sözlərinə, başadır
 
-Şahın qızı qara xallı quşadır
+Şahın qızı qara xalı qoşadır
 Adı bəlli Cəvahirdən xəbər ver
 
 — Qarı:
@@ -142,12 +142,12 @@ Müjdə olsun, yarın gəldi
 
 — Qız:
 Tez ol, nənə, qan eylərəm
-Dideyi-giryan eylərəm
+Didəmi giryan eylərəm
 Can sənə qurban eylərəm
 Yar dediyin cavan kimdir
 
 — Qarı:
-Canan deyir bağa girəm
+Canan deyir bağa girrəm
 Təmam güllərin dərrəm
 
 Yüzüyü nişanə verrəm

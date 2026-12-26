@@ -12,13 +12,13 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Yüz şux dil-aram ola, könlüm səni istər,
-Yüz simin-zər əndam ola, könlüm səni istər,
-Yüz bəzm ü cam ola, könlüm səni istər,
+Yüz sim-zər əndam ola, könlüm səni istər,
+Yüz bəzmi-mey ü cam ola, könlüm səni istər,
 Yüz kürbət xudkam ola, könlüm səni istər,
 Yüz məclis bayram ola, könlüm səni istər
 
 Yüz işvə ilən can alıcı gözləri kafir,
-Yüz naz edici aşiqinə şux və sitəmkar,
+Yüz naz edici aşiqinə şux və sitəmgər,
 Yüz püstə dəhən dişləri dür, ləbləri şəkər,
 Yüz sərvi-səhi qədd xəraman sənəvbər,
 Yüz cilvə xoş-əqdam ola, könlüm səni istər

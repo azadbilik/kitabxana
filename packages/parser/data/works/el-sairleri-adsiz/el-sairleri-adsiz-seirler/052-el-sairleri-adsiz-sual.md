@@ -16,7 +16,7 @@ status: DRAFT
 Bir canım var, sənə fəda qılayım,
 Çoban, bu yoldan maral keçdimi.
 
-Çoban ardınca gəzdirir quzu,
+Çoban ardında gəzdirir quzu,
 Sevdiyim geymişdir al və qırmızı,
 Söylə, çoban, söylə, ağlatma bizi,
 Çoban, bu yoldan maral keçdimi.

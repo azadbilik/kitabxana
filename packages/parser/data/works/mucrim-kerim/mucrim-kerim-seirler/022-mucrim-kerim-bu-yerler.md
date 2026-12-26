@@ -44,7 +44,7 @@ Sərvi-xəraman yeridir bu yerlər
 Qönçə qılıb naz ilə təxtə cülus,
 Zənbəq-sosən eylədi dəstbus,
 Nərgisi məst eylədi avazi-kus,
-Badi-nəsimi-səhəri banəfəs,
+Badi-nəsimi-səhəri banüfus,
 Təxti-zəmiran yeridir bu yerlər
 
 Lalə basıb köksünə dağı əyan,
@@ -73,8 +73,8 @@ Gətirməyin cəngimə hər əbtəri,
 
 Rüstəmi zərbim eylədi tərsnak,
 Getdi cahandan yürəki dərdnak,
-Ağladaram zar qılıb sinə çak,
 Bəs nədi səndən ötrü mövcə bak,
+Ağladaram zar qılıb sinə çak,
 Pələng aslan yeridir bu yerlər
 
 Kimdi mənim cəngimə qılsun həvəs,
@@ -84,8 +84,8 @@ Kəs səsin, it kimi çox hürmə, kəs,
 Gürz ilə qalxan yeridir bu yerlər
 
 Qülzüm cəngə olaram mən nəhəng,
-Rəzm mübahisədə gərək top-tüfəng,
 Çıxsın aradan səfəhabi dərəng,
+Rəzm mübahisədə gərək top-tüfəng,
 Qaldı həzin Qeysər şahi-Fərəng,
 Mücrim Vardan yeridir bu yerlər
 
@@ -102,7 +102,7 @@ Gəlmə bu meydana, əya bixəbər,
 Mərdi-dilirən yeridir bu yerlər
 
 Heyf alubam gərdişi-dövrandan,
-Qəm yeməm hər yetən ədbardan,
+Qəm yemənəm hər yetən ədbardan,
 Mücrim dilxəstə günahkardan,
 Xübs, dəğəl, lənət, inkardan,
 Rəhmət-qüfran yeridir bu yerlər

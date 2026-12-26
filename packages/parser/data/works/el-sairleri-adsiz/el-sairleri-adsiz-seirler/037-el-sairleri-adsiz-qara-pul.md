@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Dolanım başına, ey gözləri məstan, qara pul,
-Nə əziz eylədi səni xaliqi-Sübhan, qara pul.
+Nə əziz etdi səni xaliqi-Sübhan, qara pul.
 
 Hər kimin kisəsinə sən girəsən, şad olacaq,
 Biləcəkdir özünü Xosrov-xaqan, qara pul.
@@ -24,5 +24,5 @@ Hər iki gündə dolardı evə mehman, qara pul.
 Taki qurtuldu şəkərçay, tükəndi yeksər,
 Düşdü yar ilə bizim arayə hicran, qara pul.
 
-Dedim: ey dost-əhbab, bizə heç gəlmirsiz?
+Dedim: ey dost-əhibba, bizə heç gəlmirsiz?
 Dedilər: get hələ sən, kəsb elə, qazan qara pul.

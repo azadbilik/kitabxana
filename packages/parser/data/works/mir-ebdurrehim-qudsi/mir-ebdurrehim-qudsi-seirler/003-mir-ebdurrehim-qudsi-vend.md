@@ -18,13 +18,13 @@ Basəfalıqda behişt ilə bərabərdir Vənənd
 Məscidi bimisl, meydanı, çinarı binəzir,
 Suyunun hər cur'əsi bir abi-kövsərdir Vənənd
 
-Sərvlər çərx yerinə baş çəkibdir bağ ara,
+Sərvlər çərxi-bərinə baş çəkibdir bağ ara,
 Dörd tərəf nəxl ü sənəvbər bid ü ərərdir Vənənd
 
 Xoş havadır, basəfadır, xasə fərvərdin ayı,
 Zülfi-məhbuban kimi daim müənbərdir Vənənd
 
-Gər qələm əhli kitabə yazsa ilqayi-qüra,
+Gər qələm əhli kitabə yazsa əlqabin qüra,
 Şəhərlərdən cümlə məclisdə müsəddərdir Vənənd
 
 Əhli-xibrət gər tapubsa kimya əfsanədir,
@@ -45,7 +45,7 @@ Buqübeysin başına bir tərfə əfsərdir Vənənd
 Hər nəsimi-can fəza gəlsə gəlir bu ölkədən,
 Şeş cəhət xuldi-bərin tək ruhpərvərdir Vənənd
 
-Saf zərdir, söyləsən vəsfin qəzəl söylə yazıb,
+Saf zərdir, söyləsən vəsfin qızıl suyla yazıb,
 Dağ-daşdan səs gələr bundan da bərtərdir Vənənd
 
 Bir qələt sözdür "Gülüstani-İrəm" tərifdə,
@@ -64,10 +64,10 @@ Dər-i gunagun ilə ləbrizdir damani-küh,
 Ləli-mərcan kanı çun dəryayi-əxzərdir Vənənd
 
 Xoş məkandır, lik səd əfsus yox bir əhli-dil,
-Bu səbəbdən ruz u şəb daim məkdurdur Vənənd
+Bu səbəbdən ruz u şəb daim mükəddərdir Vənənd
 
 Dərd çox, həmdərd yox, mənzil savux, bir şuğl yox,
 Qış qatı mu'nis tapılmaz, səslərim kərdir Vənənd
 
-Xürdədanlar Qüdsiyə irad çox tutmasun,
+Xürdədanlar Qüdsiyə iradlar çox tutmasun,
 Çünki əvvəldən ona məskən müqərrərdir Vənənd

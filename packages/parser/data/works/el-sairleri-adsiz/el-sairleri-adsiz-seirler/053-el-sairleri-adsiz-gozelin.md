@@ -14,7 +14,7 @@ status: DRAFT
 Boyu sürahidi, gərdəni mina,
 Nəsrin tək lətifdir buxağı gözəlin,
 Pistanları sanki Kəbə qəndili,
-Qoynunun içi cənnət bağı gözəlin.
+Qoynu içi cənnət bağı gözəlin.
 
 Başına örtübdü al zərli cunə,
 Yaxıbdır əlinə qırmızı xına,

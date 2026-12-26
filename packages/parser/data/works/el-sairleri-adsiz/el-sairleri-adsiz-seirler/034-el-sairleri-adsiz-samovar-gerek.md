@@ -11,12 +11,12 @@ order: 34
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Dəhrdə arifərə,
+Dəhrdə ariflərə,
 Çay samovar gərək,
 Ondan əzəl bir gözəl,
 Narlıca dilbər gərək.
 
-Mehriban xalis kətan,
+Məhrəba xalis kətan,
 Büllur ola stəkan,
 Çayı qoyan qız cavan,
 Zülfü müənbər gərək.

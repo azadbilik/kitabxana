@@ -30,7 +30,7 @@ Həvəsi-kakili-dildari əlimdən qoymam,
 Əldə hər babdə sərrişteyi-sərəncam gərək.
 
 Sevmişəm bir büti-zeybə vəli kafir deyiləm,
-Bilməli, ey zahidi-xudbin, mənə islam gərək.
+Billəm, ey zahidi-xudbin, mənə islam gərək.
 
 Ey əzizim, mənə çün şol qəzəl yazmışdın,
 Mən də yazdım sənə peyğamı ki, peyğam gərək.

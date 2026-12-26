@@ -25,7 +25,7 @@ Yığıldıq biz bir məhləyə hamımız,
 Dedik: yoxdur daha dərd u qəmimiz.
 
 Kəxa dedi: söylə sözündən qanaq,
-Özü kəsdi saqqalıma üç çanaq.
+Özü kəsdi saqqallıya üç çanaq.
 
 Dedilər ki: bu sudacıq yaxşıdı,
 Qabağına qarşı gələn naxşıdı.
@@ -34,7 +34,7 @@ Mən dedim ki: bunun sözü yalandı,
 Evim yıxıb buğdamızı alandı.
 
 Dedi: vallah, evinizi yıxmanam,
-Quran haqqı, söz gərdəndən çıxmanam.
+Quran haqqı, sözünüzdən çıxmanam.
 
 Bir gün idi gəldi qiyamət ilən,
 Ülgüc ilən, çomaq ilən, at ilən.
@@ -55,9 +55,9 @@ Qarmaladı, suyu tökdü başıma,
 Axdı gəldi qabağıma, qaşıma.
 
 Acıqlanıb şagirdini vururdu,
-Hərdəm birdə qulağını burudu.
+Hərdəm birdə qulağını bururdu.
 
-Dedim: dəllək, başım heç isinmədi,
+Dedim: dəllək, başım heç islanmadı,
 Bir əl tərpət, qurtar, başım amandı.
 
 Dedi: oğlan, bu saatda qurtararam,
@@ -67,25 +67,25 @@ Dayan, kəsər ülgüc, başın qorxaram.
 Heç baxmadı bu gözümün yaşına.
 
 Uşaq gördü, mənə qanlar ağlatdı,
-Elə qırxdı, ürək kimi dağlatdı.
+Elə qırxdı, ürəyimi dağlatdı.
 
 Dayananda cəsədimə can gəlir,
 Qucağıma tük qarışıq qan gəlir.
 
-Tökün yığıb o yunuldu bucağa,
+Tüküm yığıb o yönəldi bucağa,
 O gələnçə özüm verdim ocağa.
 
 Gəldi dedi: nə yatırsan, yeri dur,
 Xətin vurum, çevir üzün, bəri dur.
 
 Mən çevrildim, su vurmadı yüzümə,
-Hara vurdum, heç baxmadı sözümə.
+Haray vurdum, heç baxmadı sözümə.
 
 Burdu boynum, çiynim üstə qatdadı,
 Qucağımda ötdü, dizim çatdadı.
 
 Necə olsa xətimidə qayırdı,
-Çiynim ovan pərdə, qolum ayırdı.
+Çiynim ovan yerdə qolum ayırdı.
 
 Baxdım gördüm itiribdir darağın,
 Qonşulardan gedib eylər sorağın.

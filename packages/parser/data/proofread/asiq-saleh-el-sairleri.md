@@ -1,8 +1,6 @@
 @@ 069
 
 # Ver bir xəbər
-Yardan ver bir xəbər,
-Dildardan ver bir xəbər.
 
 Ey könül, dəryayi-eşq ol, tutma dünyadan xəbər,
 Arif oldur bilməyə məcmu əşyadan xəbər,
@@ -12,7 +10,7 @@ Zövq ilə təcrid edən bilməzmi İsadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Yandırır ahım mənim, etmən quruyla yaşa fərq,
+Yandırır ahım mənim, etməz quruyla yaşa fərq,
 Ola bilməz heç bir ahım kimi göylərdə bərq,
 Zahid şəyyad dəndir aşiqə bu rəngi-zərq,
 Düşsə gər girdabi-əşkimdə olur yüz Nuh qərq,
@@ -30,7 +28,7 @@ Dildardan ver bir xəbər.
 
 @@ 070
 
-Pərtəvi-nuri-təcəlladan görən şeyda olur,
+Pərtəvi-nuri-təcəllanı görən şeyda olur,
 Yandırar pərvanə cismin gərdi-xakipa olur,
 Aşiq divanələr tək aləmə rüsva olur,
 Kimə kim məhrəm fəsübhanəllazi isra olur,
@@ -56,9 +54,9 @@ Dildardan ver bir xəbər.
 
 Taki ol gündən həvayi-eşqə peyvəst olmuşam,
 Qorxmazam mən Rüstəm, qəmdə zəbərdəst olmuşam,
-Bir pəri gisuyi-müşkinə pabəst olmuşam,
+Bir pəri gisuyi-müşkininə pabəst olmuşam,
 Badə, cami-xəyali-yardan məst olmuşam,
-Haqq bilir ki bilmərəm imruz-fərdadan xəbər
+Haqq bilir ki bilməzəm imruz-fərdadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
@@ -66,13 +64,13 @@ Dildardan ver bir xəbər.
 
 Dönmənəm eşqin yolundan taki ömrüm vardır,
 Kafirəm inkar qılsam, etdiyim iqrardır,
-Çünki eşqin badəsi aşiqə qəmxardır,
+Çünki eşqin badəsi aşiqlərə qəmxardır,
 Sevdiyim tərsa qızı, bağladığım zünnardır,
 Büt-pərəstəm, söylərəm ancaq kilisadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Aləmi kamil qılar adabi-bəhsilə cidal,
+Aləmi kamil qılar adabi-bəhsilə cədəl,
 Ola müstəsna, əcəb olmaz bu zikri-bibədəl,
 Mən fəqir dərsi-məktəbxanəm çün fil-məsəl,
 Saleha, dünyada qılgil qövlü-Qurana əməl,
@@ -83,9 +81,9 @@ Dildardan ver bir xəbər.
 # Təcnis: Kəlbin olub yaslanmışam dərdə yar
 
 Kəlbin olub yaslanmışam dərdə yar,
-Bir kərə bizi çağırmazsan ayla,
+Bir kəz bizi çağırmazsan ayla,
 Bağa girdik keşt ilə gül dərdə yar,
-Süsən-sünbül gül və reyhan ilə
+Süsən-sünbül gül və reyhan ayla
 
 Mən ha oldum hanı qəbrim qazan gəl,
 Tapar Laçın qınağında qazan gəl,
@@ -106,7 +104,7 @@ Fəna ruyə yetişməyə ayla
 
 Saleh, çeşmin göllərində qu aşa,
 Hamısını çağır məhrum qu aşa,
-Rəng-ruyun təhnə qılur qoyaşa,
+Rəng-ruyun tənə qılur qoyaşa,
 Hilal qaşın bərabərdir ayla
 
 # Müstəzad: Ey dil, gecələr sübhə dəkin yar eşiyində
@@ -128,44 +126,44 @@ Bir ancalın şux kamandar eşiyində — Peykanə yetişdik,
 Saleh, tuta gör əmri-xuda şəri-peyğəmbər — Qufran tələb elə,
 İmana gəlib Əhməd Muxtar eşiyində — Qurana yetişdik
 
-# Ünçəqay
+# Oxqay
 
 Gəl, gəl, ey sevgili yarım,
-Götür üzdən niqab ünçəqay,
+Götür üzdən niqab oxqay,
 Münəvvər olsun aləmlər,
-Görünsün mahtab ünçəqay
+Görünsün mahtab oxqay
 
-Məlundur yədi-beyza,
+Müləvvəndir yədi-beyza,
 Kəsildi səbrim əzizə,
 Biyaz gərdəndə göy mina,
-Sanasan tir şəhab ünçəqay
+Sanasan tir şəhab oxqay
 
 Məni ayırma dinimdən,
 Utandırma cəbinimdən,
 O zülfi-müşk çinimdən,
-Gələr buyi-gülab ünçəqay
+Gələr buyi-gülab oxqay
 
 Deyir Saleh ki namərdəm,
 Zəri-xalis kimi zərdəm,
 Dolanım başına hər dəm,
-Çəkib naz-u-itab ünçəqay
+Çəkib naz-u-itab oxqay
 
 # Dərdimi
 
 Qadir Allah birliyini sevirsən,
-Yetər gələn bir dəvayə dərdimi,
-Dərdi-dilim dəftər ilə zəbt etdim
+Yetirgilən bir dəvayə dərdimi,
+Dərdi-dilim dəftərlərə zəbt etdim
 Axır sallam mücləyə dərdimi
 
 Yarı-yoldaş getdi, qaldım piyada,
-Pirim Şahi-Mərdan, yetiş dadə,
+Pirim Şahi-Mərdan, yetişgil dadə,
 Vərəq-vərəq oldu həddən ziyadə,
 O kimdir ki bir-bir saya dərdimi
 
 Qoç igidlər Haqq səyin itirməz,
 Namərdə yalvarma, işin bitirməz,
 Dəryalara sığmaz, dağlar götürməz,
-Çəkmən qatar ilən maya dərdimi
+Çəkməz qatar ilən maya dərdimi
 
 @@ 074
 
@@ -192,11 +190,11 @@ Cəmalın aylan gündən aridir,
 Sünbülü-bənövşədən tazətər zülfün
 
 Çin elindən gələn əttara bənzər,
-Müşk-ənbər yüklü tacirə bənzər,
+Müşk-ənbər yüklü tüccara bənzər,
 Gənc üstə yatan şəhmara bənzər,
 Gəh dişlər yanağın, gəh öpər zülfün
 
-Onunçün qorxuram sərindən teldən,
+Onunçün qorxuram sərində teldən,
 Bir dəm xali olmaz fitnədən feldən,
 Gəh düşər gərdənə, gəh qucar beldən,
 Vurar eşq əhlini bixəbər zülfün
@@ -209,7 +207,7 @@ Kəbə örtüyüdür müxtəsər zülfün
 # Mürəbbe: Bülbülə gülşəndə rəngü-ruxsarın
 
 Bülbülə gülşəndə rəngü-ruxsarın,
-Göstər gələn münca olmasın həris,
+Göstərgilən münca olmasın həris,
 Səadət bürcünün afitabı sən
 Hüsnün ay və gündən əfzundur təşxis
 
@@ -223,7 +221,7 @@ Pejmürdə cismimə geydirər qəmis
 Nə olur hicrindən qılsam şikayət,
 Bulmadım təriqi-rahi-hidayət,
 Rəqibi kəcrəvə lütf ü ənayət,
-Bizə yetincə cövr elədin təxsis
+Bizə yetgəc cövr elədin təxsis
 
 Gözüm qarasıdır müdəvvər xalın,
 Fələklər zinəti iki hilalın,
@@ -255,7 +253,7 @@ Ay cəmalın gördüm, oldum oxram,
 
 # Tərsi-əlifba
 
-Yə yenə bənd oldu könlüm birin simin bərə,
+Yə yenə bənd oldu könlüm bir büti-siminbərə,
 Lam-əlif la, ləli-nabın bənzər abi-kövsərə,
 Va vəli dəhr içrə oğraşmış anın tək dilbərə,
 Hey Huma xələtin gərəkisə qədi ərərə,
@@ -263,7 +261,7 @@ Nun nə nisbət oxşadam mən anı mahi-ənvərə
 
 Mim münəvvər pərtəvi-mehri-ruxündən afitab,
 Lam lü'lü'lərmidir dəndanı yoxsa dürri-nab,
-Kaf küfri-zülfünü sevdim, gətirdim bunca tab,
+Kaf küfri-zülfünü sevdim, gətirdim munca tab,
 Qaf qüdrətdən yaranmış bir belə aliciənab,
 Fa füzun zib ilə bənzər təzərvi-əxzərə
 
@@ -283,13 +281,13 @@ Ri rəqəm qılmış adım üşşaq ara sərdəftərə
 
 Zal zərrati-günəş hüsnündür və şəms-ü qəmər,
 Dal dövran içrə bir sən tək tapılmaz mötəbər,
-Xi xəttin sünbül, ləbin səbzeyi-növxiz tər,
+Xi xəttin sünbül, ləbindir səbzeyi-növxiz tər,
 Hi həşa mənənd ola sən kimi şah-dadgər,
 Cim Cəm Cəmşid və xaqan, Xosrov-u İskəndərə
 
 Si sənayi-həmdini gər eyləsə əhli-səfa,
 Ti təməttüdən xaçan məhrum olur ruzi-cəza,
-Bi bəlayi-nəfs şəhvə uymağı görmə rəva,
+Bi bəlayi-nəfsi-şumə uymağı görmə rəva,
 Əlif Allahın adın yad et, oturma, Saleha,
 Sidq-ü-ixlasla daim tabe ol peyğəmbərə
 
@@ -297,7 +295,7 @@ Sidq-ü-ixlasla daim tabe ol peyğəmbərə
 
 # Könlüm səni istər
 
-Yüz gər mənə canan ola, könlüm səni istər,
+Yüz kəz mənə canan ola, könlüm səni istər,
 Yüz afəti-dövran ola, könlüm səni istər
 
 Yüz gərdəni şümşad ola, yüz qaməti ərər,
@@ -306,7 +304,7 @@ Yüz sərvi-xuramən ola, könlüm səni istər
 Yüz xalları fülfül, yüzü gül, kakili sünbül,
 Yüz zülfü pərişan ola, könlüm səni istər
 
-Yüz küyü behişt, üzü pəri, xuyi-mələk,
+Yüz küyü behişt, üzü pəri, xuyi-məlaik,
 Yüz huri-qılman ola, könlüm səni istər
 
 Yüz misl Züleyxa, çəmənara gülü-həmra,
@@ -321,7 +319,7 @@ Yüz tutiyi-xəndan ola, könlüm səni istər
 Yüz Çərkəs, Qaytaq, Fərəng, Çin və Maçin,
 Yüz gəbr müsəlman ola, könlüm səni istər
 
-Yüz gülşən-gül, badeyi-mül, saqiyi-qəlfəl,
+Yüz gülşən-gül, badeyi-mül, saqiyi-qülqül,
 Yüz gözləri məstan ola, könlüm səni istər
 
 Yüz bülbüli-giryan və pərişan pur əfğan,
@@ -356,7 +354,7 @@ Könül, hər cayidan ummagil vəfa,
 Aşiqə bir zərrə eyləməz cəfa,
 Məşuqun könlündə ola mürüvvət
 
-Nola, bir kərə ol sən mənim qəmxarım,
+Nola, bir kəz ol sən mənim qəmxarım,
 Çıxıbdır əflaka naləvü zarım,
 Rəqib təənəsindən sevikli yarım,
 Aldı möhnət məni, öldürdü xiffət
@@ -412,10 +410,10 @@ Sərvi-xuramandır,
 Qədi şümşadı
 
 Saleh, hələ gəl,
-Çəkdim imkan,
-Hüsni-mələk,
-Zibi-fələk,
-Bir gümüş bilək,
-Qönçə çiçək,
-Bir tərlan tülək,
+Çəkdim əməyin,
+Hüsni-mələyin,
+Zibi-fələyin,
+Bir gümüş biləyin,
+Qönçə çiçəyin,
+Bir tərlan tüləyin,
 Mənəm səyyadı

@@ -17,9 +17,9 @@ Qorxuram ki qala bu həsrət canda,
 Rəhim ilə qalmışam darlamanda,
 Əs, ey canım, bad-i-murad, əs indi
 
-Əvvəl səni ol Sübhana and verim,
-Padşahi-ins-ü cana and verim,
-Əzəməti-Süleymana and verim,
+Əvvəl səni ol Sübhana and verrəm,
+Padşahi-ins-ü cana and verrəm,
+Əzəməti-Süleymana and verrəm,
 Əs, ey canım, bad-i-murad, əs indi
 
 Tifl ikən vətəndən oldum avarə,
@@ -28,8 +28,8 @@ Sən əsməsən olmaz bu dərdə çarə,
 Əs, ey canım, bad-i-murad, əs indi
 
 Kim gördü yetişmiş şəmə pərvanə,
-Əbəs-əbəs düşübə odlara yana,
-Təzlik ilən məni yetir cananə,
+Əbəs-əbəs düşüb odlara yana,
+Tezlik ilən məni yetir cananə,
 Əs, ey canım, bad-i-murad, əs indi
 
 Sidq ilə xaliqə eylərəm niyaz,

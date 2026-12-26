@@ -11,13 +11,13 @@ order: 4
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-İxtiyar səndir, vəfalı dilbər,
+İxtiyar sənindir, vəfalı dilbər,
 Mən sənin könlünə dəyən deyiləm,
 Nə səbəbdir məndən kənar gəzirsən,
 Sirrini yadlara deyən deyiləm
 
 Tavus kimi sayqal ver gül üzünə,
-Danışanda mail olam sözünə,
+Danışanda mail ollam sözünə,
 İllər ilən gözüm baxsa gözünə,
 Tanrı bilsin səndən dönən deyiləm
 

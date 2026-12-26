@@ -42,7 +42,7 @@ Gələr baci xətadən zəbt idüb İran ü Turani
 Fəlatun rütbə və Bəqrat daniş, Calinus hikmət,
 Xəlaqi yox, əgər var isə, Çaydır mövt dərmanı
 
-Ərəstu kəndi təqsiçün xəyanət görməsə caiz,
+Ərəstu kəndi nəfsiçün xəyanət görməsə caiz,
 Niçün çaydan keçib İskəndər istər abi-heyvani
 
 Verər ruha məsərrət, qəlbə qüvvət, əqlə keyfiyyət,
@@ -57,7 +57,7 @@ Məzaqın təlx isə şirin daniş qaynat səmavarı,
 Bu dəmdə qan yutar vaiz baxub bu çayi-gülfama,
 İçər bil ki qəzəblə tapsa xun mey pərəstani
 
-Zəmiri-ənvərin mir'atı-mehr-i-münəcca deyirlər,
+Zəmiri-ənvərin mir'atı-mehr-i-müncəli deyirlər,
 Ki kəşf eylər dərunu-dildə hər əsrari-pünhani
 
 Halal olsun deyib rahi-tələbdə çəkdiyin zəhmət,
@@ -67,7 +67,7 @@ Səpehr Pudnus içrə aftab istəkan dərsan,
 Tülu' etdikdə əncüm kimi pünhan etdi fincani
 
 Könül dəryasinə şam ü səhər gər axsa çay seyli,
-Edər müstəğriq dəryanı, xəbər et bəhri-Ümmani
+Edər müstəğriq dərya, xəbər et bəhri-Ümmani
 
 Edər bəhri-mühiti ba təlatüm olsa mövc-ənqiz,
 Şükuhi-qülzüm-i pürcoş tufanxiz "Çaydan"ı
@@ -75,7 +75,7 @@ Edər bəhri-mühiti ba təlatüm olsa mövc-ənqiz,
 Həman bir qətrəsilə ibri-ləzzətbar Çaydanın,
 Edər əzb Fəratə münqəlib təlxi-dəryani
 
-Zülal ləvləsi tamavər əlnəhr caridir,
+Zülal ləvləsi ta Mavəraünnəhr caridir,
 Xuda sər çeşmeyi-fəzli-əmim etmiş o bəhrani
 
 Mühiti-ləzzətin hər qətrəsi bir bəhri-raiqdir,
@@ -94,7 +94,7 @@ Qida-yi ruh edərdim, dəstimə keçsəydi bir qətrə,
 Budur xofüm, məni qərq eyləyə bu çayi-tuğyani
 
 Zərurət ol qədərdir kim qəzaya razıyım indi,
-Gətirmərəm əql ü fikrə qeyrəti-əmsal ü əqrani
+Gətirməm əql ü fikrə qeyrəti-əmsal ü əqrani
 
 Nə çarə, belə oldu hökmi-imzayi-qəza naki,
 Gərəkdir qismətə razi olaq, ey Kəşfi Vardani

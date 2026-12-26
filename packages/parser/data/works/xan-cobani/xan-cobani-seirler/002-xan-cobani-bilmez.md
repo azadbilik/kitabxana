@@ -18,7 +18,7 @@ Qabağında min ov gəzə,
 Heç birisin ata bilməz
 
 Haqq dərgahı ayaz imiş,
-Cəmalı gün-yaz imiş,
+Cəmalı gün ya yaz imiş,
 Fələk çox hiylə-baz imiş,
 Heç kəs onu tuta bilməz
 

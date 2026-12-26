@@ -19,9 +19,9 @@ Məhəmməd əl-Mustafaya bağışla
 Təqi və Nəqi və Mehdidir qaib,
 Çahardə məsumu Haqq özü sayıb,
 Məhşər günü olar, olurlar naib,
-Yetmiş iki şəhidə bağışla
+Yetmiş iki şühədaya bağışla
 
 Davudam, sığınnam Şahi-mərdanə,
-Hər çağıranda yetmiş pərdən səslənə,
+Hər çağıranda yetmiş yerdən səslənə,
 Namaz üstə xitab etdi İhsanə,
 Əli edən o sövdaya bağışla

@@ -28,7 +28,7 @@ Dedim sübhin dəmidir bu, ya çak giribandır?
 Nigin hər qədər pürqiymət dedi olsa gümüşlər
 
 Məni ağuşünə çək, pir sərmaxurd hicranam,
-Hər ol yer gərm ü sərd olsa olsalar orda qışlər
+Hər ol yer gərm ü sərd olsa uluslar anda qışlər
 
 Şikayət etmə Qüdsi xubrular cövr ü zülmündən,
-Fəqət hər çənd ola altun gənə axır çəkişlər
+Fütat hər çənd ola altun gənə axır çəkişlər

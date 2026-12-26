@@ -17,7 +17,7 @@ Neçədir bu gözəl Quran surəsi,
 Əgər arifsən, söylə, sən aşiq.
 
 Nədən oldu Məhəmməd, Fatimat,
-Nədən zahir oldu zəmzəmədə mat,
+Nədən zahir oldu zəmzəmdə mat,
 Neçədir Quran içində ayat,
 Əgər arifsən, söylə, sən aşiq.
 
@@ -32,6 +32,6 @@ Altı min altı yüz altmışdır ayat,
 Dilimdə əzbərdir, gözəl əfəndim.
 
 Məhəmməd şəfaətindən cənnət, Fatimat,
-Zəbih hörmətiçün oldu zəmzəmədə mat,
+Zəbih hörmətiçün oldu zəmzəmdə mat,
 Doxsan min, doxsan yüz Quranda kəlimat,
 Dilimdə əzbərdir, gözəl əfəndim.

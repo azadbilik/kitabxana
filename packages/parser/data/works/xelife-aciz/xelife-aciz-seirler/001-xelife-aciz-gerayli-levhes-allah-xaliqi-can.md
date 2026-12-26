@@ -16,14 +16,14 @@ Nə gözəl insan yaradıb,
 Hamunı surəti-məhz,
 Bu gözəli can yaradıb.
 
-Qurban olum o tamaşa,
+Qurban olum o nəqqaşə,
 Surətin ki getdi başa,
 Bu cani ol kaman qaşa,
 Əzəldən qurban yaradıb.
 
 Zahidsən, saxla imanı,
 Cənnət özünə ərzani,
-Mənə elə bu cananı,
+Mənə Allah bu cananı,
 Huri və qılman yaradıb.
 
 Bu gözlə elə nəzər,

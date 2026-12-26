@@ -3,7 +3,7 @@
 # Görəndə
 
 Könlüm tutulur hali-müsəlmanı görəndə
-Bu növ övzai-pərişanı görəndə
+Bu növlə övzai-pərişan görəndə
 Bu millət arasında kı noqsanı görəndə
 Bu kin, qərəz, qeybət, bühtanı görəndə
 
@@ -14,13 +14,13 @@ Heç kimsədə yox zərrə qədər sidqü diyanət
 
 Asari-kərəm yox neçə əfradi-bəşərdə
 Dövlətlilərin himməti yox müddi-nəzərdə
-Füqra əhlini görcək yan ötər rahigüzərdə
+Fəqr əhlini görcək yan ötər rahigüzərdə
 Açmaz gözünü yoxsulu nalanı görəndə
 
 Yox bizlər üçün mə'rifət, elm, sənayi
 Mətruk olubən elmdən olduq necə zayi
 Bədnamlığımız aləm ara oldumu şayi
-Xəcalət çəkirəm millət tərsanı görəndə
+Xəclət çəkirəm millət tərsanı görəndə
 
 Asari-qədimi hələ biz qoymadıq əldən
 Ta həşrə kimi çəkmirik əl ləğv əməldən
@@ -28,7 +28,7 @@ Ta həşrə kimi çəkmirik əl ləğv əməldən
 @@ 032
 
 Olmuş bizə qismət bu yəqin ruzi-əzəldən
-İbrət bizə yox halı-dünyanı görəndə
+İbrət bizə yox haləti-dünyanı görəndə
 
 İcad qılıb xarici millət qramafon
 Hazırdır danışmaqdan ötrü hər yerə telefon
@@ -40,7 +40,7 @@ Keçmiş bunların qeyrət-himmətli çırağı
 Baxdıqca qəzetlərdə çəkir sinəmə dağı
 İranda bu nahaq tökülən qanı görəndə
 
-Bir fikir qılın sizdə, ey millət-i-islam
+Bir fikir qılın sizdə, əya millət-i-islam
 Millətlər arasında biz olduq necə bədnam
 Biganələr etməz bizə bir zərrəcə ikram
 Bizdən hamı millət çəkilir yanı görəndə
@@ -69,8 +69,8 @@ Sövdagər alır mayəsinə gər ola nazir
 
 Hər yerdə ki bərpa olunur məclisi-işrət
 Başdan ayağa xərc, hədər, çoxlucə bidət
-İzhari-təəffür eylər əhli-bəsirət
-Pərdaqa ilə xəncəri-bürranı görəndə
+İzhari-tənəffür eylər əhli-bəsirət
+Berdanqa ilə xəncəri-bürranı görəndə
 
 Üç-dördü görürsən gəlinin kəsdi qabağın
 Ver xələtimi, zərrəcə tərpətmə ayağın
@@ -79,7 +79,7 @@ Hər iş düzəlir cifeyi-dünyanı görəndə
 
 Toy içrə çörək hazır edər bir neçə övrət
 Başlarlar onlar etməyə bir növ hökumət
-Hər kim gələ məclisə, verə onlara xələt
+Hər kim gələ məclisdə, verə onlara xələt
 Oxlayda dolanmış quru yuxanı görəndə
 
 Toy sahibini el yığılur etməyə müztər

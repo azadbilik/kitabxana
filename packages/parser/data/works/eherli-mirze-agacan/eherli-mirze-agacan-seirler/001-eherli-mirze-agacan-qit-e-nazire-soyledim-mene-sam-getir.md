@@ -18,6 +18,7 @@ Sərt itə ad qoyubdular Sərtib,
 Şirə bənzərmi tülkünün tüləki
 
 Heyf ağaya kim dığaya gedib,
-Heyf huriyə kim kömür xərki
+Heyf huraya kim kömür xərki
 
+. . . . . . . . . . . . . . . .
 Nəsirabad və Barzil və Bürəki

@@ -29,7 +29,7 @@ Sadığı şair edib rast qılıb meydanı
 Sadına mücəmə kəsr ilə nun zəm olunə,
 Bir xəbər alasız onda nədir dərmanı
 
-Birdə Mahmud dinur Şəkili lüdəçi çıxmışdır,
+Birdə Mahmud dinur Şəkilidə çıxmışdır,
 Bircə əksükdür onun arpa ilə samanı
 
 İki qırxın yerinə başına bir cim qoysaq,
@@ -45,10 +45,10 @@ Birdə Ağdaşda bir qəryədə var Molla Rəsul,
 Laf edib o da çalurmuş dedilər zurnanı
 
 Ayağın başına qoysaq oradan xəzf etsək,
-Kim dökür, kim düşünə gərdirə bu heyvanı
+Kim dökür, kim düşünə gəzdirə bu heyvanı
 
 Birdə Xaçmazlı Məhəmmədbək Ağa var Koxa,
-Yola gəlsin yanıma bir görüm o mollanı
+Yolla gəlsin yanıma bir görüm o mollanı
 
 Basıbın bağlayırmış o da beş bağlamadan,
 Danışurmuş dedilər laf-güzaf hədyanı
@@ -75,7 +75,7 @@ Birdə var Molla Əli Şəmsvadə vəznşünas,
 Mən eşitdim ki o da şeir deyir pünhani
 
 Xeyl babət danişvər şeşrək üçün verdim ona,
-Körpü kəndini Qəxay alpavtahi qazyani
+Körpü kəndini Qəxay Alpavutı qazyani
 
 Birdə bir Molla Həmid Qoşaqovaqda törüyüb,
 Mə'rifətdən dəm urub qurdalayır çox ani
@@ -87,4 +87,4 @@ Mən bunları necə gör aləmə rüsva edərəm,
 Necə ki taifeyi-şiə ....... bi
 
 Daxi qoydu yerə şairliği bu Abdulla,
-Birdə minbəd danışmaz söz uzanı
+Birdə minbəd danışmaz süxən uzanı

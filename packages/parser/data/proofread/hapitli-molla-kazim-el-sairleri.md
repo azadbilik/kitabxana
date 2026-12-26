@@ -3,7 +3,7 @@
 # Əlifba
 
 Əlif Allah ilə yad etdim mən Allahu əkbəri,
-Bəqayi-lə-yəzəldir fani olmaqdan bəri,
+Bə bəqayi-ləm-yəzəldir fani olmaqdan bəri,
 Tə təalaAllahdır hər dəm bu könlüm əzbəri,
 Sə sənayi-həqdir bəhri-dəhanım gövhəri,
 Cim cəmalın nəşəsi xurşidi-mahi-ənvəri

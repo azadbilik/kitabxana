@@ -20,7 +20,7 @@ Sanasan bahardı, yazdı, bəxtəvər.
 Ənbər yoxmuş qurım-qurım mollara,
 Sinəsindən oxşatmışam qollara,
 Səhər-səhər çimər soyuq sulara,
-Elə bil orda gədi qazdı, bəxtəvər.
+Elə bil ördəkdi, qazdı, bəxtəvər.
 
 Kəklik kimi dal qayadan uçarlar,
 Cənnət narı kimi pistan açarlar,

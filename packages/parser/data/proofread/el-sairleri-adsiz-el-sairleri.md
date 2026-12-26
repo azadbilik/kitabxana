@@ -32,7 +32,7 @@ Sanasan bahardı, yazdı, bəxtəvər.
 Ənbər yoxmuş qurım-qurım mollara,
 Sinəsindən oxşatmışam qollara,
 Səhər-səhər çimər soyuq sulara,
-Elə bil orda gədi qazdı, bəxtəvər.
+Elə bil ördəkdi, qazdı, bəxtəvər.
 
 Kəklik kimi dal qayadan uçarlar,
 Cənnət narı kimi pistan açarlar,
@@ -46,7 +46,7 @@ Haqq işini bitirməsin,
 Göydən min bir bəla ensə,
 Birin səndən ötürməsin.
 
-Birdən olasan naçaq,
+Birdən olasan sən naçaq,
 Gözlərinə batsın piçaq,
 Elin olsun səndən qaçaq,
 Əkdiyin bar gətirməsin.
@@ -57,14 +57,14 @@ Bərk nəzlə ensin başına,
 Sonra tökülsün dişinə,
 Gələn tüpürsün nəşinə,
 Molla görsə götürməsin,
-Məhlə-kənddə it hürməsin.
+Məhlənizdə it hürməsin.
 
 # Pis arvad
 
 Pis arvadın qaydasıdır, igidlər,
 İlkindidən salar yer yatağını,
-Dindirəndə qancıq kimi çımxırar,
-Tərpəndə tapdar öz uşağını.
+Dindirəndə qancıq kimi çəmkirər,
+Tərpənəndə tapdar öz uşağını.
 
 Gecə səhərəcən dil ağıza salmaz,
 Qonşuya on verib borcunu almaz,
@@ -84,7 +84,7 @@ Lütf ilə əta qıl, tutdum günahı,
 Kəmtər qulamınam, zəlalətim var.
 
 Məzur tut sözüm, ey şux dildar,
-Əcixlanıb mənə çox vermə azar,
+Acıxlanıb mənə çox vermə azar,
 Bu sirrə agah olmamış əğyar,
 Əfv et təqsirim, bəşaşətim var.
 
@@ -107,7 +107,7 @@ Məni çəkirlər divanə,
 Ərzimi eylərəm xana,
 Şeyda bülbül gəlir dilə,
 Bu can qurban şirin cana,
-Naşı bağban dəyməz gülə,
+Naşı bağban dəymə gülə,
 Başın bir sultanı vardır,
 Bu bağın bağbanı vardır,
 Əlində gör narınc soyar,
@@ -115,7 +115,7 @@ Bu bağın bağbanı vardır,
 
 Əlində gör narınc soyar,
 Qəmər üzlü çıxdı dağa,
-Qabığın boş qaba qoyar,
+Qabığın boşqaba qoyar,
 Lalə döşün verdi dağa,
 Səni görən bəyim doyar,
 Naşı bağban girmə bağa,
@@ -132,12 +132,12 @@ Bu bağın bağbanı vardır,
 
 # Samovar gərək
 
-Dəhrdə arifərə,
+Dəhrdə ariflərə,
 Çay samovar gərək,
 Ondan əzəl bir gözəl,
 Narlıca dilbər gərək.
 
-Mehriban xalis kətan,
+Məhrəba xalis kətan,
 Büllur ola stəkan,
 Çayı qoyan qız cavan,
 Zülfü müənbər gərək.
@@ -179,15 +179,15 @@ Bu ordui-müəllada müinin olmadı bir kəs,
 Yaratmışdır mənim tək kim səni bikəs Xuda, tülkü.
 
 Qara boz ala atlar düşmüş ardınca aman verməz,
-Əzəldən çox gəlibdir mən kimi bəxti qara tülkü.
+Əzəldən çox gəlibdir mən kimi bəxtin qara tülkü.
 
 Düşər əlbəttə girdabi-bəlayə qərq olur bişək,
 Gər olmazsa bu kəştidə hünərvər naxuda, tülkü.
 
-Tökülüb atlar ardınca, qaçaqdır çün aman verməz,
-Yeddinci göylərə çatdı səndən bir səda, tülkü.
+Töküldü atlar ardınca, qaçaqdır çün aman verməz,
+Yeddinci göylərə ta yetdi səndən bir səda, tülkü.
 
-O surax əmin içrə oturaydın sən, ey möhtal,
+O surax əmin içrə otursaydın sən, ey möhtal,
 Təəddi eyləməzdi canına sui-qəza, tülkü.
 
 @@ 191
@@ -224,8 +224,8 @@ Gəl belə yalvaraq biz anamıza,
 Bəlkə dərdimizi qana, qardaşım.
 
 Anam istər eşqimizi savuda,
-Biz baxmarıq hərgiz belə ovuda,
-Fələk salıb bizi yanar bir ota,
+Biz baxmarıq hərgiz belə öyüdə,
+Fələk salıb bizi yanar bir oda,
 Gərək qalaq yana-yana, qardaşım.
 
 Biz düşmüşük bir bəlalı davaya,
@@ -236,7 +236,7 @@ Sən Məcnun ol, mən divanə, qardaşım.
 # Qara pul
 
 Dolanım başına, ey gözləri məstan, qara pul,
-Nə əziz eylədi səni xaliqi-Sübhan, qara pul.
+Nə əziz etdi səni xaliqi-Sübhan, qara pul.
 
 Hər kimin kisəsinə sən girəsən, şad olacaq,
 Biləcəkdir özünü Xosrov-xaqan, qara pul.
@@ -249,7 +249,7 @@ Hər iki gündə dolardı evə mehman, qara pul.
 Taki qurtuldu şəkərçay, tükəndi yeksər,
 Düşdü yar ilə bizim arayə hicran, qara pul.
 
-Dedim: ey dost-əhbab, bizə heç gəlmirsiz?
+Dedim: ey dost-əhibba, bizə heç gəlmirsiz?
 Dedilər: get hələ sən, kəsb elə, qazan qara pul.
 
 # Ustalar
@@ -317,9 +317,9 @@ Yüz çevirib o dərgaha,
 Ərzini eyləyib padşaha,
 Yüz min hacət qılan Məcnun.
 
-Nofəl padşah ləşkərin göndərdi,
+Nofəl padşah ləşkərin gətirdi,
 Özün ol Qeysə yetirdi,
-Zeydin xəbərin göndərdi,
+Zeydin xəbərin gətirdi,
 Hanı qədər bilən Məcnun.
 
 Oxudum surəyi-kəlam,
@@ -330,9 +330,9 @@ Tək və tənha qalan Məcnun.
 # İnək
 
 Hacı İbrahim verdi bizə bir inək,
-Hərəmizin əlində bir də dəynək.
+Hərəmizin əlində bir dəyənək.
 
-Ha döyək, dura bilməz yerindən,
+Ha döyürük, dura bilməz yerindən,
 Baş açmırıq bu inəyin sirrindən.
 
 Bizim hacı gecə-gündüz otardı,
@@ -344,11 +344,11 @@ Bu inəyin mən vayına oturum.
 Bu inəkdə biz iqtidar görmədik,
 Beş-altı gün bunu çölə sürmədik.
 
-Gətirib bunu saldıq qazmaya,
+Gətiribən bunu saldıq qazmaya,
 Taki çölə çıxıb yolun azmaya.
 
-Neçə müddət bunu biz yaxşı baxdıq,
-Ondan sonra çıxardıb buraxdıq.
+Neçə müddət buna biz yaxşı baxdıq,
+Ondan sonra çıxardıbən buraxdıq.
 
 Heç deməyin ala qarğa görürmüş,
 Bu heyvanın qəsdincə durarmış.
@@ -363,7 +363,7 @@ Qaça-qaça özün soxdu pəyəyə,
 Ot-ələfi orda doyunca yeyə.
 
 O gecəni inək qaldı orada,
-Məşğul oldu səhərədək fəryada.
+Məşğul oldu sübhə dəkin fəryada.
 
 Səhər vaxtı tapşırdıq naxırçıya,
 Yıxılmıya, nə uçmıya, azmıya.
@@ -372,7 +372,7 @@ Naxırla sürüb apardı çölə,
 İnək soxub özün kosa və kola.
 
 Varıb özün bir kollığa atıbdır,
-Boşalıb ardı çox bərk yatıbdır.
+Boşalıbən ardı çox bərk yatıbdır.
 
 @@ 194
 
@@ -382,8 +382,8 @@ Gözlərindən töküb al qanlı yaşı.
 Müxtəsər axırda tapıb inəyi,
 Sanballıyıb silkələyib dəynəyi.
 
-Vurduqca bu yerindən durmuyub,
-Bunda durub daha artıq vurmuyub.
+O vurduqca bu yerindən durmuyub,
+Bu da durub daha artıq vurmuyub.
 
 Əlacı kəsilib, burulub kəndə,
 Koməmizdə oturmuşdum mən kəndə.
@@ -418,7 +418,7 @@ Nə çölə çıxmaz, nə mala sürülməz.
 Baxdı gördü ölüm yağır qaşından,
 Onun üçün tez eylədi başından.
 
-Bu inəyi verməkdən qalaydı,
+Bu inəyi verməyindən qalaydı,
 Babam gedib ayrı inək alaydı.
 
 Sağsağanlar çıxartdılar qanını,
@@ -434,9 +434,9 @@ Nalım kimi ah u zarı tapmadım,
 Gəzdim bu dünyanı sərbəsər təmam,
 Sinəm kimi dağdarı tapmadım.
 
-Sənətdir mənim qanlar ağlamaq,
+Sənətimdir mənim qanlar ağlamaq,
 Qövm u qardaşa qara bağlamaq,
-Dərd u qəm çərisin sinədə saxlamaq,
+Dərd u qəm çərisin sanda saxlamaq,
 Mənim kimi qəm sərdarı tapmadım.
 
 Ağlaya-ağlaya yıxdım evimi,
@@ -455,7 +455,7 @@ Yarpağı solmamış gül istər könül.
 
 İnci mərcan düzüb dişə dodağa,
 Canım qurban, başım ona sadağa,
-Yusif-Kənanə verim qədağa,
+Yusif-Kənanə verərəm qədağa,
 Üçcə gün yanağında xal istər könül.
 
 Eşqim kitabını almaz nəzərə,
@@ -478,7 +478,7 @@ Yığıldıq biz bir məhləyə hamımız,
 Dedik: yoxdur daha dərd u qəmimiz.
 
 Kəxa dedi: söylə sözündən qanaq,
-Özü kəsdi saqqalıma üç çanaq.
+Özü kəsdi saqqallıya üç çanaq.
 
 Dedilər ki: bu sudacıq yaxşıdı,
 Qabağına qarşı gələn naxşıdı.
@@ -487,7 +487,7 @@ Mən dedim ki: bunun sözü yalandı,
 Evim yıxıb buğdamızı alandı.
 
 Dedi: vallah, evinizi yıxmanam,
-Quran haqqı, söz gərdəndən çıxmanam.
+Quran haqqı, sözünüzdən çıxmanam.
 
 Bir gün idi gəldi qiyamət ilən,
 Ülgüc ilən, çomaq ilən, at ilən.
@@ -508,9 +508,9 @@ Qarmaladı, suyu tökdü başıma,
 Axdı gəldi qabağıma, qaşıma.
 
 Acıqlanıb şagirdini vururdu,
-Hərdəm birdə qulağını burudu.
+Hərdəm birdə qulağını bururdu.
 
-Dedim: dəllək, başım heç isinmədi,
+Dedim: dəllək, başım heç islanmadı,
 Bir əl tərpət, qurtar, başım amandı.
 
 @@ 196
@@ -522,25 +522,25 @@ Dayan, kəsər ülgüc, başın qorxaram.
 Heç baxmadı bu gözümün yaşına.
 
 Uşaq gördü, mənə qanlar ağlatdı,
-Elə qırxdı, ürək kimi dağlatdı.
+Elə qırxdı, ürəyimi dağlatdı.
 
 Dayananda cəsədimə can gəlir,
 Qucağıma tük qarışıq qan gəlir.
 
-Tökün yığıb o yunuldu bucağa,
+Tüküm yığıb o yönəldi bucağa,
 O gələnçə özüm verdim ocağa.
 
 Gəldi dedi: nə yatırsan, yeri dur,
 Xətin vurum, çevir üzün, bəri dur.
 
 Mən çevrildim, su vurmadı yüzümə,
-Hara vurdum, heç baxmadı sözümə.
+Haray vurdum, heç baxmadı sözümə.
 
 Burdu boynum, çiynim üstə qatdadı,
 Qucağımda ötdü, dizim çatdadı.
 
 Necə olsa xətimidə qayırdı,
-Çiynim ovan pərdə, qolum ayırdı.
+Çiynim ovan yerdə qolum ayırdı.
 
 Baxdım gördüm itiribdir darağın,
 Qonşulardan gedib eylər sorağın.
@@ -563,7 +563,7 @@ Ustakarda kamal, ədəb hal olsun.
 # Qazı
 
 Əla, ey münisi-dirinə, qazı,
-Yetibdir sən, kər, sittinə, qazı.
+Yetibdir sinniniz sittinə, qazı.
 
 Keçirdik iki cümə günlərini,
 Tutubsan bizim ilən kinə, qazı.
@@ -575,7 +575,7 @@ Sanırsız, çinə yoxdur çün bu yerdə,
 Gəzər quş qanda olsa çinə, qazı.
 
 Məgər heç çıxmıyorsuz bistər üstə,
-Girib sizin hücrənin gəncinə, qazı.
+Girib siz hücrənin küncünə, qazı.
 
 Sizin üçün qazılıqdan qalmayıb nəf',
 Tikibsiz göz məgər kəbinə, qazı.
@@ -597,7 +597,7 @@ Ağdamlılar Qəriqdən çox yaman oldu.
 
 Hacı Mələk, Hacı Cəmşid, Hacı Ağa,
 Hacı Mehdi, Hacı Həsən, Seyid Ağa,
-Bu ildə bunlar düşdü qabağa,
+Bu ildən də bunlar düşdü qabağa,
 Hər birisi bağatda bir pəhləvan oldu.
 
 Seydi oğlu Əkbər xəyyat, of Aslan,
@@ -607,10 +607,10 @@ Hər sabah minibən yollanan oldu.
 
 Kiçil Muxtar, nəvəyi-kor Sadiq,
 Din yox, sənə nə düşübdü, qodiq,
-Otur dükanında içirkən ab-doğ,
+Otur dükanında içgilən ab-doğ,
 Baramadan sənə nə hasil oldu.
 
-Hacı Seyid Mirişi, o aliciənab,
+Hacı Seyid Miriş, o aliciənab,
 İbadətdən olub gözləri xərab,
 Məscid barəsində verməmiş hesab,
 O da durub toxum paylayan oldu.
@@ -649,19 +649,19 @@ Yalqız mən deyiləm bu işə vadar,
 
 # Uzun dərya
 
-Bəh-bəh, kənə bu çay nədəndir? Bu yəqindir ki, bunun əslini Allah yaradıb xəlqə, vəli Kızlı imiş tapdı bu dürri-ədəni, xarici məzhəb.
+Bəh-bəh, kənə bu çay nədəndir? Bu yəqindir ki, bunun əslini Allah yaradıb xəlqə, vəli gizli imiş tapdı bu dürri-ədəni, xarici məzhəb.
 Edib afaqə huveyda, salıb aləmlərə ğovğa qılıb hər işrəti icad eyləyib, Çayi-Xətanı adını qoydu Xətayi, belə pərmikər xətadır bu xətayı.
 Bunu istər hamı cism və hamı can və hamı ləblər, hamı ğəbğəb.
-Necə tərif eyliyim çayi-Xətanı? Bu namən cism deyim, canmı deyim, təamına şəkərmi deyim, ətrinə ənbərmi deyim, nemət-sübuh deyim, cismlərə ruh deyim, rənginə bax, ətrinə bax, ləzzətinə, vəcdinə, vəhdətinə, söhbətinə, ülfətinə bircə dürüst mültəfit ol, göründü mətləb.
+Necə tərif eyliyim çayi-Xətanı? Buna mən cism deyim, canmı deyim, təamına şəkərmi deyim, ətrinə ənbərmi deyim, nemət-sübuh deyim, cismlərə ruh deyim, rənginə bax, ətrinə bax, ləzzətinə, vəcdinə, vəhdətinə, söhbətinə, ülfətinə bircə dürüst mültəfit ol, göründü mətləb.
 Gənə heyfim gəlir, bu çayı içir bir para nadan, ulağ anlamayıb dəhrdə heç şor nədir, şorba nədir fərq qoyar.
 Çayla ayrana soruşsan deyər: artıxdı o ayran. O heyvan, o nadan kənə nəxəncikçi olur çay içənin çayına.
 Bu zülmdü, bu çay içənə eylər o qanmaz, otanmaz, biheyaya nəzər et, gör nə pis adamdı həqiqətdə mülqəb.
 Qulaq as, ərz eyliyim, gör bu samovarda necə hüsn və həm ləzzət, həm işrətvar: əvvəl səsdi ki, ona su tökəsən, od salasan, ta oxuya cümlə məqamatı təmam eyləyə, həm bülbül ola lal.
 Yuyub podnosu pak eyliyibən, stəkanın nəlbəkisin həm siləsən, həm düzəsən, yolduza bənzər, zehi xoştər!
-Qaşığı dəst ilə yeksər, aralıqda ola qənddən şəkər, doldurasan stəkana çay, tökəsən ki içəsən, gah baxasan tərəfə, müsahibə, o dəm əylişəsən, nəşəli söhbət eyləyəsən, eşq ilə, məhəbbətlə, müvəddətlə verə əqlə səfa, ruha ziya, ola müəddəb.
+Qaşığı dəst ilə yeksər, aralıqda ola qənddan şəkər, doldurasan stəkana çay, tökəsən ki içəsən, gah baxasan tərəfə, müsahiblə, o dəm əylişəsən, nəşəli söhbət eyləyəsən, eşq ilə, məhəbbətlə, müvəddətlə verə əqlə səfa, ruha ziya, ola müəddəb.
 Vəli naçaram, özüm pul yox, alam bircə samovar, ürəyim çox əcəb istər, ola evimizə zivər.
-İndi Qara Aftafada qaynadıram su, edir çayımı bəd.
-Bu qərarla budu baisi, nə qədər çox da qazansam, alur çay əlimdən, əlimi uzdi eylərəm, çəkirəm ah dilimdən, kənə borclu düşübən eyləmişəm məskəni çöllər, tələbkar gəlir eylər könlüm, vətən istər, iki aləmdə kənə dərdinə bu ğəm didənin ümidi o Mövlayi-cahana, verə bir kərinə rövnəq, kənara çıxa zövrəq, edə işrətə mülhəq.
+İndi Qara Aftafada qaynadıram su, edir çayımı bədbu.
+Bu qərarla budu bais, nə qədər çox da qazansam, alur çay əlimdən, əlimi üzdü elimdən, çəkirəm ah dilimdən, kənə borclu düşübən eyləmişəm məskəni çöllər, tələbkar gileyi eylər könlüm, vətən istər, iki aləmdə kənə dərdinə bu ğəm didənin ümidi o Mövlayi-cahana, verə bir karına rövnəq, kənara çıxa zövrəq, edə işrətə mülhəq.
 Əsədullah, Yədullah, Əlini çağırır dadına yet hər səhər və şəb.
 
 @@ 199
@@ -670,18 +670,18 @@ Bu qərarla budu baisi, nə qədər çox da qazansam, alur çay əlimdən, əlim
 
 Növrəstə Cavadım,
 Güldəstə Cavadım,
-Heyf olsun ki getdin sən,
+Heyf ola ki getdin sən,
 Ey xəstə Cavadım.
 
 Qaldı bədövün cərgə düzülmüş, başı bağlı,
-Üstü bəzənən xələtin əsbabı yaraqlı,
+Üstü bəzənən xələtin əsbablı yaraqlı,
 Hərdəm yolunu gözlər atın oxlu sadaqlı,
 Peykanlı Cavadım,
 Saf qanlı Cavadım,
 Çıxdın necə tez sandan,
 Ey sanlı Cavadım.
 
-Divanxanana baxıb qulların ağlar,
+Divanxanana baxıbanı qulların ağlar,
 Qapıda əli bağlı durub ellərin ağlar,
 Bülbülün oxur bağda, qızıl güllərin ağlar,
 Hörmətli Cavadım,
@@ -694,7 +694,7 @@ Kaşanəsi viranə, boş otağına qurban,
 Getdin, ay oğul, necə dözüm dağına qurban,
 Həmmətli Cavadım,
 Qeyrətli Cavadım,
-Qayıt geriyə, qapılanım,
+Qayıt geriyə, qaplanım,
 Sövlətli Cavadım.
 
 Yayınma gözümdən, dinim-imanım, oğul, vay,
@@ -718,7 +718,7 @@ Qara iqballı Cavadım.
 # Mirzə Adıgözəl bəyə
 
 Yoxdu hər çənd cənabında diyanət, Mirzə,
-Əzəli nemətinə etmə xiyanət, Mirzə.
+Öz vəli-nemətinə etmə xiyanət, Mirzə.
 
 Ayda bir yerdə dolanmağına insaf elə,
 Heç kəsə sən bu qədər satma mətanət, Mirzə.
@@ -732,7 +732,7 @@ Olmasaydı mənə mane bu nəqahət, Mirzə.
 Xülafa bəhsin edir Hind ilə Rum və İran,
 Salma bu şüşəyə sən bəhsi-xilafət, Mirzə.
 
-Sidq lafın nə rəvadır sənə vermək, zalim,
+Sidq lafın nə rəvadır sənə vurmaq, zalim,
 Sən tək adəmdə görən varmı sədaqət, Mirzə.
 
 Xeyir ilə şərdə bu şərt ilə tutman adını,
@@ -741,7 +741,7 @@ Qoyasan gər oturam evdə fərağət, Mirzə.
 Hansı xanda oturursan, baş urursan xanə,
 Duymusan Al-Xəlilidə səfahət, Mirzə.
 
-Oxuyan dəmdə desə biri fədəmdə deyir,
+Oxuyan dəmdə desə biri fədəmdəmə deyir,
 Biri damdan dama bilməz ki qəbahət, Mirzə.
 
 Tapacaq həcc səvabını yəqin şol kəslər,
@@ -783,7 +783,7 @@ Neçədir bu gözəl Quran surəsi,
 Əgər arifsən, söylə, sən aşiq.
 
 Nədən oldu Məhəmməd, Fatimat,
-Nədən zahir oldu zəmzəmədə mat,
+Nədən zahir oldu zəmzəmdə mat,
 Neçədir Quran içində ayat,
 Əgər arifsən, söylə, sən aşiq.
 
@@ -800,7 +800,7 @@ Dilimdə əzbərdir, gözəl əfəndim.
 @@ 202
 
 Məhəmməd şəfaətindən cənnət, Fatimat,
-Zəbih hörmətiçün oldu zəmzəmədə mat,
+Zəbih hörmətiçün oldu zəmzəmdə mat,
 Doxsan min, doxsan yüz Quranda kəlimat,
 Dilimdə əzbərdir, gözəl əfəndim.
 
@@ -811,7 +811,7 @@ Dilimdə əzbərdir, gözəl əfəndim.
 Bir canım var, sənə fəda qılayım,
 Çoban, bu yoldan maral keçdimi.
 
-Çoban ardınca gəzdirir quzu,
+Çoban ardında gəzdirir quzu,
 Sevdiyim geymişdir al və qırmızı,
 Söylə, çoban, söylə, ağlatma bizi,
 Çoban, bu yoldan maral keçdimi.
@@ -821,7 +821,7 @@ Söylə, çoban, söylə, ağlatma bizi,
 Boyu sürahidi, gərdəni mina,
 Nəsrin tək lətifdir buxağı gözəlin,
 Pistanları sanki Kəbə qəndili,
-Qoynunun içi cənnət bağı gözəlin.
+Qoynu içi cənnət bağı gözəlin.
 
 Başına örtübdü al zərli cunə,
 Yaxıbdır əlinə qırmızı xına,
@@ -841,9 +841,9 @@ Dodağın qarpız qabığı,
 Burnun xiyardan artıxdı.
 
 Şanə kimi barmaqların,
-Köntöy-köntöy ayaxların,
 Kərki kimi dırnaxların,
-Xırmanda vələdən artıxdı.
+Köntöy-köntöy ayaxların,
+Xırmanda vəldən artıxdı.
 
 @@ 203
 
@@ -856,7 +856,7 @@ Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.
 
 Atımı bağladım Qarsın daşına,
-Kəllə atılanda da kəsin döşünə,
+Güllə atılanda dəysin döşünə,
 Nişanlım köyçəkdir, getdim qoşuna,
 Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.

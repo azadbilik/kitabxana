@@ -13,8 +13,8 @@ status: DRAFT
 ---
 Pis arvadın qaydasıdır, igidlər,
 İlkindidən salar yer yatağını,
-Dindirəndə qancıq kimi çımxırar,
-Tərpəndə tapdar öz uşağını.
+Dindirəndə qancıq kimi çəmkirər,
+Tərpənəndə tapdar öz uşağını.
 
 Gecə səhərəcən dil ağıza salmaz,
 Qonşuya on verib borcunu almaz,

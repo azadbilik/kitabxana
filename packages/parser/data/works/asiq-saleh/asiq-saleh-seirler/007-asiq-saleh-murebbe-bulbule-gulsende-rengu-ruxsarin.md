@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Bülbülə gülşəndə rəngü-ruxsarın,
-Göstər gələn münca olmasın həris,
+Göstərgilən münca olmasın həris,
 Səadət bürcünün afitabı sən
 Hüsnün ay və gündən əfzundur təşxis
 
@@ -25,7 +25,7 @@ Pejmürdə cismimə geydirər qəmis
 Nə olur hicrindən qılsam şikayət,
 Bulmadım təriqi-rahi-hidayət,
 Rəqibi kəcrəvə lütf ü ənayət,
-Bizə yetincə cövr elədin təxsis
+Bizə yetgəc cövr elədin təxsis
 
 Gözüm qarasıdır müdəvvər xalın,
 Fələklər zinəti iki hilalın,

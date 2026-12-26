@@ -18,7 +18,7 @@ Ağdamlılar Qəriqdən çox yaman oldu.
 
 Hacı Mələk, Hacı Cəmşid, Hacı Ağa,
 Hacı Mehdi, Hacı Həsən, Seyid Ağa,
-Bu ildə bunlar düşdü qabağa,
+Bu ildən də bunlar düşdü qabağa,
 Hər birisi bağatda bir pəhləvan oldu.
 
 Seydi oğlu Əkbər xəyyat, of Aslan,
@@ -28,10 +28,10 @@ Hər sabah minibən yollanan oldu.
 
 Kiçil Muxtar, nəvəyi-kor Sadiq,
 Din yox, sənə nə düşübdü, qodiq,
-Otur dükanında içirkən ab-doğ,
+Otur dükanında içgilən ab-doğ,
 Baramadan sənə nə hasil oldu.
 
-Hacı Seyid Mirişi, o aliciənab,
+Hacı Seyid Miriş, o aliciənab,
 İbadətdən olub gözləri xərab,
 Məscid barəsində verməmiş hesab,
 O da durub toxum paylayan oldu.

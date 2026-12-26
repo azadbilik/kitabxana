@@ -28,6 +28,6 @@ Qocaldım, ömrüm tükəndi,
 Bir tazə cavan əlindən.
 
 Sevdim bir yar bivəfa,
-Yemişəm yüz tiri-cəfa,
 Sitəmi Acizə vəfa,
+Yemişəm yüz tiri-cəfa,
 Bu qaşı kaman əlindən.

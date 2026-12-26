@@ -24,5 +24,5 @@ Sal ağzım içinə əzək, barışaq
 
 Yazıq Məhəmmədi salgilən yadə,
 Həsrətin çəkməkdən gəldim fəryadə,
-Rəbb yetirsin bizi muradə,
-Qol-qola salıb gəzək, barışaq
+Rəbbim yetirsin bizi muradə,
+Qol-qola salıban gəzək, barışaq

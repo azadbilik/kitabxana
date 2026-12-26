@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Əla, ey münisi-dirinə, qazı,
-Yetibdir sən, kər, sittinə, qazı.
+Yetibdir sinniniz sittinə, qazı.
 
 Keçirdik iki cümə günlərini,
 Tutubsan bizim ilən kinə, qazı.
@@ -25,7 +25,7 @@ Sanırsız, çinə yoxdur çün bu yerdə,
 Gəzər quş qanda olsa çinə, qazı.
 
 Məgər heç çıxmıyorsuz bistər üstə,
-Girib sizin hücrənin gəncinə, qazı.
+Girib siz hücrənin küncünə, qazı.
 
 Sizin üçün qazılıqdan qalmayıb nəf',
 Tikibsiz göz məgər kəbinə, qazı.

@@ -32,7 +32,7 @@ Bunların şeyxinə çayı çox içməklik kəramətdir
 Ki girərlər namaz üstə, kim bu görür, dana,
 Yeyə bir camış əl çəkməz, soxa bilirsə külxana,
 Əgər bir ittifaq düşsə, sarımsaqdan qaçar yana,
-Sual etdikdə rəm eylər: iy pisdir, kərahətdir
+Sual etdikdə rəm eylər: iyi pisdir, kərahətdir
 
 Saqın, haqqa, əya Dülgər, qaçıb bu qafil insandan,
 Neçəsin təcrübə etdim özüm əhli-müsəlmandan,

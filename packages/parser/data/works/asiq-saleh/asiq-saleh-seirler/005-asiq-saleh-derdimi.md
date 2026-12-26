@@ -12,19 +12,19 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Qadir Allah birliyini sevirsən,
-Yetər gələn bir dəvayə dərdimi,
-Dərdi-dilim dəftər ilə zəbt etdim
+Yetirgilən bir dəvayə dərdimi,
+Dərdi-dilim dəftərlərə zəbt etdim
 Axır sallam mücləyə dərdimi
 
 Yarı-yoldaş getdi, qaldım piyada,
-Pirim Şahi-Mərdan, yetiş dadə,
+Pirim Şahi-Mərdan, yetişgil dadə,
 Vərəq-vərəq oldu həddən ziyadə,
 O kimdir ki bir-bir saya dərdimi
 
 Qoç igidlər Haqq səyin itirməz,
 Namərdə yalvarma, işin bitirməz,
 Dəryalara sığmaz, dağlar götürməz,
-Çəkmən qatar ilən maya dərdimi
+Çəkməz qatar ilən maya dərdimi
 
 Rəqib bizimlən xoş savaş edər,
 Yürəyim doludur, didəm yaş edər,

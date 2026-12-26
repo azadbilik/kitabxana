@@ -12,9 +12,9 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Kəlbin olub yaslanmışam dərdə yar,
-Bir kərə bizi çağırmazsan ayla,
+Bir kəz bizi çağırmazsan ayla,
 Bağa girdik keşt ilə gül dərdə yar,
-Süsən-sünbül gül və reyhan ilə
+Süsən-sünbül gül və reyhan ayla
 
 Mən ha oldum hanı qəbrim qazan gəl,
 Tapar Laçın qınağında qazan gəl,
@@ -33,5 +33,5 @@ Fəna ruyə yetişməyə ayla
 
 Saleh, çeşmin göllərində qu aşa,
 Hamısını çağır məhrum qu aşa,
-Rəng-ruyun təhnə qılur qoyaşa,
+Rəng-ruyun tənə qılur qoyaşa,
 Hilal qaşın bərabərdir ayla

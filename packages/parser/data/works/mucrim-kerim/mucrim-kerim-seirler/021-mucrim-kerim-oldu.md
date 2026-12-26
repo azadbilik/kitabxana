@@ -15,7 +15,7 @@ Aman fələk mürüvvət, fələk dad fələk,
 Bidad zülmün nümayan oldu,
 Gecələr əflaka yetişur nalim,
 Gün-bəgün halım pərişan oldu,
-Hicran evində qaldım tənha,
+Hicran evində qalmışam tənha,
 Fələk verdi mənə dərd bidəva,
 Hücum qəm eylədi könlümü yağma,
 Hal ü əhvalım nə yaman oldu
@@ -23,4 +23,4 @@ Hal ü əhvalım nə yaman oldu
 Əzəldən bəxtim dönüb ədbarə,
 Əsir və sərgəştə qaldım avarə,
 Qan ağla hər zaman Kərim biçarə,
-Cəfa əlindən ciyər qan oldu
+Cəfa ələmindən ciyər qan oldu

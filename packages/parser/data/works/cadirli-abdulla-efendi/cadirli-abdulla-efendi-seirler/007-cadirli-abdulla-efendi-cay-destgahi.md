@@ -24,7 +24,7 @@ Başlamış gör nə Nişabur nəva qovğani
 
 Rişteyi-nəzmdə silk ilə gövhər silsiləsin,
 Nə gözəl mədhə yetürmüş bu çayı çaydani,
-Bir əvariz yetməz Çin, Xəta və Xutənə,
+Bir əvariz yetəməz Çin, Xəta və Xutənə,
 Əcəli yetmiş olanın budu gül dərmani
 
 İstəkan içrə bu gülgunə şəraba nə diyim,
@@ -34,21 +34,21 @@ Fərəhi-badeyi-əhmərdən eşit imkani
 
 Təmi-kövsər, qədəhi sətxi-fələk podnosa,
 İntizamında səma əncümidir fincani,
-Tutiya məlbəqəsilə əməl kühli-bəsər,
+Tutiya məlvəqəsilə əməl kühli-bəsər,
 Çeşmini rövşən və şayistə qılar əmani
 
 Xabi-qəflət ki ləinin əsəri nəhsidir,
 Cür'əyi-vahidəsi racim olur şeytani,
-Cameyi-çaynın qəndil çü dəryayi-mühit,
+Cameyi-çaynik qəndil çü dəryayi-mühit,
 Gün doğar bəhrdə san bərq urar nurani
 
 Nöldü kim zəngü küdurətlə pəlid oldu könül,
-Saqiya sun bizə bir camı ruhani,
-Güzər et, bitə gətir, bəzmə samovarı qur,
+Saqiya sun bizə bir cami-meyi-ruhani,
+Güzər et, bitə gətir, bəzmdə samovarı qur,
 Sən olasan bu əziz Əli Ağanın cani
 
 Atəşi yax, kömürə qoy, oxusun, cəm etsin,
-Qırx iki şöbədə ol otuz iki nəğməti,
+Qırx iki şöbədə ol otuz iki nəğmati,
 Ver qulaq söhbətinə gör necə nazik danışur,
 Öyrənübdir nəsq zəmzəməyi-yunani
 
@@ -64,8 +64,8 @@ Rövzeyi-təbimi sirab qılıb barani
 
 Qəfli kəşf ilə Həzarpişədən al qənd Fərəng,
 Təmin azdırmaya gər bu şəkər İrani,
-Limu bu dəfədə xoş yad dəxi sərşir gərək,
-Dərübin qətrələrin əyz edə əlvani
+Limu bu dəfədə xoş ya dəxi sərşir gərək,
+Dərübin qətrələrin əbyəz edə əlvani
 
 Sürübin dudi-duxan etməli əflaki duman,
 Sayəban ta ola sərdə fələyin eyvani
@@ -73,9 +73,9 @@ Sayəban ta ola sərdə fələyin eyvani
 Çəkmə qəm dəhrdə boş gün ömürdən ötrü,
 Çünki mən xeyl vəfasız görürəm dünyani,
 Çıxdı maya batırıb nicələrin axırına,
-Çörə ki möhtac edib çastqeyi Şirvani
+Çörə ki möhtac edib castqeyi Şirvani
 
-Bəzilər tapmadı bir nüsxə şəkər yerinə,
+Bəzilər tapmadı bir nəsneyi-şəkər yerinə,
 Yenə saldılar işə qeysi zibib xurmani,
 Mərhəba Molla Süleymanın evi abadan,
 Qəndi duşab çayı Kərdəçöyü reyhani
@@ -85,7 +85,7 @@ Axırı qəhvəyə düzdü Hacı Mollaoğlu,
 Qırx buğun, arı otu qaynadıb, ey keyf görən,
 Üstə adam çıxacaq başına çək yorğanı
 
-Naxınçılıq ilə buna dadanaq düşünək,
+Naxunəkçilik ilə buna dadanaq düşünək,
 Əhdəsindən gələ bəlkə o qəza rəbbani,
 Yoxsa rəd etməyi mümkün deyil ol müftəxürək,
 İt əlindən dəxi kim ala bilir həlvani

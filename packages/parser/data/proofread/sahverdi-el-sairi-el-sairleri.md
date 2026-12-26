@@ -2,6 +2,7 @@
 
 # Deyişmə: Qış fəslinçün tikdirmişəm, bil, səni
 
+— Şahverdi:
 Qış fəslinçün tikdirmişəm, bil, səni,
 Bir aylığa düz, Allahı sevərsən.
 Vədə təmam olub, bir zad qalmayıb,
@@ -24,7 +25,7 @@ Kefin olsun saz, Allahı sevərsən.
 — Dam:
 
 Mən bilirəm bağlamazsan ardımı,
-Dirək ki yox, nazik qoydun pərdimi,
+Dirəyim yox, nazik qoydun pərdimi,
 Hamı bilməzsən, bilirsən dərdimi,
 Çox danışma söz, Allahı sevərsən.
 
@@ -55,7 +56,7 @@ Göstərərəm göz, Allahı sevərsən.
 
 Pərdim ki belədir, divarım belə,
 Götür mətil-şitliyi at çölə,
-Xətanı sav, daha düşkən yola,
+Xətanı sav, daha düşgilən yola,
 Keç başımdan vaz, Allahı sevərsən.
 
 — Cavab:
@@ -72,7 +73,7 @@ Daha istəməsən bu qalmaqalı,
 
 @@ 066
 
-Daha şeir-qəzəl söyləmə, bəsdi,
+Dama şeir-qəzəl söyləmə, bəsdi,
 Pərdisi-divarı təmam şikəstdi,
 Baxırsan yıxılır nə zərbi-şəstdi,
 Çox da qırma qoz, Allahı sevərsən.

@@ -26,7 +26,7 @@ Bülbül cübbə geymiş yarın dəmində,
 Danışanda şəkər əzir fəmində,
 Dindirəndə lə'l-dür əfşan, pəri
 
-Hakimsən, qoy ət, alma vəbalı,
+Hakimsən, qövr et, alma vəbalı,
 Sərasər qələnfir müxəmmər əbali,
 Yaşıl nimtənəli gülgüz qəbalı,
 Başında dəstari-zərnişan, pəri

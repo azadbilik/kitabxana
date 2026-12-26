@@ -8,8 +8,8 @@ Canişin Hacıbəy Sultan, cənab Şahmar
 Neçə dəfə istədim kim vardi-xidmət olam
 Vermədi fürsət mənə bu gərdişi-gərdunmədar
 
-Aqibət tutdum soraq hər tərəfdən hər yana
-Mirzə Cəfərin mənə verdi soraq aşikar
+Aqibət tutdum sorağın hər tərəfdən hər yana
+Mirzə Cəfərin mənə verdi sorağın aşikar
 
 Bu gecə bir neçə atlı istədi qarət edə
 Kəndin əhlini eyləyə məhzun, zar, dilfikar
@@ -23,7 +23,7 @@ Nagəhan bir güllə etdi əşqiyanı tarumar
 Bu xəbər çün yetdi Sultan Pristav atlanıb
 Sübh vaxtı etdilər bir neçə atlını düçar
 
-Kəhlənin səkdirdi oldum Şahmar və şahbaz
+Kəhlənin səkdirdi ol dəm Şahmar və şahbaz
 Necə ki şahbaz edər kəncişk ilə kəbki şikar
 
 @@ 016
@@ -72,16 +72,16 @@ Axtaran Molla evin dərviş tapar, kişiş tapar
 Ol Aleksan bəy Pamoşnik bir nəcibül-əsldir
 Afərin olsun ona, həm ədli var, insafı var
 
-Əli ağa Cavanşir arifi-dövrandır
+Əli ağayi-Cavanşir arifi-dövrandır
 Təbi var, şeir-qəzəl bəhsini həm yaxşı yazar
 
-Bir qulaq as ərizimə, ey hakimi-nəzm-ü-nəsq
+Bir qulaq as ərzimə, ey hakimi-nəzm-ü-nəsq
 Saxla yadında bunu sən, ey əzizim Şahmar
 
 Sən höküməti əhlisən, tədbir ilən iş tutqilən
 Fikir qıl, tədbir qıl hər ləhzə sən ol huşyar
 
-İsmayıl bəy bir cavan və nuvrəs və novxətər
+İsmayıl bəy bir cavan və nuvrəs və novxətdir
 Etməyibdir təcrübə, aləmdə çox tədbir var
 
 Ey əzizim, axtarırsan, yaxşı axtar evləri
@@ -96,7 +96,7 @@ Bir tərəfdən Şəfibəyli, bir tərəfdən Külani
 Bir tərəf Qızılhacılı, əhli-Kuran gər kənar
 
 Əhli-halı, əhli-tədbiri nəzərdən salmısan
-Cəm eyləyibsən başına bir neçə ola mur-u-mar
+Cəm edibsən başına bir neçə ola mur-u-mar
 
 Qan edən evlər yıxan olubdur hörmət sahibi
 Hər yana getdikcə yanınca gəzər, həm at çapar

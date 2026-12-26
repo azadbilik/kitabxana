@@ -23,13 +23,13 @@ Guya deyəsən Rumda qeysərdi samovar
 Çox aqil və fərzanələri elədi məqhur,
 Ev yıxmağa vallahi müqərrərdi samovar
 
-Bir aşiq dilsuz olub canı şərdə,
+Bir aşiq dilsuz olub canı şərərdə,
 Can qoymadı məşuqi olan çay və şəkərdə,
 Çox yoxsulu mülyançı qılıb əhli-nəzərdə,
 Çox tacir və ərbabə verib tabi-zərərdə,
 Bir atəşi-eşq içrə səməndərdi samovar
 
-Hər kim onu görsə düşər əlbəttə səcdə,
+Hər kim onu görsə düşər əlbəttə sücudə,
 Hər bəzmdə çün rəşk verir micməri-udə,
 Şaqqıldamağı şur salır çərxi-kəbudə,
 Əlqissə o hər evdə əgər gəlsə vücudə,
@@ -37,26 +37,26 @@ Guya o evə şəmi-münəvvərdi samovar
 
 Podnos və qaşıq, çaynik və fincani-mülləvvən,
 Hər bəzmdə çün rəşk verir micməri-udə,
-Cingıltısı sinəvalə olub bülbüli-gülşən,
+Cingıltısına valeh olub bülbüli-gülşən,
 Çox kimsənə bilmərrə verib dövlətin əldən,
 Mehbubi gözəl gör necə dilbərdi samovar
 
 Çox zövq və səfa andan alır məclis və məhfil,
-Aşüftə olub çəmxəminə çox mütəmməl,
+Aşüftə olub çəmxəminə çox mütəməvvil,
 Çox fəqru-qəni ülfətinə bağladılar dil,
 Əhvalı təğyir tapıb oldu işi müşkül,
 Can almağa bilməm necə kafərdi samovar
 
 Müflis olubın indi uzaxdan baxanım vay,
-Bir şahidən ötrü tökülən qan qusanım vay,
+Bir şahidən ötrü öyüyüb qan qusanım vay,
 Dörd aylığını çay dilində salanım vay,
 Haqq dost deyib Rum və Fərəngə qaçanım vay,
 Qaç başına daş salmağa istərdi samovar
 
-Çoxları bu xətadidə çayın gördü xətasın,
+Çoxlar bu xətadidə çayın gördü xətasın,
 Əla və kasib şövqə gəlib qurdu əsasın,
 Fərhadə dönüb evlərinin yıxdı binasın,
-Pul tapmadı çoxları, çıxarıb satdı libasın,
+Pul tapmadı çoxlar, çıxarıb satdı libasın,
 Təhqiqi budur bir büti-Azərdi samovar
 
 Acı çaya naz ilə baxıb göz süzənim vay,
@@ -67,6 +67,6 @@ Bir dön dalı bax, gör nicə qaynardı samovar
 
 Faiz, rövşi-xəlqə baxıb elə bir ibrət,
 Təşvişə düşüb qənd ü çaya salma ərədət,
-Bilmərrə üzüb əl, elə tərkini adət,
+Bilmərrə üzüb əl, eləmə tərkini adət,
 Bir şux da var zövqü səfa həm dəxi ləzzət,
-Qəm günündə sənə mönüs yavərdi samovar
+Qəm gündə sənə mönüs yavərdi samovar

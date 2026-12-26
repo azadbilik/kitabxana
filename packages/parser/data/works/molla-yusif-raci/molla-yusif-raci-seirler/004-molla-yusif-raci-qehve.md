@@ -21,6 +21,6 @@ Bir gözəldən dilə nuş olsa da barı qəhvə,
 Bizə əmdirməz ikən ləli-həlavət-bəxşin,
 Gör nə bimənnət edir bus-u kənarı qəhvə,
 Nəşeyi-cami-Cəmi necə təmənna eylər
-Bir kəsək ki ola dəstində üqarı qəhvə,
+Bir kəsin ki ola dəstində üqarı qəhvə,
 Raciya, sən gül-ü mül bəzminə meyl eyləmə kim
 Aşiqin ancaq olur bağ-bəharı qəhvə

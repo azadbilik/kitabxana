@@ -33,6 +33,6 @@ Deyək xurşidi-tabana,
 Bu aradan qədəm çəksin.
 
 Mənim bəxtim tək siyahı,
-Bu Acizə dərd-ü-ahı,
 Kim görüb, hanı gəvahı,
+Bu Acizə dərd-ü-ahı,
 Fələk qoymadı kəm çəksin.

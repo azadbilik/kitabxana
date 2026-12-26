@@ -18,7 +18,7 @@ Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.
 
 Atımı bağladım Qarsın daşına,
-Kəllə atılanda da kəsin döşünə,
+Güllə atılanda dəysin döşünə,
 Nişanlım köyçəkdir, getdim qoşuna,
 Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.

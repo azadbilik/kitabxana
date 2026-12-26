@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Fələk, sənə nə adətdir,
-Ayrılmaq yarı yarından,
+Ayırmaq yarı yarından,
 Göz ilə görməmiş həmin
 Könül yox ola varından.
 

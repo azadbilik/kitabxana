@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Əndüh-bəla artdı gənə qəhri-qəzadən,
 Qəm-qüssə çəkib ləşkərini gəldi havadən,
-Vurdu sinəmə həm ox ü həm təyğ ü ciyadən,
+Vurdu sinəmə həm ox ü həm təyğ ü cidadən,
 Bu ləşkəri-qəm gəldi mənə hicri-fənadən,
 Düşdüm ki cüda huri misal qaşı qaradən
 

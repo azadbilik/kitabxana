@@ -17,6 +17,6 @@ Dodağın qarpız qabığı,
 Burnun xiyardan artıxdı.
 
 Şanə kimi barmaqların,
-Köntöy-köntöy ayaxların,
 Kərki kimi dırnaxların,
-Xırmanda vələdən artıxdı.
+Köntöy-köntöy ayaxların,
+Xırmanda vəldən artıxdı.

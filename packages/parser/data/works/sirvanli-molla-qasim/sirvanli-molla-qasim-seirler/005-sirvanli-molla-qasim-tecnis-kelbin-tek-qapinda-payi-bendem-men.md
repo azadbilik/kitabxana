@@ -33,6 +33,6 @@ Heç deməzsən tifli-eşqə, ey uşşaq,
 Sədri-şəmsimdən ya sənəm sənəm
 
 Meydani-eşqində ya Səməd Səməd,
-Dost çəkmiş ismini ya Səməd Səməd,
+Dost çəkmiş isminə ya Səməd Səməd,
 Qasımam çağırram ya Səməd Səməd,
 Sənan tək deməzəm ya sənəm sənəm

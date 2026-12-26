@@ -25,9 +25,9 @@ Xub olur ləb bir ləb etmək həm dəhanı bir dəhan,
 Təşnənin sirabinə bu dəm şərabın vəqtidir
 
 Fürsəti fovt etmək olmaz, gözlüyür ağyarlər,
-Anların bədgörlərindən ictinabın vəqtidir
+Anların bədgulərindən ictinabın vəqtidir
 
-Dərd ü qəm əndühümün dərmanını istəsəm sual,
+Dərd ü qəm əndühümün dərmanını etsəm sual,
 İltifatın var isə səndən cavabın vəqtidir
 
 Qurbanın könlündə dağı-firqətin dəftər tutub,

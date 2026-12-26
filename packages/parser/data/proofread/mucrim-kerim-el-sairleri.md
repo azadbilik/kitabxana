@@ -2,7 +2,7 @@
 
 # Tapşırıq
 
-Dilə qafil olma zikri-xudadən,
+Dila qafil olma zikri-xudadən,
 Ruzü şəb mədhini etgilən imla,
 Bil udur Mövla
 
@@ -12,7 +12,7 @@ Kafirdir əsla
 
 Əsli kafir olan bilməz Allahı,
 Kor olur gözləri görməz şahrahı,
-Xub mehbub yar etmiş Rəsulullahı,
+Xub mehbub yaratmış Rəsulullahı,
 Cəmalında pərtovi-nuri-təcəlla,
 Cümlədən əla
 
@@ -28,7 +28,7 @@ Dönər başına misli-mülazım,
 Necə ki dolanır çərxi-müəlla,
 Yox dilimdə lə
 
-La gətirmən Təqi şahə mən,
+La gətirmən Təqi, Nəqi şahə mən,
 Ol Həsən Əskəri qibləgahə mən,
 Mehdi yüzün gördüm, gəldim rahə mən,
 Mücrim Kərim dəftər oldu mücəlla,
@@ -37,15 +37,15 @@ Oxusun molla
 # Könlüm səni istər
 
 Yüz şux dil-aram ola, könlüm səni istər,
-Yüz simin-zər əndam ola, könlüm səni istər,
-Yüz bəzm ü cam ola, könlüm səni istər,
+Yüz sim-zər əndam ola, könlüm səni istər,
+Yüz bəzmi-mey ü cam ola, könlüm səni istər,
 Yüz kürbət xudkam ola, könlüm səni istər,
 Yüz məclis bayram ola, könlüm səni istər
 
 @@ 153
 
 Yüz işvə ilən can alıcı gözləri kafir,
-Yüz naz edici aşiqinə şux və sitəmkar,
+Yüz naz edici aşiqinə şux və sitəmgər,
 Yüz püstə dəhən dişləri dür, ləbləri şəkər,
 Yüz sərvi-səhi qədd xəraman sənəvbər,
 Yüz cilvə xoş-əqdam ola, könlüm səni istər
@@ -91,9 +91,9 @@ Alubdur səbrimi oğru nigahın,
 Məlul biçarə qaldım aradə
 
 Şəhbazi-aləm şahi-binişan,
-Füqəra-vü binəva dərdinə dərman,
+Fəqir ü binəva dərdinə dərman,
 Kərimin cani yolunda qurban,
-Xuluş niyyətim oldu ziyadə
+Xulus niyyətim oldu ziyadə
 
 @@ 154
 
@@ -163,12 +163,12 @@ Ol kakilli şahmar gəldi
 
 Ey hüsn səririnə şəhənşəh,
 Qıl aşiqə iltifat, kə-kə,
-Manəndi turac, kəklik qəhqəhə,
+Manəndi turac, kəbk qəhqəh,
 Könlüm quşu indi eylə cəhcəh,
 Güllər açılıb bahar gəldi
 
 Bilmən bu nə hikmət xudadır,
-Canım qəm eşqinə mübtəladır,
+Canım qəm eşqə mübtəladır,
 Fərzənd əziz Mustafadır,
 Hər müyə bədəndə bir sədadır,
 Xurşidi-fələk şüar gəldi
@@ -181,7 +181,7 @@ Birəhm olan nigar gəldi
 
 Gülgün geyinib o huri-zadə,
 Yarəbbi yetir bizi müradə,
-Başında "Alafa" ipək libadə,
+Başda "Alafa" ipək libadə,
 Mən aşiqi-zar dil fütadə,
 Bizdən usanub kənar gəldi
 
@@ -205,7 +205,7 @@ Aman fələk mürüvvət, fələk dad fələk,
 Bidad zülmün nümayan oldu,
 Gecələr əflaka yetişur nalim,
 Gün-bəgün halım pərişan oldu,
-Hicran evində qaldım tənha,
+Hicran evində qalmışam tənha,
 Fələk verdi mənə dərd bidəva,
 Hücum qəm eylədi könlümü yağma,
 Hal ü əhvalım nə yaman oldu
@@ -213,7 +213,7 @@ Hal ü əhvalım nə yaman oldu
 Əzəldən bəxtim dönüb ədbarə,
 Əsir və sərgəştə qaldım avarə,
 Qan ağla hər zaman Kərim biçarə,
-Cəfa əlindən ciyər qan oldu
+Cəfa ələmindən ciyər qan oldu
 
 # Bu yerlər
 
@@ -252,7 +252,7 @@ Sərvi-xəraman yeridir bu yerlər
 Qönçə qılıb naz ilə təxtə cülus,
 Zənbəq-sosən eylədi dəstbus,
 Nərgisi məst eylədi avazi-kus,
-Badi-nəsimi-səhəri banəfəs,
+Badi-nəsimi-səhəri banüfus,
 Təxti-zəmiran yeridir bu yerlər
 
 Lalə basıb köksünə dağı əyan,
@@ -281,8 +281,8 @@ Gətirməyin cəngimə hər əbtəri,
 
 Rüstəmi zərbim eylədi tərsnak,
 Getdi cahandan yürəki dərdnak,
-Ağladaram zar qılıb sinə çak,
 Bəs nədi səndən ötrü mövcə bak,
+Ağladaram zar qılıb sinə çak,
 Pələng aslan yeridir bu yerlər
 
 Kimdi mənim cəngimə qılsun həvəs,
@@ -292,8 +292,8 @@ Kəs səsin, it kimi çox hürmə, kəs,
 Gürz ilə qalxan yeridir bu yerlər
 
 Qülzüm cəngə olaram mən nəhəng,
-Rəzm mübahisədə gərək top-tüfəng,
 Çıxsın aradan səfəhabi dərəng,
+Rəzm mübahisədə gərək top-tüfəng,
 Qaldı həzin Qeysər şahi-Fərəng,
 Mücrim Vardan yeridir bu yerlər
 
@@ -312,7 +312,7 @@ Gəlmə bu meydana, əya bixəbər,
 Mərdi-dilirən yeridir bu yerlər
 
 Heyf alubam gərdişi-dövrandan,
-Qəm yeməm hər yetən ədbardan,
+Qəm yemənəm hər yetən ədbardan,
 Mücrim dilxəstə günahkardan,
 Xübs, dəğəl, lənət, inkardan,
 Rəhmət-qüfran yeridir bu yerlər
@@ -326,7 +326,7 @@ Yüz saqi-kövsər ola, könlüm səni istər,
 Yüz qaməti-ərər ola, könlüm səni istər
 
 Yüz mah misl-i afəti-can gözləri xumar,
-Yüz sib-zənəx qönçə dəhən nərgisi-bimar,
+Yüz sib-zəqən qönçə dəhən nərgisi-bimar,
 Yüz zülfi-pərişan bəla cövbəti-xunxar,
 Yüz qaşı kaman şux pərizad cəfakar,
 Yüz kirpiki xəncər ola, könlüm səni istər
@@ -335,7 +335,7 @@ Yüz ləli-kəhrəbar ola, yüz gülşəni-rəngin,
 Yüz qaşı kaman incə miyan ləbləri şirin,
 Yüz qaməti-rəna ola, yüz kakili-pürçin,
 Yüz mahi-məlahət büti-zeba gül-nəsrin,
-Yüz zülfi-münənbər ola, könlüm səni istər
+Yüz zülfi-müənbər ola, könlüm səni istər
 
 Yüz sim bədən incə miyan gözləri məstan,
 Yüz dilbər ola huriliqa nazik çəsban,

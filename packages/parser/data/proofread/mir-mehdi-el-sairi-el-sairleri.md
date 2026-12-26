@@ -51,13 +51,13 @@ Horadizdən biri gedib Arana,
 Gedib gəzib gələn vaxtı bu yanə,
 Bulaq üstə yolda qurban olubdur
 
-Bizdə adam göndərmişik ailinə,
+Bizdə adam göndərmişik elinə,
 Onun ... mağı orda belinə,
 Baxan yoxdur hərgiz qal-u-qeylinə,
 Hər şeydən bi-urvat insan olubdur
 
 Belə işlər ilə nə eyş və işrət,
-Nə layiqdir dəva nədir kədürət,
+Nə layiqdir dava nədir kədürət,
 Nə dimağ, nə lizət, nə ar, nə övrət,
 İndi gözə gələn bir can olubdur
 

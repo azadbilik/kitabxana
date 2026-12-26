@@ -18,7 +18,7 @@ Elədi xatəmin Həsən Mövlayə
 
 Münkirlər istəsə diyağı sənsən,
 Yüz on dörd surənin diyağı sənsən,
-Bilmərəm yerin göyün dayağı sənsən,
+Billəm yerin göyün dayağı sənsən,
 Gəl məxluqata Həsən Mövlayə
 
 İbrahim din bəslər tabut içində,

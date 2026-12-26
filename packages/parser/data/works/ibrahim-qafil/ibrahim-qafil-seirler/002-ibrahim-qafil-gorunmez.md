@@ -21,7 +21,7 @@ Bir bülur əndam, tərfə cananım,
 Bir nazənin ədalı tuti zəbanım,
 Bir qönçə dəhanım hani görünməz
 
-Bir ləbi şəkər, mahi-münəvvər,
+Bir ləbləri şəkər, mahi-münəvvər,
 Bir yanağı əhmər, xurşidi-xavər,
 Bir qəndi-mükərrər, bir gül-cəfər,
 Bir telli reyhanım hani görünməz

@@ -3,7 +3,7 @@
 # Olsun
 
 Bütün zalımların yurdu, İlahi, tarümar olsun
-Füqərəyə zülm edən şəxsi yaman dərdə düçar olsun
+Fəqirə zülm edən şəxsi yaman dərdə düçar olsun
 
 Əvam içrə təkəbbürlə gücündən dəm vuran zalım
 Bilüb əybin bu dünyada həmişə şərmsar olsun
@@ -17,11 +17,11 @@ Nə cür rövşən ola ömrü, gərək axırda tar olsun
 Əməl azsa, xəta eylər, məsəldir bu biz İslamda
 Hamu tuğyançılar, yarəb, görüm axırda xar olsun
 
-Haramxor, rüşvətxor, xain, füqəra qanın soran cəllad
+Haramxor, rüşvətxor, xain, fəqir qanın soran cəllad
 Rəvadırmı belə adam cahanda bəxtiyar olsun
 
 Gələr adil olan hakim, gəlib səndən hesab istər
-Buyurar düz ver hesabı, məxfi zülmün aşikar olsun
+Buyur düz ver hesabı, məxfi zülmün aşikar olsun
 
 Nə qədər fitnələr yapdın, durub bir-bir hesabın ver
 Sənin çün bu geniş dünya qaranlıq bir məzar olsun

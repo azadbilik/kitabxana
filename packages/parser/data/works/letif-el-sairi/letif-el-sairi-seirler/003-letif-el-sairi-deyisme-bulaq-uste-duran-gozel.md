@@ -32,5 +32,5 @@ Tutmuşam əldən qoymaram,
 — Pərizad:
 Sən nə bildin bəs halımı,
 Xəlvətcə tutdun əlimi,
-Əm ləbimi, qoç bəyimi,
+Əm ləbimi, quc belimi,
 Gəlsə əgər əllərindən

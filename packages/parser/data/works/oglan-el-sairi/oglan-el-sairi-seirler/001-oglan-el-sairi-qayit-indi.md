@@ -12,7 +12,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Sərsəri pərişlüm, qıyqac baxışlum
+Sərsəri yerişlüm, qıyqac baxışlum
 Mən sənə nə dedim, qız, qayıt indi
 Hicran piltəsin o nazik əl ilən
 Bu odlu sinəmə düz qayıt indi
@@ -23,6 +23,6 @@ Bu gün ayrılıqdır, axır zamandır
 Mənim cövr-ü-cəfamə düz qayıt indi
 
 Gözəl qızda olmaz, haşa, sevdiyim
-Nə dönmüş bağrın daşa, sevdiyim
+Niyə dönmüş bağrın daşa, sevdiyim
 Oxşatmışam yaşıl başa, sevdiyim
 Laçın şığamamış, tez qayıt indi

@@ -35,7 +35,7 @@ Qoyubsan yarı yolda müxtəsər hər işdə şeytanı
 Nəzirin yox fəsad, fitneyi-məkr və şərarətdə,
 Tutub əfal-əmalın ümumi İran-Turanı
 
-Eşşək dəlləklər tək xayəmallıq oldu aləmdə,
+İşin dəlləklər tək xayəmallıq oldu aləmdə,
 Verib rüşvət alırsan hər zaman bir təzə fərmanı
 
 Həmişə kar-barın şeytənətdir xalq arasında,
@@ -47,13 +47,13 @@ Düşübsən elə bir dərdə ki yox aləmdə dərmanı
 Dəlili-cövhəri-zati səxavətdir bu aləmdə,
 Dənilikdə nəzirin yox, tamahda Əş'əs sani
 
-Düyüdən qeyri zərfkədə məsalih yox ziyafətdə,
+Düyüdən qeyri zərfində məsalih yox ziyafətdə,
 Uçub qumru qanadilə pilovun göyü biryanı
 
 Evində nemət-i-əlvanə meylin yox dənaətdən,
 Sevər kəşk ilə səfrayi-mizacın misli-buranı
 
-Yüzünə ilişib gərd kədürət, bəs ki, ey ədbar,
+Yüzünə əyləşib gərd kədürət, bəs ki, ey ədbar,
 Edərlər xalq nifrət mürdəşir tək səndən, ey pani
 
 Həmişə könlüm istər kim vücudun çərx edə mə'dum,
@@ -65,8 +65,8 @@ Salıb meydanə hərdəm bir sənin tək dəb nadanı
 Öz əmali-bədin katibləri tək namələr üzrə
 Olunmaz aşikarə xeyr sözü kilkindən, ey zani
 
-İki pul versələr rüşvət dakarsan tak ərini, billah,
-Olursan iki qat görsən əgər ümmali-divani
+İki pul versələr rüşvət danarsan Tanrını, billah,
+Olursan iki qəd görsən əgər ümmali-divani
 
 Qaradır qəlbi-napakın kömürdən neftdən bədtər,
 Əgərçə zahirindir sübhi-kazib kimi nurani
@@ -75,9 +75,9 @@ Siçanı ovlamaqda gürbə tək aslana bənzərsən,
 Vəli aslan məsafində siçansan, etmə cövlanı
 
 Əgər zahirdə bir əfi ilan tək nərm və rəngin sən,
-Vəli batində sən purzəhr, çün sənin süleymani
+Vəli batində sən purzəhr, çün səngi-Süleymani
 
-Atan kimdir, ananın kimdir, özün kimsən, qürur etmə,
+Atan kimdir, anan kimdir, özün kimsən, qürur etmə,
 Yerində otur, ey əhməq, utan, bir həddini tanı
 
 Bular bir qətrədir əmvaci-bəhri-bədfə'alından,
@@ -87,10 +87,10 @@ Nə dinin var, nə imanın, yəqin kafirsən, ey bədbəxt,
 Tutub küfrün sədası sərbəsər Qəzvin və Təhranı
 
 Şəhi-şəhzadəni, Mirzə Bəzürgü salmısan əldən,
-Gəhi Kasinə, Əşkəbiz, gəhi Yaylaq-Ucanı
+Gəhi Kasin, gəh Əşkəbiz, gəhi Yaylaq-Ucanı
 
-Qavaradır sənə daim cəhənnəm atəşi olsun,
-Ənis-mu'nis əqrəblər ola Qütün səqrani
+Güvaradır sənə daim cəhənnəm atəşi olsun,
+Ənis-mu'nis əqrəblər ola qutun səqər nanı
 
 Olur övqat zaye, Mühtərəm, piçidə çox olma,
 Həmin bəsdir, əbəs kənd etmə bu kilki-süxənrani

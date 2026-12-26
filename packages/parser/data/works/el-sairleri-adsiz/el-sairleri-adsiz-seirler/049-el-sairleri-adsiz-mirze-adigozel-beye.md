@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Yoxdu hər çənd cənabında diyanət, Mirzə,
-Əzəli nemətinə etmə xiyanət, Mirzə.
+Öz vəli-nemətinə etmə xiyanət, Mirzə.
 
 Ayda bir yerdə dolanmağına insaf elə,
 Heç kəsə sən bu qədər satma mətanət, Mirzə.
@@ -27,7 +27,7 @@ Olmasaydı mənə mane bu nəqahət, Mirzə.
 Xülafa bəhsin edir Hind ilə Rum və İran,
 Salma bu şüşəyə sən bəhsi-xilafət, Mirzə.
 
-Sidq lafın nə rəvadır sənə vermək, zalim,
+Sidq lafın nə rəvadır sənə vurmaq, zalim,
 Sən tək adəmdə görən varmı sədaqət, Mirzə.
 
 Xeyir ilə şərdə bu şərt ilə tutman adını,
@@ -36,7 +36,7 @@ Qoyasan gər oturam evdə fərağət, Mirzə.
 Hansı xanda oturursan, baş urursan xanə,
 Duymusan Al-Xəlilidə səfahət, Mirzə.
 
-Oxuyan dəmdə desə biri fədəmdə deyir,
+Oxuyan dəmdə desə biri fədəmdəmə deyir,
 Biri damdan dama bilməz ki qəbahət, Mirzə.
 
 Tapacaq həcc səvabını yəqin şol kəslər,

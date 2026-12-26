@@ -15,7 +15,7 @@ status: DRAFT
 Keçən günü ay gül yüzlü dilbərim,
 Yadə salıb vallah yarım ağlaram,
 Hər bir yerə getsə mənim xəyalım,
-Könül akar mehruxsarım ağlaram
+Könül anar mehruxsarım ağlaram
 
 Ol məhəbbəti bünyad eylədin,
 Sonra bivəfalıq icad eylədin,
@@ -29,7 +29,7 @@ Gecə gündüz, ey nigarım, ağlaram
 
 Didarına mən müştaqəm, mən müştaq,
 Vaxt bivaxt çəkməkdəyəm iştiyaq,
-Öldürəcək Məcnunu bu firaq,
+Öldürəcək Məcnununu bu firaq,
 Ol səbəbdən işvəkarım ağlaram
 
 Qəmnak sevibsən dilbəri-rənanı,

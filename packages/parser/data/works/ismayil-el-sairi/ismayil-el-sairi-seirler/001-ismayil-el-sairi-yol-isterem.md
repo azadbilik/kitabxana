@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Aradım, tapmadım qapusin
+Aradım, bulmadım qapusin
 Saray səndən yol istərəm
 Lə'l-ü-gövhərdən yapusin
 Saray səndən yol istərəm

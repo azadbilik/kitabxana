@@ -16,7 +16,7 @@ Haqq işini bitirməsin,
 Göydən min bir bəla ensə,
 Birin səndən ötürməsin.
 
-Birdən olasan naçaq,
+Birdən olasan sən naçaq,
 Gözlərinə batsın piçaq,
 Elin olsun səndən qaçaq,
 Əkdiyin bar gətirməsin.
@@ -25,4 +25,4 @@ Bərk nəzlə ensin başına,
 Sonra tökülsün dişinə,
 Gələn tüpürsün nəşinə,
 Molla görsə götürməsin,
-Məhlə-kənddə it hürməsin.
+Məhlənizdə it hürməsin.

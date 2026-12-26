@@ -23,7 +23,7 @@ Bişübhə mənim eşqdə dildar imsən sən
 
 Hər baxışı bir ahu, mənim canım alıbdır,
 Şəfqət nəzəri könlümü sevdaya salıbdır,
-Hayva kimi hicr içrə burnum saralıbdır,
+Hayva kimi hicr içrə bu rəngim saralıbdır,
 Qəm çəkə-çəkə dəxi gözüm yolda qalıbdır,
 Ey talei-bərbad,
 Mən əmrinə münqad,
@@ -51,7 +51,7 @@ Manəndeyi-bülbül,
 Zülfün ucu sünbül,
 Gözüm açıbın görməyə didar imsən sən
 
-Zülfün görüb nərgis sünbül xəcil oldu,
+Zülfün görübən nərgis sünbül xəcil oldu,
 Lalə ruxuna baxdı o dəm gül xəcil oldu,
 Bu narin olan səvtinə bülbül xəcil oldu,
 Şad olmayıbın hicrinə bu dil xəcil oldu,

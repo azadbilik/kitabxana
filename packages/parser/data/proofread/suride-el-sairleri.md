@@ -18,7 +18,7 @@ Həzər et ah-zarımdan,
 Halal ilə aman ana.
 
 Aman ana, aman bacı,
-Aman ana, başım tacı,
+Aman ata, başım tacı,
 Bu dərdin siz, söz əlacı,
 Halal ilə aman ana.
 

@@ -22,7 +22,7 @@ Könül, hər cayidan ummagil vəfa,
 Aşiqə bir zərrə eyləməz cəfa,
 Məşuqun könlündə ola mürüvvət
 
-Nola, bir kərə ol sən mənim qəmxarım,
+Nola, bir kəz ol sən mənim qəmxarım,
 Çıxıbdır əflaka naləvü zarım,
 Rəqib təənəsindən sevikli yarım,
 Aldı möhnət məni, öldürdü xiffət

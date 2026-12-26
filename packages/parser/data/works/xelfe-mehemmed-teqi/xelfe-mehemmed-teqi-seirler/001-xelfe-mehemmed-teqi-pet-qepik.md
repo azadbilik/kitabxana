@@ -37,7 +37,7 @@ Nərx olubdur hər üçünə pet qəpik
 Əyal ilən oturanda üz-üzə,
 Xəcalətdən baxmırıq göz-gözə,
 Dindirirsən neçəyə bu xərbuzə,
-Nərx olubdur ona desit qəpik
+Nərx olubdur onuna desit qəpik
 
 Deyir kişi: çox danışma, var sağı,
 İki qruşdu tənəyin yaprağı,
@@ -50,12 +50,12 @@ Dindirirsən zəncəfili istotı,
 Əttar deyir misqalıdır pet qəpik
 
 Birdə gəlsə bu qalaya qubernat,
-Ərz eliyək əyilibən qat-bə-qat,
+Ərz eləyin əyilibən qat-bə-qat,
 Nə mürvət, polis-meyster, komandat,
-Turş alçanın səbtində pet qəpik
+Turş alçanın səbəti də pet qəpik
 
 Kasıb-kusub deyir: amandır aman,
-İşlər olur bundan bətər, çox gümən,
+İşlər olur bundan bətər, çox güman,
 Dükanlarda tar çıx alıb badımcan,
 Dindirirsən birin deyir pet qəpik
 

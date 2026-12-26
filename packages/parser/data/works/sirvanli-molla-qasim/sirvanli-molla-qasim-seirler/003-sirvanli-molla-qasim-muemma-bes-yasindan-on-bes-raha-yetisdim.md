@@ -27,6 +27,6 @@ Borclu etdi on beş nəstə insanı,
 Beşi üsul, beşi fürü, beşi nə?
 
 Şikəstə Qasımam, heyhat içində,
-Yeddi ərkan, səkkiz sifət içində,
+Yeddi ərkan, səkkiz sifat içində,
 Müsəlmanlar beş vaxt səlat içində,
 Beşi üsyan, beşi nisyan, beşi nə?

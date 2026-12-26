@@ -47,7 +47,7 @@ Doldur mey ilə camı,
 Didarına müştaqəm
 
 Ey dərdimə dərmanım,
-Ey dil şəhrinə sultanım,
+Dil şəhrinə sultanım,
 Ey Yusifi-Kən'anım,
 Didarına müştaqəm
 

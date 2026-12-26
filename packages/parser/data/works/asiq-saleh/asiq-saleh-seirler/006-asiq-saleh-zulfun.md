@@ -23,11 +23,11 @@ Cəmalın aylan gündən aridir,
 Sünbülü-bənövşədən tazətər zülfün
 
 Çin elindən gələn əttara bənzər,
-Müşk-ənbər yüklü tacirə bənzər,
+Müşk-ənbər yüklü tüccara bənzər,
 Gənc üstə yatan şəhmara bənzər,
 Gəh dişlər yanağın, gəh öpər zülfün
 
-Onunçün qorxuram sərindən teldən,
+Onunçün qorxuram sərində teldən,
 Bir dəm xali olmaz fitnədən feldən,
 Gəh düşər gərdənə, gəh qucar beldən,
 Vurar eşq əhlini bixəbər zülfün

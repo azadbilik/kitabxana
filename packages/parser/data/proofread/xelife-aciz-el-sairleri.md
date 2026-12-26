@@ -7,14 +7,14 @@ Nə gözəl insan yaradıb,
 Hamunı surəti-məhz,
 Bu gözəli can yaradıb.
 
-Qurban olum o tamaşa,
+Qurban olum o nəqqaşə,
 Surətin ki getdi başa,
 Bu cani ol kaman qaşa,
 Əzəldən qurban yaradıb.
 
 Zahidsən, saxla imanı,
 Cənnət özünə ərzani,
-Mənə elə bu cananı,
+Mənə Allah bu cananı,
 Huri və qılman yaradıb.
 
 Bu gözlə elə nəzər,
@@ -39,9 +39,9 @@ Bulud kimi kəsər zülfün.
 Edəndə hökmünü cari,
 Çapar qıpçaq və tatarı,
 Öldürür min dil əfkarı,
-Hər tellərindən əsər zülfün.
+Hər telindən asar zülfün.
 
-Deməm zülf canandır,
+Demənəm zülf canandır,
 Yəqin bir rişteyi-candır,
 Və ya bir dəstə reyhandır,
 Gül yüzündə əsər zülfün.
@@ -49,7 +49,7 @@ Gül yüzündə əsər zülfün.
 Acizi yetirdi cana,
 Elədi dəli divanə,
 Salur çah-zənəxdana,
-İçər qanım sorar zülfün.
+İçər qanım susar zülfün.
 
 # Gəraylı: Məgər bir can nolur, bilməm
 
@@ -74,8 +74,8 @@ Deyək xurşidi-tabana,
 Bu aradan qədəm çəksin.
 
 Mənim bəxtim tək siyahı,
-Bu Acizə dərd-ü-ahı,
 Kim görüb, hanı gəvahı,
+Bu Acizə dərd-ü-ahı,
 Fələk qoymadı kəm çəksin.
 
 @@ 090
@@ -98,8 +98,8 @@ Qocaldım, ömrüm tükəndi,
 Bir tazə cavan əlindən.
 
 Sevdim bir yar bivəfa,
-Yemişəm yüz tiri-cəfa,
 Sitəmi Acizə vəfa,
+Yemişəm yüz tiri-cəfa,
 Bu qaşı kaman əlindən.
 
 # Gəraylı: Xalxalın göy çəmənində
@@ -120,8 +120,8 @@ Müxtəsər zülməti-şəbdə,
 Xurşidi-ənvəri gördüm.
 
 Demə o sərvi-qaməti,
-Qiyamidir əlaməti,
 Qiyamində qiyaməti,
+Qiyamidir əlaməti,
 Şurişi-məhşəri gördüm.
 
 @@ 091
@@ -129,7 +129,7 @@ Qiyamində qiyaməti,
 Ox kirpiyin zülfi-pərçin,
 Acizin qanilə rəngin,
 Həm bir alıcı laçın,
-Həm bir kəpək-dəri gördüm.
+Həm bir kəbki-dəri gördüm.
 
 # Gəraylı: Siz görək sani-biçun
 

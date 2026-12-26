@@ -13,18 +13,18 @@ status: DRAFT
 ---
 Növrəstə Cavadım,
 Güldəstə Cavadım,
-Heyf olsun ki getdin sən,
+Heyf ola ki getdin sən,
 Ey xəstə Cavadım.
 
 Qaldı bədövün cərgə düzülmüş, başı bağlı,
-Üstü bəzənən xələtin əsbabı yaraqlı,
+Üstü bəzənən xələtin əsbablı yaraqlı,
 Hərdəm yolunu gözlər atın oxlu sadaqlı,
 Peykanlı Cavadım,
 Saf qanlı Cavadım,
 Çıxdın necə tez sandan,
 Ey sanlı Cavadım.
 
-Divanxanana baxıb qulların ağlar,
+Divanxanana baxıbanı qulların ağlar,
 Qapıda əli bağlı durub ellərin ağlar,
 Bülbülün oxur bağda, qızıl güllərin ağlar,
 Hörmətli Cavadım,
@@ -37,7 +37,7 @@ Kaşanəsi viranə, boş otağına qurban,
 Getdin, ay oğul, necə dözüm dağına qurban,
 Həmmətli Cavadım,
 Qeyrətli Cavadım,
-Qayıt geriyə, qapılanım,
+Qayıt geriyə, qaplanım,
 Sövlətli Cavadım.
 
 Yayınma gözümdən, dinim-imanım, oğul, vay,

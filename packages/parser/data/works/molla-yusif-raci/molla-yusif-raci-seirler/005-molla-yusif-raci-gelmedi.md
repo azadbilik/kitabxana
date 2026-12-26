@@ -18,9 +18,9 @@ Aman Allah, yar əyləndi, gəlmədi,
 Həsrətindən əlif qədəm bükərəm,
 Aman Allah, yar əyləndi, gəlmədi
 
-Gələm dedi, vəd eylədi getdi,
+Gəlləm dedi, vəd eylədi getdi,
 Sözü xilaf oldu, vədədə ötdü,
-Səbəb nöldü bizi münçə unutdu,
+Səbəb nöldü bizi munca unutdu,
 Aman Allah, yar əyləndi, gəlmədi
 
 Badi-səba dost kuyundan gələndə,
@@ -30,7 +30,7 @@ Aman Allah, yar əyləndi, gəlmədi
 
 Gələn varmı görüm yarı gördümü,
 Varıb ərz eyləyim ona dərdimi,
-Bilmən əndə ğəyrə könül verdimi,
+Bilmən anda ğəyrə könül verdimi,
 Aman Allah, yar əyləndi, gəlmədi
 
 Aşikar oldu dərdi-pünhanım,

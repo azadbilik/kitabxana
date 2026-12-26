@@ -2,7 +2,7 @@
 
 # Məşkat
 
-Və nə xurşid sifət bəzmsəradır Məşkat,
+Vəh, nə xurşid sifət bəzmsəradır Məşkat,
 Sərbəsər məhfil-ara bəzli-ziyadır Məşkat
 
 Hər dəni-zadələrin yaxması anı nə rəva,

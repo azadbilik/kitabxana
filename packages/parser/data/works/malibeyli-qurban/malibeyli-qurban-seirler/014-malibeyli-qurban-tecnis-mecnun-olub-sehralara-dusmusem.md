@@ -15,7 +15,7 @@ status: DRAFT
 Məcnun olub səhralara düşmüşəm,
 Zeydsən Leylinin sorağını gör,
 Dağdan dağa səng-i xarə çəkmişəm,
-Şikəstə əndamın sorağını gör
+Şikəstə əndamım sorağını gör
 
 Hicran gəldi, ver, sevdiyim, bostana,
 Qoynun içi əcəb dönüb bostana,

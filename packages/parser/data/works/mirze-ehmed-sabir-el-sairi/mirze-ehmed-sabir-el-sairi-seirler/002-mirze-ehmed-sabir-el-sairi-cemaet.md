@@ -19,8 +19,8 @@ Həm dam qurub xalqa səpir danə, cəmaət.
 
 Ətfal ki üsrət çəkir əlhal çörəkdən,
 Görür kişilər işləri can ilə yürəkdən,
-Çox gürlük edib meşədə ağac dirəkdən,
-Həm zəhmətə qayırıban şanə, kürəkdən,
+Çox korluq edib meşədə ağac dirəkdən,
+Həm zəhmətlə qayırıban şanə, kürəkdən,
 Yeksər yığışıb getdilə Sisyana, cəmaət.
 
 Bu qüssə verübdi bizi aləmdə güdazə,
@@ -31,7 +31,7 @@ Gər verməsələr çarə, nədir ana, cəmaət.
 
 Çoxdandı gəlib bura (Fərhad Əli Əkbər),
 Çox nisyə alur xalq, qalıb aciz və müztər,
-Bu yerdə oturmaq xalqa çox hövsələ istər,
+Bu yerdə oturmaxlığa çox hövsələ istər,
 Vallahi ki, axır yetər cana, cəmaət.
 
 Bir Şah Vəlid (Cənlü)də sakindi cənabı,
@@ -42,13 +42,13 @@ Axır bürünər kirlicə yorğana, cəmaət.
 
 Bu könlüm olub dərd-ü-qəm-ü-möhnətə amac,
 Hər evinə nahar etməyə bir kimsəyə möhtac,
-(Abbasəli) və (Kürd Həsən)dir bizə əlac,
+(Abbasəli) və (Kürd Həsən)dir bizə leylac,
 Axır günü bizlərdə olar, tək qalarıq aç,
 Gəl and içim ol ayeyi-Qurana, cəmaət.
 
 Məxdumi-Mükərrəm Əli nəvadə Hacı Xan,
 Taciriliyi aləmdə hesab elədi asan,
-Axır qalacaq nisyə verib dideyi-giryan,
+Axır qalacaq nisyə verib didəsi giryan,
 Borclu aparar hər nə ki var qapıda heyvan,
 Siz onda baxın nalə vü əfqana, cəmaət.
 
@@ -56,7 +56,7 @@ Molla Əliqulunun gül geyib tazə çuxasın,
 Hatəm özü tərif qılıb cud-u-səxasın,
 Xalqın eyləyib zaye bu qaymaq yuxasın,
 Bitlər darışıb sirkə basıb çünki yaxasın,
-Qoymaz gələ biçarə ata, cana, cəmaət.
+Qoymaz gələ biçarə ətə, cana, cəmaət.
 
 Tul eyləmə bu şeri, əya Sabiri-məhzun,
 Əlhəq bu cəmaət eyləyibdi səni dilxun,

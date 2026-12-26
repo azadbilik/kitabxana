@@ -33,10 +33,10 @@ Nə əcəb əhmər gül lalə yanağın gördüm,
 Nə əcəb cənnət içində belə bağın gördüm,
 Nə əcəb fürsətlə xəlvət otağın gördüm,
 Nə əcəb dişləməli, öpməli çağın gördüm,
-Nə əcəb eyləyib ələ məni yarı bu qızın
+Nə əcəb eyləyib Allah məni yarı bu qızın
 
 Nə əcəb söhbəti var xürdə-məqalat nə əcəb,
-Nə əcəb dərd dilə verdi kifayət nə əcəb,
+Nə əcəb dərd dilə verdi kifayat nə əcəb,
 Nə əcəb düşmüş imiş nəqşi-xəyalat nə əcəb,
 Nə əcəb istər imiş busə vüsalat nə əcəb,
 Nə əcəb Qurbana rast gəldi bazarı bu qızın

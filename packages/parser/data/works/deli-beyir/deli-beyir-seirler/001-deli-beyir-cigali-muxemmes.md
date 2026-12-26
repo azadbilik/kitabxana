@@ -1,7 +1,7 @@
 ---
 slug: deli-beyir-cigali-muxemmes
 sourceId: halle-33543-deli-beyir-t1
-titleAz: Çığalı müxəmməs
+titleAz: Cığalı müxəmməs
 authorSlug: deli-beyir
 collectionSlug: deli-beyir-seirler
 originalLang: AZ_LATIN
@@ -19,7 +19,7 @@ Ey sevgili yarım,
 Ey tərfə nigarım,
 Sənsən gül-üzarım,
 Yox səbr-ü qərarım,
-Xaliqinə, peyğəmbərinə, tarına qurban
+Xəllaqına, peyğəmbərinə, tarına qurban
 
 Gər ərşi-fələkdən yenə yüz huri cahana,
 Görməz sənə bənzər gözəli çeşmi-zəmanə,
@@ -32,7 +32,7 @@ Zülmündən usan yar,
 On dörd gecəlik ay təki ruxsarına qurban
 
 Xali-siyahın qara qılıb rəngi-bəlalı,
-Güftarın-ü ləbin şirin edib şəhdi-zülalı,
+Güftari-ləbin şirin edib şəhdi-zülalı,
 
 Əbruylərin yay tək əyib göydə hilalı,
 Yeni ayın yoxdu bu dünyada zəvalı,
@@ -44,7 +44,7 @@ Gəl, qadanı alım,
 
 Gəl aşiqinə sərvi-xuraman sən ol, gəl,
 Məczubuna, məftununa canan sən ol, gəl,
-Qara könlünə mehri-dərəxşan sən ol, gəl,
+Qara gününə mehri-dərəxşan sən ol, gəl,
 Ey sərvi-rəvan, zülfi-pərişan sən ol, gəl,
 Ver zib cəmalə,
 Yax vəsmə hilalə,
@@ -58,6 +58,6 @@ Yoxdur üzümün fərqi xəzəldən sənə məlum,
 Çəkməz əlin üşşaq gözəldən sənə məlum,
 Ey dilbəri-tənnaz,
 Ey səvləti-şahbaz,
-Etmə Bəyirə naz,
+Etmə Bəbirə naz,
 Gəl ol mənə həmraz,
-Xaliqinə, peyğəmbərinə, tarına qurban
+Xəllaqına, peyğəmbərinə, tarına qurban

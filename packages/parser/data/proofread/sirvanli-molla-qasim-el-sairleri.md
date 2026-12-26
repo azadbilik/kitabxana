@@ -18,7 +18,7 @@ Borclu etdi on beş nəstə insanı,
 Beşi üsul, beşi fürü, beşi nə?
 
 Şikəstə Qasımam, heyhat içində,
-Yeddi ərkan, səkkiz sifət içində,
+Yeddi ərkan, səkkiz sifat içində,
 Müsəlmanlar beş vaxt səlat içində,
 Beşi üsyan, beşi nisyan, beşi nə?
 
@@ -26,7 +26,7 @@ Beşi üsyan, beşi nisyan, beşi nə?
 
 Məqabirdən güzər etdim,
 Əcaib mərdüman gördüm,
-Qaranlıqı torpaq altında
+Qaranqu torpaq altında
 Yatar cismilə can gördüm
 
 Yoluxdum bir günahkara,
@@ -56,7 +56,7 @@ Kimi zövq ilə söhbətdə,
 Kimi rənc ilə möhnətdə,
 Qatı halın yaman gördüm
 
-Qəbur əhli sifətini,
+Qəbur əhli sifatını,
 Bəyan etdin sən, ey Qasım,
 Oturma yol qırağında,
 Dəxi sındır həman gördüm
@@ -84,6 +84,6 @@ Heç deməzsən tifli-eşqə, ey uşşaq,
 Sədri-şəmsimdən ya sənəm sənəm
 
 Meydani-eşqində ya Səməd Səməd,
-Dost çəkmiş ismini ya Səməd Səməd,
+Dost çəkmiş isminə ya Səməd Səməd,
 Qasımam çağırram ya Səməd Səməd,
 Sənan tək deməzəm ya sənəm sənəm

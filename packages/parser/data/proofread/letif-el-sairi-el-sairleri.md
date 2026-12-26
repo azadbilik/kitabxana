@@ -2,7 +2,7 @@
 
 # Üç gözəl
 
-Pirsahat çaydan keçdim,
+Pirsahat çayından keçdim,
 Çay üstə üç gözəl gördüm,
 Birindən su alıb içdim,
 Çay üstə üç gözəl gördüm
@@ -47,5 +47,5 @@ Tutmuşam əldən qoymaram,
 — Pərizad:
 Sən nə bildin bəs halımı,
 Xəlvətcə tutdun əlimi,
-Əm ləbimi, qoç bəyimi,
+Əm ləbimi, quc belimi,
 Gəlsə əgər əllərindən

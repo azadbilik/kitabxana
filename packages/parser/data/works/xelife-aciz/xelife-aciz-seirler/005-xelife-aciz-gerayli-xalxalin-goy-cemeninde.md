@@ -28,11 +28,11 @@ Müxtəsər zülməti-şəbdə,
 Xurşidi-ənvəri gördüm.
 
 Demə o sərvi-qaməti,
-Qiyamidir əlaməti,
 Qiyamində qiyaməti,
+Qiyamidir əlaməti,
 Şurişi-məhşəri gördüm.
 
 Ox kirpiyin zülfi-pərçin,
 Acizin qanilə rəngin,
 Həm bir alıcı laçın,
-Həm bir kəpək-dəri gördüm.
+Həm bir kəbki-dəri gördüm.

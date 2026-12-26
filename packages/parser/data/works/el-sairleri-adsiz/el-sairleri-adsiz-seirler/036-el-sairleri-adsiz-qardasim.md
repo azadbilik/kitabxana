@@ -17,8 +17,8 @@ Gəl belə yalvaraq biz anamıza,
 Bəlkə dərdimizi qana, qardaşım.
 
 Anam istər eşqimizi savuda,
-Biz baxmarıq hərgiz belə ovuda,
-Fələk salıb bizi yanar bir ota,
+Biz baxmarıq hərgiz belə öyüdə,
+Fələk salıb bizi yanar bir oda,
 Gərək qalaq yana-yana, qardaşım.
 
 Biz düşmüşük bir bəlalı davaya,

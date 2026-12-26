@@ -19,12 +19,12 @@ Ol kakilli şahmar gəldi
 
 Ey hüsn səririnə şəhənşəh,
 Qıl aşiqə iltifat, kə-kə,
-Manəndi turac, kəklik qəhqəhə,
+Manəndi turac, kəbk qəhqəh,
 Könlüm quşu indi eylə cəhcəh,
 Güllər açılıb bahar gəldi
 
 Bilmən bu nə hikmət xudadır,
-Canım qəm eşqinə mübtəladır,
+Canım qəm eşqə mübtəladır,
 Fərzənd əziz Mustafadır,
 Hər müyə bədəndə bir sədadır,
 Xurşidi-fələk şüar gəldi
@@ -37,7 +37,7 @@ Birəhm olan nigar gəldi
 
 Gülgün geyinib o huri-zadə,
 Yarəbbi yetir bizi müradə,
-Başında "Alafa" ipək libadə,
+Başda "Alafa" ipək libadə,
 Mən aşiqi-zar dil fütadə,
 Bizdən usanub kənar gəldi
 

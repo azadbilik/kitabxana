@@ -16,7 +16,7 @@ Aman ana, dur gör ağlayan kimdi,
 Elə san dünyanı çaldı başıma,
 Aman ana, dur gör ağlayan kimdi
 
-Sinəm dəyənlü dağ arasında,
+Sinəm düyünlü dağ arasında,
 Pilətə kimi yandım yağ arasında,
 Yarım odur gəzir bağ arasında,
 Aman ana, dur gör ağlayan kimdi

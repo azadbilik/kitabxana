@@ -34,11 +34,11 @@ Sufi Məhəmmədə çox ziyan oldu
 
 Çox ziyandı zamanənin gərdişi,
 Necə oldu bizim bəylərin işi,
-Bir yerə dökürdü çomağın başı,
+Bir yerə dökürdü çomağın beşi,
 Dünən Mamaylıda çox tufan oldu
 
 Tufan oldu zülmü bizim Ağdaşın,
-Füqəra-füqəra saxlayırdı başın,
+Fəqir-füqəra saxlayırdı başın,
 Məhəmmədəli rusa verdi qardaşın,
 Özü də bazarda yağ satan oldu
 
@@ -70,14 +70,14 @@ Hacı Həmid qaçdı, o qaçan oldu
 Qaçan Kazım kövənmişdi dağına,
 Getdi girdi Pirhəsənin bağına,
 Mən hazıram sizin bulaq otağına,
-Bilmərəm bu işlər bəs haçan oldu
+Bilmənəm bu işlər bəs haçan oldu
 
 Haçan gəlib ruznamədə bu çilə,
 Nə qalıbdı yazə bu gündən belə,
-Qomlağlı Cəbrayıl tilsimə hələ,
+Qomlağlı Cəbrayıl tələsmə hələ,
 Demə ki qar yağdı, iş yaman oldu
 
 Yaman oldu talеh, iş döndü bədə,
 Niyyətim var idi bu il Məkkədə,
 Mürid Məhəmməd diyür gedək Məşhədə,
-Pasportsuz getməyim biimkan oldu
+Başburtsuz getməyim biimkan oldu

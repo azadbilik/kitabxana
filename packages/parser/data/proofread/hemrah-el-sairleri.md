@@ -7,7 +7,7 @@ Aman ana, dur gör ağlayan kimdi,
 Elə san dünyanı çaldı başıma,
 Aman ana, dur gör ağlayan kimdi
 
-Sinəm dəyənlü dağ arasında,
+Sinəm düyünlü dağ arasında,
 Pilətə kimi yandım yağ arasında,
 Yarım odur gəzir bağ arasında,
 Aman ana, dur gör ağlayan kimdi
@@ -34,7 +34,7 @@ Bülbül cübbə geymiş yarın dəmində,
 Danışanda şəkər əzir fəmində,
 Dindirəndə lə'l-dür əfşan, pəri
 
-Hakimsən, qoy ət, alma vəbalı,
+Hakimsən, qövr et, alma vəbalı,
 Sərasər qələnfir müxəmmər əbali,
 Yaşıl nimtənəli gülgüz qəbalı,
 Başında dəstari-zərnişan, pəri
@@ -48,13 +48,13 @@ Gəl gör ki həsrətindən çıxdı can, pəri
 
 # Dönən deyiləm
 
-İxtiyar səndir, vəfalı dilbər,
+İxtiyar sənindir, vəfalı dilbər,
 Mən sənin könlünə dəyən deyiləm,
 Nə səbəbdir məndən kənar gəzirsən,
 Sirrini yadlara deyən deyiləm
 
 Tavus kimi sayqal ver gül üzünə,
-Danışanda mail olam sözünə,
+Danışanda mail ollam sözünə,
 İllər ilən gözüm baxsa gözünə,
 Tanrı bilsin səndən dönən deyiləm
 

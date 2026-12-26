@@ -32,7 +32,7 @@ Gələr baci xətadən zəbt idüb İran ü Turani
 Fəlatun rütbə və Bəqrat daniş, Calinus hikmət,
 Xəlaqi yox, əgər var isə, Çaydır mövt dərmanı
 
-Ərəstu kəndi təqsiçün xəyanət görməsə caiz,
+Ərəstu kəndi nəfsiçün xəyanət görməsə caiz,
 Niçün çaydan keçib İskəndər istər abi-heyvani
 
 @@ 149
@@ -49,7 +49,7 @@ Məzaqın təlx isə şirin daniş qaynat səmavarı,
 Bu dəmdə qan yutar vaiz baxub bu çayi-gülfama,
 İçər bil ki qəzəblə tapsa xun mey pərəstani
 
-Zəmiri-ənvərin mir'atı-mehr-i-münəcca deyirlər,
+Zəmiri-ənvərin mir'atı-mehr-i-müncəli deyirlər,
 Ki kəşf eylər dərunu-dildə hər əsrari-pünhani
 
 Halal olsun deyib rahi-tələbdə çəkdiyin zəhmət,
@@ -59,7 +59,7 @@ Səpehr Pudnus içrə aftab istəkan dərsan,
 Tülu' etdikdə əncüm kimi pünhan etdi fincani
 
 Könül dəryasinə şam ü səhər gər axsa çay seyli,
-Edər müstəğriq dəryanı, xəbər et bəhri-Ümmani
+Edər müstəğriq dərya, xəbər et bəhri-Ümmani
 
 Edər bəhri-mühiti ba təlatüm olsa mövc-ənqiz,
 Şükuhi-qülzüm-i pürcoş tufanxiz "Çaydan"ı
@@ -67,7 +67,7 @@ Edər bəhri-mühiti ba təlatüm olsa mövc-ənqiz,
 Həman bir qətrəsilə ibri-ləzzətbar Çaydanın,
 Edər əzb Fəratə münqəlib təlxi-dəryani
 
-Zülal ləvləsi tamavər əlnəhr caridir,
+Zülal ləvləsi ta Mavəraünnəhr caridir,
 Xuda sər çeşmeyi-fəzli-əmim etmiş o bəhrani
 
 Mühiti-ləzzətin hər qətrəsi bir bəhri-raiqdir,
@@ -88,7 +88,7 @@ Qida-yi ruh edərdim, dəstimə keçsəydi bir qətrə,
 Budur xofüm, məni qərq eyləyə bu çayi-tuğyani
 
 Zərurət ol qədərdir kim qəzaya razıyım indi,
-Gətirmərəm əql ü fikrə qeyrəti-əmsal ü əqrani
+Gətirməm əql ü fikrə qeyrəti-əmsal ü əqrani
 
 Nə çarə, belə oldu hökmi-imzayi-qəza naki,
 Gərəkdir qismətə razi olaq, ey Kəşfi Vardani
@@ -108,10 +108,10 @@ Soxtanı mədh eyləyən şair arayə çox gələr,
 Yazmışam sizdə görək həqdir ya bühtan soxtalar
 
 Gərçə zahirdə baxırsan bir yazıqdır binəva,
-Batinində əl aparsan çox yamandır soxtalar
+Batininə əl aparsan çox yamandır soxtalar
 
-Qurd deyilər bunlar bürünmüş gusfəndin cildinə,
-Kinəli əqrəb ya əfi ilandır soxtalar
+Qurddılar bunlar bürünmüş gusfəndin cildinə,
+Kinəli əqrəb və ya əfi ilandır soxtalar
 
 Harda görsə həddi-təklif olmayan sibyanları,
 Öldürürlər özlərin ..... soxtalar
@@ -124,17 +124,17 @@ Lehv ü lə'bə getməyə çox pəhləvandır soxtalar
 Nəfsi-əmmarə əlində həm əsir və həm əcir,
 Bir-birinə həm hədəf həmdə sənandır soxtalar
 
-Həm qanan rəmz anlayan rəmz ü işarə düşünən,
+Him qanan rəmz anlayan rəmz ü işarə düşünən,
 Çəm-xəm ilə xəm olan yaylı kamandır soxtalar
 
-Rakib və mərkub olub bir-birilə üns edər,
+Rakib və mərkub olub bir-birlərilə üns edər,
 Həm təpə həm pilləkən həm nərdbandır soxtalar
 
 Qövmi-Lut'a peyrov olmuş lutilərdir cümləsi,
 Gah xoruz gahı bəçə gah makyandır soxtalar
 
 Bəzisi oxuduğu elminə amil olmasa,
-Dağıdarlar aləmi bust-bünyandır soxtalar
+Dağıdarlar aləmi bu süst-bünyan soxtalar
 
 Bir-birilə gər sədaqət göstərürlər zahira,
 Batinən bir ramii-tir ü sinandır soxtalar
@@ -143,4 +143,4 @@ Batinən bir ramii-tir ü sinandır soxtalar
 Əmrəd və Mabun ləbi şirin zəbandır soxtalar
 
 Molla Kəşfi bühtan ilə xəlqi zəmm etməz yəqin,
-Pünhan əsrar qamu elə əyandır soxtalar
+Bu nihan əsrar qamu elə əyandır soxtalar

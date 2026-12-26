@@ -32,6 +32,6 @@ Bir yarə can ver ki sənə yar olsun,
 Sən ki gedib özgələrə yar oldun
 
 Qəm çəkməkdən canım üzüldü billah,
-Dilbəri görsə gər diyin siz Allah,
+Dilbəri görsəniz diyin siz Allah,
 Neylmişdi sənə fəqir Abdulla,
 Ağyarə gül olub ona xar oldun

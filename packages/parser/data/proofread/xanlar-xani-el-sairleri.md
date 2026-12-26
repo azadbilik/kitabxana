@@ -40,13 +40,13 @@ Dərdimi, halımı andan sordunmu,
 Çoban, nə diyara getdi sevdiyim?
 
 — Çoban:
-Bir ay əvvəldi yarın bundan keçəli,
+Bir ay oldu yarın bundan keçəli,
 Eşq camın şərabını içəli,
 Gizli sirlərin mənə açalı,
 Çoxlu əmanətlər etdi də getdi
 
 — Xurşid:
-Deyirdilə gəl, sənin bağ olsun,
+Xurşid deyir: diləyin sənin bağ olsun,
 Yalançı dünyada başın sağ olsun,
 
 @@ 054
@@ -57,5 +57,5 @@ Haqq divanında üzün ağ olsun,
 — Çoban:
 Tanrı qovuşdursun nazlı yarına,
 Uğurlar tuş olsun kar-u barına,
-Ərz olsun gözlər şəhr-yarına,
+Ərz olsun gözəllər şəhr-yarına,
 Bu yerdə üç gecə yatdı da getdi

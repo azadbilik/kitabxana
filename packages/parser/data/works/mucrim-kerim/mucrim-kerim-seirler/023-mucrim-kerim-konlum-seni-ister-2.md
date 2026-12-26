@@ -18,7 +18,7 @@ Yüz saqi-kövsər ola, könlüm səni istər,
 Yüz qaməti-ərər ola, könlüm səni istər
 
 Yüz mah misl-i afəti-can gözləri xumar,
-Yüz sib-zənəx qönçə dəhən nərgisi-bimar,
+Yüz sib-zəqən qönçə dəhən nərgisi-bimar,
 Yüz zülfi-pərişan bəla cövbəti-xunxar,
 Yüz qaşı kaman şux pərizad cəfakar,
 Yüz kirpiki xəncər ola, könlüm səni istər
@@ -27,7 +27,7 @@ Yüz ləli-kəhrəbar ola, yüz gülşəni-rəngin,
 Yüz qaşı kaman incə miyan ləbləri şirin,
 Yüz qaməti-rəna ola, yüz kakili-pürçin,
 Yüz mahi-məlahət büti-zeba gül-nəsrin,
-Yüz zülfi-münənbər ola, könlüm səni istər
+Yüz zülfi-müənbər ola, könlüm səni istər
 
 Yüz sim bədən incə miyan gözləri məstan,
 Yüz dilbər ola huriliqa nazik çəsban,

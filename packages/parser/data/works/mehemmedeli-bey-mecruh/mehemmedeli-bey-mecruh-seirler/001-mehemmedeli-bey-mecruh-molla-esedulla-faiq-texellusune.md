@@ -24,7 +24,7 @@ Dedik: inşallah tapdıq bir nəval
 Dedik: tanıyırsan Molla Əsədi?
 Gördük coşa gəlir cism və cəsədi,
 Dostum deyiləm, onun həsədi,
-Deyincə könlümüzdən rəf oldu məlal
+Deycək könlümüzdən rəf oldu məlal
 
 Dedi: duası var sənə çox onun,
 Yarəb, yetəcəkmi vüsalə vüsal,
@@ -46,7 +46,7 @@ Açdıq, gördük mətləbində tazı var,
 Xalqa demədim kəşfi-razı var,
 Yəni toxunmasın hörmətə zaval
 
-Qəlyansızlıq mənə verib zəhmət,
+Qəlyansızlıq mənə veribdir zəhmət,
 Nəşə verdi, ay can, mənə bu söhbət,
-Məzhəkə zarafat eylədin qeybət,
+Məzhəkə zarafat eylədik qeybət,
 Əlbəttə, Məcruha edərsən halal

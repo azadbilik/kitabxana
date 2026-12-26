@@ -18,14 +18,14 @@ Vermə qəm eşqində mənə münçə sən azar,
 Min cövr ki gördüm mən, hicranzədə naçar,
 Əql oynadı sərdən,
 Od qalxdı ciyərdən,
-Bu ahi-şərdən,
+Bu ahi-şərərdən,
 Oldum bu səhərdən,
 Pürqövi-şikəm nafeyi-Tatarə giriftar
 
 Qəsdin nədir, ey qönçədəhən, sib zənəxdan,
 Gül qönçəsi rəşkindən olub çak giriban,
-Münçə nə geyibsən təngə yaşıl və əlvan,
-Mümkündürmi hər gündə qılam canımı qurban,
+Münçə nə geyibsən təninə yaşıl və əlvan,
+Mümkündümi hər gündə qılam canımı qurban,
 Ey gülşəni-gülzar,
 Ey ləli-şəkərbar,
 Ey turrəsi-tərrar,
@@ -56,7 +56,7 @@ Bir bülur əndam, tərfə cananım,
 Bir nazənin ədalı tuti zəbanım,
 Bir qönçə dəhanım hani görünməz
 
-Bir ləbi şəkər, mahi-münəvvər,
+Bir ləbləri şəkər, mahi-münəvvər,
 Bir yanağı əhmər, xurşidi-xavər,
 Bir qəndi-mükərrər, bir gül-cəfər,
 Bir telli reyhanım hani görünməz
