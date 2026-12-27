@@ -68,6 +68,14 @@ export class WorksController {
     return this.works.catalog();
   }
 
+  /** The genres and forms an author's works list has works in: the filters its page offers */
+  @Public()
+  @PublicCache()
+  @Get('filters')
+  authorFilters(@Query('authorSlug') authorSlug?: string) {
+    return this.works.authorFilters(String(authorSlug ?? ''));
+  }
+
   @Public()
   @PublicCache()
   @Get('daily')

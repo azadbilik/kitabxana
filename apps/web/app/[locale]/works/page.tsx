@@ -9,7 +9,7 @@ import { WorkCard, type Incipit } from '@/components/works/WorkCard';
 import { ReadingTimeMeta } from '@/components/works/ReadingTimeMeta';
 import { TagPills } from '@/components/works/TagPills';
 import { Pagination } from '@/components/ui/Pagination';
-import { parseWorkFacets, worksPath, type WorkFilters } from '@/lib/facets';
+import { offeredFilters, parseWorkFacets, worksPath, type WorkFilters } from '@/lib/facets';
 import { defaultLocale, localePath } from '@/lib/i18n';
 import { getLabels } from '@/lib/labels';
 import { listedEntry, type ListedBook } from '@/lib/books';
@@ -146,14 +146,18 @@ export default async function WorksPage({ params, searchParams }: Props) {
   /** The list under other filters or another order, from page one */
   const href = (f: WorkFilters, change: Partial<View> = {}) => worksPath(locale, f, { ...view, page: undefined, ...change });
 
-  const [result, tags, t, tt, home, ts] = await Promise.all([
+  const [result, present, tags, t, tt, home, ts] = await Promise.all([
     api.getWorks(worksQuery(locale, filters, view)) as Promise<WorksResponse>,
+    // Without an answer every filter is offered
+    filters.author ? api.getAuthorFilters(filters.author).catch(() => undefined) : undefined,
     api.getTags().catch(() => []),
     getTranslations({ locale, namespace: 'works' }),
     getTranslations({ locale, namespace: 'tags' }),
     getTranslations({ locale, namespace: 'home' }),
     getTranslations({ locale, namespace: 'search' }),
   ]);
+  const genres = offeredFilters(GENRE_FILTERS, present?.genres, filters.genre);
+  const forms = offeredFilters(FORM_FILTERS, present?.forms, filters.form);
   const narrowed = Boolean(filters.genre || filters.form || view.muddet || view.sort);
   const themes = tags.filter((tag) => tag.kind === 'THEME' && tag.works > 0);
   const sortLabel: Record<Sort, string> = { popular: t('sort_popular'), year: t('sort_year'), title: t('sort_title') };
@@ -179,35 +183,39 @@ export default async function WorksPage({ params, searchParams }: Props) {
 
       <div className="filter-bar">
         {/* Genre and form replace each other (a form is a kind of poem); the author stays */}
-        <div className="filter-group">
-          <span className="filter-label" id="works-genre_label">{t('genre_label')}</span>
-          <div className="chip-row" role="group" aria-labelledby="works-genre_label">
-          {GENRE_FILTERS.map((g) => (
-            <Link prefetch={false}
-              key={g}
-              href={href(filters.genre === g ? { author: filters.author } : { author: filters.author, genre: g })}
-              {...pill(filters.genre === g)}
-            >
-              {labels.genre(g)}
-            </Link>
-          ))}
+        {genres.length > 0 && (
+          <div className="filter-group">
+            <span className="filter-label" id="works-genre_label">{t('genre_label')}</span>
+            <div className="chip-row" role="group" aria-labelledby="works-genre_label">
+            {genres.map((g) => (
+              <Link prefetch={false}
+                key={g}
+                href={href(filters.genre === g ? { author: filters.author } : { author: filters.author, genre: g })}
+                {...pill(filters.genre === g)}
+              >
+                {labels.genre(g)}
+              </Link>
+            ))}
+            </div>
           </div>
-        </div>
+        )}
 
-        <div className="filter-group">
-          <span className="filter-label" id="works-form_label">{t('form_label')}</span>
-          <div className="chip-row" role="group" aria-labelledby="works-form_label">
-          {FORM_FILTERS.map((f) => (
-            <Link prefetch={false}
-              key={f}
-              href={href(filters.form === f ? { author: filters.author } : { author: filters.author, form: f })}
-              {...pill(filters.form === f)}
-            >
-              {labels.form(f)}
-            </Link>
-          ))}
+        {forms.length > 0 && (
+          <div className="filter-group">
+            <span className="filter-label" id="works-form_label">{t('form_label')}</span>
+            <div className="chip-row" role="group" aria-labelledby="works-form_label">
+            {forms.map((f) => (
+              <Link prefetch={false}
+                key={f}
+                href={href(filters.form === f ? { author: filters.author } : { author: filters.author, form: f })}
+                {...pill(filters.form === f)}
+              >
+                {labels.form(f)}
+              </Link>
+            ))}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className="filter-group">
           <span className="filter-label" id="works-time_label">{t('time_label')}</span>

@@ -195,6 +195,9 @@ export const api = {
   getAuthorPage: (slug: string) => fetcher<AuthorPage>(`/authors/${slug}?view=page`),
   /** Name, dates and portrait only */
   getAuthorBrief: (slug: string) => fetcher<AuthorBrief>(`/authors/${slug}?view=brief`),
+  /** The genres and forms an author's works list has works in */
+  getAuthorFilters: (slug: string) =>
+    fetcher<{ genres: string[]; forms: string[] }>(`/works/filters?authorSlug=${encodeURIComponent(slug)}`),
   /** Poet of the week, picked so everything shown is in the reader's language */
   /** Every published author with a work count, for the literature tree */
   getAuthorTree: () => sharedGet<TreeAuthor[]>('/authors/tree', 10 * MINUTE),
