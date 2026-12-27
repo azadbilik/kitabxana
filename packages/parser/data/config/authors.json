@@ -6886,5 +6886,7 @@
   {"slug": "hemid-gencevi", "nameAz": "Həmid Gəncəvi", "nameRu": "Хамид Гянджеви", "nameEn": "Hamid Ganjavi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "eyani-gencevi", "nameAz": "Əyani Gəncəvi", "nameRu": "Аяни Гянджеви", "nameEn": "Ayani Ganjavi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "sihab-kagezi", "nameAz": "Şihab Kağəzi", "nameRu": "Шихаб Кагези", "nameEn": "Shihab Kaghazi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
-  {"slug": "rukneddin-xoyi", "nameAz": "Rüknəddin Xoyi", "nameRu": "Рукнаддин Хойи", "nameEn": "Rukn al-Din Khoyi", "type": "POET", "period": "XII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []}
+  {"slug": "rukneddin-xoyi", "nameAz": "Rüknəddin Xoyi", "nameRu": "Рукнаддин Хойи", "nameEn": "Rukn al-Din Khoyi", "type": "POET", "period": "XII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "sems-sucasi", "nameAz": "Şəms Sucasi", "nameRu": "Шамс Суджаси", "nameEn": "Shams Sujasi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "sedr-zencani", "nameAz": "Sədr Zəncani", "nameRu": "Садр Зенджани", "nameEn": "Sadr Zanjani", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []}
 ]

@@ -156,6 +156,8 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   'eyani-gencevi': { era: 'golden', branch: 'persian' },
   'sihab-kagezi': { era: 'golden', branch: 'persian' },
   'rukneddin-xoyi': { era: 'golden', branch: 'persian' },
+  'sems-sucasi': { era: 'golden', branch: 'persian' },
+  'sedr-zencani': { era: 'golden', branch: 'persian' },
   'esref-maragayi': { era: 'sufi', branch: 'poetry' },
   'sah-abbas-i': { era: 'safavid', branch: 'poetry' },
   'sah-abbas-ii': { era: 'safavid', branch: 'poetry' },
