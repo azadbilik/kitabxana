@@ -57,7 +57,7 @@ Doğrudan da, bu elə bir kəsişmə nöqtəsidir ki, müasir ədəbiyyatın han
 
 Qəribə paradoksla qarşılaşırıq: müasir ədəbiyyatda hər hansı bir janrın taleyi tənqidlə ona görə bu dərəcədə sıx surətdə bağlıdır ki, bir tərəfdə tənqid illər uzunu ictimai fikirdə çox mötəbər mövqe qazanmışdır və onun «xeyir-duası», «razılığı» təkdir və təkzibi həmin janrın mövcud keyfiyyətini və inkişaf sürətini təyin edir, perspektivlərini işıqlandırır, digər tərəfdən isə, məhz belə bir aktiv müdaxilə, necə deyərlər, fədakar carilik çox zaman çatışmır.
 
-M.Strelbitski şikayətiənir ki, tənqid «nazik» jurnallarda çap olunan hekayələr barədə az yazır.
+M.Strelbitski şikayətlənir ki, tənqid «nazik» jurnallarda çap olunan hekayələr barədə az yazır.
 
 Bəlkə də Ukraynada belədir, lakin bizdə yalnız belə bizim «qalın» jurnalımızdakı («Azərbaycan» jurnalındakı), kitablarımız-dakı hekayələrimiz də çox zaman tənqid tərəfindən sərf-nəzər edilir. Həm də maraqlıdır ki, hekayədən yazılanda da əsas etibarilə söhbət yaxşı hekayələrdən gedir; həmişə də olmasa, əsasən, yaxşılar görülür və onlardan danışılır.
 

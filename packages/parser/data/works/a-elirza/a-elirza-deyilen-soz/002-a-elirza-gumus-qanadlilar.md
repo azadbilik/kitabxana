@@ -14,7 +14,7 @@ status: DRAFT
 Söküldü dan yeri səfər eşqinə,
 Şairin sözü ox, dili yay olsun.
 Könül, bu xoş üzlü səhər eşqinə
-Dllən ki, ilk ötmək mənə pay olsun.
+Dilən ki, ilk ötmək mənə pay olsun.
 Bu gün təbiətdə başqa büsat var,
 Şığısın göylərə polad qanadlar.
 

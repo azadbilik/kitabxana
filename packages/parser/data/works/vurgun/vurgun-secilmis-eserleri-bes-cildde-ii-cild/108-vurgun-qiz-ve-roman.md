@@ -40,7 +40,7 @@ Xəyal qanadlanır, uçur göylərə.
 Ulduzlu göylərdən gül dərə-dərə
 Bütün kainatı seyr edir insan.
 Dünyalar yaranır hər arzusundan.
-Yaz bunu, bumunu sallayıb yenə
+Yaz bunu, burnunu sallayıb yenə
 "Təbiət nə gərək sovet şerinə"
 Deyən şairlərin ömrü gödəkdir.
 Təbiət insanla gün görəcəkdir.

@@ -58,6 +58,6 @@ Güzgüdə titrəyən qızıl işıq da
 Xəfifcə-xəfifcə hey gülümsəyir..
 Amma... dağlar kimi—analar kimi
 Əyilib beşiyə gülümsəməyi,
-Narıncı-narıncı sözlər deməyl,
+Narıncı-narıncı sözlər deməyi,
 İsticə-isticə sözlər deməyi
 bacarmır onlar...

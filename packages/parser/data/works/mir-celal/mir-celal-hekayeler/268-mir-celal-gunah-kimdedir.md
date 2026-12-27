@@ -226,7 +226,7 @@ Texnikin Mübarək adlı bir kiçik qardaşı vardı. Böyük qardaşının dalb
 
 Nəhayət, texniklə Həqiqət xanım öz aralarında danışıb məsləhətləşdilər ki, oğlanlarının birini Mübarəkə versinlər, lap körpə vaxtından Rəşidin adını ev dəftərindən çıxarsınlar! Kimsəyə də bildirməsinlər.
 
-Bu təklifə Mübarək də, arvadı da şadlıqla razı oldular. Böyük təşəkkürlə uşağı oğulluğa qəbul edib, adını ev dəftərinə saldılar. Rəşidi bacardıqları kimi, firavan, naz-nemətlə böyütməyə başladılar. Hər iki tərəfin razılığı ilə uşaq böyüyür, Miibarəkin evində qol-qanadlanır, ayaq tutub gəzirdi.
+Bu təklifə Mübarək də, arvadı da şadlıqla razı oldular. Böyük təşəkkürlə uşağı oğulluğa qəbul edib, adını ev dəftərinə saldılar. Rəşidi bacardıqları kimi, firavan, naz-nemətlə böyütməyə başladılar. Hər iki tərəfin razılığı ilə uşaq böyüyür, Mübarəkin evində qol-qanadlanır, ayaq tutub gəzirdi.
 
 Bu hadisədən bir xeyli keçmiş dörd oğul atası radio ustasının bir qız uşağı oldu. Həqiqət xanım yeganə qızına, dörd qardaş bacısına Səadət adı qoyub, onu oğlanlarından artıq əzizləməyə, naz-nemətlə böyütməyə başladı.
 

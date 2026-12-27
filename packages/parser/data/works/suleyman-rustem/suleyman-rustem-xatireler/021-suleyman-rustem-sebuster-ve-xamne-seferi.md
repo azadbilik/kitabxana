@@ -107,7 +107,7 @@ Bu adamla bir az əvvəl rəsmi tanış olmuşduq. Onu yalnız səhnədə oxuyan
 
 Bu görüş bir məktəb binasının salonunda keçirilirdi. Dostluq nitqlərindən sonra konsert başlandı. Bizim səhnə ustalarından Bülbül, Həqiqət Rzayeva, Əliövsət Sadıqov və başqaları çıxış etdilər.
 
-Birdən məni təəccüb götürdü. Bu necə dostluq konsertidir ki, cənublu qardaşlarımızdan kimsə onda iştirak etmir. Mən Təbriz ziyalılarına fikrimi söylədim. Onlar dedilər ki, məclisdə bir xanəndəmiz iştirak edir. Yəqin ki, ağzı orucdur, yalnız qubernator Fəhimi ona desə oxuyar. Mən qubernatora fikrimizi söylədim. O yanına gödək boylu, gözü eynəkli bir adamı çağırtdırdı. Qubemator dolğun bədənli şəxsə nə isə dedi.
+Birdən məni təəccüb götürdü. Bu necə dostluq konsertidir ki, cənublu qardaşlarımızdan kimsə onda iştirak etmir. Mən Təbriz ziyalılarına fikrimi söylədim. Onlar dedilər ki, məclisdə bir xanəndəmiz iştirak edir. Yəqin ki, ağzı orucdur, yalnız qubernator Fəhimi ona desə oxuyar. Mən qubernatora fikrimizi söylədim. O yanına gödək boylu, gözü eynəkli bir adamı çağırtdırdı. Qubernator dolğun bədənli şəxsə nə isə dedi.
 
 Bir az sonra konserti idarə edən gənc elan etdi ki, indi Əbülhəsən xan İqbal oxuyacaqdır.
 

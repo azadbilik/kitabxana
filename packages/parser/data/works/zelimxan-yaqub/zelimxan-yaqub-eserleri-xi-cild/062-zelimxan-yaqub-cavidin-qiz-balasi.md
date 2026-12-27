@@ -56,7 +56,7 @@ Körpə nə biləydi ki,
 Ata əlindən tutub məktəbə getməyi də,
 Məktəbdən gəlməyi də,
 Küsüb ağlamağı da, danışıb gülməyi də,
-Əsl səadət imiş, əvəzsiz bir səadətl
+Əsl səadət imiş, əvəzsiz bir səadət!
 Körpə nə biləydi ki,
 Qapının ağzındaca,
 Güdür onu faciə, pusur onu fəlakət.
@@ -142,7 +142,7 @@ Ağrı, nisgil, intizar, acı xatirə qaldıl
 Dağdan bir qaya kimi qopardılar Cavidil
 Gecələrin birində apardılar Cavidil
 Nələr gördü dünyadan gözü eynəkli Cavid,
-Nadanlar tənəsindən qəlbi göynəkli Cavidl
+Nadanlar tənəsindən qəlbi göynəkli Cavid!
 Sıxdı şair qəlbini qara əllər, pəncələr,
 Başladı, nə başladı əzablar, işgəncələrl
 Böhtan işini gördü,
@@ -189,7 +189,7 @@ Gündən-günə çoxalır,
 Ruhunda çırpıntılar, qəlbində iztirablar.
 
 Suallar yığın-yığın,
-Kimdən soruşmaq olar, sükutdadır cavablarl
+Kimdən soruşmaq olar, sükutdadır cavablar!
 Şair getdi qatarda işıqdan qaranlığa,
 Ömrü-günü tuş oldu böyük nigaranlığa.
 Turan öz atasını tez-tez görür yuxuda,
@@ -349,7 +349,7 @@ Lap bu gün də yaşayır,
 Sabah da yaşayacaq Qaliley həqiqətil
 Heç vaxt barışa bilmir həqiqətlə xəyanət,
 Xəyanətin önündə
-Kişiyə bir şey qalır: mərdlik, dözüm, dəyanətl
+Kişiyə bir şey qalır: mərdlik, dözüm, dəyanət!
 Cavid atal Heyif ki,
 Özün görə bilmədin,
 Aldın bəraətini 56-nın yazında.
@@ -362,7 +362,7 @@ Gözümüzün önündə,
 Xalqın dostuna döndü “xalq düşməni” olan kəs,
 Sən bir də təsdiqlədin,
 Öldürəmmir şairi,
-Susdurammır nəğməni nə sürgün, nə də məhbəsl
+Susdurammır nəğməni nə sürgün, nə də məhbəs!
 Nə yaxşı ki, həyatda,
 Can torpağa dönsə də, ruh, ölmür, nəfəs ölmürl
 Yaddaşlara yazılır, nəğmə susmur, səs ölmürl
@@ -390,7 +390,7 @@ Cavidin qız balasıl
 
 Uddu Ərtoğrulu da bir gün qanlı cəbhələr,
 Tanımasın dünyada,
-Heç kəsin qapısını acı rüzgar, bəd xəbərl
+Heç kəsin qapısını acı rüzgar, bəd xəbər!
 Tanıdısa — qəlbini pencər kimi sıxacaq,
 Gəlib-gedib axır ki, axırına çıxacaql
 Ərtoğrulu həyatdan,
@@ -410,7 +410,7 @@ Bacı sızıltısını,
 Qardaş müsibətini,
 Ellərə yaymaq üçün,
 Açmışam ürəyimi, vermişəm qələmə sirr,
-Yazmağı bacarmıram, əlimdə qələm əsirl
+Yazmağı bacarmıram, əlimdə qələm əsir!
 Tez getməsə həyatdan Ərtoğrul ər olardı,
 Möhnətə sinə gərib dərdə çəpər olardı.
 Rəssam ola bilərdi,
@@ -739,7 +739,7 @@ Yenə duyan ürəyə, yazan ələ dönəcəkl
 Ağlına gələrdimi,
 Onu deyə bilmərəm.
 Tək onu bilirəm ki,
-Onda da gəlib ilham, onda da yazıb qələml
+Onda da gəlib ilham, onda da yazıb qələm!
 Kağız tapılmayanda daşa, divara yazıb,
 Necə görüb — ağı ağ, qaranı qara yazıbl
 Ucuzlaşıb, varını heçliyə döndərməyib,
@@ -796,7 +796,7 @@ Cavid öz taleyiylə
 Daşa çevrilən insan, insana çevrilən daş,
 Turan — ata heykəli yaradan heykəltəraşl
 Turan — qardaş əvəzi, rəssam, şair, bəstəkar,
-Dərdini danışanda Müşfiqin çaldığı tarl
+Dərdini danışanda Müşfiqin çaldığı tar!
 Turan — tale çiçəyi, yalqız qalan bənövşə,
 Gül ömrünü yaşamaq — bəlkə ən çətin peşəl
 

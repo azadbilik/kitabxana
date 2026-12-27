@@ -72,7 +72,7 @@ Yumru kişi qollarını açıb qucaqladı.
 
 – Vay, Məşədi Hənifə, qardaş! Sənsənmi? Mən gözümə inanmıram! Sən hara, bura hara?
 
-– Ədə, Ağa Rəhim, mən səni İranda görəndə belə deyildin. Maşallah, nə kökəlmisən, qobuma ta oxşayırsan. Burada nə qayırırsan? Matişgələrin evində nə işin var, lotu?
+– Ədə, Ağa Rəhim, mən səni İranda görəndə belə deyildin. Maşallah, nə kökəlmisən, qohuma ta oxşayırsan. Burada nə qayırırsan? Matişgələrin evində nə işin var, lotu?
 
 Onlar təzədən görüşdülər. Ağa Rəhim stol çəkdi, Məşədi Hənifənin əlindən tutub, oturtdu.
 

@@ -69,7 +69,7 @@ Səbihə də susdu.
 
 Əfsanə çox həyəcanlanmışdı. Ürəyi elə şiddətlə döyünürdü ki, səsini özü də eşidirdi. Doğrudanmı, bu qədər müsibətdən sonra tale onun üzünə gülmək istəyirdi? Ya bu da növbəti bir oyun-qurğu idi?
 
-Əfsanə Elməddinin onu dəlicəsinə sevdiyini billrdi. O özü də Elməddinə qarşı biganə olmamışdı. Hələ Həzrətgülün evində ikən qəlbində yanmış məhəbbət alovları Yusifə ərə gedəndən sonra öləzimişdisə də, tamam sönməmişdi, indi isə əvvəlkindən daha artıq hərarətlə alışmağa başlamışdı. Düzdü, Elməddin ona yad gözü ilə baxırdı, hisslərini zorla da olsa boğurdu, buna balmayaraq hisslər, duyğular gözə görünmədən, duyulmadan iki ürək arasında salınmış görpünü möhkəmləndirirdi. Təkcə Yusifin adı, nəfəsi, məhəbbəti aranı kəsmişdi.
+Əfsanə Elməddinin onu dəlicəsinə sevdiyini bilirdi. O özü də Elməddinə qarşı biganə olmamışdı. Hələ Həzrətgülün evində ikən qəlbində yanmış məhəbbət alovları Yusifə ərə gedəndən sonra öləzimişdisə də, tamam sönməmişdi, indi isə əvvəlkindən daha artıq hərarətlə alışmağa başlamışdı. Düzdü, Elməddin ona yad gözü ilə baxırdı, hisslərini zorla da olsa boğurdu, buna balmayaraq hisslər, duyğular gözə görünmədən, duyulmadan iki ürək arasında salınmış görpünü möhkəmləndirirdi. Təkcə Yusifin adı, nəfəsi, məhəbbəti aranı kəsmişdi.
 
 – Nə deyirsən, qızım? — Səbihə nigarançılıqla xəbər aldı. Əfsanə dinmirdi.
 

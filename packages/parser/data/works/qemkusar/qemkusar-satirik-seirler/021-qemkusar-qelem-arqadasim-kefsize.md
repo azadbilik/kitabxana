@@ -55,7 +55,7 @@ Dalımızca o qədər qarğış olub ah oldu,
 “Molla Nəsrəddin” i qoymur ki, gedə İrəvanə.
 
 Hansı məclisdə düşür bizləri bədnam eliyir,
-Jumala, kəndimizə nifrətin elam eliyir,
+Jurnala, kəndimizə nifrətin elam eliyir,
 İrəvan ehli ona çox böyük ıkram eliyir,
 Çünki qatildi, qoçaqdı, lotudu, şöhrəti var,
 İrəvanda bu cür əşxasların hörməti var,

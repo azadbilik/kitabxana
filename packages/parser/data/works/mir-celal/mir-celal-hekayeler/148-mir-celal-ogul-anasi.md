@@ -327,7 +327,7 @@ Məhər ürəkdən and içdi:
 
 – Adm həqqi, xəbərim yoxdur!
 
-– Gecə donuz kimi bumunu yerə verib yatanda, əlbət ki, xəbərin olmaz!
+– Gecə donuz kimi burnunu yerə verib yatanda, əlbət ki, xəbərin olmaz!
 
 – Bəy, getdiyin ağaya and olsun, gözümü qırpmışamsa!
 

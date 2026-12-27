@@ -26,7 +26,7 @@ Diril bir az, durul bir az, ax bir az,
 
 Ana yurdun obasına qayit gəl,
 Həsrətini yandır bir az, yax bir az.
-Tərlan quşun yuvasına qaylt gəl,
+Tərlan quşun yuvasına qayıt gəl,
 Gedənlərə rəhm eyləsin Haqq bir az.
 Diril bir az, durul bir az, ax bir az,
 Dön indi də bu dağlara bax bir az.

@@ -29,9 +29,9 @@ Sevgi, işıq, məhəbbət,
 Əbədi olsun deyəl
 
 Babam - “xeyrini-şərini
-qanl” — dedi,
+qan!” — dedi,
 Atam — “yanandan
-Kül olana qədər yanl” — dedi.
+Kül olana qədər yan!” — dedi.
 Anam — “vaxtında yat,
 vaxtında oyanl” — dedi.
 Qandım!

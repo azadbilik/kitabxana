@@ -193,7 +193,7 @@ Hamısından ağır dərd Alışın hədəsi idi. Çovuş Kəblə Abbasla təzə
 
 Güllübəyimin dodaqları əsdi, aciz də olsa, fağır adam olsa da, istəkli ərindən ayrılmaq ona çox ağır idi. ; -Hara? İsrafilin də ürəyi oycalanırdı, o da mehriban, nəcib və nəvazişkar, qayğıkeş sevdiyindən ayrılmaq istəmirdi: amma bazara bələd olduğundan, bundan sonra gününün necə keçəcəyini yaxşı bildiyindən, özündə mübarizə əzmi görmədiyindən sözündən dönmədi:
 
-– Hara gəldi... Ya Bakıya, ya Aşqabada... nə bilim....Bəlkə Qafqaya... Mən daha burada qala bilmərəm. Əgər sən mənim sözümə baxıb əməlindən dönsəydin... Bu da ki, mümkiin deyil, mən sənin təbinə bələdəm. Sən ölərsən, dönməzsən, Mən isə... Yox, səndəki hünər, ayıb da olsa, ağır da olsa qoy deyim ki, məndə yoxdur.
+– Hara gəldi... Ya Bakıya, ya Aşqabada... nə bilim....Bəlkə Qafqaya... Mən daha burada qala bilmərəm. Əgər sən mənim sözümə baxıb əməlindən dönsəydin... Bu da ki, mümkün deyil, mən sənin təbinə bələdəm. Sən ölərsən, dönməzsən, Mən isə... Yox, səndəki hünər, ayıb da olsa, ağır da olsa qoy deyim ki, məndə yoxdur.
 
 Qapı taybatay açıldı... İçəriyə yaşlı bir qadın girdi. Hər ikisi bu qəfil tappıltılı gəlişdən diksinib çevrildi. Gələn Güllübəyimin anası Minabəyim idi. Arvadın vaxtilə yaraşıqlı üzü qocalsa da, təravətini itirməmişdi. Güllübəyimin simasını xatırladan sifəti acığından eybəcərləşmişdisə də, yenə də qəşəng idi. Qara üzüm gilələrinə bənzəyən gözləri qəzəbindən daha da girdələnmişdi, çənəsindəki xal, yuvarlaqlığını irirməyə başlamış dodaqları kimi əsim-əsim əsirdi, çadrası sıyrılıb çiyinlərinə düşmüşdü. Dən düşmüş saçları dingənin altından çəngə-çəngə çıxmışdı, görünür başını yolmuş, sonra da tələm-tələsik dingə vurub çadralanmışdı. İçəri girən kimi salamsız-kalamsız qızının üstünə düşdü:
 

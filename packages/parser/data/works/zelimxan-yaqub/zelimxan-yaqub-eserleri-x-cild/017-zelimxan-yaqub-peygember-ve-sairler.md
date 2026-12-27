@@ -291,7 +291,7 @@ Söz dolu bir dəryanı,
 nur dolu camı verdi.
 
 Ey mənim Peyğəmbəriml
-Şah sözüm, şah əsəriml
+Şah sözüm, şah əsərim!
 Mənim də millətimin
 ən uca şairləri,
 şeyxləri, pirləri

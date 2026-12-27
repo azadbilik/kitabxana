@@ -23,7 +23,7 @@ Gəzdirir
 bir-bir...
 Efir doludur.
 Bəzən yad səs
-Yad səsiə görüşür.
+Yad səslə görüşür.
 Bəzən sevinc
 Kədərlə düyün düşür.
 Efirdə müxtəlif dillərin

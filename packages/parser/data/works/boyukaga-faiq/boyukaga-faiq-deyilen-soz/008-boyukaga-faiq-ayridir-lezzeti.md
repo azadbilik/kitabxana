@@ -43,5 +43,5 @@ Xalq edir eylə nəzarət ki, milis oldu yalan.
 Rüşvətə həcv qoşur hər əlinə ruçka alan,
 Deyəsən, artır axı, zilləti rüşvət yeməyin.
 Günbəgün təhlükəsi, möhnəti rüşvət yeməyin.
-Belə getsə, kəsiər bir də görərsən ki, kökü,
+Belə getsə, kəslər bir də görərsən ki, kökü,
 Öldürər onda bizi həsrəti rüşvət yeməyin!

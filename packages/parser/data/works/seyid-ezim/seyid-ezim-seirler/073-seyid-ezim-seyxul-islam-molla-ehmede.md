@@ -24,14 +24,14 @@ Ey verən şəri-Müstətäyə rəvac,
 Əhli-islam lütfuvə möhtac.
 Rəmz "əzbün Fəratü milhi-ücac*",
 Lütfü qəhrindir, ey nəbimərac.
-Qəhr kim, lütfiin ilə müzmərdir,
+Qəhr kim, lütfün ilə müzmərdir,
 Bu cəlal ol cəmalə məzhərdir.
 Ey riyazi-şəriətin şəcəri,
 "Güntü kənzün" hədistnin səməri.
 Qülzümi-vəhdətin səmin gühəri,
 Rahi-şərin əmirü rahbəri.
 İlləti-caiyi-cahan sənsən,
-Baisi-xəlqi kiin -fəkan sənsən.
+Baisi-xəlqi kün -fəkan sənsən.
 Ey olan əhli-clm mümtazı,
 Füzəla fövcünün sərəfrazı.
 Elmin Əllaməyə edər nazi,

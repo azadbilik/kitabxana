@@ -49,8 +49,8 @@ Könül saf ilə saf ol sadiqanə,
 Səfa birlə həqiqət aşiqanə.
 Qədimü layəzalü fərdü yekta
 Ki, misli yox onun zatinə həmta.
-Şəriki yoxdur anın zati hudur,
-Mübərradır xamudan şöylə hudur.
+Şəriki yoxdur anın zati budur,
+Mübərradır xamudan şöylə budur.
 Münəzzəhdir xamudan eyni-zati,
 Vəli hər şeydə zahir mö’cüzati.
 İkilikdən bəridir zati-mütləq,

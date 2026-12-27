@@ -15,7 +15,7 @@ status: PUBLISHED
 Gözlərim nəmnaku sinəm çaku könlüm dərdnak,
 Dostlar bəndən həyat umman ki, bən oldum həlak.
 
-Nuru səbru malu əqıin yerinə oldı bədəl,
+Nuru səbru malu əqlin yerinə oldı bədəl,
 Gözdə abu dildə atəş, əldə bad vu başda xak.
 
 Sanma vadilər ola bəlkə ğəmi-hicran ilə,

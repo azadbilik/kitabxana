@@ -18,7 +18,7 @@ Gorsə üzün kafəri-Çīn, qəlbinə īman damar.
 Gözləri qan tökdügün görmək əcəb ol dilbərin,
 Tərk sərməstü labüd xəncərindən qan damar.
 
-Yaşıma baxlb, xəyalin gördi könlümdə, dedi,
+Yaşıma baxıb, xəyalin gördi könlümdə, dedi,
 Durma, ol İranda kim əz hər tərəf baran damar.
 
 Hər, arəğ kim, axıdır ceşmi-fəraqından anın,

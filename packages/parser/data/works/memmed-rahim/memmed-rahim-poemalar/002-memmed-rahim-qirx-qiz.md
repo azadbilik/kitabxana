@@ -67,7 +67,7 @@ Ağzı, dili məzəli,
 Sahillərin gözəli
 Malikmiş bir xislətə.
 Deyirlər, hər surətə
-Bu Zəmişan girərmiş.
+Bu Zərnişan girərmiş.
 Sultanlara, xanlara,
 Şahlara, xaqanlara
 Min bir əzab verərmiş.

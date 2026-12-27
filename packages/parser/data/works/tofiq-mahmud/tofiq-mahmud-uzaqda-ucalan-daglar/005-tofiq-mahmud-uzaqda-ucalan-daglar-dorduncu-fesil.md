@@ -627,7 +627,7 @@ Revaz gülə-gülə dedi:
 
 – Ortaçala gözəllərini o qədər də axmaq bilmə, Lado. Onlar hər yoldan ötəni yaxına buraxmırlar...
 
-– Mən yoldan ötən deyiləm. Həiəlik!
+– Mən yoldan ötən deyiləm. Hələlik!
 
 Revaz Bəhruza sarı döndü:
 

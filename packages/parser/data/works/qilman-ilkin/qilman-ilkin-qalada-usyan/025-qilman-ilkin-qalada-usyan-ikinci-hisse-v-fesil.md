@@ -64,7 +64,7 @@ Bunu deyib o, əllərinin palçığını uzun çuxasının ətəyinə sildi və 
 
 Əziz də bir azdan çantasını sahmana salıb yoldan çıxdı. O yenə göründüyü yerdə teleqraf dirəyinin arxasındakı cökə pöhrəliyində gözdən itdi.
 
-Hava qaralırdı. Faytonçu fənərlər yandırmağa tənbəllik edirdi. Şəhərin girəcəyindəki dərə-təpəli yolda köhnə fayton bərk silkələnməyə başladı. Çarxlar hər dəfə çuxura düşdükdə fayton böyrü üstə əyilir, yan çarxlar az qala havadan asılı qalırdı. Bu vaxt arxadan səmişin xanımın əsəbi səsi eşidilirdi. Qoca faytonçu isə özünü eşitməməzliyə vurur, şəhərə tez çatmaq üçün atları qovurdu.
+Hava qaralırdı. Faytonçu fənərlər yandırmağa tənbəllik edirdi. Şəhərin girəcəyindəki dərə-təpəli yolda köhnə fayton bərk silkələnməyə başladı. Çarxlar hər dəfə çuxura düşdükdə fayton böyrü üstə əyilir, yan çarxlar az qala havadan asılı qalırdı. Bu vaxt arxadan sərnişin xanımın əsəbi səsi eşidilirdi. Qoca faytonçu isə özünü eşitməməzliyə vurur, şəhərə tez çatmaq üçün atları qovurdu.
 
 Sərnişin xanımın canı boğazına yığılmışdı. O, Snoridən buraya kimi əri ilə ancaq bir neçə kəlmə söhbət etmişdi. İndi isə elə bil qızışır, əsəbiləşir, kəskin sözlərlə öz narazılığını ərinə bildirirdi:
 

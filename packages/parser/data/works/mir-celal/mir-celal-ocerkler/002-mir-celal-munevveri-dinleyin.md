@@ -26,7 +26,7 @@ O, məktubu qatlayaraq, "loru" dildə şəhərin, fabrikanın həyatından danı
 
 Dolu kimi yağan bu suallara nümayəndə iti və müfəssəl cavab verirdi. Kənd komsomolçuları fabrikanın xahişini ödəməyə qərar çıxardı.
 
-Sabahı, aydın bir payız səhərində məktəbli və pionerlərin dəf və şeypur səsi kəndi bürüdü. Gənc nəslin qaynar və daşqın sevinci Bir May gününü xatırladırdı. Tarla zərbəçilərini və traktorçuları salamlayaraq, uşaq şərqilərilə yüriiyən qızıl bir araba 22 nəfər yeni toxucu gənci dəmiryoluna, stansiyaya aparırdı. Onların arasında yalnız bir nəfər qız vardı: Münəvvər! Küpəgirən qarılar Xavər xalanı çimdiklədilər, dümsüklədilər: "A külbaş, hara buraxırsan qızı? Başına dəysin o oxumaq! Gədələrin arasında!.."
+Sabahı, aydın bir payız səhərində məktəbli və pionerlərin dəf və şeypur səsi kəndi bürüdü. Gənc nəslin qaynar və daşqın sevinci Bir May gününü xatırladırdı. Tarla zərbəçilərini və traktorçuları salamlayaraq, uşaq şərqilərilə yürüyən qızıl bir araba 22 nəfər yeni toxucu gənci dəmiryoluna, stansiyaya aparırdı. Onların arasında yalnız bir nəfər qız vardı: Münəvvər! Küpəgirən qarılar Xavər xalanı çimdiklədilər, dümsüklədilər: "A külbaş, hara buraxırsan qızı? Başına dəysin o oxumaq! Gədələrin arasında!.."
 
 Münəvvər bunları eşidərmi?
 

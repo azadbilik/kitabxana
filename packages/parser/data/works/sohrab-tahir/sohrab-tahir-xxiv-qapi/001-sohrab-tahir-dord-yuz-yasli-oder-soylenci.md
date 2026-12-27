@@ -147,7 +147,7 @@ Pis tanrının son yarağı qorxudur.
 ***
 
 Əkbitənin səsləncləri gurladı,
-Yaraqlını ərləşdirən inamdlr,
+Yaraqlını ərləşdirən inamdır,
 Daryaş yenə toplum çəkib gəlmişdi,
 Yaraqlını ərləşdirən inamdır.
 

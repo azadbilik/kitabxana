@@ -12,7 +12,7 @@ order: 3
 sourceNote: 'https://az.wikisource.org/wiki/%C4%B0stid%C9%99n%20%C5%9Fikay%C9%99t'
 status: DRAFT
 ---
-De göriim bir menə, xüdavenda,
+De görüm bir menə, xüdavenda,
 Bu bədən qurğuşundumu, ya misdi?
 Kürəxana deyil bizim mənzil
 Neyə lazımdı bu qədər isti?

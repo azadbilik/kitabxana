@@ -41,7 +41,7 @@ Düz beş gün idi ki, bu konsert davam edirdi, düz beş gün idi ki, bu cır s
 
 Düz beş gün idi ki, günorta çağı bu konsert başlayan kimi, yəni Əminə xanım valı patefonun üstünə qoyub səsi axıracan qaldırandan sonra, özü gəlib şüşəbəndin pəncərəsi ağzında dayanıb gilas yeməyə başlayırdı.
 
-Allah, adam bu qədər gilas yeyər? Bəs, deyirlər gilas adamın qarnını ağrıdır, bəs, bunun qarnına niyə bir şey eləmir? Bu boyda qarına gilas neyləsin? Ağabacı çox çalışırdı ki, ürəyində kirayənişinlərinə qarşı kin-küdurət yaranmasın, amma heç cürə mümkün deyildl.
+Allah, adam bu qədər gilas yeyər? Bəs, deyirlər gilas adamın qarnını ağrıdır, bəs, bunun qarnına niyə bir şey eləmir? Bu boyda qarına gilas neyləsin? Ağabacı çox çalışırdı ki, ürəyində kirayənişinlərinə qarşı kin-küdurət yaranmasın, amma heç cürə mümkün deyildi.
 
 Ağabacı kirayənişinləri ilə açıq-aşkar düşmənçiliyə başlamışdı, amma məlum səbəbdən ürəyində düşmənçilik eləyirdi və belə bir minval ilə səsini içinə salıb düşmənçilik aparmaq Ağabacının gününü lap qara eləmişdi (atalar elə bu yerdə deyiblər ki, deyirəm, çölümü yandırır, demirəm, içimi; atalar yaxşı kişi olublar və həmişə də yaxşı sözlər deyiblər).
 

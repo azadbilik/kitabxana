@@ -314,7 +314,7 @@ Atamız Leninin əməlləridir.
 Yaxşı bax, nə qədər parlaqdır onlar!
 Demə ki, sadəcə bir yaraşıqdır.
 Düşün, gör nə böyük bir mənası var –
-Bu dünya dnrduqca Lenin işıqdır.
+Bu dünya durduqca Lenin işıqdır.
 Hər evdə, hər insan qəlbində yanan
 Leninin eşqidir, ölməz adıdır.
 Əsrlər keçsə də, Lenin hər zaman
@@ -547,7 +547,7 @@ Təbiət insanla durdu üz-üzə.
 Əmirxan bağladı pəncərələri,
 Yalnız istisini Aygündən aldı.
 Bir yeni həsrətlə andı şəhəri,
-Tez-tez fikrə gedib xəyala daidı.
+Tez-tez fikrə gedib xəyala daldı.
 Keçdi gözlərindən keflər, məclislər,
 Böyük teatrlar, böyük kinolar.
 Dil açdı qəlbində acıqlı hisslər...
@@ -2049,7 +2049,7 @@ Aygün Məktubu Ülkərdən gizli saxladı...
 Düşünüb fikrində bəzən Elyarı,
 Açdı arzuları çiçəklər kimi.
 Ancaq başındakı bu arzuları,
-Qovdu öz diilə, milçəklər kimi.
+Qovdu öz dillə, milçəklər kimi.
 Bir də danışmadı heç yerdə bunu;
 Söz düşməsin, dedi, boş ağızlara...
 Dərk edib özünün kim olduğunu,
@@ -2112,7 +2112,7 @@ Aygünün danxmış vaxtına yetdi,
 Ərk ilə bir sorğu-sual da qurdu:
 -  De, səni doğrudan sevirmi Elyar?
 Ancaq düzünü de... Mən bir qonağam...
--  Bunn soruşmaqdan nə məqsədin var?
+-  Bunu soruşmaqdan nə məqsədin var?
 - Məqsəd, mən nə qədər dünyada sağam,
 Sənin namusunu göz bəbəyim tək
 Bütün böhtanlardan qoruyam gərək.
@@ -2476,7 +2476,7 @@ Heç kəsin zəhməti getməyir bada.
 Yaratmaq əsridir bizim əsrimiz.
 XXXVII
 Günlərin birində Muğan düzündə
-Əmirxan Bakıdan bir məktub aidı.
+Əmirxan Bakıdan bir məktub aldı.
 Bir şadlıq oynadı onun üzündə,
 Fəqət bir neçə gün o, fikrə daldı.
 Ona nazirlikdən yazmışdılar ki:
@@ -2764,7 +2764,7 @@ Yaz ətri gəlirmi şeirlərimdən?
 -  Özü qurtarmamış məni ölümdən
 Niyə tez qayıtdı, niyə tez getdi?..
 Bəlkə də eldərdi gəlmişdir Aygün,
-Ülkərin qəibinə dəyməmək üçün...
+Ülkərin qəlbinə dəyməmək üçün...
 Bəlkə də yazığı gəlmişdir mənə,
 Sonradan peşiman olmuşdur yenə;
 Bəlkə də o məni xəstə görərək,

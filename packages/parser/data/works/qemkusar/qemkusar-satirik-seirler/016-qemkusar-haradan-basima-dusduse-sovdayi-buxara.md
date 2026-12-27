@@ -70,4 +70,4 @@ Yanmır olann halma bir kimsənə əsla,
 Mir Alim uyub qızlara, keflənməyə hala,
 Virane olub məskəni-mevayi-Buxara.
 
-- "Moila Nəsraddin". 15 fevral 1913, N 5
+- "Molla Nəsraddin". 15 fevral 1913, N 5

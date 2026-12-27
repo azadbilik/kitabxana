@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Hər quşun öz yuvası var,
 Hər Adəmin Həvvası var.
-Hər ömrün sevllən fəsli,
+Hər ömrün sevilən fəsli,
 Hər fəslin öz havası var.
 Sevişdi göylər, buludlar,
 Sevişdi quşlar, böcəklər,

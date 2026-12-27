@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Elə bir kimsə yoxdur ki, onun üstündə
-bir gözətçi (mələk) olmasınl
+bir gözətçi (mələk) olmasın!
 (“ət-Tariq” surəsi, 4-cü ayə)
 
 Peyğəmbərdən yazırsansa,

@@ -26,4 +26,4 @@ Laçın tək havada süzər Koroğlu.
 Mərd meydandan qaçmayıbdır yaşında,
 Dəlilərin cəm görmüşəm başında,
 Düşməni sındırır tər savaşında,
-Günün deyər şlrə bənzər Koroğlu.
+Günün deyər şirə bənzər Koroğlu.

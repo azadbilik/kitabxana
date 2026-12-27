@@ -22,10 +22,10 @@ O cür şair çıxar mənbərdə her il xalqı süng eylər,
 Genə şərm eyloməz, söylor: mənim giryan olan könlüm.
 
 Rəvadır gər desə: ey tııtmayan bir məsləki qaim,
-Olub aiudə dünya mahna, xulqan olan köntüm.
+Olub aludə dünya mahna, xulqan olan köntüm.
 
 Münəzzəh adəmiyyətdən, mübərra hüsni-sirətdən,
-Kəlami ləğv, qövlü hərzəvü bədyan olan könlüm.
+Kəlami ləğv, qövlü hərzəvü hədyan olan könlüm.
 
 Danosbazlıqdan xalqı tovluyub hər şəklə düşməkdə,
 Təqəllübde, qərezdə heyrəto şayan olan könlüm.

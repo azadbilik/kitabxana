@@ -249,7 +249,7 @@ Haşım: Versə, nə olar ki?
 
 Hakim: Əgər qızı versə, nə olar? İndi bax gör nə olar.
 
-Uşaqlar gedin ağac gətirin. (Fərraşlar Haşımı baş-ayaq asıriar).
+Uşaqlar gedin ağac gətirin. (Fərraşlar Haşımı baş-ayaq asırlar).
 
 Haşım: Xan həzrətləri, buyurun, vurmasınlar, sözüm var.
 

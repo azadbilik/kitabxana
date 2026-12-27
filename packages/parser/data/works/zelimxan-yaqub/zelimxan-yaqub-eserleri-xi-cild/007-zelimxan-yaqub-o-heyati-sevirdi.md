@@ -97,7 +97,7 @@ görün nələr yaratdı,
 Həqiqətə sığmayan
 əfsanələr yaratdı,
 Bulaq çəkdi, “İçi” — dedi,
-körpü saldı, “Keçl” — dedi,
+körpü saldı, “Keç!” — dedi,
 qanad verdi, “Uçl” — dedi.
 “Mən çəkdiyim bulaqdan
 içməyi bacarmasan,
@@ -146,7 +146,7 @@ bu bahara, bu yaza.
 Ata-ana ad qoyub
 adına Heydər dedi,
 “Bu həyatın barını
-dərdikcə hey dərl” — dedi.
+dərdikcə hey dər!” — dedi.
 O, boy atıb böyüdü
 gündə bir darı boyda,
 Ona layla çalanın

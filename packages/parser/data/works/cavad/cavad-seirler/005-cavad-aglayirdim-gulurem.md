@@ -20,7 +20,7 @@ Ağlayırdım, ağlayırdı topraqlar!
 
 Bir əl mənim boğazımı sıxırdı,
 Yol verməzdi deyəm -güləm , danışam.
-Gözürn yaşı sular kimi axırdı,
+Gözüm yaşı sular kimi axırdı,
 Yurd oğluyla qoymaz idi taruşam.
 
 Qoca yigit ulusumun orucun,

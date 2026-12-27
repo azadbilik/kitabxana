@@ -14,7 +14,7 @@ status: DRAFT
 Qoydun əmmamə başına, dandın həqiqəti,
 Alat-həcvü məsxərə qıldın şəriəti,
 Udvan olub ülumə, sevdin cəhaləti!
-Saldın əsarət altına biçarə miiləti,
+Saldın əsarət altına biçarə milləti,
 Dinin fədayi-dirhəmü dinar edən axund,
 Millətlər içrə mitlətini xar edən axund.
 

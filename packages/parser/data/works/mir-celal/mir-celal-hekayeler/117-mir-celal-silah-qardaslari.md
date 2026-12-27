@@ -94,7 +94,7 @@ Bu gün əli iş tutmadı. Sexdə dayana bilmədi. Briqadirə yanaşıb: "Başı
 
 Doğrudur, başı ağrıyırdı, ancaq işləyə bilərdi və işləyəcəkdi də. Lakin Səltənət ayrı şey üçün evə gəlirdi. Bütün yollar boyu onun gözü bir şey axtarırdı. Küçədə qiymətli bir şey itirmiş adamlar kimi, gözünü yerdən ayırmır, gah su kəmərləri keçən yerlərdə dayanıb kölgələrə diqqət edir, gah yeraltı lağımlara baxırdı. Kənardan göz yetirənlər onu sərsəri adlandıra bilərdilər. Ancaq Səltənət heç kəsə baxmırdı. Bu halda bəlkə oğlu Nəcəf də onun yanından ötsə tanımaz, duymaz və onu danışdırmazdı.
 
-Səltənət nə axtarırdı. Səltənət, Bakıda olmayan bir şeyi axtarırdı. Özii əslən bakılı olsa da, bu şeyin Bakıda olmadığını gözəlcə bilsə də, yenə axtarırdı.
+Səltənət nə axtarırdı. Səltənət, Bakıda olmayan bir şeyi axtarırdı. Özü əslən bakılı olsa da, bu şeyin Bakıda olmadığını gözəlcə bilsə də, yenə axtarırdı.
 
 Səltənət axar su axtarırdı. Axtarırdı, çünki ona axar su lazım idi. Bakıda yox, uzaqda, hətta, rayonda olsa da o, axar su tapmalı idi və tapacaqdı da. Ancaq uzağa getmədi. Nə düşündüsə, tələsik evə qaçdı.
 

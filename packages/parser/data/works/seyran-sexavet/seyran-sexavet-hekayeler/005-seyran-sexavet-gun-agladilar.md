@@ -38,7 +38,7 @@ Böyük qızına baxdı, elə bil ona «ayaq verirdi». Zöhrə müəllim də ö
 
 – Hə, hə!
 
-Aftabın dediyinə görə atası da, babası da bəy olub. Babasından atasına böyük nar bağı və bir dəyirman qalmışdı ki, Aftabın dili ilə desək, «Şura hökuməti» tutub əllərindən alıb. Aftab indi də elə hesab edirdi ki, onun törəmələrinin ata-babası bəydir. Qızı Ramizə ərə gedəndə belə fikirləşmişdi: «heyf bu bəylikdən ki, gədə nəslinə qarışdı». O, özünü qonum-qonşulardan da üstün tuturdu. Hamısını rəiyyət hesab edirdi. Aftabın həyat yoldaşı da ondan qorxurdu. Qorxurdu deyəndə ki, qorxmurdu, abrını gözləyirdi. Ramizin elçilərinə də həlledlci sözü əri dura-dura Aftab demişdi. Nə başınızı ağrıdım məhəllənin «atamanı» idi.
+Aftabın dediyinə görə atası da, babası da bəy olub. Babasından atasına böyük nar bağı və bir dəyirman qalmışdı ki, Aftabın dili ilə desək, «Şura hökuməti» tutub əllərindən alıb. Aftab indi də elə hesab edirdi ki, onun törəmələrinin ata-babası bəydir. Qızı Ramizə ərə gedəndə belə fikirləşmişdi: «heyf bu bəylikdən ki, gədə nəslinə qarışdı». O, özünü qonum-qonşulardan da üstün tuturdu. Hamısını rəiyyət hesab edirdi. Aftabın həyat yoldaşı da ondan qorxurdu. Qorxurdu deyəndə ki, qorxmurdu, abrını gözləyirdi. Ramizin elçilərinə də həlledici sözü əri dura-dura Aftab demişdi. Nə başınızı ağrıdım məhəllənin «atamanı» idi.
 
 Səfurənin göz yaşları da ona təsir eləmədi, elə bil arvad dilotu yemişdi, yorulmaq bilmirdi.
 

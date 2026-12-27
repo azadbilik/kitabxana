@@ -43,4 +43,4 @@ Həqqə baxsın, deməsin kimsənə biar mənə.
 Mahilə mehr olub aşiqi-didar mənə.
 
 Qalmışam badiyeyi-qəmdə, kimim var, Zakir,
-Didəvü dldi həmin munisü qəmxar mənə.
+Didəvü didi həmin munisü qəmxar mənə.

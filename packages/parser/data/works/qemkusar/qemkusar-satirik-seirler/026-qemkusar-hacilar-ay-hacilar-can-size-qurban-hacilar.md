@@ -29,7 +29,7 @@ Kəbəniz düzmü, əgər ac yata övladi-vətən?
 Hacılar, ay hactlar, ay evi viran hacılar,
 Gündə min dəfə içər aileniz qan, hacılar!
 
-Pah pür xöfv-xətər, qafiıə bir yarü müin,
+Pah pür xöfv-xətər, qafilə bir yarü müin,
 Gömülüb rikə, sizi eyləyər ərab, kemin,
 Qorxulu bir səfərə razımıdır sahibi-din?
 Haşalillah, belə bir hökmü sanam fərzül-eyn.

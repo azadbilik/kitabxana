@@ -93,7 +93,7 @@ Nəsibə onun qoluna toxundu:
 
 Əhmədov Mayanın yaxınlaşdığını görüb araya başqa söhbət salmaq istədi, udqundu, yenə Nəsibə dadına yetdi:
 
-– Belə, leytenant yoldaş, amma qocalar deyiriər ki, nə zəmanə o zəmanədir, nə cavanlar o cavanlar...
+– Belə, leytenant yoldaş, amma qocalar deyirlər ki, nə zəmanə o zəmanədir, nə cavanlar o cavanlar...
 
 Maya gəlib onların böyründə dayanan kimi söhbətə qarışdı:
 

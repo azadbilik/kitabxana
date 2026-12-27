@@ -99,7 +99,7 @@ Baş nazirin müavini, xalq yazıçısı Elçinlə də görüşmək istəyimiz m
 
 ### Gənclərin ədəbiyyatda imkanları iddiaları ilə təzaddır
 
-– Bir haşiyə çıxım. Baxmayaraq ki, işim çoxdur. Vaxtlm azdır. Universitetdə həm də professor kimi dərs deyirəm. İstəyirdim ki, cavanlarla təmasda olum, onların fikirləri, istəkləri mənim üçün maraqlı idi. Ancaq deyim sizə, rəncideyi-hal oldum. Cavan filoloqlarımız çox az oxuyurlar, onların iddiaları daha böyükdür, nəinki imkanları. Komiklik - iddia ilə imkan arasındakı təzaddır. «Məşədi İbad» da Sərvər Gülnazı sevəndə heç kim gülmür, ancaq Məşədi İbad Gülnaza deyəndə ki, mən səni sevirəm, hamı qarnını tutub gülür. Çünki Məşədi İbadın iddiası ilə imkanı arasında təzad var. Təəssüf ki, mən mətbuatda bəzən gənclərin ədəbiyyat haqqındakı fikirlərini oxuyuram və görürəm ki, onların söylədikləri, imkanla iddia arasındakı təzaddan başqa bir şey deyil.
+– Bir haşiyə çıxım. Baxmayaraq ki, işim çoxdur. Vaxtım azdır. Universitetdə həm də professor kimi dərs deyirəm. İstəyirdim ki, cavanlarla təmasda olum, onların fikirləri, istəkləri mənim üçün maraqlı idi. Ancaq deyim sizə, rəncideyi-hal oldum. Cavan filoloqlarımız çox az oxuyurlar, onların iddiaları daha böyükdür, nəinki imkanları. Komiklik - iddia ilə imkan arasındakı təzaddır. «Məşədi İbad» da Sərvər Gülnazı sevəndə heç kim gülmür, ancaq Məşədi İbad Gülnaza deyəndə ki, mən səni sevirəm, hamı qarnını tutub gülür. Çünki Məşədi İbadın iddiası ilə imkanı arasında təzad var. Təəssüf ki, mən mətbuatda bəzən gənclərin ədəbiyyat haqqındakı fikirlərini oxuyuram və görürəm ki, onların söylədikləri, imkanla iddia arasındakı təzaddan başqa bir şey deyil.
 
 *– Sizə elə gəlmirmi ki, bu gün Azərbaycan ədəbiyyatında söz, üslub, bütövlükdə ədəbiyyat davası yox, fərdlərin mübarizəsi gedir?*
 

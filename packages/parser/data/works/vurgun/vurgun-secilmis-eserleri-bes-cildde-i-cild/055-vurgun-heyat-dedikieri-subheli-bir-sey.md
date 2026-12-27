@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/H%C9%99yat%20dediki%C9%99ri%20%C5%9F%C3%BCbh%C9%99li%20bir%20%C5%9Fey
 status: DRAFT
 ---
-Həyat dedikiəri şübhəli bir şey,
+Həyat dedikləri şübhəli bir şey,
 Ölümsə şübhədən çıxmaq deməkdir.
 Bu qəmgin təranə... bu kədərli ney
 Varlığı heçlikdə boğub yeməkdir...

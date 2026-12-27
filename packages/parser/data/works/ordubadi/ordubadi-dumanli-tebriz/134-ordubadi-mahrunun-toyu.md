@@ -87,7 +87,7 @@ Məşədi Kazım ağa heç bir söz demirdi, durub baxırdı, o yenə də məni 
 
 – Birinci bina mənimkidir: biruni, əndəruni, hər nə kefin çəkirsə, var. Balkonu, bağçası, gülxanası... müxtəsər, hər bir şey içində. Onu Əsədə bağışladım, onun toy payı olsun.
 
-– Çox yaxşı, bu sənin hədiyyənl Mənim əvəzimdən də onun evinə lazım olan bütün şeyləri hazır etdirərsən.
+– Çox yaxşı, bu sənin hədiyyən! Mənim əvəzimdən də onun evinə lazım olan bütün şeyləri hazır etdirərsən.
 
 – O da gözüm üstə.
 

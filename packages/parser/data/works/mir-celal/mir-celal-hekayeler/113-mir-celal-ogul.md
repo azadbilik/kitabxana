@@ -152,7 +152,7 @@ Firidunun bu ayıq uşaqdan xoşu gəldi:
 
 Bir kəndli Firidunun həkim olduğunu bilib qabağına düşdü, onu kənd soveti katibinin evinə gətirdi, çəpərdən hörülmüş bir qapıda dayanıb, üzünü pəncərəyə tutdu:
 
-– Ay Göyiiş, həkim gəlib.
+– Ay Göyüş, həkim gəlib.
 
 İçəridən səs gəldi:
 

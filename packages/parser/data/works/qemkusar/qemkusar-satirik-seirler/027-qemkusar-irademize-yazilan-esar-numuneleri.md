@@ -17,7 +17,7 @@ status: DRAFT
 Şeyx Hüseynin görsə Mirxaniyan “Bəyanül-həqqi”ni,
 Dİno golmiş guşəmizdən qət edər dığdığını.
 Barəkallah, afərin, almaz belə şərhi-cəmii,
-Düşməni üskat üçün yazmiş qoçaq bir çox dəiil.
+Düşməni üskat üçün yazmiş qoçaq bir çox dəlil.
 Müştərini görsə kim Azər yazıb biz təzkirə,
 Qorxuram salsın “Riyazül-aşiqf'ni təndirə,
 Başma topraq, kitab yazmaq yazıq Nəwaba bax,

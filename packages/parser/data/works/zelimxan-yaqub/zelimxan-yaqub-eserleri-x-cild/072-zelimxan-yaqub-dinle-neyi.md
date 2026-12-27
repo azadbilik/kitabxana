@@ -81,7 +81,7 @@ Ancaq onda bilər insan:
 Ürəkləri yaxan bu ney
 kimdən deyir, nədən deyir,
 O səs bütün varlığıyla
-“Vətənl” — deyir, “Vətən” — deyir.
+“Vətən!” — deyir, “Vətən” — deyir.
 
 Bir ney üçün Vətən nədir?
 Qamışlığın içindəki

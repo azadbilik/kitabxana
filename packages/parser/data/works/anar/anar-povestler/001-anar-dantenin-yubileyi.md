@@ -400,7 +400,7 @@ Səfurə:
 
 — Cavad, — deyə məzəmmətlə ona baxdı, — axı müəllif birdən dedi ki...
 
-— Qələt eləyir müəllif, — deyə Cavad onun sözünü kəsdi — Cəm-xəm eləsə, babalı mənim boynuma. Denən Cavad Cabbarov dedi ki, mən bu «əsərə» çaqqal obrazını əlavə etməyi lazım bilirəm. Vəssalam. Hə, nədir? Azdır? Yaxşı bura da əlavə edək. Hanı? Hə. Tülkü: gedək. Çaqqal: — o, qələmini bir-iki dəfə termometr kimi çırpıb yazmağa başladı: — deməli, çaqqal: gedirsiniz? Mən də sizinlə gedirəm. Aha, belə. Axırda da: sağ olun, sağ olun. Kəbirlinski, sən də deyərsən sağ olun. Arada da qoşul bizə: hə, yox, bəli, filan. Əsas odur ki, səsin gəlsin. Çətini ölünçədir. Ay zalım. Yaxşı, oldu. Vay, vay, gecikəcəm. Getdik. Havayı yerdən səninçün yeddi manat düzəltdim, Kəbirlinski, qədrimi bilmirsən. Gərək o yeddi manata «Drujha»da bə»da mənə yaxşı bir qonaqlıq verəsən. Ha, ha, ha! Ay haramzada.
+— Qələt eləyir müəllif, — deyə Cavad onun sözünü kəsdi — Cəm-xəm eləsə, babalı mənim boynuma. Denən Cavad Cabbarov dedi ki, mən bu «əsərə» çaqqal obrazını əlavə etməyi lazım bilirəm. Vəssalam. Hə, nədir? Azdır? Yaxşı bura da əlavə edək. Hanı? Hə. Tülkü: gedək. Çaqqal: — o, qələmini bir-iki dəfə termometr kimi çırpıb yazmağa başladı: — deməli, çaqqal: gedirsiniz? Mən də sizinlə gedirəm. Aha, belə. Axırda da: sağ olun, sağ olun. Kəbirlinski, sən də deyərsən sağ olun. Arada da qoşul bizə: hə, yox, bəli, filan. Əsas odur ki, səsin gəlsin. Çətini ölünçədir. Ay zalım. Yaxşı, oldu. Vay, vay, gecikəcəm. Getdik. Havayı yerdən səninçün yeddi manat düzəltdim, Kəbirlinski, qədrimi bilmirsən. Gərək o yeddi manata «Drujba»da bə»da mənə yaxşı bir qonaqlıq verəsən. Ha, ha, ha! Ay haramzada.
 
 Studiyaya keçdilər.
 

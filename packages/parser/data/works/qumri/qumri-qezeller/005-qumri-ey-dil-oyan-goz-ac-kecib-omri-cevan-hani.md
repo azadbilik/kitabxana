@@ -26,7 +26,7 @@ Olbaği-ömr noldu, o sərvi-rəvan hanı?
 Çox nazəninləri fələk ağuşə yar edib,
 Torpaq içinda onlan yadə salan hanı?
 Hiç. qoymayıbdı bir daşı daş üstə bu fələk,
-Viran olmayan de göriim xaniman hanı?
+Viran olmayan de görüm xaniman hanı?
 Çox evləri dağıtdı bu dövrani-ruzigar,
 Ali bəa kimi qapısı bağlanan hanı?
 Çox toylan cehani-fələk yasə döndərib,

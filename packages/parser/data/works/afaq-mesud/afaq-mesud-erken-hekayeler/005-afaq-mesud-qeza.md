@@ -43,7 +43,7 @@ Qaranlıqda güzgüyə düşən əksi özünə oxşamırdı…
 
 Fikirləşdi ki, onu bu vəziyyətdə görən qonşular Allah bilir arxasınca nələr danışırlar. Elə bilirlər xəsədi, ya nə isə ayrı bir dərdi var… Elə qohumlar da üzünə gülürdülərsə də, baxışlarından nigarançılıq yağırdı.
 
-O gün qardaşı da arıqlamaqdan altı kölgələnmiş gözləriniə baxıb-baxıb:
+O gün qardaşı da arıqlamaqdan altı kölgələnmiş gözlərinlə baxıb-baxıb:
 
 – Bu nə gündü qoymusan özünü?.. - dedi.
 

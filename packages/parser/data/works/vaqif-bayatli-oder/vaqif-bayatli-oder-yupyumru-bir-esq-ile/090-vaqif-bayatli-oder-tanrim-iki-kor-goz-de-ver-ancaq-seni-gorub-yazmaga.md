@@ -19,7 +19,7 @@ atılıb min illər üzməyə,
 ən sıx cəngəlliyini də ver
 ən ilanbel sevgi pələngin,
 eşq pələngin gəzib azmağa,
-yüzillik, miniilik sevginin
+yüzillik, minillik sevginin
 bir anlıq ayrılığın da ver
 çıldırıb özünü asmağa,
 ən sonda iki kor göz də ver

@@ -983,7 +983,7 @@ Kimsənün ol yüzinə urmaz aybını
 Malik Eydür mən daxı inandum ana
 Arz-ı iman eyləgil şimdi bana
 
-Sırrıyla imanı arz eylə maia
+Sırrıyla imanı arz eylə mala
 Olmaya muttali kimsə aia
 
 Gəldi imana Malik çün can-ıla
@@ -1083,7 +1083,7 @@ Al yüzündən bürqayun Ey mah-ı ru
 Ta ki görsünlər yüzün aləm qamu
 
 Çün təmaşa Ədə hüsnün təmam
-Haftaya dək daxı aimazlar taam
+Haftaya dək daxı almazlar taam
 
 İki ay bu vəch-ilə qılgıl nitam
 Ta ki açlığ görməyə bu xass u am

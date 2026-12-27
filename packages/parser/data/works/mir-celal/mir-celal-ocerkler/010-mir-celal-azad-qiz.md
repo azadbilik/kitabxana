@@ -30,7 +30,7 @@ O, ilk dəfə çadrasız çölə çıxanda günəşə qovuşduğunu, qaranlıqda
 
 Hələ 1924-cü ildə iyirmiyaşlı Çimnaz ibtidai məktəbi yenicə bitirmişdi. Qadın pedaqogiya məktəbinə girdi.
 
-– Sizin bu məktəbə girməyiniz təsadüfi idimi? O zaman azərbaycanlı qızlar texniki məktəblərə getmədiyi üçünrnü belə etdiniz?
+– Sizin bu məktəbə girməyiniz təsadüfi idimi? O zaman azərbaycanlı qızlar texniki məktəblərə getmədiyi üçünmü belə etdiniz?
 
 – Yox.
 

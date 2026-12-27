@@ -166,7 +166,7 @@ Həsrət onun niyə belə təkliyə meyl elədiyinin səbəbini yaxşı bildiyi 
 
 Söz tapmadığından:
 
-− Al, Zəri, bu pambığı − deyə yığdıqlarını ona verdi. Bu zaman həsrətin əli Zərnigarın əliiə toxundu. Onlar ikisi də nədənsə ehtiyat edirmiş təki tez əllərini çəkdilər. − O günlərimizi unutmamısan ki, Zəri? Mən sizə su paylardım. Sən mənim əlimdən su alıb içərdin. Bir qurtum içib qalanını mənim üstümə atardın... Mən də vedrənin bütün suyunu sənə sarı atardım, ancaq səni islada bilməzdim. Çünki sən qaçardın. Mən də o qədər yolu təzədən gedib su gətirməli olardım. Zərnigar başını qaldırıb diqqətlə Həsrətə baxdı; əvvəl gülümsündü, uzaq, şirin bir xatirəni yada salan adamlar belə gülümsünərlər−sonra ciddiləşdi:
+− Al, Zəri, bu pambığı − deyə yığdıqlarını ona verdi. Bu zaman həsrətin əli Zərnigarın əlilə toxundu. Onlar ikisi də nədənsə ehtiyat edirmiş təki tez əllərini çəkdilər. − O günlərimizi unutmamısan ki, Zəri? Mən sizə su paylardım. Sən mənim əlimdən su alıb içərdin. Bir qurtum içib qalanını mənim üstümə atardın... Mən də vedrənin bütün suyunu sənə sarı atardım, ancaq səni islada bilməzdim. Çünki sən qaçardın. Mən də o qədər yolu təzədən gedib su gətirməli olardım. Zərnigar başını qaldırıb diqqətlə Həsrətə baxdı; əvvəl gülümsündü, uzaq, şirin bir xatirəni yada salan adamlar belə gülümsünərlər−sonra ciddiləşdi:
 
 −Niyə yadıma salırsan, Həsrət. O günlər keçib getdi...
 

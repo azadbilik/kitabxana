@@ -12,7 +12,7 @@ order: 12
 sourceNote: 'https://www.kitabxana.net/files/books/file/1280135943.pdf#page=11'
 status: DRAFT
 ---
-Kosaoğln kürkünü çiyninə salıb anbara tərəf getdi. Neçə gündən bəri rayon mərkəzində olan anbardar yenicə qayıtmışdı. Onun yolunu gözləyən kolxozçular qapının ağzında dayanmışdılar. Kərim kişi ucadan gileylənirdi. Kosaoğlu ayaq saxlayıb qulaq verdi.
+Kosaoğlu kürkünü çiyninə salıb anbara tərəf getdi. Neçə gündən bəri rayon mərkəzində olan anbardar yenicə qayıtmışdı. Onun yolunu gözləyən kolxozçular qapının ağzında dayanmışdılar. Kərim kişi ucadan gileylənirdi. Kosaoğlu ayaq saxlayıb qulaq verdi.
 
 – A bala, camaatın halalca haqqını niyə qarın ağrısı ilə verirsən?
 
@@ -98,7 +98,7 @@ Kosaoğlu yenə köhnə adəti üzrə hərəkət etmək istədi, ancaq fikirlə�
 
 – Özün məndən yaxşı bilirsən.
 
-Kosaoğln gözünü qıyıb qocanı süzdü. Kərim kişi hiss etdi ki, bu saat sədrin dişi bağırsağını kəsir, əlacı olsa, üstünə atılıb onu parçalar.
+Kosaoğlu gözünü qıyıb qocanı süzdü. Kərim kişi hiss etdi ki, bu saat sədrin dişi bağırsağını kəsir, əlacı olsa, üstünə atılıb onu parçalar.
 
 Kosaoğlu dərindən nəfəs aldı. Sanki bununla da Kərim kişiyə "yaxşı, səninki ilə mənimki qalsın sonraya" - dedi və üzünü Musaya tutdu:
 

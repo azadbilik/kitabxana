@@ -36,7 +36,7 @@ Minlərcə Naxçıvanda hər şəhr bunca timsal,
 
 Sən ki sual edirsən - pəs tası kim qurardı,
 Kİmlər fala baxardı, kim meymun oynadardı,
-Kim rövzəxan oiardı, kim cinləri tutardı,
+Kim rövzəxan olardı, kim cinləri tutardı,
 Aləm nə tövr olardı İranlı olmasaydı?
 
 Pəs guş ver əzizim - mən söyləyim cavabı,

@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Əbəs-əbəs çəkmə zəhmet sevdiyim,
 Verme ziynət xəttü xalə bir belə.
-O giindən ki, sənə aşiq olmuşam
+O gündən ki, sənə aşiq olmuşam
 Yetməmişəm gül camalə bir belə.
 
 Mən, saqican, bu sevdadan doymaram,

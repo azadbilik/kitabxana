@@ -19,7 +19,7 @@ Mənim zərbi-dəstim bilə pəhlivan?..
 
 Mənəm şiri-nər tək meydanda gəzən,
 Xışım ilə düşmanın bağrını əzən,
-TüIək tərlan kimi havada süzən,
+Tülək tərlan kimi havada süzən,
 Sonra yaxan keçər ələ, pəhlivan!..
 
 Dəmirçioğlu, mən yarağa dolaram,

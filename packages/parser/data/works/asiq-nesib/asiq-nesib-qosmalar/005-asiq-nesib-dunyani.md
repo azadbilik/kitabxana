@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Anası bilinmir, dədəsi dörddü,
-Bumunun kölgəsi tutar dünyanı.
+Burnunun kölgəsi tutar dünyanı.
 Gəzər ruzigahı qaırışbaqanş,
 Əgər mümkün olsa, satar dünyanı.
 

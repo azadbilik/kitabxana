@@ -36,7 +36,7 @@ Afaqımızı parlatan ey şöleyi-əzfər,
 Sərdin yerə bir zərbə ilə heykəli-zülmi,
 Bir vaxtda ki, qalmış idi türk eli bisər.
 Kin ilə, cinayətlə dolan evləri yıxdın,
-Yapdın bizə firdövs kimi ədllə kişvər.
+Yapdın bizə firdövs kimi ədilə kişvər.
 Bir qəhrlə xainləri, caniləri boğdun,
 Bir lütflə verdin Vətənə qüvvəti-digər.
 Azadəliyin nemətinə dəstrəs oldu

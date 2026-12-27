@@ -37,6 +37,6 @@ Sehər seyrə çıxar, gülüşan gəzər,
 Sevməyində tamam hərarət olur.
 
 Vaqif qurban olsun qoşa tağına,
-Zülfii üz yanında, üzü ağma,
+Zülfü üz yanında, üzü ağma,
 Belə gözəl düşə ay qabağına,
 Tamaşa eyləyən bitaqət olur.

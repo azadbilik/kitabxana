@@ -158,7 +158,7 @@ Axşam Ərknaz xanım ərinə, necə deyərlər, göydəndüşmə bir sual verdi
 
 – Neyləmək istəyirsən bəyəm?
 
-İki saata mən Ramizə paxla-plov çatdırararn ki, lap buğlana-buğlana!
+İki saata mən Ramizə paxla-plov çatdıraram ki, lap buğlana-buğlana!
 
 Ərinin gülməyi, müəyyən bir cavab verməməyi Ərknaz xanımı hirsləndirdi:
 

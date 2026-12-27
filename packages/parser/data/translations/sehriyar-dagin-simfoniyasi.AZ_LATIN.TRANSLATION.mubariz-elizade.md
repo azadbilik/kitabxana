@@ -497,7 +497,7 @@ Bu qədər mənalı keçsə hər gecə,
 Ey gecə, ey coşğun zülmət dənizi,
 Bu ay qayığını kimdir gəzdirən?
 Ey tökən saçmı ətəklərinə,
-Zülfii seçilməyən qara müşkdən.
+Zülfü seçilməyən qara müşkdən.
 Ey qədim dünyanın kölgəsi gecə,
 
 Həyatla ölümü qucaqlaşdıran.

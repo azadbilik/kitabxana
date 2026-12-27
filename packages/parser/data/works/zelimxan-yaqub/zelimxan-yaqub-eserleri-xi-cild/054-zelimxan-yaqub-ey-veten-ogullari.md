@@ -50,11 +50,11 @@ Qələbənin, zəfərin bayrağına çevrilinl
 Ey Vətən oğullarıl
 Bu gün əlimdə qələm, bu gün sinəmdə dəftər,
 Sizin haqqınızdadır,
-Yaralı ürəyimdə yaralanmış bir əsərl
-Sizin kəsərinizdir sözümdəki güc, kəsərl
-Sizin işığınızdır üzümə doğan səhərl
+Yaralı ürəyimdə yaralanmış bir əsər!
+Sizin kəsərinizdir sözümdəki güc, kəsər!
+Sizin işığınızdır üzümə doğan səhər!
 Səs səsə verək bu gün,
-Bu xalqın xidmətində mən bir şair, siz əsgərl
+Bu xalqın xidmətində mən bir şair, siz əsgər!
 Mənim misralarımı
 Düşmənin ürəyinə atın güllə yerinə,
 Mənim sətirlərimi
@@ -139,7 +139,7 @@ Səbrin qəbir ilə qafiyəsini?
 Qəbrə çağırırmış, sən demə bizi
 Səbrə çağıranlar, dözüm deyənlər.
 Gözünü tökürmüş xalqın, millətin,
-Yalandan Vətənə gözüm deyənlərl
+Yalandan Vətənə gözüm deyənlər!
 
 Dünya bizdən ötrü fil qulağıymış,
 Yatdıqca sozalıb yatmışıq elə.
@@ -173,8 +173,8 @@ Dağılma, sökülmə, seyrəlmə millətli
 Təbrizsiz qalmağa öyrəndin, yetər,
 Dərbəndsiz qalmağa öyrəndin, yetər,
 Göyçəsiz qalmağa öyrəndin, yetər,
-Şuşasız qalmağa öyrənmə millətl
-Laçınsız qalmağa öyrənmə, millətl
+Şuşasız qalmağa öyrənmə millət!
+Laçınsız qalmağa öyrənmə, millət!
 Vətənsiz qalmağa öyrənmə, millətli
 
 Üç yüz ildən çoxdu ki,
@@ -342,7 +342,7 @@ Min dəfə öldürüblər, sən yenə dirilmisən,
 Ox kimi sıxılmısan, yay kimi gərilmisənl
 Hələ təzə başlanır sənin savaş günlərin,
 Qurtar bizi əlindən,
-Qara xəbər, qara rəng, bu qara daş günlərinl
+Qara xəbər, qara rəng, bu qara daş günlərin!
 
 Ey Vətən oğullarıl
 Qələbə yollarında,
@@ -413,7 +413,7 @@ Zaman başqa zamandırl
 Tək əsərlə, kitabla, tək qələmlə kar aşmırl
 Səngər çağırır bizil
 Otaqlara sığınıb qalmaq bizə yaraşmırl
-Dar günüdür Vətəninl
+Dar günüdür Vətənin!
 Yuxulu gözlər, harayl
 Mürgülü başlar, harayl
 Qəlbi soyuqlar, harayl
@@ -702,9 +702,9 @@ Toy gecəsi gəlinlərin xınasını güllələməl
 Övladını yetim qoyub anasını güllələməl
 Bu güllələr evlər yıxdı, ara vurdu,
 Bu güllələr neçə xalqa yara vurdu.
-Mən bilirəm, qamətini kimlər əydi Azərbaycanl
+Mən bilirəm, qamətini kimlər əydi Azərbaycan!
 Mən bilirəm, güllə sənə hardan dəydi,
-Azərbaycanl
+Azərbaycan!
 Hər gün səni vurmaq üçün bostanına daş atdılar,
 Hər gün səni qırmaq üçün
 Dildə zəhər, dişdə bıçaq yaşatdılarl
@@ -736,8 +736,8 @@ Bu dənizdən o dənizə yol çəkəsənl
 Kimlər sənə haqq verir ki,
 Bir millətin taleyinə,
 Kefin necə istəyirsə eləcə də qol çəkəsən?
-Tanıyırıq gedişləri, yolları bizl
-Tanıyırıq imzaları, qolları bizl
+Tanıyırıq gedişləri, yolları biz!
+Tanıyırıq imzaları, qolları biz!
 Yediyiniz, içdiyiniz bəsdi dahal
 Əkdiyiniz, biçdiyiniz bəsdi dahal
 İmkan verin, öz əlim, öz başım olsunl
@@ -761,8 +761,8 @@ Tikələndi dilim, bəsdil
 Eşit məni, ey işğalçı, ey qəsbkar,
 Eşit məni, harayları eşitməyən qulağı kar.
 Eşit məni,
-Gördüyünü görməzliyə vuran kəslərl
-Eşit məni, bayquş səslər, buz nəfəslərl
+Gördüyünü görməzliyə vuran kəslər!
+Eşit məni, bayquş səslər, buz nəfəslər!
 Zaman keçib, vaxt dolanıb, elə bir an yetişəcək,
 Dizdə təpər, canda qeyrət, damarda qan
 yetişəcəkl
@@ -782,10 +782,10 @@ Aranını, yaylağını, meşəsini qaytaracaql
 Sözü ancaq silahadır millətiminl
 Vətən oğlu, Vətən qızıl
 Mən üzümü sənə tutdum,
-Sən üzünü torpağa tutl
-Sən üzünü Məmməd Əmin qaldırdığı bayrağa tutl
+Sən üzünü torpağa tut!
+Sən üzünü Məmməd Əmin qaldırdığı bayrağa tut!
 Vətən səni çağırırsa,
-Nə yaxanı qırağa çək, nə üzünü qırağa tutl
+Nə yaxanı qırağa çək, nə üzünü qırağa tut!
 Yağıları dizə çökdür, yağılara diz çökməl
 Nisgil olub qəlbə, cana, duman olub gözə çökmə.
 

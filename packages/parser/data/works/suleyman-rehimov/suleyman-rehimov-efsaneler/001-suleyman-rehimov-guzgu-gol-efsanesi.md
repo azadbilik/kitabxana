@@ -1155,7 +1155,7 @@ Maral xanım boynu qumrovlu əl quzusuna dönüb, Çaqqalın ardınca addımlad�
 
 Çaqqal asta-asta gəzdi dolandı, nəhayət, xəsilliyin ortasında, nəzərdə tutduğu yerdəcə, torpağın ortasına vurulan möhkəmcə bir tələnin qurulduğunu gördü...
 
-“İndi dünya gözəli, Güzgü gölün Maral xanımı öz əlimdə, öz ixtiyarımda, öz sərəncamımdadır. İndi onu xoşhallandıra-xoşhallandıra buraya gətirmək, göbəyini yalamadan, birdən-birə və birbaşa dartıb dağıtmaq gərəkdi! Yoxsa, gec olacaqdır, yoxsa özüm quyuya düşəcəyəm. Qəcələnin cıqqası mənə qənim olacaqdır”. Çaqqal sağ əlini qaldırıb seyrək bığlarını eşim-eşim eşdi, dayanmadan dönüb üzüyuxarı qayıtdı... Qulaq verdi... Maral xanımı həmincə pöhrəli təpənin üstü yastanada yatılı gördü. O, canavarlaşmaq istəsə də, hələlik tülkülüyünə qayıtdı. Yavaş-yavaş Maral xanımın əl-ayağını yaladı, sonra titrək dilini Maral xanımın göbəyinə uzatdı. Maral xanım gözəllərə xas sərbəstliklə gəməşdi.
+“İndi dünya gözəli, Güzgü gölün Maral xanımı öz əlimdə, öz ixtiyarımda, öz sərəncamımdadır. İndi onu xoşhallandıra-xoşhallandıra buraya gətirmək, göbəyini yalamadan, birdən-birə və birbaşa dartıb dağıtmaq gərəkdi! Yoxsa, gec olacaqdır, yoxsa özüm quyuya düşəcəyəm. Qəcələnin cıqqası mənə qənim olacaqdır”. Çaqqal sağ əlini qaldırıb seyrək bığlarını eşim-eşim eşdi, dayanmadan dönüb üzüyuxarı qayıtdı... Qulaq verdi... Maral xanımı həmincə pöhrəli təpənin üstü yastanada yatılı gördü. O, canavarlaşmaq istəsə də, hələlik tülkülüyünə qayıtdı. Yavaş-yavaş Maral xanımın əl-ayağını yaladı, sonra titrək dilini Maral xanımın göbəyinə uzatdı. Maral xanım gözəllərə xas sərbəstliklə gərnəşdi.
 
 – Sənsən?
 
@@ -1191,7 +1191,7 @@ Yer-göy Qəcələnin başına daraldı. O, Çaqqalın bu Qəcələ kimi bic ba�
 
 – Di onda tez tərpən, xanım! Di onda tez qalx, Maral! Yoxsa, gün qalxıb yağlananda amansız bir ovçu oxuna rast gələ bilərik!
 
-Maral xanım ağır-ağır ayağa qalxdı, sümükləri sınır sayağında ağır-ağır gəməşdi. Güzgü göldə özünə baxan kimi baxmaq istədi... Axı, Maral xanım mağaradan çıxar-çıxmaz Güzgü göl sahilinə gəlib öz surətinə baxar, həm də ürəyini oxuyar, nəşəlimi, kədərlimi olduğunu da görərdi. Beləliklə, onun gündüz işi başlardı.
+Maral xanım ağır-ağır ayağa qalxdı, sümükləri sınır sayağında ağır-ağır gərnəşdi. Güzgü göldə özünə baxan kimi baxmaq istədi... Axı, Maral xanım mağaradan çıxar-çıxmaz Güzgü göl sahilinə gəlib öz surətinə baxar, həm də ürəyini oxuyar, nəşəlimi, kədərlimi olduğunu da görərdi. Beləliklə, onun gündüz işi başlardı.
 
 Sözü çərlətmək istəməyən Çaqqal cəld dönüb qabağa düşdü, Maral xanım da onun ardınca addımladı. Onlar pöhrəliklə sinə aşağı endilər. Özünü buraya çatdıran, görünməzin sehri ilə gizlənən, son söhbəti öz qulaqları ilə eşidən Qəcələ bunların ardınca düşdü. Qəcələnin qanadları qəzəbindən titrəyirdi. Elə indicə, bu an Çaqqalın sol gözünü də çıxarmaq istəyirdi. Ancaq Qəcələ bilirdi ki, Maral xanım küsəcəkdir, heç şübhəsiz, bu Çaqqal üçün qaralıb yas da saxlayacaqdır. Bəlkə küskünləşib bədbinləşəcək, heç məftunu olduğu Güzgü gölə də dönməyəcəkdir... Güzgü göl bu Maral xanımsız daha nədir?! Maralsız qalan Güzgü göl öz gözündən quruya bilməzdimi? Göy göl diyarının tərtəmiz güzgüsünü toz-torpaq basmazdımı? Bu diyara alışan Maral xanımın Güzgü gölə necə vurulduğunu görən acıdil Qəcələdə nə isə bu mənzərəyə, bu aləmə qarşı olmazın bir hüsn-rəğbət oyanmışdı. Qəcələnin xəbərçiliyini heç də ayrı bir iş üçün deyildi. O, Güzgü gölü Maralsız qoymaq istəmirdi. Qəcələ belə bir gözəli Çaqqala qismət edə bilməzdi...
 

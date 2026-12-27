@@ -250,7 +250,7 @@ Qızın atasını ol gün ki, sultan,
 Yetirdi qətlə, malın qıldı talan.
 
 Var idi bir qulami-xubkirdar,
-Gətirmişdi bəqarət ol sitəmkar.
+Gətirmişdi həqarət ol sitəmkar.
 
 Qamu əsbabü mətbəx ona təhvil,
 Qılıb vermişdi ənamü təhsil.
@@ -486,7 +486,7 @@ Qamu ərkani-dövlət hər nə kim var,
 Xəzinə, hər nə var, məskuk, məzrub,
 Hərəmdə kim ki var, məqbulü məhbub.
 
-Apardı cümləsin, sultan bəqarət,
+Apardı cümləsin, sultan həqarət,
 Xərabə qıldı eyvanü imarət.
 
 Edib qəhriylə ol ölkəni viran,

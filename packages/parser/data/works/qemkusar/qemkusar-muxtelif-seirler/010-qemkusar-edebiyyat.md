@@ -75,13 +75,13 @@ Doğrudur həqqən, keçonlər mətləbin lubbün deyib,
 Qan töküldü, can verildi, oldu hürriyyət pədid,
 Köhnə İstibdad düşdü, parladı tərzi-cədid,
 Şahidi-məqsud göstərdi üzün, verdi nəvid,
-İxtiyar olmuş könüllər oidular yeksər cavan,
+İxtiyar olmuş könüllər oldular yeksər cavan,
 Əlaman bu müstəbidlerdən, ilahi, elaman!
 
 Leyk, heyf olsun, üzü bir binəvanın gülmədi,
 MİUəti-cahil bu feyzin qürb-qədrin bilmədi,
 Fəhlənin bir kəs üzündən əşki-aluı silmədi,
-Canəverlər əl-qol açdı, oldu zaiımlar əyan,
+Canəverlər əl-qol açdı, oldu zalımlar əyan,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!
 
 İndi getsən hər mahala hər yetən dad eyləyir,
@@ -98,6 +98,6 @@ Qalmaz axırda bu cür bivaye millətdən nişan,
 
 Çünki bu millət susayıb bir-birinin qanma,
 İndi fürsotdir, düşüb qardaş qardaş canına,
-Göziəri qızmış, qudurmuş, getmək olmaz yanına,
+Gözləri qızmış, qudurmuş, getmək olmaz yanına,
 Ol səbəbdəndir olur gündən-günə işlər yaman,
 Əlaman bu müstəbidlərden, ilahi, elaman!

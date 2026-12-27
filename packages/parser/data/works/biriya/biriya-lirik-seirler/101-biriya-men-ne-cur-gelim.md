@@ -23,7 +23,7 @@ Deyirsən evə gəl, mən nə cür gəlim?
 
 Lagerimin dövrəsi çapardı, vallah,
 Hər yana baxıram xətərdi, vallah,
-Burdan xilas oımaq hünərdi, vallah,
+Burdan xilas olmaq hünərdi, vallah,
 Deyirsən evə gəl, mən nə cür gəlim?
 
 Hasarın dibində durub nigahban,

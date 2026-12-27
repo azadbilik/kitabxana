@@ -716,7 +716,7 @@ Hələ bundan sonra qiyamətin var.
 Yeni bir əfsanə, yeni bir mifin,
 Yeni bir dünyaya məhəbbətin var.
 Sevirəm, sevgimin varmıdır sonu,
-Fiklrli qızını, alim oğlunu.
+Fikirli qızını, alim oğlunu.
 Xalqa can deyərək iş görənləri,
 Gözəl kəndimizə ruh verənləri.
 Sevirəm, mənə çox görməyin bunu,-

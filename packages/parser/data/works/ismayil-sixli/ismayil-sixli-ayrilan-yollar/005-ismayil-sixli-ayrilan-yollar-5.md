@@ -174,7 +174,7 @@ Onlar at tövləsinin yanında rastlaşdılar. İmran sahələri gəzməkdən ye
 
 – Zəhmət çəkmə, Abdı dayı, - deyə İmran cəld yerə sıçradı, qocaya əziyyət verməmək üçün özü atı tövləyə çəkdi, yəhər-yüyənini aldı.
 
-Mehtər qarnı kürəyinə yapışmış atı nəzərdən keçirib başını bnladı:
+Mehtər qarnı kürəyinə yapışmış atı nəzərdən keçirib başını buladı:
 
 – A bala, nə gec gəldin? Səhərdən getdiyindir.
 

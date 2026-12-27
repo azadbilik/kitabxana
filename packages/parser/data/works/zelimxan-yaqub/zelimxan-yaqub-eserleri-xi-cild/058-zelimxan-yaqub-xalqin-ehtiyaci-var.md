@@ -114,7 +114,7 @@ Xəyanət at oynada,
 Həm yeyə, həm səyriyə?
 Yox, bu daha ağ olar,
 Nahaqqa meydan verib,
-Haqqı alçaltmaq olarl
+Haqqı alçaltmaq olar!
 İnandığım həqiqət
 Mən səni tanıyıram,
 Sən alçalan deyilsən.
@@ -157,7 +157,7 @@ Nə üçün astarımız,
 Nə üçün avandımız,
 Tərsimiz bir olmasın?
 Yazılan kitabımız,
-Dərsimiz bir olmasınl
+Dərsimiz bir olmasın!
 Bu gün də birləşməsək,
 Birləşməyə çağıran
 Yolu fikirləşməsək,
@@ -225,9 +225,9 @@ Buna Vətən neyləsinl
 Bizə ağsaqqal gərək,
 Yurdu yada verməsini
 Bizə ağsaqqal gərək,
-Xalqı oda verməsinl
+Xalqı oda verməsin!
 Xalqı qana, qırğına,
-Dərdə, oda verməsinl
+Dərdə, oda verməsin!
 Bizə ağsaqqal gərək,
 Qiblə bilək, and içək,
 Qeyrətinə, adınal

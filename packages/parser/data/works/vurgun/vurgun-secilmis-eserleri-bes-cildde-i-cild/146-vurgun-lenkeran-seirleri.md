@@ -65,7 +65,7 @@ Güzgü kimi yolları var.
 Xəyallara dalan çinar,
 Sıx kölgələr salan çinar
 Düşündürür burda məni.
-Xəyalırnın ağ yelkəni
+Xəyalımın ağ yelkəni
 Uzaqlara qanad çalır
 Gah ucalır, gah alçalır,
 Qara qışdan dərs alalı

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(10)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=80
 status: DRAFT
 ---
-Nunl And olsun qələmə və (mələklərin)
+Nun! And olsun qələmə və (mələklərin)
 yazdıqlarına (yaxud lövhi-məhfuzda
 yazılanlara) ki...
 (“Nun” və ya “əl-Qələm” surəsi,

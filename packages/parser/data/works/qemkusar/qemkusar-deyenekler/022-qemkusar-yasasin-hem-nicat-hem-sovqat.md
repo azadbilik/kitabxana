@@ -21,6 +21,6 @@ Eyləsin ta ki bir vücud isbat,
 Söyləsin birbəbir onun mədhin
 Ki, edib milletə nasıl xedemat.
 Bakının böylə-böylə möcüzünə,
-Zikr edin siz de dadiı bir salavat.
+Zikr edin siz de dadlı bir salavat.
 
 - “Molla Nəsrəddin”, 9 mart 1917, N 5

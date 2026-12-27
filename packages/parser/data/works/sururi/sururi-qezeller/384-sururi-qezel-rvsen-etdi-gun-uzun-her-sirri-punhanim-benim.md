@@ -16,7 +16,7 @@ Rvşən etdi gün üzün, hər sirri-pünhanım bənim,
 Nedigim bildirdi xalqa, ahu əfğanım bənim.
 
 Tənmi aram etməyib, könlüm qərar etməzsə can,
-Salıanır çün qeyr ilə sərni-xuramanım bənim.
+Sallanır çün qeyr ilə sərni-xuramanım bənim.
 
 Kim verərdi bən ölümlü xəstəyə bir qətrə ab,
 Başım üstə olmasa bu çeşmi-giryanım bənim.

@@ -17,11 +17,11 @@ eden imişsən!
 
 Hanı o günlər ki, mən saatlarla senzur idarəsində əlim qoynumda,
 boynum çiynimdo titrəyə-titrəyə müntəzir olurdum ki, öz sevgilimin
-mübarək üzünü görüb, öziimü onun qədəmlerinə salıb, ərzibəndəçüiyimi
+mübarək üzünü görüb, özümü onun qədəmlerinə salıb, ərzibəndəçüiyimi
 edim ki, bədbəxtanə genə divari qismət olmuyub,
 naümid ve məyus qayıdırdım.
 
-Və hətta bəzi vaxtlar bu ayrıhğa davam gətirə bilməyib Özümii
+Və hətta bəzi vaxtlar bu ayrıhğa davam gətirə bilməyib Özümü
 min zəhmətlə onun astanasma salırdım və əl-əl üstə qoyub ikiqat
 baş əyəndən sonra deyirdim: ay atam-anam, qövm-eqrəbam, külkülfətim
 sənə fəda olsun, zəhmet çəkib bəndənəvazlıq ele, mənim
@@ -36,7 +36,7 @@ qeyzo gəlib tapança kimi açıhrdı ki, azca qahrdı mənim bağrım
 çatlasın və başlayırdı meni yuyub-arıdıb məzemmet eləməyə ki,
 “pəh, qoymazsan bir qedər yorğunluğumu alım, xəta elomirem ki,
 ayda yeddi-səkkiz yüz manat məvacib alıram, hələ gündə bir saat
-ışleyib iki-üç vərəqəyə adımı yazdığım bəs deyii, hələ sən də
+ışleyib iki-üç vərəqəyə adımı yazdığım bəs deyil, hələ sən də
 naqafıl böyürdən çıxıb istəyirsən məni genə bu ağırlıqda zəhmotə
 salasan, Mən qol-mol çəko bilmərGm”.
 
@@ -62,7 +62,7 @@ gərək hacıya, məşhədiyə, kərbəlayiyə sataşmaya, çünki adamın xeyir
 
 Adam gərək oğruya sataşmaya, çünki gələr adamın evini yarar. Adam
 gerək adam öldürəne, yol kəsənə sataşmaya, çünki golər adamın
-Özünii öldürər və... ve.„ O cənab bu gözəl nəsihetləri eleyendə mən
+Özünü öldürər və... ve.„ O cənab bu gözəl nəsihetləri eleyendə mən
 gözlərimi berəldə-berəldə qalıb, hürüt-hürüt onun o gözel camalına
 tamaşa eləyib dinməz-söyləməz qulaq asırdım.
 

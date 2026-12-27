@@ -31,7 +31,7 @@ ya Məhəmməd Mustafal
 
 Həmişə ayıq-sayıq,
 həmişə sənə layiq,
-“Siddiq”lərl sırasında
+“Siddiq”lər! sırasında
 sənə dost, sənə sadiq,
 Səni candan çox sevən
 orduna, əsgərinə,
@@ -149,7 +149,7 @@ Raci faciəsində,
 Asim ibn Sabitin
 Altı nəfərlə birgə
 Şəhid olan məqamda
-“Allah, Məhəmmədl” deyib,
+“Allah, Məhəmməd!” deyib,
 Haqq çağıran səsindəl
 Bu qədər rəzalətə,
 bu qədər xəyanətə,

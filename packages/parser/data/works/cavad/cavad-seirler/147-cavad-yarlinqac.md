@@ -23,7 +23,7 @@ Acımazdı o sevgili yavrucığa bir kişi.
 Göz yaşını sildi onun, sonra soruşdu adın.
 Dedi: - Qızım, nerəlisən?
 Dedi: - Yuvam dağılmış,
-Üç gün olar qamım acdır...
+Üç gün olar qarnım acdır...
 - Atan-anan nə olmuş?
 - Atam -anam vardı, məni ərkələrdi, istərdi
 İkisi də gözlərinin bəbəyi tək bəslərdi.
@@ -46,6 +46,6 @@ Bir körpoyo yararmı ki, ağlasın için-için?!
 İstor isən ana deyib sənə höyür salaram!
 - Öylə isə, dur evimo, qızım, soni aparım.
 - Evinəmi?
-- Əvət, soni bu qarqudan qurtarırn.
+- Əvət, soni bu qarqudan qurtarım.
 Gedək, qızım, gedək sənə yaxşı paltar alayım!
 Yernok verib ərkələyim, səno höyür salayım!

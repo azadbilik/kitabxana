@@ -23,7 +23,7 @@ köhnə, pək köhnə
 Fahişələr yurdundan bir nümunədir,
 O nədir?
 Ağarmış saçında qarlı qışların,
-boranlı giinlərin kölgəsi yaşar
+boranlı günlərin kölgəsi yaşar
 Ölgün gözləri göylərlə qucaqlaşar.
 Çünki yerdən,
 yerdəki cinayətdən,

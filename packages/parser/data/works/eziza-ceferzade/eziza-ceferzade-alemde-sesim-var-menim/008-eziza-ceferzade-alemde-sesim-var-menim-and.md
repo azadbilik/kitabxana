@@ -109,7 +109,7 @@ Hacı haldan çıxmışdı:
 
 – Ay onu icad eləyənin lap atasına lənət...
 
-– Əbədən... bu bir şairin istər cavan, istər cəvanəzən olsun gözəllik ilahəsinə büti-siminbərə səcdəsidi, bunsuz şeir yaranmaz... İnsan dimağını incələşdirən, zərifləşdirən şeir... bu ifadələrdən qərəz tək-tək şəxslər deyil, ümumən gözəlliyə, xudavəndi-aləmin yaratdığı və peyğəmbər sələvatullahın "fətəbarəkəllahu əhsənül-xaliqin" - yəni səni yaradan Allaha şükr olsun dediyi bəşəri gözəlliyə ibadətdir. Xudavəndi-təbarəkin ən gözəl töhfəsidi şeir qabiliyyəti. Qurani-şərif də şeirlə yazılıb... ya Hafizə bax, şeyx Sədiyə bax... Məgər onlar hamısı əxlaqsız olub, meyi-nab deyəndə məbz siz düşünən piyanis-keliyi eləyiblər?..
+– Əbədən... bu bir şairin istər cavan, istər cəvanəzən olsun gözəllik ilahəsinə büti-siminbərə səcdəsidi, bunsuz şeir yaranmaz... İnsan dimağını incələşdirən, zərifləşdirən şeir... bu ifadələrdən qərəz tək-tək şəxslər deyil, ümumən gözəlliyə, xudavəndi-aləmin yaratdığı və peyğəmbər sələvatullahın "fətəbarəkəllahu əhsənül-xaliqin" - yəni səni yaradan Allaha şükr olsun dediyi bəşəri gözəlliyə ibadətdir. Xudavəndi-təbarəkin ən gözəl töhfəsidi şeir qabiliyyəti. Qurani-şərif də şeirlə yazılıb... ya Hafizə bax, şeyx Sədiyə bax... Məgər onlar hamısı əxlaqsız olub, meyi-nab deyəndə məhz siz düşünən piyanis-keliyi eləyiblər?..
 
 Elə bu anda müridlərindən könüllü nökər vəzifəsini ifadə eləyənlərdən biri içəri girib Hacı Seyid Məhəmməd oğlu Seyid Əzim ağanın gəldiyini xəbər verdi:
 

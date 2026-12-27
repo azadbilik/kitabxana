@@ -32,7 +32,7 @@ Kazak vəziyyətini dəyişməli oldu.
 
 – Gedək otaqları göstər, görmürsənmi pristav gəlib?
 
-Onlar Əbmədi qabaqlarına qatıb içəri apardılar. Diqqətlə bir-bir otaqları gəzdilər. Hər tərəfi yoxladılar. Divardakı yazı taxtasını, skamyaları, xəritəni görəndə bayaqkı kazak yenidən bağırdı:
+Onlar Əhmədi qabaqlarına qatıb içəri apardılar. Diqqətlə bir-bir otaqları gəzdilər. Hər tərəfi yoxladılar. Divardakı yazı taxtasını, skamyaları, xəritəni görəndə bayaqkı kazak yenidən bağırdı:
 
 – Bu nədir?
 

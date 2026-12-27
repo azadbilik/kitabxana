@@ -84,7 +84,7 @@ Mən burdan almışam şeri, ilhamı,
 Andıma, əhdimə şahiddir hamı.
 Azaddır ilhamım, azaddır səsim,
 Mən burdan ayrılsam, donar nəfəsim.
-Get alçaq! Dediyin böbtandır mana,
+Get alçaq! Dediyin böhtandır mana,
 Doğma balasını atarmı ana".
 Atlının ağzında kəsildi sözü,
 Kinindən qızardı fitnəkar gözü.
@@ -121,7 +121,7 @@ Ayağı bəduğur, cinsi yamandır.
 Qovun birdəfəlik bu bağdan onu,
 Yoxsa qış olacaq bu yayın sonu".
 Bağban dünya görmüş bir arif idi,
-Atlnı aldadıb "yaxşı, get", - dedi.
+Atını aldadıb "yaxşı, get", - dedi.
 Sonrasa bülbülün gəldi yanına
 Bu gülünc nağılı danışdı ona.
 O dedi: "Bülbülüm, inanıram mən,
@@ -151,7 +151,7 @@ Al geyib bəzənən güllü bahardan.
 Könül hər çiçəyə istər yar olsun,
 Bir bahar içində min bahar olsun.
 Mən ki nəğmələrçin yaradılmışam,
-Eşqim, səadətim, baqqını var olsun.
+Eşqim, səadətim, haqqını var olsun.
 Körpə bir oğluyam şerin, sənətin
 Sinəm meydanıdır sözün, söhbətin.
 Başımda tutmuşam bir günəş kimi,

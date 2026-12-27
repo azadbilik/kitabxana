@@ -1687,7 +1687,7 @@ Son zamanlarda bizim gənc kompozitorlarımız musiqidə xəlqiliyin böyük əh
 *Mütənəffir (ə) – nifrət olunan.*
 *Mütəvəccehən (ə) – üz tutub.*
 *Müti (ə) – itaətkar, itaət edən.*
-*Müttəie (ə) – xəbərdar.*
+*Müttəle (ə) – xəbərdar.*
 *Müvasilət (ə) – qovuşmaq.*
 *Müvəkkəl (ə) – vəkil edilmiş.*
 *Müvərri (ə) – tarixçi, salnaməçi.*

@@ -160,7 +160,7 @@ lələklə yazdım.
 Tək yaza bilməzdim
 bu dastanı mən,
 Gecə də, gündüz də
-mənə “yazl” deyən
+mənə “yaz!” deyən
 Cəbrayıl adında
 mələklə yazdım.
 Qələm götürmədim

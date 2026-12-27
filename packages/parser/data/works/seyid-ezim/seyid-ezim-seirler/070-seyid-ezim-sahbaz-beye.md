@@ -17,7 +17,7 @@ Hər aşiqi-sitəmzədə kim, pakbaz olur,
 Daim zəmanədə işi suzü güdaz olur.
 Görməz həqiqi aşiq olan vəsli-yarını,
 Bəzmi-vüsal qisməti-əhli-məcaz olur.
-Əhli-hünər cahanda oiur çox niyazmənd,
+Əhli-hünər cahanda olur çox niyazmənd,
 Hər kəs ki, bihünərdü o kəs biniyaz olur.
 Şahi gədayə çərx cdər sahib-irtica,
 Məhmud könlü bəsteyi-zülfi-Əyaz olur.

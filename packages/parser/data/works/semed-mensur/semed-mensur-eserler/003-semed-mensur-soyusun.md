@@ -31,7 +31,7 @@ Fəxri-millət ədiblər, söyüşün!
 
 Yazılar aləmin bazar eləyin,
 Ərsəni bir-birinə dar eləyin,
-Bir-birin səbnədən kənar eləyin,
+Bir-birin səhnədən kənar eləyin,
 Nə xəcalət çəkin, nə ar eləyin.
 Söyüşün, ey nəciblər, söyüşün!
 Fəxri-millət ədiblər, söyüşün!

@@ -28,7 +28,7 @@ Telefon zəng elədi. Sədr telefon xəttini o biri otağa bağladı, davam etdi
 
 Mən təbliğat işinə başladım. Evdar qadınları başıma yığdım. Müsahibələrimi sadə, aydın və həyati misallarla qurmağa çalışırdım. Mənə tapşırılan işin yaxşı getməsi üçün əlimdən gələni əsirgəmədim.
 
-İttifaq sədri də məni unutmamışdı. Özü dəməyimə gəlirdi. Bir gün yanına çağırdı. "Danış, - dedi, - görək dəməyin nə haldadır?" Mən başıma gələnlərin hamısını söylədim.
+İttifaq sədri də məni unutmamışdı. Özü dəməyimə gəlirdi. Bir gün yanına çağırdı. "Danış, - dedi, - görək dərnəyin nə haldadır?" Mən başıma gələnlərin hamısını söylədim.
 
 ### 2
 

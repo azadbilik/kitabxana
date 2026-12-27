@@ -37,10 +37,10 @@ Fəxr et belə ehsanə, bu ehsan ələ düşmez.
 
 Kümuş ele, el bağla bəyi, xanı görəndə,
 Təzim elə, düş səcdəyə mollam görəndə,
-Ver var-yoxunu mütribü zumanı görəndə,
-No zuma taptlmaz, nə də bəy, xan ətə düşməz.
+Ver var-yoxunu mütribü zurnanı görəndə,
+No zurna taptlmaz, nə də bəy, xan ətə düşməz.
 
-Dünyayə əcəh demde, əceb gündə gəlibsən,
+Dünyayə əcəb demde, əceb gündə gəlibsən,
 Hər milləti vəhşətdə, zəlaiətdə bilibsən,
 Bircə özünü eyni-səadətdə görübsən,
 Bas bağrına islamı, müsəlman ələ düşməz.

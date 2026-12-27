@@ -15,7 +15,7 @@ Dəmir pəncərədə qalmış gözlərim,
 Araram fəzada son qismətimi.
 Od saçar ağzımdan çıxan sözlərim,
 Hiss edərmi göylər fəlakətimi?
-Göriin gözlərimə, sən ey gələcək,
+Görün gözlərimə, sən ey gələcək,
 Görün ki, tükəndi, qalmadı səbrim.
 Qaldır pərdələri ey çərxi-fələk,
 Nə gözləyir məni, yoxdur xəbərim.

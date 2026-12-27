@@ -129,7 +129,7 @@ Təbriz ilə Vasminc arasındakı uzun məsafə cürbəcür silahlı rus piyadas
 
 Təbrizin çiçəkli təbiətini görmək və Təbriz baharının lətif havasını udmaq üçün mən də Nina və Mahru xanımla bərabər Məşədi Kazım ağanın təzə faytonunda oturub vəliəhdin istiqbalına çıxmışdım. Yolların ətrafı bazar əsnafi və meydanlarda gəzən işsiz əhali ilə dolu idi. Arvad-uşaq hamıdan artıq idi.
 
-Sərdar Rəşid və çar konsulu da zinətli və yumşaq avtomobillərdə vəlləhdin istiqbalına gəlmişdi. Vəliəhdin üstüaçıq maşını çar kazakları və dilənçi dəstələrinin içərisi ilə irəliləyirdi. Mənim faytonum vəliəhdin maşınının yanından keçdiyi zaman onun çöhrəsində dərin bir kədər hiss etdim. Şübhəsiz ki, o özünün yalnız çar qoşunları və şəhər dilənçiləri tərəfindən istiqbal edildiyindən razı deyildi. Və- Həhd bu etinasızlığı ruslardan və sərdar Rəşiddən gördüyü üçün onlarla çox soyuq bir surətdə görüşdü.
+Sərdar Rəşid və çar konsulu da zinətli və yumşaq avtomobillərdə vəliəhdin istiqbalına gəlmişdi. Vəliəhdin üstüaçıq maşını çar kazakları və dilənçi dəstələrinin içərisi ilə irəliləyirdi. Mənim faytonum vəliəhdin maşınının yanından keçdiyi zaman onun çöhrəsində dərin bir kədər hiss etdim. Şübhəsiz ki, o özünün yalnız çar qoşunları və şəhər dilənçiləri tərəfindən istiqbal edildiyindən razı deyildi. Və- Həhd bu etinasızlığı ruslardan və sərdar Rəşiddən gördüyü üçün onlarla çox soyuq bir surətdə görüşdü.
 
 Nina bu etinasızlığın zəminəsini çoxdan mənə xəbər vermişdi, buna görə də bu mənzərə bizim üçün çox da təəccüblü görünmürdü.
 

@@ -19,7 +19,7 @@ Rəhm eyləyibən bülbülü gülzara gəlirlər.
 Satdırmaq üçün kəndüyi, bazara gəlirlər.
 
 İncitmək ilə tərk edə cananının, deyü,
-Əğyar bənim canımıa azara gəlirlər.
+Əğyar bənim canımla azara gəlirlər.
 
 Bizar olanın zar ilə ruzini gözəllər,
 Guş eyləməyib, zəcr ilə bizara gəlirlər.

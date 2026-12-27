@@ -15,8 +15,8 @@ status: DRAFT
 Barəkallah, çox nəcib insandılar iranlılar,
 Her kim eşşəksə ona palandılar iranlılar.
 
-Gəlməmişdən Məmdəii uymuşdular məşrutəyə,
-Etiraz etmişdiiər hər bimürüvvet iutiye,
+Gəlməmişdən Məmdəli uymuşdular məşrutəyə,
+Etiraz etmişdilər hər bimürüvvet iutiye,
 Nitqidə natiqləri bənzərdi sanki tutiyə,
 Zənn edərdi cümlə, şəksiz, qandılar iranlılar.
 

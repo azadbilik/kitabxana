@@ -273,7 +273,7 @@ Misri qılınclar işləsin,
 Kimi tənab qılınclasın,
 Kiminiz düşman üstünə!
 
-Koroğlu çəkər haşını,
+Koroğlu çəkər başını,
 Bəylər elər tamaşanı,
 Mən özüm Aslan paşanı,
 Hərəniz bir xan üstünə.

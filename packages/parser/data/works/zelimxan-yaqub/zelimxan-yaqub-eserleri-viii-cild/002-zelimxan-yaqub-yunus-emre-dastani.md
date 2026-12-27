@@ -2327,7 +2327,7 @@ Neçə xalqa, millətə,
 Gör neçə ömrə qaldı!
 Batdı Molla Qasımlar,
 Bəşərin yaddaşında,
-BİR YUNUS ƏMRƏ QALDl!
+BİR YUNUS ƏMRƏ Qaldı!
 
 ### Mən burdan getməyə gəldim
 

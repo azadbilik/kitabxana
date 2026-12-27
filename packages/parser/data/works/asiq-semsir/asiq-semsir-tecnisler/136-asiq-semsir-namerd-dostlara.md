@@ -18,7 +18,7 @@ Alçaq adam yerə-göyə sığışmaz,
 Çəkər öz-özünü a yala sarı.
 
 Qəza vurar, bir gün bəxtin a yatar,
-Gəzər meylin, zuma, qaval, ayə, tar.
+Gəzər meylin, zurna, qaval, ayə, tar.
 Yoxsulluqda namərd dostun, ay, atar,
 Görərsən meyl edər, a yala sən.
 

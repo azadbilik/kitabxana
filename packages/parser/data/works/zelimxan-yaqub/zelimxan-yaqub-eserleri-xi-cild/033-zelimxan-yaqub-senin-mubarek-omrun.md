@@ -109,7 +109,7 @@ Neçə-neçə yüz illər
 gəlib-keçdi aradan,
 Bir yer də bizə verdi
 O müqəddəs zirvədə
-uca, qadir Yaradanl
+uca, qadir Yaradan!
 Mənim fəxrim, qürurum,
 Eşqim, işığım, nurum,
 İman və güman yerim,

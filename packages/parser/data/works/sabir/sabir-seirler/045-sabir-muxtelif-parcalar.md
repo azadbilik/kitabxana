@@ -129,7 +129,7 @@ Ya uzun əl, uzun papaq qısalaşıb gödəldimi?
 Ölkənizə şəməndəfer yol tapa bildi, gəldimi?
 Dinmə, danışma, yat balam, sən deyən olmayıb hələ!
 Arxa su dolmayıb hələ!
-Köbnə idaıəniz durur,
+Köhnə idaıəniz durur,
 Rəngi də solmayıb hələ!..
 Ax! necə kef çəkməli əyyäm idi,
 Onda ki, övladı-vətən xam idi!
@@ -162,7 +162,7 @@ Kim nə deyer bizdə olan qeyrəte?...
 Vez etdiyin inandı, sən amma inanmadın!
 Y a liləcəb, məgər yonılub bir usanmadın?
 Rüşvət həramdır-dedin, aldın, utanmadın,
-Vez etdiyin inandı, sen amrna inanmadın!.
+Vez etdiyin inandı, sen amma inanmadın!.
       -
 Ağladıqca kişi qeyratsiz olur,
 Necə ki, ağladı İran oldu...

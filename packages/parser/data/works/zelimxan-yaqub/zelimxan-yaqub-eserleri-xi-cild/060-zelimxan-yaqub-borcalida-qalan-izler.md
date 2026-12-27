@@ -284,7 +284,7 @@ Birinin nəzərində hüdudsuz bir kainat,
 Birinin nəzərində elə bağlı bir həyat.
 Birinin səs-sorağı Londondan, Çindən gəlir,
 Birinin təmiz eşqi
-Dağ döşündə qaynayır, elin içindən gəlirl
+Dağ döşündə qaynayır, elin içindən gəlir!
 Vurğun Osmandan deyir, sənətdən söz düşəndə,
 Osman daşır, qaynayır, Səməddən söz düşəndə.
 
@@ -430,7 +430,7 @@ Hər günün çeşidi qalıb yadında.
 Məktəb illərini həsrətlə andı,
 Alın düyünlənib çatılanda qaş.
 Gözünün önündə gəlib dayandı,
-Böyük bir müəllim, böyük vətəndaşl
+Böyük bir müəllim, böyük vətəndaş!
 — Şagirdi olaydım Firidun bəyin,
 Dünənki günlərim qayıdaydı kaş.
 Heyif, istəyini vermir ürəyin,

@@ -18,7 +18,7 @@ Gəl ki, ruzu şəbim oldı ruhun nuri serac.
 Nə əcəb kim, yuyayım kəndi vucudumdan alım,
 Çünki dərdi-dili-uşşaqa dedilər yuxu əlac.
 
-Nəli-Rəxşinlə şəbib oldudigiçün mehri,
+Nəli-Rəxşinlə şəbih oldudigiçün mehri,
 Çərxi-izzət edübən başda gətirir çü tac.
 
 Hər nə yerdə ki, bula mehri-ruxun nuri əyan,

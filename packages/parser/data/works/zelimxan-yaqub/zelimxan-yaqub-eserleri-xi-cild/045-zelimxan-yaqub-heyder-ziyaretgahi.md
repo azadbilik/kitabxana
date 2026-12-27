@@ -84,7 +84,7 @@ Zoğal rəngindəki
 qranit qaya Heydərli
 Yaxşı bax ətrafında
 Çalxalanan dənizə,
-kükrəyən çaya, Heydərl
+kükrəyən çaya, Heydər!
 O, sevgi dənizidi,
 dalğası şahə qalxır,
 Sənə məhəbbət ilə

@@ -20,7 +20,7 @@ Boş arzularla saya alma axşamı, səhəri.
 Əlində varsa beş-on inci, eyləmə tüğyan,
 Dənizdə yüz o qədər inci var, nədir bəhəri?
 
-Demə ki, qamımı şirin edər yığanda göhər,
+Demə ki, qarnımı şirin edər yığanda göhər,
 Göhər yığanda fələk kamına tökər zəhəri.
 
 Boyun qaçırma təbiət həvadisindən, bil

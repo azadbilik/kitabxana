@@ -56,7 +56,7 @@ Qasse sivri çənəsini ovuşduraraq fikrə getdi.
 
 – Onda feldfebelin yanına get; soldatlar üçün göndərilmiş pullardan on manat sənə versin. Maaşda qaytararam.
 
-Kapitan Qasse bu sözləri nə qədər yavaşdan deməyə cəhd ctdisə də, sözlər nizamnamə oxumaqla olan Smimovun qulağından yayına bilmədi. Denşik otaqdan çıxdı. Qasse zabitlərin oturduqları stola yaxınlaşdı və təntənə ilə dedi:
+Kapitan Qasse bu sözləri nə qədər yavaşdan deməyə cəhd ctdisə də, sözlər nizamnamə oxumaqla olan Smirnovun qulağından yayına bilmədi. Denşik otaqdan çıxdı. Qasse zabitlərin oturduqları stola yaxınlaşdı və təntənə ilə dedi:
 
 – Bu saat oyunu davam etdirəcəyik, cənablar, darıxmayın. O, keflənmiş halda boş butulkaları stolun üstündən götürüb otağın o biri başındakı köhnə divanın üstünə qoydu. Sonra, o otağın bir küncünə atılmış boş, patron gizlərini ovcuna dolduraraq, şüşələri nişan almağa başladı. Hər gilizlə bir şüşəni xıncım-xıncım eləyib yerə səpələdi. Şüşələr cingilti ilə qırıldıqca Qassenin də sərxoş gülüşləri otağı doldururdu.
 

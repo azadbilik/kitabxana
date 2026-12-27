@@ -98,7 +98,7 @@ Atası Şahinə bir misal çəkdi:
 
 – Qəhrəman təyyarəçidir, niyə tanımıram!
 
-– O/ Amerikaya birbaşa uçan zaman hamı heyran qalmışdı. Orada ondan soruşmuşdular: "Sizin çoxmu dövlətiniz var?" Çkalov cavab vermişdi ki: Bəli, çox dövlətliyəm, 190 milyon adamım var ki, mənim üçiin işləyirlər, mən də onlar üçün işləyirəm!" Bizim Vətənimizdə hamı bir-biri üçün işləyir, hər kəs ümumi işimiz üçün çalışır. Hər kəsin səadəti Vətəndən asılıdır, Vətənin tərəqqisində hər bir ləyaqətli adamın əınəyi, iştirakı vardır.
+– O/ Amerikaya birbaşa uçan zaman hamı heyran qalmışdı. Orada ondan soruşmuşdular: "Sizin çoxmu dövlətiniz var?" Çkalov cavab vermişdi ki: Bəli, çox dövlətliyəm, 190 milyon adamım var ki, mənim üçün işləyirlər, mən də onlar üçün işləyirəm!" Bizim Vətənimizdə hamı bir-biri üçün işləyir, hər kəs ümumi işimiz üçün çalışır. Hər kəsin səadəti Vətəndən asılıdır, Vətənin tərəqqisində hər bir ləyaqətli adamın əınəyi, iştirakı vardır.
 
 İlk baxışda sadə gördüyü adamların hamısı Şahinin gözündə böyüdü və hörmətləndi. Şəhəri, evini-eşiyini qoyub yayın bu istisində yolda əyləşən, maşınlara yol göstərib adamların salamatlığını qoruyan gözətçi qadın onun ürəyində ana kimi məhəbbət saldı. O, sanki, Şahinin gözünü açır, "adamlara diqqət yetir!" deyirdi.
 

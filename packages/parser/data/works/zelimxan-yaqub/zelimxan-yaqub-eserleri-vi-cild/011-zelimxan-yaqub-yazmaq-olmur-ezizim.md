@@ -22,7 +22,7 @@ Yağış kimi başdan yağır suallar.
 Gözdən axan yaşdan yağır suallar,
 Nəfəs alıb gəzmək olmur, əzizim.
 
-Kimi dağdan, kimi damdan yıxllır,
+Kimi dağdan, kimi damdan yıxılır,
 Başımızın üstündədi qorxular.
 Baş-ayaqdı, qat-qarışdı yuxular,
 Yozmaq olmur, yozmaq olmur, əzizim.

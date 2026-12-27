@@ -33,7 +33,7 @@ Oraya sığmayır toyu oğlumun.
 
 Süfrəyə bol nemət düzür gözəllər,
 Oğlum bir qız ilə qoşa dayanmış.
-Baxlb oğrun-oğrun süzür gözəllər,
+Baxıb oğrun-oğrun süzür gözəllər,
 Deyirlər: – Qəşəngdir o canı yanmış.
 
 ...Xəyaldan ayrıldım, mehriban balam

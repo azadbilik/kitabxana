@@ -680,7 +680,7 @@ Bəli, Əhmədin göstərişinnən üç kasa və ətrafında su gətirif taxtın
 
 Firəng padşahının nümayəndələri almaları üstü qırmızı örtüknən örtülmüş bir məcmayıda gətirdilər. Əhməd qalxıf kasaları taxtın üstünə düzüf içərilərini suynan doldurdu. Almanın birini götürüf kasanın içinə saldı. Alma batıf tez də suyun üzünə çıxdı. Əhməd müəyyənləşdirdi ki, bu alma üçillikdi. Sonra ikinci almıyı götürüf ikinci kasıya saldı. Alma batarax suyun divinə endi. Əhməd bunu birillik alma hesaf elədi. Üçüncü almyı isə üçüncü kasıya tulladı. Bu alma suyun yarısına qədər enif batmadı. Əhməd bunun da ikiillik alma olduğunu müəyyən elədi. Beləliknən, Əhməd almaların birilliyini, ikiilliyini və üçilliyini müəyyən elədi.
 
-Üzünü padşahıa tutuf dedi:
+Üzünü padşahla tutuf dedi:
 
 – Padşah sağ olsun, bax, kasanın divinə düşən bu ilkidi, çünki onun suyu hələ çəkilmiyif. Kasanın ortasında qalan ikillikdi. Çünki onun suyu hələ tam çəkilmiyif. Suyun üzündə qalan isə üçillikdi. Çünki o quruyuf. Ona görə də suya batmır.
 

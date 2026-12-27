@@ -25,7 +25,7 @@ O bizi toplayaraq dedi ki: “Biz İranın daxili işlərinə qarışmırıq. Ö
 
 Hərbi şuranın üzvü Əziz Əliyevin əmrilə bir qrup təbliğatçı ayrıldı. Bu qrupun sədri Yunis Hacıyev, müavini mən oldum. Hacıyev Bakıya çağırılandan sonra onu mən əvəz etdim.
 
-Əziz Əliyev bütün hadisələrin içərisindəydi. Onun qayğıkeşliyi, alicənablığı, xeyirxablığı, mehribanlığı hamımızı heyran etmişdi. Hamımız ona hədsiz rəğbət bəsləyirdik.
+Əziz Əliyev bütün hadisələrin içərisindəydi. Onun qayğıkeşliyi, alicənablığı, xeyirxahlığı, mehribanlığı hamımızı heyran etmişdi. Hamımız ona hədsiz rəğbət bəsləyirdik.
 
 Əzizin dediyi kimi xalq arasında olduq, buraya gəlişimizin mənasını kütlələrə anlatdıq.
 

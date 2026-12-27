@@ -21,7 +21,7 @@ Seyr edən kimsəyi qılar sail.
 Bilməzəm ağlayummı bu halə?
 Güləyim qoy sə kətmi1 əhvalə?
 İki sevdazadə bulub vəslət,
-Hicr əlindən tutubdilər fiirsət!
+Hicr əlindən tutubdilər fürsət!
 Ağlamaq hicrdən şikayətdir,
 Xəndələr fırqətə  nəhayətdir!
 

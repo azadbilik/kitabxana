@@ -406,7 +406,7 @@ Ah, zalım xan! Zalım xan!
 Sən qorxub öz canından
 Yurdu versən hər yada,
 Kor olasan dünyada!"
-Knyazın ordusn yetişib həmən
+Knyazın ordusu yetişib həmən
 Bürümüş şəhəri dörd bir tərəfdən.
 Xansa fikirlərə qərq olub, naçar
 Sorur nökərlərdən: -

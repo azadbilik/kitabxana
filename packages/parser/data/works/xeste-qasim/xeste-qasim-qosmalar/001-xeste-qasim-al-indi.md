@@ -22,7 +22,7 @@ Dindirəndə dəhanından açılır,
 Şəkər indi, nabat indi, bal indi.
 
 Qurban olum ənisinə, elinə,
-Zəmişan şəddəsin çalmış belinə,
+Zərnişan şəddəsin çalmış belinə,
 Payəndazdı nazlı yarın yoluna,
 Bu baş indi, bu can indi, mal indi.
 

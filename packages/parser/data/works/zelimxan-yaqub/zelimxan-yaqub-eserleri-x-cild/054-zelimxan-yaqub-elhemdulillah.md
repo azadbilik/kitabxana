@@ -33,7 +33,7 @@ Dözdülər nazıma,
 Sözümü eşq dedi,
 məhəbbət dedi,
 “Sevgi — hərəkətdi,
-hərəkətl” dedi,
+hərəkət!” dedi,
 Tanrım, nə yazdımsa
 “bərəkət” dedi, —
 Çoxuma, azıma

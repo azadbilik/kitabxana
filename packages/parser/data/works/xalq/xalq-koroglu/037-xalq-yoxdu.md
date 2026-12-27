@@ -21,12 +21,12 @@ Yaralı könlüm üşüyə,
 Toz bürümüş boş beşiyə
 Şirin layla çalan yoxdu.
 
-Çənlibeidə qar görünür,
+Çənlibeldə qar görünür,
 Güllər mənə xar görünür,
 Günüm ahu-zar görünür
 Bir qaydıma qalan yoxdu.
 
-Sənə deyim ər Koroğiu,
+Sənə deyim ər Koroğlu,
 Kəsirsən dağlarda yolu.
 Bir çarə söyle, nə olu?
 Dərdə çarə qılan yoxdu.

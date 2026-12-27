@@ -20,7 +20,7 @@ Hesablaş zamanla,
 vaxtla, vədəylə,
 Hər payız gələndə
 dağa qar düşər.
-Ey şairl Özünü
+Ey şair! Özünü
 yığışdır daha,
 Bəxtinə saralmış
 şeir dəftəri,

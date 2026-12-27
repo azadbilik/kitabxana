@@ -126,7 +126,7 @@ Savaşıma dözərmi,
 Düşər bu vaxtsız ölüm.
 İgid oxla vurular,
 İgid qılıncla ölər.
-Özii qayıtmasa da
+Özü qayıtmasa da
 Qanlı köynəyi gələr.
 
 Ata

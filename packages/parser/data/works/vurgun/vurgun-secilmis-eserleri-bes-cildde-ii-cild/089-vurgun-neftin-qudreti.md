@@ -119,7 +119,7 @@ Bəzən do şal üstə o qanad açır
 Güldən-gülo qonan kopənək kimi.
 Gah abı rəng olur, gah da qırmızı
 Yanır libaslarda o çıraq-çıraq.
-Bəzənir yurdumun gəiini, qızı
+Bəzənir yurdumun gəlini, qızı
 Təpədən-dırnağa geyinir dümağ.
 Hələ bağçalarda o qatar-qatar
 Qaçan körpələrin atdığı nədir?

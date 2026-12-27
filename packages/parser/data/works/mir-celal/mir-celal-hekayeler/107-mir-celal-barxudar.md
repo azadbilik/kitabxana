@@ -42,7 +42,7 @@ Mən haray saldım: "Bu nə deməkdir, illər ayrısı sevgilimi görməvə nə 
 
 Həkim gəldi:
 
-– Bacı, – dedi, – Barxudar sinəsindən yuxarı pambıq içərisindədir. Vücudunu alov elə yandırmışdır ki, tanımaq miimkün deyildir. Onu dindirmək, yanında səs salmaq ziyandır.
+– Bacı, – dedi, – Barxudar sinəsindən yuxarı pambıq içərisindədir. Vücudunu alov elə yandırmışdır ki, tanımaq mümkün deyildir. Onu dindirmək, yanında səs salmaq ziyandır.
 
 Mən çox israr etdim, xəstənin yanına buraxdılar.
 

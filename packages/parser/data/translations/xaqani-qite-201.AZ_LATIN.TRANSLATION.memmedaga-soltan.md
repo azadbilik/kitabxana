@@ -30,7 +30,7 @@ Bu cəhllə, din elmini öyrənib, qoy yanbayan,
 Müşkü daim sarımsaqla eyləyərlər imtahan.
 
 Bu iksiri yoxlamışdır böyük İskəndər əvvəl,
-Ona alim Ərəsrudan keçmiş idi bu ərnəl.
+Ona alim Ərəsrudan keçmiş idi bu əməl.
 
 Lakin, onlar yetmədilər bir məqsədə, nəhayət,
 İskəndəri, Ərəstunu utandırdı bu hikmət.

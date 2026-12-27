@@ -238,7 +238,7 @@ Yəqin ki, sən özün edirsən bunu.
 Səndəndir əlində gül-çiçək olsa,
 Səndəndir ovucu qızılla dolsa.
 
-Səninlə həmsöbbət olduğu zaman,
+Səninlə həmsöhbət olduğu zaman,
 Yunu ipək kimi yumşalır, inan!
 
 Dünyanın buz kimi sərdabəsinə,

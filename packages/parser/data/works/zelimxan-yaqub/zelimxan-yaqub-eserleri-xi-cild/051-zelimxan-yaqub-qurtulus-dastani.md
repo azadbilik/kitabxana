@@ -69,11 +69,11 @@ Azərbaycan dövləti
 Tarixlər qarşısında ağır imtahan verir.
 
 Onu çıxarmaq üçün bu ağır imtahandan,
-Gəlir, o qüdrət gəlirl
-Dözüm, qətiyyət gəlirl
+Gəlir, o qüdrət gəlir!
+Dözüm, qətiyyət gəlir!
 Adını eşidəndə millət qalxır ayağa,
-Gözə işıq, cana od, qəlbə cəsarət gəlirl
-Ruhunda bir zəlzələ, canında qeyrət gəlirl
+Gözə işıq, cana od, qəlbə cəsarət gəlir!
+Ruhunda bir zəlzələ, canında qeyrət gəlir!
 Ağır döyüşlər üçün sinəsi sipər olur,
 Sərhədlər qorumağa kirpiyi çəpər olurl
 Bu gəlişi hiss edib
@@ -148,7 +148,7 @@ Millətinə, xalqına birləş deyir, qalx deyirl
 Öz haqqına güvənir, haqq danışır, haqq deyirl
 Əlli milyona çatmış Azərbaycan dünyası
 “Qurtuluş nəğməsi”ni oxuyur bir himn kimi,
-Bir səslə, bir avazla “Heydərl” — deyir, “xalq” — deyir.
+Bir səslə, bir avazla “Heydər!” — deyir, “xalq” — deyir.
 Ən böyük qurtuluşu millətə qaytarmağa,
 Birləş, ey qoca millət, ayağa dur, qalxl — deyirl1l
 *1997, aprel*

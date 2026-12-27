@@ -185,7 +185,7 @@ Tüfənglər bağlıdır, qılınclar qında,
 Kəndimmiz yer sürür ay işığında.
 Deyirəm: Bu yerdə dilənçi varmı?"
 Deyirlər: "Kolxozda aclıq olarmı?"
-Otnrmuş qapıda məktəbli bir qız,
+Oturmuş qapıda məktəbli bir qız,
 Əlində bir qələm, bir parça kağız,
 Dumanlı dağlara boylanıb durur,
 İndidən sadəcə rəsmlər qurur.

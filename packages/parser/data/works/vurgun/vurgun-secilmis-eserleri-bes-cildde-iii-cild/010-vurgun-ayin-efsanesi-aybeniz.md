@@ -112,7 +112,7 @@ Qəlbin var, diləyin var.
 Fəqət, bilmirəm niyə
 Sən deyən dərinliyə
 At çapmayır şairlər?
-Bəikə tükənmiş hünər?
+Bəlkə tükənmiş hünər?
 Ay çatıb qaşını "Yox" - dedi birdən,
 Qəzəblə oynadı durduğu yerdən.
 Dedi: - Nə deyirsən, uşaqsan, nədir?
@@ -305,7 +305,7 @@ De, hansı şairin məğrur qələmi
 Ana qəlbindəki dəryadan keçmiş?
 Bu sonsuz, bu böyük dünyadan keçmiş?
 Fikrə getməyimi Ay duyar-duymaz,
-Şirin söhbətini saxiayıb bir az,
+Şirin söhbətini saxlayıb bir az,
 Dedi ki: - Nə üçün getdin xəyala?
 Cavab verməyərək mən bu suala,
 Dedim: - Bu uzundur... sözünü qurtar!

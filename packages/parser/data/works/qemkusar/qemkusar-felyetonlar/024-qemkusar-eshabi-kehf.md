@@ -28,10 +28,10 @@ naxçıvanlılann da Əshabi-kəhfə o dərəcədə ixlas və ıradətləri kam�
 Hətta bu ilin içində iki nəfər bəy vəfat edəndə məxsusən vəsiyyət eləyiblər ki, bizim cənazəmizi aparıb Əshabi-kəhfdə dəfh eləyin, tainki yeddi kimsənə olsun doqquz. Və qövm-qebilələri də
 aparıb oradacabasdınblar. Və soz yox ki, indi onların ruhu cənnətdə
 rəhmət dəryastnda üzür.
-Bu cür piriər və ziyarətgahlar, Allaha şükür, islam aləminin hər
+Bu cür pirlər və ziyarətgahlar, Allaha şükür, islam aləminin hər
 şəhərində və hər qəsəbəsində və hər kəndində və hər dağ başında
-vardır. Və İldə yüz minləriə azarlılar, kor və şikəstlər oralara züvvar
-oiub, gedib sağalıb gəlirlər. Və daha yaxaları dinsiz-imansız rus həkimlerinin
+vardır. Və İldə yüz minlərlə azarlılar, kor və şikəstlər oralara züvvar
+olub, gedib sağalıb gəlirlər. Və daha yaxaları dinsiz-imansız rus həkimlerinin
 elindən qurtanr. Müsəlman camaatıntn dünya və axirətdə xoşbəxtliyi
 bir bu cür ocaqlann və imamzadaların bərəkətindəndir, bir Kerbəla və Xorasan ziyarətinin nezirindən və bir də məhərrəm və səfər aylannda şükuhlu ve cəlallı təziyedarhqdan. Çünki insan o şəxsə demok olar ki, onda təmiz ürək və saf qəlb ve dürüst etiqad olsun.
 Yoxsa, “ger nə bəşed etiqadət, cümle karət batil əst" Kişidə ki, iman və etiqad olmadı bir qəpiyə dəyməz. Çox adamlar heqiqətde ctiqad- SLzhqdan və imanı süstlükden dünya və axirətdə zəlil ve xar olurlar...
@@ -43,19 +43,19 @@ etiqadlarının süstlüyünə ki, bəzi o cür müqəddəs yerlərə şəkk
 gətirirlər.
 Mənim bu cür ziyarotgahlara heqıqətdə etiqadım kamildir. Amma
 məni həmişə şaşırdan bircə bu olur ki, bilmirəm niyo bəs bunlar
-acıqlarmı bircə iranlılara töküriər və həmişə çanaxları iranlının
+acıqlarmı bircə iranlılara tökürlər və həmişə çanaxları iranlının
 başında çatlıyır,
 Doğrudan necə ki, Salarüd-dövlələr, Rəşidül-mülklər hər yerdə
 iranlım qınr, qonsullar, naiblər, fən"aşbaşılar hər yerdə iranhnı soyur.
 Podratçılar, zavodçular, fabrikantlar hor yerdə iranlmın pulunu kəsir.
-Habelə də həmişə piriər və ocaqlar biçarə İranlıya qəzəb edirlər.
+Habelə də həmişə pirlər və ocaqlar biçarə İranlıya qəzəb edirlər.
 İramn Sərab mahalında bir nəfər şəxs Hüseyniyə saxlayana bir müxtəsər
 rişxond eden kimi fövri rəngi qapqara qaralıb ölüm halətinö
 düşür. Daha bu pirlər və bu rövzələr zalimlərə, şəqilərə, xalqın qanını
 içenləro qəzəb eləmirlər ki, Allahın biçarə məxluqları onların zülmündən xilas olsun. Səməd xanlan ki, nəinki bir müqəddəs rovzələrin, bəlkə bütün islamiyyətın ehtiramını götürür, cəzasına yetirmirlər ki, başqalara ibrət olsun və o qəddar dəxi gün-gündən şəqavətin
 artırmasın. Belə ki, bu günlərdə Tehrandan Təbrizə məclisə vəkil
 scçməkdən ötrü bir neçə nəfərin gəlməyini eşitcək hökm yazıb rastələrə
-və dərbəndlərə yapışdınbdır ki, hər kəs məcIİs intixabı barəsində
+və dərbəndlərə yapışdınbdır ki, hər kəs məclis intixabı barəsində
 bir kəlmə belə danışsa onun başı formandadır ve Tehran da
 həndə-məndə danışsa, Azərbaycanı büsbütün İrandan ayıracağam.
 Odur ki, yazıq əhali cınqırlann belə çeks bilmirlar. Çünki çox şiddətli

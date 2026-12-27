@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/Sanei-q%C3%BCdr%C9%99td%C9%99n%20siy%C9%99b%20xallar%C4%B1n
 status: DRAFT
 ---
-Sanei-qüdrətdən siyəb xalların,
+Sanei-qüdrətdən siyəh xalların,
 Arizində nə zindanə duşübdür.
 Birisi həbəşdir, birisi hindu,
 Bəd əməllər xoş məkanə düşübdür.

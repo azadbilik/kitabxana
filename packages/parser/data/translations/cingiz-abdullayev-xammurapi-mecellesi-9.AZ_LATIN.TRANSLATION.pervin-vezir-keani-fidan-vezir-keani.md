@@ -219,7 +219,7 @@ Slavik kürsüyə əyləşdi. Onun üzündəki ifadəni görmək lazım idi!
 
 – Biz görüşəcəyimizə dair razılığa gəlmişdik, - mən izah etdim, - lakin dünən bu söhbətdən əvvəl mən «Yaşıl alliqator» gecə klubunda olmuşdum. Strekavinin qohumları, onun arvadının qardaşı Nikolay və onların uzaq qohumu, mənim rəfiqəm Valeriya da orada idi. Lena da bizimlə idi. Axşam biz klubdan çıxdıq və mən Lenanın yanından Artura zəng edib, onunla görüşmək üçün razılığa gəldik. Sonra isə Lenanı evinə qədər ötürüb, Saf Gölməçələrə yollandım. Artur mənə əvvəlcədən giriş qapısının kodunu söyləmişdi. Mən binaya daxil oldum, beşinci mərtəbəyə qalxıb mənzilin zəngini basdım. Sonra bir dəfə də zəng etdim. Bir qədər gözlədim,
 
->>sonra üçüncü dəfə zəng etdim. Qapını döydüm. Bir qədər gözlədim. Bütün bunlar bir neçə dəqiqə çəkdi. Lakin qapını açan olmadı. Mən yenidən Arturun nömrəsini yığa-yığa pilləkənl aşağı düşməyə başladım, zəngimə cavab verən olmadı.
+>>sonra üçüncü dəfə zəng etdim. Qapını döydüm. Bir qədər gözlədim. Bütün bunlar bir neçə dəqiqə çəkdi. Lakin qapını açan olmadı. Mən yenidən Arturun nömrəsini yığa-yığa pilləkəni aşağı düşməyə başladım, zəngimə cavab verən olmadı.
 
 Aşağı düşəndən sonra qətlə yetirilmiş Arturu gördüm. O, binanın girəcəyində yerə sərilmişdi, görünür, onu güllələmişdilər. Mən qapını açaraq, yardıma çağırmaq üçün küçəyə yüyürdüm. Qapı mənim arxamca bağlandı. Lakin mən buna diqqət yetirmədim. Öz maşınıma çataraq, zəng etmək üçün telefonumu əlimə götürdüm. Elə bu məqamda binaya yanında iti olan bir qadın daxil oldu. O, dərhal çığırdı və onun başına insanlar toplaşmağa başladılar. Mən bir neçə dəqiqə də dayandıqdan sonra, artıq burada heç kimə gərəkli olmadığımı anladım. Elə buna görə də maşınıma əyləşərək, oradan uzaqlaşdım.
 

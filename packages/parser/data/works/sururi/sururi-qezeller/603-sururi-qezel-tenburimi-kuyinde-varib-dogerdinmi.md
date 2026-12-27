@@ -22,7 +22,7 @@ Ta parələyin kav rəqibi nəzərində,
 Meydanda dili-şir sifət agərdəyinmi.
 
 Gər uyub vura bana rəqib səg vurub daş,
-Var, yurı dana dinıə, deyü, səgədinmi.
+Var, yurı dana dinlə, deyü, səgədinmi.
 
 Kuyində cərəs vəş dili-nalani Sururi,
 Yarın səgi boynuna asıb çəkərdinmi.

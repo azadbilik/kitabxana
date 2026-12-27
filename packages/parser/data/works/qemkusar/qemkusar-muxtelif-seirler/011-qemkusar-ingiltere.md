@@ -15,7 +15,7 @@ status: DRAFT
 Qoymayaq olsun ki, sahib-ixtiyar İngiltərə,
 Yoxsa bizlərdən çəkər axir damar İngiltərə.
 
-Əsrlərdəndir bu miliət Asiyada kök salıb,
+Əsrlərdəndir bu millət Asiyada kök salıb,
 Hər yeri, hər ölkəni min fend-fel ile alıb.
 Aləmi bəıbad edibdir, bircə Gurcüstan qalıb.
 İstəyir etsin onu da tar-mar İngiltərə.
@@ -23,7 +23,7 @@ Aləmi bəıbad edibdir, bircə Gurcüstan qalıb.
 Çün gelən tək başlayıb hər milləti iğva edir,
 Hər nə hiylə, hor nə fıtnə eyləyir ixfa edir.
 Hər zaman bir milləti bir növi istisna edir,
-lstəyir Qafqaz dağılsın, aşkar, İngiltərə.
+istəyir Qafqaz dağılsın, aşkar, İngiltərə.
 
 Çün bular əmniyyətə, asayişə verməz riza,
 Bəs ki, bu vəzi edir daim siyasət iqtiza,

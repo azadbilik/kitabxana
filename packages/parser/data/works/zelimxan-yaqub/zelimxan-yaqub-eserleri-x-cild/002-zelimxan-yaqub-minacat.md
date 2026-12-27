@@ -48,7 +48,7 @@ iztirab olar.
 Qarşıda bir eşqin
 imtahanı var,
 Etmə bu yollarda
-meydanımı darl
+meydanımı dar!
 Səndən umacağım,
 umduğum budur,
 Qırma ürəyimi,

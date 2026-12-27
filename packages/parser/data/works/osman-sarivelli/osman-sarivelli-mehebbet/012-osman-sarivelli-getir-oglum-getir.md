@@ -209,7 +209,7 @@ VII
 Kəndin kənarında səhər çağları,
 Məni bir anlığa andınmı, barı.
 Girib arasına yaşıl otların?..
-Odur, görürsənmi ağ huludların
+Odur, görürsənmi ağ buludların
 Bəyaz yanağında qara xal süzür,
 Xal deyil, vüqarlı bir qartal süzür.
 Qəlbin qoy həsədlə etməsin qübar,

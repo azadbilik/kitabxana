@@ -154,7 +154,7 @@ Mən qalmışdım od ilə su arasında. Bilmirdim, bu qocanın işini harada, ki
 
 Necə olsa, yazmaq, məsləhət eləmək yüngüllük gətirərdi. Katibəni çağırıb tapşırıq verdim, Şəkibəyli haqqında təcili rəy istədim.
 
-Nazirliyə yazdığımızdan bilmirəm on, ya on beş giin keçmişdi ki, mənə qalın, möhürlü, surğuclu bir paket gətirdilər. Üstünə baxanda gözlərim bərəldi.
+Nazirliyə yazdığımızdan bilmirəm on, ya on beş gün keçmişdi ki, mənə qalın, möhürlü, surğuclu bir paket gətirdilər. Üstünə baxanda gözlərim bərəldi.
 
 Nazirlik o zaman Moskvada deyildi, faşist bombardmanı təhlükəsi olanda Sibir şəhərlərindən birinə köçmüşdü. Yazışmamız, sual-cavabımız da həmin şəhər ilə olurdu.
 

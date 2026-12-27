@@ -39,7 +39,7 @@ Sellər gələ, dəhnə uça, arx dönə,
 Su qayıda, yol kəsilə, tox dönə,
 Mövla dönə, pirlər dönə, qırx dönə,
 Gözdən sala, üz döndərə, vaxt dönə,
-Düşər nəzərlərdən dalhadal olar.
+Düşər nəzərlərdən dalbadal olar.
 Ağlar, sızlar qəlbi, düşkünhal olar.
 
 Aşıq Valeh

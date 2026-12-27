@@ -51,9 +51,9 @@ Bu duyğular içində
 mən də işıq saçıram,
 Peyğəmbərdən danışıb,
 Qurandan söz açıram.
-Ey qələmim, əsmə sənl
+Ey qələmim, əsmə sən!
 Fikirləş dönə-dönə,
-fikirləş, tələsmə sənl
+fikirləş, tələsmə sən!
 Peyğəmbərdən söz açsan,
 buyruğun Haqdan gərək,
 Məhəbbətin Qurandan,

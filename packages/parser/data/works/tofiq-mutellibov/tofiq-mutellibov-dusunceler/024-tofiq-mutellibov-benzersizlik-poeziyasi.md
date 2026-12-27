@@ -29,7 +29,7 @@ qalan mən...
 Bu da belə bir ömürdü,
 yaşadım.
 
-"Gündoğandan günbatana mənzilim" deyən şairin son dövr yaradıcılığı onun poeziya yollarında daha uğurlu addlmlar atdığını, qarşısına çıxan hər kiçik lövhəyə belə
+"Gündoğandan günbatana mənzilim" deyən şairin son dövr yaradıcılığı onun poeziya yollarında daha uğurlu addımlar atdığını, qarşısına çıxan hər kiçik lövhəyə belə
 fəlsəfi məna vermək qüdrətinə malik olduğunu, kövrək, lirik duyğulara daha çox meyil etdiyini göstərir. Adıçəkilən poema və şeirlər silsiləsi bunu aydın sübut edir.
 
 "Qayalara yazılan səs" poemasını oxuduqca aydın hiss olunur ki, Məmməd Arazda şairliklə yanaşı, rəssamlıq istedadı da var. Poemada təsvir olunan hadisələr, lövhələr şair tərəfindən poetik sözün qüvvəsi ilə rəssam dəqiqliyi ilə rəsm edilib. Əsəri oxuduqca özümüzü şairin təsvir etdiyi dağlarda hiss edirik, bulaq başında qara daşın üstündə "iri, köntöy hərflərlə" həkk olunmuş "Səməd Vurğun su uçibdir bu bulaqdan" sözlərini oxuyuruq. Bu bulağın sərin suyundan içirik. Gözlərimizdə böyük şairin qar kimi ağarmış saçları, mehriban çöhrəsi canlanır. "Burda mənim muzeyim var" deyən şair təbiətli çobanla tanış oluruq. Onun şairlə söhbətini dinləyirik.

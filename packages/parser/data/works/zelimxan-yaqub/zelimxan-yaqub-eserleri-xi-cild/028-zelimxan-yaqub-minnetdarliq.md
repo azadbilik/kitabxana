@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(11)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=86
 status: DRAFT
 ---
-Ata Heydərl
+Ata Heydər!
 Ürəyimi sənə verdim,
 mənə odlu ürək verdin,
 Dövlət adlı bir bağçadan

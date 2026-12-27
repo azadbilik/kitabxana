@@ -29,7 +29,7 @@ Olur keçmək Bədəxşan ləlinin alafü əlfindən,
 Çətindir aşiqə ləli-ləbi-göftardən keçsin.
 
 Mənim mehrabü qibləm taği-əbruyi-bütan olmuş,
-Məazəllah ki, zabid qibleyi-əxyardən keçsin.
+Məazəllah ki, zahid qibleyi-əxyardən keçsin.
 
 Olub Qumridən ötrü rişteyi-can gisuyi-canan,
 Məgər candan keçib ol türreyi-tərrardən keçsin?!

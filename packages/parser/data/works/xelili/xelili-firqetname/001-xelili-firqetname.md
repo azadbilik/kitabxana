@@ -2148,7 +2148,7 @@ Ey həbibim, lütf edib, insaf qıl, insafsız,
 Xürrəmü şadan olub, əğyar ilə yar ağlamaq.
 
 Ey Xəlili, dəmbədəm dərdü fərağü yar ilə
-Ağlağıl, öyrətdi çün çərxi-sitəmkar ağıamaq.
+Ağlağıl, öyrətdi çün çərxi-sitəmkar ağlamaq.
 
 ### Sözün son qəzəli
 
@@ -2967,7 +2967,7 @@ Görəyin anı candan ola məğbun.
 Xuda qurtarmasın bir ləhzə qəmdən,
 Ölüb, ayrılmasın dərdi-şənəmdən.
 
-Gülümi bəndən ayrl istər ol xar,
+Gülümi bəndən ayrı istər ol xar,
 Görəyim kim, vuralar canına nar.
 
 Ümidim var çəkələr anı dara,

@@ -33,7 +33,7 @@ Xoşzəban, xoşmizacü göyçək olur.
 Kim ki, bir yerdə etsə nəşvü nüma,
 Tərbiyət eylər ani abü həva.
 Necə kim, xaki-xitteyi-Kaşan
-Yetirir əhlini məxufü cəban.
+Yetirir əhlini məxufü cəhan.
 Necə kim, var şüyui Bəğdadın,
 Əhli tənbəl olur o bərbadın.
 Necə abü havadə var təsir,

@@ -284,7 +284,7 @@ Doğrudan da, o ehtirasın narına yanmışdı, yox, buna məhəbbət atəşi de
 
 Hələ ölənlərin ili olmamışdı... Sarabəyim hələ qaradan çıxmamışdı. Əynindəki qara paltar onu daha gözəl göstərsə də Şirvan xanımlarının sevmədiyi bu rəng, şairin də xəyalında məhz nəhs bir şey idi, Hüseyni qara idi, imam matəmi ilə əlaqədar bir rəng idi, o bu qara rəngi heç sevməzdi... Saranın qara libasda daha da ağ görünən simasını qəmli bir kədər bürümüşdü. O, arabir həzin-həzin ah çəkir, kim bilir bəlkə də fitnəkar qəlbində özünü şairin coşqun ağuşunda görür, bəlkə də, bu qara matəmin onu sevdiyi şairin quca bilmək imkanından məhrum etdiyi üçün ah çəkir, nifrət edirdi.
 
-Saranın qəlbini duysa-duysa bir şair duya bilərdi, iakin o da nədənsə bu gün qara rəngli köynək altında qabarıq sinənin içində gizlənmiş ürəyin çırpıntılarını elə bil ki, duymurdu, ahlar onu yandırırdı:
+Saranın qəlbini duysa-duysa bir şair duya bilərdi, lakin o da nədənsə bu gün qara rəngli köynək altında qabarıq sinənin içində gizlənmiş ürəyin çırpıntılarını elə bil ki, duymurdu, ahlar onu yandırırdı:
 
 Ey məh, sənə bu ahi-dəmadəm nə üçündür?
 Ayineyi-dildə kədərü qəm nə üçündür?

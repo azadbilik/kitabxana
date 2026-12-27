@@ -24,7 +24,7 @@ həmişə canlı olmaq.
 Hər dəfə ucalırdı
 göyün yeddi qatına,
 Xalqın adını çəkib
-“Azərbaycanl” deyəndə,
+“Azərbaycan!” deyəndə,
 Saf poladdan tökülmüş
 heykələ bənzəyirdi
 Azərbaycan eşqinə
@@ -147,7 +147,7 @@ mən azərbaycanlıyaml
 Xalqımızın adında
 “çan” sözü var, “can” sözü,
 Canımızdan ayrılıb
-“Can Azərbaycanl” sözü.
+“Can Azərbaycan!” sözü.
 Neçə min il yol gəlib
 muğamıyla, sazıyla,
 Bülbülləri mat qoyub

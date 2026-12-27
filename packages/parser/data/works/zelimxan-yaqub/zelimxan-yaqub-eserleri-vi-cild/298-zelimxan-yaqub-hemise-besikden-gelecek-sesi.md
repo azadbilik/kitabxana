@@ -25,6 +25,6 @@ Heç vaxt yatmayacaq qəbirdə şeirim.
 Yerdə də, göydə də qol-qanadı var,
 Ətri var, rəngi var, sehri, dadı var.
 Özü bir olanın minbir adı var,
-Var oldu o Mində, o Birdə şeiriml
+Var oldu o Mində, o Birdə şeirim!
 
 *2006, avqust*

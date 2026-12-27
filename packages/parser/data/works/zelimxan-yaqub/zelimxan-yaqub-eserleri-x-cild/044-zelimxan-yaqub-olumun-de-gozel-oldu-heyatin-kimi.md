@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(10)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=226
 status: DRAFT
 ---
-(Ya Peyğəmbərl Oğlun Qasim, yaxud İbrahim
+(Ya Peyğəmbər! Oğlun Qasim, yaxud İbrahim
 vəfat etdiyi zaman sənə sonsuz, arxası kəsik, nəsli
 kəsilmiş deyən) sənin düşməninin (As ibn Vailin) özü
 sonsuzdurl (Sənin nəslin qiyamətə qədər törəyib arta-
@@ -217,7 +217,7 @@ qazılan məzar.
 O zamandan bu zamana
 ziyarət oldu,
 Tarixlərin yaddaşına
-yazılan məzarl
+yazılan məzar!
 Göy qübbəsi, yer türbəsi,
 dağ məqbərəsi,
 Ay da, gün də gecə-gündüz

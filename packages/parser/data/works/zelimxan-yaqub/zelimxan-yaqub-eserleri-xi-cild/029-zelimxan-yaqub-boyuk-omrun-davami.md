@@ -13,7 +13,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(11)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=91
 status: DRAFT
 ---
-Əziz oxucularl Ulu öndərimizə həsr olunmuş
+Əziz oxucular! Ulu öndərimizə həsr olunmuş
 “Böyük ömrün dastanı” poemasının son misraları belə
 tamamlanırdı:
 

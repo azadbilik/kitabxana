@@ -130,7 +130,7 @@ Kainat gözimə görünər röya,
 İndi bambaşqadır gördüyün dünya!
 Durulmuş, şairim, bulanmış sular,
 Döyüşlər, mizraqlar, azğın ordular...
-Sarayiar əbədi torpağa dönmüş,
+Saraylar əbədi torpağa dönmüş,
 Məscid şamları da əriyib sönmüş.
 Nə bir əzan səsi, nə minarə var,
 Nə də fırıldaqç, azğın imamlar.

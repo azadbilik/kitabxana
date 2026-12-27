@@ -23,7 +23,7 @@ Nənnidə bir uşaq.
 Nənnidəki uşaq mən idim.
 Layla səsi gəlirdi.
 
-Ağ əlinin dımaqları
+Ağ əlinin dırnaqları
 qan qırmızı bir qadın
 yelləyirdi nənnimi.
 Nə anama oxşarı vardı,

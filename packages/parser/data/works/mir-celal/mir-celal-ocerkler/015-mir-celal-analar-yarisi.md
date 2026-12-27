@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Özünüzü Gəncənin üç verstliyindəki ağaclıq, bağlıq, bağçalıq təpələrdə, "Qızıl qaya"nın munis döşündə hiss ediniz. İstirahət günüdür. Şəhərdən yuxarıya suların mənbəyinə, üzüm bağlarına doğru yollar uzunu şən bir axın başlamışdır. Bağların içi ləzgi toyuna dönmüşdür. Hər tənək dibindən gülüş şaqqıltısı, hər təpə başından musiqi səsi ucalır. Sanki uzun müharibələrdə basılmaz düşmənə çalınan əbədi qələbənin mərasimidir. Sanki günəş, sular, ağaclar, çiçəklər, təbiətin bütün zənginlikləri bu həyat qaliblərinin toyuna çağırılmışlar. Bağlar şaq-şaq şaqqıldayır.
 
-Pakizə xala əvvəllər bu şənliyə, hərəkətə tam yabançı idi. Əgər anası Bədimisə yuxusuna girərək gələcəkdə onun üçün belə şən və qayğısız bir həyat açılacağını söyləsə idi, diksinər, yuxudan ayılaraq:
+Pakizə xala əvvəllər bu şənliyə, hərəkətə tam yabançı idi. Əgər anası Bədirnisə yuxusuna girərək gələcəkdə onun üçün belə şən və qayğısız bir həyat açılacağını söyləsə idi, diksinər, yuxudan ayılaraq:
 
 – Lənət şeytana! - deyərdi.
 

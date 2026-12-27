@@ -32,7 +32,7 @@ Fürsət ki, düşübdür əlinə boşlama, heyhat!
 Türkdənsə yavuqdur sənə avropalı min qat,
 Gir ingilisin bəstinə, qıl əhdinə peyman.
 
-Yunanhlara indi ki, mal oldn Salanik,
+Yunanhlara indi ki, mal oldu Salanik,
 Bolqarları da Ədiməyə qoy ola malik,
 Qoyma eləsin bir əhdi hərbə tedarik,
 Cınqır çəkənin məskənini etgilə zindan.

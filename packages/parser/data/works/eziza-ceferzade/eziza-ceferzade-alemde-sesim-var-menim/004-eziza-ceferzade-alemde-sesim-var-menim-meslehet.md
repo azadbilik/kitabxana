@@ -63,7 +63,7 @@ Molla, Hacının şübhəli danışmasından razı qalmadı. O yaxşı bilirdi k
 
 – Nə danışırsan, axund ağa, mənim heç xəbərim yoxdu.
 
-– Bəli, bəli, elə indicə eşitmişəm mən də! Yanuva gəlməkdən başqa bir qərəzim də var idi. Elə dünəndən gələcəkdim, bu gün günorta namazından sonra cənabuvu məsciddə saxlamaq qəsdim var idi. Sonra fikirləşdim ki, Allah evi elə söhbətlərin yeri deyiI. Amma bu Rza bəy sözünü eşidən kimi, daxı duruş gətirə bilmədim, durub gəldim qulluğuna...
+– Bəli, bəli, elə indicə eşitmişəm mən də! Yanuva gəlməkdən başqa bir qərəzim də var idi. Elə dünəndən gələcəkdim, bu gün günorta namazından sonra cənabuvu məsciddə saxlamaq qəsdim var idi. Sonra fikirləşdim ki, Allah evi elə söhbətlərin yeri deyil. Amma bu Rza bəy sözünü eşidən kimi, daxı duruş gətirə bilmədim, durub gəldim qulluğuna...
 
 Son cümlələrdə Hacı Əsədin dalağı sancdı, o mollanın nə isə pis bir xəbər soyləyəcəyini hissi-qəbləlvüqu ilə duydu, amma üzə vurmadı.
 
@@ -303,7 +303,7 @@ Bayaqdan bəri susqun oturmuş Tərlan dilləndi:
 
 Dostlar da ona tərəf baxdı, hamısı sanki birdən-birə ən çətin məsələni yaddan çıxartdıqlarını düşünüb susdular. Sükutu Mahmud ağapozdu:
 
-– Bilirsiniz nə var, az-çox ziyalılarımız, təzəpərəstlərimiz həvəslə məktəbə uşaq verəcəklər. Bəziləri qubematorun əmrilə açılan məktəbdən imtina etməyə cəsarət eləməyəcək, sizdən də lazımdı ki, tanış-bilişi dilə tutasız, qapı-qapı düşüb adamları, dükan-dükan gəzib valideynləri başa salasız, deyəsiz ki, məktəbi qurtaran hökumət qulluğuna,hesabdarlığa, kargüzarlığa gedə biləcək, çötkə çəkmək öyrənəcək...
+– Bilirsiniz nə var, az-çox ziyalılarımız, təzəpərəstlərimiz həvəslə məktəbə uşaq verəcəklər. Bəziləri qubernatorun əmrilə açılan məktəbdən imtina etməyə cəsarət eləməyəcək, sizdən də lazımdı ki, tanış-bilişi dilə tutasız, qapı-qapı düşüb adamları, dükan-dükan gəzib valideynləri başa salasız, deyəsiz ki, məktəbi qurtaran hökumət qulluğuna,hesabdarlığa, kargüzarlığa gedə biləcək, çötkə çəkmək öyrənəcək...
 
 Onda tacir tayfası da tərəfmizə keçər... İndi isə gəlin bayramımızı pozmayaq, bu al yanaq, bal dodaq badədən bir piyalə nuş eləyək, nə qədər ki, görən, gələn yoxdu, fürsəti fövt eləməyək... - O, qarşısındakı şüşəni alıb piyalələrə şərab süzdü.
 

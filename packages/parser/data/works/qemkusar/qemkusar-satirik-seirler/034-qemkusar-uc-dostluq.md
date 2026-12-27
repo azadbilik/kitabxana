@@ -63,7 +63,7 @@ Nə qədər verdilər ona təskin,
 Olmadı sakit, etmədi təmkin.
 Çığınb, nerə sübhü şam elədi,
 Yeyib-içdiklərin haram elədi.
-Gördülər qaimayıbdır tab əsla,
+Gördülər qalmayıbdır tab əsla,
 Yığışıb bir gün etdilər şura;
 Edələr nadziratelə təklif,
 Belke, bir növ İlən verib təxfıf,
@@ -74,7 +74,7 @@ Açdılar mətləbin həqiqətini.
 Şarh edib iziganə her üzünü,
 Dediler lap sehihini, düzünü
 Ki, bı'zə tənglik eyləyib təsir,
-Çox danşhqdır, olmuşuq diigir.
+Çox danşhqdır, olmuşuq dilgir.
 Qalanın biz yeyenmirik çörəyin,
 Görmürük qövm-qardaşın köməyin.
 Qalmışıq damda ac-susuz, heyran,
@@ -99,13 +99,13 @@ Qocahqdan olublar bitaqət,
 Qocaya eyləmək gərək hörmət.
 Sən özün razı olmasan bu işə,
 Bir güzarın əgər bu səmtə düşe,
-Bura bir iitifat edib gəlsən,
+Bura bir iltifat edib gəlsən,
 Buları boylə vəzilen görsən,
 Ürəiyn çox çətindi tab eləsin,
 Belə zülmü bica hesab elesin.
 Bir də insaf deyil bu ağsaqqal
 Kişitər burda ta ola pamal.
-Oniara yaxşı bir məqam gərək,
+Onlara yaxşı bir məqam gərək,
 Çınki piranə ehtiram gərək.
 Çox qaranlıqdı. yerləri dardı,
 Yanlarında böyük qəmir vardı,
@@ -169,7 +169,7 @@ Gördülər üç nəfər qarasaqqat,
 Bulan birdən etdi istiqbal.
 Üçü də diksinib çəkildi geri,
 Sonra birden təpildilər içori,
-Diqqətilen doiandılar bir də,
+Diqqətilen dolandılar bir də,
 Qoca yox, gördülər həman yerdə
 Üçü də ortabab, cevan kişidi,
 Ucaboy, şəstli, pəhləvan kişidi.
@@ -199,7 +199,7 @@ Qeyzə gəldi, soruşdu hiddət ilən:
 Görsənən, burda ayn biclik var.
 Buraxıbsan qaçıb günəhkan,
 Qatmısan yerlərinə bunları.
-Sən böyiik rüşvət almısan, şəksiz,
+Sən böyük rüşvət almısan, şəksiz,
 Yoxsa olmazdı bu kələk hərgiz,
 İndi söz yox bunu danarsan sən,
 Sora təkiifıni qanarsan sən.

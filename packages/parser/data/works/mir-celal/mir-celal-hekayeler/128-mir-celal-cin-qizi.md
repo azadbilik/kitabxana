@@ -20,7 +20,7 @@ O bilirdi ki, istidə, piyada bu uzun yolu getmək çətindir, lakin bu çətinl
 
 O, vacib bir məsələ ardınca gedənlər kimi, gedirdi. Lan-ninin – on dörd yaşlı bir yetimin nə məqsədi ola bilərdi? O, şikayətəmi gedirdi? Ümid bağladığı qohumlarının dalınca, yaxud iş axtarmağamı gedirdi?
 
-Qızın fikrində bunların heç biri yox idi, o tamam başqa məqsəd iiçün gedirdi.
+Qızın fikrində bunların heç biri yox idi, o tamam başqa məqsəd üçün gedirdi.
 
 – Gedəcəyəm!
 

@@ -28,7 +28,7 @@ Olann, həzər qıl, etmə üroyin kabab, varlı.
 Hamı sosyaiistler indi olann kömekləridir,
 Niyə, çün əkib-biçenlər olartn biləkləridir,
 Səni varlı eyleyen həm oların emekleridir,
-Puiu sən qucaqlayıbsan, o çəkib əzab, varh,
+Pulu sən qucaqlayıbsan, o çəkib əzab, varh,
 
 Sənə düriü-dürlü nemət olar eyleyıb fərahim,
 Bu sayaq ilə ki, indi dəyişildi vəzi-alom,
@@ -47,7 +47,7 @@ Törədi bu niyyetindən belə inqilab, varlı.
 
 Səni sodri-meclis etsə, başına doluşsa əclaf,
 Özünü öyünmə, bəsdir, dexi vurma çox da boş laf,
-Bu qədər həyasız olma, elə İaməhalə insaf,
+Bu qədər həyasız olma, elə Laməhalə insaf,
 Füqerada qalmayıbdır dəxi səbrü tab, varlı.
 
 - “Molla Nəsrəddin", 25 dekabr 1917, N 26

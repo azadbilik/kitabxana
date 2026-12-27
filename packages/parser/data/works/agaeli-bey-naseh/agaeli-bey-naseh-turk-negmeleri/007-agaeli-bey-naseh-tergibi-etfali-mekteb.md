@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Ey əzizlər, dərsə fikr edin,
 Dərsi bilməyən oğul tifli neylərəm?
-Əbli gül olun ana və ataya,
+Əhli gül olun ana və ataya,
 Rəng-buysuz oğul gülü neylərəm?
 
 Dildə hər zaman dərsi vird edin,

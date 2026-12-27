@@ -60,7 +60,7 @@ Mən deyiləm su, yuyam, üzdən alam pərdəni,
 Hər işi asan olan, sanma axar su məni!
 Kimdə ağıl sübhünü versə kamalı xəbər,
 Su kimi iş görməyi bir kərəlik tərk edər.
-Mən sənə, ey tez axan, həsrətəm örnrüm boyu,
+Mən sənə, ey tez axan, həsrətəm ömrüm boyu,
 Təşnə qoyub canımı, ləbdən ayırma suyu!
 Sübh kimi üstümə çəkmə iti dəşnəni,
 Dönmə səraba, yetir çeşməyə bu təşnəni!

@@ -97,7 +97,7 @@ Yeddi başınız olsa, qırılacaq dişinizl
 Yeddi canınız olsa, dağılacaq leşinizl
 Yeddi yerə söykənib, yeddi dayaq tapsanız,
 Yeddi başa güvənib, yeddi ayaq tapsanız,
-Cəsarətin əliylə kəsiləcək ayaqlarl
+Cəsarətin əliylə kəsiləcək ayaqlar!
 Həqiqətin gücüylə sökülüb töküləcək,
 Kökü çoxdan çürümüş ətrafı boş dayaqlar1l
 Dünyanın ən bahalı sərvətindən, zərindən,
@@ -141,7 +141,7 @@ Haqlı odur, haqq odurl
 Haqqın tərəfində dur!
 
 Ey mənim müdrik xalqım,
-ey qəhrəman millətiml
+ey qəhrəman millətim!
 Ey yeraltı xəzinəm, ey yerüstü sərvətiml
 Daş daşa söykənəndə çevrilib divar olur,
 Dağ dağa söykənəndə zaman-zaman var olurl

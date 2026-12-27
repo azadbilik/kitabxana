@@ -610,7 +610,7 @@ Yamyaşıl görünür lap son baharda.
 Hay verib, hay alır gümrah adamlar;
 
 Qızlar su götürür lilli arxlardan.
-Kür üstə qurulmuş dərnir çarxlardan,
+Kür üstə qurulmuş dəmir çarxlardan,
 Polad motorlardan dağılan səda
 Göy gurultusu tək gəzir havada…
 
@@ -706,7 +706,7 @@ Od tutub yanmamış bu çöl, bu yamac.
 Duyuram toxluğun nə olduğunu…
 Duyuram vətənin cəlalım mən.
 Dünyalar əyilib keçir qəlbimdən…
-— Deyiriər kəndə bir maşın gələcək,
+— Deyirlər kəndə bir maşın gələcək,
 Bilirsən, yalandır, yoxsa da, gerçək?
 — Nə maşın? Traktor? — Yox ey… — deyirlər
 Bir maşın çıxıb ki, o, pambıq dərir!
@@ -1029,7 +1029,7 @@ O duydu ki, düşündü ki, bu yüksəliş illəridir.
 O dedi ki: — Ellər məni gül-çiçəklə saldı yola,
 Mən gələndə vədə verdim, and da içdim komsomola!
 Bu minvalla dost oldular kiçik Sarvan, kiçik şəhər;
-Nəhəng-nəhəng motorların qəibindəki döyüntülər,
+Nəhəng-nəhəng motorların qəlbindəki döyüntülər,
 İnsanların, maşınların iş üstündə çaxnaşması,
 Gecə vaxtı dəli Kürün gah qışqırıb, gah daşması
 Nağıl kimi yuva saldı Sarvanımın ürəyində;
@@ -1059,7 +1059,7 @@ Bizinı eldə qələm ilə külüngün bır mənası var…
 Bu səbəbdən o gənc ilə mən bu qədər sirdaş oldum,
 Sirdaş nədir, qardaş oldum! Odur… Odur…
 Qəhrəmanım toz içində nəfəs alır,
-Ekskavator boz dağlara baray çəkir, nərə salır.
+Ekskavator boz dağlara haray çəkir, nərə salır.
 Bir yay kimi çatılmışdır Sarvanımın qaşqabağı,
 Bir-birinə qovuşdurur ayrı düşmüş iki dağı…
 O torpağın qatlarına işlədikcə dərin-dərin,
@@ -1536,7 +1536,7 @@ O, əvvəlcə ürəyində, vicdanında "Lenin" deyə,
 Papağını başdan alıb daxil olur Mavzoleyə…
 Addım-addim, asta-asta o türbəyə ayaq basır;
 Ziyarətə gələnlərin ağzı qıfıl, dili laldir,
-Bu sükntun mənasına öz qəlbində qulaq asır…
+Bu sükutun mənasına öz qəlbində qulaq asır…
 Ürəklərdən-ürəklərə keçən hansı həsbi-haldır?
 Aynabəndli bir tabutun qabağında o dayanır,
 Milyonların ürəyi tək, o da yanır, o da yanır…

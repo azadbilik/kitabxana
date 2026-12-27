@@ -31,12 +31,12 @@ Gəldi bu da təpilsin, qoysun binayi-qaret,
 Yar olsun ibn-ümmül-xaqanə, barəkallah!
 
 Bunlar ki, getdi, dəydi çun bir-birinə İran,
-Oldu bütün viiayət əhrar əlindo viran,
-Oldur ki, nail oidu, dilxahinə Rəhim xan,
+Oldu bütün vilayət əhrar əlindo viran,
+Oldur ki, nail oldu, dilxahinə Rəhim xan,
 Müjdə yetişdi Züli-Sültanə, barəkallah!
 
 Söz yox, gərəkdi çatsın məqsudinə süpəhdar,
-Oİsun cəri qitalə yeksər güruhi-əşrar,
+Olsun cəri qitalə yeksər güruhi-əşrar,
 Ta belkə, Məmdəlini cəlb eyləsinlər təkrar,
 Gəlsin, özün yetirsin Tehranə, barəkallah!
 

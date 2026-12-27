@@ -70,7 +70,7 @@ elin şirin dilində,
 Füzulinin, Sabirin,
 Üzeyirin dilində
 Oxunacaq bu nəğmə,
-oxunacaq bu dastanl
+oxunacaq bu dastan!
 
 Təkcə əziz anası
 İzzətdən doğulmadı,
@@ -118,7 +118,7 @@ qurtardı xalqı yasdan, —
 Gələcək nəsillərin
 düşməyəcək əlindən,
 Varaq-varaq çevrilib
-oxunacaq bu dastanl
+oxunacaq bu dastan!
 
 İnam ilə başlanıb
 hər sətri, hər kəlməsi,
@@ -172,7 +172,7 @@ duyğulara, hislərə,
 Bax beləcə qarışıb
 nəğmələrə, səslərə
 Oxunacaq bu nəğmə,
-oxunacaq bu dastanl
+oxunacaq bu dastan!
 
 Zaman dedi: “Nə yazmısan,
 layiqdimi öndərə,

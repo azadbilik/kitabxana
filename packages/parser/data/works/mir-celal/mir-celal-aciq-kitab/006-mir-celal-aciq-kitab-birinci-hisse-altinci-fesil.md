@@ -62,7 +62,7 @@ Gəldiyev bunu eşidib telefon kitabçasından Səttarzadənin nömrəsini tapd�
 
 Sizə zəhmət də olsa, mühüm bir yerdən zəng edirlər. Xahiş olunur, deyilənləri diqqətlə dinləyəsiniz, eşitdiklərinizi təkrar etməyəsiniz, düzgün cavab verəsiniz, yanmızda kim var? Siz bu günlərdə bir nəfər müqəssirin zəmanətini boynunuza almışsınızmı? Almışsınız! Çox yaxşı...
 
-Gəldiyevin söbbəti xüsusi bir rəsmiyyətlə başlaması Səttarzadəni vahiməyə saldı. O ha istədi soruşa:
+Gəldiyevin söhbəti xüsusi bir rəsmiyyətlə başlaması Səttarzadəni vahiməyə saldı. O ha istədi soruşa:
 
 "Bağışlayın, danışan kimdir?" - Nə ürəyi gəldi, nə də telefonda macal tapdı. Bir əli ilə stola söykənmiş, gələn səsi dinləyir, itaətkarlıqla cavab verirdi: "Bəli, bəli, baş üstə, yox, tanımamışam, olar..."
 

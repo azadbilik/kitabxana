@@ -165,7 +165,7 @@ Sona şairin qəzəllərinin çoxunu əzbər bilir, Mahmud ağanın məclisləri
 
 Bir az aralıda isə Nisənin hənirtisi gəlirdi. O Şirvanda təzə dəb düşmüş bir havanı zümzümə edirdi:
 
-Sabab olar, qazlar gələr,
+Sabah olar, qazlar gələr,
 
 Dörd bir yanı tozlar gələr,
 

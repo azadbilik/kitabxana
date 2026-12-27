@@ -80,7 +80,7 @@ Böyük tanrı Hörmüz deyil, Alpisdir.
 
 Baş apardı, baş tovladı qapıçı,
 Bir səs gəldi uzaqlardan gur, açıq,
-Qapıçının sözü qaldı yarlmçıq,
+Qapıçının sözü qaldı yarımçıq,
 “Böyük tanrı Alpis deyil, Hörmüzdür”.
 
 – O qapıçı, Qaplan, səni aldadır,

@@ -52,7 +52,7 @@ Torbaya tök, çat ata xəlvət onu,
 Düş çaparaq bərri-biyabanə sən.
 
 Çox da qəzetlor səni təhqir edir,
-Əksini jumalda da təsvir edir,
+Əksini jurnalda da təsvir edir,
 Eybini, nöqsanmı təhrir edir,
 Vermə qulaq hərzəvü hədyanə sən,
 Dümbəyi çal, düşgilə meydanə sən.

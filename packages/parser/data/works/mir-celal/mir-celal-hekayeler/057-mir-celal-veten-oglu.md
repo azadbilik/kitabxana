@@ -166,7 +166,7 @@ Mən qəzetləri oxuyub, radionu dinlədikcə sanki Zahidi görürdüm. Gah hüc
 
 Zahid cavandır, komandirdir. Ştabda oturmaz, atəş xəttində vuruşar!
 
-Odur, səngərə sığınmış, dizini yerə qoyub atan, iifüqdə başı tərpənən düşmənləri bir-bir dənləyən Zahid deyilmi? O, necə də əsəbidir! O boylanır, qartal kimi cummaq istəyir, hirsindən dişi-dodağım kəsir. Amandır, Zahid, səngərə sin, güllə yağır!
+Odur, səngərə sığınmış, dizini yerə qoyub atan, üfüqdə başı tərpənən düşmənləri bir-bir dənləyən Zahid deyilmi? O, necə də əsəbidir! O boylanır, qartal kimi cummaq istəyir, hirsindən dişi-dodağım kəsir. Amandır, Zahid, səngərə sin, güllə yağır!
 
 Bəzən də onu xəstəxanada görürəm. Başına ağ dəsmal bağlanmışdır, rəngi solmuş, üzünü yanaqlarına qədər tük basmışdır. Nə qədər də sınıxmışdır - əl sümükləri şəbəkə kimi görünür. O, gənc, həsrət nəzərlərini çevirib, başı üstündə dayanan şəfqət bacılarına baxır. Qaraxallı, ağxalatlı qız əyilib, onun nə istədiyini soruşur. O cavab vermir, solğun gözləri ilə ağır-ağır sağına-soluna baxıb susur! Şəfqət bacısı onu anlaya bilmir.
 

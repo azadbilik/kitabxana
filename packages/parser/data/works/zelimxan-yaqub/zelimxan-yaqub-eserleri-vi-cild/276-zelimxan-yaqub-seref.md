@@ -26,6 +26,6 @@ Paylamaq, bölmək — şərəf.
 Döyüşdə əsgər olmaq,
 Torpaqda səngər olmaq,
 Millət üçün ağlayıb,
-Xalq üçün ölmək - şərəfl
+Xalq üçün ölmək - şərəf!
 
 *2006, 2 aprel*

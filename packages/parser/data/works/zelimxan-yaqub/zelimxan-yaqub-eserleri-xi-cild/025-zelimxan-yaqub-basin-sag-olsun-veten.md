@@ -18,7 +18,7 @@ elə də keçib-gedər,
 ağrı, həsrət, dərd, kədər.
 Bugünkü kədərimiz
 ucadır Heydər qədər,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 
 Cansağlığı verəmməz
 başsağlığı verənlər,
@@ -35,7 +35,7 @@ daşdandı mütəkkələr.
 
 Kimləri yola saldı
 Mədinələr, Məkkələr,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 
 Şah İsmayıl Xətaim
 igid oğlu, ər oğlu,
@@ -43,7 +43,7 @@ O da Heydər oğludu,
 İlham da Heydər oğlu.
 Yenilməz bir ordudu
 bu torpağın hər oğlu,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 
 Nə çox ürəyini üz,
 nə bağrını qan elə,
@@ -51,7 +51,7 @@ Yasdan çıx, şad xəbərlə
 gecəmizi dan elə.
 Qaytar Qarabağımı,
 dərdinə dərman elə,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 
 Tanrı səni heç zaman
 nəzərindən salmasın,
@@ -59,7 +59,7 @@ nəzərindən salmasın,
 həvəsin azalmasın.
 O kişinin işləri
 yarı yolda qalmasın,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 
 Artdı hörmətim, artdı
 hər millətə, hər dinə,
@@ -67,11 +67,11 @@ Gör kimlər şərik oldu
 kədərinə, dərdinə?
 Gərək bu bir dərs ola
 mərdinə, namərdinə,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!
 Zədəsiz bir ürəyin,
 sağlam bir canın olsun,
 Həmişə qılınc çəkən
 qeyrətin, qanın olsun,
 Qoy mənim qara başım
 sənin qurbanın olsun,
-Başın sağ olsun, Vətənl
+Başın sağ olsun, Vətən!

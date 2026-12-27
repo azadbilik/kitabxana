@@ -12,7 +12,7 @@ order: 22
 sourceNote: 'https://www.kitabxana.net/files/books/file/1280135943.pdf#page=11'
 status: DRAFT
 ---
-Nəsib dayı adəti üzrə bu gün yenə hamıdan əvvəl yuxudan durub kolxoz idarəsinə getdi. O, axşamdan verdiyi tapşırıqları yoxlamalı, maşınları yola saimalı, sonra briqadalara getməliydi.
+Nəsib dayı adəti üzrə bu gün yenə hamıdan əvvəl yuxudan durub kolxoz idarəsinə getdi. O, axşamdan verdiyi tapşırıqları yoxlamalı, maşınları yola salmalı, sonra briqadalara getməliydi.
 
 Son partiya iclasından sonra Kosaoğlu çəkilib kənarda durur, əlini ağdan qaraya vurmurdu. Artıq yer əkdirdiyinə və kolxozçuların pulunu düzgün paylatdırmadığına görə partiya iclasında ona töhmət elan edildikdə Kosaoğlu qulaqlarına inanmamış, "Necə? Mənə, Kosaoğlu Qurbana töhmət verirsiniz? Ə, başınıza at təpib?" - deyə qışqırmış, sonra da, təklifi irəli sürən Nəsib dayının üstünə düşmüşdü. "Ə, heç nə danışdığını bilirsənmi? Ağlını başına yığ, isti yerini soyuq eləmə".
 

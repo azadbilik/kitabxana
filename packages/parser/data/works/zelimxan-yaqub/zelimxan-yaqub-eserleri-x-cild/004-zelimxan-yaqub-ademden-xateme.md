@@ -49,11 +49,11 @@ dində yaratdı.
 Dünyaya nə qədər
 peyğəmbər gəlib,
 İlki Adəm oldu,
-sonu Məhəmmədl
+sonu Məhəmməd!
 Bütün insanlığın
 babası kimi
 Başına tac bildi
-onu Məhəmmədl
+onu Məhəmməd!
 
 Nurdan xəlq olundu
 bu İlahi zat,
@@ -62,7 +62,7 @@ ona bu həyat.
 Cəbrayıl quş kimi
 çalanda qanad,
 Tanıdı nəfəsi,
-ünü Məhəmmədl
+ünü Məhəmməd!
 
 Fikrin tarlasını
 şumladı, əkdi,
@@ -71,7 +71,7 @@ səpin gərəkdi.
 Məscidül-Əqsadan
 Kəbəyə çəkdi,
 Dəyişdi qibləni,
-yönü Məhəmmədl
+yönü Məhəmməd!
 
 Əqidə yolunda
 yollar yorğunu,
@@ -80,7 +80,7 @@ eşqin vurğunu.
 Cavabsız qoymadı
 sual-sorğunu,
 İşıqla doldurdu
-dini Məhəmmədl
+dini Məhəmməd!
 Dedi: “Bilmək dilərsənsə,
 buyur, eşit cavabımı,
 Bu dünya xəlq olan günü

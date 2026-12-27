@@ -102,9 +102,9 @@ Tapdıq çəkilib kənarda dayanandan sonra Güləsər bir az sakitləşdi. Şam
 
 Qız qorxusundanmı, yoxsa imdad axtardığındanmı, nədənsə, heç özu də bilmədən onun qoynuna qısıldı. Şamxal islaq paltarı bədəninə yapışan qızın əzalarının titrədiyini hiss etdi. Yazıq qız çırpınır, həm qorxudan, həm də soyuqdan çənəsi şaqqıldayırdı.
 
-Şamxal ələ keçirdiyi ovu yırtıcı bir ehtirasla parçalamaq fikrində deyildi. O, Güləsəri evinə aparmaq və həmişəlik özünə arvad etmək istəyirdi. İndiyəcən atasının bu işə qol qoymayacağını bildiyindən, sirrini heç kəsə açmamışdı. Ancaq indi işlər tərsinə dönmüşdü. Görünür, insan öz taleyindən qaça biiməzmiş!
+Şamxal ələ keçirdiyi ovu yırtıcı bir ehtirasla parçalamaq fikrində deyildi. O, Güləsəri evinə aparmaq və həmişəlik özünə arvad etmək istəyirdi. İndiyəcən atasının bu işə qol qoymayacağını bildiyindən, sirrini heç kəsə açmamışdı. Ancaq indi işlər tərsinə dönmüşdü. Görünür, insan öz taleyindən qaça bilməzmiş!
 
-On yeddi yaşı yenicə tamam olan Güləsər isə başına gələn əhvalatdan heç nə anlamır, elə buradaca, kolun dibində dəhşətli və eyni zamanda cazibədar bir maraqla gözlədiyi əhvalatın baş verəcəyindən qorxurdu. Hələ indiyə qədər bir oğlan əli toxunmayan bədəni Şamxalın təmasından daha şiddətlə titrəyirdi. Oğlan onu qucaqlayanda sudan kənara atılmış balıq kirni çapalayır, əl-qolu tutulanda isə dartınıb çırpınırdı.
+On yeddi yaşı yenicə tamam olan Güləsər isə başına gələn əhvalatdan heç nə anlamır, elə buradaca, kolun dibində dəhşətli və eyni zamanda cazibədar bir maraqla gözlədiyi əhvalatın baş verəcəyindən qorxurdu. Hələ indiyə qədər bir oğlan əli toxunmayan bədəni Şamxalın təmasından daha şiddətlə titrəyirdi. Oğlan onu qucaqlayanda sudan kənara atılmış balıq kimi çapalayır, əl-qolu tutulanda isə dartınıb çırpınırdı.
 
 Şamxal onun özünü həlak edəcəyini görüb, ehtiras və həyəcandan boğulan bir səslə dilləndi:
 

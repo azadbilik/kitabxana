@@ -66,12 +66,12 @@ Bir zəfər çələngini
 “Nə böyük sərkərdədi
 İstanbulu alan kəs,
 Nə xoşbəxt döyüşçüdü
-orda vuruşan əsgərl” —
+orda vuruşan əsgər!” —
 Bu ilahi kəlmələr
 On əsr əvvəl çıxıb
 sənin nurlu dilindən.
 On əsr sonra gəlib,
-burda çalıbdı zəfərl
+burda çalıbdı zəfər!
 Sanki, o gün açıldı
 türkün bəsirət gözü,
 Yollardan yığdı Fateh
@@ -108,7 +108,7 @@ dağları çapınl” — dedi.
 birinci ziyarətim,
 Hər gün coşub, qaynayıb
 O şəhid bayraqdara
-rəğbətim, məhəbbətiml”
+rəğbətim, məhəbbətim!”
 Tapdılar o məzarıl
 İyirmi bir yaşlı Fateh
 Əyildi ehtiramla,
@@ -150,7 +150,7 @@ Qapısını dərd, ələm,
 bir də küləklər açan,
 İslam şəhidlərinin
 yollarına nur saçan,
-“Heyrət, ey bütl..” deyəndə
+“Heyrət, ey büt!..” deyəndə
 söz heykəlinə dönən,
 Dilimizin dürrünə,
 parlaq ləlinə dönən,

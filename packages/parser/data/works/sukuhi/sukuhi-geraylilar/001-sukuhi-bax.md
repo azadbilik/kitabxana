@@ -17,7 +17,7 @@ Dünyayə bax, dünyayə bax.
 Saldı məni Məcnun kimi
 Səhrayə bax, səhrayə, bax.
 
-Düş Mebdinin sorağinə,
+Düş Mehdinin sorağinə,
 Gəl yengicə qabağinə,
 Təvilələr bucağinə
 Qovğayə bax, qovğayə bax.

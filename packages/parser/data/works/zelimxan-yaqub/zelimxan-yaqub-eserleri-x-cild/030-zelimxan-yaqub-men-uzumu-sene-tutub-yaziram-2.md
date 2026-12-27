@@ -77,7 +77,7 @@ azanlar.
 Bəxtəvərdi ömrü boyu
 haqq deyib,
 Ömrü boyu Haqq eşqinə
-yazanlarl
+yazanlar!
 İman yerim, güman yerim,
 yurd yerim,
 Təbib yerim, dərman yerim,

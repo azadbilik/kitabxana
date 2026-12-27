@@ -144,4 +144,4 @@ nurlu həyat taparıq.
 Daha da işıqlanar
 nazil olan kəlamlar,
 Peyğəmbərə yetişər
-verdiyimiz salamlarl
+verdiyimiz salamlar!

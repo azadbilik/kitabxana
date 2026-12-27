@@ -16,7 +16,7 @@ Gücsüz edir ümumən hər güclüdən güayə,
 Heç vaxt olmamışdı bu narazılıq bu payə.
 
 Məlum, güclü kəster xalqın qanın İçirlər,
-Hər ı'şdə, fiirsət oldu, insafdan keçirter.
+Hər ı'şdə, fürsət oldu, insafdan keçirter.
 Bu binəva rəiyyət, hər cür kəsib-biçirlor,
 Məcbur olurlar axır hər yerdə xan seçirtər,
 Onlar özün hər işdə çünki soxur arayə.

@@ -40,6 +40,6 @@ Yaxır ruhumuzu dəhşət, işgəncə!
 Bir yanda hakim də böyük bir bolluq,
 Bizim nəsibimiz aclıq, yoxsulluq!
 Onlarda süzgündür sürməli gözlər,
-Bizirn ağzımızda qurumuş sözlər!
+Bizim ağzımızda qurumuş sözlər!
 Hər yerdə küdurət, fəryad hər yerdə,
 Qapansın istəməm, bu müdhiş pərdə...

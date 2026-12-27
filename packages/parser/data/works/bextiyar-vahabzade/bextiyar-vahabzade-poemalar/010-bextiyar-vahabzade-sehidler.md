@@ -1140,7 +1140,7 @@ Bizə nifrət odu var.
 Onlar vicdanı atıb, insafı da danıblar.
 Təkcə silahla deyil, onlar bizə qəzəblə,
 Kinlə silahlanıblar.
-Bu şəbərdə hər şeyə onlar sahibdir bu gün
+Bu şəhərdə hər şeyə onlar sahibdir bu gün
 İstədiyi eyvana, pəncərəyə, qapıya atır, ölən qoy ölsün!
 Mətbəxdə çay süzürdü,
 Təranənin nənəsi,

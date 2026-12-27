@@ -14,7 +14,7 @@ status: DRAFT
 ---
 (Bu, nübüvvətin 10-cu ilində baş verdi)
 
-“Ey dağl Mənim başıma gələn şey sənin başına gəlsəydi,
+“Ey dağ! Mənim başıma gələn şey sənin başına gəlsəydi,
 dayanmazdın, yıxılardın”. Bu fikir böyük oğlu Qasimin
 vəfatı zamanı Peyğəmbərin dilindən səslənmişdir.
 (Saleh Suruç, “Peyğəmbərin həyatı”,

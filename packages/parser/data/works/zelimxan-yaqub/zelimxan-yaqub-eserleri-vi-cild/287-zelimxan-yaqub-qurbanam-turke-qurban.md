@@ -16,60 +16,60 @@ Tanrının əsəridi,
 Tanrılara tən gəlib.
 Çırpıb qanadlarını,
 Enib göylərdən gəlib,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Allah özü güc verib,
 Qoluna, qanadına.
 Bir mələk pıçıltısı
 Türk söyləyib adına,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Dəliləri dəlimdi,
 Haqqa çatan əlimdi.
 İlkimdi, əvvəlimdi,
 Əvvələ, ilkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Dərd bağlanıb yükünə,
 Budağına, kökünə.
 Türkün bircə tükünə
 Min Oğuz, Bilgə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Haqqın yolu deyiləm,
 Haqla dolu deyiləm.
 Anadolu deyilən
 Görkəmə, görkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 Can içində can nədi,
 Damardakı qan nədi,
 Altay, Türküstan nədi,
 Bu sirri dərkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Gülşənimdi, lalamdı,
 Balası öz balamdı.
 Şəhərimdi, qalamdı,
 Təbrizə, Ərkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Bir nəfəri qalınca,
 Gedər Haqqın dalınca.
 Qurşadığı qılınca,
 Qoyduğu börkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Təmiz, sağlam niyyətə,
 Ulu mədəniyyətə,
 Bir böyük həqiqətə
 Min cürə bəlkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Arxalanıb qeyrətə,
 Gedir əbədiyyətə.
 Yaratdığı cənnətə,
 Saldığı mülkə qurban,
-Qurbanam, Türkə qurbanl
+Qurbanam, Türkə qurban!
 
 Mən Türkün nəfəsiyəm,
 Mən Türkün nəvəsiyəm.
@@ -78,5 +78,5 @@ Manaslar əvəziyəm.
 Bu işıqlı həvəsə,
 Bu tükənməz nəfəsə
 Yer-göy, varlıq, Kainat,
-Gün qurban, kölgə qurbanl
+Gün qurban, kölgə qurban!
 Qurbanam, Türkə qurban!

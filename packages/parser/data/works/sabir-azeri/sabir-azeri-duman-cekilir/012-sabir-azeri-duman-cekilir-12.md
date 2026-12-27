@@ -150,7 +150,7 @@ Cəlil bəy piltəni qaldırdı.
 
 – Eşidirəm, Badam.
 
-– Birdən elə bilərsən səndən inciyirəm, bura gəldiyimə peşmanam. Yox, Eyvazın canı haqqı, orda olsaydım, səndən ayrı qəhrim də od tutub yanardı. Allaha şükr eləyirəm ki, sənin qabağında...
+– Birdən elə bilərsən səndən inciyirəm, bura gəldiyimə peşmanam. Yox, Eyvazın canı haqqı, orda olsaydım, səndən ayrı qəbrim də od tutub yanardı. Allaha şükr eləyirəm ki, sənin qabağında...
 
 Cəlil bəy onun ağzını tutdu. Badam xanım qırıq val kimi uğuldadı. Cəlil bəy əlini çəkdi.
 

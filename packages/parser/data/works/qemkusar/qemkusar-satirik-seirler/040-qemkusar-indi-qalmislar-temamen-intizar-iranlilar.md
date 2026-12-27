@@ -46,7 +46,7 @@ Bitərəfdir çünki her zülm olsa dinməz-söyləməz,
 Düşməni hər ləhzədə yoxsa qovar iranlılar.
 
 Həzrəti valaları almış tamam on üç oyal,
-Etinası yoxdu, qoy olsun da İran payimai,
+Etinası yoxdu, qoy olsun da İran payimal,
 Çün cavan şahzadədir, lazımdır etsin eyşü hal,
 Çox da ki, nari-sofalətde yanar iranlılar.
 - “Molla Nəsrsddin”, 18 oktyabr 1917, N 20

@@ -193,7 +193,7 @@ tutulub havalar,
 Yıxılıb kümələr,
 dağılıb yuvalar.
 Kəsilmir qırğınlar,
-qurtarmır davalarl
+qurtarmır davalar!
 Bal itirib ballığı,
 Süd itirib halallığı.
 Qar itirib ağlığı,
@@ -237,15 +237,15 @@ Ey Yusifi quyuya
 salanlarl
 Ey öz əliylə öz evini yıxanlar,
 Ey buzova “Allah” deyib,
-Musaya qarşı çıxanlarl
+Musaya qarşı çıxanlar!
 Ey həqiqətin başında
 bostan əkənlər,
 Ey İsanı
-çarmıxa çəkənlərl
+çarmıxa çəkənlər!
 Ey pisliyi pisliyə
 calaq edənlər,
 Ey Məhəmmədi
-daşqalaq edənlərl
+daşqalaq edənlər!
 Etdiyiniz əməllər,
 tutduğunuz günahlar
 Hamısı bircə-bircə
@@ -253,15 +253,15 @@ Hamısı bircə-bircə
 Allah baxmır, baxmadı,
 baxmayacaq sözünüzəl
 Yalvarınl
-And içinl
+And için!
 Yaş tökünl
 Əyilinl
 Diz çökünl
 Tövbə edinl
 Tövbə qapısı
-açıqdır Allahınl
+açıqdır Allahın!
 Nuruna salam verin
-sabahınl
+sabahın!
 Əl üzməyin həyatdan,
 “Bəndələr” bağlasa da,
 Heç vaxt bağlanan deyil

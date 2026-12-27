@@ -37,6 +37,6 @@ Təhsil görən xanım – qızların hansı bir neçə qız uşağı başına c
 
 Bunların hansı tibb, mamalıq, ya qeyri bir mənfəətli elm və sənət əxz edib, sahibi-elm və sərriştə olub, camaata qulluq eləyir?
 
-Xülasə, indiki yol və hal ilə salamatla çıxmayız. Zaman və halımız işlərimizin qonşularımızınkı kimi olmasını izab və iqtiza edir...
+Xülasə, indiki yol və hal ilə salamatla çıxmayız. Zaman və halımız işlərimizin qonşularımızınkı kimi olmasını izah və iqtiza edir...
 
 *“Şərqi-Rus”, 4 iyun 1904, № 65, səh.2*

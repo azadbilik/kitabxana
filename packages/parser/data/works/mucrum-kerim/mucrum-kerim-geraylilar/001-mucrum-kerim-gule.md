@@ -30,7 +30,7 @@ Sürüləsən eldən-elə.
 
 Yaşır, gül camalın yaşır,
 Rəqibin gözü qamaşır,
-Zəmişan şəddə yaraşır,
+Zərnişan şəddə yaraşır,
 Sənin təki incə belə.
 
 Bir deyən yoxdu canana,

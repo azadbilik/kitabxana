@@ -23,8 +23,8 @@ Dərd içinde qoy qala Fatma, Tükəzban, gülməsin.
 Elm; sənətle gülərsə qonşular, baxma ona,
 Cəhd ele, qardaş, maarifle müsəlman gülməsin.
 
-Paymai olsa hüququ binəva dehqanlarm,
-Olsun, olsun, qoy çox olsun, ruyi-dehqan güiməsin.
+Paymal olsa hüququ binəva dehqanlarm,
+Olsun, olsun, qoy çox olsun, ruyi-dehqan gülməsin.
 
 Ey bizə fani cahanıo dövlətindən dəm vuran,
 İstəyirson bizlərə cənnətdə qılman gülməsin?

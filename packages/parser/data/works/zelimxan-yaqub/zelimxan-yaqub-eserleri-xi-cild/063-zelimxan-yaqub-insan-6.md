@@ -100,7 +100,7 @@ Hər səfərin bar-bəhrəsi
 Əl-əl gəzən, el-el gəzən
 Bir mənalı kitabıydıl
 Kitabları — bizim “Qoşa qanad”ımızl
-Kitabları — varlığımız, həyatımızl
+Kitabları — varlığımız, həyatımız!
 Xalqı üçün, eli üçün
 Canı qurban edənlərin,
 Düşüncələr dəryasında
@@ -109,11 +109,11 @@ Dərdi qat-qat, qəlbi şan-şan,
 Bağrı zədən-zədən olurl
 Sonra durub deyirik ki,
 Vaxtsız ölüm nədən olur?
-Xudu aliml
+Xudu alim!
 Xudu xəttatl
-Xudu rəssaml
+Xudu rəssam!
 Elmin yanan gur çırağı,
-Birdən-birə sönən bir şaml
+Birdən-birə sönən bir şam!
 Alim kimi bir ömürdə,
 Neçə ömür yaşayırdı.
 
@@ -133,7 +133,7 @@ Biz nə qədər dəmir desək, polad desək,
 Bər-bəzəkli min ad desək,
 Ürək nədir?
 Bir parça ətl
-Yarı sevgi, yarı nifrətl
+Yarı sevgi, yarı nifrət!
 Daş vurdunsa, sınasıdır,
 Od vurdunsa, yanasıdırl
 Bircə dəfə soyuq baxsan,
@@ -192,11 +192,11 @@ Bu gün belə itiririk.
 
 İtiririk, qazanmırıq,
 Qardaş, hələ itiririkl
-Gözəl aliml
+Gözəl alim!
 Böyük insanl
-Mərd vətəndaşl
+Mərd vətəndaş!
 Sözümüzə baxmır bu gün,
-Gözümüzdən tökülən yaşl
+Gözümüzdən tökülən yaş!
 Bu yaş nədir?
 “Nə tez getdi” yanğısıyla
 Könüllərdən qopan harayl

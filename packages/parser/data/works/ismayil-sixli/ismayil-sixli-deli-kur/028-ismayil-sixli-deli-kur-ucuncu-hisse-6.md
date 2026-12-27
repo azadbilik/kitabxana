@@ -26,7 +26,7 @@ Onlar susurdular. Əşrəf kəndə gələndən sonra evlərində baş verən had
 
 – Ana, bibim nədən öldü?
 
-Zərnigar xanım bu sakit sualdan diksindi. O dəhşətli gün gözünün qabığına gəldi. Cahandar ağanın adam göndərib otııı çağırtdırtj Şahnigann mcyitinin yuyulmasım ona etibar etdiyitıi xatırladı. Arv baldızmın qanh sifətini görondə dəhşətə gəldi, giillə yarusına baxabil mədi. Onu titrətmə götürdü vo hər şeyi başa düşdü. Onu da anladı kj Cahandar ağa bu sirrin açılmasını istəmir. Elə ona goro da köhnə ar-vadım çağırtdınb, ona etibar edib.
+Zərnigar xanım bu sakit sualdan diksindi. O dəhşətli gün gözünün qabığına gəldi. Cahandar ağanın adam göndərib otııı çağırtdırtj Şahnigann mcyitinin yuyulmasım ona etibar etdiyitıi xatırladı. Arv baldızmın qanh sifətini görondə dəhşətə gəldi, güllə yarusına baxabil mədi. Onu titrətmə götürdü vo hər şeyi başa düşdü. Onu da anladı kj Cahandar ağa bu sirrin açılmasını istəmir. Elə ona goro da köhnə ar-vadım çağırtdınb, ona etibar edib.
 
 Zərnigar xanım cəsədi özü yudu, özü kəfənlədi. Yalnız bundan sonra qohum əqrəbanı meyitə yaxın buraxdılar. "Günahdır", – deyə kəfəni açmağa qoymadılar...
 

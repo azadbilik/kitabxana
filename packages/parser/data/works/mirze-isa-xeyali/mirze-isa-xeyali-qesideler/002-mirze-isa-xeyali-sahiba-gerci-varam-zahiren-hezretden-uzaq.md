@@ -53,7 +53,7 @@ Nola bir növ güman xəlq edə dərhəqqimdə,
 Bəndeyi-xaliq olan olmadı töhmətdən uzaq.
 
 Ey fələk, sahibi-müyon məni eylə, gör olur
-Bir dəqlqə ürəyim bəzli-səxavətdən uzaq!
+Bir dəqiqə ürəyim bəzli-səxavətdən uzaq!
 
 Xəlq tək gər mənə həm vüsəl ola, namərdəm
 Gər olam bircə zaman eyşilə işrətdən uzaq.

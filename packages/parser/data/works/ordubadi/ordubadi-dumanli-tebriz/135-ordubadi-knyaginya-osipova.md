@@ -169,7 +169,7 @@ ek ki
 
 Nəhayət, bu qədər təzyiqlər nəticəsində İran hökuməti Rusiya ilə İngiltərənin təklifi üzərinə bitərəfliyi pozub müharibəyə qoşulmağa razı oldusu da, ağır şərait təklif etdiyi üçün Sazonov onun bitərəf qalmasını məsləhət gördü. Əhməd şah dekabr ayının 13-də özünün sə!tənətdən əl çəkmək arzusunu elan etdi. Şahın səltənətdən əl götürmək şəraiti İngiltərə və Rusiya arasında müzakirə edilməyə başladı, onlar Əhməd şahın şəxsi təmini məsələsini öhdələrinə götürdülər.
 
-Lakin ingilislər Əhməd şahın İranı onlara tapşırıb getməsinə razı olsalar da, onun yerinə təklif olunan Məmmədəli şahın İrana gətirilməsinə razı olmurdular. Bununla da Sazonov Tehran səfirinə razılığı 29 dekabr tarixli məktubunda hərbi dairələrlə danışaraq Tehrana hərbi qubemator təyin edilməsini bir daha təklif edirdi.
+Lakin ingilislər Əhməd şahın İranı onlara tapşırıb getməsinə razı olsalar da, onun yerinə təklif olunan Məmmədəli şahın İrana gətirilməsinə razı olmurdular. Bununla da Sazonov Tehran səfirinə razılığı 29 dekabr tarixli məktubunda hərbi dairələrlə danışaraq Tehrana hərbi qubernator təyin edilməsini bir daha təklif edirdi.
 
 Tam bu günlərdə, bizim Təbrizdə aldığımız xəbərlərə görə Fərmanfərma İranın tamamilə Rusiya himayəsinə keçmək planını düzəldir və 1916-cı il yanvarın 6-da Tehran səfirinə təqdim edirdi.
 

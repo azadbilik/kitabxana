@@ -22,7 +22,7 @@ səhər-səhər...
 Təyyarələr uzağa uçur,
 Nəhrlərdən, dəryalardan aşıb
 Yad bir torpağa uçur...
-Səmişinlər deyil
+Sərnişinlər deyil
 bu təyyarələri dolduran,
 Ağır-yüngül mal da deyil.
 Uzaqlara töhfə gedən

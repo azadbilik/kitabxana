@@ -58,7 +58,7 @@ O kimdir ki, məna çıxmır sözündən?
 O kimdir ki, qorxar özü-özündəu
 Buna cavab verən aşıq var olsun.
 **Cavab**
-Mirzoyandır aiov yağ«r gözündən,
+Mirzoyandır alov yağ«r gözündən,
 Mirbəşirdir məna çıxmaz sözündən,
 Qəzənfərdir qorxar özü-özünoən
 Söz soran aşığa allah yar olsun.

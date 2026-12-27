@@ -27,7 +27,7 @@ Həmid özü də afişasına anasından az baxmırdı, ancaq indi ona Nurlunun g
 
 Balağa afişanı verib gedəndən sonra Rübabə oğluna dedi:
 
-– Yazıq Murtuz bu afişanı görsəydi, ürəyi dağa dönərdi. O hədbəxt hadisə olanda nə yaşı vardı ki… Sağ qalsaydı, indi əllinin için-dəydi. Kişiçün əlli yaş nodi?! Bəyəm onun qara torpağın altında yatmalı vaxtı idi?! Sağlığında da ömrü-günü nəm quyularda keçdi. Yazıq kişi balalarını da doyunca görəmmədi. Səksən yaşlı qocalara baxıb öz-özümdə deyirəm, Murtuz da yaşasaydı... Eh, ay oğul, yazıya pozu yoxdu.
+– Yazıq Murtuz bu afişanı görsəydi, ürəyi dağa dönərdi. O bədbəxt hadisə olanda nə yaşı vardı ki… Sağ qalsaydı, indi əllinin için-dəydi. Kişiçün əlli yaş nodi?! Bəyəm onun qara torpağın altında yatmalı vaxtı idi?! Sağlığında da ömrü-günü nəm quyularda keçdi. Yazıq kişi balalarını da doyunca görəmmədi. Səksən yaşlı qocalara baxıb öz-özümdə deyirəm, Murtuz da yaşasaydı... Eh, ay oğul, yazıya pozu yoxdu.
 
 Sirkdə çıxış eləməsinə razılıq alandan sonra Həmid indi də bir şeyin xiffətini eləyirdi, birdən onun tamaşasına adam gəlməz, zal boş olar. Bu, Həmidə ağır zərbə olardı. Həmid kim idi ki? Limanda yük daşıyan qara fəhlə... Tamaşaçılar məşhur artistlərin, adlı-sanlı pəhləvanların çıxışına gedib baxır. Onu hələ heç kəs tanımırdı. Həmid bu təşvişini nə Balağaya dedi, nə də sirrini-sözünü gizlətmədiyi anasına, sinə. Sonra gördü ki, yaxşı eləyib bu barədə onlara bir söz deməyib, təşvişi, həyəcanı nahaq imiş. Ertəsi gün Davud ona dedi ki, bizim məhəllə uşaqlarından sirkə, sənin tamaşana bilet almağa a gediblər. Birinci, ikinci günə bilet olmayıb, onlar növbəyə durub, üçüncü tamaşaya bilet alıblar.
 

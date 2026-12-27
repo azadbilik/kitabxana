@@ -151,7 +151,7 @@ Məhəmməd qalada keşik çəkən döyüşçülərə əl etdi. Döyüşçülər
 
 – Hə, indi qalaya buyura bilərsiniz!
 
-Elçilərin qarşısında füsunkar bir mənzərə açılmışdı. Daraxdiş qayaların üstündə yenə şahinlər uçuşurdu. Nəhəng daşların cəbbələrində hələ də ala-tala qar qalmaqda idi. Bəzz qəribə yerdir, bir yanda çiçəkli yamaclar, bir yanda qarlı dağlar ürək açırdı. Arılar çiçək dalınca uçur, quşlar ötürdü. Daşlardan səs sala-sala tökülən şəlalələr, elə bil, qız saçları idi. Hər addımda bulaqlar pıçıldayırdı. Qalanın ikimərtəbəli yığcam evləri bir-birinə söykənmişdi. Qız-gəlinlər eyvanlara çıxıb qızılquşlu qonaqlara xoş gözlə baxırdılar: «Babəkin gör nə qədər qonağı var?! Bunların hamısı ona arxa olacaq».
+Elçilərin qarşısında füsunkar bir mənzərə açılmışdı. Daraxdiş qayaların üstündə yenə şahinlər uçuşurdu. Nəhəng daşların cəbhələrində hələ də ala-tala qar qalmaqda idi. Bəzz qəribə yerdir, bir yanda çiçəkli yamaclar, bir yanda qarlı dağlar ürək açırdı. Arılar çiçək dalınca uçur, quşlar ötürdü. Daşlardan səs sala-sala tökülən şəlalələr, elə bil, qız saçları idi. Hər addımda bulaqlar pıçıldayırdı. Qalanın ikimərtəbəli yığcam evləri bir-birinə söykənmişdi. Qız-gəlinlər eyvanlara çıxıb qızılquşlu qonaqlara xoş gözlə baxırdılar: «Babəkin gör nə qədər qonağı var?! Bunların hamısı ona arxa olacaq».
 
 Babəkin ikimərtəbəli iqamətgahı da elçiləri valeh etmişdi. İqamətgahın dörd yanı çəmənlik idi. Xürrəmi ustaları bu binanı müqəddəs atəşgah təki möhkəm və səliqəli tikmişdilər. Ən güclü mancanaq da buranı dağıda bilməzdi.
 

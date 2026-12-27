@@ -25,5 +25,5 @@ Keçər nazü nəimi-cavidandan aşiqi-sadiq,
 Və lakin müşkül işdir ləzzeti-didardən keçsin.
 Olar keçmək Bədəxşan ləlinin alafi-əlfindən,
 Çetindir aşiqə İəli-ləbi-dildardan keçsin.
-Olub Qumridən ötrii rişteyi-can geysuyi-canan,
+Olub Qumridən ötrü rişteyi-can geysuyi-canan,
 Məgər candan keçib, ol türreyi-tərrardən keçsin?!

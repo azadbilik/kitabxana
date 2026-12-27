@@ -31,7 +31,7 @@ Doğru demişlər ki, şairanədir,
 Qayıq gəzintisi mahtaba ‡ qarşı,
 Sahildə səslənir gazıntı marşı,
 Gəzdirir bizi də mehriban dəniz
-Açılıb dincəıir sinirlərimiz.
+Açılıb dincəlir sinirlərimiz.
 Suda ilan kimi şütüyür qayıq...
 Xavərim, yatmamış... sevgilim ayıq!..
 Sevgilim, nə gözəl bahar gecəsi!

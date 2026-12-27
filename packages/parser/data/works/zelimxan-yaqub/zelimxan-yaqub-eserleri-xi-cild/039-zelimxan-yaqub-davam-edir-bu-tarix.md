@@ -195,9 +195,9 @@ gülündən, çiçəyindən.
 Hər ömrə, hər ocağa
 duru şəffaflıq gəlir.
 Su duruluq, təmizlik,
-su aydınlıq, su həyatl
+su aydınlıq, su həyat!
 Hər elə qismət olmur
-bu gözəllik, bu həyatl
+bu gözəllik, bu həyat!
 Su şəhər qucağında
 yaşıl meşə deməkdi,
 Yollar kənarındakı

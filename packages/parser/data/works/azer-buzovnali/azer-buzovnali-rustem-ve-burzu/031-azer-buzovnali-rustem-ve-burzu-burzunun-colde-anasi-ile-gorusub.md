@@ -84,7 +84,7 @@ Uzaqlaşmalı bu qərib ölkədən.
 
 Güman etmə var xəsmdən vahiməm,
 Yəqinən bilirsən ki, bən həm kiməm.
-Bilirsən ki, bir zərrə olmaz qərnim,
+Bilirsən ki, bir zərrə olmaz qəmim,
 Əgər olsa dünya hamı düşmənim.
 
 Cəhanı təmamən vurub bir- birinə

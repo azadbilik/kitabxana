@@ -39,5 +39,5 @@ Gənc nəslinik, bəxtəvərik,
 Biz yenilməz igidlərik.
 Hər birimiz bir əsgərik,
 Bilsin bunu bütün cahan.
-Salam, doğma Azərbaycanl
+Salam, doğma Azərbaycan!
 Salam, doğma Azərbaycan!

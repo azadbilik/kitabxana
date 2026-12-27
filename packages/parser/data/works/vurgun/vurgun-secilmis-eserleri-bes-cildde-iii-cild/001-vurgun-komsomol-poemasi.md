@@ -1025,7 +1025,7 @@ Deyə Gəray bəyin səsi yüksəldi.
 Qalxdılar, baş vurub oturan zaman
 "Allahın elçisi" əlində Quran
 Gəldi, o məsləki kömürdən qara,
-Bir göyə boylandı, bir insaniara:
+Bir göyə boylandı, bir insanlara:
 - Hər kimin qüvvəsi varsa qolunda
 Bu gün din yolunda, millət yolunda
 Keçsin öz canından, öz var-yoxundan,
@@ -1282,7 +1282,7 @@ Arayıb, axtarıb taparam onu.
 Ölümdən qorxmağın nə mənası var?
 Ya məni öldürər, ya da yaşadar.
 - Yox, babam çox sevir, bil, xatirimi,
-Bllmərrə andırsan ona sevgimi
+Bilmərrə andırsan ona sevgimi
 O səni əfv edər, bağışlar, bilsən,
 Babamı bir belə qatil bilmə sən...
 Dedikcə Humayın gözləri gülür,
@@ -1446,7 +1446,7 @@ Humaydır, Humay!
 Qəlbinin saflığı - on dörd günlük ay.
 O mənsiz keçinib, mənsiz yaşarmı?
 Heç onun adına bu yaraşarmı?"
-Dedikcə Cəialın gözləri yanır.
+Dedikcə Cəlalın gözləri yanır.
 Fəqət, qarşısında gəlib dayanır
 Qaçaq Gəray bəyin qorxunc xəyalı.
 Yena də Cəlalın dəyişir halı:

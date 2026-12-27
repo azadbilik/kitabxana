@@ -206,7 +206,7 @@ Nurcabbar yumruq düyüb, baş barmağını çiyni üstündən arxaya – Dədə
 
 Bağır istədi desin ki, oxuma, səhər-səhər nə nağılbazlıqdı, nağılı gecələr danışarlar. İstədi desin ki, lazım deyil, işlərim tökülüb qalıb, amma deməyə macal tapmadı, çünki Nurcabbar artıq ayaq üstə idi. Nurcabbar yavaş-yavaş komaya tərəf gedirdi. Nurcabbarın Dədə palıd barədə dedikləri Bağırın ağlına gah batırdı, gah batmırdı. Bağır Dədə palıdın öləcəyinə gah inanırdı, gah inanmırdı. Yox, Dədə palıd indi ölməsin, nə qədər ki, Bağır sağdı Dədə palıd Bağırın gözlərinin qabağında tac başını yerə qoymasın, aləmi özünə güldürməsin. Nə qədər ki, Dədə palıd burdadı, Bağır dünyanın qədimliyinə də, əbədiliyinə də inanır.
 
-Nurcabbar qayıdıb Bağırın böyüründə oturdu. Açılıb örtülməkdən şaxı getmiş şagird dəftərini vərəqləməyə başladı. Onun xəttinin yaxşı, ya pis olmağından Bağırın başı çıxmırdı, ancaq Bağır görürdü ki, hərflər çox xırdadı, – hərəsi bir küncüd boyda – həm də hərflər bir-birinin qarnına girib, sıx yazılıb, vərəqdə bir dımaq boyda da ağ yer yoxdu. Bağır inanmadı ki, Nurcabbar öz yazdığını özü oxuya bilər.
+Nurcabbar qayıdıb Bağırın böyüründə oturdu. Açılıb örtülməkdən şaxı getmiş şagird dəftərini vərəqləməyə başladı. Onun xəttinin yaxşı, ya pis olmağından Bağırın başı çıxmırdı, ancaq Bağır görürdü ki, hərflər çox xırdadı, – hərəsi bir küncüd boyda – həm də hərflər bir-birinin qarnına girib, sıx yazılıb, vərəqdə bir dırnaq boyda da ağ yer yoxdu. Bağır inanmadı ki, Nurcabbar öz yazdığını özü oxuya bilər.
 
 Nurcabbar dörd-beş vərəq ötürüb dayandı.
 

@@ -90,7 +90,7 @@ Hacı kişiyə elə gəldi ki, Şərifin yadına ölənləri düşüb. Əlini on
 
 Heç Hacı kişi əməlli-başlı çörək yemədi. Süfrəni yığışdırdılar. Çörəyi aparıb təhnəyə qoydular. Şərif təhnədə çoxlu təndir çörəyi gördü. Son bir ayda o bu qədər çörək görməmişdi.
 
-Şərif gecə Hacı kişini yuxuya verdikdən sonra ehmallıca ayağa qalxdı. Səs salmamaq üçün ayağını geymədi. Sakitcə pillələri aşağı düşdü. Şərifə elə gəldi ki, onun yalın ayaqları daş pillərin üstündə əsgər çəkmələri kimi tappıltı salır. Bir az ehtiyatlı tərpəndi. Özünü təhnənin üstünə atdı, elə bil düşmən üstünə atılırdı. Qaranlıqda təndir çörəklərinin hamısını çıxardıb qarşısına yığdı, acgözlüklə yeməyə başladı. Elə tez-tez yeyirdi ki, elə bil bu saat kimsə gəlib çörəyin hamısını onun əlindən alacaq. Bu dəqiqə Şərifin aləmində dünyada bu yeddi-səkkiz təndir çörəyindən başqa bir tiikə də çörək yox idi. O, möhkəm inanmışdı ki, bu təndir çörəklərinin hamısı ancaq onunkudur – ona görə də, hamısını yedi, bir tikə də qalmadı...
+Şərif gecə Hacı kişini yuxuya verdikdən sonra ehmallıca ayağa qalxdı. Səs salmamaq üçün ayağını geymədi. Sakitcə pillələri aşağı düşdü. Şərifə elə gəldi ki, onun yalın ayaqları daş pillərin üstündə əsgər çəkmələri kimi tappıltı salır. Bir az ehtiyatlı tərpəndi. Özünü təhnənin üstünə atdı, elə bil düşmən üstünə atılırdı. Qaranlıqda təndir çörəklərinin hamısını çıxardıb qarşısına yığdı, acgözlüklə yeməyə başladı. Elə tez-tez yeyirdi ki, elə bil bu saat kimsə gəlib çörəyin hamısını onun əlindən alacaq. Bu dəqiqə Şərifin aləmində dünyada bu yeddi-səkkiz təndir çörəyindən başqa bir tükə də çörək yox idi. O, möhkəm inanmışdı ki, bu təndir çörəklərinin hamısı ancaq onunkudur – ona görə də, hamısını yedi, bir tikə də qalmadı...
 
 ***
 

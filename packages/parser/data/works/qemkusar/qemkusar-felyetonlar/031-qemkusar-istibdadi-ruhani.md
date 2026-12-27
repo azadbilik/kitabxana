@@ -38,7 +38,7 @@ kosi bəyənirsən ona təqlid eləyəsən, yainki bəqa bərmeiyyit qalasan?
 Vallahi, zorla boynunun kökünə tokfır çomağı ilə vura-vura
 səni şeyx höccətül-füqəhayə təqlid elətdirəcəklər.
 
-Yaxşısı budur ki, indi vaxt varkən başımn çarəsini eyiə. Və necə
+Yaxşısı budur ki, indi vaxt varkən başımn çarəsini eylə. Və necə
 ki, istibdadi-cismanini yıxdın, istibdadi-ruhanini də yıx ki, yaxan
 qurtarsın. Yoxsa, istibdad istibdaddır. O olmasın, bu olsun.
 

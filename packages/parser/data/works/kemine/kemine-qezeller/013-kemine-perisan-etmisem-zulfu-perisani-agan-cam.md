@@ -31,7 +31,7 @@ Bize layiq deyil tərifi-cismani, ağan canı.
 Bu şəhri Şişədə var novcavan, noxiz oğlanlar,
 Görə Məryəm bulan, anmaz İsam, ağan cam.
 
-Olub möhtac dildarə qamusu zarii giryandır,
+Olub möhtac dildarə qamusu zarü giryandır,
 Buyur teşrif düzəlsin ləsmi-mehmani, ağan canı.
 
 Gəhi şadü gəhi qəmgin könül şövqi vüsalində

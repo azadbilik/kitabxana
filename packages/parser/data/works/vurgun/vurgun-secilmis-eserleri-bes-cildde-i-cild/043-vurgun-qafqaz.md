@@ -20,7 +20,7 @@ Adım çəkiləli qan, irin qusdum.
 Gələli dünyaya Məhəmməd, İsa,
 Qırdı qardaşlığın şah damarını
 Onların qoyduğu məscid, kəlisa
-Hələ də sormada xaiqın varını.
+Hələ də sormada xalqın varını.
 
 Əyildim şahlara, xanlara xeyli
 Vuran vurmayana "Sən də vur" dedi.

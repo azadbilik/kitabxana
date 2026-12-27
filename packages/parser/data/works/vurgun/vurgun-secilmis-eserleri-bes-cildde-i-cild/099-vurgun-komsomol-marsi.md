@@ -22,7 +22,7 @@ Qorxub çəkinmədik ölümdən, qandan,
 Dağı dağ üstünə qaldırır insan.
 Hücuma tanklarla keçir komsomol,
 Bir-iki, bir-iki, bir-iki... Sol! Sol!
-Daiğalan, bayrağım, qayna, dalğalan!
+Dalğalan, bayrağım, qayna, dalğalan!
 İgidlər qanıdır rəngindəki qan...
 Sabahın qoynunda borular çalan
 Hücuma tanklarla keçir komsomol,

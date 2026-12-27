@@ -18,7 +18,7 @@ Aşina sanma, bu dünyayı-dəni niganədir.
 Çün cahani fani dedi ol Zulcəlal,
 Bu dəlilə dedilər k, axır ana viranədir.
 
-Gəl bəri Həqi dirəlsən, gir vücudn şəhrinə,
+Gəl bəri Həqi dirəlsən, gir vücudu şəhrinə,
 Söyləyən dilində hər dəm həq dəgildir ya, nədir?
 
 Ğafil olma ey humanyun dünyanın ləzzatına,

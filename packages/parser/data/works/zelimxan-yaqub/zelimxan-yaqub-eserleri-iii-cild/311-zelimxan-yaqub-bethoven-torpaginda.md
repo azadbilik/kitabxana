@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(03)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=418
 status: DRAFT
 ---
-*DOST SAZl DİLLƏNİRDİ*
+*DOST Sazı DİLLƏNİRDİ*
 
 *Payızın son ayının ilk günlərində Almaniyanın Bilefild şəhə -*
 *rində şair dostum, Aşıq Ələsgər yaradıcılığının tədqiqatçısı, folk -*

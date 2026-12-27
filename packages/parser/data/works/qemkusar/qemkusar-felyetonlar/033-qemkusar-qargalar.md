@@ -14,7 +14,7 @@ status: DRAFT
 Zağ çün şərm nedarəd, ki nəhəd pa bər gül,
 Bülbülanra səzəd ər damoni xari girənd.
 
-Yəni zəmani ki, qarğanın həyast olmadl, qondu gülütı üstünə,
+Yəni zəmani ki, qarğanın həyast olmadı, qondu gülütı üstünə,
 biçarə bülbüllərə yaraşar ki, tikanın ətəyindən yapışsmlar.
 
 Evin yıxılsın, Haftz, sən yeddi yüz il bundan qabaq nə bildin ki,
@@ -35,13 +35,13 @@ yarım müttəsil çəpik çalıb, alomi dəng eləyəcəklər və qarğaları
 bir-bir şövqə və həvəsə gətirəcəkler ki, anlamaya-anlamaya banlasınlar!
 
 Ya rob, rəva deyil ola gül xarilotı onis,
-Biganəlor kimi baxa, bülbiil konardan.
+Biganəlor kimi baxa, bülbül konardan.
 
 Millətsən, millət! Xoşum gəlir bu qarğaların içində elə qarğa
 var ki, gecə-gündüz avtomobil ilə eşy-işrət edə-edə və yay fosli
 ömrünü gözəl yaylaqlarda naməhremlərlo keçirdə-keçirde, hor yerdə
 ki, yjğıncaq olub ve Anatolu hərbzədotorinə müavinət mesoləsi ortalığa
-qoyubdur, rəhmətlik Əbdülbəmid kimi gözlərindən əbəratiqotrati-
+qoyubdur, rəhmətlik Əbdülhəmid kimi gözlərindən əbəratiqotrati-
 yaş axjdıb yığmcaqda olan bitli-sirkəli müsəlman qardaşlara
 boyük bir minnət qoyubdur ki, mezlumların uğrunda çalışmaqdan
 neçə defələr qəşş edib özündən gedibdir. Ravi and içir və deyir ki,
@@ -55,7 +55,7 @@ qövlünə bu samirilərin tərəfındən “Səddoqna və amənna” deyilsin.
 
 Evin yıxılsın, Hafız, sən bu qarğaları haradan belə tamyırdm'?
 Vo sən nə bilirdin ki, bu qarğalar o qədər atılıb-düşüb qarhaqur,
-qarhaqur salacaqiar ki, axırda hamısımn səsi biryolluq batacaq və
+qarhaqur salacaqlar ki, axırda hamısımn səsi biryolluq batacaq və
 hamısı yorulub bihiss düşəcəklər və onda olacaq hərki-hərkilik
 aləmi. Danalı çalıb, torbalı oynayacaqdır.
 

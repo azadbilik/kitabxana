@@ -34,7 +34,7 @@ Tayts körpə uşaq ayaqları kimi bir-birinə dolaşan taqətsiz qıçlarını 
 
 – Xeyr. Familiyasını demədi. Yerli ziyalılardandır.
 
-Tayts üz-gözünü turşutdu. Arvadı başa düşdü ki, o, gələn adamı qəbul etmək istəmir. Əslində o da ərinin yanına adam buraxılmasına razı deyildi. Çünki bu saat onda oturub söhbət etməyə taqət qalmamışdı. Ancaq iş-işdən keçmişdi. Tibb bacısı durub hələ də onlardan cavab gözlədiyi vaxt Xaçaturyans taxta pillələrlə bağçaya enirdi. Tayts Xaçaturyansı gördükdə bumunun altında mızıldandı.
+Tayts üz-gözünü turşutdu. Arvadı başa düşdü ki, o, gələn adamı qəbul etmək istəmir. Əslində o da ərinin yanına adam buraxılmasına razı deyildi. Çünki bu saat onda oturub söhbət etməyə taqət qalmamışdı. Ancaq iş-işdən keçmişdi. Tibb bacısı durub hələ də onlardan cavab gözlədiyi vaxt Xaçaturyans taxta pillələrlə bağçaya enirdi. Tayts Xaçaturyansı gördükdə burnunun altında mızıldandı.
 
 – Sırtıq! Təklifsiz içəri soxulan həyasız!..
 

@@ -20,7 +20,7 @@ O zaman 14-15 yaşı vardı. Sağlam və turp kimi qırmızı yanaqlarının gü
 
 – Qızım, namərdə möhtac olmamaq üçün əlacımız işləməkdir. Başını sal aşağı, çalış!
 
-Doğrudan da Ruqiyyənin gözləri əmək səhnəsində açıldı. O, nə uşaqlıq, nə də gənclik gördü. Ailəni məngənə kimi sıxan və əzib əridən "həyat" və "dolanmaq" dərdi onun gözlərindən od tökürdü. Ruqiyyə hələ 12 yaşında ikən ən ağır çöl işlərini balaca və davamsız çiynində daşırnağa məcbur oldu.
+Doğrudan da Ruqiyyənin gözləri əmək səhnəsində açıldı. O, nə uşaqlıq, nə də gənclik gördü. Ailəni məngənə kimi sıxan və əzib əridən "həyat" və "dolanmaq" dərdi onun gözlərindən od tökürdü. Ruqiyyə hələ 12 yaşında ikən ən ağır çöl işlərini balaca və davamsız çiynində daşımağa məcbur oldu.
 
 O, kor deyildi. O, becərdiyi bağlara sahib olan ailənin güzəranını görür və oradakı uşaqların şən yaşayışını seyr edirdi.
 

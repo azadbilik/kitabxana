@@ -31,5 +31,5 @@ Qıldı rüxsarın xəyalı bağrmı qan, əlvida!
 Şövq rüxsarın xəyalı gör nə qıldı bülbülə,
 Qəm budağında oxur zarilə hər an, əlvida!
 
-Ayrılıqdandır bənövşə səmigun olmuş müdam,
+Ayrılıqdandır bənövşə sərnigun olmuş müdam,
 Ey Kərim, qıldı anı xak ilə yeksan, əlvida!

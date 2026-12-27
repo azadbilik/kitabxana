@@ -18,7 +18,7 @@ Həzz etdik anın xeyli dəhənindən, qədəmindən.
 Bir qətrə mürəkkəb durur ol xaki-ruxi-dost,
 Danmış vərəqi-ruyinə qüddrət qələmindən.
 
-Dərdimə nə ləli, nə saçl eylədi çarə,
+Dərdimə nə ləli, nə saçı eylədi çarə,
 Dərman bulımadıq nə əməndən, nə səməndən.
 
 Andığına diləbər kərəmindən söyər imiş,

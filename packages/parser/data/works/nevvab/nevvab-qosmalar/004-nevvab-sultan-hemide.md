@@ -12,7 +12,7 @@ order: 4
 sourceNote: 'https://az.wikisource.org/wiki/Sultan%20H%C9%99mid%C9%99'
 status: DRAFT
 ---
-Nərədə qalıb həzrəti xeyriil bəşər,
+Nərədə qalıb həzrəti xeyrül bəşər,
 Hümmətinə şövq ilə etsin nəzər.
 
 Ləşkəri yunanı necə tarü-mar

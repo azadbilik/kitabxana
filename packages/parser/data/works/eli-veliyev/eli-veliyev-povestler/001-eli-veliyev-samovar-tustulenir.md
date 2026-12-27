@@ -572,7 +572,7 @@ Məşədi Salman dayı piştaxtanın arxasında oturub kəhrəba təsbehini çev
 
 Məni görcək dükandan çıxdı, sanki qeybə çəkildi...
 
-Parça ölçəndə əllərim əsirdi. Şimiyyat və başqa şeyləri çəkəndə bəzən hesabı dolaşdırırdım. Ömrümdə birinci dəfə idi ki, haqq-hesabda yanılırdım. Təzə alıcılar heç nə hiss etməsələr də, köhnə müştərilərin bəziləri mənə şübhəli nəzər yetirir, xeyli vaxt durub baxır, dükandan çıxmırdılar.
+Parça ölçəndə əllərim əsirdi. Şirniyyat və başqa şeyləri çəkəndə bəzən hesabı dolaşdırırdım. Ömrümdə birinci dəfə idi ki, haqq-hesabda yanılırdım. Təzə alıcılar heç nə hiss etməsələr də, köhnə müştərilərin bəziləri mənə şübhəli nəzər yetirir, xeyli vaxt durub baxır, dükandan çıxmırdılar.
 
 Bir neçə gün idi ki, Tavatın surəti gözümdən aralanmır, mənə rahatlıq vermir, səbir-qərarımı əlimdən alırdı. Çox əsəbi idim. Tarıma çəkilmiş sim misalında idim. Toxunan olsa bərkdən səslənər, çox çəkmədən qırılardım. İştahadan kəsilmişdim. Bir öynəm yarım stəkan şirin çay, naharım pendir-çörək, şamım ah-nalə idi. Bəşir əmimlə arvadı sübh namazına başlayanda evdən çıxır, gecənin bir şəri ötmüş qayıdıb yerimə girir, uzun müddət yata bilməyib, o tərəf-bu tərəfə qurcalanırdım.
 

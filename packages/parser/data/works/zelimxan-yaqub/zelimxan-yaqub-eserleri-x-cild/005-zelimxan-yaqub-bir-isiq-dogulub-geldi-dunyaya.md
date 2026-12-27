@@ -209,7 +209,7 @@ Onun hökmündəydi
 Odlu baxışları
 gəlir karına,
 Yağışdan doyurdu
-qumlu səhralarl
+qumlu səhralar!
 
 Canından can verdi
 Həlimə ana,

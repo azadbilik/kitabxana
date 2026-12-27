@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(10)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=176
 status: DRAFT
 ---
-(Ey möminlərl1) Əgər siz ona (Peyğəmbərə) kömək
+(Ey möminlər!1) Əgər siz ona (Peyğəmbərə) kömək
 etməsəniz, Allah ona kömək göstərmiş olar. Necə ki, kafirlər
 onu (Məkkədən) iki nəfərdən biri (ikinin ikincisi) olaraq
 çıxartdıqları, hər ikisi mağarada olduğu və öz dostuna

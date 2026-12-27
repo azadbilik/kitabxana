@@ -70,7 +70,7 @@ Bunu deyib ərinin cavabını gözləmədən o biri otağa keçdi. Oradan onun x
 
 O, ərini düşdüyü vəziyyətdən xilas etmək üçün bundan artıq bir şey düşünüb tapa bilmədi. Pristav arvadının sözü ilə yaxınlaşıb itaətkarcasına süfrənin bir başından yapışdı və onu stolun üstünə döşədilər. Tamara əlini qar kimi ağ süfrənin üstündə gəzdirərək oğrun nəzərlərlə ərini süzdü. Hirsli dəqiqələrində olduğu kimi, ərinin ətli, sallaq yanaqları süzmə torbası kimi yenə də əsirdi. Ərini sakitləşdirmək üçün sözün indi heç bir xeyri olmayacaqdı. Belə hallarda o, adətən başqa bir adamın köməyinə ehtiyac hiss edirdi. Buna görə də, xidmətçi qadınlara tapşırıq vermək üçün o biri otağa keçdikdə yataq otağında uzanıb uzanıb dincələn Taytsın arvadına podpolkovnikin gəldiyini xəbər verdi. Qadın bunu eşidən kimi tez ayağa qalxıb, aynanın qabağına keçdi, səliqəsi pozulmuş tualetini səliqəyə salmaqla məşğul oldu. Bir o qədər keçmədi ki, o, ərlə arvadın stolun üstünü səliqəyə salmaqla məşğul olduqları otağa keçdi. Onun içəri girməsi ilə qonaq otağına kəsif ətir rahiyəsi bürüdü. Pristav özünü zorla şən göstərməyə çalışaraq, yaxınlaşıb qadının arıq əlini öpdü. Tamara Danilovna bununla da hər şeyin bitdiyinə sevindi. Böyük həvəslə işə girdi.
 
-Podpolkovniklə Tayts qayıdıb içəri girdikləri zaman məəttəl qaldılar. Otağı tərk etdikləri beş-on dəqiqənin içərisində stolun üstü hər cür şimiyyat və meyvə ilə bəzədilmişdi. Podpolkovnik qollarını açıb heyrətini bildirdi:
+Podpolkovniklə Tayts qayıdıb içəri girdikləri zaman məəttəl qaldılar. Otağı tərk etdikləri beş-on dəqiqənin içərisində stolun üstü hər cür şirniyyat və meyvə ilə bəzədilmişdi. Podpolkovnik qollarını açıb heyrətini bildirdi:
 
 – Xanım, bizə xəcalət verirsiniz!
 

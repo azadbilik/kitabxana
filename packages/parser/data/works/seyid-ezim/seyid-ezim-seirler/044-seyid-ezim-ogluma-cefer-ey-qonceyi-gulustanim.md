@@ -54,4 +54,4 @@ Elm tehsil qıl məqamə yetiş.
 Ey oğul, bir lisanaol rağib,
 Xassə ol ms elminə talib.
 Onlara ehtiyacımız çoxdur.
-Bilməsək dil, əiacımız yoxdur.
+Bilməsək dil, əlacımız yoxdur.

@@ -17,7 +17,7 @@ Muğanelin ilk yerinci Dəmirqız,
 Hər bir yerin başbiləni yerincdir.
 
 Qarşıladı Ağüzəri sevinclə,
-Ağüzər də qucaqlaşdı yerinclə,
+Ağüzər də qucaqlaşdı yerində,
 Ellər gəldi, gülər üzlə,ölç-biçlə,
 Hər bir yerin başbiləni yerincdir.
 
@@ -65,7 +65,7 @@ Yanlış sevgi baş-gözü də dəyişər.
 
 Ağüzərin yaddan çıxdı sevgisi,
 Artdı onda Dəmirqızın çəkisi,
-Parıldadl göz yaşının güzgüsü,
+Parıldadı göz yaşının güzgüsü,
 Yanlış sevgi baş-gözü də dəyişər.
 
 Dedi: – Qardaş, olan olub keçibdir,

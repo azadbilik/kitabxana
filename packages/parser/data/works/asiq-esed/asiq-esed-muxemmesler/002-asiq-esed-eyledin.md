@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Can alan， getmə dayan，
 Bil, məni candan eylədin.
-Təbiətdə bəzək vurnb，
+Təbiətdə bəzək vurub，
 Şövkəti şandan eylədin.
 Kirpiklərin ox kimidir，
 Qaşı kamandan eylədin.

@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Məni binadan bəslədi,
 Dağlar qoynunda, qoynunda.
-TüIək tərlanlar səslədi
+Tülək tərlanlar səslədi
 Dağlar qoynunda, qoynunda.
 
 Dolanda igid yaşıma,

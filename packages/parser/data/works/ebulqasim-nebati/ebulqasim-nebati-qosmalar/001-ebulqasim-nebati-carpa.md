@@ -32,7 +32,7 @@ Zülfi bəhs edə şahmar ilən,
 Genci-sinəsi pürgüher gərək [...]
 
 Mən qılmayın çox da zahidi,
-Üzrii var onun, aşiq olmayıb,
+Üzrü var onun, aşiq olmayıb,
 O əbəs yere xelq olunmayıb,
 Bağbanə bir kəlləxər gərək.
 

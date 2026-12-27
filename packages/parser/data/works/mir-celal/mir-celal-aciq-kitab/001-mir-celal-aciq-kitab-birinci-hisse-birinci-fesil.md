@@ -169,7 +169,7 @@ Gəlsin, yığsın, hamıdan qabaq mən olmasam, onda desin. Bu işin direktora 
 
 Vahid dinmədi. Sadıq əlini tovladı:
 
-– Yox, bu bir söz olmadı, bir sözə oxşamadı. llin bu vaxtında səni dərsdən ayırıb evə yola salmaq nə işdir?
+– Yox, bu bir söz olmadı, bir sözə oxşamadı. ilin bu vaxtında səni dərsdən ayırıb evə yola salmaq nə işdir?
 
 – Deyir təksən, olmaz!
 

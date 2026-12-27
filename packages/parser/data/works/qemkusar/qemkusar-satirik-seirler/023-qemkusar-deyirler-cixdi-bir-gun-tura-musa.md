@@ -28,7 +28,7 @@ N& istərson elo, hökmündii cari.
 Yuğur, insana oxşar bir şəkil yap,
 Düzəlt her bir yerin İnsan kimi lap.
 Vİcudu, cemdeyi, çiyni, qulağı,
-Qoiu, dirsəktəri, boynu, buxağı,
+Qolu, dirsəktəri, boynu, buxağı,
 Başı, beyni, qıçı, qamı sərasər
 Ki, olsun büsbütün insana bənzər.
 Sən et bu şəkli torpaqdan kəşidə,
@@ -71,7 +71,7 @@ Olub insan, bu, insana qoşulmaz,
 Dürüst anla, beyinsiz adəm olmaz,
 Dəxi keçdi əməl, fövt oldu fıirsət,
 Dilorsen olmasın bir nəfse zəhmət,
-Apar at bir çuxur məvada qaisın,
+Apar at bir çuxur məvada qalsın,
 Yesin, içsin, gözel bir Övret alsın.
 Törer nəsli olarlar bir bölük hiz,
 Salarlar bir şahər məşhur Tebriz.

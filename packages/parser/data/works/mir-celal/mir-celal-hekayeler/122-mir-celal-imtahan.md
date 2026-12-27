@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Ali məktəbə girəndə bizi yazıdan imtahan elədilər. Dedilər, hər kos boyatında gördüyü on dəhşətli hadisəni yazsın. Yazılarımızı ucadan hamıya oxudular və qiymət qoydular. Şamaxıdan gələn bir tələbə yazmışdı ki. gördüklərimin ən dəhşətlisi zəlzələ idi. Üçmərtəbə evlərin necə bir anda uçulub töküldüyünü, damların bir-birindən aralandığını gördüyüm, avağım altından yerin qaçdığını duyduğum dəqiqələr yadıma düşəndə indi də huşum başımdan çıxır.
 
-Ağdaşlı tələbələrin çoxu Kiir daşqınını xatırlayırdılar. Suyun qorxusundan ceyranların belə adama yanaşıb yalvardığını, ilanların ağaclara dırmaşdığını, arvad-uşağın qışqırışdığını təsvir edirdilər. Bir tələbə də hansı şəhərdəsə tamaşa etdiyi bir qadını, eybəcər uşaqlar doğan va sonra bu haçabaşlı, səkkizbarmaqlı, yaxud sümüksüz balalarını bir heyvan soyuqqanlılığı ilə ətrafına düzüb tamaşaçılara göstərən, pul yığan bir ananın faciəsini yazırdı. Müəllim bu yazıların hamısını oxuyur, müəllifin adım çağırır, qiymətini yazırdı. Mənim yazım gələndə oxumadı. Əlinə alıb o van-bu yanma baxdı, adımı oxudu. Ayağa qalxdım.
+Ağdaşlı tələbələrin çoxu Kür daşqınını xatırlayırdılar. Suyun qorxusundan ceyranların belə adama yanaşıb yalvardığını, ilanların ağaclara dırmaşdığını, arvad-uşağın qışqırışdığını təsvir edirdilər. Bir tələbə də hansı şəhərdəsə tamaşa etdiyi bir qadını, eybəcər uşaqlar doğan va sonra bu haçabaşlı, səkkizbarmaqlı, yaxud sümüksüz balalarını bir heyvan soyuqqanlılığı ilə ətrafına düzüb tamaşaçılara göstərən, pul yığan bir ananın faciəsini yazırdı. Müəllim bu yazıların hamısını oxuyur, müəllifin adım çağırır, qiymətini yazırdı. Mənim yazım gələndə oxumadı. Əlinə alıb o van-bu yanma baxdı, adımı oxudu. Ayağa qalxdım.
 
 – Gəl, – dedi, – özün oxuyacaqsan!
 

@@ -16,7 +16,7 @@ Təriği eşq əgərçi səadətin yoludur
 Qüzargahi-xətərdir, odur ki, qorxuludur
 Əbəs yerə səbəbi binəvalığım sorma
 Qəmində şişəyi qəlbim ki, qanilə doludur
-Gözüm bitərsə üzün şövqii ilə gül yeri var
+Gözüm bitərsə üzün şövqü ilə gül yeri var
 Gülü və giyah bitər ol məkandaki, suludur
 Deyil bu dövri-müxalifdə kimsə şirin kam
 Zülal məşribeyi kainat ağuludur

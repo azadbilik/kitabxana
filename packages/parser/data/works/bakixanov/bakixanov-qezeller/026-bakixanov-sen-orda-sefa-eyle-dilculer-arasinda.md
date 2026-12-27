@@ -32,4 +32,4 @@ Bir mədəni-yaqutə hindulər arasında.
 Tərsa gözü kəşf eylər hər ləhzə kəramətlər,
 Mehrabdə zahid tək əbrulər arasında.
 Bunlan görüb, Qüdsi, her kimsə ki, aqildir,
-Etməz özünü riisva bədgulər arasında.
+Etməz özünü rüsva bədgulər arasında.

@@ -20,7 +20,7 @@ Qarşısında boyun büküb, səcdə qılır bütün aləm…)
 Salon heyrət içindədir… Sükut edir başdan-başa.
 Qara zənci kürsüdədir, ona min göz baxır yerdən…
 Bir şeriyyət tablosudur seyr etdiyim bu tamaşa,
-Nə mənalar oxuynram dalğın baxan o gözlərdən!..
+Nə mənalar oxuyuram dalğın baxan o gözlərdən!..
 
 Elə bil ki, bir dəfə də, yarandığı gündən bəri
 Ağız açıb o gülməmiş… nəşələrə biganədir…

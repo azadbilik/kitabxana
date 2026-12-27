@@ -23,7 +23,7 @@ Qoru varlığını tozdan-dumandan,
 Hissini, duyğunu toz basa bilər.
 
 *2002, 3 aprel*
-*ATAMIN MƏZARl BAŞINDA*
+*ATAMIN Məzarı BAŞINDA*
 
 Ruhumda bir günəşin var,
 Nuruna qurban olduğum.

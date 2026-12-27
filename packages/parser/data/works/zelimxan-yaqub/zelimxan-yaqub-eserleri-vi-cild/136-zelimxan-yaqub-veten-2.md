@@ -15,16 +15,16 @@ status: DRAFT
 Vətəndə qürbəti heç düşünmədim,
 Qürbətə düşdüyüm an “Vətən!” dedi.
 Qəlbim arı kimi elə sızladı,
-Bağrımın başında şan “Vətənl” dedi.
+Bağrımın başında şan “Vətən!” dedi.
 
 Allahı, vallahı söz olan dilim,
 Yurdun hər sözünə göz olan dilim.
 Ağzımın içində köz olan dilim,
-Axşam harayladı, dan “Vətənl” dedi.
+Axşam harayladı, dan “Vətən!” dedi.
 
 Nədir bu sözdəki ilahi qüdrət,
 Dizlərə taqətdi, qollara qüvvət?
 Elə ki birləşdi həsrətlə qürbət,
-Ürək parçalandı, can “Vətənl” dedi.
+Ürək parçalandı, can “Vətən!” dedi.
 
 *2004, oktyabr*

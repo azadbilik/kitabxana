@@ -12,12 +12,12 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(10)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=194
 status: DRAFT
 ---
-Ya Peyğəmbərl Kafirlərə qarşı (qılında), münafiqlərə
+Ya Peyğəmbər! Kafirlərə qarşı (qılında), münafiqlərə
 qarşı (sözlə) vuruş. Onlarla sərt rəftar et. Onların
 məskəni Cəhənnəmdir. Ora necə də pis sığınacaqdırl
 (“ət-Təhrim” surəsi, 9-cu ayə)
 
-Qan axır, qanl
+Qan axır, qan!
 Min illərdir qanlar axır
 milyonların yarasındanl
 İlk axan qan
@@ -28,7 +28,7 @@ könülləri deşən qandı.
 O zamandan bu zamana
 Üz-üzədi xeyirlə şər,
 Hey vuruşur, hey əlləşir,
-Xilas yolu tapmır bəşərl
+Xilas yolu tapmır bəşər!
 Min illərdi vuruşuruq
 iblis ilə, şeytan ilə,
 Vuruşuruq şeytanların
@@ -65,11 +65,11 @@ yadına salanlarıl
 Zamanın yaddaşında
 əbədi qalanlarıl
 Din və iman yolunda
-Həzrəti Həmzə şəhidl
-Həzrəti Ömər şəhidl
-Həzrəti Osman şəhidl
+Həzrəti Həmzə şəhid!
+Həzrəti Ömər şəhid!
+Həzrəti Osman şəhid!
 Çəkdikləri dərd-ələm,
-gördükləri qan, şəhidl
+gördükləri qan, şəhid!
 Düşmən işə salanda
 qatil Əbdürrəhmanı"",
 Pozuldu yer üzünün

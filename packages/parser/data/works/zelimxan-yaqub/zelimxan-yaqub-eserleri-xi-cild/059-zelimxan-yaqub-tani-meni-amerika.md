@@ -202,7 +202,7 @@ dağlartək sıralanmış,
 Sellərə dönmüş qanam,
 qanlara dönmüş seləm,
 İki yerə bölünmüş
-bir Vətənəm, bir eləml
+bir Vətənəm, bir eləm!
 Bir körpüyəm, keçidəm
 Şərqlə Qərb arasında,
 Ömrüm, günüm, taleyim
@@ -566,7 +566,7 @@ Kəsmək üçün faciəni,
 qovmaq üçün fəlakəti,
 Bütün dünya səndən umur
 düzgünlüyü, ədalətil
-Cənab katibl BMT-nin baş katibi,
+Cənab katib! BMT-nin baş katibi,
 Ruhu incə, qəlbi kövrək,
 özü həssas
 Bir millətin sözlərinə
@@ -642,7 +642,7 @@ mağaraya,
 Haqqın yolu işıqlı bir
 sabahadı.
 Bircə qarış torpağını
-əldən verməz Azərbaycanl
+əldən verməz Azərbaycan!
 O, şirindi, o, əzizdi, o, bahadıl
 Ürəyimin Şuşa adlı
 bir dağılmış sarayı var,

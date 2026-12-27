@@ -48,7 +48,7 @@ Gurhagur alışan bu demir soba,
 Ey dost, nəfəsinin oduna bənzər.
 
 Müəllim ömrünü, günəş ömrünü
-Ömək bilənlərə əhsən, min əhsən.
+Örnək bilənlərə əhsən, min əhsən.
 Sən öz biliyini, zəka gücünü
 Özgəyə verdikcə qüvvətlənirsən.
 

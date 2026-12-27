@@ -23,7 +23,7 @@ XeJqə müdiri veriyor müzvəre,
 Biz de gərək ondan edək qerqərə.
 Məndən əgər olsa, çəkib kəndirə
 Çırpı yerinə ataram təndirə.
-Şeirlə lran kimi bir məmləkət
+Şeirlə iran kimi bir məmləkət
 Vermədi övladına bir mənfəət.
 Çəkdi göyə özgələri mərifat,
 Qıldılar ehrac kelamü sənət.

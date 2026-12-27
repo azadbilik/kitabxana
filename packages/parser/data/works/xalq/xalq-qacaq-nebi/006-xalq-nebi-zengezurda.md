@@ -80,7 +80,7 @@ Kinkor bəy Nəbini görən kimi qaçmaq istədi, ancaq bacarmadı. Nəbinin yol
 
 Kinkor bəy ağlaya-ağlaya dedi:
 
-– Ay Nəbi, sən allah, məni arvadın ixtiyarıa vermə, özün nə cəza verirsən, ver! Ömrünə duaçı olaram! Gedib evimdə oturaram, heç kəsdə işim olmaz!
+– Ay Nəbi, sən allah, məni arvadın ixtiyarla vermə, özün nə cəza verirsən, ver! Ömrünə duaçı olaram! Gedib evimdə oturaram, heç kəsdə işim olmaz!
 
 Həcər tüfəngi üzünə alıb bərkdən dedi:
 

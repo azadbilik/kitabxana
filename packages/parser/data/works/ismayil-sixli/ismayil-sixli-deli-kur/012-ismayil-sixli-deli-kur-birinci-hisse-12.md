@@ -166,7 +166,7 @@ Onun sözü yenə cavabsız qaldı. Şahnigar xanım tətiyi çəkdi. Vıyılday
 
 – Səsini kəs, sənə söz düşmür.
 
-Çərkəzin gözü çardağın altında dirəyi qucaqlayıb, için-için ağlayan bacısına sataşanda ağlı başından çıxdı. Gözlərinə qaranlıq çökdü. Hirsindən və aciziiyini dərk etdiyindən daxildən qopub gələn hönkürtünü güclə boğub dişini-dişinə sıxdı. Qızarıb qan çanağına dönmüş gözlərinin həlqəsində yığışan yaş damlalarını geri qaytarıb udqundu. Onun hulqumu bir neçə dəfə qalxıb-endi.
+Çərkəzin gözü çardağın altında dirəyi qucaqlayıb, için-için ağlayan bacısına sataşanda ağlı başından çıxdı. Gözlərinə qaranlıq çökdü. Hirsindən və acizliyini dərk etdiyindən daxildən qopub gələn hönkürtünü güclə boğub dişini-dişinə sıxdı. Qızarıb qan çanağına dönmüş gözlərinin həlqəsində yığışan yaş damlalarını geri qaytarıb udqundu. Onun hulqumu bir neçə dəfə qalxıb-endi.
 
 – Niyə durdun? Gedək bacınla görüş.
 

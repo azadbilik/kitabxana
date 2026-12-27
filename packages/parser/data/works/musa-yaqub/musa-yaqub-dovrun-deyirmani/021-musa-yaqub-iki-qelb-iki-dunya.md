@@ -580,7 +580,7 @@ Azad çox mehriban görünür ona,
 Tar səsi ruhuna daha xoş gəlir.
 Azadın tellərə vurduğu mizrab,
 Elə bil Gülşəni ona bağlayır.
-Fəqət bu suala qız taprnır cavab,
+Fəqət bu suala qız tapmır cavab,
 «Neçin könlüm onu mehriban sayır?»
 O, baxır Azada edir tamaşa,
 

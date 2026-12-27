@@ -271,7 +271,7 @@ Gülcamal da, Azay bəy də arif adamdılar: başa düşürdülər ki, burda , �
 
 ...Karvan üçün Qarammədliyə qayıdanda azarlının bir az eyni açılmışdı, yanına getdim.
 
-– Bacı. dedim, kimsən, nəçisən, bilmirəm, soruşmuram da. Sarvan babayam, Allah bilir ki, ürəyimdəki bir şəxsin xatirinə sənin bütün istədiklərinə əməl elərəm. De göriim, səfərin haradı? Yüz min zərəlim olsa da, qorxma, yolumdan qalaram, aparram səni haqq yerinə çatdırram.
+– Bacı. dedim, kimsən, nəçisən, bilmirəm, soruşmuram da. Sarvan babayam, Allah bilir ki, ürəyimdəki bir şəxsin xatirinə sənin bütün istədiklərinə əməl elərəm. De görüm, səfərin haradı? Yüz min zərəlim olsa da, qorxma, yolumdan qalaram, aparram səni haqq yerinə çatdırram.
 
 Gözləri doldu:
 

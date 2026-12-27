@@ -31,9 +31,9 @@ Məğrun olusan, sərvəti-səmanə, dolaşma.
 Millət özü halvasını çaldı ağaların,
 Sən ban çək əl, şah ilə sultane dolaşma.
 Millət özünün, qanmasa, teklifıni verso
-Makulu Qarov xanə, Nəmov xanə, doiaşma.
+Makulu Qarov xanə, Nəmov xanə, dolaşma.
 On dörd parə kənd əhli bu meşrute zəmanı,
-Gər ac-susuz diişsə biyabanə, dolaşma.
+Gər ac-susuz düşsə biyabanə, dolaşma.
 Şeyxin təri, ya çirki şəfa oldusa xalqa,
 Gülmə belə ecazə, bu dermanə dolaşma.
 Bir dəfə Cüvəllağı uzun etsa müşorrəf,

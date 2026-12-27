@@ -19,7 +19,7 @@ Ala gözlər girib qəsdə,
 İstər canım ala, Maral!
 
 Sevdim zalım, baqrı daşı,
-Almaz klrpik, qələm qaşı,
+Almaz kirpik, qələm qaşı,
 Tərlan görüb yaşılbaşı,
 Sağın, qaynaq çala, Maral!
 

@@ -78,7 +78,7 @@ Qulaq ağrısı, həkim Qaragözov və sair bu kimi məsələləri oradaca qoyub
 
 – Əmi, – dedi, – evdə qonaq var, sizi çağırırlar.
 
-Uşağı kinodan yarımçıq qaytarmaq özü insafsız bir işdir. Yaxşıdır ki, inad etmədi, qonaq adını eşidib maraqlandı: "Ata, sabah gələrik, bu giin qonağımız var, gedək!" – dedi.
+Uşağı kinodan yarımçıq qaytarmaq özü insafsız bir işdir. Yaxşıdır ki, inad etmədi, qonaq adını eşidib maraqlandı: "Ata, sabah gələrik, bu gün qonağımız var, gedək!" – dedi.
 
 Qapıdan içəri girəndə Qaragözovu stol başında əyləşən gördüm. Sağ tərəfdə alçaqboy bir qız, sol tərəfdə də qarayağız bir oğlan oturmuşdu. Qonaqlara "xoşgəldin" elədim. Qaragözov ayağa qalxdı:
 

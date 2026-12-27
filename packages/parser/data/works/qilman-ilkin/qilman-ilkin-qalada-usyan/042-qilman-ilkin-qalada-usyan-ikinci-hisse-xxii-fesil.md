@@ -42,7 +42,7 @@ Onunla yanaşı addımlayan soldat üzünü Viktora tərəf çevirdi:
 
 Birdən oğlanın sifəti Viktora tanış gəldi və çörəyi məhz ona vermək istəməsindən şübhələndi. Tez əlini uzadıb aldı. Yanındakı soldatlar gülümsədilər. Viktor zarafata saldı:
 
-– Bəlkə, doğrudan da, ləzzətli çörəkdir! Dadına baxarıq. O, çörəyi bumuna tutub iylədi və cibinə qoydu. naxırçı oğlanın hərəkətinin mənasını düşünürdü. “Yəqin ki, çörəyin içində bir şey var. Yoxsa oğlan təkidlə ona uzatmazdı”.
+– Bəlkə, doğrudan da, ləzzətli çörəkdir! Dadına baxarıq. O, çörəyi burnuna tutub iylədi və cibinə qoydu. naxırçı oğlanın hərəkətinin mənasını düşünürdü. “Yəqin ki, çörəyin içində bir şey var. Yoxsa oğlan təkidlə ona uzatmazdı”.
 
 Oğlanın üzünü, onu harada gördüyünü xatırlamağa çalışdı. Yadına düşdü ki, yerlilərin evlərində gizli yığıncaq keçirdikləri zaman bu oğlanı iki dəfə qapıda keşik çəkən görmüşdür.
 

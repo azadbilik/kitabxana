@@ -40,8 +40,8 @@ Təlvis edib onlar bütün əqtari-cahani,
 Hər şəhridə bu tayifonin pirü cəvani
 Sail-bekəfi-pariçeyi-nan gərok olsun.
 
-Çün pirdə, ocaqda göriinür koşfü keramat,
-Etsin oiarı şiə gərək ildə ziyarət,
+Çün pirdə, ocaqda görünür koşfü keramat,
+Etsin oları şiə gərək ildə ziyarət,
 MÖqüf ola, heyhat, çətindir belə adət,
 Millət belə qəftətlərə qurban gerek olsun.
 
@@ -50,18 +50,18 @@ Qurtarmaz içindən oların cəngü cidalı,
 Hansı birinin bir kəro artıq düşə yalı,
 Dəva sahb öz qanino qöltan gərak olsun,
 
-Çoxiar öziine sonet edib qandırabatı,
+Çoxlar öziine sonet edib qandırabatı,
 Təqdis eləyir İşbu müləvvəs hərəkatı,
 Olmaz olann hər iki dünyada nəcatı,
 Həp bari-kəşu quli-biyaban gərek olsun.
 
 Sordari-Maku oğluna lazımdı toy etsin,
 Yüz min tüməni bir toyunun xərcins getsin,
-Bu işrətinin söhbəti dünyaiara yetsin,
+Bu işrətinin söhbəti dünyalara yetsin,
 Dağ-daş başa baş cümlə çıraqban gərek olsun.
 
 Konyak içilə su yerinə bəzmi-sefadə,
-Sərməst ola, şəniik eliyə atlı, piyadə,
+Sərməst ola, şənlik eliyə atlı, piyadə,
 Məziumlarm gözlərinin əşki arade
 Axsın yero, bir dalğalı ümman gərək olsun.
 
@@ -78,6 +78,6 @@ Kim zonn edəcəkdir bu müselman gerək olsun.
 Lazımdır ki, bildirsin özün aləmə şiə,
 Olsun mütəhəmmil hamı dərdü qəmö şiə,
 Hor il başabaş batsın, əvət, matomo şiə,
-Oİduqca həyatı, gözü giryan gorək olsun.
+Olduqca həyatı, gözü giryan gorək olsun.
 
 - "Molla Nəsrəddin", 27 iyun 1911. N 27

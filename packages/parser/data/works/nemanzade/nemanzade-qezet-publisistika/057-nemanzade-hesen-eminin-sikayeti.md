@@ -61,4 +61,4 @@ Bu il iyun ayının son günləri idi. Azərbaycanda Xalq Şura hökuməti qurul
 
 Ümidvar
 
-‘’Zəhmətkeşlərin gözü” jumaiı, 3 iyui 1920, № 1
+‘’Zəhmətkeşlərin gözü” jumaiı, 3 iyul 1920, № 1

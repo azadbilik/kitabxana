@@ -79,7 +79,7 @@ Məhəmmədə göndərən,
 Quranla fikirləri
 gülüstana döndərən,
 Qadiri-qüdrət olan
-Yaradandı, Yaradanl
+Yaradandı, Yaradan!
 Böyük möcüzələri
 o endirər yerlərə,
 Ən böyük dərdləri də

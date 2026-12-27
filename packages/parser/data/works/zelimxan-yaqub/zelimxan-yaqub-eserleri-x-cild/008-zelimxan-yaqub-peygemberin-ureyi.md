@@ -84,7 +84,7 @@ düşməz dodaqdan.
 Peyğəmbər ürəyi —
 nur içində nur,
 Məhəbbət, mərhəmət,
-əzəmət, qürurl
+əzəmət, qürur!
 Peyğəmbər ürəyi —
 qədimdən qədim.
 Mən onun sehrinə

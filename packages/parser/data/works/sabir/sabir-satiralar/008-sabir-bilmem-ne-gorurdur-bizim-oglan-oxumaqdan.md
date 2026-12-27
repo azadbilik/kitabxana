@@ -55,7 +55,7 @@ Rəngi saralıb, qalmıyıb əsla  yarı cani,
 Bir  gülməz oğul, vay!
 Ax, naxələf oğlum, nə çətin məşqə düşübsən,
 Ey kaş, usanaydın!
-Quidurluğa yox, elmə tərəf eşqə düşübsən,
+Quldurluğa yox, elmə tərəf eşqə düşübsən,
 Bu  qübhü qanaydın!
 Ey nuri- düçeşmim, oxumaqdan həzər eylə,
 Saləh vələd  ol, gəl!

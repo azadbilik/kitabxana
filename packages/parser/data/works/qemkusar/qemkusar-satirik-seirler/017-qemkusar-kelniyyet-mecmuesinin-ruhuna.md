@@ -30,7 +30,7 @@ Bidetdi, bu bidetdən elə tövbə, nedamət.
 İnsafdır etmək bu qədər məsxərə xalqı,
 Diksindirib adatına birdən-birə xalqı,
 Bədnam eləmək, həcv eləmək boş yerə xalqı?
-Dözməz beie tövhinlərə ərbabi-həmiyyət.
+Dözməz belə tövhinlərə ərbabi-həmiyyət.
 
 Yetdin yetənə, yetməyənə bir təpik atdın,
 Vicdanını, imanını bircə pula satdın,
@@ -57,7 +57,7 @@ Millet ki, çəkir nəşənı nəleynü ridadən.
 Asudə tamamilə bu gün cunu cəradən,
 Göstərməyəcək qeyrətini, bir də ne qeyrət!
 
-Qoymaz, nə qədər vardı gücü, jumal açılsın,
+Qoymaz, nə qədər vardı gücü, jurnal açılsın,
 Çıxsın qəzetə, şöləsi ətrafə saçıtsm,
 Lazımdı maarif görünən yerdə qaçılsın,
 Ta dərs oxunub basmasın islami qəramet.

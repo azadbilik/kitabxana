@@ -86,7 +86,7 @@ Briqadirlər hər gün İmranın üstünə düşür, "mənim yerim qaldı" - dey
 
 – Siz Allah, bəsdi, o neyləsin? Rayona yeni gəlib, kimdi onun sözünə baxan?
 
-– Bəs Kosaoğln niyə qıraqda durur?
+– Bəs Kosaoğlu niyə qıraqda durur?
 
 – Nə bilim, deyirlər ki, açıq eləyib.
 

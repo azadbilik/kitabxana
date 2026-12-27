@@ -12,19 +12,19 @@ sourceNote: 'https://az.wikisource.org/wiki/M%C9%99hk%C9%99meyi-%C3%BCrfiyy%C9%9
 status: DRAFT
 ---
 Dünən bizi qara və günahkar stulunun üstündə əyləşdirib mühakimə
-edirdilər ki, sız niyə bu namuslu, ədəbli, ismətii, əxlaqlı millətinizin
+edirdilər ki, sız niyə bu namuslu, ədəbli, ismətli, əxlaqlı millətinizin
 exlaqını pozğunlaşdınrsıntz? Və yene siz hər bir pis və insana
 yaraşmayan hərəkətləri Öz müqəddəs din qardaşlannıza isnad verirsiniz?..
 Həqiqetde biz günahkar və üzüqara olduğumuza görə deməyə
 sözümüz və verməyə cavabtmız yox idi. Çünki təmiz, pakizə, gül
 kimi bir milletə götürüb bir para yaraşmayan və nalayiq iftiralar və
 böhtanlar yazanın cəzası nəinki qara stulda əyləşib müqəssir olmaq,
-bəikə, dörd saldatın qabağında (kateıjni rabot) getməkdir,
+bəlkə, dörd saldatın qabağında (kateıjni rabot) getməkdir,
 Bizi gürıahkar edənlərin birinci tutacağı bu idi ki, biz guya oğrunun
 yadına daş salınq, yəni Tiflisə gələn gəncəli, qarabağlı, İrəvanh,
 bakılı, şəkiü, şirvanh mömin qardaşlara ki ömrlərində bilməyiblor
 və bilmezler ki, uşaqbazlıq nədir. Biz öyrədirik ki, gəlib gecələr
-kəssiniər Voronsov nişangahının qabağını, keçən uşağa çiyin vursunlar
+kəssinlər Voronsov nişangahının qabağını, keçən uşağa çiyin vursunlar
 və ötən uşağa qaş-göz eləsinlər və guya biz Təbrizdən, Urmidən,
 Marağadan, Səlmasdan gəlib otuz-qırx illər ilə Qafqazda qalan İranh
 qardaşlara düsturül-əməl veririk ki, məhorrəmdə gözəl oğlanlann
@@ -34,7 +34,7 @@ onlara sataşanda ağzmın suyu şor-şor axsın və çaşıb məəttəl qalsın
 ki, gorəsən, məhərrəmdir, ya bayram?!
 
 Biz doğrudan da günahkanq. Çünki biz “Molla Nəsrəddin” jurnalım
-çıxartmasaq və xaiqa sataşmasaq və abırlı müsəlmanlan biabır
+çıxartmasaq və xalqa sataşmasaq və abırlı müsəlmanlan biabır
 eləməsək, hamısı əxlaq sahibi olub ləlinin və Seyid Əzim Şirvaninin
 külliyyatlannı (hansılan ki, başdan-başa ədəbli sözlərdirlər) ezbərləyib
 hər məclisdə, meyxanada, özləri oxuduqlanndan əlavə, evlərindəki

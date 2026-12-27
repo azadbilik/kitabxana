@@ -66,7 +66,7 @@ Uzaqdan türk kəndi göründü, kəndi görən kimi atasını xatırladı: “.
 
 nifrətdi. Baxma ki, bizim türk dostumuz çoxdu,
 
-bilməlisən ki, bu dostluq bizə lazım olanacandı, onları sevib buralara bağlamaq düzgün deyil. Bilirəm kirvənin oğlu Uğurludan xoşun gəlir, gəlsin, amma bu sevgi onu süründürmək, çürütmək, dəli eləmək üçün iazım
+bilməlisən ki, bu dostluq bizə lazım olanacandı, onları sevib buralara bağlamaq düzgün deyil. Bilirəm kirvənin oğlu Uğurludan xoşun gəlir, gəlsin, amma bu sevgi onu süründürmək, çürütmək, dəli eləmək üçün lazım
 
 olmalıdı. Türkü ev eləmək üçün yox, məhv eləmək üçün sevmək lazımdı. Başını qaldır...!”
 

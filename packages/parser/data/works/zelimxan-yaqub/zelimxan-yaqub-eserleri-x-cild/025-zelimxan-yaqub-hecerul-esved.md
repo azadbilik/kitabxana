@@ -16,22 +16,22 @@ Həcərül-Əsvəd qardan daha bəyaz idi,
 fəqət müşriklərin günahı onu qaraltdı.
 ("Hədisi-Şərif”)
 
-Qara daşl
-Qara daşl
+Qara daş!
+Qara daş!
 Cahillər qəlbini qırıblar.
 Vurublar qəlbinə
 Yara, daş)
-Qara daşl
+Qara daş!
 Allaha ağ olan
 allahsız bəndələr
 Çəkiblər ruhunu
-Dara, daşl
-Qara daşl
+Dara, daş!
+Qara daş!
 Yezidin əmriylə
 mancanaq atıblar,
 Olmusan üç yerdən
-Para, daşl
-Qara daşl
+Para, daş!
+Qara daş!
 Dərd çəkmə naşının,
 gədanın əlindən,
 Ah çəkmə əsilsiz
@@ -45,8 +45,8 @@ divara qoyulan”,
 Öpüşlər selində
 sinəsi oyulan,
 Sevilən, seçilən
-Qara daşl
-Qara daşl
+Qara daş!
+Qara daş!
 Şeytana uzaqsan,
 Allaha yaxınsan,
 Duyanın qəlbinə
@@ -55,15 +55,15 @@ Bu sevgi qoyarmı,
 bu istək qoyarmı
 Dumanlar, tüstülər
 Sənin gül üzünü
-Sara, daşl
-Qara daşl
+Sara, daş!
+Qara daş!
 Müşrikin, kafirin
 min lənət goruna,
 Sən, səni Peyğəmbər
 gözündə əzizlə.
 Sən, səni Məhəmməd qəlbində
-Ara, daşl
-Qara daşl
+Ara, daş!
+Qara daş!
 
 Daşdan gələn səs:
 

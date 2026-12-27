@@ -226,7 +226,7 @@ Nə var qaneçiliktək rahat aləm!
 Nə var asudəlik tək ləzzət aləm!
 
 Varındırsa çörək, su, cəld ayaq çək,
-Hanı xoş mülk o azad təblilik tək.
+Hanı xoş mülk o azad təbiilik tək.
 
 Ucalt baş, qane olmaqla xilas ol,
 Çəkərsən qayğı, gəlməzmi bəla bol?!

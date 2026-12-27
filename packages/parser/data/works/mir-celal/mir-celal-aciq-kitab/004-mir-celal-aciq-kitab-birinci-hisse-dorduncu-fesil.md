@@ -458,7 +458,7 @@ Yorğanı atasının üstünə çəkdi, balıncı da qoymaq istəyirdi, ayılma�
 
 Gecənin nə vaxtı idisə Sadıq kişi oyandı. Yorğanı öz üstündə görüb, oğluna acığı tutdu, qalxıb yenə onun üstünü basdırdı, bir papiros yandırıb işıldatdı. Pəncərəyə yanaşıb üffiqlərə baxdı, qaranlıq idi, hava işıqlanana oxşamırdı.
 
-Səbər tezdən ata-bala gəlib, inşaat institutunun qapısını kəsdilər. Qarovulçu onları başa saldı ki, istirahət günüdür, idarə açılmayacaq. Vahid direktorun söz verdiyini söylədi. Saat birə qədər gözlədilər. Axırda durub gedəsi oldular. Sadıq kişi acıqlanmışdı:
+Səhər tezdən ata-bala gəlib, inşaat institutunun qapısını kəsdilər. Qarovulçu onları başa saldı ki, istirahət günüdür, idarə açılmayacaq. Vahid direktorun söz verdiyini söylədi. Saat birə qədər gözlədilər. Axırda durub gedəsi oldular. Sadıq kişi acıqlanmışdı:
 
 – Sən oxumuş adamsan. Cüməni niyə çaşdırırsan?
 

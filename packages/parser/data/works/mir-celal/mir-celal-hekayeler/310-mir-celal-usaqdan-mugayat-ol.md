@@ -56,7 +56,7 @@ Müdir razılıqla əlavə etdi:
 
 – Fərman, düzdür, texnikumda qiyabi oxuyur. Ancaq gündüzlər boşdur, istədiyi işdə çalışa bilər. Çalışmaq deyəndə, yekə düşməsin, bir sənət sahibi olmaq üçün, ustalar yanında irəli-geri hərlənməlidir. Həm maaşı olar, həm təcrübəsi. Həm də sabah-birigün staj lazım olacaq. Söz sözə gələndə, deyərlər, zirək, cavan oğlan irəli gedib.
 
-Mən bilirdim ki, yoldaş müdir bu işlərin hamısını nəzərə alır, miilahizə eləyir. Elə mənə müraciət etməyi də ona görə idi. Əvvəlcədən bir hazırlıq idi. Arxayın adam hesab elədiyi üçün deyirmiş: "Ağzıaçıq adam deyilsən ki?"
+Mən bilirdim ki, yoldaş müdir bu işlərin hamısını nəzərə alır, mülahizə eləyir. Elə mənə müraciət etməyi də ona görə idi. Əvvəlcədən bir hazırlıq idi. Arxayın adam hesab elədiyi üçün deyirmiş: "Ağzıaçıq adam deyilsən ki?"
 
 Neyləsin, bizim trestdə tək-tük olsa da, cürbəcür nadürüst adamlar var. Ağzıgöyçəklər bir də gördün sabah bir sözdür, ortalığa atdılar, danışdılar, yazıq müdiri dilə-dişə saldılar. Nə lazım, haqq üçün danışsaq, Fərman da cavan, igid oğlandır. Başıaşağı, dinc, salam-kalamı yerində, həmişə də olmasa, hərdən briqadaya ayaq basır. Biz də onu gözləyirik, yəni yola veririk. Elə iş deyirik ki, xətrinə dəyməsin, dərsinə ziyan gətirməsin, vaxtını almasın...
 

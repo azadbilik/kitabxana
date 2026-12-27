@@ -29,7 +29,7 @@ Yaradanın süfrəsindən
 dad verdilər, tam verdilər.
 
 “Al, bu qələm, bu da kağız,
-Peyğəmbərə üz tutl” deyib,
+Peyğəmbərə üz tut!” deyib,
 Tükənməz bir həyat eşqi,
 sönməz bir inam verdilər.
 
@@ -121,7 +121,7 @@ Döşünə döyməsin insan,
 hər alnın öz yazısı var,
 Nə getsə qismətdən gedər,
 nə gəlsə qismətdən gələr.
-Ey Yaradanl İltimas et,
+Ey Yaradan! İltimas et,
 bu qismətə şükür deyim,
 
 Harda olsam, hara varsam,

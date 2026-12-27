@@ -25,4 +25,4 @@ Gəlməzlər ki, dadə ləzgi qızları!
 Oynadaraq durur gözəl gözəli,
 Eşq anlayanların yorulmaz əli.
 Süzgün gözlərini yana süzəli
-Saldı rnəni oda ləzgi qızları!
+Saldı məni oda ləzgi qızları!

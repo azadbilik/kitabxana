@@ -28,7 +28,7 @@ Nə vaxtsa Aşıq Şenlik bu eldə məclis qurmuş, oğuzumun ruhundan, qopuzumu
 
 Hə, əzizlərim, indi də Cöyüzdüdən keçib Ballı qayanın aşırımındakı dolamanı dolana-dolana gəlib çıxdıq Dmanisiyə – qədim Başkeçidə. O yerə ki, bulaqları diş göynədər, bunun üçün gərək Mahmıddıdan, Armıddıdan keçəsən, Göy bulaqda, Yaılı, buzdu, Quyu bulaqlarında, nəsillərin nənəsinin adıyla yaddaşlanan Sona bulağında dirənəsən, içəsən, içəsən ta ki, ürəyin sərinləyə.
 
-Zirvəsi qarlı dağıar aranlara meh göndərir, o dağlar ki, yalında-yamacında seyr eləyib oxqaylanasan. Sənəyuçannan Əyri qara, Əyri qardan Şamdüyəyə, Sərxana, Yemlikliyə, Kömürlüyə, Qaraxaça addıyasan, Dəli dağın dəliliyinə tamaşaya durasan.
+Zirvəsi qarlı dağlar aranlara meh göndərir, o dağlar ki, yalında-yamacında seyr eləyib oxqaylanasan. Sənəyuçannan Əyri qara, Əyri qardan Şamdüyəyə, Sərxana, Yemlikliyə, Kömürlüyə, Qaraxaça addıyasan, Dəli dağın dəliliyinə tamaşaya durasan.
 
 O dağlar ki, Sarf çayının qaşında Koroğlunun alınmazı qurulub. Şiş qayalarının zirvəsində qıy vuran qartalları o üzdü-bu üzdü keşik çəkir ərlərdən-ərənlərdən qalanlarına. Bu yerləri göyçəkləndirən gözəl Sülhülüyə¹, suyunu buz bulaqlardan alıb üzü aşağı sallanan Ehramına² keşik çəkir qoynu şen Şindi³.
 

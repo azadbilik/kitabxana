@@ -22,7 +22,7 @@ Mavi gözləri, ipok bayğın İstanbul!
 Bənim sevdiyim qız dünya gözəli,
 Ona bu dünyada eş yaranmamış!
 
-Deyirlər, könliinü fələk pozalı
+Deyirlər, könlünü fələk pozalı
 Sürməli telləri heç daranmamış!
 Ah, ey solğun yüzlü, dalğın İstanbul!
 Mavi gözləri, ipək bayğın İstanbul!

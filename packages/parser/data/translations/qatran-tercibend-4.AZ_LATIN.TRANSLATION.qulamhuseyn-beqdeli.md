@@ -65,7 +65,7 @@ Sərv ağacında qumru şadlığından xütbə oxumaqdadır.
 Hava tutqun buludlardan qara bir çərçivə içərisinə alınan kimidir,
 
 Neylufər də göy geyinmiş sarı zinətli bir gözəl kimidir.
-Gül-çiçək şeyx<sup>4</sup> və şabın<sup>5</sup> üzünə gülən gəlin kimidir,
+Gül-çiçək şeyx<sup>4</sup> və şahın<sup>5</sup> üzünə gülən gəlin kimidir,
 
 Nə qədər ki, dünyada su, od, hava durur, şahlıqda da
 Əmir, ağa və qələbə çalan Əbülfəzl Əli olsun!

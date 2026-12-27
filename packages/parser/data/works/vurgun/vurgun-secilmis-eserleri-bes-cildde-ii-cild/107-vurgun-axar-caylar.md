@@ -38,7 +38,7 @@ Qərənfillər, yasəmənlər.
 Söyüdlər də çiçək açar.
 Ceyran qaçar, turac uçar.
 Şəfalıdır, Səfalıdır.
-Yanı güliü, Şux bülbüllü,
+Yanı güllü, Şux bülbüllü,
 Göy sünbüllü Axar çaylar.
 Gəzər dağ-dağ, təpə-təpə.
 Çəmənləri öpə-öpə.

@@ -12,7 +12,7 @@ sourceNote: >-
   https://turuz.com/storage/Poem-Literature/Poem/2014/759-_Sheir_(10)_Zelimxan_Yaqub_Eserleri_Urmu_Turuz_2014.pdf#page=244
 status: DRAFT
 ---
-(Ya Peyğəmbərl) Oxul Sənin Rəbbin
+(Ya Peyğəmbər!) Oxul Sənin Rəbbin
 ən böyük kərəm sahibidirl
 (“Ələq” surəsi, 3-cü ayə)
 

@@ -15,7 +15,7 @@ status: DRAFT
 ---
 (Məkkənin fəthi)
 
-(Ya Peyğəmbərl) Həqiqətən, Biz sənə
+(Ya Peyğəmbər!) Həqiqətən, Biz sənə
 (müsəlmanların fütuhatının başlanğıcını
 qoyan, Kəbənin yerləşdiyi Məkkə şəhərinin,
 habelə bir çox başqa məmləkətlərin fəthinə
@@ -138,15 +138,15 @@ izləmişdi ol
 Bağlıydı torpağa,
 yurda Məhəmməd,
 Yurda qayıdırdı
-nurda Məhəmmədl
+nurda Məhəmməd!
 Adını hayanda
 çəkirsənsə çək,
 Orda Məhəmməddi,
-burda Məhəmmədl
+burda Məhəmməd!
 Ey gözü yollara
 boylanan şəhər,
 Yetəcək dadına
-darda Məhəmmədl
+darda Məhəmməd!
 Peyğəmbər dayağı
 olan Mədinə,
 İman işığıyla
@@ -230,9 +230,9 @@ Ramazının on üçü,
 Peyğəmbərin qollarında
 Haqqın, qüdrətin gücü.
 Hər əsgərin ürəyində
-ümid səsi Məhəmmədl
+ümid səsi Məhəmməd!
 Yer üzündə bir qoşun var,
-sərkərdəsi Məhəmmədl
+sərkərdəsi Məhəmməd!
 Kafir müslüm olmalıdı,
 başqa niyyət yoxdu, yoxl
 Peyğəmbərim olan yerdə

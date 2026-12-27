@@ -39,7 +39,7 @@ Hesari-şəhre bənzəyir ornın zəxim heykəli,
 Çıxar sədası top kimi dəyəndə əlmüvəkkəli,
 Olub yazıq camaatın bu şəhrdə mühəssəli,
 Nisayı sevdiyindən ol soraq edər əramili.
-Ədili yox zəmanədə ağırdı daşı molianın,
+Ədili yox zəmanədə ağırdı daşı mollanın,
 Əvezdi sanki girməyə səri-təraşı mollanın.
 
 - “Molla Nəsraddin”, 12 fevral 1914, N 5

@@ -161,7 +161,7 @@ Mən bu yurda keşikçiyəm,
 Bu torpağa gözətçiyəm.
 O xəzinədə nələr varsa,
 mənə güvən.
-Apar, atam, apar, anaml
+Apar, atam, apar, anam!
 Səs deyirdi:
 — Mən şöhrətəm, mən dövlətəm,
 Qələbəyəm, qətiyyətəml

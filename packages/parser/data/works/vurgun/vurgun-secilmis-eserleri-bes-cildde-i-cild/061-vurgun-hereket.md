@@ -49,7 +49,7 @@ ruhumla çırpınan bir əməlim var:
 Hərəkət!
 Hərəkət!
 İncilin, quranın yarpaqlarını
-Sovurur göylərə şimai yelləri.
+Sovurur göylərə şimal yelləri.
 Şərqin elləri
 yazın yazın
 Bu gündən şöhrətli və şanlı bəklər.

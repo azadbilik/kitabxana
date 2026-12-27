@@ -350,7 +350,7 @@ Dekabrın axırlarında tələbələr qış imtahanlarına hazırlaşırdılar. 
 
 – Ay qız, xərcdən-mərcdən payımıza düşəni deyin görək.
 
-Ağca xanım barmağını siikələdi ki, "danışma".
+Ağca xanım barmağını silkələdi ki, "danışma".
 
 Təzə ili Gəldiyev bir çox tanıdığı və tanımadığı qonaqlar ilə Ağcagilin zalında qarşıladı. Qonaqlar gedəndə səhərə az qalmışdı. Tramvaylar çoxdan dayanmış, şəhər yatmışdı. Boran ağ tük süpürgəsilə küçələri gah yuxarı, gah aşağı süpürürdü. Ağca xanım Gəldiyevə eşitdirdi: "Sən getməyəcəksən".
 

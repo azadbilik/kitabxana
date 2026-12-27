@@ -31,8 +31,8 @@ Cəmşidi-cəmin səltənəti oldusa pamal,
 sədr şükr olub İqbal.
 Bayram bizə miras yetişdi, əgər İran
 oldu dəxi viran.
-MİIEətlər ayıldı, bu işin tərkini qıidı,
-təkliflni bildi.
+MİIEətlər ayıldı, bu işin tərkini qıldı,
+təklifini bildi.
 İndi bizə məxsus qahb məhz bu meydan,
 yox başqa bir insan.
 Matəm zedəra, eyd bəvəd matəmi-digər',

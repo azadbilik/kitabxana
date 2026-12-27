@@ -44,7 +44,7 @@ Arxada onunla bir dizi üstə oturub dua oxuyanların bütün diqqəti onda idi,
 
 Arxada, hamıdan qabaqda baş nazir dayanmışdı. Son illərin hadisələrindən sonra gərginlik və qorxudan böyüyüb daha kiçilmək bilməyən iri, qara bəbəklərini bu dəqiqə onun peysərinə zilləmişdi. Son vaxtlar baş nazirin bu şəvə bəbəkləri hara zillənirdisə, oralara kölgə salırdı.
 
-– …və əla ali Seyyidi Mühəmməd və əla Əshahi Seyyidinə Mühəmməd… və əla Ənsari Seyyidinə Mühəmməd…
+– …və əla ali Seyyidi Mühəmməd və əla Əshabi Seyyidinə Mühəmməd… və əla Ənsari Seyyidinə Mühəmməd…
 
 Sözsüz ki, baş nazirə hələ onun ölümü lazım deyildi… - fikirləşdi, - nə baş nazirə, nə də böyür-başında dayanan o biri «sadiq» nazirlərə. O səbəbdən ki, onun yoxluğu bu dəqiqə arxasında yetim üzlərlə daynaıb xoşbəxt həyəcanla namaz qılan bu məmurlar tayfasının həyatında xoşagəlməz dəyişikliklərə səbəb ola bilərdi, onları, durğun gölün üzünə yığışan qurd-quşu dağıdan kimi, bircə həmləyə qovub dağıdardı.
 

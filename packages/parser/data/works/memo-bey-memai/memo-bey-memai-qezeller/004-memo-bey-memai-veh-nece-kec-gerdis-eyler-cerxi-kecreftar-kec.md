@@ -35,7 +35,7 @@ Bağlayıb şeş xanə, oynar, pənc kəc, həm car kəc.
 
 Hiyləvu təzviru məkrilə riya xəlqi işi,
 
-Qövm kəcdir, xiş kəc, əbbab kəc, əşraf kəc.
+Qövm kəcdir, xiş kəc, əhbab kəc, əşraf kəc.
 
 Nə diyanət, nə əmanət, nə sədaqət, nə vəfa,
 

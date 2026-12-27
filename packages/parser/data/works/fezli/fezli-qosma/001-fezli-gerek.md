@@ -16,7 +16,7 @@ Degil, ona necə yar olmaq gərək?
 Xülqi-xoyi mələk, sureti insan
 Şəkər sözlü, şirinkar olmaq gərək.
 
-Sürahi gerdənli, İəbləri qönçə,
+Sürahi gerdənli, Ləbləri qönçə,
 Sedr vaseh ola, ol beli incə.
 Miyanə boy ola, dalsı kənəkcə
 Ol püstə dəhanı dar olmaq gərək.

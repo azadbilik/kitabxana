@@ -96,7 +96,7 @@ Heç vaxt zəhmətini itirməz onun.
 Qorquda bənzətdi “Dədə” deyənlər,
 Kimi “ata” dedi, kimi “ər” dedi.
 Ana-bala kimi qucaqlaşdılar,
-Heydər “Xalql” deyəndə,
+Heydər “Xalq!” deyəndə,
 Xalq “Heydər!” dedi.
 
 Xilaskarın gəlişiylə

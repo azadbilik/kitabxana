@@ -23,7 +23,7 @@ Hansı “Quran”dır sənə öyrətdi şeytan sirrini?
 Zati-napakında, yahu, hissi-rəhm an yoxmudur?
 Saymadın Allahı, ey Allaha düşman, bir utan!
 
-Saldırıb sən ac köpəklər tək qan içməkdən bütiin
+Saldırıb sən ac köpəklər tək qan içməkdən bütün
 Əllərin qan, dişlərin qan, surətin qan, bir utan!
 
 Geydiyin əmrnamə ağ, amma yazıq, qəlbin qara,

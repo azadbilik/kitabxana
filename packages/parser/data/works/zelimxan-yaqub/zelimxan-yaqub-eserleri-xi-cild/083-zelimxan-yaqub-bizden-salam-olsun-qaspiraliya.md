@@ -96,7 +96,7 @@ sədası gəldi.
 Bu səda “silkələn,
 qalx, oyanl” — dedi,
 “Öz haqqın uğrunda
-alış, yanl” — dedi.
+alış, yan!” — dedi.
 
 sevinci, yası,
 Ey dünya Türkünün

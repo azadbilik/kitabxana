@@ -80,7 +80,7 @@ Hava xoş idi. Elə məktəbin həyətində son bahar yaşıllığının üstün
 
 İlyasın gözü bacısıyla Zöhrədəydi. Onlar yanaşı oturmuşdular. Bu gün hər şey həll olunmalıydı. İlyasın bacısı meydana çıxmalı, ortada bir az hərlənəndən sonra Zöhrəni çağırıb oynatmalı idi.
 
-Zurnaçılara yanaşdı. Qulaqlarına nəsə pıçıldadı. Sümüyə düşən ağır bir hava çalınan kimi İlyasın bacısı ayağa durdu, qollarını qaldırıb bir dövrə vurdu və oynaya-oynaya gedib Zöhrənin qabağında dayandı. Qız əvvəlcə dartındı, oynamaq istəmədi. Onu dümsükləyib ayağa qaldırdılar. Zöhrənin başında bənövşəyi yelinli ağ kəlağayı vardı. Cığaları qıvrılıb yanağına düşmüşdü. Qırmızı koftasının yaxasına pullar düzülmüşdü. Qırçınlı uzun donu topuğuna enirdi. Hiss olunurdu ki, dikdahan çəkməsini yenicə geyinib.
+Zurnaçılara yanaşdı. Qulaqlarına nəsə pıçıldadı. Sümüyə düşən ağır bir hava çalınan kimi İlyasın bacısı ayağa durdu, qollarını qaldırıb bir dövrə vurdu və oynaya-oynaya gedib Zöhrənin qabağında dayandı. Qız əvvəlcə dartındı, oynamaq istəmədi. Onu dümsükləyib ayağa qaldırdılar. Zöhrənin başında bənövşəyi yelinli ağ kəlağayı vardı. Cığaları qıvrılıb yanağına düşmüşdü. Qırmızı koftasının yaxasına pullar düzülmüşdü. Qırçınlı uzun donu topuğuna enirdi. Hiss olunurdu ki, dikdaban çəkməsini yenicə geyinib.
 
 Qol-qola verib ortada süzdülər. Dəfçi nəsə qışqırdı, kiminsə adını çəkdi, "Sağ olsun oynayanlar" - dedi. İlyas bunları eşitmədi. Onun gözü Zöhrə ilə bacısındaydı. Zöhrənin oyunu onu valeh etmişdi. Bu qız nə gözəl oynayırdı, asta- asta, sındıra-sindıra. Dəfçi hər dəfə çomağını dəfə endirəndə qızın qolları tərpənirdi buğum-buğum.
 

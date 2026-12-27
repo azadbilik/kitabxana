@@ -59,7 +59,7 @@ Yaşatmaq kişilikdirl
 Kişiləri olmayan harda tayfa, nəsil var,
 Ümidi parça-parça, eşqi çilik-çilikdir.
 Müstəqildi dövlətimi
-Müstəqildi millətiml
+Müstəqildi millətim!
 
 I B.Vahabzadənin “Gülüstan” poeması nəzərdə tutulur.
 

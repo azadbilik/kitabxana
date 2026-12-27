@@ -454,7 +454,7 @@ Qurtarın bu qəhrəmanı!
 
 Tilsim, qırıl, boz külə dön!
 
-*lman özünü azad hiss edincə qızlara yanaşır.*
+*iman özünü azad hiss edincə qızlara yanaşır.*
 
 **Elman**.
 

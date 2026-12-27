@@ -14,6 +14,6 @@ status: DRAFT
 ---
 Diyir, bir kişi ölür, rəhmətə gedir. Əməlisaleh bir adamıydı, amma qəbiri dayima nəm, qarannıx. Həmişə də orda yalvarırmış ki, ya İlahi, mənim günahım nəydi ki, mənim qəbrim dar, qarannığ, nəm, rütubət. Bunun da, manıa oxşuyan bir fərsiz oğlu varıymış. Uzanır divarın kölgəsində, ordan bi dənə palçıx atır, divara yapışdırır, oynuyürmüş. Diməli, orda bi dənə qarışqanın ayağı daşa keçifdi. Neçə gündü, susuz orda qalır, ayağını çıxarda bilmir. O nəm, palçıx gidir, o qarışqanın ağzı çatan bir yerə yapışır. Qarışqa ordan, o nəmnən götürə biləcəyi qədər su içir. Diyir:
 
-– Allah atanıa rəhmət eləsin, mən bu suyu tapdım.
+– Allah atanla rəhmət eləsin, mən bu suyu tapdım.
 
 Elə bil ki, kişi onda qəbir hiss eliyir ki, qəbir genişdəndi, işıxlandı, rütubət çəkildi.

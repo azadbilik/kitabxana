@@ -28,7 +28,7 @@ Kiçik bir səhnəyə sığmaz deyirdim,
 Arzuma sığmayan nəhəng boy-buxun...
 Dəmiryol klubu, qarışıb aləm,
 Hamı bu məclisdə olmaq istəyir.
-Sanki on qatarlıq səmişin bu dəm,
+Sanki on qatarlıq sərnişin bu dəm,
 Köhnə bir vaqona dolmaq istəyir.
 Çəliyə söykənib gələn bir qarı
 Öz ilk görüşünə çıxıb deyəsən.

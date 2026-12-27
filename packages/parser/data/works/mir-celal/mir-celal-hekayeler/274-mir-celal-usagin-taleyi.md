@@ -60,7 +60,7 @@ Kefli kefini pozmadan:
 
 – Mənim puluma sən heyifsilənirsən?
 
-Müəllimə hirsləndi. "Pulun başına dəysin!" Bunu deməkdən özünii güclə saxladı. Üzünü içkisatana tutdu:
+Müəllimə hirsləndi. "Pulun başına dəysin!" Bunu deməkdən özünü güclə saxladı. Üzünü içkisatana tutdu:
 
 – Bu zəhrimarı verib adamları niyə pis günə qoyursunuz? Görmürsünüz, bu atadır, küçədə qalan, dərsdən, tərbiyədən məhrum olan uşağa yazığınız gəlmir?
 

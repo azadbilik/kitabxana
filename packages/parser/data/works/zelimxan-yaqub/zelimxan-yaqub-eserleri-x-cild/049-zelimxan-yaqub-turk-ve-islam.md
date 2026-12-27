@@ -122,7 +122,7 @@ tutub bütün yolları,
 Soruşdu Cəbrayıldan:
 “Kimlərdi at çapanlar?”
 “Türk-islam ordusudur,
-Ya Həzrəti Məhəmmədl
+Ya Həzrəti Məhəmməd!
 Sabah onlar olacaq
 Sənin arzularını
 Qeyrət ilə yoğurub,

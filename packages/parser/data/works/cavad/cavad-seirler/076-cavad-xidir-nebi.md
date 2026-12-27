@@ -18,7 +18,7 @@ Az ömürlü çilləni,
 Tərsinə bir silləni.
 Deyir on gün bəsindir,
 Qırıb-çatdın aləmi,
-Sen qonaqsan, diinyam
+Sen qonaqsan, dünyam
 Dağıdarlar beləmi?
 Qalan on gün mənimdir
 Hər şey dönüb taxtaya.

@@ -15,6 +15,6 @@ status: DRAFT
 Bildir cümələrdə dükan açmazdı cəmaət,
 Səd şükür, bu il qaldınlıbdır belə bidot.
 Hər ildə müsətman edə gər bunca tərəqqi,
-Bir az keçər, aiəm deyər: əhsən, belə millət!
+Bir az keçər, aləm deyər: əhsən, belə millət!
 
 - “Molla Nəsrəddin", 8 dekabr 1910, N 39

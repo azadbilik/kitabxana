@@ -4131,7 +4131,7 @@ TƏFRİQƏ – kiçik, bir pərdəli dramatik lətifə, məzhəkə. Bəzi hallar
 
 9 -31
 
-TƏXƏLLÜS – Yaxın Şərq, eləcə də Azərbaycan ədəbiyyatında şairlərin, yazıçıların, alimlərin, musiqişünasların, fllosofların və s. ənənəvi surətdə seçdikləri poetik ad, yaradıcılıq ləqəbi.
+TƏXƏLLÜS – Yaxın Şərq, eləcə də Azərbaycan ədəbiyyatında şairlərin, yazıçıların, alimlərin, musiqişünasların, filosofların və s. ənənəvi surətdə seçdikləri poetik ad, yaradıcılıq ləqəbi.
 
 Tə-
 

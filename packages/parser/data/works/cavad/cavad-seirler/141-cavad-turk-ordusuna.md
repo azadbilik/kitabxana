@@ -27,7 +27,7 @@ Dağma Dağıstan dağlan qibtə eylədi.
 Baxdı Xan Sarayı viran tağına,
 “Sən gəlirsən şən oluram” - söylədi.
 
-Gəldiyin gün Küriin axar-baxan,
+Gəldiyin gün Kürün axar-baxan,
 Əski günahlardan silkindi, çıxdı.
 Eşidib Gümrüdə təkbir səsini,
 Araz sevincindən dünyayı yıxdı!

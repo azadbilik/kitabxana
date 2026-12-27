@@ -133,6 +133,6 @@ Bəxtiyar gözlərini açdı. Azəri görcək sifətində sevinc, təəccüb əl
 
 Döyüşçülərin papaqlarını çıxarması ilə bir «villis» maşınının yetişməsi bir anda oldu. Petru maşından düşüb cəld Azərin yanına cumdu, məsələdən agah olan zaman pərişan halda Bəxtiyarın meyiti üzərinə əyildi. Bir az sonra ayağa qalxıb Azərin qulağına pıçıltı ilə:
 
-– Ayna ölümcül vəziyyətdədir. Üç yerdən yaralanmışdır. Buşunu itirmək üzrədir. Bəlkə heç... Mən sizinlə Bəxtiyarın dalınça gəldim... Bəxtiyar isə belə... Eh, dünya!..
+– Ayna ölümcül vəziyyətdədir. Üç yerdən yaralanmışdır. Huşunu itirmək üzrədir. Bəlkə heç... Mən sizinlə Bəxtiyarın dalınça gəldim... Bəxtiyar isə belə... Eh, dünya!..
 
 Azər Petruya sözlərini qurtarmağa imkan vermədi. Tez «villisə» oturdu, Petru maşını işə salıb sür’ətlə uzaqlaşdı.

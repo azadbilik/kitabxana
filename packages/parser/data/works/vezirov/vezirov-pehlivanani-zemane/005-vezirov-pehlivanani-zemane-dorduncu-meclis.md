@@ -100,7 +100,7 @@ status: DRAFT
 
 **İmamqulu bəy**. Триста четыре тысячи, триста четыре! Beş gündə. Ağızda deyilir, qardaşım, zarafat deyil!..
 
-**Cahangir bəy**. Bu iş helədir ki, demək olur: yoğurmadım, yapmadım, hazırca kökə tapdım.
+**Cahangir bəy**. Bu iş belədir ki, demək olur: yoğurmadım, yapmadım, hazırca kökə tapdım.
 
 **İmamqulu bəy**. Gəlmişdim soruşam ki, bəy “birjavay iqra” nə deyən sözdür? Vallahı deyirəm, məni ancaq aldatmaq yandırır, nəinki pul. Ona görə mən gərək vəkilləri bir-bir görəm və bu işə bir əlac tapam.
 

@@ -78,4 +78,4 @@ Bizim böyük əsrimizə söylədiyin bu böhtan
 Vicdanının yoldaşıdır, kömür kimi qapqara,
 Bizim dünya müqəddəsdir, de sən hara, o hara?
 Zəhərlədin bir çoxunu keçən illər uzunu,
-Yumruğumuz əzəcəkdir sənin donuz bumunu!
+Yumruğumuz əzəcəkdir sənin donuz burnunu!

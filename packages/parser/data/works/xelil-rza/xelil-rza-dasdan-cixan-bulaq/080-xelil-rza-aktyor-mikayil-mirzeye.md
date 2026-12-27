@@ -77,7 +77,7 @@ Tamarzı qalmasın Culfa Culfaya.
 Haray, ey Beyrutun həndəvərində
 Qara tank heykəlli səddi yaranlar!
 Dünyanın cəhənnəm məhbəslərində
-Dişlə, dımaq ilə zəncir qıranlar!
+Dişlə, dırnaq ilə zəncir qıranlar!
 
 Çəkək Afrikaya buz dağlarını,
 Kəbir səhrasından qərənfil dərək.

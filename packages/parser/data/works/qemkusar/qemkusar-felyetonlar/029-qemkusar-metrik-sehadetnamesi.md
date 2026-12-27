@@ -16,14 +16,14 @@ görər ki, hər il Tiflisə Bakıdan, Gəncədən, Şəkidən, Şirvandan, İr�
 Qarabağdan və sair Qafqaz şəhərlərindən yüz minlarlə cibləri
 dolu müsəlman qardaşlar gəlib bir neçə gün eyşi-işrətə məşğul
 olub soııra lat-liit zəvvari-imam Riza qahb. Kimisi borclu bir növ
-kəiək iiə əkilib, kimisi doxi teieqraf ilə evindən pul gətirdib düşdüyü
+kələk iiə əkilib, kimisi doxi teleqraf ilə evindən pul gətirdib düşdüyü
 mehmanxananın hesabmı kəsib ə!i qoynunda, boynu çiynində çıxıb
 min həsrət ilə iiz qoyur vətenino vs gedib üzüqoyulu düşür böyriiiistə
 yat ki yatasan.
 
       -
 Bu müsəlman qardaşlann Tifliso səfərləri və bunların bu şəhəro
-şad gəlib qəmgin getmoləri neçə şoqqidən xaii olmur, ncçə səbəblər
+şad gəlib qəmgin getmoləri neçə şoqqidən xali olmur, ncçə səbəblər
 olur ki, bunları biixtiyar bu şəhərin səfərinə vadar vo məcbur cdir.
 Əgər bir parası şəfqət bacılanmn ziyarətlno gəlirlərso və bəzisi İraq
 dindən, məzhəbdən, naxçıvanhlar kimi mülklərini “zemelni” banka
@@ -31,7 +31,7 @@ zaloq qoymağa, bir çoxusu dəxi idareyi-ruhaniyyədon ınetrik şəhadətnamə
 çıxarimağa gəhrlor.
 
       -
-Məsələn, bu müsəlman qardaş ki istəyir ya oğlunu, qızırn, yainki,
+Məsələn, bu müsəlman qardaş ki istəyir ya oğlunu, qızım, yainki,
 qardaşını, bacısını rus şkolalarınm birisino qoysun, labüd gərək onun
 metriki ola. Yəni onun doğulmağına şəhadət oluna ki, filankəsin
 qızının bətnindən və fılankosın oğlunun sülbündən Axund Molla
@@ -55,13 +55,13 @@ qalıb işlərimi üst-üstə toküb gslmişem ki, bəlkə başıma burada bir
 əlac eyləyim.
 
       -
-Mən əw ə l elə miilahizə edirdim ki, Allah eləməmiş, idareyiruhaniyyədə
-müsəlman uşaqlarmm oxumalarına o qədər əhəmiyyət verən olmur və bəlkə məbz bunu düşünüriər ki, ehyanə bəlkə, oğlanlar oxuyub əqidələri süst oldu və qızlar dəxi üzüaçıq gəzdi naməhrəmçilik
+Mən əw ə l elə mülahizə edirdim ki, Allah eləməmiş, idareyiruhaniyyədə
+müsəlman uşaqlarmm oxumalarına o qədər əhəmiyyət verən olmur və bəlkə məhz bunu düşünürlər ki, ehyanə bəlkə, oğlanlar oxuyub əqidələri süst oldu və qızlar dəxi üzüaçıq gəzdi naməhrəmçilik
 oldu və ya xudanəkərdə idarə üzvlərinin arasında ədavət
 və nıfaq olub sözləri bir-birilərilə tutmur və ona görə bir-birinə
-zıdd gedib xalqın rücuatmı təxirə salıriar və metriklər bir bu qədər
+zıdd gedib xalqın rücuatmı təxirə salırlar və metriklər bir bu qədər
 yubadirlar və yainki metrik barəsində idarəyə gələn ərizələr markaları
-səbəbinə qulluqçulann arasında fövt olüb yeriərinə yetişməyir
+səbəbinə qulluqçulann arasında fövt olüb yerlərinə yetişməyir
 ki, kifayət verilsin. Sonra gördüm ki, xeyr belə deyil, mən kişilərin
 haqqında sui zənn edirmişəm. Məhz onlar düşünüblər ki, Qafqaz
 şəhərlərində kəsilən kəbinlərin çoxusu xilafı-şər olub onda nə qızın

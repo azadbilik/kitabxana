@@ -70,7 +70,7 @@ Həkim pəncərəni açdırır, xəstə bağlatdırırdı. Təkrar nəbzini öl�
 
 Həkim o biri otağa keçib dərman yazanda Zəminə xanıma dedi:
 
-– Xəstənin yanında bu qədər ah-zar eləməyin. Onun ürəyini qısmaq olmaz, çalışın eyni açılsın, fikir-xəyalı unutsun. Sərt, təşviş yox, miilayim söhbətlər olsun. Ürəyi təsəlli tapsın.
+– Xəstənin yanında bu qədər ah-zar eləməyin. Onun ürəyini qısmaq olmaz, çalışın eyni açılsın, fikir-xəyalı unutsun. Sərt, təşviş yox, mülayim söhbətlər olsun. Ürəyi təsəlli tapsın.
 
 – Biz istəmirik fikir eləsin. Özü həmişə fikir içindədir. Qaş-qabağı açılmır.
 

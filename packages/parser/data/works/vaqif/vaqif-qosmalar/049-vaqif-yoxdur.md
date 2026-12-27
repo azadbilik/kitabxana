@@ -57,7 +57,7 @@ Zülfə, zənəxdana sığal verməsi,
 Səhər ala gözün siyah sürməsi,
 Əlinin hənası, hayıf ki, yoxdur!
 
-Vaqif haqdan dilər lütfii kərəmlər,
+Vaqif haqdan dilər lütfü kərəmlər,
 Belə yerdə qalan, vallah vərəmlər.
 Yenə yada düşər bizim sənəmlər,
 Getməyin binası, hayıf ki, yoxdur!

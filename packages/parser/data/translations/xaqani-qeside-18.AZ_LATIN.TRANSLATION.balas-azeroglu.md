@@ -72,7 +72,7 @@ Bubbu dedi: - Nərgizin Cəm taxtında var yeri,
 Yasəməndən gözəldir Əfrasiyab əfsəri.
 
 Hamı Ənqa quşunu münsif seçdi bu ara,
-O, münsifiər mülkündə xəlifəydi quşlara.
+O, münsiflər mülkündə xəlifəydi quşlara.
 
 Başçıların hamısı verdi birdən səs-səsə:
 - Ənqa quşu əzəldən başçıdır bu məclisə.

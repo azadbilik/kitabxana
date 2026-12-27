@@ -24,7 +24,7 @@ Gah qürbət eldə eyləyər avarə, xəstəlik.
 Dust-aşinalərin nəzərindən salıb tamam,
 Etmiş nişanə təneyi-əğyarə, xəstəlik.
 
-Baxdlqca kam alır mənə hər dəm rəqiblər,
+Baxdıqca kam alır mənə hər dəm rəqiblər,
 Bitəqsir olduğumla çəkib darə, xəstəlik.
 
 Beş kəlmə söz danışmağa qadir deyil dilim,

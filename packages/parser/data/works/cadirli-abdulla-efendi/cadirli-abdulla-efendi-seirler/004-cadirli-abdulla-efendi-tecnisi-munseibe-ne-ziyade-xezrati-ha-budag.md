@@ -45,7 +45,7 @@ Biiqrarın özü nədi cümnə,
 Mey verilməz hər nakəsin cümnə,
 Hər çəndki yetişməzlər cümnə,
 Lənət olsun zəvalimin cümnə,
-Cəvabir dirsal məhd yenə ha belə,
+Cəvahir dirsal məhd yenə ha belə,
 Yar qatlanə bilga dəbiyə naçarə,
 Mübaliğə dil sənindir acanan,
 Dad eylərəm mən də vay aman haray

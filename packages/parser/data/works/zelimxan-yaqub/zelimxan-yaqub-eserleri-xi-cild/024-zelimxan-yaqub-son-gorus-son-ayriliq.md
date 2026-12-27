@@ -175,7 +175,7 @@ al şəfəqli dan kimi,
 O qayıtdı kürsüyə,
 Naxçıvana, Bakıya
 təkrar qayıdan kimil
-O qayıdış qətiyyətl
+O qayıdış qətiyyət!
 Bu qayıdış möcüzəl
 Sarsılmağa qoymadı
 nigaran ürəkləri,
@@ -212,7 +212,7 @@ Ağrısını, dərdini
 heç kəsə bildirmədi,
 Ağrıyan ürəyini
 xalqa məşəl elədil
-Qoca tarixl Bu sözü
+Qoca tarix! Bu sözü
 yaddaşına yaxşı yaz,
 Dünyaya Heydər kimi
 oğul verən analar

@@ -19,7 +19,7 @@ Nə də bu aləm əra dil müqəyyədi-qəm olaydı!
 Nə hicr atəşinə odlanıb yanaydı dilim ki,
 Nə eşqin içrə könül böylə şadü xürrəm olaydı!
 
-Nə sərv qəddin olaydı, nə bəsrətinlə gözüm kur,
+Nə sərv qəddin olaydı, nə həsrətinlə gözüm kur,
 Nə rüzgari-fəraqində qamətim xəm olaydı!
 
 Nə bəhr olaydı, nə ümman, nə boylə göz yaşı cari,

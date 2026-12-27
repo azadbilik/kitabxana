@@ -95,7 +95,7 @@ Vəkili-namə’lumi-millət
 
 \* \* \*
 
-Cənab Axund Molla Cavad, sədri-məclisi-ruhaniyə ərzi-salamdan sonra mə’lum olunur ki, bəndə Vəkilimiz buyurduğu kimi proyekti hazır eləmişəm. Ona binaən cənab axunddan təvəqqə edirəm ki, vilayətimizin mütəməvvillərindən və xalqın məzacından təsərrüfü olan əşxasdan on iki nəfər cəm edib bəndənin mənzilinə təşrif gətirsin və ya onları bir qeyr yerə çağırıb mənə mə’lum eləsin ki, gəlib zikr olan proyekti onlara oxuynm.
+Cənab Axund Molla Cavad, sədri-məclisi-ruhaniyə ərzi-salamdan sonra mə’lum olunur ki, bəndə Vəkilimiz buyurduğu kimi proyekti hazır eləmişəm. Ona binaən cənab axunddan təvəqqə edirəm ki, vilayətimizin mütəməvvillərindən və xalqın məzacından təsərrüfü olan əşxasdan on iki nəfər cəm edib bəndənin mənzilinə təşrif gətirsin və ya onları bir qeyr yerə çağırıb mənə mə’lum eləsin ki, gəlib zikr olan proyekti onlara oxuyum.
 
 ### Təzə xəbərlər
 

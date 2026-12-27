@@ -68,7 +68,7 @@ Zərnigar xanım oğlunun əlindən yapışıb çəkə-çəkə ağ daşdan tikil
 
 Anasının fəryadı bu dəfə Şamxala yaman təsir etdi. Doğrudan da atası nə iş tutmuşdu? Oğluna toy eləyib gəlin gətirmək əvəzinə, özü eşqə düşmüşdü? "Yaxşı, deyək ki, atam kişidi, gözü qızışıb, bəs bu nə üçün evini-eşiyini buraxıb arvad üstünə gəlib?!"
 
-Şamxalın rəngi qaçdı. Yenicə uzatdığı bığlarının ucunu ağzına salıb çeynəməyə başladı. Bayaqdan qorxu içində, küncə qısılıb titrəyə-titrəyə qardaşının bərəkətlərinə göz qoyan Salatın özünü Şamxalın üstünə saldı, əllərini tutub yalvardı:
+Şamxalın rəngi qaçdı. Yenicə uzatdığı bığlarının ucunu ağzına salıb çeynəməyə başladı. Bayaqdan qorxu içində, küncə qısılıb titrəyə-titrəyə qardaşının hərəkətlərinə göz qoyan Salatın özünü Şamxalın üstünə saldı, əllərini tutub yalvardı:
 
 – Qurbanın olum, ay qağa, evimizə qan salma. Amanın bir günüdü, əlini qana bulama!
 

@@ -64,13 +64,13 @@ yığıncaq yerlərində asudə qol-qıçlannı uzadıb xoruldaya-xoruldaya
 yatmağa və hər yer olursa olsun, dəstələrlə düzülüb namaz qtlmağa
 açıqdan-açığa izin verilsin.
 
-**Dərhənd və Qubadan.** Bu İki şəhərin əhalisi böyük şadyanalıq
+**Dərbənd və Qubadan.** Bu İki şəhərin əhalisi böyük şadyanalıq
 ile hürriyyəti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
 hazırlaşırlar, bunlann tələbləri qayət menidar və əhəmiyyətlidir.
 Camaat indiyə kımi matom günləri bu İki şəhərin her birisinden on
 doqquz böyük əza dəstəsi çıxanb aşurada, ərbəinde, Fatimə vefatında,
 peyğembər vəfatında, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzəldib, həmi cahardəh mesumun ve həmi nə qədər ki, mürsəl və üluləzm
-peyğəmbəriər var, hamısının şəhadət və vəfatı günleritıdə baş yarmaqianna
+peyğəmbərlər var, hamısının şəhadət və vəfatı günleritıdə baş yarmaqianna
 tazə hökumət tərəfindən müsaidə edilsin.
 
 **Bakıdan.** Bunlann cəmıyyətləri və idarələri və əhalisi çoxlu

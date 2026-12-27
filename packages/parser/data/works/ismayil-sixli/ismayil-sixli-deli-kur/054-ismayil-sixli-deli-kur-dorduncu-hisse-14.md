@@ -70,7 +70,7 @@ Pristav dönüb onun üzünə baxdı. Gözlərində oynayan qəzəb qığılcım
 
 O oturdu. Kazaklar qapının ağzını kəsib dayandılar. Əhməd hiss etdi ki, bunlar gecə vaxtı xeyirliyə gəlməyiblər. Onların nə isə gizli bir planları var: kiminsə üstünü qaranlıqkən almaq, kimisə kəməndə salmaq istəyirlər.
 
-Əhməd kürəyini divara söykədi. Əllərini qoynunda çarpazladı. Pristav bir müddət susdu. Sonra üzünü Əbmədə tutdu:
+Əhməd kürəyini divara söykədi. Əllərini qoynunda çarpazladı. Pristav bir müddət susdu. Sonra üzünü Əhmədə tutdu:
 
 – Molla Sadığı buraya çağıra bilərikmi?
 

@@ -48,7 +48,7 @@ Artıq bu gün yeni-yeni
 Məqsədlərə çatırsan.
 Bildim, səni Oktyabr yaratdı,
 İnsanlığın günü-gündən
-Çiçəklənib boy atdl.
+Çiçəklənib boy atdı.
 Salam sənə, azad qadın!
 Dəyişmişdir bu gün adin.
 Sən bizimlə yol yoldaşı...

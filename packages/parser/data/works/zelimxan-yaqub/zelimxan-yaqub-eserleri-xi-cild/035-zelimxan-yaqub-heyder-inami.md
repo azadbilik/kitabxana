@@ -69,19 +69,19 @@ səsinə səs verənlər,
 Gözə nur, qola qüvvət,
 qəlbə həvəs verənlər.
 Hər çıxışın, hər sözün,
-söhbətin adı — inaml
+söhbətin adı — inam!
 Sevginin, məhəbbətin,
-qeyrətin adı — inaml
+qeyrətin adı — inam!
 İzdihamın, dalğanın,
-ləngərin adı — inaml
+ləngərin adı — inam!
 Döyüşün, mətinliyin,
-səngərin adı — inaml
+səngərin adı — inam!
 Qasırğalar önündə
 qaya kimi sərtləşən,
 Uca boyun-buxunun,
-gur səsin adı — inaml
+gur səsin adı — inam!
 Sinələri qabardan
-nəfəsin adı — inaml
+nəfəsin adı — inam!
 Alacaq qisasını
 qarlı qasırğalardan,
 Bu inam qurtaracaq

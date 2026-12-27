@@ -49,7 +49,7 @@ Mirzə Qasımın şifahi ədəbiyyata marağı bizi də qızışdırmışdı. Si
 
 – Tanıyıram, - deyirdi. - Mirzə Qasım ilə mənim də söhbətim olub. O kişi ədəbiyyat həvəskarıdır.
 
-Biz Mirzə Qasımın evində yalnız ədəbiyyatdan yox, iimumən şəhər həyatından, Bakının məişəti, adət-ənənələrindən də məlumat alır, öyrənirdik. Əli qələm tutan, yazmaq istəyənlərə redaksiyaların ünvanını öyrədir, istiqamət də verirdi.
+Biz Mirzə Qasımın evində yalnız ədəbiyyatdan yox, ümumən şəhər həyatından, Bakının məişəti, adət-ənənələrindən də məlumat alır, öyrənirdik. Əli qələm tutan, yazmaq istəyənlərə redaksiyaların ünvanını öyrədir, istiqamət də verirdi.
 
 Mirzə Qasım ünsiyyətli kişi idi və bu ünsiyyət yalnız ailə-məişət çərçivəsində qalmırdı. O, hadisələr, yeniliklər haqqında öz fikrini açıq deyən, müsahiblərini öz hökmlərinə inandırmağı bacaran adam idi. Mirzə Qasımın evinə qonaqlar, qonşular, qohumlar gəlib-gedirdi. Ev sahibi bizi də onlar ilə tanış etməyə çalışırdı.
 

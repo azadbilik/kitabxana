@@ -92,7 +92,7 @@ Bəlkə o qolundakı zəncirləri atıb, günəş altına çıxsa, bütün bu r�
 
 * * *
 
-Əlii yeddi gündü ki, Yasəmən Məhərrəmin evində idi. Qara gün nə uzun olurmuş... Ona elə gəlir ki, anadan olandan bu dörd divar arasında əsirdir. Hər zaman cəllad kimi baxan Məhərrəm hər axşam yeni-yeni tələblərlə gəlirdi. Bazardan gətirdiyi acığı da Yasəmənin üstünə tökürdü. Mətbəx, süpürgə Yasəmənin yeganə məşğuliyyəti olmuşdur.
+Əlli yeddi gündü ki, Yasəmən Məhərrəmin evində idi. Qara gün nə uzun olurmuş... Ona elə gəlir ki, anadan olandan bu dörd divar arasında əsirdir. Hər zaman cəllad kimi baxan Məhərrəm hər axşam yeni-yeni tələblərlə gəlirdi. Bazardan gətirdiyi acığı da Yasəmənin üstünə tökürdü. Mətbəx, süpürgə Yasəmənin yeganə məşğuliyyəti olmuşdur.
 
 Qayınana mırıldanırdı:
 

@@ -50,7 +50,7 @@ Axtardı səni qətl elesin Yefremi-sordar,
 Bu qan ki, axıtdın tutacaqdır səni naçar,
 Hərçəndi ki, imdi gene bir yandaıı əkildin.
 
-Bilmərrə muradınca dolanmadı bu diinya,
+Bilmərrə muradınca dolanmadı bu dünya,
 Viranəyə döndərmədin İranı sərapa,
 Fikrin no idi, olmadı, səd şükr, mühəyya,
 Şövq ilə gedib, yəs ilə İrandan əkildin.

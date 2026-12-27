@@ -134,7 +134,7 @@ Onu vicdan oynaşı...
 
 Sən ey müqəddəs ana!
 Nə yazsam azdır sana.
-Ruhuna güidü gündüz,
+Ruhuna güldü gündüz,
 Şeriıni gül kimi düz
 Səhər-səhər yaxana!
 

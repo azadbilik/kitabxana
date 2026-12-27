@@ -26,7 +26,7 @@ Naqisləre təklif eləmin eşq rümuzun,
 “Əbcəd” deyi, hər tifli bu, irşadə gətirməz.
 
 Məhbus elə zülfundə könül mürğünü, yoxsa,
-Divaneyi-qəm tabırn qəllade gətirməz.
+Divaneyi-qəm tabım qəllade gətirməz.
 
 Hərçənd dedin, Raci, de bu beyti mükəırər:
 Saqi, ne olubdur, məni bir yadə gətirməz.

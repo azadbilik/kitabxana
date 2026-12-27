@@ -24,7 +24,7 @@ Səbəb olacaqdır bir geniş hərbə
 Əyəcək yüksələn o qanadları!..
 
 Əyəcək bilirəm, məndədir qüvvət,
-Biriikdə can bulur hər qərib niyyət.
+Birlikdə can bulur hər qərib niyyət.
 Ey cəbini*Qərbin, sizdəsə, əlbət, Hikmətin ən qorxunc aparatları.
 
 Məndə də möhtəşəm, əlçatmaz vüqar,

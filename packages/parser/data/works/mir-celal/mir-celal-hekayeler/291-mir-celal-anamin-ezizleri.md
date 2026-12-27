@@ -78,7 +78,7 @@ Partbüronun katibi hirsləndi:
 
 – Papağın yoxdur, başın var ki?
 
-Salman pörtmiiş halda anasının yanına gələndə Fərzi xanım onu danladı:
+Salman pörtmüş halda anasının yanına gələndə Fərzi xanım onu danladı:
 
 – Qonşu qızlar ilə işin olmasın.
 

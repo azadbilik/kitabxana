@@ -140,4 +140,4 @@ Zeynəb alaq vuran qızlara doğru qaçdı.
 
 Qız təlaş içində onun üzünə baxdı. İmran Nərgizin qızardığını, sinəsinin tez-tez qalxıb-endiyini gördü. İmran dəsmalını çıxardıb alnını sildi. Nərgiz qolundakı saata baxdı:
 
-– Mən geçikirəm, sağ olun, gərək ikinci növbəyə qədər dərsə qayıdarn. İmran özünü ələ almamış, Nərgiz arxın üstündəki söyüd ağaclarının arasında gözdən itdi.
+– Mən geçikirəm, sağ olun, gərək ikinci növbəyə qədər dərsə qayıdam. İmran özünü ələ almamış, Nərgiz arxın üstündəki söyüd ağaclarının arasında gözdən itdi.

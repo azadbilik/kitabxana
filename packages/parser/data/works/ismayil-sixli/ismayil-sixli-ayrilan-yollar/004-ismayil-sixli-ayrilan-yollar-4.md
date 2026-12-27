@@ -76,7 +76,7 @@ Arabir bəzi adam inciyəcəkdir,
 
 Müftəxor mollaları yandıracaqdır..."
 
-Cavanlar ona əl çalar. qocalar narazılıqla başlarını bulayar, "bu kişi qızını niyə özbaşına buraxıb?" – deyərdilər. Az sonra kənd arasında pıçildaşmağa, Sayalının haqqında cürbəcür sözlər danışmağa başladılar: dünən gecə filan yerdən keçirdi, filankəsin oğlu ilə mazaqlaşırdı. Sayalı isə rayon mərkəzində açılan altı aylıq müəllimlər knrsuna getməyə hazırlaşırdı. Ancaq bu, ona müyəssər olmadı.
+Cavanlar ona əl çalar. qocalar narazılıqla başlarını bulayar, "bu kişi qızını niyə özbaşına buraxıb?" – deyərdilər. Az sonra kənd arasında pıçildaşmağa, Sayalının haqqında cürbəcür sözlər danışmağa başladılar: dünən gecə filan yerdən keçirdi, filankəsin oğlu ilə mazaqlaşırdı. Sayalı isə rayon mərkəzində açılan altı aylıq müəllimlər kursuna getməyə hazırlaşırdı. Ancaq bu, ona müyəssər olmadı.
 
 Bir axşam evə gələrkən, atasının yanında cavan, suyuşirin bir oğlan gördü. O, qonağa qulluq elədi, çay-çörək verdi. Gecədən xeyli keçdi. Qonaq getmədi. Atası Sayalını yanına çağırdı.
 

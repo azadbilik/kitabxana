@@ -328,7 +328,7 @@ Adamlar maraqlanıb irəli oturdular. Bəziləri tələsik pıçıldaşdı: "Üz
 
 – Bu dünyada hər kəsin bir etiqadı, bir əqidəsi var. Biri Qurana, biri İncilə itaət edir, biri təbiəti, maddəni üstün tutur, biri də bunlara inanmır, quru bir heçə ürək bağlayır... - Pəncərəyə işarə ilə açıq göyü göstərdi: - Ona bax! Əvvəli, axırı olmayan göyə etiqad bağlayır, ayəsini, hədisini ayazlı, buludlu göylərdə oxuyur... - Səttarzadə susdu. Söhbətinin sanki uzun çəkdiyini görüb badəni yerə qoydu: - Mən də bir cür adamam. Övladıma əqidəmi hədiyyə, cehiz verirəm! - Qoca xanəndə kitabı göyə qaldırdı. Ona baxan gözlərə sanki cavab olaraq daha da qaim səsləndi:
 
-– Bunun adı məbəbbətdir. Deyəcəksiniz əsil məhəbbət kitabda niyə? Onu üzük ilə bir yaylıq, bir dəstə gül ilə göstərirlər. Düzdür, əsil məhəbbət həyatdadır. Ancaq bu kitabda əbədi həyat olmuş bir məhəbbət oxunur. Nədənsə mən, Səttarzadə kitabı daha da göyə qaldırdı. Övladına baxıb öyünən analar kimi baxdı, gözlərində fərəh parladı, yanaqlarında təbii bir həyəcan qızardt.
+– Bunun adı məhəbbətdir. Deyəcəksiniz əsil məhəbbət kitabda niyə? Onu üzük ilə bir yaylıq, bir dəstə gül ilə göstərirlər. Düzdür, əsil məhəbbət həyatdadır. Ancaq bu kitabda əbədi həyat olmuş bir məhəbbət oxunur. Nədənsə mən, Səttarzadə kitabı daha da göyə qaldırdı. Övladına baxıb öyünən analar kimi baxdı, gözlərində fərəh parladı, yanaqlarında təbii bir həyəcan qızardt.
 
 – Nədənsə mən bunu görürəm. Məhəbbət üçün nə üzüyü, nə çiçəyi, nə ayrı əlaməti deyirəm. Bu kitab: bu, dostlar bilir, bu kitab yalnız məhəbbət deyil. Bax, o göydə ay, günəş gözəldir. Məhəbbət də öz mənasında...
 
