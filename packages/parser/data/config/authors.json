@@ -6899,5 +6899,10 @@
   {"slug": "hemid-sirvani", "nameAz": "Həmid Şirvani", "nameRu": "Хамид Ширвани", "nameEn": "Hamid Shirvani", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "cemal-gencevi", "nameAz": "Cəmal Gəncəvi", "nameRu": "Джамал Гянджеви", "nameEn": "Jamal Ganjavi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
   {"slug": "osman-maragayi", "nameAz": "Osman Marağayi", "nameRu": "Осман Мараги", "nameEn": "Osman Maraghi", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
-  {"slug": "fexr-maragayi", "nameAz": "Fəxr Marağayi", "nameRu": "Фахр Мараги", "nameEn": "Fakhr Maraghi", "type": "POET", "period": "XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []}
+  {"slug": "fexr-maragayi", "nameAz": "Fəxr Marağayi", "nameRu": "Фахр Мараги", "nameEn": "Fakhr Maraghi", "type": "POET", "period": "XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "sededdin-lecami", "nameAz": "Sədəddin Ləcami", "nameRu": "Сададдин Леджами", "nameEn": "Sad al-Din Lajami", "type": "POET", "period": "XII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "ibn-xetib-gencevi", "nameAz": "İbn Xətib Gəncəvi", "nameRu": "Ибн Хатиб Гянджеви", "nameEn": "Ibn Khatib Ganjavi", "type": "POET", "period": "XII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "kemaleddin-ebheri", "nameAz": "Kəmaləddin Əbhəri", "nameRu": "Камаладдин Абхари", "nameEn": "Kamal al-Din Abhari", "type": "POET", "period": "XII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "kemal-ibn-eziz", "nameAz": "Kəmal ibn Əziz", "nameRu": "Камал ибн Азиз", "nameEn": "Kamal ibn Aziz", "type": "POET", "period": "XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []},
+  {"slug": "zeki-ekkaf", "nameAz": "Zəki Əkkaf", "nameRu": "Заки Аккаф", "nameEn": "Zaki Akkaf", "type": "POET", "period": "XII–XIII əsr", "writingLangs": ["FA"], "wikipedia": {}, "wikidata": null, "collections": []}
 ]
