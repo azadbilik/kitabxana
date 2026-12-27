@@ -59,6 +59,15 @@ export interface WorkFilters {
   form?: string;
 }
 
+/**
+ * The filters a works list offers: under an author only those that leave something, or every
+ * author links to a dozen empty lists and crawlers walk them all. The one in use always stays,
+ * so it can be switched off; `present` is undefined when there is no author, or it is not known.
+ */
+export function offeredFilters(all: readonly string[], present: readonly string[] | undefined, active?: string) {
+  return present ? all.filter((f) => f === active || present.includes(f)) : [...all];
+}
+
 export interface AuthorFilters {
   type?: string;
   century?: number;

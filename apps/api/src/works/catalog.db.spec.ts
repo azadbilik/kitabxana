@@ -57,6 +57,8 @@ describe.skipIf(!url)('the homepage catalog tiles', () => {
   it('count what the list each tile opens counts', async () => {
     let before!: Awaited<ReturnType<typeof counts>>;
     let after!: Awaited<ReturnType<typeof counts>>;
+    let filters!: Awaited<ReturnType<WorksService['authorFilters']>>;
+    let hiddenFilters!: typeof filters;
 
     await prisma
       .$transaction(
@@ -112,6 +114,8 @@ describe.skipIf(!url)('the homepage catalog tiles', () => {
           await work({ form: 'QASIDA', collectionId: divan.id, order: 2 });
 
           after = await counts(tx);
+          filters = await serviceOn(tx).authorFilters(author.slug);
+          hiddenFilters = await serviceOn(tx).authorFilters(hidden.slug);
           throw new Rollback();
         },
         { timeout: 60_000, maxWait: 20_000 },
@@ -135,6 +139,11 @@ describe.skipIf(!url)('the homepage catalog tiles', () => {
       PLAY: 0,
     });
     expect(added('tiles')).toEqual(added('lists'));
+    // The author's page offers exactly the filters whose lists the works above were added to
+    const filled = (keys: readonly string[]) => keys.filter((key) => added('lists')[key] > 0).sort();
+    expect(filters.forms.sort()).toEqual(filled(FORMS));
+    expect(filters.genres.sort()).toEqual(filled(GENRES));
+    expect(hiddenFilters).toEqual({ genres: [], forms: [] });
     // And on the library as it stood: every tile is its list's total
     expect(before.tiles).toEqual(before.lists);
   }, 90_000);

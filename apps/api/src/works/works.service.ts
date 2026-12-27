@@ -823,6 +823,26 @@ export class WorksService implements OnApplicationBootstrap, OnApplicationShutdo
   }
 
   /**
+   * The genres and forms that leave something of an author's works list (books=whole): what
+   * readers can see, a book in parts under the genre and form of its first part, as findAll has it
+   */
+  async authorFilters(authorSlug: string): Promise<{ genres: string[]; forms: string[] }> {
+    const books = await this.wholeBookIndex();
+    const rows = await this.prisma.work.groupBy({
+      by: ['genre', 'form'],
+      where: {
+        status: 'PUBLISHED',
+        author: { slug: authorSlug, status: 'PUBLISHED' },
+        OR: [{ collectionId: null }, { collection: { isWhole: false } }, { id: { in: books.map((b) => b.firstId) } }],
+      },
+    });
+    return {
+      genres: [...new Set(rows.map((r) => r.genre))],
+      forms: [...new Set(rows.flatMap((r) => r.form ?? []))],
+    };
+  }
+
+  /**
    * Published counts for the homepage catalog: works by form and genre, authors by type. Each
    * count is the total of the works list its tile opens (books=whole): what readers can see
    * (VISIBLE_WORK), and a book that is one work in parts (Collection.isWhole) once, under the form
