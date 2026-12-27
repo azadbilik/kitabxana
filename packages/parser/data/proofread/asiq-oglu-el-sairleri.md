@@ -9,7 +9,7 @@ Düşüb eşq oduna yanıb ağlaram
 
 Şam-səhər adını söylərəm əzbər
 Sənə can qurbandır, ey mələk mənzər
-Keçən halımı eylədim dəftər
+Keçən hallarımı eylədim dəftər
 Oxuyub-oxuyub qanıb ağlaram
 
 Yolunda keçmişəm baş ilə candan

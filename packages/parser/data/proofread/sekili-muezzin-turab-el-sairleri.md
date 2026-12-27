@@ -36,11 +36,11 @@ Dağıldı dağarları hərə bir yana,
 Vay günüdür müsəlmana vay günü
 
 Qəzavatə hücum etdi yüzümüz,
-Ah vay oldu axırımız günümüz,
+Ax vay oldu axırımız günümüz,
 Heyf zaya getdi gözəl dinimiz,
 Vay günüdür müsəlmana vay günü
 
-Yığdı baş-bilənni tökdü qalaya,
+Yığdı baş-biləni tökdü qalaya,
 Düşdük müsibətə yaman bəlaya,
 Baxmadılar ata ana balaya,
 Vay günüdür müsəlmana vay günü
@@ -63,7 +63,7 @@ Haqq özüdür bu işlərin paxırı,
 Sirkəni döndərib verir çaxırı,
 Vay günüdür müsəlmana vay günü
 
-Qalmadı aləmdə bazı yazanı,
+Qalmadı aləmdə yazı yazanı,
 Nə göydə uçanı nə yerdə gəzəni,
 Miskin Turab necə versin azanı,
 Vay günüdür müsəlmana vay günü

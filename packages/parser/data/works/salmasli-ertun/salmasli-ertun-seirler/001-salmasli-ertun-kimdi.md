@@ -18,7 +18,7 @@ Ora çəkib quran kimdi
 
 Haqq qulların öz vətəni
 Bənd eylər yoldan ötəni
-Dəryanın üzündə qotanı
+Dərya üzündə qotanı
 Onu qoşan sürən kimdi
 
 Adam oğlu mat qalanda

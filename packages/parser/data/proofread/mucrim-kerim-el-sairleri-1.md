@@ -1,26 +1,26 @@
 @@ 254
 
-# Yalvarım ağa
+# Yalvarım ona
 
-Bunda kim var, dirəm, yar vəfadarım ağa,
-Çəkibən xəlvətə bir sirr açım əsrarım ağa,
-Göstərim dağ-ü dilim, söyləyim azarım ağa,
-Hanı bir dərd bilən, bir para yalvarım ağa.
+Munda kim var, deyim, yar vəfadarım ona,
+Çəkibən xəlvətə bir sirr açım əsrarım ona,
+Göstərim dağ-ü dilim, söyləyim azarım ona,
+Hanı bir dərd bilən, bir para yalvarım ona.
 
-Qibləndən qaşları yay gəlsə ya döndərdi məni,
+Qiblədən qaşları yay kilsəyə döndərdi məni,
 Ay kimi əhli-şəhr bir-birə göstərdi məni,
 Ah kim əkdi bu bidərdlərin dərdi məni,
-Hanı bir dərd bilən, bir para yalvarım ağa.
+Hanı bir dərd bilən, bir para yalvarım ona.
 
 Pəri tələtli sənəm çox, vəli adamlığı yox,
 Başədək bir kəs ilən həmrəh-ü həmdəmliyi yox,
 Eylisə mehr-ü vəfa zərrəcə möhkəmliyi yox,
-Hanı bir dərd bilən, bir para yalvarım ağa.
+Hanı bir dərd bilən, bir para yalvarım ona.
 
 Haçanadək qəm-i hicranə düşüm, qəmdə ölüm,
-Ruzi-vüsalinə onun yetməsə, ol dəmdə ölüm,
-Dəyməyin Mücrim Kərimə, qoy məni, ölsəm də ölüm,
-Hanı bir dərd bilən, bir para yalvarım ağa.
+Ruzi-vəslinə onun yetməsə, ol dəmdə ölüm,
+Dəymə Mücrim Kərimə, qoy məni, ölsəm də ölüm,
+Hanı bir dərd bilən, bir para yalvarım ona.
 
 @@ 255
 
@@ -68,7 +68,7 @@ Nə deyirsən (Kərim), cana yetişsəm.
 # Təcnis: Səhər-səhər günəş pərtov salanda
 
 Səhər-səhər günəş pərtov salanda
-İstər ki səmadan ay ayaza qarşı.
+İstər ki səmadan ayaza qarşı.
 Gah münəvvər olur, artırır kamal,
 Gah özün itirir ayaza qarşı.
 
@@ -80,7 +80,7 @@ Mənsur tək çəkildim, dərində qaldım,
 Kəlbək tək yaslandım, dərində qaldım,
 Gecələr sızlaram ayaza qarşı.
 
-Qövsi-qüzehdə yay ilan oldu,
+Qövsi-qüzehində yay ilan oldu,
 Zülfün dal gərdəndə yay ilan oldu,
 Qış nər sövdasında yay ilan oldu,
 Bülbül nalə edər ayaza qarşı.
@@ -88,7 +88,7 @@ Bülbül nalə edər ayaza qarşı.
 Gir bağa kəşt ilə olanda yarəhi,
 Ərz-i halım yara olanda yarəhi,
 Özün Sultan Mahmud olanda yarəhi,
-(Kərim)də oxşat ayaza qarşı.
+(Kərim)i də oxşat ayaza qarşı.
 
 # Dol arvad
 
@@ -97,7 +97,7 @@ Nə də baxmaz o Mövlaya dol arvad.
 Gəzər qonşuları, xəbər örgənər,
 Onları ölkəyə yaya dol arvad.
 
-İşlərə can verməz, gündəlin yatar,
+İşlərə can verməz, köndələn yatar,
 Dolusun yeyibən, boşların atar,
 Arpanı, buğdanı gizlincə satar,
 Verər əməyi zaya dol arvad.
@@ -105,7 +105,7 @@ Verər əməyi zaya dol arvad.
 @@ 258
 
 Dol arvad alanlar bixəyal olur,
-Dol arvadda qəribə-qəribə hal olur,
+Dol arvadda qərib-qərib hal olur,
 Gecə-gündüz işi qil-ü-qal olur,
 Salar səni bir davaya dol arvad.
 
@@ -145,7 +145,7 @@ Barilahi, sən məni qurtar.
 Gəldikcə möhnətim gün-bəgün artar,
 Dərd çəkməyə ğəmküsarım olaydı.
 
-Gecələr nalım ərşə dayandı,
+Gecələr naləm ərşə dayandı,
 Biçarə (Kərim) oduma yandı,
 Şahbaz-ı aləm məndən usandı,
 Səbr etməkdə bir qərarım olaydı.
@@ -157,14 +157,14 @@ Səni bir gün o dildara yetirərəm.
 Ağlayıb növhə etmə şivəni,
 Şahqubad o sərdara yetirərəm.
 
-Bilirəm ğəribin aldı qərarın,
+Bilirəm ğəriblik aldı qərarın,
 Çəkəcəksən hələ dərdini yarın,
 Kəsilib səbri bülbül zarın,
 Fəsli-bahar o gülzarə yetirərəm.
 
 @@ 260
 
-(Kərim) halım xeyli pərişan,
+(Kərim)əm halım xeyli pərişan,
 Əridi cismimi atəşi-hicran,
 Hansı dünyada yoxdu bir insan,
 Diyə kim səni yarə yetirərəm.
@@ -179,20 +179,20 @@ Zərəfşan kəmər incə miyanə.
 Gəlməyib dünyaya sən kimi dilbər,
 Gülbərg ləblərin yaquta bənzər,
 Dolanım başına, ey pəri-peykər,
-Zülfünə səhərlər eyləmə şanə.
+Zülfünə sübhlər eyləmə şanə.
 
 Pərişan tellərin aldı qərarım,
 Mayılam hüsnünə, sevgili yarım,
 Çeşmi-siyahımsan, lalə üzarım,
-Olaym heyran sən kimi cana.
+Olayım heyran sən kimi cana.
 
-Şahbaz-ı aləmsən, mən səni biləm,
-Düşübən topraqa yolqədə olam,
-Danəyi-xalına qurbanı olam,
+Şahbaz-ı aləmsən, mən səni billəm,
+Düşübən topraqa yolunda ollam,
+Danəyi-xalının qurbanı ollam,
 Qəbul eylə sən şah-ı zamanə.
 
 Cəmalın artıq şəms-ü qəmərdən,
-Yolqədə keçmişəm canilə sərdən,
+Yolunda keçmişəm canilə sərdən,
 Biçarə (Kərim)i salma nəzərdən,
 Əgərçə kafirəm, gəldim imanə.
 
@@ -219,10 +219,10 @@ Məcnun olub bu dağlara düşübdür.
 
 Eşitmişəm bir neçə əhvalını,
 Bir özgəyə əhd-i vəfa qılmısan.
-Tərk eyləyib yar vəfadarlığın,
+Tərk eyləyib yar vəfadarını,
 Rəqib ilə zövq-ü səfa qılmısan.
 
-Əcəbdir bu sən kimi dildardən,
+Əcəbdi bu sən kimi dildardən,
 Yarını fərq etmədin əğyardən,
 Canım alıb bu cism-i bimardən,
 Hər yetənə xeyr dua qılmısan.
@@ -236,12 +236,12 @@ Ta olasan dərdli könül dəvası,
 Yoxsa gedib ğeyrə dəva qılmısan.
 
 Heç yox imiş səndə vəfa, diyanət,
-Belə olub dost aşina siyaqət,
+Belə olı dost aşina siyaqət,
 Tərk eyləmək mən fəqiri nə hacət,
 Məlum ki bir özgə həva qılmısan.
 
-Dediyincə bəyətkəz var imiş,
-Mətləbkəz bir özgə dildar imiş,
+Dediyincə beyətiniz var imiş,
+Mətləbiniz bir özgə dildar imiş,
 (Kərim) sənə rəqib əğyar imiş,
 Axır məni belə cüda qılmısan.
 
@@ -266,7 +266,7 @@ Salubən cisminə şərarı gedibdir.
 
 # Gəlmədi
 
-Ey ağalar, könlümü çapdı əlmlər,
+Ey ağalar, könlümü çapdı ələmlər,
 Sultanım, sərdarım, ağam gəlmədi.
 Dərdü ğəm tapdağı olmuşam həmin,
 Göz qaldı yollarda sonam gəlmədi.
@@ -283,7 +283,7 @@ Can çıxınca dedik: balam gəlmədi.
 
 # Kim ola
 
-Fələyin əlindən qılan ah-ü zar,
+Fələk əlindən qılan ah-ü zar,
 Biri mənəm, biri, ya rəbb, kim ola.
 Gül rüxsarına çəkən intizar,
 Biri mənəm, biri, ya rəbb, kim ola.

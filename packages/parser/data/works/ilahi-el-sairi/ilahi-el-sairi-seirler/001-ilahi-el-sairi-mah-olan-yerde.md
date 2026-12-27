@@ -33,5 +33,5 @@ Xətadır çah olan yerdə
 
 Şəha mən' etmə qapından
 İlahi dad idub gəlsə
-Ki ki ki dad işidlər
+Ki ki ki dad işidəllər
 Ulu dərgah olan yerdə

@@ -17,7 +17,7 @@ Axırda məni yüz min bəlaya saldın,
 Ayrı saldın vətənimdən, elimdən,
 Gör götürüb hardan harayə saldın
 
-Əlindən vallahi könlüm xoş olmaz,
+Əlindən vallahi günüm xoş olmaz,
 Eylədiyin mənə yaxşı iş olmaz,
 Nə ata, nə ana, nə qardaş olmaz,
 Hamısından məni irayə saldın
@@ -33,9 +33,9 @@ Di görüm, neylədim sənə aqanmaz?
 Məni satlıq edib sədayə saldın
 
 Məgər sənin yoxdur qorxun Xudadan,
-Nə istərsən, bilmən, mən binəvadan,
+Nə istərsən, bilməm, mən binəvadan,
 Yetim qoydun məni atadan, anadan,
-Həm qohum-qardaşdan uzayə saldın
+Həm qonum-qardaşdan uzayə saldın
 
 Kimə edim, bilmən, səndən şikayət,
 Mənimlən başlıyıbsan bunca ədavət,
@@ -47,9 +47,9 @@ Xalqın bir dərdin yüz dərd edərsən,
 İndən belə dəxi nə şərt edərsən,
 Sağalmaz dərdimi dəvayə saldın
 
-Hər kəs görsə məni, divanə dir,
-Çoxları sevinib biganə dir,
-İndən sonra hamı pərvanə dir,
+Hər kəs görsə məni, divanə deyir,
+Çoxları sevinib biganə deyir,
+İndən sonra hamı pərvanə deyir,
 Canımı yandırıb çirayə saldın
 
 Şikəstəxatirin bəxti qaradır,

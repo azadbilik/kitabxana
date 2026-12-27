@@ -17,8 +17,8 @@ Bir saat görməsəm bil ki, ölərəm,
 Qarşıma gəlibən gör necə gəlin.
 
 Adam olub dilə kimi tutasan,
-İgid kimi mətləbinə yetəsən,
-Gecələrdə yanmadacan yatasan,
+İgid kimi mətlubuna yetəsən,
+Gecələrdə yanımdaca yatasan,
 Qol boyun sarmaşıb doyunca gəlin.
 
 Əli dir mən ha səndən doymanam,

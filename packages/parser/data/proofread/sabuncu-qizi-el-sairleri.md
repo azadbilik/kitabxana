@@ -82,7 +82,7 @@ Fürsət əldə ikən həman varıb gör,
 Arzum səndədir qara donlu Beytullah
 
 Abi-zəmzəm Beytullahdan aşağı,
-Yalabır belində sırma qurşağı,
+Yalabır (?) belində sırma qurşağı,
 Qapusı gümüşdür, altun işiki,
 Arzum səndədir qara donlu Beytullah
 
@@ -105,7 +105,7 @@ Arzum səndədir qara donlu Beytullah
 
 Abi-zəmzəm Kəbə önündə bir quyu,
 İçdə canın şəfa bulsun, yat uyu,
-Hər yarı düşkədə görüban yürü,
+Hər yarı düşündə görüban yürü,
 Arzum səndədir qara donlu Beytullah
 
 Əmir hac gətirər altun ələmi,
@@ -145,9 +145,9 @@ Yarın şəfaət eylər Məhəmməd,
 Anda olub qalsam canıma minnət,
 Arzum səndədir qara donlu Beytullah
 
-Vəsfin kəsilər bilməz, sığmaz kənarə,
+Vəsfin kəslər bilməz, sığmaz kənarə,
 Yapılmış hərəmdə yeddi minarə,
-Gecə gündüz Allah rəhmət yağarə,
+Gecə gündüz Allah rəhmət yağarə (?),
 Arzum səndədir qara donlu Beytullah
 
 Varsam şol Qubeys dağına çıxsam,

@@ -18,8 +18,8 @@ Baxma rəqibin sözünə,
 Çox deyirlər yaman məndən
 
 Məni yara vüsul elə,
-İstər qapıda qul elə,
-Öp al elə qəbul elə,
+İstər qapında qul elə,
+Öp al ələ qəbul elə,
 Gəlsə kağız nihan məndən
 
 Murad şəmini söndürmə,

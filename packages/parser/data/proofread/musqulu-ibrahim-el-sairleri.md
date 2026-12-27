@@ -7,9 +7,9 @@ Yəqin bil saqidən şərab istəməz
 Məşuqə könlündə mürüvvət olsa
 Aşiqin bağrını kəbab istəməz
 
-Cəhd ilə aşiqi kamala yetər
-Rəqibi küyündən zavala yetər
-Mən təki xəstəni vüsala yetər
+Cəhd ilə aşiqi kamala yetir
+Rəqibi küyündən zavala yetir
+Mən təki xəstəni vüsala yetir
 Məgər gözəllər səvab istəməz
 
 Pərişan tellərin əssin bad olsun
@@ -42,6 +42,6 @@ Qərq oldum dəryaya bir kənarı yox
 Görəndə xof eylər adalar məndən
 
 İbrahim der Tərsa sevdim zalımı
-Fələk əkdi mənim qədd ü dalımı
+Fələk əydi mənim qədd ü dalımı
 Mən kimə söyləyim ərzi-halımı
 Küsü saxlayıb məlikzadələr məndən

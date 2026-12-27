@@ -4,7 +4,7 @@
 
 Əğyarı gəl ey dost, kənar et səni Tarı,
 Bir rəsmi-pəsəndidə şiar et səni Tarı,
-Bir yanma lütf ilə güzar et səni Tarı,
+Bir yanıma lütf ilə güzar et səni Tarı,
 Bir ləhzə kənarımda qərar et səni Tarı
 Bimünis ü zarəm,
 Dil xəstə fikarəm,
@@ -12,8 +12,8 @@ Bisəbr ü qərarəm,
 Mən aşiqi-zarəm,
 Fikri-dil bu aşiqi-zar et səni Tarı
 
-Hər nakəsi bilmə özgə aşiqi-sadiq,
-Həmsöhbət üçün tap özgə yar müvafiq,
+Hər nakəsi bilmə özünə aşiqi-sadiq,
+Həmsöhbət üçün tap özünə yar müvafiq,
 Həmcins gərəkdir ola həmcinsə mütabiq,
 Nacins ilə söhbət sənə ey dost nə layiq
 Sən bir büti-ziba,
@@ -32,7 +32,7 @@ Sərvərlərə sərvər,
 Bir lütfünü göstər,
 Ey şux, sitəmgər,
 Bəsdir bu cəfalər,
-Bir yanma lütf ilə güzar et səni Tarı
+Bir yanıma lütf ilə güzar et səni Tarı
 
 Yüz xanəi-zərrin ola sənsiz nə səfası,
 Yüz mənzili-müşkin ola sənsiz nə səfası,
@@ -58,8 +58,8 @@ Fikri-dil bu aşiqi-zar et səni Tarı
 
 # Xoruz
 
-Yatardıq ağacda şad, bipərva,
-Nə gəldi düşdük bəlaya, xoruz
+Yatardın ağacda şad, bipərva,
+Nə gəldi düşdün bəlaya, xoruz
 Belə sualından eylə əstəğfürullah,
 Haşa sual olmaz qəzaya, xoruz
 
@@ -69,7 +69,7 @@ Küll nəfsin zaiqətül-mövt olur,
 Ümid yoxdur bu gündən fərdaya, xoruz
 
 Tavus cilvəli gülgünə libas,
-Bu günkə heç etmədin sən qiyas,
+Bu gününə heç etmədin sən qiyas,
 Deyirdin ayılın, ya əyyühən-nas,
 Yetirdi fəryadın səmaya, xoruz
 
@@ -78,7 +78,7 @@ Neçə padşahlar Cəmşid ilə Cəm,
 Onları da sənin tək bu təğ-i-sitəm,
 Cəlladvəş verdi cəfaya, xoruz
 
-Əgər eşitməmisən, olursan təskin,
+Əgər eşitmisən, olursan təskin,
 "İza cəə əcəluhum" ayəsin,
 Zakir tək qəlbini tut mütməin,
 Gedərsən Cənnətül-məvaya, xoruz
@@ -87,7 +87,7 @@ Gedərsən Cənnətül-məvaya, xoruz
 
 # Olmaz
 
-Gəlində zühura nuri-təcəlla,
+Gələndə zühura nuri-təcəlla,
 Camalın tək münəvvər olmaz
 Gərdun hikmətindən çıxan aftab
 Zərrəcə sənə bərabər olmaz
@@ -99,7 +99,7 @@ Hər bəni-Adəmə müyəssər olmaz
 
 Kəmahi hüsnünə yetmədi idrak,
 Afəti-çeşmindən oldum xofnak,
-Ey gözü cəllad, şahi-qəzəbnak,
+Ey gözü cəlladım, şahi-qəzəbnak,
 Sən kimi Zakirə sitəmkər olmaz
 
 # Gəlin
@@ -111,7 +111,7 @@ Məcnun oldum düşübən vadiyi-səhraya gəlin,
 Nə gəlin və nə gəlin zinət və zibaya gəlin
 
 Xoş gülüş, xoş danışıqdır, məzəli cümlə sözü,
-Xubi, xoş xəsləti, xoş mahi-münəvvərdi üzü,
+Xuyi xoş, xəsləti xoş, mahi-münəvvərdi üzü,
 Üzülür can, üzülür gər süzülür ala gözü,
 Məzəli, çox məzəli, qəmzəli qayətdə özü,
 Ağ üzü gül yanağı lələi-həmraya gəlin
@@ -119,10 +119,10 @@ Ağ üzü gül yanağı lələi-həmraya gəlin
 @@ 085
 
 Saç uzun, gərdən uzun, qamətidir sərvi-rəvan,
-Qaş qara, göz piyalə, dişləridir, pistə dəhan,
+Qaş qara, göz piyalə, dişləri dür, pistə dəhan,
 Şux yanaq, lə'l dodaq, ləhcəsində canlar alan,
 Sinə meydan, məməsi qübbə, gözəl incə miyan,
-Dolu büt, canlı topuq, sərbəsər ağ maya gəlin
+Dolu bud, canlı topuq, sərbəsər ağ maya gəlin
 
 Qırmızı yaylıq əlində gül dəsmal, ləçəki,
 Sarı köynək geyinib cümlə (midaxil) ətəki,
@@ -146,7 +146,7 @@ Ağı ağ, qırmızısı lalə-i-əhmər kimidir,
 Əti ağ, əndamı ağ, sinəsi mərmər kimidir,
 Çəkilib qəddi onun sərvi-sənubər kimidir,
 Məmələr şəhd-şəkər, qəndi-mükərrər kimidir,
-Gəldi cənnət pərisi sən kimi o baya gəlin
+Gəldi cənnət pərisi sən kimi obaya gəlin
 
 @@ 086
 
@@ -160,7 +160,7 @@ Vermə gəl Tarı üçün Zakiri rüsvaya gəlin
 
 # Məndən
 
-Başına döndüyüm, ey nazlı dilbər,
+Başına döndüyüm, a nazlı dilbər,
 Gəlirmi guşuna sədalar məndən
 Belə bədzamanə, hiyləi-əğyar,
 Qorxuram səni də yad eylər məndən

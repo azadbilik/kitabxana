@@ -11,7 +11,7 @@ order: 13
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ey ağalar, könlümü çapdı əlmlər,
+Ey ağalar, könlümü çapdı ələmlər,
 Sultanım, sərdarım, ağam gəlmədi.
 Dərdü ğəm tapdağı olmuşam həmin,
 Göz qaldı yollarda sonam gəlmədi.

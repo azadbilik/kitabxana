@@ -15,7 +15,7 @@ status: DRAFT
 Əqlimi başımdan etdi təğyir
 Dilbər, sənin bu məstanə gözlərin
 Hər baxanda alır şirin canımı
-Bilmənəm nə susuyub qanə gözlərin
+Bilmən nə susuyub qanə gözlərin
 
 Qaşın eşq əhlinin qibləgahıdır
 Yüzün günəş, ruxun bədr mahıdır
@@ -25,7 +25,7 @@ Bənzər bir adlı sultanə gözlərin
 Səhər-səhər xumarlanıb süzülür
 Müjgan oxu şan bağrıma düzülür
 Hər qıya baxanda canım üzülür
-Kəndi bizi əl-amanə gözlərin
+Gətdi bizi əl-amanə gözlərin
 
 Könlüm quşu uçub qalxar havayə
 Rəhmin gəlsin sənin mən binəvayə

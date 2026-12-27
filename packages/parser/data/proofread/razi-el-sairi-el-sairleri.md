@@ -9,7 +9,7 @@ Aman Allah, yar əyləndi, gəlmədi
 
 Gələm dedi, vəd eylədi, getdi,
 Sözü xilaf oldu, vədədən ötdü,
-Səbəb nolldu, bizi yaddan unutdu,
+Səbəb noldu, bizi yaddan unutdu,
 Aman Allah, yar əyləndi, gəlmədi
 
 Badi-səba dost köyündən gələndə,
@@ -31,22 +31,22 @@ Aman Allah, yar əyləndi, gəlmədi
 
 # Mürəbbə
 
-Qanamıq məni, doğrusın deyim,
+Qınamın məni, doğrusın deyim,
 Məni yüz min dərdə salan yar budur
 Çox cəfasın çəkdim, vəslin görmədim,
 Həsrəti canımda qalan yar budur
 
 Axırında zay eylədi işimi,
 Təmam qan eylədi bu göz yaşımı,
-İdrak, fəhmi, əql-huşumu,
+İdrak, fəhmimi, əql-huşumu,
 Sevdası sərimdə qalan yar budur
 
 Çox olurdu aramızda ixtilaf,
-Gah urardıq məhəbbətdən ləf-kəf,
+Gah urardıq məhəbbətdən laf-kaf,
 Sonrası sözündə göründü xilaf,
 Hər bir sözü yalan olan yar budur
 
 Ey Razi, doğru yardan yol kəsmə,
-Yar aramışsan, rəqibdən dil kəsmə,
+Yaramamışsan, rəqibdən dil kəsmə,
 Ümidini qət' edibən əl kəsmə,
 Yenə çövrəsində dolan yar budur

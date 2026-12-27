@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Ey ağalar, sizə bir ərz eyləyim,
 Rövzeyi-rizvandan, huri-ğılmandan,
-Tərreyi-tərrari şümarə bənzər
+Tərreyi-tərrari şahmara bənzər
 Bu tur insandan belə canandan.
 
 Sinəsi mərmərdən, qədi ərərdən,

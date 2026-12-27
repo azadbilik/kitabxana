@@ -4,15 +4,15 @@
 
 Tərlan quşum itirmişəm, araram,
 Görüm bu dağların harasındadır
-Ağ üzündə xalın səfin söyləyim,
+Ağ üzündə xalın vəsfin söyləyim,
 İki əbruların arasındadır
 
 Çün müştaq olmuşam mən bu dilbərə,
 Vətənimdən çıxdım düşdüm çöllərə
-Qaşları qara kirpik qara göz qərə,
+Qaşlar qara kirpik qara göz qərə,
 Hesab o gözlərin qarasındadır
 
 Başına döndüyüm xasların xası,
 Heç canımdan çıxmaz yarın sevdası
-Keşişoğlu durur ki İran ölkəsi,
+Keşişoğlu, dur gəz İran ölkəsi,
 Gör bu vilayətin harasındadır

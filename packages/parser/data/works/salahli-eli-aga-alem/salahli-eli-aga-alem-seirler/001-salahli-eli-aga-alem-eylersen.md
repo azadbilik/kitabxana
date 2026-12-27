@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Dil mənə verübsən, könül ağyarə
 Bilmənəm ki sən nə xəyal eylərsən
-Bəs ki kəc nəzərsən, şux sitəmkar
+Bəs ki kəc nəzərsən, şux sitəmgər
 Qan edərsən gündə çox al eylərsən
 
 Zülfün şəbi-yəldə, cəmalındır ay
@@ -34,5 +34,5 @@ Ləblərini abi-zülal eylərsən
 
 Görməmişəm sənin kimi zalımı
 Odlayıb yandırdın pər ü balımı
-Aliməm bilirsən mənim halımı
+Aləməm bilirsən mənim halımı
 Əgər zülflərindən sual eylərsən

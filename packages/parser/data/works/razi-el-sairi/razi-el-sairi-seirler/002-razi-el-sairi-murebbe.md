@@ -11,22 +11,22 @@ order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Qanamıq məni, doğrusın deyim,
+Qınamın məni, doğrusın deyim,
 Məni yüz min dərdə salan yar budur
 Çox cəfasın çəkdim, vəslin görmədim,
 Həsrəti canımda qalan yar budur
 
 Axırında zay eylədi işimi,
 Təmam qan eylədi bu göz yaşımı,
-İdrak, fəhmi, əql-huşumu,
+İdrak, fəhmimi, əql-huşumu,
 Sevdası sərimdə qalan yar budur
 
 Çox olurdu aramızda ixtilaf,
-Gah urardıq məhəbbətdən ləf-kəf,
+Gah urardıq məhəbbətdən laf-kaf,
 Sonrası sözündə göründü xilaf,
 Hər bir sözü yalan olan yar budur
 
 Ey Razi, doğru yardan yol kəsmə,
-Yar aramışsan, rəqibdən dil kəsmə,
+Yaramamışsan, rəqibdən dil kəsmə,
 Ümidini qət' edibən əl kəsmə,
 Yenə çövrəsində dolan yar budur

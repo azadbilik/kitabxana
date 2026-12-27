@@ -31,6 +31,6 @@ Tutulub dörd tərəfi ləl kəharə qırmızı
 
 Dərdimə elə dəva ay yüzü ağ xalı qara
 Qoyma dünyada qalım bəxti qara halı qara
-Çox keçir aşiqin abı qara salı qara
+Çox keçir aşiqin ayı qara salı qara
 Bərcinin belə olub neylim iqbalı qara
-Yalvarım Tarı qıla təzəcə çarə qırmızı
+Yalvarım Tarı qıla tezlicə çarə qırmızı

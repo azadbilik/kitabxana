@@ -16,7 +16,7 @@ Ey ağalar, tarixlərdə görən var,
 Neçə-neçə şahlar gəlib gedibdir,
 Heç olmamış belə halı Tiflisin
 
-Kimsə qınanmasın iraqlı xanə,
+Kimsə qınanmasın İrakli xanə,
 Qoşun yetişdi, baxdı hər yanə,
 Adam gərək ölüşlərə dayanə,
 Dolmuş idi dağı-dalı Tiflisin
@@ -47,8 +47,8 @@ Anası uşağın atırdı düzə,
 Yandırırdı qəlbi, halı Tiflisin
 
 Erməni-Gürcünün qırx kilsəsin,
-Hesabı yox, mən söyləyim nəsin,
-Zalım düşmən çıxar tacağın göz səsin,
+Hesabı yox malın, söyləyim nəsin,
+Zalım düşmən çıxartcağın göz səsin,
 Meydanə töküldü malı Tiflisin
 
 Keşiş, mahrasa, qarı və qoca,

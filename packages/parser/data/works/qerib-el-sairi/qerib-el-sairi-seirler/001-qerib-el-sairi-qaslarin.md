@@ -16,8 +16,8 @@ Göründü gözümə maya qaşların,
 Dəryanı qaranı qapladı şövqün,
 Bənzər üç günlük aya qaşların
 
-Hüsnü cahana vurubdu tuğu,
-Yaz gül nicə artar bülbülün zövqü,
+Hüsnün cahana vurubdu tuğu,
+Yaz gəlincə artar bülbülün zövqü,
 Çaxdı dərunumu cəmalın şövqü,
 Əqlimi oğratdı zaya qaşların
 

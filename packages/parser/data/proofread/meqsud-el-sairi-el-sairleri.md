@@ -23,6 +23,6 @@ Ey ağalar, kimə dim bu sözi,
 Vallah, bu dərd məni alacaq oldu
 
 Mən çəkərəm işvə ilən nazını,
-Gəl gör canda artdı dərdi-əmrazın,
+Gəl gör canda artdı dərdi-əmrazını,
 Götür niqabın görüm yüzünü,
-Məqsud bu dərd ilən olacaq oldu
+Məqsud bu dərd ilən öləcək oldu

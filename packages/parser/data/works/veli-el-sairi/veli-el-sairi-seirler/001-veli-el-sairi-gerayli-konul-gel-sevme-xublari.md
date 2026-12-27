@@ -14,11 +14,11 @@ status: DRAFT
 ---
 Könül, gəl sevmə xubları
 Əzəlcə bay edər səni
-Alı qınağına gedər
-Laçın gözlüm deyər səni
+Əli qınağına gedər
+Laçın gözlüm didər səni
 
 Bivəfaya vermə əmək
-Ona bilər nan-u nəmək
+O nə bilir nan-u nəmək
 Dara düşəndə olmaz kömək
 Salıb bir gün gedər səni
 

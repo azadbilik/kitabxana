@@ -21,7 +21,7 @@ Barilahi, sən məni qurtar.
 Gəldikcə möhnətim gün-bəgün artar,
 Dərd çəkməyə ğəmküsarım olaydı.
 
-Gecələr nalım ərşə dayandı,
+Gecələr naləm ərşə dayandı,
 Biçarə (Kərim) oduma yandı,
 Şahbaz-ı aləm məndən usandı,
 Səbr etməkdə bir qərarım olaydı.

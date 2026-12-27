@@ -18,7 +18,7 @@ Nüh əflakə zarım getdi,
 Qıl ahımdan həzər, xanım
 
 Yarı qıldın bu gün məndən,
-Dolanaram ol səbəb kəndən,
+Dolanam ol səbəb kəndən,
 Küsübdür bu qulun səndən,
 Uman yerdən küsər, xanım
 
@@ -36,20 +36,20 @@ Qanlı yaşın tökər, xanım
 
 Məni qoyma bu giriyanda,
 Qalmışam xeyli dərmanda,
-Ol kəllə göz (Mirzə Xan)da,
+O kəllə göz (Mirzə Xan)da,
 Görübsən nə hünər, xanım
 
-Ərzim budur ol dövlətə,
-Hökm eyləyə görə yetə,
+Ərzim budur o dövlətə,
+Hökm eyləyə ğövrə yetə,
 Kim görübdür (bir övrətə)
 Dünyada (iki ər), xanım
 
 Götürmədin gülün xarın,
 Unutdun eşqi-bimarın,
 Güclü gücsüzün yarın
-Alır əldən məkr, xanım
+Alır əldən məgər, xanım
 
-Əbdal təki geymişəm şalı,
+Abdal tək geymişəm şalı,
 Olmuşam hicr pamalı,
 Qılsınlar dərdimi halı
 (Vəzirlər) (Mirzə)lər, xanım
@@ -69,7 +69,7 @@ Bilində zər kəmər, xanım
 Çeşmim əşkin tökə qaldı,
 Qədim qədin bükə qaldı,
 Raci həsrət çəkə qaldı,
-Ol bal ləbdən əmr, xanım
+Ol bal ləbdən əmər, xanım
 
 # Olsun
 
@@ -96,7 +96,7 @@ Sənə hər gündə qarğaram,
 @@ 091
 
 Döndərdin yaşımı çaya,
-Düşəsən sən ah-vaya,
+Düşəsən sən də ah-vaya,
 Qisas əlbəttə fərdaya,
 Qalmaz belə agah olsun
 
@@ -118,8 +118,8 @@ Baxma rəqibin sözünə,
 Çox deyirlər yaman məndən
 
 Məni yara vüsul elə,
-İstər qapıda qul elə,
-Öp al elə qəbul elə,
+İstər qapında qul elə,
+Öp al ələ qəbul elə,
 Gəlsə kağız nihan məndən
 
 Murad şəmini söndürmə,

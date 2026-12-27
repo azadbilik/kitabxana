@@ -21,7 +21,7 @@ Qurban olum siyah çeşmin məstinə,
 Məgər sən insafa gəldin, sevdiyim.
 
 Sabaha dək didələrim uyumazdı,
-Sənin rəqiblər qanımızdan doymazdı,
+Səg rəqiblər qanımızdan doymazdı,
 O zalımlar səni mənə qıymazdı,
 Sən eylədin vəfa, gəldin, sevdiyim.
 
@@ -35,7 +35,7 @@ Sən tazə qönçəsən, mən şeyda bülbül,
 Bu dərd məni öldürəcək, yəqin bil,
 Sən dərdimə şəfa gəldin, sevdiyim.
 
-Mən Qasımam, sinəm haqq kəlamı,
+Mən Qasımam, sinəm haqqın kəlamı,
 Şükür haqqa, yar eşitdi nalamı,
 Cəmalın şölləsi basmış aləmi,
 Düşmüş Qafdan Qafa gəldin, sevdiyim.

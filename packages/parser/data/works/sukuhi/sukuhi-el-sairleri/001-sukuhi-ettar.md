@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Dükan nə dükan, çar tərəf müşk mürdar,
+Dükan nə dükan, çar tərəf muşəki-mürdar,
 Nəsrullah Əttar
 Hər təblədə ədviyyə kəm, fəzlə bisyar,
 Nəsrullah Əttar
@@ -31,7 +31,7 @@ vəy xabdə xərgüş
 Ey hiyləsi çün rubah və vəy rüyəti kəftar,
 Nəsrullah Əttar
 
-Dörd canvara bənzər əcəb dal və qəhhar,
+Dörd canvara bənzər əcəb dal və qabağın,
 həm baş və ayağın
 Tısbağa və qurbağa və kərtənkələ və mar,
 Nəsrullah Əttar

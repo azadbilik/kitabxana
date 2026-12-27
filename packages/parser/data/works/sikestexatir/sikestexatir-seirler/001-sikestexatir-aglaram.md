@@ -49,18 +49,18 @@ Düşmənlərim xına qoyar dəstinə,
 
 Anam bacım gərək nazımı çəkə,
 Qonum-qonşu gərək göz yaşı tökə,
-İstəkliər nəşim üstə diz çökə,
+İstəklilər nəşim üstə diz çökə,
 Yüzün edə para-para ağlaram
 
 Sirrimi açmağa bircə sirdaş yox,
 Dərdimi deməyə bircə yoldaş yox,
 Kimim var deyəm, qohum-qardaş yox,
-Yalvarıb mən əğyarə ağlaram
+Yalvarıban mən əğyarə ağlaram
 
 Bilmən niyə bəxti qarə olmuşam,
 Hayva kimi saralıban solmuşam,
 Burda yalqız, qəmgin, məhzun qalmışam,
-Gahı gizli ki aşkarə ağlaram
+Gahı gizli gəh aşkarə ağlaram
 
 Nə qədər fəryad etdim, söz oldu yalan,
 Axırda olundu nahaqdan divan,

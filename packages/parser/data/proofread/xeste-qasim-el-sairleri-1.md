@@ -40,7 +40,7 @@ Dövrüm dolanım başına
 Şəmə pərvanələr kimi.
 
 Gəlmişəm qapına bu çağ,
-Sənin rəqiblər düşsün naçağ,
+Səg rəqiblər düşsün naçağ,
 Əlin ver əlimə, qaçaq
 Çölə biganələr kimi.
 

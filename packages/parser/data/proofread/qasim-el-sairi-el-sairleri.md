@@ -8,7 +8,7 @@ Qurban olum siyah çeşmin məstinə,
 Məgər sən insafa gəldin, sevdiyim.
 
 Sabaha dək didələrim uyumazdı,
-Sənin rəqiblər qanımızdan doymazdı,
+Səg rəqiblər qanımızdan doymazdı,
 O zalımlar səni mənə qıymazdı,
 Sən eylədin vəfa, gəldin, sevdiyim.
 
@@ -22,22 +22,22 @@ Sən tazə qönçəsən, mən şeyda bülbül,
 Bu dərd məni öldürəcək, yəqin bil,
 Sən dərdimə şəfa gəldin, sevdiyim.
 
-Mən Qasımam, sinəm haqq kəlamı,
+Mən Qasımam, sinəm haqqın kəlamı,
 Şükür haqqa, yar eşitdi nalamı,
 Cəmalın şölləsi basmış aləmi,
 Düşmüş Qafdan Qafa gəldin, sevdiyim.
 
 @@ 206
 
-# Təcnis: Əhəd, lə yəzəl, vahid, yəkta
+# Təcnis: Əhədü ləm yəzəl, vahid, yəkta
 
-Əhəd, lə yəzəl, vahid, yəkta,
+Əhədü ləm yəzəl, vahid, yəkta,
 Salma məni gözdən ayağa hərai,
 Müntəha qovruldum tənəli sözdən,
 Pərvanə tək yandım ayağa hərai.
 
 Sevdiyim al geymiş ələ yapışur,
-Bu sənin könlümüz ələ yapışur,
+Bu sınıq könlümüz ələ yapışur,
 Bizdə bir nişan var ələ yapışur,
 Məxnəs yapışur ayağa hərai.
 

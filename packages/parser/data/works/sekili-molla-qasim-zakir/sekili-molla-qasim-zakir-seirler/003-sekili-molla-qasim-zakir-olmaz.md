@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Gəlində zühura nuri-təcəlla,
+Gələndə zühura nuri-təcəlla,
 Camalın tək münəvvər olmaz
 Gərdun hikmətindən çıxan aftab
 Zərrəcə sənə bərabər olmaz
@@ -23,5 +23,5 @@ Hər bəni-Adəmə müyəssər olmaz
 
 Kəmahi hüsnünə yetmədi idrak,
 Afəti-çeşmindən oldum xofnak,
-Ey gözü cəllad, şahi-qəzəbnak,
+Ey gözü cəlladım, şahi-qəzəbnak,
 Sən kimi Zakirə sitəmkər olmaz

@@ -4,7 +4,7 @@
 
 Çərx fələk məni qıldın divanə
 Ayrı saldın yarı anıb ağlaram
-Gecə gündüz qan yaş tökən kirpikər
+Gecə gündüz qan yaş tökən kirpiklər
 Dəryaların mövcü sanıb ağlaram
 
 Məqalatı şirin sözü məzəli

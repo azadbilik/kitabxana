@@ -19,10 +19,10 @@ Yolçunu yoldan eylər bu gəlin.
 Bunun əsli fəriştə ya pəridir,
 Bir ah çəksəm dağı daşı əridir,
 
-Göydən enən bəlkə kiçik huridir,
+Göydən enən bəlkə göyçək huridir,
 Yolçunu yoldan eylər bu gəlin.
 
-Dodaqları şirin eylər söhbəti,
+Dodaqları şirin edər söhbəti,
 Üzün görmək iki dünya ləzzəti,
 Surəti göstərir bağ cənnəti,
 Yolçunu yoldan eylər bu gəlin.

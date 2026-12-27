@@ -15,10 +15,10 @@ status: DRAFT
 ---
 Eşitmişəm bir neçə əhvalını,
 Bir özgəyə əhd-i vəfa qılmısan.
-Tərk eyləyib yar vəfadarlığın,
+Tərk eyləyib yar vəfadarını,
 Rəqib ilə zövq-ü səfa qılmısan.
 
-Əcəbdir bu sən kimi dildardən,
+Əcəbdi bu sən kimi dildardən,
 Yarını fərq etmədin əğyardən,
 Canım alıb bu cism-i bimardən,
 Hər yetənə xeyr dua qılmısan.
@@ -30,11 +30,11 @@ Ta olasan dərdli könül dəvası,
 Yoxsa gedib ğeyrə dəva qılmısan.
 
 Heç yox imiş səndə vəfa, diyanət,
-Belə olub dost aşina siyaqət,
+Belə olı dost aşina siyaqət,
 Tərk eyləmək mən fəqiri nə hacət,
 Məlum ki bir özgə həva qılmısan.
 
-Dediyincə bəyətkəz var imiş,
-Mətləbkəz bir özgə dildar imiş,
+Dediyincə beyətiniz var imiş,
+Mətləbiniz bir özgə dildar imiş,
 (Kərim) sənə rəqib əğyar imiş,
 Axır məni belə cüda qılmısan.

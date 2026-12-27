@@ -23,12 +23,12 @@ Həmdəmsiz qalmışam belə səhrada,
 Nə münis tapılur, nə bir müsahib.
 
 Nə ağlayan ələ düşər, nə gülən,
-Tapılmaz bu pərdə bircə dil bilən,
+Tapılmaz bu yerdə bircə dil bilən,
 Səndə yarım tezlik ilən gəl, gələn,
 Bəlkə təsir edə şihabə saqib.
 
 Mənə indi xəyal olub məşğələ,
-Fikrim heyəti-mədən edir məsələ,
+Fikrim heyətimdən edir məsələ,
 Təsirindən zahir olur zəlzələ,
 Nücum-i bəxtimə baxır kəvakib.
 
@@ -43,7 +43,7 @@ Yüz kərə kərəmdən olsan bi-rəğbət,
 Həqiqət mən sənə rağibəm, rağib.
 
 Qəza hər rəhrovdə qurubdur damin,
-Ayağın bağlayır bəxtənin xamın,
+Ayağın bağlayır puxtənin xamın,
 Əcəl əjdahası açubdur kamın,
 Nə baş qoyacaq, nə quru qalib.
 

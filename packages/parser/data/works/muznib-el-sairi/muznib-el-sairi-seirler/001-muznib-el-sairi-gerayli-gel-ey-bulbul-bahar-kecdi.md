@@ -17,7 +17,7 @@ Nə ağlarsan, nə sızlarsan,
 Mövsümi-laləzar keçdi,
 Nə ağlarsan, nə sızlarsan
 
-Məskənindir gül bu dağı,
+Məskənindir gül budağı,
 Güzət gül açılan çağı,
 Yeri gəz dost gəzən bağı,
 Nə ağlarsan, nə sızlarsan

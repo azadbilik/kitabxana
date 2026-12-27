@@ -32,14 +32,14 @@ Oldu torpağilə ağuştə yeksər,
 Sən ilə yerində bərca müqərrər,
 Baxarsan şir tək hər yanə, dağlar
 
-Malkım deyənlər bala və pəstinə,
+Malikəm deyənlər bala və pəstinə,
 Nabud olub du çəkənlər üstünə,
 Gülgun tac geyib fərqi-məstinə,
 Biqeyd durmusan şahanə, dağlar
 
 Bulutlardan pərdə çəkib hər dəmdə,
 Hərgiz vəfa görməmisən adəmdə,
-Təmaşalar seyr etməmisən aləmdə,
+Təmaşalar seyr etmisən aləmdə,
 Baxdıqca gərdişi-dövranə, dağlar
 
 Abi-zülalından seyrabdır aləm,

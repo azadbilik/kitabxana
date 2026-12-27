@@ -1,7 +1,7 @@
 ---
 slug: bayatli-abbas-derdim
 sourceId: halle-35518-bayatli-abbas-t2
-titleAz: Dərdim
+titleAz: Dərdimi
 authorSlug: bayatli-abbas
 collectionSlug: bayatli-abbas-seirler
 originalLang: AZ_LATIN
@@ -13,9 +13,9 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Badi-səba, Yaradanın eşqinə
-Eylə nəhan, söylə yarə dərdimi
+Eldən nəhan, söylə yarə dərdimi
 Əmanət, əmanət, etməsin izhar
-Hər bir pərdə aşikarə dərdimi
+Hər bir yerdə aşikarə dərdimi
 
 Cavan, səndən ayrılalı gülmədim
 Gözdən axan qanlı yaşı silmədim

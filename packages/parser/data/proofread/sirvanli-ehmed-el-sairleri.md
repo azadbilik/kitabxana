@@ -10,18 +10,18 @@ Zülmət gedər işıq olar yanımız
 İmperator şahənşah və qiblə-gah
 Şövqi basıb misal-i xurşid mah
 Ərzimiz var qulluğuna padşah
-Rəhim ilə kim sənə gətirdik pənah
+Rəhm eylə kim sənə gətirdik pənah
 Hərki hərki olubdu divanımız
 
 Saqi qədəh başımıza gətdi lo
 Orus çaqmaq Nur Məhəmməd daş nərdə qo
 Toqquşdular Şirvandan çıxdı yelo
-Sahib hörmət boğus görk qaçqa çu
+Sahib hörmət Boğos Gevork qaçqa çu
 Kəsbər sənək olubdu dartanımız
 
 Çox qazandıq həftədə səkkiz çörək
 Naşir tuman biz arxalıq yoxdu körək
-Tucı bizi etdi xoruza yük
+Tucı bizi eylədi xoruza yük
 Uzun saqqal Məcnun yüzbaşı Mələk
 Sənlik nə var dirsən yamanımız
 
@@ -61,17 +61,17 @@ Həbs olubdu qələyi-zindanımız
 
 Kazım kəzzab kimi körk xənnası
 Yalan yerə and içüb oldu asi
-İcabətə yetməyib duası
+İcabətə yetişmədi duası
 Bürc uçub əzildi qabırğası
 Gör necə kəsdi anı Quranımız
 
 Polisəni dolandırır beş əmir
-Üç cümlədən biri Əllaf Nəsir
+O cümlədən birisi Əllaf Nəsir
 Bəzzaz Əli gecə gedir ev kəsir
-Ata kişi qoymayıbdı kim kəsir
+Ata kişi qoymayıbdı kəm-kəsir
 Ustakardır yallı ev heyvanımız
 
-Allah bizə çox görməsin Ağa bəyi
+Allah bizə çox görmə Ağa bəyi
 Çətin düşər bir belə divan bəyi
 Nə bitamə yumşaqdır yürəyi
 Nur Məhəmməd bək qapdı beli kürəyi
@@ -80,5 +80,5 @@ Yıxdı evü dağıtdı dükanımız
 Mürüvvətdirmi Əhməd təki kargəri
 Hardan versin bu qədər manatları
 On dörd şahı yoxdu dövləti vari
-İldə bir yol eyləməz at nobarı
+İldə bir yol eyləməz ət nobarı
 Gər olmasa Qurban və Bayramımız

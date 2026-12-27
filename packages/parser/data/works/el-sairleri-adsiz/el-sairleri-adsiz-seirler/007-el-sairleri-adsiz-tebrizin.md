@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Gör nə əcayib gülü var Təbrizin,
 Dil-dil ötən bülbülü var Təbrizin,
-Zində olan çox dəlisi var Təbrizin,
+Zində olan çox dəli var Təbrizin,
 Fitnəsi çoxdur, fe'li var Təbrizin.
 
 Təbriz özü cənnət rizvan kimi,
@@ -27,7 +27,7 @@ Səfahana deyiblər nisfi-cahan,
 Göz dikibdir Təbrizə gəl Aran,
 Şamaxı tək bol eli var Təbrizin.
 
-Gələk gedək xan bağına lalaya,
+Gəlin gedək xan bağına lalaya,
 Xanın qızı getdi bizi naləyə,
 Qurban olum onun kimi baləyə,
 Bağında hayva-huli var Təbrizin.
@@ -40,7 +40,7 @@ Pəncərələr baxır dağa, daşlara,
 Təbrizin dörd dövrəsi dağ-meşədi,
 İçində ki bəgdi, xandı, paşadı,
 Səkkiz min məhəllə, dörd min küçədi,
-Gör bazarı düz yolu var Təbrizin.
+Gör bazarı düz yol var Təbrizin.
 
 Çayları var Kür kimi, Araz kimi,
 Tutiləri ördək ilən qaz kimi,

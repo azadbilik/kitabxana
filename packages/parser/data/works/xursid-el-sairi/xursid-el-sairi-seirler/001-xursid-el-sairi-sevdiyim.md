@@ -22,7 +22,7 @@ Ustasından dəstur almış anaşlar,
 Quşlar nə diyarə getdi, sevdiyim
 
 Göydə süzən al və yaşıllı quşlar,
-Ağ appaq qular, qara qarquşlar,
+Ağ appaq qular, qara qartquşlar,
 Yolun qırağında əlvan çiçəklər,
 Çiçək nə diyarə getdi, sevdiyim
 
@@ -39,5 +39,5 @@ Bulaqlar nə diyarə getdi, sevdiyim
 
 Xurşidəm məndə girdim bu halə,
 İnçəldi qamətim, döndü hilalə,
-Şükr etdim Mövlayə gəldim bu alə,
+Şükr edim Mövlayə gəldim bu alə,
 Bu al nə diyarə getdi, sevdiyim

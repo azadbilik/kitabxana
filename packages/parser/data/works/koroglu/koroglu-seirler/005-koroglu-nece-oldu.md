@@ -23,7 +23,7 @@ Mən dəlini tutan günlər necə oldu
 
 Yenə saldın məni ah u vaylara,
 Yoxsul olan qulluq edər baylara
-Qolu bağlı atdırır yerdə çaylara,
+Qolu bağlı atdırırdın çaylara,
 Mən dəlini tutan günlər necə oldu
 
 Koroğluyam mən sözümü söylərəm,

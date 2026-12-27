@@ -7,13 +7,13 @@ Qara gözlüm gəzən yerdir bu yerlər
 Sək rəqiblər olsun yarəb şərmsar
 Əlim yardan üzən yerdir bu yerlər
 
-Mən gərək öpüm yarın ayağın
+Mən gərəkdir öpüm yarın ayağın
 Yada salmaz öz dutduğu dostağın
 İncə-incə qızıl gülün butağın
 Sağ əlilən üzən yerdir bu yerlər
 
 Əzəl başdan qara yazıldı yazım
-Qan ağlaram yara yetməz avarım
+Qan ağlaram yara yetməz avazım
 Xumar-xumar qıya baxan şəhnazım
 Qaşın gözün süzən yerdir bu yerlər
 
@@ -48,7 +48,7 @@ Sən ağlama mən ağlaram
 
 Bülbüllər geyinibdir ağı
 Sinəmə çəkdin dağı
-Hüsnünün çeşmim çırağı
+Hüsnün çeşmim çırağı
 Sən ağlama mən ağlaram
 
 @@ 038
@@ -60,34 +60,34 @@ Sən ağlama mən ağlaram
 
 # Bülbül
 
-Bu sevda oddur müşkül
+Bu sevda odudur müşkül
 Bəhəqqi surəi-İncil
 Nəcə səbr eyləsin dursun
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Düşüb Məcnun səhraya
 Könül bağlandı Mövlaya
 Baxarmı əhli dünyaya
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Tutub dilbər Xütən müşkin
 Görüb məst oldu min miskin
 Tökər baran kimi əşkin
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Fəğan eylər bu biçarə
 Nəcə səbr eyləsin nara
 Yetişsin huri kirdara
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 @@ 039
 
 Sənin bimar könlündən
 Gəl etmə zar könlündən
 Keçirmə yar könlündən
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Bu bülbül sübh ü şam ağlar
 Girib əfğan təmam ağlar
 Gecə gündüz müdam ağlar
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül

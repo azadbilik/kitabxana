@@ -20,7 +20,7 @@ On bir ayda bir yol gülən mən oldum
 Gecə gündüz zikr eylərəm Sübhanı
 Leyli-Məcnun, Şirin-Fərhad, bəs hanı
 Misir içində itirmişəm Zəlxanı
-Yusuf tək quyuda qalan mən oldum
+Yusuf tək çahda qalan mən oldum
 
 @@ 325
 
@@ -46,7 +46,7 @@ Malım yoxdur yara peşkəş bu candır
 İncü deyil, yaqut deyil, mərcandır
 Qolundakı qolbaqları qırmızı
 
-Mina dir Xırda, kisən qurşansın
+Mina dir Xırda, geysin qurşansın
 Səni sevən aşiq bağrı boşansın
 Alvan-alvan otaqları döşənsin
 Yanındakı yastıqları qırmızı

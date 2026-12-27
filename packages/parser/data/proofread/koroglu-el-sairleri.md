@@ -15,10 +15,10 @@ Utansın namərdi bəsləyən ana,
 Həzrət Əli kimi nərələr çəkən,
 İgidlərin bağır öpkəsin sökən
 Əyri qılınc çəkən qızıl qan tökən,
-Əsir kimə vur əllərin var olsun
+Əsirgəmə vur əllərin var olsun
 
-Meşədən enərkən çamlı dağından,
-Çəkinməyək haramidən yağıdan
+Meşədən enərkən çamlı dağıdan,
+Çəkinməyin haramidən yağıdan
 Səflər pozan düşmənləri dağıdan,
 Önündəki düşməndən xəbərdar olsun
 
@@ -26,7 +26,7 @@ Səflər pozan düşmənləri dağıdan,
 
 İgid odur öz özünü qaynada,
 Dava günü meydanda baş oynada
-Namusu qeyrəti verməyək bada,
+Namusu qeyrəti verməyin bada,
 Meydandan qaçana namus ar olsun
 
 # Qoç
@@ -41,19 +41,19 @@ Muxənnəsin özü nədir sözü nə
 Bir qoç igid düşmənin gözünə,
 Ucu almaz bıçaq olur sultanım
 
-Bir qoç igid bir ordüyə daldar,
-Qarı düşmən yasaqdardır soldadır
+Bir qoç igid bir orduya daldadır,
+Qarı düşmən yasaqdadır soldadır
 Qaçar qaçar rəqibini aldadır,
 Qaytmamış haçaq olur sultanım
 
 Türk atının kəhərindən kökündən,
-Qoçaq minər yüyrək kəndən yekindən
+Qoçaq minər yüyrəyindən yekindən
 @@ 267
 Bir qoç igid xəbər aldı bəyindən,
 Bədtər savaş haçaq olur sultanım
 
 Koroğlu deyir yarın qovğa qurulur,
-Qoç igidlər ol atı vurulur
+Qoç igidin ol atı vurulur
 Acıqlanır üzə qalxan bürünür,
 Sivrə qılınc yayaq olur sultanım
 
@@ -70,7 +70,7 @@ Xeyir duaçı olam, düşrəm ökə,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 Dava günü dəlilərim bu gündür,
-Sinəm üstə bu dağların dögündür
+Sinəm üstə bu dağlan dögündür
 Koroğlu deyir məhşər günü bu gündür,
 Göndərək türkmənlərdən xanlarım gəlsin
 
@@ -81,9 +81,9 @@ Göndərək türkmənlərdən xanlarım gəlsin
 Mənəm mənəm deyib dava qılanda,
 Ərəb atı qoç igidin günüdür
 At səkirdəndə nal qırılanda,
-Qabağında duran dayaq günüdür
+Qabağında duran dayın günüdür
 
-Yol yürürkən rast gəldiyim davada,
+Yol yürürkən rast gəldim davada,
 Kəllə dəyər nişan qalar arada
 Qanım qiyməti də olsa əgər iradə,
 Çərkəs peykan xədəng oxun günüdür
@@ -93,7 +93,7 @@ Aralığa quru dava salanda
 At yorulub yerdə yayan qalanda,
 Qara polad şol qılıncın günüdür
 
-Koroğlu gəl dilər savaş qurmağa,
+Koroğlu gəldilər savaş qurmağa,
 Qoçaqların muradını verməyə
 Kös nağara çalınır qan almağa,
 O şeyx oğlu şeyx Abbasın günüdür
@@ -114,7 +114,7 @@ Mən dəlini tutan günlər necə oldu
 
 Yenə saldın məni ah u vaylara,
 Yoxsul olan qulluq edər baylara
-Qolu bağlı atdırır yerdə çaylara,
+Qolu bağlı atdırırdın çaylara,
 Mən dəlini tutan günlər necə oldu
 
 Koroğluyam mən sözümü söylərəm,

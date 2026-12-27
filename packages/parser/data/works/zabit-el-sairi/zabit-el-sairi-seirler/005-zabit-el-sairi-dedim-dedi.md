@@ -32,6 +32,6 @@ Dedim: Açılıbdır cəmalın gülü
 Dedi: Fəsli-bahar zamanıdır bu
 
 Dedim: Sən Zabitə etgilən vəfa
-Dedi: Mən aşiqə verməm cəfa
+Dedi: Mən aşiqə vermənəm cəfa
 Dedim: Ləbin əmən bulurmu şəfa
 Dedi: Xəstələrin dərmanıdır bu

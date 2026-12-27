@@ -30,7 +30,7 @@ On bir ayda bir yol gülən mən oldum
 Gecə gündüz zikr eylərəm Sübhanı
 Leyli-Məcnun, Şirin-Fərhad, bəs hanı
 Misir içində itirmişəm Zəlxanı
-Yusuf tək quyuda qalan mən oldum
+Yusuf tək çahda qalan mən oldum
 
 Mina, necə çıxsın qəm otağından
 Bülbül tək ayrılıb gül budağından

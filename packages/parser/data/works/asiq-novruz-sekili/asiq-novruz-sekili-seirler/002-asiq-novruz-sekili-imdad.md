@@ -27,6 +27,6 @@ Dadıma yetiş Məhəmməd Nəbi
 Kərəm ilə qoyma məni dəryada
 
 Yüz iyirmi dörd nəbi, səhabə
-Siz də yetək olan dərdü hesabə
+Siz də yetin olan dərdü hesabə
 Dut Novruzun dilbəndini Qəndabə
 Kərəm ilə qoyma məni dəryada

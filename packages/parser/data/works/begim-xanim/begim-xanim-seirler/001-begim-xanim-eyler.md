@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ey ağalar məni niyə qınarsız
+Ey ağalar məni neçün qınarsız
 Eyləsə dərdimə bu dərman eylər
 Eşqə düşənləri axırda bu dərd
 Əridər incildər natəvan eylər

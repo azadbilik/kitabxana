@@ -7,9 +7,9 @@ Həmdəm olan, gəl halımı gör nədir,
 Bu dünyada bostan olur savulur,
 Yemiş nədir, çiçək nədir, bər nədir?
 
-Yığılıq bir yerə beş-onumuz,
+Yığılın bir yerə beş-onumuz,
 Qibləyə çevrilib bizim yonumuz,
-Beşcə arşın bizə olacaq donumuz,
+Beşcə arşın bez olacaq donumuz,
 Atlas nədir, zərbaf nədir, zər nədir?
 
 Beynin qaynar, sümük coşar, tökülü,
@@ -36,7 +36,7 @@ Tənəli söz xəncərdir, nizədir, oxdur,
 Qardaşın qardaşa vəfası yoxdur,
 Qardaşı qardaşa möhtac eləmə
 
-Namərd körpüsündən olsam, keçmənəm,
+Namərd körpüsündən ölsəm, keçmənəm,
 Karvan olsam, mənzilinə düşmənəm,
 Əldən camımı alıb içmənəm,
 Sağ əlimi sol ələ möhtac eləmə

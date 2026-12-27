@@ -28,7 +28,7 @@ Zülfün qara geyib əhli-əza tək,
 Olmaya hüsnünün zəvalmı var?
 
 Danış tuti sifət təkəllüm ilə,
-Təğ alıb qaşından bağrımı pilə,
+Tiğ alıb qaşından bağrımı pilə,
 Ləbindən bir neçə söküşlər söylə,
 Tutidə ta görək məqalmı var?
 

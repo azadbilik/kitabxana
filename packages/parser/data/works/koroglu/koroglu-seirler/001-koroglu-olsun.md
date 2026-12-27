@@ -25,14 +25,14 @@ Utansın namərdi bəsləyən ana,
 Həzrət Əli kimi nərələr çəkən,
 İgidlərin bağır öpkəsin sökən
 Əyri qılınc çəkən qızıl qan tökən,
-Əsir kimə vur əllərin var olsun
+Əsirgəmə vur əllərin var olsun
 
-Meşədən enərkən çamlı dağından,
-Çəkinməyək haramidən yağıdan
+Meşədən enərkən çamlı dağıdan,
+Çəkinməyin haramidən yağıdan
 Səflər pozan düşmənləri dağıdan,
 Önündəki düşməndən xəbərdar olsun
 
 İgid odur öz özünü qaynada,
 Dava günü meydanda baş oynada
-Namusu qeyrəti verməyək bada,
+Namusu qeyrəti verməyin bada,
 Meydandan qaçana namus ar olsun

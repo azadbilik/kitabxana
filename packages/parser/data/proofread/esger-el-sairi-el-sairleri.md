@@ -7,7 +7,7 @@ Deyim, dursun dərdə dərman eləsin.
 Rəhmi gəlsin mən aşiqin halına,
 Şikəstə könlümü xəndan eləsin.
 
-Gecə-gündüz çağırıram mən Tanrı,
+Gecə-gündüz çağırıram mən Tarı,
 Könlümün mətləbin sən yetir barı.
 Hər kimin vardır vəfalı yarı,
 Şirin canın ona qurban eləsin.
@@ -52,6 +52,6 @@ Bu səbəbdən intizarım var mənəm,
 Məndən qeyri həsrətindən ölən var.
 
 Kiçikliyimdən mən çəkmişəm cəfasın,
-Sənin rəqiblər niçün sürər səfasın,
+Sək rəqiblər niçün sürər səfasın,
 Əsgər dir görməmişəm vəfasın,
 Nazlı yarın gözlərində yalan var.

@@ -28,7 +28,7 @@ Nüh əflakə zarım getdi,
 Qıl ahımdan həzər, xanım
 
 Yarı qıldın bu gün məndən,
-Dolanaram ol səbəb kəndən,
+Dolanam ol səbəb kəndən,
 Küsübdür bu qulun səndən,
 Uman yerdən küsər, xanım
 
@@ -44,20 +44,20 @@ Qanlı yaşın tökər, xanım
 
 Məni qoyma bu giriyanda,
 Qalmışam xeyli dərmanda,
-Ol kəllə göz (Mirzə Xan)da,
+O kəllə göz (Mirzə Xan)da,
 Görübsən nə hünər, xanım
 
-Ərzim budur ol dövlətə,
-Hökm eyləyə görə yetə,
+Ərzim budur o dövlətə,
+Hökm eyləyə ğövrə yetə,
 Kim görübdür (bir övrətə)
 Dünyada (iki ər), xanım
 
 Götürmədin gülün xarın,
 Unutdun eşqi-bimarın,
 Güclü gücsüzün yarın
-Alır əldən məkr, xanım
+Alır əldən məgər, xanım
 
-Əbdal təki geymişəm şalı,
+Abdal tək geymişəm şalı,
 Olmuşam hicr pamalı,
 Qılsınlar dərdimi halı
 (Vəzirlər) (Mirzə)lər, xanım
@@ -75,4 +75,4 @@ Bilində zər kəmər, xanım
 Çeşmim əşkin tökə qaldı,
 Qədim qədin bükə qaldı,
 Raci həsrət çəkə qaldı,
-Ol bal ləbdən əmr, xanım
+Ol bal ləbdən əmər, xanım

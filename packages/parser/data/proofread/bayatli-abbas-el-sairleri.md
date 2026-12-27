@@ -24,12 +24,12 @@ Bayat Abbas onda qurbana gələr
 
 @@ 155
 
-# Dərdim
+# Dərdimi
 
 Badi-səba, Yaradanın eşqinə
-Eylə nəhan, söylə yarə dərdimi
+Eldən nəhan, söylə yarə dərdimi
 Əmanət, əmanət, etməsin izhar
-Hər bir pərdə aşikarə dərdimi
+Hər bir yerdə aşikarə dərdimi
 
 Cavan, səndən ayrılalı gülmədim
 Gözdən axan qanlı yaşı silmədim
@@ -51,16 +51,16 @@ Qaralar geyibən batmasın yasə
 Dost demiş ki, deyin Bayat Abbasa
 Mən sataram ol xəridarə dərdimi
 
-# Gəraylı: Rüxsarın ətrafında nə xoş
+# Gəraylı: Rüxün ətrafında nə xoş
 
-Rüxsarın ətrafında nə xoş
+Rüxün ətrafında nə xoş
 Düşübdür danə xalların
 Olubdur atəşə məhrəm
 Qorxmazsan yanə xalların
 
 @@ 156
 
-Xan atlandı buraq kimi
+Xan atlandı parağ kimi
 Gülşənə qondu zağ kimi
 Lalə bağrımda dağ kimi
 Qaldı nişanə xalların

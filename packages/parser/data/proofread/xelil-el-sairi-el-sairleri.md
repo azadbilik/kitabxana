@@ -15,7 +15,7 @@ Kəsildi səbr və qərarım,
 Qurbanam yüzündə xala,
 Yanaqları gül və lalə,
 Qəddimi döndərdi dala,
-Bu gün sürur-qərar getdi
+Bu gün sərvi-rəftar getdi
 
 Sevdim boyu bəstəni,
 Əcayib töhfə nəstəni,

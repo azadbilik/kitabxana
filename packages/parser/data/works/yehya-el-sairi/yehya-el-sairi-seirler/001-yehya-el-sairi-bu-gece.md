@@ -17,7 +17,7 @@ Dövran bizimdir bu gecə
 Saqi, dolandır saqəri
 Seyran bizimdir bu gecə
 
-Bi nəşʼə həvayi hayı qoy
+Bi nəşʼeyi-huy-hayı qoy
 Zahid yeri qovğayı qoy
 Ey müddəi, davayı qoy
 Bürhan bizimdir bu gecə

@@ -12,7 +12,7 @@ order: 5
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Başına döndüyüm, ey nazlı dilbər,
+Başına döndüyüm, a nazlı dilbər,
 Gəlirmi guşuna sədalar məndən
 Belə bədzamanə, hiyləi-əğyar,
 Qorxuram səni də yad eylər məndən

@@ -16,8 +16,8 @@ El başına dönim sənin
 Mənim bu qəmgin könlümü
 Al başına dönim sənin
 
-Göydən enişməz qəmər
-Aşiq olan ləbdən əmr
+Göydən enər şəms qəmər
+Aşiq olan ləbdən əmər
 Xub yaraşur gümüş kəmər
 El başına dönim sənin
 

@@ -57,7 +57,7 @@ Bu gözləri köyçək
 Ürəkdən arami
 Əlimdən imanı
 
-Gül öz eylər vəsfin
+Gül öz edər vəsfin
 Bu aşiqi-miskin
 Həmişə bülbüldür
 Gülün qəzəlxanı

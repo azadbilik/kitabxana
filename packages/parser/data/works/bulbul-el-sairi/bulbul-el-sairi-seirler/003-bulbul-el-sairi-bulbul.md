@@ -11,32 +11,32 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Bu sevda oddur müşkül
+Bu sevda odudur müşkül
 Bəhəqqi surəi-İncil
 Nəcə səbr eyləsin dursun
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Düşüb Məcnun səhraya
 Könül bağlandı Mövlaya
 Baxarmı əhli dünyaya
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Tutub dilbər Xütən müşkin
 Görüb məst oldu min miskin
 Tökər baran kimi əşkin
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Fəğan eylər bu biçarə
 Nəcə səbr eyləsin nara
 Yetişsin huri kirdara
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Sənin bimar könlündən
 Gəl etmə zar könlündən
 Keçirmə yar könlündən
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül
 
 Bu bülbül sübh ü şam ağlar
 Girib əfğan təmam ağlar
 Gecə gündüz müdam ağlar
-Güldən ayrılan bülbül
+Gülündən ayrılan bülbül

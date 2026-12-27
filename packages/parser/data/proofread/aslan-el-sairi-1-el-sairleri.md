@@ -4,7 +4,7 @@
 
 Burada könlüm asayiş tutmaz
 İstər ki yanına vara sevdiyim
-Sən təbib olmazsan bu yaralara
+Sən təbib olmasan bu yaralara
 Şəfa olmaz mən bimara sevdiyim
 
 Könlüm quşu durmaz məndə bir zaman
@@ -17,9 +17,9 @@ Qanlı sirişkimdən dünya dolubdur
 Çünki dərdim dağdan ziyad olubdur
 Bağlamışam mən tumara sevdiyim
 
-Bülbül əl götürməz güldən olunca
-Kəsmənəm adını dildən olunca
-Qoymanam damanın əldən olunca
+Bülbül əl götürməz güldən ölüncə
+Kəsmənəm adını dildən ölüncə
+Qoymanam damanın əldən ölüncə
 Lənət olsun bi-iqrara sevdiyim
 
 Digərgun olubdur hal-əhvalım
@@ -32,7 +32,7 @@ Aslanam mən bəxti qara sevdiyim
 # Nə Dedi
 
 Seyyid həvadarım qəm xiridarım
-Ərzi-canana dedin nə dedi
+Ərzim canana dedin nə dedi
 Ol şah tellimdən xəbər gətirdin
 Yusif Kənana dedin nə dedi
 

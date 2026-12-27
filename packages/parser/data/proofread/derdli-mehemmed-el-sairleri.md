@@ -17,7 +17,7 @@ Yoluna qurban qoymuşam bu canı,
 Tərk eylədim qövm və qardaş vətəni,
 Dağlarda daşlarda çöllərdə qaldım
 
-Dərdli Məhəmməd aydır, olamaz oldum,
+Dərdli Məhəmməd aydır, öləməz oldum,
 Ağlayan gözümü siləməz oldum,
 Yalançı dünyada güləməz oldum,
 Göz yaşımdan yığışan göllərdə qaldım

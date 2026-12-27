@@ -17,13 +17,13 @@ Nə də baxmaz o Mövlaya dol arvad.
 Gəzər qonşuları, xəbər örgənər,
 Onları ölkəyə yaya dol arvad.
 
-İşlərə can verməz, gündəlin yatar,
+İşlərə can verməz, köndələn yatar,
 Dolusun yeyibən, boşların atar,
 Arpanı, buğdanı gizlincə satar,
 Verər əməyi zaya dol arvad.
 
 Dol arvad alanlar bixəyal olur,
-Dol arvadda qəribə-qəribə hal olur,
+Dol arvadda qərib-qərib hal olur,
 Gecə-gündüz işi qil-ü-qal olur,
 Salar səni bir davaya dol arvad.
 

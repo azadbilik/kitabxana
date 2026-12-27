@@ -4,7 +4,7 @@
 
 Tanrı üçün əlac elə dərdimə,
 Səndən ötrü mən ha düşdüm yüz dərdə.
-Ləbrəngindən özgə şəfa bilmənəm,
+Ləblərindən özgə şəfa bilmənəm,
 Əgər gəlsə mən xəstəyə yüz dərdə.
 
 Xalların tək can quşuna yasərdən,
@@ -13,7 +13,7 @@ Səni gör, kəc əqlim getdi yasərdən,
 Divanə tək gözüm qaldı yüz dərdə.
 
 Üstümüzə gətirübsən bağısan,
-Tağ boynuna kələbatın bağısan,
+Tax boynuna kələbatın bağısan,
 Naz ilən gir, seyr elə, gül bağısan,
 Süsən-sünbül, gül, qönçəni yüz dərdə.
 

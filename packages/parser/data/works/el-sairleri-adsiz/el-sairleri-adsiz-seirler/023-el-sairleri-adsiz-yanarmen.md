@@ -11,7 +11,7 @@ order: 23
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Coşdu dili, könlü coşdu,
+Coşdu dəli könül, coşdu,
 Coşum həddən aşdı daşdı,
 Dirtaqdan aşığa düşdü,
 Yanarmən əsli mən yanarmən.

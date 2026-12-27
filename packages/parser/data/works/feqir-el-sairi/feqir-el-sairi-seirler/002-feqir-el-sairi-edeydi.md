@@ -21,12 +21,12 @@ Bikəsəm çağırram qadir sübhanı,
 Həmişə elərəm zikri-Quranı,
 Haqq özü duamı mücib edəydi.
 
-Ey tuba boylum, gülgər buxaqlum,
+Ey tuba boylum, gülgəz buxaqlum,
 Ayna əndamlum, əhmər yanaqlum,
 Dişləri mirvarim, ləl dodaqlum,
-İstər ki şəmsə məib edəydi.
+İstər ki şəmsə məib (?) edəydi.
 
-Qınamıq sevmişəm hur ü ğilmanı,
+Qınamın sevmişəm hur ü ğilmanı,
 Özümə fərz etdim çahi-zindanı,
 Olaydım nazlu yarın mehmanı,
 Şad olub dostlar əcib edəydi.
@@ -34,4 +34,4 @@ Olaydım nazlu yarın mehmanı,
 Təzədən eşq ğalib oldu kənə,
 Saçları sünbüldür, gərdəni minə,
 Fəqirəm yar yolunda yandırdım sinə,
-Cəm olub qövm ü qardaşım mərib edəydi.
+Cəm olub qövm ü qardaşım mərib (?) edəydi.

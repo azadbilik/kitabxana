@@ -29,7 +29,7 @@ Məni salırmı yadına,
 
 Yola tikmişəm gözümü,
 Unutmuşam öz özümü,
-Payinə sürtdüm yüzümü,
+Payinə sürtüm yüzümü,
 Üç gündə bir, beş gündə bir
 
 Şikəstə Hamidəm, canan,

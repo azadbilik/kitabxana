@@ -18,16 +18,16 @@ Məcnun oldum düşübən vadiyi-səhraya gəlin,
 Nə gəlin və nə gəlin zinət və zibaya gəlin
 
 Xoş gülüş, xoş danışıqdır, məzəli cümlə sözü,
-Xubi, xoş xəsləti, xoş mahi-münəvvərdi üzü,
+Xuyi xoş, xəsləti xoş, mahi-münəvvərdi üzü,
 Üzülür can, üzülür gər süzülür ala gözü,
 Məzəli, çox məzəli, qəmzəli qayətdə özü,
 Ağ üzü gül yanağı lələi-həmraya gəlin
 
 Saç uzun, gərdən uzun, qamətidir sərvi-rəvan,
-Qaş qara, göz piyalə, dişləridir, pistə dəhan,
+Qaş qara, göz piyalə, dişləri dür, pistə dəhan,
 Şux yanaq, lə'l dodaq, ləhcəsində canlar alan,
 Sinə meydan, məməsi qübbə, gözəl incə miyan,
-Dolu büt, canlı topuq, sərbəsər ağ maya gəlin
+Dolu bud, canlı topuq, sərbəsər ağ maya gəlin
 
 Qırmızı yaylıq əlində gül dəsmal, ləçəki,
 Sarı köynək geyinib cümlə (midaxil) ətəki,

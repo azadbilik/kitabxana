@@ -14,9 +14,9 @@ status: DRAFT
 Mənəm mənəm deyib dava qılanda,
 Ərəb atı qoç igidin günüdür
 At səkirdəndə nal qırılanda,
-Qabağında duran dayaq günüdür
+Qabağında duran dayın günüdür
 
-Yol yürürkən rast gəldiyim davada,
+Yol yürürkən rast gəldim davada,
 Kəllə dəyər nişan qalar arada
 Qanım qiyməti də olsa əgər iradə,
 Çərkəs peykan xədəng oxun günüdür
@@ -26,7 +26,7 @@ Aralığa quru dava salanda
 At yorulub yerdə yayan qalanda,
 Qara polad şol qılıncın günüdür
 
-Koroğlu gəl dilər savaş qurmağa,
+Koroğlu gəldilər savaş qurmağa,
 Qoçaqların muradını verməyə
 Kös nağara çalınır qan almağa,
 O şeyx oğlu şeyx Abbasın günüdür

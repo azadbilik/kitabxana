@@ -33,7 +33,7 @@ Demişəm mən incə bellərə qurban
 
 Ah-ü-zar çəkməkdən, qan ağlamaqdan,
 Dərdimi yetirdin səksənə könül,
-Dilbər gələr deyib yol gözləməkdən,
+Dilbər gələr deyibən yol gözləməkdən,
 Qal indi səksənə-səksənə könül
 
 Nə gündür ki məni dərdə salmazsan,

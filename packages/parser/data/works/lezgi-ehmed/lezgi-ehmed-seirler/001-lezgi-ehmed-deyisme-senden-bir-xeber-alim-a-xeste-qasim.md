@@ -38,13 +38,13 @@ Kəpənəkdir qanadında xalı var.
 — Ləzgi Əhməd:
 O nədir ki lalə onu bürüməz,
 O nədir ki yaz-qış qarı ərimməz,
-O nədir ki çox az xərc eyləməz,
+O nədir ki çox az xaric eyləməz,
 İnsan ilə fitnə qurar feyli var.
 
 — Xəstə Qasım:
 Tur dağıdır, lalə onu bürüməz,
 Şah dağıdır, yaz-qış qarı ərimməz,
-O şeytandır, çox az xərc eyləməz,
+O şeytandır, çox az xaric eyləməz,
 İnsan ilə fitnə qurar feyli var.
 
 — Ləzgi Əhməd:

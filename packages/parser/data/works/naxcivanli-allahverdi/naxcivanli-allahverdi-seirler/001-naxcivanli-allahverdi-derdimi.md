@@ -16,7 +16,7 @@ Varım deyim dağa daşa dərdimi
 Səpdim Al Osman zəbt eyləmədi
 Varım deyim dağa daşa dərdimi
 
-Bülbüldən gəldən ötrü yalvarım xara
+Bülbüldən güldən ötrü yalvarım xara
 Dilim ciyərim oldu səd həzar para
 Səni Sətanə dedim olmadı çarə
 Varım deyim Qızılbaşa dərdimi

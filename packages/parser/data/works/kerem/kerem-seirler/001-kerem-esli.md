@@ -16,12 +16,12 @@ Məhşərə qaldı divanım Əsli
 Mən bilirəm səni mənə verməzlər,
 Ağ məmənin dağına dolanım Əsli
 
-Dünyanın dövləti gəlməz eyninə,
+Dünyanın dövləti gəlməz eynimə,
 O qulac qolun dola boynuma
 Girgilən Kərəm qıl gəlib qoynuma,
 Aralıqda çoxdu peymanım Əsli
 
 Mən Kərəməm neyləmişəm bilmərəm,
-Qara bağrım xəncər ilə dilərəm
+Qara bağrım xəncər ilə pilərəm
 Bir canım var sənə qurban eylərəm,
 Qurbandır başına bu canım Əsli

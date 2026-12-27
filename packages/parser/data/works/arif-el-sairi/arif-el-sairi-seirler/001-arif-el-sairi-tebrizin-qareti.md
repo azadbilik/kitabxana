@@ -18,7 +18,7 @@ Naqəhan düşmən-i bədxah nümayan oldu
 Keçdi əyyam, gözüm, gör neçə viran oldu
 
 Mülki-Təbrizə o dəm basdı Şəqaqi ki qədəm
-Bir tərəf Şahsevən mülhid-i bimәzhәb həm
+Bir tərəf Şahsevən mülhid-i biməzhəb həm
 Tarumar eyləyibən odladı, yandırdı o dəm
 Tanrıdan oldu müsəllət bizə bu möhnət-qəm
 Gün-bəgün işlərimiz ahilə əfğan oldu
@@ -36,14 +36,14 @@ Dağılıb it kimi səhraya qara mar gələr
 Bu həyasızlıq ilə gəldi bizə xan oldu
 
 Xeymə-xərgah qurubən ləşkərin hər yan eylədi
-Əlixanı bəkləyib Təbriz həm xan eylədi
+Əlixanı bəyənib Təbrizə həm xan eylədi
 Namübarək qədəmi ölkəni viran eylədi
 Qalmadı kənd-kəsək malını talan eylədi
 Bu böyük şəhərdə san bir yekə tufan oldu
 
 Naqəhan düşdü gözüm Orduyə baxdım gözünə
 Nə qoy zalım Pəsyan? Onun tüf yüzünə
-San ki Şəddad ilə Fironun kimi məğrur özünə
+San ki Şəddad ilə Firon kimi məğrur özünə
 Əmr edib köçdü o dəm Şənb-Qazanın düzünə
 Əylənib bir neçə gün onda müqiman oldu
 

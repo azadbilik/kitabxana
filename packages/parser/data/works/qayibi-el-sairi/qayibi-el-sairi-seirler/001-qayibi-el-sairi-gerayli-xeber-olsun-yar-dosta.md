@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Xəbər olsun yar-dosta,
-Bu fanidən köçdü Qubad.
+Bu fənadan köçdü Qubad.
 Kamalında zəval oldu,
 Əcəl camın içdi Qubad.
 

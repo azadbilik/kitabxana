@@ -42,7 +42,7 @@ Ki Sultan Aqil güzərkardır
 Davam etməyib onlar etdi fərar
 Davam eyləmək orda düşvardır
 
-Qabaqca qaçan rubah hiyləkar
+Qabaqca qaçan rubəh hiyləgər
 Dalıca qovan şir xunxardır
 
 Cahanbəxş tək baş açıq cəng edən

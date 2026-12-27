@@ -22,6 +22,6 @@ Qərq oldum dəryaya bir kənarı yox
 Görəndə xof eylər adalar məndən
 
 İbrahim der Tərsa sevdim zalımı
-Fələk əkdi mənim qədd ü dalımı
+Fələk əydi mənim qədd ü dalımı
 Mən kimə söyləyim ərzi-halımı
 Küsü saxlayıb məlikzadələr məndən

@@ -3,7 +3,7 @@
 # Qəzəl: Ey dost, mən buyurduğuna qoymuşam boyun
 
 Ey dost, mən buyurduğuna qoymuşam boyun
-Gər istərsən bu köynəyi məndən buyur soyun
+Gər istərən bu köynəyi məndən buyur soyun
 
 Gər qulluğa qəbul qılın ol həlqə, bu qulaq
 Gər eyləsin əsir bu zəncir, bu boyun
@@ -27,8 +27,8 @@ Hanı saqi o gül, öz ağzıma olsun məməsi
 
 @@ 345
 
-Ey ki uqbanı öyrənsən bəyənibsən nəyini
-Di görüm yaxşıdır aya o xərabın nəməsi
+Ey ki uqbanı öyərsən bəyənibsən nəyini
+Di görüm yaxşıdı aya o xərabın nəməsi
 
 Dövlət-u səltənəti, cah-u cəlalı bu yerin
 Nemət-u izzəti bir arpaya dəyməz həməsi
@@ -36,11 +36,11 @@ Nemət-u izzəti bir arpaya dəyməz həməsi
 Bu solan gülşəni, qəm düşkünü, yanmış cigəri
 Sübh-u axşam duasında budur zəmzəməsi
 
-Əhli-təfriş aya kaş ki kəssin sən qələmi
-Əhli-Təbriz həmişə itti olsun qəməsi
+Əhli-təfriş aya kaş ki sınsın qələmi
+Əhli-Təbriz həmişə iti olsun qəməsi
 
 Hidəci, harda tamaşa, hara ol qara günün
-Odı çoxdan alınıb, meyxanədə asıldı gəməsi
+Odı çoxdan alınıb, mıxda asıldı gəməsi
 
 # Xam sevda
 
@@ -94,7 +94,7 @@ Bu gözləri köyçək
 Ürəkdən arami
 Əlimdən imanı
 
-Gül öz eylər vəsfin
+Gül öz edər vəsfin
 Bu aşiqi-miskin
 Həmişə bülbüldür
 Gülün qəzəlxanı

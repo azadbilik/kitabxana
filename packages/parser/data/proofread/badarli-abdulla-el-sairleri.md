@@ -5,23 +5,23 @@
 Ey sevdiyim, məni astanəndən
 Ayrı saldı sək sifətlü Qarabağ
 Dedim: Qəmə qərqəm, tut əlimdən çək
-Deməmişdim ki, gəl başıma Qarabağ
+Demədim ki, gəl başıma Qarabağ
 
 Kəştə çıxıb süsən-sünbül dərgədə
 Gül üzünə inci düzmüş dərgədə
-Kəlbək olub yaslanmışam dərgədə
+Kəlbin olub yaslanmışam dərgədə
 İnanmasan sal boynuma Qarabağ
 
 Görək duran bizə aya tən edər
 Alim olan oxur, ayə tən edər
 Münəvvər cəmalın ayə tən edər
-Ağ sinənin istiğna qılar Qarabağ
+Ağ sinən istiğna qılar Qarabağ
 
 @@ 162
 
 Sərrafəm, istərəm gərəkdir mənə
 Lütf ilə burqəyin gərəkdir mənə
-Yarsından ayrılsam gərəkdir mənə
+Yar, səndən ayrılsam gərəkdir mənə
 Bir molla, bir tabut, bir də Qarabağ
 
 Eşqin mənə verir ay, ağlar gözüm
@@ -33,7 +33,7 @@ Xəyalıma hər düşəndə Qarabağ
 
 Salam və əleyküm, Çaylı İsmayıl
 Axirət haqqını sədaqət ilə
-Bu dostluğu gəl, eyləmə təğafül
+Bu dostunu gəl, eyləmə təğafül
 Bəlağət kanısən, fəsahət ilə
 
 Xatirindən bu fəqiri unutma
@@ -76,7 +76,7 @@ Yoldaşımız gedir cəsarət ilə
 @@ 164
 
 Ey Abdulla, nə öyürsən özünü
-İsmayılın tək yoluna gözünü
+İsmayılın tik yoluna gözünü
 Daha bəsdir, tamam elə sözünü
 Azca danış bunu məqalət ilə
 
@@ -87,7 +87,7 @@ Get, gözəl, səfərin mübarək olsun
 Gözlərimdən abi-nisan süzülür
 Get, gözəl, səfərin mübarək olsun
 
-Nə tutmusan qızıl yer qaşımdan
+Nə tutmusan qızıl yəhər qaşımdan
 Qəm çəkməsən, gözdən axan yaşımdan
 Sən ki getsən, əqlim gedər başımdan
 Get, gözəl, səfərin mübarək olsun
@@ -119,7 +119,7 @@ Yeni yetmiş bu oğlanə gəl indi
 Dutduğumuz işi əldən qoymayaq
 Əmək-əmək ləblərini doymayaq
 Gecə-gündüz gəzək, çölü dinməyək
-Yekağı, gəl, xanımanə gəl indi
+Yanağı gül, xanımanə gəl indi
 
 Mən bilirəm, məni qoyub getməsən
 Xəfi-xəfi sirlərimə yetməsən
@@ -127,7 +127,7 @@ Görəydim ki orda nələr etmisən
 Sən maralsan, bu ceyranə gəl indi
 
 İndən belə hünərin var, görəsən
-Sayaq olub bu pusqusunda durasan
+Sayaq olub busqusunda durasan
 Heç olmasa əli ələ verəsən
 Qaşı qövsi mahvəşanə gəl indi
 
@@ -183,7 +183,7 @@ Münəvvər oldu ərz və əs-səma
 Bir ayəyim o Qur'anə gəlmişəm
 
 Çağırmadın bu mən-bağrı-kababı
-Götürmədin aradan hicabı
+Götürmədin aralıqdan hicabı
 Çox eylədin mənim üçün əzabı
 Fəryad üçün o Rəhmanə gəlmişəm
 
@@ -212,7 +212,7 @@ Mən çox gəzdim o dövranı görmədim
 Dedilər ki yaxşı dövran var idi
 
 Dövri-ruyin almış təravət
-Yandırdı ciyərim nari-firaq
+Yandırdı ciyərim nari-firaqət
 Əzrail tək gəldi ruzi-qiyamət
 Getdim Sidrətül-müntəhanı görmədim
 
@@ -232,7 +232,7 @@ Cavab verdi: Məsihanı görmədim
 
 Bir nazənin huri mələk simalı
 Gəldi, məni gördü, güldü, qayıtdı
-Pənhanı göstərib gül yekağını
+Pənhanı göstərib gül yanağını
 Tər yüzünə şəbnəm doldu, qayıtdı
 
 Vəsf eyləmək olmaz xədü-xalını
@@ -242,7 +242,7 @@ Biçarənin canın aldı qayıtdı
 
 Mən görmüşəm gözəllərin çoxunu
 Belə olmaz, amma boyu-buxunu
-Mijqandan çəkdi xədəng oxunu
+Mijqanından çəkdi xədəng oxunu
 Yaralı canıma çaldı, qayıtdı
 
 Gözlər ikən gözlərimə yetişdi
@@ -267,7 +267,7 @@ Bu dərdə həmdəmim olan qardaş
 
 — Şah Səməd:
 Səbr ilə, qardaşım, qəza işidir
-Danışma bu sözləri, aman, qardaş
+Danışma bu sözləri, əl-aman, qardaş
 O can sənin deyildir, mənim canımdır
 İki təndə varıq bircə can, qardaş
 
@@ -280,7 +280,7 @@ Ox deyib danışıban yanan qardaş
 — Şah Səməd:
 Gecə-gündüz dilərəm haqdan hacəti
 Mövlam bizə versin işdə nicati
-Tanrı başa dək versə həyatı
+Tarı başa dək versə həyatı
 Yetərik mətləbə havadən, qardaş
 
 @@ 171
@@ -289,7 +289,7 @@ Yetərik mətləbə havadən, qardaş
 Gəlibən düşdük qərib ellərə
 Çox yaşlar axıtdıq biz bu çöllərə
 Qəlbi sınıq baxırıq daim yollara
-Zülmün ocağında qovrulan qardaş
+Zülmün ocağında qıvrılan qardaş
 
 — Şah Səməd:
 Gəl ağlama, Abdulla, sən birdə hərgiz
@@ -312,7 +312,7 @@ Aşıb daşıb keçdi dəryadan qardaş
 — Abdulla:
 Aşiq olan tökər gözdən yaşını
 Yar yolunda qoyar can və başını
-Fikr eylər özünə haqqın işini
+Fikr edər özünə haqqın işini
 Kim qaçıb qurtular qəzadan qardaş
 
 — Şah Səməd:

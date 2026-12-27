@@ -14,10 +14,10 @@ status: DRAFT
 Bunca zülmdür mənə eylərsən,
 Adəm məgər heç insafa gəlməzmi.
 
-Bir gün görərsən ki valeh olmuşam,
+Bir gün görərsən ki vallah ölmüşəm,
 Bu qədər qəm çəkən axır ölməzmi.
 
-Gözlər adətdir nəzakət satar,
+Gözəllər adətdir nəzakət satar,
 Gənə xəyalını xəyalə qatar,
 Məşuq olan məgər başın dik dutar,
 Aşiqinə dönüb heç əyilməzmi.

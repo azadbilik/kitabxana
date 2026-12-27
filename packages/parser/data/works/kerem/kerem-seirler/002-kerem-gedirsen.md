@@ -16,7 +16,7 @@ Fələk pəncəsinə düşmüş gedirsən
 Bəyənməzdin dürlü libas geyməyi,
 Niçün cismi üryan olmuş gedirsən
 
-Tutmaz idin bir füqərənin əlini,
+Tutmaz idin bir fəqirin əlini,
 Sormaz idin bir yoxsulun halını
 Halal haram qazandığın malını,
 Bu dünyada açmış tökmüş gedirsən

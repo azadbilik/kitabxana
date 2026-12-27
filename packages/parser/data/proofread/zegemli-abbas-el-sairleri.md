@@ -7,7 +7,7 @@ Gördüm yarım ağlayıbdır
 Alıcı səyyad yurdına
 Səyyad sarı bağlayıbdır
 
-Həsrətəm görüm boynunu
+Həsrətəm görüm boyunu
 Dəstə tutubdur moyunu
 Hicran arxının suyunu
 Bizim sarı bağlayıbdır
@@ -17,11 +17,11 @@ Düşmənlər gələr ardımdan
 O nazlı yarın dərdindən
 Rəngim sarı bağlayıbdır
 
-# Gəraylı: Yeri get, ey kafir qızı
+# Gəraylı: Gözlərəm səni
 
 Yeri get, ey kafir qızı
 Əyninə gey, al qırmızı
-Səhər çağı tək yolduzu
+Səhər çağı dan yolduzu
 Doğunca gözlərəm səni
 
 @@ 158
@@ -86,8 +86,8 @@ Gəzübən ad-bə-ad hamı görmüşəm
 
 @@ 160
 
-Güzgü alıb mah cəmalın görsənə
-Daraq alıb zülfərini hörsənə
+Ayna alıb mah cəmalın görsənə
+Şanə alıb zülflərini hörsənə
 Gözəllikdə heç kim olmaz tay sənə
 Mən Yusif və gül əndamı görmüşəm
 

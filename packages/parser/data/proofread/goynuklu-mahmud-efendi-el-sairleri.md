@@ -10,7 +10,7 @@ Bunları sən xilas elə, aman xaliq, aman Mövla
 
 İlahi, bunların əhvalına əhli-cahan ağlar,
 Qamu pərəndə-çərəndə məkanilə zaman ağlar,
-Xəlayiq cümləsi hətta mələk, ins-ü-can ağlar,
+Xəlayiq cümləsi hətta məlaik, ins-ü-can ağlar,
 Zəmin, yeddi fələk, kürsilə ərş-ü-asman ağlar,
 Bunları sən xilas elə, aman xaliq, aman Mövla
 
@@ -31,11 +31,11 @@ Bunları sən xilas elə, aman xaliq, aman Mövla
 Səlat-pəncin ardınca qapında durubən çox-çox,
 Münacat eyləyib dərgahına yalvarıram artıq,
 Kəlamında bizə üd'u deyibn eylədin buyruq,
-Sənin qapından özgə yalvarsa, qeyri qapı yox,
+Sənin qapından özgə yalvarası qeyri qapı yox,
 Bunları sən xilas elə, aman xaliq, aman Mövla
 
 Eya xəllaqi-aləm, xaliqimsən, zülcəlalımsən,
-Qamu xeyr ilə şər xəlq eyləmisən, bimisalımsən,
+Qamu xeyr ilə şər xəlq edənsən, bimisalımsən,
 Kərəmli padşahımsən, görürsən zəəf halımsən,
 Fəqirəm qapına gəldim, məişəm ver, sualımsən,
 Bunları sən xilas elə, aman xaliq, aman Mövla
@@ -48,7 +48,7 @@ Bunları sən xilas elə, aman xaliq, aman Mövla
 
 Bağışla ənbiyaya, övliyaya, zati-ürfana,
 Və həm yüz dörd kitaba, İncilə, Tövrata, Qurana,
-Qələmə, ləvhə, əflaka, zəmini, ərşi-Rəhmana,
+Qələmə, ləvhə, əflaka, zəminə, ərşi-Rəhmana,
 Mələklərə, kirami, xəlqinə, cinlə insana,
 Bunları sən xilas elə, aman xaliq, aman Mövla
 

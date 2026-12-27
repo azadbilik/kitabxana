@@ -12,7 +12,7 @@ order: 4
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ərz-i halım qasid söylə dilbərə,
+Ərz-i halım qasid söylə dildarə,
 Gör ki mənim ah-ü zarım bilürmi.
 Dolanıb başına öp ayağını,
 Üzülübdür ixtiyarım bilürmi.

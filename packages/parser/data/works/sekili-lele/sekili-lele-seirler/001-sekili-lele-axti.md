@@ -14,7 +14,7 @@ status: DRAFT
 Axtının bax necə gör yaxşı gözəl halları var,
 Danışan şirin-şirin farsi-ərəb dilləri var,
 Açılan hər tərəfə al və qızıl gülləri var,
-Gözəldir Dağıstanın kəmalli çox elləri var,
+Gözüdür Dağıstanın kəmalli çox elləri var,
 Bax bu Axtı şəhrin görəncə gözəlləri var.
 
 Əbu Müslim burada meçit tikib daş qoydu,
@@ -23,7 +23,7 @@ Bir neçə mələk enib səcdə edib baş qoydu,
 Heç bəla görməz olar, tale və iqbalları var.
 
 On beş yerdən azan səsi yetər o ərşi-rəhmana,
-Şeytan məlun eşidib dönürcəyi al qana,
+Şeytan məlun eşidib dönür ciyəri al qana,
 Qılıncın zərbətindən kafirlər gəldi imana,
 Aləmə məkandılar, zikrdə məlalları var.
 

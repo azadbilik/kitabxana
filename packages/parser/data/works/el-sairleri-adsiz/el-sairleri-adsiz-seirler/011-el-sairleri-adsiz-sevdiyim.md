@@ -19,7 +19,7 @@ Mənə səndən qeyri kim imdad eylər.
 
 İnci dişlərinə qurban olduğum,
 Qələm qaşlarına heyran olduğum,
-Bir dil bilməz olduğum,
+Bir dil bilməz (?) olduğum,
 Məni qəmgin, özgələri şad eylər.
 
 Səhər-səhər kirpikləri san verir,

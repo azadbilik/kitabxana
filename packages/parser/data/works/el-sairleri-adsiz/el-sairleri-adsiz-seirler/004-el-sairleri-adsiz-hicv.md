@@ -11,7 +11,7 @@ order: 4
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ey Qəməndat şəkli cümlə əmir və əyan,
+Ey (Qəməndat) Şəki cümlə əmir və əyan,
 Yox imiş gerçəyi aslan təki bir yaxşıca xan.
 
 Canişindir Zəngi Mirzə Əli Sultan bək,
@@ -71,8 +71,8 @@ Bizə bu ad deyilincə qara geysin aləm.
 Nə yaraşır sənə, ey əqli səfih divanə,
 Nayibi-şir şücaətlə girib meydanə.
 
-Boynunu başını qıçacı tutub at çapasan,
+Boynunu başını qıyqacı tutub at çapasan,
 Piş sərdarda sən rütbeyi-əla tapasan.
 
-Yığılıb aləmi öz üstünə sən güldürdün,
-Düşübən yadına ilk günün bildirdin.
+Yıxılıb aləmi öz üstünə sən güldürdün,
+Düşübən yadına əvvəlki günün bildirdin.

@@ -14,7 +14,7 @@ status: DRAFT
 A sevdiyim, bizə doğru qədəm bas,
 Gözləyə-gözləyə qaldım yolların.
 Bu tərif sənindir, yaxşı qulaq as,
-Dolansın boynuma qucaq qolların.
+Dolansın boynuma qulac qolların.
 
 Bu eşqin ucundan canım alışır,
 Qərib könül bircə sənlə barışır,

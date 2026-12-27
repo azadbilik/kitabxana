@@ -32,7 +32,7 @@ Pərvanə tək şəmə yandım
 Leylisiz Məcnuna döndüm
 Dillərdə dastan mən oldum
 
-Nursam həsrətim yara
+Novrəsəm həsrətim yara
 Qönçə tək düşdüm kənara
 Yarı tapşırdım əğyara
 Bu dərdə pasiban mən oldum

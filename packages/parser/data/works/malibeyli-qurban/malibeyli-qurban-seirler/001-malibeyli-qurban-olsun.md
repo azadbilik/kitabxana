@@ -19,7 +19,7 @@ Gözləri nərgis tək xoş nəzər olsun.
 Telləri xurmayı, zülfü siyahı,
 Cəmalı məhv edər şəms ilə mahı,
 Gərdəni çəkilmiş sanki sürahi,
-Mələk xuyunda sərbəsər olsun.
+Məlaik xuyunda sərbəsər olsun.
 
 Cəbhəsi müdəvvər bədr tək bəyaz,
 Cəfasında işvə, səfasında naz,
@@ -48,6 +48,6 @@ Yaşadıqca gözəllikdə bizəval,
 Əvvəl-axır hüsnü bərabər olsun.
 
 Ləhcəsi ahəstə, üzü xoş gülən,
-Nükdəşinası əhli-kamal, dərd bilən,
+Nüktəşinası əhli-kamal, dərd bilən,
 Aşina olmaya ona hər gələn,
 Əhd-ü iqrarında mötəbər olsun.

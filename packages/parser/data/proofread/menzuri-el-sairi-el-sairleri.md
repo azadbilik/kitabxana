@@ -22,7 +22,7 @@ Bilməz gözüm baxa bunun hansına,
 Qorxuram düşəsən eşq sevdasına,
 Axır gələ iltəcaya qaşların
 
-Yoxdur bu dünyada yar həmdəm,
-Gündən günə artır möhnətim, qəm,
+Yoxdur bu dünyada yar həmdəmim,
+Gündən günə artır möhnətim, qəmim,
 Mənzurim qərq oldu dəryada gəmim,
 Qoymaz yetəm təmənnaya qaşların

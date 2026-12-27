@@ -17,7 +17,7 @@ Məgər sənsən dəbistani-behiştin,
 Dəhanın çeşmeyi-şərabən-təhur,
 Hüsni-ruyin gülüstani-behiştin
 
-Heç pəri sən kimi işvəkar olmaz,
+Heç pəri sən kimi işvəgər olmaz,
 Heç mələk sənin tək ləbi-şəkər olmaz,
 Gözəllikdə sənə bərabər olmaz,
 Nə huriyyəsi, nə qılmani-behiştin

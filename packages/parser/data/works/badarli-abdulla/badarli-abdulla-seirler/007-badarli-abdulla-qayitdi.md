@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Bir nazənin huri mələk simalı
 Gəldi, məni gördü, güldü, qayıtdı
-Pənhanı göstərib gül yekağını
+Pənhanı göstərib gül yanağını
 Tər yüzünə şəbnəm doldu, qayıtdı
 
 Vəsf eyləmək olmaz xədü-xalını
@@ -24,7 +24,7 @@ Biçarənin canın aldı qayıtdı
 
 Mən görmüşəm gözəllərin çoxunu
 Belə olmaz, amma boyu-buxunu
-Mijqandan çəkdi xədəng oxunu
+Mijqanından çəkdi xədəng oxunu
 Yaralı canıma çaldı, qayıtdı
 
 Gözlər ikən gözlərimə yetişdi

@@ -15,7 +15,7 @@ status: DRAFT
 Getməz qonaq budur ki aliyi-mədardən
 Ta yetməsə xəbər ona fəsli-bahardən
 
-Çıxmaz bu qış günü yuvasından nə mərmur
+Çıxmaz bu qış günü yuvasından nə mar-mur
 Get al xəbər xəzinədəki şahmardən
 
 Ol köftə hindivanə sifət bəndivanım
@@ -33,7 +33,7 @@ Ta bir gün olmasa gedərəm ixtiyardən
 Çay və çilovdan üzmə əlim ta üzülməsin
 Ümid əlin cəza günü Düldül süvardən
 
-Hər ki gedən deyil özgə, vermə qüssələr
+Hərgiz gedən deyil, özünə vermə qüssələr
 Salma özün əbəs yerə sən etibardən
 
 Kürsü başında qış günü söhbət şirin düşər

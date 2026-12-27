@@ -15,7 +15,7 @@ status: DRAFT
 Bir bağda bülbül olmasa,
 Gülün nə miqdarı, dilbər,
 Dal gərdənə tökülməsə,
-Tellərin nə miqdarı, dilbər.
+Telin nə miqdarı, dilbər.
 
 Əlin yardan üzülməsə,
 Xumar gözlər süzülməsə,

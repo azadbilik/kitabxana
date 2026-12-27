@@ -12,7 +12,7 @@ Düşmən oldu şad
 
 Düşmənin ki fürsət ola dəstində
 Etimad bulunmaz bənd ü bəstində
-Nə eyik var durursan quyu üstündə
+Nəyin var durursan quyu üstündə
 Bəlkə ərin bundan
 Anlaya bir zad
 Törəyə fəsad
@@ -35,7 +35,7 @@ Noxtasın sərçülin ləzgi soymuşdu
 Kirvə Məhəmməd xan bək
 Dövlətin ziyad
 Həm evin abad
-Sümüklün polad
+Sümüyün polad
 
 Poladdan bərk olur canı ləzginin
 Heç kəsə qaynamaz qanı ləzginin
@@ -48,14 +48,13 @@ Dayanmaz Bağdad
 Bağdad Bəsrə (Bərdə) birdə Ərdəbil
 Məhəmmədqulu bək bizə göndərmişdi heyl
 Körpü kəndi Xalac Yıxay kəndə bil
-
 Şamaxı Salyan
 Pərakəndə bad
 Birdə ol Cavad
 Bi-nun vəs-sad
 
 Sad surəsin oxu gecə və gündüz
-Ağ Qız Oğlu Pəri ol yolqa düz
+Ağ Qız Oğlu Pəri ol yoluna düz
 Nilərsən istəməş inək ya öküz
 Çəkil bir guşəyə
 Haqqı ilə yad

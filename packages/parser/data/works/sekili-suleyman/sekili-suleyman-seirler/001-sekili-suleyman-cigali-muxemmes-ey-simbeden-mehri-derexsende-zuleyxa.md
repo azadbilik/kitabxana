@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Ey simbədən, mehri-dərəxşəndə Züleyxa,
 Ey kani-məlahət, ləbi pürxəndə Züleyxa,
-Qılma saçın bu qədər pərakəndə Züleyxa,
+Qılma saçını munca pərakəndə Züleyxa,
 Ey gözləri şəhla,
 Ey qaməti rəna,
 Ey sani-Leyla,
@@ -36,7 +36,7 @@ Ey qönçədəhən, rəhm elə, zülmündən usandım,
 Bundan sora yox tab və təvan məndə Züleyxa.
 
 Nəsrin tökülüb şahrüxün tərəfinə heyhat,
-Nərad qəzaş dər həyrətdə qalıb mat,
+Nərradi-qəza şeşdəri-həyrətdə qalıb mat,
 Haqqa ki sənin hüsnün olub aləmə isbat,
 Bir mahləqasan,
 Bir abi-bəqasan,
@@ -44,12 +44,12 @@ Bir eyni-səfasan,
 Sən əhli-vəfasan,
 Yox heyf ki yarın,
 Sən tərfə nigarın,
-Bu zinət ilə düşsə əgər Misrə gədarın,
+Bu zinət ilə düşsə əgər Misrə güzarın,
 Hüsnün edəcək Yusifi şərməndə Züleyxa.
 
 Gül gül üzünü görmək üçün bağa çəkilmiş,
 Lalə döşünü dağlayıb dağa çəkilmiş,
-Qarsına ki körkəc ovda yaylağa çəkilmiş,
+Qar sinəni görcək o da yaylağa çəkilmiş,
 Ey xosrovi-xavər,
 Ey şəmsi-münəvvər,
 Eşqin məni yeksər

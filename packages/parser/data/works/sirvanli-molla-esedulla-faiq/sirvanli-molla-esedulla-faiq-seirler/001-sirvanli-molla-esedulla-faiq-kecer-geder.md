@@ -24,7 +24,7 @@ Gər qəsri-zərnigar münəqqəş tikilməsə,
 Gər rəxti-xabi-tərmeyi-məxmər döşənməsə,
 Köhnə palas içində yatarsan keçər gedər.
 
-Mərkəbi-zərlicam tilapuş minməsən,
+Mərkubi-zərlicam tilapuş minməsən,
 Mənzilləri piyadə gedərsən keçər gedər.
 
 Gər mətbəxində aş-pilovnan bişməsə,
@@ -36,7 +36,7 @@ Bir qədər nani-xuşk yersən keçər gedər.
 Qənd ü nəbat, çayi-Xətayi tapulmasa,
 Bir cürə ab nərm içərsən keçər gedər.
 
-Gər kasəyi-müşəbbək artıq olmasa,
+Gər kasəyi-müşəbbəki-Ərtəng olmasa,
 Zərfi-xəzəfdə şərbət içərsən keçər gedər.
 
 Gər sim ü zər, xəzanə Qarunu yığmasan,

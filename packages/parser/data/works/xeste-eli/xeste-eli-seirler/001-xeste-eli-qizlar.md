@@ -14,7 +14,7 @@ status: DRAFT
 Bir bölük sona tək göllər üstündə
 Düzülüb dönübdür durnaya qızlar.
 Xəşmə gəlib qəmzələri coşubdur,
-Qəsd edibdir bizi qırmağa qızlar.
+Qəsd edibdir bizi qırmaya qızlar.
 
 Ət basıban baldırları bitişib,
 Vaxtı keçib bir-birindən ötüşüb,

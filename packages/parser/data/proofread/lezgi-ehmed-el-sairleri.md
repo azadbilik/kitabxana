@@ -29,7 +29,7 @@ Kəpənəkdir qanadında xalı var.
 — Ləzgi Əhməd:
 O nədir ki lalə onu bürüməz,
 O nədir ki yaz-qış qarı ərimməz,
-O nədir ki çox az xərc eyləməz,
+O nədir ki çox az xaric eyləməz,
 İnsan ilə fitnə qurar feyli var.
 
 @@ 275
@@ -37,7 +37,7 @@ O nədir ki çox az xərc eyləməz,
 — Xəstə Qasım:
 Tur dağıdır, lalə onu bürüməz,
 Şah dağıdır, yaz-qış qarı ərimməz,
-O şeytandır, çox az xərc eyləməz,
+O şeytandır, çox az xaric eyləməz,
 İnsan ilə fitnə qurar feyli var.
 
 — Ləzgi Əhməd:
@@ -80,25 +80,3 @@ O könüldür ləpə vurmaz bulanar,
 O gündür ki on iki bağ dolanar,
 Yer üzüdür o Allahdan sulanar,
 O daşlardır gözlərində yuxu var.
-
-# Deyişmə: Dağıstandan gələn gəlin
-
-— Lətif:
-Dağıstandan gələn gəlin, mən səni qonaq eylərəm,
-Ox atarım sazın sınar, könlünü viran eylərəm.
-
-— Leyla xanım:
-Sən məni qonaq eylə sən, can sənə qurban eylərəm,
-Ox atsan qan tökülər, rəxtini ələvan eylərəm.
-
-— Lətif:
-Yaxşı görsəm mən avazın, çəkərəm işvə-nazın,
-Soyaram paltarın, sazın, mən səni üryan eylərəm.
-
-— Leyla xanım:
-Mənim adım Leyla xanım, cəsədimdə oynar canım,
-Abdulla bəydir cavanım, Lətifi biryan eylərəm.
-
-— Lətif:
-Lətifəm, sən məni tanı, gör gələn bu şövkət və şanı,
-Qoynundakı şamamanı yük dutub karvan eylərəm.

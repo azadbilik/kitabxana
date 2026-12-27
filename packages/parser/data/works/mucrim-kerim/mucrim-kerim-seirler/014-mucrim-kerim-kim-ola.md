@@ -11,7 +11,7 @@ order: 14
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Fələyin əlindən qılan ah-ü zar,
+Fələk əlindən qılan ah-ü zar,
 Biri mənəm, biri, ya rəbb, kim ola.
 Gül rüxsarına çəkən intizar,
 Biri mənəm, biri, ya rəbb, kim ola.

@@ -34,7 +34,7 @@ Sən ağlama mən ağlaram
 
 Bülbüllər geyinibdir ağı
 Sinəmə çəkdin dağı
-Hüsnünün çeşmim çırağı
+Hüsnün çeşmim çırağı
 Sən ağlama mən ağlaram
 
 Gözüm açıb göründüm gül

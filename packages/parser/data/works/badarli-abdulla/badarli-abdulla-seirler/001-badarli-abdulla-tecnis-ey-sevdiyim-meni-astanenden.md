@@ -15,21 +15,21 @@ status: DRAFT
 Ey sevdiyim, məni astanəndən
 Ayrı saldı sək sifətlü Qarabağ
 Dedim: Qəmə qərqəm, tut əlimdən çək
-Deməmişdim ki, gəl başıma Qarabağ
+Demədim ki, gəl başıma Qarabağ
 
 Kəştə çıxıb süsən-sünbül dərgədə
 Gül üzünə inci düzmüş dərgədə
-Kəlbək olub yaslanmışam dərgədə
+Kəlbin olub yaslanmışam dərgədə
 İnanmasan sal boynuma Qarabağ
 
 Görək duran bizə aya tən edər
 Alim olan oxur, ayə tən edər
 Münəvvər cəmalın ayə tən edər
-Ağ sinənin istiğna qılar Qarabağ
+Ağ sinən istiğna qılar Qarabağ
 
 Sərrafəm, istərəm gərəkdir mənə
 Lütf ilə burqəyin gərəkdir mənə
-Yarsından ayrılsam gərəkdir mənə
+Yar, səndən ayrılsam gərəkdir mənə
 Bir molla, bir tabut, bir də Qarabağ
 
 Eşqin mənə verir ay, ağlar gözüm

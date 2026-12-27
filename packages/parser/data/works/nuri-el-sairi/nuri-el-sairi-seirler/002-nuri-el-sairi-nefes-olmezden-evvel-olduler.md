@@ -18,7 +18,7 @@ Baqi həyatı buldular
 Haqq yolunun aşiqləri
 
 Çün şahrahə getdilər
-Vüsəl elinə yetdilər
+Vüslət elinə yetdilər
 Ərş üzrə seyran etdilər
 Haqq yolunun aşiqləri
 
@@ -28,11 +28,11 @@ Yarın cəmalın gördülər
 Haqq yolunun aşiqləri
 
 Dəryayi-eşqə girdilər
-Yetməzmi, ya Allah, dedilər
+Yetməzmi Allah dedilər
 Dürri-məhəbbət dərdilər
 Haqq yolunun aşiqləri
 
 Ey Nuri, gəl sən daxı var
 Bu yolda qıl canın nisar
-Əlbəttə bulur vüsəli-yar
+Əlbəttə bulur vəsli-yar
 Haqq yolunun aşiqləri

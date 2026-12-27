@@ -23,7 +23,7 @@ Danışanda şəhdi-zülal tökülə
 Bir dodağı şəkər, biri bal gərək
 
 Huri-qilmandan gərəkdir soyu
-Mələk sifətli pəridən xuyu
+Məlaik sifətli pəridən xuyu
 Sürahidən qəddi, minadan boyu
 Gərdəni üstündə qara tel gərək
 

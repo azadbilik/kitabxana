@@ -7,13 +7,13 @@ Məhşərə qaldı divanım Əsli
 Mən bilirəm səni mənə verməzlər,
 Ağ məmənin dağına dolanım Əsli
 
-Dünyanın dövləti gəlməz eyninə,
+Dünyanın dövləti gəlməz eynimə,
 O qulac qolun dola boynuma
 Girgilən Kərəm qıl gəlib qoynuma,
 Aralıqda çoxdu peymanım Əsli
 
 Mən Kərəməm neyləmişəm bilmərəm,
-Qara bağrım xəncər ilə dilərəm
+Qara bağrım xəncər ilə pilərəm
 Bir canım var sənə qurban eylərəm,
 Qurbandır başına bu canım Əsli
 
@@ -26,7 +26,7 @@ Niçün cismi üryan olmuş gedirsən
 
 @@ 252
 
-Tutmaz idin bir füqərənin əlini,
+Tutmaz idin bir fəqirin əlini,
 Sormaz idin bir yoxsulun halını
 Halal haram qazandığın malını,
 Bu dünyada açmış tökmüş gedirsən
@@ -62,21 +62,21 @@ Yoldaşım olubdur Mahrasa mənəm
 # Gəlsin
 
 Oturan ağalar duran qazilər,
-Lənət bu dünyanın işinə gəlsin
+Nəhlət bu dünyanın işinə gəlsin
 Məni yardan yarı məndən ayıran,
 Haqqın bəlasının peşinə gəlsin
 
 O kimdir ki qabaqda var şatiri,
 Qadir Allah belə zülmü götürü
 Mən yanıram Əsli yardan ötəri,
-Rəhmin gəlsin gözümün yaşına
+Rəhmin gözümün yaşına gəlsin
 
 Ziyad xan oğluyam, siz də bilərsiz,
 Dəvasız dərdimə dərman deyirsiz
 Dad qazilər məni niçün qınarsız,
 Məni qınayanın başına gəlsin
 
-Xan Kərəmin dəstək verin dəstinə,
+Xan Kərəmin dəstin verin dəstinə,
 Düşmən gəlir dörd bir yandan qəsdinə
 Qoy öləndə Əsli gəlsin üstünə,
-Ağlasın sədası qulağına gəlsin
+Ağlasın sədası guşinə gəlsin

@@ -25,12 +25,12 @@ Aparıban tapşırarlar getdiyin oğlana, qız
 
 Yadə getmə, mənə gəl ki, etibar əldən gedər
 Məni qoyub oymayadə doğru yar əldən gedər
-Şəhər yarsız bu könül mülkü uçar, əldən gedər
+Şəhriyarsız bu könül mülkü uçar, əldən gedər
 Düşərəm payına ol vəqt ixtiyar əldən gedər
 Sonralar peşman olarsan, lənət et şeytanə qız
 
 Heyf olar, bilməz inan, lalə yanağın ləzzətin
 Oynamağın, gülməyin, həzlin məzağın ləzzətin
-Tirmənin ağ döşəyin, nəsrin buxağın ləzzətin
+Tirmənin ağ döşün, nəsrin buxağın ləzzətin
 Qənd dilin, şəkər dəhanın, bal dodağın ləzzətin
 Necə olmaz xəstə Talib dəli ya divanə qız

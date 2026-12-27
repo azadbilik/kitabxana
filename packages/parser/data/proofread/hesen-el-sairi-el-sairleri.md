@@ -22,7 +22,7 @@ Nəsldə Adəmsən, hüsndə pərizad,
 Qamətin ər'ərdir, qolların şimşad,
 Bu şan və şövkətdə heç insan yoxdur
 
-Düşkün halın sitəmkarə demək,
-Yalvarıb vara-vara demək,
-Bu Həsənin ərzin yarə demək,
+Düşkün halın sitəmkarə deməyin,
+Yalvarıban vara-vara deməyin,
+Bu Həsənin ərzin yarə deməyin,
 Məgər bu arada müsəlman yoxdur

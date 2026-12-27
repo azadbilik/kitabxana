@@ -7,8 +7,8 @@ Göründü gözümə maya qaşların,
 Dəryanı qaranı qapladı şövqün,
 Bənzər üç günlük aya qaşların
 
-Hüsnü cahana vurubdu tuğu,
-Yaz gül nicə artar bülbülün zövqü,
+Hüsnün cahana vurubdu tuğu,
+Yaz gəlincə artar bülbülün zövqü,
 Çaxdı dərunumu cəmalın şövqü,
 Əqlimi oğratdı zaya qaşların
 
@@ -27,7 +27,7 @@ Salmasın düşkünü paya qaşların
 # Ağca qız
 
 Səni gördüm oldu əqlim pərişan,
-Əridi ürək kimi yağı ağca qız,
+Əridi ürəyimin yağı ağca qız,
 Mən öz muradımı aldığım zaman,
 Tanımazsan solu sağı ağca qız
 

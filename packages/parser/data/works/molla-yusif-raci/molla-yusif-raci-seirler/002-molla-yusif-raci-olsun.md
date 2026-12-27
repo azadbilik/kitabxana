@@ -33,7 +33,7 @@ Sənə hər gündə qarğaram,
 İstər mənə günah olsun
 
 Döndərdin yaşımı çaya,
-Düşəsən sən ah-vaya,
+Düşəsən sən də ah-vaya,
 Qisas əlbəttə fərdaya,
 Qalmaz belə agah olsun
 

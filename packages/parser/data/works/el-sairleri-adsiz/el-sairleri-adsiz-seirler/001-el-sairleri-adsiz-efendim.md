@@ -16,12 +16,12 @@ Bu dünya kimsəyə qalmaz, əfəndim.
 Bu fani dünyada ləzzət çəkələm,
 Bu dünya kimsəyə qalmaz, əfəndim.
 
-Dünyanın bir adı fanidir, fani,
+Dünyanın bil adı fanidir, fani,
 Beş gün qonaq saxlar ancaq insanı,
 Təxtindən endirmiş çox Süleymanı,
 Bu dünya kimsəyə qalmaz, əfəndim.
 
-Bayquşların məskəni çöldür əzəldən,
+Bayqular məskəni çöldür əzəldən,
 Bülbülün dilbəri güldür əzəldən,
 Atalardan qalma sözdür əzəldən,
 Bu dünya kimsəyə qalmaz, əfəndim.
@@ -33,5 +33,5 @@ Bu dünya kimsəyə qalmaz, əfəndim.
 
 Uçurma bülbülü əlində ikən,
 Qaçırma şahbazı qolunda ikən,
-Sürə kürdüranı əlində ikən,
+Sürə gör dövranı əlində ikən,
 Bu dünya kimsəyə qalmaz, əfəndim.

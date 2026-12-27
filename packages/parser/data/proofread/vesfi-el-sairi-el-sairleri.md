@@ -5,7 +5,7 @@
 Məndən özgə gözəl yarım
 Qədr-izzət bilən olmaz
 Mənim tək eşq rahında
-Yaslanıb qalan olmaz
+Yaslanıban qalan olmaz
 
 Eşqində düşmüşəm dərdə
 Rəhmin yox bu ruxi-zərdə
@@ -17,7 +17,7 @@ Qaşın aşiq qibləgahı
 Ağlaram hər səhər gahı
 Gözüm yaşın silən olmaz
 
-Alır əqlimi çeşmi-mastın
+Alır əqlim çeşmi-mastın
 Öldürməkdir məni qəsdin
 Məhəbbət ayağın kəsdin
 Daxi səndən gələn olmaz

@@ -19,7 +19,7 @@ Bu dərdə həmdəmim olan qardaş
 
 — Şah Səməd:
 Səbr ilə, qardaşım, qəza işidir
-Danışma bu sözləri, aman, qardaş
+Danışma bu sözləri, əl-aman, qardaş
 O can sənin deyildir, mənim canımdır
 İki təndə varıq bircə can, qardaş
 
@@ -32,14 +32,14 @@ Ox deyib danışıban yanan qardaş
 — Şah Səməd:
 Gecə-gündüz dilərəm haqdan hacəti
 Mövlam bizə versin işdə nicati
-Tanrı başa dək versə həyatı
+Tarı başa dək versə həyatı
 Yetərik mətləbə havadən, qardaş
 
 — Abdulla:
 Gəlibən düşdük qərib ellərə
 Çox yaşlar axıtdıq biz bu çöllərə
 Qəlbi sınıq baxırıq daim yollara
-Zülmün ocağında qovrulan qardaş
+Zülmün ocağında qıvrılan qardaş
 
 — Şah Səməd:
 Gəl ağlama, Abdulla, sən birdə hərgiz
@@ -62,7 +62,7 @@ Aşıb daşıb keçdi dəryadan qardaş
 — Abdulla:
 Aşiq olan tökər gözdən yaşını
 Yar yolunda qoyar can və başını
-Fikr eylər özünə haqqın işini
+Fikr edər özünə haqqın işini
 Kim qaçıb qurtular qəzadan qardaş
 
 — Şah Səməd:

@@ -35,4 +35,4 @@ Peşimanlıq əl verdi, göndərdim qasid,
 Yaman bəlalara tuş olsun həsid,
 
 Əhdü iqrarında olmasın fasid,
-Yaxadan Müştaqinin tutmuş əli var
+Yaxandan Müştaqinin tutmuş əli var

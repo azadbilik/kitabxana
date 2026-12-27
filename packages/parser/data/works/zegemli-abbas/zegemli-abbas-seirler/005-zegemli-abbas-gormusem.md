@@ -17,8 +17,8 @@ Mən Misri, İslambulu, Şamı görmüşəm
 Haradakı adı bəlli gözəl var
 Gəzübən ad-bə-ad hamı görmüşəm
 
-Güzgü alıb mah cəmalın görsənə
-Daraq alıb zülfərini hörsənə
+Ayna alıb mah cəmalın görsənə
+Şanə alıb zülflərini hörsənə
 Gözəllikdə heç kim olmaz tay sənə
 Mən Yusif və gül əndamı görmüşəm
 

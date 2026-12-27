@@ -30,7 +30,7 @@ Ya buxağdır ya zənəxdan Yasinə
 Rəvamıdır əllərində oxuna,
 Ərzim yetməz qulluğunda oxuna,
 Nişanə tək məni müjgan oxuna,
-Qanlı qəmzənin gərdənimdə Yasinə
+Qanlı qəmzən gərdənimdə Yasinə
 
 Həsrətindən bağrım başı yüz yarə,
 Bayqumlu dolanıbdır yüz yarə,

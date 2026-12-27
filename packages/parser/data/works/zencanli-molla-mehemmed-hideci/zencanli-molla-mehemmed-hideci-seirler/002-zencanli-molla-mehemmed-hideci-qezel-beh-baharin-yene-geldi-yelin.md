@@ -18,8 +18,8 @@ Qış keçib getdi o qar və külək və dəmdəməsi
 Oldu bayram, ağaclar gül açıb, quşlar oxur
 Hanı saqi o gül, öz ağzıma olsun məməsi
 
-Ey ki uqbanı öyrənsən bəyənibsən nəyini
-Di görüm yaxşıdır aya o xərabın nəməsi
+Ey ki uqbanı öyərsən bəyənibsən nəyini
+Di görüm yaxşıdı aya o xərabın nəməsi
 
 Dövlət-u səltənəti, cah-u cəlalı bu yerin
 Nemət-u izzəti bir arpaya dəyməz həməsi
@@ -27,8 +27,8 @@ Nemət-u izzəti bir arpaya dəyməz həməsi
 Bu solan gülşəni, qəm düşkünü, yanmış cigəri
 Sübh-u axşam duasında budur zəmzəməsi
 
-Əhli-təfriş aya kaş ki kəssin sən qələmi
-Əhli-Təbriz həmişə itti olsun qəməsi
+Əhli-təfriş aya kaş ki sınsın qələmi
+Əhli-Təbriz həmişə iti olsun qəməsi
 
 Hidəci, harda tamaşa, hara ol qara günün
-Odı çoxdan alınıb, meyxanədə asıldı gəməsi
+Odı çoxdan alınıb, mıxda asıldı gəməsi

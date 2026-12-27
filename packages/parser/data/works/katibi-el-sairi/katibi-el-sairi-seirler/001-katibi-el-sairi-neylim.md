@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Bahar oldu, qurı çaylar daşalı,
 Sökuldu könlümün bəndi, neylim.
-Xubların sərdarına könlüm düşəli,
+Xublar sərdarına könlüm düşəli,
 Ciyər kabab oldu, yandı, neylim.
 
 Baxın indi şol bülbülün zarına,
@@ -27,6 +27,6 @@ Yarım yadlar ilən qurmuş bazarı,
 Gəlmiş mənə içər andı, neylim.
 
 (Katibi) aydır: sil könlünün pasını,
-Arayıb bul gözlərin xasını,
+Arayıb bul gözəllərin xasını,
 Doldurmuş əlində zəhr tasını,
 Susu deyib ağu sundu, neylim.

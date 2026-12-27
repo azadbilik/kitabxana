@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Şəkərsən, şəhdsən, şəkər xasən sən,
 Sənin yekağından lalə-zar güzər.
-Saçın gərdənində silsilə təki,
+Saçın gərdənində səlasil təki,
 Reyhan telindən intizar güzər.
 
 Dəhanın həqqədir, inci dəndanın,

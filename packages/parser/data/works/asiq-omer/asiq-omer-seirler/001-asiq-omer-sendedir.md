@@ -11,9 +11,9 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Getmənəm obağdan, çıxmasın adın sənin,
+Getmənəm obandan, çıxmasın adın sənin,
 Söylənməsin heç bir yerdə yeməli zadın sənin,
-Əmdim şirin dodaqların, bal dadır dadın sənin,
+Əmim şirin dodaqların, bal dadır dadın sənin,
 Küsmə, dilbər, barışalım, hər qəbahət məndədir,
 Versələr dünya xəracın, bil ki, gözüm səndədir.
 
@@ -25,7 +25,7 @@ Versələr dünya xəracın, bil ki, gözüm səndədir.
 
 Girdim dostun bağçasına, gül açmış fincan kimi,
 Ağ üzündə iki xal var, hər biri mərcan kimi,
-Gəl soyunaq, bir də yataq, iki tində bir can kimi,
+Gəl soyunaq, birgə yataq, iki təndə bir can kimi,
 Küsmə, dilbər, barışalım, hər qəbahət məndədir,
 Versələr dünya xəracın, bil ki, gözüm səndədir.
 

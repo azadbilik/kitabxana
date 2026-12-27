@@ -22,7 +22,7 @@ Al qanə boyandı çöni Gəncənin
 Gəncəli Həsənəm, yürəyim acı,
 Moskov fürsət tapıb çaldı qılıncı,
 Şəmşədinli, Qazax, Borçalı, Gürcü,
-Talayıb qalmadı malı Gəncənin
+Taladı, qalmadı malı Gəncənin
 
 @@ 066
 

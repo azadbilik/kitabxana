@@ -23,9 +23,9 @@ Bağçada alvan çiçəklər,
 Dərməyə nazlar gələyir
 
 Gələr bir bölük gözəllər,
-Ağ üzə inci düzlər,
+Ağ üzə inci düzəllər,
 Bağçada alvan xəzəllər,
-Düşənək nazlar gələyir
+Döşənin nazlar gələyir
 
 Gələr ax yatmalı çağlar,
 Gül reyhan qönçəli bağlar,
@@ -35,4 +35,4 @@ Yol verək nazlar gələyir
 Qaracaoğlan dilək dilər,
 Payluq alıb gözün silər,
 Kafirdən qalma körpülər,
-Bərk duraq nazlar gələyir
+Bərk durun nazlar gələyir

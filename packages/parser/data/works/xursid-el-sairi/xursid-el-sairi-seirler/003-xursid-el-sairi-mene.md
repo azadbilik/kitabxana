@@ -16,7 +16,7 @@ Gözümə göründü mahtab mənə,
 Müjganları dəydi, bağrımı dildi,
 Daxi neyləyəcək o kitab mənə
 
-Qayıdıb cananı mən bir olaydım,
+Qayıdıb cananı mən bir bulaydım,
 Heyrətdən qurtarıb hala gələydim,
 Qoyaydın yarıma qurban olaydım,
 Bimürvət niçün səpdin ab mənə

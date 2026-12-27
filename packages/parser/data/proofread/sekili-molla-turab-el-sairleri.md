@@ -22,9 +22,9 @@ Tutulub dörd tərəfi ləl kəharə qırmızı
 
 Dərdimə elə dəva ay yüzü ağ xalı qara
 Qoyma dünyada qalım bəxti qara halı qara
-Çox keçir aşiqin abı qara salı qara
+Çox keçir aşiqin ayı qara salı qara
 Bərcinin belə olub neylim iqbalı qara
-Yalvarım Tarı qıla təzəcə çarə qırmızı
+Yalvarım Tarı qıla tezlicə çarə qırmızı
 
 @@ 033
 
@@ -44,7 +44,7 @@ Xoy və Salmas Marağa Təbriz və Təhranda deyil
 Yığasan İran Turan olmaz dirnağı Tiflisin
 
 Şəhr-i Tiflis içində yetmiş iki millət gəzər
-Kimisi yaşıl geyir kimisi gir lalə-zar
+Kimisi yaşıl geyir kimisi geyir lalə-zar
 Yenaral polkovniki gər sayasan olur həzar
 Min dəftərxanası var divan üçün yazı yazar
 Gecə ta yarıyadək açıq olur dükan bazar
@@ -60,13 +60,13 @@ Dirəm ki beş yüzdən çoxdur dostağı Tiflisin
 @@ 034
 
 Ağalar qulaq asın vəsf Gürcüstanı diyim
-Cəm Tiflisdə olan millətlərin sayı diyim
+Cəm Tiflisdə olan millətlərin sanı diyim
 Baş açıq Gürcü Orus Fəranq müsəlmanı diyim
 Ləzgi Qəbərdin Ermeni İngilis Multanı diyim
 Gündə çıxuyin külü-mətaʼ və karvanı diyim
 Gün batandan gün doğan bilər sorağı Tiflisin
 
-Tiflisi görən kimi yekdü dərdim oldu çahar
+Tiflisi görən kimi yekdi dərdim oldu çahar
 Kür daşıb arasından açılıbdır təzə bahar
 Tavadlar geyinərlər hər biri bir özgə təhər
 Atəşsiz hamamı var kim görübdür belə şəhər

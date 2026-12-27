@@ -13,11 +13,11 @@ status: DRAFT
 ---
 Ey könül, dar-i fənadan köçməyə şübhənmi var,
 Ol əcəl cami-şərabın içməyə şübhənmi var,
-Əzrail gələndə köksün üstünə sən qorxudan,
+Əzrail gəlincə köksün üstünə sən qorxudan,
 Gözlərindən qanlı yaşı tökməyə şübhənmi var
 
 Yer üzündə çalınıb sur, cümləmiz qalxsaq gərək,
-Fani də itməz deyib dörd birinə baxsaq gərək,
+Fani də yetməz deyib dörd birinə baxsaq gərək,
 Torpağı vətən tutub bir neçə il yatsaq gərək,
 Tər türab içrə tənin el gömməyə şübhənmi var
 

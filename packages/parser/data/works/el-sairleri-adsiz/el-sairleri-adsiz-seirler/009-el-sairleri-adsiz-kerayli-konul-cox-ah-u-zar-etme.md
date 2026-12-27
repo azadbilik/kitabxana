@@ -23,7 +23,7 @@ Kabab bağrım közə yaxma,
 Salma əfqanə sən məni.
 
 Axar yaşım girəbanə,
-Tökülüb doldu ümmanə,
+Töküldü doldu ümmanə,
 Bağışla indi Sübhanə,
 Şahmərdanə sən məni.
 
@@ -35,4 +35,4 @@ Salursan qanə sən məni.
 Qul ol hər çeşmi-xumarə,
 Xali-hindu sitəmkarə,
 Dərdim artdı vara-vara,
-Yetər dərmanə sən məni.
+Yetir dərmanə sən məni.

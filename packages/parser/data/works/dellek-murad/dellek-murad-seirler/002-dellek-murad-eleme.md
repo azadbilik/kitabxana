@@ -21,7 +21,7 @@ Tənəli söz xəncərdir, nizədir, oxdur,
 Qardaşın qardaşa vəfası yoxdur,
 Qardaşı qardaşa möhtac eləmə
 
-Namərd körpüsündən olsam, keçmənəm,
+Namərd körpüsündən ölsəm, keçmənəm,
 Karvan olsam, mənzilinə düşmənəm,
 Əldən camımı alıb içmənəm,
 Sağ əlimi sol ələ möhtac eləmə

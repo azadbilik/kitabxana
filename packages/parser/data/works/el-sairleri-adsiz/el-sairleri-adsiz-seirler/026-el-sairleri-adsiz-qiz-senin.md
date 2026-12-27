@@ -17,11 +17,11 @@ Görcək aşiqin canın üzürsən,
 Qələm tək çəkilmiş qaşın, qız sənin.
 
 Sən ki mənim oldun, tutaram toyun,
-Xubğa yaraşır oladın söyün,
+Xubluğa yaraşır övladın soyun,
 Məməyin əyan oldu, uzandı boyun,
 Gərək on beş ola yaşın, qız sənin.
 
-Bu gündən zəmistan görünən yazdır,
+Bu gedən zəmistan görünən yazdır,
 Dəstimdə dutmuşam xub dolbazdır,
 Görən deyir Səmərqəndi kağızdır,
 Savalan qarıdır döşün, qız sənin.

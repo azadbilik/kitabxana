@@ -15,7 +15,7 @@ status: DRAFT
 Yaran tutub afaqı, hamı qəm bahalıqdan,
 Əfqanə gəlib mərdümi-aləm bahalıqdan.
 
-Hifz eyləsin xaliq bizi bundan bətərindən,
+Hifz eyləyə xaliq bizi bundan bətərindən,
 Yalvarmıya naməhrəmə məhrəm bahalıqdan.
 
 Bir elə cavanmərd hanı sahib-dövlət,
@@ -51,7 +51,7 @@ Bəlkə baş açıb İsa Məryəm bahalıqdan.
 Bir ildi ki tədriclə bu payəyə yetmiş,
 Allah bilir artıqdı müqəddəm bahalıqdan.
 
-Bilmərəm nə zaman karə gələr dövlət və nemət,
+Bilməm nə zaman karə gələr dövlət və nemət,
 Biçarə olub bir para adəm bahalıqdan.
 
 Amma eylərəm bir para əvzaə təmaşa,
@@ -60,5 +60,5 @@ Tapmış hərə öz nəfsinə bir çəm bahalıqdan.
 Qənd müftə, düyü, yağ və qoyun, çay və qoqalı,
 Göstərmiş özün hər biri Hatəm bahalıqdan.
 
-Birçə mən biçarəyə əlhəq deyə bilmən,
+Birçə mən biçarəyə əlhəq deyə billəm,
 Xoş keçmədi bu mahi-Müharrəm bahalıqdan.

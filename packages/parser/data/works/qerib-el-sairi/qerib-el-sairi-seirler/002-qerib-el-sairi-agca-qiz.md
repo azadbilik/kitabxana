@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Səni gördüm oldu əqlim pərişan,
-Əridi ürək kimi yağı ağca qız,
+Əridi ürəyimin yağı ağca qız,
 Mən öz muradımı aldığım zaman,
 Tanımazsan solu sağı ağca qız
 

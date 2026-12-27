@@ -28,7 +28,7 @@ Buxaqların qoşa xallı
 Bəxti qara olan dilbər
 
 Şeyda bülbül təki ötdüm
-Varıb bir üzə ki yar tutdum
+Varıb bir özgə yar tutdum
 Dəxi səndən mən əl götdüm
 Dön gəl, sözü yalan dilbər
 

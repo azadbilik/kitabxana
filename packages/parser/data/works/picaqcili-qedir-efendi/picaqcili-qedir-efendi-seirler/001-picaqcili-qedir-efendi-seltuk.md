@@ -19,13 +19,13 @@ Qurutdum, dinkə saldım, çox məşəqqətlə birinc etdim,
 Bişirdim aşını, ondan nə şorba, nə həlim çıxdı.
 
 Qara dağlı çapubdur bizləri talan edib yəksər,
-Belə olsa, qamu çıxdı, nə ki bir səlim çıxdı.
+Belə olsa, qamu çıxdı, nə inki bir səlim çıxdı.
 
 Qonaq gəldi bizə bir gün neçə bir ləzgi mollası,
 Ziyafət etdim ortaya, əcaib xəngəlim çıxdı.
 
 Nizam-i ləfzini gördüm, əzizim, xeyli qabildir,
-Mənimdə bəd əz ən şairlik etməkdən əlim çıxdı.
+Mənimdə bəd əz an şairlik etməkdən əlim çıxdı.
 
 Yetişdi bülbül nəzmin, gülüşdük qönçə güllər tək,
 Mənimdə təb'i-şurimdən bu nəzm gülməlim çıxdı.

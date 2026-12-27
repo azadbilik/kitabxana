@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Salam və əleyküm, Çaylı İsmayıl
 Axirət haqqını sədaqət ilə
-Bu dostluğu gəl, eyləmə təğafül
+Bu dostunu gəl, eyləmə təğafül
 Bəlağət kanısən, fəsahət ilə
 
 Xatirindən bu fəqiri unutma
@@ -53,6 +53,6 @@ Nə durmusan, mənim ey dəli könlüm
 Yoldaşımız gedir cəsarət ilə
 
 Ey Abdulla, nə öyürsən özünü
-İsmayılın tək yoluna gözünü
+İsmayılın tik yoluna gözünü
 Daha bəsdir, tamam elə sözünü
 Azca danış bunu məqalət ilə

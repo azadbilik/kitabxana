@@ -10,7 +10,7 @@ Gözləri nərgis tək xoş nəzər olsun.
 Telləri xurmayı, zülfü siyahı,
 Cəmalı məhv edər şəms ilə mahı,
 Gərdəni çəkilmiş sanki sürahi,
-Mələk xuyunda sərbəsər olsun.
+Məlaik xuyunda sərbəsər olsun.
 
 Cəbhəsi müdəvvər bədr tək bəyaz,
 Cəfasında işvə, səfasında naz,
@@ -41,13 +41,13 @@ Yaşadıqca gözəllikdə bizəval,
 Əvvəl-axır hüsnü bərabər olsun.
 
 Ləhcəsi ahəstə, üzü xoş gülən,
-Nükdəşinası əhli-kamal, dərd bilən,
+Nüktəşinası əhli-kamal, dərd bilən,
 Aşina olmaya ona hər gələn,
 Əhd-ü iqrarında mötəbər olsun.
 
 # Şöbədeyi-sərapa
 
-Bir gözəlin vəsfindən bu zaman
+Bir gözəlin əvsafından bu zaman
 Danışam, dirəm, söylərəm xitab,
 Bağlaram kitab,
 Olam sərhesab.
@@ -83,7 +83,7 @@ Təmam Hacı Turab.
 Təmam Hacı Turabdı: Köçərli, Qazıyan,
 Bulğuzlu, Numalı, Qəriyund, Üçoğlan,
 Həsənli, İmirli, Ərəb, Xınzırıstan,
-Bilməzlər Allahı, etməzlər səvab,
+Bilməzlər Allahı, etməzlər təvab (?),
 Yerləri zirab,
 Yoxdu bir adab.
 
@@ -94,7 +94,7 @@ Qaraman, Tirnovut, Ağdam, Köllücə,
 Cəbəlli, Kəngərli, Cinli, Yarımca,
 Birkeşad Çələbilər, Mərcanlı, Dəryab,
 Əcəb inqilab,
-Tökülər seylab.
+Tökəllər seylab.
 
 Seylab oldu sirişkimiz o yerdə,
 Bərbad olsun Maraqa, Tomaslı, Bərdə,
@@ -104,7 +104,7 @@ Qabaqda girdab,
 İşimiz xarab.
 
 Xarab oldu işlər, düşdük dərinə,
-Atıldıq Lüqqanın, mindik birinə,
+Atıldıq lotqanın, mindik birinə,
 Keçdik ondan, gəldik Şirvan yerinə,
 Nə gözəl adamlar yaradıb Vəhhab,
 Səxavət ərbab,
@@ -113,7 +113,7 @@ Biz görən əshab.
 Əshabilə getdim, gəzdim Səlyanı,
 Cavadı, Narlığı, Köyün, Talanı,
 Şahsevəni, Buzəvənd, Bəyat, Əlicanlı,
-Ucarlı, Qaraköz kimi keçən Zərdab,
+Ucarlı, Qaraköz gəmi keçən Zərdab,
 Yeyərlər kabab,
 Olarlar sirab.
 
@@ -127,8 +127,8 @@ Qaraoğlan Abada etmə iztirab,
 Rəncidə əsbab,
 Çəkərsən əzab.
 
-Əzabsız bir-bir Şivəndi, bir Ağdaş,
-Seyr edib bunları görmüşəm baş-baş,
+Əzabsız yer bir Şuvandı, bir Ağdaş,
+Seyr edib bunları gəzmişəm baş-baş,
 Vardı çox arif lər, tərfə baş naqqaş,
 Hər biri bir günə edər naz-ü itab,
 Pistanı həbab,
@@ -136,14 +136,14 @@ Məhəbbət qəlab.
 
 Qəlab məhəbbətdi, tövfiqli kəndi,
 Aliyşan bəyləri təmam biləndi,
-Cardamda durub təzə əfəndi,
+Cardamda törəyib təzə əfəndi,
 Yoxdu onun kimi bir aliy-cənab,
 Puşidə nəqab,
 Güftgusi nab.
 
 Güftgusi-nab, Üçqovaq, Padar,
 Hazır mayəhtacı içində bazar,
-Kimdir ol yazub Süqradan pozar,
+Kimdir ol yazub sonradan pozar,
 Kim ki qadir olsa olunmaz əyyab,
 Versin bir cavab,
 Nuş edək şərab.
@@ -156,10 +156,10 @@ Siyah tellər düşüb yekağın üstə,
 @@ 239
 
 Oynadı ğurab,
-Çeşmdə turab.
+Çeşmimdə turab.
 
-Turab çeşmdə, dilimdə səsdir,
-Gözlərin eşqi məndə həvəsdir,
+Turab çeşmimdə, dilimdə səsdir,
+Gözəllərin eşqi məndə həvəsdir,
 (Mələkballı Qurban) bu söhbət bəsdir,
 Çox söyləmə, gözümüzə gəldi xab,
 İstəsən səvab,
@@ -186,7 +186,7 @@ Tazə narına qurban olduğum.
 
 # Bilürmi
 
-Ərz-i halım qasid söylə dilbərə,
+Ərz-i halım qasid söylə dildarə,
 Gör ki mənim ah-ü zarım bilürmi.
 Dolanıb başına öp ayağını,
 Üzülübdür ixtiyarım bilürmi.
@@ -218,7 +218,7 @@ Altı qırxda oldum xeyli giranbar.
 
 Yeddi qırx olanda gəldim cahana,
 Şad oldu bu işdən həm ata, ana,
-Cismi-xak xunda düşdüm fəğana,
+Cismim xak xunda düşdüm fəğana,
 Qundaqdan beşiyə elədim süvar.
 
 Ana pistanından nuş elədim zad,
@@ -244,7 +244,7 @@ On ikidə eşqim oldu aşikar.
 @@ 242
 
 On üçümdə məclislərdə oturdum,
-On dörddə hər nə varsa götürdüm,
+On dördümdə hər nə varsa götürdüm,
 On beşdə Allaha iman gətirdim,
 Fərz ilə sünnəti bildim nə ki var.
 
@@ -294,7 +294,7 @@ Sirləri faş etdi o eybi-sattar.
 Rəbbim şəfqət etdi, sıratı keçdim,
 Firdovsi-əlada Kövsərdən içdim,
 (Mələkballı Qurban) cənnətə düşdüm,
-Mövlamızı orada elədim didar.
+Mövlamızı onda elədim didar.
 
 # Bu nə gövhərdir
 
@@ -319,7 +319,7 @@ Titrəyir təmam mərmər əndamı,
 
 Şəkərsən, şəhdsən, şəkər xasən sən,
 Sənin yekağından lalə-zar güzər.
-Saçın gərdənində silsilə təki,
+Saçın gərdənində səlasil təki,
 Reyhan telindən intizar güzər.
 
 Dəhanın həqqədir, inci dəndanın,
@@ -374,7 +374,7 @@ Təmam günlərim ayadın nədir.
 
 Ey ağalar, sizə bir ərz eyləyim,
 Rövzeyi-rizvandan, huri-ğılmandan,
-Tərreyi-tərrari şümarə bənzər
+Tərreyi-tərrari şahmara bənzər
 Bu tur insandan belə canandan.
 
 Sinəsi mərmərdən, qədi ərərdən,

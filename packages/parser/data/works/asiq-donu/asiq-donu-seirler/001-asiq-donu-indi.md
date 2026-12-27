@@ -25,7 +25,7 @@ Gəzər ovlağımda sonalar indi
 Xudam xub yaradıb bu gözəlləri,
 Hər yana tökmüşlər əfşan telləri,
 Yada düşür yenə yarın elləri,
-Yaxa dəstə xınalar indi
+Yaxa dəstimə xınalar indi
 
 Uçdu tərlan yerin aldı bayquşlar,
 Dolanıb göyləri qocaldı qular,

@@ -25,7 +25,7 @@ Nə deyim, bu sözümün yoxdu xilafi, yalanı
 
 Çün qırıntı ilə doldurdı çərxin qolunu,
 Sahib mal gəlibən göstərdi ona yolunu,
-Ustanın beli sınır təpədə bilməz qolunu,
+Ustanın beli sınır təprədə bilməz qolunu,
 Nə deyim, heç görməmişdim yənginlərin çölünü,
 İnanın bu sözümün yoxdu xilafi, yalanı
 
@@ -37,7 +37,7 @@ Pəndir ipək yeməyə heç yoxdur məndə məcal,
 Nə deyim, bu sözümün yoxdu xilafi, yalanı
 
 Molla Cami bu işə düşməmiş idi heç vaxt,
-Nə deyim, baramanın novadı dəraz, sənin səxt,
+Nə deyim, baramanın novadı dəraz, səng səxt,
 Su içində düzələr inçəlməkdən əyri dərəxt,
 Səy ilə əyildir, götürmək istər vaxt vaxt,
 Nə deyim, bu sözümün yoxdu xilafi, yalanı

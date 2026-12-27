@@ -16,7 +16,7 @@ Ey ağalar, tərk-i vətən olmuşam
 Bu çiskin, bu duman səndə müqərrər
 Çox çıraqlar səndə qaralı dağlar
 
-Qarlı dağlar gündən günə qan edər
+Qarlı dağlar gündən günə qan eylər
 Bu duman, bu çiskin nə yaman eylər
 Burada ölməyimi kim güman eylər
 Gen dünya başıma daralı dağlar

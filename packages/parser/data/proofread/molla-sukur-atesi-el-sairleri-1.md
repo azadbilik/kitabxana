@@ -34,7 +34,7 @@ Davam eyləmək orda düşvardır
 
 @@ 016
 
-Qabaqca qaçan rubah hiyləkar
+Qabaqca qaçan rubəh hiyləgər
 Dalıca qovan şir xunxardır
 
 Cahanbəxş tək baş açıq cəng edən

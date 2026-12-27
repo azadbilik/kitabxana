@@ -17,11 +17,11 @@ Mənzili saldım iraqə,
 Yaxın yollardan ayrıldım
 
 Təvəkkül qıldım Kərimə,
-Tuşdum, düşdüm dərimə,
+Yetişdim, düşdüm dərimə,
 Bir hava indi sərimə,
 Bu xiyallardan ayrıldım
 
-Gözlər dəstində minə,
+Gözəllər dəstində minə,
 Yaxa çak, qanlıdır sinə,
 Oxşatdım zənbur evinə,
 Əcəb şanlardan ayrıldım
@@ -32,6 +32,6 @@ Uyubdur dünya malına,
 Zülfi-şahmardan ayrıldım
 
 Şirvani odlara düşdüm,
-Dərdimin dəftərin açdım,
+Dərdimin dəftərin aşdım,
 Mina boylum, qələm qaşlım,
 Çeşmi-xumardan ayrıldım

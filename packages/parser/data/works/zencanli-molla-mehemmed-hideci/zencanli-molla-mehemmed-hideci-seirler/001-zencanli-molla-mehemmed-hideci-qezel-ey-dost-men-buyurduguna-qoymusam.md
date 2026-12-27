@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Ey dost, mən buyurduğuna qoymuşam boyun
-Gər istərsən bu köynəyi məndən buyur soyun
+Gər istərən bu köynəyi məndən buyur soyun
 
 Gər qulluğa qəbul qılın ol həlqə, bu qulaq
 Gər eyləsin əsir bu zəncir, bu boyun

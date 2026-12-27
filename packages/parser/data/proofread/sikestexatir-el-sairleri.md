@@ -41,18 +41,18 @@ Düşmənlərim xına qoyar dəstinə,
 
 Anam bacım gərək nazımı çəkə,
 Qonum-qonşu gərək göz yaşı tökə,
-İstəkliər nəşim üstə diz çökə,
+İstəklilər nəşim üstə diz çökə,
 Yüzün edə para-para ağlaram
 
 Sirrimi açmağa bircə sirdaş yox,
 Dərdimi deməyə bircə yoldaş yox,
 Kimim var deyəm, qohum-qardaş yox,
-Yalvarıb mən əğyarə ağlaram
+Yalvarıban mən əğyarə ağlaram
 
 Bilmən niyə bəxti qarə olmuşam,
 Hayva kimi saralıban solmuşam,
 Burda yalqız, qəmgin, məhzun qalmışam,
-Gahı gizli ki aşkarə ağlaram
+Gahı gizli gəh aşkarə ağlaram
 
 Nə qədər fəryad etdim, söz oldu yalan,
 Axırda olundu nahaqdan divan,
@@ -73,7 +73,7 @@ Axırda məni yüz min bəlaya saldın,
 Ayrı saldın vətənimdən, elimdən,
 Gör götürüb hardan harayə saldın
 
-Əlindən vallahi könlüm xoş olmaz,
+Əlindən vallahi günüm xoş olmaz,
 Eylədiyin mənə yaxşı iş olmaz,
 Nə ata, nə ana, nə qardaş olmaz,
 Hamısından məni irayə saldın
@@ -91,9 +91,9 @@ Məni satlıq edib sədayə saldın
 @@ 113
 
 Məgər sənin yoxdur qorxun Xudadan,
-Nə istərsən, bilmən, mən binəvadan,
+Nə istərsən, bilməm, mən binəvadan,
 Yetim qoydun məni atadan, anadan,
-Həm qohum-qardaşdan uzayə saldın
+Həm qonum-qardaşdan uzayə saldın
 
 Kimə edim, bilmən, səndən şikayət,
 Mənimlən başlıyıbsan bunca ədavət,
@@ -105,9 +105,9 @@ Xalqın bir dərdin yüz dərd edərsən,
 İndən belə dəxi nə şərt edərsən,
 Sağalmaz dərdimi dəvayə saldın
 
-Hər kəs görsə məni, divanə dir,
-Çoxları sevinib biganə dir,
-İndən sonra hamı pərvanə dir,
+Hər kəs görsə məni, divanə deyir,
+Çoxları sevinib biganə deyir,
+İndən sonra hamı pərvanə deyir,
 Canımı yandırıb çirayə saldın
 
 Şikəstəxatirin bəxti qaradır,

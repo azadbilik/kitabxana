@@ -15,7 +15,7 @@ Daxı vermə bir insana dərdimi
 Kəcrəv fələk, dərdi mənə bar etdin,
 Gecə gündüz işim ah ü zar etdin,
 Artıra artıra bərabər etdin,
-Daxı dəryayi-Ümmana dərdimi
+Dənizə, dəryayi-Ümmana dərdimi
 
 Bunda gün keçirirəm mən niyaz ilə,
 Bülbül nalə edər çox güdaz ilə,

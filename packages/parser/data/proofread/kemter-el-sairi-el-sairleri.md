@@ -15,7 +15,7 @@ Hansında var sədaqətin binası.
 Bunların hansı biri bilir məhəbbət,
 Qədr-qiymət qoyub göstərir ülfət,
 Gah zaman səninlə edirlər söhbət,
-Gah zaman bulandır olur havası.
+Gah zaman bülənddir olur havası.
 
 Dərdlərindən təmam dillər oldu qan,
 Edə bilməz çarə gər ola Loğman,

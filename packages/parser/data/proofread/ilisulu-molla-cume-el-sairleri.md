@@ -17,20 +17,20 @@ Fağır Rüstəm çox zəhmətlə əkibdir,
 Alağına hədsiz əziyyət çəkibdir,
 Ayaq yalın Reyhan qarı sərçələr
 
-Siz demirik darı əkən naşıdır,
-Vıyıldayan qolların daşıdır,
+Siz deməyin darı əkən naşıdır,
+Vıyıldayan qollarının daşıdır,
 Qədir dayı ağır nəfəs kəşidir,
 Sizə edər ah-zarı sərçələr
 
-Tüfəngimə döküyü doldurram,
+Tüfəngimə düyünü dolduraram,
 Dənin başında sizi görcək qıraram,
 
 @@ 053
 
 Qamış damdan yuvanızı yıxaram,
-Kəsmişik sizin etibarı, sərçələr
+Kəsməyin siz etibarı, sərçələr
 
 Molla Cümə gərək özün qovruya,
 Nə düşübsiz azğın azğın yorğuya,
 Ərzə verərəm çalağana qırğıya,
-Baxsanız gör darı, sarı sərçələr
+Baxsanız gər darı, sarı sərçələr

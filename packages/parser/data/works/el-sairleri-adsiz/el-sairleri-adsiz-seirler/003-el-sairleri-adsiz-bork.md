@@ -11,12 +11,12 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ey mənə börkün eylə pişkəş,
+Ey mənə börkün eyləyə pişkəş,
 Pişkəşin başa yetişməyib yəqin.
 Belə müşəxxəs olunub bizlərə,
 Bəs dərisi aşa yetişməyib yəqin.
 
-Heç görmədik sözünün təsirini,
+Heç görmədin sözünün təsirini,
 Söylə görək nədəndir təxirini,
 Çəkdirərdim o börkün təsvirini,
 Didəyi-nəqqaşa yetişməyib yəqin.
@@ -24,7 +24,7 @@ Didəyi-nəqqaşa yetişməyib yəqin.
 Sən görmüsən qulluqda isbatmı,
 Pişkəşimi yanında sovqatmı,
 
-Sifarişin istəyibsən atmı,
+Sifarişlən istəyibsən atmı,
 Bilirsən fərraşa yetişməyib yəqin.
 
 Qərəz sözüm vardır bundan ziyadə,
@@ -32,7 +32,7 @@ Qərəz sözüm vardır bundan ziyadə,
 Alıb atı qoyma məni piyada,
 Bəs ayağın daşa yetişməyib yəqin.
 
-Mən görmüşəm aftab ilə mahımı,
+Mən görmüşəm aftab və mahımı,
 Tərk etmişəm nalə vü həm ahımı,
 Başı açıq qoymusan İbrahimi,
 Bəs bu börk qardaşa yetişməyib yəqin.

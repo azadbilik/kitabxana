@@ -26,9 +26,9 @@ status: DRAFT
 (Şin) şahlar şahı sən-sən yetiş dada
 (Sad) salavat qəm-hicran dağıdır
 
-(Zad) zaya vermisən eyn əməyi
-(Tı) təbibdir qarşı tutar səməyi
-(Zı) zahir eylə ki nədir köməyi
+(Zad) zaya vermisən eyn əməyin
+(Tı) təbibdir qarşı tutar səməyin
+(Zı) zahir eylə ki nədir köməyin
 (Ayn) Əli Kövsər hövzünə saqidir
 
 (Qayn) qürurdan kimsə gözün oymadı
@@ -37,7 +37,7 @@ status: DRAFT
 (Qaf) qənaət kimsə ondan doymadı
 (Kaf) kərimdir kərəm etmək çağıdır
 
-(Lam) ləl olub şərbətimdən içmədi
+(Lam) li olub şərbətimdən içmədi
 (Mim) mahidir heç dəryadan keçmədi
 (Nun) nəbidir nihan sirrin açmadı
 (Hə) heybətdir özü həqq-əl-baqidir

@@ -14,9 +14,9 @@ status: DRAFT
 Saldı heyhat cahan mülkünə şöhrət bahalıq,
 Bir para xalqa verir xeyli əziyyət bahalıq.
 
-Bivucudi bu ki, hər ğələ firavan görünür,
+Ba vücudi bu ki, hər ğələ firavan görünür,
 Un düyülən dolub anbarlə dükan görünür,
-Dəxi müşkül bu işin çarəsi asan görünür,
+Deyil müşkül bu işin çarəsi asan görünür,
 Salıb ortalığa xalq etdiyi dəhşət bahalıq.
 
 Dövlət əhli özünə cəm qılıb rahi-məaş,
@@ -29,7 +29,7 @@ Vay o gündən ki bəla yer üzünə nazil ola,
 Göstərə öz bu zaman əhli üçün qəhtü-qəla,
 Pənah Allaha əgər eyləsə şiddət bahalıq.
 
-Sübhdən şama kimi eylərsə hər kəs hərəkə,
+Sübhdən şama kimi eyləsə hər kəs hərəkə,
 Nə qədər kim qazana, olmayacaqdır bərəkə,
 Bu bahalıq salan əşxas gedərlər dərkə,
 Olacaqlar hamı müstovcibi-lənət bahalıq.

@@ -22,7 +22,7 @@ Mən çox gəzdim o dövranı görmədim
 Dedilər ki yaxşı dövran var idi
 
 Dövri-ruyin almış təravət
-Yandırdı ciyərim nari-firaq
+Yandırdı ciyərim nari-firaqət
 Əzrail tək gəldi ruzi-qiyamət
 Getdim Sidrətül-müntəhanı görmədim
 

@@ -16,7 +16,7 @@ Təbib gəldi məni gördü ağladı,
 Nəsib olsa çarə olar dərdimə,
 Əşk alım, ruyi-zərdim var mənəm.
 
-İnanmayıq əqlin şeş-ü pəncinə,
+İnanmayın əqlin şeş-ü pəncinə,
 Məni saldı qəm gəncinin rəncinə,
 Gəstax olub əl uzatdım gəncinə,
 Xəstə düşdüm yaman nərdim var mənəm.

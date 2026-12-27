@@ -17,13 +17,13 @@ Miyan və məxluqə fəsadü yağma
 Salır dolandıqca hər su gözlərin
 
 Biləydim həqiqət eyni-mətləbin,
-Nazdır aşiqə yaxud qəzəbin,
+Nazdır aşiqə ya ki qəzəbin,
 Bağrımı qan edib yaqut ləbin,
-Yürəyimi viranə cadu gözlərin
+Könlümü viranə cadu gözlərin
 
 Şəm'i-ruxsarına didəyi-pərvanə,
 Turreyi-müşkinin eylər bir yanə,
-Olub nəşəyə səndən məst və məstanə,
+Olub nəşə səndən məst və məstanə,
 Aldıqca zülfündən xoşbu gözlərin
 
 Gülşəni-nemətdə ehsan içində,

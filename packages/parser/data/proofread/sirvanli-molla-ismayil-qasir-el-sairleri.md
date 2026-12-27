@@ -9,7 +9,7 @@ Vəzni yüngül, qədri giran əskinas,
 Rahət-i dil, bəhcət-i can əskinas,
 Lalə ruxü qönçə dəhan əskinas,
 Qasır-i binam-ü-nişan əskinas,
-Vəsfin eylər şərh-ü-bəyan əskinas.
+Vəsfin edər şərh-ü-bəyan əskinas.
 
 Sən kimi bir gül yüzlü dilbər hanı,
 Şux-u güləndam səmənbər hanı,
@@ -29,7 +29,7 @@ Mərhəm-i hər dərdi-nihan əskinas.
 @@ 211
 
 Gahi yüzün surx, gəhi ağdır,
-Gahi təng, cüft, gəhi taqdır,
+Gahi tənin cüft, gəhi taqdır,
 Xal-u xəttin şöhrəyi-afaqdır,
 Hər kimə varsan, damağı çaqdır,
 Çoxlarının başı şişib qaqdır,
@@ -43,18 +43,18 @@ Hər vərəqin lü'lü-şəngüldür,
 Hacı Hacı ağa sənə quldur,
 Hər nə danışsa, sözü məqbuldur,
 Fail olub olar ki məf'uldur,
-Bu illət ilə çoxu məlüldür,
+Bu illət ilə çoxu mə'luldur,
 Vəslini istər ol ki məsluldur,
 . . . . . . .
 Cümlə olur təb'i rəvan əskinas.
 
-Bir-birinə vurdurdun ata-qardaşı,
+Bir-birinə vurdun ata-qardaşı,
 Çox adamın başına saldın daşı,
 Təb'i dəni süfələrin oynaşı,
 Qəhbə rəviş min lutinin yoldaşı,
-Nəqi Ufa eylədin sən göz yaşı,
+Nəqiyova eylədin sən göz yaşı,
 İndi olub Bakıda tacir başı,
-Bizlərdə yavan yedirtdin aşı,
+Bizlərə də yavan yedirtdin aşı,
 Səndən olub usta başı hər naşı,
 İndi yonar tir-ü kəman əskinas.
 
@@ -82,12 +82,13 @@ Görəydi eylər nə fəğan əskinas.
 
 Kəh acı tox, gahi toxu ac edər,
 Fəqr odına sinəsin amac edər,
-Arifi naəkslərə möhtac edər,
+Arifi nakəslərə möhtac edər,
 Müflisə sərmayə verüb hac edər,
 Çox hacının mülkünü tarac edər,
 Çox papağı kəllədə fifac edər,
-Bir para yərif dəhi nac edər,
-Sud verər gah ziyan əskinas.
+Bir para yərif gəhi nac edər,
+. . . . . . .
+Sud verər gahi ziyan əskinas.
 
 @@ 213
 
@@ -96,9 +97,10 @@ Ya sənəm, cilvəgər-ü dilrüba,
 Xasiyyət-ü cövhərinə mərhəba,
 Eyləmisən çoxları zərrin qaba,
 Çoxları sən puç elədin çün vəba,
-Ağa Əli Əkbəri endin ağa,
+Ağa Əli Əkbəri etdin ağa,
 Bir gecədə yorğanı oldu əba,
-Bir gecə şalvarı tümən əskinas.
+. . . . . . .
+Bir gecə şalvarı tuman əskinas.
 
 Bir deyiləm talib olan mən sənə,
 Açmamışam guşeyi-damən sənə,
@@ -108,12 +110,12 @@ Pəst olur hər kimsə dura tən sənə,
 Gözlər olur baxanda rövşən sənə,
 Təbiyə olmuş nicə rövğən sənə,
 Mail olubdur gül-ü gülşən sənə,
-Lalə ruh-u qönçə dəhan əskinas,
+Lalə rux-u qönçə dəhan əskinas,
 Ey büt-i zibayi-cahan əskinas.
 
 # Ərə verdi
 
-Hacı Filan öz qızını şövhərə verdi,
+Hacı Filani öz qızını şövhərə verdi,
 Yəni ki bizim türki dilicən ərə verdi.
 
 @@ 214
@@ -127,7 +129,7 @@ Heç kimsə deməzdi ki qızı nökərə verdi.
 Söylər tanıyanlar hamı əfsus o qızdan,
 Ahu-bərəni bir yekə nərə-xərə verdi.
 
-Söyləyiblər qızı ver itə, amma iti ədat,
+Söyləyiblər qızı ver itə, amma iti aldat,
 Bu səhv eyləyib qoydu iti əntərə verdi.
 
 # Odun
@@ -144,13 +146,13 @@ Yığmağa xalq darışardı pəsər-ü dühtərilən.
 Zeyd-ü Əmr ilə baxıb özümə olam asi,
 Çıxaram cəngə xudavənd ilə peyğəmbərilən.
 
-Şükür Allaha ki nə seyl vardır indi, nə odun,
+Şükr lillah ki nə seyl vardır indi, nə odun,
 Keçirir bəzi adamlar qışı çöp-i tərilən.
 
 @@ 215
 
 Vay mən Qasır İsmayılın əhvalinə vay,
-Ki odunsuz çıxarıdı başa qışı Hacər ilən.
+Ki odunsuz çıxarır başa qışı Hacər ilən.
 
 Kişi məktəbdar olunca bu vilayətlərdə,
 Yeğdir ondan dolana gav-xər-ü ustər ilən.
@@ -162,12 +164,12 @@ Bizim ibnayi-zamanə eyləməz heç təsir,
 Zülfüqarın götürüb gəlsə Əli Qənbər ilən.
 
 Çəkərəm çərx üzə nok-i qələmilən əşkal,
-Verərəm bir-birinə elmilə bəhri-bər ilən.
+Vuraram bir-birinə elmilə bəhri-bər ilən.
 
-Lənkəranda neçə illərdir idirəm nəşvünüma,
+Lənkəranda neçə ildir idirəm nəşvünüma,
 Burda mən anlamadım doğrusu xeyri şər ilən.
 
-Tə'n-i hər həyz-u dəniydən mənə xoşdur bu,
+Tə'n-i hər həyz-u dəniydən mənə xoştərdir bu,
 Edələr cismimi yüz parə əgər xəncər ilən.
 
 Qopsa gər qışda qiyamət ki müşəxxəsdir bu,
@@ -181,11 +183,11 @@ Bəs döyüb zövraq-i iqbalimə əmvac-i zaman,
 
 @@ 216
 
-İndidən xalq odun fikrini edir, amma kim,
+İndidən xalq odun fikri edir, amma kim,
 Olub əngüşt bərabər mənə müşk-i tər ilən.
 
 Gər simavər kömürü olsa müheyya göndər,
-Eşşək alvərdi sopa, Mehdi Qodux Cəfər ilən.
+Eşşək Alverdi, Sopa Mehdi, Qodux Cəfər ilən.
 
 # Mürəbbə: Sənə ey pədərəm bu iki sözü
 
@@ -218,21 +220,21 @@ Həqiqət dilşadam bu quru addan.
 # Qara pul
 
 Həllal-i müşkilat-i cahan oldu qara pul,
-Edər iki dəqiqədə min dərdə çarə pul.
+Eylər iki dəqiqədə min dərdə çarə pul.
 
 Hər gülüstanı istəsə birdəm xarab edər,
 Ya bir xarabı döndərir bağ-ü bahara pul.
 
 Kəh nar əhlin istəsə nur əhli eyləyər,
-Kəh nur əhlini salıb bir dəmdə nara pul.
+Kəh nur əhlini salır bir dəmdə nara pul.
 
-Hər cildə hər libasa girər var izzəti,
+Hər cildə hər libasa girə vardır izzəti,
 Olmaz qərib qoysa qədəm hər diyara pul.
 
 Artıxdı hökmi Qeysər-ü xaqan-i Çindən,
 Cəzb-i qülub edər isə gər işarə pul.
 
-Məkkə yönünə sərf olunur kə mədinədə,
+Məkkə yolunda sərf olunur kə mədinədə,
 Gahi şərabə xərc olunur kə qımara pul.
 
 Bilməm nə qüvvədir bu, nə təsirdir ki pul,
@@ -256,7 +258,7 @@ Bəzilərə fəraham edər fərş-i rəxt-ü xab,
 Bəzilərə qərar verir pust parə pul.
 
 Bəzilərin bu əsrdə Fironə döndərüb,
-Əshabi-kəhf tək neçəsin saldı qarə pul.
+Əshabi-kəhf tək neçəsin saldı ğarə pul.
 
 Kə Lənkəranda Hacı Nəsirə nəsir olub,
 Zidə verüb həsir salubdur həsarə pul.
@@ -265,9 +267,9 @@ Hacı filan ağayifə çoxdur məhəbbəti,
 Salmış onun məhəbbətini aşikarə pul.
 
 Yarəb səbəb nədir ki bu növ həristir,
-Hər pərdə olsa adəm biətibarə pul.
+Hər yerdə olsa adəm biətibarə pul.
 
-Kə Bakıda Təqi Ufa vermiş kürur ilən,
+Kə Bakıda Təqiyova vermiş kürur ilən,
 Ənkuşt nüma edüb onu xordü kübarə pul.
 
 Kə Hac Hacı ağanı milyonçu eyləyüb,
@@ -285,7 +287,7 @@ Yüz döndərəndə əsbi çıxardar qatardan,
 Yüz göstərəndə qatırı bağlar qatarə pul.
 
 Kə bəçə rəiyyəti eylər o küdxuda,
-Kə göndərər bəg oğlunu hər gün bigarə pul.
+Kə göndərər bəg oğlunu hər gün biyarə pul.
 
 Bir para şəxs öləndə qoyar yerdə bikəfən,
 Kə kisə-kisə xərc olunar bir məzarə pul.
@@ -304,7 +306,7 @@ Rux göstərib piyadəni eylər süvarə pul.
 
 @@ 220
 
-Hər işdən ötrü istədiyin istər eylər,
+Hər işdən ötrü istədiyin istəsə eylər,
 Gər eyləsin o barədə min istixarə pul.
 
 Yox Qasır ilə heç bu pirin ülfəti,
@@ -323,12 +325,12 @@ Həmdəmsiz qalmışam belə səhrada,
 Nə münis tapılur, nə bir müsahib.
 
 Nə ağlayan ələ düşər, nə gülən,
-Tapılmaz bu pərdə bircə dil bilən,
+Tapılmaz bu yerdə bircə dil bilən,
 Səndə yarım tezlik ilən gəl, gələn,
 Bəlkə təsir edə şihabə saqib.
 
 Mənə indi xəyal olub məşğələ,
-Fikrim heyəti-mədən edir məsələ,
+Fikrim heyətimdən edir məsələ,
 Təsirindən zahir olur zəlzələ,
 Nücum-i bəxtimə baxır kəvakib.
 
@@ -345,7 +347,7 @@ Yüz kərə kərəmdən olsan bi-rəğbət,
 Həqiqət mən sənə rağibəm, rağib.
 
 Qəza hər rəhrovdə qurubdur damin,
-Ayağın bağlayır bəxtənin xamın,
+Ayağın bağlayır puxtənin xamın,
 Əcəl əjdahası açubdur kamın,
 Nə baş qoyacaq, nə quru qalib.
 

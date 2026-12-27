@@ -13,7 +13,7 @@ Danışanda şəhdi-zülal tökülə
 Bir dodağı şəkər, biri bal gərək
 
 Huri-qilmandan gərəkdir soyu
-Mələk sifətli pəridən xuyu
+Məlaik sifətli pəridən xuyu
 Sürahidən qəddi, minadan boyu
 Gərdəni üstündə qara tel gərək
 
@@ -36,7 +36,7 @@ Halı olmaz, xəbər bilməz, a zalım
 Bir yar ki yarından cüda düşəndə
 Dahi onu yada salmaz, a zalım
 
-Könül əl götürməz bu biwəfadən
+Könül əl götürməz bu bivəfadən
 Bol möhnətlər çəkər hicrü bəladən
 Yar olan usanıb cövrü cəfadən
 Məgər heç insafa gəlməz, a zalım
@@ -71,7 +71,7 @@ Neylmişdim sənə, aldın yarımı
 Həsrət qoydun məni dünyadə, fələk
 
 Dərd-qəmdən mən fəqiri bay etdin
-Əlif qəddim döndərib yay etdin
+Əlif qəddim döndəribən yay etdin
 Fərhadə, Məcnunə məni tay etdin
 Eylədin dərdimi ziyadə, fələk
 
@@ -112,7 +112,7 @@ Olur şahbaza xəf xəf xəf
 Zabit desə yar ox ox ox
 Demə lalay yox yox yox
 Günah bi-had çox çox çox
-Edə Fəyyaz əf əf əf əf
+Edə Fəyyaz əf əf əf
 
 @@ 141
 
@@ -139,7 +139,7 @@ Dedim: Açılıbdır cəmalın gülü
 Dedi: Fəsli-bahar zamanıdır bu
 
 Dedim: Sən Zabitə etgilən vəfa
-Dedi: Mən aşiqə verməm cəfa
+Dedi: Mən aşiqə vermənəm cəfa
 Dedim: Ləbin əmən bulurmu şəfa
 Dedi: Xəstələrin dərmanıdır bu
 
@@ -163,7 +163,7 @@ Buxaqların qoşa xallı
 Bəxti qara olan dilbər
 
 Şeyda bülbül təki ötdüm
-Varıb bir üzə ki yar tutdum
+Varıb bir özgə yar tutdum
 Dəxi səndən mən əl götdüm
 Dön gəl, sözü yalan dilbər
 

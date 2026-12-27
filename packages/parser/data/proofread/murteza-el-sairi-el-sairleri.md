@@ -3,26 +3,26 @@
 # Gəraylı: Bir qiya baxışlı yardan
 
 Bir qiya baxışlı yardan
-Cüda olmaq nə mümkündür,
+Cüda bulmaq nə mümkündür,
 İki dilli hərcayidan
-Vəfa olmaq nə mümkündür
+Vəfa bulmaq nə mümkündür
 
 Mədəd səndən, sahib-zaman,
 Üzmənəm dəstimi aman,
 Çünki əğyar oldu canan,
-Səfa olmaq nə mümkündür
+Səfa bulmaq nə mümkündür
 
 Qurbanam şahlar şahına,
 Şükr eylərəm dərgahına,
 Düşdüm zənəxdan çahına,
-Rəha olmaq nə mümkündür
+Rəha bulmaq nə mümkündür
 
 Tifl ikən uğradım dərdə,
 Gəzərəm bisəbəb yerdə,
 Məhəbbət olmayan yerdə
-Səfa olmaq nə mümkündür
+Səfa bulmaq nə mümkündür
 
 Başım qurban olsun mərdə,
 Bəla versin Haqq namərdə,
 Mürtəza deyir belə dərdə
-Dəva olmaq nə mümkündür
+Dəva bulmaq nə mümkündür

@@ -9,13 +9,13 @@ Qurutdum, dinkə saldım, çox məşəqqətlə birinc etdim,
 Bişirdim aşını, ondan nə şorba, nə həlim çıxdı.
 
 Qara dağlı çapubdur bizləri talan edib yəksər,
-Belə olsa, qamu çıxdı, nə ki bir səlim çıxdı.
+Belə olsa, qamu çıxdı, nə inki bir səlim çıxdı.
 
 Qonaq gəldi bizə bir gün neçə bir ləzgi mollası,
 Ziyafət etdim ortaya, əcaib xəngəlim çıxdı.
 
 Nizam-i ləfzini gördüm, əzizim, xeyli qabildir,
-Mənimdə bəd əz ən şairlik etməkdən əlim çıxdı.
+Mənimdə bəd əz an şairlik etməkdən əlim çıxdı.
 
 Yetişdi bülbül nəzmin, gülüşdük qönçə güllər tək,
 Mənimdə təb'i-şurimdən bu nəzm gülməlim çıxdı.
@@ -28,12 +28,12 @@ Alçadan oldu mənə töhfə salamın, Yusif.
 @@ 227
 
 Düyünü, arpanı, buğdanı qoyub anbarda,
-Acdır eylədiyin ənam-ikramın, Yusif.
+Alçadır etdiyin ənam-ikramın, Yusif.
 
-Bəhmər və irçal və nar-danəcə adın çəkməzsən,
+Bəhmər və irçal və nardança adın çəkməzsən,
 Bir sər bunlara oxşar nə nizamın, Yusif.
 
-Dövərək sirkə xiyarın dəxi ab qurənin,
+Kəvərin sirkə xiyarın dəxi ab qurənin,
 Bunların dəvətinə yoxdu dəvamın, Yusif.
 
 Dənə alça ilə mürğümi damə salmaq
@@ -42,11 +42,11 @@ Heç olmaz, qalacaq boş dəxi damın, Yusif.
 Alça ol qədərdir, ey dost, bizim bağlarda,
 Elə burdan da olur hasil kamın, Yusif.
 
-Doludur kağız gər alça ilə malamal,
+Doludur kağızınız alça ilə malamal,
 Alçadandır bu qədər tul kəlamın, Yusif.
 
 Təmi şitdir qara su kimi sizin alçaların,
-Heyfdir yeyməni, təlx ola kamın, Yusif.
+Heyfdir yemə onu, təlx olı kamın, Yusif.
 
 Görməmişsənmi mənim təb'imin ə'lalığını,
 Çox mənim ilə keçib sübhlə şamın, Yusif.
@@ -72,13 +72,13 @@ Bari tut yeməyə çağır məni, çox yumşaqdır,
 Mehribanlıq işi ta ola təmamın, Yusif.
 
 Üstümü unlu görüb sanma dəyirmançı məni,
-Xam xəyal eyləmə, çox çəkdi bu xamın, Yusif.
+Xam xəyal eyləmə, çox çiydi bu xamın, Yusif.
 
 Zənn qılma axar ağzım suyu alça görsəm,
 Doludur alça ilə bağı xalamın, Yusif.
 
 Çox sağ ol, mərhəmətin gün-bəgün əfzun olsun,
-Öz evidir sənin ol xanə-i xiyamın, Yusif.
+Öz evindir sənin ol xanə-i xiyamın, Yusif.
 
 İnşallah gələrəm təzliklə qulluğuna,
 Alaram ləzzətin ol söhbət-i tamın, Yusif.
@@ -87,7 +87,7 @@ Alçanın vaxtı əgər keçsə də, fikrim yoxdur,
 Mey-i vüslətilə dolsun təki camın, Yusif.
 
 Molla İbrahimə qayətdə salamım vardır,
-Xaliq etsin onu məscidə imamın, Yusif.
+Xaliq etsin onu məsciddə imamın, Yusif.
 
 @@ 229
 
@@ -96,7 +96,7 @@ Xaliq etsin onu məscidə imamın, Yusif.
 Çust sürçüb məni palçıxda yıxur, ay zakir,
 Tərs kimi yolda olub çalaçuxur, ay zakir.
 
-Qərəzim yadına salmaqdı öz əhd etdiyin ki,
+Qərəzim yadına salmaqdı öz əhd etdiyini,
 Xatirindən unudub bəlkə çıxur, ay zakir.
 
 Qocalıqda məni salubdur ələ bir yandan,

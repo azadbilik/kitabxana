@@ -5,7 +5,7 @@
 İki salma boylu yarı sevmişəm,
 Birisi pəridir, birisi mələk,
 Bir yan dur görək,
-Qaş-göz ilə bizi təşrif eyləyən yar,
+Qaş-göz ilən bizi təşrif edən yar,
 İstədim oturub bir deyək, gülək,
 Qoymadı fələk
 
@@ -32,11 +32,11 @@ Tərs əsdi külək
 
 Külək tərs əsibən duman olmasın,
 Yolum almasın,
-Heç ikinin gözü yolda qalmasın,
+Heç igidin gözü yolda qalmasın,
 Yüz saralmasın,
 İt rəqibin görüm yüzü gülməsin,
 Yatsın, durmasın,
-Ol şahi-mərdan Əlidən ayarım dilək,
+Ol şahi-mərdan Əlidən eylərəm dilək,
 Necə olur görək
 
 Necə olur görək fələk əlindən,
@@ -44,6 +44,6 @@ Sidq könüldən,
 Zülfünə bax, asılıbdır boynundan,
 Nari qoynundan,
 Muskurlu Mustafa, tut sənin əlindən,
-Yarın dilindən,
+Yarın telindən,
 Necə ki kəkliyə sarmaşır tülək,
 Dağıdır yələk

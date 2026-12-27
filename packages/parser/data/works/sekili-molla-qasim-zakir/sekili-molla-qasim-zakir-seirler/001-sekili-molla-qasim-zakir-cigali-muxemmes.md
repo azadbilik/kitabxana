@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Əğyarı gəl ey dost, kənar et səni Tarı,
 Bir rəsmi-pəsəndidə şiar et səni Tarı,
-Bir yanma lütf ilə güzar et səni Tarı,
+Bir yanıma lütf ilə güzar et səni Tarı,
 Bir ləhzə kənarımda qərar et səni Tarı
 Bimünis ü zarəm,
 Dil xəstə fikarəm,
@@ -21,8 +21,8 @@ Bisəbr ü qərarəm,
 Mən aşiqi-zarəm,
 Fikri-dil bu aşiqi-zar et səni Tarı
 
-Hər nakəsi bilmə özgə aşiqi-sadiq,
-Həmsöhbət üçün tap özgə yar müvafiq,
+Hər nakəsi bilmə özünə aşiqi-sadiq,
+Həmsöhbət üçün tap özünə yar müvafiq,
 Həmcins gərəkdir ola həmcinsə mütabiq,
 Nacins ilə söhbət sənə ey dost nə layiq
 Sən bir büti-ziba,
@@ -39,7 +39,7 @@ Sərvərlərə sərvər,
 Bir lütfünü göstər,
 Ey şux, sitəmgər,
 Bəsdir bu cəfalər,
-Bir yanma lütf ilə güzar et səni Tarı
+Bir yanıma lütf ilə güzar et səni Tarı
 
 Yüz xanəi-zərrin ola sənsiz nə səfası,
 Yüz mənzili-müşkin ola sənsiz nə səfası,

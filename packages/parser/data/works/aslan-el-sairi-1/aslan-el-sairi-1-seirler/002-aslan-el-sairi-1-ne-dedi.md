@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Seyyid həvadarım qəm xiridarım
-Ərzi-canana dedin nə dedi
+Ərzim canana dedin nə dedi
 Ol şah tellimdən xəbər gətirdin
 Yusif Kənana dedin nə dedi
 

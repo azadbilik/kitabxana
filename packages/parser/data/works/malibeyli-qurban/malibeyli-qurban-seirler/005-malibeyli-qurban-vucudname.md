@@ -24,7 +24,7 @@ Altı qırxda oldum xeyli giranbar.
 
 Yeddi qırx olanda gəldim cahana,
 Şad oldu bu işdən həm ata, ana,
-Cismi-xak xunda düşdüm fəğana,
+Cismim xak xunda düşdüm fəğana,
 Qundaqdan beşiyə elədim süvar.
 
 Ana pistanından nuş elədim zad,
@@ -48,7 +48,7 @@ On birində başım düşdü sevdaya,
 On ikidə eşqim oldu aşikar.
 
 On üçümdə məclislərdə oturdum,
-On dörddə hər nə varsa götürdüm,
+On dördümdə hər nə varsa götürdüm,
 On beşdə Allaha iman gətirdim,
 Fərz ilə sünnəti bildim nə ki var.
 
@@ -96,4 +96,4 @@ Sirləri faş etdi o eybi-sattar.
 Rəbbim şəfqət etdi, sıratı keçdim,
 Firdovsi-əlada Kövsərdən içdim,
 (Mələkballı Qurban) cənnətə düşdüm,
-Mövlamızı orada elədim didar.
+Mövlamızı onda elədim didar.

@@ -31,9 +31,9 @@ Qubadan keçər gələr Şirvan, Gəncə üstünə,
 Şəkinin mahallarını təmamən alır dəstinə,
 Yəni təsxir edib hökmü Süleyman elədi
 
-Osman ey Biçarə, sən laf etmə, gəl ək başkı,
+Osman ey Biçarə, sən laf etmə, gəl əy başını,
 Eşidib ey din düşməni, yaman yürzlər çəkgi,
-Qandalaq ey əllərinə, zindana qoyarlar qəçgi,
-Pəh pəh bir söz ha deyil, Mövlaya tapşır işgi,
-Qəzavatı kafir içində şəhid elə başkı,
+Qandalaq ey əllərinə, zindana qoyarlar qıçını,
+Pəh pəh bir söz ha deyil, Mövlaya tapşır işini,
+Qəzavatı kafir içində şəhid elə başını,
 Görən desin Şamil yoluna canını qurban elədi

@@ -29,9 +29,9 @@ Turlan avın almış aya sərandı
 Fəsli-bahar oldu ayalandı
 Səninlən içələm ayalandı
 Zülf dağıldı üzdən ayalandı
-Töküldü sədrə aya sərandı
+Töküldü sədrinə aya sərandı
 
 Tahir bu nalədən yetməz almə
 Əgər təbibimsən yetməz almə
 Rəsul dua eylər yetməz almə
-Eylər ümmətə aya sərandı
+Eylər ümmətinə aya sərandı

@@ -7,12 +7,12 @@ Bu dünya kimsəyə qalmaz, əfəndim.
 Bu fani dünyada ləzzət çəkələm,
 Bu dünya kimsəyə qalmaz, əfəndim.
 
-Dünyanın bir adı fanidir, fani,
+Dünyanın bil adı fanidir, fani,
 Beş gün qonaq saxlar ancaq insanı,
 Təxtindən endirmiş çox Süleymanı,
 Bu dünya kimsəyə qalmaz, əfəndim.
 
-Bayquşların məskəni çöldür əzəldən,
+Bayqular məskəni çöldür əzəldən,
 Bülbülün dilbəri güldür əzəldən,
 Atalardan qalma sözdür əzəldən,
 Bu dünya kimsəyə qalmaz, əfəndim.
@@ -26,7 +26,7 @@ Bu dünya kimsəyə qalmaz, əfəndim.
 
 Uçurma bülbülü əlində ikən,
 Qaçırma şahbazı qolunda ikən,
-Sürə kürdüranı əlində ikən,
+Sürə gör dövranı əlində ikən,
 Bu dünya kimsəyə qalmaz, əfəndim.
 
 # Üstünə
@@ -63,19 +63,19 @@ Daruyi-şəfası rüxsari-zərdin,
 Müşkülün həll olmaz əgər namərdin,
 Tutasan sübhə tək çıraq üstünə.
 
-Dağın o üzündə bir kəndərdir bir mən,
+Dağın o üzündə bir kənddir bir mən,
 Qaqarza üç oğlan Məlik Müstəhsən,
 Bir ovuc torpağa göz dikmişəm mən,
 Necə ki quş qonar bu dağ üstünə.
 
 # Börk
 
-Ey mənə börkün eylə pişkəş,
+Ey mənə börkün eyləyə pişkəş,
 Pişkəşin başa yetişməyib yəqin.
 Belə müşəxxəs olunub bizlərə,
 Bəs dərisi aşa yetişməyib yəqin.
 
-Heç görmədik sözünün təsirini,
+Heç görmədin sözünün təsirini,
 Söylə görək nədəndir təxirini,
 Çəkdirərdim o börkün təsvirini,
 Didəyi-nəqqaşa yetişməyib yəqin.
@@ -85,7 +85,7 @@ Pişkəşimi yanında sovqatmı,
 
 @@ 360
 
-Sifarişin istəyibsən atmı,
+Sifarişlən istəyibsən atmı,
 Bilirsən fərraşa yetişməyib yəqin.
 
 Qərəz sözüm vardır bundan ziyadə,
@@ -93,7 +93,7 @@ Qərəz sözüm vardır bundan ziyadə,
 Alıb atı qoyma məni piyada,
 Bəs ayağın daşa yetişməyib yəqin.
 
-Mən görmüşəm aftab ilə mahımı,
+Mən görmüşəm aftab və mahımı,
 Tərk etmişəm nalə vü həm ahımı,
 Başı açıq qoymusan İbrahimi,
 Bəs bu börk qardaşa yetişməyib yəqin.
@@ -105,7 +105,7 @@ Onun sözü başa yetişməyib yəqin.
 
 # Hicv
 
-Ey Qəməndat şəkli cümlə əmir və əyan,
+Ey (Qəməndat) Şəki cümlə əmir və əyan,
 Yox imiş gerçəyi aslan təki bir yaxşıca xan.
 
 Canişindir Zəngi Mirzə Əli Sultan bək,
@@ -169,11 +169,11 @@ Bizə bu ad deyilincə qara geysin aləm.
 Nə yaraşır sənə, ey əqli səfih divanə,
 Nayibi-şir şücaətlə girib meydanə.
 
-Boynunu başını qıçacı tutub at çapasan,
+Boynunu başını qıyqacı tutub at çapasan,
 Piş sərdarda sən rütbeyi-əla tapasan.
 
-Yığılıb aləmi öz üstünə sən güldürdün,
-Düşübən yadına ilk günün bildirdin.
+Yıxılıb aləmi öz üstünə sən güldürdün,
+Düşübən yadına əvvəlki günün bildirdin.
 
 @@ 363
 
@@ -181,7 +181,7 @@ Düşübən yadına ilk günün bildirdin.
 
 Xuda yaradanda qamu cahanı,
 Hamıdan xoş nişan düşdü Pətərburq.
-Bir də təriflər eylərlər İranı,
+Bir də tərif eylərlər İranı,
 Əgər o bir dərsə beşdi Pətərburq.
 
 Pətərburq dediyin bir gül rəna,
@@ -211,7 +211,7 @@ Gözəlləri yaşıl başdı Pətərburq.
 Bir bağda bülbül olmasa,
 Gülün nə miqdarı, dilbər,
 Dal gərdənə tökülməsə,
-Tellərin nə miqdarı, dilbər.
+Telin nə miqdarı, dilbər.
 
 Əlin yardan üzülməsə,
 Xumar gözlər süzülməsə,
@@ -227,7 +227,7 @@ Belin nə miqdarı, dilbər.
 
 Gör nə əcayib gülü var Təbrizin,
 Dil-dil ötən bülbülü var Təbrizin,
-Zində olan çox dəlisi var Təbrizin,
+Zində olan çox dəli var Təbrizin,
 Fitnəsi çoxdur, fe'li var Təbrizin.
 
 Təbriz özü cənnət rizvan kimi,
@@ -243,7 +243,7 @@ Səfahana deyiblər nisfi-cahan,
 Göz dikibdir Təbrizə gəl Aran,
 Şamaxı tək bol eli var Təbrizin.
 
-Gələk gedək xan bağına lalaya,
+Gəlin gedək xan bağına lalaya,
 Xanın qızı getdi bizi naləyə,
 Qurban olum onun kimi baləyə,
 Bağında hayva-huli var Təbrizin.
@@ -256,7 +256,7 @@ Pəncərələr baxır dağa, daşlara,
 Təbrizin dörd dövrəsi dağ-meşədi,
 İçində ki bəgdi, xandı, paşadı,
 Səkkiz min məhəllə, dörd min küçədi,
-Gör bazarı düz yolu var Təbrizin.
+Gör bazarı düz yol var Təbrizin.
 
 Çayları var Kür kimi, Araz kimi,
 Tutiləri ördək ilən qaz kimi,
@@ -307,7 +307,7 @@ Kabab bağrım közə yaxma,
 Salma əfqanə sən məni.
 
 Axar yaşım girəbanə,
-Tökülüb doldu ümmanə,
+Töküldü doldu ümmanə,
 Bağışla indi Sübhanə,
 Şahmərdanə sən məni.
 
@@ -319,7 +319,7 @@ Salursan qanə sən məni.
 Qul ol hər çeşmi-xumarə,
 Xali-hindu sitəmkarə,
 Dərdim artdı vara-vara,
-Yetər dərmanə sən məni.
+Yetir dərmanə sən məni.
 
 @@ 368
 
@@ -341,7 +341,7 @@ Mən döndüm Bəhramə, o gül əndama,
 O səbəbdən bu qəzalı sevmişəm.
 
 Ləbi meykun cəmalıdır meyxanə,
-Qaşı yayı gözləridir peymanə,
+Qaşı yağı gözləridir peymanə,
 Bir adı mey, birisidir (Məstanə),
 Adından olmuşam halı sevmişəm.
 
@@ -356,7 +356,7 @@ Mənə səndən qeyri kim imdad eylər.
 
 İnci dişlərinə qurban olduğum,
 Qələm qaşlarına heyran olduğum,
-Bir dil bilməz olduğum,
+Bir dil bilməz (?) olduğum,
 Məni qəmgin, özgələri şad eylər.
 
 Səhər-səhər kirpikləri san verir,
@@ -417,19 +417,19 @@ Cavabında namə vəzin, qardaşım,
 Yazmışam ey can nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Getdi Səmədin bizə ol naməni,
+Getdi Səməd bək bizə ol naməni,
 Tutduq o dəmdə ələ biz xaməni,
 Ətirlə ləbriz eylədik damənı,
 Qıl üzə əfşan nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Şükür Həqqə təbiətiz mövzun olub,
+Şükür Həqqə təbiz mövzun olub,
 Halətiz yəni dəyərgün olub,
 Səndə gəlib mən təki məcnun olub,
 Olma pərişan nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Sən ki mən qönçəyə pabəstəyəm,
+Sən gülə, mən qönçəyə pabəstəyəm,
 Belə səbəbdəndi ki dil xəstəyəm,
 Gahi pərakəndə, gahi dəstəyəm,
 Guş elə bir an nəzər qıl mənə,
@@ -462,7 +462,7 @@ Yar salıban gedər olduq,
 Himmət ilə halal ilə.
 
 Qərib yerlərdə qalmışam,
-Can verib dərdi almışam,
+Can verib dərdin almışam,
 
 @@ 373
 
@@ -517,7 +517,7 @@ Bir növlən ki şərhə yetişməz bəyanı pul.
 Bir kərpicin qızıl eyləyibdir, birin gümüş,
 Şəddad qəsrinə eyləyib anı sani pul.
 
-Məşhuri-ruzigar eyləyibdir (Nəqi Oufi),
+Məşhuri-ruzigar edibdir (Tağıyevi),
 Məruf-i-əsr hacəti Hacı Ağanı pul.
 
 Ki bir zaman pəşəni manənd-i-fil edər,
@@ -529,10 +529,10 @@ Hər yerdə mümsik olsa onu axtarıb tapar.
 @@ 375
 
 Yer cövhəri verib Bakıya neft cövhəri,
-Baqqalları hesab eyləmir milyonu pul.
+Baqqalları hesab eyləmir milyanı pul.
 
 Çox aşikarə eyblərə pərdələr çəkib,
-Zahir eyləyibdi bir para sirri-nihanı pul.
+Zahir edibdi bir para sirri-nihanı pul.
 
 Etdi kaman kimi nə qədər sərv qaməti,
 Döndərdi sərvə bir para qədi-kamanı pul.
@@ -558,10 +558,10 @@ Bir ah çəksəm dağı daşı əridir,
 
 @@ 376
 
-Göydən enən bəlkə kiçik huridir,
+Göydən enən bəlkə göyçək huridir,
 Yolçunu yoldan eylər bu gəlin.
 
-Dodaqları şirin eylər söhbəti,
+Dodaqları şirin edər söhbəti,
 Üzün görmək iki dünya ləzzəti,
 Surəti göstərir bağ cənnəti,
 Yolçunu yoldan eylər bu gəlin.
@@ -595,7 +595,7 @@ Xublar arasında adı bəllisən,
 Yaran tutub afaqı, hamı qəm bahalıqdan,
 Əfqanə gəlib mərdümi-aləm bahalıqdan.
 
-Hifz eyləsin xaliq bizi bundan bətərindən,
+Hifz eyləyə xaliq bizi bundan bətərindən,
 Yalvarmıya naməhrəmə məhrəm bahalıqdan.
 
 Bir elə cavanmərd hanı sahib-dövlət,
@@ -633,7 +633,7 @@ Bəlkə baş açıb İsa Məryəm bahalıqdan.
 Bir ildi ki tədriclə bu payəyə yetmiş,
 Allah bilir artıqdı müqəddəm bahalıqdan.
 
-Bilmərəm nə zaman karə gələr dövlət və nemət,
+Bilməm nə zaman karə gələr dövlət və nemət,
 Biçarə olub bir para adəm bahalıqdan.
 
 Amma eylərəm bir para əvzaə təmaşa,
@@ -642,7 +642,7 @@ Tapmış hərə öz nəfsinə bir çəm bahalıqdan.
 Qənd müftə, düyü, yağ və qoyun, çay və qoqalı,
 Göstərmiş özün hər biri Hatəm bahalıqdan.
 
-Birçə mən biçarəyə əlhəq deyə bilmən,
+Birçə mən biçarəyə əlhəq deyə billəm,
 Xoş keçmədi bu mahi-Müharrəm bahalıqdan.
 
 # Görməzmi
@@ -652,10 +652,10 @@ Adəm məgər heç insafa gəlməzmi.
 
 @@ 379
 
-Bir gün görərsən ki valeh olmuşam,
+Bir gün görərsən ki vallah ölmüşəm,
 Bu qədər qəm çəkən axır ölməzmi.
 
-Gözlər adətdir nəzakət satar,
+Gözəllər adətdir nəzakət satar,
 Gənə xəyalını xəyalə qatar,
 Məşuq olan məgər başın dik dutar,
 Aşiqinə dönüb heç əyilməzmi.
@@ -677,7 +677,7 @@ Təbib gəldi məni gördü ağladı,
 Nəsib olsa çarə olar dərdimə,
 Əşk alım, ruyi-zərdim var mənəm.
 
-İnanmayıq əqlin şeş-ü pəncinə,
+İnanmayın əqlin şeş-ü pəncinə,
 Məni saldı qəm gəncinin rəncinə,
 Gəstax olub əl uzatdım gəncinə,
 Xəstə düşdüm yaman nərdim var mənəm.
@@ -700,7 +700,7 @@ Dəhrənin ağzı sınıb gəlmədi Arsin Maşa,
 
 # Yanarmən
 
-Coşdu dili, könlü coşdu,
+Coşdu dəli könül, coşdu,
 Coşum həddən aşdı daşdı,
 Dirtaqdan aşığa düşdü,
 Yanarmən əsli mən yanarmən.
@@ -732,9 +732,9 @@ Yanarmən əsli yanarmən.
 Saldı heyhat cahan mülkünə şöhrət bahalıq,
 Bir para xalqa verir xeyli əziyyət bahalıq.
 
-Bivucudi bu ki, hər ğələ firavan görünür,
+Ba vücudi bu ki, hər ğələ firavan görünür,
 Un düyülən dolub anbarlə dükan görünür,
-Dəxi müşkül bu işin çarəsi asan görünür,
+Deyil müşkül bu işin çarəsi asan görünür,
 Salıb ortalığa xalq etdiyi dəhşət bahalıq.
 
 Dövlət əhli özünə cəm qılıb rahi-məaş,
@@ -749,7 +749,7 @@ Vay o gündən ki bəla yer üzünə nazil ola,
 Göstərə öz bu zaman əhli üçün qəhtü-qəla,
 Pənah Allaha əgər eyləsə şiddət bahalıq.
 
-Sübhdən şama kimi eylərsə hər kəs hərəkə,
+Sübhdən şama kimi eyləsə hər kəs hərəkə,
 Nə qədər kim qazana, olmayacaqdır bərəkə,
 Bu bahalıq salan əşxas gedərlər dərkə,
 Olacaqlar hamı müstovcibi-lənət bahalıq.
@@ -780,16 +780,16 @@ Kasıbın başına saldı daşı xəlvət bahalıq.
 
 Sübh tülu eylər, çıxmaz aftab,
 Nədəndir açılmaz bu qara səbah,
-Eşidsən sözümü vacibül-ərz,
+Eşidsən sözümü vacibül-ərzəm,
 Deyərəm dərdimi mən yara səbah.
 
-Hindin xəracına verməm səni,
+Hindin xəracına vermənəm səni,
 Məcnun tək salıbsan çöllərə məni,
-Şeyx Sənan kimi olam erməni,
+Şeyx Sənan kimi ollam erməni,
 Səcdə qıllam bəstə-zünnara səbah.
 
 Zəkəriyyə kimi ömrümə çəkibsən mişar,
-Eşim ağlamaqdır, peşəm ah-u zar,
+İşim ağlamaqdır, peşəm ah-u zar,
 Gizlin sirrim xalqa olub aşikar,
 Mənsur tək çəkərlər bir darə səbah.
 
@@ -801,13 +801,13 @@ Görcək aşiqin canın üzürsən,
 Qələm tək çəkilmiş qaşın, qız sənin.
 
 Sən ki mənim oldun, tutaram toyun,
-Xubğa yaraşır oladın söyün,
+Xubluğa yaraşır övladın soyun,
 Məməyin əyan oldu, uzandı boyun,
 Gərək on beş ola yaşın, qız sənin.
 
 @@ 384
 
-Bu gündən zəmistan görünən yazdır,
+Bu gedən zəmistan görünən yazdır,
 Dəstimdə dutmuşam xub dolbazdır,
 Görən deyir Səmərqəndi kağızdır,
 Savalan qarıdır döşün, qız sənin.

@@ -31,7 +31,7 @@ Müsəxxər olsun sənə vəhşi ahu,
 Şeyx Nəqşbəndi kimi çəkəsən yahu,
 Mürşid və müridin kamkar olur
 
-Xuluslu qəlb ilən elə ibadət,
+Xulus qəlb ilən elə ibadət,
 Qafil olanlara göstər hidayət,
 Bu Miskin Həsənə qıl sən şəfaət,
 Yəqin düşmənləri şərmsar olur

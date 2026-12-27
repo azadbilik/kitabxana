@@ -1,7 +1,7 @@
 ---
 slug: zegemli-abbas-gerayli-yeri-get-ey-kafir-qizi
 sourceId: halle-35518-zegemli-abbas-t2
-titleAz: 'Gəraylı: Yeri get, ey kafir qızı'
+titleAz: 'Gəraylı: Gözlərəm səni'
 authorSlug: zegemli-abbas
 collectionSlug: zegemli-abbas-seirler
 originalLang: AZ_LATIN
@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Yeri get, ey kafir qızı
 Əyninə gey, al qırmızı
-Səhər çağı tək yolduzu
+Səhər çağı dan yolduzu
 Doğunca gözlərəm səni
 
 Ağ çiçəklər tökər yarpaq

@@ -13,11 +13,11 @@ status: DRAFT
 ---
 Mirzə Can Ağadan dəsti-səxadan
 Tiflis ölkəsindən bir nişan gəlib,
-İnam edib kilsənin üstünə,
+İn'am edib kilsənin üstünə,
 İ'caz, möcüzat xoş nişan gəlib
 
 Görən pəh pəh dedi şövkət və şanə,
-Bizdə mail oldu qaşı kamanə,
+Bizdə mail olduq qaşı kamanə,
 Alov alov şölə salıb hər yanə,
 Sanasan ki ləli-Bədəxşan gəlib
 
@@ -27,9 +27,9 @@ Görməsinə qız-gəlinlər yeridi,
 Neçə neçə zülfi-pərişan gəlib
 
 Ehtiyat göründü, şamlar alındı,
-Toylar tutulub, şənlik olundu,
+Toylar tutuluban, şənlik olundu,
 Pak namaz qılındı, süfrə salındı,
-Çar tərəfi kəsdi məcmuan gəlib
+Çar tərəfin kəsdi məcmuan gəlib
 
 Pərim, dərdi-pünhanın içində,
 Xal dolanır zənəxdanın içində,

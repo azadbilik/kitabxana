@@ -24,14 +24,14 @@ Baxarsan şir tək hər yanə, dağlar
 
 @@ 123
 
-Malkım deyənlər bala və pəstinə,
+Malikəm deyənlər bala və pəstinə,
 Nabud olub du çəkənlər üstünə,
 Gülgun tac geyib fərqi-məstinə,
 Biqeyd durmusan şahanə, dağlar
 
 Bulutlardan pərdə çəkib hər dəmdə,
 Hərgiz vəfa görməmisən adəmdə,
-Təmaşalar seyr etməmisən aləmdə,
+Təmaşalar seyr etmisən aləmdə,
 Baxdıqca gərdişi-dövranə, dağlar
 
 Abi-zülalından seyrabdır aləm,
@@ -54,13 +54,13 @@ Salır dolandıqca hər su gözlərin
 @@ 124
 
 Biləydim həqiqət eyni-mətləbin,
-Nazdır aşiqə yaxud qəzəbin,
+Nazdır aşiqə ya ki qəzəbin,
 Bağrımı qan edib yaqut ləbin,
-Yürəyimi viranə cadu gözlərin
+Könlümü viranə cadu gözlərin
 
 Şəm'i-ruxsarına didəyi-pərvanə,
 Turreyi-müşkinin eylər bir yanə,
-Olub nəşəyə səndən məst və məstanə,
+Olub nəşə səndən məst və məstanə,
 Aldıqca zülfündən xoşbu gözlərin
 
 Gülşəni-nemətdə ehsan içində,

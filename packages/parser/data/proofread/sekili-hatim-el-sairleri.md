@@ -9,13 +9,13 @@ Möminlər qəlbi cərahət oldu
 
 Füzəla əhlindən bir neçə adəm,
 Fələk diyarında əqli fəraham,
-Oxundu guşə fərmani-matəm,
+Oxundu guşinə fərmani-matəm,
 Qəlbinin hasili məlamət oldu
 
 Dutmasın kafirə heç kəs ixlası,
 Qəhrinə uğrayan tapmaz xilası,
 Səbr edib qəzaya olmadı asi,
-Minuda mərtəbəsi bəlağət oldu
+Minuda rütbəsi bəlağət oldu
 
 Məlul baxır hər biri bir diyarə,
 Bir kimsə yoxdur ki eyləsin çarə,

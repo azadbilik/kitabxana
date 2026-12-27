@@ -21,7 +21,7 @@ Aman Allah, yar əyləndi, gəlmədi
 
 Gələm dedi, vəd eylədi, getdi,
 Sözü xilaf oldu, vədədən ötdü,
-Səbəb nolldu, bizi yaddan unutdu,
+Səbəb noldu, bizi yaddan unutdu,
 Aman Allah, yar əyləndi, gəlmədi
 
 Badi-səba dost köyündən gələndə,

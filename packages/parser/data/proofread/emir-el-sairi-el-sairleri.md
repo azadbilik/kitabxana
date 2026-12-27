@@ -17,12 +17,12 @@ Qayalardan gəlir ünün
 Əginində var sincab donun
 Geyişin yarıma bənzər
 
-Üzü ki çəkməmisən dağa
+Üzü ki çəkmisən dağa
 Görmədim yüzündən ağa
 Siyəh zülfi tər buxağa
 Salışın yarıma bənzər
 
 Əmir aydır xəlq xuyun
 Ağ yüzünə düşmüş muyun
-İşin köçək rəng ruyun
+İşin gücün rəng ruyun
 Oxuşun yarıma bənzər

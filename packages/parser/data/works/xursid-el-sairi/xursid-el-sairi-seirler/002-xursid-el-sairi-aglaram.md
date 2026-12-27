@@ -34,5 +34,5 @@ Keçən günlərimi andım, ağlaram
 
 Xurşidəm, sirandə yar səni gördüm,
 Yox etdim özümü, var, səni gördüm,
-Namusdan keçdim, ar, səni gördüm,
+Namusdan da keçdim, ar, səni gördüm,
 Qəflətdən indicə oyandım, ağlaram

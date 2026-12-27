@@ -24,7 +24,7 @@ Səndən ötrü maral gözlüm
 
 Sənsən ömrümün çırağı,
 Çəkrəm sinəmə dağı,
-Ovçu tək gəzərdim dağı,
+Ovçu tək gəzərəm dağı,
 Səndən ötrü maral gözlüm
 
 Qurbanam sən kimi yarə,

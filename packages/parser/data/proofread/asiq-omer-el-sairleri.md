@@ -2,9 +2,9 @@
 
 # Səndədir
 
-Getmənəm obağdan, çıxmasın adın sənin,
+Getmənəm obandan, çıxmasın adın sənin,
 Söylənməsin heç bir yerdə yeməli zadın sənin,
-Əmdim şirin dodaqların, bal dadır dadın sənin,
+Əmim şirin dodaqların, bal dadır dadın sənin,
 Küsmə, dilbər, barışalım, hər qəbahət məndədir,
 Versələr dünya xəracın, bil ki, gözüm səndədir.
 
@@ -16,7 +16,7 @@ Versələr dünya xəracın, bil ki, gözüm səndədir.
 
 Girdim dostun bağçasına, gül açmış fincan kimi,
 Ağ üzündə iki xal var, hər biri mərcan kimi,
-Gəl soyunaq, bir də yataq, iki tində bir can kimi,
+Gəl soyunaq, birgə yataq, iki təndə bir can kimi,
 Küsmə, dilbər, barışalım, hər qəbahət məndədir,
 Versələr dünya xəracın, bil ki, gözüm səndədir.
 
@@ -32,11 +32,11 @@ Versələr dünya xəracın, bil ki, gözüm səndədir.
 
 Ey könül, dar-i fənadan köçməyə şübhənmi var,
 Ol əcəl cami-şərabın içməyə şübhənmi var,
-Əzrail gələndə köksün üstünə sən qorxudan,
+Əzrail gəlincə köksün üstünə sən qorxudan,
 Gözlərindən qanlı yaşı tökməyə şübhənmi var
 
 Yer üzündə çalınıb sur, cümləmiz qalxsaq gərək,
-Fani də itməz deyib dörd birinə baxsaq gərək,
+Fani də yetməz deyib dörd birinə baxsaq gərək,
 Torpağı vətən tutub bir neçə il yatsaq gərək,
 Tər türab içrə tənin el gömməyə şübhənmi var
 
@@ -75,6 +75,6 @@ Sanma Yaqub oğlu Yusif kəndidir,
 Yanağı güllü var bilmən kimindir
 
 Ömər aydır nuş edəli eşqin səmindən,
-Sur tolmadı getdi dərd və qəmindən,
+Qurtulmadı getdi dərd və qəmindən,
 Söyləsə dür tökər qönçə fəmindən,
 Bir üzü xallı bilmən kimindir

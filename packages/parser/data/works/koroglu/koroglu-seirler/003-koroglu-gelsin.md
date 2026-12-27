@@ -22,6 +22,6 @@ Xeyir duaçı olam, düşrəm ökə,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 Dava günü dəlilərim bu gündür,
-Sinəm üstə bu dağların dögündür
+Sinəm üstə bu dağlan dögündür
 Koroğlu deyir məhşər günü bu gündür,
 Göndərək türkmənlərdən xanlarım gəlsin

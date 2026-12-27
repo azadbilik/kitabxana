@@ -18,12 +18,12 @@ Səni bir gün o dildara yetirərəm.
 Ağlayıb növhə etmə şivəni,
 Şahqubad o sərdara yetirərəm.
 
-Bilirəm ğəribin aldı qərarın,
+Bilirəm ğəriblik aldı qərarın,
 Çəkəcəksən hələ dərdini yarın,
 Kəsilib səbri bülbül zarın,
 Fəsli-bahar o gülzarə yetirərəm.
 
-(Kərim) halım xeyli pərişan,
+(Kərim)əm halım xeyli pərişan,
 Əridi cismimi atəşi-hicran,
 Hansı dünyada yoxdu bir insan,
 Diyə kim səni yarə yetirərəm.

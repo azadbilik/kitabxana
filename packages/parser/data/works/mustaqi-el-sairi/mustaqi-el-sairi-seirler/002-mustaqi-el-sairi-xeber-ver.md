@@ -28,6 +28,6 @@ Yetiş fəryadıma, ya Sahibəzzaman,
 Məni munda günü qara xəbər ver
 
 Müştaqiyəm, ömrüm getdi talana,
-Qarışmışam məni dərdə salana,
+Qarıxmışam məni dərdə salana,
 İllər ilə sənə həsrət qalana,
 Gözü yolda intizara xəbər ver

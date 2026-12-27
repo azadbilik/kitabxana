@@ -1,10 +1,10 @@
 @@ 040
 
-# Mürəbbə: Bir ala gözlünü sevdi könül
+# Mürəbbə: Bir ala gözlünü sevibdi könül
 
 Bir ala gözlünü sevibdi könül
 Dəhanı pistədir dodağı ballı
-Güftarə gəlsə yüz min can eylər
+Güftarə gəlsə yüz min qan eylər
 Bülbül sadə ləbdir tutu məqallı
 
 Əcayib novcavan nihali-nurəstə
@@ -15,7 +15,7 @@ Biri ay pərtövlidir günəş cəmallı
 Gül əndamı var tazə qar kimi
 Vəchinin vəsfi növbahar kimi
 Bənövşə saçları güllü xar kimi
-Övsafı bəllidir təmam bu halı
+Övsafı bəllidir təmam bu hallı
 
 Könül eylər gündə yüz min xəyalı
 Dövr eylər çölləri gəzər həvalı
@@ -31,7 +31,7 @@ Edübdir Bəndəni yüz min xəyallı
 
 # Yan İndi
 
-Könül düşdün bir gözlünün odına
+Könül düşdün bir gözəlin odına
 Çək cəza kədər həşrədək yan indi
 Nəcə ki pərvanə yanar çırağa
 Mən ha yandım səni tutar qan indi
@@ -42,11 +42,11 @@ Sən kimi məhvəşdən gözəl sənəmdən
 Əl götürmən çıxsa əgər can indi
 
 Məcnun təki səhra gəzdim avarə
-Vəsiyyətim budur sən gəl əzadarə
+Vəsiyyətim budur sən gül-üzarə
 Qəm çəkməkdən düşdüm dərdə azarə
 Çarə bulmaz gəlsə yüz Loğman indi
 
-Yar sevib vüsalinə irmədim
+Yar sevibən vüsalinə irmədim
 Bağçasının qunçə gülin dərmədim
 Həsrət qaldım cəmalını görmədim
 Firqətindən oldu ciyər şan indi

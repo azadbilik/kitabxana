@@ -11,7 +11,7 @@ order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Bir gözəlin vəsfindən bu zaman
+Bir gözəlin əvsafından bu zaman
 Danışam, dirəm, söylərəm xitab,
 Bağlaram kitab,
 Olam sərhesab.
@@ -45,7 +45,7 @@ Təmam Hacı Turab.
 Təmam Hacı Turabdı: Köçərli, Qazıyan,
 Bulğuzlu, Numalı, Qəriyund, Üçoğlan,
 Həsənli, İmirli, Ərəb, Xınzırıstan,
-Bilməzlər Allahı, etməzlər səvab,
+Bilməzlər Allahı, etməzlər təvab (?),
 Yerləri zirab,
 Yoxdu bir adab.
 
@@ -54,7 +54,7 @@ Qaraman, Tirnovut, Ağdam, Köllücə,
 Cəbəlli, Kəngərli, Cinli, Yarımca,
 Birkeşad Çələbilər, Mərcanlı, Dəryab,
 Əcəb inqilab,
-Tökülər seylab.
+Tökəllər seylab.
 
 Seylab oldu sirişkimiz o yerdə,
 Bərbad olsun Maraqa, Tomaslı, Bərdə,
@@ -64,7 +64,7 @@ Qabaqda girdab,
 İşimiz xarab.
 
 Xarab oldu işlər, düşdük dərinə,
-Atıldıq Lüqqanın, mindik birinə,
+Atıldıq lotqanın, mindik birinə,
 Keçdik ondan, gəldik Şirvan yerinə,
 Nə gözəl adamlar yaradıb Vəhhab,
 Səxavət ərbab,
@@ -73,7 +73,7 @@ Biz görən əshab.
 Əshabilə getdim, gəzdim Səlyanı,
 Cavadı, Narlığı, Köyün, Talanı,
 Şahsevəni, Buzəvənd, Bəyat, Əlicanlı,
-Ucarlı, Qaraköz kimi keçən Zərdab,
+Ucarlı, Qaraköz gəmi keçən Zərdab,
 Yeyərlər kabab,
 Olarlar sirab.
 
@@ -85,8 +85,8 @@ Qaraoğlan Abada etmə iztirab,
 Rəncidə əsbab,
 Çəkərsən əzab.
 
-Əzabsız bir-bir Şivəndi, bir Ağdaş,
-Seyr edib bunları görmüşəm baş-baş,
+Əzabsız yer bir Şuvandı, bir Ağdaş,
+Seyr edib bunları gəzmişəm baş-baş,
 Vardı çox arif lər, tərfə baş naqqaş,
 Hər biri bir günə edər naz-ü itab,
 Pistanı həbab,
@@ -94,14 +94,14 @@ Məhəbbət qəlab.
 
 Qəlab məhəbbətdi, tövfiqli kəndi,
 Aliyşan bəyləri təmam biləndi,
-Cardamda durub təzə əfəndi,
+Cardamda törəyib təzə əfəndi,
 Yoxdu onun kimi bir aliy-cənab,
 Puşidə nəqab,
 Güftgusi nab.
 
 Güftgusi-nab, Üçqovaq, Padar,
 Hazır mayəhtacı içində bazar,
-Kimdir ol yazub Süqradan pozar,
+Kimdir ol yazub sonradan pozar,
 Kim ki qadir olsa olunmaz əyyab,
 Versin bir cavab,
 Nuş edək şərab.
@@ -112,10 +112,10 @@ Siyah tellər düşüb yekağın üstə,
 Əsdi bad-ı səhər, doğdu aftab,
 
 Oynadı ğurab,
-Çeşmdə turab.
+Çeşmimdə turab.
 
-Turab çeşmdə, dilimdə səsdir,
-Gözlərin eşqi məndə həvəsdir,
+Turab çeşmimdə, dilimdə səsdir,
+Gözəllərin eşqi məndə həvəsdir,
 (Mələkballı Qurban) bu söhbət bəsdir,
 Çox söyləmə, gözümüzə gəldi xab,
 İstəsən səvab,

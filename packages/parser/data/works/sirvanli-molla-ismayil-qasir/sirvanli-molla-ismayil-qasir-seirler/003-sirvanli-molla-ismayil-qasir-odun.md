@@ -24,11 +24,11 @@ Yığmağa xalq darışardı pəsər-ü dühtərilən.
 Zeyd-ü Əmr ilə baxıb özümə olam asi,
 Çıxaram cəngə xudavənd ilə peyğəmbərilən.
 
-Şükür Allaha ki nə seyl vardır indi, nə odun,
+Şükr lillah ki nə seyl vardır indi, nə odun,
 Keçirir bəzi adamlar qışı çöp-i tərilən.
 
 Vay mən Qasır İsmayılın əhvalinə vay,
-Ki odunsuz çıxarıdı başa qışı Hacər ilən.
+Ki odunsuz çıxarır başa qışı Hacər ilən.
 
 Kişi məktəbdar olunca bu vilayətlərdə,
 Yeğdir ondan dolana gav-xər-ü ustər ilən.
@@ -40,12 +40,12 @@ Bizim ibnayi-zamanə eyləməz heç təsir,
 Zülfüqarın götürüb gəlsə Əli Qənbər ilən.
 
 Çəkərəm çərx üzə nok-i qələmilən əşkal,
-Verərəm bir-birinə elmilə bəhri-bər ilən.
+Vuraram bir-birinə elmilə bəhri-bər ilən.
 
-Lənkəranda neçə illərdir idirəm nəşvünüma,
+Lənkəranda neçə ildir idirəm nəşvünüma,
 Burda mən anlamadım doğrusu xeyri şər ilən.
 
-Tə'n-i hər həyz-u dəniydən mənə xoşdur bu,
+Tə'n-i hər həyz-u dəniydən mənə xoştərdir bu,
 Edələr cismimi yüz parə əgər xəncər ilən.
 
 Qopsa gər qışda qiyamət ki müşəxxəsdir bu,
@@ -57,8 +57,8 @@ Dolana bir para nakəs kişilər məcər ilən.
 Bəs döyüb zövraq-i iqbalimə əmvac-i zaman,
 Çəkmişəm sahilə öz nəfsimi bir lənqər ilən.
 
-İndidən xalq odun fikrini edir, amma kim,
+İndidən xalq odun fikri edir, amma kim,
 Olub əngüşt bərabər mənə müşk-i tər ilən.
 
 Gər simavər kömürü olsa müheyya göndər,
-Eşşək alvərdi sopa, Mehdi Qodux Cəfər ilən.
+Eşşək Alverdi, Sopa Mehdi, Qodux Cəfər ilən.

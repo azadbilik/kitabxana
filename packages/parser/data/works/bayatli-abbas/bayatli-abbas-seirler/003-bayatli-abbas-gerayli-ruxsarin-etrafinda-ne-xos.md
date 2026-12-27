@@ -1,7 +1,7 @@
 ---
 slug: bayatli-abbas-gerayli-ruxsarin-etrafinda-ne-xos
 sourceId: halle-35518-bayatli-abbas-t3
-titleAz: 'Gəraylı: Rüxsarın ətrafında nə xoş'
+titleAz: 'Gəraylı: Rüxün ətrafında nə xoş'
 authorSlug: bayatli-abbas
 collectionSlug: bayatli-abbas-seirler
 originalLang: AZ_LATIN
@@ -12,12 +12,12 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Rüxsarın ətrafında nə xoş
+Rüxün ətrafında nə xoş
 Düşübdür danə xalların
 Olubdur atəşə məhrəm
 Qorxmazsan yanə xalların
 
-Xan atlandı buraq kimi
+Xan atlandı parağ kimi
 Gülşənə qondu zağ kimi
 Lalə bağrımda dağ kimi
 Qaldı nişanə xalların

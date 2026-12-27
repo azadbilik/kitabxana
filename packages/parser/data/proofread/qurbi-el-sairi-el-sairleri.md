@@ -7,7 +7,7 @@ Bağlamış belinə bu sədaqları.
 Qoymaz şikarın bir dəm yayına,
 Sızıldadır yenə bu sədaqları.
 
-Layiq dəstgəhə deyil o xinə,
+Layiq dəstinə deyil o xinə,
 Həsrətəm cəmalın vəsfi oxuna,
 Gəlibdir sinəm ğəmzənin oxuna,
 Çəkilmiş köksümə bu sədaqları.

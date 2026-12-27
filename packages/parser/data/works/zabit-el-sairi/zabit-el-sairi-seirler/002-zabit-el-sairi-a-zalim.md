@@ -17,7 +17,7 @@ Halı olmaz, xəbər bilməz, a zalım
 Bir yar ki yarından cüda düşəndə
 Dahi onu yada salmaz, a zalım
 
-Könül əl götürməz bu biwəfadən
+Könül əl götürməz bu bivəfadən
 Bol möhnətlər çəkər hicrü bəladən
 Yar olan usanıb cövrü cəfadən
 Məgər heç insafa gəlməz, a zalım

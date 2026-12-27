@@ -7,7 +7,7 @@ Başımdan əql-ü huş oldu fərari.
 Bu günah məndədir, özüm sevmişəm,
 Əzəl gündən nidim bivəfa yarı.
 
-Göz satışdı əzəl görcək cəmalə,
+Göz sataşdı əzəl görcək cəmalə,
 Aldandı mürğ tək danəyi-xalə,
 Aşiq sən hicrana yaxud vüsala,
 Vallahi eşqdə yox ixtiyarı.
@@ -17,7 +17,7 @@ Aşiq olur öz-özündən bixəbər,
 Görmədiniz Sən'anı eylədi kafər
 Bir tərsa bəçənin şux güftarı.
 
-Müşkildir yar ilə ülfət eyləmək,
+Müşkildi yar ilə ülfət eyləmək,
 Danışıb xəlvətdə söhbət eyləmək,
 Yardan çox yeğdir üzlət eyləmək,
 Hicrandır aşiqin billah baharı.
@@ -30,13 +30,13 @@ Qamətin sərvdir, bülbül zəbanın,
 Qucmaq mümkün olsa işkə miyanın,
 Zindandır aşiqə gülşən kənarı.
 
-Eşitmədiniz Qeysi oldu sərkəşdə,
+Eşitmədiniz Qeysi oldu sərgəştə,
 Şəhərdən baş qoydu damən-i dəştə,
-Eşq əlinə axır verdi sərrişdə,
+Eşq əlinə axır verdi sərriştə,
 Mədfənin eylədi Leyli məzarı.
 
 Demə pir olubsan, yoxdur təvanın,
-Barığım çəkməyə qüdrət-ü canın,
+Bar-i ğəm çəkməyə qüdrət-ü canın,
 Sən kimi səyyadın səxt kamanın,
 Mən kimi natavan olur şikarı.
 
@@ -66,7 +66,7 @@ Zülfün qara geyib əhli-əza tək,
 Olmaya hüsnünün zəvalmı var?
 
 Danış tuti sifət təkəllüm ilə,
-Təğ alıb qaşından bağrımı pilə,
+Tiğ alıb qaşından bağrımı pilə,
 Ləbindən bir neçə söküşlər söylə,
 Tutidə ta görək məqalmı var?
 

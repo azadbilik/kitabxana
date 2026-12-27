@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Səhər-səhər günəş pərtov salanda
-İstər ki səmadan ay ayaza qarşı.
+İstər ki səmadan ayaza qarşı.
 Gah münəvvər olur, artırır kamal,
 Gah özün itirir ayaza qarşı.
 
@@ -22,7 +22,7 @@ Mənsur tək çəkildim, dərində qaldım,
 Kəlbək tək yaslandım, dərində qaldım,
 Gecələr sızlaram ayaza qarşı.
 
-Qövsi-qüzehdə yay ilan oldu,
+Qövsi-qüzehində yay ilan oldu,
 Zülfün dal gərdəndə yay ilan oldu,
 Qış nər sövdasında yay ilan oldu,
 Bülbül nalə edər ayaza qarşı.
@@ -30,4 +30,4 @@ Bülbül nalə edər ayaza qarşı.
 Gir bağa kəşt ilə olanda yarəhi,
 Ərz-i halım yara olanda yarəhi,
 Özün Sultan Mahmud olanda yarəhi,
-(Kərim)də oxşat ayaza qarşı.
+(Kərim)i də oxşat ayaza qarşı.

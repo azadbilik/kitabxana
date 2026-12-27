@@ -29,7 +29,7 @@ Yeni yetmiş bu oğlanə gəl indi
 Dutduğumuz işi əldən qoymayaq
 Əmək-əmək ləblərini doymayaq
 Gecə-gündüz gəzək, çölü dinməyək
-Yekağı, gəl, xanımanə gəl indi
+Yanağı gül, xanımanə gəl indi
 
 Mən bilirəm, məni qoyub getməsən
 Xəfi-xəfi sirlərimə yetməsən
@@ -37,7 +37,7 @@ Görəydim ki orda nələr etmisən
 Sən maralsan, bu ceyranə gəl indi
 
 İndən belə hünərin var, görəsən
-Sayaq olub bu pusqusunda durasan
+Sayaq olub busqusunda durasan
 Heç olmasa əli ələ verəsən
 Qaşı qövsi mahvəşanə gəl indi
 

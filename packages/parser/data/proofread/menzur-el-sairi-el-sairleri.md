@@ -111,5 +111,5 @@ A qız sənin, a qız sənin
 
 Gülə nisbət yanaqların,
 Tər bənövşə buxaqların,
-Mənzur yesək dodaqların,
+Mənzur yesin dodaqların,
 A qız sənin, a qız sənin

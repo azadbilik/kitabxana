@@ -13,7 +13,7 @@ Ustasından dəstur almış anaşlar,
 Quşlar nə diyarə getdi, sevdiyim
 
 Göydə süzən al və yaşıllı quşlar,
-Ağ appaq qular, qara qarquşlar,
+Ağ appaq qular, qara qartquşlar,
 Yolun qırağında əlvan çiçəklər,
 Çiçək nə diyarə getdi, sevdiyim
 
@@ -32,7 +32,7 @@ Bulaqlar nə diyarə getdi, sevdiyim
 
 Xurşidəm məndə girdim bu halə,
 İnçəldi qamətim, döndü hilalə,
-Şükr etdim Mövlayə gəldim bu alə,
+Şükr edim Mövlayə gəldim bu alə,
 Bu al nə diyarə getdi, sevdiyim
 
 @@ 074
@@ -61,7 +61,7 @@ Keçən günlərimi andım, ağlaram
 
 Xurşidəm, sirandə yar səni gördüm,
 Yox etdim özümü, var, səni gördüm,
-Namusdan keçdim, ar, səni gördüm,
+Namusdan da keçdim, ar, səni gördüm,
 Qəflətdən indicə oyandım, ağlaram
 
 @@ 075
@@ -73,7 +73,7 @@ Gözümə göründü mahtab mənə,
 Müjganları dəydi, bağrımı dildi,
 Daxi neyləyəcək o kitab mənə
 
-Qayıdıb cananı mən bir olaydım,
+Qayıdıb cananı mən bir bulaydım,
 Heyrətdən qurtarıb hala gələydim,
 Qoyaydın yarıma qurban olaydım,
 Bimürvət niçün səpdin ab mənə

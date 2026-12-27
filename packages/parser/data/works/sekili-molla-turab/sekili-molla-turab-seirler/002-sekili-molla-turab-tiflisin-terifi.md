@@ -25,7 +25,7 @@ Xoy və Salmas Marağa Təbriz və Təhranda deyil
 Yığasan İran Turan olmaz dirnağı Tiflisin
 
 Şəhr-i Tiflis içində yetmiş iki millət gəzər
-Kimisi yaşıl geyir kimisi gir lalə-zar
+Kimisi yaşıl geyir kimisi geyir lalə-zar
 Yenaral polkovniki gər sayasan olur həzar
 Min dəftərxanası var divan üçün yazı yazar
 Gecə ta yarıyadək açıq olur dükan bazar
@@ -39,13 +39,13 @@ Hər kəs ki vinovat olur salarlar narın qaləyə
 Dirəm ki beş yüzdən çoxdur dostağı Tiflisin
 
 Ağalar qulaq asın vəsf Gürcüstanı diyim
-Cəm Tiflisdə olan millətlərin sayı diyim
+Cəm Tiflisdə olan millətlərin sanı diyim
 Baş açıq Gürcü Orus Fəranq müsəlmanı diyim
 Ləzgi Qəbərdin Ermeni İngilis Multanı diyim
 Gündə çıxuyin külü-mətaʼ və karvanı diyim
 Gün batandan gün doğan bilər sorağı Tiflisin
 
-Tiflisi görən kimi yekdü dərdim oldu çahar
+Tiflisi görən kimi yekdi dərdim oldu çahar
 Kür daşıb arasından açılıbdır təzə bahar
 Tavadlar geyinərlər hər biri bir özgə təhər
 Atəşsiz hamamı var kim görübdür belə şəhər

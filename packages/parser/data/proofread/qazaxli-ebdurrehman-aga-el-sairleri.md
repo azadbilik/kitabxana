@@ -37,4 +37,4 @@ Tutdu ərşin üzün duman eylədi
 Şair onda məzlum olan canların
 Haqq eylər divanın ol yamanların,
 Mən də heyranıyam ol zamanların,
-Görüm Oğurluxan divan eylədi
+Görüm Uğurlu xan divan eylədi

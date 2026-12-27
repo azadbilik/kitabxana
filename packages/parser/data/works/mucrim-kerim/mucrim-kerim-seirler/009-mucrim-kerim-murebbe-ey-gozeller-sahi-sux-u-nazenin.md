@@ -19,19 +19,19 @@ Zərəfşan kəmər incə miyanə.
 Gəlməyib dünyaya sən kimi dilbər,
 Gülbərg ləblərin yaquta bənzər,
 Dolanım başına, ey pəri-peykər,
-Zülfünə səhərlər eyləmə şanə.
+Zülfünə sübhlər eyləmə şanə.
 
 Pərişan tellərin aldı qərarım,
 Mayılam hüsnünə, sevgili yarım,
 Çeşmi-siyahımsan, lalə üzarım,
-Olaym heyran sən kimi cana.
+Olayım heyran sən kimi cana.
 
-Şahbaz-ı aləmsən, mən səni biləm,
-Düşübən topraqa yolqədə olam,
-Danəyi-xalına qurbanı olam,
+Şahbaz-ı aləmsən, mən səni billəm,
+Düşübən topraqa yolunda ollam,
+Danəyi-xalının qurbanı ollam,
 Qəbul eylə sən şah-ı zamanə.
 
 Cəmalın artıq şəms-ü qəmərdən,
-Yolqədə keçmişəm canilə sərdən,
+Yolunda keçmişəm canilə sərdən,
 Biçarə (Kərim)i salma nəzərdən,
 Əgərçə kafirəm, gəldim imanə.

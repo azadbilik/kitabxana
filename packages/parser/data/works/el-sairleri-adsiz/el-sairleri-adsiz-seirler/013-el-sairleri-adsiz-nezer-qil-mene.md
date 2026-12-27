@@ -20,19 +20,19 @@ Cavabında namə vəzin, qardaşım,
 Yazmışam ey can nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Getdi Səmədin bizə ol naməni,
+Getdi Səməd bək bizə ol naməni,
 Tutduq o dəmdə ələ biz xaməni,
 Ətirlə ləbriz eylədik damənı,
 Qıl üzə əfşan nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Şükür Həqqə təbiətiz mövzun olub,
+Şükür Həqqə təbiz mövzun olub,
 Halətiz yəni dəyərgün olub,
 Səndə gəlib mən təki məcnun olub,
 Olma pərişan nəzər qıl mənə,
 Mən sənə qurban nəzər qıl mənə.
 
-Sən ki mən qönçəyə pabəstəyəm,
+Sən gülə, mən qönçəyə pabəstəyəm,
 Belə səbəbdəndi ki dil xəstəyəm,
 Gahi pərakəndə, gahi dəstəyəm,
 Guş elə bir an nəzər qıl mənə,

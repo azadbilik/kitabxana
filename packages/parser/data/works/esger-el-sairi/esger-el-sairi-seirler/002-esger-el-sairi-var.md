@@ -33,6 +33,6 @@ Bu səbəbdən intizarım var mənəm,
 Məndən qeyri həsrətindən ölən var.
 
 Kiçikliyimdən mən çəkmişəm cəfasın,
-Sənin rəqiblər niçün sürər səfasın,
+Sək rəqiblər niçün sürər səfasın,
 Əsgər dir görməmişəm vəfasın,
 Nazlı yarın gözlərində yalan var.

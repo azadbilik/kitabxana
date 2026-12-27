@@ -37,14 +37,14 @@ Muştuluq sənə söyüdlər,
 Kölgəyə qızlar gələyir
 
 Gələr bir bölük göyçəklər,
-Ağ üzdə qara bir çəklər,
+Ağ üzdə qara birçəklər,
 Bağçada alvan çiçəklər,
 Dərməyə nazlar gələyir
 
 Gələr bir bölük gözəllər,
-Ağ üzə inci düzlər,
+Ağ üzə inci düzəllər,
 Bağçada alvan xəzəllər,
-Düşənək nazlar gələyir
+Döşənin nazlar gələyir
 
 Gələr ax yatmalı çağlar,
 Gül reyhan qönçəli bağlar,
@@ -54,7 +54,7 @@ Yol verək nazlar gələyir
 Qaracaoğlan dilək dilər,
 Payluq alıb gözün silər,
 Kafirdən qalma körpülər,
-Bərk duraq nazlar gələyir
+Bərk durun nazlar gələyir
 
 @@ 209
 
@@ -68,7 +68,7 @@ Qanım içər demədimmi
 Bax bu qaşa, bax bu gözə,
 Canım qurban olsun sizə,
 Yaxasız köynəklər bizə,
-Fələk biçər demədimmi
+Fələk biçir demədimmi
 
 Qaracaoğlan mərdlən,
 İşim yoxdur namərdlən,

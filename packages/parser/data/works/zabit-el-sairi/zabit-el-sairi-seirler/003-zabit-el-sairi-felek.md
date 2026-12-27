@@ -22,7 +22,7 @@ Neylmişdim sənə, aldın yarımı
 Həsrət qoydun məni dünyadə, fələk
 
 Dərd-qəmdən mən fəqiri bay etdin
-Əlif qəddim döndərib yay etdin
+Əlif qəddim döndəribən yay etdin
 Fərhadə, Məcnunə məni tay etdin
 Eylədin dərdimi ziyadə, fələk
 

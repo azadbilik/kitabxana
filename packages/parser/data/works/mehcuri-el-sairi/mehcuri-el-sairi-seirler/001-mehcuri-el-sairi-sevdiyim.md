@@ -17,7 +17,7 @@ Desəm öldürərlər, deməsəm ölləm,
 Taqətim yox bu hicrana sevdiyim
 
 Bir xəbər gəlmədi bivəfa yardan,
-Dideyim qan yaş tökər şam-səhərdən,
+Didəm qan yaş tökər şam-səhərdən,
 Necəsən ah çəkim söz ciyərdən,
 Bir od düşə xanimana sevdiyim
 
@@ -28,8 +28,8 @@ Gecə gündüz yana-yana sevdiyim
 
 Dad istərəm bir kəz dadxahımdan,
 Kərəmli şahımdan, qiblə-gahımdan,
-Fəryadi-nələmdən, dudi-ahımdan,
-Bir od sala bu gülşənə sevdiyim
+Fəryadi-naləmdən, dudi-ahımdan,
+Bir od sala bu gülşana sevdiyim
 
 Gülü xəndan olsun belə bağların,
 Qönçəsin dərmədim dal bu dağların,

@@ -33,6 +33,6 @@ Sanma Yaqub oğlu Yusif kəndidir,
 Yanağı güllü var bilmən kimindir
 
 Ömər aydır nuş edəli eşqin səmindən,
-Sur tolmadı getdi dərd və qəmindən,
+Qurtulmadı getdi dərd və qəmindən,
 Söyləsə dür tökər qönçə fəmindən,
 Bir üzü xallı bilmən kimindir

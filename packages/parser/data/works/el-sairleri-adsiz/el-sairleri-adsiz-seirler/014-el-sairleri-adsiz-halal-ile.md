@@ -22,7 +22,7 @@ Yar salıban gedər olduq,
 Himmət ilə halal ilə.
 
 Qərib yerlərdə qalmışam,
-Can verib dərdi almışam,
+Can verib dərdin almışam,
 
 Bir zad qalmayıb qoyan üstünə,
 Görən kəslər qan yaş tökər halıma.

@@ -11,8 +11,8 @@ order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Yatardıq ağacda şad, bipərva,
-Nə gəldi düşdük bəlaya, xoruz
+Yatardın ağacda şad, bipərva,
+Nə gəldi düşdün bəlaya, xoruz
 Belə sualından eylə əstəğfürullah,
 Haşa sual olmaz qəzaya, xoruz
 
@@ -22,7 +22,7 @@ Küll nəfsin zaiqətül-mövt olur,
 Ümid yoxdur bu gündən fərdaya, xoruz
 
 Tavus cilvəli gülgünə libas,
-Bu günkə heç etmədin sən qiyas,
+Bu gününə heç etmədin sən qiyas,
 Deyirdin ayılın, ya əyyühən-nas,
 Yetirdi fəryadın səmaya, xoruz
 
@@ -31,7 +31,7 @@ Neçə padşahlar Cəmşid ilə Cəm,
 Onları da sənin tək bu təğ-i-sitəm,
 Cəlladvəş verdi cəfaya, xoruz
 
-Əgər eşitməmisən, olursan təskin,
+Əgər eşitmisən, olursan təskin,
 "İza cəə əcəluhum" ayəsin,
 Zakir tək qəlbini tut mütməin,
 Gedərsən Cənnətül-məvaya, xoruz

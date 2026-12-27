@@ -18,7 +18,7 @@ Sinəm üstə nə gəzdirir gəzdirir
 
 İstəməzdim yarım gedə buradan
 Səni mənə nəsib etsin yaradan
-Sənin rəqibini Haqq götürsün aradan
+Səg rəqibi Haqq götürsün aradan
 Yarı yoldan ha azdırır azdırır
 
 Qadir Allah, xub yaratdın aləmi
@@ -32,6 +32,6 @@ Saldı zülfün yüzə çin-çin eylədi
 Gərdən üstə nə düzdürür düzdürür
 
 Miskin Nəsir düzə bilməz qürbətə
-Sənin rəqiblər yetişməsin dövlətə
+Səg rəqiblər yetişməsin dövlətə
 Çərxi-fələk nə salubdur fürsətə
 Əlim yardan ha azdırır azdırır

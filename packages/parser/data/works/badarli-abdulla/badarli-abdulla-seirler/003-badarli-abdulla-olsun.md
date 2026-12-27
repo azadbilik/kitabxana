@@ -16,7 +16,7 @@ Get, gözəl, səfərin mübarək olsun
 Gözlərimdən abi-nisan süzülür
 Get, gözəl, səfərin mübarək olsun
 
-Nə tutmusan qızıl yer qaşımdan
+Nə tutmusan qızıl yəhər qaşımdan
 Qəm çəkməsən, gözdən axan yaşımdan
 Sən ki getsən, əqlim gedər başımdan
 Get, gözəl, səfərin mübarək olsun

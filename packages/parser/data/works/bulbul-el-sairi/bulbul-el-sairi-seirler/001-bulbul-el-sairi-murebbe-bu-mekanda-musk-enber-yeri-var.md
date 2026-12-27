@@ -16,13 +16,13 @@ Qara gözlüm gəzən yerdir bu yerlər
 Sək rəqiblər olsun yarəb şərmsar
 Əlim yardan üzən yerdir bu yerlər
 
-Mən gərək öpüm yarın ayağın
+Mən gərəkdir öpüm yarın ayağın
 Yada salmaz öz dutduğu dostağın
 İncə-incə qızıl gülün butağın
 Sağ əlilən üzən yerdir bu yerlər
 
 Əzəl başdan qara yazıldı yazım
-Qan ağlaram yara yetməz avarım
+Qan ağlaram yara yetməz avazım
 Xumar-xumar qıya baxan şəhnazım
 Qaşın gözün süzən yerdir bu yerlər
 

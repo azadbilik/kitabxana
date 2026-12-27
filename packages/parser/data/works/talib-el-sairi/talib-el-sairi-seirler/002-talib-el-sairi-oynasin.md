@@ -30,4 +30,4 @@ Ala gözlərinə gözüm həsrətdir
 Əcəb zinət vermiş qaşa-qabağa
 Kəsik tel sallamış o ay qabağa
 Talib intizardır yar oynamağa
-Deyək: Tanrım, o Allahım oynasın
+Deyin: Tanrım, o Allahım oynasın

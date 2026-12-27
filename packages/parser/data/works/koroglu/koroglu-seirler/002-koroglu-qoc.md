@@ -21,17 +21,17 @@ Muxənnəsin özü nədir sözü nə
 Bir qoç igid düşmənin gözünə,
 Ucu almaz bıçaq olur sultanım
 
-Bir qoç igid bir ordüyə daldar,
-Qarı düşmən yasaqdardır soldadır
+Bir qoç igid bir orduya daldadır,
+Qarı düşmən yasaqdadır soldadır
 Qaçar qaçar rəqibini aldadır,
 Qaytmamış haçaq olur sultanım
 
 Türk atının kəhərindən kökündən,
-Qoçaq minər yüyrək kəndən yekindən
+Qoçaq minər yüyrəyindən yekindən
 Bir qoç igid xəbər aldı bəyindən,
 Bədtər savaş haçaq olur sultanım
 
 Koroğlu deyir yarın qovğa qurulur,
-Qoç igidlər ol atı vurulur
+Qoç igidin ol atı vurulur
 Acıqlanır üzə qalxan bürünür,
 Sivrə qılınc yayaq olur sultanım

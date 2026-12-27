@@ -13,15 +13,15 @@ status: DRAFT
 ---
 Sübh tülu eylər, çıxmaz aftab,
 Nədəndir açılmaz bu qara səbah,
-Eşidsən sözümü vacibül-ərz,
+Eşidsən sözümü vacibül-ərzəm,
 Deyərəm dərdimi mən yara səbah.
 
-Hindin xəracına verməm səni,
+Hindin xəracına vermənəm səni,
 Məcnun tək salıbsan çöllərə məni,
-Şeyx Sənan kimi olam erməni,
+Şeyx Sənan kimi ollam erməni,
 Səcdə qıllam bəstə-zünnara səbah.
 
 Zəkəriyyə kimi ömrümə çəkibsən mişar,
-Eşim ağlamaqdır, peşəm ah-u zar,
+İşim ağlamaqdır, peşəm ah-u zar,
 Gizlin sirrim xalqa olub aşikar,
 Mənsur tək çəkərlər bir darə səbah.

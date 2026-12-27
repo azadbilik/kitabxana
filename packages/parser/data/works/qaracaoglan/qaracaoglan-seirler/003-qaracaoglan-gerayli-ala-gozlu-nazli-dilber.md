@@ -20,7 +20,7 @@ Qanım içər demədimmi
 Bax bu qaşa, bax bu gözə,
 Canım qurban olsun sizə,
 Yaxasız köynəklər bizə,
-Fələk biçər demədimmi
+Fələk biçir demədimmi
 
 Qaracaoğlan mərdlən,
 İşim yoxdur namərdlən,

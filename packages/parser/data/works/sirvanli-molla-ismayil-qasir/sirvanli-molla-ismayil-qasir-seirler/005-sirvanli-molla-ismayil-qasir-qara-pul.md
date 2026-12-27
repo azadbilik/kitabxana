@@ -13,21 +13,21 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Həllal-i müşkilat-i cahan oldu qara pul,
-Edər iki dəqiqədə min dərdə çarə pul.
+Eylər iki dəqiqədə min dərdə çarə pul.
 
 Hər gülüstanı istəsə birdəm xarab edər,
 Ya bir xarabı döndərir bağ-ü bahara pul.
 
 Kəh nar əhlin istəsə nur əhli eyləyər,
-Kəh nur əhlini salıb bir dəmdə nara pul.
+Kəh nur əhlini salır bir dəmdə nara pul.
 
-Hər cildə hər libasa girər var izzəti,
+Hər cildə hər libasa girə vardır izzəti,
 Olmaz qərib qoysa qədəm hər diyara pul.
 
 Artıxdı hökmi Qeysər-ü xaqan-i Çindən,
 Cəzb-i qülub edər isə gər işarə pul.
 
-Məkkə yönünə sərf olunur kə mədinədə,
+Məkkə yolunda sərf olunur kə mədinədə,
 Gahi şərabə xərc olunur kə qımara pul.
 
 Bilməm nə qüvvədir bu, nə təsirdir ki pul,
@@ -49,7 +49,7 @@ Bəzilərə fəraham edər fərş-i rəxt-ü xab,
 Bəzilərə qərar verir pust parə pul.
 
 Bəzilərin bu əsrdə Fironə döndərüb,
-Əshabi-kəhf tək neçəsin saldı qarə pul.
+Əshabi-kəhf tək neçəsin saldı ğarə pul.
 
 Kə Lənkəranda Hacı Nəsirə nəsir olub,
 Zidə verüb həsir salubdur həsarə pul.
@@ -58,9 +58,9 @@ Hacı filan ağayifə çoxdur məhəbbəti,
 Salmış onun məhəbbətini aşikarə pul.
 
 Yarəb səbəb nədir ki bu növ həristir,
-Hər pərdə olsa adəm biətibarə pul.
+Hər yerdə olsa adəm biətibarə pul.
 
-Kə Bakıda Təqi Ufa vermiş kürur ilən,
+Kə Bakıda Təqiyova vermiş kürur ilən,
 Ənkuşt nüma edüb onu xordü kübarə pul.
 
 Kə Hac Hacı ağanı milyonçu eyləyüb,
@@ -76,7 +76,7 @@ Yüz döndərəndə əsbi çıxardar qatardan,
 Yüz göstərəndə qatırı bağlar qatarə pul.
 
 Kə bəçə rəiyyəti eylər o küdxuda,
-Kə göndərər bəg oğlunu hər gün bigarə pul.
+Kə göndərər bəg oğlunu hər gün biyarə pul.
 
 Bir para şəxs öləndə qoyar yerdə bikəfən,
 Kə kisə-kisə xərc olunar bir məzarə pul.
@@ -93,7 +93,7 @@ Gahi üqab kimi çıxanda şikarə pul.
 Kə şahi fil bənd qılar, kə vəziri mat,
 Rux göstərib piyadəni eylər süvarə pul.
 
-Hər işdən ötrü istədiyin istər eylər,
+Hər işdən ötrü istədiyin istəsə eylər,
 Gər eyləsin o barədə min istixarə pul.
 
 Yox Qasır ilə heç bu pirin ülfəti,

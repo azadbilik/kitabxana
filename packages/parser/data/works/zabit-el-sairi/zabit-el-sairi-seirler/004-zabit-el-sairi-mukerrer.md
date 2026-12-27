@@ -35,4 +35,4 @@ Olur şahbaza xəf xəf xəf
 Zabit desə yar ox ox ox
 Demə lalay yox yox yox
 Günah bi-had çox çox çox
-Edə Fəyyaz əf əf əf əf
+Edə Fəyyaz əf əf əf

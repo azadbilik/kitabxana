@@ -14,7 +14,7 @@ status: DRAFT
 Huş ilə sevdiyim, dinlə zarımı,
 Heç bundan ziyadə ah-zar olmaz.
 Həzər qıl, gözəlim, alma ahımı,
-Aşiqi ağladan bir bərxordar olmaz.
+Aşiqi ağladan bərxordar olmaz.
 
 Eşqin ilə cismim yanar, tutuşar,
 Sanma sinəm zəxm olubən bitişər,

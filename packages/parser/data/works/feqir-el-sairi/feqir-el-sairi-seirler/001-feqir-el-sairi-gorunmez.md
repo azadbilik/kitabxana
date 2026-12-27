@@ -29,7 +29,7 @@ Ol sərvi-xuramanım hanı görünməz.
 
 Cismim hicr odunda biryan olubdur,
 Bu şəhla gözlərim al qan olubdur,
-Xubalara bu canım qurban olubdur,
+Xublara bu canım qurban olubdur,
 Canım alan canan hanı görünməz.
 
 Əqlimi başımdan edən sərsəri,

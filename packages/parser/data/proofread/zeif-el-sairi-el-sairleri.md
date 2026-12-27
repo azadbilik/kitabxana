@@ -12,12 +12,12 @@ Məcnun olub düşdüm əcəb çöllərə
 Bir qədəm bas bu gün bizim illərə
 Gülşən olsun gül, başına döndüyüm
 
-Haçan girdim dost bağına gül dərdim
+Xaçan girdim dost bağına gül dərdim
 Fürqətindən qəddim nunə döndərdim
 Göz yaşımdan namə yazıb göndərdim
 Səndə halım bil, başına döndüyüm
 
-Sən getdəndən bəri odlara düşdüm
+Sən gedəndən bəri odlara düşdüm
 Əl götürüm baş və canımdan keçdim
 Alışdım, tutuşdum, atəşə düşdüm
 Yandım oldum kül, başına döndüyüm

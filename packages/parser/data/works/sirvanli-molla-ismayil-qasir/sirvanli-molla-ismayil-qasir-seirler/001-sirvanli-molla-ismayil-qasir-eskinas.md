@@ -18,7 +18,7 @@ Vəzni yüngül, qədri giran əskinas,
 Rahət-i dil, bəhcət-i can əskinas,
 Lalə ruxü qönçə dəhan əskinas,
 Qasır-i binam-ü-nişan əskinas,
-Vəsfin eylər şərh-ü-bəyan əskinas.
+Vəsfin edər şərh-ü-bəyan əskinas.
 
 Sən kimi bir gül yüzlü dilbər hanı,
 Şux-u güləndam səmənbər hanı,
@@ -36,7 +36,7 @@ Gahi Nəriman, gəhi Samsan,
 Mərhəm-i hər dərdi-nihan əskinas.
 
 Gahi yüzün surx, gəhi ağdır,
-Gahi təng, cüft, gəhi taqdır,
+Gahi tənin cüft, gəhi taqdır,
 Xal-u xəttin şöhrəyi-afaqdır,
 Hər kimə varsan, damağı çaqdır,
 Çoxlarının başı şişib qaqdır,
@@ -50,18 +50,18 @@ Hər vərəqin lü'lü-şəngüldür,
 Hacı Hacı ağa sənə quldur,
 Hər nə danışsa, sözü məqbuldur,
 Fail olub olar ki məf'uldur,
-Bu illət ilə çoxu məlüldür,
+Bu illət ilə çoxu mə'luldur,
 Vəslini istər ol ki məsluldur,
 . . . . . . .
 Cümlə olur təb'i rəvan əskinas.
 
-Bir-birinə vurdurdun ata-qardaşı,
+Bir-birinə vurdun ata-qardaşı,
 Çox adamın başına saldın daşı,
 Təb'i dəni süfələrin oynaşı,
 Qəhbə rəviş min lutinin yoldaşı,
-Nəqi Ufa eylədin sən göz yaşı,
+Nəqiyova eylədin sən göz yaşı,
 İndi olub Bakıda tacir başı,
-Bizlərdə yavan yedirtdin aşı,
+Bizlərə də yavan yedirtdin aşı,
 Səndən olub usta başı hər naşı,
 İndi yonar tir-ü kəman əskinas.
 
@@ -87,21 +87,23 @@ Görəydi eylər nə fəğan əskinas.
 
 Kəh acı tox, gahi toxu ac edər,
 Fəqr odına sinəsin amac edər,
-Arifi naəkslərə möhtac edər,
+Arifi nakəslərə möhtac edər,
 Müflisə sərmayə verüb hac edər,
 Çox hacının mülkünü tarac edər,
 Çox papağı kəllədə fifac edər,
-Bir para yərif dəhi nac edər,
-Sud verər gah ziyan əskinas.
+Bir para yərif gəhi nac edər,
+. . . . . . .
+Sud verər gahi ziyan əskinas.
 
 Əhdinə varsan nicə badi-səba,
 Ya sənəm, cilvəgər-ü dilrüba,
 Xasiyyət-ü cövhərinə mərhəba,
 Eyləmisən çoxları zərrin qaba,
 Çoxları sən puç elədin çün vəba,
-Ağa Əli Əkbəri endin ağa,
+Ağa Əli Əkbəri etdin ağa,
 Bir gecədə yorğanı oldu əba,
-Bir gecə şalvarı tümən əskinas.
+. . . . . . .
+Bir gecə şalvarı tuman əskinas.
 
 Bir deyiləm talib olan mən sənə,
 Açmamışam guşeyi-damən sənə,
@@ -111,5 +113,5 @@ Pəst olur hər kimsə dura tən sənə,
 Gözlər olur baxanda rövşən sənə,
 Təbiyə olmuş nicə rövğən sənə,
 Mail olubdur gül-ü gülşən sənə,
-Lalə ruh-u qönçə dəhan əskinas,
+Lalə rux-u qönçə dəhan əskinas,
 Ey büt-i zibayi-cahan əskinas.

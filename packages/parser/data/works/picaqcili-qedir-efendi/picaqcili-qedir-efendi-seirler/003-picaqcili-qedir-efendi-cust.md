@@ -15,7 +15,7 @@ status: DRAFT
 Çust sürçüb məni palçıxda yıxur, ay zakir,
 Tərs kimi yolda olub çalaçuxur, ay zakir.
 
-Qərəzim yadına salmaqdı öz əhd etdiyin ki,
+Qərəzim yadına salmaqdı öz əhd etdiyini,
 Xatirindən unudub bəlkə çıxur, ay zakir.
 
 Qocalıqda məni salubdur ələ bir yandan,

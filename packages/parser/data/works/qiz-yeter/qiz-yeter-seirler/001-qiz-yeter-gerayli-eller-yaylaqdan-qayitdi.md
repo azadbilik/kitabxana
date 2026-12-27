@@ -32,7 +32,7 @@ Yıxılıbdır uca təxtim
 Soyulubdur fərəh rəxtim
 Qəm xələtin geyən yarım
 
-Bilmənəm kimə gedim dadə
+Bilmən kimə gedim dadə
 Aman sirrin vermə yadə
 Qız Yetəri bu dünyada
 Gözü yaşlı qoyan yarım

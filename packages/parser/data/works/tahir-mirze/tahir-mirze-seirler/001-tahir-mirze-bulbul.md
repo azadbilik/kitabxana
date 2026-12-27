@@ -18,10 +18,10 @@ Sən olubsan yağı, bülbül
 
 Gecələr çəkdiyim zardır
 Qəni Mövlam mənə yardır
-Xəbərin olsun, küçək vardır
+Xəbərin olsun, köçün vardır
 Parçasan rağı (?) bülbül
 
-Sevdim gözlər xasından
+Sevdim gözəllər xasından
 Sonalar tək sonasından
 Getməz Tayir sinəsindən
 Zöhrə yarın dağı, bülbül

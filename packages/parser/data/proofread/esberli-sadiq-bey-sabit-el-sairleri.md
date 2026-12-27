@@ -15,7 +15,7 @@ Asəfi-təxti-Süleymana gəlməsin
 Tikan üzün sürtər gül ayağına,
 Xar dönər qönçənin sol və sağına,
 Gülçin dir öz tikdiyi bağına,
-Mane ol bağbana gəlməsin
+Mane olun bağbana gəlməsin
 
 Eşq atəşi candə çəkər zəbanə,
 Zülmət hicrdən yetişdim cana,

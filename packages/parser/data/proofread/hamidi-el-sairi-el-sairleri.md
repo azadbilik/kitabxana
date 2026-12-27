@@ -13,9 +13,9 @@ Ah mehnət hicranilə ağamdan,
 Qurtulmasın kürim ayə, mən dilbər
 
 Nə yaraşmış yaşıl üstən buxarə,
-Gül sevdiyim, mülk vermə buxarə,
+Gül sevdiyim, meylin vermə buxarə,
 Xalın salmış yağma Bəlxə Buxarə,
-Əmrikə hazırdır ayə, mən dilbər
+Əmrinə hazırdır ayə, mən dilbər
 
 Açılıbdır fəsli-bahar alalə,
 Bir canım var dost yolunda alalə,
@@ -25,6 +25,6 @@ Qaşların oxşatdım ayə, mən dilbər
 @@ 059
 
 Hamidi dir dost küyündə dəmadəm,
-Axar çeşm yaşı yüzdən dəmadəm,
+Axar çeşmim yaşı yüzdən dəmadəm,
 Gecə gündüz sızıldaram dəmadəm,
 Sübhdən eylərəm ayə, mən dilbər

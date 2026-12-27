@@ -2,7 +2,7 @@
 
 # Əttar
 
-Dükan nə dükan, çar tərəf müşk mürdar,
+Dükan nə dükan, çar tərəf muşəki-mürdar,
 Nəsrullah Əttar
 Hər təblədə ədviyyə kəm, fəzlə bisyar,
 Nəsrullah Əttar
@@ -24,7 +24,7 @@ vəy xabdə xərgüş
 Ey hiyləsi çün rubah və vəy rüyəti kəftar,
 Nəsrullah Əttar
 
-Dörd canvara bənzər əcəb dal və qəhhar,
+Dörd canvara bənzər əcəb dal və qabağın,
 həm baş və ayağın
 Tısbağa və qurbağa və kərtənkələ və mar,
 Nəsrullah Əttar
@@ -59,7 +59,7 @@ Məgər sənsən dəbistani-behiştin,
 Dəhanın çeşmeyi-şərabən-təhur,
 Hüsni-ruyin gülüstani-behiştin
 
-Heç pəri sən kimi işvəkar olmaz,
+Heç pəri sən kimi işvəgər olmaz,
 Heç mələk sənin tək ləbi-şəkər olmaz,
 Gözəllikdə sənə bərabər olmaz,
 Nə huriyyəsi, nə qılmani-behiştin

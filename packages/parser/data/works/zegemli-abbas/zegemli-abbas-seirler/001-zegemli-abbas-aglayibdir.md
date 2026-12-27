@@ -16,7 +16,7 @@ Gördüm yarım ağlayıbdır
 Alıcı səyyad yurdına
 Səyyad sarı bağlayıbdır
 
-Həsrətəm görüm boynunu
+Həsrətəm görüm boyunu
 Dəstə tutubdur moyunu
 Hicran arxının suyunu
 Bizim sarı bağlayıbdır

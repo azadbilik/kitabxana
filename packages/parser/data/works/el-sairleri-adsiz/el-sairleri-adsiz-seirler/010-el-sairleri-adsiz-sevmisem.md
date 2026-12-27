@@ -27,6 +27,6 @@ Mən döndüm Bəhramə, o gül əndama,
 O səbəbdən bu qəzalı sevmişəm.
 
 Ləbi meykun cəmalıdır meyxanə,
-Qaşı yayı gözləridir peymanə,
+Qaşı yağı gözləridir peymanə,
 Bir adı mey, birisidir (Məstanə),
 Adından olmuşam halı sevmişəm.

@@ -17,7 +17,7 @@ Bişirərlər dadlı şilan aşları
 Marağa dökisi ağ lavaşları
 Dadlı qaymaqları kərə yağları
 
-Aşıq Abdal alsa əlinə sazları
+Aşıq Abdal alsa ələ sazları
 Dolar çevrəsinə Gəncə qızları
 Çəkdi Səlminin ala gözləri
 Əmrahın köksünə yaxşı dağları

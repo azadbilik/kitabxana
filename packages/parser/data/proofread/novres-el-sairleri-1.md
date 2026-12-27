@@ -7,17 +7,17 @@ Siyah zülfü rəsən dilbər
 Hurimisən, pərimisən
 Mələkmisən, nəsən dilbər
 
-Süd tək hər yana axuban
+Su tək hər yana axuban
 Canım odlara yaxuban
 Rəqib sözünə baxuban
 İltifatın kəsən dilbər
 
 Qaşların yayı qurma
 Kirpik oxun cana vurma
-Gəl yarı ey zülfü burma
+Gəl yeri ey zülfü burma
 Aşiqindən küsən dilbər
 
-Nurs dir qıyma canıma
+Novrəs dir qıyma canıma
 Rəhm ilə gəl əfğanıma
 Barışalım gəl yanıma
 Nə mən dinəm nə sən dilbər
@@ -46,7 +46,7 @@ Pərvanə tək şəmə yandım
 Leylisiz Məcnuna döndüm
 Dillərdə dastan mən oldum
 
-Nursam həsrətim yara
+Novrəsəm həsrətim yara
 Qönçə tək düşdüm kənara
 Yarı tapşırdım əğyara
 Bu dərdə pasiban mən oldum

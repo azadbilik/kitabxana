@@ -1,5 +1,7 @@
 ---
 slug: letif-el-sairi-deyisme-dagistandan-gelen-gelin
+previousSlugs:
+  - lezgi-ehmed-deyisme-dagistandan-gelen-gelin
 sourceId: halle-35518-letif-el-sairi-t1
 titleAz: 'Deyişmə: Dağıstandan gələn gəlin'
 authorSlug: letif-el-sairi

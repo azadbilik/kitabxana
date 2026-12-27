@@ -23,7 +23,7 @@ Münəvvər oldu ərz və əs-səma
 Bir ayəyim o Qur'anə gəlmişəm
 
 Çağırmadın bu mən-bağrı-kababı
-Götürmədin aradan hicabı
+Götürmədin aralıqdan hicabı
 Çox eylədin mənim üçün əzabı
 Fəryad üçün o Rəhmanə gəlmişəm
 

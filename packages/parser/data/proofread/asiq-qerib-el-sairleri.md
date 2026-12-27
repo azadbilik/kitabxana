@@ -31,9 +31,9 @@ Könül məcnun olmuş Leylasın arar,
 Vaz keçirsəm səni yad eylər sarar,
 Gör necə abdal elədi ar məni
 
-Mən sadiq aşiqəm, hiylə bilmərəm,
-Hər cayı dəyiləm, üzə gəlmərəm,
-Yar yolunda heç sevdadan dönmərəm,
+Mən sadiq aşiqəm, hiylə bilməzəm,
+Hər cayı dəyiləm, üzə gəlməzəm,
+Yar yolunda heç sevdadan dönməzəm,
 Saf dərunum aləmə et car məni
 
 Aşıq Qərib, könüllərin oğrusu,

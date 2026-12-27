@@ -12,7 +12,7 @@ order: 2
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Könül düşdün bir gözlünün odına
+Könül düşdün bir gözəlin odına
 Çək cəza kədər həşrədək yan indi
 Nəcə ki pərvanə yanar çırağa
 Mən ha yandım səni tutar qan indi
@@ -23,11 +23,11 @@ Sən kimi məhvəşdən gözəl sənəmdən
 Əl götürmən çıxsa əgər can indi
 
 Məcnun təki səhra gəzdim avarə
-Vəsiyyətim budur sən gəl əzadarə
+Vəsiyyətim budur sən gül-üzarə
 Qəm çəkməkdən düşdüm dərdə azarə
 Çarə bulmaz gəlsə yüz Loğman indi
 
-Yar sevib vüsalinə irmədim
+Yar sevibən vüsalinə irmədim
 Bağçasının qunçə gülin dərmədim
 Həsrət qaldım cəmalını görmədim
 Firqətindən oldu ciyər şan indi

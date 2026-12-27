@@ -3,7 +3,7 @@
 # Gəraylı: Xəbər olsun yar-dosta
 
 Xəbər olsun yar-dosta,
-Bu fanidən köçdü Qubad.
+Bu fənadan köçdü Qubad.
 Kamalında zəval oldu,
 Əcəl camın içdi Qubad.
 

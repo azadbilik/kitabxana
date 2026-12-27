@@ -19,7 +19,7 @@ Qonsu işği gələr dökidən undan ötrü,
 Həftədə sursat gələr qamu qoşundan ötrü,
 Pul kəsir hər gündə çox barkeşi hambalı Tiflisin
 
-Sud əkər tacir üçün qatarla gəlmiş bazara,
+Sud əkər tüccar üçün qatla gəlmiş bazara,
 Parçanı tutmaz dalanlar, qəndi həm karvansara,
 Anbarın gördüm, əcəb oxşardı alçaq dağlara,
 Xəznə çox milyan kror, guya xəzəldən pul-para,
@@ -62,7 +62,7 @@ Gün-bəgün üstə gələr dövləti malı Tiflisin
 Bazarın altı dükan, üstü otaqlardı tamam,
 Balkon atıbdı limon, şax-budaqlardı tamam,
 Gecələr şamlar yanur, lampa çıraqlardı tamam,
-Çünki on-on beş yaşında ki uşaqlardı tamam,
+Çəngi on-on beş yaşında ki uşaqlardı tamam,
 Çalınur kəmançalar, tifl qavallı Tiflisin
 
 Suları gözdən olur, yerləri yaylaqdı səfa,
@@ -79,7 +79,7 @@ Zər və zibadı tamam, dəmir zəhalı Tiflisin
 
 Tiflisi mədh qılan bir şair yoxdur yarana,
 Hər kimin düşər yolu, baxar o Sərdar dövrana,
-Şəkili Məhəmməd ol günkə çıxar dil vurana,
+Şəkili Məhəmməd ol günkə çıxar tel vurana,
 Çox uzun söyləməyi Allah yaradıb Qurana,
 Yaxşı imarətləri var, qeyri-bəhalı Tiflisin
 

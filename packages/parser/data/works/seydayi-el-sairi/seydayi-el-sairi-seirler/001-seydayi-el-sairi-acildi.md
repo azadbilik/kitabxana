@@ -16,7 +16,7 @@ Giriban çak oldu, bellər açıldı,
 Sərasər aləmi qıldı müəttər,
 Dağıldı gisular, tellər açıldı
 
-Aşiqəm, ey nəsli-pərizad,
+Aşiqinəm, əya nəsli-pərizad,
 Sənə hicr əlindən dad eylərəm dad,
 Bu viranə könlümü eylədin abad,
 Nitqə gəlib şirin dillər açıldı
@@ -24,7 +24,7 @@ Nitqə gəlib şirin dillər açıldı
 Dərdin canda, ey mah, olubdur əyan,
 Əqlim zail etdin, ciyərim biryan,
 Ahu qədin üzrə töküldü həryan,
-Pürpiç olan şuka güllər açıldı
+Pürpiç olan şu kakillər açıldı
 
 Səni sevdim, düşdüm dərdi-hicrana,
 Həsrətindən bağrım dönübdür qanə,
