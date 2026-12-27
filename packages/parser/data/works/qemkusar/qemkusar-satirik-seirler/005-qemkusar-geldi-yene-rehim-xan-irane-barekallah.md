@@ -35,12 +35,12 @@ Oldu bütün viiayət əhrar əlindo viran,
 Oldur ki, nail oidu, dilxahinə Rəhim xan,
 Müjdə yetişdi Züli-Sültanə, barəkallah!
 
-Söz yox, gərəkdi çatsm məqsudinə süpəhdar,
+Söz yox, gərəkdi çatsın məqsudinə süpəhdar,
 Oİsun cəri qitalə yeksər güruhi-əşrar,
 Ta belkə, Məmdəlini cəlb eyləsinlər təkrar,
 Gəlsin, özün yetirsin Tehranə, barəkallah!
 
-Yefrem gorəkdir İşdən çıxsm bütün kənarə,
+Yefrem gorəkdir İşdən çıxsın bütün kənarə,
 Təfviz olunsun işlər öz əhlinə dübarə,
 Lazımdı mürtəcelər çatsmlar ixtiyarə,
 Gəlsinlər şahsevənlər cövlanə, barəkallah!

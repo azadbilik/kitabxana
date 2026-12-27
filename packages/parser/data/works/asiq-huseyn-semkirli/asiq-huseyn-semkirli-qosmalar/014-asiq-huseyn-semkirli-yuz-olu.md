@@ -17,7 +17,7 @@ Qoç igidə onda ölüm fərz olu,
 Desələr yar əlin verib yad ələ.
 
 Qohum gərək qohum üstə hovlaya,
-Qardaş gərək qardaş qanm dovlaya,
+Qardaş gərək qardaş qanın dovlaya,
 Ovçu yoxdu bu maralı ovlaya,
 Otlar, otlar, aşar gedər yad elə.
 

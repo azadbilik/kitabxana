@@ -34,4 +34,4 @@ Daim vunışardın cəhalət ilə.
 Bəzən də ən həssas şair diliylə
 Oxşardın qəzəllə qönçəni, gülü.
 Nece qıydı sənə ölüm əliylə,
-Ağlatdı hicranm vətəni, eli.
+Ağlatdı hicranın vətəni, eli.

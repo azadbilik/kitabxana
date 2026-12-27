@@ -34,7 +34,7 @@ Bu fəlakət içində necə tab eyləyər can?
 İkinci cəhənnəmə nə ehtiyac varımış,
 Bu həyat başdan-başa cəhənnəm imiş, inan!
 Bu şerə gözlərim sataşan zaman,
-Utandım həyatm şərəf-şanından.
+Utandım həyatın şərəf-şanından.
 Dedim ki, nankərsan, duz-çörək yedin,
 Həyat süfrəsində sındı nəməkdan.
 Əgər yüksəlişə səndə həvəs yox,

@@ -77,7 +77,7 @@ tazə hökumət tərəfindən müsaidə edilsin.
 təlebnamələr hazırlayıblarsa da, təfsilatı hələlikdə dürüst melum
 deyil. Ancaq bizə yetişən mövəssəq xəbərləre göre, bir cəridənin
 müdiri öz tərefındən Petroqrada məxsusi vəkil göndərmək istəyir
-ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsm:
+ki, taza hökumətdən aşağıda yazıları maddəlere icazə alsın:
 
 Əvvəla. Bundansonramüdirin ixtiyarı olsunki,cəridəherkəsi
 istəyirsə, küçə söyüşləri ilə söyüb biabır etmeye.

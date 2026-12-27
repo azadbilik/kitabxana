@@ -1239,7 +1239,7 @@ Tənqidçi C.Cəfərov yazırdı: «Müsbət obrazların bəzən zəif çıxmas�
 
 Bu düzgün fikrə yalnız onu əlavə etmək olar ki, burada «sanki» sözü yerinə düşməmişdir, çünki Azərbaycan ədəbi nəsrində bu məsələ sanki yox, həqiqətən belə idi; əgər «sanki» olsaydı, necə deyərlər, dərd yarı idi.
 
-Eyni fikri Sabit Rəhmanm «Böyük günlər» romanının müzakirəsi zamanı çıxış edən Rəsul Rza da söyləyirdi: «Salman kişidəki və habelə romanın başqa obrazlarındakı mənfi xüsusiyyətlərə və nöqsanlara qarşı çıxmaq doğru deyildir. Bunlar canlı insanlardır və onların xarakterində mənfi cəhətlərin olması da təbiidir» .
+Eyni fikri Sabit Rəhmanın «Böyük günlər» romanının müzakirəsi zamanı çıxış edən Rəsul Rza da söyləyirdi: «Salman kişidəki və habelə romanın başqa obrazlarındakı mənfi xüsusiyyətlərə və nöqsanlara qarşı çıxmaq doğru deyildir. Bunlar canlı insanlardır və onların xarakterində mənfi cəhətlərin olması da təbiidir» .
 
 Bədii əsərdə insanı hərtərəfli təsvir etmək lüzumu barədəki bu fikirləri oxuyarkən L.N.Tolstoyun bir arzusu yada düşür. Onun gündəliyində 21 mart 1898-ci il tarixli belə bir qeyd var: «İnsanın dəyişkənliyini, yəni eyni bir adamın gah yaramaz, gah da mələk, gah aqil, gah da idiot, gah qüdrətli, gah da zəif bir canlı olduğunu aydın göstərən bədii əsər yazmaq nə qədər yaxşı olar».
 
@@ -1301,7 +1301,7 @@ Azərbaycan Sovet Yazıçıları İttifaqının 1948-ci il oktyabr plenumundakı
 
 Aydın məsələdir ki, bədii əsərlərə bu baxımdan yanaşıb təhlil etmək, mənfi surətlərin əleyhinə çıxmaqdan başqa bir şey deyildi. Akademik M.İbrahimov «Ədəbi inkişafımızın bəzi məsələləri haqqında» adlı məqaləsində yazırdı:
 
-«Bildiyimiz kimi, bir il əvvəl Əli Vəliyev yoldaş bu tribunadan çıxış edərək S.Rəhimovun «Xala uşağı» kimi tənqidi realizm qoxusu verən əsərlərini tənqid etmişdi, sovet adamınm zəngin mənəvi aləmini düzgün göstərən əsərlər istəmişdi. Onun bu çıxışı bizim hamımızın xoşuna gəlmişdi və səmimiliyinə də heç bir söz ola bilməz. Lakin Əli Vəliyev özü «Gülşən» adlı bir povest yazaraq eynən Süleymanda tənqid etdiyi qüsurlara yol vermişdir. Elə bil ki, «Xala uşağı»ndakı dələduz və mənəviyyatsız adamlar «Gülşən»dəki Xanpərinin qarnından çıxmışdır. Nə üçün belə olur? Nə üçün yazıçı, Gülşən kimi gözəl, həqiqi sovet adamını, onun manqasındakı boy-boya verib «məni yaz, məni yaz» deyə səslənən yeddi qızı bir kənara qoyub, Xanpərinin iyrənc təbiətilə məşğul olur, onu ön plana çəkir? Bunun ancaq bircə cavabı ola bilər: ədəbi inkişafın tələblərindən geri düşmək, yenilik duyğusunu itirmək nəticəsində».
+«Bildiyimiz kimi, bir il əvvəl Əli Vəliyev yoldaş bu tribunadan çıxış edərək S.Rəhimovun «Xala uşağı» kimi tənqidi realizm qoxusu verən əsərlərini tənqid etmişdi, sovet adamının zəngin mənəvi aləmini düzgün göstərən əsərlər istəmişdi. Onun bu çıxışı bizim hamımızın xoşuna gəlmişdi və səmimiliyinə də heç bir söz ola bilməz. Lakin Əli Vəliyev özü «Gülşən» adlı bir povest yazaraq eynən Süleymanda tənqid etdiyi qüsurlara yol vermişdir. Elə bil ki, «Xala uşağı»ndakı dələduz və mənəviyyatsız adamlar «Gülşən»dəki Xanpərinin qarnından çıxmışdır. Nə üçün belə olur? Nə üçün yazıçı, Gülşən kimi gözəl, həqiqi sovet adamını, onun manqasındakı boy-boya verib «məni yaz, məni yaz» deyə səslənən yeddi qızı bir kənara qoyub, Xanpərinin iyrənc təbiətilə məşğul olur, onu ön plana çəkir? Bunun ancaq bircə cavabı ola bilər: ədəbi inkişafın tələblərindən geri düşmək, yenilik duyğusunu itirmək nəticəsində».
 
 M.İbrahimovun qarşıya qoyduğu sualın cavabı bizcə belə yox, bəlkə də bunun əksinə idi: Əli Vəliyev kənd həyatını bilən yazıçıdır və bu gün olduğu kimi, o vaxtkı kənddə də xanpərilər var idi və onları qələmə almaq qəbahət yox, zərurət idi. Ə.Vəliyev kənd həyatını yaxşı bildiyi üçün, oradakı xanpəriləri öz imkanı daxilində görüb, duyub və təsvir etmişdi.
 
@@ -1909,7 +1909,7 @@ Daha sonra Z.Kedrina yazırdı: «Azərbaycan nəsrində əsərə macəraçılı
 
 Doğrudan da, müharibədən sonrakı illər Azərbaycan bədii nəsrində ciddi səpkidə yazılmış əsərlərə belə macəraçılıq xasiyyəti vermək cəhdi göz qabağında idi və bu zaman, həqiqətən, əsərdəki surətlərin realizmi zəifləyirdi. Rus tənqidçisinin Azərbaycan bədii nəsrinin bu spesifik kəsirini müşahidə etməsi təqdirəlayiq idi, fəqət onun yuxarıdakı mülahizəsində «obrazların məntiqinə zidd olan süjet» barədəki fikri yenə də qaranlıqdır.
 
-Z.Kedrinanın bir mülahizəsi üzərində dayanmaqla bu maraqlı məqalə ilə əlaqədar söhbətimizi qurtarmaq istəyirik. Tənqidçi yazırdı: «Romanın (söhbət «Şamo»dan gedir - E) kompozisiyası da bizə ağır görünür. Romanda ailələrin keçmişinə aid bir çox əhvalatlar təsvir edilir ki, bunların bəziləri (Heybətin, Qaragilə-nin, gözəl Alagözün və başqalarınm ailə tarixi - Z.K.) hətta iki nəslin tarixini əhatə edir».
+Z.Kedrinanın bir mülahizəsi üzərində dayanmaqla bu maraqlı məqalə ilə əlaqədar söhbətimizi qurtarmaq istəyirik. Tənqidçi yazırdı: «Romanın (söhbət «Şamo»dan gedir - E) kompozisiyası da bizə ağır görünür. Romanda ailələrin keçmişinə aid bir çox əhvalatlar təsvir edilir ki, bunların bəziləri (Heybətin, Qaragilə-nin, gözəl Alagözün və başqalarının ailə tarixi - Z.K.) hətta iki nəslin tarixini əhatə edir».
 
 O yerdə ki, Z.Kedrina «Şamo»nun kompozisiyasının ağır olduğunu yazırdı – haqlı idi, lakin o yerdə ki, bu ağırlığın nədən törədiyini izah etməyə çalışırdı – məqsədinə nail olmur, yanlış yolla gedirdi.
 

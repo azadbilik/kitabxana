@@ -22,7 +22,7 @@ Lənkəran dağları qoşadır, qoşa,
 Ətəyi lalədir, döşü bənövşə
 Bir yanı dəryadır, bir yanı meşə...
 
-Bərəkətli Lənkəran torpağmda doğulub böyüyən uşaqların biri də Əhəd kişinin oğlu Həzidir. Həzi sahildən, sular və bağlardan doymazdı. Atası evdən çıxanda dönə-dönə tapşırardı:
+Bərəkətli Lənkəran torpağında doğulub böyüyən uşaqların biri də Əhəd kişinin oğlu Həzidir. Həzi sahildən, sular və bağlardan doymazdı. Atası evdən çıxanda dönə-dönə tapşırardı:
 
 – Bala, suyun imanı olmaz, ha! Məbada-məbada çiməndə uzağa gedəsən! Yoldaşlarından ayrılma!
 
@@ -125,7 +125,7 @@ Aslanov, tankçılarını yanma çağırıb öz qərarını dedi:
 
 Qoşun hissələrinin qarşılıqlı əlaqəsi müəyyən edildi. Piyadalar cinahdan hücum elədi. Aslanovun tankçılarından bir neçəsi hərdən kəndin qabağına gəlir, düşməni gülləyə basırdı. Tankçılarm əsas hissəsi isə düşmənin arxasına keçmişdi. Almanların başı piyadalara qarışmışdı. Onlar arxaya keçən tankçılardan xəbərsiz idilər. İgid tankçılar qəfildən gəlib təpəyə çatdılar. Kəndin küçələrinə girib düşməni qırmağa başladılar. Aslanov lap qabaqda gedirdi. Düşməni özünə gəlməyə qoymayan tankçılar bu döyüşdə də cəsur komandirlərini izləyirdilər.
 
-Düşmən məhv edildi. Kənd təmizləndi. Hərəkətdə olan qüvvələrimiz təpələrdən yağan atəşdən xilas oldular. Günü qələbə ilə tamamlayan ulduznişan maşınlar nərə çəkib cəbhə xəttində düşmənə meydan oxuyanda Aslanov qabaqda gedən və atəşi ilə havanı titrədən tankm içində idi. Döyüşün hər dəqiqəsində o, vəziyyəti diqqətlə öyrənir, hissənin hərəkətinə istiqamət verirdi.
+Düşmən məhv edildi. Kənd təmizləndi. Hərəkətdə olan qüvvələrimiz təpələrdən yağan atəşdən xilas oldular. Günü qələbə ilə tamamlayan ulduznişan maşınlar nərə çəkib cəbhə xəttində düşmənə meydan oxuyanda Aslanov qabaqda gedən və atəşi ilə havanı titrədən tankın içində idi. Döyüşün hər dəqiqəsində o, vəziyyəti diqqətlə öyrənir, hissənin hərəkətinə istiqamət verirdi.
 
 Həzi düşməni məğlub etməyi kifayət saymırdı, onu məhv etməyə 254 çalışırdı. "Bu gün, - deyirdi, - daş, divar dibinə təpilib qorunan və qabağımızdan qaçan faşist sabah silahını işə salmağa fürsət axtaracaqdır. Murdar həşaratın kökünü kəsməliyik!" Ona görə də Həzi döyüşdə asan, yaxud hazır cığırla getməyə alışmamışdı. O düşməni çətinliyə salmağı, bu şəraitdə onu vuruşmağa məcbur etməyi bacarırdı. O, müstəsna istedad və hərbi məharəti ilə əvvəlcədən düşmənin nə niyyətdə olduğunu təyin edə bilirdi. Hərifə qarşı elə bir taktika qəbul edirdi ki, faşistlərin plan və hazırlıqları boşa çıxırdı.
 

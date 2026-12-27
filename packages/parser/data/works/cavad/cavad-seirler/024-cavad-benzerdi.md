@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Bayıhrkən gözlərindən, qaşından,
 Sevirkən onu pək gənc yaşından;
-Bənim çaldı ürəyimin başmdan,
+Bənim çaldı ürəyimin başından,
 Bir yılan ki, göyərçinə bənzərdi!
 
 İtirdim hədəfi, qırıldı yayım,

@@ -20,7 +20,7 @@ Tərk eləyib yari-vəfadarını,
 Rəqib ilə zövqü-səfa qılmısan.
 
 Ayrılalı sənin kimi dildardan,
-Yarına heç fərq qoymadm əğyardan,
+Yarına heç fərq qoymadın əğyardan,
 Canım alıb bu cəsədi-bimardan,
 Hər yetənə xeyrü-dua qılmısan.
 

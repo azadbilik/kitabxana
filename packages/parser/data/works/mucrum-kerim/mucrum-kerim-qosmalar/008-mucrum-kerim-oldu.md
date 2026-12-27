@@ -16,7 +16,7 @@ Bidad fələk, zülmün nümayan oldu.
 Gecələr əflakə1 yetişir naləm,
 Günbəgündən halım pərişan oldu.
 
-Hicranm evində qalmışam tənha,
+Hicranın evində qalmışam tənha,
 Fələk verdi mənə dərdi-bidəva,
 Hücumi-qəm etdi könlümü yəğma,
 Hal-əhvalım gör bir nə yaman oldu.

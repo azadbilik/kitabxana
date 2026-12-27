@@ -118,7 +118,7 @@ KƏŞF- /soyundurma, açma, kəşf etmə/- Təfilənin aralı vətədindən hər
 
 VƏQF- /dayandırma, saxlama/- Təfilənin aralı vətədindəki hərəkəli hərfin sükunlanmasi hadisəsidir.
 
-SALM- /qulağı dibindən kəsmə/- Təfilənin aralı vətədinin düşməsi hadisəsidir.
+Salın- /qulağı dibindən kəsmə/- Təfilənin aralı vətədinin düşməsi hadisəsidir.
 
 TƏŞİŞ- /pərakəndə etmək, dolaşdırmaq/- Təfilənin vətədindəki hərəkəli iki hərfin birinin düşməsi hadisəsidir. Yalnız xəfif və müctəss bəhrlərində baş verir.
 

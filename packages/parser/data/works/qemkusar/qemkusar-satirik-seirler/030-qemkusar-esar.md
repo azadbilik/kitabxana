@@ -11,7 +11,7 @@ order: 30
 sourceNote: 'https://az.wikisource.org/wiki/%C6%8F%C5%9Far'
 status: DRAFT
 ---
-Mixəkli, hıllidir əcəb tərəklə aşı mollanm,
+Mixəkli, hıllidir əcəb tərəklə aşı mollanın,
 Tapılsa harda bir lotu olar həmaşı mollanın.
 
 Səri pilovda hər geca qoyar dərac, qırqavul,
@@ -26,7 +26,7 @@ Həvadisi-zəmanədən hanı təlaşı moiiamn.
 Zibəs ki əbdi-bətndir hemişe mehman gedər,
 Hər ay başrnda bir gecə camaatı qonaq edər.
 Cavandı, qırxı keçmeyib hənuz yaşı mollamn,
-Fərəh verir qadmlara göz ilə qaşı mollanm.
+Fərəh verir qadmlara göz ilə qaşı mollanın.
 
 Yeri düşəndə başlayır avam üçün müqəddimə.
 Oxur elimi ələme, mükərremi mükerremə.

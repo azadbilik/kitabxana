@@ -19,7 +19,7 @@ Həqiqetde biz günahkar və üzüqara olduğumuza görə deməyə
 sözümüz və verməyə cavabtmız yox idi. Çünki təmiz, pakizə, gül
 kimi bir milletə götürüb bir para yaraşmayan və nalayiq iftiralar və
 böhtanlar yazanın cəzası nəinki qara stulda əyləşib müqəssir olmaq,
-bəikə, dörd saldatm qabağında (kateıjni rabot) getməkdir,
+bəikə, dörd saldatın qabağında (kateıjni rabot) getməkdir,
 Bizi gürıahkar edənlərin birinci tutacağı bu idi ki, biz guya oğrunun
 yadına daş salınq, yəni Tiflisə gələn gəncəli, qarabağlı, İrəvanh,
 bakılı, şəkiü, şirvanh mömin qardaşlara ki ömrlərində bilməyiblor

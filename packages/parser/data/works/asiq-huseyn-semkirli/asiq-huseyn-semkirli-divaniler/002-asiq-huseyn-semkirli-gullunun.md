@@ -24,4 +24,4 @@ Məscidi mehraba dönüb, qaşının tağı Güllünün.
 Biçarə Aşıq Söyünün görün necə gəlir səsi,
 Danışıban söylətməyə bu gözəli, var həvəsi,
 Xəstələrə dərman olub yeni baş verib məməsi,
-Aşığınm canm alır süzgün baxmağı Güllünün.
+Aşığınm canın alır süzgün baxmağı Güllünün.

@@ -37,7 +37,7 @@ Qorx o gündən ki, sene Qaxqulu bəy bir şər ata,
 Düşəsən sən qalaya, müddəiier kamə çata.
 
 Dİnmə, hər kimsə qoy olsun öz işində azad,
-Biri istər özünə gündə qoy alsm arvad,
+Biri istər özünə gündə qoy alsın arvad,
 Yazma, heç vaxt eləmə xalqı özündən naşad,
 Necə məşhur deyiblər atalar “Ərdəbili”,
 Hər kəs olsun gərək aləmdə özü öz vəkili.

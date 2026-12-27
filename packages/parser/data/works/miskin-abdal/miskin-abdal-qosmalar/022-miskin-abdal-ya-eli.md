@@ -20,7 +20,7 @@ Bərqəraram o sevdana, ya Əli.
 O “zey”, “fey” adma o nuri səfa,
 Yetişsin şəninə hər quli-kəfa,
 Varlığın mənası dini-Mustafa,
-Sərxeyli-karvanm Cüda, ya Əli.
+Sərxeyli-karvanın Cüda, ya Əli.
 
 Fəthi şəhri - Zərrin, qatili - Salsal,
 Mürşüdü-Cəbrayıl, şahi-beyzaval,

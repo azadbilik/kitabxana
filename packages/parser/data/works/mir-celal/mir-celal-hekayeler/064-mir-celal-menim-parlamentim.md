@@ -29,7 +29,7 @@ Lakin nə şahların ölüm gətirən hökmləri, nə ruhanilərin həyasızlı�
 Səadəti-əzəli qabili-zəval olmaz,
 Günəş yer üstünə gər düşsə, payimal olmaz.
 
-Füzuli deyən düz çıxdı. "Səadət əzəli", xalqm, zəhmətkeşlərin səadət və azadlıq günəşi sönmədi. İyirminci əsrin iyirminci ili muştuluq kimi gəlib çatdı. Qürbətdə intizar çəkən, xalqına yanan Füzulinin arzulan bahar görmüş güllər kimi açılmağa başladı.
+Füzuli deyən düz çıxdı. "Səadət əzəli", xalqın, zəhmətkeşlərin səadət və azadlıq günəşi sönmədi. İyirminci əsrin iyirminci ili muştuluq kimi gəlib çatdı. Qürbətdə intizar çəkən, xalqına yanan Füzulinin arzulan bahar görmüş güllər kimi açılmağa başladı.
 
 Bəşəriyyətin xilaskarları, revolyusiyamızın dahiləri - Lenin, Stalin bütün sovet ölkəsi ilə birlikdə Azərbaycanı istilaçılardan, qaniçənlərdən təmizlədi. Lenin-Stalin bütün sovet xalqı kimi Azərbaycan xalqını əsirlikdən qurtardı, ağ günə çıxartdı. Sovet Azərbaycanının azadlıq, şənlik, xoşbəxtlik günləri, əsl inkişaf günləri başlandı.
 

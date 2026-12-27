@@ -18,7 +18,7 @@ Gözü ayrım elindədi.
 
 Şirin-şirin xəyalların,
 Gözəl mixəyi xalların,
-Ceyranların, marallarm
+Ceyranların, maralların
 İzi ayrım elindədi.
 
 Mərcan-mərcan bulaqların,

@@ -51,7 +51,7 @@ Bir kəs ki İrticaya qırx il edibdi xidmət,
 Aya, olurmu onda hürriyyətə sədaqət?
 Etdikləri məzalim, yoxsa deyil kifayət?
 
-Hər kəs açırsa ağzm, qövlü qərəzdi yeksər,
+Hər kəs açırsa ağzın, qövlü qərəzdi yeksər,
 Bir mətləb üstə hər ay bəhsi-ləcacət eylər,
 Hər bir yetən qoyar boş əngini, nitq söylər,
 Axır qalar yanmçıq hər məsələ, hər işlər.
@@ -79,5 +79,5 @@ Düşmənlər eyləyir bu işierden İstifadə,
 Səy eyleyirlər olsun fitnə-fəsad aradə,
 Şərh eylemok gərəkməz bu mətləbi ziyadə,
 Mən olmuşam bu günlər qail bu etiqadə,
-Hər yerdə var müfəttin çatsm gərək cozayə.
+Hər yerdə var müfəttin çatsın gərək cozayə.
 -“Molla Nəsrəddin", 12 iyul 1917, N 16

@@ -89,7 +89,7 @@ Bacısı Şücaət ana nisgilini eşidəndə ürəyi yanmışdı. İsrafilin əl
 
 Gülsüm oğlunun xahişini yerə salmazdı:
 
-– Bala, yorulmusan, hələ otur yayı dincəl. Payıza dönəndə yeznənə deyərəm, böyük məktəblərə oxumağa düzəldər. Sənin nə vaxtmdır, indidən hərbçi olasan!
+– Bala, yorulmusan, hələ otur yayı dincəl. Payıza dönəndə yeznənə deyərəm, böyük məktəblərə oxumağa düzəldər. Sənin nə vaxtındır, indidən hərbçi olasan!
 
 İsrafilin qoca dayısı var idi. Kənddə yaşar, kolxozun atlarını otarardı. Uşağın hərbi təhsil şövqinə düşdüyünü eşidəndə acığı tutmuşdu. Şəhərə yolu düşəndə bacısı evinə gəldi. Deyəsən, İsrafili danlamağa gəlmişdi:
 
@@ -209,7 +209,7 @@ Komandir İsrafilin üzünə baxır, əsgərlərə deyirdi:
 
 İsrafil günarası, istirahət vaxtı dəsmalını götürər, sərin bulaq sularının axıb birikdiyi dərəyə enərdi. Bu yerlər həyatın mənbəyidir. Günəş, su, torpaq, hava!
 
-Kəndlilər, yerin-göyün həqiqi ağası olan bu zəhmət adamları, torpağın şirəsini çəkirlər. Onun məhsulu ilə yaşayırlar, yaşadırlar. Əməyin qüdrətli əli torpağın hər qarışında görünür. Şumlanmış torpaqlar, xalça kimi naxışlı zəmilər, göyərmiş ləklər, hamısı, hamısı sovet kəndlisinin, kolxozçusunun həyata xidmət kitabı kimi oxunur. Kəndli fəhləni, fəhlə kəndlini, kənd şəhəri, şəhər kəndi təmin edir. Böyük və mehriban atanın 180 milyonluq sovet ailəsi belədir. Bu ailə milyonlarla əl-ələ tutuşmuş, həyatı, əməyi, hissi, fikri ilə birləşmiş, 70 arxa keçmişdən başlayaraq 70 arxa gələcəyə qədər ata-babalarm, nəvə-nəticələrin bütün yaxşı əməllərini təmsil edən bir cəmiyyətdir. Bunların gücü, birlikdə, məhəbbətdədir. Əsgər də bu ailənin gözətçisi, igididir, vuran əlidir. İsrafil haqlı bir şərəf hissi ilə ayağa qalxar, gənc və girdə sifətini işıqlandıran təbəssüm ilə ətrafım seyr edərdi.
+Kəndlilər, yerin-göyün həqiqi ağası olan bu zəhmət adamları, torpağın şirəsini çəkirlər. Onun məhsulu ilə yaşayırlar, yaşadırlar. Əməyin qüdrətli əli torpağın hər qarışında görünür. Şumlanmış torpaqlar, xalça kimi naxışlı zəmilər, göyərmiş ləklər, hamısı, hamısı sovet kəndlisinin, kolxozçusunun həyata xidmət kitabı kimi oxunur. Kəndli fəhləni, fəhlə kəndlini, kənd şəhəri, şəhər kəndi təmin edir. Böyük və mehriban atanın 180 milyonluq sovet ailəsi belədir. Bu ailə milyonlarla əl-ələ tutuşmuş, həyatı, əməyi, hissi, fikri ilə birləşmiş, 70 arxa keçmişdən başlayaraq 70 arxa gələcəyə qədər ata-babaların, nəvə-nəticələrin bütün yaxşı əməllərini təmsil edən bir cəmiyyətdir. Bunların gücü, birlikdə, məhəbbətdədir. Əsgər də bu ailənin gözətçisi, igididir, vuran əlidir. İsrafil haqlı bir şərəf hissi ilə ayağa qalxar, gənc və girdə sifətini işıqlandıran təbəssüm ilə ətrafım seyr edərdi.
 
 Saf və təmiz üfüqlər, azadlıq hissi ilə yanan geniş düzlər, həyatın sirlərini pıçıldaşan dərə suları, döyüşçülərə mahnı oxuyan quşlar, ətir səpən otlar, çiçəklər, yollar, izlər, bu bağın nemətləri ilə yaşayan kəndlər, şəhərlər hamısı, hamısı İsrafilin həyat, döyüş və gələcək eşqini alovlandırardı.
 

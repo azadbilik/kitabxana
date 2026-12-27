@@ -61,7 +61,7 @@ Mənə bu hikməti gəl eylə ifham” .
 Yetişdi həzrəti Musaya ilham,
 Bu minval ilə göydən gəldi peyğam:
 Ki, sən allahlığa bixud can atdın,
-Yaratdrn brr nəfər, naqrs yaratdm,
+Yaratdrn brr nəfər, naqrs yaratdın,
 Yadından bir işi qıldın fəramuş,
 Onunçun bunda yoxdu zərrəcə huş.
 Beyin çün qoymuyubsan sən o başa,

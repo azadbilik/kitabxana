@@ -27,7 +27,7 @@ Olandı, dediz, ərin inandım,
 Xandostu amandı, qoyma, gəldi!
 Kirdarı yamandı, qoyma, gəldi!
 
-Qorxdum, ay aman, yarıldı bağrm,
+Qorxdum, ay aman, yarıldı bağrın,
 Bir nazik ipə sarıldı bağrım,
 Gup-gup döyünüb darıldı bağrım,
 Canım oda yandı, qoyma, gəldi!

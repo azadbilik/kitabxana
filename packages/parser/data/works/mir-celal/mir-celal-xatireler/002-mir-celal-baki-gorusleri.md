@@ -201,7 +201,7 @@ Sədr bir az da hirslə nümayəndəyə acıqlandı...
 
 Üzünü katibə tutub əmr elədi:
 
-– Yazm, günü sabah bu oğlanın maaşını ödəsinlər!
+– Yazın, günü sabah bu oğlanın maaşını ödəsinlər!
 
 Məhkəmənin icra vərəqəsini təqdim edib, maaşımı alandan sonra məni Mərkəzi Komsomol Komitəsinə çağırdılar. "Gənc işçi"yə məsul katib təyin etdilər.
 
@@ -327,9 +327,9 @@ Gəncədə Sovet hökuməti qurulan günlərdə mən müəllimimiz Xuluflunu izd
 
 Vəli Xuluflu sonralar akademiyanın filialında tarix, dil, ədəbiyyat işlərinə rəhbərlik edirdi. Lüğətlər institutunun direktoru olanda cavan mütəxəssisləri işə dəvət edirdi. "Gənc işçi"də işlədiyimi, aspiranturada oxuduğumu biləndən sonra məni çağırdı. İnstitutda işləməyi təklif etdi, mən də razı oldum.
 
-Çox hazırlıqlı və fəal kommunist, mədəniyyət xadimlərindən idi. Ağamalı oğlu, Ruhulla Axundov, Müzəffər Nərimanov ilə yaxın idi. Çox mühüm məsələlərdə, məsləhət, müzakirələrdə iştirak edirdi. Azəri dilinin təmizliyi, inkişafı haqqmda çox cidd-cəhd edən kommunistlərdən idi.
+Çox hazırlıqlı və fəal kommunist, mədəniyyət xadimlərindən idi. Ağamalı oğlu, Ruhulla Axundov, Müzəffər Nərimanov ilə yaxın idi. Çox mühüm məsələlərdə, məsləhət, müzakirələrdə iştirak edirdi. Azəri dilinin təmizliyi, inkişafı haqqında çox cidd-cəhd edən kommunistlərdən idi.
 
-Hələ Gəncədə, seminariya təhsili illərində mən mətbuat ilə əlaqədar idim. Aşqabadda çıxan "Zəhmət" qəzetində (böyük qardaşım orada çörəkçi işləyirdi və yerli qəzetləri mənə göndərirdi), Tiflisdə çıxan "Yeni fikir" qəzetində Gəncənin mədəni-təsərrüfat həyatını əks etdirən yazılarım nəşr olunurdu. Bunlar yalnız müxbir məktubları, adi xəbərlər xarakterində yox, mühərrir yazıları mahiyyətində idi: "Məhərrəmlik mövhumatı kimin əsəridir?" (1926), yeni əlifba, dərsliklər, maarif məsələləri haqqmda yazdıqlarımın çoxu təbəddülatsız nəşr olunurdu.
+Hələ Gəncədə, seminariya təhsili illərində mən mətbuat ilə əlaqədar idim. Aşqabadda çıxan "Zəhmət" qəzetində (böyük qardaşım orada çörəkçi işləyirdi və yerli qəzetləri mənə göndərirdi), Tiflisdə çıxan "Yeni fikir" qəzetində Gəncənin mədəni-təsərrüfat həyatını əks etdirən yazılarım nəşr olunurdu. Bunlar yalnız müxbir məktubları, adi xəbərlər xarakterində yox, mühərrir yazıları mahiyyətində idi: "Məhərrəmlik mövhumatı kimin əsəridir?" (1926), yeni əlifba, dərsliklər, maarif məsələləri haqqında yazdıqlarımın çoxu təbəddülatsız nəşr olunurdu.
 
 Bakıya köçənə qədər riyaziyyat həvəskarı idim. Seminariyada bu dərsdən yoxlama yazılarını sinifdə hamıdan əvvəl mən həll edər, əla qiymət alardım. Riyaziyyatdan bir kitaba tənqid yazıb, "Yeni fikir"də çap etdirmişdim. "Riyaziyyatçı" imzası ilə qəzetdə satirik şeirlərim də çap olunurdu.
 

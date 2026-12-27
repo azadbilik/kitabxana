@@ -29,4 +29,4 @@ Ləbin dövründə kim, insan olan can der ona mütləq
 Əgər abi-həyat etsəm tələb, heyvanlığm vardır.
 
 Füzuli cami-mey tərkin qılıb, zöhd ilə təqvadən
-Qamu danayə rövşəndir bu, kim, nadanlığm vardır.
+Qamu danayə rövşəndir bu, kim, nadanlığın vardır.

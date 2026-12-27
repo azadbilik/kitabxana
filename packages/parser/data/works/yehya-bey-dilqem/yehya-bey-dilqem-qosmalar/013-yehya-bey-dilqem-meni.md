@@ -19,7 +19,7 @@ Eşqin zəncirini açma boynumdan,
 Bağışla o əhdi-peymana məni.
 
 Gördüm camalmı oldum qələndər,
-Laçm tək qiya bax, üz bəri döndər,
+Laçın tək qiya bax, üz bəri döndər,
 Yanaram oduna misli-səməndər,
 Görsə qanlar ağlar pərvanə məni.
 
@@ -30,5 +30,5 @@ Gözlərin gətirər imanə məni.
 
 Kuyində, Dilqəməm, tərsa dağında,
 Bülbül fəğan eylər gül budağında,
-Könül quşu yar, camalın bağmda,
+Könül quşu yar, camalın bağında,
 Döndərdin o Şeyxi-Sənanə məni.

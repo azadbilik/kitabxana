@@ -113,7 +113,7 @@ Radio səsləndi. Radioda Sovet Aviasiya günü haqqında danışılır, aviasiy
 
 O, aviasiya haqqındakı müsahibələrə dərsdən artıq qulaq asırdı. Anası dillənəndə, əlini ağzına qoyub "sus!" deyirdi. Gözü ilə işarə edirdi ki, "bir eşit, gör dünyada nələr var!"
 
-Müsahibə qurtarandan sonra Kimya anasmdan xahiş etdi:
+Müsahibə qurtarandan sonra Kimya anasından xahiş etdi:
 
 – Müəllimə de, bizə aeroplan sürməyi öyrətsin.
 

@@ -44,7 +44,7 @@ Bu dəfə Ziyafət ilə Məryəmin sözləri düz gəlmirdi.
 
 Bu gün nədənsə Ziyafət həmişəki yoldaşa oxşamırdı. O ki Məryəmi çox istərdi, bir saat ondan ayrı durmazdı. Anası xörək yedirəndə də Ziyafət Məryəmlə bir oturar, bir durmaq istərdi.
 
-Amma indi, qutu dolusu oyuncaqlarım yoldaşına göstərməyə gətirəndə, deyəsən, qızm forsu artmış, danışığı dəyişmişdi.
+Amma indi, qutu dolusu oyuncaqlarım yoldaşına göstərməyə gətirəndə, deyəsən, qızın forsu artmış, danışığı dəyişmişdi.
 
 Doğrudan da, Ziyafətin oyuncaqları əlvan, təzə və yaraşıqlı idi. Gümüş kimi parıldayan sputnikə əl dəyən kimi, zəng vurur, bir saat səsini kəsmirdi. Girdə pəncərəli "Buzqıran" gəmini vanna suyuna salanda partapart ilə yeriyir, qabağına gələni vurub ötürdü. Abı, saxsı göyərçin qanad açıb uçmaq istəyirdi. İpək don, məxmər başmaq geymiş, "yatan-duran" kuklanın iri və "diri" gözləri gah yumulur, gah açılırdı. Lap adamın üzünə baxır, nazik, zoğalı dodaqları qaçır, qımışırdı...
 

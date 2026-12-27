@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/%C3%96p'
 status: DRAFT
 ---
 Könül, Məcnun kimi yayın dağlara,
-Əyil, bu lalənin budağmdan öp!
+Əyil, bu lalənin budağından öp!
 Pərvanə tək dolan yarın başına,
 Arala tellərin, qabağından öp!
 

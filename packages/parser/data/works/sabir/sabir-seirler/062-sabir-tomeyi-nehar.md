@@ -22,7 +22,7 @@ Gətirdiyin yumurtadan nəticə cücə gözləmə,
 Qazanda qəyqanağə bax, ocaqdakı şəran gör!
 
 Taxıl, taxıl deyib də çox çığırma zəngəzurlu tək
-Bəyin, xanın, xanm, bəyin əlində ehtikan gör!
+Bəyin, xanın, xanın, bəyin əlində ehtikan gör!
 
 Mənəm-mənəm deyənlərin inanma çox da qövlünə,
 Gərəkli gündə onlann qıçındakı fəran gör!

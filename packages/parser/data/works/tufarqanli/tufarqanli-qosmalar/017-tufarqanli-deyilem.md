@@ -17,7 +17,7 @@ Sən deyən günahkar ha mən deyiləm!
 Hər şəhərin bir adı, bir sanı var,
 Mən Misir şəhriyəm, Yəmən deyiləm!
 
-Yarm qapısmda yüz qan eylədim,
+Yarın qapısında yüz qan eylədim,
 Əl uzatdım, çəkdim, üz qan eylədim,
 Bir könülə dəydim, yüz qan eylədim,
 Daha bir kəsinən yaman deyiləm.

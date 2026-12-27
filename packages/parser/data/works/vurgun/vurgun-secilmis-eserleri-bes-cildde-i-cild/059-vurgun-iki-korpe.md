@@ -29,6 +29,6 @@ Onun nə dərdi var, nə də qayğusu,
 Qazanmış əsrindən bəxtiyarlığı
 
 Mən bu səhnəciye inandım gerçək,
-Var imiş həyatm xoş zamanları.
+Var imiş həyatın xoş zamanları.
 Bizdən daha parlaq günlər görəcək,
 Bu yeni dünyanın qəhrəmanları.

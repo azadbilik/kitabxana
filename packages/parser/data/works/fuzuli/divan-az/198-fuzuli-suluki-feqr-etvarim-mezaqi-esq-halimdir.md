@@ -17,7 +17,7 @@ Süluki-fəqr ətvarım, məzaqi-eşq halımdır,
 Təcərrüd aləmi seyrində aləm payimalımdır.
 
 Xəyalımda budur kim, bulmuşam aləmdə bir xilqət,
-Nə aləm, hansı xilqət, sandığm batil xəyalımdır.
+Nə aləm, hansı xilqət, sandığın batil xəyalımdır.
 
 Cünun feyzilə azad olmuşam qeydi-əlayiqdən,
 Kəmalü fəzl tərki, rütbeyi-fəzlü kəmalımdır.

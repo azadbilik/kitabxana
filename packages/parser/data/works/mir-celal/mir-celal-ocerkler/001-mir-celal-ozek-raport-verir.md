@@ -24,7 +24,7 @@ Bundan, özək işində olan bu kəsirlərdən istifadəni unutmayan Hacı Rəsu
 
 Doğrudur, tülkübaş Hacının tələsinə düşəsi adam az qalmışdı. Hətta arx təmizləyən Dayı Rəsul Hacının "nəsihətini" dinləyərək:
 
-– Sənin kimi canavarlarm toruna düşəsi halımız yoxdur, - demişdi. Lakin Hacının sözləri təsirsiz də qalmırdı. Manqal başında qızınaraq, "kişi düz deyir" deyə təsdiqləyən qolçomaq quyruqları da yox deyildi.
+– Sənin kimi canavarların toruna düşəsi halımız yoxdur, - demişdi. Lakin Hacının sözləri təsirsiz də qalmırdı. Manqal başında qızınaraq, "kişi düz deyir" deyə təsdiqləyən qolçomaq quyruqları da yox deyildi.
 
 Mirzə bu vəziyyəti görərkən gənclik qanı başına vurmuş, qan damarları çarpmışdı. Dincələ bilmirdi. Onu həddindən artıq "yandıran" hesabdar Mahmudun hərəkəti idi. Mahmud qəzetləri oxumamış, yeni qərarlardan, əmək günü haqqındakı yeni tapşırıqlardan xəbəri yoxdu. O, tam bir bərabərlik aparmaqla heç kəsin qəlbinə dəymək istəmir, hər kəs əmək gününün azlığından danışırdısa, Mahmud onun gününü artırmaqda bir çətinlik görmürdü. Hər səhər işə çıxanların hər birinə gün yazır, onun işləyib-işləmədiyi haqqında düşünməyi yadına salmırdı.
 

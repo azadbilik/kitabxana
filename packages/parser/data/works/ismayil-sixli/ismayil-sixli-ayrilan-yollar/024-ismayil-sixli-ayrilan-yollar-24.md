@@ -328,7 +328,7 @@ Onda "İyirmi altılar" kolxozu təzəcə təşkil olunmuşdu. Səmədi sədr se
 
 Tükəzban evə qayıdıb yer saldı, ancaq yata bilmədi. Həmişə bütün gecəni kəsik-kəsik xırıldayan traktorun səsi və taxıldöyən maşının gurultusu eşidilərdi. İndi isə sakitlik idi, yəqin yenə maşını xarab etmişdilər. Bayırda çısələmə yağış yağırdı. Həyətdəki tut ağaclarının yarpaqları xışıldayırdı. Evin üstündən süzülən yağış suyu navalçaları danqıldadıb şırıldayırdı. Kəndin yuxarı başında itlər hürüşürdülər. Bir azdan onlar da sakitləşdi.
 
-Tükəzbanın yalnız səhərə yaxm gözünə yuxu getdi.
+Tükəzbanın yalnız səhərə yaxın gözünə yuxu getdi.
 
 Birdən xırman tərəfdə boğuq tappıltı eşidildi. Tükəzban dik atıldı. Tüfəng bir də açıldı. "Kimi isə vurdular, güllə ətə dəydi" – deyə düşünən Tükəzban tələsik ayağa durdu. Paltarını əyninə keçirib bayıra çıxdı; İşıqlaşırdı. Toyuqlar yavaş- yavaş tardan tökülürdü.
 

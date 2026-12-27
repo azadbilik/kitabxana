@@ -21,7 +21,7 @@ Cahıllar bağnn əzərsən,
 Yuxa kağıza bənzersən,
 Tutmaz qələm yazam səni.
 
-Xəzinəm yox ağzm açam,
+Xəzinəm yox ağzın açam,
 Dövlətim yox, tökem, saçam,
 Əlac budu alam, qaçam,
 Çənlibelə salam səni.

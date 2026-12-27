@@ -16,7 +16,7 @@ status: DRAFT
 Faş qıldın qəmim, ey dideyi-xunbar, mənim!
 Eylədin mərdümə nəm olduğun izhar mənim.
 
-Dəhənin istərəm, ey eşq, yox et varlığm
+Dəhənin istərəm, ey eşq, yox et varlığın
 Ki, yox olmaqda bu gün bir qərəzim var mənim.
 
 Çıxmış əğyar ilə seyr etməyə ol mərdümi-çeşm,

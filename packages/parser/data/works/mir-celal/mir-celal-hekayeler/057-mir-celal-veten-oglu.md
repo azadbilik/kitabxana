@@ -122,13 +122,13 @@ Mən bir il də Zahidi ləngitdim. Etiraf edim ki, onu çox incitdim də. Ona in
 
 Bizdə də, Zahidgildə də toya hazırlıq gedirdi. Zahid diplom işini bilirmişdi. Mən hələ çalışırdım. O, axşamlar gəlib mənə kömək edirdi. Dediyim kitabları tapıb gətirir, sitatların üzünü köçürür, qaralanmış vərəqələri ağardırdı.
 
-Yaym əvvəllərində Zahidi hərbi stola çağırdılar. Bir il gedəsi oldu.
+Yayın əvvəllərində Zahidi hərbi stola çağırdılar. Bir il gedəsi oldu.
 
 Çağırış məntəqəsinə qədər onu özüm yola saldım. Mənə təsəlli verir, azı həftədə bir məktub yazacağına and içirdi, tez-tez cavab yazmağı xahiş edirdi:
 
 – Heç bir hazırlıq işi üçün, - deyirdi, - özünü yorma. Sağlıq olsun, özüm qayıdan kimi, hər şeyi düzəldəcəyəm. Sən diplom işini bitir, sonra otur dincəl, çox yorulmuşsan, sınıxmışsan.
 
-Öz yaxın yoldaşlarmdan bir neçəsi ilə onu Uzaq Şərqə yola salırdıq.
+Öz yaxın yoldaşlarından bir neçəsi ilə onu Uzaq Şərqə yola salırdıq.
 
 Qatar hərəkət fitini verib stansiyadan çıxdı. Qəlbim də onunla, pəncərədən çəkilməyən, əl edib, mənimlə vidalaşan sevgilimlə getdi.
 
@@ -210,7 +210,7 @@ Anam da çox soyuq danışırdı:
 
 – Hara gedəcəksən, ay qız? Ağlın azıb, nədir? Yollarda tək-tənhamı qalmaq istəyirsən? Qız oğlan dalınca getməz!
 
-Xəyalıma gəldi ki, bəlkə, Zahidin başmda bir iş var. Bəlkə, anam qəsdən məni soyutmaq üçün, mənim qüssəmi azaltmaq üçün belə danışır. Qayıdıb soruşdum:
+Xəyalıma gəldi ki, bəlkə, Zahidin başında bir iş var. Bəlkə, anam qəsdən məni soyutmaq üçün, mənim qüssəmi azaltmaq üçün belə danışır. Qayıdıb soruşdum:
 
 – Ay ana, yoxsa Zahiddən xəbər bilirsiniz? Düzünü deyin görüm, oğlan haradadır?
 

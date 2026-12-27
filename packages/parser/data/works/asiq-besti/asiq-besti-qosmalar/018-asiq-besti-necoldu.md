@@ -21,7 +21,7 @@ Ay günüm üstünə qara yazıldı,
 Cəfa gördüm, əlim-əldən üzüldü,
 Su üstünə gələn yollar necoldu?
 
-Canım ola hilal qaşm əyrisi,
+Canım ola hilal qaşın əyrisi,
 Dərdin çəkən varmı, məndən qeyrisi?
 Vur başma, ağla illər ayrısı,
 Bəsti, soldu çəmən, güllər necoldu?

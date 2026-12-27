@@ -138,7 +138,7 @@ Dəyişmiş bu hava, dəyişmiş bu yer.
 Odur, qalstuklu duran pioner
 Açıb qarşısında külliyyatını,
 Öyrənir, şairim, o, həyatını,
-Onunla birlikdə uçur xəyalm:
+Onunla birlikdə uçur xəyalın:
 "Ənliyi, kirşanı neylər camalın,
 Sən elə gözəlsən binadan, pəri!"
 Sözlərin olmuşdur dillər əzbəri.

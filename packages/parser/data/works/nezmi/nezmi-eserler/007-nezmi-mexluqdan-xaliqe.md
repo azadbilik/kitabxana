@@ -19,7 +19,7 @@ Hələ, xaliq! Bu müsəlmam yaratdın nə üçün?
 Bir cəhənnəm olacaqdı buna dünyası bunun,
 İndi ki, bitməyəcəkdi ağısı, yası bunun,
 Qeyri-qabil olacaqdı, hələ əhyası bunun,
-Bəs bu məfluc, yanmcanı yaratdm nə üçün?
+Bəs bu məfluc, yanmcanı yaratdın nə üçün?
 Söylə, xaliq! Bu müsəlmanı yaratdın nə üçün?
 Keçməyir gün ki, o bir guşədə qan eyləməsin,
 Hədəf öz gülləsine bir neçə can eyləməsin,

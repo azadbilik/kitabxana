@@ -66,7 +66,7 @@ Misrə sultandı bu gələn.
 Gecə-gündüz əməsən,
 Ləblərindən misli-gülab.
 Eşqinə düşənlərin,
-Canmda qalmayıbdı tab.
+Canında qalmayıbdı tab.
 Nə yatım, nə dincəlim,
 Gözlərimdə olmayıb xab.
 Bir miskin gəda ola,

@@ -48,7 +48,7 @@ Kənd həkimi hər gün müalicəyə gəlirmiş. Onun yazdığı reseptlərə ba
 
 Fətullanın ailəsi: arvadı və körpə uşaqları ailə başçısını ağır naxoş görüb, külək vuran zərif bağ bitkiləri kimi soluxmuşdular.
 
-Qadm mənim Fətullam diqqətlə müayinəmi ümid və intizarla gözləyirdi. Cəld hərəkətlərilə xəstəyə və mənə kömək edir, hər dəmdə xəstənin gecələr sayıqladığını, çay və dərmandan başqa heç nə içmədiyini, yemədiyini şikayətli bir ifadə ilə deyirdi.
+Qadın mənim Fətullam diqqətlə müayinəmi ümid və intizarla gözləyirdi. Cəld hərəkətlərilə xəstəyə və mənə kömək edir, hər dəmdə xəstənin gecələr sayıqladığını, çay və dərmandan başqa heç nə içmədiyini, yemədiyini şikayətli bir ifadə ilə deyirdi.
 
 Dostumun bu vəziyyəti məni çox kədərləndirdisə, kənd həkiminin müalicəsi də lap əsəbiləşdirdi. Dərman kağızlarını cırıb tullamaq, evinə adam göndərib, çağırtdırmaq istədim. Belə bir təlaşdan ailənin daha da təşvişə düşə biləcəyini düşünüb, özümü sükuta məcbur etdim. Fətullanın başaltısını hündür etdirdim, oturub həkimin gəlməyinə müntəzir oldum.
 

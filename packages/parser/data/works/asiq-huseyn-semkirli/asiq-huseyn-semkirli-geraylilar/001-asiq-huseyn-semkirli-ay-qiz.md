@@ -24,7 +24,7 @@ Ağ üzdə siyah tellərin,
 Qoxusu yasəmən, ay qız!
 
 Ağladırsan, güldürürsən,
-Çeşmin yaşm sildirirsən,
+Çeşmin yaşın sildirirsən,
 Bimürvətsən, öldürürsən,
 Dad əlindən aman, ay qız!
 

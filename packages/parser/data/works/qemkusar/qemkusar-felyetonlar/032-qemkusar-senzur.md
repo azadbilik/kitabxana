@@ -49,14 +49,14 @@ yalan-palanlara izin verə bilmərəm.
 
 Mən biçarə genə ikiqat əyilib erz eylərdim ki, belə balalarma
 qurban olum, axı sən gərək baxasan ki, burada hökumətə və siyasətə
-zidd bir mətləb olmasm, daha başqa mətləblərin sənin aləminə ne
+zidd bir mətləb olmasın, daha başqa mətləblərin sənin aləminə ne
 dəxli var? Onda buyururdu ki, xeyr, mənim hökumət senzurluğundan
 başqa, Özümün şəxsi bir senzurluğum da var ve başhyırdı ata kimi
 məsləhət eləmoyə ki, balam, sən hələ uşaqsan, öz xcyir-şərini biimirson,
 adam gərek dövlətliyə sataşmaya, çünki onlardan adama
 xeyir-mənfəet gəler, Adam gərək xan, bəyə sataşmaya. Çünki adaının
 onlara ehtiyacı düşər. Adam gerək axunda, seyidə, dərvişə sataşmaya,
-çünki onlarm da bədduası adamı tutar. Adam gərək əsnafa,
+çünki onların da bədduası adamı tutar. Adam gərək əsnafa,
 alış-verişçlyə sataşmaya, çünki adama nisyə şey verməzlər, Adam
 gərək hacıya, məşhədiyə, kərbəlayiyə sataşmaya, çünki adamın xeyir-şəritıə gəlmezlər və adamı qonaqlığa, ehsana çağırmazlar.
 

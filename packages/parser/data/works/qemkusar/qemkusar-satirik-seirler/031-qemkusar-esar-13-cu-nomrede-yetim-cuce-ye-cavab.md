@@ -22,9 +22,9 @@ Amma nə söyləyirlər bir bax nə söz, ne iqrar,
 Qafqazda yoxdur aya, iranlıca dirayət,
 Hər kəndə, şəhrə bir bax, bir etgilən ziyarət,
 Eşşəkçilikdə varnıı Uluxaniıtek vilayət?
-İranh olmasm, qoy Ulucxanlılar sağ olsun,
+İranh olmasın, qoy Ulucxanlılar sağ olsun,
 
-Bakı zavodlarmda aya, kim iş görərdi?
+Bakı zavodlarında aya, kim iş görərdi?
 Dərd etmə tum-çeşıaim, fermayi^m. hədardi.
 Hər kənddə yüz reiyyet, her bir bəyə nökerdi,
 Bakıya lazım olsa, dehqanlılar sağ olsun.
@@ -40,7 +40,7 @@ Kim rövzəxan oiardı, kim cinləri tutardı,
 Aləm nə tövr olardı İranlı olmasaydı?
 
 Pəs guş ver əzizim - mən söyləyim cavabı,
-Şah təxti rövzəxanm - varmı zəmində babı?
+Şah təxti rövzəxanın - varmı zəmində babı?
 Tasıquran deyirsən - yoxdur sayı-hesabı,
 Gəncə, Şəki, Rəvanda - gor Ordubad Qəhabı,
 Falabaxandı hər yan - cindar haydı-haydı,

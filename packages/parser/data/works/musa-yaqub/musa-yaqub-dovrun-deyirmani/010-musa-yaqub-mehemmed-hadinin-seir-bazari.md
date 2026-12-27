@@ -151,7 +151,7 @@ Nurdu, bunun çantası nur,
 Uç qanadlan nura tərəf;
 Uç, vətənin qanadı, uç,
 Uç, Hadinin muradı, uç.
-Qoy bizlərdən mini yansm,
+Qoy bizlərdən mini yansın,
 Təki sənin
 Məktəb yolun işıqlansın.
 

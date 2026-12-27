@@ -14,10 +14,10 @@ status: DRAFT
 İstəyirsən gəlib mənə yetəsən,
 Ayaq götür ta ki, yara yetincə.
 Ömrüm bağçasmm gülün dərərlər.
-Dost bağmdan az kənara yetincə.
+Dost bağından az kənara yetincə.
 
 Hər igidin sığındığı başma.
-Əl aparmaq olmaz haqqm işinə,
+Əl aparmaq olmaz haqqın işinə,
 Suyu gəlib çatıb novun başma,
 Həsrət çəkir ta ki pərə yetincə.
 

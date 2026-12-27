@@ -52,7 +52,7 @@ Fərrux modelin bu qədər mühüm olduğunu, modelçilərin az qala, mühəndis
 
 Fərrux müstəqil sifariş qəbul edib, yaratdığı modelləri təhvil verməmiş ustasına bir-bir göstərib yoxladırdı. Bir səhv tapılmayanda sevincdən yerə-göyə sığmırdı.
 
-Müşavirələrin birində Obruçev sexin yarımillik fəaliyyətindən hesabat verirdi. O, hazırlanmış modellərin saymdan-sanbalından, planın necə və nə dərəcədə ödənildiyindən danışdı. Maşın və material ehtiyaclarından dedi. Sonra üzünü direktora tutdu:
+Müşavirələrin birində Obruçev sexin yarımillik fəaliyyətindən hesabat verirdi. O, hazırlanmış modellərin sayından-sanbalından, planın necə və nə dərəcədə ödənildiyindən danışdı. Maşın və material ehtiyaclarından dedi. Sonra üzünü direktora tutdu:
 
 – Yoldaş direktor, bir şeyi də deyib, sizi sevindirmək istəyirəm. Yarım ildə mənim şagirdlərimin dörd nəfəri öz sənətini lazımınca öyrənibdir. Onların eləsi var ki, indi nə model desən, müstəqil hazırlar, çertyojun nöqtəsi nöqtəsinə düz gələr...
 

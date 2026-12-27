@@ -31,4 +31,4 @@ Qədirbilənlərin iti yaxşıdı.
 Aşıq Söyün söylər kəlməni “tey”dən,
 Dərsimi almışam “əlif’dən, “bey”dən,
 Çörəksiz otaqdan, gözəlsiz evdən,
-Çölün, biyabanm otu yaxşıdı.
+Çölün, biyabanın otu yaxşıdı.

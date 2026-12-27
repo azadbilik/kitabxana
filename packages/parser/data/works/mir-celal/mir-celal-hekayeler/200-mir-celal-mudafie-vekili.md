@@ -49,7 +49,7 @@ O, rektorun əmrini səliqə ilə cildlənmiş kitabın içindən çıxarıb mə
 
 Doğrudur, sakit dayanmışdı, ancaq rektorun əmrinin nəticəsini, daha doğrusu, mənim bu vəzifəyə münasibətimi bilməyə çox tələsirdi. Rektorun əmrində həmin əsərin gələn ay elmi şurada müzakirəyə qoyulacağı və bu işə də mənim əsas vəkil təyin olunmağım yazılmışdı.
 
-Vəkil olmaq, başqa bir adamm işinə, əsərinə, zəhmətinə vəkalət eləmək əslində məsul, çətin işdir. Dövlət işinə, elm işinə vəkil olmaq isə da ha çətin vəzifədir. Bu cavan qız - Həsənova Mənzər ali təhsildən sonra illər uzunu zəhmət çəkib qalın bir əsər yazmış, alimlər məclisinə təqdim etmişdir. Məclisin rəisi də müzakirədən əvvəl həmin əsər haqqında əsas rəy deməyi mənə həvalə etmişdi. Mən çox çətin bir vəzifə qarşısında idim.
+Vəkil olmaq, başqa bir adamın işinə, əsərinə, zəhmətinə vəkalət eləmək əslində məsul, çətin işdir. Dövlət işinə, elm işinə vəkil olmaq isə da ha çətin vəzifədir. Bu cavan qız - Həsənova Mənzər ali təhsildən sonra illər uzunu zəhmət çəkib qalın bir əsər yazmış, alimlər məclisinə təqdim etmişdir. Məclisin rəisi də müzakirədən əvvəl həmin əsər haqqında əsas rəy deməyi mənə həvalə etmişdi. Mən çox çətin bir vəzifə qarşısında idim.
 
 Çətinlik bir də ona görə idi ki, əsər gətirən adamı mən bir həvəskar alim kimi, bu məsələ ilə məşğul olan mütəxəssis kimi yaxşı tanımırdım. Bəlkə də çoxları tanımırdı.
 

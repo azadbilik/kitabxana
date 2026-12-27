@@ -313,7 +313,7 @@ Ana
 
 Dolama beşikdə Bələdiyim oğul,
 Ömrümü qurban dediyim oğul,
-Dustaq olsaydm, oğul,
+Dustaq olsaydın, oğul,
 Qurtarardım birtəhər.
 Oğul, yaman mənzilə
 At sürübsən bu səhər.

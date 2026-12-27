@@ -13,7 +13,7 @@ sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=9436&pno=99'
 status: DRAFT
 ---
 Pərişan ruzigarəm bir pərivəş yardan ayru,
-Günümm dün tək qaradur, bir məhi-rüxsardan ayru.
+Günümün dün tək qaradur, bir məhi-rüxsardan ayru.
 
 İrağ yüzündən, ey firdövs bağın tazə gülzari,
 Mənəm bir bülbüli-nalan düşüb gülzardan ayru.

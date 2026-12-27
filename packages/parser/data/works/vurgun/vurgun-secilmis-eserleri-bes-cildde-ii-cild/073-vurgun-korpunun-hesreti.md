@@ -24,7 +24,7 @@ Mənim Sara bacım indi hardadır?
 İyirmi ildir ki, uzaqlardadır".
 
 Araz dağlar yarıb, qayalar dəlir,
-Zamanm fikri tək axır sürətlə.
+Zamanın fikri tək axır sürətlə.
 Qayalı dağlar da salama gəlir,
 Elə bil baş əyir ona hörmətlə.
 

@@ -25,7 +25,7 @@ Kirpiklərin xədəngi qılsın məni nişanə.
 Sevdayi-zülfü qıldı sərkəştə ən dü aləm,
 Aldı tamam səbrim dəxl eylədi imanə.
 
-Yarəb, bir gün olaydı bir də görəm camalm,
+Yarəb, bir gün olaydı bir də görəm camalın,
 Şükranələr edəydim məbudi-laməkanə.
 
 Ayrılmışam həbibdən, çatmaz əlim, nə çarə?

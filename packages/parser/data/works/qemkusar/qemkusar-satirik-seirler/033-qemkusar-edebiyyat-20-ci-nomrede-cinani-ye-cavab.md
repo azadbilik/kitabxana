@@ -26,7 +26,7 @@ Bir eyib olar mühəqqəq dünyada hər gözəldə.
 
 Tunis, Səvadən, Cəzair əhlin birəlli tutma,
 Hər bir yetənə yetmə, yetməyənə daş atma,
-Xalqm yuma babalm, çox da sözü uzatma,
+Xalqın yuma babalm, çox da sözü uzatma,
 Kilki-qəza yazıbdır bu mətləbi əzəldə,
 Bir eyib olar müsəlləm dünyada hər gözəldə.
 

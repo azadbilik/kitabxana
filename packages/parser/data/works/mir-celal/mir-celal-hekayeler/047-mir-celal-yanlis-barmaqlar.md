@@ -72,7 +72,7 @@ Bu cavab müəllimə qəribə gəldi. Tələbənin üzünə də baxmadan ötdü.
 
 – Xəzər dənizi!
 
-– Xəzər dənizinin harası? - deyə, müəllim başqasmdan soruşdu:
+– Xəzər dənizinin harası? - deyə, müəllim başqasından soruşdu:
 
 – Xəzər dənizinin ortası!
 

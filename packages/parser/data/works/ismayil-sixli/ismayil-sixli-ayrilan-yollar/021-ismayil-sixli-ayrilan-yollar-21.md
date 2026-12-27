@@ -144,7 +144,7 @@ Muradovun zarafatı ilə ciddi sözünü seçmək çətin idi. Nəsib dayı papi
 
 – Axı niyə ey? - deyə Nəsib dayı gülə-gülə davam etdi: - Balaca ha deyü, ali təhsilli qızdır. Kənddə ona nə olacaq ki, siz qorxuya dü-şübsünüz? Keçən İl pismi dolanıb?
 
-– Orası elədir. Ancaq atayam da. Ürəyim yanmda qalır.
+– Orası elədir. Ancaq atayam da. Ürəyim yanında qalır.
 
 – Ə kişi, heç nə olmaz, nahaq narahat olursunuz.
 

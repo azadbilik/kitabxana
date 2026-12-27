@@ -334,7 +334,7 @@ Qadın tərpənmədi:
 
 – Mənə doğru bir addım da siz atın!
 
-Bu söz Vahidi yenə şübhəyə saldı, kömək istəyən adamın sözü deyil, bu, tələb edən, uman, həm də yaxın bir adamm sözüdür. Vahid dillənmək istəyirdi. Qadın əllərini açdı, əyilən kimi oldu:
+Bu söz Vahidi yenə şübhəyə saldı, kömək istəyən adamın sözü deyil, bu, tələb edən, uman, həm də yaxın bir adamın sözüdür. Vahid dillənmək istəyirdi. Qadın əllərini açdı, əyilən kimi oldu:
 
 – Rübabəyə kəniz gəlmişəm, götürün!
 

@@ -22,6 +22,6 @@ Götürüb əlinə bir çatma tayı,
 Gör necə durubdu şax, bu qız, bu qız.
 
 Məhəmmədəm, sizə eylərəm minnət,
-Qoymaym qanımı tökə bu cəlləd1,
+Qoymayın qanımı tökə bu cəlləd1,
 Çıxsanız aradan, versəniz möhlət,
 Məni doğrayacaq bax bu qız, bu qız.

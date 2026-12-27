@@ -61,7 +61,7 @@ Rəşid ha fikirləşdi ki, kontor haqqında haçan, kimin yanında söhbətlər
 
 – Nə Ağarzanı tanıyıram, nə də buradakı söhbəti dilimə gətirmişəm.
 
-Direktorun kabinetində olan söhbəti bir neçə gün sonra filarmoniyanın kassasmda danışırdılar. Rəşid Krasnodar teatrının tamaşalarına bilet almağa gələndə öz qulağı ilə eşitmişdi ki, texnikumun tələbələrinə həkim baxacaq, tələbələr döşəmə düzəldəcəklər, filan müəllim də Qubadlıdan bir qız gətirib...
+Direktorun kabinetində olan söhbəti bir neçə gün sonra filarmoniyanın kassasında danışırdılar. Rəşid Krasnodar teatrının tamaşalarına bilet almağa gələndə öz qulağı ilə eşitmişdi ki, texnikumun tələbələrinə həkim baxacaq, tələbələr döşəmə düzəldəcəklər, filan müəllim də Qubadlıdan bir qız gətirib...
 
 Rəşid aşkar görürdü ki, məktəbdə olanları, oturub-durduğunu ətrafda danışırlar. "Kimdir bu xəbərçi?" - deyə o düşünürdü.
 

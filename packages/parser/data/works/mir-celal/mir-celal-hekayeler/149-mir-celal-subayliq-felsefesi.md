@@ -171,7 +171,7 @@ Cavadın indi ən müntəzir günləri bayram günləridir. Onun huşu özündə
 
 Bəs indi?
 
-Maym birində Cavad nümayişə getmədi, çünki daha onda addımlamaq taqəti qalmayıb. Doğrudur, yaşı 60-a çatmayıb, amma görənlər ona 60-dan da çox yaş verər. Üzü qırışıb, gözləri kiçilib, başı ağarıb, bel əyilib, yerişi yavaşıyıb, özü də dinib-danışmaz olub. Ancaq, necə deyərlər, alovu sönməyib. Camaat kimi o da bayram eləmək, çox şeyləri unutmaq, bir çox şeyləri də yada salmaq istəyir.
+Mayın birində Cavad nümayişə getmədi, çünki daha onda addımlamaq taqəti qalmayıb. Doğrudur, yaşı 60-a çatmayıb, amma görənlər ona 60-dan da çox yaş verər. Üzü qırışıb, gözləri kiçilib, başı ağarıb, bel əyilib, yerişi yavaşıyıb, özü də dinib-danışmaz olub. Ancaq, necə deyərlər, alovu sönməyib. Camaat kimi o da bayram eləmək, çox şeyləri unutmaq, bir çox şeyləri də yada salmaq istəyir.
 
 Bəlkə bugünkü ümumi şənliyi, çalıb-çağıranları, əlvan geyinib küçələri, bağları dolduran camaatı gördüyü, özünün də bunlardan biri olduğunu, vaxtilə onların hamısından artıq gəzdiyini xatırladığı üçün ürəyi tərpənir, hərəkətə gəlir?..
 
@@ -179,7 +179,7 @@ Cavad geyinib küçəyə çıxanda dəstə-dəstə uşaqların şar oynatdığı
 
 Cavad bu fikirlər içində bir də gözünü açanda özünü sahil küçəsində gördü. Adamlar sağa-sola elə cəld və sürətlə gedirdilər ki, devərsən, bunların yağı daşır. Sanki Cavadın acığına hamının da yanında uşaq: ya balaca, ya böyük, ya oğlan, ya qız uşağı! Çoxdan tanıdığı və illərdən bəri üzünü döndərmədiyi bir qapı sanki onu çağırdı. Bu gilaslı həyət Ələsgərin həyəti idi. Onun atasının sağlığında Cavad bura çox gələrdi, çox da xoş günlər keçirərdilər. Hətta Ələsgərin atası ona da, oğluna da, dostlarına da sifarişli bir çəkmə tikmişdi. O çəkmənin yumşaq, möhkəm, gün kimi işıldayan gümüşü üzü, yeriyəndə cırıltısı indi də Cavadın yadındadır. Ancaq onu nə qədər geydi, hara atdı, o, yadında deyil. Ələsgər evlənəndən sonra əlaqələr kəsilmişdi.
 
-Cavad gilaslı həyətə yaxınlaşanda təzəcə çiçəklənmiş ağacların altında stul qoyulduğunu, məclis qurulduğunu gördü. Həyətdə qız uşağı, divarm yanında dayanmış bir maşın da görünürdü. Cavan bir oğlan dirəkdə işıq xəttini düzəldirdi. Bir məktəbli uşaq yoldaşlarının şəklini çəkirdi. Aparat qabağında duranların biri gülə-gülə qarmonu bükübaçır, bahar mahnısı çalırdı.
+Cavad gilaslı həyətə yaxınlaşanda təzəcə çiçəklənmiş ağacların altında stul qoyulduğunu, məclis qurulduğunu gördü. Həyətdə qız uşağı, divarın yanında dayanmış bir maşın da görünürdü. Cavan bir oğlan dirəkdə işıq xəttini düzəldirdi. Bir məktəbli uşaq yoldaşlarının şəklini çəkirdi. Aparat qabağında duranların biri gülə-gülə qarmonu bükübaçır, bahar mahnısı çalırdı.
 
 – Cəmil, elə olsun ki, oxumağım da şəklə düşsün ey! Konsertin şəkli!
 

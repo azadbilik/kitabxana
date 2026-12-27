@@ -225,7 +225,7 @@ Deyirlər: "Qadalı-qanlı Kür çayı",
 Keçidlər qarışır hər aprel ayı.
 Bir axşam günəşin batdığı zaman
 Sizin bildiyiniz o topal Gəray
-Qalın bir ormanm arasında tək,
+Qalın bir ormanın arasında tək,
 Ağacdan-ağaca göz gəzdirərək,
 Kürün sahilində gəlib dayandı,
 Gözləri hirsindən alışıb yandı.

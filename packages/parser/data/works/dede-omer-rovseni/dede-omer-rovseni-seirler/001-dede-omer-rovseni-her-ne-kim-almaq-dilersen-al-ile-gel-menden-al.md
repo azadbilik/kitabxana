@@ -22,4 +22,4 @@ Gər pərişan oldun isə verdiyin gəl yenə al.
 Bir gəz öpdüm mən səni, gəl sən məni yüz min gəz
 Tək vanb, bizdən şikayət edib, etmə qeylü qal
 Qeylü-qal əhli nə bilsin əhli-halın sözünü,
-Əhli- halm bilməyə sözün gərəkdir ehli-hal.
+Əhli- halın bilməyə sözün gərəkdir ehli-hal.

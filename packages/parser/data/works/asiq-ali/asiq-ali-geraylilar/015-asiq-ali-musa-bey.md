@@ -18,7 +18,7 @@ Salamat qal, Mustafa bəy.
 
 Xeyir gördüm əlinizdən,
 Qüvvət tapdım dilinizdən,
-Yola salm elinizdən,
+Yola salın elinizdən,
 Salamat qal, Mustafa bəy.
 
 Aşıq Alı gəldi getdi,

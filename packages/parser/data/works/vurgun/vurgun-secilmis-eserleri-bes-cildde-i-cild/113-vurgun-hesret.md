@@ -78,7 +78,7 @@ Nə söz yaranardı, nə də ki, sənət,
 Bu haqqı vermişdir sənə təbiət.
 Odur ki, dünyadan istədiyini al,
 Zəhmətin də halal, südün da halal.
-Səninlə fəxr edir şöhrətm, adım,
+Səninlə fəxr edir şöhrətin, adım,
 Admı ömründə heç unutmadım...
 Anama sadə bir sözüm var ancaq;
 Bir ağac altında bir parça torpaq

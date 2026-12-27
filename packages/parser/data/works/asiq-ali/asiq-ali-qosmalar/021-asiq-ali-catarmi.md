@@ -17,10 +17,10 @@ Sənin ona zor, qüvvətin çatarmı?
 Çəksə qılmcmı, girsə meydana,
 Vuruşmağa cəsarətin çatarmı?
 
-Xanlar bəy əyləşib Ağrı dağmda,
-Neçə pəhləvanlar solu sağmda,
-Bu coşqun sinəmin odlu çağmda,
-Allam canm, heç fürsətin çatarmı?
+Xanlar bəy əyləşib Ağrı dağında,
+Neçə pəhləvanlar solu sağında,
+Bu coşqun sinəmin odlu çağında,
+Allam canın, heç fürsətin çatarmı?
 
 Niyə boş-boş danışırsan əfsana,
 Özündən basırsan çox yekəxana,
@@ -28,7 +28,7 @@ Görərlər kim kimi boyalar qana,
 Qoçuluğa qabliyyətin çatarmı?
 
 Kürd Məlik tək nə giribsən meydana,
-Diqqət elə qarşmdakı oğlana,
+Diqqət elə qarşındakı oğlana,
 Gərək qiymət qoysun insan insana,
 İnsanlığa xasiyyətin çatarmı?
 

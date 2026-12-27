@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 Məcnunsuz çöllərin Leylisiyəm mən,
-İtkin yarm sorağına düşmüşəm.
+İtkin yarın sorağına düşmüşəm.
 Yaxşı Aşiqilə gəzir çəməndə,
 Həkərinin qırağma düşmüşəm.
 
@@ -23,6 +23,6 @@ Kirpik qatlamıram o gündən bəri,
 Yata bilməm, qəm dağma düşmüşəm.
 
 Əslini yandırıb, gözləyən fələk,
-Namərdlik məqamm gözləyən fələk.
+Namərdlik məqamın gözləyən fələk.
 Bəstini ölüncə izləyən fələk,
 Öldür qurtar, ayağma düşmüşəm.

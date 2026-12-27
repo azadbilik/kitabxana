@@ -12,9 +12,9 @@ order: 78
 sourceNote: 'https://az.wikisource.org/wiki/Rast%20g%C9%99ldim'
 status: DRAFT
 ---
-Pərinin bağmda seyran eylədim,
+Pərinin bağında seyran eylədim,
 Almalı, alçalı yaza rast gəldim.
-Almasm, heyvasın dərdim, düşürdüm,
+Almasın, heyvasın dərdim, düşürdüm,
 Könül istədiyi naza rast gəldim.
 
 Gözəllər gözəli, gözəllər xası,

@@ -46,7 +46,7 @@ Atası hirslənib telefonu əlinə almışdı:
 
 – Partkomdan danışırlar.
 
-– Bağışlaym, Rübabənin anası ağır xəstədir. Evdə də kömək yoxdur, heç yerə tərpəşə bilmir.
+– Bağışlayın, Rübabənin anası ağır xəstədir. Evdə də kömək yoxdur, heç yerə tərpəşə bilmir.
 
 Gəldiyev danışanın Səttarzadə olduğunu bilib sözünə daha rəsmi bir ifadə vermişdi:
 
@@ -288,7 +288,7 @@ Səttarzadə başını tovladı:
 
 Gəldiyev dəftərinə iki sətir yazdı:
 
-– Yoxlayaram, ancaq siz də qızlara o qədər arxayın olmaym. İndi ki, söz gətirdi deyim: Gəldiyevdən çox-çox qabaq onun şuşalı bir oğlan ilə yaxınlaşması haqqında institutda danışıq gedirdi. Hərçəndi elə bir şey yox idi, məsləhət görmədik ki, sizi narahat eləyək. Hər halda qab düşməsə, cingilti çıxmaz.
+– Yoxlayaram, ancaq siz də qızlara o qədər arxayın olmayın. İndi ki, söz gətirdi deyim: Gəldiyevdən çox-çox qabaq onun şuşalı bir oğlan ilə yaxınlaşması haqqında institutda danışıq gedirdi. Hərçəndi elə bir şey yox idi, məsləhət görmədik ki, sizi narahat eləyək. Hər halda qab düşməsə, cingilti çıxmaz.
 
 Gəldiyevin bu sözü tutdusa da Səttarzadə pozulmadı:
 

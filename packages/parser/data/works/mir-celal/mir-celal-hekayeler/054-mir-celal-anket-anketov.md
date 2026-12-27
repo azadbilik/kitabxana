@@ -64,7 +64,7 @@ Hadiyev bərkdən dedi:
 
 Katib şikayətçilərdən yaxa qurtarmaq üçün qaçıb öz otağına girdi. Şikayətçilər onu boşlamadılar. Axırda dedi:
 
-– Ərizə yazm!
+– Ərizə yazın!
 
 – Nə ərizə?
 

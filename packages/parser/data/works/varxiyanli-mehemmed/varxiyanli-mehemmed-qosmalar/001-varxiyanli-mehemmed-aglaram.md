@@ -14,15 +14,15 @@ status: DRAFT
 ---
 Bir bəri bax, ay qadasm aldığım,
 Xəbər gəlməz ellərindən, ağlaram.
-Dedim abad olsun, bülbül oynasm,
+Dedim abad olsun, bülbül oynasın,
 Xar qovulsun güllərindən, ağlaram.
 
 Hənalı barmağı, nazik əlləri,
 Görməz olduq dəxi kəsik telləri,
 Köçdü bizdən, iraq düşdü elləri,
-Göz kəsildi yollarmdan, ağlaram.
+Göz kəsildi yollarından, ağlaram.
 
-Xəstə olub yar yanmda qalmadım,
+Xəstə olub yar yanında qalmadım,
 Canan, sənə neçin qurban olmadım,
 Günahkaram, mən yolunda ölmədim,
 İntizaram yollarından, ağlaram.

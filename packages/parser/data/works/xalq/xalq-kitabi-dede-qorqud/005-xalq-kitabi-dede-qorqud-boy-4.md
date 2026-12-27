@@ -423,7 +423,7 @@ Anun ardınca, görəlim, kimlər yetdi.
 Parasarın Bayburd hasarından parlayıb uçan, at alaca
 gərdəginə qarşu gələn Qalın Oğuz imrəncəsi, Qazan bəgin yınağı Boz ayğırlu Beyrək çapar yetdi: “Çal qılıcın, xanım Qazan, yetdim!” -dedi.
 Anun ardınca, görəlim, kimlər yetdi. Çayın baqsa çalmalu, çal qara quş ərdəmlü, qur qurma quşaqlı, qulağı altun köpəli, Qalın Oğuz bəglərini bir-bir atdan yıqan Qazılıq qoca oğlı bəg Yegnək çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
-Anun ardınca, görəlim, kimlər yetdi. Yigirmi dört boym oxşayan Dəli Dondar yetdi. Anun ardınca bin qövm başları Dügər yetdi. Anun ardınca bin Bəgdiz başları Əmən yetdi. Anun ardınca doquz qoca başları Aruz yetdi. Saydığımca Oğuz bəgləri dükənsə olmaz.
+Anun ardınca, görəlim, kimlər yetdi. Yigirmi dört boyun oxşayan Dəli Dondar yetdi. Anun ardınca bin qövm başları Dügər yetdi. Anun ardınca bin Bəgdiz başları Əmən yetdi. Anun ardınca doquz qoca başları Aruz yetdi. Saydığımca Oğuz bəgləri dükənsə olmaz.
 Qazanın bəgləri həb yetdi, üzərinə yığnaq oldı. Arı sudan abdəst aldılar.
 İki rikət namaz qıldılar. Adı görklü Məhəmmədə salavat gətürdilər. Bitəkəllüf kafirə at saldılar, qılıc urdılar. Ol gün cigərində olan ər yigitlər bəlürdi. Ol gün namərdlər sapa yer gözətdi. Bir qiyamət savaş oldı, meydan dolu baş oldı. Qiyamətin bir güni oldı. Bəg nökərdən, nökər bəgdən ayrıldı.
 Daş Oğuz bəgləri ilə Dondar sağa dəpdi. Cılasun yigitləriylə Qarabudaq sola dəpdi. Qazan kəndü dopa dəpdi. Təkür ilə Şökli Məlikə həvala oldı. Bögürdübəni atdan yerə saldı. Alca qanın yer üzərinə dökdi.

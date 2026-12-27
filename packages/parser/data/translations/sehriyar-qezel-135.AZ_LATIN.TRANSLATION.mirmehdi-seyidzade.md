@@ -38,7 +38,7 @@ Bülbülün naləsi ilə duya bildim səhəri,
 Haləyəm ay kimi dövrəndə sənin, ay gözəlim!
 Görmürəm əmni-aman mən yenə dövri-qəməri.
 
-Əyilən təkcə mənəm sanma fərağmda sənin,
+Əyilən təkcə mənəm sanma fərağında sənin,
 Əyilir dağ belə hicrində, öpür sanki yeri.
 
 Xeyr ola yadi o tiflin ki, yeni dərsə gedir,

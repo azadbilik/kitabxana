@@ -75,7 +75,7 @@ Görünür, kişi bu sualı gözləmirmiş. Dik ayağa qalxdı, xurcununu qurdal
 
 Qoca xurcundan çıxardığı səbəti yerə qoydu:
 
-– Məktəb bağının meyvəsindən novbar gətirmişəm. Özünüz gəlmirsiniz, barı meyvədən dadm.
+– Məktəb bağının meyvəsindən novbar gətirmişəm. Özünüz gəlmirsiniz, barı meyvədən dadın.
 
 – Ağzın şirin olsun, nə zəhmət çəkmisən.
 

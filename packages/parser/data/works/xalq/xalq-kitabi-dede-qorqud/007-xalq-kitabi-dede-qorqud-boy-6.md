@@ -13,7 +13,7 @@ sourceNote: >-
 status: DRAFT
 ---
 QANLI QOCA OĞLI QANTURALI BOYINI BƏYAN EDƏR, XANIM, HEY-HEY!
-Oğuz zamanında Qanlı qoca, deyərlərdi, bir gürbüz ər vardı. Yetişmiş bir cılasun oğlı vardı. Adına Qanturalı derlərdi. Qanlı qoca aydır: “Yaranlar, atam öldi, mən qaldım. Yerin-yurdm tutdım. Yarınkı gün mən öləm, oğlum qala. Bundan yegrəgi yoxdur ki, gözüm görərkən, oğul, gəl səni evərəyim!” - dedi. Oğlan aydır: “Baba, çün məni evərəyim dersən, mana layiq qız necə olur?”
+Oğuz zamanında Qanlı qoca, deyərlərdi, bir gürbüz ər vardı. Yetişmiş bir cılasun oğlı vardı. Adına Qanturalı derlərdi. Qanlı qoca aydır: “Yaranlar, atam öldi, mən qaldım. Yerin-yurdun tutdım. Yarınkı gün mən öləm, oğlum qala. Bundan yegrəgi yoxdur ki, gözüm görərkən, oğul, gəl səni evərəyim!” - dedi. Oğlan aydır: “Baba, çün məni evərəyim dersən, mana layiq qız necə olur?”
 Qanturalı aydır: “Baba, mən yerimdən durmadın ol durmış ola! Mən qaraquc atıma binmədin ol binmiş ola! Mən qanlu kafir elinə varmadın ol varmış, mana baş gətürmiş ola!” - dedi.
 Qanlı qoca aydır: “Oğul, sən qız istəməzmişsən, bir cılasun-bahadır istərmişsən, anun arqasında yeyəsən-içəsən, xoş keçəsən!” Aydır: “Bəli, canım baba, eylə istərəm! Pəs varasın, bir cici-bici türkman qızını alasan, nagahandan tayınam, üzərinə düşəm, qamı yırtıla?” - dedi. Qanlı qoca aydır: “Oğul, qız görmək səndən, mal-rizq vermək bəndən!” - dedi.
 Böylə digəc ərənlər əvrəni Qanturalı yerindən durdı. Qırq yigidin yanma aldı. İç Oğuzı gördi, qız bulımadı, qayıtdı gerü döndi. Evlərinə gəldi. Babası aydır:
@@ -225,7 +225,7 @@ Bağrım yanar, -
 Ağız-dildən bir qaç kəlmə xəbər mana!
 Qara başım qurban olsun, gəlin, sana!
 Qız bildi kim, qayın anası, qayın atasıdır. Qamçıyla işarət qılub: “Odaya düşün. Nə yerdə enir-qarışur toz varsa və nə yerdə qarğa-quzğun oynarsa, anda istəyəlüm!” - dedi. Atma mahmuz urdı. Bir yüksək yerə çıqdı, gözlədi; gördi kim, bir dərənin içində toz gah dərilür, gah dağılur. Üzərinə gəldi, gördi kim, Qanturalmın atını oxlamışlar. Gözinin qapağın oxşamışlar, yüzini qan bürimiş. Durmaz qanın silər. Kafirlər üyişər, qılıcın yalın eylər, kafiri öninə qatub qovar.
-Selcan xatun bunı böylə gördi, içinə od düşdi. Bir bölük qaza şahin girmiş kibi kafirə at saldı. Bir ucmdan qırub ka-
+Selcan xatun bunı böylə gördi, içinə od düşdi. Bir bölük qaza şahin girmiş kibi kafirə at saldı. Bir ucundan qırub ka-
 -« s§iä ı igft»KsD
 
 firi, ol bir ucma çıqdı. Qanturalı baqdı gördi kim, bir kimsənə yağryr öninə qatmış, qovar. Selcan idügin bilmədi, qaqıdı. Bu arada soylamış, görəlim, xanım, nə soylamış, aydır:

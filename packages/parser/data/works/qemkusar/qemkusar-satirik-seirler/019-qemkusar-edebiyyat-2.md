@@ -19,7 +19,7 @@ Mən deyirdim bəs ki sən bir aqili-fərzanəsən,
 Bilməmişdim, əfv ele, divaneden divanesən.
 
 Hərzevü hədyan deyib gəl beynimi qazma dəxi,
-Türklərin hali-pərişanm bizə yazma dəxi,
+Türklərin hali-pərişanın bizə yazma dəxi,
 Sən nə millətsen onu qan, düz yolu azma dəxi,
 Şiəsən saxla Əli bayramım pozma dəxi,
 0 ne surətdir çekibsən başqa bir əfsanə sən,

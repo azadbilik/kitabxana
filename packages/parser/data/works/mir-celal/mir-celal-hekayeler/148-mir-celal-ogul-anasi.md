@@ -157,7 +157,7 @@ Heç yatmışın dalınca oyaq olmasın - deyiblər. Bəndalı taxt üstündə, 
 
 Elə vaxtlar da olurdu ki, Bəndalı, ya da Əntiqə analarının bütün gecəni narahat olduğunu, dəqiqəbaşı öskürüb ah çəkdiyini görüb soruşurdu:
 
-– Ana, yoxsa canm-başm ağrıyır?
+– Ana, yoxsa canın-başın ağrıyır?
 
 – Yox, bala, heç yerim ağrımır.
 
@@ -205,7 +205,7 @@ Kəblə İsrafil iki atlını evin dalında qoymuşdu ki, Bəndalı damı sökü
 
 Əvvəl özü təklif etdi ki:
 
-– Bəndalı, silahı at çölə, təslim ol, günahm yarısından qayıtmaq da bir mərdlikdir!
+– Bəndalı, silahı at çölə, təslim ol, günahın yarısından qayıtmaq da bir mərdlikdir!
 
 Onun dalınca yasovullar haray-qışqırıq salıb Bəndalmı qorxutmaq istədilər:
 

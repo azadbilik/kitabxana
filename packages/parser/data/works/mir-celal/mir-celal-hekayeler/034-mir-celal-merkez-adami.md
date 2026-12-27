@@ -286,7 +286,7 @@ Bu hazırlıqsız müsamirədən sonra Əntərzadə kəndlilərin gözündən da
 
 Təhsilinə, gecə məşqlərinə, vərdişlərinə baxmayaraq, Əntərzadənin deklamasiyaları heç kəsi cəlb etmirdi. O bu barədə İsmayıla şikayətlənəndə, o da deyirdi:
 
-– Doğru deyirlər! Çox süni başladm. Deklomasiyanın da təhəri var. Yerdən-göydən dəm vurmağın camaat üçün heç bir mənası yoxdur. Kəndli həyatpərəst adamdır. O, ürəyəyatan tamaşa istəyir.
+– Doğru deyirlər! Çox süni başladın. Deklomasiyanın da təhəri var. Yerdən-göydən dəm vurmağın camaat üçün heç bir mənası yoxdur. Kəndli həyatpərəst adamdır. O, ürəyəyatan tamaşa istəyir.
 
 Əntərzadə yanıldığını anladı. İnandı ki: "Kəndlərdə muğamat bilənlər, yaxşı səsi olanlar vardır. Mən nahaq burada sənət məsələsinə əl atıram. Yaxşısı budur ki, bunları şəhərdən gətirdiyim məlumatla maraqlandırım."
 

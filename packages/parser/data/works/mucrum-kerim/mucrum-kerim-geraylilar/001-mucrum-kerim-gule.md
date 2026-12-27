@@ -16,7 +16,7 @@ status: DRAFT
 Sevdim bir nazlı dilbəri,
 Üzü bənzər qızılgülə.
 Görcəyin valeh olmuşam,
-Ağzmdakı şirin dilə.
+Ağzındakı şirin dilə.
 
 İncidən aridi dişi,
 Yolunda qoymuşam başı,
@@ -28,7 +28,7 @@ Aşığı candan eyləyən,
 Məni canandan eyləyən,
 Sürüləsən eldən-elə.
 
-Yaşır, gül camalm yaşır,
+Yaşır, gül camalın yaşır,
 Rəqibin gözü qamaşır,
 Zəmişan şəddə yaraşır,
 Sənin təki incə belə.

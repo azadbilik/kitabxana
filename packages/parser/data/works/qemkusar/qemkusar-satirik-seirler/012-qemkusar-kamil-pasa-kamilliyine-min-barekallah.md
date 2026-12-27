@@ -15,10 +15,10 @@ status: DRAFT
 Kamil paşa, kamilliyinə min barəkallah,
 Etdin nə gözəl millətini xürrəmi xəndan.
 Tədbirlə, politkayla bütün, əşhədi billah,
-Dünyalan qıldm özünə valehü heyran.
+Dünyalan qıldın özünə valehü heyran.
 
 Sədr əzəm olub boylə böyük rütbəyə çatdın,
-Jon türkləri qovdun, aradan daşlann atdm,
+Jon türkləri qovdun, aradan daşlann atdın,
 Osmanlıların üzlərini bir sən ağartdm,
 Düşmənləri qoydun işinə matü hərasan.
 
@@ -48,7 +48,7 @@ Ta bəlkə desinlər adına sülhə tərəfdar,
 Beş parça yer üstündə sıxarmı ürək insan?
 
 İş döndü əgərçi, kabinə oldu mübəddəl,
-Sən axiri qatdm arada mat-məəttəl,
+Sən axiri qatdın arada mat-məəttəl,
 Bənd olma, yerində eləsə başqası əngəl,
 Beş gündü bu İşlər, yaşamaz boylə bu dövran.
 

@@ -13,11 +13,11 @@ sourceNote: 'https://az.wikisource.org/wiki/Getdi%20(A%C5%9F%C4%B1q%20B%C9%99sti
 status: DRAFT
 ---
 Kəpəzə, Qoşqara nəğmə qoşardı,
-Bizim bu dağlarm Qurbanı getdi.
+Bizim bu dağların Qurbanı getdi.
 Daha gəlməz səsi eldən, obadan,
 Getdi, aşıqların sultanı getdi.
 
-Aşıqlarm ürəyiydi, gözüydü,
+Aşıqların ürəyiydi, gözüydü,
 Məclislərin söhbətiydi, sözüydü.
 Elə bil ki, Ələsgərin özüydü,
 Axtarma gözlərim, cahanı getdi.

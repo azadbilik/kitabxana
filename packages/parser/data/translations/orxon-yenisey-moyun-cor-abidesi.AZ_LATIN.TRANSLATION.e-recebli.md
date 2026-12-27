@@ -48,13 +48,13 @@ status: DRAFT
 
 17. Tay müdrik tutuk alçaqlıq etdiyi üçün, bir-iki adlı (vəzirfəli) alçaqlıq etdiyi üçün qara camaatım, öldün, (sona) yetdin, yenə tabe ol, ölməməli, sona yetməməlisən, - dedim. Yenə işini, gücünü ver, - dedim. İki ay güddüm (gözlədim), gəlmədi. Səkkizinci ayın birində qoşun yürüdün, - dedim. Bayraq qaldırıb səfərə çıxan zaman
 
-18. süvari kəşfiyyat döyüşçüsü gəldi, yağı gəlir, - dedi. Yağmın başı (avanqardı) çapa-çapa gəldi. Səkkizinci ayın ikisində Açıq Altır gölü sahilində Kasuy ətrafında döyüşdüm. Orada qalib gəldim. Orada təqib edərək yürüdüm. Həmin ayın on beşində Keyrə başında Üç Birküdə tatarlarla möhkəm toqquşdum. Xalqm yarısı
+18. süvari kəşfiyyat döyüşçüsü gəldi, yağı gəlir, - dedi. Yağmın başı (avanqardı) çapa-çapa gəldi. Səkkizinci ayın ikisində Açıq Altır gölü sahilində Kasuy ətrafında döyüşdüm. Orada qalib gəldim. Orada təqib edərək yürüdüm. Həmin ayın on beşində Keyrə başında Üç Birküdə tatarlarla möhkəm toqquşdum. Xalqın yarısı
 
 19. tabe oldu, xalqın yarısı ................ (kıtayların tabeliyinə) girdi. Onda yenə düşərgə saldım. Yağıdan azadlaşıb azad oldum. İki oğluma yabğu, şad adı verdim. Tarduş və tölis xalqlarını (onlara) verdim. Bundan sonra bars ilində (750) çiklərə qarşı yürüdüm. İkinci ayın on dördündə Kemdə [Yenisey çayında]
 
 20. toqquşdum. Həmin il ...... (çiklər) tabe oldu ........ başı onda ağtəhər orda sarayını orada düzəltdirdim, hasarı orada toxutdurdum, yayı orada yayladım, ibadətimi orada elədim, işarəmi və yazımı orada yaratdırdım. Ondan sonra həmin ilin payızında şərqə yürüdüm, tatarları çağırdım. Dovşan ilinin (751)
 
-21. beşinci ayına tək ..................... Ötükən ormanı başı orada ............ iniz başı orada Müqəddəs başdan qərbdə Yabaş Tokuş civarmda orada yayladım, sarayı orada yaratdırdım, hasarı orada toxutdurdum, min illik, on min günlük yazımı, biliyimi orada yastı daşa
+21. beşinci ayına tək ..................... Ötükən ormanı başı orada ............ iniz başı orada Müqəddəs başdan qərbdə Yabaş Tokuş civarında orada yayladım, sarayı orada yaratdırdım, hasarı orada toxutdurdum, min illik, on min günlük yazımı, biliyimi orada yastı daşa
 
 22. yaratdırdım. Doqquz oğuz ........... bəyləri gəldi. Qəbilə yenə yaramadan yağı olmuş. Örün Bəydə, Qara bulukda onlar oturur (yaşayır). Qırğızlara tərəf adam göndərmiş. «Siz üsyan edin, çikləri üsyana qaldırın», - demiş. Mən üsyan edim, - demiş. Gör, boy (sərbəst) qal, meşədə
 

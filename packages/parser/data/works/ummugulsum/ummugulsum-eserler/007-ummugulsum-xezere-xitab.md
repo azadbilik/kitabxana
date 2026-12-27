@@ -27,7 +27,7 @@ Ana qəlbi olur balaya bağlı,
 Dinlərmisən məni, söylə ey dəniz.
 
 Bir gecə yansı əziz balamız,
-Alındı əlimizdən bir laçm kimi.
+Alındı əlimizdən bir laçın kimi.
 Söndü işığımız, uçdu yuvamız
 Həyat tarixində bunu gördünmü?
 
@@ -36,7 +36,7 @@ Dağıt sulannı bizdən əks edən,
 Nə gələr payımız gen təbiətdən,
 Ağla bir səmimi yoldaşımıztək.
 
-Darmadağm eylə dalğalannla
+Darmadağın eylə dalğalannla
 Bizi dar divara alan qalanı.
 Heçliklərə sovur nalələrinlə
 Çıxılmaz tilsimə salan qalanı.

@@ -15,7 +15,7 @@ Nəhayət, qurtardım Şirvan bəndindən.
 Səfərdə səhralar çıxdı önümə,
 Yorğun bədənimi sürüdüm yenə.
 
-Uzaşdım Şirvanm qəhətliyindən,
+Uzaşdım Şirvanın qəhətliyindən,
 Vəbal çayını keçib getdim mən.
 
 Şirvan məhbəsindən uzağa getdim,

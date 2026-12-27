@@ -135,7 +135,7 @@ Dəhlizdən bir səs eşidildi:
 
 Şübhəsizdir ki, dəhlizdən səslənən qadın nökərlərdən Qulamhüseynin qapını döyməsini zənn edirdi, buna görə də Kazımzadə cavab verdi:
 
-– Xanm, qapını döyən hökumətdir, qapını açın.
+– Xanın, qapını döyən hökumətdir, qapını açın.
 
 Qadın:
 

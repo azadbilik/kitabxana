@@ -34,7 +34,7 @@ Amma yox, anası hamıdan çox çağırır:
 
 Çox nəsihət deyilirdi, ancaq Dilan öz işindəydi. Yetənə, yetməyə-nə bir daş atardı. İndi daş tutar-tutmaz, fərqi yox idi.
 
-İş elə gətirdi ki, Dilan ilə mən bir bölükdə əsgər olduq. Şəhər kənarında böyük bir kazarmada bizə yer vermişdilər, təlim keçirirdik. Səhər açılmamış, bizi düzə tökürdülər. Axşamacan komanda eşidir, təpik döyürdük. Komanda dayanan kimi, Dilan yüyürürdü zabitin yanına, nədənsə şikayətlənirdi, hər işini mənə deyən adam, bu dəfə bilmirəm nə üçün şikayətini məndən gizlədirdi. Bir dəfə bərabər idik. Komandiri pilləkənin qabağmda tutdu. Rəsmi salam verəndən, izin alandan sonra başladı:
+İş elə gətirdi ki, Dilan ilə mən bir bölükdə əsgər olduq. Şəhər kənarında böyük bir kazarmada bizə yer vermişdilər, təlim keçirirdik. Səhər açılmamış, bizi düzə tökürdülər. Axşamacan komanda eşidir, təpik döyürdük. Komanda dayanan kimi, Dilan yüyürürdü zabitin yanına, nədənsə şikayətlənirdi, hər işini mənə deyən adam, bu dəfə bilmirəm nə üçün şikayətini məndən gizlədirdi. Bir dəfə bərabər idik. Komandiri pilləkənin qabağında tutdu. Rəsmi salam verəndən, izin alandan sonra başladı:
 
 – Yoldaş komandir, mənim böyrümdə yel var, çarpayım da taxtadır. Gecə yatanda qabırğalarım əzik-əzik olur. Xahiş edirəm, purjinli çarpayı barəsində əmr verəsiniz, yoxsa mən yata bilmirəm.
 

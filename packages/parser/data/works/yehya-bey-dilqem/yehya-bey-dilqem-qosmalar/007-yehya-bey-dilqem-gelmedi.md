@@ -13,14 +13,14 @@ sourceNote: >-
   https://az.wikisource.org/wiki/G%C9%99lm%C9%99di%20(Y%C9%99hya%20b%C9%99y%20Dilq%C9%99m)
 status: DRAFT
 ---
-Laçm bərəsində, Kür kənarında,
+Laçın bərəsində, Kür kənarında,
 Getdi telli sonam gölə, gəlmədi.
 İstədim ki, onun tərifin yazam,
 Sığışıb qələmə, dilə gəlmədi.
 
-Can verdim cananm yolunda durdum,
+Can verdim cananın yolunda durdum,
 O dağı, düyünü sinəmə vurdum.
-Bir tərlanm bərəsində tor qurdum,
+Bir tərlanın bərəsində tor qurdum,
 Dedim bəlkə tora gələ, gəlmədi.
 
 Belə gözəl olmaz xüldi-bərində,

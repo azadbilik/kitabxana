@@ -16,7 +16,7 @@ status: DRAFT
 Ey könül, fikrin nədi, çün gəldi hicran, əlvida!
 Ölməyim xoşdur, gərəkməz cismi-bican, əlvida!
 
-Neylərəm gülşən tamaşasmda nərgis söhbətin,
+Neylərəm gülşən tamaşasında nərgis söhbətin,
 Çün gedər hər söhbətimdən çeşmi-məstan, əlvida!
 
 Bülbülə gül arzusu, aşiqlərə didari-dust,
@@ -29,7 +29,7 @@ Sinəçak oldu qəmindən qönçələr fəsli-bahar,
 Qıldı rüxsarın xəyalı bağrmı qan, əlvida!
 
 Şövq rüxsarın xəyalı gör nə qıldı bülbülə,
-Qəm budağmda oxur zarilə hər an, əlvida!
+Qəm budağında oxur zarilə hər an, əlvida!
 
 Ayrılıqdandır bənövşə səmigun olmuş müdam,
 Ey Kərim, qıldı anı xak ilə yeksan, əlvida!

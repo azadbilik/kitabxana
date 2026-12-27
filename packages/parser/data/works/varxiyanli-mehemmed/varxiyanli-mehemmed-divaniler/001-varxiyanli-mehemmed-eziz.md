@@ -17,7 +17,7 @@ Zülfündən xəcalət çəkər sünbülü-reyhan, əziz.
 Biz ki, eşqə mübtəlayıq, bir-birindən nigaran,
 Ta ölüncə olsun bizim sirrimiz pünhan, əziz.
 
-Səni sevən qan ağlasm, gözlərini yaş əysin.
+Səni sevən qan ağlasın, gözlərini yaş əysin.
 Şad könlümün şüşəsini sındırıban daş əysin.
 Camalına ikram edib, qaşlarına baş əysin.
 Daim dursun xidmətində, əmrinə fərman, əziz.

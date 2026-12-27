@@ -24,7 +24,7 @@ Kənarə qılmadı düşdü miyani-eşqə könül.
 Çü kafü nun ilə kəşf oldu aləmi-ərvah,
 Mühitə düşdü be icz künfəkan eşqə könül.
 
-Götürdü pərdə rüxündən zəmanə ol yarm,
+Götürdü pərdə rüxündən zəmanə ol yarın,
 Qul oldu ta beəbəd bu zəmani-eşqə könül.
 
 Həyati-ləmyəzəli buldu can vüsalında,

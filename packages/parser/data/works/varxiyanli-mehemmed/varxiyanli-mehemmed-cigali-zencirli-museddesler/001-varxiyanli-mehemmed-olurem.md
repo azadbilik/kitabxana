@@ -52,9 +52,9 @@ Ha bu eşqin əsəri,
 Bəs məndən bir yan olumu?
 Göz görüb, qəlb sevməsə,
 Heç aşıq heyran olumu?
-İki dost arasmda,
+İki dost arasında,
 Afəti-dövran olumu?
-Məni saldm atəşinə,
+Məni saldın atəşinə,
 Bir belə niran olumu?
 Heyran oldum özünə,
 Sallananda nazma,

@@ -22,7 +22,7 @@ min həsrət ilə iiz qoyur vətenino vs gedib üzüqoyulu düşür böyriiiist�
 yat ki yatasan.
 
       -
-Bu müsəlman qardaşlann Tifliso səfərləri və bunlarm bu şəhəro
+Bu müsəlman qardaşlann Tifliso səfərləri və bunların bu şəhəro
 şad gəlib qəmgin getmoləri neçə şoqqidən xaii olmur, ncçə səbəblər
 olur ki, bunları biixtiyar bu şəhərin səfərinə vadar vo məcbur cdir.
 Əgər bir parası şəfqət bacılanmn ziyarətlno gəlirlərso və bəzisi İraq
@@ -43,21 +43,21 @@ və atasız adlandınb ona metrik vermək şiddətli surətdo qadağandır.
 
       -
 Mən çox-çox adamlar ilə görüşürəm və soruşuram ki, filan kəs'
-Nə əcəb, alverinizin şirin vaxtmda və başmızm qarışıq vədəsində
+Nə əcəb, alverinizin şirin vaxtında və başmızm qarışıq vədəsində
 Tiflisə qədəmi-rənce buyurubsunuz. Cavab verirlər ki, idareyiruhaniyyədə
 İşimiz var, gəlmişik metrik çıxardaq. Və çox vaxt rastıma
 çıxan bir qərib şəxs görürsən utana-utana məni dayandınb soruşur
 ki: “Qardaş! Sən Həzrət Abbas, sən Qərib İmam Riza, şeyxuüslam
 idarəsi haradadır, onu mənə bir nişan ver” , Və çoxları dəxi giiayə
 edirlər ki, keçən il ərizə verib idareyi-ruhaniyyədən metrik istədim,
-vaxtmda gəlıb çıxmadı, uşağım dərsdən qaldı. İndi labüd laəlac
+vaxtında gəlıb çıxmadı, uşağım dərsdən qaldı. İndi labüd laəlac
 qalıb işlərimi üst-üstə toküb gslmişem ki, bəlkə başıma burada bir
 əlac eyləyim.
 
       -
 Mən əw ə l elə miilahizə edirdim ki, Allah eləməmiş, idareyiruhaniyyədə
 müsəlman uşaqlarmm oxumalarına o qədər əhəmiyyət verən olmur və bəlkə məbz bunu düşünüriər ki, ehyanə bəlkə, oğlanlar oxuyub əqidələri süst oldu və qızlar dəxi üzüaçıq gəzdi naməhrəmçilik
-oldu və ya xudanəkərdə idarə üzvlərinin arasmda ədavət
+oldu və ya xudanəkərdə idarə üzvlərinin arasında ədavət
 və nıfaq olub sözləri bir-birilərilə tutmur və ona görə bir-birinə
 zıdd gedib xalqın rücuatmı təxirə salıriar və metriklər bir bu qədər
 yubadirlar və yainki metrik barəsində idarəyə gələn ərizələr markaları
@@ -74,7 +74,7 @@ Ve bir də böylə də ola bilər ki, necə ki Təbrizdə məşrutə
 zamanı İdareyi-bələdiyyə istəyirdi tedadi-rmfus dəftori düzəltsin.
 Yəni hər evin külfətıni adbaad yazıb kötüyə salsın. Camaat oğlanlannın
 adını gizlədirdiler ki, naməhrəmçilikdir. Niyə yad kişi mənim
-əyalımm, qızımm adını bilsin. Şayəd Qafqazda da belə işlər olub,
+əyalımm, qızımın adını bilsin. Şayəd Qafqazda da belə işlər olub,
 indi idareyi-ruhaniyyəni əşkalata salıblar. Yoxsa heç inanmah deyil
 ki, o cür müqəddəs pak biriya idarədə mctriklər səbobsiz yubanıb
 camaat avara qalsın.

@@ -13,7 +13,7 @@ sourceNote: >-
   https://omarfaig.info/hesen-eminin-sikayeti/
 status: DRAFT
 ---
-Bu il mart ayınm ilk günləri idi. Həsən əminin oğlu Azad öküz arabası ilə Xaldandan Yevlaxa kirə gətirmişdi…
+Bu il mart ayının ilk günləri idi. Həsən əminin oğlu Azad öküz arabası ilə Xaldandan Yevlaxa kirə gətirmişdi…
 
 Azad o gecə Yevlaxda qalsa pristav kazaklarından, yola çıxsa qaçaqlardan qorxurdu. Bu qorxu ilə Azad bir az vaxt fikrə getdi. Axırda yoldaş taparam ümidilə yola çıxdı, üç-dörd saata qədər getdi. Axşamleyin tələsik gəlib ötən bir-iki faytondan özgə bir zada rast gəlmədi.
 

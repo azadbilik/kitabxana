@@ -22,7 +22,7 @@ Bahar, yaz fəsli gəlib, açılıbdı çiçəklər,
 Tökülübdü üzlərinə top qara birçəklər,
 Sözümdə yoxdu yalan, tamam əlvan içində,
 
-Adamm canm alır şivə ilən nazları,
+Adamın canın alır şivə ilən nazları,
 Tamamı mədhə layiq gəlinləri, qızları,
 Alışıban gün kimi şəfəq saçır gözləri,
 Əylənib aşıq, xanəndə söhbəti san içində.
@@ -30,7 +30,7 @@ Alışıban gün kimi şəfəq saçır gözləri,
 Kimisi söz söyləyir, sinəsinin halı var,
 Kimisinin üzündə hindi qara xalı var,
 Kimisi mələkzadə, ləblərinin balı var,
-Amanm əldən alıb qalmaz iman içində.
+Amanın əldən alıb qalmaz iman içində.
 
 Fatma xanım şeydadı, Nabat bir can alandı,
 Gövhər ilə Cəvahir, Bayaz təzə cavandı,

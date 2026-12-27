@@ -37,7 +37,7 @@ Qara yağış - Ağ yağışa,
 Yağa-yağa urcah olur.
 Quşlar damı hasarından
 Yuvasını sökür daha.
-Ağaclarm kəlləsində
+Ağacların kəlləsində
 Yeni yuva tikir daha.
 Qonur köhnə ovlağına,
 Sanki çıxır yaylağına.

@@ -49,7 +49,7 @@ nə.
 
 Gündüz saat birdə verilən icazəyə əsasən Şəmsülimarənin qapısındaydıq. Siyahı üzrə bizi içəri buraxdılar. Abbas Mirzə dövründən qalan müşavirə salonuna daxil olduq.
 
-Mən bu salonla çox maraqlanırdım. Buranı 9-cu ilin axırlarmda görmüşdüm. O zaman bu salon öz əzəmətini itirməmişdi. Qacar şahzadələri XIX əsrin ortalarında tikilən bu binanın sənət və memariyyə nöqteyi-nəzərindən olan incəliyini saxlamışdı, lakin son zamanlar tanınmaz bir xarabaya çevrilmişdi.
+Mən bu salonla çox maraqlanırdım. Buranı 9-cu ilin axırlarında görmüşdüm. O zaman bu salon öz əzəmətini itirməmişdi. Qacar şahzadələri XIX əsrin ortalarında tikilən bu binanın sənət və memariyyə nöqteyi-nəzərindən olan incəliyini saxlamışdı, lakin son zamanlar tanınmaz bir xarabaya çevrilmişdi.
 
 Şəmsülimarəni vəliəhdin Təbrizə gəlməsi münasibətilə təmir etmişdilər, lakin nə təmir üçün keçmişdəki ustaları, nə də rəngləri və qiymətli mozaikalara məxsus ləvazimatı tapa bilməmişdilər.
 

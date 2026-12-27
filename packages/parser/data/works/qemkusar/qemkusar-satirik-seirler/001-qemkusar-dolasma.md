@@ -28,7 +28,7 @@ Sən də əlsan bəy, yeyəsən müft-müsəlləm,
 Rəhm eyləməzsən rəncbərə, dehqanə, dolaşma.
 Xanlar kımi hərgah olasan sahibi-dövlət,
 Məğrun olusan, sərvəti-səmanə, dolaşma.
-Millət özü halvasını çaldı ağalarm,
+Millət özü halvasını çaldı ağaların,
 Sən ban çək əl, şah ilə sultane dolaşma.
 Millət özünün, qanmasa, teklifıni verso
 Makulu Qarov xanə, Nəmov xanə, doiaşma.

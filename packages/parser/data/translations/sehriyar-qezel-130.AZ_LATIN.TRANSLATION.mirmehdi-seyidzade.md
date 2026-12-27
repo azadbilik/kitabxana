@@ -30,7 +30,7 @@ Mənə munis baxışlarla baxıb bir başqa tədbir tök,
 Mənim bünyadımı baxmaqla son zirü zəbər etdin.
 
 Gözün yadilə vəhşi laləyə mən munis olmuşdum,
-Qəzalım dağlara saldm, işimi qəm-kədər etdin.
+Qəzalım dağlara saldın, işimi qəm-kədər etdin.
 
 Səmavi gözlərinlə ilk görüşdə bir dəfə baxdın,
 Mənə eşqin cahanında nə vardırsa xəbər etdin.

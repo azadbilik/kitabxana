@@ -56,7 +56,7 @@ Birdən pambıq qurudulan məntəqə tərəfdən alov qalxdı. Göyün üzü iş
 
 – Tez ol, qızım, rayona zəng elə. Məntəqə yanır, pambıq od tutub...
 
-Ay camaat, kömək eləyin! Ay haray, qoymaym!..
+Ay camaat, kömək eləyin! Ay haray, qoymayın!..
 
 Kərim kişinin səsini eşidənlər idarədən çıxıb məntəqəyə sarı qaçdılar. Kəndi səs-küy bürüdü. Kim isə yüyürüb zəngi çaldı. Kolxoz yanğın dəstəsinin üzvləri, kolxozçular özlərini yetirdilər.
 

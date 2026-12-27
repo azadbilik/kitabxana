@@ -16,12 +16,12 @@ Eşqin şərabından bir qətrə içən,
 Gizlin sirri hər cahidə car açan,
 Düşər etibardan kənar, ariflər!
 
-Əvvəl ustadmdan dərsini alan,
-Dünyanm varmı, yoxunu bilən,
+Əvvəl ustadından dərsini alan,
+Dünyanın varmı, yoxunu bilən,
 Sərində bir zərrə kamalı olan,
 Dediyindən necə dönər, ariflər?!
 
 Məhəmməd də bilməz ömür yaşını,
 Canıma salmısan eşq ataşmı,
-Heç kəs qanmaz bu dünyanm işini,
+Heç kəs qanmaz bu dünyanın işini,
 Biri köçər, biri qonar, ariflər!

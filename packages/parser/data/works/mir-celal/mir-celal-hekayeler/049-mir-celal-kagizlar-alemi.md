@@ -16,7 +16,7 @@ Bu idarə şəhərin kənar bir yerində, görkəmsiz bir binada idi. Pəncərə
 
 Saat doqquza qədər idarə suyu sovulmuş dəyirman kimi səssiz, hərəkətsiz olurdu. Stullar yorğun öküz kimi durardı. Mürəkkəb qabları uyuyar, qələmlər dincələrdi. Paltar asqısı üşüyər, qalın və xəzli paltoların intizarını çəkərdi.
 
-Saatın böyük əqrəbi kiçik qardaşından ayrılıb on beş dəqiqə yoxuşa dırmanar, sonra ağzı aşağı yüyürməyə başlardı. Həmin bu vaxt pilləkənlər dillənərdi. Dönə-dönə rənglənməsinə baxmayaraq, qocalar kimi bəzək tutmayan, bozaran və laxlayan qapınm tayı zırıldamağa başlardı.
+Saatın böyük əqrəbi kiçik qardaşından ayrılıb on beş dəqiqə yoxuşa dırmanar, sonra ağzı aşağı yüyürməyə başlardı. Həmin bu vaxt pilləkənlər dillənərdi. Dönə-dönə rənglənməsinə baxmayaraq, qocalar kimi bəzək tutmayan, bozaran və laxlayan qapının tayı zırıldamağa başlardı.
 
 Adamlar içəri girən kimi, düymələrini açar, paltarlarını çıxarar, otaqlara soxulardı. Çox çəkməzdi, hər stula bir qarğa qonar, kağızları dimdiklərdi. İdarənin çiçəyi sayılan qadınlar gələndə hava ətirlənər, otaqlar qızar, gözlər parlardı. Qadınların təbəssümü cib güzgüsü kimi qarğaların üzünə işıq salardı. Onlar qımıldaşar, qarıldaşardı. İdarədə, ən uzun olmağına baxmayaraq, ən məşhur əzbər ad bu xanımlarınkı idi. Dördgözlü kişilər stol dalından qalxar, xanımların qabağında əyilib deyərdi:
 
@@ -158,7 +158,7 @@ Beləliklə, müdir müştərisini yumşaldar, yola salardı. Adam qapıdan bay�
 
 Bir də görərdin, müdir, əliportfelli, gödəkcə geyinmiş bir oğlanla içəri girdi. Müdir qarnını qucaqlayıb öskürdü. Bu öskürəyin mənasını müfəttişdən başqa hamı anlardı. O saat bilinərdi ki, "gələn var". Müfəttişi görən hamı qarnı üstə stola yıxılar, yazar, qabağındakı kağızları tikiş maşını kimi şırtaşırt qaralayıb, qurtarmağa çalışardı. Müdir öz çinovniklərini müfəttiş cənablarına təqdim edərdi:
 
-– Bu bizim əmlak sektorudur. Mehralı bəy bu sektoru idarə edir. Bu da surət sektorudur. Bilavasitə özümün rəhbərliyim altmda çalışan Fikri Nəcat olduqca bacarıqlı bir piserdir. Bu küncdəki əmlak - qeyri-mənkulə sektoru, katib, kargüzar... -Bundan sonra müdir, kəndir ilə tikilmiş, iki put ağırlığında bir iş papkasına gücənərək stolun üstə qoyardı:
+– Bu bizim əmlak sektorudur. Mehralı bəy bu sektoru idarə edir. Bu da surət sektorudur. Bilavasitə özümün rəhbərliyim altında çalışan Fikri Nəcat olduqca bacarıqlı bir piserdir. Bu küncdəki əmlak - qeyri-mənkulə sektoru, katib, kargüzar... -Bundan sonra müdir, kəndir ilə tikilmiş, iki put ağırlığında bir iş papkasına gücənərək stolun üstə qoyardı:
 
 – Bu cari ildə biz bu işləri tapıb üzə çıxarmışıq. Qəbalələrdir. Buyurub baxa bilərsiniz.
 
@@ -176,7 +176,7 @@ Haman gecə müdir və Bədiülcamal xanım tələbnamələrlə birlikdə müfə
 
 Qış belə keçdi.
 
-Yaz, illər yaraşığı, şənliklər aşığı yaz gəldi, bəzəkli qələmi ilə yerlərə sevinclər yazdı, isti küləyi ilə göyləri somurub, tərtəmiz elədi. Göyə mavi ekran çəkildi. Ekrandan sallanan altun fanar dağları, dərələri, şəhər və kəndləri parlatdı, isitdi. Mahir bir rəssam Yer kürəsinin boz və qara torpağmda həyat tablosu çəkdi. Quşlar şeir oxudu. Lal təbiətin kamançası kökləndi, hər simində həyat nəğməsi çalındı. Yarpaqlar oynadı, sular çoxaldı, ağaclar güldü. Çöllər əkinçilərin əmək səsi ilə doldu. Bitkilər torpaqlar altından baş qaldırıb, günəşi salamladı. Lalələr qızardı. İlıq bahar küləyi üzləri yelpiklədi...
+Yaz, illər yaraşığı, şənliklər aşığı yaz gəldi, bəzəkli qələmi ilə yerlərə sevinclər yazdı, isti küləyi ilə göyləri somurub, tərtəmiz elədi. Göyə mavi ekran çəkildi. Ekrandan sallanan altun fanar dağları, dərələri, şəhər və kəndləri parlatdı, isitdi. Mahir bir rəssam Yer kürəsinin boz və qara torpağında həyat tablosu çəkdi. Quşlar şeir oxudu. Lal təbiətin kamançası kökləndi, hər simində həyat nəğməsi çalındı. Yarpaqlar oynadı, sular çoxaldı, ağaclar güldü. Çöllər əkinçilərin əmək səsi ilə doldu. Bitkilər torpaqlar altından baş qaldırıb, günəşi salamladı. Lalələr qızardı. İlıq bahar küləyi üzləri yelpiklədi...
 
 Belə vaxtlarda idarənin pəncərələri açılır, kifsimiş kağız qoxusu küçəyə yayılırdı. Qarğalar stol dalından qalxıb, pəncərələrə qonur, qarıldaşırdılar.
 

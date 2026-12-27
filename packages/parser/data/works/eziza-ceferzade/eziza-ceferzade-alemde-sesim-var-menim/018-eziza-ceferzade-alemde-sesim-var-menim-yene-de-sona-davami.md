@@ -43,7 +43,7 @@ Yalnız bundan sonra Bəybala bəy, göz açıb ətrafına nəzər salmağa baş
 
 – Nəyinə baxım?
 
-– Yox ey, sən bir Allahm işinə bax! Dıtdağ, dırnaq boyda uşaqda telə bax, saç- birçəyə bax...
+– Yox ey, sən bir Allahın işinə bax! Dıtdağ, dırnaq boyda uşaqda telə bax, saç- birçəyə bax...
 
 Heyrət və bu qəribəlikdən doğan bir fərəhlə arvadın üzü elə gülürdü ki... Əlyar bəy özünü saxlaya bilməyib baxmışdı:
 

@@ -70,7 +70,7 @@ Proletar gəncliyinin qarşısında parlayan yeni, sosializm həyatı, azadlıq 
 
 Bir gün evə qayıdıram. Görürəm ki, Marksın şəklinin kənarlarına qırmızı lenta çəkilmişdir. Anam proletariatın böyük dahisinə layiqli kimi baxmağa çalışanlar sırasına gedir. Lakin din bağları anamın görüşlərindən hələ də üzülməmişdi. O həyatının çox hissəsini yaşayış qaydı-qayğısı ilə keçirərkən əli ilə çalışmış, qəlbilə göylərə, gözəgörünməz allahların ümidinə bağlanmışdır. O, ehtimal ki, əməkhaqqının bir hissəsini də göylərin yer nümayəndələrinə, falçılara, din xadimlərinə vermiş, dildə də olsa "səadətli" sözlər eşitmişdir. O, göylər, mələklər, axirət, cənnət haqqında müftəxor ağızlardan aldığı dumanlı və qarışıq təsəvvürlərə bir müəyyən şəkil verə bilmir. Bəzən onun beynində yanan yeni həyat alovları öz işıqlı saçaqlarilə qaranlıq təsəvvürləri örtür, yox edəcək hala gətirir.
 
-– Din haqqmda bu kişi nə deyir bəs?
+– Din haqqında bu kişi nə deyir bəs?
 
 Mən bu suala birdən cavab vermirəm. Anamı bu barədəki qəti cavabı mənimsəmək üçün hazırlayır, tumarlayıram.
 

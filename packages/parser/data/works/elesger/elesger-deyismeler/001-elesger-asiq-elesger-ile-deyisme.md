@@ -21,7 +21,7 @@ Pərvanə tək yana-yana düşmüşəm.
 -Aşıq Hüseyn*
 Qırxlar piri özü verib dərsimi,
 Şair cərgəsində sana düşmüşəm.
-Arif məclisində, alim yanmda,
+Arif məclisində, alim yanında,
 Neçə dəfə imtahana düşmüşəm.
 
 -Aşıq Ələsgər*

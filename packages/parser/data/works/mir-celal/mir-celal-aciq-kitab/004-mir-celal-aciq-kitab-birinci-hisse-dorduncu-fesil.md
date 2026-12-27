@@ -510,7 +510,7 @@ Kənardan baxan, hər dəstəyə diqqət yetirdiyini görən olsaydı, onun kimi
 
 O, səkkiz yaşından indiyə qədər hər bayramda və mərasimdə qoşalaşıb, əl-ələ verib gəzdiyi, deyə-gülə oynayıb sezdiyi pioner, şagird yoldaşlarını axtarırdı. Məktəb həyatından tutmuş instituta qədər kənddən şəhərə, pionerlərdən komsomola, tələbədən müəllimə və qulluqçuya qədər hər yerdə onun yoldaşları vardı. Onlar hanı? Onların hamısı bu gün nümayişdə, bayram keçirən dəstələrdədir. Onlar etibarlı yoldaşlar bu saat yanlarına baxırlar, "Vahid hanı?" - deyə bir-birindən soruşmurdumu?
 
-Yox, soruşmurdular. Xəyallarına da gəlməzdi ki, Vahid cərgədən çıxmış ola. Onlar inanırdılar ki, Vahid bu gün harada isə ləpələnən bayraqların altmda, dəstələrdə öz yerindədir. Ümumi ahəng ilə atılan addım səsləri içərisində Vahidin hənirtisini də hiss edirlər. Onun, yəqin ki, arxada və ya qabaqda, kənddə və ya şəhərdə, Moskvada, Bakıda və ya Daşaltı kəndində dəstələrin birində olduğunu bilirdilər. Eşitsələr ki, Vahid kənarda qalmışdır, eşitsələr ki, Vahid bu günlərin sevincindən məhrum edilmişdir, addımlarını dayandırar, komandanı çağırar, tələb edərdilər: "Vahid gəlsin!"
+Yox, soruşmurdular. Xəyallarına da gəlməzdi ki, Vahid cərgədən çıxmış ola. Onlar inanırdılar ki, Vahid bu gün harada isə ləpələnən bayraqların altında, dəstələrdə öz yerindədir. Ümumi ahəng ilə atılan addım səsləri içərisində Vahidin hənirtisini də hiss edirlər. Onun, yəqin ki, arxada və ya qabaqda, kənddə və ya şəhərdə, Moskvada, Bakıda və ya Daşaltı kəndində dəstələrin birində olduğunu bilirdilər. Eşitsələr ki, Vahid kənarda qalmışdır, eşitsələr ki, Vahid bu günlərin sevincindən məhrum edilmişdir, addımlarını dayandırar, komandanı çağırar, tələb edərdilər: "Vahid gəlsin!"
 
 Komandan dərhal Vahidi yoldaşlarına çatdırar.
 

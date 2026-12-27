@@ -19,7 +19,7 @@ Səhər-səhər qönçəsindən ayrılan,
 
 Yanında dayanan yoldaşların var,
 Sirrini saxlayan sirdaşların var,
-Sənin elin, günün, qardaşlarm var,
+Sənin elin, günün, qardaşların var,
 Mənim kimsəm yoxdu, yar, səndən ayrı.
 
 Dedim, pəri, nə elərsən mehpara,

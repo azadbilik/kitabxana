@@ -144,7 +144,7 @@ Alca qanrn yer yüzinə dökəydim, - dedi.
 Anasr ağladr, aydrr: “Oğul, baban sağdrr, amma söyləməyə qorxudum, kafirə varasan, kəndözüni urasan həlak olasan. Anunçun sana diməzdim, canrm, oğul, -dedi, - amma əmminə adam sal, gəlsün; görəlim, nə der”, - dedi.
 Adam saldı, əmmisini oxudı. Gəldi. Uruz aydır: “Mən babam tutsaq olduğı qalaya gedirəm”. İttifaqla danışıq qıldılar. Cəmi bəglərə xəbər oldı: “Uruz babasına gedər, yarağla gəlün!” - dedilər.
 Ləşkər dərildi, gəldi. Alp Uruz çadırların açdırdı, cəbbəxanasın yüklətdi. Qaragünə çəribaşı oldı. Borı ağardıb köçdilər. Yola girdilər.
-Yol üzərində kafirin Ayasofyası vardı. Keşişlər bəklərdi. Gayət sarb kəlisaydı. Atdan enüb, tacir donm geydilər. Bazirgan surətində qatır-dəvə çəkdilər, gəldilər.
+Yol üzərində kafirin Ayasofyası vardı. Keşişlər bəklərdi. Gayət sarb kəlisaydı. Atdan enüb, tacir donun geydilər. Bazirgan surətində qatır-dəvə çəkdilər, gəldilər.
 Kafirlər gördilər, gələnlər tacirə bənzəməz; qaçdılar, qalaya girdilər, qapuların yapdılar. Bürcə çıqub “Kimlərsiz?” dedilər. Bunlar ayıtdı: “Bazirganlarız”, - dedilər.
 Kafirlər “yalan söylərsiz” deyü daşa tutdılar. Uruz atdan endi, aydır: “Hay, atamın altun qədəhindən şərab içən, məni sevən atdan ensün! Bunun qapusma birər gürz uralım!” - dedi. On altı yigit sıçrayub atdan endilər. Qalqan yapındılar. Gürzlərinumuzlarına urdılar, qapuya gəldilər; birər gürz urub qapuyı ovatdılar, içərü girdilər. Bulduqları kafiri qırdılar. Dil çıqartmadılar. Malını yağmaladılar. Çəri üzərinə gəldilər, qondılar.
 Məgər bir sığırtmacları vardı. Gördi kim, qalayı aldılar.
@@ -172,7 +172,7 @@ Ağ-boz ata binən ol yigit nə yigitdir,
 kimün nəsidir?
 Yigit, başınçun, degil mana!
 Beyrək aydır: “Mərə kafir, kimün nəsi olsa gərək! Bəgümiz Qazanın oğlıdır”, - dedi. Qazan könlündən aydır: “Əlhəmdülillah, mənim oğlancığım böyük ər olmış”, - dedi.
-Beyrək: “Mərə kafir, necə bir onı-bunı sorarsan mana?” - dedi, Qazanın üzərinə at saldı. Pərlü gürzini əlinə alub Qazanı çaldı. Qazan kəndüyi bildirmədi, qarvadı Beyrəgi biləgindən tutdı-dartdı, çomağını əlindən aldı. Beyrəgin ənsəsinə bir çomağ urdı. Beyrək at boynm qucaqladı, qayıda döndi. Qazan aydır: “Ya Beyrək, var, bəgünə ayıt gəlsün!” -dedi.
+Beyrək: “Mərə kafir, necə bir onı-bunı sorarsan mana?” - dedi, Qazanın üzərinə at saldı. Pərlü gürzini əlinə alub Qazanı çaldı. Qazan kəndüyi bildirmədi, qarvadı Beyrəgi biləgindən tutdı-dartdı, çomağını əlindən aldı. Beyrəgin ənsəsinə bir çomağ urdı. Beyrək at boynun qucaqladı, qayıda döndi. Qazan aydır: “Ya Beyrək, var, bəgünə ayıt gəlsün!” -dedi.
 •Aaf#l AA -
 
 

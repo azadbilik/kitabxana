@@ -17,11 +17,11 @@ Sər dərvişsən haqq yolunda, haqqı istə, haqqı sev,
 Nə olsun ki, bel bükülüb kamana tay olmusan.
 
 Yar olsan da incimə, gəl, ulu Tanrı bağışlar,
-Dərgahmda apaydmdı bu cizgilər, naxışlar,
-Qoy didəndən sel-sel olub axsm qara yağışlar,
+Dərgahında apaydmdı bu cizgilər, naxışlar,
+Qoy didəndən sel-sel olub axsın qara yağışlar,
 Axır məhşər görərsən ki, köpüklü çay olmusan.
 
-Çay olmağm paklığında, durma, yuyun, paka çıx,
+Çay olmağın paklığında, durma, yuyun, paka çıx,
 Doğru-düzə yol açıqdı, nə qar-boran, nə palçıq,
-Miskin Abdal, dolansan da ayaqyalm, başaçıq,
+Miskin Abdal, dolansan da ayaqyalın, başaçıq,
 Zər qədrini zərgər bilər, zaylara tay olmusan.

@@ -93,7 +93,7 @@ Birinci şəkil direktoru valeh eləmişdi. "Nəhayət, bizim muzeydə də bir g
 
 Direktorun hər şəkil barəsində fikri müəyyənləşmişdisə də, hələ dinmirdi. Çünki o, bir vəzifə sahibi kimi fikrini hamıdan axırda deməyə adət eləmişdi. Müzakirədən qabaq xəlvət bir otaqda oturub öz çıxışının tezisini hazırlayırdı. Rəqqasənin şəklini gözəllik nümunəsi kimi mükafata təqdim etməyi niyyətində tutduğu üçün əsərin mədhinə bir neçə şirin söz deməyi vacib bildi:
 
-"Əsər yalnız müəllifin deyil, bütün sənətkarlarımızın müvəffəqiyyəti sayılmalıdır. Rəqqasə vücudunun yuxarısı ilə aşağı hissəsi tam vəhdətdə verilmişdir. Müəllif çox axtarışlardan sonra həyatm nəbzini tutub, nəfəsini duyub vermişdir. Rəqqasənin bədən üzvləri ahəngdar surətdə bir-birini tamamlamaqla qalmayıb, insan qəlbinin çırpınışlarmı əks etdirir..."
+"Əsər yalnız müəllifin deyil, bütün sənətkarlarımızın müvəffəqiyyəti sayılmalıdır. Rəqqasə vücudunun yuxarısı ilə aşağı hissəsi tam vəhdətdə verilmişdir. Müəllif çox axtarışlardan sonra həyatın nəbzini tutub, nəfəsini duyub vermişdir. Rəqqasənin bədən üzvləri ahəngdar surətdə bir-birini tamamlamaqla qalmayıb, insan qəlbinin çırpınışlarmı əks etdirir..."
 
 Direktor yazdıqlarını qatlayıb döş cibinə qoyandan sonra kabinetə keçdi, gələnləri müntəzir görüb müzakirəni başlamaq istədi.
 

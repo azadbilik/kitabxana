@@ -40,7 +40,7 @@ Dövreyi-mənhusi-İstibdadı yada saldılar,
 Vadiyi-cəhlü cəhalətdə hərasan qaldılar,
 Əhdü peymanı, hüququ dandılar iranlılar,
 
-Lövhəşaiiah, hanst bir nöqsanlarm tedad edim,
+Lövhəşaiiah, hanst bir nöqsanların tedad edim,
 Hansı bir nəğzi-vəfa etdikiərin İnşad edim,
 Min deyil, beş min deyil, mən hansını dəryad edim,
 Müxtəsor, bir heykəh-bicandılar iranlılar.

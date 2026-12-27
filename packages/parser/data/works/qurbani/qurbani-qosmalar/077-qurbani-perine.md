@@ -18,7 +18,7 @@ Mahruyluqda1 huri nədi, pəri nə?
 
 Əvvəlcədən oxuduğum yazardım,
 Gəzməmişdən qədəmimi azardım,
-Bir dəryanın kənarmda gəzərdim,
+Bir dəryanın kənarında gəzərdim,
 Yarın şövqü məni atdı dərinə.
 
 Gözəllərdə nazü-qəmzə, şux olu,

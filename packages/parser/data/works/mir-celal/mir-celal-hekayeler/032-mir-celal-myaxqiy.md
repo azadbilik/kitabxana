@@ -44,7 +44,7 @@ Bileti yoxladıqdan sonra başını tərpətdi və çamadanı geri çəkdi.
 
 – Düz deyil! Nömrəsi hanı?
 
-Mənim də, yoldaşlarımm da izahatı faydasız oldu. Qonşu vaqonun uzunbığlı başı titrəyən konduktoru öz yoldaşına dedi:
+Mənim də, yoldaşlarımın da izahatı faydasız oldu. Qonşu vaqonun uzunbığlı başı titrəyən konduktoru öz yoldaşına dedi:
 
 – O yan-bu yandan tanışlıq ilə düzəldib da!..
 

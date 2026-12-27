@@ -19,7 +19,7 @@ Eytədi axir fəzayä-eşqdə rüsva məni.
 Tazədən bir Leylivəş zülfünə bənd etdim könül,
 Aqibət Məcnuni-dəşt etdi əcəb sevda məni.
 
-Qaşlarm tağın qoyub mehrabı tutdum qibləgah,
+Qaşların tağın qoyub mehrabı tutdum qibləgah,
 Məsti-layəqəl edib bəs ol gözü şəhla məni.
 
 Qətlimi gah qaşın istər qıla, gahi gözlərin,

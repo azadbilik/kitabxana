@@ -94,7 +94,7 @@ Guya Quba mahalında adam tapılmırdı. Başa sal, ay İsmayıl!
 
 İsmayıl da mağaza müdirini səslədi. Müdir satıcının üstünə qışqırdı:
 
-– Əyə, işin olmasm, spesdir! Yaz spesə!
+– Əyə, işin olmasın, spesdir! Yaz spesə!
 
 Mən də kənardan bunları görüb mat qalırdım. Axı bu nə rüşvətdir, nə hörmətdir?
 
@@ -138,6 +138,6 @@ Rütubətdən var-yox, bir İsmayıl qalmışdı. O da payız yarpağı kimi lap
 
 – Ayrı söhbət danış!
 
-– Getsin o gunlər gəlməsm, ay İsmayıl!
+– Getsin o gunlər gəlməsin, ay İsmayıl!
 
 – Sənə dedim ayrı söhbət danış!

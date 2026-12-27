@@ -246,4 +246,4 @@ Gecəni burada qalıb səhəri yola düşürlər. Bir gün, iki gün, gəlib Rum
 
 O başına gələni Rum padşahına nəql edir. Rum padşahı qırx gün, qırx gejə toy edib qızı Dünya xanımı Rüstəm şahzadəyə verir.
 
-Mən də o tayda yeyib-işdim. Toydan üç alma gətirdm, biri mənim, biri sənin, biri də bacadan baxannarın.
+Mən də o tayda yeyib-işdim. Toydan üç alma gətirdin, biri mənim, biri sənin, biri də bacadan baxannarın.

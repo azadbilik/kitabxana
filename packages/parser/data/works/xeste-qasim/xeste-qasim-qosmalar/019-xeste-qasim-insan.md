@@ -18,10 +18,10 @@ Yıxma könülləri, şad elə, insan!
 
 Dünya dediyin bir fanidir, fani,
 Əzəl Nuh gəlmişdi, görünmür, hanı?
-Yola saldm İskəndər tək xaqanı,
+Yola saldın İskəndər tək xaqanı,
 Bizə də əsəcək bad elə, insan!
 
 Xəstə Qasım, düşünməyin bihuşdu,
 Bənadam dediyin yuvasız quşdu.
 Səxasız dövlətin axırı puçdu,
-Ye malm, dəhanda dad elə, insan!
+Ye malın, dəhanda dad elə, insan!

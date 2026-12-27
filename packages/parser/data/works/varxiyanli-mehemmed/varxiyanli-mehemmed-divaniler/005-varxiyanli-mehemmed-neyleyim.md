@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Könül, sevən dost bağına vara bilməm, neyləyim?
 Açılıbdı taza güllər, dərə bilməm, neyləyim?
-Bir cananm həsrətindən düşdüm əyyub dərdinə.
+Bir cananın həsrətindən düşdüm əyyub dərdinə.
 Dolanıram təbib deyib, çarə bilməm, neyləyim?
 
 Bilən kəslər eşqə düşmək, çox sitəmdir can üçün.
@@ -24,5 +24,5 @@ Hərdən-hərdən düşər yada, görə bilməm, neyləyim?
 
 Məhəmmədəm, ərzi-halım budur sizə, qazılar,
 Xoş halına ol kimsənin könlünü pərvaz elər.
-Yaradanm kərəmindən belə imiş yazılar.
+Yaradanın kərəmindən belə imiş yazılar.
 Məskən salıb bu viranda dura bilməm, neyləyim?

@@ -23,7 +23,7 @@ Böyür düymə, gen küləçə, yaxa dar,
 Sevdiyimin əcəb gül camalı var,
 Bədirlənmiş ayın savatı kimi.
 
-Başmda örpəyin bağı ipəkdən,
+Başında örpəyin bağı ipəkdən,
 Qızıl qotaz çal keçirdir dirsəkdən,
 Aylar, illər həsrətini çəkməkdən,
 Hüseynəm, incəldim xəyatı kimi.

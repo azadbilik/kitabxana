@@ -483,7 +483,7 @@ Qum təpəsi kimi yeridikcə qar
 Buludlar kişnədi, göylər ağladı.
 Bəzən qar altında qaldı ağaclar,
 Qurumuş budaqlar sırsır bağladı.
-- Budur, yaxşı baxm! – deyərək Nemət.
+- Budur, yaxşı baxın! – deyərək Nemət.
 Boranı göstərdi qəhrəmanlara. –
 Baxın, divan tutur bizə təbiət,
 Acımaq bilməyir o, insanlara!
@@ -1089,7 +1089,7 @@ Pəncərədən süzüldükcə əlvan şəfəqlər
 Çağacıq da yuxusundan qalxıb oyanır.
 Aygün baxır bir uşağa, bir də ərinə,
 Şikayətçi deyil artıq öz taleyindən.
-İnanmışdır Əmirxanm vədələrinə,
+İnanmışdır Əmirxanın vədələrinə,
 Gözlərində bir təbəssüm dil açır birdən:
 - Taqsırını öz boynuna aldın mərdana,
 Mən də sənn günahını bağışlayıram!
@@ -2493,7 +2493,7 @@ Taleyim bundadır, belədir", - deyə
 Bir cavab göndərdi o, nazirliyə:
 "Səmimi ürəklə yazıram sizə,
 Lütfünüzə qarşı çox minnətdaram.
-Sözüm toxunmasm ürəyinizə,
+Sözüm toxunmasın ürəyinizə,
 Nə qədər mən sağam, nə qədər varam
 Ayrıla bilmərəm bu ilk bağımdan.
 Qızğın iş üstündə keçdikcə illər

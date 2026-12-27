@@ -20,7 +20,7 @@ Xoş keçər nəzzareyi-hüsnünlə ömrüm, var ümid
 Kim, edib məqbuli-dərgahın məni hüsni-məaş.
 
 Tövfi-kuyində ayaqdan başə irmiş bir mədəd,
-Nola gər qəddim büküb hərdəm, ayağm olsa baş.
+Nola gər qəddim büküb hərdəm, ayağın olsa baş.
 
 Fitnə yayın qurmağa atəşmi olmuş ehtiyac
 Kim, urarsan aləmə atəş, çatıb peyvəstə qaş.

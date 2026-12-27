@@ -39,7 +39,7 @@ Rəngini dəyişən axşam-səhərdən?
 Baş əymək başqa bir yerə haramdır,
 Səhərin, axşamın cəlalı Şamdır.
 
-Şamm üç hərfiylə hər iki aləm,
+Şamın üç hərfiylə hər iki aləm,
 Yaranıb olmuşdur sabit və möhkəm.
 
 Bir bax ki, başında "şin" tutmuş qərar,

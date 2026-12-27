@@ -248,7 +248,7 @@ Hətəm kişi yeşiyi MTS-in maşınına qoyub yola salanda, maşın burulan toz
 
 Bu əhvalatdan on-on beş gün keçdi. "Bənövşə" kolxozçuları ellikcə yığılıb Stalin yoldaşa bir təşəkkür məktubu yazdılar. Hətəm kişi də bu işin başçılarından biri oldu.
 
-Tamaşa isə tutduğu işin intizarını çəkirdi. Atasmdan dönə-dönə soruşurdu: "Moskvaya kağız neçə günə gedər? Limon neçə günə gedir?"
+Tamaşa isə tutduğu işin intizarını çəkirdi. Atasından dönə-dönə soruşurdu: "Moskvaya kağız neçə günə gedər? Limon neçə günə gedir?"
 
 O, gah yazdığı məktubun rəhbərə çatdığını yuxuda görürdü, gah atasının bu işdən xəbər tutacağından və acıqlanacağından çəkinirdi, gah da ürəyini dələn, onu incidən bu sirri açıb anasına demək istəyirdi:
 

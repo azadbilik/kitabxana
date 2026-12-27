@@ -29,6 +29,6 @@ Quşlar gəlmiş dilə, gülmüş çiçəklər.
 
 Anıldıqca sənin sevgili adın
 Bulmuş kamalını şerin hünəri;
-Qarşmda diz çökmüş, ey gözəl qadın,
+Qarşında diz çökmüş, ey gözəl qadın,
 Dünyanın ən böyük sənət ərləri.
 -1924*

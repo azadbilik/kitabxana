@@ -16,10 +16,10 @@ catnaa. dəstelorle ellərində qırmızı bayraq küçələrdə, meydanlarda
 nümayişlər göstərib, nitqlər irad eyləyib xitabələr oxuyurlar və “urra”
 sədalarını göylərə qalxızırlar ki, bəli, nə var, nə var, kohnə çürümüş
 hökuməti üzüquylu salıb və onun bu bir naxır millət qanı soran
-vəzirlərini ve bir sürü boynuyoğun qubematlarını və naçalniklərini vo qamıyoğun yekə jandarmlannı kisliyib qatıblar danalığa və məmləkəti onlarm pis üfunətindən təmizləyiblər.
+vəzirlərini ve bir sürü boynuyoğun qubematlarını və naçalniklərini vo qamıyoğun yekə jandarmlannı kisliyib qatıblar danalığa və məmləkəti onların pis üfunətindən təmizləyiblər.
 
 Amma heç kəsin xəbəri yoxdur ki, öküzün böyügü tövlededir.
-Qardaş, zarafat deyil, tutaq ki, sən indi istibdadi-cismarıini yıxdm
+Qardaş, zarafat deyil, tutaq ki, sən indi istibdadi-cismarıini yıxdın
 ve hürriyyəti-kelame sahib oldun və bundan sonra hor nə istəsən
 danışıb və hor no tıkrinə gəldi yaza biləcəksən və öz ürfı işlərini
 özün öz dilxahmca yerinə gətirə bilecəksen. Pes şeri işlərine nə
@@ -40,6 +40,6 @@ səni şeyx höccətül-füqəhayə təqlid elətdirəcəklər.
 
 Yaxşısı budur ki, indi vaxt varkən başımn çarəsini eyiə. Və necə
 ki, istibdadi-cismanini yıxdın, istibdadi-ruhanini də yıx ki, yaxan
-qurtarsm. Yoxsa, istibdad istibdaddır. O olmasın, bu olsun.
+qurtarsın. Yoxsa, istibdad istibdaddır. O olmasın, bu olsun.
 
 - "Molla Nəsrəddin" 23 mart 1917, N 7

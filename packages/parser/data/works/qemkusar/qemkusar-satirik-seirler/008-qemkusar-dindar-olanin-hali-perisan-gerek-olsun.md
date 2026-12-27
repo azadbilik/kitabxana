@@ -22,7 +22,7 @@ Bu tayife rizvanə şitaban gərək olsun.
 
 Mömin gərək alsın özünə ildə bir arvad,
 Damad arayıb kəndina, olsun həmi damad,
-Getsin Məşədə, kebləyə, qılsm ağasın yad,
+Getsin Məşədə, kebləyə, qılsın ağasın yad,
 Cənnətdə də hemxabcyi-qılman gərək olsun.
 
 Qoysun başına moUa gəvək üç pud əmmamə,
@@ -63,7 +63,7 @@ Dağ-daş başa baş cümlə çıraqban gərek olsun.
 Konyak içilə su yerinə bəzmi-sefadə,
 Sərməst ola, şəniik eliyə atlı, piyadə,
 Məziumlarm gözlərinin əşki arade
-Axsm yero, bir dalğalı ümman gərək olsun.
+Axsın yero, bir dalğalı ümman gərək olsun.
 
 Qafqazlı müsəlmanlarımız diqqətə calib,
 Fors etməyə, şrq gəzməyo olmuş haını talib,
@@ -77,7 +77,7 @@ Kim zonn edəcəkdir bu müselman gerək olsun.
 
 Lazımdır ki, bildirsin özün aləmə şiə,
 Olsun mütəhəmmil hamı dərdü qəmö şiə,
-Hor il başabaş batsm, əvət, matomo şiə,
+Hor il başabaş batsın, əvət, matomo şiə,
 Oİduqca həyatı, gözü giryan gorək olsun.
 
 - "Molla Nəsrəddin", 27 iyun 1911. N 27

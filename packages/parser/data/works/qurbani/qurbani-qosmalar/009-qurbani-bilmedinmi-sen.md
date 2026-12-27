@@ -19,7 +19,7 @@ Yar, mənim gəldiyim bilmədinmi sən?
 
 Mən qurbanam sənin kimi canana,
 Olmuşam dərdindən dəli-divana,
-Dağılsm otağım, ev ilə xana,
+Dağılsın otağım, ev ilə xana,
 Yar, mənim gəldiyim bilmədinmi sən?
 
 Qurbani deyir ki: sonasan, sona,

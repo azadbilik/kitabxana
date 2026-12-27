@@ -23,7 +23,7 @@ Aşiq məşuqunu oda yandırı,
 Dərdim anbar-anbar, dərmanım Pəri,
 Mən qalmışam nə avara, deyərsən!
 
-Qazanmadıq bu dünyanm malını,
+Qazanmadıq bu dünyanın malını,
 Geyinmədik yaşılım, alını,
 Dirli Qurbaninin ərzi-halını,
 Yalvara-yalvara yara deyərsən!

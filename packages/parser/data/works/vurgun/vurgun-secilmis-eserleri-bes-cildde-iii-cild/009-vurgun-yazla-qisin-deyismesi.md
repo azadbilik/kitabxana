@@ -128,7 +128,7 @@ Qayıtmasın o zindanlar!
 Qapımızda casus duran,
 İnsanlara qan udduran
 O zamanlar, o zamanlar!..
-Qələm çəkdik keçmişlərm o qaralmış üzünə biz!
+Qələm çəkdik keçmişlərin o qaralmış üzünə biz!
 Qoy var olsun bu nəslimiz!
 Mehribanam hər yoldaşa.
 İyirmi i1 vurdum başa,

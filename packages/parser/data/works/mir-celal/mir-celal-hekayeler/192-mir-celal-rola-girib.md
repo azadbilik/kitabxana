@@ -20,11 +20,11 @@ Mənim bu tanışım orta məktəblərin birində müəllimdir. Özü də əxlaq
 
 Amma izibala müəllimin yanma gedən, heç bir söz soruşan olmur. O bu məktəbdə lap kənar adam kimi görünür və bununla da fəxr edir: "Müəllim gərək zabitəli olsun. Şagird müəllimə yanaşanda ondan qorxsun!" Doğrudanmı, uşaqlar İzibaladan qorxurlar? Bunu da deyə bilmərəm. Ancaq ona yanaşmadıqları məlumdur. İzibala gah bununla fəxr edir, gah da darıxır. Bir yerə yığışıb söhbət edən uşaqlara yanaşır, əlini sağa-sola əsdirərək deyir:
 
-– Ay uşaqlar, siz nə yaman passivsiniz? Mənim kimi bir mütəxəssisdən istifadə etməyi niyə başarmırsınız? Mən həmişə sizin məktəbdə, bu yerlərdə olmayacağam. Mən gedirəm, nazirlik çağırır. Amma nə qədər ki, burdayam, məndən istifadə eləyin, fürsətdir, ələ düşüb: soruşun, öyrənin, dediklərimdən qeyd götürün, vacib yerlərə yazm! Nə durmusunuz?
+– Ay uşaqlar, siz nə yaman passivsiniz? Mənim kimi bir mütəxəssisdən istifadə etməyi niyə başarmırsınız? Mən həmişə sizin məktəbdə, bu yerlərdə olmayacağam. Mən gedirəm, nazirlik çağırır. Amma nə qədər ki, burdayam, məndən istifadə eləyin, fürsətdir, ələ düşüb: soruşun, öyrənin, dediklərimdən qeyd götürün, vacib yerlərə yazın! Nə durmusunuz?
 
 İzibala ətrafına göz gəzdirib sanki mühüm bir sirri uşaqlara deyirdi:
 
-– Adə, a zalım uşağı, beş ay, üç ay fürsətdir, əlinizə düşmüşəm, məni sağın da, mənim ətəklərimdən tutub inək kimi niyə sağa bilmirsiniz? Axı mənim bu zəngin məlumatım sizin üçündür. Gora aparası deyiləm ha! Niyə qapalı qalsm, niyə bu zəngin xəzinə (İzibala yumruğu ilə başına vurur) xalqımızın istifadəsinə verilməsin?
+– Adə, a zalım uşağı, beş ay, üç ay fürsətdir, əlinizə düşmüşəm, məni sağın da, mənim ətəklərimdən tutub inək kimi niyə sağa bilmirsiniz? Axı mənim bu zəngin məlumatım sizin üçündür. Gora aparası deyiləm ha! Niyə qapalı qalsın, niyə bu zəngin xəzinə (İzibala yumruğu ilə başına vurur) xalqımızın istifadəsinə verilməsin?
 
 Siz gərək o kitabı, bu kitabı axtarasınız ki, görüm Pistaloçu nə deyib, Amos-Kamenski neyləyib, ya Russo necə durub, necə oturub. Bunlar hamısı mənim, necə deyərlər, sinəmdədir. Mən özüm də onların biri, dəryaca məlumatım var, verməyə adam axtarıram.
 

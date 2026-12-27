@@ -210,7 +210,7 @@ Rüstəm iyirmi ilin pambıqçısı, torpağın anasıdır. O, zəmidən əyilib
 
 – Bu torpağın gücü nədir, nə yetirər, bu necə su, necə əkin, necə qulluq götürər!..
 
-O, pambıq işinin incəliklərini öz adamlarına öyrətməkdən bir müəllim zövqü duyur. Ali Sovetin Fərmanını 10 manqanın hamısmda dönə-dönə izah etdirirdi. Bu Fərman kolxozçularda işə min qat həvəsi artırırdı. İndi adamlar əmək gününə düşən pul və məhsuldan çox, dövlət mükafatı ilə maraqlanırdılar. Hamının hər şeydən əvvəl öyrəndiyi Sosialist Əməyi Qəhrəmanı adı üçün yazılan şərtlər idi:
+O, pambıq işinin incəliklərini öz adamlarına öyrətməkdən bir müəllim zövqü duyur. Ali Sovetin Fərmanını 10 manqanın hamısında dönə-dönə izah etdirirdi. Bu Fərman kolxozçularda işə min qat həvəsi artırırdı. İndi adamlar əmək gününə düşən pul və məhsuldan çox, dövlət mükafatı ilə maraqlanırdılar. Hamının hər şeydən əvvəl öyrəndiyi Sosialist Əməyi Qəhrəmanı adı üçün yazılan şərtlər idi:
 
 – Necəsən, gücün çatırmı? - deyə düşünürdülər. Rüstəm də onların ürəyindəkini deyirdi:
 

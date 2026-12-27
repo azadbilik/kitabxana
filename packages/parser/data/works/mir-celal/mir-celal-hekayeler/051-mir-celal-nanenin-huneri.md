@@ -24,7 +24,7 @@ Nahar vaxtı idi.
 
 Hünər evə gələndə özü ilə şənlik və dilxoşluq gətirərdi. Onun gəli şi bir toy, bir bayram şənliyini andırardı. Səsi eşidildimi, üzlərdən kölgə, ürəklərdən kədər silinər, gözlər gülər, dillər açılardı.
 
-Hünər süfrənin başmda yenicə əyləşmişdi ki, atası da gəldi.
+Hünər süfrənin başında yenicə əyləşmişdi ki, atası da gəldi.
 
 Nanə xala xörəyi gətirəndə, otağa zəfəran səpilmiş kimi oldu. Bütün külfət can sağlığı, damaq çağlığı və şirin iştaha ilə süfrə başına yeməyə əyləşdi. Nanə xala yeyir, bişirdiyi xörəyin dadını-duzunu soruşurdu:
 
@@ -80,7 +80,7 @@ Bu zaman qapının tayı açıldı. Komsomolçu Həbib lülələnmiş bir kağı
 
 Nahar qurtarandan sonra ata oxumağa başladı:
 
-– ...doğulmuşdur. Orta məktəb qurtarmış, komsomol təşkilatmda fəal olmuş, komsomolun Mərkəzi Komitəsinə üzv seçilmiş, qabaqcıl müəllim olmuş, bütün rayonda partiyaya sədaqətli, möhkəm və sınanmış, vicdanlı, təmiz, partiya işi, sosializm işi uğrunda fədakar bir adam kimi tanınmışdır...
+– ...doğulmuşdur. Orta məktəb qurtarmış, komsomol təşkilatında fəal olmuş, komsomolun Mərkəzi Komitəsinə üzv seçilmiş, qabaqcıl müəllim olmuş, bütün rayonda partiyaya sədaqətli, möhkəm və sınanmış, vicdanlı, təmiz, partiya işi, sosializm işi uğrunda fədakar bir adam kimi tanınmışdır...
 
 Hünər daha da maraqlandı:
 
@@ -94,7 +94,7 @@ Bu xəbəri eşidəndə Hünərin ürəyi sevincdən döyünməyə başladı. At
 
 Həmin bu dəqiqədə köç yolunda, söyüd ağaclarının kölgəsi ilə iki adam da iclasa gedirdi. Onlar qonşu kənddən idilər. Namizədlərin müzakirəsini bilib, yollanmışdılar. Yeyin gedirdilər, tövşüyürdülər. Yol boyu, ətrafı sakit, tənhalıq görüb vacib söhbətlər edirdilər.
 
-Onlarm biri yeddi-səkkiz il əvvəl kənd sovetində sədr olmuş uzunburun Məşədi Müslüm idi. O, "pis işləməzdi". Hamıya "hörmət" qoyardı. Cavanlara "kasıblıq" kağızı verib, oxumağa göndərərdi. Ağsaqqalların könlünü alardı. Peşkəş alıb vergiləri azaldardı. Nə cür oldusa, kəndlilər Məşədi Müslümün bu "haqqı-sayma" o qədər də məna vermədilər. Camaat sayıq düşdü. Məşədi Müslümün keçmişini də qurdaladılar. 29-cu ilin sovet seçkisində ona əl qaldıran olmadı. Kişini dinməz-söyləməz sədrlikdən qırağa atdılar. O idi ki, Məşədi Müslüm camaatdan bir az incimişdi.
+Onların biri yeddi-səkkiz il əvvəl kənd sovetində sədr olmuş uzunburun Məşədi Müslüm idi. O, "pis işləməzdi". Hamıya "hörmət" qoyardı. Cavanlara "kasıblıq" kağızı verib, oxumağa göndərərdi. Ağsaqqalların könlünü alardı. Peşkəş alıb vergiləri azaldardı. Nə cür oldusa, kəndlilər Məşədi Müslümün bu "haqqı-sayma" o qədər də məna vermədilər. Camaat sayıq düşdü. Məşədi Müslümün keçmişini də qurdaladılar. 29-cu ilin sovet seçkisində ona əl qaldıran olmadı. Kişini dinməz-söyləməz sədrlikdən qırağa atdılar. O idi ki, Məşədi Müslüm camaatdan bir az incimişdi.
 
 – Bizim kənddə, - deyərdi, - işçinin qədrini bilən hanı? İstəyir beş barmağının beşini də bal elə!..
 

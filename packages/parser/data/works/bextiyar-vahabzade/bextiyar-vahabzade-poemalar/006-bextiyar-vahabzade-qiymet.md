@@ -80,7 +80,7 @@ Könlüm qanadlandı,
 Fikrim ucaldı,
 Gəncliyin önündə alışanda mən.
 Dedim: "Nə" sualı arxada qaldı,
-“Neçin” Mən yapışm,
+“Neçin” Mən yapışın,
 
 İndi "Neçin" dən!
 Mən ki, deməmişəm, Loğman Sabirin

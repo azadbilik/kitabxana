@@ -22,7 +22,7 @@ Bez, qədək müştərisi, alam, qumaşam, geri dur!
 İstəsən tərpədəsən, tərpənməz daşam, geri dur!
 Tərpənsəm ev yıxaram, bir ağır səngəm1, sənə nə?
 
-Get atlasm yaxşısmdan, yaşılmdan da al, gətir,
+Get atlasm yaxşısından, yaşılmdan da al, gətir,
 Mən özüm alıb-satanam, mənə sən tirmə şal gətir,
 Sərrafam, tez seçərəm, gövhər ilə ləl gətir,
 Girmişəm meydanma, meydanıma kəl gətir,

@@ -26,7 +26,7 @@ Qaba Qafqaz dilin etsin də zərif,
 Bən onu gop sevirəm, çox seviram.
 Gör nə xoş qafiyələr işlətmiş:
 Diqqət et, ağlayaraq, sallayaraq,
-Üdbayə dodağm dişletmiş,
+Üdbayə dodağın dişletmiş,
 İki dedim, iki dedin sayaraq,
 Bən onu gop seviram, gop seviram.
 Heyfsən, qəti-ümid etmə, gözüm,

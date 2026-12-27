@@ -21,8 +21,8 @@ Eşqə saldın, gecə-gündüz göynətdin,
 Def çalıban meymvm kimi oynatdın,
 Şəqqə vurdun deste-destə, a dünya.
 
-Aynlıq naməsin yazdm dilimdən,
-Məhəbbət tasmasın açdm belimdən,
+Aynlıq naməsin yazdın dilimdən,
+Məhəbbət tasmasın açdın belimdən,
 Çəkibən, sevdigim, aldın əlimdən,
 Çıxartdın kəlləmdən tüstü, a dünya.
 

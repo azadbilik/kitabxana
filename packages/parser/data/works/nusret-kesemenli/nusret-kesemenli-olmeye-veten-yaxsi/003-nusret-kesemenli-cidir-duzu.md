@@ -17,7 +17,7 @@ Cıdır düzündə qayalardan birinə
 dostlarımla adımızı yazmışdıq...
 
 Qış bulağından içib,
-Yaz havasmdan sərxoş olduğumuz,
+Yaz havasından sərxoş olduğumuz,
 Babaların ruhları çapdığı
 qanadlı atlara qoşulduğumuz
 Cıdır düzündə dedik:

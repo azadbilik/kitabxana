@@ -31,7 +31,7 @@ Sən ki getdin, ədəbiyyat bütün öldu demək,
 Bu günahi eləmə, vaxtı yubandır, getmə!
 
 Başma cəm elə “Həqqi” kimi lıer naxəlefı,
-Ağzına hər nə gəlir, yazsm, itirsin kələfi,
+Ağzına hər nə gəlir, yazsın, itirsin kələfi,
 Çap ele birbəbir eşari-qüruni-sələfi,
 Sənə dikmiş hamı gözlər, nigarandır, getmə!
 
@@ -52,7 +52,7 @@ Qal bize sadə ibretləri andır, getmə
 
 Bu sözü məndən eşit, sanma zərafet edirəm,
 Sone məftunəm, o məcmueni sənsiz nedirəm?
-Yazığm bizlərə gəlsin, demə, hökmən gedirəm,
+Yazığın bizlərə gəlsin, demə, hökmən gedirəm,
 Getmə, Xürrəm, mən ölüm, az məni yandır, getmə!
 
 - "Molla Nəsrəddin”, 5 fevral 1914. N 4

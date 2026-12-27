@@ -152,7 +152,7 @@ Deyəsən, Məsum kişi Cənnət xanımın niyyətlərini bilirdi. Ona görə d�
 
 Olmadı, Cənnət xanımın hirsi soyumadı. Üzüyünü mətbəxdə çıxarıb masanın üstünə, Məsum kişinin toqqasının yanına qoydu və şarappaşarap ilə əl-üzünü yudu.
 
-Gedib evdə qurulandı və bir xeyli güzgü qabağmda dayanıb nə isə düşündü. Sonra yavaş-yavaş gəlib mətbəxdən üzüyünü götürdü. Qapıları bağlayıb otağına çəkildi.
+Gedib evdə qurulandı və bir xeyli güzgü qabağında dayanıb nə isə düşündü. Sonra yavaş-yavaş gəlib mətbəxdən üzüyünü götürdü. Qapıları bağlayıb otağına çəkildi.
 
 Səhər yerindən qalxandan sonra üzüyünü götürmək bəhanəsilə mətbəxə gəldi. Məsum kişi geyinib oturmuşdu, ac qarına papirosu papirosa calayırdı. Gəlin masaya baxıb Məsum kişidən soruşdu:
 

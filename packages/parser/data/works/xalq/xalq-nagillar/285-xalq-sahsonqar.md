@@ -16,7 +16,7 @@ Bir padşah vardı. Padişahın üç oğlu vardı: Məhəmməd, Əhməd, Səməd
 
 – Vəzir, bir buna bax. Vəzir baxdı, dedi:
 
-– Onun şikayəti var. Gedək, görək bize şikayəti nədi? Getdilər əjdahanm yanına, dedilər:
+– Onun şikayəti var. Gedək, görək bize şikayəti nədi? Getdilər əjdahanın yanına, dedilər:
 
 – Bizdən nə istəyirsən? Dedi:
 

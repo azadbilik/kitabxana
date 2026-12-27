@@ -11,9 +11,9 @@ order: 7
 sourceNote: 'https://az.wikisource.org/wiki/Bundan%20s%C9%99n%C9%99%20n%C9%99'
 status: DRAFT
 ---
-Aləmi palçıqdan yaradıb, yapdm,
+Aləmi palçıqdan yaradıb, yapdın,
 Yapıb da neylərsən, bundan sənə nə?
-Xəlq edib insanı cahana saldm,
+Xəlq edib insanı cahana saldın,
 Salıb da neylərsən, bundan sənə nə?
 
 Baqqalmısan, tərəzini neylərsən?
@@ -21,7 +21,7 @@ Baqqalmısan, tərəzini neylərsən?
 Qulun günahını kitab eylərsən,
 Lap çıxdın sonuna, bundan sənə nə?
 
-Bu Miskin Abdalm haqdı sözləri,
+Bu Miskin Abdalın haqdı sözləri,
 Soldu gözəllərin gül bənizləri,
 Od-alova düçar etdin bizləri,
-Yıxdm qullarını, bundan sənə nə?
+Yıxdın qullarını, bundan sənə nə?

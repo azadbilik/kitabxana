@@ -250,7 +250,7 @@ Oğlan gördü Məhəmməd onu öldürəcək, istədi qaçsın. Məhəmməd yap�
 
 Məhəmməd cibinə qoyub qalaçadan çıxdı. Allaha təvəkkül eləyib üz çevirdi bir tərəfə getməgdə olsun. Görək axın necə olacax.
 
-Məhəmməd bu gedişnən tamam on gün, on gecə yol getdi. Gəlip çıxdı bir qalaçaya. Gördü vallah, bı bir qalaçadı ki, çəkilib göyün üzünə. Bir siçan da keçməgə yolu yoxdu, gün də az qalmışdı ki, batsın. Məhəmməd də çox yorulmuşdu. Başdadı qalaçanm dörd tərəfin gəzməyə görsün bir yol taparmı girsin qalaçaya. Gəzip-gəzip axırda gördü ki, divarın dibinnən bir su çıxıb axır. Məhəmməd ağlınnan bildi ki, bı su içəridən gəlir. O saat başın soxdu su gələn deşiyə. Başının qartmağı sıyırıla-sıyırıla birtəhər keçdi o tərəfə.
+Məhəmməd bu gedişnən tamam on gün, on gecə yol getdi. Gəlip çıxdı bir qalaçaya. Gördü vallah, bı bir qalaçadı ki, çəkilib göyün üzünə. Bir siçan da keçməgə yolu yoxdu, gün də az qalmışdı ki, batsın. Məhəmməd də çox yorulmuşdu. Başdadı qalaçanın dörd tərəfin gəzməyə görsün bir yol taparmı girsin qalaçaya. Gəzip-gəzip axırda gördü ki, divarın dibinnən bir su çıxıb axır. Məhəmməd ağlınnan bildi ki, bı su içəridən gəlir. O saat başın soxdu su gələn deşiyə. Başının qartmağı sıyırıla-sıyırıla birtəhər keçdi o tərəfə.
 
 Nə gördü? Paho, bura bir bağdı, deyirsən behişdin bir guşəsidi? Bülbüllər cəh-cəh vırır, güllər pəh-pəh vırır, ağacdar baş çəkib fələyə. Dünyada nə meyvə desən, bırda tapılır. Məhəmmədin ağzı açıla qalmışdı. Bilmirdi hankı tərəfə getsin. Birdən qulağına bir su şırıltısı gəldi. Yuxudan ayılan kimi olub öz-özünə dedi:
 
@@ -400,7 +400,7 @@ Lotubaşı da Məhəmmədi azad eləyip dedi:
 
 – Get, nə qədər mən sağam, bı şəhərdə saa bir adam sataşsa, gəl maa xəbər ver. Sənin işin olmasın.
 
-Məhəmməd üz qoydu əvlərinə. Nə gördü?! Evlərinin yerində qırx mərtəbə bir ev tikilipdi ki, heç paçcaha miyəssər dəgil. Xana baxçası, fəvvarası, qulluxçusu, qaravaşı, her şeyi içində. Məhəmməd durup fıkir eləyirdi ki, ay Allah, yəni bı mənim evimdi? Dedi, yox, ola bilməz, yəqin mən yanlış gəlmişəm. İstəyirdi qayıtsm geri, gördü arvadı külafirəngidən çağırır:
+Məhəmməd üz qoydu əvlərinə. Nə gördü?! Evlərinin yerində qırx mərtəbə bir ev tikilipdi ki, heç paçcaha miyəssər dəgil. Xana baxçası, fəvvarası, qulluxçusu, qaravaşı, her şeyi içində. Məhəmməd durup fıkir eləyirdi ki, ay Allah, yəni bı mənim evimdi? Dedi, yox, ola bilməz, yəqin mən yanlış gəlmişəm. İstəyirdi qayıtsın geri, gördü arvadı külafirəngidən çağırır:
 
 – Məhəmməd, niyə içəri gəlmirsən?
 

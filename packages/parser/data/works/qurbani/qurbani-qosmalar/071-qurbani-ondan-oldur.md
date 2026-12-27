@@ -12,7 +12,7 @@ order: 71
 sourceNote: 'https://az.wikisource.org/wiki/Ondan%20%C3%B6ld%C3%BCr'
 status: DRAFT
 ---
-Başına döndüyüm, xanlarm xanı,
+Başına döndüyüm, xanların xanı,
 Könlümün mətləbin bil, ondan öldür!
 Sən ol tanrı, mənə qəzəbnak olma,
 Lütf elə, üzümə gül, ondan öldür!

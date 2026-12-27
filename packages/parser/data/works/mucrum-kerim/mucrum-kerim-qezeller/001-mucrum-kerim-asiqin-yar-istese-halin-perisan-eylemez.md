@@ -20,7 +20,7 @@ Yandırıb bimar cismin hər gülün verməz yelə,
 Günbəgün halın şikəstə, sinə büryan eyləməz.
 
 Döndərib üz yardən, əğyara qılmaz iltifat,
-Hicr əyyammda hərgiz didə giryan eyləməz.
+Hicr əyyamında hərgiz didə giryan eyləməz.
 
 Yara biydad eyləyib, biganə könlün almağa,
 Beylə nahaq zülmü heç insana insan eyləməz.
@@ -31,5 +31,5 @@ Könlümü cəm etməyə zülfün pərişan eyləməz.
 Çox əcəbdir qəmzə bimarı olan bikəslərə,
 Naz ilə cövlan edib şəhdin xuraman eyləməz.
 
-Ey Kərim, incitdi əfğanm qamu aləmləri,
+Ey Kərim, incitdi əfğanın qamu aləmləri,
 Dəm urarsan eşqidən, aşiqlər əfqan eyləməz.

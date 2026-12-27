@@ -22,7 +22,7 @@ Sərəndazın ucu düşər gərdənə,
 Açılsa bel-buxun, qiyamət otur.
 
 Müjgan oxun atar, yay qaşın çəkər,
-Dələr bağnm başm, ürəyim sökər,
+Dələr bağnm başın, ürəyim sökər,
 Sözü duzlu olur, dodağı şəkər,
 Hekayəti şirin hekayət olur.
 

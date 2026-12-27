@@ -25,7 +25,7 @@ Validə xanım stol dalma keçib, qələm götürdü, əl boyda bir kağız yazd
 
 "Bir ay bundan qabaq 7 nömrəli müalicəxanamn uşaq xəstəlikləri kabinetində bir tay qotazlı çəkmə qalıb, kimin uşağımndırsa, nişanını deyib aparsın, bu barədə həkim Validə Rəhimovaya müraciət olunsun." Validə xanım kağızı xadiməyə verib xahiş etdi:
 
-– Müalicəxanamn qapısmdakı elan lövhəsinə vur ki, gəlib-gedən oxusun. Lap aşkar yerdə yapışdır!
+– Müalicəxanamn qapısındakı elan lövhəsinə vur ki, gəlib-gedən oxusun. Lap aşkar yerdə yapışdır!
 
 Validə xanım bunu dedi, sonra çəkməni götürüb, şkafın içinə qoymaq istədi. Çəkmə tayı təzə, bəzəkli, möhkəm idi. Möhüründən məlum idi ki, Leninqrad fabrikindən çıxmadır. Çəkmənin ipək bağı açıq idi. Məlum idi ki, hansı uşağın isə ayağından çıxıb düşübdür. O da məlum idi ki, indi müharibənin bu vaxtında belə çəkmə hələm-hələm tapılmır. Bu, mağazadan alman şeyə oxşamır. Bəlkə bu nə vaxtdansa haradansa əziz bir hədiyyə kimi əziz bir uşaq üçün xüsusi gətirilmişdir. Bunları fikirləşə-fikirləşə sanki vacib bir şey Validə xanımın yadına düşdü. Çəkmə əlində tez xadimənin dalınca qaçdı, pilləkənlərdən aşağı düşdü. O zaman yetişdi ki, xadimə elan kağızının künclərinə yapışqan vurub yapışdırmaq istəyirdi:
 

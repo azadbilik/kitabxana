@@ -34,7 +34,7 @@ Yazır kaftar dərisin, bir-birilə görüşdürür,
 Mən sirr açan deyiləm, qatır hər yanı mollalar.
 
 Küpəyə tilsim düzmək, bilməm nə işdi, camahat,
-Sərçənin qanm gəzməz, bilməm nə işdi, camahat,
+Sərçənin qanın gəzməz, bilməm nə işdi, camahat,
 Hophop ilə dua yazmaq, bilməm nə işdi, camahat,
 Nə qədər xalqı soyur, heç olmur qani mollalar,
 
@@ -49,6 +49,6 @@ Oturalar məclisimdə, ortalıqda söz dolana,
 Mənimlə düz dolana, qurtara canı mollalar.
 
 Şəmkirli Aşıq Söyünəm, bilin, taqsır yoxdu məndə,
-Gərəkdi ki, sataşmasm, molla olan dərdi məndə,
-Yetmiş beş mollanm başı üyünər bir dəyirmanda,
+Gərəkdi ki, sataşmasın, molla olan dərdi məndə,
+Yetmiş beş mollanın başı üyünər bir dəyirmanda,
 Söylərəm, əməllərin tutsun dünyanı, mollalar!

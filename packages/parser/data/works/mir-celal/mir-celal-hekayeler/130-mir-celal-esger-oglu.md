@@ -270,7 +270,7 @@ Qadın cavanların halım düşündü:
 
 O gün Hüsniyyənin evində hər şey dəyişdi, nə isti, nə bürkü yada düşdü, qonşular da qarışdılar. Bayram şənliyi oldu. İki gün əvvəl sükuta batan otaqlardan musiqi, mahnı səsi ucaldı. Qonşudakı gənclər yığılıb gedənlərin şərəfinə çalıb-çağırdılar. Ehtiyat xala da "utanmaqdan keçib" deyə, ortalığa düşüb kolxoz havasında doyunca oynadı.
 
-Avqustun iyirmi beşində Bakı vağzalmda, Moskva qatarı vaxtında izdiham böyük idi. Burada Moskva tələbələrini, bu il təzə qəbul olunanları, onların məktəb yoldaşlarını, Ehtiyat xala kimi oğlunu birinci dəfə yola salan anaları, ataları görmək olardı.
+Avqustun iyirmi beşində Bakı vağzalında, Moskva qatarı vaxtında izdiham böyük idi. Burada Moskva tələbələrini, bu il təzə qəbul olunanları, onların məktəb yoldaşlarını, Ehtiyat xala kimi oğlunu birinci dəfə yola salan anaları, ataları görmək olardı.
 
 Üçüncü siqnal veriləndə Ehtiyat xalanın qəlbi tərpəndi. Sanki bu həyəcanlı dəqiqədə onu güclü bir əl götürüb yoxladı, təkrar yerə qoy du. Sanki bunu imtahan üçün etdilər. Toxucu qadının ürəyini yoxlamaq, sınamaq üçün etdilər. O özünü toplayıb belini düzəltdi. Başını dik tutdu, gözlərini silib nəvəsinin üzünə bütün həsrəti və məhəbbəti ilə baxdı. Hafiz təcrübəli bir gənc kimi qollarını açıb, özünü qadının qucağına atdı. Ana öz Hafizini var gücü ilə bağrına basdı, qısa, qoca, tunc kimi bərk əllərini gəncin enli kürəyində, mehriban-mehriban gəzdirdi: "Ağrın alım, uğur olsun! Get, oğul!" Hafiz yoldaşları ilə də görüşüb vidalaşdı, qalxıb vaqonun pilləsində dayandı.
 

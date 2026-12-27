@@ -33,12 +33,12 @@ Bədnam eləmək, həcv eləmək boş yerə xalqı?
 Dözməz beie tövhinlərə ərbabi-həmiyyət.
 
 Yetdin yetənə, yetməyənə bir təpik atdın,
-Vicdanını, imanını bircə pula satdm,
+Vicdanını, imanını bircə pula satdın,
 Şeyxi, qazım, xanı, bəyi bir-birə qatdın,
 İcma eləyib qıldılar axır sənə nifrət.
 
-Tutdun yaxasından Bakımn həftede yazdm ,
-Milyonçu, zavodçu demədən2 beynini qazdm,
+Tutdun yaxasından Bakımn həftede yazdın ,
+Milyonçu, zavodçu demədən2 beynini qazdın,
 Uprava, qlasnı bağınb kefləri pozdun,
 Saldın Bakıya həftədə bir şuri-qiyamət.
 

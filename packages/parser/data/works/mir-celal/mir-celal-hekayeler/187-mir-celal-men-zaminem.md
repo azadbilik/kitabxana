@@ -12,7 +12,7 @@ order: 187
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/IxOoYTCd'
 status: DRAFT
 ---
-Bir neçə cərgə boz kürsü düzülmüş böyük, uzun zalm axırındakı iri qapı cırıldadı, gödəkçəli, arıq kişi içəri girən kimi papağını əlinə aldı, zalı boş görüb sağa-sola döyükdü. Əvvəl ehmal, sonra qəti addımlarla lap başa, sədarət stolunun başmda oturanlara tərəf yeridi, salam verdi:
+Bir neçə cərgə boz kürsü düzülmüş böyük, uzun zalın axırındakı iri qapı cırıldadı, gödəkçəli, arıq kişi içəri girən kimi papağını əlinə aldı, zalı boş görüb sağa-sola döyükdü. Əvvəl ehmal, sonra qəti addımlarla lap başa, sədarət stolunun başında oturanlara tərəf yeridi, salam verdi:
 
 – Sabahınız xeyir, yoldaş!
 

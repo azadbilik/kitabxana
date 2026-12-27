@@ -93,7 +93,7 @@ Meydanda "mənzil" - deyə bir dəfə qışqırmadı.
 Qara qızıl çıxartdı yerin yeddi qatından.
 "Nədir bunun qiyməti?" sormadılar heç ondan.
 Onun qızıl neftini qızıla da satdılar,
-Qızılm sahibini söz ilə aldatdılar.
+Qızılın sahibini söz ilə aldatdılar.
 Bu millətin sərvəti özünə düşmən oldu,
 Becərdiyi pambığı əyninə kəfən oldu.
 O, yenə də dinmədi,

@@ -14,24 +14,24 @@ status: DRAFT
 Başına döndüyüm ay duran canlar,
 Gör necə siyahdı teli, Fatmanın.
 Bədirlənmiş aya bənzər camalı,
-Düzülüb üzünə xalı Fatmanm.
+Düzülüb üzünə xalı Fatmanın.
 
 Duruşu tovuzdu, baxışı tərlan,
 Sərində bəzəyi, qəmzələri qan,
 Canmı yolunda edəsən qurban,
-Gör necə göyçəkdi alı Fatmanm.
+Gör necə göyçəkdi alı Fatmanın.
 
 Geymişdi əyninə yaşıldan, aldan,
 Ləbləri qönçədan, yanağı güldan,
 Zənəxdan çövrəsi düzülüb xaldan,
-Axır ləblərinin balı Fatmanm.
+Axır ləblərinin balı Fatmanın.
 
 Özünə bərabər olurmu yarı,
 Murazmı versin pərvərdiyarı,
 Qolunda qolbağı, qızıl qatarı,
-Heyif, heyif, yoxdu ləli Fatmanm.
+Heyif, heyif, yoxdu ləli Fatmanın.
 
 Aşıq Söyünü tez yada salmağı,
 Yaxşı olur qərib könlün almağı,
 Xubların toyunda mehman olmağı,
-Qədəmi mübarək olu Fatmanm.
+Qədəmi mübarək olu Fatmanın.

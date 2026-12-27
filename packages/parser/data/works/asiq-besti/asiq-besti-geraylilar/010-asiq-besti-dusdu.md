@@ -23,6 +23,6 @@ Daş-torpağı qucaqladım,
 Ah-naləm vətənə düşdü.
 
 Bəsti neylər daha Löyü,
-Bay olmasm bəylər bəyi.
+Bay olmasın bəylər bəyi.
 Ünüm tutdu yeri-göyü,
 Dağ dumana, çənə düşdü.

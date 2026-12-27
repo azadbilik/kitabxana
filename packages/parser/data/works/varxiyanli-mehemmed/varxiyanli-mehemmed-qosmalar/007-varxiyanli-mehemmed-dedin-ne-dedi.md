@@ -24,6 +24,6 @@ Bəs nə üçün döndü əhdi-vəfadan?
 Sən o biilqara dedin, nə dedi?
 
 Məhəmmədəm, dərdə çarə bilməsə,
-Ağlar ikən didəm yaşm silməsə,
+Ağlar ikən didəm yaşın silməsə,
 Mən də ölləm yardan dərman gəlməsə,
 Bəs dərdimə çarə dedin, nə dedi?

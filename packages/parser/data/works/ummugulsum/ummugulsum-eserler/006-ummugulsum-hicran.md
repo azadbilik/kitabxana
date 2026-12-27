@@ -15,7 +15,7 @@ Bir solğun çiçəyəm, bir san yarpaq,
 Candan şikayətkar, canandan iraq.
 Çıxdım ki, yollardan alayım soraq,
 Xəbər verən yoxdur, sorma dedilər.
-Aynlınca hilal qaşlı yanmdan,
+Aynlınca hilal qaşlı yanından,
 Mən yaslara batdım, geymədim əlvan.
 Düşünüb o yıldız gözləri hər an,
 Ağlarkən, kəndini yorma dedilər.

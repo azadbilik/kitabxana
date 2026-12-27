@@ -155,7 +155,7 @@ bir diyar kimi.
 Düşünürəm: onları
 yerin neçə səhvindən.
 ucalığın zəhmindən,
-baxışlarm kəcindən,
+baxışların kəcindən,
 sevinclərin gecindən
 qoruyasan.
 Şan-şöhrətdcən, ad-sandan,

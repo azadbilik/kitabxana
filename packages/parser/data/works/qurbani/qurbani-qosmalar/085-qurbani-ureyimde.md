@@ -15,7 +15,7 @@ status: DRAFT
 ---
 Bümürvətin, biinsafın balası,
 Mən səni sevmişəm sağ ürəyimdə.
-Qıya baxdm, ortalığa qan tökdün,
+Qıya baxdın, ortalığa qan tökdün,
 Qara nöqtə qoydun ağ ürəyimdə.
 
 Məhəbbət bir dərya keçə bilmirəm,
@@ -25,5 +25,5 @@ Gedər qiyamətə dağ ürəyimdə.
 
 Qurbani çıxmayıb qəm libasından,
 Göz doymaz gözlərin təmənnasmdan,
-Cəhənnəm xofundan, eşq havasmdan,
+Cəhənnəm xofundan, eşq havasından,
 Əridi, qalmadı yağ ürəyimdə.

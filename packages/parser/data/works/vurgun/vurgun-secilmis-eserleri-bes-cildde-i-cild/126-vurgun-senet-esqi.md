@@ -20,7 +20,7 @@ Bəzən xəyalımda uçur buludlar,
 Bir qətrə böyüyüb bir dəniz olur.
 Dünyanın ölməyən bir qanunu var,
 Bir yandan boşalır, bir yandan dolur.
-Mənsə bu varlığm içində qaynar
+Mənsə bu varlığın içində qaynar
 Bir vulkan kimiyəm, gözlərimə bax;
 Könül tərlan kimi baş alıb oynar
 Buluddan buluda qanad çalaraq.

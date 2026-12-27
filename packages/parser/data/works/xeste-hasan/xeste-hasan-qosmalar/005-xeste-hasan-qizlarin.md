@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/Q%C4%B1zlar%C4%B1n%20(X%C9%99st%C9%9
 status: DRAFT
 ---
 Fəsli bahar， yaz ayları gələndə,
-Açılar qoynunda gülü qızlarm.
+Açılar qoynunda gülü qızların.
 Tumurcuq-tumurcuq tər buxağından，
 Axar bbbrindsn balı qızların.
 

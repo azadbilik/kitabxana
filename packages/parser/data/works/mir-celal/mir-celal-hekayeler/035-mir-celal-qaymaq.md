@@ -46,7 +46,7 @@ Mehbalı dərhal boyun olardı:
 
 Bir gün iş elə düşdü ki, Mehbalı kişi obaşdan yoncalığı sulamağa gedəsi oldu. Axşamdan arvadına tapşırdı:
 
-– Mən suda olacağam, gədə duran kimi, qaymağı ver, aparsm. Tez çatdırsın ha, kişi gözləyəcəkdir!..
+– Mən suda olacağam, gədə duran kimi, qaymağı ver, aparsın. Tez çatdırsın ha, kişi gözləyəcəkdir!..
 
 Səhər arvad qaymaq kasasını dəsmala bağlayıb səkkiz yaşlı oğlu Nadirə verdi və kürəyindən vurub həvəsləndirdi:
 

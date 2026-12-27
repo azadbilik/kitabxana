@@ -25,7 +25,7 @@ Onlara baxanda sənə ar olsun.
 Mən qurbanam yaxşıların muyuna,
 Hündür qamətinə, gözəl boyuna,
 Sənin soyun dönsün sonsuz soyuna,
-Gül açmasm bağçanızda, xar olsun.
+Gül açmasın bağçanızda, xar olsun.
 
 Ay qız, bir kəs bilməz sənin sirrini,
 Qiyamətdə yandrrsmlar dərini,

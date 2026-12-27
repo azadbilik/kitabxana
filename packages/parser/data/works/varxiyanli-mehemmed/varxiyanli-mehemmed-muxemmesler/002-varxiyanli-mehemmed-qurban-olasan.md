@@ -17,22 +17,22 @@ Camalı mahi-taban, üzünə qurban olasan,
 Süzülüb nə xoş baxır, gözünə qurban olasan,
 Nə əcəb, göftarı xoş, avazına qurban olasan.
 
-Qız, sənin qoynun içi mixək, darçm, hil kimidi,
+Qız, sənin qoynun içi mixək, darçın, hil kimidi,
 Tökülüb dal gərdənə saçların sünbül kimidi,
-Dəhanm şəhdi-şəkər, dodaqların bal kimidi,
+Dəhanın şəhdi-şəkər, dodaqların bal kimidi,
 Çərxi sinə, bəyaz buxaq, yanaqların gül kimidi,
 Bülbüli şeyda oluban yazma qurban olasan.
 
-Bircə baxm bu gözələ, nə əcəb türfə çağıdı,
+Bircə baxın bu gözələ, nə əcəb türfə çağıdı,
 Məclisi məst eləyən, əlində gövsər sağıdı,
-Sinəsi mərmər kimi, savalanm yaylağıdı,
-Sonası pərvaz olub, şux tərlanm növrağıdı,
+Sinəsi mərmər kimi, savalanın yaylağıdı,
+Sonası pərvaz olub, şux tərlanın növrağıdı,
 Çöllərində ördəyinə, qazma qurban olasan.
 
 İstərəm ol xudadan bir gecə yanda qalası,
 Könlünə sirdaş olub, həmişə dərdin alası,
 Açılmış qönçə kimi şükufəli bağ lalası,
-Dağmda maral quzusu, yazmda ceyran balası.
+Dağında maral quzusu, yazında ceyran balası.
 Səkə-səkə seyrə çıxıb, düzünə qurban olasan.
 
 Məhəmmədəm, kəşt elədim, bu cümlə cahanı gəzib,

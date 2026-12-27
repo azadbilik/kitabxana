@@ -101,7 +101,7 @@ O, sakit oldu, lakin onun bir çox sirləri gizlətdiyini hiss edirdim, çünki 
 
 – Bəlkə də, vardır. Hamısı xatirimdə deyil.
 
-– Hərgah vardırsa danışm, utanmağa lüzum yoxdur, çünki məsələ tamamilə aydın edilmədən onun çarəsinə baxmaq çox çətindir. Utanmaq və qorxmaq yersizdir. Hazırda sizin bütün sirləriniz bizim və Helminin əlindədir, bunu bizdən gizlətməyin heç də lüzumu yoxdur, çünki hazırda biz sizin müdafiə məsələnizi həll edirik.
+– Hərgah vardırsa danışın, utanmağa lüzum yoxdur, çünki məsələ tamamilə aydın edilmədən onun çarəsinə baxmaq çox çətindir. Utanmaq və qorxmaq yersizdir. Hazırda sizin bütün sirləriniz bizim və Helminin əlindədir, bunu bizdən gizlətməyin heç də lüzumu yoxdur, çünki hazırda biz sizin müdafiə məsələnizi həll edirik.
 
 Sərdar Rəşidin üzü qızarır və yenə də ağarırdı. O öz mühüm sirlərinin üstünü açıb söhbət etməkdən həm qorxur, həm də utanırdı.
 

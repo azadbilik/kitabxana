@@ -56,7 +56,7 @@ Ağ hasarlı, geniş darvazalı, qələm ağacları göyün bir qatma boylanan y
 
 Bəli, həmin bu yaz günlərinin birində mərkəzi doğum evindən gələn "işıq" hər iki xanimanın - Vahidin və Zahidin müstəsna sevinci oldu.
 
-Biri uşağın göz-qaşmdan, biri baxışından, gülüşündən, qığıltısmdan deyib-danışmaqdan doymurdu: "Ayrı cür baladır."
+Biri uşağın göz-qaşından, biri baxışından, gülüşündən, qığıltısmdan deyib-danışmaqdan doymurdu: "Ayrı cür baladır."
 
 Bu gündən sonra pensiyaçı qocaların idarəyə, yığıncağa, sahilə, qonşuya, bağçaya güzarı həmişə İşıqgildən düşərdi. Heç bilinmədi ki, uşağa bu adı kim verdi. Mamaça gah haray salıb qışqıran, gah da sanki yeni qədəm qoyduğu dünyaya muncuq gözlərilə baxan uşağın pambıq kimi yumşaq körpə üzündən öpüb bircə dəfə demişdi:
 
@@ -68,9 +68,9 @@ Uşağın adı İşıq qaldı ki, qaldı! Bu ad hər iki, daha doğrusu, hər ü
 
 – İşıq üçün üç-dörd metr pamazı almışam, görüm anası bəyənəcəkmi?
 
-– İşığm oyuncaqlarını əl arabasına yığ.
+– İşığın oyuncaqlarını əl arabasına yığ.
 
-Hətta, İşığm dərs kitabları haqqında söhbət başlandı. Vahid müəllim də, Zahid kişi də temalarmı tamam dəyişmişdi: yeri oldu-olmadı, tanış-yad, böyük-kiçik yanında İşıqdan elə söhbət edirdilər ki, eşidənlər belə bir şöhrətli adam ilə tanış olmağa həvəsiyirdi.
+Hətta, İşığın dərs kitabları haqqında söhbət başlandı. Vahid müəllim də, Zahid kişi də temalarmı tamam dəyişmişdi: yeri oldu-olmadı, tanış-yad, böyük-kiçik yanında İşıqdan elə söhbət edirdilər ki, eşidənlər belə bir şöhrətli adam ilə tanış olmağa həvəsiyirdi.
 
 – Qırışmal üzümə baxıb gülür. Apardığım hədiyyələrə təşəkkür eləmədən qapını göstərir: "Gedək!" Deyirəm, hara çəkirsən məni? Şəhər bağını göstərir ki, du, du, yəni "maşın gətir." Anası da görməmiş kimi, mənə etibar-zad eləmir, əlindən yerə qoymur. Ay soyuq dəyər, vay xəstələnər, filan, beşməkan... Qərəz, işə düşmüşük. Gecəmiz, gündüzümüz İşıqnan keçir.
 
@@ -88,7 +88,7 @@ Yayda, qızmar Bakı günəşinin istisindən daldalanmalı yerlərin biri, bəl
 
 Gəlin ana Zəmanət xanım da güllü sarafan əynində cəld iş görür, həm atasına, həm qayınatasına armudu stəkan, çəhrayı nəlbəkilərdə məxməri çay gətirir.
 
-Adətən belə yerdə məktəbdən, idarədən, qəzetdən, məhsuldan, səyahətdən, ya xörəkdən söhbət gedərdi. İndi işlər dəyişib, Vahid müəllim ilə Zahid kişinin qabaq-qabağa oturduğu yerdə bircə mövzu var, o da İşıq! "Bir balaca boyu var, dam dolusu toyu var!" Deyəsən, atalar bunu İşıq üçün deyiblər. İşığm indisi, yaraşığı, tərbiyəsi, söhbəti barədə, necə deyərlər, "kitab bağlanıb", babalar onun gələcəyi ilə, təhsili, ixtisası, hünərilə məşğuldurlar.
+Adətən belə yerdə məktəbdən, idarədən, qəzetdən, məhsuldan, səyahətdən, ya xörəkdən söhbət gedərdi. İndi işlər dəyişib, Vahid müəllim ilə Zahid kişinin qabaq-qabağa oturduğu yerdə bircə mövzu var, o da İşıq! "Bir balaca boyu var, dam dolusu toyu var!" Deyəsən, atalar bunu İşıq üçün deyiblər. İşığın indisi, yaraşığı, tərbiyəsi, söhbəti barədə, necə deyərlər, "kitab bağlanıb", babalar onun gələcəyi ilə, təhsili, ixtisası, hünərilə məşğuldurlar.
 
 Vahid müəllim bu fikirdədir ki, qız uşağı, özü də Vəkil kimi, Zəmanət kimi müasir gənclərin övladı gərək musiqi məktəbində oxusun, çünki bu saat musiqi hər dildə, hər yerdə inkişafdadır. Bir azərbaycanlı qızın bu sənətdə səriştə alması, Üzeyir kimi ustadın irsini öyrənib-öyrətməsi özü böyük xidmətdir, valideyn üçün fəxrdir.
 
@@ -130,7 +130,7 @@ Zahid kişi, bəlkə, özü də ehtiyat edir, uşağın soyuqlamasından qorxurd
 
 – Gedək, anan gözləyir...
 
-Qocalar arasında gizli də olsa, doğan və ağaran rəqabət ixtilafının həlli də İşığm özünə qismət oldu. Bu da, demək olar ki, bir təsadüf ucundan oldu.
+Qocalar arasında gizli də olsa, doğan və ağaran rəqabət ixtilafının həlli də İşığın özünə qismət oldu. Bu da, demək olar ki, bir təsadüf ucundan oldu.
 
 Həmişə babalarının əlindən tutub gəzən, gah Zahid kişi ilə, gah Vahid müəllim ilə gün keçirən körpə uşağın bütün istəklərinə dərhal əməl olunurdu. Oyuncaq, paltar, əyləncə, meyvə, şirni olmazdı ki, İşığa alınmasın, di gəl ki, uşaq rahat olmur, kifayətlənmirdi. Deyəsən, nəsə axtarırdı, tapa bilmirdi. Bir gün Vahid müəllim Pirşağıda neftçilərin uşaq bağçasının yanından keçəndə İşıq dayandı. Uşaqların səs-səsə verib oynaması onun xoşuna gəldi:
 
@@ -168,7 +168,7 @@ Vahid müəllim onu güc ilə uşaqlardan ayırdı:
 
 Əlac olmadı. Baba uşağı ogünkü yerə aparası oldu. İşıq bağçaya gələndə çoxdanın tanışı, yoldaşları kimi, hoppanıb-oynayan uşaqlara qarışdı. Kimsə ona bir lopatka, bir də göy vedrə verib qum daşıtdırdı. İşıq kimsədən geri qalmadı.
 
-O gündən sonra İşığı Zahid kişigilə, Vahid müəllimin bağına aparmaq çətin oldu. İşığm fikri-zikri bağçada idi: Sevdanın kuklası, Nadirin maşını, Vaqifin göy lopatkası, Almazın sputniki... Bağça uşağın gözündə böyük əyləncə və oyuncaqların, bütün şənlik və sevinclərin məkanı idi...
+O gündən sonra İşığı Zahid kişigilə, Vahid müəllimin bağına aparmaq çətin oldu. İşığın fikri-zikri bağçada idi: Sevdanın kuklası, Nadirin maşını, Vaqifin göy lopatkası, Almazın sputniki... Bağça uşağın gözündə böyük əyləncə və oyuncaqların, bütün şənlik və sevinclərin məkanı idi...
 
 Vahid müəllim ilə Zahid kişinin mübahisəsi də burada kəsildi. Onlar yəqin etdilər ki, İşıq musiqiyəmi, həkimliyə, mühəndisliyə, aqronomluğamı - hara gedir-getsin, nə ata-babasmın, nə də anasının xahişi ilə gedəcək, öz qəlbinin sədasına qulaq asacaq. Qəlbi, həvəsi haraya çağırsa, oraya gedəcək. Qəlbi də yəqin ki, əsrinin sədasını çağıracaq, zamanın ən uca, ən məşhur mahnılarını oxuyacaq. Babalarının əziz nəvələrinə ən vacib əmri və arzusu xoşbəxtlik və sağlamlıqdan başqa bir şey olmasın gərək. Qocaların hər ikisi bu mətləbi ürəyində təkrar edirdi:
 

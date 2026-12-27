@@ -33,7 +33,7 @@ Ax, necə kef çəkməli əyyam idi,
 
 Onda kı övladi-vətən xam idi.
 
-Bizlər idik xalqm inandıqları,
+Bizlər idik xalqın inandıqları,
 
 Piri hidayət deyə qandıqları.
 

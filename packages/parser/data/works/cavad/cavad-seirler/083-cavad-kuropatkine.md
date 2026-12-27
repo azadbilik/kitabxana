@@ -81,6 +81,6 @@ Ey hürriyyot, dorman sənin olindo!
 Asılmaya mohkum olan qardaşı,
 Qurtaracaq forman sənin olində!
 Yad ellordo yurok ver haqq qoluna,
-Günoşlər saç zavallınm yoluna!
+Günoşlər saç zavallının yoluna!
 
 Çakva, 1917, 20 mart

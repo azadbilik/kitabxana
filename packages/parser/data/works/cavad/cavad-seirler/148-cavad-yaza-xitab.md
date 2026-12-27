@@ -62,7 +62,7 @@ Dimdiyində ilk qan.
 Yolub yerə tökübdür
 Ağacdan yarpaqları.
 Ölmüş qurd-quş olubdur
-Qarğalarm yeməyi.
+Qarğaların yeməyi.
 Qış öyrədib onlara:
 “Q ar-qar” , “Q ar-qar” deməyi.
 Qarğa hara, qar hara?

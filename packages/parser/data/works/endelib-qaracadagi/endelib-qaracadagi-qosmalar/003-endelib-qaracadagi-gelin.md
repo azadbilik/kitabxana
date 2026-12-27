@@ -29,7 +29,7 @@ Gər yol azıb təşrif gətirsən bizə,
 Başım üstə gəlləm pişvazə, gəlin!
 
 Ey məlahət kanı, həya mədəni,
-Kərəm tək oduna yandırdm məni.
+Kərəm tək oduna yandırdın məni.
 Ömür sərf eyləyib tapardım səni,
 Allah bəla versin qanmazə, gəlin!
 
@@ -45,5 +45,5 @@ Sallam İrəvanda avazə, ğəlin!
 
 Ağlım qaçıb səni görəndən bəri,
 Səhralara düşüb olmuşam dəli,
-Payızın axın, qışm əvvəli,
+Payızın axın, qışın əvvəli,
 Gətdin Əndəlibi pərvazə, gəlin!

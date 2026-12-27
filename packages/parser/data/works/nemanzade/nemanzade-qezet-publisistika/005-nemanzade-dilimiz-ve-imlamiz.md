@@ -17,7 +17,7 @@ status: DRAFT
 
 Bu qorxu, millətini sevən her homiyyətlini düşündürsə gərəkdir. Çünki dadlı dilimizin yavaş-yavaş aşağıya doğru düşdüyünü görürüz. Sevgili dilimizin aramızdan artıq qiyməti gedir. Halbuki bu zamanda hər millət öz dilini saxlamaq üçün varını yox, canını belə fəda edir. Ne edək? Bizim bir çox işlərimiz kimi bu da böylə düşür: Qafqaziyalı, elmli iki türk yarım saata qədər öz ana dilləri ile danışsalar darıxırlar.
 
-Bir kazanlı ile bir qafqazlının beş, on dəqiqə türkcə danışa bilmələri isə çox az görünür. Yazılan da bunun kimi. Bu suç, bu təqsir hərçəndi adamlardan başqa, əql imdada varsa, böyük və bağışlanmaz təqsiri yenə bizdədir. Hər kəs bilir ki, Kazan ilə Tiflis kimi uzaq məmləkətlərin arasında yox, Bakı, Naxçıvan, Şəki kimi yaxm məmləkətlərin dilləri arasında bele az-çox bir aynlıq var.
+Bir kazanlı ile bir qafqazlının beş, on dəqiqə türkcə danışa bilmələri isə çox az görünür. Yazılan da bunun kimi. Bu suç, bu təqsir hərçəndi adamlardan başqa, əql imdada varsa, böyük və bağışlanmaz təqsiri yenə bizdədir. Hər kəs bilir ki, Kazan ilə Tiflis kimi uzaq məmləkətlərin arasında yox, Bakı, Naxçıvan, Şəki kimi yaxın məmləkətlərin dilləri arasında bele az-çox bir aynlıq var.
 
 Havanın, təbiətin, adətin bu təsiri inkar edilməz. Burası bəlli. Həm bu hal yalnız bizdə deyil, dünyanın hər tərəfində də böylədir. Ne hacət! Cənub məmləkətlərin rusları ile şimaldakılann ahəngi, şivəsi bir dərəcədəmi? İstanbullularla ərzunımlulann söyləməlibirmi? Əsla. Amma o aynlıq, bu təfavüt ile bərabər qaydada və imla, dillərinə məhəbbət sayəsində bir şəhərlilər kimi dərdləşir, anlaşırlar.
 

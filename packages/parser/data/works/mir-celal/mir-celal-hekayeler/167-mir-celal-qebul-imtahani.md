@@ -103,7 +103,7 @@ Məşədi Rəhim arxayın salsa da, qız şüursuz deyildir. Görür ki, burada 
 
 – Müəllim, qələt eləmişəm! Müəllim, məni bağışlayın!
 
-Qoca müəllim Elişi kənar stullarda əyləşdirir ki, yazsm. Özü də başqalarına mane olmamaq üçün yavaşcadan deyir:
+Qoca müəllim Elişi kənar stullarda əyləşdirir ki, yazsın. Özü də başqalarına mane olmamaq üçün yavaşcadan deyir:
 
 – Qızım, aldatmaq yolu ilə jurnalist olmaq istəyirsən?
 

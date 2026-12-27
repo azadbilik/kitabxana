@@ -356,7 +356,7 @@ Arvadın qaşları çatıldı:
 
 – Bəli, səni!
 
-Sayalınm sinəsi qalxıb-endi. O, əlini belinə qoyub köksünü irəli verdi.
+Sayalının sinəsi qalxıb-endi. O, əlini belinə qoyub köksünü irəli verdi.
 
 – Ə, Nəsib, hələ Kosaoğlu Qurban ölməyib ki, arvadı işə gedə.
 

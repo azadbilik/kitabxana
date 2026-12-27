@@ -13,19 +13,19 @@ sourceNote: >-
 status: DRAFT
 ---
 Başma döndüyüm toy adamları,
-Siz də deyin, təzə gəlin oynasm.
+Siz də deyin, təzə gəlin oynasın.
 Admı demirəm, eldən ayıbdı,
-Qəmzəsi bağrımı dələn oynasm.
+Qəmzəsi bağrımı dələn oynasın.
 
 Bir tuba boyludu, zülfləri dəstə,
 Dərdini çəkməkdən olmuşam xəstə,
 İşarət eylərəm anlayan kəsdə,
-Dostunun qədrini bilən oynasm.
+Dostunun qədrini bilən oynasın.
 
 Duman gəldi, uca dağı bürüdü,
 Yar qəhri çəkməkdən canım çürüdü,
 Bu məclisdə əyləşənin biridi,
-Yaşmağm altmdan gülən oynasm.
+Yaşmağm altından gülən oynasın.
 
 Dostlar arasında hey ola düzlük,
 Olmaya xayınlıq, həm ikiüzlük,

@@ -63,7 +63,7 @@ Miss Hannanın bu sözləri mənə dərin bir təsir bağışladı, mənim də h
 
 – Doğrudur, gözəl Hanna, – dedim. – Mən birinci olaraq səni uşaqlıqdan gəncliyə yeni qədəm qoyan bir qız libasında görmüşdüm. Yenə də mən sənə baxanda haman libası, haman Hamanı, haman dəqiqələri xatırlayıram.
 
-Mənim bu sözlərm sanki qızı haman bəhs etdiyim anlara, haman dəqiqələrə qaytardı, o mənim əllərimdən tutaraq soruşdu:
+Mənim bu sözlərin sanki qızı haman bəhs etdiyim anlara, haman dəqiqələrə qaytardı, o mənim əllərimdən tutaraq soruşdu:
 
 – Söylə! Söylə! Sən o libası harada görmüşdün?
 

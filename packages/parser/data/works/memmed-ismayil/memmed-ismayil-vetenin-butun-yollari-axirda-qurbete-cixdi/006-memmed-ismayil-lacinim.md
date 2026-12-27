@@ -11,7 +11,7 @@ order: 6
 sourceNote: 'https://www.kitabxana.net/files/books/file/1351957154.pdf#page=67'
 status: DRAFT
 ---
-Laçınm, Laçınım- kəsilən əlim,
+Laçının, Laçınım- kəsilən əlim,
 Düşmən caynağında yetim gözəlim.
 Yolmu var, yanına hayandan gəlim?!
 Laçınım, Laçınım, yaralı quşum,

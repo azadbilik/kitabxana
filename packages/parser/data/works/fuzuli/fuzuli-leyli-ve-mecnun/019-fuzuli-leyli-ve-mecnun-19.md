@@ -289,7 +289,7 @@ Axır niyə eylədin cüdalıq?
 Əvvəl niyə eylədin məni məst,
 İzhari-məhəbbət ilə pabəst?
 
-Axır nə üçün xumarə saldm,
+Axır nə üçün xumarə saldın,
 Bu möhnəti-intizarə saldın?
 
 Saldın dili-zarə nari-firqət,

@@ -48,7 +48,7 @@ Qız çıxdı, dev gördü, paho, bı bir qızdı ki, yimə, işmə bının xət
 
 Qız başına gələn əhvalatı devə söylədi. Dev dedi:
 
-– Neynəy, ne istəsən bırda var. Sən ol mənim bacım, mən də olum sənin qardaşm. Sən otur bırda, mən hər gün gedərəm avlaram, quşdaram, gətirrəm dolanarıx.
+– Neynəy, ne istəsən bırda var. Sən ol mənim bacım, mən də olum sənin qardaşın. Sən otur bırda, mən hər gün gedərəm avlaram, quşdaram, gətirrəm dolanarıx.
 
 Qız səvinip xörəyi çəkdi, yedilər, işdilər. Dev bir tərəfdə, qız da bir tərəfdə yatıp gecəni sabah elədilər.
 

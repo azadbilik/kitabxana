@@ -19,7 +19,7 @@ Dərdi-hicran çarəsi hərçənd bildim səbr imiş,
 Neyləyim, billah, bu deryanın kenan yoxdu, yox!
 Leyli! Leyli! - söyleyib çoxlar deyir kim, aşiqəm,
 Leyk Mecnun tək onun bir dağdan yoxdu, yox!
-Her xəzanm bir bahan onsuz olmaz, olmasm,
+Her xəzanın bir bahan onsuz olmaz, olmasın,
 Bu çöl olmuş gülistanın, bir bahan yoxdu, yox!
 Gülləri, bülbülləri, abü havası çox gözəl,
 Heyfkimi, bu gülşənin birgülüzan yoxdu, yox!

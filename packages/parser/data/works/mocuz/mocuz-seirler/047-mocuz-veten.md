@@ -19,7 +19,7 @@ Xəsü xaşak basıb gülşəni, güllər saralıb,
 Niyə bu halə qalıb bəs bu gülüstani-vətən?
 Nə yatıbsan, ayıl, ey milləti-biçarə, ayıl!
 Satır axır vətəni düşmənə əyani-vətən.
-Dərü divanm qan eyləyib əlvan, ey dad!
+Dərü divanın qan eyləyib əlvan, ey dad!
 Nə qəməngizdi, ya rəb, bu şəbustani-vətən!
 Balişi-tazə qoyub başını naz eyləmə, dur,
 Sürünü qurd dağıdar yuxlasa çobani-vətən!

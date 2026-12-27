@@ -21,7 +21,7 @@ Daxi nə yaşınmaq, nə bürünmek, nə utanmaq?
 Bəsdir bu dayanmaq!
 
 Allaha şükür, lale yanağında eyib yox,
-Dişində, dəhanində, dodağmda eyib yox…
+Dişində, dəhanində, dodağında eyib yox…
 Bir zorreco zülfündə, buxağında eyib yox,
 Qaşında, gözündə, qabağında eyib yox,
 Daxi ne yaşınmaq, ne bürünmək, ne utanmaq?

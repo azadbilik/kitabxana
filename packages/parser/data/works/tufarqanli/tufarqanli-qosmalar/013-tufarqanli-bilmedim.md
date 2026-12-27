@@ -18,7 +18,7 @@ Bir yorğun ovçuydum, tuta bilmədim,
 Ovum qarlı dağlar aşdı da getdi.
 
 Yaxşı olar el içində qul adı,
-Çeşmim yaşı yar qapısm suladı.
+Çeşmim yaşı yar qapısın suladı.
 Könül quşu göydə qanad buladı,
 Qırdı şikar bəndin, uşdu da getdi.
 

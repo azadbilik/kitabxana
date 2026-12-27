@@ -86,7 +86,7 @@ Abbas başını tovladı:
 
 – Yoldaş, sənə, elə sənin kimilərə cavab verəcəyəm, bir toxda! Nə, nə deyəcəkdim? Heyətimiz qətnamə verib, demək ki, heç nəm-nüm olmaz. Kim razı deyilsə, buyurub, gedib yata bilər. Hansı ki onun barəsində heyət qəti ölçü götürməli, necə ki nizamnamə üzrə bədihidir. Əməli katib bu sözləri qurtarmamış "heyət məzbətəsini" oxumağa başladı:
 
-"1932-ci sənəsi səfər ayınm 15-də Çirdəxan kəndi nəzdində yaşayan gənclər özəyi heyətinin iclası ümumisi vaqe olur:
+"1932-ci sənəsi səfər ayının 15-də Çirdəxan kəndi nəzdində yaşayan gənclər özəyi heyətinin iclası ümumisi vaqe olur:
 
 Sədr: Mehdiqulu Elatov.
 

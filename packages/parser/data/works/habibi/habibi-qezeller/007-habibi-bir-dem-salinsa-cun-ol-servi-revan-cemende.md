@@ -32,7 +32,7 @@ Dövri-zaman içində görmədi bir bəşər heç
 Səncileyin pəri-rux, huri-cinan çəməndə.
 
 Şol tiri-qamətini sərvi görürsə doğru,
-Qaşm kimə əgilür, olur kəman çəməndə.
+Qaşın kimə əgilür, olur kəman çəməndə.
 
 Məşuqə eyni sənsən, ey eşq əri Həbibi,
 Gərçəksən aşiqanə ol canfəşan çəməndə.

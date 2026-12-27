@@ -57,7 +57,7 @@ Adil Nuşrəvana dedin, nə dedi?
 *Qasid*
 Buyurdu sərdara, neçə sərhəngə,
 Əmir-üməraya, pişvazi-cəngə,
-Qul adma satm Hində, Firəngə,
+Qul adma satın Hində, Firəngə,
 Ya atm dəryayi-ümmana dedi.
 
 *Dilqəm*

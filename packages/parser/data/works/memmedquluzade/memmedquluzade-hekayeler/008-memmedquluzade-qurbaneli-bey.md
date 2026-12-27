@@ -19,7 +19,7 @@ Kənddə şuriş düşdü. Kənd əhlindən bu gün çöl işinə gedən olmadı
 
 Pristavın həyətinə adam əlindən girmək mümkün deyildi və katda, yasovul və qlava mirzələrindən savayı həyətə girmək heç kəsə izn verilmirdi.
 
-Pristavın həyətində it yiyəsini tanımırdı. Səsdən və qiylü-qaldan qulaq tutulurdu: bir yanda quzular mələyirdi, bir yanda qıçları bağlı cücə və toyuqlar bağırırdılar, bir yanda qlavaların atları kişnəyirdilər. Bir tərəfdən pristavın qulaqları uzun tulaları gah qlavanm üstünə atılıb "haff' eləyirdilər, gah katdanm üstünə tullanıb "haff' eləyirdilər. Hərdən bir pristavın arvadı balkona çıxıb nazik səslə çığırırdı: "tişe"; yəni "yavaş". Və sonra genə girirdi içəri.
+Pristavın həyətində it yiyəsini tanımırdı. Səsdən və qiylü-qaldan qulaq tutulurdu: bir yanda quzular mələyirdi, bir yanda qıçları bağlı cücə və toyuqlar bağırırdılar, bir yanda qlavaların atları kişnəyirdilər. Bir tərəfdən pristavın qulaqları uzun tulaları gah qlavanın üstünə atılıb "haff' eləyirdilər, gah katdanm üstünə tullanıb "haff' eləyirdilər. Hərdən bir pristavın arvadı balkona çıxıb nazik səslə çığırırdı: "tişe"; yəni "yavaş". Və sonra genə girirdi içəri.
 
 Pristavın aşpazları, bellərində ağ önlük hərdənbir həyətə çıxıb qlavanın birinə deyirdi:
 
@@ -61,11 +61,11 @@ Bəy bir ah çəkəndən sonra hər ikisi girdi içəri.
 
 Bir az keçdi, mahal həkimi gəldi, sud pristavı gəldi, iki uçitel gəldi, genə bir əfsər* arvadı ilə gəldi, genə bir özgə həkim arvadı ilə gəldi.
 
-Bir az keçdi genə qaçaqaç düşdü; dedilər "naçalnik gəlir". Qlavaların biri at üstə çaparaq gəlib özünü saldı yerə və həyətə soxulub qaçdı xanımm qabağına və çığırdı:
+Bir az keçdi genə qaçaqaç düşdü; dedilər "naçalnik gəlir". Qlavaların biri at üstə çaparaq gəlib özünü saldı yerə və həyətə soxulub qaçdı xanımın qabağına və çığırdı:
 
 -     Naçalnik idyot.
 
-Xanım bir girdi içəri, bir çıxdı balkona. Qonaqlar da çıxdılar həyətə və qaçdılar qapıya. Tappıltı, şaqqıltı və çığır-bağır, qoyma, dinmə, çəkil, gəl, get... axırda bir yoğun çinovnik girdi həyətə, yeridi xanıma tərəf, sol əli ilə börkünü çıxardıb sağ əlini uzatdı xanıma və xanımm əlini öpüb qonaqlarla bir-bir əl-ələ verib qalxdı balkona və girdi otağa.
+Xanım bir girdi içəri, bir çıxdı balkona. Qonaqlar da çıxdılar həyətə və qaçdılar qapıya. Tappıltı, şaqqıltı və çığır-bağır, qoyma, dinmə, çəkil, gəl, get... axırda bir yoğun çinovnik girdi həyətə, yeridi xanıma tərəf, sol əli ilə börkünü çıxardıb sağ əlini uzatdı xanıma və xanımın əlini öpüb qonaqlarla bir-bir əl-ələ verib qalxdı balkona və girdi otağa.
 
 Naçalnikdən sonra genə bir neçə qonaq gəldi. Bunların da bır neçəsi arvadları ilə gəlmişdilər.
 
@@ -153,7 +153,7 @@ Bəy papirosunu ağzına alıb Kərbəlayı Qasıma işarə elədi. Kərbəlayı
 
 -    Axmaq oğlu, axmaq, bə sən niyə yallı getmirsən? Kərbəlayı Qasım başını əydi aşağı və dedi:
 
--    Ay ağa, mən qocalmışam. Daha mənə yallı getmək yaraşmaz. Bəy papirosunu göyə üfləyib yapışdı Kərbəlayı Qasımm çiynindən və çəkə-çəkə apardı yallı gedənlərin yanına və dedi:
+-    Ay ağa, mən qocalmışam. Daha mənə yallı getmək yaraşmaz. Bəy papirosunu göyə üfləyib yapışdı Kərbəlayı Qasımın çiynindən və çəkə-çəkə apardı yallı gedənlərin yanına və dedi:
 
 -   Yapış, heyvan balası, heyvan! Yoxsa vallah döyə-döyə səni öldürərəm!
 
@@ -181,11 +181,11 @@ Naçalnik Qurbanəli bəyə cavab verdi ki, Kərbəlayı Qasım qanmır, avamdı
 
 - Necə qanmır? Çox yaxşı qanır. O məgər qanmır ki, çaxır üzümdən qayrılır? Çox əcəb qanır. Ancaq biqeyrətdi, onun üçün içmir.
 
-Yarım saata kimi ağalar və xanımlar çay içməyə və söhbətə məşğul oldular. Kəndlilər də yallı gedirdilər. Xanımlarm biri hərdənbir əllərini basırdı qulaqlarına və ərinə şikayət edirdi ki, "zurnanın səsindən az qalır qulaqlarım tutulsun". Pristav xanımın gileyini başa düşəndən sonra toyçulara çığırdı ki, daha çalmasınlar. Toyçular sakit oldular.
+Yarım saata kimi ağalar və xanımlar çay içməyə və söhbətə məşğul oldular. Kəndlilər də yallı gedirdilər. Xanımların biri hərdənbir əllərini basırdı qulaqlarına və ərinə şikayət edirdi ki, "zurnanın səsindən az qalır qulaqlarım tutulsun". Pristav xanımın gileyini başa düşəndən sonra toyçulara çığırdı ki, daha çalmasınlar. Toyçular sakit oldular.
 
 Toyum səsi kəsilcək Qurbanəli bəy üzünü toyçulara çöndərib çığırdı.
 
--    Ədə, çalm, namərdlər!
+-    Ədə, çalın, namərdlər!
 
 Pristav bəyə dedi ki, toyun səsi xanımlara xoş gəlmir, qoy çalmasınlar. Qurbanəli bəy durdu ayağa, pristava dedi:
 
@@ -257,7 +257,7 @@ Bu qayda ilə ağaların və xanımların bir-bir sağlığına içdilər. Hər 
 
 Qonaqların hamısının sağlığına içəndən sonra qonaqlar başladılar Qurbanəli bəyin sağlığına içməyə. Xanımlar bir-bir stəkanlarını uzadıb vurdular bəyin stəkanına. Qurbanəli bəy şadlığından az qaldı özündən getsin. Qonaqların hamısı bəyin sağlığına içəndən sonra bəy stəkanı yuxan qalxızıb dedi:
 
--   Ağalar və xanımlar! Siz ki, mənim sağlığıma içdiniz, qurban olsun sizə mənim canım. Mən ölənə kimi bu günü yadımdan çıxarmanam. Amma, ağalar, mənim sizdən bir xahişim var. Mən ölüm, mənim sözümü yerə salmayın. Mən sizin hamınızı sabah öz evimə qonaq təklif eləyirəm. Vallah, billah, atamın goru haqqı, mən bilmirəm necə sizin xəcalətinizdən çıxım?! Mən lap əriyib yerə girirəm ki, bu qədər xanım mənim sağlığıma içsin. Mən nəyəm ki, bu qədər xanım mənim sağlığıma içsin? Mən bu xanımların ayağınm torpağı da ola bilmənəm. Vallah, billah, atamın goru haqqı sabah bizə qonaq gəlməsəniz, mən özümü öldürərəm. Mən istəyirəm sizə qulluq eləyim. Mən istəyirəm sizə nökərçilik eləyim. Sabah bizə gəlməsəniz, mən bu xəncəli soxaram qarnıma. Cənab naçalnik, səndən də çox təvəqqə eləyirəm, ay xanım, səndən də təvəqqə eləyirəm. Əfsər ağadan da eləyirəm. Anna İvanovna, qurban olsun sənə mənim canım, səndən də təvəqqə eləyirəm. Ağalar, xanımlar! Hamınızdan təvəqqə eləyirəm. Hər kəs gəlməsə, namərddi. Aman günüdü, özümü öldürərəm! Qurban olsun sizə mənim canım. Sağ olsun xanımlar. Urra! Urra!
+-   Ağalar və xanımlar! Siz ki, mənim sağlığıma içdiniz, qurban olsun sizə mənim canım. Mən ölənə kimi bu günü yadımdan çıxarmanam. Amma, ağalar, mənim sizdən bir xahişim var. Mən ölüm, mənim sözümü yerə salmayın. Mən sizin hamınızı sabah öz evimə qonaq təklif eləyirəm. Vallah, billah, atamın goru haqqı, mən bilmirəm necə sizin xəcalətinizdən çıxım?! Mən lap əriyib yerə girirəm ki, bu qədər xanım mənim sağlığıma içsin. Mən nəyəm ki, bu qədər xanım mənim sağlığıma içsin? Mən bu xanımların ayağının torpağı da ola bilmənəm. Vallah, billah, atamın goru haqqı sabah bizə qonaq gəlməsəniz, mən özümü öldürərəm. Mən istəyirəm sizə qulluq eləyim. Mən istəyirəm sizə nökərçilik eləyim. Sabah bizə gəlməsəniz, mən bu xəncəli soxaram qarnıma. Cənab naçalnik, səndən də çox təvəqqə eləyirəm, ay xanım, səndən də təvəqqə eləyirəm. Əfsər ağadan da eləyirəm. Anna İvanovna, qurban olsun sənə mənim canım, səndən də təvəqqə eləyirəm. Ağalar, xanımlar! Hamınızdan təvəqqə eləyirəm. Hər kəs gəlməsə, namərddi. Aman günüdü, özümü öldürərəm! Qurban olsun sizə mənim canım. Sağ olsun xanımlar. Urra! Urra!
 
 Bəy stəkanı çəkdi başına. Naçalnik siğarı damağına salıb, üzünü tutdu pristavın xanımına və dedi:
 

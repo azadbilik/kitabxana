@@ -29,7 +29,7 @@ Müəllif mənim diqqətimi, təəccübümü görüb izah etdi:
 
 – Bəli, qısadır, qısa da olmalıdır. Çünki çoban düzlərdə çox gəzir, ayaqları inkişaf edib uzanır, amma əlləri ki, çox hərəkət eləmir, ona görə qısadır. Gövdəsi də havada çox olmağından yumrulaşır, yuvarlaq olur...
 
-Mən çobanın kəmərdən yuxarı hissəsinə bir də diqqətlə baxdım. Orada müəyyən sifət, sima görə bilmədim. Dağımq saçlar arasmda co-rat yemişinə oxşayan yarımyumru bir şey var idi:
+Mən çobanın kəmərdən yuxarı hissəsinə bir də diqqətlə baxdım. Orada müəyyən sifət, sima görə bilmədim. Dağımq saçlar arasında co-rat yemişinə oxşayan yarımyumru bir şey var idi:
 
 – Bu başdır?
 

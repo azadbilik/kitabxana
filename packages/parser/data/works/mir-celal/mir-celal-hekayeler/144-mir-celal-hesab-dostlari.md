@@ -234,7 +234,7 @@ Bütün bu tənqid və bədgümanlığı ilə bərabər İzzət ərinin yadına 
 
 ### 4
 
-Məlikzadə naharını yeyib axşam istirahətinə hazırlaşırdı ki, qapının zəngi səsləndi. Gələn ucaboy, ortayaşlı, qızıldişli bir qadm idi. O, salam verib, ərklə əlini ev sahibinə tərəf uzatdı. Məlikzadə yaxşı tanımasa da, yaxın yoldaş ailələrindən olduğunu güman edib görüşdü, qonağa yer göstərdi, "haradasa görmüşəm", - deyə, xəyalından keçirdisə də, yadına sala bilmədi.
+Məlikzadə naharını yeyib axşam istirahətinə hazırlaşırdı ki, qapının zəngi səsləndi. Gələn ucaboy, ortayaşlı, qızıldişli bir qadın idi. O, salam verib, ərklə əlini ev sahibinə tərəf uzatdı. Məlikzadə yaxşı tanımasa da, yaxın yoldaş ailələrindən olduğunu güman edib görüşdü, qonağa yer göstərdi, "haradasa görmüşəm", - deyə, xəyalından keçirdisə də, yadına sala bilmədi.
 
 İzzət qırmızı sumkasmı stul başından asıb oturdu və oturan kimi sözə başladı:
 

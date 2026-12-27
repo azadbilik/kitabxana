@@ -14,10 +14,10 @@ status: DRAFT
 ---
 Baxgilən fələyin ruzigarına,
 Əyyam xoş keçəndə dövran gülərmiş.
-Bəhrəli çağlarda, məhsul aymda,
+Bəhrəli çağlarda, məhsul ayında,
 Bağı bar verəndə bağban gülərmiş.
 
-Bir baxtm yatıban bir ucalanda,
+Bir baxtın yatıban bir ucalanda,
 Tülək-tərlan olub, sar ov çalanda,
 Məsəldi deyərlər: qurd qocalanda,
 Tülkü meydan açıb, dovşan gülərmiş.

@@ -118,7 +118,7 @@ Ağ-ban evim şundan keçmiş gördünmi, degil mana Qara başım qurban olsun, 
 Ölmüşmiydin, yitmişmiydin, a Qazan!
 Qanda gəzərdin, nerədəydin, a Qazan!
 Dün yoq, ötəki gün evin bundan keçdi,
-Qarıcıq anan qara dəvə boynmda asılu keçdi.
+Qarıcıq anan qara dəvə boynunda asılu keçdi.
 Qırq incə bellü qızıyla halalın, - Boyı uzun Burla xatun ağlayuban şundan keçdi. Qırq yigidlən oğlun Uruz başı açuq, yalın ayaq kafirlərin yanınca tutsaq getdi.
 Tavla-tavla şahbaz atların kafir binmiş,
 Qatar-qatar qızıl dəvələrin kafir yetmiş,
@@ -209,7 +209,7 @@ Andan ayıtdı:
 Tavla-tavla bağlananda atuma yazıx!
 Qartaş deyü; saqlayanda yoldaşıma yazıx!
 
-Yumruğmda talbmanda şahin quşuma yazıx! Yetər ilə tutanda tazıma yazıx!
+Yumruğunda talbmanda şahin quşuma yazıx! Yetər ilə tutanda tazıma yazıx!
 Bəgligə doymadın özümə yazıx!
 Yigitliginə usanmadın canıma yazıx! - dedi, yumru-yumru ağladı, yanıq cigərcigini dağladı.
 
@@ -243,7 +243,7 @@ Boyı uzun Burla xatunı gətürüb durur, - bizimdir!
 - Qırq yigidlən oğlun Uruzı gətürmiş, - bizimdir! Tavla-tavla şahbaz atların,
 qatar-qatar dəvələrin gətürmişiz, - bizimdir.
 Qancıq ananı gətürmişiz, - bizimdir!
-Sana verməziz, Yayxan Keşiş oğlma verəriz, Yayxan Keşiş oğlmdan oğlı doğar,
+Sana verməziz, Yayxan Keşiş oğlma verəriz, Yayxan Keşiş oğlundan oğlı doğar,
 Biz anı sana ğarım qoruz, - dedilər.
 Böylə digəc Qarıcıq çobanın acığı tutdı, dodaqları təpsərdi.
 Çoban aydır:
@@ -268,7 +268,7 @@ Kafir aydır:
 
 gin qardaşı Qaragünə çapar yetdi “Çal qılıcın, qardaş Qazan, yetdim!” - dedi.
 Bunun ardınca, görəlim, kimlər yetdi:
-Dəmir qapu Dərvənddəki dəmür qapuyı dəpüb alan, altmış tutam ala göndərinin ucmda ər bögürdən Qıyan Selcik oğlı Dəli Dondar çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” -dedi.
+Dəmir qapu Dərvənddəki dəmür qapuyı dəpüb alan, altmış tutam ala göndərinin ucunda ər bögürdən Qıyan Selcik oğlı Dəli Dondar çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” -dedi.
 Bunun ardınca, xanım, görəlim, kimlər yetdi: Həmidlən Mərdin qalasın dəpüb yıqan, dəmür yaylı Qıpcaq Məlikə qan qusduran, gəlübən Qazanın qızın ərliklə alan, Oğuzun aq saqallu qocaları görəndə ol yigidi təhsinləyən, al mahmuzı şalvarlı, atı bəhri xotazlı Qaragünə oğlı Qara Budaq çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
 Bunun ardınca, görəlim, xanım, kimlər yetdi: Dəstursuzca Bayındır xanın yağısın basan, altmış bin kafirə qan qusduran, ağ-boz atının yelisi üzərində qar durduran Qəflət qoca oğlu Şir Şəmsəddin çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
 Bunun ardınca görəlim, xanım, kimlər yetdi: Parasarın Bayburd hasarından parlayub uçan, apalaca gərdəginə qarşu gələn, yedi qızın umudı, Qalın Oğuz imrəncəsi, Qazan bəgün inağı, Boz ayğırlu Beyrək çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
@@ -278,7 +278,7 @@ Bunun ardınca, görəlim, kimlər yetdi:
 Varıban Peyğəmbərin yüzini görən, gəlübəni Oğuzda səhabəsi olan, acığı tutanda bıqlarından qan çıqan, Bığı qanlu Bügdüz Əmən çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
 -« s§iä gÄf»®-
 Bunun ardınca, görəlim, kimlər yetdi:
-Kafirləri it ardına bıraqıb xorlayan, eldən çıqub Ayğır gözlər suymdan at yüzdürən, əlli yedi qalanın kilidin alan, Ağ Məlik Çeşmə qızın nikah edən Sofi Sandal Məlikə qan qusduran, qırq cübbə bürinüb otuz yedi qala bəginin məhbub qızlarını çalub bir-bir boynın qucan, yüzində-dodağında öpən İlək qoca oğlı Alp Ərən çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
+Kafirləri it ardına bıraqıb xorlayan, eldən çıqub Ayğır gözlər suyundan at yüzdürən, əlli yedi qalanın kilidin alan, Ağ Məlik Çeşmə qızın nikah edən Sofi Sandal Məlikə qan qusduran, qırq cübbə bürinüb otuz yedi qala bəginin məhbub qızlarını çalub bir-bir boynın qucan, yüzində-dodağında öpən İlək qoca oğlı Alp Ərən çapar yetdi: “Çal qılıcın, ağam Qazan, yetdim!” - dedi.
 Sayılmaqla Oğuz bəgləri tükənsə olmaz. Həp yetdilər. Arı sudan abdəst aldılar. Ağ alınların yerə qodılar. İki rükət namaz qıldılar. Adı görklü Məhəmmədə salavat gətürdilər. Bitəkəllüf kafirə at saldılar, qılıc çaldılar. Gumbur-gumbur naqaralar dögildi. Burması altun tuc borılar çalındı.
 Ol gün cigərində olan ər yigitlər bəlürdi. Ol gün müxənnətlər sapa yer gözətdi. Ol gün bir qiyamət savaş oldı, meydan dolu baş oldı. Başlar kəsildi top kibi. Şahbaz-şahbaz atlar yügürdi, nalı düşdi. Ala-ala göndərlər süsildi. Qara polat uz qılıclar çalındı, yalmanı düşdi. Üç yeləkli qayın oqlar atıldı, dəmrəni düşdi. Qiyamətin bir güni ol gün oldı. Bəg nökərindən, nökər bəgindən ayrıldı.
 Daş Oğuz bəgləriylə Dəli Dondar sağdan dəpdi. Cılasun

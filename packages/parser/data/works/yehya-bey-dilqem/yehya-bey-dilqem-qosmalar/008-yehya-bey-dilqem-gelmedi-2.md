@@ -34,6 +34,6 @@ Bilməm nədən gördü o bivəfalıq,
 Kəmlütf oldu, şirin sözlüm gəlmədi.
 
 Gözüm qaldı onun hindu xalında,
-Hilal qaşlarında, mah camalmda,
-Onun təki bivəfanm yolunda,
+Hilal qaşlarında, mah camalında,
+Onun təki bivəfanın yolunda,
 Dilqəməm, canımı üzdüm gəlmədi.

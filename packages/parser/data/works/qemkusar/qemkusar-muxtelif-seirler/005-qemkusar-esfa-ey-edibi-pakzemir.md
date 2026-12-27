@@ -18,7 +18,7 @@ Fikrini tutdu bir sükuti-əmiq!
 
 Güi saçıb pişkahı-rabində
 Gərçe Qafqaziya əlvida eylor!
-Səni həqq saxlasm penahmdo
+Səni həqq saxlasın penahmdo
 Gy ədibi-müxalisətpərvər!
 
 Gerçe gül soldı... itdi fesli-bahar!

@@ -24,6 +24,6 @@ Bir muyun üzülsə, canım üzülər.
 Zəlzələsi al-Osmana yetişər.
 
 Abbas deyər: Pərim niqabı atdı,
-Camalm göstərdi, günü yubatdı.
+Camalın göstərdi, günü yubatdı.
 Ağ üzdə xalların Misri-nabatdı,
 Səkkiz cənnəti-rizvana yetişər.

@@ -30,7 +30,7 @@ Gəldiyev işini elə qurmaq istəyirdi ki, əlinin altındakılar "yumurta yük
 
 Gəldiyev aşağı işçilərin sözünə fikir vermirdi. Çünki onlardan heç bir təhlükə gözləmirdi. Fikri həmişə yuxarıda böyüklərdə idi. İnanmışdı ki: "Qulluq işində, adamı yıxan-tikən sədrin, naçalnikin bir qırmızı qoludur".
 
-Ona elə gəlirdi ki, bu qəzet, tənqid, yoxlama-filan hamısı əvvəlcədən "böyüklər yanmda aşı bişirilmiş adamlar üçündür. Allah dəymeyənə, bəndə nə eləyəcək". Gəldiyevin qənaəti bu idi. İndiyə qədər də bu etiqadla işləmişdi. Hələlik ziyan görməmişdi.
+Ona elə gəlirdi ki, bu qəzet, tənqid, yoxlama-filan hamısı əvvəlcədən "böyüklər yanında aşı bişirilmiş adamlar üçündür. Allah dəymeyənə, bəndə nə eləyəcək". Gəldiyevin qənaəti bu idi. İndiyə qədər də bu etiqadla işləmişdi. Hələlik ziyan görməmişdi.
 
 Rayonda bir hadisə oldu. Ondan sonra Gəldiyevin gözlərindən pərdə çəkildi. Etiqadları da altına su düşən divar kimi uçulub töküldü.
 
@@ -136,7 +136,7 @@ Gəldiyev onu qorxutdu, aldatmaq istədi: "Uşağın ola-ola mən sənlə birlə
 
 Zoya aldanmadı. Gəldiyevi o yana-bu yana dartışdıranda öz abırından partiyadan qovulmağından qorxub övlad haqqı verməyi boynuna aldı, amma heç uşağın üzünə də baxmadı. Onun qız və ya oğlan olduğunu soruşanda Gəldiyevin başından ağrı tuturdu: "Nə bilim nə zəhrimardır".
 
-Zoyanı görmək, o barədə bir söz eşitmək, ya ata olduğunu xatırlamaq Gəldiyevə cəhənnəm əzabmdan ağır idi: "Gözüm görməz, qulağım eşitməz. Bərkə qalanda ayda iyirmi-otuz manat ağzına ataram. Tələbə adamam, özüm nə alıram, ona nə verim... Bir-iki ildən sonra rədd olub gedər, başımdan açılar. Yoxsa mən, otvetstvenni qulluqda girli pul aldıqca o fahişə (Gəldiyev Zoyanı həmişə bu ad ilə xatırlardı.) buradan tərpəşınəyəcək, qohum-əqrəbasını da çağırıb yanına yığacaq ki, gəlin bir axmaq adam tora salmışam. Gəlin yeyək, dalısınca da söyək!.. Bu əxlaqsızlar mənim pulum ilə kef edəcəklər... Bu da zaqundu, a kişi?..".
+Zoyanı görmək, o barədə bir söz eşitmək, ya ata olduğunu xatırlamaq Gəldiyevə cəhənnəm əzabından ağır idi: "Gözüm görməz, qulağım eşitməz. Bərkə qalanda ayda iyirmi-otuz manat ağzına ataram. Tələbə adamam, özüm nə alıram, ona nə verim... Bir-iki ildən sonra rədd olub gedər, başımdan açılar. Yoxsa mən, otvetstvenni qulluqda girli pul aldıqca o fahişə (Gəldiyev Zoyanı həmişə bu ad ilə xatırlardı.) buradan tərpəşınəyəcək, qohum-əqrəbasını da çağırıb yanına yığacaq ki, gəlin bir axmaq adam tora salmışam. Gəlin yeyək, dalısınca da söyək!.. Bu əxlaqsızlar mənim pulum ilə kef edəcəklər... Bu da zaqundu, a kişi?..".
 
 Bunlara görə idi ki, Gəldiyev təhsilə getdiyini səsə salmadı. Bir gün hesabdarı çağırıb açarlan verdi, ezam kağızım göstərib, öz haqq-hesabını yazdırdı. Axşam yatacağını, çamadanını icraiyyə komitəsinin maşınına qoyub, birbaş Yevlaxa sürdürdü...
 

@@ -29,6 +29,6 @@ Bir səs duydum, qələm əldən düşüncə,
 - Həp bənim çün vursun qəlbin ölüncə!..
 ... Bayılmışdım... durdum, gördüm ki, həp sən,
 Sən imişsən, bana badə içirtən!..
-Nerdə idin, cənnətm idir məkamn?!
+Nerdə idin, cənnətin idir məkamn?!
 Mələkmisən, nə dadlıdır lisamn?!
 1916, Batum, 25 yanvar

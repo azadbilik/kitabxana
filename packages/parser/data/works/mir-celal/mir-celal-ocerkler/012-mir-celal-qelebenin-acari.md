@@ -12,7 +12,7 @@ order: 12
 sourceNote: 'https://www.preslib.az/az/elibrary/ebook/K5V4OFBe'
 status: DRAFT
 ---
-" Toxucu sənayenin zərbəçi briqadası - Qasım İsmayılov kolxozçuları pambıq planını noyabrm 5-nə 100 prosent ödəmişdir. İllik planı 25 prosent artıq yerinə yetirmək üçün tarlalarda hücum gedir. Rayona qızıl bayraq ana südü kimi halaldır..."
+" Toxucu sənayenin zərbəçi briqadası - Qasım İsmayılov kolxozçuları pambıq planını noyabrın 5-nə 100 prosent ödəmişdir. İllik planı 25 prosent artıq yerinə yetirmək üçün tarlalarda hücum gedir. Rayona qızıl bayraq ana südü kimi halaldır..."
 
 Siz, səhərin sərinliyində bu xəbəri qəzet sütunlarında şirin-şirin oxuyub düşünürsünüz:
 
@@ -26,7 +26,7 @@ Borsunlu kolxozçuları adından komsomolçu İslam danışır. O, kənddə part
 
 – Yoldaşlar, - deyir, - 163000 kiloya qarşı, 163640 kilo yığmışıq. 2 gün artıq işləyərək, 7000 kilo əlavə toplamışıq.
 
-Badyaqov 8000 put təmiz pambıq yığıldığım söyləyir... Natiqlərin ağzından rəqəmlər tökülür, bu rəqəmlərin hamısmda kəskin mübarizələr oxunur. Lakin bolşeviklər qələbə rəqəmləri eşitməyə alışmışlar. Biz köhnə feodal qalıqlı ölkəmizi ağır sənaye ölkəsinə çeviririk. Kəndlini traktora, SSRİ-ni avtomobilə əyləşdiririk.
+Badyaqov 8000 put təmiz pambıq yığıldığım söyləyir... Natiqlərin ağzından rəqəmlər tökülür, bu rəqəmlərin hamısında kəskin mübarizələr oxunur. Lakin bolşeviklər qələbə rəqəmləri eşitməyə alışmışlar. Biz köhnə feodal qalıqlı ölkəmizi ağır sənaye ölkəsinə çeviririk. Kəndlini traktora, SSRİ-ni avtomobilə əyləşdiririk.
 
 Mehralı əlində teleqram danışıq kürsüsündə görünür. "Mərkəzi Komitə Qasım İsmayılov rayon partiya təşkilatını, komsomolçularını, kolxozçularını və əməkçilərini, ölkəmizin pambıq asılılığından qurtarması yolunda qəhrəmanca mübarizə etdikləri üçün təbrik edir. Yoldaşlar, sürəti əskiltməyin!" Teleqram gurultulu alqışlarla qarşılanır. Bolşevik ştabının təbriki kolxozçularda yeni mübarizə hissi, döyüş ehtirası doğurur. Mehralı gələcək hayındadır. O, sakitliyi bərpa edib, diqqətləri yığır.
 

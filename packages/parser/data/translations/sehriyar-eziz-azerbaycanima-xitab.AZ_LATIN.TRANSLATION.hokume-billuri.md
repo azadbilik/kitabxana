@@ -14,7 +14,7 @@ Fədakarlıq günüdür qalx, anam Azərbaycan!
 Ey min-min bəlalara sinə gərib, mərd duran,
 Ey düşmənlər önündə qaya kimi sərt duran.
 Ömrünü, taleyini bəxş edən tufanlara,
-Ahm dağlara düşsün, göz yaşm dumanlara.
+Ahm dağlara düşsün, göz yaşın dumanlara.
 Ey məhəbbət, ey ülfət məskəni məğrur Vətən!
 
 Gözü yolda, yaralı, həsrət anam da sənsən.

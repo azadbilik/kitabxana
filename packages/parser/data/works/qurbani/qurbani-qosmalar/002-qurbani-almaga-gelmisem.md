@@ -21,7 +21,7 @@ Mən öləndə kimlər ona yöncüdü?
 Ağız süddü, diş dürr, dahan incidi,
 Sərraf mənəm, zər almağa gəlmişəm.
 
-Başına döndüyüm, şahlarm şahı,
+Başına döndüyüm, şahların şahı,
 Səni gördü gözüm, çəkmərəm ahı,
 Qurbani der: budu sözün kütahı,
 Müxtəsəri, yar almağa gəlmişəm.

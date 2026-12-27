@@ -33,7 +33,7 @@ Haq veriniz sözümə.
 Bu bayraqdan oxudum sahildəki qanları,
 Sayıb sona yetmədim günahsız qurbanları.
 Bu bayraqda canlanır bir son aclıq dünyası,
-Qızlığmda dul qalan insanların röyası.
+Qızlığında dul qalan insanların röyası.
 Fahişəlik, yazıqlıq, sonra bilməm ki, nələr...
 Yol üstündə titrəyən ağ saqqallı çənələr;
 "İnsaf edin! Əl açın! Mən işsizəm" sözləri,

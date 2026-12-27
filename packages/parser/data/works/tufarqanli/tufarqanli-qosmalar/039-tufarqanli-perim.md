@@ -18,7 +18,7 @@ Gün kimi dağlara yayılan Pərim!
 Hər kəs məndən sənə yaman qandırsa,
 Ya əqrəb dişləsin, ya ilan, Pərim!
 
-Qovma dərgahmdan şirin nökəri,
+Qovma dərgahından şirin nökəri,
 Geymərəm hər şalı, hər qələmkəri,
 Hicran xəstəsiyəm, yeməm şəkəri,
 Qoynundakı nara qayılam, Pərim!

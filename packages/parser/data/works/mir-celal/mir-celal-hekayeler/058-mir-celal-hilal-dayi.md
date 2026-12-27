@@ -22,7 +22,7 @@ Başqaları payızda məhsulunu yığıb-yığışdırır, qışda oturub keyf �
 
 Dünən axşam Hilal dayı qaranlıqlaşanda evə gəldi. Kürkünü soyunub bir kənara qoydu, belindən qəlyanını çıxardıb doldurdu, buxarının başında döşəkcə üstündə oturdu. Oğlu Məhər oturub qəzet oxuyurdu, balaca qardaşını başa salırdı:
 
-– Molotov yoldaşın on səkkizinci partiya qurultayında edəcəyi məruzənin tezislərində göstərilir ki, gərək üçüncü beşillikdə bütün mərkəz şəhərlərin ətrafında şəhər təsərrüfatı genişlənsin, kartoşka, göyərti bazası yaransm. İş elə artsm ki, məsələn, Bakının ətrafında əkilən kartoşka və göyərti bütün Bakı camaatını ödəyə bilsin...
+– Molotov yoldaşın on səkkizinci partiya qurultayında edəcəyi məruzənin tezislərində göstərilir ki, gərək üçüncü beşillikdə bütün mərkəz şəhərlərin ətrafında şəhər təsərrüfatı genişlənsin, kartoşka, göyərti bazası yaransın. İş elə artsın ki, məsələn, Bakının ətrafında əkilən kartoşka və göyərti bütün Bakı camaatını ödəyə bilsin...
 
 Hilal dayı "göyərti" sözü eşidən kimi, baş barmağını çubuğun qabaran külünə basdı, Məhərə qulaq asmağa başladı. Meyvə-göyərtidən, dirrikdən söhbət olanda Hilal dayı elə güman edirdi ki, şəxsən onun özündən danışırlar, onun uşaqlıqdan bəri məhsuldar torpaqlara tökdüyü zəhmətdən danışırlar. Belə yerdə Hilal dayı qulaq asmaqla dözmürdü. Ürəkdolusu sözlərlə söhbətə qarışmaq istəyirdi.
 

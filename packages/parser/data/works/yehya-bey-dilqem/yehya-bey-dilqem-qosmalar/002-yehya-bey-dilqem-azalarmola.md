@@ -18,7 +18,7 @@ Dillərə düşübən söz olarmı ola?
 
 Yar odu ki, öz yarını qandıra,
 Uçan könül şikarına mindirə,
-Bir çıraq ki, haqqm özü yandıra,
+Bir çıraq ki, haqqın özü yandıra,
 Seyrağıb dəyməkdə qaralarmola?
 
 Əriyibən torpaqlara qatılsam,

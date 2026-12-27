@@ -25,7 +25,7 @@ Oldu vacib eyləmək ol biədəbdən ictinab.
 Verməz oldu yol vüsalə piçi-zülfün, ah, kim,
 Rişteyi-tədbirdən dövrani-kəcrov açdı tab.
 
-Olmadı ol mahə rövşən yandığm hicran günü,
+Olmadı ol mahə rövşən yandığın hicran günü,
 Yandığın şəb ta səhər şəm’in nə bilsin afitab.
 
 Göz ki, peykanın qapub, gögdən saçar hər yan sirişk,

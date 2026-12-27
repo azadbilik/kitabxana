@@ -36,14 +36,14 @@ Ana, vermə çala məni,
 Salma qeylü - qala məni.
 
 Yaşı keçib olub əlli,
-Ağ tükü qaşmdan bəlli,
+Ağ tükü qaşından bəlli,
 Acı sözlü, zəhər dilli,
 Dilə tutma, xala, məni,
 Ana, vermə çala məni.
 
 Oğlan, de bir nədir adm?
 Bilmədim eşqinin dadın.
-Allahım versin muradm.
+Allahım versin muradın.
 Salma qeylü-qala məni,
 Babam verir çala məni.
 

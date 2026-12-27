@@ -23,6 +23,6 @@ Göz görməsə, ağıl salmaz a yada,
 Gəl görməyə üç il, beş il, on beş il.
 
 Aşıq Söyün qalıb dərd ayağında,
-Xəstə şəfa bular dərd ayağmda,
-Ahu seyr eləyər dərd ayağmda,
+Xəstə şəfa bular dərd ayağında,
+Ahu seyr eləyər dərd ayağında,
 Ovçu gözlər üç il, beş il, on beş il.

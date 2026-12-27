@@ -43,7 +43,7 @@ Har tərəfdən toplanıb məbus açıldı parlatnan,
 Əlaman bu müstəbidlerdən, ilahi, əlaman!
 
 Bəh, nə məbuslar kı, tann bədnəzərdən saxlasın,
-Qıymasm canlanna, hər şur-şerdən saxlasın,
+Qıymasın canlanna, hər şur-şerdən saxlasın,
 Qəlblərin sinsitməsin, qəmdan, kədordən saxlasın,
 Çünki millət onlara mərhuni-minnətdir hər an,
 Əlaman bu müstəbidlərdən, ilahı, əlaman!
@@ -55,7 +55,7 @@ Kimdi millet, kimdi dövlət, bu qedər bidət nədir,
 Əlaman bu müstəbidlərden, ilahi, elaman!
 
 Get soruş, öyrən, gör, aya, bunları kimlər seçib,
-Onlarm kim qəddinə bu xələti ölçüb-biçib,
+Onların kim qəddinə bu xələti ölçüb-biçib,
 Hər biri yüz min finldaq işlədib, zorən keçib,
 Ayda on min doniuq alsın, müftə olsun kamiran,
 Əlaman bu müstəbidlərdən, ilahi, əlaman!

@@ -32,7 +32,7 @@ Düşübən torpağa yolunda ölləm,
 Danəyi-xalmın qurbanı ollam,
 Qəbul elə, sən ey şahi-zamana.
 
-Camalm artıqdı şəmsü-qəmərdən,
+Camalın artıqdı şəmsü-qəmərdən,
 Yolunda keçmişəm can ilə sərdən,
 Biçarə Kərimi salma nəzərdən,
 Əgərçi kafirəm gəldim imana.

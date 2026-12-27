@@ -25,7 +25,7 @@ Kəndə yaxlaşdıqca orda-burda qarlarla yarım-yamalaq örtülmüş boz ləkə
 
 Evlərə yaxlaşın, qapıların önündəki qırıq, dağınıq şeylərin arasından keçin. Lakin gözləməyin ki, ev sahibi çıxıb sizi içəri çağırsın. Yeşiyin sol tərəfində büzülüb oturmuş kimi görünən qocadan da xatiriniz qalmasın. O, üç gündən artıqdır ki, yeşiyin üstündə yardım gözlüyə-gözlüyə oradaca donub qalmışdır.
 
-Evin havisindəki qırmızı üzlərə təəccüb etmiyin, bir az daha içəri gedin, kibrit yandırıb içəriki ev qapısının dalındakı qaranlıq guşəyə baxsanız, on dörd-on beş yaşlarında iki vücudun, o sevimli bacı-qardaşın bir-birilərinə bərk sarılıb yerdə yatdıqlarını görəcəksiniz. Qızm ətəklərinin parça-parça olduğuna diqqət edib bu iki əziz vücudu bir-birilərindən ayırmaq üçün nə qədər çalışıldığına da fikir edin. Bir az əyilib baxsanız, qızın sol məməsinin altından, bacısını özündən ayırmayan oğlanın alnının sağ tərəfindən güllələndiklərini görəcəksiniz.
+Evin havisindəki qırmızı üzlərə təəccüb etmiyin, bir az daha içəri gedin, kibrit yandırıb içəriki ev qapısının dalındakı qaranlıq guşəyə baxsanız, on dörd-on beş yaşlarında iki vücudun, o sevimli bacı-qardaşın bir-birilərinə bərk sarılıb yerdə yatdıqlarını görəcəksiniz. Qızın ətəklərinin parça-parça olduğuna diqqət edib bu iki əziz vücudu bir-birilərindən ayırmaq üçün nə qədər çalışıldığına da fikir edin. Bir az əyilib baxsanız, qızın sol məməsinin altından, bacısını özündən ayırmayan oğlanın alnının sağ tərəfindən güllələndiklərini görəcəksiniz.
 
 Göz yaşlarınızı silib otaqlara baxınız: döşək-kilimləri getmiş, sandıqları dağılmış, anbarları parçalanmış, ev adına dörd divar ilə bir səqfdən özgə bir şey qalmadığına təəccüb etmiyin. Etmiyin ki, yıxılıb yer ilə yeksan edilmiş bəzi qonşu kənd evlərinin yanında bunlar yenə bir şeydir.
 

@@ -1915,7 +1915,7 @@ Zülmətlər içində göz döydükcə sən,
 Gecənin qoynuna nur saçmadımmı?
 O vaxt anan kimi tutub əlindən,
 Bağlı tilsimləri mən açmadımmı?
-Yadmdan çıxdımı o uğurlu gün?
+Yadından çıxdımı o uğurlu gün?
 Qolrından yapışdı dövlətim, vanm…
 O vaxt küçələrim, meydançalarım
 İşıqdan kasadtıq çokdi soninçün…

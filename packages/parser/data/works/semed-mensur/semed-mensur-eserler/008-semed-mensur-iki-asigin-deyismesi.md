@@ -44,7 +44,7 @@ Təriflərdir toyuqlan güldürür,
 Söz soran aşığa allah yar olsun.
 **Qoca aşıq**
 O nədir ki, qazan kimi qaynayır,
-O kimdir ki, dil-dodağm çeynəyir,
+O kimdir ki, dil-dodağın çeynəyir,
 O kimdir ki, heç bilməyir neyləyir?
 Buna cavab verən aşıq var olsun!
 **Cavab**

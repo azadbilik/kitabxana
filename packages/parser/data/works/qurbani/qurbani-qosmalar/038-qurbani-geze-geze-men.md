@@ -18,7 +18,7 @@ Dedim, bir yar sevdim, unudub getdi,
 Öldüm bu bağçanı gəzə-gəzə mən!
 
 Gözüm doymaz sənin kimi canandan,
-Cananm itirən tez olar candan,
+Cananın itirən tez olar candan,
 İnanmırsan soruş şahi-xubandan,
 Öldüm bu bağçanı gəzə-gəzə mən!
 

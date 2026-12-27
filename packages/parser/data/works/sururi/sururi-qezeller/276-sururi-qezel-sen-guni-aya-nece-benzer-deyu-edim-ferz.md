@@ -18,7 +18,7 @@ Ortada var təfavut, beynəlsəma və lərz.
 Tirinklə ğəmzən etdi başım üçün niza,
 Qət etmədi çü tiğin, sən şaha eyləsin ərz.
 
-Baqəh yaşm alalıdan, kuyun səgi kəsildi,
+Baqəh yaşın alalıdan, kuyun səgi kəsildi,
 Miqraz imiş həbibim, dostlardan olanan qərz.
 
 Bu nussəyi-zəifə cism ismi demək olmaz,

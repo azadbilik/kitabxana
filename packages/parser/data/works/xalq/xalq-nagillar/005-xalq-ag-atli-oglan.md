@@ -274,7 +274,7 @@ Bağban Nərbalanı da götürüb evə gətdi. Bir az çörək yeyib yatdılar. 
 
 Nərbala dedi:
 
-– Gərək səhər açılmamış mənə bir dəstə gül gətirəsən. Amma elə gül tapmalısan ki, bu padşahın məmləkətində olmasm.
+– Gərək səhər açılmamış mənə bir dəstə gül gətirəsən. Amma elə gül tapmalısan ki, bu padşahın məmləkətində olmasın.
 
 Quş cavab verdi:
 

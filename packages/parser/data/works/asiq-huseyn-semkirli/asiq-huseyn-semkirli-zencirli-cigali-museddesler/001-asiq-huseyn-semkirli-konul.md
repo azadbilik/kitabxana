@@ -69,7 +69,7 @@ Nübar olmuş bu qızın,
 Başmağmın nalı qara,
 Yanları işləməli,
 Üstü sarı, dalı qara.
-Ayağmda xoy corabı,
+Ayağında xoy corabı,
 Eşməsinin külü qara.
 Düzülübdü üzərinə,
 Siyah, qoşa xalı qara.

@@ -31,7 +31,7 @@ Baybörənin oğlı beş yaşma girdi, beş yaşından on yaşma
 girdi... On yaşından on beş yaşına girdi... Çaya baqsa çalımlu, çal qaraquş ərdəmlü, bir gözəl yaxşı yigit oldı.
 Ol zamanda bir oğlan baş kəsməsə, qan dökməsə, ad qomazlardı. Baybörə bəgin oğlı atlandı, ava çıqdı. Av avlarkən babasının tavlası üzərinə gəldi. Əmiraxurbaşı qarşuladı, endirdi, qonaqladı. Yiyüb-içüb otururlardı.
 Bu yanadan dəxi bazirganlar gəlübəni Qara Dərvənd ağzına qonmışlardı. Yarımasun-yarçımasun Evnik qalasının kafirləri bunları casusladı.
-Bazirganlar yatur ikən ğafillə beş yüz kafir qoyuldılar, çapdılar, yağmaladılar. Bazirganın ulusı tutuldı, kiçisi qaçaraq Oğuza gəldi. Baqdı gördi Oğuzun ucmda bir ala sayvan dikilmiş, bir imirzə xub yigit qırq yigid ilən sağında və solında otururlar. Oğuzun bir yaxşı yigidi ancaq... “yüriyəyim,
+Bazirganlar yatur ikən ğafillə beş yüz kafir qoyuldılar, çapdılar, yağmaladılar. Bazirganın ulusı tutuldı, kiçisi qaçaraq Oğuza gəldi. Baqdı gördi Oğuzun ucunda bir ala sayvan dikilmiş, bir imirzə xub yigit qırq yigid ilən sağında və solında otururlar. Oğuzun bir yaxşı yigidi ancaq... “yüriyəyim,
 mədəd diyəyim”, - dedi.
 Bazirgan aydır: “Yigit, yigit, bəg yigit! Sən bənim ünüm anla, sözüm dinlə! On altı yıldır kim, Oğuz içindən getmiş idik. Dan-danışux kafir malın Oğuz bəglərinə gətürür idik. Pasnik Qara Dərvənd ağzına düş vermiş idik. Evnik qalasının beş yüz kafiri üzərimizə qoyıldı. Qardaşım tutsaq oldı. Malımızı, rizqimizi yağmaladılar, gerü döndilər. Qara başım götürdüm, sana gəldim. Qara başın sədəqəsi, yigit, mədəd mana!” - dedi.
 Bu gəz oğlan şərab içərkən içməz oldı. Altun ayağı əlindən yerə çaldı.

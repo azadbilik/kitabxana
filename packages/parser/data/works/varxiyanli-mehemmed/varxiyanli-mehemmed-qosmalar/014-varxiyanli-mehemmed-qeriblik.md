@@ -25,10 +25,10 @@ Gətirdi canımı cana qəriblik.
 
 Aləm bilir ki, mən necə sərxoşam,
 Bir tuti dilliyə mədhuş, bihuşam,
-Ağzmdan od tutmuş səməndər quşam,
+Ağzından od tutmuş səməndər quşam,
 Qoydu məni yana-yana qəriblik.
 
-Anam yoxdu başm açıb ağlaya,
+Anam yoxdu başın açıb ağlaya,
 Bacım yoxdu ürəyini dağlaya,
 Torpaq gərək Məhəmmədi saxlaya,
 Bəlkə gəldi yar bu yana, qəriblik.

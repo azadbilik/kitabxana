@@ -53,7 +53,7 @@ Səd-afərin düzülübdü,
 Əyrəmcələr şanasma.
 Tərlan olub mən gəlmişəm,
 Bu gözəllər sonasma.
-Oylağmda boylanıram,
+Oylağında boylanıram,
 Göz dikmişəm binasma.
 Binası göyçək,
 Çəməndə çiçək,
@@ -62,7 +62,7 @@ Sərində ləçək,
 Mən deyim gerçək.
 Siz də inanın ariflər,
 Bir belə düxtəridi bu.
-Bircə baxm bu cavanm,
+Bircə baxın bu cavanın,
 Nə əcəb türfə çağı var.
 Bəsləyib hər tərəfdən,
 Bir cüt şamama tağı var.
@@ -72,7 +72,7 @@ Müşkü-ənbər iyli,
 Qoxusu, ətri, yağı var.
 Bağma bağban oldum,
 Cənnət misalı bağı var.
-Bağmda lala,
+Bağında lala,
 Həm sağü-sola,
 Çıxanda yola,
 Düşdüm xəyala,
@@ -80,19 +80,19 @@ Başıma bəla.
 Tərif deyim, qulaq asm,
 Gözəllər sərdarıdı bu.
 Çıxanda ceyran balası,
-Necə gəlir düzdə, baxm.
+Necə gəlir düzdə, baxın.
 Bir belə yeriş yeriməz,
-Ördək ilə qaz da baxm.
+Ördək ilə qaz da baxın.
 Geyinib əlvan-əlvan,
-Örtübdü gülgəz də baxm.
+Örtübdü gülgəz də baxın.
 Süsən, sünbül, tər bənövşə,
-Açılıbdı yazda, baxm.
+Açılıbdı yazda, baxın.
 Mən bu qədər vəsf edirəm,
-İnanmırsız, siz də baxm.
-Baxm bu qaşı kamana,
+İnanmırsız, siz də baxın.
+Baxın bu qaşı kamana,
 Batıbdı qara, dumana,
 Könül düşdü gümana,
-Oylağmda çəmənə,
+Oylağında çəmənə,
 Tez yetirin dərmana.
 Məhəmmədi dərdə salan,
 Belə sitəmkarıdı bu.

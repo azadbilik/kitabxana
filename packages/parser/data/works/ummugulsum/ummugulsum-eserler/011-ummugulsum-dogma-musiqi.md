@@ -15,7 +15,7 @@ Qopardı ruhumu bu gün yerinden,
 Elimin qəlbindən gələn nəğmələr.
 Dinlərəm mən səni ey doğma vətən,
 Könül dalğalanar, heycana gələr.
-Titrərkən telləri tar, kamançanm,
+Titrərkən telləri tar, kamançanın,
 Ürəyim döyündü, əlim titrədi.
 Ey gözəl vətənim! Eşqinlə sənin
 Gözlərim yaşardı, dilim titrədi.

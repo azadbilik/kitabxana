@@ -176,7 +176,7 @@ Zəmanəmizdəki həllali-müşkilat odur!..
 
 Atam bu şeiri ərəbcəyə tərcümə etmişdi. Mətbəədə vərəqə kimi Çap da eləmişdi. Atamın vəfatından sonra mətbəədə qurğuşun hərflər arasında gecə-gündüz çalışdığım zaman yeganə bir arzum var idi.
 
-Məlumdur ki, gənclərin və gəncliyin özünəməxsus arzuları olur. Məndə bunlar yox idi. Bəlkə ona görə ki, qəlbim daha böyük həsrətlər lə dolu, daha şiddətli arzularla məşğul idi. Məni daim böyük bir gələcək çağırırdı. Xəyalıma gətirə bilməzdim ki, atamm haqqında şirin-şirin xatirələr danışdığı ölkəni görmək bir zaman mənə qismət olacaqdır. Mən həmin ölkə haqqında ancaq kitablar oxuya bilər, radiolardan eşidə bilər, bir də xəyal bəsləyə bilərdim. Doğrudan da belə bir xəyal məni məşğul edirdi. Hərdən nagəhani bir zərbənin təsiri ilə yuxudan ayılıb elə bil, diksinirdim. Ustanın zəhmli səsi eşidiləndə dərhal hərfləri diqqətlə təzədən yoxlamalı olurdum.
+Məlumdur ki, gənclərin və gəncliyin özünəməxsus arzuları olur. Məndə bunlar yox idi. Bəlkə ona görə ki, qəlbim daha böyük həsrətlər lə dolu, daha şiddətli arzularla məşğul idi. Məni daim böyük bir gələcək çağırırdı. Xəyalıma gətirə bilməzdim ki, atamın haqqında şirin-şirin xatirələr danışdığı ölkəni görmək bir zaman mənə qismət olacaqdır. Mən həmin ölkə haqqında ancaq kitablar oxuya bilər, radiolardan eşidə bilər, bir də xəyal bəsləyə bilərdim. Doğrudan da belə bir xəyal məni məşğul edirdi. Hərdən nagəhani bir zərbənin təsiri ilə yuxudan ayılıb elə bil, diksinirdim. Ustanın zəhmli səsi eşidiləndə dərhal hərfləri diqqətlə təzədən yoxlamalı olurdum.
 
 – Yatmısan, ya məstsən, nədir? Naxış yerinə niyə hərf yığırsan, sxemi görmürsənmi?..
 
@@ -186,7 +186,7 @@ Dostluq universiteti haqqında "Sovtil-Ərəb" qəzetində xəbəri oxuyanda, So
 
 Səfərim Moskvaya, illər boyu həsrətini çəkdiyim əzəmətli şəhərədir, Leninin vətəninə gedirəm. Ömrümdə mənim bundan əziz və fərəhli günüm olmamışdır.
 
-Bakı haqqında atamdan eşitdiyim xatirələr indi mənim üçün həqiqət olmuşdur. Mən İsmailiyyəni gözəl bir memarlıq abidəsi, yaraşıqlı bir bina, elm ocağı kimi görməkdən başqa, inqilabi günlərin yadigarı kimi, atamm əyləşib inqilab tədbirlərini eşitdiyi, müzakirə etdiyi bir məclis kimi gördüm və sevindim. Bakı mənim üçün doğrudan da bir yenilik timsalı qədər əziz və böyükdür...
+Bakı haqqında atamdan eşitdiyim xatirələr indi mənim üçün həqiqət olmuşdur. Mən İsmailiyyəni gözəl bir memarlıq abidəsi, yaraşıqlı bir bina, elm ocağı kimi görməkdən başqa, inqilabi günlərin yadigarı kimi, atamın əyləşib inqilab tədbirlərini eşitdiyi, müzakirə etdiyi bir məclis kimi gördüm və sevindim. Bakı mənim üçün doğrudan da bir yenilik timsalı qədər əziz və böyükdür...
 
 Güman edirdim ki, mənim həyəcanlarım sizi təəccübləndirməz. Bir uşaq qəlbində yandırılan arzu çırağı get-gedə alovlanar ki, sönməz. İndi mən o çırağın nuru ilə addımlayıram və yollarımın işığına da etimadım gündən-günə artır. Sizin kimi dostlardan həmişə uğur arzuları eşidirdim. Sabah İL-18 təyyarəsi bizi universitetə çatdırmalıdır. Birisigün məşğələlər başlanır.
 

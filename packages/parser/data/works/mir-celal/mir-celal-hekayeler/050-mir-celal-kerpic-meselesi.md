@@ -322,7 +322,7 @@ O, əlini qaldırdı:
 
 – Siz doğrusunu deyin. Yalan cəzanızı artıra bilər. Doğruluq, günahı boynuna almaq işinizi yüngülləşdirər. Deyin görək, nə üçün qızı yola salanda çamadanından qiymətli şeyləri götürüb, yerinə, bax, bu kərpicləri doldurubsunuz? Bunları yazıq qıza yük eləyib, Batumiyə göndəribsiniz? Vicdanla danışın, bu nə hərəkətdir, hə?
 
-Mən müstəntiqin kəskin sualları qarşısmda heyrətimdən dondum.
+Mən müstəntiqin kəskin sualları qarşısında heyrətimdən dondum.
 
 İndi bildim ki, Babaxan hansı səxavətlə həftədə bir toy etməyi, arvad boşamağı bacarırmış.
 

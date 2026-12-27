@@ -19,7 +19,7 @@ O coşmaq istəyir də, yazıq ki, coşmayır.
 Qaranlıq bir yolda söndürdün çırağımı,
 Öylə zənn etdin ki, bir daha yanmayacaq.
 İndi bir nazənin almaqda sorağımı,
-O keçən yollarm qurbanıyam ancaq!..
+O keçən yolların qurbanıyam ancaq!..
 
 Mən and içmişdim ki, o gün səndən sonra
 Yalvarmayacağam artıq heç bir gözələ.

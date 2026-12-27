@@ -35,7 +35,7 @@ Bax, onun ənqazidir bu ahu əfqan, bir utan!
 Çox uzaqlaşdın həqiqətdən, dur, Allah eşqinə,
 Ey həqiqət qatilə, ey canlı peykan, bir utan!
 
-Toqi-lənətdən nişanm var, çalış - əz, parçala,
+Toqi-lənətdən nişanın var, çalış - əz, parçala,
 Başqa bir şöhrət qazanmaqçın yox imkan, bir utan!
 
 Milləti sərməst edən sözlər - o pək müdhiş şərab, -

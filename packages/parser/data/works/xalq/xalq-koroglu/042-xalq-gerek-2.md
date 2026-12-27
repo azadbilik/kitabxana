@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Dəlilerim, bu gün dava günüdü,
 Müxənnet ölkesi talanmaq gərək.
-Qoç igidlər yarasmdan bəllənər,
+Qoç igidlər yarasından bəllənər,
 Şərbət tək qanına qalanmaq gərək.
 
 Mərd igidlər nərə çəksin davada,

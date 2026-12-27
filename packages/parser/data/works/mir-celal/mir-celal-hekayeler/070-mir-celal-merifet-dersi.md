@@ -130,7 +130,7 @@ Nə fikirləşdisə, tez konduktoru tapdı, kupeni süpürdüb təmizlətdi, kup
 
 Konduktor çıxıb getdi. Dostunun gecikməyindən İlyas lap darıxdı. "Yəqin, - dedi, - O, bizim poyezdin yerini yanılıb. Bəlkə xamdır, dal poyezdlərdən birinə çıxıb məni axtarır." Bu fikir başına gələn kimi İlyas düşdü, yolları hoppana-hoppana dal vaqonları gəzməyə getdi. Aləmi bir-birinə vurdu. Vaqonlara girib itikli adamlar kimi hamını bir-bir nəzərdən keçirdi. Dostunu və tbilisili qızını tapa bilmədi. Vaqonlardakı gözəl-gözəl qızları gördükcə, musiqi kimi xoş səslərini eşitdikcə, onlarla şirin-şirin söhbət eləyən, deyib-gülən, onlara gül verən gəncləri gördükcə paxıllığı tuturdu, ürəyi tələsirdi. Xoşuna gələnləri dostunun baldızına oxşadırdı. Amma, nədənsə, xəyalında onu, hələ görmədiyi, tanımadığı tbilisili qızı gördüklərinin hamısından gözəl və munis bilirdi. Ona elə gəlirdi ki, qız ilə tanış olub qabaq-qabağa oturan kimi, onunla Azərbaycan dilində kəlmə verib, kəlmə alan kimi bütün vaqondakılar, hətta bu təntənəli xanımlarla vaxt keçirən oğlanların ağzı açıla qalacaq, hamısı həsrət çəkəcəklər.
 
-Poyezdin tərpənməyinə üç dəqiqə qalanda, İlyas dostunu tapa bilmədiyindən məyus halda vaqona çıxdı. Kupesinin qapısında çox adam durduğunu görüb yüyürdü. Qapıdan içəri boylananlara baxanda yəqin elədi ki, qız gəlmişdir, vaqondakılar da, hərə bir şey bəhanə edib, qıza baxmaq üçün kupeyə boylanırlar. Onlarm bu cür kulturasız hərəkətlərinə bir qədər əsəbiləşdi də. Adamları birtəhər aralayıb içəri baxanda, dostunun qan-tər içində nərdivan pilləsində dayandığım, çamadanları yerbəyer elədiyini gördü, şadlığından ürəyi döyündü, güclə deyə bildi:
+Poyezdin tərpənməyinə üç dəqiqə qalanda, İlyas dostunu tapa bilmədiyindən məyus halda vaqona çıxdı. Kupesinin qapısında çox adam durduğunu görüb yüyürdü. Qapıdan içəri boylananlara baxanda yəqin elədi ki, qız gəlmişdir, vaqondakılar da, hərə bir şey bəhanə edib, qıza baxmaq üçün kupeyə boylanırlar. Onların bu cür kulturasız hərəkətlərinə bir qədər əsəbiləşdi də. Adamları birtəhər aralayıb içəri baxanda, dostunun qan-tər içində nərdivan pilləsində dayandığım, çamadanları yerbəyer elədiyini gördü, şadlığından ürəyi döyündü, güclə deyə bildi:
 
 – Ay Kamil, bəs hardasan sən?
 
@@ -182,7 +182,7 @@ Qarı çamadandan balaca, göy çaynik çıxarıb dedi:
 
 İlyasın acığı tutdu, cavab vermədən eşiyə çıxdı. Xəyalında deyirdi: "Bəli də, xeyriniz olsun. Xalq mələk kimi qızlarla məzə versin, məzə alsın, biz də qarı nənəyə su daşıyaq... Bircə onu görə bilməyəcəksən, ay kaftar..."
 
-İlyas bu fikirdə vaqonun perronunda pəncərə qabağmda söhbətə qızışan adamların içində qəsdən vaxt yubadırdı ki, poyezd vağzala çatanda yaxası qarının əlinə keçməsin.
+İlyas bu fikirdə vaqonun perronunda pəncərə qabağında söhbətə qızışan adamların içində qəsdən vaxt yubadırdı ki, poyezd vağzala çatanda yaxası qarının əlinə keçməsin.
 
 Poyezd böyük vağzalda dayananda İlyas vaqonların birindən göz yetirirdi. Qarının göy çaynikini heç kəsin əlində görmədi. Poyezd yollanandan sonra öz yerinə gəldi, yetirən kimi çəkmələrini soyunub uzanmaq istədi. Qarı oturmuşdu. Göy çaynik də piştaxtanın qabağında idi. İlyas qarmın hələ də çaysız olduğunu bildi, lakin əhəmiyyət vermədi.
 

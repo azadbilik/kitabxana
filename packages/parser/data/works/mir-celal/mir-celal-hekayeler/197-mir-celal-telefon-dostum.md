@@ -19,7 +19,7 @@ Telefon yaxşı şeydir, insanın ünsiyyətini, əlaqəsini, münasibətini asa
 
 Burası belədir.
 
-Amma mən o telefon dostundan demək istəyirəm ki, nə üzünü görmüsən, nə tanıyırsan, nə də bir haqq-salamm olur. Amma telefonda sarmaşıq kimi sənə ilişib, hardansa nömrəni ələ keçirib, vaxt-bivaxt zəng vurur, başağrısı verir, bilmirsən, nə istəyir.
+Amma mən o telefon dostundan demək istəyirəm ki, nə üzünü görmüsən, nə tanıyırsan, nə də bir haqq-salamın olur. Amma telefonda sarmaşıq kimi sənə ilişib, hardansa nömrəni ələ keçirib, vaxt-bivaxt zəng vurur, başağrısı verir, bilmirsən, nə istəyir.
 
 Bir dəfə mən telefon idarəsindən soruşdum ki, belə bir adamın dərdi-azarı nədir?
 

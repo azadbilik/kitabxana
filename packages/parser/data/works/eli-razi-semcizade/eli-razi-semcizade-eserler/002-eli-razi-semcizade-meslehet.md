@@ -31,7 +31,7 @@ Tez ol durma, gəl, səni evləndirim.
 Saqqalına gecə həna bağlasın,
 Başın keçəl olsa, yusun, yağlasın.
 Kötəkləsən, uşaq kimi ağlasın,
-Qoy ağlasm, gəl, səni evləndirim.
+Qoy ağlasın, gəl, səni evləndirim.
 
 Her yan molla, nikahiniz müftədir,
 Əgər versən, təmənna bir küftədir,

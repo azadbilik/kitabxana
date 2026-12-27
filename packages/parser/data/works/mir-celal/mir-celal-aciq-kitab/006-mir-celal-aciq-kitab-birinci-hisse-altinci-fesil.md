@@ -206,7 +206,7 @@ Rübabə bunu elə bir ahəng ilə dedi və getməyə üz qoydu ki, Gəldiyev ma
 
 Rübabə düşünürdü tramvaydan harda düşsün? Komsomol komitəsinə, yoxsa milis idarəsinə getsin? Ancaq yaxşı bilirdi ki, bu təşkilatlardan hər birinin rəyi işə təsir edəcəkdir. Hansından Vahidin xeyrinə ümid çoxdursa oraya getmək lazımdır.
 
-Yeddimertəbə ağ daş binanm qabağında düşüb, komsomol komitəsinə çıxdı. Birbaş katibin yanına getmək fikrində idi. Ürəyinə nə gəldisə mədəni- maarif şöbəsinə döndü. Şöbə müdirini tapmadı. İşçilərdən kim isə, cavan bir qız, qovluğa kağız tikirdi:
+Yeddimertəbə ağ daş binanın qabağında düşüb, komsomol komitəsinə çıxdı. Birbaş katibin yanına getmək fikrində idi. Ürəyinə nə gəldisə mədəni- maarif şöbəsinə döndü. Şöbə müdirini tapmadı. İşçilərdən kim isə, cavan bir qız, qovluğa kağız tikirdi:
 
 – Əhmədov hardadır?
 

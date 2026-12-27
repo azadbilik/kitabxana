@@ -29,12 +29,12 @@ Ah çəkərəm ürəyimdən, dilimdən,
 Əğyar tənəsindən, mənim elimdən,
 Çəkdin cevri-cəfa, gəldin, sevdiyim!
 
-Yar yanmda yaslanaram mən yüz il,
+Yar yanında yaslanaram mən yüz il,
 Sən təzə qönçəsən, mən şeyda bülbül,
 Bu dərd məni öldürərdi, yəqin bil,
 Sən dərdimə şəfa gəldin, sevdiyim!
 
 Mən Qasımam, sinəm haqqın kəlamı,
 Şükür haqqa, yar eşidib nalamı,
-Camalm şöləsi basmış alamı,
+Camalın şöləsi basmış alamı,
 Düşmüş qafdan, qafa gəldin, sevdiyim!

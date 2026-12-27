@@ -192,7 +192,7 @@ Onlar tək qaldılar. Güləsər bir ayağını qaçaraq qoyub, ətrafa boyland�
 
 – Heç balaca vaxtımız yadına düşürmü?
 
-– Deyinən, heç yadmdan çıxırmı?
+– Deyinən, heç yadından çıxırmı?
 
 – Mənim də...
 

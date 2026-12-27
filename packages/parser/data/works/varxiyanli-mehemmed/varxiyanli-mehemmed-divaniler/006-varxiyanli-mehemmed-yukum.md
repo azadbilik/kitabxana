@@ -24,5 +24,5 @@ Ab-kövsərdən almışam, abi-zülaldı yüküm.
 
 Məhəmmədəm, sərrafkarıdı, hər nə desən varıdı.
 Bir sözü cəvahiratdı, biri kövhərkarıdı.
-Qədirbilənlər, yaxm gəl, qədirbilməzlər, geri dur.
+Qədirbilənlər, yaxın gəl, qədirbilməzlər, geri dur.
 Göstərmərəm hər yetənə yaqutu ləldi yüküm.

@@ -12,7 +12,7 @@ sourceNote: 'https://az.wikisource.org/wiki/G%C3%BClm%C9%99sin'
 status: DRAFT
 ---
 Gülmesin, hərgiz cahanda ruyi-ürfan, gülmesin,
-Çıxmasm şəmsi-temoddun, əhli-vicdan gülməsin.
+Çıxmasın şəmsi-temoddun, əhli-vicdan gülməsin.
 
 Gülsün ol kəslər ki, dünyanı xerabistan sevər,
 Her ne var şeytan gulərsə gülsün, insan gülməsin.

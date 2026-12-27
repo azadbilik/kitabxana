@@ -22,7 +22,7 @@ Görən o da məni salırmı yada,
 Mənim cismim səməndərdən ziyada,
 Hicran atəşinə dolub ağlaram.
 
-Laçm qanadlıdan, tərlan tavardan,
+Laçın qanadlıdan, tərlan tavardan,
 O hüsnü-Yusifdən, mehri-rüxsardan,
 Züleyxa camallı, məhcəbin yardan,
 Fələk məni cida salıb ağlaram.

@@ -39,13 +39,13 @@ Bəlayi-fəqre düşdün, razı ol, biçarə, şəbr eylə!
 Əgər çox təngdil olsan bu işdən, qıl fəğan, ağla!
 Girişmə başqa bir tədbirə, ancaq hər zaman ağla!
 Bütün dünyadan əl çək, aşikar ağla, nihan ağla!
-Qapansm gözlərin, fikrin, düşünmə, görmə, yan, ağla!
+Qapansın gözlərin, fikrin, düşünmə, görmə, yan, ağla!
 Tüpür namusa, baxma nəngə, gəlmə arə, səbr eylə!
 Bəlayi-fəqre düşdün, razı ol, biçarə, səbr eylə!
 
 Fəqət bir iş də görmək istər isən, gör müsəlman tək!
 Təhəmmül eylə cövri-mülkədara, işle heyvan tək!
-Çalış, ək, biç, aparsm bəy, evin qalsın dəyirman tək!
+Çalış, ək, biç, aparsın bəy, evin qalsın dəyirman tək!
 Ayılma, haqqını qanma, xeberdar olma insan tək!
 Danlma, incimə, tab eylə hər azarə, səbr eylə!
 Bəlayi-fəqr düşdün, razı ol, biçarə, səbr eylə!

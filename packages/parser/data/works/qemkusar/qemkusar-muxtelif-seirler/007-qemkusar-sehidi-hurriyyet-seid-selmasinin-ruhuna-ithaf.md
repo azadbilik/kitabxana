@@ -29,7 +29,7 @@ Etdi nabud fıkrü niyyətini.
 
 tştə fikrindəki sübati-himam
 Verdi tərcih cahanə canani.
-Ruhi-pakm tutub teriqi-ədəm,
+Ruhi-pakın tutub teriqi-ədəm,
 Sinəçak etdi əhli-İram.
 
 Saf qəlbinlə bəzli himmət edib,

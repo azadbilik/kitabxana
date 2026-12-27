@@ -38,7 +38,7 @@ Sənsiz, mənim əzizim, səmanın gərdənində,
 Günəşin incisindən bir iz, nişan görməyim.
 
 Mən ürək danəsini uzun illər ərzində,
-Şadlığm tarlasında sünbül açan görməyim.
+Şadlığın tarlasında sünbül açan görməyim.
 
 Qəlbimin güzgüsündə xəyalından başqa mən,
 Can surəti, ey nigar, bir dəm əyan görməyim.

@@ -20,7 +20,7 @@ Oldun o ləinin hamı fikrinə xabərdar,
 Düşdün yenidən səltənətin fikrinə, təkrar
 Məşruta verən neməti-ehsandan əkildm,
 
-Türkmanlara bel bağladm, ey əhməqi-gövdan,
+Türkmanlara bel bağladın, ey əhməqi-gövdan,
 Çöüərdə səni vellədilər bisərüsaman,
 Oldu olann hər biri bir səmtə girizan,
 Ürkdün özün axırda o türkmandan, ekildin.
@@ -41,7 +41,7 @@ Getdi kisədən pensiya də, xeyli nədamət
 Oldu, vəli, qurtardın əcəb qandan, əkildin.
 
 Öldürdülər Ərşəd kimi bir mərdi rəşidin,
-Qaçdm, genə qurtardın o öz cani-pəlidin,
+Qaçdın, genə qurtardın o öz cani-pəlidin,
 İranda dəxi qalmadı bir yerdə ümidin,
 İttək biləni qovdular hər yandan, əkildin.
 

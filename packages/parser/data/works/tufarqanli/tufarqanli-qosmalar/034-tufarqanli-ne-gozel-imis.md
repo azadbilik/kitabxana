@@ -27,7 +27,7 @@ Dostu görməyəndə qalıram yasda,
 Saatı xoş vaxtda yaradan usta,
 Çəkibdi xalları, nə gözəl imiş.
 
-Aç hüsnün kitabm oxuyum baş-baş,
+Aç hüsnün kitabın oxuyum baş-baş,
 Nəqqaşlar çəkmişlər nə gözəl qaş-daş,
 Qucubdu zər kəmər qabağından qaş,
 O qəddi dalları, nə gözəl imiş.

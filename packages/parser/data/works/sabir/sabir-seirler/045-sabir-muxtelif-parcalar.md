@@ -22,7 +22,7 @@ Təfavüt yox... Həqiqətdə zirək mən!..
 Fələ, özünü sən də bir insanmı sanırsan?
 Pulsuz kişi, insanlığı asanmı samrsan?
 İnsan olanın cahü cəlalı gərək olsun,
-İnsan olanm dövləti, mali gərək olsun,
+İnsan olanın dövləti, mali gərək olsun,
 Hümmət demirəm, evleri ali gərək olsım,
 Alçaq, ufacıq daxmanı samanmı sanırsan?
 Axmaq kişi, insanlığı asanmı sanırsan?...
@@ -75,7 +75,7 @@ Məncə bu işlər bütün şiveyi-küffandır,
 Dinə zərərdir, zərər, oxutmuram, əl çəkin!
 Eyləməyin dəngəsər, oxutmuram, əl çekin!
 Eyləmərəm rəhm onun gözdən axan yaşma,
-Baxsm özündən böyük öz qoçu qardaşına,
+Baxsın özündən böyük öz qoçu qardaşına,
 Ölsə də verməm riza şapqa qoya başına,
 Kafır ola bir nəfər? Oxutmuram, əl çekin!
 Eyləməyin dəngəsər, oxutmuram, əl çəkin!

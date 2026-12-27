@@ -56,7 +56,7 @@ tncinmə, danxma, ürəyin sıxma, qoy onlar
 Meydan sulasınlar, belə meydan elə düşmez.
 
 Ver Çakerə yüz-yüz ki, yesin qamı toxalsın,
-Hər il boşasm arvadım, tazəsin alsın,
+Hər il boşasın arvadım, tazəsin alsın,
 Övladım dansın, evinə vəlvələ salsın,
 Vicdanını seyr et, belə vicdan ələ düşməz.
 

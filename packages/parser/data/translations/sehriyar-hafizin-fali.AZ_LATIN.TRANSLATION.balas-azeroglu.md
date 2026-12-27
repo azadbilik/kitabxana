@@ -28,7 +28,7 @@ Nə qədər güclü olsa fil etməz fərzi əvəz,
 Sən ibrət bacasından başını çıxarıb bax,
 Bir qədər getsən əgər qarşına çıxar Ərəs.
 
-Göyün əyrisi altda zamanm selinə dal,
+Göyün əyrisi altda zamanın selinə dal,
 Gedən karvan fərqi yox bir gün dönər, ya dönməz.
 Öndə də, arxada da birdir əsrin qatarı,
 Eşq olanda deyirlər nə avand var, nə də tərs.

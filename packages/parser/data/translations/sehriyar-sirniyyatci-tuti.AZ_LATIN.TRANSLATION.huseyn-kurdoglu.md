@@ -16,7 +16,7 @@ Baxtımız gəlini Ay güzgüdə rəqs eləyir,
 Vüsal şamını yandır, gözdə qoyma muradı.
 
 Mən bu qoca vaxtımda sənə verrəm tacımı,
-Cavan baxtm Allahdan pay almış istedadı.
+Cavan baxtın Allahdan pay almış istedadı.
 
 Tor quran ovçu çoxdur azad könlüm quşuna,
 Ovla qaşınla məni, ey ovçular ustadı!

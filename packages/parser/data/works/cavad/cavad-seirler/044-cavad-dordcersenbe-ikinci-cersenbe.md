@@ -23,7 +23,7 @@ Meşələrin nəzərindən.
 Buzlar düşür parça-parça
 Şüşələrin üzərindən.
 Puçurlayır yavaş-yavaş
-Ağaclarm budaqları.
+Ağacların budaqları.
 Mehdən əsir həzin-həzin
 Gül-çiçəyin yarpaqları!
 Dərədə sel qıjıldayır,

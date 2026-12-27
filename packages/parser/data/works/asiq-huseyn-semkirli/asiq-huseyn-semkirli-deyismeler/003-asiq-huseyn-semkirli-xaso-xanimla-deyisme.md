@@ -42,7 +42,7 @@ Xaso xanım Haso bəyin qızını,
 Alıban da bizim eldə qalasan.
 
 *Aşıq Hüseyn*
-A gözəl kürd qızı, başımm tacı,
+A gözəl kürd qızı, başımın tacı,
 Ərəbzəngi kimi baxma qıyqacı,
 Aşıq Hüseyn sənə deyibdi bacı,
 Əlimi vermişəm özgə ələ mən.

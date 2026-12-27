@@ -35,10 +35,10 @@ Dan üzü oyanacaq
 zülmətə bürünüb yatan.
 Vüsal arxada qalıb,
 Sən həsrətə doğru yol gedə-gedə
-saata baxmağm nə faydası?
+saata baxmağın nə faydası?
 Onsuz da çatacaqsan,
 
-bitəcək dünyanm səninlə qovğası.
+bitəcək dünyanın səninlə qovğası.
 O gecə
 Hində gecələmək istəməyən xoruzlar
 bir göyə baxdı, bir yerə.

@@ -101,7 +101,7 @@ Nədimə istədi, başına gələni danışsın. Sonra fikirləşdi ki, buna niy
 
 May ayından beşcə gün ötmüş olsa da yayın ən isti havalarını andıran bir bürkü var idi. Deyəsən, gün günorta yerində, özü də məhz bu şəhərin lap üstündə dayanıb gücünü göstərmək, od ələmək, adamları kölgəliklərə qovmaq istəyirdi. Adamlar isə məşğul idilər. Elə bərk məşğul idilər, sanki istidən xəbər tutmurdular...
 
-Həmkarlar ittifaqı binasının birinci mərtəbəsindəki çilçıraqlı, şəkilli, fərş döşənmiş salon ağzınacan adamla dolu idi. Gözlər tribunaya dikilmişdi. Müəllimlərin, direktorların, ustalarm biri düşüb, biri çıxırdı. Məktəblərin politexnikləşdirilməsi haqqındakı tədbirlər müzakirə olunurdu. Mərkəzi təşkilatlar hər rayonun neçə illik planını, təhkim olunduğu istehsalat yerini, uşaqların sayını, işin həcmini, peşəsini, vaxtını bilmək istəyirdilər. Özü də təcili bilmək istəyirdilər. Məktəb həyatım yenidən quran bu tədbirlə məşğul olmayan maarifçi yox idi.
+Həmkarlar ittifaqı binasının birinci mərtəbəsindəki çilçıraqlı, şəkilli, fərş döşənmiş salon ağzınacan adamla dolu idi. Gözlər tribunaya dikilmişdi. Müəllimlərin, direktorların, ustaların biri düşüb, biri çıxırdı. Məktəblərin politexnikləşdirilməsi haqqındakı tədbirlər müzakirə olunurdu. Mərkəzi təşkilatlar hər rayonun neçə illik planını, təhkim olunduğu istehsalat yerini, uşaqların sayını, işin həcmini, peşəsini, vaxtını bilmək istəyirdilər. Özü də təcili bilmək istəyirdilər. Məktəb həyatım yenidən quran bu tədbirlə məşğul olmayan maarifçi yox idi.
 
 Naxışın məktəb direktoru bu gurultulu iclasdan təzə qayıtmışdı ki, Nədimə arvadın qalmaqalını ona danışdılar. Direktor başını buladı: "Di gəl, belə valideynlərlə işlə görüm, necə işləyirsən!"
 

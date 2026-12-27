@@ -37,7 +37,7 @@ Düşmənə gəl dedin mərd-mərdana.
 Gözəllər boyuna etdin tamaşa…
 Bir yerdə dincəlib durmadan bir an
 Keçdin dərələrdən, aşdın dağlardan,
-Gah qılınc oynatdın, gah nişan atdm,
+Gah qılınc oynatdın, gah nişan atdın,
 Turaclı çöllərdə sən at oynatdın.
 Sən də igidlərlə çıxıb sürəyə.
 

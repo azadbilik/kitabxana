@@ -566,7 +566,7 @@ Kosaoğlu bir az tutuldu.
 
 – Yox, bu gün səhv elədim.
 
-– Əlbəttə, - deyə prokuror davam etdi: - Gərək hər şeyi maddəyə salasan. Bir akt, üç-dörd adamın da qolu. Sən bunları düzəlt mənə ver, sonrası ilə işin olmasm. Yoxsa məsələ səs-küyə düşüb raykomdakıların qulağına çatar. Onda nə sən bir iş görə bilərsən, nə də mən. Amma əl altdan üç-dörd adamı yola salsan, camaatın da gözü qorxar.
+– Əlbəttə, - deyə prokuror davam etdi: - Gərək hər şeyi maddəyə salasan. Bir akt, üç-dörd adamın da qolu. Sən bunları düzəlt mənə ver, sonrası ilə işin olmasın. Yoxsa məsələ səs-küyə düşüb raykomdakıların qulağına çatar. Onda nə sən bir iş görə bilərsən, nə də mən. Amma əl altdan üç-dörd adamı yola salsan, camaatın da gözü qorxar.
 
 – Elədir, - deyə Kosaoğlu mızıldandı. - Onları bir-bir dənləmək lazımdır.
 

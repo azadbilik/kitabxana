@@ -54,18 +54,18 @@ Haqqınan divan kəssinlər,
 
 *Aşıq Yığbal*
 Mən Yığbala bir salam ver,
-Soruşum halm görüm.
+Soruşum halın görüm.
 Həqiqət haqq aşığısan,
-Söylə kamalm görüm.
+Söylə kamalın görüm.
 İncil, Zəbur, Tövrat, Quran,
-Göstər kitabm görüm.
+Göstər kitabın görüm.
 Dostum, əgər bütpərəstsən,
 Bu nari pirana gəl.
 
 *Aşıq Alı*
 Adımdı Aşıq Alı,
 Fərzü sünnət qılıram,
-“Əlif” Allahm adıdı,
+“Əlif” Allahın adıdı,
 “Tey” təbarək, qəni Allah,
 Ona səcdə qılıram.
 Xilqətim Adəm atadı,

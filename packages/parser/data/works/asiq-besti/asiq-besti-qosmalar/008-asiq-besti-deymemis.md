@@ -26,4 +26,4 @@ Astanama sultan, gədə dəyməmiş.
 Bəstiyəm, odlara qalandı canım,
 Bu tənəyə necə dözüm, dayanım.
 Gəlmədi ağ günüm, təzə dövranım,
-Düşmən yummaz ağzm pedəl dəyməmiş.
+Düşmən yummaz ağzın pedəl dəyməmiş.

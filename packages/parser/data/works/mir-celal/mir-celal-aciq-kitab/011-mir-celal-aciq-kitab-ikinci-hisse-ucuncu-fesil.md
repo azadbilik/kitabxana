@@ -142,7 +142,7 @@ Ağca xanım gedib yerinə girdi.
 
 Onun dinməməsi Gəldiyevə hər hansı cavabdan betər oldu. İndi anladı ki, uşaq nə üçün yıxılmışdır, nə üçün yerindən qalxmışdır.
 
-Uşağın cürət edib ondan su istəməməsi, Ağca xanımm nisgili və ən nəhayət, susub getməsi ona pis təsir etdi. Özünün bu hökmranlığında doğrudan da çirkin bir niyyət olduğunu, deyəsən, onun qulağına pıçıldadılar. Heç olmasa, uşağın üzünə mərhəmətlə baxmaq üçün o biri otağa keçdi. Uşaq qorxusundan dərhal ufultusunu kəsdi, üzünü divara çevirdi.
+Uşağın cürət edib ondan su istəməməsi, Ağca xanımın nisgili və ən nəhayət, susub getməsi ona pis təsir etdi. Özünün bu hökmranlığında doğrudan da çirkin bir niyyət olduğunu, deyəsən, onun qulağına pıçıldadılar. Heç olmasa, uşağın üzünə mərhəmətlə baxmaq üçün o biri otağa keçdi. Uşaq qorxusundan dərhal ufultusunu kəsdi, üzünü divara çevirdi.
 
 * * *
 

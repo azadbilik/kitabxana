@@ -82,7 +82,7 @@ Tibb bacısı və mən İmranın qatilləriyik. Onun qanında dərmanla şiddət
 
 Lakin onlar bu iddiada deyildilər. Səhiyyə işçiləri onları sakit etməyə, məni müdafiəyə çalışırdılar.
 
-Mən bu axşam gedib Mürsəlzadənin qarşısmda durdum.
+Mən bu axşam gedib Mürsəlzadənin qarşısında durdum.
 
 – Ey bədbəxt ata! - dedim, - sənin gözünün ağı-qarası, ailənizin əzizi, sevinci olan gül kimi bir balanı mən öldürmüşəm. Götür baltanı, mənim bu qatil əllərimi doğra! Mənim səhlənkar başımı kəs!
 

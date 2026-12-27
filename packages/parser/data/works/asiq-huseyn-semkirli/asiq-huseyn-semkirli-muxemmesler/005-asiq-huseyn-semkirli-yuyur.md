@@ -33,12 +33,12 @@ Bir kərə qoçdan ötrü bax Məhəmməd nə zarıldar,
 Ağlamaqdan fayda yoxdu uzun qulaqlara, yüyür!
 
 Quduz dəymiş canavar qoyunlara saldı talan,
-A gədələr, düz danışm, sözünüzdə vardı yalan,
+A gədələr, düz danışın, sözünüzdə vardı yalan,
 İt uşağı qudurubsuz, yuxluyarmı çoban olan?
 Şahqulu çox yaxşı qalxdı, boğazma keçdi palan,
 A gədə Şahqulu, aman döşlərə dübara yüyür!
 
-Erkəcləri yoxlaym, ala şimşək xarı gedib,
+Erkəcləri yoxlayın, ala şimşək xarı gedib,
 Ağ seyiz, qara seyiz, göy təpəl yuxarı gedib,
 Göy Sadıx zehinlidi, deyir qoyun yarı gedib,
 A gədə, göy Sadıq, sən də bu yanlara yüyür!

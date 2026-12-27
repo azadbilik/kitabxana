@@ -19,7 +19,7 @@ Dİno golmiş guşəmizdən qət edər dığdığını.
 Barəkallah, afərin, almaz belə şərhi-cəmii,
 Düşməni üskat üçün yazmiş qoçaq bir çox dəiil.
 Müştərini görsə kim Azər yazıb biz təzkirə,
-Qorxuram salsm “Riyazül-aşiqf'ni təndirə,
+Qorxuram salsın “Riyazül-aşiqf'ni təndirə,
 Başma topraq, kitab yazmaq yazıq Nəwaba bax,
 O da bir Nuşaferin yazmtş yaman gözdən iraq,
 Çərxi-dövran, barilaha, sındıraydı xaməsin.
@@ -28,7 +28,7 @@ Mir Kərim eylər təəssüf daim öz tefsırinə,
 Olmadt biçara məzhər bir kəsin teqdirinə.
 Ruhi-Sədini edib də kəndinə nifrin xan,
 Yazdı bir bax cürətə Rahildə şərhi-Gülüstan.
-Ərseyi-şıranı seyr eylər baxm bir tülküyə,
+Ərseyi-şıranı seyr eylər baxın bir tülküyə,
 Seyyidi-Zərgər çevirdi “Bustan”i-türküyə.
 Bizdə gər olsaydı bir sahibqələm Hadiyi-rah,
 Cahilə olmazdı meydani-ədəb baziçəgah,

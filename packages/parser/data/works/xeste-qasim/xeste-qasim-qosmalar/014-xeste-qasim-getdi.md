@@ -26,7 +26,7 @@ Hansı bu dünyadan almışdı murad?
 Allahlıq eylədi Fironla Şəddad,
 Nəmrudun qalası düz oldu, getdi.
 
-İskəndər Daranı taxtmdan saldı,
+İskəndər Daranı taxtından saldı,
 Cahana şah gəldi, sonu nə aldı?
 Yarı yolda öldü, Misirdə qaldı,
 Qasım kimi yandı, köz oldu getdi.

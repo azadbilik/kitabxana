@@ -19,7 +19,7 @@ Ortada oynayan dillərinə bax.
 
 İnanmayın boyaqçının dilinə,
 Cövhər, aşqar - yaman qatır lilinə.
-Baxmayın hacınm yoğun şalına,
+Baxmayın hacının yoğun şalına,
 Gedib evlərində günlərinə bax.
 
 Dövlətlilər əzrayılsız can alır,

@@ -89,7 +89,7 @@ Deyəsən, əsgər oğlan bu cavabı gözləyirdi. Naziləyə lap yaxın durdu, 
 
 – Məhəbbət ağacına necə, çıxa bilərsən, ya yox?
 
-Əsgər oğlanm birdən-birə dediyi bu söz Naziləni cərəyan kimi titrətdi. Qız qəfildən vurulmuş kimi, qızardı. Oğlan dik-dik onun üzünə baxmaqdan, sözünü təkrar etməkdən utanmadı:
+Əsgər oğlanın birdən-birə dediyi bu söz Naziləni cərəyan kimi titrətdi. Qız qəfildən vurulmuş kimi, qızardı. Oğlan dik-dik onun üzünə baxmaqdan, sözünü təkrar etməkdən utanmadı:
 
 – Düzünü de, çıxa bilərsən, ya yox?
 
@@ -153,15 +153,15 @@ Utandığından iki əli ilə üzünü örtüb, səhərəcən ağladı. İki gü
 
 ### 2
 
-Bu həmin günlər idi ki, hitlerçi quldurlar Sovet ölkəsi üzərinə qəfildən basqm etmişdilər. Dişinəcən silahlanan quduz faşist qoşunları yollarımızı, binalarımızı dağıdır, şəhər və kəndlərimizi ayaqlayaraq, rast düşən adamlarımızı qırır, əsir edir, od yağdıra-yağdıra irəli gəlirdilər. Yaralı Vətən qəzəblə silahlanaraq, iri şir kimi ayağa qalxır, kükrəyirdi.
+Bu həmin günlər idi ki, hitlerçi quldurlar Sovet ölkəsi üzərinə qəfildən basqın etmişdilər. Dişinəcən silahlanan quduz faşist qoşunları yollarımızı, binalarımızı dağıdır, şəhər və kəndlərimizi ayaqlayaraq, rast düşən adamlarımızı qırır, əsir edir, od yağdıra-yağdıra irəli gəlirdilər. Yaralı Vətən qəzəblə silahlanaraq, iri şir kimi ayağa qalxır, kükrəyirdi.
 
 Kənddən itən Nazilədən bir xəbər verən olmadı. Kimi deyirdi: "Özünü Kürə atıb." Kimi də deyirdi: "Nadirin dalınca gedib". Kimi deyirdi: "Başqa bir oğlana, konduktora qoşulub, Uzaq Şərqə gedib."
 
-Nə isə, bu qarışıq günlərdə adamı getməyən ailə yox idi. Yetim və ərsiz qızm dalmca düşən, soraqlaşan, axtaran da olmadı.
+Nə isə, bu qarışıq günlərdə adamı getməyən ailə yox idi. Yetim və ərsiz qızın dalmca düşən, soraqlaşan, axtaran da olmadı.
 
 Dünyada nə qədər fəlakətlər, dəhşətlər, bəlalar olur-olsun, yenə də həyat qüvvətlidir. Həyat gücü həmişə, hər yerdə qalib çıxıb, yenə də çıxacaqdır.
 
-Badsəba xanım beş ildən artıq ərə getsə, ailə qursa da, uşağı olmurdu. Qadm isə uşaq istəyirdi, yaman istəyirdi! Uşaq üçün əldən-ayaqdan gedirdi. Bu poliklinika mənim, o doktor sənin, o biri mamaça hamımızın... olmadı... Badsəba xanımı başa saldılar ki, onun vücudu zəifdir, uşaq doğması təhlükəlidir, olmaz!
+Badsəba xanım beş ildən artıq ərə getsə, ailə qursa da, uşağı olmurdu. Qadın isə uşaq istəyirdi, yaman istəyirdi! Uşaq üçün əldən-ayaqdan gedirdi. Bu poliklinika mənim, o doktor sənin, o biri mamaça hamımızın... olmadı... Badsəba xanımı başa saldılar ki, onun vücudu zəifdir, uşaq doğması təhlükəlidir, olmaz!
 
 Əri montyor Əsgər hey təsəlli verərdi ki:
 
@@ -193,7 +193,7 @@ Həsrətin məktəbə getməyi də ayrı bir tamaşa oldu. Badsəba xanım uşa�
 
 "Həsrət götürmə uşaqdır, doğma deyil!"
 
-Badsəba xanımın da, Əsgərin də qorxduğu və nifrətlə qarşıladığı dəhşətli söz bu idi. Tanışlar, dostlar, əlbəttə ki, bu sözü ağızlarına almazdılar. Bu sözü uzaqdan eşidən, ailəyə yaxın olmayan, bir qədər də ürəkdən kasıb, quru, duyğusuz adamlar ağızlarına ala bilərdilər. Bunu eşidəndə isə ata-ananm başına qiyamət qopurdu:
+Badsəba xanımın da, Əsgərin də qorxduğu və nifrətlə qarşıladığı dəhşətli söz bu idi. Tanışlar, dostlar, əlbəttə ki, bu sözü ağızlarına almazdılar. Bu sözü uzaqdan eşidən, ailəyə yaxın olmayan, bir qədər də ürəkdən kasıb, quru, duyğusuz adamlar ağızlarına ala bilərdilər. Bunu eşidəndə isə ata-ananın başına qiyamət qopurdu:
 
 – Sən doğum evində olmusan, uşağı öz əlinlə tutmusan, ay hə-pənd, ay vicdansız?..
 

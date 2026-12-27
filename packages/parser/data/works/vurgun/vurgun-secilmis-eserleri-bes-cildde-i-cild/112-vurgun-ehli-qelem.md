@@ -15,7 +15,7 @@ status: DRAFT
 "Pul verin! Çox verin! Mən sənətkaram!
 Yoxsa siyasətlə pozular aram...
 Mənəm məmləkətin yol göstərəni,
-Siz tay əlinizlə tutmaym məni!
+Siz tay əlinizlə tutmayın məni!
 Şairəm, imzamı hər yerə atın!
 Bu bəsdir, tanısın məni həyatın,
 Tarixin ən böyük qəhrəmanları,
@@ -25,8 +25,8 @@ Doğrudur... yazdığım iki parçadır,
 Ağzıma çullu bir dovşan da sığmaz,
 Mənim də qədrimi bilsinlər bir az.
 Bir də ki, dünyada böyük adamlar
-Sağlığmda böyük ad almamışlar.
-Neyləyim? Görünür taleym budur,
+Sağlığında böyük ad almamışlar.
+Neyləyim? Görünür taleyin budur,
 Məni öz zəmanəm vaxtsız unudur.
 Pul verin! Çox verin! Mən sənətkaram!
 Yoxsa siyasətlə pozular aram...

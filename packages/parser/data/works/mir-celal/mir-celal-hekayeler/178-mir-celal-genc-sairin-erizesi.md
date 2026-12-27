@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Bu sərlövhədə üç söz var, heç biri də yerində deyil. Gənc dediyim adamın yetmiş bir yaşı var. Nə az, nə çox!
 
-Şairliyi də təzədir, hələ qaralama dəftərlərindən kənara çıxmayıb, çap elətdirməyə yer, fürsət, redaktor axtarır. Ərizə də ki, müəllifinin yaradıcılığından kiçik deyildi. Naryad blanklarmın dalmda, qırmızı mürəkkəblə yazılmış, karandaşla nömrələnmiş şikayət dolu səhifələri bütün günü özünə xoş gələn avazla oxuyub, mən də qulaq asmağa məcbur olmuşam.
+Şairliyi də təzədir, hələ qaralama dəftərlərindən kənara çıxmayıb, çap elətdirməyə yer, fürsət, redaktor axtarır. Ərizə də ki, müəllifinin yaradıcılığından kiçik deyildi. Naryad blanklarmın dalında, qırmızı mürəkkəblə yazılmış, karandaşla nömrələnmiş şikayət dolu səhifələri bütün günü özünə xoş gələn avazla oxuyub, mən də qulaq asmağa məcbur olmuşam.
 
 Bizim görüşməyimizin qüssəli bir tarixçəsi var. Başağrısı olsa da, danışacağam.
 
@@ -38,7 +38,7 @@ Bu cavabı dilimin ucundan qaytardım.
 
 Gödək kişi mənim sualıma gülürdü. "Sovet vətəndaşının ərizəsi"
 
-– deyəndə bir də göz qapaqlarım qaldırıb dik üzümə baxdı: "Necə yəni nə ərizə. Deputatın vəzifəsi ərizəyə baxmaq deyilmi?! Vətəndaşlarm ərizəsinə!"
+– deyəndə bir də göz qapaqlarım qaldırıb dik üzümə baxdı: "Necə yəni nə ərizə. Deputatın vəzifəsi ərizəyə baxmaq deyilmi?! Vətəndaşların ərizəsinə!"
 
 Gödək kişi kimi düşünənlər var. Onların fikrincə, hansı rayonda ərizə çox olsa, iş də çoxdur. Oraya çox da deputat lazım olur ki, ərizələrə tez-tez qol qoysun.
 
@@ -132,7 +132,7 @@ Doğrusu, bilmədim ona nə cavab verim, necə kömək eləyim:
 
 – Nə yazmalıyam bir barmaq kağızda?!
 
-– Yazm ki, mənim seçicim filankəsi get-gələ salıb incitməyin!
+– Yazın ki, mənim seçicim filankəsi get-gələ salıb incitməyin!
 
 – Onda sabah iş başlananda gəlin, onlar idarədə olanda...
 

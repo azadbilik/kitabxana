@@ -842,7 +842,7 @@ dözür bir sayaq...
 Bəlkə də ömrünün dönüb gərdişi,
 Dünyada görməyib Laçın bu işi.
 Üzündən, gözündən lehmə töküldü,
-Qəfıldən yumaqtək Laçm büküldü,
+Qəfıldən yumaqtək Laçın büküldü,
 O, əsdi,
 O, əsdi,
 yıxıldı,

@@ -80,7 +80,7 @@ Qızının dizin-dizin sürünüb əl çəkmədiyini görən Zərnigar xanım:
 
 – Bircə belə dur, gədənin əl-ayağına dolaşma, - deyə Salatın hörüklərindən tutub dartışdırdı. - Qoy bu həyasız köpək qızını tikə-tikə doğrasın. Onun ovuc-ovuc qanını içəcəm. Qoy bilsin ki, qızışıb adam üstünə gəlməyin axın necə olur.
 
-– Atıa, oğlun, qızm var, günalısız qana bais olma.
+– Atıa, oğlun, qızın var, günalısız qana bais olma.
 
 – Nə, günahsız?! - Zərnigar xanım elə qışqırdı ki, Salatın özünü itirdi.
 

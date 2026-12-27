@@ -31,7 +31,7 @@ Viran eldə yatan bayquş
 Nə çıxar biz sızlamaqdan?
 Boş təvəkküm idir haqdan?!
 Əski “Turan” masalları
-Kor aşığm sinəsində.
+Kor aşığın sinəsində.
 Tənəzzül et, dinlə barı,
 Bax, nə coşqunluq səsində!
 Bir kişnərsə erkək atlar,

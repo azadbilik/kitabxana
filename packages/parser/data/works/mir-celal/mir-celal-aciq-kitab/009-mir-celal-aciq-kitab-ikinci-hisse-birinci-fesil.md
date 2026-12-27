@@ -98,7 +98,7 @@ Vahid Gəldiyevi diqqətlə dinləyirdi. Onun sözlərinin, zahirən səmimi gö
 
 Sabahısı gün Vahid səhər işə gedəndə "Vışka" aldı, birinci səhifədə hökumət qərarını oxudu. "Yeni Bakı şəhərinin plan layihəsini çəkmək üçün müsabiqə" elan olunmuş, üç mükafat təyin olunmuşdu.
 
-Vahid belə bir xəbər eşitmişdi, ancaq indi sevindiyindən qərarı dönə- dönə oxudu, sanki özü haqqında yazılmış bir şey kimi hər sətirə diqqət yetirdi. Xəyalmda dedi: "Fürsətdir!"
+Vahid belə bir xəbər eşitmişdi, ancaq indi sevindiyindən qərarı dönə- dönə oxudu, sanki özü haqqında yazılmış bir şey kimi hər sətirə diqqət yetirdi. Xəyalında dedi: "Fürsətdir!"
 
 Bakı soveti inşaat şöbəsinin müdiri Mikayılov doğrudan da Vahidi çağırdı. Qabağına sual vərəqəsi və kağız qoydu, onu əlavə işə, yaxın bir inşaata təyin etmək istədi.
 
@@ -274,7 +274,7 @@ Gəldiyev çaşan kimi oldu.
 
 – Söhbət kimin haqqındadır.
 
-– Elə həmin adamın, "Ürək" müəllifınin haqqında. Mən bu layihəyə baxanda doğrudan heyrət etdim. Nə təhər olur, belə adamlar mühəndis adı alırlar? Əsərin başında müəllifm bir məktubu var ki: - injenerəm, filanam, görəsən hansı idarəni kor qoyur...
+– Elə həmin adamın, "Ürək" müəllifınin haqqında. Mən bu layihəyə baxanda doğrudan heyrət etdim. Nə təhər olur, belə adamlar mühəndis adı alırlar? Əsərin başında müəllifin bir məktubu var ki: - injenerəm, filanam, görəsən hansı idarəni kor qoyur...
 
 Gəldiyev bir ah çəkdi:
 

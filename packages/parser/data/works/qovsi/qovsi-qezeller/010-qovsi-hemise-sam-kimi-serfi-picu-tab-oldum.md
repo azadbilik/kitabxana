@@ -24,6 +24,6 @@ Ki, mən bu odlar içində əridim ab oldum.
 Yaxamdan əl götür ey dil, nə aşinalıqdır
 Ki, mən sənin oduna yandımü kəbab oldum.
 Necə görüm sənin ilə bərabər əğyan,
-Gözüm, sən ayinə aldm ələ, mən ab oldum.
+Gözüm, sən ayinə aldın ələ, mən ab oldum.
 Bu iztirab ilə hicran hekayətin Qövsi,
 Demə, demə ki, sənin halına kəbab oldum.

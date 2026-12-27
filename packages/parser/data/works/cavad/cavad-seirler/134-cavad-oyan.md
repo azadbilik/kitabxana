@@ -25,19 +25,19 @@ Son ey yatan, oyan, oyan!
 Qiyamotdir, olmuş əyan!
 Oldun yadlar oyuncağı,
 Yurdun arsızlar ocağı.
-Tapmma azğm şeytana,
+Tapmma azğın şeytana,
 Yüksəldi “birlik” sancağı!
 Sən ey yatan, oyan, oyan!
 Qiyamətdir, olmuş əyan!
 Səs yox sizin yapılarda.
 Yol azmış gözlərin harda?!
-Uzaq yoldan yarm gəlir,
-Qurbanm yox qapılarda.
+Uzaq yoldan yarın gəlir,
+Qurbanın yox qapılarda.
 Sən ey yatan, oyan, oyan!
 Qiyamətdir, olmuş əyan!
 Kim demiş: cansız daş ol!
 Azğınlara gəl yoldaş ol!
-Yadlaşan qardaşm gəlir,
+Yadlaşan qardaşın gəlir,
 Yenidən and iç, qardaş ol!
 Sən ey yatan, oyan, oyan!
 Qiyamətdir, olmuş əyan!

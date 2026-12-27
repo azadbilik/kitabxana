@@ -17,7 +17,7 @@ Nəzəri, ötəri yol yaraşığı.
 Ağlım başdan getdi, bənd olub qaldım,
 Baxışı ceyrandı, çöl yaraşığı.
 
-Səhər sevdasmda baxırsan mana,
+Səhər sevdasında baxırsan mana,
 Məni öldürübən düşərsən qana,
 Yaxşıca rast gəldi tülək tərlana,
 Bu necə sonadı, göl yaraşığı.

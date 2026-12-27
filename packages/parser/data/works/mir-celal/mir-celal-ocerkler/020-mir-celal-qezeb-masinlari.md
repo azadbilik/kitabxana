@@ -150,6 +150,6 @@ Xalqın vəsaiti ilə yaradılmış tanklar, təyyarələr Qərbə doğru hərə
 
 Milyonlarla kolxozçular, zəhmətkeşlər, məktəblilər düşmən üstünə göndərdikləri qəzəb maşınlarından, bu maşınları idarə edən mərd əsgərlərimizdən bir şeyi tələb edirlər:
 
-– Nemes işğalçılarını əzin, məhv edin! Torpağımızı qəsbkarlardan qurtarm!
+– Nemes işğalçılarını əzin, məhv edin! Torpağımızı qəsbkarlardan qurtarın!
 
 Qəhrəman Qızıl Ordunun komandir və döyüşçüləri bu arzunu, şübhəsiz, yerinə yetirəcəklər. Çünki, onlara böyük Stalin sərkərdəlik etməkdədir! Çünki, haqq, ədalət bizimlədir!

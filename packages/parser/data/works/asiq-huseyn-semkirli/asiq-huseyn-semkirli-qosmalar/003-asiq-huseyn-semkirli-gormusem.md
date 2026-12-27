@@ -30,7 +30,7 @@ O qaşi göz can alanı görmüşəm.
 
 Geyinibdi zər-zibanın içində,
 Cəvahir qərq olub kanm içində,
-Hindu xalı gül camalm içində,
+Hindu xalı gül camalın içində,
 Görən deyər Hindistanı görmüşəm.
 
 Aşıq Söyün, dərdin budu əlacı,

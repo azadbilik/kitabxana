@@ -128,7 +128,7 @@ Katib bu düzəlişə baxanda tənqidçinin məharətinə heyran qaldı.
 
 Həmin məqalə çıxan günün səhəri Həpəndov bədii ədəbiyyat şöbəsində müdirin yanını kəsmişdi:
 
-– Keyfin-zadm necədir?
+– Keyfin-zadın necədir?
 
 – Demə müdirəm, bir yaradıcı olaraq sizə valehəm. Məqaləmi oxudun, ya yox.
 

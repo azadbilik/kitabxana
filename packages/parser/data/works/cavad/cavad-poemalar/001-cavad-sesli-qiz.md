@@ -339,7 +339,7 @@ Dırmaşmışdı uşaqlar
 Mazqallı divarlara.
 Boylanıb dururdular
 Ürkək, zəif, avara!..
-Dam üstündə qızlarm
+Dam üstündə qızların
 Solğun dodaqlannda,
 Boylanan gəlinlərin
 İslaq yanaqlarında
@@ -360,9 +360,9 @@ O, Allah iddiası,
 İndi bu son cəlala
 Kəsildi, durdu ası.
 Gir yerə, ey padişah!
-Sənin bu boş başmdan
+Sənin bu boş başından
 Nələr çəkdi məmləkət
-Bir soruş göz yaşmdan.
+Bir soruş göz yaşından.
 Açıldı bayraqlar,
 Çalındı boru;
 Fələk görməmişdi
@@ -387,7 +387,7 @@ Düşmənin də olsa
 Bax, bir az əylən.
 Özləri igiddir,
 Atları köhlən.
-Olunca kefm kök,
+Olunca kefin kök,
 Yollar da həmvar.
 Qızışmış atlarda
 Başqa ləzzət var!
@@ -590,7 +590,7 @@ Oynayın, gülün barı!
 Bu axşam səs çıxarmaq
 Deyil həddi kimsənin.
 Günahın ondadır ki,
-Adm qadmdır sənin.
+Adm qadındır sənin.
 Elə isə durmadan
 Dincəlmədən çal-çağır;
 Batdımı gözəl səsin,

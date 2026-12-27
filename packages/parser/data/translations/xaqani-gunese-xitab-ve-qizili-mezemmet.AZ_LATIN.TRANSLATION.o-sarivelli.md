@@ -242,7 +242,7 @@ Səninlə həmsöbbət olduğu zaman,
 Yunu ipək kimi yumşalır, inan!
 
 Dünyanın buz kimi sərdabəsinə,
-Cəlalm hərarət bəxş edir yenə.
+Cəlalın hərarət bəxş edir yenə.
 
 Unutmayıb onu, süzüldükcə sən,
 Hərdən qapısından, pəncərəsindən.

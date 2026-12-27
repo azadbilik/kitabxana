@@ -120,7 +120,7 @@ Kölgə yerlərdə daldalansınlar.
 Etməsinlər məni de narahət,
 Vennəsinlər başağnst, zəhmət.
 İltimasım budur cənabmdan,
-Məni qurtar bunun əzabmdan.
+Məni qurtar bunun əzabından.
 Bu erize prokrora getdi,
 Bircə bax, gör fələk nələr etdi.
 Bu sözü qoy qala bir az dəmdə,
@@ -154,7 +154,7 @@ Sürtdüler başlarma, gözlərinə.
 Bir saatdan sora yuyub silcək
 Hamısı oldu qapqara şəvətək.
 Xınaru, rəngi yaxmaq ilə həman,
-Oldular bir otuz yaşmda cəvan.
+Oldular bir otuz yaşında cəvan.
 İndi boylum eşit prokurordan,
 Mən senə nəq! edim, biryol ordan.
 Prokuror ərzəni edib təsdiq,

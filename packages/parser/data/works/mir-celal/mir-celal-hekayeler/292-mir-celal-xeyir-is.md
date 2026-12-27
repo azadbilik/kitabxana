@@ -310,4 +310,4 @@ Altay təyyarəyə əyləşib yola düşəndə ilan ağzından qurtarmış quş 
 
 Heybət ürəyində plan tökür, əncam çəkirdi.
 
-– Birinci, mənim işim qız evinin qapısım açmaq, Məhəbbətin könlünü almaqdır. Gəlinə hazırladığım hədiyyələri "nişan" adı ilə qıza çatdıram gərək! Qoy görsünlər ki, Heybətin nəvəsi elə-belə tələbələrdən deyil, ata-anasmın hal-əhvallı balasıdır. Qoy görsünlər ki, nənənin tədarükü varmış! Qoy görsünlər ki, Altay qabağı görən, düşünən oğlandır! Sabah işi başlananda Altay xəcalətli qalmasm, Məhəbbətin başı aşağı olmasın!..
+– Birinci, mənim işim qız evinin qapısım açmaq, Məhəbbətin könlünü almaqdır. Gəlinə hazırladığım hədiyyələri "nişan" adı ilə qıza çatdıram gərək! Qoy görsünlər ki, Heybətin nəvəsi elə-belə tələbələrdən deyil, ata-anasmın hal-əhvallı balasıdır. Qoy görsünlər ki, nənənin tədarükü varmış! Qoy görsünlər ki, Altay qabağı görən, düşünən oğlandır! Sabah işi başlananda Altay xəcalətli qalmasın, Məhəbbətin başı aşağı olmasın!..

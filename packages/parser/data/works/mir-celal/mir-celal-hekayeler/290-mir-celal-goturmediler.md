@@ -171,7 +171,7 @@ Möhsün kişi üzünü oğluna tutub acıqlandı.
 
 Möhsün kişi Ənvərin sözünə qulaq asmadı, hirs ilə tapşırıq verdi:
 
-– Hazırlaş, səhər təyyarəsinə bilet götürəcəyəm, gedək görək bu həriflərin tələbi, dərdi nədir? Mən oğlumun taleyini belə adamların inadına tapşıra bilmərəm. Qoy mənə qanun qabağmda cavab versinlər! Tarlanı alm təri ilə suvaran, ildə filan qədər məhsul verən kolxozçunun oğlu ali məktəbə də girə bilməz? Hansı nadürüst adamların fitnəsidir bu?
+– Hazırlaş, səhər təyyarəsinə bilet götürəcəyəm, gedək görək bu həriflərin tələbi, dərdi nədir? Mən oğlumun taleyini belə adamların inadına tapşıra bilmərəm. Qoy mənə qanun qabağında cavab versinlər! Tarlanı alm təri ilə suvaran, ildə filan qədər məhsul verən kolxozçunun oğlu ali məktəbə də girə bilməz? Hansı nadürüst adamların fitnəsidir bu?
 
 * * *
 

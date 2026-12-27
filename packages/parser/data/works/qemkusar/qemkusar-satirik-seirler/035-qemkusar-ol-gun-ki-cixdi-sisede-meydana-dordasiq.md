@@ -20,7 +20,7 @@ Qartın qumarı adət idi, gərçi köhnədən,
 Bağlarda, dağda, bərri-biyabanda, küçede,
 Yay, qış, payız, bahar gərək oynana dördaşıq.
 
-Dörd-beş yaşmda köıpə çocuq, yüzyaşar qoca,
+Dörd-beş yaşında köıpə çocuq, yüzyaşar qoca,
 Daim atırlar alçıya, toxana dördaşıq.
 Sən qanmasan ki, bu oyunun var nə aləmi,
 Ləzzət verir nə növ ilə insana dördaştq.

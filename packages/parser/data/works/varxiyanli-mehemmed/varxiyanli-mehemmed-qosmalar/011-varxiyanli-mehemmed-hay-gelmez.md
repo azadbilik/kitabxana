@@ -14,9 +14,9 @@ status: DRAFT
 Gəlib gördüm yar burada yatıbdı,
 Hey çağırdım, qulağıma hay gəlməz.
 Məğribdən məşriqə kəmənd atılsa,
-Heç ustadan qaşm kimi yay gəlməz.
+Heç ustadan qaşın kimi yay gəlməz.
 
-Silsilə asılmış yarm tovqundan1,
+Silsilə asılmış yarın tovqundan1,
 Bülbül fəğan eylər gülün zövqündən,
 Zöhrə, sənin camalmm şövqündən,
 Gün tutular, göz qamaşar, ay gəlməz.

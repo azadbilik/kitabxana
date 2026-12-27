@@ -32,7 +32,7 @@ Hər naxışın rənginin incə bir əcazı var.
 Sübh kimi göz açıb şaxədə hər bir çiçək,
 Düymə düyüb hər küpə şivdə zərif incitək.
 
-Yer üzüdür rəngbərəng, göydə qanm əksi var,
+Yer üzüdür rəngbərəng, göydə qanın əksi var,
 Yoxsa çəkib sübh tək xəncərini hökmdar.
 Çətri günəş Xosrovun qüdrətinə sal nəzər,
 Gör, qələmiylə əli şahımın etmiş nələr?

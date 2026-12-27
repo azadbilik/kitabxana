@@ -20,7 +20,7 @@ Dəyməz onun paylarına götürdüyün bu miniət.
 Zəmanədə varın yoxsa, ağılın nə xeyri var?
 Əli vardan boş olanın zəkasına nə hacət?
 
-Bu həyatm xoşluğuna uyma, fələk cəlladdır,
+Bu həyatın xoşluğuna uyma, fələk cəlladdır,
 O, yaxşıya, pisə baxmaz, baş kəsmək - ona adət.
 
 O keçiyə bax ki, necə qaçır uşaq dalınca,

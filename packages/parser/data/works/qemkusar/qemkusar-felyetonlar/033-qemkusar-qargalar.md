@@ -37,7 +37,7 @@ bir-bir şövqə və həvəsə gətirəcəkler ki, anlamaya-anlamaya banlasınla
 Ya rob, rəva deyil ola gül xarilotı onis,
 Biganəlor kimi baxa, bülbiil konardan.
 
-Millətsən, millət! Xoşum gəlir bu qarğalarm içində elə qarğa
+Millətsən, millət! Xoşum gəlir bu qarğaların içində elə qarğa
 var ki, gecə-gündüz avtomobil ilə eşy-işrət edə-edə və yay fosli
 ömrünü gözəl yaylaqlarda naməhremlərlo keçirdə-keçirde, hor yerdə
 ki, yjğıncaq olub ve Anatolu hərbzədotorinə müavinət mesoləsi ortalığa

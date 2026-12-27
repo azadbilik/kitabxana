@@ -34,6 +34,6 @@ Dinlə mübarizə təşkilatı bütün məktəbləri əhatə edir. Bu il məktə
 
 Mitinq Qurbanın dodaqlarından tökülən sözləri yox, canlı həqiqətləri dinləyirdi.
 
-Qurban isə dililə yox, bütün mövcudiyyətilə danışırdı. Qurbanm açıq və ağ alnından qopan tər damlaları dinləyənlərin marağilə silinirdi. Kultur revolyusion qələbələrilə boy atan Qurbanın bir əsgər andilə bitən nitqi gurultulu alqışlara qarışır. Komsomolun keçici bayrağı Qurbana verilərkən sanki bütün mitinq bir səslə deyirdi:
+Qurban isə dililə yox, bütün mövcudiyyətilə danışırdı. Qurbanın açıq və ağ alnından qopan tər damlaları dinləyənlərin marağilə silinirdi. Kultur revolyusion qələbələrilə boy atan Qurbanın bir əsgər andilə bitən nitqi gurultulu alqışlara qarışır. Komsomolun keçici bayrağı Qurbana verilərkən sanki bütün mitinq bir səslə deyirdi:
 
 – Bayrağı bərk tut! Bərk saxla!

@@ -28,7 +28,7 @@ Hanı mənim tay-tuşum? Aşıq atan, top oynayan, gizlənqaç yoldaşlarım? Vu
 
 Bax, bunlardan doymamışam.
 
-Ömrüm yüz gündürsə, doxsan doqquzunu yurdumda, torpağmda yaşamışam. Doymamışam.
+Ömrüm yüz gündürsə, doxsan doqquzunu yurdumda, torpağında yaşamışam. Doymamışam.
 
 Nəyini deyim? Xoş saatları, əziz günləri, munis axşamları...
 

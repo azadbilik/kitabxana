@@ -32,11 +32,11 @@ Aşüftə ədən zülf-i siyahındı xəyalım,
 
 Əlhəqq bulunur şəhd-i ləbindən mənə dərman.
 
-Övqat kəçərdi qəm ilə, ləyk vüsalm,
+Övqat kəçərdi qəm ilə, ləyk vüsalın,
 
-Röyada görürdüm gəcələr əks-i camalm,
+Röyada görürdüm gəcələr əks-i camalın,
 
-Səd şükr Xudaya ki, dönüb fikrü xəyalm,
+Səd şükr Xudaya ki, dönüb fikrü xəyalın,
 
 Tərf-i gülü büstana gəlir sərv-i nihaim,
 
@@ -48,13 +48,13 @@ Zülf-i siyahın qissəsi çün düşdü bəyana,
 
 Aşüftə, pərişan ələdi halimi şanə,
 
-Döndərdi üzarm həvəsi bağrımı qanə,
+Döndərdi üzarın həvəsi bağrımı qanə,
 
 Nəy kimi nəvaya gəlib üşşaq ədər əfgan.
 
 Əy məhr-i münəvvər, sənə övsaf nə hacət,
 
-Hər yərdə camalm süxəni türfə həkayət,
+Hər yərdə camalın süxəni türfə həkayət,
 
 Söz çoxdu, budur müxtəsər, əy kan-i lətafət,
 

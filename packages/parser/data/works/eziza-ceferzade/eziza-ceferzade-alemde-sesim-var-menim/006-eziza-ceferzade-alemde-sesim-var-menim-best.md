@@ -11,7 +11,7 @@ order: 6
 sourceNote: 'https://www.kitabxana.net/files/books/file/1368986160.pdf#page=11'
 status: DRAFT
 ---
-Gecədən xeyli keçmişdi. Gözlərindən yuxu tökülən sazandalar evlərinə getmiş, otaqda təkcə Sona ilə Mütrüf Ədil qalmışdı. Onlar təzə bir oyun havasını məşq etməklə məşğul idilər. Otağın baş və ayaq tərəfində yanan iki onluq lampanın işığında Sona rəqs edirdi. Mütrüf Ədil əlmdəki dəflə ahəng tutur və artıq qocalsa da, anası Gülzamanın çənəsi kimi möhkəm çənəsilə oyun havasını çalırdı. Sona rəqsin yeni yollarını, təzə hərəkətləri dönə-dönə təkrarlamaqdan yorulmurdu...
+Gecədən xeyli keçmişdi. Gözlərindən yuxu tökülən sazandalar evlərinə getmiş, otaqda təkcə Sona ilə Mütrüf Ədil qalmışdı. Onlar təzə bir oyun havasını məşq etməklə məşğul idilər. Otağın baş və ayaq tərəfində yanan iki onluq lampanın işığında Sona rəqs edirdi. Mütrüf Ədil əlindəki dəflə ahəng tutur və artıq qocalsa da, anası Gülzamanın çənəsi kimi möhkəm çənəsilə oyun havasını çalırdı. Sona rəqsin yeni yollarını, təzə hərəkətləri dönə-dönə təkrarlamaqdan yorulmurdu...
 
 Qız oynadıqca onun kölgəsi divarlara düşür və sanki Sonanın dövrəsində onlarla xəyali rəqqasə fırlanır, onun hərəkətlərini təqlidə çalışırdı. Hər ikisinin başı rəqsə qarışmışdı. Bayır isə zil qaranlıq idi.
 
@@ -487,7 +487,7 @@ Sonra içəri keçdi... Anamı haçan, necə gördü, nə dedi, bilmədim. Amma 
 
 – Suss!
 
-...Amma artıq gec idi, mənim qeyri-ixtiyari qışqırtım anamm yalvarışları Səlbi bəyimi bidar eləmişdi; ya özü çölə çıxmışdı... Onsuz da naxoş arvad pis yatırdı, axır vaxtlarda isə lap yuxusu ərşə çəkilmişdi.
+...Amma artıq gec idi, mənim qeyri-ixtiyari qışqırtım anamın yalvarışları Səlbi bəyimi bidar eləmişdi; ya özü çölə çıxmışdı... Onsuz da naxoş arvad pis yatırdı, axır vaxtlarda isə lap yuxusu ərşə çəkilmişdi.
 
 Birdən qapıda ikinci bir kölgə göründü, bu o idi! Səlbi bəyim ağır-ağır irəliləyib, astanada durmuş, qapının çərəngüləsinə söykənmişdi, artıq tabı qalmamışdı, güclə ayaq üstündə dururdu...
 
@@ -909,7 +909,7 @@ Arvad məsələni başa düşdü, gülümsədi:
 
 – Bıy, başıma xeyir, neyşə bilmək olmur, evlənən sən deyilsən bəyəm? Belə Bəyimxanım xalanın qızı Ceyranı.
 
-Seyid Əzimin qəlbi qismən sakitləşdi, o, Ceyranı ömründə görməmişdisə də, "Fit dağından köçüb gəlmiş" və uzaq ana qohumlarından olan anasını, Bəyim xalanı tanıyırdı. Arvad bacılığı Kiçginəxamıngilə tez-tez gələr, çox vaxt rəfiqəsi ilə birlikdə yorğan-döşək salmaq kimi mövsümi işlərdə ona kömək elər, bəzən burda gecələrdi də; yaşlı bir qadm olmasına baxmayaraq: oğlu yerində olan Ağadan yaşmaqlanardı. Amma bununla belə Seyid Əzim onu görmüşdü, gözəl deyiləcək qədər yaraşıqlı, gülərüzlü bir qadın idi. O, "Əgər, "anasına bax qızını al" məsəli doğrudursa, onda mən börkümü göyə ataram" deyə düşündü. Daha başqa çarə yox idi. "Dədəm də, babam da, bütün el-obam da belə evlənib. Mənim kimi sortalar eşqinə düşüb, görüb-aşıqlayıb evlənən bəxtəvər bu diyarda yoxdu. Gec-tez bu olasıdı. Yaxşısı budu, nə anamı rəncidə eləyim, nə də Bəyim xala kimi tərbiyəli bir arvadın əlində böyümüş baş yoldaşım rədd eləyim. Sonra Allah bilir kimə ürcah ollam. Bunlar heç olmasa doğrudan da nəcib, hamısı da az-çox əhli-qələm tayfadı".
+Seyid Əzimin qəlbi qismən sakitləşdi, o, Ceyranı ömründə görməmişdisə də, "Fit dağından köçüb gəlmiş" və uzaq ana qohumlarından olan anasını, Bəyim xalanı tanıyırdı. Arvad bacılığı Kiçginəxamıngilə tez-tez gələr, çox vaxt rəfiqəsi ilə birlikdə yorğan-döşək salmaq kimi mövsümi işlərdə ona kömək elər, bəzən burda gecələrdi də; yaşlı bir qadın olmasına baxmayaraq: oğlu yerində olan Ağadan yaşmaqlanardı. Amma bununla belə Seyid Əzim onu görmüşdü, gözəl deyiləcək qədər yaraşıqlı, gülərüzlü bir qadın idi. O, "Əgər, "anasına bax qızını al" məsəli doğrudursa, onda mən börkümü göyə ataram" deyə düşündü. Daha başqa çarə yox idi. "Dədəm də, babam da, bütün el-obam da belə evlənib. Mənim kimi sortalar eşqinə düşüb, görüb-aşıqlayıb evlənən bəxtəvər bu diyarda yoxdu. Gec-tez bu olasıdı. Yaxşısı budu, nə anamı rəncidə eləyim, nə də Bəyim xala kimi tərbiyəli bir arvadın əlində böyümüş baş yoldaşım rədd eləyim. Sonra Allah bilir kimə ürcah ollam. Bunlar heç olmasa doğrudan da nəcib, hamısı da az-çox əhli-qələm tayfadı".
 
 Oğlunun xatirindən nə keçdiyini bilməyən ana, gəncin dərin xəyala dalmasından darıxdı:
 

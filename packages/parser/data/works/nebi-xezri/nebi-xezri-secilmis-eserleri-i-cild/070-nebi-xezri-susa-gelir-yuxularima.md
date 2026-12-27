@@ -75,7 +75,7 @@ dinmir tar simi,
 Elə bil bəlalı qaçqınlar kimi,
 Burdan "Muğamat" da didərgin düşüb.
 
-Şuşam, uca tutdm
+Şuşam, uca tutdun
 səni ana tək,
 O yerə quş kimi qanad açmışam.
 Üç rəngli bayrağım ucalanadək,

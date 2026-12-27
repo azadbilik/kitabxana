@@ -363,7 +363,7 @@ Dahi şairin sərvət sahiblərini qamçılaması. Mirzə Ələkbər Sabir Tahir
 
 Tətillər. Rusiyada çarizmin irticası başlandığı ilk günlərdə Bakı proletariatı mübarizəni davam etdirirdi. Çarizm terror üsulilə, tindən güllə atmaqla, gecə qaranlığında pusquda durub, xəlvəti və qəflətən fəal mübarizləri aradan çıxardırdılar.
 
-Xanlar Səfərəliyev də mübariz fəhlə başçılarından biri kimi Bibiheybət mədənlərinda ad çıxarmışdı. Onun işlədiyi mədənin müdirm Abuzərbəy jandarm və polisin razılığı ilə Xanlara qarşı sui-qəsd hazırlayır və 1907-ci il sentyabrın 19-da ikinci növbədən çıxıb evə qayıdanda Zəfər Rəcəbov adlı sanının açdığı atəşdən yaralanır. Xanların həmyerlisi Əsəd Qarayev onu xəstəxanaya çatdırır, lakin yara ağır olduğundan Xanları xilas etmək mümkün olmur, dörd gündən sonra vəfat edir.
+Xanlar Səfərəliyev də mübariz fəhlə başçılarından biri kimi Bibiheybət mədənlərinda ad çıxarmışdı. Onun işlədiyi mədənin müdirin Abuzərbəy jandarm və polisin razılığı ilə Xanlara qarşı sui-qəsd hazırlayır və 1907-ci il sentyabrın 19-da ikinci növbədən çıxıb evə qayıdanda Zəfər Rəcəbov adlı sanının açdığı atəşdən yaralanır. Xanların həmyerlisi Əsəd Qarayev onu xəstəxanaya çatdırır, lakin yara ağır olduğundan Xanları xilas etmək mümkün olmur, dörd gündən sonra vəfat edir.
 
 Bu qara xəbər şəhərə, zavod və mədənlərə ildırım sürətilə yayılır, şiddətli hiddət, qəzəb və təəssüfə səbəb olur, dəfn mərasimi izdihamlı siyasi nümayişə çevrilir; 20.000 adam cənazəni son məkanına müşayiət edir, dəstələr şəhərin mərkəzindən Şıx kəndinə tərəf sel təkin axışır. Bu qeyri-adi izdihama 200 atlı kazak və güclü polis dəstəsi nəzarət edirdi.
 

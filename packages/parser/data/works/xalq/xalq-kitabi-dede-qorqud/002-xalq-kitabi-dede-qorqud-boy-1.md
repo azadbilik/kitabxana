@@ -180,7 +180,7 @@ gəlmədi; üçüncidə kəndüyə zərb eylədi, qatı doldı, sıqdı südlə 
 At ayağı külük, ozan dili çevik olur. Xanım, oğlanın qırq gündə yarası onaldı, sapasağ oldı. Oğlan ata binər, qılıc quşanar oldı, av avlar, quş quşlar oldı. Dirsə xanın xəbəri yoq, oğlancuğın öldi bilür.
 Ol qırq namərdlər bunı duydılar; “nə eyləyəlim?” - deyü danışdılar. “ Dirsə xan əgər oğlancığın görərsə, oturmaz, bizi həb qırar,” -dedilər. “Gəlün, Dirsə xanı tutalım, ağ əllərin ardına bağlayalım, qıl sicim ağ boynma taqalım, alubanı kafir ellərinə yönələlim,” deyü Dirsə xanı tutdılar.
 Ağ əllərin ardına bağladılar, qıl sicim boynuna taqdılar, ağ ətindən qan çıqınca dögdilər. Dirsə xan yayan, bunlar atlu yüridilər, alubanı qalın kafir ellərinə yönəldilər. Dirsə xan tutsaq oldı gedər.
-Dirsə xanın tutsaq olduğmdan Oğuz bəglərinin xəbəri yoq.
+Dirsə xanın tutsaq olduğundan Oğuz bəglərinin xəbəri yoq.
 Məgər, sultanım, Dirsə xanın xatunı bum duymış. Oğlancuğma qarşu varub soylamış görəlim, xanım, nə soylamış.
 Aydır:
 Görürmisin, ay oğul, nələr oldı?!
@@ -198,7 +198,7 @@ Yüri, oğul! Baban sana qıydısa, sən babana qıymağıl! - dedi.
 Oğlan anasının sözin sımadı. Buğac bəg yerindən uru durdı, qara polat uz qılıcın belinə quşandı, ağ tozluca qatı yayını əlinə aldı, altun cidasın qolma aldı, bədəvi atmı tutdurdı, butun bindi. Qırq yigidin boyına aldı, babasının ardınca yortub getdi.
 Ol namərdlər dəxi bir yerdə qonmuşlardı, al şərabın itisindən içərlərdi. Buğac xan çapub yetdi. Ol qırq namərd dəxi bunı gördilər. Ayıtdılar: “ Gəlün, varalım, şol yigidi tutub gətürəlim, ikisini bir yerdə kafirə yetürəlim!” - dedilər. Dirsə xan aydır: “Qırq yoldaşım, aman! Tanrının birliginə yoqdur güman!
 Mənim əlümi şeşin, qolça qopuzım əlümə verin, ol yigidi döndərəyim. Gərək bəni öldürün, gərək dirgürün, qoyu verin”, - dedi.
-Əlini şeşdilər qolça qopuzm əlinə verdilər. Dirsə xan, oğlancuğı idügin bilmədi; qarşu gəldi. Soylar, görəlim, xanım, nə soylar:
+Əlini şeşdilər qolça qopuzun əlinə verdilər. Dirsə xan, oğlancuğı idügin bilmədi; qarşu gəldi. Soylar, görəlim, xanım, nə soylar:
 Aydır:
 Boynı uzun bədəvi atlar gedərsə, mənim gedər.
 Sənin də içində binədin varsa, yigit, degil mana,

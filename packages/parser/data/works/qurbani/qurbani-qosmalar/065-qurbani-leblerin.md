@@ -32,7 +32,7 @@ Bir laçınsan, sarı sarın olmasa,
 Mənim kimi can-nisarın olmasa,
 Düşər ol dəm çox sorağa ləblərin!
 
-Olsun fəda mülkü-malm zülfünə,
+Olsun fəda mülkü-malın zülfünə,
 Çəkər məni dərd, xəyalım zülfünə,
 Heyran oldum mən, a zalım, zülfünə,
 Qoymur ancaq danışmağa ləblərin!

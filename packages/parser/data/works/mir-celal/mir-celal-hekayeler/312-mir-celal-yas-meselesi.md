@@ -48,7 +48,7 @@ Bu dəfə ixtilaf lap heç nədən başladı. Mən deyim, siz də eşidin. Heç 
 
 Kəblə Nəsib kimdir? Bilmirəm, qonşular tanımır, mən də tanımıram, qəzetlərdə də belə ad, belə mərhum yoxdur. Kəblə Nəsib adında nə qohum, nə tanış bilirəm. Soyunub rahatlanıram, olub-olmayandan özümə xörək, qayğanaq, kartoşka düzəldirəm. Saat 10-11-ə yaxın arvad gəlib çıxır.
 
-– Hardaydm, arvad?
+– Hardaydın, arvad?
 
 – Yasda!
 

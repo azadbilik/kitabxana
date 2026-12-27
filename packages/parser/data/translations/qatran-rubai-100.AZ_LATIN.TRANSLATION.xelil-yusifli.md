@@ -15,4 +15,4 @@ status: PUBLISHED
 Varlığım sənindir, inan, ey sənəm.
 Xəstəyəm, dərmanım ən yaxın həmdəm.
 Sənsiz mən bir heçəm... sən gəlsən əgər,
-Yaxm düşə bilməz nə kədər, nə qəm.
+Yaxın düşə bilməz nə kədər, nə qəm.

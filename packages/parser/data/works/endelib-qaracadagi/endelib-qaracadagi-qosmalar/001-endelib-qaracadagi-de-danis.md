@@ -16,7 +16,7 @@ Ala gözlü yanm, indi de, danış!
 Billah sənə qurban olmaqdır peşəm,
 Yoxdur menim özge karım, de, danış!
 
-Çem-xəm ilen soyunmağın, yatmağm,
+Çem-xəm ilen soyunmağın, yatmağın,
 Hərden gözün qıyıb, qaşın atmağın,
 Şirin-şirin nazü işvə satmağın,
 Əldən alıb ixtiyanm, de, danış!
@@ -32,6 +32,6 @@ Sən mən ilə kəmlütf olan zamandan,
 Qara keçir mziganm, de, danış!
 
 Bir bülbül oxurdu gül budağında:
-- Gərək səbr eyləmək yar fərağmda.
+- Gərək səbr eyləmək yar fərağında.
 Əndəlibəm, qışın belə çağında -
 Sənsən mənim gülüzanm de, danış!

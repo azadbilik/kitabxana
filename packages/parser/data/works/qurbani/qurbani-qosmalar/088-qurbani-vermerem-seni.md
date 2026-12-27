@@ -25,5 +25,5 @@ Güllü Dağıstana vermərəm səni.
 
 Qurbani der: can içində can gələ,
 Yaş yerinə gözlərimdən qan gələ,
-Camalm görməyə Süleyman gələ,
+Camalın görməyə Süleyman gələ,
 Taxti-Süleymana vermərəm səni!

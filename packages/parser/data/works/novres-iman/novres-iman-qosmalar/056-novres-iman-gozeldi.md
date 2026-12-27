@@ -25,7 +25,7 @@ Dinəndə, insana xoş gəlir səsi,
 
 Gözdən qoymaq olmaz belə sirdaşı,
 Nə gözəl çəkilib, qaradı qaşı.
-Tərlan tamaşalı, xublarm başı,
+Tərlan tamaşalı, xubların başı,
 Dəyişmərəm ol qılmana, gözəldi.
 
 Mahalda, obada heç tayı yoxdu,

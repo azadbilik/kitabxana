@@ -45,7 +45,7 @@ De görüm, xədqi sədaqətli olan yer neredir?
 Naxçıvan tekce deyil, dəxli bunun her yerədir,
 Çünki her işdə deyirlər bu cəmaət, bizə nə?
 
-Saxlayır mollalan, şeyxi danosbaz tərəfm,
+Saxlayır mollalan, şeyxi danosbaz tərəfin,
 Yıxılır her biri bir səmtə görür orda nəfın,
 Şpiyonlar odu kim zərrəcə pozmur da kefin,
 Molla, xan çünki deyir batsa da millət, bizə nə?

@@ -22,7 +22,7 @@ Bu aləmdə mənim tək, heç sərgərdan olan varmı?
 Əgər əzm etsəm bir yana, yox onda həmrahım,
 Bu aləmdə mənim tək, heç sərgərdan olan varmı?
 
-Kimə pünhan sirrm şərh eylədim, həm qıldı aşkara,
+Kimə pünhan sirrin şərh eylədim, həm qıldı aşkara,
 Kimə dərdim deyən dəm, xəşmilə ol gəldi goftara.
 Kimə biçaralıq izhar qıldım, yox dedi çara,
 Bu aləmdə mənim tək, heç sərgərdan olan varmı?

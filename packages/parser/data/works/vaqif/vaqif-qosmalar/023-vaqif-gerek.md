@@ -27,7 +27,7 @@ Qoynu içi guya müşklə ənbər,
 
 Basdığı torpağı yalanmaq gərək.
 
-Sərxoş durub saraymdan baxanda,
+Sərxoş durub sarayından baxanda,
 
 Ağ gərdənə həmayillər taxanda,
 
