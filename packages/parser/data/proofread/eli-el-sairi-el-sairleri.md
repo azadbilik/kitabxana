@@ -38,8 +38,8 @@ Ayna qabağına siyah tillərin.
 
 # Gözəlin
 
-Gözü bademdir, gərdəni mina,
-Şüşədəndir sol-sağı gözəlin.
+Gözü badamidir, gərdəni mina,
+Şüşədəndir solu-sağı gözəlin.
 Kəbə qəndilidir pistan, rəna,
 Qoynu içi cənnət bağı gözəlin.
 

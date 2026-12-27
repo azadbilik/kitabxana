@@ -16,7 +16,7 @@ Bir ox atıb könlüm evin yıxarsan,
 Qanrılıb qanrılıb nagah baxarsan,
 Qan eylər gözlərin, ay qız, amandı
 
-Yerində kəklik kimi yırğanır,
+Yeriyəndə kəklik kimi yırğanır,
 Qayın anası onu məndən qorğanır,
 Hər tilinə beş yüz tümən bağlanır,
 Qan eylər gözlərin, ay qız, amandı

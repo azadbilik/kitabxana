@@ -15,7 +15,7 @@ status: DRAFT
 Kim gələrsə bu cahana lütfi-yəzdanam deyir,
 Pəhləvanam yer yüzündə əhli-colanam deyir
 
-Zal-u-Rüstəm tab qılmaz, sovyah kimdir qəhrəman,
+Zal-u-Rüstəm tab qılmaz, söylə kimdir qəhrəman,
 Rüz-i-meydani-cəng cuyəm, şiri-dövranam deyir
 
 İrtikabi ləhv-ü-ləbə, mərifətdən bixəbər,

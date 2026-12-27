@@ -2,7 +2,7 @@
 
 # Var
 
-Yenə gözüm düşdü bir mah cəmalə,
+Yenə gözüm düşdü bir məh cəmalə,
 Ağ üzündə qara müşki xalı var,
 Həlqə-həlqə olub zülfi-müşkini,
 Maşallah, əcəb xətt və xalı var

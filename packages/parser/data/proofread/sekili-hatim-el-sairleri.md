@@ -35,7 +35,7 @@ Görübən xəlayiq düşdü əfqanə,
 Məhşərdən bu da bir əlamət oldu
 
 Çevirib ətrafın iki səf saldat,
-Dolanır əlində təği komandat,
+Dolanır əlində tiği komandat,
 Cəzm oldu bunlara həyatdən məmat,
 Qan yaşı çöllərə rəvayət oldu
 

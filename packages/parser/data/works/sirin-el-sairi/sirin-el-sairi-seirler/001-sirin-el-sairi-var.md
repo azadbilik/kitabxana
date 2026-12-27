@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Yenə gözüm düşdü bir mah cəmalə,
+Yenə gözüm düşdü bir məh cəmalə,
 Ağ üzündə qara müşki xalı var,
 Həlqə-həlqə olub zülfi-müşkini,
 Maşallah, əcəb xətt və xalı var

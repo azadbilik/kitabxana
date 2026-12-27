@@ -9,7 +9,7 @@ Dərd-qəmin barkeşi olmuşam,
 
 Rövnəqi var hər nə desəm yaranlar,
 Qəmzə ilən bağrım başın yaranlar,
-Bizi bunda tənha qoydu yaranlar,
+Bizi munda tənha qoydu yaranlar,
 Könül eşq səmənddin naqaləmindi
 
 İslah olmaz öyrətmədin yaxamı,

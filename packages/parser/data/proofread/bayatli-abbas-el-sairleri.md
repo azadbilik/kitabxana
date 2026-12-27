@@ -3,7 +3,7 @@
 # Bismillah
 
 Qaşına yazılmış sətir bismillah
-Həbibin surəsi nəsrun minəllah
+Həbibin surəyi-nəsrun minəllah
 Üzünü görən deyir əlhəmdülillah
 Adı kafir isə imanə gələr
 
@@ -14,7 +14,7 @@ Eşitmiş ki canan seyranə gələr
 
 Hüsnün tək açılmaz çəməndə hər gül
 Neçə can vermədi vəslinə bülbül
-Cəmalın şəmində yandı mürği-dil
+Cəmalın şəminə yandı mürği-dil
 Neçə kim şöləyə pərvanə gələr
 
 Kimin var sən təki gül üzlü yarı

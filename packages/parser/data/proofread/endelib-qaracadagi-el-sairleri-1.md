@@ -11,7 +11,7 @@ Həmnişin olmusan ol xosrovi-xaqanə, pilov.
 Səni xoş xəlq eliyib qadiri-həyyü mütəal,
 Üzünə vermisən ədviyyə ilə zeyb ü cəmal.
 Gər səni təbx eliyə bir büti-pakizəxisal,
-Yeyə daim səni hər kimsə tapar kəsbi-kəmal,
+Yesə daim səni hər kimsə tapar kəsbi-kəmal,
 Şübhə yoxdur gətirirsən ölünü cana, pilov.
 
 Belə rəngin pilovun dürlü müəmması gərək,

@@ -14,7 +14,7 @@ Ağ alnında kəsik tellərə qurban
 
 Hilal qaşın giriftarı olmuşam,
 Nərgislərin mən bimarı olmuşam,
-Saralmışam zər təki sarı olmuşam,
+Saralmışam zər tək sarı olmuşam,
 Yanağında açılan güllərə qurban
 
 Deyirəm qamətinə sərvi-gülüstan,

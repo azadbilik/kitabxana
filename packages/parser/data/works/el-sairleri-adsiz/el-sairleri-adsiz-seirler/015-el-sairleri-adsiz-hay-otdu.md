@@ -16,7 +16,7 @@ Gəlib yar ötdü, hay ötdü,
 Xəbərdar olmadın könlüm,
 Vəfadar ötdü, hay ötdü.
 
-Sənin qəmzənin xədəngindən
+Sənin qəmzən xədəngindən
 Gələn naveklərin bir-bir
 Mücərrəd keçdi köksümdən,
 Ələmdar ötdü, hay ötdü.

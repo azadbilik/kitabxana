@@ -36,9 +36,9 @@ Dünyadan almamış kamı
 Səkkiz uçmaq, yeddi damı
 Dolunca gözlərəm səni
 
-# Gəraylı: Ağalar, biwəfa yardan
+# Gəraylı: Ağalar, bivəfa yardan
 
-Ağalar, biwəfa yardan
+Ağalar, bivəfa yardan
 Mən dönərəm, könül dönməz
 İşi cövrü-cəfa yardan
 Mən dönərəm, könül dönməz

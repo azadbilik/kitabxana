@@ -27,7 +27,7 @@ Tütünüm ərşə çəkilir
 On dörd yaşında bükülür
 Beli yardan ayrılanın
 
-Bu bir badədir, içilməz
+Bu bir badədi, içilməz
 Mərd namərddən seçilməz
 Lal olur, hərgiz açılməz
 Dili yardan ayrılanın

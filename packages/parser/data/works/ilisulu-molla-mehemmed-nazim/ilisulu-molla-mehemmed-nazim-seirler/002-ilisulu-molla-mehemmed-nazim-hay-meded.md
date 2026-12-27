@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Çox çalışdım, mətləbimə çatmadım
-Arzu mənim canda qaldı, hay mədəd
+Arzumanım canda qaldı, hay mədəd
 Əl uzadıb yar dəstindən tutmadım
 Fələk məni ayrı saldı, hay mədəd
 

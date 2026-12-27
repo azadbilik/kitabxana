@@ -23,7 +23,7 @@ Elədi axırda tərsəməni gör,
 Şeyx Sənan tək buta bağları
 
 Niyazməndəm üzün yarın görəndə,
-Bayquşlar çığrışır yarın görəndə,
+Bayqular çığrışır yarın görəndə,
 Ağlar həsrət gözüm yarın görəndə,
 Bulur bir dəm tutsa buta bağları
 
@@ -32,7 +32,7 @@ Təşnəni göndərsin, canıma gəlsin,
 At tir oxların, canıma gəlsin,
 Kəmandarsan gözlə buta bağları
 
-Bizə cövr elədi qəlbi üzündən,
-Qal desə qalarıq qəlbi üzündən,
-Dosti der: görəsən qəlbi üzündən,
+Bizə cövr elədi kəlbi üzündən,
+Qal desə qalarıq kəlbi üzündən,
+Dosti der: görəsən kəlbi üzündən,
 Boynuma salıbsan buta bağları

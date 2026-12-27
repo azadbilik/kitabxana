@@ -19,11 +19,11 @@ Guyaki əlində İran eli var
 
 Baxıban şad olur dost-u-düşmanlar,
 Sənə qurban olsun nazənin canlar,
-Bir tərəf olubdur çox xanimanlar,
+Bərtərəf olubdur çox xanimanlar,
 Özü şeyda bülbül, qönçə gülü var
 
 Peşimanlıq əl verdi, göndərdim qasid,
-Yaman bəlalara tuş olsun həsid,
+Yaman bəlalara tuş olsun hasid,
 
 @@ 305
 

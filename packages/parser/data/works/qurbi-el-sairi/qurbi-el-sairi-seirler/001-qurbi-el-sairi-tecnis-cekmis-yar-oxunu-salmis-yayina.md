@@ -32,7 +32,7 @@ Sevir cigərimdən yağı sevdiyim,
 Ötübdür, görmədim yağı sevdiyim,
 Salın gözlərimə bu sədaqları.
 
-Alıbdır canımı məndən o yarı,
-Söylə aşiqlərin olsun o yarı,
-Ağlama (Qurbi), görsən o yarı,
+Alıbdır canımı məndən ol yarı,
+Söylə aşiqlərin olsun ol yarı,
+Ağlama (Qurbi), görsən ol yarı,
 Xəbərdar eylər bu sədaqları.

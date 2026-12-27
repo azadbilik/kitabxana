@@ -28,5 +28,5 @@ Yanasan yanasan yandırdın məni
 
 Əkbərəm olmuşam dəli divanə
 Məskənim olubdur belə viranə
-Yanaram şəmə nicə pərvanə
+Yanaram şəminə nicə pərvanə
 Yanasan yanasan yandırdın məni

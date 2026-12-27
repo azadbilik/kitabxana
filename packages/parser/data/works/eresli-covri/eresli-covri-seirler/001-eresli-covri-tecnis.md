@@ -19,7 +19,7 @@ Dişin bənzər hərf içində Yasinə
 
 Məcnun kimi gənə düşdüm diləmən,
 Doğra kabab bağrım dilək diləmən,
-Cəmal görüb ləb dişlibən diləmən,
+Cəmal görüb ləb dişilib diləmən,
 Xızr olmazmı gərdən qucan Yasinə
 
 Gəyi rəxtəki bağı kəşt it yerihi,

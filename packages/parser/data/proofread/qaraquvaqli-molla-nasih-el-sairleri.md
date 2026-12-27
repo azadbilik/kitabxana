@@ -4,7 +4,7 @@
 
 Bir xəlvətdə fürsət bulub tutasan
 Tər xınalı nazik əlin bu qızın
-Bənövşə tək ipləyəsən gəlini
+Bənövşə tək iyləyəsən gəlini
 Çəkəsən şanəyə telin bu qızın
 
 Ağ üzündən busəsini alasan

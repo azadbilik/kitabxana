@@ -19,7 +19,7 @@ Mənim sirrim xalqa bəyan eyləmə.
 
 Səhər-səhər sərin yellər istərəm,
 Dost yanından təzə xəbər istərəm,
-Səni qızıl qəfəsdə bəslərəm,
+Səni qızıl qəfəsdə bəsdərəm,
 Mənim sirrim xalqa bəyan eyləmə.
 
 Tutu quşu, sənə qurban olaram,
