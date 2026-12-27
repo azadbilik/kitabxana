@@ -31,12 +31,12 @@ Olmuş bizə qismət bu yəqin ruzi-əzəldən
 İbrət bizə yox haləti-dünyanı görəndə
 
 İcad qılıb xarici millət qramafon
-Hazırdır danışmaqdan ötrü hər yerə telefon
+Hazırdı danışmaqdan ötür hər yerə telefon
 On gün yolunu bir günə təy eylədi vaqon
 Qan ağlaram eşşəklə bu karvanı görəndə
 
 İnsanlar olub bir-birinə gör necə yağı
-Keçmiş bunların qeyrət-himmətli çırağı
+Keçmiş buların qeyrət-himmətli çırağı
 Baxdıqca qəzetlərdə çəkir sinəmə dağı
 İranda bu nahaq tökülən qanı görəndə
 
@@ -63,13 +63,13 @@ Həm şəhrə verir parçanı, həm əhli-dəhata
 Fikir ilə sən ol dövləti-Osmanı görəndə
 
 Üç put yun ilə biz edirik bir kəbə hazır
-Həm rəngi gözəl, həm ərişi, arğacı cəvahir
+Həm rəngi gözəl, həm əriş, arğacı cəvahir
 Sövdagər alır mayəsinə gər ola nazir
 Çox fəxr edirik bir belə sövdanı görəndə
 
 Hər yerdə ki bərpa olunur məclisi-işrət
 Başdan ayağa xərc, hədər, çoxlucə bidət
-İzhari-tənəffür eylər əhli-bəsirət
+İzhari-tənəffür eyləyir əhli-bəsirət
 Berdanqa ilə xəncəri-bürranı görəndə
 
 Üç-dördü görürsən gəlinin kəsdi qabağın
@@ -78,7 +78,7 @@ Ver xələtimi, zərrəcə tərpətmə ayağın
 Hər iş düzəlir cifeyi-dünyanı görəndə
 
 Toy içrə çörək hazır edər bir neçə övrət
-Başlarlar onlar etməyə bir növ hökumət
+Başlarlar olar etməyə bir növ hökumət
 Hər kim gələ məclisdə, verə onlara xələt
 Oxlayda dolanmış quru yuxanı görəndə
 

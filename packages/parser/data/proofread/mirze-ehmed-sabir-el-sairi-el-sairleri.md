@@ -20,7 +20,7 @@ Qəlbdən zail olur gər ola hər növ kədər,
 Bir günüm keçsə bilir xaliq özü sənsiz əgər,
 Olur əhvalım o gün xeyli pərişan, samavar.
 
-Aftafa nədir ki, çayı edir xeyli xərab,
+Aftaba nədi kim, çayı edir xeyli xərab,
 Çayı bədbu edir, nəfsə verir çoxlu əzab,
 Qaynayınca kəsilir dildə olan taqət-ü-tab,
 Sənə çaydan bərabər deyil, ey aliyi-cənab,
@@ -42,7 +42,7 @@ Dəhrdə çox tapılır bir belə nadan, samavar.
 
 Çayniki başda sənə sən gül-hamra kimidir,
 Stəkan-nəlbəkisi lölö-lala kimidir,
-Mehrba səndsən, istəbrəq-dibə kimidir,
+Mehrba səndsən, istəbrəq-diba kimidir,
 Qaşıq çay biyaz-yədi-bəyza kimidir,
 Yer üzündə əsəri-ravzeyi-rizvan, samavar.
 
@@ -92,7 +92,7 @@ Axır günü bizlərdə olar, tək qalarıq aç,
 Gəl and içim ol ayeyi-Qurana, cəmaət.
 
 Məxdumi-Mükərrəm Əli nəvadə Hacı Xan,
-Taciriliyi aləmdə hesab elədi asan,
+Tacirliyi aləmdə hesab elədi asan,
 Axır qalacaq nisyə verib didəsi giryan,
 Borclu aparar hər nə ki var qapıda heyvan,
 Siz onda baxın nalə vü əfqana, cəmaət.
@@ -128,19 +128,19 @@ Qaldı aciz işinə həzrəti-Loqman birənin.
 Çarə olmaz nə qədər eyləyəsən ah-u-fəğan,
 Sübhədək baldır ki, çiynəcək verməz aman,
 Rəhm-insaf ola qəlbində bunun yoxdu inan,
-Nə Kərimxanidir, nə Şeyxidir, nə Lutar Aqan,
-Tapmadım məzhəbin mən bu bəd arkan birənin.
+Nə Kərimxanidi, nə Şeyxidi, nə Lutar Aqan,
+Tapmadım məzhəbini mən bu bəd arkan birənin.
 
-Bilmirəm indi qaçım hansı vilayətə gedim,
-Ya şikayətə əlindən ağa saldata gedim,
-Suda, sərdara və ya köhnə komendanta gedim,
+Bilmirəm indi qaçım hansı vilayata gedim,
+Ya şikayata əlindən ağa saldata gedim,
+Suda, sərdara və ya köhnə qamindata gedim,
 Ya minim faytona, Tiflisə, qubernata gedim,
 Çarəsin bəlkə edə sahibi-divan birənin.
 
 (Bit) genə bir yumşaq, aciz-u-nalan kişidir,
-Tutub öldürməyi onu xırda uşaqlar işidir,
-Köpək oğlu birənin yerişi uyrişidir,
-Sübhədək yorğanın altı bunların uyrişidir,
+Tutub öldürmək onu xırda uşaqlar işidir,
+Köpək oğlu birənin yerişi ov yerişidir,
+Sübhədək yorğanın altı buların uyrişidir,
 Biri nahırçı olur, biri də çoban birənin.
 
 Bir gecə mənzil olub Sabirə bu dağ dərəsi,

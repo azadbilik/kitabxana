@@ -16,7 +16,7 @@ Nə əcəb bal ləbindən olı cari bu qızın
 
 Nə əcəb inci dür dənə kimi ağ dişi var,
 Nə əcəb badi-sabadən telinin cünbişi var,
-Nə əcəb naz edüb işvə ilə gərdişi var,
+Nə əcəb naz edübən işvə ilə gərdişi var,
 Nə əcəb əhdü peymanə müvafiq işi var,
 Nə əcəb köyçək imiş tutduğu karı bu qızın
 

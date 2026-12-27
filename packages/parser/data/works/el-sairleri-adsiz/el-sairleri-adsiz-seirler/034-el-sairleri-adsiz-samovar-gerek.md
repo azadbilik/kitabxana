@@ -22,14 +22,14 @@ Büllur ola stəkan,
 Zülfü müənbər gərək.
 
 Podnos ola rəng-bərəng,
-Narınc, limon, badrəng,
+Narınc, limu, badrəng,
 Çay qutusu da qəşəng,
 Belə müqərrər gərək.
 
 Çay Xəta və Xotən,
 Tacir əhli-Yəmən,
 Yəni Papofdan gələn,
-Ləl bərabər gərək.
+Lələ bərabər gərək.
 
 Çay verən arvad ola,
 Təbxdə ustad ola,

@@ -24,7 +24,7 @@ Desinlər ki, xanım ceyran olubdur
 
 Bilmərrə əl götürdüm ana bacıdan,
 Axşamacan sözü adam acıdan,
-Nə gələcək qoqquzludan qaçıdan,
+Nə gələcək qoqquzludan qacıdan,
 Cırıq-mırıq hamı Şirvan olubdur
 
 Görmüşdük ki hər vaxt adam qocalı,

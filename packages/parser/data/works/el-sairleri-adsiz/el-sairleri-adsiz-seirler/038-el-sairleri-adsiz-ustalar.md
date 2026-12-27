@@ -21,7 +21,7 @@ Kəfi-zülmətini pür eylədilər mizanın.
 Cümlə alayiş olub kizb, dürüğ və böhtan,
 Doğrudur gər desələr birliyini Sübhanın.
 
-Cabəca bir neçəsin kəşfi-xəlayiq eyləyim,
+Cabəca bir neçəsin kəşfi-xəlayiq edəyim,
 İtiqadı ola saf çöldə gəzən çobanın.
 
 Dərzi, sərrac, külahduz, dəmirçi, zərgər,

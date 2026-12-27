@@ -44,7 +44,7 @@ Almışam yüz kərə İbrahim binadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Ruz-şəb könlüm eyvanında fikri-dilcular mənim,
+Ruz-şəb könlüm evində fikri-dilcular mənim,
 Əqlimi məhv etmədi zülfi-səmənbular mənim,
 Zərrəcə getməz xəyalımdan çü mehrular mənim,
 Dəşti-qəm Məcnunuyam, yoldaşım ahular mənim,
@@ -55,7 +55,7 @@ Dildardan ver bir xəbər.
 Taki ol gündən həvayi-eşqə peyvəst olmuşam,
 Qorxmazam mən Rüstəm, qəmdə zəbərdəst olmuşam,
 Bir pəri gisuyi-müşkininə pabəst olmuşam,
-Badə, cami-xəyali-yardan məst olmuşam,
+Badeyi-cami-xəyali-yardan məst olmuşam,
 Haqq bilir ki bilməzəm imruz-fərdadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
@@ -134,7 +134,7 @@ Münəvvər olsun aləmlər,
 Görünsün mahtab oxqay
 
 Müləvvəndir yədi-beyza,
-Kəsildi səbrim əzizə,
+Kəsildi səbrim əziza,
 Biyaz gərdəndə göy mina,
 Sanasan tir şəhab oxqay
 
@@ -153,7 +153,7 @@ Dolanım başına hər dəm,
 Qadir Allah birliyini sevirsən,
 Yetirgilən bir dəvayə dərdimi,
 Dərdi-dilim dəftərlərə zəbt etdim
-Axır sallam mücləyə dərdimi
+Axır sallam mücəllayə dərdimi
 
 Yarı-yoldaş getdi, qaldım piyada,
 Pirim Şahi-Mərdan, yetişgil dadə,
@@ -327,7 +327,7 @@ Yüz qönçeyi-xəndan ola, könlüm səni istər
 
 @@ 079
 
-Yüz Xosrovi-xaqan və İskəndər, Cəm, Cəmşid,
+Yüz Xosrovi-xaqan və Sikəndər, Cəm, Cəmşid,
 Yüz Məlik Süleyman ola, könlüm səni istər
 
 Yüz qabili-fəhmidə və yüz şairi-dana,
@@ -409,7 +409,7 @@ Hur-u qılmandır,
 Sərvi-xuramandır,
 Qədi şümşadı
 
-Saleh, hələ gəl,
+Salehəm, hələkin,
 Çəkdim əməyin,
 Hüsni-mələyin,
 Zibi-fələyin,

@@ -94,7 +94,7 @@ Cəvahir tək canan oldu arada
 İnsan deyil, gövhər yarım var mənim
 
 — Qız:
-Geyibsən əynində al ilə qumaş
+Geyibsən əyninə al ilə qumaş
 Çünki olmursan mən ilə sirdaş
 Məlik xanım olsun qoy sənə qardaş
 Xidmətində cismü-canım var mənim

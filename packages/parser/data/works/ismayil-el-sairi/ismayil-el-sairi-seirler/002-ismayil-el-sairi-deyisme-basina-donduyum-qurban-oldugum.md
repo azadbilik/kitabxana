@@ -13,9 +13,9 @@ status: DRAFT
 ---
 — İsmayıl:
 Başına döndüyüm, qurban olduğum
-Gözəl, nə dərdin var, söylə də görüm
+Gözəl, nə dərdin var, söylə de görüm
 Yanıb eşqi odına biryan olduğum
-Gözəl, nə dərdin var, söylə də görüm
+Gözəl, nə dərdin var, söylə de görüm
 
 — Pəri xanım:
 İgid, nə deyirsən, cana əzazil
@@ -27,7 +27,7 @@ Mənim dərdim çoxdur, necə söyləyim
 Əlacım yox, dərdin bilsəm gərəkdi
 Qollarımı boynuna salsam gərəkdi
 Əlim oynar, qılınc vursam gərəkdi
-Gözəl, nə dərdin var, söylə də görüm
+Gözəl, nə dərdin var, söylə de görüm
 
 — Pəri xanım:
 Gecə gündüz qəmdən ağrıdı başım
@@ -37,9 +37,9 @@ Cəngə göndərmişəm yeddi qardaşım
 
 — İsmayıl:
 Mən İsmayılam, munda qalayım
-Xəncər alub qara bağrım dilləyim
+Xəncər alub qara bağrım dilayım
 Nola həsrətimi səndən alayım
-Gözəl, nə dərdin var, söylə də görüm
+Gözəl, nə dərdin var, söylə de görüm
 
 — Pəri xanım:
 İgid oğlan, igidlərin sərdarı

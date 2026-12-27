@@ -8,9 +8,9 @@ Fələk qoymaz kimsə yetsin kamalə,
 Baxma bu kəc-rövün dağıdır Yaxşı,
 Ərzi-halım sənə əyandı qərəz.
 
-Aşiq olub məşuqənə yanar,
-Yaxma gələn dərdi-dilim yanar,
-Dedi nədir sədrin üstə yanar,
+Aşiq olub məşuqənə yannar,
+Yaxma gələn dərdi-dilim yannar,
+Dedi nədir sədrin üstə yannar,
 Dedim sən gözəlin dağıdır Yaxşı,
 İçərəm, inanmaz, əyandı qərəz.
 

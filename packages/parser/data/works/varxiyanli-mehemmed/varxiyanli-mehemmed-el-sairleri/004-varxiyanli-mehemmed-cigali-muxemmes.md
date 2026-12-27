@@ -30,7 +30,7 @@ Binası göyçək,
 Başında ləçək,
 Mən deyim gerçək,
 Üzündə birçək,
-İnanın siz, qazılar, gözlər Ülkarıdı bu
+İnanın siz, qazılar, gözəllər Ülkarıdı bu
 
 Göydə mələk, yerdə çiçək, şux şəxəndanı deyim,
 Ləl, incuyi-cəvahir, dürr dəndanı deyim,

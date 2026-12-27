@@ -79,7 +79,7 @@ Zülal ləvləsi ta Mavəraünnəhr caridir,
 Xuda sər çeşmeyi-fəzli-əmim etmiş o bəhrani
 
 Mühiti-ləzzətin hər qətrəsi bir bəhri-raiqdir,
-Əcəbi dər Muxtar olsa hər qətrə şayani
+Əcəbmi dər Muxtar olsa hər qətrə şayani
 
 Səmavər zəmzəmə etməkdə mütrib nəğmə pərdaz ol,
 İraq, üşşaq, Şəhnazi...
@@ -96,7 +96,7 @@ Budur xofüm, məni qərq eyləyə bu çayi-tuğyani
 Zərurət ol qədərdir kim qəzaya razıyım indi,
 Gətirməm əql ü fikrə qeyrəti-əmsal ü əqrani
 
-Nə çarə, belə oldu hökmi-imzayi-qəza naki,
+Nə çarə, belə oldu hökmi-imzayi-qəza nagəh,
 Gərəkdir qismətə razi olaq, ey Kəşfi Vardani
 
 Çay içmək müşkül, əma içməsəm sevda hücum eylər,

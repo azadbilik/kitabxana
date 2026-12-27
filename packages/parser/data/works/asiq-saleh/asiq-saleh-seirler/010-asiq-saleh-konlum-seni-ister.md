@@ -42,7 +42,7 @@ Yüz gözləri məstan ola, könlüm səni istər
 Yüz bülbüli-giryan və pərişan pur əfğan,
 Yüz qönçeyi-xəndan ola, könlüm səni istər
 
-Yüz Xosrovi-xaqan və İskəndər, Cəm, Cəmşid,
+Yüz Xosrovi-xaqan və Sikəndər, Cəm, Cəmşid,
 Yüz Məlik Süleyman ola, könlüm səni istər
 
 Yüz qabili-fəhmidə və yüz şairi-dana,

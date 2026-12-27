@@ -21,7 +21,7 @@ Halal mayəsinə haram qatmıya,
 Bir oğul ki rəqibinə çatmıya,
 O oğulda qeyrət, namus, ar olmaz
 
-Öz sürüdən qurban desən, deyərsən,
+Öz süründən qurban desən, deyərsən,
 Öz yunundan şal toxuyub geyərsən,
 Bəslədiyin bağın barın yeyərsən,
 Yad bağından sənə hayva nar olmaz

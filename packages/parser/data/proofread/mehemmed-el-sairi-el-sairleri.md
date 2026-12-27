@@ -12,7 +12,7 @@ Qızıl güllər boynun əyər,
 Bədnəzər çoxdur, göz dəyər,
 Gedər zəvalə gözlərin
 
-Niqab altından baxan pünhan,
+Niqab altdan baxan pünhan,
 Gəl dərdimə elə dərman,
 Nahaq yerdə eylər bir qan,
 Batar vəbalə gözlərin

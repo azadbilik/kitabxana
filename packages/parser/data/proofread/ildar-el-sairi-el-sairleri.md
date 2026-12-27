@@ -35,4 +35,4 @@ Biri borc eyləyib çoxlu, görürsən tapdı bir qulluq,
 Bir ildə cəm edib dövlət, onu ev tikdirən gördüm
 
 Olub qulluqçudan bədtər nə qədri adlı bəy varsa,
-Biri lüti, biri zani, birin qan içən gördüm
+Biri lüti, biri zani, birini qan içən gördüm

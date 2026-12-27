@@ -18,7 +18,7 @@ Ocağa kəc baxıb etdin xəyanət, ey sək məl'un,
 Ocağın kor olub olsun xəzan ömrün gülüstanı
 
 Nə pəst dünsən, vurdun cahanı bir-birə yeksər,
-İnan, bir pərdə dəstgahın olur axır yəqin fani
+İnan, bir yerdə dəstgahın olur axır yəqin fani
 
 Sənin tək bir Yüsvisü fi sudurin-nas yox hərgiz,
 Qoyubsan yarı yolda müxtəsər hər işdə şeytanı
@@ -56,7 +56,7 @@ Nədəndir kim həmişə bilmənəm bu çərxi-dunpərvər,
 Salıb meydanə hərdəm bir sənin tək dəb nadanı
 
 Öz əmali-bədin katibləri tək namələr üzrə
-Olunmaz aşikarə xeyr sözü kilkindən, ey zani
+Olunmaz aşikarə xeyr söz kilkindən, ey zani
 
 @@ 165
 

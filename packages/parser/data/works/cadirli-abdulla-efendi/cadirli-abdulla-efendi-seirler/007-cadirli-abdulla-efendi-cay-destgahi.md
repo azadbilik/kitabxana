@@ -18,7 +18,7 @@ Küh əmvacını ixrac kənar eyləyibin,
 Bağı-ümidimə vermiş bu qədər rəyyani
 
 Şiddəti-fəsli-zəmistanda yüz rövnəq ilə,
-Əcəba kim bu nə sərdir açılıb gülşəni,
+Əcəba kim bu nə sərdir açılıb gülşani,
 Əndəlibani-çəmən minbəri-şax üzrə qonub,
 Başlamış gör nə Nişabur nəva qovğani
 
@@ -32,7 +32,7 @@ Necə təşbih qılım buna mey-sahbani,
 Müşkrəng ənbər bu lalə sifət rəşhati,
 Fərəhi-badeyi-əhmərdən eşit imkani
 
-Təmi-kövsər, qədəhi sətxi-fələk podnosa,
+Təmi-kövsər, qədəhi səthi-fələk podnosa,
 İntizamında səma əncümidir fincani,
 Tutiya məlvəqəsilə əməl kühli-bəsər,
 Çeşmini rövşən və şayistə qılar əmani
@@ -70,7 +70,7 @@ Dərübin qətrələrin əbyəz edə əlvani
 Sürübin dudi-duxan etməli əflaki duman,
 Sayəban ta ola sərdə fələyin eyvani
 
-Çəkmə qəm dəhrdə boş gün ömürdən ötrü,
+Çəkmə qəm dəhrdə bu beş gün ömürdən ötrü,
 Çünki mən xeyl vəfasız görürəm dünyani,
 Çıxdı maya batırıb nicələrin axırına,
 Çörə ki möhtac edib castqeyi Şirvani
@@ -80,7 +80,7 @@ Yenə saldılar işə qeysi zibib xurmani,
 Mərhəba Molla Süleymanın evi abadan,
 Qəndi duşab çayı Kərdəçöyü reyhani
 
-Axırı qəhvəyə düzdü Hacı Mollaoğlu,
+Axırı qəhvəyə düzdü Hacı Mövlaoğlu,
 İndi tapurmı içə bircə qaşıq ayranı,
 Qırx buğun, arı otu qaynadıb, ey keyf görən,
 Üstə adam çıxacaq başına çək yorğanı

@@ -30,7 +30,7 @@ Sinəm başı düyünlüdü, dağlıdı,
 Elçi bəylər gəldi, sənəm, nə dirsən?
 
 — Şah Sənəm:
-Atama diyin, mərdanə dursun,
+Atama digilən, mərdanə dursun,
 Gələn elçilərin boynunu vursun,
 Məni verir Aşıq Qəribə versin,
 Köpək, mən Lulini nə dindirirsən?

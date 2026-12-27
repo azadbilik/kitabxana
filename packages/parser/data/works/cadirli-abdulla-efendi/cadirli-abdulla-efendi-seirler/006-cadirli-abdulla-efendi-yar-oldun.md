@@ -33,5 +33,5 @@ Sən ki gedib özgələrə yar oldun
 
 Qəm çəkməkdən canım üzüldü billah,
 Dilbəri görsəniz diyin siz Allah,
-Neylmişdi sənə fəqir Abdulla,
+Neyləmişdi sənə fəqir Abdulla,
 Ağyarə gül olub ona xar oldun

@@ -16,7 +16,7 @@ Ey Ağa İbrahim, aya dərdmənd,
 Yüz fitnə bilən, yüz əlli min fənd
 
 Bəzmdə şirin, rəzmdə möhkəm,
-Məsələdə arif, əqli başında cəm
+Məsələdə arif, əqli başda cəm
 
 Sənin tək cahana gəlmiyüb dilir,
 Təmam isbat sənə aləmlər bilir
@@ -24,7 +24,7 @@ Təmam isbat sənə aləmlər bilir
 Qovğa günü cür'ət edüb durucu,
 Kamandar hər yerdən atub vurucu
 
-Gah diyordun: mən arifi-dövran,
+Gah diyordun: mənəm arifi-dövran,
 Güftarıma müntəzirdir neçə xan
 
 Nə babət dolandın, oldun günahxar,
@@ -33,7 +33,7 @@ Nə oldu təqsirin, oldun günahkar
 Bilmədin nə deyib Bəhlul dana,
 Sözü təmam nəsihətdir qanana
 
-Deyib istəməmiş verməyə zadını,
+Deyib istəməmiş vermə zadını,
 Getmə çağırmamış kimsə adını
 
 Nazım mənəm deyib özünü sanma,

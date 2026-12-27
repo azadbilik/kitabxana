@@ -20,7 +20,7 @@ Mənim könlüm bir şad olmaz
 Göyə çəksə baş tayalar,
 Fələk onu tez payalar,
 Hər külüng çapmaz qayalar,
-Hər ikidən Fərhad olmaz
+Hər igiddən Fərhad olmaz
 
 Dərviş olan baxmaz pusta,
 Üslü olan olar usta,

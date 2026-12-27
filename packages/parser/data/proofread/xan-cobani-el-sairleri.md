@@ -66,7 +66,7 @@ Sağrı başmaq suda gəlir,
 Apardı sellər Saranı,
 Bir ala gözlü balanı
 
-Gedək deyək Xan Çobana,
+Gedək deyin Xan Çobana,
 Gəlməsin bu il Muğana,
 Muğan batıb nahaq qana,
 Apardı sellər Saranı,

@@ -27,7 +27,7 @@ Sanasan mürdə-şir ilə bu ortaqdır, şərakətdir
 Kimi yastı papaq örtər, mürid surət, vəli ayı,
 Özü öz halını bilməz, dəli divanə sövdayı,
 Əgər bir məclisə düşsə, içər on stəkan çayı,
-Bunların şeyxinə çayı çox içməklik kəramətdir
+Buların şeyxinə çayı çox içməklik kəramətdir
 
 Ki girərlər namaz üstə, kim bu görür, dana,
 Yeyə bir camış əl çəkməz, soxa bilirsə külxana,

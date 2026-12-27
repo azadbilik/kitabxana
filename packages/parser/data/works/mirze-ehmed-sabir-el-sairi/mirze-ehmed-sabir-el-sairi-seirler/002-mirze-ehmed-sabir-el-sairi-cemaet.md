@@ -47,7 +47,7 @@ Axır günü bizlərdə olar, tək qalarıq aç,
 Gəl and içim ol ayeyi-Qurana, cəmaət.
 
 Məxdumi-Mükərrəm Əli nəvadə Hacı Xan,
-Taciriliyi aləmdə hesab elədi asan,
+Tacirliyi aləmdə hesab elədi asan,
 Axır qalacaq nisyə verib didəsi giryan,
 Borclu aparar hər nə ki var qapıda heyvan,
 Siz onda baxın nalə vü əfqana, cəmaət.

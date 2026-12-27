@@ -42,10 +42,10 @@ Mal-u əmlakı satıb verdi qamu qənd ilə çaya,
 Borc əlindən qaça İslambula, ya kərb-ü bəlaya,
 Müxtəsər yeksər olub mədəni-şərra və şürura
 
-Təpiş qəlbinə baisi çay olubdur, elə bavər,
+Təpiş qəlbinə bais çay olubdur, elə bavər,
 Stəkanı ələ almaq yetişər payına dəftər,
 Səhər qalmasa qəndi, olu bədxab, mükəddər,
-Əbədə olmayacaq heç anın qəlbi münəvvər,
+Əbəda olmayacaq heç anın qəlbi münəvvər,
 Gedər andan dəxi eyşən və nəşatən və sürura
 
 Çaya tiryəki olub, qalmadı heç səbr-ü qərarı,

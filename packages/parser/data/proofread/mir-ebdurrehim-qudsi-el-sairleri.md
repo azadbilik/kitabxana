@@ -66,28 +66,28 @@ Qış qatı mu'nis tapılmaz, səslərim kərdir Vənənd
 Xürdədanlar Qüdsiyə iradlar çox tutmasun,
 Çünki əvvəldən ona məskən müqərrərdir Vənənd
 
-# Qəzəl: Nə bədxudur gözəllər hər kimi gördükdə nişlər
+# Qəzəl: Nə bədxudur gözəllər hər kimi gördükdə nişlərlər
 
-Nə bədxudur gözəllər hər kimi gördükdə nişlər,
-Çəkərlər təyğ əbrudən nəzər əhlin qılışlər
+Nə bədxudur gözəllər hər kimi gördükdə nişlərlər,
+Çəkərlər təyğ əbrudən nəzər əhlin qılışlərlər
 
 Vurarlar tir-tir üstün tökərlər aşiqin qanın,
-Dönüb bir xəndə ilə vurduğu zəxmi kirişlər
+Dönüb bir xəndə ilə vurduğu zəxmi kirişlərlər
 
 Əgər ləl ü ləbin öpdümsə qəhr etmə, bu rəsm olmuş,
-Ələ bir alma düşdükdə qızarmış olsa dişlər
+Ələ bir alma düşdükdə qızarmış olsa dişlərlər
 
 Məni qoymaz qara xala baxım ol merdümi-çeşmin,
-Məsəldir dənəyə qəsd eyləyən quşları kişlər
+Məsəldir dənəyə qəsd eyləyən quşları kişlərlər
 
 Dedim sübhin dəmidir bu, ya çak giribandır?
-Nigin hər qədər pürqiymət dedi olsa gümüşlər
+Nigin hər qədər pürqiymət dedi olsa gümüşlərlər
 
 Məni ağuşünə çək, pir sərmaxurd hicranam,
-Hər ol yer gərm ü sərd olsa uluslar anda qışlər
+Hər ol yer gərm ü sərd olsa uluslar anda qışlərlər
 
 Şikayət etmə Qüdsi xubrular cövr ü zülmündən,
-Fütat hər çənd ola altun gənə axır çəkişlər
+Fütat hər çənd ola altun gənə axır çəkişlərlər
 
 @@ 129
 

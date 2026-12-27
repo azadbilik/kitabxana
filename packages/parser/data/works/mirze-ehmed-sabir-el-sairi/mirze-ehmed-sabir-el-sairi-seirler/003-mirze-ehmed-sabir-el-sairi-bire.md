@@ -26,19 +26,19 @@ Qaldı aciz işinə həzrəti-Loqman birənin.
 Çarə olmaz nə qədər eyləyəsən ah-u-fəğan,
 Sübhədək baldır ki, çiynəcək verməz aman,
 Rəhm-insaf ola qəlbində bunun yoxdu inan,
-Nə Kərimxanidir, nə Şeyxidir, nə Lutar Aqan,
-Tapmadım məzhəbin mən bu bəd arkan birənin.
+Nə Kərimxanidi, nə Şeyxidi, nə Lutar Aqan,
+Tapmadım məzhəbini mən bu bəd arkan birənin.
 
-Bilmirəm indi qaçım hansı vilayətə gedim,
-Ya şikayətə əlindən ağa saldata gedim,
-Suda, sərdara və ya köhnə komendanta gedim,
+Bilmirəm indi qaçım hansı vilayata gedim,
+Ya şikayata əlindən ağa saldata gedim,
+Suda, sərdara və ya köhnə qamindata gedim,
 Ya minim faytona, Tiflisə, qubernata gedim,
 Çarəsin bəlkə edə sahibi-divan birənin.
 
 (Bit) genə bir yumşaq, aciz-u-nalan kişidir,
-Tutub öldürməyi onu xırda uşaqlar işidir,
-Köpək oğlu birənin yerişi uyrişidir,
-Sübhədək yorğanın altı bunların uyrişidir,
+Tutub öldürmək onu xırda uşaqlar işidir,
+Köpək oğlu birənin yerişi ov yerişidir,
+Sübhədək yorğanın altı buların uyrişidir,
 Biri nahırçı olur, biri də çoban birənin.
 
 Bir gecə mənzil olub Sabirə bu dağ dərəsi,

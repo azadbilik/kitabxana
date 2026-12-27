@@ -21,7 +21,7 @@ Bənövşə qonşusu, nərgis aynası,
 Çak olub giriban açıq sinası,
 Müənbər tellərin pərişan, pəri
 
-Ənbər əfşan olur ipi məşamində,
+Ənbər əfşan olur iyi məşamində,
 Bülbül cübbə geymiş yarın dəmində,
 Danışanda şəkər əzir fəmində,
 Dindirəndə lə'l-dür əfşan, pəri

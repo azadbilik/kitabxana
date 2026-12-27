@@ -29,7 +29,7 @@ Qəlbdən zail olur gər ola hər növ kədər,
 Bir günüm keçsə bilir xaliq özü sənsiz əgər,
 Olur əhvalım o gün xeyli pərişan, samavar.
 
-Aftafa nədir ki, çayı edir xeyli xərab,
+Aftaba nədi kim, çayı edir xeyli xərab,
 Çayı bədbu edir, nəfsə verir çoxlu əzab,
 Qaynayınca kəsilir dildə olan taqət-ü-tab,
 Sənə çaydan bərabər deyil, ey aliyi-cənab,
@@ -49,7 +49,7 @@ Dəhrdə çox tapılır bir belə nadan, samavar.
 
 Çayniki başda sənə sən gül-hamra kimidir,
 Stəkan-nəlbəkisi lölö-lala kimidir,
-Mehrba səndsən, istəbrəq-dibə kimidir,
+Mehrba səndsən, istəbrəq-diba kimidir,
 Qaşıq çay biyaz-yədi-bəyza kimidir,
 Yer üzündə əsəri-ravzeyi-rizvan, samavar.
 

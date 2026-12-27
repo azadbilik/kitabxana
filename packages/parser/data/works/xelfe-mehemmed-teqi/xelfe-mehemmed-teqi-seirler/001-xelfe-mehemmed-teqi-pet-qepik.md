@@ -51,7 +51,7 @@ Dindirirsən zəncəfili istotı,
 
 Birdə gəlsə bu qalaya qubernat,
 Ərz eləyin əyilibən qat-bə-qat,
-Nə mürvət, polis-meyster, komandat,
+Nə mürvət, polis-meysər, qamandat,
 Turş alçanın səbəti də pet qəpik
 
 Kasıb-kusub deyir: amandır aman,
@@ -66,6 +66,6 @@ Rəiyyətə minibdi bəyzadələr,
 Şərm-ü arın batmanıdı pet qəpik
 
 Lənət gəlsin varlıların cəmnə,
-Ki qalmırlar yoxsulların qəmnə,
+Kim qalmırlar yoxsulların qəmnə,
 Ümhani, Şəhrəbanı, Səkinə,
 Nərxi olub hər gecəsi pet qəpik

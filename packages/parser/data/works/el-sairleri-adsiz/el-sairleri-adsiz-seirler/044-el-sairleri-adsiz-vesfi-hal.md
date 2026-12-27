@@ -13,12 +13,12 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
 Bir dəlləyin vəsfi-halın söyləyim,
-Amma adın deyə bilmərəm, neyləyim.
+Amma adın deyə bilməm, neyləyim.
 
 Əzəl gəlib mənə o oldu qonaq,
 Biz bişirdik südlü pilov, qayqanaq.
 
-Yeyib dedi: çağır kənd yığılsın,
+Yeyib dedi: çağır kəndi yığılsın,
 Kəsib haqqım, sonra durub dağılsın.
 
 Yığıldıq biz bir məhləyə hamımız,
@@ -43,7 +43,7 @@ Hücum edib gəldi başım qırxmağa,
 Əl-ayağım bağlayıbən yıxmağa.
 
 Fitəsini dolandırdı boynuma,
-Kəhnə qalan tük tökülüb qoynuma.
+Kəhnə qalan tük töküldü qoynuma.
 
 Papağımı aldı, qoydu yanıma,
 Lərzə saldı əndamıma, canıma.

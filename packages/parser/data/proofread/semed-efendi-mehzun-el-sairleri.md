@@ -14,7 +14,7 @@ Aftabi-fələk məhfil-çadır Məşkat
 Müttəsil şö'lə-fəkənlik rövşən nəyyirdən
 Kəsb edib tabəsəhər zov-numadır Məşkat
 
-Bəzm ki söhbəti-xuban nəzakət-keşan,
+Bəzm kim söhbəti-xuban nəzakət-keşan,
 Olmaz əvvəl bəzmdə yandırma, xətadır Məşkat
 
 Atəşi-eşqə yanan aşiqi-möhnətzədəyə

@@ -37,6 +37,6 @@ Nun nirənq eyləyib şeytan qurmuş çənbəri
 
 Hə huveyda aləm içrə olmağın həst ü müqim,
 Vav vəli dərmandədirlər günəhin üçün, ya Kərim,
-Lamalif lə-şərik-ləh dır ol həyyi-qədim,
-Yə yəzdan fəzlindən Kazım ümidin kəsmə kim,
+Lamalif la lə-şərik-ləh dır ol həyyi-qədim,
+Yə yəzdan fəzldən Kazım ümidin kəsmə kim,
 Əks rayi-əqldir etmək xəyalı əbtəri

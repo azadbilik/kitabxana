@@ -26,14 +26,14 @@ Məşhədi İmam Qulu sahib iman,
 Hərə beş tümənə alıb bir qolan,
 Hər sabah minibən yollanan oldu.
 
-Kiçil Muxtar, nəvəyi-kor Sadiq,
+Kiçil Muxtar, nəvadeyi-kor Sadiq,
 Din yox, sənə nə düşübdü, qodiq,
 Otur dükanında içgilən ab-doğ,
 Baramadan sənə nə hasil oldu.
 
 Hacı Seyid Miriş, o aliciənab,
 İbadətdən olub gözləri xərab,
-Məscid barəsində verməmiş hesab,
+Miçit barəsində verməmiş hesab,
 O da durub toxum paylayan oldu.
 
 Görürsənmi bizim Mirzə Dadaşı,

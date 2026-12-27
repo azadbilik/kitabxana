@@ -157,7 +157,7 @@ Qəm ilə ülfət eyləmiş.
 
 Ey fələk, gündən artıq,
 Bu gözəlin cəmalı var,
-Sənin bir yekə ayın,
+Sənin bir yeni ayın,
 Bunun iki hilalı var.
 
 De gəl, haqdan keçmə fələk,
@@ -169,7 +169,7 @@ Ağ üzdə xət-ü-xalı var.
 
 İstərsən elə imtahan,
 Dey çıxsun xurşidi-taban,
-Yar ərizin etsin əyan,
+Yar arizin etsin əyan,
 Gör hansının zavalı var.
 
 Mən Acizəm, dərdin alım,

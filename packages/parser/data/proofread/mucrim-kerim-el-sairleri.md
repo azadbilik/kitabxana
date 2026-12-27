@@ -229,7 +229,7 @@ Fəramərzi qıldı fələk namurad,
 Muxtəsəri oldu qamu bərbad,
 Mənzili-mehman yeridir bu yerlər
 
-Saqi gərək əldə billurin cam,
+Saqi gərək əldə billurinə cam,
 Badeyi-gülrəngi meyi-ləl ü fam,
 Kovkəbeyi-eyş dutə bir nizam,
 Xabi-əcəldən olugəz la-yənam,

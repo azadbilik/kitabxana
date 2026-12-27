@@ -11,7 +11,7 @@ order: 33
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/33543'
 status: DRAFT
 ---
-Məni çəkirlər divanə,
+Məni çəkinlər divanə,
 Şəbnəm düşəndə sünbülə,
 Ərzimi eylərəm xana,
 Şeyda bülbül gəlir dilə,
@@ -33,7 +33,7 @@ Bu bağın bağbanı vardır,
 Gözəl köyçək canı vardır,
 Əlində reyhanı vardır.
 
-Dik hamayıl taxmasın,
+Deyin hamayıl taxmasın,
 Vəhşi quşlar oxumasın,
 Bağbanı bağdan qovmasın,
 Bu bağın bağbanı vardır,

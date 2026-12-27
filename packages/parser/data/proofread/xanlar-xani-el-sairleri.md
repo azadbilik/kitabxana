@@ -28,7 +28,7 @@ Mən bunda kimə aşikar edərəm,
 Çoban, nə diyara getdi sevdiyim?
 
 — Çoban:
-Bir aydır ki mən bu yerdə dururam,
+Bir aydır ki mən bu yerdə duraram,
 Getdiyi yolları mən nə bilərəm,
 Mən səni bu gecə qonaq edərəm,
 Mənə çox əmanət etdi də getdi

@@ -17,7 +17,7 @@ Bir baxışı tərlanım qaməti ərər,
 Kirpiyi peykan hani görünməz
 
 Bir incə miyanım, ruhu-rəvanım,
-Bir bülur əndam, tərfə cananım,
+Bir bülur əndamım, tərfə cananım,
 Bir nazənin ədalı tuti zəbanım,
 Bir qönçə dəhanım hani görünməz
 

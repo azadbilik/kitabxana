@@ -25,7 +25,7 @@ Saf qanlı Cavadım,
 Ey sanlı Cavadım.
 
 Divanxanana baxıbanı qulların ağlar,
-Qapıda əli bağlı durub ellərin ağlar,
+Qapında əli bağlı durub ellərin ağlar,
 Bülbülün oxur bağda, qızıl güllərin ağlar,
 Hörmətli Cavadım,
 Mürvətli Cavadım,

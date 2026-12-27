@@ -5,7 +5,7 @@
 Mən kimi xəstəyə əlbəttə ki, həmam gərək,
 Necə kim aşiqə bir yari-güləndam gərək.
 
-Nuri-çeşm, demə həmama nə çox ragibsən,
+Nuri-çeşmim, demə həmama nə çox ragibsən,
 Olmuşam xəstə, əzizim, mənə həmam gərək.
 
 Qüssədən xuni-cigərim qönçə-sifət pürxundur,
@@ -18,7 +18,7 @@ Aqibət çünki gedər əldən ayağı-dövlət,
 Müttəsil dildə nəva, əldə bəli cam gərək.
 
 Demə tərk eylə bu eşqi, səni bədnam eylər,
-Bilməmisən aşiq olan kimsənə bədnam gərək.
+Bilmisən aşiq olan kimsənə bədnam gərək.
 
 Verirəm canımı cananə bu gün namım üçün,
 Aşiqi-şeyfta aləmdə nikunam gərək.

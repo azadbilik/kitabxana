@@ -35,7 +35,7 @@ Yoxdan əfsanə deyib sahibi-iham olma.
 @@ 094
 
 Çeşmi-məxmuri görüb biixud olub çox yanma,
-Yuxudan dur, həqiyyə müntəzir imam olma.
+Yuxudan dur, həqiyyə müntəzir mam olma.
 
 Qıl həzər ğəmzeyi-xunrizi ilə tiri-müjədən,
 Valeyi-çeşmi-çəpəndaz-i-dilaram olma.
@@ -43,5 +43,5 @@ Valeyi-çeşmi-çəpəndaz-i-dilaram olma.
 Şərbəti-ləli-ləbi şövqi ilə can vermə,
 Bisəbəb dəhri-cəfapişədə nakam olma.
 
-Dəməni-piri-xərabatı əlindən qoyma,
+Daməni-piri-xərabatı əlindən qoyma,
 Ey könül, peyrəvi-zahidi-islam olma.

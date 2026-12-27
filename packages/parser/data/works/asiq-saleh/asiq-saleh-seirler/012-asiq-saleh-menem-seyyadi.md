@@ -47,7 +47,7 @@ Hur-u qılmandır,
 Sərvi-xuramandır,
 Qədi şümşadı
 
-Saleh, hələ gəl,
+Salehəm, hələkin,
 Çəkdim əməyin,
 Hüsni-mələyin,
 Zibi-fələyin,

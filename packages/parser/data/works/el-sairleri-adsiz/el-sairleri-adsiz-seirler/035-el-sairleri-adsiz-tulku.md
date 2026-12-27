@@ -39,7 +39,7 @@ Təəddi eyləməzdi canına sui-qəza, tülkü.
 Əcəb heyvani-la yə'ləm olub qaçdın biyabana,
 Fələk döndərdi çərxin, qaldı bu küh-u qəya, tülkü.
 
-Keçirdin nəfs üçün dünyada, qalmaz əmri-Mövladır,
+Keçirdi nəfs üçün dünyada, qalmaz əmri-Mövladır,
 Bəqadarın güzət, baqi deyil dari-fəna, tülkü.
 
 Ölümdən zərrə ah etmə, bu da bir qeyri-nemətdir,

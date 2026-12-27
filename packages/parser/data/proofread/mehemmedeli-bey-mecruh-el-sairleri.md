@@ -1,6 +1,6 @@
 @@ 162
 
-# Molla Əsədulla Faiq təxəllüsünə
+# Molla Əsədulla Faiq təxəllüsə
 
 Cənabından yana intizardıq,
 İstərdik bilək keyfiyyəti-hal,

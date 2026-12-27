@@ -19,8 +19,8 @@ Al xınalı əllərindən
 
 — Pərizad:
 Bizlər su verməyərik yada,
-Bivəfa çoxdur dünyada,
-Əslin kürddür, haramzada,
+Bivəfa çoxdu dünyada,
+Əslin kürddü, haramzada,
 Su iç, qalma yollarından
 
 — Lətif:

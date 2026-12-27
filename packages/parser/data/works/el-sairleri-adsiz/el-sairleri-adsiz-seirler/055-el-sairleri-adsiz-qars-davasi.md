@@ -55,17 +55,17 @@ Kor olasan, Muxtar paşa, cavan qalmadı.
 
 Qalanın altından bir bulaq axar,
 Anam ağlar, bacım yollara baxar,
-Nişanlım köyçəkdir, dünyanı yıxar,
+Nişanlım köyçəkdi, dünyanı yıxar,
 Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.
 
 Anama deyin siz atımı satsın,
 Aynalı tüfəngi çəngəldən assın,
-Nişanlım köyçəkdir, qardaşım alsın,
+Nişanlım köyçəkdi, qardaşım alsın,
 Bu nə yaman, Allah, aman, gedən gəlmədi,
 Kor olasan, Muxtar paşa, cavan qalmadı.
 
-Nişanlım köyçəkdir, qardaşım alsın,
+Nişanlım köyçəkdi, qardaşım alsın,
 Qardaşım almasa, yoldaşım alsın,
 Yoldaşım almasa, evimizdə qalsın,
 Bu nə yaman, Allah, aman, gedən gəlmədi,

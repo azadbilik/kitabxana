@@ -9,12 +9,12 @@ Bir kirpiyi ox qəmzəsi xunxarə giriftar,
 Ol nərgisi-məxmur,
 Ol arizi-pürnur,
 Ol hüsnünə məğrur,
-Mən xəstəvü rənçur,
+Mən xəstəvü rəncur,
 Oldum gənə bir qaşı-kaman yarə giriftar
 
 Əhdim budu daim dolanım başına, ey yar,
 Bir xəlvət olan yerdə müyəssər ola didar,
-Vermə qəm eşqində mənə münçə sən azar,
+Vermə qəm eşqində mənə munca sən azar,
 Min cövr ki gördüm mən, hicranzədə naçar,
 Əql oynadı sərdən,
 Od qalxdı ciyərdən,
@@ -24,7 +24,7 @@ Pürqövi-şikəm nafeyi-Tatarə giriftar
 
 Qəsdin nədir, ey qönçədəhən, sib zənəxdan,
 Gül qönçəsi rəşkindən olub çak giriban,
-Münçə nə geyibsən təninə yaşıl və əlvan,
+Munca nə geyibsən təninə yaşıl və əlvan,
 Mümkündümi hər gündə qılam canımı qurban,
 Ey gülşəni-gülzar,
 Ey ləli-şəkərbar,
@@ -52,7 +52,7 @@ Bir baxışı tərlanım qaməti ərər,
 Kirpiyi peykan hani görünməz
 
 Bir incə miyanım, ruhu-rəvanım,
-Bir bülur əndam, tərfə cananım,
+Bir bülur əndamım, tərfə cananım,
 Bir nazənin ədalı tuti zəbanım,
 Bir qönçə dəhanım hani görünməz
 

@@ -17,7 +17,7 @@ Münəvvər olsun aləmlər,
 Görünsün mahtab oxqay
 
 Müləvvəndir yədi-beyza,
-Kəsildi səbrim əzizə,
+Kəsildi səbrim əziza,
 Biyaz gərdəndə göy mina,
 Sanasan tir şəhab oxqay
 

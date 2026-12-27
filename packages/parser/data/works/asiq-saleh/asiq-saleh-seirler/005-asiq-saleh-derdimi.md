@@ -14,7 +14,7 @@ status: DRAFT
 Qadir Allah birliyini sevirsən,
 Yetirgilən bir dəvayə dərdimi,
 Dərdi-dilim dəftərlərə zəbt etdim
-Axır sallam mücləyə dərdimi
+Axır sallam mücəllayə dərdimi
 
 Yarı-yoldaş getdi, qaldım piyada,
 Pirim Şahi-Mərdan, yetişgil dadə,

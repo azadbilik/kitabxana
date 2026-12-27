@@ -20,10 +20,10 @@ Cami, Sədi, Firdovsi həm Xaqani
 Hafiz, Xacu, Füzuli və Nizami Gəncə,
 Xosrov, Molla Nəvai, Həsən İsfahani
 
-Rəhmət olsun bunların cümləsinə ta məhşər,
+Rəhmət olsun buların cümləsinə ta məhşər,
 Ki qoyublar yadigar hər biri bir inşani
 
-İndi bu çərxi-sitəmkər bu Küçük kəndində
+İndi bu çərxi-sitəmkər bu Kücük kəndində
 Sadığı şair edib rast qılıb meydanı
 
 Sadına mücəmə kəsr ilə nun zəm olunə,
@@ -65,7 +65,7 @@ Səkkizin oxuyalım mücəmə fövqani
 Səksən ədəd götürüb baqisinə şərə görə,
 Qazii-şəhr gərək tey edə bu davanı
 
-Təzlik ilə ona bir dəftər digər tutaram,
+Tezlik ilə ona bir dəftər digər tutaram,
 Çünki ol ..... ayrı gərək dəstanı
 
 Gün keçir, birdə nə lazım danışaq tul kəlam,
@@ -83,7 +83,7 @@ Mə'rifətdən dəm urub qurdalayır çox ani
 İsm camiddi gərək qəlb ola lamı do sədə,
 Mirzə xan bayıdır, Ləzgi Qasım alanı
 
-Mən bunları necə gör aləmə rüsva edərəm,
+Mən buları necə gör aləmə rüsva edərəm,
 Necə ki taifeyi-şiə ....... bi
 
 Daxi qoydu yerə şairliği bu Abdulla,

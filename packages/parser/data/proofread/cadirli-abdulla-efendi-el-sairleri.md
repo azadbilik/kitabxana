@@ -69,7 +69,7 @@ Nə qalıbdı yazə bu gündən belə,
 Qomlağlı Cəbrayıl tələsmə hələ,
 Demə ki qar yağdı, iş yaman oldu
 
-Yaman oldu talеh, iş döndü bədə,
+Yaman oldu taleh, iş döndü bədə,
 Niyyətim var idi bu il Məkkədə,
 Mürid Məhəmməd diyür gedək Məşhədə,
 Başburtsuz getməyim biimkan oldu
@@ -88,7 +88,7 @@ Nitq güldür, səvt gül, həm izdirabın gəldi gül
 
 Gül zənəxdan gəldi müjgan, çeşmi-xumarında gül,
 Qaş güldür, diş güldür, rəng ü ruxsarında gül,
-Həm ləbin gül, qəbqəbin gül, ziyi-ənvarında gül,
+Həm ləbin gül, qəbqəbin gül, zövi-ənvarında gül,
 Cəbhə güldür, sinə gül, qoynunda gül, narında gül,
 Türrə gül, tel gül, qara kisuyi-zərtarında gül,
 Dəst gül, pa gül, bədən, bui-nabın gəldi gül
@@ -96,9 +96,9 @@ Dəst gül, pa gül, bədən, bui-nabın gəldi gül
 Ey gülüm, sən necə gülsən, min sənə heyran gül,
 Qəd gül, boy gül, kəmər gül, naf gül, fincan gül,
 Həm dəhan gül, həm zəban gül, guş gül, pistan gül,
-Xal güldür, hal gül, xəsldətdə gül, xəndan gül,
-Dəst gül, saidədə gül, bazuda gül, kitfan gül,
-Dab güldür, ləb güldür, kəb gül, kəbban gül,
+Xal güldür, hal gül, xəslətdə gül, xəndan gül,
+Dəst gül, saiddə gül, bazuda gül, kitfan gül,
+Dab güldür, ləb güldür, kəb gül, kəban gül,
 Badə gül, meyxanə gül, saqi, şərabın gəldi gül
 
 Muyi-cismin eyn gül, başındakı sevdadə gül,
@@ -111,7 +111,7 @@ Xeyl nazik bu müəmma kitabın gəldi gül
 
 Müxtəsər gülsən qamu başın gül, ayağında gül,
 Həm libasın, vücudun gül, solun, sağında gül,
-Saqi gül, saqərdə gül, səhba gül, ayağında gül,
+Saqi gül, sağərdə gül, səhba gül, ayağında gül,
 Gülşənin gül, ta gülüstan, bustan, bağında gül,
 Şeş cihətin ey sənəm, hətta ki torpağında gül,
 Gərdişin gül, hər işin gül, qocamalı çağında gül,
@@ -212,7 +212,7 @@ Mey verilməz hər nakəsin cümnə,
 Hər çəndki yetişməzlər cümnə,
 Lənət olsun zəvalimin cümnə,
 Cəvabir dirsal məhd yenə ha belə,
-Yar qatlanə bilqa dəbiyə naçarə,
+Yar qatlanə bilga dəbiyə naçarə,
 Mübaliğə dil sənindir acanan,
 Dad eylərəm mən də vay aman haray
 
@@ -239,10 +239,10 @@ Cami, Sədi, Firdovsi həm Xaqani
 Hafiz, Xacu, Füzuli və Nizami Gəncə,
 Xosrov, Molla Nəvai, Həsən İsfahani
 
-Rəhmət olsun bunların cümləsinə ta məhşər,
+Rəhmət olsun buların cümləsinə ta məhşər,
 Ki qoyublar yadigar hər biri bir inşani
 
-İndi bu çərxi-sitəmkər bu Küçük kəndində
+İndi bu çərxi-sitəmkər bu Kücük kəndində
 Sadığı şair edib rast qılıb meydanı
 
 Sadına mücəmə kəsr ilə nun zəm olunə,
@@ -286,7 +286,7 @@ Səkkizin oxuyalım mücəmə fövqani
 Səksən ədəd götürüb baqisinə şərə görə,
 Qazii-şəhr gərək tey edə bu davanı
 
-Təzlik ilə ona bir dəftər digər tutaram,
+Tezlik ilə ona bir dəftər digər tutaram,
 Çünki ol ..... ayrı gərək dəstanı
 
 Gün keçir, birdə nə lazım danışaq tul kəlam,
@@ -306,7 +306,7 @@ Mə'rifətdən dəm urub qurdalayır çox ani
 İsm camiddi gərək qəlb ola lamı do sədə,
 Mirzə xan bayıdır, Ləzgi Qasım alanı
 
-Mən bunları necə gör aləmə rüsva edərəm,
+Mən buları necə gör aləmə rüsva edərəm,
 Necə ki taifeyi-şiə ....... bi
 
 Daxi qoydu yerə şairliği bu Abdulla,
@@ -338,7 +338,7 @@ Sən ki gedib özgələrə yar oldun
 
 Qəm çəkməkdən canım üzüldü billah,
 Dilbəri görsəniz diyin siz Allah,
-Neylmişdi sənə fəqir Abdulla,
+Neyləmişdi sənə fəqir Abdulla,
 Ağyarə gül olub ona xar oldun
 
 # Çay dəstgahı
@@ -349,7 +349,7 @@ Küh əmvacını ixrac kənar eyləyibin,
 Bağı-ümidimə vermiş bu qədər rəyyani
 
 Şiddəti-fəsli-zəmistanda yüz rövnəq ilə,
-Əcəba kim bu nə sərdir açılıb gülşəni,
+Əcəba kim bu nə sərdir açılıb gülşani,
 Əndəlibani-çəmən minbəri-şax üzrə qonub,
 Başlamış gör nə Nişabur nəva qovğani
 
@@ -363,7 +363,7 @@ Necə təşbih qılım buna mey-sahbani,
 Müşkrəng ənbər bu lalə sifət rəşhati,
 Fərəhi-badeyi-əhmərdən eşit imkani
 
-Təmi-kövsər, qədəhi sətxi-fələk podnosa,
+Təmi-kövsər, qədəhi səthi-fələk podnosa,
 İntizamında səma əncümidir fincani,
 Tutiya məlvəqəsilə əməl kühli-bəsər,
 Çeşmini rövşən və şayistə qılar əmani
@@ -405,7 +405,7 @@ Sayəban ta ola sərdə fələyin eyvani
 
 @@ 110
 
-Çəkmə qəm dəhrdə boş gün ömürdən ötrü,
+Çəkmə qəm dəhrdə bu beş gün ömürdən ötrü,
 Çünki mən xeyl vəfasız görürəm dünyani,
 Çıxdı maya batırıb nicələrin axırına,
 Çörə ki möhtac edib castqeyi Şirvani
@@ -415,7 +415,7 @@ Yenə saldılar işə qeysi zibib xurmani,
 Mərhəba Molla Süleymanın evi abadan,
 Qəndi duşab çayı Kərdəçöyü reyhani
 
-Axırı qəhvəyə düzdü Hacı Mollaoğlu,
+Axırı qəhvəyə düzdü Hacı Mövlaoğlu,
 İndi tapurmı içə bircə qaşıq ayranı,
 Qırx buğun, arı otu qaynadıb, ey keyf görən,
 Üstə adam çıxacaq başına çək yorğanı

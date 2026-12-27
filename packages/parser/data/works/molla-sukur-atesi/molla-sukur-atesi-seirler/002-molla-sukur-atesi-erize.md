@@ -25,7 +25,7 @@ Bu gecə bir neçə atlı istədi qarət edə
 Kəndin əhlini eyləyə məhzun, zar, dilfikar
 
 Həzrət Abbasa verdilər qəsəm mərd ilə zən
-Baxmadı o anda o dəzdi-şəqi və nabikar
+Baxmadı ol anda ol dəzdi-şəqi və nabikar
 
 Getdi cövlanə səməndin ol sək, mərdudi-dun
 Nagəhan bir güllə etdi əşqiyanı tarumar

@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Ey dil, həmişə gərdişi-dövran gəlir keçər,
 Hər gün cəfa və möhnəti-hicran gəlir keçər,
-Zülməti-qəm dönər məhi-tabən gəlir keçər,
+Zülmati-qəm dönər məhi-taban gəlir keçər,
 Fəsli-bahar, vaxti-zimistan gəlir keçər,
 Həm lalə vü bənövşə vü reyhan gəlir keçər.
 
@@ -33,7 +33,7 @@ Bu zal dəhrə uyma ki, ümmül-fəsaddır,
 Gər söyləsəm həzar ki, bundan ziyaddır,
 Zibayi-surət idi, vəli bədnəhaddır,
 Bil bağlama bu dəhrə ki, bi-etimaddır,
-Gər ömr istərsən həzaran gəlir keçər.
+Gər ömr istəyirsən həzaran gəlir keçər.
 
 Etdim güzar, gördüm o sədd-i-Sikəndəri,
 Gətdim xəyalə quvvəti-bazu-yi-Heydəri,

@@ -1,7 +1,7 @@
 ---
 slug: mehemmedeli-bey-mecruh-molla-esedulla-faiq-texellusune
 sourceId: halle-33543-mehemmedeli-bey-mecruh-t1
-titleAz: Molla Əsədulla Faiq təxəllüsünə
+titleAz: Molla Əsədulla Faiq təxəllüsə
 authorSlug: mehemmedeli-bey-mecruh
 collectionSlug: mehemmedeli-bey-mecruh-seirler
 originalLang: AZ_LATIN

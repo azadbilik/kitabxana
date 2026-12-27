@@ -21,7 +21,7 @@ Nitq güldür, səvt gül, həm izdirabın gəldi gül
 
 Gül zənəxdan gəldi müjgan, çeşmi-xumarında gül,
 Qaş güldür, diş güldür, rəng ü ruxsarında gül,
-Həm ləbin gül, qəbqəbin gül, ziyi-ənvarında gül,
+Həm ləbin gül, qəbqəbin gül, zövi-ənvarında gül,
 Cəbhə güldür, sinə gül, qoynunda gül, narında gül,
 Türrə gül, tel gül, qara kisuyi-zərtarında gül,
 Dəst gül, pa gül, bədən, bui-nabın gəldi gül
@@ -29,9 +29,9 @@ Dəst gül, pa gül, bədən, bui-nabın gəldi gül
 Ey gülüm, sən necə gülsən, min sənə heyran gül,
 Qəd gül, boy gül, kəmər gül, naf gül, fincan gül,
 Həm dəhan gül, həm zəban gül, guş gül, pistan gül,
-Xal güldür, hal gül, xəsldətdə gül, xəndan gül,
-Dəst gül, saidədə gül, bazuda gül, kitfan gül,
-Dab güldür, ləb güldür, kəb gül, kəbban gül,
+Xal güldür, hal gül, xəslətdə gül, xəndan gül,
+Dəst gül, saiddə gül, bazuda gül, kitfan gül,
+Dab güldür, ləb güldür, kəb gül, kəban gül,
 Badə gül, meyxanə gül, saqi, şərabın gəldi gül
 
 Muyi-cismin eyn gül, başındakı sevdadə gül,
@@ -44,7 +44,7 @@ Xeyl nazik bu müəmma kitabın gəldi gül
 
 Müxtəsər gülsən qamu başın gül, ayağında gül,
 Həm libasın, vücudun gül, solun, sağında gül,
-Saqi gül, saqərdə gül, səhba gül, ayağında gül,
+Saqi gül, sağərdə gül, səhba gül, ayağında gül,
 Gülşənin gül, ta gülüstan, bustan, bağında gül,
 Şeş cihətin ey sənəm, hətta ki torpağında gül,
 Gərdişin gül, hər işin gül, qocamalı çağında gül,

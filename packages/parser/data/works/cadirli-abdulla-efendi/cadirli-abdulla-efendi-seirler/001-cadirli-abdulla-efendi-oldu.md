@@ -77,7 +77,7 @@ Nə qalıbdı yazə bu gündən belə,
 Qomlağlı Cəbrayıl tələsmə hələ,
 Demə ki qar yağdı, iş yaman oldu
 
-Yaman oldu talеh, iş döndü bədə,
+Yaman oldu taleh, iş döndü bədə,
 Niyyətim var idi bu il Məkkədə,
 Mürid Məhəmməd diyür gedək Məşhədə,
 Başburtsuz getməyim biimkan oldu

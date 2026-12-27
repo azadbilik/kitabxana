@@ -55,7 +55,7 @@ Göstərərəm göz, Allahı sevərsən.
 — Dam:
 
 Pərdim ki belədir, divarım belə,
-Götür mətil-şitliyi at çölə,
+Götür mitil-şitliyi at çölə,
 Xətanı sav, daha düşgilən yola,
 Keç başımdan vaz, Allahı sevərsən.
 

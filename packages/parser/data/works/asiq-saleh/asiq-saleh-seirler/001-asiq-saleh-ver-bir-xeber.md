@@ -51,7 +51,7 @@ Almışam yüz kərə İbrahim binadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.
 
-Ruz-şəb könlüm eyvanında fikri-dilcular mənim,
+Ruz-şəb könlüm evində fikri-dilcular mənim,
 Əqlimi məhv etmədi zülfi-səmənbular mənim,
 Zərrəcə getməz xəyalımdan çü mehrular mənim,
 Dəşti-qəm Məcnunuyam, yoldaşım ahular mənim,
@@ -62,7 +62,7 @@ Dildardan ver bir xəbər.
 Taki ol gündən həvayi-eşqə peyvəst olmuşam,
 Qorxmazam mən Rüstəm, qəmdə zəbərdəst olmuşam,
 Bir pəri gisuyi-müşkininə pabəst olmuşam,
-Badə, cami-xəyali-yardan məst olmuşam,
+Badeyi-cami-xəyali-yardan məst olmuşam,
 Haqq bilir ki bilməzəm imruz-fərdadan xəbər
 Yardan ver bir xəbər,
 Dildardan ver bir xəbər.

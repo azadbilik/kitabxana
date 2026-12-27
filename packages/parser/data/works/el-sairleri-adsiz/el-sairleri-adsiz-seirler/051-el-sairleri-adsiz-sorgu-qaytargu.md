@@ -27,7 +27,7 @@ Yüz on dörddür gözəl Quran surəsi,
 Dilimdə əzbərdir, gözəl əfəndim.
 
 Həzrət dərgahda oxudu təhiyyat,
-Xızr içdi zülmətdə abi-həyat,
+Xızr içdi zülmatda abi-həyat,
 Altı min altı yüz altmışdır ayat,
 Dilimdə əzbərdir, gözəl əfəndim.
 
