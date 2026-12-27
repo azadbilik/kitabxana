@@ -23,10 +23,10 @@ Ta guvara ola kim şairi-dövranə, pilov.
 Tökələr kasəyi-bidməşk içinə şəkər xam,
 Dura qəndab xunək məcməidə bir dolu cam,
 Ola bir ruhi-mütəhhər, verə əndamə nizam,
-Sataşa bu gərinə bir mən kimi iştahi-tamam,
 
 @@ 186
 
+Sataşa bu gərinə bir mən kimi iştahi-tamam,
 Çəngə-çəngə götürə loğməni mərdanə, pilov.
 
 Dəhrdə hər gülü öz bülbülünə tuş edələr,

@@ -23,10 +23,11 @@ Məgər zənan fitnəyi-əyyamsan,
 Hökmi rəvan sahibi-əhkamsan,
 Cümlə könüllər quşuna damsan,
 Bizlərə yox, özgələrə ramsan,
-Gahi Nəriman, gəhi Samsan,
-Mərhəm-i hər dərdi-nihan əskinas.
 
 @@ 211
+
+Gahi Nəriman, gəhi Samsan,
+Mərhəm-i hər dərdi-nihan əskinas.
 
 Gahi yüzün surx, gəhi ağdır,
 Gahi tənin cüft, gəhi taqdır,
@@ -52,13 +53,14 @@ Bir-birinə vurdun ata-qardaşı,
 Çox adamın başına saldın daşı,
 Təb'i dəni süfələrin oynaşı,
 Qəhbə rəviş min lutinin yoldaşı,
+
+@@ 212
+
 Nəqiyova eylədin sən göz yaşı,
 İndi olub Bakıda tacir başı,
 Bizlərə də yavan yedirtdin aşı,
 Səndən olub usta başı hər naşı,
 İndi yonar tir-ü kəman əskinas.
-
-@@ 212
 
 Bu mahru hər kimə iqbal edər,
 Rüstəm-i Dəstan pəsər-i Zal edər,
@@ -85,12 +87,13 @@ Fəqr odına sinəsin amac edər,
 Arifi nakəslərə möhtac edər,
 Müflisə sərmayə verüb hac edər,
 Çox hacının mülkünü tarac edər,
+
+@@ 213
+
 Çox papağı kəllədə fifac edər,
 Bir para yərif gəhi nac edər,
 . . . . . . .
 Sud verər gahi ziyan əskinas.
-
-@@ 213
 
 Əhdinə varsan nicə badi-səba,
 Ya sənəm, cilvəgər-ü dilrüba,

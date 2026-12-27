@@ -88,10 +88,11 @@ Bir söz desəm kimsə ona inanmaz,
 Di görüm, neylədim sənə aqanmaz?
 Məni satlıq edib sədayə saldın
 
-@@ 113
-
 Məgər sənin yoxdur qorxun Xudadan,
 Nə istərsən, bilməm, mən binəvadan,
+
+@@ 113
+
 Yetim qoydun məni atadan, anadan,
 Həm qonum-qardaşdan uzayə saldın
 
