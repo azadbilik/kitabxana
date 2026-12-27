@@ -123,7 +123,7 @@ export interface WorkFrontmatter {
   yearApprox?: boolean;
   order?: number;
   sourceNote?: string;
-  /** Slugs of works this one replaced; the importer adds them so their URLs redirect here */
+  /** Slugs of works this one replaced; the importer archives those still published, and their URLs redirect here */
   previousSlugs?: string[];
   /** Slugs of works with the same text under another author's name; each page links to the others */
   sameTextAs?: string[];

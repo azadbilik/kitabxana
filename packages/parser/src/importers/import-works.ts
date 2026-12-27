@@ -2,6 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import matter from 'gray-matter';
 import { findWork, getDb, newStatus, statusUpdate } from './db';
+import { retireReplaced } from './retire';
 import { renderMarkdown } from '../utils/markdown';
 import type { WorkFrontmatter } from '../types';
 
@@ -55,6 +56,11 @@ export async function importWorks(opts: {
 
   console.log(`Importing ${filtered.length} work(s)...`);
 
+  // A slug some file still has is a work of its own, whatever another file says it replaced
+  const current = new Set(files.map((f) => f.frontmatter.slug));
+  const replacedBy = (fm: WorkFrontmatter) => (fm.previousSlugs ?? []).filter((s) => !current.has(s));
+  let retired = 0;
+
   for (const { frontmatter: fm, body } of filtered) {
     // Resolve author
     const author = await db.author.findUnique({ where: { slug: fm.authorSlug } });
@@ -80,6 +86,15 @@ export async function importWorks(opts: {
 
     if (opts.dryRun) {
       console.log(`  [DRY RUN] Would upsert work: ${fm.slug} (author: ${fm.authorSlug})`);
+      const kept = replacedBy(fm).length
+        ? ((fm.sourceId && (await findWork(fm.sourceId))) || (await findWork(fm.slug)))
+        : null;
+      if (kept) {
+        for (const slug of await retireReplaced(db, kept.id, replacedBy(fm), { dryRun: true })) {
+          console.log(`  [DRY RUN] Would archive ${slug}: replaced by ${fm.slug}`);
+          retired++;
+        }
+      }
       continue;
     }
 
@@ -122,9 +137,10 @@ export async function importWorks(opts: {
     const redirects = (prior: string[]) =>
       [...new Set([...prior, ...(fm.previousSlugs ?? [])])].filter((s) => s !== fm.slug);
 
+    let kept: { id: string };
     if (existing) {
       const prior = existing.slug !== fm.slug ? [...existing.previousSlugs, existing.slug] : existing.previousSlugs;
-      await db.work.update({
+      kept = await db.work.update({
         where: { id: existing.id },
         data: {
           ...data,
@@ -134,11 +150,18 @@ export async function importWorks(opts: {
         },
       });
     } else {
-      await db.work.create({
+      kept = await db.work.create({
         data: { ...data, slug: fm.slug, previousSlugs: redirects([]), status: newStatus(opts, fm.status, fm.hold) },
       });
     }
 
     console.log(`  Upserted work: ${fm.slug}`);
+
+    for (const slug of await retireReplaced(db, kept.id, replacedBy(fm))) {
+      console.log(`  Archived ${slug}: replaced by ${fm.slug}`);
+      retired++;
+    }
   }
+
+  if (retired) console.log(`${opts.dryRun ? '[DRY RUN] Would archive' : 'Archived'} ${retired} replaced work(s)`);
 }
