@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-19
-sourceId: nozhat-1779
+sourceId: nozhat-1780
 titleAz: 'Rübai 19'
 titleRu: 'Рубаи 19'
-titleFa: 'ای روی تو از لطافت آیینهٔ روح'
+titleFa: 'زان آتش خوش کز رخت انگیخته‌اند'
 titleEn: 'Rubai 19'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 19
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-ای روی تو از لطافت آیینهٔ روح
-خواهم که قدمهای خیالت به صبوح
+زان آتش خوش کز رخت انگیخته‌اند
+آب همه نقش مانوی ریخته‌اند
 
-بر دیده نهم ولی ز خار مژه‌ام
-ترسم که شود پای خیالت مجروح
+از ترّی و سرخی و سپیدی رویت
+گویی می و شیر درهم آمیخته‌اند

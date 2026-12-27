@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-10
-sourceId: nozhat-1394
+sourceId: nozhat-1479
 titleAz: 'Rübai 10'
 titleRu: 'Рубаи 10'
-titleFa: 'تا بوی نهفته کرد پیدا زلفت'
+titleFa: 'یک روز به کوی عاشقان بَرنایی'
 titleEn: 'Rubai 10'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 10
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-تا بوی نهفته کرد پیدا زلفت
-پهلو نزند مشک ختن با زلفت
+یک روز به کوی عاشقان بَرنایی
+وز بهر تماشا نظری نگشایی
 
-از هر چه برو نام درازی افتد
-پای قد تو ندارد الّا زلفت
+تا چون سر زلف خویش بینی آنجا
+بر هر در خانه حلقهٔ سودایی

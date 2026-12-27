@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-23
-sourceId: nozhat-1926
+sourceId: nozhat-2483
 titleAz: 'Rübai 23'
 titleRu: 'Рубаи 23'
-titleFa: 'ای از تو امید ساده بدنام شده'
+titleFa: 'گفتم که در آیینه صفایی نبود'
 titleEn: 'Rubai 23'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 23
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-ای از تو امید ساده بدنام شده
-بل عقل حلال زاده بدنام شده
+گفتم که در آیینه صفایی نبود
+منمای بدو رخ ازت رایی نبود
 
-در عهد رخ و لب تو نزدیک خرد
-گل پرده دریده باده بدنام شده
+تا جان بدهم به رونما گفتا نه
+به ز آینه هیچ رونمایی نبود

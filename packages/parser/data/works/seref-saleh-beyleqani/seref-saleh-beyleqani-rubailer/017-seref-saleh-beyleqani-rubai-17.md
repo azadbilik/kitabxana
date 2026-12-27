@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-17
-sourceId: nozhat-1777
+sourceId: nozhat-1778
 titleAz: 'Rübai 17'
 titleRu: 'Рубаи 17'
-titleFa: 'خورشید کزو نور دهد ماه به شب'
+titleFa: 'با غمزهٔ ترک و زلف هندو که تو راست'
 titleEn: 'Rubai 17'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 17
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-خورشید کزو نور دهد ماه به شب
-با آنکه ز سلطنت گرفته‌ست نسب
+با غمزهٔ ترک و زلف هندو که تو راست
+با خوی بد و شیوهٔ نیکو که تو راست
 
-در روی تو صد ره ز من آشفته‌تر است
-گر از در و بام تو در افتد چه عجب
+رویی داری سخت و به غایت نیکو
+فی الجمله چه گویمت؟ زهی رو که تو راست

@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-14
-sourceId: nozhat-1726
+sourceId: nozhat-1727
 titleAz: 'Rübai 14'
 titleRu: 'Рубаи 14'
-titleFa: 'خطّی که فلک بر رخ دلخواه نوشت'
+titleFa: 'تا چند صفت ز عشق و تیمار کنم'
 titleEn: 'Rubai 14'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 14
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-خطّی که فلک بر رخ دلخواه نوشت
-بر گل رقم بنفشه بیگاه نوشت
+تا چند صفت ز عشق و تیمار کنم
+وصف رخ خوب و خط دلدار کنم
 
-خورشید خطی به بندگی می‌دادش
-کاغذ مگرش نبود بر ماه نوشت
+چون خامه به عاقبت ببینی که زبان
+اندر سر سوادی خط یار کنم

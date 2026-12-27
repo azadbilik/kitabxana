@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-11
-sourceId: nozhat-1479
+sourceId: nozhat-1480
 titleAz: 'Rübai 11'
 titleRu: 'Рубаи 11'
-titleFa: 'یک روز به کوی عاشقان بَرنایی'
+titleFa: 'ای روی تو روز خوشدلی را سببی'
 titleEn: 'Rubai 11'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 11
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-یک روز به کوی عاشقان بَرنایی
-وز بهر تماشا نظری نگشایی
+ای روی تو روز خوشدلی را سببی
+وز موی تو در شب جوانی طربی
 
-تا چون سر زلف خویش بینی آنجا
-بر هر در خانه حلقهٔ سودایی
+گر زنده شوم ز موی و رویت چه عجب
+سرمایهٔ عمر چیست؟ روزی و شبی

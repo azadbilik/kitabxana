@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-13
-sourceId: nozhat-1521
+sourceId: nozhat-1726
 titleAz: 'Rübai 13'
 titleRu: 'Рубаи 13'
-titleFa: 'ابروی تو کار خلق مشکل کرده‌ست'
+titleFa: 'خطّی که فلک بر رخ دلخواه نوشت'
 titleEn: 'Rubai 13'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 13
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-ابروی تو کار خلق مشکل کرده‌ست
-حقهای جهان به جمله باطل کرده‌ست
+خطّی که فلک بر رخ دلخواه نوشت
+بر گل رقم بنفشه بیگاه نوشت
 
-از بس که نشست بر سر بیماران
-بیمار پرستیش سیه دل کرده‌ست
+خورشید خطی به بندگی می‌دادش
+کاغذ مگرش نبود بر ماه نوشت

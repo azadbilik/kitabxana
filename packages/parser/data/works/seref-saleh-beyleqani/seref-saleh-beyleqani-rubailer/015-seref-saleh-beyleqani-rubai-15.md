@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-15
-sourceId: nozhat-1727
+sourceId: nozhat-1776
 titleAz: 'Rübai 15'
 titleRu: 'Рубаи 15'
-titleFa: 'تا چند صفت ز عشق و تیمار کنم'
+titleFa: 'خورشید کزوست چشم عالم روشن'
 titleEn: 'Rubai 15'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 15
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-تا چند صفت ز عشق و تیمار کنم
-وصف رخ خوب و خط دلدار کنم
+خورشید کزوست چشم عالم روشن
+از بهر نظارهٔ تو ای شمع ختن
 
-چون خامه به عاقبت ببینی که زبان
-اندر سر سوادی خط یار کنم
+آمد به لب بام چو دیوار تو دید
+مدهوش شده در اوفتاد از روزن

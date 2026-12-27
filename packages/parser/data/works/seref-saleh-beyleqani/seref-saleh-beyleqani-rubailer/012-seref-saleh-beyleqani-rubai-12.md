@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-12
-sourceId: nozhat-1480
+sourceId: nozhat-1521
 titleAz: 'Rübai 12'
 titleRu: 'Рубаи 12'
-titleFa: 'ای روی تو روز خوشدلی را سببی'
+titleFa: 'ابروی تو کار خلق مشکل کرده‌ست'
 titleEn: 'Rubai 12'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 12
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-ای روی تو روز خوشدلی را سببی
-وز موی تو در شب جوانی طربی
+ابروی تو کار خلق مشکل کرده‌ست
+حقهای جهان به جمله باطل کرده‌ست
 
-گر زنده شوم ز موی و رویت چه عجب
-سرمایهٔ عمر چیست؟ روزی و شبی
+از بس که نشست بر سر بیماران
+بیمار پرستیش سیه دل کرده‌ست

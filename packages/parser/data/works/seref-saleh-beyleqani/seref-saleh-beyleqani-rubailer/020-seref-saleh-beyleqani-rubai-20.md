@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-20
-sourceId: nozhat-1780
+sourceId: nozhat-1781
 titleAz: 'Rübai 20'
 titleRu: 'Рубаи 20'
-titleFa: 'زان آتش خوش کز رخت انگیخته‌اند'
+titleFa: 'ای مهر بیا سنبل گلبوش نگر'
 titleEn: 'Rubai 20'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 20
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-زان آتش خوش کز رخت انگیخته‌اند
-آب همه نقش مانوی ریخته‌اند
+ای مهر بیا سنبل گلبوش نگر
+وین قامت طاق و طاق ابروش نگر
 
-از ترّی و سرخی و سپیدی رویت
-گویی می و شیر درهم آمیخته‌اند
+گیرم گل را و لاله را چشمی نیست
+آخر نه تو چشمی همه در روش نگر
