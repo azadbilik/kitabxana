@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-24
-sourceId: nozhat-3895
+sourceId: nozhat-2483
 titleAz: 'Rübai 24'
 titleRu: 'Рубаи 24'
-titleFa: 'زین سان که اسیر آن بت کشمیرم'
+titleFa: 'گفتم که در آیینه صفایی نبود'
 titleEn: 'Rubai 24'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 24
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-زین سان که اسیر آن بت کشمیرم
-وز بیخبری بمانده بی‌تدبیرم
+گفتم که در آیینه صفایی نبود
+منمای بدو رخ ازت رایی نبود
 
-افشاندمی آستین بر او ز آتش دل
-گر نیستی آب چشم دامنگیرم
+تا جان بدهم به رونما گفتا نه
+به ز آینه هیچ رونمایی نبود

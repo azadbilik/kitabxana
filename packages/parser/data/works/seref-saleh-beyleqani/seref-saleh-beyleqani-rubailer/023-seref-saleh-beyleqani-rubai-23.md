@@ -1,9 +1,9 @@
 ---
 slug: seref-saleh-beyleqani-rubai-23
-sourceId: nozhat-2483
+sourceId: nozhat-2394
 titleAz: 'Rübai 23'
 titleRu: 'Рубаи 23'
-titleFa: 'گفتم که در آیینه صفایی نبود'
+titleFa: 'حال تو و معشوقهٔ تو می‌شنوم'
 titleEn: 'Rubai 23'
 authorSlug: seref-saleh-beyleqani
 collectionSlug: seref-saleh-beyleqani-rubailer
@@ -15,8 +15,8 @@ order: 23
 sourceNote: 'https://archive.org/details/nozhat-al-majales'
 status: DRAFT
 ---
-گفتم که در آیینه صفایی نبود
-منمای بدو رخ ازت رایی نبود
+حال تو و معشوقهٔ تو می‌شنوم
+و آوازهٔ عشق تو و او می‌شنوم
 
-تا جان بدهم به رونما گفتا نه
-به ز آینه هیچ رونمایی نبود
+در عشق کسی آن دل همچون سنگت
+چون عود همی سوزد و بو می‌شنوم
