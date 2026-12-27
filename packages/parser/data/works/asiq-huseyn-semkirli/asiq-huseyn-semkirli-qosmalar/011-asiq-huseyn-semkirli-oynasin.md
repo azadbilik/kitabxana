@@ -25,7 +25,7 @@ Dostunun qədrini bilən oynasın.
 Duman gəldi, uca dağı bürüdü,
 Yar qəhri çəkməkdən canım çürüdü,
 Bu məclisdə əyləşənin biridi,
-Yaşmağm altından gülən oynasın.
+Yaşmağın altından gülən oynasın.
 
 Dostlar arasında hey ola düzlük,
 Olmaya xayınlıq, həm ikiüzlük,

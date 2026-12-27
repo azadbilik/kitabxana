@@ -297,7 +297,7 @@ Heydər Dadaşın atı yoxuşa sürdüyünü görüb:
 
 – Bura bax, Dadaş,—dedi,—bir mənə de görüm bu qoyunların yaşını azaltmaqda məqsədin nədir?
 
-– Məqsədim? Məqsədim odur ki, aldanmaym, bu bir, ikincisi qoy camaat bilsin ki, həmişə sədaqətdən dəm vuran adamlar kolxozun sürüsünü dağıdıb, nər kimi erkəklərin yerinə toğlu-quzu yığıblar, məqsədim budur, bildinmi?!
+– Məqsədim? Məqsədim odur ki, aldanmayın, bu bir, ikincisi qoy camaat bilsin ki, həmişə sədaqətdən dəm vuran adamlar kolxozun sürüsünü dağıdıb, nər kimi erkəklərin yerinə toğlu-quzu yığıblar, məqsədim budur, bildinmi?!
 
 Heydər, dolmuş bulut kimi tutuldu, elə bil bütün aləm onun başına hərləndi. Ömründə belə bir şey heç ağlına da gəlməmişdi. O, özündən arxayın olsa da, belə böhtan qarşısında sarsıldı. Dadaşa qarşı şübhəsi daha da artdı:
 

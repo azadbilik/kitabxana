@@ -12,7 +12,7 @@ sourceNote: >-
   https://az.wikisource.org/wiki/A%C4%9Flaram%20(Varxiyanl%C4%B1%20A%C5%9F%C4%B1q%20M%C9%99h%C9%99mm%C9%99d)
 status: DRAFT
 ---
-Bir bəri bax, ay qadasm aldığım,
+Bir bəri bax, ay qadasın aldığım,
 Xəbər gəlməz ellərindən, ağlaram.
 Dedim abad olsun, bülbül oynasın,
 Xar qovulsun güllərindən, ağlaram.

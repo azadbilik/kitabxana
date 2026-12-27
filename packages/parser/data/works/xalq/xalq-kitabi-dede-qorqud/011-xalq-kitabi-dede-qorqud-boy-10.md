@@ -17,7 +17,7 @@ Oğuz zamanında, Uşun qoca deyərlər, bir kişi vardı. Ömründə iki oğlı
 Məgər xanım, genə bir gün bəgləri basub oturıcaq Tərsuzamış derlərdi, Oğuzda bir yigit vardı, aydır: “Mərə Uşun qoca oğlı, bu oturan bəglər hər biri oturduğı yeri qılıcıyla-ətməgiylə alubdur. Mərə, sən başumı kəsdin, qanmı tökdün, acmı doyurdun, yalıncaqmı donatdın?!” - dedi.
 Əgrək aydır: “Mərə Tərsuzamış, baş kəsüb-qan tökmək hünərmidir?” - dedi. Aydır: “Bəli, hünərdir ya”.
 Tərsuzamışın sözi Əgrəgə kar eylədi. Durdı, Qazan bəgdən aqm dilədi. Aqm verdi, çağırtdı. Aqınçı dərildi. Üç yüz say cidalu yigit bunun yanına cəm oldı. Meyxanədə beş gün yemə-içmə oldı. Andan Şiröküz ucundan Gögcə dənizə dəkin el çarpdı. Galaba toyum oldı. Yolı Əlincə qalasına uğramışdı. Qara təkür orada bir qorı yapdırmışdı. Uçardan qaz, tavuq; yürürdən keyik, tavşan bu hovlaya doldurub, Oğuz yigitlərinə bunı dam etmişdi.
-Uşun qoca oğlının bu qorıya uğradı. Qorının qapusın ovatdılar. Sığm-keyik, qaz-tavuq qırdılar; yedilər-içdilər. Atlarının əyərlərin aldılar, geyimlərin çıqardılar.
+Uşun qoca oğlının bu qorıya uğradı. Qorının qapusın ovatdılar. Sığın-keyik, qaz-tavuq qırdılar; yedilər-içdilər. Atlarının əyərlərin aldılar, geyimlərin çıqardılar.
 Məgər Qara Təkürün casusı vardı, bunları gördi. Gəlüb aydır: “Mərə, Oğuzdan bir bölük atlı gəldi. Qorunın qapusın ovatdılar, atlarının əyərin alub, geyimlərin çıqardılar. Mərə, nə durarsız?” - dedi.
 Altı yüz qara donlu kafir bunların üzərinə qoyuldılar. Yigitləri qırdılar, Əgrəgi tutdılar. Əlincə qalasına zindana bıraqdılar.
 - Katib “Ulaş oğlu Salur Qazan” yazmaq istəmişdir.

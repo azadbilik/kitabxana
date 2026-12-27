@@ -15,7 +15,7 @@ status: DRAFT
 ---
 “Molla Nəsrəddin” nəzir edib məcmuəsini il başınadək göndərsin o şəxslərə ki, bu aşağıda yazılan suallara cavab yazıb göndərə darəmizə:
 
-1. O hansı şəhərdir ki, qlava divanxanasınm on iki nəfər müsəlman vəkilinin cümləsi bisavad və məhz biri ancaq hıqqana-hıqqana adını yaza bilir?
+1. O hansı şəhərdir ki, qlava divanxanasının on iki nəfər müsəlman vəkilinin cümləsi bisavad və məhz biri ancaq hıqqana-hıqqana adını yaza bilir?
 
 2. Bir qabdan ki, sütmiməzhəb su içə o qabdan şiəməzheb su içəbilər, ya xeyr, o qabı təmizləmək lazımdır, ya xeyr?
 

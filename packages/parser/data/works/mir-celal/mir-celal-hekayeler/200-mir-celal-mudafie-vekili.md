@@ -201,4 +201,4 @@ Mənzərin əsəri bir il sonra müzakirəyə gəldi. Bir səslə də qəbul olu
 
 Odur-budur, Mənzər əsərini birinci növbədə diqqətli, inadcıl, müşkülpəsənd adamlara oxuyur, tənqidləri eşitməkdən, düşünməkdən qorxmur.
 
-Kitabçasmda "əla" qiymət yazılan bir neçə elmi bəhsi yenidən öyrənmək üçün leksiyalara gəlir, vaxtının çoxunu kitablar, arxivlər, elmi seminarlarda keçirir. Gündən-günə mütaliəyə meyil və marağı artır.
+Kitabçasında "əla" qiymət yazılan bir neçə elmi bəhsi yenidən öyrənmək üçün leksiyalara gəlir, vaxtının çoxunu kitablar, arxivlər, elmi seminarlarda keçirir. Gündən-günə mütaliəyə meyil və marağı artır.

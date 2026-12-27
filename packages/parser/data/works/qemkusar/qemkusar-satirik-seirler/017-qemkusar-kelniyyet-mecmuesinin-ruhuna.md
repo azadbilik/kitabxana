@@ -59,7 +59,7 @@ Göstərməyəcək qeyrətini, bir də ne qeyrət!
 
 Qoymaz, nə qədər vardı gücü, jumal açılsın,
 Çıxsın qəzetə, şöləsi ətrafə saçıtsm,
-Lazımdı maarif görünən yerdə qaçılsm,
+Lazımdı maarif görünən yerdə qaçılsın,
 Ta dərs oxunub basmasın islami qəramet.
 
 Mömin gərək olsun Məşhədə, Kablaya züvvar,

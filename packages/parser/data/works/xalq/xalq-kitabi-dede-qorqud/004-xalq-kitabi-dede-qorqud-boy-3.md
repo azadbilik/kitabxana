@@ -407,7 +407,7 @@ Altun yüzügi istərsən, nişanın söylə! - dedi.
 Beyrək aydır:
 Alan sabah, xan qızı, yerimdən durmadımmı?
 Boz ayğırın belinə binmədimmi?
-Sənin evün üzərinə sığm-keyik yıqmadımmı?
+Sənin evün üzərinə sığın-keyik yıqmadımmı?
 Sən məni yanına qağırmadınmı?
 Sənünlə meydanda at çapmadıqmı?
 Sənin atunı mənim atım keçmədimi?
@@ -451,7 +451,7 @@ Qalın Oğuz imrəncəsi, canım oğul!” -deyübən
 çoq ağladı,
 Allahına şükrlər eylədi.
 Yalançı oğlı Yalancuq bunı eşitdi. Beyrəgin qorqusından qaçdı, özini Dana sazına saldı. Beyrək ardına düşdi, qovaqova saza düşürdi. Beyrək aydır: “Mərə, od gətürün!” Gətürdilər. Sazı oda urdılar.
-Yalançıq gördi kim, yanar, sazdan çıqdı. Beyrəgin ayağına düşdi. Qılıcı altından keçdi. Beyrək dəxi suçmdan keçdi. Qazan bəg aydır: “Gəl muradına yetiş!” Beyrək aydır: “Yoldaşlarımı çıqarmaymca, hasarı almayınca murada irməzəm!” - dedi. Qazan bəg Oğuzuna: “Bəni sevən yetsün!” -dedi.
+Yalançıq gördi kim, yanar, sazdan çıqdı. Beyrəgin ayağına düşdi. Qılıcı altından keçdi. Beyrək dəxi suçundan keçdi. Qazan bəg aydır: “Gəl muradına yetiş!” Beyrək aydır: “Yoldaşlarımı çıqarmaymca, hasarı almayınca murada irməzəm!” - dedi. Qazan bəg Oğuzuna: “Bəni sevən yetsün!” -dedi.
 Qalın Oğuz bəgləri atlandılar. Bayburd hasarına çapar yetdilər. Kafirlər dəxi bunları qarşuladılar.
 -Aaf#l AY--
 Qalın Oğuz bəgləri arı sudan abdəst aldılar. Ağ alınların yerə qodılar. İki rükət namaz qıldılar. Adı görklü Məhəmmədi yad gətürdilər. Gumbur-gumbur naqaralar dögüldi. Bir qiyamət savaş oldı, meydan dolu baş oldı.

@@ -13,7 +13,7 @@ status: DRAFT
 ---
 *Reyhan*
 İki aşıq bir meydanda tapılsa,
-Əyləşib sazlarm düzəldər bir-bir.
+Əyləşib sazların düzəldər bir-bir.
 Sual verib, cavabını alanda,
 Duruban meydanı gözəllər bir-bir.
 

@@ -172,7 +172,7 @@ Qasım rəhbərdən ayrılanda dünyaları fəth etmiş əfsanəvi qəhrəmanlar
 
 Lakin həmyerliləri ona macal vermədilər. Hamı bir ağızdan nümayəndəni muştuluqladı:
 
-– Yoldaş Lenindən xəbər gəlib. O, bizə çap maşını göndərib. Deyib, gedin qəzet çıxardın, camaatı qəflət yuxusundan oyadm! Qafil adam azad ola bilməz! Hamı ayılıb dost-düşmənini tanımasa, Şərq xalqları əsirlikdən qurtulmaz!
+– Yoldaş Lenindən xəbər gəlib. O, bizə çap maşını göndərib. Deyib, gedin qəzet çıxardın, camaatı qəflət yuxusundan oyadın! Qafil adam azad ola bilməz! Hamı ayılıb dost-düşmənini tanımasa, Şərq xalqları əsirlikdən qurtulmaz!
 
 Qasım Qubaya çatanda kəndlilər yeni maşını revkom otağında qoyub o yan-bu yanına baxırdılar. Qəşəm də, Əliəşrəf də burada idilər. Revkom onları təbrik edib Leninin salamını deyəndə onlar gülümsəyərək, bir-birinə baxır, nəzərləri ilə deyirdilər: “Qardaş, bizə savad lazımdır, savad! Rəhbər bizi işıqlı dünyaya çağırır!"
 

@@ -32,7 +32,7 @@ Mərdimazarın dilini ilan çalsın! Kim isə Hacının keçmişini qurdaladı, 
 
 Xüsusən, cümə günü nahardan sonra Hacının balkonunda bu məsələdən çox danışıldı. İspalkom Həmid qabağındakı stola yıxılır, boş-qabdakı qara üzümdən gilə-gilə ağzına qoyaraq, ehtiyatlı bir səslə pıçıldayırdı:
 
-– Hacı, başın haqqı, kənddə yüzü yüz söz desin, nə qədər mən varam, qorxma. Odur, lüt Allahyarm oğlunu gördün nə günə saldım! Dədəsinə tapşırmışam, bir də sizin həndəvərə dolansa, ciyərini kürəyindən çıxararam. O ki qaldı, rayon, orada bir qədər qorxu olacaqdır. Bilirsən ki, indi xalq ustalaşıb, burada bir az səsinə səs vermədin, basıb rayona gedirlər. Rayondan da nə olsa, təhqiqatı biz aparıb, biz yoxlayacağıq, odur ki, bu tərəfdən də iş düzəlir.
+– Hacı, başın haqqı, kənddə yüzü yüz söz desin, nə qədər mən varam, qorxma. Odur, lüt Allahyarın oğlunu gördün nə günə saldım! Dədəsinə tapşırmışam, bir də sizin həndəvərə dolansa, ciyərini kürəyindən çıxararam. O ki qaldı, rayon, orada bir qədər qorxu olacaqdır. Bilirsən ki, indi xalq ustalaşıb, burada bir az səsinə səs vermədin, basıb rayona gedirlər. Rayondan da nə olsa, təhqiqatı biz aparıb, biz yoxlayacağıq, odur ki, bu tərəfdən də iş düzəlir.
 
 Mən sənə bir kağız verərəm, apararsan rayona. Ay rəhmətliyin oğlu, sənin yüzbaşı olduğunu rayonda kim bilir? Onların çoxusu yeni yetişən uşaqlardır. Köhnə adam yoxdur, nə desələr, biz şahid göstərrik. Bərkə qalanda - o da lələşinin işidir. Keyfini pozma! Sən bircə rayonda əlinə bir tanış keçir!..
 

@@ -338,7 +338,7 @@ Gəldiyev ha inandırırdı:
 
 – Canım, söz eləməyin, kulturnı olun. Ayıbdır, tanış adamdır, qulağına çatar...
 
-Ağca xanım tərəfdən Gəldiyevi tanıyanlar isə ədəb-ərkanla təbrik edirdilər: "Mübarək olsun, amma bizi toya çağırmadm ha..." Gəldiyev bunlardan da danırdı.
+Ağca xanım tərəfdən Gəldiyevi tanıyanlar isə ədəb-ərkanla təbrik edirdilər: "Mübarək olsun, amma bizi toya çağırmadın ha..." Gəldiyev bunlardan da danırdı.
 
 – A kişi, evlənmək nədir, zad nədir, məktəbi qurtarmaymca elə şey fikrimə gəlmir.
 

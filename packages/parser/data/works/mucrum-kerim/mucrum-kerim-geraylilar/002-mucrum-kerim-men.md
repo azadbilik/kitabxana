@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Rəhm et mənə gülüzlü yar,
 Qəribi-binəvayam mən.
-İstərəm hüsnün zəkatm,
+İstərəm hüsnün zəkatın,
 Müstəhəqqəm, gədayəm mən.
 
 Cövründən gəldim amana,

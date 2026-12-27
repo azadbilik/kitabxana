@@ -25,7 +25,7 @@ Dedi: Mən bilmənəm, xəzanədi bu!
 Dedim: Qoy gözümə qıvrım tellərin,
 Dedi: Lazım deyil, vəhşi güllərin,
 Dedim: Sən bizimsən, biz də ellərin,
-Dedi: Aldanmaym, biganədi bu!
+Dedi: Aldanmayın, biganədi bu!
 
 Dedim: Sənə aşiq olan can budu,
 Dedi: Sənin eşqin axar bu sudu,

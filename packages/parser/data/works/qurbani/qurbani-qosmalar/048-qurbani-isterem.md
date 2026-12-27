@@ -29,6 +29,6 @@ Aya, günə bənzər ola camalı,
 Həm də ola bənzi arı1 istərəm!
 
 Ey sevdiyim, gəl kəs bu qalmaqalı,
-Zail oldu aşığınm kamalı,
+Zail oldu aşığının kamalı,
 Vargəl elə düzəltginən sən halı,
 Qurbani der: şux nigarı istərəm!

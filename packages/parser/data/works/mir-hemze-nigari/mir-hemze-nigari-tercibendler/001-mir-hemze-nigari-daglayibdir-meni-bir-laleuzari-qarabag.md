@@ -39,7 +39,7 @@ Dağlayıbdır məni bir laləuzari-Qarabağ,
 Yandırıbdır məni bir nari-Nigari-Qarabağ.
 
 Gəlin, ey əhli-konul, artıb azarım, eşidin,
-Yox rəvaci, kəsilib bei-bazanm, eşidin.
+Yox rəvaci, kəsilib bei-bazanın, eşidin.
 Yuzulub rovnəqi-gulzari-baharım, eşidin,
 Qalmayıbdır, dukənib leylu-nəharim, eşidin.
 Cəm olun bir yerə, azari-həzarim, eşidin,

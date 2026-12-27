@@ -110,7 +110,7 @@ Elə bil, üzünü uşaqlara tutub nəsihət edir.
 
 Müəllim çox yaxşı danışdı. Hamı dirsəklənib maraqla dinləyirdi.
 
-– Hə... belə uşaqlar... Elə bilirsiniz ki, dünya əvvəldən belə idi? Yox! Sizin baba və nənələriniz savadsız, mövhumatçı idilər. Siz indi elə köhnə adamlar görəndə gülürsünüz. Bir vaxt var idi, varlılar, ağalar kasıbları və işçiləri yumruq altında saxlayırdılar. Bunlar? İbrahimin - oğlu da bizim beşinci şöbədə oxuyur, - Gəncə çaymda daş ilə başını əzdilər. Kargah Qulu muzdunu istədiyi üçün quyuya salıb öldürdülər. Bunları ki, eşitmişsiniz. Heç bir işçi uşağı oxumaq, doyunca çörək nədir bilməzdi. Hər şey dövlətlilərin idi...
+– Hə... belə uşaqlar... Elə bilirsiniz ki, dünya əvvəldən belə idi? Yox! Sizin baba və nənələriniz savadsız, mövhumatçı idilər. Siz indi elə köhnə adamlar görəndə gülürsünüz. Bir vaxt var idi, varlılar, ağalar kasıbları və işçiləri yumruq altında saxlayırdılar. Bunlar? İbrahimin - oğlu da bizim beşinci şöbədə oxuyur, - Gəncə çayında daş ilə başını əzdilər. Kargah Qulu muzdunu istədiyi üçün quyuya salıb öldürdülər. Bunları ki, eşitmişsiniz. Heç bir işçi uşağı oxumaq, doyunca çörək nədir bilməzdi. Hər şey dövlətlilərin idi...
 
 Müəllim üzünü İliçə çevirdi:
 

@@ -20,7 +20,7 @@ Böylə digəc ərənlər əvrəni Qanturalı yerindən durdı. Qırq yigidin ya
 “Oğul, qız buldunmı?” Qanturalı aydır: “Yıqılsun Oğuz elləri, mana yararu qız bulımadum, baba”, - dedi. Babası aydır: “Hey, oğul! Qız diləyü varan böylə varmaz”. Qanturalı aydır: “Ya necə varar, baba?” - dedi.
 Qanlı qoca aydır: “Oğul, sabah varub, öylən gəlmək olmaz. Öylən varub axşam gəlmək olmaz. Oğul, sən mala becid ol yığ, mən sana qız arayı gedəyim!” - dedi.
 Qanlı qoca sevini-qıvanı urı durdı. Ağ saqallu pir-qocalar yanına bıraqdı. İç Oğuza girdi. Qız bulımadı. Dolandı. Daş Oğuza girdi, bulımadı. Dolandı, Trabuzana gəldi. Məgər Trabuzan təkürinin bir əzim-görklü məhbub qızı vardı. Sağına-soluna iki qoşa yay çəkərdi. Atduğı ox yerə düş-məzdi. Ol qızın üç canvər qalınlığı-qaftanlığı vardı. “Hər kim ol üç canvəri basa-yensə, öldürsə, qızımı ana verirəm” deyü
-vədə eyləmişdi. Basamasa, başın kəsərdi. Böyləliklə, otuz iki kafir bəginü oğlunun başı bürc bədənində kəsilüb asılmış idi. Ol üç canvərin biri qağan aslandı, biri qara buğaydı, biri dəxi qara buğra idi. Buların hər birisi bir əjdərhaydı. Bu otuz iki baş kim bürcdə asılmış idi, qağan aslanla qara buğranın yüzin görməmişlərdi, ancaq buğa buynuzmda həlak olmuşlardı.
+vədə eyləmişdi. Basamasa, başın kəsərdi. Böyləliklə, otuz iki kafir bəginü oğlunun başı bürc bədənində kəsilüb asılmış idi. Ol üç canvərin biri qağan aslandı, biri qara buğaydı, biri dəxi qara buğra idi. Buların hər birisi bir əjdərhaydı. Bu otuz iki baş kim bürcdə asılmış idi, qağan aslanla qara buğranın yüzin görməmişlərdi, ancaq buğa buynuzunda həlak olmuşlardı.
 Qanlı qoca bu başları və bu canvərləri gördi, başında olan bit ayağına dərildi. Aydır: “Varayım, oğluma doğrı xəbər verəyim, hünəri varsa, gəlsün alsun, yoxsa evdəki qıza razı olsun”, - dedi.
 At ayağı külük, ozan dili çevik olur. Qanlı qoca gedərək gəldi, Oğuza çıqdı. Qanturalıya xəbər oldı. “Baban gəldi” dedilər. Qırq yigidlə babasına qarşu vardı. Əlin öpdi. Aydır: “Canım baba, mana yarar qız buldunmı?” Aydır: “Buldum, oğul, hünərin var isə”, -dedi. Qanturalı aydır: “Altun-aqçamı istər? Qatır-bəsərəkmi istər?” Babası aydır: “Oğul, hünər gərək, hünər!” -dedi. Qanturalı aydır: “Baba, yelisi qara Qazılıq atuma əyər salayım, qanlu kafir elinə aqm çapayım. Baş kəsim, qan dökim. Kafirə qan qusdurayım. Qul-qaravaş gətürəyim, hünər göstərəyim”.
 Qanlu qoca aydır: “Hay, canım oğul! Hünər dedigim ol degil; ol qız içün üç canvər saqlamışlar. Hər kim ol üç canvəri basa, ol qızı ana verirlər; basub öldürməsə, anun başını kəsirlər, bürcə asarlar”.
@@ -56,7 +56,7 @@ Göz qaçuban könül alan görklüsinin boynın öpəm.
 Yağrınmda qalqan oynar babasının Qadir qorsa, başın kəsəyim!
 Ya varmıyam? Ya gələm, ya gəlməyəm, Ya qara buğranın
 köksi altında qalam!
-Və ya buğanın buynuzmda ilişəm.
+Və ya buğanın buynuzunda ilişəm.
 Ya qağan aslanın qaynağında didiləm.
 Ya varam, ya varmayam,
 Aal#? fW -
@@ -114,7 +114,7 @@ Oldur, Sarı donlu Selcan xatun köşkdən baqar, Kimə baqsa, eşqiylə oda yaq
 
 
 Qanturalı San donlu qız eşqinə bir “hu!” dedi. “Mərə, buğanızı qoyu verin, gəlsün!” - dedi. Buğanın zəncirin aldılar, salı verdilər. Buynuzı almas cida kibi Qanturalının üzərinə sürdi.
-Qanturalı adı görklü Məhəmmədə salavat gətürdi. Buğanın alnına bir yumruq eylə urdı kim, buğayı göti üzərinə çökürdi. Alnına yumruğm dayadı, sürdi meydanın başına çıqardı. Çoq çalışdılar: nə buğa yenər, nə Qanturalı yenər. Kütküt buğa solmağa başladı. Ağzı köpükləndi. Qanturalı aydır: “Bu dünyayı ərənlər aqlla bulmışlardır. Bunun önindən sıçrayayım, nə hünərim varsa, ardından göstərəyim!” - dedi. Adı görklü Məhəmmədə salavat gətürdi. Buğanın önindən savıldı, buğa buynuzı üzərinə dikəldi. Quyruğından üç kərrə götürüb yerə saldı. Sünükləri xurd oldı. Basdı, boğazladı. Pıçaq çıqarıb dərisini yüzdi. Ətin meydanda qoyub, dərisini Təkürün öninə gətürüb aydır: “Danla qızını mana verərsən”, -dedi.
+Qanturalı adı görklü Məhəmmədə salavat gətürdi. Buğanın alnına bir yumruq eylə urdı kim, buğayı göti üzərinə çökürdi. Alnına yumruğun dayadı, sürdi meydanın başına çıqardı. Çoq çalışdılar: nə buğa yenər, nə Qanturalı yenər. Kütküt buğa solmağa başladı. Ağzı köpükləndi. Qanturalı aydır: “Bu dünyayı ərənlər aqlla bulmışlardır. Bunun önindən sıçrayayım, nə hünərim varsa, ardından göstərəyim!” - dedi. Adı görklü Məhəmmədə salavat gətürdi. Buğanın önindən savıldı, buğa buynuzı üzərinə dikəldi. Quyruğından üç kərrə götürüb yerə saldı. Sünükləri xurd oldı. Basdı, boğazladı. Pıçaq çıqarıb dərisini yüzdi. Ətin meydanda qoyub, dərisini Təkürün öninə gətürüb aydır: “Danla qızını mana verərsən”, -dedi.
 Təkür aydır: “Mərə, qızı verin! Şəhərdən sürün, çıqsungetsün!” - dedi. Təkürün qardaşı oğlı vardı, aydır: “Canvərlər sərvəri aslandır, onunla dəxi oyun göstərsün, qızı andan sonra verəlüm!” - dedi.
 Vardılar, aslanı çıqardılar, meydana gətürdilər. Aslan hayqırdı, meydanda nə qədər at varsa, qan qaşındı. Yigitləri
 aydır: “Buğadan qurtuldı, aslandan necə qurtula?” - dedilər.
@@ -294,7 +294,7 @@ Qalqubanı yerimdən durar idim,
 Yelisi qara Qazılıq atuma hinərdim.
 Babamın ağ-ban evindən çıqardım.
 Arqu beli, Ala dağı avlar idim.
-Ala-gen sığm-keyik qovar idim.
+Ala-gen sığın-keyik qovar idim.
 Darıyanda bir oxla nəmlərdim Dəmrənsüz oxla, yigit, səni sınar idim!
 Öldürməgə, yigidim,
 mən səni qıyarmıdım?! - dedi.

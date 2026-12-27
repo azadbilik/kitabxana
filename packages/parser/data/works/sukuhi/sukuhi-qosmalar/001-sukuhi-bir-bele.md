@@ -21,7 +21,7 @@ Gül üzünə tamaşadan doymaram,
 Men bu meydən, bu minadan doymaram,
 Nə tutacaq bu piyalə? - bir bele.
 
-Baş qoymuşdum astananm daşına,
+Baş qoymuşdum astananın daşına,
 Rəhm etmədin gözlerimin yaşma,
 Məni səndən ayıranın başına,
 Görüm tari bir daş sala, bir belə.

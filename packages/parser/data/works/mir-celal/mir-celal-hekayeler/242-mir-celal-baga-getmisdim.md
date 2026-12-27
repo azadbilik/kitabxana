@@ -101,7 +101,7 @@ Kişi uşağı yanına salıb, bütün bağı gəzdirmiş, əkib-becərdiyi ağa
 
 – Ağaclara baxırsan, ağlın gedir. Bağ elə olar.
 
-– Kişiyə hədiyyə aparmışdm, daha əvəzini niyə gətirirdin?
+– Kişiyə hədiyyə aparmışdın, daha əvəzini niyə gətirirdin?
 
 – Əl çəkmədi, zorla səbətləri doldurub maşına qoydu. Bağa elə bağban tutasan gərək.
 

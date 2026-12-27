@@ -119,7 +119,7 @@ Buraxaq qoy çıxıb dolansınlar,
 Kölgə yerlərdə daldalansınlar.
 Etməsinlər məni de narahət,
 Vennəsinlər başağnst, zəhmət.
-İltimasım budur cənabmdan,
+İltimasım budur cənabından,
 Məni qurtar bunun əzabından.
 Bu erize prokrora getdi,
 Bircə bax, gör fələk nələr etdi.

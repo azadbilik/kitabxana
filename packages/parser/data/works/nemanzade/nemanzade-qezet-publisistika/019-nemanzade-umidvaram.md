@@ -13,7 +13,7 @@ sourceNote: >-
   https://omarfaig.info/umidvaram/
 status: DRAFT
 ---
-Çox ümidvaram ki, bəradəri-həmiyyətpərvərim Firudin bəy Köçərlinin meydana çıxardığı “Müəllimlər” məsələsi digər min bir dərdimizin cərgəsinə tullanmaz. Ümidvaram ki, ikmal etməyə çalışdığımız nöqsanların üst pərdəsinə bir az əl sürülüb yenə köhnə sayağmda buraxılmaz. Ümidvaram ki, həqiqətin meydana çıxmağına çalışan həmiyyətli yazıçılarımız qədim adətimizə uyub zorlarını, qələmləriniyalnız gücləri çatdıqlarını tapdalamağa sərf etməzlər.
+Çox ümidvaram ki, bəradəri-həmiyyətpərvərim Firudin bəy Köçərlinin meydana çıxardığı “Müəllimlər” məsələsi digər min bir dərdimizin cərgəsinə tullanmaz. Ümidvaram ki, ikmal etməyə çalışdığımız nöqsanların üst pərdəsinə bir az əl sürülüb yenə köhnə sayağında buraxılmaz. Ümidvaram ki, həqiqətin meydana çıxmağına çalışan həmiyyətli yazıçılarımız qədim adətimizə uyub zorlarını, qələmləriniyalnız gücləri çatdıqlarını tapdalamağa sərf etməzlər.
 
 Bəli, etməzlər də işin kökünü; bulanan suyun mənbəyini axtararlar. Mənim qanacağıma görə darülmüəllimindəki şagirdlərimizin türkcə bilməməklərinə, məlumati-islamiyyətdən baxəbər qalmaqlarına, ürəklərində millət və vətən məhəbbəti olmamağına, bir sözlə, “yarımçıq” qalmalarına səbəb məhz müsəlman müəllimlərinin yavaş tərpənişləri deyildir. Bəlkə bizlərə rəva görülən zülm və ədalətsizlikdir. Və bir də böyük qulluqçuların çıxardığı “sirkulyar”lardır. Padşahdan savayı hər kefi gələnin öz eqlincə çıxardığı hədsiz, saysız”qərardadsızlardır”.
 

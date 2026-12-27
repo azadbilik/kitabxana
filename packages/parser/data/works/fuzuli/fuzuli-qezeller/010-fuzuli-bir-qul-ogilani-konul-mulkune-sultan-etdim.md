@@ -28,7 +28,7 @@ Bu onun əcri idi kim, sənə qurban etdim.
 Rəhi-eşqin tutub, etdim qəmü dərdim dəf’in,
 Görə nə cəm’i bu təriq ilə pərişan etdim.
 
-Sənə tapşırdığm oxlarını yaqdın, ey dil,
+Sənə tapşırdığın oxlarını yaqdın, ey dil,
 Zaye’ etdin nə qədər kim, sənə, ehsan etdim.
 
 Səbzə tək qıldı Füzuli, çıxarıb əşk əyan,

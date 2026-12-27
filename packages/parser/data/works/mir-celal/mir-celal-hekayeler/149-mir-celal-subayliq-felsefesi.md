@@ -49,7 +49,7 @@ Mirzə Cavadı öskürək tutdu. Onsuz da pörtmüş sifəti daha da qızardı v
 
 – Bəs bəşəriyyət artmasın?
 
-– Qoy avamlarm, dünyada ağız ləzzəti, kef bilməyənlərin hesabına nə qədər istəyir artsın! Mən ki, evlənmərəm. Ağıllı adam da başını bir yerə bağlayar?!
+– Qoy avamların, dünyada ağız ləzzəti, kef bilməyənlərin hesabına nə qədər istəyir artsın! Mən ki, evlənmərəm. Ağıllı adam da başını bir yerə bağlayar?!
 
 – Elə olur ki, nəsillər cırlaşır da!
 

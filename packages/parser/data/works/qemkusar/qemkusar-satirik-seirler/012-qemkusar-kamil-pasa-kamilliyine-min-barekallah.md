@@ -19,7 +19,7 @@ Dünyalan qıldın özünə valehü heyran.
 
 Sədr əzəm olub boylə böyük rütbəyə çatdın,
 Jon türkləri qovdun, aradan daşlann atdın,
-Osmanlıların üzlərini bir sən ağartdm,
+Osmanlıların üzlərini bir sən ağartdın,
 Düşmənləri qoydun işinə matü hərasan.
 
 Hərçəndi, beş-on qitə vilayət çıxıb əldən,

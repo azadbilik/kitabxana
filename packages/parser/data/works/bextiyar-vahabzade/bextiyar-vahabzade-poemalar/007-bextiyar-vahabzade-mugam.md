@@ -859,7 +859,7 @@ Bir qəlbdə boy atıb min qəlbə çatdı.
 Nənəmin dilində min il dillənən
 Segahım, özün al, özün, canımı.
 Dilqəmin dilində dil-dil dillənən
-Ay telli sazlarm telli xanımı.
+Ay telli sazların telli xanımı.
 Ey Sarı aşığın sevgi dastanı,
 Ey Molla Cumanın "İsmi pünhanı".
 Vaqifin könlünü qana döndərən,

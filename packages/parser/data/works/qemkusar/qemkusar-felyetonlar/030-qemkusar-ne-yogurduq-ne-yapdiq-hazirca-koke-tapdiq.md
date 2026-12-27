@@ -69,7 +69,7 @@ ile hürriyyəti alqışlayıb ondan nece ki lazımdır, İstifadə etməyə
 hazırlaşırlar, bunlann tələbləri qayət menidar və əhəmiyyətlidir.
 Camaat indiyə kımi matom günləri bu İki şəhərin her birisinden on
 doqquz böyük əza dəstəsi çıxanb aşurada, ərbəinde, Fatimə vefatında,
-peyğembər vəfatmda, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzəldib, həmi cahardəh mesumun ve həmi nə qədər ki, mürsəl və üluləzm
+peyğembər vəfatında, bistü yekkümdə ağköynək olub, baş yarırdılarsa da, İndi izin istsyiriər ki, bundan sonra 179 dostə’düzəldib, həmi cahardəh mesumun ve həmi nə qədər ki, mürsəl və üluləzm
 peyğəmbəriər var, hamısının şəhadət və vəfatı günleritıdə baş yarmaqianna
 tazə hökumət tərəfindən müsaidə edilsin.
 

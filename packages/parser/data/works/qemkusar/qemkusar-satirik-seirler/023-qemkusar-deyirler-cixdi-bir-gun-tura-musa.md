@@ -35,7 +35,7 @@ Sən et bu şəkli torpaqdan kəşidə,
 Eder Cibril özü ruhun dəmidə”.
 Eşitcək bu sözü Musa sevindi,
 Yerinden sıçradı, aslana döndü.
-Qolunu çırmadı, açdı dolağm,
+Qolunu çırmadı, açdı dolağın,
 Soyundu paltann, atdı papağın,
 Qazıb yerdən bir az torpaq çıxartdı,
 O torpağa bez-on kuzə su qatdı.
