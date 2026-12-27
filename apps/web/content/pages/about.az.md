@@ -22,8 +22,8 @@ Mətnlər çap nəşrlərindən, onların skanlarından və açıq kitabxanalard
 
 Bu kitabxana başqalarının uzun illər gördüyü işin üzərində qurulub. Onlara minnətdarıq.
 
-- **[Azərbaycan Milli Kitabxanası](https://www.millikitabxana.az).** Buradakı 170-dən çox kitab Milli Kitabxananın skanlarından oxunub. Direktor, professor Kərim Tahirova, kitabları toplayan, qoruyan, kataloqlaşdıran, skan edən və hamıya açan bütün əməkdaşlara təşəkkür edirik. Onların işi olmasaydı, bu sayt da olmazdı.
 - **Azərbaycan Respublikasının Prezidenti İlham Əliyev.** Azərbaycan dilində latın qrafikası ilə kütləvi nəşrlər haqqında 12 yanvar 2004-cü il tarixli sərəncamına görə: klassiklər yenidən nəşr olundu və ölkə kitabxanalarına hədiyyə edildi. Burada oxuduğunuz klassiklərin bir çoxu həmin illərin nəşrlərindən götürülüb.
+- **[Azərbaycan Milli Kitabxanası](https://www.millikitabxana.az).** Buradakı 170-dən çox kitab Milli Kitabxananın skanlarından oxunub. Direktor, professor Kərim Tahirova, kitabları toplayan, qoruyan, kataloqlaşdıran, skan edən və hamıya açan bütün əməkdaşlara təşəkkür edirik. Onların işi olmasaydı, bu sayt da olmazdı.
 - **[Prezident Kitabxanası](https://www.preslib.az).** Elektron kitabları hamı üçün açıq saxladıqlarına görə direktor, professor Afət Abbasovaya və kitabxananın bütün əməkdaşlarına.
 - **[Ganjoor](https://ganjoor.net).** Nizami, Xaqani, Məhsəti, Füzuli və başqa şairlərin farsca mətnləri üçün saytın qurucusu Həmidrza Məhəmmədiyə və mətnləri yazıb yoxlayan könüllülərə.
 - **[Kitabxana.net](https://www.kitabxana.net).** Mir Cəlal Paşayev adına Milli Virtual Kitabxananın təsisçisi və rəhbəri Aydın Xan Əbilova və həmkarlarına.

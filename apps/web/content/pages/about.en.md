@@ -22,8 +22,8 @@ Texts come from print editions, scans of them and open libraries. Each work show
 
 This library is built on work that others have done over many years. We are grateful to them.
 
-- **[The National Library of Azerbaijan](https://www.millikitabxana.az).** More than 170 of the books here were read from its scans. Our thanks to its director, Professor Karim Tahirov, and to everyone there who collects, preserves, catalogues and scans the books and opens them to all. Without their work this site would not exist.
 - **The President of the Republic of Azerbaijan, Ilham Aliyev.** For the order of 12 January 2004 on mass publication in Azerbaijani in the Latin script: the classics were printed again and given to the country’s libraries. Many of the classics you read here come from the editions of those years.
+- **[The National Library of Azerbaijan](https://www.millikitabxana.az).** More than 170 of the books here were read from its scans. Our thanks to its director, Professor Karim Tahirov, and to everyone there who collects, preserves, catalogues and scans the books and opens them to all. Without their work this site would not exist.
 - **[The Presidential Library](https://www.preslib.az) in Baku.** To its director, Professor Afat Abbasova, and all its staff, for keeping their e-books open to everyone.
 - **[Ganjoor](https://ganjoor.net).** For the Persian texts of Nizami, Khaqani, Mahsati, Fuzuli and other poets: to its founder, Hamidreza Mohammadi, and the volunteers who typed and checked them.
 - **[Kitabxana.net](https://www.kitabxana.net).** To Aydin Khan Abilov, founder and head of the Mir Jalal Pashayev National Virtual Library, and his colleagues.
