@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-1074
+sourceId: ganjoor-102962
+titleAz: Qəzəl 1074
+titleRu: Газель 1074
+titleFa: شمارهٔ ۱۰۷۴
+titleEn: Ghazal 1074
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 1074
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh1074'
+status: DRAFT
+---
+عقدهٔ دل واکند زلف گرهگیر کسی
+بسته ام خود را به پیچ و تاب زنجیر کسی
+
+می گشاید بر تنم هر زخم آغوش نشاط
+بسکه جا کرده است در دل شوق شمشیر کسی
+
+در محبت بسکه یکرنگم ز عکس چهره ام
+صفحهٔ آیینه گردد لوح تصویر کسی
+
+گفتگوی اهل غفلت لایق واگویه نیست
+خواب مخمل کی بود شایان تعبیر کسی
+
+می تپد جویا دلم در سینه از جوش حسد
+تا کجا در خاک و خون غلتیده نخجیر کسی

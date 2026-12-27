@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-437
+sourceId: ganjoor-102325
+titleAz: Qəzəl 437
+titleRu: Газель 437
+titleFa: شمارهٔ ۴۳۷
+titleEn: Ghazal 437
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 437
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh437'
+status: DRAFT
+---
+به مردن کی جدا عاشق از آن بی‌باک می‌گردد
+غبار راه او باشد تنم چون خاک می‌گردد
+
+چنان از بیم رسوایی به ضبط گریه مشغولم
+که از آهم هوا تا آسمان نمناک می‌گردد
+
+به صد رنگینی دل در شکنج طرهٔ مشکین
+ترا سرهای پرخون زینت فتراک می‌گردد
+
+دل غمناک گردد در چمن هر غنچه از رشکت
+زلبخند تو برگ گل گریبان چاک می‌گردد
+
+بود جان مرا پیوند دیگر با می گلگون
+پس از مردن روانم آب پای تاک می‌گردد
+
+بود شمع شعور از آتش خلوتگه دل‌ها
+چراغ این شبستان شعلهٔ ادراک می‌گردد
+
+چو سرمستانه جویا پا نهم در عرصهٔ محشر
+به دستم نامهٔ اعمال برگ تاک می‌گردد

@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-338
+sourceId: ganjoor-102226
+titleAz: Qəzəl 338
+titleRu: Газель 338
+titleFa: شمارهٔ ۳۳۸
+titleEn: Ghazal 338
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 338
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh338'
+status: DRAFT
+---
+کم گرفتن عشق را بسیار کافر نعمتی است
+شکوه از جورش مکن زنهار کافر نعمتی است
+
+با وجود دست و پا در راه جست و جوی او
+اندکی استادگی بسیار کافر نعمتی است
+
+بی خودی مفتاح قفل بستهٔ دل بود
+شکوه از مستی مکن مکن هشیار کافر نعمتی است
+
+در شب وصلش که بعد از عمرها رو داده است
+باده نوشان مستی سرشار کافر نعمتی است
+
+چون توانم گفت زنار دلم گردیده زلف
+زلف را مانایی زنار کافر نعمتی است
+
+ای که همچون سینه ات صندوق سری داده اند
+راز پنهان بر لب اظهار کافر نعمتی است
+
+‏ منکه جویا از خیالش در بهشت افتاده ام
+آرزو کردن وصال یار کافر نعمتی است

@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-494
+sourceId: ganjoor-102382
+titleAz: Qəzəl 494
+titleRu: Газель 494
+titleFa: شمارهٔ ۴۹۴
+titleEn: Ghazal 494
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 494
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh494'
+status: DRAFT
+---
+حسن صوتی آتش افروز دل من می شود
+این چراغ از شعلهٔ آواز روشن می شود
+
+می توان در رفتن از خود بیشتر برداشت فیض
+مرغ را زان دست در پرواز دامن می شود
+
+با حریف تندخو دایم خموشی پیشه ام
+آنچه از تمکین او کم گردد از من می شود
+
+سختی و نرمی بهم در کار باشد زانکه تیغ
+می برد چون اتفاق آب و آهن می شود
+
+بسکه از بیداد او جویا دلم در هم شکست
+طوطی این آیینه را گر بیند الکن می شود

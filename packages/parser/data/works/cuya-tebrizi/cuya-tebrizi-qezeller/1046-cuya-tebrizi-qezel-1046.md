@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-1046
+sourceId: ganjoor-102934
+titleAz: Qəzəl 1046
+titleRu: Газель 1046
+titleFa: شمارهٔ ۱۰۴۶
+titleEn: Ghazal 1046
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 1046
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh1046'
+status: DRAFT
+---
+تو جنگجو چقدر جور آشنا که نه ای
+تو بیوفا چقدر مایل جفا که نه ای
+
+چو ماهیی که طلبکار آب در دریاست
+کجا رود به سراغت کسی کجا که نه ای
+
+ترا ز حال دل خود چسان کنم آگاه
+تو آشنا به نگه های آشنا که نه ای
+
+کنایه فهم و سخن ساز و عاشق آزاری
+کجا رود کسی از دست تو کجا که نه ای
+
+کرا شفیع خود آرم ز آشنایانت
+به هیچ کس تو جفا جوی آشنا که نه ای
+
+مناز اینقدر ای آسمان به رفعت خویش
+غبار رهگذر شاه اولیا که نه ای
+
+امید مهر و وفا نیست از تو جویا را
+تو شوخ محرم رسم و ره وفا که نه ای

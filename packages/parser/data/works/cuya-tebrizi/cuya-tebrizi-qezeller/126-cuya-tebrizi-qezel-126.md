@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-126
+sourceId: ganjoor-102014
+titleAz: Qəzəl 126
+titleRu: Газель 126
+titleFa: شمارهٔ ۱۲۶
+titleEn: Ghazal 126
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 126
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh126'
+status: DRAFT
+---
+بود دو نرگس آن شوخ بی تحاشی ما
+ز جنبش مژه در کار دلخراشی ما
+
+به نرگس تو که بیهوش ساغر ناز است
+اثر نکرد گلاب نیاز پاشی ما
+
+جنون ما نمک شور صد قیامت شد
+ز واعظان که نشستند در حواشی ما
+
+مرا ز رشتهٔ آهست تار و پود وجود
+دگر چه حرف کسی را به خوش قماشی ما
+
+دل از خیال تسلی نمی شود جویا
+به کار کعبه نیاید صنم تراشی ما

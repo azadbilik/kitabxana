@@ -1,0 +1,34 @@
+---
+slug: cuya-tebrizi-qezel-972
+sourceId: ganjoor-102860
+titleAz: Qəzəl 972
+titleRu: Газель 972
+titleFa: شمارهٔ ۹۷۲
+titleEn: Ghazal 972
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 972
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh972'
+status: DRAFT
+---
+تا خزان آمد گل کامی نچیدیم از چمن
+غنچه تا نشکفت روی دل ندیدیم از چمن
+
+رنگ گل در چشم ما از بو سبک جولانتر است
+تا حدیث بی ثباتیها شنیدیم از چمن
+
+نسخهٔ اوراق گل را بارها گردیده ایم
+معنی بی اعتباری را رسیدیم از چمن
+
+ناز بی اندازه را طاقت ندارد وحشتم
+ما ز شور نالهٔ بلبل رمیدیم از چمن
+
+در گلستان گرچه هر گل را جدا کیفیت است
+ما پریشان خاطران سنبل گزیدیم از چمن
+
+چهره شد با نونال ما گلشن از سرکشی
+ما مگر امروز جویا کم کشیدیم از چمن؟

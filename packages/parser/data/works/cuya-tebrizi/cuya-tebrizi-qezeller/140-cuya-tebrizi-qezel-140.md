@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-140
+sourceId: ganjoor-102028
+titleAz: Qəzəl 140
+titleRu: Газель 140
+titleFa: شمارهٔ ۱۴۰
+titleEn: Ghazal 140
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 140
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh140'
+status: DRAFT
+---
+آه از بیداد چرخ دون که گردید از جفا
+آتش افروز بلا در دودمان مصطفا
+
+داد از بی مهری چرخ ستم پرور که کرد
+زهر غم در کاسه لب تشنگان کربلا
+
+آه از مظلومی آن ثالث هشت و چهار
+داد از ناکامی آن خامس آل عبا
+
+آه از تنهایی آن قرة العین بتول
+داد از حالی که رفت آندم به شاه اولیا
+
+آه از درد جگرسوزی که بر زهرا رسید
+داد از محرومی آن نور چشم مرتضا
+
+آه از داغی که تا دنیاست نپذیرد علاج
+داد از دردی که باشد تا قیامت بی دوا
+
+بعد ازین جویا من و توفیق طوف درگهش
+بعد ازین دست من و دامان دشت کربلا

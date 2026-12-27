@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-3
+sourceId: ganjoor-101891
+titleAz: Qəzəl 3
+titleRu: Газель 3
+titleFa: شمارهٔ ۳
+titleEn: Ghazal 3
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 3
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh3'
+status: DRAFT
+---
+چنان به پیش فلک نالم از غمت شب‌ها
+که خون دل می‌چکد از دیده‌های کوکب‌ها
+
+چو بسته خون دلم را به خویش می‌آرد
+برای خنده گشایم اگر ز هم لب‌ها
+
+نگاه برق گذارش چو شمع دل‌ها گشت
+شرار شعلهٔ آهم شده است کوکب‌ها
+
+دلم ز سختی ره ناله می‌کند چو جرس
+که سنگ راه طلب گشته است مطلب‌ها
+
+نمی‌کشم دم گرمی به کام دل جویا
+ز ترس ریزش این آبگینهٔ قالب‌ها

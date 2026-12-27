@@ -93,6 +93,14 @@ const SECTIONS: Record<string, Section> = {
   mtm: poem('seir', 'Şeir', 'Стихотворение', 'Poem'),
   no: poem('yeni-qalib', 'Yeni qalıbda şeir', 'Стихотворение в новой форме', 'Poem in a new form'),
   'abiat-prakndh': poem('perakende-beyt', 'Pərakəndə beyt', 'Отдельные бейты', 'Scattered verses'),
+  managheb: poem('menqebe', 'Mənqəbə', 'Манкаба', 'Manqaba'),
+  // Vərəvini's «Mərzbannamə»: nine chapters, each in parts
+  ...Object.fromEntries(
+    [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => [
+      `mrbab${n}`,
+      chapter(`merzbanname-${n}`, `Mərzbannamə, ${n}-ci bab`, `Марзбан-наме, глава ${n}`, `Marzban-nama, chapter ${n}`),
+    ]),
+  ),
   // Book-length masnavis, split into chapters
   saghiname: chapter('saqiname', 'Saqinamə', 'Саки-наме', 'Saqi-nama'),
   makhzanolasrar: chapter('sirler-xezinesi', 'Sirlər xəzinəsi', 'Сокровищница тайн', 'The Treasury of Mysteries'),
@@ -206,6 +214,13 @@ export const GANJOOR_COLLECTION_TITLES: Record<string, Titles> = {
   'neyyir-qezeller': { az: 'Qəzəllər', ru: 'Газели', en: 'Ghazals' },
   'neyyir-rubailer': { az: 'Rübailər', ru: 'Рубаи', en: 'Rubais' },
   'neyyir-diger-sirler': { az: 'Digər şeirlər', ru: 'Другие стихотворения', en: 'Other Poems' },
+  'cuya-tebrizi-qezeller': { az: 'Qəzəllər', ru: 'Газели', en: "Ghazals" },
+  'cuya-tebrizi-menqebeler': { az: 'Mənqəbələr', ru: 'Манакибы', en: "Manqabas" },
+  'cuya-tebrizi-qiteler': { az: 'Qitələr', ru: 'Кыты', en: "Qit'as" },
+  'cuya-tebrizi-mesneviler': { az: 'Məsnəvilər', ru: 'Маснави', en: "Masnavis" },
+  'cuya-tebrizi-tercibendler': { az: 'Tərcibəndlər', ru: 'Тарджибанды', en: "Tarji-bands" },
+  'cuya-tebrizi-rubailer': { az: 'Rübailər', ru: 'Рубаи', en: "Rubais" },
+  'veravini-merzbanname': { az: 'Mərzbannamə', ru: 'Марзбан-наме', en: "Marzban-nama" },
   'sam-mirze-tohfeyi-sami': { az: 'Töhfeyi-Sami', ru: 'Тухфе-йи Сами', en: 'Tuhfa-yi Sami' },
   'pervin-etisami-qesideler': { az: 'Qəsidələr', ru: 'Касыды', en: 'Qasidas' },
   'pervin-etisami-seirler': { az: 'Qitələr, məsnəvilər və münaziələr', ru: 'Каты, маснави и мунази', en: "Qit'as, Masnavis and Debates" },

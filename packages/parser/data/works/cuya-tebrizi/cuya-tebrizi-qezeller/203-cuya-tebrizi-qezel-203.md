@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-203
+sourceId: ganjoor-102091
+titleAz: Qəzəl 203
+titleRu: Газель 203
+titleFa: شمارهٔ ۲۰۳
+titleEn: Ghazal 203
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 203
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh203'
+status: DRAFT
+---
+دل و ستم ز کار افتاد از پرکاری چشمت
+تنم لاغر چو مژگان است از بیماری چشمت
+
+شدم آباد ویرانی چو منظور تو گردیدم
+خرابی را عمارت می کند معماری چشمت
+
+دل خون گشته ام را می کشد بر خار مژگانش
+نباشد بیش ازین با عاشقان دلداری چشمت
+
+حذر اولی ز بدمستی که خنجر در کفش باشد
+از آن ترسم که مژگانت نماید یاری چشمت
+
+زبان فهم نگه شاید به این معنی رسد جویا
+نهان با دل ز مژگان است خنجر کاری چشمت

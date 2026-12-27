@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-648
+sourceId: ganjoor-102536
+titleAz: Qəzəl 648
+titleRu: Газель 648
+titleFa: شمارهٔ ۶۴۸
+titleEn: Ghazal 648
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 648
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh648'
+status: DRAFT
+---
+رهی از خود نرفتن غیر گمراهی نمی‌باشد
+ز خود تا آگهی می‌باشد آگاهی نمی‌باشد
+
+در آن وادی که نبود رهروان را رو سوی مقصد
+اگر باشی دلیلی غیر گمراهی نمی‌باشد
+
+ادب از طره‌اش کوتاه سازد دست سعیم را
+وگرنه با کمند زلف کوتاهی نمی‌باشد
+
+جبین ناز را چندین منه بر ساعد سیمین
+سرت گردم قران ماه با ماهی نمی‌باشد
+
+کند یکرنگ با معشوق، جذب عشق، عاشق را
+که رنگ کهربا جویا به جز کاهی نمی‌باشد

@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-630
+sourceId: ganjoor-102518
+titleAz: Qəzəl 630
+titleRu: Газель 630
+titleFa: شمارهٔ ۶۳۰
+titleEn: Ghazal 630
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 630
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh630'
+status: DRAFT
+---
+چه کامها که قدح از تو برنمی گیرد
+چه مایه فیض کزان لعل تر نمی گیرد
+
+بکن ستایش اهل کمال در غیبت
+که روی آینه را کس به زر نمی گیرد
+
+بود زسرمهٔ آهم فروغ دیده مهر
+که این چراغ به هر شعله در نمی گیرد
+
+بتی که نیست خبردار خویش از مستی
+چه می شود اگر از ما خبر نمی گیرد
+
+مدار چشم رهایی زتنگنای تنش
+دلی که دامن آه سحر نمی گیرد
+
+بجاست بلبل اگر صبح و شام می نالد
+بلاست عشق نگاری که زر نمی گیرد
+
+اگر نه آتش می در میان بود جویا
+میان عاشق و معشوق در نمی گیرد

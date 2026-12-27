@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-185
+sourceId: ganjoor-102073
+titleAz: Qəzəl 185
+titleRu: Газель 185
+titleFa: شمارهٔ ۱۸۵
+titleEn: Ghazal 185
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 185
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh185'
+status: DRAFT
+---
+جان اسیر تست تا تیغت به خونم مایل است
+می کشم ناز تو تا تیرت ترازو در دل است
+
+چون توان آسوده زیر چرخ کین ویرانه را
+هر طرف دیدیم دیوارش به این سو مایل است
+
+گر ز دنیا نگذرد سالک به مقصد کی رسد؟
+چون شرر تا چشم پوشید از جهان در منزل است
+
+حسن کردار تو را اشک ندامت آبروست
+گرنه این باران بود تخم عمل بی حاصل است
+
+گریه کی از رفتن جان می کنند آزادگان
+در فشانیهای چشمم مزد دست قاتل است
+
+پیش رخسارت صفای مه نباشد در حساب
+آفتاب از دفتر حسن تو فرد باطل است
+
+شد دلم جویا حدی خوان از فغان عندلیب
+غنچه را لیلای بوی او مگر در محمل است

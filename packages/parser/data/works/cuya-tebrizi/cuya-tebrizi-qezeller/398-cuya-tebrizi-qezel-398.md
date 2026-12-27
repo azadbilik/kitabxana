@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-398
+sourceId: ganjoor-102286
+titleAz: Qəzəl 398
+titleRu: Газель 398
+titleFa: شمارهٔ ۳۹۸
+titleEn: Ghazal 398
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 398
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh398'
+status: DRAFT
+---
+با صفای سینه دایم توامانم همچو صبح
+نیست غیر از مهر جنسی بر دکانم همچو صبح
+
+لب فروبستن مرا شد پردهٔ حسن کمال
+بی تو در جیب نفس دایم نهانم همچو صبح
+
+بسکه سر تا پایم از بیداد او درهم شکست
+بر فلک رفته است گرد استخوانم همچو صبح
+
+با دل خالی ز مهرم زندگی باشد حرام
+گرچه افزون از دو دم نبود زمانم همچو صبح
+
+من که طفلی نمک پروردهٔ عشقم چه دور
+گر بود خورشید مغز استخوانم همچو صبح
+
+من که شور عاشقی دارد چنین سرزنده ام
+در دم پیری زمهرت دل جوانم همچو صبح
+
+برنتابد سینه صافی ها به جز صدق مقال
+نیست غیر از راست جویا بر زبانم همچو صبح

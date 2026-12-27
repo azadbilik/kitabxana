@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-1042
+sourceId: ganjoor-102930
+titleAz: Qəzəl 1042
+titleRu: Газель 1042
+titleFa: شمارهٔ ۱۰۴۲
+titleEn: Ghazal 1042
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 1042
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh1042'
+status: DRAFT
+---
+عید من باشد گرفتاری به یار تازه ای
+بشکفد گل گل دلم از خار خار تازه ای
+
+در دم پیری به عشق نوجوانان شاد باش
+با شراب کهنه می باید نگار تازه ای
+
+دل به تنگ آمد چه خوش بودی اگر می ریختند
+طرح دنیای نوی و روزگار تازه ای
+
+گر رهم این بار از دست غمت بار دگر
+پیش گیرم پیشهٔ دیگر، شعار تازه ای
+
+حسن صورت دیگر و حسن جوانی دیگر است
+خوشتر است از صد گل پژمرده خار تازه ای
+
+بی تکلف می رود زنگ کدورت از دلم
+با خط نو خیز یاری با بهار تازه ای
+
+بار خاطر گشته کار شاعری جویا مرا
+بعد ازین در پیش گیرم کار و بار تازه ای

@@ -1,0 +1,37 @@
+---
+slug: cuya-tebrizi-qezel-660
+sourceId: ganjoor-102548
+titleAz: Qəzəl 660
+titleRu: Газель 660
+titleFa: شمارهٔ ۶۶۰
+titleEn: Ghazal 660
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 660
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh660'
+status: DRAFT
+---
+بحر را چشم تر ما از نظر می افکند
+کوه را بار غم از کمر می افکند
+
+گر زبانم ریزه خوان شکوه شد از جا مرو
+شعلهٔ عشقست گاهی هم شرر می افکند
+
+وادی خونخوار عشق است اینکه در گام نخست
+ناخن از سر پنجهٔ شیران نر می افکند
+
+در دلم کز صاف یکرنگیست تخمیر گلش
+هر نفس نیرنگ او رنگ دگر می افکند
+
+ماه نو امروز اگر با ابروش در همسری است
+هفتهٔ دیگر تماشا کن سپر می افکند
+
+شوخی حسن ترا نازم که از موج صفا
+خار در پیراهن آب گهر می افکند
+
+هر که نگزیند کنار از دور پر آشوب جام
+خویش را جویا به گرداب خطر می افکند

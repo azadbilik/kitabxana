@@ -1,0 +1,34 @@
+---
+slug: cuya-tebrizi-qezel-641
+sourceId: ganjoor-102529
+titleAz: Qəzəl 641
+titleRu: Газель 641
+titleFa: شمارهٔ ۶۴۱
+titleEn: Ghazal 641
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 641
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh641'
+status: DRAFT
+---
+آنکه زلفش به دلم دست تطاول پیچد
+دود در خلوتش از نکهت سنبل پیچد
+
+پلکها چون بگذارد بهم از مستی خواب
+سرمه از نرگس او در ورق گل پیچد
+
+مخزن گوهر مقصود شود همچو صدف
+پای سعی آنکه به دامان توکل پیچد
+
+داغ دارد دل مستغنی ما منعم را
+پنجهٔ بی طعمی دست تمول پیچد
+
+رفتی از ساحت گلزار و نسیم سحری
+بی تو چون شعله به بال و پر بلبل پیچد
+
+گره از کار دل آسان بگشاید جویا
+دامن صبر چو بر دست توسل پیچد

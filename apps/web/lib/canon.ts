@@ -219,6 +219,8 @@ export const PLACE: Record<string, { era?: EraKey; branch?: BranchKey }> = {
   kisveri: { era: 'sufi' },
   'nitqi-sirvani': { era: 'safavid' },
   meczub: { era: 'safavid' },
+  'cuya-tebrizi': { era: 'safavid', branch: 'persian' },
+  veravini: { era: 'golden', branch: 'persian' },
   'asiq-qerib': { era: 'safavid', branch: 'asiq' },
   qaracaoglan: { branch: 'asiq' },
   'miskin-abdal': { branch: 'asiq' },

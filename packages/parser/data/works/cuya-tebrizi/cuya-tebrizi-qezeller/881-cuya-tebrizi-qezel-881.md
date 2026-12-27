@@ -1,0 +1,34 @@
+---
+slug: cuya-tebrizi-qezel-881
+sourceId: ganjoor-102769
+titleAz: Qəzəl 881
+titleRu: Газель 881
+titleFa: شمارهٔ ۸۸۱
+titleEn: Ghazal 881
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 881
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh881'
+status: DRAFT
+---
+ما دل خویش به ابروی خم آویخته ایم
+همچو قندیل ز طاق حرم آویخته ایم
+
+بر نداریم ز مژگان کجت دست امید
+همچو خون در دم تیغ ستم آویخته ایم
+
+آشنای تو بود هر که ز خود بیگانه است
+رام عشقیم و به دامان رم آویخته ایم
+
+لرزد از دهشت ما شعلهٔ دوزخ بر خویش
+تا که در دامن لطف و کرم آویخته ایم
+
+حسن را زیب دهد قد دو تای عاشق
+ما به زلف سیه او چو خم آویخته ایم
+
+شاهد هستی ما پرده نشین ساز است
+تا که جویا چو اثر با نغم آویخته ایم

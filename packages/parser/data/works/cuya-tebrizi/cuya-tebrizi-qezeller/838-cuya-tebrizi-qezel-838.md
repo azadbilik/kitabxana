@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-838
+sourceId: ganjoor-102726
+titleAz: Qəzəl 838
+titleRu: Газель 838
+titleFa: شمارهٔ ۸۳۸
+titleEn: Ghazal 838
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 838
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh838'
+status: DRAFT
+---
+دشت را از جلوه اش رشک گلستان دیده ام
+گل به دامان هوا از گرد جولان دیده ام
+
+داشت امشب یاد گرمیهایش دل را در میان
+تا سحر پروانه ای را در چراغان دیده ام
+
+گشت در پیری بهار خاطرم یاد کسی
+فیض شام وصل را در صبح هجران دیده ام
+
+بر کنار جوی چاک دل به رنگ نخل آه
+سرو یاد قامت او را خرامان دیده ام
+
+باز دل را در غم هجران گل پیراهنی
+غنچه آسا تکمهٔ چاک گریبان دیده ام

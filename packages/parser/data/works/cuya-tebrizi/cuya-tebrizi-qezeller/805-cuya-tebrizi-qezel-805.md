@@ -1,0 +1,31 @@
+---
+slug: cuya-tebrizi-qezel-805
+sourceId: ganjoor-102693
+titleAz: Qəzəl 805
+titleRu: Газель 805
+titleFa: شمارهٔ ۸۰۵
+titleEn: Ghazal 805
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 805
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh805'
+status: DRAFT
+---
+حسن صدا از آن دهن غنچه فام تنگ
+چون معنی لطیف بود در کلام تنگ
+
+گل گل نموده عارضش از حلقه های زلف
+چون جلوهٔ ستاره به هنگام شام ننگ
+
+پیوسته باشدم به قفا چشم انتظار
+سوزن صفت از آن سپرم ره به گام تنگ
+
+چون با دل اهتزاز گشاید اسیر چرخ
+یارب کسی مباد گرفتارم دام تنگ
+
+شد رخنه رخنه سینه ام از یاد ابروش
+جویا به تیغ تیز شکافد نیام تنگ

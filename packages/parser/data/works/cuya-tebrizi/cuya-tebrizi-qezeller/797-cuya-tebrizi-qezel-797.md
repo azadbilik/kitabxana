@@ -1,0 +1,34 @@
+---
+slug: cuya-tebrizi-qezel-797
+sourceId: ganjoor-102685
+titleAz: Qəzəl 797
+titleRu: Газель 797
+titleFa: شمارهٔ ۷۹۷
+titleEn: Ghazal 797
+authorSlug: cuya-tebrizi
+collectionSlug: cuya-tebrizi-qezeller
+originalLang: FA
+scriptDirection: RTL
+genre: POEM
+form: GHAZAL
+order: 797
+sourceNote: 'https://ganjoor.net/jooya/divan/ghazal/sh797'
+status: DRAFT
+---
+در کسب هوا کوش که آزاد کند مشک
+بو را چو دمی همنفس باد کند مشک
+
+دل را به شمیمی ز غم آزاد کند مشک
+هر عقدهٔ دل را گره باد کند مشک
+
+پوشیده نماند به جهان جوهر معنی
+هر چند خموش آمده فریاد کند مشک
+
+از نسبت آن جعد سیه موج هوا را
+آشفته تر از زلف پریزاد کند مشک
+
+افشرده دل چاک مرا حلقهٔ آن زلف
+حاشا که به زخم اینهمه بیداد کند مشک
+
+هر بوی که بیرون دهد از خود ز ختن دور
+جویا ز جدایی گله بنیاد کند مشک
