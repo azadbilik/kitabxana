@@ -7,7 +7,7 @@ Sökuldu könlümün bəndi, neylim.
 Xublar sərdarına könlüm düşəli,
 Ciyər kabab oldu, yandı, neylim.
 
-Baxın indi şol bülbülün zarına,
+Baxın imdi şol bülbülün zarına,
 Aşiq oldur kim sarıla yarına,
 Gətirmədi əhd-iqrarı yerinə,
 Dilbər iqrarından döndü, neylim.

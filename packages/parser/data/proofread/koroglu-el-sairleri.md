@@ -5,7 +5,7 @@
 Yoldaşlarım bu gün dava günüdür,
 Hazırlaşın mövlam sizə yar olsun
 Qeyrət əhli qızıl qana bələnsin,
-Qeyrətsizi qoy tapdasın xar olsun
+Qeyrətsizi qoy tər bassın xar olsun
 
 Mənəm deyən kəslər girsin meydana,
 At səkdirsin meydanda mərd mərdanə
@@ -38,7 +38,7 @@ Muxənnəslər naçaq olur sultanım
 
 Qoç igidlər öyüd verir özünə,
 Muxənnəsin özü nədir sözü nə
-Bir qoç igid düşmənin gözünə,
+Bir qoç igid düşməninin gözünə,
 Ucu almaz bıçaq olur sultanım
 
 Bir qoç igid bir orduya daldadır,
@@ -50,7 +50,7 @@ Türk atının kəhərindən kökündən,
 Qoçaq minər yüyrəyindən yekindən
 @@ 267
 Bir qoç igid xəbər aldı bəyindən,
-Bədtər savaş haçaq olur sultanım
+Bətər savaş haçaq olur sultanım
 
 Koroğlu deyir yarın qovğa qurulur,
 Qoç igidin ol atı vurulur
@@ -59,14 +59,14 @@ Sivrə qılınc yayaq olur sultanım
 
 # Gəlsin
 
-Həsən paşa tutub Əvəz malımı,
+Həsən paşa tutub Eyvaz malımı,
 Göndərək türkmənlərdən xanlarım gəlsin
-Əvəzsiz neylərəm dünya malını,
+Eyvazsız neylərəm dünya malını,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 İgid gərək yayım əkə,
 Şeşpərim ala sinəmə dökə
-Xeyir duaçı olam, düşrəm ökə,
+Xeyir duaçı ollam, düşrəm ökə,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 Dava günü dəlilərim bu gündür,

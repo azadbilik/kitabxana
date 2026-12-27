@@ -55,7 +55,7 @@ Hicran əli tutdu girəbanımdan,
 Qəm fövcünə mən talandım, ağlaram
 
 Kiçicik çağımda düşdüm, qocaldım,
-Bəyliyin mərtəbəsin könlümdən saldım,
+Bəylik mərtəbəsin könlümdən saldım,
 Dünyanı qovmaqdan daxi yoruldum,
 Keçən günlərimi andım, ağlaram
 
@@ -68,7 +68,7 @@ Qəflətdən indicə oyandım, ağlaram
 
 # Mənə
 
-Gün tək parladı, çıxdı qəsrdən,
+Gün təki parladı, çıxdı qəsrdən,
 Gözümə göründü mahtab mənə,
 Müjganları dəydi, bağrımı dildi,
 Daxi neyləyəcək o kitab mənə

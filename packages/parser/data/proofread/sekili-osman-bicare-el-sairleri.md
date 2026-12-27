@@ -5,7 +5,7 @@
 Şeyx Şamil ki bu gün qeyrəti-islam elədi,
 Nüsrəti bəxş buna izd və yəzdan elədi,
 Verməz haqqı nahaqqa çün iqrari-iman elədi,
-Fəth xəndəyin üstündə halını bəyan elədi,
+Fəth Xənzək üstündə halını bəyan elədi,
 Min beş yüz kafir qırıb cəhimə idxal elədi
 
 Nasiri-islam onun qılıncın kəskin eyləsin,
@@ -24,11 +24,11 @@ Gəlib Şamil şanına şanını bəyan eyləyin
 
 @@ 043
 
-Qadir Allah yet dadına, gəldi Dərbənd üstünə,
+Qadir Allah yet dadına, gəldi Dərvənd üstünə,
 İnşallah hifzindədir sonra Quba üstünə,
 Eli soyu Qarabağda cari durmaz qəsdinə,
 Qubadan keçər gələr Şirvan, Gəncə üstünə,
-Şəkinin mahallarını təmamən alır dəstinə,
+Şəkini mahalların təmamən alır dəstinə,
 Yəni təsxir edib hökmü Süleyman elədi
 
 Osman ey Biçarə, sən laf etmə, gəl əy başını,

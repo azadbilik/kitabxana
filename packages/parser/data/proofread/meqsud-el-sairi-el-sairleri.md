@@ -20,9 +20,9 @@ Yarım dost kuyində qalacaq oldu
 Yarın ayrılığı yandırır bizi,
 Sərasər bağrıma düzübdür gözi,
 Ey ağalar, kimə dim bu sözi,
-Vallah, bu dərd məni alacaq oldu
+Billah, bu dərd məni alacaq oldu
 
 Mən çəkərəm işvə ilən nazını,
-Gəl gör canda artdı dərdi-əmrazını,
+Gələ gör canda artdı dərdi-əmrazını,
 Götür niqabın görüm yüzünü,
 Məqsud bu dərd ilən öləcək oldu

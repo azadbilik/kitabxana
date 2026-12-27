@@ -5,10 +5,10 @@
 Rast gəldik şükr gördüm cəmalın,
 Məhşərə qaldı divanım Əsli
 Mən bilirəm səni mənə verməzlər,
-Ağ məmənin dağına dolanım Əsli
+Ağ məmən dağıya dolanım Əsli
 
 Dünyanın dövləti gəlməz eynimə,
-O qulac qolun dola boynuma
+O qulac qolunu dola boynuma
 Girgilən Kərəm qıl gəlib qoynuma,
 Aralıqda çoxdu peymanım Əsli
 
@@ -34,7 +34,7 @@ Bu dünyada açmış tökmüş gedirsən
 Malım var deyib göyə uçardın,
 Məclislər qurub badə içərdin
 Gözəl gözəl məhbubları qucardın,
-İndi qara yerə çökmüş gedirsən
+İmdi qara yerə çökmüş gedirsən
 
 Dərdli Kərəm aydır necə olur halım,
 Mənə səndən oldu ey qanlı zalım
@@ -51,7 +51,7 @@ Susuyubdur qanıma bu tərsa mənəm
 Sənan təki oda atdım Quranı,
 Donuz güddüm, ələ aldım əsanı
 Tərk etdim Məhdini tutdum İsanı,
-Məscidim olubdur kilsa mənəm
+Məscidim olubdur kilisa mənəm
 
 Mən Kərəməm bu sözləri söylərəm,
 Dərin dərin dəryaları boylaram

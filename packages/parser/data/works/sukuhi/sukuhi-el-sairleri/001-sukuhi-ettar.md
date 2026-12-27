@@ -17,13 +17,13 @@ Hər təblədə ədviyyə kəm, fəzlə bisyar,
 Nəsrullah Əttar
 
 Bir güşədə var çölmək və bir güşədə mənqəl,
-Bir güşəsi məzbil
+Bir güşəş məzbil
 Gün istisi, od tüstüsü, əlqissə tolanbar,
 Nəsrullah Əttar
 
-Vazehdir ki sən aldığını verməsən əsla,
+Vazehdi ki sən aldığını verməsən əsla,
 Aləm bilir, ama
-Çəkməz yenə əl səndən özün qəhbə tələbkar,
+Çəkməz gənə əl səndən özün qəhbə tələbkar,
 Nəsrullah Əttar
 
 Dörd canvar bənzəysən, ey hirsdə çün muş,
@@ -43,10 +43,10 @@ Nəsrullah Əttar
 
 Nəqqaş verib nəqşinə yalqız ilə dudə,
 düşdük bu nümudə
-Verdi nə sefidab və nə şənjərf nə zəncar,
+Verdi nə sefidab və nə şəncərf nə zəncar,
 Nəsrullah Əttar
 
-Dörd mə'dəniyyat işlədib əz vayidən atan ...,
+Dörd mə'dəniyyat işlədib əzvaydan atan ...,
 dil qir ilə təxmir
 Zərnixlə rəngin sarı, zac ilə gözün dar,
 Nəsrullah Əttar

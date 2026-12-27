@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Coşdu dəli könül, coşdu,
 Coşum həddən aşdı daşdı,
-Dirtaqdan aşığa düşdü,
+Dırnaqdan aşığa düşdü,
 Yanarmən əsli mən yanarmən.
 
 Uca dağdan endik düzə,

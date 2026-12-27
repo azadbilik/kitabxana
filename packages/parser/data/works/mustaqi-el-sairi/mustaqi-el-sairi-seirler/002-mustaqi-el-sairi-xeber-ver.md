@@ -14,10 +14,10 @@ status: DRAFT
 ---
 Badi-səba apar mənim peyğamım,
 Başın üçün o dildara xəbər ver,
-Yalvar, yapış, ağla sızla yavunçı,
+Yalvar, yapış, ağla sızla yavuncı,
 Ərzi-halım sitəmkara xəbər ver
 
-Nisan təki çeşmim döndü yağına,
+Nisan tək çeşmim döndü yağına,
 Rəhmin gəlsin sinəm üstə dağına,
 Yetcək öp əlin, düş ayağına,
 Aliyişanə o sərdara xəbər ver

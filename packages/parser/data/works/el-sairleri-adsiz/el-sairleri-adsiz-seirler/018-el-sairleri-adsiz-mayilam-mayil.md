@@ -23,10 +23,10 @@ Səhərdən açılmış bir gül tərsən,
 
 Əcayib sultansan, sahib dövransan,
 İzzətdə şəfqətdə şahi-cahansan,
-Dürr-ü cəvahirsən, gövhər kansan,
+Dürr-ü cəvahirsən, gövhərə kansan,
 Yaqut ləlinə mayılam mayıl.
 
 Əcəb danışan, şirin dilli sən,
-Əcəb siyah tellisən, incə bellisən,
+Əcəb siyah telli, incə bellisən,
 Xublar arasında adı bəllisən,
 Şirin məqalına mayılam mayıl.

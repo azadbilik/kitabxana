@@ -19,7 +19,7 @@ Gah özün itirir ayaza qarşı.
 Eşq bəhrinə daldım, dərində qaldım,
 Mənsur tək çəkildim, dərində qaldım,
 
-Kəlbək tək yaslandım, dərində qaldım,
+Kəlbin tək yaslandım, dərində qaldım,
 Gecələr sızlaram ayaza qarşı.
 
 Qövsi-qüzehində yay ilan oldu,

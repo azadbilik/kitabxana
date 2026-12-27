@@ -18,7 +18,7 @@ Sızıldadır yenə bu sədaqları.
 
 Layiq dəstinə deyil o xinə,
 Həsrətəm cəmalın vəsfi oxuna,
-Gəlibdir sinəm ğəmzənin oxuna,
+Gəlibdir sinəm ğəmzən oxuna,
 Çəkilmiş köksümə bu sədaqları.
 
 Boynunu uzatmış ay qular kimi,
@@ -26,7 +26,7 @@ Pünhan avçını say qular kimi,
 Yarını itirən bayqular kimi,
 Gecə gündüz gərək bu sədaqları.
 
-Yar kimlərdir yağı sevdiyim,
+Yar kimlərindir yağı sevdiyim,
 Sevir cigərimdən yağı sevdiyim,
 
 Ötübdür, görmədim yağı sevdiyim,

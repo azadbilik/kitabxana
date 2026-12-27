@@ -28,13 +28,13 @@ Yarəb nə bəladır bu tutub xalqı sərasər,
 Yox eyləmiyən şikvə bir adəm bahalıqdan.
 
 Hər kimsənin vardır əgər dövlət və malı,
-Olmuş onların xatiri xürrəm bahalıqdan.
+Olmuş oların xatiri xürrəm bahalıqdan.
 
 Bir təkyəyə təkyə eyləmişdir neçə yüz şəxs,
-Olmayıb onların halətı dərhəm bahalıqdan.
+Olmayıb oların halətı dərhəm bahalıqdan.
 
 Bu əsrdə yarəb hanı Mən ibn Süleyman,
-Bədl eyləyə mənənd-i-Hatəm bahalıqdan.
+Bədl eyləyə mənəndei-Hatəm bahalıqdan.
 
 Yarəb sən özün görmə rəva nakəs və dunə,
 Tainki ola gərdənimiz xəm bahalıqdan.
@@ -60,5 +60,5 @@ Tapmış hərə öz nəfsinə bir çəm bahalıqdan.
 Qənd müftə, düyü, yağ və qoyun, çay və qoqalı,
 Göstərmiş özün hər biri Hatəm bahalıqdan.
 
-Birçə mən biçarəyə əlhəq deyə billəm,
+Bircə mən biçarəyə əlhəq deyə billəm,
 Xoş keçmədi bu mahi-Müharrəm bahalıqdan.

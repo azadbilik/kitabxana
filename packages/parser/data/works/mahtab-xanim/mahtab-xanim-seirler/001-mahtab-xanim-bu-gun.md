@@ -12,7 +12,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Başına döndüyüm ay Mah xanım,
-Ol güllü bağlara varmışam bu gün
+O güllü bağlara varmışam bu gün
 Gecə gündüz can u dildən sevdiyim,
 Qönçə güllərini dərmişəm bu gün
 

@@ -4,7 +4,7 @@
 
 Badi-səba, apar mənim peyğamım,
 Başın üçün o dildara xəbər ver.
-Yalvar, yapış, ağla, sızla yavunca,
+Yalvar, yapış, ağla, sızla yavuncı,
 Ərzi-halım sitəmkara xəbər ver.
 
 Çərxi-fələk xub durubdur qəsdimə,

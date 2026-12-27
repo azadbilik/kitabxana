@@ -66,7 +66,7 @@ Tutasan sübhə tək çıraq üstünə.
 Dağın o üzündə bir kənddir bir mən,
 Qaqarza üç oğlan Məlik Müstəhsən,
 Bir ovuc torpağa göz dikmişəm mən,
-Necə ki quş qonar bu dağ üstünə.
+Necə ki quş qonar budağ üstünə.
 
 # Börk
 
@@ -181,7 +181,7 @@ Düşübən yadına əvvəlki günün bildirdin.
 
 Xuda yaradanda qamu cahanı,
 Hamıdan xoş nişan düşdü Pətərburq.
-Bir də tərif eylərlər İranı,
+Bir də tərif eyləyirlər İranı,
 Əgər o bir dərsə beşdi Pətərburq.
 
 Pətərburq dediyin bir gül rəna,
@@ -308,7 +308,7 @@ Salma əfqanə sən məni.
 
 Axar yaşım girəbanə,
 Töküldü doldu ümmanə,
-Bağışla indi Sübhanə,
+Bağışla imdi Sübhanə,
 Şahmərdanə sən məni.
 
 Nə gündür eşqə yanmazsan,
@@ -333,7 +333,7 @@ Ala gözlərinə mail olmuşam,
 Əyrilikdə qaşı oxşar kamana,
 Kirpikləri bənzər tiri-sinanə,
 Sad-parə cismimi eyləyib nişanə,
-Üçdallı oxtallı sevmişəm.
+O cidalı, o qitalı sevmişəm.
 
 Qaralıqda bənzər turrəsi şama,
 Könlümün quşunu salıbdır dama,
@@ -451,7 +451,7 @@ Mən sənə qurban nəzər qıl mənə.
 
 # Halal ilə
 
-Gedər olduq diyarınnan,
+Gedər olduq diyarından,
 Himmət ilə halal ilə,
 Ayrıldıq nazlı yar səndən,
 Himmət ilə halal ilə.
@@ -517,7 +517,7 @@ Bir növlən ki şərhə yetişməz bəyanı pul.
 Bir kərpicin qızıl eyləyibdir, birin gümüş,
 Şəddad qəsrinə eyləyib anı sani pul.
 
-Məşhuri-ruzigar edibdir (Tağıyevi),
+Məşhuri-ruzigar edibdir (Nağıyevi),
 Məruf-i-əsr hacəti Hacı Ağanı pul.
 
 Ki bir zaman pəşəni manənd-i-fil edər,
@@ -580,11 +580,11 @@ Səhərdən açılmış bir gül tərsən,
 
 Əcayib sultansan, sahib dövransan,
 İzzətdə şəfqətdə şahi-cahansan,
-Dürr-ü cəvahirsən, gövhər kansan,
+Dürr-ü cəvahirsən, gövhərə kansan,
 Yaqut ləlinə mayılam mayıl.
 
 Əcəb danışan, şirin dilli sən,
-Əcəb siyah tellisən, incə bellisən,
+Əcəb siyah telli, incə bellisən,
 Xublar arasında adı bəllisən,
 Şirin məqalına mayılam mayıl.
 
@@ -608,13 +608,13 @@ Yarəb nə bəladır bu tutub xalqı sərasər,
 Yox eyləmiyən şikvə bir adəm bahalıqdan.
 
 Hər kimsənin vardır əgər dövlət və malı,
-Olmuş onların xatiri xürrəm bahalıqdan.
+Olmuş oların xatiri xürrəm bahalıqdan.
 
 Bir təkyəyə təkyə eyləmişdir neçə yüz şəxs,
-Olmayıb onların halətı dərhəm bahalıqdan.
+Olmayıb oların halətı dərhəm bahalıqdan.
 
 Bu əsrdə yarəb hanı Mən ibn Süleyman,
-Bədl eyləyə mənənd-i-Hatəm bahalıqdan.
+Bədl eyləyə mənəndei-Hatəm bahalıqdan.
 
 Yarəb sən özün görmə rəva nakəs və dunə,
 Ta inki ola gərdənimiz xəm bahalıqdan.
@@ -642,7 +642,7 @@ Tapmış hərə öz nəfsinə bir çəm bahalıqdan.
 Qənd müftə, düyü, yağ və qoyun, çay və qoqalı,
 Göstərmiş özün hər biri Hatəm bahalıqdan.
 
-Birçə mən biçarəyə əlhəq deyə billəm,
+Bircə mən biçarəyə əlhəq deyə billəm,
 Xoş keçmədi bu mahi-Müharrəm bahalıqdan.
 
 # Görməzmi
@@ -690,7 +690,7 @@ Kavə-peşə kişi, ey mərdək Ağa Həsənə,
 Çox təvazö eylədin bilmədin axır Həsənə.
 
 Yürəki-ahən olanlar gedib ahəngər olur,
-Elə iş tutma, kişi, ki hamı səndən küsənə.
+Elə iş tutma, kişi, kim hamı səndən küsənə.
 
 Biz dedik: Dəhrə ilə Maşa və Arsini qayır,
 Bizi qəmdən qurtarıb boynumuza sal rəsənə.
@@ -702,7 +702,7 @@ Dəhrənin ağzı sınıb gəlmədi Arsin Maşa,
 
 Coşdu dəli könül, coşdu,
 Coşum həddən aşdı daşdı,
-Dirtaqdan aşığa düşdü,
+Dırnaqdan aşığa düşdü,
 Yanarmən əsli mən yanarmən.
 
 Uca dağdan endik düzə,
@@ -760,7 +760,7 @@ Bir din yox, cilovin çək gələn atın çapana,
 Qoymayın belə yol eldə qala bidət bahalıq.
 
 Bilmiyür çox qocalar kim nədir adabi-namaz,
-Tanıyır cümlə cavanlar nədir tənbur-ü saz,
+Tanıyır cümlə cavanlar nədir tənburək-ü saz,
 Tüxi aludei-üsyan, acı çün pusti-piyaz,
 Tapılır çox belə əyyamdə nəkbət bahalıq.
 
@@ -797,12 +797,12 @@ Mənsur tək çəkərlər bir darə səbah.
 
 Gördüm bağ içində pünhan gəzirsən,
 Necə olub pəs yoldaşın, qız sənin,
-Görcək aşiqin canın üzürsən,
+Görgəc aşiqin canın üzürsən,
 Qələm tək çəkilmiş qaşın, qız sənin.
 
 Sən ki mənim oldun, tutaram toyun,
 Xubluğa yaraşır övladın soyun,
-Məməyin əyan oldu, uzandı boyun,
+Məmən əyan oldu, uzandı boyun,
 Gərək on beş ola yaşın, qız sənin.
 
 @@ 384
@@ -821,5 +821,5 @@ Mən kəfəni geyim gəlim.
 
 Əmmi çeynəyir əmhani,
 Başlarının axır qanı,
-Bəs bunların əri hanı,
+Bəs buların əri hanı,
 Mən şərəfə dəyim gəlim.

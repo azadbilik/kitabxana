@@ -11,7 +11,7 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Gün tək parladı, çıxdı qəsrdən,
+Gün təki parladı, çıxdı qəsrdən,
 Gözümə göründü mahtab mənə,
 Müjganları dəydi, bağrımı dildi,
 Daxi neyləyəcək o kitab mənə

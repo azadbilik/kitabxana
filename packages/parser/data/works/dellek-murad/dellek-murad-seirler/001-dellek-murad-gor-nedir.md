@@ -22,7 +22,7 @@ Beşcə arşın bez olacaq donumuz,
 Atlas nədir, zərbaf nədir, zər nədir?
 
 Beynin qaynar, sümük coşar, tökülü,
-Kimin zayil olub çox bil bükülü,
+Kəmik zayil olub çox bil bükülü,
 Məhşər günü bizə bir dam tikili,
 İşik nədir, baca nədir, dər nədir?
 

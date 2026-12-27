@@ -16,10 +16,10 @@ Alçadan özgə məgər yoxdu təamın, Yusif,
 Alçadan oldu mənə töhfə salamın, Yusif.
 
 Düyünü, arpanı, buğdanı qoyub anbarda,
-Alçadır etdiyin ənam-ikramın, Yusif.
+Alçadır etdiyin ənam kəramın, Yusif.
 
-Bəhmər və irçal və nardança adın çəkməzsən,
-Bir sər bunlara oxşar nə nizamın, Yusif.
+Bəkməz və irçal və nardança adın çəkməzsən,
+Bir nədir bunlara oxşar ki nizamın, Yusif.
 
 Kəvərin sirkə xiyarın dəxi ab qurənin,
 Bunların dəvətinə yoxdu dəvamın, Yusif.

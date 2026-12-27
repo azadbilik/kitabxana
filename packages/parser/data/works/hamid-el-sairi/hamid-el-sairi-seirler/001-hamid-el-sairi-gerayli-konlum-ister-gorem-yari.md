@@ -19,7 +19,7 @@ Arzularam vəfadarı,
 
 Olmuşam aşiqi-didar,
 Başıma dünya oldu dar,
-Görməsəm qılam ah-zar,
+Görməsəm qıllam ah-zar,
 Üç gündə bir, beş gündə bir
 
 Qurbanam yarın adına,

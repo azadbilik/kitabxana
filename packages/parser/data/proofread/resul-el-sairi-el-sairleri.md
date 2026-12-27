@@ -14,10 +14,10 @@ Onları görən oğlan on beş yaşındaca qarır,
 Libasları zər ü ziba, bellərinə tirmə sarır,
 Yanaqları gül yarpağı, qaşları kaman kimidir
 
-Ya İlahi, yetməsin heç vaxt nöqsan bunlara,
-Huri dim, pəri dim, yoxsa ki insan bunlara,
-Hər görən kimsə desin: hurii-ğilman bunlara,
-Mən özüm incinmərəm, əgər verim can bunlara,
+Ya İlahi, yetməsin heç vaxt nöqsan bulara,
+Huri dim, pəri dim, yoxsa ki insan bulara,
+Hər görən kimsə desin: hurii-ğilman bulara,
+Mən özüm incinmərəm, əgər verim can bulara,
 Baxışları maral kimi, yerişləri ceyran kimidir
 
 Qolları gümüş kimi, gərdəni mina misli,

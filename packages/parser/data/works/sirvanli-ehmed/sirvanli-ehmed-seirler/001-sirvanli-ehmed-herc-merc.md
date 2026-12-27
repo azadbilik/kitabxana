@@ -26,7 +26,7 @@ Saqi qədəh başımıza gətdi lo
 Orus çaqmaq Nur Məhəmməd daş nərdə qo
 Toqquşdular Şirvandan çıxdı yelo
 Sahib hörmət Boğos Gevork qaçqa çu
-Kəsbər sənək olubdu dartanımız
+Kəsbər səhəng olubdu dartanımız
 
 Çox qazandıq həftədə səkkiz çörək
 Naşir tuman biz arxalıq yoxdu körək
@@ -37,7 +37,7 @@ Sənlik nə var dirsən yamanımız
 Sağ olasan ay Stepan yüzbaşı
 Yaxşı adam yaxşıların yoldaşı
 Aşurirsən əgər ola qan işi
-Şanın üçün komendantlıq yaraşı
+Şanın üçün qomandatlıq yaraşı
 Eyləsələr ha verərik hamımız
 
 Köpək oğlu gəldi bic Orucəli
@@ -56,7 +56,7 @@ Heç görməsiz Lucotki ustakar
 Satar əgər dininə versən dinar
 Hanı Midal ay Həmar oğlu Həmar
 Bu şəhərdə nə ki muzdur əhli var
-Ətək üçün əldədi tumanımız
+Atan üçün əldədi tumanımız
 
 Candar ağa nə yaxşıca kimsənə
 Yaxşılıqda heç kimsə yetməz sənə

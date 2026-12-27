@@ -19,7 +19,7 @@ Ağızda söylənən dillərdə qaldım
 Bir kimsəm yox, soruşub halımı bilə,
 Ağlayan gözümün yaşını silə,
 Qorxuram ki düşmənlər üstümə gülə,
-Hayıf olsun bu dəmdə ellərdə qaldım
+Hayıf olsun bu dəmdə əllərdə qaldım
 
 Görürmü Mövlam bu əsli xanı,
 Yoluna qurban qoymuşam bu canı,

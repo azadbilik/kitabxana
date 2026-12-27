@@ -16,7 +16,7 @@ Bizim ilə düşübsən inadə, fələk
 Məgər heç qorxmazsan, utanmazsan
 Getsin tac ü təxtin bərbadə, fələk
 
-Gündən günə artırdın ah ü zarımı
+Gün-bəgün artırdın ah ü zarımı
 Kəsdin can evindən ixtiyarımı
 Neylmişdim sənə, aldın yarımı
 Həsrət qoydun məni dünyadə, fələk

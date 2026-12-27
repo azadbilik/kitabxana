@@ -2,7 +2,7 @@
 
 # İndi
 
-Göz yaşından namə yazdım, yolladım,
+Göz yaşdan namə yazdım, yolladım,
 Oxuyub dərdimi qanalar indi
 Qürbət eldə hicran tutdu yaxamdan,
 Müşküldür halıma yanalar indi
@@ -17,7 +17,7 @@ Hər yana tökmüşlər əfşan telləri,
 Yada düşür yenə yarın elləri,
 Yaxa dəstimə xınalar indi
 
-Uçdu tərlan yerin aldı bayquşlar,
+Uçdu tərlan yerin aldı bayqular,
 Dolanıb göyləri qocaldı qular,
 Aşıq Dönü keçən günü arzular,
 Necə ah çəkməsin sinalar indi

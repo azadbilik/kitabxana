@@ -28,5 +28,5 @@ Cəm olub məxluq kəfənin biçməyə şübhənmi var
 
 Ah edib isyanıma dərdi-dərunum tab ilə,
 Birliyin bildirdi Mövla bizə dörd kitab ilə,
-Sən o öndə uca yaşıl sancağın əshab ilə,
+Sən önündə uca yaşıl sancağın əshab ilə,
 Ey Ömər, məhşər günü diz çökməyə şübhənmi var

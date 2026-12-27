@@ -22,7 +22,7 @@ Canım odlara yaxuban
 Rəqib sözünə baxuban
 İltifatın kəsən dilbər
 
-Qaşların yayı qurma
+Qaşlarının yayı qurma
 Kirpik oxun cana vurma
 Gəl yeri ey zülfü burma
 Aşiqindən küsən dilbər

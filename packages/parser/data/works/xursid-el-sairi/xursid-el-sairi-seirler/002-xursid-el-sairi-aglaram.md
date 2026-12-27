@@ -28,7 +28,7 @@ Hicran əli tutdu girəbanımdan,
 Qəm fövcünə mən talandım, ağlaram
 
 Kiçicik çağımda düşdüm, qocaldım,
-Bəyliyin mərtəbəsin könlümdən saldım,
+Bəylik mərtəbəsin könlümdən saldım,
 Dünyanı qovmaqdan daxi yoruldum,
 Keçən günlərimi andım, ağlaram
 

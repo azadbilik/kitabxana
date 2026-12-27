@@ -16,7 +16,7 @@ Heç bəla görməz olar, tale və iqbalları var.
 On beş yerdən azan səsi yetər o ərşi-rəhmana,
 Şeytan məlun eşidib dönür ciyəri al qana,
 Qılıncın zərbətindən kafirlər gəldi imana,
-Aləmə məkandılar, zikrdə məlalları var.
+Aləmə məkandılar, zikrdə mollaları var.
 
 Yüzbaşılar oturub söhbət edirlər can kimi,
 Geyibən zərxələti hər birisi bir xan kimi,

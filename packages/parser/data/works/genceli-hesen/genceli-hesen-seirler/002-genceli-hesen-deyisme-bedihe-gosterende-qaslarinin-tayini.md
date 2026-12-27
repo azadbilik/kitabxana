@@ -20,7 +20,7 @@ Görən olur giriftari-pərinin
 — Qasım:
 Göstərəndə qaşlarının taqını,
 Lalə yanağını, tər buxağını,
-Biheş edir məclis içrə saqını,
+Bihuş edir məclis içrə saqını,
 Çeşmi-məst və fitnəkari-pərinin
 
 — Həsən:

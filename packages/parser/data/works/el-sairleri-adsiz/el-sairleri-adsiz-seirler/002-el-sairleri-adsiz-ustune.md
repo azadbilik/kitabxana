@@ -45,4 +45,4 @@ Tutasan sübhə tək çıraq üstünə.
 Dağın o üzündə bir kənddir bir mən,
 Qaqarza üç oğlan Məlik Müstəhsən,
 Bir ovuc torpağa göz dikmişəm mən,
-Necə ki quş qonar bu dağ üstünə.
+Necə ki quş qonar budağ üstünə.

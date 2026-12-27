@@ -7,7 +7,7 @@ Ağ üzündə üç mötəbər xal gərək
 Zərrəcə hüsnündə eyb olmaya
 Qaşı fitnə, qəmzələri al gərək
 
-Qəlabatun köynək zərdən tikilə
+Gülabatun köynək zərdən tikilə
 Gül tək cəmalından gülab çəkilə
 Danışanda şəhdi-zülal tökülə
 Bir dodağı şəkər, biri bal gərək
@@ -65,7 +65,7 @@ Bizim ilə düşübsən inadə, fələk
 Məgər heç qorxmazsan, utanmazsan
 Getsin tac ü təxtin bərbadə, fələk
 
-Gündən günə artırdın ah ü zarımı
+Gün-bəgün artırdın ah ü zarımı
 Kəsdin can evindən ixtiyarımı
 Neylmişdim sənə, aldın yarımı
 Həsrət qoydun məni dünyadə, fələk
@@ -125,7 +125,7 @@ Dedi: Gözəlliyin nişanıdır bu
 
 Dedim: Dilbər, mən sevmişəm hasını
 Dedi: Nəsib etsə Yaradan qəni
-Dedim: Sinən üstə alqılan məni
+Dedim: Sinən üstünə alqılan məni
 Dedi: Mərd igidlər meydanıdır bu
 
 Dedim: Sallanışın min canə dəyər

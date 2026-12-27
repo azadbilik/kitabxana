@@ -16,10 +16,10 @@ Həllal-i müşkilat-i cahan oldu qara pul,
 Eylər iki dəqiqədə min dərdə çarə pul.
 
 Hər gülüstanı istəsə birdəm xarab edər,
-Ya bir xarabı döndərir bağ-ü bahara pul.
+Ya bir xarabı döndəri bağ-ü bahara pul.
 
 Kəh nar əhlin istəsə nur əhli eyləyər,
-Kəh nur əhlini salır bir dəmdə nara pul.
+Kəh nur əhlini salı bir dəmdə nara pul.
 
 Hər cildə hər libasa girə vardır izzəti,
 Olmaz qərib qoysa qədəm hər diyara pul.
@@ -60,11 +60,11 @@ Salmış onun məhəbbətini aşikarə pul.
 Yarəb səbəb nədir ki bu növ həristir,
 Hər yerdə olsa adəm biətibarə pul.
 
-Kə Bakıda Təqiyova vermiş kürur ilən,
+Kə Bakıda Nəqiyova vermiş kürur ilən,
 Ənkuşt nüma edüb onu xordü kübarə pul.
 
 Kə Hac Hacı ağanı milyonçu eyləyüb,
-Əhli-cahan azərə gətirüb iftixar pul.
+Əhli-cahan aza gətirüb iftixar pul.
 
 Bəzi ləim və nakəsə vermiş iqtidar,
 Eyləyüb onu zamanədə sahib-i idarə pul.

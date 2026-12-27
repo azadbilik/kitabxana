@@ -3,7 +3,7 @@
 # Bu gün
 
 Başına döndüyüm ay Mah xanım,
-Ol güllü bağlara varmışam bu gün
+O güllü bağlara varmışam bu gün
 Gecə gündüz can u dildən sevdiyim,
 Qönçə güllərini dərmişəm bu gün
 

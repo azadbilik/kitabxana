@@ -3,11 +3,11 @@
 # Bənzərsən
 
 Gözəl adəm, hansı yerdən gəlirsən,
-Mən ha bilim, sən cananə bənzərsən
+Mən ha billəm, sən cananə bənzərsən
 Gəldiyin yollara qurban olayım,
 Can içində şirin cana bənzərsən
 
-Kilsadan baxdım, xaçın göründü,
+Kilisadan baxdım, xaçın göründü,
 Tomağın alındı, maçın göründü,
 Əlvan yaylıq altdan saçın göründü,
 Sərv içində xəramanə bənzərsən

@@ -17,7 +17,7 @@ Ağ üzündə üç mötəbər xal gərək
 Zərrəcə hüsnündə eyb olmaya
 Qaşı fitnə, qəmzələri al gərək
 
-Qəlabatun köynək zərdən tikilə
+Gülabatun köynək zərdən tikilə
 Gül tək cəmalından gülab çəkilə
 Danışanda şəhdi-zülal tökülə
 Bir dodağı şəkər, biri bal gərək

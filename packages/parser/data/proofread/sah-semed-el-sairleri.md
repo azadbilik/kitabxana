@@ -5,12 +5,12 @@
 İltimasım budur, ey şahlar şahı,
 Həzər elə biçarələr ahından,
 Ağa kərəmsiz olmaz, qul xətasız,
-Azad et bunları zərngahından
+Azad et buları zərngahından
 
-Əmr eyləyib kəlamında Xaliqüllazi,
+Əmr edib kəlamında Xaliqüllazi,
 Vəlkazimənəlğeyzi vəlafinəllazi,
 Sən adil padşahsan, gəl elə qiyasi,
-Əl çək bunların cürm və günahından
+Əl çək buların cürm və günahından
 
 Nə qalib olmuş sənə bu hirs və itab,
 Bu qədər məxluqə verirsən əzab,
@@ -20,7 +20,7 @@ Xəcalət olmazsan dəftər siyahından
 Aşiq olan bilər eşqin işini,
 Əqli qalmaz başda, coşar daşını,
 Öz əli ilən girdaba salar başını,
-Mürəxxəs et bunları zərngahından
+Mürəxxəs et buları zərngahından
 
 Şah Səməd səndən bu minnəti eylər,
 Gəlibdir qapuna bir dilək dilər,

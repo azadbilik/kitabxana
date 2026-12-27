@@ -18,7 +18,7 @@ Nüh əflakə zarım getdi,
 Qıl ahımdan həzər, xanım
 
 Yarı qıldın bu gün məndən,
-Dolanam ol səbəb kəndən,
+Dolannam ol səbəb kəndən,
 Küsübdür bu qulun səndən,
 Uman yerdən küsər, xanım
 
@@ -69,7 +69,7 @@ Bilində zər kəmər, xanım
 Çeşmim əşkin tökə qaldı,
 Qədim qədin bükə qaldı,
 Raci həsrət çəkə qaldı,
-Ol bal ləbdən əmər, xanım
+O bal ləbdən əmər, xanım
 
 # Olsun
 
@@ -83,7 +83,7 @@ Hər işlərin gedə zaya,
 Cahanda tapma sərmaya,
 Ömrün günün kütah olsun
 
-Diri ömrün də kam alma,
+Diri ömründə kam alma,
 Xəlayiq içrə nam alma,
 Hərgiz məqsəd-məram alma,
 Yaxşı halın təbah olsun

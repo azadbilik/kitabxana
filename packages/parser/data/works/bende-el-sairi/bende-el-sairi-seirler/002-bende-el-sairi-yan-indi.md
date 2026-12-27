@@ -13,9 +13,9 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Könül düşdün bir gözəlin odına
-Çək cəza kədər həşrədək yan indi
+Çək cəza kədər həşrədəkin yan indi
 Nəcə ki pərvanə yanar çırağa
-Mən ha yandım səni tutar qan indi
+Mən ha yatdım səni tutar qan indi
 
 Qanlı yaşım axar müdam didəmdən
 Qəmzələrin keçdi məcruh sinəmdən

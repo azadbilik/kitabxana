@@ -30,7 +30,7 @@ Sataşa bu gərinə bir mən kimi iştahi-tamam,
 Çəngə-çəngə götürə loğməni mərdanə, pilov.
 
 Dəhrdə hər gülü öz bülbülünə tuş edələr,
-Aşiqi sevdiyi məşuqə ilə həm-ağuş edələr,
+Aşiqi sevdiyi məşuqlə həm-ağuş edələr,
 Meyi çox tərfə təarüflər ilə nuş edələr,
 Nuş edib ğüssəyi-dünyanı fəramuş edələr,
 Sonra meyl eliyələr qəhvə və qəlyanə, pilov.

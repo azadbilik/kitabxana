@@ -11,14 +11,14 @@ order: 3
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Həsən paşa tutub Əvəz malımı,
+Həsən paşa tutub Eyvaz malımı,
 Göndərək türkmənlərdən xanlarım gəlsin
-Əvəzsiz neylərəm dünya malını,
+Eyvazsız neylərəm dünya malını,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 İgid gərək yayım əkə,
 Şeşpərim ala sinəmə dökə
-Xeyir duaçı olam, düşrəm ökə,
+Xeyir duaçı ollam, düşrəm ökə,
 Göndərək türkmənlərdən xanlarım gəlsin
 
 Dava günü dəlilərim bu gündür,

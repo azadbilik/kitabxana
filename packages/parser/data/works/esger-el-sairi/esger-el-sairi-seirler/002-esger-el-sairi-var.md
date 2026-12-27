@@ -14,7 +14,7 @@ status: DRAFT
 ---
 Yar-rəfiq xəbər alsa əhvalım,
 Deyə bilmən məni oda salan var.
-Daha bundan artıq tab eləmənəm,
+Dəxi mundan artıq tab eləmənəm,
 İntizarım gözü yolda qalan var.
 
 Rəhmin gəlsün gözdən axan yaşına,
@@ -32,7 +32,7 @@ Niçün qucar qızıl gülüm, xar mənəm,
 Bu səbəbdən intizarım var mənəm,
 Məndən qeyri həsrətindən ölən var.
 
-Kiçikliyimdən mən çəkmişəm cəfasın,
+Kiçiklikdən mən çəkmişəm cəfasın,
 Sək rəqiblər niçün sürər səfasın,
 Əsgər dir görməmişəm vəfasın,
 Nazlı yarın gözlərində yalan var.

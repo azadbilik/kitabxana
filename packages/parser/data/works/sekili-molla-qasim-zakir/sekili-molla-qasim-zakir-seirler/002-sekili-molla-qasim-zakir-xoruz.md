@@ -28,7 +28,7 @@ Yetirdi fəryadın səmaya, xoruz
 
 Səndən əzəl keçən şahi-müəzzəm,
 Neçə padşahlar Cəmşid ilə Cəm,
-Onları da sənin tək bu təğ-i-sitəm,
+Onları da sənin tək bu tiğ-i-sitəm,
 Cəlladvəş verdi cəfaya, xoruz
 
 Əgər eşitmisən, olursan təskin,

@@ -51,13 +51,13 @@ Hacı Hacı ağa sənə quldur,
 Hər nə danışsa, sözü məqbuldur,
 Fail olub olar ki məf'uldur,
 Bu illət ilə çoxu mə'luldur,
-Vəslini istər ol ki məsluldur,
+Vəslini istər o ki məsluldur,
 . . . . . . .
 Cümlə olur təb'i rəvan əskinas.
 
 Bir-birinə vurdun ata-qardaşı,
 Çox adamın başına saldın daşı,
-Təb'i dəni süfələrin oynaşı,
+Təb'i dəni süflələrin oynaşı,
 Qəhbə rəviş min lutinin yoldaşı,
 Nəqiyova eylədin sən göz yaşı,
 İndi olub Bakıda tacir başı,
@@ -81,7 +81,7 @@ Bir nəfərə lütflə etsə xitab,
 Əlli tərəfdən eşidər min cavab,
 Dəhrə salubdur nə əcəb inqilab,
 Yaxşı döyüb bir-birinə şeyx-ü şab,
-Şüşə çəkib çoxların eylər kabab,
+Şişə çəkib çoxların eylər kabab,
 Kaş olaydı diri Hacı Turab,
 Görəydi eylər nə fəğan əskinas.
 
@@ -90,8 +90,8 @@ Fəqr odına sinəsin amac edər,
 Arifi nakəslərə möhtac edər,
 Müflisə sərmayə verüb hac edər,
 Çox hacının mülkünü tarac edər,
-Çox papağı kəllədə fifac edər,
-Bir para yərif gəhi nac edər,
+Çox papağı kəllədə qıyqac edər,
+Bir para yırtıq gəhi tac edər,
 . . . . . . .
 Sud verər gahi ziyan əskinas.
 

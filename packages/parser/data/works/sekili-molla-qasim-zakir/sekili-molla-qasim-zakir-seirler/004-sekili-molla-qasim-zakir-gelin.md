@@ -21,7 +21,7 @@ Xoş gülüş, xoş danışıqdır, məzəli cümlə sözü,
 Xuyi xoş, xəsləti xoş, mahi-münəvvərdi üzü,
 Üzülür can, üzülür gər süzülür ala gözü,
 Məzəli, çox məzəli, qəmzəli qayətdə özü,
-Ağ üzü gül yanağı lələi-həmraya gəlin
+Ağ üzü gül yanağı laləi-həmraya gəlin
 
 Saç uzun, gərdən uzun, qamətidir sərvi-rəvan,
 Qaş qara, göz piyalə, dişləri dür, pistə dəhan,
@@ -38,7 +38,7 @@ Sağrı başmaq, corabı xəmsə geyib paya gəlin
 İki pistanı arasında həmail asılıb,
 Yəni fincan köbəyin üstə qızıl gül asılıb,
 Düzülüb yaxasına qızıl yaxalıq kəsilib,
-Qolda qol bağı, ətəkdə ətəklik asılıb,
+Qolda qol bağı, ətəkdən də ətəklik asılıb,
 Mərhəbalər bu qədər surət və simaya gəlin
 
 Naqahan gördü gözüm, çıxdı müəllaya gəlim,

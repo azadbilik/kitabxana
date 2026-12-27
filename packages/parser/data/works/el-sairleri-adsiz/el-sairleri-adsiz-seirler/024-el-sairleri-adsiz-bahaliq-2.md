@@ -40,7 +40,7 @@ Bir din yox, cilovin çək gələn atın çapana,
 Qoymayın belə yol eldə qala bidət bahalıq.
 
 Bilmiyür çox qocalar kim nədir adabi-namaz,
-Tanıyır cümlə cavanlar nədir tənbur-ü saz,
+Tanıyır cümlə cavanlar nədir tənburək-ü saz,
 Tüxi aludei-üsyan, acı çün pusti-piyaz,
 Tapılır çox belə əyyamdə nəkbət bahalıq.
 

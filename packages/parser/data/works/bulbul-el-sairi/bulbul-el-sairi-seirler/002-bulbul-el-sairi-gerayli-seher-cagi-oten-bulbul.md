@@ -18,12 +18,12 @@ Dərdin dərdə qatan bülbül
 Sən ağlama mən ağlaram
 
 Sən geymisən yaşıl çaşqur
-Zülfün boynundan aşur
+Zülfünü boynundan aşur
 Ağlamaq mənə yaraşur
 Sən ağlama mən ağlaram
 
 Bülbüllər geymişdir sarı
-Oxur akıb lalə zarı
+Oxur anıb lalə zarı
 Sən gülü itirdin mən də yarı
 Sən ağlama mən ağlaram
 
@@ -34,7 +34,7 @@ Sən ağlama mən ağlaram
 
 Bülbüllər geyinibdir ağı
 Sinəmə çəkdin dağı
-Hüsnün çeşmim çırağı
+Hüsnünün çeşmim çırağı
 Sən ağlama mən ağlaram
 
 Gözüm açıb göründüm gül

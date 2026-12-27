@@ -43,10 +43,11 @@ Aləmlər aləmi zəkavət ilə
 
 Mənim kimi xəstə qədd-i kamanı
 Dost qədimi düz aşinanı
-Sən eyləmə xatirindən nəhanı
-Başa yetir bunu təmamət ilə
 
 @@ 163
+
+Sən eyləmə xatirindən nəhanı
+Başa yetir bunu təmamət ilə
 
 Mən göndərdim hüzurına cavabı
 Yadıma gətirdim qəmər nəqabı
@@ -211,7 +212,7 @@ Fikrim zikrim xəyalımda yar idi
 Mən çox gəzdim o dövranı görmədim
 Dedilər ki yaxşı dövran var idi
 
-Dövri-ruyin almış təravət
+Dövreyi-ruyini almış təravət
 Yandırdı ciyərim nari-firaqət
 Əzrail tək gəldi ruzi-qiyamət
 Getdim Sidrətül-müntəhanı görmədim

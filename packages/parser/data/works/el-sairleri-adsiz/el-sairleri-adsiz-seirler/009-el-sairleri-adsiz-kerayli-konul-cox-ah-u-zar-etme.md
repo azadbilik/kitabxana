@@ -24,7 +24,7 @@ Salma əfqanə sən məni.
 
 Axar yaşım girəbanə,
 Töküldü doldu ümmanə,
-Bağışla indi Sübhanə,
+Bağışla imdi Sübhanə,
 Şahmərdanə sən məni.
 
 Nə gündür eşqə yanmazsan,

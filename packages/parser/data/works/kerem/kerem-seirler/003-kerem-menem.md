@@ -19,7 +19,7 @@ Susuyubdur qanıma bu tərsa mənəm
 Sənan təki oda atdım Quranı,
 Donuz güddüm, ələ aldım əsanı
 Tərk etdim Məhdini tutdum İsanı,
-Məscidim olubdur kilsa mənəm
+Məscidim olubdur kilisa mənəm
 
 Mən Kərəməm bu sözləri söylərəm,
 Dərin dərin dəryaları boylaram

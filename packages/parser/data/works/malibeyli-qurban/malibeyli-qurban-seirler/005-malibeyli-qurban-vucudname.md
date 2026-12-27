@@ -11,9 +11,9 @@ order: 5
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Ərbəeyi-ənasir şeş cihətdən
+Ərbəeyi-ənasir şeş cihatdan
 Xəlq elədi məni qadir-i Ğəffar.
-Bir qətrə atadan endim anaya,
+Bir qətrə atadan yendim anaya,
 Misalımda qırx gün elədim qərar.
 
 İki qırx olanda həmraya döndüm,
@@ -86,7 +86,7 @@ Nəkir-Münkər ilə oldum xoş güftar.
 Sual edib məndən cavabın aldı,
 Bir neçə il cismim qəbrdə qaldı,
 Əmrilə İsrafil surini çaldı,
-Bildim qiyamətdir, çəkdim intizar.
+Bildim qiyamətdi, çəkdim intizar.
 
 Yığılıb şaha gəldik, quruldu divan,
 Şəfiim dərdimə elədi dərman,

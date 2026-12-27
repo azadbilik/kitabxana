@@ -18,7 +18,7 @@ Dedi: Gözəlliyin nişanıdır bu
 
 Dedim: Dilbər, mən sevmişəm hasını
 Dedi: Nəsib etsə Yaradan qəni
-Dedim: Sinən üstə alqılan məni
+Dedim: Sinən üstünə alqılan məni
 Dedi: Mərd igidlər meydanıdır bu
 
 Dedim: Sallanışın min canə dəyər

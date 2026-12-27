@@ -20,7 +20,7 @@ Hüsni-ruyin gülüstani-behiştin
 Heç pəri sən kimi işvəgər olmaz,
 Heç mələk sənin tək ləbi-şəkər olmaz,
 Gözəllikdə sənə bərabər olmaz,
-Nə huriyyəsi, nə qılmani-behiştin
+Nə hurisi, nə qılmani-behiştin
 
 Vaizə bir göstər ol xətt və xalın,
 Kəbeyi-ruxsarın, taqi-hilalın,

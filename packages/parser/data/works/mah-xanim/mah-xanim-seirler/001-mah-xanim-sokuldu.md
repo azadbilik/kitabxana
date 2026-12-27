@@ -17,7 +17,7 @@ status: DRAFT
 Ağzın bal dilin şəkər Mahtab,
 Yenə ciyərimin başı söküldü
 Gündüz qərarım yox gecələr bixab,
-Kor oldu gözlərim bilim bu küldü
+Kor oldu gözlərim belim büküldü
 
 Yenə yaraqlılar durmuş qəsdimə,
 Ya Allahım damən düşdü dəstimə

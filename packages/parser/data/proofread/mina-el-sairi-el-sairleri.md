@@ -34,7 +34,7 @@ Tərsa sevdim, Şeyx Sənan mən oldum
 Bizim bağda bir cüt sona seyr edir
 Başı yaşıl, ayaqları qırmızı
 Şəkər əzmiş dodağına, dilinə
-Alma tək yanaqları qırmızı
+Alma təki yanaqları qırmızı
 
 Bakım yoxdur sultanından, xanından
 Səni sevən keçər şirin canından

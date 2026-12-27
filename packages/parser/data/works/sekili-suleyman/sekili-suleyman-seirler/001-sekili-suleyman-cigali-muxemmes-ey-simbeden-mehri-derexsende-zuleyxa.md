@@ -25,7 +25,7 @@ Kim gördü ki yüz ruh ola bir təndə Züleyxa?
 
 Kim vəsmə yaxıb qaşına gizlətdi hilalı?
 Əbruyi-kamanın kimi qayrıldı xiyalı,
-O biədəbin yoxdu məgər əql və kamalı?
+Ol biədəbin yoxdu məgər əql və kamalı?
 Yox vəsmədə sövda,
 Qıldı ayı rüsva,
 Ey duxtəri-tərsa,
@@ -48,7 +48,7 @@ Bu zinət ilə düşsə əgər Misrə güzarın,
 Hüsnün edəcək Yusifi şərməndə Züleyxa.
 
 Gül gül üzünü görmək üçün bağa çəkilmiş,
-Lalə döşünü dağlayıb dağa çəkilmiş,
+Lalə döşünü dağlayıban dağa çəkilmiş,
 Qar sinəni görcək o da yaylağa çəkilmiş,
 Ey xosrovi-xavər,
 Ey şəmsi-münəvvər,

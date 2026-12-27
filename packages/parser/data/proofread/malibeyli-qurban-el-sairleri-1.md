@@ -50,7 +50,7 @@ Aşina olmaya ona hər gələn,
 Bir gözəlin əvsafından bu zaman
 Danışam, dirəm, söylərəm xitab,
 Bağlaram kitab,
-Olam sərhesab.
+Ollam sərhesab.
 
 Sərhesab olubən səhraya düşdüm,
 Tapmadım sənin tək bir aliy nisab,
@@ -203,9 +203,9 @@ Bimürvət, biiqrarım bilürmi.
 
 # Vücudnamə
 
-Ərbəeyi-ənasir şeş cihətdən
+Ərbəeyi-ənasir şeş cihatdan
 Xəlq elədi məni qadir-i Ğəffar.
-Bir qətrə atadan endim anaya,
+Bir qətrə atadan yendim anaya,
 Misalımda qırx gün elədim qərar.
 
 İki qırx olanda həmraya döndüm,
@@ -284,7 +284,7 @@ Nəkir-Münkər ilə oldum xoş güftar.
 Sual edib məndən cavabın aldı,
 Bir neçə il cismim qəbrdə qaldı,
 Əmrilə İsrafil surini çaldı,
-Bildim qiyamətdir, çəkdim intizar.
+Bildim qiyamətdi, çəkdim intizar.
 
 Yığılıb şaha gəldik, quruldu divan,
 Şəfiim dərdimə elədi dərman,
@@ -298,7 +298,7 @@ Mövlamızı onda elədim didar.
 
 # Bu nə gövhərdir
 
-Bir gözəl sevmişəm günəş camalı,
+Bir gözəl sevmişəm günəş camallı,
 Gərdəni minadır, qədi ərərdir.
 Gözləri cəlladdır, kirpik xun-fəşan,
 Cümlə gözəllərə o bir sərvərdir.

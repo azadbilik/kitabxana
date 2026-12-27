@@ -77,7 +77,7 @@ Mənsur tək çəkildim, dərində qaldım,
 
 @@ 257
 
-Kəlbək tək yaslandım, dərində qaldım,
+Kəlbin tək yaslandım, dərində qaldım,
 Gecələr sızlaram ayaza qarşı.
 
 Qövsi-qüzehində yay ilan oldu,
@@ -296,7 +296,7 @@ Bu qədər bəndəni eyləmə dil xun,
 Sərgəştə-yi aləm halı dəgər-gun,
 Biri mənəm, biri, ya rəbb, kim ola.
 
-(Kərim)in könlünü eyləmə viran,
+(Kərim)in könlün eyləmə viran,
 Zülmdən usanıb halına biryan,
 Hicran ələmindən didəsi giryan,
 Biri mənəm, biri, ya rəbb, kim ola.

@@ -19,17 +19,17 @@ Aman Allah, yar əyləndi, gəlmədi
 Həsrətindən əlif qədim bükərəm,
 Aman Allah, yar əyləndi, gəlmədi
 
-Gələm dedi, vəd eylədi, getdi,
+Gələm dedi, vədə eylədi, getdi,
 Sözü xilaf oldu, vədədən ötdü,
 Səbəb noldu, bizi yaddan unutdu,
 Aman Allah, yar əyləndi, gəlmədi
 
-Badi-səba dost köyündən gələndə,
-Verginən bir xəbər mən dərdməndə,
+Badi-səbah dost köyündən gələndə,
+Vergilən bir xəbər mən dərdməndə,
 Bizimlən iqrar etdi gedəndə,
 Aman Allah, yar əyləndi, gəlmədi
 
-Gələn varmı, görüm, yarı gözdümi,
+Gələn varmı, görüm, yazı gözdümi,
 Varıb ərz eyləyim ona dərdimi,
 Bilmən onda qeyrə könül verdimi,
 Aman Allah, yar əyləndi, gəlmədi

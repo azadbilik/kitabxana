@@ -24,7 +24,7 @@ Bir növlən ki şərhə yetişməz bəyanı pul.
 Bir kərpicin qızıl eyləyibdir, birin gümüş,
 Şəddad qəsrinə eyləyib anı sani pul.
 
-Məşhuri-ruzigar edibdir (Tağıyevi),
+Məşhuri-ruzigar edibdir (Nağıyevi),
 Məruf-i-əsr hacəti Hacı Ağanı pul.
 
 Ki bir zaman pəşəni manənd-i-fil edər,

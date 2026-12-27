@@ -11,7 +11,7 @@ order: 6
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Bir gözəl sevmişəm günəş camalı,
+Bir gözəl sevmişəm günəş camallı,
 Gərdəni minadır, qədi ərərdir.
 Gözləri cəlladdır, kirpik xun-fəşan,
 Cümlə gözəllərə o bir sərvərdir.

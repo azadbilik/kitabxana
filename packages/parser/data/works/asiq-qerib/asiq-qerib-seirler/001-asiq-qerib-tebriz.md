@@ -13,7 +13,7 @@ sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
 Başına döndüyüm bəylər, ağalar,
-Oğrulu ocaqdır alı Təbrizin,
+Uğurlu ocaqdır alı Təbrizin,
 Əziz günlər seyrə gəştə çıxarlar,
 Geyinib yaşılı alı Təbrizin
 

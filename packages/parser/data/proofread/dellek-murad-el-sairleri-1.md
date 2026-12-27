@@ -13,7 +13,7 @@ Beşcə arşın bez olacaq donumuz,
 Atlas nədir, zərbaf nədir, zər nədir?
 
 Beynin qaynar, sümük coşar, tökülü,
-Kimin zayil olub çox bil bükülü,
+Kəmik zayil olub çox bil bükülü,
 Məhşər günü bizə bir dam tikili,
 İşik nədir, baca nədir, dər nədir?
 
@@ -39,7 +39,7 @@ Qardaşı qardaşa möhtac eləmə
 Namərd körpüsündən ölsəm, keçmənəm,
 Karvan olsam, mənzilinə düşmənəm,
 Əldən camımı alıb içmənəm,
-Sağ əlimi sol ələ möhtac eləmə
+Sağ əlim sol ələ möhtac eləmə
 
 Şair olan deyər sözün varısı,
 Varısı olmasa olsun yarısı,

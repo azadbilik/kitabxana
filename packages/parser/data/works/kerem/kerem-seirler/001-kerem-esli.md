@@ -14,10 +14,10 @@ status: DRAFT
 Rast gəldik şükr gördüm cəmalın,
 Məhşərə qaldı divanım Əsli
 Mən bilirəm səni mənə verməzlər,
-Ağ məmənin dağına dolanım Əsli
+Ağ məmən dağıya dolanım Əsli
 
 Dünyanın dövləti gəlməz eynimə,
-O qulac qolun dola boynuma
+O qulac qolunu dola boynuma
 Girgilən Kərəm qıl gəlib qoynuma,
 Aralıqda çoxdu peymanım Əsli
 

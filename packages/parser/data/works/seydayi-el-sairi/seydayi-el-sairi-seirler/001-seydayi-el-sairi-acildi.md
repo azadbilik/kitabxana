@@ -28,7 +28,7 @@ Pürpiç olan şu kakillər açıldı
 
 Səni sevdim, düşdüm dərdi-hicrana,
 Həsrətindən bağrım dönübdür qanə,
-Yenə şeyda bülbül düşdü əfğanə,
+Gənə şeyda bülbül düşdü əfğanə,
 Yaz oldu, sünbüllər güllər açıldı
 
 Giriftarəm onun göz və qaşına,

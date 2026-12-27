@@ -19,7 +19,7 @@ Aldı can və cismim yarə sevdiyim
 Könül quşu bənd olubdur bu dəmdə,
 Axar durmaz gözlərimdən bu dəmdə,
 Gözün istər canım ala bu dəmdə,
-Təğ qəmzən bağrım yarə sevdiyim
+Tiğ qəmzən bağrım yarə sevdiyim
 
 Geyinmişsən bu gün yaşıldan aldan,
 Qorxuram fitnədən, hiylədən aldan,

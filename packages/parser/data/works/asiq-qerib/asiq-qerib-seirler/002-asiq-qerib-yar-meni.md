@@ -18,7 +18,7 @@ Ahu gözlüm, nə haldayam, gör məni
 
 Nə səbrə taqətim var, nə dildə qərar,
 Könül məcnun olmuş Leylasın arar,
-Vaz keçirsəm səni yad eylər sarar,
+Vaz keçirsəm səni yad ellər sarar,
 Gör necə abdal elədi ar məni
 
 Mən sadiq aşiqəm, hiylə bilməzəm,

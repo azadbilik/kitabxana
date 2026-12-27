@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Gələndə zühura nuri-təcəlla,
 Camalın tək münəvvər olmaz
-Gərdun hikmətindən çıxan aftab
+Gərdun hikmətdən çıxan aftab
 Zərrəcə sənə bərabər olmaz
 
 Mehrü məh fələkdə var isə hər çənd,

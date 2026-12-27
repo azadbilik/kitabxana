@@ -14,7 +14,7 @@ status: DRAFT
 Bir gözəlin əvsafından bu zaman
 Danışam, dirəm, söylərəm xitab,
 Bağlaram kitab,
-Olam sərhesab.
+Ollam sərhesab.
 
 Sərhesab olubən səhraya düşdüm,
 Tapmadım sənin tək bir aliy nisab,

@@ -13,12 +13,12 @@ status: DRAFT
 ---
 Gördüm bağ içində pünhan gəzirsən,
 Necə olub pəs yoldaşın, qız sənin,
-Görcək aşiqin canın üzürsən,
+Görgəc aşiqin canın üzürsən,
 Qələm tək çəkilmiş qaşın, qız sənin.
 
 Sən ki mənim oldun, tutaram toyun,
 Xubluğa yaraşır övladın soyun,
-Məməyin əyan oldu, uzandı boyun,
+Məmən əyan oldu, uzandı boyun,
 Gərək on beş ola yaşın, qız sənin.
 
 Bu gedən zəmistan görünən yazdır,

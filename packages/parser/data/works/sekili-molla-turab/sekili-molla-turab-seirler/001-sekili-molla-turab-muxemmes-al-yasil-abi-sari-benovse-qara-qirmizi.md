@@ -20,7 +20,7 @@ Yandırma nahaq bizi yanarsan nara qırmızı
 Hər kimin vari ola ev tikdirər xanəsi ağ
 Dolanar çırağının başına pərvanəsi ağ
 Bir uşaq ki ağ ola olur onun anası ağ
-Kim görübdür ki yarın surəti gül çənəsi ağ
+Kim görübdür ki yarın surəti gül çanəsi ağ
 Ləblərindən əmsən dönər şəkarə qırmızı
 
 Tarı yaxşı yaradıb göy ilə asimani abı
@@ -31,6 +31,6 @@ Tutulub dörd tərəfi ləl kəharə qırmızı
 
 Dərdimə elə dəva ay yüzü ağ xalı qara
 Qoyma dünyada qalım bəxti qara halı qara
-Çox keçir aşiqin ayı qara salı qara
+Çox keçir aşiqinin ayı qara salı qara
 Bərcinin belə olub neylim iqbalı qara
 Yalvarım Tarı qıla tezlicə çarə qırmızı

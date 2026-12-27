@@ -30,7 +30,7 @@ Bir halın bilək
 Bir halın bilməzə sirr vermə yada,
 Yanarsan oda,
 Yardan gətirsələr mənə bir səda,
-Can qılam fəda,
+Can qıllam fəda,
 Qəvvas idim, ov tutardım dəryada,
 Haqq yetiş dada
 

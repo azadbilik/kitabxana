@@ -80,7 +80,7 @@ Hamısından məni irayə saldın
 
 Bəsdir məndən dəxi sən çək əlini,
 Yaman demə, qoy özünə dilini,
-Bir ah çəkib yandırram elini,
+Bir ah çəkib yandıraram elini,
 Niyə belə məni cəfayə saldın
 
 Tüf olsun üzünə, utan, utanmaz,
@@ -93,11 +93,11 @@ Nə istərsən, bilməm, mən binəvadan,
 
 @@ 113
 
-Yetim qoydun məni atadan, anadan,
+Yetim qoydun məni ata, anadan,
 Həm qonum-qardaşdan uzayə saldın
 
 Kimə edim, bilmən, səndən şikayət,
-Mənimlən başlıyıbsan bunca ədavət,
+Mənimlən başlıyıbsan munca ədavət,
 Çəkərsənmi, görən, bircə xəcalət,
 Məni ki nahaqdan ah-vayə saldın
 
@@ -113,5 +113,5 @@ Canımı yandırıb çirayə saldın
 
 Şikəstəxatirin bəxti qaradır,
 Yürəyi sərbəsər dolu yaradır,
-Di görüm dərdinə bəs nə çarədir,
+Di görüm dərdinə bəs nə çəradır,
 Onun ki bəxtini qarayə saldın

@@ -16,13 +16,13 @@ Qurt quzunu yeyə bilməz feyli var.
 
 — Ləzgi Əhməd:
 O nədir ki özü vardır, səri yox,
-O nədir ki eldə doğar, arı yox,
+O nədir ki eldə doğar, əri yox,
 O nədir ki qanadı var, pəri yox,
 O nədir ki qanadında xalı var.
 
 — Xəstə Qasım:
 Soğulcandır özü vardır, səri yox,
-O ağacdır ildə doğar, arı yox,
+O ağacdır ildə doğar, əri yox,
 Yarasadır qanadı var, pəri yox,
 Kəpənəkdir qanadında xalı var.
 

@@ -45,13 +45,13 @@ Hacı Hacı ağa sənə quldur,
 Hər nə danışsa, sözü məqbuldur,
 Fail olub olar ki məf'uldur,
 Bu illət ilə çoxu mə'luldur,
-Vəslini istər ol ki məsluldur,
+Vəslini istər o ki məsluldur,
 . . . . . . .
 Cümlə olur təb'i rəvan əskinas.
 
 Bir-birinə vurdun ata-qardaşı,
 Çox adamın başına saldın daşı,
-Təb'i dəni süfələrin oynaşı,
+Təb'i dəni süflələrin oynaşı,
 Qəhbə rəviş min lutinin yoldaşı,
 
 @@ 212
@@ -78,7 +78,7 @@ Bir nəfərə lütflə etsə xitab,
 Əlli tərəfdən eşidər min cavab,
 Dəhrə salubdur nə əcəb inqilab,
 Yaxşı döyüb bir-birinə şeyx-ü şab,
-Şüşə çəkib çoxların eylər kabab,
+Şişə çəkib çoxların eylər kabab,
 Kaş olaydı diri Hacı Turab,
 Görəydi eylər nə fəğan əskinas.
 
@@ -90,8 +90,8 @@ Müflisə sərmayə verüb hac edər,
 
 @@ 213
 
-Çox papağı kəllədə fifac edər,
-Bir para yərif gəhi nac edər,
+Çox papağı kəllədə qıyqac edər,
+Bir para yırtıq gəhi tac edər,
 . . . . . . .
 Sud verər gahi ziyan əskinas.
 
@@ -143,14 +143,14 @@ Bu səhv eyləyib qoydu iti əntərə verdi.
 Odunu olmasa hər kimsənin qış fəsli,
 Ağlaşar tifl, çıxar yumruğa arvad ərilən.
 
-Bəzi illər meşədən seyl gətirərdi heymə,
+Bəzi illər meşədən seyl gətirirdi heymə,
 Yığmağa xalq darışardı pəsər-ü dühtərilən.
 
-Zeyd-ü Əmr ilə baxıb özümə olam asi,
+Zeyd-ü Əmr ilə baxıb özümə ollam asi,
 Çıxaram cəngə xudavənd ilə peyğəmbərilən.
 
 Şükr lillah ki nə seyl vardır indi, nə odun,
-Keçirir bəzi adamlar qışı çöp-i tərilən.
+Keçirir bəzi adamlar qışı çub-i tərilən.
 
 @@ 215
 
@@ -170,9 +170,9 @@ Zülfüqarın götürüb gəlsə Əli Qənbər ilən.
 Vuraram bir-birinə elmilə bəhri-bər ilən.
 
 Lənkəranda neçə ildir idirəm nəşvünüma,
-Burda mən anlamadım doğrusu xeyri şər ilən.
+Burda bən anlamadım doğrusu xeyri şər ilən.
 
-Tə'n-i hər həyz-u dəniydən mənə xoştərdir bu,
+Tə'n-i hər hiz-ü dəniydən mənə xoştərdir bu,
 Edələr cismimi yüz parə əgər xəncər ilən.
 
 Qopsa gər qışda qiyamət ki müşəxxəsdir bu,
@@ -226,10 +226,10 @@ Həllal-i müşkilat-i cahan oldu qara pul,
 Eylər iki dəqiqədə min dərdə çarə pul.
 
 Hər gülüstanı istəsə birdəm xarab edər,
-Ya bir xarabı döndərir bağ-ü bahara pul.
+Ya bir xarabı döndəri bağ-ü bahara pul.
 
 Kəh nar əhlin istəsə nur əhli eyləyər,
-Kəh nur əhlini salır bir dəmdə nara pul.
+Kəh nur əhlini salı bir dəmdə nara pul.
 
 Hər cildə hər libasa girə vardır izzəti,
 Olmaz qərib qoysa qədəm hər diyara pul.
@@ -272,11 +272,11 @@ Salmış onun məhəbbətini aşikarə pul.
 Yarəb səbəb nədir ki bu növ həristir,
 Hər yerdə olsa adəm biətibarə pul.
 
-Kə Bakıda Təqiyova vermiş kürur ilən,
+Kə Bakıda Nəqiyova vermiş kürur ilən,
 Ənkuşt nüma edüb onu xordü kübarə pul.
 
 Kə Hac Hacı ağanı milyonçu eyləyüb,
-Əhli-cahan azərə gətirüb iftixar pul.
+Əhli-cahan aza gətirüb iftixar pul.
 
 @@ 219
 

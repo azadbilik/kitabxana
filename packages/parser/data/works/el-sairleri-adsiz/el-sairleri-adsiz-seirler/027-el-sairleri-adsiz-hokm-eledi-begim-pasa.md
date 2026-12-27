@@ -18,5 +18,5 @@ Mən kəfəni geyim gəlim.
 
 Əmmi çeynəyir əmhani,
 Başlarının axır qanı,
-Bəs bunların əri hanı,
+Bəs buların əri hanı,
 Mən şərəfə dəyim gəlim.

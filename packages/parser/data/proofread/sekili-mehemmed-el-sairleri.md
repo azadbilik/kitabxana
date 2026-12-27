@@ -14,12 +14,12 @@ Mümkünat yoxdur ki bir saat tərəzi dayana,
 Yeddi yüz əsnaf çəkər, yoxdur məcalı Tiflisin
 
 Tiflisə vapor gələr ipəkdən, yundan ötrü,
-Xalı, tirmə, xalça, barama gündən ötrü,
+Xalı, tirmə, xalıça, barama gündən ötrü,
 Qonsu işği gələr dökidən undan ötrü,
 Həftədə sursat gələr qamu qoşundan ötrü,
 Pul kəsir hər gündə çox barkeşi hambalı Tiflisin
 
-Sud əkər tüccar üçün qatla gəlmiş bazara,
+Sövdagər tüccar üçün qatla gəlmiş bazara,
 Parçanı tutmaz dalanlar, qəndi həm karvansara,
 Anbarın gördüm, əcəb oxşardı alçaq dağlara,
 Xəznə çox milyan kror, guya xəzəldən pul-para,

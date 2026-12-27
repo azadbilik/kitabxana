@@ -8,7 +8,7 @@ Dünya yıxılmadı, ölkə batmadı,
 Bundan qeyri yoxmu darı, sərçələr
 
 Gəlməyib elimiz, deyildir bolluq,
-Taxılımız olmasa acından ölük,
+Taxılımız olmasa acından öllük,
 Yeməyin axırda üç yana bolluq,
 Sizdə ölün bizinən yarı, sərçələr
 

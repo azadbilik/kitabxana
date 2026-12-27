@@ -31,7 +31,7 @@ Mənzilin rövzeyi-rizvan eylədi
 
 Qırdılar aləmi məsum canları,
 Tökdülər məscidə seyid qanları,
-Onların naləsi, ah-əfğanları
+Anların naləsi, ah-əfğanları
 Tutdu ərşin üzün duman eylədi
 
 Şair onda məzlum olan canların

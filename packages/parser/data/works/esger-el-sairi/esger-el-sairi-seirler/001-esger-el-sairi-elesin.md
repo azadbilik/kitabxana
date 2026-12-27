@@ -22,7 +22,7 @@ Könlümün mətləbin sən yetir barı.
 Hər kimin vardır vəfalı yarı,
 Şirin canın ona qurban eləsin.
 
-Mən füqərə çox elədin sitəmi,
+Mən fəqirə çox elədin sitəmi,
 Gün-bəgün artırdın möhnəti, qəmi.
 Xar olubdur qızıl gülün həmdəmi,
 Şeyda bülbül ah-əfğan eləsin.

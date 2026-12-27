@@ -3,7 +3,7 @@
 # Təbriz
 
 Başına döndüyüm bəylər, ağalar,
-Oğrulu ocaqdır alı Təbrizin,
+Uğurlu ocaqdır alı Təbrizin,
 Əziz günlər seyrə gəştə çıxarlar,
 Geyinib yaşılı alı Təbrizin
 
@@ -28,7 +28,7 @@ Ahu gözlüm, nə haldayam, gör məni
 
 Nə səbrə taqətim var, nə dildə qərar,
 Könül məcnun olmuş Leylasın arar,
-Vaz keçirsəm səni yad eylər sarar,
+Vaz keçirsəm səni yad ellər sarar,
 Gör necə abdal elədi ar məni
 
 Mən sadiq aşiqəm, hiylə bilməzəm,

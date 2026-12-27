@@ -24,7 +24,7 @@ Qardaşı qardaşa möhtac eləmə
 Namərd körpüsündən ölsəm, keçmənəm,
 Karvan olsam, mənzilinə düşmənəm,
 Əldən camımı alıb içmənəm,
-Sağ əlimi sol ələ möhtac eləmə
+Sağ əlim sol ələ möhtac eləmə
 
 Şair olan deyər sözün varısı,
 Varısı olmasa olsun yarısı,

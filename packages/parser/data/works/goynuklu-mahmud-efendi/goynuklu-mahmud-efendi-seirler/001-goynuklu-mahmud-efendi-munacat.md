@@ -11,7 +11,7 @@ order: 1
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Əlay, cümlətən məzlum olub məhbus olan canlar,
+Əla ey, cümlətən məzlum olub məhbus olan canlar,
 Xüsusən aliciahlar, hacılar, bəylər, müsəlmanlar,
 Salam olsun sizə çox-çox əzizlər nuri-çeşmanlar,
 Xudaya, elə bu məzlumların dərdinə dərmanlar,
@@ -23,7 +23,7 @@ Xəlayiq cümləsi hətta məlaik, ins-ü-can ağlar,
 Zəmin, yeddi fələk, kürsilə ərş-ü-asman ağlar,
 Buları sən xilas elə, aman xaliq, aman Mövla
 
-Bunların əhli-əyalı ruzu-şəb hər vaxt an ağlar,
+Buların əhli-əyalı ruzu-şəb hər vaxt an ağlar,
 Yeməz-içməz, yuxu görməz, çəkib ah-ü-fəğan ağlar,
 Olub Ceyhun təki gözlər, axar yaşı rəvan ağlar,
 Kimisi yaş tökər, kimi irin, kimisi qan ağlar,
@@ -42,12 +42,12 @@ Sənin qapından özgə yalvarası qeyri qapı yox,
 Buları sən xilas elə, aman xaliq, aman Mövla
 
 Eya xəllaqi-aləm, xaliqimsən, zülcəlalımsən,
-Qamu xeyr ilə şər xəlq edənsən, bimisalımsən,
+Qamu xeyr ilə şəri xəlq edənsən, bimisalımsən,
 Kərəmli padşahımsən, görürsən zəəf halımsən,
 Fəqirəm qapına gəldim, məişəm ver, sualımsən,
 Buları sən xilas elə, aman xaliq, aman Mövla
 
-Həbib əgər mənə verdiyin meraca bağışla,
+Həbibi-əkrəminə verdiyin meraca bağışla,
 Sənin dəvətinə gəldikdə qoyan taca bağışla,
 Geyib xələt, minib Burağ gəzən minhaca bağışla,
 Mədinə, Məkkəyə, Qüdsə gələn hüccaca bağışla,

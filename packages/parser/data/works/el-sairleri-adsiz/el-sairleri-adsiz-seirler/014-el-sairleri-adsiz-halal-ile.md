@@ -11,7 +11,7 @@ order: 14
 sourceNote: 'https://opendata.uni-halle.de/handle/1981185920/35518'
 status: DRAFT
 ---
-Gedər olduq diyarınnan,
+Gedər olduq diyarından,
 Himmət ilə halal ilə,
 Ayrıldıq nazlı yar səndən,
 Himmət ilə halal ilə.

@@ -16,7 +16,7 @@ Kavə-peşə kişi, ey mərdək Ağa Həsənə,
 Çox təvazö eylədin bilmədin axır Həsənə.
 
 Yürəki-ahən olanlar gedib ahəngər olur,
-Elə iş tutma, kişi, ki hamı səndən küsənə.
+Elə iş tutma, kişi, kim hamı səndən küsənə.
 
 Biz dedik: Dəhrə ilə Maşa və Arsini qayır,
 Bizi qəmdən qurtarıb boynumuza sal rəsənə.

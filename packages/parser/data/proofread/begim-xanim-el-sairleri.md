@@ -5,7 +5,7 @@
 Ey ağalar məni neçün qınarsız
 Eyləsə dərdimə bu dərman eylər
 Eşqə düşənləri axırda bu dərd
-Əridər incildər natəvan eylər
+Əridər inçəldər natəvan eylər
 
 Görüm aralıqdan yox olsun yaman
 Yüzüm pay-əndazdır başım tərcüman

@@ -19,7 +19,7 @@ Ala gözlərinə mail olmuşam,
 Əyrilikdə qaşı oxşar kamana,
 Kirpikləri bənzər tiri-sinanə,
 Sad-parə cismimi eyləyib nişanə,
-Üçdallı oxtallı sevmişəm.
+O cidalı, o qitalı sevmişəm.
 
 Qaralıqda bənzər turrəsi şama,
 Könlümün quşunu salıbdır dama,

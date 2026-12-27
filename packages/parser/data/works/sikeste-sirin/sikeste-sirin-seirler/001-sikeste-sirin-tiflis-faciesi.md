@@ -33,7 +33,7 @@ Heyf ola, yox idi balı Tiflisin
 
 Bir od idi Tiflis üstə tökdülər,
 Qızıl gümüş cəvahirin çəkdilər,
-Damı daşı, küncü bucağı sökdülər,
+Damı daşı, künc bucağı sökdülər,
 Qalmadı bir dənə ləli Tiflisin
 
 Odladılar dükan, bazar, saraylar,
@@ -57,11 +57,11 @@ Qan bazardan axdı, küçədən necə,
 Nisbət yağmuri seli Tiflisin
 
 Qızıl gümüş xaçlar, incili kitab,
-Namaz pərdələrinə heç gəlməz hesab,
+Namaz pərəklərinə heç gəlməz hesab,
 Xudaya, sən etdin nə idi, ya Rəb,
 Heç belə gəlməmişdi eli Tiflisin
 
 Ey Şikəstə Şirin, düşmən o günü
 Dirdi Tiflis görməmişdi bu günü,
-Heç yerdən getməz dağı-dükünü,
+Heç kəsdən getməz dağı-dükünü,
 İntiqamın alar Vali Tiflisin

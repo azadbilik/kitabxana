@@ -71,7 +71,7 @@ Haqq nəsib eyləsin, varıban görəm,
 Altun işikinə yüzlərim sürəm,
 Arzum səndədir qara donlu Beytullah
 
-Çörə yanı dopdüz qəndillər yanar,
+Çörə yan dopdüz qəndillər yanar,
 Göydən yaşıl donlu mələklər inər,
 Hacılar önündə çərx kimi dönər,
 Arzum səndədir qara donlu Beytullah

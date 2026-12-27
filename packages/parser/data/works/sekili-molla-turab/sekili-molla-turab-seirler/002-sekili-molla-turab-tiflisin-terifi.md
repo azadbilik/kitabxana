@@ -34,7 +34,7 @@ Gecə ta yarıyadək açıq olur dükan bazar
 Tiflis gözəllərinin surəti bənzər laləyə
 Hər kəs görsə onları o saat düşər baləyə
 Minərlər duroşqanı gedərlər orta caləyə
-Eylərlər keyf ü zövq səsləri çıxar naləyə
+Eylirlər keyf ü zövq səsləri çıxar naləyə
 Hər kəs ki vinovat olur salarlar narın qaləyə
 Dirəm ki beş yüzdən çoxdur dostağı Tiflisin
 

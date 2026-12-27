@@ -18,7 +18,7 @@ Muxənnəslər naçaq olur sultanım
 
 Qoç igidlər öyüd verir özünə,
 Muxənnəsin özü nədir sözü nə
-Bir qoç igid düşmənin gözünə,
+Bir qoç igid düşməninin gözünə,
 Ucu almaz bıçaq olur sultanım
 
 Bir qoç igid bir orduya daldadır,
@@ -29,7 +29,7 @@ Qaytmamış haçaq olur sultanım
 Türk atının kəhərindən kökündən,
 Qoçaq minər yüyrəyindən yekindən
 Bir qoç igid xəbər aldı bəyindən,
-Bədtər savaş haçaq olur sultanım
+Bətər savaş haçaq olur sultanım
 
 Koroğlu deyir yarın qovğa qurulur,
 Qoç igidin ol atı vurulur

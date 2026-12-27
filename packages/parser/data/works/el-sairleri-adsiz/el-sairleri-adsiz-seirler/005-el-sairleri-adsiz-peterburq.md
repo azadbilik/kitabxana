@@ -13,7 +13,7 @@ status: DRAFT
 ---
 Xuda yaradanda qamu cahanı,
 Hamıdan xoş nişan düşdü Pətərburq.
-Bir də tərif eylərlər İranı,
+Bir də tərif eyləyirlər İranı,
 Əgər o bir dərsə beşdi Pətərburq.
 
 Pətərburq dediyin bir gül rəna,

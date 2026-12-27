@@ -75,7 +75,7 @@ Yetirdi fəryadın səmaya, xoruz
 
 Səndən əzəl keçən şahi-müəzzəm,
 Neçə padşahlar Cəmşid ilə Cəm,
-Onları da sənin tək bu təğ-i-sitəm,
+Onları da sənin tək bu tiğ-i-sitəm,
 Cəlladvəş verdi cəfaya, xoruz
 
 Əgər eşitmisən, olursan təskin,
@@ -89,7 +89,7 @@ Gedərsən Cənnətül-məvaya, xoruz
 
 Gələndə zühura nuri-təcəlla,
 Camalın tək münəvvər olmaz
-Gərdun hikmətindən çıxan aftab
+Gərdun hikmətdən çıxan aftab
 Zərrəcə sənə bərabər olmaz
 
 Mehrü məh fələkdə var isə hər çənd,
@@ -114,7 +114,7 @@ Xoş gülüş, xoş danışıqdır, məzəli cümlə sözü,
 Xuyi xoş, xəsləti xoş, mahi-münəvvərdi üzü,
 Üzülür can, üzülür gər süzülür ala gözü,
 Məzəli, çox məzəli, qəmzəli qayətdə özü,
-Ağ üzü gül yanağı lələi-həmraya gəlin
+Ağ üzü gül yanağı laləi-həmraya gəlin
 
 @@ 085
 
@@ -133,7 +133,7 @@ Sağrı başmaq, corabı xəmsə geyib paya gəlin
 İki pistanı arasında həmail asılıb,
 Yəni fincan köbəyin üstə qızıl gül asılıb,
 Düzülüb yaxasına qızıl yaxalıq kəsilib,
-Qolda qol bağı, ətəkdə ətəklik asılıb,
+Qolda qol bağı, ətəkdən də ətəklik asılıb,
 Mərhəbalər bu qədər surət və simaya gəlin
 
 Naqahan gördü gözüm, çıxdı müəllaya gəlim,

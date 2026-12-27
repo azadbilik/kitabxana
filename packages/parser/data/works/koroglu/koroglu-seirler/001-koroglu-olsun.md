@@ -15,7 +15,7 @@ status: DRAFT
 Yoldaşlarım bu gün dava günüdür,
 Hazırlaşın mövlam sizə yar olsun
 Qeyrət əhli qızıl qana bələnsin,
-Qeyrətsizi qoy tapdasın xar olsun
+Qeyrətsizi qoy tər bassın xar olsun
 
 Mənəm deyən kəslər girsin meydana,
 At səkdirsin meydanda mərd mərdanə

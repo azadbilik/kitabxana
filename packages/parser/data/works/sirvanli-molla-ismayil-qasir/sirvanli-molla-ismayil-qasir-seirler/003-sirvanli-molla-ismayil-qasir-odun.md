@@ -18,14 +18,14 @@ status: DRAFT
 Odunu olmasa hər kimsənin qış fəsli,
 Ağlaşar tifl, çıxar yumruğa arvad ərilən.
 
-Bəzi illər meşədən seyl gətirərdi heymə,
+Bəzi illər meşədən seyl gətirirdi heymə,
 Yığmağa xalq darışardı pəsər-ü dühtərilən.
 
-Zeyd-ü Əmr ilə baxıb özümə olam asi,
+Zeyd-ü Əmr ilə baxıb özümə ollam asi,
 Çıxaram cəngə xudavənd ilə peyğəmbərilən.
 
 Şükr lillah ki nə seyl vardır indi, nə odun,
-Keçirir bəzi adamlar qışı çöp-i tərilən.
+Keçirir bəzi adamlar qışı çub-i tərilən.
 
 Vay mən Qasır İsmayılın əhvalinə vay,
 Ki odunsuz çıxarır başa qışı Hacər ilən.
@@ -43,9 +43,9 @@ Zülfüqarın götürüb gəlsə Əli Qənbər ilən.
 Vuraram bir-birinə elmilə bəhri-bər ilən.
 
 Lənkəranda neçə ildir idirəm nəşvünüma,
-Burda mən anlamadım doğrusu xeyri şər ilən.
+Burda bən anlamadım doğrusu xeyri şər ilən.
 
-Tə'n-i hər həyz-u dəniydən mənə xoştərdir bu,
+Tə'n-i hər hiz-ü dəniydən mənə xoştərdir bu,
 Edələr cismimi yüz parə əgər xəncər ilən.
 
 Qopsa gər qışda qiyamət ki müşəxxəsdir bu,

@@ -7,9 +7,9 @@ Göy çadırda duran kimdi
 Əzəl mizan tərəzini
 Ora çəkib quran kimdi
 
-Haqq qulların öz vətəni
+Haqq göllərin öz vətəni
 Bənd eylər yoldan ötəni
-Dərya üzündə qotanı
+Dərya üzündə kotanı
 Onu qoşan sürən kimdi
 
 Adam oğlu mat qalanda

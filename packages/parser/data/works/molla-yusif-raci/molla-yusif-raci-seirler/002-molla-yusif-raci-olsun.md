@@ -22,7 +22,7 @@ Hər işlərin gedə zaya,
 Cahanda tapma sərmaya,
 Ömrün günün kütah olsun
 
-Diri ömrün də kam alma,
+Diri ömründə kam alma,
 Xəlayiq içrə nam alma,
 Hərgiz məqsəd-məram alma,
 Yaxşı halın təbah olsun

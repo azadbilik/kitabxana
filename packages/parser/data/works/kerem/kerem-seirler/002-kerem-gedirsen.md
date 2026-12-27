@@ -24,7 +24,7 @@ Bu dünyada açmış tökmüş gedirsən
 Malım var deyib göyə uçardın,
 Məclislər qurub badə içərdin
 Gözəl gözəl məhbubları qucardın,
-İndi qara yerə çökmüş gedirsən
+İmdi qara yerə çökmüş gedirsən
 
 Dərdli Kərəm aydır necə olur halım,
 Mənə səndən oldu ey qanlı zalım
