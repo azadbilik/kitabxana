@@ -43,12 +43,15 @@ export interface TreeLayout {
   cx: number;
   cy: number;
   leaves: LeafOut[];
-  /** Limbs, thickest first */
-  limbs: { d: string; w: number }[];
+  /** Limbs and trunk, as one filled outline */
+  limbs: string;
   /** Twigs, as one path per thickness */
   twigs: { d: string; w: number }[];
-  trunk: string;
-  roots: { d: string; w: number }[];
+  /** Lines of bark on the trunk */
+  bark: string;
+  roots: string;
+  /** Where the trunk meets the earth */
+  ground: number;
   rings: { year: number; r: number }[];
   /** Where the crown begins and ends, from the fork */
   r0: number;
@@ -67,7 +70,12 @@ const LAST_YEAR = 2026;
 const W = 1280;
 const CX = W / 2;
 const CY = 640;
-const H = 990;
+const H = 1000;
+/** The height of the trunk, from the earth to the fork */
+const TRUNK = 222;
+const GROUND = CY + TRUNK;
+/** The trunk's width under the fork */
+const TOP = 38;
 const R0 = 64;
 const R = 575;
 /** The crown: from lower left, over the top, to lower right (degrees, y up) */
@@ -88,6 +96,78 @@ function hash(s: string): number {
 }
 
 const r2 = (n: number) => Math.round(n * 10) / 10;
+
+type Pt = { x: number; y: number };
+
+/** A smooth curve through the points, going on from the first (Catmull-Rom, as cubic curves) */
+function curve(p: Pt[]): string {
+  let d = '';
+  for (let i = 0; i < p.length - 1; i++) {
+    const a = p[Math.max(0, i - 1)], b = p[i], c = p[i + 1], e = p[Math.min(p.length - 1, i + 2)];
+    d += `C${r2(b.x + (c.x - a.x) / 6)} ${r2(b.y + (c.y - a.y) / 6)} ${r2(c.x - (e.x - b.x) / 6)} ${r2(c.y - (e.y - b.y) / 6)} ${r2(c.x)} ${r2(c.y)}`;
+  }
+  return d;
+}
+
+/** Wood along a line: an outline as wide at each point as the wood is there, so it can taper */
+function tapered(line: Pt[], width: number[]): string {
+  const left: Pt[] = [], right: Pt[] = [];
+  line.forEach((p, i) => {
+    const a = line[Math.max(0, i - 1)], b = line[Math.min(line.length - 1, i + 1)];
+    const l = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+    const nx = (-(b.y - a.y) / l) * (width[i] / 2), ny = ((b.x - a.x) / l) * (width[i] / 2);
+    left.push({ x: p.x + nx, y: p.y + ny });
+    right.unshift({ x: p.x - nx, y: p.y - ny });
+  });
+  return `M${r2(left[0].x)} ${r2(left[0].y)}${curve(left)}L${r2(right[0].x)} ${r2(right[0].y)}${curve(right)}Z`;
+}
+
+/** A round joint where limbs meet (wound the same way as the outlines, so that they add up) */
+function knot(p: Pt, w: number): string {
+  const r = r2(w / 2);
+  return `M${r2(p.x - r)} ${r2(p.y)}a${r} ${r} 0 1 0 ${r2(2 * r)} 0a${r} ${r} 0 1 0 ${r2(-2 * r)} 0Z`;
+}
+
+/**
+ * The roots: each leaves the trunk heading down its flank, turns outward and thins as it goes,
+ * winding a little and forking on the way.
+ */
+function growRoots(): string {
+  let d = '';
+  const STEP = 13;
+  const grow = (at: Pt, heading: number, aim: number, length: number, w0: number, seed: string, depth: number) => {
+    const steps = Math.max(3, Math.round(length / STEP));
+    // A main root swells out of the trunk's flank
+    const line = [at], width = [depth ? w0 : w0 * 0.45];
+    let { x, y } = at, a = heading;
+    const phase = hash(seed) * 6.28, side = hash(seed + 's') < 0.5 ? -1 : 1;
+    for (let i = 1; i <= steps; i++) {
+      const f = i / steps;
+      a += (aim + Math.sin(phase + i * 0.95) * 26 - a) * (depth ? 0.4 : 0.3);
+      // Never up out of the earth, nor out of the picture
+      a = Math.min(176, Math.max(4, a));
+      if (y > H - 45) a += ((a > 90 ? 172 : 8) - a) * 0.55;
+      x += STEP * Math.cos(a * RAD);
+      y += STEP * Math.sin(a * RAD);
+      line.push({ x, y });
+      const w = w0 * (1 - f) ** 1.15 + 0.7;
+      width.push(!depth && i < 3 ? w * (0.45 + 0.2 * i) : w);
+      // Forks take turns, one to each side
+      if (depth < 2 && i > 3 && i < steps - 2 && (i + Math.floor(phase)) % 4 === 0) {
+        const s = (Math.floor(i / 4) % 2 ? 1 : -1) * side;
+        grow({ x, y }, a + s * 12, Math.min(168, Math.max(12, aim + s * (30 + hash(seed + i) * 16))), length * (1 - f) * 0.8 + 16, w * 0.72, `${seed}.${i}`, depth + 1);
+      }
+    }
+    d += tapered(line, width);
+  };
+  // Where on the trunk's foot each starts, which way it goes (0 = right, 90 = down), how far, how thick
+  const main: [number, number, number, number][] = [
+    [-21, 172, 235, 17], [-16, 152, 200, 17], [-8, 122, 135, 14], [1, 94, 112, 13],
+    [9, 62, 130, 14], [16, 32, 190, 17], [21, 7, 250, 17],
+  ];
+  main.forEach(([dx, aim, length, w], i) => grow({ x: CX + dx * 0.65, y: GROUND - 48 }, 90 - dx * 0.5, aim, length + 40, w, `root${i}`, 0));
+  return d;
+}
 
 export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
   const n = input.length;
@@ -230,16 +310,20 @@ export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
       const near = Math.min(...part.map((i) => Math.hypot(px[i], py[i])));
       const f = part.length > 2 ? (near + (r - near) * 0.45) / r : 1;
       x *= f; y *= f;
-      // Its parent: the nearest node further in, of its own bough if the bough has grown one
-      // The trunk itself is a candidate, and a favoured one: main limbs start at the fork
-      let best = 0, bestD = Math.hypot(x, y) * 0.72;
+      // Its parent: the nearest node further in, of its own bough if the bough has grown one, and
+      // one it can grow on from without doubling back. The trunk is a favoured candidate: main
+      // limbs start at the fork
       const own = nodes.some((m) => m.bough === bough && m.ring < ring);
+      let best = 0, bestD = Math.hypot(x, y) * (own ? 0.66 : 0.62);
       for (let m = 1; m < nodes.length; m++) {
         const c = nodes[m];
         if (c.ring >= ring || (own && c.bough !== bough)) continue;
-        if (Math.hypot(c.x, c.y) > Math.hypot(x, y) + (own ? 0 : 70)) continue;
-        const d = Math.hypot(c.x - x, c.y - y);
-        if (d < bestD) { bestD = d; best = m; }
+        const cr = Math.hypot(c.x, c.y);
+        if (cr > Math.hypot(x, y) + (own ? 0 : 70)) continue;
+        const d = Math.hypot(c.x - x, c.y - y) || 1;
+        const onward = ((x - c.x) * c.x + (y - c.y) * c.y) / (d * cr);
+        const cost = d * (1 + 1.8 * (1 - onward));
+        if (cost < bestD) { bestD = cost; best = m; }
       }
       nodes.push({ x, y, bough, ring, leaves: part, parent: best, load: 0, tx: 0, ty: 0 });
     }
@@ -250,23 +334,47 @@ export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
   }
 
   const flip = (x: number, y: number) => `${r2(CX + x)} ${r2(CY - y)}`;
-  const limbs: { d: string; w: number }[] = [];
+  // As in a real tree, wood is as thick as what it carries: a limb thins from where it leaves its
+  // parent to where its own limbs take over
+  const thick = nodes.map((c) => Math.min(25, Math.max(1.8, 0.98 * Math.sqrt(c.load))));
+  const kidsOf: number[][] = nodes.map(() => []);
+  for (let m = 1; m < nodes.length; m++) kidsOf[nodes[m].parent].push(m);
+  const endW = nodes.map((_, m) => (m ? Math.max(1, ...kidsOf[m].map((k) => thick[k])) : TOP));
+  // The main limbs part inside the trunk, side by side in the order they spread
+  const mains = [...kidsOf[0]].sort((a, b) => nodes[a].x / Math.hypot(nodes[a].x, nodes[a].y) - nodes[b].x / Math.hypot(nodes[b].x, nodes[b].y));
+  let limbs = '';
   for (let m = 1; m < nodes.length; m++) {
     const c = nodes[m], p = nodes[c.parent];
-    const d = Math.hypot(c.x - p.x, c.y - p.y);
-    const cr = Math.hypot(c.x, c.y);
+    const w0 = Math.min(endW[c.parent], thick[m] * 1.2);
+    let sx = p.x, sy = p.y, hx = p.tx, hy = p.ty;
+    if (!c.parent) {
+      const u = mains.length > 1 ? mains.indexOf(m) / (mains.length - 1) : 0.5;
+      sx = (u - 0.5) * (TOP - w0);
+      sy = -58;
+      // Up out of the trunk, already leaning to its side: the low boughs arch over
+      hx = (c.x / Math.hypot(c.x, c.y)) * 0.75; hy = 1;
+    }
+    const d = Math.hypot(c.x - sx, c.y - sy), cr = Math.hypot(c.x, c.y);
     // Leave the parent the way it was heading, arrive growing outward
-    const c1x = p.x + p.tx * d * 0.4, c1y = p.y + p.ty * d * 0.4;
-    const ox = c.x / cr, oy = c.y / cr;
-    const c2x = c.x - ox * d * 0.35, c2y = c.y - oy * d * 0.35;
+    const reach = c.parent ? 0.38 : 0.4;
+    const c1x = sx + hx * d * reach, c1y = sy + hy * d * reach;
+    const c2x = c.x - (c.x / cr) * d * 0.35, c2y = c.y - (c.y / cr) * d * 0.35;
     const ex = c.x - c2x, ey = c.y - c2y, el = Math.hypot(ex, ey) || 1;
     c.tx = ex / el; c.ty = ey / el;
-    limbs.push({
-      d: `M${flip(p.x, p.y)}C${flip(c1x, c1y)} ${flip(c2x, c2y)} ${flip(c.x, c.y)}`,
-      w: r2(Math.min(20, Math.max(1.4, 0.78 * Math.sqrt(c.load)))),
-    });
+    const steps = Math.min(9, Math.max(4, Math.round(d / 32)));
+    // A little gnarl, none at the ends so that the joints stay smooth
+    const gnarl = Math.min(7, d * 0.035) * (hash(`${c.bough}${m}`) < 0.5 ? -1 : 1);
+    const line: Pt[] = [], width: number[] = [];
+    for (let i = 0; i <= steps; i++) {
+      const f = i / steps, g = 1 - f;
+      const x = g ** 3 * sx + 3 * g * g * f * c1x + 3 * g * f * f * c2x + f ** 3 * c.x;
+      const y = g ** 3 * sy + 3 * g * g * f * c1y + 3 * g * f * f * c2y + f ** 3 * c.y;
+      const sway = gnarl * Math.sin(f * Math.PI) ** 2 * Math.sin(f * Math.PI * 2);
+      line.push({ x: CX + x - ((c.y - sy) / d) * sway, y: CY - y - ((c.x - sx) / d) * sway });
+      width.push(w0 + (endW[m] - w0) * f ** 0.8);
+    }
+    limbs += tapered(line, width) + knot(line[steps], endW[m]);
   }
-  limbs.sort((a, b) => b.w - a.w);
 
   // ── twigs: each leaf hangs from the nearest leaf (or node) that is closer to the limb ──
   const rot = new Float64Array(n);
@@ -307,23 +415,33 @@ export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
   }
 
   // ── trunk and roots ──
-  const top = 24;
-  const ground = H - 86 - CY;
-  const half = top / 2, base = top * 0.7, flare = top * 1.35;
-  const trunk =
-    `M${r2(CX - half)} ${CY - 6}` +
-    `C${r2(CX - half)} ${CY + ground * 0.5} ${r2(CX - base)} ${CY + ground * 0.8} ${r2(CX - flare)} ${CY + ground}` +
-    `L${r2(CX + flare)} ${CY + ground}` +
-    `C${r2(CX + base)} ${CY + ground * 0.8} ${r2(CX + half)} ${CY + ground * 0.5} ${r2(CX + half)} ${CY - 6}Z`;
-  const gy = CY + ground;
-  const roots = [
-    { dx: -150, dy: 46, w: 9 }, { dx: -84, dy: 68, w: 7 }, { dx: -26, dy: 78, w: 6 },
-    { dx: 38, dy: 76, w: 6.5 }, { dx: 96, dy: 62, w: 7.5 }, { dx: 162, dy: 40, w: 8.5 },
-    { dx: -205, dy: 22, w: 4 }, { dx: 214, dy: 18, w: 4 },
-  ].map((r) => ({
-    d: `M${r2(CX + Math.sign(r.dx) * flare * 0.55)} ${gy - 8}Q${r2(CX + r.dx * 0.45)} ${gy + r.dy * 0.25} ${r2(CX + r.dx)} ${gy + r.dy}`,
-    w: r.w,
-  }));
+  /** The middle of the trunk at a share of its height: it leans a little and comes back */
+  const lean = (f: number) => CX + 5 * Math.sin(f * Math.PI * 2) * Math.sin(f * Math.PI);
+  const trunkW = (f: number) => TOP + 7 * (1 - f) + 16 * Math.max(0, 1 - f * 2.6) ** 2;
+  const trunkLine: Pt[] = [], trunkWidth: number[] = [];
+  for (let i = 0; i <= 8; i++) {
+    const f = i / 8;
+    trunkLine.push({ x: lean(f), y: GROUND - 16 - f * (TRUNK - 16 - 46) });
+    trunkWidth.push(trunkW(f));
+  }
+  // Both ends close to a point, hidden among the roots and between the limbs
+  trunkLine.unshift({ x: CX, y: GROUND + 4 });
+  trunkWidth.unshift(20);
+  trunkLine.push({ x: CX, y: CY + 28 });
+  trunkWidth.push(8);
+  limbs += tapered(trunkLine, trunkWidth);
+  // Bark: a few lines up the trunk, following its flanks
+  let bark = '';
+  for (const [u, from, to] of [[-0.62, 0.08, 0.5], [-0.3, 0.3, 0.92], [0.02, 0.04, 0.42], [0.28, 0.36, 0.86], [0.6, 0.12, 0.66]]) {
+    const line: Pt[] = [], width: number[] = [];
+    for (let i = 0; i <= 5; i++) {
+      const f = from + ((to - from) * i) / 5;
+      line.push({ x: lean(f) + (u * trunkW(f)) / 2 + Math.sin(i * 1.9 + u * 9) * 0.9, y: GROUND + 6 - f * (TRUNK - 40) });
+      width.push(0.2 + 1.3 * Math.sin((i / 5) * Math.PI));
+    }
+    bark += tapered(line, width);
+  }
+  const roots = growRoots();
 
   // ── bough names at their tips ──
   const boughs = order.map((b) => {
@@ -370,12 +488,33 @@ export function layoutTree(input: LeafIn[], boughOrder: string[]): TreeLayout {
     }
   }
 
+  // ── a bough's name moves along its tip, or further out, where a fruit or a name is in its way ──
+  const taken: Pt[] = [];
+  for (const b of boughs) {
+    // Points along the name, about as long as the longest are
+    const along = (angle: number, r: number) => [-45, -30, -15, 0, 15, 30, 45].map((s) => {
+      const a = angle * RAD + s / (r + 17);
+      return { x: CX + (r + 17) * Math.cos(a), y: CY - (r + 17) * Math.sin(a) };
+    });
+    const hits = (at: Pt[]) => at.filter((q) =>
+      boxes.some((o) => q.x > o[0] - 7 && q.x < o[2] + 7 && q.y > o[1] - 7 && q.y < o[3] + 7)
+      || taken.some((o) => Math.hypot(o.x - q.x, o.y - q.y) < 15)).length;
+    let best = { angle: b.angle, r: b.r }, bestCost = Infinity;
+    for (const out of [0, 10, 20, 30, 45, 60]) for (const turn of [0, 4, -4, 8, -8, 12, -12, 16, -16]) {
+      const cost = hits(along(b.angle + turn, b.r + out)) * 100 + out + Math.abs(turn);
+      if (cost < bestCost) { bestCost = cost; best = { angle: r2(b.angle + turn), r: r2(b.r + out) }; }
+    }
+    Object.assign(b, best);
+    // Boughs too small to be named (page.tsx) take no room
+    if (b.n >= 10) taken.push(...along(b.angle, b.r));
+  }
+
   return {
     w: W, h: H, cx: CX, cy: CY,
     leaves,
     limbs,
     twigs: twig.map((t, i) => ({ d: t.join(''), w: [0.7, 1.1, 1.6][i] })).filter((t) => t.d),
-    trunk, roots,
+    bark, roots, ground: GROUND,
     rings: RING_YEARS.map((year, i) => ({ year, r: r2(edge[i + 1]) })),
     r0: R0, r1: R + 14,
     boughs,

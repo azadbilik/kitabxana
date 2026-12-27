@@ -305,11 +305,11 @@ export function LiteratureTree({
           );
         })}
       </g>
-      <g className="lt-wood">
-        {wood.roots.map((r) => <path key={r.d} d={r.d} strokeWidth={r.w} />)}
-        <path className="lt-trunk" d={wood.trunk} />
+      <g className="lt-wood" clipPath="url(#lt-grow)">
         {wood.twigs.map((tw) => <path key={tw.w} className="lt-twig" d={tw.d} strokeWidth={tw.w} />)}
-        {wood.limbs.map((lm) => <path key={lm.d} className="lt-limb" d={lm.d} strokeWidth={lm.w} pathLength={1} />)}
+        <path d={wood.roots} />
+        <path d={wood.limbs} />
+        <path className="lt-bark" d={wood.bark} />
       </g>
       <g className="lt-leaves">
         {leaves.map((l, i) => {
@@ -403,6 +403,10 @@ export function LiteratureTree({
             onPointerLeave={(e) => e.pointerType === 'mouse' && setTip(null)}
             onClick={() => { if (!touch && tip != null) open(tip); }}>
             <defs>
+              {/* Uncovers the wood from the foot of the trunk, up into the limbs and down into the roots */}
+              <clipPath id="lt-grow">
+                <circle className="lt-grow" cx={wood.cx} cy={wood.ground} r={wood.ground + 40} style={{ transformOrigin: `${wood.cx}px ${wood.ground}px` }} />
+              </clipPath>
               <g id="lt-leaf">
                 <path d="M0 0C.3 -.3 .72 -.24 1 0C.72 .24 .3 .3 0 0Z" />
                 <path className="lt-vein" d="M.1 0H.86" />

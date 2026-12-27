@@ -38,8 +38,11 @@
 @media (min-width: 1100px) {
   .lt-head { position: absolute; z-index: 1; top: 0; left: 0; width: 24%; min-width: 17rem; padding-top: 2.5rem; }
   /* …with the strip of eras under it */
-  .lt-stage { max-width: max(50rem, calc((100vh - 11.5rem) * 1.29)); margin-inline: auto; }
-  .lt-legend { flex-direction: column; align-items: flex-start; }
+  .lt-stage { max-width: max(50rem, calc((100vh - 11.5rem) * 1.28)); margin-inline: auto; }
+  /* Narrow enough to stay clear of the crown and its names */
+  .lt-legend { flex-direction: column; align-items: flex-start; max-width: 13rem; }
+  .lt-legend svg { flex: none; }
+  .lt-signin { text-align: left; }
 }
 
 .lt-canvas { position: relative; }
@@ -53,9 +56,9 @@
 .lt-rings .on path { stroke: var(--pomeg); opacity: 0.9; }
 .lt-rings .on text { fill: var(--pomeg); font-weight: 700; }
 
-.lt-wood path { fill: none; stroke: var(--wood); stroke-linecap: round; }
-.lt-wood .lt-trunk { fill: var(--wood); stroke: none; }
-.lt-wood .lt-twig { stroke: color-mix(in srgb, var(--ink) 72%, var(--bg)); }
+.lt-wood path { fill: var(--wood); }
+.lt-wood .lt-twig { fill: none; stroke: color-mix(in srgb, var(--ink) 72%, var(--bg)); stroke-linecap: round; }
+.lt-wood .lt-bark { fill: var(--bg); opacity: 0.28; }
 
 .lf { fill: var(--leaf); }
 /* The midrib: a hair of the page's colour down each leaf */
@@ -112,9 +115,9 @@
 }
 .lt-way circle { fill: none; stroke: var(--pomeg); stroke-width: 1.75; }
 
-/* The tree grows when the page opens: limbs first, then the leaves ring by ring, the fruit last */
-.lt-limb { stroke-dasharray: 1; animation: lt-draw 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
-.lt-twig { animation: lt-in 0.5s 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+/* The tree grows when the page opens: from the foot of the trunk down into the roots and up into
+   the limbs, then the leaves ring by ring, the fruit last */
+.lt-grow { animation: lt-grow 1.7s cubic-bezier(0.3, 0.1, 0.3, 1) backwards; }
 .lt-leaves > * { animation: lt-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 .lt-leaves > .r0 { animation-delay: 0.45s; } .lt-leaves > .r1 { animation-delay: 0.55s; }
 .lt-leaves > .r2 { animation-delay: 0.65s; } .lt-leaves > .r3 { animation-delay: 0.75s; }
@@ -123,10 +126,11 @@
 .lt-leaves > .r8 { animation-delay: 1.25s; } .lt-leaves > .r9 { animation-delay: 1.35s; }
 .lt-leaves > .nar { animation-delay: 1.5s; }
 .lt-names, .lt-boughs { animation: lt-in 0.5s 1.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+@keyframes lt-grow { from { transform: scale(0); } }
 @keyframes lt-draw { from { stroke-dashoffset: 1; } }
 @keyframes lt-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .lt-limb, .lt-twig, .lt-leaves > *, .lt-names, .lt-boughs, .lt-way path, .lt-band { animation: none; }
+  .lt-grow, .lt-leaves > *, .lt-names, .lt-boughs, .lt-way path, .lt-band { animation: none; }
 }
 
 /* ── the name under the pointer ──────────────────────── */
