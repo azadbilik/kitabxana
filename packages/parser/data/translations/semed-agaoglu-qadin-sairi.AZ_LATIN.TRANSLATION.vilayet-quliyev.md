@@ -5,7 +5,7 @@ type: TRANSLATION
 scriptDirection: LTR
 translator: Vilayət Quliyev
 year: 2016
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=86'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=44'
 isDefault: true
 status: DRAFT
 ---
