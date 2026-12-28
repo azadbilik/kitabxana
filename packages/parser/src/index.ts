@@ -24,6 +24,7 @@ import { scrapeFolkCommand } from './commands/scrape-folk';
 import { linkWikidataCommand } from './commands/link-wikidata';
 import { glossaryCommand } from './commands/glossary';
 import { exportDatasetCommand } from './commands/export-dataset';
+import { dbDiffCommand } from './commands/db-diff';
 
 const program = new Command()
   .name('irs-parser')
@@ -35,6 +36,7 @@ program.addCommand(scrapeWorksCommand);
 program.addCommand(scrapeAllCommand);
 program.addCommand(auditCommand);
 program.addCommand(importMdCommand);
+program.addCommand(dbDiffCommand);
 program.addCommand(reslugCommand);
 program.addCommand(retitleCommand);
 program.addCommand(scrapeImagesCommand);

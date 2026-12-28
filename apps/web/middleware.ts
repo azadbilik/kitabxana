@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { locales, defaultLocale, localePath, splitLocale } from './lib/i18n';
 import { checkFacetPath, legacyRedirect } from './lib/facets';
 import { legacyContributeRedirect } from './lib/contribute';
+import { movedPath } from './lib/moved';
 
 const intl = createMiddleware({
   locales,
@@ -60,6 +61,15 @@ function redirectLegacyQueries(req: NextRequest) {
   return NextResponse.redirect(new URL(target, process.env.SITE_URL ?? req.url), 308);
 }
 
+/** A merged author's page, or their book's, gets a 308 to where the texts are now (lib/moved.ts) */
+function redirectMoved(req: NextRequest) {
+  const to = movedPath(req.nextUrl.pathname);
+  if (!to) return null;
+  const target = new URL(to, process.env.SITE_URL ?? req.url);
+  target.search = req.nextUrl.search;
+  return NextResponse.redirect(target, 308);
+}
+
 /**
  * Azerbaijani URLs used to carry /az: they get a permanent redirect to the same path
  * without it.
@@ -83,6 +93,7 @@ export default async function middleware(req: NextRequest) {
   }
   return (
     dropDefaultPrefix(req) ??
+    redirectMoved(req) ??
     redirectLegacyQueries(req) ??
     (await checkFilterPath(req)) ??
     withoutLocaleCookie(req, intl(req))
