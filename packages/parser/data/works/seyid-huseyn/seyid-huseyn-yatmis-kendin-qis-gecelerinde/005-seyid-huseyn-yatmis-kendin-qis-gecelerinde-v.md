@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=16'
 status: DRAFT
 ---
 Molla Xəlil lampanı yandırıb otağın küçəyə baxan pəncərəsinə qoydu. Bu, bir işarət idi. Hər zaman Molla Xəlilin otağından işıq gəldikdə, kəndlilər oranın açıq olduğunu bilər, söhbətə toplaşardılar. Molla Xəlil bu axşam samovara da od saldırıb, otağın ortasında qoymuşdu. O, çox təşvişdə idi. Müəllim onun dəhşətli bir rəqibi idi. Özünün dediyi kimi, ikisi bir yerdə yola gedə bilməyəcəkdilər. İkisindən biri bu kənddən getməli idi. Bununla bərabər, qabaqda orucluq ayı vardı. Xeyir və bərəkət, ehsan ayı gəlirdi. Molla Xəlilin bütün həyatı və səadəti bu aya bağlı idi. O, müəllimin kənd içində ehsan vermək, ölülərə Quran oxutmaq əleyhinə təbliğat aparmasından ehtiyat edirdi. Hər il bu vaxtlar, orucluğa bir ay qalmış ən azı otuz-otuz beş Quran sifarişi alardı. İndi şəbanın onu idi. Bu vaxtadək kəndlilərdən hələ kimsə Quran oxutmaq üçün qapısına gəlməmişdi. Yalnız Hacı Hüseyn bir quzu göndərib mərhum atasına, anasına və oğluna bir Quran oxumasını xahiş etmişdi. Halbuki Hacı Hüseyn hər il üç qoyun göndərər, üç Quran xətm etdirərdi. İndi isə göndərdiyi yalnız bir quzu idi. Molla Xəlilin “niyə üç ölüyə bir Quran” sualına belə cavab vermişdi: “Əgər oxunan Quranın ölüyə bir faydası varsa, birisi də bəsdir; yoxsa bir Quranla beş və ya on Quranın fərqi nədir?” Təbii ki, bu, Hacı Hüseynin sözü deyildi. Ehtimal, bu barədə kənd klubunda, müəllimin otağında söhbətlər olurdu.

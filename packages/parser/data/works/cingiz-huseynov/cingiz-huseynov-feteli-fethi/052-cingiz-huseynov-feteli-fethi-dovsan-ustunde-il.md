@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 52
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=293'
 status: DRAFT
 ---
 İndi isə «Məktublar»ın sahibi kimi, mən — Fətəli, bir necə kəlmə demək istəyirəm ki, aramızda, necə deyərlər, söz olmasın. «Məktublar»ın nüsxəsi əlimə keçən kimi əvvəlcə elə əsəbiləşdim ki, istədim onları tikə-tikə edəm və mən buna adətkaram — oda atıb yandıram. Sonra düşündüm ki, mənim bu cür qızışmağımdan nə fayda? Azmı əsər yazıb yandırmışam? Tutaq ki, mən onun bir nüsxəsini cırdım və ya yandırdım, — bununla məgər başqa nüsxələrin yayılmasının qarşısını almaq olarmı? Məktubların üzünü köçürənlərin sayı mənimlə bitirmi? On nəfərdirmi onlar? Yüzmü? Bəlkə də vaxt gələr sayları minə çıxdı, onda necə?!

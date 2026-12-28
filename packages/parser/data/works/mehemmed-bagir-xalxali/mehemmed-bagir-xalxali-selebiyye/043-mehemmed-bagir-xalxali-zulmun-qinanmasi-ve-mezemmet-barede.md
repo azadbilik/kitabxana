@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 43
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=44'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=24'
 status: DRAFT
 ---
 Bəli, qardaş, çü həqqin-nasdır zülm,

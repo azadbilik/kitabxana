@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=82'
 status: DRAFT
 ---
 Teymur Cahangirovun «Güldəstə Şahsuvarova» əməliyyatına başladığı gündən iki həftə keçirdi. Amma son dərəcə ehtiyatlı addımlar atan əməliyyat müvəkkili ancaq öyrənə bilmişdi ki, Güldəstə müharibə illərində tikiş fabrikində işləyib, indi isə şəhərin ucqar yerlərindən birində olan arteldə dərzilik edir. Onun atası 1942-ci ilin ortalarında həbsə alınmışdı, çünki yoxlama zamanı onun işlədiyi mağazada 120 min manatlıq ərzaq çatışmamışdı.

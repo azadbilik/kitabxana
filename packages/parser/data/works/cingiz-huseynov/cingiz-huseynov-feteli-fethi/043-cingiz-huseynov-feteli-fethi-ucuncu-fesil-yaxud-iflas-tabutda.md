@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 43
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=242'
 status: DRAFT
 ---
 Fətəlinin məş’əl kimi ətrafa nur saçan (və yanıb gülə dönən!) doğru sözü də, alovlu ruhu da qaragüruhların səddini qıra-qıra, leysan kimi yağdırdıqları qarğışları yara-yara ildırım sür’ətilə dünyanı fəth edərək Peterburqa! Londona! Parisə! Tehrana! Brüsselə! Atəşpərəstlərin diyarına.. yayılmaqdadır!..

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 44
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=246'
 status: DRAFT
 ---
 Fətəli, çarın dediyi sözlər barədə düşünür: «Siz topçusunuz, nədir?» Yə’ni mütləqiyyət quruluşu — şahın simasında da quruluş deməkdir! — atəşə tutmağı sizə kim tapşırıb? Sənə həyat verilib, nüfuzlu qulluq sahibisən, yaşamaq gözəldir, yaşa, taleyindən razı ol ki, sağ-salamatsan; oğlun böyüyür, əylən, evin-eşiyin, daha nə istəyirsən, ay Fətəli? Nə? Cəmiyyətdə çiçəklənən yalan sözlərin, yalan əməllərin, riyakarlığın üstünü açıb göstərmək? Qəlbini sarsıdan əzabverici duyğulardan xilas olmaq?.. Dünya sanki dəli olmuşdur, heç nəyə, heç kimə inam qalmamışdır. Qap-haqap zamanıdır, aldadan kim, aldanan kim, hətta aldananlar da aldatmağa çalışır, nə bir qeyrət hissi qalmışdır, nə bir namus, yaltaqlıq da sərhəd, hüdud bilmir. Bəli, bütün bunları qələmə alıb yazasan ki, boğulmayasan, asudə nəfəs ala biləsən, qəlbində çəkilməz yük olan iztirablı duyğulardan xilas olub daxilən yüngülləşəsən. Heç olmasa özünə deyə biləsən ki, qul deyilsən, ləyaqətin var, bütün bu yalan və riyakarlığı görür, eşidir, dərk edirsən, hakimlərə də aydın olsun ki, camaat bilir də, duyur da. İşlənən bütün cinayətlər tarixə yazılır, cinayətkarlar cəzadan yaxalarını qurtara biləməyəcəklər, — on nəfəri də yazılarında ayıltsan, onlara həqiqəti açıb göstərsən, kifayətdir!

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 316
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=85'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=86'
 status: DRAFT
 ---
 Ağır xəstəlikdən sağalmış adama baş çəkmək üçün gələnlər çox idi. Yerindən qalxmağa halı olmayan xəstə kresloda uzanılı vəziyyətdə gələnləri qəbul edib “Sağ olun! Zəhmət çəkdiniz. Çox sağ olun!”- deyirdi.

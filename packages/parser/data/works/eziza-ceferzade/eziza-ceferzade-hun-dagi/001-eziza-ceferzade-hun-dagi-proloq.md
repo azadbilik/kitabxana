@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=3'
 status: DRAFT
 ---
 Axtarsaydım da tapmazdım belke. Heç bir folklor toplusunda rast gəlməmişdim. Amma bir gün... Elə bil sorağındayammış.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=197'
 status: DRAFT
 ---
 Əyyubun arvadı Lətifə xanım səhər Ələsgərə zəng vurub demişdi ki, xörək yeməyə onlara gəlsin, düşbərə, qutab bişirəcək, Ələsgər də həmişəki kimi Lətifənin də'vətini qəbul edib getmişdi. Demək olar ki, Lətifənin sözünü heç vaxt yerə salmırdı. Onların bu qardaş-bacılığı çoxdan başlanmışdı. Ələsgər hələ yeniyetmə ikən Əyyubun məhəbbət məktublarını və Lətifənin cavablarını sevgililərə çatdırırdı. Lətifə o vaxtları tez-tez yada salıb Ələsgərlə zarafatlaşır, Əyyub isə heç vaxt bu barədə danışmırdı. Bəlkə Əyyub ona yüngüllük sayırdı, bəlkə də birdəfəlik unutmuşdu.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 58
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=329'
 status: DRAFT
 ---
 Mimiyə Şərq süjetləri ləzzət verirdi, Rəşidin yanında oturmuşdu, tərcümə olunduqca Mimi Rəşidə daha da yaxın və əziz olurdu. Rəşid böyük həvəslə «Kəmalüddövlə»ni fransızcaya (Miminin köməyi ilə) çevirirdi, hər gün səbirsizliklə tərcümə saatlarını gözləyir, Mimi gələndə sevinci yerə-göyə sığmırdı. Və bilmək çətin idi: Məhəmmədinmi eşq macəralarını çevirirdilər, yoxsa özləri az sevgi anlarını yaşayırdılar.

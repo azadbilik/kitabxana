@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 270
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=71'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=72'
 status: DRAFT
 ---
 “Vağzal artıq xeyli düzəlib. Gözləmə zalı təmir olunub, televizor qoyulub, yumşaq kreslolar düzülüb...”

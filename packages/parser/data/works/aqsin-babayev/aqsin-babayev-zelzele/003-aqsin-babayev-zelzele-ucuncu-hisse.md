@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=105450&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=105450&pno=65'
 status: DRAFT
 ---
 Zakir həyatının ən gözəl dəqiqələrini yaşayırdı. Hərdən ona elə gəlirdi ki, buruqlar meşəsi və burda tapdığı səadət, Gülşənə olan məhəbbəti, — bütün bunlar hamısı yuxudur. Birdən yuxudan ayılacaq və sevimli oyuncağını itirmiş balaca uşaq kimi ağlayacaq. Ancaq günlər keçdikcə Zakir görürdü ki, yox, bunların heç biri yuxu deyildi. Yuxu olan şey keçmişdə qalıb. Amma bu keçmişdəki yuxu gerçək yuxular kimi unudulan deyil. Zakirin keçmişi yadına düşəndə ürəyi göynəyirdi. Bə’zən tək qalanda saatlarla keçmişinin zülmətli döngələrində vurnuxur, çırpınır, ancaq bugünü ilə təsəlli tapırdı.

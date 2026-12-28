@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=500617&pno=25'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=500617&pno=26'
 status: DRAFT
 ---
 Məlum deyim var: dünyada öncə Söz yaranıb.

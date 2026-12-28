@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1904
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=13'
 status: DRAFT
 ---
 *Güllü və Fatma ikisi həmin evdə danışırlar*

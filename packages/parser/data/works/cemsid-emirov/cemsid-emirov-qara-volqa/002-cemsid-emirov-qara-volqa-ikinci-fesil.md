@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=575516&pno=4'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=575516&pno=40'
 status: DRAFT
 ---
 ### Palto oğruları

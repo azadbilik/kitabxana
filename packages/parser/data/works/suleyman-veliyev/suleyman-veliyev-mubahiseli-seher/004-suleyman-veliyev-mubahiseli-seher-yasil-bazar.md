@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=32'
 status: DRAFT
 ---
 Sila «Kontinental» mehmanxanasına yaxınlaşdıqda yoldaşı Vaskonu gördü, ayaq saxladı. Görüşdükdən sonra Vasko yavaşcadan dedi:

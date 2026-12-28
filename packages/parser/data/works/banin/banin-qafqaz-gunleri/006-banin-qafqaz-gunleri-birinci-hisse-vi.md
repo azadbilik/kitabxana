@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=42'
 status: DRAFT
 ---
 Əminənin bizimlə yaşadığı ilk ilin baharı tez gəldi. İlıq küləklər əsdi, sərçələrin civiltisi ara vermədi, tumurcuqlar çiçək açdı. Fəslin dəyişməsi ilə yerdəyişmə, gəzinti məsələsi də ortaya çıxırdı. Bu məsələdə də dəyişiklik baş verirdi. Əminə hər yayı bağ evinə yığışan ailəyə qoşulmaq istəmirdi. Bütün evi alt-üst eləyən bibim uşaqları ilə, həyət-bacanı dol- 81 duran bit-birəli kasıb qohumlarla, qısqanc qayınlar və dedi-qoduçu baldızlarla bir yerdə qala bilməzdi. O, Fransaya getmək istəyirdi, amma razı olmadılar. Çox söz-söhbətdən sonra atam qərara gəldi ki, Şimali Qafqazın mədən sularına, o tərəflərin ən gözəl şəhəri sayılan Kislavodska gedəcəyik. Babam – anamın atası oradakı villalardan birini bizim ixtiyarımıza verirdi. Bu lap sərfəli idi, çünki atam yanımızda olmayanda da biz öz evimizdə arxayın yaşayacaqdıq. Belə şəhərlərin mehmanxanalarında xoşqılıq qadınları və uşaqları nəzarətsiz qoymaq olmazdı.

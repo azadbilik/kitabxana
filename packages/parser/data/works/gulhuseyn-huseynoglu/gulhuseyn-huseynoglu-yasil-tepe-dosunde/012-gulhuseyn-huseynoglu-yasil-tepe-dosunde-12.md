@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=216'
 status: DRAFT
 ---
 Bir neçə yerdən uçulmuş səngərdə döyüşçülər ciddi məşğul idilər. Qarşıda kənd görünürdü. Azər əlində durbin irəli baxırdı. Mariya Vasilyevnanın evini tapanda dayandı. Diqqətlə baxdı. Bu zaman bir döyüşçü Azərə yaxınlaşıb:

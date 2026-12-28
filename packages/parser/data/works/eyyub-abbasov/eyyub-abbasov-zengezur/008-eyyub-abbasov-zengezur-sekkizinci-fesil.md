@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=62'
 status: DRAFT
 ---
 Payızdı. Havalar soyumuşdu. Həyət bağçalarındakı qızıl güllər, köyşənlərdəki, çəmənlərdəki yaşıl otlar, əlvan gül-çiçəklər çoxdan saralıb solmuşdu. Həməsür, qoyungözü və başqa meyvəli kollar yarpaqlarını töküb çılpaqlaşmışdı. Həmişə göy zəmilərin arasında ötən bildirçinlərin, torağayların şən səsləri artıq kəsilmişdi. Bir sözlə, kəndə, köyşənə sanki bir ələm çökmüşdü.

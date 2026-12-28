@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=46'
 status: DRAFT
 ---
 Kislovodsk gözəl şəhər idi, ətrafındakı mənzərə adamı valeh edirdi. Yaşıl çəmənliklər, sarmaşıq basmış kölgəli ağaclar mənə ləzzət verirdi. Kölgəliklərin və evin rütubəti Bakının quru havasına öyrənmiş bədənimə yayılırdı. Qafqaz dağlarının qarlı təpələri, hava açıq olanda uzaqdan görünən məğrur Eldar dağları məni əlçatmaz xəyal aləminə çağırırdı.

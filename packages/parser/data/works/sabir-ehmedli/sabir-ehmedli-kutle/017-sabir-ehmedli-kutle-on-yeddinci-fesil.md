@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=123'
 status: DRAFT
 ---
 Baksovet qabağı, yeraltı nəqliyyat dayanacağına qoşun-qoşun girib çıxırdılar. Metro dayanacaqlarının çoxu, bağlanmışdı.

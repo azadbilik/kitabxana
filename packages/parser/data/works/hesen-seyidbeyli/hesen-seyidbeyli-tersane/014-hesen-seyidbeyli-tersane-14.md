@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=275'
 status: DRAFT
 ---
 Bu dəfə onlar dağüstü parkda görüşdülər. Hal-əhval tutub, gəzə-gəzə parkın lap qurtaracağına qalxdılar. On illərlə şiddətli Bakı küləyinin döyüb çopurlaşdırdığı daş barıya söykənib, üfüqdən-üfüqə yayılmış topa-topa yaşıllıqlar içərisində ağaran nəhəng şəhəri seyr etdilər.

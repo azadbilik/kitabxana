@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=69'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=71'
 status: DRAFT
 ---
 Aşıq oy-oy ilandı,

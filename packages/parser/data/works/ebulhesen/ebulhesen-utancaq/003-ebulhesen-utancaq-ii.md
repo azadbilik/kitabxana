@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=5'
 status: DRAFT
 ---
 Bu, şəhərin ən yaxşı kababxanalarından biri idi. Dənizkənarı bulvarın ucqarında, seyrək ağaclar altında təzə ətdən çəkilən kababın iştah gətirən ətirli göy tüstüsü, günortadan başlayaraq axşama kimi, çoxlarını bura çəkib gətirərdi. Avtobusla, trolleybusla, taksi ilə, xüsusi maşınlarla bura hey bir ucdan kabab həvəsliləri axışıb gələr, kababxana dolar, boşalardı...

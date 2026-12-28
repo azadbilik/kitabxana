@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=259'
 status: DRAFT
 ---
 Uzaq səfərdən sonra Ələsgər həmişəki kimi səssiz-səmirsiz gəlib evə axşam çatmışdı. Görmüşdü ki, qapıdakı «Şəkixanova M.» yazısını və ikinci zəngin düyməsini çıxarıblar. Dəhlizə girən kimi Ələsgərə mə’lum oldu ki, Məsmə bu mənzildən köçüb gedib. Məsmənin boş otağına heç gözünün ucu ilə də baxmadı. Öz otağının tozunu alıb havasını dəyişdi. Yerbəyer olandan sonra, bu vaxta qədər yığılmış qəzetləri nəzərdən keçirdi. Gecə saat birə yaxın yuxuya getdi və tezdən, həmişəki kimi, zavoda yollandı.

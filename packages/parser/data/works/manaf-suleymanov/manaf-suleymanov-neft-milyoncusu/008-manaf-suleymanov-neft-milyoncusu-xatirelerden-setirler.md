@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=74'
 status: DRAFT
 ---
 Mən, Usubova Gövhər İsmayıl qızı Salahlı kəndində anadan olmuşam. Qazax rayonunda. Lap uşaq ikən ata-anamı itirmişəm. Yeddi yaşa qədər dayım saxlayıb. Sonra H. Z. A. Tağıyevin qız məktəbinə müftə qəbul etdilər. Belə qızlar çox idi. Hətta, məndən böyük bacım da bu məktəbdə pulsuz oxudu. Ən kasıb uşaqlar qəbul olunurdu.

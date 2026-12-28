@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1904
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=21'
 status: DRAFT
 ---
 *Vaqe olur. Musanın evində. Musa dəmlənmiş samavarı evin aşağı tərəfində qoyub, qabağına bir tərəfdə iki ədəd qənddan içində şəkərlə qoyulub, o biri tərəfdə podnosda stəkanlar qoyulub və Musa dizi üstə oturub stəkan, nəlbəki yuyur, dəsmal ilə silir, və həm də öz-özünə danışır.*

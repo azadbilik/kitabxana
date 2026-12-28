@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=34'
 status: DRAFT
 ---
 1499-cu ilin baharı idi. Ərdəbil şəhərinin işgüzar günlərinin birində «Açıq qapı» bazarında qızğın alver gedirdi. Arı pətəyinə bənzəyən bazarda ticarət adamların başını elə qatmışdı ki, elə bil bütün dünyanı unutmuşdular. Qırmızı kərpicdən tikilmiş «Açıq qapı» şəhərin yeganə üstüaçıq bazarı idi. Buna görə də bura «yay bazarı» da deyirdilər.

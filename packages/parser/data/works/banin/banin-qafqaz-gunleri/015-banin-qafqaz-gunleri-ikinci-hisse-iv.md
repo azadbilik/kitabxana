@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=82'
 status: DRAFT
 ---
 Sentyabrın birinə yaxın şəhərə qayıtdıq. Hava yaydakından da isti idi. Şəhərə qüssə ilə qayıdırdıq; hamımız yaxşı bilirdik ki, evimiz birdəfəlik əlimizdən çıxıb.

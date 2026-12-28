@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=134'
 status: DRAFT
 ---
 Əlihüseyn Çaylıyevin də Əhmədi bərk könlü istəyirdi. Axı, bir ay əvvəl rayonda xəstəxanada gördüyü idi. Bir neçə dəfə də telefonla danışırdılar. Ondan sonra dostuna zəng eləməyə üzü gəlmirdi. Nə üzlə zəng eləyəcəkdi. Bu vaxta kimi susub durmasına necə bəraət qazandıracaqdı? O, dostuna xəbər verməli idi ki, başladığı iş yarımçıq qalıb, raportla eləcə yerində quruyub qalıb, onları tərpədmək üçün şəxsən Əhmədin ona möhkəm təkan verməsi lazımdır? Qışda müşavirəyə gəlmədiyinin səbəbi isə bu idi ki, orada qalxıb rəisləri Rəfiyev haqqında bildiklərini, raportda yazdıqların hamısını açıq ortalığa tökəcəyindən ehtiyyat edirdi.

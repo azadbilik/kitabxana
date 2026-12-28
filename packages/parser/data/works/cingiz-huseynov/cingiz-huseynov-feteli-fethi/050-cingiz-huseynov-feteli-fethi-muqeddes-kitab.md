@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 50
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=285'
 status: DRAFT
 ---
 İndi sənə kimdən deyim — Həsən ibn Məhəmməd Büzürk Ümid İsmailidən ki, Əla-Zikrihissəlam ləqəbi ilə məşhurdur və islamda protestantizm, — deyəsən, bu sözə izahat vermişdim, — məzhəbini icad etmişdir.

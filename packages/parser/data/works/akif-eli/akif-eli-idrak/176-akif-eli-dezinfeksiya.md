@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 176
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=50'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=51'
 status: DRAFT
 ---
 Yumşaq oturacaqlı rahat ekspress avtobusu Moskva-Domodedovo marşrutu ilə şütüyürdü. Yolun yarısında qəflətən yağış yağmağa başladı. Bir azdan dolu tökdü. Pəncərələrin nəfəsliyindən sərnişinlərin üstünə yağış çilədi. Dolu şiddətləndiyindən bütün pəncərələri bərk-bərk bağladılar. Amma üstdəki nəfəslikdən yağış avtobusun içinə axırdı. Adamlar plaş, pencək, çanta, qəzet-jurnal çıxarıb başlarına tutdular. Çətir açan da oldu...

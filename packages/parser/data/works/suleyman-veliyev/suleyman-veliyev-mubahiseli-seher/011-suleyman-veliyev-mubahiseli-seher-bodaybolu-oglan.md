@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=64'
 status: DRAFT
 ---
 Əsirləri müxtəlif qatarda, müxtəlif vaxtda olsa da eyni yolla, amansız Almaniya torpağına gətirmişdilər. Yoxsa Aslan yoldaşlarının çoxu ilə görüşə bilərdimi? Bu da bir növ xoşbəxtlik idi.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=85'
 status: DRAFT
 ---
 Payızın oğlan çağı idi, üzü qışa gedirdi. Ağacları sarı, qırmızı şamlar yanan qəndillərə göndərmiş meyvələr yığılmışdı. Bəhərli ağacların yarpaqları tamam tökülmüş, o biri ağaclara da xəzan əl gəzdirmişdi. Solan yarpaqlar ağacları sarı-qırmızı alov dilləri kimi yalamağa başlamışdı. Yun yorğan-döşək çamaxatanlardan endirilmişdi. Güvə dəyməsin deyə içinə tütün, yovşan yığılıb, yazmaçalı torbalara tikilmiş qış paltarları çıxarılıb havaya verilmişdi. Otaqlarda varlı-varına görə kürsü qurulmuş, manqal, kürə səhmanlanmışdı. Qış azuqəsi üçün bir neçə aylıq lavaş yapılıb kəndilərə yığılmışdı. Bir neçə qoyun-dana kəsilib qovrulmuş, küplərə yığılmış, üstünə yağ dağ edilib közdirilmişdi. Yarma çəkilmiş, əriştə kəsilmiş, qurut qurudulmuş, düyüdən, lobya-noxuddan nə varsa arıdılmışdı. Küçə-bazardan gediş-gəliş azalmışdı. Uşaq-muşaq ayağı bağ-bağçadan yığılmış, quşların da səsi kəsilmişdi.

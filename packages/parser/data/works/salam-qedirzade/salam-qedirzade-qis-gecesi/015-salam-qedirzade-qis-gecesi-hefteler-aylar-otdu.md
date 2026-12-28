@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=49'
 status: DRAFT
 ---
 Adil Moskvaya gedəndən sonra Ceyran uzun zaman onu ürəyindən silib ata bilmədi. Qız darıxır, qiymətli bir şey itirmiş kimi həmişə düşüncəli gəzirdi. Bunu ata-anası da duymuşdu. Ceyran bu çətin vəziyyətdən çıxmaq üçün işə girməyi qərara aldı. Muzeydə rəsm eksponatları üzrə mə’lumatçı oldu.

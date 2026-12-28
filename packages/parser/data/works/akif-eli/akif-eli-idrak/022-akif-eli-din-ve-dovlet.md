@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=11'
 status: DRAFT
 ---
 Din insanların psixikasına, hissiyyat aləminə təsir edir. Ona görə də uğur qazanır. Min ildir var.

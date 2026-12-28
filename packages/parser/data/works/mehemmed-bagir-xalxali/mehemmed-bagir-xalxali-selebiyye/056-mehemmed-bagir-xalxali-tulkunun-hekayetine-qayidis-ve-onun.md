@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 56
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=54'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=29'
 status: DRAFT
 ---
 Qərəz tülkü zibəs gəzdi, dolandı,

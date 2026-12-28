@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=15'
 status: DRAFT
 ---
 Teymurun xəstəliyi altı aya yaxın çəkdi. Qolunun gipsini çoxdan çıxarmışdılar. Qolu sağalmışdı, amma sümüyü bir qədər əyri bitmişdi. Çünki qəlpə onun sümüklərini dirsək yerindən xınçım-xınçım etmişdi. Buna görə də indi sağ qolunun hərəkətləri bir qədər məhdud idi. Beyninin tərpənməsinə gəldikdə isə tamam sağalmamışdı. Ancaq tez-tez keçirdiyi şiddətli başağrısı və ürəkbulanması halları tamam azalmışdı. Cavahir onu, arabir, günəşli havalarda gəzməyə də çıxarırdı. Körpə vaxtlarında olduğu kimi, elə bil ona yerimək öyrədirdi. «Burda dayan, əlini mənə ver, bala, burdan asta keç, bax belə». Teymur da anasına itaət edirdi.

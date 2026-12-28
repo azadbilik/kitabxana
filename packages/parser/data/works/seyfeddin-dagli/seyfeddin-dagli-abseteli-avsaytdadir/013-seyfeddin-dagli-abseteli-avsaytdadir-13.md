@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=78'
 status: DRAFT
 ---
 Yenə mə'dəndə avral sayağı bir canlanma nəzərə çarpırdı. Yenə Bağırın dəstəsi öz işini vaxtından əvvəl qurtarmışdı. Yenə Absətəli ilə Şahtağıdan savayı briqadanın bütün üzvləri idarə qabağında durmuş xüsusi avtobusa tələsirdi... Bəli, bu gün yenə «Neftçi» Bakıda növbəti futbol yarışı keçirirdi.

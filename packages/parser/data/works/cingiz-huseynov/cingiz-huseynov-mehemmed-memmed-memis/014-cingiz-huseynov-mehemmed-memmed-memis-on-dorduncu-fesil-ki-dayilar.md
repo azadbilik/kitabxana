@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=43'
 status: DRAFT
 ---
 Məmiş evə gəlib gördü ki, Hüsniyyənin qapı-pəncərələri bağlıdır. Demə, dünən səhər hüsniyyə arxasına adam salmışdı ki, o da Məmişi, neçə deyərlər. Buzovna qatarına mindirib qayıtmışdı. Belə çıxırdı ki, Məmiş şikayətə getməyib, bu gün isə bazar günü, sabah Məmiş gözlənilməz hərəkətə yol verə bilər, odur ki, səhər tezdən qapısını heybət kəsdi.

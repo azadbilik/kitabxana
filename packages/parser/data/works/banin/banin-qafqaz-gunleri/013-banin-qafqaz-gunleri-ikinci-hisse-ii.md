@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=71'
 status: DRAFT
 ---
 Bağımızı görəndə çox sevindim. Bağbanlar hələ də işləyir, ağaclara qulluq edirdilər. Bizim var-yoxdan çıxmağımızı, əmək haqqı almayacaqlarını bilsələr də, keçmişdəki kimi çalışır, bağdakı evlərində yaşayırdılar. İnqilabdan heç bir ziyan çəkməmiş quzular böyüyür, dirrikdəki kartof ləkləri yaşıllaşırdı. Müxtəlif çiçəklər, xüsusən yasəmənlər də əvvəlki kimi ətir saçır, həyəti, lap otaqları da xoş ətirlə doldururdu. Hər şey əvvəlki kimi idi. Bu yay da elə əvvəlkilərə bənzəyə bilərdi – elə bil, heç nə dəyişməmişdi. Mavi, təmiz səmaya inqilabların dəxli olmur. Dəniz həmişəki maviliyi ilə göz oxşayır, torpaq da həmişəki kimi bar verirdi. Təbiətin bu dəyişməzliyi ilə bizim dəyişmiş güzəranımız arasındakı ziddiyyət mənə melanxolik bir ovqat gətirmişdi. Həyatın daimi, insan ömrününsə qısa, dəyişkən olduğunu duymağa başlamışdım və bu fikir mənə çox ağır gəlirdi.

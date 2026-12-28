@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=20'
 status: DRAFT
 ---
 Çağla xatunun qəsdini heç kəs başa düşməsə də Tümən qarı göydə anladı. Çağla xatun atını irəli sürdü. İgidləri yarıb Alptəkinə yaxınlaşdı. Atını onunla döş-döşə, çınaq-çınağa sürürdü. Arvada baxıb gülümsəyən cavanlar, ona hörmətlə yol verir, öz aralarında xısın-xısın pıçıldaşırdılar.

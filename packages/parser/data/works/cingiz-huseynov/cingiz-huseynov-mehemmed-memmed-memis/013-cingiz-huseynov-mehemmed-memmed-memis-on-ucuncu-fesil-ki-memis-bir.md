@@ -12,7 +12,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=40'
 status: DRAFT
 ---
 Məmiş tezdən, adət elədiyi kimi, durdu və tez geyinib çıxdı. Elə çıxdı ki, sanasan dayıları pusquda durublar.

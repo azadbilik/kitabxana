@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 63
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=95'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=110'
 status: DRAFT
 ---
 Qəm bayğusu ki, könlümü viranə zənn edər

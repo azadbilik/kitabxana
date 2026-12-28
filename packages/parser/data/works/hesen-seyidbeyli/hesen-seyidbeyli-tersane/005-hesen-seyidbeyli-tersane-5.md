@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=184'
 status: DRAFT
 ---
 Bayıl tərəfdəki dağüstü küçələrdən birində, otuzuncu illərdə tikilmiş dördmərtəbəli açıq bozumtul binanın qarşısında bir qız dayandı. Boyu o qədər də uca deyildi. Ancaq zərif, mütənasib qaməti, təmiz, səliqəli geyimi onun bütün görkəminə xoşagələn bir vəhdət bəxş edir və bu bütövlük, bu saflıq sanki qızı ucaldırdı. Əyninə yüngül ağ palto geymiş bu qız Lalə Səmədzadə idi.

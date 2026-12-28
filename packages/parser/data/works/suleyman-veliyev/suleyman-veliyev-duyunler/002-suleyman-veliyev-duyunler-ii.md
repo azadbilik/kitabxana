@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=137'
 status: DRAFT
 ---
 Başqa vilayətdən qayıdan adam öz doğma yurdunun qədir-qiymətini daha çox bilir, xüsusən, soyuq yerdən isti yerə gələn. Bakıda payız fəslində də günəş adamları qızdırır, xumarlandırır. Həyətlərdə ağac kölgəsində bir-birlərini qova-qova oynaşan uşaqlar istidən tərləyir.

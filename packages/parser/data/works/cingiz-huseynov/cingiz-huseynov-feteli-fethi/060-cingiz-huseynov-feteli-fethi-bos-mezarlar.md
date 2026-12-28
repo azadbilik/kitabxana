@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 60
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=341'
 status: DRAFT
 ---
 «Hə, Meçislav, Poloniya qiyamçısı!.. «Şəhərin mərkəz meydanında, — Fətəliyə qiyamdan danışırdı, — sizin dar ağacından asılan beş ikidinizin şərəfinə beş qəbir qazdıq, beş tabut basdırdıq, məzarlar üzərində nitqlər söylədik!..» boş məzarların qəribə adları vardır, ef də var içində, hə! Deyəsən belə adlanır: Kenotaf!.. «Və inqilab odunda belə bir şüar yarandı: «Bizim və sizin azadlığımız uğrunda!» Otuz ildən sonra inqilab bir də təkrar oldu. Və yenə də qan içində boğdular, nə qədər adam e’dam olundu!.. Həsəddən şovinizm doğdu, şovinizmdən isə nifrət: «Varşava xainliyi?! Qudurğanlıq?! Konstitusiyaları ola-ola yenə də narazıdırlar?!» Belə sözlər haqqımızda çox deyildi!..»

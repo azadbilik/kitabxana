@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=14'
 status: DRAFT
 ---
 Doğrudan da, Şahin bir-iki gün vaxtında məktəbə gedib, vaxtında da evə qayıtdı. Bu gecələri o, televizorun qabağından qalxmırdı, dalğaları dəyişib sevgiyə, məhəbbətə dair nə göstərilir, nə oxunur, çalınır, danışılırdısa, hamısını səssiz-səmirsiz dinləyirdi. Kəklik ona kinoya getməyi təklif edirdisə də o, papirosu götürdüyünə görə incidiyi üçün bircə kəlmə "yox" deyirdi. Anası onun danışmasını gözləyirdi. Amma o susurdu. Ana bundan ötəri bilmirdi Şahini qınasın, yoxsa əri ilə özünü qınasın. Lap kiçiklikdən bu uşaqlar susmağa adət etməmişdilərmi? "Böyük yanında danışma, evə qonaq gələndə ya bir yana qonaq gedəndə diluzunluq, əluzunluq eləmə!". Belə tərbiyə alan oğlu indi susurdu. Kəklik bəzən özünə təsəlli verirdi... Nə olar, qoy sussun! Evə gəlir ki...

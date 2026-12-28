@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 27
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=97'
 status: DRAFT
 ---
 İndi o vaxtdan xeyli keçirdi. O qarlı qış gecəsindən sonra qırmızı kirəmidli evdə həyat tamam başqa cür başlamışdı.

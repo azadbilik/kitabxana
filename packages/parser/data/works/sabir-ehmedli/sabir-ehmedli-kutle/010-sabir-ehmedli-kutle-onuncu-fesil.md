@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=73'
 status: DRAFT
 ---
 Oğlança gəldi, mənim qardaşım oğlu anestezioloq!.. Qapını ehmalca tıqqıldatdı, guya anlayırdı, içəridə iş gedir. Amma yamanca duyandı yazı-pozunu. Zövq sanmaq olarmı, iste’dad sanmaq olarmı belə duyğulu yaşamağı, bilmirəm. Hər halda, bizim əlimizdə tutduğumuz iş, bu yöndə söhbətlərdə görmüşəm, hər şeyi dərindən alır.

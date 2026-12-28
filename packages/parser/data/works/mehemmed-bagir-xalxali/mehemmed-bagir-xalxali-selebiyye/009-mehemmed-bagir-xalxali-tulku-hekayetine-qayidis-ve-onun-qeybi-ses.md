@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=14'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=9'
 status: DRAFT
 ---
 Xülasə tülkü gördü yoxdu çarə,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=170'
 status: DRAFT
 ---
 Nəcibənin əlli yaşı vardı. Ancaq vaxtından əvvəl qocalmışdı. Astma xəstəliyi ona əziyyət verirdi. Yolu ağır-ağır gedir, öskürəyi tutanda rəngi qaralır, gözləri hədəqəsindən çıxır, sifətini dəhşətli ifadə bürüyürdü. Döşünü dələn sancı bütün vücudunu sarsıdırdı. Vaxtilə gözəl, üzügülər olan bu qadını xəstəlik zəif qarıya çevirmişdi. O, çox vaxt yatağından dura bilmirdi, qəlbinin döyünməsini qüssə və qorxu ilə dinləyirdi. Hər zaman ona elə gəlirdi ki, ölümlə əlbəyaxadadır.

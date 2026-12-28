@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=91'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=180'
 status: DRAFT
 ---
 – Bəli, ehtiyacın üzü qara olsun, gör o, insanların başına nə müsibətlər gətirir!—deyə təbrizli dostum dərindən ah çəkdi:—Bu gecə Gəcil qapısında eşitdiyimiz həmin «Cında qızı» mahnısı o kədərli tarixçənin yadigarıdır...

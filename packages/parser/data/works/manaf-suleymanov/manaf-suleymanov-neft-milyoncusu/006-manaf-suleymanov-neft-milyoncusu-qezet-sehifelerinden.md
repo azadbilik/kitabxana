@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=72'
 status: DRAFT
 ---
 «Kaspi», 4 may 1986, № 95.

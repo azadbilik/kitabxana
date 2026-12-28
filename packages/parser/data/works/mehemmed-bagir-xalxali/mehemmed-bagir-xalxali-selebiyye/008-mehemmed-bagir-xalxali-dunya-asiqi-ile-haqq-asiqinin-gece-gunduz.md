@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=12'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=8'
 status: DRAFT
 ---
 Bəli, məşuqədən eşq əhli doymaz,

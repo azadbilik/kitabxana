@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=50'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=70'
 status: DRAFT
 ---
 *«Təbi coşa gəldi, aldı sazı...»*

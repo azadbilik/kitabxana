@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=147'
 status: DRAFT
 ---
 Yaşıl teatr onların fərəh mənbəyinə çevrilməkdə idi. Şəhərin ən qəşəng, ehtişamlı mədəniyyət mərkəzlərindən biri onların məhəlləsində qurulurdu. Bu, küçənin, məhəllənin adını sözsüz qaldıracaqdı. Axşamlar böyük şəhərin zinəti sayılan həşəmətli ailələr, adlı-sanlılar, ziyalılar, qonaqlar buraya təşrif gətirəcəkdi. Məşhur artistlər, başqa respublikalardan və xaricdən gəlmiş sənətkarlar yəqin ki, buranı seçəcəkdilər. Onları görmək həyət sakinlərinə hər axşam müyəssər olacaqdı. Bünövrəsindən, yerliyindən görünürdü ki, bu tamam özgə cildə tikiləcək. Tamaşa salonunun pilləoturacaqları küçəyədək qaldırılacaqdı. Əgər onlar hər axşam salona girib kütlə ilə birgə tamaşaya baxmaq istəməsələr, buna vaxt çatmasa, onda küçədə dayanıb səhnədə cərəyan edən əhvalatı görəcəkdilər. Belə baxmağın üstünlüyü onda idi ki, istəyirsən dayan, istəyirsən gəzin, tum çırtla, söhbət elə. Bir sözlə sərbəstsən, tamaşa xoşuna gəlməsə, istədiyin dəqiqədə üz döndərib gedərsən. Sərbəstlik Gənşər küçədəkilərin başdan-binadan asudəliyə öyrəşmiş təbiətinə babdı. Beləliklə, açıq teatr hələ özülündən onların dimağını oxşayıb razılıq doğururdu.

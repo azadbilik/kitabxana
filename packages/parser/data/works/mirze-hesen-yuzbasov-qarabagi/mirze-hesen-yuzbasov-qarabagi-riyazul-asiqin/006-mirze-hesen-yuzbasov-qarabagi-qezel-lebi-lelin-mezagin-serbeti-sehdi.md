@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=212'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=106'
 status: DRAFT
 ---
 Ləbi-ləlin məzağın şərbəti-şəhdi-şəkər verməz,

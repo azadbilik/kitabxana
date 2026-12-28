@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=7'
 status: DRAFT
 ---
 Bu dünya, ey oğul, ey Bülməali,

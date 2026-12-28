@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=109'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=55'
 status: DRAFT
 ---
 Yetib məktubun, ey şair, məni-məhzuni-bimarə,

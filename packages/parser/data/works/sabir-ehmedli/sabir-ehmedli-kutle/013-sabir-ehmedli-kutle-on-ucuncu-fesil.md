@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=93'
 status: DRAFT
 ---
 – Adaş müəllim, sən mənə denən görüm, o gecə sən Meydanda qaldın, onda ayın neçəsiydi?

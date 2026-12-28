@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 54
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=52'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=28'
 status: DRAFT
 ---
 Bəli, canım, əzizim, olma mədhuş,

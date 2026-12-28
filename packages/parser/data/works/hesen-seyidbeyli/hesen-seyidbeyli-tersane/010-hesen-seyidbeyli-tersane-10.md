@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=230'
 status: DRAFT
 ---
 Əyyub bir müddət gözlərinə inana bilmədi. Tərlan Mehdiyev onun iş otağına gəlmişdi. Nədənsə bu dəfə gülümsəmirdi. Gözlərində istehza da yoxdu.

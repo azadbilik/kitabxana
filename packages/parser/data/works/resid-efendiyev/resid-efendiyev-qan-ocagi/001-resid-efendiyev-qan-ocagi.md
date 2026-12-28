@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1904
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=11'
 status: DRAFT
 ---
 *Beş məclisli məzhəkə*

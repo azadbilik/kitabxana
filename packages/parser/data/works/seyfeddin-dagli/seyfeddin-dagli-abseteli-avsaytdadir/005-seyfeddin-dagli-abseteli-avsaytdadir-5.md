@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=53'
 status: DRAFT
 ---
 Kənçümovla söhbətindən bir neçə gün sonra, Absətəlinin işlədiyi briqada üzvləri sanki avralda idilər. Səhərdən hamı haraya isə tələsirdi. İşçilər bir işi görüb qurtaran kimi Bağır briqadir ikinci tapşırıq verir, gah oraya, gah buraya qaçaraq, briqada üzvlərini tələsdirirdi:

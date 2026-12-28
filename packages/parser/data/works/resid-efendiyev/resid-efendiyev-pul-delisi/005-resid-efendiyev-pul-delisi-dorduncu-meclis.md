@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1918
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=48'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=64'
 status: DRAFT
 ---
 *Vaqe olur bəzənmiş, düzəlmiş gəlin otağında, güzgülər, lampalar, pərdələr, zərli stullar, divanlar, bəzənmiş tualet stolu hər tərəfdə zinət, cəlal, büsat ilə düzülüb—qoyulmuşdur. Bir tərəfdə gəlin paltarlarını geyib, cəmi daş-qaşları bəzənib Sitarə oturubdur, bəy paltarlarını geyinib İbrahim də ayaq üstə gəzinir.*

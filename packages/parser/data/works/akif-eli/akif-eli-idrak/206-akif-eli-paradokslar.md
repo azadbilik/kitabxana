@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 206
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=60'
 status: DRAFT
 ---
 * Makromühitə atılmış mikroşəxsiyyətin ucalığı.

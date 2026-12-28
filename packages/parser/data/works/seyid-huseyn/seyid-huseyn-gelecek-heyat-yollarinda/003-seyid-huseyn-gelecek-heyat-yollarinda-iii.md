@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=36'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=43'
 status: DRAFT
 ---
 Yay tətili bitdi. Məktəblər açılıb dərslər başlandıqda, görüşmək üçün söz verdiyimə baxmayaraq, ümid edirdim ki, yenə əvvəlki kimi, Mirzə Fətəli küçəsində Ceyranla üz-üzə gələ bilərəm. Bu mənim təsəvvürüm idi. Həqiqətdə isə onu bir daha görə bilmədim. Bir neçə ay ara-sıra onu xatırladım. Bəzən onun barəsində düşünər, hətta onu qəribsədiyim anlar belə olurdu. O, cəsur, mətin, qəhrəman bir qadın idi. Onda dediyini yapa biləcək bir əzm və iradə var idi. Onun məktəb yolu üzərində görünməməsi mənə başqa dürlü təsir edirdi. Belə bir nəticə çıxarırdım ki, o artıq oxumaq fikrindən daşınmış, həyat onu başqa bir yola intixab etməyə məcbur etmişdir. Çox sevdiyi, onun üçün səmimi göz yaşları tökdüyü uşağının məhəbbəti, onun qəlbində rəqibi bulunan qadına qarşı bəslədiyi intiqam hissini  çıxarmışdı. O, səadətini artıq Eldarın şəxsiyyətində deyil, başqa birisinin vücudunda görmək istəmiş də ərə getmişdir...

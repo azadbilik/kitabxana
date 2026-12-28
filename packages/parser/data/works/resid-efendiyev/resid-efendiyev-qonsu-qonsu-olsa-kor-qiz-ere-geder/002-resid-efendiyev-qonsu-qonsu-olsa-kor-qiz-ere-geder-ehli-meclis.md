@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1913
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=27'
 status: DRAFT
 ---
 *Xoca Gəspər — Ağ bığ erməni.*

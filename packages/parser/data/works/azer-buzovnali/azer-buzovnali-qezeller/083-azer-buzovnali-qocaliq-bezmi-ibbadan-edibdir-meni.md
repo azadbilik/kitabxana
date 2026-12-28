@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 83
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=95'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=115'
 status: DRAFT
 ---
 Qocalıq bəzmi ibbadan edibdir məni

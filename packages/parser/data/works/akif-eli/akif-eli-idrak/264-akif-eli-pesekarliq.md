@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 264
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=70'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=71'
 status: DRAFT
 ---
 Ofisiant pulun 68 qəpik qalığını qaytarmamaq üçün stolun ətrafında böyük şövqlə yalmanırdı.

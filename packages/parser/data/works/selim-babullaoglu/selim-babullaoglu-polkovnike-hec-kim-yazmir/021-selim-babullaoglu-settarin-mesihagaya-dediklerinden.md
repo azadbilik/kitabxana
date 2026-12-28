@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=79'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=40'
 status: DRAFT
 ---
 Öləndən sonra adamdan şəkillər və xatirələr qalır,

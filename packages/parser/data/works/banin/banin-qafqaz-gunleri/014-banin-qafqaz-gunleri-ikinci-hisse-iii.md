@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=76'
 status: DRAFT
 ---
 Bir gün Mariya Nikolayevna (müəllimənin adı belə idi) Gülnarla mənə yanaşıb, təntənəli səslə dedi:

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 75
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=71'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=37'
 status: DRAFT
 ---
 Xülasə tülkü çıxdı dağ başına,

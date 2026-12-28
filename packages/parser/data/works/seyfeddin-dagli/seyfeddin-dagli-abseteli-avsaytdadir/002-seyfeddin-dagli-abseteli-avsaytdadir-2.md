@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=44'
 status: DRAFT
 ---
 Absətəli on il olardı ki, evlənmişdi. Arvadı Suğraxanımla müştərək ailə həyatının birinci yarısını kənddə keçirmiş, ikinci yarısına qədəm qoyanda Bakıya köçmüşdülər. Külqulu adlı bir oğulları da vardı. Ancaq, şəhərdə yaşadıqları bu beş ildə kişi bircə dəfə də arvadını özü ilə bayıra çıxarmamış, gəzməyə, teatra, kinoya aparmamışdı.

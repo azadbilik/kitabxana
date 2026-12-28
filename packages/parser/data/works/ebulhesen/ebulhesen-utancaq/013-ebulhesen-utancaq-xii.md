@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=45'
 status: DRAFT
 ---
 Maya güman edirdi ki, Ağagüldən bir xeyli pul alacaq, uşağı hökmən yox edəcəkdi. Elə mənfur, iyrənc adamdan əmələ gələn uşaq nəyə, kimə lazım olacaqdı? Və pulu qoparmaq üçün Ağagülə vəd etmişdi ki, lazım olan vaxtı uşaq məsələsini əvvəl Nəsibəyə, sonra isə Şahinin özünə də deyəcəkdir. Belə ki, o, pulu sükut haqqı kimi almırdı. Pul ona bərk lazım olacaqdı, yeri gələndə o günahı əsl yiyəsinin üstünə də ata biləcəkdi və atacaqdı da. Hələ ki, ancaq Ağagüldən pul qoparmaq fikri ilə məşğul idi. Bu işdə utancaqlığa yol verməməyi qət etmişdi. Amma indiki dəqiqələrdə nə edəcəyini bilmirdi. Yuxarı çıxmaq istəmirdi, çünki bir də Şahinə, Nəsibəyə rast gəlməkdən qorxurdu. Qorxurdu ki, onları görüb əsəbiləşə, bəzi dramalarda olduğu kimi, lap elə izdiham içində Ağagül haqqında bildiklərini qışqıra-qışqıra deyib uşaq söhbətini də aça, sonra da Ağagülün ona pul vermək vədini də meydana qoya. Amma o, səhnədə deyildi, drama oynamırdı. Təmkinlə, səbrlə həyatın bu dolaşıq vəziyyətindən çıxmalıydı.

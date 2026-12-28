@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=34'
 status: DRAFT
 ---
 Həyatda ancaq son dəbdə bəzəkli paltarlar geymək və gəzmək arzusu ilə yaşayan qonşu qız qırmızı kirəmidli evə yenicə ayaq açmışdı. İndi o. dördüncü dəfə idi ki, bu evə gəlirdi. Qonşu qızla Diləfruzu dostlaşdıran onların evlərinin yaxınlığı yox, zövqlərinin yaxınlığı olmuşdu. Güvəc diyirlənib qapağını tapar, deyərlər.

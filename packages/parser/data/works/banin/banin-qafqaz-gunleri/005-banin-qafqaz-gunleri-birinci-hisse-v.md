@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=39'
 status: DRAFT
 ---
 Bağ evindən qayıdıb şəhərdəki təzə evimizə yığışıb, pis-yaxşı birtəhər yerbəyer olmuşduq ki, Moskvadan yeni mebel gəldi. Bu mebeli görəndən sonra Əminənin zövqünə pərəstişimiz həddini aşdı. Mebelin var-dövlət timsalı olan təmtərağı bir yana, orijinallığı adamı valeh edirdi. Bizim şərqli zövqümüzü oxşayan Mavritaniya üslubu, ağacdan yonulma gözəl naxış və haşiyələr salınmış gözəl və yaraşıqlı şkaflar, oymalı taxta hasara alınmış ensiz, uzun divarlar adamı valeh edirdi. Şərqli zövqünə görə divanlar geniş və yumşaq olmalı idi, amma bu təzə divanlar nə geniş, nə də yumşaq idi. Əksinə, bərk olduğundan üstündə rahatlanmaq olmurdu. Deməli Allahın hökmü belə imiş! Təzə döşənəcəkli salonun divarlarındakı naxışlar və gözoxşayan əlvan rənglərlə boyanmışdı. Həmin salon Alhambra sarayının salonlarına bənzədilmişdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=46'
 status: DRAFT
 ---
 – Yoldaşlar... Qardaşlar!.. Əzizlərim! — hansını desin. Xalqa necə müraciət etsin. İki günlük gəlişdən Adaş əmi anlamışdı, xitabət kürsüsünə çıxanın ilk sözündən çox şey asılıdı. Tutdu tutdu, tutmadı, eləcə ilk kəlmədən fitə basır, qulaq asmırdılar.

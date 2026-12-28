@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 58
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=17'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=18'
 status: DRAFT
 ---
 Pul - əsas yaşayış vasitəsidir. Onu əldə etmək hər adam üçün zəruri və maraqlıdır. Çünki pul hər yerdə hər zaman gərək olur.

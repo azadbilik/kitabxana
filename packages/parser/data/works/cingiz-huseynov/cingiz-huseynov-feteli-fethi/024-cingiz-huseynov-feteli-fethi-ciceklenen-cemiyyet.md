@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 24
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=148'
 status: DRAFT
 ---
 Və artıq Fətəli kontorka deyilən hündür stol almışdır, indi ayaq üstə və yaxud oturub işləmək həm rahat, həm də münasibdir, aldığı kağızlar — qalaq-qalaq qovluqlara yığılıb üst-üstə qalanmışdır, ağappaq rəngi ətrafa işıq saçır. Şam da var indi, gecələr işləmək mümkün olacaq, hətta — bəlkə lazım oldu, kim bilir? — ucunda dəmir qapağı olan uzun bir çubuq da almışdır, şamları söndürmək üçündür, halbuki bu işi ağacsız görmək olar: barmağını odun üstünə bas, yaxud üfürüb söndür; hanı Fətəlidə elə tuncdan qayrılmış və qızıl kimi ətrafa işıq saçan bahalı şamdanlar yaxud qəndillər ki, onları söndürmək üçün uzun ağac da lazım olsun (ucunda da kiçik qapaq)?.. Belə büllur çilçıraqları canişin Vorontsovun evində görmüşdü, — bu çilçıraqlar divar küzgülərində əks olunaraq geniş zalı işıqla doldurmuşdu; girdə güzgülərin çərçivələri də qızıl suyuna çəkilmişdi, üstündəki yapma naxışlar və mələklər hamının diqqətini cəlb edirdi.

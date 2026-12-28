@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=180'
 status: DRAFT
 ---
 Fitatla evləndikdən nəinki iki gün sonra, yox, heç on gündən sonra da Əhməd Bakıya getmədi. Çünki Şirmayı ilə zəngləşib onun yaxşılaşdığından arxayın olmuşdu. Ancaq Rəfiyev telefonla çağırdığı üçün tezliklə Bakıya getməli oldu.

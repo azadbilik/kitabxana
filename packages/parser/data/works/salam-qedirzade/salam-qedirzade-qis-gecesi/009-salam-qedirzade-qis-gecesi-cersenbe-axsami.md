@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=27'
 status: DRAFT
 ---
 Saat on birə işləyirdi. Axşam gəzintisinə çıxmış bakılıların ayağı hələ də küçələrdən kəsilmirdi. Hava mülayim və sakit idi. A bədirlənmişdi. Ulduzlar sayrışırdı. Evlərin açıq pəncərələrində küçələrə işıq səpələnirdi. Mağazaların bəzəkli vitrinlərində ha hündür binaların üstündə tez-tez yanı»-sənan əlvan işıqlar hələ uzaqdan diqqəti cəlb edirdi.

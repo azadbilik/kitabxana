@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=128'
 status: DRAFT
 ---
 Rəfiyev Sarxanı götürüb öz rayonlarına istehsalat idarəsinin sərəncamına göndərdi. Yola düşməmişdən onu kabinetinə çağırıb öyüd-nəsihət verməyi lazım bildi.

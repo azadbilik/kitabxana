@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=228'
 status: DRAFT
 ---
 Ucu-bucağı görünməyən çöllər. Yarpaqları tökülən yaşıl otlar. Günəşli hava, göy səma; çaylarda çimən adamlar... Belə bir mənzərəni cənub yerlərdə, Kür sahilində görmək olar. Bu çay heç vaxt tövrünü dəyişmədən tənbəl-tənbəl Xəzərə axır. Onun sahilində yaşayanlar mayla noyabr ayı arasında bir fərq qoymurlar.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 20
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=102'
 status: DRAFT
 ---
 Cəmilin dostu komissar, axır ki, atamın həbsxanadan çıxarılmasına nail oldu və dekabrın axırlarına yaxın atam evə qayıtdı. Onun həbsxanadan çıxacağı günü dəqiq bilmədiyimizdən qarşılamağa gedən olmamışdı. Doqquz ay həbsxanada qalandan sonra özü birbaş anasının yanına gəlmişdi. Nənəmlə qonşuluqda yaşayırdıq. Qohum qarılardan biri atamın qayıtması xəbərini bizə də çatdırdı.

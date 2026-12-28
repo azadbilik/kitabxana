@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=205'
 status: DRAFT
 ---
 İradə! Həsən və onun kimilərinin qarşısında dayana biləcək iradə Şəfada vardımı?!

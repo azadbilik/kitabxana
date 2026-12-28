@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=149'
 status: DRAFT
 ---
 Vasif Əli Bayramlıda avtobusdan düşüb rayon mərkəzinə tərəf getdi. Hava bürkü idi. Gün yay vaxtında olduğu kimi adamı yandırırdı. Küçə kənarlarında kölgə salacaq bir ağac belə görünmürdü. Evlər də birmərtəbəli idi. Günün istisindən yaxa qurtarmaq mümkün deyildi.

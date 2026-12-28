@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 59
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=339'
 status: DRAFT
 ---
 Nəyimə gərəkdir bu əzab-əziyyət? Özü də mənim bu yaşımda. İçərisi yanır, ey, çay gətir, ciyərim yandı!.. Özü deyib özü də eşidir. Yazmaqdan barmağı qabar bağlayıb, hey yazır və yazırdı, qabar yeri indi azca qızarıb şişmişdir, Fətəli bu yeri əli ilə sürtür, fikrində isə müxtəlif səhnələr canlanır, qafiyələr, sözlər, ifadələr, dialoqlar, — sözlər bir-birinə qarışmışdır; və qəribə qarmaqarışıq yuxular görür, bilmir həqiqətdirmi bütün bunlar, yoxsa rö’yadır: Namə’lum bir oğlan uşağı ilə gəzməyə çıxmışdır, uşaq sözünə baxmır, dəcəldir, hey can atır ki, Fətəlidən qaçsın, ətraf isə uçurumdur; necə oldusa uşaq əlindən çıxıb yüyürdü, Fətəli də onun ardınca, həyəcanlıdır, axı, uşağı ona tapşırıblar!.. Tutub əlindən bərk-bərk yapışır; kimdir bu uşaq? Nəvəsinə oxşamır, yad bir oğlandır, Fətəliyə tapşırıblar ki, diqqət yetirsin, gözdən qoymasın; aha, yadına düşdü: Yuxuda yad uşaq görən kəs tezliklə qəm-qüssəyə düçar olacaqdır, təzə düşmən qazanacaqdır.

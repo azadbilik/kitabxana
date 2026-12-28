@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=11'
 status: DRAFT
 ---
 Kəklik, böyük oğlu Şahini bu gecə çox gözlədi, nigaranlıqla gözlədi. İlk dəfə idi ki, Şahin evə gec gəlirdi. Buna görə də üzücü intizar ananı bir an belə dinc buraxmırdı.

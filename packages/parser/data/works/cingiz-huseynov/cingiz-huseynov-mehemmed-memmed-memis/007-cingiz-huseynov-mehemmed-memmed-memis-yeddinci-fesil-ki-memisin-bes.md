@@ -12,7 +12,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=24'
 status: DRAFT
 ---
 Yatağa girən kimi yuxu quyusuna düşdü. Ada yorğunluğu özünü göstərdi. Ən çox sonuncu iş günü. Çox əlləşməli oldular.

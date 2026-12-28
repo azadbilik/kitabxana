@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=34'
 status: DRAFT
 ---
 Son həftələrdə, son günlərdə Alptəkin hara çevrilirdisə qucağı Yolqutluqlu Ayməni görürdü. Çox vaxt elə buna görə də oğluna yaxınlaşıb, onu dindirə bilmirdi. Arabir yaxın yaşıdlarından birini göndərir, uşağı Ayməndən aldırıb kətirdir, dindirir, öpür, oynadırdı. Yolqutluq artıq süddən ayrılmış, döşüsüdlü dayələrini unutmuş, Aymənə isinişmişdi. Uşağın gülən, çağlayan, ilk sözləri deyən vaxtıydı. Aymən qız oğlançığazı uşaq diliylə dindirir, sözləri gülməli şəkildə deməsinə uğunub gedirdi. Uşağı atıb-tutur, şən səslə oxuyurdu:

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=27'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=14'
 status: DRAFT
 ---
 -Sən kimsən?

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 31
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=35'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=19'
 status: DRAFT
 ---
 Bəli, billah, qəzadan qaçmaq olmaz,

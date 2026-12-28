@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 28
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=181'
 status: DRAFT
 ---
 Bir aydan artıqdı ki, Baqrat ailəsini Köşəgölü yaylağına köçürmüşdü. Yaşıl çəmənlikdə, sərin bulağın yanında iki alaçıq tikdirmişdi. Birində özü ilə arvadı, o birində çobanlar, qulluqçular və Aşot yaşayırdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=26'
 status: DRAFT
 ---
 Arvadlar tələm-tələsik alaçıq qurdurdular. Aymən bir an Ayladan aralanmırdı. Aylanın ağrısı tutduğu hamıya mə’lum idi. Neçə gün idi ki, ayağı ağır gəlini düşərgələrdə yerişindən, hərəkətindən, rəng-ruyundan anlayırdılar bunu. Hamı onun çəkdiyi əziyyəti anlayır, ona acıyırdı. Amma qabaqdan qılınc kimi qış gəlirdi. Çarə yox idi. Uzun müddətə heç yerdə dayana bilməyəcəkdilər. Atlara, dəvələrə yem, karluqlar hesabına bir qədər də böyümüş tayfaya qışın ağır günlərində tanımadıqları yerlərdən keçib yararlı, münasib daldalanacaq tapmaq lazım idi. Odur ki, durmadan, ara vermədən gedirdilər.

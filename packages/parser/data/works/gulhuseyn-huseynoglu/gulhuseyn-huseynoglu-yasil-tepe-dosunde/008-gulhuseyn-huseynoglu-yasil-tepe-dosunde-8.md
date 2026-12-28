@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=211'
 status: DRAFT
 ---
 Gülsüm xala evin ortasında nimdər üstə diz çöküb dua edir, dodaqları arasında pıçıldayardı: «Allah, sən balamı xətabəladan qurtar, onun həyanı ol! Nəzərini üstündən əksik eləmə, allah!..»

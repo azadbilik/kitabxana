@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=36'
 status: DRAFT
 ---
 Məkkə ziyarətinə gedib hacı adını qazanan Axund Ələsgər qardaşı nəvəsi Fətəlinin molla olmaq istəmədiyini biləndən sonra sorğu-sualsız razılaşdı. Fətəli bu söhbətə aylarla hazırlaşırdı, gözü önündə dəhşətli səhnələr canlanırdı: Axund Ələsgər Fətəlini təhqir edir (?), onu oğulluqdan çıxarır; özündən gedir və haçandan-haçana ayılıb yenə ürəyini tutur... Amma eləcə soruşdu: «İstəmirsən?» və tez də «Neynək, qoy sən deyən olsun — dedi. — Təzə hökumətə qulluq?! Çox gözəl, çox pakizə!.. Elm sahibi olmaq? Mütərcimlik? Tiflis?.. Olsun-olsun!». Deyəsən, sevinir də! «Yaxşı fikirdir! — dedi. — Tiflis!..». Və bir anlığa susub Bakıxanovun adını çəkdi. «Gedərik hüzuruna, xahiş edərik, düzəldər!».

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=57'
 status: DRAFT
 ---
 Onlar üz-üzə dayanmışdılar. Artıq gəlinlik yaşını çoxdan keçmiş Mələkə Cəlaliyyə xatun. Çoşqun gənclik illərini arxada buraxsa da hələ qamətinə, ərlik, kişilik qüdrətinə sədəmə toxunmamış Cəlaləddin. Hər ikisinin də könlündən bu anda bəlkə də bir təəssüf hissi keçirdi: «Kaş bu görüş bir 30 il əvvəl baş verəydi».

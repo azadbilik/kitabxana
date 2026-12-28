@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 91
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=70'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=72'
 status: DRAFT
 ---
 Quyuya qəfil sallanan kəndirin sevinci...

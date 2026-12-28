@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=66'
 status: DRAFT
 ---
 Məşədi İbrahim dükan qəfəslərindəki fındıq, şabalıd, qoz, quru əncir torbalarını, noğul, albuxara, kişmiş, saqqız qutularını, yağ-pendir çanaqlarını yerbəyer eləyib, xələtini soyundu. Sonra əmiri papağını, büzməli çuxasını geyib, dükanı qıfılladı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=50'
 status: DRAFT
 ---
 Həmin günün ertəsi işdən qayıdarkən məhəllədə yığıncaq gördü. Cavanlar qızğın mübahisə edirdilər. Aralarında tək-tük yaşlı kişilər də vardı. Absətəli onların yanından keçəndə ilk eşitdiyi söz «avsayt» oldu.

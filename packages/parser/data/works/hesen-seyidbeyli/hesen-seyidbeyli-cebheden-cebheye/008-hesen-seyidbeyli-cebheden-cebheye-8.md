@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=60'
 status: DRAFT
 ---
 Əgər Teymurun imkanı olsaydı, Güldəstə Şahsuvarovanın Turaca bənzədiyindən əsaslı surətdə şübhələndiyini kapitan Tərlanova bir müddət deməz və bu qiymətli sirri hələlik açmazdı. Teymur qorxurdu ki, kapitan Tərlanov Güldəstənin dalınca müşahidəçi qoyar və bəhanə üçün onu bir işdə dolaşdırıb məs’uliyyətə cəlb edər. Çünki bu neçə vaxtı Teymur Cahankirov baş əməliyyat müvəkkilinin iş üsuluna yaxşı bələd olmuşdu. Üstü açılmamış bir neçə böyük hadisələrdən Teymurun çıxardığı nəticələrə görə əgər Güldəstə həmin Turac idisə, deməli, çoxdan bəri cinayətkarlıqla məşğul olan böyük bir dəstənin bələdçisi idi. Bu da o demək idi ki, Turacın təklikdə ələ keçirilməsinin heç bir əhəmiyyəti olmayacaqdı. Çünki o da özündən qabaqkı yoldaşları kimi heç kəsi ələ verməyəcəkdi. Əgər bu gün Teymurun belə ehtiramla söhbət elədiyi Güldəstə adlı qız eyni zamanda Turac idisə, deməli, çox hiyləgər, çox ayıq qızdır. Çünki bu neçə il ərzində elədiyi cinayətlərə baxmayaraq o, bir dəfə də ələ keçməmiş və onun izinə düşən olmamışdı. Odur ki, onun dalınca müşahidəçi salsaydılar, Teymurun çoxdan bəri haqqında düşündüyü ciddi əməliyyat pozula bilərdi... Lakin Teymur öz müşahidə və şübhələrini kapitan Tərlanovdan gizlədə bilmədi. Çünki nizamnaməyə görə gərək gördüyü gündəlik işlər haqqında baş əməliyyat müvəkkilinə mə’lumat verə idi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=36'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=38'
 status: DRAFT
 ---
 Mən Aşığam, nə qayda,

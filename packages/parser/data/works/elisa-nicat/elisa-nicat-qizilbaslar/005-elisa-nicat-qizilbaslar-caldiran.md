@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=108'
 status: DRAFT
 ---
 1514-cü il isti yay günlərindən biri... Alaqaranlıqdı... Səhər hardasa dağlar dalında ilişib qalıbmış kimi gecikirdi və aləmə qüssə yayılırdı.

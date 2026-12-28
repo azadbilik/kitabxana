@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=26612&pno=34'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=26612&pno=35'
 status: DRAFT
 ---
 RUHUNU TƏRVİH

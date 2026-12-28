@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=202'
 status: DRAFT
 ---
 Baxtı kimi qara, qarışıq saçları çiyinlərinə dağılmış qadın, öz qiymətli sərvətini qoynunda gizləyə-gizləyə sanki quyu dibindən baxan yaşlı gözlərini müsahibinə zillədi. Bu gözlərdə qorxu, böyük bir ələm, ağır bir dərd toplanmışdı.

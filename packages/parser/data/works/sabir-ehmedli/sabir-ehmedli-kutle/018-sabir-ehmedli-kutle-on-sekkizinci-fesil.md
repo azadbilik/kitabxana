@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=132'
 status: DRAFT
 ---
 Sərçələr cəh-cəh vurur, o sayaq şivən qoparıblar, elə bil bülbüldülər. Qumru quruldayır. Bir yeni səhər açılmışdı. Quşlar dimdiklərilə ağacların qabığını döyür, dəlmə-deşiklərdən cücüləri çıxarıb yeyir, dimdiklərini budaqların üzünə sürtüb bülövləyir, yenidən girişirdilər qazıntıya. Amma indi təbiət onlara bir süfrə açıb, tuş nədir, insanın tamahı düşürdü.

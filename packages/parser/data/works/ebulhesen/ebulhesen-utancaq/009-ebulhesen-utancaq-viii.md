@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=25'
 status: DRAFT
 ---
 Maya Ağagülün qurduğu tora çox tez düşmüşdü. On altı yaşlı utancaq qıza subay qonşusu hər dəfə səfərdən qayıdanda çil-çuluq, bərbəzək şeyləri, zərli daraqlar, bel kəməri, don, jaket, tufli və sairə bu kimi şeylər gətirirdi. Qızın ata-anasına da sovqat gətirməyi Ağagül yaddan çıxarmırdı. Pərdə, Mayanın anası üçün paltar, atası üçün gümüş saat... Bunun müqabilində qızın anası da subay qonşusunun mənzilini yır-yığış edirdi və səkkizinci sinifdə oxuyan qızı Mayanın da ona az köməyi dəymirdi.

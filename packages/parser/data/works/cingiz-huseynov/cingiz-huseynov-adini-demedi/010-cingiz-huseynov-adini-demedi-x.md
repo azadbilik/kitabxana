@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=50'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=72'
 status: DRAFT
 ---
 *«Qara saçlarından üç tel ayırdı, onları saz əvəzinə narınc məmələrinin arasına basdı...».*

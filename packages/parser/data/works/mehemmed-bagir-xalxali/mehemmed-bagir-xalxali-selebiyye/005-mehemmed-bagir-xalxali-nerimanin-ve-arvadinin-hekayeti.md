@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=5'
 status: DRAFT
 ---
 Münasibdir bu yerdə bir hekayət,

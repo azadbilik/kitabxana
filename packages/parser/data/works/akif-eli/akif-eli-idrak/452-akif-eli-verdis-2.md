@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 452
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=132'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=133'
 status: DRAFT
 ---
 – Qardaş, sən danışanda nə çox “doğurdan” sözü işlədirsən?

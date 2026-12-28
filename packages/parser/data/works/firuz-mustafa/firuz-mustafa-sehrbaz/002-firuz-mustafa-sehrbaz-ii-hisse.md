@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=36'
 status: DRAFT
 ---
 Birinci hissənin sonunda baş verənlər sanki təzədən təkrarlanır: Kişi çubuğu stola tərəf uzadır, stol kənara: “qaçır”. Kişi çubuğu yuxarıdakı çilçırağa doğru uzadır: çilçıraq çubuğun işarəsi ilə aşağı-yuxarı yellənir. Sonra Kişi çubuğun işarəsi ilə görünməyən musiqi alətlərini “dilləndirir”; çubuğun hərəkətinə müvafiq müxtəlif melodiyalar eşidilir. Nəhayət, Kişi çubuğun ucunu yerə vurur və döşəmədən ayaq tappıltısını xatırladan səslər eşidilir: tap-tap, gup-gup... Lap sona Kişi çubuğun “sehri” ilə zalı hərəkətə gətirir: tamaşaçılar səslənən melodiyaya müvafiq olaraq tərpədir.

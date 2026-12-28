@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=110'
 status: DRAFT
 ---
 Elə həmin günün axşamı biz Tiflisə yola düşdük. Orada atamın Batuma gəlməsini gözləyəcəkdik. Atam Batumdan Fransaya getməli idi və biz onu yola salacaqdıq. Hələlik o, pasport gözləyirdi, Cəmillə dostluq edən komissar pasport düzəltməyə söz vermişdi. İnqilabın hələ davam etdiyi həmin günlərdə pasport məsələsi elə çətin bir məsələ idi ki, buna nail ola bilənlərə hamı təəccüblə baxırdı. Atamın pasport məsələsi haqda hərə bir fikir söyləyirdi; bəziləri deyirdi ki, ola bilər, bəziləri şübhə edirdi. Amma komissar rəsmən söz vermişdi. Məni Cəmilə ərə verməklə atam böyük bir minnətin əvəzini çıxmışdı.

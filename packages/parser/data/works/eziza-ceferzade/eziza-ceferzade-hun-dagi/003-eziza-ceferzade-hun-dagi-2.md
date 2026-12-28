@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=8'
 status: DRAFT
 ---
 Qızqovdu yarışları bu gün başlayacaqdı. Bu gün Xaqan oğlanları Alptəkinlə Küntəkin də bu yarışlarda iştirak edəcəkdi. Bugünkü yarışlarda hansı qalib gəlsəydi, ata yerini tutmalı olan şad şahzadə adını da o alacaqdı. Tayfa çoxdan idi ki, Alptəkinin məziyyətlərini görürdü. O, qardaşı Küntəkinə nisbətən xaqanlıqa daha çox yarayırdı. İgid idi; pələnglə, bəbirlə, yalquzaqla, ayıyla təkbətək çarpışa bilirdi. Düşmən qabağından qaçdığını görən olmamışdı. Ox atmaqda, qılınc vurmaqda, şeşpər atmaqda tayı yox idi. Nizəsinin boşa çıxdığını deyən çıxmamışdı. Ədəbindən, ərkanından da bütün ağsaqqallar, bütün saray ərkanı razılıq eləyirdi. Cavan olmasına baxmayaraq, ağsaqqal ər kişilərin müdrikliyi görünürdü onun əməlində, söz-söhbətlərində. Gözəl idi, boylu-buxunluydu. Ən sadə peşə adamlarıyla da ov yoldaşları kimi dil tapa bilirdi. Hamının dilini bilirdi Alptəkin. Hamının dilini bilirdi.

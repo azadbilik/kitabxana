@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 54
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=306'
 status: DRAFT
 ---
 Bu, elə bil Fətəlinin dünənki arzusuydu: Rəşid böyüyüb məktəbə gedəcək, dərs oxuyacaq, elm öyrənəcək, — artıq Rəşid böyümüş, ərəb, fars və rus dillərini mükəmməl bilir, fransızca sərbəst danışır, gimnaziyanı bitirmişdir; bəs ali təhsilini harada alsın? Bəlkə oğlunu Peterburqa göndərsin?!

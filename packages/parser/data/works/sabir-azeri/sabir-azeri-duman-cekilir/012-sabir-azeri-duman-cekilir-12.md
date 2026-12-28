@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=126'
 status: DRAFT
 ---
 Badam xanım gözünü maralın buynuzuna dikmişdi. Dəri yerə sərilmiş, baş da üst tərəfinə atılmışdı—elə bil maral yatmışdı, indicə qalxıb gedəcəkdi.

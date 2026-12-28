@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=51'
 status: DRAFT
 ---
 Az qala, eyni vaxtda Əminə ilə Leyla hərəsi bir oğlan doğdu. İndiyə qədər ailədə ancaq qız doğulduğunu görməyə adət etmiş atam yaman sevinirdi. O, hamıya muştuluq və hədiyyə paylayır, Əminə yataqdan qalxan kimi yeni varisin şərəfinə qonaqlıqlar verirdi. Evimiz güllər və zövqsüz hədiyyələrlə dolurdu. Bütün Bakı əhli gözaydınlığı verir və hədiyyə göndərirdi.

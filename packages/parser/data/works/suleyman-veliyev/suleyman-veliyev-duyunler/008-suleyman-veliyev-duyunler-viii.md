@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=186'
 status: DRAFT
 ---
 Doqquz nömrəli quyu Vasifin kefini daha da pozdu. Böyük təzyiq altında ona vurulan su geri qayıdırdı. Quyu turşu ilə yuyuldu, layda hidravlik yarıqlar əmələ gəldi. Bu da kömək etmədi. Ştusserin diametrini kiçiltmək məsələsi getdikcə çətinləşirdi. Bu o demək idi ki, quyu təzyiqini tədricən azaldacaq, sonralar isə məhsuldarlıq aşağı düşəcəkdir. Buna yol vermək olardımı? Göz görə-görə malı oğurlanmağa qoyarlarmı? Quyu dəcəl uşağı xatırladırdı. Hər əziyyətə, hər çətinliyə dözən Vasif daha inadçıl olurdu. Belə vaxtda heç bir şey onu qorxutmazdı: nə məhrumiyyət, nə fəlakət, nə də ölüm. Vasif elə qərara gəlmişdi ki, nə şəraitdə olursa-olsun təzyiqi azaltmaq mümkündür. Təbəqə haqqında bildiklərini yadına salaraq quyuların sənədlərini yoxlayırdı. Bunlar da ona bir şey demirdi. Dünən üzü qırxılmamış yaşlı bir fəhlə bu barədə öz narazılığını bildirdikdə ona dedi:

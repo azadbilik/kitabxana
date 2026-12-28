@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 36
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=95'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=104'
 status: DRAFT
 ---
 Ey fələk, fəxr eyləmə mehrin ilə mahıma bax

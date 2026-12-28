@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=21'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=41'
 status: DRAFT
 ---
 Ol büti-Çini kim, anın sünbüli-pur çini var,

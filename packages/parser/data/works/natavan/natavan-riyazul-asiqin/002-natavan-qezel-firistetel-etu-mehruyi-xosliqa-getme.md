@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=241'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=121'
 status: DRAFT
 ---
 Firiştətəl’ətü məhruyi-xoşliqa, getmə,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=113'
 status: DRAFT
 ---
 Güldəstə ilə olan mübarizədə uduzmuş Teymur Çahankirov nə qədər qəzəblənmişdisə, bir o qədər də özünü itirmişdi. Əgər gəmidən dənizə atılmış qız doğrudan da Güldəstə idisə, deməli Teymurun düşündüyündən daha təhlükəli bir cinayətkar idi. O, hətta özünü öldürəndə belə yalan deyib ölmüşdü və beləliklə də ələ keçə biləcək yoldaşlarının Teymur kimi amansız bir əməliyyat müvəkkilinin pəncəsindən qurtarmışdı. Həm də, demək olar ki, Teymurun silahını əlindən almışdı.

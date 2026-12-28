@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=41'
 status: DRAFT
 ---
 Evlərinin açıq pəncərəsindən musiqi və gülüş səsləri eşidən Adil ayaq saxladı. Məmmədin ziyafət məclisi hələ davam edirdi. O, küçədə dayanıb fikirləşdi: «Demək mən səhv etməmişəm! Atamın gətirdiyi şeyləri Diləfruz satırmış! İndi təkcə qonşular yox, Ceyran da Diləfruzu tanımağa başlayır. Bir azdan o da hər şeydən xəbərdar olacaq. Bəs mən gələn dəfə onun üzünə neçə baxacağam? Ceyran deməzmi ki, sən oğruları, alverçiləri mühakimə etməyə hazırlaşırsan, ancaq öz ailənin nə ilə məşğul olduğunu görmürsən? Ceyran bunu bilsə, mən nə deyərəm? Yox, mən daha onun üzünə baxa bilmərəm. O bundan xəbərdar olsa, məndən üz döndərər». Bu gecə gözlənilmədən araya düşən tufli söhbəti Adilin təmin sevgisinə sanki bir ləkə Vurmuşdu: «İndi mən nə edim? Evə getsəm ürəyim sıxılacaq, tanımadıqım qonaqların xoşagəlməz sözlərini eşitmək istəmirəm! Elə bu sakit küçələrdə tək-tənha gəzsəm, ondan yaxşıdır!..» Adil pəncərədən qonaq otağına baxdı. Evin bu tərəfində küçə hündür olduğundan içəri aydın görünürdü.

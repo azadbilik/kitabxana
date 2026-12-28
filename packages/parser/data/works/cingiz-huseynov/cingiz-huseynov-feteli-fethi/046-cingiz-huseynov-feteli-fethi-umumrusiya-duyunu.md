@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 46
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=255'
 status: DRAFT
 ---
 Və bir acizanə ərizə yazıldı: zati-ali imperatorzadə, yə’ni imperatornəsəb, yüksək nəsilli Qafqaz şahzadə canişinindən xahiş olundu ki, Türkiyənin Elmlər evində əlifba layihəsinin müzakirəsini keçirmək məqsədilə ikiaylıq, yə’ni yay ezamiyyəti zamanı, islam dilləri mütərcimi mayor Mirzə Fətəli Axundova Konstantinopola getməyə icazə verilsin; öz yerinə — axı, dəftərxanada iş çoxdur, — dayısı oğlunu (?), daha dürüst deyilsə, qardaşını, kollegiya katibi Mirzə Mustafa Axundovu qoyacaqdır; bir daha xahiş olundu ki, canişinlikdən Osmaniyyə dövlətinə bir tə’liqə də yazılsın: «...qoy türklər görsünlər ki, Rus hökuməti onun qulluğunda çalışan müsəlmanlara qiymət qoyur».

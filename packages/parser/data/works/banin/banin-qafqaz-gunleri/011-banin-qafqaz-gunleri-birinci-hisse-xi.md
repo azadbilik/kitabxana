@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=62'
 status: DRAFT
 ---
 Müstəqil Azərbaycan Respublikası geniş fəaliyyətdə idi. Ölkənin nümayəndə heyəti Cenevrəyə getdi. Respublikanın özü və hüquqları rəsmən tanındı. Bakı millətçi, hələ bir az şovinist şəhərə çevrildi; təzəcə istiqlaliyyət tapmış bir ölkənin paytaxtı elə əslində belə olmalı idi. Bəzi partiyalar sərt ənənəçilik edir, başqaları isə “hamı üçün tərəqqi və emansipasiya” arzulayırdı. Belələri qadınların savadlanmasını tələb edir, onların ictimai həyatdan kənarda qalmalarını pisləyirdilər. Qadınların bu cür kənarda qalması bəzən qəribə vəziyyət doğururdu. Məsələn, tez-tez azərbaycanca tamaşalar verən Bakı Milli teatrında üzünün tükləri görünən pırpız qaşlı, qolu əzələli bir Dezdemonanın ehtiraslı sözlərlə ona müraciət edən Otelloya, qalın kişi səsi ilə necə cavab verdiyinə baxanda adam təəccüblənirdi. Yalnız aktyorun çiyninə tökülən saçları və süni döşləri onu az da olsa qadına bənzədirdi.

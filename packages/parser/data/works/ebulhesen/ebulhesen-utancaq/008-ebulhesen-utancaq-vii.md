@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=22'
 status: DRAFT
 ---
 Sahə müvəkkəlini ötürdükdən sonra Kəklik bir müddət dəhlizdə var-gəl etdi. Yalnız var-gəlmi? Əhmədovdan eşitdikləri bir-birinə qarışıb onun beynində anlaşılmaz bir uğultu əmələ gətirmişdi. Və bu uğultu indi ona evi dörd dolandırırdı. Dəhlizdən içəri girib otaqları bir-bir dolanıb qayıdır, bunu götürüb onu qoymaqla Əhmədovdan eşitdiklərini unutmağa çalışır, lakin hafizəsi ona leytenantın dediklərini bütün təfərrüatı ilə təzədən xatırladırdı: "Əsəbləri korlanır... zehni kütləşir, elə süst olub qalır ki, heç bir işə yaramır". Bütün bunlar yadına düşdükcə, Kəkliyi istilik basır, əhvali-ruhiyyəsi birdən-birə elə dəyişirdi ki, öz-özünə: "Yox, yox! - deyə qışqırırdı. - Belə şey olmaz! Leytenant bunları uydurur". Ancaq bu hökm tez də gücünü itirib, yerini yenə də acı ehtimallara verirdi... Gecə vaxtı zəng eləyib ruhi xəstəliklər xəstəxanasından bir neçə yaxşı əsəb həkiminin ünvanını, telefonunu öyrəndi. Ancaq həkimdən soruşmağı şəninə sığışdırmırdı, utanırdı. - Oturub dincimi alım, fikrim aydınlaşsın! - deyib arada özünü kresloya atdı. Amma əbəs yerə! Sahə müvəkkilindən eşitdikləri beynində çox işlənib xarab olmuş vallardakı sözlər təki, təkrar olunurdu: "Kütləşir", "əsəbləri pozulur", "yavaş-yavaş məhv olunur" deyəndə yenə də xilas üçün təsərli uydururdu: "Bir də, axı, bu, yalan da ola bilərdi".

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 37
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=291'
 status: DRAFT
 ---
 Kəndlərdən yorğun qayıdıb yatmış Comərd yuxudan çeşt vaxtı oyandı. Evdə heç kəsi görmədi. Geyinib ayağa qalxdı. Taxçadan «Hophopnamə»ni götürüb paxlalığa getdi. Cərgə-cərgə qalxmış yaşıl paxla kollarının arasında yavaş-yavaş gəzinməyə başladı. Bir qədər gəzdikdən sonra dayandı. Rəngbərəng bir xəritə kimi gözləri qarşısında canlanan geniş göy çəmənlərə, ucalı-alçaqlı dağlara, ilan kimi şütüyən çaya xeyli baxdı… Onun da ürəyindən keçən arzular gördüyü və sevdiyi təbiət kimi rəngarəng idi. Comərd qızılgül kolunun sərin kölgəsində oturub, dərindən nəfəs aldı. Kitabı açıb oxumağa başladı. Şeiri ürəkdən oxuduğunu, sanki hər bir misrayla danışdığını sifətinin tez-tez müxtəlif ifadə almasından, qaşlarının gah çatılıb, gah açılmasından duymaq olardı. O, gözünü kitabdan çəkib, nə isə fikrə getdi. Bir az keçmiş ayaq səsləri eşitdi. Çevrilib geri baxanda, müəllim Rüstəmi gördü. Rüstəm salam verib onun yanında oturdu.

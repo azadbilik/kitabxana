@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 37
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=220'
 status: DRAFT
 ---
 Yusifin başına tac qoyub onu taxta oturdan şah ali şurasının üzvləri (vəzir, sərdar, münəccim və başqaları) evlərində oturub təzə şahın hərəkətlərini izləməkdə idilər: belə şahdan nə desən gözləmək olardı. Hər halda şahın əmrinə müntəzir idilər, amma çağrılmadan şahın hüzuruna getməyi lazım bilmirdilər və buna Şah Abbas dövründən adət eləmişdilər.

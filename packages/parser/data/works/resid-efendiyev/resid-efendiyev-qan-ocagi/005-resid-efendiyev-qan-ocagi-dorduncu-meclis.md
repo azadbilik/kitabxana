@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1904
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=10'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=18'
 status: DRAFT
 ---
 *Vaqe olur məscid həyətində olan hücrədə. Pəncərəsinə ayna əvəzinə yağlanmış kağız yapışdırılıb və kağızın ortasına cırım şüşə parçaları yapışdırılıb ki, hücrəyə işıq bol düşsün, səqfi alçaq, samaçlı palçıq ilə suvanmış, yeri torpaq, dar uzun bir hücrədir. Yerinə köhnə qamış həsir salınıb, qıraqları dilim-dilim cırılıb tökülübdür. Hücrənin içində divar uzunu şagirdlər oturublar, hər biri altına ya keçə çırığı və ya çitdən tikilmiş xırda döşəkcələr salıb, qabağa və dala yırğalana-yırğalana bə’zisi diz üstə və bə’zisi bardaş qurub oturublar və dərslərini hazır edirlər. Hər şagird həybəsini qabağına yerə sərib üstə quran və kitablarını döşüyübdür. Ancaq oxuduğu kitabı açıbdır və əlində əlfəcin tutub oxuduğu kəlmələrin üstü uzunu sürüdür. Müəllim pəncərənin qabağında sarı kürkə bürünüb oturubdur. Bunun qabağında piştaxta üzərində bir-iki kağız, qələm-davat və biçaq qoyulubdur.*

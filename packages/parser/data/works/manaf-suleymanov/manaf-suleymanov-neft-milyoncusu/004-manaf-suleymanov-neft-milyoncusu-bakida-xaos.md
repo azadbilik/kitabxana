@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=51'
 status: DRAFT
 ---
 Bakı Xalq Komissarları Soveti təşkil olunduğu birinci gündən bir sıra sosialist islahat keçirdi. Az bir vaxtda — üç ay ərzində Rusiyaya 1.500.000 ton neft göndərildi. Neft sənayesi, banklar, şəhər təsərrüfatı, su nəqliyyatı, dəmir yolu və saira sahələrdə özlərinə sərfəli olan qanun-qayda yaradıldı. Mülkədar torpaqlarının kəndlilərə paylanması haqqında dekret verildi, banklar, neft sənayesi, Xəzər ticarət gəmiçiliyi, balıq vətəgələri «milliləşdirildi». Müsəlman əhalini soyub talan etdilər. «Kommunist» daşnaklar gecələr azərbaycanlıları aparıb güllələyirdilər. Türklərə qarşı müdafiəni möhkəmlətmək məqsədilə Petrovun başçılığı altında neft şəhərinə göndərilən 8.720 süngüsü olan bir dəstədən yalnız 780 nəfəri gəlib Bakıya çatır; çoxunu Saritsində saxlayırlar.

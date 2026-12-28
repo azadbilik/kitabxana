@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 41
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=236'
 status: DRAFT
 ---
 Kaxetiya çarı üç od arasında qalmışdı: sultan bir yandan onu sıxışdırırdı, şah da bir tərəfdən; bojarlar ona deyirdilər: «Sənin bəxtin onda gətiribdir ki, düşmənlərin arasında qalmısan, bundan istifadə et!» O, Rusiya çarın-dan çox xahiş etdi ki, onu təbəəliyə qəbul etsin. Kaxetiyada xaçpərəst din xadimləri, ikona çəkən rəssamlar, ruhanilər göndərildi. Atəş açmaq üçün mərmi də göndərildi. Kaxetiya çarı deyirdi: «Mən rus çarının quluyam və Türkiyə sultanından qorxmuram!» Bojarlar isə ona məsləhət görürdülər: çox da öyünmə, biclik et, hiylə işlət: «sultan sənə hədə-qorxu gələndə şaha sığınıb özünü müdafiə et, şah qəzəblənən zaman isə get sultanın qarşısında diz çök, kömək istə!!».

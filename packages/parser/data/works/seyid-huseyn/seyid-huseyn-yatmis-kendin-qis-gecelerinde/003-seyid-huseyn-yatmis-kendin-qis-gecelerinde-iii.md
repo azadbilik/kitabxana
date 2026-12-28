@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=13'
 status: DRAFT
 ---
 Yaz yaxınlaşırdı. Çöllərdə qışda yağan qarlardan bir əsər görünmürdü. Kəndin küçələrində içindən çıxılmayacaq bir palçıq vardı. Müəllim mütəəllimlərini iki həftəlik yaz tətilinə buraxmışdı. Özü şəhərə gedəcəkdi. Rizvan öz atını onun üçün həyətdə yəhərləməklə məşğul idi. Telli qıyqacı çadralı başını balkonun sütununa söykəyib baxırdı. Nədənsə o, müəllimin getməsini istəmirdi.

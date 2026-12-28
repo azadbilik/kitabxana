@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=123'
 status: DRAFT
 ---
 – Bir düşünün, Fətəli, — Ladojski Fətəliyə üzbəüz oturub, hansı bir tapşırıqdansa sonra (fərz edək ki, bu adi tərcümə işi idi, yaxud Fətəli gömrükxanada tutulmuş məxfi sənədlərin xülasəsini yazıb gətirmişdi, ya da Ladojski tayfa başçılarının yerlərdən gələn və daxili ədavətlərdən doğan şikayətləri ilə Fətəlini tanış etmək istəyir), — axı, kimə lazımdır bu qədər millət, tayfa, xanlıqlar, səltənətlər, nə bilim ellər-obalar, lovğalıq-filan, guya ki, bizim diyar yer üzündə yeganədir, çünki məhz burada zə’fəran bitir, bu knyazlıqlar, canım sənə desin, şamxallıqlar, usmeylilər, — Xasay xan Usmiyev də belələrindəndir. — maysumluqlar, dil də deyə bilmir, vallah-billah (?) beyin zibilləşir belə alabəzəkmi deyim, rəngarəngmi, ala-bulamı?.. — Ladojski birini deyir, o birini götür-qoy edir: desə ya Fətəli inciyər, ya da öz qəlbi küsər ki, gizli niyyəti aşkar oldu. — Və hökmən bunu da yadda saxlamaq lazımdır ki, adlı-sanlı arvadlardan doğulan xan övladları bəy, aşağı təbəqələrdən doğulanlar isə — cəngidir (!), adətlər, şəriət qanunları, uca zümrələrdən olan ağalar, nə bilim, aznaurlar, bəylər, məliklər, bizim knyazlara bənzər tavadlar, baş sındırmaq lazımdır, özü də nə baş! Bütün bunları duyasan, tutasan, biləsən!.

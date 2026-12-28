@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 53
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=303'
 status: DRAFT
 ---
 Fətəlinin nigarançılığına səbəb olan düşüncələr: kimə desin? dərdini kiminlə bölüşsün? məgər hər şeydən yazmaq olarmı?..

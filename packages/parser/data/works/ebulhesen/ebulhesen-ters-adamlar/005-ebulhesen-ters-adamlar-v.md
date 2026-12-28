@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=76'
 status: DRAFT
 ---
 – Zəkiyyə, Turuncun dalınca getməyəcəyik, körpələr evindənsə qoy uşaq anagildə qalsın!

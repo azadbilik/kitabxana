@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=244'
 status: DRAFT
 ---
 Pakizə ağ kapron koftası üstündən krem rəngli yay kostyumu geymişdi. Ağ tuflisi, əlindəki çəhrayı bazar çantası da təzə idi. Papağı xatırladan sıx, şabalıdı saçı paltarına yaraşır və onu daha da məlahətli göstərirdi. Qolunda da «Zvezda» markasından olan qızıl qolbaqlı saatı vardı. Pakizəni burada heç kəs belə təmtəraqlı görməmişdi. Yoldan keçənlərin, qadın və kişilərin, saç-saqqalı ağarmış qocaların belə nəzərini cəlb edirdi. Mə'dən idarəsində işləyən iki qız qəribə bir təbəssümlə onunla salamlaşıb öz aralarında nə isə pıçıldaşdılar. Bəlkə də qadın marağı və qibtəsi ilə düşünürdülər: «Buna bax, belə libasla işə gəlir» Pakizə isə onlara demək istəyirdi: «Qızlar, mə'dənə getmirəm, sevgilimin yanına gedirəm. Məni mühakimə etməyin, qızlar. Sizin də başınıza bu iş gələ bilər».

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 31
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=185'
 status: DRAFT
 ---
 Tubu çoxdan oyanmışdı, oğlu olandan sonra demək olar heç yatmır, yuxusu dağınıqdır; adını Rəşid qoydular. «Rəşid yaxşı addır», Fətəli deyir; oğluna ad axtaranda Lermontovu yada saldı, onun «Aşıq Qəribi»ni. O zaman söyləyəndə, hey xahiş edirdi: «Bir də təkrar edin, mən bunu sizin dediyiniz kimi yazmalıyam»: — «Adın nədir? — Rəşid. Birini de, birini eşit» və qafiyəni hey tə’rifləyirdi: «Aydın səslənən qafiyədir! Düz, sərrast, dolğun, gur, elə bil axar çay daşları şatqıldadır».

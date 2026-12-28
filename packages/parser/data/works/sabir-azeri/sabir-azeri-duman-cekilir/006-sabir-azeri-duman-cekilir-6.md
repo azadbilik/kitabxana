@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=116'
 status: DRAFT
 ---
 «Gəlmədi, deməli, mehtər Yəhya da məni sayıb gəlmədi. Vaxt vardı, qapıda gəzəndə gözü üzümdə qalardı ki, görsün üzünə baxırammı ki, salam verə. Xörək bişəndə, pişik təki qazanı marıtdıyardı ki, görsün bu xörəkdən ona bir qab düşəcəkmi... İndi Badam xanım aş bişir, Cəlil bəyin oğlu Eyvaz mehtər Yəhyanı qonaq çağırır, mehtər Yəhya da bizi sayıb gəlmir. Məni bu günə qoyuqca niyə öldürmürsən, ay allah! Qızımın gözü kor olaydı, beli sınaydı, mehtər Yəhyaya qoşulub qaçanda. İndi budu ey, yetim cücəyə dönüb...»

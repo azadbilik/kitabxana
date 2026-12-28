@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 369
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=98'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=99'
 status: DRAFT
 ---
 * Onun yaxşı yumor hissi vardı: camaatı özünə güldürə bilirdi.

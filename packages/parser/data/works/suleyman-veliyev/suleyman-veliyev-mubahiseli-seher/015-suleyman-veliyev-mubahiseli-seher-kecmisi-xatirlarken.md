@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=86'
 status: DRAFT
 ---
 Kim deyir ki, cəbhədə vuruşmadan başqa şey yoxdur, düzgün deyil. Burada da sevir, nifrət edir, iztirab çəkir və böyük arzularla yaşayırlar. Döyüşün öz lirikası var. Bütün partizanlar Anitaya böyük hörmət bəsləyirdi. Aslan isə onu ürəkdən sevirdi. Bunu artıq hamı bilirdi. Onlar daha adamlardan çəkinmədən bir-birləri ilə görüşürdülər.

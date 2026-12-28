@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 57
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=325'
 status: DRAFT
 ---
 kitab naşiri İsakov ruslaşmış tatar rəssamı, türklərə məxsus iriçənəli, iri və qaynar gözlü, yastıburunlu Qara Mirzənin kitaba çəkdiyi illüstrasiyalara baxırdı; rəssam Fətəlinin xahişinə əsasən şəkilləri ustalıqla çəkmişdi: budur, uca minbərdə Həsən Əla-Zikrihissəlam nitq söyləyir, minbərin ətrafında olan dörd bayraqdan biri ön çərkədədir, özü də bu — qırmızı bayraqdır; çadralı qadınlar evlərin yastı damlarına toplaşıb şaxsey-vaxsey yoluna çıxmış şəhidlərə tamaşa edirlər; ön sırada bir kişi getməkdədir, üzünü saqqal basmış, baxışından od yağır, əlindəki qılıncla indi başını yaracaqdır. Senzor kitabı vərəqlədi.

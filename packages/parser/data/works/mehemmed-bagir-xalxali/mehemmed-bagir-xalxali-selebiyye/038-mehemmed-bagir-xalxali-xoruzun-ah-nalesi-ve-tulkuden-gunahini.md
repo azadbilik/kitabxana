@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 38
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=41'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=22'
 status: DRAFT
 ---
 Xoruz hərçənd ol dəf'ə qızdı,

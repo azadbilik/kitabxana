@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=92'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=104'
 status: DRAFT
 ---
 Gün artıq zenitə qalxıb, xiyabanların üstünə dikəlirdi. Ağacların kölgələri qısala-qısala çəkilib skamyaların üzərində toplanırdı. Hava getdikcə durğunlaşıb istilənirdi. Elə bil axırıncı küləksiz günlərin hisi-tozu hoparaq havanı ağırlaşdırıb qımıldanmağa qoymurdu. Həmişə olduğu kimi, Bakıda havalar yenə də birdən-birə istiləşməyə başlamışdı.

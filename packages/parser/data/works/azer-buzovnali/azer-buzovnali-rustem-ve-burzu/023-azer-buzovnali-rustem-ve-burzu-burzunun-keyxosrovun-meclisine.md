@@ -11,7 +11,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=50'
 status: DRAFT
 ---
 Zəvarə bəyan eylədi bidirəng,

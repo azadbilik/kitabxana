@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=143'
 status: DRAFT
 ---
 İstər padşahın taxtdan salınmasından məyus olan dövlətlilər, istərsə həyatın gözəlləşəcəyini, güzəranın yaxşılaşacağını gözləyən yoxsullar yeni bir dövlət quruluşunun yaranacağına ümid bəsləyirdilər. Evlərdə, yığıncaqlarda bu barədə müxtəlif söhbətlər olurdu. Həbsxanaların dağıdılıb dustaqların azad edilməsi, çar məmurlarının kəndlərdə daha qamçı oynatmamaları dövlətliləri vahiməyə salmışdı. Azərbaycanlı, erməni dövlətliləri taxıllarını quyularda gizlədir, yatırlarını yerə basdırırdılar. Kəndlilərə verdikləri borcları geri alırdılar. Onların bu hərəkəti əhali arasında təşviş və narazılıq yaradırdı. «Dünyanın axırıdır» - deyə düşünən kəndlilərin könlündə ümid çırağı yandırmaq, xoşbəxt gələcək naminə onları mübarizə meydanına çəkmək üçün möhkəm iradəli, vəziyyətdən baş çıxaran, uzağı görən adamlar lazım idi. Belə adamlar Zəngəzurda hələ sayca az olan bolşeviklərdi.

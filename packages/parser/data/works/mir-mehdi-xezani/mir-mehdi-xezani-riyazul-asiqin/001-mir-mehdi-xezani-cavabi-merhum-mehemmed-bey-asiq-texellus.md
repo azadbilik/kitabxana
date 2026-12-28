@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=194'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=97'
 status: DRAFT
 ---
 Yetişdi nameyi-nami məni-məhcuri-rüsvayə,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 20
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=127'
 status: DRAFT
 ---
 Tumanov kresloya söykənib qaş-gözünü oynada-oynada əlindəki kağızı oxuyurdu:

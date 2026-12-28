@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=67'
 status: DRAFT
 ---
 Meydan gurlayırdı. Dəniz duz yığınını andırırdı. Türkmənistana üzən sərnişin gəmisi körpüdə çökmüşdü. Kütlə iki mehmanxana arası geniş meydana sığmırdı. Tonqallar bu axşam erkən alovlanmışdı. Alaçıqların arası adamla dolu idi: ayaqüstəcə çay içir, stəkanın istisinə ellərini isidir, yeyir, susuz çarhovuzun, qurumuş fantanların səkisində oturub, qəzetə baxır, götür-qoy edirdilər. Kimi də çəmənliyə qəzet döşəyib uzanmış, yatmışdı.

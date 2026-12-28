@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=26'
 status: DRAFT
 ---
 – Mən onunla canbir idim, mənsiz bir addım da atmırdı, çünki...— Nədənsə sözünü tamamlamadı: «dost idik» də, deyə bilərdi, «qardaş idik» də, amma nə onu dedi, nə də bunu; fikrini ayrı cür söylədi:

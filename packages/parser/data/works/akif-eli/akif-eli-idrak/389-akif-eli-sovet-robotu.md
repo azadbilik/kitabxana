@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 389
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=103'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=104'
 status: DRAFT
 ---
 ...Stalinizmin qurbanı olan proqramlaşdırılmış “robot-adam”. Siyasi məhbus kimi on dörd il Vorkutada sürgündə olub. Təfəkkürü tam dəyişib. Söz soruşursan dinmir. Artıq danışmır. Dilində yalnız “şanlı partiya”, “qızıl bayraq”, “bol məhsul”, “işıqlı kommunizm”, “çiçəklənən diyarımız” və bu sayaq sözlər bitib. Şer yazır: “Əməkdir insanı ulduzlara ucaldan...”, “İşıqlı bol günlərə - Kommunizmə gedirik biz...”, “Ana torpaq nicatımız...” və s.

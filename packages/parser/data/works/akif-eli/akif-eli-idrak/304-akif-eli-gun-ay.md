@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 304
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=81'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=82'
 status: DRAFT
 ---
 Bomboz, bumbuz Ay hər gecə dünyanın üzərinə qalxıb Gün işığını zəif-zəif əks etdirərək lovğalanırdı: “Bu aləm sutkanın yarısını Günəşin işığı ilə dolanırsa, digər yarısını da mənim hesabıma kef çəkir...” – deyirdi. Və çox arxayın yaşayırdı...

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=104'
 status: DRAFT
 ---
 Səhər tezdən Güldəstə Aleksey Filippovla vidalaşıb Bakıya yola düşdü. Çamadanını xalasının yanında qoydu, əl çantasını götürüb getdi.

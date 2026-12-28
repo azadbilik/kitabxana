@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=105450&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=105450&pno=38'
 status: DRAFT
 ---
 İsti iyul günlərinin birində Ayazı tə’cili nazirliyə çağırdılar. Yaman qorxdu, fikrə getdi: «Yəqin bu çağırılma Yanxanımın «musiqisi özümün, sözləri özümün, ifa edirəm mən özüm»ünə görədir. Onun «boğaram, boğaram, boğaram»ı çoxlarının nəfəsini qaraldıb, onlar da götürüb yuxarı yazıblar. Nazirlik də müdirdən — Şahpələnkdən soruşub ki, bu nə əhvalatdır, o da deyib, xəbərim yoxdur, amma qulağım bir balaca çalıb ki, bu «levini» Ayazın atelyesi buraxıb. Mən Ayazı təmiz adam kimi tanımışdım, ona inanmışdım, bu da belə olandan sonra daha başqalarına necə bel bağlayasan?!»

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=15'
 status: DRAFT
 ---
 Evimiz böyük idi, iki qola ayrılırdı, hər qolda da on otaq vardı. Girəcəkdəki böyük meydançaya “dolan” deyirdik. Ən isti havada belə bura sərin və küləkli olurdu. İnkişaf etmiş bəzi ölkələrdə adamların yeldöyəndən qorxması gülməli görünür. Bizdə yeldöyəndən qorxan tapılmaz. Əksinə evdə elə şərait yaradırlar ki, yeldöyən sərinlik gətirsin. Elə buna görə də, az qala bütün kənd evlərində “dolan” olur.

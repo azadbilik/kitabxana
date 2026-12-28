@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=212'
 status: DRAFT
 ---
 Ay işığı altında uzanıb gedən yolla təqribən otuz nəfərlik bir dəstə faşist əsgərlərinin müşayiətilə hərəkət edirdi. Bunlar əsirlər idi. Paltarları cırıq, çoxunun ayağı yalındı. Bəxtiyarla Azər sol tərəfdə bir az da dalda gedirdilər. Diqqətli nəzərlərlə ətrafa baxırdılar. Qarşıda dəniz görünürdü. Yol sanki birbaşa dənizin içərisinə gedirdi. Azər başını qaldırıb göyə baxdı. On dörd gecəlik ay buludlar arasından mə’lul-mə’lul baxırdı. Böyük və qara bir bulud parçası dəyirmi ayın yarısını örtürdü. Yol lap dəniz kənarına gəlir, oradan sağa burulur, sahildən tamamilə uzaqlaşırdı. Bu yerdə sahil sıldırım şəklində idi. Aşağıda ləpələr oynaşırdı. Göz işlədikcə orda-burda kiçik qayalar nəzərə çarpırdı.

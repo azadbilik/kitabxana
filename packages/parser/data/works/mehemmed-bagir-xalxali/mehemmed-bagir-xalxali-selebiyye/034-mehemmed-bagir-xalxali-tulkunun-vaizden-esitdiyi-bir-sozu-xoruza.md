@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 34
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=37'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=20'
 status: DRAFT
 ---
 Qulağın məndə olsun, ey dil-əfkar,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=175'
 status: DRAFT
 ---
 Bir neçə gündən sonra Rəfiyev xaricdən, qonşu demokratik respublikalara ezamiyyətdən qayıtdı. Rumıniyada, Bolqarıstanda o, üzümçülüyə, şərabçılığa dair çox şey görmüşdü. Ancaq gördüklərindən az şey götürmüşdü, çünki fikri Bakıda qalmışdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=45'
 status: DRAFT
 ---
 Hacı Ələkbər Namazov 60—65 yaşlarında, ilk baxışda çox zəif, arıq bədənli, əslində gümrah bir kişi idi. Cır-cındır üst-başı, çoxdan qırxdırmadığı üzünün gələ-götür tükləri, batmış ovurdu, iti çənəsi, danışarkən üst damağından asılıb qalmış və dilinə toxunub tərpənən yekənə iri, sarı dişi onu çox qəribə göstərirdi. O, gah gülümsəyir, gah başını bulayıb öz-özünə danışır, quru əlini dizinə çırpır, yanıqlı-yanıqlı dizini ovuşdurur, gah da nə isə hesablayırdı.

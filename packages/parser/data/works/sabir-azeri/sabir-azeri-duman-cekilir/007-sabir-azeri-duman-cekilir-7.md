@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=117'
 status: DRAFT
 ---
 Qaraş kəndə girhagirdə, yerin altından çıxıbmış kimi, Əhməd yolun ortasında bitdi, at diksindi, sərpib, az qaldı onu yıxsın. Qaraş atın başını zorla yığıb qaşqabağını tökdü.

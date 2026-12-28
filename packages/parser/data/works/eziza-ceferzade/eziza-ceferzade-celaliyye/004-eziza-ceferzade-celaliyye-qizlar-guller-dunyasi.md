@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=47'
 status: DRAFT
 ---
 Arabir Mələkə öz kənizləri ilə, nağıllarda deyildiyi kimi, qırx incəbel qızla seyrə çıxırdı. Ya da Naxçıvan bazarını görmək diləyirdi. Belə günlərdə Mələkə küçəyə çıxanda öndə «xəbərdar» qışqıranlar gedirdi. «Dəf olun,—deyir, çəkilin,—deyir, yol verin,—deyir, canınıza qəsd etməyin, bu şəm’ə yanan pərvanə olmayın—deyir, bu şəm deyil, oddur-atəşdir, yanqudur-alovdur bu» —deyirdilər.

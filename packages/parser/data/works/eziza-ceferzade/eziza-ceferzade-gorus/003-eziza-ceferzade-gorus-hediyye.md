@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=214'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=217'
 status: DRAFT
 ---
 Natəvan sahilə açılan pəncərənin qarşısında durub dənizə, sahilin oyuq-oyuq olmuş qayalarına, xırdaca-xırdaca daşlarına, boz-sarımtıl qumlarına tamaşa etməyi sevər, Xəzərin söylədiyi əfsanələri, nağılları dinləməyi xoşlardı. Dəniz arabir qəmli bir xatirədən köksü qabarmış kimi qalxır, dərin nəfəs alır, çalxanır, sonra yenə kəsilmiş söhbəti davam etdirirdi; mavi ipək üzərindəki yüngül qırışıqları, qırçınları xatırladan dalğalar, batan günəş altında gah gümüşü, gah qızılı rəng alıb alışırdı.

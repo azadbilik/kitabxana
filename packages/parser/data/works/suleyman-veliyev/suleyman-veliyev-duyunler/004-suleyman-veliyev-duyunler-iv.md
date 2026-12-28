@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=155'
 status: DRAFT
 ---
 Vasif mehmanxanaya qayıdanda qaş qaralmışdı. Otağına gəlib dinməz-söyləməz köhnə divanda oturdu. Divar nazik olduğundan qonşudan danışıq eşidilirdi. Kimsə bərkdən gülürdü.

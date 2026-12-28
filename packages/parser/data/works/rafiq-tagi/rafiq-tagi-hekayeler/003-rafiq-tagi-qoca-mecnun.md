@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=129439&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=129439&pno=27'
 status: DRAFT
 ---
 # Qoca Məcnun

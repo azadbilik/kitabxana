@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 27
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=174'
 status: DRAFT
 ---
 Axşamdan fikirli yatmış Qiyas bu sabah erkən oyandı. Dirsəkləri süzülüb getmiş qara yun pencəyini, ağzı didilib saçaqlanmış, dizləri qara yamaqlı boz şalvarını, dabanları dağılmış çarığını geyib, ayağa qalxdı. Yunu küt-küt olmuş döşəyi, daş kimi bərk yastığı, cırıqları boğazına keçən yorğanı nimdaş bir keçəyə büküb küncə qoydu.

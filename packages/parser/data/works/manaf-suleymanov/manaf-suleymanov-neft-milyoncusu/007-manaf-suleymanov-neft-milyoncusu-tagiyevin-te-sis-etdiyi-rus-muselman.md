@@ -11,7 +11,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=74'
 status: DRAFT
 ---
 Paris: «Obozrenie Rossii» qəzetində De bəy yazırdı: «Zəngin və həddindən səxavətli cənabın ilhama gələrək gördüyü fövqəl'adə iş iftixarla qeyd olunmalıdır. Onun yüksək məramı diqqətəşayandır. Neft hesabına çox zəngin dövlətə sahib olmuş sərvətmənd tatar hacı Zeynalabdin Tağıyev yerli dövlətlilər arasında nadir və yeganə şəxsiyyətdir. O, sərmayəsi hesabına çox diqqətəşayan işlər görür. Məhəmməd dinindən olan bu şəxs müsəlman qızları üçün Bakıda Avropa tərz-təhsil üsulunda məktəb açır. Bu iş son dərəcə çətin, ağır və təhlükəlidir. Müsəlman ictimaiyyəti tələb edibdir ki, məktəb qapalı olmalıdır, binaya heç bir kişi xeylağı girməməlidir. Həm də qızlar həftədə bir dəfə binadan çıxa bilərlər, özü də üzü örtülü — çadralı. Müəllimlər ancaq arvad olmalıdır».

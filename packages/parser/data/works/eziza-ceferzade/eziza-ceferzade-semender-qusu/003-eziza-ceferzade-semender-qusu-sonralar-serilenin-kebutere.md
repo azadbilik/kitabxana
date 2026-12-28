@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=130'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=146'
 status: DRAFT
 ---
 — Naəlac qalmışdım... Çarəm nəydi? Əlimdən nə gələrdi? İşim sənətim, yazım-pozum yox idi. Əri bir, allahı bir hesab eləyən anaların övladıydım. Gözümü açıb dövrəmdə kişiləri, iki-üç arvadlı görmüşdüm. Bir də ki... bir də ki, dilim qısaydı. Tanrı məni sonsuz-məhrum yaratmışdı.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=131'
 status: DRAFT
 ---
 Meşəyə elə qalın duman çökmüşdü ki, iki addımlığı görmək olmurdu. Yaxşı ki, yuxarılara qalxdıqca yüngül meh əsir, dumanı titrədirdi. Cəlil bəy tez-tez dayanır, dumanın dalğası naziləndə, ortadan qırılanda, xəncər qayaları axtarıb tapır, qarı yara-yara dağa dırmaşırdı. Qar ötən həftə yağmışdı, payızın zəif günəşi onu azca əritmiş, sonra da sazağa verib dondurmuşdu, şüşəyə döndərmişdi, indi ayağının altında bərk xartıldayırdı.

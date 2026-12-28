@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=215'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=225'
 status: DRAFT
 ---
 Yolunuz Akkraya düşsə Mərkəzi kitabxanaya gedin. «Sandi Miror» qəzetinin 1965-ci ildə çıxan noyabr bağlısını istəyin, orada 14 noyabr tarixli nömrənin birinci səhifəsinə baxın, sözlərimin həqiqət olduğunu təsdiq edər, mənə inanarsınız, XX əsrin II yarısında, fəzalara bir-birinin ardınca kosmik gəmilər, peyklər uçduğu, Valentina Tereşkovanın—qadının yer cazibəsindən kənara—əngin fəzaya sıçradığı, Aya, Veneraya, Marsa yol açılmaq üzrə olduğu bir dövrdə belə cəfənkiyata kim inanar, «niyə yazırsan» deməzsiniz. Doğrudur: mədəni ingilislər Qananı xoşbəxt etdiklərini, buraya mədəniyyət və maarif gətirdiklərini, yüzlərlə kənd və şəhərdə məktəb, xəstəxana, kinoteatr, universitet, kilsə açdıqlarını hər yerdə deyir, bütün kitablarda qəzet və məcmuələrdə yazırlar. Bunu da unutmurlar ki, onlar Afrikaya, xüsusilə Qanaya əsl allah yolu, İsa dini gətirmiş, hər addımda kilsə tikmiş, qanalıların ruhunu «xilas etmişlər». Doğrudur: Akkranın küçələrində, Qananın yollarında yüzlərlə tam müasir avtomaşınlar başkiçəllədən sür’ətlə çapışır. Doğrudur: Oreon, Reks, Dünya, Roks kimi kinoteatrlarda qan tökməmək təlqin edən xristian kilsəsi nümayəndələri—müasir amerikalıların babalarının Amerika hindularına tutduqları divanı xüsusi iftixar hissilə təsvir edən boyeviklər nümayiş etdirirlər...

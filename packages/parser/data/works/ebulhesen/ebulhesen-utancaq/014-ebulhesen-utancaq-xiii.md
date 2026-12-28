@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=50'
 status: DRAFT
 ---
 Kəkliklə Laçın bir saatdan çox idi güman gələn yerlərdə Şahini axtarırdılar. Əvvəl mədəniyyət sarayına getdilər. Kəklik maşından düşməyib, Laçını içəri göndərdi. O, Şahini orada tapmadı, tez qayıdıb anasına təkid etdi:

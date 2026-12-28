@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 36
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=214'
 status: DRAFT
 ---
 Bəli, ilk növbədə ölkəni murdar əməlli zadəkanlardan təmizləmək: ad-san qazanmış başsızlardan, müftəxorlardan, rüşvətxorlardan! Xalqdan uzaqlaşmış mə’murları işdən qovmaq! Təxti-tacdan zəli kimi yapışıb millətin qanını soran boşboğazlıqları, adamların beyinlərini kütləşdirən, itaətkarlıq hisslərini, qul duyğularını möhkəmləndirən din xadimlərin — hamısını rədd eləyib qovmaq! Yalan satanları, ikiüzlüləri, sözdə bir, işdə başqa cür olanları — hamısını aşkara çıxarıb (?!) ifşa eləmək!...

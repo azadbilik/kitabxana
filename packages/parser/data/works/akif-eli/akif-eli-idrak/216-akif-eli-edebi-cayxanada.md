@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 216
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=62'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=63'
 status: DRAFT
 ---
 - Mən çox sanballı satirikəm. Lap Sabir kimi şerlər yazıram. İstəyirsən beş-altısını oxuyum?

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=255'
 status: DRAFT
 ---
 Gündüz saat birə yaxın idi. Bu vaxt Səlimə ancaq zavodda ola bilərdi. Nəcəf onun otağının pəncərələrindən, pərdələrin arasından içəri baxıb gördü ki, heç kəs yoxdur. Zavoda getdi. Darvazada xeyli dayanıb, uzun hasar boyunca o baş-bu başa gəzinməyə başladı. Bə’zi yerlərdə birmərtəbəli sex binaları zavodun hasarı ilə birləşir, burada bina hasarı əvəz edir, yenə hasar uzanırdı. Nəcəf sexlərin pəncərələrindən içəri baxır, Səliməni görə biləcəyinə ümidini üzmürdü.

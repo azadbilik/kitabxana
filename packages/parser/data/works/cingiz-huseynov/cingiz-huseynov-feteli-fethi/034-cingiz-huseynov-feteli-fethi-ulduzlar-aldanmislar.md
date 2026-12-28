@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 34
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=203'
 status: DRAFT
 ---
 – Qibleyi-aləm sağ olsun, pirlik səbəbilə dərxanədən kənar olub guşəgirlik ixtiyar etmişəm, lakin ulduzlarla əlaqədar bə’zi xoşagəlməz hadisələr məcbur etmişdir ki, hüzuri-pürnura şərəfyab olum. Novruzdan on beş keçmiş Mərrixin...

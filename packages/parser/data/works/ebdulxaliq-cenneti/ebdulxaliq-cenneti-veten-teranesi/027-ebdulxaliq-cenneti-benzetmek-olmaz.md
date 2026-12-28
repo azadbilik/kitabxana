@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 27
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=26612&pno=41'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=26612&pno=42'
 status: DRAFT
 ---
 Ləbin keyfiyyətin bənzətmək olmaz abi-əngurə,

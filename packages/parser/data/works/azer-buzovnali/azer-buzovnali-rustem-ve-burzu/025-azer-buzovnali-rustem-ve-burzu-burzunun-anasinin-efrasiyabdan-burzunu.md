@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 25
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=52'
 status: DRAFT
 ---
 Rəvan oldu şövqilə ol sərvinaz,

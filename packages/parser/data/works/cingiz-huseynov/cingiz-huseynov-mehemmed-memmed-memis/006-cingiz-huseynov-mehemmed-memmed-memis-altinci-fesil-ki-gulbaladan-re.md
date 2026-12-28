@@ -12,7 +12,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=17'
 status: DRAFT
 ---
 Məmiş evə çatar-çatmaz Hüsniyyə xanım çıxdı yoluna, əllərini həmişəki kimi yapışdırıb belinə dedi ki, Gülbala tapşırıb Məmiş gələn kimi təcili onu görsün.

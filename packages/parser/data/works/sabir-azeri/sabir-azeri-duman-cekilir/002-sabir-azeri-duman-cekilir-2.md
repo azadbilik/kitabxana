@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=104'
 status: DRAFT
 ---
 Cəlil bəyin evi kəndin başındaydı, ondan da o yana Dumanlı dərə, Biçənək düzü, ordan da o yana qayalıqlar, təpələr, dağlar başlanırdı. Geniş, güllü-çiçəkli, ağaclı həyəti vardı; hasardan qıraqda, dərənin qaşında, Şir qayanın (qaya doğrudan da şirə oxşayırdı) altında üçgözlü bir evi də vardı, o da hasara alınmışdı, bu evi Cəlil bəy özü üçün tikdirmişdi, hərdən darıxanda, nəsə, kimsə könlünə toxunanda gəlib bu evdə qalardı, nökərlərdən, qaravaşlardan heç kəs bu evə ayaq basa bilməzdi, bura təkcə Badam xanım gələrdi və görərdi ki, Cəlil bəy qapıdakı tək qarağaca söykənib uzaqlara—başında buludlar qaynaşan dağlara tamaşa edir. Badam xanım yaxınlaşar, bir müddət sakitcə dayanar, sonra qollarını arxadan Cəlil bəyin boynuna dolayıb pıçıldayardı: «Deyəsən, yenə tərlan uçmaq istəyir». Cəlil bəy kürəyində Badam xanımın qız döşü kimi yumru, bərk döşlərini, boynunda qollarının istisini hiss edər, saçının ətrini duyar, qayıdıb onu qucaqlar, möhkəm-möhkəm sinəsinə sıxardı. Badam xanımın belinin sümükləri şaqqıldar, çiyinləri nazilərdi, yenə də səsini çıxarmazdı, belə ucaboy, qüvvətli, zəhmli əri olduğu üçün, bu ər onu sinəsinə belə ürəkdən sıxdığı üçün sevinərdi. «Yeri, uşaqlara tapşır, atlansınlar, ova çıxacam, axşama gərək sənə ceyran əti gətirəm...»

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=44'
 status: DRAFT
 ---
 Bütün Naxçıvan bilirdi: cümə günü Mələkə Cəlaliyyənin qəbul günüdür. Bu gün kim onun qapısından nə istəyə girsə, əliboş, naümid qayıtmayacaq. Dulluq örpəyi örtmüş gəlinlər, oğlunu, sonuncu pənahını, çörəkverənini vətən yolunda qurban vermiş ağbirçəkli analar, həmin yolda nəvədən, — əlinin əsasından məhrum olmuş qoca dədə-babalar cümə günü Cəlaliyyənin Naxçıvan darvazasını diləklə döyərdilər.

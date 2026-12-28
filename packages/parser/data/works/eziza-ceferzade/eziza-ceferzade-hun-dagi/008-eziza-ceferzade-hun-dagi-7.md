@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=18'
 status: DRAFT
 ---
 Ayla gözəl idi, nazəndəydi. Ər igidlər kimi geyinsə də, incə qız-gəlin gözəlliyinin bütün çilvələrini saxlamışdı. Alptəkin bir anlığa gözlərini yumub onu toy libasında canlandırmağa çalışdı. Bacardı da. Qızın qırx kakili çiyinlərinə səpələnmişdi. Hər kakilin ucuna vurulmuş əlvan qotazlar bir-birinə bənd olmuş qızılı ipək üzərində sanki sarı-qırmızı-yaşıl-abı güllər açılmışdı. Döşündə, dolğun, canlar alan köksləri üstünə poqo—analıq rəmzidi... Ucsuz-bucaqsız çöllərdə ov dalınca, hərb cığırında çapanda o İne-tasların döşündə də bu poqodan çox görmüşdü. Atından enmişdi: Əllərini İne-tasın poqosuna sürtüb gözlərinə çəkmiş, ondan tutduğu çığırda uğur diləmişdi. Axı dönə-dönə böyüklərdən eşitmişdi ki, ruhlar Köktanrıya uçanda humay-inenin qulluğuna uçur. Buludlardan o yana yaşayan İne-humay ailələrinin qoruyucusu, uşaq ruhlarının pasibanıdır. Şamanlar öz ruhlarını bədənlərindən ayırıb göylərə göndərəndə, bu ruh

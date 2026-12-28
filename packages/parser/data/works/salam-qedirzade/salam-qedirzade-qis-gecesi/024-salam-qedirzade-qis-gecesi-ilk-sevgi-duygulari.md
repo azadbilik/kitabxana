@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 24
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=85'
 status: DRAFT
 ---
 Rəhman bağa gedib Adilin Moskvadan gəldiyini xəbər verəndə Diləfruzun gözləri parladı. Deməyə söz tapmayan Laloçka çaşıb özünü itirdi. Elə o axşam geyinib şəhərə yola düşdülər. Məmməd ağacdan yıxılıb əzildiyi üçün gətirə bilməyib qonşuya tapşırdılar.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=32'
 status: DRAFT
 ---
 Düşərgə bayrama hazırlaşırdı. Əslində bu hazırlıq çoxdan, heç buraya bina salmamışdan əvvəl, bir ay bundan irəli, analar, nənələr, xırda uşaqlara: «bayrama az qalıb. Gör balama nələr verəcəm. Nələr bişirəcəm!»—deyən gündən, uşaqların qəlbində başlamışdı bu bayram hazırlığı. Onsuz da dörd həftə idi ki uşaqları xırda tonqal qalayır, göz dəyməsin, dərdi-balası yanıb puç olsun deyə nənələr üzərliyi uşaqların başına hərlədib bu tonqallara atırdı. Oğlanlardan biri-cür’ət edib xırda tonqalın üstündən atılsa qarı nənə və qoca babalar onun qulağını çəkir, deyirdi:

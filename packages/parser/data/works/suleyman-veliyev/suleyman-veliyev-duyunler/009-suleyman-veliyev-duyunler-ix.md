@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=208'
 status: DRAFT
 ---
 Pakizə Qırovdağdan evə gələrkən anasını həmişəki kimi mehribanlıqla qucaqladı. Sonra Şirvan düzünün havasından, yol təəssüratından, yadından çıxıb maşında qoyduğu qarpızdan danışdı. Ancaq Nəcibəni aldatmaq çətindi. Ürəyinə nə isə dammış, qızının dilxor olduğunu hiss etmişdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=12'
 status: DRAFT
 ---
 Adaş müəllim dəhlizə çıxdı. Seyrəklikdi, o başda, qonşu redaksiyanın otaqları kandarında iki-üç jurnalist, əməkdaş əl-qolla danışır, səsləri gəlirdi. Adaş müəllimin başının üstə tavanda uğultu duydu. Dəhlizin tavanından qoşa borular keçirdi, korrektura kəmərləriydi. Sinq boruları bina tikilib başa gələndən xeyli sonra çəkmişdilər. Qəzet səhifələri onunla gedir. Mərmi kilizlərinə bənzər patronların içərisində dolanır, yığma sexinə göndərilir, orada düzəlib bir də qayıdırdı redaksiyaya, korrektura otaqlarına. Kimsə doğru demişdi yeni çəkiləndə: «Neft kəmərlərinə bənzəyir».

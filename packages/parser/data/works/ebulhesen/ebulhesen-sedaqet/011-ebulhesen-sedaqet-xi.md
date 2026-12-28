@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=145'
 status: DRAFT
 ---
 Rəfiyevin özü təyin etdiyi müşavirəni özünün də təxirə salmasının səbəbi var idi. O, rayonlara çıxanda qəzetlərdən birinin xüsusi müxbirini də özü ilə maşına mindirib aparmışdı. Üzümçülük sovxozları barədə xüsusi məqalə təşkil etmək niyyətində idi. Buna görə də Çaylıyevin, üç-dörd ay əvvəl yazılmış raportunu da portfelinə qoymuşdu. Müxbirin köməyi ilə bu raportun əsasında məqalə yazılıb qəzetə göndərilmişdi. Əhməd Nuriyevə və bir neçə nəfər başqa sovxoz direktoruna da üzüm sahələrini artırmadıqlarına görə qiyabi olaraq töhmət elan edildiyi xəbəri məqaləyə daxil edilmişdi.

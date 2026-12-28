@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 25
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=103'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=52'
 status: DRAFT
 ---
 *Uşaqlar və ölüm haqqında*

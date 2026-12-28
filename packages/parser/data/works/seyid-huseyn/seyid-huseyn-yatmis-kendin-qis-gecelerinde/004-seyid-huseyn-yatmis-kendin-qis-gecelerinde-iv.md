@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=14'
 status: DRAFT
 ---
 Müəllim kəndə vaxtından əvvəl qayıtdı. O, şəhərdə yalnız bir həftə qalmışdı. Darıxırdı. Onun belə gəlişi Telli üçün nagahani idi. Onu doqqazın qabağında atdan düşən gördükdə, ixtiyarsız olaraq tələsik pilləkənləri enib, qarşısına yüyürdü. Rizvan orada idi. Onu gördükdə geri qayıtmağa məcbur oldu. Müəllim ona baxaraq gülümsəyirdi.

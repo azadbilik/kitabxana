@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=218'
 status: DRAFT
 ---
 Təpə üstündəki ağacın kölgəsində Gülsüm, Xanım, Reyhan və balaca Hidayət nahar edirdilər. Poçtalyon Əmrah ağacın altına gələndə arvadlar onu dövrəyə aldılar. Həsrətli baxışlar Əmrahın əllərinə dikildi. Əmrah nəfəsi tutula-tutula Xanıma:

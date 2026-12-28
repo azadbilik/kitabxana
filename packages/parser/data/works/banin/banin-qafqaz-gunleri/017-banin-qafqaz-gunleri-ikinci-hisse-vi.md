@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=88'
 status: DRAFT
 ---
 Bakıda kommunist təbliğatı aparmaq çətin iş deyildi. Bakı dünyanın ən varlı şəhərlərindən biri olsa da, ictimai nəqliyyatı, su kəməri və kanalizasiyası çatışmırdı. Fəhlələr yönsüz daxmalarda yaşayır, az əmək haqqı alır, sahibkarlarla mübarizə apara bilmirdi. Deyirdilər ki, bir dəfə fəhlələr babam Musadan tələb ediblər ki, onlara sabun versin, əmək haqlarını artırsın və özlərinə insani münasibət göstərsin. Əvəzində isə babam köməkçilərinə belə bir göstəriş verib: "Onlara insani münasibət göstərin". Şəhərin varlıları ilə kasıbları arasındakı fərq çox nəzərə çarpırdı. Kommunistlərin ilk işi şəhərdə az müddətə elektrik tramvayını işə salmaq oldu. Bu inqilab tramvayının rəngi də qırmızı idi və axşamlar onun işıqları tamaşaya dönürdü. Sonra başqa yeniliklər də baş verdi.

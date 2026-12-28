@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=110'
 status: DRAFT
 ---
 Gecədən xeyli keçmiş həyətin ayağından zəncir səsi gəldi. Şiraslan oyandı, gündüzdən yuxusunu almışdı. Zəncir cingiltisi ilə birgə hay qopur, elə bil «tüşüm-tüşüm» çağırırdılar.

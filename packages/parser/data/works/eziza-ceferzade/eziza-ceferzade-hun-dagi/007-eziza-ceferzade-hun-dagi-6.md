@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=15'
 status: DRAFT
 ---
 Atlar, arabalar düzü-dünyanı tutub gedirdi. Hər gün sübh tezdən günəşdən əvvəl oyanırdılar. Çadırları, alaçıqları toplayıb dəvələrə, yük atlarına yükləyirdilər. Bu—kişilərin vəzifəsiydi. Qadınlar arasında da vəzifə bölgüsü müəyyən idi. Əl-ayağı iş tutan qarılar yır-yığışa kömək edir, qız-gəlinlər isə saçı ocağa çevirib axşam qurulan ocaqda yuxa bişirir, su qaynadır, uşaqları yedizdirir, geyindirirdilər. Bir aydan çox idi ki, səfər belə bir sür’ətlə gedirdi. Düşər-kələrdə bir neçə günlük bina salmırdılar.

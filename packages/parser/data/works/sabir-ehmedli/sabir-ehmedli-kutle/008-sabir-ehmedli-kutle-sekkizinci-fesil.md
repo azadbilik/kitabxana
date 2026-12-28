@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=62'
 status: DRAFT
 ---
 Üzü qışa gedirdi, günlər gödəlmişdi. Hava soyuyur, dənizdən acı küləklər baş qaldırırdı. Hərəkətin qabarını saxlaya bilməyənlərin könlündən bircə şey keçirdi: Bir şıdırğı yağış, qar yağsın, çovğun gəlsin. Çəkilib gedərlər evlərinə. Meydan boşalardı. Qaçan da allahı çağırırdı, qovan da. Əli göydə olanlar vardı. Ne'mət xitabət kürsüsündən əllərini qaldırırdı. Bu, əsir düşmüş əsgərin təslim görnüşü deyildi. Qollar iki yana açılır, dirsəkdən yuxarı qovzanırdı. Bu halda o, faşist «svastikası»nı, eləcə də çarmıxa çəkilmiş gənc peyğəmbəri andırırdı. Kütlə onun bu sayaq duruşuna itaət göstərirdi.

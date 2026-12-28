@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=28'
 status: DRAFT
 ---
 ...Dağüstü parkdan Sərxan hamamınadək Çəmbərəkənd adlanırdı. Çəmbər sözü — bəlli, əyri deməkdi. Bəs, kənd hardan girmişdi araya? Bakının ən tamaşalı, qənşər yamacı kənd imiş. Bu adın öz şirinliyi var. Bəlkə, mikrorajon əvəzinə eləcə kənd, oba söyləyək. Meydanda, dil üstündə yamança öcəş düşmüşdü.

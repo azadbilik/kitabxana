@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=211'
 status: DRAFT
 ---
 O, pillələri ağır-ağır qalxmağa başladı. Nəfəsi bir qədər tənkişirdi. Bir qədər! Ona elə gəlirdi ki, yanınca otuz il bundan əvvəl ilk dəfə qalxdığı bu pillələrdən elə indinin özündə də cavan bir qız quş kimi qalxır. Bu onun gəncliyidir. Həmişəki kimi əlindən tutub yanınca yeriyir, ona dayaq olur. «Qorxma» deyir, «büdrəməzsən» deyir. «Bu pillələri neçə çıxırdın, xatırla», — deyir. Xatirələr qolunun altından na’mə’lum bir qüvvət kimi təkan verib qaldırır onu. «Məndə xatirəyə dalmağa macal hanı» — deyir, «sən elə hər gün yanımdasan, bir an unudulmamısan ki, xatırlayam da...»

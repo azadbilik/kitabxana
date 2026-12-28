@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 34
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=21'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=57'
 status: DRAFT
 ---
 Ol ki, tən eylər yüzi şəmsi-dühayə şimdidən,

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 year: 1954
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=99'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=63953&pno=100'
 status: DRAFT
 ---
 *(zarafatla)*

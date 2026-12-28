@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=51'
 status: DRAFT
 ---
 Axşam qaranlığı düşəndə Zora öz zirzəmisinə qayıtdı. Fikri çox dağınıq idi. O, səhər tezdən Silanı yola salıb ondan ayrıldığı üçün qüssələnir, xüsusi tapşırıq aldığına görə isə sevinirdi. Qız indi yaxın bir dostu ilə görüşüb dərdləşmək ehtiyacı hiss edirdi. Ancaq bu mümkün deyildi. O, zirzəmidə tək idi. Kontinent də heç bir şey anlamırdı.

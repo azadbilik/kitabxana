@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=107'
 status: DRAFT
 ---
 Xorasan kürkünü çiyninə salıb, kürəyini mütəkkəyə söykəyən Hacı Atakişi buxarının yanında oturmuşdu. Alagöllər məsələsinin yenə təxirə salınması onu çox narahat edirdi. O, uzun müştüyünü sümürə-sümürə deyinirdi: «Bu divanxanaların işindən baş aça bilmirəm. Belə də şey olar, altı ayda şikayətinə baxmasınlar?! Görünür Baqratla Qrikor məhkəmə sədrini doyurublar, yəqin, yeri onlara verəcək. Yox, işə on ildən sonra da baxsalar, Alagöllər mənim ayağıma kəsilməlidir. – Ürəyinin yanğısını söndürmək üçün gücü gəldikcə müştüyünü sümürdü. – Allah göygöz pristava lənət eləsin. Nadürüst oğlu, kor dilənçi kimi hey alır. Məhkəmənin ağzına bir dil də atmır ki, iş düzəlsin. Heyif verdiyimiz ata və gəbələrə! Kim bilir, işə haçan baxacaqlar. Mən istəyirəm Alagölləri qış xamı eləyim».

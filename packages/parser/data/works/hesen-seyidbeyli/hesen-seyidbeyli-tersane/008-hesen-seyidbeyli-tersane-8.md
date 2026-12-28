@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=211'
 status: DRAFT
 ---
 Tərsanədən çıxarılanların ailə üzvləri zavodun qapısında dayanıb, işə gələndə və ya işdən çıxanda Əyyub Qəriblinin yolunu kəsir, ona ağır, acı sözlər deyir, o ki, var qarğış edirdilər.

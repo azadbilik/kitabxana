@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=19'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=10'
 status: DRAFT
 ---
 Yolunun üstündə tək ağac olub bitsəm,

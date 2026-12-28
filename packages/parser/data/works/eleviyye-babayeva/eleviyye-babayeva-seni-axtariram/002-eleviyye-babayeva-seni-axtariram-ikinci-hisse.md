@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=59485&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=59485&pno=56'
 status: DRAFT
 ---
 Elxan içəri girəndə redaktor müavini həmişəki adətinə rəğmən sözünü kəsmədi:

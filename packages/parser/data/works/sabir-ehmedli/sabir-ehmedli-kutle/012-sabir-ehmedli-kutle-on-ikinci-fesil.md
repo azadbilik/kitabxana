@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=86'
 status: DRAFT
 ---
 Tonqallar alovlanmışdı, hərbi hissə Bakının Baş meydanında ilk gün, ilk gecə axşamlayacaqdı. Gündüzlər hayqıran kütlənin gecəki halını görəcəkdilər. Nə təhər adamdı bunlar! Nə istəyirlər, axı. Belə iş, belə dözüm görünməyib. İndi SSRİ-nin çox yerində tə’til olur, nümayişə çıxırdılar. Amma axı, belə olmayıb. Bir ölkə, bir şəhər iki həftədir yığışıb bir meydana, iki həftədir qışqırırlar.

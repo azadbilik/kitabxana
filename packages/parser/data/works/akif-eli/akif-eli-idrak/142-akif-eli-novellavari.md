@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 142
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=43'
 status: DRAFT
 ---
 Yataqxanada tələbələr fağır bir tələbəyə tez-tez sataşır, incidirdilər. Yuduğu paltarlara çirkab atır, çörəyini, yağını-pendirini şkafdan xəlvəti oğurlayıb yeyir, mühazirə dəftərini gizlədirdilər. Bir ay belə, iki ay belə, üç ay belə...

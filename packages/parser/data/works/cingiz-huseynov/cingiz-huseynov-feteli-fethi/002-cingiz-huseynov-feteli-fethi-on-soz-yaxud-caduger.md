@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=7'
 status: DRAFT
 ---
 Cadugər hələ də sağdır, baxmayaraq ki, Fətəlinin tapşırığına görə Parisi divlərin və ifritələrin köməyi ilə yıxıb xarabaya çevirdiyi zamandan çox vaxt dünən bir əsr tamam idi, sabah artıq yarım əsr də keçəcək. Həmin o Paris vəlvələsinin vahiməsi dünyanı hələ də tir-tir titrətməkdədir. Bir çox başqa şəhərlərin, vilayətlərin, hətta bə’zi üzdən sağlam, içdən çürük dövlətlərin də uçulub dağılma təhlükəsi var idi və belə hallar keçmişdə az olmamışdı: qafqazlıların yaxşı yadındadır ki, vaxtilə Naxçıvan mahalına endirilən zərbədən—bu da Cadugərin əməlidir! — möhtəşəm Ağrı dağının bir tərəfi uçularaq ətrafda neçə kəndi dağıtmışdı.

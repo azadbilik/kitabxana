@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 84
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=82'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=43'
 status: DRAFT
 ---
 Bəhəmdillah, kitabi-Sə’ləbiyyə

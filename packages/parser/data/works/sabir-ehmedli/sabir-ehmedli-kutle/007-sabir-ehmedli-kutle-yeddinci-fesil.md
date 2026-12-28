@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=52'
 status: DRAFT
 ---
 Ertəsi Adaş müəllim döşüatlanmış işə yollanır. Yataqxanalar arası pilləkanı düşür. Tələbələr çaxnaş-madadır. Daş pillələrdə kimi başyuxarı, kimi başaşa-ğı tərpənir. Universitetin qabağında yığnaqdır. Onlar yenə də Meydana yollanacaqlar.

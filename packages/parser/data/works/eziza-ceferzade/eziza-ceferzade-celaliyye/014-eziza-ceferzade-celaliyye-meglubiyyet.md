@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=89'
 status: DRAFT
 ---
 Üfüqdə qara buluddan oğurlanmış günəş rəqibilə pəncələşir, arabir xırdaca zolaq tapıb yerə boylanmaq, sevgilisinin üzünə bir aləm dolusu nur saçmaq istəyirdi. Amma tezliklə sıx buludlar təzədən bu nuru udur, bu şüanı gizlədir; bircə tutam, bircə tel belə qoymurdu ki, oğurlanıb, can qurtarıb yerə düşsün... Bir-birilə pəncələşən, bir-birinin qanını axıdan, beynini partladan insanları oyatsın: «İnsanlar, əl saxlayın! Dayanın, çarpışmayın, nəfəs alın, dincəlin! Bircə axı nəyçün vuruşduğunuzu, bir-birinizi niyə qırdığınızı düşünün»,—desin. Bəlkə dumanlı başlar ziyalansın, qan örtmüş gözlər açılsın...

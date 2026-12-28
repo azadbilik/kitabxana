@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=147'
 status: DRAFT
 ---
 Baharın isti nəfəsi hər yerə yayılmışdı. Şəkinin çəmənləri gömgöy zanbağa dönmüş, həyətlərdəki tək-tük söyüd, alma, gilənar ağacları; güneylərdə qoyungözü, həməsür, çaqqala kolları düyməçələyib yarpaqlamış, su sahillərində bitən yarpız boy atmışdı. Bahar hər şeyi, hər yeri qışın soyuq qoynundan alıb, öz günəşli, ətirli bağrına basmışdı. Yenə sürülər dağlara yayılmış, naxırlar köyşənə otlamağa çıxmış, çütçülərin holavar səsi torağayların səsinə qarışmışdı.

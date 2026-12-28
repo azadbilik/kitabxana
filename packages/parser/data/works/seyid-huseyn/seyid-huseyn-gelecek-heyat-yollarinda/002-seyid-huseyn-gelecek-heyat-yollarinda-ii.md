@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=36'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=38'
 status: DRAFT
 ---
 Qaranlıq artıq çökmüşdü. Ötədə-bəridə tək-tək ulduzlar fərq edilirdi. Adının Ceyran olduğunu ancaq indi öyrəndiyim bu qadın mənim üçün olduqca şirin, şirin olduğu qədər maraqlı bir söhbət başlamışdı. O özünün həyatını, onu boşayan ərinin sərgüzəştlərini nağıl edirdi.

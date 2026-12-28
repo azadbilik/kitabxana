@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=132'
 status: DRAFT
 ---
 Teymur qapını açıb arvadını və oğlunu ayıltmamaq üçün ayağının ucunda dəhlizə keçdi, ehmalca qapını bağlayıb, paltosunu çıxartdı və birdən diksinib sağ tərəfinə baxdı.

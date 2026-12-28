@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=21'
 status: DRAFT
 ---
 – ...Xalq üçüncü gündür ki, bu meydana yığışmışdır. Gecə-gündüz millətin səsi ucalır. Azərbaycan xalqı öz qanuni tələblərini irəli sürür. Azərbaycan torpağına hər hansı təcavüz, qəsd dərhal dayandırılmalıdır. Azərbaycan respublikasının SSRİ konstitutsiyası və respublika konstitutsiyası ilə təsbit edilmiş hüquqları göz- 39 lənilsin. Xalq öz taleyini öz əlinə alıb, özü həll etsin. Bizim qeyrətsiz rəhbərlərin səhlənkarlığı ucundan min hektarlarla torpağımız Ermənistana verilmişdir. Qazax—Gədəbəy, Laçın—Kəlbəcərdən ermənilərə pay verilmiş əkin yerlərimiz, münbit Azərbaycan torpaqları geri alınmalıdır. Torpaqdan pay olmaz!

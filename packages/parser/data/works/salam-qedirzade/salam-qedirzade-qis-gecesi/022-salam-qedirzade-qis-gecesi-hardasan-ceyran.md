@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=78'
 status: DRAFT
 ---
 O bu gün də evə kor-peşman qayıdırdı. Qəribə idi, sanki hər şey qəsdən Ceyranı Adildən ayrı salmaq üçün belə edilmişdi. Adam gördüklərinə də inanmaq istəmirdi. Dəniz kənarında Ceyrangilli evlərindən əsər-əlamət qalmamışdı. O ikimərtəbəli binanın yerində indi, alçaq dəmir məhəccərlə dövrəyə alınmış yamyaşıl bir bağça salınmışdı.

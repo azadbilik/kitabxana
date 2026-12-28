@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=575516&pno=4'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=575516&pno=171'
 status: DRAFT
 ---
 ### Dustaq yaşa

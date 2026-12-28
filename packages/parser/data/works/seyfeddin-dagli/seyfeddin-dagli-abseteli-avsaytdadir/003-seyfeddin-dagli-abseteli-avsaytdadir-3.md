@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=46'
 status: DRAFT
 ---
 –Bəh, bəh, bəh!.. Adama bax, maşına bax, ay arvad! Elə bil «Mayovkaya» çıxıblar.

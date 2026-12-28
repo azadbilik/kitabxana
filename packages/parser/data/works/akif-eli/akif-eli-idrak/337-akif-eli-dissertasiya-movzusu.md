@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 337
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=91'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=92'
 status: DRAFT
 ---
 “Süründürməçiliyin sirrləri.”

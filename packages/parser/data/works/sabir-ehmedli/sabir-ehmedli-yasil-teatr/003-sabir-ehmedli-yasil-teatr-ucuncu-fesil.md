@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=116'
 status: DRAFT
 ---
 Kainatın başlıca nigarançılığı Şərqiyəkildəndi. Şərqiyə bacısının dolanışığına küsənirmiş kimi əli qoynunda darvazaya gedir, qayıdırdı. Təl’ət otaqdan çıxmır, hərdən astanada görünür, təzə qonşu səmti qanlı-qanlı süzüb çəkilirdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=42'
 status: DRAFT
 ---
 Daş karxanalarının mədəniyyət sarayı şəhərin axar-baxarlı, hündür bir yerində tikilmişdi. Bu axşam burda təşkil edilən müsamirəyə avtobusla, trolleybusla, taksi maşınları ilə, xüsusi "Moskviç" və "Volqa"larla xeyli adam axışıb gəlirdi.

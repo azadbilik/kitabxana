@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=138'
 status: DRAFT
 ---
 Yasəmənin qərarı qəti idi: hökmən gərək Peykər xanımı dilə tutub öyrənə idi ki, axı, bu dostlara nə olub, nə üçün axı, Əlihüseyn belə qaşqabaqlıdır? Əlihüseyndən bunu soruşmağa ürək eləmirdi, daha düzü, onun yanında Rəfiyevin adını çəkə bilmirdi. Onlar ki çoxdanın dostu idi. Qırsaqqız olub ərinin yaxasından yapışaraq, ondan soruşa bilmirdi ki, niyə qaramata batıb qalmısan? Qorxurdu birdən deyə ki, "filan-filan pis iş görmüşəm, halal çörəyimə haram qatmışam". Ərindən bunu eşitsə, o, uşaqlarını da götürüb dinməz-söyləməz evdən çıxıb gedəsi idi...

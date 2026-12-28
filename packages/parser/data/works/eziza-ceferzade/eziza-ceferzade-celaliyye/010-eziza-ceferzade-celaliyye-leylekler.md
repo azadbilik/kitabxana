@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=75'
 status: DRAFT
 ---
 Olçay nənəsinə dəymək üçün gəlmişdi. İçəri girəndə babasını qeyri-adi hərəkətdə gördü. Həmişə ağır tərpənişli qoca, elə bil evdə özünə yer tapa bilmirdi. Əvvəlcə qıza elə gəldi ki, bəlkə nənəsinin halı lap xarablaşıb, qoca da ona görə özünü itirib, yerində duruş gətirə bilmir. Elə harasa çıxır, nəsə eləyir. Amma gözü ocaq yerinin üst qatında salınmış nənəsinin yatağına sataşanda, səhvini anladı. Nənə elə keçənlərdə gördüyü kimi idi. Nə yaxşılaşmışdı, nə pisləşmişdi. Yaşı səksəni ötmüş qarı idi. Arıqlamışdı. Zəifləmişdi. Üzündə bir cüt gözdən, bədənində bir cüt əldən başqa hərəkət qalmamışdı. Odu ki, Olçay axır vaxtlar tez-tez Mələkədən izin alıb evə gəlir, babanın yarımçıq qoyduğu bir işi tamamlayırdı. İndi isə evdə ayrı əlamət vardı.

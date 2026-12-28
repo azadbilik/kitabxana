@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=55'
 status: DRAFT
 ---
 Elə qalmaqallı bir dövrə gəlib çıxmışdıq ki, bu dövr tarixçilərə çoxlu mövzu verdiyi kimi, xalqın əzabını da artırırdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=109'
 status: DRAFT
 ---
 Qaranlıq bir gecə idi. Göydə bir ulduz da yox idi. Svyatoy Yakob qəsəbəsi dərin sükuta qərq olmuşdu. Adama elə gəlirdi ki, hamı şirin yuxu görürdü. Ancaq bir nəfər yatmırdı. O, qəsəbənin kənarındakı bir çığırla tez-tez irəliləyirdi. Bir neçə dəqiqədən sonra o, sür’ətini azaltdı və kiçik bir evə yetişib qanını döydü.

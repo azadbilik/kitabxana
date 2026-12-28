@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=48'
 status: DRAFT
 ---
 Tutqun qış şəhərlərindən birində fröyleyn Anna Leylanın yatıb qaldığını güman edib otağın qapısını döydü. Cavab gəlmədi. Fröyleyn Anna qapını açarkən qışqırıb hayküy saldı. Gecədən otaq boş imiş: pərdələr bağlanmamış, çarpayıya toxunan olmamışdı. Leylanın özü isə əlli-ayaqlı yoxa çıxmışdı. Fröyleyn Annanın həyəcandan qıçları əsir, ürəyi çırpınırdı. Bəs hardadır bu dəcəl uşaq? Fröyleyn Anna masanın üstündə bir məktub tapdı. Tələsik məktubu açıb oxudu və gözləri kəlləsinə çıxdı: “Sevdiyim və ayrı yaşıya bilmədiyim bir kişi ilə gedirəm. Məni axtarmayın. Bağışlayın. Əlvida.”

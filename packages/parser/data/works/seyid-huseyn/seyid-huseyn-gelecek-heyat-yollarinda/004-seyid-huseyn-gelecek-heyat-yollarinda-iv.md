@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=36'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=45'
 status: DRAFT
 ---
 Aradan iki il də keçdi. 27-ci ilin mart ayı bitmək üzrə idi. Beşinci Azərbaycan Şuralar qurultayı hələ bitməmişdi. İlk baharın yeni həyatverici günəşi özünün ilıq və munis şüasını ətrafa saçmaqla qışın bıqdırıcı və soyuq havasına qələbə çalmaqda idi. Ağacları daha kölgəsiz bulunan şəhər bulvarında oturub hökumət rəisi Musabəyov yoldaşın qurultay qarşısında etdiyi məruzə üzərinə davam edən və qəzetlərdə nəşr olunan müzakirələri mütaliə edirdim. Birdən birisi qarşımda duraraq mənə salam verdi. Başımı qaldırınca Ceyranı gördüm...

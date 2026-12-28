@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 49
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=278'
 status: DRAFT
 ---
 Bəli, hökmdar dünyanın tərəqqisindən qafil və bixəbər öz paytaxtında oturub, elə bilir ki, hökmranlıq yaxşı libas geyməkdən, dadlı xörək yeməkdən, camaatın canına və malına hakim olmaqdan ibarətdir, halbuki ətrafda aclıq, cəhalət və addımbaşı ədalətsizlik hökm sürməkdədir, amma təki hökmdarın adı ucalsın, döşü nişanlı, rütbəli qullar ona səcdə edib yaltaqlansınlar, satqın şairlərin tə’rifini eşitsin:

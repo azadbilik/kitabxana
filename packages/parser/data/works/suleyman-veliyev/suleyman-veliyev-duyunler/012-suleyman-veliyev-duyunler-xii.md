@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=226'
 status: DRAFT
 ---
 Səyyarə özünü həmişə xoşbəxt sayardı. Hələ ərə getməyən cavan dostlarına deyərdi: «Hər şeydən əvvəl nə etmək istədiyini yaxşı bilməlisən». Keçmişdə məğrur, nazlı-qəmzəli olsa da, sonralar yaxşı ailə həyatı qurmağı arzu edirdi. Kişisi Nəcəf ağırməcaz idi. Nadir hallarda gülüb-danışardı. Ancaq Səyyarə ərindən şikayətlənə bilməzdi. Nəcəf müstəqil, e'tibarlı adam idi. Bir cərrah kimi hörməti ildən-ilə artırdı. Uşaqları yaxşı oxuyurdu. Evləri hamının üzünə açıq idi. Varlığa nə darlıq?! Səyyarənin maaşı da az deyildi. Aptek müdiri idi. O, son vaxtlar kökəlmişdi. Bu, ona yaraşır, vüqar və əzəmət verirdi. Əvvəlki naz-qəmzəsindən də bir əsər qalmamışdı. Onu indi sakit, mülayim adam kimi tanıyırdılar. Növbətçi aptekçinin pəncərəsi qarşısında mübahisə düşəndə, o ehmallıca narazı qalan alıcıya yaxınlaşıb səbir-təmkinlə məsələni öyrənər, bir tədbir tökərdi. Əsəbi, kəmhövsələ adamlar onun mülayim təbəssümünü görüb sakitləşərdilər. Ancaq bu günlərdə heç gözlənilmədiyi halda o özündən bərk çıxdı.

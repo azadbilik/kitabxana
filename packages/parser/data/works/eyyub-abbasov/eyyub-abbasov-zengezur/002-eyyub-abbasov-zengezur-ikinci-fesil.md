@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=9'
 status: DRAFT
 ---
 Batmaqda olan günəşin solğun şüaları Şəkinin şimalında Kilsəli, cənubunda isə Qonaqgörməz dağlarının zirvəsində oynayırdı. Yavaş-yavaş əl-ayaq yığışırdı. Biçinçilər yüklü atlarını, ulaqlarını kəndə sürür, naxırçılar mal-qaranı köyşəndən qaytarır, xırman döyənlər öküzləri vəldən açıb suvarır, yemləyir, tövlələrdə, həyətlərdə rahatlayırdılar. Gəlinlər, qızlar səhənglərini, bardaqlarını çiyinlərinə alıb, sallana-sallana bulağa gedirdilər. Onlar yeridikcə, köynəklərinin ətəklərinə, küləcələrinin yaxalarına tikdikləri sarmalar, gümüş pullar səslənirdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=115'
 status: DRAFT
 ---
 Oktyabrın axırına yaxın atamdan teleqraf aldıq. O, xəbər verirdi ki, yaxın vaxtda yola düşməlidir. Biz qatara minib Batuma, onun görüşünə getdik.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=22'
 status: DRAFT
 ---
 Yayın səfalı, lətif bir günü idi. Qışlaqdakı köçərilər yavaşyavaş Şıxlı kəndinə toplaşırdılar. Hər zaman bir məzarıstan sakitliyi daşıyan bu kənddə qızğın bir hərəkət, adam qaynaşması müşahidə olunurdu. Qışda uçmuş damlar, rəxnələnmiş hasarlar təmir edilirdi. Kəndin ötəsində-bərəsində yumurtadan yeni çıxmış cücələr, oynaqlaşan oğlaqlar görünür, körpə quzuların mələməsi, köpəklərin hürməsi eşidilirdi.

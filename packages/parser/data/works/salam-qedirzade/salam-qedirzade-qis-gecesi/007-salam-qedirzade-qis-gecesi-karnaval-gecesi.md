@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=20'
 status: DRAFT
 ---
 Çərşənbə günü idi. Axşama az qalırdı. Batan günəşin şəfəqləri buludları od rənginə boyamışdı. Bakının səması fırtınadan çıxmış okeanın sinəsi kimi sakit və ləkəsiz görünürdü. Hava isti olsa da, arabir Xəzərdən sərin yel əsir, özü ilə dənizin xoş ətrini gətirirdi.

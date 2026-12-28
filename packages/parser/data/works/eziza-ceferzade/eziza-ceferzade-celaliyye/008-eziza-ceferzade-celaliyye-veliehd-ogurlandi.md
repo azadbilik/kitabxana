@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=64'
 status: DRAFT
 ---
 Uşağın yox olduğunu eşidən kimi Mələkə həyəcanla Mahim anadan soruşdu:

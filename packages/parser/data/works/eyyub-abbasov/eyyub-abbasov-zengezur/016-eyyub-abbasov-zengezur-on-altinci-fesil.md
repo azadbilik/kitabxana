@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=110'
 status: DRAFT
 ---
 Şahmərdan həbsxananın dəmir barmaqlı dar pəncərəsindən fikirli-fikirli Keçəldağa baxırdı. Yaz açılandan payızın ilk aylarına qədər sinəsini gül-çiçək bəzəyən, otu saralmayan bu dağ elə bil ağ kəfən geymişdi. Ətəkləri, Gorusun içindən axan çaya qədər uzanmış, başı kirs bağlamış dağ sanki Şahmərdanla bir fikirdə idi. Elə bil o da amansız qışın əlində dustaqdı. Şahmərdan qollarını kəsən zəncirdən, nəfəsini boğan həbsxanadan, məhzun görünüşlü bu dağ isə, qardan, borandan şikayətli idi. Dağ sanki indicə dil açıb deyəcəkdi: «Kaş tezliklə yaz açılaydı, yay girəydi, qardan, buzdan silkinib çıxaydım, bənövşə ilə yarpız ətrini hər yerə yayaydım. Tərəkəmə mənə qonaq gələydi, gen sinəmdə alaçıqlar qurulaydı. Qız-gəlinlərin nəğməsini, çobanların tütək səsini bir də eşidəydim…».

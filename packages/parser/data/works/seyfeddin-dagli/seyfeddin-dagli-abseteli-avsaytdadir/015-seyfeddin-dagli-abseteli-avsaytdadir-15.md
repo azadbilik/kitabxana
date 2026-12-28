@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=88'
 status: DRAFT
 ---
 Payız idi. Özü də eləsindən ki, nə isti, nə soyuq. Nə qar yağırdı, nə yağış. Təkcə külək vardı Bakıda. Bağlar hələ təzə moda paltarını geyməmişdi. Ancaq yarpaqların rəngindən baş açmaq olmurdu ki, onlar yaşıldır, yoxsa sarı. Yeni dərs ili başlanmışdı. Amma ali məktəblərin yuxarı siniflərində çox vaxt az tələbə olurdu. Bə’zi gənclər dərsdən qaçıb stadiona gedirdilər.

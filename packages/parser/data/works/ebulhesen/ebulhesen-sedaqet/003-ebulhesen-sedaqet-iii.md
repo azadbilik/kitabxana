@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=122'
 status: DRAFT
 ---
 Köçərinin maşını yolun kənarında onu gözləyirdi. Molla Səfinin işarəsi ilə qəbiristandan çıxan kimi Köçəri qolundan tutub Əhmədi maşına oturtdu.

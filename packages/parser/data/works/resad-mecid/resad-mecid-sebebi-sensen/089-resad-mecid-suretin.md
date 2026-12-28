@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 89
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=68'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=70'
 status: DRAFT
 ---
 Beynimdə qara buludlar sıxlaşanda,

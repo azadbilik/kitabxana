@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 28
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=21'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=51'
 status: DRAFT
 ---
 Çü gülşəni-canına qıldı nəzər gözüm,

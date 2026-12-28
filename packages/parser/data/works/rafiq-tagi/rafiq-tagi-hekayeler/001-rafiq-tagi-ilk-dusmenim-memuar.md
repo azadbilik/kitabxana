@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=129439&pno=4'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=129439&pno=5'
 status: DRAFT
 ---
 Həsənağa 10 yaşında öldü. Öldü də yox, gəbərdi, gəbərdi də yox, xosunvay oldu. İndi mən öz həmyaşımdan, ilk düşmənimdən düz 45 il böyüyəm. "O, rəhmətə getdi", "haqq dünyaya qovuşdu", - onun barəsində bu cür-bu sayaq şirin-şəkər cümlələrə də dilim gəlmir. Dəyməz. Üstəlik, onsuz elə yalançı-əttökən mədəni sözlərə məndə səbir-qərar qalmayıb. "Mədəni" deyəndə - çürük və boş, bayağı-şit, süni-bürokratik sözlər.

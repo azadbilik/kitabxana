@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=130'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=173'
 status: DRAFT
 ---
 «Günlər, aylar, illər bir-birini əvəz elədi. Ay ötdü il dolandı. Oxudum da. Qurtardım da. Həkim də oldum. Baş-başa düz beş il, əsl insan ömrü yaşadıq. Amma Səriyyə ana demişkən «sən saydığın qoy dursun — gör fələk nə sayır». Fələk donu geymiş qanlı müharibə başlandı. İki balam Səriyyə ananın əlində qaldı. Mən qospitalda işləməyə başladım. Əlmirzə elə davanın ilk günündən getdi. Bu, artıq özgə mövzudur. Bu, artıq başqa dəftərdədir. O ağır, o qanlı-qadalı, o namus bildirən illərin macərası, sərgüzəşti, tarixi...

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 29
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=195'
 status: DRAFT
 ---
 Bənəvşə ilə Fərman Hacı Atakişinin yatağının sağ tərəfində, Tamaşa baş tərəfində, Abbasəli isə aşağı tərəfində oturmuşdu. Hamı bikef və susmuş halda, Hacının saralmış, tüklü üzünə baxırdı. Hacı arıqlamış, gözləri çuxura düşmüşdü. O, yaranın ağrısından hərdənbir inləyir, sayıqlayan adamlar kimi, bu hala düşdüyündən şikayətlənirdi.

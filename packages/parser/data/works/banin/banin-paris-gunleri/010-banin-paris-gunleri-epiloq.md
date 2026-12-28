@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=105'
 status: DRAFT
 ---
 Onlar evləndilər və xoşbəxt oldular. Amma nağıllardan fərqli olaraq, onların daimi xoşbəxtliyi haqqında danışmırıq. Gələcəyi əvvəlcədən demək istəmirik.

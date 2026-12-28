@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=203'
 status: DRAFT
 ---
 Böyük bazarda hay-küy birdən-birə susdu; satıcıların səsi kəsildi. Hamının qorxu dolu gözləri bazar ağzına dikildi. İri tabaqlarda yeməli şeylər satan qadınlar bir-birini itələyərək qaçmağa başladı. Bir anlıq sükutu ajanların bağırtısı əvəz etdi. Onlar qolubağlı bir gənci qabaqlarına qatıb meydançaya gətirdilər. Gəncin papağı yox idi. Qan-qeysan olmuş saçları alnına və kiçkahlarına yapışmışdı. Üzünü, gözlərini qan örtmüşdü. Rəngi mə’lum deyildi. Köynəyinin qolu cırılmış, yaxası parçalanmışdı. Bədəni göyərmişdi. Həddən ziyada döyülməsinə, əziyyətlər çəkməsinə baxmayaraq, sinəsini irəli vermiş, başını dala atmış, çox məğrur yeriyirdi. Lakin ara-sıra zəiflik üstün gəlir, gənc səndələyir, arxadan gələn cəlladın qamçısı kürəyinə dəyincə yenidən qamətini düzəldirdi.

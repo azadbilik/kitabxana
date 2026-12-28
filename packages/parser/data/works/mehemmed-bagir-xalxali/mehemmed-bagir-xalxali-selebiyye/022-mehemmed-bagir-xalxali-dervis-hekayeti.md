@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 22
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=27'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=15'
 status: DRAFT
 ---
 Qəzarə bir nəfər dərvişi-mahir,

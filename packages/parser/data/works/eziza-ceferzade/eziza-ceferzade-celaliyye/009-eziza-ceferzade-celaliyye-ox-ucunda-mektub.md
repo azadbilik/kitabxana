@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=69'
 status: DRAFT
 ---
 Bir həftə idi ki, Mələkə Cəlaliyyə qəfəsə salınmış pələng kimi çırpınırdı. Yediyini bilmirdi. İçdiyini bilmirdi. Kiminlə, nə danışdığını bilmirdi. İki zərbə birdən almışdı, köksündən: Aydoğmuşun xəyanəti öz-özlüyündə ağır idi. İstisi ürəyinə vururdu. Mələkə onu atası oğlanlarından seçməmişdi. Mələkə onu ən inanılmış qulu—qulumu? Yox, yox, ən sadiq nökəri—nökərimi? Yox, yox, ən e’tibarlı dostu, canıciyəri bilirdi. Sədaqətli dost itirməkdən böyük dərd varmı bu gen dünyada? Var! Bala itirmək! Ana üçün bala itirmək gen dünyanı dar edərmiş. Ana üçün bala itirmək—diri gözlü ölümü görmək imiş! Ana üçün bala itirmək diri-diri candan ayrılmaq imiş! Bu yara göbəyinin tən ortasından dəymişdi— bətnini yandırırdı! Bu yara döşlərinin kilələrindən dəymişdi—mayasını yandırırdı. Bu yara—ağzından dəymişdi— dilini-dodaqlarını yandırırdı. Yaman yaraydı bala dərdi! Dözülməz idi! Ona nə eləmişdilər?! Nəyçün eləmişdi bu işi Aydoğmuş? Nəyi çatmırdı? Dövlətdən—dövləti, izətdən—izzəti, hörmətdən—hörməti vardı. Nəyi çatmırdı Aydoğmuşun?

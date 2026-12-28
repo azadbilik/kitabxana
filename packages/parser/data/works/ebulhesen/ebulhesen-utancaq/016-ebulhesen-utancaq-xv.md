@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=54'
 status: DRAFT
 ---
 Ağagül səfərə hazır idi. Ayın ortalarında gedəsi idi. Amma Mayanın xatasının sovuşduğundan tamam arxayın olmaq üçün azarlılıq bəhanəsi ilə ləngimişdi.

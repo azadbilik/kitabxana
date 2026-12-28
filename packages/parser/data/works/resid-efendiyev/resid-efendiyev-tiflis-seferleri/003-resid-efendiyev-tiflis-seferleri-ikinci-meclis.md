@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=75'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=78'
 status: DRAFT
 ---
 *Vaqe olur Tiflis şəhərində, qəstin nömrəsində. Bir təxt yorğan-döşək ilə qurulmuş, bir masanın üstündə qrafin, lampa, ətrafında stullar düzülüb, bir tərəfdə əlüzyuyan, divar güzgüsü və sairə nömrəyə məxsus əcnas qoyulmuşdur. Pərdə açılan nömrədə kimsə yox, Qapı açılır, nömrə xidmətçisi əlində Mərdan bəyin çamadanı içəri girir və qapıdan çölə xitabən çağırır.*

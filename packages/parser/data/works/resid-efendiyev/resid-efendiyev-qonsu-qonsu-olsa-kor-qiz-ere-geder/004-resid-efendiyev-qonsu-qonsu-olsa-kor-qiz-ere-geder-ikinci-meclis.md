@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1913
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=30'
 status: DRAFT
 ---
 *Vaqe olur Zərbəli bəyin evində. Çiçixanım xanım samavar qırağında çay töküb içir, Sona xanım tikiş tikir*

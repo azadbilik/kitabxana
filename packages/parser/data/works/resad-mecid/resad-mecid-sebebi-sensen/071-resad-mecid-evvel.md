@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 71
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=40'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=59'
 status: DRAFT
 ---
 Əvvəl qəlbin çırpınacaq

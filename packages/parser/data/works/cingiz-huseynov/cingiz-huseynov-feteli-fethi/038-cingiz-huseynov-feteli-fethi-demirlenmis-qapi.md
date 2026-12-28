@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 38
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=224'
 status: DRAFT
 ---
 pəncərə dəmir şəbəkə ilə örtülmüşdür, libasını çıxarmışlar, yüngülcə köynək var əynində, halbuki qışdır, şaxtadır, qaş qaralmışdır, körpüdən adladı, qaranlıq tavanın altından keçdi... kiçik darısqal otaqdır, dəmir çarpayı üstünə cod adyal çəkilmişdir, qolu uzun qalın kətan köynək verdilər ona.

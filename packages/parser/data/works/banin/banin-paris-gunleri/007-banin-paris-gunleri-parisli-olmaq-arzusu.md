@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=63'
 status: DRAFT
 ---
 Yenə də Gülnardan danışaq. Ağ mühacirlər haqqında söhbətimiz isə qurtarmır, daha doğrusu, hələlik qurtarmır. Gülnarın Jozezugildə verdiyi ziyafət bir tərəfdən ağ mühacir Nikolay Karpovun, digər tərəfdən isə Mişel Muratın məclisə gətirdiyi yüksək fransız cəmiyyətinin nümayəndəsi Jerom dö Labüserin onunla yaxınlığına başlanğıc oldu. Bir-birinə belə zidd olan iki başqa adam təsəvvür etmək çətindir. Yeganə oxşar cəhətləri hər ikisinin kişi olması idi. Nikolay Karpov əsl rus idi, yaraşıqlı, boy-buxunlu, səfeh və mədəniyyətsiz olsa da gözəgəlimli kişi idi. Zahirən sısqa görünən Jerom isə yüz faiz fransız idi, əyalət zadəgan nəslindəndi. İstər milli, istərsə də başqa ənənələrə bağlılığı olmayan, hər şeylə, hamı ilə maraqlanan, amma heç kimin təsirinə düşməyən bir adamdı. Hər cür təsirdən uzaq durmasına isə bəzən öz fəlsəfi görünüşləri, bəzən də fiziki zəifliyi səbəb olurdu. Təpədən dırnağa qədər ziyalı, amma Nikolayın ikrahlı ifadəsincə «cılız məxluq» sayılan bu adam çox zavallı idi və Gülnarı ziyalı qadına çevirmək arzusu ilə yanırdı.

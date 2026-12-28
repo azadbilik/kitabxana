@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=51'
 status: DRAFT
 ---
 Vahan dülgərxana açmaq üçün kəndlilərdən bina istəmişdi. Lakin boş bina tapa bilmirdi. Nəhayət, Armenaka ağız açmışdı. O, Vahanın sözünü yerə salmayıb qonşunun boş samanlığını təvəqqe ilə alıb ona vermişdi.

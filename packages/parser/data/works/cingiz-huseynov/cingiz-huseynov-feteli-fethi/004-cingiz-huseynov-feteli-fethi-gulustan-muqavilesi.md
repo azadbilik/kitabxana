@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=20'
 status: DRAFT
 ---
 bağlandı da, imzalanıb möhürləndi də. Və Bakı, Qarabağ, Quba, Dərbənd... — əlifba sırası uzundur — Gəncə, Talış, Şəki, Şirvan və habelə Dağıstanla Şərqi Gürcüstan həmişəlik olaraq Rusiya imperiyasına daxil oldu. Şimal pəhləvanı bu cılız, cansız xanlıq və vilayətləri «hopp» eləyib uddu və udub toxtadı, sonra yan-yörəsinə boylanıb fikrə getdi, uzaqlara göz gəzdirib parlaq gələcəyini düşündü.

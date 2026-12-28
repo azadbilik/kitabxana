@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=139'
 status: DRAFT
 ---
 İş üstündə, iməçilik vaxtı, pilləkən başında Xeyransa arvada baş çəkməyə gedəndə, axşamlar küçəyə çıxanda bir-birini zooparkda qoyulan adlarla səslədilər.

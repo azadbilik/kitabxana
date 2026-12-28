@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 40
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=234'
 status: DRAFT
 ---
 «...Yox, inanmıram! Böhtandır, yalandır! Sən də yanılırsan, sənin hərəməğan da yanılır! Mən xalqa azadlıq gətirmişəm! Mən ona xoşbəxtliyin nə olduğunu bildirmişəm! Və inandırmışam ki, insan kimi yaşayıb insan kimi həyat sürmək, yaxşını pisdən seçmək, xeyri-şərdən ayırmaq mümkündür! Mən onu aclıqdan, qul kimi yaşadığı həyatdan qurtaracağam və bu hökmən olacaqdır!..»

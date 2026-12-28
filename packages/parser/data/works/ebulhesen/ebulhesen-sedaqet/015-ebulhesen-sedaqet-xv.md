@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=162'
 status: DRAFT
 ---
 El arasında marta "boz ay" deyirlər. Amma yuxudan tez qalxanlar gözəl bilirlər ki, bu "boz ay"ın sabahları necə rəngarəng olur. Bir də görürsən ki, göyəmi, qanovuzu yaylıq çəkildi başımız üstə çevrilmiş ilıq, saf göy qübbəsinin ətəyinə. Sonra üfüqdən Fitatın şalı rəngində narıncı şəfəqlər sıyrıldı və yavaş-yavaş bütün gündoğan tərəf narıncı rəngə boyanmağa başladı. Sonra bu rəngin çalarları yayıla-yayıla solub ağardı.

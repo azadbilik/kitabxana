@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=124'
 status: DRAFT
 ---
 Şahmərdan, anasının çörək qoyduğu balaca xurcunu götürüb evdən çıxdı. Gülməlinin halı pozulmadı. Özünü sakit, toxtaq saxladı. Gilə kövrəldi:

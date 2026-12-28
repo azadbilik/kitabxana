@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=124'
 status: DRAFT
 ---
 Badam xanım yuxuya gedəndən neçə dəfə diksinib ayılmış, ərini yanında görəndən sonra təzədən yuxulamışdı; buna görə də indi, gün doğandan xeyli sonra da şirin-şirin yatırdı. Cəlil bəy də çöldə çay qoyurdu, çay qaynayanda, arvadını oyatdı.

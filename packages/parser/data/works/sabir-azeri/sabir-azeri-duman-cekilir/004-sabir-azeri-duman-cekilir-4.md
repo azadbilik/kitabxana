@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=107'
 status: DRAFT
 ---
 Milisioner Qaraşın həyətinin çoxu çəpərlənmişdi, azca yeri—alaqapının yanları barı idi; indi milisioner Qaraş bu barının dalından kənd yoluna, məktəbə, Cəlil bəyin evinə tamaşa edirdi. Dörd gün irəli rəisinin dediyi sözlər yuxusunu ərşə çəkmişdi: «Pis işləyirsən. Gözünün qabağındaca Şura hökumətinin ayağının altını qazırlar, sən də ağzını açıb tamaşa eliyirsən, ya görmürsən, ya da görürsən, üstünü malalayırsan!» «Niyə, düşmən-zadam bəyəm bu hökumətə?—Qaraş ah çəkdi.—Kimdi bu ayaq altı qazan?» Qaraş orda da belə soruşdu. Kaş heç soruşmayaydı, rəis çin atına mindi, dedi ki, bunu mən səndən xəbər almalıyam. Hələ bu harasıdı, sonra elə sözlər dedi ki, Qaraş az qala ayaq üstəcə keçinəcəkdi. «Görünür, o paqonu, o tapançanı açıb başqasına verməli olacam?» Yox, allah Qaraşı o günə saxlamasın, paqonu açdılar, tapançanı aldılar, ya Qaraşın canını—bir şey idi... Söz verdi ki, iləyib-çüyləyəcək, kəndin altını üstünə çevirəcək, Şura hökumətinin ayağının altını qazanları tapacaq.

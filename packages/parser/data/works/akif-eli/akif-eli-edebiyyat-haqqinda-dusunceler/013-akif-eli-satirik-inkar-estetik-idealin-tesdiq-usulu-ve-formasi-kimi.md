@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: ESSAY
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=500617&pno=28'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=500617&pno=32'
 status: DRAFT
 ---
 Satira - ədəbi janrların ən mübarizidir.

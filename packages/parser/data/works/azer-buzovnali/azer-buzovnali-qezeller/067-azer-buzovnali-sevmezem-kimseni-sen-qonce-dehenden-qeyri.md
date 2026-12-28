@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 67
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=95'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=111'
 status: DRAFT
 ---
 Sevməzəm kimsəni sən qönçə dəhəndən qeyri

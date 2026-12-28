@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=24'
 status: DRAFT
 ---
 Teymura elə gəlirdi ki, ilk gündən çox gərgin bir işə başlayacaq, çətin düyünləri açacaq, xalqın dincliyini pozan cinayətkarların izinə düşəcək, onları tapıb məhşər ayağına çəkəcəkdir. Lakin ilk aylar Teymurun təsəvvür etdiyi bütün bu xəyalları heçə çıxdı. O, çox adi işləri aparmalı oldu. Ona az əhəmiyyətli yoxlamalar tapşırılırdı.

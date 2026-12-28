@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=121'
 status: DRAFT
 ---
 Səhər açılıb. Yazdı, yaya gedir. Hava təravətli, safdır. Bürkülər başlamayıb. Sərindi, səhər çağı sərçələr civildəşir, yüzünün civiltisi biri-birinə qarışır. Sərçə səsində dəmir cingiltisi var, elə bil çarx fırlanır. Sərçələrin, bu cıqqılı quşların cikkiltisi tankları yada salır; tırtılın arasındakı xırda çarxlar iri təkərlərlə birgə fırlanıb tankı tərpədir, yeridir.

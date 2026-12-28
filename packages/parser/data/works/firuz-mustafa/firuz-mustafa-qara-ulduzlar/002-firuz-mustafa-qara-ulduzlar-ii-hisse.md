@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=14'
 status: DRAFT
 ---
 Yenə həmin məkan. Həzin musiqi. Qadın iri addımlarla gəzişir. -o, gödək yubka, dəri gödəkcə geyib. Ayağında yenə uzunboğaz çəkmə. Qadın arabir ayaq saxlayıb qonşu otağa - kameraya sarı boylanır. Uzaqdan atəş və inilti səsləri eşidilir. Qadın qapıya yaxınlaşıb cəftəni çəkir.

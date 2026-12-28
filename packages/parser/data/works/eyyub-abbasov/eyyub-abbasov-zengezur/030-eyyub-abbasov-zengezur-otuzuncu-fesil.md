@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 30
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=201'
 status: DRAFT
 ---
 Şəkinin cənub-qərbində, Əsgərlilər məhəlləsində uçuq bir kilsənin kalafası, xaç nişanlı, yastı, uzun sal daşları hələ də qalmaqdadır. Deyilənlərə görə, bu kənd vaxtilə erməni kəndi olmuş, zəlzələdən uçub dağılmış, ölən ölmüş, sağ qalanlar daha bu kənddə yaşamamışlar. Belə bir rəvayət də var ki, Şəki kəndində yaşayan müsəlmanların ata-babaları bir zaman Şəki (Nuxa) xanlarının zülmündən qaçıb bu dağılmış kəndə gəlmişlər. Buranın sərin bulaqları, yaşıl çəmənləri, ruh açan mənzərələri olduğundan, abad edib, yenidən kənd salıb, özünə də Şəki adı vermişlər.

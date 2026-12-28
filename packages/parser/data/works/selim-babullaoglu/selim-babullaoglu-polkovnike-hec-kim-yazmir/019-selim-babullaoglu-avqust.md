@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=65'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=33'
 status: DRAFT
 ---
 *İlhama və Nailəyə*

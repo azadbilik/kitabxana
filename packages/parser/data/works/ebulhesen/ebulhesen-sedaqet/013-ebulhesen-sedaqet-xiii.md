@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=155'
 status: DRAFT
 ---
 İkinci katibin teleqramı olamasa idi, Əhməd sovxoza qayıtmaq üçün çox tələsirdi. Yaz becərməsinin elə məsuliyyətli vaxtı idi ki, bir saatı belə boş keçirmək olmazdı. İndi becərmənin ləngiməsi məhsula çox pis təsir edərdi.

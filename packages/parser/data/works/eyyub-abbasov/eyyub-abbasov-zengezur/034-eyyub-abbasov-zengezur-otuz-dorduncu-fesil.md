@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 34
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=262'
 status: DRAFT
 ---
 Növrəstəylə Gilə bayaqdan bəri yanıqlı-yanıqlı söhbət edirdilər. Hər ikisi o bədbəxt Zöhrənin itkin düşməsinə təəssüflənirdi. Onun necə olduğu, başına nə qəza gəldiyi onları düşündürürdü. Gilə Növrəstəni inandırırdı ki, Zöhrəni də, anasını da yoxa çıxaran Hacı Atakişi və oğlu Fərmandır. Onları da yoldan eləyən Fatıdır.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=81'
 status: DRAFT
 ---
 O qəribə bir gün idi. Axşamçağı hacibin adamlarından bir dəstə cavan döyüşçü tonqal qalayıb dövrəsinə yığılmış, kabab çəkdikləri ağac şişləri bir-birinin əlindən qapa-qapa, zarafatlaşa-zarafatlaşa şam eləyirdilər. Həsən də buradaydı. Calal da yanında əyləşmişdi. Arabir əlinə keçən şişlərdən oğlana da verirdi. Birdən dəstəyə bir dərviş yaxınlaşdı. Bayaqdan başları kababa qarışan cavanlar dərvişin nə zaman düşərgəyə gəlib çıxmasından xəbər tutmamışdılar.

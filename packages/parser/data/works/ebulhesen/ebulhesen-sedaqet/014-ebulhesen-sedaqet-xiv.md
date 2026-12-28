@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=159'
 status: DRAFT
 ---
 Sabahısı tezdən Əhməd Nuriyev raykoma, ikinci katib Həbibova zəng edib salamlaşdı, hal-əhval tutdu. Birinci katib Hüseynovun məzuniyyətdən gəlmədiyinə heyfsiləndi. Müşavirə haqqında onun suallarına telefonla cavab verməyin münasib olmadığını deyəndə, Həbibov bunu təsdiqlə qeyd etdi:

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=242'
 status: DRAFT
 ---
 «Vasif, haralısan?» Xaricdə olarkən ona bu sualı verəndə «Sovetlər ölkəsindənəm», Sibirdə soruşanda isə: «Bakıdanam» — deyə cavab verərdi. Ramana kəndinin adını çox vaxt çəkməzdi, çünki o, Sovet İttifaqının heç bir xəritəsində yox idi. O, Vasifin qəlbində idi. Hündür təpədə yerləşən bu kəndin hər bir guşəsi—qocaman qalası, vaxtilə üzündən neft yığdığı, cüllüt tutduğu şor, qədim su odanları, meyvə ağacları, mazutlu yolları belə Vasif üçün əziz idi.

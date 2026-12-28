@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=181'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=190'
 status: DRAFT
 ---
 *(Həmin mənzil. Gülya və Alxan. Axşamdır. Bayırda yağış yağır).*

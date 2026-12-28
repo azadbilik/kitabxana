@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=10'
 status: DRAFT
 ---
 Nahaq dilləndirdi oğlunu Xasay, qoymadı beləcə dinməz otursun, çıxıb getsin evinə. Əlbəttə, Xasay əvvəlcədən bilsəydi ki, Gülbala belə cavab verəcək, dindirməzdi oğlunu.

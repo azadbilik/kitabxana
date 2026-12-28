@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=97'
 status: DRAFT
 ---
 Gülnarın valideynləri dörd oğlanları ilə birgə xaricə getmək qərarına gəlmişdilər. Bu fikri qanuni yolla həyata keçirmək mümkün deyildi, çünki xaricə getmək üçün pasport vermirdilər. Pasport almaq üçün elə çətinliklər yaradılmışdı ki, məlum imkanlar heçə enmişdi. Bir sözə, Süleyman əmi “qaçmaq” qərarına gəlmişdi. O bu sözü xoşlayır, dönə-dönə fəxrlə təkrar edir, bütün günü bu barədə danışır, eşidənlərə mat qoymağa çalışırdı. Eşidənlər isə ailə üzvləri idi və onun lovğalanmasına imkan yaradırdılar. Əslində, adətən ailə üzvləri adama təvazökarlıq təlqin edir, sıxıntıya salır, cəsarətsizliyə sürükləyirdilər. Adam üçün ən çətin iş öz ailəsindən rəğbət qazana bilməsidir. Ağıllı bir sözünü ailə boşboğazlığa çevirir, özünəməxsus fikrin sərsəmliyə, təbii hisslərin isə şıltaqlığa dönür. Süleyman əmi isə bu qaydadan kənarda idi. Ailədə hamı onu sevir, ondan çəkinir, ona heyran olur, ona peyğəmbər, filosof, alim sayırdı. Nə edir-etsin, nə deyir desin, nə fikirləşir-fikirləşsin, ailənin razılığı əvvəlcədən hazır idi.

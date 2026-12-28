@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 24
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=127'
 status: DRAFT
 ---
 Yöndəmsiz bir gəmi ilə Qara dənizi keçdiyimiz altı gün ərzində dəniz xəstəliyi mənə rahatlıq vermədi.

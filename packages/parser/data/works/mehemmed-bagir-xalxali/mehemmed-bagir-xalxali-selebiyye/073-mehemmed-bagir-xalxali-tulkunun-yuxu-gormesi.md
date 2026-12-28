@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 73
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=68'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=36'
 status: DRAFT
 ---
 Xülasə çün bu fikr düşdi tülkü,

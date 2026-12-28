@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=209'
 status: DRAFT
 ---
 Özü incə, qəlbi incə alim rəfiqəm Ədalət xanıma.

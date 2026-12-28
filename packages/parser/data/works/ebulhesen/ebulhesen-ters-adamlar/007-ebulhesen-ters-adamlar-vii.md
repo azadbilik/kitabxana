@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=86'
 status: DRAFT
 ---
 Amma Zəkiyyə gəlmirdi ki, gəlmirdi.

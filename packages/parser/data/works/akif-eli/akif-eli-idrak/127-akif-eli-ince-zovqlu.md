@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 127
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=39'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=40'
 status: DRAFT
 ---
 Pul sandıqçasının içinə və pulların üstünə ətir səpən xəsis.

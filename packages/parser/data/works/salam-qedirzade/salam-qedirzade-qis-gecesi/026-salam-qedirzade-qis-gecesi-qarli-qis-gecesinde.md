@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 26
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=92'
 status: DRAFT
 ---
 Rəhman istiqraz vərəqəsini xeyli vaxt cibində gəzdirmiş, onu göstərmədiyi adam qalmamışdı. Artıq kişinin ürəyi buz kimi sərin idi. Heç nədən qorxusu yoxdu. Moskvadan çamadan dolusu mal alıb gətirəndə kimsədən ehtiyat etmədən, çəkinmədən «zayomun pulundandır», deyə hökümətə razılıq edirdi. «Çox şükürlər olsun ki, ömrümüzdə bir kərə bizim də üzümüz güldü. Allah hökümətdən razı qalsın. Bizim kasıb evimizə şadlıq gətirən hökumətin o zayomu oldu. Yoxsa, biz neylədik. Məmmədin ad gününü keçirtdi nəydi. Min şükür olsun o zayoma ki, indi heç kimin əlində gözümüz yoxdur. Ondan qabaq itə də bir sümük borclu idik». Məmmədin yeddi yaşını qeyd edəndə Dilofruz qonaqların yanında belə bir nitq söyləməyi ərinə tapşırmışdı.

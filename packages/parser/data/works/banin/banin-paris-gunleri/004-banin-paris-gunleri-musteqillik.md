@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=28'
 status: DRAFT
 ---
 Ömrümdə ilk dəfə idi ki, özümü azad sayırdım və elə böyük azadlığa çıxmışdım ki, çaşıb qalırdım. Belə bir xoşbəxtliyə əsasən kasıblıq və ümidsizlik mane ola bilərdi. Amma mane olmurdu. Xoşbəxtliyi var-dövlətdə görənlərə təəccüblü gəlsə də, deməliyəm ki, kasıblığın özü də mənə ləzzət verirdi. Kasıblığa meyil məndə instinktiv bir hal idi, amma həyat eşqim də heç vaxt sönmürdü. Bu təzadı anlasam da, onu izah etməyi bacarmıram. Uşaq vaxtı multimilyonçular arasında yaşasam da, kasıblıq arzusunda idim. Bəlkə bu arzu sərvətini nəslimə gətirdiyi çəkişmələrə görə yaranmışdı? Onlar daim keçmiş və gələcək vərəsələrdən danışır, bölgü üstündə savaşır, didişir, bir-birinə inamı itirir, şübhə içində yaşayırdılar. Uşaq vaxtı ən çox eşitdiyim söz ana dilimizdəki «pul» sözü idi. Bu söz yaxın qohumlar arasında savaş mövzusuna dönür, onları daim məşğul edirdi.

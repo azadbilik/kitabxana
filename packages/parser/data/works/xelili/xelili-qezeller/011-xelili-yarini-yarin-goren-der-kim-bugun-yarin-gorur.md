@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=21'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=33'
 status: DRAFT
 ---
 Yarını yarın görən der kim, bugün yarın görür,

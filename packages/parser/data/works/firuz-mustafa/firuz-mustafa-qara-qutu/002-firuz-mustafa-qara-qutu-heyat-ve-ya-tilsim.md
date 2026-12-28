@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=159'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=171'
 status: DRAFT
 ---
 Böyük zal. Musiqi. Adamlar - kişi və qadınlardan ibarət cütlüklər rəqs edir. Ərəstun yeməkxana işçisi *(ofisiant)* geyimində - ağ kalpak və xalatda gəzişir. Yasəmən gəlir. Keçib boş stollardan birinin arxasında əyləşir. Ərəstun ona yaxınlaşır. Musiqi yavaşıyır, tədricən eşidilməz olur. Rəqs davam edir.

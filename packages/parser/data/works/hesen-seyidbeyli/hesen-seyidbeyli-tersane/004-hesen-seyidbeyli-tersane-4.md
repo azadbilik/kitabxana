@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=178'
 status: DRAFT
 ---
 Kim isə qalın pərdələri çəkib açdı, parlaq gün işığı Həbibulla Səmədzadənin yarıyuxulu gözlərinin elə bil bəbəklərinə sancıldı. Həbibulla Səmədzadə iri, enli pəncəsi ilə üzünü tutdu, dartınıb çarpayıda dikəldi, alnını ovuşdurub, üzünə dağılmış kül rənginə çalan ağ telləri arsından ətrafına göz gəzdirdi. Elə bil harda olduğunu bilmək istəyirdi... Hər şey ona tanış görünürdü: qoz ağacından qayrılmış mürəkkəb naxışlı çarpayılar, hündür söykənəcəkli kürsülər, az qala üç metr uzunluğunda bürünc kəfkirli, çoxdan dayanmış saat, qədim bədənüma güzgü və əllərini sinəsində çarpazlayıb incik nəzərlərlə ona baxan, qədd-qamətli qadın—Kəbirə.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 26
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=159'
 status: DRAFT
 ---
 Fətəli yatmışdı və yuxu görürdü. Görürdü ki, bir öküz (damarları barmaq-barmaq şişmişdi) yüklü arabanı Müqəddəs David dağına güclə dartır. Arabada mərmi və qumbara yeşikləri üst-üstə qalanmışdı və əsgərlər çiyinlərini qabağa verib, ağır uzunboğaz çəkmələri palçığa bata-bata arabanı dik yoxuşa sarı itələyirdilər. Nəhayət yastı təpəyə qalxıb papaqlarında qırmızı-yaşıl zolaqları olan zabitlərin göstərişlərinə əsasən arabaları boşaldır, yeşikləri yerləşdirirdilər. Burada mərmilərin həsrətini çəkən və lülələri şəhərə çevrilən kiçik toplar sıraya düzülmüşdü. Sonra uzunsov mərmiləri asta-asta yeşiklərdən çıxarıb bu lülələrin aç (yoxsa azğın) ağızlarına apardılar və mərmilər rahatca lülələrin boğazından yar kimi içəri keçdi.

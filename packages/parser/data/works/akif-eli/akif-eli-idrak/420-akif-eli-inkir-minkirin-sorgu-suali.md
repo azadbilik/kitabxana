@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 420
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=120'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=121'
 status: DRAFT
 ---
 – Ay Adam...

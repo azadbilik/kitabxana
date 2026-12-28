@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=47'
 status: DRAFT
 ---
 Boğmaq, boğub asmaq və sairə buna bənzər suiqəsdlər, özü də heybətin əli ilə, yaxud Xasayın tapşırığı əni bıçaqlanma, düzəldilmiş maşın qəzası, uçuruma itələnmə və ilaxir bu ölümlərdən Məmiş yalnız özünün bu ölümünü görmüşdü.

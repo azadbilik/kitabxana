@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=28'
 status: DRAFT
 ---
 Evə çatan kimi getdi. Hökmən baxmalıydı. Rənaya. Təzə bir adam kimiydi Məmiş üçün Rə’na Gülbalanın dediklərindən sonra. Hətta üzü duman içində kimi gəlirdi. Oqtaya da daha diqqətlə baxmaq istəyirdi. Və məhz Xasayın və Rə’nanın yanında, müqayisə eləyə-eləyə. Oqtayı gördü dəfn günü. Yeddi yaşlılar kimi, təbii ki, kədərliydi. Qardaşı idi hər halda. Ən azı. Teymur gedəndə Məmiş kiçik idi, odur ki, Oqtayın ona oxşayıb-oxşamamasını deyə bilməzdi Məmiş. Amma, düzü, Gülbalaya da elə bir oxşarlığı yox idi, Xasaya da. Anasına daha çox bənzəyişi vardı anasında olduğu kimi nazik dodaqları, rəngi bəyaz. Sifətinin quruluşu Bəxtiyarovlarda olduğu kimi. Qaşı da nazik. Amma gözləri Xasaya, Gülbalaya oxşayırdı. Elə Məmişin gözlərinə də, qara, azca yorğun imiş kimi, yumşaq, məxməri, dərin... Məmiş də gözlərindən ana tərəfə çəkmişdi.

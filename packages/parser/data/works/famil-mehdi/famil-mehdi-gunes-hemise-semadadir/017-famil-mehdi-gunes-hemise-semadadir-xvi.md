@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=89830&pno=114'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=89830&pno=132'
 status: DRAFT
 ---
 Adicə bir tarix: 26 may,

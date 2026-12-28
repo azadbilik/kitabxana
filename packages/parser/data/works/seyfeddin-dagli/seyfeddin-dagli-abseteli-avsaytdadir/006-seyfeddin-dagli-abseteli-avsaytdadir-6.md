@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=55'
 status: DRAFT
 ---
 Bir iş günü nahar fasiləsində Absətəli mə’dən idarəsinə gəldi, mühasibata girib ədəb-ərkanla salam verdi:

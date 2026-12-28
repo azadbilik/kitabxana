@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=34'
 status: DRAFT
 ---
 Növrəstə eyvanda oturub corab toxuya-toxuya oxuyurdu. Birdən əlini saxlayıb naxışların düz olub-olmadığını yoxlamaq üçün corabın o yan bu yanına baxdı. Fikirləşdi: «Corabı onun üçün Bakıya göndərim, yoxsa, kəndə gələndə verim?.. Eh, onun gəlməsi... Bir də kim bilir... Bəlkə orda birini tapıb. Nə olar, canı sağ olsun, insafı olsa, elə iş görməz...».

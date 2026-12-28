@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=35'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=18'
 status: DRAFT
 ---
 Vətən şərtiliyin ən gözəli-

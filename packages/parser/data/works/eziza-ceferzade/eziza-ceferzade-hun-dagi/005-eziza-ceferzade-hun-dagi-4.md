@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=13'
 status: DRAFT
 ---
 Ayla Alptəkinin yolunu çoxdan gözləyirdi. Gecənin düşməsinə, ətrafın sıx qaranlıqlaşmasına baxmadan səbirlə gözləyirdi. Bilirdi ki, o gələçək. Bilirdi ki, o gəlməyə bilməyəcək. Məgər Alptəkin onunla görüşmədən səfərə çıxardı? Məgər Alptəkin onunla — Aylayla vidalaşmadan bu yerləri tərk edərdi? Bu qeyri-mümkün idi və Ayla bu inamında o qədər möhkəm idi ki, qəlbinə heç bir şübhə yol tapa bilmirdi. Üşənmirdi. Bu indi qara görünən, əslində isə Aylanın gözləri kimi mavi Köktanrı səltənəti altında doğulmuşdu. Onu yaradan Köktanrı o ənginliklərdə yaşayırdı. Oradan Aylanın bütün hərəkətlərini müşahidə edirdi. Köktanrı onun bütün arzu və istəklərini görürdü, ordan, bilirdi, onun bütün işlərinə, dərd-sərinə əncam çəkirdi. Ordan. İndinin özündə də Köktanrı Alptəkinin boynuna gəlmiş deyini, — vəzifəni. Aylayla görüşmək vəzifəsini onun yadına salırdı və Ayla bircə tikə də şübhə etmirdi ki, indicə böyük qəbilədaşları ilə məsləhət yığıncağını qurtaran kimi Alptəkin onun yanına gələçək.

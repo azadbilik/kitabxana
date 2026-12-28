@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 185
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=54'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=55'
 status: DRAFT
 ---
 * Gözəl arvadı da gizlədirlər, çirkin arvadı da.

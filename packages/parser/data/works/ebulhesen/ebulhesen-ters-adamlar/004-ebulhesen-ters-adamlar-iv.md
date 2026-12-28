@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=71'
 status: DRAFT
 ---
 Şahnabat bu dəfə Turuncu körpələr evindən özü alıb gətirdi. Qız nənəsinin qucağından düşən kimi ətrafına baxıb soruşdu:

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=39'
 status: DRAFT
 ---
 Ayın işığı Aymənə dost idi də, yağıdı da. Qız ata-ana dəyəsindən çıxmışdı. Vəhşi heyvandan-zaddan qorxmurdu, heç insandan, görənlərdən də qorxmurdu. Onu qorxudan bircə şey vardısa, o da Alptəkinin onu rədd edə bilməsiydi. Alptəkinin dəyəsi ilə onlarınkının arasında xeyli yol vardı. İtlər ona dəyməzdi, heç gözətçilər də toxunmazdı. Hamı bu eşqin oyandığı gündən şahidi olmuşdu. Hamı, bütün el, bütün ətraf mühit. Qıza elə gəlirdi ki, yollardakı kollar, meşələrdəki ağaclar, çaylaqlardakı daşlar, qayalar, bax o qaralan dağlar da bu eşqi bilir, bu məhəbbətdən xəbərdardır. Təkcə, bircə Alptəkin bilirmi, duyurmu onun məhəbbətini? Görmürmü Aymən qızın şam kimi əridiyini? Bəlkə də görür, bəlkə də duyur. Amma bircə göz qırpımıyla da bu sevgiyə münasibətini bildirdiyi yoxdur. Qızın qəlbində sevgi ətəklənən ocaq kimi, göz kimi közərir, ətrafa qığılcımlar saçır, şö’lələnirdi. Aymən qızı da yandırırdı, baxıb görənləri, duyanları da. Bircə Alptəkindən başqa... Başqamı? Məgər Alptəkin daşdı? Məgər Alptəkin qayadı? Məgər Alptəkin mayası məhəbbətdən yoğrulmuş ər-kişi deyil?

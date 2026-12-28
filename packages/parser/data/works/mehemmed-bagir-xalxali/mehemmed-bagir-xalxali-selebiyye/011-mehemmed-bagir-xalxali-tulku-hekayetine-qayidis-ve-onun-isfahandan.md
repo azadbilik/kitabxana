@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=16'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=10'
 status: DRAFT
 ---
 Xülasə bu sədanı çün o məhzun

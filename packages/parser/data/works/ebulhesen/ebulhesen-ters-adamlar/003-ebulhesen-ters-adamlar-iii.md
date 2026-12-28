@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=66'
 status: DRAFT
 ---
 Lakin Turuncu sabah da, birisi gün də gətirmədilər. Turunc gəlmədi, elə bil heç gəlməyəcəkdi.

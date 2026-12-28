@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=35'
 status: DRAFT
 ---
 Bütün gecəni həyəcan içərisində keçirən Zora ancaq səhərə yaxın yatdı. Yuxuda gördü ki, atası ilə bərabər, ildırım sür'ətilə gedən bir qatarda oturmuşdur. Avqust birdən sevinclə deyir:

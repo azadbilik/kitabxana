@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=38'
 status: DRAFT
 ---
 Yenə geri qayıtmalı olacağam, keçmişim məni həmişə təəccübləndirir. Həm Şərq, həm alman, həm də rus adətləri ilə böyüyən uşaq – mən idim. Hələ indi də təəccüb edirəm. Yada saldığım xatirələr mənə yad görünür, inana bilmirəm ki, bunlar mənim xatirələrimdir. Mən bu xatirələr arasında sahib kimi deyil, qonaq kimi dolanıram. Bakı mənim üçün uzaq bir xəyala, ailəm isə keçmiş uydurmaya dönüb. On yaşa qədər orada olan xoşbəxtliyim yoxa çıxdı, özümə qapıldım, böyük bacılarımın yanında özümü tənha sanmağa başladım.

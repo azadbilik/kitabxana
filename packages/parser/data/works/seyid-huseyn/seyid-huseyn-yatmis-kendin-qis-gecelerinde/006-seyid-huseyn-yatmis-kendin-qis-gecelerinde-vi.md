@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=19'
 status: DRAFT
 ---
 Orucluğa hələ iki həftə vardı. Molla Xəlil həftənin pəncşənbə və cümə günlərini məsciddə oxuyacağını bildirmişdi. Müəllim məktəbdən uşaqları buraxıb evə qayıtdıqda, Kəblə Qədir məscidin damında günorta azanını verirdi. Kəndin ixtiyar və ağsaqqalları yavaş-yavaş məscidə tərəf gedirdilər. Müəllim beş gün əvvəl Molla Xəlilin gəlib ona etdiyi “ittifaq” təklifini xatırladı. Bu adam nə qədər vicdansız bir məxluq idi! Xalqın avamlığından istifadə edir, onların zəhmət ilə hasilə gətirdikləri bir parça çörəklərini xeyrat və ehsan adı ilə əllərindən alır, əlavə olaraq özlərini də qoyun adlandırırdı. O bu vaxtadək şəxsən Molla Xəlilin əleyhinə bir söz söyləməmişdi. Bundan sonra o nə yapmalı, necə hərəkət etməli idi? Molla Xəlil kənd əhlini nəzir və ehsan adı ilə soyurdu. Buna açıqdan-açığa imkan vermək münasib bir hərəkət olmayacaqdı. Onun fikrinə klub gəlirdi. Klubda elə bir iş başlamalı idi ki, xalqı tamamilə oraya cəlb edib, “ehsan” deyilən şeyin nə olduğunu onlara anlatsın.

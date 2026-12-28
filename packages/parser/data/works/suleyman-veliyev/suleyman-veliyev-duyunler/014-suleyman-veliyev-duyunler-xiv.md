@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=232'
 status: DRAFT
 ---
 Çölləri, küçələri silib-süpürən külək birdən yatdı. Günəş ətrafı qızdırdı. Qırovdağın çölləri yay vaxtı kimi ilğımlı idi. İstiyə dözümü olan tikanlar da büzüşmüşdü. Bə'zi yerlər qırışaraq çat-çat olmuşdu.

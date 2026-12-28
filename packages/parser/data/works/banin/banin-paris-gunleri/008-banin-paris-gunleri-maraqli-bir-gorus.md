@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=81'
 status: DRAFT
 ---
 Həmin gün Yeri, Göyü yaradan Tanrının necə bir gözəllik verdiyini görmək üçün cıdır meydanı üzərindəki səmaya baxmaq kifayət idi. Səma tərtəmiz, yamyaşıl idi, günəş elə bil iriləşmiş, öz gözəlliyini gözə çarpdırmağa hazırlaşmışdı. Səma elə bil bayram günü üçün təmizlənmişdi. Yerdə isə əsl bayram idi; hətta atlar belə bu bayramı duyur, qıvraq-qıvraq oynaqlaşırdılar. Bəli, qıvraqlıq hər addımda hiss olunurdu. İndi xoşbəxtlik ovuna çıxmaq da gərək deyildi, çünki xoşbəxtliyin özü elə buraya, kişilərin və qadınların ayağı altındakı çəmənliyə, tərtəmiz oturacaqlara səpələnmişdi. Ətraf ağaclardakı quşlar civildəşir, söhbətləşir, budaqdan-budağa qonur, ümumi qıvraqlığın ritminə qoşulurdular.

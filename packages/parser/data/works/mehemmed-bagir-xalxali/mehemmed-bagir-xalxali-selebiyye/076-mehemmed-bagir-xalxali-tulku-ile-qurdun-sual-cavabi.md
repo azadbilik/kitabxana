@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 76
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=73'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=38'
 status: DRAFT
 ---
 Dedi tülkü: sənə, ey fəxri-əhrar,

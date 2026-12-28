@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=61'
 status: DRAFT
 ---
 Üçüncu il idi ki, qırmızı kirəmidli evdən Adilin tarının səsi eşidilmirdi. Üçüncu ildi ki, o, həyətdə meynənin kölgəsində kitab oxumurdu. Bu müddətdə qırmızı kirəmidli evdə heç bir yenilik baş verməmişdi. Bir dəyişiklik vardısa, o da Laloçkanın ayağının bu həyətdən tamam kəsilməsi idi. Bütün sə'ylərin boşa çıxdığını ikinci dəfə yəqin edən Laloçka indi nəinki Diləfruzgilə gəlib-getmirdi, hətta ona açıq vermək uçun Adildən də gözəl, ağıllı bir cavan oğlana nişanlandığı barədə xəbər göndərirdi. Diləfruz bu xəbərə inanmırdı. Ancaq gedib öyrənməyə də üzü gəlməmişdi. Qızın anasından utanırdı.

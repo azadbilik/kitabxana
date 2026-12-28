@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=98'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=114'
 status: DRAFT
 ---
 Həmin məkan. İndi Vasifin qərarlaşdığı “neytral zona” qırmızı lentlə əhatə olunub. İri çemodanın tutacağından *(dəstəyindən)* asılmış zəncir *(və ya kəndir)* sərhəd-keçid məntəqəsinin qarşısındakı dirəyə bağlanıb. Uzaqdan əvvəlcə kilsə zənglərinin səsi eşidilir. 1-ci Sərhədçi hara sa zühur edib öz “postunu” tutur. Sonra əzan səsi eşidilir. 2-ci Sərhədçi qaça-qaça gəlib öz “postunda” dayanır. Uzaqda it hürür.

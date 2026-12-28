@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=51'
 status: DRAFT
 ---
 Əsasən insan faciəsinə həsr olunmuş bu fəsil rus yazıçısı Teffinin satirik hekayəti ilə başlamağıma, yəqin ki, irad tutan olmaz. Teffinin özü də Fransaya köçüb gəlmişdir. Bu qadın burada yaşayan mühacirlərin ağır həyatı ilə bağlı olub. Çox vaxt faciənin gözünə məzhəkə də qatılır və mən də oxucunu bezdirməmək naminə «Balaca şəhər» adlanan kitabdan bir parçanı giriş sözü kimi seçdim:

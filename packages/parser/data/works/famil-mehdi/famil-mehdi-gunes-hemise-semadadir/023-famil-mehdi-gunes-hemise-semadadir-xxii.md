@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=89830&pno=114'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=89830&pno=140'
 status: DRAFT
 ---
 — Yanğın! Dik atıldı yoldaş Müzəffər

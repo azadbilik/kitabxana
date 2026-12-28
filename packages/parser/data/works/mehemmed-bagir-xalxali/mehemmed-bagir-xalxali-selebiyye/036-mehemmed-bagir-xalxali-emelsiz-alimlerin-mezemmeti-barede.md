@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 36
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=39'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=21'
 status: DRAFT
 ---
 Bəli, alim olan amil gərəkdir,

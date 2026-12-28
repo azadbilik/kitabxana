@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 48
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=273'
 status: DRAFT
 ---
 Həyatın qəribə döngələri (üzüdönüklüyü bəlkə?) vardır — düz yolla getdiyin halda bir də görürsən ki, sola-sağa dönmüsən (baxır şəraitə!): Fətəli əyninə senzor libası geyməli oldu, — ikiaylıq e’zamiyyətlə xaricə gedən Şərq ədəbiyyatları senzoru Qayıtmazovu əvəz edirdi.

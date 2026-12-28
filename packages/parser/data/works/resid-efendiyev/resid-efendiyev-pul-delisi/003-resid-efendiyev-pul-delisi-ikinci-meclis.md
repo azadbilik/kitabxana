@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1918
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=48'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=54'
 status: DRAFT
 ---
 *Vaqe olur Miravoy sudya Mə’sum bəyin evində, süfrə üstündə cəmi əcna ilə divanın üstündə bir oğlan uşağı oturub əlində bir kitab oxuyur. Ziba xanım dinməz-söyləməz əlində bir qab gah içəri girir və gah da çölə çıxır, samavar gətirib stəkanları qoyur. Çay tədarükü görür. Sabah ertə çay içəcəklər. Oğlan uşağı hündürdən oxuyur.*

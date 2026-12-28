@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=56'
 status: DRAFT
 ---
 1947-ci ilin dekabr ayı idi. Cavahir kömür qoyub kürsü qurmuş, donmuş ayaqlarını yorğanın altına keçirib Teymur üçün yun corab toxuyurdu. Corablar çox qəşəng çıxmışdı, naxışlar zərif, rəngləri əlvan idi. Teymur çayını içib getmək istəyirdi ki, Cavahir onu səslədi:

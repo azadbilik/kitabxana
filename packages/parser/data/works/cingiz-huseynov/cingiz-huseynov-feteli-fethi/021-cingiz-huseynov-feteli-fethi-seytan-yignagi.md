@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=135'
 status: DRAFT
 ---
 Qarabağda vəziyyət gərgin idi: Şuşa qəzasının rəisi knyaz Tərxan Mouravov Şamaxının hərbi qubernatoru baron Vrankelə tə’cili depeşa göndərdi, o isə Qafqaz canişini knyaz Vorontsova bildirdi ki, lap elə indicə — ikinci dəfə! dalbadal!.. — xəzinə qarət edilmişdir.

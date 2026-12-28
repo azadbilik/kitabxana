@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GHAZAL
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=95'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=123275&pno=96'
 status: DRAFT
 ---
 Çərxi dönsün mən ilə kəc dolanan dövranın

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=96'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=113'
 status: DRAFT
 ---
 Məşədi Səməndər Kərbəladan qayıdanların görüşündən çox fikirli gəlmişdi. Axund İskəndərin məktubu onu qəm dəryasına salmışdı. Doğrusu, uşaq vaxtı qızı Telizər ilə Zeynalabdını göbəkkəsmə eləmələri lap yadından çıxmışdı. Çoxdan idi ki, ailədə bu barədə söz olmurdu. Atası öləndən sonra bircə bacısı Şirinbəyimin ərindən ara-sıra məktublar alırdısa da, ağır təbiətli axund uşaqların gələcəyi haqqında bir kəlmə də yazmırdı. Elə məktubun sonu da «Ev əhlindən, uşaqlardan, xahərinizdən cümlənizə salam-dua var» sözlərilə bitirirdi. Özü də hər dəfə çavuş səsi eşidən kimi məhləyə çıxır, Kərbəlaya gedənlərdən yaxın adam varsa onunla, yoxsa elə çavuşun özü ilə bacısı ərinə məktub yazır, arada Şirinbəyim üçün Şamaxı kəlağayısı, basqal alınlıq çərtməsi göndərirdi.

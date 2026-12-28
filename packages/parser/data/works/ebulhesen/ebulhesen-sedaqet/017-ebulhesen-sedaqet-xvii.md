@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=171'
 status: DRAFT
 ---
 Rəfiyevin bu günlər ezamiyyətdən qayıdacağı gözlənildiyi üçün Əjdər də, Yadigar da Abşeron sovxozlarına tez-tez gedib-gəlir, yaz işlərini yoxlayırdılar. Həm də kvartal haqq-hesabının qaydaya salınmasına nəzarət edirdilər. Bundan başqa Əjdərin özünün xüsusi işi də var idi ki, bunu da birdəfəlik həll etməli idi. Həll etməli idi ki, o, təhsil aldığı kənd təsərrüfatı elmləri dalınca getsin, yoxsa bu vaxta kimi ürəyincə olan sevdiyi sənətə qurşanıb, qaboy çalsın? Sədaqət təkid edirdi: "Bu barədə Çaylıyevlə bir söhbət elə..."

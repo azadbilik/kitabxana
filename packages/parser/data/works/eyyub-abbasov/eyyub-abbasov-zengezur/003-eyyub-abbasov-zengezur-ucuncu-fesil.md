@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=13'
 status: DRAFT
 ---
 Şəkinin qərb tərəfində, Məlikli ilə Şükarın kəndlərinin şərqində böyük bir kənd var. Bu kəndin içindən salınmış poçt yolu ilə gedən adamın nəzərini iki ev cəlb edir. Birinci, kəndin ortasında ikimərtəbəli, qırmızı taxtapuşlu, geniş balkonlu, yaraşıqlı; ikincisi isə, yolun altında tək, zahirən göbələyə bənzər, yerə yapıxmış ev. Bu evin divarları ağardılmış, tək alma ağacı olan həyətinin ətrafında çəpər çəkilmişdir. İçindən arx gedən bu həyətdəki kərdilərdə müxtəlif pencər əkilmişdir. Göyərib bir qarış qalxmış soğanı, yemliklənmiş keşnişi, tağları üzüm tənəyi kimi uzanıb çəpərə dolaşmış və divarın o biri üzünə aşıb sallanmış boranları Araksi özü becərmişdir. Onun baharda beli götürüb həyəti belləməyə, göy-göyərti əkməyə, su arxını təmizləməyə xüsusi həvəsi var. Başqaları xorhaxor yatdığı zaman, o, sübh tezdən durub keşnişin alağını arıtlayır, soğan yaxşı baş tutsun deyə, seyrəldir, tez böyüməsi və şirin olması üçün boranları çevirir, torpağa yatan tərəfini günə qoyur. Araksini kənddə işlək bir qadın kimi hamı tanıyır, onun səliqəsindən, təmizliyindən danışır. Bu gün də o, səhər tezdən həyətdə idi. Dünəndən bəri həm sevinir, həm kədərlənirdi. Uzun illərdən bəri yolunu gözlədiyi oğlunun gəlməsinə fərəhlənir, yaralanmasına qüssələnirdi. Surenə bişirəcəyi xörək üçün kərdilərdən per-pencər yığırdı. Ana elə fikirləşirdi ki, acı soğan oğluna bal kimi gələcək. Çünki anasının zəhməti ilə əkilib becərilmişdir. Araksi kərdidən çıxıb evə getmək istərkən, darvazanın dalından səs eşitdi:

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=170'
 status: DRAFT
 ---
 Deməli, onların küçəsinin Bayıl səmtində, zooparkdan, «Ana-uşaq mühafizəsi və doğum evi»ndən başqa bir yer də vardı ki, Kainatkil oranı da görməli oldular. Siftə demişdilər məhkəmə «Oyuncaq və hədiyyə» fabrikində texnik-mühəndis, fəhlələrin iştirakı ilə aparılacaq. Sonra kimsə söylədi ki, hətta, mümkündü məhkəmə Kainatkilin həyətində qurulsun. Çox işlər bura ilə bağlıydı. Bir çox düyünlərin məhz həmin həyətdə daha asan açılacağı ağıllarına batmışdı. Kişibəyov həbs olunandan sonra həyətin, adamların sir-sifəti durulmuşdu. Bu duruluqda arxın lap dibi görünəcəkdi.

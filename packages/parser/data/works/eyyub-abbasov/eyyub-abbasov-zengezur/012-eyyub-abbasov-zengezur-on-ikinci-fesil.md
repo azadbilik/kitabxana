@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=93'
 status: DRAFT
 ---
 Aşot yeyin-yeyin gəlib qapının ağzında durdu. İcazəsiz içəri girməyə cəsarət etmədi. Azacıq fikirləşdi. Sonra bir neçə dəfə bərkdən öskürdü. Heç kəs bayıra çıxmadı. Əlindəki başı toppuz ağacla qapını döydü, içəridən səs gəlmədi, fikirləşib, evə girdi. Taxtın üstündə yatmış keşiş Mesrop hövlnak oyanıb:

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=92'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=96'
 status: DRAFT
 ---
 Bağçanın müdiri əsl kuklaya oxşayırdı: ağı ağ, qırmızısı qırmızı... Təzə gəlin kimi utancaq bir arvad idi. Şirin müəllimə onu görüb kəlmə kəsən tək öz-özünə dedi: "Binəva tifillər, bunun gözü qabağında sizin dərinizi soysalar da, utancaqlığından heç cınqırını çıxarmayacaq!"

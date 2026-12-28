@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=90'
 status: DRAFT
 ---
 Vladimir Skvartsov yük daşımaqda məharət göstərirdi. Top-top bağlanmış uşaq paltarlarını yerdən götürməyi ilə yük maşınının kuzasına tullamağı bir olurdu. Arteldə işləyənlər ona isinişməyə başlamışdılar. Hətta təkəbbürlü Marusya belə, Volodya ona göz vuranda daha ağız-burnunu əyib, çiyinlərini çəkmirdi: o da gülümsünürdü. Volodya ailə tərbiyəsi görməmiş məzəli, həm də yurdsuz bir

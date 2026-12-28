@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=75'
 status: DRAFT
 ---
 O, bir daha həmin meydana girməyəcəyinə ikinci dəfə and içmədi. Əksinə, evə çatarkən məhəllə azarkeşlərinin bayaqkı oyun haqqında nə dediklərini dinləmək istədi. Ançaq, uzaqdan eşitdiyi bir neçə söz yazığı nəinki onlara yaxınlaşdırmağa, hətta yolunu dəyişib daha uzaqdan getməyə vadar etdi. Kənçümov səsi xırıldaya-xırıldaya kinayəli ahənglə deyirdi:

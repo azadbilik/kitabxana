@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=98'
 status: DRAFT
 ---
 Teymur evə həmişəki kimi gec gəldi. Milis idarəsində işləyəndən bəri nə anası, nə də qardaşı onu əməlli-başlı görə bilmirdilər. Son zamanlar Teymurla Cavahir arasında müəyyən bir narazılıq əmələ gəlmişdi. Teymur gecə saat birdə, ikidə evə qayıdanda anasının yatmayıb onu gözlədiyini görür, xahiş edirdi belə eləməsin, çünki xəstədir. Çalışırdı anasını başa salsın ki, bundan sonra həmişə gec gələcək, özünü üzməsin: «Əvvəla, işdə əməlli-başlı çay-çörək yemək üçün yaxşı bufetimiz var, ikincisi də uşaq deyiləm ki, ürəyim bir şey istəsə özüm taparam, odun üstünə qoyub qızdıraram. Sən yat, ana...» — deyirdi. Cavahir isə balaları evə qayıtmayınca rahatlıq bilmirdi. «Siz mənə baxmayın, — deyirdi, — mənim üçün xoşdur. Sizi evdə görməsəm gözümə yuxu getməz... Seymur yenə yaxşıdır. Ertədən gəlir evə. Sən də ananı istəsən, bir az tez gələrsən».

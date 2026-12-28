@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=115'
 status: DRAFT
 ---
 Hə, yadıma düşdü, qan qarışma adəti!.. Belədir, deyəsən, cənab Ladojski, bunumu demək istəyirdiniz? «Gerilik əlaməti, nadanlıqdan doğan adət...» — bəlkə də siz haqlısınız, cənab Ladojski, mən ki e’tiraz eləmirəm, amma... yox, yox, qətiyyən bu haqda sizinlə bəhsə girmək fikrində deyiləm, neynək, qoy siz deyən olsun, amma... Dili dolaşır, söz tapa bilmir ki, deyib e’tiraz eləsin, keçmişə qayıdıb indiki dövrdən, öz hisslərindən desin, sübut eləsin ki... Nəyi? Nə kimi dəlillərlə?

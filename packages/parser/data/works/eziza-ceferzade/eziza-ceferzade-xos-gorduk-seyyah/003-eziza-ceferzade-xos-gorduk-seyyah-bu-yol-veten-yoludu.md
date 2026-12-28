@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=96'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=105'
 status: DRAFT
 ---
 Dərviş gəncin gözəl simasına baxdıqca ONUN üzünü görürmüş kimi ürəyi titrəyirdi. Oğlanın ədəbi, qabiliyyəti, cavan olmasına baxmayaraq özünü təmkinlə aparması dərvişin xoşuna gəlmişdi. Kimdi? Haradan gəlib, hara gedirdi? Addımlarını yeyinləşdirib oğlanla bərabər yeriməyə başladı. Yanakı üzünə baxaraq elə bu sualla da oğlana müraciət etdi. Soruşdu:

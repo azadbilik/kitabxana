@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=118'
 status: DRAFT
 ---
 Cəlil bəy heç vaxt xoruldamırdı, lap quzu kimi yatırdı, amma üç gecəydi ki, xoruldayırdı, özü də başını yerə qoyan kimi xorultusu otağı başına götürürdü.

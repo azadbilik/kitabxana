@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 32
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=236'
 status: DRAFT
 ---
 Zaqafqaziya bolşevik təşkilatlarının birinci qurultayında və Bakı Şurasının geniş iclasında iştirak etmiş Comərdlə Vahan qayıdıb gəlmişdilər. Hər ikisi qurultayda çıxış edib, Zəngəzur yoxsullarının arzu və mübarizələrindən danışmışdı. Kəndə gələndən sonra qurultayın müzakirə etdiyi məsələləri, onun qərarlarını müsəlmanlara, ermənilərə çatdırmaq üçün həm özləri, həm yoldaşları kəndlərə getmişdilər. Onlar öz çıxışları, söhbətlərilə, onsuz da başlanmış olan kəndli hərəkatını daha da qızışdırırdılar. Mülkədarlar, məliklər, bəylərsə, bolşeviklərin ürəklərdə alovlandırdıqları mübarizə atəşini söndürməyə, torpaq və azadlıq deyən dilləri susdurmağa çalışırdılar. Vəziyyət hər gün dəyişilirdi. Yoxsul və varlı təbəqələr arasındakı ziddiyyət getdikcə kəskinləşirdi. Hər iki tərəf bir-biri üzərində qələbə çalmaq fikrində idi. Bolşeviklər kütlələri ancaq mübarizəylə torpaq əldə edəcəklərinə, azadlığa çıxacaqlarına inandırmaq yolunu, varlılarsa, bolşevikləri və onların tərəfdarlarını qorxutmaq, fərdi intiqam almaq yolunu seçmişdilər.

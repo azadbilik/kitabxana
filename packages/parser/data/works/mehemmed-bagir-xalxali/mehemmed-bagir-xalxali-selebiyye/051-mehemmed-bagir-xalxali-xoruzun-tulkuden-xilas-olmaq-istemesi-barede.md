@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 51
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=48'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=26'
 status: DRAFT
 ---
 Ğərəz çünki xoruzi-zar ü məhzun,

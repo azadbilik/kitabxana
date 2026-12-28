@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=143'
 status: DRAFT
 ---
 – Bu ki, gerilik əlamətidir, Fətəli! — Vorontsov bə’zən yerli ziyalılarla, özü demişkən tuzemeslərlə, uzunuzadı söhbət eləməyi sevirdi. — Axı, mübarizə mə’nasızdır, Şamil hökmən məğlub olacaqdır!

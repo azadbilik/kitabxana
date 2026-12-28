@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=32'
 status: DRAFT
 ---
 Qalib-məğlub söhbəti olan yerdə nə güzəşt?.. Azərbaycan torpağı Arazın köməyi ilə, deyir «Arazda axar qaldı, gözlərim baxar qaldı», iki hissəyə bölündü. Bu hissələrə Şimal və Cənub dedilər. Arazın bu tayında olan bütün şəhərlər, obalar, dağlar və düzənliklər, çaylar və göllər, təpələr və yamaclar, meşələr və kolluqlar, qayalar üstündə tək-tək ucalan ağaclar da Rusiyanın tərkibinə daxil oldu.

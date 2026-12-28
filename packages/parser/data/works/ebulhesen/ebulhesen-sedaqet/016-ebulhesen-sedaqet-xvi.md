@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=167'
 status: DRAFT
 ---
 Əydəmli, bozqır, sürüşkən torpaq, nəhayət ki, təzə ucalan tənəklər bağlanmış dəmir-beton dayaqlardan biz-biz olub kirpi beli kimi qabarmağa başlayırdı. Burada torpağı qurutmaq üçün vacib olan tədbirlər görülmüşdü. Amma kaş bu tədbirlər gecikməyə idi. Torpağı qurudub suyunu çəkmək üçün ağaclar çoxdan əkilmiş, köklərini suyun damarına işlətmiş olsaydı... Amma hər halda, cavan da olsa ağaclar var idi! Tədbirlərdən biri də bu idi ki, torpağa ağırlıq düşməsin deyə dayaqlar üçün yer qazımağa maşın gətirilməmişdi, Sovxoz fəhlələri bu yerləri bellə qazırdılar, işləmək üçün cığırlar da sahənin uzununa yox, eninə açılırdı.

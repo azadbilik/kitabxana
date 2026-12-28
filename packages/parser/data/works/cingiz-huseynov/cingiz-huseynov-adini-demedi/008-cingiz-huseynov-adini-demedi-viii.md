@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=50'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=66'
 status: DRAFT
 ---
 *«Kəmər ağlar, kaftan ağlar, bel ağlar».*

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=21'
 status: DRAFT
 ---
 Nənəm qəribə adam idi, hər il kənd evində ətrafına toplaşan qohum-əqrəbaya hökmranlıq eləyirdi. Elə bədəninin qeyri-adi ölçüləri də ona bu amiranə görkəmi vermişdi. Yerindən ayağa qalxanda, elə bilərdin ki, Peroldun nağıllarındakı əjdahalardan biri ilə qarşılaşırsan. Doğrudan da, fağır adam deyildi. Bütün günü əmr verir, tələb edir, söyüş söyür, evi tir-tir əsdirirdi.

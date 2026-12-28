@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=124'
 status: DRAFT
 ---
 Bayırda narın qar yağırdı. Bu qar havanı həm yumşaltmış, həm də işıqlatmışdı. Köçəri bir tərəfdən Zabitənin, o biri yandan Əhmədin qoluna girmişdi. Seyrək elektrik lampaları narıncı görünürdü. Və yumşaq qar dənələri bu narıncı işıqda müsamirələrdə rəqs edən gənclərin başına səpilən zərli çığalara bənzəyirdi.

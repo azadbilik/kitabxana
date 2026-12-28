@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=131'
 status: DRAFT
 ---
 Bənəvşə dövlətli arvadı olsa da, yeməkdən, paltardan korluq çəkməsə də, bütün müsəlman arvadları kimi o da yazıq və hüquqsuzdu.

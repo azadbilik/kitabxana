@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=221'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=224'
 status: DRAFT
 ---
 Bu dağlar örən dağlar,

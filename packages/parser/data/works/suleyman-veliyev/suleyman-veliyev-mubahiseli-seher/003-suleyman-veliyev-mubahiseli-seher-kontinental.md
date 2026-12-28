@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=29'
 status: DRAFT
 ---
 Qədim, tarixi Triyest şəhəri! Kim onun adını eşitməmişdir? Adriatik dənizinin şimal sahilində yerləşən bu şəhəri bütün dünyada məşhur edən böyük limanıdır.

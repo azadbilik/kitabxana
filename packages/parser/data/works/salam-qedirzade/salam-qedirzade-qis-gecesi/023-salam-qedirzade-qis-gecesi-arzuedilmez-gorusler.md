@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=82'
 status: DRAFT
 ---
 Ertəsi bazar günü olduğundan Borisin heç qalxdığını görən Nataşa tələsmədi. Mənsurəyə, Moskvanın yeniliklərindən. öz işindən, Borislə universitetdə neçə tanış olub və nəhayət, evlənmələrindən danışdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 39
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=324'
 status: DRAFT
 ---
 Tül kimi nazik, tüstü kimi yüngül, kül kimi bomboz çən-duman çəkilib dağların başında topa-topa dayandı. Günəşin gözəl siması göyün lap ortasında güldü. Gül-çiçəyin yarpaqlarında mirvari kimi parlayan göz yaşları qurudu. Çalbayırın yaşıl otlu geniş çəmənlərində tərəkəmə alaçıqları göründü. Çobanların tütək səsi, atların kişnəməsi, itlərin hürüşməsi eşidildi. Uzaqlarda isə dəvələr, sürülər, naxırlar otlayırdı.

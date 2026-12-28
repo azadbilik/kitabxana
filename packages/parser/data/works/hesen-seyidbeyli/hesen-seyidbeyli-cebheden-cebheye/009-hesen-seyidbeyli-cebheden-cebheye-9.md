@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=66'
 status: DRAFT
 ---
 Dekabrın axırlarında Tərlanov mayor rütbəsinə keçəcəyi haqqında çoxdan bəri gözlədiyi şad xəbəri eşidib yoldaşlarını və dostlarını evinə də’vət elədi. Onlar həm yeni ili, həm də Tərlanovun «mayor» rütbəsi almasını qeyd etməli idilər. Qonaqların siyahısı otuz nəfərə çatanda Tərlanovun arvadı deyinməyə başlamışdı. «Bu qədər adama tək-tənha necə qulluq eləyəcəyəm?» Tərlanov onu sakit eləməyə çalışıb deyirdi ki, qonaqların arvadları ona əl tutarlar. Yeni ildə hamı belə edir. «Bəs bu böyüklükdə qonaqlığın bazarlığını kim eləyəcək?» — deyə arvadı soruşmuş və Tərlanov bu dəfə bazarlığı özü eləyəcəyini boynuna götürmüşdü. Dekabrın 31-də o, milis şö’bəsinə gəlib işə baş çəkdi, Teymur Cahankirovu yanına çağırıb bir-iki xırda tapşırıq verib getmək istəyirdi ki, birdən telefon zəng çaldı. Dəstəyi qaldırıb qulağına yaxınlaşdırdı:

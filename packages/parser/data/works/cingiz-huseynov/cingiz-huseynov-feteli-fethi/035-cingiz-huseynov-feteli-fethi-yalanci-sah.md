@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 35
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=210'
 status: DRAFT
 ---
 Yusif sərracın dükanı şah məscidi meydanının məşriq səmtində idi. Əlindəki cilovu tikib tamam edirdi, çünki müştəri tapşırmışdı ki, gərək o gün hazır ola.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 61
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=349'
 status: DRAFT
 ---
 gecə pəncərədən nə isə atdılar, «ilandır!» Fətəli yenidən sıçradı, uşaqlıq illərindən qalma qorxudur, ala çatı idi, ip?! nazik idi, amma möhkəm, «aha! bildim!.. yox, arzuladığınızı görə bilməyəcəksiniz» — qəzəbləndi (atdılar ki, özünü assın), ey, kim var orda?! — çığırdı, nə isə cingildəyib susdu, açarlar yığını idi yəqin, və yenə də bütün gecəni yuxusuzdur, və mən dedim: qanımın bir giləsi yerə düşəcək, qarğı bitəcək, yoldan keçən onu kəsəcək, tütək qayıracaq, tütəkdə çalacaq, tutub dama basacaqlar və yenidən təkrar olunacaq — e’dam edəcəklər, qanın bir giləsi yerə düşəcək, qarğı bitəcək... səbəbini demədən zindana salıblar, elə bil adam deyil, əşyadır, nə vaxt günahını deyəcəklər?! sükutdur, ölü sükutu, düşüncələrə görə həbsə almaq olmaz!!

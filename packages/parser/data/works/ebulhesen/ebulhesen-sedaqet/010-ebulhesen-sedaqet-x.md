@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=141'
 status: DRAFT
 ---
 Bu kişilərdən ikisi - biri Əlihüseyn Çaylıyev, o biri Bakıya dünən axşam gəlmiş Əhməd Nuriyev - üzbəüz oturub gah aramla danışır, gah da qızğın mübahisə edirdilər.

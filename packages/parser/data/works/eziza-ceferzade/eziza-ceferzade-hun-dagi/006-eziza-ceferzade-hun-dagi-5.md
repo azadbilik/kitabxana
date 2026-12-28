@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=15'
 status: DRAFT
 ---
 Ayrılıb gedənlər, bunun üçün çox erkən bir bahar gününü seçmişdilər. Alptəkin, Turqut dədə və başqa cavan sərkərdələrdən bir neçəsi künirəlidən hazırlıq görmüş, əməkdaşlarına xəbər vermiş, ilxıları, mal-qaranı ayırmış, gecəykən dəyələri yığışdırıb dəvələrə, arabalara çatmış, uşaqları eləcə arabalarda yatırtmışdılar.

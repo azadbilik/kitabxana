@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=102'
 status: DRAFT
 ---
 Gülüstanın ölüm xəbərini eşidən kəndlilər səhər tezdən Nəbinin evinə toplaşmışdı. Arvadlar qara damda ağlaşır, kişilərsə o biri evdə danışırdılar. Qiyas başını aşağı salıb Gülüstanın ölümünə, onun yetim qalmış balalarının vəziyyətinə ağlayırdı. Qiyas Comərdin ona kömək etməsini xatırlayıb düşünürdü: «Bəs bu ailəyə mən nə ilə kömək edim…».

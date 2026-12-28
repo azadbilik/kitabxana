@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=77'
 status: DRAFT
 ---
 1934-cü ildə ərə getdim və soyadımı dəyişdirdim. Köhnə, hər yerdə mənə xor baxdıran, tə'nə yağdıran «Səlimxanovadan» canım xilas oldu. Sevinirdim, çox bərk sevinirdim. 1936-cı ildə atamı həbs etdilər. Evimizdə iki gün axtarış apardılar. Divarları sökdülər, qızıl, cəvahirat axtarırdılar, tapa bilmədilər. Bir də, axı, ölməyən şeyi neçə tapmaq olar... İl yarımdan sonra 1937-ci ilin axırında atam Zeynal bəyi faytonda gətirib, küçədə səkiyə tullayıb getmişdilər. Xəstə, yarımiflic. Qonşular zorla otağa gətirdilər... Neçə ay müalicə olundu. Deyirdi ki, saatlarla zirzəmidə dizəcən suda saxlayıb, qızıl və brilyant tələb edirdilər, oturmağa, yatmağa qoymurdular...

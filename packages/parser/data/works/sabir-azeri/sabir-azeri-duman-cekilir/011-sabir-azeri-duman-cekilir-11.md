@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=124'
 status: DRAFT
 ---
 Çiçək taxıl biçinindən qayıdırdı, orağı da qolunun üstünə atıb camaatdan geridə fikirli-fikirli yeriyirdi. Kəndə girəndə, Qaraşla rastlaşdı və yazıq-yazıq soruşdu:

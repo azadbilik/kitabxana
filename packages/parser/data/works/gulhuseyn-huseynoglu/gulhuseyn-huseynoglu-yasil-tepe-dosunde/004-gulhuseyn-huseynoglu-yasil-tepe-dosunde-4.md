@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=202'
 status: DRAFT
 ---
 Günün qızmar vaxtı idi. Bilal kişi xırmanda döyülmüş taxılı samandan təmizləmək üçün havaya sovururdu. O, cəld işləyir, istinin fərqinə varmırdı. Ancaq hərdən bir dayanıb boynundan salladığı dəsmalla üz-gözünün tərini silirdi. Taxıl dərzləri yüklənmiş araba xırmanın yanındakı dərz tayalarına yaxınlaşdı. Altmış yaşında ağsaqqal arabaçı arabadan düşüb kətirdiyi dərzləri boşaltdı. Sonra arabanı xırmanın beş addımlığındakı söyüd ağaclarına tərəf sürüb öküzlərin boyunduruğunu açdı, onları meşəyə tərəf hayladı. Öküzlər baş alıb getdilər. Özü isə gəlib söyüd ağaclarının kölgəsində oturdu, cibindən uzun çubuğunu çıxarıb tütünlə doldurdu, tütün kisəsindən kiçik daşı və çaxmağı axtarıb tapdı, onları qüvvətlə bir neçə dəfə bir-birinə vurub əmələ gələn qığılcımdan pambığı alışdırdı və pambıqla çubuğunu yandırdı. Bir-iki güllab vurandan sonra diqqətlə ətrafı müşahidə etməyə başladı. Bağlamanın yanındaca su ilə dolu sənək dururdu. Aclıq ağsaqqal kişiyə yamanca yer eləmişdi. O, üzünü taxıl sovuran Bilala tutub ucadan dedi:

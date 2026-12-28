@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=122'
 status: DRAFT
 ---
 Qaraş eşidirdi ki, onu çağırırlar, amma durmurdu, çünki hələ yuxudan doymamışdı. Arvadı da dedi ki, qalx, səni haylayırlar. Gözlərini açmadan soruşdu: «Kimdi?»—«Əhməddi. Əmin oğlu».—«Xeyir ola?»—«Bilmirəm». Qaraşın yuxusu tamam dağıldı. «İt oğlu it,—dedi,—qoymaz səhərin şirin yuxusunu rahatca yataq». Səlbi yadına düşdü. Onun isti qoynunda nə buğlanardı...

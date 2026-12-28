@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 20
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=183'
 status: DRAFT
 ---
 Rəfiyev birinci müavini Seyfullayevin kabinetinə girəndə çox fikirli idi. Çaylıyevin qəziyyəsindən təəssüflə bir-iki soyuq söz deyib dayandı. O, bir neçə gündü ki, Çaylıyevin raportunun ya əslini, ya da surətini axtarır, amma tapmırdı. Qəribə idi, Sədaqətdən də ha soruşurdusa, səhih bir mətləb öyrənə bilmirdi.

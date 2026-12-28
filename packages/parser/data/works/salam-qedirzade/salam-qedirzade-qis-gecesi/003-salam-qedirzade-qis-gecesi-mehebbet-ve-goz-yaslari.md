@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=9'
 status: DRAFT
 ---
 Bu evin hündür kərpic hasarla dövrəyə alınmış böyük həyətinə aynabəndlə üzbəüz yaşıl küçə qapısı açılır. Rəhmanın atası Əziz kişinin vaxtilə daş pilləkənlərin dibində basdırdığı qara şanı meynəsi indi böyüyüb ikinci mərtəbəyə qədər boy atmış, talvar kimi bütün həyətin üstünü tutmuşdu. Yay zamanı Diləfruz səhərlər yuxudan durcaq, aynabəndin pəncərəsindən əlini uzadaraq bu meynədən könlünə yata» salxımları dörib yeyir.

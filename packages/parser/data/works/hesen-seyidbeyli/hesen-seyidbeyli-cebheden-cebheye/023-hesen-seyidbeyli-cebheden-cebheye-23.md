@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=141'
 status: DRAFT
 ---
 Şimal küləyi get-gedə güclənir, soyuq bir vıyıltı ilə şəhərdə cövlan edirdi.

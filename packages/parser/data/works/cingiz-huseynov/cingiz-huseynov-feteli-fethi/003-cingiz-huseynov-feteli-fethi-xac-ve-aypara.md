@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=13'
 status: DRAFT
 ---
 Və çar qoşunları general Sisyanovun, yaxud ruslaşmış gürcü Sisişvilinin komandanlığı altında hücuma keçərək ildırım surəti ilə qədim Gəncəni işğal etdilər və dərhal şəhərin adını dəyişdirdilər ki, bir neçə nəsildən sonra köhnə adı tamam əritsinlər. Şəhərə imperatriça Yelizaveta Alekseyevnanın şərəfinə Yelizavetpol adı verdilər (mübahisələr tələffüzlə əlaqədardır: kimi deyir şəhərin adı «Z» ilə yazılmalıdır, kimi də deyir «S» ilə, «...zavetpol»mu, «...savetpol»mu); imperatriçanın əsl adı Luiza-Mariya-Avqusta idi, o, Baden-Durlax markqrafının qızı idi, rus padşahının qəlbində möhkəm yuva qurmuşdu, — ah, padşahın mütəmadi yorğun qəlbi!.. Qəlbindəki hisslər çar Aleksandrın ruhunu incəldəndə (xüsusilə Moskvanı fransızlara verdikdən sonra—amma buna hələ çox var) imperatriça daim ərinin ürəyini alman yenilməzliyilə qüvvətləndirir, ona almanlar kimi dəyanətli olmağı məsləhət görürdü.

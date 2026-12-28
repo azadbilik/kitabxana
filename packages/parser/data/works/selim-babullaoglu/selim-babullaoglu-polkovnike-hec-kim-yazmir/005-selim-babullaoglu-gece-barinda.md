@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=23'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=12'
 status: DRAFT
 ---
 Nə qədər ki, paqonlu yarasalar içəri soxulmayıb,

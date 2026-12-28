@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=124'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=62'
 status: DRAFT
 ---
 Səba, gəl bir xəbər ver ol güli-tənnazdan nazik,

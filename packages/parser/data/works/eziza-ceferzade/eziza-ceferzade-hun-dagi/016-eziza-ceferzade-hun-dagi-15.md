@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=40'
 status: DRAFT
 ---
 İki gün əvvəl böyük düşərgə yeri seçmək üçün irəli göndərilmiş bələdçilərin mə’lumatı hamıdan çox Turqut dədəni sevindirmişdi. Qoca üçüncü əllisinə çoxdan qədəm qoymuşdu. Dünya işlərindən yorulmuşdu. İki ilə yaxın sürən bu uzun səfər isə onu əldən salmışdı. Üzə vurmasa da çox yorğun olduğu hər hərəkətindən bəlliydi. «Deyəsən Köktanrı çağırır məni. Yaxında, lap yovuqda üç əllini ötürürəm.. Gedən çağdı, çoxdandı» — deyə hərdən-hərdən düşünürdü. Buna görə də bələdçilərin xəbərinə ən əvvəl o şadlandı: «Bəsdi... Kök salmaq, yurd salmaq çağıdı. Yollar bizdə yaşlı qoymayıb. Bir mən deyiləmsə. Mən yaşda, mən-körpəykən gördüklərimdən biri də qalmayıb. Ulu ağaçlar kimi kök salmaq örəyib artmaq, Xaqanlığı gücləndirmək buna bağlıdı». Sözləri qəlbində deyilirdi... Qoca tələsirdi. Bələdçilərin söylədiyi o cənnətinə qovuşmağa can atırdı... Soyun cavanlı-qocalı bircəsi də qocanın düşüncələrindən xəbərdar deyildi. El ağsaqqalı fikirləşirdi: «Xaqanlığı quraq, Başbalığ quraq, acları doyuraq, çılpaqları donataq. Az budunu çox edək. Türk boylarını birləşdirək. O çağda varıq deyə billik. Yurd sevgisilə dili bir, tanrısı bir boylar bizimlə can-cana yürüyür, bu yürüşdə, bu axtarışda qardaşlıq yardımçımız olsun dedik, oldu. Ağır yollardan keçdik. Neçə-neçə adı bəlli gözəl, ünlü ər-igid, dilsiz-ağızsız quzu körpə, dərin düşüncəli qoca itirdik. Köktanrı arxamız oldu...»

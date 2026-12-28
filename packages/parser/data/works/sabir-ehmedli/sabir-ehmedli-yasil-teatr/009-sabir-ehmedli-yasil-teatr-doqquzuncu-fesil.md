@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=165'
 status: DRAFT
 ---
 İyunun iyirmi ikisində, gecə saat dörddə zooparkda hadisə baş verdi. İyirmi dəqiqə keçmiş Kainatkilin girişində örtülü milis maşını dayandı. Bayırda çarpayıda yatmış Şiraslanı hay-küy salmadan oyadıb apardılar. O nə baş verdiyini soruşmadan parkın sanitarı ilə darvazaya yönəldi. Zooparkın direktoru Alisa Raufovna kabinədə oturmuşdu. Şiraslan örtülü dəmir kuzovun gözlüyündən, millərin arasından iki milisi də seçib duruxdu.

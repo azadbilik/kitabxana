@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=39'
 status: DRAFT
 ---
 Bir gün Jozezugilda yüngülvari nahardan sonra (kökəlməmək üçün az yeyirdik) dincəldiyimiz vaxt həyatımın yeknəsəqliyi yoxa çıxdı. Züleyxa abajur üzərində bir-birini əvəz edən əli nizəlli cəngavər şəkilləri çəkirdi. Joze isə atamdan öyrəndiyi pasyans oyununa qurşanmışdı. Mən də ki, onların hər ikisinə tamaşa edirdim. Elə bu vaxt qəfildən, bəli, sözün əsl mənasında qəfildən, bayırdan eşidilən tələsik ayaq səsləri diqqətimizi cəlb etdi. Sonra isə heç vaxt kilidlənməyən qapımız döyülmədən açıldı və nəhayət, min səsin içindən seçə biləcəyim tanış bir səs eşitdim:

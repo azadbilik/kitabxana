@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=201'
 status: DRAFT
 ---
 Əlli beş-altmış yaşlarında görünən, qonur çöhrəli Bilal kişini öz həyətində böht aparmışdı;

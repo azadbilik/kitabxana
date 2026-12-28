@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=130'
 status: DRAFT
 ---
 Əhməd Nuriyev bu gün sahəyə çıxaraq, iki saat iş üstündə oldu. Günortadan sonra evə qayıtdı. Maşını çardaq altına qoyub, axsaya-axsaya daş pilləkəni qalxdı, çıxanda sürahının məhəccərindən yapışırdı, taxta döşəməli səkidə lap yorğunluq hiss edib toxtamalı oldu. Amma kefi duru idi. Həyala qaldı. Gör nə vaxtdı sahəyə çıxıb özünü yerlə göy arasında sərbəst görmürdü. Azad nəfəs almırdı, buludların haradan, hansı səmt səmtə axıb yayıldığına tamaşa etmirdi. Səhər gündoğana günəşə qarşı uçan sərçələrin axşam dəstə ilə necə tələsik geri günbatana qayıtdıqlarını görmürdü. Qəzaya uğrayıb xəstəxanaya gedəndə tənəklərin yarpaqları hələ tamam tökülməmişdi. Bozaraq budaqlara qalan əlbiçikli yarpaqlar çiçək təki əlvan rəngə çalırdı, tənəklərin dibinə, həndəvərinə elə səpələnmişdilər ki, sanki bütün bu sahəyə əlvan xalça-kəbə döşənmişdi. İndi isə hər yer kimi, tənəklər də bomboz idi. Yarpaqları çürüyüb torpağa qarışırdı və hər yandan çürüntü iyi gəlirdi. Tənəkləri qol-qanadı yavaş-yavaş puçurlayırdı ahəstə yellənirdilər, elə bil nəyinsə intizarında idilər. "Gözləyin, bahar gəlir, bir az da gözləyin! - Əhməd ürəyində tənəklərlə danışırdı. - Yaza nə qaldı ki!".

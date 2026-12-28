@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 82
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=79'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=41'
 status: DRAFT
 ---
 Xəyalıma yetişdi bir hekayət,

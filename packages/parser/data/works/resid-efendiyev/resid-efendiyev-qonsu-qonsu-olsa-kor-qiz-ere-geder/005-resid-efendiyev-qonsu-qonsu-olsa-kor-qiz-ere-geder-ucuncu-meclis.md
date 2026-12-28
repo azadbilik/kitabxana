@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1913
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=35'
 status: DRAFT
 ---
 *Vaqe olur haman evdə. Toy busatı qurulub, xanəndələr çala-çala dururlar və bir nəfər oğlan məclisin ortasında oynadığı əsnada pərdə qalxır.*

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=71'
 status: DRAFT
 ---
 Arxadan böyük, üstü çadırlı bir yük maşını gəlirdi. Sila bunu görcək öz-özünə dedi: «Bu maşın məni Tsolo kəndinə qədər aparsaydı, yaxşı olardı».

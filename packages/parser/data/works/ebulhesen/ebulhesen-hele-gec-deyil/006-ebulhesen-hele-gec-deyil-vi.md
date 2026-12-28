@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=92'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=108'
 status: DRAFT
 ---
 Təqaüdçülərin məktubu çap edilən günün sabahı dörd qoca durub qəzetdə göstərilən ünvana gəldi. Bunların üçü arvad, bir kişi idi. Yalnız nəzarət etmək yox, işə kömək etməyi də bunlar öhdələrinə götürmüşdülər. Bunlar çalışacaqdılar ki, mətbəxə gələn ərzağın hamısı qazana girsin, dadlı bişirilsin, hazır xörəklər təmiz qablarda ağız ləzzəti ilə yeyilsin.

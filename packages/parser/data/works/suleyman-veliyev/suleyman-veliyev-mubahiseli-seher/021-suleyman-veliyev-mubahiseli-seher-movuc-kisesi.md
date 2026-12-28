@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=121'
 status: DRAFT
 ---
 Faşistlərin ikimərtəbəli, böyük qospitalı bir neçə gün idi ki, partizanların əlində idi. Bura vaxtilə şəhərin ən böyük poliklinikası hesab olunurdu. Faşist komandanlığı şəhərin bütün tibb işçilərini qospitalda işləməyə məcbur etmişdi. Onlar partizan dostlarını üzügülər qarşıladılar. Hərbi rütbəli faşist tibb işçiləri isə çoxdan qaçıb gizlənmişdilər. Burada qalan ağır yaralı almanlara düşmən gözü ilə baxmadılar, sağalmaları üçün də şərait yaradıldı.

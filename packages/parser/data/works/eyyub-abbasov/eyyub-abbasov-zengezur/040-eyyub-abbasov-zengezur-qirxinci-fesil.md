@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 40
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=329'
 status: DRAFT
 ---
 Andronik başını stolun üstünə sərdiyi kağız üzərinə əyib, qırmızı və göy karandaşla xətlər, cizgilər çəkirdi. O, Sisiyanın salamat qalmış kəndlərinə hücum eləmək üçün plan hazırlayırdı. Onun fikrincə iki günlük şiddətli dava, altı-yeddi kəndi dağıtmaq üçün kifayət edərdi. Dava görməmiş və yüzdə birində silah olmayan müsəlmanlar, təlim, cəbhə görmüş, tüfəngli, toplu qoşununun qabağında nə edə bilərdi. O, bu fikrinin doğruluğunu birinci hücumda sübut etmişdi. Ancaq saç-saqqalı müharibələrdə ağarmış Andronik birinci davada buraxdığı səhvə daha yol vermək istəmirdi. İkinci hücumunda bütün çıxış yollarını kəsməli, heç kəsi sağ buraxmamalı idi.

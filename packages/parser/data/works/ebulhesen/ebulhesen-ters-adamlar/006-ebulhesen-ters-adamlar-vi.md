@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=82'
 status: DRAFT
 ---
 Nadir Zəkiyyə ilə mübahisəni kəsilmiş hesab eləyirdi. Çünki özünü qane etmişdi ki, Şahnabatla barışmasından heç bir maddi məqsəd güdmür, bu barışıqdan, nə Zəkiyyənin, nə də onun özünün izzəti-nəfsinə, mənliyinə zərrə qədər mənəvi ziyan dəyməyəcəkdir. Bir şey umduğuna görə yox, yaşca özlərindən böyük, yaxın qohum olduqlarına görə çəkişməni yerə qoyub onların ayağına gedir. Əlbəttə, bu, sadəcə hörmətdən başqa bir şey deyil. Burda Nadir öz-özündən bir məsələni də gizlətmirdi. Turuncun babalı və nənəli böyüməsini təmin etmək üçün, Zəki ilə Şahnabata ehtiyac vardı. Həftəlik körpələr evində qalsa da, maddi heç bir ehtiyacı olmasa da, bütün uşaqlar kimi Turuncun da babaya, nənəyə ehtiyacı vardı. Ata-anası ilə nənə-babasının arasındakı soyuqluq ona pis təsir edə bilərdi. Zəkiyyə isə təkid edirdi ki, qoy bir-iki il də keçsin, sən politexnik institutu qurtar, mühəndis diplomu al, yaxşı işlə, lap əvvəldən əhd elədiyimiz kimi anam özü səninlə barışmağa təşəbbüs eləsin.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 42
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=239'
 status: DRAFT
 ---
 Fətəli, sənin ki, niyyətin başqaydı! — Cadugər deyir. Şah Abbas dövrünün tarixini oxuyanda necə də sevindin! Budur, dedin, axtardığımı tapmışam: şah öz xoşluğu ilə (məcburiyyət qarşısında qalıb) həkimlikdən əl çəkir!..

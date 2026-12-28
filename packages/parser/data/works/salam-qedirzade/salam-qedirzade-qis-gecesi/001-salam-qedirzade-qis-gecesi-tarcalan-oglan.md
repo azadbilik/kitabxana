@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=4'
 status: DRAFT
 ---
 Mən bu hekayətimə Ceyranın gözlərindən başlayacağam. Haqqında danışacağım o qızın, ilk baxışda bir cüt ala, dağ çeşməsi kimi qaynar iri gözləri nəzəri cəlb etdiyi üçün yerimdə siz də olsaydınız belə edərdiniz; əvvəlcə, Ceyranın gözlərindən söhbət açardınız. Bəli, o qızın baş-başa vermiş nazik qaşları altında parlayan oynaq gözlərini görəndə mənim də ürəyim yerindən oynamışdı; qeyri-ixtiyari olaraq çevrilib, bir də onun sıx, uzun kirpiklərlə dövrəyə alınmış cazibədar gözlərinə baxmışdım. Baxmışdım və valeh olmuşdum! Elə bil Lermontov Qafqaza gələrkən Ceyranın gözlərini görmüş, ondan ilham almış, «İki göz gördüm o yerlərdə, ilahi gözlər...» misrasını yana-yana ona yazmışdı.

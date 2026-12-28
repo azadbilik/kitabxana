@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=100'
 status: DRAFT
 ---
 Gecə yarıdan ötmüşdü. Tonqallar qığılcımlanır, səngiyir, köz yığını qızarışır, taxta-tuxta ocağının bolluca külü çıxır, yeldən yox, eləcə gəlib gecənin hanirindən tərpənib dağılırdı. Kimin yanacağı vardı, ocağı təzədən gurlaşdırır, qıraq-bucaqda, bulvardakı ağacların altından tapdığı çır-çırpını, qamqalağı atırdı sönməkdə olan ocağın gözünə.

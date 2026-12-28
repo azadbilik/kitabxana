@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 51
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=289'
 status: DRAFT
 ---
 Heyf, min heyf, Kəmalüddövlə! Əfsus, əfsus səndən, ey dahi Teymurləngin nəslindən olan səlatini-namdarların xələfi! Ağlını itirmisən, nədir? İlahi, gör nələr yazmısən öz məktublarında!.. — Cəlalüddövlə üç məktuba bir cavab yazmağı qət etdi. — Heyf olsun sənə, ey Kəmalüddövlə!

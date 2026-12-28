@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=107'
 status: DRAFT
 ---
 Badam xanım ərini bir-iki ağız çağırdı. Cəlil bəydən səs çıxmadı. Badam xanım arxayın oldu ki, əri yatıb, qalxıb geyindi, ayaqlarının burnunda o biri otağa keçdi, piltəsi lap aşağı enmiş lampanın işığında oğlunun tüklü, yorğun üzünə, qoca kişilərin alnına oxşayan qırışlı alnına baxdı. Yaxınlaşıb saçından, sonra alnından öpdü və hiss etdi ki, Eyvaz oyaqdır. Taxtın qarşısında diz çökub, oğlunun boynunu qucaqladı.

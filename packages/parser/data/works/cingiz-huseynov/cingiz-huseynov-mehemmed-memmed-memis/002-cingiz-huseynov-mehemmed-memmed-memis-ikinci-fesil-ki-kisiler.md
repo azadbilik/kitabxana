@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=5'
 status: DRAFT
 ---
 Uçdu dedim və heç bir şübhəm olmadı ki, bunu məcazi mə’nada dərk etdiniz; qanad-filan da həmçinin; hamballıqdan savayı.

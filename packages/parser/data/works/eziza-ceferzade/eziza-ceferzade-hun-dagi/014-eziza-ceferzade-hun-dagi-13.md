@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=37'
 status: DRAFT
 ---
 Gecə. Günəş üfüqü qana boyayıb, dağların dalında çox tez batmışdı. Yaxında dənizin parıltısını görmüşdülər. Ən cə-sür olanlar sahildəcə çimib toz-torpaqdan arınmış, sərinləmiş, sonra da sahil boyu o baş-bu baş qurulan dəyələrə çəkilib yatmışdılar. Ağacların saldığı kölgələr yuxaürəkliləri ürkütmüş, erkən axşamdan dəyələrə, ocaq başına qovmuşdu. Cəsurlar Baş alaçığın qarşısındakı meydançada iri tonqal qalayıb dövrəsinə yığılmış, axşam sərinində üşümədən uzun-uzadı söhbətləşmiş, zarafatlaşmış, nağıl bilənlərə, xeyli sonra buraya gələn Turqut dədənin nəsihətlərinə qulaq asıb keçəni yarılamışdılar. Belə tonqal başında qız oğlandan, gəlin ər-ikidən, qarı qocadan seçilmirdi. Hamı sakitcə ədəb gözləyərək danışanı dinləyirdi. Bu gecə də ov macəralarından, döyüş səhnələrindən, qızqovdu yarışlarından, cıdır qələbələrindən... danışanlar bir-birini əvəz etdi. Danışdılar. Dinlədilər, doydular. Yuxu basanlar əsnədi, gərnəşdi. Əvvəl dal cərgələr, sonra da tonqala lap yaxın əyləşən cərgə seyrəldi, Tonqaldakı gözlərin üstünü nazik, ağ gül təbəqəsi örtəndə, ahıllardan biri «səhər arvadlara gərək olar» deyə gözləri dərinə, gülün altına basdırıb, üstünü torpaqladı. Köməkli, kösövləri söndürüb hamı dağılışdı, öz dəyəsinə yollandı... Az sonra düşərgə şirin yuxuya daldı. Səhər yerindən duran içini çəkdi.

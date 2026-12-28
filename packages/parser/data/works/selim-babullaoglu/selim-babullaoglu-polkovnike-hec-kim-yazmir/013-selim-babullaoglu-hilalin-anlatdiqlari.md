@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=49'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=25'
 status: DRAFT
 ---
 Mən sizə, mən sizə, mən sizə, yox ey, mə-ən sizə

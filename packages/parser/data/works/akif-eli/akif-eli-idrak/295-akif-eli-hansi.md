@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 295
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=78'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=79'
 status: DRAFT
 ---
 Tragikomediya... Kədərli komediya... Gülməli faciə... Göz yaşları içində gülüş...

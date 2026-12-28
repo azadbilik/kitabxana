@@ -11,7 +11,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 68
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=65'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=34'
 status: DRAFT
 ---
 Bəli, xoş gün qəmi yaddan çıxardır,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=123'
 status: DRAFT
 ---
 Xeyirxah Əmək sexi yeni növ məhsulun ilk buraxılışına girişmişdi: məxmər süfrə. Süfrənin ortası hazırdı, saçaq və hörmələrini Kainatkil toxumalı idilər.

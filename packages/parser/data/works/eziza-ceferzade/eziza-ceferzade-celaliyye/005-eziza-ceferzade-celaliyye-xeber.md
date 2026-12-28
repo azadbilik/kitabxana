@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=55'
 status: DRAFT
 ---
 Mahim ana eyvanda mütəkkələrə söykənib oturmuş Mələkə, Canfəda xanım, gənc Zeynəb və başqa Cəlaliyyəyə yaxın qadın və qızlarla söhbət edirdi. Qadınlar Mahim ananı böyük bir maraqla dinləyirdilər. Mahim ana qızlara, bibilərin, xalalarının, anaların taleyindən tanış olan bir əhvalat danışsa da, qızlar onun sözünü kəsmir, arvadın xoş Naxçıvan ləhcəsinə sevə-sevə qulaq asırdılar:

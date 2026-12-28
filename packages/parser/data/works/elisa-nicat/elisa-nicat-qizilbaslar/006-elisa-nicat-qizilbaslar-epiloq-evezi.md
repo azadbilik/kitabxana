@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=8367&pno=127'
 status: DRAFT
 ---
 1514-cü ildə məşhur Çaldıran döyüşündə qızılbaşlar Osmanlı toplarına məğlub oldular. Sultan Səlim Təbrizə gəldi. Ancaq şəhərdə cəmi bir neçə gün qaldı. Doğrudur, qalib tərəf xalqı qarət etmədi, amma gedəndə özü ilə saysız-hesabsız sənətkar ailəsi, me'mar, nəqqaş, rəssam, şair, alim apardı.

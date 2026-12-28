@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=43'
 status: DRAFT
 ---
 «Svyatoy Yakob» qəsəbəsinin zavod və fabrikləri, böyük binaları faşistlər tərəfindən darmadağın edildiyinə baxmayaraq, onun enli küçələri, böyük bazarı adama kiçik bir şəhəri xatırladır. Qəsəbə özünün böyük kilsəsi ilə məşhurdur. Dini bayramlar vaxtı yaxın kəndlərdən buraya ziyarətə gəlirlər. Qəsəbədə elə bir küçə yoxdur ki, onun hər tərəfi yaşıl ağaclarla əhatə olunmasın.

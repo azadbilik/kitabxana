@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 62
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=60'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=32'
 status: DRAFT
 ---
 Xülasə çünki mayus oldu rubah,

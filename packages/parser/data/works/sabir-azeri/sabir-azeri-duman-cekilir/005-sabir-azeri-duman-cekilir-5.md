@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1976
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=102'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25665&pno=111'
 status: DRAFT
 ---
 Ağqoyunlu dağlara doğru səpələnmiş kəndlərin axırıncısı idi. Aşağılar kəndin aranı, yuxarılar yaylağı idi, mal-heyvanı yayda yaylağa çıxarırdılar, aşağılar əkin yeriydi—buralarda taxıl, qarpız-yemiş, kartof becərirdilər.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=216'
 status: DRAFT
 ---
 Bəxtiyar çarpayının üstündə əyləşib qundağına öz adının baş hərflərini cızırdı. O, indi özünü yaxşı hiss edirdi, demək olar ki, sağalmışdı.

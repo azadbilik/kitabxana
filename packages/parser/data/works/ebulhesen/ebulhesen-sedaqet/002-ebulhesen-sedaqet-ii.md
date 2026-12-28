@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=118'
 status: DRAFT
 ---
 Demə, Yaşar onu restoranda bir az kənarda gözləyirmiş. Görən kimi yaxınlaşıb pıçıldadı: "Molla dayı sənə salam göndərdi, amma üzr istədi ki, bağışlasın, hələ gələ bilməyəcək". Uşaq təəssüflə başını yellədi. "Anam hələ evdədir, amma molla dedi ki, nə cür olsa, fürsət eləyib qəbir üstə gedəcək".

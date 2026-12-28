@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=221'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=222'
 status: DRAFT
 ---
 Həmayilqonçaya «Səni bəyim çağırır» dedikdə nəsə duymuşdu. Qarı tərtəmiz yuyunub-bəzənmiş, köhnədən qalma yaxası zərli kimxa kürdüsünü geymiş, qara kəlağayısını çutqunun üstündən boynuna sarımış və ucunu gətirib çənəsinin altında bənd etmişdi. Kasıb olmasına baxmayaraq həmayilqonça olduqca təmizkardı. Köhnəni təzə əvəzinə geyməyi bacarırdı. Elə bu təmizkarlığına görə də vaxtilə Xan qızını əmizdirməyi ona tapşırmışdılar. Həmayilqonça Natəvanın süd anası — dayəsi idi. Uşaq süddən ayrılandan sonra da, süd anasını körpələrə məxsus bir məhəbbətlə sevmişdi. İndi qarı, xanlığa doğru irəlilədikcə düşünür, ürəyinə min fikir gəlirdi.

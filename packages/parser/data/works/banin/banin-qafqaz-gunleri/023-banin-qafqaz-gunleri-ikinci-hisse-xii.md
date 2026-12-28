@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 23
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=121'
 status: DRAFT
 ---
 Bu ilki bahar çox gözəl idi. Bu gözəlliyin qanadlarında əlçatmaz xoşbəxtlik arzuları uçurdu. Hava ilıqlaşır, tumurcuqlar iriləşirdi. Günəş canlıları-cansızları qızdırdıqca, Qafqazda, yaxud Fransada yaşamağına fərq qoymayan sərçələr şən-şən civildəşdikcə, bütün təbiətin gözəl bir bayrama qovuşduğunu və özümün bu bayramdan kənarda qaldığımı duyduqca həmin bahar günləri mənə əzab verirdi. Elə bil, həmişə axtardığım, gözlədiyim xoşbəxtlik mavi səmanın dərinliklərində gizlənmişdi. Gözləmək mənim üçün də, başqaları üçün də həyat rəmzinə, aparıcı qüvvəyə dönmüşdü.

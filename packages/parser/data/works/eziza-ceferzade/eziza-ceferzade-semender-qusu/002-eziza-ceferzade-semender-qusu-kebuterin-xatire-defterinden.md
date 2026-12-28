@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=130'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=141'
 status: DRAFT
 ---
 Alışıb yanan tonqallar xəbərçi, yalançı üskülərdən başlamış dalanımıza bayram əhvali-ruhiyyəsi gətirdi. Oğlanlar aşıq-aşıq oynamaqdan əl çəkib yumurta döyüşdürməyə dəb salırdılar. Qızlar, gəlinlər qulaq falına çıxırdılar. Üzük-üzük oynayırdılar. Hər üskünün öz xörəyi, öz sınağı var idi. Su üsküsündə Rəbiyə arvad sirkəplov bişirsə, Gülsüm xanımın sınağı Şeştərənkiplov idi. Bayrama beş-altı gün qalmış bir-birinə iməçi köməkliyinə gedib şəkərbura-paxlava bişirməyə başlayırdılar. Hamı üçün xəmiri Xeyransa arvad yoğururdu. Onun yoğurduğu xəmirə söz ola bilməzdi. Sıyılmırdı, külləmirdi, qaysaq bağlamırdı. İnsaf «qıraq bükmək», Rəbiyə «naxış vurmaq» ustasıydı. Əvvəllər şəkərbura-paxlavanı təndirə qoyurdular. Son vaxtlarda məhəllədəki ev hamamları ilə birlikdə ev peçləri də işə düşmüşdü. Gedib «list» gətirir, içinə düzür, başımıza qoyub peçə aparır, növbə ilə bişirtdirib gətirirdik. Bu peçlərdə xüsusi çörəklər də bişirilirdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=55'
 status: DRAFT
 ---
 Son günlər Laloçkanı itirsəydin dənə qırmızı kirəmidli evdə, Diləfruzun yanında tapardın. Rəfiqələr danışdıqca nə söhbətləri qurtarır, nə də yorulmaq bilirdilər.

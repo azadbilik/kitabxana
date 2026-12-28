@@ -8,7 +8,7 @@ originalLang: TR
 scriptDirection: LTR
 genre: MEMOIR
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=57'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=512117&pno=29'
 status: DRAFT
 ---
 

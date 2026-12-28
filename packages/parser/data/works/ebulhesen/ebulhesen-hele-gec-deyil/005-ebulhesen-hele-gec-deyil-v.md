@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=92'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=106'
 status: DRAFT
 ---
 İki həftə idi ki, Mazanın eşqilə Gülüstan mannı sıyığı, yağlı bozbaş yeyir, sonra da saatlarla uzanıb dincəlirdi. Hər gün də gedib özünü tərəziyə vurur, təəssüflə deyirdi: "Yarımca kilo güclə artmışam".

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=45'
 status: DRAFT
 ---
 Keçmişdə zabitlər (əsasən cavanlar) tapançanın topunda bir güllə saxlayıb lüləni gicgahlarına tuşlayaraq topu fırladıb çaxmağı basmaqla bəxtlərini yoxlayırdılar. Hacı Zeynalabdin Tağıyevin Ləngərandakı «Dikaya diviziya»nın qoşun hissəsində xidmət edən zabit oğlu Məhəmməd də bu yolla bəxtini yoxlayanda tapança açılmış, onu öldürmüşdü. Alay yoldaşlarından bir dəstə zabit cənazəni Bakıya gətirirlər: dəfn-kəfndən sonra zabitlər geriyə qayıdarkən İmamverdi körpüsündə bir dəstə Qızıl qvardiyaçı matros onları tərk-silah edir. Bu hadisədən «Dikaya diviziya»nın şəhərdəki başçıları bərk narazı qalırlar. Sara xanım xatırlayırdı: «Ailəmizdə ən dəhşətli gün qardaşım Məhəmmədin ölüm xəbəri gələndə oldu. Anama demədik. İlk oğlu idi. Hamıdan çox onu sevirdi. On səkkiz yaşı vardı... Bir qıza vurulmuşdu. Anam çox cəhd etdi, hacı dedi ki, çox cavandır, qoy bərkdən-boşdan çıxsın.

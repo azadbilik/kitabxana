@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=35'
 status: DRAFT
 ---
 Qış gəldi. Lakin Teymur Cahangirovun həyatında əhəmiyyətli bir hadisə baş vermədi. Yenə də əvvəlki kimi kiçik yoxlamalar aparır, həlli yüngül olan əməliyyatlarla məşğul olurdu. Bə’zən ciddi hadisələr baş verəndə şö’bə rəisinin yanına gedib əməliyyatın ona tapşırılmasını xahiş etmək istəyirdi, lakin Ləman Əşrəfzadə əhvalatını, onun qarşısında özünü necə itirdiyini və necə kobud səhvlər buraxdığını xatırlayıb başa düşürdü ki, belə ciddi əməliyyatlardan yapışmağa hələ təcrübəsi azdır. Buna görə də baş əməliyyat müvəkkili kapitan Tərlanovdan xahiş edirdi ki, ciddi əməliyyatlara onu da özü ilə aparsın.

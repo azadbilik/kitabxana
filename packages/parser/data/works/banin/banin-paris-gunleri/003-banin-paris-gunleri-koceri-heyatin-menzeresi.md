@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=20'
 status: DRAFT
 ---
 Axır ki, Züleyxa ərə getdi, mənim isə yeganə arzum boşanmaq idi. Cəmil İstanbuldan mənə tez-tez məktub yazırdı və yalvarış dolu bu məktubların hər biri qara xəbərlər kimi mənə əzab verirdi. Zərfləri açandan sonra məktubun yaxşı xətlə yazılmış sözləri gözümü ağrıdır, sətirlər arasından heç vaxt görmək istəmədiyim sifət sezilirdi. Məktublarda birtərəfli məhəbbətin köhnə tarixçəsi xatırladılırdı. Bu məhəbbətin bir üzü əzab çəkir, o biri üzü isə susurdu. Həmin məhəbbətə öz tariximizin qalmaqallı günləri də qarışırdı. Mən olmasaydım, Cəmilin özü İstanbula gəlib orada tənha qalmazdı. O, təkbaşına Bakını, bolşevikləşmiş Bakını belə tərk edib bu yad diyara gəlib düşməzdi. Onun İstanbula nə hörməti, nə pulu, nə dostu, nə də gələcəyə ümidi vardı, mən isə əlindən çıxıb uzaq Parisə düşmüşdüm. Məktublarda onun maddi və mənəvi müflisliyinin sədaları duyulur, mən isə özümü həm günahkar, həm də günahsız sayırdım. Ona nifrət edir, həm də yazığım gəlirdi. Məni sevdiyinə görə ona kin bəsləyir, eyni zamanda, bir kişiyə əzab etdiyimə görə qadın qüruru duyur, kinolardakı qəddarlar kimi əzab verməkdən həzz alırdım. Bölünmüş bir ürəyin ziddiyyətli hisslərinə mənim kimi bələd olan az tapılardı.

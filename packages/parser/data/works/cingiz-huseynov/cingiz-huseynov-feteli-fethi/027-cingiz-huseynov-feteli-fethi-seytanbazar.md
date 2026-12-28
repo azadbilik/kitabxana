@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 27
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=165'
 status: DRAFT
 ---
 Fətəli Vorontsovun yanından çıxanda, heç nəyi və heç kimi görmürdü. Əzgin və kədərliydi. Başı üstündən buludları yara-yara, ətrafa od-alov püskürə-püskürə mərmilər uçurdu, Metehin arxasında evlər yanır, qürub yerində nəhəng şəfəq saçırdı, sanki günəş adətinə xilaf çıxıb şərqdən yox, qərbdən görünəcəkdi.

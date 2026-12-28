@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=11'
 status: DRAFT
 ---
 Məktəblilərin yay tə’tilində Rəhmanın bacısı Adilin anasının qırxını verməyə gəlmişdi. Qardaşı oğlunun evdə darıxdığını görüb, gedəndə onu da özü ilə kəndlərinə apardı.

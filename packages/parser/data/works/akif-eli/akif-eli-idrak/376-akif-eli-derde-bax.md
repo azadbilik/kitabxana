@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 376
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=100'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=101'
 status: DRAFT
 ---
 Bəzən tamaşaçılar televiziya işçisinin yaradıcı əməyinə hansısa səviyyəsiz bir çıxışçının qabiliyyətinə, məsələn, adicə “kompleks” sözünü necə tələffüz etməsinə, vurğunu haraya salmasına görə qiymət verirlər.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=125'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=127'
 status: DRAFT
 ---
 Mən Aşıq, yenə gəlləm,

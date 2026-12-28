@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=57'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=29'
 status: DRAFT
 ---
 Dalğalar qağayıya balıqlardan danışdı,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=206'
 status: DRAFT
 ---
 Vıyıltı ilə gələn bir necə mina lap yaxınlarda partladı, torpaq-kəsəyi dənizçi paltarında olan döyüşçülərin üstünə səpələdi. Bir necə mina atəşindən sonra səngərə sıxılmış iri, mavi gözlü, enli kürəkli, ucaboy, sarışın bir döyüşçü üstünü çırpa-çırpa dedi:

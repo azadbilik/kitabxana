@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=38'
 status: DRAFT
 ---
 Adəti üzrə, gecədən çox keçəndən sonra da, Əhmədov sahəyə çıxardı. Çıraqban küçələr rezin təkərlərin təzyiqindən azad olduqca qəşəng, səliqəli görünən asfalt döşəmələr get-gedə güclənən elektrik işığında necə də asudə, sakit parıldayır, dincəlirdi. Pəncərələri qaralıb yuxuya gedən evlər necə arxayınlıqla yatırdı. Bayaqdan ağır fikirlərdən yorulan Əhmədovun beyni də yavaş-yavaş ayazıyıb sanki hər cürə xıltdan təmizlənirdi. Maqazinlərin, anbarların qabağındakı qarovulçuları gecə milis postlarını yoxlayıb, hərənin öz işində olduğunu gördükcə, öz-özünə deyirdi: "Milis işçisi, sahə müvəkkili, budur sənin işin, vəzifən! İstedadın varmı, yoxmu, azdırmı, çoxdurmu? - sahənin rahatlığı, işığı, təmizliyi göstərəcək. Dələduz, oğru-əyri varsa sahəndə... - burda Əhmədov özünü saxladı. Ayazıyan başında elə bil hardansa qəfilcə qaynar şırnağan açılıb isti buxar gəldi. Sanki gecənin də aram nəfəsi daraldı, sükutu pozuldu, yuxusu elə bil qaçdı. Addım səsləri - arvad tuflisinin taqqıltısı, kişi çəkməsinin tappıltısı səkilərə səs salırdı. Aha... bu Şahinlə... kim idi? Hər halda, biri Şahin idi. O biri kim idi? Bunun Əhmədov üçün əhəmiyyəti yox idi. O, Şahini göydə axtarırdı, yerdə, lap küçənin ortasında əlinə düşüb, üzü bəri gəlirdi. Özünün də deyəsən, Əhmədovun qabağına çıxdığından xəbəri yox idi.

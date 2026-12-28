@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=129'
 status: DRAFT
 ---
 Açıq darvazadan onların bu sayaq toplu çıxdığı görünməmişdi. İməçliyin «Uçan şal», «Ziyafət süfrəsi» tamaşalarının üstündən bu birlik, qovuşuqluq yeni idi, xoşdu. Bir balaca xəcalət çəkirdilər. Soruşsaydılar: «hara gedirsiniz belə, xeyir ola, dəstə ilə?» — deyəcəkdilər: «Heyvanxanaya!» Ağır, mö’təbər dəstə daha vacib və yüksək məqsədli səfərə yaraşdığı halda bu cavab təəccüblü görünməzdimi?

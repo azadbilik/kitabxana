@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=221'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=225'
 status: DRAFT
 ---
 sanın mənliyini qırmaq sənə baha oturacaq. Nəvənin yanında necə də ürəyin gəldi babanı durub alçaltdın? Dayan bihəya! — Bəyim, bu sözlər yaxşı deyil, mən əmr quluyam...

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 26
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=171'
 status: DRAFT
 ---
 Bu axşam Vahanın dülgərxanasında toplanmış adamların arasında buranı ilk dəfə görənlər də vardı.

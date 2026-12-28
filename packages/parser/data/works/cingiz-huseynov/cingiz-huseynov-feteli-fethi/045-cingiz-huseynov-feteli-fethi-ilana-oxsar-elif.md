@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 45
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=248'
 status: DRAFT
 ---
 Və qarmaqlardan heç vəchlə xilas ola bilmirdi. Uşaqlığdan qalma qorxu hissiydi, Fətəli onda ərəb dilini öyrənirdi, hərflər elə bil qarmaq idi, köynəyinə ilişir, çod saçlarına sancılır, bədəninə batırdı, cırmaqlayırdı, dişləyirdi, dartınırdın ki, qarmaqdan çıxasan, — köynəyin parçalanıb cırılır, küləkdə yellənirdi.

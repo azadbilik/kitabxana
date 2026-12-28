@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 90
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=69'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=706544&pno=71'
 status: DRAFT
 ---
 Kök sarısı, çuğundur qırmızısı...

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=96'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=102'
 status: DRAFT
 ---
 Evdə qızğın hazırlıq gedirdi. Şirinbəyim Zeynalabdını səfərə hazırlayırdı. Bu gün o, Bağdaddan qayıdacaq və gələn şənbə günü Vətənə dönən kərbəlayılar karvanı ilə Şirvana gedəcəkdi.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 24
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=154'
 status: DRAFT
 ---
 Hacı Atakişi mübahisə edən arvadlarına acıqlandı. Hərəsinə bir-iki sillə vurub otaqdan çıxdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 100
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=31'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=32'
 status: DRAFT
 ---
 ...Qəflətən dənizin necə böyük və nə qədər qorxunc olduğunu gördüm, duydum, yaşadım!

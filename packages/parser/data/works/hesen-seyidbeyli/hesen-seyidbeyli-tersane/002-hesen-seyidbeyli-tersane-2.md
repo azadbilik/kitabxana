@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=170'
 status: DRAFT
 ---
 Səlimənin atası ilə anası avtobus parkında işləyirdilər. Anası Gülzar arıq, cılız bir arvad idi. Amma az qala hər il dünyaya bir uşaq gətirirdi. Elə bir ucdan qız doğurdu. Səlimə üçüncü idi. Beşinci qızdan sonra Gülzar işdən çıxdı. Yeddinci qızdan sonra ərlə arvad bir az ara verməli oldular. Oğlan istəyə-istəyə yeddi qız tapmışdılar. Yaxşı ki, yeddisi də duzlu, qəşəngdi. Məhəllədə onlara «Yeddi gözəl» deyirdilər... İki ildən sonra yenə də oğlan arzulamağa başladılar. Ancaq bu dəfə də qız gəldi, özü də ikisi birdən. Qonşular gülüşdülər: «Gülzar doğmadığı illərin əvəzini çıxır».

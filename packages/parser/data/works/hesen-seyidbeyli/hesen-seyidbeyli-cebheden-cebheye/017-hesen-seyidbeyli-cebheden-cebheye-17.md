@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=109'
 status: DRAFT
 ---
 Səhərə yaxın külək yatdı. Hava günəşli və şaxtalı idi. İşə çıxan kimi Volodya Marusyanı yerində görməyib yaman nigaran qaldı. Qıza nə isə bir bədbəxtlik üz verdiyini hiss etdi. Güldəstə də öz maşınının arxasında deyildi. Volodya özünü o yola qoymayıb bir müddət gözlədi. Lakin nə Güldəstə gəldi, nə də Marusya. Qızlar da rəfiqələrindən nigaran qalmışdılar. İşdən sonra hökmən hər ikisinə baş çəkməyi qərara aldılar.

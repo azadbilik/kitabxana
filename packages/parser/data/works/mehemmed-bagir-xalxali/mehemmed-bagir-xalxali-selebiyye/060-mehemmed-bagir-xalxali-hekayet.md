@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 60
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=58'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=31'
 status: DRAFT
 ---
 Qulaq ver, ta deyim bircə hekayət,

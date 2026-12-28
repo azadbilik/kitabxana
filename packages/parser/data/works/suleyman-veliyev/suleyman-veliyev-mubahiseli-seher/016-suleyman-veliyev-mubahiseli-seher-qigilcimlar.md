@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=90'
 status: DRAFT
 ---
 Avqust qərargahın komanda hey'ətinin müşavirəsini çağırıb mühüm bir məsələ haqqında izahat verdi. Bu, Triyestin yaxınlarda azad edilməsilə əlaqədar idi. Artıq vaxt yetişmişdi. Üç ildən yuxarı düşmənlə qəhrəmanlıqla mübarizə edən partizanlar, indi daha böyük bir sınaqdan çıxmalı idilər. Faşistlərin bütün cəbhələrdəki məğlubiyyətlərinə baxmayaraq burada qüvvəsi çox idi. Son aylar ciddi müqavimət göstərməyə başlamışdılar.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=12'
 status: DRAFT
 ---
 Xəyanət hamı üçün aydın olan kimi xaqanlıqın xeyli hissəsi qəzəbə gəldi. Xalq ildırım kimi çaxdı, göylər təkin gurladı, sellər kimi çağladı. El oldu, sel oldu, qabağına çıxan selintini, səddi yudu, bükdü, silib-süpürüb apardı. Dərələrə tökdü, çaylara qoşdu, dənizlərin coşqun dalğalarına qatdı. Amma daha bu yerlərdə dura bilmədilər. Bölgü bölünmüş, seçki seçilmiş, xaqan ana Damla xatun bir bölük saray ərkanı və qardaşları Qansu ilə Xansu son sözü demişdi. Xaqanı onun böyük oğlu Küntəkin əvəz edəcəkdi. Əslində qardaşına heç də həsəd etməyən, bunu olduqca təbii, qanuni hesab edən Alptəkin, təkcə xəyanətə görə qəlbinin ən dərin yerindən sağalmaz yara almışdı.

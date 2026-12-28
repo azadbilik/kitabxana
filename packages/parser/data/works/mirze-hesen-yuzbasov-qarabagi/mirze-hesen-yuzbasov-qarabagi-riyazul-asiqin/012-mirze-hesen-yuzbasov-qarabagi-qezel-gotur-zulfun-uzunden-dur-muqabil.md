@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=214'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=107'
 status: DRAFT
 ---
 Götür zülfün üzündən, dur müqabil aftab ilə,

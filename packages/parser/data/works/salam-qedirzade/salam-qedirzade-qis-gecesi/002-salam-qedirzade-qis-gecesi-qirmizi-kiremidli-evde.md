@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=6'
 status: DRAFT
 ---
 Qapının zənki elə bərkdən səsləndi ki, evdə fincana çay süzən Rəhman özünü bir boy atdı.

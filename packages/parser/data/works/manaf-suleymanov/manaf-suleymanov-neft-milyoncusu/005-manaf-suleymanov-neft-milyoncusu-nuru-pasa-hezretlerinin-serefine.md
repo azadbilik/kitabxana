@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=68'
 status: DRAFT
 ---
 Noyabrın 10-da, yekşənbə gününün axşamı Bakı şəhər əhalisi tərəfindən qəhrəman ordu komandanı Nuru paşa həzrətləri şərəfinə, Yay klubunun salonunda böyük və təntənəli bir ziyafət verildi. Klubun içi və dəhlizləri qiymətli xalılarla döşənmişdi. Divarlar ay-ulduzlu bayraqlarla bəzənmişdi. Yuxarıda orkestr, aşağıda osmanlı və Azərbaycan musiqi alətləri çalır, xanəndələr oxuyurdular.

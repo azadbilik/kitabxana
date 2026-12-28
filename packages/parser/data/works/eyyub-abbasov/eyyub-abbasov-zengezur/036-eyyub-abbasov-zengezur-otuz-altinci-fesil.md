@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 36
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=286'
 status: DRAFT
 ---
 İkimərtəbəli evin qabağında böyük bir izdiham vardı. Öz aralarında kədərli-kədərli danışan, cırcındalı adamlar nə isə bir xəbər gözləyirdilər. Bir xeyli keçəndən sonra 58-60 yaşlarında, orta boylu, enli kürəkli, başı-bığı çallaşmış, rus generalı paltarında bir adam içəridən balkona çıxdı. Onu görən kimi hamı:

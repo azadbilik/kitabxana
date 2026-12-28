@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=215'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=220'
 status: DRAFT
 ---
 Oktyabr ayı Qanada isti keçir. Havalar getdikcə yay günəşinin od yağdıran şüaları altında qızışır. Atlantik okeandan əsən külək belə sərinlik gətirmir, bu vaxt günortaya doğru şəhərdə hərəkət azalır. Belə isti günlərdən birində Qananın mərkəzi olan Akkra şəhərinin küçələrində adətə rəğmən xüsusi canlanma vardı. Bu gün Afrika birliyi konqresinə gəlmiş qonaqlar «Afrikanın azadlığı uğrunda həlak olmuş qəhrəmanın» xatirəsinə ucadılmış obeliskin qarşısında əklil qoyacaqdılar. Əlvan, milli geyimlərlə bəzənmiş Akkra əhalisi küçələrə axışmışdı. Əllərində bayraqlar, üzərində nümayəndələri və Afrika Birliyini təbrik sözləri yazılmış transparantlar tutmuş gənclər, «Kastl-roud» küçəsinin sonundakı məşhur obeliskin yerləşdiyi «İstiqlaliyyət» meydanına yığışmışdı.

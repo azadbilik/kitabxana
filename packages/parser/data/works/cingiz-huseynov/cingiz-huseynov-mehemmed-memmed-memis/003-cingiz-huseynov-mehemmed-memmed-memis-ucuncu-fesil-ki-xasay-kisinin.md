@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=8'
 status: DRAFT
 ---
 Deməli, köhnə həyətləri və həmən köhnə həyətlərində də birinci arvadı Hüsniyyə xanım yadına düşdü.

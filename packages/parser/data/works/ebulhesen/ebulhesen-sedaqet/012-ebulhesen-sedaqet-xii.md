@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=152'
 status: DRAFT
 ---
 Süfrə təzəcə yığışdırılmışdı ki, Əjdər tələsik içəri girdi. O, həmişəki təki başıaçıq idi. Martın sərin havasından üzü qıpqırmızı idi. Abı yağmurluğunu düymələmədiyindən soğan qabığı kimi nazik, şəffaf ətəkləri açıq qapının qabağında xışıltı ilə yellənirdi.

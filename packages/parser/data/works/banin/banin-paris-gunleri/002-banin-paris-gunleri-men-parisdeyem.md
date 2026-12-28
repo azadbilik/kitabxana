@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=238229&pno=6'
 status: DRAFT
 ---
 Paris... Mənim bu sözlərimin, MƏN PARİSDƏYƏM sözlərimin tam mənasını anlamaq üçün gərək dünyanın o başına qorxunc bir şəhərdə əzab çəkmiş olasan. Bunun üçün gərək uzun, əzablı illər boyu Parisi arzulayasan, mənim kimi öz doğma şəhərində özünü sürgündə hesab edəsən. İllər boyu Paris həsrətilə yaşamış bir adam üçün bu şəhər cənnətin qapısına dönür, xəyallar tarixin səhifələrindən süzülüb daşa, küçəyə, meydana, abidələrə dönüb gözlərin qarşısında canlanır. Burada bütün xəyallar gül açır, bu dünyada kiçik dünyacıqlar birləşir, əriyir və yeni həyatın sərvətlərinə dönür.

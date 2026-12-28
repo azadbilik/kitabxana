@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 26
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=127'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=64'
 status: DRAFT
 ---
 **Sükuta ithaf.** M.Məhəmmədinin vasitəsilə Xaqanidən bəzi sətri tərcümələri oxudum. Təxminən belə bir ifadə vardı ki, ey insan, sən niyə yazırsan, axı, sən özün yazısan. Həmin dövrdə paralel Manndelştamın şeirlərini də («Sillentium» və s.) mütaliə eləyirdim. Manndelştam da bütün sözlərin sükutda gizlənməsi haqqında yazır. Bu fikirlər misralar təkanverici qüvvə oldu, ovqatım isə həmin mətləb üçün adekvat idi. Şeirin içində bold (=qara) ilə verilmiş «susqunluq» (=sükut) kəlməsi şeirin içində hərəkət eləməyə başladı.Əgər birinci bənddin birinci cümləsində o sətirbaşındadırsa,ikinci bəndin birinci cümləsində o sətirin ortasında, üçüncüdə sətrin axırındada, dördüncü bənddə isə ikinci sətrin əvvəlində, sonra isə ardıcıl olaraq ortasında və axırındadır. Hər bəndi 10 cümləlik 30 bənd üstəgəl 2 cümləlik şeirdə (şeiri 32 yaşımdayken yazmağa başladım), 30-cu bənddə «susqunluq» kəlməsi bəndin sonuncu sətrinin axırındadır. Qalan iki cümlədə isə kəlmə ümumiyyətlə yoxdur. Deməli, şeir varsa-sükut yoxdur.

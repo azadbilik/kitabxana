@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 40
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=23'
 status: DRAFT
 ---
 Bəli, sərmayeyi-izzət ədəbdir,

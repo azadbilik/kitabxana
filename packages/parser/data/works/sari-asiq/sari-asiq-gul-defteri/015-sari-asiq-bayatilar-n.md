@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=134'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=136'
 status: DRAFT
 ---
 Aşıq, gör nə gündəsən,

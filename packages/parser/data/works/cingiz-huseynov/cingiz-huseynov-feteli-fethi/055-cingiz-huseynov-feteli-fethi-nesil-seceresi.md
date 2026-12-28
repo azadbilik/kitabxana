@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 55
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=310'
 status: DRAFT
 ---
 Fətəli həm oğluna inanır, həm də onunla olan mübahisələrini unuda bilmirdi; hələ oğlu Tiflisdə klassik gimnaziyada oxuduğu zaman mübahisə edir, onunla dil tapa bilmirdi. Fətəli özü görməmişdi, amma görənlər deyirdilər ki, guya Rəşid dindarlar arasında bədnam olmamaqdan ötəri anasının razılığı ilə gimnaziyaya gedərkən adi paltar geyinirdi ki, qohum-qonşu onu kafirlikdə ittiham etməsin, məktəbə çatmağa bir tin qalmış dalana girib bu paltarları dəyişir, gimnaziya libasını geyirdi.

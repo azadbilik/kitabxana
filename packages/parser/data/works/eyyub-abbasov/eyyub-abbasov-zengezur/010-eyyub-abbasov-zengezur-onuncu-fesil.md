@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=81'
 status: DRAFT
 ---
 Məscid həyətindən qayıdan Nəbi və Comərd küçənin ortasında yıxılıb qalmış Gülüstanı evə gətirmişdilər. Onlar əvvəlcə Gülüstanın bu hala düşməsinin səbəbini bilməmişdilər, sonra hər şey aydın olmuşdu. Gülüstanın ərinə və qaynına nağıl etdiyindən məlum olmuşdu ki, o nə qədər yalvarıb-yaxarmışsa da, ələmdar ondan əl çəkməmiş, «ver mənim nəzirimi, yoxsa, bu beşbarmaq ürəyini parçalar!» - deyə ələm ağacını onun sinəsinə basmışdı. Gülüstan əlacsız qalıb nimdaş, qara kalağayısını başından açıb ələmdara vermişdi. Ələmdar ətrafına baxıb molla Heydəri görməmişdi. Onu İsmayıl evinə aparmışdı. Comərd, ələmdarı axtarmış, lakin tapmamışdı. Ələmdar gecə adamları yuxuya verəndən sonra, İsmayılın atını minib hara isə qaçmışdı.

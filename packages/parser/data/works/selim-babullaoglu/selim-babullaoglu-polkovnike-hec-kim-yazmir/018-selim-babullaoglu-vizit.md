@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: FREE_VERSE
 order: 18
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=63'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=114475&pno=32'
 status: DRAFT
 ---
 Yetmiş yeddidə ölüb babam:

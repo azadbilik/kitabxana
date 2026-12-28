@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=63'
 status: DRAFT
 ---
 Möhtərəm oxucular! İcazə verin, burada mühüm bir «geyri-lirik ric’ət» edək. Bir müddət bütün bu hay-küylü azarkeşlərdən – Ağatalıbdan, Şahtağıdan, Pənahlıdan və qoca mühasibdən, Kənçümovdan və onun Şərəbanoçkasından, Absətəlidən... üzr istəyirəm, bundan yox, o birilərdən bir müddət ayrılaq. Absətəlinin işlədiyi briqadaya qayıdaq. Bağır briqadirdən və onun özü kimi sakit azarkeş dostlarından danışaq.

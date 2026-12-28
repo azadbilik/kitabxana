@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=185'
 status: DRAFT
 ---
 O, xəstəxanadan çıxanda Peykər xanıma rast gəldisə də, görməməzliyə salmaq istədi. Əri ilə pis yola gedən arvadlardan Əhmədin zəhləsi gedirdi, çünki onda lap əvvəldən belə bir qənaət əmələ gəlmişdi ki, bir çox kişilərin yolunu azmasında arvadlar müqəssirdir. Bilib tanımadıqları o yana dursun, lap elə bu Rəfiyevin özünü də korlayan arvadı Peykər olmadımı? Nəfs, tamah! Bu xanımda, tanıyanların təbirincə, tamah, "Əli qılıncı"ndan da iti idi.

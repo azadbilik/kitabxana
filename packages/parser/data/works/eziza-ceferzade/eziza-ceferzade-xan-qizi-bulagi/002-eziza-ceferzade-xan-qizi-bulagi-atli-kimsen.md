@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=229'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=230'
 status: DRAFT
 ---
 Neçə ay idi ki, o bu sualı eşidirdi. Neçə ay idi ki, nənələr demişkən ayağına dəmir çarıq geymiş, əlinə dəmir əsa götürmüşdü, su gəzirdi, su axtarırdı. Azərbaycanın səfalı qucağı olan Qarabağda, Şuşa ətrafında bulaqmı, şəlaləmi azdı, dərələrdən qıjıltı ilə axan çaylarmı qurumuşdu! Yox, belə deyildi. Yaşının qırxını ötürsə də hələ də gənclik təravətini, qadınlıq incəliyini bütünlüklə mühafizə edən Natəvanı at minməyə, ayaq üzəngidə, diz qabırğada, dərə-təpə gəzməyə vadar edən bu deyildi. Qarabağın dərələrindən qıjıltıyla axan dağ çayları qurumamışdı; büllur bulaqlarından, çeşmələrindən diş qıran su kəsilməmişdi; sıldırım qayalardan gur şəlalələrin səsi əskilməmişdi. Bu özgə dərddi, ayrı həsrət idi! O öz xalqını, öz həmşəhərlilərini susuzluqdan qurtarmaq üçün şəhərə su kəməri çəkdirmək istəyirdi. Elə buna görə də dağı-daşı gəzir, Murovdağın ətəklərindən tutmuş Qaybalı, Malıbəyi, Keşişkənd, Kirs dağının ətəklərindən belə Gorus altına qədər Şuşanın ətraf kəndlərini dairə vurub keçmiş, axtarmışdı. Bu ətrafda çay qalmamışdı ki, suyundan dadmasın; çeşmə qalmamışdı ki, gözün arıtmasın; bulaq qalmamışdı ki, yoxlamasın; şəlalə qalmamışdı ki, şaqraq nəğməsini dinləməsin.

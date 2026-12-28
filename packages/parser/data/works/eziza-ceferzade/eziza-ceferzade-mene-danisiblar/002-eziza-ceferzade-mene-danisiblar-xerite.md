@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=201'
 status: DRAFT
 ---
 Bir neçə vaxtdan bəri müəllimə xanım Səmavi, öz sevimli talibəsində anlaşılmaz hallar duyurdu. Qızın cəmisi 10 yaşı vardı. İkinci il idi ki, məktəbdə, xanım Səmavinin sinfində oxuyurdu.

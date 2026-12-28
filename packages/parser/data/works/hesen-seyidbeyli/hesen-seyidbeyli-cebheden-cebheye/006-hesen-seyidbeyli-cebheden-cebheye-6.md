@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=54'
 status: DRAFT
 ---
 – Ay bala, ay oğul, axı mən də qocalıram, bu gün varam, sabah yox. Niyə bir tərpənmirsən? Deyirsən yə'ni özüm qonum-qonşunun evinə gedib bir qız tapım, qolundan tutub sənin üçün gətirim? — deyə Cavahir yarızarafat, yarıciddi halda Teymurun üstünə düşmüşdü.

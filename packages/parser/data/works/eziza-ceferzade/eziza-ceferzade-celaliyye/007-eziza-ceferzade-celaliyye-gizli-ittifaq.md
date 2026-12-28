@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=60'
 status: DRAFT
 ---
 Aydoğmuş şübhə içindəydi. Bu şübhələr ac qurd kimi onun beynini, ürəyini gəmirirdi. Bir ay idi ki, hacib Əlinin adamı həmdi onun qəlbinə salmışdı bu şübhəni və zinakar toxum xəbis bir mövqedə göyərmişdi.

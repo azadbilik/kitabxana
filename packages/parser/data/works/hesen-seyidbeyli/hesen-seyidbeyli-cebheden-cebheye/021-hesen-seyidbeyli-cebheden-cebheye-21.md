@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 21
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=126'
 status: DRAFT
 ---
 Necə olmuşdu ki, Teymur Cahangirov öz doğma qardaşı Seymurun cinayətkarlarla əlaqədə olduğunu bu vaxta kimi başa düşməmişdi? Digər tərəfdən, Teymur heç cürə ağlına sığışdıra bilmirdi ki, belə gözəl, təmiz ailədə tərbiyə almış qardaşı Seymur cinayətkarlarla əlbir olsun.

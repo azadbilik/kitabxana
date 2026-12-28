@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=75'
 status: DRAFT
 ---
 Yarım saatdan sonra Sabunçunun ucqar küçələrindən biri ilə addımlayan iki milis işçisi bir darvazanın qabağında dayandılar. Onlar Teymur Cahankirovla serjant Babayev idi. Səfiyyə Vəlixanova burda yaşayırdı. Serjant Babayev həyətə girib bir neçə dəqiqədən sonra qayıtdı və tərləmiş alnını yaylığı ilə silib köksünü ötürdü:

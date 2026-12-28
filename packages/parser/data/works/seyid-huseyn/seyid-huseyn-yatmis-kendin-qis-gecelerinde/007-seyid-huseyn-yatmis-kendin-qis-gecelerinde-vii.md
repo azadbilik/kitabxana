@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=21'
 status: DRAFT
 ---
 İslamı aldığı xəbər ildırım kimi vurmuşdu. Telli kənd içində, el arasında onun papağını yerə soxmuş, namus və şərəfini ayaqlar altına atmışdı.

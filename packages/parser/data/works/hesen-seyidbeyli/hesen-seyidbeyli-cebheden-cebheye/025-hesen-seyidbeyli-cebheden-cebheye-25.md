@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 25
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=150'
 status: DRAFT
 ---
 Teymurkilin evləri ilə üzbəüz binanın üstünü bir mərtəbə də ucaltmaq üçün küçənin yarısı taxta hasara alınmışdı. Müvəqqəti olaraq küçənin bu hissəsində maşın hərəkəti kəsilmişdi. Buna görə də Vladimir Skvartsovun maşını o biri küçədəki döngədə dayanmışdı. Güllə səsi eşidən sürücü cəld tapançasını çıxarıb maşından eşiyə atılmış və səsin hansı tərəfdən gəldiyini yaxşı tə’yin edə bilməmişdisə də Vladimir Skvartsovun başında bir xəta olduğunu düşünüb, Teymur yaşayan evə sarı qaçmışdı.

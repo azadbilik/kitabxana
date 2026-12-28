@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=251'
 status: DRAFT
 ---
 Evdə arvadının hər tikanlı sözünü udmağı bacaran Balaxan bu gün dözümsüz olmuşdu. Rəngi sapsarı saralmış, gözləri hədəqəsindən çıxmış, çənəsi əsməyə başlamışdı. O, bu an parlaq ipək paltar geyən qəşəng arvadını vurub öldürməyə belə hazır idi. Nazilə indiyədək kişisini belə görməmişdi.

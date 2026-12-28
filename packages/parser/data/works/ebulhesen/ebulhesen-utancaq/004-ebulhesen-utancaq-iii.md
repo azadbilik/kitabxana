@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=9'
 status: DRAFT
 ---
 Ağagül ali məktəbin tarix fakültəsində oxuyarkən, bəzi cavanlar kimi, hansı peşə dalınca gedəcəyini bilmirdi.

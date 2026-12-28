@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=112'
 status: DRAFT
 ---
 Növrəstə evdə təkdir. Atası Naxçıvana duz gətirməyə getmişdi. Əmisi Əngələviddən qayıtmamışdı. Qardaşı məktəbdə idi.

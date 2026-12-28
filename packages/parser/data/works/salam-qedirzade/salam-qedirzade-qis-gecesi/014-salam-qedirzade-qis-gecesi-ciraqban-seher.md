@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=45'
 status: DRAFT
 ---
 Mən də Adil kimi gözəl bir axşamçağı bu çırağban kaşanələr şəhərinə ilk dəfə gələndə gözümlə gördüklərimin həqi-qət olduğuna inana bilməmişdim. O zaman gecəyarıya kimi pay-taxtın küçələrində gəzdikcə ayaqlarımın yerə dəydiyini hiss etmişdimsə də, Moskvada olduğuma inana bilməmişdim. Kreml saatının doğma səsini dönə-dönə, lap yaxından eşitmişdimsə də, Moskvada olduğuma inana bilməmişdim. Geniş prospektlərlə yanımdan şütüyüb keçən saysız-hesabsız minik maşınlarının işığından gözlərim qamaşmışdısa da, Moskvada olduğuma inana bilməmişdim. Nəfəs aldıqca yüngül və təmiz havadan ciyərlərimə bir sərinlik yayıldığını duymuşdumsa da, Moskvada olduğuma inana bilməmişdim. İnana bilməmişdim ki, bütün bunlar bir yuxu deyil, sabah da, o biri gün də, həmişə, istədiyim vaxt mənnm üçün təkrar oluna biləcək böyük səadətdir!

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=174'
 status: DRAFT
 ---
 Tə'miri qurtarıb təhvil verilən gəminin göyərtəsində bir dəstə tərsanə işçisi ilə söhbət edən Əyyub Qəribli, qonşulugda tə'mirə dayanmış gəmidən körpüyə sarı gələn ucaboy kişini görüb, diqqətlə ona sarı baxdı. Əlli beş yaşlarında, sadə geyimli, saçları gümüşə çalan bu kişini—Həbibulla Səmədzadəni Əyyub o dəqiqə tanıdı və istər-istəməz qabağına gedib, dərin hörmətlə və nədənsə bir az da ehtiyatla salam verdi.

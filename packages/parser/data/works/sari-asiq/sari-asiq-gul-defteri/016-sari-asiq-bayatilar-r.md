@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=149'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=598139&pno=160'
 status: DRAFT
 ---
 Mən Aşıq, nə qaradır,

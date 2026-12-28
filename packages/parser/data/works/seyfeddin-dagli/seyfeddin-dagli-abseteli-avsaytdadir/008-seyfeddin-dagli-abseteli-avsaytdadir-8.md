@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=60'
 status: DRAFT
 ---
 Absətəli Ağatalıbla uzaqdan-uzağa qohum idi. Yaşadıqları məhəllələr də, məşğul olduqları sənətlər də, vərdiş etdikləri adətlər də bir-birindən çox-çox uzaq idi. Həmçinin futbola münasibətdə də tamam əks mövqelər tuturdular. Absətəli bu oyuna nə qədər nifrət etdiyini deyirdisə, Ağatalıb bir o qədər məhəbbət bəslədiyini söyləyirdi. Absətəli futbolda yalnız bircə şeyi – «avsayt»ı bilirdisə, Ağatalıbın bu sahədə bilmədiyi heç bir şey yox idi.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1913
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=26'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=38'
 status: DRAFT
 ---
 *Vaqe olur Sona xanım üçün bəzənmiş gəlin otağında, divarlara cehiz asılıb. Qəşəng lampalar yanır, stol üstündə güzgülər qoyulub, yanlara stullar qoyulub, çarpayıda ipəkdən tikilmiş yorğan döşək hazır salınıbdır. Sona xanım zülfi birçəyi qurulub, gözünə sürmə çəkilib, qaşlarına qara çəkilib, gəlin paltarına bəzənibdir, oturur. Yanında qız yengəsi və sipa yengə ayaq üstündə durublar. Sona xanıma söz öyrədirlər. Yengələrin gəlinlə gah ikisi birdən danışır, gah növbət ilə deyirlər:*

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=21'
 status: DRAFT
 ---
 Qapısı bir-birinə açılan iki geniş otağın biri səhərdən silinib süpürülmüş, səliqəyə salınmışdı. Divarlara vurulmuş xalçalar güllü-çiçəkli çəmənləri xatırladırdı. Pəncərəsi bağçaya açılan otağın baş tərəfindəki divara padşahın paqonlu, medallı, xaç ordenli şəkli vurulmuş, Məryəmin şəkli bir küncdə taxçaya qoyulmuşdu. Otağın ortasındakı böyük stolun üstünə göy-göyərti, müxtəlif yeməklər, şərab, araq, konyak butulkaları düzülmüşdü. Zəngin şəhərli evini xatırladan bu otaqda əziz bir qonağı qarşılamaq üçün hər şey hazırlanmışdı. O biri otaqda oturub söhbət edən Baqrat, onun oğlu Samvel, kəndin dövlətlilərindən sayılan Qrikorla nökər Aşot pristavın gəlməsini gözləyirdilər. Pristav nədənsə yubanmışdı. Hamı narahat idi. Atasının pərtliyini görən Samvel dilləndi:

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=104'
 status: DRAFT
 ---
 Pristav hirsini soyutmaq üçün kabinetində vargəl edirdi. O, əllərini peçdə qızdırdıqdan sonra böyük yazı stolunun dalına keçdi. İş qovluğunu götürüb vərəqlədi. Kağızlardan birini ürəyində oxuyub dustağın üzünə baxdı. Pristavın göy əsəbi gözlərində sanki ildırım çaxırdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 38
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=306'
 status: DRAFT
 ---
 Gün həmişə İşıqlı dağının ardından doğub Qonaqgörməzi aşaraq üfüqə sancılanda, Şəkinin üstünə qaranlıq çökür. Dünyanın ən parlaq, yanar kürəsi – günəş hələ öz mənzilinə çatmamışdı. Lakin alışıb yanan tellərini Qızılqayanın, Darvazanın, Şamaxının zirvəsindən yığırdı. Təbiət bu yerdə, bax bu zaman öz donunu dəyişdirir, bir gözəllik başqasıyla əvəz olunurdu. Gündüz səmada ağ əlçim kimi görünən buludlar, sıra dağlar, yal-yamaclar getdikcə çəhrayı rəng alırdı.

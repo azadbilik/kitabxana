@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=219'
 status: DRAFT
 ---
 Bu dəfə də qapını Məsmə açdı. Laləni görəndə keçən dəfəkindən fərqli olaraq, donuxub qaldı, bilmədi içəri çağırsın, yoxsa qapıdanca yola salsın.

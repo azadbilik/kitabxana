@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 6
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=40'
 status: DRAFT
 ---
 Anita anadan olduğu «Svyatoy Yakob» qəsəbəsi ilə fəxr edərdi. Triyestin yaxınlığında olan bu qəsəbə öz zavod və fabrikləri ilə məşhurdu. Anitanın atası Adam, İdria mə'dənlərində şaxtaçı idi. O, bir dəfə qızına demişdi: «Vətənimiz öz gümüş filizi ilə Avropada birinci yerlərdən sayılır, ancaq onun zəngin gümüşü, torpağımızın bərəkətli məhsulu, çaylarımızın balığı varlılarındır. Qasıba heç bir şey qismət olmur».

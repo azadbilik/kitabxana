@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=214'
 status: DRAFT
 ---
 Vasif ikinci mərtəbədəki təzə mənzilinə birnəfəsə qalxdı. Küçəyə baxan pəncərəni açdı. Balkona çıxıb ətrafa nəzər saldı. Sonra vanna otağına gəlib krantı açdı. Həm burada, həm də mətbəxdə su şırıltısı eşidildi. Elə bil bulaq fəvvarə vururdu. Bundan Vasifin xoşu gəlirdi. Hələ mənzilinə mebel ala bilməmişdi. Otaq ona iri görünürdü. Burada diqqəti cəlb edən şeylərdən biri, üzü zərlə örtülən sandıq idi. Günün şüaları onun üstünə düşəndə qızıl rənginə çalırdı. Bəlkə də bu təzə evə yaraşmırdı. Ancaq o, keçmişin yeganə xatirəsi kimi Vasif üçün əziz idi. Vasif vətənə qayıdarkən keçmiş evlərindən, ata-baba malından bir nümunə də tapa bilməmişdi. Anası öləndən sonra qohumları evlərini satmış, əmlakı da əldən-ələ düşmüşdü. Məgər indi, doqquz ildən sonra bu məsələni qaldırmağa və anasının cehizindən qalan köhnə qab-qacağı almağa dəyərdi və ya bundan bir nəticə çıxardı?

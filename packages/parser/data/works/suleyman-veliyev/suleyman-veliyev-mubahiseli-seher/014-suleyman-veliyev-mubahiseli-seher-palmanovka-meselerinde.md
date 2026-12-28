@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=81'
 status: DRAFT
 ---
 1944-cü ilin son ayları İtaliyada olan inkilis-amerikan ordusunda böyük bir durğunluq vardı. Cəbhələrdə heç bir hərəkət və yenilik yox idi. Ordu yerindən tərpənmir, uzağvuran toplar bir nöqtəni döyür, təyyarələr dəstə ilə uçub təkrar yerə enirdi. Bütün bunlar adama elə tə'sir bağışlayırdı ki, sanki burda müharibə deyil, taktiki tə'lim keçilir. Qəzetlər həmişə «inkilis-amerikan cəbhəsində heç bir dəyişiklik yoxdur»—deyə xəbər verirdilər. Bu üzdən bə'zi qəzet mürəttibləri həmin cümləni dağıtmağa belə ərinirdilər. Bəs dəyişiklik nə vaxt olacaqdır? İnkilis-amerikanların bu soyuqqanlığı, süst hərəkət etmələri əhalini təşviş və şübhəyə salmışdı.

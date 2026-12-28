@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 33
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=199'
 status: DRAFT
 ---
 Kiminsə addım səsləri eşidildi. Kimsə Səlma xatunun otağına yaxınlaşıb dayandı. Şah xəncərindən yapışıb cəld yerindən qalxdı: — Kimsən?! — soruşdu.

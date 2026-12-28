@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=81'
 status: DRAFT
 ---
 Absətəli dünən axşam, qəzaya uğramış buruğu işə salıb evə qayıdanda uzaqdan məhəllədə eşitdiklərini də yaxşı başa düşə bilməmişdi. Tində oturub azarkeşlərlə söhbət edən Kənçümov sərxoş səslə deyirdi:

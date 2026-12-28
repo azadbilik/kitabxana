@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=104'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=62964&pno=155'
 status: DRAFT
 ---
 Kainat bir cəhəti gözləyirdi: «Həyətdəkiləri, ailələri, uşağı-böyüyü hər mərhələdə bir istək həyata qovuşdurur, sabaha qanadlandırır. Vaxtilə zoopark səfəri, Dərnəkül sexi, Yaşıl teatr, nəhayət Külbəsti və Həşimin toyu ki, hamını sevindirib eşqləndirmişdi — bu cür şadlıqlardan gərək dalbadal gələ, biri bitənə macal, ikincisi başlaya. Arada boşluq qalmaya. Beləliklə, adamların uşaqdan-böyüyə ruhunu qaldırasan. Əsas—insanın ruhudur. O vücudun ki, canında həvəs odu var — yaşayacaq, günü-gündən dirçələcək. Fil boyda ol, içində bir ümdə həvəs qığılcımı çaxmasın—ölərsən. Külbəstinin xeyir işinin incəliyi və cazibəsi orasında idi ki, həyət əhlini sevindirmiş, heç kimdə həsəd, paxıllıq oyatmamışdı; həsəd və paxıllıq adamları soyudur, havanı acılayır.

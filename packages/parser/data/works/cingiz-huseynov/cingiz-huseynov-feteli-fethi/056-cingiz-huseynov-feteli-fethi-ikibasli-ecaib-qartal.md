@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 56
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=318'
 status: DRAFT
 ---
 Fətəli təkdir. Tubu da, uşaqlar da yatıblar, dərin yuxudadırlar. Nə oğlu Brüsselə getmişdir, nə də qızı ərdədir. Ətraf zülmətdir, pəncərənin o tayında qaranlıq gecədir, şüşədə şamın sarımtıl dili əks olunur və Fətəliyə pan-çarədən yorğun qoca bir kişi baxır, — özüdürmü? bəs nə tez qocaldı?! Bığları altında gizlənmiş nazik dodaqları nə isə pıçıldayır, mə’nasını dərk etmək çətindir, sonra isə dərindən ah çəkdi, — ömür-günün tez keçdiyindənmi, qəm-qüssədənmi; həyat necə var idi, elə də davam edir və bu həyatda heç nə dəyişmir, dəyişməmiş, deyəsən, heç dəyişməyəcəkdir!...

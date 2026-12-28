@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=59'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=63'
 status: DRAFT
 ---
 Bir neçə gündən sonra Nadir də, Zəkiyyə də işdə olduqları vaxt, İzzət qarı pəncərə qabağında oturub paltar maşınında tikiş tikir, hərdənbir də başını işdən qaldırıb, həyətdə uşaqlarla oynayan Turunca baxırdı.

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=593199&pno=68'
 status: DRAFT
 ---
 Bir dünyanın sonu – Azərbaycan Respublikasının devrilməsini gözlərimlə gördüyüm vaxtdan uşaqlıq dövrüm də başa çatdı. “Necə yəni, xanım, on üç yaşdamı”? Bəli, on üç yaşında ögey anamın, bacılarımın, qardaşımın Parisə getməsi də mənə çox pis təsir göstərdi və həyatın pis üzünə bələd oldum. Uşaqlıq dövrünü tez başa vurmağım daha sərfəli idi. Məncə, uşaqlığın əsas cəhəti həyatın sabitliyi və gözəlliyinə inamdır. Bu inam yoxa çıxan kimi uşaqlıq dövrü də başa çatır. Adama elə gəlir ki, o uşaq sevincinin, körpə saflığının iki addımlığındadır. Amma yox, mən belə saflığı xoşlamıram. Çünki bu saflıq dünyanın gözəlliyini, eybəcərliyini, qəddarlığını və şirinliyini duymağa imkan vermir. Mənə elə gəlir ki, dünyanı olduğu kimi görüb sevmək insanın ucalığıdır. Onu ancaq yaxşı bir gözlə görüb sevmək isə adi bir işdir.

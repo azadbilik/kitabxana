@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=217'
 status: DRAFT
 ---
 Pakizə stolunun üstündə bir məktub gördü, zərfi açıb baxdı. İncə, gözəl xətdən bildi ki, onu Rəmzi yazmışdır. Birinci sətri oxuyanda üz-gözünü turşutdu:

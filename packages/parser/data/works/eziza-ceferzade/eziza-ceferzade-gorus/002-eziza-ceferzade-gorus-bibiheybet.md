@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=214'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=216'
 status: DRAFT
 ---
 Noyabr ayı idi. Xasay bəy sahildə — böyük Bibiheybət məscidinin qarşısında qonağından üzr istəyib, Bakıdan Bibiheybətə yol çəkməkdə olan fəhlələrin nəzarətçisinə yanaşdı:

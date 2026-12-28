@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 25
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=168'
 status: DRAFT
 ---
 Növrəstə səhərdən bəri işləyirdi. İki qarış qalxmış paxla kollarının dibini boşaldır, yarpaqlarını sarmaşıqdan və başqa alaq otlarından təmizləyir, hər kolun dibinə su tökürdü. Mümkün etsəydi, yarpaqların üstünə toz qonmasına razı olmazdı, çünki, bütün ailə gözünü ancaq paxlalığa dikmişdi.

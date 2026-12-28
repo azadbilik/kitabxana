@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=159'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=176'
 status: DRAFT
 ---
 KİŞİ və YASƏMƏN qol-qola gəlirlər.

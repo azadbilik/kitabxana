@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=92'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=101'
 status: DRAFT
 ---
 Onlar doqquzun yarısında evdən çıxa bilərdilər. Amma Xalis qocaların idmanını nənəsinə hökmən göstərmək məqsədiləmi, yoxsa onların qəribə hərəkətlərinə baxıb gülmək həvəsindənmi, yaxud nənəsini də idman eləyənlərə qoşmaq üçünmü – nədənsə, Şirin qarını saat səkkizə on dəqiqə işləmiş çəkə-çəkə evdən çıxartdı. Yol enişaşağı idi, qalın bağdan keçirdi. May səhərinin ilıq olması da bir tərəfdən Şirin qarıya, nisbətən bərk yerimək imkanı verirdi. Üfüqdən bir o qədər də qalxmamış günəşin şəfəqləri, dənizin narın ləpələrində oynaşırdı. Sahil daha sərindi. Burda cərgə sərvlərin uzana-uzana birbirinə calanan kölgəsində, arvadlı-kişili bir xeyli qoca idman ilə məşğul idi. Pencəkli-pencəksiz; başıörtülü, başıaçıq; kimi zarafatyana gülə-gülə, kimi müqəddəs dini ayin icra edirmiş kimi ciddi, tutqun... hamısı qol-qıçını oynatmaqda, boynunu, belini büküb-açmaqda, əyilib-durmaqda idilər. Bunlardan elələri də vardı ki, ayaq üstə dura bilmədiyi üçün skamyada oturduğu halda idmanla məşğul idilər. Şirin qarı onlara göz qoyurdu, hamısı təlimatçı gənc qadının komandasına çox cani-dilnən əməl eləyirdilər. Çoxsunun hərəkətlərindən, çöhrələrindən belə qisas eləmək olardı ki, bu adamlar idmanla dərin qənaətlə məşğul olurlar. Elə buna görə də fasilələrdə tez-tez əlləri ilə qarınlarını yoxlayırdılar ki, azacıq da olsa aşağı endiyini bilib arxayın olsunlar. Qol və bud əzələlərinin möhkəmləşdiyini isə bir-birinə yoxlatdırırdılar. Sallaq buxaqlarını, boşalmış üz dərisini tez-tez ovuşdurmaq isə arvadları daha çox məşğul edirdi.

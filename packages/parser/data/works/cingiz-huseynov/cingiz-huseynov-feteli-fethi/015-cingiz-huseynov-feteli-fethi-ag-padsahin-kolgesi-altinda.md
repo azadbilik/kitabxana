@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=98'
 status: DRAFT
 ---
 Ay şiə müsəlmanlarının başçısı Ağa Mir Fəttah, yaxud adicə desək Fəttah, adlarımızın kökü eynidir, — mən səni bu qədər sadəlövh bilmirdim!.. Uşaq ki, uşaq!

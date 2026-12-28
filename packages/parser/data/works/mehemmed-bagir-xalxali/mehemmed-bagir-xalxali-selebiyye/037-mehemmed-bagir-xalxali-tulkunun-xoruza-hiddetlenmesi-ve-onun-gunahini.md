@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 37
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=40'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=22'
 status: DRAFT
 ---
 Xülasə, çün eşitdi ol sitəmgər

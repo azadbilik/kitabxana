@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=55'
 status: DRAFT
 ---
 Net uz svyatee tovarişçestva. Otets lyubit ditya, mat lyubit svoe ditya, ditya lyubit otsa i mat. No eto ne to, brattsı, lyubit i zver svoe ditya! No porodnitsya rodstvom po duşe, a ne po krovi, mojet odin tolko çelovek».

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 12
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=79'
 status: DRAFT
 ---
 Mə’lum üsuldur: əvvəl danlamaq, sonra tə’rifləmək, gəh uca zirvəyə qaldırmaq, gəh da dərin uçuruma gömmək, bir əlində zəhər, bir əlində şəkər. Hələ Tiflisdə, aprel ayında, baron Rozen Fətəlini yazdığı «Şərq poeması»na görə tə’riflərdən əvvəl yüngülcə məzəmmət etmiş, sonra isə nəsihət verirmiş kimi uzun-uzadı danlamışdı; bəlkə bu da sonralar sərtliyini yumşaltmaq üçün bir üsuldur.

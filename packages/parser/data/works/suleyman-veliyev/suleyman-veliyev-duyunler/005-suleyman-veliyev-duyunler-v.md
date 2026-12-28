@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=129'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=164'
 status: DRAFT
 ---
 Vasif doqquz il bundan qabaq Şirvan düzünə gələndə qarşısından üç ceyran qaçmışdı. Bu ona qəribə tə'sir bağışlamış, gülümsünüb öz-özünə demişdi: «Bu ceyranlar niyə məndən qaçır, onları ovlamağa gəlməmişəm ki, mən başqa şeyin ovçusuyam...»

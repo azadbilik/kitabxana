@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=76'
 status: DRAFT
 ---
 [Tibb elmləri namizədi, sabiq pedaqoq, baş müəllim, Qori seminariyasını bitirib] Dərbənddə 1898 — 1908-ci illərdə şəhər məktəbinin müəllimə olduğum dövrdə Bakı milyonçusu h. 3. A. Tağıyev haqında çox eşitmişdim. Xüsusən müsəlmanların maariflənməsi, xüsusən uşaqlar üçün çox səy göstərməklə çox da pul xərclədiyi dillər əzbəri idi. Çox yerdə məktəblər tikdirib maddi və mə'nəvi yardım göstərirdi. Təhsilini davam etdirmək istəyən müsəlman gəncləri Rusiyaya və xaricə göndərib təqaüd verirdi. Başqa şəhərlərdə açılan məktəblərə pul göndərirdi. hətta, uzaq qəsəbələrdə şəxsi təşəbbüsçülər tərəfindən maddi və mə'nəvi yardım əsirgəmirdi.

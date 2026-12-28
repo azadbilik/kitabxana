@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 35
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=274'
 status: DRAFT
 ---
 Karo otağa daxil olanda, balkonda durmuş Aşot da onun dalınca içəri girdi. Karo dönüb dala baxdı.

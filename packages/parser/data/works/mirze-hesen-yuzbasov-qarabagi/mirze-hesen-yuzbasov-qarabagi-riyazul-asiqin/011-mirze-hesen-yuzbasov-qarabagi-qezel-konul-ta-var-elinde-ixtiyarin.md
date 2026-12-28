@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=213'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=107'
 status: DRAFT
 ---
 Könül, ta var əlində ixtiyarın, tərki-cam etmə,

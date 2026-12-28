@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=70'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=86'
 status: DRAFT
 ---
 Yeməkxana. Həyəcanlı musiqi. İştirakçılar ayaq üstə. Yeməkxananın iri şüşə fasadının o biri üzündə - bayırda şahə qalxmış pələng. Hamı qorxu içindədir. Pələng pəncələrini şüşəyə söykəyib nərildəyir. İçəridəki adamlar döyükür, vurmuxur, təlaş keçirirlər. Qadınlar öz ərlərinin sinəsini sığınıblar. Pələng istiqamətini dəyişir - sağa doğru hərəkət edir, adamlar sola çəkilir. Sonra vəziyyət dəyişir - pələng sola, adamlar sağa doğru hərəkət edir. Pələngin nəriltisini eşidən qadınların həyəcan ifadə edən nidaları səslənir: “Ayy!” “Oy-y-y!” və s.

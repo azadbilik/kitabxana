@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=44'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=7253&pno=57'
 status: DRAFT
 ---
 Mənzil. İştirakçıların geyim-keçimindən və zahiri əlamətlərindən hiss olunur ki, aradan xeyli vaxt keçib. Küncdəki stolun üstündə Zamanın böyüdülmüş şəkli. Şəklin üstündən qara lent çəkilib, çərçivənin döv-rəsinə qırmızı güllər düzülüb. Uzaqdan matəm musiqisi eşidilir. Rəsul və Sona sakitcə, hüznlə üstünə şəkil qoyulmuş stola yaxınlaşır, hıçqırırlar. Sonra Mədinə və Cərulla gəlirlər. İndi Cərulla polis geyimində deyil; onun əynində uzun çuxa, başında züllə papaq, əlində uzun təsbeh, qoltuğunda qalın kitab var. Rüstəm və Sona sanki yeni gələnlərə *(Cərulla və Mədinəyə)* yer vermək üçün azacıq geri çəkilirlər. Mədinə Zamanın şəklinə baxıb əli ilə üzünü qapayır. Cərulla hiss ediləcək qəzəbli baxışlarla Mədinəni süzüb möhkəm, inamlı addımlarla irəli yeriyir, üzünü zala tutur, təsbehi qoluna keçirir, qalın kitabı qoltuğundan çıxarıb diqqətlə baxır, sonra dodaqaltı nəsə pıçıldayır. İçəridəkilər də ona baxıb pıçıldayır və ya dodaqaltı nəsə mızıldamağa başlayırlar. Bir-birinə deyən dodaqların şappıltısı eşidilir. Hiss olunur ki, hamı astadan dua oxuyur. Cərullanın isə ritualı daxilən xüsusi bir şövq və ləzzətlə icra edildiyi duyulur: o, arabir əlindəki kitabı yuxarı qaldırıb, gözlərini yumur, əcaib mimika və jestlərə müraciət edir.

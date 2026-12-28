@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 16
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=105'
 status: DRAFT
 ---
 Dünya aydın idi, birdən qaynayıb qaralmağa başladı. Mə’lumdur ki, yuxarıda padşah, aşağıda isə kəndçi-kündçü oturmalıdır, hərənin öz işi, öz peşəsi. Cəzaverici dəstələr də lazımdır ki, qayda-qanun pozulmasın. Qiyamçılar da aravuran sayılırdı, — dinc oturmaq əvəzinə özləri qızışır, ətrafdakıların da həyəcanına səbəb olurdular. Bu da təbiidir ki, həddini aşanlara divan tutub əl-qollarını bağlamaq lazımdır ki, ölkədə bir nizam-intizam olsun.

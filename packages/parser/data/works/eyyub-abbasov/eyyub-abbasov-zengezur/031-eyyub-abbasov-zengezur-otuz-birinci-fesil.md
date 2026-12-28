@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 31
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=210'
 status: DRAFT
 ---
 Siranuş həmişə qüssələnəndə Anahidin yanına gedib, dərd-dilini söyləyərdi. Bəzən Surendən ona gileylənərdi: «Qardaşının üzü dönüb, mənə məhəl qoymur…».

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 28
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=169'
 status: DRAFT
 ---
 Amma o gün tərsinə idi: Tiflis duman içində itib batmış, London isə günəş şüalarında çimib ətrafa şəfəq saçırdı. Fətəli öz həmkarı Aleksandrla Kür sahili boyu gedirdilər. Sol sahil indi-indi sahmana salınırdı, yaxın keçmişə qədər buralar qamışlıq idi, qum sarımtıl rəngə çalırdı, daxmalar bir-birinə qısılıb durmuşdu və üzgözləri gündən yanıb qapqara olan yeniyetmələr balıq tuturdular ki, sağ sahilə, Meydana — gürcülər Şeytanbazarı belə adlandırırdılar — aparıb satsınlar. Kiçik və yüngül qayıqları axar çay sür’ətlə aparırdı, odur ki, güc verib tez-tələsik avar çəkmək lazım idi ki, istənilən yerdə sahilə yan ala bilsinlər.

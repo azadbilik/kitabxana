@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=162'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=204'
 status: DRAFT
 ---
 Bu günlərdə gəminin bütün bölmələri, hesablayıcı mərkəzi, mühərrikləri sınaqdan çıxır, yoxlama briqadaları gəmini hava qaralanda tərk edir və səhər alaqaranlıqdan gəmiyə qayıdırdılar. Buna görə də Ələsgər Adalı Laləni tərsanədə, təzə gəminin tanış salonunda qəbul edir, tapşırıq verib, öz əsas işləri ilə məşğul olur, arabir qayıdıb şagirdinin yazılarını yoxlayır, təzə tapşırıq verib yenə gedirdi.

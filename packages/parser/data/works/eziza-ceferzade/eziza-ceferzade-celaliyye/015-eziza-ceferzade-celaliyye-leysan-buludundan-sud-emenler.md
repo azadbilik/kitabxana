@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1981
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=90'
 status: DRAFT
 ---
 Onlar qartal kimi Əlincənin göz işlədikcə göylərə ucalan, mavi ənginliklərdə çəkilmiş şəkil kimi görünən zirvəsində qərar tutmuşdular. Aşağıdan baxanın papağı başından düşürdü. Yuxarıdan baxanın gözləri qaralır, başı kiçəllənirdi. Qəribə idi. Əlincəni mühasirə etmiş hacib qoşunları heyrət içində donub durmuş, bu alınmaz «Allah qalası»nın yolunu necə, hardan tapmağı düşünürdülər. Baş sındırırdılar. Bir şey çıxmırdı. Lağımçılar gəldi, lağım ata bilmədi. Mancanaqlar o ucalığa daş tullaya bilmədi. Nərdivanlar zirvənin heç belinə çatmadı... Əsgərlər mühasirədə dayanıb ürəklərində davanı salana, onları bu yerlərə göndərənə lə’nət oxuyurdular.

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 19
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=23'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=13'
 status: DRAFT
 ---
 Varıdı birisi iki əyalı,

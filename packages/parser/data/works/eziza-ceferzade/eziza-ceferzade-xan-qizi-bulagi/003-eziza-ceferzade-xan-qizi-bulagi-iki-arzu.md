@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 3
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=229'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=231'
 status: DRAFT
 ---
 Üç il keçdi. Bu üç ildə Şuşanın qərbində, Xəlfəli kəndindən on kilometrə qədər aralı olan Sarıbaba bulağından şəhərə su kəməri çəkildi. Üç il... Bu üç ildə Natəvan dönə-dönə, hər həftədə iki-üç dəfə atlanıb iş üstünə çıxdı, fəhlələri mükafatla, mehriban sözlərlə ruhlandırdı. Su yolunda çalışanlar üçün dağlarda alaçıqlar qurdurdu. Hər gün onlar üçün qoyunlar kəsdirdi. Fağır Qonçaya və Sədra xalaya xörək-çörək bişirməyi həvalə etdi.

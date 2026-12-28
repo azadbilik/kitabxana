@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PLAY
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=75'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=76'
 status: DRAFT
 ---
 *Vaqe olur kənddə, Mərdan bəyin evində. Püstə xanım yalqızdır. Gəlib çamadan gətirib stolun üstünə qoyur və ağzını açıb çamadanın içində olan şeylərə baxır. Sonra gözlərini səqfə tutub deyir.*

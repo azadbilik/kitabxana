@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 463
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=138'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=259773&pno=139'
 status: DRAFT
 ---
 Fransada dövlət dilinin Fransız dili olması və bütün sənədləşmənin fransızca aparılmasının zəruri olduğu barədə qərar:..1565-ci ildə (!) qəbul edilib, a kişilər!

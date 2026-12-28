@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=15975&pno=80'
 status: DRAFT
 ---
 Meydan əzəlki günlərdən daha dolu, kipdi. İki mehmanxananın arası dolub daşırdı. Elə hey gəlirdilər.

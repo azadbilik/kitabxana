@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=34'
 status: DRAFT
 ---
 Sahə müvəkkili leytenant Əhmədov qəti fikrə gəlmişdi ki, lap elə bu gün şəhər idarəsinə raport yazıb şahidlə, dəlillə iddiasını sübut edə bilər ki, Ağagül Xudabaşov pozğun həyat sürür, tez-tez evində kef məclisi düzəldir. Hələ bu o yana. Narkotik maddə gətirib papirosa qatır, həm özü çəkir, həm də başqa bir cavanı buna öyrədir. Şahidlər var... Kiçik leytenant Misirxan, kababçı Ağasəlim, filan məktəbin IX sinif şagirdi Şahin Əkbərov, onun sinif yoldaşı Nəsibə Yadigar qızı... və öz stolunun siyirtməsində olan anaşa qatılmış papiroslar...

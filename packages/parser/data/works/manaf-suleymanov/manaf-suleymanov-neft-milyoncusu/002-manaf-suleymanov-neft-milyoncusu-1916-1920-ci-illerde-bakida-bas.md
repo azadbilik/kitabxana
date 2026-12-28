@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PROSE
 year: 1996
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=32065&pno=39'
 status: DRAFT
 ---
 Birinci dünya müharibəsi uzandıqca bazarda mallar, xüsusən ərzaq gündən-günə bahalanır, əmək haqqı isə əvvəldə olduğu kimi qalırdı. Çarizm müharibəyə qoşulmaqla fəhlə və qulluqçuları, bütün kasıb camaatı çıxılmaz məngənəyə salıb əzirdi; ümid yeri, aclıq dərdinə əlac edən də yox idi. Boş və'dlər, mə'nasız təsəlliverən, «Allahın ətəyindən yapışın» deyənlər çox idi, lakin bu sözlərlə nə aç uşaqların qarnı doyur, nə xəstəliyə əlac, nə də dərdlərə çarə tapılırdı. Yeganə çarəni əməkçi camaat mübarizədə görürdü.

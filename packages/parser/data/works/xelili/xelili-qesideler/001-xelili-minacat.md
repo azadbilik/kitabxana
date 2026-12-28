@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=751374&pno=13'
 status: DRAFT
 ---
 Bismil-xaliqül-hüsnül-cəmili,

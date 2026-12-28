@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 7
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=54'
 status: DRAFT
 ---
 Şəkinin altındakı yaşıl çəmənlərin arası ilə bir yol uzanıb gedir. Onun sol tərəfindən suyu dumduru çay axır. Uzaqdan baxana elə gələ bilər ki, yol ağ, çay isə mavi qaytandır. Bu yolda qırmızı tumanlı, sarı qoftalı, başına göy yaylıq bağlamış, əlində ağ torba olan qız görünürdü. O, çayla yolun bir-birini qət etdiyi «Körpü gözü»nə çatdı. Lakin bir dəfə də olsun dönüb geri baxmadığından, dalınca düşüb gələn üç adamı görmədi.

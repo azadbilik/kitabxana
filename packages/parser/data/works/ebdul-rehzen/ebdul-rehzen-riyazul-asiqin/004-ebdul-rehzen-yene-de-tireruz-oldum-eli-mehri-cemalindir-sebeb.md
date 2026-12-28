@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=205'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=103'
 status: DRAFT
 ---
 Tirəruz oldum, Əli, mehri-cəmalındır səbəb,

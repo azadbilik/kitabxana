@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=86'
 status: DRAFT
 ---
 Vladimir Skvartsov yük maşınından yüngülcə yerə hoppanıb yarım mərtəbə aşağı enən pillələrlə düşəndə içəridə işləyən qızların bir neçəsi maşınını saxlayıb bu oğlanın cındır paltar içindən elə bil işıq saçan sifətinə baxdılar. Volodya bunu hiss edib, özünü yöndəmsiz və pinti göstərməyə çalışdı, kirli yaylığını çıxarıb ucadan burnunu sildi, qulağının biri sökülüb sallanmış köhnə papağına yağlı bir qapaz çəkib gözlərinin üstünə basdı və artel müdirinin tapşırığı ilə hazır paltarları bir kənara yığıb maşındakı parçaları aşağı daşımağa başladı... Arada fürsət tapıb ona tərəf baxan Marusya adlı bir qıza göz vurdu. Marusya «bir buna bax!»—deyirmiş kimi ağzını əyib, çiyinlərini dartdı və maşınını işə saldı. Qızlar gülüşdülər. Güldəstə də onlara qoşulub gülürdü. Marusya qızların hamısından təkəbbürlü və dəymə-düşər idi. Yükdaşıyan oğlanın məhz ona göz vurması lap yerinə düşmüşdü.

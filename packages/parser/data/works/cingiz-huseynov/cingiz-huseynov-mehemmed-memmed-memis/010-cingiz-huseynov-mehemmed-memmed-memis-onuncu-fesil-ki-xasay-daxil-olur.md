@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=29'
 status: DRAFT
 ---
 Xasay Məmiş həm tək, həm də Gülbala ilə onlara gələndə əvvəl qısqanc hissinin baş qaldırmasını duyurdu və dərhal Rə’naya göz qoyurdu ki, onun cavanlara neçə baxdığını görsün, özü də, Məmişə necə baxdığını. Azca mehribanlıq yayılanda Rə’nanın üzünə Xasay allah bilir nə düşünürdü! Baxışlarını tutur, qısqanclıq qaynayıb daşardı Xasayda. Əvvəllər Xasay toy tutardı Rə’naya qonaqlar çıxıb gedəndə və Rə’na hər dəfə sübut eləyə bilirdi ki, heç bir günahı yoxdur. Xasay nahaqdan qısqanır. Və «cavanlar» denə gələndə Rə’na üz-gözünə bir quruluq, laqeydlik gətirirdi, Xasay, qonaqlar dağılışandan sonra, yenə düşürdü Rə’nanın üstünə: «Adam da qonaqlara belə üz göstərər?! Sən sevinməli, gülməlisən, özünü elə aparmalısan ki, məclis şən olsun!.. Yoxsa elə bilərlər ki, qazamat həyatıdır mənimlə yaşadığın həyat...

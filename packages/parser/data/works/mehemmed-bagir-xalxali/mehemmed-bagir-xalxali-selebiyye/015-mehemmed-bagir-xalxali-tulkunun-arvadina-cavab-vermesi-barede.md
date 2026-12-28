@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: MASNAVI
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=20'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=61541&pno=12'
 status: DRAFT
 ---
 Yanıb tülkü əyalının sözündən,

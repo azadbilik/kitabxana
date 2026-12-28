@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=210'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=105'
 status: DRAFT
 ---
 Bulur xəm qamətim hər qanda bir əbrukəman görgəc,

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=229'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=25143&pno=233'
 status: DRAFT
 ---
 Tam üç il bellər, külünglər, kürəklər işlədi, yerin bağrını sökdü; xərəklərdə torpağ, daş və palçıq daşındı; onlarla Surxaylar çıxıb Fərhad kimi dağlara sinə kərdi, adlı igid oldu, qayalarla güləşdi. Sarıbabadan gələn su yolu qıvrıla-qıvrıla dağ aşdı, dərə keçdi, sıldırım adladı. Nəhayət, o əziz gün gəlib çatdı. Bu gün şəhər bayramsayağı bəzənmişdi; hamı ən yaxşı paltarını geymiş, nəyə gümanı gəlirdisə kötürüb el bayramına gəlmişdi. Köçərlidə daş atsaydın yerə düşməzdi. Meydana yığılan camaat uşaqlı-böyüklü hamı sükut və həyəcan içində gözünü bir nöqtəyə—daş bulaqdan çıxan nova zilləyib dururdu.

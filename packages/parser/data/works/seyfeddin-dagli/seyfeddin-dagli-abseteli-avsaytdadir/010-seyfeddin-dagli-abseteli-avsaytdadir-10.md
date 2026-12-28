@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 10
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=42'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=176535&pno=67'
 status: DRAFT
 ---
 Absətəli stadiona həm tələsik, həm də ehtiyatla girirdi. Bir tərəfdən keçən səfərki kimi gecikib, yol-bərəni tutmuş azarkeşlərin başı üstündə mayallaq vurmamaq üçün addımlarını yeyinlədir, digər tərəfdən isə tanış gözlərdən yayınmaqdan ötrü ətrafa baxa-baxa sür'ətini tormozlayırdı.

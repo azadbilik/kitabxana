@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=7'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23183&pno=14'
 status: DRAFT
 ---
 Qaranlıq qarışmışdı. Şəhərin hər yerində olduğu kimi, 'burada da küçə lampaları yanmırdı. Şüşələrinə xaç şəkilli kağız yapışdırılmış pəncərələrə qara pərdələr tutulduğundan, Diləfruzun budkasından beş addımlığı görmək mümkün deyildi. Qatardan düşən sərnişinlər spiçka çəkmədən, papiroslarını bir-birindən yandırır, ovuclarında tutub oğrun-oğrun çəkirdilər.

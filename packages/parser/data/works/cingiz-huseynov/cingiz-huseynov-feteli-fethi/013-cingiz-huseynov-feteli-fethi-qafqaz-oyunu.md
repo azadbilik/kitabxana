@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 13
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=89'
 status: DRAFT
 ---
 Çar gəmi ilə gəlirdi, Kəlinçikdə qarşıladılar. Körpüdən tutmuş ta hərbi kazarmaya qədər yerdə əsgərlər durmuşdular, piyada qoşunlar dayanmışdılar. Toplar da sıraya düzülmüşdü, lülələrini bayram münasibətilə yaşıl rəngə boyamışdılar. Sonra kazak dəstələri...

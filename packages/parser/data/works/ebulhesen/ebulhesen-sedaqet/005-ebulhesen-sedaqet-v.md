@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 5
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=111'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=23472&pno=127'
 status: DRAFT
 ---
 Sarxan Bəyalıoğlu elə adamlardandı ki, oyunu bilməmiş, onun cığallıq yollarını öyrənirlər. Belələri deyirlər: "Düzlüyə qalsa, düzlüknən iş görüb cərgəyə qoşulmaq istəsən, bunun üçün bir ömür azlıq edər. Məsələdir, deyirlər ki, "ayağı bir-bir qoyarlar nərdivana". Bu sözlərin dövrü deyil! Bacarıq, zirəklik dövrüdür. Diplom, bilik nəyə lazımdır?". O deyirdi: "Nə qədər ali təhsillilər, diplomlular görmüşəm ki, bacarıb yüz manat maaş da ala bilmirlər. Ömürlərində bir dəfə də olsun adları qəzetə düşməyib, radioda adları çəkilməyib, televizorda sifətləri görünməyib. Belə adsız-sansız ixtiraçılar, səmərələşdiricilər o qədərdir ki!"

@@ -10,7 +10,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 8
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=224721&pno=25'
 status: DRAFT
 ---
 Səhər tezdən qapıdan çıxanda bir adam qaşqabaqlı-qaşqabaqlı kəsdi Məmişin yolunu, diqqətlə baxdı Məmişə. Elə baxdı ki, yaxşı tərbiyə görmüş Məmiş salam verməli oldu. Amma salamını almadı, baxdı-baxdı ona və qaşını sallayıb bir söz demədən uzaqlaşdı. Tanış göründü üzdən Məmişə, nə fikrini topladısa da, yadına sala bilmədi. Ürəyinin içini yeyə-yeyə keçdi körpüdən. Kamilə adamlar bə'zən təəccüblə Məmişə baxırdılar, hətta tanımadığı birisi yaxınlaşıb: «Xəstə deyilsən ki?»—soruşdu. Xəstə niyə olur ki, Məmiş? Bəlkə saqqallı idi, ona görə hamıya necə bildirsin ki, yaxın adamını itirib?

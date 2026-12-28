@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 9
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=819978&pno=71'
 status: DRAFT
 ---
 Əhməd təngnəfəs həyətə girdi. Sarı, gen Xorasan kürkünü çiyninə salıb təsbeh çevirə-çevirə ağır-ağır vargəl edən Hacı Atakişiyə salam verib, onun qabağında dayandı. Pristavın bir neçə adamla onlara gələcəklərini söylədi. Hacı arvadı Bənəvşəni səslədi. Gödək boylu, arıq, qaraşın Bənəvşə həyətə çıxdı. Hacı otağın səliqəyə salınmasını, yemək tədarükü görülməsini tapşırdı. Özü pristavı qarşılamaq üçün həyət qapısına getdi. Əhməd də onun yanına düşdü.

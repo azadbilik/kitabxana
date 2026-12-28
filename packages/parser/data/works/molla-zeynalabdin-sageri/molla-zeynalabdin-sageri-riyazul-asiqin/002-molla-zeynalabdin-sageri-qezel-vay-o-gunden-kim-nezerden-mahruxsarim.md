@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=52'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=36108&pno=26'
 status: DRAFT
 ---
 Vay o gündən kim, nəzərdən mahrüxsarım gedə,

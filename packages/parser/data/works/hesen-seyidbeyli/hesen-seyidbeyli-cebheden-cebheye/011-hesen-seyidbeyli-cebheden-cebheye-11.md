@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 11
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=2'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=10710&pno=80'
 status: DRAFT
 ---
 Mayor Tərlanov Teymurun başladığı əməliyyatı çox tez və ustalıqla axıra vurdu. Şahidlər dindirildi. Oğurlanmış saatlarla mağazada qalmış qutuların içindəki kağızların bir-birinə mənsub olduğu sübut edildi, mallar qaytarıldı. Ağahüseyn Muxtarovun arvadını şahid sifətində İsfəndiyarla görüşdürəndə bu qırx beş yaşlı arvad: «Evini allah yıxsın!»—deyib onun üstünə cumdu. Arvadı güclə tutub saxladılar. O isə dişinin dibindən gələnləri İsfəndiyarın üstünə yağdırdı: «Ay naçins! Ay namərd! Kişim başını aşağı salıb yetim-yesirini birtəhər dolandırırdı. Onu yoldan sən çıxartdın, sən azdırdın. Sənə demədim ki, bu işin axırı yoxdur?! Demədim ki, onun balalarına rəhmin gəlsin?! Ay şümür, ay yezid, ay mürtəd, demədim sənə ki, xatanı bizdən uzaq elə?! Mənim kişim bu yaşa çatmışdı, amma bir kəsin bircə çöpünə də göz dikməmişdi. Sən onu yoldan çıxardın. Onun ağlını, beynini zəhərlədin. Səni görüm ki, heç dünyada üzün gülməsin. Səni görüm ki, xoş gün görməyəsən!»

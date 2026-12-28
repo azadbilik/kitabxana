@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: PLAY
 year: 1918
 order: 4
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=48'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=24294&pno=58'
 status: DRAFT
 ---
 *Vaqe olur Məşədi Məmmədin evində. Sitarə qabağında lampalar neft tökür, şişəsini silir. Bu halda o biri evdən Kəlbə Zeynəbin ucadan səsi gəlir. Sitarə, ay Sitarə!*

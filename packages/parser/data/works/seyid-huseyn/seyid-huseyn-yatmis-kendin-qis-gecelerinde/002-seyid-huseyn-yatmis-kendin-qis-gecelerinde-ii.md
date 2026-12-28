@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=5'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=29135&pno=10'
 status: DRAFT
 ---
 Dördüncü gün qaş qaralarkən Rizvan ailəsi ilə kəndə qayıtdı. Telli bu üç gecəni təkbaşına keçirmiş, kimsəni həyan olmaq üçün yanına çağırmamışdı. Hər axşam müəllimlə öz otağı arasındakı gözü açıq buraxıb yatmış, gecənin mühüm bir qismini müəllimin etdiyi söhbətləri dinləməklə keçirmişdi. Müəllim gəncdi; qızları, qadınları ayləndirməyi bilirdi. Telli üçün etdiyi söhbətlər müxtəlif mövzularda olmuşdu. Birinci gecə söhbət Tellinin əri İslamla olan əlaqəsinə münhəsir<sup>1</sup> edilmişdi.

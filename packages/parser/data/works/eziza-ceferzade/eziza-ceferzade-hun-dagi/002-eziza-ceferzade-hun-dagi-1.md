@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 2
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=0'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=185806&pno=4'
 status: DRAFT
 ---
 Xaqan ovdan evə yaralı qayıtmışdı. Bu ikiqat yara idi. Əvvələn, qoca Xaqan cismani yara almışdı. Yə’ni ovda onu, haradansa, daldan oxlamışdılar. Əgər ox atan azacıq məharət sahibi olsaydı, Xaqanı o dünyalıq eləmişdi. Görünür ki... Ox atan ya naşıydı, ya da yayı gərəndə, tətiyi çəkəndə əli titrəmişdi. Ox Xaqanın qoluna dəymiş, qolunun şirin ətini parçalamışdı. Həm də bu ox atan, görünür ki, Xaqanı öldürməyi qəsd qoymamışdı. Çünki ox zəhərli də deyildi. Əslində bu yara elə-belə, qoca Xaqan üçün bekara bir şey idi. Ömrü boyu Tabğaçlar, Bəklülər, Tangutlar, Təziklər, Soğdaqlar və başqaları ilə müharibələrdə o qədər yara almışdı ki... Bədənində bəyaz yer qalmamışdı. Bütün vücudu çapıq-çapıq, qırış-qırış, necə deyərlər əriş-arğac yara yeri idi. Hamısına da onun dözümlü, sağlam bədəni davam gətirmişdi. Çox ağır yaralardan sağalmışdı Qoca Xaqan. Yə’ni əslində o indi Qoca Xaqan adlanırdı. Onda isə...

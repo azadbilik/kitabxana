@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 17
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=6'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=180859&pno=99'
 status: DRAFT
 ---
 Polkovnik fon Berqi, işlədiyi yerdə nəinki iradəli, həm də nikbin bir adam kimi tanıyırdılar. O, fürerə allah kimi inanırdı. Nəinki qələbə vaxtı, faşist hərbi hissələri məğlubiyyətə uğrayanda da ona olan inamını itirmirdi. Axı, fürerin sayəsində o öz arzusuna çatmış, varlanmış, böyük rütbəyə nail olmuşdu.

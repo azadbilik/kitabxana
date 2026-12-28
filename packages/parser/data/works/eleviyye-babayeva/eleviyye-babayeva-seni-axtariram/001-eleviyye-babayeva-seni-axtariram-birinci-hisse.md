@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 1
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=59485&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=59485&pno=4'
 status: DRAFT
 ---
 Redaksiya işə qarışandan sonra hər yerdə axtarış gedirdi. Uşağın yoxa çıxması maarif şö'bəsinə, məktəbə, şəhər komitəsinin məktəb şö'bəsinə çaxnaşma salmışdı. Elxan hər iki gündən bir milisə zəng vururdu. Ancaq hələlik bir xəbər-ətər yox idi. Uşaq elə bil iynə olub, ot tayasında itmişdi.

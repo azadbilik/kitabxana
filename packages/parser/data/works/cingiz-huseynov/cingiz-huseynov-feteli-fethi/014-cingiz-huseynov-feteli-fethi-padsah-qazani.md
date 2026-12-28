@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 14
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=3'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=175520&pno=95'
 status: DRAFT
 ---
 Qolovin Tiflisdə, iş başındadır. Fətəliyə olan ilk tapşırığı: — Ruhanilərin başçısı... neçə dediniz? müfti? Hə, bir baxın; sayıqlamırmı müfti dağlılara göndərdiyi müraciətnaməsində?

@@ -8,7 +8,7 @@ originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: PROSE
 order: 15
-sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=199'
+sourceNote: 'http://web2.anl.az:81/read/page.php?bibid=40089&pno=219'
 status: DRAFT
 ---
 Qoşa məzar önündə durmuş ixtiyar qadın başını yuxarı qaldırıb günəşə baxdı.
