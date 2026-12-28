@@ -7,7 +7,7 @@ collectionSlug: ayrim-ehmed-seirler
 originalLang: AZ_LATIN
 scriptDirection: LTR
 genre: POEM
-form: TECNIS
+form: QOSMA
 order: 15
 sourceNote: '«Qarabağ: folklor da bir tarixdir», VIII kitab (Kəlbəcər; tərtib edən İ. Rüstəmzadə; Bakı, Elm və təhsil, 2014), s. 343–344: https://folklor.az/uploads/library/files/Qarabag-folklor-da-tarixdir-81693913459.pdf#page=343'
 status: DRAFT
