@@ -9,13 +9,13 @@ mkdir -p backups
 file="backups/irs_az-$(date -u +%Y%m%dT%H%M%SZ).sql.gz"
 docker compose exec -T postgres pg_dump -U postgres --clean --if-exists irs_az | gzip > "$file"
 
-# Off-site copy to Cloudflare R2 when its keys are in .env; otherwise only the local week
-if [ -n "${R2_ACCESS_KEY_ID:-}" ] && [ -n "${BACKUP_BUCKET:-}" ]; then
+# Off-site copy to Cloudflare R2 when its keys are in .env (their own: the scans' key can only read); otherwise only the local week
+if [ -n "${BACKUP_R2_ACCESS_KEY_ID:-}" ] && [ -n "${BACKUP_BUCKET:-}" ]; then
 rclone() {
   docker run --rm -v "$PWD/backups:/backups" \
     -e RCLONE_CONFIG_R2_TYPE=s3 -e RCLONE_CONFIG_R2_PROVIDER=Cloudflare \
-    -e RCLONE_CONFIG_R2_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" \
-    -e RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY" \
+    -e RCLONE_CONFIG_R2_ACCESS_KEY_ID="$BACKUP_R2_ACCESS_KEY_ID" \
+    -e RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$BACKUP_R2_SECRET_ACCESS_KEY" \
     -e RCLONE_CONFIG_R2_ENDPOINT="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" \
     rclone/rclone:1.71 "$@"
 }

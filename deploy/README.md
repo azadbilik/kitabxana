@@ -64,7 +64,7 @@ crontab -e   # as deploy
 15 3 * * * /opt/irs-az/backup.sh >> /opt/irs-az/backups/backup.log 2>&1
 ```
 
-Keeps a week of nightly dumps in `/opt/irs-az/backups`, and 30 days in R2 once `R2_*` and `BACKUP_BUCKET` are in `.env`.
+Keeps a week of nightly dumps in `/opt/irs-az/backups`, and 30 days in R2 once `BACKUP_BUCKET`, `BACKUP_R2_ACCESS_KEY_ID`, `BACKUP_R2_SECRET_ACCESS_KEY` (a key that may write to that bucket only) and `R2_ACCOUNT_ID` are in `.env`.
 
 ## Content updates
 
