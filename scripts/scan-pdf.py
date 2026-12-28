@@ -16,20 +16,35 @@ from PIL import Image, ImageFilter, ImageOps
 def clean(g):
     s=g.resize((max(1,g.width//8),max(1,g.height//8)),Image.BOX).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(6)).resize(g.size,Image.BICUBIC)
     a=np.asarray(g,np.float32);b=np.maximum(np.asarray(s,np.float32),40)
-    return np.clip((a/b-0.25)/0.55,0,1)*255
+    r=a/b;ink=r[r<0.72]
+    # Faint print: black starts at the letters' own darkness, not at a fixed one, or thin letters wash out
+    lo=float(np.clip(np.percentile(ink,25)-0.05,0.25,0.52)) if ink.size>500 else 0.25
+    return np.clip((r-lo)/(max(0.80,min(0.88,lo+0.42))-lo),0,1)*255
 def solid(c):
     """share of the page under pictures: dark areas that stay dark when letters and lines are worn away"""
     q=c.resize((max(8,c.width//12),max(8,c.height//12)),Image.BOX).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
     a=np.asarray(q)<175;h,w=a.shape;a=a.copy();e=max(1,w//25);a[:h//30]=a[-(h//30+1):]=False;a[:,:e]=a[:,-e:]=False
     if w>h: a[:,int(w*.44):int(w*.56)]=False
     return float(a.mean())
-def enc(f):
+def pale(g):
+    """share of the page under a grey field: a faded photo, which cleaning would take for paper"""
+    q=g.resize((max(40,g.width//10),max(40,g.height//10)),Image.BOX).filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.MinFilter(7))
+    a=np.asarray(q,np.float32);H,W=a.shape;m=a<np.percentile(a,85)*0.80
+    e=max(2,W//25);f=max(2,H//25);m[:f]=m[-f:]=False;m[:,:e]=m[:,-e:]=False
+    if W>H: m[:,int(W*.42):int(W*.58)]=False
+    return float(m.mean())
+def strays(g,c):
+    """the cleaned page no longer looks like the scan: thin letters broken, or something wiped out"""
+    a,b=(np.asarray(x.resize((60,45),Image.BOX),np.float32) for x in (g,c));o=np.asarray(g.resize((g.width//16,g.height//16),Image.BOX).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(4)).resize((60,45),Image.BOX),np.float32)
+    a=a/np.maximum(o,40);a=a-a.mean();b=b-b.mean();d=float(np.sqrt((a*a).sum()*(b*b).sum()))
+    return b.std()>3 and d>0 and float((a*b).sum()/d)<0.8
+def enc(f,cover=False):
     im=ImageOps.exif_transpose(Image.open(f)).convert('RGB');cap=2000 if im.width>im.height else 1400
     if im.width>cap: im=im.resize((cap,round(im.height*cap/im.width)),Image.LANCZOS)
     t=np.asarray(im.resize((200,200),Image.BOX),np.float32);col=np.abs(t-t.mean((0,1))-(t.mean(2,keepdims=True)-t.mean())).mean()
     g=im.convert('L');c=Image.fromarray(clean(g).astype('uint8'));sol=solid(c);n=os.path.basename(f)
-    if col>9 or sol>0.004:
-        x=im if col>9 else g;b=io.BytesIO();x.save(b,'JPEG',quality=60 if col>9 else 45,optimize=True);return im.size,('rgb' if col>9 else 'gray'),b.getvalue(),f'{n} {sol:.3f}'
+    if cover or col>9 or sol>0.004 or pale(g.resize((1000,round(g.height*1000/g.width)),Image.BOX))>0.005 or strays(g,c):
+        x=im if cover or col>9 else g;b=io.BytesIO();x.save(b,'JPEG',quality=60 if cover or col>9 else 45,optimize=True);return im.size,('rgb' if cover or col>9 else 'gray'),b.getvalue(),f'{n} {sol:.3f}'
     v=Image.fromarray(np.rint(np.asarray(c,np.float32)/85).astype('uint8'),'P');v.putpalette([min(255,i*85) for i in range(256) for _ in 'rgb'])
     b=io.BytesIO();v.save(b,'PNG',bits=2,optimize=True);d=b.getvalue();k=8;z=b'';hd=None
     while k<len(d):
@@ -56,5 +71,5 @@ if __name__=='__main__':
     with tempfile.TemporaryDirectory() as t:
         if src.endswith('.pdf'): subprocess.run(['pdftoppm','-r',sys.argv[6],'-f',sys.argv[4],'-l',sys.argv[5],'-jpeg','-jpegopt','quality=92',src,t+'/p'],check=True);src=t
         fs=sorted(glob.glob(src+'/*.jpg'))
-        with ProcessPoolExecutor(4) as p: P=list(p.map(enc,fs,chunksize=4))
+        with ProcessPoolExecutor(4) as p: P=list(p.map(enc,fs,[i in (0,len(fs)-1) for i in range(len(fs))],chunksize=4))  # first and last: the covers
     print(os.path.basename(out),len(P),'pages',round(pdf(P,out,title)/1e6,1),'MB; pictures:',[(q[3],q[1]) for q in P if q[1]!='g2'][:80])
