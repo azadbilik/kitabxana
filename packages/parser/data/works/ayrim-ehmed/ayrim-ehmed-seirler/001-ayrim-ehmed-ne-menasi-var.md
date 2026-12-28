@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: QOSMA
 order: 1
-sourceNote: 'https://az.wikisource.org/wiki/N%C9%99_m%C9%99nas%C4%B1_var'
+sourceNote: 'https://az.wikisource.org/wiki/N%C9%99_m%C9%99nas%C4%B1_var; az fərqli variantı: «Qarabağ: folklor da bir tarixdir», VIII kitab (Kəlbəcər; tərtib edən İ. Rüstəmzadə; Bakı, Elm və təhsil, 2014), s. 335: https://folklor.az/uploads/library/files/Qarabag-folklor-da-tarixdir-81693913459.pdf#page=335'
 status: DRAFT
 ---
 Taleh tərəqqidən salsa insanı
