@@ -7,7 +7,9 @@ import * as path from 'node:path';
 import { promisify } from 'node:util';
 import { PrismaService } from '../prisma/prisma.service';
 import { MAHSATI_1957 } from './first-printings';
+import { r2Config } from './r2';
 import { SCAN_STARTS, SCAN_TEXT_END } from './scan-starts';
+import { ScanStore, touch, trimFolder } from './scan-store';
 
 const run = promisify(execFile);
 
@@ -19,7 +21,7 @@ export interface PageRange {
   bytes: number;
 }
 
-/** A scanned source book, stored as `<SCANS_DIR>/<key>.pdf` */
+/** A scanned source book, stored as `<key>.pdf` in SCANS_DIR or the R2 bucket (ScanStore) */
 export interface Scan {
   key: string;
   /** Size in bytes */
@@ -133,7 +135,7 @@ const naturalCompare = (a: string, b: string) => a.localeCompare(b, 'en', { nume
 
 /**
  * The scanned PDFs of the books works were transcribed from. A book is offered once its file
- * is in SCANS_DIR — no database rows: dropping a PDF in the folder is enough. Works map to a book
+ * is in SCANS_DIR or in the R2 bucket's index — no database rows. Works map to a book
  * through their sourceId (`anl-8283-t188` → `anl-8283`) and to a page through the National
  * Library reader link in their sourceNote (`…&pno=172`).
  *
@@ -147,9 +149,9 @@ const naturalCompare = (a: string, b: string) => a.localeCompare(b, 'en', { nume
 @Injectable()
 export class ScansService {
   private readonly logger = new Logger(ScansService.name);
-  private dir: string | null;
+  private store: ScanStore;
   private slicesDir: string;
-  private cache = new Map<string, { bytes: number | null; at: number }>();
+  private keepBytes: number;
   private layouts = new Map<string, { layout: Promise<Layout | null>; at: number }>();
   private slicing = new Map<string, Promise<string>>();
 
@@ -158,7 +160,13 @@ export class ScansService {
     private prisma: PrismaService,
   ) {
     const dir = config.get<string>('SCANS_DIR');
-    this.dir = dir ? path.resolve(dir) : null;
+    this.keepBytes = (Number(config.get<string>('SCANS_CACHE_MB')) || 2048) * 1024 * 1024;
+    this.store = new ScanStore({
+      dir: dir ? path.resolve(dir) : null,
+      r2: r2Config((name) => config.get<string>(name)),
+      cacheDir: config.get<string>('SCANS_CACHE_DIR') || path.join(os.tmpdir(), 'kitabxana-scans'),
+      cacheBytes: this.keepBytes,
+    });
     this.slicesDir = config.get<string>('SCAN_SLICES_DIR') ?? path.join(os.tmpdir(), 'kitabxana-scan-slices');
   }
 
@@ -173,24 +181,9 @@ export class ScansService {
     return m ? `haf-${m[1]}` : null;
   }
 
-  /** Absolute path of a book's PDF, or null when the key is malformed or the file is missing */
-  file(key: string) {
-    if (!this.dir || !KEY.test(key)) return null;
-    return this.size(key) == null ? null : path.join(this.dir, `${key}.pdf`);
-  }
-
-  private size(key: string): number | null {
-    const hit = this.cache.get(key);
-    if (hit && Date.now() - hit.at < TTL) return hit.bytes;
-    let bytes: number | null = null;
-    try {
-      const stat = fs.statSync(path.join(this.dir!, `${key}.pdf`));
-      if (stat.isFile()) bytes = stat.size;
-    } catch {
-      // not there
-    }
-    this.cache.set(key, { bytes, at: Date.now() });
-    return bytes;
+  /** A book's size in bytes, or null when the key is malformed or there is no file */
+  private async size(key: string): Promise<number | null> {
+    return KEY.test(key) ? this.store.size(key) : null;
   }
 
   private layout(key: string): Promise<Layout | null> {
@@ -206,8 +199,8 @@ export class ScansService {
 
   private async buildLayout(key: string): Promise<Layout | null> {
     // Pages come from the source links: the National Library reader's, or a PDF's #page
-    const file = this.file(key);
-    if (!file) return null;
+    const bytes = await this.size(key);
+    if (bytes == null) return null;
     // A work is known by its sourceId (or its id, without one): its own text, or a translation of
     // it typed from this book
     const own = await this.prisma.$queryRaw<
@@ -232,9 +225,8 @@ export class ScansService {
       .map((r) => (r.pno && r.pno > 0 ? r : { ...r, pno: KNOWN_STARTS[r.sourceId] ?? null }))
       .filter((r) => r.pno && r.pno > 0) as (typeof rows[number] & { pno: number })[];
     if (!placed.length) return null;
-    const { stdout } = await run('qpdf', ['--show-npages', file]);
-    const pages = Number(stdout.trim());
-    if (!(pages > 0)) return null;
+    const pages = await this.store.pages(key);
+    if (!pages) return null;
 
     placed.sort((a, b) => a.pno - b.pno || naturalCompare(a.sourceId, b.sourceId));
     // Runs of works marked at the same page
@@ -312,7 +304,7 @@ export class ScansService {
         ? { from: Math.min(seen.from, range.from), to: Math.max(seen.to, range.to) }
         : { ...range });
     }
-    return { pages, bytes: this.size(key)!, works, collections };
+    return { pages, bytes, works, collections };
   }
 
   private withBytes(layout: Layout, range: { from: number; to: number }): PageRange {
@@ -330,29 +322,36 @@ export class ScansService {
     sourceNote: string | null;
     translations?: { sourceNote: string | null }[];
   }): Promise<Scan | null> {
-    const found = [
+    const candidates = [
       { key: ScansService.keyOf(work.sourceId), note: work.sourceNote },
       { key: ScansService.keyOfNote(work.sourceNote), note: work.sourceNote },
       ...(work.translations ?? []).map((t) => ({ key: ScansService.keyOfNote(t.sourceNote), note: t.sourceNote })),
       ...(work.sourceId && FIRST_PRINTING[work.sourceId]
         ? [{ key: FIRST_PRINTING[work.sourceId].key, note: `#page=${FIRST_PRINTING[work.sourceId].page}` }]
         : []),
-    ].find((c): c is { key: string; note: string | null } => !!c.key && !!this.file(c.key));
+    ];
+    let found: { key: string; note: string | null; bytes: number } | null = null;
+    for (const { key, note } of candidates) {
+      const bytes = key ? await this.size(key) : null;
+      if (!key || bytes == null) continue;
+      found = { key, note, bytes };
+      break;
+    }
     if (!found) return null;
-    const { key } = found;
+    const { key, bytes } = found;
     const pno = pageOf(found.note);
     const layout = await this.layout(key);
     const own = layout?.works.get(work.sourceId ?? work.id ?? '');
     const range = own && layout ? this.withBytes(layout, own) : undefined;
     const page = range?.from ?? (pno > 0 ? pno : undefined);
-    return { key, bytes: this.size(key)!, ...(page ? { page } : {}), ...(range ? { range } : {}) };
+    return { key, bytes, ...(page ? { page } : {}), ...(range ? { range } : {}) };
   }
 
   /** The scans of a collection's works, in order of first appearance, each cut to the collection's pages */
   async forWorks(collectionId: string, works: { sourceId: string | null }[]): Promise<Scan[]> {
     const own = works.map((w) => ScansService.keyOf(w.sourceId));
     // A book read in a translation typed from one of the Foundation's PDFs: that PDF too
-    const translated = this.dir
+    const translated = this.store.enabled
       ? (
           await this.prisma.$queryRaw<{ n: string }[]>`
             select distinct substring(t."sourceNote" from 'pdf_library/(\\d+)\\.pdf') as n
@@ -363,46 +362,51 @@ export class ScansService {
       : [];
     const keys = [...new Set([...own, ...translated].filter((k): k is string => !!k))];
     const scans = await Promise.all(
-      keys
-        .filter((k) => this.file(k))
-        .map(async (key): Promise<Scan> => {
-          const layout = await this.layout(key);
-          const own = layout?.collections.get(collectionId);
-          // A collection that is the whole book needs no cutting
-          const range = own && layout && (own.from > 1 || own.to < layout.pages) ? this.withBytes(layout, own) : undefined;
-          return { key, bytes: this.size(key)!, ...(range ? { page: range.from, range } : {}) };
-        }),
+      keys.map(async (key): Promise<Scan | null> => {
+        const bytes = await this.size(key);
+        if (bytes == null) return null;
+        const layout = await this.layout(key);
+        const own = layout?.collections.get(collectionId);
+        // A collection that is the whole book needs no cutting
+        const range = own && layout && (own.from > 1 || own.to < layout.pages) ? this.withBytes(layout, own) : undefined;
+        return { key, bytes, ...(range ? { page: range.from, range } : {}) };
+      }),
     );
-    return scans;
+    return scans.filter((s): s is Scan => !!s);
   }
 
   /** Path for the download route; 404 when the book has no scan */
-  require(key: string) {
-    const file = this.file(key);
+  async require(key: string): Promise<string> {
+    const file = KEY.test(key) ? await this.store.path(key) : null;
     if (!file) throw new NotFoundException('Scan not found');
     return file;
   }
 
   /**
-   * A PDF of just the given pages, cut once with qpdf and kept in the slices folder. Only ranges
-   * the site offers (a work's or a collection's) are cut, so the folder can't be filled at will.
+   * A PDF of just the given pages, cut with qpdf and kept in the slices folder, those opened
+   * longest ago making room. Only ranges the site offers (a work's or a collection's) are cut.
    */
   async slice(key: string, from: number, to: number): Promise<string> {
-    const source = this.require(key);
+    if ((await this.size(key)) == null) throw new NotFoundException('Scan not found');
     const layout = await this.layout(key);
     const offered =
       !!layout &&
       [...layout.works.values(), ...layout.collections.values()].some((r) => r.from === from && r.to === to);
     if (!offered) throw new NotFoundException('No such pages');
     const out = path.join(this.slicesDir, `${key}-p${from}-${to}.pdf`);
-    if (fs.existsSync(out)) return out;
+    if (fs.existsSync(out)) {
+      await touch(out);
+      return out;
+    }
     let pending = this.slicing.get(out);
     if (!pending) {
       pending = (async () => {
+        const source = await this.require(key);
         await fs.promises.mkdir(this.slicesDir, { recursive: true });
         const tmp = `${out}.${process.pid}.tmp`;
         await run('qpdf', [source, '--pages', '.', `${from}-${to}`, '--', tmp]);
         await fs.promises.rename(tmp, out);
+        await trimFolder(this.slicesDir, this.keepBytes, out);
         return out;
       })().finally(() => this.slicing.delete(out));
       this.slicing.set(out, pending);

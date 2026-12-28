@@ -33,7 +33,7 @@ export class ScansController {
       path = await this.scans.slice(key, Number(m[1]), Number(m[2]));
       name = `kitabxana-${key}-s${m[1]}-${m[2]}.pdf`;
     } else {
-      path = this.scans.require(key);
+      path = await this.scans.require(key);
     }
     res.sendFile(path, {
       // The files never change in place: a corrected scan gets a new key

@@ -23,6 +23,13 @@ export function validateEnv(env: Record<string, unknown>): Record<string, unknow
       }
     }
   }
+  // Scanned books in an R2 bucket: all of it or none
+  if (has('SCANS_R2_BUCKET')) {
+    for (const name of ['R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY']) {
+      if (!has(name)) problems.push(`${name} is not set (needed with SCANS_R2_BUCKET)`);
+    }
+    if (!has('R2_ACCOUNT_ID') && !has('R2_ENDPOINT')) problems.push('R2_ACCOUNT_ID is not set (needed with SCANS_R2_BUCKET)');
+  }
   if (has('TELEGRAM_POST_HOUR')) {
     const hour = Number(env.TELEGRAM_POST_HOUR);
     if (!Number.isInteger(hour) || hour < 0 || hour > 23) problems.push('TELEGRAM_POST_HOUR must be an hour from 0 to 23');

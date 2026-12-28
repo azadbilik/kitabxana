@@ -63,6 +63,13 @@ services:
       TELEGRAM_POST_HOUR: ${TELEGRAM_POST_HOUR:-9}
       # Scanned source books (<key>.pdf), copied to /opt/irs-az/scans; see ScansService
       SCANS_DIR: /scans
+      # The same books in a private R2 bucket (off without the bucket's name): a read-only key.
+      # Opened books are kept in the container, up to SCANS_CACHE_MB (and as much again of cut pages)
+      SCANS_R2_BUCKET: ${SCANS_R2_BUCKET:-}
+      R2_ACCOUNT_ID: ${R2_ACCOUNT_ID:-}
+      R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+      R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+      SCANS_CACHE_MB: ${SCANS_CACHE_MB:-2048}
     volumes:
       - api-data:/data
       - ./scans:/scans:ro
