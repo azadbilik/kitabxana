@@ -24,5 +24,5 @@ Ləblərini abi-zülal eylərsən
 
 Görməmişəm sənin kimi zalımı
 Odlayıb yandırdın pər ü balımı
-Aləməm bilirsən mənim halımı
+Aliməm bilirsən mənim halımı
 Əgər zülflərindən sual eylərsən
