@@ -39,5 +39,5 @@ Verəsən canını bir canə ki, min canə dəyər.
 Canımı atəşi-qürbətdə belə yandırıram,
 Necə şəm’ə dolanıb hər gecə pərvanə dəyər.
 
-``Nə qədər olsa qoca gərçi Vidadi xəstə
+Nə qədər olsa qoca gərçi Vidadi xəstə
 Yenə Vaqif kimi, əlbəttə, yüz oğlanə dəyər
