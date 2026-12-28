@@ -21,7 +21,7 @@ eşitdim kimnənsə nişan elədi.
 Yanıram həyata gəldiyim andan,
 bəxt ordan budayır, sevgi bu yandan,
 dünya varlığımı nur parçasından,
-yarın ürəyini dastan elədi.
+yarın ürəyini daştan elədi.
 
 Əzəldən bilmədim məkri nəyimiş,
 bəlkə özgə eşqin əmrindəyimiş?

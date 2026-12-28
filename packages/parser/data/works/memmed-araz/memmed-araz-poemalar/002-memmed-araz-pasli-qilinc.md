@@ -738,7 +738,7 @@ Demədin həyatda əsər deyiləm?..»
 – Sonra, hə, sonra!
 – Daha, nə sonra?! –
 Şoferlə evləndik, ağıllı-başlı,
-Qarşına bir arvad, gəlin bir maşın...
+Qarsinə bir arvad, gəlin bir maşın...
 Daha nə istəyir? Bu da yaşamaq!
 – Bəs evli bir kişi...Bəs arvad-uşaq?
 – Ev, uşaq...nə bilim...Arvad, mən nəyəm,
