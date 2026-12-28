@@ -17,8 +17,12 @@ fi
 if [ $# -eq 0 ]; then
   body='{"purge_everything":true}'
 else
-  body=$(printf '"%s",' "$@")
-  body="{\"files\":[${body%,}]}"
+  # By prefix, not "files": the zone's cache rule matches only GET and HEAD, and a purge by URL
+  # that no rule matches answers "success" and evicts nothing. A prefix also takes the pages
+  # whose address begins with it; at most 100 in a call, 5 calls a minute.
+  if [ $# -gt 100 ]; then echo "At most 100 urls in one call" >&2; exit 1; fi
+  body=$(printf '"%s",' "${@#https://}")
+  body="{\"prefixes\":[${body%,}]}"
 fi
 
 result=$(curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
