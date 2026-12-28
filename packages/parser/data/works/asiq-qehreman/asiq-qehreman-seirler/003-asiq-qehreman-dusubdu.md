@@ -27,6 +27,11 @@ Doymaram qaşının təmənnasından,
 Keçməyir ürəyim qəm dəryasından,
 Həsrət canım ahu-zara düşübdü.
 
+Dost sirrimi seyrağıba deyibdi,
+Onun üçün əlif qəddim əyibdi,
+Çürüdüb qəlbimi bu dərd, yeyibdi,
+Sinəm doxsan yerdən nara düşübdü.
+
 Qəhrəman, mətləbin canana söylə,
 Xəncər al, bağrımın başını teylə,
 Dərmansız dindirmə, bir dərman eylə,

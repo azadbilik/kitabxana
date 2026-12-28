@@ -12,10 +12,10 @@ order: 2
 sourceNote: 'https://az.wikisource.org/wiki/Bilm%C9%99dim_(A%C5%9F%C4%B1q_Q%C9%99hr%C9%99man)'
 status: DRAFT
 ---
-Gözüm düşdü bir gözəlin qaşma,
+Gözüm düşdü bir gözəlin qaşına,
 İstədi meylimi bilə, bilmədim.
 Məhbubluqda yoxdu yar bərabəri,
-Hardan düşüb bizim eb, bilmədim.
+Hardan düşüb bizim elə, bilmədim.
 
 Darayıb telini gərdənə düzdü,
 Ala gözləriynən dostunu süzdü,

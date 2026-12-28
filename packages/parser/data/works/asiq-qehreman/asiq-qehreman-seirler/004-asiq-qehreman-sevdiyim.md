@@ -39,7 +39,7 @@ Salma məni qəm-qubara, sevdiyim.
 
 Mən nələr çəkmişəm yar, səndən ötrü,
 Bülbül fəqan eylər çəməndən ötrü,
-Sən də bir şövqə gəl qiz, məndən ötrü,
+Sən də bir şövqə gəl, qız, məndən ötrü,
 Çəkmə aşığını dara, sevdiyim.
 
 Səndən ayrı necə dözər Qəhrəman,
