@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { localePath } from '@/lib/i18n';
 
-/** The imprint line: the masthead again, what the site is, and where to write */
+/** The imprint line: the masthead again, whose project the site is, and where to write */
 export function Footer() {
   const t = useTranslations('site');
   const nav = useTranslations('nav');
@@ -15,11 +15,7 @@ export function Footer() {
           Kitabxana<span className="logo-orn" aria-hidden="true">◆</span><em>AZ</em>
         </Link>
         <p className="footer-text">
-          {t('footer')}
-          <span className="footer-hub">
-            {' · '}
-            {t.rich('partOf', { link: (chunks) => <a href="https://azadbilik.org">{chunks}</a> })}
-          </span>
+          {t.rich('partOf', { link: (chunks) => <a href="https://azadbilik.org">{chunks}</a> })}
         </p>
         <nav className="footer-links" aria-label={t('name')}>
           <Link prefetch={false} href={localePath(locale, `/about`)}>{nav('about')}</Link>
