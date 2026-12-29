@@ -142,7 +142,7 @@ Aşıxlar dili yüyrək olar, o zaman aynan-ilnən, bu zaman müxtəsər dilnən
 
 Bəli, vəzir bir avırrı xon bəzədi, gəlif oturdu İzzət şahın elçi daşının üstündə. Daşın üstünə oturan kimi qul-qaravaş gəlif onu İzzət şahın hüzuruna apardı. O vaxtın irəhbərrəri indikilər kimi saymazdıx bilməzdilər. Elçi daşına əyləşəni bir baş aparardılar. Nəsə... vəzir soyqatını şaha təqdim elədi. Vəzir qaldıxları yerə qayıdıf Cahangiri də, mətahları da götürüf bir baş şahın nişan verdiyi məhliyə köçdü. Mənzillərinə çatdılar, yetirən kimi vəzir dəvələri dəyər-dəyməzinə satıf yüklərini tükana boşaltdırdı. Həmən günnən mallarını satmağa başladılar.
 
-Deyəllər Mələksumuyu Cahangirə göstərən nurənin qoja Mələksumuya da Cahangiri göstərmişdi. Oydu ku şəhərə səs düşdü kü, bəs deməzsənmi, Misir vilayətinnən şəhərə bir tacir gəlif yanında bir cavan var, rüzgarın gözü belə gözəl oğlan görmüyüf. Bu xəvəri eşidən Mələksuma səhərisi 40 incəbel qıznan bütün şəhəri dolanıf oğlanın tükənini tapıf uzaxdan Cahangiri seyr elədi, əmbə gözünə görünmədi. Hicab etmiş kimi qayıdıf mənzilinə gəldi. Yaxın kənizdərini yanına çağırıf tapşırdı ki, bütün şəhərə car çəkin nə ki, qız-gəlin var bizim güllü bağa qonax gəlsinlər. Doğrusu belə də oldu. Aşıx, sazandar, toy, zurna-qaval bir-birinə qarışdı. Hamı dedi, güldü, oynadı. Növbə Mələksuma xanıma gələndə minnət elədilər, oynamadı. Dedi, bir şərtəən oynuyaram ki, şəhərimizə təzə gələn bəzirgan oğlu bura gəlsin, saz çalsın, mən oynuyum. Deyillər o cavan oğlan çox yaxşı saz çalır.
+Deyəllər Mələksumuyu Cahangirə göstərən nurənin qoja Mələksumuya da Cahangiri göstərmişdi. Oydu ku şəhərə səs düşdü kü, bəs deməzsənmi, Misir vilayətinnən şəhərə bir tacir gəlif yanında bir cavan var, rüzgarın gözü belə gözəl oğlan görmüyüf. Bu xəvəri eşidən Mələksuma səhərisi 40 incəbel qıznan bütün şəhəri dolanıf oğlanın tükənini tapıf uzaxdan Cahangiri seyr elədi, əmbə gözünə görünmədi. Hicab etmiş kimi qayıdıf mənzilinə gəldi. Yaxın kənizdərini yanına çağırıf tapşırdı ki, bütün şəhərə car çəkin nə ki, qız-gəlin var bizim güllü bağa qonax gəlsinlər. Doğrusu belə də oldu. Aşıx, sazandar, toy, zurna-qaval bir-birinə qarışdı. Hamı dedi, güldü, oynadı. Növbə Mələksuma xanıma gələndə minnət elədilər, oynamadı. Dedi, bir şərtnən oynuyaram ki, şəhərimizə təzə gələn bəzirgan oğlu bura gəlsin, saz çalsın, mən oynuyum. Deyillər o cavan oğlan çox yaxşı saz çalır.
 
 Qızdarın arasında xanımın bir lotu kənizi varıydı. Bu lotu kəniz işi başa düşdü. Yerinnən hövləng duruf davana tüpürdü bir baş bəzirganın tükəninə üz qoydu. Gəldi tükənin qavağında qapının qənşərində bir müddət dayandı. Vəzir baxdı ki, bu qız bayaxdan duruf tamaşa eliyir, əmbə heç şey alımır. Yaxınlaşıf dedi:
 
@@ -220,9 +220,9 @@ Gəlmişəm dərdinə çara satıram.
 
 Söz tamama yetişən kimi qaş-göz işarəsiynən Mələksumadan icazə alıf axşam üstü öz tükənnərinə gəldi.
 
-Vəzir Cahangirin gej gəlməyinnən yaman narahat olmuşdu. Elə bil qara bulut, göy şüyüt olmuşdu. Cahangir içəri gələn kimi ona möhkəmcə ajıxlandı. dedi:
+Vəzir Cahangirin gej gəlməyinnən yaman narahat olmuşdu. Elə bil qara bulut, göy şüyüt olmuşdu. Cahangir içəri gələn kimi ona möhkəmcə ajıxlandı, dedi:
 
-– Oğulum, mən sana nə müddətdi öyüd -nəsiyət verirəm. Bu nə oyundu mənim başıma açırsan?! Bala, bir qızın sözüynən səhərdən çıxıf gedifsən, demirsənmi gözdərim yoldadı. Demirsənmi qərif yerdi, başına bir iş gətirəllər, sora Əziz şaha nə cavaf verərəm?
+– Oğulum, mən sana nə müddətdi öyüd-nəsiyət verirəm. Bu nə oyundu mənim başıma açırsan?! Bala, bir qızın sözüynən səhərdən çıxıf gedifsən, demirsənmi gözdərim yoldadı. Demirsənmi qərif yerdi, başına bir iş gətirəllər, sora Əziz şaha nə cavaf verərəm?
 
 Cahangir dedi:
 
@@ -588,7 +588,7 @@ Sizə deyək Cahangir bəydən. Cahangir bəy az getdi, çox getdi. Çapa-çapa 
 
 O vaxtı yetişdi ki, qoşun tamam tərkisilah olub, kef məclisinə əyləşmişdi. Bu məqamda Cahangir bəy atını bir qədər aralıda saxlayıf bu kef məclisindəkilərə görək nə dedi:
 
-Yəmənin sultanı, hindistan xanı,
+Yəmənin sultanı, Hindistan xanı,
 Sizdən ötrü namus olsun, ar olsun.
 İnsafdan uzaxsız, insaf eləyin,
 Mən bir qərib, ölkənizdə xar olsun.

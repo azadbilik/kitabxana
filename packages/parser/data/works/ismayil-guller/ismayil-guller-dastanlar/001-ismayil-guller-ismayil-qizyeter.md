@@ -193,7 +193,7 @@ Məxləs, bu iki nəfər yola düşüf Türkiyə torpağına gəldilər, o yerd�
 
 Bu o vaxt idi ki, Qızyetər ana olmağa hazırlaşırdı, İsmayıl da azdan-çoxdan qazanıf-dolanırdı. Bircə çətinlikləri Vətən həsrəti idi, qohum-qardaşdan ötəri burunnarının ucu göynüyürdü.
 
-Əli dəyənəkli fərraşlar onda İsmayılı haxladılar ki, daxmada əyləşif Qızyetərnən şirin-şirin söhbət eliyirlər. Daxmaya girdiklərinnən İsmayılın qolunu bağlamaxları bir oldu. İstədilər Qızyetərin qolunu da bağlasınnar, baxıb gördülər ki. qız boyludu. Odu ki, vicdannarına sığışdırıf elə şey eləmədilər. Hər ikisini də qabaxlarına qatıf Şərif bəyin hüzuruna gətirdilər.
+Əli dəyənəkli fərraşlar onda İsmayılı haxladılar ki, daxmada əyləşif Qızyetərnən şirin-şirin söhbət eliyirlər. Daxmaya girdiklərinnən İsmayılın qolunu bağlamaxları bir oldu. İstədilər Qızyetərin qolunu da bağlasınnar, baxıb gördülər ki, qız boyludu. Odu ki, vicdannarına sığışdırıf elə şey eləmədilər. Hər ikisini də qabaxlarına qatıf Şərif bəyin hüzuruna gətirdilər.
 
 İçəri girən kimi Şərif bəy İsmayılın üstünə qışqırmağa başladı. Fərraşa əmr elədi ki, bu məlunu yaxşı kötəklə, özünü də arxasınca gələn adamlara qat aparıb getsinnər.
 

@@ -226,7 +226,7 @@ Hökməti vəzirin öz övladıdı.
 
 Səlim bəy dərdini anasına deyən kimi anası da gedib ərinə xəbər verdi. Dedi:
 
-– Səlim yenə çalıb-çağırır. ağlayır, elə hey Gülbahar deyib, Gülbahar eşidir.
+– Səlim yenə çalıb-çağırır, ağlayır, elə hey Gülbahar deyib, Gülbahar eşidir.
 
 Səlimin anası Rasimi yenə yanına çağırdı, onları ova-quşa yolladı. Yenə də Səlim və Rasim ova-quşa getdilər. Gedib şəhərin qırağına çıxdılar. Orada iki yolun qırağına çıxdılar. Bu iki yolun arası da dağdı. Dağın sağ tərəfinə bir yol gedirdi. Rasim Səlim bəyə dedi:
 
@@ -321,7 +321,7 @@ Ayrılmam səndən, Səlim bəy.
 
 **Aldı Səlim bəy:**
 
-Yoldaşdı –yoldaşın dalı,
+Yoldaşdı – yoldaşın dalı,
 Geymişəm aslan misalı.
 Qılınc çala dəli-dolu,
 Davada davranan ola.
@@ -349,7 +349,7 @@ Ayrılmam səndən, Səlim bəy.
 
 Səlimnən Rasim deyişdikdən sonra yaraqlanıb – yasaqlanıb, atlanıb düşdülər Hindistan yoluna. Az getdilər, çox dayandılar, çox getdilər, az dayandılar. Gecə-gündüz yol getdilər, dağlar aşdılar, dərələr keçdilər. Nəhayət bir uca dağa çatdılar. O uca dağda bir kürd çobana rast gəldilər. Çobanın adı Başqıran Dəli Həso idi. Başqıran Dəli Həso onların qabağını kəsdi. Rasim istədi dava eliyə, Səlim bəy qoymadı dedi:
 
-– Sən hələ dur, mən üç bənd söz deyim, əgər, o sözdən qanmasa onda sən bilərsən, qılıc bilər.
+– Sən hələ dur, mən üç bənd söz deyim, əgər, o sözdən qanmasa onda sən bilərsən, qılınc bilər.
 
 Aldı görək Səlim bəy Başqıran Dəli Həsoya nə dedi, o nə eşitdi
 
@@ -376,7 +376,7 @@ Sonra Dəli Həso dedi:
 
 Səlim bəy dedi:
 
-– Ay Dəli Həso, aşıq gördüyünə tərif deyər, deynən qızın gəlsin gözümüz önündən keçsin, boybuxununu görək sonra tərif deyək.
+– Ay Dəli Həso, aşıq gördüyünə tərif deyər, deynən qızın gəlsin gözümüz önündən keçsin, boy-buxununu görək sonra tərif deyək.
 
 Başqıran Dəli Həso qızını-Fəti xanımı çağırıb dedi:
 
@@ -400,11 +400,11 @@ Tuluq məməlisən, yarmaca qolun,
 Kobud barmaqlarını tərif eləyim.
 
 Eşit tərifini Səlim aşığın,
-Qol, ayaq, bel, bir-birnə uyğun.
+Qol, ayaq, bel, bir-birinə uyğun.
 Donuz paçalısan, baldırı yoğun,
 Mərtək ayaqlarını tərif eyləyim.
 
-Səlim bəy tərifi dedikdən sonra gecə yatdılar Dəli Həsonun binəsində. Gün aşdı Qafdan, dağlar baş verdi girdi libasına. Hər quş, hər əsnəf yerinnən tərpənən zaman xeyirli sabahlar üstümüzə açılsın. Hava işıxlandı. Qalxdılar, üst-başlarını geyindilər, əl-üzlərini yudular, xörək-çörəklərini yedilər. Başqıran Dəli Həso Hindyolunu onlara göstərdi. Sağollaşıb düşdülər yola. Az getdilər, çox getdilər, dərə-təpə düz getdilər. Dərələrdən sel kimi, təpələrdən yel kimi, Əmzeyi pəhləvan kimi gedib Misir şəhərinə çatdılar. Şəhərin qırağında bir gülşən bağçasına rast gəldilər. Bağın qırağında bir abi-həyat bulaq var idi. Səlim Rasimə dedi:
+Səlim bəy tərifi dedikdən sonra gecə yatdılar Dəli Həsonun binəsində. Gün aşdı Qafdan, dağlar baş verdi girdi libasına. Hər quş, hər əsnəf yerinnən tərpənən zaman xeyirli sabahlar üstümüzə açılsın. Hava işıxlandı. Qalxdılar, üst-başlarını geyindilər, əl-üzlərini yudular, xörək-çörəklərini yedilər. Başqıran Dəli Həso Hind yolunu onlara göstərdi. Sağollaşıb düşdülər yola. Az getdilər, çox getdilər, dərə-təpə düz getdilər. Dərələrdən sel kimi, təpələrdən yel kimi, Əmzeyi pəhləvan kimi gedib Misir şəhərinə çatdılar. Şəhərin qırağında bir gülşən bağçasına rast gəldilər. Bağın qırağında bir abi-həyat bulaq var idi. Səlim Rasimə dedi:
 
 – Qardaş, gəl əl-üzümüzü yuyaq, çörək yeyib bir balaca dincələk. Bunlar çörək yeməkdə olsunlar sizə hardan və kimdən xəbər verək Misir şəhərinin paşasından.
 
@@ -422,7 +422,7 @@ Soruşdular:
 
 Dedi:
 
-– Çünki, biriniz xanın qızını alardız, biriniz gizirin, biriniz vəzirin, biriniz vəkilin. Elə sən yazığa da mən yazıq qismət olaydım. Eh nə bilim, vallah gedəndə də elə belə sənin kimi oğlana ərə gedəsən ki,...yoxsa da avaraya-uvaraya getməkdənsə heç getməsən ondan yaxşıdı. Qız bu fikirlə sənəyi suya saldı. Gözünü oğlanlardan çəkmədi. Sənəyin alt tərəfi islansa da heç içinə su getmədi. Sənəyi boş götürüb qayıtdı İnci xanımın yanına İnci xanım dedi:
+– Çünki, biriniz xanın qızını alardız, biriniz gizirin, biriniz vəzirin, biriniz vəkilin. Elə sən yazığa da mən yazıq qismət olaydım. Eh nə bilim, vallah gedəndə də elə belə sənin kimi oğlana ərə gedəsən ki... yoxsa da avaraya-uvaraya getməkdənsə heç getməsən ondan yaxşıdı. Qız bu fikirlə sənəyi suya saldı. Gözünü oğlanlardan çəkmədi. Sənəyin alt tərəfi islansa da heç içinə su getmədi. Sənəyi boş götürüb qayıtdı İnci xanımın yanına İnci xanım dedi:
 
 – Ay çəpəl, sudan niyə belə gec gəldin?
 
@@ -430,7 +430,7 @@ Ağca qız İnciyə cavab verdi və dedi:
 
 – İnci xanım, allaha şükür, eylə ki, mən gördüyümü gördüm salamat qayıtdım, amma sən olsaydın salamat gəlməzdin.
 
-– Deyəndə İnci xanım dedi:
+Deyəndə İnci xanım dedi:
 
 – Ay qız, kimi gördün?
 
@@ -463,7 +463,7 @@ Bax Rasim, baxdıqca artar din-iman,
 Səlim bəyə gəlin olsun İnci xan,
 Gülbahara uyğun simalı xanım.
 
-Səlim bəy İncini sazla tərif eliyən kimi sözlə də tə”rif elədi və dedi:
+Səlim bəy İncini sazla tərif eliyən kimi sözlə də tərif elədi və dedi:
 
 – Rasim, bil ki, İnci xanımı sənin üçün alacağam.
 
@@ -509,7 +509,7 @@ Necə ilan sancar, mar aşıq Səlim.
 Əzrayıl tək mən də girərəm qəsdən,
 Alacağam canın xəbər ver dosta.
 Səliməm duman tək çökərəm üstən,
-Yağdıraram başana qar, aşıq Rahib.
+Yağdıraram başına qar, aşıq Rahib.
 
 Səlimnən Rahib deyişdikdən sonra Səlim qabağa düşdü və aldı görək nə dedi:
 
@@ -543,7 +543,7 @@ Anası da atası Şakil paşaya xəbər verdi:
 
 Aşıq Rahib Səlimə cavab verə bilmədi gözünü döyə-döyə yerə baxdı. Xəbər çatdı Şakil paşaya:
 
-– Öyün yıxılsın aşağını bağlayıb qoydular başmağa.
+– Öyün yıxılsın, aşığını bağlayıb qoydular başmağa.
 
 Şakil paşa o zaman qəhvəxanaya çatdı ki, sözləri Səlim bəy deyib, aşıq Rahibdən cavab gözləyir. Rahib isə gözlərini döyə-döyə yerə baxır. Şakil paşa Səlimdən soruşdu:
 
@@ -553,7 +553,7 @@ Səlim dedi:
 
 – Paşa, rüsxat ver, haralı olduğumu sazla deyim.
 
-Paş dedi:
+Paşa dedi:
 
 – Rüsxatdır, buyur!
 
@@ -630,7 +630,9 @@ Rasimin bu hərəkətindən qızın anası pis oldu. Gedib əri Şakil paşaya d
 
 Şakil paşa Rasimi çağırdı və dedi:
 
-– Oğul, niyə yatanda qılıncı araya qoydun. Bəlkə qız xoşuna gəlmədi, ya.. Rasim paşaya cavab verdi:
+– Oğul, niyə yatanda qılıncı araya qoydun. Bəlkə qız xoşuna gəlmədi, ya...
+
+Rasim paşaya cavab verdi:
 
 – Paşa əfəndim, qızına da, özünə də qurbanam, amma mən qılınc zoru ilə gedirəm əmim oğluna gəlin gətirməyə. Ona görə də İnci xanımla o gecə bacı-qardaş kimi yatdıq. Nə vaxt tanrı özü əcəldən macal verib sağ salamat qalsam, geri gələndə qızın mənimdi, qızını bax, onda aparacam.
 
@@ -690,7 +692,7 @@ Qoca nənə dedi:
 
 – Oğul, qonaq Allahın qonağıdı, qonaq olmayan evə zülm qonsun. Allaha da qurban olum, sizə də.
 
-Qarı nənə bunu deyib onların hər üçünü də evə də”vət elədi.
+Qarı nənə bunu deyib onların hər üçünü də evə dəvət elədi.
 
 Sonra dedi:
 
@@ -716,7 +718,7 @@ Qarı dedi:
 
 Səlim dedi:
 
-Anacan, bəs onun gözlədiyi adam kimdi?
+– Anacan, bəs onun gözlədiyi adam kimdi?
 
 Nənə cavab verdi:
 
@@ -724,7 +726,7 @@ Nənə cavab verdi:
 
 Səlim dedi:
 
-– Anacan, o dediyin Səlim bəy mənəm ki, varam. Sən deyən Gülbahar xanım haradadır?Bir mənə göstərməzsənmi?
+– Anacan, o dediyin Səlim bəy mənəm ki, varam. Sən deyən Gülbahar xanım haradadır? Bir mənə göstərməzsənmi?
 
 Qarı dedi:
 
@@ -850,7 +852,7 @@ Dilərəm saxlasın tanrı,
 Partçalayın Gülbaharı,
 Səlim bəgə kədər olsa.
 
-Gülbahar xanım anasına saznan dediyi kimi söznən, dilnən də dedi. Sən demə Gülbaharın anası zindanın böyüyü imiş. Öz-özünə düşündü ki, qız ki, Səlim bəyi sevir qızının xətrini niyə qırsın. Gedim zindanın qapısını açım, bir baxım görüm Səlim bəy necə oğlandı. Gedib baxıb gördü ki, bu həqiqətən də canlara dəyən bir oğlandı. Qızını da bura çağırıdı, Səlim bəyin əl-ayağını açdı, zindandan çıxartdı. Gülbaharın əlini Səlim bəyin əlinə verdi, Allah mübarək eləsin! – deyib xeyir-dua söylüyüb hər ikisini alqışladı və “ Gedin oğullu-qızlı, bağlı-bağatlı olun!” dedi.
+Gülbahar xanım anasına saznan dediyi kimi söznən, dilnən də dedi. Sən demə Gülbaharın anası zindanın böyüyü imiş. Öz-özünə düşündü ki, qız ki, Səlim bəyi sevir qızının xətrini niyə qırsın. Gedim zindanın qapısını açım, bir baxım görüm Səlim bəy necə oğlandı. Gedib baxıb gördü ki, bu həqiqətən də canlara dəyən bir oğlandı. Qızını da bura çağırdı, Səlim bəyin əl-ayağını açdı, zindandan çıxartdı. Gülbaharın əlini Səlim bəyin əlinə verdi, Allah mübarək eləsin! – deyib xeyir-dua söylüyüb hər ikisini alqışladı və “ Gedin oğullu-qızlı, bağlı-bağatlı olun!” dedi.
 
 Səlim bəy Gülbahar xanımı alıb Zeynəb xanımnan salamatlıq aldı, gəldi həmən o qoca qarının evinə. Hərami ərəb, Rasim bəy, Səlim bəy hər üçü girdilər xas baxcadan Yasəmən xanımı Ərəb üçün gətirdilər. Ərəb Yasəməni, Səlim bəy Güllübarı gətirməkdə olsun, görək sonra nə oldu? Ərəb Yasəməni, Səlim bəy Güllübarı tərkinə alıb, Rasim bəy də tək atlanıb oradan İsfahan şəhərinə rəvan oldular. Qonaqlar getməkdə olsunlar, sizə xəbər verək qarabaş şuğuldan, Bəstidən.
 
@@ -858,7 +860,7 @@ Səlim bəy Gülbahar xanımı alıb Zeynəb xanımnan salamatlıq aldı, gəldi
 
 Bəkir Minbaşı dedi:
 
-Necə yanı kimə? Özümə!
+– Necə yanı kimə? Özümə!
 
 Bəsti Vəkil Minbaşıya dedi:
 

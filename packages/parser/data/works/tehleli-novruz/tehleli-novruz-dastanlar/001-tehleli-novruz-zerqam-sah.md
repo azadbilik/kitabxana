@@ -56,7 +56,7 @@ Zərqam cavab verir ki, uzaq yollar.
 Zərqam dönüb dərvişin göstərdiyi tərəfə baxdı, ancaq heç kəsi görmədi. Bu tərəfdən də dərviş yoxa çıxdı. Bunu görən Zərqamın ah-naləsi göyə ucaldı, sinəsi alışıb yandı. Təsəlli üçün Ənbiyaya görək götürüb nə dedi:
 
 Əzizməşşan küllü kanı yaratdı,
-Necə xəlq eylədi “Yasin- Əmməni”.
+Necə xəlq eylədi “Yasin-Əmməni”.
 Arif məclisində qoyaq araya,
 Ya imtahana çək, ya sına məni.
 
@@ -410,7 +410,7 @@ Canandan aralı, candan aralı.
 Kamil ovçu heç keçirməz maralı,
 Ay Pərim, gedirəm, gələrəm yenə.
 
-Söz tamama yetişdi. Zərqam şah Qeysər Pərilə halal-hümbət eləyib yola düşdü Seystan səmtə. Bir neşə gün at sürdükdən sonra gəlib çıxdı bir dəryanın kənarına. Dəryanı necə keçəcəyi barədə düşünürdü. Elə bu vaxt sahilə bir gəmi yaxınlaşdı. Zərqam gəmiçidən xahiş etdi ki, onu və atını gəmiyə mindirsin. Bir qədər danışdıqdan sonra gəmiçi onu yerdən gəmisinə götürməyə razılıq verdi. Gəmi dəryanın o biri sahilinə yaxınlaşan vaxt dəryada bərk fırtına başlandı. Fırtına yedək gəmisini əsas gəmiyə çırpıb qırıq-qırıq elədi. Zərqam atı ilə qaldı taxta parçaların üstündə, əsas gəmi isə çıxıb getdi. Zərqam başa düşdü ki, hər dəqiqə məhv ola bilər, əlləri hər yerdən üzüldü. Öz-özünə dedi: ”Gəl səni bu çöllərə salanı köməyə çağır, bəlkə bu bəladan xilas olasan”.
+Söz tamama yetişdi. Zərqam şah Qeysər Pərilə halal-hümbət eləyib yola düşdü Seystan səmtə. Bir neşə gün at sürdükdən sonra gəlib çıxdı bir dəryanın kənarına. Dəryanı necə keçəcəyi barədə düşünürdü. Elə bu vaxt sahilə bir gəmi yaxınlaşdı. Zərqam gəmiçidən xahiş etdi ki, onu və atını gəmiyə mindirsin. Bir qədər danışdıqdan sonra gəmiçi onu yerdən gəmisinə götürməyə razılıq verdi. Gəmi dəryanın o biri sahilinə yaxınlaşan vaxt dəryada bərk fırtına başlandı. Fırtına yedək gəmisini əsas gəmiyə çırpıb qırıq-qırıq elədi. Zərqam atı ilə qaldı taxta parçaların üstündə, əsas gəmi isə çıxıb getdi. Zərqam başa düşdü ki, hər dəqiqə məhv ola bilər, əlləri hər yerdən üzüldü. Öz-özünə dedi: “Gəl səni bu çöllərə salanı köməyə çağır, bəlkə bu bəladan xilas olasan”.
 
 Görək bu fırtınalı dəryanın üzündə Zərqam öz ağasını necə köməyə çağırır, xilas ola bilir, ya yox?!
 

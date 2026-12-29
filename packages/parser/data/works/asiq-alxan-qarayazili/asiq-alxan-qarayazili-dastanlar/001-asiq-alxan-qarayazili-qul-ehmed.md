@@ -163,7 +163,7 @@ Qul Əhməd sözünü tamama yetirdi. Qonax şahlar, vəzirrər də vətənnəri
 
 Nərgiz qaravaş otaxdan təzəcə çıxıf getmişdi ki, otağa bir qulam daxil oldu, dedi qul qardaş, dur mənnən gedək. Əhməd sorğu-sualsız qulamın arxasınca tüşüf getdi. Qulam Əhmədi bir baş hamama apardı, suya saldı. Əhmədə bir dəst təzə-tər şahzada paltarı gətirif verdi. Əhmədin qul paltarını götürüf od vuruf yandırdı. Gənə də gəldi zərrin otağa. Canına bir dinşdik gəldi, qu tükünnən yorğan-döşək, ətir-ətriyat Əhmədi bihuş elədi. Yatağa uzanmağıynan yuxuya getməyi bir oldu. Deyəllər Əhməd üç gün, üç gejə yatdı. Dördüncü gün durdu, yuyundu, darandı ədəb-ərkannan gəlif şahın hüzurunda dayanıf salam verdi. Şah yer körkəzdi, əyləşdi, yemək-içmək gətirdilər. Əhməd neçə günün aj adamı doyunca yedi. Əlhəmdullah deyif sufradan əl götürəndə şah dedi, oğlum, bir ay bu şəhəri gəzərsən, yatmağa öz otağına dönərsən. Şəhərdə heç yerdə sənnən pul istəməzlər, harda ajdın, orda yeyif-içərsən. Amba bir öyüdümü eşit. Bircə Gülşan bağının qavağınnan keçmə!
 
-Elə də oldu, bir ay keşdi. Şah Əhmədi yanına çağırtdırdı, dedi, oğlum, indi bil və agah ol, bu günnən sənin vəzifən buduku mənim yüz baş quluma qullar ağası olasan. Əhməd ayağa duruf ədəfnən təzim elədi. Dedi, şahım, mən özüm insan ola-ola bir belə adama zülm eliyə bilmərəm, mümkünsə mana başqa bir iş ver. Şah buna çox qəzəfləndi. Dedi mən deyənə irazı olmasan səni ömrün boyu burda saxladacam. İlan-çayana yem olajaxsan. Qul Əhməd dedi, ixtiyar sahibisən, küllü-ixtiyarsan, nejə eliyərsən elə də eləginən. Şah dediyi kimi də elədi, iki nəfər cəllad çağırtdırdı. Tapşırdı ki, bu məlunu qırx arşın quyunun divinə sallayın, qoyun orada da qalsın, gündə üç dəfə yeməyini tullayın başınnan qoy ağlı özünə gəlsin. Xülasə, Əhmədi salladılar qırx arşın quyunun divinə. Der, məsəl var, suda boğulan saman çöpünnən yapışar, kömək umar. Əhməd də ümüd pənahı umudu gəldiyi ağamızın adını dilinə gətirif görək nə dedi. siz də nə eşidirsiniz:
+Elə də oldu, bir ay keşdi. Şah Əhmədi yanına çağırtdırdı, dedi, oğlum, indi bil və agah ol, bu günnən sənin vəzifən buduku mənim yüz baş quluma qullar ağası olasan. Əhməd ayağa duruf ədəfnən təzim elədi. Dedi, şahım, mən özüm insan ola-ola bir belə adama zülm eliyə bilmərəm, mümkünsə mana başqa bir iş ver. Şah buna çox qəzəfləndi. Dedi mən deyənə irazı olmasan səni ömrün boyu burda saxladacam. İlan-çayana yem olajaxsan. Qul Əhməd dedi, ixtiyar sahibisən, küllü-ixtiyarsan, nejə eliyərsən elə də eləginən. Şah dediyi kimi də elədi, iki nəfər cəllad çağırtdırdı. Tapşırdı ki, bu məlunu qırx arşın quyunun divinə sallayın, qoyun orada da qalsın, gündə üç dəfə yeməyini tullayın başınnan qoy ağlı özünə gəlsin. Xülasə, Əhmədi salladılar qırx arşın quyunun divinə. Der, məsəl var, suda boğulan saman çöpünnən yapışar, kömək umar. Əhməd də ümüd pənahı umudu gəldiyi ağamızın adını dilinə gətirif görək nə dedi, siz də nə eşidirsiniz:
 
 Zülümkar əlinnən cana gəlmişəm,
 Səy eylə dərdimə çara, ya Əli!
@@ -228,7 +228,7 @@ Qul Əhməd soruşdu:
 
 Şah cavaf verdi:
 
-– Ölməyə ağlameram, ona ağleram ki. səksən min qoşunu olan bir şah sənin kimi yetim bir oğlanın əlində ölümə məhkum olur.
+– Ölməyə ağlameram, ona ağleram ki, səksən min qoşunu olan bir şah sənin kimi yetim bir oğlanın əlində ölümə məhkum olur.
 
 Qul Əhməd qeyzə gəldi, dedi:
 
@@ -261,7 +261,7 @@ Söz tamama yetdi, sərkərdə Əhmədi çox alqışdadılar. Bütün məclis ş
 
 Şadyanalığın bu yerində bir elçi gəlif xəbər verdi ki, deməzsənmi, qırx nəfər atdı məclisə təşrif gətirmək istəyir.
 
-Əhməd sərkərdə izin verdi. bir də gördü gələn Həbəş şahıdı, başında da qırx atdı.
+Əhməd sərkərdə izin verdi, bir də gördü gələn Həbəş şahıdı, başında da qırx atdı.
 
 Əhməd əvvəlcə istədi ki, qoşuna əmr eləsin qovalasınnar, sonra fikrinnən daşındı, dedi, qoy gəlsinnər, qonağı qovmazdar.
 
