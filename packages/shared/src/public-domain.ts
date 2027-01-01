@@ -5,8 +5,7 @@
  *
  * Where the sources give no death year but do say the author died before some year ("lived in
  * the 19th century", "did not live to see 1956"), `diedBefore` holds that year and the author
- * counts as having died in the year before it. Only the parser's files carry it so far, so it
- * opens a text to the dataset export, not to the site's downloads.
+ * counts as having died in the year before it.
  *
  * Without a death year an author is public domain only when nobody could still be under
  * copyright: born at least MAX_LIFESPAN + 70 years before the current year, or, with no

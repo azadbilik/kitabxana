@@ -139,6 +139,8 @@ model Author {
   bornYearApprox Boolean @default(false)
   diedYear       Int?
   diedYearApprox Boolean @default(false)
+  /// The author died before this year; set when no death year is known (isPublicDomain)
+  diedBefore     Int?
   bornPlace      String?
   diedPlace      String?
 
